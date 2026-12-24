@@ -9,6 +9,7 @@ const reg = fs.readFileSync(path.join(R, 'languages/registry.js'), 'utf8');
 const names = { de: 'Deutsch' };
 for (const m of reg.matchAll(/code: "(\w+)",\s*nativeName: "([^"]+)"/g)) names[m[1]] = m[2];
 const mx = require('./variants.js');
+const kart = rd(__dirname + '/kartites-ui.json');
 const sub = rd(__dirname + '/subtitle.json'), deUi = rd(__dirname + '/de-ui.json');
 fs.mkdirSync(out + '/data', { recursive: true });
 for (const l of langs) {
@@ -20,6 +21,10 @@ for (const l of langs) {
     const k = globalThis.LANGUAGE_UI_STRINGS.kurss;
     ui = { title: k.title, back: k.back, tipTitle: k.tipTitle, tipBody: k.tipBody, lessons: k.lessons, lessonsDesc: k.lessonsDesc, tapReveal: k.hints.tapToRevealAnswer, tapContinue: k.hints.tapToContinue, lt: Object.fromEntries(Object.entries(k.lessonItems).map(([n, v]) => [n, v.title])) };
   }
+  ui.kart = kart[l];
+  const st = l === 'de' ? kart._de : globalThis.LANGUAGE_UI_STRINGS.study;
+  ui.study = Object.fromEntries(['mainIdea', 'explanation', 'examples', 'comparison', 'tip', 'important'].map(k => [k, st.sections[k]])); ui.study.th = ['word', 'meaning', 'example'].map(k => st.table[k]);
+  if (JSON.stringify(ui.study).includes('null') || Object.keys(ui.study).length !== 7) throw Error(l + ' study');
   for (const [k, v] of Object.entries(ui)) if (!v) throw Error(l + ' ' + k);
   ui.subtitle = sub[l];
   const rn = new Intl.DisplayNames([l === 'gr' ? 'el' : l], { type: 'region' }); ui.variants = [rn.of('ES'), rn.of('MX')];
@@ -42,4 +47,5 @@ for (const f of ['style.css', 'mobile-home.css']) fs.copyFileSync(path.join(R, f
 fs.copyFileSync(__dirname + '/kurss.js', out + '/kurss.js');
 fs.copyFileSync(__dirname + '/kurss.css', out + '/kurss.css');
 fs.writeFileSync(out + '/index.html', fs.readFileSync(__dirname + '/index.html', 'utf8').replace('/*LANGS*/', JSON.stringify(langs.map(l => [l, names[l] || l]))));
+require('child_process').execFileSync('python3', [path.join(__dirname, '../tools/kartites_app.py'), out], { stdio: 'inherit' });
 console.log(langs.length, 'valodas');

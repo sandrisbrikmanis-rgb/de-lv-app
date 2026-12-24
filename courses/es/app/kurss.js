@@ -37,19 +37,60 @@
   };
   const gram = d => `<div class="kurss-lesson course-lesson"><p class="gr-pec">${m(d.pec)}</p><p class="kurss-lesson-intro">${m(d.intro)}</p>${d.sections.map((s, i) => acc(i, s.title, s.b.map(block).join(''))).join('')}</div>`;
 
+  // skaidrojošās kartītes: K = [id, līmenis, es, formas, piemēri es, salīdzinājums es, tulkojums, skaidrojums, piemēri, salīdzinājums, padoms, svarīgi]
+  let K = null, KL = '', find = '';
+  const LV = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'], base = {};
+  const js = f => new Promise((ok, no) => { const s = document.createElement('script'); s.src = 'data/' + f + '.js'; s.onload = () => { s.remove(); ok(); }; s.onerror = no; document.head.append(s); });
+  async function cards() {
+    const l = D.l, id = l + D.v; if (KL === id) return;
+    if (!window.ES_KART_ES) await js('k-es');
+    if (!base[l]) { await js('k-' + l); base[l] = window.ES_KART; }
+    let x = null; if (D.v === 'mx') { await js('k-' + l + '-mx'); x = window.ES_KART_MX; }
+    K = window.ES_KART_ES.map((e, i) => {
+      if (x && x.n.includes(i)) return null;
+      const t = base[l][i];
+      const c = [e[0], e[1], e[2], t[0], e[3], t[1].slice(), e[4].map((a, j) => [a, t[2][j]]), e[5].map((a, j) => [a[0], t[3][j][0], a[1], t[3][j][1]]), t[4].slice(), t[5].slice(), e[2]];
+      for (const [p, v] of Object.entries((x && x.c[i]) || {})) { const q = p.split('.'); let o = c; while (q.length > 1) o = o[q.shift()]; o[q[0]] = v; }
+      return c;
+    });
+    KL = id;
+  }
+  const col = s => esc(s).replace(/\*([^*]+)\*/g, '<span class="study-accent-blue" lang="es">$1</span>').replace(/_([^_]+)_/g, '<span class="study-accent-purple">$1</span>');
+  const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const kList = q => {
+    const n = norm(find.trim()), h = K.map((c, i) => [c, i]).filter(([c]) => c && (n ? norm(c[10] + ' ' + c[3]).includes(n) : c[1] === q));
+    return h.length ? h.slice(0, n ? 100 : 2000).map(([c, i]) => `<button class="es-k" type="button" data-go="k/${i}"><b lang="es">${esc(c[10])}</b><span>${esc(c[3])}</span></button>`).join('') : `<p class="gr-t">${esc(D.ui.kart[2])}</p>`;
+  };
+  const next = (i, d) => { const c = K[i]; for (let j = i + d; j >= 0 && j < K.length; j += d) if (K[j]) return K[j][1] === c[1] ? j : -1; return -1; };
+  const kNav = i => { const a = next(i, -1), b = next(i, 1), f = (j, s) => j < 0 ? '<span></span>' : `<button type="button" data-go="k/${j}" lang="es">${s < 0 ? '‹ ' : ''}${esc(K[j][10])}${s > 0 ? ' ›' : ''}</button>`; return `<nav class="es-knav">${f(a, -1)}${f(b, 1)}</nav>`; };
+  const card = i => {
+    const c = K[i], S = D.ui.study, k = c[5][0].search(/:|：/), sec = (cl, ic, t, h) => `<section class="${cl}"><h3>${ic} ${esc(t)}</h3>${h}</section>`, ps = a => a.map(x => `<p>${col(x)}</p>`).join('');
+    return `<article class="card has-study-card es-card"><div class="word" lang="es">${esc(c[10])}</div><div class="es-tr">${esc(c[3])}</div>
+<div class="card-study-extra"><section class="study-main-idea"><h3>${esc(S.mainIdea)}</h3><p>${col(c[5][0].slice(k + 1).trim())}</p></section>
+${sec('study-explanation', 'ℹ️', S.explanation, ps(c[5].slice(1)))}
+${sec('study-section study-examples', '⏳', S.examples, `<div class="study-standard-table study-examples-table">${c[6].map(e => `<div lang="es">${col(e[0])}</div><span>=</span><span>${col(e[1])}</span>`).join('')}</div>`)}
+${sec('study-section study-comparison', '⚖️', S.comparison, `<div class="study-standard-table study-comparison-table">${S.th.map(t => `<div class="study-table-header">${esc(t)}</div>`).join('')}${c[7].map(e => `<strong lang="es"><span class="study-accent-green">${esc(e[0])}</span></strong><span class="study-accent-purple">${esc(e[1])}</span><span><span lang="es">${esc(e[2])}</span> – ${esc(e[3])}</span>`).join('')}</div>`)}
+${sec('study-section study-tip', '💡', S.tip, `<div class="study-tip-panel">${ps(c[8])}</div>`)}
+${sec('study-section study-important', '❗', S.important, ps(c[9]))}</div></article>${kNav(i)}`;
+  };
+
   const lt = i => (D.ui.lt && D.ui.lt[i + 1]) || D.lessons[i].title;
   const V = {
     menu: () => { const p = D.pages, u = D.ui, pg = (k, ic, c) => item('page/' + k, ic, c, p[k].title, p[k].subtitle);
-      return [u.title, u.subtitle, `<div class="es-var" role="group">${u.variants.map((n, i) => `<button type="button" data-var="${['es', 'mx'][i]}" lang="${D.l}" aria-pressed="${D.v === ['es', 'mx'][i]}">${esc(n)}</button>`).join('')}</div><div class="kurss-list">${item('sounds', 'Aa', 'sound', u.pronunciation, p.pronunciation.title + ', ' + p.consonants.title)}${pg('articles', 'el<br>la', 'article')}${pg('pronouns', 'yo', 'pronoun')}${item('lessons', '📘', 'lessons', u.lessons, u.lessonsDesc)}${pg('verbs', 'yo', 'verb')}${pg('sentences', 'SVO', 'sentence')}${item('gram', '✎', 'lessons', u.grammar, D.gram.slice(0, 3).map(g => g.title).join(' · ') + ' …')}</div><div class="kurss-tip"><span class="kurss-tip-icon" aria-hidden="true">💡</span><span><strong>${esc(u.tipTitle)}</strong>${esc(u.tipBody)}</span></div>`]; },
+      return [u.title, u.subtitle, `<div class="es-var" role="group">${u.variants.map((n, i) => `<button type="button" data-var="${['es', 'mx'][i]}" lang="${D.l}" aria-pressed="${D.v === ['es', 'mx'][i]}">${esc(n)}</button>`).join('')}</div><div class="kurss-list">${item('sounds', 'Aa', 'sound', u.pronunciation, p.pronunciation.title + ', ' + p.consonants.title)}${pg('articles', 'el<br>la', 'article')}${pg('pronouns', 'yo', 'pronoun')}${item('lessons', '📘', 'lessons', u.lessons, u.lessonsDesc)}${pg('verbs', 'yo', 'verb')}${pg('sentences', 'SVO', 'sentence')}${item('gram', '✎', 'lessons', u.grammar, D.gram.slice(0, 3).map(g => g.title).join(' · ') + ' …')}${item('kart', '2×', 'sentence', u.kart[0], LV.join(' · '))}</div><div class="kurss-tip"><span class="kurss-tip-icon" aria-hidden="true">💡</span><span><strong>${esc(u.tipTitle)}</strong>${esc(u.tipBody)}</span></div>`]; },
     sounds: () => [D.ui.pronunciation, '', `<div class="kurss-sublesson-list">${item('page/pronunciation', 'Aa', 'sound', D.pages.pronunciation.title, D.pages.pronunciation.subtitle)}${item('page/consonants', 'ñ', 'sentence', D.pages.consonants.title, D.pages.consonants.subtitle)}</div>`],
     lessons: () => [D.ui.lessons, D.ui.lessonsDesc, `<div class="kurss-sublesson-list">${D.lessons.map((d, i) => item('lesson/' + i, '📘', 'lessons', lt(i), d.subtitle)).join('')}</div>`],
     gram: () => [D.ui.grammar, '', `<div class="kurss-sublesson-list">${D.gram.map((d, i) => item('g/' + i, i + 1, 'lessons', d.title, d.subtitle)).join('')}</div>`],
+    kart: () => [D.ui.kart[0], '', `<input id="kfind" class="es-find" type="search" autocomplete="off" aria-label="${esc(D.ui.kart[1])}" placeholder="${esc(D.ui.kart[1])}" value="${esc(find)}"><div id="klist">${kMenu()}</div>`],
+    kl: q => [D.ui.kart[0], q, `<div class="es-klist">${kList(q)}</div>`],
+    k: i => [K[i][10], K[i][1], card(+i)],
     page: k => [D.pages[k].title, D.pages[k].subtitle, lesson(D.pages[k])],
     lesson: i => [lt(+i), D.lessons[i].subtitle, lesson(D.lessons[i])],
     g: i => [D.gram[i].title, D.gram[i].subtitle, gram(D.gram[i])]
   };
-  const parent = { sounds: ['menu'], lessons: ['menu'], gram: ['menu'], lesson: ['lessons'], g: ['gram'] };
-  const up = () => view[0] === 'page' ? (/pronunciation|consonants/.test(view[1]) ? ['sounds'] : ['menu']) : parent[view[0]];
+  const kMenu = () => find.trim() ? `<div class="es-klist">${kList()}</div>` : `<div class="kurss-sublesson-list">${LV.map(q => item('kl/' + q, q, 'lessons', q + ' · ' + K.filter(c => c && c[1] === q).length, '')).join('')}</div>`;
+  const parent = { kart: ['menu'], kl: ['kart'], sounds: ['menu'], lessons: ['menu'], gram: ['menu'], lesson: ['lessons'], g: ['gram'] };
+  const up = () => view[0] === 'k' ? (find.trim() ? ['kart'] : ['kl', K[view[1]][1]]) : view[0] === 'page' ? (/pronunciation|consonants/.test(view[1]) ? ['sounds'] : ['menu']) : parent[view[0]];
   const pos = {};
 
   function draw(e) {
@@ -64,13 +105,15 @@
     body.innerHTML = h; body.querySelectorAll('[data-deck]').forEach(draw);
     body.scrollTop = back ? pos[view.join('/')] || 0 : 0;
   }
-  const go = v => { pos[view.join('/')] = body.scrollTop; view = v; show(); };
+  const isK = v => /^(kart|kl|k)$/.test(v[0]);
+  const go = async v => { pos[view.join('/')] = body.scrollTop; if (isK(v)) await cards(); if (v[0] === 'kart') find = ''; view = v; show(); };
   let vr = 'es'; try { if (localStorage.getItem('es-kurss-v') === 'mx') vr = 'mx'; } catch (e) {}
   function load(l) {
     const s = document.createElement('script'); s.src = 'data/' + l + (vr === 'mx' ? '-mx' : '') + '.js';
     s.onload = () => { D = window.ES_KURSS; s.remove(); show(); try { localStorage.setItem('es-kurss-l', l); localStorage.setItem('es-kurss-v', vr); } catch (e) {} };
     document.head.append(s);
   }
+  document.addEventListener('input', e => { if (e.target.id === 'kfind') { find = e.target.value; $('klist').innerHTML = kMenu(); } });
   document.addEventListener('click', e => {
     const b = e.target.closest('[data-go]'); if (b) return go(b.dataset.go.split('/'));
     const c = e.target.closest('[data-deck]'); if (c) { const d = decks[c.dataset.deck]; if (d.s < d.cards[d.i].a.length) d.s++; else { d.s = 0; d.i = (d.i + 1) % d.cards.length; } return draw(c); }

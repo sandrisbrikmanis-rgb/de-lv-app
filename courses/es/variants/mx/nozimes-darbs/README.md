@@ -6,4 +6,4 @@
 - `tulk/<l>/` — tulkojums (1.txt, 2.txt, virsraksti.json), pārbaudes un gala lasīšanas žurnāli ar lēmumiem, `gala-mans.tsv` = Claude aizstāšanas; `kopeji.tsv` = kopīgie labojumi.
 - Izmaiņu pamats (vārdu pāris un drošība A/B) ir `g.tsv` pēdējās divās kolonnās; `kartites-pamati.tsv` ir tikai vecajām, arhivētajām kartītēm.
 - `riki/` — darba skripti (ceļi uz pagaidu mapi). `spsk3.py` meklē Spānijas vārdus piezīmēs, kuru LV nav.
-- Nav pārbaudīts: dzimtie lasītāji nav lasījuši; gala lasīšanas labojumi nav otrreiz izlasīti. Lietotnē un darba versijā slānis vēl nav pieslēgts.
+- Nav pārbaudīts: dzimtie lasītāji nav lasījuši; gala lasīšanas labojumi nav otrreiz izlasīti. Darba versijā slānis pieslēgts 2026-12-24; īstajā lietotnē nav.

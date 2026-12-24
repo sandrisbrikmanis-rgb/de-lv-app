@@ -21,3 +21,14 @@
 .es-var button{flex:1;min-height:44px;border:0;border-radius:10px;background:transparent;color:#cfdbe6;font:inherit;font-weight:700;cursor:pointer}
 .es-var button[aria-pressed=true]{background:#1684dd;color:#fff}
 .es-var button:focus-visible{outline:3px solid #ffd34d}
+.es-find{width:100%;box-sizing:border-box;min-height:48px;margin:12px 0;padding:8px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:#10263a;color:#fff;font:inherit;font-size:16px}
+.es-klist{display:grid;gap:8px}
+.es-k{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline;min-height:48px;padding:10px 14px;border:1px solid rgba(255,255,255,.16);border-radius:12px;background:#0f1e2b;color:#cfdbe6;font:inherit;text-align:left;cursor:pointer}
+.es-k b{color:#fff;font-size:1.08em}
+.es-k:focus-visible,.es-knav button:focus-visible,.es-find:focus-visible{outline:3px solid #ffd34d}
+.card.es-card{display:block;width:auto;max-width:none;min-height:0;height:auto;margin:0;padding:16px 12px;border-radius:14px;text-align:center;cursor:default;overflow:visible}
+.es-card .es-tr{margin:6px 0 14px;color:#fff;font-size:1.15rem;font-weight:700}
+.es-card .card-study-extra{display:grid;gap:12px;text-align:left}
+.es-card .study-important{padding:9px 11px!important}
+.es-knav{display:flex;justify-content:space-between;gap:10px;margin:12px 0}
+.es-knav button{min-height:48px;max-width:48%;padding:8px 14px;border:1px solid rgba(255,255,255,.2);border-radius:12px;background:#10263a;color:#fff;font:inherit;font-weight:700;cursor:pointer}
