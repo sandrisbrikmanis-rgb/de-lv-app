@@ -1,6 +1,6 @@
 """Vai teikumu, vingrinājumu un Pārtulko vārdi ir šīs vai agrākas lekcijas vārdiņos (tikai forma, ne nozīme)."""
 import json,re,os
-B=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','')
+BASE=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','')
 IR={}
 for l in """be am is are was were been being|have has had|do does did done|go goes going went|come coming came|say said|tell told|take took|give gave|stand stood|sit sat|child children|man men|woman women|foot feet|tooth teeth|goose geese|mouse mice|knife knives|shelf shelves|leaf leaves|wolf wolves|good better best|bad worse worst|much more most many|little less least|old older oldest|I me my mine|you your|he him his|she her hers|it its|we us our|they them their|this these|that those|a an|who whom whose|can cannot can't|not don't doesn't|lie lying|put putting|run running|cut cutting|swim swimming|dig digging|big bigger biggest|thin thinner thinnest|speak spoke|not isn't aren't|step stepping""".split('|'):
     w=l.split()
@@ -23,7 +23,7 @@ NAMES=set("albert martha paul mary anna jack frank helen max robert edward grace
 def run(show=1):
     voc=set();gram=set();tot=0
     for n in range(1,22):
-        j=json.load(open(B+f'lessons/lv/lesson-{n:02d}.json'))
+        j=json.load(open(BASE+f'lessons/lv/lesson-{n:02d}.json'))
         for s in j['sections']:
             for i in items(s):
                 if s['key'] in('vardini','vardi','verbi') or (n==1 and 'arbīb' in s['title']):
