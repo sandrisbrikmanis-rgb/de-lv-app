@@ -1,0 +1,432 @@
+{
+ "id": "pageConnectors2",
+ "title": "Bindeord og udtryk: del 2",
+ "subtitle": "así que, sin embargo, a pesar de, no… hasta",
+ "intro": "Nogle flere ord, som man forbinder sætninger med, og nogle små udtryk, som du meget ofte hører i samtaler.",
+ "sections": [
+  {
+   "title": "Kort oversigt",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*así que*",
+       "så, derfor"
+      ],
+      [
+       "*sin embargo*",
+       "alligevel, dog"
+      ],
+      [
+       "*mientras que*",
+       "mens, hvorimod"
+      ],
+      [
+       "*gracias a*",
+       "takket være"
+      ],
+      [
+       "*a pesar de*",
+       "på trods af, trods"
+      ],
+      [
+       "*en vez de*",
+       "i stedet for"
+      ],
+      [
+       "*además*",
+       "desuden, oven i købet"
+      ],
+      [
+       "*casi*",
+       "næsten"
+      ],
+      [
+       "*no… hasta*",
+       "først (ikke før)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llueve, así que me quedo en casa.",
+       "Det regner, så jeg bliver hjemme."
+      ],
+      [
+       "Es caro; sin embargo, lo compro.",
+       "Det er dyrt, alligevel køber jeg det."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "preferir → *prefiero, prefiere*",
+       "foretrække, bedre kunne lide"
+      ],
+      [
+       "dormir → *duerme*",
+       "sove"
+      ],
+      [
+       "el trabajo",
+       "arbejde"
+      ],
+      [
+       "caro",
+       "dyr"
+      ],
+      [
+       "la tienda",
+       "butik"
+      ],
+      [
+       "el tráfico",
+       "trafik"
+      ],
+      [
+       "el frío",
+       "kulde"
+      ],
+      [
+       "el ruido",
+       "larm, støj"
+      ],
+      [
+       "el té",
+       "te"
+      ],
+      [
+       "el café",
+       "kaffe"
+      ],
+      [
+       "el inglés",
+       "engelsk"
+      ],
+      [
+       "el tren",
+       "tog"
+      ],
+      [
+       "cansado, cansada",
+       "træt"
+      ],
+      [
+       "perder",
+       "miste; komme for sent til"
+      ],
+      [
+       "todavía",
+       "endnu, stadig"
+      ],
+      [
+       "la montaña",
+       "bjergene, bjerg"
+      ],
+      [
+       "el mar",
+       "hav"
+      ],
+      [
+       "el español",
+       "spansk (sproget)"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "la idea",
+       "idé"
+      ],
+      [
+       "llover → *llueve*",
+       "regne"
+      ],
+      [
+       "viejo, vieja",
+       "gammel"
+      ],
+      [
+       "su",
+       "hans, hendes; sin, sit"
+      ],
+      [
+       "tarde",
+       "sent"
+      ],
+      [
+       "anoche",
+       "i går aftes, i nat (den nat, der er gået)"
+      ],
+      [
+       "alguna vez",
+       "nogensinde, engang"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Følge og modsætning",
+   "b": [
+    {
+     "t": "text",
+     "s": "*así que* viser følgen, ligesom *por eso*. Det er meget almindeligt i samtaler, og efter det bruger man den almindelige form. På skrift bruger man også *por lo tanto* (altså)."
+    },
+    {
+     "t": "text",
+     "s": "*sin embargo* betyder »alligevel« eller »dog«. Man adskiller det fra resten af sætningen med komma."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es tarde, así que nos vamos.",
+       "Det er sent, så vi går nu."
+      ],
+      [
+       "La casa es vieja; sin embargo, nos gusta.",
+       "Huset er gammelt, alligevel kan vi godt lide det."
+      ],
+      [
+       "Yo prefiero el mar, mientras que Ana prefiere la montaña.",
+       "Jeg foretrækker havet, mens Ana foretrækker bjergene."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "To synspunkter kan man indlede med *por un lado* (på den ene side) og *por otro* (på den anden side): *Por un lado quiero ir, por otro estoy cansado.* — På den ene side vil jeg gerne tage af sted, på den anden side er jeg træt."
+    }
+   ]
+  },
+  {
+   "title": "Årsag: *gracias a*, *por culpa de*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*gracias a*",
+       "takket være",
+       "årsagen er noget godt"
+      ],
+      [
+       "*por culpa de*",
+       "på grund af (nogens eller nogets skyld)",
+       "årsagen er noget dårligt"
+      ],
+      [
+       "*a causa de*",
+       "på grund af",
+       "neutralt, oftest på skrift"
+      ],
+      [
+       "*ya que*",
+       "eftersom, da"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Gracias a ti tengo trabajo.",
+       "Takket være dig har jeg arbejde."
+      ],
+      [
+       "Llegamos tarde por culpa del tráfico.",
+       "Vi kommer for sent på grund af trafikken."
+      ],
+      [
+       "No salimos, ya que llueve.",
+       "Vi går ikke ud, eftersom det regner."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*a pesar de*, *en vez de*, *además de*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Efter disse udtryk kommer et navneord eller en infinitiv. *además* uden *de* kan stå alene. Når der efter *a pesar de* kommer en hel sætning med en kendsgerning, siger man *a pesar de que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A pesar del frío, los niños juegan en el patio.",
+       "På trods af kulden leger børnene i gården."
+      ],
+      [
+       "A pesar de que está cansado, Luis trabaja.",
+       "På trods af, at han er træt, arbejder Luis."
+      ],
+      [
+       "En vez de estudiar, Pablo juega.",
+       "I stedet for at studere leger Pablo."
+      ],
+      [
+       "Bebo té en vez de café.",
+       "Jeg drikker te i stedet for kaffe."
+      ],
+      [
+       "La casa es pequeña; además, es cara.",
+       "Huset er lille, og desuden er det dyrt."
+      ],
+      [
+       "Además de inglés, Ana habla español.",
+       "Ud over engelsk taler Ana også spansk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tid: *casi*, *no… hasta*, *alguna vez*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*no… hasta* betyder ordret »ikke … indtil«. På dansk siger vi »først« eller »ikke før«: Det sker ikke før det tidspunkt."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Son casi las diez.",
+       "Klokken er næsten ti."
+      ],
+      [
+       "La tienda no abre hasta las diez.",
+       "Butikken åbner først klokken ti."
+      ],
+      [
+       "¿Has estado alguna vez en España?",
+       "Har du nogensinde været i Spanien?"
+      ],
+      [
+       "Anoche vi una película.",
+       "I går aftes så jeg en film."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når noget var lige ved at ske, men alligevel ikke skete, siger man som regel *casi* eller *por poco* med nutid, selvom det drejer sig om fortiden: *Por poco pierdo el tren.* — Jeg var lige ved at komme for sent til toget. På dansk bruger vi fortid her."
+    }
+   ]
+  },
+  {
+   "title": "*otro*, *aún*, *tanto como*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*otro, otra* betyder »en anden, et andet« eller »en til, et til«. Man sætter ikke *un, una* foran, selvom vi siger »en anden« på dansk."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero otro café.",
+       "Jeg vil have en kop kaffe til."
+      ],
+      [
+       "¿Tienes otra idea?",
+       "Har du en anden idé?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*aún* med accenttegn betyder det samme som *todavía* — endnu, stadig. *aun* uden accenttegn betyder »selv, endda«: *aun así* — alligevel."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana aún no está en casa.",
+       "Ana er ikke hjemme endnu."
+      ],
+      [
+       "Llueve y, aun así, salimos.",
+       "Det regner, og alligevel går vi ud."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*tanto como* efter et verbum betyder »lige så meget som«: *Trabajo tanto como tú.* — Jeg arbejder lige så meget som dig. Når man nævner to personer eller to ting med *tanto… como…*, betyder det »både … og«: *Tanto Ana como Luis viven aquí.* — Både Ana og Luis bor her."
+    }
+   ]
+  },
+  {
+   "title": "Vær opmærksom",
+   "b": [
+    {
+     "t": "text",
+     "s": "*en absoluto* er en nægtelse: *¿Estás cansado? — En absoluto.* — Er du træt? — Overhovedet ikke. Det betyder ikke »absolut«."
+    },
+    {
+     "t": "text",
+     "s": "*ni siquiera* betyder »ikke engang«: *Ni siquiera saluda.* — Han hilser ikke engang."
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jeg er træt, så jeg går hjem. (med *así que*)",
+       "Estoy cansado, así que voy a casa."
+      ],
+      [
+       "Jeg vil have et æble til.",
+       "Quiero otra manzana."
+      ],
+      [
+       "Ana ankommer først klokken otte. (med *no… hasta*)",
+       "Ana no llega hasta las ocho."
+      ],
+      [
+       "I stedet for at arbejde sover han.",
+       "En vez de trabajar, duerme."
+      ],
+      [
+       "På trods af larmen sover barnet.",
+       "A pesar del ruido, el niño duerme."
+      ],
+      [
+       "Drengen spiser lige så meget som sin far.",
+       "El niño come tanto como su padre."
+      ],
+      [
+       "Vi har næsten alle bøgerne.",
+       "Tenemos casi todos los libros."
+      ],
+      [
+       "Takket være bedstemor har vi et hus.",
+       "Gracias a la abuela tenemos una casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter siderne »Fortid« og »Bindeord«"
+}
