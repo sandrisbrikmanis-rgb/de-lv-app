@@ -1,0 +1,372 @@
+{
+ "id": "pageDont",
+ "title": "Gör det inte!",
+ "subtitle": "no comas, no te sientes, no lo hagas",
+ "intro": "När man förbjuder någon något räcker det inte med ”no”: på spanska ändras också verbet.",
+ "sections": [
+  {
+   "title": "En annan form än ”gör!”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Uppmaningen *come* (ät!) kan du redan. Men ”ät inte!” heter inte *no come*, utan *no comas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Come la sopa!",
+       "Ät soppan!"
+      ],
+      [
+       "¡No comas las bayas!",
+       "Ät inte bären!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Formerna är desamma som du lär dig på sidan ”Jag vill att du …”. Man kan också minnas det så här: ta den artiga uppmaningen (lektion 7) och lägg till *-s*. *cante* → *no cantes*, *abra* → *no abras*."
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "gritar",
+       "skrika"
+      ],
+      [
+       "tocar",
+       "röra, ta på"
+      ],
+      [
+       "esperar",
+       "vänta (på)"
+      ],
+      [
+       "olvidar",
+       "glömma"
+      ],
+      [
+       "preocuparse",
+       "oroa sig"
+      ],
+      [
+       "fumar",
+       "röka"
+      ],
+      [
+       "nada",
+       "inget, ingenting"
+      ],
+      [
+       "sin",
+       "utan"
+      ],
+      [
+       "todavía",
+       "fortfarande, ännu"
+      ],
+      [
+       "por favor",
+       "tack; snälla"
+      ],
+      [
+       "triste",
+       "ledsen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hur formen bildas",
+   "b": [
+    {
+     "t": "text",
+     "s": "Verb på *-ar* har *e* i ändelsen, och verb på *-er* och *-ir* har *a*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*canta* → *no cantes*",
+       "sjung! → sjung inte!"
+      ],
+      [
+       "*come* → *no comas*",
+       "ät! → ät inte!"
+      ],
+      [
+       "*abre* → *no abras*",
+       "öppna! → öppna inte!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "På svenska är uppmaningen likadan till alla, men på spanska visar ändelsen vem man talar till:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*no cantes*, *no comas*, *no abras*",
+       "sjung inte, ät inte, öppna inte",
+       "tú — till en vän"
+      ],
+      [
+       "*no cantéis*, *no comáis*, *no abráis*",
+       "sjung inte, ät inte, öppna inte",
+       "vosotros — till flera vänner"
+      ],
+      [
+       "*no cante*, *no coma*, *no abra*",
+       "sjung inte, ät inte, öppna inte",
+       "usted — till en person, artigt"
+      ],
+      [
+       "*no canten*, *no coman*, *no abran*",
+       "sjung inte, ät inte, öppna inte",
+       "ustedes — till flera, artigt"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No cantes ahora.",
+       "Sjung inte nu! (till en vän)"
+      ],
+      [
+       "No abráis la ventana.",
+       "Öppna inte fönstret! (till vänner)"
+      ],
+      [
+       "Señora García, no abra la puerta.",
+       "Fru García, öppna inte dörren!"
+      ],
+      [
+       "No griten, por favor.",
+       "Skrik inte, tack! (artigt, till flera)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *usted* och *ustedes* är formen densamma som i en vanlig uppmaning: *abra* — *no abra*. I Mexiko säger man inte *vosotros*: även till vänner säger man *no canten*."
+    }
+   ]
+  },
+  {
+   "title": "Vanliga oregelbundna verb",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ofta får man hjälp av *yo*-formen: *hago* → *no hagas*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer (*hago*) → *no hagas*",
+       "gör inte"
+      ],
+      [
+       "decir (*digo*) → *no digas*",
+       "säg inte"
+      ],
+      [
+       "salir (*salgo*) → *no salgas*",
+       "gå inte ut"
+      ],
+      [
+       "venir (*vengo*) → *no vengas*",
+       "kom inte"
+      ],
+      [
+       "poner (*pongo*) → *no pongas*",
+       "ställ inte, lägg inte"
+      ],
+      [
+       "cerrar (*cierro*) → *no cierres*",
+       "stäng inte"
+      ],
+      [
+       "ir → *no vayas*",
+       "gå inte"
+      ],
+      [
+       "ser → *no seas*",
+       "var inte",
+       "hur någon är till sättet: *no seas perezoso*"
+      ],
+      [
+       "estar → *no estés*",
+       "var inte",
+       "hur någon känner sig: *no estés triste*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ibland ändras en bokstav för att ljudet ska förbli detsamma: *tocar* → *no toques*, *jugar* → *no juegues*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salgas sin el gorro.",
+       "Gå inte ut utan mössa!"
+      ],
+      [
+       "No digas nada.",
+       "Säg ingenting!"
+      ],
+      [
+       "No vayas al bosque de noche.",
+       "Gå inte till skogen på natten!"
+      ],
+      [
+       "No seas perezoso.",
+       "Var inte lat!"
+      ],
+      [
+       "No toques el cuchillo.",
+       "Rör inte kniven!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Var man sätter *me, te, lo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "I en vanlig uppmaning skrivs de här småorden sist, ihop med verbet. I en nekande uppmaning står de för sig, mellan *no* och verbet."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siéntate* → *no te sientes*",
+       "sätt dig! → sätt dig inte!"
+      ],
+      [
+       "*sentaos* → *no os sentéis*",
+       "sätt er! → sätt er inte! (till vänner)"
+      ],
+      [
+       "*siéntese* → *no se siente*",
+       "sätt Er! → sätt Er inte! (artigt, till en person)"
+      ],
+      [
+       "*ayúdame* → *no me ayudes*",
+       "hjälp mig! → hjälp mig inte!"
+      ],
+      [
+       "*hazlo* → *no lo hagas*",
+       "gör det! → gör det inte!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No te levantes.",
+       "Res dig inte!"
+      ],
+      [
+       "No me esperes.",
+       "Vänta inte på mig!"
+      ],
+      [
+       "No os sentéis en el suelo.",
+       "Sätt er inte på golvet! (till vänner)"
+      ],
+      [
+       "No lo abras todavía.",
+       "Öppna den inte än!"
+      ],
+      [
+       "No te preocupes.",
+       "Oroa dig inte!"
+      ],
+      [
+       "Señora García, no se preocupe.",
+       "Fru García, oroa Er inte!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om det finns två småord säger man först till vem och sedan vad: *No me lo digas.* — Säg det inte till mig!"
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "*No canta.* är ingen uppmaning. Det betyder ”han sjunger inte” eller ”hon sjunger inte”. ”Sjung inte!” heter *No cantes.*"
+    },
+    {
+     "t": "text",
+     "s": "På skyltar som vänder sig till alla använder spanskan ofta grundformen: *No tocar.* — Rör ej! *No fumar.* — Rökning förbjuden!"
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ät inte nu! (till en vän)",
+       "No comas ahora."
+      ],
+      [
+       "Öppna inte fönstret! (till en vän)",
+       "No abras la ventana."
+      ],
+      [
+       "Tala inte! (till vänner)",
+       "No habléis."
+      ],
+      [
+       "Sätt dig inte på bordet!",
+       "No te sientes en la mesa."
+      ],
+      [
+       "Skrik inte! (till en vän)",
+       "No grites."
+      ],
+      [
+       "Gör det inte! (till en vän)",
+       "No lo hagas."
+      ],
+      [
+       "Fru García, kom inte i dag!",
+       "Señora García, no venga hoy."
+      ],
+      [
+       "Glöm inte nycklarna! (till en vän)",
+       "No olvides las llaves."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter sidan ”Jag vill att du …”"
+}

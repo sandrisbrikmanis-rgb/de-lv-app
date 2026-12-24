@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Vad som händer just nu",
+ "subtitle": "estoy cantando",
+ "intro": "På svenska kan ”jag sjunger” betyda både ”just nu” och ”i allmänhet”. Spanskan har en särskild form för det som pågår i det här ögonblicket.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — jag sjunger just nu",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + formen på *-ndo* visar att handlingen är mitt uppe i sitt förlopp: den har börjat men inte slutat, ungefär som svenskans ”håller på att”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "Vad gör du (just nu)?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Jag skriver ett brev."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "Barnen leker i trädgården."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "nu"
+      ],
+      [
+       "ahora mismo",
+       "just nu"
+      ],
+      [
+       "todavía",
+       "fortfarande, ännu"
+      ],
+      [
+       "el bebé",
+       "bebisen"
+      ],
+      [
+       "las gafas",
+       "glasögonen"
+      ],
+      [
+       "la cena",
+       "middagen, kvällsmaten"
+      ],
+      [
+       "dormir",
+       "sova"
+      ],
+      [
+       "llorar",
+       "gråta"
+      ],
+      [
+       "llover",
+       "regna"
+      ],
+      [
+       "cocinar",
+       "laga mat"
+      ],
+      [
+       "buscar",
+       "leta efter, söka"
+      ],
+      [
+       "esperar",
+       "vänta (på)"
+      ],
+      [
+       "mis",
+       "mina"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hur bildas formen?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ta *estar* i presens och lägg till ett ord till: *-ar* → *-ando*, *-er* och *-ir* → *-iendo*. Det andra ordet ändras varken efter person eller genus."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I några ord byts vokalen: e → i, o → u. Om *-iendo* skulle hamna efter en vokal skriver man *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "sover"
+      ],
+      [
+       "decir → *diciendo*",
+       "säger"
+      ],
+      [
+       "venir → *viniendo*",
+       "kommer"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "följer"
+      ],
+      [
+       "leer → *leyendo*",
+       "läser"
+      ],
+      [
+       "oír → *oyendo*",
+       "hör"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "Bebisen sover."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Vad läser du?"
+      ],
+      [
+       "Está lloviendo.",
+       "Det regnar."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ana arbetar inte just nu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* står före *estar*. Orden *me, te, lo, se* sätts före *estar* eller hängs på i slutet, och då skriver man accent: *Lo estoy buscando* eller *Estoy buscándolo* — jag letar efter den."
+    }
+   ]
+  },
+  {
+   "title": "*canta* eller *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Luis arbetar i en skola. (i allmänhet, det är hans arbete)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Luis arbetar. (just nu)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "Elena sjunger väldigt bra. (i allmänhet)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Elena sjunger i köket. (just nu)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Också vanligt presens kan användas om det här ögonblicket: *¿Qué haces?* — Vad gör du? Formen på *-ndo* betonar att det är just nu."
+    }
+   ]
+  },
+  {
+   "title": "Fortfarande göra: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*seguir* känner du som ”följa”. Tillsammans med *-ndo* betyder det ”fortsätta att göra, fortfarande göra”. *continuar* används på samma sätt."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "Barnet gråter fortfarande."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Jag bor fortfarande i Riga."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "Bebisen sover fortfarande."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "”Sitta” och ”stå” uttrycks inte med *-ndo*-formen på spanska: *está sentado* — han sitter, *está de pie* — han står."
+    },
+    {
+     "t": "text",
+     "s": "Med *ser, estar, tener, querer* och *poder* säger man oftast i vanligt presens vad som gäller just nu: *Ahora tengo tiempo.* — Nu har jag tid. Samma sak med *ir* och *venir*: *¿Adónde vas?* — Vart går du?"
+    },
+    {
+     "t": "text",
+     "s": "Den här formen används inte om framtidsplaner, även om man gör så på engelska. ”I morgon arbetar jag” heter *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Farfar sover just nu.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Vi lagar middag. (just nu)",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "Vem talar du med? (just nu)",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "María läser en bok. (just nu)",
+       "María está leyendo un libro."
+      ],
+      [
+       "Jag letar efter mina glasögon. (just nu)",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Det regnar fortfarande. (med *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "De sitter i trädgården.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Jag väntar på dig. (just nu)",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 19"
+}

@@ -1,0 +1,385 @@
+{
+ "id": "pageDoubt",
+ "title": "Tvivel, önskan, känslor, ”även om”",
+ "subtitle": "dudo que venga, ojalá venga, aunque llueva",
+ "intro": "När man tvivlar, önskar sig något eller säger vad man känner byter verbet ofta form på spanska.",
+ "sections": [
+  {
+   "title": "Fakta eller inte?",
+   "b": [
+    {
+     "t": "text",
+     "s": "När man säger något som ett faktum använder man den vanliga formen: *viene*. När man tvivlar, önskar eller säger vad man känner inför det använder man konjunktiv (*subjuntivo*): *venga*. Hur den bildas lär du dig på sidan ”Jag vill att du …”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que Pablo viene hoy.",
+       "Jag tror att Pablo kommer i dag."
+      ],
+      [
+       "No creo que Pablo venga hoy.",
+       "Jag tror inte att Pablo kommer i dag."
+      ],
+      [
+       "Siento que Pablo no venga hoy.",
+       "Det är tråkigt att Pablo inte kommer i dag."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*venga* kan gälla både nu och framtiden, precis som svenskans ”kommer”. Man behöver alltså ingen särskild framtidsform: *venga* passar i båda fallen."
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dudar",
+       "tvivla"
+      ],
+      [
+       "creer",
+       "tro"
+      ],
+      [
+       "sentir → *siento*",
+       "känna; beklaga"
+      ],
+      [
+       "alegrarse de",
+       "vara glad över, glädja sig åt"
+      ],
+      [
+       "tener miedo de",
+       "vara rädd för"
+      ],
+      [
+       "seguro, segura",
+       "säker"
+      ],
+      [
+       "es verdad",
+       "det är sant"
+      ],
+      [
+       "posible",
+       "möjlig"
+      ],
+      [
+       "quizás, tal vez",
+       "kanske"
+      ],
+      [
+       "a lo mejor",
+       "kanske"
+      ],
+      [
+       "ojalá",
+       "måtte, hoppas"
+      ],
+      [
+       "aunque",
+       "trots att; även om"
+      ],
+      [
+       "llover → *llueve*, *llueva*",
+       "regna"
+      ],
+      [
+       "hace buen tiempo",
+       "det är fint väder"
+      ],
+      [
+       "mañana",
+       "i morgon"
+      ],
+      [
+       "la tienda",
+       "affären"
+      ],
+      [
+       "cansado, cansada",
+       "trött"
+      ],
+      [
+       "siempre",
+       "alltid"
+      ],
+      [
+       "abierto, abierta",
+       "öppen"
+      ],
+      [
+       "su",
+       "hans, hennes; sin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tvivel: *dudo que*, *no creo que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dudo que*",
+       "jag tvivlar på att"
+      ],
+      [
+       "*no creo que*",
+       "jag tror inte att"
+      ],
+      [
+       "*es posible que*",
+       "det är möjligt att"
+      ],
+      [
+       "*no es verdad que*",
+       "det är inte sant att"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dudo que la tienda esté abierta.",
+       "Jag tvivlar på att affären är öppen."
+      ],
+      [
+       "No creo que llueva mañana.",
+       "Jag tror inte att det regnar i morgon."
+      ],
+      [
+       "Es posible que el abuelo esté enfermo.",
+       "Det är möjligt att farfar är sjuk."
+      ],
+      [
+       "No es verdad que Ana viva en Sevilla.",
+       "Det är inte sant att Ana bor i Sevilla."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "När man är säker behåller man den vanliga formen. Så är det efter *creo que*, *es verdad que*, *estoy seguro de que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que el abuelo está enfermo.",
+       "Jag tror att farfar är sjuk."
+      ],
+      [
+       "Estoy seguro de que Ana vive en Madrid.",
+       "Jag är säker på att Ana bor i Madrid. (en kvinna säger *segura*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Efter *quizás* och *tal vez* går båda formerna bra; med konjunktiv låter det lite osäkrare. Efter *a lo mejor* använder man den vanliga formen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quizás venga Elena.",
+       "Kanske kommer Elena."
+      ],
+      [
+       "A lo mejor viene Elena.",
+       "Kanske kommer Elena."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Önskan: *ojalá*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*ojalá* betyder ”måtte” eller ”hoppas (att)”. Efter det använder man konjunktiv. Ordet *que* kan sättas ut eller utelämnas: *ojalá venga* och *ojalá que venga* betyder samma sak."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga buen tiempo mañana!",
+       "Måtte det bli fint väder i morgon!"
+      ],
+      [
+       "¡Ojalá encuentres la llave!",
+       "Måtte du hitta nyckeln!"
+      ],
+      [
+       "Ojalá la abuela esté mejor.",
+       "Hoppas att farmor mår bättre."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Känslor: *siento que*, *me alegro de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Här använder man konjunktiv även om sådant som verkligen händer. Det viktiga är inte själva faktumet, utan vad man känner inför det."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siento que*",
+       "det är tråkigt att, jag beklagar att"
+      ],
+      [
+       "*me alegro de que*",
+       "jag är glad att"
+      ],
+      [
+       "*me gusta que*",
+       "jag tycker om att"
+      ],
+      [
+       "*tengo miedo de que*",
+       "jag är rädd att"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Siento que estés enfermo.",
+       "Det är tråkigt att du är sjuk."
+      ],
+      [
+       "Me alegro de que estéis aquí.",
+       "Jag är glad att ni är här."
+      ],
+      [
+       "Me gusta que me escribas cartas.",
+       "Jag tycker om att du skriver brev till mig."
+      ],
+      [
+       "Tengo miedo de que el perro salga a la calle.",
+       "Jag är rädd att hunden går ut på gatan."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om båda delarna gäller samma person räcker det oftast med grundform utan *que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me alegro de estar aquí.",
+       "Jag är glad över att vara här."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*aunque*: ”trots att” och ”även om”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Med den vanliga formen betyder *aunque* ”trots att”: det är ett faktum. Med konjunktiv betyder det oftast ”även om”: man vet inte om det är så eller blir så."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque llueve, voy a la playa.",
+       "Trots att det regnar går jag till stranden."
+      ],
+      [
+       "Aunque mañana llueva, voy a la playa.",
+       "Även om det regnar i morgon går jag till stranden."
+      ],
+      [
+       "Aunque está cansado, Luis trabaja.",
+       "Trots att Luis är trött arbetar han."
+      ],
+      [
+       "Aunque esté cansado, Luis siempre ayuda a su madre.",
+       "Även om Luis är trött hjälper han alltid sin mamma."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "På svenska är verbet likadant i ”jag tror att han kommer” och ”jag tror inte att han kommer”. På spanska ändras formen: *creo que viene*, men *no creo que venga*."
+    },
+    {
+     "t": "text",
+     "s": "*siento que* kan också betyda ”jag känner att”. Då använder man den vanliga formen: *Siento que estás cansado.* — Jag känner att du är trött. Med *estés* skulle det betyda ”det är tråkigt att du är trött”."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jag tvivlar på att Pablo är hemma.",
+       "Dudo que Pablo esté en casa."
+      ],
+      [
+       "Jag tror inte att det är sant.",
+       "No creo que sea verdad."
+      ],
+      [
+       "Jag tror att det är sant.",
+       "Creo que es verdad."
+      ],
+      [
+       "Måtte det inte regna i morgon!",
+       "¡Ojalá no llueva mañana!"
+      ],
+      [
+       "Det är tråkigt att du inte kan komma. (jag beklagar)",
+       "Siento que no puedas venir."
+      ],
+      [
+       "Jag är glad att du mår bra.",
+       "Me alegro de que estés bien."
+      ],
+      [
+       "Det är möjligt att María arbetar i dag.",
+       "Es posible que María trabaje hoy."
+      ],
+      [
+       "Även om det regnar går vi till skogen. (med presens)",
+       "Aunque llueva, vamos al bosque."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter sidan ”Jag vill att du …”"
+}

@@ -1,0 +1,343 @@
+{
+ "id": "pageWhenSoThat",
+ "title": "När, för att, innan",
+ "subtitle": "cuando, para que, antes de que",
+ "intro": "Konjunktiv används också efter ”när” om det gäller framtiden, och efter ”för att” och ”innan” om någon annan gör den andra handlingen.",
+ "sections": [
+  {
+   "title": "Kort översikt",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cuando*",
+       "när",
+       "konjunktiv om det ännu inte har hänt"
+      ],
+      [
+       "*para que*",
+       "för att",
+       "konjunktiv"
+      ],
+      [
+       "*antes de que*",
+       "innan",
+       "konjunktiv"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando llegues a casa, llámame.",
+       "Ring mig när du kommer hem."
+      ],
+      [
+       "Hablo despacio para que me entiendas.",
+       "Jag talar långsamt för att du ska förstå mig."
+      ],
+      [
+       "Vamos a casa antes de que llueva.",
+       "Nu går vi hem innan det börjar regna."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cuando",
+       "när"
+      ],
+      [
+       "para que",
+       "för att"
+      ],
+      [
+       "antes de",
+       "före, innan"
+      ],
+      [
+       "hasta que",
+       "tills"
+      ],
+      [
+       "en cuanto",
+       "så fort"
+      ],
+      [
+       "el tiempo",
+       "tiden"
+      ],
+      [
+       "llámame",
+       "ring mig"
+      ],
+      [
+       "entender",
+       "förstå"
+      ],
+      [
+       "llover",
+       "regna"
+      ],
+      [
+       "lavarse",
+       "tvätta sig"
+      ],
+      [
+       "esperar",
+       "vänta (på)"
+      ],
+      [
+       "encender la lámpara",
+       "tända lampan"
+      ],
+      [
+       "mañana",
+       "i morgon"
+      ],
+      [
+       "empezar",
+       "börja"
+      ],
+      [
+       "terminar",
+       "avsluta, bli klar"
+      ],
+      [
+       "vámonos",
+       "nu går vi"
+      ],
+      [
+       "escríbeme",
+       "skriv till mig"
+      ],
+      [
+       "la música",
+       "musiken"
+      ],
+      [
+       "ir a dormir",
+       "gå och lägga sig"
+      ],
+      [
+       "oír → oiga",
+       "höra"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Former du behöver",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*llegar*",
+      "*volver*",
+      "*poder*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "tú",
+       "llegues",
+       "vuelvas",
+       "puedas"
+      ],
+      [
+       "él / ella",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "nosotros",
+       "lleguemos",
+       "volvamos",
+       "podamos"
+      ],
+      [
+       "vosotros",
+       "lleguéis",
+       "volváis",
+       "podáis"
+      ],
+      [
+       "ellos / ellas",
+       "lleguen",
+       "vuelvan",
+       "puedan"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "De andra formerna finns på sidan ”Jag vill att du …”."
+    }
+   ]
+  },
+  {
+   "title": "*cuando* — när",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om något händer i vanliga fall eller varje gång använder man vanligt presens efter *cuando*. Om det ännu inte har hänt använder man konjunktiv. På svenska står presens i båda fallen: ”när jag kommer hem”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando tengo tiempo, leo.",
+       "När jag har tid läser jag."
+      ],
+      [
+       "Cuando tenga tiempo, te ayudo.",
+       "När jag får tid hjälper jag dig."
+      ],
+      [
+       "Cuando vuelva Pablo, comemos.",
+       "När Pablo kommer tillbaka äter vi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "På samma sätt används *en cuanto* (så fort) och *hasta que* (tills)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En cuanto llegue Ana, empezamos.",
+       "Så fort Ana kommer börjar vi."
+      ],
+      [
+       "Espera aquí hasta que vuelva.",
+       "Vänta här tills jag kommer tillbaka."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Frågeordet *¿cuándo?* har accent, och efter det används inte den här formen: *¿Cuándo vienes?* — När kommer du?"
+    }
+   ]
+  },
+  {
+   "title": "*para que* — för att",
+   "b": [
+    {
+     "t": "text",
+     "s": "En person gör något för att en annan ska kunna göra något. Om samma person gör båda sakerna räcker det med *para* + grundform."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Enciendo la lámpara para que puedas leer.",
+       "Jag tänder lampan för att du ska kunna läsa."
+      ],
+      [
+       "Enciendo la lámpara para leer.",
+       "Jag tänder lampan för att läsa."
+      ],
+      [
+       "Abro la puerta para que salga el gato.",
+       "Jag öppnar dörren för att katten ska kunna gå ut."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*antes de que* — innan",
+   "b": [
+    {
+     "t": "text",
+     "s": "Också här: någon annan gör det — *antes de que* + konjunktiv, samma person gör det — *antes de* + grundform."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cierra la ventana antes de que entre el gato.",
+       "Stäng fönstret innan katten kommer in."
+      ],
+      [
+       "Limpiamos la cocina antes de que vuelva mamá.",
+       "Vi städar köket innan mamma kommer tillbaka."
+      ],
+      [
+       "Me lavo las manos antes de comer.",
+       "Jag tvättar händerna innan jag äter."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "*cuando* och *si* skiljer sig åt: efter *si* (om) står vanligt presens kvar. *Si tengo tiempo, te ayudo.* — Om jag har tid hjälper jag dig. *Cuando tenga tiempo, te ayudo.* — När jag får tid hjälper jag dig."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "När du är hemma, skriv till mig.",
+       "Cuando estés en casa, escríbeme."
+      ],
+      [
+       "När jag är hemma lyssnar jag på musik.",
+       "Cuando estoy en casa, escucho música."
+      ],
+      [
+       "Jag ger dig den här boken för att du ska studera.",
+       "Te doy este libro para que estudies."
+      ],
+      [
+       "Nu går vi, innan läraren kommer.",
+       "Vámonos antes de que llegue el profesor."
+      ],
+      [
+       "Så fort jag är klar ringer jag dig.",
+       "En cuanto termine, te llamo."
+      ],
+      [
+       "Farmor talar högt för att farfar ska höra henne.",
+       "La abuela habla en voz alta para que el abuelo la oiga."
+      ],
+      [
+       "Jag stänger dörren innan jag går och lägger mig.",
+       "Cierro la puerta antes de ir a dormir."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter sidan ”Jag vill att du …”"
+}

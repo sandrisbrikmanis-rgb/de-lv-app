@@ -1,0 +1,419 @@
+{
+ "id": "pageInfinitive",
+ "title": "Verb + grundform",
+ "subtitle": "acabar de, empezar a, soler",
+ "intro": "Du kan redan säga *tengo que estudiar* och *quiero comer*. På samma sätt kan man säga: jag har precis ätit, jag börjar arbeta, jag kan simma.",
+ "sections": [
+  {
+   "title": "Kort översikt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Det andra verbet står kvar i grundform. Det första böjs efter person, men *hay que*, *para* och *sin* ändras inte."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*acabar de*",
+       "precis ha (gjort)"
+      ],
+      [
+       "*empezar a*",
+       "börja"
+      ],
+      [
+       "*dejar de*",
+       "sluta"
+      ],
+      [
+       "*soler*",
+       "bruka"
+      ],
+      [
+       "*hay que*",
+       "man måste"
+      ],
+      [
+       "*saber*",
+       "kunna (ha lärt sig)"
+      ],
+      [
+       "*para*",
+       "för att"
+      ],
+      [
+       "*sin*",
+       "utan att"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Acabo de comer.",
+       "Jag har precis ätit."
+      ],
+      [
+       "Empiezo a trabajar mañana.",
+       "I morgon börjar jag arbeta."
+      ],
+      [
+       "¿Sabes nadar?",
+       "Kan du simma?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "acabar",
+       "avsluta, göra slut på"
+      ],
+      [
+       "empezar",
+       "börja"
+      ],
+      [
+       "soler",
+       "bruka"
+      ],
+      [
+       "saber",
+       "veta, kunna"
+      ],
+      [
+       "nadar",
+       "simma"
+      ],
+      [
+       "tocar el piano",
+       "spela piano"
+      ],
+      [
+       "llorar",
+       "gråta"
+      ],
+      [
+       "gritar",
+       "skrika"
+      ],
+      [
+       "mañana",
+       "i morgon"
+      ],
+      [
+       "por la mañana",
+       "på morgonen"
+      ],
+      [
+       "en verano",
+       "på sommaren"
+      ],
+      [
+       "todo el día",
+       "hela dagen"
+      ],
+      [
+       "temprano",
+       "tidigt"
+      ],
+      [
+       "cuando",
+       "när"
+      ],
+      [
+       "el bebé",
+       "bebisen"
+      ],
+      [
+       "irse",
+       "gå sin väg"
+      ],
+      [
+       "nada",
+       "inget, ingenting"
+      ],
+      [
+       "para",
+       "för att"
+      ],
+      [
+       "sin",
+       "utan"
+      ],
+      [
+       "llegar",
+       "komma fram, anlända"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Former",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*empezar*",
+      "*soler*",
+      "*saber*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "empiezo",
+       "suelo",
+       "sé"
+      ],
+      [
+       "tú",
+       "empiezas",
+       "sueles",
+       "sabes"
+      ],
+      [
+       "él / ella",
+       "empieza",
+       "suele",
+       "sabe"
+      ],
+      [
+       "nosotros",
+       "empezamos",
+       "solemos",
+       "sabemos"
+      ],
+      [
+       "vosotros",
+       "empezáis",
+       "soléis",
+       "sabéis"
+      ],
+      [
+       "ellos / ellas",
+       "empiezan",
+       "suelen",
+       "saben"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*acabar* och *dejar* böjs som *cantar*. *hay que* ändras inte."
+    }
+   ]
+  },
+  {
+   "title": "*acabar de*, *empezar a*, *dejar de*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*acabar de* visar att något hände för en stund sedan. På svenska säger man ”har precis gjort”, men på spanska står *acabar* i presens."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo acaba de salir.",
+       "Pablo har precis gått ut."
+      ],
+      [
+       "Acabamos de limpiar la cocina.",
+       "Vi har precis städat köket."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Glöm inte de små orden *a* och *de*: *empezar a*, *dejar de*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a llorar.",
+       "Barnet börjar gråta."
+      ],
+      [
+       "¿Cuándo empiezas a estudiar?",
+       "När börjar du studera?"
+      ],
+      [
+       "¡Deja de gritar!",
+       "Sluta skrika!"
+      ],
+      [
+       "El bebé deja de llorar cuando viene mamá.",
+       "Bebisen slutar gråta när mamma kommer."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Utan *de* betyder *dejar* oftast ”lägga ner” eller ”lämna”: *Dejo el libro en la mesa.* — Jag lägger boken på bordet. Med grundform utan *de* betyder det ”låta”."
+    }
+   ]
+  },
+  {
+   "title": "*soler* och *hay que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*soler* — det man brukar göra. Det motsvarar svenskans ”bruka” och följs direkt av grundformen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En verano solemos ir al lago.",
+       "På sommaren brukar vi gå till sjön."
+      ],
+      [
+       "¿Qué sueles comer por la mañana?",
+       "Vad brukar du äta på morgonen?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*hay que* — man måste, men det sägs inte vem. Säger man vem som ska göra det använder man *tener que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hay que comprar pan.",
+       "Man måste köpa bröd."
+      ],
+      [
+       "Tengo que comprar pan.",
+       "Jag måste köpa bröd."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no tener que* betyder ”inte behöva”, inte ”inte få”: *No tienes que venir.* — Du behöver inte komma. ”Du får inte” heter *no puedes* eller *no debes*."
+    }
+   ]
+  },
+  {
+   "title": "*saber* eller *poder*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Svenskans ”kan” motsvarar två verb. *saber* — jag har lärt mig och kan. *poder* — jag har möjlighet just nu eller jag får."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar, pero hoy no puedo.",
+       "Jag kan simma, men i dag kan jag inte."
+      ],
+      [
+       "La abuela sabe hacer pan.",
+       "Farmor kan baka bröd."
+      ],
+      [
+       "¿Puedo abrir la ventana?",
+       "Får jag öppna fönstret?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* och *sin* + grundform",
+   "b": [
+    {
+     "t": "text",
+     "s": "*para* + grundform — för att göra något. *sin* + grundform — utan att göra något."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo las tijeras para cortar el papel.",
+       "Jag tar saxen för att klippa papperet."
+      ],
+      [
+       "Ana sale sin cerrar la puerta.",
+       "Ana går ut utan att stänga dörren."
+      ],
+      [
+       "Luis trabaja todo el día sin comer.",
+       "Luis arbetar hela dagen utan att äta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Så säger man när samma person gör båda sakerna. ”För att du ska …” heter *para que*; det handlar sidan ”När, för att, innan” om."
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "*me, te, lo* … kan hängas på grundformen eller stå före det första verbet: *Acabo de verlo.* = *Lo acabo de ver.* — Jag har precis sett honom. Med *hay que* står de bara i slutet: *Hay que hacerlo.* — Det måste göras."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vi har precis kommit fram.",
+       "Acabamos de llegar."
+      ],
+      [
+       "Sluta leka och kom och ät! (till ett barn)",
+       "¡Deja de jugar y ven a comer!"
+      ],
+      [
+       "María börjar sjunga.",
+       "María empieza a cantar."
+      ],
+      [
+       "Farfar brukar gå upp väldigt tidigt.",
+       "El abuelo suele levantarse muy temprano."
+      ],
+      [
+       "Man måste stänga fönstret.",
+       "Hay que cerrar la ventana."
+      ],
+      [
+       "Min syster kan spela piano. (har lärt sig)",
+       "Mi hermana sabe tocar el piano."
+      ],
+      [
+       "Jag studerar för att komma framåt.",
+       "Estudio para avanzar."
+      ],
+      [
+       "Han går sin väg utan att säga något.",
+       "Se va sin decir nada."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 21"
+}

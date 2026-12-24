@@ -1,0 +1,381 @@
+{
+ "id": "pageReflexive",
+ "title": "Verb med och utan se",
+ "subtitle": "levantar — levantarse, ir — irse",
+ "intro": "På svenska säger man ”tvätta” och ”tvätta sig”. Spanskan gör på liknande sätt med ett litet ord, och ibland ändras också betydelsen.",
+ "sections": [
+  {
+   "title": "Någon annan eller sig själv?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Utan *se* gör man något med en annan person eller sak. Med *se* gäller handlingen en själv."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Levanto la silla.",
+       "Jag lyfter stolen."
+      ],
+      [
+       "Me levanto.",
+       "Jag reser mig."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Det lilla ordet ändras efter person: *me, te, se, nos, os, se* (lektion 8). I ordboken står det *levantarse*, men i en mening säger man *me levanto, te levantas*."
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "despertar → *despierto*",
+       "väcka"
+      ],
+      [
+       "acostar → *acuesto*",
+       "lägga (ett barn)"
+      ],
+      [
+       "lavar",
+       "tvätta"
+      ],
+      [
+       "vestir → *visto*",
+       "klä på"
+      ],
+      [
+       "dormir → *duermo*",
+       "sova"
+      ],
+      [
+       "parecer",
+       "verka, se ut"
+      ],
+      [
+       "el café",
+       "kaféet (även kaffet)"
+      ],
+      [
+       "cansado, cansada",
+       "trött"
+      ],
+      [
+       "temprano",
+       "tidigt"
+      ],
+      [
+       "tarde",
+       "sent"
+      ],
+      [
+       "siempre",
+       "alltid"
+      ],
+      [
+       "su",
+       "hans, hennes; sin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lyfta — resa sig",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*levantar* — *levantarse*",
+       "lyfta — resa sig, stiga upp"
+      ],
+      [
+       "*sentar* — *sentarse*",
+       "sätta — sätta sig"
+      ],
+      [
+       "*despertar* — *despertarse*",
+       "väcka — vakna"
+      ],
+      [
+       "*acostar* — *acostarse*",
+       "lägga — lägga sig"
+      ],
+      [
+       "*lavar* — *lavarse*",
+       "tvätta — tvätta sig"
+      ],
+      [
+       "*vestir* — *vestirse*",
+       "klä på — klä på sig"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre despierta a los niños.",
+       "Mamman väcker barnen."
+      ],
+      [
+       "Los niños se despiertan.",
+       "Barnen vaknar."
+      ],
+      [
+       "Acostamos a la niña.",
+       "Vi lägger flickan."
+      ],
+      [
+       "Nos acostamos tarde.",
+       "Vi lägger oss sent."
+      ],
+      [
+       "Lavo el coche.",
+       "Jag tvättar bilen."
+      ],
+      [
+       "Me lavo las manos.",
+       "Jag tvättar händerna."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *se* kan man också säga att något händer med en sak liksom av sig själv:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana abre la puerta.",
+       "Ana öppnar dörren."
+      ],
+      [
+       "La puerta se abre.",
+       "Dörren öppnas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "En annan betydelse",
+   "b": [
+    {
+     "t": "text",
+     "s": "De här paren lär man sig bäst ett i taget: med *se* blir betydelsen en annan."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llamar* — *llamarse*",
+       "ropa, ringa — heta"
+      ],
+      [
+       "*ir* — *irse*",
+       "gå — gå sin väg"
+      ],
+      [
+       "*dormir* — *dormirse*",
+       "sova — somna"
+      ],
+      [
+       "*poner* — *ponerse*",
+       "ställa, lägga — ta på sig"
+      ],
+      [
+       "*quedar con* — *quedarse*",
+       "stämma träff med — stanna kvar"
+      ],
+      [
+       "*parecer* — *parecerse a*",
+       "se ut, verka — likna"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*irse*",
+      "*dormirse*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "me voy",
+       "me duermo"
+      ],
+      [
+       "tú",
+       "te vas",
+       "te duermes"
+      ],
+      [
+       "él / ella",
+       "se va",
+       "se duerme"
+      ],
+      [
+       "nosotros",
+       "nos vamos",
+       "nos dormimos"
+      ],
+      [
+       "vosotros",
+       "os vais",
+       "os dormís"
+      ],
+      [
+       "ellos / ellas",
+       "se van",
+       "se duermen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llamo a mi hermana.",
+       "Jag ringer min syster."
+      ],
+      [
+       "Mi hermana se llama Elena.",
+       "Min syster heter Elena."
+      ],
+      [
+       "Voy a la escuela.",
+       "Jag går till skolan."
+      ],
+      [
+       "Ya es tarde, me voy.",
+       "Det är redan sent, jag går nu."
+      ],
+      [
+       "El abuelo duerme.",
+       "Farfar sover."
+      ],
+      [
+       "El abuelo se duerme en el sofá.",
+       "Farfar somnar i soffan."
+      ],
+      [
+       "Pongo el gorro en la mesa.",
+       "Jag lägger mössan på bordet."
+      ],
+      [
+       "Me pongo el gorro.",
+       "Jag tar på mig mössan."
+      ],
+      [
+       "Hoy quedo con Pablo en el café.",
+       "I dag ska jag träffa Pablo på kaféet."
+      ],
+      [
+       "Hoy me quedo en casa.",
+       "I dag stannar jag hemma."
+      ],
+      [
+       "Luis parece cansado.",
+       "Luis ser trött ut."
+      ],
+      [
+       "Luis se parece a su padre.",
+       "Luis liknar sin pappa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*comer* och *comerse*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tillsammans med *comer* och *beber* visar *se* att man äter eller dricker upp allt. Det används när man säger vad eller hur mycket."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo come pan.",
+       "Pablo äter bröd."
+      ],
+      [
+       "Pablo se come todo el pan.",
+       "Pablo äter upp allt brödet."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "Svenskans ”sig” och spanskans *se* följs inte alltid åt. Utan *se* är till exempel *aprender* (lära sig). Tvärtom har *quedarse* (stanna kvar), *dormirse* (somna) och *despertarse* (vakna) *se*, fast det inte finns något ”sig” på svenska."
+    },
+    {
+     "t": "text",
+     "s": "Också efter en grundform ändras det lilla ordet efter person: *Quiero irme.* — Jag vill gå härifrån. *Tienes que levantarte.* — Du måste stiga upp."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jag vaknar tidigt.",
+       "Me despierto temprano."
+      ],
+      [
+       "Pappan väcker Elena.",
+       "El padre despierta a Elena."
+      ],
+      [
+       "Vad heter du?",
+       "¿Cómo te llamas?"
+      ],
+      [
+       "Vi går nu. (härifrån)",
+       "Nos vamos."
+      ],
+      [
+       "Barnet somnar.",
+       "El niño se duerme."
+      ],
+      [
+       "Stannar du hemma i dag?",
+       "¿Te quedas hoy en casa?"
+      ],
+      [
+       "Ana tvättar hunden.",
+       "Ana lava al perro."
+      ],
+      [
+       "Han sätter sig alltid vid fönstret.",
+       "Siempre se sienta junto a la ventana."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 21"
+}

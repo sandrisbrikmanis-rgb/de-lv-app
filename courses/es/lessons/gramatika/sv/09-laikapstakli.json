@@ -1,0 +1,389 @@
+{
+ "id": "pageWeather",
+ "title": "Väder, hunger",
+ "subtitle": "hace frío, llueve, tengo hambre",
+ "intro": "På svenska säger man ”det är kallt” och ”jag är hungrig”. Spanskan använder inte ”vara” här, utan *hace* (gör) och *tengo* (jag har).",
+ "sections": [
+  {
+   "title": "Tre sätt att säga det",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "det är kallt",
+       "*hace* + substantiv: hur vädret är"
+      ],
+      [
+       "*llueve*",
+       "det regnar",
+       "det räcker med ett ord"
+      ],
+      [
+       "*tengo hambre*",
+       "jag är hungrig",
+       "*tener* + substantiv: hur en människa känner sig"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy hace frío.",
+       "I dag är det kallt."
+      ],
+      [
+       "Llueve mucho.",
+       "Det regnar mycket."
+      ],
+      [
+       "Tengo hambre.",
+       "Jag är hungrig."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el frío",
+       "kylan"
+      ],
+      [
+       "el calor",
+       "värmen"
+      ],
+      [
+       "el sol",
+       "solen"
+      ],
+      [
+       "el viento",
+       "vinden"
+      ],
+      [
+       "el tiempo",
+       "tiden"
+      ],
+      [
+       "la niebla",
+       "dimman"
+      ],
+      [
+       "llover",
+       "regna",
+       "*llueve* — det regnar"
+      ],
+      [
+       "nevar",
+       "snöa",
+       "*nieva* — det snöar"
+      ],
+      [
+       "el invierno",
+       "vintern"
+      ],
+      [
+       "la nube",
+       "molnet"
+      ],
+      [
+       "el hambre",
+       "hungern (feminint ord)"
+      ],
+      [
+       "la sed",
+       "törsten"
+      ],
+      [
+       "el sueño",
+       "sömnen, sömnigheten"
+      ],
+      [
+       "el miedo",
+       "rädslan"
+      ],
+      [
+       "la prisa",
+       "brådskan"
+      ],
+      [
+       "la razón",
+       "skälet; rätt (i ”ha rätt”)"
+      ],
+      [
+       "frío, fría",
+       "kall"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hace* — hur vädret är",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "det är kallt"
+      ],
+      [
+       "*hace calor*",
+       "det är varmt"
+      ],
+      [
+       "*hace sol*",
+       "solen skiner"
+      ],
+      [
+       "*hace viento*",
+       "det blåser"
+      ],
+      [
+       "*hace buen tiempo*",
+       "det är fint väder"
+      ],
+      [
+       "*hace mal tiempo*",
+       "det är dåligt väder"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Formen *hace* ändras inte här. *bueno* och *malo* förlorar -o före *tiempo*: *buen tiempo*, *mal tiempo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué tiempo hace?",
+       "Hur är vädret?"
+      ],
+      [
+       "En verano hace mucho calor.",
+       "På sommaren är det väldigt varmt."
+      ],
+      [
+       "Hoy hace sol, pero también hace viento.",
+       "I dag skiner solen, men det blåser också."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llueve*, *nieva*, *hay niebla*",
+   "b": [
+    {
+     "t": "text",
+     "s": "”Regna” heter *llover* och ”snöa” heter *nevar*. Om vädret använder man bara en form, och ”det” sätts inte ut: *llueve* (det regnar), *nieva* (det snöar). Om dimma och moln säger man *hay*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llueve y los niños están en casa.",
+       "Det regnar och barnen är hemma."
+      ],
+      [
+       "En enero nieva mucho.",
+       "I januari snöar det mycket."
+      ],
+      [
+       "Hay niebla en el bosque.",
+       "Det är dimma i skogen."
+      ],
+      [
+       "Hoy hay muchas nubes.",
+       "I dag är det många moln."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*tengo hambre* — jag är hungrig",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*tener hambre*",
+       "vara hungrig"
+      ],
+      [
+       "*tener sed*",
+       "vara törstig"
+      ],
+      [
+       "*tener sueño*",
+       "vara sömnig"
+      ],
+      [
+       "*tener frío*",
+       "frysa"
+      ],
+      [
+       "*tener calor*",
+       "vara varm, tycka att det är varmt"
+      ],
+      [
+       "*tener miedo*",
+       "vara rädd"
+      ],
+      [
+       "*tener prisa*",
+       "ha bråttom"
+      ],
+      [
+       "*tener razón*",
+       "ha rätt"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Böj bara *tener*: *tengo, tienes, tiene* … Ordet efter ändras inte: en man, en kvinna och flera personer säger likadant."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños tienen hambre.",
+       "Barnen är hungriga."
+      ],
+      [
+       "¿Tienes sed?",
+       "Är du törstig?"
+      ],
+      [
+       "María tiene frío.",
+       "María fryser."
+      ],
+      [
+       "Tenemos prisa.",
+       "Vi har bråttom."
+      ],
+      [
+       "Elena tiene razón.",
+       "Elena har rätt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Svenskans ”mycket” eller ”väldigt” blir här *mucho* eller *mucha*, inte *muy*, eftersom *frío*, *hambre*, *sed* är substantiv."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mucho*",
+       "*frío, calor, sol, viento, sueño, miedo*"
+      ],
+      [
+       "*mucha*",
+       "*hambre, sed, prisa, razón*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo mucho sueño.",
+       "Jag är väldigt sömnig."
+      ],
+      [
+       "Pablo tiene mucha sed.",
+       "Pablo är väldigt törstig."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kyla uttrycks på tre sätt på spanska. Tänk efter vem som fryser eller vad som är kallt:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En la montaña hace frío.",
+       "Det är kallt i bergen. (vädret)"
+      ],
+      [
+       "Tengo frío.",
+       "Jag fryser. (en person känner kylan)"
+      ],
+      [
+       "La sopa está fría.",
+       "Soppan är kall. (en sak)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Soy frío* betyder inte ”jag fryser”: så säger man om en person som är kylig mot andra."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "I dag är det varmt.",
+       "Hoy hace calor."
+      ],
+      [
+       "På vintern är det väldigt kallt.",
+       "En invierno hace mucho frío."
+      ],
+      [
+       "Det regnar och blåser.",
+       "Llueve y hace viento."
+      ],
+      [
+       "Jag är väldigt hungrig.",
+       "Tengo mucha hambre."
+      ],
+      [
+       "Har ni bråttom? (till vänner)",
+       "¿Tenéis prisa?"
+      ],
+      [
+       "Farfar är sömnig.",
+       "El abuelo tiene sueño."
+      ],
+      [
+       "Du har rätt.",
+       "Tienes razón."
+      ],
+      [
+       "Vattnet är kallt.",
+       "El agua está fría."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 20"
+}

@@ -1,0 +1,263 @@
+{
+ "id": "pageIf",
+ "title": "Om",
+ "subtitle": "si + tagadne",
+ "intro": "Med *si* anger man ett villkor: om jag har tid, om du vill, om det regnar. Efter *si* använder man vanligt presens, även när det gäller framtiden.",
+ "sections": [
+  {
+   "title": "Kort översikt",
+   "b": [
+    {
+     "t": "text",
+     "s": "*si* + presens, och i den andra delen presens, framtid eller uppmaning."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si quieres, te ayudo.",
+       "Om du vill hjälper jag dig."
+      ],
+      [
+       "Si llueve, jugamos en casa.",
+       "Om det regnar leker vi hemma."
+      ],
+      [
+       "Si tienes tiempo, ven.",
+       "Om du har tid, så kom."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el tiempo",
+       "tiden"
+      ],
+      [
+       "llueve",
+       "det regnar"
+      ],
+      [
+       "hace frío",
+       "det är kallt"
+      ],
+      [
+       "mañana",
+       "i morgon"
+      ],
+      [
+       "el hambre",
+       "hungern"
+      ],
+      [
+       "tener hambre",
+       "vara hungrig"
+      ],
+      [
+       "la sed",
+       "törsten"
+      ],
+      [
+       "tener sed",
+       "vara törstig"
+      ],
+      [
+       "tarde",
+       "sent"
+      ],
+      [
+       "llegar tarde",
+       "komma för sent"
+      ],
+      [
+       "saber",
+       "veta"
+      ],
+      [
+       "no sé",
+       "jag vet inte"
+      ],
+      [
+       "entender (entiendo)",
+       "förstå (jag förstår)"
+      ],
+      [
+       "quédate",
+       "stanna (kvar)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Efter *si* — presens, inte framtid",
+   "b": [
+    {
+     "t": "text",
+     "s": "Precis som man på svenska säger ”om det regnar i morgon” har spanskan presens efter *si*. Någon framtidsform använder man inte i sådana meningar."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "om det regnar",
+       "*si llueve*"
+      ],
+      [
+       "om du har tid",
+       "*si tienes tiempo*"
+      ],
+      [
+       "om de kommer",
+       "*si vienen*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si mañana hace frío, no vamos al lago.",
+       "Om det är kallt i morgon går vi inte till sjön."
+      ],
+      [
+       "Si estás enfermo, quédate en casa.",
+       "Om du är sjuk, stanna hemma."
+      ],
+      [
+       "Puedes coger una manzana si tienes hambre.",
+       "Du kan ta ett äpple om du är hungrig."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om meningen börjar med *si* sätter man komma efter den delen. Står *si* i mitten sätter man oftast inget komma."
+    },
+    {
+     "t": "text",
+     "s": "Här handlar det om sådant som verkligen kan hända. En mening som ”om jag hade en bil” kräver andra former, och dem lär du dig inte på den här sidan."
+    }
+   ]
+  },
+  {
+   "title": "*por si* och *si no*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*por si* — ifall, för säkerhets skull om. Också efter *por si* kan man ha vanligt presens."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo el gorro por si hace frío.",
+       "Jag tar mössan ifall det blir kallt."
+      ],
+      [
+       "Lleva agua por si tienes sed.",
+       "Ta med vatten ifall du blir törstig."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*si no* — om inte, annars. Det skrivs i två ord. *sino* i ett ord betyder ”utan” (inte det ena, utan det andra)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si no quieres la sopa, come pan.",
+       "Om du inte vill ha soppan, ät bröd."
+      ],
+      [
+       "Corre; si no, llegamos tarde.",
+       "Spring, annars kommer vi för sent."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*si* — också i indirekta frågor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Efter ”jag vet inte”, ”fråga” och liknande används *si* precis som svenskans ”om” i indirekta frågor."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé si Ana está en casa.",
+       "Jag vet inte om Ana är hemma."
+      ],
+      [
+       "¿Sabes si hay pan?",
+       "Vet du om det finns bröd?"
+      ],
+      [
+       "El profesor pregunta si entendemos el libro.",
+       "Läraren frågar om vi förstår boken."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I en vanlig fråga står inget *si*: *¿Vienes?* — Kommer du?"
+    },
+    {
+     "t": "text",
+     "s": "Se upp med accenten: *sí* — ja, *si* — om."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Om du vill kan du komma med mig.",
+       "Si quieres, puedes venir conmigo."
+      ],
+      [
+       "Om det regnar i morgon stannar jag hemma.",
+       "Si mañana llueve, me quedo en casa."
+      ],
+      [
+       "Om jag har tid skriver jag ett brev till dig.",
+       "Si tengo tiempo, te escribo una carta."
+      ],
+      [
+       "Öppna fönstret om du kan.",
+       "Abre la ventana si puedes."
+      ],
+      [
+       "Jag vet inte om Pablo kommer i dag.",
+       "No sé si Pablo viene hoy."
+      ],
+      [
+       "Jag tar vatten ifall barnen blir törstiga.",
+       "Cojo agua por si los niños tienen sed."
+      ],
+      [
+       "Om du inte förstår, fråga läraren.",
+       "Si no entiendes, pregunta al profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 21"
+}

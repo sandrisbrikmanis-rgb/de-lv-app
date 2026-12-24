@@ -1,0 +1,438 @@
+{
+ "id": "pageFuture",
+ "title": "Framtid",
+ "subtitle": "voy a cantar, cantaré",
+ "intro": "Om framtiden använder man på spanska oftast två former. Lär dig den första först: den är lättare och mycket vanlig i samtal.",
+ "sections": [
+  {
+   "title": "Två former för framtid",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*voy a cantar*",
+       "jag ska sjunga, jag tänker sjunga",
+       "planer och sådant som snart händer; den vanligaste formen i samtal"
+      ],
+      [
+       "*cantaré*",
+       "jag ska sjunga, jag kommer att sjunga",
+       "löften, förutsägelser, gissningar; ofta även i skrift och i nyheter"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy a trabajar.",
+       "I morgon ska jag arbeta."
+      ],
+      [
+       "Te ayudaré.",
+       "Jag ska hjälpa dig."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "På svenska kan båda formerna översättas med ”ska” eller ”kommer att”, och ofta passar den ena lika bra som den andra."
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "mañana",
+       "i morgon"
+      ],
+      [
+       "esta tarde",
+       "i eftermiddag"
+      ],
+      [
+       "esta noche",
+       "i kväll, i natt"
+      ],
+      [
+       "el lunes",
+       "i måndags; på måndag"
+      ],
+      [
+       "la semana que viene",
+       "nästa vecka"
+      ],
+      [
+       "el año que viene",
+       "nästa år"
+      ],
+      [
+       "pronto",
+       "snart"
+      ],
+      [
+       "el tiempo",
+       "tiden; vädret"
+      ],
+      [
+       "buen tiempo",
+       "fint väder"
+      ],
+      [
+       "la fiesta",
+       "festen"
+      ],
+      [
+       "la gente",
+       "folk, människor"
+      ],
+      [
+       "el médico",
+       "läkaren"
+      ],
+      [
+       "la verdad",
+       "sanningen"
+      ],
+      [
+       "cenar",
+       "äta middag"
+      ],
+      [
+       "llamar",
+       "ringa, ropa"
+      ],
+      [
+       "volver",
+       "återvända, komma tillbaka"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*voy a* + grundform",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ta presensformen av *ir* och lägg till *a* och verbets grundform. Bara formen av *ir* ändras, resten förblir likadant."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ir*",
+      "*a* + grundform"
+     ],
+     "rows": [
+      [
+       "yo",
+       "voy",
+       "a cantar"
+      ],
+      [
+       "tú",
+       "vas",
+       "a cantar"
+      ],
+      [
+       "él / ella",
+       "va",
+       "a cantar"
+      ],
+      [
+       "nosotros",
+       "vamos",
+       "a cantar"
+      ],
+      [
+       "vosotros",
+       "vais",
+       "a cantar"
+      ],
+      [
+       "ellos / ellas",
+       "van",
+       "a cantar"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Esta tarde voy a comprar pan.",
+       "I eftermiddag ska jag köpa bröd."
+      ],
+      [
+       "¿Qué vas a hacer mañana?",
+       "Vad ska du göra i morgon?"
+      ],
+      [
+       "Los niños van a jugar en el patio.",
+       "Barnen ska leka på gården."
+      ],
+      [
+       "María no va a venir hoy.",
+       "María kommer inte i dag."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* står före *voy, vas, va* … Orden *me, te, lo* sätts antingen direkt före *voy, vas, va* … eller hängs på grundformen: *Lo voy a comprar* eller *Voy a comprarlo* — jag ska köpa den. Med nekande: *No lo voy a comprar.* — Jag ska inte köpa den."
+    },
+    {
+     "t": "text",
+     "s": "Med *vamos a* kan man också föreslå något: *¡Vamos a comer!* — Nu äter vi!"
+    }
+   ]
+  },
+  {
+   "title": "*cantaré* — en enda form utan *ir*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ändelsen läggs till hela grundformen, ingenting tas bort. Ändelserna är desamma för verb på *-ar*, *-er* och *-ir*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantaré",
+       "comeré",
+       "viviré"
+      ],
+      [
+       "tú",
+       "cantarás",
+       "comerás",
+       "vivirás"
+      ],
+      [
+       "él / ella",
+       "cantará",
+       "comerá",
+       "vivirá"
+      ],
+      [
+       "nosotros",
+       "cantaremos",
+       "comeremos",
+       "viviremos"
+      ],
+      [
+       "vosotros",
+       "cantaréis",
+       "comeréis",
+       "viviréis"
+      ],
+      [
+       "ellos / ellas",
+       "cantarán",
+       "comerán",
+       "vivirán"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Betoningen ligger på ändelsen. Alla former har accent utom *nosotros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El abuelo volverá pronto.",
+       "Farfar kommer snart tillbaka."
+      ],
+      [
+       "El año que viene viviremos en Madrid.",
+       "Nästa år kommer vi att bo i Madrid."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I några vanliga verb ändras delen före ändelsen, men ändelserna är desamma: *haré, harás, hará* …"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer → *haré*",
+       "jag ska göra"
+      ],
+      [
+       "decir → *diré*",
+       "jag ska säga"
+      ],
+      [
+       "tener → *tendré*",
+       "jag kommer att ha"
+      ],
+      [
+       "venir → *vendré*",
+       "jag ska komma"
+      ],
+      [
+       "salir → *saldré*",
+       "jag ska gå ut"
+      ],
+      [
+       "poner → *pondré*",
+       "jag ska ställa, jag ska lägga"
+      ],
+      [
+       "poder → *podré*",
+       "jag kommer att kunna"
+      ],
+      [
+       "querer → *querré*",
+       "jag kommer att vilja"
+      ],
+      [
+       "hay → *habrá*",
+       "det kommer att finnas"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana hará buen tiempo.",
+       "I morgon blir det fint väder."
+      ],
+      [
+       "¿Cuándo vendrás?",
+       "När kommer du?"
+      ],
+      [
+       "Mañana no podré ayudarte.",
+       "I morgon kommer jag inte att kunna hjälpa dig."
+      ],
+      [
+       "En la fiesta habrá mucha gente.",
+       "Det kommer att vara mycket folk på festen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vilken form ska man välja?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om du inte vet vilken du ska ta passar oftast *voy a* + grundform när man talar. För löften och förutsägelser går det också bra med *cantaré*."
+    },
+    {
+     "t": "text",
+     "s": "Om allt redan är bestämt räcker det ofta med presens och ett tidsord, precis som på svenska:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes voy al médico.",
+       "På måndag går jag till läkaren."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med den andra formen kan man också gissa hur något är just nu. På svenska säger man då ”nog” eller ”säkert”:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Dónde está Pablo? — Estará en la cocina.",
+       "Var är Pablo? — Han är nog i köket."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Voy a la cocina.*",
+       "Jag går till köket.",
+       "efter *a* kommer en plats: man är på väg dit"
+      ],
+      [
+       "*Voy a comer.*",
+       "Jag ska äta.",
+       "efter *a* kommer grundformen: då är det oftast framtid"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Glöm inte *a*: det heter *voy a cantar*, inte *voy cantar*."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "I kväll ska jag läsa en bok. (med *ir a*)",
+       "Esta noche voy a leer un libro."
+      ],
+      [
+       "Vad ska ni göra i morgon? (till vänner; med *ir a*)",
+       "¿Qué vais a hacer mañana?"
+      ],
+      [
+       "Vi ska inte äta middag hemma. (med *ir a*)",
+       "No vamos a cenar en casa."
+      ],
+      [
+       "Ana ska skriva ett brev. (med *ir a*)",
+       "Ana va a escribir una carta."
+      ],
+      [
+       "Jag ska ringa dig på måndag. (en enda form, utan *ir*)",
+       "Te llamaré el lunes."
+      ],
+      [
+       "Jag ska säga sanningen. (utan *ir*)",
+       "Diré la verdad."
+      ],
+      [
+       "Nästa vecka kommer jag att ha mycket tid. (utan *ir*)",
+       "La semana que viene tendré mucho tiempo."
+      ],
+      [
+       "Barnen kommer snart. (framtid, utan *ir*)",
+       "Los niños vendrán pronto."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 20"
+}

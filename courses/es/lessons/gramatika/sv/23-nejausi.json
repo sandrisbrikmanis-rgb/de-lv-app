@@ -1,0 +1,299 @@
+{
+ "id": "pageAccident",
+ "title": "Av misstag: jag glömde, jag tappade",
+ "subtitle": "se me ha olvidado, se me cayó",
+ "intro": "När något händer av misstag säger man på svenska ”jag tappade glaset”. På spanska är det glaset som är subjekt, ungefär ”glaset föll för mig”.",
+ "sections": [
+  {
+   "title": "”Det föll för mig”, inte ”jag tappade det”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Man säger *se*, sedan *me, te, le* … (mig, dig, honom) och verbet. Det visar att något råkade hända, inte att någon ville det."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha caído el vaso.",
+       "Jag har tappat glaset."
+      ],
+      [
+       "Se me ha olvidado la llave.",
+       "Jag har glömt nyckeln."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "caerse → *caído*",
+       "falla"
+      ],
+      [
+       "olvidarse",
+       "glömma, glömmas bort"
+      ],
+      [
+       "romperse → *roto*",
+       "gå sönder"
+      ],
+      [
+       "quemarse",
+       "brännas vid, brinna upp"
+      ],
+      [
+       "acabarse",
+       "ta slut"
+      ],
+      [
+       "ocurrirse",
+       "komma på, falla någon in"
+      ],
+      [
+       "ayer",
+       "i går"
+      ],
+      [
+       "las gafas",
+       "glasögonen"
+      ],
+      [
+       "el móvil",
+       "mobilen"
+      ],
+      [
+       "el café",
+       "kaffet"
+      ],
+      [
+       "la idea",
+       "idén, tanken"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hur formen bildas",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me ha caído*",
+       "jag har tappat"
+      ],
+      [
+       "*se te ha caído*",
+       "du har tappat"
+      ],
+      [
+       "*se le ha caído*",
+       "han, hon har tappat",
+       "även ”Ni” när man säger *usted*"
+      ],
+      [
+       "*se nos ha caído*",
+       "vi har tappat"
+      ],
+      [
+       "*se os ha caído*",
+       "ni har tappat"
+      ],
+      [
+       "*se les ha caído*",
+       "de har tappat"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*se* ändras inte; det är *me, te, le* … som ändras. Nekande *no* sätts allra först: *No se me ha olvidado.* — Jag har inte glömt det."
+    },
+    {
+     "t": "text",
+     "s": "Verbet rättar sig efter saken, inte efter personen. En sak — *ha*, flera — *han*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha roto el plato.",
+       "Tallriken har gått sönder för mig."
+      ],
+      [
+       "Se me han roto los platos.",
+       "Tallrikarna har gått sönder för mig."
+      ],
+      [
+       "Se te ha olvidado el gorro.",
+       "Du har glömt mössan."
+      ],
+      [
+       "¿Se os han olvidado las llaves?",
+       "Har ni glömt nycklarna?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om personen nämns sätter man *a* före, och *le* eller *les* står kvar:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A María se le ha caído la cuchara.",
+       "María har tappat skeden."
+      ],
+      [
+       "A los niños se les ha roto el trineo.",
+       "Släden har gått sönder för barnen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "I går: *se me cayó*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om det som hände i går eller tidigare använder man samma form som *canté* (sidan ”Dåtid”):"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me cayó* — *se me cayeron*",
+       "jag tappade",
+       "en sak — flera"
+      ],
+      [
+       "*se me olvidó* — *se me olvidaron*",
+       "jag glömde"
+      ],
+      [
+       "*se me rompió* — *se me rompieron*",
+       "det gick sönder för mig"
+      ],
+      [
+       "*se me quemó* — *se me quemaron*",
+       "det blev bränt för mig"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer se me cayeron las gafas al agua.",
+       "I går tappade jag glasögonen i vattnet."
+      ],
+      [
+       "El lunes se le olvidó el cuaderno.",
+       "I måndags glömde han skrivhäftet."
+      ],
+      [
+       "Ayer se nos quemó la sopa.",
+       "I går brändes soppan vid för oss."
+      ],
+      [
+       "A la abuela se le rompió el espejo.",
+       "Spegeln gick sönder för farmor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tre andra vanliga uttryck",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha acabado el café.",
+       "Mitt kaffe har tagit slut."
+      ],
+      [
+       "Se me ha ocurrido una idea.",
+       "Jag har fått en idé."
+      ],
+      [
+       "Se me olvidó llamar a Ana.",
+       "Jag glömde att ringa Ana."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I den sista meningen står grundformen efter *se me olvidó*: man glömde att göra något."
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ordningen är *se me*, inte *me se*."
+    },
+    {
+     "t": "text",
+     "s": "*He roto el plato.* betyder ”jag har haft sönder tallriken”: det var jag som gjorde det. *Se me ha roto el plato.* betyder ”tallriken har gått sönder för mig”: det råkade bli så."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Glaset har gått sönder för mig. (nyss)",
+       "Se me ha roto el vaso."
+      ],
+      [
+       "I dag har jag glömt skrivhäftet. (av misstag)",
+       "Hoy se me ha olvidado el cuaderno."
+      ],
+      [
+       "I går tappade hon mobilen. (den föll)",
+       "Ayer se le cayó el móvil."
+      ],
+      [
+       "Har du glömt nyckeln? (i dag, av misstag)",
+       "¿Se te ha olvidado la llave?"
+      ],
+      [
+       "Vår mjölk har tagit slut. (med *se nos*)",
+       "Se nos ha acabado la leche."
+      ],
+      [
+       "I går gick glasögonen sönder för Luis.",
+       "Ayer a Luis se le rompieron las gafas."
+      ],
+      [
+       "Jag har tappat tallrikarna. (nyss)",
+       "Se me han caído los platos."
+      ],
+      [
+       "I går blev brödet bränt för mig.",
+       "Ayer se me quemó el pan."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter sidan ”Dåtid”"
+}

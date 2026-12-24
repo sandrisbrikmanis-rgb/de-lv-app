@@ -1,0 +1,315 @@
+{
+ "id": "pageWhich",
+ "title": "Vilken? och vad …!",
+ "subtitle": "¿cuál?, ¿qué?, ¡qué…!",
+ "intro": "Med *¿cuál?* frågar man ”vilken av dem?”. Med *¡qué…!* utropar man ”vad vackert!”, ”vad stort!”.",
+ "sections": [
+  {
+   "title": "Vilken? Vad …!",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿cuál?*, *¿cuáles?*",
+       "vilken, vilket? vilka?",
+       "ett val mellan flera; oftast står inget substantiv direkt efter"
+      ],
+      [
+       "*¿qué libro?*",
+       "vilken bok? vad för bok?",
+       "direkt efter *qué* står ett substantiv"
+      ],
+      [
+       "*¡qué grande!*",
+       "vad stor!",
+       "ett utrop"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu mochila?",
+       "Vilken är din skolväska?"
+      ],
+      [
+       "¿Qué libro lees?",
+       "Vilken bok läser du?"
+      ],
+      [
+       "¡Qué grande es el perro!",
+       "Vad stor hunden är!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tu, tus",
+       "din, ditt; dina"
+      ],
+      [
+       "bonito, bonita",
+       "vacker, fin"
+      ],
+      [
+       "el nombre",
+       "namnet"
+      ],
+      [
+       "la dirección",
+       "adressen"
+      ],
+      [
+       "el número de teléfono",
+       "telefonnumret"
+      ],
+      [
+       "preferir",
+       "föredra, hellre vilja ha",
+       "*prefiero*, *prefieres*, *prefiere*"
+      ],
+      [
+       "tarde",
+       "sent"
+      ],
+      [
+       "el frío",
+       "kylan"
+      ],
+      [
+       "la suerte",
+       "turen, lyckan"
+      ],
+      [
+       "el zapato",
+       "skon"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¿cuál?* — vilken av dem?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Med *¿cuál?* frågar man när det gäller att välja mellan flera. Väntar man sig flera i svaret säger man *¿cuáles?*. Formen är densamma i maskulinum och femininum."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál quieres, el rojo o el azul?",
+       "Vilken vill du ha, den röda eller den blå?"
+      ],
+      [
+       "¿Cuál de las casas es más vieja?",
+       "Vilket av husen är äldre?"
+      ],
+      [
+       "¿Cuáles son tus zapatos?",
+       "Vilka är dina skor?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *¿cuál es…?* frågar man också efter namn, adress eller nummer. På svenska säger man då oftast ”vad?”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu nombre?",
+       "Vad är ditt namn?"
+      ],
+      [
+       "¿Cuál es tu dirección?",
+       "Vad är din adress?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *¿qué es…?* ber man om en förklaring av vad något är: *¿Qué es un granero?* — Vad är en lada?"
+    }
+   ]
+  },
+  {
+   "title": "Före substantiv — *¿qué?*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om ett substantiv står direkt efter frågeordet säger man oftast *qué*, även där svenskan har ”vilken?”. *qué* ändras inte. En preposition står före: *¿en qué…?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué color te gusta más?",
+       "Vilken färg tycker du mest om?"
+      ],
+      [
+       "¿Qué día viene la abuela?",
+       "Vilken dag kommer farmor?"
+      ],
+      [
+       "¿En qué planta vives?",
+       "På vilken våning bor du?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡qué…!* — vad …!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Efter *qué* sätter man ett adjektiv eller ett ord som *bien* och *tarde*. Sedan kommer verbet."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué altos son los árboles!",
+       "Vad höga träden är!"
+      ],
+      [
+       "¡Qué bien cantas!",
+       "Vad bra du sjunger!"
+      ],
+      [
+       "¡Qué tarde es!",
+       "Vad sent det är!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Efter *qué* kan det också stå ett substantiv. Om det har ett adjektiv sätter man ofta *más* emellan."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué frío!",
+       "Vad kallt!"
+      ],
+      [
+       "¡Qué suerte tienes!",
+       "Vilken tur du har!"
+      ],
+      [
+       "¡Qué flores más bonitas!",
+       "Vilka vackra blommor!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Färdiga utrop som du ofta får höra:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "¡Qué bien!",
+       "Vad bra!"
+      ],
+      [
+       "¡Qué pena!",
+       "Vad synd!"
+      ],
+      [
+       "¡Qué rico!",
+       "Vad gott!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "Skilj på fråga och utrop. Frågar man efter antal eller mängd (”hur många?”, ”hur mycket?”) säger man *cuánto*, *cuánta*, *cuántos*, *cuántas*. Förundras man över en egenskap (”vad …!”) säger man *qué*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuántos años tienes?",
+       "Hur gammal är du?"
+      ],
+      [
+       "¡Qué alto eres!",
+       "Vad lång du är!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "När man frågar ”vem?” om en person säger man *¿quién?*: *¿Quién canta?* — Vem sjunger?"
+    },
+    {
+     "t": "text",
+     "s": "I frågor och utrop skrivs *qué*, *cuál* och *cuánto* med accent."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vilket är ditt hus?",
+       "¿Cuál es tu casa?"
+      ],
+      [
+       "Vilka är dina nycklar?",
+       "¿Cuáles son tus llaves?"
+      ],
+      [
+       "Vilken sång sjunger du?",
+       "¿Qué canción cantas?"
+      ],
+      [
+       "Vad är ditt telefonnummer?",
+       "¿Cuál es tu número de teléfono?"
+      ],
+      [
+       "Vilken (hund) föredrar du, den stora eller den lilla?",
+       "¿Cuál prefieres, el grande o el pequeño?"
+      ],
+      [
+       "Vad litet huset är!",
+       "¡Qué pequeña es la casa!"
+      ],
+      [
+       "Vad bra du ritar!",
+       "¡Qué bien dibujas!"
+      ],
+      [
+       "Vilken vacker trädgård! (med *más*)",
+       "¡Qué jardín más bonito!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 20"
+}

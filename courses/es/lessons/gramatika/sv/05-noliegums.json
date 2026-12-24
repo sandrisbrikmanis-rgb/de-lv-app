@@ -1,0 +1,348 @@
+{
+ "id": "pageNegation",
+ "title": "Ingen, ingenting, aldrig, inte heller",
+ "subtitle": "nadie, nada, nunca, tampoco",
+ "intro": "Till skillnad från svenskan kan spanskan ha två nekande ord i samma mening. Det gäller bara att veta när ordet *no* behövs.",
+ "sections": [
+  {
+   "title": "De viktigaste orden",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nadie*",
+       "ingen",
+       "om människor"
+      ],
+      [
+       "*nada*",
+       "inget, ingenting",
+       "om saker"
+      ],
+      [
+       "*nunca*",
+       "aldrig"
+      ],
+      [
+       "*ninguno, ninguna*",
+       "ingen, inget",
+       "av en bestämd grupp"
+      ],
+      [
+       "*tampoco*",
+       "inte heller"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No hay nadie en casa.",
+       "Det är ingen hemma."
+      ],
+      [
+       "No quiero nada.",
+       "Jag vill inte ha någonting."
+      ],
+      [
+       "Luis no canta nunca.",
+       "Luis sjunger aldrig."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguien",
+       "någon"
+      ],
+      [
+       "algo",
+       "något, någonting"
+      ],
+      [
+       "también",
+       "också"
+      ],
+      [
+       "todavía",
+       "fortfarande, ännu"
+      ],
+      [
+       "ya no",
+       "inte längre"
+      ],
+      [
+       "todavía no",
+       "inte än"
+      ],
+      [
+       "la carne",
+       "köttet"
+      ],
+      [
+       "el tiempo",
+       "tiden"
+      ],
+      [
+       "la verdad",
+       "sanningen"
+      ],
+      [
+       "saber (yo sé)",
+       "veta (jag vet)"
+      ],
+      [
+       "conocer (yo conozco)",
+       "känna (jag känner)"
+      ],
+      [
+       "mis",
+       "mina"
+      ],
+      [
+       "fumar",
+       "röka"
+      ],
+      [
+       "dormir",
+       "sova"
+      ],
+      [
+       "el bebé",
+       "bebisen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "När behövs *no*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om *nadie, nada, nunca, ninguno* eller *tampoco* står efter verbet måste *no* stå före verbet. Om de står före verbet sätter man inte ut *no*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*No viene nadie.*",
+       "Ingen kommer.",
+       "*no* + verb + *nadie*"
+      ],
+      [
+       "*Nadie viene.*",
+       "Ingen kommer.",
+       "*nadie* + verb, utan *no*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Nunca como carne.",
+       "Jag äter aldrig kött."
+      ],
+      [
+       "No como carne nunca.",
+       "Jag äter aldrig kött."
+      ],
+      [
+       "Nadie sabe la verdad.",
+       "Ingen vet sanningen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* som objekt står oftast efter verbet: *No veo nada.* — Jag ser ingenting."
+    },
+    {
+     "t": "text",
+     "s": "Flera sådana ord kan stå i samma mening: *Nunca dice nada.* — Han säger aldrig någonting."
+    }
+   ]
+  },
+  {
+   "title": "*nadie, nada, ninguno*",
+   "b": [
+    {
+     "t": "text",
+     "s": "När ”ingen” är objekt sätter man *a* före *nadie*, precis som före andra personer."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No conozco a nadie aquí.",
+       "Jag känner ingen här."
+      ],
+      [
+       "No le digo nada a nadie.",
+       "Jag säger ingenting till någon."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*ninguno, ninguna* säger man när det gäller en bestämd grupp: ingen av dem. Före ett maskulint substantiv heter det *ningún* (lektion 11)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ninguno de mis amigos fuma.",
+       "Ingen av mina vänner röker."
+      ],
+      [
+       "No conozco a ninguna de estas mujeres.",
+       "Jag känner ingen av de här kvinnorna."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* kan också betyda ”inte alls”: *No me gusta nada.* — Jag tycker inte alls om det."
+    }
+   ]
+  },
+  {
+   "title": "*también* och *tampoco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*también* — också, *tampoco* — inte heller. I den betydelsen säger man inte *también no*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo tiempo. — Yo tampoco.",
+       "Jag har inte tid. — Inte jag heller."
+      ],
+      [
+       "Pablo no viene y Ana tampoco.",
+       "Pablo kommer inte, och inte Ana heller."
+      ],
+      [
+       "Yo tampoco lo sé.",
+       "Jag vet det inte heller."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "På en mening med *me gusta* svarar man *a mí también* eller *a mí tampoco*, inte *yo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me gusta esta sopa. — A mí tampoco.",
+       "Jag tycker inte om den här soppan. — Inte jag heller."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*todavía no* och *ya no*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*todavía no*",
+       "inte än",
+       "det har inte börjat eller hänt ännu"
+      ],
+      [
+       "*ya no*",
+       "inte längre",
+       "det var så förr men inte nu"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé todavía no habla.",
+       "Bebisen talar inte än."
+      ],
+      [
+       "El abuelo ya no trabaja.",
+       "Farfar arbetar inte längre."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "På svenska räcker det alltid med ett nekande ord: ”ingen kommer”. På spanska är både *Nadie viene* och *No viene nadie* rätt, men *Nadie no viene* är fel i den här betydelsen."
+    },
+    {
+     "t": "text",
+     "s": "I en nekande mening byts ”någon” och ”något” ut: *alguien* → *nadie*, *algo* → *nada*. *¿Ves algo? — No, no veo nada.* — Ser du något? — Nej, jag ser ingenting."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Det är ingen på gården.",
+       "No hay nadie en el patio."
+      ],
+      [
+       "Hon röker aldrig. (börja med *nunca*)",
+       "Nunca fuma."
+      ],
+      [
+       "Jag gör ingenting i dag.",
+       "Hoy no hago nada."
+      ],
+      [
+       "Ingen arbetar. (börja med *nadie*)",
+       "Nadie trabaja."
+      ],
+      [
+       "Jag hjälper ingen.",
+       "No ayudo a nadie."
+      ],
+      [
+       "María vill inte sjunga. Inte jag heller.",
+       "María no quiere cantar. Yo tampoco."
+      ],
+      [
+       "Barnen sover inte än.",
+       "Los niños todavía no duermen."
+      ],
+      [
+       "Vi bor inte här längre.",
+       "Ya no vivimos aquí."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 20"
+}

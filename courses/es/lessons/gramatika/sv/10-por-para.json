@@ -1,0 +1,278 @@
+{
+ "id": "pagePorPara",
+ "title": "Por och para",
+ "subtitle": "por ti, para ti",
+ "intro": "*para* visar vem eller vilket syfte något är avsett för. *por* visar orsak, pris eller väg. Svenskans ”för” kan motsvara båda.",
+ "sections": [
+  {
+   "title": "Den viktigaste skillnaden",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*para*",
+       "till vem? i vilket syfte?",
+       "syfte, mottagare, tidsgräns"
+      ],
+      [
+       "*por*",
+       "varför? för hur mycket? vilken väg?",
+       "orsak, pris, väg"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El regalo es para Ana.",
+       "Presenten är till Ana."
+      ],
+      [
+       "Lo hago por Ana.",
+       "Jag gör det för Anas skull."
+      ],
+      [
+       "Paseamos por el bosque.",
+       "Vi promenerar genom skogen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el regalo",
+       "presenten"
+      ],
+      [
+       "pasear",
+       "promenera"
+      ],
+      [
+       "el español",
+       "spanska (språket)"
+      ],
+      [
+       "la tarea",
+       "uppgiften, läxan"
+      ],
+      [
+       "la lluvia",
+       "regnet"
+      ],
+      [
+       "la ayuda",
+       "hjälpen"
+      ],
+      [
+       "el euro",
+       "euron"
+      ],
+      [
+       "el teléfono",
+       "telefonen"
+      ],
+      [
+       "mi",
+       "min, mitt"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* — till vem och i vilket syfte",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Compro flores para mi madre.",
+       "Jag köper blommor till min mamma. (mottagare)"
+      ],
+      [
+       "Ana estudia español para trabajar en España.",
+       "Ana studerar spanska för att arbeta i Spanien. (syfte)"
+      ],
+      [
+       "El vaso es para el agua.",
+       "Glaset är till vattnet. (vad det är avsett för)"
+      ],
+      [
+       "La tarea es para el lunes.",
+       "Uppgiften är till på måndag. (tidsgräns)"
+      ],
+      [
+       "Para mí, es el mejor libro.",
+       "För mig är det den bästa boken. (åsikt)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om samma person gör båda sakerna står verbet i grundform efter *para*: *para trabajar* — för att arbeta."
+    }
+   ]
+  },
+  {
+   "title": "*por* — orsak, pris, väg",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salimos por la lluvia.",
+       "Vi går inte ut på grund av regnet. (orsak)"
+      ],
+      [
+       "Gracias por la ayuda.",
+       "Tack för hjälpen. (det man tackar för)"
+      ],
+      [
+       "Compro el libro por diez euros.",
+       "Jag köper boken för tio euro. (pris)"
+      ],
+      [
+       "El gato entra por la ventana.",
+       "Katten kommer in genom fönstret. (väg)"
+      ],
+      [
+       "Hablo con la abuela por teléfono.",
+       "Jag talar med farmor i telefon. (kommunikationssätt)"
+      ],
+      [
+       "Luis está enfermo y hoy trabajo por él.",
+       "Luis är sjuk, och i dag arbetar jag i hans ställe. (i någons ställe)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Färdiga uttryck med *por*:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "por eso",
+       "därför"
+      ],
+      [
+       "por favor",
+       "tack; snälla"
+      ],
+      [
+       "por ejemplo",
+       "till exempel"
+      ],
+      [
+       "por fin",
+       "äntligen"
+      ],
+      [
+       "por la mañana",
+       "på morgonen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ett ord ändrar betydelsen",
+   "b": [
+    {
+     "t": "text",
+     "s": "I de här paren är det bara *por* och *para* som skiljer, men betydelsen blir en annan."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué estudias?",
+       "Varför studerar du? (orsak)"
+      ],
+      [
+       "¿Para qué estudias?",
+       "I vilket syfte studerar du?"
+      ],
+      [
+       "Lo hago por ti.",
+       "Jag gör det för din skull."
+      ],
+      [
+       "Lo hago para ti.",
+       "Jag gör det åt dig. (du får det)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "När man talar om ett ämne säger man varken *por* eller *para*, utan *hablar de*: *Hablamos de la casa.* — Vi talar om huset."
+    },
+    {
+     "t": "text",
+     "s": "”För att arbeta” heter *para trabajar*, inte *por trabajar*."
+    },
+    {
+     "t": "text",
+     "s": "*porque* (för, eftersom) skrivs ihop, men frågan *¿por qué?* (varför?) skrivs i två ord och med accent."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Brevet är till farfar.",
+       "La carta es para el abuelo."
+      ],
+      [
+       "Jag köper äpplen för två euro.",
+       "Compro manzanas por dos euros."
+      ],
+      [
+       "Tack för boken.",
+       "Gracias por el libro."
+      ],
+      [
+       "Hunden går ut genom dörren.",
+       "El perro sale por la puerta."
+      ],
+      [
+       "Luis arbetar för att köpa en bil.",
+       "Luis trabaja para comprar un coche."
+      ],
+      [
+       "Jag gör det för barnens skull.",
+       "Lo hago por los niños."
+      ],
+      [
+       "Jag är sjuk, därför arbetar jag inte i dag.",
+       "Estoy enfermo, por eso hoy no trabajo."
+      ],
+      [
+       "Den här skolväskan är till dig.",
+       "Esta mochila es para ti."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 21"
+}

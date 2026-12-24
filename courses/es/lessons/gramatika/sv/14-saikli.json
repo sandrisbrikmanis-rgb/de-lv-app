@@ -1,0 +1,363 @@
+{
+ "id": "pageConnectors",
+ "title": "Bindeord",
+ "subtitle": "por eso, como, aunque, sino",
+ "intro": "Bindeord binder ihop ord och satser. *y*, *o*, *pero* och *porque* kan du redan. Här kommer några till som är mycket vanliga.",
+ "sections": [
+  {
+   "title": "Kort översikt",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por eso*",
+       "därför"
+      ],
+      [
+       "*como*",
+       "eftersom",
+       "i början av meningen"
+      ],
+      [
+       "*aunque*",
+       "trots att, fastän"
+      ],
+      [
+       "*en cambio*",
+       "däremot"
+      ],
+      [
+       "*ni… ni*",
+       "varken … eller"
+      ],
+      [
+       "*no…, sino*",
+       "inte …, utan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Estoy enfermo, por eso no trabajo.",
+       "Jag är sjuk, därför arbetar jag inte."
+      ],
+      [
+       "Aunque estoy enfermo, trabajo.",
+       "Trots att jag är sjuk arbetar jag."
+      ],
+      [
+       "No tengo ni perro ni gato.",
+       "Jag har varken hund eller katt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hace frío",
+       "det är kallt"
+      ],
+      [
+       "el tiempo",
+       "tiden"
+      ],
+      [
+       "el dinero",
+       "pengarna"
+      ],
+      [
+       "caro",
+       "dyr"
+      ],
+      [
+       "barato",
+       "billig"
+      ],
+      [
+       "nuevo",
+       "ny"
+      ],
+      [
+       "cansado",
+       "trött"
+      ],
+      [
+       "la bici",
+       "cykeln"
+      ],
+      [
+       "ir en bici",
+       "cykla"
+      ],
+      [
+       "el té",
+       "teet"
+      ],
+      [
+       "el café",
+       "kaffet"
+      ],
+      [
+       "beber",
+       "dricka"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orsak: *por eso* och *como*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Samma tanke kan uttryckas på tre sätt. Efter *por eso* kommer följden, efter *como* och *porque* kommer orsaken."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace frío, por eso cierro la ventana.",
+       "Det är kallt, därför stänger jag fönstret."
+      ],
+      [
+       "Como hace frío, cierro la ventana.",
+       "Eftersom det är kallt stänger jag fönstret."
+      ],
+      [
+       "Cierro la ventana porque hace frío.",
+       "Jag stänger fönstret, för det är kallt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "När *como* betyder ”eftersom” säger man orsaken först. Om orsaken kommer i slutet av meningen använder man *porque*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Como no tengo coche, voy en bici.",
+       "Eftersom jag inte har någon bil cyklar jag."
+      ],
+      [
+       "Ana quiere avanzar, por eso estudia mucho.",
+       "Ana vill komma framåt, därför studerar hon mycket."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*como* utan accent betyder också ”som” i jämförelser: *tan alto como yo* — lika lång som jag. I frågor skrivs accenten ut: *¿Cómo estás?* — Hur mår du?"
+    }
+   ]
+  },
+  {
+   "title": "Motsats: *aunque* och *en cambio*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Efter *aunque* (trots att) använder man här vanligt presens, eftersom det handlar om något som verkligen är så. Delen med *aunque* kan stå först eller sist i meningen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque la casa es pequeña, nos gusta mucho.",
+       "Trots att huset är litet tycker vi mycket om det."
+      ],
+      [
+       "Luis juega en el patio aunque hace frío.",
+       "Luis leker på gården trots att det är kallt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*aunque* kan också betyda ”även om”, och då har verbet ofta en annan form. Det handlar sidan ”Tvivel, önskan, känslor” om."
+    },
+    {
+     "t": "text",
+     "s": "*en cambio* visar en motsats mellan två personer eller två saker. Uttrycket avgränsas med kommatecken och står ofta efter det som jämförs."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano es alto; yo, en cambio, soy bajo.",
+       "Min bror är lång; jag däremot är kort."
+      ],
+      [
+       "El coche es caro; la bici, en cambio, es barata.",
+       "Bilen är dyr; cykeln däremot är billig."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ni… ni* — varken … eller",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om *ni… ni* står efter verbet måste *no* stå före verbet. Om meningen börjar med *ni* använder man inte *no*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo ni tiempo ni dinero.",
+       "Jag har varken tid eller pengar."
+      ],
+      [
+       "Hoy no quiero ni leer ni escribir.",
+       "I dag vill jag varken läsa eller skriva."
+      ],
+      [
+       "Ni Ana ni Pablo tienen coche.",
+       "Varken Ana eller Pablo har bil."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sino* eller *pero*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Skillnaden är densamma som mellan ”utan” och ”men” på svenska. *sino* (utan) används efter en nekande del, när den andra delen rättar den första: inte det ena, utan det andra. *pero* (men) rättar ingenting, det lägger bara till något."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lápiz no es rojo, sino azul.",
+       "Blyertspennan är inte röd, utan blå."
+      ],
+      [
+       "No es mi hermana, sino mi prima.",
+       "Det är inte min syster, utan min kusin."
+      ],
+      [
+       "El lápiz no es nuevo, pero escribe bien.",
+       "Blyertspennan är inte ny, men den skriver bra."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om det efter ”utan” kommer ett nytt böjt verb säger man *sino que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo no lee, sino que dibuja.",
+       "Pablo läser inte, utan ritar."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*y* → *e*, *o* → *u*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Två likadana ljud intill varandra är svåra att uttala. Därför blir *y* till *e* om nästa ord börjar på i-ljud (*i-* eller *hi-*), och *o* blir till *u* om det börjar på o-ljud (*o-* eller *ho-*)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "padre *e* hijo",
+       "far och son"
+      ],
+      [
+       "Ana *e* Inés",
+       "Ana och Inés"
+      ],
+      [
+       "siete *u* ocho",
+       "sju eller åtta"
+      ],
+      [
+       "mujer *u* hombre",
+       "kvinna eller man"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo e Inés cantan juntos.",
+       "Pablo och Inés sjunger tillsammans."
+      ],
+      [
+       "El niño tiene siete u ocho años.",
+       "Pojken är sju eller åtta år."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Före *hie-* står *y* kvar, eftersom ordet börjar på j-ljud: *agua y hielo* — vatten och is."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jag har inte tid, därför leker jag inte.",
+       "No tengo tiempo, por eso no juego."
+      ],
+      [
+       "Eftersom jag är trött stannar jag hemma.",
+       "Como estoy cansado, me quedo en casa."
+      ],
+      [
+       "Trots att soppan är god äter barnet den inte.",
+       "Aunque la sopa está buena, el niño no la come."
+      ],
+      [
+       "Jag dricker varken te eller kaffe.",
+       "No bebo ni té ni café."
+      ],
+      [
+       "Det är inte en hund, utan en varg.",
+       "No es un perro, sino un lobo."
+      ],
+      [
+       "Ana studerar mycket; Luis däremot är lat.",
+       "Ana estudia mucho; Luis, en cambio, es perezoso."
+      ],
+      [
+       "María och Isabel arbetar i trädgården.",
+       "María e Isabel trabajan en el jardín."
+      ],
+      [
+       "Huset är inte stort, men det är ljust.",
+       "La casa no es grande, pero es luminosa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 21"
+}

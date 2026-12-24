@@ -1,0 +1,363 @@
+{
+ "id": "pagePossessives",
+ "title": "Min, din, hans",
+ "subtitle": "mi, tu, su, mío",
+ "intro": "Possessiva ord visar vem något tillhör. Spanskan har en kort form före substantivet och en lång form som kan stå ensam.",
+ "sections": [
+  {
+   "title": "Kort och lång form",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mi libro*",
+       "min bok",
+       "kort form: före substantivet"
+      ],
+      [
+       "*El libro es mío.*",
+       "Boken är min.",
+       "lång form: inget substantiv efter"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano vive en Riga.",
+       "Min bror bor i Riga."
+      ],
+      [
+       "¿Dónde está tu mochila?",
+       "Var är din skolväska?"
+      ],
+      [
+       "Este bolígrafo es mío.",
+       "Den här pennan är min."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "los padres",
+       "föräldrarna"
+      ],
+      [
+       "el abrigo",
+       "rocken, kappan"
+      ],
+      [
+       "el paraguas",
+       "paraplyet"
+      ],
+      [
+       "las gafas",
+       "glasögonen"
+      ],
+      [
+       "la maleta",
+       "resväskan"
+      ],
+      [
+       "el vecino, la vecina",
+       "grannen (man, kvinna)"
+      ],
+      [
+       "el nombre",
+       "namnet"
+      ],
+      [
+       "nuevo, nueva",
+       "ny (om saker)"
+      ],
+      [
+       "simpático, simpática",
+       "trevlig"
+      ],
+      [
+       "¿de quién?",
+       "vems?"
+      ],
+      [
+       "¿cuál?",
+       "vilken?, vilket?"
+      ],
+      [
+       "los hijos",
+       "barnen (söner och döttrar); även sönerna"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mi, tu, su* — före substantivet",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "en sak",
+      "flera saker"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mi",
+       "mis"
+      ],
+      [
+       "tú",
+       "tu",
+       "tus"
+      ],
+      [
+       "él / ella",
+       "su",
+       "sus"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "su",
+       "sus"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ändelsen *-s* visar att det är flera saker, inte flera ägare: *su libro* — hans, hennes eller deras bok, *sus libros* — hans, hennes eller deras böcker."
+    },
+    {
+     "t": "text",
+     "s": "Bara *nuestro* och *vuestro* ändras efter genus, och de rättar sig efter saken: *nuestro coche*, *nuestra casa*. Ingen artikel sätts före: *mi casa*, inte *la mi casa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mis padres trabajan mucho.",
+       "Mina föräldrar arbetar mycket."
+      ],
+      [
+       "Tus amigos son muy simpáticos.",
+       "Dina vänner är väldigt trevliga."
+      ],
+      [
+       "Nuestra casa es pequeña.",
+       "Vårt hus är litet."
+      ],
+      [
+       "¿Vuestros hijos van a la escuela?",
+       "Går era barn i skolan?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I Mexiko används inte *vosotros*, och därför säger man där *su* i stället för *vuestro*."
+    }
+   ]
+  },
+  {
+   "title": "*su* — hans, hennes, deras eller Er",
+   "b": [
+    {
+     "t": "text",
+     "s": "*su* kan betyda väldigt mycket. Oftast förstår man av samtalet vad som menas. Vill man vara tydligare säger man *de él, de ella, de ellos, de usted* eller nämner personen vid namn."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Señora García, ¿es este su abrigo?",
+       "Fru García, är det här Er kappa?"
+      ],
+      [
+       "Luis y Ana viven aquí. La casa es de ella.",
+       "Luis och Ana bor här. Huset är hennes."
+      ],
+      [
+       "El coche de Pablo es nuevo.",
+       "Pablos bil är ny."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mío, tuyo, suyo* — utan substantiv efter",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "en sak",
+      "flera saker"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mío, mía",
+       "míos, mías"
+      ],
+      [
+       "tú",
+       "tuyo, tuya",
+       "tuyos, tuyas"
+      ],
+      [
+       "él / ella",
+       "suyo, suya",
+       "suyos, suyas"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "suyo, suya",
+       "suyos, suyas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "De här formerna rättar sig efter saken i genus och numerus: *el abrigo es mío*, *la maleta es mía*, *las gafas son mías*. Efter *ser* sätter man oftast ingen artikel."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Es tuyo este paraguas?",
+       "Är det här paraplyet ditt?"
+      ],
+      [
+       "Estas llaves no son mías.",
+       "De här nycklarna är inte mina."
+      ],
+      [
+       "Mi coche es rojo y el tuyo es azul.",
+       "Min bil är röd och din är blå."
+      ],
+      [
+       "Elena es amiga mía.",
+       "Elena är en vän till mig. (en av mina väninnor)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med artikel betyder det ”min”, ”din” utan att saken nämns: *el mío, la mía, los tuyos*. Den långa formen kan också stå efter substantivet: *un amigo mío* — en vän till mig."
+    }
+   ]
+  },
+  {
+   "title": "Vems är det?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Man frågar *¿De quién es …?* om en sak och *¿De quién son …?* om flera. I svaret säger man *Es de* + person eller *Es mío*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿De quién es este abrigo? — Es de mi hermana.",
+       "Vems är den här rocken? — Den är min systers."
+      ],
+      [
+       "¿De quién son estas gafas? — Son mías.",
+       "Vems är de här glasögonen? — De är mina."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "Spanskan har inget eget ord för ”sin, sitt, sina”. Man säger *mi, tu, su* efter den som gör något: *Busco mi libro.* — Jag letar efter min bok. *Pablo busca su libro.* — Pablo letar efter sin bok (eller någon annans — det förstår man av samtalet)."
+    },
+    {
+     "t": "text",
+     "s": "Om kroppsdelar och kläder som man har på sig använder man ofta artikel, inte *mi*: *Levanto la mano.* — Jag räcker upp handen."
+    },
+    {
+     "t": "text",
+     "s": "Accenten ändrar betydelsen: *tu* — din, *tú* — du; *mi* — min, *mí* — mig (efter preposition: *para mí*)."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Min syster arbetar i en skola.",
+       "Mi hermana trabaja en una escuela."
+      ],
+      [
+       "Var är dina nycklar?",
+       "¿Dónde están tus llaves?"
+      ],
+      [
+       "Våra grannar är trevliga.",
+       "Nuestros vecinos son simpáticos."
+      ],
+      [
+       "Vad är ditt namn?",
+       "¿Cuál es tu nombre?"
+      ],
+      [
+       "Den här resväskan är inte min.",
+       "Esta maleta no es mía."
+      ],
+      [
+       "Vems är den här skolväskan?",
+       "¿De quién es esta mochila?"
+      ],
+      [
+       "Det är Pablos skolväska.",
+       "Es la mochila de Pablo."
+      ],
+      [
+       "María skriver till sin mamma.",
+       "María le escribe a su madre."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 20"
+}

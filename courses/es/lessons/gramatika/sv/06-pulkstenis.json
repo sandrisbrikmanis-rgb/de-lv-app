@@ -1,0 +1,388 @@
+{
+ "id": "pageTime",
+ "title": "Klockan och tiden",
+ "subtitle": "¿Qué hora es? ¿A qué hora?",
+ "intro": "Här lär du dig säga vad klockan är, hur dags något händer och hur lång tid det är kvar.",
+ "sections": [
+  {
+   "title": "Två huvudfrågor",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿Qué hora es?*",
+       "Vad är klockan?",
+       "man svarar med *es la* … eller *son las* …"
+      ],
+      [
+       "*¿A qué hora?*",
+       "Hur dags?",
+       "man svarar med *a la* … eller *a las* …"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué hora es? — Son las cinco.",
+       "Vad är klockan? — Den är fem."
+      ],
+      [
+       "¿A qué hora cenas? — A las ocho.",
+       "Hur dags äter du middag? — Klockan åtta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la hora",
+       "timmen; klockslaget"
+      ],
+      [
+       "el minuto",
+       "minuten"
+      ],
+      [
+       "el cuarto",
+       "kvarten, fjärdedelen"
+      ],
+      [
+       "media",
+       "halv"
+      ],
+      [
+       "once",
+       "elva"
+      ],
+      [
+       "doce",
+       "tolv"
+      ],
+      [
+       "veinte",
+       "tjugo"
+      ],
+      [
+       "la mañana",
+       "morgonen"
+      ],
+      [
+       "el mediodía",
+       "mitt på dagen"
+      ],
+      [
+       "la tarde",
+       "eftermiddagen"
+      ],
+      [
+       "la noche",
+       "kvällen, natten"
+      ],
+      [
+       "la medianoche",
+       "midnatt"
+      ],
+      [
+       "el lunes",
+       "i måndags; på måndag"
+      ],
+      [
+       "el sábado",
+       "på lördag"
+      ],
+      [
+       "estudiar",
+       "studera, lära sig"
+      ],
+      [
+       "la reunión",
+       "mötet"
+      ],
+      [
+       "el tren",
+       "tåget"
+      ],
+      [
+       "la película",
+       "filmen"
+      ],
+      [
+       "empezar (empieza)",
+       "börja (börjar)"
+      ],
+      [
+       "cenar",
+       "äta middag"
+      ],
+      [
+       "llamar",
+       "ringa"
+      ],
+      [
+       "dormir",
+       "sova"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vad är klockan?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Klockan ett heter *es la una*, för de andra timmarna säger man *son las*. Artikeln *la, las* behövs, eftersom man menar *la hora, las horas*."
+    },
+    {
+     "t": "text",
+     "s": "Fram till halv lägger man till minuterna med *y*. Efter halv drar man av dem från nästa timme med *menos*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Es la una.*",
+       "Klockan är ett.",
+       "1.00"
+      ],
+      [
+       "*Son las dos.*",
+       "Klockan är två.",
+       "2.00"
+      ],
+      [
+       "*Son las dos y diez.*",
+       "Klockan är tio över två.",
+       "2.10"
+      ],
+      [
+       "*Son las dos y cuarto.*",
+       "Klockan är kvart över två.",
+       "2.15"
+      ],
+      [
+       "*Son las dos y media.*",
+       "Klockan är halv tre.",
+       "2.30"
+      ],
+      [
+       "*Son las tres menos cuarto.*",
+       "Klockan är kvart i tre.",
+       "2.45"
+      ],
+      [
+       "*Son las tres menos cinco.*",
+       "Klockan är fem i tre.",
+       "2.55"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I Mexiko använder man ofta *para* i stället för *menos*: *cuarto para las tres* — kvart i tre."
+    }
+   ]
+  },
+  {
+   "title": "Hur dags?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Före klockslaget sätter man *a*: *a la una*, *a las dos*. Tiden på dygnet läggs till efteråt med *de*: *de la mañana, de la tarde, de la noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La reunión es a las cinco de la tarde.",
+       "Mötet är klockan fem på eftermiddagen."
+      ],
+      [
+       "El tren sale a las siete y media de la mañana.",
+       "Tåget går halv åtta på morgonen."
+      ],
+      [
+       "La película empieza a las nueve menos cuarto.",
+       "Filmen börjar kvart i nio."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sobre las seis*",
+       "vid sextiden"
+      ],
+      [
+       "*a mediodía*",
+       "mitt på dagen"
+      ],
+      [
+       "*a medianoche*",
+       "vid midnatt"
+      ],
+      [
+       "*de dos a cuatro*",
+       "från två till fyra"
+      ],
+      [
+       "*desde las dos hasta las cuatro*",
+       "från klockan två till klockan fyra"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "På morgonen, på kvällen, på måndag",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om man inte nämner något klockslag säger man *por la mañana, por la tarde, por la noche*. ”I eftermiddag” och ”i kväll” har ingen preposition på spanska: *esta tarde, esta noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Por la mañana bebo café.",
+       "På morgonen dricker jag kaffe."
+      ],
+      [
+       "¿Qué haces esta noche?",
+       "Vad gör du i kväll?"
+      ],
+      [
+       "El sábado por la tarde jugamos en el patio.",
+       "På lördag eftermiddag leker vi på gården."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Veckodagarna har aldrig prepositionen *en*: *el lunes* — på måndag, *los lunes* — på måndagarna."
+    }
+   ]
+  },
+  {
+   "title": "Om en timme, för en timme sedan",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dentro de una hora*",
+       "om en timme",
+       "man räknar framåt från nu"
+      ],
+      [
+       "*hace una hora*",
+       "för en timme sedan",
+       "man räknar bakåt från nu"
+      ],
+      [
+       "*después de la cena*",
+       "efter middagen",
+       "efter en händelse"
+      ],
+      [
+       "*antes de comer*",
+       "före maten",
+       "före en händelse"
+      ],
+      [
+       "*a partir del lunes*",
+       "från och med måndag"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te llamo dentro de diez minutos.",
+       "Jag ringer dig om tio minuter."
+      ],
+      [
+       "Después de comer, el abuelo duerme una hora.",
+       "Efter maten sover farfar en timme."
+      ],
+      [
+       "A partir del lunes trabajo por la tarde.",
+       "Från och med måndag arbetar jag på eftermiddagarna."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "Svenskans ”halv tre” nämner timmen som kommer, men spanskan nämner den som har varit: 2.30 är *las dos y media*, inte *las tres y media*. Därför heter ”fem i halv tre” *las dos y veinticinco*."
+    },
+    {
+     "t": "text",
+     "s": "Ordet *el reloj* är klockan som föremål. Klockan som tid är *la hora*."
+    },
+    {
+     "t": "text",
+     "s": "Förväxla inte ”om” och ”efter”: ”om en timme”, räknat från nu, är *dentro de una hora*. *dentro de* blickar framåt från nu, medan *después de* betyder ”efter” en händelse."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Klockan är ett.",
+       "Es la una."
+      ],
+      [
+       "Klockan är halv sex.",
+       "Son las cinco y media."
+      ],
+      [
+       "Klockan är kvart i tio.",
+       "Son las diez menos cuarto."
+      ],
+      [
+       "Hur dags börjar filmen?",
+       "¿A qué hora empieza la película?"
+      ],
+      [
+       "Vi äter middag klockan nio på kvällen.",
+       "Cenamos a las nueve de la noche."
+      ],
+      [
+       "På eftermiddagen arbetar María i trädgården.",
+       "Por la tarde María trabaja en el jardín."
+      ],
+      [
+       "Tåget går om fem minuter.",
+       "El tren sale dentro de cinco minutos."
+      ],
+      [
+       "På måndagarna studerar jag från två till fyra. (med *de … a*)",
+       "Los lunes estudio de dos a cuatro."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 20"
+}

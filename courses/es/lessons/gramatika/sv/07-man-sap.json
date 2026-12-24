@@ -1,0 +1,354 @@
+{
+ "id": "pageLikeGustar",
+ "title": "Jag har ont, det intresserar mig",
+ "subtitle": "me duele, me interesa",
+ "intro": "Ordet *gustar* känner du redan: *me gusta la sopa* — jag tycker om soppan. Flera andra vanliga ord används på precis samma sätt.",
+ "sections": [
+  {
+   "title": "På samma sätt som *me gusta*",
+   "b": [
+    {
+     "t": "text",
+     "s": "På svenska säger man ”jag har ont i huvudet”, med ”jag” som subjekt. På spanska är det huvudet som är subjekt: *me duele la cabeza*. Verbet rättar sig efter det som gör ont eller intresserar, inte efter personen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me duele la cabeza.",
+       "Jag har ont i huvudet."
+      ],
+      [
+       "Me duelen los pies.",
+       "Jag har ont i fötterna."
+      ],
+      [
+       "¿Te interesa este libro?",
+       "Är du intresserad av den här boken?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doler (duele, duelen)",
+       "göra ont"
+      ],
+      [
+       "interesar",
+       "intressera"
+      ],
+      [
+       "encantar",
+       "tycka väldigt mycket om, älska"
+      ],
+      [
+       "importar",
+       "vara viktig, bry sig om"
+      ],
+      [
+       "parecer (parece, parecen)",
+       "verka, tyckas"
+      ],
+      [
+       "faltar",
+       "saknas, fattas"
+      ],
+      [
+       "quedar bien",
+       "passa, klä"
+      ],
+      [
+       "quedar grande, pequeño",
+       "vara för stor, för liten"
+      ],
+      [
+       "la barriga",
+       "magen"
+      ],
+      [
+       "el deporte",
+       "sporten"
+      ],
+      [
+       "la música",
+       "musiken"
+      ],
+      [
+       "la película",
+       "filmen"
+      ],
+      [
+       "la idea",
+       "idén"
+      ],
+      [
+       "el dinero",
+       "pengarna"
+      ],
+      [
+       "el vestido",
+       "klänningen"
+      ],
+      [
+       "la camisa",
+       "skjortan"
+      ],
+      [
+       "los pantalones",
+       "byxorna"
+      ],
+      [
+       "los zapatos",
+       "skorna"
+      ],
+      [
+       "el vino",
+       "vinet"
+      ],
+      [
+       "aburrido, aburrida",
+       "tråkig"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hur bildas formen?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "vem?",
+      "en sak",
+      "flera saker"
+     ],
+     "rows": [
+      [
+       "a mí",
+       "me",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ti",
+       "te",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a él / a ella",
+       "le",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a nosotros",
+       "nos",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a vosotros",
+       "os",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ellos / a ellas",
+       "les",
+       "duele",
+       "duelen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*me, te, le* … måste vara med, men *a mí, a ti* … lägger man bara till när man vill betona eller jämföra. Om personen nämns sätter man *a* före, och *le* eller *les* står oftast kvar. *le* och *les* används också i artigt tilltal: *¿Le duele la cabeza?* — Har Ni ont i huvudet?"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A Pablo le duele la pierna.",
+       "Pablo har ont i benet."
+      ],
+      [
+       "A los niños les encanta la música.",
+       "Barnen älskar musik."
+      ],
+      [
+       "A mí me interesa el deporte, pero a ella no.",
+       "Jag är intresserad av sport, men det är inte hon."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* står före *me, te, le*: *No me duele nada.* — Jag har inte ont någonstans."
+    }
+   ]
+  },
+  {
+   "title": "Intressera, tycka om, saknas, verka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me interesa*",
+       "jag är intresserad av"
+      ],
+      [
+       "*me encanta*",
+       "jag älskar, jag tycker väldigt mycket om"
+      ],
+      [
+       "*me importa*",
+       "det är viktigt för mig, jag bryr mig om"
+      ],
+      [
+       "*me parece*",
+       "jag tycker (att), det verkar"
+      ],
+      [
+       "*me falta*",
+       "jag saknar, det fattas mig"
+      ],
+      [
+       "*me da igual*",
+       "det spelar ingen roll för mig"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me encanta cantar.",
+       "Jag älskar att sjunga."
+      ],
+      [
+       "Nos falta dinero.",
+       "Vi saknar pengar."
+      ],
+      [
+       "La película me parece aburrida.",
+       "Jag tycker att filmen är tråkig."
+      ],
+      [
+       "¿Vino o agua? — Me da igual.",
+       "Vin eller vatten? — Det spelar ingen roll."
+      ],
+      [
+       "Me parece que Ana está enferma.",
+       "Det verkar som om Ana är sjuk."
+      ],
+      [
+       "No me importa el dinero.",
+       "Pengar är inte viktiga för mig."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om verbets grundform kommer efter använder man singular: *me encanta cantar*. Till *encantar* lägger man inte *mucho*, eftersom ordet redan betyder ”tycka väldigt mycket om”."
+    }
+   ]
+  },
+  {
+   "title": "Passar, för stor, för liten",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om kläder och skor säger man *me queda, me quedan*. Adjektivet rättar sig efter saken."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Este vestido te queda muy bien.",
+       "Den här klänningen klär dig väldigt bra."
+      ],
+      [
+       "Los zapatos me quedan pequeños.",
+       "Skorna är för små för mig."
+      ],
+      [
+       "La camisa le queda grande.",
+       "Skjortan är för stor för honom."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "Svenskans ”honom” kan motsvara både *lo* och *le*. Med de här verben har man alltid raden *me, te, le, nos, os, les*. Därför heter ”det intresserar honom” *le interesa*, inte *lo interesa*."
+    },
+    {
+     "t": "text",
+     "s": "Med kroppsdelar använder man artikel: *me duele la cabeza*, inte *me duele mi cabeza*. Vem som har ont framgår redan av *me*."
+    },
+    {
+     "t": "text",
+     "s": "”Jag också” heter i sådana meningar *a mí también*, och ”inte jag heller” heter *a mí tampoco*."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jag har ont i magen.",
+       "Me duele la barriga."
+      ],
+      [
+       "Har du ont i händerna?",
+       "¿Te duelen las manos?"
+      ],
+      [
+       "Farfar har ont i ryggen.",
+       "Al abuelo le duele la espalda."
+      ],
+      [
+       "Vi är intresserade av den här staden.",
+       "Nos interesa esta ciudad."
+      ],
+      [
+       "María älskar blommor.",
+       "A María le encantan las flores."
+      ],
+      [
+       "Jag tycker att det är en bra idé.",
+       "Me parece una buena idea."
+      ],
+      [
+       "Jag saknar två böcker. (de fattas)",
+       "Me faltan dos libros."
+      ],
+      [
+       "Byxorna är för stora för mig.",
+       "Los pantalones me quedan grandes."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 19"
+}
