@@ -27,7 +27,7 @@ for (const l of langs) {
   if (JSON.stringify(ui.study).includes('null') || Object.keys(ui.study).length !== 7) throw Error(l + ' study');
   for (const [k, v] of Object.entries(ui)) if (!v) throw Error(l + ' ' + k);
   ui.subtitle = sub[l];
-  const rn = new Intl.DisplayNames([l === 'gr' ? 'el' : l], { type: 'region' }); ui.variants = [rn.of('ES'), rn.of('MX')];
+  const rn = new Intl.DisplayNames([{ gr: 'el', sr: 'sr-Latn' }[l] || l], { type: 'region' }); ui.variants = [rn.of('ES'), rn.of('MX')];
   const pages = {}, lessons = [];
   for (const p of ['articles', 'pronouns', 'pronunciation', 'consonants', 'verbs', 'sentences']) pages[p] = rd(`${L}/${l}/page-${p}.json`);
   for (let i = 1; i <= 21; i++) lessons.push(rd(`${L}/${l}/lesson-${String(i).padStart(2, '0')}.json`));

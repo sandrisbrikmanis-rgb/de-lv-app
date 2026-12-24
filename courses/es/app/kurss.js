@@ -3,6 +3,7 @@
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const m = s => esc(s).replace(/\*(.+?)\*/g, '<b lang="es">$1</b>');
   const NC = ['red', 'green', 'purple', 'blue', 'orange'];
+  const APP = !!window.ES_APP; // pilnajā darba versijā (app/pilna) kurss ir lietotnes sadaļa
   let D, decks = [], view = ['menu'];
 
   const item = (go, icon, cls, title, desc, es) => `<button class="kurss-item" type="button" data-go="${go}"><span class="kurss-icon ${cls}">${icon}</span><span><strong class="kurss-item-title">${m(title)}</strong><span class="kurss-item-desc"${es ? ' lang="es"' : ''}>${m(desc)}</span></span><span class="kurss-arrow">›</span></button>`;
@@ -100,8 +101,8 @@ ${sec('study-section study-important', '❗', S.important, ps(c[9]))}</div></art
   function show(back) {
     decks = [];
     const [t, s, h] = V[view[0]](view[1]);
-    document.documentElement.lang = D.l === 'gr' ? 'el' : D.l;
-    $('title').innerHTML = m(t); $('sub').innerHTML = m(s); $('back').textContent = D.ui.back; $('back').hidden = view[0] === 'menu'; $('lang').hidden = view[0] !== 'menu';
+    if (!APP) document.documentElement.lang = D.l === 'gr' ? 'el' : D.l;
+    $('title').innerHTML = m(t); $('sub').innerHTML = m(s); $('back').textContent = APP && view[0] === 'menu' ? '✕' : D.ui.back; $('back').hidden = view[0] === 'menu' && !APP; $('lang').hidden = view[0] !== 'menu' || APP;
     body.innerHTML = h; body.querySelectorAll('[data-deck]').forEach(draw);
     body.scrollTop = back ? pos[view.join('/')] || 0 : 0;
   }
@@ -117,11 +118,13 @@ ${sec('study-section study-important', '❗', S.important, ps(c[9]))}</div></art
   document.addEventListener('click', e => {
     const b = e.target.closest('[data-go]'); if (b) return go(b.dataset.go.split('/'));
     const c = e.target.closest('[data-deck]'); if (c) { const d = decks[c.dataset.deck]; if (d.s < d.cards[d.i].a.length) d.s++; else { d.s = 0; d.i = (d.i + 1) % d.cards.length; } return draw(c); }
-    const w = e.target.closest('[data-var]'); if (w) { vr = w.dataset.var; return load(D.l); }
-    if (e.target.closest('#back')) { view = up(); show(true); }
+    const w = e.target.closest('[data-var]'); if (w) { vr = w.dataset.var; if (APP) window.EsVariant.set(vr); return load(D.l); }
+    if (e.target.closest('#back')) { if (view[0] === 'menu') return window.closeKurss(); view = up(); show(true); }
   });
   const sel = $('lang'); let l = 'lv'; try { l = localStorage.getItem('es-kurss-l') || 'lv'; } catch (e) {}
   sel.innerHTML = window.LANGS.map(([c, n]) => `<option value="${c}">${esc(n)}</option>`).join('');
   if (!window.LANGS.some(x => x[0] === l)) l = 'lv';
-  sel.value = l; sel.onchange = () => load(sel.value); load(l);
+  sel.value = l; sel.onchange = () => load(sel.value);
+  if (!APP) load(l);
+  else window.EsKurss = { open(l, v) { vr = v; view = ['menu']; if (D) show(); load(l); $('esKurss').hidden = false; }, close() { $('esKurss').hidden = true; } };
 })();
