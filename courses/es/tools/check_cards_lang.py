@@ -489,8 +489,15 @@ class _Vm:
 
 class _Huo:
     """hu: hunspell hu_HU no čaulas (apt install hunspell; LibreOffice hu_HU) — spylls ar hu_HU avarē. Vārdus ielādē partijās (preload)."""
+    def __init__(self):
+        try:
+            import hunspell; d = os.environ.get('HU_DIC', '/home/claude/cache/hu')  # pip install chunspell
+            self.h = hunspell.Hunspell('hu_HU', hunspell_data_dir=d) if os.path.exists(d + '/hu_HU.dic') else None
+        except ImportError:
+            self.h = None
+
     def lookup(self, w):
-        return hu_ord().spell(w)
+        return self.h.spell(w) if self.h else hu_ord().spell(w)
 
 
 def hu_ord():

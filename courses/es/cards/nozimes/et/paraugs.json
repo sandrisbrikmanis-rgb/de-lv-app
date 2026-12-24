@@ -1,0 +1,2310 @@
+[
+ {
+  "id": "a1:109",
+  "level": "A1",
+  "es": "la carta",
+  "type": "POLY",
+  "translation": "Kiri • Menüü • Mängukaart",
+  "forms": [
+   "carta",
+   "cartas"
+  ],
+  "explanation": [
+   "Põhiidee: carta on kiri, mis saadetakse postiga, aga ka menüü restoranis ja mängukaart.",
+   "Tähendus selgub lausest: escribir una carta – „kirja kirjutama“, pedir la carta – „menüüd paluma“, jugar a las cartas – „kaarte mängima“.",
+   "Mitmus on kõigis tähendustes sama: las cartas."
+  ],
+  "examples": [
+   {
+    "es": "He recibido una carta de mi abuela.",
+    "lv": "Ma sain vanaemalt kirja."
+   },
+   {
+    "es": "¿Nos trae la carta, por favor?",
+    "lv": "Kas te tooksite meile palun menüü?"
+   },
+   {
+    "es": "Por la noche jugamos a las cartas.",
+    "lv": "Õhtul mängime kaarte."
+   },
+   {
+    "es": "Tienes que firmar esta carta.",
+    "lv": "Sa pead sellele kirjale alla kirjutama."
+   },
+   {
+    "es": "En la carta hay mucho pescado.",
+    "lv": "Menüüs on palju kalaroogi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el mapa",
+    "meaning": "maakaart",
+    "example": "El mapa está en el coche. – Kaart on autos."
+   },
+   {
+    "word": "la tarjeta",
+    "meaning": "kaart (pangakaart, õnnitluskaart)",
+    "example": "¿Puedo pagar con tarjeta? – Kas ma saan maksta kaardiga?"
+   },
+   {
+    "word": "el menú",
+    "meaning": "päevapakkumine; menüü",
+    "example": "El menú del día cuesta doce euros. – Päevapakkumine maksab kaksteist eurot."
+   }
+  ],
+  "tip": [
+   "Restoranis mõtle menüüle, postkasti juures kirjale, mängulaua taga kaartidele.",
+   "Väljend a la carta tähendab, et toidud valitakse menüüst, mitte ei võeta päevapakkumist."
+  ],
+  "important": [
+   "Teed carta ei näita: maakaart on el mapa.",
+   "Maksmisel kasutatakse sõna la tarjeta, mitte la carta."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "carta"
+     ],
+     "purple": [
+      "kiri",
+      "menüü",
+      "mängukaart"
+     ]
+    },
+    {
+     "blue": [
+      "escribir una carta",
+      "pedir la carta",
+      "jugar a las cartas"
+     ],
+     "purple": [
+      "kirja",
+      "menüüd",
+      "kaarte"
+     ]
+    },
+    {
+     "blue": [
+      "las cartas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kirja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "menüü"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cartas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kaarte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kirjale"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Menüüs"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el mapa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "maakaart"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la tarjeta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kaart"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el menú"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "päevapakkumine",
+       "menüü"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "menüüle",
+      "kirjale",
+      "kaartidele"
+     ]
+    },
+    {
+     "blue": [
+      "a la carta"
+     ],
+     "purple": [
+      "menüüst"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "carta",
+      "el mapa"
+     ]
+    },
+    {
+     "blue": [
+      "la tarjeta",
+      "la carta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:194",
+  "level": "A2",
+  "es": "el banco",
+  "type": "POLY",
+  "translation": "Pank • Pink • Kalaparv",
+  "forms": [
+   "banco",
+   "bancos"
+  ],
+  "explanation": [
+   "Põhiidee: banco on pank, kus hoitakse raha, aga pargis on see pink, millel istutakse.",
+   "Meres on un banco de peces kalaparv.",
+   "Kõigis tähendustes on sõna meessoost: el banco, los bancos."
+  ],
+  "examples": [
+   {
+    "es": "El banco abre a las nueve.",
+    "lv": "Pank avatakse kell üheksa."
+   },
+   {
+    "es": "Nos sentamos en un banco del parque.",
+    "lv": "Me istusime pargis pingile."
+   },
+   {
+    "es": "Mi hermana trabaja en un banco.",
+    "lv": "Mu õde töötab pangas."
+   },
+   {
+    "es": "Este banco está recién pintado.",
+    "lv": "See pink on äsja värvitud."
+   },
+   {
+    "es": "Los buzos vieron un banco de peces.",
+    "lv": "Sukeldujad nägid kalaparve."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la silla",
+    "meaning": "tool",
+    "example": "La silla es muy cómoda. – Tool on väga mugav."
+   },
+   {
+    "word": "el cajero",
+    "meaning": "pangaautomaat",
+    "example": "¿Hay un cajero cerca? – Kas lähedal on pangaautomaat?"
+   },
+   {
+    "word": "la caja",
+    "meaning": "kassa; kast",
+    "example": "Pague en la caja, por favor. – Palun makske kassas."
+   }
+  ],
+  "tip": [
+   "Vaata tegusõna: sentarse en un banco – „pingile istuma“, sacar dinero del banco – „pangast raha välja võtma“.",
+   "Kui juures on sõna peces (kalad), on banco alati kalaparv."
+  ],
+  "important": [
+   "Lause Estoy en el banco võib tähendada „olen pangas“ või „olen pingil“; seda näitab olukord.",
+   "Seljatoega iste ühele inimesele on la silla, mitte el banco."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "banco"
+     ],
+     "purple": [
+      "pank",
+      "pink"
+     ]
+    },
+    {
+     "blue": [
+      "un banco de peces"
+     ],
+     "purple": [
+      "kalaparv"
+     ]
+    },
+    {
+     "blue": [
+      "el banco",
+      "los bancos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pank"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pingile"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pangas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pink"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kalaparve"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la silla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tool"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cajero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pangaautomaat"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la caja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kassa",
+       "kast"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sentarse en un banco",
+      "sacar dinero del banco"
+     ],
+     "purple": [
+      "pingile",
+      "pangast"
+     ]
+    },
+    {
+     "blue": [
+      "peces",
+      "banco"
+     ],
+     "purple": [
+      "kalaparv"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estoy en el banco"
+     ],
+     "purple": [
+      "pangas",
+      "pingil"
+     ]
+    },
+    {
+     "blue": [
+      "la silla",
+      "el banco"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:658",
+  "level": "A1",
+  "es": "el tiempo",
+  "type": "POLY",
+  "translation": "Aeg • Ilm • Poolaeg",
+  "forms": [
+   "tiempo"
+  ],
+  "explanation": [
+   "Põhiidee: tiempo on aeg, mis möödub, ja ka ilm õues.",
+   "Ilma kohta küsitakse: ¿Qué tiempo hace? Kui tahetakse teada, kui kaua miski kestab, küsitakse: ¿Cuánto tiempo?",
+   "Spordis on el primer tiempo esimene poolaeg ja el segundo tiempo teine poolaeg."
+  ],
+  "examples": [
+   {
+    "es": "No tengo tiempo hoy.",
+    "lv": "Mul ei ole täna aega."
+   },
+   {
+    "es": "Hoy hace buen tiempo.",
+    "lv": "Täna on ilus ilm."
+   },
+   {
+    "es": "El tiempo cambia mucho en abril.",
+    "lv": "Aprillis muutub ilm tihti."
+   },
+   {
+    "es": "¿Cuánto tiempo necesitas?",
+    "lv": "Kui palju aega sul vaja on?"
+   },
+   {
+    "es": "Marcaron dos goles en el primer tiempo.",
+    "lv": "Nad lõid esimesel poolajal kaks väravat."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la hora",
+    "meaning": "tund; kellaaeg",
+    "example": "¿Qué hora es? – Mis kell on?"
+   },
+   {
+    "word": "la vez",
+    "meaning": "kord",
+    "example": "Lo he leído una vez. – Ma olen seda ühe korra lugenud."
+   },
+   {
+    "word": "el clima",
+    "meaning": "kliima",
+    "example": "El clima del sur es seco. – Lõuna kliima on kuiv."
+   }
+  ],
+  "tip": [
+   "Kui kõrval on buen või mal, räägitakse tavaliselt ilmast: hace mal tiempo – on halb ilm. Aga hace mucho tiempo tähendab „ammu“.",
+   "Eesti keeles on aeg ja ilm kaks eri sõna, hispaania keeles on mõlemad tiempo."
+  ],
+  "important": [
+   "Kellaaega ei küsita sõnaga tiempo: ütle ¿Qué hora es?",
+   "„Kolm korda“ on tres veces, mitte „tres tiempos“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tiempo"
+     ],
+     "purple": [
+      "aeg",
+      "ilm"
+     ]
+    },
+    {
+     "blue": [
+      "¿Qué tiempo hace?",
+      "¿Cuánto tiempo?"
+     ],
+     "purple": [
+      "Ilma"
+     ]
+    },
+    {
+     "blue": [
+      "el primer tiempo",
+      "el segundo tiempo"
+     ],
+     "purple": [
+      "poolaeg"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aega"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ilm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ilm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aega"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "poolajal"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la hora"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tund",
+       "kellaaeg"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vez"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kord"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el clima"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kliima"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "buen",
+      "mal",
+      "hace mal tiempo",
+      "hace mucho tiempo"
+     ],
+     "purple": [
+      "ilmast",
+      "ilm"
+     ]
+    },
+    {
+     "blue": [
+      "tiempo"
+     ],
+     "purple": [
+      "aeg",
+      "ilm"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tiempo",
+      "¿Qué hora es?"
+     ]
+    },
+    {
+     "blue": [
+      "tres veces"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:349",
+  "level": "A1",
+  "es": "la tienda",
+  "type": "POLY",
+  "translation": "Pood • Telk",
+  "forms": [
+   "tienda",
+   "tiendas"
+  ],
+  "explanation": [
+   "Põhiidee: tienda on tavaliselt pood, aga matkal on see telk.",
+   "Et oleks selge, millest jutt käib, nimetatakse telki täisnimega: la tienda de campaña.",
+   "Poe liiki näitab eessõna de: una tienda de ropa – rõivapood."
+  ],
+  "examples": [
+   {
+    "es": "La tienda cierra a las ocho.",
+    "lv": "Pood suletakse kell kaheksa."
+   },
+   {
+    "es": "Dormimos en una tienda de campaña.",
+    "lv": "Me magasime telgis."
+   },
+   {
+    "es": "Hay una tienda de zapatos en esta calle.",
+    "lv": "Sellel tänaval on kingapood."
+   },
+   {
+    "es": "La tienda es para tres personas.",
+    "lv": "Telk on kolmele inimesele."
+   },
+   {
+    "es": "¿Me ayudas a montar la tienda?",
+    "lv": "Kas sa aitad mul telgi üles panna?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el supermercado",
+    "meaning": "supermarket",
+    "example": "Compro la leche en el supermercado. – Ma ostan piima supermarketist."
+   },
+   {
+    "word": "el mercado",
+    "meaning": "turg",
+    "example": "El mercado abre los sábados. – Turg on laupäeviti avatud."
+   },
+   {
+    "word": "el centro comercial",
+    "meaning": "kaubanduskeskus",
+    "example": "Quedamos en el centro comercial. – Saame kokku kaubanduskeskuses."
+   }
+  ],
+  "tip": [
+   "Koos sõnadega montar (üles panema) ja dormir en (magama) on tienda telk, koos sõnadega comprar (ostma) ja abrir (avama) pood.",
+   "Väljend ir de tiendas tähendab „mööda poode käima“."
+  ],
+  "important": [
+   "Suurt toidupoodi nimetatakse tavaliselt el supermercado, mitte la tienda.",
+   "Mõlemas tähenduses on sõna naissoost: una tienda pequeña – väike pood või väike telk."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tienda"
+     ],
+     "purple": [
+      "pood",
+      "telk"
+     ]
+    },
+    {
+     "blue": [
+      "la tienda de campaña"
+     ],
+     "purple": [
+      "telki"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "una tienda de ropa"
+     ],
+     "purple": [
+      "Poe",
+      "rõivapood"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pood"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "telgis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kingapood"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Telk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "telgi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el supermercado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "supermarket"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mercado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "turg"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el centro comercial"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kaubanduskeskus"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "montar",
+      "dormir en",
+      "tienda",
+      "comprar",
+      "abrir"
+     ],
+     "purple": [
+      "telk",
+      "pood"
+     ]
+    },
+    {
+     "blue": [
+      "ir de tiendas"
+     ],
+     "purple": [
+      "poode"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el supermercado",
+      "la tienda"
+     ],
+     "purple": [
+      "toidupoodi"
+     ]
+    },
+    {
+     "blue": [
+      "una tienda pequeña"
+     ],
+     "purple": [
+      "pood",
+      "telk"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1227",
+  "level": "A2",
+  "es": "la cola",
+  "type": "POLY",
+  "translation": "Järjekord • Saba • Liim",
+  "forms": [
+   "cola"
+  ],
+  "explanation": [
+   "Põhiidee: cola on looma saba ja ka inimeste järjekord, kus oodatakse.",
+   "„Järjekorras seisma“ on hacer cola. „Järjekorda asuma“ on ponerse a la cola.",
+   "Cola on ka liim, eriti puidu ja paberi liimimiseks."
+  ],
+  "examples": [
+   {
+    "es": "Hay mucha cola en la panadería.",
+    "lv": "Pagariäris on pikk järjekord."
+   },
+   {
+    "es": "El gato tiene la cola negra.",
+    "lv": "Kassil on must saba."
+   },
+   {
+    "es": "Hicimos cola media hora.",
+    "lv": "Me seisime pool tundi järjekorras."
+   },
+   {
+    "es": "Pega la madera con cola.",
+    "lv": "Liimi puit liimiga kokku."
+   },
+   {
+    "es": "El perro mueve la cola.",
+    "lv": "Koer liputab saba."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la fila",
+    "meaning": "rida (istekohtade või inimeste)",
+    "example": "Estamos en la segunda fila. – Me oleme teises reas."
+   },
+   {
+    "word": "el pegamento",
+    "meaning": "liim",
+    "example": "¿Tienes pegamento? – Kas sul on liimi?"
+   },
+   {
+    "word": "el rabo",
+    "meaning": "saba",
+    "example": "El perro tiene el rabo corto. – Koeral on lühike saba."
+   }
+  ],
+  "tip": [
+   "Kujuta ette, et inimeste järjekord on ukse taga nagu pikk saba – siis on mõlemad tähendused kerge meelde jätta.",
+   "Kui kõrval on hacer, on mõeldud järjekorda, kui juttu on loomast, siis saba."
+  ],
+  "important": [
+   "Istmerida kinos on la fila, mitte la cola.",
+   "Joogi nimi on la Coca-Cola või el refresco de cola; see on teine sõna, mida kirjutatakse samamoodi."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cola"
+     ],
+     "purple": [
+      "saba",
+      "järjekord"
+     ]
+    },
+    {
+     "blue": [
+      "hacer cola",
+      "ponerse a la cola"
+     ],
+     "purple": [
+      "Järjekorras",
+      "Järjekorda"
+     ]
+    },
+    {
+     "blue": [
+      "Cola"
+     ],
+     "purple": [
+      "liim"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "järjekord"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "saba"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "järjekorras"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "liimiga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "saba"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la fila"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rida"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pegamento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "liim"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el rabo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "saba"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "järjekord",
+      "saba"
+     ]
+    },
+    {
+     "blue": [
+      "hacer"
+     ],
+     "purple": [
+      "järjekorda",
+      "saba"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la fila",
+      "la cola"
+     ]
+    },
+    {
+     "blue": [
+      "la Coca-Cola",
+      "el refresco de cola"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:791",
+  "level": "A2",
+  "es": "la vela",
+  "type": "POLY",
+  "translation": "Küünal • Puri",
+  "forms": [
+   "vela",
+   "velas"
+  ],
+  "explanation": [
+   "Põhiidee: vela on küünal, mis põleb, ja ka laeva puri.",
+   "Küünaldest rääkides kasutatakse sõnu encender (süütama) ja apagar (kustutama), purjedest rääkides sõnu barco (laev) ja viento (tuul).",
+   "Purjetamine kui spordiala on la vela ja purjekas on el barco de vela."
+  ],
+  "examples": [
+   {
+    "es": "Enciende una vela, por favor.",
+    "lv": "Palun süüta küünal."
+   },
+   {
+    "es": "El barco tiene una vela blanca.",
+    "lv": "Paadil on valge puri."
+   },
+   {
+    "es": "La tarta tiene diez velas.",
+    "lv": "Tordil on kümme küünalt."
+   },
+   {
+    "es": "El viento rompió la vela.",
+    "lv": "Tuul rebis purje katki."
+   },
+   {
+    "es": "Cenamos a la luz de las velas.",
+    "lv": "Me sõime õhtust küünlavalgel."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la lámpara",
+    "meaning": "lamp",
+    "example": "La lámpara no funciona. – Lamp ei tööta."
+   },
+   {
+    "word": "la bombilla",
+    "meaning": "lambipirn",
+    "example": "Hay que cambiar la bombilla. – Lambipirn tuleb ära vahetada."
+   },
+   {
+    "word": "el barco",
+    "meaning": "laev; paat",
+    "example": "El barco sale a las diez. – Laev väljub kell kümme."
+   }
+  ],
+  "tip": [
+   "Tordil ja laual on küünal, laeval on puri.",
+   "Väljend pasar la noche en vela tähendab „terve öö magamata olema“. Vanasti istuti öösel üleval küünla juures ja nii on seda kerge meelde jätta."
+  ],
+  "important": [
+   "Mõlemas tähenduses on sõna naissoost: la vela, las velas.",
+   "Ära aja segi sõnu vela ja velo: el velo on loor."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vela"
+     ],
+     "purple": [
+      "küünal",
+      "puri"
+     ]
+    },
+    {
+     "blue": [
+      "encender",
+      "apagar",
+      "barco",
+      "viento"
+     ],
+     "purple": [
+      "Küünaldest",
+      "purjedest"
+     ]
+    },
+    {
+     "blue": [
+      "la vela",
+      "el barco de vela"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "küünal"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "puri"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "küünalt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "purje"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "küünlavalgel"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la lámpara"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lamp"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la bombilla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lambipirn"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el barco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "laev",
+       "paat"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "küünal",
+      "puri"
+     ]
+    },
+    {
+     "blue": [
+      "pasar la noche en vela"
+     ],
+     "purple": [
+      "küünla"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la vela",
+      "las velas"
+     ]
+    },
+    {
+     "blue": [
+      "vela",
+      "velo",
+      "el velo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:830",
+  "level": "A2",
+  "es": "la cuenta",
+  "type": "POLY",
+  "translation": "Konto • Arve • Arvutus",
+  "forms": [
+   "cuenta",
+   "cuentas"
+  ],
+  "explanation": [
+   "Põhiidee: cuenta on pangas konto, restoranis arve ja matemaatikas arvutus.",
+   "Pangas öeldakse abrir una cuenta – „kontot avama“. Kohvikus öeldakse pedir la cuenta – „arvet paluma“.",
+   "Mitmuses tähendab hacer cuentas „arvutama“."
+  ],
+  "examples": [
+   {
+    "es": "La cuenta, por favor.",
+    "lv": "Arve, palun!"
+   },
+   {
+    "es": "Quiero abrir una cuenta en este banco.",
+    "lv": "Ma soovin selles pangas konto avada."
+   },
+   {
+    "es": "Esta cuenta está mal: dos y dos son cuatro.",
+    "lv": "See arvutus on vale: kaks pluss kaks on neli."
+   },
+   {
+    "es": "¿Quién paga la cuenta?",
+    "lv": "Kes arve maksab?"
+   },
+   {
+    "es": "He olvidado la contraseña de mi cuenta.",
+    "lv": "Ma olen oma konto parooli unustanud."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la factura",
+    "meaning": "arve (teenuse või kauba eest)",
+    "example": "La factura de la luz es muy alta. – Elektriarve on väga suur."
+   },
+   {
+    "word": "el cuento",
+    "meaning": "muinasjutt; jutt",
+    "example": "Léeme un cuento. – Loe mulle üks muinasjutt."
+   },
+   {
+    "word": "el recibo",
+    "meaning": "kviitung",
+    "example": "Guarda el recibo. – Hoia kviitung alles."
+   }
+  ],
+  "tip": [
+   "Restoranis on cuenta arve, pangas ja internetis konto, matemaatikas arvutus.",
+   "Väljend darse cuenta de tähendab „märkama“ või „taipama“: Me di cuenta tarde. – Ma taipasin seda liiga hilja."
+  ],
+  "important": [
+   "Elektri- või telefoniarve on tavaliselt la factura, mitte la cuenta.",
+   "Ära aja segi sõnu la cuenta ja el cuento: üks täht muudab „arve“ „muinasjutuks“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuenta"
+     ],
+     "purple": [
+      "konto",
+      "arve",
+      "arvutus"
+     ]
+    },
+    {
+     "blue": [
+      "abrir una cuenta",
+      "pedir la cuenta"
+     ],
+     "purple": [
+      "kontot",
+      "arvet"
+     ]
+    },
+    {
+     "blue": [
+      "hacer cuentas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Arve"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "konto"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "arvutus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "arve"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "konto"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la factura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "arve"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cuento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "muinasjutt",
+       "jutt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el recibo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kviitung"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cuenta"
+     ],
+     "purple": [
+      "arve",
+      "konto",
+      "arvutus"
+     ]
+    },
+    {
+     "blue": [
+      "darse cuenta de",
+      "Me di cuenta tarde."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la factura",
+      "la cuenta"
+     ]
+    },
+    {
+     "blue": [
+      "la cuenta",
+      "el cuento"
+     ],
+     "purple": [
+      "arve"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1363",
+  "level": "A2",
+  "es": "la estación",
+  "type": "POLY",
+  "translation": "Jaam • Aastaaeg",
+  "forms": [
+   "estación",
+   "estaciones"
+  ],
+  "explanation": [
+   "Põhiidee: estación on jaam, kus rong peatub, ja ka aastaaeg.",
+   "Et oleks selge, millest jutt käib, öeldakse la estación de tren – raudteejaam ja la estación del año – aastaaeg.",
+   "Mitmuses kaob rõhumärk: la estación, las estaciones."
+  ],
+  "examples": [
+   {
+    "es": "El tren llega a la estación a las seis.",
+    "lv": "Rong jõuab jaama kell kuus."
+   },
+   {
+    "es": "El otoño es mi estación favorita.",
+    "lv": "Sügis on mu lemmikaastaaeg."
+   },
+   {
+    "es": "¿Dónde está la estación de metro?",
+    "lv": "Kus on metroojaam?"
+   },
+   {
+    "es": "El año tiene cuatro estaciones.",
+    "lv": "Aastas on neli aastaaega."
+   },
+   {
+    "es": "Te espero delante de la estación.",
+    "lv": "Ma ootan sind jaama ees."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la parada",
+    "meaning": "peatus",
+    "example": "La parada de autobús está allí. – Bussipeatus on seal."
+   },
+   {
+    "word": "la temporada",
+    "meaning": "hooaeg",
+    "example": "La temporada de fútbol empieza en agosto. – Jalgpallihooaeg algab augustis."
+   },
+   {
+    "word": "el andén",
+    "meaning": "perroon",
+    "example": "El tren sale del andén dos. – Rong väljub teiselt perroonilt."
+   }
+  ],
+  "tip": [
+   "Kui lauses on tren, metro või autobús, on see jaam, kui año, verano või invierno, siis aastaaeg.",
+   "Aastaajad hispaania keeles: la primavera, el verano, el otoño, el invierno."
+  ],
+  "important": [
+   "Bussipeatus tänaval on la parada, aga bussijaam on la estación de autobuses.",
+   "Spordi- või turismihooaeg on la temporada, mitte la estación."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estación"
+     ],
+     "purple": [
+      "jaam",
+      "aastaaeg"
+     ]
+    },
+    {
+     "blue": [
+      "la estación de tren",
+      "la estación del año"
+     ],
+     "purple": [
+      "raudteejaam",
+      "aastaaeg"
+     ]
+    },
+    {
+     "blue": [
+      "la estación",
+      "las estaciones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jaama"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lemmikaastaaeg"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "metroojaam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aastaaega"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jaama"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la parada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "peatus"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la temporada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hooaeg"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el andén"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "perroon"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tren",
+      "metro",
+      "autobús",
+      "año",
+      "verano",
+      "invierno"
+     ],
+     "purple": [
+      "jaam",
+      "aastaaeg"
+     ]
+    },
+    {
+     "blue": [
+      "la primavera",
+      "el verano",
+      "el otoño",
+      "el invierno"
+     ],
+     "purple": [
+      "Aastaajad"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la parada",
+      "la estación de autobuses"
+     ]
+    },
+    {
+     "blue": [
+      "la temporada",
+      "la estación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1224",
+  "level": "A2",
+  "es": "el sueño",
+  "type": "POLY",
+  "translation": "Uni • Unenägu, unistus",
+  "forms": [
+   "sueño",
+   "sueños"
+  ],
+  "explanation": [
+   "Põhiidee: sueño on uni ja ka unenägu, mida nähakse öösel, või unistus, mis inimesel elus on.",
+   "Tengo sueño tähendab „mul on uni“. He tenido un sueño tähendab „ma nägin unenägu“.",
+   "Artikkel un viitab tavaliselt unenäole või unistusele: un sueño. Mitmus los sueños on unenäod või unistused."
+  ],
+  "examples": [
+   {
+    "es": "Tengo mucho sueño.",
+    "lv": "Mul on kange uni."
+   },
+   {
+    "es": "Esta noche he tenido un sueño raro.",
+    "lv": "Täna öösel nägin ma imelikku unenägu."
+   },
+   {
+    "es": "El café me quita el sueño.",
+    "lv": "Kohv viib mul une ära."
+   },
+   {
+    "es": "Su sueño es vivir en la playa.",
+    "lv": "Tema unistus on elada mere ääres."
+   },
+   {
+    "es": "Por fin se cumplieron sus sueños.",
+    "lv": "Lõpuks täitusid tema unistused."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dormir",
+    "meaning": "magama",
+    "example": "Los niños duermen. – Lapsed magavad."
+   },
+   {
+    "word": "soñar",
+    "meaning": "unistama; und nägema",
+    "example": "Sueño con viajar mucho. – Ma unistan sellest, et saaksin palju reisida."
+   },
+   {
+    "word": "cansado",
+    "meaning": "väsinud",
+    "example": "Estoy cansado del viaje. – Ma olen reisist väsinud."
+   }
+  ],
+  "tip": [
+   "Koos sõnaga tener ja ilma artiklita on see uni: tener sueño. Sõnade un või mi järel on see tavaliselt unenägu või unistus.",
+   "Sueño on ka tegusõna soñar vorm: yo sueño – ma unistan."
+  ],
+  "important": [
+   "„Mul on uni“ on tengo sueño, mitte „soy sueño“ ega „estoy sueño“.",
+   "Millestki unistama või kedagi unes nägema on soñar con: Sueño contigo. – Ma unistan sinust."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sueño"
+     ],
+     "purple": [
+      "uni",
+      "unenägu",
+      "unistus"
+     ]
+    },
+    {
+     "blue": [
+      "Tengo sueño",
+      "He tenido un sueño"
+     ],
+     "purple": [
+      "uni",
+      "unenägu"
+     ]
+    },
+    {
+     "blue": [
+      "un",
+      "un sueño",
+      "los sueños"
+     ],
+     "purple": [
+      "unenäole",
+      "unistusele",
+      "unenäod",
+      "unistused"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "unenägu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "une"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "unistus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueños"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "unistused"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dormir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "magama"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "soñar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "unistama",
+       "und nägema"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cansado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "väsinud"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tener",
+      "tener sueño",
+      "un",
+      "mi"
+     ],
+     "purple": [
+      "uni",
+      "unenägu",
+      "unistus"
+     ]
+    },
+    {
+     "blue": [
+      "Sueño",
+      "soñar",
+      "yo sueño"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tengo sueño"
+     ],
+     "purple": [
+      "uni"
+     ]
+    },
+    {
+     "blue": [
+      "soñar con",
+      "Sueño contigo."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1456",
+  "level": "A2",
+  "es": "llevar",
+  "type": "POLY",
+  "translation": "Kandma, viima (asju) • Viima (inimest) • Kandma (seljas) • Juba olema (mingi aeg)",
+  "forms": [
+   "llevar",
+   "llevo",
+   "lleva",
+   "llevas"
+  ],
+  "explanation": [
+   "Põhiidee: llevar tähendab „viima“ – midagi või kedagi mujale toimetama – ja ka „kandma“, kui jutt on riietest.",
+   "Koos ajavahemikuga näitab llevar, kui kaua miski on juba kestnud: Llevo una hora aquí. – Ma olen siin juba tund aega olnud.",
+   "Oleviku vormid on reeglipärased: llevo, llevas, lleva."
+  ],
+  "examples": [
+   {
+    "es": "El camarero lleva los platos a la mesa.",
+    "lv": "Kelner viib taldrikud lauda."
+   },
+   {
+    "es": "¿Me llevas a la estación?",
+    "lv": "Kas sa viid mu jaama?"
+   },
+   {
+    "es": "Hoy llevo una camisa azul.",
+    "lv": "Täna on mul seljas sinine särk."
+   },
+   {
+    "es": "Mi abuelo lleva gafas.",
+    "lv": "Mu vanaisa kannab prille."
+   },
+   {
+    "es": "Llevo dos años en España.",
+    "lv": "Ma olen Hispaanias olnud juba kaks aastat."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "traer",
+    "meaning": "(siia) tooma",
+    "example": "¿Me traes un vaso de agua? – Kas sa tood mulle klaasi vett?"
+   },
+   {
+    "word": "ponerse",
+    "meaning": "selga panema",
+    "example": "Me pongo el abrigo. – Ma panen mantli selga."
+   },
+   {
+    "word": "coger",
+    "meaning": "võtma",
+    "example": "Coge las llaves. – Võta võtmed."
+   }
+  ],
+  "tip": [
+   "Llevar näitab suunda „sinna“, traer suunda „siia“.",
+   "Kui sõna llevar järel on riideese või prillid, on tähendus tavaliselt „kandma“, kui aeg (una hora, dos años), siis on miski juba kestnud."
+  ],
+  "important": [
+   "Llevar kirjeldab seda, mis on juba seljas. Riietumise hetkel öeldakse ponerse: Me pongo el abrigo.",
+   "„Ma olen siin juba aasta olnud“ on tavaliselt Llevo un año aquí, mitte „Estoy un año aquí“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "llevar"
+     ],
+     "purple": [
+      "viima",
+      "kandma"
+     ]
+    },
+    {
+     "blue": [
+      "llevar",
+      "Llevo una hora aquí."
+     ],
+     "purple": [
+      "juba",
+      "olen",
+      "olnud"
+     ]
+    },
+    {
+     "blue": [
+      "llevo",
+      "llevas",
+      "lleva"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lleva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viib"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llevas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viid"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llevo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "on",
+       "seljas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lleva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kannab"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Llevo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "olen",
+       "olnud juba"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "traer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       " tooma"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ponerse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "selga panema"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "coger"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "võtma"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Llevar",
+      "traer"
+     ]
+    },
+    {
+     "blue": [
+      "llevar",
+      "una hora",
+      "dos años"
+     ],
+     "purple": [
+      "kandma",
+      "juba"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Llevar",
+      "ponerse",
+      "Me pongo el abrigo."
+     ]
+    },
+    {
+     "blue": [
+      "Llevo un año aquí"
+     ],
+     "purple": [
+      "olen",
+      "juba",
+      "olnud"
+     ]
+    }
+   ]
+  }
+ }
+]

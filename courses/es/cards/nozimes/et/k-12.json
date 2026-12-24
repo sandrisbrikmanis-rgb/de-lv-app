@@ -1,0 +1,10728 @@
+[
+ {
+  "id": "b1:3415",
+  "level": "B1",
+  "es": "limitado",
+  "type": "POLY",
+  "translation": "Piiratud (aeg, hulk) • Piiratud (vaimselt)",
+  "forms": [
+   "limitado",
+   "limitada",
+   "limitadas"
+  ],
+  "explanation": [
+   "Põhiidee: limitado on piiratud – aega, kohti või raha ei ole palju. Inimese kohta öelduna võib see tähendada „vaimselt piiratud“, väheste võimetega.",
+   "Sõna ühildub nimisõnaga: un tiempo limitado, una oferta limitada.",
+   "See on tegusõna limitar (piirama) kesksõna: limitado a diez personas – kuni kümnele inimesele."
+  ],
+  "examples": [
+   {
+    "es": "Las plazas son limitadas.",
+    "lv": "Kohtade arv on piiratud."
+   },
+   {
+    "es": "Es buena persona, pero un poco limitado.",
+    "lv": "Ta on hea inimene, aga natuke piiratud."
+   },
+   {
+    "es": "Tenemos un tiempo limitado para el examen.",
+    "lv": "Meil on eksamiks piiratud aeg."
+   },
+   {
+    "es": "El jefe tiene ideas muy limitadas.",
+    "lv": "Ülemusel on väga piiratud vaated."
+   },
+   {
+    "es": "La oferta es por tiempo limitado.",
+    "lv": "Pakkumine kehtib piiratud aja jooksul."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ilimitado",
+    "meaning": "piiramatu",
+    "example": "Tengo internet ilimitado. – Mul on piiramatu internet."
+   },
+   {
+    "word": "escaso",
+    "meaning": "napp; ebapiisav",
+    "example": "El agua es escasa en verano. – Suvel on vett vähe."
+   },
+   {
+    "word": "tonto",
+    "meaning": "rumal; loll",
+    "example": "No soy tonto, solo estoy cansado. – Ma ei ole loll, ma olen lihtsalt väsinud."
+   }
+  ],
+  "tip": [
+   "Asjade puhul (tiempo, plazas, oferta) käib piiratud koguse või aja kohta, inimese või sõna ideas puhul mõnikord mõistuse kohta.",
+   "Liikluses tähendab velocidad limitada piiratud kiirust."
+  ],
+  "important": [
+   "Inimese kohta on limitado halvustav sõna, seepärast kasuta seda ettevaatlikult.",
+   "Piir on el límite rõhumärgiga, aga limitado kirjutatakse ilma selleta."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "limitado"
+     ],
+     "purple": [
+      "piiratud"
+     ]
+    },
+    {
+     "blue": [
+      "un tiempo limitado",
+      "una oferta limitada"
+     ]
+    },
+    {
+     "blue": [
+      "limitar",
+      "limitado a diez personas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "limitadas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "piiratud"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "limitado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "piiratud"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "limitado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "piiratud"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "limitadas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "piiratud"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "limitado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "piiratud"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ilimitado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "piiramatu"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "escaso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "napp",
+       "ebapiisav"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tonto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rumal",
+       "loll"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tiempo",
+      "plazas",
+      "oferta",
+      "ideas"
+     ],
+     "purple": [
+      "piiratud"
+     ]
+    },
+    {
+     "blue": [
+      "velocidad limitada"
+     ],
+     "purple": [
+      "piiratud"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "limitado"
+     ]
+    },
+    {
+     "blue": [
+      "el límite",
+      "limitado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3421",
+  "level": "B1",
+  "es": "la confirmación",
+  "type": "POLY",
+  "translation": "Kinnitus • Konfirmatsioon",
+  "forms": [
+   "confirmación",
+   "confirmaciones"
+  ],
+  "explanation": [
+   "Põhiidee: confirmación on kinnitus, et broneering või teade on õige. Kirikus on see konfirmatsioon.",
+   "Katoliku kirikus, mis on Hispaanias kõige levinum, nimetatakse seda sakramenti eesti keeles täpsemalt kinnitamiseks, luteri kirikus on see leeriõnnistamine.",
+   "Sõna tuleb tegusõnast confirmar (kinnitama). Mitmuses kaob rõhumärk: las confirmaciones."
+  ],
+  "examples": [
+   {
+    "es": "He recibido la confirmación de la reserva.",
+    "lv": "Olen saanud broneeringu kinnituse."
+   },
+   {
+    "es": "Mañana es la confirmación de mi sobrina en la iglesia.",
+    "lv": "Homme on kirikus mu õetütre konfirmatsioon."
+   },
+   {
+    "es": "Esperamos la confirmación del médico.",
+    "lv": "Me ootame arsti kinnitust."
+   },
+   {
+    "es": "Para la confirmación le regalaron un reloj.",
+    "lv": "Konfirmatsiooniks kingiti talle käekell."
+   },
+   {
+    "es": "Sin confirmación no compro el billete.",
+    "lv": "Ilma kinnituseta ma piletit ei osta."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el bautizo",
+    "meaning": "ristimine",
+    "example": "El bautizo es el domingo. – Ristimine on pühapäeval."
+   },
+   {
+    "word": "la comunión",
+    "meaning": "armulaud; esimene armulaud",
+    "example": "Mi hija hace la comunión en mayo. – Mu tütrel on mais esimene armulaud."
+   },
+   {
+    "word": "la respuesta",
+    "meaning": "vastus",
+    "example": "Todavía no tengo respuesta. – Mul ei ole veel vastust."
+   }
+  ],
+  "tip": [
+   "Kui kõrval on reserva, pedido või correo, on see kinnitus, kui iglesia või noorele tehtav kingitus, siis konfirmatsioon.",
+   "Konfirmeeritud saama on confirmarse, aga broneeringut kinnitama on confirmar la reserva."
+  ],
+  "important": [
+   "La comunión toimub tavaliselt varem, lapsepõlves, la confirmación hiljem.",
+   "La confirmación on nimisõna. Kui palud midagi kinnitada, ütle confirme, por favor."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "confirmación"
+     ],
+     "purple": [
+      "kinnitus",
+      "konfirmatsioon"
+     ]
+    },
+    {
+     "purple": [
+      "kinnitamiseks",
+      "leeriõnnistamine"
+     ]
+    },
+    {
+     "blue": [
+      "confirmar",
+      "las confirmaciones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "confirmación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kinnituse"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "confirmación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "konfirmatsioon"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "confirmación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kinnitust"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "confirmación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Konfirmatsiooniks"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "confirmación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kinnituseta"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el bautizo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ristimine"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la comunión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "armulaud",
+       "esimene armulaud"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la respuesta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vastus"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "reserva",
+      "pedido",
+      "correo",
+      "iglesia"
+     ],
+     "purple": [
+      "kinnitus",
+      "konfirmatsioon"
+     ]
+    },
+    {
+     "blue": [
+      "confirmarse",
+      "confirmar la reserva"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "La comunión",
+      "la confirmación"
+     ]
+    },
+    {
+     "blue": [
+      "La confirmación",
+      "confirme, por favor"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3450",
+  "level": "B1",
+  "es": "el ladrón",
+  "type": "POLY",
+  "translation": "Varas • Harupesa",
+  "forms": [
+   "ladrón",
+   "ladrona",
+   "ladrones"
+  ],
+  "explanation": [
+   "Põhiidee: ladrón on varas, aga kodus nimetatakse nii ka harupesa, mis pannakse pistikupessa, et ühendada mitu seadet.",
+   "Naine on la ladrona. Mitmuses kaob rõhumärk: los ladrones.",
+   "Tähenduses „harupesa“ on sõna alati meessoost: un ladrón."
+  ],
+  "examples": [
+   {
+    "es": "El ladrón entró por la ventana.",
+    "lv": "Varas pääses sisse aknast."
+   },
+   {
+    "es": "Necesito un ladrón para enchufar la lámpara y la radio.",
+    "lv": "Mul on vaja harupesa, et ühendada lamp ja raadio."
+   },
+   {
+    "es": "La policía detuvo a dos ladrones.",
+    "lv": "Politsei pidas kinni kaks varast."
+   },
+   {
+    "es": "La ladrona llevaba un abrigo negro.",
+    "lv": "Vargal oli seljas must mantel."
+   },
+   {
+    "es": "No pongas la estufa en un ladrón.",
+    "lv": "Ära ühenda soojapuhurit harupessa!"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el enchufe",
+    "meaning": "pistikupesa; pistik",
+    "example": "El enchufe está detrás de la cama. – Pistikupesa on voodi taga."
+   },
+   {
+    "word": "el robo",
+    "meaning": "vargus; rööv",
+    "example": "El robo fue de noche. – Vargus toimus öösel."
+   },
+   {
+    "word": "robar",
+    "meaning": "varastama",
+    "example": "Me han robado el bolso. – Mul varastati kott ära."
+   }
+  ],
+  "tip": [
+   "Kui kõrval on policía, robar või banco, on see varas, kui enchufe või lamp, siis harupesa.",
+   "Meelde aitab jätta nali: harupesa justkui „varastab“ pistikupesast voolu."
+  ],
+  "important": [
+   "Taskuvaras on el carterista, sõnast la cartera (rahakott).",
+   "Vargus on el robo, aga inimene on el ladrón. Ära aja neid sõnu segi."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ladrón"
+     ],
+     "purple": [
+      "varas",
+      "harupesa"
+     ]
+    },
+    {
+     "blue": [
+      "la ladrona",
+      "los ladrones"
+     ]
+    },
+    {
+     "blue": [
+      "un ladrón"
+     ],
+     "purple": [
+      "harupesa"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ladrón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Varas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ladrón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "harupesa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ladrones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "varast"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ladrona"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vargal"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ladrón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "harupessa"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el enchufe"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pistikupesa",
+       "pistik"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el robo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vargus",
+       "rööv"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "robar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "varastama"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "policía",
+      "robar",
+      "banco",
+      "enchufe"
+     ],
+     "purple": [
+      "varas",
+      "harupesa"
+     ]
+    },
+    {
+     "purple": [
+      "harupesa"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el carterista",
+      "la cartera"
+     ]
+    },
+    {
+     "blue": [
+      "el robo",
+      "el ladrón"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3454",
+  "level": "B1",
+  "es": "ingresar",
+  "type": "POLY",
+  "translation": "Kontole kandma • Sisse astuma • Haiglasse panema",
+  "forms": [
+   "ingresar",
+   "ingreso",
+   "ingresa",
+   "ingresó",
+   "ingresado",
+   "ingresaron"
+  ],
+  "explanation": [
+   "Põhiidee: ingresar tähendab, et miski või keegi jõuab kuhugi sisse: raha kantakse kontole, inimene astub ülikooli sisse, haige aga pannakse haiglasse.",
+   "Kohta väljendab eessõna en: ingresar en el ejército – sõjaväkke astuma.",
+   "Patsient on ingresado: estar ingresado – haiglas olema."
+  ],
+  "examples": [
+   {
+    "es": "Quiero ingresar dinero en mi cuenta.",
+    "lv": "Ma tahan raha oma kontole kanda."
+   },
+   {
+    "es": "Mi hermano ingresó en la universidad en septiembre.",
+    "lv": "Mu vend astus septembris ülikooli sisse."
+   },
+   {
+    "es": "La ingresaron anoche con fiebre alta.",
+    "lv": "Ta pandi eile õhtul kõrge palavikuga haiglasse."
+   },
+   {
+    "es": "La empresa me ingresa el sueldo el día uno.",
+    "lv": "Firma kannab mulle palga kontole esimesel kuupäeval."
+   },
+   {
+    "es": "El abuelo está ingresado desde el lunes.",
+    "lv": "Vanaisa on esmaspäevast saadik haiglas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sacar",
+    "meaning": "välja võtma",
+    "example": "Saco dinero del cajero. – Ma võtan automaadist raha välja."
+   },
+   {
+    "word": "entrar",
+    "meaning": "sisse minema; sisse tulema",
+    "example": "Entra, la puerta está abierta. – Tule sisse, uks on lahti."
+   },
+   {
+    "word": "dar el alta",
+    "meaning": "haiglast välja kirjutama",
+    "example": "Mañana le dan el alta. – Homme kirjutatakse ta haiglast välja."
+   }
+  ],
+  "tip": [
+   "Kui kõrval on dinero või cuenta, tähendab see „kontole kandma“, kui universidad või ejército, siis „sisse astuma“, kui hospital või haigus, siis „haiglasse panema“.",
+   "Nimisõnal el ingreso on kõik needsamad tähendused."
+  ],
+  "important": [
+   "Tuppa või poodi sisse minema on entrar, mitte ingresar.",
+   "Kui paned raha kontole, siis ingresas, aga kui võtad raha kontolt välja, siis sacas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ingresar"
+     ],
+     "purple": [
+      "kantakse kontole",
+      "astub",
+      "sisse",
+      "pannakse haiglasse"
+     ]
+    },
+    {
+     "blue": [
+      "en",
+      "ingresar en el ejército"
+     ],
+     "purple": [
+      "astuma"
+     ]
+    },
+    {
+     "blue": [
+      "ingresado",
+      "estar ingresado"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ingresar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kontole kanda"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ingresó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "astus",
+       "sisse"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ingresaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pandi",
+       "haiglasse"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ingresa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kannab",
+       "kontole"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ingresado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "on",
+       "haiglas"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sacar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "välja võtma"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "entrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sisse minema",
+       "sisse tulema"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dar el alta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "haiglast välja kirjutama"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dinero",
+      "cuenta",
+      "universidad",
+      "ejército",
+      "hospital"
+     ],
+     "purple": [
+      "kontole kandma",
+      "sisse astuma",
+      "haiglasse panema"
+     ]
+    },
+    {
+     "blue": [
+      "el ingreso"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "entrar",
+      "ingresar"
+     ]
+    },
+    {
+     "blue": [
+      "ingresas",
+      "sacas"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3455",
+  "level": "B1",
+  "es": "el ingreso",
+  "type": "POLY",
+  "translation": "Sissemakse • Sisseastumine • Sissetulek",
+  "forms": [
+   "ingreso",
+   "ingresos"
+  ],
+  "explanation": [
+   "Põhiidee: ingreso on raha sissemakse kontole ja sisseastumine kooli või organisatsiooni. Mitmuses los ingresos on sissetulek.",
+   "Sisseastumiseksam on el examen de ingreso.",
+   "Ka haiglasse paigutamine on el ingreso: el ingreso en el hospital."
+  ],
+  "examples": [
+   {
+    "es": "Hice un ingreso de cincuenta euros.",
+    "lv": "Ma tegin viiekümneeurose sissemakse."
+   },
+   {
+    "es": "El examen de ingreso es en junio.",
+    "lv": "Sisseastumiseksam on juunis."
+   },
+   {
+    "es": "Sus ingresos son muy bajos.",
+    "lv": "Tema sissetulek on väga väike."
+   },
+   {
+    "es": "El ingreso llega a la cuenta en un día.",
+    "lv": "Sissemakse jõuab kontole ühe päevaga."
+   },
+   {
+    "es": "Este año tenemos más ingresos que gastos.",
+    "lv": "Tänavu on meil rohkem sissetulekuid kui kulusid."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el gasto",
+    "meaning": "kulu; väljaminek",
+    "example": "El coche es un gasto grande. – Auto on suur kulu."
+   },
+   {
+    "word": "el sueldo",
+    "meaning": "palk",
+    "example": "Mi sueldo no es alto. – Mu palk ei ole suur."
+   },
+   {
+    "word": "la entrada",
+    "meaning": "sissepääs; pilet",
+    "example": "Nos vemos en la entrada del cine. – Kohtume kino sissepääsu juures."
+   }
+  ],
+  "tip": [
+   "Mitmus koos sõnaga mis või sus on tavaliselt sissetulek, hacer un ingreso on sissemakset tegema, examen de ingreso on seotud sisseastumisega.",
+   "Ingreso on ka tegusõna ingresar vorm: Ingreso el dinero hoy. – Ma kannan raha täna kontole."
+  ],
+  "important": [
+   "Tähenduses „sissetulek“ on sõna peaaegu alati mitmuses: los ingresos, mitte el ingreso.",
+   "El sueldo on ainult palk. Los ingresos hõlmab kogu raha, mida inimene saab."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ingreso",
+      "los ingresos"
+     ],
+     "purple": [
+      "sissemakse",
+      "sisseastumine",
+      "sissetulek"
+     ]
+    },
+    {
+     "blue": [
+      "el examen de ingreso"
+     ],
+     "purple": [
+      "Sisseastumiseksam"
+     ]
+    },
+    {
+     "blue": [
+      "el ingreso",
+      "el ingreso en el hospital"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ingreso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sissemakse"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ingreso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sisseastumiseksam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ingresos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sissetulek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ingreso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sissemakse"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ingresos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sissetulekuid"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el gasto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kulu",
+       "väljaminek"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el sueldo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "palk"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la entrada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sissepääs",
+       "pilet"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mis",
+      "sus",
+      "hacer un ingreso",
+      "examen de ingreso"
+     ],
+     "purple": [
+      "sissetulek",
+      "sissemakset",
+      "sisseastumisega"
+     ]
+    },
+    {
+     "blue": [
+      "Ingreso",
+      "ingresar",
+      "Ingreso el dinero hoy."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "los ingresos",
+      "el ingreso"
+     ],
+     "purple": [
+      "sissetulek"
+     ]
+    },
+    {
+     "blue": [
+      "El sueldo",
+      "Los ingresos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3458",
+  "level": "B1",
+  "es": "la decisión",
+  "type": "POLY",
+  "translation": "Otsus • Otsustavus",
+  "forms": [
+   "decisión",
+   "decisiones"
+  ],
+  "explanation": [
+   "Põhiidee: decisión on otsus, mis tehakse, ja ka otsustavus – iseloomuomadus tegutseda kõhklemata.",
+   "Otsust tegema on tomar una decisión.",
+   "Tähenduses „otsustavus“ ei ole sõna ees tavaliselt artiklit una: con decisión – otsustavalt, falta de decisión – otsustavuse puudumine."
+  ],
+  "examples": [
+   {
+    "es": "Tenemos que tomar una decisión hoy.",
+    "lv": "Me peame täna otsuse tegema."
+   },
+   {
+    "es": "Habló con mucha decisión.",
+    "lv": "Ta rääkis suure otsustavusega."
+   },
+   {
+    "es": "Respeto tu decisión.",
+    "lv": "Ma austan sinu otsust."
+   },
+   {
+    "es": "Le falta decisión para cambiar de trabajo.",
+    "lv": "Tal ei jätku otsustavust, et töökohta vahetada."
+   },
+   {
+    "es": "Fue la mejor decisión de mi vida.",
+    "lv": "See oli mu elu parim otsus."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la duda",
+    "meaning": "kahtlus; küsimus",
+    "example": "Tengo una duda sobre el horario. – Mul on tunniplaani kohta küsimus."
+   },
+   {
+    "word": "la elección",
+    "meaning": "valik; valimine",
+    "example": "La elección del vino es fácil. – Veini valimine on lihtne."
+   },
+   {
+    "word": "decidir",
+    "meaning": "otsustama",
+    "example": "Decide tú, me da igual. – Otsusta sina, mul on ükskõik."
+   }
+  ],
+  "tip": [
+   "Koos sõnaga tomar, una või mi on see otsus, eessõna con järel ja ilma artiklita otsustavus.",
+   "Otsustav inimene on una persona decidida."
+  ],
+  "important": [
+   "„Otsust vastu võtma“ on tomar una decisión. Aceptar siia ei sobi: see tähendab leppimist sellega, mille on otsustanud keegi teine.",
+   "Sõnas on c ja s: decisión. Mitmuses kaob rõhumärk: decisiones."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "decisión"
+     ],
+     "purple": [
+      "otsus",
+      "otsustavus"
+     ]
+    },
+    {
+     "blue": [
+      "tomar una decisión"
+     ],
+     "purple": [
+      "Otsust"
+     ]
+    },
+    {
+     "blue": [
+      "una",
+      "con decisión",
+      "falta de decisión"
+     ],
+     "purple": [
+      "otsustavus",
+      "otsustavalt",
+      "otsustavuse"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "decisión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "otsuse"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "decisión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "otsustavusega"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "decisión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "otsust"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "decisión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "otsustavust"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "decisión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "otsus"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la duda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kahtlus",
+       "küsimus"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la elección"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "valik",
+       "valimine"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "decidir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "otsustama"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tomar",
+      "una",
+      "mi",
+      "con"
+     ],
+     "purple": [
+      "otsus",
+      "otsustavus"
+     ]
+    },
+    {
+     "blue": [
+      "una persona decidida"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tomar una decisión",
+      "Aceptar"
+     ],
+     "purple": [
+      "Otsust"
+     ]
+    },
+    {
+     "blue": [
+      "c",
+      "s",
+      "decisión",
+      "decisiones"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3459",
+  "level": "B1",
+  "es": "desechar",
+  "type": "POLY",
+  "translation": "Ära viskama • Tagasi lükkama",
+  "forms": [
+   "desechar",
+   "desecha",
+   "desecharon",
+   "desechó"
+  ],
+  "explanation": [
+   "Põhiidee: desechar tähendab „ära viskama“ seda, mis enam ei kõlba, ja ka „tagasi lükkama“ mõtet või plaani.",
+   "Asjad visatakse prügi hulka, mõtted ja pakkumised lükatakse arutelus tagasi: desechar una idea.",
+   "Vormid on reeglipärased. Sellest sõnast tuleb desechable – ühekordne."
+  ],
+  "examples": [
+   {
+    "es": "Desecha las pilas viejas en el punto limpio.",
+    "lv": "Viska vanad patareid jäätmejaamas ära!"
+   },
+   {
+    "es": "El jefe desechó mi idea.",
+    "lv": "Ülemus lükkas mu idee tagasi."
+   },
+   {
+    "es": "El restaurante desecha mucha comida.",
+    "lv": "Restoran viskab palju toitu ära."
+   },
+   {
+    "es": "Desecharon el plan porque era caro.",
+    "lv": "Nad lükkasid plaani tagasi, sest see oli kallis."
+   },
+   {
+    "es": "No deseches la caja, la necesito.",
+    "lv": "Ära viska karpi ära, mul on seda vaja!"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tirar",
+    "meaning": "viskama; ära viskama",
+    "example": "Tira el papel a la papelera. – Viska paber paberikorvi!"
+   },
+   {
+    "word": "rechazar",
+    "meaning": "tagasi lükkama; keelduma",
+    "example": "Rechazó la invitación. – Ta lükkas kutse tagasi."
+   },
+   {
+    "word": "guardar",
+    "meaning": "hoidma; alles hoidma",
+    "example": "Guardo todas tus cartas. – Ma hoian kõik su kirjad alles."
+   }
+  ],
+  "tip": [
+   "Kui sihitis on käega katsutav asi, tähendab see „ära viskama“, kui idea, plan või posibilidad, siis „tagasi lükkama“.",
+   "Jäätmed on los desechos. Ühekordne tops on un vaso desechable."
+  ],
+  "important": [
+   "Kodus öeldakse iga päev tirar a la basura; sõna desechar kohtad juhendites ja uudistes.",
+   "Ära aja segi sõnu desecho (jääde) ja deshecho – lahti võetud, sulanud, tegusõnast deshacer."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "desechar"
+     ],
+     "purple": [
+      "ära viskama",
+      "tagasi lükkama"
+     ]
+    },
+    {
+     "blue": [
+      "desechar una idea"
+     ],
+     "purple": [
+      "visatakse",
+      "lükatakse",
+      "tagasi"
+     ]
+    },
+    {
+     "blue": [
+      "desechable"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Desecha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Viska",
+       "ära"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desechó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lükkas",
+       "tagasi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desecha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viskab",
+       "ära"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Desecharon"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lükkasid",
+       "tagasi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "deseches"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viska",
+       "ära"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tirar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "viskama",
+       "ära viskama"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "rechazar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tagasi lükkama",
+       "keelduma"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "guardar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hoidma",
+       "alles hoidma"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "idea",
+      "plan",
+      "posibilidad"
+     ],
+     "purple": [
+      "ära viskama",
+      "tagasi lükkama"
+     ]
+    },
+    {
+     "blue": [
+      "los desechos",
+      "un vaso desechable"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tirar a la basura",
+      "desechar"
+     ]
+    },
+    {
+     "blue": [
+      "desecho",
+      "deshecho",
+      "deshacer"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3534",
+  "level": "B1",
+  "es": "la competencia",
+  "type": "POLY",
+  "translation": "Konkurents • Pädevus",
+  "forms": [
+   "competencia",
+   "competencias"
+  ],
+  "explanation": [
+   "Põhiidee: competencia on konkurents ettevõtete või inimeste vahel ja ka pädevus – oskus või õigus midagi teha.",
+   "La competencia määrava artikliga tähendab sageli konkurente endid: trabajar para la competencia – konkurentide juures töötama.",
+   "Kui asi ei kuulu kellegi ülesannete hulka, öeldakse: No es de mi competencia. – See ei ole minu pädevuses."
+  ],
+  "examples": [
+   {
+    "es": "Hay mucha competencia entre los bares.",
+    "lv": "Baaride vahel on suur konkurents."
+   },
+   {
+    "es": "Ese problema no es de mi competencia.",
+    "lv": "See probleem ei ole minu pädevuses."
+   },
+   {
+    "es": "La competencia vende más barato.",
+    "lv": "Konkurendid müüvad odavamalt."
+   },
+   {
+    "es": "El curso mejora las competencias digitales.",
+    "lv": "Kursus parandab digitaalseid pädevusi."
+   },
+   {
+    "es": "Sin competencia los precios suben.",
+    "lv": "Ilma konkurentsita hinnad tõusevad."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la competición",
+    "meaning": "võistlus",
+    "example": "La competición es el sábado. – Võistlus on laupäeval."
+   },
+   {
+    "word": "el competidor",
+    "meaning": "konkurent",
+    "example": "Es nuestro mayor competidor. – Ta on meie suurim konkurent."
+   },
+   {
+    "word": "la capacidad",
+    "meaning": "võime; mahutavus",
+    "example": "Tiene capacidad para aprender. – Tal on võimet õppida."
+   }
+  ],
+  "tip": [
+   "Kui jutt on poodidest, hindadest ja turust, on see konkurents, kui ülesannetest ja oskustest, siis pädevus.",
+   "Kaks sugulastegusõna: competir – konkureerima, competer – kellegi pädevusse kuuluma."
+  ],
+  "important": [
+   "Spordivõistlus on Hispaanias la competición, mitte la competencia.",
+   "Competente on pädev, aga competitivo on konkurentsivõimeline."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "competencia"
+     ],
+     "purple": [
+      "konkurents",
+      "pädevus"
+     ]
+    },
+    {
+     "blue": [
+      "La competencia",
+      "trabajar para la competencia"
+     ]
+    },
+    {
+     "blue": [
+      "No es de mi competencia."
+     ],
+     "purple": [
+      "pädevuses"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "competencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "konkurents"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "competencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pädevuses"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "competencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Konkurendid"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "competencias"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pädevusi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "competencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "konkurentsita"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la competición"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "võistlus"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el competidor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "konkurent"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la capacidad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "võime",
+       "mahutavus"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "konkurents",
+      "pädevus"
+     ]
+    },
+    {
+     "blue": [
+      "competir",
+      "competer"
+     ],
+     "purple": [
+      "pädevusse"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la competición",
+      "la competencia"
+     ]
+    },
+    {
+     "blue": [
+      "Competente",
+      "competitivo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3544",
+  "level": "B1",
+  "es": "crítico",
+  "type": "POLY",
+  "translation": "Kriitiline • Kriitik",
+  "forms": [
+   "crítico",
+   "crítica",
+   "críticos"
+  ],
+  "explanation": [
+   "Põhiidee: crítico on omadussõnana „kriitiline“ – ohtlik, otsustav või hindav. Artikliga el crítico on kriitik.",
+   "Naine on la crítica, aga la crítica on ka kriitika.",
+   "Omadussõna ühildub nimisõnaga: un momento crítico, una situación crítica."
+  ],
+  "examples": [
+   {
+    "es": "El paciente está en estado crítico.",
+    "lv": "Patsient on kriitilises seisundis."
+   },
+   {
+    "es": "El crítico escribe sobre cine.",
+    "lv": "Kriitik kirjutab filmidest."
+   },
+   {
+    "es": "Es muy crítica con su trabajo.",
+    "lv": "Ta on oma töö suhtes väga kriitiline."
+   },
+   {
+    "es": "A los críticos no les gustó la novela.",
+    "lv": "Kriitikutele romaan ei meeldinud."
+   },
+   {
+    "es": "Es un momento crítico para la empresa.",
+    "lv": "Ettevõtte jaoks on see kriitiline hetk."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la crítica",
+    "meaning": "kriitika; arvustus",
+    "example": "No acepta ninguna crítica. – Ta ei talu mingit kriitikat."
+   },
+   {
+    "word": "grave",
+    "meaning": "raske; tõsine",
+    "example": "Es una enfermedad grave. – See on raske haigus."
+   },
+   {
+    "word": "criticar",
+    "meaning": "kritiseerima",
+    "example": "Mi suegra critica todo. – Mu ämm kritiseerib kõike."
+   }
+  ],
+  "tip": [
+   "Kui sõna on nimisõna järel või koos tegusõnaga ser või estar, tähendab see „kriitiline“, kui ees on artikkel, aga muud nimisõna ei ole, siis kriitik.",
+   "Kellegi suhtes kriitiline on crítico con: crítico con el gobierno."
+  ],
+  "important": [
+   "Rõhumärgiga crítico on kriitik või „kriitiline“, aga critico ilma selleta on „ma kritiseerin“.",
+   "Samamoodi erinevad la crítica (kriitika) ja él critica (ta kritiseerib)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "crítico",
+      "el crítico"
+     ],
+     "purple": [
+      "kriitiline",
+      "kriitik"
+     ]
+    },
+    {
+     "blue": [
+      "la crítica"
+     ]
+    },
+    {
+     "blue": [
+      "un momento crítico",
+      "una situación crítica"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "crítico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kriitilises"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "crítico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kriitik"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "crítica"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kriitiline"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "críticos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kriitikutele"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "crítico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kriitiline"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la crítica"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kriitika",
+       "arvustus"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "grave"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "raske",
+       "tõsine"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "criticar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kritiseerima"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ser",
+      "estar"
+     ],
+     "purple": [
+      "kriitiline",
+      "kriitik"
+     ]
+    },
+    {
+     "blue": [
+      "crítico con",
+      "crítico con el gobierno"
+     ],
+     "purple": [
+      "kriitiline"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "crítico",
+      "critico"
+     ],
+     "purple": [
+      "kriitik",
+      "kriitiline"
+     ]
+    },
+    {
+     "blue": [
+      "la crítica",
+      "él critica"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3590",
+  "level": "B1",
+  "es": "operar",
+  "type": "POLY",
+  "translation": "Opereerima • Tegutsema",
+  "forms": [
+   "operar",
+   "opera",
+   "operan",
+   "operaron"
+  ],
+  "explanation": [
+   "Põhiidee: operar tähendab „opereerima“, kui jutt on haigest, aga ettevõtete ja süsteemide puhul „tegutsema“.",
+   "Opereeritava inimese ees on eessõna a, kehaosa ees aga de: operar a alguien de la rodilla – kellegi põlve opereerima.",
+   "Operarse tähendab ennast opereerida laskma: Me opero en marzo. – Mul on märtsis operatsioon."
+  ],
+  "examples": [
+   {
+    "es": "Mañana operan a mi padre.",
+    "lv": "Homme opereeritakse mu isa."
+   },
+   {
+    "es": "La compañía opera en diez países.",
+    "lv": "Firma tegutseb kümnes riigis."
+   },
+   {
+    "es": "Me operaron de la rodilla el año pasado.",
+    "lv": "Eelmisel aastal opereeriti mu põlve."
+   },
+   {
+    "es": "Esta línea aérea no opera en invierno.",
+    "lv": "See lennufirma talvel ei tegutse."
+   },
+   {
+    "es": "La doctora va a operar a las ocho.",
+    "lv": "Arst opereerib kell kaheksa."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "funcionar",
+    "meaning": "töötama (seadme kohta)",
+    "example": "La tele no funciona. – Teler ei tööta."
+   },
+   {
+    "word": "curar",
+    "meaning": "terveks ravima",
+    "example": "Este médico me curó. – See arst ravis mu terveks."
+   },
+   {
+    "word": "trabajar",
+    "meaning": "töötama",
+    "example": "Trabajo de lunes a viernes. – Ma töötan esmaspäevast reedeni."
+   }
+  ],
+  "tip": [
+   "Kui kõrval on arst, haigla või kehaosa, tähendab see „opereerima“, kui ettevõte, pank või lennufirma, siis „tegutsema“.",
+   "Operatsioon on la operación, operatsioonisaal on el quirófano."
+  ],
+  "important": [
+   "Seadme kohta öeldakse funcionar, mitte operar: El móvil no funciona.",
+   "Rõhumärk muudab tähendust: ópera on ooper, aga opera on „ta opereerib“ või „ta tegutseb“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "operar"
+     ],
+     "purple": [
+      "opereerima",
+      "tegutsema"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "de",
+      "operar a alguien de la rodilla"
+     ],
+     "purple": [
+      "Opereeritava",
+      "opereerima"
+     ]
+    },
+    {
+     "blue": [
+      "Operarse",
+      "Me opero en marzo."
+     ],
+     "purple": [
+      "opereerida"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "operan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "opereeritakse"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "opera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tegutseb"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "operaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "opereeriti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "opera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tegutse"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "operar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "opereerib"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "funcionar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "töötama"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "curar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "terveks ravima"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "trabajar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "töötama"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "opereerima",
+      "tegutsema"
+     ]
+    },
+    {
+     "blue": [
+      "la operación",
+      "el quirófano"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "funcionar",
+      "operar",
+      "El móvil no funciona."
+     ]
+    },
+    {
+     "blue": [
+      "ópera",
+      "opera"
+     ],
+     "purple": [
+      "opereerib",
+      "tegutseb"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3617",
+  "level": "B1",
+  "es": "la reforma",
+  "type": "POLY",
+  "translation": "Reform • Remont",
+  "forms": [
+   "reforma",
+   "reformas"
+  ],
+  "explanation": [
+   "Põhiidee: reforma on poliitikas reform, aga majas, korteris või poes remont või ümberehitus.",
+   "Remondi kohta öeldakse hacer reformas või estar de reformas: Estamos de reformas. – Meil on kodus remont.",
+   "Seda, mida muudetakse, väljendab de: la reforma de la ley – seaduse reform, la reforma de la cocina – köögi remont."
+  ],
+  "examples": [
+   {
+    "es": "El gobierno prepara una reforma de las pensiones.",
+    "lv": "Valitsus valmistab ette pensionireformi."
+   },
+   {
+    "es": "La reforma del baño costó mucho dinero.",
+    "lv": "Vannitoa remont läks palju maksma."
+   },
+   {
+    "es": "El hotel está cerrado por reformas.",
+    "lv": "Hotell on remondi tõttu suletud."
+   },
+   {
+    "es": "Los profesores critican la reforma.",
+    "lv": "Õpetajad kritiseerivad reformi."
+   },
+   {
+    "es": "Después de la reforma, la cocina parece más grande.",
+    "lv": "Pärast remonti paistab köök suurem."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la reparación",
+    "meaning": "parandamine; remont (seadmel)",
+    "example": "La reparación del coche es cara. – Auto remont on kallis."
+   },
+   {
+    "word": "la obra",
+    "meaning": "ehitustööd; kunstiteos",
+    "example": "Hay una obra en mi calle. – Minu tänaval käivad ehitustööd."
+   },
+   {
+    "word": "la mudanza",
+    "meaning": "kolimine",
+    "example": "La mudanza es el viernes. – Kolimine on reedel."
+   }
+  ],
+  "tip": [
+   "Kui sõna de järel on ruum või hoone, on see remont, kui seadus, kool või maksud, siis reform.",
+   "Silt Cerrado por reformas tähendab „Suletud remondi tõttu“."
+  ],
+  "important": [
+   "Auto või telefoni remont on la reparación, mitte la reforma.",
+   "Ajaloos on suure algustähega la Reforma reformatsioon, mis on seotud Lutheriga."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "reforma"
+     ],
+     "purple": [
+      "reform",
+      "remont"
+     ]
+    },
+    {
+     "blue": [
+      "hacer reformas",
+      "estar de reformas",
+      "Estamos de reformas."
+     ],
+     "purple": [
+      "Remondi",
+      "remont"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "la reforma de la ley",
+      "la reforma de la cocina"
+     ],
+     "purple": [
+      "reform",
+      "remont"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "reforma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pensionireformi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reforma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "remont"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reformas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "remondi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reforma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "reformi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reforma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "remonti"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la reparación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "parandamine",
+       "remont"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la obra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ehitustööd",
+       "kunstiteos"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la mudanza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kolimine"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de"
+     ],
+     "purple": [
+      "remont",
+      "reform"
+     ]
+    },
+    {
+     "blue": [
+      "Cerrado por reformas"
+     ],
+     "purple": [
+      "remondi"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la reparación",
+      "la reforma"
+     ]
+    },
+    {
+     "blue": [
+      "la Reforma"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3626",
+  "level": "B1",
+  "es": "salado",
+  "type": "POLY",
+  "translation": "Soolane • Vaimukas",
+  "forms": [
+   "salado",
+   "salada"
+  ],
+  "explanation": [
+   "Põhiidee: salado on toidu kohta soolane, aga inimese kohta vaimukas ja armas.",
+   "Liiga soolase toidu kohta öeldakse estar salado. Inimese iseloomu kohta öeldakse ser salado.",
+   "Sõna tuleb sõnast la sal (sool) ja ühildub nimisõnaga: agua salada."
+  ],
+  "examples": [
+   {
+    "es": "La sopa está muy salada.",
+    "lv": "Supp on väga soolane."
+   },
+   {
+    "es": "Tu primo es muy salado.",
+    "lv": "Su nõbu on väga vaimukas."
+   },
+   {
+    "es": "El agua del mar es salada.",
+    "lv": "Merevesi on soolane."
+   },
+   {
+    "es": "¡Qué niña más salada!",
+    "lv": "Kui armas ja vaimukas tüdruk!"
+   },
+   {
+    "es": "Prefiero un desayuno salado.",
+    "lv": "Mulle meeldib rohkem soolane hommikusöök."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dulce",
+    "meaning": "magus",
+    "example": "Este postre es muy dulce. – See magustoit on väga magus."
+   },
+   {
+    "word": "soso",
+    "meaning": "soolata; igav",
+    "example": "El arroz está soso. – Riisis on liiga vähe soola."
+   },
+   {
+    "word": "gracioso",
+    "meaning": "naljakas; vaimukas",
+    "example": "Me contó un chiste gracioso. – Ta rääkis mulle ühe naljaka anekdoodi."
+   }
+  ],
+  "tip": [
+   "Kui jutt on toidust või veest, on see soolane, kui inimesest, siis vaimukas.",
+   "Ka vastandsõnal soso on kaks poolt: soolata toit ja igav inimene."
+  ],
+  "important": [
+   "Inimese kohta on salado kompliment, mitte kriitika.",
+   "Ära aja segi sõnu salado ja la ensalada (salat), kuigi mõlemas on sees sal."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "salado"
+     ],
+     "purple": [
+      "soolane",
+      "vaimukas"
+     ]
+    },
+    {
+     "blue": [
+      "estar salado",
+      "ser salado"
+     ]
+    },
+    {
+     "blue": [
+      "la sal",
+      "agua salada"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "salada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "soolane"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vaimukas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "soolane"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "armas",
+       "vaimukas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "soolane"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dulce"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "magus"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "soso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "soolata",
+       "igav"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "gracioso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "naljakas",
+       "vaimukas"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "soolane",
+      "vaimukas"
+     ]
+    },
+    {
+     "blue": [
+      "soso"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "salado"
+     ]
+    },
+    {
+     "blue": [
+      "salado",
+      "la ensalada",
+      "sal"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3635",
+  "level": "B1",
+  "es": "el espectáculo",
+  "type": "POLY",
+  "translation": "Etendus • Vaatepilt",
+  "forms": [
+   "espectáculo",
+   "espectáculos"
+  ],
+  "explanation": [
+   "Põhiidee: espectáculo on etendus või šõu, mida vaatab publik, ja ka muljetavaldav vaatepilt looduses või tänaval.",
+   "Etenduse liiki väljendab de: un espectáculo de circo – tsirkuseetendus, un espectáculo de magia – mustkunstišõu.",
+   "Väljend dar el espectáculo tähendab teiste ees lärmakat ja sobimatut käitumist."
+  ],
+  "examples": [
+   {
+    "es": "El espectáculo de magia dura una hora.",
+    "lv": "Mustkunstietendus kestab tund aega."
+   },
+   {
+    "es": "La puesta de sol fue un espectáculo precioso.",
+    "lv": "Päikeseloojang oli imeilus vaatepilt."
+   },
+   {
+    "es": "Hay espectáculos gratis en la plaza.",
+    "lv": "Väljakul toimuvad tasuta etendused."
+   },
+   {
+    "es": "Los cerezos en flor son un espectáculo.",
+    "lv": "Õitsvad kirsipuud on võrratu vaatepilt."
+   },
+   {
+    "es": "El público aplaudió al final del espectáculo.",
+    "lv": "Etenduse lõpus publik aplodeeris."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la vista",
+    "meaning": "vaade; nägemine",
+    "example": "La habitación tiene una vista bonita. – Toast avaneb ilus vaade."
+   },
+   {
+    "word": "la obra de teatro",
+    "meaning": "näidend",
+    "example": "Hoy leemos una obra de teatro. – Täna loeme näidendit."
+   },
+   {
+    "word": "el concierto",
+    "meaning": "kontsert",
+    "example": "El concierto fue al aire libre. – Kontsert toimus vabas õhus."
+   }
+  ],
+  "tip": [
+   "Kui on piletid, publik ja algusaeg, on see etendus, kui loodus või midagi ebatavalist, siis vaatepilt.",
+   "Pealtvaataja on el espectador, aga muljetavaldav on espectacular."
+  ],
+  "important": [
+   "Vaade aknast on la vista, mitte el espectáculo.",
+   "Väljend dar el espectáculo ei ole kiitus: ¡No des el espectáculo! – Ära tee stseeni!"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "espectáculo"
+     ],
+     "purple": [
+      "etendus",
+      "vaatepilt"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "un espectáculo de circo",
+      "un espectáculo de magia"
+     ],
+     "purple": [
+      "Etenduse",
+      "tsirkuseetendus"
+     ]
+    },
+    {
+     "blue": [
+      "dar el espectáculo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "espectáculo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Mustkunstietendus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espectáculo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vaatepilt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espectáculos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "etendused"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espectáculo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vaatepilt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espectáculo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Etenduse"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la vista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vaade",
+       "nägemine"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la obra de teatro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "näidend"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el concierto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kontsert"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "etendus",
+      "vaatepilt"
+     ]
+    },
+    {
+     "blue": [
+      "el espectador",
+      "espectacular"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la vista",
+      "el espectáculo"
+     ]
+    },
+    {
+     "blue": [
+      "dar el espectáculo",
+      "¡No des el espectáculo!"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3676",
+  "level": "B1",
+  "es": "la terminal",
+  "type": "POLY",
+  "translation": "Terminal • Lõpp-peatus • Ravimatu",
+  "forms": [
+   "terminal",
+   "terminales"
+  ],
+  "explanation": [
+   "Põhiidee: la terminal on lennujaama või sadama terminal ja ka bussi või rongi lõpp-peatus. Nimisõna järel tähendab terminal „ravimatu, haiguse lõppjärgus“.",
+   "Lennujaamas on tavaliselt number: la terminal 1. Kui mõeldakse arvutiterminali või pangakaardi makseterminali, öeldakse sageli el terminal.",
+   "Omadussõnal on mees- ja naissoos üks vorm: un enfermo terminal, una enfermedad terminal."
+  ],
+  "examples": [
+   {
+    "es": "El vuelo sale de la terminal 4.",
+    "lv": "Lend väljub 4. terminalist."
+   },
+   {
+    "es": "Bajamos en la terminal de autobuses.",
+    "lv": "Me tulime maha busside lõpp-peatuses."
+   },
+   {
+    "es": "Cuida a enfermos terminales.",
+    "lv": "Ta hooldab ravimatuid haigeid."
+   },
+   {
+    "es": "¿Cómo voy a la otra terminal?",
+    "lv": "Kuidas ma teise terminali saan?"
+   },
+   {
+    "es": "Su perro tiene una enfermedad terminal.",
+    "lv": "Nende koeral on ravimatu haigus."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la estación",
+    "meaning": "jaam; aastaaeg",
+    "example": "Te espero en la estación de tren. – Ma ootan sind rongijaamas."
+   },
+   {
+    "word": "la parada",
+    "meaning": "peatus",
+    "example": "Me bajo en la próxima parada. – Ma lähen järgmises peatuses maha."
+   },
+   {
+    "word": "la puerta de embarque",
+    "meaning": "värav (lennujaamas)",
+    "example": "La puerta de embarque es la B12. – Värav on B12."
+   }
+  ],
+  "tip": [
+   "Kui on number ja lend, on see terminal, kui buss, siis lõpp-peatus, kui enfermo või enfermedad, siis „ravimatu“.",
+   "Sõna on seotud tegusõnaga terminar (lõppema): seal lõpeb tee või elu."
+  ],
+  "important": [
+   "Lennujaamas öeldakse la terminal, naissoos.",
+   "Tavaline peatus tee peal on la parada, mitte la terminal."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la terminal",
+      "terminal"
+     ],
+     "purple": [
+      "terminal",
+      "lõpp-peatus",
+      "ravimatu"
+     ]
+    },
+    {
+     "blue": [
+      "la terminal 1",
+      "el terminal"
+     ]
+    },
+    {
+     "blue": [
+      "un enfermo terminal",
+      "una enfermedad terminal"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "terminal"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "terminalist"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "terminal"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lõpp-peatuses"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "terminales"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ravimatuid"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "terminal"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "terminali"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "terminal"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ravimatu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la estación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jaam",
+       "aastaaeg"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la parada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "peatus"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la puerta de embarque"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "värav"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "enfermo",
+      "enfermedad"
+     ],
+     "purple": [
+      "terminal",
+      "lõpp-peatus",
+      "ravimatu"
+     ]
+    },
+    {
+     "blue": [
+      "terminar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la terminal"
+     ]
+    },
+    {
+     "blue": [
+      "la parada",
+      "la terminal"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3703",
+  "level": "B1",
+  "es": "siniestro",
+  "type": "POLY",
+  "translation": "Õudne • Õnnetusjuhtum",
+  "forms": [
+   "siniestro",
+   "siniestra"
+  ],
+  "explanation": [
+   "Põhiidee: siniestro on omadussõnana „õudne, kuri“. Artikliga el siniestro on õnnetusjuhtum: avarii, tulekahju või üleujutus.",
+   "Omadussõna ühildub nimisõnaga: un plan siniestro, una casa siniestra.",
+   "Tähendust „õnnetusjuhtum“ kohtad kõige sagedamini uudistes ja kindlustuspaberites."
+  ],
+  "examples": [
+   {
+    "es": "Es una casa vieja y siniestra.",
+    "lv": "See on vana ja õudne maja."
+   },
+   {
+    "es": "El seguro paga los daños del siniestro.",
+    "lv": "Kindlustus hüvitab õnnetusjuhtumi kahjud."
+   },
+   {
+    "es": "El malo de la película tiene una risa siniestra.",
+    "lv": "Filmi pahalasel on õudne naer."
+   },
+   {
+    "es": "Los bomberos llegaron pronto al lugar del siniestro.",
+    "lv": "Tuletõrjujad jõudsid kiiresti õnnetuspaika."
+   },
+   {
+    "es": "De noche el bosque parece siniestro.",
+    "lv": "Öösel tundub mets õudne."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el accidente",
+    "meaning": "õnnetus; avarii",
+    "example": "Vi un accidente en la autopista. – Ma nägin kiirteel avariid."
+   },
+   {
+    "word": "el incendio",
+    "meaning": "tulekahju",
+    "example": "El incendio empezó en la cocina. – Tulekahju algas köögist."
+   },
+   {
+    "word": "raro",
+    "meaning": "imelik; haruldane",
+    "example": "Oigo un ruido raro. – Ma kuulen imelikku heli."
+   }
+  ],
+  "tip": [
+   "Koos sõnaga el või un ja ilma teise nimisõnata on see õnnetusjuhtum, nimisõna või tegusõna parecer järel „õudne“.",
+   "Coche siniestrado on avariis viga saanud auto."
+  ],
+  "important": [
+   "Vesteldes öeldakse avarii kohta el accidente. El siniestro on uudiste ja kindlustuse sõna.",
+   "Vana tähendus „vasak“ on säilinud väljendis a diestro y siniestro – paremale ja vasakule, igale poole."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "siniestro",
+      "el siniestro"
+     ],
+     "purple": [
+      "õudne",
+      "õnnetusjuhtum"
+     ]
+    },
+    {
+     "blue": [
+      "un plan siniestro",
+      "una casa siniestra"
+     ]
+    },
+    {
+     "purple": [
+      "õnnetusjuhtum"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "siniestra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "õudne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "siniestro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "õnnetusjuhtumi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "siniestra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "õudne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "siniestro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "õnnetuspaika"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "siniestro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "õudne"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el accidente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "õnnetus",
+       "avarii"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el incendio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tulekahju"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "raro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "imelik",
+       "haruldane"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "un",
+      "parecer"
+     ],
+     "purple": [
+      "õnnetusjuhtum",
+      "õudne"
+     ]
+    },
+    {
+     "blue": [
+      "Coche siniestrado"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el accidente",
+      "El siniestro"
+     ]
+    },
+    {
+     "blue": [
+      "a diestro y siniestro"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3705",
+  "level": "B1",
+  "es": "la charla",
+  "type": "POLY",
+  "translation": "Jutuajamine • Loeng",
+  "forms": [
+   "charla",
+   "charlas"
+  ],
+  "explanation": [
+   "Põhiidee: charla on vaba jutuajamine ja ka lühike, lihtne loeng publikule.",
+   "Sõprade kohta öeldakse están de charla või tienen una charla – nad ajavad juttu.",
+   "Kui keegi esineb, öeldakse dar una charla sobre – millestki loengut pidama."
+  ],
+  "examples": [
+   {
+    "es": "Tuvimos una charla muy agradable.",
+    "lv": "Meil oli väga meeldiv jutuajamine."
+   },
+   {
+    "es": "Una médica da una charla en el colegio.",
+    "lv": "Üks arst peab koolis loengu."
+   },
+   {
+    "es": "Después de comer estamos de charla.",
+    "lv": "Pärast sööki me ajame juttu."
+   },
+   {
+    "es": "La charla sobre reciclaje empieza a las cinco.",
+    "lv": "Loeng jäätmete sortimisest algab kell viis."
+   },
+   {
+    "es": "Me gustan nuestras charlas en la cocina.",
+    "lv": "Mulle meeldivad meie jutuajamised köögis."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la conversación",
+    "meaning": "vestlus",
+    "example": "Fue una conversación difícil. – See oli raske vestlus."
+   },
+   {
+    "word": "la conferencia",
+    "meaning": "loeng; konverents",
+    "example": "La conferencia es en inglés. – Loeng on inglise keeles."
+   },
+   {
+    "word": "la clase",
+    "meaning": "tund; klass",
+    "example": "Tengo clase de piano. – Mul on klaveritund."
+   }
+  ],
+  "tip": [
+   "Koos sõnadega dar ja sobre on see loeng, koos sõnaga tener või estar de jutuajamine.",
+   "Tegusõna charlar tähendab „juttu ajama“: Charlamos una hora. – Me ajasime tund aega juttu."
+  ],
+  "important": [
+   "La charla on vabas vormis. Tõsist teaduslikku loengut nimetatakse la conferencia.",
+   "Koolitund on la clase, mitte la charla."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "charla"
+     ],
+     "purple": [
+      "jutuajamine",
+      "loeng"
+     ]
+    },
+    {
+     "blue": [
+      "están de charla",
+      "tienen una charla"
+     ]
+    },
+    {
+     "blue": [
+      "dar una charla sobre"
+     ],
+     "purple": [
+      "loengut"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "charla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jutuajamine"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "charla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "loengu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "charla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ajame juttu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "charla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Loeng"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "charlas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jutuajamised"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la conversación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vestlus"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la conferencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "loeng",
+       "konverents"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la clase"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tund",
+       "klass"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dar",
+      "sobre",
+      "tener",
+      "estar de"
+     ],
+     "purple": [
+      "loeng",
+      "jutuajamine"
+     ]
+    },
+    {
+     "blue": [
+      "charlar",
+      "Charlamos una hora."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "La charla",
+      "la conferencia"
+     ],
+     "purple": [
+      "loengut"
+     ]
+    },
+    {
+     "blue": [
+      "la clase",
+      "la charla"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3743",
+  "level": "B1",
+  "es": "la economía",
+  "type": "POLY",
+  "translation": "Majandus • Kokkuhoid",
+  "forms": [
+   "economía",
+   "economías"
+  ],
+  "explanation": [
+   "Põhiidee: economía on riigi või maailma majandus ja ka teadus sellest. Harvem on see kokkuhoid.",
+   "Väljend por economía tähendab „kokkuhoiu pärast“. Hacer economías on kokku hoidma.",
+   "Sõnas on i peal rõhumärk: la economía."
+  ],
+  "examples": [
+   {
+    "es": "La economía del país va mejor.",
+    "lv": "Riigi majandusel läheb paremini."
+   },
+   {
+    "es": "Por economía, cenamos en casa.",
+    "lv": "Kokkuhoiu pärast sööme õhtust kodus."
+   },
+   {
+    "es": "Estudio economía en Valencia.",
+    "lv": "Ma õpin Valencias majandust."
+   },
+   {
+    "es": "El turismo ayuda a la economía.",
+    "lv": "Turism aitab majandust."
+   },
+   {
+    "es": "Viven con mucha economía.",
+    "lv": "Nad elavad väga kokkuhoidlikult."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el ahorro",
+    "meaning": "säästud; säästmine",
+    "example": "Tengo mis ahorros en el banco. – Mu säästud on pangas."
+   },
+   {
+    "word": "económico",
+    "meaning": "odav; säästlik",
+    "example": "Buscamos un hotel económico. – Me otsime odavat hotelli."
+   },
+   {
+    "word": "la empresa",
+    "meaning": "ettevõte",
+    "example": "La empresa tiene cien trabajadores. – Ettevõttes on sada töötajat."
+   }
+  ],
+  "tip": [
+   "Kui kõrval on país, mundial või estudiar, on see majandus, kui por või con ilma artiklita, siis kokkuhoid.",
+   "Majandusteadlane on mehe kohta el economista ja naise kohta la economista."
+  ],
+  "important": [
+   "Igapäevane raha säästmine on ahorrar: Ahorro para un viaje. – Ma kogun reisi jaoks raha.",
+   "Económico tähendab sageli lihtsalt „odav“, mitte „majanduslik“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "economía"
+     ],
+     "purple": [
+      "majandus",
+      "kokkuhoid"
+     ]
+    },
+    {
+     "blue": [
+      "por economía",
+      "Hacer economías"
+     ],
+     "purple": [
+      "kokkuhoiu"
+     ]
+    },
+    {
+     "blue": [
+      "i",
+      "la economía"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "economía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "majandusel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "economía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kokkuhoiu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "economía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "majandust"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "economía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "majandust"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "economía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kokkuhoidlikult"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el ahorro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "säästud",
+       "säästmine"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "económico"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "odav",
+       "säästlik"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la empresa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ettevõte"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "país",
+      "mundial",
+      "estudiar",
+      "por",
+      "con"
+     ],
+     "purple": [
+      "majandus",
+      "kokkuhoid"
+     ]
+    },
+    {
+     "blue": [
+      "el economista",
+      "la economista"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ahorrar",
+      "Ahorro para un viaje."
+     ]
+    },
+    {
+     "blue": [
+      "Económico"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3745",
+  "level": "B1",
+  "es": "el científico",
+  "type": "POLY",
+  "translation": "Teadlane • Teaduslik",
+  "forms": [
+   "científico",
+   "científica",
+   "científicos",
+   "científicas"
+  ],
+  "explanation": [
+   "Põhiidee: el científico artikliga on teadlane. Nimisõna järel on científico omadussõna „teaduslik“.",
+   "Naine on la científica – naisteadlane.",
+   "Omadussõna ühildub nimisõnaga: un estudio científico, una revista científica."
+  ],
+  "examples": [
+   {
+    "es": "El científico trabaja en un laboratorio.",
+    "lv": "Teadlane töötab laboris."
+   },
+   {
+    "es": "Leo un artículo científico.",
+    "lv": "Ma loen teaduslikku artiklit."
+   },
+   {
+    "es": "Mi vecina es científica.",
+    "lv": "Mu naabrinaine on teadlane."
+   },
+   {
+    "es": "Los científicos estudian el clima.",
+    "lv": "Teadlased uurivad kliimat."
+   },
+   {
+    "es": "No hay pruebas científicas de eso.",
+    "lv": "Sellele ei ole teaduslikke tõendeid."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la ciencia",
+    "meaning": "teadus",
+    "example": "Me interesa la ciencia. – Mind huvitab teadus."
+   },
+   {
+    "word": "el investigador",
+    "meaning": "uurija",
+    "example": "El investigador hace muchas preguntas. – Uurija esitab palju küsimusi."
+   },
+   {
+    "word": "el médico",
+    "meaning": "arst",
+    "example": "El médico me dio unas pastillas. – Arst andis mulle tablette."
+   }
+  ],
+  "tip": [
+   "Kui sõna on nimisõna järel, tähendab see „teaduslik“, kui ees on artikkel, aga muud nimisõna ei ole, siis teadlane.",
+   "Rõhk on silbil tí: científico. Rõhumärk on kõigis vormides."
+  ],
+  "important": [
+   "Elukutset öeldakse tegusõna ser järel ilma artiklita: Soy científico. – Ma olen teadlane.",
+   "La ciencia on teadus ise, la científica on naine, kes sellega tegeleb."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el científico",
+      "científico"
+     ],
+     "purple": [
+      "teadlane",
+      "teaduslik"
+     ]
+    },
+    {
+     "blue": [
+      "la científica"
+     ],
+     "purple": [
+      "naisteadlane"
+     ]
+    },
+    {
+     "blue": [
+      "un estudio científico",
+      "una revista científica"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "científico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Teadlane"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "científico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "teaduslikku"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "científica"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "teadlane"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "científicos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Teadlased"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "científicas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "teaduslikke"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la ciencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "teadus"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el investigador"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uurija"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el médico"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "arst"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "teaduslik",
+      "teadlane"
+     ]
+    },
+    {
+     "blue": [
+      "tí",
+      "científico"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ser",
+      "Soy científico."
+     ],
+     "purple": [
+      "teadlane"
+     ]
+    },
+    {
+     "blue": [
+      "La ciencia",
+      "la científica"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3761",
+  "level": "B1",
+  "es": "el signo",
+  "type": "POLY",
+  "translation": "Märk • Tundemärk • Sodiaagimärk",
+  "forms": [
+   "signo",
+   "signos"
+  ],
+  "explanation": [
+   "Põhiidee: signo on kirjutatud märk, näiteks pluss või koma. See on ka tundemärk, mis millestki märku annab, ja sodiaagimärk.",
+   "Kirjas kasutatavaid märke nimetatakse eessõnaga de: el signo de interrogación – küsimärk, los signos de puntuación – kirjavahemärgid.",
+   "Horoskoobi kohta küsitakse: ¿De qué signo eres? – Mis sodiaagimärk sa oled?"
+  ],
+  "examples": [
+   {
+    "es": "Falta un signo de interrogación al final.",
+    "lv": "Lõpust on küsimärk puudu."
+   },
+   {
+    "es": "El sueño es un signo de cansancio.",
+    "lv": "Unisus on väsimuse tundemärk."
+   },
+   {
+    "es": "Mi signo es Leo.",
+    "lv": "Minu sodiaagimärk on Lõvi."
+   },
+   {
+    "es": "El signo menos está mal escrito.",
+    "lv": "Miinusmärk on valesti kirjutatud."
+   },
+   {
+    "es": "Llorar no es un signo de debilidad.",
+    "lv": "Nutmine ei ole nõrkuse tundemärk."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la señal",
+    "meaning": "märk; signaal",
+    "example": "No vi la señal de tráfico. – Ma ei näinud liiklusmärki."
+   },
+   {
+    "word": "el síntoma",
+    "meaning": "sümptom",
+    "example": "La fiebre es un síntoma de la gripe. – Palavik on gripi sümptom."
+   },
+   {
+    "word": "la firma",
+    "meaning": "allkiri",
+    "example": "Falta tu firma en el papel. – Paberil puudub sinu allkiri."
+   }
+  ],
+  "tip": [
+   "Tekstis ja matemaatikas on see märk, koos sõnadega de cansancio või de debilidad tundemärk, horoskoobis sodiaagimärk.",
+   "Hispaania keeles on küsimusel kaks märki: ¿ alguses ja ? lõpus."
+  ],
+  "important": [
+   "Liiklusmärk on la señal de tráfico, mitte el signo.",
+   "Käega märku andma on tavaliselt hacer una señal."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "signo"
+     ],
+     "purple": [
+      "märk",
+      "tundemärk",
+      "sodiaagimärk"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "el signo de interrogación",
+      "los signos de puntuación"
+     ],
+     "purple": [
+      "märke",
+      "küsimärk",
+      "kirjavahemärgid"
+     ]
+    },
+    {
+     "blue": [
+      "¿De qué signo eres?"
+     ],
+     "purple": [
+      "sodiaagimärk"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "signo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "küsimärk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "signo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tundemärk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "signo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sodiaagimärk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "signo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Miinusmärk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "signo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tundemärk"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la señal"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "märk",
+       "signaal"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el síntoma"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sümptom"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la firma"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "allkiri"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de cansancio",
+      "de debilidad"
+     ],
+     "purple": [
+      "märk",
+      "tundemärk",
+      "sodiaagimärk"
+     ]
+    },
+    {
+     "blue": [
+      "¿",
+      "?"
+     ],
+     "purple": [
+      "märki"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la señal de tráfico",
+      "el signo"
+     ]
+    },
+    {
+     "blue": [
+      "hacer una señal"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3762",
+  "level": "B1",
+  "es": "el dibujo",
+  "type": "POLY",
+  "translation": "Joonistus • Joonistamine • Muster",
+  "forms": [
+   "dibujo",
+   "dibujos"
+  ],
+  "explanation": [
+   "Põhiidee: dibujo on joonistus paberil, õppeaine joonistamine ja ka muster kangal või taldrikul.",
+   "Multifilmid on los dibujos animados, kõnekeeles sageli lihtsalt los dibujos.",
+   "Tegusõna on dibujar (joonistama)."
+  ],
+  "examples": [
+   {
+    "es": "Hay un dibujo de mi hija en la nevera.",
+    "lv": "Külmkapi peal on minu tütre joonistus."
+   },
+   {
+    "es": "Los martes tengo clase de dibujo.",
+    "lv": "Teisipäeviti on mul joonistamistund."
+   },
+   {
+    "es": "El plato tiene un dibujo azul.",
+    "lv": "Taldrikul on sinine muster."
+   },
+   {
+    "es": "Haz un dibujo de tu casa.",
+    "lv": "Tee oma majast joonistus!"
+   },
+   {
+    "es": "Me gusta el dibujo de esta alfombra.",
+    "lv": "Mulle meeldib selle vaiba muster."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el cuadro",
+    "meaning": "maal",
+    "example": "El cuadro es de Goya. – See maal on Goya oma."
+   },
+   {
+    "word": "la pintura",
+    "meaning": "maalikunst; värv",
+    "example": "La pintura de la puerta está fresca. – Uksel on värske värv."
+   },
+   {
+    "word": "la foto",
+    "meaning": "foto",
+    "example": "¿Nos haces una foto? – Kas sa teed meist foto?"
+   }
+  ],
+  "tip": [
+   "Koos sõnadega clase de on see joonistamine, kangal, taldrikul või vaibal muster, paberil joonistus.",
+   "Dibujo on ka tegusõna vorm: Yo dibujo un gato. – Ma joonistan kassi."
+  ],
+  "important": [
+   "Värvidega maalitud teos on el cuadro, mitte el dibujo.",
+   "Õmblemisel kasutatav lõige on el patrón: dibujo on ainult kaunistav muster."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "dibujo"
+     ],
+     "purple": [
+      "joonistus",
+      "joonistamine",
+      "muster"
+     ]
+    },
+    {
+     "blue": [
+      "los dibujos animados",
+      "los dibujos"
+     ]
+    },
+    {
+     "blue": [
+      "dibujar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "dibujo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "joonistus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dibujo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "joonistamistund"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dibujo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "muster"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dibujo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "joonistus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dibujo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "muster"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el cuadro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "maal"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pintura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "maalikunst",
+       "värv"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la foto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "foto"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "clase de"
+     ],
+     "purple": [
+      "joonistamine",
+      "muster",
+      "joonistus"
+     ]
+    },
+    {
+     "blue": [
+      "Dibujo",
+      "Yo dibujo un gato."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el cuadro",
+      "el dibujo"
+     ]
+    },
+    {
+     "blue": [
+      "el patrón",
+      "dibujo"
+     ],
+     "purple": [
+      "muster"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3766",
+  "level": "B1",
+  "es": "central",
+  "type": "POLY",
+  "translation": "Keskne • Peakontor • Elektrijaam",
+  "forms": [
+   "central",
+   "centrales"
+  ],
+  "explanation": [
+   "Põhiidee: central on omadussõnana „keskne, peamine“. Artikliga la central on ettevõtte peakontor või elektrijaam.",
+   "Elektrijaama liiki näitab järgmine sõna: la central eléctrica, la central nuclear, la central hidroeléctrica.",
+   "Omadussõnal on mõlemas soos üks vorm: el parque central, la plaza central."
+  ],
+  "examples": [
+   {
+    "es": "El piso tiene calefacción central.",
+    "lv": "Korteris on keskküte."
+   },
+   {
+    "es": "La central de la empresa está en Bilbao.",
+    "lv": "Ettevõtte peakontor on Bilbaos."
+   },
+   {
+    "es": "Van a cerrar la central nuclear.",
+    "lv": "Tuumaelektrijaam pannakse kinni."
+   },
+   {
+    "es": "Esta es la idea central del libro.",
+    "lv": "See on raamatu keskne mõte."
+   },
+   {
+    "es": "La central eléctrica da luz a toda la isla.",
+    "lv": "Elektrijaam varustab elektriga kogu saart."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el centro",
+    "meaning": "keskus; kesklinn",
+    "example": "Vamos al centro en metro. – Me sõidame kesklinna metrooga."
+   },
+   {
+    "word": "la sucursal",
+    "meaning": "filiaal",
+    "example": "El banco tiene una sucursal aquí. – Pangal on siin filiaal."
+   },
+   {
+    "word": "céntrico",
+    "meaning": "kesklinnas asuv",
+    "example": "Buscamos un hotel céntrico. – Me otsime kesklinnas asuvat hotelli."
+   }
+  ],
+  "tip": [
+   "Kui kõrval on nuclear või eléctrica, on see elektrijaam, kui de la empresa, siis peakontor, muu nimisõna järel „keskne“.",
+   "Ettevõtte peakontori vastand on la sucursal – filiaal."
+  ],
+  "important": [
+   "Nimisõna on naissoost: la central, las centrales.",
+   "Kesklinna hotell on tavaliselt un hotel céntrico; central tähendab sagedamini „peamine“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "central",
+      "la central"
+     ],
+     "purple": [
+      "keskne",
+      "peakontor",
+      "elektrijaam"
+     ]
+    },
+    {
+     "blue": [
+      "la central eléctrica",
+      "la central nuclear",
+      "la central hidroeléctrica"
+     ],
+     "purple": [
+      "Elektrijaama"
+     ]
+    },
+    {
+     "blue": [
+      "el parque central",
+      "la plaza central"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "central"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "keskküte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "central"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "peakontor"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "central"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tuumaelektrijaam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "central"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "keskne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "central"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Elektrijaam"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el centro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "keskus",
+       "kesklinn"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la sucursal"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "filiaal"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "céntrico"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kesklinnas asuv"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "nuclear",
+      "eléctrica",
+      "de la empresa"
+     ],
+     "purple": [
+      "elektrijaam",
+      "peakontor",
+      "keskne"
+     ]
+    },
+    {
+     "blue": [
+      "la sucursal"
+     ],
+     "purple": [
+      "peakontori"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la central",
+      "las centrales"
+     ]
+    },
+    {
+     "blue": [
+      "un hotel céntrico",
+      "central"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3768",
+  "level": "B1",
+  "es": "el certificado",
+  "type": "POLY",
+  "translation": "Tõend, tunnistus • Tähitud",
+  "forms": [
+   "certificado",
+   "certificada"
+  ],
+  "explanation": [
+   "Põhiidee: el certificado on tõend või tunnistus – ametlik paber, mis midagi kinnitab. Nimisõna järel tähendab certificado postis „tähitud“.",
+   "Dokumendi liiki näitab järgmine sõna: el certificado médico – arstitõend, el certificado de nacimiento – sünnitunnistus.",
+   "Omadussõna ühildub nimisõnaga: una carta certificada, un paquete certificado."
+  ],
+  "examples": [
+   {
+    "es": "Necesito un certificado médico para el trabajo.",
+    "lv": "Mul on töö jaoks vaja arstitõendit."
+   },
+   {
+    "es": "Mandé la carta certificada.",
+    "lv": "Ma saatsin kirja tähituna."
+   },
+   {
+    "es": "Al final del curso te dan un certificado.",
+    "lv": "Kursuse lõpus antakse sulle tunnistus."
+   },
+   {
+    "es": "Ha llegado un paquete certificado.",
+    "lv": "Kohale on jõudnud tähitud pakk."
+   },
+   {
+    "es": "El certificado de español cuesta ciento treinta euros.",
+    "lv": "Hispaania keele tunnistus maksab sada kolmkümmend eurot."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el carné",
+    "meaning": "luba; liikmekaart",
+    "example": "¿Tienes carné de conducir? – Kas sul juhiluba on?"
+   },
+   {
+    "word": "el título",
+    "meaning": "diplom; pealkiri",
+    "example": "Tengo el título de enfermera. – Mul on meditsiiniõe diplom."
+   },
+   {
+    "word": "el recibo",
+    "meaning": "kviitung",
+    "example": "No encuentro el recibo del taxi. – Ma ei leia taksokviitungit üles."
+   }
+  ],
+  "tip": [
+   "Sõna un või el järel on see tõend või tunnistus, sõna carta või paquete järel „tähitud“.",
+   "Postkontoris võib öelda lühidalt: Quiero mandarlo certificado. – Ma tahan selle saata tähituna."
+  ],
+  "important": [
+   "Fotoga plastkaart on el carné, mitte el certificado.",
+   "Hispaania keeles on kiri naissoost, seepärast carta certificada, mitte „carta certificado“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el certificado",
+      "certificado"
+     ],
+     "purple": [
+      "tõend",
+      "tunnistus",
+      "tähitud"
+     ]
+    },
+    {
+     "blue": [
+      "el certificado médico",
+      "el certificado de nacimiento"
+     ],
+     "purple": [
+      "arstitõend",
+      "sünnitunnistus"
+     ]
+    },
+    {
+     "blue": [
+      "una carta certificada",
+      "un paquete certificado"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "certificado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "arstitõendit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "certificada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tähituna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "certificado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tunnistus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "certificado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tähitud"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "certificado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tunnistus"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el carné"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "luba",
+       "liikmekaart"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el título"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "diplom",
+       "pealkiri"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el recibo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kviitung"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "un",
+      "el",
+      "carta",
+      "paquete"
+     ],
+     "purple": [
+      "tõend",
+      "tunnistus",
+      "tähitud"
+     ]
+    },
+    {
+     "blue": [
+      "Quiero mandarlo certificado."
+     ],
+     "purple": [
+      "tähituna"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el carné",
+      "el certificado"
+     ]
+    },
+    {
+     "blue": [
+      "carta certificada"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3769",
+  "level": "B1",
+  "es": "el testigo",
+  "type": "POLY",
+  "translation": "Tunnistaja • Teatepulk",
+  "forms": [
+   "testigo"
+  ],
+  "explanation": [
+   "Põhiidee: testigo on tunnistaja, kes on midagi näinud või annab kohtus tunnistusi. Jooksuvõistlusel on el testigo teatepulk.",
+   "Inimese kohta sobib sama sõna mõlemas soos: el testigo – meessoost tunnistaja, la testigo – naissoost tunnistaja.",
+   "Tähenduses „teatepulk“ on sõna alati meessoost."
+  ],
+  "examples": [
+   {
+    "es": "La policía habla con un testigo.",
+    "lv": "Politsei räägib tunnistajaga."
+   },
+   {
+    "es": "El corredor pasó el testigo a su compañera.",
+    "lv": "Jooksja andis teatepulga võistkonnakaaslasele üle."
+   },
+   {
+    "es": "Soy testigo del accidente.",
+    "lv": "Ma olen õnnetuse tunnistaja."
+   },
+   {
+    "es": "Perdieron la carrera porque se les cayó el testigo.",
+    "lv": "Nad kaotasid jooksu, sest neil kukkus teatepulk maha."
+   },
+   {
+    "es": "La testigo vio un coche rojo.",
+    "lv": "Tunnistaja nägi punast autot."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el sospechoso",
+    "meaning": "kahtlusalune",
+    "example": "El sospechoso no dice nada. – Kahtlusalune ei ütle midagi."
+   },
+   {
+    "word": "la víctima",
+    "meaning": "ohver; kannatanu",
+    "example": "La víctima está en el hospital. – Kannatanu on haiglas."
+   },
+   {
+    "word": "el juez",
+    "meaning": "kohtunik",
+    "example": "El juez escucha a todos. – Kohtunik kuulab kõik ära."
+   }
+  ],
+  "tip": [
+   "Kui kõrval on accidente, juez või policía, on see tunnistaja, kui carrera või corredor, siis teatepulk.",
+   "Väljend pasar el testigo a alguien tähendab ka oma töö või ameti kellelegi üleandmist."
+  ],
+  "important": [
+   "Ära ütle „la testiga“: ka naise kohta on õige la testigo.",
+   "Kohtus tunnistusi andma on declarar ja tunnistus on el testimonio."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "testigo",
+      "el testigo"
+     ],
+     "purple": [
+      "tunnistaja",
+      "teatepulk"
+     ]
+    },
+    {
+     "blue": [
+      "el testigo",
+      "la testigo"
+     ],
+     "purple": [
+      "tunnistaja"
+     ]
+    },
+    {
+     "purple": [
+      "teatepulk"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "testigo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tunnistajaga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "testigo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "teatepulga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "testigo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tunnistaja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "testigo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "teatepulk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "testigo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tunnistaja"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el sospechoso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kahtlusalune"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la víctima"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ohver",
+       "kannatanu"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el juez"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kohtunik"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "accidente",
+      "juez",
+      "policía",
+      "carrera",
+      "corredor"
+     ],
+     "purple": [
+      "tunnistaja",
+      "teatepulk"
+     ]
+    },
+    {
+     "blue": [
+      "pasar el testigo a alguien"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la testigo"
+     ]
+    },
+    {
+     "blue": [
+      "declarar",
+      "el testimonio"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:15",
+  "level": "B2",
+  "es": "el cultivo",
+  "type": "POLY",
+  "translation": "Kasvatamine • Bakterikultuur",
+  "forms": [
+   "cultivo",
+   "cultivos"
+  ],
+  "explanation": [
+   "Põhiidee: cultivo on taimede kasvatamine põllul ja ka laboris kasvatatud bakterikultuur.",
+   "Seda, mida kasvatatakse, väljendab de: el cultivo del arroz – riisi kasvatamine.",
+   "Mitmuses tähendab los cultivos sageli põllukultuure endid."
+  ],
+  "examples": [
+   {
+    "es": "El cultivo de tomates necesita mucho sol.",
+    "lv": "Tomatite kasvatamiseks on vaja palju päikest."
+   },
+   {
+    "es": "En el laboratorio preparan un cultivo de bacterias.",
+    "lv": "Laboris valmistatakse ette bakterikultuuri."
+   },
+   {
+    "es": "La lluvia es buena para los cultivos.",
+    "lv": "Vihm mõjub põllukultuuridele hästi."
+   },
+   {
+    "es": "Aquí el cultivo del olivo es muy antiguo.",
+    "lv": "Oliivipuude kasvatamine on siin väga vana traditsioon."
+   },
+   {
+    "es": "El médico pidió un cultivo de garganta.",
+    "lv": "Arst laskis teha kurgust külvi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la cultura",
+    "meaning": "kultuur (kunst, traditsioonid)",
+    "example": "Me interesa la cultura japonesa. – Mind huvitab Jaapani kultuur."
+   },
+   {
+    "word": "la cosecha",
+    "meaning": "saak",
+    "example": "La cosecha de uvas fue buena. – Viinamarjasaak oli hea."
+   },
+   {
+    "word": "la cría",
+    "meaning": "kasvatamine (loomade); loomapoeg",
+    "example": "Se dedica a la cría de caballos. – Ta tegeleb hobuste kasvatamisega."
+   }
+  ],
+  "tip": [
+   "Kui sõna de järel on taim, on see kasvatamine, kui bacterias või jutt on analüüsidest, siis bakterikultuur.",
+   "Tegusõna on cultivar: Cultivo tomates. – Ma kasvatan tomateid."
+  ],
+  "important": [
+   "Teater, kunst ja traditsioonid on la cultura, mitte el cultivo.",
+   "Koduloomade kasvatamist nimetatakse tavaliselt la cría."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cultivo"
+     ],
+     "purple": [
+      "kasvatamine",
+      "bakterikultuur"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "el cultivo del arroz"
+     ],
+     "purple": [
+      "kasvatatakse",
+      "kasvatamine"
+     ]
+    },
+    {
+     "blue": [
+      "los cultivos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cultivo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kasvatamiseks"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cultivo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bakterikultuuri"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cultivos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "põllukultuuridele"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cultivo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kasvatamine"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cultivo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "külvi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la cultura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kultuur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la cosecha"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "saak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la cría"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kasvatamine",
+       "loomapoeg"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "bacterias"
+     ],
+     "purple": [
+      "kasvatamine",
+      "bakterikultuur"
+     ]
+    },
+    {
+     "blue": [
+      "cultivar",
+      "Cultivo tomates."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la cultura",
+      "el cultivo"
+     ]
+    },
+    {
+     "blue": [
+      "la cría"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:30",
+  "level": "B2",
+  "es": "invertido",
+  "type": "POLY",
+  "translation": "Ümber pööratud • Investeeritud",
+  "forms": [
+   "invertido",
+   "invertida"
+  ],
+  "explanation": [
+   "Põhiidee: invertido on tegusõna invertir kesksõna. Sel on kaks tähendust: ümber pööratud ja investeeritud, kui jutt on rahast, ajast või tööst.",
+   "Seda, kuhu raha on investeeritud, väljendab en: el dinero invertido en la casa – majja investeeritud raha.",
+   "Nimisõna järel sõna ühildub: en orden invertido, la imagen invertida. Tegusõna haber järel see ei muutu."
+  ],
+  "examples": [
+   {
+    "es": "En el espejo la imagen sale invertida.",
+    "lv": "Peeglis on kujutis ümber pööratud."
+   },
+   {
+    "es": "Hemos invertido mucho dinero en el negocio.",
+    "lv": "Me oleme ärisse palju raha investeerinud."
+   },
+   {
+    "es": "Los nombres están en orden invertido.",
+    "lv": "Nimed on vastupidises järjekorras."
+   },
+   {
+    "es": "El tiempo invertido en estudiar vale la pena.",
+    "lv": "Õppimisse investeeritud aeg tasub end ära."
+   },
+   {
+    "es": "Dibuja un triángulo invertido.",
+    "lv": "Joonista ümber pööratud kolmnurk!"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "al revés",
+    "meaning": "tagurpidi; pahupidi",
+    "example": "Llevas el jersey al revés. – Sul on kampsun pahupidi seljas."
+   },
+   {
+    "word": "gastado",
+    "meaning": "ära kulutatud; kulunud",
+    "example": "Tiene los zapatos muy gastados. – Tal on väga kulunud kingad."
+   },
+   {
+    "word": "ahorrado",
+    "meaning": "säästetud",
+    "example": "Tengo mil euros ahorrados. – Mul on tuhat eurot säästetud."
+   }
+  ],
+  "tip": [
+   "Kui kõrval on dinero, tiempo või euros, on see investeeritud, kui orden, imagen või kujund, siis ümber pööratud.",
+   "Investor on el inversor, investeering on la inversión."
+  ],
+  "important": [
+   "Investeeritud raha loodetakse tagasi saada, aga ära kulutatud raha on dinero gastado.",
+   "Varem kasutati seda sõna homoseksuaalsete inimeste kohta. See on solvav, seepärast ära nii ütle."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "invertido",
+      "invertir"
+     ],
+     "purple": [
+      "ümber pööratud",
+      "investeeritud"
+     ]
+    },
+    {
+     "blue": [
+      "en",
+      "el dinero invertido en la casa"
+     ],
+     "purple": [
+      "investeeritud"
+     ]
+    },
+    {
+     "blue": [
+      "en orden invertido",
+      "la imagen invertida",
+      "haber"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "invertida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ümber pööratud"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "invertido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "investeerinud"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "invertido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vastupidises"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "invertido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "investeeritud"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "invertido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ümber pööratud"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "al revés"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tagurpidi",
+       "pahupidi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "gastado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ära kulutatud",
+       "kulunud"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ahorrado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "säästetud"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dinero",
+      "tiempo",
+      "euros",
+      "orden",
+      "imagen"
+     ],
+     "purple": [
+      "investeeritud",
+      "ümber pööratud"
+     ]
+    },
+    {
+     "blue": [
+      "el inversor",
+      "la inversión"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "dinero gastado"
+     ],
+     "purple": [
+      "Investeeritud"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "b2:85",
+  "level": "B2",
+  "es": "la gracia",
+  "type": "POLY",
+  "translation": "Graatsia • Vaimukus • Arm • Tänu",
+  "forms": [
+   "gracia",
+   "gracias"
+  ],
+  "explanation": [
+   "Põhiidee: gracia on liigutuste graatsia, vaimukus, mis ajab naerma, ja jumala või valitseja arm. Mitmuses väljendab gracias tänu.",
+   "Tener gracia või hacer gracia tähendab „naljakas olema“: Me hace gracia. – See on minu meelest naljakas.",
+   "Dar las gracias on tänama, aga gracias a on „tänu millelegi“."
+  ],
+  "examples": [
+   {
+    "es": "La bailarina se mueve con gracia.",
+    "lv": "Tantsijanna liigub graatsiaga."
+   },
+   {
+    "es": "Cuenta los chistes con mucha gracia.",
+    "lv": "Ta räägib anekdoote suure vaimukusega."
+   },
+   {
+    "es": "El rey le concedió la gracia.",
+    "lv": "Kuningas andis talle armu."
+   },
+   {
+    "es": "Os doy las gracias por todo.",
+    "lv": "Ma avaldan teile kõige eest tänu."
+   },
+   {
+    "es": "Rezan para pedir la gracia de Dios.",
+    "lv": "Nad palvetavad, et paluda jumala armu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el chiste",
+    "meaning": "anekdoot; nali",
+    "example": "Cuéntanos un chiste. – Räägi meile üks anekdoot!"
+   },
+   {
+    "word": "la elegancia",
+    "meaning": "elegants",
+    "example": "Viste con elegancia. – Ta riietub elegantselt."
+   },
+   {
+    "word": "el favor",
+    "meaning": "teene",
+    "example": "¿Me haces un favor? – Kas sa teeksid mulle teene?"
+   }
+  ],
+  "tip": [
+   "Koos sõnaga tener või hacer on see vaimukus, koos sõnadega moverse con graatsia, koos sõnaga Dios või rey arm, mitmuses tänu.",
+   "Hüüatus ¡Qué gracia! tähendab „Kui naljakas!“."
+  ],
+  "important": [
+   "„Tänama“ on dar las gracias – artikliga ja mitmuses.",
+   "Naljakas inimene on gracioso. Grácil tähendab „sale ja sihvakas“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "gracia",
+      "gracias"
+     ],
+     "purple": [
+      "graatsia",
+      "vaimukus",
+      "arm",
+      "tänu"
+     ]
+    },
+    {
+     "blue": [
+      "Tener gracia",
+      "hacer gracia",
+      "Me hace gracia."
+     ]
+    },
+    {
+     "blue": [
+      "Dar las gracias",
+      "gracias a"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "gracia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "graatsiaga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gracia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vaimukusega"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gracia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "armu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gracias"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tänu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gracia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "armu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el chiste"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "anekdoot",
+       "nali"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la elegancia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "elegants"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el favor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "teene"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tener",
+      "hacer",
+      "moverse con",
+      "Dios",
+      "rey"
+     ],
+     "purple": [
+      "vaimukus",
+      "graatsia",
+      "arm",
+      "tänu"
+     ]
+    },
+    {
+     "blue": [
+      "¡Qué gracia!"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "dar las gracias"
+     ]
+    },
+    {
+     "blue": [
+      "gracioso",
+      "Grácil"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:96",
+  "level": "B2",
+  "es": "la explotación",
+  "type": "POLY",
+  "translation": "Ekspluateerimine • Ettevõte, majapidamine",
+  "forms": [
+   "explotación",
+   "explotaciones"
+  ],
+  "explanation": [
+   "Põhiidee: explotación on ekspluateerimine: maa, kaevanduse või energia kasutamine ja ka inimeste ärakasutamine kasumi saamiseks. Nii nimetatakse ka ettevõtet või majapidamist ennast.",
+   "Põllumajanduslik majapidamine on la explotación agrícola, loomakasvatusega tegelev aga la explotación ganadera.",
+   "Sõna tuleb tegusõnast explotar. Mitmuses kaob rõhumärk: las explotaciones."
+  ],
+  "examples": [
+   {
+    "es": "La explotación de los trabajadores es un delito.",
+    "lv": "Töötajate ekspluateerimine on kuritegu."
+   },
+   {
+    "es": "Mi familia tiene una explotación agrícola.",
+    "lv": "Minu perel on põllumajanduslik majapidamine."
+   },
+   {
+    "es": "La explotación de la mina empezó en 1900.",
+    "lv": "Kaevanduse ekspluateerimine algas 1900. aastal."
+   },
+   {
+    "es": "En esta explotación hay doscientas vacas.",
+    "lv": "Selles majapidamises on kakssada lehma."
+   },
+   {
+    "es": "Luchan contra la explotación infantil.",
+    "lv": "Nad võitlevad laste ekspluateerimise vastu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la explosión",
+    "meaning": "plahvatus",
+    "example": "La explosión rompió los cristales. – Plahvatus purustas aknaklaasid."
+   },
+   {
+    "word": "el uso",
+    "meaning": "kasutamine",
+    "example": "El uso del casco es obligatorio. – Kiivri kasutamine on kohustuslik."
+   },
+   {
+    "word": "la granja",
+    "meaning": "talu; farm",
+    "example": "En la granja hay gallinas. – Talus on kanu."
+   }
+  ],
+  "tip": [
+   "Kui kõrval on agrícola või ganadera, on see tavaliselt majapidamine, kui trabajadores või mina, siis ekspluateerimine.",
+   "Sugulassõna explotar tähendab „ekspluateerima“ ja ka „plahvatama“."
+  ],
+  "important": [
+   "Plahvatus on la explosión, mitte la explotación.",
+   "Inimeste kohta on explotación alati midagi halba, maa ja kaevanduste kohta on sõna neutraalne."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "explotación"
+     ],
+     "purple": [
+      "ekspluateerimine",
+      "ettevõtet",
+      "majapidamist"
+     ]
+    },
+    {
+     "blue": [
+      "la explotación agrícola",
+      "la explotación ganadera"
+     ],
+     "purple": [
+      "majapidamine"
+     ]
+    },
+    {
+     "blue": [
+      "explotar",
+      "las explotaciones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "explotación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ekspluateerimine"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "explotación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "majapidamine"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "explotación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ekspluateerimine"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "explotación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "majapidamises"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "explotación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ekspluateerimise"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la explosión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "plahvatus"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el uso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kasutamine"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la granja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "talu",
+       "farm"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "agrícola",
+      "ganadera",
+      "trabajadores",
+      "mina"
+     ],
+     "purple": [
+      "majapidamine",
+      "ekspluateerimine"
+     ]
+    },
+    {
+     "blue": [
+      "explotar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la explosión",
+      "la explotación"
+     ]
+    },
+    {
+     "blue": [
+      "explotación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:110",
+  "level": "B2",
+  "es": "disecar",
+  "type": "POLY",
+  "translation": "Topist tegema • Lahkama",
+  "forms": [
+   "disecar",
+   "disecado",
+   "disecamos"
+  ],
+  "explanation": [
+   "Põhiidee: disecar tähendab loomast topise tegemist, nii et ta näeb välja nagu elus, ja ka „lahkama“ – keha või taime lahti lõikama ja uurima.",
+   "Loomatopis on un animal disecado. Herbaariumi kuivatatud lill on una flor disecada.",
+   "Tähe e ees muutub c täheühendiks qu: yo disequé, no disequen."
+  ],
+  "examples": [
+   {
+    "es": "En el museo disecaron un oso.",
+    "lv": "Muuseumis tehti karust topis."
+   },
+   {
+    "es": "En clase de biología disecamos una rana.",
+    "lv": "Bioloogiatunnis me lahkame konna."
+   },
+   {
+    "es": "En la pared hay un ciervo disecado.",
+    "lv": "Seinal on hirve topis."
+   },
+   {
+    "es": "Los estudiantes aprenden a disecar un corazón.",
+    "lv": "Üliõpilased õpivad südant lahkama."
+   },
+   {
+    "es": "Mi abuelo quería disecar su pez más grande.",
+    "lv": "Vanaisa tahtis oma suurimast kalast topise teha."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "secar",
+    "meaning": "kuivatama",
+    "example": "Seca los platos, por favor. – Palun kuivata taldrikud ära!"
+   },
+   {
+    "word": "cortar",
+    "meaning": "lõikama; viilutama",
+    "example": "Corta el pan en trozos. – Lõika leib tükkideks!"
+   },
+   {
+    "word": "rellenar",
+    "meaning": "täitma",
+    "example": "Rellena este formulario. – Täida see ankeet ära!"
+   }
+  ],
+  "tip": [
+   "Kui jutt on muuseumist või jahimehe majast, tähendab see „topist tegema“, kui bioloogiast või meditsiinist, siis „lahkama“.",
+   "Tähenduses „lahkama“ kasutatakse ka sõna diseccionar."
+  ],
+  "important": [
+   "Juuste või pesu kuivatamine on secar, mitte disecar.",
+   "Sõna kirjutatakse ühe s-iga: disecar, mitte „dissecar“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "disecar"
+     ],
+     "purple": [
+      "topise tegemist",
+      "lahkama"
+     ]
+    },
+    {
+     "blue": [
+      "un animal disecado",
+      "una flor disecada"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "c",
+      "qu",
+      "yo disequé",
+      "no disequen"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "disecaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tehti",
+       "topis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "disecamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lahkame"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "disecado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "topis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "disecar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lahkama"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "disecar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "topise teha"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "secar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kuivatama"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cortar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lõikama",
+       "viilutama"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "rellenar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "täitma"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "topist tegema",
+      "lahkama"
+     ]
+    },
+    {
+     "blue": [
+      "diseccionar"
+     ],
+     "purple": [
+      "lahkama"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "secar",
+      "disecar"
+     ]
+    },
+    {
+     "blue": [
+      "s",
+      "disecar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:112",
+  "level": "B2",
+  "es": "disputar",
+  "type": "POLY",
+  "translation": "Võistlema • Vaidlema",
+  "forms": [
+   "disputar",
+   "disputan",
+   "disputaron",
+   "disputa",
+   "disputó"
+  ],
+  "explanation": [
+   "Põhiidee: disputar tähendab mängus või millegi nimel „võistlema“ ja ka „vaidlema“.",
+   "Spordiuudistes öeldakse disputar un partido – mängu pidama, disputar la final – finaalis võistlema.",
+   "Kui mitu inimest tahavad sama asja, kasutatakse vormi disputarse algo: Se disputan la herencia. – Nad vaidlevad pärandi pärast."
+  ],
+  "examples": [
+   {
+    "es": "Los dos equipos disputan la final el domingo.",
+    "lv": "Mõlemad võistkonnad võistlevad pühapäeval finaalis."
+   },
+   {
+    "es": "Los vecinos disputan sobre el ruido.",
+    "lv": "Naabrid vaidlevad müra üle."
+   },
+   {
+    "es": "Doce corredores disputaron la carrera.",
+    "lv": "Jooksus võistles kaksteist jooksjat."
+   },
+   {
+    "es": "Los hermanos se disputan la habitación grande.",
+    "lv": "Vennad vaidlevad suure toa pärast."
+   },
+   {
+    "es": "El partido se disputó bajo la lluvia.",
+    "lv": "Mäng peeti vihmasajus."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "discutir",
+    "meaning": "vaidlema; arutama",
+    "example": "No quiero discutir contigo. – Ma ei taha sinuga vaielda."
+   },
+   {
+    "word": "jugar",
+    "meaning": "mängima",
+    "example": "Jugamos al tenis los lunes. – Esmaspäeviti mängime tennist."
+   },
+   {
+    "word": "ganar",
+    "meaning": "võitma; teenima",
+    "example": "Ganamos por tres a uno. – Me võitsime kolm üks."
+   }
+  ],
+  "tip": [
+   "Kui sihitis on partido, final või carrera, tähendab see „võistlema“, kui kõrval on sobre või por ja vaidluse põhjus, siis „vaidlema“.",
+   "La disputa on vaidlus, la final on finaal, aga el final on lõpp."
+  ],
+  "important": [
+   "Igapäevases kõnes öeldakse vaidlemise kohta discutir; disputar kõlab selles tähenduses ametlikult.",
+   "Disputar la final ei tähenda võitmist: see on ainult finaalis mängimine. Võitma on ganar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "disputar"
+     ],
+     "purple": [
+      "võistlema",
+      "vaidlema"
+     ]
+    },
+    {
+     "blue": [
+      "disputar un partido",
+      "disputar la final"
+     ],
+     "purple": [
+      "võistlema"
+     ]
+    },
+    {
+     "blue": [
+      "disputarse algo",
+      "Se disputan la herencia."
+     ],
+     "purple": [
+      "vaidlevad"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "disputan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "võistlevad"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "disputan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vaidlevad"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "disputaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "võistles"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "disputan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vaidlevad"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "disputó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "peeti"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "discutir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vaidlema",
+       "arutama"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "jugar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mängima"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ganar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "võitma",
+       "teenima"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "partido",
+      "final",
+      "carrera",
+      "sobre",
+      "por"
+     ],
+     "purple": [
+      "võistlema",
+      "vaidlema"
+     ]
+    },
+    {
+     "blue": [
+      "La disputa",
+      "la final",
+      "el final"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "discutir",
+      "disputar"
+     ]
+    },
+    {
+     "blue": [
+      "Disputar la final",
+      "ganar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:113",
+  "level": "B2",
+  "es": "echar",
+  "type": "POLY",
+  "translation": "Viskama • Valama • Välja ajama • Igatsema",
+  "forms": [
+   "echar",
+   "echo",
+   "echa",
+   "echaron"
+  ],
+  "explanation": [
+   "Põhiidee: echar on liikumine endast eemale: „viskama“ või „panema“, vedelikku „valama“ ja inimest „välja ajama“ või vallandama.",
+   "Omaette väljend on echar de menos – „igatsema“, tundma, et keegi on puudu: Te echo de menos. – Ma igatsen sind.",
+   "Echar a koos tegusõnaga tähendab äkilist algust: echar a correr – jooksu pistma."
+  ],
+  "examples": [
+   {
+    "es": "Echa la carta al buzón.",
+    "lv": "Viska kiri postkasti!"
+   },
+   {
+    "es": "¿Te echo más zumo?",
+    "lv": "Kas ma valan sulle veel mahla?"
+   },
+   {
+    "es": "Lo echaron del bar por gritar.",
+    "lv": "Ta aeti karjumise pärast baarist välja."
+   },
+   {
+    "es": "Echo de menos a mi familia.",
+    "lv": "Ma igatsen oma perekonda."
+   },
+   {
+    "es": "No eches las botellas a la basura.",
+    "lv": "Ära viska pudeleid prügi hulka!"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tirar",
+    "meaning": "viskama; ära viskama; tõmbama",
+    "example": "Los niños tiran piedras al agua. – Lapsed viskavad kive vette."
+   },
+   {
+    "word": "verter",
+    "meaning": "valama; välja valama",
+    "example": "Vierte la leche en el bol. – Vala piim kaussi!"
+   },
+   {
+    "word": "poner",
+    "meaning": "panema",
+    "example": "Pon el pan en la mesa. – Pane leib lauale!"
+   }
+  ],
+  "tip": [
+   "Vaata sihitist: carta või basura – „viskama“, zumo, aceite või leche – „valama“, inimene ja de koos kohaga – „välja ajama“, de menos – „igatsema“.",
+   "Teisi sagedasi väljendeid: echar una siesta – uinakut tegema, echar la culpa – kedagi süüdistama."
+  ],
+  "important": [
+   "Tegusõna echar vorm echo kirjutatakse ilma algustäheta h, aga hecho (tehtud) h-ga.",
+   "„Ma igatsen sind“ on te echo de menos, mitte „te echo menos“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "echar"
+     ],
+     "purple": [
+      "viskama",
+      "valama",
+      "välja ajama"
+     ]
+    },
+    {
+     "blue": [
+      "echar de menos",
+      "Te echo de menos."
+     ],
+     "purple": [
+      "igatsema",
+      "igatsen"
+     ]
+    },
+    {
+     "blue": [
+      "Echar a",
+      "echar a correr"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Echa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Viska"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "echo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "valan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "echaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aeti",
+       "välja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Echo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "igatsen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "eches"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viska"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tirar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "viskama",
+       "ära viskama",
+       "tõmbama"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "verter"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "valama",
+       "välja valama"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "poner"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "panema"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "carta",
+      "basura",
+      "zumo",
+      "aceite",
+      "leche",
+      "de",
+      "de menos"
+     ],
+     "purple": [
+      "viskama",
+      "valama",
+      "välja ajama",
+      "igatsema"
+     ]
+    },
+    {
+     "blue": [
+      "echar una siesta",
+      "echar la culpa"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "echar",
+      "echo",
+      "h",
+      "hecho"
+     ]
+    },
+    {
+     "blue": [
+      "te echo de menos"
+     ],
+     "purple": [
+      "igatsen"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:115",
+  "level": "B2",
+  "es": "exterior",
+  "type": "POLY",
+  "translation": "Välimine • Välismaine • Väliskülg",
+  "forms": [
+   "exterior",
+   "exteriores"
+  ],
+  "explanation": [
+   "Põhiidee: exterior on kõik, mis on väljas: „välimine“, „välismaine“ ja nimisõnana el exterior – väliskülg.",
+   "En el exterior võib tähendada „väljas“ või „välismaal“.",
+   "Mees- ja naissoos on üks vorm: el muro exterior, la puerta exterior."
+  ],
+  "examples": [
+   {
+    "es": "La puerta exterior está abierta.",
+    "lv": "Välimine uks on lahti."
+   },
+   {
+    "es": "El comercio exterior crece cada año.",
+    "lv": "Väliskaubandus kasvab iga aastaga."
+   },
+   {
+    "es": "La ministra de Asuntos Exteriores viaja a París.",
+    "lv": "Välisminister sõidab Pariisi."
+   },
+   {
+    "es": "El exterior de la casa es blanco.",
+    "lv": "Maja väliskülg on valge."
+   },
+   {
+    "es": "Las noticias del exterior no son buenas.",
+    "lv": "Uudised välismaalt ei ole head."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "interior",
+    "meaning": "sisemine; sisemus",
+    "example": "El bolsillo interior está roto. – Sisemine tasku on katki."
+   },
+   {
+    "word": "extranjero",
+    "meaning": "välismaine; välismaalane",
+    "example": "Estudia una lengua extranjera. – Ta õpib võõrkeelt."
+   },
+   {
+    "word": "fuera",
+    "meaning": "väljas",
+    "example": "Los perros esperan fuera. – Koerad ootavad väljas."
+   }
+  ],
+  "tip": [
+   "Kui kõrval on puerta, pared või aspecto, on see välimine, kui política, comercio või asuntos, siis on jutt välismaast. Sõna el järel on see väliskülg (el exterior de la casa) või välismaa (noticias del exterior).",
+   "Kuulutuses on piso exterior korter, mille aknad on tänava poole."
+  ],
+  "important": [
+   "Teisest riigist pärit inimene on extranjero, mitte exterior.",
+   "„Välismaal elama“ on tavaliselt vivir en el extranjero; väljendit en el exterior kohtad sagedamini uudistes."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "exterior",
+      "el exterior"
+     ],
+     "purple": [
+      "välimine",
+      "välismaine",
+      "väliskülg"
+     ]
+    },
+    {
+     "blue": [
+      "En el exterior"
+     ]
+    },
+    {
+     "blue": [
+      "el muro exterior",
+      "la puerta exterior"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "exterior"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Välimine"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "exterior"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Väliskaubandus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Exteriores"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Välisminister"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "exterior"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "väliskülg"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "exterior"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "välismaalt"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "interior"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sisemine",
+       "sisemus"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "extranjero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "välismaine",
+       "välismaalane"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "fuera"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "väljas"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "puerta",
+      "pared",
+      "aspecto",
+      "política",
+      "comercio",
+      "asuntos",
+      "el",
+      "el exterior de la casa",
+      "noticias del exterior"
+     ],
+     "purple": [
+      "välimine",
+      "välismaast",
+      "väliskülg",
+      "välismaa"
+     ]
+    },
+    {
+     "blue": [
+      "piso exterior"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "extranjero",
+      "exterior"
+     ]
+    },
+    {
+     "blue": [
+      "vivir en el extranjero",
+      "en el exterior"
+     ],
+     "purple": [
+      "Välismaal"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:121",
+  "level": "B2",
+  "es": "la distinción",
+  "type": "POLY",
+  "translation": "Vahe • Autasu • Elegants",
+  "forms": [
+   "distinción"
+  ],
+  "explanation": [
+   "Põhiidee: distinción on vahe, mida asjade vahel tehakse, au märgiks antav autasu ja ka peen elegants.",
+   "Ka tegusõna distinguir tähendab nii vahet tegema kui ka autasustama.",
+   "Väljend sin distinción tähendab „vahet tegemata“: sin distinción de edad – vanusest olenemata."
+  ],
+  "examples": [
+   {
+    "es": "La ley hace una distinción entre los dos casos.",
+    "lv": "Seadus teeb neil kahel juhtumil vahet."
+   },
+   {
+    "es": "Recibió una distinción por su trabajo.",
+    "lv": "Ta sai oma töö eest autasu."
+   },
+   {
+    "es": "Siempre viste con distinción.",
+    "lv": "Ta riietub alati elegantselt."
+   },
+   {
+    "es": "Ayudan a todos sin distinción.",
+    "lv": "Nad aitavad kõiki vahet tegemata."
+   },
+   {
+    "es": "Es la mayor distinción de la ciudad.",
+    "lv": "See on linna kõrgeim autasu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la diferencia",
+    "meaning": "erinevus; vahe",
+    "example": "¿Cuál es la diferencia de precio? – Kui suur on hinnavahe?"
+   },
+   {
+    "word": "el premio",
+    "meaning": "auhind",
+    "example": "Ganó el primer premio. – Ta võitis esimese auhinna."
+   },
+   {
+    "word": "la medalla",
+    "meaning": "medal",
+    "example": "La medalla es de plata. – Medal on hõbedast."
+   }
+  ],
+  "tip": [
+   "Koos sõnaga entre või sin on see vahe, koos sõnaga recibir autasu, koos sõnadega vestir con elegants.",
+   "Jäta need kolm meelde ühe mõttena: seda, kes teistest erineb, märgatakse ja austatakse."
+  ],
+  "important": [
+   "Tavalist erinevust kahe asja vahel nimetatakse la diferencia. La distinción on siis, kui keegi teeb vahet teadlikult.",
+   "Konkursi või loterii auhind on el premio, mitte la distinción."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "distinción"
+     ],
+     "purple": [
+      "vahe",
+      "autasu",
+      "elegants"
+     ]
+    },
+    {
+     "blue": [
+      "distinguir"
+     ]
+    },
+    {
+     "blue": [
+      "sin distinción",
+      "sin distinción de edad"
+     ],
+     "purple": [
+      "vahet"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "distinción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vahet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distinción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "autasu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distinción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "elegantselt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distinción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vahet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distinción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "autasu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la diferencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "erinevus",
+       "vahe"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el premio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "auhind"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la medalla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "medal"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "entre",
+      "sin",
+      "recibir",
+      "vestir con"
+     ],
+     "purple": [
+      "vahe",
+      "autasu",
+      "elegants"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "la diferencia",
+      "La distinción"
+     ],
+     "purple": [
+      "vahet"
+     ]
+    },
+    {
+     "blue": [
+      "el premio",
+      "la distinción"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:147",
+  "level": "B2",
+  "es": "precisar",
+  "type": "POLY",
+  "translation": "Täpsustama • Vajama",
+  "forms": [
+   "precisar",
+   "preciso",
+   "precisa",
+   "precisó"
+  ],
+  "explanation": [
+   "Põhiidee: precisar tähendab „täpsustama“ – selgemalt ja üksikasjalikumalt ütlema – ja ka „vajama“.",
+   "Tähenduses „vajama“ järgneb vajalik asi otse tegusõnale: preciso ayuda – ma vajan abi.",
+   "Selles tähenduses kasutatakse ka vormi precisar de: precisar de tiempo – aega vajama."
+  ],
+  "examples": [
+   {
+    "es": "¿Puede precisar la hora de llegada?",
+    "lv": "Kas te saate saabumisaega täpsustada?"
+   },
+   {
+    "es": "El enfermo precisa descanso.",
+    "lv": "Haige vajab puhkust."
+   },
+   {
+    "es": "La portavoz no precisó cuántas personas había.",
+    "lv": "Pressiesindaja ei täpsustanud, kui palju inimesi seal oli."
+   },
+   {
+    "es": "Se precisa camarero con experiencia.",
+    "lv": "Vajatakse kogemustega kelnerit."
+   },
+   {
+    "es": "Para este trabajo preciso más tiempo.",
+    "lv": "Selle töö jaoks vajan ma rohkem aega."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "necesitar",
+    "meaning": "vajama",
+    "example": "Necesito un paraguas. – Mul on vaja vihmavarju."
+   },
+   {
+    "word": "aclarar",
+    "meaning": "selgitama; selgeks tegema",
+    "example": "Quiero aclarar una cosa. – Ma tahan üht asja selgitada."
+   },
+   {
+    "word": "preciso",
+    "meaning": "täpne; vajalik",
+    "example": "Es un reloj muy preciso. – See on väga täpne kell."
+   }
+  ],
+  "tip": [
+   "Kui sihitis on la hora, la fecha või los detalles, tähendab see „täpsustama“, kui abi, puhkus või töötaja, siis „vajama“.",
+   "Töökuulutustes kirjutatakse sageli Se precisa… – vajatakse…"
+  ],
+  "important": [
+   "Vesteldes ütle necesitar. Precisar on selles tähenduses ametlik.",
+   "Preciso võib olla tegusõna (ma vajan) või omadussõna „täpne“. Seda näitab lause."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "precisar"
+     ],
+     "purple": [
+      "täpsustama",
+      "vajama"
+     ]
+    },
+    {
+     "blue": [
+      "preciso ayuda"
+     ],
+     "purple": [
+      "vajama",
+      "vajan"
+     ]
+    },
+    {
+     "blue": [
+      "precisar de",
+      "precisar de tiempo"
+     ],
+     "purple": [
+      "vajama"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "precisar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "täpsustada"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "precisa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vajab"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "precisó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "täpsustanud"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "precisa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vajatakse"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "preciso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vajan"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "necesitar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vajama"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aclarar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "selgitama",
+       "selgeks tegema"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "preciso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "täpne",
+       "vajalik"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "la hora",
+      "la fecha",
+      "los detalles"
+     ],
+     "purple": [
+      "täpsustama",
+      "vajama"
+     ]
+    },
+    {
+     "blue": [
+      "Se precisa…"
+     ],
+     "purple": [
+      "vajatakse"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "necesitar",
+      "Precisar"
+     ]
+    },
+    {
+     "blue": [
+      "Preciso"
+     ],
+     "purple": [
+      "vajan"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:148",
+  "level": "B2",
+  "es": "afectar",
+  "type": "POLY",
+  "translation": "Mõjutama • Teesklema",
+  "forms": [
+   "afectar",
+   "afecta",
+   "afectó",
+   "afectaba"
+  ],
+  "explanation": [
+   "Põhiidee: afectar tähendab enamasti „mõjutama“, tavaliselt halvasti: kahjustama, puudutama või haiget tegema. Harvem on see „teesklema“, mingit tunnet näitlema.",
+   "Seda, mida mõjutatakse, väljendab a: afectar a la salud – tervist mõjutama.",
+   "Tähenduses „teesklema“ järgneb sõnale afectar kohe tunne ilma artiklita: afectar tristeza – kurbust teesklema."
+  ],
+  "examples": [
+   {
+    "es": "El ruido afecta al sueño.",
+    "lv": "Müra mõjutab und."
+   },
+   {
+    "es": "Afectaba alegría, pero estaba triste.",
+    "lv": "Ta teeskles rõõmu, aga oli kurb."
+   },
+   {
+    "es": "La huelga afecta a miles de viajeros.",
+    "lv": "Streik puudutab tuhandeid reisijaid."
+   },
+   {
+    "es": "La muerte de su perro la afectó mucho.",
+    "lv": "Koera surm mõjus talle väga raskelt."
+   },
+   {
+    "es": "El actor afecta sorpresa.",
+    "lv": "Näitleja teeskleb üllatust."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "influir en",
+    "meaning": "mõjutama",
+    "example": "El tiempo influye en mi humor. – Ilm mõjutab mu tuju."
+   },
+   {
+    "word": "fingir",
+    "meaning": "teesklema",
+    "example": "Finge que duerme. – Ta teeskleb, et magab."
+   },
+   {
+    "word": "el afecto",
+    "meaning": "kiindumus; poolehoid",
+    "example": "Siento mucho afecto por él. – Ma tunnen tema vastu suurt kiindumust."
+   }
+  ],
+  "tip": [
+   "Koos eessõnaga a ja inimese, tervise või tööga tähendab see „mõjutama“, tunnet väljendava sõnaga ilma eessõnata a „teesklema“.",
+   "Afectado tähendab hääle või käitumise kohta „teeseldud“, aga inimese kohta pärast õnnetust „kannatanu“."
+  ],
+  "important": [
+   "„Teesklema“ on igapäevaselt fingir või hacerse. Afectar on selles tähenduses haruldane ja kirjanduslik.",
+   "Eessõnad on erinevad: afectar a, aga influir en."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "afectar"
+     ],
+     "purple": [
+      "mõjutama",
+      "teesklema"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "afectar a la salud"
+     ],
+     "purple": [
+      "mõjutatakse",
+      "mõjutama"
+     ]
+    },
+    {
+     "blue": [
+      "afectar",
+      "afectar tristeza"
+     ],
+     "purple": [
+      "teesklema"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "afecta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mõjutab"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Afectaba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "teeskles"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "afecta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "puudutab"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "afectó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mõjus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "afecta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "teeskleb"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "influir en"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mõjutama"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "fingir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "teesklema"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el afecto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kiindumus",
+       "poolehoid"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a"
+     ],
+     "purple": [
+      "mõjutama",
+      "teesklema"
+     ]
+    },
+    {
+     "blue": [
+      "Afectado"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "fingir",
+      "hacerse",
+      "Afectar"
+     ],
+     "purple": [
+      "Teesklema"
+     ]
+    },
+    {
+     "blue": [
+      "afectar a",
+      "influir en"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:156",
+  "level": "B2",
+  "es": "favorecer",
+  "type": "POLY",
+  "translation": "Soosima • Sobima",
+  "forms": [
+   "favorecer",
+   "favorezco",
+   "favorece",
+   "favorecen",
+   "favoreció"
+  ],
+  "explanation": [
+   "Põhiidee: favorecer tähendab kellelegi kasuks tulema – „soosima“ või soodustama. Rõiva, värvi või soengu kohta tähendab see „sobima“.",
+   "Inimest, kellele miski sobib, väljendavad sõnad me, te, le: Te favorece el rojo. – Punane sobib sulle.",
+   "„Mina“-vormis on zc: yo favorezco, aga tú favoreces."
+  ],
+  "examples": [
+   {
+    "es": "La nueva ley favorece a las familias.",
+    "lv": "Uus seadus soosib peresid."
+   },
+   {
+    "es": "Ese peinado te favorece.",
+    "lv": "See soeng sobib sulle."
+   },
+   {
+    "es": "El viento favoreció a nuestro equipo.",
+    "lv": "Tuul soosis meie võistkonda."
+   },
+   {
+    "es": "Los colores claros no me favorecen.",
+    "lv": "Heledad värvid mulle ei sobi."
+   },
+   {
+    "es": "Las becas favorecen a los buenos estudiantes.",
+    "lv": "Stipendiumid soosivad häid üliõpilasi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "quedar bien",
+    "meaning": "hästi sobima; hea välja nägema",
+    "example": "Esa falda te queda bien. – See seelik sobib sulle hästi."
+   },
+   {
+    "word": "ayudar",
+    "meaning": "aitama",
+    "example": "Ayudo a mi vecino con las bolsas. – Ma aitan naabrit kottidega."
+   },
+   {
+    "word": "perjudicar",
+    "meaning": "kahjustama",
+    "example": "Fumar perjudica la salud. – Suitsetamine kahjustab tervist."
+   }
+  ],
+  "tip": [
+   "Kui lause alus on rõivas, värv või soeng, tähendab see „sobima“, kui seadus, ilm või otsus, siis „soosima“, kasuks tulema.",
+   "Sõnas peitub favor – soosing, teene."
+  ],
+  "important": [
+   "Kui üks inimene aitab teist, ütle ayudar, mitte favorecer.",
+   "Õige on favorezco, mitte „favoreco“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "favorecer"
+     ],
+     "purple": [
+      "soosima",
+      "sobima"
+     ]
+    },
+    {
+     "blue": [
+      "me",
+      "te",
+      "le",
+      "Te favorece el rojo."
+     ],
+     "purple": [
+      "sobib"
+     ]
+    },
+    {
+     "blue": [
+      "zc",
+      "yo favorezco",
+      "tú favoreces"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "favorece"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "soosib"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "favorece"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sobib"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "favoreció"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "soosis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "favorecen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sobi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "favorecen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "soosivad"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "quedar bien"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hästi sobima",
+       "hea välja nägema"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ayudar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aitama"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "perjudicar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kahjustama"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "sobima",
+      "soosima"
+     ]
+    },
+    {
+     "blue": [
+      "favor"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ayudar",
+      "favorecer"
+     ]
+    },
+    {
+     "blue": [
+      "favorezco"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:161",
+  "level": "B2",
+  "es": "el complemento",
+  "type": "POLY",
+  "translation": "Täiendus • Lisatasu • Aksessuaar",
+  "forms": [
+   "complemento",
+   "complementos"
+  ],
+  "explanation": [
+   "Põhiidee: complemento on midagi, mis on juurde lisatud: täiendus, palgale makstav lisatasu või rõivaste juurde kuuluv aksessuaar.",
+   "Toidulisand on el complemento alimenticio.",
+   "Grammatikas on complemento laiend: el complemento directo – sihitis."
+  ],
+  "examples": [
+   {
+    "es": "Este vino es el complemento perfecto para el queso.",
+    "lv": "See vein on juustule suurepärane täiendus."
+   },
+   {
+    "es": "Cobro un complemento por trabajar de noche.",
+    "lv": "Ma saan öötöö eest lisatasu."
+   },
+   {
+    "es": "Venden bolsos y otros complementos.",
+    "lv": "Nad müüvad kotte ja muid aksessuaare."
+   },
+   {
+    "es": "En esta frase falta el complemento directo.",
+    "lv": "Selles lauses puudub sihitis."
+   },
+   {
+    "es": "El sombrero es un complemento elegante.",
+    "lv": "Kübar on elegantne aksessuaar."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el cumplido",
+    "meaning": "kompliment",
+    "example": "Gracias por el cumplido. – Aitäh komplimendi eest."
+   },
+   {
+    "word": "el suplemento",
+    "meaning": "lisatasu; lisa",
+    "example": "El tren rápido tiene un suplemento. – Kiirrongi eest tuleb maksta lisatasu."
+   },
+   {
+    "word": "el sueldo",
+    "meaning": "palk",
+    "example": "Me pagan el sueldo a final de mes. – Mulle makstakse palka kuu lõpus."
+   }
+  ],
+  "tip": [
+   "Sõnade sueldo ja cobrar juures on see lisatasu, poes kottide ja vööde juures aksessuaar, mujal täiendus.",
+   "Rõivapoes tähendab silt Complementos „Aksessuaarid“."
+  ],
+  "important": [
+   "Kompliment on el cumplido või el piropo, mitte el complemento.",
+   "Sõna completo tähendab „täielik“, aga complementario „täiendav“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "complemento"
+     ],
+     "purple": [
+      "täiendus",
+      "lisatasu",
+      "aksessuaar"
+     ]
+    },
+    {
+     "blue": [
+      "el complemento alimenticio"
+     ]
+    },
+    {
+     "blue": [
+      "complemento",
+      "el complemento directo"
+     ],
+     "purple": [
+      "laiend",
+      "sihitis"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "complemento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "täiendus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "complemento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lisatasu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "complementos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aksessuaare"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "complemento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sihitis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "complemento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aksessuaar"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el cumplido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kompliment"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el suplemento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lisatasu",
+       "lisa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el sueldo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "palk"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sueldo",
+      "cobrar"
+     ],
+     "purple": [
+      "lisatasu",
+      "aksessuaar",
+      "täiendus"
+     ]
+    },
+    {
+     "blue": [
+      "Complementos"
+     ],
+     "purple": [
+      "Aksessuaarid"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el cumplido",
+      "el piropo",
+      "el complemento"
+     ]
+    },
+    {
+     "blue": [
+      "completo",
+      "complementario"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:211",
+  "level": "B2",
+  "es": "la composición",
+  "type": "POLY",
+  "translation": "Koostis • Kompositsioon • Kirjand",
+  "forms": [
+   "composición",
+   "composiciones"
+  ],
+  "explanation": [
+   "Põhiidee: composición näitab, millest miski koosneb – see on koostis. Muusikas ja kunstis on see kompositsioon, koolis kirjand.",
+   "Sõna tuleb tegusõnast componer – kokku panema, looma.",
+   "Mitmuses kaob rõhumärk: las composiciones."
+  ],
+  "examples": [
+   {
+    "es": "Lee la composición de la crema en la caja.",
+    "lv": "Loe karbilt kreemi koostist!"
+   },
+   {
+    "es": "Tocó una composición de Falla.",
+    "lv": "Ta mängis Falla kompositsiooni."
+   },
+   {
+    "es": "Escribe una composición sobre tus vacaciones.",
+    "lv": "Kirjuta oma puhkusest kirjand!"
+   },
+   {
+    "es": "Me gusta la composición de esta foto.",
+    "lv": "Mulle meeldib selle foto kompositsioon."
+   },
+   {
+    "es": "Todavía no sabemos la composición del equipo.",
+    "lv": "Me ei tea veel võistkonna koosseisu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la redacción",
+    "meaning": "kirjand; toimetus",
+    "example": "La redacción tiene cien palabras. – Kirjandis on sada sõna."
+   },
+   {
+    "word": "el ingrediente",
+    "meaning": "koostisosa",
+    "example": "El ingrediente principal es el arroz. – Peamine koostisosa on riis."
+   },
+   {
+    "word": "el compositor",
+    "meaning": "helilooja",
+    "example": "El compositor murió joven. – Helilooja suri noorelt."
+   }
+  ],
+  "tip": [
+   "Kui sõna de järel on aine, ravim või rühm, on see koostis, kui muusika või pilt, siis kompositsioon, kui kõrval on escribir ja sobre, siis kirjand.",
+   "„Koosneb millestki“ on hispaania keeles se compone de või está compuesto de."
+  ],
+  "important": [
+   "Koolis kirjutatavat kirjandit nimetatakse Hispaanias sagedamini la redacción.",
+   "Üks koostisosa on el ingrediente või el componente, mitte la composición."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "composición"
+     ],
+     "purple": [
+      "koostis",
+      "kompositsioon",
+      "kirjand"
+     ]
+    },
+    {
+     "blue": [
+      "componer"
+     ]
+    },
+    {
+     "blue": [
+      "las composiciones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "composición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "koostist"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "composición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kompositsiooni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "composición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kirjand"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "composición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kompositsioon"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "composición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "koosseisu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la redacción"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kirjand",
+       "toimetus"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el ingrediente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "koostisosa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el compositor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "helilooja"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "escribir",
+      "sobre"
+     ],
+     "purple": [
+      "koostis",
+      "kompositsioon",
+      "kirjand"
+     ]
+    },
+    {
+     "blue": [
+      "se compone de",
+      "está compuesto de"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la redacción"
+     ],
+     "purple": [
+      "kirjandit"
+     ]
+    },
+    {
+     "blue": [
+      "el ingrediente",
+      "el componente",
+      "la composición"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:227",
+  "level": "B2",
+  "es": "el botín",
+  "type": "POLY",
+  "translation": "Saak • Poolsaabas",
+  "forms": [
+   "botín",
+   "botines"
+  ],
+  "explanation": [
+   "Põhiidee: botín on saak, mille varastavad vargad või röövivad sõdurid, ja ka poolsaabas, mis ulatub pahkluuni.",
+   "Poolsaabastest räägitakse tavaliselt mitmuses: los botines, unos botines negros.",
+   "Mitmuses kaob rõhumärk: el botín, los botines."
+  ],
+  "examples": [
+   {
+    "es": "Los ladrones escondieron el botín en el bosque.",
+    "lv": "Vargad peitsid saagi metsa."
+   },
+   {
+    "es": "Llevo unos botines negros.",
+    "lv": "Mul on jalas mustad poolsaapad."
+   },
+   {
+    "es": "Los piratas repartieron el botín.",
+    "lv": "Piraadid jagasid saagi ära."
+   },
+   {
+    "es": "He perdido un botín en la nieve.",
+    "lv": "Ma kaotasin lumes ühe poolsaapa ära."
+   },
+   {
+    "es": "Estos botines son cómodos para andar.",
+    "lv": "Nende poolsaabastega on mugav käia."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la bota",
+    "meaning": "saabas",
+    "example": "Ponte las botas, está lloviendo. – Pane saapad jalga, vihma sajab."
+   },
+   {
+    "word": "el zapato",
+    "meaning": "king",
+    "example": "Me aprieta el zapato. – King pigistab."
+   },
+   {
+    "word": "el tesoro",
+    "meaning": "aare",
+    "example": "Los niños buscan un tesoro. – Lapsed otsivad aaret."
+   }
+  ],
+  "tip": [
+   "Kui lauses on ladrón, pirata või robo, on see saak, kui llevar, ponerse või värv, siis poolsaabas.",
+   "Botín on sõna la bota (saabas) vähendusliitega: väike saabas."
+  ],
+  "important": [
+   "Pika säärega saabas on la bota, aga pahkluuni ulatuv el botín.",
+   "El botón on nööp või nupp: ära aja seda segi sõnaga el botín."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "botín"
+     ],
+     "purple": [
+      "saak",
+      "poolsaabas"
+     ]
+    },
+    {
+     "blue": [
+      "los botines",
+      "unos botines negros"
+     ],
+     "purple": [
+      "Poolsaabastest"
+     ]
+    },
+    {
+     "blue": [
+      "el botín",
+      "los botines"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "botín"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "saagi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "botines"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "poolsaapad"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "botín"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "saagi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "botín"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "poolsaapa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "botines"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "poolsaabastega"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la bota"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "saabas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el zapato"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "king"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el tesoro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aare"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ladrón",
+      "pirata",
+      "robo",
+      "llevar",
+      "ponerse"
+     ],
+     "purple": [
+      "saak",
+      "poolsaabas"
+     ]
+    },
+    {
+     "blue": [
+      "Botín",
+      "la bota"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la bota",
+      "el botín"
+     ]
+    },
+    {
+     "blue": [
+      "El botón",
+      "el botín"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:248",
+  "level": "B2",
+  "es": "consentir",
+  "type": "POLY",
+  "translation": "Lubama • Hellitama",
+  "forms": [
+   "consentir",
+   "consiento",
+   "consiente",
+   "consienten",
+   "consintió"
+  ],
+  "explanation": [
+   "Põhiidee: consentir tähendab „lubama“ või „taluma“. Laste kohta tähendab see ka „hellitama“ – liiga palju lubama.",
+   "Täishäälik muutub nagu sõnas sentir: consiento, consientes, minevikus consintió.",
+   "Vormi consentir que järel on subjuntivo: No consiento que me grites. – Ma ei luba sul enda peale karjuda."
+  ],
+  "examples": [
+   {
+    "es": "Mi padre no consiente el móvil en la mesa.",
+    "lv": "Isa ei luba lauas telefoni."
+   },
+   {
+    "es": "Los abuelos consienten mucho a los nietos.",
+    "lv": "Vanavanemad hellitavad lapselapsi väga."
+   },
+   {
+    "es": "No voy a consentir esa falta de respeto.",
+    "lv": "Ma ei kavatse sellist lugupidamatust lubada."
+   },
+   {
+    "es": "No consientas tanto al niño.",
+    "lv": "Ära hellita last nii palju!"
+   },
+   {
+    "es": "La profesora no consiente gritos en clase.",
+    "lv": "Õpetaja ei luba klassis karjuda."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "permitir",
+    "meaning": "lubama",
+    "example": "No permiten perros en el hotel. – Hotellis ei lubata koeri."
+   },
+   {
+    "word": "mimar",
+    "meaning": "hellitama",
+    "example": "Le gusta mimar a su gato. – Talle meeldib oma kassi hellitada."
+   },
+   {
+    "word": "prohibir",
+    "meaning": "keelama",
+    "example": "El médico me prohibió la sal. – Arst keelas mul soola süüa."
+   }
+  ],
+  "tip": [
+   "Kui sihitis on tegu või asi, tähendab see „lubama“, kui a ja laps, siis „hellitama“.",
+   "Ärahellitatud laps on un niño consentido või un niño mimado."
+  ],
+  "important": [
+   "Consentir on sageli koos sõnaga no: räägitakse sellest, mida keegi ei luba. Tavalise loa kohta öeldakse dejar või permitir.",
+   "Ära aja seda segi sõnaga sentir (tundma): lo siento on „mul on kahju“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "consentir"
+     ],
+     "purple": [
+      "lubama",
+      "hellitama"
+     ]
+    },
+    {
+     "blue": [
+      "sentir",
+      "consiento",
+      "consientes",
+      "consintió"
+     ]
+    },
+    {
+     "blue": [
+      "consentir que",
+      "subjuntivo",
+      "No consiento que me grites."
+     ],
+     "purple": [
+      "luba"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "consiente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "luba"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "consienten"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hellitavad"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "consentir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lubada"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "consientas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hellita"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "consiente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "luba"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "permitir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lubama"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mimar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hellitama"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "prohibir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "keelama"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a"
+     ],
+     "purple": [
+      "lubama",
+      "hellitama"
+     ]
+    },
+    {
+     "blue": [
+      "un niño consentido",
+      "un niño mimado"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Consentir",
+      "no",
+      "dejar",
+      "permitir"
+     ]
+    },
+    {
+     "blue": [
+      "sentir",
+      "lo siento"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:263",
+  "level": "B2",
+  "es": "blanquear",
+  "type": "POLY",
+  "translation": "Valgendama • Raha pesema",
+  "forms": [
+   "blanquear",
+   "blanquea",
+   "blanquean",
+   "blanqueaban"
+  ],
+  "explanation": [
+   "Põhiidee: blanquear tähendab valgeks tegema: pesu, hambaid või seinu valgendama. Ülekantud tähenduses on see ebaseaduslikult saadud raha pesemine.",
+   "Teise tähenduse puhul on kõrval alati raha: blanquear dinero.",
+   "Sõna tuleb sõnast blanco (valge)."
+  ],
+  "examples": [
+   {
+    "es": "Esta pasta blanquea los dientes.",
+    "lv": "See pasta valgendab hambaid."
+   },
+   {
+    "es": "Usaban el restaurante para blanquear dinero.",
+    "lv": "Nad kasutasid restorani raha pesemiseks."
+   },
+   {
+    "es": "En el pueblo blanquean las casas en primavera.",
+    "lv": "Külas lubjatakse maju kevadel."
+   },
+   {
+    "es": "La policía sabe cómo blanqueaban el dinero.",
+    "lv": "Politsei teab, kuidas nad raha pesid."
+   },
+   {
+    "es": "El sol blanquea las sábanas.",
+    "lv": "Päike valgendab linu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "lavar",
+    "meaning": "pesema",
+    "example": "Lavo la ropa los domingos. – Ma pesen pesu pühapäeviti."
+   },
+   {
+    "word": "pintar",
+    "meaning": "värvima; maalima",
+    "example": "Vamos a pintar la cocina. – Me hakkame kööki värvima."
+   },
+   {
+    "word": "la lejía",
+    "meaning": "valgendi",
+    "example": "No mezcles la lejía con otros productos. – Ära sega valgendit teiste vahenditega."
+   }
+  ],
+  "tip": [
+   "Kui sihitis on dinero, tähendab see „raha pesema“, kui dientes, ropa või paredes, siis „valgendama“ või „lupjama“.",
+   "Rahapesu on el blanqueo de dinero."
+  ],
+  "important": [
+   "Eesti keeles raha „pestakse“, aga hispaania keeles „valgendatakse“: blanquear dinero.",
+   "Hirmust valgeks minema on ponerse blanco, mitte blanquear."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "blanquear"
+     ],
+     "purple": [
+      "valgendama",
+      "raha pesemine"
+     ]
+    },
+    {
+     "blue": [
+      "blanquear dinero"
+     ]
+    },
+    {
+     "blue": [
+      "blanco"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "blanquea"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "valgendab"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "blanquear"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "raha pesemiseks"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "blanquean"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lubjatakse"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "blanqueaban"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "raha pesid"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "blanquea"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "valgendab"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "lavar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pesema"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pintar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "värvima",
+       "maalima"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la lejía"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "valgendi"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dinero",
+      "dientes",
+      "ropa",
+      "paredes"
+     ],
+     "purple": [
+      "raha pesema",
+      "valgendama"
+     ]
+    },
+    {
+     "blue": [
+      "el blanqueo de dinero"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "blanquear dinero"
+     ]
+    },
+    {
+     "blue": [
+      "ponerse blanco",
+      "blanquear"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:263",
+  "level": "B2",
+  "es": "desteñirse",
+  "type": "POLY",
+  "translation": "Pleekima • Värvi andma",
+  "forms": [
+   "desteñirse",
+   "desteñir",
+   "destiñe",
+   "destiñó",
+   "desteñido",
+   "desteñida"
+  ],
+  "explanation": [
+   "Põhiidee: desteñirse tähendab „pleekima“, pesemisel või päikese käes värvi kaotama.",
+   "Ilma sõnata se tähendab desteñir kanga kohta ka „värvi andma“ – teist pesu ära värvima: Esta camisa destiñe. – See särk annab värvi.",
+   "Täishäälik e muutub i-ks: se destiñe, minevikus se destiñó."
+  ],
+  "examples": [
+   {
+    "es": "Los vaqueros se han desteñido.",
+    "lv": "Teksad on ära pleekinud."
+   },
+   {
+    "es": "Lava la toalla roja sola, porque destiñe.",
+    "lv": "Pese punast käterätti eraldi, sest see annab värvi!"
+   },
+   {
+    "es": "La camiseta se destiñó al sol.",
+    "lv": "T-särk pleekis päikese käes."
+   },
+   {
+    "es": "El calcetín rojo ha desteñido y la blusa está rosa.",
+    "lv": "Punane sokk on värvi andnud ja pluus on roosa."
+   },
+   {
+    "es": "Lleva una gorra desteñida.",
+    "lv": "Tal on peas pleekinud müts."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "teñir",
+    "meaning": "värvima (juukseid, kangast)",
+    "example": "Se tiñe el pelo de rubio. – Ta värvib juukseid blondiks."
+   },
+   {
+    "word": "manchar",
+    "meaning": "määrima",
+    "example": "El vino mancha mucho. – Vein jätab suuri plekke."
+   },
+   {
+    "word": "encoger",
+    "meaning": "kokku tõmbuma",
+    "example": "El jersey ha encogido. – Kampsun on kokku tõmbunud."
+   }
+  ],
+  "tip": [
+   "Sõnaga se kaotab värvi rõivas ise – „pleekima“, ilma sõnata se läheb värv tavaliselt teisele pesule – „värvi andma“.",
+   "Sõnas on sees teñir (värvima) ja des- näitab vastupidist: värv kaob."
+  ],
+  "important": [
+   "Pesu, mis annab värvi, soovitab etikett sageli pesta eraldi: lavar por separado.",
+   "Minevikus kirjuta destiñó, mitte „destiñió“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "desteñirse"
+     ],
+     "purple": [
+      "pleekima"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "desteñir",
+      "Esta camisa destiñe."
+     ],
+     "purple": [
+      "värvi andma",
+      "annab värvi"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "i",
+      "se destiñe",
+      "se destiñó"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "desteñido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pleekinud"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "destiñe"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "annab värvi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "destiñó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pleekis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desteñido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "värvi andnud"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desteñida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pleekinud"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "teñir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "värvima"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "manchar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "määrima"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "encoger"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kokku tõmbuma"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "se"
+     ],
+     "purple": [
+      "pleekima",
+      "värvi andma"
+     ]
+    },
+    {
+     "blue": [
+      "teñir",
+      "des-"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "lavar por separado"
+     ],
+     "purple": [
+      "annab värvi"
+     ]
+    },
+    {
+     "blue": [
+      "destiñó"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:340",
+  "level": "B2",
+  "es": "el dique",
+  "type": "POLY",
+  "translation": "Tamm • Dokk",
+  "forms": [
+   "dique"
+  ],
+  "explanation": [
+   "Põhiidee: dique on tamm, mis hoiab vett kinni, ja ka sadama dokk, kus parandatakse laevu.",
+   "Kuivdokk on el dique seco, ujuvdokk on el dique flotante.",
+   "Ülekantud tähenduses on poner un dique a algo millegi peatamine või piiramine."
+  ],
+  "examples": [
+   {
+    "es": "El dique protege el pueblo del mar.",
+    "lv": "Tamm kaitseb küla mere eest."
+   },
+   {
+    "es": "El barco está en el dique seco.",
+    "lv": "Laev on kuivdokis."
+   },
+   {
+    "es": "El agua rompió el dique.",
+    "lv": "Vesi murdis tammist läbi."
+   },
+   {
+    "es": "Paseamos por el dique al atardecer.",
+    "lv": "Me jalutame õhtuhämaruses tammil."
+   },
+   {
+    "es": "Llevaron el ferri al dique para pintarlo.",
+    "lv": "Parvlaev viidi dokki, et seda värvida."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la presa",
+    "meaning": "pais; saakloom",
+    "example": "La presa da agua a la ciudad. – Pais varustab linna veega."
+   },
+   {
+    "word": "el muelle",
+    "meaning": "kai; vedru",
+    "example": "El barco espera en el muelle. – Laev ootab kai ääres."
+   },
+   {
+    "word": "el puente",
+    "meaning": "sild",
+    "example": "El puente es muy estrecho. – Sild on väga kitsas."
+   }
+  ],
+  "tip": [
+   "Kui kõrval on seco, flotante või laeva parandamine, on see dokk, kui meri, üleujutus või rannik, siis tamm.",
+   "Väljend estar en el dique seco tähendab sportlase kohta, et ta vigastuse tõttu ei mängi."
+  ],
+  "important": [
+   "Jõele ehitatud pais koos veehoidlaga on la presa, mitte el dique.",
+   "Koht, kus laev randub ja reisijad maha lähevad, on el muelle."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "dique"
+     ],
+     "purple": [
+      "tamm",
+      "dokk"
+     ]
+    },
+    {
+     "blue": [
+      "el dique seco",
+      "el dique flotante"
+     ],
+     "purple": [
+      "Kuivdokk",
+      "ujuvdokk"
+     ]
+    },
+    {
+     "blue": [
+      "poner un dique a algo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "dique"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tamm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dique"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kuivdokis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dique"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tammist"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dique"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tammil"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dique"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dokki"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la presa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pais",
+       "saakloom"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el muelle"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kai",
+       "vedru"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el puente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sild"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "seco",
+      "flotante"
+     ],
+     "purple": [
+      "dokk",
+      "tamm"
+     ]
+    },
+    {
+     "blue": [
+      "estar en el dique seco"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la presa",
+      "el dique"
+     ]
+    },
+    {
+     "blue": [
+      "el muelle"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:341",
+  "level": "B2",
+  "es": "amanecer",
+  "type": "POLY",
+  "translation": "Koitma • Koit • Ärkama",
+  "forms": [
+   "amanecer",
+   "amanece",
+   "amanecí",
+   "amaneciendo",
+   "amanecido"
+  ],
+  "explanation": [
+   "Põhiidee: amanecer tähendab „koitma“ – läheb valgeks. Artikliga el amanecer on koit.",
+   "Valguse kohta kasutatakse ainult ainsuse kolmandat pööret: amanece, está amaneciendo.",
+   "Kui lause alus on inimene või koht, tähendab amanecer „ärkama“ või hommikul mingis seisundis olema: amanecí enfermo."
+  ],
+  "examples": [
+   {
+    "es": "En verano amanece muy pronto.",
+    "lv": "Suvel koidab väga vara."
+   },
+   {
+    "es": "Vimos el amanecer desde la montaña.",
+    "lv": "Me vaatasime koitu mäe otsast."
+   },
+   {
+    "es": "Hoy he amanecido con dolor de cabeza.",
+    "lv": "Täna ärkasin ma peavaluga."
+   },
+   {
+    "es": "Salimos de casa al amanecer.",
+    "lv": "Me läksime kodust välja koidu ajal."
+   },
+   {
+    "es": "Está amaneciendo y los pájaros cantan.",
+    "lv": "Koidab ja linnud laulavad."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "anochecer",
+    "meaning": "hämarduma; pimedaks minema",
+    "example": "En invierno anochece a las seis. – Talvel läheb kell kuus pimedaks."
+   },
+   {
+    "word": "despertarse",
+    "meaning": "ärkama",
+    "example": "Me despierto a las siete. – Ma ärkan kell seitse."
+   },
+   {
+    "word": "la madrugada",
+    "meaning": "varahommik, aeg pärast südaööd",
+    "example": "Llegaron a las tres de la madrugada. – Nad jõudsid kohale kell kolm öösel."
+   }
+  ],
+  "tip": [
+   "Koos sõnaga el või al on see koit, ilma aluseta „koitma“, inimese puhul „ärkama“.",
+   "Vastand on anochecer: päev algab, kui on el amanecer, ja lõpeb, kui on el anochecer."
+  ],
+  "important": [
+   "„Ma ärkan kell seitse“ on Hispaanias me despierto a las siete. Inimese kohta kasutatakse sõna amanecer selleks, et öelda, mis seisundis või kus ta ärkab.",
+   "Päikese kohta öeldakse sale el sol – päike tõuseb, aga amanece käib valguse kohta."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "amanecer",
+      "el amanecer"
+     ],
+     "purple": [
+      "koitma",
+      "koit"
+     ]
+    },
+    {
+     "blue": [
+      "amanece",
+      "está amaneciendo"
+     ]
+    },
+    {
+     "blue": [
+      "amanecer",
+      "amanecí enfermo"
+     ],
+     "purple": [
+      "ärkama"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "amanece"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "koidab"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "amanecer"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "koitu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "amanecido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ärkasin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "amanecer"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "koidu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "amaneciendo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Koidab"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "anochecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hämarduma",
+       "pimedaks minema"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "despertarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ärkama"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la madrugada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "varahommik",
+       "aeg pärast südaööd"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "al"
+     ],
+     "purple": [
+      "koit",
+      "koitma",
+      "ärkama"
+     ]
+    },
+    {
+     "blue": [
+      "anochecer",
+      "el amanecer",
+      "el anochecer"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "me despierto a las siete",
+      "amanecer"
+     ],
+     "purple": [
+      "ärkan",
+      "ärkab"
+     ]
+    },
+    {
+     "blue": [
+      "sale el sol",
+      "amanece"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:348",
+  "level": "B2",
+  "es": "la interpretación",
+  "type": "POLY",
+  "translation": "Tõlgendus • Suuline tõlge • Osatäitmine",
+  "forms": [
+   "interpretación",
+   "interpretaciones"
+  ],
+  "explanation": [
+   "Põhiidee: interpretación on teksti või sündmuse tõlgendus, kõne suuline tõlge ja näitleja osatäitmine või muusiku esitus.",
+   "Tegusõna on interpretar: interpretar un papel – osa mängima, interpretar un texto – teksti tõlgendama.",
+   "Mitmuses kaob rõhumärk: las interpretaciones."
+  ],
+  "examples": [
+   {
+    "es": "Tu interpretación del poema es interesante.",
+    "lv": "Sinu tõlgendus sellest luuletusest on huvitav."
+   },
+   {
+    "es": "Estudia traducción e interpretación.",
+    "lv": "Ta õpib kirjalikku ja suulist tõlget."
+   },
+   {
+    "es": "El premio a la mejor interpretación es para ella.",
+    "lv": "Parima osatäitmise auhinna saab tema."
+   },
+   {
+    "es": "Hay varias interpretaciones de este sueño.",
+    "lv": "Sellel unenäol on mitu tõlgendust."
+   },
+   {
+    "es": "La interpretación del actor me hizo llorar.",
+    "lv": "Näitleja osatäitmine ajas mind nutma."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la traducción",
+    "meaning": "tõlge; kirjalik tõlge",
+    "example": "La traducción de la carta está lista. – Kirja tõlge on valmis."
+   },
+   {
+    "word": "la explicación",
+    "meaning": "selgitus",
+    "example": "Quiero una explicación. – Ma tahan selgitust."
+   },
+   {
+    "word": "la actuación",
+    "meaning": "esinemine; tegevus",
+    "example": "La actuación del grupo fue corta. – Ansambli esinemine oli lühike."
+   }
+  ],
+  "tip": [
+   "Kui sõna de järel on tekst, unenägu või seadus, on see tõlgendus, kui näitleja, siis osatäitmine, sõna traducción või keelte kõrval suuline tõlge.",
+   "Ka sõnal el intérprete on kaks tähendust: tõlk ja esitaja."
+  ],
+  "important": [
+   "Kirjalik tõlge on la traducción, suuline la interpretación.",
+   "Sõna interpretación ees muutub y sõnaks e: traducción e interpretación."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "interpretación"
+     ],
+     "purple": [
+      "tõlgendus",
+      "suuline tõlge",
+      "osatäitmine"
+     ]
+    },
+    {
+     "blue": [
+      "interpretar",
+      "interpretar un papel",
+      "interpretar un texto"
+     ]
+    },
+    {
+     "blue": [
+      "las interpretaciones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "interpretación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tõlgendus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "interpretación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "suulist tõlget"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "interpretación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "osatäitmise"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "interpretaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tõlgendust"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "interpretación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "osatäitmine"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la traducción"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tõlge",
+       "kirjalik tõlge"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la explicación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "selgitus"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la actuación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "esinemine",
+       "tegevus"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "traducción"
+     ],
+     "purple": [
+      "tõlgendus",
+      "osatäitmine",
+      "suuline tõlge"
+     ]
+    },
+    {
+     "blue": [
+      "el intérprete"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la traducción",
+      "la interpretación"
+     ]
+    },
+    {
+     "blue": [
+      "interpretación",
+      "y",
+      "e",
+      "traducción e interpretación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:350",
+  "level": "B2",
+  "es": "el préstamo",
+  "type": "POLY",
+  "translation": "Laen • Laensõna",
+  "forms": [
+   "préstamo",
+   "préstamos"
+  ],
+  "explanation": [
+   "Põhiidee: préstamo on laen – raha või asi, mis antakse mõneks ajaks. Keeleteaduses on see laensõna – sõna, mis on võetud teisest keelest.",
+   "Pangas öeldakse pedir un préstamo – laenu taotlema, devolver un préstamo – laenu tagasi maksma.",
+   "Sõna tuleb tegusõnast prestar (laenuks andma). Rõhk on esimesel silbil: préstamo."
+  ],
+  "examples": [
+   {
+    "es": "Pedimos un préstamo para comprar el coche.",
+    "lv": "Me taotlesime laenu, et osta auto."
+   },
+   {
+    "es": "La palabra fútbol es un préstamo del inglés.",
+    "lv": "Sõna „fútbol“ on laensõna inglise keelest."
+   },
+   {
+    "es": "El préstamo de libros es gratis.",
+    "lv": "Raamatute laenutus on tasuta."
+   },
+   {
+    "es": "Tardaré diez años en devolver el préstamo.",
+    "lv": "Mul läheb laenu tagasimaksmiseks kümme aastat."
+   },
+   {
+    "es": "El español tiene muchos préstamos del árabe.",
+    "lv": "Hispaania keeles on palju araabia laensõnu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la hipoteca",
+    "meaning": "hüpoteeklaen",
+    "example": "Pagamos la hipoteca cada mes. – Me maksame iga kuu hüpoteeklaenu."
+   },
+   {
+    "word": "la deuda",
+    "meaning": "võlg",
+    "example": "Ya no tengo deudas. – Mul ei ole enam võlgu."
+   },
+   {
+    "word": "el alquiler",
+    "meaning": "üür; rent",
+    "example": "El alquiler sube otra vez. – Üür tõuseb jälle."
+   }
+  ],
+  "tip": [
+   "Kui kõrval on banco, pedir või devolver, on see laen, kui palabra ja del inglés või mõni muu keel, siis laensõna.",
+   "Raamatukogus on el préstamo raamatute laenutamine lugejatele."
+  ],
+  "important": [
+   "Laenuks andma on prestar, laenuks võtma pedir prestado: ¿Me prestas un boli? – Kas sa laenad mulle pastakat?",
+   "Rõhumärk muudab tähendust: préstamos on laenud, aga prestamos tähendab „me anname laenuks“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "préstamo"
+     ],
+     "purple": [
+      "laen",
+      "laensõna"
+     ]
+    },
+    {
+     "blue": [
+      "pedir un préstamo",
+      "devolver un préstamo"
+     ],
+     "purple": [
+      "laenu"
+     ]
+    },
+    {
+     "blue": [
+      "prestar",
+      "préstamo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "préstamo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "laenu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "préstamo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "laensõna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "préstamo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "laenutus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "préstamo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "laenu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "préstamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "laensõnu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la hipoteca"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hüpoteeklaen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la deuda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "võlg"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el alquiler"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "üür",
+       "rent"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "banco",
+      "pedir",
+      "devolver",
+      "palabra",
+      "del inglés"
+     ],
+     "purple": [
+      "laen",
+      "laensõna"
+     ]
+    },
+    {
+     "blue": [
+      "el préstamo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "prestar",
+      "pedir prestado",
+      "¿Me prestas un boli?"
+     ]
+    },
+    {
+     "blue": [
+      "préstamos",
+      "prestamos"
+     ],
+     "purple": [
+      "laenud"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:366",
+  "level": "B2",
+  "es": "elástico",
+  "type": "POLY",
+  "translation": "Elastne • Kumm",
+  "forms": [
+   "elástico",
+   "elástica",
+   "elásticos"
+  ],
+  "explanation": [
+   "Põhiidee: elástico on omadussõnana „elastne“. Artikliga el elástico on kumm – elastne pael rõivastes.",
+   "Omadussõna ühildub nimisõnaga: una tela elástica, un pantalón elástico.",
+   "Ülekantud tähenduses on „elastne“ see, mida saab muuta: un horario elástico."
+  ],
+  "examples": [
+   {
+    "es": "Estos pantalones son muy elásticos.",
+    "lv": "Need püksid on väga elastsed."
+   },
+   {
+    "es": "Se ha roto el elástico de la falda.",
+    "lv": "Seeliku kumm on katki läinud."
+   },
+   {
+    "es": "Necesito una venda elástica para el pie.",
+    "lv": "Mul on jala jaoks vaja elastiksidet."
+   },
+   {
+    "es": "El elástico del calcetín me aprieta.",
+    "lv": "Soki kumm pigistab mind."
+   },
+   {
+    "es": "Tenemos un horario elástico.",
+    "lv": "Meil on paindlik tööaeg."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la goma",
+    "meaning": "kumm; kustutuskumm",
+    "example": "¿Me prestas la goma? – Kas sa laenad mulle kustutuskummi?"
+   },
+   {
+    "word": "flexible",
+    "meaning": "painduv; paindlik",
+    "example": "Mi jefa es muy flexible. – Mu ülemus on väga paindlik."
+   },
+   {
+    "word": "rígido",
+    "meaning": "jäik; paindumatu",
+    "example": "El plástico es muy rígido. – See plast on väga jäik."
+   }
+  ],
+  "tip": [
+   "Nimisõna või tegusõna ser järel tähendab see „elastne“, koos sõnaga el ja rõivaesemega kumm.",
+   "Laste batuut on la cama elástica – sõna-sõnalt „elastne voodi“."
+  ],
+  "important": [
+   "Kustutuskumm ja materjal on la goma, aga pükste või sokkide kumm on el elástico või la goma.",
+   "Rõhumärk on kõigis vormides: elástico, elástica, elásticos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "elástico",
+      "el elástico"
+     ],
+     "purple": [
+      "elastne",
+      "kumm"
+     ]
+    },
+    {
+     "blue": [
+      "una tela elástica",
+      "un pantalón elástico"
+     ]
+    },
+    {
+     "blue": [
+      "un horario elástico"
+     ],
+     "purple": [
+      "elastne"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "elásticos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "elastsed"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "elástico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kumm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "elástica"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "elastiksidet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "elástico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kumm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "elástico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "paindlik"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la goma"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kumm",
+       "kustutuskumm"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "flexible"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "painduv",
+       "paindlik"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "rígido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jäik",
+       "paindumatu"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ser",
+      "el"
+     ],
+     "purple": [
+      "elastne",
+      "kumm"
+     ]
+    },
+    {
+     "blue": [
+      "la cama elástica"
+     ],
+     "purple": [
+      "elastne"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la goma",
+      "el elástico"
+     ],
+     "purple": [
+      "kumm"
+     ]
+    },
+    {
+     "blue": [
+      "elástico",
+      "elástica",
+      "elásticos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:372",
+  "level": "B2",
+  "es": "delicado",
+  "type": "POLY",
+  "translation": "Õrn • Hõrk • Taktitundeline • Delikaatne",
+  "forms": [
+   "delicado",
+   "delicada",
+   "delicados"
+  ],
+  "explanation": [
+   "Põhiidee: delicado on peen: ese või tervis on õrn, toit peen ja hõrk, inimene taktitundeline, teema aga delikaatne.",
+   "Kui inimesel on nõrk tervis, öeldakse estar delicado de salud.",
+   "Sõna ühildub nimisõnaga: una piel delicada, un asunto delicado."
+  ],
+  "examples": [
+   {
+    "es": "Cuidado, estos vasos son muy delicados.",
+    "lv": "Ettevaatust, need klaasid on väga õrnad!"
+   },
+   {
+    "es": "Es un plato delicado con salsa de limón.",
+    "lv": "See on hõrk roog sidrunikastmega."
+   },
+   {
+    "es": "Fue muy delicado y no preguntó nada.",
+    "lv": "Ta oli väga taktitundeline ega küsinud midagi."
+   },
+   {
+    "es": "El dinero es un tema delicado en mi familia.",
+    "lv": "Raha on minu peres delikaatne teema."
+   },
+   {
+    "es": "Mi abuelo está delicado de salud.",
+    "lv": "Minu vanaisa on õrna tervisega."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "frágil",
+    "meaning": "habras; purunev",
+    "example": "El cristal es frágil. – Klaas on habras."
+   },
+   {
+    "word": "sensible",
+    "meaning": "tundlik",
+    "example": "Tengo la piel sensible. – Mul on tundlik nahk."
+   },
+   {
+    "word": "fuerte",
+    "meaning": "tugev",
+    "example": "Mi abuela todavía es fuerte. – Mu vanaema on veel tugev."
+   }
+  ],
+  "tip": [
+   "Sõnade tema, asunto või situación juures on see delikaatne, sõnade vaso, piel või salud juures õrn, sõnade plato või sabor juures hõrk, inimese käitumise kohta taktitundeline.",
+   "Töö või ravi kohta tähendab delicado, et tuleb tegutseda väga ettevaatlikult: una operación delicada – keeruline operatsioon."
+  ],
+  "important": [
+   "„Maitsev supp“ on igapäevaselt una sopa rica või deliciosa. Toidu kohta rõhutab delicado peent maitset.",
+   "Ära aja segi sõnu delicado ja delgado: delgado on kõhn, sale."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "delicado"
+     ],
+     "purple": [
+      "õrn",
+      "hõrk",
+      "taktitundeline",
+      "delikaatne"
+     ]
+    },
+    {
+     "blue": [
+      "estar delicado de salud"
+     ]
+    },
+    {
+     "blue": [
+      "una piel delicada",
+      "un asunto delicado"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "delicados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "õrnad"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "delicado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hõrk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "delicado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "taktitundeline"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "delicado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "delikaatne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "delicado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "õrna"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "frágil"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "habras",
+       "purunev"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sensible"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tundlik"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "fuerte"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tugev"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tema",
+      "asunto",
+      "situación",
+      "vaso",
+      "piel",
+      "salud",
+      "plato",
+      "sabor"
+     ],
+     "purple": [
+      "delikaatne",
+      "õrn",
+      "hõrk",
+      "taktitundeline"
+     ]
+    },
+    {
+     "blue": [
+      "delicado",
+      "una operación delicada"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "una sopa rica",
+      "deliciosa",
+      "delicado"
+     ]
+    },
+    {
+     "blue": [
+      "delicado",
+      "delgado"
+     ]
+    }
+   ]
+  }
+ }
+]
