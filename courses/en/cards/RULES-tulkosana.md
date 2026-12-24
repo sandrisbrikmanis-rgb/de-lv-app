@@ -44,3 +44,6 @@ Viens palīgs tulko, CITS izlasa visu un tikai ziņo (`/home/claude/w/kt/<l>/rev
 - Ja piezīme ir par ANGĻU vārdu („_Stari_ bieži ir daudzskaitlī”, „_Atcerēties_ ir oficiālāks nekā *remember*”), teikuma priekšmets ir angļu vārds: „nozīmē _stars_ vārds *ray* bieži ir daudzskaitlī”.
 - „britu/amerikāņu angļu valoda” visos failos vienā un tajā pašā formā.
 - Aiz „nozīmē” visu uzskaitījumu (arī „a kā lietvārds – …”) liec tajā pašā locījumā.
+- on Mondays u. tml.: pēc tulkošanas palaid `python3 courses/en/tools/cards_dienas.py <l>` (rāda visas šādas rindas).
+- „Nejauc *x* un *y*” → tā, kā saka mērķvalodā („nesajauc *x* ar vārdu *y*”). „biznesā” ≠ „veikalā”.
+- „Aiz nozīmes _x_ seko *to*” → „nozīmē _x_ aiz vārda seko *to*”.

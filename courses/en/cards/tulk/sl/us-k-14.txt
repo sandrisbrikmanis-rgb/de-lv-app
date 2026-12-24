@@ -1,0 +1,116 @@
+@ player | Igralec • Predvajalnik
+C športnik = Športniki trenirajo vsak dan.
+
+@ station | Postaja (železniška) • Postaja (policijska) • Gasilski dom
+X Bencinska _črpalka_ je za Američane *gas station*, za Britance pa *petrol station*.
+C peron = Počakaj me na peronu.
+
+@ appointment | Termin (pri zdravniku) • Imenovanje (na položaj)
+T Zdravnik, frizer, banka — *appointment*. Miza ali hotel — *reservation*.
+
+@ theater | Gledališče • Kino
+X Glavna misel: *theater* je kraj, kjer gledamo predstave, — _gledališče_ — ali filme — _kino_.
+X Polno ime za _kino_ je *movie theater*, če pa je govor o filmu, zadošča *theater*.
+X _Gledališka_ umetnost na splošno je brez člena: *She studies theater.* — Študira _gledališko_ umetnost.
+E V soboto smo v _gledališču_ gledali igro.
+E Ta film je na sporedu samo v _kinih_.
+E _Gledališče_ je bilo polno.
+E Pokovko lahko kupiš v _kinu_.
+E New York ima veliko slavnih _gledališč_.
+C kino = Pojdimo nocoj v kino.
+C igra, predstava = Igra ima tri dejanja.
+C oder = Pevka je stopila na oder.
+T Če je zraven *movie* ali *popcorn*, je to _kino_; če je zraven *play* ali *actors*, je to _gledališče_.
+T V _gledališču_ gledamo *a play*, v _kinu_ pa *a movie*.
+I Američani pišejo *theater*, Britanci pa *theatre*. Kino je za Britance *cinema*.
+I V britanski angleščini *theatre* pomeni tudi operacijsko dvorano. V ZDA je to *operating room*.
+
+@ deep | Globok (voda, jama) • Globok, nizek (glas)
+X Mera stoji pred besedo: *two meters deep* — _globok_ dva metra.
+
+@ practice | Vaditi • Opravljati poklic
+X Glavna misel: *practice* kot glagol pomeni nekaj početi znova in znova: _vaditi_, da bi bolje znal, ali _opravljati poklic_.
+X Za glagolom *practice* ima drugi glagol obliko na -ing: *practice speaking* — _vaditi_ govorjenje.
+X _Opravljati poklic_ se nanaša na zdravnike in pravnike, pri veri pa *practice* pomeni živeti po njej: *practice law* — _delati kot pravnik_.
+E Vsak dan _vadi_ klavir.
+E Dr. Brown tukaj _opravlja_ zdravniški _poklic_ od leta 2005.
+E Svoj ples smo _vadili_ na dvorišču.
+E _Vaditi_ moraš parkiranje.
+E Je odvetnik, ki _opravlja_ svoj _poklic_.
+C trenirati = Trenirajo dvakrat na teden.
+C ponoviti = Ponovi stavek za mano.
+C učiti se; študirati = Učiti se moram za test.
+T Če za besedo *practice* stoji veščina (*the guitar*, *English*), pomeni _vaditi_; če stoji stroka (*medicine*, *law*), pomeni _opravljati poklic_.
+T Glagol in samostalnik Američani pišejo enako, s črko c: *to practice*, *the practice*.
+I Britanci glagol pišejo s črko s: *practise*, samostalnik pa s črko c: *practice*.
+I Reci *practice swimming*, ne »practice to swim«.
+
+@ exercise | Vaja (učna) • Telovadba • Uveljavljati (pravico)
+X Kadar je govor o gibanju na splošno, je beseda neštevna (*get some exercise*), ena sama _vaja_, telesna ali učna, pa je *an exercise*.
+
+@ practice | Vaja • Ordinacija • Ustaljena praksa
+C zdravniška ordinacija = Ordinacija se odpre ob osmih.
+I Američani samostalnik in glagol pišejo *practice*. Britanci glagol pišejo s črko s: *practise*.
+I Študentska praksa v podjetju ni *practice*. Reci *internship*.
+
+@ hike | Pohod • Povišanje (cen)
+X Glavna misel: *hike* je dolga hoja v naravi — _pohod_. V novicah je to tudi močno _povišanje_ cen.
+X Kot glagol *hike* pomeni _iti na pohod_: *go hiking* — odpraviti se na _pohod_.
+X Vrsto _povišanja_ pove beseda pred njo: *a price hike* — _povišanje_ cen, *a tax hike* — _povišanje_ davkov.
+E Šli smo na dolg _pohod_ po hribih.
+E Ljudje so jezni zaradi _povišanja_ cen.
+E Na _pohodu_ so prišli do slapa.
+E Za _pohod_ vzemi s seboj dobre čevlje.
+E Januarja nas čaka še eno _povišanje_ najemnine.
+C sprehod = Pojdimo na sprehod.
+C plezati, vzpenjati se = Povzpeli smo se na vrh.
+C povečanje; povečati se = Prodaja se je povečala.
+T Če je zraven *price*, *rent* ali *tax*, je to _povišanje_; če je zraven *boots*, *hills* ali *trail*, je to _pohod_.
+T *Walk* je kratek in lahek, *hike* pa dolg in po naravi.
+I Reci *go on a hike* ali *go hiking*, ne »go to hike«.
+I V uradnem besedilu je za _povišanje_ cen varneje uporabiti *increase* ali *rise*; *hike* je beseda pogovornega jezika in novic.
+
+@ laundry | Perilo • Pralnica
+C količina (perila) za eno pranje = Oprati moram dva stroja perila.
+
+@ far | Daleč • Veliko (boljši)
+X Primernik je *farther* ali *further* — _dlje_. Za razdaljo Američani pogosteje rečejo *farther*.
+I S številko se *far* ne uporablja: *It's two kilometers away*, ne »It's two kilometers far«.
+
+@ further | Dlje, naprej • Dodaten
+X Za razdaljo ustrezata *further* in *farther* (Američani pogosteje izberejo *farther*). V pomenu _dodaten_ ustreza samo *further*.
+
+@ workshop | Delavnica (z orodjem) • Delavnica (praktični tečaj)
+C servis, avtomehanična delavnica = Moj avto je na servisu.
+
+@ fairly | Precej • Pošteno
+C kar, precej (pogovorno) = Film je bil kar dober.
+
+@ fork | Vilice • Razcep (ceste)
+I *Fork* pomeni dve poti iz ene, *intersection* pa je kraj, kjer se poti križajo.
+
+@ nurse | Medicinska sestra • Dojiti (otroka)
+T *Nursery* je otroška soba, nega bolnikov pa je *nursing*.
+
+@ quiz | Kratek test • Kviz
+X Glavna misel: *quiz* so vprašanja, na katera je treba odgovoriti: v šoli _kratek test_, za zabavo pa _kviz_.
+X V množini se z podvoji: *quizzes*.
+X Televizijski _kviz_ je *quiz show* ali *game show*. Nenapovedan _kratek test_ v šoli je *a pop quiz*.
+E Zmagali smo v _kvizu_ na radiu.
+E Jutri imamo _kratek test_ iz matematike.
+E Reši ta _kviz_ in ugotovi, koliko znaš.
+E Moja mala sestra obožuje _kvize_ o živalih.
+E Učiteljica nam je dala nenapovedan _kratek test_.
+C test, preizkus = Test sem uspešno opravil.
+C izpit = Izpit je junija.
+C uganka, sestavljanka = Ta sestavljanka ima 500 kosov.
+T Če je *quiz* na televiziji, radiu ali v reviji, je to _kviz_; če je v šoli, je to _kratek test_.
+T Po dolžini: *quiz* — *test* — *exam*, od najkrajšega do najdaljšega.
+I V britanski šoli je preverjanje znanja navadno *test*, ne *quiz*.
+I Matematika je za Američane *math*, za Britance pa *maths*.
+
+@ tour | Ogled • Turneja
+I Šolski izlet je *a field trip*, ne *a school tour*.
+
+@ magazine | Revija • Nabojnik (orožja)
+I *Magazine* ni trgovina in tudi ne »magacin« (skladišče). Trgovina je *store* ali *shop*.
