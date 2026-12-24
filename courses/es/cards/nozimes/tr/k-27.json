@@ -1,0 +1,9518 @@
+[
+ {
+  "id": "b1:1851",
+  "level": "B1",
+  "es": "mate",
+  "type": "POLY",
+  "translation": "Mat (parlak olmayan) • Mat (satrançta) • Mate çayı",
+  "forms": [
+   "mate",
+   "mates"
+  ],
+  "explanation": [
+   "Temel anlam: mate sıfat olarak mat, yani parlak olmayan demektir; isim olarak el mate ise satrançtaki mat ya da mate çayıdır.",
+   "Sıfat isimden sonra gelir ve cinsiyete göre değişmez: el papel mate, la pintura mate, colores mates.",
+   "Satrançta jaque mate denir — şah mat. İçeceği tomar ya da beber fiilinden tanırsın: tomar mate."
+  ],
+  "examples": [
+   {
+    "es": "Quiero las fotos en papel mate.",
+    "lv": "Fotoğrafları mat kâğıtta istiyorum."
+   },
+   {
+    "es": "¡Jaque mate! Has perdido.",
+    "lv": "Şah mat! Kaybettin."
+   },
+   {
+    "es": "Mi vecino argentino toma mate todos los días.",
+    "lv": "Arjantinli komşum her gün mate çayı içer."
+   },
+   {
+    "es": "Esta pintura es mate, no brilla.",
+    "lv": "Bu boya mat, parlamıyor."
+   },
+   {
+    "es": "El mate se bebe muy caliente.",
+    "lv": "Mate çayı çok sıcak içilir."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "brillante",
+    "meaning": "parlak",
+    "example": "El coche está limpio y brillante. – Araba temiz ve parlak."
+   },
+   {
+    "word": "el té",
+    "meaning": "çay",
+    "example": "Tomo el té sin azúcar. – Çayı şekersiz içerim."
+   },
+   {
+    "word": "el jaque",
+    "meaning": "şah (satrançta)",
+    "example": "El rey está en jaque. – Şah tehdit altında."
+   }
+  ],
+  "tip": [
+   "Kâğıt, boya ya da ruj için mate parlak olmayan mat, jaque ile satrançtaki mat, tomar ile mate çayı demektir.",
+   "Öğrenci dilinde las mates matematiktir: Tengo examen de mates."
+  ],
+  "important": [
+   "Mate aynı zamanda matar (öldürmek) fiilinin bir biçimidir: ¡No lo mate! — Onu öldürmeyin!",
+   "Bildiğimiz siyah ya da yeşil çay el té sözüyle söylenir, el mate ile değil."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "mate",
+      "el mate"
+     ],
+     "purple": [
+      "mat",
+      "mate çayıdır"
+     ]
+    },
+    {
+     "blue": [
+      "el papel mate",
+      "la pintura mate",
+      "colores mates"
+     ]
+    },
+    {
+     "blue": [
+      "jaque mate",
+      "tomar",
+      "beber",
+      "tomar mate"
+     ],
+     "purple": [
+      "mat"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "mate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mate çayı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Mate çayı"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "brillante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "parlak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el té"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "çay"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el jaque"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "şah"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mate",
+      "jaque",
+      "tomar"
+     ],
+     "purple": [
+      "mat",
+      "mate çayı"
+     ]
+    },
+    {
+     "blue": [
+      "las mates",
+      "Tengo examen de mates."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Mate",
+      "matar",
+      "¡No lo mate!"
+     ]
+    },
+    {
+     "blue": [
+      "el té",
+      "el mate"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1854",
+  "level": "B1",
+  "es": "el topo",
+  "type": "POLY",
+  "translation": "Köstebek (hayvan) • Köstebek (içeriye sızmış casus)",
+  "forms": [
+   "topo",
+   "topos"
+  ],
+  "explanation": [
+   "Temel anlam: topo toprağın altında tünel kazan köstebektir; mecaz anlamda ise bir kuruluşun içinde gizlice çalışan casus, yani yine köstebektir.",
+   "Hayvan olan köstebek jardín (bahçe), tierra (toprak) ve agujero (delik) sözleriyle geçer.",
+   "Casus olan köstebek policía, empresa ya da partido sözleriyle geçer: hay un topo en la empresa."
+  ],
+  "examples": [
+   {
+    "es": "Hay un topo en el jardín.",
+    "lv": "Bahçede bir köstebek var."
+   },
+   {
+    "es": "La policía busca al topo.",
+    "lv": "Polis köstebeği arıyor."
+   },
+   {
+    "es": "Los topos viven debajo de la tierra.",
+    "lv": "Köstebekler toprağın altında yaşar."
+   },
+   {
+    "es": "Alguien cuenta nuestros planes: tenemos un topo en el equipo.",
+    "lv": "Biri planlarımızı anlatıyor: ekipte bir köstebek var."
+   },
+   {
+    "es": "El topo ha hecho tres agujeros en el césped.",
+    "lv": "Köstebek çimde üç delik açmış."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el espía",
+    "meaning": "casus",
+    "example": "El espía trabajaba para otro país. – Casus başka bir ülke için çalışıyordu."
+   },
+   {
+    "word": "el ratón",
+    "meaning": "fare",
+    "example": "El ratón se come el queso. – Fare peyniri yiyor."
+   },
+   {
+    "word": "el erizo",
+    "meaning": "kirpi",
+    "example": "El erizo sale por la noche. – Kirpi geceleri ortaya çıkar."
+   }
+  ],
+  "tip": [
+   "Karanlıkta çalışan ve görünmeden kalan köstebeği düşün: casus da bir kuruluşta böyle davranır.",
+   "Ver menos que un topo çok kötü görmek demektir."
+  ],
+  "important": [
+   "Başka bir ülke için çalışan sıradan casus el espía sözüyle söylenir. El topo rakibe gizlice yardım eden, içeriden biridir.",
+   "Dişi hayvan için de sözcük erildir: el topo hembra, „la topa” değil."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "topo"
+     ],
+     "purple": [
+      "köstebektir"
+     ]
+    },
+    {
+     "blue": [
+      "jardín",
+      "tierra",
+      "agujero"
+     ],
+     "purple": [
+      "köstebek"
+     ]
+    },
+    {
+     "blue": [
+      "policía",
+      "empresa",
+      "partido",
+      "hay un topo en la empresa"
+     ],
+     "purple": [
+      "köstebek"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "topo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "köstebek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "topo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "köstebeği"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "topos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Köstebekler"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "topo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "köstebek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "topo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Köstebek"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el espía"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "casus"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el ratón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fare"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el erizo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kirpi"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "köstebeği"
+     ]
+    },
+    {
+     "blue": [
+      "Ver menos que un topo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el espía",
+      "El topo"
+     ]
+    },
+    {
+     "blue": [
+      "el topo hembra"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1868",
+  "level": "B1",
+  "es": "el rasgo",
+  "type": "POLY",
+  "translation": "Yüz hattı • Özellik",
+  "forms": [
+   "rasgo",
+   "rasgos"
+  ],
+  "explanation": [
+   "Temel anlam: rasgo yüzde bir yüz hattıdır; kişilikte, metinde ya da bir dönemde ise belirgin bir özelliktir.",
+   "Yüz için genellikle çoğul kullanılır: los rasgos de la cara — yüz hatları.",
+   "İnsanın yapısı için un rasgo de carácter, yani kişilik özelliği denir."
+  ],
+  "examples": [
+   {
+    "es": "Tiene los rasgos de su padre.",
+    "lv": "Yüz hatları babasınınkine benziyor."
+   },
+   {
+    "es": "La paciencia es un rasgo de su carácter.",
+    "lv": "Sabır, onun kişiliğinin bir özelliğidir."
+   },
+   {
+    "es": "La modelo tiene rasgos muy finos.",
+    "lv": "Modelin yüz hatları çok ince."
+   },
+   {
+    "es": "El humor es un rasgo típico de sus libros.",
+    "lv": "Mizah, kitaplarının tipik bir özelliğidir."
+   },
+   {
+    "es": "¿Qué rasgos tienen en común los dos hermanos?",
+    "lv": "İki kardeşin ortak özellikleri neler?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la cara",
+    "meaning": "yüz",
+    "example": "Lávate la cara. – Yüzünü yıka."
+   },
+   {
+    "word": "la característica",
+    "meaning": "nitelik, özellik",
+    "example": "¿Qué características tiene este móvil? – Bu telefonun özellikleri neler?"
+   },
+   {
+    "word": "el gesto",
+    "meaning": "jest, el hareketi; mimik",
+    "example": "Hizo un gesto con la mano. – Eliyle bir hareket yaptı."
+   }
+  ],
+  "tip": [
+   "Yakınında cara ya da finos varsa yüz hattını, carácter ya da típico varsa özelliği düşün.",
+   "A grandes rasgos „ana hatlarıyla” demektir: Te lo explico a grandes rasgos."
+  ],
+  "important": [
+   "Yüzün tamamı la cara sözüyle söylenir. Los rasgos yalnızca onun hatlarıdır.",
+   "El rasgo ile el riesgo sözlerini karıştırma: riesgo risk demektir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "rasgo"
+     ],
+     "purple": [
+      "yüz hattıdır",
+      "özelliktir"
+     ]
+    },
+    {
+     "blue": [
+      "los rasgos de la cara"
+     ],
+     "purple": [
+      "yüz hatları"
+     ]
+    },
+    {
+     "blue": [
+      "un rasgo de carácter"
+     ],
+     "purple": [
+      "özelliği"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "rasgos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Yüz hatları"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rasgo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "özelliğidir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rasgos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "yüz hatları"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rasgo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "özelliğidir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rasgos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "özellikleri"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la cara"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "yüz"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la característica"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nitelik",
+       "özellik"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el gesto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jest",
+       "el hareketi",
+       "mimik"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cara",
+      "finos",
+      "carácter",
+      "típico"
+     ],
+     "purple": [
+      "yüz hattını",
+      "özelliği"
+     ]
+    },
+    {
+     "blue": [
+      "A grandes rasgos",
+      "Te lo explico a grandes rasgos."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la cara",
+      "Los rasgos"
+     ],
+     "purple": [
+      "hatlarıdır"
+     ]
+    },
+    {
+     "blue": [
+      "El rasgo",
+      "el riesgo",
+      "riesgo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1902",
+  "level": "B1",
+  "es": "el montaje",
+  "type": "POLY",
+  "translation": "Montaj • Sahneleme • Düzmece",
+  "forms": [
+   "montaje"
+  ],
+  "explanation": [
+   "Temel anlam: montaje parçaları birleştirme işi, yani montajdır: mobilya, cihaz ya da film için kullanılır.",
+   "Tiyatroda el montaje sahnelemedir: aynı oyun her tiyatroda farklı olabilir.",
+   "Konuşma dilinde un montaje düzmece de demektir: her şey önceden ayarlanmıştır, yalnızca gerçek gibi görünür."
+  ],
+  "examples": [
+   {
+    "es": "El montaje del armario dura una hora.",
+    "lv": "Dolabın montajı bir saat sürüyor."
+   },
+   {
+    "es": "El montaje de la película es excelente.",
+    "lv": "Filmin montajı mükemmel."
+   },
+   {
+    "es": "Es un montaje moderno de una obra antigua.",
+    "lv": "Bu, eski bir oyunun modern bir sahnelemesi."
+   },
+   {
+    "es": "Su boda fue un montaje para salir en las revistas.",
+    "lv": "Düğünleri dergilere çıkmak için bir düzmeceydi."
+   },
+   {
+    "es": "Esa foto no es real, es un montaje.",
+    "lv": "Bu fotoğraf gerçek değil, bir montaj."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "montar",
+    "meaning": "monte etmek, kurmak",
+    "example": "¿Me ayudas a montar la cama? – Yatağı kurmama yardım eder misin?"
+   },
+   {
+    "word": "el rodaje",
+    "meaning": "çekim (film)",
+    "example": "El rodaje empieza en mayo. – Çekimler mayısta başlıyor."
+   },
+   {
+    "word": "el engaño",
+    "meaning": "aldatma, hile",
+    "example": "Descubrió el engaño demasiado tarde. – Hileyi çok geç fark etti."
+   }
+  ],
+  "tip": [
+   "Mobilya ve filmde montaj, teatro ya da obra ile sahneleme, todo fue un montaje kalıbında düzmece demektir.",
+   "Instrucciones de montaje mobilya kutusundan çıkan montaj kılavuzudur."
+  ],
+  "important": [
+   "Filmin çekimi el rodaje sözüyle söylenir. El montaje ondan sonra, sahneler çekilince yapılır.",
+   "Sözcük e ile bitse de erildir: el montaje, „la montaje” değil."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "montaje"
+     ],
+     "purple": [
+      "montajdır"
+     ]
+    },
+    {
+     "blue": [
+      "el montaje"
+     ],
+     "purple": [
+      "sahnelemedir"
+     ]
+    },
+    {
+     "blue": [
+      "un montaje"
+     ],
+     "purple": [
+      "düzmece"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "montaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "montajı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "montaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "montajı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "montaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sahnelemesi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "montaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "düzmeceydi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "montaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "montaj"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "montar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "monte etmek",
+       "kurmak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el rodaje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "çekim"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el engaño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aldatma",
+       "hile"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "teatro",
+      "obra",
+      "todo fue un montaje"
+     ],
+     "purple": [
+      "montaj",
+      "sahneleme",
+      "düzmece"
+     ]
+    },
+    {
+     "blue": [
+      "Instrucciones de montaje"
+     ],
+     "purple": [
+      "montaj"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el rodaje",
+      "El montaje"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "el montaje"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1935",
+  "level": "B1",
+  "es": "desanimado",
+  "type": "POLY",
+  "translation": "Moralsiz • Sönük",
+  "forms": [
+   "desanimado",
+   "desanimada",
+   "desanimados"
+  ],
+  "explanation": [
+   "Temel anlam: desanimado insan için moralsiz demektir; parti, bar ya da sokak için ise sakin ve sönük demektir.",
+   "Genellikle estar ile kullanılır: estoy desanimado — cesaretim ve neşem kalmadı.",
+   "Sonu değişir: desanimado, desanimada, desanimados, desanimadas."
+  ],
+  "examples": [
+   {
+    "es": "Está desanimado porque no encuentra trabajo.",
+    "lv": "İş bulamadığı için moralsiz."
+   },
+   {
+    "es": "El bar está muy desanimado esta noche.",
+    "lv": "Bar bu gece çok sönük."
+   },
+   {
+    "es": "No estés tan desanimada, todo saldrá bien.",
+    "lv": "Bu kadar moralsiz olma, her şey yoluna girecek."
+   },
+   {
+    "es": "La fiesta estaba desanimada y nos fuimos pronto.",
+    "lv": "Parti sönüktü, biz de erken ayrıldık."
+   },
+   {
+    "es": "Después del partido los jugadores estaban desanimados.",
+    "lv": "Maçtan sonra oyuncular moralsizdi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "triste",
+    "meaning": "üzgün",
+    "example": "Estoy triste porque te vas. – Gidiyorsun diye üzgünüm."
+   },
+   {
+    "word": "vacío",
+    "meaning": "boş",
+    "example": "El vaso está vacío. – Bardak boş."
+   },
+   {
+    "word": "animado",
+    "meaning": "neşeli; hareketli",
+    "example": "El mercado está muy animado hoy. – Pazar bugün çok hareketli."
+   }
+  ],
+  "tip": [
+   "İki anlamın da karşıtı animado sözüdür: keyfi yerinde bir insan ya da kalabalık bir yer.",
+   "Sözcüğün içinde ánimo (moral, neşe) vardır, des- ise onun eksik olduğunu gösterir."
+  ],
+  "important": [
+   "Tamamen boş bir yer vacío ile anlatılır. Desanimado insanın az, neşenin eksik olduğunu gösterir.",
+   "Kimden ya da neden söz edildiğine bak: Juan está desanimado onun moralini, el local está desanimado müşterilerin azlığını anlatır."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "desanimado"
+     ],
+     "purple": [
+      "moralsiz",
+      "sönük"
+     ]
+    },
+    {
+     "blue": [
+      "estar",
+      "estoy desanimado"
+     ]
+    },
+    {
+     "blue": [
+      "desanimado",
+      "desanimada",
+      "desanimados",
+      "desanimadas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "desanimado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "moralsiz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desanimado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sönük"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desanimada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "moralsiz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desanimada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sönüktü"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desanimados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "moralsizdi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "triste"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "üzgün"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vacío"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "boş"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "animado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "neşeli",
+       "hareketli"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "animado"
+     ]
+    },
+    {
+     "blue": [
+      "ánimo",
+      "des-"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "vacío",
+      "Desanimado"
+     ]
+    },
+    {
+     "blue": [
+      "Juan está desanimado",
+      "el local está desanimado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1996",
+  "level": "B1",
+  "es": "la emergencia",
+  "type": "POLY",
+  "translation": "Acil durum • Ortaya çıkış",
+  "forms": [
+   "emergencia"
+  ],
+  "explanation": [
+   "Temel anlam: emergencia genellikle hemen yardım gereken bir acil durumdur.",
+   "Resmî metinlerde la emergencia de yeni bir şeyin ortaya çıkışını anlatır: la emergencia de un problema.",
+   "Çoğu zaman de ile görürsün: salida de emergencia — acil çıkış, número de emergencia — acil yardım numarası."
+  ],
+  "examples": [
+   {
+    "es": "En caso de emergencia, llama al 112.",
+    "lv": "Acil durumda 112’yi ara."
+   },
+   {
+    "es": "El avión tuvo que aterrizar por una emergencia.",
+    "lv": "Uçak bir acil durum nedeniyle inmek zorunda kaldı."
+   },
+   {
+    "es": "El artículo explica la emergencia de nuevas tecnologías.",
+    "lv": "Makale yeni teknolojilerin ortaya çıkışını açıklıyor."
+   },
+   {
+    "es": "Guardo este dinero para una emergencia.",
+    "lv": "Bu parayı bir acil durum için saklıyorum."
+   },
+   {
+    "es": "La emergencia de ese partido cambió la política.",
+    "lv": "O partinin ortaya çıkışı siyaseti değiştirdi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la urgencia",
+    "meaning": "aciliyet; acil vaka",
+    "example": "El médico atiende primero las urgencias. – Doktor önce acil vakalara bakıyor."
+   },
+   {
+    "word": "el accidente",
+    "meaning": "kaza",
+    "example": "Hubo un accidente en la autopista. – Otoyolda bir kaza oldu."
+   },
+   {
+    "word": "la aparición",
+    "meaning": "ortaya çıkma, görünme",
+    "example": "La aparición del actor fue una sorpresa. – Oyuncunun ortaya çıkması sürpriz oldu."
+   }
+  ],
+  "tip": [
+   "Konuşmalarda ve levhalarda neredeyse her zaman acil durum demektir. Ortaya çıkış bilim ve haber dilindedir.",
+   "İkinci anlam emerger, yani su yüzüne çıkmak fiilinden gelir."
+  ],
+  "important": [
+   "Hastanenin acil servisi İspanya’da Urgencias diye söylenir, „Emergencia” diye değil.",
+   "„Acil durumda” en caso de emergencia diye söylenir: de vardır, artikel yoktur."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "emergencia"
+     ],
+     "purple": [
+      "acil durumdur"
+     ]
+    },
+    {
+     "blue": [
+      "la emergencia de",
+      "la emergencia de un problema"
+     ],
+     "purple": [
+      "ortaya çıkışını"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "salida de emergencia",
+      "número de emergencia"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "emergencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Acil durumda"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "emergencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "acil durum"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "emergencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ortaya çıkışını"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "emergencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "acil durum"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "emergencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ortaya çıkışı"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la urgencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aciliyet",
+       "acil vaka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el accidente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kaza"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la aparición"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ortaya çıkma",
+       "görünme"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "acil durum",
+      "Ortaya çıkış"
+     ]
+    },
+    {
+     "blue": [
+      "emerger"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Urgencias"
+     ]
+    },
+    {
+     "blue": [
+      "en caso de emergencia",
+      "de"
+     ],
+     "purple": [
+      "Acil durumda"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2110",
+  "level": "B1",
+  "es": "el peregrino",
+  "type": "POLY",
+  "translation": "Hacı • Tuhaf",
+  "forms": [
+   "peregrino",
+   "peregrina",
+   "peregrinos",
+   "peregrinas"
+  ],
+  "explanation": [
+   "Temel anlam: el peregrino kutsal bir yere giden hacıdır; sıfat olarak peregrino ise bir düşünce ya da fikir için tuhaf demektir.",
+   "Kadın hacı la peregrina diye söylenir. Çoğulu los peregrinos biçimindedir.",
+   "„Tuhaf” anlamında bir ismin yanında durur: una idea peregrina, una excusa peregrina."
+  ],
+  "examples": [
+   {
+    "es": "El peregrino camina hasta Santiago.",
+    "lv": "Hacı Santiago’ya kadar yürüyor."
+   },
+   {
+    "es": "Los peregrinos duermen en el albergue.",
+    "lv": "Hacılar misafirhanede uyuyor."
+   },
+   {
+    "es": "Mi primo tuvo la peregrina idea de vender hielo en invierno.",
+    "lv": "Kuzenim kışın buz satmak gibi tuhaf bir fikre kapıldı."
+   },
+   {
+    "es": "Una peregrina alemana nos pidió agua.",
+    "lv": "Alman bir hacı bizden su istedi."
+   },
+   {
+    "es": "Siempre llega tarde y da excusas peregrinas.",
+    "lv": "Hep geç kalıyor ve tuhaf bahaneler uyduruyor."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el turista",
+    "meaning": "turist",
+    "example": "El turista hace fotos de la catedral. – Turist katedralin fotoğrafını çekiyor."
+   },
+   {
+    "word": "raro",
+    "meaning": "garip; nadir",
+    "example": "Oigo un ruido raro. – Garip bir ses duyuyorum."
+   },
+   {
+    "word": "el viajero",
+    "meaning": "yolcu, gezgin",
+    "example": "Los viajeros esperan el tren. – Yolcular treni bekliyor."
+   }
+  ],
+  "tip": [
+   "Yolda olan bir insanı anlatıyorsa hacı; idea, excusa ya da teoría sözünü niteliyorsa tuhaf demektir.",
+   "Santiago yolu el Camino de Santiago diye söylenir ve orada peregrinos yürür."
+  ],
+  "important": [
+   "Tuhaf bir insan ya da ses için günlük dilde raro denir. Peregrino fikirlere ve bahanelere uyar.",
+   "Sıradan bir turist değildir: peregrino kutsal bir yere gider."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el peregrino",
+      "peregrino"
+     ],
+     "purple": [
+      "hacıdır",
+      "tuhaf"
+     ]
+    },
+    {
+     "blue": [
+      "la peregrina",
+      "los peregrinos"
+     ],
+     "purple": [
+      "hacı"
+     ]
+    },
+    {
+     "blue": [
+      "una idea peregrina",
+      "una excusa peregrina"
+     ],
+     "purple": [
+      "Tuhaf"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "peregrino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Hacı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "peregrinos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Hacılar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "peregrina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tuhaf"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "peregrina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hacı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "peregrinas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tuhaf"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el turista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "turist"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "raro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "garip",
+       "nadir"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el viajero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "yolcu",
+       "gezgin"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "idea",
+      "excusa",
+      "teoría"
+     ],
+     "purple": [
+      "hacı",
+      "tuhaf"
+     ]
+    },
+    {
+     "blue": [
+      "el Camino de Santiago",
+      "peregrinos"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "raro",
+      "Peregrino"
+     ],
+     "purple": [
+      "Tuhaf"
+     ]
+    },
+    {
+     "blue": [
+      "peregrino"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2125",
+  "level": "B1",
+  "es": "la quiebra",
+  "type": "POLY",
+  "translation": "İflas • Çöküş",
+  "forms": [
+   "quiebra",
+   "quiebras"
+  ],
+  "explanation": [
+   "Temel anlam: quiebra bir şirketin iflasıdır; mecaz anlamda ise değerlerin, güvenin ya da bir sistemin çöküşüdür.",
+   "Şirket için estar en quiebra (iflas etmiş olmak) ve ir a la quiebra (iflasa gitmek) denir.",
+   "Mecaz anlamda sözcükten sonra de gelir: la quiebra de la confianza — güvenin çöküşü."
+  ],
+  "examples": [
+   {
+    "es": "La empresa está en quiebra.",
+    "lv": "Şirket iflas etmiş durumda."
+   },
+   {
+    "es": "La crisis llevó el hotel a la quiebra.",
+    "lv": "Kriz oteli iflasa sürükledi."
+   },
+   {
+    "es": "El escándalo causó la quiebra de la confianza.",
+    "lv": "Skandal güvenin çöküşüne yol açtı."
+   },
+   {
+    "es": "Este año ha habido muchas quiebras.",
+    "lv": "Bu yıl çok iflas oldu."
+   },
+   {
+    "es": "El libro habla de la quiebra de los valores tradicionales.",
+    "lv": "Kitap geleneksel değerlerin çöküşünü anlatıyor."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "quebrar",
+    "meaning": "iflas etmek; kırmak",
+    "example": "La tienda quebró en enero. – Dükkân ocakta iflas etti."
+   },
+   {
+    "word": "la ruina",
+    "meaning": "yıkım; harabe",
+    "example": "El juego lo llevó a la ruina. – Kumar onu yıkıma sürükledi."
+   },
+   {
+    "word": "la deuda",
+    "meaning": "borç",
+    "example": "Tenemos una deuda con el banco. – Bankaya borcumuz var."
+   }
+  ],
+  "tip": [
+   "Şirketten ya da paradan söz ediliyorsa iflas, confianza, valores ya da sistema varsa çöküş demektir.",
+   "İki anlamı quebrar, yani kırılmak birleştirir: ya bir şirket ya da güven kırılır."
+  ],
+  "important": [
+   "Quiebra bir isimdir, ama quebrar fiilinin de bir biçimidir: la empresa quiebra — şirket iflas ediyor.",
+   "Estar en quiebra de, „estar en la quiebra” deme."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "quiebra"
+     ],
+     "purple": [
+      "iflasıdır",
+      "çöküşüdür"
+     ]
+    },
+    {
+     "blue": [
+      "estar en quiebra",
+      "ir a la quiebra"
+     ],
+     "purple": [
+      "iflas",
+      "iflasa"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "la quiebra de la confianza"
+     ],
+     "purple": [
+      "çöküşü"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "quiebra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iflas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quiebra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iflasa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quiebra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "çöküşüne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quiebras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iflas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quiebra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "çöküşünü"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "quebrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iflas etmek",
+       "kırmak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la ruina"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "yıkım",
+       "harabe"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la deuda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "borç"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "confianza",
+      "valores",
+      "sistema"
+     ],
+     "purple": [
+      "iflas",
+      "çöküş"
+     ]
+    },
+    {
+     "blue": [
+      "quebrar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Quiebra",
+      "quebrar",
+      "la empresa quiebra"
+     ],
+     "purple": [
+      "iflas"
+     ]
+    },
+    {
+     "blue": [
+      "Estar en quiebra"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2150",
+  "level": "B1",
+  "es": "espléndido",
+  "type": "POLY",
+  "translation": "Görkemli • Cömert",
+  "forms": [
+   "espléndido",
+   "espléndida",
+   "espléndidos"
+  ],
+  "explanation": [
+   "Temel anlam: espléndido görkemli, harika demektir; başkalarına seve seve para harcayan biri için ise cömert anlamına gelir.",
+   "Gün, manzara, ev ya da yemek için görkemli, harika demektir: un día espléndido.",
+   "Kişilik için genellikle ser espléndido con alguien, yani birine karşı cömert olmak denir."
+  ],
+  "examples": [
+   {
+    "es": "El palacio tiene un jardín espléndido.",
+    "lv": "Sarayın görkemli bir bahçesi var."
+   },
+   {
+    "es": "Mi abuela es muy espléndida con sus nietos.",
+    "lv": "Büyükannem torunlarına karşı çok cömerttir."
+   },
+   {
+    "es": "Desde la torre hay una vista espléndida.",
+    "lv": "Kuleden görkemli bir manzara görünüyor."
+   },
+   {
+    "es": "El jefe estuvo espléndido y nos invitó a todos.",
+    "lv": "Patron cömert davrandı ve hepimize ısmarladı."
+   },
+   {
+    "es": "La novia llevaba un vestido espléndido.",
+    "lv": "Gelin görkemli bir elbise giyiyordu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "generoso",
+    "meaning": "cömert, eli açık",
+    "example": "Gracias, eres muy generosa. – Teşekkürler, çok cömertsin."
+   },
+   {
+    "word": "tacaño",
+    "meaning": "cimri",
+    "example": "El tacaño nunca paga el café. – Cimri adam kahvenin parasını hiç ödemez."
+   },
+   {
+    "word": "magnífico",
+    "meaning": "mükemmel, muhteşem",
+    "example": "Has hecho un trabajo magnífico. – Muhteşem bir iş çıkardın."
+   }
+  ],
+  "tip": [
+   "Sözcükten sonra con ve bir insan varsa cömert demektir: espléndido con los amigos.",
+   "Bir nesne, yer ya da hava cömert olamaz; bu yüzden orada espléndido görkemli ya da harika demektir."
+  ],
+  "important": [
+   "Estás espléndida dış görünüşe yapılan bir iltifattır: görkemli görünüyorsun.",
+   "Bütün biçimlerinde vurgu işareti vardır: espléndido, espléndida, espléndidos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "espléndido"
+     ],
+     "purple": [
+      "görkemli",
+      "cömert"
+     ]
+    },
+    {
+     "blue": [
+      "un día espléndido"
+     ],
+     "purple": [
+      "görkemli"
+     ]
+    },
+    {
+     "blue": [
+      "ser espléndido con alguien"
+     ],
+     "purple": [
+      "cömert"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "espléndido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "görkemli"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espléndida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cömerttir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espléndida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "görkemli"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espléndido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cömert"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espléndido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "görkemli"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "generoso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cömert",
+       "eli açık"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tacaño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cimri"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "magnífico"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mükemmel",
+       "muhteşem"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "con",
+      "espléndido con los amigos"
+     ],
+     "purple": [
+      "cömert"
+     ]
+    },
+    {
+     "blue": [
+      "espléndido"
+     ],
+     "purple": [
+      "cömert",
+      "görkemli"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estás espléndida"
+     ],
+     "purple": [
+      "görkemli"
+     ]
+    },
+    {
+     "blue": [
+      "espléndido",
+      "espléndida",
+      "espléndidos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2231",
+  "level": "B1",
+  "es": "arrebatar",
+  "type": "POLY",
+  "translation": "Kapmak • Büyülemek",
+  "forms": [
+   "arrebatar",
+   "arrebató",
+   "arrebataron",
+   "arrebata"
+  ],
+  "explanation": [
+   "Temel anlam: arrebatar birinin elinden bir şeyi zorla kapmak ya da almak demektir; mecaz anlamda ise güzelliğiyle büyülemektir.",
+   "Elinden bir şey alınan kişi me, te, le ile söylenir: me arrebató el bolso — çantamı kaptı.",
+   "Biçimleri düzenlidir: arrebato, arrebató, arrebatado."
+  ],
+  "examples": [
+   {
+    "es": "El ladrón le arrebató el bolso a la turista.",
+    "lv": "Hırsız turistin çantasını kaptı."
+   },
+   {
+    "es": "La voz de la cantante arrebató al público.",
+    "lv": "Şarkıcının sesi seyirciyi büyüledi."
+   },
+   {
+    "es": "El viento me arrebató el sombrero.",
+    "lv": "Rüzgâr şapkamı kaptı."
+   },
+   {
+    "es": "En el último minuto nos arrebataron la victoria.",
+    "lv": "Son dakikada zaferi elimizden kaptılar."
+   },
+   {
+    "es": "Es una música que arrebata.",
+    "lv": "Bu, insanı büyüleyen bir müzik."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "quitar",
+    "meaning": "çıkarmak, kaldırmak; elinden almak",
+    "example": "Quita los libros de la mesa. – Kitapları masadan kaldır."
+   },
+   {
+    "word": "robar",
+    "meaning": "çalmak (hırsızlık)",
+    "example": "Me han robado la bicicleta. – Bisikletimi çaldılar."
+   },
+   {
+    "word": "encantar",
+    "meaning": "çok hoşuna gitmek",
+    "example": "Me encanta esta canción. – Bu şarkı çok hoşuma gidiyor."
+   }
+  ],
+  "tip": [
+   "Bir nesne ve onu kaybeden bir kişi varsa kapmak; seyirci, müzik ya da güzellik varsa büyülemek demektir.",
+   "Un arrebato ismi ani bir öfke ya da duygu patlamasıdır."
+  ],
+  "important": [
+   "Arrebatar hızlı ve zorla yapılır. Sakince almak coger, kaldırmak quitar fiiliyle söylenir.",
+   "„Arrebatar de alguien” deme. Doğrusu arrebatarle algo a alguien kalıbıdır."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "arrebatar"
+     ],
+     "purple": [
+      "kapmak",
+      "büyülemektir"
+     ]
+    },
+    {
+     "blue": [
+      "me",
+      "te",
+      "le",
+      "me arrebató el bolso"
+     ],
+     "purple": [
+      "kaptı"
+     ]
+    },
+    {
+     "blue": [
+      "arrebato",
+      "arrebató",
+      "arrebatado"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "arrebató"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kaptı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arrebató"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "büyüledi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arrebató"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kaptı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arrebataron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kaptılar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arrebata"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "büyüleyen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "quitar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "çıkarmak",
+       "kaldırmak",
+       "elinden almak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "robar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "çalmak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "encantar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "çok hoşuna gitmek"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "kapmak",
+      "büyülemek"
+     ]
+    },
+    {
+     "blue": [
+      "Un arrebato"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Arrebatar",
+      "coger",
+      "quitar"
+     ]
+    },
+    {
+     "blue": [
+      "arrebatarle algo a alguien"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2265",
+  "level": "B1",
+  "es": "madurar",
+  "type": "POLY",
+  "translation": "Olgunlaşmak (meyve) • Olgunlaşmak (insan) • Enine boyuna düşünmek",
+  "forms": [
+   "madurar",
+   "maduran",
+   "madurado",
+   "madurando"
+  ],
+  "explanation": [
+   "Temel anlam: madurar meyve için olgunlaşmak demektir; insan için de olgunlaşmak, yani büyüyüp aklı başında biri olmaktır.",
+   "Bir plan ya da fikir için madurar onu enine boyuna düşünmek demektir: madurar un plan.",
+   "Fiil düzenlidir: maduro, maduras, madura."
+  ],
+  "examples": [
+   {
+    "es": "Los tomates maduran al sol.",
+    "lv": "Domatesler güneşte olgunlaşır."
+   },
+   {
+    "es": "Tu hijo ha madurado mucho este año.",
+    "lv": "Oğlun bu yıl çok olgunlaştı."
+   },
+   {
+    "es": "Necesito tiempo para madurar la idea.",
+    "lv": "Bu fikri enine boyuna düşünmek için zamana ihtiyacım var."
+   },
+   {
+    "es": "Los plátanos maduran más rápido en casa.",
+    "lv": "Muzlar evde daha hızlı olgunlaşır."
+   },
+   {
+    "es": "Llevan meses madurando el proyecto.",
+    "lv": "Aylardır projeyi enine boyuna düşünüyorlar."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "crecer",
+    "meaning": "büyümek",
+    "example": "Los niños crecen muy rápido. – Çocuklar çok hızlı büyüyor."
+   },
+   {
+    "word": "maduro",
+    "meaning": "olgun",
+    "example": "Este melón ya está maduro. – Bu kavun artık olgun."
+   },
+   {
+    "word": "pensar",
+    "meaning": "düşünmek",
+    "example": "Piensa bien antes de hablar. – Konuşmadan önce iyi düşün."
+   }
+  ],
+  "tip": [
+   "Cümlede ne olduğuna bak: fruta ya da bir insan varsa olgunlaşmak, idea ya da plan varsa enine boyuna düşünmek.",
+   "Karşıtı verde (ham, yeşil) sözüdür: La pera está verde armudun henüz olgun olmadığını anlatır."
+  ],
+  "important": [
+   "Yaş almak cumplir años ya da envejecer ile söylenir. Madurar akıl ve kişilikle ilgilidir.",
+   "Olgun meyve maduro, pişmiş yemek ise hecho ya da listo ile anlatılır."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "madurar"
+     ],
+     "purple": [
+      "olgunlaşmak"
+     ]
+    },
+    {
+     "blue": [
+      "madurar",
+      "madurar un plan"
+     ],
+     "purple": [
+      "enine boyuna düşünmek"
+     ]
+    },
+    {
+     "blue": [
+      "maduro",
+      "maduras",
+      "madura"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "maduran"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "olgunlaşır"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "madurado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "olgunlaştı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "madurar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "enine boyuna düşünmek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "maduran"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "olgunlaşır"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "madurando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "enine boyuna düşünüyorlar"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "crecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "büyümek"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "maduro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "olgun"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pensar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "düşünmek"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "fruta",
+      "idea",
+      "plan"
+     ],
+     "purple": [
+      "olgunlaşmak",
+      "enine boyuna düşünmek"
+     ]
+    },
+    {
+     "blue": [
+      "verde",
+      "La pera está verde"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "cumplir años",
+      "envejecer",
+      "Madurar"
+     ]
+    },
+    {
+     "blue": [
+      "maduro",
+      "hecho",
+      "listo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2280",
+  "level": "B1",
+  "es": "encantador",
+  "type": "POLY",
+  "translation": "Büyüleyici • Yılan oynatıcısı",
+  "forms": [
+   "encantador",
+   "encantadora",
+   "encantadores"
+  ],
+  "explanation": [
+   "Temel anlam: encantador genellikle „büyüleyici” anlamında bir sıfattır; isim olarak el encantador de serpientes ise yılan oynatıcısıdır.",
+   "Bir insan, yer ya da akşam büyüleyici olabilir: un pueblo encantador.",
+   "Dişilde a eklenir: encantadora. Çoğulu encantadores ve encantadoras biçimindedir."
+  ],
+  "examples": [
+   {
+    "es": "Tus padres son encantadores.",
+    "lv": "Annenle baban büyüleyici insanlar."
+   },
+   {
+    "es": "Pasamos la tarde en un pueblo encantador.",
+    "lv": "Öğleden sonrayı büyüleyici bir köyde geçirdik."
+   },
+   {
+    "es": "El encantador de serpientes toca la flauta.",
+    "lv": "Yılan oynatıcısı flüt çalıyor."
+   },
+   {
+    "es": "Tienes una sonrisa encantadora.",
+    "lv": "Büyüleyici bir gülüşün var."
+   },
+   {
+    "es": "En la plaza vimos a un encantador de serpientes.",
+    "lv": "Meydanda bir yılan oynatıcısı gördük."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "encantado",
+    "meaning": "hayran; memnun oldum",
+    "example": "Encantado, soy Pablo. – Memnun oldum, ben Pablo."
+   },
+   {
+    "word": "el mago",
+    "meaning": "büyücü; sihirbaz",
+    "example": "El mago sacó un conejo del sombrero. – Sihirbaz şapkadan bir tavşan çıkardı."
+   },
+   {
+    "word": "amable",
+    "meaning": "nazik",
+    "example": "La camarera fue muy amable. – Garson çok nazikti."
+   }
+  ],
+  "tip": [
+   "Sözcükten sonra de serpientes varsa yılan oynatıcısı, başka yerlerde neredeyse her zaman büyüleyici demektir.",
+   "İki anlamı encantar, yani büyülemek birleştirir: büyüleyici insan seni, yılan oynatıcısı yılanı büyüler."
+  ],
+  "important": [
+   "Tanışırken encantado ya da encantada de, „encantador” deme.",
+   "Masaldaki büyücü ya da sirkteki sihirbaz genellikle el mago sözüyle söylenir, el encantador ile değil."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "encantador",
+      "el encantador de serpientes"
+     ],
+     "purple": [
+      "büyüleyici",
+      "yılan oynatıcısıdır"
+     ]
+    },
+    {
+     "blue": [
+      "un pueblo encantador"
+     ],
+     "purple": [
+      "büyüleyici"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "encantadora",
+      "encantadores",
+      "encantadoras"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "encantadores"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "büyüleyici"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encantador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "büyüleyici"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encantador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Yılan oynatıcısı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encantadora"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Büyüleyici"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encantador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "yılan oynatıcısı"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "encantado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hayran",
+       "memnun oldum"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mago"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "büyücü",
+       "sihirbaz"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "amable"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nazik"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de serpientes"
+     ],
+     "purple": [
+      "yılan oynatıcısı",
+      "büyüleyici"
+     ]
+    },
+    {
+     "blue": [
+      "encantar"
+     ],
+     "purple": [
+      "büyüleyici",
+      "yılan oynatıcısı"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "encantado",
+      "encantada"
+     ]
+    },
+    {
+     "blue": [
+      "el mago",
+      "el encantador"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2362",
+  "level": "B1",
+  "es": "desplumar",
+  "type": "POLY",
+  "translation": "Yolmak (kuş) • Soyup soğana çevirmek",
+  "forms": [
+   "desplumar",
+   "desplumaron",
+   "despluma",
+   "desplumado"
+  ],
+  "explanation": [
+   "Temel anlam: desplumar bir kuşun tüylerini yolmaktır; konuşma dilinde ise birini soyup soğana çevirmek, yani parasız bırakmaktır.",
+   "Sözcüğün içinde la pluma (tüy) vardır, des- ise onun çıkarıldığını gösterir.",
+   "Mecaz anlamda para oyunda, dolandırarak ya da çok yüksek bir fiyat isteyerek alınabilir."
+  ],
+  "examples": [
+   {
+    "es": "Mi abuela despluma el pollo en el patio.",
+    "lv": "Büyükannem avluda tavuğu yoluyor."
+   },
+   {
+    "es": "Lo desplumaron jugando al póquer.",
+    "lv": "Pokerde onu soyup soğana çevirdiler."
+   },
+   {
+    "es": "Antes de asar el pato hay que desplumarlo.",
+    "lv": "Ördeği kızartmadan önce yolmak gerekir."
+   },
+   {
+    "es": "Unos falsos agentes desplumaron a los turistas.",
+    "lv": "Sahte polisler turistleri soyup soğana çevirdi."
+   },
+   {
+    "es": "El ganso ya está desplumado.",
+    "lv": "Kaz yolunmuş bile."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "pelar",
+    "meaning": "soymak (kabuk)",
+    "example": "Pela las patatas, por favor. – Patatesleri soy lütfen."
+   },
+   {
+    "word": "robar",
+    "meaning": "çalmak; soymak",
+    "example": "Le robaron en el metro. – Onu metroda soydular."
+   },
+   {
+    "word": "estafar",
+    "meaning": "dolandırmak",
+    "example": "Ese hombre estafó a muchos clientes. – O adam birçok müşteriyi dolandırdı."
+   }
+  ],
+  "tip": [
+   "Nesne bir kuşsa yolmak, bir insansa soyup soğana çevirmek demektir.",
+   "Bu imgeyi hatırla: parasız kalan insan, tüysüz kalan bir kuş gibidir."
+  ],
+  "important": [
+   "Mecaz anlam konuşma dilindedir. Polise hırsızlığı bildirirken me han robado denir.",
+   "Çiçek toplamak coger flores diye söylenir, desplumar ile değil."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "desplumar"
+     ],
+     "purple": [
+      "yolmaktır",
+      "soyup soğana çevirmek"
+     ]
+    },
+    {
+     "blue": [
+      "la pluma",
+      "des-"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "despluma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "yoluyor"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desplumaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "soyup soğana çevirdiler"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desplumarlo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "yolmak"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desplumaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "soyup soğana çevirdi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desplumado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "yolunmuş"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "pelar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "soymak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "robar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "çalmak",
+       "soymak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estafar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dolandırmak"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "yolmak",
+      "soyup soğana çevirmek"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "me han robado"
+     ]
+    },
+    {
+     "blue": [
+      "coger flores",
+      "desplumar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2414",
+  "level": "B1",
+  "es": "la espuma",
+  "type": "POLY",
+  "translation": "Köpük • Sünger (yatak, minder)",
+  "forms": [
+   "espuma"
+  ],
+  "explanation": [
+   "Temel anlam: espuma sabunun, biranın, kahvenin ya da deniz dalgalarının üstündeki köpüktür; yataklarda ve yastıklarda ise süngerdir.",
+   "Tıraş köpüğü la espuma de afeitar, süt köpüğü ise la espuma de leche diye söylenir.",
+   "Sünger anlamını genellikle eşyadan tanırsın: un colchón de espuma, una almohada de espuma."
+  ],
+  "examples": [
+   {
+    "es": "Me gusta la cerveza con espuma.",
+    "lv": "Köpüklü birayı severim."
+   },
+   {
+    "es": "Compramos un colchón de espuma.",
+    "lv": "Sünger bir yatak aldık."
+   },
+   {
+    "es": "Este jabón hace mucha espuma.",
+    "lv": "Bu sabun çok köpürüyor."
+   },
+   {
+    "es": "Las olas dejan espuma en la arena.",
+    "lv": "Dalgalar kumda köpük bırakıyor."
+   },
+   {
+    "es": "Los cojines del sofá son de espuma.",
+    "lv": "Kanepenin minderleri süngerden."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el jabón",
+    "meaning": "sabun",
+    "example": "No hay jabón en el baño. – Banyoda sabun yok."
+   },
+   {
+    "word": "la esponja",
+    "meaning": "sünger (temizlik)",
+    "example": "Limpia la mesa con una esponja. – Masayı bir süngerle temizle."
+   },
+   {
+    "word": "la burbuja",
+    "meaning": "kabarcık, baloncuk",
+    "example": "La niña hace burbujas de jabón. – Kız sabun baloncukları yapıyor."
+   }
+  ],
+  "tip": [
+   "Sıvının üstünde köpük, yumuşak mobilyada sünger demektir.",
+   "Crecer como la espuma çok hızlı büyümek demektir: El negocio crece como la espuma."
+  ],
+  "important": [
+   "Sözcük genellikle tekildir: la espuma. Temizlikte kullanılan sünger ise la esponja sözüyle söylenir.",
+   "Malzeme olarak süngere la gomaespuma da denir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "espuma"
+     ],
+     "purple": [
+      "köpüktür",
+      "süngerdir"
+     ]
+    },
+    {
+     "blue": [
+      "la espuma de afeitar",
+      "la espuma de leche"
+     ],
+     "purple": [
+      "köpüğü"
+     ]
+    },
+    {
+     "blue": [
+      "un colchón de espuma",
+      "una almohada de espuma"
+     ],
+     "purple": [
+      "Sünger"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "espuma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Köpüklü"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espuma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sünger"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espuma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "köpürüyor"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espuma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "köpük"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espuma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "süngerden"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el jabón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sabun"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la esponja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sünger"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la burbuja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kabarcık",
+       "baloncuk"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "köpük",
+      "sünger"
+     ]
+    },
+    {
+     "blue": [
+      "Crecer como la espuma",
+      "El negocio crece como la espuma."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la espuma",
+      "la esponja"
+     ]
+    },
+    {
+     "blue": [
+      "la gomaespuma"
+     ],
+     "purple": [
+      "süngere"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2460",
+  "level": "B1",
+  "es": "arrastrar",
+  "type": "POLY",
+  "translation": "Sürüklemek • Alıp götürmek • Sürünmek",
+  "forms": [
+   "arrastrar",
+   "arrastra",
+   "arrastró",
+   "arrastrarse",
+   "arrastramos"
+  ],
+  "explanation": [
+   "Temel anlam: arrastrar ağır bir şeyi yerde sürüklemektir; su ya da rüzgâr için ise alıp götürmek demektir.",
+   "Se ile anlam değişir: arrastrarse yerde sürünmek demektir.",
+   "Bilgisayarda arrastrar fareyle sürüklemektir: arrastrar y soltar — sürükleyip bırakmak."
+  ],
+  "examples": [
+   {
+    "es": "Arrastramos el sofá hasta la ventana.",
+    "lv": "Kanepeyi pencereye kadar sürükledik."
+   },
+   {
+    "es": "El río arrastró un árbol.",
+    "lv": "Nehir bir ağacı alıp götürdü."
+   },
+   {
+    "es": "El soldado se arrastra por el suelo.",
+    "lv": "Asker yerde sürünüyor."
+   },
+   {
+    "es": "No arrastres la silla, haces ruido.",
+    "lv": "Sandalyeyi sürükleme, gürültü yapıyorsun."
+   },
+   {
+    "es": "Puedes arrastrar la foto a esta carpeta.",
+    "lv": "Fotoğrafı bu klasöre sürükleyebilirsin."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tirar",
+    "meaning": "çekmek; atmak",
+    "example": "Tira de la cuerda. – İpi çek."
+   },
+   {
+    "word": "empujar",
+    "meaning": "itmek",
+    "example": "Empuja la puerta. – Kapıyı it."
+   },
+   {
+    "word": "llevar",
+    "meaning": "götürmek, taşımak",
+    "example": "Llevo la maleta a mi cuarto. – Valizi odama götürüyorum."
+   }
+  ],
+  "tip": [
+   "Bir insan ağır bir şeyi hareket ettiriyorsa sürüklemek, río, viento ya da ola varsa alıp götürmek, se varsa sürünmek demektir.",
+   "Uzun süredir çözülmeden taşınan sorunlar için arrastrar problemas denir."
+  ],
+  "important": [
+   "Arrastrar o şeyin yere değdiğini anlatır. Kaldırıp taşıyorsan llevar de.",
+   "Kapılardaki „Çekiniz” yazısı Tirar sözüdür, Arrastrar değil."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "arrastrar"
+     ],
+     "purple": [
+      "sürüklemektir",
+      "alıp götürmek"
+     ]
+    },
+    {
+     "blue": [
+      "Se",
+      "arrastrarse"
+     ],
+     "purple": [
+      "sürünmek"
+     ]
+    },
+    {
+     "blue": [
+      "arrastrar",
+      "arrastrar y soltar"
+     ],
+     "purple": [
+      "sürüklemektir",
+      "sürükleyip"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Arrastramos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sürükledik"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arrastró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "alıp götürdü"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arrastra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sürünüyor"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arrastres"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sürükleme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arrastrar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sürükleyebilirsin"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tirar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "çekmek",
+       "atmak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "empujar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "itmek"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "llevar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "götürmek",
+       "taşımak"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "río",
+      "viento",
+      "ola",
+      "se"
+     ],
+     "purple": [
+      "sürüklemek",
+      "alıp götürmek",
+      "sürünmek"
+     ]
+    },
+    {
+     "blue": [
+      "arrastrar problemas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Arrastrar",
+      "llevar"
+     ]
+    },
+    {
+     "blue": [
+      "Tirar",
+      "Arrastrar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2474",
+  "level": "B1",
+  "es": "escurrirse",
+  "type": "POLY",
+  "translation": "Elden kaymak • Süzülmek • Sıvışmak",
+  "forms": [
+   "escurrirse",
+   "escurrió",
+   "escurre",
+   "escurra"
+  ],
+  "explanation": [
+   "Temel anlam: escurrirse elden kaymak ya da kaygan bir yerde kaymak demektir.",
+   "Bulaşık, çamaşır ve sebze için süzülmek demektir: su yavaş yavaş akıp gider.",
+   "İnsan için fark edilmeden sıvışmak demektir: escurrirse entre la gente."
+  ],
+  "examples": [
+   {
+    "es": "El jabón se me escurrió de las manos.",
+    "lv": "Sabun elimden kaydı."
+   },
+   {
+    "es": "Deja que la lechuga se escurra bien.",
+    "lv": "Marulun iyice süzülmesini bekle."
+   },
+   {
+    "es": "El ladrón se escurrió entre la gente.",
+    "lv": "Hırsız kalabalığın arasından sıvıştı."
+   },
+   {
+    "es": "Mi tía se escurrió en el suelo mojado.",
+    "lv": "Teyzem ıslak zeminde kaydı."
+   },
+   {
+    "es": "La ropa se escurre en el balcón.",
+    "lv": "Çamaşırlar balkonda süzülüyor."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "resbalar",
+    "meaning": "kaymak",
+    "example": "Cuidado, no resbales en el hielo. – Dikkat et, buzda kayma."
+   },
+   {
+    "word": "caerse",
+    "meaning": "düşmek",
+    "example": "El niño se cayó de la bici. – Çocuk bisikletten düştü."
+   },
+   {
+    "word": "secar",
+    "meaning": "kurutmak; kurulamak",
+    "example": "Seca los platos con el paño. – Tabakları bezle kurula."
+   }
+  ],
+  "tip": [
+   "De las manos varsa elden kaymak, ıslak bir şeyden söz ediliyorsa süzülmek, kalabalıktaki bir insandan söz ediliyorsa sıvışmak demektir.",
+   "Escurrir el bulto işten ya da sorumluluktan kaçmak demektir."
+  ],
+  "important": [
+   "Se olmadan eylemi bir insan yapar: escurrir la ropa çamaşırı sıkmak, escurrir la pasta makarnanın suyunu süzmektir.",
+   "„Elimden kaydı” İspanyolcada se me escurrió diye söylenir: hem se hem de me gerekir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "escurrirse"
+     ],
+     "purple": [
+      "elden kaymak"
+     ]
+    },
+    {
+     "purple": [
+      "süzülmek"
+     ]
+    },
+    {
+     "blue": [
+      "escurrirse entre la gente"
+     ],
+     "purple": [
+      "sıvışmak"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "escurrió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "elimden kaydı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escurra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "süzülmesini"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escurrió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sıvıştı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escurrió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kaydı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escurre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "süzülüyor"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "resbalar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kaymak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "caerse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "düşmek"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "secar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kurutmak",
+       "kurulamak"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "De las manos"
+     ],
+     "purple": [
+      "elden kaymak",
+      "süzülmek",
+      "sıvışmak"
+     ]
+    },
+    {
+     "blue": [
+      "Escurrir el bulto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Se",
+      "escurrir la ropa",
+      "escurrir la pasta"
+     ]
+    },
+    {
+     "blue": [
+      "se me escurrió",
+      "se",
+      "me"
+     ],
+     "purple": [
+      "Elimden kaydı"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2536",
+  "level": "B1",
+  "es": "el tirador",
+  "type": "POLY",
+  "translation": "Kulp • Atıcı",
+  "forms": [
+   "tirador",
+   "tiradores",
+   "tiradora"
+  ],
+  "explanation": [
+   "Temel anlam: tirador çekmecenin ya da dolabın çekilen kulpudur; ateş eden kişi, yani atıcı da böyle söylenir.",
+   "İki anlam da tirar fiilinden gelir; bu fiil hem çekmek hem de ateş etmek demektir.",
+   "Kadın atıcı la tiradora diye söylenir, kulp ise her zaman el tirador biçimindedir."
+  ],
+  "examples": [
+   {
+    "es": "Se ha roto el tirador del cajón.",
+    "lv": "Çekmecenin kulpu kırıldı."
+   },
+   {
+    "es": "El tirador ganó una medalla de oro.",
+    "lv": "Atıcı altın madalya kazandı."
+   },
+   {
+    "es": "Los tiradores del armario son de metal.",
+    "lv": "Dolabın kulpları metalden."
+   },
+   {
+    "es": "La tiradora apunta con calma.",
+    "lv": "Kadın atıcı sakince nişan alıyor."
+   },
+   {
+    "es": "La policía no encontró al tirador.",
+    "lv": "Polis ateş edeni bulamadı."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el pomo",
+    "meaning": "topuz (kapı)",
+    "example": "El pomo de la puerta está frío. – Kapının topuzu soğuk."
+   },
+   {
+    "word": "el mango",
+    "meaning": "sap",
+    "example": "El mango de la sartén quema. – Tavanın sapı yakıyor."
+   },
+   {
+    "word": "el disparo",
+    "meaning": "silah atışı",
+    "example": "Oímos un disparo. – Bir silah sesi duyduk."
+   }
+  ],
+  "tip": [
+   "Mobilyayla (cajón, armario) kulp; spor, silah ve polisle atıcı demektir.",
+   "Futbolda un buen tirador iyi vuruş yapan oyuncudur: tirador de penaltis."
+  ],
+  "important": [
+   "Bastırılan kapı kolu genellikle la manilla ya da el picaporte, tavanın sapı ise el mango sözüyle söylenir.",
+   "El tirador ile el tirachinas sözlerini karıştırma: bu, çocukların taş attığı sapandır."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tirador"
+     ],
+     "purple": [
+      "kulpudur",
+      "atıcı"
+     ]
+    },
+    {
+     "blue": [
+      "tirar"
+     ]
+    },
+    {
+     "blue": [
+      "la tiradora",
+      "el tirador"
+     ],
+     "purple": [
+      "atıcı",
+      "kulp"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tirador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kulpu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tirador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Atıcı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiradores"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kulpları"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiradora"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atıcı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tirador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ateş edeni"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el pomo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "topuz"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mango"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sap"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el disparo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "silah atışı"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cajón",
+      "armario"
+     ],
+     "purple": [
+      "kulp",
+      "atıcı"
+     ]
+    },
+    {
+     "blue": [
+      "un buen tirador",
+      "tirador de penaltis"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la manilla",
+      "el picaporte",
+      "el mango"
+     ]
+    },
+    {
+     "blue": [
+      "El tirador",
+      "el tirachinas"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2543",
+  "level": "B1",
+  "es": "el embarazo",
+  "type": "POLY",
+  "translation": "Hamilelik • Mahcubiyet",
+  "forms": [
+   "embarazo"
+  ],
+  "explanation": [
+   "Temel anlam: embarazo neredeyse her zaman hamileliktir. Kitaplarda mahcubiyet, yani sıkılma duygusu da olabilir.",
+   "Hamilelikten mes, semana, médico sözleriyle söz edilir: el tercer mes de embarazo.",
+   "Mahcubiyet anlamını con, sin ya da causar ile tanırsın: hablar sin embarazo — mahcubiyet duymadan konuşmak."
+  ],
+  "examples": [
+   {
+    "es": "El embarazo dura nueve meses.",
+    "lv": "Hamilelik dokuz ay sürer."
+   },
+   {
+    "es": "Su pregunta me causó cierto embarazo.",
+    "lv": "Sorusu bende biraz mahcubiyet yarattı."
+   },
+   {
+    "es": "Está en el sexto mes de embarazo.",
+    "lv": "Hamileliğinin altıncı ayında."
+   },
+   {
+    "es": "Durante el embarazo no bebió alcohol.",
+    "lv": "Hamilelik sırasında alkol içmedi."
+   },
+   {
+    "es": "Habló de su problema sin embarazo.",
+    "lv": "Sorunundan mahcubiyet duymadan söz etti."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "embarazada",
+    "meaning": "hamile",
+    "example": "Mi prima está embarazada. – Kuzenim hamile."
+   },
+   {
+    "word": "la vergüenza",
+    "meaning": "utanç",
+    "example": "Me da vergüenza cantar. – Şarkı söylemeye utanıyorum."
+   },
+   {
+    "word": "el parto",
+    "meaning": "doğum",
+    "example": "El parto fue rápido. – Doğum hızlı oldu."
+   }
+  ],
+  "tip": [
+   "Konuşmalarda hamileliği, bebekten söz etmeyen eski ya da edebî bir metinde mahcubiyeti düşün.",
+   "Embarazoso sıfatı bugün de „utandırıcı, can sıkıcı” demektir: una situación embarazosa."
+  ],
+  "important": [
+   "Estoy embarazada „hamileyim” demektir, „mahcubum” değil.",
+   "Günlük dilde mahcubiyet ve utanç için la vergüenza de: ¡Qué vergüenza!"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "embarazo"
+     ],
+     "purple": [
+      "hamileliktir",
+      "mahcubiyet"
+     ]
+    },
+    {
+     "blue": [
+      "mes",
+      "semana",
+      "médico",
+      "el tercer mes de embarazo"
+     ],
+     "purple": [
+      "Hamilelikten"
+     ]
+    },
+    {
+     "blue": [
+      "con",
+      "sin",
+      "causar",
+      "hablar sin embarazo"
+     ],
+     "purple": [
+      "Mahcubiyet",
+      "mahcubiyet"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "embarazo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Hamilelik"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "embarazo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mahcubiyet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "embarazo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Hamileliğinin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "embarazo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Hamilelik"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "embarazo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mahcubiyet"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "embarazada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hamile"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vergüenza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "utanç"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el parto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "doğum"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "hamileliği",
+      "mahcubiyeti"
+     ]
+    },
+    {
+     "blue": [
+      "Embarazoso",
+      "una situación embarazosa"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estoy embarazada"
+     ]
+    },
+    {
+     "blue": [
+      "la vergüenza",
+      "¡Qué vergüenza!"
+     ],
+     "purple": [
+      "mahcubiyet"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2567",
+  "level": "B1",
+  "es": "bochornoso",
+  "type": "POLY",
+  "translation": "Bunaltıcı • Utanç verici",
+  "forms": [
+   "bochornoso",
+   "bochornosa"
+  ],
+  "explanation": [
+   "Temel anlam: bochornoso hava için bunaltıcı, yani sıcak, nemli ve rüzgârsız demektir; bir davranış ya da olay için ise utanç verici demektir.",
+   "Hava día, tarde, calor sözleriyle anlatılır: una tarde bochornosa.",
+   "Olay espectáculo, situación, error sözleriyle anlatılır: un espectáculo bochornoso."
+  ],
+  "examples": [
+   {
+    "es": "Hoy hace un calor bochornoso.",
+    "lv": "Bugün bunaltıcı bir sıcak var."
+   },
+   {
+    "es": "El partido terminó con una pelea bochornosa.",
+    "lv": "Maç utanç verici bir kavgayla bitti."
+   },
+   {
+    "es": "Era una noche bochornosa y nadie podía dormir.",
+    "lv": "Bunaltıcı bir geceydi ve kimse uyuyamıyordu."
+   },
+   {
+    "es": "Es bochornoso gritar así a un camarero.",
+    "lv": "Bir garsona böyle bağırmak utanç verici."
+   },
+   {
+    "es": "Después de un día bochornoso llegó la tormenta.",
+    "lv": "Bunaltıcı bir günden sonra fırtına geldi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "caluroso",
+    "meaning": "sıcak (hava)",
+    "example": "Julio es un mes muy caluroso. – Temmuz çok sıcak bir aydır."
+   },
+   {
+    "word": "fresco",
+    "meaning": "serin; taze",
+    "example": "Por la noche hace fresco. – Geceleri hava serin olur."
+   },
+   {
+    "word": "vergonzoso",
+    "meaning": "utanç verici; utangaç",
+    "example": "Mi hijo es muy vergonzoso. – Oğlum çok utangaçtır."
+   }
+  ],
+  "tip": [
+   "Hava için bunaltıcı, insanların davranışı için utanç verici demektir.",
+   "İki anlamı sıcaklık birleştirir: hem sıcaktan hem de utançtan yüz kızarır."
+  ],
+  "important": [
+   "El bochorno ismi de iki anlamlıdır: ¡Qué bochorno! hem „ne bunaltıcı sıcak!” hem de „ne ayıp!” olabilir.",
+   "Kuru sıcak bochornoso değildir: nem ve havasızlık da gerekir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "bochornoso"
+     ],
+     "purple": [
+      "bunaltıcı",
+      "utanç verici"
+     ]
+    },
+    {
+     "blue": [
+      "día",
+      "tarde",
+      "calor",
+      "una tarde bochornosa"
+     ]
+    },
+    {
+     "blue": [
+      "espectáculo",
+      "situación",
+      "error",
+      "un espectáculo bochornoso"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "bochornoso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bunaltıcı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bochornosa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "utanç verici"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bochornosa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Bunaltıcı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bochornoso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "utanç verici"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bochornoso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Bunaltıcı"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "caluroso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sıcak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "fresco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "serin",
+       "taze"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vergonzoso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "utanç verici",
+       "utangaç"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "bunaltıcı",
+      "utanç verici"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "El bochorno",
+      "¡Qué bochorno!"
+     ]
+    },
+    {
+     "blue": [
+      "bochornoso"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2607",
+  "level": "B1",
+  "es": "suspirar",
+  "type": "POLY",
+  "translation": "İç çekmek • Hasretini çekmek",
+  "forms": [
+   "suspirar",
+   "suspira",
+   "suspiró",
+   "suspiran"
+  ],
+  "explanation": [
+   "Temel anlam: suspirar iç çekmek demektir; por ile ise birinin ya da bir şeyin hasretini çekmektir.",
+   "Yorgunluktan, üzüntüden ya da rahatlamadan iç çekilebilir: suspirar de alivio.",
+   "Suspirar por sonrasında çok istenen şey gelir: suspira por un coche nuevo."
+  ],
+  "examples": [
+   {
+    "es": "La profesora suspiró y cerró el libro.",
+    "lv": "Öğretmen iç çekti ve kitabı kapattı."
+   },
+   {
+    "es": "Mi hermano suspira por su vecina.",
+    "lv": "Erkek kardeşim komşu kızın hasretini çekiyor."
+   },
+   {
+    "es": "¿Por qué suspiras? ¿Estás cansado?",
+    "lv": "Neden iç çekiyorsun? Yorgun musun?"
+   },
+   {
+    "es": "Los aficionados suspiran por una victoria.",
+    "lv": "Taraftarlar bir galibiyetin hasretini çekiyor."
+   },
+   {
+    "es": "Al ver la nota, suspiró de alivio.",
+    "lv": "Notu görünce rahatlayarak iç çekti."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "respirar",
+    "meaning": "nefes almak",
+    "example": "Respira por la nariz. – Burnundan nefes al."
+   },
+   {
+    "word": "el suspiro",
+    "meaning": "iç çekiş",
+    "example": "Dio un suspiro muy largo. – Uzun uzun iç çekti."
+   },
+   {
+    "word": "echar de menos",
+    "meaning": "özlemek",
+    "example": "Echo de menos a mis amigos. – Arkadaşlarımı özlüyorum."
+   }
+  ],
+  "tip": [
+   "Sözcükten sonra por olup olmadığına bak: varsa genellikle hasretini çekmek, yoksa iç çekmek demektir.",
+   "Pencereden bakıp iç çeken bir âşık düşün: iki anlam böyle birleşir."
+  ],
+  "important": [
+   "„Seni özlüyorum” günlük dilde te echo de menos diye söylenir, „suspiro por ti” diye değil.",
+   "¿Por qué suspiras? sorusunda por „neden” sözünün parçasıdır, bu yüzden anlam iç çekmektir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "suspirar",
+      "por"
+     ],
+     "purple": [
+      "iç çekmek",
+      "hasretini çekmektir"
+     ]
+    },
+    {
+     "blue": [
+      "suspirar de alivio"
+     ],
+     "purple": [
+      "iç çekilebilir"
+     ]
+    },
+    {
+     "blue": [
+      "Suspirar por",
+      "suspira por un coche nuevo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "suspiró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iç çekti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suspira"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hasretini çekiyor"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suspiras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iç çekiyorsun"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suspiran"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hasretini çekiyor"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suspiró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iç çekti"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "respirar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nefes almak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el suspiro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iç çekiş"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "echar de menos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "özlemek"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "por"
+     ],
+     "purple": [
+      "hasretini çekmek",
+      "iç çekmek"
+     ]
+    },
+    {
+     "purple": [
+      "iç çeken"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "te echo de menos"
+     ]
+    },
+    {
+     "blue": [
+      "¿Por qué suspiras?",
+      "por"
+     ],
+     "purple": [
+      "iç çekmektir"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2682",
+  "level": "B1",
+  "es": "el/la especialista",
+  "type": "POLY",
+  "translation": "Uzman • Dublör",
+  "forms": [
+   "especialista",
+   "especialistas"
+  ],
+  "explanation": [
+   "Temel anlam: especialista bir alanda uzmandır, çoğu zaman da uzman doktordur; sinemada ise dublördür.",
+   "Erkek ve kadın için biçim aynıdır, yalnızca artikel değişir: el especialista, la especialista.",
+   "Alan en ile söylenir: especialista en historia — tarih uzmanı."
+  ],
+  "examples": [
+   {
+    "es": "Mi tía es especialista en arte moderno.",
+    "lv": "Teyzem modern sanat uzmanıdır."
+   },
+   {
+    "es": "El especialista saltó del coche en marcha.",
+    "lv": "Dublör hareket hâlindeki arabadan atladı."
+   },
+   {
+    "es": "El médico me envió a un especialista.",
+    "lv": "Doktor beni bir uzmana gönderdi."
+   },
+   {
+    "es": "En esta escena no sale el actor, sino una especialista.",
+    "lv": "Bu sahnede oyuncu değil, bir dublör görünüyor."
+   },
+   {
+    "es": "Los especialistas de cine entrenan todos los días.",
+    "lv": "Sinema dublörleri her gün antrenman yapar."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el experto",
+    "meaning": "eksper, bilirkişi",
+    "example": "Pregunta a un experto. – Bir bilirkişiye sor."
+   },
+   {
+    "word": "el médico de cabecera",
+    "meaning": "aile hekimi",
+    "example": "Mi médico de cabecera es muy amable. – Aile hekimim çok nazik."
+   },
+   {
+    "word": "el actor",
+    "meaning": "oyuncu",
+    "example": "El actor habla con el director. – Oyuncu yönetmenle konuşuyor."
+   }
+  ],
+  "tip": [
+   "Cümlede película, escena ya da saltar varsa dublör olabilir, başka yerlerde uzman demektir.",
+   "Pedir cita con el especialista uzman doktordan randevu almak demektir."
+  ],
+  "important": [
+   "„El especialisto” deme: erkek için de el especialista denir.",
+   "„Özel” sıfatı especial ile söylenir: un día especial — özel bir gün."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "especialista"
+     ],
+     "purple": [
+      "uzmandır",
+      "uzman",
+      "dublördür"
+     ]
+    },
+    {
+     "blue": [
+      "el especialista",
+      "la especialista"
+     ]
+    },
+    {
+     "blue": [
+      "en",
+      "especialista en historia"
+     ],
+     "purple": [
+      "uzmanı"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "especialista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uzmanıdır"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "especialista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Dublör"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "especialista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uzmana"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "especialista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dublör"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "especialistas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dublörleri"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el experto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "eksper",
+       "bilirkişi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el médico de cabecera"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aile hekimi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el actor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "oyuncu"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "película",
+      "escena",
+      "saltar"
+     ],
+     "purple": [
+      "dublör",
+      "uzman"
+     ]
+    },
+    {
+     "blue": [
+      "Pedir cita con el especialista"
+     ],
+     "purple": [
+      "uzman"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el especialista"
+     ]
+    },
+    {
+     "blue": [
+      "especial",
+      "un día especial"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2697",
+  "level": "B1",
+  "es": "brotar",
+  "type": "POLY",
+  "translation": "Filizlenmek • Fışkırmak",
+  "forms": [
+   "brotar",
+   "brota",
+   "brotan",
+   "brotaron"
+  ],
+  "explanation": [
+   "Temel anlam: brotar bitkiler için filizlenmek ya da yaprak açmak demektir; su, gözyaşı ve kan için ise fışkırmaktır.",
+   "Bir şeyin nereden çıktığı de ile söylenir: el agua brota de la roca.",
+   "İki anlamda da bir şey birden dışarı çıkar: topraktan filiz, kayadan su."
+  ],
+  "examples": [
+   {
+    "es": "Las semillas brotan en primavera.",
+    "lv": "Tohumlar ilkbaharda filizlenir."
+   },
+   {
+    "es": "El agua brota de la roca.",
+    "lv": "Su kayadan fışkırıyor."
+   },
+   {
+    "es": "Las primeras hojas ya brotaron.",
+    "lv": "İlk yapraklar filizlendi bile."
+   },
+   {
+    "es": "Le brotaron lágrimas de los ojos.",
+    "lv": "Gözlerinden yaşlar fışkırdı."
+   },
+   {
+    "es": "De la herida brotaba sangre.",
+    "lv": "Yaradan kan fışkırıyordu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "crecer",
+    "meaning": "büyümek",
+    "example": "Esta planta crece despacio. – Bu bitki yavaş büyüyor."
+   },
+   {
+    "word": "florecer",
+    "meaning": "çiçek açmak",
+    "example": "Los almendros florecen en febrero. – Badem ağaçları şubatta çiçek açar."
+   },
+   {
+    "word": "salir",
+    "meaning": "çıkmak",
+    "example": "No sale agua del grifo. – Musluktan su çıkmıyor."
+   }
+  ],
+  "tip": [
+   "Semilla, hoja ve planta ile filizlenmek, agua, lágrima ve sangre ile fışkırmak demektir.",
+   "El brote ismi filiz demektir, ama hastalık salgını da olabilir: un brote de gripe."
+  ],
+  "important": [
+   "Çiçek açmak florecer fiiliyle söylenir. Brotar en baştır, yani filizin ya da tomurcuğun çıktığı andır.",
+   "Brotar ile broncear fiillerini karıştırma: broncearse bronzlaşmak demektir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "brotar"
+     ],
+     "purple": [
+      "filizlenmek",
+      "fışkırmaktır"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "el agua brota de la roca"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "brotan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "filizlenir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "brota"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fışkırıyor"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "brotaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "filizlendi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "brotaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fışkırdı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "brotaba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fışkırıyordu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "crecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "büyümek"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "florecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "çiçek açmak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "salir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "çıkmak"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Semilla",
+      "hoja",
+      "planta",
+      "agua",
+      "lágrima",
+      "sangre"
+     ],
+     "purple": [
+      "filizlenmek",
+      "fışkırmak"
+     ]
+    },
+    {
+     "blue": [
+      "El brote",
+      "un brote de gripe"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "florecer",
+      "Brotar"
+     ]
+    },
+    {
+     "blue": [
+      "Brotar",
+      "broncear",
+      "broncearse"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2731",
+  "level": "B1",
+  "es": "clavar",
+  "type": "POLY",
+  "translation": "Çakmak • Kazıklamak",
+  "forms": [
+   "clavar",
+   "clavó",
+   "clavaron",
+   "clavado"
+  ],
+  "explanation": [
+   "Temel anlam: clavar sivri bir şeyi, örneğin çiviyi duvara çakmak demektir; konuşma dilinde ise birinden fazla para alıp onu kazıklamaktır.",
+   "Kullanılan alet el martillo (çekiç), çivi ise el clavo sözüyle söylenir.",
+   "Se ile yanlışlıkla kendine batırmak demektir: clavarse una espina — kendine diken batırmak."
+  ],
+  "examples": [
+   {
+    "es": "Mi padre clavó un clavo en la pared.",
+    "lv": "Babam duvara bir çivi çaktı."
+   },
+   {
+    "es": "Nos clavaron veinte euros por dos cafés.",
+    "lv": "İki kahveye yirmi avro alıp bizi kazıkladılar."
+   },
+   {
+    "es": "Me he clavado una aguja en el dedo.",
+    "lv": "Parmağıma iğne batırdım."
+   },
+   {
+    "es": "Tienes que clavar bien la madera.",
+    "lv": "Tahtayı iyice çakman gerekiyor."
+   },
+   {
+    "es": "En ese restaurante te clavan.",
+    "lv": "O restoranda insanı kazıklıyorlar."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el martillo",
+    "meaning": "çekiç",
+    "example": "¿Me pasas el martillo? – Çekici uzatır mısın?"
+   },
+   {
+    "word": "pinchar",
+    "meaning": "batırmak; patlatmak (lastik)",
+    "example": "La rueda está pinchada. – Lastik patlak."
+   },
+   {
+    "word": "cobrar",
+    "meaning": "ücret almak, tahsil etmek",
+    "example": "¿Me cobra, por favor? – Hesabı alır mısınız lütfen?"
+   }
+  ],
+  "tip": [
+   "Cümlede çivi, iğne ya da duvar varsa çakmak ya da batırmak, euros ya da precio varsa kazıklamak demektir.",
+   "Clavar la vista en algo gözünü bir şeye dikmek demektir."
+  ],
+  "important": [
+   "Para için Me clavaron konuşma dilindedir. Nötr olarak me cobraron demasiado de.",
+   "Fiil clavar, çivi ise el clavo sözüyle söylenir. La clave anahtar, şifre ya da çözüm demektir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "clavar"
+     ],
+     "purple": [
+      "çakmak",
+      "kazıklamaktır"
+     ]
+    },
+    {
+     "blue": [
+      "el martillo",
+      "el clavo"
+     ]
+    },
+    {
+     "blue": [
+      "Se",
+      "clavarse una espina"
+     ],
+     "purple": [
+      "batırmak"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "clavó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "çaktı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clavaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kazıkladılar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clavado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "batırdım"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clavar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "çakman"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clavan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kazıklıyorlar"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el martillo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "çekiç"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pinchar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "batırmak",
+       "patlatmak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cobrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ücret almak",
+       "tahsil etmek"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "euros",
+      "precio"
+     ],
+     "purple": [
+      "çakmak",
+      "batırmak",
+      "kazıklamak"
+     ]
+    },
+    {
+     "blue": [
+      "Clavar la vista en algo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Me clavaron",
+      "me cobraron demasiado"
+     ]
+    },
+    {
+     "blue": [
+      "clavar",
+      "el clavo",
+      "La clave"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2732",
+  "level": "B1",
+  "es": "el alfiler",
+  "type": "POLY",
+  "translation": "Toplu iğne • Süs iğnesi",
+  "forms": [
+   "alfiler",
+   "alfileres"
+  ],
+  "explanation": [
+   "Temel anlam: alfiler dikişte kullanılan toplu iğnedir; giysiye takı olarak takılıyorsa süs iğnesidir.",
+   "Toplu iğnenin başı vardır, iplik geçirilecek deliği yoktur.",
+   "Kravat iğnesi el alfiler de corbata diye söylenir."
+  ],
+  "examples": [
+   {
+    "es": "La modista sujeta la tela con alfileres.",
+    "lv": "Terzi kumaşı toplu iğnelerle tutturuyor."
+   },
+   {
+    "es": "Mi abuela lleva un alfiler de oro en el abrigo.",
+    "lv": "Büyükannemin paltosunda altın bir süs iğnesi var."
+   },
+   {
+    "es": "Me he pinchado con un alfiler.",
+    "lv": "Elime toplu iğne battı."
+   },
+   {
+    "es": "Le regalé un alfiler de corbata.",
+    "lv": "Ona bir kravat iğnesi hediye ettim."
+   },
+   {
+    "es": "Se me ha caído un alfiler en la alfombra.",
+    "lv": "Halıya bir toplu iğne düşürdüm."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la aguja",
+    "meaning": "dikiş iğnesi; ibre, akrep, yelkovan",
+    "example": "Necesito aguja e hilo. – İğne ipliğe ihtiyacım var."
+   },
+   {
+    "word": "el broche",
+    "meaning": "broş",
+    "example": "El broche tiene forma de flor. – Broş çiçek biçiminde."
+   },
+   {
+    "word": "el imperdible",
+    "meaning": "çengelli iğne",
+    "example": "Cierra la bolsa con un imperdible. – Poşeti bir çengelli iğneyle kapat."
+   }
+  ],
+  "tip": [
+   "Cümlede tela ya da coser varsa toplu iğne, oro, corbata ya da solapa varsa süs iğnesi demektir.",
+   "No cabe un alfiler bir yerin tıklım tıklım dolu olduğunu, iğne atsan yere düşmeyeceğini anlatır."
+  ],
+  "important": [
+   "İplik geçirilen delikli dikiş iğnesi la aguja sözüyle söylenir, el alfiler ile değil.",
+   "Takı olan iğneye daha çok el broche denir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "alfiler"
+     ],
+     "purple": [
+      "toplu iğnedir",
+      "süs iğnesidir"
+     ]
+    },
+    {
+     "purple": [
+      "Toplu iğnenin"
+     ]
+    },
+    {
+     "blue": [
+      "el alfiler de corbata"
+     ],
+     "purple": [
+      "iğnesi"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "alfileres"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "toplu iğnelerle"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alfiler"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "süs iğnesi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alfiler"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "toplu iğne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alfiler"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iğnesi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alfiler"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "toplu iğne"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la aguja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dikiş iğnesi",
+       "ibre",
+       "akrep",
+       "yelkovan"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el broche"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "broş"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el imperdible"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "çengelli iğne"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tela",
+      "coser",
+      "oro",
+      "corbata",
+      "solapa"
+     ],
+     "purple": [
+      "toplu iğne",
+      "süs iğnesi"
+     ]
+    },
+    {
+     "blue": [
+      "No cabe un alfiler"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la aguja",
+      "el alfiler"
+     ]
+    },
+    {
+     "blue": [
+      "el broche"
+     ],
+     "purple": [
+      "iğneye"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2758",
+  "level": "B1",
+  "es": "el silencio",
+  "type": "POLY",
+  "translation": "Sessizlik • Suskunluk • Es (müzikte)",
+  "forms": [
+   "silencio"
+  ],
+  "explanation": [
+   "Temel anlam: silencio gürültünün olmadığı sessizliktir; birinin konuşmaması, yani suskunluk da böyle söylenir.",
+   "Müzikte un silencio notada yazılan estir.",
+   "Sık sık en silencio (sessizce) ve guardar silencio (suskun kalmak) denir."
+  ],
+  "examples": [
+   {
+    "es": "Me gusta el silencio de la montaña.",
+    "lv": "Dağın sessizliğini seviyorum."
+   },
+   {
+    "es": "Su silencio me preocupa.",
+    "lv": "Onun suskunluğu beni endişelendiriyor."
+   },
+   {
+    "es": "Aquí hay un silencio de dos tiempos.",
+    "lv": "Burada iki vuruşluk bir es var."
+   },
+   {
+    "es": "¡Silencio, por favor! El bebé duerme.",
+    "lv": "Sessizlik lütfen! Bebek uyuyor."
+   },
+   {
+    "es": "Después de años de silencio, contó la verdad.",
+    "lv": "Yıllar süren suskunluktan sonra gerçeği anlattı."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el ruido",
+    "meaning": "gürültü",
+    "example": "Hay mucho ruido en la calle. – Sokakta çok gürültü var."
+   },
+   {
+    "word": "la pausa",
+    "meaning": "ara, mola",
+    "example": "Hacemos una pausa de diez minutos. – On dakika ara veriyoruz."
+   },
+   {
+    "word": "callarse",
+    "meaning": "susmak",
+    "example": "Cállate un momento. – Bir dakika sus."
+   }
+  ],
+  "tip": [
+   "Oda ya da doğa için sessizlik, insan için suskunluk, notalar için es demektir.",
+   "Romper el silencio suskunluğu bozmak demektir."
+  ],
+  "important": [
+   "İşteki ya da konuşmadaki ara la pausa ya da el descanso sözüyle söylenir, el silencio ile değil.",
+   "„Sessiz” sıfatı silencioso ile söylenir: una calle silenciosa."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "silencio"
+     ],
+     "purple": [
+      "sessizliktir",
+      "suskunluk"
+     ]
+    },
+    {
+     "blue": [
+      "un silencio"
+     ],
+     "purple": [
+      "estir"
+     ]
+    },
+    {
+     "blue": [
+      "en silencio",
+      "guardar silencio"
+     ],
+     "purple": [
+      "suskun"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "silencio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sessizliğini"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "silencio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "suskunluğu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "silencio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "es"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Silencio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sessizlik"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "silencio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "suskunluktan"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el ruido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gürültü"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pausa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ara",
+       "mola"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "callarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "susmak"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "sessizlik",
+      "suskunluk",
+      "es"
+     ]
+    },
+    {
+     "blue": [
+      "Romper el silencio"
+     ],
+     "purple": [
+      "suskunluğu"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la pausa",
+      "el descanso",
+      "el silencio"
+     ]
+    },
+    {
+     "blue": [
+      "silencioso",
+      "una calle silenciosa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2858",
+  "level": "B1",
+  "es": "el buzo",
+  "type": "POLY",
+  "translation": "Dalgıç • Tulum",
+  "forms": [
+   "buzo",
+   "buzos"
+  ],
+  "explanation": [
+   "Temel anlam: buzo su altında çalışan ya da yüzen dalgıçtır; bazı yerlerde iş tulumuna da böyle denir.",
+   "Dalgıcı mar, barco ya da agua, tulumu ise ponerse, llevar ya da taller sözlerinden tanırsın.",
+   "İnsan anlamında iki cinsiyet için de uygundur: el buzo, la buzo."
+  ],
+  "examples": [
+   {
+    "es": "El buzo encontró un barco hundido.",
+    "lv": "Dalgıç batık bir gemi buldu."
+   },
+   {
+    "es": "El mecánico lleva un buzo azul.",
+    "lv": "Tamirci mavi bir tulum giyiyor."
+   },
+   {
+    "es": "Dos buzos trabajan en el puerto.",
+    "lv": "Limanda iki dalgıç çalışıyor."
+   },
+   {
+    "es": "Ponte el buzo antes de pintar la pared.",
+    "lv": "Duvarı boyamadan önce tulumu giy."
+   },
+   {
+    "es": "El buzo baja a treinta metros.",
+    "lv": "Dalgıç otuz metreye iniyor."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el mono",
+    "meaning": "iş tulumu; maymun",
+    "example": "El pintor lleva un mono blanco. – Boyacı beyaz bir iş tulumu giyiyor."
+   },
+   {
+    "word": "bucear",
+    "meaning": "dalmak",
+    "example": "Quiero aprender a bucear. – Dalmayı öğrenmek istiyorum."
+   },
+   {
+    "word": "el nadador",
+    "meaning": "yüzücü",
+    "example": "El nadador ganó la carrera. – Yüzücü yarışı kazandı."
+   }
+  ],
+  "tip": [
+   "Buzo bir şey yapıyorsa bir insandır, yani dalgıçtır; giyiliyorsa tulumdur.",
+   "Aklında tut: dalgıcın da özel bir giysisi vardır, iki anlam böyle kolayca bağlanır."
+  ],
+  "important": [
+   "İspanya’nın büyük bölümünde iş tulumuna el mono denir. El buzo yalnızca bazı bölgelerde kullanılır.",
+   "Boş zamanlarında dalan kişiye genellikle el buceador denir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "buzo"
+     ],
+     "purple": [
+      "dalgıçtır",
+      "tulumuna"
+     ]
+    },
+    {
+     "blue": [
+      "mar",
+      "barco",
+      "agua",
+      "ponerse",
+      "llevar",
+      "taller"
+     ],
+     "purple": [
+      "Dalgıcı",
+      "tulumu"
+     ]
+    },
+    {
+     "blue": [
+      "el buzo",
+      "la buzo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "buzo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Dalgıç"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "buzo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tulum"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "buzos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dalgıç"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "buzo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tulumu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "buzo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Dalgıç"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el mono"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iş tulumu",
+       "maymun"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "bucear"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dalmak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el nadador"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "yüzücü"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Buzo"
+     ],
+     "purple": [
+      "dalgıçtır",
+      "tulumdur"
+     ]
+    },
+    {
+     "purple": [
+      "dalgıcın"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el mono",
+      "El buzo"
+     ],
+     "purple": [
+      "tulumuna"
+     ]
+    },
+    {
+     "blue": [
+      "el buceador"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2868",
+  "level": "B1",
+  "es": "la participación",
+  "type": "POLY",
+  "translation": "Katılım • Şirket payı • Piyango bileti payı",
+  "forms": [
+   "participación",
+   "participaciones"
+  ],
+  "explanation": [
+   "Temel anlam: participación bir etkinliğe katılımdır; para işlerinde ise sana ait olan bir paydır.",
+   "Şirkette bu bir sermaye payıdır: una participación del diez por ciento.",
+   "İspanya’da Noel’den önce participaciones de lotería satın alınır: bunlar küçük bir tutar karşılığında alınan bilet paylarıdır."
+  ],
+  "examples": [
+   {
+    "es": "Gracias por su participación en el concurso.",
+    "lv": "Yarışmaya katılımınız için teşekkürler."
+   },
+   {
+    "es": "Tiene una participación del veinte por ciento en la empresa.",
+    "lv": "Şirkette yüzde yirmilik bir payı var."
+   },
+   {
+    "es": "He comprado una participación de lotería en el bar.",
+    "lv": "Bardan bir piyango bileti payı aldım."
+   },
+   {
+    "es": "La participación en las elecciones fue baja.",
+    "lv": "Seçimlere katılım düşüktü."
+   },
+   {
+    "es": "El socio vendió sus participaciones.",
+    "lv": "Ortak paylarını sattı."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "participar",
+    "meaning": "katılmak",
+    "example": "Todos quieren participar en el juego. – Herkes oyuna katılmak istiyor."
+   },
+   {
+    "word": "la acción",
+    "meaning": "hisse senedi; eylem",
+    "example": "Las acciones del banco han subido. – Bankanın hisse senetleri yükseldi."
+   },
+   {
+    "word": "el billete",
+    "meaning": "bilet; banknot",
+    "example": "El billete de tren cuesta diez euros. – Tren bileti on avro."
+   }
+  ],
+  "tip": [
+   "Concurso, elecciones ya da debate varsa katılım, yüzde varsa şirket payı, lotería varsa bilet payı demektir.",
+   "Sözcükten sonra genellikle en gelir: participación en el proyecto."
+  ],
+  "important": [
+   "Çoğulda vurgu işareti düşer: la participación, las participaciones.",
+   "Bir pastanın ya da kitabın bölümü la parte sözüyle söylenir, la participación ile değil."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "participación"
+     ],
+     "purple": [
+      "katılımdır",
+      "paydır"
+     ]
+    },
+    {
+     "blue": [
+      "una participación del diez por ciento"
+     ],
+     "purple": [
+      "sermaye payıdır"
+     ]
+    },
+    {
+     "blue": [
+      "participaciones de lotería"
+     ],
+     "purple": [
+      "bilet paylarıdır"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "participación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "katılımınız"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "participación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "payı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "participación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "piyango bileti payı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "participación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "katılım"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "participaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "paylarını"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "participar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "katılmak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la acción"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hisse senedi",
+       "eylem"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el billete"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bilet",
+       "banknot"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Concurso",
+      "elecciones",
+      "debate",
+      "lotería"
+     ],
+     "purple": [
+      "katılım",
+      "şirket payı",
+      "bilet payı"
+     ]
+    },
+    {
+     "blue": [
+      "en",
+      "participación en el proyecto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la participación",
+      "las participaciones"
+     ]
+    },
+    {
+     "blue": [
+      "la parte",
+      "la participación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2896",
+  "level": "B1",
+  "es": "matar",
+  "type": "POLY",
+  "translation": "Öldürmek • Gidermek (açlık, susuzluk) • Vakit öldürmek",
+  "forms": [
+   "matar",
+   "mató",
+   "mata",
+   "matamos"
+  ],
+  "explanation": [
+   "Temel anlam: matar öldürmek demektir; günlük kalıplarda ise açlığı gidermek ya da vakit öldürmek anlamına gelir.",
+   "Gidermek anlamı matar el hambre ve matar la sed, vakit öldürmek anlamı ise matar el tiempo kalıbındadır.",
+   "Fiil düzenlidir: mato, matas, mata."
+  ],
+  "examples": [
+   {
+    "es": "El gato mató un ratón.",
+    "lv": "Kedi bir fare öldürdü."
+   },
+   {
+    "es": "Me comí una manzana para matar el hambre.",
+    "lv": "Açlığımı gidermek için bir elma yedim."
+   },
+   {
+    "es": "Jugamos a las cartas para matar el tiempo.",
+    "lv": "Vakit öldürmek için kâğıt oynuyoruz."
+   },
+   {
+    "es": "El frío mata las plantas.",
+    "lv": "Soğuk bitkileri öldürür."
+   },
+   {
+    "es": "Con un vaso de agua matamos la sed.",
+    "lv": "Bir bardak suyla susuzluğumuzu gideriyoruz."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "morir",
+    "meaning": "ölmek",
+    "example": "Su perro murió el año pasado. – Köpekleri geçen yıl öldü."
+   },
+   {
+    "word": "asesinar",
+    "meaning": "suikastla öldürmek, cinayet işlemek",
+    "example": "Asesinaron al presidente. – Başkan suikastla öldürüldü."
+   },
+   {
+    "word": "perder el tiempo",
+    "meaning": "vakit kaybetmek",
+    "example": "No quiero perder el tiempo. – Vakit kaybetmek istemiyorum."
+   }
+  ],
+  "tip": [
+   "Matar sonrasındaki söze bak: canlı bir varlık varsa öldürmek, hambre ya da sed varsa gidermek, tiempo varsa vakit öldürmek demektir.",
+   "Konuşma dilinde matarse a trabajar bitkin düşene kadar çalışmak demektir."
+  ],
+  "important": [
+   "Matar fiiliyle bir insandan söz ederken a gerekir: mató a un hombre.",
+   "„Onu öldürdüler” genellikle lo han matado diye söylenir. Está muerto ise „o ölü” demektir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "matar"
+     ],
+     "purple": [
+      "öldürmek",
+      "gidermek",
+      "vakit öldürmek"
+     ]
+    },
+    {
+     "blue": [
+      "matar el hambre",
+      "matar la sed",
+      "matar el tiempo"
+     ],
+     "purple": [
+      "Gidermek",
+      "vakit öldürmek"
+     ]
+    },
+    {
+     "blue": [
+      "mato",
+      "matas",
+      "mata"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "mató"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "öldürdü"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "matar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gidermek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "matar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vakit öldürmek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mata"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "öldürür"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "matamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gideriyoruz"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "morir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ölmek"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "asesinar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "suikastla öldürmek",
+       "cinayet işlemek"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "perder el tiempo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vakit kaybetmek"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Matar",
+      "hambre",
+      "sed",
+      "tiempo"
+     ],
+     "purple": [
+      "öldürmek",
+      "gidermek",
+      "vakit öldürmek"
+     ]
+    },
+    {
+     "blue": [
+      "matarse a trabajar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Matar",
+      "a",
+      "mató a un hombre"
+     ]
+    },
+    {
+     "blue": [
+      "lo han matado",
+      "Está muerto"
+     ],
+     "purple": [
+      "öldürdüler"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2935",
+  "level": "B1",
+  "es": "competente",
+  "type": "POLY",
+  "translation": "Yetkin • Yetkili",
+  "forms": [
+   "competente",
+   "competentes"
+  ],
+  "explanation": [
+   "Temel anlam: competente bir insan için yetkin, yani işini iyi bilen demektir; bir kurum için ise karar vermeye yetkili demektir.",
+   "Beceri alanı en ile söylenir: competente en informática.",
+   "Resmî metinlerde sık sık la autoridad competente geçer: o konudan sorumlu olan makam."
+  ],
+  "examples": [
+   {
+    "es": "Nuestra abogada es muy competente.",
+    "lv": "Avukatımız çok yetkindir."
+   },
+   {
+    "es": "Debe hablar con la autoridad competente.",
+    "lv": "Yetkili makamla konuşmanız gerekiyor."
+   },
+   {
+    "es": "Buscamos un cocinero competente.",
+    "lv": "Yetkin bir aşçı arıyoruz."
+   },
+   {
+    "es": "Este juez no es competente en el caso.",
+    "lv": "Bu hâkim bu davada yetkili değil."
+   },
+   {
+    "es": "Los técnicos del taller son competentes.",
+    "lv": "Atölyenin teknisyenleri yetkindir."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "capaz",
+    "meaning": "yapabilecek durumda, yetenekli",
+    "example": "Eres capaz de hacerlo. – Bunu yapabilirsin."
+   },
+   {
+    "word": "responsable",
+    "meaning": "sorumlu",
+    "example": "¿Quién es el responsable del proyecto? – Projenin sorumlusu kim?"
+   },
+   {
+    "word": "inútil",
+    "meaning": "işe yaramaz",
+    "example": "Este mapa viejo es inútil. – Bu eski harita işe yaramaz."
+   }
+  ],
+  "tip": [
+   "Yakınında autoridad, juez ya da tribunal varsa genellikle yetkili, bir meslek varsa yetkin demektir.",
+   "İlk anlamın karşıtı incompetente sözüdür."
+  ],
+  "important": [
+   "Eril ve dişil biçimi aynıdır: un médico competente, una médica competente.",
+   "Competitivo ile karıştırma: o, „rekabet gücü olan” ya da „rekabetçi” demektir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "competente"
+     ],
+     "purple": [
+      "yetkin",
+      "yetkili"
+     ]
+    },
+    {
+     "blue": [
+      "en",
+      "competente en informática"
+     ]
+    },
+    {
+     "blue": [
+      "la autoridad competente"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "competente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "yetkindir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "competente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Yetkili"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "competente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Yetkin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "competente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "yetkili"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "competentes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "yetkindir"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "capaz"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "yapabilecek durumda",
+       "yetenekli"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "responsable"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sorumlu"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "inútil"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "işe yaramaz"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "autoridad",
+      "juez",
+      "tribunal"
+     ],
+     "purple": [
+      "yetkili",
+      "yetkin"
+     ]
+    },
+    {
+     "blue": [
+      "incompetente"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "un médico competente",
+      "una médica competente"
+     ]
+    },
+    {
+     "blue": [
+      "Competitivo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2942",
+  "level": "B1",
+  "es": "la travesía",
+  "type": "POLY",
+  "translation": "Geçiş • Ara sokak",
+  "forms": [
+   "travesía",
+   "travesías"
+  ],
+  "explanation": [
+   "Temel anlam: travesía denizi, çölü ya da dağları aşan bir geçiştir; şehirde ise küçük bir ara sokaktır.",
+   "Deniz yolculuğu için la travesía en barco denir ve ne kadar sürdüğü belirtilir.",
+   "Adreste sözcük sokak adından önce gelir: Travesía del Sol, 5."
+  ],
+  "examples": [
+   {
+    "es": "La travesía en barco dura seis horas.",
+    "lv": "Gemiyle geçiş altı saat sürüyor."
+   },
+   {
+    "es": "La farmacia está en una travesía de la calle Mayor.",
+    "lv": "Eczane, Mayor Caddesi’nin bir ara sokağında."
+   },
+   {
+    "es": "Hicieron la travesía del desierto en camello.",
+    "lv": "Çölden geçişi deveyle yaptılar."
+   },
+   {
+    "es": "Vivimos en una travesía muy tranquila.",
+    "lv": "Çok sakin bir ara sokakta oturuyoruz."
+   },
+   {
+    "es": "La travesía de los Pirineos es dura.",
+    "lv": "Pirenelerden geçiş zordur."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el viaje",
+    "meaning": "yolculuk, seyahat",
+    "example": "El viaje a Roma fue corto. – Roma yolculuğu kısaydı."
+   },
+   {
+    "word": "la calle",
+    "meaning": "sokak, cadde",
+    "example": "Mi calle tiene muchos árboles. – Sokağımda çok ağaç var."
+   },
+   {
+    "word": "atravesar",
+    "meaning": "içinden geçmek, aşmak",
+    "example": "El río atraviesa la ciudad. – Nehir şehrin içinden geçiyor."
+   }
+  ],
+  "tip": [
+   "Barco, mar ya da desierto varsa geçiş, adres ya da calle varsa ara sokak demektir.",
+   "Sözcük a través de (içinden, aracılığıyla) ve atravesar ile akrabadır."
+  ],
+  "important": [
+   "Otelli ve gezili sıradan bir seyahat el viaje sözüyle söylenir, la travesía ile değil.",
+   "í üstündeki vurgu işareti çoğulda da kalır: las travesías."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "travesía"
+     ],
+     "purple": [
+      "geçiştir",
+      "ara sokaktır"
+     ]
+    },
+    {
+     "blue": [
+      "la travesía en barco"
+     ]
+    },
+    {
+     "blue": [
+      "Travesía del Sol, 5"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "travesía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "geçiş"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "travesía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ara sokağında"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "travesía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "geçişi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "travesía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ara sokakta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "travesía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "geçiş"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el viaje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "yolculuk",
+       "seyahat"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la calle"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sokak",
+       "cadde"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "atravesar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "içinden geçmek",
+       "aşmak"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Barco",
+      "mar",
+      "desierto",
+      "calle"
+     ],
+     "purple": [
+      "geçiş",
+      "ara sokak"
+     ]
+    },
+    {
+     "blue": [
+      "a través de",
+      "atravesar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el viaje",
+      "la travesía"
+     ]
+    },
+    {
+     "blue": [
+      "í",
+      "las travesías"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3000",
+  "level": "B1",
+  "es": "insuficiente",
+  "type": "POLY",
+  "translation": "Yetersiz • Zayıf not",
+  "forms": [
+   "insuficiente",
+   "insuficientes"
+  ],
+  "explanation": [
+   "Temel anlam: insuficiente yetersiz, yani gerekenden az demektir; okulda ise un insuficiente zayıf nottur.",
+   "Sıfat olarak cinsiyete göre değişmez: luz insuficiente, tiempo insuficiente.",
+   "Not için sacar un insuficiente, yani zayıf not almak denir."
+  ],
+  "examples": [
+   {
+    "es": "El dinero es insuficiente para el viaje.",
+    "lv": "Para, yolculuk için yetersiz."
+   },
+   {
+    "es": "He sacado un insuficiente en física.",
+    "lv": "Fizikten zayıf not aldım."
+   },
+   {
+    "es": "La luz de esta habitación es insuficiente.",
+    "lv": "Bu odanın ışığı yetersiz."
+   },
+   {
+    "es": "Con cinco insuficientes no puedes pasar de curso.",
+    "lv": "Beş zayıf notla sınıfı geçemezsin."
+   },
+   {
+    "es": "Las camas del hospital son insuficientes.",
+    "lv": "Hastanenin yatakları yetersiz."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "suficiente",
+    "meaning": "yeterli",
+    "example": "Hay comida suficiente para todos. – Herkese yetecek kadar yemek var."
+   },
+   {
+    "word": "suspender",
+    "meaning": "sınavda kalmak; askıya almak",
+    "example": "Voy a suspender el examen. – Sınavda kalacağım."
+   },
+   {
+    "word": "aprobar",
+    "meaning": "sınavı geçmek; onaylamak",
+    "example": "Ella siempre aprueba los exámenes. – O, sınavları her zaman geçer."
+   }
+  ],
+  "tip": [
+   "Sacar ya da bir ders adı varsa zayıf not, başka yerlerde yetersiz demektir.",
+   "In- ön eki Türkçedeki „-siz” gibidir: suficiente — yeterli, insuficiente — yetersiz."
+  ],
+  "important": [
+   "Konuşma dilinde zayıf nota daha çok un suspenso denir.",
+   "„Param yetmiyor” demenin doğal yolu no tengo suficiente dinero cümlesidir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "insuficiente",
+      "un insuficiente"
+     ],
+     "purple": [
+      "yetersiz",
+      "zayıf nottur"
+     ]
+    },
+    {
+     "blue": [
+      "luz insuficiente",
+      "tiempo insuficiente"
+     ]
+    },
+    {
+     "blue": [
+      "sacar un insuficiente"
+     ],
+     "purple": [
+      "zayıf not"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "insuficiente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "yetersiz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "insuficiente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zayıf not"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "insuficiente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "yetersiz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "insuficientes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zayıf notla"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "insuficientes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "yetersiz"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "suficiente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "yeterli"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "suspender"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sınavda kalmak",
+       "askıya almak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aprobar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sınavı geçmek",
+       "onaylamak"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Sacar"
+     ],
+     "purple": [
+      "zayıf not",
+      "yetersiz"
+     ]
+    },
+    {
+     "blue": [
+      "In-",
+      "suficiente",
+      "insuficiente"
+     ],
+     "purple": [
+      "yetersiz"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "un suspenso"
+     ],
+     "purple": [
+      "zayıf nota"
+     ]
+    },
+    {
+     "blue": [
+      "no tengo suficiente dinero"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3004",
+  "level": "B1",
+  "es": "la desgracia",
+  "type": "POLY",
+  "translation": "Felaket • Gözden düşme",
+  "forms": [
+   "desgracia",
+   "desgracias"
+  ],
+  "explanation": [
+   "Temel anlam: desgracia felaket ya da talihsizliktir; caer en desgracia kalıbında ise gözden düşmedir.",
+   "Por desgracia „ne yazık ki” demektir ve sık sık cümlenin başında durur.",
+   "Caer en desgracia gözden düşmek, yani güçlü birinin desteğini kaybetmek demektir."
+  ],
+  "examples": [
+   {
+    "es": "La muerte de su hijo fue una gran desgracia.",
+    "lv": "Oğlunun ölümü büyük bir felaketti."
+   },
+   {
+    "es": "El ministro cayó en desgracia.",
+    "lv": "Bakan gözden düştü."
+   },
+   {
+    "es": "Es una desgracia perder la casa en un incendio.",
+    "lv": "Evini bir yangında kaybetmek bir felakettir."
+   },
+   {
+    "es": "El pintor cayó en desgracia ante el rey.",
+    "lv": "Ressam kralın gözünden düştü."
+   },
+   {
+    "es": "Las desgracias nunca vienen solas.",
+    "lv": "Felaketler hiç tek başına gelmez."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la mala suerte",
+    "meaning": "şanssızlık",
+    "example": "¡Qué mala suerte! Hemos perdido el tren. – Ne şanssızlık! Treni kaçırdık."
+   },
+   {
+    "word": "la suerte",
+    "meaning": "şans",
+    "example": "Tienes mucha suerte. – Çok şanslısın."
+   },
+   {
+    "word": "el accidente",
+    "meaning": "kaza",
+    "example": "El accidente ocurrió anoche. – Kaza dün gece oldu."
+   }
+  ],
+  "tip": [
+   "Yalnızca caer en sonrasında gözden düşme, başka yerlerde felaket demektir.",
+   "Akraba sözcük desgraciado „talihsiz” demektir, ama öfkeyle söylenince hakarettir."
+  ],
+  "important": [
+   "Sözcük „utanç” demek değildir: utanç la vergüenza sözüyle söylenir.",
+   "„Ne yazık ki” por desgracia diye söylenir, „por la desgracia” diye değil."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "desgracia",
+      "caer en desgracia"
+     ],
+     "purple": [
+      "felaket",
+      "gözden düşmedir"
+     ]
+    },
+    {
+     "blue": [
+      "Por desgracia"
+     ]
+    },
+    {
+     "blue": [
+      "Caer en desgracia"
+     ],
+     "purple": [
+      "gözden düşmek"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "desgracia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "felaketti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desgracia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gözden düştü"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desgracia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "felakettir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desgracia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gözünden düştü"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desgracias"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Felaketler"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la mala suerte"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "şanssızlık"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la suerte"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "şans"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el accidente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kaza"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "caer en"
+     ],
+     "purple": [
+      "gözden düşme",
+      "felaket"
+     ]
+    },
+    {
+     "blue": [
+      "desgraciado"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la vergüenza"
+     ]
+    },
+    {
+     "blue": [
+      "por desgracia"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3113",
+  "level": "B1",
+  "es": "atascar",
+  "type": "POLY",
+  "translation": "Tıkamak • Takılıp kalmak",
+  "forms": [
+   "atascar",
+   "atascó",
+   "atascado",
+   "atascarse"
+  ],
+  "explanation": [
+   "Temel anlam: atascar boruyu ya da lavaboyu tıkamak demektir; atascarse ise takılıp kalmak, ilerleyememektir.",
+   "„Takılıp kalmak” anlamında her zaman se ya da estar atascado vardır: el coche se atascó.",
+   "Konuşurken, işte ya da bir soruda da takılıp kalınabilir: me he atascado en esta pregunta."
+  ],
+  "examples": [
+   {
+    "es": "Los pelos han atascado la ducha.",
+    "lv": "Saçlar duşu tıkadı."
+   },
+   {
+    "es": "El coche se atascó en el barro.",
+    "lv": "Araba çamurda takılıp kaldı."
+   },
+   {
+    "es": "No tires papel, vas a atascar el váter.",
+    "lv": "Kâğıt atma, tuvaleti tıkayacaksın."
+   },
+   {
+    "es": "Me he atascado en el ejercicio tres.",
+    "lv": "Üçüncü alıştırmada takılıp kaldım."
+   },
+   {
+    "es": "El ascensor está atascado entre dos pisos.",
+    "lv": "Asansör iki katın arasında takılıp kaldı."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el atasco",
+    "meaning": "trafik sıkışıklığı",
+    "example": "Hay un atasco en el centro. – Şehir merkezinde trafik sıkışık."
+   },
+   {
+    "word": "bloquear",
+    "meaning": "engellemek, kapatmak",
+    "example": "Un camión bloquea la calle. – Bir kamyon sokağı kapatıyor."
+   },
+   {
+    "word": "desatascar",
+    "meaning": "tıkanıklığı açmak",
+    "example": "El fontanero desatascó la cocina. – Tesisatçı mutfak giderini açtı."
+   }
+  ],
+  "tip": [
+   "Nesneyle (atascar el váter) tıkamak, se ile takılıp kalmak demektir.",
+   "El atasco sözünü düşün: trafik sıkışınca yol tıkanır, sen de takılıp kalırsın."
+  ],
+  "important": [
+   "Geçmiş zamanda „ben” biçimi qu ile yazılır: me atasqué, ama se atascó.",
+   "Tıkanan lavabo için el fregadero está atascado ya da se ha atascado denir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "atascar",
+      "atascarse"
+     ],
+     "purple": [
+      "tıkamak",
+      "takılıp kalmak"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "estar atascado",
+      "el coche se atascó"
+     ],
+     "purple": [
+      "Takılıp kalmak"
+     ]
+    },
+    {
+     "blue": [
+      "me he atascado en esta pregunta"
+     ],
+     "purple": [
+      "takılıp kalınabilir"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "atascado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tıkadı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atascó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "takılıp kaldı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atascar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tıkayacaksın"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atascado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "takılıp kaldım"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atascado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "takılıp kaldı"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el atasco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "trafik sıkışıklığı"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "bloquear"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "engellemek",
+       "kapatmak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "desatascar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tıkanıklığı açmak"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "atascar el váter",
+      "se"
+     ],
+     "purple": [
+      "tıkamak",
+      "takılıp kalmak"
+     ]
+    },
+    {
+     "blue": [
+      "El atasco"
+     ],
+     "purple": [
+      "tıkanır",
+      "takılıp kalırsın"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "qu",
+      "me atasqué",
+      "se atascó"
+     ]
+    },
+    {
+     "blue": [
+      "el fregadero está atascado",
+      "se ha atascado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3263",
+  "level": "B1",
+  "es": "el ladrillo",
+  "type": "POLY",
+  "translation": "Tuğla • Sıkıcı kitap",
+  "forms": [
+   "ladrillo",
+   "ladrillos"
+  ],
+  "explanation": [
+   "Temel anlam: ladrillo ev yapılan tuğladır; konuşma dilinde ise kalın ve sıkıcı bir kitap ya da film demektir.",
+   "Malzeme de ile söylenir: una casa de ladrillo — tuğla ev.",
+   "Kitap için ser un ladrillo denir: esta novela es un ladrillo."
+  ],
+  "examples": [
+   {
+    "es": "La pared es de ladrillo rojo.",
+    "lv": "Duvar kırmızı tuğladan."
+   },
+   {
+    "es": "Esta novela es un ladrillo, no puedo terminarla.",
+    "lv": "Bu roman çok sıkıcı, bitiremiyorum."
+   },
+   {
+    "es": "El albañil pone los ladrillos uno a uno.",
+    "lv": "Duvarcı tuğlaları tek tek diziyor."
+   },
+   {
+    "es": "Nos hicieron leer un ladrillo de ochocientas páginas.",
+    "lv": "Bize sekiz yüz sayfalık sıkıcı bir kitap okuttular."
+   },
+   {
+    "es": "Un ladrillo pesa unos dos kilos.",
+    "lv": "Bir tuğla yaklaşık iki kilodur."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la piedra",
+    "meaning": "taş",
+    "example": "El puente es de piedra. – Köprü taştan."
+   },
+   {
+    "word": "aburrido",
+    "meaning": "sıkıcı",
+    "example": "La clase fue muy aburrida. – Ders çok sıkıcıydı."
+   },
+   {
+    "word": "la teja",
+    "meaning": "kiremit",
+    "example": "El viento tiró una teja. – Rüzgâr bir kiremit düşürdü."
+   }
+  ],
+  "tip": [
+   "Evde tuğla vardır; novela, libro ya da película için ladrillo deniyorsa o sıkıcıdır.",
+   "İmge basittir: kitap bir tuğla kadar ağır ve „kurudur”."
+  ],
+  "important": [
+   "İkinci anlam konuşma dilindedir. Ödevinde un libro aburrido yaz.",
+   "El ladrillo İspanya’daki haberlerde bütün inşaat sektörünü de anlatabilir: la crisis del ladrillo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ladrillo"
+     ],
+     "purple": [
+      "tuğladır",
+      "sıkıcı",
+      "kitap"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "una casa de ladrillo"
+     ],
+     "purple": [
+      "tuğla"
+     ]
+    },
+    {
+     "blue": [
+      "ser un ladrillo",
+      "esta novela es un ladrillo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ladrillo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tuğladan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ladrillo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sıkıcı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ladrillos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tuğlaları"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ladrillo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sıkıcı bir kitap"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ladrillo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tuğla"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la piedra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "taş"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aburrido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sıkıcı"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la teja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kiremit"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "novela",
+      "libro",
+      "película",
+      "ladrillo"
+     ],
+     "purple": [
+      "tuğla",
+      "sıkıcıdır"
+     ]
+    },
+    {
+     "purple": [
+      "tuğla"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "un libro aburrido"
+     ]
+    },
+    {
+     "blue": [
+      "El ladrillo",
+      "la crisis del ladrillo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3302",
+  "level": "B1",
+  "es": "vano",
+  "type": "POLY",
+  "translation": "Boş, boşuna • Kibirli • Duvar boşluğu",
+  "forms": [
+   "vano",
+   "vana",
+   "vanos"
+  ],
+  "explanation": [
+   "Temel anlam: vano boş, yani sonuçsuz ya da temelsiz demektir; insan için ise kibirli demektir.",
+   "El vano ismi duvar boşluğudur: duvarda kapı ya da pencere için bırakılan açık yer.",
+   "En sık geçen kalıp en vano, yani „boşuna” kalıbıdır: esperar en vano."
+  ],
+  "examples": [
+   {
+    "es": "Todos los esfuerzos fueron vanos.",
+    "lv": "Bütün çabalar boşunaydı."
+   },
+   {
+    "es": "Es un hombre vano que solo habla de sí mismo.",
+    "lv": "Yalnızca kendinden söz eden kibirli bir adam."
+   },
+   {
+    "es": "El gato duerme en el vano de la ventana.",
+    "lv": "Kedi pencere boşluğunda uyuyor."
+   },
+   {
+    "es": "Te llamé tres veces en vano.",
+    "lv": "Seni üç kez boşuna aradım."
+   },
+   {
+    "es": "Era una vana esperanza.",
+    "lv": "Boş bir umuttu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "inútil",
+    "meaning": "yararsız, anlamsız",
+    "example": "Es inútil discutir con él. – Onunla tartışmak yararsız."
+   },
+   {
+    "word": "vanidoso",
+    "meaning": "kendini beğenmiş",
+    "example": "Mi primo es guapo, pero vanidoso. – Kuzenim yakışıklı ama kendini beğenmiş."
+   },
+   {
+    "word": "vacío",
+    "meaning": "boş (içi)",
+    "example": "La nevera está vacía. – Buzdolabı boş."
+   }
+  ],
+  "tip": [
+   "Esfuerzo, esperanza ya da en ile boş, boşuna, insanla kibirli, el ve puerta ya da ventana ile duvar boşluğu demektir.",
+   "Vanidoso aynı kökten gelir: kibirli insanın gururu temelsizdir."
+  ],
+  "important": [
+   "Kibirli birine günlük dilde vanidoso ya da creído denir. Vano kitap dilindendir.",
+   "En vano değişmez: esperamos en vano, „en vanos” değil."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vano"
+     ],
+     "purple": [
+      "boş",
+      "kibirli"
+     ]
+    },
+    {
+     "blue": [
+      "El vano"
+     ],
+     "purple": [
+      "duvar boşluğudur"
+     ]
+    },
+    {
+     "blue": [
+      "en vano",
+      "esperar en vano"
+     ],
+     "purple": [
+      "boşuna"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vanos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "boşunaydı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kibirli"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "boşluğunda"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "boşuna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vana"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Boş"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "inútil"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "yararsız",
+       "anlamsız"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vanidoso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kendini beğenmiş"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vacío"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "boş"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Esfuerzo",
+      "esperanza",
+      "en",
+      "el",
+      "puerta",
+      "ventana"
+     ],
+     "purple": [
+      "boş, boşuna",
+      "kibirli",
+      "duvar boşluğu"
+     ]
+    },
+    {
+     "blue": [
+      "Vanidoso"
+     ],
+     "purple": [
+      "kibirli"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "vanidoso",
+      "creído",
+      "Vano"
+     ],
+     "purple": [
+      "Kibirli"
+     ]
+    },
+    {
+     "blue": [
+      "En vano",
+      "esperamos en vano"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3317",
+  "level": "B1",
+  "es": "la empresa",
+  "type": "POLY",
+  "translation": "Şirket • Zorlu girişim",
+  "forms": [
+   "empresa",
+   "empresas"
+  ],
+  "explanation": [
+   "Temel anlam: empresa genellikle şirkettir, bazen de zor ya da cesur bir iştir, yani zorlu bir girişimdir.",
+   "Şirkette çalışılır ve şirket yönetilir: trabajar en una empresa, dirigir una empresa.",
+   "İkinci anlamı difícil, arriesgada, imposible sözlerinden tanırsın: una empresa difícil."
+  ],
+  "examples": [
+   {
+    "es": "Mi madre dirige una empresa de limpieza.",
+    "lv": "Annem bir temizlik şirketini yönetiyor."
+   },
+   {
+    "es": "Subir esa montaña es una empresa difícil.",
+    "lv": "O dağa çıkmak zorlu bir girişimdir."
+   },
+   {
+    "es": "La empresa tiene cincuenta empleados.",
+    "lv": "Şirketin elli çalışanı var."
+   },
+   {
+    "es": "Colón necesitaba dinero para su empresa.",
+    "lv": "Kolomb’un girişimi için paraya ihtiyacı vardı."
+   },
+   {
+    "es": "En esta zona hay muchas empresas pequeñas.",
+    "lv": "Bu bölgede çok sayıda küçük şirket var."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la fábrica",
+    "meaning": "fabrika",
+    "example": "La fábrica hace zapatos. – Fabrika ayakkabı üretiyor."
+   },
+   {
+    "word": "el negocio",
+    "meaning": "iş, işletme",
+    "example": "Quiere abrir un negocio. – Bir işletme açmak istiyor."
+   },
+   {
+    "word": "el empresario",
+    "meaning": "iş insanı",
+    "example": "El empresario compró el hotel. – İş insanı oteli satın aldı."
+   }
+  ],
+  "tip": [
+   "İş, maaş ve çalışanlar şirketi, tehlike ve zor bir hedef ise girişimi gösterir.",
+   "Sözcük emprender fiiliyle akrabadır — yeni ve ciddi bir işe girişmek."
+  ],
+  "important": [
+   "Parti ya da konser una empresa değildir: böyle bir etkinlik el evento ya da el acto sözüyle söylenir.",
+   "İş insanı el empresario, çalışan ise el empleado sözüyle söylenir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "empresa"
+     ],
+     "purple": [
+      "şirkettir",
+      "zorlu bir girişimdir"
+     ]
+    },
+    {
+     "blue": [
+      "trabajar en una empresa",
+      "dirigir una empresa"
+     ],
+     "purple": [
+      "Şirkette",
+      "şirket"
+     ]
+    },
+    {
+     "blue": [
+      "difícil",
+      "arriesgada",
+      "imposible",
+      "una empresa difícil"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "empresa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "şirketini"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "empresa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zorlu bir girişimdir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "empresa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Şirketin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "empresa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "girişimi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "empresas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "şirket"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la fábrica"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fabrika"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el negocio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iş",
+       "işletme"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el empresario"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iş insanı"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "şirketi",
+      "girişimi"
+     ]
+    },
+    {
+     "blue": [
+      "emprender"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "una empresa",
+      "el evento",
+      "el acto"
+     ]
+    },
+    {
+     "blue": [
+      "el empresario",
+      "el empleado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3533",
+  "level": "B1",
+  "es": "la comunicación",
+  "type": "POLY",
+  "translation": "İletişim • Bildiri • Ulaşım bağlantısı",
+  "forms": [
+   "comunicación",
+   "comunicaciones"
+  ],
+  "explanation": [
+   "Temel anlam: comunicación insanlar arasındaki iletişimdir, telefonla ya da internetle olan da.",
+   "Resmî dilde una comunicación bir kurumun ya da şirketin gönderdiği bildiridir.",
+   "Yollar ve trenler için las comunicaciones ulaşım bağlantılarıdır."
+  ],
+  "examples": [
+   {
+    "es": "La comunicación entre padres e hijos es importante.",
+    "lv": "Anne babalarla çocuklar arasındaki iletişim önemlidir."
+   },
+   {
+    "es": "Hemos recibido una comunicación del ayuntamiento.",
+    "lv": "Belediyeden bir bildiri aldık."
+   },
+   {
+    "es": "El barrio tiene buenas comunicaciones con el centro.",
+    "lv": "Semtin merkezle iyi ulaşım bağlantıları var."
+   },
+   {
+    "es": "Hemos perdido la comunicación con el barco.",
+    "lv": "Gemiyle iletişimi kaybettik."
+   },
+   {
+    "es": "El correo electrónico es nuestro medio de comunicación.",
+    "lv": "E-posta bizim iletişim aracımızdır."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la conversación",
+    "meaning": "konuşma, sohbet",
+    "example": "Fue una conversación interesante. – İlginç bir sohbetti."
+   },
+   {
+    "word": "el anuncio",
+    "meaning": "ilan; reklam",
+    "example": "He visto tu anuncio en internet. – İlanını internette gördüm."
+   },
+   {
+    "word": "el transporte",
+    "meaning": "ulaşım, taşımacılık",
+    "example": "El transporte público es barato aquí. – Burada toplu taşıma ucuz."
+   }
+  ],
+  "tip": [
+   "İnsanlar arasında iletişim, bir kurumdan geliyorsa bildiri, yerler arasında ulaşım bağlantısı demektir.",
+   "Los medios de comunicación kitle iletişim araçlarıdır: televizyon, radyo, basın."
+  ],
+  "important": [
+   "Çoğulda vurgu işareti düşer: la comunicación, las comunicaciones.",
+   "Sokaktaki araba akışı el tráfico sözüyle söylenir, la comunicación ile değil."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "comunicación"
+     ],
+     "purple": [
+      "iletişimdir"
+     ]
+    },
+    {
+     "blue": [
+      "una comunicación"
+     ],
+     "purple": [
+      "bildiridir"
+     ]
+    },
+    {
+     "blue": [
+      "las comunicaciones"
+     ],
+     "purple": [
+      "ulaşım bağlantılarıdır"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "comunicación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iletişim"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comunicación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bildiri"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comunicaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ulaşım bağlantıları"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comunicación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iletişimi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comunicación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iletişim"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la conversación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "konuşma",
+       "sohbet"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el anuncio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ilan",
+       "reklam"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el transporte"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ulaşım",
+       "taşımacılık"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "iletişim",
+      "bildiri",
+      "ulaşım bağlantısı"
+     ]
+    },
+    {
+     "blue": [
+      "Los medios de comunicación"
+     ],
+     "purple": [
+      "iletişim"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la comunicación",
+      "las comunicaciones"
+     ]
+    },
+    {
+     "blue": [
+      "el tráfico",
+      "la comunicación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3592",
+  "level": "B1",
+  "es": "pasivo",
+  "type": "POLY",
+  "translation": "Pasif (etkin olmayan) • Pasif (şirketin borçları)",
+  "forms": [
+   "pasivo",
+   "pasiva",
+   "pasivos"
+  ],
+  "explanation": [
+   "Temel anlam: pasivo kendi başına bir şey yapmayan pasif kişidir; muhasebede el pasivo da pasiftir, yani borçlardır.",
+   "Sıfat olarak sonu değişir: un alumno pasivo, una actitud pasiva.",
+   "Muhasebede el activo şirketin sahip olduğu, el pasivo ise borçlu olduğu şeydir."
+  ],
+  "examples": [
+   {
+    "es": "Es un alumno pasivo, nunca pregunta nada.",
+    "lv": "Pasif bir öğrencidir, hiçbir zaman soru sormaz."
+   },
+   {
+    "es": "El pasivo de la empresa es muy alto.",
+    "lv": "Şirketin pasifi çok yüksek."
+   },
+   {
+    "es": "Tienes una actitud demasiado pasiva.",
+    "lv": "Tutumun fazla pasif."
+   },
+   {
+    "es": "El banco estudió el activo y el pasivo del hotel.",
+    "lv": "Banka otelin aktifini ve pasifini inceledi."
+   },
+   {
+    "es": "Los fumadores pasivos también enferman.",
+    "lv": "Pasif içiciler de hastalanır."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "activo",
+    "meaning": "aktif, hareketli",
+    "example": "Mi abuelo es muy activo. – Dedem çok aktiftir."
+   },
+   {
+    "word": "la deuda",
+    "meaning": "borç",
+    "example": "Pagó todas sus deudas. – Bütün borçlarını ödedi."
+   },
+   {
+    "word": "tranquilo",
+    "meaning": "sakin",
+    "example": "Es un niño tranquilo. – Sakin bir çocuktur."
+   }
+  ],
+  "tip": [
+   "İsimden sonra pasivo etkin olmayan demektir; el ile ve activo ya da empresa yanında ise borçları, yani muhasebedeki pasifi anlatır.",
+   "Dil bilgisinde la voz pasiva edilgen çatıdır: La casa fue construida en 1900."
+  ],
+  "important": [
+   "Tek s ile yazılır: pasivo, „passivo” değil.",
+   "Bir kişinin borcu la deuda sözüyle söylenir. El pasivo bir muhasebe terimidir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pasivo",
+      "el pasivo"
+     ],
+     "purple": [
+      "pasif",
+      "pasiftir"
+     ]
+    },
+    {
+     "blue": [
+      "un alumno pasivo",
+      "una actitud pasiva"
+     ]
+    },
+    {
+     "blue": [
+      "el activo",
+      "el pasivo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pasivo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pasif"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pasivo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pasifi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pasiva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pasif"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pasivo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pasifini"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pasivos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pasif"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "activo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aktif",
+       "hareketli"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la deuda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "borç"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tranquilo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sakin"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pasivo",
+      "el",
+      "activo",
+      "empresa"
+     ],
+     "purple": [
+      "pasifi"
+     ]
+    },
+    {
+     "blue": [
+      "la voz pasiva",
+      "La casa fue construida en 1900."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "s",
+      "pasivo"
+     ]
+    },
+    {
+     "blue": [
+      "la deuda",
+      "El pasivo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3741",
+  "level": "B1",
+  "es": "el efecto",
+  "type": "POLY",
+  "translation": "Etki • Kişisel eşyalar • Ticari senet",
+  "forms": [
+   "efecto",
+   "efectos"
+  ],
+  "explanation": [
+   "Temel anlam: efecto bir şeyin yarattığı etki ya da sonuçtur: ilacın, sözlerin, ışığın.",
+   "Çoğul los efectos personales kişisel eşyalardır, örneğin telefon, anahtar ve cüzdan.",
+   "Banka dilinde efecto bir ticari senettir, örneğin poliçe: efectos bancarios."
+  ],
+  "examples": [
+   {
+    "es": "La pastilla hace efecto en media hora.",
+    "lv": "Hap yarım saatte etki eder."
+   },
+   {
+    "es": "Recoja sus efectos personales antes de salir.",
+    "lv": "Çıkmadan önce kişisel eşyalarınızı alın."
+   },
+   {
+    "es": "La empresa pagó con un efecto a noventa días.",
+    "lv": "Şirket doksan gün vadeli bir senetle ödeme yaptı."
+   },
+   {
+    "es": "Tus palabras no tuvieron ningún efecto.",
+    "lv": "Sözlerinin hiçbir etkisi olmadı."
+   },
+   {
+    "es": "Este medicamento tiene efectos secundarios.",
+    "lv": "Bu ilacın yan etkileri var."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la causa",
+    "meaning": "neden",
+    "example": "Nadie conoce la causa del incendio. – Yangının nedenini kimse bilmiyor."
+   },
+   {
+    "word": "el resultado",
+    "meaning": "sonuç",
+    "example": "El resultado del examen llega mañana. – Sınavın sonucu yarın geliyor."
+   },
+   {
+    "word": "el afecto",
+    "meaning": "sevgi, şefkat",
+    "example": "Le tengo mucho afecto a mi tía. – Teyzemi çok severim."
+   }
+  ],
+  "tip": [
+   "Tekil olarak hacer ya da tener ile etki, personales ile kişisel eşyalar, bankada ticari senet demektir.",
+   "En efecto „gerçekten de öyle” demektir, los efectos especiales ise filmdeki özel efektlerdir."
+  ],
+  "important": [
+   "Efecto ile afecto sözlerini karıştırma: tek bir harf „etkiyi” „sevgiye” çevirir.",
+   "İlacın „etki etmesi” artikelsiz olarak hacer efecto diye söylenir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "efecto"
+     ],
+     "purple": [
+      "etki"
+     ]
+    },
+    {
+     "blue": [
+      "los efectos personales"
+     ],
+     "purple": [
+      "kişisel eşyalardır"
+     ]
+    },
+    {
+     "blue": [
+      "efecto",
+      "efectos bancarios"
+     ],
+     "purple": [
+      "ticari senettir"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "efecto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "etki"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "efectos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kişisel eşyalarınızı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "efecto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "senetle"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "efecto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "etkisi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "efectos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "etkileri"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la causa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "neden"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el resultado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sonuç"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el afecto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sevgi",
+       "şefkat"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hacer",
+      "tener",
+      "personales"
+     ],
+     "purple": [
+      "etki",
+      "kişisel eşyalar",
+      "ticari senet"
+     ]
+    },
+    {
+     "blue": [
+      "En efecto",
+      "los efectos especiales"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Efecto",
+      "afecto"
+     ],
+     "purple": [
+      "etkiyi"
+     ]
+    },
+    {
+     "blue": [
+      "hacer efecto"
+     ],
+     "purple": [
+      "etki"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3788",
+  "level": "B1",
+  "es": "verificar",
+  "type": "POLY",
+  "translation": "Kontrol etmek • Gerçekleşmek",
+  "forms": [
+   "verificar",
+   "verifica",
+   "verificó",
+   "verificarse"
+  ],
+  "explanation": [
+   "Temel anlam: verificar bir şeyin doğru olup olmadığını kontrol etmektir; verificarse ise resmî dilde gerçekleşmek demektir.",
+   "Veriler, adres, hesap ya da parola kontrol edilir: verificar los datos.",
+   "Bir tahmin için verificarse doğru çıkmak, yani gerçekten gerçekleşmek demektir."
+  ],
+  "examples": [
+   {
+    "es": "Verifica tu correo antes de enviarlo.",
+    "lv": "Göndermeden önce e-postanı kontrol et."
+   },
+   {
+    "es": "El acto se verificó en el ayuntamiento.",
+    "lv": "Tören belediye binasında gerçekleşti."
+   },
+   {
+    "es": "El técnico verifica la presión del agua.",
+    "lv": "Teknisyen suyun basıncını kontrol ediyor."
+   },
+   {
+    "es": "Se verificó lo que todos temían.",
+    "lv": "Herkesin korktuğu şey gerçekleşti."
+   },
+   {
+    "es": "Tenemos que verificar la dirección.",
+    "lv": "Adresi kontrol etmemiz gerekiyor."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "comprobar",
+    "meaning": "kontrol etmek, bakmak",
+    "example": "Comprueba si la puerta está cerrada. – Kapının kapalı olup olmadığına bak."
+   },
+   {
+    "word": "ocurrir",
+    "meaning": "olmak, meydana gelmek",
+    "example": "¿Qué ha ocurrido aquí? – Burada ne oldu?"
+   },
+   {
+    "word": "corregir",
+    "meaning": "düzeltmek",
+    "example": "El profesor corrige los exámenes. – Öğretmen sınavları düzeltiyor."
+   }
+  ],
+  "tip": [
+   "Se yoksa biri bir şeyi kontrol eder; resmî bir metinde se varsa bir şey gerçekleşir.",
+   "İnternette verificar la cuenta hesabın gerçekten sana ait olduğunu onaylamak demektir."
+  ],
+  "important": [
+   "Günlük dilde bir olay için ocurrir ya da pasar de: ¿Qué ha pasado?",
+   "Geçmiş zamanda „ben” biçimi qu ile yazılır: verifiqué, ama verificó."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "verificar",
+      "verificarse"
+     ],
+     "purple": [
+      "kontrol etmektir",
+      "gerçekleşmek"
+     ]
+    },
+    {
+     "blue": [
+      "verificar los datos"
+     ],
+     "purple": [
+      "kontrol edilir"
+     ]
+    },
+    {
+     "blue": [
+      "verificarse"
+     ],
+     "purple": [
+      "gerçekleşmek"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Verifica"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kontrol et"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "verificó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gerçekleşti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "verifica"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kontrol ediyor"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "verificó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gerçekleşti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "verificar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kontrol etmemiz"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "comprobar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kontrol etmek",
+       "bakmak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ocurrir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "olmak",
+       "meydana gelmek"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "corregir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "düzeltmek"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Se",
+      "se"
+     ],
+     "purple": [
+      "kontrol eder",
+      "gerçekleşir"
+     ]
+    },
+    {
+     "blue": [
+      "verificar la cuenta"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ocurrir",
+      "pasar",
+      "¿Qué ha pasado?"
+     ]
+    },
+    {
+     "blue": [
+      "qu",
+      "verifiqué",
+      "verificó"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:15",
+  "level": "B2",
+  "es": "el anexo",
+  "type": "POLY",
+  "translation": "Ek • Ek bina",
+  "forms": [
+   "anexo",
+   "anexos"
+  ],
+  "explanation": [
+   "Temel anlam: anexo bir şeye eklenmiş olandır: belgede ek, yapıda ise ek binadır.",
+   "Sözleşmelerde ekler numaralanır: anexo I, anexo II.",
+   "Ek bina, ana binaya ait olan ayrı bir komşu yapı da olabilir: el anexo del hotel."
+  ],
+  "examples": [
+   {
+    "es": "Los precios están en el anexo del contrato.",
+    "lv": "Fiyatlar sözleşmenin ekinde."
+   },
+   {
+    "es": "Nuestra habitación está en el anexo del hotel.",
+    "lv": "Odamız otelin ek binasında."
+   },
+   {
+    "es": "El informe tiene tres anexos.",
+    "lv": "Raporun üç eki var."
+   },
+   {
+    "es": "El colegio ha construido un anexo para la biblioteca.",
+    "lv": "Okul, kütüphane için bir ek bina yaptırdı."
+   },
+   {
+    "es": "Lea también el anexo II.",
+    "lv": "İkinci eki de okuyun."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el archivo adjunto",
+    "meaning": "e-posta eki, ekli dosya",
+    "example": "No puedo abrir el archivo adjunto. – Ekli dosyayı açamıyorum."
+   },
+   {
+    "word": "el edificio",
+    "meaning": "bina",
+    "example": "El edificio tiene ocho plantas. – Bina sekiz katlı."
+   },
+   {
+    "word": "el suplemento",
+    "meaning": "ek (gazete, dergi); ek ücret",
+    "example": "El periódico trae un suplemento de viajes. – Gazetenin bir seyahat eki var."
+   }
+  ],
+  "tip": [
+   "Contrato, informe ya da ley ile ek, hotel, hospital ya da edificio ile ek bina demektir.",
+   "Sözcük sıfat da olabilir: el edificio anexo — bitişikte duran ve ana binaya ait olan yapı."
+  ],
+  "important": [
+   "E-postanın eki genellikle el archivo adjunto ya da el adjunto diye söylenir.",
+   "Hem anexo hem de anejo doğrudur, ama belgeler için daha çok anexo yazılır."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "anexo"
+     ],
+     "purple": [
+      "ek",
+      "ek binadır"
+     ]
+    },
+    {
+     "blue": [
+      "anexo I",
+      "anexo II"
+     ],
+     "purple": [
+      "ekler"
+     ]
+    },
+    {
+     "blue": [
+      "el anexo del hotel"
+     ],
+     "purple": [
+      "Ek bina"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "anexo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ekinde"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anexo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ek binasında"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anexos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "eki"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anexo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ek bina"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anexo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "eki"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el archivo adjunto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "e-posta eki",
+       "ekli dosya"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el edificio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bina"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el suplemento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ek",
+       "ek ücret"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Contrato",
+      "informe",
+      "ley",
+      "hotel",
+      "hospital",
+      "edificio"
+     ],
+     "purple": [
+      "ek",
+      "ek bina"
+     ]
+    },
+    {
+     "blue": [
+      "el edificio anexo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el archivo adjunto",
+      "el adjunto"
+     ],
+     "purple": [
+      "eki"
+     ]
+    },
+    {
+     "blue": [
+      "anexo",
+      "anejo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:42",
+  "level": "B2",
+  "es": "despachar",
+  "type": "POLY",
+  "translation": "Göndermek • Müşteriye bakmak • Kovmak",
+  "forms": [
+   "despachar",
+   "despachó",
+   "despacha",
+   "despacharon",
+   "despachado"
+  ],
+  "explanation": [
+   "Temel anlam: despachar bir işi hızla bitirmektir: paketi göndermek, müşteriye bakmak ya da çalışanı kovmak.",
+   "Dükkânda despacha hem müşteriye bakan hem de mal satan satıcı için kullanılır: despachar el pan.",
+   "Çalışan için konuşma dilindedir ve serttir: kapı dışarı etmek, kovmak."
+  ],
+  "examples": [
+   {
+    "es": "Ayer despacharon el paquete a Riga.",
+    "lv": "Dün paketi Riga’ya gönderdiler."
+   },
+   {
+    "es": "Un chico joven despacha en la frutería.",
+    "lv": "Manavda genç bir çocuk müşteriye bakıyor."
+   },
+   {
+    "es": "El jefe lo despachó sin explicaciones.",
+    "lv": "Patron onu açıklama yapmadan kovdu."
+   },
+   {
+    "es": "El pedido ya está despachado.",
+    "lv": "Sipariş gönderildi bile."
+   },
+   {
+    "es": "El panadero despachó a veinte clientes en una hora.",
+    "lv": "Fırıncı bir saatte yirmi müşteriye baktı."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "enviar",
+    "meaning": "yollamak",
+    "example": "Te envío las fotos esta tarde. – Fotoğrafları sana bu akşamüstü yolluyorum."
+   },
+   {
+    "word": "atender",
+    "meaning": "ilgilenmek; dikkat etmek",
+    "example": "¿Ya le atienden? – Sizinle ilgilenen var mı?"
+   },
+   {
+    "word": "despedir",
+    "meaning": "işten çıkarmak; uğurlamak",
+    "example": "La fábrica despidió a diez trabajadores. – Fabrika on işçiyi işten çıkardı."
+   }
+  ],
+  "tip": [
+   "Nesne paket ya da siparişse göndermek, müşteriyse müşteriye bakmak, çalışansa kovmak demektir.",
+   "Akraba sözcük el despacho çalışma odasıdır."
+  ],
+  "important": [
+   "Bir çalışanı işten çıkarmak için nötr sözcük despedir fiilidir.",
+   "Arkadaşa mektup ya da mesaj enviar ya da mandar ile gönderilir, despachar ile değil."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "despachar"
+     ],
+     "purple": [
+      "göndermek",
+      "müşteriye bakmak",
+      "kovmak"
+     ]
+    },
+    {
+     "blue": [
+      "despacha",
+      "despachar el pan"
+     ]
+    },
+    {
+     "purple": [
+      "kovmak"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "despacharon"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gönderdiler"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despacha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "müşteriye bakıyor"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despachó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kovdu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despachado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gönderildi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despachó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "müşteriye baktı"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "enviar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "yollamak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "atender"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ilgilenmek",
+       "dikkat etmek"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "despedir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "işten çıkarmak",
+       "uğurlamak"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "göndermek",
+      "müşteriye bakmak",
+      "kovmak"
+     ]
+    },
+    {
+     "blue": [
+      "el despacho"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "despedir"
+     ]
+    },
+    {
+     "blue": [
+      "enviar",
+      "mandar",
+      "despachar"
+     ]
+    }
+   ]
+  }
+ }
+]

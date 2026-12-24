@@ -287,7 +287,7 @@
   ],
   "important": [
    "За потекло се користи de: Soy de Riga, а не „Soy desde Riga“.",
-   "Со времетраење не заборавај го hace: desde hace un año, а не „desde un año“."
+   "Со времетраење не го заборавај hace: desde hace un año, а не „desde un año“."
   ],
   "sectionAccents": {
    "explanation": [
@@ -964,7 +964,7 @@
   ],
   "important": [
    "Формата е иста за машки и за женски род: un hombre fuerte, una mujer fuerte.",
-   "Не мешај го со alto: una voz alta исто така е гласен глас, но un hombre alto е човек со висок раст, а не силен човек."
+   "Не го мешај со alto: una voz alta исто така е гласен глас, но un hombre alto е човек со висок раст, а не силен човек."
   ],
   "sectionAccents": {
    "explanation": [
@@ -1646,7 +1646,7 @@
   ],
   "important": [
    "Училишен час е la clase, а не la hora.",
-   "Буквата h не се изговара. Не мешај го hora со ahora, што значи „сега“."
+   "Буквата h не се изговара. Не го мешај hora со ahora, што значи „сега“."
   ],
   "sectionAccents": {
    "explanation": [
@@ -1799,9 +1799,6 @@
      "blue": [
       "la clase",
       "la hora"
-     ],
-     "purple": [
-      "час"
      ]
     },
     {
@@ -2056,7 +2053,7 @@
   "examples": [
    {
     "es": "¿Me da una bolsa, por favor?",
-    "lv": "Ќе ми дадете ли една кеса, ве молам?"
+    "lv": "Ќе ми дадете ли една кеса, Ве молам?"
    },
    {
     "es": "He metido la ropa en una bolsa de viaje.",
@@ -2289,7 +2286,7 @@
   "examples": [
    {
     "es": "¿Dónde está el aseo, por favor?",
-    "lv": "Каде е тоалетот, ве молам?"
+    "lv": "Каде е тоалетот, Ве молам?"
    },
    {
     "es": "El aseo personal es importante.",
@@ -2317,12 +2314,12 @@
    {
     "word": "el servicio",
     "meaning": "тоалет; услуга",
-    "example": "¿El servicio, por favor? – Каде е тоалетот, ве молам?"
+    "example": "¿El servicio, por favor? – Каде е тоалетот, Ве молам?"
    },
    {
     "word": "la limpieza",
     "meaning": "чистење; чистота",
-    "example": "Los sábados hago la limpieza. – Во сабота чистам дома."
+    "example": "Los sábados hago la limpieza. – Во саботите чистам дома."
    }
   ],
   "tip": [
@@ -2737,7 +2734,7 @@
   "examples": [
    {
     "es": "Mi padre cocina los domingos.",
-    "lv": "Во недела готви татко ми."
+    "lv": "Секоја недела татко ми готви."
    },
    {
     "es": "Mis padres viven en el campo.",
@@ -2775,7 +2772,7 @@
   ],
   "tip": [
    "Во еднина со mi, tu, su тоа е татко, во множина — родители, а со име по него (el padre Luis) — свештеник.",
-   "Истата множина се користи и за други роднини: los abuelos — баба и дедо, los tíos — тетка и тетин."
+   "На ист начин множината се користи и за други роднини: los abuelos — баба и дедо, los tíos — тетка и тетин."
   ],
   "important": [
    "Родители се los padres, а не los parientes: parientes се роднини.",
@@ -3216,7 +3213,7 @@
    },
    {
     "es": "Póngame un cuarto de kilo de queso.",
-    "lv": "Дајте ми четврт килограм сирење, ве молам."
+    "lv": "Дајте ми четврт килограм сирење, Ве молам."
    },
    {
     "es": "Es la cuarta vez que llamo.",
@@ -3249,7 +3246,7 @@
    "Со mi или tu тоа е соба, со de hora или de kilo — четврт, а пред именка — четврти."
   ],
   "important": [
-   "Не мешај го cuarto (четврти) со cuatro (четири): буквата r е на друго место.",
+   "Не го мешај cuarto (четврти) со cuatro (четири): буквата r е на друго место.",
    "Во хотел собата обично се вика la habitación, а не el cuarto."
   ],
   "sectionAccents": {
@@ -4628,7 +4625,7 @@
   ],
   "important": [
    "За „се извинува“ кажи pedir disculpas, а не „hacer disculpas“.",
-   "Не мешај ги la disculpa и la culpa: едното е извинување, а другото — вина."
+   "Не ги мешај la disculpa и la culpa: едното е извинување, а другото — вина."
   ],
   "sectionAccents": {
    "explanation": [
@@ -5073,7 +5070,7 @@
    {
     "word": "sin",
     "meaning": "без",
-    "example": "Un café sin azúcar, por favor. – Едно кафе без шеќер, ве молам."
+    "example": "Un café sin azúcar, por favor. – Едно кафе без шеќер, Ве молам."
    }
   ],
   "tip": [
@@ -6703,7 +6700,7 @@
    "Ако има книга, текст или молив, значи подвлекува, а ако некој зборува за важна мисла — нагласува."
   ],
   "important": [
-   "Не мешај го со tachar: тоа значи „прецртува“, а не подвлекува.",
+   "Не го мешај со tachar: тоа значи „прецртува“, а не подвлекува.",
    "Акцентот на слог во изговорот е el acento; тоа нема врска со subrayar."
   ],
   "sectionAccents": {
@@ -6780,7 +6777,7 @@
      },
      "lv": {
       "purple": [
-       "нагласам"
+       "да нагласам"
       ]
      }
     },
@@ -7162,7 +7159,7 @@
   ],
   "important": [
    "Една реклама се вика un anuncio. La publicidad е рекламирањето воопшто или рекламната дејност.",
-   "Не мешај го el anuncio со la noticia: вест во весник не е оглас."
+   "Не го мешај el anuncio со la noticia: вест во весник не е оглас."
   ],
   "sectionAccents": {
    "explanation": [
@@ -10092,7 +10089,7 @@
   "examples": [
    {
     "es": "Mi prima monta a caballo los sábados.",
-    "lv": "Братучетка ми во сабота јава коњ."
+    "lv": "Братучетка ми во саботите јава коњ."
    },
    {
     "es": "Los niños montan en el autobús.",
@@ -10210,7 +10207,7 @@
      },
      "lv": {
       "purple": [
-       "јавам"
+       "да јавам"
       ]
      }
     },
@@ -10365,7 +10362,7 @@
   ],
   "important": [
    "За домати и цвеќиња што се одгледуваат се користи cultivar, а не criar.",
-   "Не мешај го criar со crear: crear значи „создава нешто ново“."
+   "Не го мешај criar со crear: crear значи „создава нешто ново“."
   ],
   "sectionAccents": {
    "explanation": [
@@ -10415,7 +10412,7 @@
      },
      "lv": {
       "purple": [
-       "одгледуваш"
+       "да одгледуваш"
       ]
      }
     },
@@ -10553,7 +10550,7 @@
    },
    {
     "es": "Los socios decidieron la liquidación de la empresa.",
-    "lv": "Сопствениците одлучија за ликвидација на фирмата."
+    "lv": "Содружниците одлучија за ликвидација на фирмата."
    },
    {
     "es": "Compré este abrigo en una liquidación.",

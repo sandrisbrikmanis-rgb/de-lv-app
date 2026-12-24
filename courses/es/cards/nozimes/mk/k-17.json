@@ -32,11 +32,11 @@
    },
    {
     "es": "El director nos recibe a las diez.",
-    "lv": "Директорот нè прима во десет."
+    "lv": "Директорот нѐ прима во десет."
    },
    {
     "es": "Siempre nos reciben con una sonrisa.",
-    "lv": "Секогаш нè пречекуваат со насмевка."
+    "lv": "Секогаш нѐ пречекуваат со насмевка."
    }
   ],
   "comparison": [
@@ -816,7 +816,7 @@
      },
      "lv": {
       "purple": [
-       "порачаш"
+       "ќе порачаш"
       ]
      }
     },
@@ -908,7 +908,7 @@
       "¿Qué van a pedir?"
      ],
      "purple": [
-      "порачате"
+      "ќе порачате"
      ]
     }
    ],
@@ -957,7 +957,7 @@
    },
    {
     "es": "Mi abuelo se quedó ciego.",
-    "lv": "Дедо ми ослепе."
+    "lv": "Дедо ми стана слеп."
    },
    {
     "es": "Nos quedamos tres días en Málaga.",
@@ -1056,7 +1056,7 @@
      },
      "lv": {
       "purple": [
-       "ослепе"
+       "стана"
       ]
      }
     },
@@ -2148,7 +2148,7 @@
   ],
   "important": [
    "Неутралната форма esto не се става пред именка: este libro, а не „esto libro“.",
-   "Не мешај ги esta (оваа) и está (е, се наоѓа): акцентот го менува значењето."
+   "Не ги мешај esta (оваа) и está (е, се наоѓа): акцентот го менува значењето."
   ],
   "sectionAccents": {
    "explanation": [
@@ -2833,7 +2833,7 @@
    {
     "word": "el hielo",
     "meaning": "мраз",
-    "example": "Un zumo con hielo, por favor. – Еден сок со мраз, ве молам."
+    "example": "Un zumo con hielo, por favor. – Еден сок со мраз, Ве молам."
    },
    {
     "word": "frío",
@@ -3973,14 +3973,14 @@
    },
    {
     "es": "Espera, todavía no estoy listo.",
-    "lv": "Чекај, сè уште не сум готов."
+    "lv": "Чекај, сѐ уште не сум готов."
    }
   ],
   "comparison": [
    {
     "word": "preparado",
     "meaning": "подготвен",
-    "example": "Todo está preparado. – Сè е подготвено."
+    "example": "Todo está preparado. – Сѐ е подготвено."
    },
    {
     "word": "inteligente",
@@ -6340,7 +6340,7 @@
   ],
   "important": [
    "По no creo que следува subjuntivo: No creo que sea verdad, а не „que es verdad“.",
-   "Не мешај ги creo (верувам, мислам) и creó (создаде, од crear)."
+   "Не ги мешај creo (верувам, мислам) и creó (создаде, од crear)."
   ],
   "sectionAccents": {
    "explanation": [
@@ -6768,7 +6768,7 @@
    },
    {
     "es": "No comas esa pera, está verde.",
-    "lv": "Не јади ја таа круша, незрела е."
+    "lv": "Не ја јади таа круша, незрела е."
    },
    {
     "es": "Mi tío siempre cuenta chistes verdes.",
@@ -6780,7 +6780,7 @@
    },
    {
     "es": "Los tomates todavía están verdes.",
-    "lv": "Доматите сè уште се незрели."
+    "lv": "Доматите сѐ уште се незрели."
    }
   ],
   "comparison": [
@@ -6801,11 +6801,11 @@
    }
   ],
   "tip": [
-   "За човек estar verde значи дека сè уште му недостига искуство: Está verde en inglés.",
+   "За човек estar verde значи дека сѐ уште му недостига искуство: Está verde en inglés.",
    "Un chiste verde е виц на сексуална тема; на македонски таков виц не е „зелен“, туку мрсен."
   ],
   "important": [
-   "Los tomates están verdes обично значи „доматите сè уште се незрели“, а не само „доматите се зелени“.",
+   "Los tomates están verdes обично значи „доматите сѐ уште се незрели“, а не само „доматите се зелени“.",
    "Во женски род нема форма „verda“: una manzana verde."
   ],
   "sectionAccents": {
@@ -7681,7 +7681,7 @@
    "manos"
   ],
   "explanation": [
-   "Главна идеја: la mano е рака од зглобот до прстите, значи и дланка. Сè што е погоре до рамото е el brazo.",
+   "Главна идеја: la mano е рака од зглобот до прстите, значи и дланка. Сѐ што е погоре до рамото е el brazo.",
    "Кога се покажува пат, a mano derecha значи на десната страна, a mano izquierda — на левата страна.",
    "При бојадисување una mano de pintura е еден слој боја."
   ],
@@ -7958,7 +7958,7 @@
    "За главен град се прашува со cuál: ¿Cuál es la capital de Italia?"
   ],
   "important": [
-   "Не мешај ги el и la: el capital никогаш не е град.",
+   "Не ги мешај el и la: el capital никогаш не е град.",
    "И главниот град на провинција се вика la capital, па зборот не значи секогаш главен град на држава."
   ],
   "sectionAccents": {
@@ -8192,7 +8192,7 @@
   ],
   "important": [
    "Не вели „Mi hermano es largo“; правилно е Mi hermano es alto.",
-   "На сообраќајниот знак во Шпанија обично пишува STOP, а не ALTO."
+   "На сообраќајниот знак „Стој!“ во Шпанија обично пишува STOP, а не ALTO."
   ],
   "sectionAccents": {
    "explanation": [
@@ -8352,6 +8352,9 @@
      "blue": [
       "STOP",
       "ALTO"
+     ],
+     "purple": [
+      "Стој!"
      ]
     }
    ]
@@ -10754,7 +10757,7 @@
   ],
   "important": [
    "Во минато време има две r: corrió, а не „corió“.",
-   "Не мешај ги correr и recorrer: recorrer значи пропатува или изминува цело место."
+   "Не ги мешај correr и recorrer: recorrer значи пропатува или изминува цело место."
   ],
   "sectionAccents": {
    "explanation": [
