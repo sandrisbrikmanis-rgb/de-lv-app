@@ -1,0 +1,764 @@
+@ player | Žaidėjas • Grotuvas
+X Pagrindinė mintis: *player* yra tas, kas žaidžia ar groja: žmogus – _žaidėjas_ – arba muziką ar vaizdo įrašus leidžiantis prietaisas – _grotuvas_.
+X Prietaiso pavadinime prieš *player* nurodoma, ką jis groja: *CD player*, *record player*.
+X Muzikantai dažnai vadinami pagal instrumentą: *a guitar player* – _gitaristas_, *a piano player* – _pianistas_.
+E Futbolo komandoje yra vienuolika _žaidėjų_.
+E Mano senas CD _grotuvas_ dar veikia.
+E Ji yra geriausia mūsų klubo _žaidėja_.
+E Senelis turi plokštelių _grotuvą_ ir šimtą plokštelių.
+E Žaidime gali dalyvauti nuo dviejų iki keturių _žaidėjų_.
+C treneris = Treneris kalbasi su komanda.
+C muzikantas = Jos brolis yra muzikantas.
+C sportininkas; lengvaatletis = Sportininkai treniruojasi kasdien.
+T Jei prieš *player* yra *CD*, *DVD* arba *record*, tai _grotuvas_.
+T Jei šalia yra *team*, *game* arba sporto šaka, tai _žaidėjas_.
+I Bėgikas ar plaukikas nėra *player*. Sakyk *runner*, *swimmer* arba *athlete*.
+I Smuikininkas yra ir *a violin player*, ir *a violinist*; antrasis žodis skamba profesionaliau.
+
+@ station | Stotis • Nuovada (policijos) • Gaisrinė
+X Pagrindinė mintis: *station* yra tam tikros paskirties vieta arba pastatas: traukinių _stotis_, policijos _nuovada_ arba _gaisrinė_.
+X Reikšmę paprastai pasako prieš jį einantis žodis: *train station*, *police station*, *fire station*.
+X Degalinė britams yra *petrol station*, amerikiečiams – *gas station*.
+E Traukinys iš _stoties_ išvyksta dešimtą.
+E Jį nuvežė į policijos _nuovadą_.
+E _Gaisrinė_ yra netoli mūsų mokyklos.
+E Išlipk kitoje _stotyje_.
+E Šioje gatvėje yra dvi metro _stotys_.
+C stotelė = Autobusų stotelė yra ten.
+C peronas = Traukinys išvyksta iš antro perono.
+C oro uostas = Oro uostas yra toli nuo miesto.
+T *Station* paprastai yra pastatas arba didelė vieta, *stop* – vieta prie kelio.
+T Radijo ar televizijos _stotis_ irgi yra *station*: *a radio station*.
+I Autobusai ir tramvajai gatvėje sustoja vietoje, kuri vadinama *stop*. *Bus station* yra autobusų _stotis_.
+I Po *at* dažnai eina *the*: *I'm at the station* – esu _stotyje_.
+
+@ stone | Akmuo • Kauliukas (vaisiaus)
+X Pagrindinė mintis: *stone* yra _akmuo_. Britų anglų kalboje taip vadinamas ir kietas vyšnių, slyvų ir persikų _kauliukas_.
+X Kai kalbama apie medžiagą, *stone* vartojamas be *a*: *a house made of stone* – namas iš _akmens_.
+X Brangakmenis yra *a precious stone*.
+E Berniukas įmetė į ežerą _akmenį_.
+E Išimk iš vyšnių _kauliukus_.
+E Senasis tiltas pastatytas iš _akmens_.
+E Persikas turi vieną didelį _kauliuką_.
+E Takas nuklotas mažais _akmenimis_.
+C uola, didelis akmuo = Jie laipiojo uolomis.
+C sėklelė (obuolio, citrinos) = Citrinose daug sėklelių.
+C kaulas = Šuo graužia kaulą.
+T Vaisiuose: vienas kietas *stone* (slyva), daug mažų *pips* (obuolys).
+T Jei šalia yra *cherry*, *plum* arba *peach*, tai _kauliukas_.
+I Amerikiečiai vaisiaus _kauliuką_ vadina *pit*.
+I Britai savo svorį dažnai nurodo vienetais *stone*: vienas *stone* yra apie 6,35 kg. Tada žodis lieka vienaskaitos: *ten stone*.
+
+@ die | Mirti • Žaidimo kauliukas
+X Pagrindinė mintis: *die* dažniausiai yra veiksmažodis _mirti_. Visai kitas taip pat rašomas žodis yra _žaidimo kauliukas_.
+X Formos: *die*, *died*, *died*. Forma su -ing yra netaisyklinga: *dying*.
+X _Žaidimo kauliukų_ daugiskaita yra *dice*: *one die*, *two dice*.
+E Jos senelis _mirė_ 2010 metais.
+E Mesk _žaidimo kauliuką_ ir perkelk savo figūrėlę.
+E Be vandens gėlės _nuvys_.
+E Šiam žaidimui reikia dviejų _žaidimo kauliukų_.
+E Senasis medis _miršta_.
+C miręs = Senasis karalius miręs.
+C užmušti, pražudyti = Šaltis pražudė pomidorus.
+C gyventi = Vėžliai gyvena ilgai.
+T Jei šalia yra *roll* arba *throw*, tai _žaidimo kauliukas_.
+T *Die* yra įvykis (_mirti_), *dead* – būsena (_miręs_): *He died. He is dead.*
+I Liga nurodoma po *of* arba *from*: *die of cancer* – _mirti_ nuo vėžio.
+I Šnekamojoje kalboje daugelis ir vieną _kauliuką_ vadina *a dice*. Tai dažnai išgirsi Didžiojoje Britanijoje.
+
+@ substance | Medžiaga • Esmė
+X Pagrindinė mintis: *substance* yra tai, iš ko kas nors susideda: chemijoje – _medžiaga_, mintyse ir tekste – _esmė_, turinys.
+X Reikšme _medžiaga_ jis dažnai eina po būdvardžio: *a dangerous substance* – pavojinga _medžiaga_, *a sticky substance* – lipni _medžiaga_.
+X Reikšme _esmė_ žodis vartojamas vienaskaita: *the substance of the report* – pranešimo _esmė_.
+E Vanduo yra natūrali _medžiaga_.
+E Jo kalbos _esmė_ buvo paprasta.
+E Laikykite šias _medžiagas_ vaikams nepasiekiamoje vietoje.
+E Ant grindų buvo kažkokia lipni _medžiaga_.
+E Papasakok man laiško _esmę_.
+C medžiaga; audinys = Ši medžiaga nepralaidi vandeniui.
+C daiktai; kažkokia medžiaga = Kas tas žalias dalykas tame butelyje?
+C turinys = Laiško turinys slaptas.
+T Jei tai galima pamatyti, pajusti ar ištirti, tai _medžiaga_; jei kalbama apie tekstą ar mintį – _esmė_.
+T Kasdienėje kalboje nežinoma _medžiaga_ vadinama tiesiog *stuff*.
+I Mokymosi medžiaga nėra *substance*. Sakyk *subject matter* arba *material*.
+I Kirčiuojamas pirmas skiemuo: SUBstance.
+
+@ disturb | Trukdyti • Sukrėsti
+X Pagrindinė mintis: *disturb* reiškia sutrikdyti ramybę: _trukdyti_ žmogui dirbti ar miegoti arba _sukrėsti_ kuo nors nemaloniu.
+X Ant viešbučio durų rašoma *Do not disturb* – „Prašome _netrukdyti_“.
+X _Sukrėsti_ dažnai gali žinios ir vaizdai: *disturbing news* – _sukrečiančios_ žinios.
+E Prašau, _netrukdyk_ manęs iki dešimtos.
+E Žinia ją labai _sukrėtė_.
+E Ar aš tau _trukdau_?
+E Garsi muzika _trukdo_ kaimynams.
+E Kai kurios filmo scenos _sukrėtė_ žiūrovus.
+C varginti, trukdyti = Atsiprašau, kad trukdau.
+C pertraukti (kalbantįjį) = Nepertrauk močiutės.
+C nerimauti; kelti nerimą = Nesijaudink dėl to.
+T Jei veiklą sutrikdo triukšmas ar žmogus, versk _trukdyti_; jei vaizdas ar žinia kelia nemalonius jausmus – _sukrėsti_.
+T Mandagi pokalbio pradžia: *Sorry to disturb you* – atsiprašau, kad _trukdau_.
+I Vartojamas be prielinksnio: *disturb me*, o ne „disturb to me“.
+I Kai kalbantysis pertraukiamas vidury žodžio, sakoma *interrupt*, o ne *disturb*.
+
+@ plaque | Atminimo lenta • Dantų apnašos
+X Pagrindinė mintis: *plaque* yra metalinė ar akmeninė _lenta_ su užrašu, dažnai _atminimo lenta_. Pas odontologą tai _dantų apnašos_.
+X _Atminimo lenta_ paprastai kabo ant sienos: *a plaque on the wall*.
+X Reikšme _dantų apnašos_ žodis neskaičiuojamas – be *a* ir be daugiskaitos.
+E Ant namo, kuriame gyveno poetas, yra _atminimo lenta_.
+E Gerai valyk dantis, kad pašalintum _apnašas_.
+E Meras atidengė _atminimo lentą_ ugniagesiams.
+E Per daug _apnašų_ kenkia dantims.
+E Ant daugelio Londono namų galima pamatyti mėlynas _atminimo lentas_.
+C ženklas, iškaba = Ženklas per mažas.
+C lėkštė; plokštelė = Padėk lėkštes ant stalo.
+C paminklas = Susitikome prie paminklo.
+T Jei šalia yra *wall*, *house* arba žmogaus vardas, tai _lenta_; jei *teeth* – _dantų apnašos_.
+T Londone mėlynos _lentos_ (*blue plaques*) rodo, kur gyveno garsūs žmonės.
+I Žodžio pabaiga tariama kaip k; raidės ue netariamos.
+I Nesupainiok su *plague* – tai maras, liga. Skiriasi tik viena raidė.
+
+@ wallpaper | Tapetai • Ekrano fonas
+X Pagrindinė mintis: *wallpaper* yra tai, kas sudaro foną: sienai – _tapetai_, kompiuterio ar telefono ekranui – _ekrano fonas_.
+X Žodis sudarytas iš *wall* (siena) ir *paper* (popierius).
+X Reikšme _tapetai_ jis paprastai vartojamas vienaskaita: *some wallpaper*, *a roll of wallpaper* – _tapetų_ ritinys.
+E Virtuvei išsirinkome geltonus _tapetus_.
+E Mano telefono _ekrano fonas_ – mano katės nuotrauka.
+E Senieji _tapetai_ lupasi.
+E Kaip nešiojamajame kompiuteryje pakeisti _ekrano foną_?
+E Šioje svetainėje yra nemokamų _ekrano fonų_.
+C dažai; dažyti = Dažai dar neišdžiūvo.
+C fonas = Fone matyti kalnai.
+C plakatas = Jis turi plakatą su lenktyniniu automobiliu.
+T Jei šalia yra *room* arba *roll*, tai _tapetai_; jei *phone*, *screen* arba *laptop* – _ekrano fonas_.
+T Kaip veiksmažodis *wallpaper* reiškia _išklijuoti tapetais_: *wallpaper the bedroom*.
+I Lietuviškai _tapetai_ yra daugiskaita, o angliškai sakyk *The wallpaper is old.*
+I Rašoma kartu: *wallpaper*, o ne „wall paper“.
+
+@ appointment | Vizitas (pas gydytoją) • Paskyrimas (į pareigas)
+X Pagrindinė mintis: *appointment* yra sutartas laikas pas specialistą – _vizitas_. Oficialioje kalboje tai ir _paskyrimas_ į pareigas.
+X Užsiregistruoti _vizitui_ yra *make an appointment*, o specialistas nurodomas po *with*: *with the doctor*.
+X Po reikšmės _paskyrimas_ paprastai eina *as* ir pareigos: *her appointment as director*.
+E Trečią turiu _vizitą_ pas gydytoją.
+E Jos _paskyrimas_ direktore mus nustebino.
+E Ar galiu užsiregistruoti _vizitui_ penktadienį?
+E Praėjusį mėnesį jis neatvyko į du _vizitus_.
+E Skaitėme apie naujojo teisėjo _paskyrimą_.
+C susirinkimas = Susirinkimas truko dvi valandas.
+C pasimatymas; data = Pirmasis mūsų pasimatymas buvo mažoje kavinėje.
+C rezervacija = Turiu rezervaciją dviem naktims.
+T Gydytojas, kirpėjas, bankas – *appointment*. Staliukas arba viešbutis – *reservation* arba *booking*.
+T Jei po *appointment* eina *as* arba *of* ir pareigos, tai _paskyrimas_.
+I Susitikimas su draugu nėra *appointment*. Sakyk *I'm meeting a friend.*
+I Atšaukti _vizitą_ yra *cancel an appointment*, perkelti – *change an appointment*.
+
+@ theatre | Teatras • Operacinė
+X Pagrindinė mintis: *theatre* paprastai yra _teatras_. Britų ligoninėje tai _operacinė_.
+X Visas pavadinimas ligoninėje yra *operating theatre*, bet medikai sako ir tik *theatre*, be artikelio: *in theatre*.
+X Universitete *lecture theatre* yra didelė _paskaitų salė_.
+E Šeštadienį buvome _teatre_.
+E Pacientas dabar yra _operacinėje_.
+E _Teatras_ buvo pilnas.
+E Chirurgas išėjo iš _operacinės_ vidurnaktį.
+E Londone yra daug garsių _teatrų_.
+C kino teatras = Ką šįvakar rodo kino teatre?
+C pjesė, spektaklis = Pjesė yra trijų veiksmų.
+C scena = Dainininkė išėjo į sceną.
+T Jei šalia yra *surgeon*, *patient* arba *operating*, tai _operacinė_.
+T _Teatre_ žiūrimas *a play*, kino teatre – *a film*.
+I Britai rašo *theatre*, amerikiečiai – *theater*. Kino teatras JAV yra *movie theater*.
+I _Operacinė_ JAV yra *operating room*, o ne *theatre*.
+
+@ deep | Gilus • Žemas (balsas)
+X Pagrindinė mintis: *deep* reiškia _gilus_ – toli žemyn arba į vidų. Kalbant apie balsą ir garsą, jis reiškia _žemas_.
+X Matmuo rašomas prieš žodį: *two metres deep* – dviejų metrų _gylio_.
+X Kalbant apie spalvą, *deep* reiškia _tamsus, sodrus_: *deep blue*. Daiktavardis yra *depth* – _gylis_.
+E Upė čia _gili_.
+E Mano dėdės balsas _žemas_.
+E Sniegas buvo pusės metro _gylio_.
+E _Giliai_ įkvėpk.
+E Iš olos išgirdome _žemą_ garsą.
+C seklus = Vaikai maudosi sekliame vandenyje.
+C žemas = Lubos labai žemos.
+C aukštas = Siena yra dviejų metrų aukščio.
+T Jei šalia yra *voice* arba *sound*, versk _žemas_; jei *water*, *hole* arba *snow* – _gilus_.
+T Gilus miegas yra *a deep sleep*, o „kietai miegantis“ – *fast asleep*.
+I Kalbant apie balsą, priešingybė yra *high*, apie vandenį – *shallow*.
+I Žemas stalas ar žema kaina yra *low*, o ne *deep*.
+
+@ pot | Puodas • Vazonas • Arbatinukas
+X Pagrindinė mintis: *pot* yra gilus, apvalus indas: maistui virti – _puodas_, augalams – _vazonas_, arbatai – _arbatinukas_ (kavai – kavinukas).
+X Indą patikslina prieš jį einantis žodis: *flowerpot* – _vazonas_, *teapot* – _arbatinukas_.
+X *A pot of* rodo, kas viduje: *a pot of tea* – _arbatinukas_ arbatos.
+E _Puode_ yra sriubos.
+E Šiam augalui reikia didesnio _vazono_.
+E Užsisakėme _arbatinuką_ arbatos dviem.
+E Kas plaus _puodus_?
+E Balkone ji turi _vazonų_ su prieskoninėmis žolelėmis.
+C keptuvė = Iškepk kiaušinius keptuvėje.
+C virdulys = Virdulys verda.
+C stiklainis = Atidaryk medaus stiklainį.
+T *Kettle* skirtas vandeniui užvirinti, *teapot* – arbatai užplikyti.
+T *Pots and pans* kartu yra virtuvės _puodai_ ir keptuvės.
+I *Pot* yra gilesnis, su dviem rankenomis arba dangčiu; *pan* paprastai turi vieną ilgą rankeną.
+I Šnekamojoje kalboje *pot* yra ir _marihuana_. Tai supranti iš konteksto: *smoke pot*.
+
+@ total | Bendra suma • Visiškas
+X Pagrindinė mintis: *total* yra viskas kartu. Kaip daiktavardis – _bendra suma_, kaip būdvardis – _bendras_ arba _visiškas_.
+X Su skaičiais *total* reiškia _bendras_: *the total price* – _bendra_ kaina.
+X Su žodžiais *disaster*, *silence* arba *stranger* jis reiškia _visiškas_: *a total stranger* – _visiškai_ nepažįstamas žmogus.
+E _Bendra suma_ yra keturiasdešimt eurų.
+E Vakarėlis buvo _visiška_ katastrofa.
+E Kokia yra _bendra_ kelionės kaina?
+E Sėdėjome _visiškoje_ tyloje.
+E Patikrink _bendras sumas_ puslapio apačioje.
+C suma = Jis sumokėjo didelę pinigų sumą.
+C visas = Ji suvalgė visą tortą.
+C dalis = Tai tik dalis istorijos.
+T Jei šalia yra skaičius arba pinigai, tai _bendra suma_; jei jausmas ar įvykis – _visiškas_.
+T *In total* reiškia _iš viso_: *There were ten of us in total.* – _Iš viso_ mūsų buvo dešimt.
+I Prieveiksmis yra *totally*: *I totally forgot.* – Aš _visiškai_ pamiršau.
+I Sakyk *a total of ten people* – _iš viso_ dešimt žmonių. Prielinksnis yra *of*.
+
+@ practise | Praktikuotis • Verstis praktika (profesine)
+X Pagrindinė mintis: *practise* reiškia daryti ką nors vėl ir vėl: _praktikuotis_, kad mokėtum geriau, arba _verstis praktika_ pagal savo profesiją.
+X Po *practise* einantis veiksmažodis yra su -ing: *practise speaking* – _praktikuotis_ kalbėti.
+X _Verstis praktika_ sakoma apie gydytojus ir teisininkus, o apie tikėjimą – praktikuoti: *practise law* – _dirbti teisininku_.
+E Ji kasdien _praktikuojasi_ skambinti pianinu.
+E Daktaras Brown čia _verčiasi praktika_ nuo 2005 metų.
+E Sode _repetavome_ savo šokį.
+E Tau reikia _praktikuotis_ statyti automobilį.
+E Jis yra _praktikuojantis_ teisininkas.
+C treniruotis = Jie treniruojasi du kartus per savaitę.
+C kartoti = Pakartok sakinį paskui mane.
+C mokytis; studijuoti = Turiu mokytis kontroliniam.
+T Jei po *practise* eina įgūdis (*the guitar*, *English*), tai _praktikuotis_; jei profesija (*medicine*, *law*) – _verstis praktika_.
+T Britų rašyboje veiksmažodis rašomas su s, o daiktavardis su c: *to practise*, *the practice*.
+I Amerikiečiai abu rašo su c: *practice*.
+I Sakyk *practise swimming*, o ne „practise to swim“.
+
+@ exercise | Pratimas (mokymosi) • Mankšta • Naudotis (teise)
+X Pagrindinė mintis: *exercise* yra veikla, stiprinanti įgūdžius arba kūną: mokymosi _pratimas_ vadovėlyje arba _mankšta_, judėjimas.
+X Kalbant apie judėjimą apskritai, žodis neskaičiuojamas (*do some exercise*), o vienas _pratimas_ yra *an exercise*.
+X Oficialioje kalboje *exercise* su *right* arba *power* reiškia _naudotis_: *exercise your right to vote* – _pasinaudoti_ teise balsuoti.
+E Atlik penktą _pratimą_ dvidešimtame puslapyje.
+E _Mankšta_ naudinga širdžiai.
+E Kiekvienas gali _naudotis_ šia teise.
+E Gramatikos _pratimai_ buvo lengvi.
+E Gydytojas sako, kad turėčiau daugiau _mankštintis_.
+C užduotis = Pirmoji mano užduotis buvo paskambinti klientui.
+C namų darbai = Ar padarei namų darbus?
+C sportas = Koks sportas tau patinka?
+T Jei šalia yra *page*, *grammar* arba numeris, tai _pratimas_; jei *heart*, *gym* arba *healthy* – _mankšta_.
+T _Naudotis_ jis reiškia tik su žodžiais *right*, *power*, *control* ir panašiais.
+I Kai naudojamasi įrankiu ar daiktu, sakoma *use*, o ne *exercise*.
+I Po x raidė c nerašoma: *exercise*. „Excercise“ yra dažna klaida.
+
+@ practice | Praktika (lavinimasis) • Praktika (gydytojo) • Įprasta tvarka
+X Pagrindinė mintis: *practice* yra daiktavardis, reiškiantis tai, kas daroma reguliariai: lavinimosi _praktika_, gydytojo ar teisininko _praktika_ ir _įprasta tvarka_.
+X *In practice* reiškia _praktiškai_, iš tikrųjų, priešingai nei teorijoje.
+X Reikšme _įprasta tvarka_ jis dažnai eina su *common* arba *normal*: *common practice* – _įprastas_ dalykas.
+E Norint išmokti gaminti maistą, reikia _praktikos_.
+E Šioje _praktikoje_ dirba trys gydytojai.
+E Mokėti iš anksto yra _įprasta tvarka_.
+E Trečiadieniais turime choro _repeticiją_.
+E Idėja gera, bet _praktiškai_ ji neveikia.
+C gydytojo kabinetas (Didžiojoje Britanijoje); operacija = Gydytojo kabinetas atidaromas aštuntą.
+C įprotis = Kramtyti nagus yra blogas įprotis.
+C teorija = Teoriškai tai lengva.
+T *Practice makes perfect* yra posakis: _praktika_ suteikia meistriškumo.
+T Choro ar orkestro *practice* lietuviškai yra _repeticija_, sporto komandos – _treniruotė_.
+I Britų rašyboje daiktavardis yra *practice* su c, veiksmažodis – *practise* su s. Amerikiečiai abu rašo *practice*.
+I Studento praktika įmonėje nėra *practice*. Sakyk *work experience*, *internship* arba *placement*.
+
+@ exchange | Mainai • Birža
+X Pagrindinė mintis: *exchange* yra _mainai_: vienas duoda, kitas duoda ką nors už tai. Vieta, kur prekiaujama akcijomis, yra *stock exchange* – _birža_.
+X Kaip veiksmažodis *exchange* reiškia _pakeisti_ arba _apsikeisti_: *exchange phone numbers* – _apsikeisti_ telefono numeriais.
+X *Exchange rate* yra valiutos _keitimo_ kursas.
+E Mūsų mokykla turi _mainų_ programą su viena Ispanijos mokykla.
+E Jis dirba Londono vertybinių popierių _biržoje_.
+E Ar galiu _pakeisti_ šiuos marškinius į didesnius?
+E Po koncerto jie _apsikeitė_ adresais.
+E Ji davė man pomidorų _mainais_ už kiaušinius.
+C keisti; grąža = Grąžą pasilikite.
+C mainytis, susikeisti (šnekamojoje kalboje) = Susikeiskime telefonais vienai dienai.
+C turgus; rinka = Žuvį perkame turguje.
+T Jei prieš jį yra *stock*, tai _birža_; kitais atvejais beveik visada _mainai_.
+T Žiūrėk į prielinksnį: *exchange A for B* – _pakeisti_ A į B.
+I Kai keičiamasi tarpusavyje, daiktavardis yra daugiskaitos: *exchange numbers*, o ne „exchange number“.
+I Kai prekė _pakeičiama_ kita, sakoma *exchange*, o kai už prekę grąžinami pinigai – *refund*.
+
+@ difference | Skirtumas (tarp dalykų) • Skirtumas (skaičių) • Nesutarimai
+X Pagrindinė mintis: *difference* rodo, kad kas nors nevienoda: _skirtumas_ tarp dalykų, _skirtumas_ tarp skaičių, _nesutarimai_ tarp žmonių.
+X Du dalykai siejami žodžiais *between … and*: *the difference between cats and dogs*.
+X _Nesutarimai_ paprastai reiškiami daugiskaita *differences* arba junginiu *a difference of opinion*.
+E Koks _skirtumas_ tarp šių dviejų telefonų?
+E Kainų _skirtumas_ yra dešimt eurų.
+E Jie išsiaiškino savo _nesutarimus_ ir vėl tapo draugais.
+E Nematau jokio _skirtumo_.
+E Brolių amžiaus _skirtumas_ yra treji metai.
+C ginčas, barnis = Jie susiginčijo dėl pinigų.
+C skirtingas, kitoks = Mano sesuo labai skiriasi nuo manęs.
+C panašus = Mūsų paltai panašūs.
+T Jei šalia yra *price*, *age* arba *time*, kalbama apie skaičių _skirtumą_.
+T *Make a difference* reiškia _ką nors pakeisti, padėti_: *Your help made a difference.*
+I *It makes no difference to me* reiškia „man _vis tiek_“.
+I Sakyk *the difference between A and B*, o ne „the difference of A and B“.
+
+@ traffic | Eismas • Nelegali prekyba
+X Pagrindinė mintis: *traffic* yra _eismas_ – automobiliai ir kitas transportas kelyje. Žiniose apie nusikaltimus tai _nelegali prekyba_.
+X Žodis neskaičiuojamas: *a lot of traffic* – intensyvus _eismas_, be daugiskaitos.
+X _Nelegali_ prekė nurodoma po *in*: *the traffic in drugs* – _nelegali prekyba_ narkotikais.
+E Rytais būna intensyvus _eismas_.
+E Policija nori sustabdyti _nelegalią prekybą_ ginklais.
+E Atleisk, kad vėluoju, _eismas_ buvo siaubingas.
+E _Šviesoforas_ neveikia.
+E Naujasis įstatymas turėtų sumažinti _nelegalią prekybą_ laukiniais gyvūnais.
+C transportas = Viešasis transportas čia pigus.
+C prekyba (teisėta) = Prekyba tarp abiejų šalių auga.
+C spūstis = Įstrigome spūstyje.
+T Jei po *traffic* eina *in* ir draudžiama prekė, tai _nelegali prekyba_.
+T _Eismas_ gali būti *heavy* (intensyvus) arba *light* (nedidelis).
+I Nesakyk „many traffic“ arba „traffics“. Taisyklinga *a lot of traffic*.
+I Apie _nelegalią prekybą_ žiniose dažniau rašoma *trafficking*: *drug trafficking*.
+
+@ hide | Paslėpti • Oda (gyvūno)
+X Pagrindinė mintis: *hide* reiškia _paslėpti_ arba _pasislėpti_, tai yra daryti taip, kad niekas nematytų. Visai kita reikšmė yra gyvūno _oda_.
+X Formos: *hide*, *hid*, *hidden*.
+X Gyvūno _oda_ *hide* yra didelio gyvūno, pavyzdžiui, karvės: *a cow's hide*. Iš jos gaminama *leather*.
+E Dovaną ji _paslėpė_ po lova.
+E Batai pagaminti iš buivolo _odos_.
+E Katė mėgsta _slėptis_ spintoje.
+E Kur _paslėpei_ šokoladą?
+E Dramblio _oda_ stora.
+C oda (žmogaus) = Kūdikių oda švelni.
+C oda (gaminiams) = Jis nusipirko odinę striukę.
+C parodyti = Parodyk man savo piešinį.
+T Vaikų žaidimas slėpynės yra *hide-and-seek*: vienas _slepiasi_, kitas ieško.
+T Jei prieš *hide* yra gyvūnas arba *thick*, tai _oda_; kitais atvejais beveik visada _paslėpti_.
+I Žmogaus oda yra *skin*, o ne *hide*.
+I _Pasislėpti_ yra tiesiog *hide*: *He is hiding.* Žodis *himself* paprastai nepridedamas.
+
+@ carriage | Vagonas • Karieta
+X Pagrindinė mintis: *carriage* yra tai, kuo vežami žmonės: traukinio _vagonas_ arba arklių traukiama _karieta_.
+X Reikšmė _vagonas_ yra britiška. Amerikiečiai keleivinį _vagoną_ vadina *car*.
+X _Karieta_ patikslinama žodžiu *horse-drawn*: *a horse-drawn carriage* – arklių traukiama _karieta_.
+E Mūsų vietos yra paskutiniame _vagone_.
+E Karalienė atvyko auksine _karieta_.
+E Šis traukinys turi aštuonis _vagonus_.
+E _Karietą_ traukė du balti žirgai.
+E Ar šiame traukinyje yra tylusis _vagonas_?
+C traukinys = Traukinys pilnas.
+C vežimas = Asilas traukia vežimą.
+C kupė = Mūsų kupė yra su keturiomis lovomis.
+T Jei šalia yra *train* arba *seat*, tai _vagonas_; jei *horses*, *king* arba *queen* – _karieta_.
+T *Cart* veža krovinį ir yra paprastas, *carriage* veža žmones.
+I Raidės ia šiame žodyje tariamos kaip vienas trumpas i – taip pat kaip žodyje *marriage*.
+I Prekinis vagonas britams yra *wagon*, o ne *carriage*.
+
+@ true | Teisingas • Tikras • Ištikimas
+X Pagrindinė mintis: *true* yra tai, kas atitinka tiesą: _teisinga_ istorija, _tikras_ draugas arba _ištikimas_ žmogus, kuris nenuvilia.
+X Prieš *love*, *friend* arba *reason* jis reiškia _tikras_: *true love* – _tikra_ meilė.
+X _Ištikimas_ kam nors yra *true to*: *true to his wife* – _ištikimas_ žmonai.
+E Ar ši istorija _teisinga_?
+E _Tikras_ draugas visada padeda.
+E Ji liko _ištikima_ savo principams.
+E _Tiesa_, kad jis kraustosi į Kanadą.
+E Dabar žinome _tikrąją_ priežastį.
+C neteisingas, melagingas = Žinia buvo melaginga.
+C tikras, realus = Ar tai tikras auksas?
+C tiesa = Pasakyk man tiesą.
+T Užduotyse *true or false* reiškia „_teisinga_ ar neteisinga“.
+T Daiktavardis yra *truth* (_tiesa_), prieveiksmis – *truly* (_tikrai_), be raidės e.
+I Sakyk *That's true* – tai _tiesa_. Apie žmogų, kuris teisus, sakoma *You're right*, o ne „you're true“.
+I *A dream come true* reiškia, kad svajonė _išsipildė_.
+
+@ laundry | Skalbiniai • Skalbykla
+X Pagrindinė mintis: *laundry* yra _skalbiniai_, kurie skalbiami arba ką tik išskalbti, taip pat įmonė, kuri juos skalbia, – _skalbykla_.
+X Skalbti _skalbinius_ yra *do the laundry*.
+X Reikšme _skalbiniai_ žodis neskaičiuojamas: *some laundry*, *a pile of laundry* – _skalbinių_ krūva.
+E Sekmadieniais skalbiu _skalbinius_.
+E Viešbutis paklodes siunčia į _skalbyklą_.
+E Ant lovos yra švarių _skalbinių_.
+E Ji dirba _skalbykloje_ prie ligoninės.
+E Mūsų mieste užsidarė dvi _skalbyklos_.
+C skalbiniai (Didžiojoje Britanijoje) = Pakabink skalbinius lauke.
+C savitarnos skalbykla = Savitarnos skalbykla dirba iki dešimtos.
+C drabužiai = Šie drabužiai nešvarūs.
+T Su *do*, *dirty*, *clean* arba *fold* tai _skalbiniai_; su *in a* arba *to a* – _skalbykla_.
+T Britų namuose dažnai išgirsi *do the washing* – tą patį, ką ir *do the laundry*.
+I Nesakyk „laundries“ apie drabužius. Daugiskaita vartojama tik reikšme _skalbyklos_.
+I Apatiniai yra *underwear*, o patalynė – *bed linen* arba *bedding*, o ne *laundry*.
+
+@ drive away | Nuvažiuoti • Nuvyti
+X Pagrindinė mintis: *drive away* reiškia _nuvažiuoti_ šalin automobiliu. Su papildiniu jis reiškia ir _nuvyti_ arba atbaidyti.
+X Formos: *drive away*, *drove away*, *driven away*.
+X _Nuvyti_ galima ir gyvūnus, ir klientus: *High prices drive away customers.* – Aukštos kainos _atbaido_ klientus.
+E Jis įsėdo į automobilį ir _nuvažiavo_.
+E Šuo _nuvijo_ lapę.
+E _Nenuvažiuok_ be savo krepšio!
+E Dūmai _nuvys_ uodus.
+E Paukščius _nuvijo_ triukšmas.
+C išvykti, išeiti = Išvykstame šeštą.
+C nuvažiuoti (iš karto) = Taksi nuvažiavo.
+C pritraukti = Gėlės pritraukia bites.
+T Jei po *drive away* nėra papildinio, tai _nuvažiuoti_; jei yra (*the fox*, *customers*) – paprastai _nuvyti_.
+T Įvardis eina per vidurį: *drive them away* – _nuvyti_ juos.
+I Išvykti traukiniu ar lėktuvu nėra *drive away*. Sakyk *leave* arba *go away*.
+I Būtasis laikas yra *drove*, o ne „drived“.
+
+@ soft | Minkštas • Tylus (balsas, muzika)
+X Pagrindinė mintis: *soft* reiškia _minkštas_, malonus liesti. Kalbant apie balsą, muziką ir garsą, jis reiškia _tylus_, švelnus.
+X Kalbant apie šviesą ir spalvą, jis reiškia _švelnus_: *soft light* – _švelni_ šviesa.
+X *A soft drink* yra _nealkoholinis_ gėrimas.
+E Ši pagalvė labai _minkšta_.
+E Ji kalbėjo _tyliu_ balsu.
+E Restorane skambėjo _tyli_ muzika.
+E Sviestas per _minkštas_.
+E Ar norėtumėte _nealkoholinio_ gėrimo?
+C kietas; sunkus = Duona kieta.
+C garsus = Radijas per garsus.
+C tylus = Naktį čia labai tylu.
+T Priešingybės: _minkštas_ – *hard*, _tylus_ – *loud*.
+T Prieveiksmis yra *softly*: *speak softly* – kalbėti _tyliai_ ir švelniai.
+I Tylus kambarys yra *a quiet room*, o ne *a soft room*. *Soft* sakoma apie patį garsą.
+I Veiksmažodis yra *soften* – _minkštinti_. Raidė t jame netariama.
+
+@ manner | Būdas • Manieros
+X Pagrindinė mintis: *manner* vienaskaita yra _būdas_, kuriuo kas nors daroma, arba žmogaus elgesys. Daugiskaita *manners* yra _manieros_.
+X Reikšme _būdas_ jis vartojamas su *in*: *in a polite manner* – mandagiu _būdu_.
+X Geros _manieros_ yra *good manners*, blogos – *bad manners*.
+E Jis atsakė ramiu _būdu_.
+E Vaikų _manieros_ geros.
+E Kalbėti pilna burna – blogos _manieros_.
+E Darbas buvo atliktas profesionaliu _būdu_.
+E Kur tavo _manieros_? Pasakyk ačiū!
+C būdas; kelias = Tai greičiausias būdas išmokti.
+C elgesys = Jo elgesys mokykloje geras.
+C mandagus = Padavėjas buvo labai mandagus.
+T Raidė s gale keičia reikšmę: *manner* – _būdas_, *manners* – _manieros_.
+T Kasdienėje kalboje _būdas_ paprastai yra *way*; *manner* skamba oficialiai.
+I Nesakyk „he has a good manner“, jei turi galvoje mandagumą. Taisyklinga *he has good manners*.
+I *Manner* ir *manor* (dvaras) tariami vienodai.
+
+@ far | Toli • Daug (geriau)
+X Pagrindinė mintis: *far* reiškia _toli_. Prieš aukštesnįjį laipsnį jis reiškia _daug_: *far better* – _daug_ geriau.
+X Aukštesnysis laipsnis yra *further* arba *farther* – _toliau_.
+X Apie atstumą klausiama *How far*: *How far is it?* – Kaip _toli_ tai yra?
+E Ar paplūdimys _toli_ nuo čia?
+E Ši knyga _daug_ geresnė už filmą.
+E Gyvename _netoli_ stoties.
+E Naujasis kelias _daug_ saugesnis.
+E Kaip _toli_ gali nuplaukti?
+C arti = Parduotuvė yra arti mano namų.
+C ilgas; ilgai = Tai ilgas kelias.
+C daug = Šiandien jaučiuosi daug geriau.
+T Jei po *far* eina *better*, *more* arba kitas aukštesniojo laipsnio žodis, versk _daug_.
+T *So far* reiškia _iki šiol_: *So far, so good.*
+I Su skaičiumi *far* nevartojamas: *It's two kilometres away*, o ne „It's two kilometres far“.
+I Teigiamuose sakiniuose paprastai sakoma *a long way*: *It's a long way from here.* *Far* dažniau vartojamas klausimuose ir neiginiuose.
+
+@ further | Toliau • Papildomas
+X Pagrindinė mintis: *further* yra *far* aukštesnysis laipsnis – _toliau_. Prieš daiktavardį jis reiškia _papildomas_, dar vienas.
+X Kalbant apie atstumą, tinka ir *further*, ir *farther*. Reikšme _papildomas_ tinka tik *further*.
+X _Papildoma_ informacija oficialiame tekste yra *further information* arba *further details*.
+E Nebegaliu eiti _toliau_.
+E Norėdami _papildomos_ informacijos, skambinkite šiuo numeriu.
+E Bankas yra truputį _toliau_ šia gatve.
+E Ar turite _daugiau_ klausimų?
+E Muziejus uždarytas iki _atskiro_ pranešimo.
+C toli = Mano mokykla netoli.
+C daugiau, dar = Ar galiu gauti dar arbatos?
+C papildomas = Mums reikia papildomos kėdės.
+T Jei po *further* eina daiktavardis (*information*, *questions*), versk _papildomas_ arba _daugiau_.
+T Jei šalia yra *walk*, *go* arba *down the road*, versk _toliau_.
+I Aukščiausiasis laipsnis yra *furthest* arba *farthest* – _toliausiai_.
+I Britams *further education* yra mokymasis po mokyklos, bet ne universitete; universitetas yra *higher education*.
+
+@ workshop | Dirbtuvės • Praktinis seminaras
+X Pagrindinė mintis: *workshop* yra vieta, kur dirbama įrankiais, – _dirbtuvės_. Taip vadinamas ir užsiėmimas, kuriame mokomasi darant, – _praktinis seminaras_.
+X Dalyvauti _seminare_ yra *attend* arba *take part in*: *attend a workshop*.
+X Tema nurodoma po *on* arba žodžiu priekyje: *a workshop on stress*, *a dance workshop*.
+E Senelis yra savo _dirbtuvėse_.
+E Dalyvavau fotografijos _praktiniame seminare_.
+E _Dirbtuvės_ pilnos senų įrankių.
+E _Praktinis seminaras_ apie sveiko maisto gaminimą trunka dvi valandas.
+E Festivalis siūlo vaikams nemokamas _kūrybines dirbtuves_.
+C autoservisas; garažas = Mano automobilis yra autoservise.
+C paskaita = Paskaita buvo per ilga.
+C gamykla, fabrikas = Jos tėvas dirba batų fabrike.
+T Jei yra *tools*, medis arba remontas, tai _dirbtuvės_; jei *attend*, *on* arba tema – _praktinis seminaras_.
+T Per *lecture* klausomasi, per *workshop* dalyviai patys dirba.
+I Nors žodyje yra *shop*, tai nėra parduotuvė.
+I Dailininko dirbtuvė paprastai yra *studio*, o ne *workshop*.
+
+@ fairly | Gana • Sąžiningai
+X Pagrindinė mintis: *fairly* prieš būdvardį reiškia _gana_, po veiksmažodžio – _sąžiningai_, teisingai.
+X _Gana_ yra vidutinis laipsnis: daugiau nei „truputį“, bet mažiau nei „labai“.
+X _Sąžiningai_ kilęs iš būdvardžio *fair* (_sąžiningas, teisingas_): *a fair price*.
+E Kambarys _gana_ didelis.
+E Mokytojas su visais elgiasi _sąžiningai_.
+E Pažįstu jį _gana_ gerai.
+E Pinigus jie pasidalijo _sąžiningai_.
+E Autobusas važiuoja _gana_ dažnai.
+C gana = Filmas buvo gana geras.
+C labai = Ši gatvė labai siaura.
+C atvirai, nemeluojant = Atvirai pasakyk, ką manai.
+T Žiūrėk į vietą: *fairly* + *big* – _gana_, *treat* + žmogus + *fairly* – _sąžiningai_.
+T Laipsnis stiprėja taip: *a bit* – *fairly* – *very*.
+I „Atvirai sakant“ yra *honestly* arba *to be honest*, o ne *fairly*.
+I Prieš aukštesnįjį laipsnį *fairly* nededamas: sakyk *a bit bigger*, o ne „fairly bigger“.
+
+@ cover up | Uždengti • Nuslėpti
+X Pagrindinė mintis: *cover up* reiškia pridengti taip, kad nesimatytų: _uždengti_ kūną ar daiktą arba _nuslėpti_ klaidą ir nusikaltimą.
+X Be papildinio jis reiškia _apsirengti, prisidengti_: *Cover up, it's sunny!*
+X _Nuslėpti_ paprastai yra blogas poelgis: *cover up a mistake* – _nuslėpti_ klaidą.
+E Šįvakar _uždenk_ augalus, bus šalta.
+E Įmonė bandė _nuslėpti_ avariją.
+E Saulėje _prisidenk_, kitaip nudegsi.
+E Jis melavo, kad _nuslėptų_ savo klaidą.
+E Skylę ji _uždengė_ paveikslu.
+C apkloti, uždengti = Sniegas apklojo laukus.
+C slėpti = Jis negali nuslėpti savo džiaugsmo.
+C pripažinti = Ji pripažino savo klaidą.
+T Jei papildinys yra *mistake*, *crime* arba *truth*, tai _nuslėpti_; jei augalas, kūnas ar skylė – _uždengti_.
+T Daiktavardis *cover-up* su brūkšneliu yra _tiesos slėpimas_.
+I Įvardis eina per vidurį: *cover it up*, o ne „cover up it“.
+I Paprastas „uždengti“ yra *cover*; *up* priduria, kad uždengiama visiškai arba slepiant.
+
+@ tongue | Liežuvis • Kalba
+X Pagrindinė mintis: *tongue* yra _liežuvis_ burnoje. Kadangi liežuviu kalbama, žodis gali reikšti ir _kalbą_.
+X Reikšme _kalba_ jis beveik visada vartojamas su *mother* arba *native*: *mother tongue* – gimtoji _kalba_.
+X _Liežuvį_ turi ir batas bei liepsna.
+E Gydytojas apžiūrėjo mano _liežuvį_.
+E Latvių kalba yra mano gimtoji _kalba_.
+E Nusideginau _liežuvį_ sriuba.
+E Jie kalbėjo svetima _kalba_.
+E Šunys per karštį buvo iškišę _liežuvius_.
+C kalba = Kiek kalbų moki?
+C burna = Prašom išsižioti.
+C dantis = Man kliba dantis.
+T Jei prieš jį yra *mother*, *native* arba *foreign*, tai _kalba_; kitais atvejais – _liežuvis_.
+T Posakis *It's on the tip of my tongue* panašus į lietuvišką: man tai sukasi ant _liežuvio_ galo.
+I Įprastas žodis kalbai yra *language*: *I speak two languages*, o ne „two tongues“.
+I Tariama „tang“: paskutinės raidės ue netariamos.
+
+@ hunch | Nuojauta • Kūprintis
+X Pagrindinė mintis: *hunch* kaip daiktavardis yra _nuojauta_ – jausmas be įrodymų. Kaip veiksmažodis jis reiškia _kūprintis_, susilenkti.
+X Reikšme _nuojauta_ jis vartojamas su *have a hunch*: *I have a hunch that…* – turiu _nuojautą_, kad…
+X Apie laikyseną dažnai sakoma *hunched over*: _susikūprinęs_ virš ko nors.
+E Turėjau _nuojautą_, kad paskambinsi.
+E _Nesikūprink_ prie kompiuterio.
+E Mano _nuojauta_ buvo teisinga.
+E Jis sėdėjo _susikūprinęs_ prie knygų.
+E Detektyvas pasikliovė _nuojauta_ ir rado žiedą.
+C spėjimas; spėti = Spėk!
+C jausmas = Turiu dėl to blogą jausmą.
+C lenkti, sulenkti = Sulenk kelius.
+T Jei prieš jį yra *a* arba *my*, tai _nuojauta_; jei po jo yra *back*, *shoulders* arba *over*, kalbama apie laikyseną – _kūprintis_.
+T *Hunch* remiasi jausmu, *guess* gali būti visiškai atsitiktinis spėjimas.
+I *Hunch* yra šnekamosios kalbos žodis. Oficialiau _nuojauta_ yra *intuition* arba *suspicion*.
+I Nesupainiok su *lunch*: skiriasi tik pirmoji raidė.
+
+@ discount | Nuolaida • Neatsižvelgti, atmesti
+X Pagrindinė mintis: *discount* kaip daiktavardis yra kainos _nuolaida_. Kaip veiksmažodis oficialioje kalboje jis reiškia _neatsižvelgti_ į kokią nors mintį ar galimybę, ją _atmesti_.
+X Padeda kirtis: _nuolaida_ yra DIScount, _neatsižvelgti_ paprastai yra disCOUNT.
+X _Nuolaidos_ dydis rašomas priekyje: *a 20% discount* – 20 % _nuolaida_.
+E Ar studentams taikoma _nuolaida_?
+E Per greitai _neatmesk_ jos idėjos.
+E Šiems batams gavau dešimties procentų _nuolaidą_.
+E Policija į jo pasakojimą _neatsižvelgė_.
+E Sausį parduotuvė siūlo dideles _nuolaidas_.
+C išpardavimas; pardavimas = Vasaros išpardavimas prasideda rytoj.
+C ignoruoti = Jis ignoravo mano žinutę.
+C pinigų grąžinimas = Noriu atgauti pinigus.
+T Jei šalia yra kaina arba procentai, tai _nuolaida_; jei *idea*, *possibility* arba *story* – _neatsižvelgti_.
+T *Discounted price* yra _sumažinta_ kaina.
+I Prekė nurodoma po *on*: *a discount on shoes* – _nuolaida_ batams.
+I Nesupainiok: *sale* yra laikas, kai daug kas pigiau; *discount* yra pats kainos sumažinimas.
+
+@ fork | Šakutė • Kelio išsišakojimas
+X Pagrindinė mintis: *fork* yra _šakutė_. Vieta, kur vienas kelias išsiskiria į du, atrodo panašiai – tai _kelio išsišakojimas_.
+X Sode *fork* arba *garden fork* yra _šakės_ žemei kasti.
+X _Išsišakojimas_ patikslinamas žodžiais *in the road* arba *in the path*: *a fork in the road*.
+E Kepsniui reikia peilio ir _šakutės_.
+E Ties _kelio išsišakojimu_ pasuk į kairę.
+E Stalčiuje nėra švarių _šakučių_.
+E Priėjome _kelio išsišakojimą_ ir sustojome.
+E Jis sukasė sodą _šakėmis_.
+C šaukštas = Pamaišyk tai šaukštu.
+C peilis = Šis peilis neaštrus.
+C sankryža = Sankryžoje važiuok tiesiai.
+T Prie stalo tai _šakutė_, su žodžiais *road*, *path* arba *left* – _kelio išsišakojimas_.
+T Sakyk *a knife and fork*: angliškai peilis eina pirmas, o antro *a* nereikia.
+I *Fork* yra du keliai iš vieno, *crossroads* – vieta, kur keliai susikerta.
+I „Valgyti _šakute_“ yra *eat with a fork*: su artikeliu *a*.
+
+@ strange | Keistas • Svetimas
+X Pagrindinė mintis: *strange* reiškia _keistas_, neįprastas. Kalbant apie vietą ar žmogų, gali reikšti ir _svetimas_, nepažįstamas.
+X _Svetimas_ kam nors yra *strange to*: *The city was strange to me.* – Miestas man buvo _svetimas_.
+X Žodis *stranger* turi dvi reikšmes: aukštesnysis laipsnis _keistesnis_ ir daiktavardis _nepažįstamasis_: *He is a stranger.*
+E Šiąnakt sapnavau _keistą_ sapną.
+E Ji negalėjo užmigti _svetimoje_ lovoje.
+E _Keista_, kad jis nepaskambino.
+E Nelipk į _svetimą_ automobilį.
+E Šis pienas _keistai_ kvepia.
+C keistas, savotiškas (šnekamojoje kalboje) = Tai buvo keistas klausimas.
+C užsienio, svetimas = Jis kalba dviem užsienio kalbomis.
+C pažįstamas = Tavo veidas atrodo pažįstamas.
+T Jei turi galvoje „nepažįstamas“ (*a strange house*, *a strange town*), versk _svetimas_; jei „neįprastas“ – _keistas_.
+T Priešingybės: _keistas_ – *normal*, _svetimas_ – *familiar*.
+I Užsienio kalba yra *a foreign language*, o ne „a strange language“.
+I *A strange man* gali būti ir _keistas_, ir _svetimas_ vyras. Aiškiau yra *a man I don't know*.
+
+@ nurse | Slaugytoja • Žindyti (kūdikį)
+X Pagrindinė mintis: *nurse* yra _slaugytoja_ arba _slaugytojas_. Veiksmažodis reiškia _slaugyti_ ligonį arba _žindyti_ kūdikį.
+X Angliškas žodis tinka ir moteriai, ir vyrui. Jei reikia patikslinti, sakoma *a male nurse* – _slaugytojas_.
+X Reikšmę _žindyti_ atpažinsi iš žodžių *baby* arba *mother*: *a nursing mother* – kūdikį _žindanti_ motina.
+E _Slaugytoja_ pamatavo man temperatūrą.
+E Ji _žindo_ kūdikį gretimame kambaryje.
+E Mano brolis yra _slaugytojas_.
+E _Slaugytojos_ dirba ir naktį.
+E Jis metus _slaugė_ savo sergantį tėvą.
+C gydytojas = Gydytojas jus dabar priims.
+C žindyti = Ji žindė visus savo vaikus.
+C rūpintis, prižiūrėti = Ar gali prižiūrėti mano katę?
+T Jei po *nurse* eina *the baby*, tai paprastai _žindyti_; jei *a sick person* – _slaugyti_.
+T *Nursery* yra vaikų darželis arba vaikų kambarys, o ligonių slauga yra *nursing*.
+I Kasdienėje kalboje „_žindyti_“ aiškiau pasako *breastfeed*.
+I Ligoninėje galima kreiptis tiesiog *Nurse!*, o į gydytoją – *Doctor!*
+
+@ link | Nuoroda (internete) • Grandis (grandinės)
+X Pagrindinė mintis: *link* yra tai, kas jungia: _nuoroda_ tinklalapyje, grandinės _grandis_ arba dviejų dalykų _ryšys_.
+X Reikšme _ryšys_ jis vartojamas su *between*: *a link between smoking and cancer* – _ryšys_ tarp rūkymo ir vėžio.
+X Kaip veiksmažodis *link* reiškia _sieti_, _jungti_: *The bridge links the two towns.*
+E Spustelėk šią _nuorodą_.
+E Viena grandinės _grandis_ nutrūkusi.
+E Nusiunčiau tau vaizdo įrašo _nuorodą_.
+E Juvelyras išėmė iš mano laikrodžio apyrankės dvi _grandis_.
+E Tunelis _jungia_ salą su žemynu.
+C grandinė = Šuo pririštas prie grandinės.
+C ryšys; jungtis = Interneto ryšys lėtas.
+C svetainė = Mūsų svetainė nauja.
+T Jei šalia yra *click* arba *send*, tai _nuoroda_; jei *chain* – _grandis_.
+T *The weakest link* yra silpniausia _grandis_ – taip sakoma ir apie žmogų komandoje.
+I _Nuoroda_ atidaroma taip: *click on*, pavyzdžiui, *click on the link*. Galima sakyti ir *click the link*.
+I Tai, kur veda _nuoroda_, nurodoma po *to*: *a link to the page* – _nuoroda_ į puslapį.
+
+@ project | Projektas • Prognozuoti • Projektuoti (į ekraną)
+X Pagrindinė mintis: *project* kaip daiktavardis yra _projektas_, suplanuotas darbas. Kaip veiksmažodis jis reiškia „mesti į priekį“: _prognozuoti_ ateitį arba _projektuoti_ vaizdą į ekraną.
+X Kirtis keičiasi: daiktavardis yra PROject, veiksmažodis – proJECT.
+X Reikšme _prognozuoti_ dažnai vartojama neveikiamoji rūšis: *is projected to grow* – _prognozuojama_, kad augs.
+E Mūsų mokyklos _projektas_ yra apie upes.
+E _Prognozuojama_, kad kitais metais pardavimai augs.
+E Filmą jie _projektavo_ ant baltos sienos.
+E Ji dirba prie dviejų _projektų_.
+E _Projektas_ turi būti baigtas iki birželio.
+C planas = Koks tavo planas šiandienai?
+C numatyti, nuspėti = Niekas negali numatyti ateities.
+C ekranas = Ekranas per tamsus.
+T Jei šalia yra skaičiai ir ateitis, tai _prognozuoti_; jei *onto* ir siena ar ekranas – _projektuoti_.
+T Prietaisas, kuris _projektuoja_ vaizdą, yra *projector* – projektorius.
+I Dirbti prie _projekto_ yra *work on a project*, o ne „work at a project“.
+I Įstatymo ar sutarties projektas (juodraštis) yra ne *project*, o *draft*.
+
+@ tour | Ekskursija • Gastrolės
+X Pagrindinė mintis: *tour* yra kelionė ar ėjimas per kelias vietas: turistams – _ekskursija_, muzikantams – _gastrolės_.
+X _Ekskursija_ su gidu yra *a guided tour*, o vieta nurodoma po *of*: *a tour of the castle*.
+X Būti _gastrolėse_ yra *be on tour*, be artikelio.
+E Dalyvavome _ekskursijoje_ po senamiestį.
+E Grupė yra _gastrolėse_ Japonijoje.
+E _Ekskursija_ po muziejų vyksta anglų kalba.
+E Pirmosios jų pasaulinės _gastrolės_ prasideda kovą.
+E Jie automobiliu _apkeliavo_ Italiją.
+C išvyka, kelionė = Vykome į išvyką prie ežero.
+C kelionė, kelias = Kelionė truko penkias valandas.
+C gidas; vadovas (knyga) = Mūsų gidas buvo labai linksmas.
+T Jei šalia yra *guided*, *museum* arba *city*, tai _ekskursija_; jei *band*, *concert* arba *world* – _gastrolės_.
+T *Tour* paprastai veda per kelias vietas iš eilės, *trip* gali būti į vieną vietą.
+I Mokyklos ekskursija yra *a school trip*, o ne *a school tour*.
+I Sakyk *a tour of London*, o ne „a tour in London“, jei apžiūrimas pats miestas.
+
+@ magazine | Žurnalas • Dėtuvė (ginklo)
+X Pagrindinė mintis: *magazine* paprastai yra skaitomas _žurnalas_. Kalbant apie ginklus, tai _dėtuvė_, į kurią dedami šoviniai.
+X _Žurnalo_ rūšį pasako prieš jį einantis žodis: *a sports magazine*, *a women's magazine*.
+X Abi reikšmės kilo iš bendros minties „saugykla“: vienoje kaupiami straipsniai, kitoje – šoviniai.
+E Šį _žurnalą_ skaitau kiekvieną mėnesį.
+E Kareivis įdėjo į ginklą naują _dėtuvę_.
+E Laukiamajame yra keli seni _žurnalai_.
+E _Dėtuvė_ buvo tuščia, todėl jis negalėjo šauti.
+E Jos nuotrauka yra ant _žurnalo_ viršelio.
+C laikraštis = Tėtis per pusryčius skaito laikraštį.
+C parduotuvė = Sekmadieniais parduotuvė nedirba.
+C mokslinis žurnalas; dienoraštis = Straipsnis buvo išspausdintas medicinos žurnale.
+T Jei šalia yra *read*, *cover* arba *article*, tai _žurnalas_; jei *gun* arba *soldier* – _dėtuvė_.
+T *Magazine* yra apie madą, sportą ir pramogas, *journal* – apie mokslą.
+I *Magazine* nėra parduotuvė, nors skamba panašiai į rusišką žodį. Parduotuvė yra *shop* arba *store*.
+I Sakyk *in a magazine* (straipsnyje), bet *on the cover* (ant viršelio).
+
+@ drain | Nutekamasis vamzdis • Nukošti • Išsekinti (jėgas)
+X Pagrindinė mintis: *drain* yra skysčio nutekėjimas. Daiktavardis yra _nutekamasis vamzdis_, veiksmažodis – _nukošti_ vandenį, o perkeltine reikšme – _išsekinti_ jėgas.
+X Virtuvėje *drain* vartojamas kalbant apie makaronus, bulves ir daržoves: nupilti vandenį.
+X Žmogus, kuriam nebeliko jėgų, yra *drained* – _išsekęs_, o varginantis darbas yra *draining*.
+E Plaukai užkemša _nutekamąjį vamzdį_.
+E _Nukošk_ makaronus ir įpilk padažo.
+E Ilgas susirinkimas _išsekino_ visas mano jėgas.
+E Nepilk aliejaus į _nutekamąjį vamzdį_.
+E Po egzamino jaučiausi visiškai _išsekęs_.
+C kriauklė, plautuvė = Puodeliai yra plautuvėje.
+C vamzdis = Vamzdis leidžia vandenį.
+C pilti = Įpilk pieno į stiklinę.
+T Jei po *drain* eina maistas, tai _nukošti_; jei *energy* arba *strength* – _išsekinti_.
+T Daiktavardį atpažinsi iš *the*: *the drain is blocked* – _nutekamasis vamzdis_ užsikimšęs.
+I Posakis *down the drain* reiškia „_vėjais, veltui_“: *All that money went down the drain.*
+I *Drain* yra skylė arba vamzdis, plautuvė yra *sink* – nesupainiok jų.
+
+@ settlement | Gyvenvietė • Susitarimas (ginče) • Apmokėjimas (sąskaitos)
+X Pagrindinė mintis: *settlement* kilęs iš *settle* (apsigyventi; sutvarkyti). Tai _gyvenvietė_, kurioje žmonės pradeda gyventi, _susitarimas_ ginče arba sąskaitos _apmokėjimas_.
+X Su reikšme _susitarimas_ vartojamas veiksmažodis *reach*: *reach a settlement* – pasiekti _susitarimą_.
+X Reikšmė _apmokėjimas_ yra oficiali, bankų ir įmonių kalbos.
+E Šioje saloje buvo vikingų _gyvenvietė_.
+E Abi įmonės pasiekė _susitarimą_.
+E Sąskaitos _apmokėjimas_ truko dvi savaites.
+E Pirmosios _gyvenvietės_ buvo prie upės.
+E Pagal skyrybų _susitarimą_ ji gavo didelę sumą.
+C kaimas = Mano seneliai gyvena kaime.
+C susitarimas, sutartis = Pasirašėme sutartį.
+C mokėjimas = Mokėjimas gautas.
+T Istorijoje ir archeologijoje tai _gyvenvietė_; su *court*, *divorce* arba *reach* – _susitarimas_; su *bill* arba *account* – _apmokėjimas_.
+T Veiksmažodis yra *settle*: *settle a bill* – _apmokėti_ sąskaitą.
+I Kasdienėje kalboje apie sąskaitą sakyk *pay the bill*; *settlement* čia skamba labai oficialiai.
+I Rašoma su dviem t ir e po jų: *settlement*, o ne „settlment“.
+
+@ conclusion | Išvada • Pabaiga
+X Pagrindinė mintis: *conclusion* yra tai, kas eina gale: mąstymo rezultatas – _išvada_ – arba teksto ar įvykio _pabaiga_.
+X Padaryti _išvadą_ yra *come to* arba *draw*: *come to the conclusion that…* – prieiti prie _išvados_, kad…
+X *In conclusion* kalbos ar straipsnio gale reiškia _pabaigoje_.
+E Priėjau prie _išvados_, kad jis teisus.
+E Tavo rašinio _pabaiga_ per trumpa.
+E Kokias _išvadas_ galime iš to padaryti?
+E _Pabaigoje_ norėčiau jums visiems padėkoti.
+E Likome iki pasirodymo _pabaigos_.
+C pabaiga, galas = Filmo pabaigoje verkiau.
+C sprendimas = Ar jau priėmei sprendimą?
+C įvadas = Pirmiausia perskaityk įvadą.
+T Jei po *conclusion* eina *that*, tai _išvada_; jei *of* ir tekstas ar renginys – _pabaiga_.
+T Rašinys: *introduction* pradžioje, *conclusion* gale.
+I Sakyk *come to a conclusion* arba *draw a conclusion*, o ne „make a conclusion“.
+I *Jump to conclusions* reiškia _skubėti daryti išvadas_.
+
+@ send off | Išsiųsti • Pašalinti iš aikštės
+X Pagrindinė mintis: *send off* reiškia siųsti šalin: laišką ar siuntinį – _išsiųsti_, o žaidėją – _pašalinti iš aikštės_.
+X Futbole dažnai vartojama neveikiamoji rūšis: *be sent off* – būti _pašalintam_, paprastai su raudona kortele.
+X Formos: *send off*, *sent off*, *sent off*.
+E Prašymą _išsiunčiau_ vakar.
+E Teisėjas _pašalino iš aikštės_ du žaidėjus.
+E Ar jau _išsiuntei_ siuntinį?
+E Jį _pašalino iš aikštės_ pirmajame kėlinyje.
+E _Išsiųsk_ formą iki penktadienio.
+C siųsti = Atsiųsk man žinutę.
+C išlydėti = Išlydėjome ją oro uoste.
+C gauti = Ar gavai mano el. laišką?
+T Jei papildinys yra *letter*, *form* arba *parcel*, tai _išsiųsti_; jei *player* – _pašalinti_.
+T *Send off for something* reiškia _paprašyti atsiųsti_ arba užsisakyti ką nors paštu.
+I Įvardis eina per vidurį: *send it off*, o ne „send off it“.
+I Amerikiečiai apie žaidėjo _pašalinimą_ paprastai sako *eject*: *He was ejected from the game.*
