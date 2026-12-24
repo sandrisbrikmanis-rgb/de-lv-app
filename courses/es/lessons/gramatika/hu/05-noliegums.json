@@ -1,0 +1,348 @@
+{
+ "id": "pageNegation",
+ "title": "Senki, semmi, soha, sem",
+ "subtitle": "nadie, nada, nunca, tampoco",
+ "intro": "A spanyolban, akárcsak a magyarban, egy mondatban két tagadás is lehet. Csak abban van különbség, hogy mikor kell a „nem”.",
+ "sections": [
+  {
+   "title": "A legfontosabb szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nadie*",
+       "senki",
+       "emberekről"
+      ],
+      [
+       "*nada*",
+       "semmi, semmit",
+       "dolgokról"
+      ],
+      [
+       "*nunca*",
+       "soha"
+      ],
+      [
+       "*ninguno, ninguna*",
+       "egyik sem, senki",
+       "egy meghatározott csoportból"
+      ],
+      [
+       "*tampoco*",
+       "sem, szintén nem"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No hay nadie en casa.",
+       "Nincs otthon senki."
+      ],
+      [
+       "No quiero nada.",
+       "Nem akarok semmit."
+      ],
+      [
+       "Luis no canta nunca.",
+       "Luis soha nem énekel."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguien",
+       "valaki"
+      ],
+      [
+       "algo",
+       "valami, valamit"
+      ],
+      [
+       "también",
+       "is"
+      ],
+      [
+       "todavía",
+       "még"
+      ],
+      [
+       "ya no",
+       "már nem"
+      ],
+      [
+       "todavía no",
+       "még nem"
+      ],
+      [
+       "la carne",
+       "hús"
+      ],
+      [
+       "el tiempo",
+       "idő"
+      ],
+      [
+       "la verdad",
+       "igazság"
+      ],
+      [
+       "saber (yo sé)",
+       "tudni (tudom)"
+      ],
+      [
+       "conocer (yo conozco)",
+       "ismerni (ismerem)"
+      ],
+      [
+       "mis",
+       "az én (több dolog)"
+      ],
+      [
+       "fumar",
+       "dohányozni"
+      ],
+      [
+       "dormir",
+       "aludni"
+      ],
+      [
+       "el bebé",
+       "kisbaba"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mikor kell a *no*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha a *nadie, nada, nunca, ninguno* vagy *tampoco* az ige után áll, az ige elé *no* kell. Ha az ige előtt áll, nincs *no*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*No viene nadie.*",
+       "Nem jön senki.",
+       "*no* + ige + *nadie*"
+      ],
+      [
+       "*Nadie viene.*",
+       "Senki nem jön.",
+       "*nadie* + ige, *no* nélkül"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Nunca como carne.",
+       "Soha nem eszem húst."
+      ],
+      [
+       "No como carne nunca.",
+       "Nem eszem húst soha."
+      ],
+      [
+       "Nadie sabe la verdad.",
+       "Senki nem tudja az igazságot."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ha a *nada* tárgy („semmit”), általában az ige után áll: *No veo nada.* — Nem látok semmit."
+    },
+    {
+     "t": "text",
+     "s": "Egy mondatban több ilyen szó is lehet: *Nunca dice nada.* — Soha nem mond semmit."
+    }
+   ]
+  },
+  {
+   "title": "*nadie, nada, ninguno*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha a „senkit” vagy a „senkinek” tárgy vagy részeshatározó, a *nadie* elé *a* kerül, ugyanúgy, mint más személyek elé."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No conozco a nadie aquí.",
+       "Nem ismerek itt senkit."
+      ],
+      [
+       "No le digo nada a nadie.",
+       "Nem mondok senkinek semmit."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *ninguno, ninguna* akkor használatos, ha egy meghatározott csoportról van szó: közülük egyik sem. Hímnemű főnév előtt az alakja *ningún* (11. lecke)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ninguno de mis amigos fuma.",
+       "Egyik barátom sem dohányzik."
+      ],
+      [
+       "No conozco a ninguna de estas mujeres.",
+       "Egyiket sem ismerem ezek közül a nők közül."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *nada* azt is jelentheti, hogy „egyáltalán nem”: *No me gusta nada.* — Egyáltalán nem tetszik nekem."
+    }
+   ]
+  },
+  {
+   "title": "*también* és *tampoco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*también* — is (igen), *tampoco* — sem. A *también no* ebben a jelentésben nem használatos."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo tiempo. — Yo tampoco.",
+       "Nincs időm. — Nekem sincs."
+      ],
+      [
+       "Pablo no viene y Ana tampoco.",
+       "Pablo nem jön, és Ana sem."
+      ],
+      [
+       "Yo tampoco lo sé.",
+       "Én sem tudom."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *me gusta* szerkezetű mondatra így felelünk: *a mí también* vagy *a mí tampoco*, nem pedig *yo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me gusta esta sopa. — A mí tampoco.",
+       "Nem ízlik nekem ez a leves. — Nekem sem."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*todavía no* és *ya no*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*todavía no*",
+       "még nem",
+       "még nem kezdődött el, vagy nem történt meg"
+      ],
+      [
+       "*ya no*",
+       "már nem",
+       "régen így volt, most nincs így"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé todavía no habla.",
+       "A kisbaba még nem beszél."
+      ],
+      [
+       "El abuelo ya no trabaja.",
+       "Nagyapa már nem dolgozik."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Magyarul azt mondjuk: „senki nem jön”, de a spanyolban a *Nadie no viene* ebben a jelentésben hibás. Helyesen: *Nadie viene* vagy *No viene nadie*."
+    },
+    {
+     "t": "text",
+     "s": "Tagadó mondatban a „valaki” és a „valami” megváltozik: *alguien* → *nadie*, *algo* → *nada*. *¿Ves algo? — No, no veo nada.* — Látsz valamit? — Nem, nem látok semmit."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nincs senki az udvaron.",
+       "No hay nadie en el patio."
+      ],
+      [
+       "Ő soha nem dohányzik. (kezdd a *nunca* szóval)",
+       "Nunca fuma."
+      ],
+      [
+       "Ma nem csinálok semmit.",
+       "Hoy no hago nada."
+      ],
+      [
+       "Senki nem dolgozik. (kezdd a *nadie* szóval)",
+       "Nadie trabaja."
+      ],
+      [
+       "Nem segítek senkinek.",
+       "No ayudo a nadie."
+      ],
+      [
+       "María nem akar énekelni. Én sem.",
+       "María no quiere cantar. Yo tampoco."
+      ],
+      [
+       "A gyerekek még nem alszanak.",
+       "Los niños todavía no duermen."
+      ],
+      [
+       "Már nem itt lakunk.",
+       "Ya no vivimos aquí."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 20. lecke után ajánlott"
+}

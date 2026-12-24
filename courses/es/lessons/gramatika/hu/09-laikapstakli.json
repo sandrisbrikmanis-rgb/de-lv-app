@@ -1,0 +1,389 @@
+{
+ "id": "pageWeather",
+ "title": "Időjárás, éhség",
+ "subtitle": "hace frío, llueve, tengo hambre",
+ "intro": "Magyarul azt mondjuk: „hideg van” és „éhes vagyok”. A spanyolban itt nem a „lenni” ige áll, hanem az *hace* (csinál) és a *tengo* (van nekem).",
+ "sections": [
+  {
+   "title": "Háromféleképpen fejezhetjük ki",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "hideg van",
+       "*hace* + főnév: milyen az idő"
+      ],
+      [
+       "*llueve*",
+       "esik az eső",
+       "elég egyetlen szó"
+      ],
+      [
+       "*tengo hambre*",
+       "éhes vagyok",
+       "*tener* + főnév: hogyan érzi magát valaki"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy hace frío.",
+       "Ma hideg van."
+      ],
+      [
+       "Llueve mucho.",
+       "Nagyon esik az eső."
+      ],
+      [
+       "Tengo hambre.",
+       "Éhes vagyok."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el frío",
+       "hideg (főnév)"
+      ],
+      [
+       "el calor",
+       "hőség, meleg (főnév)"
+      ],
+      [
+       "el sol",
+       "nap (égitest)"
+      ],
+      [
+       "el viento",
+       "szél"
+      ],
+      [
+       "el tiempo",
+       "idő"
+      ],
+      [
+       "la niebla",
+       "köd"
+      ],
+      [
+       "llover",
+       "esni (az eső)",
+       "*llueve* — esik az eső"
+      ],
+      [
+       "nevar",
+       "havazni",
+       "*nieva* — havazik"
+      ],
+      [
+       "el invierno",
+       "tél"
+      ],
+      [
+       "la nube",
+       "felhő"
+      ],
+      [
+       "el hambre",
+       "éhség (nőnemű)"
+      ],
+      [
+       "la sed",
+       "szomjúság"
+      ],
+      [
+       "el sueño",
+       "álmosság"
+      ],
+      [
+       "el miedo",
+       "félelem"
+      ],
+      [
+       "la prisa",
+       "sietség"
+      ],
+      [
+       "la razón",
+       "igazság (hogy valakinek igaza van); ok"
+      ],
+      [
+       "frío, fría",
+       "hideg (melléknév)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hace* — milyen az idő",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "hideg van"
+      ],
+      [
+       "*hace calor*",
+       "meleg van"
+      ],
+      [
+       "*hace sol*",
+       "süt a nap"
+      ],
+      [
+       "*hace viento*",
+       "fúj a szél"
+      ],
+      [
+       "*hace buen tiempo*",
+       "jó idő van"
+      ],
+      [
+       "*hace mal tiempo*",
+       "rossz idő van"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Az *hace* alak itt nem változik. A *bueno* és a *malo* a *tiempo* előtt elveszti az -o végződést: *buen tiempo*, *mal tiempo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué tiempo hace?",
+       "Milyen az idő?"
+      ],
+      [
+       "En verano hace mucho calor.",
+       "Nyáron nagyon meleg van."
+      ],
+      [
+       "Hoy hace sol, pero también hace viento.",
+       "Ma süt a nap, de fúj a szél is."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llueve*, *nieva*, *hay niebla*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az „esni” (az eső) *llover*, a „havazni” *nevar*. Az időjárásról csak egy alakot használunk: *llueve* (esik), *nieva* (havazik). Ködről és felhőkről az *hay* szóval beszélünk."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llueve y los niños están en casa.",
+       "Esik az eső, és a gyerekek otthon vannak."
+      ],
+      [
+       "En enero nieva mucho.",
+       "Januárban sokat havazik."
+      ],
+      [
+       "Hay niebla en el bosque.",
+       "Az erdőben köd van."
+      ],
+      [
+       "Hoy hay muchas nubes.",
+       "Ma sok a felhő."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*tengo hambre* — éhes vagyok",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*tener hambre*",
+       "éhesnek lenni"
+      ],
+      [
+       "*tener sed*",
+       "szomjasnak lenni"
+      ],
+      [
+       "*tener sueño*",
+       "álmosnak lenni"
+      ],
+      [
+       "*tener frío*",
+       "fázni"
+      ],
+      [
+       "*tener calor*",
+       "melegének lenni (melege van)"
+      ],
+      [
+       "*tener miedo*",
+       "félni"
+      ],
+      [
+       "*tener prisa*",
+       "sietni"
+      ],
+      [
+       "*tener razón*",
+       "igaza lenni (igaza van)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Csak a *tener* igét ragozzuk: *tengo, tienes, tiene* … Az utána álló szó nem változik: férfi, nő és több ember is ugyanúgy mondja."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños tienen hambre.",
+       "A gyerekek éhesek."
+      ],
+      [
+       "¿Tienes sed?",
+       "Szomjas vagy?"
+      ],
+      [
+       "María tiene frío.",
+       "María fázik."
+      ],
+      [
+       "Tenemos prisa.",
+       "Sietünk."
+      ],
+      [
+       "Elena tiene razón.",
+       "Elenának igaza van."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A „nagyon” itt *mucho* vagy *mucha*, nem pedig *muy*, mert a *frío*, az *hambre* és a *sed* főnév."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mucho*",
+       "*frío, calor, sol, viento, sueño, miedo*"
+      ],
+      [
+       "*mucha*",
+       "*hambre, sed, prisa, razón*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo mucho sueño.",
+       "Nagyon álmos vagyok."
+      ],
+      [
+       "Pablo tiene mucha sed.",
+       "Pablo nagyon szomjas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "A hideget a spanyol háromféleképpen fejezi ki. Nézd meg, ki fázik, vagy mi hideg:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En la montaña hace frío.",
+       "A hegyekben hideg van. (időjárás)"
+      ],
+      [
+       "Tengo frío.",
+       "Fázom. (egy ember érzi a hideget)"
+      ],
+      [
+       "La sopa está fría.",
+       "Hideg a leves. (dolog)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *Soy frío* nem azt jelenti, hogy „fázom”: olyan emberre mondják, aki hűvös másokkal."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ma meleg van.",
+       "Hoy hace calor."
+      ],
+      [
+       "Télen nagyon hideg van.",
+       "En invierno hace mucho frío."
+      ],
+      [
+       "Esik az eső, és fúj a szél.",
+       "Llueve y hace viento."
+      ],
+      [
+       "Nagyon éhes vagyok.",
+       "Tengo mucha hambre."
+      ],
+      [
+       "Siettek? (barátoknak; jelen idő)",
+       "¿Tenéis prisa?"
+      ],
+      [
+       "Nagyapa álmos.",
+       "El abuelo tiene sueño."
+      ],
+      [
+       "Igazad van.",
+       "Tienes razón."
+      ],
+      [
+       "Hideg a víz.",
+       "El agua está fría."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 20. lecke után ajánlott"
+}

@@ -1,0 +1,299 @@
+{
+ "id": "pageAccident",
+ "title": "Véletlenül: elfelejtettem, leejtettem",
+ "subtitle": "se me ha olvidado, se me cayó",
+ "intro": "Ha valami véletlenül történik, magyarul gyakran azt mondjuk: „leejtettem”, mintha mi tettük volna. A spanyol inkább így fejezi ki: „leesett, és ez velem történt”.",
+ "sections": [
+  {
+   "title": "„Velem történt”, nem pedig „én tettem”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Először a *se* áll, aztán a *me, te, le* … (nekem, neked, neki), végül az ige. Ez azt mutatja, hogy valami véletlenül történt, nem pedig azt, hogy valaki akarta."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha caído el vaso.",
+       "Leejtettem a poharat. (véletlenül)"
+      ],
+      [
+       "Se me ha olvidado la llave.",
+       "Elfelejtettem a kulcsot."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "caerse → *caído*",
+       "leesni"
+      ],
+      [
+       "olvidarse",
+       "elfelejtődni, kimenni valakinek a fejéből"
+      ],
+      [
+       "romperse → *roto*",
+       "eltörni (magától), összetörni"
+      ],
+      [
+       "quemarse",
+       "odaégni, megégni"
+      ],
+      [
+       "acabarse",
+       "elfogyni"
+      ],
+      [
+       "ocurrirse",
+       "eszébe jutni"
+      ],
+      [
+       "ayer",
+       "tegnap"
+      ],
+      [
+       "las gafas",
+       "szemüveg"
+      ],
+      [
+       "el móvil",
+       "mobiltelefon"
+      ],
+      [
+       "el café",
+       "kávé"
+      ],
+      [
+       "la idea",
+       "ötlet, gondolat"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hogyan képezzük",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me ha caído*",
+       "leejtettem"
+      ],
+      [
+       "*se te ha caído*",
+       "leejtetted"
+      ],
+      [
+       "*se le ha caído*",
+       "leejtette (férfi vagy nő)",
+       "„Ön leejtette” is, ha az illető *usted*"
+      ],
+      [
+       "*se nos ha caído*",
+       "leejtettük"
+      ],
+      [
+       "*se os ha caído*",
+       "leejtettétek"
+      ],
+      [
+       "*se les ha caído*",
+       "leejtették"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *se* nem változik; a *me, te, le* … változik. A tagadó *no* a legelejére kerül: *No se me ha olvidado.* — Nem felejtettem el."
+    },
+    {
+     "t": "text",
+     "s": "Az ige a dologgal egyezik, nem a személlyel. Egy dolog — *ha*, több dolog — *han*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha roto el plato.",
+       "Eltört a tányérom."
+      ],
+      [
+       "Se me han roto los platos.",
+       "Eltörtek a tányérjaim."
+      ],
+      [
+       "Se te ha olvidado el gorro.",
+       "Elfelejtetted a sapkát."
+      ],
+      [
+       "¿Se os han olvidado las llaves?",
+       "Elfelejtettétek a kulcsokat?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ha megnevezzük a személyt, *a* kerül elé, és a *le* vagy *les* megmarad:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A María se le ha caído la cuchara.",
+       "María leejtette a kanalat."
+      ],
+      [
+       "A los niños se les ha roto el trineo.",
+       "A gyerekeknek eltört a szánkójuk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tegnap: *se me cayó*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Arra, ami tegnap vagy régebben történt, azt a múlt időt használjuk, amelyikbe a *canté* tartozik (a „Múlt idő” oldal):"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me cayó* — *se me cayeron*",
+       "leejtettem",
+       "egy dolog — több dolog"
+      ],
+      [
+       "*se me olvidó* — *se me olvidaron*",
+       "elfelejtettem"
+      ],
+      [
+       "*se me rompió* — *se me rompieron*",
+       "eltört (nekem)"
+      ],
+      [
+       "*se me quemó* — *se me quemaron*",
+       "odaégett (nekem)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer se me cayeron las gafas al agua.",
+       "Tegnap a vízbe esett a szemüvegem."
+      ],
+      [
+       "El lunes se le olvidó el cuaderno.",
+       "Hétfőn elfelejtette a füzetet. (ő)"
+      ],
+      [
+       "Ayer se nos quemó la sopa.",
+       "Tegnap odaégett a levesünk."
+      ],
+      [
+       "A la abuela se le rompió el espejo.",
+       "Nagymamának eltört a tükre."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Még három gyakori kifejezés",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha acabado el café.",
+       "Elfogyott a kávém."
+      ],
+      [
+       "Se me ha ocurrido una idea.",
+       "Eszembe jutott egy ötlet."
+      ],
+      [
+       "Se me olvidó llamar a Ana.",
+       "Elfelejtettem felhívni Anát."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Az utolsó mondatban a *se me olvidó* után alapalak áll: elfelejtettem megtenni valamit."
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "A helyes sorrend *se me*, nem pedig *me se*."
+    },
+    {
+     "t": "text",
+     "s": "Az *He roto el plato.* jelentése „eltörtem a tányért”: én tettem. A *Se me ha roto el plato.* jelentése „eltört a tányérom”: véletlenül történt."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Eltört a poharam. (épp most; *se me*)",
+       "Se me ha roto el vaso."
+      ],
+      [
+       "Ma elfelejtettem a füzetet. (*se me*)",
+       "Hoy se me ha olvidado el cuaderno."
+      ],
+      [
+       "Tegnap leejtette a mobilját. (egy nő; *se le*)",
+       "Ayer se le cayó el móvil."
+      ],
+      [
+       "Elfelejtetted a kulcsot? (ma; *se te*)",
+       "¿Se te ha olvidado la llave?"
+      ],
+      [
+       "Elfogyott a tejünk. (épp most; *se nos*)",
+       "Se nos ha acabado la leche."
+      ],
+      [
+       "Tegnap Luisnak eltört a szemüvege. (*se le*)",
+       "Ayer a Luis se le rompieron las gafas."
+      ],
+      [
+       "Leejtettem a tányérokat. (épp most; *se me*)",
+       "Se me han caído los platos."
+      ],
+      [
+       "Tegnap odaégett a kenyerem. (*se me*)",
+       "Ayer se me quemó el pan."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A „Múlt idő” oldal után ajánlott"
+}

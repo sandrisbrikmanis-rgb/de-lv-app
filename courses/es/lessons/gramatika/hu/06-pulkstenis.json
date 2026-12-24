@@ -1,0 +1,388 @@
+{
+ "id": "pageTime",
+ "title": "Az óra és az idő",
+ "subtitle": "¿Qué hora es? ¿A qué hora?",
+ "intro": "Itt megtanulod megmondani, hány óra van, hánykor történik valami, és mennyi idő múlva lesz.",
+ "sections": [
+  {
+   "title": "A két legfontosabb kérdés",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿Qué hora es?*",
+       "Hány óra van?",
+       "a válasz: *es la* … vagy *son las* …"
+      ],
+      [
+       "*¿A qué hora?*",
+       "Hánykor?",
+       "a válasz: *a la* … vagy *a las* …"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué hora es? — Son las cinco.",
+       "Hány óra van? — Öt óra van."
+      ],
+      [
+       "¿A qué hora cenas? — A las ocho.",
+       "Hánykor vacsorázol? — Nyolckor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la hora",
+       "óra; időpont"
+      ],
+      [
+       "el minuto",
+       "perc"
+      ],
+      [
+       "el cuarto",
+       "negyed"
+      ],
+      [
+       "media",
+       "fél"
+      ],
+      [
+       "once",
+       "tizenegy"
+      ],
+      [
+       "doce",
+       "tizenkettő"
+      ],
+      [
+       "veinte",
+       "húsz"
+      ],
+      [
+       "la mañana",
+       "reggel, délelőtt"
+      ],
+      [
+       "el mediodía",
+       "dél"
+      ],
+      [
+       "la tarde",
+       "délután"
+      ],
+      [
+       "la noche",
+       "este, éjszaka"
+      ],
+      [
+       "la medianoche",
+       "éjfél"
+      ],
+      [
+       "el lunes",
+       "hétfőn"
+      ],
+      [
+       "el sábado",
+       "szombaton"
+      ],
+      [
+       "estudiar",
+       "tanulni"
+      ],
+      [
+       "la reunión",
+       "értekezlet"
+      ],
+      [
+       "el tren",
+       "vonat"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "empezar (empieza)",
+       "elkezdeni, elkezdődni (kezdődik)"
+      ],
+      [
+       "cenar",
+       "vacsorázni"
+      ],
+      [
+       "llamar",
+       "felhívni"
+      ],
+      [
+       "dormir",
+       "aludni"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hány óra van?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az egy óra *es la una*, a többi óránál *son las* áll. A *la, las* névelő azért kell, mert a *la hora, las horas* szót értjük oda."
+    },
+    {
+     "t": "text",
+     "s": "Fél óráig a perceket az *y* szóval adjuk hozzá. Fél után a következő órából vonjuk le őket a *menos* szóval."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Es la una.*",
+       "Egy óra van.",
+       "1.00"
+      ],
+      [
+       "*Son las dos.*",
+       "Két óra van.",
+       "2.00"
+      ],
+      [
+       "*Son las dos y diez.*",
+       "Két óra tíz perc van.",
+       "2.10"
+      ],
+      [
+       "*Son las dos y cuarto.*",
+       "Negyed három van.",
+       "2.15"
+      ],
+      [
+       "*Son las dos y media.*",
+       "Fél három van.",
+       "2.30"
+      ],
+      [
+       "*Son las tres menos cuarto.*",
+       "Háromnegyed három van.",
+       "2.45"
+      ],
+      [
+       "*Son las tres menos cinco.*",
+       "Öt perc múlva három óra.",
+       "2.55"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mexikóban a *menos* helyett gyakran a *para* szót használják: *cuarto para las tres* — háromnegyed három."
+    }
+   ]
+  },
+  {
+   "title": "Hánykor?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az óra elé *a* kerül: *a la una*, *a las dos*. A napszakot az óra után a *de* szóval tesszük hozzá: *de la mañana, de la tarde, de la noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La reunión es a las cinco de la tarde.",
+       "Az értekezlet délután ötkor van."
+      ],
+      [
+       "El tren sale a las siete y media de la mañana.",
+       "A vonat reggel fél nyolckor indul."
+      ],
+      [
+       "La película empieza a las nueve menos cuarto.",
+       "A film háromnegyed kilenckor kezdődik."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sobre las seis*",
+       "hat óra körül"
+      ],
+      [
+       "*a mediodía*",
+       "délben"
+      ],
+      [
+       "*a medianoche*",
+       "éjfélkor"
+      ],
+      [
+       "*de dos a cuatro*",
+       "kettőtől négyig"
+      ],
+      [
+       "*desde las dos hasta las cuatro*",
+       "kettőtől négyig"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Reggel, este, hétfőn",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha nem mondunk pontos órát, *por la mañana, por la tarde, por la noche* a helyes. A „ma délután”, „ma este” elöljárószó nélkül áll: *esta tarde, esta noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Por la mañana bebo café.",
+       "Reggel kávét iszom."
+      ],
+      [
+       "¿Qué haces esta noche?",
+       "Mit csinálsz ma este?"
+      ],
+      [
+       "El sábado por la tarde jugamos en el patio.",
+       "Szombaton délután az udvaron játszunk."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A hét napjai elé nem teszünk *en* elöljárószót: *el lunes* — hétfőn, *los lunes* — hétfőnként."
+    }
+   ]
+  },
+  {
+   "title": "Egy óra múlva, egy órával ezelőtt",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dentro de una hora*",
+       "egy óra múlva",
+       "mostantól előre számolva"
+      ],
+      [
+       "*hace una hora*",
+       "egy órával ezelőtt",
+       "mostantól visszafelé számolva"
+      ],
+      [
+       "*después de la cena*",
+       "a vacsora után",
+       "valamilyen esemény után"
+      ],
+      [
+       "*antes de comer*",
+       "evés előtt",
+       "valamilyen esemény előtt"
+      ],
+      [
+       "*a partir del lunes*",
+       "hétfőtől kezdve"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te llamo dentro de diez minutos.",
+       "Tíz perc múlva felhívlak."
+      ],
+      [
+       "Después de comer, el abuelo duerme una hora.",
+       "Evés után nagyapa egy órát alszik."
+      ],
+      [
+       "A partir del lunes trabajo por la tarde.",
+       "Hétfőtől kezdve délután dolgozom."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "A magyar a „negyed három”, a „fél három” és a „háromnegyed három” kifejezésben is a következő órát nevezi meg. A spanyol fél óráig az előzőt: 2.15 *las dos y cuarto*, 2.30 *las dos y media*, nem pedig *las tres y media*."
+    },
+    {
+     "t": "text",
+     "s": "Az *el reloj* az óra mint tárgy. Az időpont *la hora*."
+    },
+    {
+     "t": "text",
+     "s": "Ne keverd össze a két kifejezést: a „múlva” *dentro de*, az „után” *después de*. A mostantól számított „egy óra múlva” tehát *dentro de una hora*."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Egy óra van.",
+       "Es la una."
+      ],
+      [
+       "Fél hat van.",
+       "Son las cinco y media."
+      ],
+      [
+       "Háromnegyed tíz van.",
+       "Son las diez menos cuarto."
+      ],
+      [
+       "Hánykor kezdődik a film?",
+       "¿A qué hora empieza la película?"
+      ],
+      [
+       "Este kilenckor vacsorázunk.",
+       "Cenamos a las nueve de la noche."
+      ],
+      [
+       "Délután María a kertben dolgozik.",
+       "Por la tarde María trabaja en el jardín."
+      ],
+      [
+       "A vonat öt perc múlva indul.",
+       "El tren sale dentro de cinco minutos."
+      ],
+      [
+       "Hétfőnként kettőtől négyig tanulok. (a *de … a* szerkezettel)",
+       "Los lunes estudio de dos a cuatro."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 20. lecke után ajánlott"
+}

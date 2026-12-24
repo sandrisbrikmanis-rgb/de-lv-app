@@ -1,0 +1,363 @@
+{
+ "id": "pagePossessives",
+ "title": "Az enyém, a tied, az övé",
+ "subtitle": "mi, tu, su, mío",
+ "intro": "A birtokos szavak azt mutatják, kié valami. A spanyolban van egy rövid alak, amely a főnév előtt áll, és egy hosszú alak, amely önállóan is használható.",
+ "sections": [
+  {
+   "title": "A rövid és a hosszú alak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mi libro*",
+       "a könyvem",
+       "rövid alak: a főnév előtt"
+      ],
+      [
+       "*El libro es mío.*",
+       "A könyv az enyém.",
+       "hosszú alak: utána nincs főnév"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano vive en Riga.",
+       "A fivérem Rigában él."
+      ],
+      [
+       "¿Dónde está tu mochila?",
+       "Hol van a táskád?"
+      ],
+      [
+       "Este bolígrafo es mío.",
+       "Ez a toll az enyém."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "los padres",
+       "szülők"
+      ],
+      [
+       "el abrigo",
+       "kabát"
+      ],
+      [
+       "el paraguas",
+       "esernyő"
+      ],
+      [
+       "las gafas",
+       "szemüveg"
+      ],
+      [
+       "la maleta",
+       "bőrönd"
+      ],
+      [
+       "el vecino, la vecina",
+       "szomszéd, szomszédasszony"
+      ],
+      [
+       "el nombre",
+       "név (emberé)"
+      ],
+      [
+       "nuevo, nueva",
+       "új (dologról)"
+      ],
+      [
+       "simpático, simpática",
+       "kedves, szimpatikus"
+      ],
+      [
+       "¿de quién?",
+       "kié?"
+      ],
+      [
+       "¿cuál?",
+       "melyik?; mi? (név, cím, szám)"
+      ],
+      [
+       "los hijos",
+       "gyerekek (valaki fiai és lányai); fiúk is (valaki fiai)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mi, tu, su* — a főnév előtt",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "egy dolog",
+      "több dolog"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mi",
+       "mis"
+      ],
+      [
+       "tú",
+       "tu",
+       "tus"
+      ],
+      [
+       "él / ella",
+       "su",
+       "sus"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "su",
+       "sus"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Az *-s* végződés azt mutatja, hogy több dologról van szó, nem pedig azt, hogy több a tulajdonos: *su libro* — a könyve vagy a könyvük, *sus libros* — a könyvei vagy a könyveik."
+    },
+    {
+     "t": "text",
+     "s": "Nem szerint csak a *nuestro* és a *vuestro* változik, és a dologgal egyezik: *nuestro coche*, *nuestra casa*. Névelőt nem teszünk elé: *mi casa*, nem pedig *la mi casa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mis padres trabajan mucho.",
+       "A szüleim sokat dolgoznak."
+      ],
+      [
+       "Tus amigos son muy simpáticos.",
+       "A barátaid nagyon kedvesek."
+      ],
+      [
+       "Nuestra casa es pequeña.",
+       "A házunk kicsi."
+      ],
+      [
+       "¿Vuestros hijos van a la escuela?",
+       "A gyerekeitek iskolába járnak?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mexikóban nem használják a *vosotros* alakot, ezért ott a *vuestro* helyett is *su* járja."
+    }
+   ]
+  },
+  {
+   "title": "*su* — az ő könyve, az ő könyvük vagy az Ön könyve",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *su* nagyon sok mindent jelenthet. A jelentés többnyire kiderül a beszélgetésből. Ha pontosabban kell fogalmazni, azt mondjuk: *de él, de ella, de ellos, de usted*, vagy megnevezzük az illetőt."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Señora García, ¿es este su abrigo?",
+       "García asszony, ez az Ön kabátja?"
+      ],
+      [
+       "Luis y Ana viven aquí. La casa es de ella.",
+       "Luis és Ana itt lakik. A ház az övé. (a nőé)"
+      ],
+      [
+       "El coche de Pablo es nuevo.",
+       "Pablo autója új."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mío, tuyo, suyo* — utána nincs főnév",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "egy dolog",
+      "több dolog"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mío, mía",
+       "míos, mías"
+      ],
+      [
+       "tú",
+       "tuyo, tuya",
+       "tuyos, tuyas"
+      ],
+      [
+       "él / ella",
+       "suyo, suya",
+       "suyos, suyas"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "suyo, suya",
+       "suyos, suyas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ezek az alakok nemben és számban a dologgal egyeznek: *el abrigo es mío*, *la maleta es mía*, *las gafas son mías*. A *ser* után általában nincs névelő."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Es tuyo este paraguas?",
+       "A tied ez az esernyő?"
+      ],
+      [
+       "Estas llaves no son mías.",
+       "Ezek a kulcsok nem az enyémek."
+      ],
+      [
+       "Mi coche es rojo y el tuyo es azul.",
+       "Az én autóm piros, a tied pedig kék."
+      ],
+      [
+       "Elena es amiga mía.",
+       "Elena a barátnőm. (az egyik barátnőm)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Névelővel a jelentése „az enyém, a tied” (egy bizonyos dologról): *el mío, la mía, los tuyos*. A hosszú alak a főnév után is állhat: *un amigo mío* — egy barátom."
+    }
+   ]
+  },
+  {
+   "title": "Kié ez?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha egy dologról van szó, így kérdezünk: *¿De quién es …?*, ha többről, akkor így: *¿De quién son …?*. A válasz *Es de* + a személy neve vagy *Es mío*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿De quién es este abrigo? — Es de mi hermana.",
+       "Kié ez a kabát? — A lánytestvéremé."
+      ],
+      [
+       "¿De quién son estas gafas? — Son mías.",
+       "Kié ez a szemüveg? — Az enyém."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "A „saját” jelentésre a spanyolban általában nem kell külön szó: a *mi, tu, su* közül aszerint választunk, ki a cselekvő. *Busco mi libro.* — Keresem a könyvemet. *Pablo busca su libro.* — Pablo keresi a könyvét (a sajátját vagy valaki másét — ez a beszélgetésből derül ki, akárcsak a magyarban)."
+    },
+    {
+     "t": "text",
+     "s": "A testrészek és a rajtunk lévő ruhák előtt gyakran névelő áll, nem pedig *mi*: *Levanto la mano.* — Felemelem a kezem."
+    },
+    {
+     "t": "text",
+     "s": "Az ékezet megváltoztatja a jelentést: *tu* — a te …, *tú* — te; *mi* — az én …, *mí* — engem, nekem (elöljárószó után: *para mí*)."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "A lánytestvérem egy iskolában dolgozik.",
+       "Mi hermana trabaja en una escuela."
+      ],
+      [
+       "Hol vannak a kulcsaid?",
+       "¿Dónde están tus llaves?"
+      ],
+      [
+       "A szomszédaink kedvesek.",
+       "Nuestros vecinos son simpáticos."
+      ],
+      [
+       "Mi a neved? (a *cuál* szóval)",
+       "¿Cuál es tu nombre?"
+      ],
+      [
+       "Ez a bőrönd nem az enyém.",
+       "Esta maleta no es mía."
+      ],
+      [
+       "Kié ez a táska?",
+       "¿De quién es esta mochila?"
+      ],
+      [
+       "Ez Pablo táskája.",
+       "Es la mochila de Pablo."
+      ],
+      [
+       "María ír az anyjának.",
+       "María le escribe a su madre."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 20. lecke után ajánlott"
+}

@@ -1,0 +1,315 @@
+{
+ "id": "pageWhich",
+ "title": "Melyik és milyen",
+ "subtitle": "¿cuál?, ¿qué?, ¡qué…!",
+ "intro": "A *¿cuál?* szóval azt kérdezzük: „melyik ezek közül?”. A *¡qué…!* szóval felkiáltunk: „milyen szép!”, „milyen nagy!”.",
+ "sections": [
+  {
+   "title": "Melyik? Milyen? Milyen…!",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿cuál?*, *¿cuáles?*",
+       "melyik? melyek?",
+       "választás több közül; közvetlenül utána általában nem áll főnév"
+      ],
+      [
+       "*¿qué libro?*",
+       "melyik könyv? milyen könyv?",
+       "közvetlenül a *qué* után főnév áll"
+      ],
+      [
+       "*¡qué grande!*",
+       "milyen nagy!",
+       "felkiáltás"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu mochila?",
+       "Melyik a te táskád?"
+      ],
+      [
+       "¿Qué libro lees?",
+       "Milyen könyvet olvasol?"
+      ],
+      [
+       "¡Qué grande es el perro!",
+       "Milyen nagy a kutya!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tu, tus",
+       "a te (egy vagy több dolog)"
+      ],
+      [
+       "bonito, bonita",
+       "szép"
+      ],
+      [
+       "el nombre",
+       "név (emberé)"
+      ],
+      [
+       "la dirección",
+       "cím (lakcím)"
+      ],
+      [
+       "el número de teléfono",
+       "telefonszám"
+      ],
+      [
+       "preferir",
+       "jobban szeretni, inkább választani",
+       "*prefiero*, *prefieres*, *prefiere*"
+      ],
+      [
+       "tarde",
+       "késő, későn"
+      ],
+      [
+       "el frío",
+       "hideg (főnév)"
+      ],
+      [
+       "la suerte",
+       "szerencse"
+      ],
+      [
+       "el zapato",
+       "cipő (fél pár)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¿cuál?* — melyik ezek közül?",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *¿cuál?* szóval akkor kérdezünk, ha több közül kell választani. Ha a válaszban többet vársz, mondd azt: *¿cuáles?*. Hímnemben és nőnemben az alak ugyanaz."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál quieres, el rojo o el azul?",
+       "Melyiket kéred, a pirosat vagy a kéket?"
+      ],
+      [
+       "¿Cuál de las casas es más vieja?",
+       "Melyik ház a régebbi?"
+      ],
+      [
+       "¿Cuáles son tus zapatos?",
+       "Melyik a te cipőd?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *¿cuál es…?* kérdéssel a nevet, a címet vagy a számot is megkérdezhetjük. Magyarul ilyenkor általában „mi?” áll: „mi a címed?”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu nombre?",
+       "Mi a neved? (a *cuál* szóval)"
+      ],
+      [
+       "¿Cuál es tu dirección?",
+       "Mi a címed?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *¿qué es…?* kérdéssel azt kérjük, hogy magyarázzák el, mi az: *¿Qué es un granero?* — Mi az a csűr?"
+    }
+   ]
+  },
+  {
+   "title": "Főnév előtt — *¿qué?*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha közvetlenül a kérdőszó után főnév áll, általában *qué* a helyes, akkor is, ha magyarul azt kérdezzük: „melyik?”. A *qué* nem változik. Az elöljárószó elé kerül: *¿en qué…?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué color te gusta más?",
+       "Melyik szín tetszik neked a legjobban?"
+      ],
+      [
+       "¿Qué día viene la abuela?",
+       "Melyik nap jön nagymama?"
+      ],
+      [
+       "¿En qué planta vives?",
+       "Hányadik emeleten laksz?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡qué…!* — milyen…!",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *qué* után melléknevet vagy olyan szót teszünk, mint a *bien* és a *tarde*. Ezután következik az ige."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué altos son los árboles!",
+       "Milyen magasak a fák!"
+      ],
+      [
+       "¡Qué bien cantas!",
+       "Milyen jól énekelsz!"
+      ],
+      [
+       "¡Qué tarde es!",
+       "Milyen késő van!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *qué* után főnév is állhat. Ha melléknév is van mellette, közéjük gyakran *más* kerül."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué frío!",
+       "Milyen hideg van!"
+      ],
+      [
+       "¡Qué suerte tienes!",
+       "Milyen szerencsés vagy!"
+      ],
+      [
+       "¡Qué flores más bonitas!",
+       "Milyen szép virágok!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kész felkiáltások, amelyeket gyakran fogsz hallani:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "¡Qué bien!",
+       "De jó!"
+      ],
+      [
+       "¡Qué pena!",
+       "De kár!"
+      ],
+      [
+       "¡Qué rico!",
+       "De finom!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "A magyarban más szó kérdez a mennyiségre, és más fejez ki csodálkozást, a spanyolban ugyanígy van. A „hány?”, „mennyi?” megfelelője *cuánto*, *cuánta*, *cuántos*, *cuántas*. Ha egy tulajdonságon csodálkozunk („milyen szép!”), *qué* a helyes."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuántos años tienes?",
+       "Hány éves vagy?"
+      ],
+      [
+       "¡Qué alto eres!",
+       "Milyen magas vagy!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ha emberre kérdezünk („ki?”), a *¿quién?* a helyes: *¿Quién canta?* — Ki énekel?"
+    },
+    {
+     "t": "text",
+     "s": "Kérdésben és felkiáltásban a *qué*, a *cuál* és a *cuánto* szót ékezettel írjuk."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Melyik a te házad?",
+       "¿Cuál es tu casa?"
+      ],
+      [
+       "Melyek a te kulcsaid?",
+       "¿Cuáles son tus llaves?"
+      ],
+      [
+       "Milyen dalt énekelsz?",
+       "¿Qué canción cantas?"
+      ],
+      [
+       "Mi a telefonszámod? (a *cuál* szóval)",
+       "¿Cuál es tu número de teléfono?"
+      ],
+      [
+       "Melyiket szereted jobban, a nagyot vagy a kicsit? (kutyáról; a *preferir* igével)",
+       "¿Cuál prefieres, el grande o el pequeño?"
+      ],
+      [
+       "Milyen kicsi a ház!",
+       "¡Qué pequeña es la casa!"
+      ],
+      [
+       "Milyen jól rajzolsz!",
+       "¡Qué bien dibujas!"
+      ],
+      [
+       "Milyen szép kert! (a *más* szóval)",
+       "¡Qué jardín más bonito!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 20. lecke után ajánlott"
+}

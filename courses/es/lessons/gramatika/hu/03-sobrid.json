@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Ami éppen most történik",
+ "subtitle": "estoy cantando",
+ "intro": "Magyarul az „énekelek” azt is jelentheti, hogy „éppen most”, és azt is, hogy „általában”. A spanyolban külön alak van arra, ami ebben a pillanatban történik.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — éppen énekelek",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az *estar* + *-ndo* végű alak azt mutatja, hogy a cselekvés éppen folyamatban van: már elkezdődött, de még nem fejeződött be."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "Mit csinálsz (éppen most)?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Éppen levelet írok."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "A gyerekek éppen a kertben játszanak."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "most"
+      ],
+      [
+       "ahora mismo",
+       "éppen most"
+      ],
+      [
+       "todavía",
+       "még, még mindig"
+      ],
+      [
+       "el bebé",
+       "kisbaba"
+      ],
+      [
+       "las gafas",
+       "szemüveg"
+      ],
+      [
+       "la cena",
+       "vacsora"
+      ],
+      [
+       "dormir",
+       "aludni"
+      ],
+      [
+       "llorar",
+       "sírni"
+      ],
+      [
+       "llover",
+       "esni (az eső)"
+      ],
+      [
+       "cocinar",
+       "főzni"
+      ],
+      [
+       "buscar",
+       "keresni"
+      ],
+      [
+       "esperar",
+       "várni"
+      ],
+      [
+       "mis",
+       "az én (több dolog); a saját"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hogyan képezzük?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vedd az *estar* jelen idejű alakját, és tedd hozzá a másik szót: *-ar* → *-ando*, *-er* és *-ir* → *-iendo*. A második szó sem személy, sem nem szerint nem változik."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Néhány szóban megváltozik a magánhangzó: e → i, o → u. Ha az *-iendo* magánhangzó után állna, *-yendo* alakban írjuk."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "alszik"
+      ],
+      [
+       "decir → *diciendo*",
+       "mond"
+      ],
+      [
+       "venir → *viniendo*",
+       "jön"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "követ"
+      ],
+      [
+       "leer → *leyendo*",
+       "olvas"
+      ],
+      [
+       "oír → *oyendo*",
+       "hall"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "A kisbaba éppen alszik."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Mit olvasol?"
+      ],
+      [
+       "Está lloviendo.",
+       "Esik az eső."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ana most nem dolgozik."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *no* az *estar* előtt áll. A *me, te, lo, se* szócskát az *estar* elé tesszük, vagy a végéhez kapcsoljuk; ilyenkor ékezetet is írunk: *Lo estoy buscando* vagy *Estoy buscándolo* — éppen keresem."
+    }
+   ]
+  },
+  {
+   "title": "*canta* vagy *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Luis egy iskolában dolgozik. (általában, ez a munkája)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Luis dolgozik. (éppen most)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "Elena nagyon jól énekel. (általában)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Elena a konyhában énekel. (éppen most)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Az egyszerű jelen idő is vonatkozhat erre a pillanatra: *¿Qué haces?* — Mit csinálsz? A *-ndo* végű alak viszont kiemeli, hogy éppen most történik."
+    }
+   ]
+  },
+  {
+   "title": "Még mindig csinálni: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *seguir* igét „követni” jelentésben már ismered. A *-ndo* végű alakkal azt jelenti: „folytatni, még mindig csinálni valamit”. Ugyanígy használjuk a *continuar* igét."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "A gyerek még mindig sír."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Még mindig Rigában élek."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "A kisbaba még alszik."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az „ülni” és az „állni” a spanyolban nem *-ndo* végű alak: *está sentado* — ül, *está de pie* — áll."
+    },
+    {
+     "t": "text",
+     "s": "A *ser, estar, tener, querer* és *poder* igénél azt, ami most van, általában egyszerű jelen időben mondjuk: *Ahora tengo tiempo.* — Most van időm. Ugyanígy az *ir* és a *venir* igénél: *¿Adónde vas?* — Hová mész?"
+    },
+    {
+     "t": "text",
+     "s": "Jövőbeli tervekre ezt az alakot nem használjuk, bár az angol így tesz. „Holnap dolgozom” spanyolul *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nagyapa éppen most alszik.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Vacsorát főzünk. (éppen most)",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "Kivel beszélsz? (éppen most)",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "María egy könyvet olvas. (éppen most)",
+       "María está leyendo un libro."
+      ],
+      [
+       "A szemüvegemet keresem. (éppen most)",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Még mindig esik az eső. (a *seguir* igével)",
+       "Sigue lloviendo."
+      ],
+      [
+       "A kertben ülnek.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Várlak. (éppen most)",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 19. lecke után ajánlott"
+}

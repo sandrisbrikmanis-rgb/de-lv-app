@@ -1,0 +1,382 @@
+{
+ "id": "pageTransport",
+ "title": "Közlekedés és hely",
+ "subtitle": "en coche, en casa de Ana, lejos de",
+ "intro": "Autóval menni, Anánál lenni, a várostól messze lakni: a magyar itt ragokat használ, a spanyol pedig elöljárószókat.",
+ "sections": [
+  {
+   "title": "Mivel, kinél, milyen messze",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Voy a la escuela en autobús.",
+       "Autóbusszal megyek az iskolába."
+      ],
+      [
+       "Estoy en casa de Ana.",
+       "Anánál vagyok, az otthonában."
+      ],
+      [
+       "La escuela está lejos del río.",
+       "Az iskola messze van a folyótól."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el autobús",
+       "autóbusz"
+      ],
+      [
+       "el tren",
+       "vonat"
+      ],
+      [
+       "el avión",
+       "repülőgép"
+      ],
+      [
+       "la bicicleta, la bici",
+       "kerékpár, bicikli"
+      ],
+      [
+       "el trabajo",
+       "munka"
+      ],
+      [
+       "la estación",
+       "pályaudvar, állomás"
+      ],
+      [
+       "el hotel",
+       "szálloda"
+      ],
+      [
+       "la tienda",
+       "bolt, üzlet"
+      ],
+      [
+       "viajar",
+       "utazni"
+      ],
+      [
+       "dormir",
+       "aludni",
+       "*duermo*, *duerme*"
+      ],
+      [
+       "el médico",
+       "orvos"
+      ],
+      [
+       "mañana",
+       "holnap"
+      ],
+      [
+       "mi",
+       "az én"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mivel megyünk? — *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en coche*",
+       "autóval"
+      ],
+      [
+       "*en autobús*",
+       "autóbusszal"
+      ],
+      [
+       "*en tren*",
+       "vonattal"
+      ],
+      [
+       "*en avión*",
+       "repülővel"
+      ],
+      [
+       "*en bici*",
+       "biciklivel"
+      ],
+      [
+       "*a pie*",
+       "gyalog"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A közlekedési eszközt általában az *en* szóval, névelő nélkül nevezzük meg. Az *ir* azt is jelenti: „gyalog menni”, és azt is: „járművel menni”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis va al trabajo en bici.",
+       "Luis biciklivel jár munkába."
+      ],
+      [
+       "Viajamos a España en avión.",
+       "Repülővel utazunk Spanyolországba."
+      ],
+      [
+       "Los niños van a la escuela a pie.",
+       "A gyerekek gyalog járnak iskolába."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ha egy meghatározott autóról van szó, kitesszük a névelőt: *en el coche de Ana* — Ana autójával."
+    },
+    {
+     "t": "text",
+     "s": "A „felszállni, beszállni” *subir a*, a „leszállni, kiszállni” *bajar de*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Subimos al tren.",
+       "Felszállunk a vonatra."
+      ],
+      [
+       "Bajo del autobús.",
+       "Leszállok az autóbuszról."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Valakinél, valakinek az otthonában",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en casa* — *en casa de Ana*",
+       "otthon — Anánál",
+       "hol?"
+      ],
+      [
+       "*a casa* — *a casa de Ana*",
+       "haza — Anához",
+       "hová?"
+      ],
+      [
+       "*de casa* — *de casa de Ana*",
+       "otthonról — Anától",
+       "honnan?"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy comemos en casa de la abuela.",
+       "Ma nagymamánál eszünk."
+      ],
+      [
+       "Voy a casa de Luis.",
+       "Luishoz megyek."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Az orvoshoz a *casa* szó nélkül megyünk:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy al médico.",
+       "Holnap orvoshoz megyek."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Közel, messze, szemben",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cerca de*",
+       "közel valamihez"
+      ],
+      [
+       "*lejos de*",
+       "messze valamitől"
+      ],
+      [
+       "*enfrente de*",
+       "szemben valamivel"
+      ],
+      [
+       "*dentro de*",
+       "valamin belül, valamiben"
+      ],
+      [
+       "*fuera de*",
+       "valamin kívül"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Vivo cerca de la estación.",
+       "Az állomás közelében lakom."
+      ],
+      [
+       "La tienda está enfrente del hotel.",
+       "A bolt a szállodával szemben van."
+      ],
+      [
+       "El perro duerme fuera de la casa.",
+       "A kutya a házon kívül alszik."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ha nem nevezzük meg a helyet, nincs szükség a *de* szóra: *Vivo cerca.* — Közel lakom."
+    }
+   ]
+  },
+  {
+   "title": "*aquí*, *ahí*, *allí*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*aquí*",
+       "itt",
+       "nálam, mellettem"
+      ],
+      [
+       "*ahí*",
+       "ott",
+       "nálad vagy a közelben"
+      ],
+      [
+       "*allí*",
+       "ott, amott",
+       "mindkettőnktől távolabb"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aquí está mi mochila.",
+       "Itt van a táskám."
+      ],
+      [
+       "¿Qué tienes ahí?",
+       "Mi van ott nálad?"
+      ],
+      [
+       "Allí, en la montaña, hay un molino.",
+       "Ott, a hegyen van egy malom."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ugyanez a helyzet az *este*, *ese*, *aquel* szavakkal (9. lecke). A beszélgetésben az *ahí* és az *allí* között nincs szigorú határ."
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*a pie* — *de pie*",
+       "gyalog — állva"
+      ],
+      [
+       "*ahí* — *hay*",
+       "ott — van"
+      ],
+      [
+       "*a casa* — *a la casa*",
+       "haza — a (bizonyos) házhoz"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vonattal megyünk a városba.",
+       "Vamos a la ciudad en tren."
+      ],
+      [
+       "Gyalog megyünk haza.",
+       "Vamos a casa a pie."
+      ],
+      [
+       "Ma nagymamához megyek.",
+       "Hoy voy a casa de la abuela."
+      ],
+      [
+       "A gyerekek Pablónál játszanak. (az otthonában)",
+       "Los niños juegan en casa de Pablo."
+      ],
+      [
+       "Ana messze lakik a várostól.",
+       "Ana vive lejos de la ciudad."
+      ],
+      [
+       "Az iskola közel van az erdőhöz.",
+       "La escuela está cerca del bosque."
+      ],
+      [
+       "Ő felszáll az autóbuszra.",
+       "Sube al autobús."
+      ],
+      [
+       "A szálloda az állomással szemben van.",
+       "El hotel está enfrente de la estación."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 21. lecke után ajánlott"
+}

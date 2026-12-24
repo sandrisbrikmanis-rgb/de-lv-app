@@ -1,0 +1,438 @@
+{
+ "id": "pageFuture",
+ "title": "Jövő idő",
+ "subtitle": "voy a cantar, cantaré",
+ "intro": "A spanyolban a jövőre leggyakrabban két alakot használunk. Először az elsőt tanuld meg: könnyebb, és a beszélgetésben nagyon gyakori.",
+ "sections": [
+  {
+   "title": "A két jövő idejű alak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*voy a cantar*",
+       "énekelni fogok, énekelni készülök",
+       "tervek és ami hamarosan megtörténik; a beszélgetésben ez a gyakoribb"
+      ],
+      [
+       "*cantaré*",
+       "énekelni fogok",
+       "ígéretek, előrejelzések, találgatások; gyakran írásban és a hírekben is"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy a trabajar.",
+       "Holnap dolgozni fogok."
+      ],
+      [
+       "Te ayudaré.",
+       "Segíteni fogok neked."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Magyarul mindkét alakot többnyire ugyanúgy fordítjuk, és gyakran az egyik is, a másik is megfelel."
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "mañana",
+       "holnap"
+      ],
+      [
+       "esta tarde",
+       "ma délután"
+      ],
+      [
+       "esta noche",
+       "ma este, ma éjjel"
+      ],
+      [
+       "el lunes",
+       "hétfőn"
+      ],
+      [
+       "la semana que viene",
+       "jövő héten"
+      ],
+      [
+       "el año que viene",
+       "jövőre"
+      ],
+      [
+       "pronto",
+       "hamarosan"
+      ],
+      [
+       "el tiempo",
+       "idő, időjárás"
+      ],
+      [
+       "buen tiempo",
+       "jó idő"
+      ],
+      [
+       "la fiesta",
+       "buli, ünnep"
+      ],
+      [
+       "la gente",
+       "emberek"
+      ],
+      [
+       "el médico",
+       "orvos"
+      ],
+      [
+       "la verdad",
+       "igazság"
+      ],
+      [
+       "cenar",
+       "vacsorázni"
+      ],
+      [
+       "llamar",
+       "felhívni, hívni"
+      ],
+      [
+       "volver",
+       "visszatérni"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*voy a* + alapalak",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vedd az *ir* jelen idejű alakját, tedd hozzá az *a* szót és az ige alapalakját. Csak az *ir* alakja változik, a többi ugyanaz marad."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ir*",
+      "*a* + alapalak"
+     ],
+     "rows": [
+      [
+       "yo",
+       "voy",
+       "a cantar"
+      ],
+      [
+       "tú",
+       "vas",
+       "a cantar"
+      ],
+      [
+       "él / ella",
+       "va",
+       "a cantar"
+      ],
+      [
+       "nosotros",
+       "vamos",
+       "a cantar"
+      ],
+      [
+       "vosotros",
+       "vais",
+       "a cantar"
+      ],
+      [
+       "ellos / ellas",
+       "van",
+       "a cantar"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Esta tarde voy a comprar pan.",
+       "Ma délután kenyeret fogok venni."
+      ],
+      [
+       "¿Qué vas a hacer mañana?",
+       "Mit fogsz csinálni holnap?"
+      ],
+      [
+       "Los niños van a jugar en el patio.",
+       "A gyerekek az udvaron fognak játszani."
+      ],
+      [
+       "María no va a venir hoy.",
+       "María ma nem fog eljönni."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *no* a *voy, vas, va* … előtt áll. A *me, te, lo* szócskát vagy közvetlenül a *voy, vas, va* … elé tesszük, vagy az alapalakhoz kapcsoljuk: *Lo voy a comprar* vagy *Voy a comprarlo* — meg fogom venni. Tagadva: *No lo voy a comprar.* — Nem fogom megvenni."
+    },
+    {
+     "t": "text",
+     "s": "A *vamos a* szerkezettel hívni is lehet valakit: *¡Vamos a comer!* — Menjünk enni!"
+    }
+   ]
+  },
+  {
+   "title": "*cantaré* — egyetlen alak, *ir* nélkül",
+   "b": [
+    {
+     "t": "text",
+     "s": "A végződést a teljes alapalakhoz tesszük hozzá, semmit sem veszünk el belőle. A végződések azonosak az *-ar*, az *-er* és az *-ir* végű igéknél."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantaré",
+       "comeré",
+       "viviré"
+      ],
+      [
+       "tú",
+       "cantarás",
+       "comerás",
+       "vivirás"
+      ],
+      [
+       "él / ella",
+       "cantará",
+       "comerá",
+       "vivirá"
+      ],
+      [
+       "nosotros",
+       "cantaremos",
+       "comeremos",
+       "viviremos"
+      ],
+      [
+       "vosotros",
+       "cantaréis",
+       "comeréis",
+       "viviréis"
+      ],
+      [
+       "ellos / ellas",
+       "cantarán",
+       "comerán",
+       "vivirán"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A hangsúly a végződésre esik. A *nosotros* alak kivételével mindegyiken van ékezet."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El abuelo volverá pronto.",
+       "Nagyapa hamarosan visszajön."
+      ],
+      [
+       "El año que viene viviremos en Madrid.",
+       "Jövőre Madridban fogunk élni."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Néhány gyakori igében megváltozik a végződés előtti rész, de a végződések ugyanazok maradnak: *haré, harás, hará* …"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer → *haré*",
+       "csinálni fogom"
+      ],
+      [
+       "decir → *diré*",
+       "mondani fogom"
+      ],
+      [
+       "tener → *tendré*",
+       "lesz valamim"
+      ],
+      [
+       "venir → *vendré*",
+       "el fogok jönni"
+      ],
+      [
+       "salir → *saldré*",
+       "ki fogok menni"
+      ],
+      [
+       "poner → *pondré*",
+       "le fogom tenni"
+      ],
+      [
+       "poder → *podré*",
+       "tudni fogok (megtenni valamit)"
+      ],
+      [
+       "querer → *querré*",
+       "akarni fogok"
+      ],
+      [
+       "hay → *habrá*",
+       "lesz (valahol)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana hará buen tiempo.",
+       "Holnap jó idő lesz."
+      ],
+      [
+       "¿Cuándo vendrás?",
+       "Mikor jössz el?"
+      ],
+      [
+       "Mañana no podré ayudarte.",
+       "Holnap nem fogok tudni segíteni neked."
+      ],
+      [
+       "En la fiesta habrá mucha gente.",
+       "A bulin sok ember lesz."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Melyik alakot válasszuk?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha nem tudod, melyiket válaszd, beszédben általában megfelel a *voy a* + alapalak. Ígérethez és előrejelzéshez a *cantaré* is jól illik."
+    },
+    {
+     "t": "text",
+     "s": "Ha már minden meg van beszélve, gyakran elég a jelen idő és egy időt jelölő szó, akárcsak a magyarban:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes voy al médico.",
+       "Hétfőn orvoshoz megyek."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A második alakkal azt is találgathatjuk, mi van most. Magyarul ilyenkor azt mondjuk: „biztosan”, „valószínűleg”:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Dónde está Pablo? — Estará en la cocina.",
+       "Hol van Pablo? — Biztosan a konyhában van."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Voy a la cocina.*",
+       "A konyhába megyek.",
+       "az *a* után hely áll: ez menés valahová"
+      ],
+      [
+       "*Voy a comer.*",
+       "Enni fogok.",
+       "az *a* után alapalak áll: ez általában jövő idő"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ne felejtsd el az *a* szót: helyesen *voy a cantar*, nem pedig *voy cantar*."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ma este egy könyvet fogok olvasni. (az *ir a* szerkezettel)",
+       "Esta noche voy a leer un libro."
+      ],
+      [
+       "Mit fogtok csinálni holnap? (barátoknak; az *ir a* szerkezettel)",
+       "¿Qué vais a hacer mañana?"
+      ],
+      [
+       "Nem otthon fogunk vacsorázni. (az *ir a* szerkezettel)",
+       "No vamos a cenar en casa."
+      ],
+      [
+       "Ana levelet fog írni. (az *ir a* szerkezettel)",
+       "Ana va a escribir una carta."
+      ],
+      [
+       "Hétfőn fel foglak hívni. (egyetlen alak, *ir* nélkül)",
+       "Te llamaré el lunes."
+      ],
+      [
+       "Meg fogom mondani az igazat. (*ir* nélkül)",
+       "Diré la verdad."
+      ],
+      [
+       "Jövő héten sok időm lesz. (*ir* nélkül)",
+       "La semana que viene tendré mucho tiempo."
+      ],
+      [
+       "A gyerekek hamarosan megjönnek. (jövő idő, *ir* nélkül)",
+       "Los niños vendrán pronto."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 20. lecke után ajánlott"
+}

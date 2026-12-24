@@ -1,0 +1,363 @@
+{
+ "id": "pageConnectors",
+ "title": "Kötőszók",
+ "subtitle": "por eso, como, aunque, sino",
+ "intro": "A kötőszók szavakat és mondatokat kapcsolnak össze. Az *y*, az *o*, a *pero* és a *porque* már ismerős. Itt van még néhány, amelyet nagyon gyakran használunk.",
+ "sections": [
+  {
+   "title": "Rövid áttekintés",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por eso*",
+       "ezért"
+      ],
+      [
+       "*como*",
+       "mivel",
+       "a mondat elején"
+      ],
+      [
+       "*aunque*",
+       "bár, noha"
+      ],
+      [
+       "*en cambio*",
+       "viszont, ezzel szemben"
+      ],
+      [
+       "*ni… ni*",
+       "sem … sem"
+      ],
+      [
+       "*no…, sino*",
+       "nem …, hanem"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Estoy enfermo, por eso no trabajo.",
+       "Beteg vagyok, ezért nem dolgozom."
+      ],
+      [
+       "Aunque estoy enfermo, trabajo.",
+       "Bár beteg vagyok, dolgozom."
+      ],
+      [
+       "No tengo ni perro ni gato.",
+       "Nincs se kutyám, se macskám."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hace frío",
+       "hideg van"
+      ],
+      [
+       "el tiempo",
+       "idő"
+      ],
+      [
+       "el dinero",
+       "pénz"
+      ],
+      [
+       "caro",
+       "drága"
+      ],
+      [
+       "barato",
+       "olcsó"
+      ],
+      [
+       "nuevo",
+       "új (dolgokról)"
+      ],
+      [
+       "cansado",
+       "fáradt"
+      ],
+      [
+       "la bici",
+       "bicikli"
+      ],
+      [
+       "ir en bici",
+       "biciklivel menni"
+      ],
+      [
+       "el té",
+       "tea"
+      ],
+      [
+       "el café",
+       "kávé"
+      ],
+      [
+       "beber",
+       "inni"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ok: *por eso* és *como*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ugyanazt a gondolatot háromféleképpen lehet kifejezni. A *por eso* után a következmény áll, a *como* és a *porque* után pedig az ok."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace frío, por eso cierro la ventana.",
+       "Hideg van, ezért becsukom az ablakot."
+      ],
+      [
+       "Como hace frío, cierro la ventana.",
+       "Mivel hideg van, becsukom az ablakot."
+      ],
+      [
+       "Cierro la ventana porque hace frío.",
+       "Becsukom az ablakot, mert hideg van."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ha a *como* azt jelenti: „mivel”, az ok kerül előre. Ha az ok a mondat végén áll, *porque* kell."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Como no tengo coche, voy en bici.",
+       "Mivel nincs autóm, biciklivel megyek."
+      ],
+      [
+       "Ana quiere avanzar, por eso estudia mucho.",
+       "Ana előre akar jutni, ezért sokat tanul."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Az ékezet nélküli *como* összehasonlításban „mint” jelentésű is: *tan alto como yo* — olyan magas, mint én. Kérdésben ékezettel írjuk: *¿Cómo estás?* — Hogy vagy?"
+    }
+   ]
+  },
+  {
+   "title": "Ellentét: *aunque* és *en cambio*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az *aunque* (bár) után itt az egyszerű jelen időt használjuk, mert olyasmiről van szó, ami valóban így van. Az *aunque* kezdetű rész a mondat elején és végén is állhat."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque la casa es pequeña, nos gusta mucho.",
+       "Bár a ház kicsi, nagyon tetszik nekünk."
+      ],
+      [
+       "Luis juega en el patio aunque hace frío.",
+       "Luis az udvaron játszik, bár hideg van."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Az *aunque* azt is jelentheti: „még ha”, és ilyenkor az igének gyakran más alakja van. Erről a „Kétség, kívánság, érzelmek” oldal szól."
+    },
+    {
+     "t": "text",
+     "s": "Az *en cambio* két ember vagy két dolog ellentétét mutatja. Vesszővel választjuk el, és gyakran az után tesszük, amit összehasonlítunk."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano es alto; yo, en cambio, soy bajo.",
+       "A fivérem magas, én viszont alacsony vagyok."
+      ],
+      [
+       "El coche es caro; la bici, en cambio, es barata.",
+       "Az autó drága, a bicikli viszont olcsó."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ni… ni* — sem … sem",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha a *ni… ni* az ige után áll, az ige elé *no* kell. Ha a mondat *ni* szóval kezdődik, nem használunk *no* szót."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo ni tiempo ni dinero.",
+       "Nincs se időm, se pénzem."
+      ],
+      [
+       "Hoy no quiero ni leer ni escribir.",
+       "Ma nem akarok se olvasni, se írni."
+      ],
+      [
+       "Ni Ana ni Pablo tienen coche.",
+       "Sem Anának, sem Pablónak nincs autója."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sino* vagy *pero*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "A két szó között ugyanaz a különbség, mint a magyar „hanem” és „de” között. A *sino* (hanem) tagadás után áll, ha a második rész kijavítja az elsőt: nem ez, hanem a másik. A *pero* (de) semmit sem javít ki, csak hozzátesz valamit."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lápiz no es rojo, sino azul.",
+       "A ceruza nem piros, hanem kék."
+      ],
+      [
+       "No es mi hermana, sino mi prima.",
+       "Ő nem a lánytestvérem, hanem az unokatestvérem."
+      ],
+      [
+       "El lápiz no es nuevo, pero escribe bien.",
+       "A ceruza nem új, de jól ír."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ha a „hanem” után még egy személyragos ige következik, azt mondjuk: *sino que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo no lee, sino que dibuja.",
+       "Pablo nem olvas, hanem rajzol."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*y* → *e*, *o* → *u*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Két egyforma hangot nehéz egymás után kiejteni. Ezért az *y* helyett *e* áll, ha a következő szó i hanggal kezdődik (*i-* vagy *hi-*), az *o* helyett pedig *u*, ha a szó o hanggal kezdődik (*o-* vagy *ho-*)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "padre *e* hijo",
+       "apa és fia"
+      ],
+      [
+       "Ana *e* Inés",
+       "Ana és Inés"
+      ],
+      [
+       "siete *u* ocho",
+       "hét vagy nyolc"
+      ],
+      [
+       "mujer *u* hombre",
+       "nő vagy férfi"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo e Inés cantan juntos.",
+       "Pablo és Inés együtt énekel."
+      ],
+      [
+       "El niño tiene siete u ocho años.",
+       "A fiú hét- vagy nyolcéves."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *hie-* előtt megmarad az *y*, mert az ilyen szó j hanggal kezdődik: *agua y hielo* — víz és jég."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nincs időm, ezért nem játszom.",
+       "No tengo tiempo, por eso no juego."
+      ],
+      [
+       "Mivel fáradt vagyok, otthon maradok.",
+       "Como estoy cansado, me quedo en casa."
+      ],
+      [
+       "Bár a leves finom, a gyerek nem eszi meg.",
+       "Aunque la sopa está buena, el niño no la come."
+      ],
+      [
+       "Nem iszom se teát, se kávét.",
+       "No bebo ni té ni café."
+      ],
+      [
+       "Ez nem kutya, hanem farkas.",
+       "No es un perro, sino un lobo."
+      ],
+      [
+       "Ana sokat tanul, Luis viszont lusta.",
+       "Ana estudia mucho; Luis, en cambio, es perezoso."
+      ],
+      [
+       "María és Isabel a kertben dolgozik.",
+       "María e Isabel trabajan en el jardín."
+      ],
+      [
+       "A ház nem nagy, de világos.",
+       "La casa no es grande, pero es luminosa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 21. lecke után ajánlott"
+}

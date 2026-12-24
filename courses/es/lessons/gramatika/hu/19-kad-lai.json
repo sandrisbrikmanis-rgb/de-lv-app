@@ -1,0 +1,343 @@
+{
+ "id": "pageWhenSoThat",
+ "title": "Amikor, hogy, mielőtt",
+ "subtitle": "cuando, para que, antes de que",
+ "intro": "A kötőmódot az „amikor” után is használjuk, ha a jövőről van szó, valamint a „hogy” (cél) és a „mielőtt” után, ha a második cselekvést valaki más végzi.",
+ "sections": [
+  {
+   "title": "Rövid áttekintés",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cuando*",
+       "amikor",
+       "kötőmód, ha csak ezután fog megtörténni"
+      ],
+      [
+       "*para que*",
+       "azért, hogy; hogy",
+       "kötőmód"
+      ],
+      [
+       "*antes de que*",
+       "mielőtt",
+       "kötőmód"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando llegues a casa, llámame.",
+       "Amikor hazaérsz, hívj fel."
+      ],
+      [
+       "Hablo despacio para que me entiendas.",
+       "Lassan beszélek, hogy megérts."
+      ],
+      [
+       "Vamos a casa antes de que llueva.",
+       "Menjünk haza, mielőtt elered az eső."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cuando",
+       "amikor"
+      ],
+      [
+       "para que",
+       "azért, hogy; hogy"
+      ],
+      [
+       "antes de",
+       "előtt, mielőtt"
+      ],
+      [
+       "hasta que",
+       "amíg (nem), ameddig"
+      ],
+      [
+       "en cuanto",
+       "amint"
+      ],
+      [
+       "el tiempo",
+       "idő"
+      ],
+      [
+       "llámame",
+       "hívj fel"
+      ],
+      [
+       "entender",
+       "érteni"
+      ],
+      [
+       "llover",
+       "esni (az eső)"
+      ],
+      [
+       "lavarse",
+       "mosakodni"
+      ],
+      [
+       "esperar",
+       "várni"
+      ],
+      [
+       "encender la lámpara",
+       "felkapcsolni a lámpát"
+      ],
+      [
+       "mañana",
+       "holnap"
+      ],
+      [
+       "empezar",
+       "elkezdeni"
+      ],
+      [
+       "terminar",
+       "befejezni"
+      ],
+      [
+       "vámonos",
+       "menjünk (el innen)"
+      ],
+      [
+       "escríbeme",
+       "írj nekem"
+      ],
+      [
+       "la música",
+       "zene"
+      ],
+      [
+       "ir a dormir",
+       "aludni menni"
+      ],
+      [
+       "oír → oiga",
+       "hallani"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Alakok, amelyekre szükséged lesz",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*llegar*",
+      "*volver*",
+      "*poder*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "tú",
+       "llegues",
+       "vuelvas",
+       "puedas"
+      ],
+      [
+       "él / ella",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "nosotros",
+       "lleguemos",
+       "volvamos",
+       "podamos"
+      ],
+      [
+       "vosotros",
+       "lleguéis",
+       "volváis",
+       "podáis"
+      ],
+      [
+       "ellos / ellas",
+       "lleguen",
+       "vuelvan",
+       "puedan"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A többi alak az „Azt akarom, hogy te…” oldalon található."
+    }
+   ]
+  },
+  {
+   "title": "*cuando* — amikor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha valami rendszeresen vagy minden alkalommal megtörténik, a *cuando* után egyszerű jelen idő áll. Ha csak ezután fog megtörténni, kötőmódot használunk. Magyarul ez az igealakon gyakran nem látszik: „amikor hazaérsz” mindkettőt jelentheti."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando tengo tiempo, leo.",
+       "Amikor van időm, olvasok."
+      ],
+      [
+       "Cuando tenga tiempo, te ayudo.",
+       "Amikor majd lesz időm, segítek neked."
+      ],
+      [
+       "Cuando vuelva Pablo, comemos.",
+       "Amikor Pablo visszajön, enni fogunk."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ugyanígy használjuk az *en cuanto* (amint) és az *hasta que* (amíg) kifejezést."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En cuanto llegue Ana, empezamos.",
+       "Amint Ana megérkezik, elkezdjük."
+      ],
+      [
+       "Espera aquí hasta que vuelva.",
+       "Várj itt, amíg vissza nem jövök."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *¿cuándo?* kérdőszón ékezet van, és utána ezt az alakot nem használjuk: *¿Cuándo vienes?* — Mikor jössz?"
+    }
+   ]
+  },
+  {
+   "title": "*para que* — hogy",
+   "b": [
+    {
+     "t": "text",
+     "s": "Valaki azért tesz valamit, hogy egy másik ember megtehessen valami mást. Ha mindkét cselekvést ugyanaz a személy végzi, elég a *para* + alapalak."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Enciendo la lámpara para que puedas leer.",
+       "Felkapcsolom a lámpát, hogy tudj olvasni."
+      ],
+      [
+       "Enciendo la lámpara para leer.",
+       "Felkapcsolom a lámpát, hogy olvassak."
+      ],
+      [
+       "Abro la puerta para que salga el gato.",
+       "Kinyitom az ajtót, hogy a macska kimenjen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*antes de que* — mielőtt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Itt is így van: más a cselekvő — *antes de que* + kötőmód, ugyanaz a cselekvő — *antes de* + alapalak."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cierra la ventana antes de que entre el gato.",
+       "Csukd be az ablakot, mielőtt bejön a macska."
+      ],
+      [
+       "Limpiamos la cocina antes de que vuelva mamá.",
+       "Kitakarítjuk a konyhát, mielőtt anya visszajön."
+      ],
+      [
+       "Me lavo las manos antes de comer.",
+       "Evés előtt kezet mosok."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *cuando* és a *si* különbözik: a *si* (ha) után egyszerű jelen idő marad. *Si tengo tiempo, te ayudo.* — Ha lesz időm, segítek neked. *Cuando tenga tiempo, te ayudo.* — Amikor majd lesz időm, segítek neked."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Amikor majd otthon leszel, írj nekem.",
+       "Cuando estés en casa, escríbeme."
+      ],
+      [
+       "Amikor otthon vagyok, zenét hallgatok.",
+       "Cuando estoy en casa, escucho música."
+      ],
+      [
+       "Neked adom ezt a könyvet, hogy tanulj.",
+       "Te doy este libro para que estudies."
+      ],
+      [
+       "Menjünk, mielőtt megérkezik a tanár.",
+       "Vámonos antes de que llegue el profesor."
+      ],
+      [
+       "Amint befejezem, felhívlak.",
+       "En cuanto termine, te llamo."
+      ],
+      [
+       "Nagymama hangosan beszél, hogy nagyapa hallja őt.",
+       "La abuela habla en voz alta para que el abuelo la oiga."
+      ],
+      [
+       "Becsukom az ajtót, mielőtt aludni megyek.",
+       "Cierro la puerta antes de ir a dormir."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Az „Azt akarom, hogy te…” oldal után ajánlott"
+}

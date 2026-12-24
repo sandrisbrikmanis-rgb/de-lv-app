@@ -1,0 +1,385 @@
+{
+ "id": "pageDoubt",
+ "title": "Kétség, kívánság, érzelmek, „még ha”",
+ "subtitle": "dudo que venga, ojalá venga, aunque llueva",
+ "intro": "Ha kételkedsz, kívánsz valamit, vagy az érzéseidről beszélsz, a spanyolban gyakran megváltozik az ige alakja.",
+ "sections": [
+  {
+   "title": "Tény vagy nem tény?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha valamit tényként mondasz, a szokásos alakot használod: *viene*. Ha kételkedsz, kívánsz valamit, vagy azt mondod el, mit érzel vele kapcsolatban, kötőmódot (*subjuntivo*) használsz: *venga*. A képzését az „Azt akarom, hogy te…” oldal tanítja."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que Pablo viene hoy.",
+       "Azt hiszem, hogy Pablo ma eljön."
+      ],
+      [
+       "No creo que Pablo venga hoy.",
+       "Nem hiszem, hogy Pablo ma eljön."
+      ],
+      [
+       "Siento que Pablo no venga hoy.",
+       "Sajnálom, hogy Pablo ma nem jön el."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *venga* azt is jelentheti: „jön”, és azt is: „jönni fog”. A magyar „jön” is vonatkozhat a jövőre, ezért itt általában elég a jelen idő."
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dudar",
+       "kételkedni, kétleni"
+      ],
+      [
+       "creer",
+       "hinni, gondolni"
+      ],
+      [
+       "sentir → *siento*",
+       "érezni; sajnálni"
+      ],
+      [
+       "alegrarse de",
+       "örülni valaminek"
+      ],
+      [
+       "tener miedo de",
+       "félni valamitől"
+      ],
+      [
+       "seguro, segura",
+       "biztos (valamiben)"
+      ],
+      [
+       "es verdad",
+       "igaz, így van"
+      ],
+      [
+       "posible",
+       "lehetséges"
+      ],
+      [
+       "quizás, tal vez",
+       "talán, lehet, hogy"
+      ],
+      [
+       "a lo mejor",
+       "talán, lehet, hogy"
+      ],
+      [
+       "ojalá",
+       "bárcsak, remélhetőleg"
+      ],
+      [
+       "aunque",
+       "bár; még ha"
+      ],
+      [
+       "llover → *llueve*, *llueva*",
+       "esni (az eső)"
+      ],
+      [
+       "hace buen tiempo",
+       "jó idő van"
+      ],
+      [
+       "mañana",
+       "holnap"
+      ],
+      [
+       "la tienda",
+       "bolt, üzlet"
+      ],
+      [
+       "cansado, cansada",
+       "fáradt"
+      ],
+      [
+       "siempre",
+       "mindig"
+      ],
+      [
+       "abierto, abierta",
+       "nyitva, nyitott"
+      ],
+      [
+       "su",
+       "az ő; a saját"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kétség: *dudo que*, *no creo que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dudo que*",
+       "kétlem, hogy"
+      ],
+      [
+       "*no creo que*",
+       "nem hiszem, hogy"
+      ],
+      [
+       "*es posible que*",
+       "lehetséges, hogy"
+      ],
+      [
+       "*no es verdad que*",
+       "nem igaz, hogy"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dudo que la tienda esté abierta.",
+       "Kétlem, hogy nyitva van a bolt."
+      ],
+      [
+       "No creo que llueva mañana.",
+       "Nem hiszem, hogy holnap esni fog."
+      ],
+      [
+       "Es posible que el abuelo esté enfermo.",
+       "Lehetséges, hogy nagyapa beteg."
+      ],
+      [
+       "No es verdad que Ana viva en Sevilla.",
+       "Nem igaz, hogy Ana Sevillában él."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ha biztos vagy valamiben, a szokásos alak marad. Így van ez a *creo que*, az *es verdad que* és az *estoy seguro de que* után:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que el abuelo está enfermo.",
+       "Azt hiszem, hogy nagyapa beteg."
+      ],
+      [
+       "Estoy seguro de que Ana vive en Madrid.",
+       "Biztos vagyok benne, hogy Ana Madridban él. (egy nő így mondja: *segura*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *quizás* és a *tal vez* után mindkét alak jó; kötőmóddal kicsit bizonytalanabbul hangzik. Az *a lo mejor* után a szokásos alak áll."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quizás venga Elena.",
+       "Talán eljön Elena."
+      ],
+      [
+       "A lo mejor viene Elena.",
+       "Talán eljön Elena."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kívánság: *ojalá*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az *ojalá* jelentése „bárcsak” vagy „remélhetőleg”. Utána kötőmód áll. A *que* szót hozzá lehet tenni, vagy el lehet hagyni: az *ojalá venga* és az *ojalá que venga* ugyanazt jelenti."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga buen tiempo mañana!",
+       "Bárcsak jó idő lenne holnap!"
+      ],
+      [
+       "¡Ojalá encuentres la llave!",
+       "Bárcsak megtalálnád a kulcsot!"
+      ],
+      [
+       "Ojalá la abuela esté mejor.",
+       "Remélhetőleg nagymama jobban van."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Érzelmek: *siento que*, *me alegro de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Itt akkor is kötőmódot használunk, ha a dolog valóban megtörténik. Nem maga a tény a fontos, hanem az, hogy mit érzel vele kapcsolatban."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siento que*",
+       "sajnálom, hogy"
+      ],
+      [
+       "*me alegro de que*",
+       "örülök, hogy"
+      ],
+      [
+       "*me gusta que*",
+       "tetszik nekem, hogy; szeretem, hogy"
+      ],
+      [
+       "*tengo miedo de que*",
+       "félek, hogy"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Siento que estés enfermo.",
+       "Sajnálom, hogy beteg vagy."
+      ],
+      [
+       "Me alegro de que estéis aquí.",
+       "Örülök, hogy itt vagytok."
+      ],
+      [
+       "Me gusta que me escribas cartas.",
+       "Szeretem, hogy leveleket írsz nekem."
+      ],
+      [
+       "Tengo miedo de que el perro salga a la calle.",
+       "Félek, hogy a kutya kimegy az utcára."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ha mindkét rész ugyanarról a személyről szól, általában elég az alapalak, *que* nélkül:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me alegro de estar aquí.",
+       "Örülök, hogy itt vagyok."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*aunque*: „bár” és „még ha”",
+   "b": [
+    {
+     "t": "text",
+     "s": "A szokásos alakkal az *aunque* jelentése „bár”: ez tény. Kötőmóddal általában azt jelenti: „még ha … is”: nem tudjuk, hogy így van-e, vagy így lesz-e."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque llueve, voy a la playa.",
+       "Bár esik az eső, strandra megyek."
+      ],
+      [
+       "Aunque mañana llueva, voy a la playa.",
+       "Még ha holnap esik is az eső, strandra megyek."
+      ],
+      [
+       "Aunque está cansado, Luis trabaja.",
+       "Bár Luis fáradt, dolgozik."
+      ],
+      [
+       "Aunque esté cansado, Luis siempre ayuda a su madre.",
+       "Még ha fáradt is, Luis mindig segít az anyjának."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Magyarul az „azt hiszem, hogy jön” és a „nem hiszem, hogy jön” végén ugyanaz az alak állhat. A spanyolban megváltozik az alak: *creo que viene*, de *no creo que venga*."
+    },
+    {
+     "t": "text",
+     "s": "A *siento que* azt is jelentheti: „érzem, hogy”. Ilyenkor a szokásos alak áll: *Siento que estás cansado.* — Érzem, hogy fáradt vagy. Az *estés* alakkal ez lenne a jelentése: „sajnálom, hogy fáradt vagy”."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kétlem, hogy Pablo otthon van.",
+       "Dudo que Pablo esté en casa."
+      ],
+      [
+       "Nem hiszem, hogy ez igaz.",
+       "No creo que sea verdad."
+      ],
+      [
+       "Azt hiszem, hogy ez igaz.",
+       "Creo que es verdad."
+      ],
+      [
+       "Bárcsak ne esne holnap az eső!",
+       "¡Ojalá no llueva mañana!"
+      ],
+      [
+       "Sajnálom, hogy nem tudsz eljönni.",
+       "Siento que no puedas venir."
+      ],
+      [
+       "Örülök, hogy jól vagy.",
+       "Me alegro de que estés bien."
+      ],
+      [
+       "Lehetséges, hogy María ma dolgozik.",
+       "Es posible que María trabaje hoy."
+      ],
+      [
+       "Még ha esik is az eső, elmegyünk az erdőbe. (a második rész jelen időben)",
+       "Aunque llueva, vamos al bosque."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Az „Azt akarom, hogy te…” oldal után ajánlott"
+}

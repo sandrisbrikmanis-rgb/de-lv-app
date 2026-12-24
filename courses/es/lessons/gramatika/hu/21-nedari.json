@@ -1,0 +1,372 @@
+{
+ "id": "pageDont",
+ "title": "Ne csináld!",
+ "subtitle": "no comas, no te sientes, no lo hagas",
+ "intro": "Ha megtiltunk valamit valakinek, nem elég a *no* szó: a spanyolban az ige is megváltozik.",
+ "sections": [
+  {
+   "title": "Más alak, mint a „csináld!”",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *come* (egyél!) felszólítást már ismered. A „ne egyél!” viszont nem *no come*, hanem *no comas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Come la sopa!",
+       "Edd meg a levest!"
+      ],
+      [
+       "¡No comas las bayas!",
+       "Ne edd meg a bogyókat!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Az alakok ugyanazok, mint amelyeket az „Azt akarom, hogy te…” oldal tanít. Így is megjegyezheted: vedd az udvarias felszólítást (7. lecke), és tegyél hozzá egy *-s* végződést. *cante* → *no cantes*, *abra* → *no abras*."
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "gritar",
+       "kiabálni"
+      ],
+      [
+       "tocar",
+       "hozzányúlni, megérinteni"
+      ],
+      [
+       "esperar",
+       "várni"
+      ],
+      [
+       "olvidar",
+       "elfelejteni"
+      ],
+      [
+       "preocuparse",
+       "aggódni"
+      ],
+      [
+       "fumar",
+       "dohányozni"
+      ],
+      [
+       "nada",
+       "semmi, semmit"
+      ],
+      [
+       "sin",
+       "nélkül"
+      ],
+      [
+       "todavía",
+       "még"
+      ],
+      [
+       "por favor",
+       "kérem, légy szíves"
+      ],
+      [
+       "triste",
+       "szomorú"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hogyan képezzük",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az *-ar* végű igék végződésében *e* áll, az *-er* és az *-ir* végű igékében pedig *a*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*canta* → *no cantes*",
+       "énekelj! → ne énekelj!"
+      ],
+      [
+       "*come* → *no comas*",
+       "egyél! → ne egyél!"
+      ],
+      [
+       "*abre* → *no abras*",
+       "nyisd ki! → ne nyisd ki!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A végződés mutatja, kit szólítunk meg:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*no cantes*, *no comas*, *no abras*",
+       "ne énekelj, ne egyél, ne nyisd ki",
+       "tú — egy barátnak"
+      ],
+      [
+       "*no cantéis*, *no comáis*, *no abráis*",
+       "ne énekeljetek, ne egyetek, ne nyissátok ki",
+       "vosotros — több barátnak"
+      ],
+      [
+       "*no cante*, *no coma*, *no abra*",
+       "ne énekeljen, ne egyen, ne nyissa ki",
+       "usted — egy személynek, udvariasan"
+      ],
+      [
+       "*no canten*, *no coman*, *no abran*",
+       "ne énekeljenek, ne egyenek, ne nyissák ki",
+       "ustedes — több személynek, udvariasan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No cantes ahora.",
+       "Ne énekelj most!"
+      ],
+      [
+       "No abráis la ventana.",
+       "Ne nyissátok ki az ablakot! (barátoknak)"
+      ],
+      [
+       "Señora García, no abra la puerta.",
+       "García asszony, ne nyissa ki az ajtót!"
+      ],
+      [
+       "No griten, por favor.",
+       "Kérem, ne kiabáljanak! (udvariasan, több személynek)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Az *usted* és az *ustedes* esetében az alak ugyanaz, mint az állító felszólításban: *abra* — *no abra*. Mexikóban nem használják a *vosotros* alakot, a barátoknak is azt mondják: *no canten*."
+    }
+   ]
+  },
+  {
+   "title": "Gyakori rendhagyó igék",
+   "b": [
+    {
+     "t": "text",
+     "s": "Soknál segít a *yo* alak: *hago* → *no hagas*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer (*hago*) → *no hagas*",
+       "ne csináld"
+      ],
+      [
+       "decir (*digo*) → *no digas*",
+       "ne mondd"
+      ],
+      [
+       "salir (*salgo*) → *no salgas*",
+       "ne menj ki"
+      ],
+      [
+       "venir (*vengo*) → *no vengas*",
+       "ne gyere"
+      ],
+      [
+       "poner (*pongo*) → *no pongas*",
+       "ne tedd oda"
+      ],
+      [
+       "cerrar (*cierro*) → *no cierres*",
+       "ne csukd be"
+      ],
+      [
+       "ir → *no vayas*",
+       "ne menj"
+      ],
+      [
+       "ser → *no seas*",
+       "ne légy",
+       "milyen vagy: *no seas perezoso*"
+      ],
+      [
+       "estar → *no estés*",
+       "ne légy",
+       "hogyan érzed magad: *no estés triste*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Néha megváltozik egy betű, hogy a hang ugyanaz maradjon: *tocar* → *no toques*, *jugar* → *no juegues*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salgas sin el gorro.",
+       "Ne menj ki sapka nélkül!"
+      ],
+      [
+       "No digas nada.",
+       "Ne mondj semmit!"
+      ],
+      [
+       "No vayas al bosque de noche.",
+       "Ne menj éjjel az erdőbe!"
+      ],
+      [
+       "No seas perezoso.",
+       "Ne légy lusta!"
+      ],
+      [
+       "No toques el cuchillo.",
+       "Ne nyúlj a késhez!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hová kerül a *me, te, lo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Állító felszólításban ezeket a szócskákat az ige végéhez kapcsoljuk, azzal egybeírva. Tagadó felszólításban külön állnak, a *no* és az ige között."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siéntate* → *no te sientes*",
+       "ülj le! → ne ülj le!"
+      ],
+      [
+       "*sentaos* → *no os sentéis*",
+       "üljetek le! → ne üljetek le! (barátoknak)"
+      ],
+      [
+       "*siéntese* → *no se siente*",
+       "üljön le! → ne üljön le! (udvariasan, egy személynek)"
+      ],
+      [
+       "*ayúdame* → *no me ayudes*",
+       "segíts nekem! → ne segíts nekem!"
+      ],
+      [
+       "*hazlo* → *no lo hagas*",
+       "csináld meg! → ne csináld meg!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No te levantes.",
+       "Ne kelj fel!"
+      ],
+      [
+       "No me esperes.",
+       "Ne várj rám!"
+      ],
+      [
+       "No os sentéis en el suelo.",
+       "Ne üljetek a padlóra! (barátoknak)"
+      ],
+      [
+       "No lo abras todavía.",
+       "Még ne nyisd ki!"
+      ],
+      [
+       "No te preocupes.",
+       "Ne aggódj!"
+      ],
+      [
+       "Señora García, no se preocupe.",
+       "García asszony, ne aggódjon!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ha két szócska van, először azt mondjuk, kinek, aztán azt, mit: *No me lo digas.* — Ne mondd meg nekem!"
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *No canta.* nem felszólítás. Azt jelenti: „ő nem énekel”. A magyarban ezt a „nem” és a „ne” különbözteti meg, a spanyolban mindkettő *no*, ezért az igealak dönt: a „Ne énekelj!” *No cantes.*"
+    },
+    {
+     "t": "text",
+     "s": "A mindenkinek szóló feliratokon gyakran alapalak áll: *No tocar.* — Megérinteni tilos! *No fumar.* — Tilos a dohányzás!"
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ne egyél most!",
+       "No comas ahora."
+      ],
+      [
+       "Ne nyisd ki az ablakot!",
+       "No abras la ventana."
+      ],
+      [
+       "Ne beszéljetek! (barátoknak)",
+       "No habléis."
+      ],
+      [
+       "Ne ülj az asztalra!",
+       "No te sientes en la mesa."
+      ],
+      [
+       "Ne kiabálj!",
+       "No grites."
+      ],
+      [
+       "Ne csináld ezt! (a *lo* szócskával)",
+       "No lo hagas."
+      ],
+      [
+       "García asszony, ne jöjjön ma!",
+       "Señora García, no venga hoy."
+      ],
+      [
+       "Ne felejtsd el a kulcsokat! (az *olvidar* igével)",
+       "No olvides las llaves."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Az „Azt akarom, hogy te…” oldal után ajánlott"
+}

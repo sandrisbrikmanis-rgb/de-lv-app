@@ -1,0 +1,369 @@
+{
+ "id": "pageBecome",
+ "title": "Válni valamivé",
+ "subtitle": "ponerse, quedarse, hacerse, volverse, convertirse en",
+ "intro": "Magyarul gyakran elég egyetlen szó: „lett”. A spanyolban aszerint választunk igét, hogy mi és hogyan változik.",
+ "sections": [
+  {
+   "title": "Öt ige",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ponerse*",
+       "valamilyenné válni egy időre",
+       "hangulat, külső, egészség"
+      ],
+      [
+       "*quedarse*",
+       "valamilyen állapotban maradni, valamilyenné válni egy esemény után",
+       "egyedül, csendben, vakon"
+      ],
+      [
+       "*hacerse*",
+       "fokozatosan vagy saját erőből válni valamivé",
+       "foglalkozás, gazdag, öreg"
+      ],
+      [
+       "*volverse*",
+       "másmilyenné válni",
+       "a jellem változik, gyakran hosszú időre"
+      ],
+      [
+       "*convertirse en*",
+       "valami mássá válni, átalakulni",
+       "nagy változás"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña se puso nerviosa.",
+       "A kislány ideges lett."
+      ],
+      [
+       "Mi primo se hizo jardinero.",
+       "Az unokatestvérem kertész lett."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A határok nem szigorúak: néha két ige is jó. Kezdd a példákkal, és tanuld meg őket kész kifejezésként."
+    },
+    {
+     "t": "text",
+     "s": "Múlt időben gyakran használjuk őket:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me puse*, *se puso*",
+       "valamilyen lettem, ő valamilyen lett",
+       "ponerse"
+      ],
+      [
+       "*me quedé*, *se quedó*",
+       "valahogy maradtam, ő valahogy maradt",
+       "quedarse"
+      ],
+      [
+       "*me hice*, *se hizo*",
+       "valamilyen lettem, ő valamilyen lett",
+       "hacerse"
+      ],
+      [
+       "*me volví*, *se volvió*",
+       "valamilyen lettem, ő valamilyen lett",
+       "volverse"
+      ],
+      [
+       "*me convertí*, *se convirtió*",
+       "átváltoztam, ő átváltozott",
+       "convertirse"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "nervioso, nerviosa",
+       "ideges"
+      ],
+      [
+       "triste",
+       "szomorú"
+      ],
+      [
+       "solo, sola",
+       "egyedül, magányos"
+      ],
+      [
+       "callado, callada",
+       "csendes, hallgatag"
+      ],
+      [
+       "ciego, ciega",
+       "vak"
+      ],
+      [
+       "rico, rica",
+       "gazdag"
+      ],
+      [
+       "famoso, famosa",
+       "híres"
+      ],
+      [
+       "loco, loca",
+       "őrült, bolond"
+      ],
+      [
+       "tranquilo, tranquila",
+       "nyugodt"
+      ],
+      [
+       "vacío, vacía",
+       "üres"
+      ],
+      [
+       "el accidente",
+       "baleset"
+      ],
+      [
+       "el hielo",
+       "jég"
+      ],
+      [
+       "el hotel",
+       "szálloda"
+      ],
+      [
+       "el pintor",
+       "festő (művész)"
+      ],
+      [
+       "el otoño",
+       "ősz"
+      ],
+      [
+       "con los años",
+       "az évek során"
+      ],
+      [
+       "ayer",
+       "tegnap"
+      ],
+      [
+       "siempre",
+       "mindig"
+      ],
+      [
+       "tarde",
+       "késő, későn"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ponerse* — egy időre",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *ponerse* után melléknév áll. Ez a személlyel egyezik: *se puso nervioso*, *se puso nerviosa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Elena se puso muy nerviosa.",
+       "Elena nagyon ideges lett."
+      ],
+      [
+       "Luis se ha puesto rojo.",
+       "Luis elvörösödött. (szó szerint: vörös lett)"
+      ],
+      [
+       "El niño se puso enfermo.",
+       "A gyerek megbetegedett."
+      ],
+      [
+       "En otoño siempre me pongo triste.",
+       "Ősszel mindig szomorú leszek."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*quedarse* — egy esemény után",
+   "b": [
+    {
+     "t": "text",
+     "s": "Valami történt, és az ember vagy a dolog abban az állapotban marad. Magyarul itt gyakran a „marad” is megfelel: „egyedül maradt”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El abuelo se quedó solo.",
+       "Nagyapa egyedül maradt."
+      ],
+      [
+       "La niña se quedó callada.",
+       "A kislány elhallgatott."
+      ],
+      [
+       "La casa se ha quedado vacía.",
+       "A ház üresen maradt."
+      ],
+      [
+       "Después del accidente, Mario se quedó ciego.",
+       "A baleset után Mario megvakult."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hacerse* — fokozatosan vagy saját erőből",
+   "b": [
+    {
+     "t": "text",
+     "s": "Főnév vagy melléknév állhat utána. A foglalkozás elé általában nem teszünk névelőt."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano se hizo médico.",
+       "A fivérem orvos lett."
+      ],
+      [
+       "El jardinero se hizo rico.",
+       "A kertész meggazdagodott."
+      ],
+      [
+       "Ana y Luis se hicieron amigos.",
+       "Ana és Luis barátok lettek."
+      ],
+      [
+       "Se hace tarde.",
+       "Későre jár."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*volverse* és *convertirse en*",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *volverse* gyakran a jellemre vonatkozik: valaki másmilyen lesz, mint amilyen volt."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mario se ha vuelto muy perezoso.",
+       "Mario nagyon lusta lett."
+      ],
+      [
+       "El molinero se volvió loco.",
+       "A molnár megőrült."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *convertirse* után *en* és egy főnév kell. Itt valaki vagy valami egészen mássá válik."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El agua se convirtió en hielo.",
+       "A víz jéggé vált."
+      ],
+      [
+       "La casa vieja se ha convertido en un hotel.",
+       "A régi házból szálloda lett."
+      ],
+      [
+       "Goya se convirtió en un pintor famoso.",
+       "Goya híres festővé vált."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az „orvos akarok lenni” legegyszerűbben *Quiero ser médico.*"
+    },
+    {
+     "t": "text",
+     "s": "Néha külön ige fejezi ki a változást, akárcsak a magyarban: *cansarse* — elfáradni, *enfadarse* — megharagudni."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "María nagyon szomorú lett. (egy időre)",
+       "María se puso muy triste."
+      ],
+      [
+       "Tegnap Luis megbetegedett.",
+       "Ayer Luis se puso enfermo."
+      ],
+      [
+       "Nagymama egyedül maradt.",
+       "La abuela se quedó sola."
+      ],
+      [
+       "Az unokatestvérem asztalos lett. (fiú; saját erőből)",
+       "Mi primo se hizo carpintero."
+      ],
+      [
+       "Meggazdagodtak. (saját erőből)",
+       "Se hicieron ricos."
+      ],
+      [
+       "Az évek során a nagynéni nyugodtabb lett. (megváltozott a jelleme)",
+       "Con los años, la tía se volvió más tranquila."
+      ],
+      [
+       "A csűrből iskola lett. (mostanában)",
+       "El granero se ha convertido en una escuela."
+      ],
+      [
+       "Tanár akarok lenni. (a legegyszerűbben)",
+       "Quiero ser profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A „Múlt idő” oldal után ajánlott"
+}

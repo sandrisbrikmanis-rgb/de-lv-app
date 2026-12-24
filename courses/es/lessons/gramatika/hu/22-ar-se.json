@@ -1,0 +1,381 @@
+{
+ "id": "pageReflexive",
+ "title": "Ige se szócskával és anélkül",
+ "subtitle": "levantar — levantarse, ir — irse",
+ "intro": "Magyarul azt mondjuk: „mos” és „mosakszik”, „ébreszt” és „ébred”, vagyis maga az ige változik meg. A spanyolban egy kis szócskát teszünk hozzá, és néha a jelentés is megváltozik.",
+ "sections": [
+  {
+   "title": "Mással vagy önmagával?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*se* nélkül a cselekvő egy másik emberrel vagy dologgal csinál valamit. A *se* szócskával a cselekvés vele magával történik."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Levanto la silla.",
+       "Felemelem a széket."
+      ],
+      [
+       "Me levanto.",
+       "Felállok."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A szócska a személlyel együtt változik: *me, te, se, nos, os, se* (8. lecke). A szótárban *levantarse* áll, de a mondatban azt mondjuk: *me levanto, te levantas*."
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "despertar → *despierto*",
+       "felébreszteni"
+      ],
+      [
+       "acostar → *acuesto*",
+       "lefektetni"
+      ],
+      [
+       "lavar",
+       "mosni"
+      ],
+      [
+       "vestir → *visto*",
+       "öltöztetni"
+      ],
+      [
+       "dormir → *duermo*",
+       "aludni"
+      ],
+      [
+       "parecer",
+       "tűnni, látszani"
+      ],
+      [
+       "el café",
+       "kávézó (kávé is)"
+      ],
+      [
+       "cansado, cansada",
+       "fáradt"
+      ],
+      [
+       "temprano",
+       "korán"
+      ],
+      [
+       "tarde",
+       "későn, késő"
+      ],
+      [
+       "siempre",
+       "mindig"
+      ],
+      [
+       "su",
+       "az ő; a saját"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Felemelni — felkelni",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*levantar* — *levantarse*",
+       "felemelni — felkelni, felállni"
+      ],
+      [
+       "*sentar* — *sentarse*",
+       "leültetni — leülni"
+      ],
+      [
+       "*despertar* — *despertarse*",
+       "felébreszteni — felébredni"
+      ],
+      [
+       "*acostar* — *acostarse*",
+       "lefektetni — lefeküdni"
+      ],
+      [
+       "*lavar* — *lavarse*",
+       "mosni — mosakodni"
+      ],
+      [
+       "*vestir* — *vestirse*",
+       "öltöztetni — öltözni"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre despierta a los niños.",
+       "Az anya felébreszti a gyerekeket."
+      ],
+      [
+       "Los niños se despiertan.",
+       "A gyerekek felébrednek."
+      ],
+      [
+       "Acostamos a la niña.",
+       "Lefektetjük a kislányt."
+      ],
+      [
+       "Nos acostamos tarde.",
+       "Későn fekszünk le."
+      ],
+      [
+       "Lavo el coche.",
+       "Lemosom az autót."
+      ],
+      [
+       "Me lavo las manos.",
+       "Kezet mosok."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *se* szócskával azt is kifejezhetjük, hogy egy dologgal mintegy magától történik valami:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana abre la puerta.",
+       "Ana kinyitja az ajtót."
+      ],
+      [
+       "La puerta se abre.",
+       "Az ajtó kinyílik."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Más jelentés",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ezeket a párokat a legjobb egyenként megtanulni: a *se* szócskával más a jelentés."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llamar* — *llamarse*",
+       "hívni, telefonálni — valahogy hívják"
+      ],
+      [
+       "*ir* — *irse*",
+       "menni — elmenni"
+      ],
+      [
+       "*dormir* — *dormirse*",
+       "aludni — elaludni"
+      ],
+      [
+       "*poner* — *ponerse*",
+       "letenni — felvenni (magára)"
+      ],
+      [
+       "*quedar con* — *quedarse*",
+       "találkozót megbeszélni valakivel — maradni"
+      ],
+      [
+       "*parecer* — *parecerse a*",
+       "látszani, tűnni — hasonlítani valakire"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*irse*",
+      "*dormirse*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "me voy",
+       "me duermo"
+      ],
+      [
+       "tú",
+       "te vas",
+       "te duermes"
+      ],
+      [
+       "él / ella",
+       "se va",
+       "se duerme"
+      ],
+      [
+       "nosotros",
+       "nos vamos",
+       "nos dormimos"
+      ],
+      [
+       "vosotros",
+       "os vais",
+       "os dormís"
+      ],
+      [
+       "ellos / ellas",
+       "se van",
+       "se duermen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llamo a mi hermana.",
+       "Felhívom a lánytestvéremet."
+      ],
+      [
+       "Mi hermana se llama Elena.",
+       "A lánytestvéremet Elenának hívják."
+      ],
+      [
+       "Voy a la escuela.",
+       "Az iskolába megyek."
+      ],
+      [
+       "Ya es tarde, me voy.",
+       "Már késő van, elmegyek."
+      ],
+      [
+       "El abuelo duerme.",
+       "Nagyapa alszik."
+      ],
+      [
+       "El abuelo se duerme en el sofá.",
+       "Nagyapa elalszik a kanapén."
+      ],
+      [
+       "Pongo el gorro en la mesa.",
+       "Leteszem a sapkát az asztalra."
+      ],
+      [
+       "Me pongo el gorro.",
+       "Felveszem a sapkát."
+      ],
+      [
+       "Hoy quedo con Pablo en el café.",
+       "Ma Pablóval találkozom a kávézóban."
+      ],
+      [
+       "Hoy me quedo en casa.",
+       "Ma otthon maradok."
+      ],
+      [
+       "Luis parece cansado.",
+       "Luis fáradtnak látszik."
+      ],
+      [
+       "Luis se parece a su padre.",
+       "Luis hasonlít az apjára."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*comer* és *comerse*",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *comer* és a *beber* mellett a *se* szócska azt mutatja, hogy valaki az egészet megeszi vagy megissza. Akkor használjuk, ha megmondjuk, mit vagy mennyit."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo come pan.",
+       "Pablo kenyeret eszik."
+      ],
+      [
+       "Pablo se come todo el pan.",
+       "Pablo megeszi az összes kenyeret."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "A magyar igéről nem lehet biztosan kitalálni, kell-e a *se*. Nincs *se* ezeknél: *jugar* (játszani), *estudiar* (tanulni), *volver* (visszatérni). A *quedarse* (maradni) és a *dormirse* (elaludni) mellett viszont van."
+    },
+    {
+     "t": "text",
+     "s": "A szócska az alapalak mellett is a személlyel együtt változik: *Quiero irme.* — El akarok menni. *Tienes que levantarte.* — Fel kell kelned."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Korán ébredek.",
+       "Me despierto temprano."
+      ],
+      [
+       "Az apa felébreszti Elenát.",
+       "El padre despierta a Elena."
+      ],
+      [
+       "Hogy hívnak?",
+       "¿Cómo te llamas?"
+      ],
+      [
+       "Elmegyünk. (innen; az *irse* igével)",
+       "Nos vamos."
+      ],
+      [
+       "A gyerek elalszik.",
+       "El niño se duerme."
+      ],
+      [
+       "Ma otthon maradsz?",
+       "¿Te quedas hoy en casa?"
+      ],
+      [
+       "Ana megmossa a kutyát.",
+       "Ana lava al perro."
+      ],
+      [
+       "Ő mindig az ablak mellé ül.",
+       "Siempre se sienta junto a la ventana."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 21. lecke után ajánlott"
+}

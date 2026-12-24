@@ -1,0 +1,471 @@
+{
+ "id": "pageWish",
+ "title": "Azt akarom, hogy te…",
+ "subtitle": "quiero que vengas",
+ "intro": "Ha azt akarom, hogy valaki más csináljon valamit, a spanyolban a második ige alakja megváltozik. Ennek az alaknak a neve *subjuntivo*; mi kötőmódnak hívjuk. Magyarul is más alak áll itt: „énekelsz”, de „azt akarom, hogy énekelj”.",
+ "sections": [
+  {
+   "title": "Rövid áttekintés",
+   "b": [
+    {
+     "t": "text",
+     "s": "Én magam akarom csinálni — alapalak. Azt akarom, hogy más csinálja — *que* + kötőmód."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero cantar.",
+       "Énekelni akarok."
+      ],
+      [
+       "Quiero que cantes.",
+       "Azt akarom, hogy énekelj."
+      ],
+      [
+       "Espero que estés bien.",
+       "Remélem, hogy jól vagy."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Néhány alakot már ismersz a 7. lecke udvarias felszólításából: *¡cante!*, *¡abra!*, *¡venga!*. A *¡Que estés sano!* és a *¡No hables en voz baja!* mondatban is ez az alak áll."
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "esperar",
+       "remélni (azt is jelenti: várni)"
+      ],
+      [
+       "necesitar",
+       "szüksége van valamire"
+      ],
+      [
+       "aconsejar",
+       "tanácsolni"
+      ],
+      [
+       "pedir",
+       "kérni"
+      ],
+      [
+       "pido, pide",
+       "kérek, ő kér"
+      ],
+      [
+       "importante",
+       "fontos"
+      ],
+      [
+       "es importante que",
+       "fontos, hogy"
+      ],
+      [
+       "mejor",
+       "jobb, jobban"
+      ],
+      [
+       "es mejor que",
+       "jobb, ha"
+      ],
+      [
+       "la verdad",
+       "igazság"
+      ],
+      [
+       "el tiempo",
+       "idő"
+      ],
+      [
+       "mañana",
+       "holnap"
+      ],
+      [
+       "temprano",
+       "korán"
+      ],
+      [
+       "ir al médico",
+       "orvoshoz menni"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szabályos alakok",
+   "b": [
+    {
+     "t": "text",
+     "s": "A végződések mintha helyet cserélnének: az *-ar* végű igéknél *e*, az *-er* és az *-ir* végű igéknél *a* áll. A *yo* és az *él / ella* alakja azonos."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "tú",
+       "cantes",
+       "comas",
+       "vivas"
+      ],
+      [
+       "él / ella",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "nosotros",
+       "cantemos",
+       "comamos",
+       "vivamos"
+      ],
+      [
+       "vosotros",
+       "cantéis",
+       "comáis",
+       "viváis"
+      ],
+      [
+       "ellos / ellas",
+       "canten",
+       "coman",
+       "vivan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quiere que los niños coman la sopa.",
+       "Az anya azt akarja, hogy a gyerekek megegyék a levest."
+      ],
+      [
+       "El profesor quiere que hablemos en voz alta.",
+       "A tanár azt akarja, hogy hangosan beszéljünk."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Néha megváltozik egy betű, hogy a hang ugyanaz maradjon: *llegar* → *llegue*, *buscar* → *busque*, *coger* → *coja*."
+    }
+   ]
+  },
+  {
+   "title": "Rendhagyó alakok",
+   "b": [
+    {
+     "t": "text",
+     "s": "Gyakran segít a jelen idejű *yo* alak. Vedd el az *-o* végződést, és tedd hozzá az *-a, -as, -a* … végződést: *tengo* → *tenga*, *hago* → *haga*, *vengo* → *venga*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*tener*",
+      "*hacer*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "tú",
+       "tengas",
+       "hagas",
+       "vengas"
+      ],
+      [
+       "él / ella",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "tengamos",
+       "hagamos",
+       "vengamos"
+      ],
+      [
+       "vosotros",
+       "tengáis",
+       "hagáis",
+       "vengáis"
+      ],
+      [
+       "ellos / ellas",
+       "tengan",
+       "hagan",
+       "vengan"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decir → *diga*",
+       "mondani"
+      ],
+      [
+       "salir → *salga*",
+       "kimenni"
+      ],
+      [
+       "poner → *ponga*",
+       "letenni"
+      ],
+      [
+       "ver → *vea*",
+       "látni"
+      ],
+      [
+       "saber → *sepa*",
+       "tudni",
+       "meg kell tanulni, nem követi ezt a szabályt"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *ser* és az *ir* alakjait meg kell tanulni. Az *estar* alakjainál figyelj az ékezetre: *esté*, de *estemos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*estar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "tú",
+       "seas",
+       "vayas",
+       "estés"
+      ],
+      [
+       "él / ella",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "seamos",
+       "vayamos",
+       "estemos"
+      ],
+      [
+       "vosotros",
+       "seáis",
+       "vayáis",
+       "estéis"
+      ],
+      [
+       "ellos / ellas",
+       "sean",
+       "vayan",
+       "estén"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Az *ie* és *ue* váltású *-ar* és *-er* végű igéknél ugyanaz a változás, mint jelen időben: *cerrar* → *cierre*, de *cerremos*; *poder* → *pueda*, de *podamos*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito que vengas mañana.",
+       "Szükségem van rá, hogy holnap eljöjj."
+      ],
+      [
+       "Quiero que seas feliz.",
+       "Azt akarom, hogy boldog legyél."
+      ],
+      [
+       "La abuela quiere que Pablo vaya a la escuela.",
+       "Nagymama azt akarja, hogy Pablo iskolába menjen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mely szavak után használjuk?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Olyan igék és kifejezések után, amelyekkel akarunk, kérünk, tanácsolunk vagy remélünk valamit, ha a második cselekvést más személy végzi."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*querer que*",
+       "akarni, hogy"
+      ],
+      [
+       "*necesitar que*",
+       "szüksége van rá, hogy"
+      ],
+      [
+       "*pedir que*",
+       "kérni, hogy"
+      ],
+      [
+       "*aconsejar que*",
+       "tanácsolni, hogy"
+      ],
+      [
+       "*esperar que*",
+       "remélni, hogy"
+      ],
+      [
+       "*es importante que*",
+       "fontos, hogy"
+      ],
+      [
+       "*es mejor que*",
+       "jobb, ha"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te pido que me ayudes.",
+       "Arra kérlek, hogy segíts nekem."
+      ],
+      [
+       "Te aconsejo que hables con el profesor.",
+       "Azt tanácsolom, hogy beszélj a tanárral."
+      ],
+      [
+       "Espero que Ana tenga tiempo.",
+       "Remélem, hogy Anának lesz ideje."
+      ],
+      [
+       "Es importante que estudies.",
+       "Fontos, hogy tanulj."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ha mindkét cselekvést ugyanaz a személy végzi, a *querer*, a *necesitar* és az *esperar* után általában alapalak áll: *Espero avanzar.* — Remélem, hogy előre jutok."
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *quiero* után nem használunk *para que* szerkezetet, bár a „hogy” máskor annak is megfelelhet. Helyesen: *Quiero que vengas.*"
+    },
+    {
+     "t": "text",
+     "s": "A *sé que* (tudom, hogy) és a *veo que* (látom, hogy) után egyszerű jelen idő áll: *Sé que vienes.* — Tudom, hogy jössz."
+    },
+    {
+     "t": "text",
+     "s": "A *decir* után mindkettő lehetséges, és a jelentés megváltozik, ugyanúgy, mint a magyarban:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá dice que Luis viene.",
+       "Anya azt mondja, hogy Luis jön."
+      ],
+      [
+       "Mamá dice que Luis venga.",
+       "Anya azt mondja, hogy Luis jöjjön."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Azt akarom, hogy írj egy levelet.",
+       "Quiero que escribas una carta."
+      ],
+      [
+       "Nem akarom, hogy kimenj.",
+       "No quiero que salgas."
+      ],
+      [
+       "Remélem, hogy nagyapa egészséges.",
+       "Espero que el abuelo esté sano."
+      ],
+      [
+       "Szükségem van rá, hogy ezt ma megcsináld.",
+       "Necesito que lo hagas hoy."
+      ],
+      [
+       "Azt tanácsolom, hogy menj orvoshoz. (*que* szóval)",
+       "Te aconsejo que vayas al médico."
+      ],
+      [
+       "Jobb, ha a gyerekek otthon maradnak.",
+       "Es mejor que los niños se queden en casa."
+      ],
+      [
+       "María azt akarja, hogy korán jöjjünk.",
+       "María quiere que vengamos temprano."
+      ],
+      [
+       "Az igazat akarom mondani.",
+       "Quiero decir la verdad."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 21. lecke után ajánlott"
+}

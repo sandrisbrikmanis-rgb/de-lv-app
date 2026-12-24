@@ -1,0 +1,354 @@
+{
+ "id": "pageLikeGustar",
+ "title": "Fáj nekem, érdekel engem",
+ "subtitle": "me duele, me interesa",
+ "intro": "A *gustar* igét már ismered: *me gusta la sopa* — ízlik nekem a leves. Pontosan ugyanígy használunk még több gyakran szükséges igét.",
+ "sections": [
+  {
+   "title": "Ugyanúgy, mint a *me gusta*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Magyarul azt mondjuk: „fáj a fejem”. A fej fáj, és a rag mutatja, kié. A spanyolban szintén a fej az alany, de a személyt a *me* mutatja: *me duele la cabeza*. Az ige azzal egyezik, ami fáj vagy érdekes, nem pedig a személlyel."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me duele la cabeza.",
+       "Fáj a fejem."
+      ],
+      [
+       "Me duelen los pies.",
+       "Fáj a lábfejem. (mindkettő)"
+      ],
+      [
+       "¿Te interesa este libro?",
+       "Érdekel téged ez a könyv?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doler (duele, duelen)",
+       "fájni"
+      ],
+      [
+       "interesar",
+       "érdekelni"
+      ],
+      [
+       "encantar",
+       "nagyon tetszeni, nagyon szeretni"
+      ],
+      [
+       "importar",
+       "fontosnak lenni, számítani"
+      ],
+      [
+       "parecer (parece, parecen)",
+       "tűnni, látszani"
+      ],
+      [
+       "faltar",
+       "hiányozni"
+      ],
+      [
+       "quedar bien",
+       "jól állni (ruháról)"
+      ],
+      [
+       "quedar grande, pequeño",
+       "túl nagynak, túl kicsinek lenni (ruháról)"
+      ],
+      [
+       "la barriga",
+       "has"
+      ],
+      [
+       "el deporte",
+       "sport"
+      ],
+      [
+       "la música",
+       "zene"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "la idea",
+       "ötlet"
+      ],
+      [
+       "el dinero",
+       "pénz"
+      ],
+      [
+       "el vestido",
+       "ruha (női)"
+      ],
+      [
+       "la camisa",
+       "ing"
+      ],
+      [
+       "los pantalones",
+       "nadrág"
+      ],
+      [
+       "los zapatos",
+       "cipő"
+      ],
+      [
+       "el vino",
+       "bor"
+      ],
+      [
+       "aburrido, aburrida",
+       "unalmas"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hogyan képezzük?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "kinek?",
+      "egy dolog",
+      "több dolog"
+     ],
+     "rows": [
+      [
+       "a mí",
+       "me",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ti",
+       "te",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a él / a ella",
+       "le",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a nosotros",
+       "nos",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a vosotros",
+       "os",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ellos / a ellas",
+       "les",
+       "duele",
+       "duelen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *me, te, le* … kötelező, az *a mí, a ti* … viszont csak akkor kell, ha ki akarunk emelni vagy össze akarunk hasonlítani valakit. Ha megnevezzük a személyt, *a* kerül elé, és a *le* vagy *les* általában megmarad. A *le* és a *les* udvarias megszólításban is használatos: *¿Le duele la cabeza?* — Fáj a feje? (Önnek)"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A Pablo le duele la pierna.",
+       "Pablónak fáj a lába."
+      ],
+      [
+       "A los niños les encanta la música.",
+       "A gyerekek nagyon szeretik a zenét."
+      ],
+      [
+       "A mí me interesa el deporte, pero a ella no.",
+       "Engem érdekel a sport, de őt nem. (a nőt)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *no* a *me, te, le* előtt áll: *No me duele nada.* — Nem fáj semmim."
+    }
+   ]
+  },
+  {
+   "title": "Érdekel, tetszik, hiányzik, tűnik",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me interesa*",
+       "érdekel engem"
+      ],
+      [
+       "*me encanta*",
+       "nagyon tetszik nekem, nagyon szeretem"
+      ],
+      [
+       "*me importa*",
+       "fontos nekem, számít nekem"
+      ],
+      [
+       "*me parece*",
+       "nekem úgy tűnik"
+      ],
+      [
+       "*me falta*",
+       "hiányzik (nincs meg), nincs belőle elég"
+      ],
+      [
+       "*me da igual*",
+       "nekem mindegy"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me encanta cantar.",
+       "Nagyon szeretek énekelni."
+      ],
+      [
+       "Nos falta dinero.",
+       "Nincs elég pénzünk."
+      ],
+      [
+       "La película me parece aburrida.",
+       "Unalmasnak találom a filmet."
+      ],
+      [
+       "¿Vino o agua? — Me da igual.",
+       "Bort vagy vizet? — Nekem mindegy."
+      ],
+      [
+       "Me parece que Ana está enferma.",
+       "Úgy tűnik nekem, hogy Ana beteg."
+      ],
+      [
+       "No me importa el dinero.",
+       "Nekem nem fontos a pénz."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ha utána egy ige alapalakja áll, egyes számot használunk: *me encanta cantar*. Az *encantar* mellé nem teszünk *mucho* szót, mert már magában azt jelenti: „nagyon tetszik”."
+    }
+   ]
+  },
+  {
+   "title": "Jól áll, túl nagy, túl kicsi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ruháról és cipőről azt mondjuk: *me queda, me quedan*. A melléknév a dologgal egyezik."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Este vestido te queda muy bien.",
+       "Ez a ruha nagyon jól áll neked."
+      ],
+      [
+       "Los zapatos me quedan pequeños.",
+       "A cipő kicsi rám."
+      ],
+      [
+       "La camisa le queda grande.",
+       "Az ing nagy rá."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Magyarul „engem érdekel”, de „nekem tetszik”. A spanyolban mindkét esetben ugyanaz a sor használatos: *me, te, le, nos, os, les*. Ezért az „érdekli őt” *le interesa*, nem pedig *lo interesa*."
+    },
+    {
+     "t": "text",
+     "s": "A testrészek előtt névelő áll: *me duele la cabeza*, nem pedig *me duele mi cabeza*. Azt, hogy kinek fáj, már a *me* megmutatja."
+    },
+    {
+     "t": "text",
+     "s": "A „nekem is” az ilyen mondatokban *a mí también*, a „nekem sem” pedig *a mí tampoco*."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Fáj a hasam.",
+       "Me duele la barriga."
+      ],
+      [
+       "Fáj a kezed? (mindkettő)",
+       "¿Te duelen las manos?"
+      ],
+      [
+       "Nagyapának fáj a háta.",
+       "Al abuelo le duele la espalda."
+      ],
+      [
+       "Érdekel minket ez a város.",
+       "Nos interesa esta ciudad."
+      ],
+      [
+       "María nagyon szereti a virágokat. (az *encantar* igével)",
+       "A María le encantan las flores."
+      ],
+      [
+       "Ezt jó ötletnek tartom. (a *me parece* szerkezettel)",
+       "Me parece una buena idea."
+      ],
+      [
+       "Hiányzik két könyvem.",
+       "Me faltan dos libros."
+      ],
+      [
+       "A nadrág nagy rám.",
+       "Los pantalones me quedan grandes."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 19. lecke után ajánlott"
+}

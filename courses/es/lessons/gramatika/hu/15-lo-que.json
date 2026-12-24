@@ -1,0 +1,267 @@
+{
+ "id": "pageLoQue",
+ "title": "Az, amit… / az, ami…",
+ "subtitle": "que, lo que, quien",
+ "intro": "Ezekkel a szavakkal még egy részt kapcsolunk a mondathoz: a könyv, amelyet olvasok; az, amit mondasz; a barát, akivel beszélek.",
+ "sections": [
+  {
+   "title": "Rövid áttekintés",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*que*",
+       "aki, ami, amely; akit, amit, amelyet",
+       "főnév után: *el libro que…*"
+      ],
+      [
+       "*lo que*",
+       "az, ami; az, amit",
+       "ha nincs főnév"
+      ],
+      [
+       "*con quien*, *a quien*",
+       "akivel, akinek",
+       "emberről, elöljárószó után"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El libro que leo es largo.",
+       "A könyv, amelyet olvasok, hosszú."
+      ],
+      [
+       "Lo que dices es interesante.",
+       "Amit mondasz, az érdekes."
+      ],
+      [
+       "La niña con quien juego es mi prima.",
+       "A lány, akivel játszom, az unokatestvérem."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "interesante",
+       "érdekes"
+      ],
+      [
+       "la verdad",
+       "igazság, igaz"
+      ],
+      [
+       "entender",
+       "érteni"
+      ],
+      [
+       "no entiendo",
+       "nem értem"
+      ],
+      [
+       "todo",
+       "minden"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "la ropa",
+       "ruha, ruhanemű"
+      ],
+      [
+       "necesitar",
+       "szüksége van (valamire)"
+      ],
+      [
+       "necesito",
+       "szükségem van"
+      ],
+      [
+       "oír (oigo)",
+       "hallani (hallom)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*que* — aki, ami, amit",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *que* nem változik: hímnemben és nőnemben, egyes és többes számban, emberekre és dolgokra egyaránt jó. A magyar „aki”, „ami” és „amely” helyett is elég ez az egy szó."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña que canta es mi hermana.",
+       "A lány, aki énekel, a lánytestvérem."
+      ],
+      [
+       "El hombre que vive aquí es carpintero.",
+       "A férfi, aki itt lakik, asztalos."
+      ],
+      [
+       "Las manzanas que están en la cesta son rojas.",
+       "Az almák, amelyek a kosárban vannak, pirosak."
+      ],
+      [
+       "La película que vemos es muy larga.",
+       "A film, amelyet nézünk, nagyon hosszú."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *que* „hogy” jelentésű is lehet: *Ana dice que está enferma.* — Ana azt mondja, hogy beteg."
+    }
+   ]
+  },
+  {
+   "title": "*lo que* — az, ami; az, amit",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *lo que* akkor használatos, ha nem nevezzük meg a dolgot. A magyarban az „az” gyakran elmarad, a spanyolban viszont a *lo* megmarad."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No entiendo lo que dices.",
+       "Nem értem, amit mondasz."
+      ],
+      [
+       "Lo que hay en la cesta es para ti.",
+       "Ami a kosárban van, az a tied. (neked szánták)"
+      ],
+      [
+       "Esto es lo que necesito.",
+       "Ez az, amire szükségem van."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*todo lo que* — minden, ami; minden, amit. *lo que más me gusta* — az, ami a legjobban tetszik nekem."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Todo lo que dice Pablo es verdad.",
+       "Minden igaz, amit Pablo mond."
+      ],
+      [
+       "Lo que más me gusta es cantar.",
+       "A legjobban énekelni szeretek."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Írott szövegben az *aquello que* alakkal is találkozhatsz. A jelentése ugyanaz, de ünnepélyesebben hangzik."
+    }
+   ]
+  },
+  {
+   "title": "*con quien* — akivel",
+   "b": [
+    {
+     "t": "text",
+     "s": "Elöljárószó (*con*, *a*, *para*, *de*) után emberről *quien*, több emberről *quienes* mondható."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El hombre con quien hablo es el profesor.",
+       "A férfi, akivel beszélek, a tanár."
+      ],
+      [
+       "La señora a quien ayudo es mi tía.",
+       "A hölgy, akinek segítek, a nagynéném."
+      ],
+      [
+       "Los amigos con quienes juego viven en esta calle.",
+       "A barátok, akikkel játszom, ebben az utcában laknak."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Beszélgetésben gyakori a *con el que*, *con la que* is: *el hombre con el que hablo*. Dolgokról is így beszélünk, ahol a *quien* nem jó: *la pala con la que cavo* — a lapát, amellyel ások."
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Elöljárószó nélkül emberről is *que* áll, nem pedig *quien*: *el hombre que habla* — a férfi, aki beszél."
+    },
+    {
+     "t": "text",
+     "s": "Magyarul az „aki” és az „ami” elé mindig vesszőt teszünk. A spanyolban nincs vessző, ha ez a rész azt magyarázza meg, pontosan melyik emberről vagy dologról van szó: *El libro que leo es largo.*"
+    },
+    {
+     "t": "text",
+     "s": "Kérdésben van ékezet: *¿Qué lees?* — Mit olvasol? Ha mondatrészeket kapcsolunk össze, nincs ékezet: *el libro que lees* — a könyv, amelyet olvasol."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "A fiú, aki fut, a fivérem.",
+       "El niño que corre es mi hermano."
+      ],
+      [
+       "A kenyér, amelyet nagymama vesz, finom.",
+       "El pan que compra la abuela está bueno."
+      ],
+      [
+       "Amit csinálsz, az nagyon jó.",
+       "Lo que haces está muy bien."
+      ],
+      [
+       "Nem hallom, amit a tanár mond.",
+       "No oigo lo que dice el profesor."
+      ],
+      [
+       "Minden régi, ami a szekrényben van.",
+       "Todo lo que hay en el armario es viejo."
+      ],
+      [
+       "A barátnő, akivel beszélek, Ana.",
+       "La amiga con quien hablo es Ana."
+      ],
+      [
+       "A ruha, amely a széken van, piszkos. (ruhanemű)",
+       "La ropa que está en la silla está sucia."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 21. lecke után ajánlott"
+}

@@ -1,0 +1,610 @@
+{
+ "id": "pagePast",
+ "title": "Múlt idő",
+ "subtitle": "he cantado, canté, cantaba",
+ "intro": "A spanyolban a múltra leggyakrabban három alakot használunk. A magyarban többnyire egyetlen alak is elég: „énekeltem”.",
+ "sections": [
+  {
+   "title": "A három múlt idejű alak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*he cantado*",
+       "énekeltem (ma, mostanában)",
+       "a cselekvés befejeződött, de kapcsolódik a jelenhez: ma, ezen a héten, már"
+      ],
+      [
+       "*canté*",
+       "énekeltem, elénekeltem",
+       "a cselekvés megtörtént és lezárult: tegnap, hétfőn, tavaly"
+      ],
+      [
+       "*cantaba*",
+       "énekeltem (régen, rendszeresen)",
+       "milyen volt régen, mi ismétlődött, vagy mi volt akkor éppen folyamatban"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy he comido una manzana.",
+       "Ma ettem egy almát."
+      ],
+      [
+       "Ayer comí una manzana.",
+       "Tegnap ettem egy almát."
+      ],
+      [
+       "Antes comía manzanas todos los días.",
+       "Régen mindennap almát ettem."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A táblázatokban az *usted* ugyanazt az alakot kapja, mint az *él / ella*, az *ustedes* pedig ugyanazt, mint az *ellos*. A *vosotros* alakot csak Spanyolországban használják, Mexikóban az *ustedes* járja."
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ayer",
+       "tegnap"
+      ],
+      [
+       "hoy",
+       "ma"
+      ],
+      [
+       "ya",
+       "már"
+      ],
+      [
+       "antes",
+       "régen, azelőtt"
+      ],
+      [
+       "cuando",
+       "amikor"
+      ],
+      [
+       "todos los días",
+       "mindennap"
+      ],
+      [
+       "el año pasado",
+       "tavaly"
+      ],
+      [
+       "el lunes",
+       "hétfőn"
+      ],
+      [
+       "esta semana",
+       "ezen a héten"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*he cantado* — énekeltem (ma, mostanában)",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vedd az *he, has, ha* … alakot, és tedd hozzá a másik szót: *-ar* → *-ado*, *-er* és *-ir* → *-ido*. A második szó nem változik: férfi és nő ugyanúgy mondja."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*haber*",
+      "*cantar*",
+      "*comer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "he",
+       "cantado",
+       "comido"
+      ],
+      [
+       "tú",
+       "has",
+       "cantado",
+       "comido"
+      ],
+      [
+       "él / ella",
+       "ha",
+       "cantado",
+       "comido"
+      ],
+      [
+       "nosotros",
+       "hemos",
+       "cantado",
+       "comido"
+      ],
+      [
+       "vosotros",
+       "habéis",
+       "cantado",
+       "comido"
+      ],
+      [
+       "ellos / ellas",
+       "han",
+       "cantado",
+       "comido"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A leggyakoribb kivételek:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer → *hecho*",
+       "csinált, megtett"
+      ],
+      [
+       "decir → *dicho*",
+       "mondott"
+      ],
+      [
+       "escribir → *escrito*",
+       "írt, megírt"
+      ],
+      [
+       "abrir → *abierto*",
+       "kinyitott, nyitva lévő"
+      ],
+      [
+       "ver → *visto*",
+       "látott"
+      ],
+      [
+       "poner → *puesto*",
+       "letett"
+      ],
+      [
+       "romper → *roto*",
+       "eltört, elszakadt"
+      ],
+      [
+       "volver → *vuelto*",
+       "visszatért"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has escrito la carta?",
+       "Megírtad a levelet?"
+      ],
+      [
+       "Los niños han abierto la ventana.",
+       "A gyerekek kinyitották az ablakot."
+      ],
+      [
+       "Hoy no hemos estudiado.",
+       "Ma nem tanultunk."
+      ],
+      [
+       "El abuelo ya ha vuelto.",
+       "Nagyapa már visszajött."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Az *he* és a másik szó közé semmi sem kerülhet. A *no* és a *me, te, lo* előttük áll: *No lo he visto.* — Nem láttam őt (azt)."
+    }
+   ]
+  },
+  {
+   "title": "*canté* — megtörtént és lezárult",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az *-er* és az *-ir* végű igék végződései azonosak."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "canté",
+       "comí",
+       "viví"
+      ],
+      [
+       "tú",
+       "cantaste",
+       "comiste",
+       "viviste"
+      ],
+      [
+       "él / ella",
+       "cantó",
+       "comió",
+       "vivió"
+      ],
+      [
+       "nosotros",
+       "cantamos",
+       "comimos",
+       "vivimos"
+      ],
+      [
+       "vosotros",
+       "cantasteis",
+       "comisteis",
+       "vivisteis"
+      ],
+      [
+       "ellos / ellas",
+       "cantaron",
+       "comieron",
+       "vivieron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Figyelj az ékezetre: *canto* — énekelek, de *cantó* — ő énekelt. A *cantamos* és a *vivimos* alak ugyanaz, mint jelen időben."
+    },
+    {
+     "t": "text",
+     "s": "Gyakori rendhagyó igék. Ebben az alakban a *ser* és az *ir* egyforma: *fui* — voltam vagy elmentem."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ir, ser*",
+      "*hacer*",
+      "*tener*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "fui",
+       "hice",
+       "tuve"
+      ],
+      [
+       "tú",
+       "fuiste",
+       "hiciste",
+       "tuviste"
+      ],
+      [
+       "él / ella",
+       "fue",
+       "hizo",
+       "tuvo"
+      ],
+      [
+       "nosotros",
+       "fuimos",
+       "hicimos",
+       "tuvimos"
+      ],
+      [
+       "vosotros",
+       "fuisteis",
+       "hicisteis",
+       "tuvisteis"
+      ],
+      [
+       "ellos / ellas",
+       "fueron",
+       "hicieron",
+       "tuvieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "estar → *estuve*, *estuvo*",
+       "voltam, ő volt"
+      ],
+      [
+       "venir → *vine*, *vino*",
+       "jöttem, ő jött"
+      ],
+      [
+       "decir → *dije*, *dijo*",
+       "mondtam, ő mondta (ők mondták — *dijeron*)"
+      ],
+      [
+       "poner → *puse*, *puso*",
+       "letettem, ő letette"
+      ],
+      [
+       "poder → *pude*, *pudo*",
+       "tudtam, ő tudott (megtenni valamit)"
+      ],
+      [
+       "dar → *di*, *dio*",
+       "adtam, ő adott"
+      ],
+      [
+       "ver → *vi*, *vio*",
+       "láttam, ő látott"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer compré pan y leche.",
+       "Tegnap kenyeret és tejet vettem."
+      ],
+      [
+       "El niño abrió la puerta y salió.",
+       "A fiú kinyitotta az ajtót, és kiment."
+      ],
+      [
+       "El lunes Pablo fue al bosque.",
+       "Hétfőn Pablo elment az erdőbe."
+      ],
+      [
+       "¿Qué hiciste ayer?",
+       "Mit csináltál tegnap?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cantaba* — régen, rendszeresen",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-ar* → *-aba*, *-er* és *-ir* → *-ía*. A *yo* és az *él / ella* alakja azonos. Csak három ige rendhagyó: a *ser*, az *ir* és a *ver*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantaba",
+       "comía",
+       "vivía"
+      ],
+      [
+       "tú",
+       "cantabas",
+       "comías",
+       "vivías"
+      ],
+      [
+       "él / ella",
+       "cantaba",
+       "comía",
+       "vivía"
+      ],
+      [
+       "nosotros",
+       "cantábamos",
+       "comíamos",
+       "vivíamos"
+      ],
+      [
+       "vosotros",
+       "cantabais",
+       "comíais",
+       "vivíais"
+      ],
+      [
+       "ellos / ellas",
+       "cantaban",
+       "comían",
+       "vivían"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*ver*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "era",
+       "iba",
+       "veía"
+      ],
+      [
+       "tú",
+       "eras",
+       "ibas",
+       "veías"
+      ],
+      [
+       "él / ella",
+       "era",
+       "iba",
+       "veía"
+      ],
+      [
+       "nosotros",
+       "éramos",
+       "íbamos",
+       "veíamos"
+      ],
+      [
+       "vosotros",
+       "erais",
+       "ibais",
+       "veíais"
+      ],
+      [
+       "ellos / ellas",
+       "eran",
+       "iban",
+       "veían"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando era niño, vivía en Madrid.",
+       "Gyerekkoromban Madridban éltem. (egy nő így mondja: *niña*)"
+      ],
+      [
+       "El abuelo tenía un perro.",
+       "Nagyapának volt egy kutyája."
+      ],
+      [
+       "La casa era grande y luminosa.",
+       "A ház nagy és világos volt."
+      ],
+      [
+       "Los niños jugaban en el patio todos los días.",
+       "A gyerekek mindennap az udvaron játszottak."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Melyik alakot válasszuk?",
+   "b": [
+    {
+     "t": "text",
+     "s": "A magyarban mindkét mondatban „tanultam” áll, a spanyolban viszont különböznek az alakok:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer estudié mucho.",
+       "Tegnap sokat tanultam. (tegnap volt, és lezárult)"
+      ],
+      [
+       "Antes estudiaba mucho.",
+       "Régen sokat tanultam. (rendszeresen)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Egy mondatban mindkettő előfordulhat: az *-aba / -ía* azt mutatja, mi volt éppen folyamatban, a *canté* alak pedig azt, mi történt közben."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Leía un libro cuando llegó mi hermano.",
+       "Egy könyvet olvastam, amikor megjött a fivérem."
+      ],
+      [
+       "Los niños jugaban en el jardín cuando el gato subió al tejado.",
+       "A gyerekek a kertben játszottak, amikor a macska felmászott a tetőre."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A mai napról és a nemrég történtekről Spanyolországban általában *he comprado*, Mexikóban inkább *compré* alakban beszélnek:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy he comprado pan.",
+       "Ma kenyeret vettem. (Spanyolországban)"
+      ],
+      [
+       "Hoy compré pan.",
+       "Ma kenyeret vettem. (Mexikóban)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Tegnap megettem két almát.",
+       "Ayer comí dos manzanas."
+      ],
+      [
+       "Ma sokat dolgoztam.",
+       "Hoy he trabajado mucho."
+      ],
+      [
+       "Gyerekkoromban volt egy macskám. (*cuando* szóval)",
+       "Cuando era niño, tenía un gato."
+      ],
+      [
+       "María kinyitotta az ablakot.",
+       "María abrió la ventana."
+      ],
+      [
+       "Láttad a fivéremet? (ma, mostanában)",
+       "¿Has visto a mi hermano?"
+      ],
+      [
+       "Tegnap elmentünk az erdőbe.",
+       "Ayer fuimos al bosque."
+      ],
+      [
+       "Régen nagymama egy tó melletti házban lakott.",
+       "Antes la abuela vivía en una casa junto al lago."
+      ],
+      [
+       "Mit mondott? (ő, egyszer)",
+       "¿Qué dijo?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 21. lecke után ajánlott"
+}
