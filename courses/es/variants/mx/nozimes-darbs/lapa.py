@@ -5,6 +5,7 @@ from parb import C
 G=main(); M,ch,Z=apply(G)
 W={
 ('la manzana','e3'):'Attālumu Meksikā mēra ar vārdu „cuadra”, bet pats kvartāls ir „manzana”.',
+('la dirección','i1'):'Vienvirziena ielu Meksikā parasti sauc „calle de un solo sentido”.',
 ('rellenar','c0'):'Meksikā veidlapu parasti aizpilda ar „llenar”.',
 ('la cara','x1'):'„Tener mucha cara” ir Spānijas izteiciens; Meksikā saka „cara dura”.',
 ('cargar','t0'):'Meksikā „nest” saka bez vārda „con”: „cargar las maletas”.',('cargar','i0'):'Meksikā „nest” saka bez vārda „con”: „cargar las maletas”.',
@@ -41,11 +42,6 @@ def why(r):
     if (e,l) in W: return W[(e,l)]
     if e in P and (r[6].startswith('sk.') or T.search(r[6]) or 'saskaņot' in r[6] or e in('fino','la reserva','la barra')): return P[e]
     w=r[6]; assert not T.search(w),(e,l,w)
-    m=re.fullmatch(r'([^→;:]{1,45}) → ([^→;:]{1,45})',w)
-    if m:
-        def q(x):
-            y=re.match(r'([^(]+?)(\s*\(.*)?$',x.strip().rstrip('.')); return f'„{y[1]}”'+(y[2] or '')
-        return f'Spānijā: {q(m[1])}; Meksikā: {q(m[2])}.'
     return w[0].upper()+w[1:]+('' if w[-1] in '.!?' else '.')
 N={'x':'Skaidrojums','e':'Piemērs','c':'Salīdzinājums','t':'Padoms','i':'Svarīgi'}
 def txt(c,l):
@@ -83,6 +79,7 @@ article{background:var(--p);border:1px solid var(--l);border-radius:10px;padding
 .k{color:var(--m);display:inline-block;min-width:4.2em}del{background:var(--del);text-decoration:none;border-radius:3px}ins{background:var(--ins);text-decoration:none;border-radius:3px}.pg{display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:18px}
 </style></head><body><main><h1>Meksikas kartītes: latviešu teksti pārbaudei</h1>
 <p>Te ir tikai tās vietas, kur Meksikas variantā mainās latviešu teksts vai viss piemērs. Spānijas kartītes paliek, kā bija.</p>
+<p class="m">Bultiņa iemeslā, piemēram, „poner → pasar”, nozīmē: Spānijā saka „poner”, bet Meksikā — „pasar”.</p>
 <nav><button id="b0" aria-pressed="true">Mainītie teksti (%d)</button><button id="b1" aria-pressed="false">Nerādīt Meksikā (%d)</button><input id="q" type="search" placeholder="Meklēt vārdu" aria-label="Meklēt vārdu"></nav>
 <div id="o"></div><div class="pg"><button id="pr">Iepriekšējās</button><span id="s"></span><button id="nx">Nākamās</button></div></main>
 <script>const D=%s,Z=%s;let v=0,p=0;const S=25,$=i=>document.getElementById(i),E=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
