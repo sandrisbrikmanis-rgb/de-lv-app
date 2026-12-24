@@ -289,7 +289,7 @@ const COURSE_LESSON_DATA = {
           },
           {
             "type": "translate",
-            "lv": "Paul, sëtz dech!",
+            "lv": "Paul, setz dech!",
             "de": "Paul, setz dich!"
           },
           {
@@ -384,7 +384,7 @@ const COURSE_LESSON_DATA = {
             "de": "Alle Schüler setzen sich."
           },
           {
-            "lv": "Paul, sëtz dech!",
+            "lv": "Paul, setz dech!",
             "de": "Paul, setz dich!"
           },
           {
@@ -808,7 +808,7 @@ const COURSE_LESSON_DATA = {
             "de": "Wir sitzen und lesen."
           },
           {
-            "lv": "Paul, sëtz dech a lies!",
+            "lv": "Paul, setz dech a lies!",
             "de": "Paul, setz dich und lies!"
           },
           {
