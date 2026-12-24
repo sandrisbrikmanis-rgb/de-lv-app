@@ -1,0 +1,299 @@
+{
+ "id": "pageAccident",
+ "title": "Aus Versinn: vergiess, erofgefall",
+ "subtitle": "se me ha olvidado, se me cayó",
+ "intro": "Wann eppes aus Versinn geschitt, seet een op Lëtzebuergesch „mir ass eppes erofgefall“. Op Spuenesch ass de Gedanke ganz änlech.",
+ "sections": [
+  {
+   "title": "„Mir ass et erofgefall“, net „ech hunn et erofgehäit“",
+   "b": [
+    {
+     "t": "text",
+     "s": "Et seet ee *se*, da *me, te, le* … (mir, dir, him) an d’Verb. Esou weist een, datt eppes einfach geschitt ass an datt keen et wollt. Och „ech hunn et vergiess“ seet een op Spuenesch dacks esou."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha caído el vaso.",
+       "Mir ass d’Glas erofgefall."
+      ],
+      [
+       "Se me ha olvidado la llave.",
+       "Ech hunn de Schlëssel vergiess."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "caerse → *caído*",
+       "eroffalen, ëmfalen"
+      ],
+      [
+       "olvidarse",
+       "vergiessen"
+      ],
+      [
+       "romperse → *roto*",
+       "zerbriechen, futti goen"
+      ],
+      [
+       "quemarse",
+       "ubrennen, verbrennen"
+      ],
+      [
+       "acabarse",
+       "ausgoen, op en Enn goen"
+      ],
+      [
+       "ocurrirse",
+       "afalen, an de Sënn kommen"
+      ],
+      [
+       "ayer",
+       "gëschter"
+      ],
+      [
+       "las gafas",
+       "de Brëll (op Spuenesch Plural)"
+      ],
+      [
+       "el móvil",
+       "den Handy"
+      ],
+      [
+       "el café",
+       "de Kaffi"
+      ],
+      [
+       "la idea",
+       "d’Iddi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wéi een dat bilt",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me ha caído*",
+       "mir ass … erofgefall"
+      ],
+      [
+       "*se te ha caído*",
+       "dir ass … erofgefall"
+      ],
+      [
+       "*se le ha caído*",
+       "him, hir ass … erofgefall",
+       "och „Iech“, wann s du *usted* sees"
+      ],
+      [
+       "*se nos ha caído*",
+       "eis ass … erofgefall"
+      ],
+      [
+       "*se os ha caído*",
+       "iech ass … erofgefall"
+      ],
+      [
+       "*se les ha caído*",
+       "hinnen ass … erofgefall"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*se* ännert sech net; et ännere sech *me, te, le* … D’Negatioun *no* steet ganz vir: *No se me ha olvidado.* — Ech hunn et net vergiess."
+    },
+    {
+     "t": "text",
+     "s": "D’Verb riicht sech no der Saach, net no der Persoun. Eng Saach — *ha*, méi Saachen — *han*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha roto el plato.",
+       "Mir ass den Teller zerbrach."
+      ],
+      [
+       "Se me han roto los platos.",
+       "Mir sinn d’Telleren zerbrach."
+      ],
+      [
+       "Se te ha olvidado el gorro.",
+       "Du hues d’Mutz vergiess."
+      ],
+      [
+       "¿Se os han olvidado las llaves?",
+       "Hutt dir d’Schlëssele vergiess?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nennt een d’Persoun, da steet *a* virdrun, a *le* oder *les* bleift:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A María se le ha caído la cuchara.",
+       "Dem María ass de Läffel erofgefall."
+      ],
+      [
+       "A los niños se les ha roto el trineo.",
+       "De Kanner ass de Schlitt futti gaangen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gëschter: *se me cayó*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Fir eppes, wat gëschter oder fréier geschitt ass, benotzt een d’Vergaangenheetsform *canté* (Säit „Vergaangenheet“):"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me cayó* — *se me cayeron*",
+       "mir ass … erofgefall",
+       "eng Saach — méi Saachen"
+      ],
+      [
+       "*se me olvidó* — *se me olvidaron*",
+       "ech hu … vergiess"
+      ],
+      [
+       "*se me rompió* — *se me rompieron*",
+       "mir ass … zerbrach"
+      ],
+      [
+       "*se me quemó* — *se me quemaron*",
+       "mir ass … ugebrannt"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer se me cayeron las gafas al agua.",
+       "Gëschter ass mir de Brëll an d’Waasser gefall."
+      ],
+      [
+       "El lunes se le olvidó el cuaderno.",
+       "E Méindeg huet hien den Heft vergiess."
+      ],
+      [
+       "Ayer se nos quemó la sopa.",
+       "Gëschter ass eis d’Zopp ugebrannt."
+      ],
+      [
+       "A la abuela se le rompió el espejo.",
+       "Der Bomi ass de Spigel zerbrach."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nach dräi heefeg Sätz",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha acabado el café.",
+       "De Kaffi ass mir ausgaangen."
+      ],
+      [
+       "Se me ha ocurrido una idea.",
+       "Mir ass eng Iddi komm."
+      ],
+      [
+       "Se me olvidó llamar a Ana.",
+       "Ech hu vergiess, d’Ana unzeruffen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Am leschte Saz steet no *se me olvidó* d’Grondform: vergiess, eppes ze maachen."
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "D’Reiefolleg ass *se me*, net *me se*."
+    },
+    {
+     "t": "text",
+     "s": "*He roto el plato.* heescht „ech hunn den Teller zerbrach“: Ech war et. *Se me ha roto el plato.* heescht „mir ass den Teller zerbrach“: Et ass einfach geschitt."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mir ass d’Glas zerbrach. (elo grad)",
+       "Se me ha roto el vaso."
+      ],
+      [
+       "Haut hunn ech den Heft vergiess. (aus Versinn, mat „se“)",
+       "Hoy se me ha olvidado el cuaderno."
+      ],
+      [
+       "Gëschter ass hir den Handy erofgefall.",
+       "Ayer se le cayó el móvil."
+      ],
+      [
+       "Hues du de Schlëssel vergiess? (haut; aus Versinn, mat „se“)",
+       "¿Se te ha olvidado la llave?"
+      ],
+      [
+       "D’Mëllech ass eis ausgaangen. (elo grad)",
+       "Se nos ha acabado la leche."
+      ],
+      [
+       "Gëschter ass dem Luis de Brëll futti gaangen.",
+       "Ayer a Luis se le rompieron las gafas."
+      ],
+      [
+       "Mir sinn d’Telleren erofgefall. (elo grad)",
+       "Se me han caído los platos."
+      ],
+      [
+       "Gëschter ass mir d’Brout ugebrannt.",
+       "Ayer se me quemó el pan."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Säit „Vergaangenheet“"
+}

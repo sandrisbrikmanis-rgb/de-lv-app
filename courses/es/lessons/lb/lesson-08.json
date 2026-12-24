@@ -18,12 +18,12 @@
       {
        "id": "d.2",
        "es": "El profesor saluda a los alumnos y dice: «Niños, ¡sentaos!».",
-       "lv": "De Léierer gréisst d’Schüler a seet: „Kanner, sëtzt iech!“"
+       "lv": "De Léierer gréisst d’Schüler a seet: „Kanner, setzt iech!“"
       },
       {
        "id": "d.3",
        "es": "Los alumnos se sientan y cogen los libros y los cuadernos.",
-       "lv": "D’Schüler sëtze sech an huelen d’Bicher an d’Hefter."
+       "lv": "D’Schüler setze sech an huelen d’Bicher an d’Hefter."
       },
       {
        "id": "d.4",
@@ -177,13 +177,13 @@
       {
        "id": "v.10",
        "es": "¡sentaos!",
-       "lv": "sëtzt iech!",
+       "lv": "setzt iech!",
        "ipa": "ssénTAos"
       },
       {
        "id": "v.11",
        "es": "se sientan",
-       "lv": "si sëtze sech",
+       "lv": "si setze sech",
        "ipa": "ssé SSJÉNtan"
       },
       {
@@ -465,7 +465,7 @@
      "items": [
       {
        "id": "g3.0",
-       "lv": "Am Lëtzebuergesche steet bei reflexive Verbe mech, dech, sech …: ech sëtze mech. Am Spuenesche gehéieren *me, te, se, nos, os, se* bei d’Verb — wéi bei *sentarse* an der Lektioun 6. D’Verbe sinn net ëmmer an deenen zwou Sprooche reflexiv: D’Verb fir „opstoen“ ass et nëmmen am Spueneschen."
+       "lv": "Am Lëtzebuergesche steet bei reflexive Verbe mech, dech, sech …: ech setze mech. Am Spuenesche gehéieren *me, te, se, nos, os, se* bei d’Verb — wéi bei *sentarse* an der Lektioun 6. D’Verbe sinn net ëmmer an deenen zwou Sprooche reflexiv: D’Verb fir „opstoen“ ass et nëmmen am Spueneschen."
       },
       {
        "id": "g3.1",
@@ -707,19 +707,19 @@
       {
        "id": "t.8",
        "type": "translate",
-       "lv": "All d’Schüler sëtze sech.",
+       "lv": "All d’Schüler setze sech.",
        "es": "Todos los alumnos se sientan."
       },
       {
        "id": "t.9",
        "type": "translate",
-       "lv": "Pablo, sëtz dech!",
+       "lv": "Pablo, setz dech!",
        "es": "Pablo, ¡siéntate!"
       },
       {
        "id": "t.10",
        "type": "translate",
-       "lv": "Kanner, sëtzt iech!",
+       "lv": "Kanner, setzt iech!",
        "es": "Niños, ¡sentaos!"
       },
       {
@@ -788,7 +788,7 @@
       {
        "id": "t.20",
        "type": "translate",
-       "lv": "Här Léierer, sëtzt Iech w.e.g.!",
+       "lv": "Här Léierer, setzt Iech w.e.g.!",
        "es": "Señor profesor, ¡siéntese, por favor!"
       }
      ]

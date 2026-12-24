@@ -1,0 +1,267 @@
+{
+ "id": "pageEachOther",
+ "title": "Een deen aneren; wien et mécht, bleift oppen",
+ "subtitle": "se abrazan, se vende, se habla",
+ "intro": "Dat klengt Wuert „se“ kann och „een deen aneren“ heeschen. Et kann een domat och soen, wat geschitt, ouni ze nennen, wien et mécht.",
+ "sections": [
+  {
+   "title": "Nach zwou Bedeitunge vu *se*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wann et méi Persoune sinn, ka *se* „een deen aneren“ heeschen. Nennt ee guer net, wien eppes mécht, dann entsprécht *se* dacks dem lëtzebuergeschen „een“: iergendeen oder d’Leit allgemeng."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana y Luis se abrazan.",
+       "D’Ana an de Luis huele sech an den Aarm."
+      ],
+      [
+       "Aquí se vende pan.",
+       "Hei verkeeft ee Brout."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "abrazar",
+       "an den Aarm huelen"
+      ],
+      [
+       "besar",
+       "këssen, e Kuss ginn"
+      ],
+      [
+       "conocer → *conozco*",
+       "kennen"
+      ],
+      [
+       "mirar",
+       "ukucken, kucken"
+      ],
+      [
+       "vender",
+       "verkafen"
+      ],
+      [
+       "fumar",
+       "fëmmen"
+      ],
+      [
+       "el español",
+       "Spuenesch, déi spuenesch Sprooch"
+      ],
+      [
+       "el nombre",
+       "den Numm"
+      ],
+      [
+       "mañana",
+       "muer"
+      ],
+      [
+       "a menudo",
+       "dacks"
+      ],
+      [
+       "tarde",
+       "spéit"
+      ],
+      [
+       "todos los días",
+       "all Dag"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Een deen aneren",
+   "b": [
+    {
+     "t": "text",
+     "s": "Hei sinn et mindestens zwou Persounen, dofir steet d’Verb am Plural, a virdru steet *nos*, *os* oder *se*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nos abrazamos*",
+       "mir huelen eis an den Aarm"
+      ],
+      [
+       "*os abrazáis*",
+       "dir huelt iech an den Aarm"
+      ],
+      [
+       "*se abrazan*",
+       "si huele sech an den Aarm"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los amigos se saludan.",
+       "D’Frënn gréisse sech."
+      ],
+      [
+       "Mañana nos vemos en la escuela.",
+       "Muer gesi mir eis an der Schoul."
+      ],
+      [
+       "¿Os conocéis?",
+       "Kennt dir iech?"
+      ],
+      [
+       "Pablo y yo nos escribimos cartas.",
+       "De Pablo an ech schreiwen eis Bréiwer."
+      ],
+      [
+       "Las hermanas se ayudan.",
+       "D’Schwësteren hëllefe sech géigesäiteg."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ouni *se* geet d’Handlung nëmmen an eng Richtung: *Ana abraza a Luis.* — D’Ana hëlt de Luis an den Aarm."
+    },
+    {
+     "t": "text",
+     "s": "Heiansdo kann een et op zwou Manéiere verstoen, genee wéi dat lëtzebuergescht „si kucke sech un“: *Se miran.* ka „si kucken een deen aneren un“ oder „jidderee kuckt sech selwer un“ heeschen. Fir datt et kloer ass, setzt een *el uno al otro* (een deen aneren) derbäi oder, wa béides Frae sinn, *la una a la otra*: *Se miran el uno al otro.*"
+    }
+   ]
+  },
+  {
+   "title": "Wien et mécht, gëtt net gesot",
+   "b": [
+    {
+     "t": "text",
+     "s": "Op Lëtzebuergesch seet een „hei verkeeft ee Brout“ oder „hei gëtt Brout verkaf“ a seet net, wien et verkeeft. Op Spuenesch benotzt een dofir dacks *se*. Nennt een eng Saach, da steet d’Verb am Singular, bei méi Saachen am Plural."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se vende esta casa.",
+       "Dëst Haus gëtt verkaf."
+      ],
+      [
+       "Aquí se venden manzanas.",
+       "Hei ginn Äppel verkaf."
+      ],
+      [
+       "Aquí se habla español.",
+       "Hei schwätzt ee Spuenesch."
+      ],
+      [
+       "¿Cómo se dice esto en español?",
+       "Wéi seet een dat op Spuenesch?"
+      ],
+      [
+       "¿Cómo se escribe tu nombre?",
+       "Wéi schreift een däin Numm?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mat *se puede* + Grondform seet een, wat een däerf oder kann, mat *no se puede*, wat een net däerf oder net kann:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Se puede entrar?",
+       "Däerf een erakommen?"
+      ],
+      [
+       "Aquí no se puede jugar.",
+       "Hei däerf een net spillen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Et gëtt nach eng aner Méiglechkeet: d’Verb am Plural ouni *se*. Esou seet een dacks zum Beispill *dicen que* — et seet een, datt; et heescht, datt."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dicen que el invierno aquí es largo.",
+       "Et seet een, datt de Wanter hei laang ass."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "Looss *se* net ewech. *Aquí se habla español.* ass „hei schwätzt ee Spuenesch“, awer *Aquí habla español.* heescht „hei schwätzt hien (oder si) Spuenesch“."
+    },
+    {
+     "t": "text",
+     "s": "Pass op, wéi vill Saachen et sinn: *se vende pan*, awer *se venden libros*. Beim lëtzebuergeschen „een“ bleift d’Verb ëmmer am Singular."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "D’Bridder hëllefe sech géigesäiteg.",
+       "Los hermanos se ayudan."
+      ],
+      [
+       "Mir gesinn eis all Dag.",
+       "Nos vemos todos los días."
+      ],
+      [
+       "Schreift dir iech dacks?",
+       "¿Os escribís a menudo?"
+      ],
+      [
+       "De Pablo an d’Ana kësse sech.",
+       "Pablo y Ana se besan."
+      ],
+      [
+       "Hei gi Blumme verkaf.",
+       "Aquí se venden flores."
+      ],
+      [
+       "Hei däerf een net fëmmen.",
+       "Aquí no se puede fumar."
+      ],
+      [
+       "Wéi schreift een dat?",
+       "¿Cómo se escribe esto?"
+      ],
+      [
+       "A Spuenien ësst ee spéit.",
+       "En España se come tarde."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 21"
+}

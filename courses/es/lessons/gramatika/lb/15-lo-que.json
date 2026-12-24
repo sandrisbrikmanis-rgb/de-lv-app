@@ -1,0 +1,267 @@
+{
+ "id": "pageLoQue",
+ "title": "Dat, wat … / deen, déi, dat …",
+ "subtitle": "que, lo que, quien",
+ "intro": "Mat dëse Wierder hänkt een nach en Deel un de Saz drun: d’Buch, dat ech liesen; dat, wat s du sees; de Frënd, mat deem ech schwätzen.",
+ "sections": [
+  {
+   "title": "Kuerzen Iwwerbléck",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*que*",
+       "deen, déi, dat",
+       "no engem Substantiv: *el libro que…*"
+      ],
+      [
+       "*lo que*",
+       "dat, wat; wat",
+       "wa kee Substantiv do ass"
+      ],
+      [
+       "*con quien*, *a quien*",
+       "mat deem, mat där; deem, där",
+       "bei Persounen, no enger Präpositioun"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El libro que leo es largo.",
+       "D’Buch, dat ech liesen, ass laang."
+      ],
+      [
+       "Lo que dices es interesante.",
+       "Dat, wat s du sees, ass interessant."
+      ],
+      [
+       "La niña con quien juego es mi prima.",
+       "D’Meedchen, mat deem ech spillen, ass meng Kusinn."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "interesante",
+       "interessant"
+      ],
+      [
+       "la verdad",
+       "d’Wourecht"
+      ],
+      [
+       "entender",
+       "verstoen"
+      ],
+      [
+       "no entiendo",
+       "ech verstinn net"
+      ],
+      [
+       "todo",
+       "alles"
+      ],
+      [
+       "la película",
+       "de Film"
+      ],
+      [
+       "la ropa",
+       "d’Kleeder, d’Gezei"
+      ],
+      [
+       "necesitar",
+       "brauchen"
+      ],
+      [
+       "necesito",
+       "ech brauch"
+      ],
+      [
+       "oír (oigo)",
+       "héieren (ech héieren)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*que* — deen, déi, dat",
+   "b": [
+    {
+     "t": "text",
+     "s": "*que* ännert sech net: Et passt fir männlech a weiblech, Singular a Plural, Persounen a Saachen. Op Lëtzebuergesch brauch een dofir „deen, déi, dat“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña que canta es mi hermana.",
+       "D’Meedchen, dat séngt, ass meng Schwëster."
+      ],
+      [
+       "El hombre que vive aquí es carpintero.",
+       "De Mann, deen hei wunnt, ass Schräiner."
+      ],
+      [
+       "Las manzanas que están en la cesta son rojas.",
+       "D’Äppel, déi am Kuerf sinn, si rout."
+      ],
+      [
+       "La película que vemos es muy larga.",
+       "De Film, dee mir kucken, ass ganz laang."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*que* heescht och „datt“: *Ana dice que está enferma.* — D’Ana seet, datt hatt krank ass."
+    }
+   ]
+  },
+  {
+   "title": "*lo que* — dat, wat",
+   "b": [
+    {
+     "t": "text",
+     "s": "*lo que* benotzt een, wann een d’Saach net mam Numm nennt. Op Lëtzebuergesch léisst een „dat“ heiansdo ewech a seet nëmme „wat“, op Spuenesch bleift *lo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No entiendo lo que dices.",
+       "Ech verstinn net, wat s du sees."
+      ],
+      [
+       "Lo que hay en la cesta es para ti.",
+       "Dat, wat am Kuerf ass, ass fir dech."
+      ],
+      [
+       "Esto es lo que necesito.",
+       "Dat ass dat, wat ech brauch."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*todo lo que* — alles, wat. *lo que más me gusta* — dat, wat mir am beschte gefält."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Todo lo que dice Pablo es verdad.",
+       "Alles, wat de Pablo seet, ass wouer."
+      ],
+      [
+       "Lo que más me gusta es cantar.",
+       "Wat mir am beschte gefält, ass sangen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "An Texter kanns du och *aquello que* gesinn. D’Bedeitung ass déi selwecht, awer et kléngt méi feierlech."
+    }
+   ]
+  },
+  {
+   "title": "*con quien* — mat deem, mat där",
+   "b": [
+    {
+     "t": "text",
+     "s": "No enger Präpositioun (*con*, *a*, *para*, *de*) kann ee bei enger Persoun *quien* soen, bei méi Persoune *quienes*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El hombre con quien hablo es el profesor.",
+       "De Mann, mat deem ech schwätzen, ass de Léierer."
+      ],
+      [
+       "La señora a quien ayudo es mi tía.",
+       "D’Madamm, där ech hëllefen, ass meng Tatta."
+      ],
+      [
+       "Los amigos con quienes juego viven en esta calle.",
+       "D’Frënn, mat deenen ech spillen, wunnen an dëser Strooss."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Wann ee schwätzt, seet een dacks och *con el que*, *con la que*: *el hombre con el que hablo*. Esou seet een och bei Saachen, wou *quien* net passt: *la pala con la que cavo* — d’Schëpp, mat där ech gruewen."
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ouni Präpositioun seet ee bei Persoune *que*, net *quien*: *el hombre que habla* — de Mann, dee schwätzt."
+    },
+    {
+     "t": "text",
+     "s": "Op Lëtzebuergesch steet virun „deen, déi, dat“ a „wat“ an esou Sätz e Komma. Op Spuenesch steet kee Komma, wann dësen Deel erkläert, wéi eng Persoun oder Saach genee gemengt ass: *El libro que leo es largo.*"
+    },
+    {
+     "t": "text",
+     "s": "An der Fro steet en Accent: *¿Qué lees?* — Wat lies du? Verbënnt d’Wuert zwee Deeler vum Saz, da steet keen Accent: *el libro que lees* — d’Buch, dat s du lies."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "De Jong, dee leeft, ass mäi Brudder.",
+       "El niño que corre es mi hermano."
+      ],
+      [
+       "D’Brout, dat d’Bomi keeft, schmaacht gutt.",
+       "El pan que compra la abuela está bueno."
+      ],
+      [
+       "Dat, wat s du méchs, ass ganz gutt.",
+       "Lo que haces está muy bien."
+      ],
+      [
+       "Ech héieren net, wat de Léierer seet.",
+       "No oigo lo que dice el profesor."
+      ],
+      [
+       "Alles, wat am Schaf ass, ass al.",
+       "Todo lo que hay en el armario es viejo."
+      ],
+      [
+       "D’Frëndin, mat där ech schwätzen, ass d’Ana.",
+       "La amiga con quien hablo es Ana."
+      ],
+      [
+       "D’Kleeder, déi um Stull leien, sinn dreckeg.",
+       "La ropa que está en la silla está sucia."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 21"
+}

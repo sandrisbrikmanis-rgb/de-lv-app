@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Wat grad elo geschitt",
+ "subtitle": "estoy cantando",
+ "intro": "„Ech sangen“ kann op Lëtzebuergesch souwuel „grad elo“ wéi och „allgemeng“ heeschen; wann ee genee wëll sinn, seet een „ech sinn amgaang ze sangen“. Op Spuenesch gëtt et och eng speziell Form fir dat, wat an dësem Moment geschitt.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — ech sinn amgaang ze sangen",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + d’Form op *-ndo* weist, datt eng Handlung grad leeft: Si huet ugefaangen an ass nach net eriwwer."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "Wat méchs du grad?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Ech sinn amgaang, e Bréif ze schreiwen."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "D’Kanner spille grad am Gaart."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "elo"
+      ],
+      [
+       "ahora mismo",
+       "grad elo, genee elo"
+      ],
+      [
+       "todavía",
+       "nach, nach ëmmer"
+      ],
+      [
+       "el bebé",
+       "de Bëbee"
+      ],
+      [
+       "las gafas",
+       "de Brëll (op Spuenesch Plural)"
+      ],
+      [
+       "la cena",
+       "d’Owesiessen"
+      ],
+      [
+       "dormir",
+       "schlofen"
+      ],
+      [
+       "llorar",
+       "kräischen"
+      ],
+      [
+       "llover",
+       "reenen"
+      ],
+      [
+       "cocinar",
+       "kachen"
+      ],
+      [
+       "buscar",
+       "sichen"
+      ],
+      [
+       "esperar",
+       "waarden"
+      ],
+      [
+       "mis",
+       "meng (méi Saachen oder Persounen)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wéi bilt een dat?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Huel *estar* am Present a setz dat zweet Wuert derbäi: *-ar* → *-ando*, *-er* an *-ir* → *-iendo*. Dat zweet Wuert ännert sech weder no der Persoun nach nom Geschlecht."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bei e puer Verben ännert sech de Vokal: e → i, o → u. Géif *-iendo* hannert engem Vokal stoen, da schreift een *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "amgaang ze schlofen"
+      ],
+      [
+       "decir → *diciendo*",
+       "amgaang ze soen"
+      ],
+      [
+       "venir → *viniendo*",
+       "amgaang ze kommen"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "amgaang nozegoen"
+      ],
+      [
+       "leer → *leyendo*",
+       "amgaang ze liesen"
+      ],
+      [
+       "oír → *oyendo*",
+       "amgaang ze héieren"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "De Bëbee schléift grad."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Wat lies du grad?"
+      ],
+      [
+       "Está lloviendo.",
+       "Et reent grad."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "D’Ana schafft elo net. (an dësem Moment)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* steet virun *estar*. D’Wierder *me, te, lo, se* sti virun *estar*, oder et hänkt ee se hannendrun; da schreift een en Accent: *Lo estoy buscando* oder *Estoy buscándolo* — ech sinn amgaang, et ze sichen."
+    }
+   ]
+  },
+  {
+   "title": "*canta* oder *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "De Luis schafft an enger Schoul. (allgemeng, dat ass säi Beruff)"
+      ],
+      [
+       "Luis está trabajando.",
+       "De Luis ass amgaang ze schaffen."
+      ],
+      [
+       "Elena canta muy bien.",
+       "D’Elena séngt ganz gutt. (allgemeng)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "D’Elena séngt grad an der Kichen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Och mam normale Present kann een iwwer dëse Moment schwätzen: *¿Qué haces?* — Wat méchs du? D’Form op *-ndo* betount dëse Moment."
+    }
+   ]
+  },
+  {
+   "title": "Nach ëmmer eppes maachen: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*seguir* kenns du als „nogoen“. Zesumme mat *-ndo* heescht et „weider eppes maachen, nach ëmmer eppes maachen“. Genee esou benotzt ee *continuar*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "D’Kand kräischt nach ëmmer."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Ech wunnen nach ëmmer zu Riga."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "De Bëbee schléift nach."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Sëtzen“ a „stoen“ dréckt een op Spuenesch net mat der Form op *-ndo* aus: *está sentado* — hie sëtzt, *está de pie* — hie steet."
+    },
+    {
+     "t": "text",
+     "s": "Bei *ser, estar, tener, querer* a *poder* benotzt ee fir dat, wat grad ass, meeschtens den einfache Present: *Ahora tengo tiempo.* — Elo hunn ech Zäit. Genee esou bei *ir* a *venir*: *¿Adónde vas?* — Wouhi gees du?"
+    },
+    {
+     "t": "text",
+     "s": "Fir Pläng an der Zukunft benotzt een dës Form net, obwuel een dat op Englesch esou mécht. „Muer schaffen ech“ heescht *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "De Bopa schléift grad elo.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Mir kache grad d’Owesiessen.",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "Mat wiem schwätz du grad?",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "D’María ass amgaang, e Buch ze liesen.",
+       "María está leyendo un libro."
+      ],
+      [
+       "Ech siche grad mäi Brëll.",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Et reent nach ëmmer. (mat *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "Si sëtzen am Gaart.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Ech waarde grad op dech.",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 19"
+}

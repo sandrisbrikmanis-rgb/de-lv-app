@@ -1,0 +1,343 @@
+{
+ "id": "pageWhenSoThat",
+ "title": "Wann, fir datt, ier",
+ "subtitle": "cuando, para que, antes de que",
+ "intro": "De Subjonctif benotzt een och no „wann“ (*cuando*), wann et ëm d’Zukunft geet, an no „fir datt“ an „ier“, wann een aneren déi zweet Handlung mécht.",
+ "sections": [
+  {
+   "title": "Kuerzen Iwwerbléck",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cuando*",
+       "wann",
+       "Subjonctif, wann et eréischt nach geschitt"
+      ],
+      [
+       "*para que*",
+       "fir datt",
+       "Subjonctif"
+      ],
+      [
+       "*antes de que*",
+       "ier",
+       "Subjonctif"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando llegues a casa, llámame.",
+       "Wann s du doheem ukënns, ruff mech un."
+      ],
+      [
+       "Hablo despacio para que me entiendas.",
+       "Ech schwätze lues, fir datt s du mech verstees."
+      ],
+      [
+       "Vamos a casa antes de que llueva.",
+       "Komm, mir ginn heem, ier et reent."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cuando",
+       "wann, wéi"
+      ],
+      [
+       "para que",
+       "fir datt"
+      ],
+      [
+       "antes de",
+       "virun, ier"
+      ],
+      [
+       "hasta que",
+       "bis"
+      ],
+      [
+       "en cuanto",
+       "soubal"
+      ],
+      [
+       "el tiempo",
+       "d’Zäit"
+      ],
+      [
+       "llámame",
+       "ruff mech un"
+      ],
+      [
+       "entender",
+       "verstoen"
+      ],
+      [
+       "llover",
+       "reenen"
+      ],
+      [
+       "lavarse",
+       "sech wäschen"
+      ],
+      [
+       "esperar",
+       "waarden"
+      ],
+      [
+       "encender la lámpara",
+       "d’Luucht umaachen"
+      ],
+      [
+       "mañana",
+       "muer"
+      ],
+      [
+       "empezar",
+       "ufänken"
+      ],
+      [
+       "terminar",
+       "ophalen, fäerdeg ginn"
+      ],
+      [
+       "vámonos",
+       "komm, mir ginn (fort)"
+      ],
+      [
+       "escríbeme",
+       "schreif mir"
+      ],
+      [
+       "la música",
+       "d’Musek"
+      ],
+      [
+       "ir a dormir",
+       "schlofe goen"
+      ],
+      [
+       "oír → oiga",
+       "héieren"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Formen, déi s du brauchs",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*llegar*",
+      "*volver*",
+      "*poder*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "tú",
+       "llegues",
+       "vuelvas",
+       "puedas"
+      ],
+      [
+       "él / ella",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "nosotros",
+       "lleguemos",
+       "volvamos",
+       "podamos"
+      ],
+      [
+       "vosotros",
+       "lleguéis",
+       "volváis",
+       "podáis"
+      ],
+      [
+       "ellos / ellas",
+       "lleguen",
+       "vuelvan",
+       "puedan"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Déi aner Forme stinn op der Säit „Ech wëll, datt s du …“."
+    }
+   ]
+  },
+  {
+   "title": "*cuando* — wann",
+   "b": [
+    {
+     "t": "text",
+     "s": "Geschitt eppes normalerweis oder all Kéier, da steet no *cuando* den normale Present. Geschitt et eréischt nach, da steet de Subjonctif. Op Lëtzebuergesch gesäit een dësen Ënnerscheed net: „wann ech Zäit hunn“ passt fir béides."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando tengo tiempo, leo.",
+       "Wann ech Zäit hunn, liesen ech. (all Kéier)"
+      ],
+      [
+       "Cuando tenga tiempo, te ayudo.",
+       "Wann ech Zäit hunn, hëllefen ech dir. (méi spéit, an der Zukunft)"
+      ],
+      [
+       "Cuando vuelva Pablo, comemos.",
+       "Wann de Pablo zeréckkënnt, iesse mir."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Genee esou benotzt een *en cuanto* (soubal) an *hasta que* (bis)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En cuanto llegue Ana, empezamos.",
+       "Soubal d’Ana kënnt, fänke mir un."
+      ],
+      [
+       "Espera aquí hasta que vuelva.",
+       "Waart hei, bis ech zeréckkommen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "An der Fro huet *¿cuándo?* (wéini?) en Accent, an duerno benotzt een dës Form net: *¿Cuándo vienes?* — Wéini kënns du?"
+    }
+   ]
+  },
+  {
+   "title": "*para que* — fir datt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eng Persoun mécht eppes, fir datt eng aner eppes maache kann. Wann eng Persoun béides mécht, geet *para* + Grondform duer."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Enciendo la lámpara para que puedas leer.",
+       "Ech maachen d’Luucht un, fir datt s du liese kanns."
+      ],
+      [
+       "Enciendo la lámpara para leer.",
+       "Ech maachen d’Luucht un, fir ze liesen."
+      ],
+      [
+       "Abro la puerta para que salga el gato.",
+       "Ech maachen d’Dier op, fir datt d’Kaz erausgoe kann."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*antes de que* — ier",
+   "b": [
+    {
+     "t": "text",
+     "s": "Och hei: Mécht et een aneren, da steet *antes de que* + Subjonctif, mécht et déi selwecht Persoun, da steet *antes de* + Grondform."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cierra la ventana antes de que entre el gato.",
+       "Maach d’Fënster zou, ier d’Kaz erakënnt."
+      ],
+      [
+       "Limpiamos la cocina antes de que vuelva mamá.",
+       "Mir botzen d’Kichen, ier d’Mamm zeréckkënnt."
+      ],
+      [
+       "Me lavo las manos antes de comer.",
+       "Ech wäsche mir virum Iessen d’Hänn."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dat lëtzebuergescht „wann“ ka *cuando* oder *si* sinn. No *si* (falls) bleift den normale Present: *Si tengo tiempo, te ayudo.* — Wann ech Zäit hunn (vläicht), hëllefen ech dir. No *cuando* steet fir d’Zukunft de Subjonctif: *Cuando tenga tiempo, te ayudo.* — Wann ech Zäit hunn (dann, zu deem Zäitpunkt), hëllefen ech dir."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Wann s du doheem bass, schreif mir. (méi spéit, an der Zukunft)",
+       "Cuando estés en casa, escríbeme."
+      ],
+      [
+       "Wann ech doheem sinn, lauschteren ech Musek. (all Kéier)",
+       "Cuando estoy en casa, escucho música."
+      ],
+      [
+       "Ech ginn dir dëst Buch, fir datt s du léiers.",
+       "Te doy este libro para que estudies."
+      ],
+      [
+       "Komm, mir ginn, ier de Léierer kënnt!",
+       "Vámonos antes de que llegue el profesor."
+      ],
+      [
+       "Soubal ech fäerdeg sinn, ruffen ech dech un.",
+       "En cuanto termine, te llamo."
+      ],
+      [
+       "D’Bomi schwätzt haart, fir datt de Bopa si héiert.",
+       "La abuela habla en voz alta para que el abuelo la oiga."
+      ],
+      [
+       "Ech maachen d’Dier zou, ier ech schlofe ginn.",
+       "Cierro la puerta antes de ir a dormir."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Säit „Ech wëll, datt s du …“"
+}

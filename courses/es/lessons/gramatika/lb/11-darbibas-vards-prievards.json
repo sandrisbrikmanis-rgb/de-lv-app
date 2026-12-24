@@ -1,0 +1,442 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Verb mat Präpositioun",
+ "subtitle": "pensar en, soñar con, hablar de",
+ "intro": "Vill Verben hunn eng fest Präpositioun. Dacks ass et eng aner wéi op Lëtzebuergesch, dofir léiers du am beschte béides zesummen.",
+ "sections": [
+  {
+   "title": "All Verb huet seng Präpositioun",
+   "b": [
+    {
+     "t": "text",
+     "s": "Och op Lëtzebuergesch huet all Verb vun dësen dräi seng eege Präpositioun („un“, „vun“, „iwwer“), awer déi spuenesch kann een doraus net roden:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso en ti.",
+       "Ech denken un dech."
+      ],
+      [
+       "Sueño con una casa grande.",
+       "Ech dreeme vun engem groussen Haus."
+      ],
+      [
+       "Hablamos de la escuela.",
+       "Mir schwätzen iwwer d’Schoul."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "No der Präpositioun kann e Substantiv, *mí, ti, él* … oder e Verb an der Grondform stoen. An der Fro steet d’Präpositioun ganz um Ufank: *¿De qué habláis?* — Iwwer wat schwätzt dir?"
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la fiesta",
+       "d’Fest, d’Party"
+      ],
+      [
+       "el fútbol",
+       "de Fussball"
+      ],
+      [
+       "el tiempo",
+       "d’Zäit"
+      ],
+      [
+       "la familia",
+       "d’Famill"
+      ],
+      [
+       "el juego",
+       "d’Spill"
+      ],
+      [
+       "el viaje",
+       "d’Rees"
+      ],
+      [
+       "el mar",
+       "d’Mier"
+      ],
+      [
+       "la música",
+       "d’Musek"
+      ],
+      [
+       "llorar",
+       "kräischen"
+      ],
+      [
+       "siempre",
+       "ëmmer"
+      ],
+      [
+       "mi, mis",
+       "mäin, meng"
+      ],
+      [
+       "su",
+       "säin, hiren"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mat *a*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ayudar a*",
+       "hëllefen (engem; eppes ze maachen)"
+      ],
+      [
+       "*empezar a*",
+       "ufänken (eppes ze maachen)",
+       "*empiezo, empieza*"
+      ],
+      [
+       "*aprender a*",
+       "léieren (eppes ze maachen)"
+      ],
+      [
+       "*jugar a*",
+       "spillen (e Spill)",
+       "*juego, juega*"
+      ],
+      [
+       "*invitar a*",
+       "invitéieren op"
+      ],
+      [
+       "*parecerse a*",
+       "gläichen, änlech sinn",
+       "*me parezco, se parece*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a leer.",
+       "De Jong fänkt un ze liesen."
+      ],
+      [
+       "Los niños juegan al fútbol.",
+       "D’Kanner spille Fussball."
+      ],
+      [
+       "Invito a mis amigos a la fiesta.",
+       "Ech invitéiere meng Frënn op d’Party."
+      ],
+      [
+       "Ana se parece a su madre.",
+       "D’Ana gläicht senger Mamm."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mat *de*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hablar de*",
+       "schwätzen iwwer"
+      ],
+      [
+       "*acordarse de*",
+       "sech erënneren un",
+       "*me acuerdo, se acuerda*"
+      ],
+      [
+       "*olvidarse de*",
+       "vergiessen"
+      ],
+      [
+       "*depender de*",
+       "ofhänke vun"
+      ],
+      [
+       "*reírse de*",
+       "laachen iwwer",
+       "*me río, se ríe*"
+      ],
+      [
+       "*enamorarse de*",
+       "sech verléiwen an"
+      ],
+      [
+       "*dejar de*",
+       "ophalen (eppes ze maachen)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me acuerdo de la canción.",
+       "Ech erënnere mech net un d’Lidd."
+      ],
+      [
+       "Depende del tiempo.",
+       "Dat hänkt vum Wieder of."
+      ],
+      [
+       "Luis se ríe del gato.",
+       "De Luis laacht iwwer d’Kaz."
+      ],
+      [
+       "La niña deja de llorar.",
+       "D’Meedchen hält op ze kräischen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mat *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*pensar en*",
+       "denken un",
+       "*pienso, piensa*"
+      ],
+      [
+       "*creer en*",
+       "gleewen un"
+      ],
+      [
+       "*confiar en*",
+       "vertrauen",
+       "*confío, confía*"
+      ],
+      [
+       "*participar en*",
+       "matmaache bei"
+      ],
+      [
+       "*fijarse en*",
+       "oppassen op, op eppes uechten"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso mucho en mi familia.",
+       "Ech denke vill u meng Famill."
+      ],
+      [
+       "Confío en ti.",
+       "Ech vertrauen dir."
+      ],
+      [
+       "Los alumnos participan en el juego.",
+       "D’Schüler maache bei deem Spill mat."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mat *con*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*soñar con*",
+       "dreeme vun",
+       "*sueño, sueña*"
+      ],
+      [
+       "*casarse con*",
+       "sech bestuede mat"
+      ],
+      [
+       "*encontrarse con*",
+       "begéinen, sech treffe mat",
+       "*me encuentro, se encuentra*"
+      ],
+      [
+       "*contar con*",
+       "sech verloossen op",
+       "*cuento, cuenta*"
+      ],
+      [
+       "*enfadarse con*",
+       "rose ginn op"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sueño con vivir junto al mar.",
+       "Ech dreemen dovun, um Mier ze wunnen."
+      ],
+      [
+       "Elena se casa con Pablo.",
+       "D’Elena bestuet sech mam Pablo."
+      ],
+      [
+       "Siempre cuento contigo.",
+       "Ech verloosse mech ëmmer op dech."
+      ],
+      [
+       "La madre se enfada con el perro.",
+       "D’Mamm gëtt rosen op den Hond."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mat *por*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*preocuparse por*",
+       "sech Suerge maachen ëm"
+      ],
+      [
+       "*preguntar por*",
+       "froen no"
+      ],
+      [
+       "*interesarse por*",
+       "sech interesséiere fir"
+      ],
+      [
+       "*dar las gracias por*",
+       "merci soe fir"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La abuela se preocupa por nosotros.",
+       "D’Bomi mécht sech Suergen ëm eis."
+      ],
+      [
+       "Un hombre pregunta por ti.",
+       "E Mann freet no dir."
+      ],
+      [
+       "María se interesa por la música.",
+       "D’María interesséiert sech fir Musek."
+      ],
+      [
+       "Te doy las gracias por la carta.",
+       "Ech soen dir merci fir de Bréif."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "D’Präpositioun kann d’Bedeitung vum Verb änneren:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "contar — *contar con*",
+       "zielen, erzielen — sech verloossen op"
+      ],
+      [
+       "dejar — *dejar de*",
+       "ofleeën, hannerloossen — ophalen"
+      ],
+      [
+       "preguntar a — *preguntar por*",
+       "ee froen — no engem froen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Heiansdo steet op Lëtzebuergesch eng Präpositioun, op Spuenesch awer net: *mirar el árbol* — op de Bam kucken."
+    },
+    {
+     "t": "text",
+     "s": "*acordarse de* a *recordar* heeschen allebéid „sech erënneren un“, awer no *recordar* steet keng Präpositioun: *Recuerdo la canción.* — Ech erënnere mech un d’Lidd."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vu wat dreems du?",
+       "¿Con qué sueñas?"
+      ],
+      [
+       "Mir denken un d’Rees.",
+       "Pensamos en el viaje."
+      ],
+      [
+       "De Jong gläicht sengem Papp.",
+       "El niño se parece a su padre."
+      ],
+      [
+       "Mir fänken un ze schaffen.",
+       "Empezamos a trabajar."
+      ],
+      [
+       "Erënners du dech u mech?",
+       "¿Te acuerdas de mí?"
+      ],
+      [
+       "Si schwätzen iwwer d’Buch.",
+       "Hablan del libro."
+      ],
+      [
+       "D’Léierin mécht sech Suergen ëm d’Schüler.",
+       "La profesora se preocupa por los alumnos."
+      ],
+      [
+       "D’Ana bestuet sech mam Luis.",
+       "Ana se casa con Luis."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 21"
+}

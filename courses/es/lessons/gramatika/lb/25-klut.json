@@ -1,0 +1,369 @@
+{
+ "id": "pageBecome",
+ "title": "Ginn",
+ "subtitle": "ponerse, quedarse, hacerse, volverse, convertirse en",
+ "intro": "Op Lëtzebuergesch geet dacks dat eent Wuert „ginn“ duer. Op Spuenesch wielt een d’Wuert dono, wien oder wat sech wéi verännert.",
+ "sections": [
+  {
+   "title": "Fënnef Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ponerse*",
+       "fir eng gewëssen Zäit ginn",
+       "Stëmmung, Ausgesinn, Gesondheet"
+      ],
+      [
+       "*quedarse*",
+       "no engem Evenement esou ginn an esou bleiwen",
+       "eleng, stëll, blann"
+      ],
+      [
+       "*hacerse*",
+       "no an no oder aus eegener Kraaft ginn",
+       "Beruff, räich, al"
+      ],
+      [
+       "*volverse*",
+       "anescht ginn",
+       "de Charakter ännert sech, dacks fir laang Zäit"
+      ],
+      [
+       "*convertirse en*",
+       "zu eppes anerem ginn, sech verwandelen",
+       "eng grouss Verännerung"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña se puso nerviosa.",
+       "D’Meedchen ass nervös ginn."
+      ],
+      [
+       "Mi primo se hizo jardinero.",
+       "Mäi Koseng ass Gäertner ginn."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "D’Grenze sinn net ganz kloer: Heiansdo passen zwee Wierder. Fänk mat de Beispiller un a léier se als fest Sätz."
+    },
+    {
+     "t": "text",
+     "s": "An der Vergaangenheet benotzt ee se dacks:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me puse*, *se puso*",
+       "ech gouf, hie gouf",
+       "ponerse"
+      ],
+      [
+       "*me quedé*, *se quedó*",
+       "ech si bliwwen, hien ass bliwwen",
+       "quedarse"
+      ],
+      [
+       "*me hice*, *se hizo*",
+       "ech gouf, hie gouf",
+       "hacerse"
+      ],
+      [
+       "*me volví*, *se volvió*",
+       "ech gouf, hie gouf",
+       "volverse"
+      ],
+      [
+       "*me convertí*, *se convirtió*",
+       "ech hu mech verwandelt, hien huet sech verwandelt",
+       "convertirse"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "nervioso, nerviosa",
+       "nervös"
+      ],
+      [
+       "triste",
+       "traureg"
+      ],
+      [
+       "solo, sola",
+       "eleng"
+      ],
+      [
+       "callado, callada",
+       "stëll, net gespréicheg"
+      ],
+      [
+       "ciego, ciega",
+       "blann"
+      ],
+      [
+       "rico, rica",
+       "räich"
+      ],
+      [
+       "famoso, famosa",
+       "berüümt"
+      ],
+      [
+       "loco, loca",
+       "verréckt"
+      ],
+      [
+       "tranquilo, tranquila",
+       "roueg"
+      ],
+      [
+       "vacío, vacía",
+       "eidel"
+      ],
+      [
+       "el accidente",
+       "den Accident"
+      ],
+      [
+       "el hielo",
+       "d’Äis (gefruerent Waasser)"
+      ],
+      [
+       "el hotel",
+       "den Hotel"
+      ],
+      [
+       "el pintor",
+       "de Moler"
+      ],
+      [
+       "el otoño",
+       "den Hierscht"
+      ],
+      [
+       "con los años",
+       "mat de Joren"
+      ],
+      [
+       "ayer",
+       "gëschter"
+      ],
+      [
+       "siempre",
+       "ëmmer"
+      ],
+      [
+       "tarde",
+       "spéit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ponerse* — fir eng gewëssen Zäit",
+   "b": [
+    {
+     "t": "text",
+     "s": "No *ponerse* steet en Adjektiv. Et riicht sech no der Persoun: *se puso nervioso*, *se puso nerviosa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Elena se puso muy nerviosa.",
+       "D’Elena ass ganz nervös ginn."
+      ],
+      [
+       "Luis se ha puesto rojo.",
+       "De Luis ass rout ginn."
+      ],
+      [
+       "El niño se puso enfermo.",
+       "D’Kand ass krank ginn."
+      ],
+      [
+       "En otoño siempre me pongo triste.",
+       "Am Hierscht ginn ech ëmmer traureg."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*quedarse* — no engem Evenement",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eppes ass geschitt, an duerno ass eng Persoun oder eng Saach an deem Zoustand. Op Lëtzebuergesch passt heiansdo „bleiwen“, dacks seet een awer „ginn“ oder „elo … sinn“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El abuelo se quedó solo.",
+       "De Bopa ass eleng bliwwen."
+      ],
+      [
+       "La niña se quedó callada.",
+       "D’Meedchen ass stëll ginn."
+      ],
+      [
+       "La casa se ha quedado vacía.",
+       "D’Haus steet elo eidel."
+      ],
+      [
+       "Después del accidente, Mario se quedó ciego.",
+       "Nom Accident ass de Mario blann ginn."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hacerse* — no an no oder aus eegener Kraaft",
+   "b": [
+    {
+     "t": "text",
+     "s": "Duerno kann e Substantiv oder en Adjektiv stoen. Virun engem Beruff steet meeschtens keen Artikel, genee wéi op Lëtzebuergesch."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano se hizo médico.",
+       "Mäi Brudder ass Dokter ginn."
+      ],
+      [
+       "El jardinero se hizo rico.",
+       "De Gäertner ass räich ginn."
+      ],
+      [
+       "Ana y Luis se hicieron amigos.",
+       "D’Ana an de Luis si Frënn ginn."
+      ],
+      [
+       "Se hace tarde.",
+       "Et gëtt spéit."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*volverse* a *convertirse en*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*volverse* seet een dacks iwwer de Charakter: E Mënsch gëtt anescht, wéi e virdru war."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mario se ha vuelto muy perezoso.",
+       "De Mario ass ganz faul ginn."
+      ],
+      [
+       "El molinero se volvió loco.",
+       "De Mëller ass verréckt ginn."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "No *convertirse* brauch een *en* an e Substantiv. Hei gëtt een oder eppes zu eppes anerem."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El agua se convirtió en hielo.",
+       "D’Waasser ass zu Äis ginn."
+      ],
+      [
+       "La casa vieja se ha convertido en un hotel.",
+       "Dat aalt Haus ass zu engem Hotel ginn."
+      ],
+      [
+       "Goya se convirtió en un pintor famoso.",
+       "De Goya ass zu engem berüümte Moler ginn."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Ech wëll Dokter ginn“ heescht am einfachste *Quiero ser médico.*"
+    },
+    {
+     "t": "text",
+     "s": "Heiansdo gëtt et op Spuenesch fir „ginn“ + Adjektiv en eegent Verb: *cansarse* — midd ginn, *enfadarse* — rose ginn."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "D’María ass ganz traureg ginn.",
+       "María se puso muy triste."
+      ],
+      [
+       "Gëschter ass de Luis krank ginn.",
+       "Ayer Luis se puso enfermo."
+      ],
+      [
+       "D’Bomi ass eleng bliwwen.",
+       "La abuela se quedó sola."
+      ],
+      [
+       "Mäi Koseng ass Schräiner ginn.",
+       "Mi primo se hizo carpintero."
+      ],
+      [
+       "Si si räich ginn.",
+       "Se hicieron ricos."
+      ],
+      [
+       "Mat de Joren ass d’Tatta méi roueg ginn. (de Charakter huet sech geännert)",
+       "Con los años, la tía se volvió más tranquila."
+      ],
+      [
+       "D’Schäier ass zu enger Schoul ginn.",
+       "El granero se ha convertido en una escuela."
+      ],
+      [
+       "Ech wëll Léierer ginn. (am einfachsten)",
+       "Quiero ser profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Säit „Vergaangenheet“"
+}

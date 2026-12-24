@@ -1,0 +1,354 @@
+{
+ "id": "pageLikeGustar",
+ "title": "Mir deet eppes wéi, mech interesséiert eppes",
+ "subtitle": "me duele, me interesa",
+ "intro": "D’Wuert *gustar* kenns du schonn: *me gusta la sopa* — d’Zopp schmaacht mir. Genee esou benotzt een nach e puer aner Verben, déi een dacks brauch.",
+ "sections": [
+  {
+   "title": "Genee wéi *me gusta*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Op Lëtzebuergesch seet een „de Kapp deet mir wéi“: De Kapp deet wéi, an zwar mir. Op Spuenesch ass et genee esou: *me duele la cabeza*. D’Verb riicht sech no deem, wat wéideet oder interesséiert, net no der Persoun."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me duele la cabeza.",
+       "De Kapp deet mir wéi."
+      ],
+      [
+       "Me duelen los pies.",
+       "D’Féiss di mir wéi."
+      ],
+      [
+       "¿Te interesa este libro?",
+       "Interesséiert dech dëst Buch?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doler (duele, duelen)",
+       "wéidoen"
+      ],
+      [
+       "interesar",
+       "interesséieren"
+      ],
+      [
+       "encantar",
+       "immens gutt gefalen"
+      ],
+      [
+       "importar",
+       "wichteg sinn"
+      ],
+      [
+       "parecer (parece, parecen)",
+       "schéngen, virkommen"
+      ],
+      [
+       "faltar",
+       "feelen"
+      ],
+      [
+       "quedar bien",
+       "gutt passen, gutt stoen"
+      ],
+      [
+       "quedar grande, pequeño",
+       "ze grouss, ze kleng sinn"
+      ],
+      [
+       "la barriga",
+       "de Bauch"
+      ],
+      [
+       "el deporte",
+       "de Sport"
+      ],
+      [
+       "la música",
+       "d’Musek"
+      ],
+      [
+       "la película",
+       "de Film"
+      ],
+      [
+       "la idea",
+       "d’Iddi"
+      ],
+      [
+       "el dinero",
+       "d’Suen"
+      ],
+      [
+       "el vestido",
+       "d’Kleed"
+      ],
+      [
+       "la camisa",
+       "d’Hiem"
+      ],
+      [
+       "los pantalones",
+       "d’Box (op Spuenesch meeschtens Plural)"
+      ],
+      [
+       "los zapatos",
+       "d’Schong"
+      ],
+      [
+       "el vino",
+       "de Wäin"
+      ],
+      [
+       "aburrido, aburrida",
+       "langweileg"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wéi bilt een dat?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "wiem?",
+      "eng Saach",
+      "méi Saachen"
+     ],
+     "rows": [
+      [
+       "a mí",
+       "me",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ti",
+       "te",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a él / a ella",
+       "le",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a nosotros",
+       "nos",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a vosotros",
+       "os",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ellos / a ellas",
+       "les",
+       "duele",
+       "duelen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*me, te, le* … brauch een ëmmer, *a mí, a ti* … setzt een nëmmen derbäi, wann een eppes betounen oder vergläiche wëll. Nennt een d’Persoun, da steet *a* virdrun, a *le* oder *les* bleift meeschtens. *le* a *les* benotzt een och, wann een héiflech schwätzt: *¿Le duele la cabeza?* — Deet de Kapp Iech wéi?"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A Pablo le duele la pierna.",
+       "D’Been deet dem Pablo wéi."
+      ],
+      [
+       "A los niños les encanta la música.",
+       "D’Musek gefält de Kanner immens gutt."
+      ],
+      [
+       "A mí me interesa el deporte, pero a ella no.",
+       "Mech interesséiert de Sport, awer si net."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* steet viru *me, te, le*: *No me duele nada.* — Mir deet näischt wéi."
+    }
+   ]
+  },
+  {
+   "title": "Interesséieren, gefalen, feelen, schéngen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me interesa*",
+       "mech interesséiert"
+      ],
+      [
+       "*me encanta*",
+       "mir gefält immens gutt"
+      ],
+      [
+       "*me importa*",
+       "mir ass wichteg"
+      ],
+      [
+       "*me parece*",
+       "mir schéngt, ech fannen"
+      ],
+      [
+       "*me falta*",
+       "mir feelt"
+      ],
+      [
+       "*me da igual*",
+       "et ass mir egal"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me encanta cantar.",
+       "Ech sangen immens gär."
+      ],
+      [
+       "Nos falta dinero.",
+       "Eis feele Suen."
+      ],
+      [
+       "La película me parece aburrida.",
+       "Ech fannen de Film langweileg."
+      ],
+      [
+       "¿Vino o agua? — Me da igual.",
+       "Wäin oder Waasser? — Dat ass mir egal."
+      ],
+      [
+       "Me parece que Ana está enferma.",
+       "Et schéngt mir, datt d’Ana krank ass."
+      ],
+      [
+       "No me importa el dinero.",
+       "Sue si mir net wichteg."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Steet duerno d’Grondform vun engem Verb, da benotzt een de Singular: *me encanta cantar*. Bei *encantar* setzt ee kee *mucho* derbäi, well et schonn „immens gutt gefalen“ heescht."
+    }
+   ]
+  },
+  {
+   "title": "Passt, ze grouss, ze kleng",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bei Kleeder a Schong seet ee *me queda, me quedan*. D’Adjektiv riicht sech no der Saach."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Este vestido te queda muy bien.",
+       "Dëst Kleed steet dir ganz gutt."
+      ],
+      [
+       "Los zapatos me quedan pequeños.",
+       "D’Schong si mir ze kleng."
+      ],
+      [
+       "La camisa le queda grande.",
+       "D’Hiem ass him ze grouss."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "Op Lëtzebuergesch heescht et „mech interesséiert“, awer „mir deet wéi“. Op Spuenesch benotzt een an deenen zwee Fäll déi selwecht Rei: *me, te, le, nos, os, les*. Dofir ass „et interesséiert hien“ *le interesa*, net *lo interesa*."
+    },
+    {
+     "t": "text",
+     "s": "Bei Kierperdeeler benotzt een den Artikel: *me duele la cabeza*, net *me duele mi cabeza*. Wiem eppes wéideet, weist scho *me*."
+    },
+    {
+     "t": "text",
+     "s": "„Mir och“ oder „mech och“ ass an esou Sätz *a mí también*, „mir och net“ oder „mech och net“ ass *a mí tampoco*."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "De Bauch deet mir wéi.",
+       "Me duele la barriga."
+      ],
+      [
+       "Dinn d’Hänn dir wéi?",
+       "¿Te duelen las manos?"
+      ],
+      [
+       "De Réck deet dem Bopa wéi.",
+       "Al abuelo le duele la espalda."
+      ],
+      [
+       "Dës Stad interesséiert eis.",
+       "Nos interesa esta ciudad."
+      ],
+      [
+       "D’Blumme gefalen dem María immens gutt. (mat *encantar*)",
+       "A María le encantan las flores."
+      ],
+      [
+       "Dat schéngt mir eng gutt Iddi ze sinn.",
+       "Me parece una buena idea."
+      ],
+      [
+       "Mir feelen zwee Bicher.",
+       "Me faltan dos libros."
+      ],
+      [
+       "D’Box ass mir ze grouss.",
+       "Los pantalones me quedan grandes."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 19"
+}

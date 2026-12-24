@@ -1,0 +1,381 @@
+{
+ "id": "pageReflexive",
+ "title": "Verb mat se an ouni se",
+ "subtitle": "levantar — levantarse, ir — irse",
+ "intro": "Op Lëtzebuergesch seet ee „wäschen“ a „sech wäschen“, awer „waakreg maachen“ an „erwächen“. Op Spuenesch setzt een an deenen zwee Fäll e klengt Wuert derbäi, an heiansdo ännert sech och d’Bedeitung.",
+ "sections": [
+  {
+   "title": "Mat engem aneren oder mat sech selwer?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ouni *se* mécht een eppes mat enger anerer Persoun oder Saach. Mat *se* geschitt et mat him selwer."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Levanto la silla.",
+       "Ech hiewen de Stull op."
+      ],
+      [
+       "Me levanto.",
+       "Ech stinn op."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dat klengt Wuert ännert sech mat der Persoun: *me, te, se, nos, os, se* (Lektioun 8). Am Dictionnaire steet *levantarse*, awer am Saz seet ee *me levanto, te levantas*."
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "despertar → *despierto*",
+       "waakreg maachen"
+      ],
+      [
+       "acostar → *acuesto*",
+       "schlofe leeën, an d’Bett bréngen"
+      ],
+      [
+       "lavar",
+       "wäschen"
+      ],
+      [
+       "vestir → *visto*",
+       "undoen"
+      ],
+      [
+       "dormir → *duermo*",
+       "schlofen"
+      ],
+      [
+       "parecer",
+       "schéngen, ausgesinn"
+      ],
+      [
+       "el café",
+       "de Café (och: de Kaffi)"
+      ],
+      [
+       "cansado, cansada",
+       "midd"
+      ],
+      [
+       "temprano",
+       "fréi"
+      ],
+      [
+       "tarde",
+       "spéit"
+      ],
+      [
+       "siempre",
+       "ëmmer"
+      ],
+      [
+       "su",
+       "säin, hiren"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hiewen — opstoen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*levantar* — *levantarse*",
+       "hiewen — opstoen"
+      ],
+      [
+       "*sentar* — *sentarse*",
+       "setzen — sech setzen"
+      ],
+      [
+       "*despertar* — *despertarse*",
+       "waakreg maachen — erwächen"
+      ],
+      [
+       "*acostar* — *acostarse*",
+       "an d’Bett bréngen — an d’Bett goen"
+      ],
+      [
+       "*lavar* — *lavarse*",
+       "wäschen — sech wäschen"
+      ],
+      [
+       "*vestir* — *vestirse*",
+       "undoen — sech undoen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre despierta a los niños.",
+       "D’Mamm mécht d’Kanner waakreg."
+      ],
+      [
+       "Los niños se despiertan.",
+       "D’Kanner erwächen."
+      ],
+      [
+       "Acostamos a la niña.",
+       "Mir bréngen d’Meedchen an d’Bett."
+      ],
+      [
+       "Nos acostamos tarde.",
+       "Mir gi spéit an d’Bett."
+      ],
+      [
+       "Lavo el coche.",
+       "Ech wäschen den Auto."
+      ],
+      [
+       "Me lavo las manos.",
+       "Ech wäsche mir d’Hänn."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mat *se* kann een och soen, datt mat enger Saach eppes wéi vum selwe geschitt:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana abre la puerta.",
+       "D’Ana mécht d’Dier op."
+      ],
+      [
+       "La puerta se abre.",
+       "D’Dier geet op."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Aner Bedeitung",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dës Puer léiers du am beschten eenzel: Mat *se* ass d’Bedeitung eng aner."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llamar* — *llamarse*",
+       "ruffen, uruffen — heeschen"
+      ],
+      [
+       "*ir* — *irse*",
+       "goen — fortgoen"
+      ],
+      [
+       "*dormir* — *dormirse*",
+       "schlofen — aschlofen"
+      ],
+      [
+       "*poner* — *ponerse*",
+       "stellen, leeën — undoen, opsetzen"
+      ],
+      [
+       "*quedar con* — *quedarse*",
+       "sech treffe mat — bleiwen"
+      ],
+      [
+       "*parecer* — *parecerse a*",
+       "ausgesinn, schéngen — gläichen"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*irse*",
+      "*dormirse*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "me voy",
+       "me duermo"
+      ],
+      [
+       "tú",
+       "te vas",
+       "te duermes"
+      ],
+      [
+       "él / ella",
+       "se va",
+       "se duerme"
+      ],
+      [
+       "nosotros",
+       "nos vamos",
+       "nos dormimos"
+      ],
+      [
+       "vosotros",
+       "os vais",
+       "os dormís"
+      ],
+      [
+       "ellos / ellas",
+       "se van",
+       "se duermen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llamo a mi hermana.",
+       "Ech ruffe meng Schwëster un."
+      ],
+      [
+       "Mi hermana se llama Elena.",
+       "Meng Schwëster heescht Elena."
+      ],
+      [
+       "Voy a la escuela.",
+       "Ech ginn an d’Schoul."
+      ],
+      [
+       "Ya es tarde, me voy.",
+       "Et ass scho spéit, ech gi fort."
+      ],
+      [
+       "El abuelo duerme.",
+       "De Bopa schléift."
+      ],
+      [
+       "El abuelo se duerme en el sofá.",
+       "De Bopa schléift um Canapé an."
+      ],
+      [
+       "Pongo el gorro en la mesa.",
+       "Ech leeën d’Mutz op den Dësch."
+      ],
+      [
+       "Me pongo el gorro.",
+       "Ech setzen d’Mutz op."
+      ],
+      [
+       "Hoy quedo con Pablo en el café.",
+       "Haut treffen ech mech mam Pablo am Café."
+      ],
+      [
+       "Hoy me quedo en casa.",
+       "Haut bleiwen ech doheem."
+      ],
+      [
+       "Luis parece cansado.",
+       "De Luis gesäit midd aus."
+      ],
+      [
+       "Luis se parece a su padre.",
+       "De Luis gläicht sengem Papp."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*comer* a *comerse*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bei *comer* a *beber* weist dat klengt Wuert *se*, datt een alles ësst oder drénkt, esou wéi op Lëtzebuergesch „opiessen“ an „ausdrénken“. Et benotzt een et, wann ee seet, wat oder wéi vill."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo come pan.",
+       "De Pablo ësst Brout."
+      ],
+      [
+       "Pablo se come todo el pan.",
+       "De Pablo ësst dat ganzt Brout op."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dat lëtzebuergescht „sech“ ass net ëmmer *se*. Ouni *se* stinn zum Beispill *quedar con* (sech treffe mat) an *descansar* (sech raschten). An ëmgedréint: *levantarse* (opstoen), *quedarse* (bleiwen) an *dormirse* (aschlofen) hu *se*, obwuel op Lëtzebuergesch kee „sech“ steet."
+    },
+    {
+     "t": "text",
+     "s": "Och bei der Grondform ännert sech dat klengt Wuert mat der Persoun: *Quiero irme.* — Ech wëll fortgoen. *Tienes que levantarte.* — Du muss opstoen."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ech erwäche fréi.",
+       "Me despierto temprano."
+      ],
+      [
+       "De Papp mécht d’Elena waakreg.",
+       "El padre despierta a Elena."
+      ],
+      [
+       "Wéi heeschs du?",
+       "¿Cómo te llamas?"
+      ],
+      [
+       "Mir gi fort.",
+       "Nos vamos."
+      ],
+      [
+       "D’Kand schléift an.",
+       "El niño se duerme."
+      ],
+      [
+       "Bleifs du haut doheem?",
+       "¿Te quedas hoy en casa?"
+      ],
+      [
+       "D’Ana wäscht den Hond.",
+       "Ana lava al perro."
+      ],
+      [
+       "Hie setzt sech ëmmer bei d’Fënster.",
+       "Siempre se sienta junto a la ventana."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 21"
+}

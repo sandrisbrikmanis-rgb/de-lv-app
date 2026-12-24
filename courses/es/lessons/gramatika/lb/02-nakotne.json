@@ -1,0 +1,438 @@
+{
+ "id": "pageFuture",
+ "title": "Zukunft",
+ "subtitle": "voy a cantar, cantaré",
+ "intro": "Fir d’Zukunft benotzt een op Spuenesch am heefegsten zwou Formen. Léier fir d’éischt déi éischt: Si ass méi einfach, a wann ee schwätzt, benotzt ee se ganz dacks.",
+ "sections": [
+  {
+   "title": "Zwou Forme fir d’Zukunft",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*voy a cantar*",
+       "ech wäert sangen, ech hu vir ze sangen",
+       "Pläng an dat, wat geschwënn geschitt; déi heefegst Form, wann ee schwätzt"
+      ],
+      [
+       "*cantaré*",
+       "ech wäert sangen",
+       "Verspriechen, Prognosen, Vermuddungen; dacks och an Texter an an den Noriichten"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy a trabajar.",
+       "Muer schaffen ech."
+      ],
+      [
+       "Te ayudaré.",
+       "Ech wäert dir hëllefen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Op Lëtzebuergesch seet ee meeschtens einfach de Present, „ech sange muer“, an heiansdo „ech wäert sangen“. Op Spuenesch passt dacks souwuel déi eng wéi déi aner Form."
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "mañana",
+       "muer"
+      ],
+      [
+       "esta tarde",
+       "haut de Mëtteg"
+      ],
+      [
+       "esta noche",
+       "haut den Owend, haut an der Nuecht"
+      ],
+      [
+       "el lunes",
+       "e Méindeg"
+      ],
+      [
+       "la semana que viene",
+       "nächst Woch"
+      ],
+      [
+       "el año que viene",
+       "nächst Joer"
+      ],
+      [
+       "pronto",
+       "geschwënn"
+      ],
+      [
+       "el tiempo",
+       "d’Zäit; d’Wieder"
+      ],
+      [
+       "buen tiempo",
+       "schéint Wieder"
+      ],
+      [
+       "la fiesta",
+       "d’Party, d’Fest"
+      ],
+      [
+       "la gente",
+       "d’Leit"
+      ],
+      [
+       "el médico",
+       "den Dokter"
+      ],
+      [
+       "la verdad",
+       "d’Wourecht"
+      ],
+      [
+       "cenar",
+       "z’Owend iessen"
+      ],
+      [
+       "llamar",
+       "uruffen, ruffen"
+      ],
+      [
+       "volver",
+       "zeréckkommen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*voy a* + Grondform",
+   "b": [
+    {
+     "t": "text",
+     "s": "Huel d’Form vun *ir* am Present, dann *a* an d’Grondform vum Verb. Nëmmen d’Form vun *ir* ännert sech, de Rescht bleift gläich."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ir*",
+      "*a* + Grondform"
+     ],
+     "rows": [
+      [
+       "yo",
+       "voy",
+       "a cantar"
+      ],
+      [
+       "tú",
+       "vas",
+       "a cantar"
+      ],
+      [
+       "él / ella",
+       "va",
+       "a cantar"
+      ],
+      [
+       "nosotros",
+       "vamos",
+       "a cantar"
+      ],
+      [
+       "vosotros",
+       "vais",
+       "a cantar"
+      ],
+      [
+       "ellos / ellas",
+       "van",
+       "a cantar"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Esta tarde voy a comprar pan.",
+       "Haut de Mëtteg kafen ech Brout."
+      ],
+      [
+       "¿Qué vas a hacer mañana?",
+       "Wat méchs du muer?"
+      ],
+      [
+       "Los niños van a jugar en el patio.",
+       "D’Kanner wäerten am Haff spillen."
+      ],
+      [
+       "María no va a venir hoy.",
+       "D’María kënnt haut net."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* steet viru *voy, vas, va* … D’Wierder *me, te, lo* stinn entweder direkt viru *voy, vas, va* …, oder et hänkt ee se un d’Grondform drun: *Lo voy a comprar* oder *Voy a comprarlo* — ech wäert et kafen. Mat Negatioun: *No lo voy a comprar.* — Ech wäert et net kafen."
+    },
+    {
+     "t": "text",
+     "s": "Mat *vamos a* kann een och een invitéieren, eppes zesummen ze maachen: *¡Vamos a comer!* — Komm, mir ginn iessen!"
+    }
+   ]
+  },
+  {
+   "title": "*cantaré* — eng Form ouni *ir*",
+   "b": [
+    {
+     "t": "text",
+     "s": "D’Endung hänkt een un déi ganz Grondform drun, ouni eppes ewechzehuelen. D’Endunge si gläich fir Verben op *-ar*, *-er* an *-ir*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantaré",
+       "comeré",
+       "viviré"
+      ],
+      [
+       "tú",
+       "cantarás",
+       "comerás",
+       "vivirás"
+      ],
+      [
+       "él / ella",
+       "cantará",
+       "comerá",
+       "vivirá"
+      ],
+      [
+       "nosotros",
+       "cantaremos",
+       "comeremos",
+       "viviremos"
+      ],
+      [
+       "vosotros",
+       "cantaréis",
+       "comeréis",
+       "viviréis"
+      ],
+      [
+       "ellos / ellas",
+       "cantarán",
+       "comerán",
+       "vivirán"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "D’Betounung ass op der Endung. All d’Formen ausser *nosotros* hunn en Accent."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El abuelo volverá pronto.",
+       "De Bopa wäert geschwënn zeréckkommen."
+      ],
+      [
+       "El año que viene viviremos en Madrid.",
+       "Nächst Joer wunne mir zu Madrid."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bei e puer heefege Verben ännert sech den Deel virun der Endung, awer d’Endunge bleiwen déi selwecht: *haré, harás, hará* …"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer → *haré*",
+       "ech wäert maachen"
+      ],
+      [
+       "decir → *diré*",
+       "ech wäert soen"
+      ],
+      [
+       "tener → *tendré*",
+       "ech wäert hunn"
+      ],
+      [
+       "venir → *vendré*",
+       "ech wäert kommen"
+      ],
+      [
+       "salir → *saldré*",
+       "ech wäert erausgoen"
+      ],
+      [
+       "poner → *pondré*",
+       "ech wäert stellen, ech wäert leeën"
+      ],
+      [
+       "poder → *podré*",
+       "ech wäert kënnen"
+      ],
+      [
+       "querer → *querré*",
+       "ech wäert wëllen"
+      ],
+      [
+       "hay → *habrá*",
+       "et gëtt, et wäert ginn (iergendwou do sinn)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana hará buen tiempo.",
+       "Muer gëtt et schéint Wieder."
+      ],
+      [
+       "¿Cuándo vendrás?",
+       "Wéini kënns du?"
+      ],
+      [
+       "Mañana no podré ayudarte.",
+       "Muer kann ech dir net hëllefen."
+      ],
+      [
+       "En la fiesta habrá mucha gente.",
+       "Op der Party wäerte vill Leit sinn."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wéi eng Form hëlt een?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wann s du net weess, wéi eng Form s du huele solls, da passt beim Schwätze meeschtens *voy a* + Grondform. Fir e Verspriechen an eng Prognos passt och *cantaré* gutt."
+    },
+    {
+     "t": "text",
+     "s": "Wann alles schonn ofgemaach ass, geet dacks de Present mat enger Zäitangab duer, genee wéi op Lëtzebuergesch:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes voy al médico.",
+       "E Méindeg ginn ech bei den Dokter."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mat der zweeter Form kann een och roden, wat elo ass. Op Lëtzebuergesch mécht een dat mat „wäert“:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Dónde está Pablo? — Estará en la cocina.",
+       "Wou ass de Pablo? — Hie wäert an der Kiche sinn."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Voy a la cocina.*",
+       "Ech ginn an d’Kichen.",
+       "no *a* steet eng Plaz: Et geet een iergendwouhin"
+      ],
+      [
+       "*Voy a comer.*",
+       "Ech wäert iessen.",
+       "no *a* steet d’Grondform: Dat ass meeschtens d’Zukunft"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vergiess den *a* net: Richteg ass *voy a cantar*, net *voy cantar*."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Haut den Owend liesen ech e Buch. (Zukunft mat *ir a*)",
+       "Esta noche voy a leer un libro."
+      ],
+      [
+       "Wat maacht dir muer? (zu Frënn; Zukunft mat *ir a*)",
+       "¿Qué vais a hacer mañana?"
+      ],
+      [
+       "Mir iessen net doheem z’Owend. (Zukunft mat *ir a*)",
+       "No vamos a cenar en casa."
+      ],
+      [
+       "D’Ana wäert e Bréif schreiwen. (mat *ir a*)",
+       "Ana va a escribir una carta."
+      ],
+      [
+       "Ech ruffen dech e Méindeg un. (Zukunft an enger Form, ouni *ir*)",
+       "Te llamaré el lunes."
+      ],
+      [
+       "Ech wäert d’Wourecht soen. (ouni *ir*)",
+       "Diré la verdad."
+      ],
+      [
+       "Nächst Woch hunn ech vill Zäit. (Zukunft ouni *ir*)",
+       "La semana que viene tendré mucho tiempo."
+      ],
+      [
+       "D’Kanner wäerte geschwënn kommen. (ouni *ir*)",
+       "Los niños vendrán pronto."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 20"
+}

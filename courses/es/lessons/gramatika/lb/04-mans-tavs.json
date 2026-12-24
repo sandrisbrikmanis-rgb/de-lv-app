@@ -1,0 +1,363 @@
+{
+ "id": "pagePossessives",
+ "title": "Mäin, däin, säin",
+ "subtitle": "mi, tu, su, mío",
+ "intro": "Possessivpronome weisen, wiem eppes gehéiert. Op Spuenesch gëtt et eng kuerz Form virum Substantiv an eng laang Form, déi eleng stoe kann.",
+ "sections": [
+  {
+   "title": "Kuerz a laang Form",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mi libro*",
+       "mäi Buch",
+       "kuerz Form: virum Substantiv"
+      ],
+      [
+       "*El libro es mío.*",
+       "D’Buch ass mäint.",
+       "laang Form: Duerno steet kee Substantiv"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano vive en Riga.",
+       "Mäi Brudder wunnt zu Riga."
+      ],
+      [
+       "¿Dónde está tu mochila?",
+       "Wou ass deng Mapp?"
+      ],
+      [
+       "Este bolígrafo es mío.",
+       "Dëse Bic ass mäin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "los padres",
+       "d’Elteren"
+      ],
+      [
+       "el abrigo",
+       "de Mantel"
+      ],
+      [
+       "el paraguas",
+       "de Prabbeli"
+      ],
+      [
+       "las gafas",
+       "de Brëll (op Spuenesch Plural)"
+      ],
+      [
+       "la maleta",
+       "d’Wallis"
+      ],
+      [
+       "el vecino, la vecina",
+       "den Noper, d’Nopesch"
+      ],
+      [
+       "el nombre",
+       "den Numm (vun engem Mënsch)"
+      ],
+      [
+       "nuevo, nueva",
+       "nei (vu Saachen)"
+      ],
+      [
+       "simpático, simpática",
+       "léif, sympathesch"
+      ],
+      [
+       "¿de quién?",
+       "wiem gehéiert?"
+      ],
+      [
+       "¿cuál?",
+       "wéi een?, wéi eng?, wéi eent?"
+      ],
+      [
+       "los hijos",
+       "d’Kanner (Jongen a Meedercher); och: d’Jongen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mi, tu, su* — virum Substantiv",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "eng Saach",
+      "méi Saachen"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mi",
+       "mis"
+      ],
+      [
+       "tú",
+       "tu",
+       "tus"
+      ],
+      [
+       "él / ella",
+       "su",
+       "sus"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "su",
+       "sus"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "D’Endung *-s* weist, datt et ëm e puer Saache geet, net ëm e puer Besëtzer: *su libro* — säi Buch oder hiert Buch, *sus libros* — seng Bicher oder hir Bicher."
+    },
+    {
+     "t": "text",
+     "s": "Nom Geschlecht ännere sech nëmmen *nuestro* a *vuestro*, a si riichte sech no der Saach: *nuestro coche*, *nuestra casa*. Virdru steet keen Artikel: *mi casa*, net *la mi casa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mis padres trabajan mucho.",
+       "Meng Eltere schaffe vill."
+      ],
+      [
+       "Tus amigos son muy simpáticos.",
+       "Deng Frënn si ganz léif."
+      ],
+      [
+       "Nuestra casa es pequeña.",
+       "Eist Haus ass kleng."
+      ],
+      [
+       "¿Vuestros hijos van a la escuela?",
+       "Ginn är Kanner an d’Schoul?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A Mexiko benotzt ee *vosotros* net, dofir seet een do *su* amplaz *vuestro*."
+    }
+   ]
+  },
+  {
+   "title": "*su* — säin, hiren oder Ären",
+   "b": [
+    {
+     "t": "text",
+     "s": "*su* kann immens vill heeschen. Meeschtens versteet een et aus dem Gespréich. Wann et méi kloer soll sinn, seet een *de él, de ella, de ellos, de usted* oder et nennt een d’Persoun."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Señora García, ¿es este su abrigo?",
+       "Madame García, ass dat Äre Mantel?"
+      ],
+      [
+       "Luis y Ana viven aquí. La casa es de ella.",
+       "De Luis an d’Ana wunnen hei. D’Haus gehéiert dem Ana. (*ella*)"
+      ],
+      [
+       "El coche de Pablo es nuevo.",
+       "Dem Pablo säin Auto ass nei."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mío, tuyo, suyo* — ouni Substantiv duerno",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "eng Saach",
+      "méi Saachen"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mío, mía",
+       "míos, mías"
+      ],
+      [
+       "tú",
+       "tuyo, tuya",
+       "tuyos, tuyas"
+      ],
+      [
+       "él / ella",
+       "suyo, suya",
+       "suyos, suyas"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "suyo, suya",
+       "suyos, suyas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dës Forme riichte sech am Geschlecht an an der Zuel no der Saach: *el abrigo es mío*, *la maleta es mía*, *las gafas son mías*. No *ser* steet meeschtens keen Artikel."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Es tuyo este paraguas?",
+       "Ass dëse Prabbeli däin?"
+      ],
+      [
+       "Estas llaves no son mías.",
+       "Dës Schlëssele sinn net meng."
+      ],
+      [
+       "Mi coche es rojo y el tuyo es azul.",
+       "Mäin Auto ass rout, an däin ass blo."
+      ],
+      [
+       "Elena es amiga mía.",
+       "D’Elena ass eng Frëndin vu mir."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mam Artikel steet dës Form amplaz vum Substantiv: „mäin, mäint, meng, däin …“: *el mío, la mía, los tuyos*. Déi laang Form kann och hannert dem Substantiv stoen: *un amigo mío* — e Frënd vu mir."
+    }
+   ]
+  },
+  {
+   "title": "Wiem gehéiert dat?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Et freet een *¿De quién es …?*, wann et eng Saach ass, an *¿De quién son …?*, wann et der méi sinn. An der Äntwert seet een *Es de* + Persoun oder *Es mío*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿De quién es este abrigo? — Es de mi hermana.",
+       "Wiem gehéiert dëse Mantel? — E gehéiert menger Schwëster."
+      ],
+      [
+       "¿De quién son estas gafas? — Son mías.",
+       "Wiem gehéiert dëse Brëll? — Dat ass mäin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "Op Lëtzebuergesch ënnerscheet ee „säin“ an „hiren“, op Spuenesch steet fir béides *su*. *Busco mi libro.* — Ech siche mäi Buch. *Pablo busca su libro.* — De Pablo sicht säi Buch (oder dat vun engem aneren — dat versteet een aus dem Gespréich). *mi, tu, su* wielt een also dono, wiem d’Saach gehéiert, awer net dono, ob et e Mann, eng Fra oder méi Leit sinn."
+    },
+    {
+     "t": "text",
+     "s": "Bei Kierperdeeler a bei Kleeder, déi een unhuet, benotzt een dacks den Artikel an net *mi*: *Levanto la mano.* — Ech hiewen d’Hand."
+    },
+    {
+     "t": "text",
+     "s": "Den Accent ännert d’Bedeitung: *tu* — däin, *tú* — du; *mi* — mäin, *mí* — mir, mech (no enger Präpositioun: *para mí*)."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Meng Schwëster schafft an enger Schoul.",
+       "Mi hermana trabaja en una escuela."
+      ],
+      [
+       "Wou sinn deng Schlësselen?",
+       "¿Dónde están tus llaves?"
+      ],
+      [
+       "Eis Nopere si léif.",
+       "Nuestros vecinos son simpáticos."
+      ],
+      [
+       "Wéi ass däin Numm?",
+       "¿Cuál es tu nombre?"
+      ],
+      [
+       "Dës Wallis ass net meng.",
+       "Esta maleta no es mía."
+      ],
+      [
+       "Wiem gehéiert dës Mapp?",
+       "¿De quién es esta mochila?"
+      ],
+      [
+       "Dat ass dem Pablo seng Mapp.",
+       "Es la mochila de Pablo."
+      ],
+      [
+       "D’María schreift senger Mamm.",
+       "María le escribe a su madre."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 20"
+}

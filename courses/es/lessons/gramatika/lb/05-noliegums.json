@@ -1,0 +1,348 @@
+{
+ "id": "pageNegation",
+ "title": "Keen, näischt, ni, och net",
+ "subtitle": "nadie, nada, nunca, tampoco",
+ "intro": "Op Spuenesch kënnen zwou Negatiounen an engem Saz stoen, an de Saz bleift trotzdeem negativ. Op Lëtzebuergesch geet normalerweis eng duer. Wichteg ass, wéini een d’Wuert „no“ brauch.",
+ "sections": [
+  {
+   "title": "Déi wichtegst Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nadie*",
+       "keen, kee Mënsch",
+       "bei Persounen"
+      ],
+      [
+       "*nada*",
+       "näischt",
+       "bei Saachen"
+      ],
+      [
+       "*nunca*",
+       "ni"
+      ],
+      [
+       "*ninguno, ninguna*",
+       "keen, keng, keent",
+       "aus enger bestëmmter Grupp"
+      ],
+      [
+       "*tampoco*",
+       "och net"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No hay nadie en casa.",
+       "Et ass keen doheem."
+      ],
+      [
+       "No quiero nada.",
+       "Ech wëll näischt."
+      ],
+      [
+       "Luis no canta nunca.",
+       "De Luis séngt ni."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguien",
+       "een, iergendeen"
+      ],
+      [
+       "algo",
+       "eppes"
+      ],
+      [
+       "también",
+       "och"
+      ],
+      [
+       "todavía",
+       "nach"
+      ],
+      [
+       "ya no",
+       "net méi"
+      ],
+      [
+       "todavía no",
+       "nach net"
+      ],
+      [
+       "la carne",
+       "d’Fleesch"
+      ],
+      [
+       "el tiempo",
+       "d’Zäit"
+      ],
+      [
+       "la verdad",
+       "d’Wourecht"
+      ],
+      [
+       "saber (yo sé)",
+       "wëssen (ech weess)"
+      ],
+      [
+       "conocer (yo conozco)",
+       "kennen (ech kennen)"
+      ],
+      [
+       "mis",
+       "meng (méi Saachen oder Persounen)"
+      ],
+      [
+       "fumar",
+       "fëmmen"
+      ],
+      [
+       "dormir",
+       "schlofen"
+      ],
+      [
+       "el bebé",
+       "de Bëbee"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wéini brauch een *no*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wann *nadie, nada, nunca, ninguno* oder *tampoco* hannert dem Verb steet, brauch een *no* virum Verb. Sti si virum Verb, da léisst een *no* ewech."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*No viene nadie.*",
+       "Et kënnt keen.",
+       "*no* + Verb + *nadie*"
+      ],
+      [
+       "*Nadie viene.*",
+       "Kee kënnt.",
+       "*nadie* + Verb, ouni *no*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Nunca como carne.",
+       "Ech iessen ni Fleesch."
+      ],
+      [
+       "No como carne nunca.",
+       "Ech iessen ni Fleesch."
+      ],
+      [
+       "Nadie sabe la verdad.",
+       "Kee weess d’Wourecht."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* als Objet steet meeschtens hannert dem Verb: *No veo nada.* — Ech gesinn näischt."
+    },
+    {
+     "t": "text",
+     "s": "An engem Saz kënnen och e puer esou Wierder stoen: *Nunca dice nada.* — Hie seet ni eppes (wuertwiertlech: ni näischt)."
+    }
+   ]
+  },
+  {
+   "title": "*nadie, nada, ninguno*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wa „keen“ oder „kengem“ den Objet ass, steet viru *nadie* en *a*, wéi och soss viru Persounen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No conozco a nadie aquí.",
+       "Ech kennen hei keen."
+      ],
+      [
+       "No le digo nada a nadie.",
+       "Ech soe kengem eppes."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*ninguno, ninguna* seet een, wann et ëm eng bestëmmte Grupp geet: kee vun hinnen. Virun engem männleche Substantiv steet *ningún* (Lektioun 11)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ninguno de mis amigos fuma.",
+       "Kee vu menge Frënn fëmmt."
+      ],
+      [
+       "No conozco a ninguna de estas mujeres.",
+       "Ech kenne keng vun dëse Fraen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* kann och „iwwerhaapt net“ heeschen: *No me gusta nada.* — Dat gefält mir iwwerhaapt net."
+    }
+   ]
+  },
+  {
+   "title": "*también* an *tampoco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*también* — och, *tampoco* — och net. *también no* seet een an dëser Bedeitung net."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo tiempo. — Yo tampoco.",
+       "Ech hu keng Zäit. — Ech och net."
+      ],
+      [
+       "Pablo no viene y Ana tampoco.",
+       "De Pablo kënnt net, an d’Ana och net."
+      ],
+      [
+       "Yo tampoco lo sé.",
+       "Ech weess et och net."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Op e Saz mat *me gusta* äntwert een *a mí también* oder *a mí tampoco*, net *yo*. Op Lëtzebuergesch ass et änlech: „mir och“, „mir och net“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me gusta esta sopa. — A mí tampoco.",
+       "Dës Zopp schmaacht mir net. — Mir och net."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*todavía no* a *ya no*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*todavía no*",
+       "nach net",
+       "et huet nach net ugefaangen oder ass nach net geschitt"
+      ],
+      [
+       "*ya no*",
+       "net méi",
+       "fréier war et esou, elo net"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé todavía no habla.",
+       "De Bëbee schwätzt nach net."
+      ],
+      [
+       "El abuelo ya no trabaja.",
+       "De Bopa schafft net méi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "Op Lëtzebuergesch geet eng Negatioun duer: „Kee kënnt.“ Op Spuenesch hänkt et vun der Plaz am Saz of: *Nadie viene* oder *No viene nadie*. *Nadie no viene* ass an dëser Bedeitung falsch."
+    },
+    {
+     "t": "text",
+     "s": "An engem negative Saz ginn „een“ an „eppes“ zu anere Wierder: *alguien* → *nadie*, *algo* → *nada*. *¿Ves algo? — No, no veo nada.* — Gesäis du eppes? — Nee, ech gesinn näischt."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Am Haff ass keen.",
+       "No hay nadie en el patio."
+      ],
+      [
+       "Si fëmmt ni. (fänk mat *nunca* un)",
+       "Nunca fuma."
+      ],
+      [
+       "Ech maachen haut näischt.",
+       "Hoy no hago nada."
+      ],
+      [
+       "Kee schafft. (fänk mat *nadie* un)",
+       "Nadie trabaja."
+      ],
+      [
+       "Ech hëllefe kengem.",
+       "No ayudo a nadie."
+      ],
+      [
+       "D’María wëll net sangen. Ech och net.",
+       "María no quiere cantar. Yo tampoco."
+      ],
+      [
+       "D’Kanner schlofen nach net.",
+       "Los niños todavía no duermen."
+      ],
+      [
+       "Mir wunnen net méi hei.",
+       "Ya no vivimos aquí."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 20"
+}

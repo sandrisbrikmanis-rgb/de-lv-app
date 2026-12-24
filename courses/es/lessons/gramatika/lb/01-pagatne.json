@@ -1,0 +1,610 @@
+{
+ "id": "pagePast",
+ "title": "Vergaangenheet",
+ "subtitle": "he cantado, canté, cantaba",
+ "intro": "Fir d’Vergaangenheet benotzt een op Spuenesch am heefegsten dräi Formen. Op Lëtzebuergesch geet meeschtens eng duer: „ech hu gesongen“.",
+ "sections": [
+  {
+   "title": "Dräi Forme vun der Vergaangenheet",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*he cantado*",
+       "ech hu gesongen",
+       "d’Handlung ass ofgeschloss, huet awer nach mat elo ze dinn: haut, dës Woch, schonn"
+      ],
+      [
+       "*canté*",
+       "ech hu gesongen (deemools)",
+       "d’Handlung ass geschitt an eriwwer: gëschter, e Méindeg, d’lescht Joer"
+      ],
+      [
+       "*cantaba*",
+       "ech hu gesongen (fréier, normalerweis)",
+       "wéi et fréier war, wat sech widderholl huet oder an deem Moment nach amgaang war"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy he comido una manzana.",
+       "Haut hunn ech en Apel giess."
+      ],
+      [
+       "Ayer comí una manzana.",
+       "Gëschter hunn ech en Apel giess."
+      ],
+      [
+       "Antes comía manzanas todos los días.",
+       "Fréier hunn ech all Dag Äppel giess."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "An den Tabellen huet *usted* déi selwecht Form wéi *él / ella*, an *ustedes* déi selwecht wéi *ellos*. *vosotros* seet een nëmmen a Spuenien, a Mexiko seet een *ustedes*."
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ayer",
+       "gëschter"
+      ],
+      [
+       "hoy",
+       "haut"
+      ],
+      [
+       "ya",
+       "schonn"
+      ],
+      [
+       "antes",
+       "fréier"
+      ],
+      [
+       "cuando",
+       "wann, wéi"
+      ],
+      [
+       "todos los días",
+       "all Dag"
+      ],
+      [
+       "el año pasado",
+       "d’lescht Joer"
+      ],
+      [
+       "el lunes",
+       "e Méindeg"
+      ],
+      [
+       "esta semana",
+       "dës Woch"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*he cantado* — ech hu gesongen",
+   "b": [
+    {
+     "t": "text",
+     "s": "Huel *he, has, ha* … a setz dat zweet Wuert derbäi: *-ar* → *-ado*, *-er* an *-ir* → *-ido*. Dat zweet Wuert ännert sech net: E Mann an eng Fra soen et d’selwecht. *he* steet och do, wou een op Lëtzebuergesch „ech sinn“ seet: *he venido* — ech si komm."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*haber*",
+      "*cantar*",
+      "*comer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "he",
+       "cantado",
+       "comido"
+      ],
+      [
+       "tú",
+       "has",
+       "cantado",
+       "comido"
+      ],
+      [
+       "él / ella",
+       "ha",
+       "cantado",
+       "comido"
+      ],
+      [
+       "nosotros",
+       "hemos",
+       "cantado",
+       "comido"
+      ],
+      [
+       "vosotros",
+       "habéis",
+       "cantado",
+       "comido"
+      ],
+      [
+       "ellos / ellas",
+       "han",
+       "cantado",
+       "comido"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Déi heefegst Ausnamen:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer → *hecho*",
+       "gemaach"
+      ],
+      [
+       "decir → *dicho*",
+       "gesot"
+      ],
+      [
+       "escribir → *escrito*",
+       "geschriwwen"
+      ],
+      [
+       "abrir → *abierto*",
+       "opgemaach"
+      ],
+      [
+       "ver → *visto*",
+       "gesinn"
+      ],
+      [
+       "poner → *puesto*",
+       "gestallt, geluecht"
+      ],
+      [
+       "romper → *roto*",
+       "zerrass, zerbrach"
+      ],
+      [
+       "volver → *vuelto*",
+       "zeréckkomm"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has escrito la carta?",
+       "Hues du de Bréif geschriwwen?"
+      ],
+      [
+       "Los niños han abierto la ventana.",
+       "D’Kanner hunn d’Fënster opgemaach."
+      ],
+      [
+       "Hoy no hemos estudiado.",
+       "Haut hu mir net geléiert."
+      ],
+      [
+       "El abuelo ya ha vuelto.",
+       "De Bopa ass schonn zeréckkomm."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*he* an dat zweet Wuert trennt een net. *no* a *me, te, lo* stinn dovir: *No lo he visto.* — Ech hunn hien (et) net gesinn."
+    }
+   ]
+  },
+  {
+   "title": "*canté* — geschitt an eriwwer",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bei Verben op *-er* an *-ir* sinn d’Endunge gläich."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "canté",
+       "comí",
+       "viví"
+      ],
+      [
+       "tú",
+       "cantaste",
+       "comiste",
+       "viviste"
+      ],
+      [
+       "él / ella",
+       "cantó",
+       "comió",
+       "vivió"
+      ],
+      [
+       "nosotros",
+       "cantamos",
+       "comimos",
+       "vivimos"
+      ],
+      [
+       "vosotros",
+       "cantasteis",
+       "comisteis",
+       "vivisteis"
+      ],
+      [
+       "ellos / ellas",
+       "cantaron",
+       "comieron",
+       "vivieron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Opgepasst mam Accent: *canto* — ech sangen, awer *cantó* — hien huet gesongen. D’Forme *cantamos* a *vivimos* sinn déi selwecht wéi am Present."
+    },
+    {
+     "t": "text",
+     "s": "Heefeg onreegelméisseg Verben. An dëser Form si *ser* an *ir* gläich: *fui* — ech war oder ech si gaangen."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ir, ser*",
+      "*hacer*",
+      "*tener*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "fui",
+       "hice",
+       "tuve"
+      ],
+      [
+       "tú",
+       "fuiste",
+       "hiciste",
+       "tuviste"
+      ],
+      [
+       "él / ella",
+       "fue",
+       "hizo",
+       "tuvo"
+      ],
+      [
+       "nosotros",
+       "fuimos",
+       "hicimos",
+       "tuvimos"
+      ],
+      [
+       "vosotros",
+       "fuisteis",
+       "hicisteis",
+       "tuvisteis"
+      ],
+      [
+       "ellos / ellas",
+       "fueron",
+       "hicieron",
+       "tuvieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "estar → *estuve*, *estuvo*",
+       "ech war, hie war"
+      ],
+      [
+       "venir → *vine*, *vino*",
+       "ech si komm, hien ass komm"
+      ],
+      [
+       "decir → *dije*, *dijo*",
+       "ech hu gesot, hien huet gesot (si hu gesot — *dijeron*)"
+      ],
+      [
+       "poner → *puse*, *puso*",
+       "ech hu gestallt, hien huet gestallt"
+      ],
+      [
+       "poder → *pude*, *pudo*",
+       "ech konnt, hie konnt"
+      ],
+      [
+       "dar → *di*, *dio*",
+       "ech hu ginn, hien huet ginn"
+      ],
+      [
+       "ver → *vi*, *vio*",
+       "ech hu gesinn, hien huet gesinn"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer compré pan y leche.",
+       "Gëschter hunn ech Brout a Mëllech kaaft."
+      ],
+      [
+       "El niño abrió la puerta y salió.",
+       "De Jong huet d’Dier opgemaach an ass erausgaangen."
+      ],
+      [
+       "El lunes Pablo fue al bosque.",
+       "E Méindeg ass de Pablo an de Bësch gaangen."
+      ],
+      [
+       "¿Qué hiciste ayer?",
+       "Wat hues du gëschter gemaach?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cantaba* — fréier, normalerweis",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-ar* → *-aba*, *-er* an *-ir* → *-ía*. D’Forme fir *yo* a fir *él / ella* si gläich. Onreegelméisseg sinn nëmmen dräi Verben: *ser*, *ir* a *ver*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantaba",
+       "comía",
+       "vivía"
+      ],
+      [
+       "tú",
+       "cantabas",
+       "comías",
+       "vivías"
+      ],
+      [
+       "él / ella",
+       "cantaba",
+       "comía",
+       "vivía"
+      ],
+      [
+       "nosotros",
+       "cantábamos",
+       "comíamos",
+       "vivíamos"
+      ],
+      [
+       "vosotros",
+       "cantabais",
+       "comíais",
+       "vivíais"
+      ],
+      [
+       "ellos / ellas",
+       "cantaban",
+       "comían",
+       "vivían"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*ver*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "era",
+       "iba",
+       "veía"
+      ],
+      [
+       "tú",
+       "eras",
+       "ibas",
+       "veías"
+      ],
+      [
+       "él / ella",
+       "era",
+       "iba",
+       "veía"
+      ],
+      [
+       "nosotros",
+       "éramos",
+       "íbamos",
+       "veíamos"
+      ],
+      [
+       "vosotros",
+       "erais",
+       "ibais",
+       "veíais"
+      ],
+      [
+       "ellos / ellas",
+       "eran",
+       "iban",
+       "veían"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando era niño, vivía en Madrid.",
+       "Wéi ech e Kand war, hunn ech zu Madrid gewunnt. (eng Fra seet *niña*)"
+      ],
+      [
+       "El abuelo tenía un perro.",
+       "De Bopa hat en Hond."
+      ],
+      [
+       "La casa era grande y luminosa.",
+       "D’Haus war grouss an hell."
+      ],
+      [
+       "Los niños jugaban en el patio todos los días.",
+       "D’Kanner hunn all Dag am Haff gespillt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wéi eng Form hëlt een?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Op Lëtzebuergesch steet an deenen zwee Sätz „hunn … geléiert“, op Spuenesch sinn d’Forme verschidden:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer estudié mucho.",
+       "Gëschter hunn ech vill geléiert. (gëschter, an dat ass eriwwer)"
+      ],
+      [
+       "Antes estudiaba mucho.",
+       "Fréier hunn ech vill geléiert. (normalerweis)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "An engem Saz kënne béid stoen: *-aba / -ía* weist, wat grad amgaang war, an d’Form *canté* weist, wat an där Zäit geschitt ass."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Leía un libro cuando llegó mi hermano.",
+       "Ech hunn e Buch gelies, wéi mäi Brudder komm ass."
+      ],
+      [
+       "Los niños jugaban en el jardín cuando el gato subió al tejado.",
+       "D’Kanner hunn am Gaart gespillt, wéi d’Kaz op den Daach geklommen ass."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Iwwer haut an iwwer dat, wat eréischt geschitt ass, seet een a Spuenie meeschtens *he comprado*, a Mexiko méi dacks *compré*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy he comprado pan.",
+       "Haut hunn ech Brout kaaft. (a Spuenien)"
+      ],
+      [
+       "Hoy compré pan.",
+       "Haut hunn ech Brout kaaft. (a Mexiko)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Gëschter hunn ech zwéin Äppel giess.",
+       "Ayer comí dos manzanas."
+      ],
+      [
+       "Haut hunn ech vill geschafft.",
+       "Hoy he trabajado mucho."
+      ],
+      [
+       "Wéi ech e Kand war, hat ech eng Kaz.",
+       "Cuando era niño, tenía un gato."
+      ],
+      [
+       "D’María huet d’Fënster opgemaach. (eemol, eriwwer)",
+       "María abrió la ventana."
+      ],
+      [
+       "Hues du mäi Brudder gesinn? (haut)",
+       "¿Has visto a mi hermano?"
+      ],
+      [
+       "Gëschter si mir an de Bësch gaangen.",
+       "Ayer fuimos al bosque."
+      ],
+      [
+       "Fréier huet d’Bomi an engem Haus um Séi gewunnt.",
+       "Antes la abuela vivía en una casa junto al lago."
+      ],
+      [
+       "Wat huet hie gesot? (deemools, eemol)",
+       "¿Qué dijo?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 21"
+}

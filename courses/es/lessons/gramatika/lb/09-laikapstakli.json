@@ -1,0 +1,389 @@
+{
+ "id": "pageWeather",
+ "title": "Wieder, Hunger",
+ "subtitle": "hace frío, llueve, tengo hambre",
+ "intro": "Op Lëtzebuergesch seet een „et ass kal“, awer „ech hunn Hunger“ an och „ech hu kal“. Op Spuenesch steet beim Wieder *hace* (et mécht) an net „sinn“. Bei Mënschen ass et wéi op Lëtzebuergesch: *tengo* (ech hunn).",
+ "sections": [
+  {
+   "title": "Dräi Manéieren, dat ze soen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "et ass kal",
+       "*hace* + Substantiv: wéi d’Wieder ass"
+      ],
+      [
+       "*llueve*",
+       "et reent",
+       "een eenzegt Wuert geet duer"
+      ],
+      [
+       "*tengo hambre*",
+       "ech hunn Hunger",
+       "*tener* + Substantiv: wéi ee sech fillt"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy hace frío.",
+       "Haut ass et kal."
+      ],
+      [
+       "Llueve mucho.",
+       "Et reent staark."
+      ],
+      [
+       "Tengo hambre.",
+       "Ech hunn Hunger."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el frío",
+       "d’Keelt"
+      ],
+      [
+       "el calor",
+       "d’Hëtzt, d’Wäermt"
+      ],
+      [
+       "el sol",
+       "d’Sonn"
+      ],
+      [
+       "el viento",
+       "de Wand"
+      ],
+      [
+       "el tiempo",
+       "d’Zäit"
+      ],
+      [
+       "la niebla",
+       "den Niwwel"
+      ],
+      [
+       "llover",
+       "reenen",
+       "*llueve* — et reent"
+      ],
+      [
+       "nevar",
+       "schneien",
+       "*nieva* — et schneit"
+      ],
+      [
+       "el invierno",
+       "de Wanter"
+      ],
+      [
+       "la nube",
+       "d’Wollek"
+      ],
+      [
+       "el hambre",
+       "den Hunger (op Spuenesch weiblech)"
+      ],
+      [
+       "la sed",
+       "den Duuscht"
+      ],
+      [
+       "el sueño",
+       "d’Middegkeet, de Schlof"
+      ],
+      [
+       "el miedo",
+       "d’Angscht"
+      ],
+      [
+       "la prisa",
+       "d’Hetz, d’Eil"
+      ],
+      [
+       "la razón",
+       "Recht (a „Recht hunn“); de Grond"
+      ],
+      [
+       "frío, fría",
+       "kal"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hace* — wéi d’Wieder ass",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "et ass kal"
+      ],
+      [
+       "*hace calor*",
+       "et ass waarm"
+      ],
+      [
+       "*hace sol*",
+       "d’Sonn schéngt"
+      ],
+      [
+       "*hace viento*",
+       "et geet Wand"
+      ],
+      [
+       "*hace buen tiempo*",
+       "d’Wieder ass schéin"
+      ],
+      [
+       "*hace mal tiempo*",
+       "d’Wieder ass schlecht"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "D’Form *hace* ännert sech hei net. *bueno* a *malo* verléiere viru *tiempo* den -o: *buen tiempo*, *mal tiempo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué tiempo hace?",
+       "Wéi ass d’Wieder?"
+      ],
+      [
+       "En verano hace mucho calor.",
+       "Am Summer ass et ganz waarm."
+      ],
+      [
+       "Hoy hace sol, pero también hace viento.",
+       "Haut schéngt d’Sonn, awer et geet och Wand."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llueve*, *nieva*, *hay niebla*",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Reenen“ ass *llover*, „schneien“ ass *nevar*. Beim Wieder benotzt een nëmmen eng Form: *llueve* (et reent), *nieva* (et schneit). Fir dat lëtzebuergescht „et“ steet op Spuenesch kee Wuert. Bei Niwwel a Wolleke seet een *hay*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llueve y los niños están en casa.",
+       "Et reent, an d’Kanner sinn doheem."
+      ],
+      [
+       "En enero nieva mucho.",
+       "Am Januar schneit et vill."
+      ],
+      [
+       "Hay niebla en el bosque.",
+       "Am Bësch ass Niwwel."
+      ],
+      [
+       "Hoy hay muchas nubes.",
+       "Haut si vill Wolleken um Himmel."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*tengo hambre* — ech hunn Hunger",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*tener hambre*",
+       "Hunger hunn"
+      ],
+      [
+       "*tener sed*",
+       "Duuscht hunn"
+      ],
+      [
+       "*tener sueño*",
+       "midd sinn (schlofe wëllen)"
+      ],
+      [
+       "*tener frío*",
+       "kal hunn"
+      ],
+      [
+       "*tener calor*",
+       "waarm hunn"
+      ],
+      [
+       "*tener miedo*",
+       "Angscht hunn"
+      ],
+      [
+       "*tener prisa*",
+       "presséiert sinn"
+      ],
+      [
+       "*tener razón*",
+       "Recht hunn"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nëmmen *tener* ännert sech: *tengo, tienes, tiene* … D’Wuert duerno bleift gläich: E Mann, eng Fra a méi Leit soen d’selwecht."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños tienen hambre.",
+       "D’Kanner hunn Hunger."
+      ],
+      [
+       "¿Tienes sed?",
+       "Hues du Duuscht?"
+      ],
+      [
+       "María tiene frío.",
+       "D’María huet kal."
+      ],
+      [
+       "Tenemos prisa.",
+       "Mir si presséiert."
+      ],
+      [
+       "Elena tiene razón.",
+       "D’Elena huet Recht."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Ganz“ (ganz kal) oder „grouss“ (groussen Hunger) heescht hei *mucho* oder *mucha*, net *muy*, well *frío*, *hambre*, *sed* Substantiver sinn."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mucho*",
+       "*frío, calor, sol, viento, sueño, miedo*"
+      ],
+      [
+       "*mucha*",
+       "*hambre, sed, prisa, razón*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo mucho sueño.",
+       "Ech si ganz midd. (ech wëll schlofen)"
+      ],
+      [
+       "Pablo tiene mucha sed.",
+       "De Pablo huet groussen Duuscht."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dat lëtzebuergescht „kal“ dréckt een op Spuenesch op dräi Manéieren aus. Kuck, wie kal huet oder wat kal ass:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En la montaña hace frío.",
+       "An de Bierger ass et kal. (d’Wieder)"
+      ],
+      [
+       "Tengo frío.",
+       "Ech hu kal. (e Mënsch spiert Keelt)"
+      ],
+      [
+       "La sopa está fría.",
+       "D’Zopp ass kal. (eng Saach)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Soy frío* heescht net „ech hu kal“: Esou schwätzt een iwwer e Mënsch, deen zu aneren distanzéiert ass."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Haut ass et waarm.",
+       "Hoy hace calor."
+      ],
+      [
+       "Am Wanter ass et ganz kal.",
+       "En invierno hace mucho frío."
+      ],
+      [
+       "Et reent, an et geet Wand.",
+       "Llueve y hace viento."
+      ],
+      [
+       "Ech hu groussen Hunger.",
+       "Tengo mucha hambre."
+      ],
+      [
+       "Sidd dir presséiert? (zu Frënn)",
+       "¿Tenéis prisa?"
+      ],
+      [
+       "De Bopa ass midd. (hie wëll schlofen)",
+       "El abuelo tiene sueño."
+      ],
+      [
+       "Du hues Recht.",
+       "Tienes razón."
+      ],
+      [
+       "D’Waasser ass kal.",
+       "El agua está fría."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 20"
+}

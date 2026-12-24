@@ -1,0 +1,315 @@
+{
+ "id": "pageWhich",
+ "title": "Wéi een? a Wéi …!",
+ "subtitle": "¿cuál?, ¿qué?, ¡qué…!",
+ "intro": "Mat *¿cuál?* freet ee „wéi ee vun deenen?“. Mat *¡qué…!* rifft ee „wéi schéin!“, „wéi grouss!“.",
+ "sections": [
+  {
+   "title": "Wéi een? Wat fir een? Wéi …!",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿cuál?*, *¿cuáles?*",
+       "wéi een, wéi eng, wéi eent?",
+       "Auswiel aus méi Saachen; direkt duerno steet meeschtens kee Substantiv"
+      ],
+      [
+       "*¿qué libro?*",
+       "wéi e Buch? wat fir e Buch?",
+       "direkt no *qué* steet e Substantiv"
+      ],
+      [
+       "*¡qué grande!*",
+       "wéi grouss!",
+       "Ausruff"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu mochila?",
+       "Wéi eng ass deng Mapp?"
+      ],
+      [
+       "¿Qué libro lees?",
+       "Wéi e Buch lies du?"
+      ],
+      [
+       "¡Qué grande es el perro!",
+       "Wéi grouss den Hond ass!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tu, tus",
+       "däin, deng"
+      ],
+      [
+       "bonito, bonita",
+       "schéin"
+      ],
+      [
+       "el nombre",
+       "den Numm (vun engem Mënsch)"
+      ],
+      [
+       "la dirección",
+       "d’Adress"
+      ],
+      [
+       "el número de teléfono",
+       "d’Telefonsnummer"
+      ],
+      [
+       "preferir",
+       "léiwer hunn, virzéien",
+       "*prefiero*, *prefieres*, *prefiere*"
+      ],
+      [
+       "tarde",
+       "spéit"
+      ],
+      [
+       "el frío",
+       "d’Keelt"
+      ],
+      [
+       "la suerte",
+       "d’Gléck"
+      ],
+      [
+       "el zapato",
+       "de Schong"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¿cuál?* — wéi ee vun deenen?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mat *¿cuál?* freet een, wann een aus méi Saachen eppes eraussiche soll. Erwaarts du méi Saachen als Äntwert, da sees du *¿cuáles?*. Fir männlech a weiblech ass d’Form gläich."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál quieres, el rojo o el azul?",
+       "Wéi ee wëlls du, dee rouden oder dee bloen?"
+      ],
+      [
+       "¿Cuál de las casas es más vieja?",
+       "Wéi eent vun den Haiser ass méi al?"
+      ],
+      [
+       "¿Cuáles son tus zapatos?",
+       "Wéi eng sinn deng Schong?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mat *¿cuál es…?* freet een och nom Numm, no der Adress oder no enger Nummer. Op Lëtzebuergesch freet een dann dacks „wéi?“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu nombre?",
+       "Wéi ass däin Numm?"
+      ],
+      [
+       "¿Cuál es tu dirección?",
+       "Wéi ass deng Adress?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mat *¿qué es…?* freet een no enger Erklärung, wat eppes ass: *¿Qué es un granero?* — Wat ass eng Schäier?"
+    }
+   ]
+  },
+  {
+   "title": "Virun engem Substantiv — *¿qué?*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Steet direkt nom Froewuert e Substantiv, da seet ee meeschtens *qué*, och wann een op Lëtzebuergesch „wéi een?“ freet. *qué* ännert sech net. Eng Präpositioun steet dovir: *¿en qué…?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué color te gusta más?",
+       "Wéi eng Faarf gefält dir am beschten?"
+      ],
+      [
+       "¿Qué día viene la abuela?",
+       "Op wéi engem Dag kënnt d’Bomi?"
+      ],
+      [
+       "¿En qué planta vives?",
+       "Op wéi engem Stack wunns du?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡qué…!* — wéi …!",
+   "b": [
+    {
+     "t": "text",
+     "s": "No *qué* steet en Adjektiv oder e Wuert wéi *bien* an *tarde*. Duerno kënnt d’Verb."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué altos son los árboles!",
+       "Wéi héich d’Beem sinn!"
+      ],
+      [
+       "¡Qué bien cantas!",
+       "Wéi gutt s du séngs!"
+      ],
+      [
+       "¡Qué tarde es!",
+       "Wéi spéit et ass!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "No *qué* kann och e Substantiv stoen; op Lëtzebuergesch seet een dann dacks „wat fir en …!“ oder „wat en …!“. Steet en Adjektiv derbäi, da setzt een dacks *más* dertëscht."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué frío!",
+       "Wat eng Keelt!"
+      ],
+      [
+       "¡Qué suerte tienes!",
+       "Wat hues du e Gléck!"
+      ],
+      [
+       "¡Qué flores más bonitas!",
+       "Wat fir schéi Blummen!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Fäerdeg Ausriff, déi s du dacks héiere wäerts:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "¡Qué bien!",
+       "Wéi flott!"
+      ],
+      [
+       "¡Qué pena!",
+       "Wéi schued!"
+      ],
+      [
+       "¡Qué rico!",
+       "Wéi lecker!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "Fir dat lëtzebuergescht „wéi“ gëtt et op Spuenesch verschidde Wierder. Freet een no enger Zuel oder enger Quantitéit („wéi vill?“), da seet ee *cuánto*, *cuánta*, *cuántos*, *cuántas*. Wonnert ee sech iwwer eng Eegenschaft („wéi grouss!“), da seet ee *qué*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuántos años tienes?",
+       "Wéi al bass du?"
+      ],
+      [
+       "¡Qué alto eres!",
+       "Wéi grouss s du bass!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Freet ee „wien?“, da seet een *¿quién?* an net *¿cuál?*: *¿Quién canta?* — Wie séngt?"
+    },
+    {
+     "t": "text",
+     "s": "A Froen an Ausriff schreift ee *qué*, *cuál* a *cuánto* mat Accent."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Wéi eent ass däin Haus?",
+       "¿Cuál es tu casa?"
+      ],
+      [
+       "Wéi eng sinn deng Schlësselen?",
+       "¿Cuáles son tus llaves?"
+      ],
+      [
+       "Wéi e Lidd séngs du?",
+       "¿Qué canción cantas?"
+      ],
+      [
+       "Wéi ass deng Telefonsnummer?",
+       "¿Cuál es tu número de teléfono?"
+      ],
+      [
+       "Wéi een (Hond) hues du léiwer, dee groussen oder dee klengen?",
+       "¿Cuál prefieres, el grande o el pequeño?"
+      ],
+      [
+       "Wéi kleng d’Haus ass!",
+       "¡Qué pequeña es la casa!"
+      ],
+      [
+       "Wéi gutt s du zeechens!",
+       "¡Qué bien dibujas!"
+      ],
+      [
+       "Wat fir e schéine Gaart! (mat *más*)",
+       "¡Qué jardín más bonito!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 20"
+}

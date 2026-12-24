@@ -1,0 +1,382 @@
+{
+ "id": "pageTransport",
+ "title": "Verkéiersmëttel a Plaz",
+ "subtitle": "en coche, en casa de Ana, lejos de",
+ "intro": "Mam Auto fueren, beim Ana sinn, wäit ewech vun der Stad wunnen: Hei steet op Spuenesch dacks eng aner Präpositioun wéi op Lëtzebuergesch.",
+ "sections": [
+  {
+   "title": "Mat wat, bei wiem, wéi wäit",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Voy a la escuela en autobús.",
+       "Ech fuere mam Bus an d’Schoul."
+      ],
+      [
+       "Estoy en casa de Ana.",
+       "Ech si beim Ana doheem."
+      ],
+      [
+       "La escuela está lejos del río.",
+       "D’Schoul ass wäit ewech vum Floss."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el autobús",
+       "de Bus"
+      ],
+      [
+       "el tren",
+       "den Zuch"
+      ],
+      [
+       "el avión",
+       "de Fliger"
+      ],
+      [
+       "la bicicleta, la bici",
+       "de Vëlo"
+      ],
+      [
+       "el trabajo",
+       "d’Aarbecht"
+      ],
+      [
+       "la estación",
+       "d’Gare"
+      ],
+      [
+       "el hotel",
+       "den Hotel"
+      ],
+      [
+       "la tienda",
+       "d’Geschäft, de Buttek"
+      ],
+      [
+       "viajar",
+       "reesen"
+      ],
+      [
+       "dormir",
+       "schlofen",
+       "*duermo*, *duerme*"
+      ],
+      [
+       "el médico",
+       "den Dokter"
+      ],
+      [
+       "mañana",
+       "muer"
+      ],
+      [
+       "mi",
+       "mäin, meng"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mat wat fiert een? — *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en coche*",
+       "mam Auto"
+      ],
+      [
+       "*en autobús*",
+       "mam Bus"
+      ],
+      [
+       "*en tren*",
+       "mam Zuch"
+      ],
+      [
+       "*en avión*",
+       "mam Fliger"
+      ],
+      [
+       "*en bici*",
+       "mam Vëlo"
+      ],
+      [
+       "*a pie*",
+       "zu Fouss"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Verkéiersmëttel nennt ee meeschtens mat *en* an ouni Artikel. *ir* heescht souwuel „goen“ wéi och „fueren“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis va al trabajo en bici.",
+       "De Luis fiert mam Vëlo op d’Aarbecht."
+      ],
+      [
+       "Viajamos a España en avión.",
+       "Mir reese mam Fliger a Spuenien."
+      ],
+      [
+       "Los niños van a la escuela a pie.",
+       "D’Kanner ginn zu Fouss an d’Schoul."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Geet et ëm e bestëmmten Auto, da benotzt een den Artikel: *en el coche de Ana* — mam Ana sengem Auto."
+    },
+    {
+     "t": "text",
+     "s": "„Aklammen“ ass *subir a*, „ausklammen“ ass *bajar de*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Subimos al tren.",
+       "Mir klammen an den Zuch."
+      ],
+      [
+       "Bajo del autobús.",
+       "Ech klammen aus dem Bus."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bei engem doheem",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en casa* — *en casa de Ana*",
+       "doheem — beim Ana",
+       "wou?"
+      ],
+      [
+       "*a casa* — *a casa de Ana*",
+       "heem — bei d’Ana",
+       "wouhin?"
+      ],
+      [
+       "*de casa* — *de casa de Ana*",
+       "vun doheem — vum Ana",
+       "vu wou?"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy comemos en casa de la abuela.",
+       "Haut iesse mir bei der Bomi."
+      ],
+      [
+       "Voy a casa de Luis.",
+       "Ech gi bei de Luis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Wann ee bei den Dokter geet, seet een d’Wuert *casa* net:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy al médico.",
+       "Muer ginn ech bei den Dokter."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "No, wäit ewech, vis-à-vis",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cerca de*",
+       "no bei"
+      ],
+      [
+       "*lejos de*",
+       "wäit ewech vun"
+      ],
+      [
+       "*enfrente de*",
+       "vis-à-vis vun"
+      ],
+      [
+       "*dentro de*",
+       "an, bannen an"
+      ],
+      [
+       "*fuera de*",
+       "ausserhalb vun"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Vivo cerca de la estación.",
+       "Ech wunnen no bei der Gare."
+      ],
+      [
+       "La tienda está enfrente del hotel.",
+       "D’Geschäft ass vis-à-vis vum Hotel."
+      ],
+      [
+       "El perro duerme fuera de la casa.",
+       "Den Hond schléift ausserhalb vum Haus."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nennt een d’Plaz net, da brauch een *de* net: *Vivo cerca.* — Ech wunnen an der Géigend."
+    }
+   ]
+  },
+  {
+   "title": "*aquí*, *ahí*, *allí*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*aquí*",
+       "hei",
+       "bei mir"
+      ],
+      [
+       "*ahí*",
+       "do",
+       "bei dir oder net wäit ewech"
+      ],
+      [
+       "*allí*",
+       "do, do hannen",
+       "méi wäit ewech vun eis zwee"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aquí está mi mochila.",
+       "Hei ass meng Mapp."
+      ],
+      [
+       "¿Qué tienes ahí?",
+       "Wat hues du do?"
+      ],
+      [
+       "Allí, en la montaña, hay un molino.",
+       "Do, um Bierg, steet eng Millen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Genee esou ass et bei *este*, *ese*, *aquel* (Lektioun 9). Wann ee schwätzt, ass d’Grenz tëschent *ahí* an *allí* net ganz kloer."
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*a pie* — *de pie*",
+       "zu Fouss — am Stoen"
+      ],
+      [
+       "*ahí* — *hay*",
+       "do — et gëtt, do ass"
+      ],
+      [
+       "*a casa* — *a la casa*",
+       "heem — bei dat (bestëmmt) Haus"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mir fuere mam Zuch an d’Stad.",
+       "Vamos a la ciudad en tren."
+      ],
+      [
+       "Mir ginn zu Fouss heem.",
+       "Vamos a casa a pie."
+      ],
+      [
+       "Haut ginn ech bei d’Bomi. (bei si heem)",
+       "Hoy voy a casa de la abuela."
+      ],
+      [
+       "D’Kanner spille beim Pablo doheem.",
+       "Los niños juegan en casa de Pablo."
+      ],
+      [
+       "D’Ana wunnt wäit ewech vun der Stad.",
+       "Ana vive lejos de la ciudad."
+      ],
+      [
+       "D’Schoul ass no beim Bësch.",
+       "La escuela está cerca del bosque."
+      ],
+      [
+       "Hie klëmmt an de Bus.",
+       "Sube al autobús."
+      ],
+      [
+       "Den Hotel ass vis-à-vis vun der Gare.",
+       "El hotel está enfrente de la estación."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 21"
+}

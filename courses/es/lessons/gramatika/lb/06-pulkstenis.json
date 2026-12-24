@@ -1,0 +1,388 @@
+{
+ "id": "pageTime",
+ "title": "Auer an Zäit",
+ "subtitle": "¿Qué hora es? ¿A qué hora?",
+ "intro": "Hei léiers du ze soen, wéi vill Auer et ass, um wéi vill Auer eppes geschitt a wéi laang et nach bis dohin dauert.",
+ "sections": [
+  {
+   "title": "Déi zwou wichtegst Froen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿Qué hora es?*",
+       "Wéi vill Auer ass et?",
+       "et äntwert ee mat *es la* … oder *son las* …"
+      ],
+      [
+       "*¿A qué hora?*",
+       "Um wéi vill Auer?",
+       "et äntwert ee mat *a la* … oder *a las* …"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué hora es? — Son las cinco.",
+       "Wéi vill Auer ass et? — Et ass fënnef Auer."
+      ],
+      [
+       "¿A qué hora cenas? — A las ocho.",
+       "Um wéi vill Auer ëss du z’Owend? — Um aacht Auer."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la hora",
+       "d’Stonn; d’Auerzäit"
+      ],
+      [
+       "el minuto",
+       "d’Minutt"
+      ],
+      [
+       "el cuarto",
+       "de Véirel"
+      ],
+      [
+       "media",
+       "hallef, hallwer"
+      ],
+      [
+       "once",
+       "eelef"
+      ],
+      [
+       "doce",
+       "zwielef"
+      ],
+      [
+       "veinte",
+       "zwanzeg"
+      ],
+      [
+       "la mañana",
+       "de Moien, de Virmëtteg"
+      ],
+      [
+       "el mediodía",
+       "de Mëtteg"
+      ],
+      [
+       "la tarde",
+       "den Nomëtteg"
+      ],
+      [
+       "la noche",
+       "den Owend, d’Nuecht"
+      ],
+      [
+       "la medianoche",
+       "d’Mëtternuecht"
+      ],
+      [
+       "el lunes",
+       "e Méindeg"
+      ],
+      [
+       "el sábado",
+       "e Samschdeg"
+      ],
+      [
+       "estudiar",
+       "léieren"
+      ],
+      [
+       "la reunión",
+       "d’Reunioun"
+      ],
+      [
+       "el tren",
+       "den Zuch"
+      ],
+      [
+       "la película",
+       "de Film"
+      ],
+      [
+       "empezar (empieza)",
+       "ufänken (fänkt un)"
+      ],
+      [
+       "cenar",
+       "z’Owend iessen"
+      ],
+      [
+       "llamar",
+       "uruffen"
+      ],
+      [
+       "dormir",
+       "schlofen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wéi vill Auer ass et?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eng Auer ass *es la una*, bei all deenen anere Stonne seet ee *son las*. Den Artikel *la, las* ass néideg, well *la hora, las horas* gemengt ass."
+    },
+    {
+     "t": "text",
+     "s": "Bis hallef zielt een d’Minutte mat *y* derbäi. No hallef zitt ee se mat *menos* vun der nächster Stonn of."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Es la una.*",
+       "Et ass eng Auer.",
+       "1.00"
+      ],
+      [
+       "*Son las dos.*",
+       "Et ass zwou Auer.",
+       "2.00"
+      ],
+      [
+       "*Son las dos y diez.*",
+       "Et ass zéng op zwou.",
+       "2.10"
+      ],
+      [
+       "*Son las dos y cuarto.*",
+       "Et ass Véirel op zwou.",
+       "2.15"
+      ],
+      [
+       "*Son las dos y media.*",
+       "Et ass hallwer dräi.",
+       "2.30"
+      ],
+      [
+       "*Son las tres menos cuarto.*",
+       "Et ass Véirel vir dräi.",
+       "2.45"
+      ],
+      [
+       "*Son las tres menos cinco.*",
+       "Et ass fënnef vir dräi.",
+       "2.55"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A Mexiko seet een amplaz *menos* dacks *para*: *cuarto para las tres* — Véirel vir dräi."
+    }
+   ]
+  },
+  {
+   "title": "Um wéi vill Auer?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Virun der Auerzäit steet *a*: *a la una*, *a las dos*. Den Deel vum Dag setzt ee mat *de* hannert d’Auerzäit: *de la mañana, de la tarde, de la noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La reunión es a las cinco de la tarde.",
+       "D’Reunioun ass um fënnef Auer nomëttes."
+      ],
+      [
+       "El tren sale a las siete y media de la mañana.",
+       "Den Zuch fiert um hallwer aacht moies."
+      ],
+      [
+       "La película empieza a las nueve menos cuarto.",
+       "De Film fänkt um Véirel vir néng un."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sobre las seis*",
+       "géint sechs Auer"
+      ],
+      [
+       "*a mediodía*",
+       "mëttes"
+      ],
+      [
+       "*a medianoche*",
+       "um Mëtternuecht"
+      ],
+      [
+       "*de dos a cuatro*",
+       "vun zwou bis véier"
+      ],
+      [
+       "*desde las dos hasta las cuatro*",
+       "vun zwou bis véier Auer"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Moies, owes, e Méindeg",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wann ee keng Auerzäit nennt, seet ee *por la mañana, por la tarde, por la noche*. „Haut de Mëtteg“ an „haut den Owend“ seet een ouni Präpositioun: *esta tarde, esta noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Por la mañana bebo café.",
+       "Moies drénken ech Kaffi."
+      ],
+      [
+       "¿Qué haces esta noche?",
+       "Wat méchs du haut den Owend?"
+      ],
+      [
+       "El sábado por la tarde jugamos en el patio.",
+       "E Samschdeg de Mëtteg spille mir am Haff."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bei de Wochendeeg benotzt een *en* net: *el lunes* — e Méindeg, *los lunes* — méindes."
+    }
+   ]
+  },
+  {
+   "title": "An enger Stonn, virun enger Stonn",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dentro de una hora*",
+       "an enger Stonn",
+       "et zielt ee vun elo un no vir"
+      ],
+      [
+       "*hace una hora*",
+       "virun enger Stonn",
+       "et zielt ee vun elo un zeréck"
+      ],
+      [
+       "*después de la cena*",
+       "nom Owesiessen",
+       "no engem Evenement"
+      ],
+      [
+       "*antes de comer*",
+       "virum Iessen",
+       "virun engem Evenement"
+      ],
+      [
+       "*a partir del lunes*",
+       "vu Méindeg un"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te llamo dentro de diez minutos.",
+       "Ech ruffen dech an zéng Minutten un."
+      ],
+      [
+       "Después de comer, el abuelo duerme una hora.",
+       "Nom Iesse schléift de Bopa eng Stonn."
+      ],
+      [
+       "A partir del lunes trabajo por la tarde.",
+       "Vu Méindeg u schaffen ech nomëttes."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dat lëtzebuergescht „hallwer dräi“ nennt déi nächst Stonn, op Spuenesch nennt een déi virdrun: 2.30 Auer ass *las dos y media*, net *las tres y media*."
+    },
+    {
+     "t": "text",
+     "s": "Fir dat lëtzebuergescht Wuert „Auer“ gëtt et op Spuenesch zwee Wierder: *el reloj* ass d’Auer als Géigestand, d’Auerzäit ass *la hora*."
+    },
+    {
+     "t": "text",
+     "s": "„An enger Stonn“, vun elo u gezielt, heescht *dentro de una hora*; „nom Iessen“ heescht *después de comer*. Och fir dat lëtzebuergescht „virun“ gëtt et zwou Méiglechkeeten: „virun enger Stonn“ ass *hace una hora*, „virum Iessen“ ass *antes de comer*."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Et ass eng Auer.",
+       "Es la una."
+      ],
+      [
+       "Et ass hallwer sechs.",
+       "Son las cinco y media."
+      ],
+      [
+       "Et ass Véirel vir zéng.",
+       "Son las diez menos cuarto."
+      ],
+      [
+       "Um wéi vill Auer fänkt de Film un?",
+       "¿A qué hora empieza la película?"
+      ],
+      [
+       "Mir iessen um néng Auer owes z’Owend.",
+       "Cenamos a las nueve de la noche."
+      ],
+      [
+       "Nomëttes schafft d’María am Gaart.",
+       "Por la tarde María trabaja en el jardín."
+      ],
+      [
+       "Den Zuch fiert a fënnef Minutten.",
+       "El tren sale dentro de cinco minutos."
+      ],
+      [
+       "Méindes léieren ech vun zwou bis véier. (mat *de … a*)",
+       "Los lunes estudio de dos a cuatro."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 20"
+}

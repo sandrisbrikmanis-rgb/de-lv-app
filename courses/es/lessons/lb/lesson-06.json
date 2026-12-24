@@ -63,7 +63,7 @@
       {
        "id": "d.11",
        "es": "Se sienta y dibuja.",
-       "lv": "Hie sëtzt sech an zeechent."
+       "lv": "Hie setzt sech an zeechent."
       },
       {
        "id": "d.12",
@@ -236,13 +236,13 @@
       {
        "id": "v.10",
        "es": "sentarse",
-       "lv": "sech sëtzen",
+       "lv": "sech setzen",
        "ipa": "ssénTARssé"
       },
       {
        "id": "v.11",
        "es": "se sienta",
-       "lv": "sëtzt sech",
+       "lv": "setzt sech",
        "ipa": "ssé SSJÉNta"
       },
       {
@@ -630,7 +630,7 @@
      ]
     },
     {
-     "title": "*sentarse* — sech sëtzen",
+     "title": "*sentarse* — sech setzen",
      "items": [
       {
        "id": "g8.0",
@@ -639,32 +639,32 @@
       {
        "id": "g8.1",
        "es": "yo me siento",
-       "lv": "ech sëtze mech"
+       "lv": "ech setze mech"
       },
       {
        "id": "g8.2",
        "es": "tú te sientas",
-       "lv": "du sëtz dech"
+       "lv": "du setz dech"
       },
       {
        "id": "g8.3",
        "es": "él / ella se sienta",
-       "lv": "hien / si sëtzt sech"
+       "lv": "hien / si setzt sech"
       },
       {
        "id": "g8.4",
        "es": "nosotros nos sentamos",
-       "lv": "mir sëtzen eis"
+       "lv": "mir setzen eis"
       },
       {
        "id": "g8.5",
        "es": "vosotros os sentáis",
-       "lv": "dir sëtzt iech"
+       "lv": "dir setzt iech"
       },
       {
        "id": "g8.6",
        "es": "ellos / ellas se sientan",
-       "lv": "si sëtze sech"
+       "lv": "si setze sech"
       }
      ],
      "id": "g-sent"

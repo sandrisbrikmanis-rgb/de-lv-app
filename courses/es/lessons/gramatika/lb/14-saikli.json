@@ -1,0 +1,363 @@
+{
+ "id": "pageConnectors",
+ "title": "Konjunktiounen",
+ "subtitle": "por eso, como, aunque, sino",
+ "intro": "Konjunktioune verbanne Wierder a Sätz. *y*, *o*, *pero* a *porque* kenns du schonn. Hei sinn nach e puer, déi ee ganz dacks benotzt.",
+ "sections": [
+  {
+   "title": "Kuerzen Iwwerbléck",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por eso*",
+       "dofir"
+      ],
+      [
+       "*como*",
+       "well (Grond)",
+       "um Ufank vum Saz"
+      ],
+      [
+       "*aunque*",
+       "obwuel"
+      ],
+      [
+       "*en cambio*",
+       "dogéint"
+      ],
+      [
+       "*ni… ni*",
+       "weder … nach"
+      ],
+      [
+       "*no…, sino*",
+       "net …, mee"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Estoy enfermo, por eso no trabajo.",
+       "Ech si krank, dofir schaffen ech net."
+      ],
+      [
+       "Aunque estoy enfermo, trabajo.",
+       "Obwuel ech krank sinn, schaffen ech."
+      ],
+      [
+       "No tengo ni perro ni gato.",
+       "Ech hu weder en Hond nach eng Kaz."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hace frío",
+       "et ass kal"
+      ],
+      [
+       "el tiempo",
+       "d’Zäit"
+      ],
+      [
+       "el dinero",
+       "d’Suen"
+      ],
+      [
+       "caro",
+       "deier"
+      ],
+      [
+       "barato",
+       "bëlleg"
+      ],
+      [
+       "nuevo",
+       "nei (vu Saachen)"
+      ],
+      [
+       "cansado",
+       "midd"
+      ],
+      [
+       "la bici",
+       "de Vëlo"
+      ],
+      [
+       "ir en bici",
+       "mam Vëlo fueren"
+      ],
+      [
+       "el té",
+       "den Téi"
+      ],
+      [
+       "el café",
+       "de Kaffi"
+      ],
+      [
+       "beber",
+       "drénken"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Grond: *por eso* a *como*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dee selwechte Gedanke kann een op dräi Manéieren ausdrécken. No *por eso* kënnt d’Konsequenz, no *como* a *porque* de Grond."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace frío, por eso cierro la ventana.",
+       "Et ass kal, dofir maachen ech d’Fënster zou."
+      ],
+      [
+       "Como hace frío, cierro la ventana.",
+       "Well et kal ass, maachen ech d’Fënster zou."
+      ],
+      [
+       "Cierro la ventana porque hace frío.",
+       "Ech maachen d’Fënster zou, well et kal ass."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Op Lëtzebuergesch passt „well“ op béide Plazen, op Spuenesch net: Steet de Grond um Ufank, seet ee *como*. Steet en um Enn vum Saz, benotzt ee *porque*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Como no tengo coche, voy en bici.",
+       "Well ech keen Auto hunn, fueren ech mam Vëlo."
+      ],
+      [
+       "Ana quiere avanzar, por eso estudia mucho.",
+       "D’Ana wëll virukommen, dofir léiert hatt vill."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*como* ouni Accent heescht beim Vergläich och „wéi“: *tan alto como yo* — esou grouss wéi ech. An der Fro schreift een en Accent: *¿Cómo estás?* — Wéi geet et dir?"
+    }
+   ]
+  },
+  {
+   "title": "Géigesaz: *aunque* an *en cambio*",
+   "b": [
+    {
+     "t": "text",
+     "s": "No *aunque* (obwuel) steet hei den normale Present, well et ëm eppes geet, wat wierklech esou ass. Den Deel mat *aunque* kann um Ufank oder um Enn vum Saz stoen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque la casa es pequeña, nos gusta mucho.",
+       "Obwuel d’Haus kleng ass, gefält et eis immens gutt."
+      ],
+      [
+       "Luis juega en el patio aunque hace frío.",
+       "De Luis spillt am Haff, obwuel et kal ass."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*aunque* kann och „och wann“ heeschen, an dann huet d’Verb dacks eng aner Form. Dorëm geet et op der Säit „Zweiwel, Wënsch, Gefiller“."
+    },
+    {
+     "t": "text",
+     "s": "*en cambio* weist e Géigesaz tëschent zwou Persounen oder zwou Saachen. Et trennt een et mat Kommaen of an et setzt een et dacks hannert dat, wat ee vergläicht."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano es alto; yo, en cambio, soy bajo.",
+       "Mäi Brudder ass grouss, ech dogéint si kleng."
+      ],
+      [
+       "El coche es caro; la bici, en cambio, es barata.",
+       "Den Auto ass deier, de Vëlo dogéint ass bëlleg."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ni… ni* — weder … nach",
+   "b": [
+    {
+     "t": "text",
+     "s": "Steet *ni… ni* hannert dem Verb, da brauch een *no* virum Verb. Fänkt de Saz mat *ni* un, da léisst een *no* ewech."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo ni tiempo ni dinero.",
+       "Ech hu weder Zäit nach Suen."
+      ],
+      [
+       "Hoy no quiero ni leer ni escribir.",
+       "Haut wëll ech weder liesen nach schreiwen."
+      ],
+      [
+       "Ni Ana ni Pablo tienen coche.",
+       "Weder d’Ana nach de Pablo hunn en Auto."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sino* oder *pero*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dat lëtzebuergescht „mee“ kann op Spuenesch *sino* oder *pero* sinn. *sino* steet no enger Negatioun, wann den zweeten Deel den éischte verbessert: net dat, mee eppes aneres. *pero* verbessert näischt, et setzt nëmmen eppes derbäi. Eng Hëllef: Kann een och „awer“ soen, da passt *pero*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lápiz no es rojo, sino azul.",
+       "De Bläistëft ass net rout, mee blo."
+      ],
+      [
+       "No es mi hermana, sino mi prima.",
+       "Dat ass net meng Schwëster, mee meng Kusinn."
+      ],
+      [
+       "El lápiz no es nuevo, pero escribe bien.",
+       "De Bläistëft ass net nei, awer e schreift gutt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Steet no dësem „mee“ nach e Verb mat enger Endung fir d’Persoun, da seet ee *sino que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo no lee, sino que dibuja.",
+       "De Pablo liest net, mee hien zeechent."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*y* → *e*, *o* → *u*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Zweemol dee selwechte Laut nieftenee ass schwéier auszeschwätzen. Dofir gëtt *y* zu *e*, wann dat nächst Wuert mam Laut i ufänkt (*i-* oder *hi-*), an *o* gëtt zu *u*, wann et mam Laut o ufänkt (*o-* oder *ho-*)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "padre *e* hijo",
+       "Papp a Jong"
+      ],
+      [
+       "Ana *e* Inés",
+       "d’Ana an d’Inés"
+      ],
+      [
+       "siete *u* ocho",
+       "siwen oder aacht"
+      ],
+      [
+       "mujer *u* hombre",
+       "Fra oder Mann"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo e Inés cantan juntos.",
+       "De Pablo an d’Inés sangen zesummen."
+      ],
+      [
+       "El niño tiene siete u ocho años.",
+       "De Jong ass siwen oder aacht Joer al."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Viru *hie-* bleift *y*, well esou e Wuert mam Laut j ufänkt: *agua y hielo* — Waasser an Äis."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ech hu keng Zäit, dofir spillen ech net.",
+       "No tengo tiempo, por eso no juego."
+      ],
+      [
+       "Well ech midd sinn, bleiwen ech doheem. (mat *como*)",
+       "Como estoy cansado, me quedo en casa."
+      ],
+      [
+       "Obwuel d’Zopp gutt schmaacht, ësst d’Kand se net.",
+       "Aunque la sopa está buena, el niño no la come."
+      ],
+      [
+       "Ech drénke weder Téi nach Kaffi.",
+       "No bebo ni té ni café."
+      ],
+      [
+       "Dat ass keen Hond, mee e Wollef.",
+       "No es un perro, sino un lobo."
+      ],
+      [
+       "D’Ana léiert vill, de Luis dogéint ass faul.",
+       "Ana estudia mucho; Luis, en cambio, es perezoso."
+      ],
+      [
+       "D’María an d’Isabel schaffen am Gaart.",
+       "María e Isabel trabajan en el jardín."
+      ],
+      [
+       "D’Haus ass net grouss, awer et ass hell.",
+       "La casa no es grande, pero es luminosa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 21"
+}
