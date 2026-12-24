@@ -479,7 +479,7 @@
    },
    {
     "es": "Su sino era viajar siempre solo.",
-    "lv": "Lagnaden hans var alltid å reise åleine."
+    "lv": "Lagnaden hans var å alltid reise åleine."
    },
    {
     "es": "No quiero té, sino café.",
@@ -2782,7 +2782,7 @@
    }
   ],
   "tip": [
-   "Med móvil, ordenador eller cine er det ein skjerm, med lámpara ein lampeskjerm.",
+   "Med móvil eller ordenador er det ein skjerm, med cine eit lerret, med lámpara ein lampeskjerm.",
    "Eit skjermbilete er la captura de pantalla, ein peikeskjerm er la pantalla táctil."
   ],
   "important": [
@@ -2929,6 +2929,7 @@
      ],
      "purple": [
       "skjerm",
+      "lerret",
       "lampeskjerm"
      ]
     },
