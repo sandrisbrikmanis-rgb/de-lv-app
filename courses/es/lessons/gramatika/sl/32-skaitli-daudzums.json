@@ -1,0 +1,534 @@
+{
+ "id": "pageNumbers",
+ "title": "Števila in količina",
+ "subtitle": "treinta y uno, doscientas, la mitad",
+ "intro": "Števila od 1 do 10 že poznaš. Tukaj so večja števila, računanje, deli celote in to, kako povedati „liter mleka“ in „več kot sto“.",
+ "sections": [
+  {
+   "title": "Kratek pregled",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo treinta y dos libros.",
+       "Imam dvaintrideset knjig."
+      ],
+      [
+       "Dos más dos son cuatro.",
+       "Dva plus dva je štiri."
+      ],
+      [
+       "Compro un litro de leche.",
+       "Kupim liter mleka."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "costar (cuesta, cuestan)",
+       "stati (o ceni)"
+      ],
+      [
+       "el euro",
+       "evro"
+      ],
+      [
+       "la página",
+       "stran (v knjigi)"
+      ],
+      [
+       "la persona",
+       "oseba, človek"
+      ],
+      [
+       "el pueblo",
+       "vas"
+      ],
+      [
+       "el litro",
+       "liter"
+      ],
+      [
+       "el kilo",
+       "kilogram"
+      ],
+      [
+       "la harina",
+       "moka"
+      ],
+      [
+       "la patata",
+       "krompir"
+      ],
+      [
+       "entender (entiendo)",
+       "razumeti"
+      ],
+      [
+       "dormir (duermo)",
+       "spati"
+      ],
+      [
+       "comprar",
+       "kupiti, kupovati"
+      ],
+      [
+       "necesitar",
+       "potrebovati"
+      ],
+      [
+       "beber",
+       "piti"
+      ],
+      [
+       "estudiar",
+       "učiti se"
+      ],
+      [
+       "caro, cara",
+       "drag, draga"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Od 11 do 100",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "once",
+       "11"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "trece",
+       "13"
+      ],
+      [
+       "catorce",
+       "14"
+      ],
+      [
+       "quince",
+       "15"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "diecisiete",
+       "17"
+      ],
+      [
+       "dieciocho",
+       "18"
+      ],
+      [
+       "diecinueve",
+       "19"
+      ],
+      [
+       "veinte",
+       "20"
+      ],
+      [
+       "veintiuno",
+       "21"
+      ],
+      [
+       "veintidós",
+       "22"
+      ],
+      [
+       "treinta",
+       "30"
+      ],
+      [
+       "treinta y uno",
+       "31"
+      ],
+      [
+       "treinta y dos",
+       "32"
+      ],
+      [
+       "cuarenta",
+       "40"
+      ],
+      [
+       "cincuenta",
+       "50"
+      ],
+      [
+       "sesenta",
+       "60"
+      ],
+      [
+       "setenta",
+       "70"
+      ],
+      [
+       "ochenta",
+       "80"
+      ],
+      [
+       "noventa",
+       "90"
+      ],
+      [
+       "cien",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Do 29 število pišemo z eno besedo: *veinticuatro* (24). Od 31 do 99 med desetice in enice postavimo *y*: *cuarenta y cinco* (45). Naglasno znamenje imajo besede *dieciséis, veintidós, veintitrés, veintiséis* in tudi oblika *veintiún*."
+    },
+    {
+     "t": "text",
+     "s": "Če se število konča z enico, pred samostalnikom moškega spola rečemo *veintiún*, *treinta y un*, pred samostalnikom ženskega spola pa *veintiuna*, *treinta y una*. Samostalnik je v množini."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi padre tiene cuarenta y un años.",
+       "Moj oče je star enainštirideset let."
+      ],
+      [
+       "En la escuela hay veintiuna mesas.",
+       "V šoli je enaindvajset miz."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cien*, *ciento*, *doscientos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Natanko sto je *cien*; tako rečemo tudi pred besedo *mil*: *cien mil*. Od 101 do 199 rečemo *ciento*, za njim pa ni *y*: *ciento uno* (101), *ciento veinte* (120)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doscientos, doscientas",
+       "200"
+      ],
+      [
+       "trescientos, trescientas",
+       "300"
+      ],
+      [
+       "cuatrocientos, cuatrocientas",
+       "400"
+      ],
+      [
+       "quinientos, quinientas",
+       "500",
+       "posebna oblika"
+      ],
+      [
+       "seiscientos, seiscientas",
+       "600"
+      ],
+      [
+       "setecientos, setecientas",
+       "700",
+       "*sete-*, ne *siete-*"
+      ],
+      [
+       "ochocientos, ochocientas",
+       "800"
+      ],
+      [
+       "novecientos, novecientas",
+       "900",
+       "*nove-*, ne *nueve-*"
+      ],
+      [
+       "mil",
+       "1000"
+      ],
+      [
+       "dos mil",
+       "2000"
+      ],
+      [
+       "un millón",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Stotice od 200 do 900 se ujemajo s samostalnikom: *doscientos libros*, *doscientas casas*. *cien* in *mil* se po spolu ne spreminjata. Tisoč je preprosto *mil*, brez *un*. Če je samostalnik takoj za besedo *millón*, pred njim stoji *de*: *un millón de euros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El coche cuesta cien mil euros.",
+       "Avto stane sto tisoč evrov."
+      ],
+      [
+       "El libro tiene ciento veinte páginas.",
+       "Knjiga ima sto dvajset strani."
+      ],
+      [
+       "En el pueblo hay doscientas casas.",
+       "V vasi je dvesto hiš."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Letnico preberemo kot navadno število: 2026 je *dos mil veintiséis*, 1985 pa *mil novecientos ochenta y cinco*."
+    }
+   ]
+  },
+  {
+   "title": "Računanje",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*más*",
+       "plus"
+      ],
+      [
+       "*menos*",
+       "minus"
+      ],
+      [
+       "*por*",
+       "krat"
+      ],
+      [
+       "*entre*",
+       "deljeno s, z"
+      ],
+      [
+       "*son*",
+       "je (rezultat)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Diez menos tres son siete.",
+       "Deset minus tri je sedem."
+      ],
+      [
+       "Tres por cinco son quince.",
+       "Trikrat pet je petnajst."
+      ],
+      [
+       "Veinte entre cuatro son cinco.",
+       "Dvajset deljeno s štiri je pet."
+      ],
+      [
+       "¿Cuánto es siete más ocho?",
+       "Koliko je sedem plus osem?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Če je rezultat ena, rečemo *es*: *Tres menos dos es uno.*"
+    }
+   ]
+  },
+  {
+   "title": "Polovica, četrtina, liter mleka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la mitad de*",
+       "polovica (česa)"
+      ],
+      [
+       "*un tercio de*",
+       "tretjina (česa)"
+      ],
+      [
+       "*un cuarto de*",
+       "četrt, četrtina",
+       "pogosto z mersko enoto: *un cuarto de kilo*"
+      ],
+      [
+       "*una cuarta parte de*",
+       "četrtina",
+       "pogosto o skupini ali večji količini"
+      ],
+      [
+       "*medio, media*",
+       "pol",
+       "brez *un*: *medio litro*, *media hora*"
+      ],
+      [
+       "*… y medio, … y media*",
+       "in pol",
+       "*un kilo y medio* — kilogram in pol, *dos horas y media* — dve uri in pol"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Za litrom, kilogramom ali kozarcem stoji *de*, za njim pa člena običajno ni: *un litro de leche*, *un vaso de agua*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La mitad de los alumnos tienen hermanos.",
+       "Polovica učencev ima brate ali sestre."
+      ],
+      [
+       "Una cuarta parte de los alumnos son niñas.",
+       "Četrtina učencev so deklice."
+      ],
+      [
+       "Necesito medio kilo de harina.",
+       "Potrebujem pol kilograma moke."
+      ],
+      [
+       "El abuelo bebe un vaso de agua.",
+       "Dedek pije kozarec vode."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Za zvezama *la mitad de los alumnos* in *una cuarta parte de los alumnos* je glagol pogosto v množini, pravilna pa je tudi ednina: *La mitad de los alumnos tiene hermanos.*"
+    }
+   ]
+  },
+  {
+   "title": "Več kot sto; čim … tem …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pred številom je „več kot“ *más de*, „manj kot“ pa *menos de*. Pri primerjanju ljudi ali stvari ostane *que* (12. lekcija): *más alto que yo*. „Približno“ je *unos* ali *unas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuesta más de cien euros.",
+       "To stane več kot sto evrov."
+      ],
+      [
+       "Aquí trabajan menos de diez personas.",
+       "Tukaj dela manj kot deset ljudi."
+      ],
+      [
+       "La profesora tiene unos treinta años.",
+       "Učiteljica je stara približno trideset let."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Čim …, tem …“ je *cuanto más…, más…* ali *cuanto más…, menos…*. Pred samostalnikom se *cuanto* z njim ujema: *cuantos más libros*, *cuantas más casas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuanto más estudio, más entiendo.",
+       "Čim več se učim, tem več razumem."
+      ],
+      [
+       "Cuanto más trabaja Luis, menos duerme.",
+       "Čim več Luis dela, tem manj spi."
+      ],
+      [
+       "Cuanto más grande es la casa, más cara es.",
+       "Čim večja je hiša, tem dražja je."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pomembno",
+   "b": [
+    {
+     "t": "text",
+     "s": "Slovensko število od 21 do 99 (razen polnih desetic) začnemo z enicami („petinštirideset“), špansko pa z deseticami: *cuarenta y cinco*. Pazi, da števk ne zamenjaš."
+    },
+    {
+     "t": "text",
+     "s": "*cuarto* pomeni „četrti“ in tudi „četrt, četrtina“: *el cuarto día* — četrti dan, *un cuarto de kilo* — četrt kilograma."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Moja mati je stara petdeset let.",
+       "Mi madre tiene cincuenta años."
+      ],
+      [
+       "Knjiga stane petnajst evrov.",
+       "El libro cuesta quince euros."
+      ],
+      [
+       "V šoli je petsto oken.",
+       "En la escuela hay quinientas ventanas."
+      ],
+      [
+       "Deset minus štiri je šest.",
+       "Diez menos cuatro son seis."
+      ],
+      [
+       "Kupim kilogram krompirja.",
+       "Compro un kilo de patatas."
+      ],
+      [
+       "Jem polovico tega jabolka. (z izrazom *la mitad*)",
+       "Como la mitad de esta manzana."
+      ],
+      [
+       "Imam več kot dvajset zvezkov.",
+       "Tengo más de veinte cuadernos."
+      ],
+      [
+       "Čim več berem, tem več razumem.",
+       "Cuanto más leo, más entiendo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po 20. lekciji"
+}

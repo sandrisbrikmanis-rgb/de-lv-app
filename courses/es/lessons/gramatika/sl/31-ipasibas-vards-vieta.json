@@ -1,0 +1,347 @@
+{
+ "id": "pageAdjectivePlace",
+ "title": "Oblika in mesto pridevnika",
+ "subtitle": "un buen libro, un viejo amigo",
+ "intro": "V španščini pridevnik običajno stoji za samostalnikom. Nekatere besede se pred samostalnikom skrajšajo, pri nekaterih pa je od mesta odvisen pomen.",
+ "sections": [
+  {
+   "title": "Kratek pregled",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo un coche rojo.",
+       "Imam rdeč avto."
+      ],
+      [
+       "Pablo es un buen amigo.",
+       "Pablo je dober prijatelj."
+      ],
+      [
+       "Pablo es un viejo amigo.",
+       "Pablo je dolgoletni prijatelj."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguno, alguna",
+       "kakšen, kakšna; neki, neka"
+      ],
+      [
+       "cualquiera",
+       "kateri koli, katera koli"
+      ],
+      [
+       "nuevo, nueva",
+       "nov, nova"
+      ],
+      [
+       "viejo, vieja",
+       "star, stara"
+      ],
+      [
+       "solo, sola",
+       "sam, sama"
+      ],
+      [
+       "comprar",
+       "kupiti, kupovati"
+      ],
+      [
+       "pobre",
+       "reven; ubog"
+      ],
+      [
+       "el dinero",
+       "denar"
+      ],
+      [
+       "el pintor",
+       "slikar"
+      ],
+      [
+       "la camisa",
+       "srajca"
+      ],
+      [
+       "la idea",
+       "ideja, zamisel"
+      ],
+      [
+       "el mes",
+       "mesec"
+      ],
+      [
+       "enero",
+       "januar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kratka oblika: *buen*, *algún*, *gran*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Te besede izgubijo *-o* tik pred samostalnikom moškega spola v ednini. *ningún*, *primer* in *tercer* že poznaš."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*bueno → un buen día*",
+       "dober dan",
+       "toda *una buena idea*"
+      ],
+      [
+       "*malo → un mal día*",
+       "slab dan",
+       "toda *una mala idea*"
+      ],
+      [
+       "*alguno → algún libro*",
+       "kakšna knjiga",
+       "toda *alguna casa*"
+      ],
+      [
+       "*ninguno → ningún libro*",
+       "nobena knjiga",
+       "toda *ninguna casa*"
+      ],
+      [
+       "*primero → el primer día*",
+       "prvi dan",
+       "toda *la primera casa*"
+      ],
+      [
+       "*tercero → el tercer día*",
+       "tretji dan",
+       "toda *la tercera casa*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dve besedi sta krajši pred samostalniki obeh spolov v ednini:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*grande → un gran pintor, una gran idea*",
+       "izjemen slikar, odlična ideja"
+      ],
+      [
+       "*cualquiera → cualquier día, cualquier casa*",
+       "kateri koli dan, katera koli hiša"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy es un mal día.",
+       "Danes je slab dan."
+      ],
+      [
+       "¿Hay algún libro en la mesa?",
+       "Ali je na mizi kakšna knjiga?"
+      ],
+      [
+       "Enero es el primer mes del año.",
+       "Januar je prvi mesec v letu."
+      ],
+      [
+       "Puedes venir cualquier día.",
+       "Prideš lahko kateri koli dan."
+      ],
+      [
+       "¿Qué lápiz quieres? — Cualquiera.",
+       "Kateri svinčnik hočeš? — Kateri koli."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V zadnjem odgovoru ni samostalnika, zato je oblika polna: *cualquiera*. Polna je tudi v množini: *buenos amigos*, *grandes ideas*."
+    }
+   ]
+  },
+  {
+   "title": "Običajno mesto — za samostalnikom",
+   "b": [
+    {
+     "t": "text",
+     "s": "Za samostalnik običajno postavimo pridevnike, ki povejo barvo, obliko ali velikost. *bueno* in *malo* pogosto stojita tudi spredaj."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis compra una camisa blanca.",
+       "Luis kupi belo srajco."
+      ],
+      [
+       "María tiene una mochila pequeña.",
+       "María ima majhno torbo."
+      ],
+      [
+       "Es una buena idea.",
+       "To je dobra ideja."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mesto lahko spremeni pomen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*un viejo amigo*",
+       "dolgoletni prijatelj",
+       "prijateljstvo traja že dolgo"
+      ],
+      [
+       "*un amigo viejo*",
+       "star prijatelj",
+       "ima veliko let"
+      ],
+      [
+       "*un pobre hombre*",
+       "ubogi moški",
+       "smili se nam"
+      ],
+      [
+       "*un hombre pobre*",
+       "reven moški",
+       "nima denarja"
+      ],
+      [
+       "*un gran hombre*",
+       "izjemen človek",
+       "po svojih dejanjih"
+      ],
+      [
+       "*un hombre grande*",
+       "velik moški",
+       "po postavi"
+      ],
+      [
+       "*mi nuevo coche*",
+       "moj novi avto",
+       "drug kot prej, lahko je rabljen"
+      ],
+      [
+       "*un coche nuevo*",
+       "nov avto",
+       "običajno: čisto nov, nerabljen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana es una vieja amiga de mi madre.",
+       "Ana je dolgoletna prijateljica moje matere."
+      ],
+      [
+       "El abuelo tiene un amigo muy viejo.",
+       "Dedek ima zelo starega prijatelja. (prijatelj ima veliko let)"
+      ],
+      [
+       "El pobre hombre está enfermo.",
+       "Ubogi moški je bolan."
+      ],
+      [
+       "Es un hombre pobre, no tiene dinero.",
+       "Reven človek je, nima denarja."
+      ],
+      [
+       "Goya es un gran pintor.",
+       "Goya je izjemen slikar."
+      ],
+      [
+       "Mario es un hombre grande.",
+       "Mario je velik moški. (po postavi)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "To ni strogo pravilo: včasih pomen pokaže šele preostanek povedi. *una gran ciudad* je na primer lahko odlično ali pa veliko mesto."
+    }
+   ]
+  },
+  {
+   "title": "Pomembno",
+   "b": [
+    {
+     "t": "text",
+     "s": "V slovenščini rečemo „rdeča cvetlica“, v španščini pa *una flor roja*, ne *una roja flor*."
+    },
+    {
+     "t": "text",
+     "s": "Kratko obliko uporabljamo samo pred samostalnikom: *un buen libro*, toda *El libro es bueno.* — Knjiga je dobra."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Imam črnega psa.",
+       "Tengo un perro negro."
+      ],
+      [
+       "Danes je dober dan. (pridevnik pred samostalnikom)",
+       "Hoy es un buen día."
+      ],
+      [
+       "Ali imaš kakšen svinčnik? (s kratko obliko besede *alguno*)",
+       "¿Tienes algún lápiz?"
+      ],
+      [
+       "Vzameš lahko katero koli knjigo. (z glagolom *coger*)",
+       "Puedes coger cualquier libro."
+      ],
+      [
+       "Danes je tretji dan.",
+       "Hoy es el tercer día."
+      ],
+      [
+       "Luis in Pablo sta dolgoletna prijatelja. (s pridevnikom *viejo*)",
+       "Luis y Pablo son viejos amigos."
+      ],
+      [
+       "Madrid je veliko mesto. (pridevnik za samostalnikom)",
+       "Madrid es una ciudad grande."
+      ],
+      [
+       "Uboga ženska je sama. (smili se nam)",
+       "La pobre mujer está sola."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po 20. lekciji"
+}

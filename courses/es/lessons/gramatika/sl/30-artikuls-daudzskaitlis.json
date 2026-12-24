@@ -1,0 +1,409 @@
+{
+ "id": "pageArticlePlural",
+ "title": "Člen in množina",
+ "subtitle": "el lunes, en casa, las gafas",
+ "intro": "Osnove o členu že poznaš. Tukaj so primeri, v katerih člen spremeni pomen ali ni potreben, in besede z nenavadno množino.",
+ "sections": [
+  {
+   "title": "Kratek pregled",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes tengo un examen.",
+       "V ponedeljek imam izpit."
+      ],
+      [
+       "Los lunes trabajo en casa.",
+       "Ob ponedeljkih delam doma."
+      ],
+      [
+       "Tenemos dos paraguas.",
+       "Imamo dva dežnika."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el lunes",
+       "ponedeljek, v ponedeljek"
+      ],
+      [
+       "el martes",
+       "torek, v torek"
+      ],
+      [
+       "el viernes",
+       "petek, v petek"
+      ],
+      [
+       "el sábado",
+       "sobota, v soboto"
+      ],
+      [
+       "el domingo",
+       "nedelja, v nedeljo"
+      ],
+      [
+       "el fin de semana",
+       "konec tedna"
+      ],
+      [
+       "el paraguas",
+       "dežnik"
+      ],
+      [
+       "el cumpleaños",
+       "rojstni dan"
+      ],
+      [
+       "las gafas",
+       "očala"
+      ],
+      [
+       "los pantalones",
+       "hlače"
+      ],
+      [
+       "las tijeras",
+       "škarje"
+      ],
+      [
+       "los deberes",
+       "domača naloga, domače naloge"
+      ],
+      [
+       "las vacaciones",
+       "počitnice, dopust"
+      ],
+      [
+       "la gente",
+       "ljudje"
+      ],
+      [
+       "el autobús",
+       "avtobus"
+      ],
+      [
+       "necesitar",
+       "potrebovati"
+      ],
+      [
+       "esperar",
+       "čakati"
+      ],
+      [
+       "los abuelos",
+       "stari starši"
+      ],
+      [
+       "mi, mis",
+       "moj, moja; moji, moje"
+      ],
+      [
+       "nuevo, nueva",
+       "nov, nova"
+      ],
+      [
+       "caro, cara",
+       "drag, draga"
+      ],
+      [
+       "el miércoles",
+       "sreda, v sredo"
+      ],
+      [
+       "el jueves",
+       "četrtek, v četrtek"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*el lunes* in *los lunes*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lunes*",
+       "v ponedeljek",
+       "en določen ponedeljek"
+      ],
+      [
+       "*los lunes*",
+       "ob ponedeljkih",
+       "vsak ponedeljek"
+      ],
+      [
+       "*el sábado — los sábados*",
+       "v soboto — ob sobotah"
+      ],
+      [
+       "*el fin de semana — los fines de semana*",
+       "ob koncu tedna — ob koncih tedna"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El domingo vamos al lago.",
+       "V nedeljo gremo k jezeru."
+      ],
+      [
+       "Los domingos comemos con los abuelos.",
+       "Ob nedeljah jemo s starimi starši."
+      ],
+      [
+       "Hoy es martes.",
+       "Danes je torek."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Predloga *en* tu ne uporabljamo. Če povemo, kateri dan je danes, člena ni: *Hoy es martes.*"
+    }
+   ]
+  },
+  {
+   "title": "Kdaj člena ni",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kadar *casa* pomeni „dom, kjer živimo“, za predlogi *en*, *a* in *de* člena običajno ni: *en casa* — doma, *a casa* — domov, *de casa* — od doma."
+    },
+    {
+     "t": "text",
+     "s": "Poklic za glagolom *ser* običajno povemo brez člena. Če povemo tudi, kakšen je ta človek, uporabimo *un* ali *una*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños están en casa.",
+       "Otroci so doma."
+      ],
+      [
+       "Soy profesor.",
+       "Učitelj sem. (ženska reče *profesora*)"
+      ],
+      [
+       "Mi hermana es médica.",
+       "Moja sestra je zdravnica."
+      ],
+      [
+       "Luis es un profesor muy bueno.",
+       "Luis je zelo dober učitelj."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kdaj je člen potreben: kadar govorimo na splošno",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kadar govorimo o čem na splošno — o vsej kavi, o vseh psih —, uporabimo *el, la, los, las*. Tako je tudi za zvezo *me gusta*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me gusta el café.",
+       "Kava mi tekne."
+      ],
+      [
+       "El café es caro.",
+       "Kava je draga."
+      ],
+      [
+       "A los gatos les gusta la leche.",
+       "Mačkam tekne mleko."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Če mislimo na nedoločeno količino, člena običajno ni: *Bebo café.* — Pijem kavo."
+    }
+   ]
+  },
+  {
+   "title": "V množini se ne spremeni",
+   "b": [
+    {
+     "t": "text",
+     "s": "Če se beseda konča na *-s* in zadnji zlog ni naglašen, sta ednina in množina običajno enaki. Število pokaže člen."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el paraguas — los paraguas*",
+       "dežnik — dežniki"
+      ],
+      [
+       "*el cumpleaños — los cumpleaños*",
+       "rojstni dan — rojstni dnevi"
+      ],
+      [
+       "*el viernes — los viernes*",
+       "petek — petki"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Enako je pri besedah *lunes, martes, miércoles* in *jueves*. Toda: *el sábado — los sábados*, *el domingo — los domingos*."
+    },
+    {
+     "t": "text",
+     "s": "Če je zadnji zlog naglašen, dodamo *-es*: *el autobús — los autobuses*, *el mes — los meses* (mesec — meseci)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El paraguas es negro.",
+       "Dežnik je črn."
+      ],
+      [
+       "Los paraguas están en el armario.",
+       "Dežniki so v omari."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Običajno v množini",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*las gafas*",
+       "očala"
+      ],
+      [
+       "*los pantalones*",
+       "hlače",
+       "slišal boš tudi *el pantalón*"
+      ],
+      [
+       "*las tijeras*",
+       "škarje"
+      ],
+      [
+       "*los deberes*",
+       "domača naloga, domače naloge"
+      ],
+      [
+       "*las vacaciones*",
+       "počitnice, dopust"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito unas tijeras.",
+       "Potrebujem škarje."
+      ],
+      [
+       "Estos pantalones son nuevos.",
+       "Te hlače so nove."
+      ],
+      [
+       "Hoy no tengo deberes.",
+       "Danes nimam domače naloge."
+      ],
+      [
+       "Las vacaciones son en verano.",
+       "Počitnice so poleti."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kot v slovenščini so tudi v španščini očala, hlače in škarje običajno v množini. Ena očala so *unas gafas*, dvoje očal pa je običajno *dos pares de gafas* (dva para)."
+    }
+   ]
+  },
+  {
+   "title": "Pomembno",
+   "b": [
+    {
+     "t": "text",
+     "s": "*la gente* pomeni „ljudje“, vendar je v španščini to ednina. Tudi glagol je v ednini."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La gente canta en la calle.",
+       "Ljudje pojejo na ulici."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "V torek grem k zdravniku.",
+       "El martes voy al médico."
+      ],
+      [
+       "Ob sobotah gremo v gozd.",
+       "Los sábados vamos al bosque."
+      ],
+      [
+       "Danes je petek.",
+       "Hoy es viernes."
+      ],
+      [
+       "Moj dedek je vrtnar.",
+       "Mi abuelo es jardinero."
+      ],
+      [
+       "Mleko mi tekne.",
+       "Me gusta la leche."
+      ],
+      [
+       "Kje so moja očala?",
+       "¿Dónde están mis gafas?"
+      ],
+      [
+       "Ti dežniki so novi.",
+       "Estos paraguas son nuevos."
+      ],
+      [
+       "Ljudje čakajo avtobus. (z besedo *la gente*)",
+       "La gente espera el autobús."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po 20. lekciji"
+}
