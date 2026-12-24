@@ -1,0 +1,483 @@
+{
+ "id": "pageWishMore",
+ "title": "Нормално е што… / не е потребно да…",
+ "subtitle": "es normal que, no hace falta que, sin que",
+ "intro": "Конјунктивот (*venga*, *esté*) веќе го знаеш. Тука има уште неколку чести случаи кога е потребен: оценка, потреба, дозвола и услов.",
+ "sections": [
+  {
+   "title": "Краток преглед",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es normal que estés cansado.",
+       "Нормално е што си уморен."
+      ],
+      [
+       "No hace falta que vengas.",
+       "Не е потребно да дојдеш."
+      ],
+      [
+       "Deja que los niños jueguen.",
+       "Пушти ги децата да си играат."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Секаде има два дела со *que*, а во секој има друг вршител. Ако вршителот не се именува, доволна е основната форма: *Es normal estar cansado.* — Нормално е човек да биде уморен."
+    }
+   ]
+  },
+  {
+   "title": "Зборови",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "llorar",
+       "плаче"
+      ],
+      [
+       "terminar",
+       "завршува"
+      ],
+      [
+       "dormir",
+       "спие"
+      ],
+      [
+       "cansado, cansada",
+       "уморен, уморна"
+      ],
+      [
+       "raro",
+       "чудно, чуден"
+      ],
+      [
+       "lógico",
+       "логично, логичен"
+      ],
+      [
+       "necesario",
+       "неопходно, неопходен"
+      ],
+      [
+       "hace falta",
+       "треба, потребно е"
+      ],
+      [
+       "dejar",
+       "пушта, дозволува (и: става, остава)"
+      ],
+      [
+       "permitir",
+       "дозволува"
+      ],
+      [
+       "prohibir → *prohíbo*, *prohíbe*",
+       "забранува"
+      ],
+      [
+       "sorprender",
+       "изненадува"
+      ],
+      [
+       "preocupar",
+       "загрижува"
+      ],
+      [
+       "contestar",
+       "одговара"
+      ],
+      [
+       "cuidar",
+       "чува, се грижи за"
+      ],
+      [
+       "el móvil",
+       "мобилен телефон"
+      ],
+      [
+       "la reunión",
+       "состанок"
+      ],
+      [
+       "la verdad",
+       "вистина"
+      ],
+      [
+       "fumar",
+       "пуши"
+      ],
+      [
+       "alguien",
+       "некој"
+      ],
+      [
+       "temprano",
+       "рано"
+      ],
+      [
+       "llover → *llueva*",
+       "врне"
+      ],
+      [
+       "su",
+       "негов, нејзин, нивен; свој"
+      ],
+      [
+       "seguro",
+       "сигурно (и: сигурен)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Оценка: *es normal que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "По *es* + придавка + *que*, кога нешто се оценува, се употребува конјунктив. Така е и кога тоа навистина се случува. На македонски тогаш често стои „што“: „чудно е што“."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*es normal que*",
+       "нормално е што"
+      ],
+      [
+       "*es raro que*",
+       "чудно е што"
+      ],
+      [
+       "*es lógico que*",
+       "логично е што"
+      ],
+      [
+       "*es probable que*",
+       "веројатно е дека; веројатно"
+      ],
+      [
+       "*es una pena que*",
+       "штета е што"
+      ],
+      [
+       "*qué bien que*",
+       "колку е добро што"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es raro que Ana no conteste.",
+       "Чудно е што Ана не одговара."
+      ],
+      [
+       "Es probable que llueva mañana.",
+       "Веројатно е дека утре ќе врне."
+      ],
+      [
+       "¡Qué bien que estés aquí!",
+       "Колку е добро што си тука!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ако велиш дека нешто е вистина или е јасно, останува обичната форма: *es verdad que*, *está claro que*, *seguro que*: *Seguro que Ana viene.* — Ана сигурно ќе дојде."
+    }
+   ]
+  },
+  {
+   "title": "Потреба: *hace falta que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace falta que*",
+       "треба да, потребно е да"
+      ],
+      [
+       "*no hace falta que*",
+       "не е потребно да"
+      ],
+      [
+       "*es necesario que*",
+       "неопходно е да"
+      ],
+      [
+       "*conviene que*",
+       "препорачливо е да"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace falta que alguien compre pan.",
+       "Треба некој да купи леб."
+      ],
+      [
+       "Hace falta comprar leche.",
+       "Треба да се купи млеко."
+      ],
+      [
+       "Conviene que llegues temprano.",
+       "Препорачливо е да пристигнеш рано."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Дозволува и забранува",
+   "b": [
+    {
+     "t": "text",
+     "s": "Почесто се употребува пократкиот начин: *me, te, le* … + *dejar, permitir, prohibir* + основна форма, без предлог. Со *dejar* се вели и *lo, la*: *La dejo salir.* — Ја пуштам да излезе. Може и со *que* и конјунктив."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi madre no me deja salir.",
+       "Мајка ми не ме пушта да излезам."
+      ],
+      [
+       "Mi madre no deja que los niños salgan.",
+       "Мајка ми не ги пушта децата да излезат."
+      ],
+      [
+       "El médico me prohíbe fumar.",
+       "Лекарот ми забранува да пушам."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Забрането е“ се вели со *estar*: *Está prohibido fumar.* — Забрането е да се пуши. На натписите често стои само *Prohibido fumar*."
+    }
+   ]
+  },
+  {
+   "title": "Чувства: *me sorprende que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Овие изрази се градат исто како *me gusta que*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me sorprende que*",
+       "ме изненадува што"
+      ],
+      [
+       "*me preocupa que*",
+       "ме загрижува што"
+      ],
+      [
+       "*me molesta que*",
+       "ми пречи што"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me sorprende que Luis cante tan bien.",
+       "Ме изненадува што Луис пее толку добро."
+      ],
+      [
+       "Me preocupa que el niño no coma.",
+       "Ме загрижува што детето не јаде."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sin que*, *siempre que*, *en caso de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "По *sin que*, *en caso de que* и *siempre que* (под услов да) се употребува конјунктив. По *después de que* се употребува ако тоа допрва ќе се случи, исто како по *cuando*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sin que*",
+       "без да"
+      ],
+      [
+       "*siempre que*",
+       "под услов да"
+      ],
+      [
+       "*en caso de que*",
+       "во случај да"
+      ],
+      [
+       "*después de que*",
+       "откако"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana sale sin que su madre la vea.",
+       "Ана излегува без мајка ѝ да ја види."
+      ],
+      [
+       "Te doy mi móvil siempre que lo cuides.",
+       "Ќе ти го дадам мојот телефон под услов да го чуваш."
+      ],
+      [
+       "En caso de que llueva, nos quedamos en casa.",
+       "Во случај да врне, ќе останеме дома."
+      ],
+      [
+       "Te llamo después de que termine la reunión.",
+       "Ќе ти се јавам откако ќе заврши состанокот."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*siempre que* со обичната форма значи „секогаш кога“: *Siempre que voy a Madrid, veo a Ana.* — Секогаш кога одам во Мадрид, се гледам со Ана."
+    }
+   ]
+  },
+  {
+   "title": "*durmamos*, *pidamos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Кај глаголите на *-ir* на кои во сегашно време им се менува самогласката, во конјунктивот промена има во сите лица. Во формите за *nosotros* и *vosotros* стои *i* или *u*. Исклучок е *venir*: *vengamos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*dormir*",
+      "*pedir*",
+      "*sentir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "tú",
+       "duermas",
+       "pidas",
+       "sientas"
+      ],
+      [
+       "él / ella",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "nosotros",
+       "durmamos",
+       "pidamos",
+       "sintamos"
+      ],
+      [
+       "vosotros",
+       "durmáis",
+       "pidáis",
+       "sintáis"
+      ],
+      [
+       "ellos / ellas",
+       "duerman",
+       "pidan",
+       "sientan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá quiere que durmamos.",
+       "Мама сака да спиеме."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Внимавај",
+   "b": [
+    {
+     "t": "text",
+     "s": "По *si* (ако) останува обичното сегашно време, а по *en caso de que* и *siempre que* (под услов да) е потребен конјунктив: *si llueve*, но *en caso de que llueva*."
+    }
+   ]
+  },
+  {
+   "title": "Преведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Чудно е што Пабло не е дома.",
+       "Es raro que Pablo no esté en casa."
+      ],
+      [
+       "Не е потребно да работиш. (со *hacer falta*)",
+       "No hace falta que trabajes."
+      ],
+      [
+       "Нормално е што детето плаче.",
+       "Es normal que el niño llore."
+      ],
+      [
+       "Татко ми не ме пушта да пеам. (со *dejar*)",
+       "Mi padre no me deja cantar."
+      ],
+      [
+       "Колку е добро што можете да дојдете! (на пријатели)",
+       "¡Qué bien que podáis venir!"
+      ],
+      [
+       "Ме загрижува што дедото е болен.",
+       "Me preocupa que el abuelo esté enfermo."
+      ],
+      [
+       "Момчето излегува без учителот да го види.",
+       "El niño sale sin que el profesor lo vea."
+      ],
+      [
+       "Ана сигурно е дома. (со *seguro*)",
+       "Seguro que Ana está en casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Се препорачува по страницата „Сомнеж, желба, чувства, «дури и ако»“"
+}
