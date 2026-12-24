@@ -1,0 +1,12 @@
+# Vācu valoda (de)
+- 1. rinda sākas ar „Hauptgedanke:“; uzruna „du“; pēdiņas „…“, iekšējās ‚…‘; jaunā pareizrakstība (dass, muss, ß pēc gara patskaņa); domuzīme „ — “.
+- Virsrakstā lietvārdi bez artikula, darbības vārdi nenoteiksmē, īpašības vārdi pamatformā, viss ar lielo sākumburtu.
+- **Stāvi:** vācieši skaita kā briti: ground floor = Erdgeschoss, GB first floor = erster Stock, GB second floor = zweiter Stock. LV skaitlis ir par vienu lielāks, to NEpārnes. ASV first floor = Erdgeschoss, ASV second floor = erster Stock.
+- *you* → du/ihr; svešam cilvēkam, klientam, viesim → Sie.
+- Pagātne: ikdienas teikumos dabiski Perfekt („Ich habe … gekauft“); ar sein/haben/modālajiem un stāstījumā Präteritum. Laiks pēc angļu teikuma.
+- Violets saliktiem darbības vārdiem: „_ruft_ … _an_“ (abas daļas atsevišķi); „hat … _geheilt_“ (palīgvārds nav violets).
+- Termini: Substantiv, Verb, Adjektiv, Adverb, Präposition, Artikel, Einzahl, Mehrzahl, zählbar/nicht zählbar, Vergangenheit, Partizip; „sarunvalodā“ = „umgangssprachlich“, „in der Umgangssprache“; „britu/amerikāņu angļu valodā“ = „im britischen/amerikanischen Englisch“; GB/ASV = GB/USA.
+- Vācu valodā IR artikuls un dzimtes; LV piezīmes „latviski artikula nav“ nepārnes. Komats pirms *that*: vāciski pirms „dass“ IR komats, angliski nav.
+- Vārdi, kas paši vāciski ir daudznozīmīgi (Bank, Schloss, Karte, Decke, Zug, Blatt, Birne, Stock, Schlange, Ball, Hahn), prasa precizējumu iekavās, ja abas kartītes nozīmes sauc vienādi.
+- Viltus draugi, ko vērts pieminēt „I“ rindā, ja LV slazds vāciski neder: become/bekommen, gift/Gift, actual(ly)/aktuell, eventually/eventuell, sensible/sensibel, brave/brav, chef/Chef, also/also, who/wer–where/wo, stool/Stuhl, wall/Wall, map/Mappe, mist/Mist, fabric/Fabrik, spend/spenden, note/Note, handy/Handy, will/will, become, meaning/Meinung, rent/Rente, warehouse/Warenhaus, undertaker/Unternehmer, novel/Novelle, roman/Roman, decent/dezent.
+- Izrunu raksti tā, lai to pareizi izlasa vācietis (LV „ei” = vācu „ej/äi”, „au” = au, „š” = sch, „č” = tsch, „dž” = dsch, „v” = w, „z” = s); th un w apraksti vārdiem.

@@ -1,0 +1,13 @@
+# Uzdevums: neatkarīga pārbaude tulkotajām angļu kartītēm
+Tulkoja cits. Tu tekstu redzi pirmo reizi, atrodi kļūdas un tikai ziņo; tulkojuma failus NELABO.
+Noteikumi: `cards/RULES-tulkosana.md`, `cards/tulk/<l>/NOTEIKUMI.md`. Avots `cards/tulk/src/<fails>.txt` (angļu un latviešu), tulkojums `cards/tulk/<l>/<fails>.txt` (viss zem `/home/claude/de-lv-app/courses/en/`).
+Izlasi KATRU rindu blakus avotam (daļās, lai izvade netiek nogriezta). Meklē:
+1. Nozīme nesakrīt ar ANGĻU teikumu (persona, laiks, skaitlis, izlaists vai pielikts vārds, cita vārda nozīme).
+2. Virsraksts: nozīme nepareiza, trūkst precizējuma, neatbilst tekstam.
+3. Mērķvalodas gramatika, pareizrakstība, vārdu kārta, nedabisks burtisks tulkojums, ko dzimtais uzskatītu par kļūdu.
+4. X/T/I apgalvojums nav patiess par angļu valodu vai par mērķvalodu (piezīmes, kas agrāk bija par latviešu valodu; viltus draugi).
+5. Violets nepareizam vārdam vai trūkst nozīmes daļa; zilais izmainīts.
+6. us-failā lietots cits vārds nekā tās pašas kartītes britu tulkojumā bez iemesla.
+Gaumes lietas un „varētu arī citādi” neziņo.
+Rezultāts: `/home/claude/w/kt/<l>/rev/<fails>.tsv`, tabulatoru atdalīts, viena kļūda rindā: `vārds⇥A vai B⇥esošā rinda burtiski⇥ieteiktā pilnā rinda⇥iemesls latviski`. A = droša kļūda, B = šaubas. Ja kļūdu nav, tukšs fails. Virsrakstam rinda sākas ar `@ `. Beigās ar skriptu pārbaudi, ka 3. lauks burtiski ir failā un 4. lauks sākas ar to pašu burtu.
+Git un apakšaģentus nelieto. Atbildē (līdz 10 rindām): cik kartīšu izlasīts pilnībā, A un B skaits katrā failā, kas netika izlasīts.
