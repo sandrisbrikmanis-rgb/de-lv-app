@@ -1,0 +1,442 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Глагол с предлог",
+ "subtitle": "pensar en, soñar con, hablar de",
+ "intro": "Много глаголи си имат свой предлог. Той често не съвпада с българския, затова учи двете заедно.",
+ "sections": [
+  {
+   "title": "Всеки със своя предлог",
+   "b": [
+    {
+     "t": "text",
+     "s": "На български и в трите изречения има „за“, а на испански във всяко предлогът е друг:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso en ti.",
+       "Мисля за теб."
+      ],
+      [
+       "Sueño con una casa grande.",
+       "Мечтая за голяма къща."
+      ],
+      [
+       "Hablamos de la escuela.",
+       "Говорим за училището."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "След предлога може да има съществително, *mí, ti, él* … или глагол в инфинитив. Във въпроса предлогът стои в самото начало: *¿De qué habláis?* — За какво говорите?"
+    }
+   ]
+  },
+  {
+   "title": "Думи",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la fiesta",
+       "празненство, парти"
+      ],
+      [
+       "el fútbol",
+       "футбол"
+      ],
+      [
+       "el tiempo",
+       "време"
+      ],
+      [
+       "la familia",
+       "семейство"
+      ],
+      [
+       "el juego",
+       "игра"
+      ],
+      [
+       "el viaje",
+       "пътуване"
+      ],
+      [
+       "el mar",
+       "море"
+      ],
+      [
+       "la música",
+       "музика"
+      ],
+      [
+       "llorar",
+       "плача"
+      ],
+      [
+       "siempre",
+       "винаги"
+      ],
+      [
+       "mi, mis",
+       "мой, моя, мое; мои"
+      ],
+      [
+       "su",
+       "негов, неин"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "С *a*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ayudar a*",
+       "помагам (на някого; да направи нещо)"
+      ],
+      [
+       "*empezar a*",
+       "започвам (да правя нещо)",
+       "*empiezo, empieza*"
+      ],
+      [
+       "*aprender a*",
+       "научавам се (да правя нещо)"
+      ],
+      [
+       "*jugar a*",
+       "играя (някаква игра)",
+       "*juego, juega*"
+      ],
+      [
+       "*invitar a*",
+       "каня на"
+      ],
+      [
+       "*parecerse a*",
+       "приличам на",
+       "*me parezco, se parece*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a leer.",
+       "Момчето започва да чете."
+      ],
+      [
+       "Los niños juegan al fútbol.",
+       "Децата играят футбол."
+      ],
+      [
+       "Invito a mis amigos a la fiesta.",
+       "Каня приятелите си на партито."
+      ],
+      [
+       "Ana se parece a su madre.",
+       "Ана прилича на майка си."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "С *de*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hablar de*",
+       "говоря за"
+      ],
+      [
+       "*acordarse de*",
+       "спомням си",
+       "*me acuerdo, se acuerda*"
+      ],
+      [
+       "*olvidarse de*",
+       "забравям"
+      ],
+      [
+       "*depender de*",
+       "завися от"
+      ],
+      [
+       "*reírse de*",
+       "смея се на",
+       "*me río, se ríe*"
+      ],
+      [
+       "*enamorarse de*",
+       "влюбвам се в"
+      ],
+      [
+       "*dejar de*",
+       "преставам (да правя нещо)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me acuerdo de la canción.",
+       "Не си спомням песента."
+      ],
+      [
+       "Depende del tiempo.",
+       "Зависи от времето."
+      ],
+      [
+       "Luis se ríe del gato.",
+       "Луис се смее на котката."
+      ],
+      [
+       "La niña deja de llorar.",
+       "Момичето престава да плаче."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "С *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*pensar en*",
+       "мисля за",
+       "*pienso, piensa*"
+      ],
+      [
+       "*creer en*",
+       "вярвам в"
+      ],
+      [
+       "*confiar en*",
+       "доверявам се на",
+       "*confío, confía*"
+      ],
+      [
+       "*participar en*",
+       "участвам в"
+      ],
+      [
+       "*fijarse en*",
+       "обръщам внимание на"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso mucho en mi familia.",
+       "Мисля много за семейството си."
+      ],
+      [
+       "Confío en ti.",
+       "Имам ти доверие."
+      ],
+      [
+       "Los alumnos participan en el juego.",
+       "Учениците участват в играта."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "С *con*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*soñar con*",
+       "мечтая за, сънувам",
+       "*sueño, sueña*"
+      ],
+      [
+       "*casarse con*",
+       "женя се за, омъжвам се за"
+      ],
+      [
+       "*encontrarse con*",
+       "срещам се с",
+       "*me encuentro, se encuentra*"
+      ],
+      [
+       "*contar con*",
+       "разчитам на",
+       "*cuento, cuenta*"
+      ],
+      [
+       "*enfadarse con*",
+       "ядосвам се на"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sueño con vivir junto al mar.",
+       "Мечтая да живея до морето."
+      ],
+      [
+       "Elena se casa con Pablo.",
+       "Елена се омъжва за Пабло."
+      ],
+      [
+       "Siempre cuento contigo.",
+       "Винаги разчитам на теб."
+      ],
+      [
+       "La madre se enfada con el perro.",
+       "Майката се ядосва на кучето."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "С *por*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*preocuparse por*",
+       "безпокоя се за"
+      ],
+      [
+       "*preguntar por*",
+       "питам за (някого)"
+      ],
+      [
+       "*interesarse por*",
+       "интересувам се от"
+      ],
+      [
+       "*dar las gracias por*",
+       "благодаря за"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La abuela se preocupa por nosotros.",
+       "Бабата се безпокои за нас."
+      ],
+      [
+       "Un hombre pregunta por ti.",
+       "Един мъж пита за теб."
+      ],
+      [
+       "María se interesa por la música.",
+       "Мария се интересува от музика."
+      ],
+      [
+       "Te doy las gracias por la carta.",
+       "Благодаря ти за писмото."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Внимавай",
+   "b": [
+    {
+     "t": "text",
+     "s": "Предлогът може да промени значението на глагола:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "contar — *contar con*",
+       "броя, разказвам — разчитам на"
+      ],
+      [
+       "dejar — *dejar de*",
+       "слагам, оставям — преставам"
+      ],
+      [
+       "preguntar a — *preguntar por*",
+       "питам някого — питам за някого"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Понякога предлог няма нито в българския, нито в испанския: *mirar el árbol* — гледам дървото."
+    },
+    {
+     "t": "text",
+     "s": "*acordarse de* и *recordar* означават „спомням си“, но след *recordar* няма предлог: *Recuerdo la canción.* — Спомням си песента."
+    }
+   ]
+  },
+  {
+   "title": "Преведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "За какво мечтаеш?",
+       "¿Con qué sueñas?"
+      ],
+      [
+       "Мислим за пътуването.",
+       "Pensamos en el viaje."
+      ],
+      [
+       "Момчето прилича на баща си.",
+       "El niño se parece a su padre."
+      ],
+      [
+       "Започваме да работим.",
+       "Empezamos a trabajar."
+      ],
+      [
+       "Спомняш ли си за мен?",
+       "¿Te acuerdas de mí?"
+      ],
+      [
+       "Говорят за книгата.",
+       "Hablan del libro."
+      ],
+      [
+       "Учителката се безпокои за учениците.",
+       "La profesora se preocupa por los alumnos."
+      ],
+      [
+       "Ана се омъжва за Луис.",
+       "Ana se casa con Luis."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Препоръчва се след урок 21"
+}
