@@ -1,0 +1,5 @@
+# 26.–35. lapas tulkojuma pārbaude (<l>). Tu tulkojumu neesi rakstījis; tikai ziņo.
+Izlasi `/home/claude/w/gt/NOTEIKUMI2.md`, valodas noteikumus `/home/claude/sv/courses/es/cards/nozimes/tulk/<l>/NOTEIKUMI.md`, jau pārbaudīto `/home/claude/w/gt/<l>.txt` rindas 1–110 un 1160–1330 (termini) un tad VISU `/home/claude/w/gt/<l>-view2.txt` (nr | ES | LV | TULK, 1628–2444) kā dzimtais <l> redaktors, kas prot spāniski.
+Meklē: nepareiza nozīme, laiks, persona pret spāņu teikumu; gramatikas un pareizrakstības kļūdas; kalki, nedabiski teikumi; **skaidrojumi, kas par <l> NAV patiesi** (īpaši 27. un 34. lapa: vai „izskatās pēc …” tiešām ir patiess un maldina); nevienādi termini vai lapu nosaukumi pret 1.–25. lapu; kartītes, kam atbilde nav skaidra; nepareiza uzruna.
+Raksti `/home/claude/w/gt/<l>-rev2.txt`: katrā rindā `nr|pilns ieteiktais tulkojums|īss iemesls (latviski)|D vai S` (D = droša kļūda, S = ieteikums). Pirmajā laukā tikai nr; `|` tekstā nelieto; `*…*` burtiski. Katram nr viena rinda. Gaumes jautājumus neraksti. Tīmekli un git nelieto, palīgus nelaid, citus failus nemaini.
+Atbildi ļoti īsi: D un S skaits, 3 nopietnākie, šaubas ārpus faila.
