@@ -1,0 +1,586 @@
+{
+ "id": "pageSpelling",
+ "title": "Zmena písmena a znamienko prízvuku",
+ "subtitle": "busqué, cojo, lápices, envío",
+ "intro": "V niektorých tvaroch sa mení písmeno, aby hláska zostala rovnaká. Malé znamienko prízvuku zasa môže zmeniť význam slova.",
+ "sections": [
+  {
+   "title": "Hláska zostáva, písmeno sa mení",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer busqué la llave.",
+       "Včera som hľadal kľúč. (*buscar*)"
+      ],
+      [
+       "Cojo una manzana de la cesta.",
+       "Beriem si jablko z koša. (*coger*)"
+      ],
+      [
+       "Los lápices son rojos.",
+       "Ceruzky sú červené. (*el lápiz*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Písmená *c* a *g* sa pred *e* a *i* vyslovujú inak ako pred *a*, *o* a *u*. Preto keď sa zmení prípona, niekedy treba zmeniť aj písmeno pred ňou. Písmeno *z* sa pred *e* a *i* zvyčajne nepíše, namiesto neho sa píše *c*."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "buscar",
+       "hľadať"
+      ],
+      [
+       "llegar",
+       "prísť, doraziť"
+      ],
+      [
+       "empezar",
+       "začať"
+      ],
+      [
+       "pagar",
+       "platiť, zaplatiť"
+      ],
+      [
+       "sacar",
+       "vybrať, vytiahnuť"
+      ],
+      [
+       "recoger",
+       "odpratať, pozbierať"
+      ],
+      [
+       "proteger",
+       "chrániť"
+      ],
+      [
+       "seguir",
+       "nasledovať, ísť za"
+      ],
+      [
+       "enviar",
+       "posielať, poslať"
+      ],
+      [
+       "continuar",
+       "pokračovať"
+      ],
+      [
+       "esquiar",
+       "lyžovať"
+      ],
+      [
+       "el pez",
+       "ryba"
+      ],
+      [
+       "la vez",
+       "raz, krát"
+      ],
+      [
+       "el examen",
+       "skúška"
+      ],
+      [
+       "el joven",
+       "mladý muž"
+      ],
+      [
+       "el regalo",
+       "darček"
+      ],
+      [
+       "el camino",
+       "cesta"
+      ],
+      [
+       "el té",
+       "čaj"
+      ],
+      [
+       "la tienda",
+       "obchod"
+      ],
+      [
+       "tarde",
+       "neskoro"
+      ],
+      [
+       "ayer",
+       "včera"
+      ],
+      [
+       "siempre",
+       "vždy"
+      ],
+      [
+       "nuevo, nueva",
+       "nový, nová"
+      ],
+      [
+       "llorar",
+       "plakať"
+      ],
+      [
+       "el sábado",
+       "sobota, v sobotu"
+      ],
+      [
+       "las fotos",
+       "fotografie, fotky"
+      ],
+      [
+       "tocar",
+       "dotýkať sa, chytať"
+      ],
+      [
+       "cambiar",
+       "meniť, zmeniť"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pred *e*: *busqué*, *llegué*, *empecé*",
+   "b": [
+    {
+     "t": "text",
+     "s": "V minulom čase typu *canté* majú slovesá na *-ar* v osobe *yo* príponu *-é*. Ak je pred ňou *c*, *g* alebo *z*, písmeno sa mení:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "c → qu",
+       "*buscar → busqué*, *sacar → saqué*, *tocar → toqué*"
+      ],
+      [
+       "g → gu",
+       "*llegar → llegué*, *jugar → jugué*, *pagar → pagué*"
+      ],
+      [
+       "z → c",
+       "*empezar → empecé*, *cruzar → crucé*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V ostatných osobách sa prípona nezačína na *e*, preto písmeno zostáva:"
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*buscar*",
+      "*llegar*",
+      "*empezar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "busqué",
+       "llegué",
+       "empecé"
+      ],
+      [
+       "tú",
+       "buscaste",
+       "llegaste",
+       "empezaste"
+      ],
+      [
+       "él / ella",
+       "buscó",
+       "llegó",
+       "empezó"
+      ],
+      [
+       "nosotros",
+       "buscamos",
+       "llegamos",
+       "empezamos"
+      ],
+      [
+       "vosotros",
+       "buscasteis",
+       "llegasteis",
+       "empezasteis"
+      ],
+      [
+       "ellos / ellas",
+       "buscaron",
+       "llegaron",
+       "empezaron"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer llegué tarde a la escuela.",
+       "Včera som prišiel do školy neskoro."
+      ],
+      [
+       "El lunes empecé un libro nuevo.",
+       "V pondelok som začal novú knihu."
+      ],
+      [
+       "El sábado jugué con mi hermano.",
+       "V sobotu som sa hral so svojím bratom."
+      ],
+      [
+       "Pagué el pan y salí de la tienda.",
+       "Zaplatil som za chlieb a vyšiel som z obchodu."
+      ],
+      [
+       "Saqué las llaves de la mochila.",
+       "Vybral som kľúče z tašky."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Rovnaká zmena je aj v iných tvaroch, ktorých prípona sa začína na *e*, napríklad v rozkaze: *¡Busque usted!* — Hľadajte! *¡No toques!* — Nedotýkaj sa!"
+    }
+   ]
+  },
+  {
+   "title": "Pred *o* a *a*: *cojo*, *sigo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tu je to naopak: prípona neurčitku sa začína na *e* alebo *i* (*-er*, *-ir*), ale v tvare *yo* je prípona *-o*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "g → j",
+       "*coger → cojo*, *recoger → recojo*, *proteger → protejo*"
+      ],
+      [
+       "gu → g",
+       "*seguir → sigo*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V ostatných tvaroch prítomného času zostáva písmeno ako v neurčitku: *coges, coge*; *sigues, sigue*. Pred *a* je zmena rovnaká: *¡No cojas el cuchillo!* — Neber ten nôž!"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Recojo los platos de la mesa.",
+       "Odpratávam taniere zo stola."
+      ],
+      [
+       "Sigo al perro.",
+       "Idem za psom."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "V množnom čísle: *lápices*, *jóvenes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Slová na *-z* majú v množnom čísle *-ces*. Platí to aj pre prídavné mená."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lápiz → los lápices*",
+       "ceruzka → ceruzky"
+      ],
+      [
+       "*la vez → las veces*",
+       "raz → razy"
+      ],
+      [
+       "*el pez → los peces*",
+       "ryba → ryby"
+      ],
+      [
+       "*feliz → felices*",
+       "šťastný → šťastní"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Prízvuk zvyčajne zostáva v množnom čísle na tej istej samohláske. Preto môže znamienko zmiznúť alebo sa objaviť:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la canción → las canciones*",
+       "pesnička → pesničky",
+       "znamienko zmizne"
+      ],
+      [
+       "*el joven → los jóvenes*",
+       "mladý muž → mladí ľudia",
+       "znamienko sa objaví"
+      ],
+      [
+       "*el examen → los exámenes*",
+       "skúška → skúšky",
+       "znamienko sa objaví"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En el lago hay muchos peces.",
+       "V jazere je veľa rýb."
+      ],
+      [
+       "Voy al médico dos veces al año.",
+       "Dvakrát do roka chodím k lekárovi."
+      ],
+      [
+       "Los jóvenes tienen dos exámenes.",
+       "Mladí ľudia majú dve skúšky."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*envío*, *continúo* — znamienko na *í* a *ú*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Niektoré slovesá na *-iar* a *-uar* majú v prítomnom čase prízvuk na *i* alebo *u* a tam sa píše znamienko. V tvaroch *nosotros* a *vosotros* je prízvuk na prípone, preto na *i* a *u* znamienko nie je."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*enviar*",
+      "*continuar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "envío",
+       "continúo"
+      ],
+      [
+       "tú",
+       "envías",
+       "continúas"
+      ],
+      [
+       "él / ella",
+       "envía",
+       "continúa"
+      ],
+      [
+       "nosotros",
+       "enviamos",
+       "continuamos"
+      ],
+      [
+       "vosotros",
+       "enviáis",
+       "continuáis"
+      ],
+      [
+       "ellos / ellas",
+       "envían",
+       "continúan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy te envío las fotos.",
+       "Dnes ti posielam fotky."
+      ],
+      [
+       "El camino continúa en el bosque.",
+       "Cesta pokračuje v lese."
+      ],
+      [
+       "Mi padre esquía muy bien.",
+       "Môj otec veľmi dobre lyžuje."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Neplatí to pre všetky takéto slovesá. V slovesách *estudiar*, *limpiar* a *cambiar* na *i* znamienko nie je: *estudio*, *limpio*, *cambio*."
+    }
+   ]
+  },
+  {
+   "title": "Znamienko mení význam",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tieto slová znejú rovnako alebo takmer rovnako, ale znamenajú niečo iné."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por qué — porque*",
+       "prečo — lebo, pretože"
+      ],
+      [
+       "*qué — que*",
+       "čo, aký — že, ktorý"
+      ],
+      [
+       "*cuándo — cuando*",
+       "kedy? — keď"
+      ],
+      [
+       "*sí — si*",
+       "áno — ak, či"
+      ],
+      [
+       "*él — el*",
+       "on — člen"
+      ],
+      [
+       "*tú — tu*",
+       "ty — tvoj, tvoja"
+      ],
+      [
+       "*mí — mi*",
+       "mňa, mne (po predložke) — môj, moja"
+      ],
+      [
+       "*té — te*",
+       "čaj — ti, ťa"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué no comes? — Porque no tengo hambre.",
+       "Prečo neješ? — Lebo nie som hladný."
+      ],
+      [
+       "Sí, voy si tú vas.",
+       "Áno, idem, ak ideš ty."
+      ],
+      [
+       "El libro es de él.",
+       "Kniha patrí jemu."
+      ],
+      [
+       "Este té es para mí.",
+       "Tento čaj je pre mňa."
+      ],
+      [
+       "No sé cuándo viene Ana.",
+       "Neviem, kedy príde Ana."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V poslednej vete nie je otáznik, ale otázka v nej zostáva („kedy?“), preto sa píše *cuándo*. Podobne: *No sé qué hacer.* — Neviem, čo robiť. Platí to aj pre *dónde*, *cómo* a *quién*."
+    },
+    {
+     "t": "text",
+     "s": "Slovo *solo* (len; sám) dnes znamienko nepotrebuje. V niektorých textoch ešte uvidíš *sólo* — „len“."
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Znamienko ukazuje aj osobu a čas:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*envío — envió*",
+       "posielam — poslal"
+      ],
+      [
+       "*busque — busqué*",
+       "hľadajte! (zdvorilo) — hľadal som"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Včera som hľadal zošit.",
+       "Ayer busqué el cuaderno."
+      ],
+      [
+       "Včera som začal pracovať.",
+       "Ayer empecé a trabajar."
+      ],
+      [
+       "Vždy si beriem čiapku. (s *coger*)",
+       "Siempre cojo el gorro."
+      ],
+      [
+       "Ryby sú vo vode.",
+       "Los peces están en el agua."
+      ],
+      [
+       "Posielam starej mame darček. (s *enviar*)",
+       "Le envío un regalo a la abuela."
+      ],
+      [
+       "Žiaci sú šťastní. (so *ser*)",
+       "Los alumnos son felices."
+      ],
+      [
+       "Prečo plačeš?",
+       "¿Por qué lloras?"
+      ],
+      [
+       "Neviem, kde je kľúč.",
+       "No sé dónde está la llave."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po strane „Minulý čas“"
+}
