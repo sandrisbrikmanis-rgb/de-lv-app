@@ -1,0 +1,409 @@
+{
+ "id": "pageArticlePlural",
+ "title": "Artikel a Plural",
+ "subtitle": "el lunes, en casa, las gafas",
+ "intro": "D’Grondlage vum Artikel kenns du schonn. Hei geet et ëm Fäll, wou den Artikel d’Bedeitung ännert oder net néideg ass, an ëm Wierder mat engem ongewéinleche Plural.",
+ "sections": [
+  {
+   "title": "Kuerzen Iwwerbléck",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes tengo un examen.",
+       "E Méindeg hunn ech en Examen."
+      ],
+      [
+       "Los lunes trabajo en casa.",
+       "Méindes schaffen ech doheem."
+      ],
+      [
+       "Tenemos dos paraguas.",
+       "Mir hunn zwee Prabbelien."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el lunes",
+       "de Méindeg, e Méindeg"
+      ],
+      [
+       "el martes",
+       "den Dënschdeg, en Dënschdeg"
+      ],
+      [
+       "el viernes",
+       "de Freideg, e Freideg"
+      ],
+      [
+       "el sábado",
+       "de Samschdeg, e Samschdeg"
+      ],
+      [
+       "el domingo",
+       "de Sonndeg, e Sonndeg"
+      ],
+      [
+       "el fin de semana",
+       "de Weekend"
+      ],
+      [
+       "el paraguas",
+       "de Prabbeli"
+      ],
+      [
+       "el cumpleaños",
+       "de Gebuertsdag"
+      ],
+      [
+       "las gafas",
+       "de Brëll (op Spuenesch Plural)"
+      ],
+      [
+       "los pantalones",
+       "d’Box (op Spuenesch meeschtens Plural)"
+      ],
+      [
+       "las tijeras",
+       "d’Schéier (op Spuenesch Plural)"
+      ],
+      [
+       "los deberes",
+       "d’Hausaufgaben"
+      ],
+      [
+       "las vacaciones",
+       "d’Vakanz, de Congé"
+      ],
+      [
+       "la gente",
+       "d’Leit"
+      ],
+      [
+       "el autobús",
+       "de Bus"
+      ],
+      [
+       "necesitar",
+       "brauchen"
+      ],
+      [
+       "esperar",
+       "waarden"
+      ],
+      [
+       "los abuelos",
+       "d’Grousselteren"
+      ],
+      [
+       "mi, mis",
+       "mäin, meng"
+      ],
+      [
+       "nuevo, nueva",
+       "nei"
+      ],
+      [
+       "caro, cara",
+       "deier"
+      ],
+      [
+       "el miércoles",
+       "de Mëttwoch, e Mëttwoch"
+      ],
+      [
+       "el jueves",
+       "den Donneschdeg, en Donneschdeg"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*el lunes* a *los lunes*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lunes*",
+       "e Méindeg",
+       "ee bestëmmte Méindeg"
+      ],
+      [
+       "*los lunes*",
+       "méindes",
+       "all Méindeg"
+      ],
+      [
+       "*el sábado — los sábados*",
+       "e Samschdeg — samschdes"
+      ],
+      [
+       "*el fin de semana — los fines de semana*",
+       "um Weekend — all Weekend"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El domingo vamos al lago.",
+       "E Sonndeg gi mir bei de Séi."
+      ],
+      [
+       "Los domingos comemos con los abuelos.",
+       "Sonndes iesse mir mat de Grousselteren."
+      ],
+      [
+       "Hoy es martes.",
+       "Haut ass Dënschdeg."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "D’Präpositioun *en* steet hei net. Seet een, wéi en Dag haut ass, da steet keen Artikel, genee wéi op Lëtzebuergesch: *Hoy es martes.*"
+    }
+   ]
+  },
+  {
+   "title": "Wéini keen Artikel steet",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wa *casa* dat eegent Doheem ass, steet no *en*, *a* an *de* meeschtens keen Artikel: *en casa* — doheem, *a casa* — heem, *de casa* — vun doheem."
+    },
+    {
+     "t": "text",
+     "s": "Beruffer stinn no *ser* meeschtens ouni Artikel, genee wéi op Lëtzebuergesch. Seet een och, wéi d’Persoun ass, da benotzt een *un* oder *una*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños están en casa.",
+       "D’Kanner sinn doheem."
+      ],
+      [
+       "Soy profesor.",
+       "Ech si Léierer. (eng Fra seet *profesora*)"
+      ],
+      [
+       "Mi hermana es médica.",
+       "Meng Schwëster ass Doktesch."
+      ],
+      [
+       "Luis es un profesor muy bueno.",
+       "De Luis ass e ganz gudde Léierer."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wéini en Artikel néideg ass: eppes am Allgemengen",
+   "b": [
+    {
+     "t": "text",
+     "s": "Schwätzt een iwwer eppes am Allgemengen, also iwwer Kaffi iwwerhaapt oder iwwer all Hënn, da benotzt een *el, la, los, las*. Esou ass et och no *me gusta*. Op Lëtzebuergesch steet hei meeschtens keen Artikel: „Kaffi ass deier“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me gusta el café.",
+       "Ech hu gär Kaffi."
+      ],
+      [
+       "El café es caro.",
+       "Kaffi ass deier."
+      ],
+      [
+       "A los gatos les gusta la leche.",
+       "Kazen hu gär Mëllech."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mengt een eng onbestëmmte Quantitéit, da steet meeschtens keen Artikel: *Bebo café.* — Ech drénke Kaffi."
+    }
+   ]
+  },
+  {
+   "title": "Am Plural onverännert",
+   "b": [
+    {
+     "t": "text",
+     "s": "Hält e Wuert mat *-s* op an ass déi lescht Silb net betount, da si Singular a Plural meeschtens gläich. Ob et ee Stéck ass oder méi, weist den Artikel."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el paraguas — los paraguas*",
+       "de Prabbeli — d’Prabbelien"
+      ],
+      [
+       "*el cumpleaños — los cumpleaños*",
+       "de Gebuertsdag — d’Gebuertsdeeg"
+      ],
+      [
+       "*el viernes — los viernes*",
+       "de Freideg — d’Freideger"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Genee esou ass et bei *lunes, martes, miércoles* a *jueves*. Awer: *el sábado — los sábados*, *el domingo — los domingos*."
+    },
+    {
+     "t": "text",
+     "s": "Ass déi lescht Silb betount, hänkt een *-es* drun: *el autobús — los autobuses*, *el mes — los meses* (de Mount — d’Méint)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El paraguas es negro.",
+       "De Prabbeli ass schwaarz."
+      ],
+      [
+       "Los paraguas están en el armario.",
+       "D’Prabbelie sinn am Schaf."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Meeschtens am Plural",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*las gafas*",
+       "de Brëll"
+      ],
+      [
+       "*los pantalones*",
+       "d’Box",
+       "du héiers och *el pantalón*"
+      ],
+      [
+       "*las tijeras*",
+       "d’Schéier"
+      ],
+      [
+       "*los deberes*",
+       "d’Hausaufgaben"
+      ],
+      [
+       "*las vacaciones*",
+       "d’Vakanz, de Congé"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito unas tijeras.",
+       "Ech brauch eng Schéier."
+      ],
+      [
+       "Estos pantalones son nuevos.",
+       "Dës Box ass nei."
+      ],
+      [
+       "Hoy no tengo deberes.",
+       "Haut hunn ech keng Hausaufgaben."
+      ],
+      [
+       "Las vacaciones son en verano.",
+       "D’Vakanz ass am Summer."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Brëll“, „Box“, „Schéier“ a „Vakanz“ stinn op Lëtzebuergesch am Singular, op Spuenesch meeschtens am Plural. Ee Brëll ass *unas gafas*, zwee Brëller si meeschtens *dos pares de gafas* (Wuert fir Wuert: zwee Puer)."
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "*la gente* heescht „d’Leit“, ass awer op Spuenesch Singular. Och d’Verb steet am Singular."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La gente canta en la calle.",
+       "D’Leit sangen op der Strooss."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "En Dënschdeg ginn ech bei den Dokter.",
+       "El martes voy al médico."
+      ],
+      [
+       "Samschdes gi mir an de Bësch.",
+       "Los sábados vamos al bosque."
+      ],
+      [
+       "Haut ass Freideg.",
+       "Hoy es viernes."
+      ],
+      [
+       "Mäi Bopa ass Gäertner.",
+       "Mi abuelo es jardinero."
+      ],
+      [
+       "Ech hu gär Mëllech. (mat *gustar*)",
+       "Me gusta la leche."
+      ],
+      [
+       "Wou ass mäi Brëll?",
+       "¿Dónde están mis gafas?"
+      ],
+      [
+       "Dës Prabbelie sinn nei.",
+       "Estos paraguas son nuevos."
+      ],
+      [
+       "D’Leit waarden op de Bus. (mat *la gente*)",
+       "La gente espera el autobús."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 20"
+}

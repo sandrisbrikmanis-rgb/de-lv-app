@@ -1,0 +1,364 @@
+{
+ "id": "pageItThat",
+ "title": "„Dat“, „et“ an „dir et“",
+ "subtitle": "lo, eso, me lo, se lo",
+ "intro": "Wéi een „dat“ oder „et“ iwwer e ganze Gedanke seet a wéi een an engem Saz seet, wiem a wat: „ech ginn dir et“. Déi eenzel kleng Wierder *me, te, lo, le* kenns du scho vun der Säit „Pronomen“.",
+ "sections": [
+  {
+   "title": "Kuerzen Iwwerbléck",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No lo entiendo.",
+       "Ech verstinn et net."
+      ],
+      [
+       "Eso no es verdad.",
+       "Dat ass net wouer."
+      ],
+      [
+       "¿El libro? Te lo doy.",
+       "D’Buch? Ech ginn dir et."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "entender (entiendo)",
+       "verstoen"
+      ],
+      [
+       "saber (sé)",
+       "wëssen"
+      ],
+      [
+       "la verdad",
+       "d’Wourecht"
+      ],
+      [
+       "fácil",
+       "einfach, liicht"
+      ],
+      [
+       "la montaña",
+       "de Bierg"
+      ],
+      [
+       "la foto",
+       "d’Foto"
+      ],
+      [
+       "enseñar",
+       "weisen; enseignéieren"
+      ],
+      [
+       "explicar",
+       "erklären"
+      ],
+      [
+       "los abuelos",
+       "d’Grousselteren"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*lo* — „et“ oder „dat“ fir e ganze Gedanken",
+   "b": [
+    {
+     "t": "text",
+     "s": "*lo* kann net nëmmen „hien“ oder „et“ fir eng eenzel Saach heeschen, mee och alles, wat grad gesot gouf. Dann ännert sech *lo* net."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana está enferma. — Ya lo sé.",
+       "D’Ana ass krank. — Ech weess et schonn."
+      ],
+      [
+       "¿Quién lo dice?",
+       "Wie seet dat?"
+      ],
+      [
+       "No lo sé.",
+       "Ech weess et net."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ass „dat“ oder „et“ de Sujet a gëtt et net speziell betount, da léisst een et op Spuenesch ewech: *Es fácil.* — Dat ass einfach."
+    }
+   ]
+  },
+  {
+   "title": "*esto*, *eso*, *aquello*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*esto*",
+       "dat hei",
+       "bei mir; dat, wat ech elo soen oder weisen"
+      ],
+      [
+       "*eso*",
+       "dat, dat do",
+       "bei dir; dat, wat s du grad gesot hues"
+      ],
+      [
+       "*aquello*",
+       "dat do hannen",
+       "wäit ewech vun eis oder laang hier"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dës Wierder benotzt een, wann een d’Saach net mam Numm nennt oder e ganze Gedanke mengt. Si ännere sech net, an duerno steet kee Substantiv: *ese libro* — dat Buch do, awer *eso* — dat."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué es eso?",
+       "Wat ass dat?"
+      ],
+      [
+       "Esto me gusta mucho.",
+       "Dat hei gefält mir ganz gutt."
+      ],
+      [
+       "¿Ves aquello en la montaña?",
+       "Gesäis du dat do hannen um Bierg?"
+      ],
+      [
+       "No quiero hablar de eso.",
+       "Ech wëll net dovu schwätzen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "No enger Präpositioun seet ee fir e Gedanken *eso* oder *esto*, net *lo*: *con eso* — domat. Ass „dat“ den Objet a steet et um Ufank vum Saz, da widderhëlt een et meeschtens mat *lo*: *Eso ya lo sé.* — Dat weess ech schonn."
+    }
+   ]
+  },
+  {
+   "title": "Wiem a wat: *me lo*, *te la*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Fir d’éischt seet ee, wiem (*me, te, nos, os*), dann, wat (*lo, la, los, las*). Béid sti virum Verb. *lo, la, los, las* riichte sech no der Saach."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿La llave? Ana me la da.",
+       "De Schlëssel? D’Ana gëtt mir en."
+      ],
+      [
+       "¿Las fotos? Os las enseño mañana.",
+       "D’Fotoen? Ech weisen iech se muer."
+      ],
+      [
+       "¿Los platos? La abuela nos los da.",
+       "D’Telleren? D’Bomi gëtt eis se."
+      ],
+      [
+       "No te lo digo.",
+       "Ech soen dir et net."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Genee esou ass et bei *me pongo*, *me lavo*: *¿El gorro? Me lo pongo.* — D’Mutz? Ech setze se op."
+    }
+   ]
+  },
+  {
+   "title": "*le* gëtt zu *se*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Viru *lo, la, los, las* benotzt ee *le* a *les* net. Amplaz seet ee *se*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*le* + *lo* → *se lo*",
+       "him, hir oder Iech — hien, et"
+      ],
+      [
+       "*le* + *la* → *se la*",
+       "him, hir oder Iech — si (Singular)"
+      ],
+      [
+       "*les* + *lo* → *se lo*",
+       "hinnen oder Iech — hien, et"
+      ],
+      [
+       "*les* + *las* → *se las*",
+       "hinnen oder Iech — si (Plural)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Le doy el libro.",
+       "Ech ginn him d’Buch."
+      ],
+      [
+       "Se lo doy.",
+       "Ech ginn him et."
+      ],
+      [
+       "¿Las flores? Se las doy a los abuelos.",
+       "D’Blummen? Ech gi se de Grousselteren."
+      ],
+      [
+       "Señora García, se lo explico mañana.",
+       "Madame García, ech erklären Iech et muer."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Se lo doy* kann „him“, „hir“, „hinnen“ oder „Iech“ heeschen. Ass net kloer, wie gemengt ass, da setzt een *a él*, *a ella*, *a Pablo* derbäi: *Se lo doy a ella.* — Ech ginn et hir."
+    }
+   ]
+  },
+  {
+   "title": "*dármelo*, *dámelo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "No der Grondform an dem Imperativ schreift ee béid kleng Wierder mam Verb zesummen. D’Reiefolleg bleift déi selwecht: fir d’éischt wiem, da wat. Et schreift een en Accent, well d’Betounung op hirer aler Plaz bleift. Sinn et zwee Verben (*puedes dar*, *quiero decir*), da kënne béid kleng Wierder och virum éischte stoen: *¿Puedes dármelo?* = *¿Me lo puedes dar?*"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dar → *dármelo*",
+       "mir et ginn"
+      ],
+      [
+       "decir → *decírselo*",
+       "him et soen"
+      ],
+      [
+       "¡da! → *¡dámelo!*",
+       "gëff mir et!"
+      ],
+      [
+       "¡di! → *¡dímelo!*",
+       "so mir et!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Puedes dármelo?",
+       "Kanns du mir et ginn?"
+      ],
+      [
+       "¿Me lo puedes dar?",
+       "Kanns du mir et ginn?"
+      ],
+      [
+       "Quiero decírselo a Ana.",
+       "Ech wëll et dem Ana soen."
+      ],
+      [
+       "¿La carta? ¡Dámela, por favor!",
+       "De Bréif? Gëff mir en, wann ech gelift!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Beim Verbuet stinn déi kleng Wierder getrennt virum Verb: *No me lo digas.* — So mir et net! Dorëm geet et op der Säit „Maach dat net!“."
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "Op Lëtzebuergesch héiert ee souwuel „ech ginn dir et“ wéi och „ech ginn et dir“. Op Spuenesch gëtt et nëmmen eng Reiefolleg, fir d’éischt wiem: *te lo doy*, net *lo te doy*."
+    },
+    {
+     "t": "text",
+     "s": "Op Lëtzebuergesch geet dacks „ech weess net“ oder „ech verstinn net“ duer. Op Spuenesch setzt ee bei engem bestëmmte Gedanke meeschtens *lo* derbäi: *No lo sé.* — Ech weess et net."
+    },
+    {
+     "t": "text",
+     "s": "*Se lo doy* heescht net „sech“: Dëst *se* ass nëmmen eng aner Form vu *le* oder *les*."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Wie weess et? (iwwer e ganze Gedanken)",
+       "¿Quién lo sabe?"
+      ],
+      [
+       "Dat gefält mir net. (wat s du grad gesot hues; fänk mat *eso* un)",
+       "Eso no me gusta."
+      ],
+      [
+       "Wat méchs du domat? (d’Saach ass bei dir)",
+       "¿Qué haces con eso?"
+      ],
+      [
+       "D’Bläistëfter? De Léierer gëtt eis se.",
+       "¿Los lápices? El profesor nos los da."
+      ],
+      [
+       "D’Brout? Ech ginn et dem Bopa.",
+       "¿El pan? Se lo doy al abuelo."
+      ],
+      [
+       "Den Heft? Gëff mir en!",
+       "¿El cuaderno? ¡Dámelo!"
+      ],
+      [
+       "Ech wëll dir et soen. (déi kleng Wierder um Enn)",
+       "Quiero decírtelo."
+      ],
+      [
+       "De Luis seet eis et net.",
+       "Luis no nos lo dice."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 21"
+}

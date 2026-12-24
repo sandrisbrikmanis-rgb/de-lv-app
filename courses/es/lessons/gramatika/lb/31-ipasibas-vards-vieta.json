@@ -1,0 +1,347 @@
+{
+ "id": "pageAdjectivePlace",
+ "title": "Adjektiver: Form a Plaz",
+ "subtitle": "un buen libro, un viejo amigo",
+ "intro": "Op Spuenesch steet d’Adjektiv meeschtens hannert dem Substantiv, net virdru wéi op Lëtzebuergesch. E puer Adjektiver gi virum Substantiv méi kuerz, a bei e puer hänkt d’Bedeitung vun der Plaz of.",
+ "sections": [
+  {
+   "title": "Kuerzen Iwwerbléck",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo un coche rojo.",
+       "Ech hunn e rouden Auto."
+      ],
+      [
+       "Pablo es un buen amigo.",
+       "De Pablo ass e gudde Frënd."
+      ],
+      [
+       "Pablo es un viejo amigo.",
+       "De Pablo ass en ale Frënd. (d’Frëndschaft besteet scho laang)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguno, alguna",
+       "iergendeen, iergendeng"
+      ],
+      [
+       "cualquiera",
+       "egal wéi een, egal wéi eng"
+      ],
+      [
+       "nuevo, nueva",
+       "nei"
+      ],
+      [
+       "viejo, vieja",
+       "al"
+      ],
+      [
+       "solo, sola",
+       "eleng"
+      ],
+      [
+       "comprar",
+       "kafen"
+      ],
+      [
+       "pobre",
+       "aarm; bedauernswäert"
+      ],
+      [
+       "el dinero",
+       "d’Suen"
+      ],
+      [
+       "el pintor",
+       "de Moler"
+      ],
+      [
+       "la camisa",
+       "d’Hiem"
+      ],
+      [
+       "la idea",
+       "d’Iddi"
+      ],
+      [
+       "el mes",
+       "de Mount"
+      ],
+      [
+       "enero",
+       "de Januar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Déi kuerz Form: *buen*, *algún*, *gran*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dës Wierder verléieren den *-o* direkt virun engem männleche Substantiv am Singular. *ningún*, *primer* an *tercer* kenns du schonn."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*bueno → un buen día*",
+       "e gudden Dag",
+       "awer *una buena idea*"
+      ],
+      [
+       "*malo → un mal día*",
+       "e schlechten Dag",
+       "awer *una mala idea*"
+      ],
+      [
+       "*alguno → algún libro*",
+       "iergendee Buch",
+       "awer *alguna casa*"
+      ],
+      [
+       "*ninguno → ningún libro*",
+       "kee Buch, keen eenzegt Buch",
+       "awer *ninguna casa*"
+      ],
+      [
+       "*primero → el primer día*",
+       "den éischten Dag",
+       "awer *la primera casa*"
+      ],
+      [
+       "*tercero → el tercer día*",
+       "den drëtten Dag",
+       "awer *la tercera casa*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Zwee Wierder sinn am Singular viru männlechen a viru weibleche Substantiver méi kuerz:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*grande → un gran pintor, una gran idea*",
+       "e grousse Moler, eng groussaarteg Iddi"
+      ],
+      [
+       "*cualquiera → cualquier día, cualquier casa*",
+       "egal wéi en Dag, egal wéi en Haus"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy es un mal día.",
+       "Haut ass e schlechten Dag."
+      ],
+      [
+       "¿Hay algún libro en la mesa?",
+       "Läit iergendee Buch um Dësch?"
+      ],
+      [
+       "Enero es el primer mes del año.",
+       "De Januar ass den éischte Mount vum Joer."
+      ],
+      [
+       "Puedes venir cualquier día.",
+       "Du kanns op egal wéi engem Dag kommen."
+      ],
+      [
+       "¿Qué lápiz quieres? — Cualquiera.",
+       "Wéi ee Bläistëft wëlls du? — Egal wéi een."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "An der leschter Äntwert steet kee Substantiv, dofir hëlt een déi voll Form *cualquiera*. Och am Plural ass d’Form voll: *buenos amigos*, *grandes ideas*."
+    }
+   ]
+  },
+  {
+   "title": "Déi normal Plaz — hannert dem Substantiv",
+   "b": [
+    {
+     "t": "text",
+     "s": "Hannert dem Substantiv sti meeschtens Adjektiver fir Faarf, Form oder Gréisst. *bueno* a *malo* stinn dacks och virdrun."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis compra una camisa blanca.",
+       "De Luis keeft e wäisst Hiem."
+      ],
+      [
+       "María tiene una mochila pequeña.",
+       "D’María huet eng kleng Mapp."
+      ],
+      [
+       "Es una buena idea.",
+       "Dat ass eng gutt Iddi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "D’Plaz kann d’Bedeitung änneren",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*un viejo amigo*",
+       "en alen, laangjärege Frënd",
+       "d’Frëndschaft besteet scho laang"
+      ],
+      [
+       "*un amigo viejo*",
+       "e Frënd, deen al ass",
+       "hie selwer ass al"
+      ],
+      [
+       "*un pobre hombre*",
+       "en aarmen, bedauernswäerte Mann",
+       "hien deet engem leed"
+      ],
+      [
+       "*un hombre pobre*",
+       "en aarme Mann ouni Suen",
+       "hien huet keng Suen"
+      ],
+      [
+       "*un gran hombre*",
+       "e groussen, bedeitende Mann",
+       "duerch dat, wat hie geleescht huet"
+      ],
+      [
+       "*un hombre grande*",
+       "e grousse Mann",
+       "no der Kierpergréisst"
+      ],
+      [
+       "*mi nuevo coche*",
+       "mäin neien Auto",
+       "en anere wéi virdrun, e ka gebraucht sinn"
+      ],
+      [
+       "*un coche nuevo*",
+       "en neien Auto",
+       "meeschtens: ganz nei, net gebraucht"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana es una vieja amiga de mi madre.",
+       "D’Ana ass eng al Frëndin vu menger Mamm. (d’Frëndschaft besteet scho laang)"
+      ],
+      [
+       "El abuelo tiene un amigo muy viejo.",
+       "De Bopa huet e ganz ale Frënd. (de Frënd selwer ass al)"
+      ],
+      [
+       "El pobre hombre está enfermo.",
+       "Deen aarme Mann ass krank. (hien deet engem leed)"
+      ],
+      [
+       "Es un hombre pobre, no tiene dinero.",
+       "Hien ass en aarme Mann, hien huet keng Suen."
+      ],
+      [
+       "Goya es un gran pintor.",
+       "De Goya ass e grousse Moler. (e bedeitenden)"
+      ],
+      [
+       "Mario es un hombre grande.",
+       "De Mario ass e grousse Mann. (no der Kierpergréisst)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dat ass keng streng Reegel: Heiansdo weist eréischt de Rescht vum Saz, wat gemengt ass. Zum Beispill kann *una gran ciudad* eng groussaarteg oder eng grouss Stad sinn."
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "Op Lëtzebuergesch seet een „eng rout Blumm“, op Spuenesch *una flor roja*, net *una roja flor*. „En ale Frënd“ an „en aarme Mann“ kënnen op Lëtzebuergesch béides heeschen, op Spuenesch weist d’Plaz den Ënnerscheed."
+    },
+    {
+     "t": "text",
+     "s": "Déi kuerz Form benotzt een nëmme virum Substantiv: *un buen libro*, awer *El libro es bueno.* — D’Buch ass gutt."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ech hunn e schwaarzen Hond.",
+       "Tengo un perro negro."
+      ],
+      [
+       "Haut ass e gudden Dag. (Adjektiv virum Substantiv)",
+       "Hoy es un buen día."
+      ],
+      [
+       "Hues du iergendee Bläistëft? (mat der kuerzer Form vun *alguno*)",
+       "¿Tienes algún lápiz?"
+      ],
+      [
+       "Du kanns egal wéi ee Buch huelen. (mat *coger*)",
+       "Puedes coger cualquier libro."
+      ],
+      [
+       "Haut ass den drëtten Dag.",
+       "Hoy es el tercer día."
+      ],
+      [
+       "De Luis an de Pablo sinn al Frënn. (d’Frëndschaft besteet scho laang)",
+       "Luis y Pablo son viejos amigos."
+      ],
+      [
+       "Madrid ass eng grouss Stad. (Adjektiv hannert dem Substantiv)",
+       "Madrid es una ciudad grande."
+      ],
+      [
+       "Déi aarm Fra ass eleng. (si deet engem leed)",
+       "La pobre mujer está sola."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 20"
+}

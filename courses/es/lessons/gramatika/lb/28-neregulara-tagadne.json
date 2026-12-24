@@ -1,0 +1,588 @@
+{
+ "id": "pageIrregularPresent",
+ "title": "Ech weess, héieren, gesinn: onreegelméissege Present",
+ "subtitle": "sé, oigo, veo, traigo, conduzco",
+ "intro": "E puer heefeg Verben hunn am Present ongewéinlech Formen. Meeschtens ass nëmmen d’Form fir *yo* („ech“) ongewéinlech.",
+ "sections": [
+  {
+   "title": "Kuerzen Iwwerbléck",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé.",
+       "Ech weess net."
+      ],
+      [
+       "No oigo nada.",
+       "Ech héieren näischt."
+      ],
+      [
+       "Veo el río.",
+       "Ech gesinn de Floss."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "E puer esou Forme fir *yo* kenns du schonn:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hago, pongo, salgo*",
+       "ech maachen, ech stellen (leeën), ech ginn eraus",
+       "déi aner Forme sinn normal"
+      ],
+      [
+       "*tengo, vengo, digo*",
+       "ech hunn, ech kommen, ech soen",
+       "och aner Formen ännere sech: *tienes, vienes, dices*"
+      ],
+      [
+       "*doy, voy, estoy, soy*",
+       "ech ginn (eppes), ech ginn (iergendwouhin), ech sinn (*estar*), ech sinn (*ser*)",
+       "um Enn steet *-oy*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Op dëser Säit léiers du nach dräi Gruppen: nëmmen d’Form fir *yo* (*sé, veo, traigo*), *-zco* (*conduzco*) an *-y-* (*huyo, oyes*). Um Enn kommen nach zwee eenzel Verben: *oler* a *reír*."
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "saber",
+       "wëssen; kënnen"
+      ],
+      [
+       "ver",
+       "gesinn; kucken"
+      ],
+      [
+       "traer",
+       "bréngen, matbréngen (heihinner)"
+      ],
+      [
+       "caer, caerse",
+       "falen, hifalen"
+      ],
+      [
+       "conocer",
+       "kennen"
+      ],
+      [
+       "conducir",
+       "fueren (Auto)"
+      ],
+      [
+       "traducir",
+       "iwwersetzen"
+      ],
+      [
+       "ofrecer",
+       "ubidden"
+      ],
+      [
+       "agradecer",
+       "dankbar sinn, merci soen (fir)"
+      ],
+      [
+       "huir",
+       "fortlafen, flüchten"
+      ],
+      [
+       "construir",
+       "bauen"
+      ],
+      [
+       "oír",
+       "héieren"
+      ],
+      [
+       "oler",
+       "richen"
+      ],
+      [
+       "reír, reírse",
+       "laachen"
+      ],
+      [
+       "la cena",
+       "d’Owesiessen"
+      ],
+      [
+       "la televisión",
+       "d’Televisioun, d’Tëlee"
+      ],
+      [
+       "la cama",
+       "d’Bett"
+      ],
+      [
+       "a veces",
+       "heiansdo"
+      ],
+      [
+       "nada",
+       "näischt"
+      ],
+      [
+       "tu",
+       "däin, deng"
+      ],
+      [
+       "mi",
+       "mäin, meng"
+      ],
+      [
+       "el ruido",
+       "de Kaméidi, d’Geräisch"
+      ],
+      [
+       "el ratón",
+       "d’Maus"
+      ],
+      [
+       "el vecino",
+       "den Noper"
+      ],
+      [
+       "nadar",
+       "schwammen"
+      ],
+      [
+       "la ayuda",
+       "d’Hëllef"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nëmmen d’Form fir *yo* ass ongewéinlech",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*saber*",
+      "*ver*",
+      "*traer*",
+      "*caer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sé",
+       "veo",
+       "traigo",
+       "caigo"
+      ],
+      [
+       "tú",
+       "sabes",
+       "ves",
+       "traes",
+       "caes"
+      ],
+      [
+       "él / ella",
+       "sabe",
+       "ve",
+       "trae",
+       "cae"
+      ],
+      [
+       "nosotros",
+       "sabemos",
+       "vemos",
+       "traemos",
+       "caemos"
+      ],
+      [
+       "vosotros",
+       "sabéis",
+       "veis",
+       "traéis",
+       "caéis"
+      ],
+      [
+       "ellos / ellas",
+       "saben",
+       "ven",
+       "traen",
+       "caen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar.",
+       "Ech ka schwammen."
+      ],
+      [
+       "No sé quién canta.",
+       "Ech weess net, wie séngt."
+      ],
+      [
+       "No veo mucho la televisión.",
+       "Ech kucken net vill Televisioun."
+      ],
+      [
+       "Traigo pan para la cena.",
+       "Ech brénge Brout fir d’Owesiesse mat."
+      ],
+      [
+       "A veces me caigo de la cama.",
+       "Heiansdo falen ech aus dem Bett."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*traer* — heihinner bréngen, *llevar* — ewechbréngen, dohinner bréngen: *Te traigo un vaso de agua.* — Ech bréngen dir e Glas Waasser. Dat lëtzebuergescht „bréngen“ passt fir béides."
+    }
+   ]
+  },
+  {
+   "title": "*-zco*: *conozco, conduzco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Steet viru *-cer* oder *-cir* e Vokal, dann hält d’Form fir *yo* meeschtens mat *-zco* op. Déi aner Forme sinn normal. D’Ausnamen *hacer* → *hago* an *decir* → *digo* kenns du schonn."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*conocer*",
+      "*conducir*",
+      "*ofrecer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "conozco",
+       "conduzco",
+       "ofrezco"
+      ],
+      [
+       "tú",
+       "conoces",
+       "conduces",
+       "ofreces"
+      ],
+      [
+       "él / ella",
+       "conoce",
+       "conduce",
+       "ofrece"
+      ],
+      [
+       "nosotros",
+       "conocemos",
+       "conducimos",
+       "ofrecemos"
+      ],
+      [
+       "vosotros",
+       "conocéis",
+       "conducís",
+       "ofrecéis"
+      ],
+      [
+       "ellos / ellas",
+       "conocen",
+       "conducen",
+       "ofrecen"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "traducir → *traduzco*",
+       "ech iwwersetzen"
+      ],
+      [
+       "agradecer → *agradezco*",
+       "ech soe merci"
+      ],
+      [
+       "obedecer → *obedezco*",
+       "ech follegen (Lektioun 16)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Conduces tú o conduzco yo?",
+       "Fiers du oder fueren ech? (Auto)"
+      ],
+      [
+       "Traduzco una carta.",
+       "Ech iwwersetzen e Bréif."
+      ],
+      [
+       "Te agradezco la ayuda.",
+       "Ech soen dir merci fir d’Hëllef."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*conducir* seet een a Spuenien. A Mexiko heescht „Auto fueren“ meeschtens *manejar*."
+    }
+   ]
+  },
+  {
+   "title": "*sé* oder *conozco*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*saber*",
+       "eppes wëssen; eppes kënnen (well een et geléiert huet)"
+      ],
+      [
+       "*conocer*",
+       "eng Persoun, eng Plaz oder eng Saach kennen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé dónde vive Ana.",
+       "Ech weess, wou d’Ana wunnt."
+      ],
+      [
+       "Conozco a Ana.",
+       "Ech kennen d’Ana."
+      ],
+      [
+       "¿Conoces esta ciudad?",
+       "Kenns du dës Stad?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Den Ënnerscheed ass wéi tëscht „wëssen“ a „kennen“. Nennt een no *conocer* eng Persoun, da steet *a* virdrun: *Conozco a tu padre.* — Ech kennen däi Papp."
+    }
+   ]
+  },
+  {
+   "title": "Mat *y*: *huyo, oyes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bei Verben op *-uir* a beim Verb *oír* steet virun den Endungen *-o, -es, -e, -en* en *y*. An de Forme fir *nosotros* a *vosotros* steet keen *y*. Eng Ausnam ass *yo oigo*. Fir *seguir* gëllt dat net: *sigo, sigues* (Lektioun 16)."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*huir*",
+      "*construir*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huyo",
+       "construyo",
+       "oigo"
+      ],
+      [
+       "tú",
+       "huyes",
+       "construyes",
+       "oyes"
+      ],
+      [
+       "él / ella",
+       "huye",
+       "construye",
+       "oye"
+      ],
+      [
+       "nosotros",
+       "huimos",
+       "construimos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "huis",
+       "construís",
+       "oís"
+      ],
+      [
+       "ellos / ellas",
+       "huyen",
+       "construyen",
+       "oyen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El ratón huye del gato.",
+       "D’Maus leeft virun der Kaz fort."
+      ],
+      [
+       "Mi vecino construye una casa.",
+       "Mäin Noper baut en Haus."
+      ],
+      [
+       "¿Me oyes? — No, no te oigo.",
+       "Héiers du mech? — Nee, ech héieren dech net."
+      ],
+      [
+       "Los niños oyen un ruido.",
+       "D’Kanner héieren e Geräisch."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nach zwee: *huele* a *río*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*oler* ännert sech wéi *poder* (o → ue), awer um Ufank vum Wuert schreift ee virun *ue* en *h*. *reír* ännert sech wéi *decir* (e → i), an all d’Formen hunn en Accent um *í*. Wann ee schwätzt, seet een dacks *reírse*: *me río*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*oler*",
+      "*reír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huelo",
+       "río"
+      ],
+      [
+       "tú",
+       "hueles",
+       "ríes"
+      ],
+      [
+       "él / ella",
+       "huele",
+       "ríe"
+      ],
+      [
+       "nosotros",
+       "olemos",
+       "reímos"
+      ],
+      [
+       "vosotros",
+       "oléis",
+       "reís"
+      ],
+      [
+       "ellos / ellas",
+       "huelen",
+       "ríen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué bien huele la sopa!",
+       "Wéi gutt d’Zopp richt!"
+      ],
+      [
+       "Los niños se ríen mucho.",
+       "D’Kanner laache vill."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "Iwwerdro déi ongewéinlech Form fir *yo* net op aner Persounen: *conduzco*, awer *conduces*; *traigo*, awer *traes*."
+    },
+    {
+     "t": "text",
+     "s": "*sé* mat Accent heescht „ech weess“, *se* ouni Accent awer „sech“. *río* heescht souwuel „ech laachen“ wéi och „Floss“."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ech weess net, wou de Pablo ass.",
+       "No sé dónde está Pablo."
+      ],
+      [
+       "Ech gesinn zwou Kazen.",
+       "Veo dos gatos."
+      ],
+      [
+       "Ech héieren dech gutt.",
+       "Te oigo bien."
+      ],
+      [
+       "Ech brénge Waasser. (heihinner)",
+       "Traigo agua."
+      ],
+      [
+       "Ech kennen deng Schwëster net.",
+       "No conozco a tu hermana."
+      ],
+      [
+       "Haut fueren ech net Auto. (mat *conducir*, ouni e Wuert fir „Auto“)",
+       "Hoy no conduzco."
+      ],
+      [
+       "D’Kaze lafe virum Hond fort.",
+       "Los gatos huyen del perro."
+      ],
+      [
+       "Mir bauen en Haus.",
+       "Construimos una casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 21"
+}

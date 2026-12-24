@@ -1,0 +1,586 @@
+{
+ "id": "pageSpelling",
+ "title": "Anere Buschtaf an Accent",
+ "subtitle": "busqué, cojo, lápices, envío",
+ "intro": "A verschiddene Formen ännert sech e Buschtaf, fir datt de Laut gläich bleift. An e klengen Accent kann d’Bedeitung vun engem Wuert änneren.",
+ "sections": [
+  {
+   "title": "De Laut bleift, de Buschtaf ännert sech",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer busqué la llave.",
+       "Gëschter hunn ech de Schlëssel gesicht. (*buscar*)"
+      ],
+      [
+       "Cojo una manzana de la cesta.",
+       "Ech huelen en Apel aus dem Kuerf. (*coger*)"
+      ],
+      [
+       "Los lápices son rojos.",
+       "D’Bläistëfter si rout. (*el lápiz*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "D’Buschtawe *c* a *g* klénge virun *e* an *i* anescht wéi virun *a*, *o* an *u*. Wann d’Endung sech ännert, muss een dofir heiansdo och de Buschtaf virdrun änneren. En *z* schreift ee virun *e* an *i* meeschtens net, do schreift ee *c*."
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "buscar",
+       "sichen"
+      ],
+      [
+       "llegar",
+       "ukommen, kommen"
+      ],
+      [
+       "empezar",
+       "ufänken"
+      ],
+      [
+       "pagar",
+       "bezuelen"
+      ],
+      [
+       "sacar",
+       "eraushuelen"
+      ],
+      [
+       "recoger",
+       "opraumen, ophiewen"
+      ],
+      [
+       "proteger",
+       "schützen"
+      ],
+      [
+       "seguir",
+       "nogoen, follegen"
+      ],
+      [
+       "enviar",
+       "schécken"
+      ],
+      [
+       "continuar",
+       "weidermaachen, weidergoen"
+      ],
+      [
+       "esquiar",
+       "Ski fueren"
+      ],
+      [
+       "el pez",
+       "de Fësch (lieweg)"
+      ],
+      [
+       "la vez",
+       "d’Kéier"
+      ],
+      [
+       "el examen",
+       "den Examen"
+      ],
+      [
+       "el joven",
+       "de Jugendlechen"
+      ],
+      [
+       "el regalo",
+       "de Cadeau"
+      ],
+      [
+       "el camino",
+       "de Wee"
+      ],
+      [
+       "el té",
+       "den Téi"
+      ],
+      [
+       "la tienda",
+       "d’Geschäft, de Buttek"
+      ],
+      [
+       "tarde",
+       "spéit"
+      ],
+      [
+       "ayer",
+       "gëschter"
+      ],
+      [
+       "siempre",
+       "ëmmer"
+      ],
+      [
+       "nuevo, nueva",
+       "nei"
+      ],
+      [
+       "llorar",
+       "kräischen"
+      ],
+      [
+       "el sábado",
+       "de Samschdeg, e Samschdeg"
+      ],
+      [
+       "las fotos",
+       "d’Fotoen"
+      ],
+      [
+       "tocar",
+       "upaken, beréieren"
+      ],
+      [
+       "cambiar",
+       "änneren, wiesselen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Virun *e*: *busqué*, *llegué*, *empecé*",
+   "b": [
+    {
+     "t": "text",
+     "s": "An der Vergaangenheetsform *canté* hu Verben op *-ar* bei *yo* d’Endung *-é*. Steet virdru *c*, *g* oder *z*, dann ännert sech de Buschtaf:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "c → qu",
+       "*buscar → busqué*, *sacar → saqué*, *tocar → toqué*"
+      ],
+      [
+       "g → gu",
+       "*llegar → llegué*, *jugar → jugué*, *pagar → pagué*"
+      ],
+      [
+       "z → c",
+       "*empezar → empecé*, *cruzar → crucé*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bei deenen anere Persoune fänkt d’Endung net mat *e* un, dofir bleift de Buschtaf:"
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*buscar*",
+      "*llegar*",
+      "*empezar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "busqué",
+       "llegué",
+       "empecé"
+      ],
+      [
+       "tú",
+       "buscaste",
+       "llegaste",
+       "empezaste"
+      ],
+      [
+       "él / ella",
+       "buscó",
+       "llegó",
+       "empezó"
+      ],
+      [
+       "nosotros",
+       "buscamos",
+       "llegamos",
+       "empezamos"
+      ],
+      [
+       "vosotros",
+       "buscasteis",
+       "llegasteis",
+       "empezasteis"
+      ],
+      [
+       "ellos / ellas",
+       "buscaron",
+       "llegaron",
+       "empezaron"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer llegué tarde a la escuela.",
+       "Gëschter sinn ech ze spéit an d’Schoul komm."
+      ],
+      [
+       "El lunes empecé un libro nuevo.",
+       "E Méindeg hunn ech en neit Buch ugefaangen."
+      ],
+      [
+       "El sábado jugué con mi hermano.",
+       "E Samschdeg hunn ech mat mengem Brudder gespillt."
+      ],
+      [
+       "Pagué el pan y salí de la tienda.",
+       "Ech hunn d’Brout bezuelt a sinn aus dem Geschäft erausgaangen."
+      ],
+      [
+       "Saqué las llaves de la mochila.",
+       "Ech hunn d’Schlësselen aus der Mapp geholl."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Genee esou ass et an anere Formen, wou d’Endung mat *e* ufänkt, zum Beispill am Imperativ: *¡Busque usted!* — Sicht! *¡No toques!* — Paak dat net un!"
+    }
+   ]
+  },
+  {
+   "title": "Virun *o* an *a*: *cojo*, *sigo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Hei ass et ëmgedréint: D’Endung vun der Grondform fänkt mat *e* oder *i* un (*-er*, *-ir*), awer d’Form fir *yo* huet d’Endung *-o*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "g → j",
+       "*coger → cojo*, *recoger → recojo*, *proteger → protejo*"
+      ],
+      [
+       "gu → g",
+       "*seguir → sigo*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "An deenen anere Forme vum Present bleift de Buschtaf wéi an der Grondform: *coges, coge*; *sigues, sigue*. Virun *a* ännert hie sech genee esou: *¡No cojas el cuchillo!* — Huel d’Messer net!"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Recojo los platos de la mesa.",
+       "Ech raumen d’Tellere vum Dësch of."
+      ],
+      [
+       "Sigo al perro.",
+       "Ech ginn dem Hond no."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Am Plural: *lápices*, *jóvenes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wierder op *-z* hunn am Plural *-ces*. Dat gëllt och fir Adjektiver."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lápiz → los lápices*",
+       "de Bläistëft → d’Bläistëfter"
+      ],
+      [
+       "*la vez → las veces*",
+       "d’Kéier → d’Kéieren"
+      ],
+      [
+       "*el pez → los peces*",
+       "de Fësch → d’Fësch (Singular → Plural)"
+      ],
+      [
+       "*feliz → felices*",
+       "glécklech (Singular → Plural)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Am Plural bleift d’Betounung meeschtens um selwechte Vokal. Dofir kann den Accent ewechfalen oder derbäikommen:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la canción → las canciones*",
+       "d’Lidd → d’Lidder",
+       "den Accent fält ewech"
+      ],
+      [
+       "*el joven → los jóvenes*",
+       "de Jugendlechen → déi Jugendlech",
+       "den Accent kënnt derbäi"
+      ],
+      [
+       "*el examen → los exámenes*",
+       "den Examen → d’Examen (Singular → Plural)",
+       "den Accent kënnt derbäi"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En el lago hay muchos peces.",
+       "Am Séi si vill Fësch."
+      ],
+      [
+       "Voy al médico dos veces al año.",
+       "Ech ginn zweemol am Joer bei den Dokter."
+      ],
+      [
+       "Los jóvenes tienen dos exámenes.",
+       "Déi Jugendlech hunn zwee Examen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*envío*, *continúo* — Accent op *í* an *ú*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bei e puer Verben op *-iar* an *-uar* ass d’Betounung am Present um *i* oder um *u*, an do schreift een en Accent. An de Forme fir *nosotros* a *vosotros* ass d’Betounung op der Endung, dofir hunn *i* an *u* do keen Accent."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*enviar*",
+      "*continuar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "envío",
+       "continúo"
+      ],
+      [
+       "tú",
+       "envías",
+       "continúas"
+      ],
+      [
+       "él / ella",
+       "envía",
+       "continúa"
+      ],
+      [
+       "nosotros",
+       "enviamos",
+       "continuamos"
+      ],
+      [
+       "vosotros",
+       "enviáis",
+       "continuáis"
+      ],
+      [
+       "ellos / ellas",
+       "envían",
+       "continúan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy te envío las fotos.",
+       "Haut schécken ech dir d’Fotoen."
+      ],
+      [
+       "El camino continúa en el bosque.",
+       "De Wee geet am Bësch weider."
+      ],
+      [
+       "Mi padre esquía muy bien.",
+       "Mäi Papp fiert ganz gutt Ski."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dat ass net bei all esou Verben esou. Bei *estudiar*, *limpiar* a *cambiar* steet um *i* keen Accent: *estudio*, *limpio*, *cambio*."
+    }
+   ]
+  },
+  {
+   "title": "Den Accent ännert d’Bedeitung",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dës Wierder klénge gläich oder bal gläich, heeschen awer eppes aneres."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por qué — porque*",
+       "firwat — well"
+      ],
+      [
+       "*qué — que*",
+       "wat, wéi een — datt; deen, déi, dat"
+      ],
+      [
+       "*cuándo — cuando*",
+       "wéini? — wann, wéi"
+      ],
+      [
+       "*sí — si*",
+       "jo — wann, falls; ob"
+      ],
+      [
+       "*él — el*",
+       "hien — Artikel (de, d’)"
+      ],
+      [
+       "*tú — tu*",
+       "du — däin, deng"
+      ],
+      [
+       "*mí — mi*",
+       "mir, mech (no enger Präpositioun) — mäin, meng"
+      ],
+      [
+       "*té — te*",
+       "den Téi — dir, dech"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué no comes? — Porque no tengo hambre.",
+       "Firwat ëss du net? — Well ech keen Honger hunn."
+      ],
+      [
+       "Sí, voy si tú vas.",
+       "Jo, ech ginn, wann s du gees."
+      ],
+      [
+       "El libro es de él.",
+       "D’Buch gehéiert him."
+      ],
+      [
+       "Este té es para mí.",
+       "Dësen Téi ass fir mech."
+      ],
+      [
+       "No sé cuándo viene Ana.",
+       "Ech weess net, wéini d’Ana kënnt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Am leschte Saz steet kee Fragezeechen, awer d’Fro („wéini?“) bleift, dofir schreift ee *cuándo*. Genee esou: *No sé qué hacer.* — Ech weess net, wat ech maache soll. Esou ass et och bei *dónde*, *cómo* a *quién*."
+    },
+    {
+     "t": "text",
+     "s": "D’Wuert *solo* (nëmmen; eleng) brauch haut keen Accent méi. A verschiddenen Texter gesäis du nach *sólo* — „nëmmen“."
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "Den Accent weist och d’Persoun an d’Zäit:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*envío — envió*",
+       "ech schécken — hien huet geschéckt"
+      ],
+      [
+       "*busque — busqué*",
+       "sicht! (héiflech) — ech hu gesicht"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Gëschter hunn ech den Heft gesicht.",
+       "Ayer busqué el cuaderno."
+      ],
+      [
+       "Gëschter hunn ech ugefaangen ze schaffen.",
+       "Ayer empecé a trabajar."
+      ],
+      [
+       "Ech huelen ëmmer d’Mutz. (mat *coger*)",
+       "Siempre cojo el gorro."
+      ],
+      [
+       "D’Fësch sinn am Waasser.",
+       "Los peces están en el agua."
+      ],
+      [
+       "Ech schécken der Bomi e Cadeau. (mat *enviar*)",
+       "Le envío un regalo a la abuela."
+      ],
+      [
+       "D’Schüler si glécklech. (mat *ser*)",
+       "Los alumnos son felices."
+      ],
+      [
+       "Firwat kräischs du?",
+       "¿Por qué lloras?"
+      ],
+      [
+       "Ech weess net, wou de Schlëssel ass.",
+       "No sé dónde está la llave."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Säit „Vergaangenheet“"
+}
