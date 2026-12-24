@@ -4,7 +4,7 @@
   "level": "A2",
   "es": "suelto",
   "type": "POLY",
-  "translation": "Løs • Småpenge • Enkeltvis, løs",
+  "translation": "Løs • Småpenge • Enkeltvis",
   "forms": [
    "suelto",
    "suelta",
@@ -57,7 +57,7 @@
   ],
   "tip": [
    "Handler det om at betale, er det småpenge, men med pelo, botón eller perro er det udslået eller løs.",
-   "Det modsatte er om hår recogido: el pelo recogido — opsat hår."
+   "Når det gælder hår, er det modsatte recogido: el pelo recogido — opsat hår."
   ],
   "important": [
    "Fritid eller en ledig plads er libre, ikke suelto.",
@@ -7429,7 +7429,7 @@
   ],
   "explanation": [
    "Hovedidé: discutir betyder at diskutere eller drøfte, men også at skændes.",
-   "Med nogen hedder discutir con, om noget hedder discutir sobre eller discutir por: Discuten por dinero.",
+   "At skændes med nogen hedder discutir con, og at diskutere eller skændes om noget hedder discutir sobre eller discutir por: Discuten por dinero.",
    "Verbet er regelmæssigt: discuto, discutes, discute."
   ],
   "examples": [
@@ -7496,6 +7496,10 @@
       "discutir sobre",
       "discutir por",
       "Discuten por dinero."
+     ],
+     "purple": [
+      "skændes",
+      "diskutere"
      ]
     },
     {
@@ -7658,7 +7662,7 @@
    "raras"
   ],
   "explanation": [
-   "Hovedidé: raro betyder som regel mærkelig, men også sjælden når man kun ser noget meget lidt.",
+   "Hovedidé: raro betyder som regel mærkelig, men også sjælden når noget næsten aldrig forekommer.",
    "Ser raro er at være mærkelig af natur, estar raro er at opføre sig mærkeligt i dag.",
    "Formerne retter sig efter substantivet: raro, rara, raros, raras."
   ],

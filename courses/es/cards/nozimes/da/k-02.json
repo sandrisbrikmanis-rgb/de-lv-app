@@ -2067,7 +2067,7 @@
   "examples": [
    {
     "es": "¿Me da una bolsa, por favor?",
-    "lv": "Vil du give mig en pose, tak?"
+    "lv": "Må jeg få en pose, tak?"
    },
    {
     "es": "He metido la ropa en una bolsa de viaje.",
@@ -4399,7 +4399,7 @@
   "comparison": [
    {
     "word": "la entrada",
-    "meaning": "indgang; billet",
+    "meaning": "indgang; entré; billet",
     "example": "La entrada es gratis. – Entréen er gratis."
    },
    {
@@ -4522,6 +4522,7 @@
      "meaning": {
       "purple": [
        "indgang",
+       "entré",
        "billet"
       ]
      }
@@ -5987,7 +5988,7 @@
   "level": "A2",
   "es": "la aventura",
   "type": "POLY",
-  "translation": "Eventyr • Affære",
+  "translation": "Eventyr (oplevelse) • Affære",
   "forms": [
    "aventura",
    "aventuras"
@@ -6008,7 +6009,7 @@
    },
    {
     "es": "Me gustan los libros de aventuras.",
-    "lv": "Jeg kan lide bøger om eventyr."
+    "lv": "Jeg kan lide eventyrromaner."
    },
    {
     "es": "Cuéntame tus aventuras en África.",
@@ -6106,7 +6107,7 @@
      },
      "lv": {
       "purple": [
-       "eventyr"
+       "eventyrromaner"
       ]
      }
     },

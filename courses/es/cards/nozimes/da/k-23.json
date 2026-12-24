@@ -6235,7 +6235,7 @@
    },
    {
     "es": "Tiene que firmar la solicitud aquí.",
-    "lv": "De skal skrive under på ansøgningen her."
+    "lv": "Du skal skrive under på ansøgningen her."
    },
    {
     "es": "La universidad recibe muchas solicitudes.",
@@ -7612,7 +7612,7 @@
   ],
   "explanation": [
    "Hovedidé: aliento er ånde eller vejr, men i overført betydning er det opmuntring der giver kræfter.",
-   "Om ånde: mal aliento — dårlig ånde, sin aliento — forpustet, uden vejr.",
+   "Om ånde: mal aliento — dårlig ånde, sin aliento — forpustet, uden at kunne få vejret.",
    "Om opmuntring: dar aliento a alguien — at opmuntre nogen, palabras de aliento — ord til opmuntring."
   ],
   "examples": [
@@ -7660,7 +7660,7 @@
   ],
   "important": [
    "At opmuntre en ven hedder til daglig oftere dar ánimos eller animar, og tilhængere råber ¡Ánimo!, ikke »¡Aliento!«.",
-   "»Uden vejr« hedder sin aliento, uden artikel."
+   "»Forpustet« hedder sin aliento, uden artikel."
   ],
   "sectionAccents": {
    "explanation": [
@@ -7681,7 +7681,7 @@
      ],
      "purple": [
       "ånde",
-      "vejr"
+      "vejret"
      ]
     },
     {
@@ -7827,9 +7827,6 @@
     {
      "blue": [
       "sin aliento"
-     ],
-     "purple": [
-      "vejr"
      ]
     }
    ]
@@ -8556,11 +8553,11 @@
    },
    {
     "es": "Tiene que acompañar una copia del pasaporte.",
-    "lv": "De skal vedlægge en kopi af passet."
+    "lv": "Du skal vedlægge en kopi af passet."
    },
    {
     "es": "A la carta la acompañan dos fotos.",
-    "lv": "Der er vedlagt to fotos til brevet."
+    "lv": "Der er vedlagt to fotos i brevet."
    }
   ],
   "comparison": [

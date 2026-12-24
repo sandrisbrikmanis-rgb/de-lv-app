@@ -4827,7 +4827,7 @@
   "level": "A1",
   "es": "el cuello",
   "type": "POLY",
-  "translation": "Hals • Krave",
+  "translation": "Hals, nakke • Krave",
   "forms": [
    "cuello"
   ],
@@ -4839,7 +4839,7 @@
   "examples": [
    {
     "es": "Me duele el cuello.",
-    "lv": "Jeg har ondt i halsen."
+    "lv": "Jeg har ondt i nakken."
    },
    {
     "es": "El cuello de la camisa está sucio.",
@@ -4881,7 +4881,7 @@
   ],
   "important": [
    "Hvis du er forkølet og har ondt i svælget, siger du Me duele la garganta, ikke Me duele el cuello.",
-   "Me duele el cuello betyder at det gør ondt i halsens muskler, for eksempel når man har ligget skævt om natten."
+   "Me duele el cuello betyder at man har ondt i nakken eller i halsens muskler, for eksempel når man har ligget skævt om natten."
   ],
   "sectionAccents": {
    "explanation": [
@@ -4922,7 +4922,7 @@
      },
      "lv": {
       "purple": [
-       "halsen"
+       "nakken"
       ]
      }
     },
@@ -5045,6 +5045,7 @@
       "Me duele el cuello"
      ],
      "purple": [
+      "nakken",
       "halsens"
      ]
     }
@@ -7410,7 +7411,7 @@
    "En kvadratmeter er el metro cuadrado."
   ],
   "important": [
-   "Når man kører med den, siger man en metro, ikke »con metro«.",
+   "Når man kører med metroen, siger man en metro, ikke »con metro«.",
    "På dansk er meter og metro to forskellige ord. På spansk hedder begge dele metro."
   ],
   "sectionAccents": {
@@ -7566,6 +7567,9 @@
     {
      "blue": [
       "en metro"
+     ],
+     "purple": [
+      "metroen"
      ]
     },
     {
@@ -9688,7 +9692,7 @@
    },
    {
     "es": "El punto de este jersey es muy fino.",
-    "lv": "Denne sweater er meget fin i strikken."
+    "lv": "Strikken i denne sweater er meget fintmasket."
    },
    {
     "es": "Le han dado cinco puntos en la rodilla.",
@@ -9780,7 +9784,7 @@
      },
      "lv": {
       "purple": [
-       "strikken"
+       "Strikken"
       ]
      }
     },
@@ -10162,7 +10166,7 @@
    {
     "word": "enviar",
     "meaning": "sende",
-    "example": "Envíe su solicitud por correo. – Send Deres ansøgning med posten."
+    "example": "Envíe su solicitud por correo. – Send din ansøgning med posten."
    },
    {
     "word": "pedir",

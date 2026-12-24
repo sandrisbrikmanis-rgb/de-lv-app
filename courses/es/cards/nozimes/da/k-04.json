@@ -1386,13 +1386,13 @@
   "level": "A2",
   "es": "la entrega",
   "type": "POLY",
-  "translation": "Levering • Overrækkelse • Hengivenhed",
+  "translation": "Levering • Overrækkelse • Opofrelse",
   "forms": [
    "entrega"
   ],
   "explanation": [
    "Hovedidé: entrega er en levering — når en vare bliver bragt hjem til dig — og også en overrækkelse af en pris eller et diplom.",
-   "Når det handler om mennesker, er entrega hengivenhed: at man lægger alle sine kræfter i arbejdet eller i at hjælpe andre.",
+   "Når det handler om mennesker, er entrega opofrelse: at man lægger alle sine kræfter i arbejdet eller i at hjælpe andre.",
    "Ordet kommer af entregar — aflevere, overrække."
   ],
   "examples": [
@@ -1406,7 +1406,7 @@
    },
    {
     "es": "Cuida a los enfermos con mucha entrega.",
-    "lv": "Hun plejer de syge med stor hengivenhed."
+    "lv": "Hun plejer de syge med stor opofrelse."
    },
    {
     "es": "La entrega a domicilio es gratis.",
@@ -1435,7 +1435,7 @@
    }
   ],
   "tip": [
-   "Med paquete eller a domicilio er det en levering, med premios eller diplomas en overrækkelse og med con mucha er det hengivenhed.",
+   "Med paquete eller a domicilio er det en levering, med premios eller diplomas en overrækkelse og med con mucha er det opofrelse.",
    "La fecha de entrega er i skolen afleveringsfristen for en opgave."
   ],
   "important": [
@@ -1458,7 +1458,7 @@
       "entrega"
      ],
      "purple": [
-      "hengivenhed"
+      "opofrelse"
      ]
     },
     {
@@ -1503,7 +1503,7 @@
      },
      "lv": {
       "purple": [
-       "hengivenhed"
+       "opofrelse"
       ]
      }
     },
@@ -1584,7 +1584,7 @@
      "purple": [
       "levering",
       "overrækkelse",
-      "hengivenhed"
+      "opofrelse"
      ]
     },
     {
@@ -2794,7 +2794,7 @@
    {
     "word": "la carta",
     "meaning": "menukort; brev",
-    "example": "¿Me trae la carta, por favor? – Må jeg få menukortet?"
+    "example": "¿Me trae la carta, por favor? – Må jeg bede om menukortet?"
    },
    {
     "word": "el plato",
@@ -6458,7 +6458,7 @@
    },
    {
     "word": "llevar",
-    "meaning": "bringe; have på",
+    "meaning": "bringe; bære",
     "example": "Llevo a los niños al colegio. – Jeg følger børnene i skole."
    }
   ],
@@ -6602,7 +6602,7 @@
      "meaning": {
       "purple": [
        "bringe",
-       "have på"
+       "bære"
       ]
      }
     }
@@ -9489,7 +9489,7 @@
    }
   ],
   "tip": [
-   "Se på artiklen: la radio er til at lytte til, el radio er noget, man måler, eller en del af et hjul.",
+   "Se på artiklen: la radio er til at lytte til, el radio er noget man måler, eller en del af et hjul.",
    "En ege går fra midten af hjulet ud til kanten, præcis som en radius i en cirkel."
   ],
   "important": [
