@@ -1,0 +1,408 @@
+{
+ "id": "pagePairsFeelings",
+ "title": "Parovi reči i osećanja",
+ "subtitle": "sentirse, perderse, me da vergüenza",
+ "intro": "Još nekoliko parova sa *se* i bez *se*, sa *ser* i *estar*, i izrazi o tome kako se osećaš i kako se slažeš sa drugima.",
+ "sections": [
+  {
+   "title": "Kratak pregled",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy me siento mal.",
+       "Danas se osećam loše."
+      ],
+      [
+       "Me da vergüenza cantar.",
+       "Sramota me je da pevam."
+      ],
+      [
+       "Estoy de acuerdo contigo.",
+       "Slažem se s tobom."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Reči",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "mal",
+       "loše"
+      ],
+      [
+       "el frío",
+       "hladnoća"
+      ],
+      [
+       "el abrigo",
+       "kaput"
+      ],
+      [
+       "la empresa",
+       "preduzeće, firma"
+      ],
+      [
+       "siempre",
+       "uvek"
+      ],
+      [
+       "el lunes",
+       "ponedeljak; u ponedeljak"
+      ],
+      [
+       "el humor",
+       "raspoloženje; humor"
+      ],
+      [
+       "el vecino",
+       "komšija"
+      ],
+      [
+       "el español",
+       "španski (jezik)"
+      ],
+      [
+       "el inglés",
+       "engleski jezik"
+      ],
+      [
+       "la fiebre",
+       "temperatura, groznica (kad je neko bolestan)"
+      ],
+      [
+       "la tos",
+       "kašalj"
+      ],
+      [
+       "la palabra",
+       "reč"
+      ],
+      [
+       "su",
+       "njegov, njen; svoj"
+      ],
+      [
+       "otro, otra",
+       "drugi, druga"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Parovi sa *se* i bez *se*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sentir* — *sentirse*",
+       "osećati (nešto) — osećati se"
+      ],
+      [
+       "*quitar* — *quitarse*",
+       "skloniti, ukloniti — skinuti sa sebe"
+      ],
+      [
+       "*perder* — *perderse*",
+       "izgubiti, propustiti — izgubiti se, zalutati"
+      ],
+      [
+       "*despedir* — *despedirse de*",
+       "otpustiti s posla — oprostiti se od"
+      ],
+      [
+       "*acordar* — *acordarse de*",
+       "dogovoriti — sećati se, setiti se"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Siento frío en las manos.",
+       "Osećam hladnoću u rukama."
+      ],
+      [
+       "Me siento muy bien aquí.",
+       "Ovde se osećam vrlo dobro."
+      ],
+      [
+       "Me quito el abrigo.",
+       "Skidam kaput."
+      ],
+      [
+       "Pablo siempre pierde las llaves.",
+       "Pablo uvek gubi ključeve."
+      ],
+      [
+       "Siempre me pierdo en esta ciudad.",
+       "Uvek se izgubim u ovom gradu."
+      ],
+      [
+       "La empresa despide a Luis.",
+       "Firma otpušta Luisa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*me siento* može da bude i „osećam se“ (*sentirse*) i „sedam“ (*sentarse*). U drugim licima razlika se vidi: *te sientes* — osećaš se, *te sientas* — sedaš."
+    },
+    {
+     "t": "text",
+     "s": "Kad se odeća oblači ili skida, obično se kaže *el, la*, a ne *mi*: *Me quito el abrigo.* Ni u srpskom tu ne treba „svoj“: „skidam kaput“."
+    }
+   ]
+  },
+  {
+   "title": "Parovi sa *ser* i *estar*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ser libre* — *estar libre*",
+       "biti slobodan, nezavisan — biti slobodan, nezauzet"
+      ],
+      [
+       "*ser abierto* — *estar abierto*",
+       "biti otvoren, društven — biti otvoren (vrata, prodavnica)"
+      ],
+      [
+       "*estar de acuerdo con*",
+       "slagati se sa (imati isto mišljenje)"
+      ],
+      [
+       "*estar de buen humor*",
+       "biti dobro raspoložen"
+      ],
+      [
+       "*estar de mal humor*",
+       "biti loše raspoložen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Está libre esta silla?",
+       "Da li je ova stolica slobodna?"
+      ],
+      [
+       "Elena es muy abierta y habla con todos.",
+       "Elena je vrlo otvorena i razgovara sa svima."
+      ],
+      [
+       "Hoy el abuelo está de buen humor.",
+       "Danas je deda dobro raspoložen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*me da miedo*, *me cae bien*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ovi izrazi se grade isto kao *me gusta*: osobu pokazuju *me, te, le, nos, os, les*, a glagol se slaže sa onim što izaziva osećanje."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me da miedo*",
+       "plašim se (čega)"
+      ],
+      [
+       "*me da vergüenza*",
+       "sramota me je"
+      ],
+      [
+       "*me da pena*",
+       "žao mi je"
+      ],
+      [
+       "*me cae bien, mal*",
+       "(neko) mi je simpatičan, nesimpatičan"
+      ],
+      [
+       "*me sienta bien, mal*",
+       "prija mi, ne prija mi"
+      ],
+      [
+       "*me viene bien, mal*",
+       "odgovara mi, ne odgovara mi (termin)"
+      ],
+      [
+       "*me va bien, mal*",
+       "ide mi dobro, loše",
+       "u ovom značenju obično *va*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me dan miedo los perros.",
+       "Plašim se pasa."
+      ],
+      [
+       "A Ana le cae bien el vecino.",
+       "Ani je komšija simpatičan. (kao osoba)"
+      ],
+      [
+       "El café me sienta mal.",
+       "Kafa mi ne prija."
+      ],
+      [
+       "El lunes me viene bien.",
+       "Ponedeljak mi odgovara."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llevarse bien*, *querer decir*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llevarse bien con*",
+       "dobro se slagati sa"
+      ],
+      [
+       "*llevarse mal con*",
+       "loše se slagati sa"
+      ],
+      [
+       "*querer decir*",
+       "značiti; hteti reći"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me llevo bien con mi hermano.",
+       "Dobro se slažem sa svojim bratom."
+      ],
+      [
+       "¿Qué quiere decir esta palabra?",
+       "Šta znači ova reč?"
+      ],
+      [
+       "¿Qué quieres decir?",
+       "Šta hoćeš da kažeš?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sitnice sa članom",
+   "b": [
+    {
+     "t": "text",
+     "s": "Naziv jezika se piše malim slovom, kao i u srpskom. Iza *hablar* obično stoji bez člana. Bez člana se iza *tener* kaže i *fiebre* i *tos*: *tengo fiebre* — imam temperaturu."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermana habla inglés y español.",
+       "Moja sestra govori engleski i španski."
+      ],
+      [
+       "El niño tiene fiebre y tos.",
+       "Dete ima temperaturu i kašalj."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*el agua* je imenica ženskog roda. *el* stoji samo neposredno ispred nje; drugde se upotrebljavaju ženski oblici: *esta agua, mucha agua, la otra agua*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Esta agua está muy fría.",
+       "Ova voda je vrlo hladna."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pazi sa *gustar* kad je reč o osobi: *me gusta el vecino* često znači da ti se komšija sviđa u ljubavnom smislu, kao i srpsko „sviđa mi se komšija“. Ako ti je samo simpatičan kao osoba, reci *me cae bien*."
+    },
+    {
+     "t": "text",
+     "s": "„Slažem se“ (mislim isto) je *estoy de acuerdo*, a ne *soy de acuerdo*. „Dobro se slažemo“ (u dobrim smo odnosima) je *nos llevamos bien*."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kako se danas osećaš?",
+       "¿Cómo te sientes hoy?"
+      ],
+      [
+       "Ana skida kaput.",
+       "Ana se quita el abrigo."
+      ],
+      [
+       "Ne slažemo se s tobom. (mislimo drugačije)",
+       "No estamos de acuerdo contigo."
+      ],
+      [
+       "Plašim se vuka. (sa *dar*)",
+       "Me da miedo el lobo."
+      ],
+      [
+       "Marija se dobro slaže sa svojom sestrom.",
+       "María se lleva bien con su hermana."
+      ],
+      [
+       "Deca se gube u šumi.",
+       "Los niños se pierden en el bosque."
+      ],
+      [
+       "Da li su vrata otvorena?",
+       "¿Está abierta la puerta?"
+      ],
+      [
+       "Da li govoriš španski?",
+       "¿Hablas español?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se posle stranica „Glagol sa se i bez se“ i „Boli me, zanima me“"
+}
