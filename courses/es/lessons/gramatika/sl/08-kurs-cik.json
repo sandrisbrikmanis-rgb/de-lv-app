@@ -1,0 +1,315 @@
+{
+ "id": "pageWhich",
+ "title": "Kateri in kako",
+ "subtitle": "¿cuál?, ¿qué?, ¡qué…!",
+ "intro": "Z besedo *¿cuál?* vprašamo „kateri od njih?“. Z besedo *¡qué…!* vzkliknemo „kako lepo!“, „kako velik!“.",
+ "sections": [
+  {
+   "title": "Kateri? Kakšen? Kako …!",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿cuál?*, *¿cuáles?*",
+       "kateri, katera? kateri, katere?",
+       "izbira med več možnostmi; samostalnik običajno ne stoji takoj za njim"
+      ],
+      [
+       "*¿qué libro?*",
+       "katera knjiga? kakšna knjiga?",
+       "takoj za besedo *qué* je samostalnik"
+      ],
+      [
+       "*¡qué grande!*",
+       "kako velik!",
+       "vzklik"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu mochila?",
+       "Katera je tvoja torba?"
+      ],
+      [
+       "¿Qué libro lees?",
+       "Katero knjigo bereš?"
+      ],
+      [
+       "¡Qué grande es el perro!",
+       "Kako velik je pes!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tu, tus",
+       "tvoj, tvoja; tvoji, tvoje"
+      ],
+      [
+       "bonito, bonita",
+       "lep, lepa"
+      ],
+      [
+       "el nombre",
+       "ime (človeka)"
+      ],
+      [
+       "la dirección",
+       "naslov"
+      ],
+      [
+       "el número de teléfono",
+       "telefonska številka"
+      ],
+      [
+       "preferir",
+       "imeti raje",
+       "*prefiero*, *prefieres*, *prefiere*"
+      ],
+      [
+       "tarde",
+       "pozno"
+      ],
+      [
+       "el frío",
+       "mraz"
+      ],
+      [
+       "la suerte",
+       "sreča"
+      ],
+      [
+       "el zapato",
+       "čevelj"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¿cuál?* — kateri od njih?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Z besedo *¿cuál?* vprašamo, kadar je treba izbrati med več možnostmi. Če v odgovoru pričakuješ več stvari, reci *¿cuáles?*. Oblika je za moški in ženski spol enaka."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál quieres, el rojo o el azul?",
+       "Katerega hočeš — rdečega ali modrega?"
+      ],
+      [
+       "¿Cuál de las casas es más vieja?",
+       "Katera od hiš je starejša?"
+      ],
+      [
+       "¿Cuáles son tus zapatos?",
+       "Kateri so tvoji čevlji?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Z vprašanjem *¿cuál es…?* vprašamo tudi po imenu, naslovu ali številki. V slovenščini takrat pogosto rečemo „kakšen?“ ali „kako?“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu nombre?",
+       "Kako ti je ime? (dobesedno: katero je tvoje ime)"
+      ],
+      [
+       "¿Cuál es tu dirección?",
+       "Kakšen je tvoj naslov?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Z vprašanjem *¿qué es…?* prosimo za razlago, kaj nekaj je: *¿Qué es un granero?* — Kaj je skedenj?"
+    }
+   ]
+  },
+  {
+   "title": "Pred samostalnikom — *¿qué?*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Če je takoj za vprašalnico samostalnik, običajno rečemo *qué*, tudi kadar v slovenščini vprašamo „kateri?“. *qué* se ne spreminja. Predlog stoji pred njim: *¿en qué…?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué color te gusta más?",
+       "Katera barva ti je najbolj všeč?"
+      ],
+      [
+       "¿Qué día viene la abuela?",
+       "Kateri dan pride babica?"
+      ],
+      [
+       "¿En qué planta vives?",
+       "V katerem nadstropju živiš?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡qué…!* — kako …!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Za besedo *qué* stoji pridevnik ali beseda, kot sta *bien* in *tarde*. Nato sledi glagol."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué altos son los árboles!",
+       "Kako visoka so drevesa!"
+      ],
+      [
+       "¡Qué bien cantas!",
+       "Kako dobro poješ!"
+      ],
+      [
+       "¡Qué tarde es!",
+       "Kako pozno je!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Za besedo *qué* lahko stoji tudi samostalnik. Če je zraven pridevnik, je med njima pogosto *más*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué frío!",
+       "Kakšen mraz!"
+      ],
+      [
+       "¡Qué suerte tienes!",
+       "Kakšno srečo imaš!"
+      ],
+      [
+       "¡Qué flores más bonitas!",
+       "Kako lepe cvetlice!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ustaljeni vzkliki, ki jih boš pogosto slišal:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "¡Qué bien!",
+       "Kako lepo! Super!"
+      ],
+      [
+       "¡Qué pena!",
+       "Kakšna škoda!"
+      ],
+      [
+       "¡Qué rico!",
+       "Kako okusno!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pomembno",
+   "b": [
+    {
+     "t": "text",
+     "s": "Če sprašujemo po številu ali količini („koliko?“), rečemo *cuánto*, *cuánta*, *cuántos*, *cuántas*. Če se čudimo lastnosti, v slovenščini vzkliknemo „kako“, v španščini pa *qué*, ne *cómo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuántos años tienes?",
+       "Koliko si star?"
+      ],
+      [
+       "¡Qué alto eres!",
+       "Kako visok si!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kadar vprašamo „kdo?“, torej po človeku, rečemo *¿quién?*: *¿Quién canta?* — Kdo poje?"
+    },
+    {
+     "t": "text",
+     "s": "V vprašanjih in vzklikih *qué*, *cuál* in *cuánto* pišemo z naglasnim znamenjem."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Katera je tvoja hiša?",
+       "¿Cuál es tu casa?"
+      ],
+      [
+       "Kateri so tvoji ključi?",
+       "¿Cuáles son tus llaves?"
+      ],
+      [
+       "Katero pesem poješ?",
+       "¿Qué canción cantas?"
+      ],
+      [
+       "Kakšna je tvoja telefonska številka?",
+       "¿Cuál es tu número de teléfono?"
+      ],
+      [
+       "Katerega (psa) imaš raje — velikega ali majhnega?",
+       "¿Cuál prefieres, el grande o el pequeño?"
+      ],
+      [
+       "Kako majhna je hiša!",
+       "¡Qué pequeña es la casa!"
+      ],
+      [
+       "Kako dobro rišeš!",
+       "¡Qué bien dibujas!"
+      ],
+      [
+       "Kako lep vrt! (z besedo *más*)",
+       "¡Qué jardín más bonito!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po 20. lekciji"
+}

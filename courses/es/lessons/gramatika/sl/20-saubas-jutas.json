@@ -1,0 +1,385 @@
+{
+ "id": "pageDoubt",
+ "title": "Dvom, želje, čustva, „tudi če“",
+ "subtitle": "dudo que venga, ojalá venga, aunque llueva",
+ "intro": "Kadar dvomiš, si nekaj želiš ali poveš, kako se počutiš, glagol v španščini pogosto spremeni obliko.",
+ "sections": [
+  {
+   "title": "Dejstvo ali ne?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Če nekaj poveš kot dejstvo, uporabi navadno obliko: *viene*. Če dvomiš, si nekaj želiš ali poveš, kaj ob tem čutiš, uporabi subjunktiv (*subjuntivo*): *venga*. Kako se tvori, uči stran „Hočem, da …“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que Pablo viene hoy.",
+       "Mislim, da bo Pablo danes prišel."
+      ],
+      [
+       "No creo que Pablo venga hoy.",
+       "Ne mislim, da bo Pablo danes prišel."
+      ],
+      [
+       "Siento que Pablo no venga hoy.",
+       "Žal mi je, da Pablo danes ne pride."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*venga* lahko pomeni „pride“ ali „bo prišel“. Za to, kar šele bo, v slovenščini pogosto uporabimo prihodnjik, v španščini pa ostane *venga*."
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dudar",
+       "dvomiti"
+      ],
+      [
+       "creer",
+       "misliti, verjeti"
+      ],
+      [
+       "sentir → *siento*",
+       "čutiti; obžalovati"
+      ],
+      [
+       "alegrarse de",
+       "veseliti se (česa)"
+      ],
+      [
+       "tener miedo de",
+       "biti strah (česa), bati se"
+      ],
+      [
+       "seguro, segura",
+       "prepričan, prepričana"
+      ],
+      [
+       "es verdad",
+       "res je"
+      ],
+      [
+       "posible",
+       "mogoč, mogoče"
+      ],
+      [
+       "quizás, tal vez",
+       "morda"
+      ],
+      [
+       "a lo mejor",
+       "mogoče"
+      ],
+      [
+       "ojalá",
+       "ko bi le, upajmo, da"
+      ],
+      [
+       "aunque",
+       "čeprav; tudi če"
+      ],
+      [
+       "llover → *llueve*, *llueva*",
+       "deževati"
+      ],
+      [
+       "hace buen tiempo",
+       "vreme je lepo"
+      ],
+      [
+       "mañana",
+       "jutri"
+      ],
+      [
+       "la tienda",
+       "trgovina"
+      ],
+      [
+       "cansado, cansada",
+       "utrujen, utrujena"
+      ],
+      [
+       "siempre",
+       "vedno"
+      ],
+      [
+       "abierto, abierta",
+       "odprt, odprta"
+      ],
+      [
+       "su",
+       "njegov, njen; svoj"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dvom: *dudo que*, *no creo que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dudo que*",
+       "dvomim, da"
+      ],
+      [
+       "*no creo que*",
+       "ne mislim, da"
+      ],
+      [
+       "*es posible que*",
+       "mogoče je, da"
+      ],
+      [
+       "*no es verdad que*",
+       "ni res, da"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dudo que la tienda esté abierta.",
+       "Dvomim, da je trgovina odprta."
+      ],
+      [
+       "No creo que llueva mañana.",
+       "Ne mislim, da bo jutri deževalo."
+      ],
+      [
+       "Es posible que el abuelo esté enfermo.",
+       "Mogoče je, da je dedek bolan."
+      ],
+      [
+       "No es verdad que Ana viva en Sevilla.",
+       "Ni res, da Ana živi v Sevilli."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Če si prepričan, ostane navadna oblika. Tako je za zvezami *creo que*, *es verdad que*, *estoy seguro de que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que el abuelo está enfermo.",
+       "Mislim, da je dedek bolan."
+      ],
+      [
+       "Estoy seguro de que Ana vive en Madrid.",
+       "Prepričan sem, da Ana živi v Madridu. (ženska reče *segura*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Za besedami *quizás* in *tal vez* sta primerni obe obliki; s subjunktivom zveni malo manj gotovo. Za zvezo *a lo mejor* uporabljamo navadno obliko."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quizás venga Elena.",
+       "Morda pride Elena."
+      ],
+      [
+       "A lo mejor viene Elena.",
+       "Mogoče pride Elena."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Želje: *ojalá*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*ojalá* pomeni „ko bi le“ ali „upajmo, da“. Za njim uporabljamo subjunktiv. Besedo *que* lahko dodamo ali izpustimo: *ojalá venga* in *ojalá que venga* pomenita isto."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga buen tiempo mañana!",
+       "Ko bi le bilo jutri lepo vreme!"
+      ],
+      [
+       "¡Ojalá encuentres la llave!",
+       "Ko bi le našel ključ! (ti)"
+      ],
+      [
+       "Ojalá la abuela esté mejor.",
+       "Upajmo, da je babici bolje."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Čustva: *siento que*, *me alegro de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tu uporabljamo subjunktiv tudi za to, kar se res dogaja. Bistveno ni dejstvo samo po sebi, ampak to, kaj ob njem čutiš."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siento que*",
+       "žal mi je, da"
+      ],
+      [
+       "*me alegro de que*",
+       "veseli me, da"
+      ],
+      [
+       "*me gusta que*",
+       "všeč mi je, da"
+      ],
+      [
+       "*tengo miedo de que*",
+       "strah me je, da"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Siento que estés enfermo.",
+       "Žal mi je, da si bolan."
+      ],
+      [
+       "Me alegro de que estéis aquí.",
+       "Veseli me, da ste tukaj."
+      ],
+      [
+       "Me gusta que me escribas cartas.",
+       "Všeč mi je, da mi pišeš pisma."
+      ],
+      [
+       "Tengo miedo de que el perro salga a la calle.",
+       "Strah me je, da bo šel pes na ulico."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Če oba dela govorita o istem človeku, običajno zadostuje nedoločnik brez veznika *que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me alegro de estar aquí.",
+       "Veseli me, da sem tukaj."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*aunque*: „čeprav“ in „tudi če“",
+   "b": [
+    {
+     "t": "text",
+     "s": "Z navadno obliko *aunque* pomeni „čeprav“: to je dejstvo. S subjunktivom običajno pomeni „tudi če“: ne vemo, ali to drži ali bo držalo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque llueve, voy a la playa.",
+       "Čeprav dežuje, grem na plažo."
+      ],
+      [
+       "Aunque mañana llueva, voy a la playa.",
+       "Tudi če bo jutri deževalo, bom šel na plažo."
+      ],
+      [
+       "Aunque está cansado, Luis trabaja.",
+       "Čeprav je Luis utrujen, dela."
+      ],
+      [
+       "Aunque esté cansado, Luis siempre ayuda a su madre.",
+       "Tudi če je Luis utrujen, vedno pomaga svoji materi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pomembno",
+   "b": [
+    {
+     "t": "text",
+     "s": "V slovenščini se „mislim, da pride“ in „ne mislim, da pride“ končata enako. V španščini se oblika spremeni: *creo que viene*, toda *no creo que venga*."
+    },
+    {
+     "t": "text",
+     "s": "*siento que* lahko pomeni tudi „čutim, da“. Takrat uporabimo navadno obliko: *Siento que estás cansado.* — Čutim, da si utrujen. Z obliko *estés* bi to pomenilo „žal mi je, da si utrujen“."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dvomim, da je Pablo doma.",
+       "Dudo que Pablo esté en casa."
+      ],
+      [
+       "Ne mislim, da je to res.",
+       "No creo que sea verdad."
+      ],
+      [
+       "Mislim, da je to res.",
+       "Creo que es verdad."
+      ],
+      [
+       "Ko bi le jutri ne deževalo!",
+       "¡Ojalá no llueva mañana!"
+      ],
+      [
+       "Žal mi je, da ne moreš priti.",
+       "Siento que no puedas venir."
+      ],
+      [
+       "Veseli me, da si v redu.",
+       "Me alegro de que estés bien."
+      ],
+      [
+       "Mogoče je, da María danes dela.",
+       "Es posible que María trabaje hoy."
+      ],
+      [
+       "Tudi če bo deževalo, bomo šli v gozd. (glavni del v sedanjiku)",
+       "Aunque llueva, vamos al bosque."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po strani „Hočem, da …“"
+}

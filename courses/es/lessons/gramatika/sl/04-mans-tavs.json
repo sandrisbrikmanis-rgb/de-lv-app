@@ -1,0 +1,363 @@
+{
+ "id": "pagePossessives",
+ "title": "Moj, tvoj, njegov",
+ "subtitle": "mi, tu, su, mío",
+ "intro": "Svojilni zaimki pokažejo, komu kaj pripada. V španščini imamo kratko obliko pred samostalnikom in dolgo obliko, ki lahko stoji sama.",
+ "sections": [
+  {
+   "title": "Kratka in dolga oblika",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mi libro*",
+       "moja knjiga",
+       "kratka oblika: pred samostalnikom"
+      ],
+      [
+       "*El libro es mío.*",
+       "Knjiga je moja.",
+       "dolga oblika: za njo ni samostalnika"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano vive en Riga.",
+       "Moj brat živi v Rigi."
+      ],
+      [
+       "¿Dónde está tu mochila?",
+       "Kje je tvoja torba?"
+      ],
+      [
+       "Este bolígrafo es mío.",
+       "Ta kemični svinčnik je moj."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "los padres",
+       "starši"
+      ],
+      [
+       "el abrigo",
+       "plašč"
+      ],
+      [
+       "el paraguas",
+       "dežnik"
+      ],
+      [
+       "las gafas",
+       "očala"
+      ],
+      [
+       "la maleta",
+       "kovček"
+      ],
+      [
+       "el vecino, la vecina",
+       "sosed, soseda"
+      ],
+      [
+       "el nombre",
+       "ime (človeka)"
+      ],
+      [
+       "nuevo, nueva",
+       "nov, nova"
+      ],
+      [
+       "simpático, simpática",
+       "prijazen, prijazna"
+      ],
+      [
+       "¿de quién?",
+       "čigav?"
+      ],
+      [
+       "¿cuál?",
+       "kateri?, kakšen?"
+      ],
+      [
+       "los hijos",
+       "otroci (sinovi in hčere); tudi sinovi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mi, tu, su* — pred samostalnikom",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "ena stvar",
+      "več stvari"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mi",
+       "mis"
+      ],
+      [
+       "tú",
+       "tu",
+       "tus"
+      ],
+      [
+       "él / ella",
+       "su",
+       "sus"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "su",
+       "sus"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Končnica *-s* pokaže, da je več stvari, ne pa da je več lastnikov: *su libro* — njegova, njena ali njihova knjiga, *sus libros* — njegove, njene ali njihove knjige."
+    },
+    {
+     "t": "text",
+     "s": "Po spolu se spreminjata samo *nuestro* in *vuestro*, in sicer se ujemata s stvarjo: *nuestro coche*, *nuestra casa*. Pred svojilnimi zaimki te vrste člena ni: *mi casa*, ne *la mi casa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mis padres trabajan mucho.",
+       "Moji starši veliko delajo."
+      ],
+      [
+       "Tus amigos son muy simpáticos.",
+       "Tvoji prijatelji so zelo prijazni."
+      ],
+      [
+       "Nuestra casa es pequeña.",
+       "Naša hiša je majhna."
+      ],
+      [
+       "¿Vuestros hijos van a la escuela?",
+       "Ali vaši otroci hodijo v šolo?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V Mehiki ne uporabljajo zaimka *vosotros*, zato tam namesto *vuestro* rečejo *su*."
+    }
+   ]
+  },
+  {
+   "title": "*su* — njegov, njen, njihov ali Vaš",
+   "b": [
+    {
+     "t": "text",
+     "s": "*su* lahko pomeni zelo veliko. Pomen običajno razberemo iz pogovora. Če je treba povedati jasneje, rečemo *de él, de ella, de ellos, de usted* ali človeka imenujemo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Señora García, ¿es este su abrigo?",
+       "Gospa García, ali je to Vaš plašč?"
+      ],
+      [
+       "Luis y Ana viven aquí. La casa es de ella.",
+       "Luis in Ana živita tukaj. Hiša je njena."
+      ],
+      [
+       "El coche de Pablo es nuevo.",
+       "Pablov avto je nov."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mío, tuyo, suyo* — brez samostalnika za njim",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "ena stvar",
+      "več stvari"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mío, mía",
+       "míos, mías"
+      ],
+      [
+       "tú",
+       "tuyo, tuya",
+       "tuyos, tuyas"
+      ],
+      [
+       "él / ella",
+       "suyo, suya",
+       "suyos, suyas"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "suyo, suya",
+       "suyos, suyas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Te oblike se s stvarjo ujemajo v spolu in številu: *el abrigo es mío*, *la maleta es mía*, *las gafas son mías*. Za glagolom *ser* člena običajno ni."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Es tuyo este paraguas?",
+       "Ali je ta dežnik tvoj?"
+      ],
+      [
+       "Estas llaves no son mías.",
+       "Ti ključi niso moji."
+      ],
+      [
+       "Mi coche es rojo y el tuyo es azul.",
+       "Moj avto je rdeč, tvoj pa je moder."
+      ],
+      [
+       "Elena es amiga mía.",
+       "Elena je moja prijateljica. (ena od mojih prijateljic)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "S členom samostalnika ni treba ponoviti: *el mío, la mía, los tuyos* — moj, moja, tvoji. Dolga oblika lahko stoji tudi za samostalnikom: *un amigo mío* — neki moj prijatelj."
+    }
+   ]
+  },
+  {
+   "title": "Čigavo je to?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vprašamo *¿De quién es …?*, če je stvar ena, in *¿De quién son …?*, če jih je več. Odgovorimo *Es de* + človek ali *Es mío*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿De quién es este abrigo? — Es de mi hermana.",
+       "Čigav je ta plašč? — Moje sestre."
+      ],
+      [
+       "¿De quién son estas gafas? — Son mías.",
+       "Čigava so ta očala? — Moja so."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pomembno",
+   "b": [
+    {
+     "t": "text",
+     "s": "Slovenski „svoj“ v španščini nima posebne besede. Rečemo *mi, tu, su* glede na to, kdo kaj dela: *Busco mi libro.* — Iščem svojo knjigo. *Pablo busca su libro.* — Pablo išče svojo knjigo (ali knjigo koga drugega — to razberemo iz pogovora)."
+    },
+    {
+     "t": "text",
+     "s": "Pri delih telesa in oblačilih, ki jih imamo na sebi, pogosto uporabimo člen, ne *mi*: *Levanto la mano.* — Dvignem roko."
+    },
+    {
+     "t": "text",
+     "s": "Naglasno znamenje spremeni pomen: *tu* — tvoj, *tú* — ti; *mi* — moj, *mí* — mene, meni (za predlogom: *para mí*)."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Moja sestra dela v šoli.",
+       "Mi hermana trabaja en una escuela."
+      ],
+      [
+       "Kje so tvoji ključi?",
+       "¿Dónde están tus llaves?"
+      ],
+      [
+       "Naši sosedje so prijazni.",
+       "Nuestros vecinos son simpáticos."
+      ],
+      [
+       "Kako ti je ime? (dobesedno: katero je tvoje ime)",
+       "¿Cuál es tu nombre?"
+      ],
+      [
+       "Ta kovček ni moj.",
+       "Esta maleta no es mía."
+      ],
+      [
+       "Čigava je ta torba?",
+       "¿De quién es esta mochila?"
+      ],
+      [
+       "To je Pablova torba.",
+       "Es la mochila de Pablo."
+      ],
+      [
+       "María piše svoji materi.",
+       "María le escribe a su madre."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po 20. lekciji"
+}

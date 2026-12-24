@@ -1,0 +1,354 @@
+{
+ "id": "pageLikeGustar",
+ "title": "Boli me, zanima me",
+ "subtitle": "me duele, me interesa",
+ "intro": "Glagol *gustar* že poznaš: *me gusta la sopa* — juha mi tekne. Prav tako se uporablja še več pogosto potrebnih glagolov.",
+ "sections": [
+  {
+   "title": "Tako kot *me gusta*",
+   "b": [
+    {
+     "t": "text",
+     "s": "V slovenščini rečemo „glava me boli“: osebek je glava, ne jaz. V španščini je enako: *me duele la cabeza*. Glagol se ujema s tem, kar boli ali zanima, ne s človekom."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me duele la cabeza.",
+       "Glava me boli."
+      ],
+      [
+       "Me duelen los pies.",
+       "Stopala me bolijo."
+      ],
+      [
+       "¿Te interesa este libro?",
+       "Ali te zanima ta knjiga?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doler (duele, duelen)",
+       "boleti"
+      ],
+      [
+       "interesar",
+       "zanimati"
+      ],
+      [
+       "encantar",
+       "biti zelo všeč"
+      ],
+      [
+       "importar",
+       "biti pomemben, biti mar"
+      ],
+      [
+       "parecer (parece, parecen)",
+       "zdeti se"
+      ],
+      [
+       "faltar",
+       "manjkati"
+      ],
+      [
+       "quedar bien",
+       "pristajati, biti prav"
+      ],
+      [
+       "quedar grande, pequeño",
+       "biti prevelik, premajhen"
+      ],
+      [
+       "la barriga",
+       "trebuh"
+      ],
+      [
+       "el deporte",
+       "šport"
+      ],
+      [
+       "la música",
+       "glasba"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "la idea",
+       "ideja, zamisel"
+      ],
+      [
+       "el dinero",
+       "denar"
+      ],
+      [
+       "el vestido",
+       "obleka"
+      ],
+      [
+       "la camisa",
+       "srajca"
+      ],
+      [
+       "los pantalones",
+       "hlače"
+      ],
+      [
+       "los zapatos",
+       "čevlji"
+      ],
+      [
+       "el vino",
+       "vino"
+      ],
+      [
+       "aburrido, aburrida",
+       "dolgočasen, dolgočasna"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kako se tvori?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "komu?",
+      "ena stvar",
+      "več stvari"
+     ],
+     "rows": [
+      [
+       "a mí",
+       "me",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ti",
+       "te",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a él / a ella",
+       "le",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a nosotros",
+       "nos",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a vosotros",
+       "os",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ellos / a ellas",
+       "les",
+       "duele",
+       "duelen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*me, te, le* … je obvezen, *a mí, a ti* … pa dodamo samo, kadar želimo poudariti ali primerjati. Če človeka imenujemo, pred njim stoji *a*, *le* ali *les* pa običajno ostane. *le* in *les* uporabljamo tudi vljudno: *¿Le duele la cabeza?* — Ali Vas boli glava?"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A Pablo le duele la pierna.",
+       "Pabla boli noga."
+      ],
+      [
+       "A los niños les encanta la música.",
+       "Otrokom je glasba zelo všeč."
+      ],
+      [
+       "A mí me interesa el deporte, pero a ella no.",
+       "Mene šport zanima, nje pa ne."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* stoji pred besedicami *me, te, le*: *No me duele nada.* — Nič me ne boli."
+    }
+   ]
+  },
+  {
+   "title": "Zanima, je všeč, manjka, se zdi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me interesa*",
+       "zanima me"
+      ],
+      [
+       "*me encanta*",
+       "zelo mi je všeč"
+      ],
+      [
+       "*me importa*",
+       "pomembno mi je, mar mi je"
+      ],
+      [
+       "*me parece*",
+       "zdi se mi"
+      ],
+      [
+       "*me falta*",
+       "manjka mi"
+      ],
+      [
+       "*me da igual*",
+       "vseeno mi je"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me encanta cantar.",
+       "Zelo rad pojem."
+      ],
+      [
+       "Nos falta dinero.",
+       "Manjka nam denarja."
+      ],
+      [
+       "La película me parece aburrida.",
+       "Film se mi zdi dolgočasen."
+      ],
+      [
+       "¿Vino o agua? — Me da igual.",
+       "Vino ali vodo? — Vseeno mi je."
+      ],
+      [
+       "Me parece que Ana está enferma.",
+       "Zdi se mi, da je Ana bolna."
+      ],
+      [
+       "No me importa el dinero.",
+       "Denar mi ni pomemben."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Če sledi nedoločnik, uporabimo ednino: *me encanta cantar*. Glagolu *encantar* ne dodajamo besede *mucho*, ker že sam pomeni „biti zelo všeč“."
+    }
+   ]
+  },
+  {
+   "title": "Prav, preveliko, premajhno",
+   "b": [
+    {
+     "t": "text",
+     "s": "Za oblačila in čevlje rečemo *me queda, me quedan*. Pridevnik se ujema s stvarjo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Este vestido te queda muy bien.",
+       "Ta obleka ti zelo dobro pristaja."
+      ],
+      [
+       "Los zapatos me quedan pequeños.",
+       "Čevlji so mi premajhni."
+      ],
+      [
+       "La camisa le queda grande.",
+       "Srajca mu je prevelika."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pomembno",
+   "b": [
+    {
+     "t": "text",
+     "s": "V slovenščini rečemo „zanima me“ in „boli me“ (koga?), toda „všeč mi je“ (komu?). V španščini je v vseh primerih ista vrsta: *me, te, le, nos, os, les*. Zato je „zanima ga“ *le interesa*, ne *lo interesa*."
+    },
+    {
+     "t": "text",
+     "s": "Pri delih telesa uporabljamo člen: *me duele la cabeza*, ne *me duele mi cabeza*. Koga boli, pokaže že *me*."
+    },
+    {
+     "t": "text",
+     "s": "„Mene tudi“ in „meni tudi“ je v takih povedih *a mí también*, „mene tudi ne“ in „meni tudi ne“ pa *a mí tampoco*."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Trebuh me boli.",
+       "Me duele la barriga."
+      ],
+      [
+       "Ali te bolijo roke? (dlani)",
+       "¿Te duelen las manos?"
+      ],
+      [
+       "Dedka boli hrbet.",
+       "Al abuelo le duele la espalda."
+      ],
+      [
+       "To mesto nas zanima.",
+       "Nos interesa esta ciudad."
+      ],
+      [
+       "Maríi so cvetlice zelo všeč.",
+       "A María le encantan las flores."
+      ],
+      [
+       "To se mi zdi dobra ideja.",
+       "Me parece una buena idea."
+      ],
+      [
+       "Manjkata mi dve knjigi.",
+       "Me faltan dos libros."
+      ],
+      [
+       "Hlače so mi prevelike.",
+       "Los pantalones me quedan grandes."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po 19. lekciji"
+}

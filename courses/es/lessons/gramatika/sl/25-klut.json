@@ -1,0 +1,369 @@
+{
+ "id": "pageBecome",
+ "title": "Postati",
+ "subtitle": "ponerse, quedarse, hacerse, volverse, convertirse en",
+ "intro": "V slovenščini pogosto zadostuje ena beseda, „postati“. V španščini glagol izberemo glede na to, kaj in kako se spremeni.",
+ "sections": [
+  {
+   "title": "Pet glagolov",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ponerse*",
+       "postati za nekaj časa",
+       "razpoloženje, videz, zdravje"
+      ],
+      [
+       "*quedarse*",
+       "ostati, postati po nekem dogodku",
+       "sam, tih, slep"
+      ],
+      [
+       "*hacerse*",
+       "postati postopoma ali z lastnim trudom",
+       "poklic, bogat, star"
+      ],
+      [
+       "*volverse*",
+       "postati drugačen",
+       "spremeni se značaj, pogosto za dolgo"
+      ],
+      [
+       "*convertirse en*",
+       "postati nekaj drugega, spremeniti se v",
+       "velika sprememba"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña se puso nerviosa.",
+       "Deklica je postala živčna."
+      ],
+      [
+       "Mi primo se hizo jardinero.",
+       "Moj bratranec je postal vrtnar."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Meje niso stroge: včasih sta primerna dva glagola. Začni s primeri in se jih nauči kot ustaljene izraze."
+    },
+    {
+     "t": "text",
+     "s": "V pretekliku jih uporabljamo pogosto:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me puse*, *se puso*",
+       "postal sem, postal je",
+       "ponerse"
+      ],
+      [
+       "*me quedé*, *se quedó*",
+       "ostal sem, ostal je",
+       "quedarse"
+      ],
+      [
+       "*me hice*, *se hizo*",
+       "postal sem, postal je",
+       "hacerse"
+      ],
+      [
+       "*me volví*, *se volvió*",
+       "postal sem, postal je",
+       "volverse"
+      ],
+      [
+       "*me convertí*, *se convirtió*",
+       "spremenil sem se, spremenil se je",
+       "convertirse"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "nervioso, nerviosa",
+       "živčen, živčna"
+      ],
+      [
+       "triste",
+       "žalosten, žalostna"
+      ],
+      [
+       "solo, sola",
+       "sam, sama"
+      ],
+      [
+       "callado, callada",
+       "tih, tiha"
+      ],
+      [
+       "ciego, ciega",
+       "slep, slepa"
+      ],
+      [
+       "rico, rica",
+       "bogat, bogata"
+      ],
+      [
+       "famoso, famosa",
+       "slaven, slavna"
+      ],
+      [
+       "loco, loca",
+       "nor, nora"
+      ],
+      [
+       "tranquilo, tranquila",
+       "miren, mirna"
+      ],
+      [
+       "vacío, vacía",
+       "prazen, prazna"
+      ],
+      [
+       "el accidente",
+       "nesreča"
+      ],
+      [
+       "el hielo",
+       "led"
+      ],
+      [
+       "el hotel",
+       "hotel"
+      ],
+      [
+       "el pintor",
+       "slikar"
+      ],
+      [
+       "el otoño",
+       "jesen"
+      ],
+      [
+       "con los años",
+       "z leti"
+      ],
+      [
+       "ayer",
+       "včeraj"
+      ],
+      [
+       "siempre",
+       "vedno"
+      ],
+      [
+       "tarde",
+       "pozen, pozno"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ponerse* — za nekaj časa",
+   "b": [
+    {
+     "t": "text",
+     "s": "Za glagolom *ponerse* stoji pridevnik. Ujema se s človekom: *se puso nervioso*, *se puso nerviosa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Elena se puso muy nerviosa.",
+       "Elena je postala zelo živčna."
+      ],
+      [
+       "Luis se ha puesto rojo.",
+       "Luis je zardel. (dobesedno: postal je rdeč)"
+      ],
+      [
+       "El niño se puso enfermo.",
+       "Otrok je zbolel."
+      ],
+      [
+       "En otoño siempre me pongo triste.",
+       "Jeseni vedno postanem žalosten."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*quedarse* — po nekem dogodku",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nekaj se je zgodilo in človek ali stvar ostane v takem stanju. V slovenščini tu pogosto ustreza „ostati“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El abuelo se quedó solo.",
+       "Dedek je ostal sam."
+      ],
+      [
+       "La niña se quedó callada.",
+       "Deklica je utihnila."
+      ],
+      [
+       "La casa se ha quedado vacía.",
+       "Hiša je ostala prazna."
+      ],
+      [
+       "Después del accidente, Mario se quedó ciego.",
+       "Po nesreči je Mario oslepel."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hacerse* — postopoma ali z lastnim trudom",
+   "b": [
+    {
+     "t": "text",
+     "s": "Primeren je samostalnik ali pridevnik. Pred poklicem člena običajno ni."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano se hizo médico.",
+       "Moj brat je postal zdravnik."
+      ],
+      [
+       "El jardinero se hizo rico.",
+       "Vrtnar je obogatel."
+      ],
+      [
+       "Ana y Luis se hicieron amigos.",
+       "Ana in Luis sta postala prijatelja."
+      ],
+      [
+       "Se hace tarde.",
+       "Pozno postaja."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*volverse* in *convertirse en*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*volverse* pogosto rečemo za značaj: človek postane drugačen, kot je bil."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mario se ha vuelto muy perezoso.",
+       "Mario je postal zelo len."
+      ],
+      [
+       "El molinero se volvió loco.",
+       "Mlinar je znorel."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Za glagolom *convertirse* sta potrebna *en* in samostalnik. Tu nekdo ali nekaj postane nekaj drugega."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El agua se convirtió en hielo.",
+       "Voda se je spremenila v led."
+      ],
+      [
+       "La casa vieja se ha convertido en un hotel.",
+       "Stara hiša se je spremenila v hotel."
+      ],
+      [
+       "Goya se convirtió en un pintor famoso.",
+       "Goya je postal slaven slikar."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pomembno",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Hočem postati zdravnik“ je najpreprosteje *Quiero ser médico.*"
+    },
+    {
+     "t": "text",
+     "s": "Včasih je namesto „postati“ poseben glagol, tako kot v slovenščini: *cansarse* — utruditi se, *enfadarse* — razjeziti se."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "María je postala zelo žalostna.",
+       "María se puso muy triste."
+      ],
+      [
+       "Včeraj je Luis zbolel.",
+       "Ayer Luis se puso enfermo."
+      ],
+      [
+       "Babica je ostala sama.",
+       "La abuela se quedó sola."
+      ],
+      [
+       "Moj bratranec je postal mizar.",
+       "Mi primo se hizo carpintero."
+      ],
+      [
+       "Postali so bogati.",
+       "Se hicieron ricos."
+      ],
+      [
+       "Z leti je teta postala bolj mirna. (spremenil se je značaj)",
+       "Con los años, la tía se volvió más tranquila."
+      ],
+      [
+       "Skedenj se je spremenil v šolo.",
+       "El granero se ha convertido en una escuela."
+      ],
+      [
+       "Hočem postati učitelj. (najpreprosteje)",
+       "Quiero ser profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po strani „Preteklost“"
+}

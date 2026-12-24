@@ -1,0 +1,299 @@
+{
+ "id": "pageAccident",
+ "title": "Nehote: pozabil sem, padlo mi je",
+ "subtitle": "se me ha olvidado, se me cayó",
+ "intro": "Kadar se kaj zgodi nehote, v slovenščini rečemo „padlo mi je“ ali „razbilo se mi je“. Španska misel je zelo podobna.",
+ "sections": [
+  {
+   "title": "„Padlo mi je“, ne „vrgel sem“",
+   "b": [
+    {
+     "t": "text",
+     "s": "Rečemo *se*, nato *me, te, le* … (mi, ti, mu) in glagol. Tako pokažemo, da se je nekaj pripetilo, ne pa da je to kdo hotel."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha caído el vaso.",
+       "Kozarec mi je padel na tla."
+      ],
+      [
+       "Se me ha olvidado la llave.",
+       "Pozabil sem ključ. (nehote)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "caerse → *caído*",
+       "pasti"
+      ],
+      [
+       "olvidarse",
+       "pozabiti (nehote)"
+      ],
+      [
+       "romperse → *roto*",
+       "razbiti se, zlomiti se"
+      ],
+      [
+       "quemarse",
+       "zažgati se, prismoditi se"
+      ],
+      [
+       "acabarse",
+       "zmanjkati, končati se"
+      ],
+      [
+       "ocurrirse",
+       "priti na misel"
+      ],
+      [
+       "ayer",
+       "včeraj"
+      ],
+      [
+       "las gafas",
+       "očala"
+      ],
+      [
+       "el móvil",
+       "mobilni telefon"
+      ],
+      [
+       "el café",
+       "kava"
+      ],
+      [
+       "la idea",
+       "ideja, misel"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kako se tvori",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me ha caído*",
+       "padlo mi je"
+      ],
+      [
+       "*se te ha caído*",
+       "padlo ti je"
+      ],
+      [
+       "*se le ha caído*",
+       "padlo mu je, padlo ji je",
+       "tudi „Vam“, če rečeš *usted*"
+      ],
+      [
+       "*se nos ha caído*",
+       "padlo nam je"
+      ],
+      [
+       "*se os ha caído*",
+       "padlo vam je"
+      ],
+      [
+       "*se les ha caído*",
+       "padlo jim je"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*se* se ne spreminja; spreminja se *me, te, le* … Nikalnica *no* stoji čisto spredaj: *No se me ha olvidado.* — Tega nisem pozabil."
+    },
+    {
+     "t": "text",
+     "s": "Glagol se ujema s stvarjo, ne s človekom. Ena stvar — *ha*, več stvari — *han*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha roto el plato.",
+       "Razbil se mi je krožnik."
+      ],
+      [
+       "Se me han roto los platos.",
+       "Razbili so se mi krožniki."
+      ],
+      [
+       "Se te ha olvidado el gorro.",
+       "Pozabil si kapo. (nehote)"
+      ],
+      [
+       "¿Se os han olvidado las llaves?",
+       "Ali ste pozabili ključe? (prijateljem; nehote)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Če človeka imenujemo, pred njim stoji *a*, *le* ali *les* pa ostane:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A María se le ha caído la cuchara.",
+       "Maríi je padla žlica na tla."
+      ],
+      [
+       "A los niños se les ha roto el trineo.",
+       "Otrokom so se zlomile sani."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Včeraj: *se me cayó*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Za to, kar se je zgodilo včeraj ali prej, uporabljamo tisto preteklo obliko, kamor spada *canté* (stran „Preteklost“):"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me cayó* — *se me cayeron*",
+       "padlo mi je",
+       "ena stvar — več stvari"
+      ],
+      [
+       "*se me olvidó* — *se me olvidaron*",
+       "pozabil sem (nehote)"
+      ],
+      [
+       "*se me rompió* — *se me rompieron*",
+       "razbilo se mi je"
+      ],
+      [
+       "*se me quemó* — *se me quemaron*",
+       "zažgalo se mi je"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer se me cayeron las gafas al agua.",
+       "Včeraj so mi očala padla v vodo."
+      ],
+      [
+       "El lunes se le olvidó el cuaderno.",
+       "V ponedeljek je pozabil zvezek. (nehote)"
+      ],
+      [
+       "Ayer se nos quemó la sopa.",
+       "Včeraj se nam je prismodila juha."
+      ],
+      [
+       "A la abuela se le rompió el espejo.",
+       "Babici se je razbilo ogledalo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Še trije pogosti izrazi",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha acabado el café.",
+       "Zmanjkalo mi je kave."
+      ],
+      [
+       "Se me ha ocurrido una idea.",
+       "Na misel mi je prišla ideja."
+      ],
+      [
+       "Se me olvidó llamar a Ana.",
+       "Pozabil sem poklicati Ano."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V zadnji povedi je za zvezo *se me olvidó* nedoločnik: pozabil sem kaj narediti."
+    }
+   ]
+  },
+  {
+   "title": "Pomembno",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vrstni red je *se me*, ne *me se*."
+    },
+    {
+     "t": "text",
+     "s": "*He roto el plato.* pomeni „razbil sem krožnik“: to sem naredil jaz. *Se me ha roto el plato.* pomeni „krožnik se mi je razbil“: to se je pripetilo."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Razbil se mi je kozarec. (pravkar)",
+       "Se me ha roto el vaso."
+      ],
+      [
+       "Danes sem pozabil zvezek. (nehote)",
+       "Hoy se me ha olvidado el cuaderno."
+      ],
+      [
+       "Včeraj ji je padel telefon na tla.",
+       "Ayer se le cayó el móvil."
+      ],
+      [
+       "Ali si pozabil ključ? (danes; nehote)",
+       "¿Se te ha olvidado la llave?"
+      ],
+      [
+       "Zmanjkalo nam je mleka.",
+       "Se nos ha acabado la leche."
+      ],
+      [
+       "Včeraj so se Luisu razbila očala.",
+       "Ayer a Luis se le rompieron las gafas."
+      ],
+      [
+       "Krožniki so mi padli na tla. (pravkar)",
+       "Se me han caído los platos."
+      ],
+      [
+       "Včeraj se mi je zažgal kruh.",
+       "Ayer se me quemó el pan."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po strani „Preteklost“"
+}

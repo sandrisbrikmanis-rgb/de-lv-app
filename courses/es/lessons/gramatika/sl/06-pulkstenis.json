@@ -1,0 +1,388 @@
+{
+ "id": "pageTime",
+ "title": "Ura in čas",
+ "subtitle": "¿Qué hora es? ¿A qué hora?",
+ "intro": "Tukaj se boš naučil povedati, koliko je ura, ob kateri uri se kaj zgodi in čez koliko časa bo to.",
+ "sections": [
+  {
+   "title": "Dve glavni vprašanji",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿Qué hora es?*",
+       "Koliko je ura?",
+       "odgovorimo z besedama *es la* … ali *son las* …"
+      ],
+      [
+       "*¿A qué hora?*",
+       "Ob kateri uri?",
+       "odgovorimo z besedama *a la* … ali *a las* …"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué hora es? — Son las cinco.",
+       "Koliko je ura? — Ura je pet."
+      ],
+      [
+       "¿A qué hora cenas? — A las ocho.",
+       "Ob kateri uri večerjaš? — Ob osmih."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la hora",
+       "ura (60 minut; čas na uri)"
+      ],
+      [
+       "el minuto",
+       "minuta"
+      ],
+      [
+       "el cuarto",
+       "četrt, četrtina"
+      ],
+      [
+       "media",
+       "pol"
+      ],
+      [
+       "once",
+       "enajst"
+      ],
+      [
+       "doce",
+       "dvanajst"
+      ],
+      [
+       "veinte",
+       "dvajset"
+      ],
+      [
+       "la mañana",
+       "jutro, dopoldne"
+      ],
+      [
+       "el mediodía",
+       "poldne"
+      ],
+      [
+       "la tarde",
+       "popoldne"
+      ],
+      [
+       "la noche",
+       "večer, noč"
+      ],
+      [
+       "la medianoche",
+       "polnoč"
+      ],
+      [
+       "el lunes",
+       "v ponedeljek"
+      ],
+      [
+       "el sábado",
+       "v soboto"
+      ],
+      [
+       "estudiar",
+       "učiti se"
+      ],
+      [
+       "la reunión",
+       "sestanek"
+      ],
+      [
+       "el tren",
+       "vlak"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "empezar (empieza)",
+       "začeti, začeti se (začne se)"
+      ],
+      [
+       "cenar",
+       "večerjati"
+      ],
+      [
+       "llamar",
+       "poklicati (po telefonu)"
+      ],
+      [
+       "dormir",
+       "spati"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Koliko je ura?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ena je *es la una*, pri drugih urah rečemo *son las*. Člen *la, las* je potreben, ker mislimo *la hora, las horas*."
+    },
+    {
+     "t": "text",
+     "s": "Do polovice ure minute prištevamo z besedo *y*. Po polovici jih odštevamo od naslednje ure z besedo *menos*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Es la una.*",
+       "Ura je ena.",
+       "1.00"
+      ],
+      [
+       "*Son las dos.*",
+       "Ura je dve.",
+       "2.00"
+      ],
+      [
+       "*Son las dos y diez.*",
+       "Ura je deset čez dve.",
+       "2.10"
+      ],
+      [
+       "*Son las dos y cuarto.*",
+       "Ura je četrt čez dve.",
+       "2.15"
+      ],
+      [
+       "*Son las dos y media.*",
+       "Ura je pol treh.",
+       "2.30"
+      ],
+      [
+       "*Son las tres menos cuarto.*",
+       "Ura je četrt do treh.",
+       "2.45"
+      ],
+      [
+       "*Son las tres menos cinco.*",
+       "Ura je pet do treh.",
+       "2.55"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V Mehiki namesto *menos* pogosto uporabljajo *para*: *cuarto para las tres* — četrt do treh."
+    }
+   ]
+  },
+  {
+   "title": "Ob kateri uri?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pred uro stoji *a*: *a la una*, *a las dos*. Del dneva za uro dodamo s predlogom *de*: *de la mañana, de la tarde, de la noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La reunión es a las cinco de la tarde.",
+       "Sestanek je ob petih popoldne."
+      ],
+      [
+       "El tren sale a las siete y media de la mañana.",
+       "Vlak odpelje ob pol osmih zjutraj."
+      ],
+      [
+       "La película empieza a las nueve menos cuarto.",
+       "Film se začne ob četrt do devetih."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sobre las seis*",
+       "okoli šestih"
+      ],
+      [
+       "*a mediodía*",
+       "opoldne"
+      ],
+      [
+       "*a medianoche*",
+       "opolnoči"
+      ],
+      [
+       "*de dos a cuatro*",
+       "od dveh do štirih"
+      ],
+      [
+       "*desde las dos hasta las cuatro*",
+       "od dveh do štirih"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Zjutraj, zvečer, v ponedeljek",
+   "b": [
+    {
+     "t": "text",
+     "s": "Če ure ne povemo, rečemo *por la mañana, por la tarde, por la noche*. „Danes popoldne“ in „danes zvečer“ povemo brez predloga: *esta tarde, esta noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Por la mañana bebo café.",
+       "Zjutraj pijem kavo."
+      ],
+      [
+       "¿Qué haces esta noche?",
+       "Kaj delaš danes zvečer?"
+      ],
+      [
+       "El sábado por la tarde jugamos en el patio.",
+       "V soboto popoldne se igramo na dvorišču."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pri dnevih v tednu ne uporabljamo predloga *en*: *el lunes* — v ponedeljek, *los lunes* — ob ponedeljkih."
+    }
+   ]
+  },
+  {
+   "title": "Čez eno uro, pred eno uro",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dentro de una hora*",
+       "čez eno uro",
+       "štejemo od tega trenutka naprej"
+      ],
+      [
+       "*hace una hora*",
+       "pred eno uro",
+       "štejemo od tega trenutka nazaj"
+      ],
+      [
+       "*después de la cena*",
+       "po večerji",
+       "po nekem dogodku"
+      ],
+      [
+       "*antes de comer*",
+       "pred jedjo",
+       "pred nekim dogodkom"
+      ],
+      [
+       "*a partir del lunes*",
+       "od ponedeljka naprej"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te llamo dentro de diez minutos.",
+       "Pokličem te čez deset minut."
+      ],
+      [
+       "Después de comer, el abuelo duerme una hora.",
+       "Po jedi dedek eno uro spi."
+      ],
+      [
+       "A partir del lunes trabajo por la tarde.",
+       "Od ponedeljka naprej delam popoldne."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pomembno",
+   "b": [
+    {
+     "t": "text",
+     "s": "Slovenski „pol treh“ imenuje naslednjo uro, španščina pa prejšnjo: 2.30 je *las dos y media*, ne *las tres y media*."
+    },
+    {
+     "t": "text",
+     "s": "Beseda *el reloj* je ura kot predmet. Ura kot čas je *la hora*."
+    },
+    {
+     "t": "text",
+     "s": "Slovenski „čez“ je pri času *dentro de*, „po“ pa *después de*. „Čez eno uro“, šteto od tega trenutka, je *dentro de una hora*. „Pred“ pa je lahko *hace* ali *antes de*: „pred eno uro“ je *hace una hora*, „pred jedjo“ *antes de comer*."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ura je ena.",
+       "Es la una."
+      ],
+      [
+       "Ura je pol šestih.",
+       "Son las cinco y media."
+      ],
+      [
+       "Ura je četrt do desetih.",
+       "Son las diez menos cuarto."
+      ],
+      [
+       "Ob kateri uri se začne film?",
+       "¿A qué hora empieza la película?"
+      ],
+      [
+       "Večerjamo ob devetih zvečer.",
+       "Cenamos a las nueve de la noche."
+      ],
+      [
+       "Popoldne María dela na vrtu.",
+       "Por la tarde María trabaja en el jardín."
+      ],
+      [
+       "Vlak odpelje čez pet minut.",
+       "El tren sale dentro de cinco minutos."
+      ],
+      [
+       "Ob ponedeljkih se učim od dveh do štirih. (z zvezo *de … a*)",
+       "Los lunes estudio de dos a cuatro."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po 20. lekciji"
+}

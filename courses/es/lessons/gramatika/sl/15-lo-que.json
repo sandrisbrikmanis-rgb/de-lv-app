@@ -1,0 +1,267 @@
+{
+ "id": "pageLoQue",
+ "title": "Ki … / (to), kar …",
+ "subtitle": "que, lo que, quien",
+ "intro": "S temi besedami povedi dodamo še en del: knjiga, ki jo berem; to, kar praviš; prijatelj, s katerim govorim.",
+ "sections": [
+  {
+   "title": "Kratek pregled",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*que*",
+       "ki, kateri",
+       "za samostalnikom: *el libro que…*"
+      ],
+      [
+       "*lo que*",
+       "kar; to, kar",
+       "če samostalnika ni"
+      ],
+      [
+       "*con quien*, *a quien*",
+       "s katerim, kateremu",
+       "o človeku, za predlogom"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El libro que leo es largo.",
+       "Knjiga, ki jo berem, je dolga."
+      ],
+      [
+       "Lo que dices es interesante.",
+       "To, kar praviš, je zanimivo."
+      ],
+      [
+       "La niña con quien juego es mi prima.",
+       "Deklica, s katero se igram, je moja sestrična."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "interesante",
+       "zanimiv"
+      ],
+      [
+       "la verdad",
+       "resnica"
+      ],
+      [
+       "entender",
+       "razumeti"
+      ],
+      [
+       "no entiendo",
+       "ne razumem"
+      ],
+      [
+       "todo",
+       "vse"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "la ropa",
+       "oblačila"
+      ],
+      [
+       "necesitar",
+       "potrebovati (kaj)"
+      ],
+      [
+       "necesito",
+       "potrebujem"
+      ],
+      [
+       "oír (oigo)",
+       "slišati (slišim)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*que* — ki, kateri",
+   "b": [
+    {
+     "t": "text",
+     "s": "*que* se ne spreminja: ustreza moškemu in ženskemu spolu, ednini in množini, ljudem in stvarem. Tudi slovenski „ki ga“, „ki jo“, „ki jih“ je v španščini samo *que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña que canta es mi hermana.",
+       "Deklica, ki poje, je moja sestra."
+      ],
+      [
+       "El hombre que vive aquí es carpintero.",
+       "Moški, ki živi tukaj, je mizar."
+      ],
+      [
+       "Las manzanas que están en la cesta son rojas.",
+       "Jabolka, ki so v košari, so rdeča."
+      ],
+      [
+       "La película que vemos es muy larga.",
+       "Film, ki ga gledamo, je zelo dolg."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*que* pomeni tudi „da“: *Ana dice que está enferma.* — Ana pravi, da je bolna."
+    }
+   ]
+  },
+  {
+   "title": "*lo que* — kar; to, kar",
+   "b": [
+    {
+     "t": "text",
+     "s": "*lo que* uporabimo, če stvari ne imenujemo. Ustreza slovenskemu „kar“, včasih pa tudi „kaj“: „ne razumem, kaj praviš“. V španščini *lo* vedno ostane."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No entiendo lo que dices.",
+       "Ne razumem, kaj praviš."
+      ],
+      [
+       "Lo que hay en la cesta es para ti.",
+       "To, kar je v košari, je zate."
+      ],
+      [
+       "Esto es lo que necesito.",
+       "To je tisto, kar potrebujem."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*todo lo que* — vse, kar. *lo que más me gusta* — to, kar mi je najbolj všeč."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Todo lo que dice Pablo es verdad.",
+       "Vse, kar pravi Pablo, je res."
+      ],
+      [
+       "Lo que más me gusta es cantar.",
+       "Najbolj mi je všeč petje."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V pisnih besedilih lahko srečaš tudi *aquello que*. Pomen je isti, zveni pa bolj slovesno."
+    }
+   ]
+  },
+  {
+   "title": "*con quien* — s katerim",
+   "b": [
+    {
+     "t": "text",
+     "s": "Za predlogom (*con*, *a*, *para*, *de*) lahko za človeka rečemo *quien*, za več ljudi pa *quienes*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El hombre con quien hablo es el profesor.",
+       "Moški, s katerim govorim, je učitelj."
+      ],
+      [
+       "La señora a quien ayudo es mi tía.",
+       "Gospa, ki ji pomagam, je moja teta."
+      ],
+      [
+       "Los amigos con quienes juego viven en esta calle.",
+       "Prijatelji, s katerimi se igram, živijo v tej ulici."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V pogovoru pogosto rečemo tudi *con el que*, *con la que*: *el hombre con el que hablo*. Tako govorimo tudi o stvareh, kjer *quien* ne ustreza: *la pala con la que cavo* — lopata, s katero kopljem."
+    }
+   ]
+  },
+  {
+   "title": "Pomembno",
+   "b": [
+    {
+     "t": "text",
+     "s": "Brez predloga za človeka rečemo *que*, ne *quien*: *el hombre que habla* — moški, ki govori."
+    },
+    {
+     "t": "text",
+     "s": "V slovenščini je pred „ki“ in „kar“ vejica. V španščini vejice ni, če ta del pojasni, kateri človek ali katera stvar je to: *El libro que leo es largo.*"
+    },
+    {
+     "t": "text",
+     "s": "V vprašanju je naglasno znamenje: *¿Qué lees?* — Kaj bereš? Kadar povezujemo dele povedi, znamenja ni: *el libro que lees* — knjiga, ki jo bereš."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Deček, ki teče, je moj brat.",
+       "El niño que corre es mi hermano."
+      ],
+      [
+       "Kruh, ki ga kupi babica, je dober.",
+       "El pan que compra la abuela está bueno."
+      ],
+      [
+       "To, kar delaš, je zelo dobro.",
+       "Lo que haces está muy bien."
+      ],
+      [
+       "Ne slišim, kaj pravi učitelj.",
+       "No oigo lo que dice el profesor."
+      ],
+      [
+       "Vse, kar je v omari, je staro.",
+       "Todo lo que hay en el armario es viejo."
+      ],
+      [
+       "Prijateljica, s katero govorim, je Ana.",
+       "La amiga con quien hablo es Ana."
+      ],
+      [
+       "Oblačila, ki so na stolu, so umazana.",
+       "La ropa que está en la silla está sucia."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po 21. lekciji"
+}

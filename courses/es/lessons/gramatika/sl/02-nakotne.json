@@ -1,0 +1,438 @@
+{
+ "id": "pageFuture",
+ "title": "Prihodnost",
+ "subtitle": "voy a cantar, cantaré",
+ "intro": "Za prihodnost se v španščini najpogosteje uporabljata dve obliki. Najprej se nauči prvo: lažja je in v pogovoru zelo pogosta.",
+ "sections": [
+  {
+   "title": "Dve obliki za prihodnost",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*voy a cantar*",
+       "pel bom, nameravam peti",
+       "načrti in to, kar se bo kmalu zgodilo; najpogostejša oblika v pogovoru"
+      ],
+      [
+       "*cantaré*",
+       "pel bom",
+       "obljube, napovedi, domneve; pogosto tudi v pisnih besedilih in novicah"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy a trabajar.",
+       "Jutri bom delal."
+      ],
+      [
+       "Te ayudaré.",
+       "Pomagal ti bom."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V slovenščino obe obliki običajno prevedemo enako in pogosto sta primerni obe."
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "mañana",
+       "jutri"
+      ],
+      [
+       "esta tarde",
+       "danes popoldne"
+      ],
+      [
+       "esta noche",
+       "danes zvečer, nocoj"
+      ],
+      [
+       "el lunes",
+       "v ponedeljek"
+      ],
+      [
+       "la semana que viene",
+       "prihodnji teden"
+      ],
+      [
+       "el año que viene",
+       "prihodnje leto"
+      ],
+      [
+       "pronto",
+       "kmalu"
+      ],
+      [
+       "el tiempo",
+       "čas, vreme"
+      ],
+      [
+       "buen tiempo",
+       "lepo vreme"
+      ],
+      [
+       "la fiesta",
+       "zabava, praznik"
+      ],
+      [
+       "la gente",
+       "ljudje"
+      ],
+      [
+       "el médico",
+       "zdravnik"
+      ],
+      [
+       "la verdad",
+       "resnica"
+      ],
+      [
+       "cenar",
+       "večerjati"
+      ],
+      [
+       "llamar",
+       "poklicati"
+      ],
+      [
+       "volver",
+       "vrniti se"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*voy a* + nedoločnik",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vzemi sedanjik glagola *ir*, dodaj *a* in nedoločnik. Spreminja se samo oblika glagola *ir*, vse drugo ostane enako."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ir*",
+      "*a* + nedoločnik"
+     ],
+     "rows": [
+      [
+       "yo",
+       "voy",
+       "a cantar"
+      ],
+      [
+       "tú",
+       "vas",
+       "a cantar"
+      ],
+      [
+       "él / ella",
+       "va",
+       "a cantar"
+      ],
+      [
+       "nosotros",
+       "vamos",
+       "a cantar"
+      ],
+      [
+       "vosotros",
+       "vais",
+       "a cantar"
+      ],
+      [
+       "ellos / ellas",
+       "van",
+       "a cantar"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Esta tarde voy a comprar pan.",
+       "Danes popoldne bom kupil kruh."
+      ],
+      [
+       "¿Qué vas a hacer mañana?",
+       "Kaj boš delal jutri?"
+      ],
+      [
+       "Los niños van a jugar en el patio.",
+       "Otroci se bodo igrali na dvorišču."
+      ],
+      [
+       "María no va a venir hoy.",
+       "María danes ne bo prišla."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* stoji pred oblikami *voy, vas, va* … Besede *me, te, lo* damo tik pred oblike *voy, vas, va* … ali pa jih dodamo nedoločniku: *Lo voy a comprar* ali *Voy a comprarlo* — kupil ga bom. Z zanikanjem: *No lo voy a comprar.* — Ne bom ga kupil."
+    },
+    {
+     "t": "text",
+     "s": "Z zvezo *vamos a* lahko koga tudi povabimo: *¡Vamos a comer!* — Pojdimo jest!"
+    }
+   ]
+  },
+  {
+   "title": "*cantaré* — ena beseda brez glagola *ir*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Končnico dodamo celemu nedoločniku, ničesar ne odvzamemo. Končnice so enake pri glagolih na *-ar*, *-er* in *-ir*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantaré",
+       "comeré",
+       "viviré"
+      ],
+      [
+       "tú",
+       "cantarás",
+       "comerás",
+       "vivirás"
+      ],
+      [
+       "él / ella",
+       "cantará",
+       "comerá",
+       "vivirá"
+      ],
+      [
+       "nosotros",
+       "cantaremos",
+       "comeremos",
+       "viviremos"
+      ],
+      [
+       "vosotros",
+       "cantaréis",
+       "comeréis",
+       "viviréis"
+      ],
+      [
+       "ellos / ellas",
+       "cantarán",
+       "comerán",
+       "vivirán"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Naglas je na končnici. Naglasno znamenje imajo vse oblike razen *nosotros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El abuelo volverá pronto.",
+       "Dedek se bo kmalu vrnil."
+      ],
+      [
+       "El año que viene viviremos en Madrid.",
+       "Prihodnje leto bomo živeli v Madridu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pri nekaterih pogostih glagolih se spremeni del pred končnico, končnice pa ostanejo iste: *haré, harás, hará* …"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer → *haré*",
+       "naredil bom"
+      ],
+      [
+       "decir → *diré*",
+       "rekel bom"
+      ],
+      [
+       "tener → *tendré*",
+       "imel bom"
+      ],
+      [
+       "venir → *vendré*",
+       "prišel bom"
+      ],
+      [
+       "salir → *saldré*",
+       "šel bom ven"
+      ],
+      [
+       "poner → *pondré*",
+       "položil bom"
+      ],
+      [
+       "poder → *podré*",
+       "lahko bom, mogel bom"
+      ],
+      [
+       "querer → *querré*",
+       "hotel bom"
+      ],
+      [
+       "hay → *habrá*",
+       "bo, bodo (nekje kaj bo)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana hará buen tiempo.",
+       "Jutri bo lepo vreme."
+      ],
+      [
+       "¿Cuándo vendrás?",
+       "Kdaj boš prišel?"
+      ],
+      [
+       "Mañana no podré ayudarte.",
+       "Jutri ti ne bom mogel pomagati."
+      ],
+      [
+       "En la fiesta habrá mucha gente.",
+       "Na zabavi bo veliko ljudi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Katero obliko izbrati?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Če ne veš, katero izbrati, bo v pogovoru običajno ustrezala zveza *voy a* + nedoločnik. Za obljubo in napoved je dobra tudi oblika *cantaré*."
+    },
+    {
+     "t": "text",
+     "s": "Če je vse že dogovorjeno, pogosto zadostuje sedanjik z besedo za čas, tako kot v slovenščini:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes voy al médico.",
+       "V ponedeljek grem k zdravniku."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Z drugo obliko lahko tudi ugibamo, kaj je zdaj. V slovenščini takrat rečemo „verjetno“ ali „najbrž“:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Dónde está Pablo? — Estará en la cocina.",
+       "Kje je Pablo? — Verjetno je v kuhinji."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pomembno",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Voy a la cocina.*",
+       "Grem v kuhinjo.",
+       "za predlogom *a* je kraj: nekam gremo"
+      ],
+      [
+       "*Voy a comer.*",
+       "Jedel bom.",
+       "za predlogom *a* je nedoločnik: to je običajno prihodnost"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ne pozabi na *a*: pravilno je *voy a cantar*, ne *voy cantar*."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Danes zvečer bom bral knjigo. (z zvezo *ir a*)",
+       "Esta noche voy a leer un libro."
+      ],
+      [
+       "Kaj boste delali jutri? (prijateljem; z zvezo *ir a*)",
+       "¿Qué vais a hacer mañana?"
+      ],
+      [
+       "Ne bomo večerjali doma. (z zvezo *ir a*)",
+       "No vamos a cenar en casa."
+      ],
+      [
+       "Ana bo pisala pismo. (z zvezo *ir a*)",
+       "Ana va a escribir una carta."
+      ],
+      [
+       "Poklical te bom v ponedeljek. (ena beseda, brez glagola *ir*)",
+       "Te llamaré el lunes."
+      ],
+      [
+       "Povedal bom resnico. (brez glagola *ir*)",
+       "Diré la verdad."
+      ],
+      [
+       "Prihodnji teden bom imel veliko časa. (brez glagola *ir*)",
+       "La semana que viene tendré mucho tiempo."
+      ],
+      [
+       "Otroci bodo kmalu prišli. (brez glagola *ir*)",
+       "Los niños vendrán pronto."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po 20. lekciji"
+}

@@ -1,0 +1,381 @@
+{
+ "id": "pageReflexive",
+ "title": "Glagol s se in brez se",
+ "subtitle": "levantar — levantarse, ir — irse",
+ "intro": "V slovenščini rečemo „umivati“ in „umivati se“. Tudi španščina doda besedico, včasih pa se z njo spremeni tudi pomen.",
+ "sections": [
+  {
+   "title": "Drugemu ali sebi?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Brez besedice *se* osebek nekaj naredi z drugim človekom ali stvarjo. Z besedico *se* se to zgodi z njim samim."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Levanto la silla.",
+       "Dvignem stol."
+      ],
+      [
+       "Me levanto.",
+       "Vstanem."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Slovenski „se“ je za vse osebe enak, španska besedica pa se spreminja z osebo: *me, te, se, nos, os, se* (8. lekcija). V slovarju piše *levantarse*, v povedi pa rečemo *me levanto, te levantas*."
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "despertar → *despierto*",
+       "buditi, zbuditi"
+      ],
+      [
+       "acostar → *acuesto*",
+       "dati spat, položiti v posteljo"
+      ],
+      [
+       "lavar",
+       "umivati, prati"
+      ],
+      [
+       "vestir → *visto*",
+       "oblačiti, obleči"
+      ],
+      [
+       "dormir → *duermo*",
+       "spati"
+      ],
+      [
+       "parecer",
+       "zdeti se, biti videti"
+      ],
+      [
+       "el café",
+       "kavarna (tudi kava)"
+      ],
+      [
+       "cansado, cansada",
+       "utrujen, utrujena"
+      ],
+      [
+       "temprano",
+       "zgodaj"
+      ],
+      [
+       "tarde",
+       "pozno, pozen"
+      ],
+      [
+       "siempre",
+       "vedno"
+      ],
+      [
+       "su",
+       "njegov, njen; svoj"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dvigniti — vstati",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*levantar* — *levantarse*",
+       "dvigniti — vstati"
+      ],
+      [
+       "*sentar* — *sentarse*",
+       "posesti — usesti se"
+      ],
+      [
+       "*despertar* — *despertarse*",
+       "zbuditi — zbuditi se"
+      ],
+      [
+       "*acostar* — *acostarse*",
+       "dati spat — iti spat"
+      ],
+      [
+       "*lavar* — *lavarse*",
+       "umivati — umivati se"
+      ],
+      [
+       "*vestir* — *vestirse*",
+       "oblačiti — oblačiti se"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre despierta a los niños.",
+       "Mati zbudi otroke."
+      ],
+      [
+       "Los niños se despiertan.",
+       "Otroci se zbudijo."
+      ],
+      [
+       "Acostamos a la niña.",
+       "Deklico damo spat."
+      ],
+      [
+       "Nos acostamos tarde.",
+       "Spat gremo pozno."
+      ],
+      [
+       "Lavo el coche.",
+       "Perem avto."
+      ],
+      [
+       "Me lavo las manos.",
+       "Umivam si roke."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Z besedico *se* lahko povemo tudi, da se s stvarjo nekaj zgodi kot samo od sebe:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana abre la puerta.",
+       "Ana odpre vrata."
+      ],
+      [
+       "La puerta se abre.",
+       "Vrata se odprejo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Drugačen pomen",
+   "b": [
+    {
+     "t": "text",
+     "s": "Teh parov se je bolje naučiti posebej: z besedico *se* je pomen drugačen."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llamar* — *llamarse*",
+       "klicati, poklicati — imenovati se"
+      ],
+      [
+       "*ir* — *irse*",
+       "iti — oditi"
+      ],
+      [
+       "*dormir* — *dormirse*",
+       "spati — zaspati"
+      ],
+      [
+       "*poner* — *ponerse*",
+       "položiti — obleči, natakniti si"
+      ],
+      [
+       "*quedar con* — *quedarse*",
+       "dobiti se s, z — ostati"
+      ],
+      [
+       "*parecer* — *parecerse a*",
+       "biti videti, zdeti se — biti podoben"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*irse*",
+      "*dormirse*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "me voy",
+       "me duermo"
+      ],
+      [
+       "tú",
+       "te vas",
+       "te duermes"
+      ],
+      [
+       "él / ella",
+       "se va",
+       "se duerme"
+      ],
+      [
+       "nosotros",
+       "nos vamos",
+       "nos dormimos"
+      ],
+      [
+       "vosotros",
+       "os vais",
+       "os dormís"
+      ],
+      [
+       "ellos / ellas",
+       "se van",
+       "se duermen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llamo a mi hermana.",
+       "Pokličem svojo sestro."
+      ],
+      [
+       "Mi hermana se llama Elena.",
+       "Moji sestri je ime Elena."
+      ],
+      [
+       "Voy a la escuela.",
+       "Grem v šolo."
+      ],
+      [
+       "Ya es tarde, me voy.",
+       "Pozno je že, odhajam."
+      ],
+      [
+       "El abuelo duerme.",
+       "Dedek spi."
+      ],
+      [
+       "El abuelo se duerme en el sofá.",
+       "Dedek zaspi na kavču."
+      ],
+      [
+       "Pongo el gorro en la mesa.",
+       "Kapo položim na mizo."
+      ],
+      [
+       "Me pongo el gorro.",
+       "Nataknem si kapo."
+      ],
+      [
+       "Hoy quedo con Pablo en el café.",
+       "Danes se dobim s Pablom v kavarni."
+      ],
+      [
+       "Hoy me quedo en casa.",
+       "Danes ostanem doma."
+      ],
+      [
+       "Luis parece cansado.",
+       "Luis je videti utrujen."
+      ],
+      [
+       "Luis se parece a su padre.",
+       "Luis je podoben svojemu očetu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*comer* in *comerse*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pri glagolih *comer* in *beber* besedica *se* pokaže, da nekdo poje ali popije vse. Uporabimo jo takrat, kadar povemo, kaj ali koliko."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo come pan.",
+       "Pablo jé kruh."
+      ],
+      [
+       "Pablo se come todo el pan.",
+       "Pablo poje ves kruh."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pomembno",
+   "b": [
+    {
+     "t": "text",
+     "s": "Slovenski „se“ ne pomeni vedno, da je *se* tudi v španščini. Brez besedice *se* so *jugar* (igrati se), *estudiar* (učiti se), *volver* (vrniti se). In obratno: *quedarse* (ostati) in *dormirse* (zaspati) imata *se*, čeprav ga v slovenščini ni."
+    },
+    {
+     "t": "text",
+     "s": "Tudi pri nedoločniku se besedica spreminja z osebo: *Quiero irme.* — Hočem oditi. *Tienes que levantarte.* — Moraš vstati."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Zbujam se zgodaj.",
+       "Me despierto temprano."
+      ],
+      [
+       "Oče zbudi Eleno.",
+       "El padre despierta a Elena."
+      ],
+      [
+       "Kako ti je ime?",
+       "¿Cómo te llamas?"
+      ],
+      [
+       "Odhajamo.",
+       "Nos vamos."
+      ],
+      [
+       "Otrok zaspi.",
+       "El niño se duerme."
+      ],
+      [
+       "Ali danes ostaneš doma?",
+       "¿Te quedas hoy en casa?"
+      ],
+      [
+       "Ana umiva psa.",
+       "Ana lava al perro."
+      ],
+      [
+       "Vedno se usede k oknu. (on)",
+       "Siempre se sienta junto a la ventana."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po 21. lekciji"
+}

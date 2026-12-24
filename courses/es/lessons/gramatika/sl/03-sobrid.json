@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Kaj se dogaja prav zdaj",
+ "subtitle": "estoy cantando",
+ "intro": "V slovenščini „pojem“ lahko pomeni „prav zdaj“ ali pa „na splošno“. V španščini obstaja posebna oblika za to, kar se dogaja v tem trenutku.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — prav zdaj pojem",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + oblika na *-ndo* pokaže, da je dejanje v tem trenutku na pol poti: začelo se je in se še ni končalo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "Kaj delaš (v tem trenutku)?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Pišem pismo."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "Otroci se igrajo na vrtu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "zdaj"
+      ],
+      [
+       "ahora mismo",
+       "prav zdaj"
+      ],
+      [
+       "todavía",
+       "še, še vedno"
+      ],
+      [
+       "el bebé",
+       "dojenček"
+      ],
+      [
+       "las gafas",
+       "očala"
+      ],
+      [
+       "la cena",
+       "večerja"
+      ],
+      [
+       "dormir",
+       "spati"
+      ],
+      [
+       "llorar",
+       "jokati"
+      ],
+      [
+       "llover",
+       "deževati"
+      ],
+      [
+       "cocinar",
+       "kuhati"
+      ],
+      [
+       "buscar",
+       "iskati"
+      ],
+      [
+       "esperar",
+       "čakati"
+      ],
+      [
+       "mis",
+       "moji, moje; svoji, svoje"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kako se tvori?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vzemi *estar* v sedanjiku in dodaj drugo besedo: *-ar* → *-ando*, *-er* in *-ir* → *-iendo*. Druga beseda se ne spreminja ne po osebi ne po spolu."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pri nekaterih glagolih se spremeni samoglasnik: e → i, o → u. Če bi *-iendo* prišel za samoglasnik, pišemo *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "spati"
+      ],
+      [
+       "decir → *diciendo*",
+       "reči, praviti"
+      ],
+      [
+       "venir → *viniendo*",
+       "priti, prihajati"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "slediti"
+      ],
+      [
+       "leer → *leyendo*",
+       "brati"
+      ],
+      [
+       "oír → *oyendo*",
+       "slišati"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "Dojenček spi."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Kaj bereš?"
+      ],
+      [
+       "Está lloviendo.",
+       "Dežuje."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ana zdaj ne dela."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* stoji pred glagolom *estar*. Besede *me, te, lo, se* damo pred glagol *estar* ali pa jih dodamo na koncu; takrat pišemo naglasno znamenje: *Lo estoy buscando* ali *Estoy buscándolo* — iščem ga."
+    }
+   ]
+  },
+  {
+   "title": "*canta* ali *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Luis dela v šoli. (na splošno, to je njegova služba)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Luis dela. (prav zdaj)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "Elena zelo dobro poje. (na splošno)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Elena poje v kuhinji. (prav zdaj)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tudi navadni sedanjik lahko uporabimo za ta trenutek: *¿Qué haces?* — Kaj delaš? Oblika na *-ndo* ta trenutek poudari."
+    }
+   ]
+  },
+  {
+   "title": "Še vedno kaj delati: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*seguir* poznaš kot „slediti“. Skupaj z obliko na *-ndo* pomeni „nadaljevati, še vedno kaj delati“. Enako se uporablja *continuar*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "Otrok še vedno joka."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Še vedno živim v Rigi."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "Dojenček še spi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pomembno",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Sedeti“ in „stati“ v španščini nista obliki na *-ndo*: *está sentado* — sedi, *está de pie* — stoji."
+    },
+    {
+     "t": "text",
+     "s": "Pri glagolih *ser, estar, tener, querer* in *poder* to, kar velja zdaj, običajno povemo z navadnim sedanjikom: *Ahora tengo tiempo.* — Zdaj imam čas. Enako pri glagolih *ir* in *venir*: *¿Adónde vas?* — Kam greš?"
+    },
+    {
+     "t": "text",
+     "s": "Za načrte v prihodnosti te oblike ne uporabljamo, čeprav je v angleščini to mogoče. „Jutri delam“ je *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dedek prav zdaj spi.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Kuhamo večerjo. (v tem trenutku)",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "S kom govoriš? (v tem trenutku)",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "María bere knjigo. (v tem trenutku)",
+       "María está leyendo un libro."
+      ],
+      [
+       "Iščem svoja očala. (v tem trenutku)",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Še vedno dežuje. (z glagolom *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "Sedijo na vrtu.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Čakam te. (v tem trenutku)",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po 19. lekciji"
+}

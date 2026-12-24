@@ -1,0 +1,372 @@
+{
+ "id": "pageDont",
+ "title": "Ne delaj tega!",
+ "subtitle": "no comas, no te sientes, no lo hagas",
+ "intro": "Kadar komu kaj prepovemo, sama beseda *no* ni dovolj: v španščini se spremeni tudi glagol.",
+ "sections": [
+  {
+   "title": "Drugačna oblika kot „naredi!“",
+   "b": [
+    {
+     "t": "text",
+     "s": "Velelnik *come* (jej!) že poznaš. Toda „ne jej!“ ni *no come*, ampak *no comas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Come la sopa!",
+       "Jej juho!"
+      ],
+      [
+       "¡No comas las bayas!",
+       "Ne jej jagod!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Oblike so iste, kot jih uči stran „Hočem, da …“. Zapomniš si jih lahko tudi tako: vzemi vljudni velelnik (7. lekcija) in dodaj *-s*. *cante* → *no cantes*, *abra* → *no abras*."
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "gritar",
+       "kričati"
+      ],
+      [
+       "tocar",
+       "dotakniti se"
+      ],
+      [
+       "esperar",
+       "čakati"
+      ],
+      [
+       "olvidar",
+       "pozabiti"
+      ],
+      [
+       "preocuparse",
+       "skrbeti, biti v skrbeh"
+      ],
+      [
+       "fumar",
+       "kaditi"
+      ],
+      [
+       "nada",
+       "nič, ničesar"
+      ],
+      [
+       "sin",
+       "brez; ne da bi"
+      ],
+      [
+       "todavía",
+       "še"
+      ],
+      [
+       "por favor",
+       "prosim"
+      ],
+      [
+       "triste",
+       "žalosten, žalostna"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kako se tvori",
+   "b": [
+    {
+     "t": "text",
+     "s": "Glagoli na *-ar* imajo v končnici *e*, glagoli na *-er* in *-ir* pa *a*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*canta* → *no cantes*",
+       "poj! → ne poj!"
+      ],
+      [
+       "*come* → *no comas*",
+       "jej! → ne jej!"
+      ],
+      [
+       "*abre* → *no abras*",
+       "odpri! → ne odpiraj!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Končnica pokaže, koga nagovarjamo:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*no cantes*, *no comas*, *no abras*",
+       "ne poj, ne jej, ne odpiraj",
+       "tú — enemu prijatelju"
+      ],
+      [
+       "*no cantéis*, *no comáis*, *no abráis*",
+       "ne pojte, ne jejte, ne odpirajte",
+       "vosotros — več prijateljem"
+      ],
+      [
+       "*no cante*, *no coma*, *no abra*",
+       "ne pojte, ne jejte, ne odpirajte",
+       "usted — enemu človeku, vljudno"
+      ],
+      [
+       "*no canten*, *no coman*, *no abran*",
+       "ne pojte, ne jejte, ne odpirajte",
+       "ustedes — več ljudem, vljudno"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No cantes ahora.",
+       "Ne poj zdaj!"
+      ],
+      [
+       "No abráis la ventana.",
+       "Ne odpirajte okna! (prijateljem)"
+      ],
+      [
+       "Señora García, no abra la puerta.",
+       "Gospa García, ne odpirajte vrat!"
+      ],
+      [
+       "No griten, por favor.",
+       "Prosim, ne kričite! (vljudno, več ljudem)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pri osebah *usted* in *ustedes* je oblika ista kot v navadnem velelniku: *abra* — *no abra*. V Mehiki ne uporabljajo zaimka *vosotros*: tudi prijateljem rečejo *no canten*."
+    }
+   ]
+  },
+  {
+   "title": "Pogosti nepravilni glagoli",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pri mnogih pomaga oblika *yo*: *hago* → *no hagas*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer (*hago*) → *no hagas*",
+       "ne delaj"
+      ],
+      [
+       "decir (*digo*) → *no digas*",
+       "ne reci, ne govori"
+      ],
+      [
+       "salir (*salgo*) → *no salgas*",
+       "ne hodi ven"
+      ],
+      [
+       "venir (*vengo*) → *no vengas*",
+       "ne pridi"
+      ],
+      [
+       "poner (*pongo*) → *no pongas*",
+       "ne postavljaj, ne dajaj"
+      ],
+      [
+       "cerrar (*cierro*) → *no cierres*",
+       "ne zapiraj"
+      ],
+      [
+       "ir → *no vayas*",
+       "ne hodi (nekam)"
+      ],
+      [
+       "ser → *no seas*",
+       "ne bodi",
+       "kakšen si: *no seas perezoso*"
+      ],
+      [
+       "estar → *no estés*",
+       "ne bodi",
+       "kako se počutiš: *no estés triste*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Včasih se spremeni črka, da glas ostane isti: *tocar* → *no toques*, *jugar* → *no juegues*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salgas sin el gorro.",
+       "Ne hodi ven brez kape!"
+      ],
+      [
+       "No digas nada.",
+       "Nič ne reci!"
+      ],
+      [
+       "No vayas al bosque de noche.",
+       "Ne hodi ponoči v gozd!"
+      ],
+      [
+       "No seas perezoso.",
+       "Ne bodi len!"
+      ],
+      [
+       "No toques el cuchillo.",
+       "Ne dotikaj se noža!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kam postavimo *me, te, lo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "V navadnem velelniku te besedice pišemo na koncu, skupaj z glagolom. V zanikanem stojijo posebej, med *no* in glagolom."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siéntate* → *no te sientes*",
+       "usedi se! → ne usedaj se!"
+      ],
+      [
+       "*sentaos* → *no os sentéis*",
+       "usedite se! → ne usedajte se! (prijateljem)"
+      ],
+      [
+       "*siéntese* → *no se siente*",
+       "usedite se! → ne usedajte se! (vljudno, enemu)"
+      ],
+      [
+       "*ayúdame* → *no me ayudes*",
+       "pomagaj mi! → ne pomagaj mi!"
+      ],
+      [
+       "*hazlo* → *no lo hagas*",
+       "naredi to! → ne delaj tega!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No te levantes.",
+       "Ne vstajaj!"
+      ],
+      [
+       "No me esperes.",
+       "Ne čakaj me!"
+      ],
+      [
+       "No os sentéis en el suelo.",
+       "Ne usedajte se na tla! (prijateljem)"
+      ],
+      [
+       "No lo abras todavía.",
+       "Ne odpiraj ga še!"
+      ],
+      [
+       "No te preocupes.",
+       "Ne skrbi!"
+      ],
+      [
+       "Señora García, no se preocupe.",
+       "Gospa García, ne skrbite!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Če sta besedici dve, najprej povemo, komu, nato pa, kaj: *No me lo digas.* — Ne povej mi tega!"
+    }
+   ]
+  },
+  {
+   "title": "Pomembno",
+   "b": [
+    {
+     "t": "text",
+     "s": "*No canta.* ni velelnik. Pomeni „on ne poje“ ali „ona ne poje“. „Ne poj!“ je *No cantes.*"
+    },
+    {
+     "t": "text",
+     "s": "Na napisih, namenjenih vsem, se v španščini pogosto uporablja nedoločnik: *No tocar.* — Ne dotikaj se! *No fumar.* — Kajenje prepovedano!"
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ne jej zdaj!",
+       "No comas ahora."
+      ],
+      [
+       "Ne odpiraj okna!",
+       "No abras la ventana."
+      ],
+      [
+       "Ne govorite! (prijateljem)",
+       "No habléis."
+      ],
+      [
+       "Ne usedaj se na mizo!",
+       "No te sientes en la mesa."
+      ],
+      [
+       "Ne kriči!",
+       "No grites."
+      ],
+      [
+       "Ne delaj tega!",
+       "No lo hagas."
+      ],
+      [
+       "Gospa García, danes ne pridite!",
+       "Señora García, no venga hoy."
+      ],
+      [
+       "Ne pozabi ključev!",
+       "No olvides las llaves."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po strani „Hočem, da …“"
+}

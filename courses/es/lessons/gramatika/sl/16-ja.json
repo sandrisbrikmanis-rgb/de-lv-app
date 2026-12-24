@@ -1,0 +1,263 @@
+{
+ "id": "pageIf",
+ "title": "Če",
+ "subtitle": "si + tagadne",
+ "intro": "Z besedo *si* povemo pogoj: če bo čas, če hočeš, če bo deževalo. Za to besedo uporabljamo navadni sedanjik, tudi kadar govorimo o prihodnosti.",
+ "sections": [
+  {
+   "title": "Kratek pregled",
+   "b": [
+    {
+     "t": "text",
+     "s": "*si* + sedanjik, v drugem delu pa sedanjik, prihodnjik ali velelnik."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si quieres, te ayudo.",
+       "Če hočeš, ti pomagam."
+      ],
+      [
+       "Si llueve, jugamos en casa.",
+       "Če bo deževalo, se bomo igrali doma."
+      ],
+      [
+       "Si tienes tiempo, ven.",
+       "Če imaš čas, pridi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el tiempo",
+       "čas"
+      ],
+      [
+       "llueve",
+       "dežuje"
+      ],
+      [
+       "hace frío",
+       "mrzlo je"
+      ],
+      [
+       "mañana",
+       "jutri"
+      ],
+      [
+       "el hambre",
+       "lakota"
+      ],
+      [
+       "tener hambre",
+       "biti lačen"
+      ],
+      [
+       "la sed",
+       "žeja"
+      ],
+      [
+       "tener sed",
+       "biti žejen"
+      ],
+      [
+       "tarde",
+       "pozno"
+      ],
+      [
+       "llegar tarde",
+       "zamuditi, priti prepozno"
+      ],
+      [
+       "saber",
+       "vedeti"
+      ],
+      [
+       "no sé",
+       "ne vem"
+      ],
+      [
+       "entender (entiendo)",
+       "razumeti (razumem)"
+      ],
+      [
+       "quédate",
+       "ostani"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Za besedo *si* — sedanjik, ne prihodnjik",
+   "b": [
+    {
+     "t": "text",
+     "s": "V slovenščini rečemo „če bo deževalo“, „če bom imel“. V španščini v takih povedih za besedo *si* ne uporabljamo prihodnjika."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "če bo deževalo",
+       "*si llueve*"
+      ],
+      [
+       "če boš imel čas",
+       "*si tienes tiempo*"
+      ],
+      [
+       "če bodo prišli",
+       "*si vienen*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si mañana hace frío, no vamos al lago.",
+       "Če bo jutri mrzlo, ne bomo šli k jezeru."
+      ],
+      [
+       "Si estás enfermo, quédate en casa.",
+       "Če si bolan, ostani doma."
+      ],
+      [
+       "Puedes coger una manzana si tienes hambre.",
+       "Lahko vzameš jabolko, če si lačen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Če se poved začne z besedo *si*, za tem delom stoji vejica. Če je *si* v sredini, vejice običajno ni."
+    },
+    {
+     "t": "text",
+     "s": "Tu govorimo o tem, kar se res lahko zgodi. Poved „če bi imel avto“ potrebuje druge oblike, ki se jih na tej strani ne bomo učili."
+    }
+   ]
+  },
+  {
+   "title": "*por si* in *si no*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*por si* — za primer, da; če morda. Tudi za zvezo *por si* lahko uporabimo navadni sedanjik."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo el gorro por si hace frío.",
+       "Vzamem kapo za primer, da bo mrzlo."
+      ],
+      [
+       "Lleva agua por si tienes sed.",
+       "Vzemi s seboj vodo za primer, da boš žejen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*si no* — če ne, sicer. Pišemo z dvema besedama. *sino* z eno besedo pomeni „ampak“ (ne to, temveč nekaj drugega)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si no quieres la sopa, come pan.",
+       "Če nočeš juhe, jej kruh."
+      ],
+      [
+       "Corre; si no, llegamos tarde.",
+       "Teci, sicer bomo zamudili."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*si* — tudi „ali“",
+   "b": [
+    {
+     "t": "text",
+     "s": "Za „ne vem“, „vprašati“ in podobnimi izrazi *si* pomeni „ali“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé si Ana está en casa.",
+       "Ne vem, ali je Ana doma."
+      ],
+      [
+       "¿Sabes si hay pan?",
+       "Ali veš, ali je kaj kruha?"
+      ],
+      [
+       "El profesor pregunta si entendemos el libro.",
+       "Učitelj vpraša, ali razumemo knjigo."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V navadnem vprašanju „ali“ v španščini ne povemo: *¿Vienes?* — Ali prideš?"
+    },
+    {
+     "t": "text",
+     "s": "Pazi na naglasno znamenje: *sí* — ja, *si* — če, ali."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Če hočeš, lahko prideš z mano.",
+       "Si quieres, puedes venir conmigo."
+      ],
+      [
+       "Če bo jutri deževalo, bom ostal doma.",
+       "Si mañana llueve, me quedo en casa."
+      ],
+      [
+       "Če bom imel čas, ti bom napisal pismo.",
+       "Si tengo tiempo, te escribo una carta."
+      ],
+      [
+       "Odpri okno, če lahko.",
+       "Abre la ventana si puedes."
+      ],
+      [
+       "Ne vem, ali Pablo danes pride.",
+       "No sé si Pablo viene hoy."
+      ],
+      [
+       "Vzamem vodo za primer, da bodo otroci žejni.",
+       "Cojo agua por si los niños tienen sed."
+      ],
+      [
+       "Če ne razumeš, vprašaj učitelja.",
+       "Si no entiendes, pregunta al profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po 21. lekciji"
+}

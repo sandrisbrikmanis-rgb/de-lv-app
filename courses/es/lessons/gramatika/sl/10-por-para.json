@@ -1,0 +1,278 @@
+{
+ "id": "pagePorPara",
+ "title": "Por in para",
+ "subtitle": "por ti, para ti",
+ "intro": "*para* pokaže, komu ali kakšnemu namenu je kaj namenjeno. *por* pokaže vzrok, ceno ali pot.",
+ "sections": [
+  {
+   "title": "Glavna razlika",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*para*",
+       "komu? s kakšnim namenom?",
+       "namen, prejemnik, rok"
+      ],
+      [
+       "*por*",
+       "zakaj? za koliko? kod?",
+       "vzrok, cena, pot"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El regalo es para Ana.",
+       "Darilo je za Ano."
+      ],
+      [
+       "Lo hago por Ana.",
+       "To delam zaradi Ane."
+      ],
+      [
+       "Paseamos por el bosque.",
+       "Sprehajamo se po gozdu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el regalo",
+       "darilo"
+      ],
+      [
+       "pasear",
+       "sprehajati se"
+      ],
+      [
+       "el español",
+       "španščina"
+      ],
+      [
+       "la tarea",
+       "naloga, domača naloga"
+      ],
+      [
+       "la lluvia",
+       "dež"
+      ],
+      [
+       "la ayuda",
+       "pomoč"
+      ],
+      [
+       "el euro",
+       "evro"
+      ],
+      [
+       "el teléfono",
+       "telefon"
+      ],
+      [
+       "mi",
+       "moj, moja"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* — za koga in s kakšnim namenom",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Compro flores para mi madre.",
+       "Kupujem cvetlice za svojo mater. (prejemnik)"
+      ],
+      [
+       "Ana estudia español para trabajar en España.",
+       "Ana se uči špansko, da bi delala v Španiji. (namen)"
+      ],
+      [
+       "El vaso es para el agua.",
+       "Kozarec je za vodo. (čemu je namenjen)"
+      ],
+      [
+       "La tarea es para el lunes.",
+       "Naloga je za ponedeljek. (rok)"
+      ],
+      [
+       "Para mí, es el mejor libro.",
+       "Zame je to najboljša knjiga. (mnenje)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Če obe dejanji opravlja isti človek, je glagol za predlogom *para* v nedoločniku: *para trabajar* — da bi delal."
+    }
+   ]
+  },
+  {
+   "title": "*por* — vzrok, cena, pot",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salimos por la lluvia.",
+       "Zaradi dežja ne gremo ven. (vzrok)"
+      ],
+      [
+       "Gracias por la ayuda.",
+       "Hvala za pomoč. (za kaj se zahvaljujemo)"
+      ],
+      [
+       "Compro el libro por diez euros.",
+       "Knjigo kupim za deset evrov. (cena)"
+      ],
+      [
+       "El gato entra por la ventana.",
+       "Mačka pride noter skozi okno. (pot)"
+      ],
+      [
+       "Hablo con la abuela por teléfono.",
+       "Z babico govorim po telefonu. (način sporazumevanja)"
+      ],
+      [
+       "Luis está enfermo y hoy trabajo por él.",
+       "Luis je bolan in danes delam namesto njega. (namesto koga)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ustaljeni izrazi z besedo *por*:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "por eso",
+       "zato"
+      ],
+      [
+       "por favor",
+       "prosim"
+      ],
+      [
+       "por ejemplo",
+       "na primer"
+      ],
+      [
+       "por fin",
+       "končno"
+      ],
+      [
+       "por la mañana",
+       "zjutraj, dopoldne"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ena beseda spremeni pomen",
+   "b": [
+    {
+     "t": "text",
+     "s": "V teh parih se razlikujeta samo *por* in *para*, pomen pa je drugačen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué estudias?",
+       "Zakaj se učiš? (vzrok)"
+      ],
+      [
+       "¿Para qué estudias?",
+       "S kakšnim namenom se učiš?"
+      ],
+      [
+       "Lo hago por ti.",
+       "To delam zaradi tebe."
+      ],
+      [
+       "Lo hago para ti.",
+       "To delam zate. (ti boš to dobil)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pomembno",
+   "b": [
+    {
+     "t": "text",
+     "s": "Slovenski „za“ je lahko *para* ali *por*: darilo za Ano je *para Ana*, za deset evrov pa *por diez euros*. Kadar govorimo o neki temi, rečemo *hablar de*: *Hablamos de la casa.* — Govorimo o hiši."
+    },
+    {
+     "t": "text",
+     "s": "„Da bi delal“ je *para trabajar*, ne *por trabajar*."
+    },
+    {
+     "t": "text",
+     "s": "*porque* (ker) pišemo skupaj, vprašanje *¿por qué?* (zakaj?) pa z dvema besedama in z naglasnim znamenjem."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Pismo je za dedka.",
+       "La carta es para el abuelo."
+      ],
+      [
+       "Kupim jabolka za dva evra.",
+       "Compro manzanas por dos euros."
+      ],
+      [
+       "Hvala za knjigo.",
+       "Gracias por el libro."
+      ],
+      [
+       "Pes gre ven skozi vrata.",
+       "El perro sale por la puerta."
+      ],
+      [
+       "Luis dela, da bi kupil avto.",
+       "Luis trabaja para comprar un coche."
+      ],
+      [
+       "To delam zaradi otrok.",
+       "Lo hago por los niños."
+      ],
+      [
+       "Bolan sem, zato danes ne delam.",
+       "Estoy enfermo, por eso hoy no trabajo."
+      ],
+      [
+       "Ta torba je zate.",
+       "Esta mochila es para ti."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po 21. lekciji"
+}

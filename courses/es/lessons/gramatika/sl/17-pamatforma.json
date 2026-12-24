@@ -1,0 +1,419 @@
+{
+ "id": "pageInfinitive",
+ "title": "Glagol + nedoločnik",
+ "subtitle": "acabar de, empezar a, soler",
+ "intro": "Že znaš reči *tengo que estudiar* in *quiero comer*. Na enak način lahko poveš: pravkar sem jedel, začnem delati, znam plavati.",
+ "sections": [
+  {
+   "title": "Kratek pregled",
+   "b": [
+    {
+     "t": "text",
+     "s": "Drugi glagol ostane v nedoločniku. Prvi se spreminja po osebah, *hay que*, *para* in *sin* pa se ne spreminjajo."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*acabar de*",
+       "pravkar (kaj narediti)"
+      ],
+      [
+       "*empezar a*",
+       "začeti"
+      ],
+      [
+       "*dejar de*",
+       "nehati"
+      ],
+      [
+       "*soler*",
+       "ponavadi kaj delati"
+      ],
+      [
+       "*hay que*",
+       "treba je"
+      ],
+      [
+       "*saber*",
+       "znati"
+      ],
+      [
+       "*para*",
+       "da bi"
+      ],
+      [
+       "*sin*",
+       "brez; ne da bi"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Acabo de comer.",
+       "Pravkar sem jedel."
+      ],
+      [
+       "Empiezo a trabajar mañana.",
+       "Jutri začnem delati."
+      ],
+      [
+       "¿Sabes nadar?",
+       "Ali znaš plavati?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "acabar",
+       "končati"
+      ],
+      [
+       "empezar",
+       "začeti"
+      ],
+      [
+       "soler",
+       "ponavadi kaj delati"
+      ],
+      [
+       "saber",
+       "vedeti, znati"
+      ],
+      [
+       "nadar",
+       "plavati"
+      ],
+      [
+       "tocar el piano",
+       "igrati klavir"
+      ],
+      [
+       "llorar",
+       "jokati"
+      ],
+      [
+       "gritar",
+       "kričati"
+      ],
+      [
+       "mañana",
+       "jutri"
+      ],
+      [
+       "por la mañana",
+       "zjutraj, dopoldne"
+      ],
+      [
+       "en verano",
+       "poleti"
+      ],
+      [
+       "todo el día",
+       "ves dan"
+      ],
+      [
+       "temprano",
+       "zgodaj"
+      ],
+      [
+       "cuando",
+       "ko, kadar"
+      ],
+      [
+       "el bebé",
+       "dojenček"
+      ],
+      [
+       "irse",
+       "oditi"
+      ],
+      [
+       "nada",
+       "nič, ničesar"
+      ],
+      [
+       "para",
+       "da bi; za"
+      ],
+      [
+       "sin",
+       "brez; ne da bi"
+      ],
+      [
+       "llegar",
+       "priti, prispeti"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oblike",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*empezar*",
+      "*soler*",
+      "*saber*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "empiezo",
+       "suelo",
+       "sé"
+      ],
+      [
+       "tú",
+       "empiezas",
+       "sueles",
+       "sabes"
+      ],
+      [
+       "él / ella",
+       "empieza",
+       "suele",
+       "sabe"
+      ],
+      [
+       "nosotros",
+       "empezamos",
+       "solemos",
+       "sabemos"
+      ],
+      [
+       "vosotros",
+       "empezáis",
+       "soléis",
+       "sabéis"
+      ],
+      [
+       "ellos / ellas",
+       "empiezan",
+       "suelen",
+       "saben"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*acabar* in *dejar* se spregata kot *cantar*. *hay que* se ne spreminja."
+    }
+   ]
+  },
+  {
+   "title": "*acabar de*, *empezar a*, *dejar de*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*acabar de* pokaže, da se je nekaj zgodilo pred trenutkom. V slovenščini uporabimo „pravkar“ in preteklik, v španščini pa je *acabar* v sedanjiku."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo acaba de salir.",
+       "Pablo je pravkar šel ven."
+      ],
+      [
+       "Acabamos de limpiar la cocina.",
+       "Pravkar smo počistili kuhinjo."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ne pozabi na besedici *a* in *de*: *empezar a*, *dejar de*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a llorar.",
+       "Otrok začne jokati."
+      ],
+      [
+       "¿Cuándo empiezas a estudiar?",
+       "Kdaj se začneš učiti?"
+      ],
+      [
+       "¡Deja de gritar!",
+       "Nehaj kričati!"
+      ],
+      [
+       "El bebé deja de llorar cuando viene mamá.",
+       "Dojenček neha jokati, ko pride mama."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Brez predloga *de* glagol *dejar* običajno pomeni „odložiti“ ali „pustiti“: *Dejo el libro en la mesa.* — Odložim knjigo na mizo. Z nedoločnikom brez predloga *de* pomeni „dovoliti“."
+    }
+   ]
+  },
+  {
+   "title": "*soler* in *hay que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*soler* — to, kar nekdo ponavadi dela. V slovenščini pogosto rečemo kar „ponavadi“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En verano solemos ir al lago.",
+       "Poleti ponavadi hodimo k jezeru."
+      ],
+      [
+       "¿Qué sueles comer por la mañana?",
+       "Kaj ponavadi ješ zjutraj?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*hay que* — treba je, ni pa povedano, komu. Če poveš, kdo mora to narediti, uporabi *tener que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hay que comprar pan.",
+       "Treba je kupiti kruh."
+      ],
+      [
+       "Tengo que comprar pan.",
+       "Kupiti moram kruh."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no tener que* pomeni „ni treba“, ne „ne smeti“: *No tienes que venir.* — Ni ti treba priti. „Ne smeš“ je *no puedes* ali *no debes*."
+    }
+   ]
+  },
+  {
+   "title": "*saber* ali *poder*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*saber* — naučil sem se in znam. *poder* — zdaj lahko ali smem."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar, pero hoy no puedo.",
+       "Znam plavati, ampak danes ne morem."
+      ],
+      [
+       "La abuela sabe hacer pan.",
+       "Babica zna peči kruh."
+      ],
+      [
+       "¿Puedo abrir la ventana?",
+       "Ali smem odpreti okno?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* in *sin* + nedoločnik",
+   "b": [
+    {
+     "t": "text",
+     "s": "*para* + nedoločnik — da bi kaj naredili. *sin* + nedoločnik — ne da bi kaj naredili."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo las tijeras para cortar el papel.",
+       "Vzamem škarje, da bi razrezal papir."
+      ],
+      [
+       "Ana sale sin cerrar la puerta.",
+       "Ana gre ven, ne da bi zaprla vrata."
+      ],
+      [
+       "Luis trabaja todo el día sin comer.",
+       "Luis dela ves dan, ne da bi jedel."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tako rečemo, če obe dejanji opravlja isti človek. „Da ti …“ je *para que*; o tem govori stran „Ko, da, preden“."
+    }
+   ]
+  },
+  {
+   "title": "Pomembno",
+   "b": [
+    {
+     "t": "text",
+     "s": "*me, te, lo* … lahko dodamo na konec nedoločnika ali postavimo pred prvi glagol: *Acabo de verlo.* = *Lo acabo de ver.* — Pravkar sem ga videl. Pri zvezi *hay que* stojijo samo na koncu: *Hay que hacerlo.* — To je treba narediti."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Pravkar smo prispeli.",
+       "Acabamos de llegar."
+      ],
+      [
+       "Nehaj se igrati in pridi jest!",
+       "¡Deja de jugar y ven a comer!"
+      ],
+      [
+       "María začne peti.",
+       "María empieza a cantar."
+      ],
+      [
+       "Dedek ponavadi vstaja zelo zgodaj.",
+       "El abuelo suele levantarse muy temprano."
+      ],
+      [
+       "Treba je zapreti okno.",
+       "Hay que cerrar la ventana."
+      ],
+      [
+       "Moja sestra zna igrati klavir.",
+       "Mi hermana sabe tocar el piano."
+      ],
+      [
+       "Učim se, da bi napredoval.",
+       "Estudio para avanzar."
+      ],
+      [
+       "Odide, ne da bi kaj rekel.",
+       "Se va sin decir nada."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po 21. lekciji"
+}

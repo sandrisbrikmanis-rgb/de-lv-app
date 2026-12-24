@@ -1,0 +1,348 @@
+{
+ "id": "pageNegation",
+ "title": "Nihče, nič, nikoli, tudi ne",
+ "subtitle": "nadie, nada, nunca, tampoco",
+ "intro": "V španščini sta tako kot v slovenščini v eni povedi lahko dve nikalnici. Drugače je le to, kdaj je potrebna beseda *no*.",
+ "sections": [
+  {
+   "title": "Glavne besede",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nadie*",
+       "nihče",
+       "za ljudi"
+      ],
+      [
+       "*nada*",
+       "nič, ničesar",
+       "za stvari"
+      ],
+      [
+       "*nunca*",
+       "nikoli"
+      ],
+      [
+       "*ninguno, ninguna*",
+       "nobeden, nobena",
+       "iz določene skupine"
+      ],
+      [
+       "*tampoco*",
+       "tudi ne"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No hay nadie en casa.",
+       "Nikogar ni doma."
+      ],
+      [
+       "No quiero nada.",
+       "Ničesar nočem."
+      ],
+      [
+       "Luis no canta nunca.",
+       "Luis nikoli ne poje."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguien",
+       "nekdo, kdo"
+      ],
+      [
+       "algo",
+       "nekaj, kaj"
+      ],
+      [
+       "también",
+       "tudi"
+      ],
+      [
+       "todavía",
+       "še"
+      ],
+      [
+       "ya no",
+       "ne več"
+      ],
+      [
+       "todavía no",
+       "še ne"
+      ],
+      [
+       "la carne",
+       "meso"
+      ],
+      [
+       "el tiempo",
+       "čas"
+      ],
+      [
+       "la verdad",
+       "resnica"
+      ],
+      [
+       "saber (yo sé)",
+       "vedeti (vem)"
+      ],
+      [
+       "conocer (yo conozco)",
+       "poznati (poznam)"
+      ],
+      [
+       "mis",
+       "moji, moje"
+      ],
+      [
+       "fumar",
+       "kaditi"
+      ],
+      [
+       "dormir",
+       "spati"
+      ],
+      [
+       "el bebé",
+       "dojenček"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kdaj je potreben *no*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Če *nadie, nada, nunca, ninguno* ali *tampoco* stoji za glagolom, je pred glagolom potreben *no*. Če stoji pred glagolom, *no* izpustimo."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*No viene nadie.*",
+       "Nihče ne pride.",
+       "*no* + glagol + *nadie*"
+      ],
+      [
+       "*Nadie viene.*",
+       "Nihče ne pride.",
+       "*nadie* + glagol, brez besede *no*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Nunca como carne.",
+       "Nikoli ne jem mesa."
+      ],
+      [
+       "No como carne nunca.",
+       "Nikoli ne jem mesa."
+      ],
+      [
+       "Nadie sabe la verdad.",
+       "Nihče ne ve resnice."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* kot predmet („ničesar“) običajno stoji za glagolom: *No veo nada.* — Ničesar ne vidim."
+    },
+    {
+     "t": "text",
+     "s": "V eni povedi je lahko tudi več takih besed: *Nunca dice nada.* — Nikoli nič ne reče."
+    }
+   ]
+  },
+  {
+   "title": "*nadie, nada, ninguno*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Če je „nikogar“ ali „nikomur“ predmet, stoji pred besedo *nadie* predlog *a*, tako kot pred drugimi osebami."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No conozco a nadie aquí.",
+       "Tukaj nikogar ne poznam."
+      ],
+      [
+       "No le digo nada a nadie.",
+       "Nikomur ničesar ne povem."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*ninguno, ninguna* rečemo, kadar gre za določeno skupino: nobeden od njih. Pred samostalnikom moškega spola je *ningún* (11. lekcija)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ninguno de mis amigos fuma.",
+       "Nobeden od mojih prijateljev ne kadi."
+      ],
+      [
+       "No conozco a ninguna de estas mujeres.",
+       "Ne poznam nobene od teh žensk."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* lahko pomeni tudi „sploh ne“: *No me gusta nada.* — Sploh mi ni všeč."
+    }
+   ]
+  },
+  {
+   "title": "*también* in *tampoco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*también* — tudi, *tampoco* — tudi ne. *también no* v tem pomenu ne rečemo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo tiempo. — Yo tampoco.",
+       "Nimam časa. — Jaz tudi ne."
+      ],
+      [
+       "Pablo no viene y Ana tampoco.",
+       "Pablo ne pride in Ana tudi ne."
+      ],
+      [
+       "Yo tampoco lo sé.",
+       "Tudi jaz tega ne vem."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na poved z zvezo *me gusta* odgovorimo *a mí también* ali *a mí tampoco*, ne *yo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me gusta esta sopa. — A mí tampoco.",
+       "Ta juha mi ne tekne. — Meni tudi ne."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*todavía no* in *ya no*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*todavía no*",
+       "še ne",
+       "to se še ni začelo ali zgodilo"
+      ],
+      [
+       "*ya no*",
+       "ne več",
+       "prej je bilo, zdaj ni"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé todavía no habla.",
+       "Dojenček še ne govori."
+      ],
+      [
+       "El abuelo ya no trabaja.",
+       "Dedek ne dela več."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pomembno",
+   "b": [
+    {
+     "t": "text",
+     "s": "V slovenščini rečemo „nihče ne pride“, v španščini pa je *Nadie no viene* v tem pomenu napaka. Pravilno je *Nadie viene* ali *No viene nadie*."
+    },
+    {
+     "t": "text",
+     "s": "V zanikani povedi se „nekdo“ in „nekaj“ spremenita: *alguien* → *nadie*, *algo* → *nada*. *¿Ves algo? — No, no veo nada.* — Ali kaj vidiš? — Ne, ničesar ne vidim."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Na dvorišču ni nikogar.",
+       "No hay nadie en el patio."
+      ],
+      [
+       "Ona nikoli ne kadi. (začni z besedo *nunca*)",
+       "Nunca fuma."
+      ],
+      [
+       "Danes nič ne delam.",
+       "Hoy no hago nada."
+      ],
+      [
+       "Nihče ne dela. (začni z besedo *nadie*)",
+       "Nadie trabaja."
+      ],
+      [
+       "Nikomur ne pomagam.",
+       "No ayudo a nadie."
+      ],
+      [
+       "María noče peti. Jaz tudi ne.",
+       "María no quiere cantar. Yo tampoco."
+      ],
+      [
+       "Otroci še ne spijo.",
+       "Los niños todavía no duermen."
+      ],
+      [
+       "Ne živimo več tukaj.",
+       "Ya no vivimos aquí."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po 20. lekciji"
+}
