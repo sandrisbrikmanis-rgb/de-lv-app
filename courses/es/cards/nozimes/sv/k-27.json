@@ -1,0 +1,9510 @@
+[
+ {
+  "id": "b1:1851",
+  "level": "B1",
+  "es": "mate",
+  "type": "POLY",
+  "translation": "Matt (utan glans) • Matt (i schack) • Mate (te)",
+  "forms": [
+   "mate",
+   "mates"
+  ],
+  "explanation": [
+   "Grundidé: som adjektiv är mate matt, alltså utan glans, men substantivet el mate är matt i schack eller teet mate.",
+   "Adjektivet står efter substantivet och är likadant i maskulinum och femininum: el papel mate, la pintura mate, colores mates.",
+   "I schack säger man jaque mate — schack och matt. Drycken känner man igen på tomar eller beber: tomar mate."
+  ],
+  "examples": [
+   {
+    "es": "Quiero las fotos en papel mate.",
+    "lv": "Jag vill ha fotona på matt papper."
+   },
+   {
+    "es": "¡Jaque mate! Has perdido.",
+    "lv": "Schack och matt! Du har förlorat."
+   },
+   {
+    "es": "Mi vecino argentino toma mate todos los días.",
+    "lv": "Min argentinska granne dricker mate varje dag."
+   },
+   {
+    "es": "Esta pintura es mate, no brilla.",
+    "lv": "Den här färgen är matt, den glänser inte."
+   },
+   {
+    "es": "El mate se bebe muy caliente.",
+    "lv": "Mate dricker man mycket varmt."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "brillante",
+    "meaning": "blank, glänsande",
+    "example": "El coche está limpio y brillante. – Bilen är ren och blank."
+   },
+   {
+    "word": "el té",
+    "meaning": "te",
+    "example": "Tomo el té sin azúcar. – Jag dricker te utan socker."
+   },
+   {
+    "word": "el jaque",
+    "meaning": "schack (hot mot kungen)",
+    "example": "El rey está en jaque. – Kungen står i schack."
+   }
+  ],
+  "tip": [
+   "Vid papper, färg eller läppstift är mate matt utan glans, vid ordet jaque är det matt i schack, vid tomar är det teet mate.",
+   "På elevspråk är las mates matte: Tengo examen de mates."
+  ],
+  "important": [
+   "Mate är också en form av verbet matar (döda): ¡No lo mate! — Döda honom inte!",
+   "Vanligt svart eller grönt te heter el té, inte el mate."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "mate",
+      "el mate"
+     ],
+     "purple": [
+      "matt",
+      "mate"
+     ]
+    },
+    {
+     "blue": [
+      "el papel mate",
+      "la pintura mate",
+      "colores mates"
+     ]
+    },
+    {
+     "blue": [
+      "jaque mate",
+      "tomar",
+      "beber",
+      "tomar mate"
+     ],
+     "purple": [
+      "matt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "mate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "matt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "matt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mate"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "matt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Mate"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "brillante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "blank",
+       "glänsande"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el té"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "te"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el jaque"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "schack"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mate",
+      "jaque",
+      "tomar"
+     ],
+     "purple": [
+      "matt",
+      "mate"
+     ]
+    },
+    {
+     "blue": [
+      "las mates",
+      "Tengo examen de mates."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Mate",
+      "matar",
+      "¡No lo mate!"
+     ]
+    },
+    {
+     "blue": [
+      "el té",
+      "el mate"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1854",
+  "level": "B1",
+  "es": "el topo",
+  "type": "POLY",
+  "translation": "Mullvad • Infiltratör",
+  "forms": [
+   "topo",
+   "topos"
+  ],
+  "explanation": [
+   "Grundidé: topo är en mullvad som gräver gångar under jorden, men bildligt en infiltratör som arbetar i hemlighet i en organisation.",
+   "Om en mullvad använder man ord som jardín (trädgård), tierra (jord) och agujero (hål).",
+   "Om en infiltratör använder man ord som policía, empresa eller partido: hay un topo en la empresa."
+  ],
+  "examples": [
+   {
+    "es": "Hay un topo en el jardín.",
+    "lv": "Det finns en mullvad i trädgården."
+   },
+   {
+    "es": "La policía busca al topo.",
+    "lv": "Polisen letar efter infiltratören."
+   },
+   {
+    "es": "Los topos viven debajo de la tierra.",
+    "lv": "Mullvadar lever under jorden."
+   },
+   {
+    "es": "Alguien cuenta nuestros planes: tenemos un topo en el equipo.",
+    "lv": "Någon berättar om våra planer: vi har en infiltratör i teamet."
+   },
+   {
+    "es": "El topo ha hecho tres agujeros en el césped.",
+    "lv": "Mullvaden har grävt tre hål i gräsmattan."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el espía",
+    "meaning": "spion",
+    "example": "El espía trabajaba para otro país. – Spionen arbetade för ett annat land."
+   },
+   {
+    "word": "el ratón",
+    "meaning": "mus",
+    "example": "El ratón se come el queso. – Musen äter upp osten."
+   },
+   {
+    "word": "el erizo",
+    "meaning": "igelkott",
+    "example": "El erizo sale por la noche. – Igelkotten kommer fram på natten."
+   }
+  ],
+  "tip": [
+   "Föreställ dig en mullvad som arbetar i mörkret utan att synas: så arbetar en infiltratör i en organisation.",
+   "Uttrycket ver menos que un topo betyder att se mycket dåligt."
+  ],
+  "important": [
+   "En vanlig spion som arbetar för ett annat land är el espía. El topo är någon inifrån som i hemlighet hjälper motståndaren.",
+   "Ordet är maskulinum även om honan: el topo hembra, inte ”la topa”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "topo"
+     ],
+     "purple": [
+      "mullvad",
+      "infiltratör"
+     ]
+    },
+    {
+     "blue": [
+      "jardín",
+      "tierra",
+      "agujero"
+     ],
+     "purple": [
+      "mullvad"
+     ]
+    },
+    {
+     "blue": [
+      "policía",
+      "empresa",
+      "partido",
+      "hay un topo en la empresa"
+     ],
+     "purple": [
+      "infiltratör"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "topo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mullvad"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "topo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "infiltratören"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "topos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Mullvadar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "topo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "infiltratör"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "topo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Mullvaden"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el espía"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "spion"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el ratón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mus"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el erizo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "igelkott"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "mullvad",
+      "infiltratör"
+     ]
+    },
+    {
+     "blue": [
+      "ver menos que un topo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el espía",
+      "El topo"
+     ]
+    },
+    {
+     "blue": [
+      "el topo hembra"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1868",
+  "level": "B1",
+  "es": "el rasgo",
+  "type": "POLY",
+  "translation": "Drag (i ansiktet) • Drag (kännetecken)",
+  "forms": [
+   "rasgo",
+   "rasgos"
+  ],
+  "explanation": [
+   "Grundidé: rasgo är ett drag i ansiktet, men också ett typiskt drag hos en karaktär, en text eller en epok.",
+   "Om ansiktet används ordet oftast i plural: los rasgos de la cara — ansiktsdrag.",
+   "Om någons natur säger man un rasgo de carácter — karaktärsdrag."
+  ],
+  "examples": [
+   {
+    "es": "Tiene los rasgos de su padre.",
+    "lv": "Han har sin pappas drag."
+   },
+   {
+    "es": "La paciencia es un rasgo de su carácter.",
+    "lv": "Tålamodet är ett drag i hennes karaktär."
+   },
+   {
+    "es": "La modelo tiene rasgos muy finos.",
+    "lv": "Modellen har mycket fina ansiktsdrag."
+   },
+   {
+    "es": "El humor es un rasgo típico de sus libros.",
+    "lv": "Humorn är ett typiskt drag i hans böcker."
+   },
+   {
+    "es": "¿Qué rasgos tienen en común los dos hermanos?",
+    "lv": "Vilka drag har de två bröderna gemensamt?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la cara",
+    "meaning": "ansikte",
+    "example": "Lávate la cara. – Tvätta ansiktet."
+   },
+   {
+    "word": "la característica",
+    "meaning": "egenskap; kännetecken",
+    "example": "¿Qué características tiene este móvil? – Vilka egenskaper har den här mobilen?"
+   },
+   {
+    "word": "el gesto",
+    "meaning": "gest; min",
+    "example": "Hizo un gesto con la mano. – Han gjorde en gest med handen."
+   }
+  ],
+  "tip": [
+   "Står det cara eller finos i närheten, tänk på drag i ansiktet, står det carácter eller típico, tänk på ett kännetecknande drag.",
+   "Uttrycket a grandes rasgos betyder ”i stora drag”: Te lo explico a grandes rasgos."
+  ],
+  "important": [
+   "Hela ansiktet heter la cara. Los rasgos är bara dess drag.",
+   "Blanda inte ihop el rasgo med el riesgo: riesgo är en risk."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "rasgo"
+     ],
+     "purple": [
+      "drag"
+     ]
+    },
+    {
+     "blue": [
+      "los rasgos de la cara"
+     ],
+     "purple": [
+      "ansiktsdrag"
+     ]
+    },
+    {
+     "blue": [
+      "un rasgo de carácter"
+     ],
+     "purple": [
+      "karaktärsdrag"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "rasgos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "drag"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rasgo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "drag"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rasgos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ansiktsdrag"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rasgo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "drag"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rasgos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "drag"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la cara"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ansikte"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la característica"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "egenskap",
+       "kännetecken"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el gesto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gest",
+       "min"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cara",
+      "finos",
+      "carácter",
+      "típico"
+     ],
+     "purple": [
+      "drag"
+     ]
+    },
+    {
+     "blue": [
+      "a grandes rasgos",
+      "Te lo explico a grandes rasgos."
+     ],
+     "purple": [
+      "drag"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la cara",
+      "Los rasgos"
+     ],
+     "purple": [
+      "drag"
+     ]
+    },
+    {
+     "blue": [
+      "el rasgo",
+      "el riesgo",
+      "riesgo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1902",
+  "level": "B1",
+  "es": "el montaje",
+  "type": "POLY",
+  "translation": "Montering • Uppsättning • Bluff",
+  "forms": [
+   "montaje"
+  ],
+  "explanation": [
+   "Grundidé: montaje är montering, när man sätter ihop något av delar, till exempel möbler eller en maskin. För en film är det klippning.",
+   "På teatern är el montaje en uppsättning: samma pjäs kan vara olika på varje teater.",
+   "I vardagligt tal är un montaje också en bluff: allt är uppgjort och ser bara äkta ut."
+  ],
+  "examples": [
+   {
+    "es": "El montaje del armario dura una hora.",
+    "lv": "Monteringen av garderoben tar en timme."
+   },
+   {
+    "es": "El montaje de la película es excelente.",
+    "lv": "Klippningen av filmen är utmärkt."
+   },
+   {
+    "es": "Es un montaje moderno de una obra antigua.",
+    "lv": "Det är en modern uppsättning av en gammal pjäs."
+   },
+   {
+    "es": "Su boda fue un montaje para salir en las revistas.",
+    "lv": "Deras bröllop var en bluff för att komma med i tidningarna."
+   },
+   {
+    "es": "Esa foto no es real, es un montaje.",
+    "lv": "Det där fotot är inte äkta, det är ett montage."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "montar",
+    "meaning": "montera, sätta ihop; installera",
+    "example": "¿Me ayudas a montar la cama? – Kan du hjälpa mig att sätta ihop sängen?"
+   },
+   {
+    "word": "el rodaje",
+    "meaning": "filminspelning",
+    "example": "El rodaje empieza en mayo. – Inspelningen börjar i maj."
+   },
+   {
+    "word": "el engaño",
+    "meaning": "bedrägeri; bedrägligt knep",
+    "example": "Descubrió el engaño demasiado tarde. – Hon upptäckte bedrägeriet för sent."
+   }
+  ],
+  "tip": [
+   "Vid möbler är det montering, vid film klippning, vid orden teatro eller obra en uppsättning, i uttrycket todo fue un montaje en bluff.",
+   "Instrucciones de montaje är den monteringsanvisning som ligger i möbelpaketet."
+  ],
+  "important": [
+   "Att spela in en film är el rodaje. El montaje sker efteråt, när scenerna redan är inspelade.",
+   "Ordet är maskulinum fast det slutar på e: el montaje, inte ”la montaje”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "montaje"
+     ],
+     "purple": [
+      "montering",
+      "klippning"
+     ]
+    },
+    {
+     "blue": [
+      "el montaje"
+     ],
+     "purple": [
+      "uppsättning"
+     ]
+    },
+    {
+     "blue": [
+      "un montaje"
+     ],
+     "purple": [
+      "bluff"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "montaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Monteringen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "montaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Klippningen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "montaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uppsättning"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "montaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bluff"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "montaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "montage"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "montar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "montera",
+       "sätta ihop",
+       "installera"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el rodaje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "filminspelning"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el engaño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bedrägeri",
+       "bedrägligt knep"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "teatro",
+      "obra",
+      "todo fue un montaje"
+     ],
+     "purple": [
+      "montering",
+      "klippning",
+      "uppsättning",
+      "bluff"
+     ]
+    },
+    {
+     "blue": [
+      "Instrucciones de montaje"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el rodaje",
+      "El montaje"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "el montaje"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1935",
+  "level": "B1",
+  "es": "desanimado",
+  "type": "POLY",
+  "translation": "Modfälld • Livlös",
+  "forms": [
+   "desanimado",
+   "desanimada",
+   "desanimados"
+  ],
+  "explanation": [
+   "Grundidé: om en person betyder desanimado modfälld, men om en fest, en bar eller en gata livlös, med få människor.",
+   "Ordet används oftast med estar: estoy desanimado — jag har tappat modet och lusten.",
+   "Ändelsen växlar: desanimado, desanimada, desanimados, desanimadas."
+  ],
+  "examples": [
+   {
+    "es": "Está desanimado porque no encuentra trabajo.",
+    "lv": "Han är modfälld för att han inte hittar något jobb."
+   },
+   {
+    "es": "El bar está muy desanimado esta noche.",
+    "lv": "Baren är väldigt livlös i kväll."
+   },
+   {
+    "es": "No estés tan desanimada, todo saldrá bien.",
+    "lv": "Var inte så modfälld, allt kommer att gå bra!"
+   },
+   {
+    "es": "La fiesta estaba desanimada y nos fuimos pronto.",
+    "lv": "Festen var livlös och vi gick tidigt."
+   },
+   {
+    "es": "Después del partido los jugadores estaban desanimados.",
+    "lv": "Efter matchen var spelarna modfällda."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "triste",
+    "meaning": "ledsen",
+    "example": "Estoy triste porque te vas. – Jag är ledsen för att du går."
+   },
+   {
+    "word": "vacío",
+    "meaning": "tom",
+    "example": "El vaso está vacío. – Glaset är tomt."
+   },
+   {
+    "word": "animado",
+    "meaning": "glad, livlig; full av liv",
+    "example": "El mercado está muy animado hoy. – Det är mycket liv på marknaden i dag."
+   }
+  ],
+  "tip": [
+   "Motsatsen till båda betydelserna är animado: en person på gott humör eller en plats med mycket folk.",
+   "I ordet finns ánimo (mod, humör), och des- visar att det saknas."
+  ],
+  "important": [
+   "En helt tom lokal är vacío. Desanimado betyder att det är få människor och ingen stämning.",
+   "Titta på vad det handlar om: Juan está desanimado gäller humöret, el local está desanimado gäller besökarna."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "desanimado"
+     ],
+     "purple": [
+      "modfälld",
+      "livlös"
+     ]
+    },
+    {
+     "blue": [
+      "estar",
+      "estoy desanimado"
+     ]
+    },
+    {
+     "blue": [
+      "desanimado",
+      "desanimada",
+      "desanimados",
+      "desanimadas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "desanimado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "modfälld"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desanimado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "livlös"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desanimada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "modfälld"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desanimada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "livlös"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desanimados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "modfällda"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "triste"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ledsen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vacío"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tom"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "animado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "glad",
+       "livlig",
+       "full av liv"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "animado"
+     ]
+    },
+    {
+     "blue": [
+      "ánimo",
+      "des-"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "vacío",
+      "Desanimado"
+     ]
+    },
+    {
+     "blue": [
+      "Juan está desanimado",
+      "el local está desanimado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1996",
+  "level": "B1",
+  "es": "la emergencia",
+  "type": "POLY",
+  "translation": "Nödsituation • Framväxt",
+  "forms": [
+   "emergencia"
+  ],
+  "explanation": [
+   "Grundidé: emergencia är oftast en nödsituation, när det behövs hjälp genast.",
+   "I formella texter betyder la emergencia de framväxt av något nytt: la emergencia de un problema.",
+   "Man ser ofta ordet efter de: salida de emergencia — nödutgång, número de emergencia — nödnummer."
+  ],
+  "examples": [
+   {
+    "es": "En caso de emergencia, llama al 112.",
+    "lv": "I en nödsituation ska du ringa 112."
+   },
+   {
+    "es": "El avión tuvo que aterrizar por una emergencia.",
+    "lv": "Planet var tvunget att landa på grund av en nödsituation."
+   },
+   {
+    "es": "El artículo explica la emergencia de nuevas tecnologías.",
+    "lv": "Artikeln förklarar framväxten av ny teknik."
+   },
+   {
+    "es": "Guardo este dinero para una emergencia.",
+    "lv": "Jag sparar de här pengarna till en nödsituation."
+   },
+   {
+    "es": "La emergencia de ese partido cambió la política.",
+    "lv": "Det partiets framväxt förändrade politiken."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la urgencia",
+    "meaning": "brådska; akutfall",
+    "example": "El médico atiende primero las urgencias. – Läkaren tar emot akutfallen först."
+   },
+   {
+    "word": "el accidente",
+    "meaning": "olycka",
+    "example": "Hubo un accidente en la autopista. – Det hände en olycka på motorvägen."
+   },
+   {
+    "word": "la aparición",
+    "meaning": "framträdande, dykande upp",
+    "example": "La aparición del actor fue una sorpresa. – Att skådespelaren dök upp var en överraskning."
+   }
+  ],
+  "tip": [
+   "I samtal och på skyltar är det nästan alltid en nödsituation. Framväxt hör till vetenskapens och nyheternas språk.",
+   "Den andra betydelsen kommer av emerger — dyka upp, komma upp till ytan."
+  ],
+  "important": [
+   "Akuten på ett sjukhus heter i Spanien Urgencias, inte ”Emergencia”.",
+   "”I en nödsituation” heter en caso de emergencia, med de och utan artikel."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "emergencia"
+     ],
+     "purple": [
+      "nödsituation"
+     ]
+    },
+    {
+     "blue": [
+      "la emergencia de",
+      "la emergencia de un problema"
+     ],
+     "purple": [
+      "framväxt"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "salida de emergencia",
+      "número de emergencia"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "emergencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nödsituation"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "emergencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nödsituation"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "emergencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "framväxten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "emergencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nödsituation"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "emergencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "framväxt"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la urgencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "brådska",
+       "akutfall"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el accidente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "olycka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la aparición"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "framträdande",
+       "dykande upp"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "nödsituation",
+      "Framväxt"
+     ]
+    },
+    {
+     "blue": [
+      "emerger"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Urgencias"
+     ]
+    },
+    {
+     "blue": [
+      "en caso de emergencia",
+      "de"
+     ],
+     "purple": [
+      "nödsituation"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2110",
+  "level": "B1",
+  "es": "el peregrino",
+  "type": "POLY",
+  "translation": "Pilgrim • Märklig",
+  "forms": [
+   "peregrino",
+   "peregrina",
+   "peregrinos",
+   "peregrinas"
+  ],
+  "explanation": [
+   "Grundidé: el peregrino är en pilgrim, men adjektivet peregrino betyder märklig om en tanke eller idé.",
+   "En kvinnlig pilgrim är la peregrina. Plural är los peregrinos.",
+   "I betydelsen ”märklig” står ordet bredvid ett substantiv: una idea peregrina, una excusa peregrina."
+  ],
+  "examples": [
+   {
+    "es": "El peregrino camina hasta Santiago.",
+    "lv": "Pilgrimen går till fots till Santiago."
+   },
+   {
+    "es": "Los peregrinos duermen en el albergue.",
+    "lv": "Pilgrimerna sover på härbärget."
+   },
+   {
+    "es": "Mi primo tuvo la peregrina idea de vender hielo en invierno.",
+    "lv": "Min kusin fick den märkliga idén att sälja is på vintern."
+   },
+   {
+    "es": "Una peregrina alemana nos pidió agua.",
+    "lv": "En tysk pilgrim bad oss om vatten."
+   },
+   {
+    "es": "Siempre llega tarde y da excusas peregrinas.",
+    "lv": "Han kommer alltid för sent och har märkliga ursäkter."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el turista",
+    "meaning": "turist",
+    "example": "El turista hace fotos de la catedral. – Turisten fotograferar katedralen."
+   },
+   {
+    "word": "raro",
+    "meaning": "konstig; sällsynt",
+    "example": "Oigo un ruido raro. – Jag hör ett konstigt ljud."
+   },
+   {
+    "word": "el viajero",
+    "meaning": "resenär",
+    "example": "Los viajeros esperan el tren. – Resenärerna väntar på tåget."
+   }
+  ],
+  "tip": [
+   "Betecknar ordet en människa på vandring är det en pilgrim, beskriver det idea, excusa eller teoría betyder det märklig.",
+   "Pilgrimsleden till Santiago heter el Camino de Santiago, och där går peregrinos."
+  ],
+  "important": [
+   "Om en konstig person eller ett konstigt ljud säger man till vardags raro. Peregrino passar för idéer och ursäkter.",
+   "Det är ingen vanlig turist: en peregrino är på väg till en helig plats."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el peregrino",
+      "peregrino"
+     ],
+     "purple": [
+      "pilgrim",
+      "märklig"
+     ]
+    },
+    {
+     "blue": [
+      "la peregrina",
+      "los peregrinos"
+     ],
+     "purple": [
+      "pilgrim"
+     ]
+    },
+    {
+     "blue": [
+      "una idea peregrina",
+      "una excusa peregrina"
+     ],
+     "purple": [
+      "märklig"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "peregrino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pilgrimen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "peregrinos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pilgrimerna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "peregrina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "märkliga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "peregrina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pilgrim"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "peregrinas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "märkliga"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el turista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "turist"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "raro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "konstig",
+       "sällsynt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el viajero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "resenär"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "idea",
+      "excusa",
+      "teoría"
+     ],
+     "purple": [
+      "pilgrim",
+      "märklig"
+     ]
+    },
+    {
+     "blue": [
+      "el Camino de Santiago",
+      "peregrinos"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "raro",
+      "Peregrino"
+     ]
+    },
+    {
+     "blue": [
+      "peregrino"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2125",
+  "level": "B1",
+  "es": "la quiebra",
+  "type": "POLY",
+  "translation": "Konkurs • Sammanbrott",
+  "forms": [
+   "quiebra",
+   "quiebras"
+  ],
+  "explanation": [
+   "Grundidé: quiebra är ett företags konkurs, men bildligt ett sammanbrott för värden, förtroende eller ett system.",
+   "Om ett företag säger man estar en quiebra — vara i konkurs och ir a la quiebra — gå i konkurs.",
+   "I den bildliga betydelsen följs ordet av de: la quiebra de la confianza — förtroendets sammanbrott."
+  ],
+  "examples": [
+   {
+    "es": "La empresa está en quiebra.",
+    "lv": "Företaget är i konkurs."
+   },
+   {
+    "es": "La crisis llevó el hotel a la quiebra.",
+    "lv": "Krisen drev hotellet i konkurs."
+   },
+   {
+    "es": "El escándalo causó la quiebra de la confianza.",
+    "lv": "Skandalen ledde till förtroendets sammanbrott."
+   },
+   {
+    "es": "Este año ha habido muchas quiebras.",
+    "lv": "I år har det varit många konkurser."
+   },
+   {
+    "es": "El libro habla de la quiebra de los valores tradicionales.",
+    "lv": "Boken handlar om de traditionella värdenas sammanbrott."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "quebrar",
+    "meaning": "gå i konkurs; bryta",
+    "example": "La tienda quebró en enero. – Affären gick i konkurs i januari."
+   },
+   {
+    "word": "la ruina",
+    "meaning": "ruin; ruiner",
+    "example": "El juego lo llevó a la ruina. – Spelandet ledde till hans ruin."
+   },
+   {
+    "word": "la deuda",
+    "meaning": "skuld",
+    "example": "Tenemos una deuda con el banco. – Vi har en skuld till banken."
+   }
+  ],
+  "tip": [
+   "Handlar det om en firma eller pengar är det konkurs, handlar det om confianza, valores eller sistema är det ett sammanbrott.",
+   "Båda betydelserna hör ihop med quebrar — gå sönder: det är antingen firman eller förtroendet som brister."
+  ],
+  "important": [
+   "Quiebra är ett substantiv, men också en form av verbet quebrar: la empresa quiebra — företaget går i konkurs.",
+   "Säg estar en quiebra, inte ”estar en la quiebra”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "quiebra"
+     ],
+     "purple": [
+      "konkurs",
+      "sammanbrott"
+     ]
+    },
+    {
+     "blue": [
+      "estar en quiebra",
+      "ir a la quiebra"
+     ],
+     "purple": [
+      "konkurs"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "la quiebra de la confianza"
+     ],
+     "purple": [
+      "sammanbrott"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "quiebra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "konkurs"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quiebra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "konkurs"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quiebra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sammanbrott"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quiebras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "konkurser"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quiebra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sammanbrott"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "quebrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gå i konkurs",
+       "bryta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la ruina"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ruin",
+       "ruiner"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la deuda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skuld"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "confianza",
+      "valores",
+      "sistema"
+     ],
+     "purple": [
+      "konkurs",
+      "sammanbrott"
+     ]
+    },
+    {
+     "blue": [
+      "quebrar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Quiebra",
+      "quebrar",
+      "la empresa quiebra"
+     ],
+     "purple": [
+      "konkurs"
+     ]
+    },
+    {
+     "blue": [
+      "estar en quiebra"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2150",
+  "level": "B1",
+  "es": "espléndido",
+  "type": "POLY",
+  "translation": "Praktfull • Frikostig",
+  "forms": [
+   "espléndido",
+   "espléndida",
+   "espléndidos"
+  ],
+  "explanation": [
+   "Grundidé: espléndido är praktfull eller härlig, men om en person som gärna lägger pengar på andra betyder det frikostig.",
+   "Om en dag, en utsikt, ett hus eller en måltid betyder det praktfull, strålande: un día espléndido.",
+   "Om karaktären säger man oftast ser espléndido con alguien — vara frikostig mot någon."
+  ],
+  "examples": [
+   {
+    "es": "El palacio tiene un jardín espléndido.",
+    "lv": "Palatset har en praktfull trädgård."
+   },
+   {
+    "es": "Mi abuela es muy espléndida con sus nietos.",
+    "lv": "Min mormor är mycket frikostig mot sina barnbarn."
+   },
+   {
+    "es": "Desde la torre hay una vista espléndida.",
+    "lv": "Från tornet har man en praktfull utsikt."
+   },
+   {
+    "es": "El jefe estuvo espléndido y nos invitó a todos.",
+    "lv": "Chefen var frikostig och bjöd oss alla."
+   },
+   {
+    "es": "La novia llevaba un vestido espléndido.",
+    "lv": "Bruden bar en praktfull klänning."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "generoso",
+    "meaning": "generös",
+    "example": "Gracias, eres muy generosa. – Tack, du är väldigt generös."
+   },
+   {
+    "word": "tacaño",
+    "meaning": "snål",
+    "example": "El tacaño nunca paga el café. – Snåljåpen betalar aldrig kaffet."
+   },
+   {
+    "word": "magnífico",
+    "meaning": "utmärkt, storartad",
+    "example": "Has hecho un trabajo magnífico. – Du har gjort ett utmärkt arbete."
+   }
+  ],
+  "tip": [
+   "Följs ordet av con och en person betyder det frikostig: espléndido con los amigos.",
+   "En sak, en plats eller vädret kan inte vara frikostiga, så där betyder espléndido praktfull eller strålande."
+  ],
+  "important": [
+   "Estás espléndida är en komplimang för utseendet: du ser strålande ut.",
+   "Accenttecknet finns i alla former: espléndido, espléndida, espléndidos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "espléndido"
+     ],
+     "purple": [
+      "praktfull",
+      "frikostig"
+     ]
+    },
+    {
+     "blue": [
+      "un día espléndido"
+     ],
+     "purple": [
+      "praktfull"
+     ]
+    },
+    {
+     "blue": [
+      "ser espléndido con alguien"
+     ],
+     "purple": [
+      "frikostig"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "espléndido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "praktfull"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espléndida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "frikostig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espléndida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "praktfull"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espléndido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "frikostig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espléndido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "praktfull"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "generoso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "generös"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tacaño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "snål"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "magnífico"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "utmärkt",
+       "storartad"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "con",
+      "espléndido con los amigos"
+     ],
+     "purple": [
+      "frikostig"
+     ]
+    },
+    {
+     "blue": [
+      "espléndido"
+     ],
+     "purple": [
+      "frikostiga",
+      "praktfull"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estás espléndida"
+     ]
+    },
+    {
+     "blue": [
+      "espléndido",
+      "espléndida",
+      "espléndidos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2231",
+  "level": "B1",
+  "es": "arrebatar",
+  "type": "POLY",
+  "translation": "Rycka ifrån • Hänföra",
+  "forms": [
+   "arrebatar",
+   "arrebató",
+   "arrebataron",
+   "arrebata"
+  ],
+  "explanation": [
+   "Grundidé: arrebatar betyder att med våld rycka ifrån någon något, men bildligt att hänföra med skönhet.",
+   "Den som blir av med något anges med me, te, le: me arrebató el bolso — han ryckte väskan ifrån mig.",
+   "Formerna är regelbundna: arrebato, arrebató, arrebatado."
+  ],
+  "examples": [
+   {
+    "es": "El ladrón le arrebató el bolso a la turista.",
+    "lv": "Tjuven ryckte väskan ifrån turisten."
+   },
+   {
+    "es": "La voz de la cantante arrebató al público.",
+    "lv": "Sångerskans röst hänförde publiken."
+   },
+   {
+    "es": "El viento me arrebató el sombrero.",
+    "lv": "Vinden ryckte av mig hatten."
+   },
+   {
+    "es": "En el último minuto nos arrebataron la victoria.",
+    "lv": "I sista minuten ryckte de segern ifrån oss."
+   },
+   {
+    "es": "Es una música que arrebata.",
+    "lv": "Det är musik som hänför."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "quitar",
+    "meaning": "ta bort; ta ifrån",
+    "example": "Quita los libros de la mesa. – Ta bort böckerna från bordet."
+   },
+   {
+    "word": "robar",
+    "meaning": "stjäla",
+    "example": "Me han robado la bicicleta. – Någon har stulit min cykel."
+   },
+   {
+    "word": "encantar",
+    "meaning": "tycka mycket om, älska",
+    "example": "Me encanta esta canción. – Jag älskar den här låten."
+   }
+  ],
+  "tip": [
+   "Finns det en sak och någon som blir av med den är det rycka ifrån, finns det publik, musik eller skönhet är det hänföra.",
+   "Substantivet un arrebato är ett plötsligt utbrott av ilska eller känslor."
+  ],
+  "important": [
+   "Arrebatar är häftigt och sker med kraft. Att lugnt ta något heter coger, att ta bort quitar.",
+   "Säg inte ”arrebatar de alguien”. Rätt är arrebatarle algo a alguien."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "arrebatar"
+     ],
+     "purple": [
+      "rycka ifrån",
+      "hänföra"
+     ]
+    },
+    {
+     "blue": [
+      "me",
+      "te",
+      "le",
+      "me arrebató el bolso"
+     ],
+     "purple": [
+      "ryckte",
+      "ifrån"
+     ]
+    },
+    {
+     "blue": [
+      "arrebato",
+      "arrebató",
+      "arrebatado"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "arrebató"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ryckte",
+       "ifrån"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arrebató"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hänförde"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arrebató"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ryckte av"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arrebataron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ryckte",
+       "ifrån"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arrebata"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hänför"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "quitar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ta bort",
+       "ta ifrån"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "robar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stjäla"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "encantar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tycka mycket om",
+       "älska"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "rycka ifrån",
+      "hänföra"
+     ]
+    },
+    {
+     "blue": [
+      "un arrebato"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Arrebatar",
+      "coger",
+      "quitar"
+     ]
+    },
+    {
+     "blue": [
+      "arrebatarle algo a alguien"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2265",
+  "level": "B1",
+  "es": "madurar",
+  "type": "POLY",
+  "translation": "Mogna (om frukt) • Mogna (som människa) • Tänka igenom",
+  "forms": [
+   "madurar",
+   "maduran",
+   "madurado",
+   "madurando"
+  ],
+  "explanation": [
+   "Grundidé: madurar betyder mogna, både om frukt och om en människa som blir vuxen och förståndig.",
+   "Med en plan eller en idé betyder madurar att noga tänka igenom den: madurar un plan.",
+   "Verbet är regelbundet: maduro, maduras, madura."
+  ],
+  "examples": [
+   {
+    "es": "Los tomates maduran al sol.",
+    "lv": "Tomaterna mognar i solen."
+   },
+   {
+    "es": "Tu hijo ha madurado mucho este año.",
+    "lv": "Din son har mognat mycket i år."
+   },
+   {
+    "es": "Necesito tiempo para madurar la idea.",
+    "lv": "Jag behöver tid för att tänka igenom idén."
+   },
+   {
+    "es": "Los plátanos maduran más rápido en casa.",
+    "lv": "Bananer mognar snabbare hemma."
+   },
+   {
+    "es": "Llevan meses madurando el proyecto.",
+    "lv": "De har tänkt igenom projektet i månader."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "crecer",
+    "meaning": "växa",
+    "example": "Los niños crecen muy rápido. – Barn växer väldigt fort."
+   },
+   {
+    "word": "maduro",
+    "meaning": "mogen",
+    "example": "Este melón ya está maduro. – Den här melonen är redan mogen."
+   },
+   {
+    "word": "pensar",
+    "meaning": "tänka",
+    "example": "Piensa bien antes de hablar. – Tänk efter ordentligt innan du talar."
+   }
+  ],
+  "tip": [
+   "Titta på vad som står i meningen: fruta eller en människa — mogna, idea eller plan — tänka igenom.",
+   "Motsatsen är verde (grön): La pera está verde betyder att päronet inte är moget än."
+  ],
+  "important": [
+   "Att bli äldre heter cumplir años eller envejecer. Madurar handlar om förstånd och karaktär.",
+   "En mogen frukt är maduro, men färdiglagad mat är hecho eller listo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "madurar"
+     ],
+     "purple": [
+      "mogna"
+     ]
+    },
+    {
+     "blue": [
+      "madurar",
+      "madurar un plan"
+     ],
+     "purple": [
+      "tänka igenom"
+     ]
+    },
+    {
+     "blue": [
+      "maduro",
+      "maduras",
+      "madura"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "maduran"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mognar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "madurado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mognat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "madurar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tänka igenom"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "maduran"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mognar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "madurando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tänkt igenom"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "crecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "växa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "maduro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mogen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pensar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tänka"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "fruta",
+      "idea",
+      "plan"
+     ],
+     "purple": [
+      "mogna",
+      "tänka igenom"
+     ]
+    },
+    {
+     "blue": [
+      "verde",
+      "La pera está verde"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "cumplir años",
+      "envejecer",
+      "Madurar"
+     ]
+    },
+    {
+     "blue": [
+      "maduro",
+      "hecho",
+      "listo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2280",
+  "level": "B1",
+  "es": "encantador",
+  "type": "POLY",
+  "translation": "Förtjusande • Ormtjusare",
+  "forms": [
+   "encantador",
+   "encantadora",
+   "encantadores"
+  ],
+  "explanation": [
+   "Grundidé: encantador är oftast adjektivet ”förtjusande”, men substantivet el encantador de serpientes är en ormtjusare.",
+   "En människa, en plats eller en kväll kan vara förtjusande: un pueblo encantador.",
+   "I femininum lägger man till a: encantadora. Plural är encantadores och encantadoras."
+  ],
+  "examples": [
+   {
+    "es": "Tus padres son encantadores.",
+    "lv": "Dina föräldrar är förtjusande."
+   },
+   {
+    "es": "Pasamos la tarde en un pueblo encantador.",
+    "lv": "Vi tillbringade eftermiddagen i en förtjusande by."
+   },
+   {
+    "es": "El encantador de serpientes toca la flauta.",
+    "lv": "Ormtjusaren spelar flöjt."
+   },
+   {
+    "es": "Tienes una sonrisa encantadora.",
+    "lv": "Du har ett förtjusande leende."
+   },
+   {
+    "es": "En la plaza vimos a un encantador de serpientes.",
+    "lv": "På torget såg vi en ormtjusare."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "encantado",
+    "meaning": "förtjust; trevligt att träffas",
+    "example": "Encantado, soy Pablo. – Trevligt att träffas, jag heter Pablo."
+   },
+   {
+    "word": "el mago",
+    "meaning": "trollkarl",
+    "example": "El mago sacó un conejo del sombrero. – Trollkarlen tog fram en kanin ur hatten."
+   },
+   {
+    "word": "amable",
+    "meaning": "vänlig",
+    "example": "La camarera fue muy amable. – Servitrisen var mycket vänlig."
+   }
+  ],
+  "tip": [
+   "Följs ordet av de serpientes är det en ormtjusare, annars nästan alltid förtjusande.",
+   "Båda betydelserna hör ihop med encantar — förtrolla, tjusa. En förtjusande person tjusar dig, ormtjusaren en orm."
+  ],
+  "important": [
+   "När man presenterar sig säger man encantado eller encantada, inte ”encantador”.",
+   "En trollkarl i en saga eller på cirkus heter oftast el mago, inte el encantador."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "encantador",
+      "el encantador de serpientes"
+     ],
+     "purple": [
+      "förtjusande",
+      "ormtjusare"
+     ]
+    },
+    {
+     "blue": [
+      "un pueblo encantador"
+     ],
+     "purple": [
+      "förtjusande"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "encantadora",
+      "encantadores",
+      "encantadoras"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "encantadores"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "förtjusande"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encantador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "förtjusande"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encantador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ormtjusaren"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encantadora"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "förtjusande"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encantador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ormtjusare"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "encantado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "förtjust",
+       "trevligt att träffas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mago"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "trollkarl"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "amable"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vänlig"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de serpientes"
+     ],
+     "purple": [
+      "ormtjusare",
+      "förtjusande"
+     ]
+    },
+    {
+     "blue": [
+      "encantar"
+     ],
+     "purple": [
+      "förtjusande",
+      "ormtjusaren"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "encantado",
+      "encantada"
+     ]
+    },
+    {
+     "blue": [
+      "el mago",
+      "el encantador"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2362",
+  "level": "B1",
+  "es": "desplumar",
+  "type": "POLY",
+  "translation": "Plocka • Skinna",
+  "forms": [
+   "desplumar",
+   "desplumaron",
+   "despluma",
+   "desplumado"
+  ],
+  "explanation": [
+   "Grundidé: desplumar är att plocka en fågel, alltså ta bort fjädrarna, men i vardagligt tal också att skinna någon på pengar.",
+   "I ordet finns la pluma (fjäder), och des- betyder att den tas bort.",
+   "I den bildliga betydelsen kan man skinna någon i spel, genom bedrägeri eller genom att ta för mycket betalt."
+  ],
+  "examples": [
+   {
+    "es": "Mi abuela despluma el pollo en el patio.",
+    "lv": "Min mormor plockar kycklingen på gården."
+   },
+   {
+    "es": "Lo desplumaron jugando al póquer.",
+    "lv": "De skinnade honom på poker."
+   },
+   {
+    "es": "Antes de asar el pato hay que desplumarlo.",
+    "lv": "Innan man steker ankan måste man plocka den."
+   },
+   {
+    "es": "Unos falsos agentes desplumaron a los turistas.",
+    "lv": "Några falska poliser skinnade turisterna."
+   },
+   {
+    "es": "El ganso ya está desplumado.",
+    "lv": "Gåsen är redan plockad."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "pelar",
+    "meaning": "skala",
+    "example": "Pela las patatas, por favor. – Skala potatisen, är du snäll."
+   },
+   {
+    "word": "robar",
+    "meaning": "stjäla; råna, bestjäla",
+    "example": "Le robaron en el metro. – Han blev bestulen i tunnelbanan."
+   },
+   {
+    "word": "estafar",
+    "meaning": "lura på pengar",
+    "example": "Ese hombre estafó a muchos clientes. – Den där mannen lurade många kunder på pengar."
+   }
+  ],
+  "tip": [
+   "Är objektet en fågel är det plocka, är det en människa är det skinna.",
+   "Kom ihåg bilden: en människa utan pengar är som en fågel utan fjädrar."
+  ],
+  "important": [
+   "Den bildliga betydelsen är vardaglig. Till polisen säger man me han robado om en stöld.",
+   "Att plocka blommor heter coger flores, inte desplumar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "desplumar"
+     ],
+     "purple": [
+      "plocka",
+      "skinna"
+     ]
+    },
+    {
+     "blue": [
+      "la pluma",
+      "des-"
+     ]
+    },
+    {
+     "purple": [
+      "skinna"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "despluma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "plockar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desplumaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skinnade"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desplumarlo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "plocka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desplumaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skinnade"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desplumado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "plockad"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "pelar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skala"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "robar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stjäla",
+       "råna",
+       "bestjäla"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estafar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lura på pengar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "plocka",
+      "skinna"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "me han robado"
+     ]
+    },
+    {
+     "blue": [
+      "coger flores",
+      "desplumar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2414",
+  "level": "B1",
+  "es": "la espuma",
+  "type": "POLY",
+  "translation": "Skum • Skumgummi",
+  "forms": [
+   "espuma"
+  ],
+  "explanation": [
+   "Grundidé: espuma är skum på tvål, öl, kaffe eller havets vågor, men i madrasser och kuddar är det skumgummi.",
+   "Rakskum heter la espuma de afeitar, mjölkskum la espuma de leche.",
+   "Skumgummi känner man oftast igen på föremålet: un colchón de espuma, una almohada de espuma."
+  ],
+  "examples": [
+   {
+    "es": "Me gusta la cerveza con espuma.",
+    "lv": "Jag tycker om öl med skum."
+   },
+   {
+    "es": "Compramos un colchón de espuma.",
+    "lv": "Vi köpte en madrass av skumgummi."
+   },
+   {
+    "es": "Este jabón hace mucha espuma.",
+    "lv": "Den här tvålen ger mycket skum."
+   },
+   {
+    "es": "Las olas dejan espuma en la arena.",
+    "lv": "Vågorna lämnar skum på sanden."
+   },
+   {
+    "es": "Los cojines del sofá son de espuma.",
+    "lv": "Soffans kuddar är av skumgummi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el jabón",
+    "meaning": "tvål",
+    "example": "No hay jabón en el baño. – Det finns ingen tvål i badrummet."
+   },
+   {
+    "word": "la esponja",
+    "meaning": "svamp (att tvätta med)",
+    "example": "Limpia la mesa con una esponja. – Torka av bordet med en svamp."
+   },
+   {
+    "word": "la burbuja",
+    "meaning": "bubbla",
+    "example": "La niña hace burbujas de jabón. – Flickan blåser såpbubblor."
+   }
+  ],
+  "tip": [
+   "På en vätska är det skum, i mjuka möbler skumgummi.",
+   "Uttrycket crecer como la espuma betyder att växa väldigt fort: El negocio crece como la espuma."
+  ],
+  "important": [
+   "Liksom svenskans skum står ordet oftast i singular: la espuma.",
+   "Skumgummi som material heter också la gomaespuma."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "espuma"
+     ],
+     "purple": [
+      "skum",
+      "skumgummi"
+     ]
+    },
+    {
+     "blue": [
+      "la espuma de afeitar",
+      "la espuma de leche"
+     ],
+     "purple": [
+      "Rakskum",
+      "mjölkskum"
+     ]
+    },
+    {
+     "blue": [
+      "un colchón de espuma",
+      "una almohada de espuma"
+     ],
+     "purple": [
+      "Skumgummi"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "espuma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skum"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espuma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skumgummi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espuma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skum"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espuma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skum"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espuma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skumgummi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el jabón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tvål"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la esponja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "svamp"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la burbuja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bubbla"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "skum",
+      "skumgummi"
+     ]
+    },
+    {
+     "blue": [
+      "crecer como la espuma",
+      "El negocio crece como la espuma."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la espuma"
+     ],
+     "purple": [
+      "skum"
+     ]
+    },
+    {
+     "blue": [
+      "la gomaespuma"
+     ],
+     "purple": [
+      "Skumgummi"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2460",
+  "level": "B1",
+  "es": "arrastrar",
+  "type": "POLY",
+  "translation": "Släpa • Föra med sig • Krypa",
+  "forms": [
+   "arrastrar",
+   "arrastra",
+   "arrastró",
+   "arrastrarse",
+   "arrastramos"
+  ],
+  "explanation": [
+   "Grundidé: arrastrar är att släpa något tungt längs marken, men om vatten eller vind att föra med sig något.",
+   "Med se ändras betydelsen: arrastrarse är att krypa eller åla sig längs marken.",
+   "På datorn är arrastrar att dra med musen: arrastrar y soltar — dra och släpp."
+  ],
+  "examples": [
+   {
+    "es": "Arrastramos el sofá hasta la ventana.",
+    "lv": "Vi släpade soffan till fönstret."
+   },
+   {
+    "es": "El río arrastró un árbol.",
+    "lv": "Floden förde med sig ett träd."
+   },
+   {
+    "es": "El soldado se arrastra por el suelo.",
+    "lv": "Soldaten kryper på marken."
+   },
+   {
+    "es": "No arrastres la silla, haces ruido.",
+    "lv": "Släpa inte stolen, du för oväsen!"
+   },
+   {
+    "es": "Puedes arrastrar la foto a esta carpeta.",
+    "lv": "Du kan dra fotot till den här mappen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tirar",
+    "meaning": "dra; kasta",
+    "example": "Tira de la cuerda. – Dra i repet."
+   },
+   {
+    "word": "empujar",
+    "meaning": "knuffa, trycka på",
+    "example": "Empuja la puerta. – Tryck på dörren."
+   },
+   {
+    "word": "llevar",
+    "meaning": "bära; ta med",
+    "example": "Llevo la maleta a mi cuarto. – Jag bär resväskan till mitt rum."
+   }
+  ],
+  "tip": [
+   "Är det en människa med en tung sak är det släpa, är det río, viento eller ola är det föra med sig, står det se är det krypa.",
+   "Bildligt säger man arrastrar problemas: att länge dras med olösta problem."
+  ],
+  "important": [
+   "Arrastrar betyder att saken har kontakt med marken. Om man lyfter den säger man llevar.",
+   "På en dörr står det Tirar när man ska dra, inte Arrastrar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "arrastrar"
+     ],
+     "purple": [
+      "släpa",
+      "föra med sig"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "arrastrarse"
+     ],
+     "purple": [
+      "krypa"
+     ]
+    },
+    {
+     "blue": [
+      "arrastrar",
+      "arrastrar y soltar"
+     ],
+     "purple": [
+      "dra"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Arrastramos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "släpade"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arrastró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "förde med sig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arrastra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kryper"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arrastres"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Släpa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arrastrar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dra"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tirar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dra",
+       "kasta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "empujar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "knuffa",
+       "trycka på"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "llevar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bära",
+       "ta med"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "río",
+      "viento",
+      "ola",
+      "se"
+     ],
+     "purple": [
+      "släpa",
+      "föra med sig",
+      "krypa"
+     ]
+    },
+    {
+     "blue": [
+      "arrastrar problemas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Arrastrar",
+      "llevar"
+     ]
+    },
+    {
+     "blue": [
+      "Tirar",
+      "Arrastrar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2474",
+  "level": "B1",
+  "es": "escurrirse",
+  "type": "POLY",
+  "translation": "Glida ur • Rinna av • Smita",
+  "forms": [
+   "escurrirse",
+   "escurrió",
+   "escurre",
+   "escurra"
+  ],
+  "explanation": [
+   "Grundidé: escurrirse betyder att glida ur händerna eller att halka där det är halt.",
+   "Om disk, tvätt och grönsaker betyder det att rinna av: vattnet droppar långsamt bort.",
+   "Om en person betyder det att obemärkt smita: escurrirse entre la gente."
+  ],
+  "examples": [
+   {
+    "es": "El jabón se me escurrió de las manos.",
+    "lv": "Tvålen gled ur händerna på mig."
+   },
+   {
+    "es": "Deja que la lechuga se escurra bien.",
+    "lv": "Låt salladen rinna av ordentligt."
+   },
+   {
+    "es": "El ladrón se escurrió entre la gente.",
+    "lv": "Tjuven smet in i folkmassan."
+   },
+   {
+    "es": "Mi tía se escurrió en el suelo mojado.",
+    "lv": "Min moster halkade på det våta golvet."
+   },
+   {
+    "es": "La ropa se escurre en el balcón.",
+    "lv": "Tvätten får rinna av på balkongen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "resbalar",
+    "meaning": "halka",
+    "example": "Cuidado, no resbales en el hielo. – Se upp så att du inte halkar på isen!"
+   },
+   {
+    "word": "caerse",
+    "meaning": "ramla",
+    "example": "El niño se cayó de la bici. – Barnet ramlade av cykeln."
+   },
+   {
+    "word": "secar",
+    "meaning": "torka; torka av",
+    "example": "Seca los platos con el paño. – Torka tallrikarna med handduken."
+   }
+  ],
+  "tip": [
+   "Står det de las manos är det glida ur, handlar det om något vått är det rinna av, handlar det om en person i en folkmassa är det smita.",
+   "Uttrycket escurrir el bulto betyder att smita från arbete eller ansvar."
+  ],
+  "important": [
+   "Utan se är det en människa som gör något: escurrir la ropa är att vrida ur tvätten, escurrir la pasta att hälla av pastan.",
+   "”Den gled ur händerna på mig” heter på spanska se me escurrió: både se och me behövs."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "escurrirse"
+     ],
+     "purple": [
+      "glida ur"
+     ]
+    },
+    {
+     "purple": [
+      "rinna av"
+     ]
+    },
+    {
+     "blue": [
+      "escurrirse entre la gente"
+     ],
+     "purple": [
+      "smita"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "escurrió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gled ur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escurra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rinna av"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escurrió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "smet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escurrió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "halkade"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escurre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rinna av"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "resbalar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "halka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "caerse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ramla"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "secar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "torka",
+       "torka av"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de las manos"
+     ],
+     "purple": [
+      "glida ur",
+      "rinna av",
+      "smita"
+     ]
+    },
+    {
+     "blue": [
+      "escurrir el bulto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "se",
+      "escurrir la ropa",
+      "escurrir la pasta"
+     ]
+    },
+    {
+     "blue": [
+      "se me escurrió",
+      "se",
+      "me"
+     ],
+     "purple": [
+      "gled ur"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2536",
+  "level": "B1",
+  "es": "el tirador",
+  "type": "POLY",
+  "translation": "Handtag • Skytt",
+  "forms": [
+   "tirador",
+   "tiradores",
+   "tiradora"
+  ],
+  "explanation": [
+   "Grundidé: tirador är det handtag på en låda eller ett skåp som man drar i, men också en människa som skjuter — en skytt.",
+   "Båda betydelserna kommer av tirar, som kan betyda både dra och skjuta.",
+   "En kvinnlig skytt är la tiradora, men ett handtag är alltid el tirador."
+  ],
+  "examples": [
+   {
+    "es": "Se ha roto el tirador del cajón.",
+    "lv": "Handtaget på lådan har gått sönder."
+   },
+   {
+    "es": "El tirador ganó una medalla de oro.",
+    "lv": "Skytten vann en guldmedalj."
+   },
+   {
+    "es": "Los tiradores del armario son de metal.",
+    "lv": "Skåpets handtag är av metall."
+   },
+   {
+    "es": "La tiradora apunta con calma.",
+    "lv": "Skytten siktar lugnt."
+   },
+   {
+    "es": "La policía no encontró al tirador.",
+    "lv": "Polisen hittade inte skytten."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el pomo",
+    "meaning": "dörrknopp",
+    "example": "El pomo de la puerta está frío. – Dörrknoppen är kall."
+   },
+   {
+    "word": "el mango",
+    "meaning": "skaft",
+    "example": "El mango de la sartén quema. – Stekpannans skaft är hett."
+   },
+   {
+    "word": "el disparo",
+    "meaning": "skott",
+    "example": "Oímos un disparo. – Vi hörde ett skott."
+   }
+  ],
+  "tip": [
+   "Vid möbler (cajón, armario) är det ett handtag, vid sport, vapen och polis en skytt.",
+   "I fotboll är un buen tirador en spelare som är bra på att skjuta: tirador de penaltis."
+  ],
+  "important": [
+   "Ett dörrhandtag som man trycker ner heter oftast la manilla eller el picaporte, skaftet på en stekpanna el mango.",
+   "Blanda inte ihop el tirador med el tirachinas: det är en slangbåge som barn skjuter småsten med."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tirador"
+     ],
+     "purple": [
+      "handtag",
+      "skytt"
+     ]
+    },
+    {
+     "blue": [
+      "tirar"
+     ]
+    },
+    {
+     "blue": [
+      "la tiradora",
+      "el tirador"
+     ],
+     "purple": [
+      "skytt",
+      "handtag"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tirador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Handtaget"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tirador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Skytten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiradores"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "handtag"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiradora"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Skytten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tirador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skytten"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el pomo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dörrknopp"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mango"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skaft"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el disparo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skott"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cajón",
+      "armario"
+     ],
+     "purple": [
+      "handtag",
+      "skytt"
+     ]
+    },
+    {
+     "blue": [
+      "un buen tirador",
+      "tirador de penaltis"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la manilla",
+      "el picaporte",
+      "el mango"
+     ]
+    },
+    {
+     "blue": [
+      "el tirador",
+      "el tirachinas"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2543",
+  "level": "B1",
+  "es": "el embarazo",
+  "type": "POLY",
+  "translation": "Graviditet • Förlägenhet",
+  "forms": [
+   "embarazo"
+  ],
+  "explanation": [
+   "Grundidé: embarazo är nästan alltid graviditet. I böcker kan det också vara förlägenhet, en pinsam känsla.",
+   "Om graviditet använder man ord som mes, semana, médico: el tercer mes de embarazo.",
+   "Förlägenhet känner man igen på con, sin eller causar: hablar sin embarazo — tala utan förlägenhet."
+  ],
+  "examples": [
+   {
+    "es": "El embarazo dura nueve meses.",
+    "lv": "Graviditeten varar i nio månader."
+   },
+   {
+    "es": "Su pregunta me causó cierto embarazo.",
+    "lv": "Hans fråga väckte en viss förlägenhet hos mig."
+   },
+   {
+    "es": "Está en el sexto mes de embarazo.",
+    "lv": "Hon är i sjätte månaden av sin graviditet."
+   },
+   {
+    "es": "Durante el embarazo no bebió alcohol.",
+    "lv": "Under graviditeten drack hon ingen alkohol."
+   },
+   {
+    "es": "Habló de su problema sin embarazo.",
+    "lv": "Han talade om sitt problem utan förlägenhet."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "embarazada",
+    "meaning": "gravid",
+    "example": "Mi prima está embarazada. – Min kusin är gravid."
+   },
+   {
+    "word": "la vergüenza",
+    "meaning": "skam",
+    "example": "Me da vergüenza cantar. – Jag skäms för att sjunga."
+   },
+   {
+    "word": "el parto",
+    "meaning": "förlossning",
+    "example": "El parto fue rápido. – Förlossningen gick fort."
+   }
+  ],
+  "tip": [
+   "I samtal kan du utgå från graviditet, i en äldre eller litterär text utan ord om barn från förlägenhet.",
+   "Adjektivet embarazoso betyder än i dag ”pinsam”: una situación embarazosa."
+  ],
+  "important": [
+   "Estoy embarazada betyder ”jag är gravid”, inte ”jag är generad”.",
+   "Till vardags säger man la vergüenza om förlägenhet och skam: ¡Qué vergüenza!"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "embarazo"
+     ],
+     "purple": [
+      "graviditet",
+      "förlägenhet"
+     ]
+    },
+    {
+     "blue": [
+      "mes",
+      "semana",
+      "médico",
+      "el tercer mes de embarazo"
+     ],
+     "purple": [
+      "graviditet"
+     ]
+    },
+    {
+     "blue": [
+      "con",
+      "sin",
+      "causar",
+      "hablar sin embarazo"
+     ],
+     "purple": [
+      "Förlägenhet",
+      "förlägenhet"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "embarazo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Graviditeten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "embarazo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "förlägenhet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "embarazo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "graviditet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "embarazo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "graviditeten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "embarazo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "förlägenhet"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "embarazada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gravid"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vergüenza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skam"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el parto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "förlossning"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "graviditet",
+      "förlägenhet"
+     ]
+    },
+    {
+     "blue": [
+      "embarazoso",
+      "una situación embarazosa"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estoy embarazada"
+     ]
+    },
+    {
+     "blue": [
+      "la vergüenza",
+      "¡Qué vergüenza!"
+     ],
+     "purple": [
+      "förlägenhet"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2567",
+  "level": "B1",
+  "es": "bochornoso",
+  "type": "POLY",
+  "translation": "Kvav • Skamlig",
+  "forms": [
+   "bochornoso",
+   "bochornosa"
+  ],
+  "explanation": [
+   "Grundidé: om vädret betyder bochornoso kvav — varm, fuktig och vindstilla — men om en handling eller händelse skamlig.",
+   "Vädret beskrivs med ord som día, tarde, calor: una tarde bochornosa.",
+   "Händelser beskrivs med espectáculo, situación, error: un espectáculo bochornoso."
+  ],
+  "examples": [
+   {
+    "es": "Hoy hace un calor bochornoso.",
+    "lv": "I dag är det en kvav hetta."
+   },
+   {
+    "es": "El partido terminó con una pelea bochornosa.",
+    "lv": "Matchen slutade med ett skamligt slagsmål."
+   },
+   {
+    "es": "Era una noche bochornosa y nadie podía dormir.",
+    "lv": "Det var en kvav natt och ingen kunde sova."
+   },
+   {
+    "es": "Es bochornoso gritar así a un camarero.",
+    "lv": "Det är skamligt att skrika så åt en servitör."
+   },
+   {
+    "es": "Después de un día bochornoso llegó la tormenta.",
+    "lv": "Efter en kvav dag kom åskvädret."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "caluroso",
+    "meaning": "varm, het",
+    "example": "Julio es un mes muy caluroso. – Juli är en mycket varm månad."
+   },
+   {
+    "word": "fresco",
+    "meaning": "sval; färsk",
+    "example": "Por la noche hace fresco. – På natten är det svalt."
+   },
+   {
+    "word": "vergonzoso",
+    "meaning": "skamlig; blyg",
+    "example": "Mi hijo es muy vergonzoso. – Min son är mycket blyg."
+   }
+  ],
+  "tip": [
+   "Väder — kvav, människors handlande — skamlig.",
+   "Hettan förenar båda betydelserna: man blir röd i ansiktet både av värme och av skam."
+  ],
+  "important": [
+   "Även substantivet el bochorno har båda betydelserna: ¡Qué bochorno! kan vara ”vad kvavt det är!” eller ”vilken skam!”.",
+   "Torr hetta är inte bochornoso: det krävs också fukt och stillastående luft."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "bochornoso"
+     ],
+     "purple": [
+      "kvav",
+      "skamlig"
+     ]
+    },
+    {
+     "blue": [
+      "día",
+      "tarde",
+      "calor",
+      "una tarde bochornosa"
+     ]
+    },
+    {
+     "blue": [
+      "espectáculo",
+      "situación",
+      "error",
+      "un espectáculo bochornoso"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "bochornoso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kvav"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bochornosa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skamligt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bochornosa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kvav"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bochornoso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skamligt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bochornoso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kvav"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "caluroso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "varm",
+       "het"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "fresco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sval",
+       "färsk"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vergonzoso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skamlig",
+       "blyg"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "kvav",
+      "skamlig"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "el bochorno",
+      "¡Qué bochorno!"
+     ]
+    },
+    {
+     "blue": [
+      "bochornoso"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2607",
+  "level": "B1",
+  "es": "suspirar",
+  "type": "POLY",
+  "translation": "Sucka • Längta",
+  "forms": [
+   "suspirar",
+   "suspira",
+   "suspiró",
+   "suspiran"
+  ],
+  "explanation": [
+   "Grundidé: suspirar är att sucka, men med por betyder det att längta efter någon eller något.",
+   "Man kan sucka av trötthet, sorg eller lättnad: suspirar de alivio.",
+   "Efter suspirar por står det som man önskar sig mycket: suspira por un coche nuevo."
+  ],
+  "examples": [
+   {
+    "es": "La profesora suspiró y cerró el libro.",
+    "lv": "Läraren suckade och stängde boken."
+   },
+   {
+    "es": "Mi hermano suspira por su vecina.",
+    "lv": "Min bror längtar efter sin granne."
+   },
+   {
+    "es": "¿Por qué suspiras? ¿Estás cansado?",
+    "lv": "Varför suckar du? Är du trött?"
+   },
+   {
+    "es": "Los aficionados suspiran por una victoria.",
+    "lv": "Fansen längtar efter en seger."
+   },
+   {
+    "es": "Al ver la nota, suspiró de alivio.",
+    "lv": "När han såg betyget suckade han av lättnad."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "respirar",
+    "meaning": "andas",
+    "example": "Respira por la nariz. – Andas genom näsan."
+   },
+   {
+    "word": "el suspiro",
+    "meaning": "suck",
+    "example": "Dio un suspiro muy largo. – Hon drog en mycket djup suck."
+   },
+   {
+    "word": "echar de menos",
+    "meaning": "sakna",
+    "example": "Echo de menos a mis amigos. – Jag saknar mina vänner."
+   }
+  ],
+  "tip": [
+   "Titta efter om por följer: i så fall är det oftast längta, annars sucka.",
+   "Föreställ dig en förälskad människa som tittar ut genom fönstret och suckar: så hänger båda betydelserna ihop."
+  ],
+  "important": [
+   "”Jag saknar dig” heter till vardags te echo de menos, inte ”suspiro por ti”.",
+   "I frågan ¿Por qué suspiras? hör por till ”varför”, så där är betydelsen sucka."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "suspirar",
+      "por"
+     ],
+     "purple": [
+      "sucka",
+      "längta"
+     ]
+    },
+    {
+     "blue": [
+      "suspirar de alivio"
+     ],
+     "purple": [
+      "sucka"
+     ]
+    },
+    {
+     "blue": [
+      "suspirar por",
+      "suspira por un coche nuevo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "suspiró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "suckade"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suspira"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "längtar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suspiras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "suckar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suspiran"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "längtar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suspiró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "suckade"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "respirar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "andas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el suspiro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "suck"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "echar de menos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sakna"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "por"
+     ],
+     "purple": [
+      "längta",
+      "sucka"
+     ]
+    },
+    {
+     "purple": [
+      "suckar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "te echo de menos"
+     ]
+    },
+    {
+     "blue": [
+      "¿Por qué suspiras?",
+      "por"
+     ],
+     "purple": [
+      "sucka"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2682",
+  "level": "B1",
+  "es": "el/la especialista",
+  "type": "POLY",
+  "translation": "Specialist • Stuntman",
+  "forms": [
+   "especialista",
+   "especialistas"
+  ],
+  "explanation": [
+   "Grundidé: especialista är en specialist på ett område, ofta en specialistläkare, men inom filmen en stuntman.",
+   "Formen är densamma för män och kvinnor, bara artikeln växlar: el especialista, la especialista.",
+   "Området anges med en: especialista en historia — specialist på historia."
+  ],
+  "examples": [
+   {
+    "es": "Mi tía es especialista en arte moderno.",
+    "lv": "Min moster är specialist på modern konst."
+   },
+   {
+    "es": "El especialista saltó del coche en marcha.",
+    "lv": "Stuntmannen hoppade ur bilen i farten."
+   },
+   {
+    "es": "El médico me envió a un especialista.",
+    "lv": "Läkaren skickade mig till en specialist."
+   },
+   {
+    "es": "En esta escena no sale el actor, sino una especialista.",
+    "lv": "I den här scenen ser man inte skådespelaren utan en stuntkvinna."
+   },
+   {
+    "es": "Los especialistas de cine entrenan todos los días.",
+    "lv": "Filmens stuntmän tränar varje dag."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el experto",
+    "meaning": "expert",
+    "example": "Pregunta a un experto. – Fråga en expert."
+   },
+   {
+    "word": "el médico de cabecera",
+    "meaning": "husläkare",
+    "example": "Mi médico de cabecera es muy amable. – Min husläkare är mycket vänlig."
+   },
+   {
+    "word": "el actor",
+    "meaning": "skådespelare",
+    "example": "El actor habla con el director. – Skådespelaren talar med regissören."
+   }
+  ],
+  "tip": [
+   "Står det película, escena eller saltar i meningen kan det vara en stuntman, annars är det en specialist.",
+   "Pedir cita con el especialista betyder att boka tid hos en specialistläkare."
+  ],
+  "important": [
+   "Säg inte ”el especialisto”: även en man är el especialista.",
+   "Adjektivet ”särskild” heter especial: un día especial — en särskild dag."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "especialista"
+     ],
+     "purple": [
+      "specialist",
+      "specialistläkare",
+      "stuntman"
+     ]
+    },
+    {
+     "blue": [
+      "el especialista",
+      "la especialista"
+     ]
+    },
+    {
+     "blue": [
+      "en",
+      "especialista en historia"
+     ],
+     "purple": [
+      "specialist"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "especialista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "specialist"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "especialista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Stuntmannen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "especialista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "specialist"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "especialista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stuntkvinna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "especialistas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stuntmän"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el experto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "expert"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el médico de cabecera"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "husläkare"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el actor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skådespelare"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "película",
+      "escena",
+      "saltar"
+     ],
+     "purple": [
+      "stuntman",
+      "specialist"
+     ]
+    },
+    {
+     "blue": [
+      "Pedir cita con el especialista"
+     ],
+     "purple": [
+      "specialistläkare"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el especialista"
+     ]
+    },
+    {
+     "blue": [
+      "especial",
+      "un día especial"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2697",
+  "level": "B1",
+  "es": "brotar",
+  "type": "POLY",
+  "translation": "Gro • Välla fram",
+  "forms": [
+   "brotar",
+   "brota",
+   "brotan",
+   "brotaron"
+  ],
+  "explanation": [
+   "Grundidé: om växter betyder brotar att gro eller slå ut, men om vatten, tårar och blod att välla fram.",
+   "Platsen som något kommer ifrån anges med de: el agua brota de la roca.",
+   "I båda betydelserna kommer något plötsligt ut: ett skott ur jorden, vatten ur en klippa."
+  ],
+  "examples": [
+   {
+    "es": "Las semillas brotan en primavera.",
+    "lv": "Fröna gror på våren."
+   },
+   {
+    "es": "El agua brota de la roca.",
+    "lv": "Vattnet väller fram ur klippan."
+   },
+   {
+    "es": "Las primeras hojas ya brotaron.",
+    "lv": "De första bladen har redan slagit ut."
+   },
+   {
+    "es": "Le brotaron lágrimas de los ojos.",
+    "lv": "Tårarna vällde fram ur hennes ögon."
+   },
+   {
+    "es": "De la herida brotaba sangre.",
+    "lv": "Ur såret vällde det fram blod."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "crecer",
+    "meaning": "växa",
+    "example": "Esta planta crece despacio. – Den här växten växer långsamt."
+   },
+   {
+    "word": "florecer",
+    "meaning": "blomma",
+    "example": "Los almendros florecen en febrero. – Mandelträden blommar i februari."
+   },
+   {
+    "word": "salir",
+    "meaning": "gå ut; komma ut",
+    "example": "No sale agua del grifo. – Det kommer inget vatten ur kranen."
+   }
+  ],
+  "tip": [
+   "Vid semilla, hoja och planta är det gro eller slå ut, vid agua, lágrima och sangre är det välla fram.",
+   "Substantivet el brote är ett skott på en växt, men också ett sjukdomsutbrott: un brote de gripe."
+  ],
+  "important": [
+   "Att blomma heter florecer. Brotar är själva början, när ett skott eller en knopp visar sig.",
+   "Blanda inte ihop brotar med broncear: broncearse är att sola."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "brotar"
+     ],
+     "purple": [
+      "gro",
+      "välla fram"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "el agua brota de la roca"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "brotan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gror"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "brota"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "väller fram"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "brotaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "slagit ut"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "brotaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vällde fram"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "brotaba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vällde",
+       "fram"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "crecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "växa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "florecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "blomma"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "salir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gå ut",
+       "komma ut"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "semilla",
+      "hoja",
+      "planta",
+      "agua",
+      "lágrima",
+      "sangre"
+     ],
+     "purple": [
+      "gro",
+      "välla fram"
+     ]
+    },
+    {
+     "blue": [
+      "el brote",
+      "un brote de gripe"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "florecer",
+      "Brotar"
+     ]
+    },
+    {
+     "blue": [
+      "brotar",
+      "broncear",
+      "broncearse"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2731",
+  "level": "B1",
+  "es": "clavar",
+  "type": "POLY",
+  "translation": "Slå in • Skinna",
+  "forms": [
+   "clavar",
+   "clavó",
+   "clavaron",
+   "clavado"
+  ],
+  "explanation": [
+   "Grundidé: clavar är att slå in något vasst, till exempel en spik i väggen, men i vardagligt tal att skinna någon, ta alldeles för mycket betalt.",
+   "Verktyget är el martillo (hammare), och spiken heter el clavo.",
+   "Med se är det att av misstag sticka sig: clavarse una espina — sticka sig på en tagg."
+  ],
+  "examples": [
+   {
+    "es": "Mi padre clavó un clavo en la pared.",
+    "lv": "Min pappa slog in en spik i väggen."
+   },
+   {
+    "es": "Nos clavaron veinte euros por dos cafés.",
+    "lv": "De skinnade oss på tjugo euro för två koppar kaffe."
+   },
+   {
+    "es": "Me he clavado una aguja en el dedo.",
+    "lv": "Jag har stuckit en nål i fingret."
+   },
+   {
+    "es": "Tienes que clavar bien la madera.",
+    "lv": "Du måste spika fast brädan ordentligt."
+   },
+   {
+    "es": "En ese restaurante te clavan.",
+    "lv": "På den restaurangen blir man skinnad."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el martillo",
+    "meaning": "hammare",
+    "example": "¿Me pasas el martillo? – Kan du räcka mig hammaren?"
+   },
+   {
+    "word": "pinchar",
+    "meaning": "sticka; punktera",
+    "example": "La rueda está pinchada. – Däcket är punkterat."
+   },
+   {
+    "word": "cobrar",
+    "meaning": "ta betalt",
+    "example": "¿Me cobra, por favor? – Kan jag få betala, tack?"
+   }
+  ],
+  "tip": [
+   "Finns det en spik, en nål eller en vägg i meningen är det slå in eller sticka, finns det euros eller precio är det skinna.",
+   "Clavar la vista en algo betyder att inte släppa något med blicken."
+  ],
+  "important": [
+   "Me clavaron om pengar är vardagligt. Neutralt säger man me cobraron demasiado.",
+   "Verbet heter clavar, men spiken el clavo. La clave är en nyckel, en kod eller en lösning."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "clavar"
+     ],
+     "purple": [
+      "slå in",
+      "skinna"
+     ]
+    },
+    {
+     "blue": [
+      "el martillo",
+      "el clavo"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "clavarse una espina"
+     ],
+     "purple": [
+      "sticka"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "clavó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "slog in"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clavaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skinnade"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clavado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stuckit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clavar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "spika fast"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clavan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skinnad"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el martillo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hammare"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pinchar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sticka",
+       "punktera"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cobrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ta betalt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "euros",
+      "precio"
+     ],
+     "purple": [
+      "slå in",
+      "sticka",
+      "skinna"
+     ]
+    },
+    {
+     "blue": [
+      "Clavar la vista en algo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Me clavaron",
+      "me cobraron demasiado"
+     ]
+    },
+    {
+     "blue": [
+      "clavar",
+      "el clavo",
+      "La clave"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2732",
+  "level": "B1",
+  "es": "el alfiler",
+  "type": "POLY",
+  "translation": "Knappnål • Nål (som smycke)",
+  "forms": [
+   "alfiler",
+   "alfileres"
+  ],
+  "explanation": [
+   "Grundidé: alfiler är en knappnål för sömnad, men på kläderna är det en nål som smycke.",
+   "En knappnål har huvud men inget hål för tråden.",
+   "En slipsnål heter el alfiler de corbata."
+  ],
+  "examples": [
+   {
+    "es": "La modista sujeta la tela con alfileres.",
+    "lv": "Sömmerskan fäster tyget med knappnålar."
+   },
+   {
+    "es": "Mi abuela lleva un alfiler de oro en el abrigo.",
+    "lv": "Min mormor har en nål av guld på kappan."
+   },
+   {
+    "es": "Me he pinchado con un alfiler.",
+    "lv": "Jag har stuckit mig på en knappnål."
+   },
+   {
+    "es": "Le regalé un alfiler de corbata.",
+    "lv": "Jag gav honom en slipsnål."
+   },
+   {
+    "es": "Se me ha caído un alfiler en la alfombra.",
+    "lv": "Jag har tappat en knappnål på mattan."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la aguja",
+    "meaning": "synål; visare (på klocka)",
+    "example": "Necesito aguja e hilo. – Jag behöver nål och tråd."
+   },
+   {
+    "word": "el broche",
+    "meaning": "brosch",
+    "example": "El broche tiene forma de flor. – Broschen har formen av en blomma."
+   },
+   {
+    "word": "el imperdible",
+    "meaning": "säkerhetsnål",
+    "example": "Cierra la bolsa con un imperdible. – Stäng påsen med en säkerhetsnål."
+   }
+  ],
+  "tip": [
+   "Står det tela eller coser i meningen är det en knappnål, står det oro, corbata eller solapa är det en nål som smycke.",
+   "Uttrycket no cabe un alfiler betyder att det är proppfullt någonstans."
+  ],
+  "important": [
+   "En synål med hål för tråden heter la aguja, inte el alfiler.",
+   "Smycket som man fäster på kläderna kallas oftare el broche."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "alfiler"
+     ],
+     "purple": [
+      "knappnål",
+      "nål"
+     ]
+    },
+    {
+     "purple": [
+      "knappnål"
+     ]
+    },
+    {
+     "blue": [
+      "el alfiler de corbata"
+     ],
+     "purple": [
+      "slipsnål"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "alfileres"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "knappnålar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alfiler"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nål"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alfiler"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "knappnål"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alfiler"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "slipsnål"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alfiler"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "knappnål"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la aguja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "synål",
+       "visare"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el broche"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "brosch"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el imperdible"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "säkerhetsnål"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tela",
+      "coser",
+      "oro",
+      "corbata",
+      "solapa"
+     ],
+     "purple": [
+      "knappnål",
+      "nål"
+     ]
+    },
+    {
+     "blue": [
+      "no cabe un alfiler"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la aguja",
+      "el alfiler"
+     ]
+    },
+    {
+     "blue": [
+      "el broche"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2758",
+  "level": "B1",
+  "es": "el silencio",
+  "type": "POLY",
+  "translation": "Tystnad (utan ljud) • Tystnad (utan ord) • Paus (i musik)",
+  "forms": [
+   "silencio"
+  ],
+  "explanation": [
+   "Grundidé: silencio är tystnad, både när det inte hörs något ljud och när en människa inte säger något.",
+   "I musiken är un silencio en paus som skrivs ut i noterna.",
+   "Man säger ofta en silencio — under tystnad och guardar silencio — vara tyst, tiga."
+  ],
+  "examples": [
+   {
+    "es": "Me gusta el silencio de la montaña.",
+    "lv": "Jag tycker om tystnaden i bergen."
+   },
+   {
+    "es": "Su silencio me preocupa.",
+    "lv": "Hennes tystnad oroar mig."
+   },
+   {
+    "es": "Aquí hay un silencio de dos tiempos.",
+    "lv": "Här är det en paus på två taktslag."
+   },
+   {
+    "es": "¡Silencio, por favor! El bebé duerme.",
+    "lv": "Tystnad, tack! Bebisen sover."
+   },
+   {
+    "es": "Después de años de silencio, contó la verdad.",
+    "lv": "Efter flera års tystnad berättade han sanningen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el ruido",
+    "meaning": "buller, oväsen",
+    "example": "Hay mucho ruido en la calle. – Det är mycket buller på gatan."
+   },
+   {
+    "word": "la pausa",
+    "meaning": "paus",
+    "example": "Hacemos una pausa de diez minutos. – Vi tar en paus på tio minuter."
+   },
+   {
+    "word": "callarse",
+    "meaning": "tystna, vara tyst",
+    "example": "Cállate un momento. – Var tyst ett ögonblick!"
+   }
+  ],
+  "tip": [
+   "Om ett rum, naturen eller en människa är det tystnad, om noter en paus.",
+   "Uttrycket romper el silencio betyder att bryta tystnaden."
+  ],
+  "important": [
+   "En paus i arbetet eller i ett samtal heter la pausa eller el descanso, inte el silencio.",
+   "Adjektivet ”tyst” heter silencioso: una calle silenciosa."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "silencio"
+     ],
+     "purple": [
+      "tystnad"
+     ]
+    },
+    {
+     "blue": [
+      "un silencio"
+     ],
+     "purple": [
+      "paus"
+     ]
+    },
+    {
+     "blue": [
+      "en silencio",
+      "guardar silencio"
+     ],
+     "purple": [
+      "tystnad"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "silencio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tystnaden"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "silencio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tystnad"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "silencio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "paus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Silencio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tystnad"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "silencio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tystnad"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el ruido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "buller",
+       "oväsen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pausa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "paus"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "callarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tystna",
+       "vara tyst"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "tystnad",
+      "paus"
+     ]
+    },
+    {
+     "blue": [
+      "romper el silencio"
+     ],
+     "purple": [
+      "tystnaden"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la pausa",
+      "el descanso",
+      "el silencio"
+     ]
+    },
+    {
+     "blue": [
+      "silencioso",
+      "una calle silenciosa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2858",
+  "level": "B1",
+  "es": "el buzo",
+  "type": "POLY",
+  "translation": "Dykare • Overall",
+  "forms": [
+   "buzo",
+   "buzos"
+  ],
+  "explanation": [
+   "Grundidé: buzo är en dykare som arbetar eller simmar under vatten, men på vissa håll också en overall som arbetskläder.",
+   "En dykare känner man igen på mar, barco eller agua, en overall på ponerse, llevar eller taller.",
+   "Om en person passar ordet för båda könen: el buzo, la buzo."
+  ],
+  "examples": [
+   {
+    "es": "El buzo encontró un barco hundido.",
+    "lv": "Dykaren hittade ett sjunket fartyg."
+   },
+   {
+    "es": "El mecánico lleva un buzo azul.",
+    "lv": "Mekanikern har en blå overall."
+   },
+   {
+    "es": "Dos buzos trabajan en el puerto.",
+    "lv": "Två dykare arbetar i hamnen."
+   },
+   {
+    "es": "Ponte el buzo antes de pintar la pared.",
+    "lv": "Ta på dig overallen innan du målar väggen."
+   },
+   {
+    "es": "El buzo baja a treinta metros.",
+    "lv": "Dykaren går ner till trettio meters djup."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el mono",
+    "meaning": "overall; apa",
+    "example": "El pintor lleva un mono blanco. – Målaren har en vit overall."
+   },
+   {
+    "word": "bucear",
+    "meaning": "dyka",
+    "example": "Quiero aprender a bucear. – Jag vill lära mig att dyka."
+   },
+   {
+    "word": "el nadador",
+    "meaning": "simmare",
+    "example": "El nadador ganó la carrera. – Simmaren vann loppet."
+   }
+  ],
+  "tip": [
+   "Gör buzo något är det en människa — en dykare, tar man på sig det är det en overall.",
+   "Kom ihåg: även en dykare har en särskild dräkt, så båda betydelserna är lätta att koppla ihop."
+  ],
+  "important": [
+   "I större delen av Spanien heter en overall el mono. Bara i vissa områden kallas den el buzo.",
+   "Den som dyker på fritiden kallas oftast el buceador."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "buzo"
+     ],
+     "purple": [
+      "dykare",
+      "overall"
+     ]
+    },
+    {
+     "blue": [
+      "mar",
+      "barco",
+      "agua",
+      "ponerse",
+      "llevar",
+      "taller"
+     ],
+     "purple": [
+      "dykare",
+      "overall"
+     ]
+    },
+    {
+     "blue": [
+      "el buzo",
+      "la buzo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "buzo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Dykaren"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "buzo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "overall"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "buzos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dykare"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "buzo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "overallen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "buzo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Dykaren"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el mono"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "overall",
+       "apa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "bucear"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dyka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el nadador"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "simmare"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "buzo"
+     ],
+     "purple": [
+      "dykare",
+      "overall"
+     ]
+    },
+    {
+     "purple": [
+      "dykare"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el mono",
+      "el buzo"
+     ],
+     "purple": [
+      "overall"
+     ]
+    },
+    {
+     "blue": [
+      "el buceador"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2868",
+  "level": "B1",
+  "es": "la participación",
+  "type": "POLY",
+  "translation": "Deltagande • Andel (i företag) • Lottandel",
+  "forms": [
+   "participación",
+   "participaciones"
+  ],
+  "explanation": [
+   "Grundidé: participación är deltagande i ett evenemang, och när det gäller pengar en andel som man äger i något.",
+   "I ett företag är det en andel av kapitalet: una participación del diez por ciento.",
+   "I Spanien köper man participaciones de lotería före jul: det är lottandelar för en mindre summa."
+  ],
+  "examples": [
+   {
+    "es": "Gracias por su participación en el concurso.",
+    "lv": "Tack för ert deltagande i tävlingen!"
+   },
+   {
+    "es": "Tiene una participación del veinte por ciento en la empresa.",
+    "lv": "Hon har en andel på tjugo procent i företaget."
+   },
+   {
+    "es": "He comprado una participación de lotería en el bar.",
+    "lv": "Jag har köpt en lottandel i baren."
+   },
+   {
+    "es": "La participación en las elecciones fue baja.",
+    "lv": "Deltagandet i valet var lågt."
+   },
+   {
+    "es": "El socio vendió sus participaciones.",
+    "lv": "Delägaren sålde sina andelar."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "participar",
+    "meaning": "delta",
+    "example": "Todos quieren participar en el juego. – Alla vill delta i leken."
+   },
+   {
+    "word": "la acción",
+    "meaning": "aktie; handling",
+    "example": "Las acciones del banco han subido. – Bankens aktier har stigit."
+   },
+   {
+    "word": "el billete",
+    "meaning": "biljett; sedel",
+    "example": "El billete de tren cuesta diez euros. – Tågbiljetten kostar tio euro."
+   }
+  ],
+  "tip": [
+   "Står det concurso, elecciones eller debate är det deltagande, handlar det om procent är det en andel, står det lotería är det en lottandel.",
+   "Efter ordet står oftast en: participación en el proyecto."
+  ],
+  "important": [
+   "I plural försvinner accenttecknet: la participación, las participaciones.",
+   "En del av en tårta eller en bok heter la parte, inte la participación."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "participación"
+     ],
+     "purple": [
+      "deltagande",
+      "andel"
+     ]
+    },
+    {
+     "blue": [
+      "una participación del diez por ciento"
+     ],
+     "purple": [
+      "andel"
+     ]
+    },
+    {
+     "blue": [
+      "participaciones de lotería"
+     ],
+     "purple": [
+      "lottandelar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "participación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "deltagande"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "participación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "andel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "participación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lottandel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "participación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Deltagandet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "participaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "andelar"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "participar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "delta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la acción"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aktie",
+       "handling"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el billete"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "biljett",
+       "sedel"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "concurso",
+      "elecciones",
+      "debate",
+      "lotería"
+     ],
+     "purple": [
+      "deltagande",
+      "andel",
+      "lottandel"
+     ]
+    },
+    {
+     "blue": [
+      "en",
+      "participación en el proyecto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la participación",
+      "las participaciones"
+     ]
+    },
+    {
+     "blue": [
+      "la parte",
+      "la participación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2896",
+  "level": "B1",
+  "es": "matar",
+  "type": "POLY",
+  "translation": "Döda • Stilla • Slå ihjäl tiden",
+  "forms": [
+   "matar",
+   "mató",
+   "mata",
+   "matamos"
+  ],
+  "explanation": [
+   "Grundidé: matar är att döda, men i vardagliga uttryck också att stilla hungern eller att slå ihjäl tiden.",
+   "Stilla är matar el hambre och matar la sed, slå ihjäl tiden är matar el tiempo.",
+   "Verbet är regelbundet: mato, matas, mata."
+  ],
+  "examples": [
+   {
+    "es": "El gato mató un ratón.",
+    "lv": "Katten dödade en mus."
+   },
+   {
+    "es": "Me comí una manzana para matar el hambre.",
+    "lv": "Jag åt ett äpple för att stilla hungern."
+   },
+   {
+    "es": "Jugamos a las cartas para matar el tiempo.",
+    "lv": "Vi spelar kort för att slå ihjäl tiden."
+   },
+   {
+    "es": "El frío mata las plantas.",
+    "lv": "Kylan dödar växterna."
+   },
+   {
+    "es": "Con un vaso de agua matamos la sed.",
+    "lv": "Med ett glas vatten stillar vi törsten."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "morir",
+    "meaning": "dö",
+    "example": "Su perro murió el año pasado. – Deras hund dog förra året."
+   },
+   {
+    "word": "asesinar",
+    "meaning": "mörda",
+    "example": "Asesinaron al presidente. – De mördade presidenten."
+   },
+   {
+    "word": "perder el tiempo",
+    "meaning": "slösa bort tid",
+    "example": "No quiero perder el tiempo. – Jag vill inte slösa bort tid."
+   }
+  ],
+  "tip": [
+   "Titta på ordet efter matar: levande varelse — döda, hambre eller sed — stilla, tiempo — slå ihjäl tiden.",
+   "I samtal betyder matarse a trabajar att arbeta tills man stupar."
+  ],
+  "important": [
+   "Är objektet en människa behövs a efter matar: mató a un hombre.",
+   "”Han har blivit dödad” heter oftast lo han matado. Está muerto betyder ”han är död”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "matar"
+     ],
+     "purple": [
+      "döda",
+      "stilla",
+      "slå ihjäl tiden"
+     ]
+    },
+    {
+     "blue": [
+      "matar el hambre",
+      "matar la sed",
+      "matar el tiempo"
+     ],
+     "purple": [
+      "Stilla",
+      "slå ihjäl tiden"
+     ]
+    },
+    {
+     "blue": [
+      "mato",
+      "matas",
+      "mata"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "mató"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dödade"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "matar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stilla"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "matar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "slå ihjäl tiden"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mata"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dödar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "matamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stillar"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "morir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dö"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "asesinar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mörda"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "perder el tiempo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "slösa bort tid"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "matar",
+      "hambre",
+      "sed",
+      "tiempo"
+     ],
+     "purple": [
+      "döda",
+      "stilla",
+      "slå ihjäl tiden"
+     ]
+    },
+    {
+     "blue": [
+      "matarse a trabajar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a",
+      "matar",
+      "mató a un hombre"
+     ]
+    },
+    {
+     "blue": [
+      "lo han matado",
+      "Está muerto"
+     ],
+     "purple": [
+      "dödad"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2935",
+  "level": "B1",
+  "es": "competente",
+  "type": "POLY",
+  "translation": "Kompetent • Behörig",
+  "forms": [
+   "competente",
+   "competentes"
+  ],
+  "explanation": [
+   "Grundidé: om en person betyder competente kompetent, alltså duktig i sitt arbete, men om en myndighet behörig att besluta.",
+   "Vad man är kompetent inom anges med en: competente en informática.",
+   "I formella texter står det ofta la autoridad competente: den myndighet som ansvarar för frågan."
+  ],
+  "examples": [
+   {
+    "es": "Nuestra abogada es muy competente.",
+    "lv": "Vår advokat är mycket kompetent."
+   },
+   {
+    "es": "Debe hablar con la autoridad competente.",
+    "lv": "Ni måste tala med behörig myndighet."
+   },
+   {
+    "es": "Buscamos un cocinero competente.",
+    "lv": "Vi söker en kompetent kock."
+   },
+   {
+    "es": "Este juez no es competente en el caso.",
+    "lv": "Den här domaren är inte behörig i målet."
+   },
+   {
+    "es": "Los técnicos del taller son competentes.",
+    "lv": "Verkstadens tekniker är kompetenta."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "capaz",
+    "meaning": "kapabel, i stånd",
+    "example": "Eres capaz de hacerlo. – Du är kapabel att göra det."
+   },
+   {
+    "word": "responsable",
+    "meaning": "ansvarig",
+    "example": "¿Quién es el responsable del proyecto? – Vem är ansvarig för projektet?"
+   },
+   {
+    "word": "inútil",
+    "meaning": "oanvändbar; oduglig",
+    "example": "Este mapa viejo es inútil. – Den här gamla kartan är oanvändbar."
+   }
+  ],
+  "tip": [
+   "Står det autoridad, juez eller tribunal i närheten betyder det oftast behörig, står det ett yrke betyder det kompetent.",
+   "Motsatsen till den första betydelsen är incompetente."
+  ],
+  "important": [
+   "Formen är densamma i maskulinum och femininum: un médico competente, una médica competente.",
+   "Blanda inte ihop ordet med competitivo: det betyder ”konkurrenskraftig” eller ”tävlingsinriktad”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "competente"
+     ],
+     "purple": [
+      "kompetent",
+      "behörig"
+     ]
+    },
+    {
+     "blue": [
+      "en",
+      "competente en informática"
+     ],
+     "purple": [
+      "kompetent"
+     ]
+    },
+    {
+     "blue": [
+      "la autoridad competente"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "competente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kompetent"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "competente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "behörig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "competente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kompetent"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "competente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "behörig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "competentes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kompetenta"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "capaz"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kapabel",
+       "i stånd"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "responsable"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ansvarig"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "inútil"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "oanvändbar",
+       "oduglig"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "autoridad",
+      "juez",
+      "tribunal"
+     ],
+     "purple": [
+      "behörig",
+      "kompetent"
+     ]
+    },
+    {
+     "blue": [
+      "incompetente"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "un médico competente",
+      "una médica competente"
+     ]
+    },
+    {
+     "blue": [
+      "competitivo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2942",
+  "level": "B1",
+  "es": "la travesía",
+  "type": "POLY",
+  "translation": "Överfart • Tvärgata",
+  "forms": [
+   "travesía",
+   "travesías"
+  ],
+  "explanation": [
+   "Grundidé: travesía är en överfart till havs eller en färd genom öknen eller över bergen, men i stan en liten tvärgata.",
+   "Om resan över havet säger man la travesía en barco och nämner hur lång tid den tar.",
+   "I en adress står ordet före namnet: Travesía del Sol, 5."
+  ],
+  "examples": [
+   {
+    "es": "La travesía en barco dura seis horas.",
+    "lv": "Överfarten med båt tar sex timmar."
+   },
+   {
+    "es": "La farmacia está en una travesía de la calle Mayor.",
+    "lv": "Apoteket ligger på en tvärgata till Calle Mayor."
+   },
+   {
+    "es": "Hicieron la travesía del desierto en camello.",
+    "lv": "De gjorde färden genom öknen på kamel."
+   },
+   {
+    "es": "Vivimos en una travesía muy tranquila.",
+    "lv": "Vi bor på en mycket lugn tvärgata."
+   },
+   {
+    "es": "La travesía de los Pirineos es dura.",
+    "lv": "Färden över Pyrenéerna är hård."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el viaje",
+    "meaning": "resa",
+    "example": "El viaje a Roma fue corto. – Resan till Rom var kort."
+   },
+   {
+    "word": "la calle",
+    "meaning": "gata",
+    "example": "Mi calle tiene muchos árboles. – Min gata har många träd."
+   },
+   {
+    "word": "atravesar",
+    "meaning": "gå genom, korsa",
+    "example": "El río atraviesa la ciudad. – Floden rinner genom staden."
+   }
+  ],
+  "tip": [
+   "Står det barco, mar eller desierto är det en överfart eller färd, handlar det om en adress eller calle är det en tvärgata.",
+   "Ordet är släkt med a través de (genom, över) och atravesar."
+  ],
+  "important": [
+   "En vanlig resa med hotell och sevärdheter heter el viaje, inte la travesía.",
+   "Accenttecknet på í finns kvar i plural: las travesías."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "travesía"
+     ],
+     "purple": [
+      "överfart",
+      "färd",
+      "tvärgata"
+     ]
+    },
+    {
+     "blue": [
+      "la travesía en barco"
+     ]
+    },
+    {
+     "blue": [
+      "Travesía del Sol, 5"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "travesía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Överfarten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "travesía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tvärgata"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "travesía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "färden"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "travesía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tvärgata"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "travesía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Färden"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el viaje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "resa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la calle"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gata"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "atravesar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gå genom",
+       "korsa"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "barco",
+      "mar",
+      "desierto",
+      "calle"
+     ],
+     "purple": [
+      "överfart",
+      "färd",
+      "tvärgata"
+     ]
+    },
+    {
+     "blue": [
+      "a través de",
+      "atravesar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el viaje",
+      "la travesía"
+     ]
+    },
+    {
+     "blue": [
+      "í",
+      "las travesías"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3000",
+  "level": "B1",
+  "es": "insuficiente",
+  "type": "POLY",
+  "translation": "Otillräcklig • Underkänt",
+  "forms": [
+   "insuficiente",
+   "insuficientes"
+  ],
+  "explanation": [
+   "Grundidé: insuficiente är otillräcklig, alltså att det är för lite av något, men i skolan är un insuficiente betyget underkänt.",
+   "Som adjektiv har det samma form i maskulinum och femininum: luz insuficiente, tiempo insuficiente.",
+   "Om betyget säger man sacar un insuficiente — få underkänt."
+  ],
+  "examples": [
+   {
+    "es": "El dinero es insuficiente para el viaje.",
+    "lv": "Pengarna är otillräckliga för resan."
+   },
+   {
+    "es": "He sacado un insuficiente en física.",
+    "lv": "Jag har fått underkänt i fysik."
+   },
+   {
+    "es": "La luz de esta habitación es insuficiente.",
+    "lv": "Ljuset i det här rummet är otillräckligt."
+   },
+   {
+    "es": "Con cinco insuficientes no puedes pasar de curso.",
+    "lv": "Med underkänt i fem ämnen kan du inte flyttas upp till nästa årskurs."
+   },
+   {
+    "es": "Las camas del hospital son insuficientes.",
+    "lv": "Sjukhusets sängar är otillräckliga till antalet."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "suficiente",
+    "meaning": "tillräcklig",
+    "example": "Hay comida suficiente para todos. – Det finns tillräckligt med mat till alla."
+   },
+   {
+    "word": "suspender",
+    "meaning": "bli underkänd; ställa in",
+    "example": "Voy a suspender el examen. – Jag kommer att bli underkänd på provet."
+   },
+   {
+    "word": "aprobar",
+    "meaning": "klara (ett prov); godkänna",
+    "example": "Ella siempre aprueba los exámenes. – Hon klarar alltid proven."
+   }
+  ],
+  "tip": [
+   "Står det sacar eller ett skolämne är det underkänt, annars otillräcklig.",
+   "Prefixet in- betyder ”o-”: suficiente — tillräcklig, insuficiente — otillräcklig."
+  ],
+  "important": [
+   "I samtal kallas underkänt oftare un suspenso.",
+   "”Jag har inte tillräckligt med pengar” heter mest naturligt no tengo suficiente dinero."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "insuficiente",
+      "un insuficiente"
+     ],
+     "purple": [
+      "otillräcklig",
+      "underkänt"
+     ]
+    },
+    {
+     "blue": [
+      "luz insuficiente",
+      "tiempo insuficiente"
+     ]
+    },
+    {
+     "blue": [
+      "sacar un insuficiente"
+     ],
+     "purple": [
+      "underkänt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "insuficiente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "otillräckliga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "insuficiente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "underkänt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "insuficiente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "otillräckligt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "insuficientes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "underkänt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "insuficientes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "otillräckliga"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "suficiente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tillräcklig"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "suspender"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bli underkänd",
+       "ställa in"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aprobar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "klara",
+       "godkänna"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sacar"
+     ],
+     "purple": [
+      "underkänt",
+      "otillräcklig"
+     ]
+    },
+    {
+     "blue": [
+      "in-",
+      "suficiente",
+      "insuficiente"
+     ],
+     "purple": [
+      "otillräcklig"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "un suspenso"
+     ],
+     "purple": [
+      "underkänt"
+     ]
+    },
+    {
+     "blue": [
+      "no tengo suficiente dinero"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3004",
+  "level": "B1",
+  "es": "la desgracia",
+  "type": "POLY",
+  "translation": "Olycka • Onåd",
+  "forms": [
+   "desgracia",
+   "desgracias"
+  ],
+  "explanation": [
+   "Grundidé: desgracia är en olycka, något mycket sorgligt, men i uttrycket caer en desgracia är det onåd.",
+   "Por desgracia betyder ”tyvärr” och står ofta i början av meningen.",
+   "Caer en desgracia betyder att falla i onåd, alltså att förlora en mäktig persons gunst."
+  ],
+  "examples": [
+   {
+    "es": "La muerte de su hijo fue una gran desgracia.",
+    "lv": "Sonens död var en stor olycka."
+   },
+   {
+    "es": "El ministro cayó en desgracia.",
+    "lv": "Ministern föll i onåd."
+   },
+   {
+    "es": "Es una desgracia perder la casa en un incendio.",
+    "lv": "Det är en olycka att förlora sitt hus i en brand."
+   },
+   {
+    "es": "El pintor cayó en desgracia ante el rey.",
+    "lv": "Målaren föll i onåd hos kungen."
+   },
+   {
+    "es": "Las desgracias nunca vienen solas.",
+    "lv": "En olycka kommer sällan ensam."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la mala suerte",
+    "meaning": "otur",
+    "example": "¡Qué mala suerte! Hemos perdido el tren. – Vilken otur! Vi har missat tåget."
+   },
+   {
+    "word": "la suerte",
+    "meaning": "tur; lycka",
+    "example": "Tienes mucha suerte. – Du har verkligen tur."
+   },
+   {
+    "word": "el accidente",
+    "meaning": "olycka, olyckshändelse",
+    "example": "El accidente ocurrió anoche. – Olyckan inträffade i går kväll."
+   }
+  ],
+  "tip": [
+   "Bara efter caer en är det onåd, annars olycka.",
+   "Det besläktade desgraciado betyder ”olycklig”, men när man är arg är det ett skällsord."
+  ],
+  "important": [
+   "Ordet betyder inte ”skam”: skam heter la vergüenza.",
+   "”Tyvärr” heter por desgracia, inte ”por la desgracia”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "desgracia",
+      "caer en desgracia"
+     ],
+     "purple": [
+      "olycka",
+      "onåd"
+     ]
+    },
+    {
+     "blue": [
+      "Por desgracia"
+     ]
+    },
+    {
+     "blue": [
+      "Caer en desgracia"
+     ],
+     "purple": [
+      "onåd"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "desgracia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "olycka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desgracia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "onåd"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desgracia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "olycka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desgracia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "onåd"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desgracias"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "olycka"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la mala suerte"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "otur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la suerte"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tur",
+       "lycka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el accidente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "olycka",
+       "olyckshändelse"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "caer en"
+     ],
+     "purple": [
+      "onåd",
+      "olycka"
+     ]
+    },
+    {
+     "blue": [
+      "desgraciado"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la vergüenza"
+     ]
+    },
+    {
+     "blue": [
+      "por desgracia"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3113",
+  "level": "B1",
+  "es": "atascar",
+  "type": "POLY",
+  "translation": "Täppa till • Fastna",
+  "forms": [
+   "atascar",
+   "atascó",
+   "atascado",
+   "atascarse"
+  ],
+  "explanation": [
+   "Grundidé: atascar är att täppa till ett rör eller en vask, men atascarse är att fastna och inte komma vidare.",
+   "I betydelsen ”fastna” står alltid se eller estar atascado: el coche se atascó.",
+   "Man kan också fastna när man talar, i arbetet eller i en uppgift: me he atascado en esta pregunta."
+  ],
+  "examples": [
+   {
+    "es": "Los pelos han atascado la ducha.",
+    "lv": "Håret har täppt till duschen."
+   },
+   {
+    "es": "El coche se atascó en el barro.",
+    "lv": "Bilen fastnade i leran."
+   },
+   {
+    "es": "No tires papel, vas a atascar el váter.",
+    "lv": "Kasta inte papper, du kommer att täppa till toaletten!"
+   },
+   {
+    "es": "Me he atascado en el ejercicio tres.",
+    "lv": "Jag har fastnat på övning tre."
+   },
+   {
+    "es": "El ascensor está atascado entre dos pisos.",
+    "lv": "Hissen har fastnat mellan två våningar."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el atasco",
+    "meaning": "bilkö, trafikstockning",
+    "example": "Hay un atasco en el centro. – Det är bilkö i centrum."
+   },
+   {
+    "word": "bloquear",
+    "meaning": "blockera",
+    "example": "Un camión bloquea la calle. – En lastbil blockerar gatan."
+   },
+   {
+    "word": "desatascar",
+    "meaning": "rensa (ett stopp)",
+    "example": "El fontanero desatascó la cocina. – Rörmokaren rensade avloppet i köket."
+   }
+  ],
+  "tip": [
+   "Med objekt (atascar el váter) är det täppa till, med se är det fastna.",
+   "Tänk på el atasco: i en bilkö är vägen tilltäppt och du har fastnat."
+  ],
+  "important": [
+   "I yo-formen i indefinido skriver man qu: me atasqué, men se atascó.",
+   "Om en vask med stopp säger man el fregadero está atascado eller se ha atascado."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "atascar",
+      "atascarse"
+     ],
+     "purple": [
+      "täppa till",
+      "fastna"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "estar atascado",
+      "el coche se atascó"
+     ],
+     "purple": [
+      "fastna"
+     ]
+    },
+    {
+     "blue": [
+      "me he atascado en esta pregunta"
+     ],
+     "purple": [
+      "fastna"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "atascado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "täppt till"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atascó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fastnade"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atascar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "täppa till"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atascado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fastnat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atascado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fastnat"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el atasco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bilkö",
+       "trafikstockning"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "bloquear"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "blockera"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "desatascar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rensa"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "atascar el váter",
+      "se"
+     ],
+     "purple": [
+      "täppa till",
+      "fastna"
+     ]
+    },
+    {
+     "blue": [
+      "el atasco"
+     ],
+     "purple": [
+      "tilltäppt",
+      "fastnat"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "yo",
+      "qu",
+      "me atasqué",
+      "se atascó"
+     ]
+    },
+    {
+     "blue": [
+      "el fregadero está atascado",
+      "se ha atascado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3263",
+  "level": "B1",
+  "es": "el ladrillo",
+  "type": "POLY",
+  "translation": "Tegelsten • Tråkig lunta",
+  "forms": [
+   "ladrillo",
+   "ladrillos"
+  ],
+  "explanation": [
+   "Grundidé: ladrillo är en tegelsten som man bygger hus av, men i vardagligt tal också en tråkig lunta, en tjock bok, eller en långtråkig film.",
+   "Materialet anges med de: una casa de ladrillo — ett hus av tegel.",
+   "Om en bok säger man ser un ladrillo: esta novela es un ladrillo."
+  ],
+  "examples": [
+   {
+    "es": "La pared es de ladrillo rojo.",
+    "lv": "Väggen är av rött tegel."
+   },
+   {
+    "es": "Esta novela es un ladrillo, no puedo terminarla.",
+    "lv": "Den här romanen är en tråkig lunta, jag kan inte läsa ut den."
+   },
+   {
+    "es": "El albañil pone los ladrillos uno a uno.",
+    "lv": "Muraren lägger tegelstenarna en och en."
+   },
+   {
+    "es": "Nos hicieron leer un ladrillo de ochocientas páginas.",
+    "lv": "Vi blev tvungna att läsa en tråkig lunta på åttahundra sidor."
+   },
+   {
+    "es": "Un ladrillo pesa unos dos kilos.",
+    "lv": "En tegelsten väger ungefär två kilo."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la piedra",
+    "meaning": "sten",
+    "example": "El puente es de piedra. – Bron är av sten."
+   },
+   {
+    "word": "aburrido",
+    "meaning": "tråkig",
+    "example": "La clase fue muy aburrida. – Lektionen var väldigt tråkig."
+   },
+   {
+    "word": "la teja",
+    "meaning": "takpanna",
+    "example": "El viento tiró una teja. – Vinden rev ner en takpanna."
+   }
+  ],
+  "tip": [
+   "Ett hus har tegelstenar, men om novela, libro eller película kallas ladrillo är den tråkig.",
+   "Bilden är enkel: boken är lika tung och torr som en tegelsten."
+  ],
+  "important": [
+   "Den andra betydelsen är vardaglig. I ett skolarbete skriver man un libro aburrido.",
+   "I spanska nyheter kan el ladrillo också betyda hela byggbranschen: la crisis del ladrillo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ladrillo"
+     ],
+     "purple": [
+      "tegelsten",
+      "tråkig lunta"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "una casa de ladrillo"
+     ],
+     "purple": [
+      "tegel"
+     ]
+    },
+    {
+     "blue": [
+      "ser un ladrillo",
+      "esta novela es un ladrillo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ladrillo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tegel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ladrillo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tråkig lunta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ladrillos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tegelstenarna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ladrillo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tråkig lunta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ladrillo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tegelsten"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la piedra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sten"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aburrido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tråkig"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la teja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "takpanna"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "novela",
+      "libro",
+      "película",
+      "ladrillo"
+     ],
+     "purple": [
+      "tegelstenar",
+      "tråkig"
+     ]
+    },
+    {
+     "purple": [
+      "tegelsten"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "un libro aburrido"
+     ]
+    },
+    {
+     "blue": [
+      "el ladrillo",
+      "la crisis del ladrillo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3302",
+  "level": "B1",
+  "es": "vano",
+  "type": "POLY",
+  "translation": "Fåfäng (förgäves) • Fåfäng (egenkär) • Öppning (för dörr eller fönster)",
+  "forms": [
+   "vano",
+   "vana",
+   "vanos"
+  ],
+  "explanation": [
+   "Grundidé: vano är fåfäng, alltså utan resultat eller grund, och om en person fåfäng i betydelsen egenkär.",
+   "Substantivet el vano är en öppning: den tomma platsen i väggen för en dörr eller ett fönster.",
+   "Det vanligaste uttrycket är en vano — förgäves: esperar en vano."
+  ],
+  "examples": [
+   {
+    "es": "Todos los esfuerzos fueron vanos.",
+    "lv": "Alla ansträngningar var fåfänga."
+   },
+   {
+    "es": "Es un hombre vano que solo habla de sí mismo.",
+    "lv": "Han är en fåfäng man som bara talar om sig själv."
+   },
+   {
+    "es": "El gato duerme en el vano de la ventana.",
+    "lv": "Katten sover i fönsteröppningen."
+   },
+   {
+    "es": "Te llamé tres veces en vano.",
+    "lv": "Jag ringde dig tre gånger förgäves."
+   },
+   {
+    "es": "Era una vana esperanza.",
+    "lv": "Det var ett fåfängt hopp."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "inútil",
+    "meaning": "oanvändbar; lönlös",
+    "example": "Es inútil discutir con él. – Det är lönlöst att diskutera med honom."
+   },
+   {
+    "word": "vanidoso",
+    "meaning": "fåfäng, inbilsk",
+    "example": "Mi primo es guapo, pero vanidoso. – Min kusin är snygg men inbilsk."
+   },
+   {
+    "word": "vacío",
+    "meaning": "tom",
+    "example": "La nevera está vacía. – Kylskåpet är tomt."
+   }
+  ],
+  "tip": [
+   "Vid esfuerzo, esperanza eller en betyder det förgäves, om en person fåfäng, och med el och puerta eller ventana är det en öppning.",
+   "Ordet vanidoso har samma rot: en fåfäng människas stolthet saknar grund."
+  ],
+  "important": [
+   "Till vardags kallas en fåfäng person vanidoso eller creído. Vano hör till skriftspråket.",
+   "En vano ändras inte: esperamos en vano, inte ”en vanos”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vano"
+     ],
+     "purple": [
+      "fåfäng"
+     ]
+    },
+    {
+     "blue": [
+      "el vano"
+     ],
+     "purple": [
+      "öppning"
+     ]
+    },
+    {
+     "blue": [
+      "en vano",
+      "esperar en vano"
+     ],
+     "purple": [
+      "förgäves"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vanos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fåfänga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fåfäng"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fönsteröppningen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "förgäves"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vana"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fåfängt"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "inútil"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "oanvändbar",
+       "lönlös"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vanidoso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fåfäng",
+       "inbilsk"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vacío"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tom"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "esfuerzo",
+      "esperanza",
+      "en",
+      "el",
+      "puerta",
+      "ventana"
+     ],
+     "purple": [
+      "förgäves",
+      "fåfäng",
+      "öppning"
+     ]
+    },
+    {
+     "blue": [
+      "vanidoso"
+     ],
+     "purple": [
+      "fåfäng"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "vanidoso",
+      "creído",
+      "Vano"
+     ],
+     "purple": [
+      "fåfäng"
+     ]
+    },
+    {
+     "blue": [
+      "En vano",
+      "esperamos en vano"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3317",
+  "level": "B1",
+  "es": "la empresa",
+  "type": "POLY",
+  "translation": "Företag (firma) • Företag (svårt projekt)",
+  "forms": [
+   "empresa",
+   "empresas"
+  ],
+  "explanation": [
+   "Grundidé: empresa är oftast ett företag, en firma, men ibland ett svårt eller djärvt företag, alltså ett projekt.",
+   "På ett företag arbetar man, och man leder det: trabajar en una empresa, dirigir una empresa.",
+   "Den andra betydelsen känner man igen på orden difícil, arriesgada, imposible: una empresa difícil."
+  ],
+  "examples": [
+   {
+    "es": "Mi madre dirige una empresa de limpieza.",
+    "lv": "Min mamma leder ett städföretag."
+   },
+   {
+    "es": "Subir esa montaña es una empresa difícil.",
+    "lv": "Att bestiga det där berget är ett svårt företag."
+   },
+   {
+    "es": "La empresa tiene cincuenta empleados.",
+    "lv": "Företaget har femtio anställda."
+   },
+   {
+    "es": "Colón necesitaba dinero para su empresa.",
+    "lv": "Columbus behövde pengar till sitt företag."
+   },
+   {
+    "es": "En esta zona hay muchas empresas pequeñas.",
+    "lv": "I det här området finns det många små företag."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la fábrica",
+    "meaning": "fabrik",
+    "example": "La fábrica hace zapatos. – Fabriken tillverkar skor."
+   },
+   {
+    "word": "el negocio",
+    "meaning": "affärsverksamhet; affär",
+    "example": "Quiere abrir un negocio. – Han vill öppna en egen affär."
+   },
+   {
+    "word": "el empresario",
+    "meaning": "företagare",
+    "example": "El empresario compró el hotel. – Företagaren köpte hotellet."
+   }
+  ],
+  "tip": [
+   "Arbete, lön och anställda pekar på en firma, faror och ett svårt mål på ett djärvt företag.",
+   "Ordet är släkt med emprender — sätta i gång med något nytt och allvarligt."
+  ],
+  "important": [
+   "En fest eller en konsert är inte una empresa: ett sådant evenemang heter el evento eller el acto.",
+   "En företagare är el empresario, men en anställd är el empleado."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "empresa"
+     ],
+     "purple": [
+      "företag"
+     ]
+    },
+    {
+     "blue": [
+      "trabajar en una empresa",
+      "dirigir una empresa"
+     ],
+     "purple": [
+      "företag"
+     ]
+    },
+    {
+     "blue": [
+      "difícil",
+      "arriesgada",
+      "imposible",
+      "una empresa difícil"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "empresa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "städföretag"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "empresa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "företag"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "empresa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Företaget"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "empresa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "företag"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "empresas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "företag"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la fábrica"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fabrik"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el negocio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "affärsverksamhet",
+       "affär"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el empresario"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "företagare"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "företag"
+     ]
+    },
+    {
+     "blue": [
+      "emprender"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "una empresa",
+      "el evento",
+      "el acto"
+     ]
+    },
+    {
+     "blue": [
+      "el empresario",
+      "el empleado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3533",
+  "level": "B1",
+  "es": "la comunicación",
+  "type": "POLY",
+  "translation": "Kommunikation • Meddelande • Förbindelse",
+  "forms": [
+   "comunicación",
+   "comunicaciones"
+  ],
+  "explanation": [
+   "Grundidé: comunicación är kommunikation mellan människor, även per telefon eller på internet.",
+   "I formellt språk är una comunicación ett meddelande från en myndighet eller ett företag.",
+   "När det gäller vägar och tåg är las comunicaciones förbindelser."
+  ],
+  "examples": [
+   {
+    "es": "La comunicación entre padres e hijos es importante.",
+    "lv": "Kommunikationen mellan föräldrar och barn är viktig."
+   },
+   {
+    "es": "Hemos recibido una comunicación del ayuntamiento.",
+    "lv": "Vi har fått ett meddelande från kommunen."
+   },
+   {
+    "es": "El barrio tiene buenas comunicaciones con el centro.",
+    "lv": "Stadsdelen har goda förbindelser med centrum."
+   },
+   {
+    "es": "Hemos perdido la comunicación con el barco.",
+    "lv": "Vi har förlorat kommunikationen med fartyget."
+   },
+   {
+    "es": "El correo electrónico es nuestro medio de comunicación.",
+    "lv": "E-post är vårt medel för kommunikation."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la conversación",
+    "meaning": "samtal",
+    "example": "Fue una conversación interesante. – Det var ett intressant samtal."
+   },
+   {
+    "word": "el anuncio",
+    "meaning": "annons; reklam",
+    "example": "He visto tu anuncio en internet. – Jag har sett din annons på internet."
+   },
+   {
+    "word": "el transporte",
+    "meaning": "transport",
+    "example": "El transporte público es barato aquí. – Kollektivtrafiken är billig här."
+   }
+  ],
+  "tip": [
+   "Mellan människor är det kommunikation, från en myndighet ett meddelande, mellan platser en förbindelse.",
+   "Los medios de comunicación är massmedier: tv, radio, press."
+  ],
+  "important": [
+   "I plural försvinner accenttecknet: la comunicación, las comunicaciones.",
+   "Biltrafiken på en gata heter el tráfico, inte la comunicación."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "comunicación"
+     ],
+     "purple": [
+      "kommunikation"
+     ]
+    },
+    {
+     "blue": [
+      "una comunicación"
+     ],
+     "purple": [
+      "meddelande"
+     ]
+    },
+    {
+     "blue": [
+      "las comunicaciones"
+     ],
+     "purple": [
+      "förbindelser"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "comunicación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kommunikationen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comunicación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "meddelande"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comunicaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "förbindelser"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comunicación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kommunikationen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comunicación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kommunikation"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la conversación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "samtal"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el anuncio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "annons",
+       "reklam"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el transporte"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "transport"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "kommunikation",
+      "meddelande",
+      "förbindelse"
+     ]
+    },
+    {
+     "blue": [
+      "Los medios de comunicación"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la comunicación",
+      "las comunicaciones"
+     ]
+    },
+    {
+     "blue": [
+      "el tráfico",
+      "la comunicación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3592",
+  "level": "B1",
+  "es": "pasivo",
+  "type": "POLY",
+  "translation": "Passiv • Skulder",
+  "forms": [
+   "pasivo",
+   "pasiva",
+   "pasivos"
+  ],
+  "explanation": [
+   "Grundidé: pasivo är en passiv person som inte gör något själv, men i bokföringen är el pasivo skulderna.",
+   "Som adjektiv ändrar det ändelse: un alumno pasivo, una actitud pasiva.",
+   "I bokföringen är el activo det som företaget äger och el pasivo det som det är skyldigt."
+  ],
+  "examples": [
+   {
+    "es": "Es un alumno pasivo, nunca pregunta nada.",
+    "lv": "Han är en passiv elev, han frågar aldrig något."
+   },
+   {
+    "es": "El pasivo de la empresa es muy alto.",
+    "lv": "Företagets skulder är mycket stora."
+   },
+   {
+    "es": "Tienes una actitud demasiado pasiva.",
+    "lv": "Du har en alltför passiv inställning."
+   },
+   {
+    "es": "El banco estudió el activo y el pasivo del hotel.",
+    "lv": "Banken granskade hotellets tillgångar och skulder."
+   },
+   {
+    "es": "Los fumadores pasivos también enferman.",
+    "lv": "Även passiva rökare blir sjuka."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "activo",
+    "meaning": "aktiv",
+    "example": "Mi abuelo es muy activo. – Min farfar är mycket aktiv."
+   },
+   {
+    "word": "la deuda",
+    "meaning": "skuld",
+    "example": "Pagó todas sus deudas. – Hon betalade alla sina skulder."
+   },
+   {
+    "word": "tranquilo",
+    "meaning": "lugn",
+    "example": "Es un niño tranquilo. – Han är ett lugnt barn."
+   }
+  ],
+  "tip": [
+   "Efter ett substantiv är pasivo passiv, med el och i närheten av activo eller empresa är det skulder.",
+   "I grammatiken är la voz pasiva passiv form: La casa fue construida en 1900."
+  ],
+  "important": [
+   "Ordet skrivs med ett enda s: pasivo, inte ”passivo”.",
+   "En privatpersons skuld är la deuda. El pasivo är en bokföringsterm."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pasivo",
+      "el pasivo"
+     ],
+     "purple": [
+      "passiv",
+      "skulderna"
+     ]
+    },
+    {
+     "blue": [
+      "un alumno pasivo",
+      "una actitud pasiva"
+     ]
+    },
+    {
+     "blue": [
+      "el activo",
+      "el pasivo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pasivo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "passiv"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pasivo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skulder"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pasiva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "passiv"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pasivo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skulder"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pasivos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "passiva"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "activo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aktiv"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la deuda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skuld"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tranquilo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lugn"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pasivo",
+      "el",
+      "activo",
+      "empresa"
+     ],
+     "purple": [
+      "passiv",
+      "skulder"
+     ]
+    },
+    {
+     "blue": [
+      "la voz pasiva",
+      "La casa fue construida en 1900."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "s",
+      "pasivo"
+     ]
+    },
+    {
+     "blue": [
+      "la deuda",
+      "El pasivo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3741",
+  "level": "B1",
+  "es": "el efecto",
+  "type": "POLY",
+  "translation": "Verkan • Personliga tillhörigheter • Värdepapper",
+  "forms": [
+   "efecto",
+   "efectos"
+  ],
+  "explanation": [
+   "Grundidé: efecto är den verkan eller effekt som något har: en medicin, ord, ljus.",
+   "I plural är los efectos personales personliga tillhörigheter, till exempel telefon, nycklar och plånbok.",
+   "På bankspråk är efecto ett värdepapper, till exempel en växel: efectos bancarios."
+  ],
+  "examples": [
+   {
+    "es": "La pastilla hace efecto en media hora.",
+    "lv": "Tabletten verkar inom en halvtimme."
+   },
+   {
+    "es": "Recoja sus efectos personales antes de salir.",
+    "lv": "Ta med era personliga tillhörigheter innan ni går ut."
+   },
+   {
+    "es": "La empresa pagó con un efecto a noventa días.",
+    "lv": "Företaget betalade med ett värdepapper med nittio dagars löptid."
+   },
+   {
+    "es": "Tus palabras no tuvieron ningún efecto.",
+    "lv": "Dina ord hade ingen verkan."
+   },
+   {
+    "es": "Este medicamento tiene efectos secundarios.",
+    "lv": "Den här medicinen har biverkningar."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la causa",
+    "meaning": "orsak",
+    "example": "Nadie conoce la causa del incendio. – Ingen känner till orsaken till branden."
+   },
+   {
+    "word": "el resultado",
+    "meaning": "resultat",
+    "example": "El resultado del examen llega mañana. – Resultatet av provet kommer i morgon."
+   },
+   {
+    "word": "el afecto",
+    "meaning": "tillgivenhet",
+    "example": "Le tengo mucho afecto a mi tía. – Jag känner stor tillgivenhet för min moster."
+   }
+  ],
+  "tip": [
+   "I singular med hacer eller tener är det verkan, med personales är det tillhörigheter, på banken ett värdepapper.",
+   "En efecto betyder ”mycket riktigt, så är det”, och los efectos especiales är specialeffekter i en film."
+  ],
+  "important": [
+   "Blanda inte ihop efecto med afecto: en enda bokstav ändrar ”verkan” till ”tillgivenhet”.",
+   "Att en medicin ”verkar” heter hacer efecto, utan artikel."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "efecto"
+     ],
+     "purple": [
+      "verkan"
+     ]
+    },
+    {
+     "blue": [
+      "los efectos personales"
+     ],
+     "purple": [
+      "personliga tillhörigheter"
+     ]
+    },
+    {
+     "blue": [
+      "efecto",
+      "efectos bancarios"
+     ],
+     "purple": [
+      "värdepapper"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "efecto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "verkar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "efectos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "personliga tillhörigheter"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "efecto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "värdepapper"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "efecto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "verkan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "efectos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "biverkningar"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la causa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "orsak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el resultado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "resultat"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el afecto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tillgivenhet"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hacer",
+      "tener",
+      "personales"
+     ],
+     "purple": [
+      "verkan",
+      "tillhörigheter",
+      "värdepapper"
+     ]
+    },
+    {
+     "blue": [
+      "En efecto",
+      "los efectos especiales"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "efecto",
+      "afecto"
+     ],
+     "purple": [
+      "verkan"
+     ]
+    },
+    {
+     "blue": [
+      "hacer efecto"
+     ],
+     "purple": [
+      "verkar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3788",
+  "level": "B1",
+  "es": "verificar",
+  "type": "POLY",
+  "translation": "Kontrollera • Äga rum",
+  "forms": [
+   "verificar",
+   "verifica",
+   "verificó",
+   "verificarse"
+  ],
+  "explanation": [
+   "Grundidé: verificar är att kontrollera om något stämmer, men verificarse är på formellt språk att äga rum.",
+   "Man kontrollerar uppgifter, en adress, ett konto eller ett lösenord: verificar los datos.",
+   "Om en förutsägelse betyder verificarse att slå in, alltså att verkligen inträffa."
+  ],
+  "examples": [
+   {
+    "es": "Verifica tu correo antes de enviarlo.",
+    "lv": "Kontrollera ditt mejl innan du skickar det."
+   },
+   {
+    "es": "El acto se verificó en el ayuntamiento.",
+    "lv": "Ceremonin ägde rum i stadshuset."
+   },
+   {
+    "es": "El técnico verifica la presión del agua.",
+    "lv": "Teknikern kontrollerar vattentrycket."
+   },
+   {
+    "es": "Se verificó lo que todos temían.",
+    "lv": "Det som alla fruktade inträffade."
+   },
+   {
+    "es": "Tenemos que verificar la dirección.",
+    "lv": "Vi måste kontrollera adressen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "comprobar",
+    "meaning": "kontrollera, kolla",
+    "example": "Comprueba si la puerta está cerrada. – Kolla om dörren är låst."
+   },
+   {
+    "word": "ocurrir",
+    "meaning": "hända",
+    "example": "¿Qué ha ocurrido aquí? – Vad har hänt här?"
+   },
+   {
+    "word": "corregir",
+    "meaning": "rätta",
+    "example": "El profesor corrige los exámenes. – Läraren rättar proven."
+   }
+  ],
+  "tip": [
+   "Utan se är det någon som kontrollerar något, med se i en formell text är det något som äger rum eller slår in.",
+   "På internet betyder verificar la cuenta att bekräfta att kontot verkligen är ditt."
+  ],
+  "important": [
+   "I samtal säger man ocurrir eller pasar om något som händer: ¿Qué ha pasado?",
+   "I yo-formen i indefinido skriver man qu: verifiqué, men verificó."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "verificar",
+      "verificarse"
+     ],
+     "purple": [
+      "kontrollera",
+      "äga rum"
+     ]
+    },
+    {
+     "blue": [
+      "verificar los datos"
+     ],
+     "purple": [
+      "kontrollerar"
+     ]
+    },
+    {
+     "blue": [
+      "verificarse"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Verifica"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kontrollera"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "verificó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ägde rum"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "verifica"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kontrollerar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "verificó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "inträffade"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "verificar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kontrollera"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "comprobar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kontrollera",
+       "kolla"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ocurrir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hända"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "corregir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rätta"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "se"
+     ],
+     "purple": [
+      "kontrollerar",
+      "äger rum"
+     ]
+    },
+    {
+     "blue": [
+      "verificar la cuenta"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ocurrir",
+      "pasar",
+      "¿Qué ha pasado?"
+     ]
+    },
+    {
+     "blue": [
+      "yo",
+      "qu",
+      "verifiqué",
+      "verificó"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:15",
+  "level": "B2",
+  "es": "el anexo",
+  "type": "POLY",
+  "translation": "Bilaga • Annex",
+  "forms": [
+   "anexo",
+   "anexos"
+  ],
+  "explanation": [
+   "Grundidé: anexo är något som läggs till: till ett dokument en bilaga, till en byggnad ett annex.",
+   "I avtal numreras bilagorna: anexo I, anexo II.",
+   "Ett annex kan också vara en separat byggnad intill som hör till huvudbyggnaden: el anexo del hotel."
+  ],
+  "examples": [
+   {
+    "es": "Los precios están en el anexo del contrato.",
+    "lv": "Priserna står i bilagan till avtalet."
+   },
+   {
+    "es": "Nuestra habitación está en el anexo del hotel.",
+    "lv": "Vårt rum ligger i hotellets annex."
+   },
+   {
+    "es": "El informe tiene tres anexos.",
+    "lv": "Rapporten har tre bilagor."
+   },
+   {
+    "es": "El colegio ha construido un anexo para la biblioteca.",
+    "lv": "Skolan har byggt ett annex för biblioteket."
+   },
+   {
+    "es": "Lea también el anexo II.",
+    "lv": "Läs även bilaga II."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el archivo adjunto",
+    "meaning": "bifogad fil",
+    "example": "No puedo abrir el archivo adjunto. – Jag kan inte öppna den bifogade filen."
+   },
+   {
+    "word": "el edificio",
+    "meaning": "byggnad",
+    "example": "El edificio tiene ocho plantas. – Byggnaden har åtta våningar."
+   },
+   {
+    "word": "el suplemento",
+    "meaning": "bilaga (i tidning); tillägg",
+    "example": "El periódico trae un suplemento de viajes. – Tidningen har en resebilaga."
+   }
+  ],
+  "tip": [
+   "Vid contrato, informe eller ley är det en bilaga, vid hotel, hospital eller edificio ett annex.",
+   "Ordet är också ett adjektiv: el edificio anexo — byggnaden som ligger intill och hör till."
+  ],
+  "important": [
+   "En fil som man bifogar i ett mejl heter oftast el archivo adjunto eller el adjunto.",
+   "Både anexo och anejo är rätt, men om dokument skriver man oftare anexo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "anexo"
+     ],
+     "purple": [
+      "bilaga",
+      "annex"
+     ]
+    },
+    {
+     "blue": [
+      "anexo I",
+      "anexo II"
+     ],
+     "purple": [
+      "bilagorna"
+     ]
+    },
+    {
+     "blue": [
+      "el anexo del hotel"
+     ],
+     "purple": [
+      "annex"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "anexo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bilagan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anexo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "annex"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anexos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bilagor"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anexo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "annex"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anexo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bilaga"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el archivo adjunto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bifogad fil"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el edificio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "byggnad"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el suplemento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bilaga",
+       "tillägg"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "contrato",
+      "informe",
+      "ley",
+      "hotel",
+      "hospital",
+      "edificio"
+     ],
+     "purple": [
+      "bilaga",
+      "annex"
+     ]
+    },
+    {
+     "blue": [
+      "el edificio anexo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el archivo adjunto",
+      "el adjunto"
+     ]
+    },
+    {
+     "blue": [
+      "anexo",
+      "anejo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:42",
+  "level": "B2",
+  "es": "despachar",
+  "type": "POLY",
+  "translation": "Skicka i väg • Expediera • Sparka",
+  "forms": [
+   "despachar",
+   "despachó",
+   "despacha",
+   "despacharon",
+   "despachado"
+  ],
+  "explanation": [
+   "Grundidé: despachar betyder att snabbt klara av något: skicka i väg en försändelse, expediera en kund eller sparka en anställd.",
+   "I en affär är det expediten som despacha kunderna eller varan: despachar el pan.",
+   "Om en anställd är det vardagligt och låter hårt: köra i väg, sparka."
+  ],
+  "examples": [
+   {
+    "es": "Ayer despacharon el paquete a Riga.",
+    "lv": "I går skickade de i väg paketet till Riga."
+   },
+   {
+    "es": "Un chico joven despacha en la frutería.",
+    "lv": "En ung kille expedierar i fruktaffären."
+   },
+   {
+    "es": "El jefe lo despachó sin explicaciones.",
+    "lv": "Chefen sparkade honom utan förklaring."
+   },
+   {
+    "es": "El pedido ya está despachado.",
+    "lv": "Beställningen är redan ivägskickad."
+   },
+   {
+    "es": "El panadero despachó a veinte clientes en una hora.",
+    "lv": "Bagaren expedierade tjugo kunder på en timme."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "enviar",
+    "meaning": "skicka",
+    "example": "Te envío las fotos esta tarde. – Jag skickar bilderna till dig i eftermiddag."
+   },
+   {
+    "word": "atender",
+    "meaning": "betjäna; vara uppmärksam på",
+    "example": "¿Ya le atienden? – Har ni fått hjälp?"
+   },
+   {
+    "word": "despedir",
+    "meaning": "avskeda, säga upp; ta farväl av",
+    "example": "La fábrica despidió a diez trabajadores. – Fabriken sade upp tio arbetare."
+   }
+  ],
+  "tip": [
+   "Är objektet ett paket eller en beställning är det skicka i väg, är det en kund är det expediera, är det en anställd är det sparka.",
+   "Det besläktade el despacho är ett arbetsrum."
+  ],
+  "important": [
+   "Det neutrala ordet för att sparka någon från jobbet är despedir.",
+   "När man skickar ett brev eller ett meddelande till en vän säger man enviar eller mandar, inte despachar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "despachar"
+     ],
+     "purple": [
+      "skicka i väg",
+      "expediera",
+      "sparka"
+     ]
+    },
+    {
+     "blue": [
+      "despacha",
+      "despachar el pan"
+     ]
+    },
+    {
+     "purple": [
+      "sparka"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "despacharon"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skickade",
+       "i väg"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despacha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "expedierar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despachó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sparkade"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despachado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ivägskickad"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despachó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "expedierade"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "enviar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skicka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "atender"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "betjäna",
+       "vara uppmärksam på"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "despedir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "avskeda",
+       "säga upp",
+       "ta farväl av"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "skicka i väg",
+      "expediera",
+      "sparka"
+     ]
+    },
+    {
+     "blue": [
+      "el despacho"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "despedir"
+     ],
+     "purple": [
+      "sparka"
+     ]
+    },
+    {
+     "blue": [
+      "enviar",
+      "mandar",
+      "despachar"
+     ]
+    }
+   ]
+  }
+ }
+]

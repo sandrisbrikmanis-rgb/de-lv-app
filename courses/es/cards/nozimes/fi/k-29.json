@@ -2825,7 +2825,7 @@
   ],
   "important": [
    "Tietyn paikan sijainnista sanotaan está, ei ”es”: Madrid está en España. Vain tapahtumista sanotaan es: La fiesta es en mi casa.",
-   "Está bueno ja es bueno eivät ole sama asia: edellinen tarkoittaa ruoasta puhuttaessa ’herkullista’, jälkimmäinen ’hyvä’."
+   "Está bueno ja es bueno eivät ole sama asia: edellinen tarkoittaa ruoasta puhuttaessa ’herkullinen’, jälkimmäinen ’hyvä’."
   ],
   "sectionAccents": {
    "explanation": [
@@ -3040,7 +3040,7 @@
    },
    {
     "word": "cuál",
-    "meaning": "mikä, kumpi (useista)",
+    "meaning": "mikä (useista vaihtoehdoista)",
     "example": "¿Cuál prefieres? – Minkä otat mieluiten?"
    },
    {
@@ -3050,7 +3050,7 @@
    }
   ],
   "tip": [
-   "Jos sanojen ¿qué jäljessä on verbi, merkitys on mikä tai mitä; samoin substantiivin edellä; huudahduksessa adjektiivin edellä merkitys on miten.",
+   "Jos sanan ¿qué jäljessä on verbi, merkitys on mikä tai mitä; samoin substantiivin edellä; huudahduksessa adjektiivin edellä merkitys on miten.",
    "Aksenttimerkki kirjoitetaan myös epäsuoraan kysymykseen: No sé qué hacer. — En tiedä, mitä tehdä."
   ],
   "important": [
@@ -3173,8 +3173,7 @@
      },
      "meaning": {
       "purple": [
-       "mikä",
-       "kumpi"
+       "mikä"
       ]
      }
     },
@@ -3734,7 +3733,7 @@
   "comparison": [
    {
     "word": "cómodo",
-    "meaning": "mukava (istua, pitää yllä)",
+    "meaning": "mukava (istua, pitää yllään)",
     "example": "Es un sillón muy cómodo. – Se on hyvin mukava nojatuoli."
    },
    {
@@ -6213,7 +6212,7 @@
    "doctores"
   ],
   "explanation": [
-   "Perusajatus: doctor on lääkäri, varsinkin puhuttelussa, ja myös tohtori — ihminen, jolla on ylin tieteellinen oppiarvo.",
+   "Perusajatus: doctor on lääkäri, jota puhutellaan suomeksikin sanalla ”tohtori”, ja myös tohtori — ihminen, jolla on ylin tieteellinen oppiarvo.",
    "Nainen on la doctora. Tieteenala ilmaistaan prepositiolla en: doctor en Historia — historian tohtori.",
    "Puhuttelussa artikkelia ei ole: Buenos días, doctora. Kun jostakusta puhutaan, artikkeli tarvitaan: la doctora Ruiz."
   ],
@@ -7840,7 +7839,7 @@
    },
    {
     "es": "La actriz luce un collar de oro.",
-    "lv": "Näyttelijällä on yllään kultainen kaulakoru."
+    "lv": "Näyttelijällä on kaulassaan kultainen kaulakoru."
    }
   ],
   "comparison": [
@@ -7954,7 +7953,7 @@
      },
      "lv": {
       "purple": [
-       "on yllään"
+       "on kaulassaan"
       ]
      }
     }
@@ -8049,7 +8048,7 @@
   ],
   "explanation": [
    "Perusajatus: medir on mitata pituutta, leveyttä tai korkeutta.",
-   "Luvun kanssa se on olla jonkin pituinen: Mido un metro ochenta. — Olen sata kahdeksankymmentä senttiä pitkä.",
+   "Luvun kanssa se on olla jonkin pituinen: Mido un metro ochenta. — Olen satakahdeksankymmentä senttiä pitkä.",
    "Joissakin muodoissa e muuttuu muotoon i: mido, mides, mide, medimos, medís, miden; mennyt aika midió."
   ],
   "examples": [
@@ -8730,7 +8729,7 @@
   "level": "A2",
   "es": "remover",
   "type": "POLY",
-  "translation": "Hämmentää • Raivata pois",
+  "translation": "Sekoittaa • Raivata pois",
   "forms": [
    "remover",
    "remueve",
@@ -8738,14 +8737,14 @@
    "removieron"
   ],
   "explanation": [
-   "Perusajatus: remover on hämmentää keittoa, kahvia tai kastiketta.",
+   "Perusajatus: remover on sekoittaa lusikalla keittoa, kahvia tai kastiketta.",
    "Muodollisessa kielessä se on myös raivata pois jokin, mikä on tiellä: remover obstáculos — raivata esteet pois.",
    "Joissakin muodoissa o muuttuu muotoon ue: remuevo, remueves, remueve, removemos, removéis, remueven."
   ],
   "examples": [
    {
     "es": "Remueve el café con la cucharilla.",
-    "lv": "Hämmennä kahvia lusikalla."
+    "lv": "Sekoita kahvia lusikalla."
    },
    {
     "es": "Los obreros removieron las piedras del camino.",
@@ -8753,7 +8752,7 @@
    },
    {
     "es": "Remuevo la salsa para que no se pegue.",
-    "lv": "Hämmennän kastiketta, jottei se pala pohjaan."
+    "lv": "Sekoitan kastiketta, jottei se pala pohjaan."
    },
    {
     "es": "El nuevo alcalde quiere remover todos los obstáculos.",
@@ -8761,7 +8760,7 @@
    },
    {
     "es": "Hay que remover la sopa de vez en cuando.",
-    "lv": "Keittoa täytyy hämmentää silloin tällöin."
+    "lv": "Keittoa täytyy sekoittaa silloin tällöin."
    }
   ],
   "comparison": [
@@ -8782,7 +8781,7 @@
    }
   ],
   "tip": [
-   "Jos lauseessa on ruokaa tai lusikka, merkitys on hämmentää, jos este tai kiviä — raivata pois.",
+   "Jos lauseessa on ruokaa tai lusikka, merkitys on sekoittaa, jos este tai kiviä — raivata pois.",
    "Maasta tai muistoista puhuttaessa remover tarkoittaa ’möyhiä’ tai ’kaivella’: remover el pasado — kaivella menneitä."
   ],
   "important": [
@@ -8796,7 +8795,7 @@
       "remover"
      ],
      "purple": [
-      "hämmentää"
+      "sekoittaa"
      ]
     },
     {
@@ -8831,7 +8830,7 @@
      },
      "lv": {
       "purple": [
-       "Hämmennä"
+       "Sekoita"
       ]
      }
     },
@@ -8856,7 +8855,7 @@
      },
      "lv": {
       "purple": [
-       "Hämmennän"
+       "Sekoitan"
       ]
      }
     },
@@ -8881,7 +8880,7 @@
      },
      "lv": {
       "purple": [
-       "hämmentää"
+       "sekoittaa"
       ]
      }
     }
@@ -8928,7 +8927,7 @@
    "tip": [
     {
      "purple": [
-      "hämmentää",
+      "sekoittaa",
       "raivata pois"
      ]
     },

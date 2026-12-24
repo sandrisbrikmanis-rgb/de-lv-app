@@ -56,7 +56,7 @@
    }
   ],
   "tip": [
-   "Jos puhutaan maksamisesta, kyse on pikkurahasta, jos sanoista pelo, botón tai perro, merkitys on irrallinen tai auki.",
+   "Jos puhutaan maksamisesta, kyse on pikkurahasta, jos vieressä on pelo, botón tai perro, merkitys on irrallinen tai auki.",
    "Hiuksista puhuttaessa vastakohta on recogido: el pelo recogido — kiinni laitetut hiukset."
   ],
   "important": [
@@ -1409,7 +1409,7 @@
    },
    {
     "es": "No puedo ir por motivos personales.",
-    "lv": "En voi tulla henkilökohtaisista syistä."
+    "lv": "En voi mennä henkilökohtaisista syistä."
    },
    {
     "es": "Esta puerta es solo para el personal.",
@@ -1610,7 +1610,7 @@
    "placas"
   ],
   "explanation": [
-   "Perusajatus: placa on litteä metalli-, lasi- tai kivilaatta, jossa on usein tekstiä.",
+   "Perusajatus: placa on litteä laatta, joka on metallia, lasia tai kiveä ja jossa on usein tekstiä.",
    "Autossa la placa on rekisterikilpi, poliisilla se on virkamerkki, jonka hän näyttää.",
    "Sana on feminiini: la placa, las placas."
   ],
@@ -1887,7 +1887,7 @@
   ],
   "tip": [
    "Jos vieressä on aprobar, profesor tai oppiaine, kyse on kokeesta, jos médico tai ruumiinosa, kyse on tutkimuksesta.",
-   "Läpäistä koe on espanjaksi aprobar, reputtaa on suspender."
+   "Läpäistä koe on espanjaksi aprobar, saada hylätty on suspender."
   ],
   "important": [
    "Yksikössä aksenttimerkkiä ei ole: examen; monikossa se on: exámenes.",
@@ -2349,7 +2349,7 @@
    "Jos sanan regular jäljessä on artikkeli ja substantiivi, se on säätää: regular el volumen."
   ],
   "important": [
-   "Puhekielessä Regular ei ole kehu: se tarkoittaa, ettei jokin ole erityisen hyvää.",
+   "Regular ei ole puhekielessä kehu: se tarkoittaa, ettei jokin ole erityisen hyvää.",
    "Adverbi ’säännöllisesti’ on regularmente tai con regularidad: Hago deporte con regularidad."
   ],
   "sectionAccents": {
@@ -4173,7 +4173,7 @@
    },
    {
     "es": "No me gusta conducir de noche.",
-    "lv": "En pidä yöllä ajamisesta."
+    "lv": "En pidä ajamisesta yöllä."
    },
    {
     "es": "Los gritos no conducen a nada.",
@@ -5787,7 +5787,7 @@
    },
    {
     "es": "Tienes que presentar el trabajo el jueves.",
-    "lv": "Sinun täytyy jättää työ torstaina."
+    "lv": "Sinun täytyy palauttaa työ torstaina."
    },
    {
     "es": "Mi prima presenta un programa de radio.",
@@ -5876,7 +5876,7 @@
      },
      "lv": {
       "purple": [
-       "jättää"
+       "palauttaa"
       ]
      }
     },
@@ -6993,7 +6993,7 @@
    "Kaikkia merkityksiä yhdistää ajatus ”kaksi samanlaista”: kaksoset, kaksi kalvosinnappia, kaksi pohjelihasta."
   ],
   "important": [
-   "Tyttö on la gemela, ja sisarukset ovat hermanas gemelas.",
+   "Tyttö on la gemela, ja kaksossisaret ovat hermanas gemelas.",
    "Tavallinen paidan nappi on el botón, ei el gemelo."
   ],
   "sectionAccents": {
@@ -7914,7 +7914,7 @@
   ],
   "tip": [
    "Katso lauseen subjektia: ihminen — suunnitella, lintu tai lentokone — liitää.",
-   "Suomessa suunnitella ja liitää ovat aivan eri sanoja, mutta espanjassa molemmat ovat planear."
+   "Suomen kielessä suunnitella ja liitää ovat aivan eri sanoja, mutta espanjaksi molemmat ovat planear."
   ],
   "important": [
    "Jos lintu räpyttää siipiään, verbi on volar, ei planear.",
@@ -8320,7 +8320,7 @@
   "level": "B1",
   "es": "suspender",
   "type": "POLY",
-  "translation": "Keskeyttää, perua • Reputtaa • Ripustaa",
+  "translation": "Keskeyttää, perua • Saada hylätty • Ripustaa",
   "forms": [
    "suspender",
    "suspendido",
@@ -8328,7 +8328,7 @@
   ],
   "explanation": [
    "Perusajatus: suspender tarkoittaa ’keskeyttää’ tai ’perua’, esimerkiksi ottelu, kokous tai konsertti.",
-   "Koulussa suspender on reputtaa koe: suspender Matemáticas.",
+   "Koulussa suspender on saada hylätty kokeesta: suspender Matemáticas.",
    "Konkreettisesti se on ripustaa jotakin ilmaan, tavallisesti suspender del techo — ripustaa kattoon."
   ],
   "examples": [
@@ -8338,7 +8338,7 @@
    },
    {
     "es": "Mi hermano ha suspendido el examen de Física.",
-    "lv": "Veljeni on reputtanut fysiikan kokeen."
+    "lv": "Veljeni on saanut hylätyn fysiikan kokeesta."
    },
    {
     "es": "Suspendieron una gran lámpara del techo.",
@@ -8350,7 +8350,7 @@
    },
    {
     "es": "Si no estudias, vas a suspender.",
-    "lv": "Jos et opiskele, sinä reputat."
+    "lv": "Jos et opiskele, saat hylätyn."
    }
   ],
   "comparison": [
@@ -8371,12 +8371,12 @@
    }
   ],
   "tip": [
-   "Jos vieressä on examen tai oppiaine, merkitys on reputtaa, jos vieressä on tapahtuma, merkitys on keskeyttää tai perua.",
+   "Jos vieressä on examen tai oppiaine, merkitys on saada hylätty, jos vieressä on tapahtuma, merkitys on keskeyttää tai perua.",
    "Hylätty arvosana on un suspenso: He sacado un suspenso."
   ],
   "important": [
    "Kun kotona ripustetaan takki tai taulu, verbi on colgar; suspender kuulostaa tässä merkityksessä tekniseltä.",
-   "Verbi saa objektin samoin kuin suomen reputtaa: suspender un examen, ilman prepositiota."
+   "Suomeksi saadaan hylätty kokeesta, mutta espanjaksi sanotaan suspender un examen, ilman prepositiota."
   ],
   "sectionAccents": {
    "explanation": [
@@ -8395,7 +8395,7 @@
       "suspender Matemáticas"
      ],
      "purple": [
-      "reputtaa"
+      "saada hylätty"
      ]
     },
     {
@@ -8428,7 +8428,7 @@
      },
      "lv": {
       "purple": [
-       "reputtanut"
+       "saanut hylätyn"
       ]
      }
     },
@@ -8464,7 +8464,7 @@
      },
      "lv": {
       "purple": [
-       "reputat"
+       "saat hylätyn"
       ]
      }
     }
@@ -8515,7 +8515,7 @@
       "examen"
      ],
      "purple": [
-      "reputtaa",
+      "saada hylätty",
       "keskeyttää",
       "perua"
      ]
@@ -8539,7 +8539,7 @@
       "suspender un examen"
      ],
      "purple": [
-      "reputtaa"
+      "saadaan hylätty"
      ]
     }
    ]
@@ -8798,7 +8798,7 @@
   "examples": [
    {
     "es": "El móvil me distrae mucho.",
-    "lv": "Kännykkä vie huomioni pahasti."
+    "lv": "Puhelin vie huomioni pahasti."
    },
    {
     "es": "El payaso distrae a los niños en el hospital.",
@@ -9255,7 +9255,7 @@
   "examples": [
    {
     "es": "Este altavoz reproduce música del móvil.",
-    "lv": "Tämä kaiutin toistaa musiikkia kännykästä."
+    "lv": "Tämä kaiutin toistaa musiikkia puhelimesta."
    },
    {
     "es": "Está prohibido reproducir este libro.",
@@ -9288,7 +9288,7 @@
    {
     "word": "grabar",
     "meaning": "tallentaa; kaivertaa",
-    "example": "Grabé el concierto con el móvil. – Tallensin konsertin kännykällä."
+    "example": "Grabé el concierto con el móvil. – Tallensin konsertin puhelimella."
    }
   ],
   "tip": [
@@ -9980,7 +9980,7 @@
   ],
   "important": [
    "Oikein on expongo ja expuesto, ei ”expono” ja ”exponido”.",
-   "Altistaa itsensä vaaralle on exponerse a: Se expone a un peligro."
+   "Altistua vaaralle on exponerse a: Se expone a un peligro."
   ],
   "sectionAccents": {
    "explanation": [
@@ -10149,7 +10149,7 @@
       "Se expone a un peligro."
      ],
      "purple": [
-      "Altistaa"
+      "Altistua"
      ]
     }
    ]
@@ -10413,7 +10413,7 @@
    },
    {
     "es": "Diríjase a la ventanilla tres, por favor.",
-    "lv": "Olkaa hyvä ja kääntykää luukun kolme puoleen."
+    "lv": "Olkaa hyvä ja suunnatkaa luukulle kolme."
    },
    {
     "es": "Nos dirigimos al aeropuerto.",
@@ -10503,7 +10503,7 @@
      },
      "lv": {
       "purple": [
-       "kääntykää"
+       "suunnatkaa"
       ]
      }
     },
@@ -10887,14 +10887,14 @@
    },
    {
     "es": "Solo aprobaron diez alumnos.",
-    "lv": "Vain kymmenen oppilasta läpäisi."
+    "lv": "Vain kymmenen oppilasta pääsi läpi."
    }
   ],
   "comparison": [
    {
     "word": "suspender",
-    "meaning": "reputtaa; keskeyttää",
-    "example": "Ha suspendido Química. – Hän on reputtanut kemian."
+    "meaning": "saada hylätty; keskeyttää",
+    "example": "Ha suspendido Química. – Hän on saanut hylätyn kemiasta."
    },
    {
     "word": "probar",
@@ -10998,7 +10998,7 @@
      },
      "lv": {
       "purple": [
-       "läpäisi"
+       "pääsi läpi"
       ]
      }
     }
@@ -11012,7 +11012,7 @@
      },
      "meaning": {
       "purple": [
-       "reputtaa",
+       "saada hylätty",
        "keskeyttää"
       ]
      }

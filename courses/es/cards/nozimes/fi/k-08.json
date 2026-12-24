@@ -58,7 +58,7 @@
    "Sanassa piilevät uni- (yksi) ja forma (muoto): yksi muoto kaikille."
   ],
   "important": [
-   "Espanjan univormua tarkoittava sana on maskuliini: el uniforme, ei ”la uniforma”.",
+   "Merkityksessä univormu sana on maskuliini: el uniforme, ei ”la uniforma”.",
    "Kahdesta samanlaisesta asiasta sanotaan arkikielessä iguales, ei uniformes."
   ],
   "sectionAccents": {
@@ -217,7 +217,7 @@
       "el uniforme"
      ],
      "purple": [
-      "univormua"
+      "univormu"
      ]
     },
     {
@@ -285,7 +285,7 @@
   ],
   "tip": [
    "Jos vieressä on tren tai numero, ajattele raidetta. Jos vieressä on pública tai aérea, ajattele tietä.",
-   "Matkalipussa Vía tarkoittaa ”kautta”: a Roma vía Milán — Roomaan Milanon kautta."
+   "Vía tarkoittaa matkalipussa ”kautta”: a Roma vía Milán — Roomaan Milanon kautta."
   ],
   "important": [
    "Asemalaituri, jolla ihmiset seisovat, on el andén. La vía on paikka, jossa juna kulkee.",
@@ -475,7 +475,7 @@
   "examples": [
    {
     "es": "Hoy estamos a treinta grados.",
-    "lv": "Tänään on kolmekymmentä astetta lämmintä."
+    "lv": "Tänään on kolmekymmentä astetta."
    },
    {
     "es": "Tiene una quemadura de primer grado.",
@@ -967,7 +967,7 @@
    "Jos adjektiivi kehuu, käännä se sanalla erinomainen. Jos puhutaan kokouksista tai rahasta, se on ylimääräinen."
   ],
   "important": [
-   "Ihmisestä puhuttaessa Ordinario tarkoittaa ”karkea, mauton”, joten sen kanssa on oltava varovainen.",
+   "Ordinario tarkoittaa ihmisestä puhuttaessa ”karkea, mauton”, joten sen kanssa on oltava varovainen.",
    "Kirjoita extra- ja muista x, ei ”estraordinario”."
   ],
   "sectionAccents": {
@@ -1419,7 +1419,7 @@
    {
     "word": "cortar",
     "meaning": "leikata",
-    "example": "Corta el pan, por favor. – Leikkaa leipää, ole hyvä."
+    "example": "Corta el pan, por favor. – Ole hyvä ja leikkaa leipää."
    },
    {
     "word": "pinchar",
@@ -1888,7 +1888,7 @@
    "Kauppias on el comerciante, ja kauppakeskus on el centro comercial."
   ],
   "important": [
-   "Puhekielessä ”menen kauppaan” on voy a la tienda. Comercio kuulostaa virallisemmalta.",
+   "Arkipuheessa ”menen kauppaan” on voy a la tienda. Comercio kuulostaa virallisemmalta.",
    "Suurta ruokakauppaa kutsutaan sanalla el supermercado."
   ],
   "sectionAccents": {
@@ -4391,7 +4391,7 @@
   ],
   "important": [
    "Sana muistuttaa verbiä ”ignoroida”, joten mieleen tulee helposti vain ”jättää huomiotta”. Teksteissä ignorar on hyvin usein ”olla tietämättä”.",
-   "Puhekielessä ”en tiedä” on no sé. Ignoro kuulostaa viralliselta."
+   "Arkipuheessa ”en tiedä” on no sé. Ignoro kuulostaa viralliselta."
   ],
   "sectionAccents": {
    "explanation": [
@@ -4625,7 +4625,7 @@
    }
   ],
   "tip": [
-   "Jos vieressä on hacer ja me, te tai le, se on ilo: le hace ilusión. Hacerse ja monikko viittaavat turhiin toiveisiin.",
+   "Jos vieressä on hacer ja me, te tai le, se on ilo: le hace ilusión. Verbin hacerse ja monikon kanssa se tarkoittaa turhia toiveita.",
    "Jos jokin vain näyttää todelliselta, se on illuusio."
   ],
   "important": [
@@ -4772,11 +4772,11 @@
       "te",
       "le",
       "le hace ilusión",
-      "Hacerse"
+      "hacerse"
      ],
      "purple": [
       "ilo",
-      "toiveisiin"
+      "toiveita"
      ]
     },
     {
@@ -5100,7 +5100,7 @@
   ],
   "important": [
    "Kirjan tai elokuvan nimi on el título, ei el titular.",
-   "Talon tai koiran omistaja on el dueño. Sanaa Titular käytetään asiakirjoissa."
+   "Talon tai koiran omistaja on el dueño. Titular kuuluu asiakirjojen kieleen."
   ],
   "sectionAccents": {
    "explanation": [
@@ -6177,7 +6177,7 @@
   ],
   "explanation": [
    "Perusajatus: bote on pieni vene, mutta keittiössä se on purkki tai tölkki.",
-   "Astian sisältö kerrotaan prepositiolla de: un bote de mermelada — hillopurkki.",
+   "Astian sisältö kerrotaan prepositiolla de: un bote de mermelada — purkki hilloa.",
    "Pallosta tai ihmisestä puhuttaessa un bote on hyppy tai pomppu: dar un bote."
   ],
   "examples": [
@@ -6195,7 +6195,7 @@
    },
    {
     "es": "Este bote de miel está lleno.",
-    "lv": "Tämä purkki hunajaa on täynnä."
+    "lv": "Tämä hunajapurkki on täynnä."
    },
    {
     "es": "Los botes están en la orilla.",
@@ -6243,6 +6243,9 @@
      "blue": [
       "de",
       "un bote de mermelada"
+     ],
+     "purple": [
+      "purkki"
      ]
     },
     {
@@ -6300,7 +6303,7 @@
      },
      "lv": {
       "purple": [
-       "purkki"
+       "hunajapurkki"
       ]
      }
     },
@@ -7330,7 +7333,7 @@
   ],
   "tip": [
    "Tietokone ja sähköposti: tiedosto. Laatikko, jossa on kortteja: kortisto.",
-   "Sana Fichero on muodostettu sanasta ficha: paikka, jossa säilytetään kortteja."
+   "Fichero on muodostettu sanasta ficha: paikka, jossa säilytetään kortteja."
   ],
   "important": [
    "Tietokoneesta puhuttaessa sanotaan hyvin usein myös el archivo: se on sama asia kuin tiedosto.",
@@ -7752,7 +7755,7 @@
    },
    {
     "es": "Bebe algo caliente para la garganta.",
-    "lv": "Juo jotakin lämmintä kurkkuusi."
+    "lv": "Juo jotakin lämmintä, se tekee kurkulle hyvää."
    },
    {
     "es": "Hicimos una excursión a la garganta.",
@@ -7849,7 +7852,7 @@
      },
      "lv": {
       "purple": [
-       "kurkkuusi"
+       "kurkulle"
       ]
      }
     },
@@ -8220,7 +8223,7 @@
    {
     "word": "el canal",
     "meaning": "kanava",
-    "example": "Cambia de canal, por favor. – Vaihda kanavaa, ole hyvä."
+    "example": "Cambia de canal, por favor. – Ole hyvä ja vaihda kanavaa."
    },
    {
     "word": "la red",
@@ -10030,7 +10033,7 @@
    {
     "word": "la corriente",
     "meaning": "sähkövirta; virtaus",
-    "example": "Hoy no hay corriente. – Tänään ei tule sähkövirtaa."
+    "example": "Hoy no hay corriente. – Tänään ei tule sähköä."
    },
    {
     "word": "las agujetas",
@@ -10255,7 +10258,7 @@
   ],
   "tip": [
    "Kuningas tai prinsessa: päässä pidettävä kruunu. de flores: seppele. Hinta Skandinaviassa: rahana kruunu.",
-   "Isolla kirjaimella kirjoitettuna La Corona on kuninkuus valtiovaltana."
+   "La Corona on isolla kirjaimella kirjoitettuna kuninkuus valtiovaltana."
   ],
   "important": [
    "Puun latvus eli oksat ja lehdet ei ole la corona, vaan la copa del árbol.",
@@ -10483,7 +10486,7 @@
    "Liikennesäännöt ovat el código de circulación."
   ],
   "important": [
-   "Puhekielessä ruuhkista ja autoista sanotaan useammin el tráfico.",
+   "Arkipuheessa ruuhkista ja autoista sanotaan useammin el tráfico.",
    "Verenkierron koko nimi on la circulación sanguínea tai la circulación de la sangre."
   ],
   "sectionAccents": {
