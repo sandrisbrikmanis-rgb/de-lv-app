@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Што се случува токму сега",
+ "subtitle": "estoy cantando",
+ "intro": "На македонски „пеам“ може да значи и „токму сега“ и „воопшто“. На шпански има посебна форма за она што се случува во овој момент.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — токму сега пеам",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + формата на *-ndo* покажува дека дејството сега е во тек: започнало и сѐ уште не завршило."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "Што правиш? (сега)"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Пишувам писмо."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "Децата си играат во градината."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Зборови",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "сега"
+      ],
+      [
+       "ahora mismo",
+       "токму сега"
+      ],
+      [
+       "todavía",
+       "сѐ уште"
+      ],
+      [
+       "el bebé",
+       "бебе"
+      ],
+      [
+       "las gafas",
+       "очила"
+      ],
+      [
+       "la cena",
+       "вечера"
+      ],
+      [
+       "dormir",
+       "спие"
+      ],
+      [
+       "llorar",
+       "плаче"
+      ],
+      [
+       "llover",
+       "врне"
+      ],
+      [
+       "cocinar",
+       "готви"
+      ],
+      [
+       "buscar",
+       "бара"
+      ],
+      [
+       "esperar",
+       "чека"
+      ],
+      [
+       "mis",
+       "мои; свои"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Како се гради?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Земи го *estar* во сегашно време и додај го вториот збор: *-ar* → *-ando*, *-er* и *-ir* → *-iendo*. Вториот збор не се менува ни според лицето, ни според родот."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Кај некои глаголи се менува самогласката: e → i, o → u. Ако *-iendo* треба да дојде по самогласка, се пишува *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "спие"
+      ],
+      [
+       "decir → *diciendo*",
+       "вели"
+      ],
+      [
+       "venir → *viniendo*",
+       "доаѓа"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "следи"
+      ],
+      [
+       "leer → *leyendo*",
+       "чита"
+      ],
+      [
+       "oír → *oyendo*",
+       "слуша, чуе"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "Бебето спие."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Што читаш?"
+      ],
+      [
+       "Está lloviendo.",
+       "Врне."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ана сега не работи."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* стои пред *estar*. Зборовите *me, te, lo, se* стојат пред *estar* или се додаваат на крајот; тогаш се пишува знак за акцент: *Lo estoy buscando* или *Estoy buscándolo* — го барам."
+    }
+   ]
+  },
+  {
+   "title": "*canta* или *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Луис работи во училиште. (воопшто, тоа му е работата)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Луис работи. (токму сега)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "Елена пее многу добро. (воопшто)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Елена пее во кујната. (токму сега)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "И обичното сегашно време може да се употреби за овој момент: *¿Qué haces?* — Што правиш? Формата на *-ndo* го нагласува моментот."
+    }
+   ]
+  },
+  {
+   "title": "Сѐ уште прави нешто: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*seguir* го знаеш како „следи“. Заедно со *-ndo* значи „продолжува, сѐ уште прави нешто“. Исто така се употребува и *continuar*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "Детето сѐ уште плаче."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Сѐ уште живеам во Рига."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "Бебето сѐ уште спие."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Внимавај",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Седи“ и „стои“ на шпански не се кажуваат со формата на *-ndo*: *está sentado* — тој седи, *está de pie* — тој стои."
+    },
+    {
+     "t": "text",
+     "s": "Со *ser, estar, tener, querer* и *poder* она што е сега обично се кажува во обично сегашно време: *Ahora tengo tiempo.* — Сега имам време. Исто е и со *ir* и *venir*: *¿Adónde vas?* — Накаде одиш?"
+    },
+    {
+     "t": "text",
+     "s": "За планови во иднина оваа форма не се употребува, иако на англиски се прави така. „Утре работам“ е *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Преведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Дедото токму сега спие.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Ја готвиме вечерата. (токму сега)",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "Со кого зборуваш? (токму сега)",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "Марија чита книга. (токму сега)",
+       "María está leyendo un libro."
+      ],
+      [
+       "Ги барам моите очила. (токму сега)",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Сѐ уште врне. (со *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "Тие седат во градината.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Те чекам. (токму сега)",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Се препорачува по лекција 19"
+}

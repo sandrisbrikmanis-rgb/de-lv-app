@@ -1,0 +1,354 @@
+{
+ "id": "pageLikeGustar",
+ "title": "Ме боли, ме интересира",
+ "subtitle": "me duele, me interesa",
+ "intro": "Зборот *gustar* веќе го знаеш: *me gusta la sopa* — супата ми е вкусна. Токму така се употребуваат уште неколку чести зборови.",
+ "sections": [
+  {
+   "title": "Исто како *me gusta*",
+   "b": [
+    {
+     "t": "text",
+     "s": "На македонски велиме „ме боли главата“: боли главата, а болката ја чувствувам јас. На шпански е слично: *me duele la cabeza*. Глаголот се согласува со она што боли или интересира, а не со човекот."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me duele la cabeza.",
+       "Ме боли главата."
+      ],
+      [
+       "Me duelen los pies.",
+       "Ме болат стапалата."
+      ],
+      [
+       "¿Te interesa este libro?",
+       "Дали те интересира оваа книга?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Зборови",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doler (duele, duelen)",
+       "боли"
+      ],
+      [
+       "interesar",
+       "интересира"
+      ],
+      [
+       "encantar",
+       "многу се допаѓа"
+      ],
+      [
+       "importar",
+       "важно е, засега"
+      ],
+      [
+       "parecer (parece, parecen)",
+       "се чини, изгледа"
+      ],
+      [
+       "faltar",
+       "недостига"
+      ],
+      [
+       "quedar bien",
+       "добро стои, прилега"
+      ],
+      [
+       "quedar grande, pequeño",
+       "голем е, мал е (за облека)"
+      ],
+      [
+       "la barriga",
+       "стомак"
+      ],
+      [
+       "el deporte",
+       "спорт"
+      ],
+      [
+       "la música",
+       "музика"
+      ],
+      [
+       "la película",
+       "филм"
+      ],
+      [
+       "la idea",
+       "идеја"
+      ],
+      [
+       "el dinero",
+       "пари"
+      ],
+      [
+       "el vestido",
+       "фустан"
+      ],
+      [
+       "la camisa",
+       "кошула"
+      ],
+      [
+       "los pantalones",
+       "панталони"
+      ],
+      [
+       "los zapatos",
+       "чевли"
+      ],
+      [
+       "el vino",
+       "вино"
+      ],
+      [
+       "aburrido, aburrida",
+       "досаден, досадна"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Како се гради?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "кому?",
+      "еден предмет",
+      "повеќе предмети"
+     ],
+     "rows": [
+      [
+       "a mí",
+       "me",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ti",
+       "te",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a él / a ella",
+       "le",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a nosotros",
+       "nos",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a vosotros",
+       "os",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ellos / a ellas",
+       "les",
+       "duele",
+       "duelen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*me, te, le* … се потребни, а *a mí, a ti* … се додаваат само кога сакаме да нагласиме или да споредиме. Ако човекот се именува, пред него се става *a*, а *le* или *les* обично останува. *le* и *les* се употребуваат и учтиво: *¿Le duele la cabeza?* — Дали Ве боли главата?"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A Pablo le duele la pierna.",
+       "Пабло го боли ногата."
+      ],
+      [
+       "A los niños les encanta la música.",
+       "На децата многу им се допаѓа музиката."
+      ],
+      [
+       "A mí me interesa el deporte, pero a ella no.",
+       "Мене ме интересира спортот, а неа не."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* стои пред *me, te, le*: *No me duele nada.* — Ништо не ме боли."
+    }
+   ]
+  },
+  {
+   "title": "Интересира, се допаѓа, недостига, се чини",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me interesa*",
+       "ме интересира"
+      ],
+      [
+       "*me encanta*",
+       "многу ми се допаѓа"
+      ],
+      [
+       "*me importa*",
+       "ми е важно, ме засега"
+      ],
+      [
+       "*me parece*",
+       "ми се чини"
+      ],
+      [
+       "*me falta*",
+       "ми недостига"
+      ],
+      [
+       "*me da igual*",
+       "сеедно ми е"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me encanta cantar.",
+       "Многу ми се допаѓа да пеам."
+      ],
+      [
+       "Nos falta dinero.",
+       "Ни недостигаат пари."
+      ],
+      [
+       "La película me parece aburrida.",
+       "Филмот ми се чини досаден."
+      ],
+      [
+       "¿Vino o agua? — Me da igual.",
+       "Вино или вода? — Сеедно ми е."
+      ],
+      [
+       "Me parece que Ana está enferma.",
+       "Ми се чини дека Ана е болна."
+      ],
+      [
+       "No me importa el dinero.",
+       "Парите не ми се важни."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ако по овие глаголи следува основна форма, тие се во еднина: *me encanta cantar*. На *encantar* не му се додава *mucho*, бидејќи тој збор веќе значи „многу се допаѓа“."
+    }
+   ]
+  },
+  {
+   "title": "Добро стои, голем е, мал е",
+   "b": [
+    {
+     "t": "text",
+     "s": "За облека и чевли се вели *me queda, me quedan*. Придавката се согласува со предметот."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Este vestido te queda muy bien.",
+       "Овој фустан многу добро ти стои."
+      ],
+      [
+       "Los zapatos me quedan pequeños.",
+       "Чевлите ми се мали."
+      ],
+      [
+       "La camisa le queda grande.",
+       "Кошулата му е голема."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Внимавај",
+   "b": [
+    {
+     "t": "text",
+     "s": "На македонски велиме „ме интересира“ и „ме боли“, но „ми се допаѓа“. На шпански во сите овие случаи низата е иста: *me, te, le, nos, os, les*. Затоа „го интересира“ е *le interesa*, а не *lo interesa*."
+    },
+    {
+     "t": "text",
+     "s": "Со деловите од телото се употребува член: *me duele la cabeza*, а не *me duele mi cabeza*. Кого го боли, веќе покажува *me*."
+    },
+    {
+     "t": "text",
+     "s": "„И мене“ во вакви реченици е *a mí también*, а „ни мене“ — *a mí tampoco*."
+    }
+   ]
+  },
+  {
+   "title": "Преведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ме боли стомакот.",
+       "Me duele la barriga."
+      ],
+      [
+       "Дали те болат рацете? (шаките)",
+       "¿Te duelen las manos?"
+      ],
+      [
+       "Дедото го боли грбот.",
+       "Al abuelo le duele la espalda."
+      ],
+      [
+       "Нѐ интересира овој град.",
+       "Nos interesa esta ciudad."
+      ],
+      [
+       "На Марија многу ѝ се допаѓаат цвеќињата. (со *encantar*)",
+       "A María le encantan las flores."
+      ],
+      [
+       "Тоа ми се чини добра идеја.",
+       "Me parece una buena idea."
+      ],
+      [
+       "Ми недостигаат две книги.",
+       "Me faltan dos libros."
+      ],
+      [
+       "Панталоните ми се големи. (со *quedar*)",
+       "Los pantalones me quedan grandes."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Се препорачува по лекција 19"
+}

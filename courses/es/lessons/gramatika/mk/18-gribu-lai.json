@@ -1,0 +1,471 @@
+{
+ "id": "pageWish",
+ "title": "Сакам ти да…",
+ "subtitle": "quiero que vengas",
+ "intro": "Ако сакам нешто да направи друг човек, на шпански вториот глагол ја менува формата. Таа форма се вика *subjuntivo*; ние ја нарекуваме конјунктив.",
+ "sections": [
+  {
+   "title": "Краток преглед",
+   "b": [
+    {
+     "t": "text",
+     "s": "Сакам јас да правам нешто — основна форма. Сакам друг да прави нешто — *que* + конјунктив. На македонски и во двата случаја стои „да“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero cantar.",
+       "Сакам да пеам."
+      ],
+      [
+       "Quiero que cantes.",
+       "Сакам да пееш."
+      ],
+      [
+       "Espero que estés bien.",
+       "Се надевам дека си добро."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Дел од формите веќе ги знаеш од учтивата заповед во лекција 7: *¡cante!*, *¡abra!*, *¡venga!*. И во изразите *¡Que estés sano!* и *¡No hables en voz baja!* е оваа форма."
+    }
+   ]
+  },
+  {
+   "title": "Зборови",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "esperar",
+       "се надева (и: чека)"
+      ],
+      [
+       "necesitar",
+       "му треба"
+      ],
+      [
+       "aconsejar",
+       "советува"
+      ],
+      [
+       "pedir",
+       "моли"
+      ],
+      [
+       "pido, pide",
+       "јас молам, тој моли"
+      ],
+      [
+       "importante",
+       "важно, важен"
+      ],
+      [
+       "es importante que",
+       "важно е да"
+      ],
+      [
+       "mejor",
+       "подобро, подобар"
+      ],
+      [
+       "es mejor que",
+       "подобро е да"
+      ],
+      [
+       "la verdad",
+       "вистина"
+      ],
+      [
+       "el tiempo",
+       "време"
+      ],
+      [
+       "mañana",
+       "утре"
+      ],
+      [
+       "temprano",
+       "рано"
+      ],
+      [
+       "ir al médico",
+       "оди на лекар"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Правилни форми",
+   "b": [
+    {
+     "t": "text",
+     "s": "Наставките како да си ги менуваат местата: глаголите на *-ar* имаат *e*, а глаголите на *-er* и *-ir* имаат *a*. Формите за *yo* и *él / ella* се исти."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "tú",
+       "cantes",
+       "comas",
+       "vivas"
+      ],
+      [
+       "él / ella",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "nosotros",
+       "cantemos",
+       "comamos",
+       "vivamos"
+      ],
+      [
+       "vosotros",
+       "cantéis",
+       "comáis",
+       "viváis"
+      ],
+      [
+       "ellos / ellas",
+       "canten",
+       "coman",
+       "vivan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quiere que los niños coman la sopa.",
+       "Мајката сака децата да ја јадат супата."
+      ],
+      [
+       "El profesor quiere que hablemos en voz alta.",
+       "Учителот сака да зборуваме гласно."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Понекогаш се менува буква за гласот да остане ист: *llegar* → *llegue*, *buscar* → *busque*, *coger* → *coja*."
+    }
+   ]
+  },
+  {
+   "title": "Неправилни форми",
+   "b": [
+    {
+     "t": "text",
+     "s": "Често помага формата за *yo* во сегашно време. Отфрли го *-o* и додај *-a, -as, -a* …: *tengo* → *tenga*, *hago* → *haga*, *vengo* → *venga*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*tener*",
+      "*hacer*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "tú",
+       "tengas",
+       "hagas",
+       "vengas"
+      ],
+      [
+       "él / ella",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "tengamos",
+       "hagamos",
+       "vengamos"
+      ],
+      [
+       "vosotros",
+       "tengáis",
+       "hagáis",
+       "vengáis"
+      ],
+      [
+       "ellos / ellas",
+       "tengan",
+       "hagan",
+       "vengan"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decir → *diga*",
+       "вели, кажува"
+      ],
+      [
+       "salir → *salga*",
+       "излегува"
+      ],
+      [
+       "poner → *ponga*",
+       "става"
+      ],
+      [
+       "ver → *vea*",
+       "гледа"
+      ],
+      [
+       "saber → *sepa*",
+       "знае, умее",
+       "треба да се научи, не го следи ова правило"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Формите на *ser* и *ir* треба да се научат. Кај формите на *estar* внимавај на знакот за акцент: *esté*, но *estemos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*estar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "tú",
+       "seas",
+       "vayas",
+       "estés"
+      ],
+      [
+       "él / ella",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "seamos",
+       "vayamos",
+       "estemos"
+      ],
+      [
+       "vosotros",
+       "seáis",
+       "vayáis",
+       "estéis"
+      ],
+      [
+       "ellos / ellas",
+       "sean",
+       "vayan",
+       "estén"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Кај глаголите на *-ar* и *-er* со *ie* и *ue* промената е иста како во сегашно време: *cerrar* → *cierre*, но *cerremos*; *poder* → *pueda*, но *podamos*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito que vengas mañana.",
+       "Ми треба да дојдеш утре."
+      ],
+      [
+       "Quiero que seas feliz.",
+       "Сакам да бидеш среќен."
+      ],
+      [
+       "La abuela quiere que Pablo vaya a la escuela.",
+       "Бабата сака Пабло да оди на училиште."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "По кои зборови се употребува?",
+   "b": [
+    {
+     "t": "text",
+     "s": "По зборови со кои се изразува желба, молба, совет или надеж, ако другото дејство го врши друг човек."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*querer que*",
+       "сака (некој) да"
+      ],
+      [
+       "*necesitar que*",
+       "му треба (некој) да"
+      ],
+      [
+       "*pedir que*",
+       "моли (некого) да"
+      ],
+      [
+       "*aconsejar que*",
+       "советува (некого) да"
+      ],
+      [
+       "*esperar que*",
+       "се надева дека"
+      ],
+      [
+       "*es importante que*",
+       "важно е да"
+      ],
+      [
+       "*es mejor que*",
+       "подобро е да"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te pido que me ayudes.",
+       "Те молам да ми помогнеш."
+      ],
+      [
+       "Te aconsejo que hables con el profesor.",
+       "Те советувам да зборуваш со учителот."
+      ],
+      [
+       "Espero que Ana tenga tiempo.",
+       "Се надевам дека Ана ќе има време."
+      ],
+      [
+       "Es importante que estudies.",
+       "Важно е да учиш."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ако двете дејства ги врши истиот човек, по *querer*, *necesitar* и *esperar* обично се употребува основна форма: *Espero avanzar.* — Се надевам дека ќе напредувам."
+    }
+   ]
+  },
+  {
+   "title": "Внимавај",
+   "b": [
+    {
+     "t": "text",
+     "s": "По *quiero* не се вели *para que*: тоа значи „за да“. „Сакам да дојдеш“ правилно е *Quiero que vengas.*"
+    },
+    {
+     "t": "text",
+     "s": "По *sé que* (знам дека) и *veo que* (гледам дека) се употребува обично сегашно време: *Sé que vienes.* — Знам дека доаѓаш."
+    },
+    {
+     "t": "text",
+     "s": "По *decir* се можни и двете форми, а значењето се менува, како меѓу македонските „дека“ и „да“:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá dice que Luis viene.",
+       "Мама вели дека Луис доаѓа."
+      ],
+      [
+       "Mamá dice que Luis venga.",
+       "Мама вели Луис да дојде."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Преведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Сакам да напишеш писмо.",
+       "Quiero que escribas una carta."
+      ],
+      [
+       "Не сакам да излегуваш.",
+       "No quiero que salgas."
+      ],
+      [
+       "Се надевам дека дедото е здрав.",
+       "Espero que el abuelo esté sano."
+      ],
+      [
+       "Ми треба да го направиш тоа денес.",
+       "Necesito que lo hagas hoy."
+      ],
+      [
+       "Те советувам да одиш на лекар. (со *que*)",
+       "Te aconsejo que vayas al médico."
+      ],
+      [
+       "Подобро е децата да останат дома.",
+       "Es mejor que los niños se queden en casa."
+      ],
+      [
+       "Марија сака да дојдеме рано.",
+       "María quiere que vengamos temprano."
+      ],
+      [
+       "Сакам да ја кажам вистината.",
+       "Quiero decir la verdad."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Се препорачува по лекција 21"
+}

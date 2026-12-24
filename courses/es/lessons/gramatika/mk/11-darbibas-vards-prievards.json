@@ -1,0 +1,442 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Глагол со предлог",
+ "subtitle": "pensar en, soñar con, hablar de",
+ "intro": "Многу глаголи имаат свој предлог. Тој често не се совпаѓа со македонскиот, затоа учи ги двата збора заедно.",
+ "sections": [
+  {
+   "title": "Секој глагол со свој предлог",
+   "b": [
+    {
+     "t": "text",
+     "s": "На македонски велиме „мислам на“, „сонувам за“ и „зборувам за“. На шпански секој од овие глаголи има друг предлог:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso en ti.",
+       "Мислам на тебе."
+      ],
+      [
+       "Sueño con una casa grande.",
+       "Сонувам за голема куќа."
+      ],
+      [
+       "Hablamos de la escuela.",
+       "Зборуваме за училиштето."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "По предлогот може да стои именка, *mí, ti, él* … или глагол во основната форма. Во прашање предлогот стои на самиот почеток: *¿De qué habláis?* — За што зборувате?"
+    }
+   ]
+  },
+  {
+   "title": "Зборови",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la fiesta",
+       "празник, забава"
+      ],
+      [
+       "el fútbol",
+       "фудбал"
+      ],
+      [
+       "el tiempo",
+       "време"
+      ],
+      [
+       "la familia",
+       "семејство"
+      ],
+      [
+       "el juego",
+       "игра"
+      ],
+      [
+       "el viaje",
+       "патување"
+      ],
+      [
+       "el mar",
+       "море"
+      ],
+      [
+       "la música",
+       "музика"
+      ],
+      [
+       "llorar",
+       "плаче"
+      ],
+      [
+       "siempre",
+       "секогаш"
+      ],
+      [
+       "mi, mis",
+       "мој, моја; мои"
+      ],
+      [
+       "su",
+       "негов, нејзин, нивен"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Со *a*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ayudar a*",
+       "помага (некому; да направи нешто)"
+      ],
+      [
+       "*empezar a*",
+       "почнува (да прави нешто)",
+       "*empiezo, empieza*"
+      ],
+      [
+       "*aprender a*",
+       "научува (да прави нешто)"
+      ],
+      [
+       "*jugar a*",
+       "игра (некоја игра)",
+       "*juego, juega*"
+      ],
+      [
+       "*invitar a*",
+       "кани на"
+      ],
+      [
+       "*parecerse a*",
+       "личи на",
+       "*me parezco, se parece*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a leer.",
+       "Момчето почнува да чита."
+      ],
+      [
+       "Los niños juegan al fútbol.",
+       "Децата играат фудбал."
+      ],
+      [
+       "Invito a mis amigos a la fiesta.",
+       "Ги канам моите пријатели на забавата."
+      ],
+      [
+       "Ana se parece a su madre.",
+       "Ана личи на мајка си."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Со *de*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hablar de*",
+       "зборува за"
+      ],
+      [
+       "*acordarse de*",
+       "се сеќава на",
+       "*me acuerdo, se acuerda*"
+      ],
+      [
+       "*olvidarse de*",
+       "заборава"
+      ],
+      [
+       "*depender de*",
+       "зависи од"
+      ],
+      [
+       "*reírse de*",
+       "се смее на",
+       "*me río, se ríe*"
+      ],
+      [
+       "*enamorarse de*",
+       "се вљубува во"
+      ],
+      [
+       "*dejar de*",
+       "престанува (да прави нешто)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me acuerdo de la canción.",
+       "Не се сеќавам на песната."
+      ],
+      [
+       "Depende del tiempo.",
+       "Зависи од времето."
+      ],
+      [
+       "Luis se ríe del gato.",
+       "Луис ѝ се смее на мачката."
+      ],
+      [
+       "La niña deja de llorar.",
+       "Девојчето престанува да плаче."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Со *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*pensar en*",
+       "мисли на",
+       "*pienso, piensa*"
+      ],
+      [
+       "*creer en*",
+       "верува во"
+      ],
+      [
+       "*confiar en*",
+       "има доверба во",
+       "*confío, confía*"
+      ],
+      [
+       "*participar en*",
+       "учествува во"
+      ],
+      [
+       "*fijarse en*",
+       "обрнува внимание на"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso mucho en mi familia.",
+       "Многу мислам на моето семејство."
+      ],
+      [
+       "Confío en ti.",
+       "Имам доверба во тебе."
+      ],
+      [
+       "Los alumnos participan en el juego.",
+       "Учениците учествуваат во играта."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Со *con*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*soñar con*",
+       "сонува за, сонува",
+       "*sueño, sueña*"
+      ],
+      [
+       "*casarse con*",
+       "се жени со, се мажи за"
+      ],
+      [
+       "*encontrarse con*",
+       "се среќава со",
+       "*me encuentro, se encuentra*"
+      ],
+      [
+       "*contar con*",
+       "смета на",
+       "*cuento, cuenta*"
+      ],
+      [
+       "*enfadarse con*",
+       "се лути на"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sueño con vivir junto al mar.",
+       "Сонувам да живеам до морето."
+      ],
+      [
+       "Elena se casa con Pablo.",
+       "Елена се мажи за Пабло."
+      ],
+      [
+       "Siempre cuento contigo.",
+       "Секогаш сметам на тебе."
+      ],
+      [
+       "La madre se enfada con el perro.",
+       "Мајката се лути на кучето."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Со *por*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*preocuparse por*",
+       "се секира за"
+      ],
+      [
+       "*preguntar por*",
+       "прашува за"
+      ],
+      [
+       "*interesarse por*",
+       "се интересира за"
+      ],
+      [
+       "*dar las gracias por*",
+       "се заблагодарува за"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La abuela se preocupa por nosotros.",
+       "Бабата се секира за нас."
+      ],
+      [
+       "Un hombre pregunta por ti.",
+       "Некој маж прашува за тебе."
+      ],
+      [
+       "María se interesa por la música.",
+       "Марија се интересира за музика."
+      ],
+      [
+       "Te doy las gracias por la carta.",
+       "Ти се заблагодарувам за писмото."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Внимавај",
+   "b": [
+    {
+     "t": "text",
+     "s": "Предлогот може да го смени значењето на глаголот:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "contar — *contar con*",
+       "брои, раскажува — смета на"
+      ],
+      [
+       "dejar — *dejar de*",
+       "остава — престанува"
+      ],
+      [
+       "preguntar a — *preguntar por*",
+       "прашува некого — прашува за некого"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Понекогаш на шпански има предлог, а на македонски нема: *jugar al fútbol* — игра фудбал. А *mirar* е без предлог, како и „гледа“: *mirar el árbol* — го гледа дрвото."
+    },
+    {
+     "t": "text",
+     "s": "*acordarse de* и *recordar* значат „се сеќава“, но по *recordar* нема предлог: *Recuerdo la canción.* — Се сеќавам на песната."
+    }
+   ]
+  },
+  {
+   "title": "Преведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "За што сонуваш?",
+       "¿Con qué sueñas?"
+      ],
+      [
+       "Мислиме на патувањето.",
+       "Pensamos en el viaje."
+      ],
+      [
+       "Момчето личи на татко си.",
+       "El niño se parece a su padre."
+      ],
+      [
+       "Почнуваме да работиме.",
+       "Empezamos a trabajar."
+      ],
+      [
+       "Се сеќаваш ли на мене? (со *acordarse*)",
+       "¿Te acuerdas de mí?"
+      ],
+      [
+       "Тие зборуваат за книгата.",
+       "Hablan del libro."
+      ],
+      [
+       "Учителката се секира за учениците.",
+       "La profesora se preocupa por los alumnos."
+      ],
+      [
+       "Ана се мажи за Луис.",
+       "Ana se casa con Luis."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Се препорачува по лекција 21"
+}

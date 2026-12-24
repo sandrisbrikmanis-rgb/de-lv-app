@@ -1,0 +1,343 @@
+{
+ "id": "pageWhenSoThat",
+ "title": "Кога, за да, пред да",
+ "subtitle": "cuando, para que, antes de que",
+ "intro": "Конјунктивот се употребува и по „кога“, ако станува збор за иднина, и по „за да“ и „пред да“, ако другото дејство го врши некој друг.",
+ "sections": [
+  {
+   "title": "Краток преглед",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cuando*",
+       "кога",
+       "конјунктив, ако тоа допрва ќе се случи"
+      ],
+      [
+       "*para que*",
+       "за да",
+       "конјунктив"
+      ],
+      [
+       "*antes de que*",
+       "пред да",
+       "конјунктив"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando llegues a casa, llámame.",
+       "Кога ќе пристигнеш дома, јави ми се."
+      ],
+      [
+       "Hablo despacio para que me entiendas.",
+       "Зборувам бавно за да ме разбереш."
+      ],
+      [
+       "Vamos a casa antes de que llueva.",
+       "Ајде дома пред да заврне."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Зборови",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cuando",
+       "кога"
+      ],
+      [
+       "para que",
+       "за да"
+      ],
+      [
+       "antes de",
+       "пред"
+      ],
+      [
+       "hasta que",
+       "додека (не), сѐ до"
+      ],
+      [
+       "en cuanto",
+       "штом"
+      ],
+      [
+       "el tiempo",
+       "време"
+      ],
+      [
+       "llámame",
+       "јави ми се"
+      ],
+      [
+       "entender",
+       "разбира"
+      ],
+      [
+       "llover",
+       "врне"
+      ],
+      [
+       "lavarse",
+       "се мие"
+      ],
+      [
+       "esperar",
+       "чека"
+      ],
+      [
+       "encender la lámpara",
+       "вклучува ламба"
+      ],
+      [
+       "mañana",
+       "утре"
+      ],
+      [
+       "empezar",
+       "почнува"
+      ],
+      [
+       "terminar",
+       "завршува"
+      ],
+      [
+       "vámonos",
+       "ајде да си одиме"
+      ],
+      [
+       "escríbeme",
+       "пиши ми"
+      ],
+      [
+       "la música",
+       "музика"
+      ],
+      [
+       "ir a dormir",
+       "оди на спиење"
+      ],
+      [
+       "oír → oiga",
+       "чуе, слуша"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Форми што ќе ти требаат",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*llegar*",
+      "*volver*",
+      "*poder*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "tú",
+       "llegues",
+       "vuelvas",
+       "puedas"
+      ],
+      [
+       "él / ella",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "nosotros",
+       "lleguemos",
+       "volvamos",
+       "podamos"
+      ],
+      [
+       "vosotros",
+       "lleguéis",
+       "volváis",
+       "podáis"
+      ],
+      [
+       "ellos / ellas",
+       "lleguen",
+       "vuelvan",
+       "puedan"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Другите форми се на страницата „Сакам ти да…“."
+    }
+   ]
+  },
+  {
+   "title": "*cuando* — кога",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ако нешто се случува обично или секој пат, по *cuando* се употребува обично сегашно време. Ако допрва ќе се случи, се употребува конјунктив. На македонски тогаш велиме „кога ќе“: „кога ќе дојдам“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando tengo tiempo, leo.",
+       "Кога имам време, читам."
+      ],
+      [
+       "Cuando tenga tiempo, te ayudo.",
+       "Кога ќе имам време, ќе ти помогнам."
+      ],
+      [
+       "Cuando vuelva Pablo, comemos.",
+       "Кога ќе се врати Пабло, ќе јадеме."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Исто се употребуваат *en cuanto* (штом) и *hasta que* (додека не). Македонското „не“ од „додека не се вратам“ на шпански тука не е потребно."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En cuanto llegue Ana, empezamos.",
+       "Штом дојде Ана, ќе почнеме."
+      ],
+      [
+       "Espera aquí hasta que vuelva.",
+       "Чекај тука додека не се вратам."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Во прашање *¿cuándo?* е со знак за акцент и по него оваа форма не се употребува: *¿Cuándo vienes?* — Кога ќе дојдеш?"
+    }
+   ]
+  },
+  {
+   "title": "*para que* — за да",
+   "b": [
+    {
+     "t": "text",
+     "s": "Еден човек прави нешто за да може друг да направи нешто друго. Ако двете дејства ги врши истиот човек, доволно е *para* + основна форма. На македонски и во двата случаја велиме „за да“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Enciendo la lámpara para que puedas leer.",
+       "Ја вклучувам ламбата за да можеш да читаш."
+      ],
+      [
+       "Enciendo la lámpara para leer.",
+       "Ја вклучувам ламбата за да читам."
+      ],
+      [
+       "Abro la puerta para que salga el gato.",
+       "Ја отворам вратата за да излезе мачката."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*antes de que* — пред да",
+   "b": [
+    {
+     "t": "text",
+     "s": "И тука: друг вршител — *antes de que* + конјунктив, ист вршител — *antes de* + основна форма."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cierra la ventana antes de que entre el gato.",
+       "Затвори го прозорецот пред да влезе мачката."
+      ],
+      [
+       "Limpiamos la cocina antes de que vuelva mamá.",
+       "Ќе ја исчистиме кујната пред да се врати мама."
+      ],
+      [
+       "Me lavo las manos antes de comer.",
+       "Ги мијам рацете пред јадење."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Внимавај",
+   "b": [
+    {
+     "t": "text",
+     "s": "*cuando* и *si* се разликуваат: по *si* (ако) останува обичното сегашно време. *Si tengo tiempo, te ayudo.* — Ако имам време, ќе ти помогнам. *Cuando tenga tiempo, te ayudo.* — Кога ќе имам време, ќе ти помогнам."
+    }
+   ]
+  },
+  {
+   "title": "Преведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Кога ќе бидеш дома, пиши ми.",
+       "Cuando estés en casa, escríbeme."
+      ],
+      [
+       "Кога сум дома, слушам музика.",
+       "Cuando estoy en casa, escucho música."
+      ],
+      [
+       "Ти ја давам оваа книга за да учиш.",
+       "Te doy este libro para que estudies."
+      ],
+      [
+       "Ајде да си одиме пред да дојде учителот.",
+       "Vámonos antes de que llegue el profesor."
+      ],
+      [
+       "Штом завршам, ќе ти се јавам. (во вториот дел сегашно време)",
+       "En cuanto termine, te llamo."
+      ],
+      [
+       "Бабата зборува гласно за да ја чуе дедото.",
+       "La abuela habla en voz alta para que el abuelo la oiga."
+      ],
+      [
+       "Ја затворам вратата пред да одам на спиење.",
+       "Cierro la puerta antes de ir a dormir."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Се препорачува по страницата „Сакам ти да…“"
+}
