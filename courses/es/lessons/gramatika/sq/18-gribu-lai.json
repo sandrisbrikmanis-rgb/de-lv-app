@@ -1,0 +1,471 @@
+{
+ "id": "pageWish",
+ "title": "Dua që ti të…",
+ "subtitle": "quiero que vengas",
+ "intro": "Kur dua që diçka ta bëjë një njeri tjetër, në spanjisht folja e dytë e ndryshon trajtën. Kjo trajtë quhet *subjuntivo*; ne e quajmë lidhore, sepse i ngjan lidhores së shqipes (“të këndosh”).",
+ "sections": [
+  {
+   "title": "Përmbledhje e shkurtër",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dua ta bëj vetë — trajta bazë. Dua ta bëjë dikush tjetër — *que* + lidhorja. Në shqip lidhorja përdoret në të dyja rastet."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero cantar.",
+       "Dua të këndoj."
+      ],
+      [
+       "Quiero que cantes.",
+       "Dua që ti të këndosh."
+      ],
+      [
+       "Espero que estés bien.",
+       "Shpresoj të jesh mirë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Një pjesë të trajtave i njeh tashmë nga urdhërorja e mirësjelljes në mësimin 7: *¡cante!*, *¡abra!*, *¡venga!*. Edhe në shprehjet *¡Que estés sano!* dhe *¡No hables en voz baja!* është kjo trajtë."
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "esperar",
+       "shpresoj (edhe: pres)"
+      ],
+      [
+       "necesitar",
+       "kam nevojë"
+      ],
+      [
+       "aconsejar",
+       "këshilloj"
+      ],
+      [
+       "pedir",
+       "kërkoj, lus"
+      ],
+      [
+       "pido, pide",
+       "unë kërkoj, ai kërkon"
+      ],
+      [
+       "importante",
+       "e rëndësishme, i rëndësishëm"
+      ],
+      [
+       "es importante que",
+       "është e rëndësishme që"
+      ],
+      [
+       "mejor",
+       "më mirë, më i mirë"
+      ],
+      [
+       "es mejor que",
+       "është më mirë që"
+      ],
+      [
+       "la verdad",
+       "e vërteta"
+      ],
+      [
+       "el tiempo",
+       "kohë"
+      ],
+      [
+       "mañana",
+       "nesër"
+      ],
+      [
+       "temprano",
+       "herët"
+      ],
+      [
+       "ir al médico",
+       "shkoj te mjeku"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Trajtat e rregullta",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mbaresat sikur i ndërrojnë vendet: foljet me *-ar* kanë *e*, kurse foljet me *-er* dhe *-ir* kanë *a*. Trajtat *yo* dhe *él / ella* janë të njëjta."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "tú",
+       "cantes",
+       "comas",
+       "vivas"
+      ],
+      [
+       "él / ella",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "nosotros",
+       "cantemos",
+       "comamos",
+       "vivamos"
+      ],
+      [
+       "vosotros",
+       "cantéis",
+       "comáis",
+       "viváis"
+      ],
+      [
+       "ellos / ellas",
+       "canten",
+       "coman",
+       "vivan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quiere que los niños coman la sopa.",
+       "Nëna do që fëmijët ta hanë supën."
+      ],
+      [
+       "El profesor quiere que hablemos en voz alta.",
+       "Mësuesi do që ne të flasim me zë të lartë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ndonjëherë ndryshon shkronja, që tingulli të mbetet i njëjtë: *llegar* → *llegue*, *buscar* → *busque*, *coger* → *coja*."
+    }
+   ]
+  },
+  {
+   "title": "Trajtat e parregullta",
+   "b": [
+    {
+     "t": "text",
+     "s": "Shpesh ndihmon trajta *yo* e kohës së tashme. Hiq *-o* dhe shto *-a, -as, -a* …: *tengo* → *tenga*, *hago* → *haga*, *vengo* → *venga*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*tener*",
+      "*hacer*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "tú",
+       "tengas",
+       "hagas",
+       "vengas"
+      ],
+      [
+       "él / ella",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "tengamos",
+       "hagamos",
+       "vengamos"
+      ],
+      [
+       "vosotros",
+       "tengáis",
+       "hagáis",
+       "vengáis"
+      ],
+      [
+       "ellos / ellas",
+       "tengan",
+       "hagan",
+       "vengan"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decir → *diga*",
+       "them"
+      ],
+      [
+       "salir → *salga*",
+       "dal"
+      ],
+      [
+       "poner → *ponga*",
+       "vendos"
+      ],
+      [
+       "ver → *vea*",
+       "shoh"
+      ],
+      [
+       "saber → *sepa*",
+       "di",
+       "duhet mësuar përmendsh, nuk e ndjek këtë rregull"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Trajtat e *ser* dhe *ir* duhen mësuar përmendsh. Te trajtat e *estar* ki kujdes me shenjën e theksit: *esté*, por *estemos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*estar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "tú",
+       "seas",
+       "vayas",
+       "estés"
+      ],
+      [
+       "él / ella",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "seamos",
+       "vayamos",
+       "estemos"
+      ],
+      [
+       "vosotros",
+       "seáis",
+       "vayáis",
+       "estéis"
+      ],
+      [
+       "ellos / ellas",
+       "sean",
+       "vayan",
+       "estén"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Te foljet me *-ar* dhe *-er* që ndryshojnë në *ie* dhe *ue*, gjithçka është si në kohën e tashme: *cerrar* → *cierre*, por *cerremos*; *poder* → *pueda*, por *podamos*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito que vengas mañana.",
+       "Kam nevojë që ti të vish nesër."
+      ],
+      [
+       "Quiero que seas feliz.",
+       "Dua që ti të jesh i lumtur."
+      ],
+      [
+       "La abuela quiere que Pablo vaya a la escuela.",
+       "Gjyshja do që Pablo të shkojë në shkollë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas cilave fjalë përdoret?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pas fjalëve me të cilat duam, kërkojmë, këshillojmë ose shpresojmë diçka, kur veprimin e dytë e bën një njeri tjetër."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*querer que*",
+       "dua që"
+      ],
+      [
+       "*necesitar que*",
+       "kam nevojë që"
+      ],
+      [
+       "*pedir que*",
+       "kërkoj që"
+      ],
+      [
+       "*aconsejar que*",
+       "këshilloj që"
+      ],
+      [
+       "*esperar que*",
+       "shpresoj që"
+      ],
+      [
+       "*es importante que*",
+       "është e rëndësishme që"
+      ],
+      [
+       "*es mejor que*",
+       "është më mirë që"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te pido que me ayudes.",
+       "Të lutem të më ndihmosh."
+      ],
+      [
+       "Te aconsejo que hables con el profesor.",
+       "Të këshilloj të flasësh me mësuesin."
+      ],
+      [
+       "Espero que Ana tenga tiempo.",
+       "Shpresoj që Ana të ketë kohë."
+      ],
+      [
+       "Es importante que estudies.",
+       "Është e rëndësishme që ti të mësosh."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nëse të dyja veprimet i bën i njëjti njeri, pas *querer*, *necesitar* dhe *esperar* zakonisht përdoret trajta bazë: *Espero avanzar.* — Shpresoj të përparoj."
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "Fjala shqipe “që” mund të jetë *que* ose *para que*, por pas *quiero* nuk thuhet *para que*. E saktë është *Quiero que vengas.*"
+    },
+    {
+     "t": "text",
+     "s": "Pas *sé que* (e di që) dhe *veo que* (shoh që) përdoret e tashmja e zakonshme: *Sé que vienes.* — E di që vjen."
+    },
+    {
+     "t": "text",
+     "s": "Pas *decir* janë të mundshme të dyja, dhe kuptimi ndryshon:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá dice que Luis viene.",
+       "Mami thotë se Luisi vjen."
+      ],
+      [
+       "Mamá dice que Luis venga.",
+       "Mami thotë që Luisi të vijë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dua që ti të shkruash një letër.",
+       "Quiero que escribas una carta."
+      ],
+      [
+       "Nuk dua që ti të dalësh.",
+       "No quiero que salgas."
+      ],
+      [
+       "Shpresoj që gjyshi të jetë i shëndoshë.",
+       "Espero que el abuelo esté sano."
+      ],
+      [
+       "Kam nevojë që ti ta bësh sot.",
+       "Necesito que lo hagas hoy."
+      ],
+      [
+       "Të këshilloj të shkosh te mjeku. (me *que*)",
+       "Te aconsejo que vayas al médico."
+      ],
+      [
+       "Është më mirë që fëmijët të rrinë në shtëpi.",
+       "Es mejor que los niños se queden en casa."
+      ],
+      [
+       "Maria do që ne të vijmë herët.",
+       "María quiere que vengamos temprano."
+      ],
+      [
+       "Dua ta them të vërtetën.",
+       "Quiero decir la verdad."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 21"
+}

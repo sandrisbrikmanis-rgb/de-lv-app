@@ -1,0 +1,442 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Folje me parafjalë",
+ "subtitle": "pensar en, soñar con, hablar de",
+ "intro": "Shumë folje kanë parafjalën e tyre. Ajo shpesh nuk përputhet me shqipen, prandaj mësoji të dyja bashkë.",
+ "sections": [
+  {
+   "title": "Çdo folje me parafjalën e vet",
+   "b": [
+    {
+     "t": "text",
+     "s": "Në shqip në të tria fjalitë është “për”, kurse në spanjisht secila ka një parafjalë tjetër:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso en ti.",
+       "Mendoj për ty."
+      ],
+      [
+       "Sueño con una casa grande.",
+       "Ëndërroj për një shtëpi të madhe."
+      ],
+      [
+       "Hablamos de la escuela.",
+       "Flasim për shkollën."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pas parafjalës mund të vijë një emër, *mí, ti, él* … ose një folje në trajtën bazë. Në pyetje parafjala qëndron në krye: *¿De qué habláis?* — Për çfarë flisni?"
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la fiesta",
+       "festë"
+      ],
+      [
+       "el fútbol",
+       "futboll"
+      ],
+      [
+       "el tiempo",
+       "kohë"
+      ],
+      [
+       "la familia",
+       "familje"
+      ],
+      [
+       "el juego",
+       "lojë"
+      ],
+      [
+       "el viaje",
+       "udhëtim"
+      ],
+      [
+       "el mar",
+       "det"
+      ],
+      [
+       "la música",
+       "muzikë"
+      ],
+      [
+       "llorar",
+       "qaj"
+      ],
+      [
+       "siempre",
+       "gjithmonë"
+      ],
+      [
+       "mi, mis",
+       "im, ime; e mi, e mia"
+      ],
+      [
+       "su",
+       "i tij, i saj"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Me *a*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ayudar a*",
+       "ndihmoj (dikë; të bëjë diçka)"
+      ],
+      [
+       "*empezar a*",
+       "filloj (të bëj diçka)",
+       "*empiezo, empieza*"
+      ],
+      [
+       "*aprender a*",
+       "mësoj (të bëj diçka)"
+      ],
+      [
+       "*jugar a*",
+       "luaj (një lojë)",
+       "*juego, juega*"
+      ],
+      [
+       "*invitar a*",
+       "ftoj në"
+      ],
+      [
+       "*parecerse a*",
+       "i ngjaj (dikujt)",
+       "*me parezco, se parece*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a leer.",
+       "Djali fillon të lexojë."
+      ],
+      [
+       "Los niños juegan al fútbol.",
+       "Fëmijët luajnë futboll."
+      ],
+      [
+       "Invito a mis amigos a la fiesta.",
+       "I ftoj miqtë e mi në festë."
+      ],
+      [
+       "Ana se parece a su madre.",
+       "Ana i ngjan nënës së vet."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Me *de*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hablar de*",
+       "flas për"
+      ],
+      [
+       "*acordarse de*",
+       "më kujtohet, mbaj mend",
+       "*me acuerdo, se acuerda*"
+      ],
+      [
+       "*olvidarse de*",
+       "harroj"
+      ],
+      [
+       "*depender de*",
+       "varem nga"
+      ],
+      [
+       "*reírse de*",
+       "qesh me",
+       "*me río, se ríe*"
+      ],
+      [
+       "*enamorarse de*",
+       "dashurohem me"
+      ],
+      [
+       "*dejar de*",
+       "pushoj së (bëri diçka)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me acuerdo de la canción.",
+       "Nuk më kujtohet kënga."
+      ],
+      [
+       "Depende del tiempo.",
+       "Varet nga koha."
+      ],
+      [
+       "Luis se ríe del gato.",
+       "Luisi qesh me macen."
+      ],
+      [
+       "La niña deja de llorar.",
+       "Vajza pushon së qari."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Me *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*pensar en*",
+       "mendoj për",
+       "*pienso, piensa*"
+      ],
+      [
+       "*creer en*",
+       "besoj në"
+      ],
+      [
+       "*confiar en*",
+       "kam besim te",
+       "*confío, confía*"
+      ],
+      [
+       "*participar en*",
+       "marr pjesë në"
+      ],
+      [
+       "*fijarse en*",
+       "vë re, i kushtoj vëmendje"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso mucho en mi familia.",
+       "Mendoj shumë për familjen time."
+      ],
+      [
+       "Confío en ti.",
+       "Kam besim te ti."
+      ],
+      [
+       "Los alumnos participan en el juego.",
+       "Nxënësit marrin pjesë në lojë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Me *con*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*soñar con*",
+       "ëndërroj për, shoh në ëndërr",
+       "*sueño, sueña*"
+      ],
+      [
+       "*casarse con*",
+       "martohem me"
+      ],
+      [
+       "*encontrarse con*",
+       "takoj, takohem me",
+       "*me encuentro, se encuentra*"
+      ],
+      [
+       "*contar con*",
+       "mbështetem te",
+       "*cuento, cuenta*"
+      ],
+      [
+       "*enfadarse con*",
+       "zemërohem me"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sueño con vivir junto al mar.",
+       "Ëndërroj të jetoj pranë detit."
+      ],
+      [
+       "Elena se casa con Pablo.",
+       "Elena martohet me Pablon."
+      ],
+      [
+       "Siempre cuento contigo.",
+       "Gjithmonë mbështetem te ti."
+      ],
+      [
+       "La madre se enfada con el perro.",
+       "Nëna zemërohet me qenin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Me *por*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*preocuparse por*",
+       "shqetësohem për"
+      ],
+      [
+       "*preguntar por*",
+       "pyes për"
+      ],
+      [
+       "*interesarse por*",
+       "interesohem për"
+      ],
+      [
+       "*dar las gracias por*",
+       "falënderoj për"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La abuela se preocupa por nosotros.",
+       "Gjyshja shqetësohet për ne."
+      ],
+      [
+       "Un hombre pregunta por ti.",
+       "Një burrë pyet për ty."
+      ],
+      [
+       "María se interesa por la música.",
+       "Maria interesohet për muzikën."
+      ],
+      [
+       "Te doy las gracias por la carta.",
+       "Të falënderoj për letrën."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "Parafjala mund ta ndryshojë kuptimin e foljes:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "contar — *contar con*",
+       "numëroj, tregoj — mbështetem te"
+      ],
+      [
+       "dejar — *dejar de*",
+       "vendos, lë — pushoj së"
+      ],
+      [
+       "preguntar a — *preguntar por*",
+       "pyes dikë — pyes për dikë"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jo çdo folje ka nevojë për parafjalë. Me *mirar* para një sendi nuk vihet asgjë, ashtu si në shqip: *mirar el árbol* — shikoj pemën."
+    },
+    {
+     "t": "text",
+     "s": "*acordarse de* dhe *recordar* do të thonë të dyja “më kujtohet”, por pas *recordar* nuk ka parafjalë: *Recuerdo la canción.* — Më kujtohet kënga."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Për çfarë ëndërron?",
+       "¿Con qué sueñas?"
+      ],
+      [
+       "Mendojmë për udhëtimin.",
+       "Pensamos en el viaje."
+      ],
+      [
+       "Djali i ngjan babait të vet.",
+       "El niño se parece a su padre."
+      ],
+      [
+       "Fillojmë të punojmë.",
+       "Empezamos a trabajar."
+      ],
+      [
+       "A të kujtohem unë?",
+       "¿Te acuerdas de mí?"
+      ],
+      [
+       "Ata flasin për librin.",
+       "Hablan del libro."
+      ],
+      [
+       "Mësuesja shqetësohet për nxënësit.",
+       "La profesora se preocupa por los alumnos."
+      ],
+      [
+       "Ana martohet me Luisin.",
+       "Ana se casa con Luis."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 21"
+}

@@ -1,0 +1,363 @@
+{
+ "id": "pagePossessives",
+ "title": "Im, yt, i tij",
+ "subtitle": "mi, tu, su, mío",
+ "intro": "Fjalët e zotërimit tregojnë kujt i përket diçka. Spanjishtja ka një trajtë të shkurtër para emrit dhe një trajtë të gjatë, që mund të përdoret më vete.",
+ "sections": [
+  {
+   "title": "Trajta e shkurtër dhe trajta e gjatë",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mi libro*",
+       "libri im",
+       "trajta e shkurtër: para emrit"
+      ],
+      [
+       "*El libro es mío.*",
+       "Libri është imi.",
+       "trajta e gjatë: pas saj nuk ka emër"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano vive en Riga.",
+       "Vëllai im jeton në Rigë."
+      ],
+      [
+       "¿Dónde está tu mochila?",
+       "Ku është çanta jote?"
+      ],
+      [
+       "Este bolígrafo es mío.",
+       "Ky stilolaps është imi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "los padres",
+       "prindër"
+      ],
+      [
+       "el abrigo",
+       "pallto"
+      ],
+      [
+       "el paraguas",
+       "çadër"
+      ],
+      [
+       "las gafas",
+       "syze"
+      ],
+      [
+       "la maleta",
+       "valixhe"
+      ],
+      [
+       "el vecino, la vecina",
+       "fqinj, fqinjë"
+      ],
+      [
+       "el nombre",
+       "emër (i njeriut)"
+      ],
+      [
+       "nuevo, nueva",
+       "i ri, e re (për sende)"
+      ],
+      [
+       "simpático, simpática",
+       "simpatik, simpatike"
+      ],
+      [
+       "¿de quién?",
+       "i kujt?, e kujt?"
+      ],
+      [
+       "¿cuál?",
+       "cili?, cila?"
+      ],
+      [
+       "los hijos",
+       "fëmijë (djem e vajza); edhe djem"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mi, tu, su* — para emrit",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "një send",
+      "disa sende"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mi",
+       "mis"
+      ],
+      [
+       "tú",
+       "tu",
+       "tus"
+      ],
+      [
+       "él / ella",
+       "su",
+       "sus"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "su",
+       "sus"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mbaresa *-s* tregon se sendet janë disa, jo se zotëruesit janë disa: *su libro* — libri i tij, i saj ose i tyre, *sus libros* — librat e tij, të saj ose të tyre."
+    },
+    {
+     "t": "text",
+     "s": "Sipas gjinisë ndryshojnë vetëm *nuestro* dhe *vuestro*, dhe ato përshtaten me sendin: *nuestro coche*, *nuestra casa*. Para tyre nuk vihet nyja: *mi casa*, jo *la mi casa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mis padres trabajan mucho.",
+       "Prindërit e mi punojnë shumë."
+      ],
+      [
+       "Tus amigos son muy simpáticos.",
+       "Miqtë e tu janë shumë simpatikë."
+      ],
+      [
+       "Nuestra casa es pequeña.",
+       "Shtëpia jonë është e vogël."
+      ],
+      [
+       "¿Vuestros hijos van a la escuela?",
+       "A shkojnë në shkollë fëmijët tuaj?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në Meksikë *vosotros* nuk përdoret, prandaj në vend të *vuestro* atje thuhet *su*."
+    }
+   ]
+  },
+  {
+   "title": "*su* — i tij, i saj, i tyre ose Juaj",
+   "b": [
+    {
+     "t": "text",
+     "s": "*su* mund të ketë shumë kuptime. Zakonisht kuptimi del nga biseda. Nëse duhet më qartë, thuhet *de él, de ella, de ellos, de usted* ose përmendet njeriu."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Señora García, ¿es este su abrigo?",
+       "Zonja Garsia, a është kjo palltoja Juaj?"
+      ],
+      [
+       "Luis y Ana viven aquí. La casa es de ella.",
+       "Luisi dhe Ana jetojnë këtu. Shtëpia është e saj."
+      ],
+      [
+       "El coche de Pablo es nuevo.",
+       "Makina e Pablos është e re."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mío, tuyo, suyo* — pa emër pas tyre",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "një send",
+      "disa sende"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mío, mía",
+       "míos, mías"
+      ],
+      [
+       "tú",
+       "tuyo, tuya",
+       "tuyos, tuyas"
+      ],
+      [
+       "él / ella",
+       "suyo, suya",
+       "suyos, suyas"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "suyo, suya",
+       "suyos, suyas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Këto trajta përshtaten me sendin në gjini dhe në numër: *el abrigo es mío*, *la maleta es mía*, *las gafas son mías*. Pas *ser* zakonisht nuk vihet nyja."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Es tuyo este paraguas?",
+       "A është jotja kjo çadër?"
+      ],
+      [
+       "Estas llaves no son mías.",
+       "Këta çelësa nuk janë të mitë."
+      ],
+      [
+       "Mi coche es rojo y el tuyo es azul.",
+       "Makina ime është e kuqe, kurse jotja është blu."
+      ],
+      [
+       "Elena es amiga mía.",
+       "Elena është një shoqja ime. (një nga shoqet e mia)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Me nyjë kjo do të thotë “imi, imja, të tutë”: *el mío, la mía, los tuyos*. Trajta e gjatë mund të vihet edhe pas emrit: *un amigo mío* — një miku im."
+    }
+   ]
+  },
+  {
+   "title": "E kujt është?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pyetet *¿De quién es …?* nëse sendi është një dhe *¿De quién son …?* nëse janë disa. Në përgjigje thuhet *Es de* + njeriu ose *Es mío*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿De quién es este abrigo? — Es de mi hermana.",
+       "E kujt është kjo pallto? — Është e motrës sime."
+      ],
+      [
+       "¿De quién son estas gafas? — Son mías.",
+       "Të kujt janë këto syze? — Janë të miat."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "Për fjalën shqipe “i vet” spanjishtja nuk ka fjalë të veçantë. Thuhet *mi, tu, su* sipas asaj se kush e bën veprimin: *Busco mi libro.* — Kërkoj librin tim. *Pablo busca su libro.* — Pablo kërkon librin e vet (ose të dikujt tjetër — kjo kuptohet nga biseda)."
+    },
+    {
+     "t": "text",
+     "s": "Për pjesët e trupit dhe për rrobat që kemi veshur, shpesh përdoret nyja, jo *mi*: *Levanto la mano.* — Ngre dorën (time)."
+    },
+    {
+     "t": "text",
+     "s": "Shenja e theksit e ndryshon kuptimin: *tu* — yt, *tú* — ti; *mi* — im, *mí* — mua (pas parafjalës: *para mí*)."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Motra ime punon në një shkollë.",
+       "Mi hermana trabaja en una escuela."
+      ],
+      [
+       "Ku janë çelësat e tu?",
+       "¿Dónde están tus llaves?"
+      ],
+      [
+       "Fqinjët tanë janë simpatikë.",
+       "Nuestros vecinos son simpáticos."
+      ],
+      [
+       "Cili është emri yt?",
+       "¿Cuál es tu nombre?"
+      ],
+      [
+       "Kjo valixhe nuk është imja.",
+       "Esta maleta no es mía."
+      ],
+      [
+       "E kujt është kjo çantë?",
+       "¿De quién es esta mochila?"
+      ],
+      [
+       "Është çanta e Pablos.",
+       "Es la mochila de Pablo."
+      ],
+      [
+       "Maria i shkruan nënës së vet.",
+       "María le escribe a su madre."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 20"
+}

@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Çfarë po ndodh pikërisht tani",
+ "subtitle": "estoy cantando",
+ "intro": "Shqipja dallon “këndoj” (në përgjithësi) dhe “po këndoj” (pikërisht tani). Edhe spanjishtja ka një trajtë të veçantë për atë që ndodh në këtë çast.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — po këndoj (pikërisht tani)",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + trajta me *-ndo* tregon se veprimi tani është në mes: ka filluar dhe ende nuk ka mbaruar."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "Çfarë po bën?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Po shkruaj një letër."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "Fëmijët po luajnë në kopsht."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "tani"
+      ],
+      [
+       "ahora mismo",
+       "pikërisht tani"
+      ],
+      [
+       "todavía",
+       "ende, akoma"
+      ],
+      [
+       "el bebé",
+       "foshnjë"
+      ],
+      [
+       "las gafas",
+       "syze"
+      ],
+      [
+       "la cena",
+       "darkë"
+      ],
+      [
+       "dormir",
+       "fle"
+      ],
+      [
+       "llorar",
+       "qaj"
+      ],
+      [
+       "llover",
+       "bie shi"
+      ],
+      [
+       "cocinar",
+       "gatuaj"
+      ],
+      [
+       "buscar",
+       "kërkoj"
+      ],
+      [
+       "esperar",
+       "pres"
+      ],
+      [
+       "mis",
+       "e mi, e mia"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Si formohet?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Merr *estar* në kohën e tashme dhe shto fjalën e dytë: *-ar* → *-ando*, *-er* dhe *-ir* → *-iendo*. Fjala e dytë nuk ndryshon as sipas vetës, as sipas gjinisë."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Te disa fjalë ndryshon zanorja: e → i, o → u. Nëse *-iendo* do të vinte pas një zanoreje, shkruhet *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "duke fjetur"
+      ],
+      [
+       "decir → *diciendo*",
+       "duke thënë"
+      ],
+      [
+       "venir → *viniendo*",
+       "duke ardhur"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "duke ndjekur"
+      ],
+      [
+       "leer → *leyendo*",
+       "duke lexuar"
+      ],
+      [
+       "oír → *oyendo*",
+       "duke dëgjuar"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "Foshnja po fle."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Çfarë po lexon?"
+      ],
+      [
+       "Está lloviendo.",
+       "Po bie shi."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ana nuk po punon tani."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* qëndron para *estar*. Fjalët *me, te, lo, se* vihen para *estar* ose ngjiten në fund; atëherë shkruhet shenja e theksit: *Lo estoy buscando* ose *Estoy buscándolo* — po e kërkoj."
+    }
+   ]
+  },
+  {
+   "title": "*canta* apo *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Luisi punon në një shkollë. (në përgjithësi, kjo është puna e tij)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Luisi po punon. (pikërisht tani)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "Elena këndon shumë mirë. (në përgjithësi)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Elena po këndon në kuzhinë. (pikërisht tani)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Edhe e tashmja e zakonshme mund të përdoret për këtë çast: *¿Qué haces?* — Çfarë po bën? Trajta me *-ndo* e thekson këtë çast."
+    }
+   ]
+  },
+  {
+   "title": "Vazhdoj të bëj: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Foljen *seguir* e njeh me kuptimin “ndjek”. Bashkë me *-ndo* ajo do të thotë “vazhdoj të bëj, ende bëj”. Njësoj përdoret *continuar*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "Fëmija vazhdon të qajë."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Vazhdoj të jetoj në Rigë."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "Foshnja ende po fle."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "“Rri ulur” dhe “rri në këmbë” në spanjisht nuk thuhen me trajtën *-ndo*: *está sentado* — ai rri ulur, *está de pie* — ai rri në këmbë."
+    },
+    {
+     "t": "text",
+     "s": "Me *ser, estar, tener, querer* dhe *poder* ajo që ndodh tani zakonisht thuhet në të tashmen e thjeshtë: *Ahora tengo tiempo.* — Tani kam kohë. Po ashtu *ir* dhe *venir*: *¿Adónde vas?* — Për ku po shkon?"
+    },
+    {
+     "t": "text",
+     "s": "Për planet në të ardhmen kjo trajtë nuk përdoret, megjithëse anglishtja e bën këtë. “Nesër punoj” është *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Gjyshi po fle pikërisht tani.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Po gatuajmë darkën.",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "Me kë po flet?",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "Maria po lexon një libër.",
+       "María está leyendo un libro."
+      ],
+      [
+       "Po kërkoj syzet e mia.",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Vazhdon të bjerë shi. (me *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "Ata rrinë ulur në kopsht.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Po të pres.",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 19"
+}

@@ -1,0 +1,348 @@
+{
+ "id": "pageNegation",
+ "title": "Askush, asgjë, kurrë, as",
+ "subtitle": "nadie, nada, nunca, tampoco",
+ "intro": "Në spanjisht, ashtu si në shqip, në një fjali mund të ketë dy mohime. Ndryshon vetëm kur duhet fjala “no”.",
+ "sections": [
+  {
+   "title": "Fjalët kryesore",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nadie*",
+       "askush",
+       "për njerëz"
+      ],
+      [
+       "*nada*",
+       "asgjë",
+       "për sende"
+      ],
+      [
+       "*nunca*",
+       "kurrë, asnjëherë"
+      ],
+      [
+       "*ninguno, ninguna*",
+       "asnjë, asnjëri, asnjëra",
+       "nga një grup i caktuar"
+      ],
+      [
+       "*tampoco*",
+       "as (edhe … jo)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No hay nadie en casa.",
+       "Në shtëpi nuk ka askënd."
+      ],
+      [
+       "No quiero nada.",
+       "Nuk dua asgjë."
+      ],
+      [
+       "Luis no canta nunca.",
+       "Luisi nuk këndon kurrë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguien",
+       "dikush"
+      ],
+      [
+       "algo",
+       "diçka"
+      ],
+      [
+       "también",
+       "edhe"
+      ],
+      [
+       "todavía",
+       "ende"
+      ],
+      [
+       "ya no",
+       "nuk … më"
+      ],
+      [
+       "todavía no",
+       "ende jo, ende nuk"
+      ],
+      [
+       "la carne",
+       "mish"
+      ],
+      [
+       "el tiempo",
+       "kohë"
+      ],
+      [
+       "la verdad",
+       "e vërteta"
+      ],
+      [
+       "saber (yo sé)",
+       "di (unë di)"
+      ],
+      [
+       "conocer (yo conozco)",
+       "njoh (unë njoh)"
+      ],
+      [
+       "mis",
+       "e mi, e mia"
+      ],
+      [
+       "fumar",
+       "pi duhan"
+      ],
+      [
+       "dormir",
+       "fle"
+      ],
+      [
+       "el bebé",
+       "foshnjë"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kur duhet *no*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nëse *nadie, nada, nunca, ninguno* ose *tampoco* qëndron pas foljes, para foljes duhet *no*. Nëse qëndrojnë para foljes, *no* nuk vihet."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*No viene nadie.*",
+       "Nuk vjen askush.",
+       "*no* + folja + *nadie*"
+      ],
+      [
+       "*Nadie viene.*",
+       "Askush nuk vjen.",
+       "*nadie* + folja, pa *no*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Nunca como carne.",
+       "Kurrë nuk ha mish."
+      ],
+      [
+       "No como carne nunca.",
+       "Nuk ha kurrë mish."
+      ],
+      [
+       "Nadie sabe la verdad.",
+       "Askush nuk e di të vërtetën."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* si kundrinor (“asgjë”) zakonisht qëndron pas foljes: *No veo nada.* — Nuk shoh asgjë."
+    },
+    {
+     "t": "text",
+     "s": "Në një fjali mund të ketë edhe disa fjalë të tilla: *Nunca dice nada.* — Ai kurrë nuk thotë asgjë."
+    }
+   ]
+  },
+  {
+   "title": "*nadie, nada, ninguno*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nëse “askënd” ose “askujt” është kundrinor, para *nadie* vihet *a*, ashtu si para njerëzve të tjerë."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No conozco a nadie aquí.",
+       "Këtu nuk njoh askënd."
+      ],
+      [
+       "No le digo nada a nadie.",
+       "Nuk i them asgjë askujt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*ninguno, ninguna* thuhet kur bëhet fjalë për një grup të caktuar: asnjë prej tyre. Para një emri të gjinisë mashkullore vihet *ningún* (mësimi 11)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ninguno de mis amigos fuma.",
+       "Asnjë nga miqtë e mi nuk pi duhan."
+      ],
+      [
+       "No conozco a ninguna de estas mujeres.",
+       "Nuk njoh asnjërën nga këto gra."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* mund të thotë edhe “fare”: *No me gusta nada.* — Nuk më pëlqen fare."
+    }
+   ]
+  },
+  {
+   "title": "*también* dhe *tampoco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*también* — edhe (po), *tampoco* — as (jo). *también no* në këtë kuptim nuk thuhet."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo tiempo. — Yo tampoco.",
+       "Nuk kam kohë. — As unë."
+      ],
+      [
+       "Pablo no viene y Ana tampoco.",
+       "Pablo nuk vjen, dhe as Ana."
+      ],
+      [
+       "Yo tampoco lo sé.",
+       "As unë nuk e di."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Një fjalie me *me gusta* i përgjigjemi me *a mí también* ose *a mí tampoco*, jo me *yo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me gusta esta sopa. — A mí tampoco.",
+       "Nuk më pëlqen kjo supë. — As mua."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*todavía no* dhe *ya no*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*todavía no*",
+       "ende jo, ende nuk",
+       "kjo ende nuk ka filluar ose nuk ka ndodhur"
+      ],
+      [
+       "*ya no*",
+       "nuk … më",
+       "më parë ishte, tani nuk është"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé todavía no habla.",
+       "Foshnja ende nuk flet."
+      ],
+      [
+       "El abuelo ya no trabaja.",
+       "Gjyshi nuk punon më."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "Në shqip themi “askush nuk vjen”, por në spanjisht *Nadie no viene* në këtë kuptim është gabim. E saktë është: *Nadie viene* ose *No viene nadie*."
+    },
+    {
+     "t": "text",
+     "s": "Në fjalinë mohore “dikush” dhe “diçka” ndryshojnë: *alguien* → *nadie*, *algo* → *nada*. *¿Ves algo? — No, no veo nada.* — A sheh diçka? — Jo, nuk shoh asgjë."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Në oborr nuk ka askënd.",
+       "No hay nadie en el patio."
+      ],
+      [
+       "Ajo kurrë nuk pi duhan. (fillo me *nunca*)",
+       "Nunca fuma."
+      ],
+      [
+       "Sot nuk bëj asgjë.",
+       "Hoy no hago nada."
+      ],
+      [
+       "Askush nuk punon. (fillo me *nadie*)",
+       "Nadie trabaja."
+      ],
+      [
+       "Nuk ndihmoj askënd.",
+       "No ayudo a nadie."
+      ],
+      [
+       "Maria nuk do të këndojë. As unë.",
+       "María no quiere cantar. Yo tampoco."
+      ],
+      [
+       "Fëmijët ende nuk flenë.",
+       "Los niños todavía no duermen."
+      ],
+      [
+       "Nuk jetojmë më këtu.",
+       "Ya no vivimos aquí."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 20"
+}

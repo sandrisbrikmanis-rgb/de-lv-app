@@ -1,0 +1,278 @@
+{
+ "id": "pagePorPara",
+ "title": "“Por” dhe “para”",
+ "subtitle": "por ti, para ti",
+ "intro": "*para* tregon për kë ose për çfarë qëllimi është diçka. *por* tregon arsyen, çmimin ose rrugën.",
+ "sections": [
+  {
+   "title": "Dallimi kryesor",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*para*",
+       "për kë? për çfarë qëllimi?",
+       "qëllimi, marrësi, afati"
+      ],
+      [
+       "*por*",
+       "pse? për sa? nga kalon?",
+       "arsyeja, çmimi, rruga"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El regalo es para Ana.",
+       "Dhurata është për Anën."
+      ],
+      [
+       "Lo hago por Ana.",
+       "E bëj për hir të Anës."
+      ],
+      [
+       "Paseamos por el bosque.",
+       "Shëtisim nëpër pyll."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el regalo",
+       "dhuratë"
+      ],
+      [
+       "pasear",
+       "shëtis"
+      ],
+      [
+       "el español",
+       "spanjisht, gjuha spanjolle"
+      ],
+      [
+       "la tarea",
+       "detyrë, detyrë shtëpie"
+      ],
+      [
+       "la lluvia",
+       "shi"
+      ],
+      [
+       "la ayuda",
+       "ndihmë"
+      ],
+      [
+       "el euro",
+       "euro"
+      ],
+      [
+       "el teléfono",
+       "telefon"
+      ],
+      [
+       "mi",
+       "im, ime"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* — për kë dhe për çfarë qëllimi",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Compro flores para mi madre.",
+       "Blej lule për nënën time. (marrësi)"
+      ],
+      [
+       "Ana estudia español para trabajar en España.",
+       "Ana mëson spanjisht për të punuar në Spanjë. (qëllimi)"
+      ],
+      [
+       "El vaso es para el agua.",
+       "Gota është për ujin. (për çfarë shërben)"
+      ],
+      [
+       "La tarea es para el lunes.",
+       "Detyra është për të hënën. (afati)"
+      ],
+      [
+       "Para mí, es el mejor libro.",
+       "Për mua, ky është libri më i mirë. (mendimi)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nëse të dyja veprimet i bën i njëjti njeri, pas *para* folja qëndron në trajtën bazë: *para trabajar* — për të punuar."
+    }
+   ]
+  },
+  {
+   "title": "*por* — arsyeja, çmimi, rruga",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salimos por la lluvia.",
+       "Nuk dalim për shkak të shiut. (arsyeja)"
+      ],
+      [
+       "Gracias por la ayuda.",
+       "Faleminderit për ndihmën. (për çfarë falënderojmë)"
+      ],
+      [
+       "Compro el libro por diez euros.",
+       "E blej librin për dhjetë euro. (çmimi)"
+      ],
+      [
+       "El gato entra por la ventana.",
+       "Macja hyn nga dritarja. (rruga)"
+      ],
+      [
+       "Hablo con la abuela por teléfono.",
+       "Flas me gjyshen në telefon. (mënyra e komunikimit)"
+      ],
+      [
+       "Luis está enfermo y hoy trabajo por él.",
+       "Luisi është i sëmurë dhe sot punoj unë në vend të tij. (në vend të dikujt)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Shprehje të gatshme me *por*:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "por eso",
+       "prandaj"
+      ],
+      [
+       "por favor",
+       "të lutem, ju lutem"
+      ],
+      [
+       "por ejemplo",
+       "për shembull"
+      ],
+      [
+       "por fin",
+       "më në fund"
+      ],
+      [
+       "por la mañana",
+       "në mëngjes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Një fjalë e ndryshon kuptimin",
+   "b": [
+    {
+     "t": "text",
+     "s": "Në këto çifte ndryshojnë vetëm *por* dhe *para*, por kuptimi është tjetër."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué estudias?",
+       "Pse mëson? (arsyeja)"
+      ],
+      [
+       "¿Para qué estudias?",
+       "Për çfarë qëllimi mëson?"
+      ],
+      [
+       "Lo hago por ti.",
+       "E bëj për hirin tënd."
+      ],
+      [
+       "Lo hago para ti.",
+       "E bëj për ty. (ti do ta marrësh)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "Fjala shqipe “për” nuk është gjithmonë *por* ose *para*. Kur flitet për një temë, thuhet *hablar de*: *Hablamos de la casa.* — Flasim për shtëpinë."
+    },
+    {
+     "t": "text",
+     "s": "“Për të punuar” është *para trabajar*, jo *por trabajar*."
+    },
+    {
+     "t": "text",
+     "s": "*porque* (sepse) shkruhet bashkë, kurse pyetja *¿por qué?* (pse?) — me dy fjalë dhe me shenjën e theksit."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Letra është për gjyshin.",
+       "La carta es para el abuelo."
+      ],
+      [
+       "Blej mollë për dy euro.",
+       "Compro manzanas por dos euros."
+      ],
+      [
+       "Faleminderit për librin.",
+       "Gracias por el libro."
+      ],
+      [
+       "Qeni del nga dera.",
+       "El perro sale por la puerta."
+      ],
+      [
+       "Luisi punon për të blerë një makinë.",
+       "Luis trabaja para comprar un coche."
+      ],
+      [
+       "E bëj për hir të fëmijëve.",
+       "Lo hago por los niños."
+      ],
+      [
+       "Jam i sëmurë, prandaj sot nuk punoj.",
+       "Estoy enfermo, por eso hoy no trabajo."
+      ],
+      [
+       "Kjo çantë është për ty.",
+       "Esta mochila es para ti."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 21"
+}

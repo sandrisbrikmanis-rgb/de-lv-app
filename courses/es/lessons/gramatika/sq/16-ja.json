@@ -1,0 +1,263 @@
+{
+ "id": "pageIf",
+ "title": "Nëse",
+ "subtitle": "si + tagadne",
+ "intro": "Me *si* tregohet një kusht: nëse ka kohë, nëse do, nëse bie shi. Pas *si* përdoret e tashmja e zakonshme, edhe kur flitet për të ardhmen.",
+ "sections": [
+  {
+   "title": "Përmbledhje e shkurtër",
+   "b": [
+    {
+     "t": "text",
+     "s": "*si* + koha e tashme, dhe në pjesën e dytë — koha e tashme, e ardhmja ose urdhërorja."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si quieres, te ayudo.",
+       "Nëse do, do të të ndihmoj."
+      ],
+      [
+       "Si llueve, jugamos en casa.",
+       "Nëse bie shi, do të luajmë në shtëpi."
+      ],
+      [
+       "Si tienes tiempo, ven.",
+       "Nëse ke kohë, eja."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el tiempo",
+       "kohë"
+      ],
+      [
+       "llueve",
+       "bie shi"
+      ],
+      [
+       "hace frío",
+       "bën ftohtë"
+      ],
+      [
+       "mañana",
+       "nesër"
+      ],
+      [
+       "el hambre",
+       "uri"
+      ],
+      [
+       "tener hambre",
+       "kam uri"
+      ],
+      [
+       "la sed",
+       "etje"
+      ],
+      [
+       "tener sed",
+       "kam etje, dua të pi"
+      ],
+      [
+       "tarde",
+       "vonë"
+      ],
+      [
+       "llegar tarde",
+       "vonohem, arrij vonë"
+      ],
+      [
+       "saber",
+       "di"
+      ],
+      [
+       "no sé",
+       "nuk e di"
+      ],
+      [
+       "entender (entiendo)",
+       "kuptoj (unë kuptoj)"
+      ],
+      [
+       "quédate",
+       "rri, qëndro"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas *si* — e tashmja, jo e ardhmja",
+   "b": [
+    {
+     "t": "text",
+     "s": "Edhe në shqip zakonisht themi “nëse bie shi”, “nëse ke kohë”. Në spanjisht pas *si* në fjali të tilla e ardhmja nuk përdoret."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "nëse bie shi",
+       "*si llueve*"
+      ],
+      [
+       "nëse ke kohë",
+       "*si tienes tiempo*"
+      ],
+      [
+       "nëse ata vijnë",
+       "*si vienen*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si mañana hace frío, no vamos al lago.",
+       "Nëse nesër bën ftohtë, nuk do të shkojmë te liqeni."
+      ],
+      [
+       "Si estás enfermo, quédate en casa.",
+       "Nëse je i sëmurë, rri në shtëpi."
+      ],
+      [
+       "Puedes coger una manzana si tienes hambre.",
+       "Mund të marrësh një mollë, nëse ke uri."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nëse fjalia fillon me *si*, pas kësaj pjese vihet presje. Nëse *si* është në mes, presja zakonisht nuk vihet."
+    },
+    {
+     "t": "text",
+     "s": "Këtu flitet për diçka që mund të ndodhë vërtet. Fjalia “sikur të kisha një makinë” kërkon trajta të tjera, dhe ato nuk mësohen në këtë faqe."
+    }
+   ]
+  },
+  {
+   "title": "*por si* dhe *si no*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*por si* — se mos; për çdo rast, nëse. Edhe pas *por si* mund të vihet e tashmja e zakonshme."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo el gorro por si hace frío.",
+       "Marr kapelën, se mos bën ftohtë."
+      ],
+      [
+       "Lleva agua por si tienes sed.",
+       "Merr ujë me vete, se mos ke etje."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*si no* — nëse jo, përndryshe. Shkruhet me dy fjalë. *sino* me një fjalë do të thotë “por” (jo kjo, por ajo tjetra)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si no quieres la sopa, come pan.",
+       "Nëse nuk e do supën, ha bukë."
+      ],
+      [
+       "Corre; si no, llegamos tarde.",
+       "Vrapo, përndryshe do të vonohemi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*si* — edhe pas “nuk e di”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pas “nuk e di”, “pyes” dhe fjalëve të ngjashme *si* do të thotë “nëse” ose “a”, si te “nuk e di nëse vjen”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé si Ana está en casa.",
+       "Nuk e di nëse Ana është në shtëpi."
+      ],
+      [
+       "¿Sabes si hay pan?",
+       "A e di nëse ka bukë?"
+      ],
+      [
+       "El profesor pregunta si entendemos el libro.",
+       "Mësuesi pyet nëse e kuptojmë librin."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në pyetjen e zakonshme, fjala “a” në spanjisht nuk thuhet: *¿Vienes?* — A vjen?"
+    },
+    {
+     "t": "text",
+     "s": "Kujdes me shenjën e theksit: *sí* — po, *si* — nëse."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nëse do, mund të vish me mua.",
+       "Si quieres, puedes venir conmigo."
+      ],
+      [
+       "Nëse nesër bie shi, do të rri në shtëpi.",
+       "Si mañana llueve, me quedo en casa."
+      ],
+      [
+       "Nëse kam kohë, do të të shkruaj një letër.",
+       "Si tengo tiempo, te escribo una carta."
+      ],
+      [
+       "Hape dritaren, nëse mundesh.",
+       "Abre la ventana si puedes."
+      ],
+      [
+       "Nuk e di nëse Pablo vjen sot.",
+       "No sé si Pablo viene hoy."
+      ],
+      [
+       "Marr ujë, se mos fëmijët kanë etje.",
+       "Cojo agua por si los niños tienen sed."
+      ],
+      [
+       "Nëse nuk kupton, pyet mësuesin.",
+       "Si no entiendes, pregunta al profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 21"
+}

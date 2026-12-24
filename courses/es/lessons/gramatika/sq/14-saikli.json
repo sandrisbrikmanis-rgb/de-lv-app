@@ -1,0 +1,363 @@
+{
+ "id": "pageConnectors",
+ "title": "Lidhëzat",
+ "subtitle": "por eso, como, aunque, sino",
+ "intro": "Lidhëzat lidhin fjalë dhe fjali. *y*, *o*, *pero* dhe *porque* i njeh tashmë. Këtu janë edhe disa të tjera që përdoren shumë shpesh.",
+ "sections": [
+  {
+   "title": "Përmbledhje e shkurtër",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por eso*",
+       "prandaj"
+      ],
+      [
+       "*como*",
+       "meqë",
+       "në fillim të fjalisë"
+      ],
+      [
+       "*aunque*",
+       "megjithëse"
+      ],
+      [
+       "*en cambio*",
+       "kurse, nga ana tjetër"
+      ],
+      [
+       "*ni… ni*",
+       "as… as"
+      ],
+      [
+       "*no…, sino*",
+       "jo…, por"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Estoy enfermo, por eso no trabajo.",
+       "Jam i sëmurë, prandaj nuk punoj."
+      ],
+      [
+       "Aunque estoy enfermo, trabajo.",
+       "Megjithëse jam i sëmurë, punoj."
+      ],
+      [
+       "No tengo ni perro ni gato.",
+       "Nuk kam as qen, as mace."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hace frío",
+       "bën ftohtë"
+      ],
+      [
+       "el tiempo",
+       "kohë"
+      ],
+      [
+       "el dinero",
+       "para (të holla)"
+      ],
+      [
+       "caro",
+       "i shtrenjtë"
+      ],
+      [
+       "barato",
+       "i lirë"
+      ],
+      [
+       "nuevo",
+       "i ri (për sende)"
+      ],
+      [
+       "cansado",
+       "i lodhur"
+      ],
+      [
+       "la bici",
+       "biçikletë"
+      ],
+      [
+       "ir en bici",
+       "shkoj me biçikletë"
+      ],
+      [
+       "el té",
+       "çaj"
+      ],
+      [
+       "el café",
+       "kafe"
+      ],
+      [
+       "beber",
+       "pi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Arsyeja: *por eso* dhe *como*",
+   "b": [
+    {
+     "t": "text",
+     "s": "I njëjti mendim mund të thuhet në tri mënyra. Pas *por eso* vjen pasoja, kurse pas *como* dhe *porque* — arsyeja."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace frío, por eso cierro la ventana.",
+       "Bën ftohtë, prandaj e mbyll dritaren."
+      ],
+      [
+       "Como hace frío, cierro la ventana.",
+       "Meqë bën ftohtë, e mbyll dritaren."
+      ],
+      [
+       "Cierro la ventana porque hace frío.",
+       "E mbyll dritaren, sepse bën ftohtë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kur *como* do të thotë “meqë”, arsyeja thuhet në fillim. Nëse arsyeja është në fund të fjalisë, përdoret *porque*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Como no tengo coche, voy en bici.",
+       "Meqë nuk kam makinë, shkoj me biçikletë."
+      ],
+      [
+       "Ana quiere avanzar, por eso estudia mucho.",
+       "Ana do të përparojë, prandaj mëson shumë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*como* pa shenjë theksi përdoret edhe në krahasim: *tan alto como yo* — aq i gjatë sa unë. Në pyetje shkruhet shenja: *¿Cómo estás?* — Si je?"
+    }
+   ]
+  },
+  {
+   "title": "E kundërta: *aunque* dhe *en cambio*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pas *aunque* (megjithëse) këtu përdoret e tashmja e zakonshme, sepse flitet për diçka që është vërtet kështu. Pjesa me *aunque* mund të jetë në fillim ose në fund të fjalisë."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque la casa es pequeña, nos gusta mucho.",
+       "Megjithëse shtëpia është e vogël, na pëlqen shumë."
+      ],
+      [
+       "Luis juega en el patio aunque hace frío.",
+       "Luisi luan në oborr, megjithëse bën ftohtë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*aunque* mund të thotë edhe “edhe sikur”, dhe atëherë folja shpesh ka një trajtë tjetër. Për këtë flet faqja “Dyshimi, dëshira, ndjenjat”."
+    },
+    {
+     "t": "text",
+     "s": "*en cambio* tregon të kundërtën midis dy njerëzve ose dy sendeve. Ndahet me presje dhe shpesh vihet pas asaj që krahasohet."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano es alto; yo, en cambio, soy bajo.",
+       "Vëllai im është i gjatë, kurse unë jam i shkurtër."
+      ],
+      [
+       "El coche es caro; la bici, en cambio, es barata.",
+       "Makina është e shtrenjtë, kurse biçikleta është e lirë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ni… ni* — as… as",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nëse *ni… ni* qëndron pas foljes, para foljes duhet *no*. Nëse fjalia fillon me *ni*, *no* nuk përdoret, megjithëse në shqip “nuk” mbetet."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo ni tiempo ni dinero.",
+       "Nuk kam as kohë, as para."
+      ],
+      [
+       "Hoy no quiero ni leer ni escribir.",
+       "Sot nuk dua as të lexoj, as të shkruaj."
+      ],
+      [
+       "Ni Ana ni Pablo tienen coche.",
+       "As Ana, as Pablo nuk kanë makinë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sino* apo *pero*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Në shqip të dyja mund të përkthehen me “por”. *sino* përdoret pas mohimit, kur pjesa e dytë ndreq të parën: jo kjo, por ajo tjetra. *pero* nuk ndreq asgjë, vetëm shton diçka."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lápiz no es rojo, sino azul.",
+       "Lapsi nuk është i kuq, por blu."
+      ],
+      [
+       "No es mi hermana, sino mi prima.",
+       "Ajo nuk është motra ime, por kushërira ime."
+      ],
+      [
+       "El lápiz no es nuevo, pero escribe bien.",
+       "Lapsi nuk është i ri, por shkruan mirë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nëse pas “por” vjen edhe një folje e zgjedhuar, thuhet *sino que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo no lee, sino que dibuja.",
+       "Pablo nuk lexon, por vizaton."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*y* → *e*, *o* → *u*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dy tinguj të njëjtë pranë njëri-tjetrit shqiptohen me vështirësi. Prandaj *y* bëhet *e* nëse fjala pasuese fillon me tingullin i (*i-* ose *hi-*), kurse *o* bëhet *u* nëse ajo fillon me tingullin o (*o-* ose *ho-*)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "padre *e* hijo",
+       "baba e bir"
+      ],
+      [
+       "Ana *e* Inés",
+       "Ana dhe Inesa"
+      ],
+      [
+       "siete *u* ocho",
+       "shtatë ose tetë"
+      ],
+      [
+       "mujer *u* hombre",
+       "grua ose burrë"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo e Inés cantan juntos.",
+       "Pablo dhe Inesa këndojnë bashkë."
+      ],
+      [
+       "El niño tiene siete u ocho años.",
+       "Djali është shtatë ose tetë vjeç."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Para *hie-* mbetet *y*, sepse kjo fjalë fillon me tingullin j: *agua y hielo* — ujë dhe akull."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nuk kam kohë, prandaj nuk luaj.",
+       "No tengo tiempo, por eso no juego."
+      ],
+      [
+       "Meqë jam i lodhur, rri në shtëpi.",
+       "Como estoy cansado, me quedo en casa."
+      ],
+      [
+       "Megjithëse supa është e shijshme, fëmija nuk e ha.",
+       "Aunque la sopa está buena, el niño no la come."
+      ],
+      [
+       "Nuk pi as çaj, as kafe.",
+       "No bebo ni té ni café."
+      ],
+      [
+       "Ky nuk është qen, por ujk.",
+       "No es un perro, sino un lobo."
+      ],
+      [
+       "Ana mëson shumë, kurse Luisi është dembel. (me *en cambio*)",
+       "Ana estudia mucho; Luis, en cambio, es perezoso."
+      ],
+      [
+       "Maria dhe Isabela punojnë në kopsht.",
+       "María e Isabel trabajan en el jardín."
+      ],
+      [
+       "Shtëpia nuk është e madhe, por është e ndritshme.",
+       "La casa no es grande, pero es luminosa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 21"
+}

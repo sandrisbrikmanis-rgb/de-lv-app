@@ -1,0 +1,381 @@
+{
+ "id": "pageReflexive",
+ "title": "Folje me “se” dhe pa “se”",
+ "subtitle": "levantar — levantarse, ir — irse",
+ "intro": "Në shqip themi “ngre” dhe “ngrihem”: ndryshon mbaresa. Në spanjisht shtohet një fjalë e vogël, dhe ndonjëherë ndryshon edhe kuptimi.",
+ "sections": [
+  {
+   "title": "Dikujt tjetër apo vetes?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pa *se* dikush i bën diçka një njeriu tjetër ose një sendi. Me *se* kjo ndodh me atë vetë."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Levanto la silla.",
+       "Ngre karrigen."
+      ],
+      [
+       "Me levanto.",
+       "Ngrihem."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Fjala e vogël ndryshon bashkë me vetën: *me, te, se, nos, os, se* (mësimi 8). Në fjalor shkruhet *levantarse*, por në fjali thuhet *me levanto, te levantas*."
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "despertar → *despierto*",
+       "zgjoj"
+      ],
+      [
+       "acostar → *acuesto*",
+       "vë në gjumë"
+      ],
+      [
+       "lavar",
+       "laj"
+      ],
+      [
+       "vestir → *visto*",
+       "vesh (dikë)"
+      ],
+      [
+       "dormir → *duermo*",
+       "fle"
+      ],
+      [
+       "parecer",
+       "dukem"
+      ],
+      [
+       "el café",
+       "kafene (edhe kafe)"
+      ],
+      [
+       "cansado, cansada",
+       "i lodhur, e lodhur"
+      ],
+      [
+       "temprano",
+       "herët"
+      ],
+      [
+       "tarde",
+       "vonë"
+      ],
+      [
+       "siempre",
+       "gjithmonë"
+      ],
+      [
+       "su",
+       "i tij, i saj; i vet"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ngre — ngrihem",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*levantar* — *levantarse*",
+       "ngre — ngrihem"
+      ],
+      [
+       "*sentar* — *sentarse*",
+       "ul — ulem"
+      ],
+      [
+       "*despertar* — *despertarse*",
+       "zgjoj — zgjohem"
+      ],
+      [
+       "*acostar* — *acostarse*",
+       "vë në gjumë — shtrihem të fle"
+      ],
+      [
+       "*lavar* — *lavarse*",
+       "laj — lahem"
+      ],
+      [
+       "*vestir* — *vestirse*",
+       "vesh — vishem"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre despierta a los niños.",
+       "Nëna i zgjon fëmijët."
+      ],
+      [
+       "Los niños se despiertan.",
+       "Fëmijët zgjohen."
+      ],
+      [
+       "Acostamos a la niña.",
+       "E vëmë vajzën në gjumë."
+      ],
+      [
+       "Nos acostamos tarde.",
+       "Shtrihemi të flemë vonë."
+      ],
+      [
+       "Lavo el coche.",
+       "Laj makinën."
+      ],
+      [
+       "Me lavo las manos.",
+       "Laj duart."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Me *se* mund të thuhet edhe se diçka i ndodh një sendi sikur vetvetiu:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana abre la puerta.",
+       "Ana hap derën."
+      ],
+      [
+       "La puerta se abre.",
+       "Dera hapet."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kuptim tjetër",
+   "b": [
+    {
+     "t": "text",
+     "s": "Këto çifte mësohen më mirë një nga një: me *se* kuptimi është tjetër."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llamar* — *llamarse*",
+       "thërras, telefonoj — quhem"
+      ],
+      [
+       "*ir* — *irse*",
+       "shkoj — iki"
+      ],
+      [
+       "*dormir* — *dormirse*",
+       "fle — më zë gjumi"
+      ],
+      [
+       "*poner* — *ponerse*",
+       "vendos — vesh, vë (në trup)"
+      ],
+      [
+       "*quedar con* — *quedarse*",
+       "lë takim me — rri, mbetem"
+      ],
+      [
+       "*parecer* — *parecerse a*",
+       "dukem — i ngjaj"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*irse*",
+      "*dormirse*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "me voy",
+       "me duermo"
+      ],
+      [
+       "tú",
+       "te vas",
+       "te duermes"
+      ],
+      [
+       "él / ella",
+       "se va",
+       "se duerme"
+      ],
+      [
+       "nosotros",
+       "nos vamos",
+       "nos dormimos"
+      ],
+      [
+       "vosotros",
+       "os vais",
+       "os dormís"
+      ],
+      [
+       "ellos / ellas",
+       "se van",
+       "se duermen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llamo a mi hermana.",
+       "I telefonoj motrës sime."
+      ],
+      [
+       "Mi hermana se llama Elena.",
+       "Motra ime quhet Elena."
+      ],
+      [
+       "Voy a la escuela.",
+       "Shkoj në shkollë."
+      ],
+      [
+       "Ya es tarde, me voy.",
+       "Është vonë tashmë, po iki."
+      ],
+      [
+       "El abuelo duerme.",
+       "Gjyshi fle."
+      ],
+      [
+       "El abuelo se duerme en el sofá.",
+       "Gjyshin e zë gjumi në divan."
+      ],
+      [
+       "Pongo el gorro en la mesa.",
+       "E vendos kapelën mbi tryezë."
+      ],
+      [
+       "Me pongo el gorro.",
+       "E vë kapelën në kokë."
+      ],
+      [
+       "Hoy quedo con Pablo en el café.",
+       "Sot takohem me Pablon në kafene."
+      ],
+      [
+       "Hoy me quedo en casa.",
+       "Sot rri në shtëpi."
+      ],
+      [
+       "Luis parece cansado.",
+       "Luisi duket i lodhur."
+      ],
+      [
+       "Luis se parece a su padre.",
+       "Luisi i ngjan babait të vet."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*comer* dhe *comerse*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Me *comer* dhe *beber* fjala e vogël *se* tregon se diçka hahet ose pihet e gjitha. Përdoret kur thuhet çfarë ose sa."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo come pan.",
+       "Pablo ha bukë."
+      ],
+      [
+       "Pablo se come todo el pan.",
+       "Pablo e ha të gjithë bukën."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mbaresa shqipe -em ose -hem nuk do të thotë gjithmonë *se*. Pa *se* janë *responder* (përgjigjem) dhe *volver* (kthehem). Dhe anasjelltas: *irse* (iki) dhe *dormirse* (më zë gjumi) janë me *se*, megjithëse në shqip nuk e kanë këtë mbaresë."
+    },
+    {
+     "t": "text",
+     "s": "Edhe te trajta bazë fjala e vogël ndryshon bashkë me vetën: *Quiero irme.* — Dua të iki. *Tienes que levantarte.* — Duhet të ngrihesh."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Zgjohem herët.",
+       "Me despierto temprano."
+      ],
+      [
+       "Babai e zgjon Elenën.",
+       "El padre despierta a Elena."
+      ],
+      [
+       "Si quhesh?",
+       "¿Cómo te llamas?"
+      ],
+      [
+       "Po ikim.",
+       "Nos vamos."
+      ],
+      [
+       "Fëmijën e zë gjumi.",
+       "El niño se duerme."
+      ],
+      [
+       "A rri sot në shtëpi? (me *quedarse*)",
+       "¿Te quedas hoy en casa?"
+      ],
+      [
+       "Ana e lan qenin.",
+       "Ana lava al perro."
+      ],
+      [
+       "Ai gjithmonë ulet pranë dritares.",
+       "Siempre se sienta junto a la ventana."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 21"
+}

@@ -1,0 +1,610 @@
+{
+ "id": "pagePast",
+ "title": "E shkuara",
+ "subtitle": "he cantado, canté, cantaba",
+ "intro": "Për të shkuarën në spanjisht përdoren më shpesh tri trajta. Edhe shqipja i ka të tria: “kam kënduar”, “këndova”, “këndoja”. Por përdorimi i tyre nuk përputhet gjithmonë.",
+ "sections": [
+  {
+   "title": "Tri trajta të së shkuarës",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*he cantado*",
+       "kam kënduar",
+       "veprimi ka përfunduar, por lidhet me të tashmen: sot, këtë javë, tashmë"
+      ],
+      [
+       "*canté*",
+       "këndova",
+       "veprimi ndodhi dhe mbaroi: dje, të hënën, vitin e kaluar"
+      ],
+      [
+       "*cantaba*",
+       "këndoja (dikur, zakonisht)",
+       "si ishte dikur, çfarë përsëritej ose çfarë po vazhdonte në atë çast"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy he comido una manzana.",
+       "Sot kam ngrënë një mollë."
+      ],
+      [
+       "Ayer comí una manzana.",
+       "Dje hëngra një mollë."
+      ],
+      [
+       "Antes comía manzanas todos los días.",
+       "Dikur haja mollë çdo ditë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në tabela *usted* ka të njëjtën trajtë si *él / ella*, kurse *ustedes* — si *ellos*. *vosotros* thuhet vetëm në Spanjë, në Meksikë thuhet *ustedes*."
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ayer",
+       "dje"
+      ],
+      [
+       "hoy",
+       "sot"
+      ],
+      [
+       "ya",
+       "tashmë"
+      ],
+      [
+       "antes",
+       "dikur, më parë"
+      ],
+      [
+       "cuando",
+       "kur"
+      ],
+      [
+       "todos los días",
+       "çdo ditë"
+      ],
+      [
+       "el año pasado",
+       "vitin e kaluar"
+      ],
+      [
+       "el lunes",
+       "të hënën"
+      ],
+      [
+       "esta semana",
+       "këtë javë"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*he cantado* — kam kënduar",
+   "b": [
+    {
+     "t": "text",
+     "s": "Merr *he, has, ha* … dhe shto fjalën e dytë: *-ar* → *-ado*, *-er* dhe *-ir* → *-ido*. Fjala e dytë nuk ndryshon: burri dhe gruaja e thonë njësoj."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*haber*",
+      "*cantar*",
+      "*comer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "he",
+       "cantado",
+       "comido"
+      ],
+      [
+       "tú",
+       "has",
+       "cantado",
+       "comido"
+      ],
+      [
+       "él / ella",
+       "ha",
+       "cantado",
+       "comido"
+      ],
+      [
+       "nosotros",
+       "hemos",
+       "cantado",
+       "comido"
+      ],
+      [
+       "vosotros",
+       "habéis",
+       "cantado",
+       "comido"
+      ],
+      [
+       "ellos / ellas",
+       "han",
+       "cantado",
+       "comido"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Përjashtimet më të shpeshta:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer → *hecho*",
+       "bërë"
+      ],
+      [
+       "decir → *dicho*",
+       "thënë"
+      ],
+      [
+       "escribir → *escrito*",
+       "shkruar"
+      ],
+      [
+       "abrir → *abierto*",
+       "hapur"
+      ],
+      [
+       "ver → *visto*",
+       "parë"
+      ],
+      [
+       "poner → *puesto*",
+       "vendosur"
+      ],
+      [
+       "romper → *roto*",
+       "grisur, thyer"
+      ],
+      [
+       "volver → *vuelto*",
+       "kthyer"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has escrito la carta?",
+       "A e ke shkruar letrën?"
+      ],
+      [
+       "Los niños han abierto la ventana.",
+       "Fëmijët e kanë hapur dritaren."
+      ],
+      [
+       "Hoy no hemos estudiado.",
+       "Sot nuk kemi mësuar."
+      ],
+      [
+       "El abuelo ya ha vuelto.",
+       "Gjyshi është kthyer tashmë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*he* dhe fjala e dytë nuk ndahen. *no* dhe *me, te, lo* qëndrojnë përpara: *No lo he visto.* — Nuk e kam parë."
+    }
+   ]
+  },
+  {
+   "title": "*canté* — ndodhi dhe mbaroi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Foljet me *-er* dhe *-ir* i kanë mbaresat të njëjta."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "canté",
+       "comí",
+       "viví"
+      ],
+      [
+       "tú",
+       "cantaste",
+       "comiste",
+       "viviste"
+      ],
+      [
+       "él / ella",
+       "cantó",
+       "comió",
+       "vivió"
+      ],
+      [
+       "nosotros",
+       "cantamos",
+       "comimos",
+       "vivimos"
+      ],
+      [
+       "vosotros",
+       "cantasteis",
+       "comisteis",
+       "vivisteis"
+      ],
+      [
+       "ellos / ellas",
+       "cantaron",
+       "comieron",
+       "vivieron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kujdes me shenjën e theksit: *canto* — unë këndoj, por *cantó* — ai këndoi. Trajtat *cantamos* dhe *vivimos* janë të njëjta si në kohën e tashme."
+    },
+    {
+     "t": "text",
+     "s": "Folje të parregullta që përdoren shpesh. Në këtë trajtë *ser* dhe *ir* janë njësoj: *fui* — qeshë (isha) ose shkova."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ir, ser*",
+      "*hacer*",
+      "*tener*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "fui",
+       "hice",
+       "tuve"
+      ],
+      [
+       "tú",
+       "fuiste",
+       "hiciste",
+       "tuviste"
+      ],
+      [
+       "él / ella",
+       "fue",
+       "hizo",
+       "tuvo"
+      ],
+      [
+       "nosotros",
+       "fuimos",
+       "hicimos",
+       "tuvimos"
+      ],
+      [
+       "vosotros",
+       "fuisteis",
+       "hicisteis",
+       "tuvisteis"
+      ],
+      [
+       "ellos / ellas",
+       "fueron",
+       "hicieron",
+       "tuvieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "estar → *estuve*, *estuvo*",
+       "unë qeshë (isha), ai qe (ishte)"
+      ],
+      [
+       "venir → *vine*, *vino*",
+       "unë erdha, ai erdhi"
+      ],
+      [
+       "decir → *dije*, *dijo*",
+       "unë thashë, ai tha (ata thanë — *dijeron*)"
+      ],
+      [
+       "poner → *puse*, *puso*",
+       "unë vendosa, ai vendosi"
+      ],
+      [
+       "poder → *pude*, *pudo*",
+       "unë munda, ai mundi"
+      ],
+      [
+       "dar → *di*, *dio*",
+       "unë dhashë, ai dha"
+      ],
+      [
+       "ver → *vi*, *vio*",
+       "unë pashë, ai pa"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer compré pan y leche.",
+       "Dje bleva bukë dhe qumësht."
+      ],
+      [
+       "El niño abrió la puerta y salió.",
+       "Djali hapi derën dhe doli jashtë."
+      ],
+      [
+       "El lunes Pablo fue al bosque.",
+       "Të hënën Pablo shkoi në pyll."
+      ],
+      [
+       "¿Qué hiciste ayer?",
+       "Çfarë bëre dje?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cantaba* — dikur, zakonisht",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-ar* → *-aba*, *-er* dhe *-ir* → *-ía*. Trajtat *yo* dhe *él / ella* janë të njëjta. Të parregullta janë vetëm tri folje: *ser*, *ir* dhe *ver*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantaba",
+       "comía",
+       "vivía"
+      ],
+      [
+       "tú",
+       "cantabas",
+       "comías",
+       "vivías"
+      ],
+      [
+       "él / ella",
+       "cantaba",
+       "comía",
+       "vivía"
+      ],
+      [
+       "nosotros",
+       "cantábamos",
+       "comíamos",
+       "vivíamos"
+      ],
+      [
+       "vosotros",
+       "cantabais",
+       "comíais",
+       "vivíais"
+      ],
+      [
+       "ellos / ellas",
+       "cantaban",
+       "comían",
+       "vivían"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*ver*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "era",
+       "iba",
+       "veía"
+      ],
+      [
+       "tú",
+       "eras",
+       "ibas",
+       "veías"
+      ],
+      [
+       "él / ella",
+       "era",
+       "iba",
+       "veía"
+      ],
+      [
+       "nosotros",
+       "éramos",
+       "íbamos",
+       "veíamos"
+      ],
+      [
+       "vosotros",
+       "erais",
+       "ibais",
+       "veíais"
+      ],
+      [
+       "ellos / ellas",
+       "eran",
+       "iban",
+       "veían"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando era niño, vivía en Madrid.",
+       "Kur isha fëmijë, jetoja në Madrid. (gruaja thotë *niña*)"
+      ],
+      [
+       "El abuelo tenía un perro.",
+       "Gjyshi kishte një qen."
+      ],
+      [
+       "La casa era grande y luminosa.",
+       "Shtëpia ishte e madhe dhe e ndritshme."
+      ],
+      [
+       "Los niños jugaban en el patio todos los días.",
+       "Fëmijët luanin çdo ditë në oborr."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cilën trajtë të zgjedhësh?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dallimi këtu është si në shqip midis “mësova” dhe “mësoja”:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer estudié mucho.",
+       "Dje mësova shumë. (dje, dhe kjo mbaroi)"
+      ],
+      [
+       "Antes estudiaba mucho.",
+       "Dikur mësoja shumë. (zakonisht)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në një fjali mund të jenë të dyja: *-aba / -ía* tregon çfarë po vazhdonte në atë çast, kurse trajta *canté* — çfarë ndodhi ndërkohë."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Leía un libro cuando llegó mi hermano.",
+       "Po lexoja një libër kur erdhi vëllai im."
+      ],
+      [
+       "Los niños jugaban en el jardín cuando el gato subió al tejado.",
+       "Fëmijët po luanin në kopsht kur macja u ngjit në çati."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Për ditën e sotme dhe për diçka që ndodhi para pak kohe, në Spanjë zakonisht thuhet *he comprado*, në Meksikë më shpesh *compré*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy he comprado pan.",
+       "Sot kam blerë bukë. (në Spanjë)"
+      ],
+      [
+       "Hoy compré pan.",
+       "Sot bleva bukë. (në Meksikë)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dje hëngra dy mollë.",
+       "Ayer comí dos manzanas."
+      ],
+      [
+       "Sot kam punuar shumë.",
+       "Hoy he trabajado mucho."
+      ],
+      [
+       "Kur isha fëmijë, kisha një mace.",
+       "Cuando era niño, tenía un gato."
+      ],
+      [
+       "Maria hapi dritaren.",
+       "María abrió la ventana."
+      ],
+      [
+       "A e ke parë vëllanë tim?",
+       "¿Has visto a mi hermano?"
+      ],
+      [
+       "Dje shkuam në pyll.",
+       "Ayer fuimos al bosque."
+      ],
+      [
+       "Dikur gjyshja jetonte në një shtëpi pranë liqenit.",
+       "Antes la abuela vivía en una casa junto al lago."
+      ],
+      [
+       "Çfarë tha ai?",
+       "¿Qué dijo?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 21"
+}

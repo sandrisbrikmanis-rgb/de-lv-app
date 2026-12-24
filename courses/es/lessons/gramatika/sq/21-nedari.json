@@ -1,0 +1,372 @@
+{
+ "id": "pageDont",
+ "title": "Mos e bëj!",
+ "subtitle": "no comas, no te sientes, no lo hagas",
+ "intro": "Kur i ndalojmë dikujt diçka, vetëm “no” nuk mjafton: në spanjisht ndryshon edhe folja.",
+ "sections": [
+  {
+   "title": "Një trajtë tjetër, jo si te “bëje!”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Urdhëroren *come* (ha!) e njeh tashmë. Në shqip mjafton “mos”: “mos ha!”. Në spanjisht nuk thuhet *no come*, por *no comas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Come la sopa!",
+       "Haje supën!"
+      ],
+      [
+       "¡No comas las bayas!",
+       "Mos i ha manaferrat!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Trajtat janë po ato që mëson faqja “Dua që ti të…”. Mund ta mbash mend edhe kështu: merr urdhëroren e mirësjelljes (mësimi 7) dhe shto *-s*. *cante* → *no cantes*, *abra* → *no abras*."
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "gritar",
+       "bërtas"
+      ],
+      [
+       "tocar",
+       "prek"
+      ],
+      [
+       "esperar",
+       "pres"
+      ],
+      [
+       "olvidar",
+       "harroj"
+      ],
+      [
+       "preocuparse",
+       "shqetësohem"
+      ],
+      [
+       "fumar",
+       "pi duhan"
+      ],
+      [
+       "nada",
+       "asgjë"
+      ],
+      [
+       "sin",
+       "pa"
+      ],
+      [
+       "todavía",
+       "ende"
+      ],
+      [
+       "por favor",
+       "të lutem, ju lutem"
+      ],
+      [
+       "triste",
+       "i trishtuar, e trishtuar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Si formohet",
+   "b": [
+    {
+     "t": "text",
+     "s": "Foljet me *-ar* kanë në mbaresë *e*, kurse foljet me *-er* dhe *-ir* — *a*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*canta* → *no cantes*",
+       "këndo! → mos këndo!"
+      ],
+      [
+       "*come* → *no comas*",
+       "ha! → mos ha!"
+      ],
+      [
+       "*abre* → *no abras*",
+       "hap! → mos hap!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mbaresa tregon kujt i drejtohemi:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*no cantes*, *no comas*, *no abras*",
+       "mos këndo, mos ha, mos hap",
+       "tú — një miku"
+      ],
+      [
+       "*no cantéis*, *no comáis*, *no abráis*",
+       "mos këndoni, mos hani, mos hapni",
+       "vosotros — disa miqve"
+      ],
+      [
+       "*no cante*, *no coma*, *no abra*",
+       "mos këndoni, mos hani, mos hapni",
+       "usted — një njeriu, me mirësjellje"
+      ],
+      [
+       "*no canten*, *no coman*, *no abran*",
+       "mos këndoni, mos hani, mos hapni",
+       "ustedes — disa njerëzve, me mirësjellje"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No cantes ahora.",
+       "Mos këndo tani!"
+      ],
+      [
+       "No abráis la ventana.",
+       "Mos e hapni dritaren! (miqve)"
+      ],
+      [
+       "Señora García, no abra la puerta.",
+       "Zonja Garsia, mos e hapni derën!"
+      ],
+      [
+       "No griten, por favor.",
+       "Ju lutem, mos bërtisni! (me mirësjellje, disa njerëzve)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Me *usted* dhe *ustedes* trajta është po ajo që përdoret në urdhëroren e zakonshme: *abra* — *no abra*. Në Meksikë *vosotros* nuk thuhet: edhe miqve u thuhet *no canten*."
+    }
+   ]
+  },
+  {
+   "title": "Folje të parregullta që përdoren shpesh",
+   "b": [
+    {
+     "t": "text",
+     "s": "Te shumë folje ndihmon trajta *yo*: *hago* → *no hagas*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer (*hago*) → *no hagas*",
+       "mos bëj"
+      ],
+      [
+       "decir (*digo*) → *no digas*",
+       "mos thuaj"
+      ],
+      [
+       "salir (*salgo*) → *no salgas*",
+       "mos dil"
+      ],
+      [
+       "venir (*vengo*) → *no vengas*",
+       "mos eja"
+      ],
+      [
+       "poner (*pongo*) → *no pongas*",
+       "mos vendos"
+      ],
+      [
+       "cerrar (*cierro*) → *no cierres*",
+       "mos mbyll"
+      ],
+      [
+       "ir → *no vayas*",
+       "mos shko"
+      ],
+      [
+       "ser → *no seas*",
+       "mos ji",
+       "si je: *no seas perezoso*"
+      ],
+      [
+       "estar → *no estés*",
+       "mos ji",
+       "si ndihesh: *no estés triste*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ndonjëherë ndryshon shkronja, që tingulli të mbetet i njëjtë: *tocar* → *no toques*, *jugar* → *no juegues*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salgas sin el gorro.",
+       "Mos dil pa kapelë!"
+      ],
+      [
+       "No digas nada.",
+       "Mos thuaj asgjë!"
+      ],
+      [
+       "No vayas al bosque de noche.",
+       "Mos shko natën në pyll!"
+      ],
+      [
+       "No seas perezoso.",
+       "Mos ji dembel!"
+      ],
+      [
+       "No toques el cuchillo.",
+       "Mos e prek thikën!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ku vihen *me, te, lo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Në urdhëroren e zakonshme këto fjalë të vogla shkruhen në fund, bashkë me foljen. Në urdhëroren mohore ato qëndrojnë veç, midis *no* dhe foljes."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siéntate* → *no te sientes*",
+       "ulu! → mos u ul!"
+      ],
+      [
+       "*sentaos* → *no os sentéis*",
+       "uluni! → mos u ulni! (miqve)"
+      ],
+      [
+       "*siéntese* → *no se siente*",
+       "uluni! → mos u ulni! (me mirësjellje, një njeriu)"
+      ],
+      [
+       "*ayúdame* → *no me ayudes*",
+       "më ndihmo! → mos më ndihmo!"
+      ],
+      [
+       "*hazlo* → *no lo hagas*",
+       "bëje! → mos e bëj!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No te levantes.",
+       "Mos u ngri!"
+      ],
+      [
+       "No me esperes.",
+       "Mos më prit!"
+      ],
+      [
+       "No os sentéis en el suelo.",
+       "Mos u ulni në dysheme! (miqve)"
+      ],
+      [
+       "No lo abras todavía.",
+       "Mos e hap ende!"
+      ],
+      [
+       "No te preocupes.",
+       "Mos u shqetëso!"
+      ],
+      [
+       "Señora García, no se preocupe.",
+       "Zonja Garsia, mos u shqetësoni!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kur ka dy fjalë të vogla, në fillim thuhet kujt, pastaj çfarë: *No me lo digas.* — Mos ma thuaj!"
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "*No canta.* nuk është urdhërore. Do të thotë “ai nuk këndon” ose “ajo nuk këndon”. “Mos këndo!” është *No cantes.*"
+    },
+    {
+     "t": "text",
+     "s": "Në mbishkrime për të gjithë shpesh përdoret trajta bazë: *No tocar.* — Mos prekni! *No fumar.* — Ndalohet duhani!"
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mos ha tani!",
+       "No comas ahora."
+      ],
+      [
+       "Mos e hap dritaren!",
+       "No abras la ventana."
+      ],
+      [
+       "Mos flisni! (miqve)",
+       "No habléis."
+      ],
+      [
+       "Mos u ul mbi tryezë!",
+       "No te sientes en la mesa."
+      ],
+      [
+       "Mos bërtit!",
+       "No grites."
+      ],
+      [
+       "Mos e bëj!",
+       "No lo hagas."
+      ],
+      [
+       "Zonja Garsia, mos ejani sot!",
+       "Señora García, no venga hoy."
+      ],
+      [
+       "Mos i harro çelësat!",
+       "No olvides las llaves."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas faqes “Dua që ti të…”"
+}

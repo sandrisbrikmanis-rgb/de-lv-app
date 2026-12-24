@@ -1,0 +1,388 @@
+{
+ "id": "pageTime",
+ "title": "Ora dhe koha",
+ "subtitle": "¿Qué hora es? ¿A qué hora?",
+ "intro": "Këtu do të mësosh të thuash sa është ora, në ç’orë ndodh diçka dhe pas sa kohe do të ndodhë.",
+ "sections": [
+  {
+   "title": "Dy pyetjet kryesore",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿Qué hora es?*",
+       "Sa është ora?",
+       "përgjigjja fillon me *es la* … ose *son las* …"
+      ],
+      [
+       "*¿A qué hora?*",
+       "Në ç’orë?",
+       "përgjigjja fillon me *a la* … ose *a las* …"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué hora es? — Son las cinco.",
+       "Sa është ora? — Ora është pesë."
+      ],
+      [
+       "¿A qué hora cenas? — A las ocho.",
+       "Në ç’orë ha darkë? — Në orën tetë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la hora",
+       "orë"
+      ],
+      [
+       "el minuto",
+       "minutë"
+      ],
+      [
+       "el cuarto",
+       "çerek"
+      ],
+      [
+       "media",
+       "gjysmë"
+      ],
+      [
+       "once",
+       "njëmbëdhjetë"
+      ],
+      [
+       "doce",
+       "dymbëdhjetë"
+      ],
+      [
+       "veinte",
+       "njëzet"
+      ],
+      [
+       "la mañana",
+       "mëngjes"
+      ],
+      [
+       "el mediodía",
+       "mesditë"
+      ],
+      [
+       "la tarde",
+       "pasdite"
+      ],
+      [
+       "la noche",
+       "mbrëmje, natë"
+      ],
+      [
+       "la medianoche",
+       "mesnatë"
+      ],
+      [
+       "el lunes",
+       "të hënën"
+      ],
+      [
+       "el sábado",
+       "e shtunë"
+      ],
+      [
+       "estudiar",
+       "mësoj"
+      ],
+      [
+       "la reunión",
+       "mbledhje"
+      ],
+      [
+       "el tren",
+       "tren"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "empezar (empieza)",
+       "filloj (fillon)"
+      ],
+      [
+       "cenar",
+       "ha darkë"
+      ],
+      [
+       "llamar",
+       "telefonoj"
+      ],
+      [
+       "dormir",
+       "fle"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sa është ora?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ora një është *es la una*, për orët e tjera thuhet *son las*. Nyja *la, las* duhet, sepse nënkuptohet *la hora, las horas*."
+    },
+    {
+     "t": "text",
+     "s": "Deri te gjysma minutat shtohen me *y*. Pas gjysmës ato i zbriten orës tjetër me *menos*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Es la una.*",
+       "Ora është një.",
+       "1.00"
+      ],
+      [
+       "*Son las dos.*",
+       "Ora është dy.",
+       "2.00"
+      ],
+      [
+       "*Son las dos y diez.*",
+       "Ora është dy e dhjetë.",
+       "2.10"
+      ],
+      [
+       "*Son las dos y cuarto.*",
+       "Ora është dy e një çerek.",
+       "2.15"
+      ],
+      [
+       "*Son las dos y media.*",
+       "Ora është dy e gjysmë.",
+       "2.30"
+      ],
+      [
+       "*Son las tres menos cuarto.*",
+       "Ora është tre pa një çerek.",
+       "2.45"
+      ],
+      [
+       "*Son las tres menos cinco.*",
+       "Ora është tre pa pesë.",
+       "2.55"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në Meksikë në vend të *menos* shpesh përdoret *para*: *cuarto para las tres* — tre pa një çerek."
+    }
+   ]
+  },
+  {
+   "title": "Në ç’orë?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Para orës vihet *a*: *a la una*, *a las dos*. Pjesa e ditës shtohet pas orës me *de*: *de la mañana, de la tarde, de la noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La reunión es a las cinco de la tarde.",
+       "Mbledhja është në orën pesë të pasdites."
+      ],
+      [
+       "El tren sale a las siete y media de la mañana.",
+       "Treni niset në orën shtatë e gjysmë të mëngjesit."
+      ],
+      [
+       "La película empieza a las nueve menos cuarto.",
+       "Filmi fillon në orën nëntë pa një çerek."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sobre las seis*",
+       "rreth orës gjashtë"
+      ],
+      [
+       "*a mediodía*",
+       "në mesditë"
+      ],
+      [
+       "*a medianoche*",
+       "në mesnatë"
+      ],
+      [
+       "*de dos a cuatro*",
+       "nga ora dy në katër"
+      ],
+      [
+       "*desde las dos hasta las cuatro*",
+       "prej orës dy deri në orën katër"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Në mëngjes, në mbrëmje, të hënën",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kur nuk thuhet ora, përdoret *por la mañana, por la tarde, por la noche*. Për pjesën e kësaj dite nuk duhet parafjalë: *esta tarde, esta noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Por la mañana bebo café.",
+       "Në mëngjes pi kafe."
+      ],
+      [
+       "¿Qué haces esta noche?",
+       "Çfarë bën sonte?"
+      ],
+      [
+       "El sábado por la tarde jugamos en el patio.",
+       "Të shtunën pasdite luajmë në oborr."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Me ditët e javës nuk vihet parafjala *en*: *el lunes* — të hënën, *los lunes* — të hënave."
+    }
+   ]
+  },
+  {
+   "title": "Pas një ore, para një ore",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dentro de una hora*",
+       "pas një ore",
+       "numërohet nga ky çast përpara"
+      ],
+      [
+       "*hace una hora*",
+       "para një ore",
+       "numërohet nga ky çast prapa"
+      ],
+      [
+       "*después de la cena*",
+       "pas darkës",
+       "pas një ngjarjeje"
+      ],
+      [
+       "*antes de comer*",
+       "para se të ha, para ngrënies",
+       "para një ngjarjeje"
+      ],
+      [
+       "*a partir del lunes*",
+       "duke filluar nga e hëna"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te llamo dentro de diez minutos.",
+       "Do të të telefonoj pas dhjetë minutash."
+      ],
+      [
+       "Después de comer, el abuelo duerme una hora.",
+       "Pas ngrënies gjyshi fle një orë."
+      ],
+      [
+       "A partir del lunes trabajo por la tarde.",
+       "Duke filluar nga e hëna, punoj pasdite."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "Gjysma thuhet njësoj si në shqip, me orën që ka kaluar: 2.30 është *las dos y media* (dy e gjysmë), jo *las tres y media*."
+    },
+    {
+     "t": "text",
+     "s": "Fjala *el reloj* është ora si send. Ora që tregon kohën është *la hora*."
+    },
+    {
+     "t": "text",
+     "s": "Fjala shqipe “pas” është edhe *dentro de*, edhe *después de*. “Pas një ore”, kur numërojmë nga ky çast, është *dentro de una hora*."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ora është një.",
+       "Es la una."
+      ],
+      [
+       "Ora është pesë e gjysmë.",
+       "Son las cinco y media."
+      ],
+      [
+       "Ora është dhjetë pa një çerek.",
+       "Son las diez menos cuarto."
+      ],
+      [
+       "Në ç’orë fillon filmi?",
+       "¿A qué hora empieza la película?"
+      ],
+      [
+       "Hamë darkë në orën nëntë të mbrëmjes.",
+       "Cenamos a las nueve de la noche."
+      ],
+      [
+       "Pasdite Maria punon në kopsht.",
+       "Por la tarde María trabaja en el jardín."
+      ],
+      [
+       "Treni niset pas pesë minutash.",
+       "El tren sale dentro de cinco minutos."
+      ],
+      [
+       "Të hënave mësoj nga ora dy në katër. (me *de … a*)",
+       "Los lunes estudio de dos a cuatro."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 20"
+}

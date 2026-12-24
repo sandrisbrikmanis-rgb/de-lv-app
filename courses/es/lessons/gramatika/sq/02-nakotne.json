@@ -1,0 +1,438 @@
+{
+ "id": "pageFuture",
+ "title": "E ardhmja",
+ "subtitle": "voy a cantar, cantaré",
+ "intro": "Për të ardhmen në spanjisht përdoren më shpesh dy trajta. Në fillim mësoje të parën: është më e lehtë dhe në bisedë përdoret shumë shpesh.",
+ "sections": [
+  {
+   "title": "Dy trajta të së ardhmes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*voy a cantar*",
+       "do të këndoj, kam ndër mend të këndoj",
+       "planet dhe ajo që do të ndodhë së shpejti; trajta më e shpeshtë në bisedë"
+      ],
+      [
+       "*cantaré*",
+       "do të këndoj",
+       "premtime, parashikime, hamendësime; shpesh edhe në shkrime dhe në lajme"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy a trabajar.",
+       "Nesër do të punoj."
+      ],
+      [
+       "Te ayudaré.",
+       "Do të të ndihmoj."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në shqip të dyja trajtat zakonisht përkthehen njësoj, me “do të”, dhe shpesh shkon si njëra, ashtu edhe tjetra."
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "mañana",
+       "nesër"
+      ],
+      [
+       "esta tarde",
+       "sot pasdite"
+      ],
+      [
+       "esta noche",
+       "sonte"
+      ],
+      [
+       "el lunes",
+       "të hënën"
+      ],
+      [
+       "la semana que viene",
+       "javën që vjen"
+      ],
+      [
+       "el año que viene",
+       "vitin që vjen"
+      ],
+      [
+       "pronto",
+       "së shpejti"
+      ],
+      [
+       "el tiempo",
+       "kohë, mot"
+      ],
+      [
+       "buen tiempo",
+       "kohë e mirë"
+      ],
+      [
+       "la fiesta",
+       "festë"
+      ],
+      [
+       "la gente",
+       "njerëz, njerëzit"
+      ],
+      [
+       "el médico",
+       "mjek"
+      ],
+      [
+       "la verdad",
+       "e vërteta"
+      ],
+      [
+       "cenar",
+       "ha darkë"
+      ],
+      [
+       "llamar",
+       "telefonoj, thërras"
+      ],
+      [
+       "volver",
+       "kthehem"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*voy a* + trajta bazë",
+   "b": [
+    {
+     "t": "text",
+     "s": "Merr trajtën e *ir* në kohën e tashme, shto *a* dhe trajtën bazë të foljes. Ndryshon vetëm trajta e *ir*, pjesa tjetër mbetet e njëjtë."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ir*",
+      "*a* + trajta bazë"
+     ],
+     "rows": [
+      [
+       "yo",
+       "voy",
+       "a cantar"
+      ],
+      [
+       "tú",
+       "vas",
+       "a cantar"
+      ],
+      [
+       "él / ella",
+       "va",
+       "a cantar"
+      ],
+      [
+       "nosotros",
+       "vamos",
+       "a cantar"
+      ],
+      [
+       "vosotros",
+       "vais",
+       "a cantar"
+      ],
+      [
+       "ellos / ellas",
+       "van",
+       "a cantar"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Esta tarde voy a comprar pan.",
+       "Sot pasdite do të blej bukë."
+      ],
+      [
+       "¿Qué vas a hacer mañana?",
+       "Çfarë do të bësh nesër?"
+      ],
+      [
+       "Los niños van a jugar en el patio.",
+       "Fëmijët do të luajnë në oborr."
+      ],
+      [
+       "María no va a venir hoy.",
+       "Maria nuk do të vijë sot."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* qëndron para *voy, vas, va* … Fjalët *me, te, lo* vihen ose menjëherë para *voy, vas, va* …, ose i ngjiten trajtës bazë: *Lo voy a comprar* ose *Voy a comprarlo* — do ta blej. Me mohim: *No lo voy a comprar.* — Nuk do ta blej."
+    },
+    {
+     "t": "text",
+     "s": "Me *vamos a* mund edhe të ftosh dikë: *¡Vamos a comer!* — Hajde të hamë!"
+    }
+   ]
+  },
+  {
+   "title": "*cantaré* — një trajtë e vetme, pa *ir*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mbaresa i shtohet gjithë trajtës bazë, pa hequr asgjë. Mbaresat janë të njëjta për foljet me *-ar*, *-er* dhe *-ir*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantaré",
+       "comeré",
+       "viviré"
+      ],
+      [
+       "tú",
+       "cantarás",
+       "comerás",
+       "vivirás"
+      ],
+      [
+       "él / ella",
+       "cantará",
+       "comerá",
+       "vivirá"
+      ],
+      [
+       "nosotros",
+       "cantaremos",
+       "comeremos",
+       "viviremos"
+      ],
+      [
+       "vosotros",
+       "cantaréis",
+       "comeréis",
+       "viviréis"
+      ],
+      [
+       "ellos / ellas",
+       "cantarán",
+       "comerán",
+       "vivirán"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Theksi bie mbi mbaresën. Shenja e theksit shkruhet në të gjitha trajtat, përveç *nosotros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El abuelo volverá pronto.",
+       "Gjyshi do të kthehet së shpejti."
+      ],
+      [
+       "El año que viene viviremos en Madrid.",
+       "Vitin që vjen do të jetojmë në Madrid."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Te disa folje që përdoren shpesh ndryshon pjesa para mbaresës, por mbaresat mbeten po ato: *haré, harás, hará* …"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer → *haré*",
+       "do të bëj"
+      ],
+      [
+       "decir → *diré*",
+       "do të them"
+      ],
+      [
+       "tener → *tendré*",
+       "do të kem"
+      ],
+      [
+       "venir → *vendré*",
+       "do të vij"
+      ],
+      [
+       "salir → *saldré*",
+       "do të dal"
+      ],
+      [
+       "poner → *pondré*",
+       "do të vendos"
+      ],
+      [
+       "poder → *podré*",
+       "do të mund"
+      ],
+      [
+       "querer → *querré*",
+       "do të dua"
+      ],
+      [
+       "hay → *habrá*",
+       "do të ketë (diku do të ndodhet)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana hará buen tiempo.",
+       "Nesër do të bëjë kohë e mirë."
+      ],
+      [
+       "¿Cuándo vendrás?",
+       "Kur do të vish?"
+      ],
+      [
+       "Mañana no podré ayudarte.",
+       "Nesër nuk do të mund të të ndihmoj."
+      ],
+      [
+       "En la fiesta habrá mucha gente.",
+       "Në festë do të ketë shumë njerëz."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cilën trajtë të zgjedhësh?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nëse nuk di cilën të marrësh, në bisedë zakonisht shkon *voy a* + trajta bazë. Për premtim dhe parashikim shkon mirë edhe *cantaré*."
+    },
+    {
+     "t": "text",
+     "s": "Nëse gjithçka është vendosur tashmë, shpesh mjaftojnë koha e tashme dhe një fjalë kohe, ashtu si në shqip:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes voy al médico.",
+       "Të hënën shkoj te mjeku."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Me trajtën e dytë mund edhe të hamendësosh çfarë ndodh tani. Edhe shqipja mund ta thotë kështu me “do të”:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Dónde está Pablo? — Estará en la cocina.",
+       "Ku është Pablo? — Do të jetë në kuzhinë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Voy a la cocina.*",
+       "Po shkoj në kuzhinë.",
+       "pas *a* vjen një vend: kjo është lëvizje"
+      ],
+      [
+       "*Voy a comer.*",
+       "Do të ha.",
+       "pas *a* vjen trajta bazë: kjo zakonisht është e ardhmja"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mos e harro *a*: e saktë është *voy a cantar*, jo *voy cantar*."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Sonte do të lexoj një libër. (me *ir a*)",
+       "Esta noche voy a leer un libro."
+      ],
+      [
+       "Çfarë do të bëni nesër? (miqve; me *ir a*)",
+       "¿Qué vais a hacer mañana?"
+      ],
+      [
+       "Nuk do të hamë darkë në shtëpi. (me *ir a*)",
+       "No vamos a cenar en casa."
+      ],
+      [
+       "Ana do të shkruajë një letër. (me *ir a*)",
+       "Ana va a escribir una carta."
+      ],
+      [
+       "Do të të telefonoj të hënën. (një trajtë e vetme, pa *ir*)",
+       "Te llamaré el lunes."
+      ],
+      [
+       "Do ta them të vërtetën. (pa *ir*)",
+       "Diré la verdad."
+      ],
+      [
+       "Javën që vjen do të kem shumë kohë. (pa *ir*)",
+       "La semana que viene tendré mucho tiempo."
+      ],
+      [
+       "Fëmijët do të vijnë së shpejti. (pa *ir*)",
+       "Los niños vendrán pronto."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 20"
+}

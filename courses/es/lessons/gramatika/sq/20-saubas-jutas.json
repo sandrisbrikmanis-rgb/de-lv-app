@@ -1,0 +1,385 @@
+{
+ "id": "pageDoubt",
+ "title": "Dyshimi, dëshira, ndjenjat, “edhe sikur”",
+ "subtitle": "dudo que venga, ojalá venga, aunque llueva",
+ "intro": "Kur dyshon, kur dëshiron diçka ose kur thua si ndihesh, në spanjisht folja shpesh e ndryshon trajtën.",
+ "sections": [
+  {
+   "title": "Fakt apo jo?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kur diçka e thua si fakt, përdoret trajta e zakonshme: *viene*. Kur dyshon, dëshiron ose thua si ndihesh për të, përdoret lidhorja (*subjuntivo*): *venga*. Si formohet ajo, e mëson faqja “Dua që ti të…”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que Pablo viene hoy.",
+       "Mendoj se Pablo do të vijë sot."
+      ],
+      [
+       "No creo que Pablo venga hoy.",
+       "Nuk besoj që Pablo të vijë sot."
+      ],
+      [
+       "Siento que Pablo no venga hoy.",
+       "Më vjen keq që Pablo nuk vjen sot."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*venga* vlen edhe për të tashmen, edhe për të ardhmen. Për atë që do të ndodhë, në shqip shpesh themi “do të vijë”, kurse në spanjisht mbetet *venga*."
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dudar",
+       "dyshoj"
+      ],
+      [
+       "creer",
+       "mendoj, besoj"
+      ],
+      [
+       "sentir → *siento*",
+       "ndiej; më vjen keq"
+      ],
+      [
+       "alegrarse de",
+       "gëzohem për"
+      ],
+      [
+       "tener miedo de",
+       "kam frikë nga"
+      ],
+      [
+       "seguro, segura",
+       "i sigurt, e sigurt"
+      ],
+      [
+       "es verdad",
+       "është e vërtetë"
+      ],
+      [
+       "posible",
+       "e mundur"
+      ],
+      [
+       "quizás, tal vez",
+       "ndoshta"
+      ],
+      [
+       "a lo mejor",
+       "ndoshta, mbase"
+      ],
+      [
+       "ojalá",
+       "ishalla (për një dëshirë)"
+      ],
+      [
+       "aunque",
+       "megjithëse; edhe sikur"
+      ],
+      [
+       "llover → *llueve*, *llueva*",
+       "bie shi"
+      ],
+      [
+       "hace buen tiempo",
+       "bën kohë e mirë"
+      ],
+      [
+       "mañana",
+       "nesër"
+      ],
+      [
+       "la tienda",
+       "dyqan"
+      ],
+      [
+       "cansado, cansada",
+       "i lodhur, e lodhur"
+      ],
+      [
+       "siempre",
+       "gjithmonë"
+      ],
+      [
+       "abierto, abierta",
+       "i hapur, e hapur"
+      ],
+      [
+       "su",
+       "i tij, i saj; i vet"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dyshimi: *dudo que*, *no creo que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dudo que*",
+       "dyshoj që"
+      ],
+      [
+       "*no creo que*",
+       "nuk besoj që"
+      ],
+      [
+       "*es posible que*",
+       "ka mundësi që"
+      ],
+      [
+       "*no es verdad que*",
+       "nuk është e vërtetë që"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dudo que la tienda esté abierta.",
+       "Dyshoj që dyqani të jetë i hapur."
+      ],
+      [
+       "No creo que llueva mañana.",
+       "Nuk besoj të bjerë shi nesër."
+      ],
+      [
+       "Es posible que el abuelo esté enfermo.",
+       "Ka mundësi që gjyshi të jetë i sëmurë."
+      ],
+      [
+       "No es verdad que Ana viva en Sevilla.",
+       "Nuk është e vërtetë që Ana jeton në Sevilje."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kur je i sigurt, mbetet trajta e zakonshme. Ajo vjen pas *creo que*, *es verdad que*, *estoy seguro de que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que el abuelo está enfermo.",
+       "Mendoj se gjyshi është i sëmurë."
+      ],
+      [
+       "Estoy seguro de que Ana vive en Madrid.",
+       "Jam i sigurt që Ana jeton në Madrid. (gruaja thotë *segura*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pas *quizás* dhe *tal vez* shkojnë të dyja trajtat; me lidhoren tingëllon pak më e pasigurt. Pas *a lo mejor* përdoret trajta e zakonshme."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quizás venga Elena.",
+       "Ndoshta vjen Elena."
+      ],
+      [
+       "A lo mejor viene Elena.",
+       "Ndoshta vjen Elena."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dëshira: *ojalá*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*ojalá* shpreh një dëshirë, si “ishalla” ose si dëshirorja shqipe: “Mos rëntë shi!”. Pas saj përdoret lidhorja. Fjala *que* mund të shtohet ose të lihet jashtë: *ojalá venga* dhe *ojalá que venga* kanë të njëjtin kuptim."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga buen tiempo mañana!",
+       "Bëftë kohë e mirë nesër!"
+      ],
+      [
+       "¡Ojalá encuentres la llave!",
+       "E gjetsh çelësin!"
+      ],
+      [
+       "Ojalá la abuela esté mejor.",
+       "Ishalla gjyshja është më mirë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ndjenjat: *siento que*, *me alegro de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Këtu lidhorja përdoret edhe për atë që ndodh vërtet. Kryesore nuk është vetë fakti, por si ndihesh ti për të. Në shqip pas “më vjen keq që” nuk duhet lidhorja, prandaj ki kujdes."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siento que*",
+       "më vjen keq që"
+      ],
+      [
+       "*me alegro de que*",
+       "gëzohem që"
+      ],
+      [
+       "*me gusta que*",
+       "më pëlqen që"
+      ],
+      [
+       "*tengo miedo de que*",
+       "kam frikë se mos"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Siento que estés enfermo.",
+       "Më vjen keq që je i sëmurë."
+      ],
+      [
+       "Me alegro de que estéis aquí.",
+       "Gëzohem që jeni këtu."
+      ],
+      [
+       "Me gusta que me escribas cartas.",
+       "Më pëlqen që më shkruan letra."
+      ],
+      [
+       "Tengo miedo de que el perro salga a la calle.",
+       "Kam frikë se mos qeni del në rrugë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nëse të dyja pjesët janë për të njëjtin njeri, zakonisht mjafton trajta bazë pa *que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me alegro de estar aquí.",
+       "Gëzohem që jam këtu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*aunque*: “megjithëse” dhe “edhe sikur”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Me trajtën e zakonshme *aunque* do të thotë “megjithëse”: kjo është fakt. Me lidhoren zakonisht do të thotë “edhe sikur”: nuk e dimë nëse është ose do të jetë kështu."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque llueve, voy a la playa.",
+       "Megjithëse bie shi, shkoj në plazh."
+      ],
+      [
+       "Aunque mañana llueva, voy a la playa.",
+       "Edhe sikur të bjerë shi nesër, do të shkoj në plazh."
+      ],
+      [
+       "Aunque está cansado, Luis trabaja.",
+       "Megjithëse është i lodhur, Luisi punon."
+      ],
+      [
+       "Aunque esté cansado, Luis siempre ayuda a su madre.",
+       "Edhe sikur të jetë i lodhur, Luisi gjithmonë e ndihmon nënën e tij."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mohimi e ndryshon trajtën: *creo que viene* (mendoj se vjen), por *no creo que venga* (nuk besoj të vijë). Edhe në shqip pas “nuk besoj” shpesh vjen lidhorja, por në spanjisht ajo është rregull."
+    },
+    {
+     "t": "text",
+     "s": "*siento que* mund të thotë edhe “ndiej se”. Atëherë përdoret trajta e zakonshme: *Siento que estás cansado.* — Ndiej se je i lodhur. Me *estés* do të ishte “më vjen keq që je i lodhur”."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dyshoj që Pablo të jetë në shtëpi.",
+       "Dudo que Pablo esté en casa."
+      ],
+      [
+       "Nuk besoj të jetë e vërtetë.",
+       "No creo que sea verdad."
+      ],
+      [
+       "Mendoj se është e vërtetë.",
+       "Creo que es verdad."
+      ],
+      [
+       "Mos rëntë shi nesër! (me *ojalá*)",
+       "¡Ojalá no llueva mañana!"
+      ],
+      [
+       "Më vjen keq që nuk mund të vish.",
+       "Siento que no puedas venir."
+      ],
+      [
+       "Gëzohem që je mirë.",
+       "Me alegro de que estés bien."
+      ],
+      [
+       "Ka mundësi që Maria të punojë sot.",
+       "Es posible que María trabaje hoy."
+      ],
+      [
+       "Edhe sikur të bjerë shi, do të shkojmë në pyll. (në pjesën e dytë koha e tashme)",
+       "Aunque llueva, vamos al bosque."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas faqes “Dua që ti të…”"
+}

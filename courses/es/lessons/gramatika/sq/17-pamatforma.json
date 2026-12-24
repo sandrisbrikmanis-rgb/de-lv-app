@@ -1,0 +1,419 @@
+{
+ "id": "pageInfinitive",
+ "title": "Folje + trajta bazë",
+ "subtitle": "acabar de, empezar a, soler",
+ "intro": "Tashmë di të thuash *tengo que estudiar* dhe *quiero comer*. Po kështu mund të thuash: sapo hëngra, filloj të punoj, di të notoj.",
+ "sections": [
+  {
+   "title": "Përmbledhje e shkurtër",
+   "b": [
+    {
+     "t": "text",
+     "s": "Folja e dytë mbetet në trajtën bazë. E para ndryshon sipas vetës, kurse *hay que*, *para* dhe *sin* nuk ndryshojnë."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*acabar de*",
+       "sapo (bëra diçka)"
+      ],
+      [
+       "*empezar a*",
+       "filloj"
+      ],
+      [
+       "*dejar de*",
+       "pushoj, ndërpres"
+      ],
+      [
+       "*soler*",
+       "e kam zakon, zakonisht bëj"
+      ],
+      [
+       "*hay que*",
+       "duhet (bërë)"
+      ],
+      [
+       "*saber*",
+       "di (të bëj)"
+      ],
+      [
+       "*para*",
+       "për të"
+      ],
+      [
+       "*sin*",
+       "pa; pa bërë diçka"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Acabo de comer.",
+       "Sapo hëngra."
+      ],
+      [
+       "Empiezo a trabajar mañana.",
+       "Nesër filloj të punoj."
+      ],
+      [
+       "¿Sabes nadar?",
+       "A di të notosh?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "acabar",
+       "mbaroj, përfundoj"
+      ],
+      [
+       "empezar",
+       "filloj"
+      ],
+      [
+       "soler",
+       "e kam zakon, zakonisht bëj"
+      ],
+      [
+       "saber",
+       "di"
+      ],
+      [
+       "nadar",
+       "notoj"
+      ],
+      [
+       "tocar el piano",
+       "i bie pianos"
+      ],
+      [
+       "llorar",
+       "qaj"
+      ],
+      [
+       "gritar",
+       "bërtas"
+      ],
+      [
+       "mañana",
+       "nesër"
+      ],
+      [
+       "por la mañana",
+       "në mëngjes"
+      ],
+      [
+       "en verano",
+       "në verë"
+      ],
+      [
+       "todo el día",
+       "gjithë ditën"
+      ],
+      [
+       "temprano",
+       "herët"
+      ],
+      [
+       "cuando",
+       "kur"
+      ],
+      [
+       "el bebé",
+       "foshnjë"
+      ],
+      [
+       "irse",
+       "iki, largohem"
+      ],
+      [
+       "nada",
+       "asgjë"
+      ],
+      [
+       "para",
+       "për të"
+      ],
+      [
+       "sin",
+       "pa"
+      ],
+      [
+       "llegar",
+       "arrij, vij"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Trajtat",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*empezar*",
+      "*soler*",
+      "*saber*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "empiezo",
+       "suelo",
+       "sé"
+      ],
+      [
+       "tú",
+       "empiezas",
+       "sueles",
+       "sabes"
+      ],
+      [
+       "él / ella",
+       "empieza",
+       "suele",
+       "sabe"
+      ],
+      [
+       "nosotros",
+       "empezamos",
+       "solemos",
+       "sabemos"
+      ],
+      [
+       "vosotros",
+       "empezáis",
+       "soléis",
+       "sabéis"
+      ],
+      [
+       "ellos / ellas",
+       "empiezan",
+       "suelen",
+       "saben"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*acabar* dhe *dejar* zgjedhohen si *cantar*. *hay que* nuk ndryshon."
+    }
+   ]
+  },
+  {
+   "title": "*acabar de*, *empezar a*, *dejar de*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*acabar de* tregon se diçka ndodhi para një çasti. Në shqip themi “sapo” me të shkuarën, kurse në spanjisht *acabar* është në kohën e tashme."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo acaba de salir.",
+       "Pablo sapo doli."
+      ],
+      [
+       "Acabamos de limpiar la cocina.",
+       "Sapo e pastruam kuzhinën."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mos i harro fjalët e vogla *a* dhe *de*: *empezar a*, *dejar de*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a llorar.",
+       "Fëmija fillon të qajë."
+      ],
+      [
+       "¿Cuándo empiezas a estudiar?",
+       "Kur do të fillosh të mësosh?"
+      ],
+      [
+       "¡Deja de gritar!",
+       "Pusho së bërtituri!"
+      ],
+      [
+       "El bebé deja de llorar cuando viene mamá.",
+       "Foshnja pushon së qari kur vjen mami."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pa *de* fjala *dejar* zakonisht do të thotë “vendos” ose “lë”: *Dejo el libro en la mesa.* — E lë librin mbi tryezë. Me trajtën bazë pa *de* ajo do të thotë “lejoj”."
+    }
+   ]
+  },
+  {
+   "title": "*soler* dhe *hay que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*soler* — ajo që dikush bën zakonisht. Në shqip shpesh themi thjesht “zakonisht”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En verano solemos ir al lago.",
+       "Në verë zakonisht shkojmë te liqeni."
+      ],
+      [
+       "¿Qué sueles comer por la mañana?",
+       "Çfarë ha zakonisht në mëngjes?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*hay que* — duhet, por nuk thuhet kush duhet ta bëjë. Nëse thua kush duhet ta bëjë, përdoret *tener que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hay que comprar pan.",
+       "Duhet blerë bukë."
+      ],
+      [
+       "Tengo que comprar pan.",
+       "Duhet të blej bukë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no tener que* do të thotë “nuk është e nevojshme”, jo “nuk lejohet”: *No tienes que venir.* — Nuk është e nevojshme të vish. “Nuk të lejohet” është *no puedes* ose *no debes*."
+    }
+   ]
+  },
+  {
+   "title": "*saber* apo *poder*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*saber* — e kam mësuar dhe di ta bëj. *poder* — mundem tani ose më lejohet."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar, pero hoy no puedo.",
+       "Di të notoj, por sot nuk mundem."
+      ],
+      [
+       "La abuela sabe hacer pan.",
+       "Gjyshja di të bëjë bukë."
+      ],
+      [
+       "¿Puedo abrir la ventana?",
+       "A mund ta hap dritaren?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* dhe *sin* + trajta bazë",
+   "b": [
+    {
+     "t": "text",
+     "s": "*para* + trajta bazë — për të bërë diçka. *sin* + trajta bazë — pa bërë diçka."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo las tijeras para cortar el papel.",
+       "Marr gërshërët për të prerë letrën."
+      ],
+      [
+       "Ana sale sin cerrar la puerta.",
+       "Ana del pa mbyllur derën."
+      ],
+      [
+       "Luis trabaja todo el día sin comer.",
+       "Luisi punon gjithë ditën pa ngrënë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kështu thuhet kur të dyja veprimet i bën i njëjti njeri. “Që ti të…” është *para que*; për këtë flet faqja “Kur, që, para se”."
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "*me, te, lo* … mund të ngjiten në fund të trajtës bazë ose të vihen para fjalës së parë: *Acabo de verlo.* = *Lo acabo de ver.* — Sapo e pashë. Me *hay que* ato qëndrojnë vetëm në fund: *Hay que hacerlo.* — Kjo duhet bërë."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Sapo arritëm.",
+       "Acabamos de llegar."
+      ],
+      [
+       "Pusho së luajturi dhe eja të hash!",
+       "¡Deja de jugar y ven a comer!"
+      ],
+      [
+       "Maria fillon të këndojë.",
+       "María empieza a cantar."
+      ],
+      [
+       "Gjyshi zakonisht ngrihet shumë herët. (me *soler*)",
+       "El abuelo suele levantarse muy temprano."
+      ],
+      [
+       "Duhet mbyllur dritarja. (me *hay que*)",
+       "Hay que cerrar la ventana."
+      ],
+      [
+       "Motra ime di t’i bjerë pianos.",
+       "Mi hermana sabe tocar el piano."
+      ],
+      [
+       "Mësoj për të përparuar.",
+       "Estudio para avanzar."
+      ],
+      [
+       "Ai ikën pa thënë asgjë.",
+       "Se va sin decir nada."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 21"
+}

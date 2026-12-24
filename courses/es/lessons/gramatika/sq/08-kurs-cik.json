@@ -1,0 +1,315 @@
+{
+ "id": "pageWhich",
+ "title": "Cili dhe sa",
+ "subtitle": "¿cuál?, ¿qué?, ¡qué…!",
+ "intro": "Me *¿cuál?* pyesim “cili prej tyre?”. Me *¡qué…!* thërrasim “sa bukur!”, “sa i madh!”.",
+ "sections": [
+  {
+   "title": "Cili? Çfarë? Sa…!",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿cuál?*, *¿cuáles?*",
+       "cili, cila? cilët, cilat?",
+       "zgjedhje nga disa; zakonisht pas saj nuk vjen menjëherë një emër"
+      ],
+      [
+       "*¿qué libro?*",
+       "cili libër? çfarë libri?",
+       "menjëherë pas *qué* vjen një emër"
+      ],
+      [
+       "*¡qué grande!*",
+       "sa i madh!",
+       "thirrje"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu mochila?",
+       "Cila është çanta jote?"
+      ],
+      [
+       "¿Qué libro lees?",
+       "Çfarë libri lexon?"
+      ],
+      [
+       "¡Qué grande es el perro!",
+       "Sa i madh është qeni!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tu, tus",
+       "yt, jote; e tu, e tua"
+      ],
+      [
+       "bonito, bonita",
+       "i bukur, e bukur"
+      ],
+      [
+       "el nombre",
+       "emër (i njeriut)"
+      ],
+      [
+       "la dirección",
+       "adresë"
+      ],
+      [
+       "el número de teléfono",
+       "numër telefoni"
+      ],
+      [
+       "preferir",
+       "parapëlqej",
+       "*prefiero*, *prefieres*, *prefiere*"
+      ],
+      [
+       "tarde",
+       "vonë"
+      ],
+      [
+       "el frío",
+       "të ftohtë"
+      ],
+      [
+       "la suerte",
+       "fat"
+      ],
+      [
+       "el zapato",
+       "këpucë"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¿cuál?* — cili prej tyre?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Me *¿cuál?* pyesim kur duhet zgjedhur nga disa. Nëse në përgjigje pret disa, thuaj *¿cuáles?*. Në gjininë mashkullore dhe femërore trajta është e njëjtë."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál quieres, el rojo o el azul?",
+       "Cilin do — të kuqin apo blunë?"
+      ],
+      [
+       "¿Cuál de las casas es más vieja?",
+       "Cila nga shtëpitë është më e vjetër?"
+      ],
+      [
+       "¿Cuáles son tus zapatos?",
+       "Cilat janë këpucët e tua?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Me *¿cuál es…?* pyetet edhe për emrin, adresën ose numrin. Edhe në shqip mund të pyesim kështu: “cila është adresa?”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu nombre?",
+       "Cili është emri yt?"
+      ],
+      [
+       "¿Cuál es tu dirección?",
+       "Cila është adresa jote?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Me *¿qué es…?* kërkohet të shpjegohet çfarë është diçka: *¿Qué es un granero?* — Çfarë është hambari?"
+    }
+   ]
+  },
+  {
+   "title": "Para emrit — *¿qué?*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nëse menjëherë pas fjalës pyetëse vjen një emër, zakonisht thuhet *qué*, edhe kur në shqip pyesim “cili?”. *qué* nuk ndryshon. Parafjala qëndron para saj: *¿en qué…?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué color te gusta más?",
+       "Cila ngjyrë të pëlqen më shumë?"
+      ],
+      [
+       "¿Qué día viene la abuela?",
+       "Cilën ditë vjen gjyshja?"
+      ],
+      [
+       "¿En qué planta vives?",
+       "Në cilin kat jeton?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡qué…!* — sa…!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pas *qué* vihet një mbiemër ose një fjalë si *bien* dhe *tarde*. Pastaj vjen folja."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué altos son los árboles!",
+       "Sa të larta janë pemët!"
+      ],
+      [
+       "¡Qué bien cantas!",
+       "Sa mirë këndon!"
+      ],
+      [
+       "¡Qué tarde es!",
+       "Sa vonë është!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pas *qué* mund të vijë edhe një emër. Nëse emri ka një mbiemër, midis tyre shpesh vihet *más*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué frío!",
+       "Sa ftohtë!"
+      ],
+      [
+       "¡Qué suerte tienes!",
+       "Sa fat që ke!"
+      ],
+      [
+       "¡Qué flores más bonitas!",
+       "Sa lule të bukura!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Thirrje të gatshme që do t’i dëgjosh shpesh:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "¡Qué bien!",
+       "Sa mirë!"
+      ],
+      [
+       "¡Qué pena!",
+       "Sa keq!"
+      ],
+      [
+       "¡Qué rico!",
+       "Sa i shijshëm!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "Fjala shqipe “sa” në spanjisht është dy fjalë të ndryshme. Nëse pyet për numrin ose sasinë, thuaj *cuánto*, *cuánta*, *cuántos*, *cuántas*. Nëse habitesh me një cilësi, thuaj *qué*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuántos años tienes?",
+       "Sa vjeç je?"
+      ],
+      [
+       "¡Qué alto eres!",
+       "Sa i gjatë je!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nëse pyetja është “kush?” dhe flitet për një njeri, thuhet *¿quién?*: *¿Quién canta?* — Kush këndon?"
+    },
+    {
+     "t": "text",
+     "s": "Në pyetje dhe në thirrje *qué*, *cuál* dhe *cuánto* shkruhen me shenjën e theksit."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Cila është shtëpia jote?",
+       "¿Cuál es tu casa?"
+      ],
+      [
+       "Cilët janë çelësat e tu?",
+       "¿Cuáles son tus llaves?"
+      ],
+      [
+       "Çfarë kënge këndon?",
+       "¿Qué canción cantas?"
+      ],
+      [
+       "Cili është numri yt i telefonit?",
+       "¿Cuál es tu número de teléfono?"
+      ],
+      [
+       "Cilin (qen) parapëlqen — të madhin apo të voglin?",
+       "¿Cuál prefieres, el grande o el pequeño?"
+      ],
+      [
+       "Sa e vogël është shtëpia!",
+       "¡Qué pequeña es la casa!"
+      ],
+      [
+       "Sa mirë vizaton!",
+       "¡Qué bien dibujas!"
+      ],
+      [
+       "Sa kopsht i bukur! (me *más*)",
+       "¡Qué jardín más bonito!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 20"
+}

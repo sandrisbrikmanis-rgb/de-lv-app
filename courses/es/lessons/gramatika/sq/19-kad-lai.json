@@ -1,0 +1,343 @@
+{
+ "id": "pageWhenSoThat",
+ "title": "Kur, që, para se",
+ "subtitle": "cuando, para que, antes de que",
+ "intro": "Lidhorja përdoret edhe pas “kur”, kur flitet për të ardhmen, dhe pas “që” e “para se”, kur veprimin e dytë e bën dikush tjetër.",
+ "sections": [
+  {
+   "title": "Përmbledhje e shkurtër",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cuando*",
+       "kur",
+       "lidhorja, nëse kjo ende nuk ka ndodhur"
+      ],
+      [
+       "*para que*",
+       "që, në mënyrë që",
+       "lidhorja"
+      ],
+      [
+       "*antes de que*",
+       "para se",
+       "lidhorja"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando llegues a casa, llámame.",
+       "Kur të arrish në shtëpi, më telefono."
+      ],
+      [
+       "Hablo despacio para que me entiendas.",
+       "Flas ngadalë, që ti të më kuptosh."
+      ],
+      [
+       "Vamos a casa antes de que llueva.",
+       "Shkojmë në shtëpi para se të bjerë shi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cuando",
+       "kur"
+      ],
+      [
+       "para que",
+       "që, në mënyrë që"
+      ],
+      [
+       "antes de",
+       "para se, para"
+      ],
+      [
+       "hasta que",
+       "derisa"
+      ],
+      [
+       "en cuanto",
+       "sapo"
+      ],
+      [
+       "el tiempo",
+       "kohë"
+      ],
+      [
+       "llámame",
+       "më telefono"
+      ],
+      [
+       "entender",
+       "kuptoj"
+      ],
+      [
+       "llover",
+       "bie shi"
+      ],
+      [
+       "lavarse",
+       "lahem"
+      ],
+      [
+       "esperar",
+       "pres"
+      ],
+      [
+       "encender la lámpara",
+       "ndez llambën"
+      ],
+      [
+       "mañana",
+       "nesër"
+      ],
+      [
+       "empezar",
+       "filloj"
+      ],
+      [
+       "terminar",
+       "mbaroj"
+      ],
+      [
+       "vámonos",
+       "ikim"
+      ],
+      [
+       "escríbeme",
+       "më shkruaj"
+      ],
+      [
+       "la música",
+       "muzikë"
+      ],
+      [
+       "ir a dormir",
+       "shkoj të fle"
+      ],
+      [
+       "oír → oiga",
+       "dëgjoj"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Trajta që duhen këtu",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*llegar*",
+      "*volver*",
+      "*poder*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "tú",
+       "llegues",
+       "vuelvas",
+       "puedas"
+      ],
+      [
+       "él / ella",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "nosotros",
+       "lleguemos",
+       "volvamos",
+       "podamos"
+      ],
+      [
+       "vosotros",
+       "lleguéis",
+       "volváis",
+       "podáis"
+      ],
+      [
+       "ellos / ellas",
+       "lleguen",
+       "vuelvan",
+       "puedan"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Trajtat e tjera janë te faqja “Dua që ti të…”."
+    }
+   ]
+  },
+  {
+   "title": "*cuando* — kur",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nëse diçka ndodh zakonisht ose çdo herë, pas *cuando* përdoret e tashmja e zakonshme. Nëse ajo ende do të ndodhë, përdoret lidhorja. Shqipja bën të njëjtin dallim: “kur kam kohë” — “kur të kem kohë”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando tengo tiempo, leo.",
+       "Kur kam kohë, lexoj."
+      ],
+      [
+       "Cuando tenga tiempo, te ayudo.",
+       "Kur të kem kohë, do të të ndihmoj."
+      ],
+      [
+       "Cuando vuelva Pablo, comemos.",
+       "Kur të kthehet Pablo, do të hamë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po kështu përdoren *en cuanto* (sapo) dhe *hasta que* (derisa)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En cuanto llegue Ana, empezamos.",
+       "Sapo të vijë Ana, do të fillojmë."
+      ],
+      [
+       "Espera aquí hasta que vuelva.",
+       "Prit këtu derisa të kthehem."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në pyetje *¿cuándo?* ka shenjë theksi, dhe pas saj kjo trajtë nuk përdoret: *¿Cuándo vienes?* — Kur do të vish?"
+    }
+   ]
+  },
+  {
+   "title": "*para que* — që, në mënyrë që",
+   "b": [
+    {
+     "t": "text",
+     "s": "Një njeri bën diçka që një tjetër të mund të bëjë diçka. Nëse të dyja veprimet i bën i njëjti njeri, mjafton *para* + trajta bazë."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Enciendo la lámpara para que puedas leer.",
+       "E ndez llambën, që ti të mund të lexosh."
+      ],
+      [
+       "Enciendo la lámpara para leer.",
+       "E ndez llambën për të lexuar."
+      ],
+      [
+       "Abro la puerta para que salga el gato.",
+       "E hap derën, që macja të dalë jashtë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*antes de que* — para se",
+   "b": [
+    {
+     "t": "text",
+     "s": "Edhe këtu: nëse vepron dikush tjetër — *antes de que* + lidhorja, nëse vepron i njëjti njeri — *antes de* + trajta bazë."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cierra la ventana antes de que entre el gato.",
+       "Mbylle dritaren para se të hyjë macja."
+      ],
+      [
+       "Limpiamos la cocina antes de que vuelva mamá.",
+       "Do ta pastrojmë kuzhinën para se të kthehet mami."
+      ],
+      [
+       "Me lavo las manos antes de comer.",
+       "I laj duart para se të ha."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "*cuando* dhe *si* ndryshojnë: pas *si* (nëse) mbetet e tashmja e zakonshme. *Si tengo tiempo, te ayudo.* — Nëse kam kohë, do të të ndihmoj. *Cuando tenga tiempo, te ayudo.* — Kur të kem kohë, do të të ndihmoj."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kur të jesh në shtëpi, më shkruaj.",
+       "Cuando estés en casa, escríbeme."
+      ],
+      [
+       "Kur jam në shtëpi, dëgjoj muzikë.",
+       "Cuando estoy en casa, escucho música."
+      ],
+      [
+       "Po ta jap këtë libër, që ti të mësosh.",
+       "Te doy este libro para que estudies."
+      ],
+      [
+       "Ikim para se të vijë mësuesi.",
+       "Vámonos antes de que llegue el profesor."
+      ],
+      [
+       "Sapo të mbaroj, do të të telefonoj.",
+       "En cuanto termine, te llamo."
+      ],
+      [
+       "Gjyshja flet me zë të lartë, që gjyshi ta dëgjojë.",
+       "La abuela habla en voz alta para que el abuelo la oiga."
+      ],
+      [
+       "E mbyll derën para se të shkoj të fle.",
+       "Cierro la puerta antes de ir a dormir."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas faqes “Dua që ti të…”"
+}

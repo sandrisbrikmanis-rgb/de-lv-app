@@ -1,0 +1,354 @@
+{
+ "id": "pageLikeGustar",
+ "title": "Më dhemb, më intereson",
+ "subtitle": "me duele, me interesa",
+ "intro": "Foljen *gustar* e njeh tashmë: *me gusta la sopa* — më pëlqen supa. Pikërisht kështu përdoren edhe disa fjalë të tjera që duhen shpesh.",
+ "sections": [
+  {
+   "title": "Ashtu si *me gusta*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Në shqip themi “më dhemb koka”: dhemb koka, dhe më dhemb mua. Në spanjisht është njësoj: *me duele la cabeza*. Folja përshtatet me atë që dhemb ose që intereson, jo me njeriun."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me duele la cabeza.",
+       "Më dhemb koka."
+      ],
+      [
+       "Me duelen los pies.",
+       "Më dhembin këmbët."
+      ],
+      [
+       "¿Te interesa este libro?",
+       "A të intereson ky libër?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doler (duele, duelen)",
+       "dhemb (më dhemb, më dhembin)"
+      ],
+      [
+       "interesar",
+       "interesoj (më intereson)"
+      ],
+      [
+       "encantar",
+       "pëlqej shumë (më pëlqen shumë)"
+      ],
+      [
+       "importar",
+       "ka rëndësi"
+      ],
+      [
+       "parecer (parece, parecen)",
+       "dukem (më duket, më duken)"
+      ],
+      [
+       "faltar",
+       "mungoj (më mungon)"
+      ],
+      [
+       "quedar bien",
+       "më rri mirë"
+      ],
+      [
+       "quedar grande, pequeño",
+       "më rri i madh, i vogël"
+      ],
+      [
+       "la barriga",
+       "bark"
+      ],
+      [
+       "el deporte",
+       "sport"
+      ],
+      [
+       "la música",
+       "muzikë"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "la idea",
+       "ide"
+      ],
+      [
+       "el dinero",
+       "para (të holla)"
+      ],
+      [
+       "el vestido",
+       "fustan"
+      ],
+      [
+       "la camisa",
+       "këmishë"
+      ],
+      [
+       "los pantalones",
+       "pantallona"
+      ],
+      [
+       "los zapatos",
+       "këpucë"
+      ],
+      [
+       "el vino",
+       "verë (pije)"
+      ],
+      [
+       "aburrido, aburrida",
+       "i mërzitshëm, e mërzitshme"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Si formohet?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "kujt?",
+      "një send",
+      "disa sende"
+     ],
+     "rows": [
+      [
+       "a mí",
+       "me",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ti",
+       "te",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a él / a ella",
+       "le",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a nosotros",
+       "nos",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a vosotros",
+       "os",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ellos / a ellas",
+       "les",
+       "duele",
+       "duelen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*me, te, le* … duhet gjithmonë, kurse *a mí, a ti* … shtohet vetëm kur duam të theksojmë ose të krahasojmë. Nëse njeriu përmendet, para tij vihet *a*, dhe *le* ose *les* zakonisht mbetet. *le* dhe *les* përdoren edhe me mirësjellje: *¿Le duele la cabeza?* — A Ju dhemb koka?"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A Pablo le duele la pierna.",
+       "Pablos i dhemb këmba."
+      ],
+      [
+       "A los niños les encanta la música.",
+       "Fëmijëve u pëlqen shumë muzika."
+      ],
+      [
+       "A mí me interesa el deporte, pero a ella no.",
+       "Mua më intereson sporti, por asaj jo."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* qëndron para *me, te, le*: *No me duele nada.* — Nuk më dhemb asgjë."
+    }
+   ]
+  },
+  {
+   "title": "Intereson, pëlqen, mungon, duket",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me interesa*",
+       "më intereson"
+      ],
+      [
+       "*me encanta*",
+       "më pëlqen shumë"
+      ],
+      [
+       "*me importa*",
+       "ka rëndësi për mua"
+      ],
+      [
+       "*me parece*",
+       "më duket"
+      ],
+      [
+       "*me falta*",
+       "më mungon"
+      ],
+      [
+       "*me da igual*",
+       "për mua është njësoj"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me encanta cantar.",
+       "Më pëlqen shumë të këndoj."
+      ],
+      [
+       "Nos falta dinero.",
+       "Na mungojnë paratë."
+      ],
+      [
+       "La película me parece aburrida.",
+       "Filmi më duket i mërzitshëm."
+      ],
+      [
+       "¿Vino o agua? — Me da igual.",
+       "Verë apo ujë? — Për mua është njësoj."
+      ],
+      [
+       "Me parece que Ana está enferma.",
+       "Më duket se Ana është e sëmurë."
+      ],
+      [
+       "No me importa el dinero.",
+       "Paratë nuk kanë rëndësi për mua."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nëse pas saj vjen trajta bazë e një foljeje, përdoret njëjësi: *me encanta cantar*. Me *encantar* nuk vihet *mucho*, sepse ajo tashmë do të thotë “më pëlqen shumë”."
+    }
+   ]
+  },
+  {
+   "title": "Më rri mirë, i madh, i vogël",
+   "b": [
+    {
+     "t": "text",
+     "s": "Për rroba dhe këpucë thuhet *me queda, me quedan*. Mbiemri përshtatet me sendin."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Este vestido te queda muy bien.",
+       "Ky fustan të rri shumë mirë."
+      ],
+      [
+       "Los zapatos me quedan pequeños.",
+       "Këpucët më rrinë të vogla."
+      ],
+      [
+       "La camisa le queda grande.",
+       "Këmisha i rri e madhe atij."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "“Më intereson” dhe “më dhemb” ndërtohen njësoj në shqip dhe në spanjisht. Në të dyja rastet rreshti është i njëjtë: *me, te, le, nos, os, les*. Prandaj “atij i intereson” është *le interesa*, jo *lo interesa*."
+    },
+    {
+     "t": "text",
+     "s": "Me pjesët e trupit përdoret nyja: *me duele la cabeza*, jo *me duele mi cabeza*. Kujt i dhemb, e tregon tashmë *me*."
+    },
+    {
+     "t": "text",
+     "s": "“Edhe mua” në fjali të tilla është *a mí también*, kurse “as mua” — *a mí tampoco*."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Më dhemb barku.",
+       "Me duele la barriga."
+      ],
+      [
+       "A të dhembin duart?",
+       "¿Te duelen las manos?"
+      ],
+      [
+       "Gjyshit i dhemb shpina.",
+       "Al abuelo le duele la espalda."
+      ],
+      [
+       "Na intereson ky qytet.",
+       "Nos interesa esta ciudad."
+      ],
+      [
+       "Marisë i pëlqejnë shumë lulet. (me *encantar*)",
+       "A María le encantan las flores."
+      ],
+      [
+       "Më duket një ide e mirë.",
+       "Me parece una buena idea."
+      ],
+      [
+       "Më mungojnë dy libra.",
+       "Me faltan dos libros."
+      ],
+      [
+       "Pantallonat më rrinë të mëdha.",
+       "Los pantalones me quedan grandes."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 19"
+}

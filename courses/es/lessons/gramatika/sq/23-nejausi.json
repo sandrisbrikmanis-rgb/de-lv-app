@@ -1,0 +1,299 @@
+{
+ "id": "pageAccident",
+ "title": "Pa dashje: m’u harrua, më ra",
+ "subtitle": "se me ha olvidado, se me cayó",
+ "intro": "Kur diçka ndodh pa dashje, në shqip themi “më ra”. Në spanjisht mendimi është shumë i ngjashëm.",
+ "sections": [
+  {
+   "title": "“Më ra”, jo “e rrëzova”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Thuhet *se*, pastaj *me, te, le* … (më, të, i) dhe folja. Kjo tregon se diçka ndodhi vetë, jo se dikush e deshi."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha caído el vaso.",
+       "Më ra gota."
+      ],
+      [
+       "Se me ha olvidado la llave.",
+       "M’u harrua çelësi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "caerse → *caído*",
+       "bie"
+      ],
+      [
+       "olvidarse",
+       "harrohet (më harrohet)"
+      ],
+      [
+       "romperse → *roto*",
+       "thyhet, prishet"
+      ],
+      [
+       "quemarse",
+       "digjet"
+      ],
+      [
+       "acabarse",
+       "mbaron (më mbaron)"
+      ],
+      [
+       "ocurrirse",
+       "më shkon ndër mend"
+      ],
+      [
+       "ayer",
+       "dje"
+      ],
+      [
+       "las gafas",
+       "syze"
+      ],
+      [
+       "el móvil",
+       "celular"
+      ],
+      [
+       "el café",
+       "kafe"
+      ],
+      [
+       "la idea",
+       "ide"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Si formohet",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me ha caído*",
+       "më ra"
+      ],
+      [
+       "*se te ha caído*",
+       "të ra"
+      ],
+      [
+       "*se le ha caído*",
+       "i ra (atij, asaj)",
+       "edhe “Juve”, kur i thua dikujt *usted*"
+      ],
+      [
+       "*se nos ha caído*",
+       "na ra"
+      ],
+      [
+       "*se os ha caído*",
+       "ju ra"
+      ],
+      [
+       "*se les ha caído*",
+       "u ra (atyre)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*se* nuk ndryshon; ndryshojnë *me, te, le* … Mohimi *no* vihet në krye: *No se me ha olvidado.* — Nuk më është harruar."
+    },
+    {
+     "t": "text",
+     "s": "Folja përshtatet me sendin, jo me njeriun. Një send — *ha*, disa — *han*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha roto el plato.",
+       "M’u thye pjata."
+      ],
+      [
+       "Se me han roto los platos.",
+       "M’u thyen pjatat."
+      ],
+      [
+       "Se te ha olvidado el gorro.",
+       "T’u harrua kapela."
+      ],
+      [
+       "¿Se os han olvidado las llaves?",
+       "A ju harruan çelësat?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nëse njeriu përmendet, para tij vihet *a*, dhe *le* ose *les* mbetet:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A María se le ha caído la cuchara.",
+       "Marisë i ra luga."
+      ],
+      [
+       "A los niños se les ha roto el trineo.",
+       "Fëmijëve iu thye slita."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dje: *se me cayó*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Për atë që ndodhi dje ose më parë, përdoret e shkuara e tipit *canté* (faqja “E shkuara”):"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me cayó* — *se me cayeron*",
+       "më ra — më ranë",
+       "një send — disa"
+      ],
+      [
+       "*se me olvidó* — *se me olvidaron*",
+       "m’u harrua — m’u harruan"
+      ],
+      [
+       "*se me rompió* — *se me rompieron*",
+       "m’u thye — m’u thyen"
+      ],
+      [
+       "*se me quemó* — *se me quemaron*",
+       "m’u dogj — m’u dogjën"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer se me cayeron las gafas al agua.",
+       "Dje më ranë syzet në ujë."
+      ],
+      [
+       "El lunes se le olvidó el cuaderno.",
+       "Të hënën atij iu harrua fletorja."
+      ],
+      [
+       "Ayer se nos quemó la sopa.",
+       "Dje na u dogj supa."
+      ],
+      [
+       "A la abuela se le rompió el espejo.",
+       "Gjyshes iu thye pasqyra."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Edhe tri shprehje të shpeshta",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha acabado el café.",
+       "Më ka mbaruar kafeja."
+      ],
+      [
+       "Se me ha ocurrido una idea.",
+       "Më lindi një ide."
+      ],
+      [
+       "Se me olvidó llamar a Ana.",
+       "M’u harrua t’i telefonoj Anës."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në fjalinë e fundit pas *se me olvidó* vjen trajta bazë: harrova të bëj diçka."
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "Rendi është *se me*, jo *me se*."
+    },
+    {
+     "t": "text",
+     "s": "*He roto el plato.* do të thotë “e theva pjatën”: këtë e bëra unë. *Se me ha roto el plato.* do të thotë “m’u thye pjata”: kështu ndodhi."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "M’u thye gota. (sapo)",
+       "Se me ha roto el vaso."
+      ],
+      [
+       "Sot m’u harrua fletorja.",
+       "Hoy se me ha olvidado el cuaderno."
+      ],
+      [
+       "Dje asaj i ra celulari.",
+       "Ayer se le cayó el móvil."
+      ],
+      [
+       "A t’u harrua çelësi? (sot)",
+       "¿Se te ha olvidado la llave?"
+      ],
+      [
+       "Na ka mbaruar qumështi.",
+       "Se nos ha acabado la leche."
+      ],
+      [
+       "Dje Luisit iu thyen syzet.",
+       "Ayer a Luis se le rompieron las gafas."
+      ],
+      [
+       "Më ranë pjatat. (sapo)",
+       "Se me han caído los platos."
+      ],
+      [
+       "Dje m’u dogj buka.",
+       "Ayer se me quemó el pan."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas faqes “E shkuara”"
+}

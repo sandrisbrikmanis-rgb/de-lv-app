@@ -1,0 +1,382 @@
+{
+ "id": "pageTransport",
+ "title": "Transporti dhe vendi",
+ "subtitle": "en coche, en casa de Ana, lejos de",
+ "intro": "Të shkosh me makinë, të jesh te Ana, të jetosh larg qytetit: këtu parafjala spanjolle shpesh është tjetër nga ajo e shqipes.",
+ "sections": [
+  {
+   "title": "Me çfarë, te kush, sa larg",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Voy a la escuela en autobús.",
+       "Shkoj në shkollë me autobus."
+      ],
+      [
+       "Estoy en casa de Ana.",
+       "Jam te Ana, në shtëpinë e saj."
+      ],
+      [
+       "La escuela está lejos del río.",
+       "Shkolla është larg lumit."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el autobús",
+       "autobus"
+      ],
+      [
+       "el tren",
+       "tren"
+      ],
+      [
+       "el avión",
+       "avion"
+      ],
+      [
+       "la bicicleta, la bici",
+       "biçikletë"
+      ],
+      [
+       "el trabajo",
+       "punë"
+      ],
+      [
+       "la estación",
+       "stacion"
+      ],
+      [
+       "el hotel",
+       "hotel"
+      ],
+      [
+       "la tienda",
+       "dyqan"
+      ],
+      [
+       "viajar",
+       "udhëtoj"
+      ],
+      [
+       "dormir",
+       "fle",
+       "*duermo*, *duerme*"
+      ],
+      [
+       "el médico",
+       "mjek"
+      ],
+      [
+       "mañana",
+       "nesër"
+      ],
+      [
+       "mi",
+       "im, ime"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Me çfarë udhëton? — *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en coche*",
+       "me makinë"
+      ],
+      [
+       "*en autobús*",
+       "me autobus"
+      ],
+      [
+       "*en tren*",
+       "me tren"
+      ],
+      [
+       "*en avión*",
+       "me avion"
+      ],
+      [
+       "*en bici*",
+       "me biçikletë"
+      ],
+      [
+       "*a pie*",
+       "në këmbë"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mjeti i transportit zakonisht thuhet me *en* dhe pa nyjë. *ir* përdoret edhe kur ecim në këmbë, edhe kur udhëtojmë me një mjet."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis va al trabajo en bici.",
+       "Luisi shkon në punë me biçikletë."
+      ],
+      [
+       "Viajamos a España en avión.",
+       "Udhëtojmë për në Spanjë me avion."
+      ],
+      [
+       "Los niños van a la escuela a pie.",
+       "Fëmijët shkojnë në shkollë në këmbë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nëse flitet për një makinë të caktuar, nyja përdoret: *en el coche de Ana* — me makinën e Anës."
+    },
+    {
+     "t": "text",
+     "s": "“Hipi” është *subir a*, “zbres” — *bajar de*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Subimos al tren.",
+       "Hipim në tren."
+      ],
+      [
+       "Bajo del autobús.",
+       "Zbres nga autobusi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Te dikush në shtëpi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en casa* — *en casa de Ana*",
+       "në shtëpi — te Ana",
+       "ku?"
+      ],
+      [
+       "*a casa* — *a casa de Ana*",
+       "për në shtëpi — te Ana",
+       "për ku?"
+      ],
+      [
+       "*de casa* — *de casa de Ana*",
+       "nga shtëpia — nga Ana",
+       "nga ku?"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy comemos en casa de la abuela.",
+       "Sot hamë te gjyshja."
+      ],
+      [
+       "Voy a casa de Luis.",
+       "Shkoj te Luisi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Te mjeku shkojmë pa fjalën *casa*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy al médico.",
+       "Nesër shkoj te mjeku."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Afër, larg, përballë",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cerca de*",
+       "afër, jo larg"
+      ],
+      [
+       "*lejos de*",
+       "larg"
+      ],
+      [
+       "*enfrente de*",
+       "përballë"
+      ],
+      [
+       "*dentro de*",
+       "brenda"
+      ],
+      [
+       "*fuera de*",
+       "jashtë"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Vivo cerca de la estación.",
+       "Jetoj afër stacionit."
+      ],
+      [
+       "La tienda está enfrente del hotel.",
+       "Dyqani është përballë hotelit."
+      ],
+      [
+       "El perro duerme fuera de la casa.",
+       "Qeni fle jashtë shtëpisë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nëse vendi nuk përmendet, *de* nuk duhet: *Vivo cerca.* — Jetoj afër."
+    }
+   ]
+  },
+  {
+   "title": "*aquí*, *ahí*, *allí*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*aquí*",
+       "këtu",
+       "pranë meje"
+      ],
+      [
+       "*ahí*",
+       "aty",
+       "pranë teje ose jo larg"
+      ],
+      [
+       "*allí*",
+       "atje",
+       "më larg nga ne të dy"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aquí está mi mochila.",
+       "Këtu është çanta ime."
+      ],
+      [
+       "¿Qué tienes ahí?",
+       "Çfarë ke aty?"
+      ],
+      [
+       "Allí, en la montaña, hay un molino.",
+       "Atje, në mal, ka një mulli."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Njësoj është me *este*, *ese*, *aquel* (mësimi 9). Në bisedë kufiri midis *ahí* dhe *allí* nuk është i prerë."
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*a pie* — *de pie*",
+       "në këmbë (duke ecur) — në këmbë (jo ulur)"
+      ],
+      [
+       "*ahí* — *hay*",
+       "aty — ka, ndodhet"
+      ],
+      [
+       "*a casa* — *a la casa*",
+       "në shtëpi — te shtëpia (e caktuar)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Shkojmë në qytet me tren.",
+       "Vamos a la ciudad en tren."
+      ],
+      [
+       "Shkojmë në shtëpi në këmbë.",
+       "Vamos a casa a pie."
+      ],
+      [
+       "Sot shkoj te gjyshja.",
+       "Hoy voy a casa de la abuela."
+      ],
+      [
+       "Fëmijët luajnë te Pablo, në shtëpinë e tij.",
+       "Los niños juegan en casa de Pablo."
+      ],
+      [
+       "Ana jeton larg qytetit.",
+       "Ana vive lejos de la ciudad."
+      ],
+      [
+       "Shkolla është afër pyllit.",
+       "La escuela está cerca del bosque."
+      ],
+      [
+       "Ai hipën në autobus.",
+       "Sube al autobús."
+      ],
+      [
+       "Hoteli është përballë stacionit.",
+       "El hotel está enfrente de la estación."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 21"
+}

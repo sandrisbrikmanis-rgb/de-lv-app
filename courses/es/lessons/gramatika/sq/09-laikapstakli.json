@@ -1,0 +1,389 @@
+{
+ "id": "pageWeather",
+ "title": "Moti, uria",
+ "subtitle": "hace frío, llueve, tengo hambre",
+ "intro": "Në shqip themi “bën ftohtë” dhe “kam uri”. Spanjishtja e thotë njësoj: jo me “jam”, por me *hace* (bën) dhe *tengo* (kam).",
+ "sections": [
+  {
+   "title": "Tri mënyra për ta thënë",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "bën ftohtë",
+       "*hace* + emër: si është koha"
+      ],
+      [
+       "*llueve*",
+       "bie shi",
+       "mjafton një fjalë e vetme"
+      ],
+      [
+       "*tengo hambre*",
+       "kam uri",
+       "*tener* + emër: si ndihet njeriu"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy hace frío.",
+       "Sot bën ftohtë."
+      ],
+      [
+       "Llueve mucho.",
+       "Bie shumë shi."
+      ],
+      [
+       "Tengo hambre.",
+       "Kam uri."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el frío",
+       "të ftohtë"
+      ],
+      [
+       "el calor",
+       "vapë, nxehtësi"
+      ],
+      [
+       "el sol",
+       "diell"
+      ],
+      [
+       "el viento",
+       "erë"
+      ],
+      [
+       "el tiempo",
+       "kohë"
+      ],
+      [
+       "la niebla",
+       "mjegull"
+      ],
+      [
+       "llover",
+       "bie shi",
+       "*llueve* — bie shi"
+      ],
+      [
+       "nevar",
+       "bie borë",
+       "*nieva* — bie borë"
+      ],
+      [
+       "el invierno",
+       "dimër"
+      ],
+      [
+       "la nube",
+       "re"
+      ],
+      [
+       "el hambre",
+       "uri (gjinia femërore)"
+      ],
+      [
+       "la sed",
+       "etje"
+      ],
+      [
+       "el sueño",
+       "gjumë"
+      ],
+      [
+       "el miedo",
+       "frikë"
+      ],
+      [
+       "la prisa",
+       "ngut, nxitim"
+      ],
+      [
+       "la razón",
+       "e drejtë; arsye"
+      ],
+      [
+       "frío, fría",
+       "i ftohtë, e ftohtë"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hace* — si është koha",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "bën ftohtë"
+      ],
+      [
+       "*hace calor*",
+       "bën vapë"
+      ],
+      [
+       "*hace sol*",
+       "ka diell"
+      ],
+      [
+       "*hace viento*",
+       "fryn erë"
+      ],
+      [
+       "*hace buen tiempo*",
+       "bën kohë e mirë"
+      ],
+      [
+       "*hace mal tiempo*",
+       "bën kohë e keqe"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Trajta *hace* këtu nuk ndryshon. *bueno* dhe *malo* para *tiempo* e humbin -o: *buen tiempo*, *mal tiempo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué tiempo hace?",
+       "Si është koha?"
+      ],
+      [
+       "En verano hace mucho calor.",
+       "Në verë bën shumë vapë."
+      ],
+      [
+       "Hoy hace sol, pero también hace viento.",
+       "Sot ka diell, por fryn edhe erë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llueve*, *nieva*, *hay niebla*",
+   "b": [
+    {
+     "t": "text",
+     "s": "“Bie shi” është *llover*, “bie borë” — *nevar*. Për motin përdoret vetëm një trajtë: *llueve* (bie shi), *nieva* (bie borë). Për mjegullën dhe retë thuhet *hay*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llueve y los niños están en casa.",
+       "Bie shi, dhe fëmijët janë në shtëpi."
+      ],
+      [
+       "En enero nieva mucho.",
+       "Në janar bie shumë borë."
+      ],
+      [
+       "Hay niebla en el bosque.",
+       "Në pyll ka mjegull."
+      ],
+      [
+       "Hoy hay muchas nubes.",
+       "Sot ka shumë re."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*tengo hambre* — kam uri",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*tener hambre*",
+       "kam uri, dua të ha"
+      ],
+      [
+       "*tener sed*",
+       "kam etje, dua të pi"
+      ],
+      [
+       "*tener sueño*",
+       "kam gjumë, dua të fle"
+      ],
+      [
+       "*tener frío*",
+       "kam ftohtë"
+      ],
+      [
+       "*tener calor*",
+       "kam vapë"
+      ],
+      [
+       "*tener miedo*",
+       "kam frikë"
+      ],
+      [
+       "*tener prisa*",
+       "kam ngut, nxitohem"
+      ],
+      [
+       "*tener razón*",
+       "kam të drejtë"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Zgjedho vetëm *tener*: *tengo, tienes, tiene* … Fjala pas saj nuk ndryshon: burri, gruaja dhe disa njerëz e thonë njësoj."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños tienen hambre.",
+       "Fëmijët kanë uri."
+      ],
+      [
+       "¿Tienes sed?",
+       "A ke etje?"
+      ],
+      [
+       "María tiene frío.",
+       "Maria ka ftohtë."
+      ],
+      [
+       "Tenemos prisa.",
+       "Kemi ngut."
+      ],
+      [
+       "Elena tiene razón.",
+       "Elena ka të drejtë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "“Shumë” këtu është *mucho* ose *mucha*, jo *muy*, sepse *frío*, *hambre*, *sed* janë emra."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mucho*",
+       "*frío, calor, sol, viento, sueño, miedo*"
+      ],
+      [
+       "*mucha*",
+       "*hambre, sed, prisa, razón*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo mucho sueño.",
+       "Kam shumë gjumë."
+      ],
+      [
+       "Pablo tiene mucha sed.",
+       "Pablo ka shumë etje."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "Fjala shqipe “ftohtë” në spanjisht shprehet në tri mënyra. Shiko kush ka ftohtë ose çfarë është e ftohtë:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En la montaña hace frío.",
+       "Në mal bën ftohtë. (moti)"
+      ],
+      [
+       "Tengo frío.",
+       "Kam ftohtë. (njeriu e ndien të ftohtin)"
+      ],
+      [
+       "La sopa está fría.",
+       "Supa është e ftohtë. (një send)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Soy frío* nuk do të thotë “kam ftohtë”: kështu thuhet për një njeri që është i ftohtë me të tjerët."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Sot bën vapë.",
+       "Hoy hace calor."
+      ],
+      [
+       "Në dimër bën shumë ftohtë.",
+       "En invierno hace mucho frío."
+      ],
+      [
+       "Bie shi dhe fryn erë.",
+       "Llueve y hace viento."
+      ],
+      [
+       "Kam shumë uri.",
+       "Tengo mucha hambre."
+      ],
+      [
+       "A keni ngut? (miqve)",
+       "¿Tenéis prisa?"
+      ],
+      [
+       "Gjyshi ka gjumë.",
+       "El abuelo tiene sueño."
+      ],
+      [
+       "Ke të drejtë.",
+       "Tienes razón."
+      ],
+      [
+       "Uji është i ftohtë.",
+       "El agua está fría."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 20"
+}
