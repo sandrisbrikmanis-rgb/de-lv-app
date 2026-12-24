@@ -38,3 +38,9 @@ Viens palīgs tulko, CITS izlasa visu un tikai ziņo (`/home/claude/w/kt/<l>/rev
 - on Mondays / on Sundays (daudzskaitlis) = katru pirmdienu / svētdienu. „very” nepieliek, ja angliski tā nav, un neizlaiž, ja ir.
 - Vārds, kas angliski ir daudzskaitlī/vienskaitlī, mērķvalodā var būt citādi: piezīme ir par ANGĻU vārdu, un apgalvojumam par mērķvalodu jābūt patiesam.
 - Vienu un to pašu kļūdu labo gan k-, gan us-failā.
+- (no PL) „Ēdienu pasūta ar *order*”, „istabu tīra ar *tidy up*”, „kurpes sien ar *tie*” lasās tā, it kā darbību veiktu ar vārdu: raksti „par ēdiena pasūtīšanu saka *order*”. „Vietu norāda ar *in*” → „vietu norāda aiz prievārda *in*”.
+- T rindā „Ja teikumā ir X, runa ir par _darbības vārds_”: ja mērķvalodā aiz „runa ir par / jde o / ide o / radi se o” nevar stāvēt nenoteiksme, raksti „tad tas nozīmē _…_”.
+- „Vārds ir skaitāms / neskaitāms” = gramatikas termins, ne „skaitās / ir svarīgs”. „Ar laiku” = „ar laika norādi”.
+- Ja piezīme ir par ANGĻU vārdu („_Stari_ bieži ir daudzskaitlī”, „_Atcerēties_ ir oficiālāks nekā *remember*”), teikuma priekšmets ir angļu vārds: „nozīmē _stars_ vārds *ray* bieži ir daudzskaitlī”.
+- „britu/amerikāņu angļu valoda” visos failos vienā un tajā pašā formā.
+- Aiz „nozīmē” visu uzskaitījumu (arī „a kā lietvārds – …”) liec tajā pašā locījumā.
