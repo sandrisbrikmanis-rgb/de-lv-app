@@ -62,8 +62,50 @@ def salikt(l):
             elif la[0] in 'xti': q[la[0]][n]=s
             elif la[0]=='e': q['e'][n][1]=s
             else: q['c'][n][1 if la[2]=='m' else 3]=s
+    for i,e,la in STRIP: c((i,e))[la[0]][int(la[1])]=c((i,e))[la[0]][int(la[1])].replace('_','')
     return R,vi
-FIX={'la llave','la pluma','la fianza','el departamento','la pala','la pastilla','la bolsa','la sesión','el campo','el punto','la tesis','el tratamiento','la consulta','suspender'}
+FIX={'la oposición','la cuota','el lugar','el pastel','la llave','la pluma','la fianza','el departamento','la pala','la pastilla','la bolsa','la sesión','el campo','el punto','la tesis','el tratamiento','la consulta','suspender'}
+STRIP={('a2:1379','el sello','i0'),('a1:513','malo','i0'),('b1:40','suspender','i1')}   # violets izņemtai nozīmei
+def kartite(q):
+    '''gala JSON kartīte ar akcentiem (kā cards/nozimes/<l>)'''
+    def ac(s):
+        d={};b=re.findall(r'\*([^*]+)\*',s);p=re.findall(r'_([^_]+)_',s)
+        if b:d['blue']=list(dict.fromkeys(b))
+        if p:d['purple']=list(dict.fromkeys(p))
+        return re.sub(r'[*_]','',s),d
+    A={};o=dict(id=q['id'],level=q['lvl'],es=q['es0'],type='POLY',translation=q['v'],forms=[x.strip() for x in q['f'].split(',')])
+    if q['es']!=q['es0']: o['mx']=q['es']
+    for a,n in (('x','explanation'),): z=[ac(s) for s in q[a]]; o[n]=[u for u,_ in z]; A[n]=[d for _,d in z]
+    z=[(ac(a),ac(b)) for a,b in q['e']]; o['examples']=[{'es':a[0],'lv':b[0]} for a,b in z]; A['examples']=[{'es':a[1],'lv':b[1]} for a,b in z]
+    o['comparison']=[dict(word=a,meaning=b,example=d+' – '+s) for a,b,d,s in q['c']]
+    A['comparison']=[{'word':{'green':[a]},'meaning':{'purple':[y for y in re.split(r'[;,] ',re.sub(r' ?\([^)]*\)','',b)) if y]}} for a,b,d,s in q['c']]
+    for a,n in (('t','tip'),('i','important')): z=[ac(s) for s in q[a]]; o[n]=[u for u,_ in z]; A[n]=[d for _,d in z]
+    o['sectionAccents']=A; return o
+def parb(l):
+    '''gala pārbaude: struktūra pret LV, krāsas, pieturzīmes'''
+    L,_=salikt('lv'); R,_=salikt(l); E=0
+    def er(*a):
+        nonlocal E; E+=1; print('E',l,*a)
+    if set(L)!=set(R): er('kartīšu kopa atšķiras')
+    for k,q in R.items():
+        v=L[k]
+        if len(q['v'].split(' • '))!=len(v['v'].split(' • ')): er(k,'nozīmju skaits',q['v'],'|',v['v'])
+        if len({x.lower() for x in q['v'].split(' • ')})<len(q['v'].split(' • ')): er(k,'vienādas nozīmes',q['v'])
+        for a in 'xti':
+            if len(q[a])!=len(v[a]): er(k,'rindu skaits',a)
+            for j,(s,r) in enumerate(zip(q[a],v[a])):
+                if s.count('*')%2 or s.count('_')%2 or not s.strip(): er(k,a,j,'krāsu zīmes',s)
+        for j,((a,b),(a2,_)) in enumerate(zip(q['e'],v['e'])):
+            if a!=a2: er(k,'e',j,'spāņu teksts',a,a2)
+            if '*' not in a or b.count('_')<2 or b.count('_')%2 or '*' in b: er(k,'e',j,'krāsas',a,'=',b)
+        for j,(a,b) in enumerate(zip(q['c'],v['c'])):
+            if (a[0],a[2])!=(b[0],b[2]): er(k,'c',j,'spāņu teksts')
+            if re.search('[*_]',a[1]+a[3]) or not a[1].strip() or not a[3].strip(): er(k,'c',j,'krāsas vai tukšs',a)
+    print(l,'gala pārbaude: kartītes',len(R),'KĻŪDAS',E); return E
+def buve(l):
+    if parb(l): return
+    R,_=salikt(l); Z=[f'{r[1]}|{r[2]}' for r in G if r[0]=='Z']; os.makedirs('variants/mx/nozimes',exist_ok=True)
+    json.dump({'nerada':Z,'kartites':[kartite(q) for q in R.values()]},open(f'variants/mx/nozimes/{l}.json','w',encoding='utf-8'),ensure_ascii=False,indent=1); print(l,'uzbūvēts',len(R),len(Z))
 def gala(l):
     R,vi=salikt(l); V={(r[1],r[2]) for r in G if r[0]=='V' or (r[0]=='E' and r[3]=='es')}; o=[];n=0
     for k,q in R.items():
@@ -74,4 +116,6 @@ def gala(l):
         for a in 'ti': o+=[f'{a}{j}: {s}' for j,s in enumerate(q[a])]
     os.makedirs(W+'gala',exist_ok=True); open(f'{W}gala/{l}.txt','w').write('\n'.join(o)+'\n'); print(l,n,'kartītes',sum(map(len,o)))
 if __name__=='__main__':
+    if sys.argv[1]=='parb': [parb(l) for l in sys.argv[2:]]
+    if sys.argv[1]=='buve': [buve(l) for l in sys.argv[2:]]
     if sys.argv[1]=='gala': [gala(l) for l in sys.argv[2:]]
