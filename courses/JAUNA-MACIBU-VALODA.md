@@ -20,6 +20,7 @@ Paraugi palīgiem: `courses/en/cards/UZDEVUMS-rakstitajam.md`, `courses/en/cards
 Visu pārējo valodu kursu nodarbībām jāizskatās TIEŠI TĀ kā vācu–latviešu kursā (`data/courseLessons.js`, attēlojums `ui.js` un `style.css`).
 1. Tās pašas sadaļas, nosaukumi un SECĪBA katrā lekcijā; tas pats teikumu, vārdiņu, vingrinājumu un Pārtulko saturs un kartīšu veids; tie paši krāsainie numuri, atveramās sadaļas, tabulas.
 2. Citādi drīkst būt tikai tas, ko prasa mācāmā valoda (gramatika, izruna) un lietotāja agrākie lēmumi (cilvēku vārdi, mūsdienīgi vārdi, varianti). Citu atkāpi vispirms jautā lietotājam.
+   **Vārdiņi un teikumi ir saistīti (lietotājs 2026-12-24):** katra lekcija papildina iepriekšējo ar jauniem vārdiņiem. Teikumos, tekstā, vingrinājumos un Pārtulko drīkst būt tikai vārdi, kas ir šīs vai kādas agrākas lekcijas vārdiņos, un tajā pašā nozīmē. Ja teikums mācāmajā valodā jāpārveido (geht → is stepping), vispirms meklē teikumu ar zināmiem vārdiem, citādi jauno vārdu ieliek tās lekcijas vārdiņos. Pārbaude: `courses/en/tools/check_vocab.py`.
 3. Pirms nodošanas katru lekciju salīdzina ar vācu lekciju blakus (sadaļas, secība, rindu skaits, izskats) un atšķirības ziņo.
 
 ## 0. Lēmumi pirms darba (saskaņot ar lietotāju; spāņu valodai 2026-12-07 bija šādi)
