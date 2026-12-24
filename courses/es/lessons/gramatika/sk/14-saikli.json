@@ -1,0 +1,363 @@
+{
+ "id": "pageConnectors",
+ "title": "Spojky",
+ "subtitle": "por eso, como, aunque, sino",
+ "intro": "Spojky spájajú slová a vety. *y*, *o*, *pero* a *porque* už poznáš. Tu je ešte niekoľko ďalších, ktoré sa používajú veľmi často.",
+ "sections": [
+  {
+   "title": "Krátky prehľad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por eso*",
+       "preto"
+      ],
+      [
+       "*como*",
+       "keďže",
+       "na začiatku vety"
+      ],
+      [
+       "*aunque*",
+       "hoci"
+      ],
+      [
+       "*en cambio*",
+       "naproti tomu, zato"
+      ],
+      [
+       "*ni… ni*",
+       "ani… ani"
+      ],
+      [
+       "*no…, sino*",
+       "nie…, ale"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Estoy enfermo, por eso no trabajo.",
+       "Som chorý, preto nepracujem."
+      ],
+      [
+       "Aunque estoy enfermo, trabajo.",
+       "Hoci som chorý, pracujem."
+      ],
+      [
+       "No tengo ni perro ni gato.",
+       "Nemám ani psa, ani mačku."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hace frío",
+       "je zima"
+      ],
+      [
+       "el tiempo",
+       "čas"
+      ],
+      [
+       "el dinero",
+       "peniaze"
+      ],
+      [
+       "caro",
+       "drahý"
+      ],
+      [
+       "barato",
+       "lacný"
+      ],
+      [
+       "nuevo",
+       "nový"
+      ],
+      [
+       "cansado",
+       "unavený"
+      ],
+      [
+       "la bici",
+       "bicykel"
+      ],
+      [
+       "ir en bici",
+       "ísť na bicykli"
+      ],
+      [
+       "el té",
+       "čaj"
+      ],
+      [
+       "el café",
+       "káva"
+      ],
+      [
+       "beber",
+       "piť"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dôvod: *por eso* a *como*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tú istú myšlienku možno povedať tromi spôsobmi. Po *por eso* nasleduje dôsledok, po *como* a *porque* dôvod."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace frío, por eso cierro la ventana.",
+       "Je zima, preto zatváram okno."
+      ],
+      [
+       "Como hace frío, cierro la ventana.",
+       "Keďže je zima, zatváram okno."
+      ],
+      [
+       "Cierro la ventana porque hace frío.",
+       "Zatváram okno, lebo je zima."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ak *como* znamená „keďže“, dôvod sa hovorí ako prvý. Ak je dôvod na konci vety, používa sa *porque*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Como no tengo coche, voy en bici.",
+       "Keďže nemám auto, idem na bicykli."
+      ],
+      [
+       "Ana quiere avanzar, por eso estudia mucho.",
+       "Ana chce napredovať, preto sa veľa učí."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*como* bez znamienka je aj „ako“ v prirovnaní: *tan alto como yo* — taký vysoký ako ja. V otázke sa píše znamienko: *¿Cómo estás?* — Ako sa máš?"
+    }
+   ]
+  },
+  {
+   "title": "Protiklad: *aunque* a *en cambio*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *aunque* (hoci) sa tu používa bežný prítomný čas, lebo ide o to, čo je naozaj tak. Časť s *aunque* môže byť na začiatku alebo na konci vety."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque la casa es pequeña, nos gusta mucho.",
+       "Hoci je dom malý, veľmi sa nám páči."
+      ],
+      [
+       "Luis juega en el patio aunque hace frío.",
+       "Luis sa hrá na dvore, hoci je zima."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*aunque* môže znamenať aj „aj keby“ a vtedy má sloveso často iný tvar. Hovorí o tom strana „Pochybnosti, želania, pocity“."
+    },
+    {
+     "t": "text",
+     "s": "*en cambio* ukazuje protiklad medzi dvoma ľuďmi alebo dvoma vecami. Oddeľuje sa čiarkami a často stojí za tým, čo sa porovnáva."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano es alto; yo, en cambio, soy bajo.",
+       "Môj brat je vysoký, ja som naproti tomu nízky."
+      ],
+      [
+       "El coche es caro; la bici, en cambio, es barata.",
+       "Auto je drahé, bicykel je naproti tomu lacný."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ni… ni* — ani… ani",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ak *ni… ni* stojí za slovesom, pred slovesom musí byť *no*. Ak sa veta začína slovom *ni*, *no* sa nepoužíva."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo ni tiempo ni dinero.",
+       "Nemám ani čas, ani peniaze."
+      ],
+      [
+       "Hoy no quiero ni leer ni escribir.",
+       "Dnes nechcem ani čítať, ani písať."
+      ],
+      [
+       "Ni Ana ni Pablo tienen coche.",
+       "Ani Ana, ani Pablo nemajú auto."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sino* alebo *pero*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Oboje sa dá do slovenčiny preložiť ako „ale“. *sino* sa používa po zápore, ak druhá časť opravuje prvú: nie to, ale niečo iné. *pero* nič neopravuje, len niečo dodáva."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lápiz no es rojo, sino azul.",
+       "Ceruzka nie je červená, ale modrá."
+      ],
+      [
+       "No es mi hermana, sino mi prima.",
+       "Nie je to moja sestra, ale sesternica."
+      ],
+      [
+       "El lápiz no es nuevo, pero escribe bien.",
+       "Ceruzka nie je nová, ale píše dobre."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ak je po „ale“ ďalšie sloveso s osobnou príponou, hovorí sa *sino que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo no lee, sino que dibuja.",
+       "Pablo nečíta, ale kreslí."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*y* → *e*, *o* → *u*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dve rovnaké hlásky vedľa seba sa ťažko vyslovujú. Preto sa *y* mení na *e*, ak sa ďalšie slovo začína hláskou i (*i-* alebo *hi-*), a *o* sa mení na *u*, ak sa začína hláskou o (*o-* alebo *ho-*)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "padre *e* hijo",
+       "otec a syn"
+      ],
+      [
+       "Ana *e* Inés",
+       "Ana a Inés"
+      ],
+      [
+       "siete *u* ocho",
+       "sedem alebo osem"
+      ],
+      [
+       "mujer *u* hombre",
+       "žena alebo muž"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo e Inés cantan juntos.",
+       "Pablo a Inés spievajú spolu."
+      ],
+      [
+       "El niño tiene siete u ocho años.",
+       "Chlapec má sedem alebo osem rokov."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pred *hie-* zostáva *y*, lebo toto slovo sa začína hláskou j: *agua y hielo* — voda a ľad."
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nemám čas, preto sa nehrám.",
+       "No tengo tiempo, por eso no juego."
+      ],
+      [
+       "Keďže som unavený, zostávam doma.",
+       "Como estoy cansado, me quedo en casa."
+      ],
+      [
+       "Hoci je polievka dobrá, dieťa ju neje.",
+       "Aunque la sopa está buena, el niño no la come."
+      ],
+      [
+       "Nepijem ani čaj, ani kávu.",
+       "No bebo ni té ni café."
+      ],
+      [
+       "Nie je to pes, ale vlk.",
+       "No es un perro, sino un lobo."
+      ],
+      [
+       "Ana sa veľa učí, Luis je naproti tomu lenivý.",
+       "Ana estudia mucho; Luis, en cambio, es perezoso."
+      ],
+      [
+       "María a Isabel pracujú v záhrade.",
+       "María e Isabel trabajan en el jardín."
+      ],
+      [
+       "Dom nie je veľký, ale je svetlý.",
+       "La casa no es grande, pero es luminosa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po 21. lekcii"
+}

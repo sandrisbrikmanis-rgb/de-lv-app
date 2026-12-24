@@ -1,0 +1,354 @@
+{
+ "id": "pageLikeGustar",
+ "title": "Bolí ma, zaujíma ma",
+ "subtitle": "me duele, me interesa",
+ "intro": "Sloveso *gustar* už poznáš: *me gusta la sopa* — chutí mi polievka. Presne tak sa používa ešte niekoľko často potrebných slovies.",
+ "sections": [
+  {
+   "title": "Rovnako ako *me gusta*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po slovensky povieme „bolí ma hlava“: podmetom je hlava, nie človek. V španielčine je to rovnako: *me duele la cabeza*. Sloveso sa zhoduje s tým, čo bolí alebo zaujíma, nie s človekom."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me duele la cabeza.",
+       "Bolí ma hlava."
+      ],
+      [
+       "Me duelen los pies.",
+       "Bolia ma chodidlá."
+      ],
+      [
+       "¿Te interesa este libro?",
+       "Zaujíma ťa táto kniha?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doler (duele, duelen)",
+       "bolieť"
+      ],
+      [
+       "interesar",
+       "zaujímať"
+      ],
+      [
+       "encantar",
+       "veľmi sa páčiť"
+      ],
+      [
+       "importar",
+       "byť dôležitý, záležať na"
+      ],
+      [
+       "parecer (parece, parecen)",
+       "zdať sa, pripadať"
+      ],
+      [
+       "faltar",
+       "chýbať"
+      ],
+      [
+       "quedar bien",
+       "pristať, svedčať"
+      ],
+      [
+       "quedar grande, pequeño",
+       "byť priveľký, primalý"
+      ],
+      [
+       "la barriga",
+       "brucho"
+      ],
+      [
+       "el deporte",
+       "šport"
+      ],
+      [
+       "la música",
+       "hudba"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "la idea",
+       "nápad"
+      ],
+      [
+       "el dinero",
+       "peniaze"
+      ],
+      [
+       "el vestido",
+       "šaty"
+      ],
+      [
+       "la camisa",
+       "košeľa"
+      ],
+      [
+       "los pantalones",
+       "nohavice"
+      ],
+      [
+       "los zapatos",
+       "topánky"
+      ],
+      [
+       "el vino",
+       "víno"
+      ],
+      [
+       "aburrido, aburrida",
+       "nudný, nudná"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ako sa to tvorí?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "komu?",
+      "jedna vec",
+      "viac vecí"
+     ],
+     "rows": [
+      [
+       "a mí",
+       "me",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ti",
+       "te",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a él / a ella",
+       "le",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a nosotros",
+       "nos",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a vosotros",
+       "os",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ellos / a ellas",
+       "les",
+       "duele",
+       "duelen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*me, te, le* … sú nevyhnutné, ale *a mí, a ti* … sa pridávajú len vtedy, keď chceme niečo zdôrazniť alebo porovnať. Ak človeka pomenujeme, kladie sa pred neho *a* a *le* alebo *les* zvyčajne zostáva. *le* a *les* sa používajú aj zdvorilo: *¿Le duele la cabeza?* — Bolí Vás hlava?"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A Pablo le duele la pierna.",
+       "Pabla bolí noha."
+      ],
+      [
+       "A los niños les encanta la música.",
+       "Deťom sa veľmi páči hudba."
+      ],
+      [
+       "A mí me interesa el deporte, pero a ella no.",
+       "Mňa šport zaujíma, ale ju nie."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* stojí pred *me, te, le*: *No me duele nada.* — Nič ma nebolí."
+    }
+   ]
+  },
+  {
+   "title": "Zaujíma, páči sa, chýba, zdá sa",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me interesa*",
+       "zaujíma ma"
+      ],
+      [
+       "*me encanta*",
+       "veľmi sa mi páči"
+      ],
+      [
+       "*me importa*",
+       "je pre mňa dôležité, záleží mi na tom"
+      ],
+      [
+       "*me parece*",
+       "zdá sa mi"
+      ],
+      [
+       "*me falta*",
+       "chýba mi"
+      ],
+      [
+       "*me da igual*",
+       "je mi to jedno"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me encanta cantar.",
+       "Veľmi rád spievam."
+      ],
+      [
+       "Nos falta dinero.",
+       "Chýbajú nám peniaze."
+      ],
+      [
+       "La película me parece aburrida.",
+       "Film sa mi zdá nudný."
+      ],
+      [
+       "¿Vino o agua? — Me da igual.",
+       "Víno alebo vodu? — Je mi to jedno."
+      ],
+      [
+       "Me parece que Ana está enferma.",
+       "Zdá sa mi, že Ana je chorá."
+      ],
+      [
+       "No me importa el dinero.",
+       "Peniaze nie sú pre mňa dôležité."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ak nasleduje neurčitok, sloveso je v jednotnom čísle: *me encanta cantar*. K slovesu *encantar* sa nepridáva *mucho*, lebo už samo znamená „veľmi sa páčiť“."
+    }
+   ]
+  },
+  {
+   "title": "Pristane, priveľké, primalé",
+   "b": [
+    {
+     "t": "text",
+     "s": "O oblečení a topánkach sa hovorí *me queda, me quedan*. Prídavné meno sa zhoduje s vecou."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Este vestido te queda muy bien.",
+       "Tieto šaty ti veľmi pristanú."
+      ],
+      [
+       "Los zapatos me quedan pequeños.",
+       "Topánky sú mi malé."
+      ],
+      [
+       "La camisa le queda grande.",
+       "Košeľa mu je veľká."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po slovensky je „zaujíma ma“, ale „páči sa mi“. V španielčine je v oboch prípadoch ten istý rad: *me, te, le, nos, os, les*. Preto „zaujíma ho“ je *le interesa*, nie *lo interesa*."
+    },
+    {
+     "t": "text",
+     "s": "Pri častiach tela sa používa člen: *me duele la cabeza*, nie *me duele mi cabeza*. Koho to bolí, ukazuje už *me*."
+    },
+    {
+     "t": "text",
+     "s": "„Aj mňa“ alebo „aj mne“ je v takýchto vetách *a mí también*, „ani mňa“ alebo „ani mne“ je *a mí tampoco*."
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Bolí ma brucho.",
+       "Me duele la barriga."
+      ],
+      [
+       "Bolia ťa ruky? (len po zápästie)",
+       "¿Te duelen las manos?"
+      ],
+      [
+       "Starého otca bolí chrbát.",
+       "Al abuelo le duele la espalda."
+      ],
+      [
+       "Zaujíma nás toto mesto.",
+       "Nos interesa esta ciudad."
+      ],
+      [
+       "Maríi sa veľmi páčia kvety.",
+       "A María le encantan las flores."
+      ],
+      [
+       "Pripadá mi to ako dobrý nápad.",
+       "Me parece una buena idea."
+      ],
+      [
+       "Chýbajú mi dve knihy.",
+       "Me faltan dos libros."
+      ],
+      [
+       "Nohavice sú mi veľké.",
+       "Los pantalones me quedan grandes."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po 19. lekcii"
+}

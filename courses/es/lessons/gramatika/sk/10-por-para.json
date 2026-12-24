@@ -1,0 +1,278 @@
+{
+ "id": "pagePorPara",
+ "title": "Por a para",
+ "subtitle": "por ti, para ti",
+ "intro": "*para* ukazuje, pre koho alebo na aký účel je niečo určené. *por* ukazuje dôvod, cenu alebo cestu.",
+ "sections": [
+  {
+   "title": "Hlavný rozdiel",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*para*",
+       "pre koho? na aký účel?",
+       "cieľ, príjemca, termín"
+      ],
+      [
+       "*por*",
+       "prečo? za koľko? kadiaľ?",
+       "dôvod, cena, cesta"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El regalo es para Ana.",
+       "Darček je pre Anu."
+      ],
+      [
+       "Lo hago por Ana.",
+       "Robím to kvôli Ane."
+      ],
+      [
+       "Paseamos por el bosque.",
+       "Prechádzame sa po lese."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el regalo",
+       "darček"
+      ],
+      [
+       "pasear",
+       "prechádzať sa"
+      ],
+      [
+       "el español",
+       "španielčina"
+      ],
+      [
+       "la tarea",
+       "úloha, domáca úloha"
+      ],
+      [
+       "la lluvia",
+       "dážď"
+      ],
+      [
+       "la ayuda",
+       "pomoc"
+      ],
+      [
+       "el euro",
+       "euro"
+      ],
+      [
+       "el teléfono",
+       "telefón"
+      ],
+      [
+       "mi",
+       "môj, moja, moje"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* — pre koho a na aký účel",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Compro flores para mi madre.",
+       "Kupujem kvety pre svoju matku. (príjemca)"
+      ],
+      [
+       "Ana estudia español para trabajar en España.",
+       "Ana sa učí po španielsky, aby mohla pracovať v Španielsku. (cieľ)"
+      ],
+      [
+       "El vaso es para el agua.",
+       "Pohár je na vodu. (na čo je určený)"
+      ],
+      [
+       "La tarea es para el lunes.",
+       "Úloha je na pondelok. (termín)"
+      ],
+      [
+       "Para mí, es el mejor libro.",
+       "Podľa mňa je to najlepšia kniha. (názor)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ak oba deje robí ten istý človek, za *para* stojí sloveso v neurčitku: *para trabajar* — aby pracoval."
+    }
+   ]
+  },
+  {
+   "title": "*por* — dôvod, cena, cesta",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salimos por la lluvia.",
+       "Pre dážď nejdeme von. (dôvod)"
+      ],
+      [
+       "Gracias por la ayuda.",
+       "Ďakujem za pomoc. (za čo sa ďakuje)"
+      ],
+      [
+       "Compro el libro por diez euros.",
+       "Kupujem knihu za desať eur. (cena)"
+      ],
+      [
+       "El gato entra por la ventana.",
+       "Mačka vchádza oknom. (cesta)"
+      ],
+      [
+       "Hablo con la abuela por teléfono.",
+       "Hovorím so starou mamou cez telefón. (spôsob komunikácie)"
+      ],
+      [
+       "Luis está enfermo y hoy trabajo por él.",
+       "Luis je chorý a dnes pracujem zaňho. (namiesto niekoho)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Hotové výrazy s *por*:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "por eso",
+       "preto"
+      ],
+      [
+       "por favor",
+       "prosím"
+      ],
+      [
+       "por ejemplo",
+       "napríklad"
+      ],
+      [
+       "por fin",
+       "konečne"
+      ],
+      [
+       "por la mañana",
+       "ráno"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jedno slovo mení význam",
+   "b": [
+    {
+     "t": "text",
+     "s": "V týchto dvojiciach sa líši len *por* a *para*, ale význam je iný."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué estudias?",
+       "Prečo sa učíš? (dôvod)"
+      ],
+      [
+       "¿Para qué estudias?",
+       "S akým cieľom sa učíš?"
+      ],
+      [
+       "Lo hago por ti.",
+       "Robím to kvôli tebe."
+      ],
+      [
+       "Lo hago para ti.",
+       "Robím to pre teba. (ty to dostaneš)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Slovenské „pre“ môže byť *para* (darček pre Anu) aj *por* (pre dážď). Keď sa hovorí o nejakej téme, používa sa *hablar de*: *Hablamos de la casa.* — Hovoríme o dome."
+    },
+    {
+     "t": "text",
+     "s": "„Aby pracoval“ je *para trabajar*, nie *por trabajar*."
+    },
+    {
+     "t": "text",
+     "s": "*porque* (lebo) sa píše spolu, ale otázka *¿por qué?* (prečo?) dvoma slovami a so znamienkom prízvuku."
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "List je pre starého otca.",
+       "La carta es para el abuelo."
+      ],
+      [
+       "Kupujem jablká za dve eurá.",
+       "Compro manzanas por dos euros."
+      ],
+      [
+       "Ďakujem za knihu.",
+       "Gracias por el libro."
+      ],
+      [
+       "Pes vychádza dverami.",
+       "El perro sale por la puerta."
+      ],
+      [
+       "Luis pracuje, aby si kúpil auto.",
+       "Luis trabaja para comprar un coche."
+      ],
+      [
+       "Robím to kvôli deťom.",
+       "Lo hago por los niños."
+      ],
+      [
+       "Som chorý, preto dnes nepracujem.",
+       "Estoy enfermo, por eso hoy no trabajo."
+      ],
+      [
+       "Táto taška je určená tebe.",
+       "Esta mochila es para ti."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po 21. lekcii"
+}

@@ -1,0 +1,343 @@
+{
+ "id": "pageWhenSoThat",
+ "title": "Keď, aby, skôr než",
+ "subtitle": "cuando, para que, antes de que",
+ "intro": "Subjunktív sa používa aj po „keď“, ak ide o budúcnosť, a po „aby“ a „skôr než“, ak druhý dej robí niekto iný.",
+ "sections": [
+  {
+   "title": "Krátky prehľad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cuando*",
+       "keď",
+       "subjunktív, ak sa to ešte len stane"
+      ],
+      [
+       "*para que*",
+       "aby",
+       "subjunktív"
+      ],
+      [
+       "*antes de que*",
+       "skôr než",
+       "subjunktív"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando llegues a casa, llámame.",
+       "Keď prídeš domov, zavolaj mi."
+      ],
+      [
+       "Hablo despacio para que me entiendas.",
+       "Hovorím pomaly, aby si mi rozumel."
+      ],
+      [
+       "Vamos a casa antes de que llueva.",
+       "Poďme domov, skôr než začne pršať."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cuando",
+       "keď"
+      ],
+      [
+       "para que",
+       "aby"
+      ],
+      [
+       "antes de",
+       "pred, skôr než"
+      ],
+      [
+       "hasta que",
+       "kým, až kým"
+      ],
+      [
+       "en cuanto",
+       "len čo, hneď ako"
+      ],
+      [
+       "el tiempo",
+       "čas"
+      ],
+      [
+       "llámame",
+       "zavolaj mi"
+      ],
+      [
+       "entender",
+       "rozumieť"
+      ],
+      [
+       "llover",
+       "pršať"
+      ],
+      [
+       "lavarse",
+       "umývať sa"
+      ],
+      [
+       "esperar",
+       "čakať"
+      ],
+      [
+       "encender la lámpara",
+       "zapnúť lampu"
+      ],
+      [
+       "mañana",
+       "zajtra"
+      ],
+      [
+       "empezar",
+       "začať"
+      ],
+      [
+       "terminar",
+       "skončiť, dokončiť"
+      ],
+      [
+       "vámonos",
+       "poďme (preč)"
+      ],
+      [
+       "escríbeme",
+       "napíš mi"
+      ],
+      [
+       "la música",
+       "hudba"
+      ],
+      [
+       "ir a dormir",
+       "ísť spať"
+      ],
+      [
+       "oír → oiga",
+       "počuť"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tvary, ktoré sa ti tu zídu",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*llegar*",
+      "*volver*",
+      "*poder*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "tú",
+       "llegues",
+       "vuelvas",
+       "puedas"
+      ],
+      [
+       "él / ella",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "nosotros",
+       "lleguemos",
+       "volvamos",
+       "podamos"
+      ],
+      [
+       "vosotros",
+       "lleguéis",
+       "volváis",
+       "podáis"
+      ],
+      [
+       "ellos / ellas",
+       "lleguen",
+       "vuelvan",
+       "puedan"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ostatné tvary sú na strane „Chcem, aby si…“."
+    }
+   ]
+  },
+  {
+   "title": "*cuando* — keď",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ak sa niečo deje zvyčajne alebo zakaždým, po *cuando* sa používa bežný prítomný čas. Ak sa to ešte len stane, používa sa subjunktív. Po slovensky je vtedy zvyčajne budúci čas: „keď prídem“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando tengo tiempo, leo.",
+       "Keď mám čas, čítam."
+      ],
+      [
+       "Cuando tenga tiempo, te ayudo.",
+       "Keď budem mať čas, pomôžem ti."
+      ],
+      [
+       "Cuando vuelva Pablo, comemos.",
+       "Keď sa vráti Pablo, budeme jesť."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Rovnako sa používa *en cuanto* (len čo) a *hasta que* (kým, až kým)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En cuanto llegue Ana, empezamos.",
+       "Len čo príde Ana, začneme."
+      ],
+      [
+       "Espera aquí hasta que vuelva.",
+       "Počkaj tu, kým sa nevrátim."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V otázke je *¿cuándo?* (kedy?) so znamienkom a tento tvar sa po ňom nepoužíva: *¿Cuándo vienes?* — Kedy prídeš?"
+    }
+   ]
+  },
+  {
+   "title": "*para que* — aby",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jeden človek niečo robí, aby iný mohol urobiť niečo ďalšie. Ak oba deje robí ten istý človek, stačí *para* + neurčitok."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Enciendo la lámpara para que puedas leer.",
+       "Zapínam lampu, aby si mohol čítať."
+      ],
+      [
+       "Enciendo la lámpara para leer.",
+       "Zapínam lampu, aby som mohol čítať."
+      ],
+      [
+       "Abro la puerta para que salga el gato.",
+       "Otváram dvere, aby mačka vyšla von."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*antes de que* — skôr než",
+   "b": [
+    {
+     "t": "text",
+     "s": "Aj tu: druhý dej robí niekto iný — *antes de que* + subjunktív, oba deje robí ten istý človek — *antes de* + neurčitok."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cierra la ventana antes de que entre el gato.",
+       "Zatvor okno, skôr než vojde mačka."
+      ],
+      [
+       "Limpiamos la cocina antes de que vuelva mamá.",
+       "Vyčistíme kuchyňu, skôr než sa vráti mama."
+      ],
+      [
+       "Me lavo las manos antes de comer.",
+       "Umývam si ruky pred jedlom."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "*cuando* a *si* sa líšia: po *si* (ak) zostáva bežný prítomný čas. *Si tengo tiempo, te ayudo.* — Ak budem mať čas, pomôžem ti. *Cuando tenga tiempo, te ayudo.* — Keď budem mať čas, pomôžem ti."
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Keď budeš doma, napíš mi.",
+       "Cuando estés en casa, escríbeme."
+      ],
+      [
+       "Keď som doma, počúvam hudbu.",
+       "Cuando estoy en casa, escucho música."
+      ],
+      [
+       "Dávam ti túto knihu, aby si sa učil.",
+       "Te doy este libro para que estudies."
+      ],
+      [
+       "Poďme, skôr než príde učiteľ.",
+       "Vámonos antes de que llegue el profesor."
+      ],
+      [
+       "Len čo skončím, zavolám ti.",
+       "En cuanto termine, te llamo."
+      ],
+      [
+       "Stará mama hovorí nahlas, aby ju starý otec počul.",
+       "La abuela habla en voz alta para que el abuelo la oiga."
+      ],
+      [
+       "Zatváram dvere, skôr než idem spať.",
+       "Cierro la puerta antes de ir a dormir."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po strane „Chcem, aby si…“"
+}

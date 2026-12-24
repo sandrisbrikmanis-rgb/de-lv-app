@@ -1,0 +1,381 @@
+{
+ "id": "pageReflexive",
+ "title": "Sloveso so se a bez se",
+ "subtitle": "levantar — levantarse, ir — irse",
+ "intro": "Po slovensky sa povie „umývať“ a „umývať sa“. Po španielsky sa tiež pridáva malé slovko, ale mení sa podľa osoby a niekedy sa zmení aj význam.",
+ "sections": [
+  {
+   "title": "Niekomu inému, alebo sebe?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bez *se* niekto robí niečo s iným človekom alebo vecou. So *se* sa to týka jeho samého."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Levanto la silla.",
+       "Zdvíham stoličku."
+      ],
+      [
+       "Me levanto.",
+       "Vstávam."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Slovko sa mení podľa osoby: *me, te, se, nos, os, se* (8. lekcia); slovenské „sa“ zostáva rovnaké. V slovníku sa píše *levantarse*, ale vo vete sa hovorí *me levanto, te levantas*."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "despertar → *despierto*",
+       "budiť"
+      ],
+      [
+       "acostar → *acuesto*",
+       "uložiť do postele, ukladať spať"
+      ],
+      [
+       "lavar",
+       "umývať"
+      ],
+      [
+       "vestir → *visto*",
+       "obliekať"
+      ],
+      [
+       "dormir → *duermo*",
+       "spať"
+      ],
+      [
+       "parecer",
+       "zdať sa, vyzerať"
+      ],
+      [
+       "el café",
+       "kaviareň (aj káva)"
+      ],
+      [
+       "cansado, cansada",
+       "unavený, unavená"
+      ],
+      [
+       "temprano",
+       "skoro, zavčasu"
+      ],
+      [
+       "tarde",
+       "neskoro, neskorý"
+      ],
+      [
+       "siempre",
+       "vždy"
+      ],
+      [
+       "su",
+       "jeho, jej; svoj"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Zobudiť — zobudiť sa",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*levantar* — *levantarse*",
+       "zdvihnúť — vstať"
+      ],
+      [
+       "*sentar* — *sentarse*",
+       "posadiť — sadnúť si"
+      ],
+      [
+       "*despertar* — *despertarse*",
+       "zobudiť — zobudiť sa"
+      ],
+      [
+       "*acostar* — *acostarse*",
+       "uložiť do postele — ísť spať"
+      ],
+      [
+       "*lavar* — *lavarse*",
+       "umývať — umývať sa"
+      ],
+      [
+       "*vestir* — *vestirse*",
+       "obliekať — obliekať sa"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre despierta a los niños.",
+       "Matka budí deti."
+      ],
+      [
+       "Los niños se despiertan.",
+       "Deti sa budia."
+      ],
+      [
+       "Acostamos a la niña.",
+       "Ukladáme dievča do postele."
+      ],
+      [
+       "Nos acostamos tarde.",
+       "Chodíme spať neskoro."
+      ],
+      [
+       "Lavo el coche.",
+       "Umývam auto."
+      ],
+      [
+       "Me lavo las manos.",
+       "Umývam si ruky."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pomocou *se* možno povedať aj to, že sa s vecou niečo deje akoby samo od seba:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana abre la puerta.",
+       "Ana otvára dvere."
+      ],
+      [
+       "La puerta se abre.",
+       "Dvere sa otvárajú."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Iný význam",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tieto dvojice sa radšej nauč po jednej: so *se* je význam iný."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llamar* — *llamarse*",
+       "volať, telefonovať — volať sa"
+      ],
+      [
+       "*ir* — *irse*",
+       "ísť — odísť, ísť preč"
+      ],
+      [
+       "*dormir* — *dormirse*",
+       "spať — zaspať"
+      ],
+      [
+       "*poner* — *ponerse*",
+       "položiť — obliecť si, nasadiť si"
+      ],
+      [
+       "*quedar con* — *quedarse*",
+       "dohodnúť si stretnutie s — zostať"
+      ],
+      [
+       "*parecer* — *parecerse a*",
+       "vyzerať, zdať sa — podobať sa na"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*irse*",
+      "*dormirse*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "me voy",
+       "me duermo"
+      ],
+      [
+       "tú",
+       "te vas",
+       "te duermes"
+      ],
+      [
+       "él / ella",
+       "se va",
+       "se duerme"
+      ],
+      [
+       "nosotros",
+       "nos vamos",
+       "nos dormimos"
+      ],
+      [
+       "vosotros",
+       "os vais",
+       "os dormís"
+      ],
+      [
+       "ellos / ellas",
+       "se van",
+       "se duermen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llamo a mi hermana.",
+       "Volám svojej sestre."
+      ],
+      [
+       "Mi hermana se llama Elena.",
+       "Moja sestra sa volá Elena."
+      ],
+      [
+       "Voy a la escuela.",
+       "Idem do školy."
+      ],
+      [
+       "Ya es tarde, me voy.",
+       "Už je neskoro, idem preč."
+      ],
+      [
+       "El abuelo duerme.",
+       "Starý otec spí."
+      ],
+      [
+       "El abuelo se duerme en el sofá.",
+       "Starý otec zaspáva na pohovke."
+      ],
+      [
+       "Pongo el gorro en la mesa.",
+       "Kladiem čiapku na stôl."
+      ],
+      [
+       "Me pongo el gorro.",
+       "Nasadzujem si čiapku."
+      ],
+      [
+       "Hoy quedo con Pablo en el café.",
+       "Dnes mám stretnutie s Pablom v kaviarni."
+      ],
+      [
+       "Hoy me quedo en casa.",
+       "Dnes zostávam doma."
+      ],
+      [
+       "Luis parece cansado.",
+       "Luis vyzerá unavene."
+      ],
+      [
+       "Luis se parece a su padre.",
+       "Luis sa podobá na svojho otca."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*comer* a *comerse*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pri *comer* a *beber* slovko *se* ukazuje, že sa všetko zje alebo vypije. Používa sa vtedy, keď sa povie, čo alebo koľko."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo come pan.",
+       "Pablo je chlieb."
+      ],
+      [
+       "Pablo se come todo el pan.",
+       "Pablo zje všetok chlieb."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Slovenské „sa“ neznamená vždy *se*. Bez *se* je *jugar* (hrať sa), *estudiar* (učiť sa), *volver* (vrátiť sa). A naopak: *quedarse* (zostať) a *dormirse* (zaspať) majú *se*, hoci po slovensky tam „sa“ nie je."
+    },
+    {
+     "t": "text",
+     "s": "Aj pri neurčitku sa slovko mení podľa osoby: *Quiero irme.* — Chcem ísť preč. *Tienes que levantarte.* — Musíš vstať."
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Budím sa skoro.",
+       "Me despierto temprano."
+      ],
+      [
+       "Otec budí Elenu.",
+       "El padre despierta a Elena."
+      ],
+      [
+       "Ako sa voláš?",
+       "¿Cómo te llamas?"
+      ],
+      [
+       "Ideme preč.",
+       "Nos vamos."
+      ],
+      [
+       "Dieťa zaspáva.",
+       "El niño se duerme."
+      ],
+      [
+       "Zostávaš dnes doma?",
+       "¿Te quedas hoy en casa?"
+      ],
+      [
+       "Ana umýva psa.",
+       "Ana lava al perro."
+      ],
+      [
+       "Vždy si sadá k oknu.",
+       "Siempre se sienta junto a la ventana."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po 21. lekcii"
+}

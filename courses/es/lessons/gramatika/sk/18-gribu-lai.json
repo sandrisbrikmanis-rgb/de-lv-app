@@ -1,0 +1,471 @@
+{
+ "id": "pageWish",
+ "title": "Chcem, aby si…",
+ "subtitle": "quiero que vengas",
+ "intro": "Ak chcem, aby niečo urobil niekto iný, druhé sloveso má v španielčine iný tvar. Tento tvar sa volá *subjuntivo*, po slovensky subjunktív.",
+ "sections": [
+  {
+   "title": "Krátky prehľad",
+   "b": [
+    {
+     "t": "text",
+     "s": "Chcem niečo urobiť sám — neurčitok. Chcem, aby to urobil niekto iný — *que* + subjunktív."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero cantar.",
+       "Chcem spievať."
+      ],
+      [
+       "Quiero que cantes.",
+       "Chcem, aby si spieval."
+      ],
+      [
+       "Espero que estés bien.",
+       "Dúfam, že sa máš dobre."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Časť tvarov už poznáš zo zdvorilého rozkazu v 7. lekcii: *¡cante!*, *¡abra!*, *¡venga!*. Tento tvar je aj vo frázach *¡Que estés sano!* a *¡No hables en voz baja!*."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "esperar",
+       "dúfať (aj: čakať)"
+      ],
+      [
+       "necesitar",
+       "potrebovať"
+      ],
+      [
+       "aconsejar",
+       "radiť, odporúčať"
+      ],
+      [
+       "pedir",
+       "prosiť, žiadať"
+      ],
+      [
+       "pido, pide",
+       "prosím, prosí"
+      ],
+      [
+       "importante",
+       "dôležité, dôležitý"
+      ],
+      [
+       "es importante que",
+       "je dôležité, aby"
+      ],
+      [
+       "mejor",
+       "lepšie, lepší"
+      ],
+      [
+       "es mejor que",
+       "je lepšie, aby"
+      ],
+      [
+       "la verdad",
+       "pravda"
+      ],
+      [
+       "el tiempo",
+       "čas"
+      ],
+      [
+       "mañana",
+       "zajtra"
+      ],
+      [
+       "temprano",
+       "skoro, zavčasu"
+      ],
+      [
+       "ir al médico",
+       "ísť k lekárovi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pravidelné tvary",
+   "b": [
+    {
+     "t": "text",
+     "s": "Prípony si akoby vymenili miesto: slovesá na *-ar* majú *e*, slovesá na *-er* a *-ir* majú *a*. Tvary *yo* a *él / ella* sú rovnaké."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "tú",
+       "cantes",
+       "comas",
+       "vivas"
+      ],
+      [
+       "él / ella",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "nosotros",
+       "cantemos",
+       "comamos",
+       "vivamos"
+      ],
+      [
+       "vosotros",
+       "cantéis",
+       "comáis",
+       "viváis"
+      ],
+      [
+       "ellos / ellas",
+       "canten",
+       "coman",
+       "vivan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quiere que los niños coman la sopa.",
+       "Matka chce, aby deti jedli polievku."
+      ],
+      [
+       "El profesor quiere que hablemos en voz alta.",
+       "Učiteľ chce, aby sme hovorili nahlas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Niekedy sa mení písmeno, aby hláska zostala rovnaká: *llegar* → *llegue*, *buscar* → *busque*, *coger* → *coja*."
+    }
+   ]
+  },
+  {
+   "title": "Nepravidelné tvary",
+   "b": [
+    {
+     "t": "text",
+     "s": "Často pomôže tvar *yo* v prítomnom čase. Odtrhni *-o* a pridaj *-a, -as, -a* …: *tengo* → *tenga*, *hago* → *haga*, *vengo* → *venga*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*tener*",
+      "*hacer*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "tú",
+       "tengas",
+       "hagas",
+       "vengas"
+      ],
+      [
+       "él / ella",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "tengamos",
+       "hagamos",
+       "vengamos"
+      ],
+      [
+       "vosotros",
+       "tengáis",
+       "hagáis",
+       "vengáis"
+      ],
+      [
+       "ellos / ellas",
+       "tengan",
+       "hagan",
+       "vengan"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decir → *diga*",
+       "povedať"
+      ],
+      [
+       "salir → *salga*",
+       "vyjsť von"
+      ],
+      [
+       "poner → *ponga*",
+       "položiť"
+      ],
+      [
+       "ver → *vea*",
+       "vidieť"
+      ],
+      [
+       "saber → *sepa*",
+       "vedieť",
+       "treba sa naučiť, týmto pravidlom sa neriadi"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tvary slovies *ser* a *ir* sa treba naučiť. Pri tvaroch *estar* si všímaj znamienko: *esté*, ale *estemos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*estar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "tú",
+       "seas",
+       "vayas",
+       "estés"
+      ],
+      [
+       "él / ella",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "seamos",
+       "vayamos",
+       "estemos"
+      ],
+      [
+       "vosotros",
+       "seáis",
+       "vayáis",
+       "estéis"
+      ],
+      [
+       "ellos / ellas",
+       "sean",
+       "vayan",
+       "estén"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pri slovesách na *-ar* a *-er* s *ie* a *ue* je zmena rovnaká ako v prítomnom čase: *cerrar* → *cierre*, ale *cerremos*; *poder* → *pueda*, ale *podamos*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito que vengas mañana.",
+       "Potrebujem, aby si zajtra prišiel."
+      ],
+      [
+       "Quiero que seas feliz.",
+       "Chcem, aby si bol šťastný."
+      ],
+      [
+       "La abuela quiere que Pablo vaya a la escuela.",
+       "Stará mama chce, aby Pablo chodil do školy."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Po ktorých slovesách sa používa?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po slovesách, ktorými niekto niečo chce, prosí, radí alebo dúfa, ak druhý dej robí niekto iný."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*querer que*",
+       "chcieť, aby"
+      ],
+      [
+       "*necesitar que*",
+       "potrebovať, aby"
+      ],
+      [
+       "*pedir que*",
+       "prosiť, aby"
+      ],
+      [
+       "*aconsejar que*",
+       "radiť, aby"
+      ],
+      [
+       "*esperar que*",
+       "dúfať, že"
+      ],
+      [
+       "*es importante que*",
+       "je dôležité, aby"
+      ],
+      [
+       "*es mejor que*",
+       "je lepšie, aby"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te pido que me ayudes.",
+       "Prosím ťa, aby si mi pomohol."
+      ],
+      [
+       "Te aconsejo que hables con el profesor.",
+       "Radím ti, aby si sa porozprával s učiteľom."
+      ],
+      [
+       "Espero que Ana tenga tiempo.",
+       "Dúfam, že Ana bude mať čas."
+      ],
+      [
+       "Es importante que estudies.",
+       "Je dôležité, aby si sa učil."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ak oba deje robí ten istý človek, po *querer*, *necesitar* a *esperar* sa zvyčajne používa neurčitok: *Espero avanzar.* — Dúfam, že budem napredovať."
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *quiero* sa nehovorí *para que*, hoci po slovensky je tu „aby“. Správne je *Quiero que vengas.*"
+    },
+    {
+     "t": "text",
+     "s": "Po *sé que* (viem, že) a *veo que* (vidím, že) sa používa bežný prítomný čas: *Sé que vienes.* — Viem, že prídeš."
+    },
+    {
+     "t": "text",
+     "s": "Po *decir* je možné oboje a význam sa mení:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá dice que Luis viene.",
+       "Mama hovorí, že Luis príde."
+      ],
+      [
+       "Mamá dice que Luis venga.",
+       "Mama hovorí, aby Luis prišiel."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Chcem, aby si napísal list.",
+       "Quiero que escribas una carta."
+      ],
+      [
+       "Nechcem, aby si išiel von.",
+       "No quiero que salgas."
+      ],
+      [
+       "Dúfam, že je starý otec zdravý.",
+       "Espero que el abuelo esté sano."
+      ],
+      [
+       "Potrebujem, aby si to urobil dnes.",
+       "Necesito que lo hagas hoy."
+      ],
+      [
+       "Radím ti, aby si išiel k lekárovi. (s *que*)",
+       "Te aconsejo que vayas al médico."
+      ],
+      [
+       "Je lepšie, aby deti zostali doma.",
+       "Es mejor que los niños se queden en casa."
+      ],
+      [
+       "María chce, aby sme prišli skoro.",
+       "María quiere que vengamos temprano."
+      ],
+      [
+       "Chcem povedať pravdu.",
+       "Quiero decir la verdad."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po 21. lekcii"
+}

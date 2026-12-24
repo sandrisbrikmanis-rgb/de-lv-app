@@ -1,0 +1,438 @@
+{
+ "id": "pageFuture",
+ "title": "Budúci čas",
+ "subtitle": "voy a cantar, cantaré",
+ "intro": "O budúcnosti sa v španielčine najčastejšie hovorí dvoma tvarmi. Najprv sa nauč prvý: je ľahší a v rozhovore sa používa veľmi často.",
+ "sections": [
+  {
+   "title": "Dva tvary budúceho času",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*voy a cantar*",
+       "budem spievať, chystám sa spievať",
+       "plány a to, čo sa čoskoro stane; najčastejší tvar v rozhovore"
+      ],
+      [
+       "*cantaré*",
+       "budem spievať, zaspievam",
+       "sľuby, predpovede, domnienky; často aj v písanom texte a v správach"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy a trabajar.",
+       "Zajtra budem pracovať."
+      ],
+      [
+       "Te ayudaré.",
+       "Pomôžem ti."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Do slovenčiny sa oba tvary zvyčajne prekladajú rovnako a často sa hodí jeden aj druhý."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "mañana",
+       "zajtra"
+      ],
+      [
+       "esta tarde",
+       "dnes popoludní"
+      ],
+      [
+       "esta noche",
+       "dnes večer, dnes v noci"
+      ],
+      [
+       "el lunes",
+       "v pondelok"
+      ],
+      [
+       "la semana que viene",
+       "budúci týždeň"
+      ],
+      [
+       "el año que viene",
+       "budúci rok"
+      ],
+      [
+       "pronto",
+       "čoskoro"
+      ],
+      [
+       "el tiempo",
+       "čas, počasie"
+      ],
+      [
+       "buen tiempo",
+       "pekné počasie"
+      ],
+      [
+       "la fiesta",
+       "oslava, sviatok"
+      ],
+      [
+       "la gente",
+       "ľudia"
+      ],
+      [
+       "el médico",
+       "lekár"
+      ],
+      [
+       "la verdad",
+       "pravda"
+      ],
+      [
+       "cenar",
+       "večerať"
+      ],
+      [
+       "llamar",
+       "zavolať, volať"
+      ],
+      [
+       "volver",
+       "vrátiť sa"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*voy a* + neurčitok",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vezmi tvar slovesa *ir* v prítomnom čase, pridaj *a* a neurčitok. Mení sa len tvar *ir*, ostatné zostáva rovnaké."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ir*",
+      "*a* + neurčitok"
+     ],
+     "rows": [
+      [
+       "yo",
+       "voy",
+       "a cantar"
+      ],
+      [
+       "tú",
+       "vas",
+       "a cantar"
+      ],
+      [
+       "él / ella",
+       "va",
+       "a cantar"
+      ],
+      [
+       "nosotros",
+       "vamos",
+       "a cantar"
+      ],
+      [
+       "vosotros",
+       "vais",
+       "a cantar"
+      ],
+      [
+       "ellos / ellas",
+       "van",
+       "a cantar"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Esta tarde voy a comprar pan.",
+       "Dnes popoludní kúpim chlieb."
+      ],
+      [
+       "¿Qué vas a hacer mañana?",
+       "Čo budeš robiť zajtra?"
+      ],
+      [
+       "Los niños van a jugar en el patio.",
+       "Deti sa budú hrať na dvore."
+      ],
+      [
+       "María no va a venir hoy.",
+       "María dnes nepríde."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* stojí pred *voy, vas, va* … Slová *me, te, lo* sa kladú buď priamo pred *voy, vas, va* …, alebo sa pripájajú k neurčitku: *Lo voy a comprar* alebo *Voy a comprarlo* — kúpim to. So záporom: *No lo voy a comprar.* — Nekúpim to."
+    },
+    {
+     "t": "text",
+     "s": "Pomocou *vamos a* možno aj vyzývať: *¡Vamos a comer!* — Poďme jesť!"
+    }
+   ]
+  },
+  {
+   "title": "*cantaré* — jedno slovo bez *ir*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Prípona sa pridáva k celému neurčitku, nič sa neodtrháva. Slovesá na *-ar*, *-er* a *-ir* majú rovnaké prípony."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantaré",
+       "comeré",
+       "viviré"
+      ],
+      [
+       "tú",
+       "cantarás",
+       "comerás",
+       "vivirás"
+      ],
+      [
+       "él / ella",
+       "cantará",
+       "comerá",
+       "vivirá"
+      ],
+      [
+       "nosotros",
+       "cantaremos",
+       "comeremos",
+       "viviremos"
+      ],
+      [
+       "vosotros",
+       "cantaréis",
+       "comeréis",
+       "viviréis"
+      ],
+      [
+       "ellos / ellas",
+       "cantarán",
+       "comerán",
+       "vivirán"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Prízvuk je na prípone. Znamienko prízvuku je vo všetkých tvaroch okrem *nosotros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El abuelo volverá pronto.",
+       "Starý otec sa čoskoro vráti."
+      ],
+      [
+       "El año que viene viviremos en Madrid.",
+       "Budúci rok budeme bývať v Madride."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pri niektorých často používaných slovesách sa mení časť pred príponou, ale prípony zostávajú rovnaké: *haré, harás, hará* …"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer → *haré*",
+       "urobím"
+      ],
+      [
+       "decir → *diré*",
+       "poviem"
+      ],
+      [
+       "tener → *tendré*",
+       "budem mať"
+      ],
+      [
+       "venir → *vendré*",
+       "prídem"
+      ],
+      [
+       "salir → *saldré*",
+       "vyjdem von"
+      ],
+      [
+       "poner → *pondré*",
+       "položím"
+      ],
+      [
+       "poder → *podré*",
+       "budem môcť"
+      ],
+      [
+       "querer → *querré*",
+       "budem chcieť"
+      ],
+      [
+       "hay → *habrá*",
+       "bude, budú (niekde sa niečo bude nachádzať)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana hará buen tiempo.",
+       "Zajtra bude pekné počasie."
+      ],
+      [
+       "¿Cuándo vendrás?",
+       "Kedy prídeš?"
+      ],
+      [
+       "Mañana no podré ayudarte.",
+       "Zajtra ti nebudem môcť pomôcť."
+      ],
+      [
+       "En la fiesta habrá mucha gente.",
+       "Na oslave bude veľa ľudí."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ako si vybrať tvar?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ak nevieš, ktorý tvar použiť, v rozhovore sa zvyčajne hodí *voy a* + neurčitok. Na sľub a predpoveď sa dobre hodí aj *cantaré*."
+    },
+    {
+     "t": "text",
+     "s": "Ak je už všetko dohodnuté, často stačí prítomný čas a časový údaj, rovnako ako v slovenčine:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes voy al médico.",
+       "V pondelok idem k lekárovi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Druhým tvarom sa dá aj hádať, čo je teraz. Po slovensky vtedy povieme „asi“ alebo „zrejme“:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Dónde está Pablo? — Estará en la cocina.",
+       "Kde je Pablo? — Asi je v kuchyni."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Voy a la cocina.*",
+       "Idem do kuchyne.",
+       "po *a* je miesto: ide o pohyb"
+      ],
+      [
+       "*Voy a comer.*",
+       "Budem jesť.",
+       "po *a* je neurčitok: zvyčajne ide o budúcnosť"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nezabudni na *a*: správne je *voy a cantar*, nie *voy cantar*."
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dnes večer budem čítať knihu. (s *ir a*)",
+       "Esta noche voy a leer un libro."
+      ],
+      [
+       "Čo budete robiť zajtra? (priateľom; s *ir a*)",
+       "¿Qué vais a hacer mañana?"
+      ],
+      [
+       "Nebudeme večerať doma. (s *ir a*)",
+       "No vamos a cenar en casa."
+      ],
+      [
+       "Ana napíše list. (s *ir a*)",
+       "Ana va a escribir una carta."
+      ],
+      [
+       "Zavolám ti v pondelok. (jedno slovo, bez *ir*)",
+       "Te llamaré el lunes."
+      ],
+      [
+       "Poviem pravdu. (bez *ir*)",
+       "Diré la verdad."
+      ],
+      [
+       "Budúci týždeň budem mať veľa času. (bez *ir*)",
+       "La semana que viene tendré mucho tiempo."
+      ],
+      [
+       "Deti čoskoro prídu. (bez *ir*)",
+       "Los niños vendrán pronto."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po 20. lekcii"
+}

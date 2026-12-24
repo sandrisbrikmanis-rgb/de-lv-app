@@ -1,0 +1,267 @@
+{
+ "id": "pageEachOther",
+ "title": "Navzájom; pôvodca deja nie je pomenovaný",
+ "subtitle": "se abrazan, se vende, se habla",
+ "intro": "Malé slovko „se“ môže znamenať aj „navzájom“. Dá sa ním povedať aj to, čo sa deje, bez pomenovania pôvodcu deja.",
+ "sections": [
+  {
+   "title": "Ešte dva významy *se*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ak je pôvodcov deja viac, *se* môže znamenať „navzájom“. Ak pôvodcu deja vôbec nepomenujeme, *se* ukazuje, že to robí niekto, koho neuvádzame, alebo ľudia vo všeobecnosti."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana y Luis se abrazan.",
+       "Ana a Luis sa objímajú."
+      ],
+      [
+       "Aquí se vende pan.",
+       "Tu sa predáva chlieb."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "abrazar",
+       "objímať, objať"
+      ],
+      [
+       "besar",
+       "bozkávať, pobozkať"
+      ],
+      [
+       "conocer → *conozco*",
+       "poznať"
+      ],
+      [
+       "mirar",
+       "pozerať sa"
+      ],
+      [
+       "vender",
+       "predávať"
+      ],
+      [
+       "fumar",
+       "fajčiť"
+      ],
+      [
+       "el español",
+       "španielčina"
+      ],
+      [
+       "el nombre",
+       "meno"
+      ],
+      [
+       "mañana",
+       "zajtra"
+      ],
+      [
+       "a menudo",
+       "často"
+      ],
+      [
+       "tarde",
+       "neskoro"
+      ],
+      [
+       "todos los días",
+       "každý deň"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Navzájom",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ide aspoň o dvoch ľudí, preto je sloveso v množnom čísle a pred ním je *nos*, *os* alebo *se*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nos abrazamos*",
+       "objímame sa"
+      ],
+      [
+       "*os abrazáis*",
+       "objímate sa"
+      ],
+      [
+       "*se abrazan*",
+       "objímajú sa"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los amigos se saludan.",
+       "Priatelia sa zdravia."
+      ],
+      [
+       "Mañana nos vemos en la escuela.",
+       "Zajtra sa vidíme v škole."
+      ],
+      [
+       "¿Os conocéis?",
+       "Poznáte sa?"
+      ],
+      [
+       "Pablo y yo nos escribimos cartas.",
+       "S Pablom si píšeme listy."
+      ],
+      [
+       "Las hermanas se ayudan.",
+       "Sestry si pomáhajú."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bez *se* ide dej len jedným smerom: *Ana abraza a Luis.* — Ana objíma Luisa."
+    },
+    {
+     "t": "text",
+     "s": "Niekedy sa to dá chápať dvojako: *Se miran.* môže byť „pozerajú sa jeden na druhého“ alebo „každý sa pozerá na seba“. Aby to bolo jasné, pridáva sa *el uno al otro* (jeden na druhého) alebo, ak sú obe ženy, *la una a la otra*: *Se miran el uno al otro.*"
+    }
+   ]
+  },
+  {
+   "title": "Pôvodca deja nie je pomenovaný",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po slovensky povieme „tu sa predáva chlieb“ a neuvedieme, kto ho predáva. Španielčina tu podobne často používa *se*. Ak sa uvádza jedna vec, sloveso je v jednotnom čísle, ak viac vecí, v množnom."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se vende esta casa.",
+       "Tento dom sa predáva."
+      ],
+      [
+       "Aquí se venden manzanas.",
+       "Tu sa predávajú jablká."
+      ],
+      [
+       "Aquí se habla español.",
+       "Tu sa hovorí po španielsky."
+      ],
+      [
+       "¿Cómo se dice esto en español?",
+       "Ako sa to povie po španielsky?"
+      ],
+      [
+       "¿Cómo se escribe tu nombre?",
+       "Ako sa píše tvoje meno?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pomocou *se puede* + neurčitok sa hovorí, čo sa smie alebo môže robiť, pomocou *no se puede* — čo sa nesmie alebo nedá:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Se puede entrar?",
+       "Smie sa vojsť?"
+      ],
+      [
+       "Aquí no se puede jugar.",
+       "Tu sa nesmie hrať."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Je aj iný spôsob: sloveso v množnom čísle bez *se*. Často sa tak hovorí napríklad *dicen que* — hovoria, že; hovorí sa, že."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dicen que el invierno aquí es largo.",
+       "Hovorí sa, že zima je tu dlhá."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nevynechávaj *se*. *Aquí se habla español.* je „tu sa hovorí po španielsky“, ale *Aquí habla español.* znamená „tu (on alebo ona) hovorí po španielsky“."
+    },
+    {
+     "t": "text",
+     "s": "Všímaj si, koľko je vecí: *se vende pan*, ale *se venden libros*."
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Bratia si pomáhajú.",
+       "Los hermanos se ayudan."
+      ],
+      [
+       "Vidíme sa každý deň.",
+       "Nos vemos todos los días."
+      ],
+      [
+       "Píšete si často? (priateľom)",
+       "¿Os escribís a menudo?"
+      ],
+      [
+       "Pablo a Ana sa bozkávajú.",
+       "Pablo y Ana se besan."
+      ],
+      [
+       "Tu sa predávajú kvety.",
+       "Aquí se venden flores."
+      ],
+      [
+       "Tu sa nesmie fajčiť.",
+       "Aquí no se puede fumar."
+      ],
+      [
+       "Ako sa to píše?",
+       "¿Cómo se escribe esto?"
+      ],
+      [
+       "V Španielsku sa jedáva neskoro.",
+       "En España se come tarde."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po 21. lekcii"
+}

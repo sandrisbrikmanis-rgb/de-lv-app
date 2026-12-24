@@ -1,0 +1,419 @@
+{
+ "id": "pageInfinitive",
+ "title": "Sloveso + neurčitok",
+ "subtitle": "acabar de, empezar a, soler",
+ "intro": "Už vieš povedať *tengo que estudiar* a *quiero comer*. Rovnako možno povedať: práve som sa najedol, začínam pracovať, viem plávať.",
+ "sections": [
+  {
+   "title": "Krátky prehľad",
+   "b": [
+    {
+     "t": "text",
+     "s": "Druhé sloveso zostáva v neurčitku. Prvé sa mení podľa osoby, ale *hay que*, *para* a *sin* sa nemenia."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*acabar de*",
+       "práve (niečo urobiť)"
+      ],
+      [
+       "*empezar a*",
+       "začať"
+      ],
+      [
+       "*dejar de*",
+       "prestať"
+      ],
+      [
+       "*soler*",
+       "zvyčajne niečo robiť"
+      ],
+      [
+       "*hay que*",
+       "treba"
+      ],
+      [
+       "*saber*",
+       "vedieť (niečo robiť)"
+      ],
+      [
+       "*para*",
+       "aby"
+      ],
+      [
+       "*sin*",
+       "bez; bez toho, aby"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Acabo de comer.",
+       "Práve som sa najedol."
+      ],
+      [
+       "Empiezo a trabajar mañana.",
+       "Zajtra začínam pracovať."
+      ],
+      [
+       "¿Sabes nadar?",
+       "Vieš plávať?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "acabar",
+       "skončiť, dokončiť"
+      ],
+      [
+       "empezar",
+       "začať"
+      ],
+      [
+       "soler",
+       "zvyčajne niečo robiť"
+      ],
+      [
+       "saber",
+       "vedieť"
+      ],
+      [
+       "nadar",
+       "plávať"
+      ],
+      [
+       "tocar el piano",
+       "hrať na klavíri"
+      ],
+      [
+       "llorar",
+       "plakať"
+      ],
+      [
+       "gritar",
+       "kričať"
+      ],
+      [
+       "mañana",
+       "zajtra"
+      ],
+      [
+       "por la mañana",
+       "ráno"
+      ],
+      [
+       "en verano",
+       "v lete"
+      ],
+      [
+       "todo el día",
+       "celý deň"
+      ],
+      [
+       "temprano",
+       "skoro, zavčasu"
+      ],
+      [
+       "cuando",
+       "keď"
+      ],
+      [
+       "el bebé",
+       "bábätko"
+      ],
+      [
+       "irse",
+       "odísť"
+      ],
+      [
+       "nada",
+       "nič"
+      ],
+      [
+       "para",
+       "aby"
+      ],
+      [
+       "sin",
+       "bez"
+      ],
+      [
+       "llegar",
+       "prísť"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tvary",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*empezar*",
+      "*soler*",
+      "*saber*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "empiezo",
+       "suelo",
+       "sé"
+      ],
+      [
+       "tú",
+       "empiezas",
+       "sueles",
+       "sabes"
+      ],
+      [
+       "él / ella",
+       "empieza",
+       "suele",
+       "sabe"
+      ],
+      [
+       "nosotros",
+       "empezamos",
+       "solemos",
+       "sabemos"
+      ],
+      [
+       "vosotros",
+       "empezáis",
+       "soléis",
+       "sabéis"
+      ],
+      [
+       "ellos / ellas",
+       "empiezan",
+       "suelen",
+       "saben"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*acabar* a *dejar* sa časujú ako *cantar*. *hay que* sa nemení."
+    }
+   ]
+  },
+  {
+   "title": "*acabar de*, *empezar a*, *dejar de*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*acabar de* ukazuje, že sa niečo stalo pred chvíľou. Po slovensky použijeme minulý čas a slovo „práve“, ale po španielsky je *acabar* v prítomnom čase."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo acaba de salir.",
+       "Pablo práve vyšiel von."
+      ],
+      [
+       "Acabamos de limpiar la cocina.",
+       "Práve sme vyčistili kuchyňu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nezabudni na malé slová *a* a *de*: *empezar a*, *dejar de*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a llorar.",
+       "Dieťa začína plakať."
+      ],
+      [
+       "¿Cuándo empiezas a estudiar?",
+       "Kedy sa začneš učiť?"
+      ],
+      [
+       "¡Deja de gritar!",
+       "Prestaň kričať!"
+      ],
+      [
+       "El bebé deja de llorar cuando viene mamá.",
+       "Bábätko prestane plakať, keď príde mama."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bez *de* znamená *dejar* zvyčajne „odložiť“ alebo „nechať“: *Dejo el libro en la mesa.* — Nechávam knihu na stole. S neurčitkom bez *de* znamená „dovoliť, nechať niekoho niečo robiť“."
+    }
+   ]
+  },
+  {
+   "title": "*soler* a *hay que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*soler* — to, čo niekto zvyčajne robí. Po slovensky často povieme jednoducho „zvyčajne“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En verano solemos ir al lago.",
+       "V lete zvyčajne chodíme k jazeru."
+      ],
+      [
+       "¿Qué sueles comer por la mañana?",
+       "Čo zvyčajne ješ ráno?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*hay que* — treba, ale nie je povedané, kto to má urobiť. Ak povieš, kto to musí urobiť, použi *tener que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hay que comprar pan.",
+       "Treba kúpiť chlieb."
+      ],
+      [
+       "Tengo que comprar pan.",
+       "Musím kúpiť chlieb."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no tener que* znamená „nemusieť“, nie „nesmieť“: *No tienes que venir.* — Nemusíš prísť. „Nesmieš“ je *no puedes* alebo *no debes*."
+    }
+   ]
+  },
+  {
+   "title": "*saber* alebo *poder*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*saber* — naučil som sa to a viem to. *poder* — teraz môžem alebo smiem."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar, pero hoy no puedo.",
+       "Viem plávať, ale dnes nemôžem."
+      ],
+      [
+       "La abuela sabe hacer pan.",
+       "Stará mama vie piecť chlieb."
+      ],
+      [
+       "¿Puedo abrir la ventana?",
+       "Smiem otvoriť okno?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* a *sin* + neurčitok",
+   "b": [
+    {
+     "t": "text",
+     "s": "*para* + neurčitok — aby som niečo urobil. *sin* + neurčitok — bez toho, aby som niečo urobil."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo las tijeras para cortar el papel.",
+       "Beriem nožnice, aby som rozstrihol papier."
+      ],
+      [
+       "Ana sale sin cerrar la puerta.",
+       "Ana odchádza bez toho, aby zatvorila dvere."
+      ],
+      [
+       "Luis trabaja todo el día sin comer.",
+       "Luis pracuje celý deň bez jedla."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Hovorí sa to tak, ak oba deje robí ten istý človek. „Aby si ty…“ je *para que*; hovorí o tom strana „Keď, aby, skôr než“."
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "*me, te, lo* … sa môžu pripojiť na koniec neurčitku alebo stáť pred prvým slovesom: *Acabo de verlo.* = *Lo acabo de ver.* — Práve som ho videl. Pri *hay que* stoja len na konci: *Hay que hacerlo.* — Treba to urobiť."
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Práve sme prišli.",
+       "Acabamos de llegar."
+      ],
+      [
+       "Prestaň sa hrať a poď jesť!",
+       "¡Deja de jugar y ven a comer!"
+      ],
+      [
+       "María začína spievať.",
+       "María empieza a cantar."
+      ],
+      [
+       "Starý otec zvyčajne vstáva veľmi skoro. (so slovesom *soler*)",
+       "El abuelo suele levantarse muy temprano."
+      ],
+      [
+       "Treba zatvoriť okno.",
+       "Hay que cerrar la ventana."
+      ],
+      [
+       "Moja sestra vie hrať na klavíri.",
+       "Mi hermana sabe tocar el piano."
+      ],
+      [
+       "Učím sa, aby som napredoval.",
+       "Estudio para avanzar."
+      ],
+      [
+       "Odchádza bez toho, aby niečo povedal.",
+       "Se va sin decir nada."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po 21. lekcii"
+}

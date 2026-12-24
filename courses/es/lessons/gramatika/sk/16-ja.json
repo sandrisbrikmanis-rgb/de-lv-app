@@ -1,0 +1,263 @@
+{
+ "id": "pageIf",
+ "title": "Ak",
+ "subtitle": "si + tagadne",
+ "intro": "Slovom *si* sa vyjadruje podmienka: ak bude čas, ak chceš, ak bude pršať. Po *si* sa používa bežný prítomný čas, aj keď ide o budúcnosť.",
+ "sections": [
+  {
+   "title": "Krátky prehľad",
+   "b": [
+    {
+     "t": "text",
+     "s": "*si* + prítomný čas a v druhej časti prítomný čas, budúci čas alebo rozkaz."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si quieres, te ayudo.",
+       "Ak chceš, pomôžem ti."
+      ],
+      [
+       "Si llueve, jugamos en casa.",
+       "Ak bude pršať, budeme sa hrať doma."
+      ],
+      [
+       "Si tienes tiempo, ven.",
+       "Ak máš čas, príď."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el tiempo",
+       "čas"
+      ],
+      [
+       "llueve",
+       "prší"
+      ],
+      [
+       "hace frío",
+       "je zima"
+      ],
+      [
+       "mañana",
+       "zajtra"
+      ],
+      [
+       "el hambre",
+       "hlad"
+      ],
+      [
+       "tener hambre",
+       "mať hlad, byť hladný"
+      ],
+      [
+       "la sed",
+       "smäd"
+      ],
+      [
+       "tener sed",
+       "mať smäd, byť smädný"
+      ],
+      [
+       "tarde",
+       "neskoro"
+      ],
+      [
+       "llegar tarde",
+       "prísť neskoro"
+      ],
+      [
+       "saber",
+       "vedieť"
+      ],
+      [
+       "no sé",
+       "neviem"
+      ],
+      [
+       "entender (entiendo)",
+       "rozumieť (rozumiem)"
+      ],
+      [
+       "quédate",
+       "zostaň"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Po *si* — prítomný čas, nie budúci",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po slovensky povieme „ak bude pršať“, „ak budeš mať“. Po španielsky sa v takýchto vetách po *si* budúci čas nepoužíva."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ak bude pršať",
+       "*si llueve*"
+      ],
+      [
+       "ak budeš mať čas",
+       "*si tienes tiempo*"
+      ],
+      [
+       "ak prídu",
+       "*si vienen*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si mañana hace frío, no vamos al lago.",
+       "Ak bude zajtra zima, nepôjdeme k jazeru."
+      ],
+      [
+       "Si estás enfermo, quédate en casa.",
+       "Ak si chorý, zostaň doma."
+      ],
+      [
+       "Puedes coger una manzana si tienes hambre.",
+       "Môžeš si vziať jablko, ak máš hlad."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ak sa veta začína slovom *si*, za touto časťou sa píše čiarka. Ak je *si* uprostred, čiarka sa zvyčajne nepíše."
+    },
+    {
+     "t": "text",
+     "s": "Tu ide o to, čo sa naozaj môže stať. Veta „keby som mal auto“ potrebuje iné tvary a tie sa na tejto strane neučíme."
+    }
+   ]
+  },
+  {
+   "title": "*por si* a *si no*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*por si* — pre prípad, že; čo ak. Aj po *por si* sa môže použiť bežný prítomný čas."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo el gorro por si hace frío.",
+       "Beriem si čiapku pre prípad, že bude zima."
+      ],
+      [
+       "Lleva agua por si tienes sed.",
+       "Vezmi si vodu pre prípad, že budeš mať smäd."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*si no* — ak nie, inak. Píše sa to dvoma slovami. *sino* jedným slovom znamená „ale“ (nie to, ale niečo iné)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si no quieres la sopa, come pan.",
+       "Ak nechceš polievku, jedz chlieb."
+      ],
+      [
+       "Corre; si no, llegamos tarde.",
+       "Bež, inak prídeme neskoro."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*si* — aj „či“",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po „neviem“, „pýtať sa“ a podobných slovách znamená *si* „či“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé si Ana está en casa.",
+       "Neviem, či je Ana doma."
+      ],
+      [
+       "¿Sabes si hay pan?",
+       "Vieš, či je chlieb?"
+      ],
+      [
+       "El profesor pregunta si entendemos el libro.",
+       "Učiteľ sa pýta, či rozumieme knihe."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V bežnej otázke sa *si* nepoužíva, rovnako ako slovenské „či“: *¿Vienes?* — Prídeš?"
+    },
+    {
+     "t": "text",
+     "s": "Pozor na znamienko: *sí* — áno, *si* — ak, či."
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ak chceš, môžeš ísť so mnou. (so slovesom *venir*)",
+       "Si quieres, puedes venir conmigo."
+      ],
+      [
+       "Ak bude zajtra pršať, zostanem doma.",
+       "Si mañana llueve, me quedo en casa."
+      ],
+      [
+       "Ak budem mať čas, napíšem ti list.",
+       "Si tengo tiempo, te escribo una carta."
+      ],
+      [
+       "Otvor okno, ak môžeš.",
+       "Abre la ventana si puedes."
+      ],
+      [
+       "Neviem, či Pablo dnes príde.",
+       "No sé si Pablo viene hoy."
+      ],
+      [
+       "Beriem vodu pre prípad, že deti budú mať smäd.",
+       "Cojo agua por si los niños tienen sed."
+      ],
+      [
+       "Ak nerozumieš, opýtaj sa učiteľa.",
+       "Si no entiendes, pregunta al profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po 21. lekcii"
+}

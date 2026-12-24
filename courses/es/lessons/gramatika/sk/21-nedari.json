@@ -1,0 +1,372 @@
+{
+ "id": "pageDont",
+ "title": "Nerob to!",
+ "subtitle": "no comas, no te sientes, no lo hagas",
+ "intro": "Keď niekomu niečo zakazuješ, samotné „no“ nestačí: v španielčine sa mení aj sloveso.",
+ "sections": [
+  {
+   "title": "Iný tvar než „rob!“",
+   "b": [
+    {
+     "t": "text",
+     "s": "Rozkaz *come* (jedz!) už poznáš. Ale „nejedz!“ nie je *no come*, je to *no comas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Come la sopa!",
+       "Jedz polievku!"
+      ],
+      [
+       "¡No comas las bayas!",
+       "Nejedz bobule!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tvary sú rovnaké ako tie, ktoré učí strana „Chcem, aby si…“. Dá sa to zapamätať aj takto: vezmi zdvorilý rozkaz (7. lekcia) a pridaj *-s*. *cante* → *no cantes*, *abra* → *no abras*."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "gritar",
+       "kričať"
+      ],
+      [
+       "tocar",
+       "dotýkať sa, chytať"
+      ],
+      [
+       "esperar",
+       "čakať"
+      ],
+      [
+       "olvidar",
+       "zabudnúť"
+      ],
+      [
+       "preocuparse",
+       "robiť si starosti"
+      ],
+      [
+       "fumar",
+       "fajčiť"
+      ],
+      [
+       "nada",
+       "nič"
+      ],
+      [
+       "sin",
+       "bez"
+      ],
+      [
+       "todavía",
+       "ešte"
+      ],
+      [
+       "por favor",
+       "prosím"
+      ],
+      [
+       "triste",
+       "smutný, smutná"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ako sa to tvorí",
+   "b": [
+    {
+     "t": "text",
+     "s": "Slovesá na *-ar* majú v prípone *e*, slovesá na *-er* a *-ir* majú *a*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*canta* → *no cantes*",
+       "spievaj! → nespievaj!"
+      ],
+      [
+       "*come* → *no comas*",
+       "jedz! → nejedz!"
+      ],
+      [
+       "*abre* → *no abras*",
+       "otvor! → neotváraj!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Prípona ukazuje, koho oslovuješ:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*no cantes*, *no comas*, *no abras*",
+       "nespievaj, nejedz, neotváraj",
+       "tú — jednému priateľovi"
+      ],
+      [
+       "*no cantéis*, *no comáis*, *no abráis*",
+       "nespievajte, nejedzte, neotvárajte",
+       "vosotros — viacerým priateľom"
+      ],
+      [
+       "*no cante*, *no coma*, *no abra*",
+       "nespievajte, nejedzte, neotvárajte",
+       "usted — jednému človeku, zdvorilo"
+      ],
+      [
+       "*no canten*, *no coman*, *no abran*",
+       "nespievajte, nejedzte, neotvárajte",
+       "ustedes — viacerým, zdvorilo"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No cantes ahora.",
+       "Teraz nespievaj!"
+      ],
+      [
+       "No abráis la ventana.",
+       "Neotvárajte okno! (priateľom)"
+      ],
+      [
+       "Señora García, no abra la puerta.",
+       "Pani García, neotvárajte dvere!"
+      ],
+      [
+       "No griten, por favor.",
+       "Nekričte, prosím! (zdvorilo, viacerým)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pri *usted* a *ustedes* je tvar rovnaký ako v bežnom rozkaze: *abra* — *no abra*. V Mexiku sa *vosotros* nehovorí: aj priateľom sa povie *no canten*."
+    }
+   ]
+  },
+  {
+   "title": "Často používané nepravidelné slovesá",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pri mnohých pomôže tvar *yo*: *hago* → *no hagas*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer (*hago*) → *no hagas*",
+       "nerob"
+      ],
+      [
+       "decir (*digo*) → *no digas*",
+       "nehovor"
+      ],
+      [
+       "salir (*salgo*) → *no salgas*",
+       "nechoď von"
+      ],
+      [
+       "venir (*vengo*) → *no vengas*",
+       "neprichádzaj"
+      ],
+      [
+       "poner (*pongo*) → *no pongas*",
+       "neklaď"
+      ],
+      [
+       "cerrar (*cierro*) → *no cierres*",
+       "nezatváraj"
+      ],
+      [
+       "ir → *no vayas*",
+       "nechoď"
+      ],
+      [
+       "ser → *no seas*",
+       "nebuď",
+       "aký si: *no seas perezoso*"
+      ],
+      [
+       "estar → *no estés*",
+       "nebuď",
+       "ako sa cítiš: *no estés triste*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Niekedy sa mení písmeno, aby hláska zostala rovnaká: *tocar* → *no toques*, *jugar* → *no juegues*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salgas sin el gorro.",
+       "Nechoď von bez čiapky!"
+      ],
+      [
+       "No digas nada.",
+       "Nič nehovor!"
+      ],
+      [
+       "No vayas al bosque de noche.",
+       "Nechoď v noci do lesa!"
+      ],
+      [
+       "No seas perezoso.",
+       "Nebuď lenivý!"
+      ],
+      [
+       "No toques el cuchillo.",
+       "Nechytaj nôž!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kam sa kladie *me, te, lo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "V bežnom rozkaze sa tieto slovká píšu na konci, spolu so slovesom. V zápornom stoja osobitne, medzi *no* a slovesom."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siéntate* → *no te sientes*",
+       "sadni si! → nesadaj si!"
+      ],
+      [
+       "*sentaos* → *no os sentéis*",
+       "sadnite si! → nesadajte si! (priateľom)"
+      ],
+      [
+       "*siéntese* → *no se siente*",
+       "sadnite si! → nesadajte si! (zdvorilo, jednej osobe)"
+      ],
+      [
+       "*ayúdame* → *no me ayudes*",
+       "pomôž mi! → nepomáhaj mi!"
+      ],
+      [
+       "*hazlo* → *no lo hagas*",
+       "urob to! → nerob to!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No te levantes.",
+       "Nevstávaj!"
+      ],
+      [
+       "No me esperes.",
+       "Nečakaj na mňa!"
+      ],
+      [
+       "No os sentéis en el suelo.",
+       "Nesadajte si na dlážku! (priateľom)"
+      ],
+      [
+       "No lo abras todavía.",
+       "Ešte to neotváraj!"
+      ],
+      [
+       "No te preocupes.",
+       "Nerob si starosti!"
+      ],
+      [
+       "Señora García, no se preocupe.",
+       "Pani García, nerobte si starosti!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ak sú slovká dve, najprv sa hovorí komu, potom čo: *No me lo digas.* — Nehovor mi to!"
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "*No canta.* nie je rozkaz. Znamená to „(on alebo ona) nespieva“. „Nespievaj!“ je *No cantes.*"
+    },
+    {
+     "t": "text",
+     "s": "Na nápisoch určených všetkým sa často používa neurčitok, rovnako ako v slovenčine: *No tocar.* — Nedotýkať sa! *No fumar.* — Nefajčiť!"
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Teraz nejedz!",
+       "No comas ahora."
+      ],
+      [
+       "Neotváraj okno!",
+       "No abras la ventana."
+      ],
+      [
+       "Nehovorte! (priateľom)",
+       "No habléis."
+      ],
+      [
+       "Nesadaj si na stôl!",
+       "No te sientes en la mesa."
+      ],
+      [
+       "Nekrič!",
+       "No grites."
+      ],
+      [
+       "Nerob to!",
+       "No lo hagas."
+      ],
+      [
+       "Pani García, dnes neprichádzajte!",
+       "Señora García, no venga hoy."
+      ],
+      [
+       "Nezabudni kľúče!",
+       "No olvides las llaves."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po strane „Chcem, aby si…“"
+}

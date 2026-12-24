@@ -1,0 +1,382 @@
+{
+ "id": "pageTransport",
+ "title": "Doprava a miesto",
+ "subtitle": "en coche, en casa de Ana, lejos de",
+ "intro": "Ísť autom, byť u Any, bývať ďaleko od mesta: predložka je tu v španielčine často iná ako v slovenčine.",
+ "sections": [
+  {
+   "title": "Čím, u koho, ako ďaleko",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Voy a la escuela en autobús.",
+       "Idem do školy autobusom."
+      ],
+      [
+       "Estoy en casa de Ana.",
+       "Som u Any doma."
+      ],
+      [
+       "La escuela está lejos del río.",
+       "Škola je ďaleko od rieky."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el autobús",
+       "autobus"
+      ],
+      [
+       "el tren",
+       "vlak"
+      ],
+      [
+       "el avión",
+       "lietadlo"
+      ],
+      [
+       "la bicicleta, la bici",
+       "bicykel"
+      ],
+      [
+       "el trabajo",
+       "práca"
+      ],
+      [
+       "la estación",
+       "stanica"
+      ],
+      [
+       "el hotel",
+       "hotel"
+      ],
+      [
+       "la tienda",
+       "obchod"
+      ],
+      [
+       "viajar",
+       "cestovať"
+      ],
+      [
+       "dormir",
+       "spať",
+       "*duermo*, *duerme*"
+      ],
+      [
+       "el médico",
+       "lekár"
+      ],
+      [
+       "mañana",
+       "zajtra"
+      ],
+      [
+       "mi",
+       "môj, moja, moje"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Čím cestuješ? — *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en coche*",
+       "autom"
+      ],
+      [
+       "*en autobús*",
+       "autobusom"
+      ],
+      [
+       "*en tren*",
+       "vlakom"
+      ],
+      [
+       "*en avión*",
+       "lietadlom"
+      ],
+      [
+       "*en bici*",
+       "na bicykli"
+      ],
+      [
+       "*a pie*",
+       "peši"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dopravný prostriedok sa zvyčajne uvádza s *en* a bez člena. *ir* znamená „ísť“ peši aj dopravným prostriedkom."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis va al trabajo en bici.",
+       "Luis chodí do práce na bicykli."
+      ],
+      [
+       "Viajamos a España en avión.",
+       "Cestujeme do Španielska lietadlom."
+      ],
+      [
+       "Los niños van a la escuela a pie.",
+       "Deti chodia do školy peši."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ak ide o určité auto, člen sa používa: *en el coche de Ana* — Aniným autom."
+    },
+    {
+     "t": "text",
+     "s": "„Nastúpiť“ je *subir a*, „vystúpiť“ — *bajar de*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Subimos al tren.",
+       "Nastupujeme do vlaku."
+      ],
+      [
+       "Bajo del autobús.",
+       "Vystupujem z autobusu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "U niekoho doma",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en casa* — *en casa de Ana*",
+       "doma — u Any",
+       "kde?"
+      ],
+      [
+       "*a casa* — *a casa de Ana*",
+       "domov — k Ane",
+       "kam?"
+      ],
+      [
+       "*de casa* — *de casa de Ana*",
+       "z domu — od Any",
+       "odkiaľ?"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy comemos en casa de la abuela.",
+       "Dnes jeme u starej mamy."
+      ],
+      [
+       "Voy a casa de Luis.",
+       "Idem k Luisovi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "K lekárovi sa ide bez slova *casa*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy al médico.",
+       "Zajtra idem k lekárovi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Blízko, ďaleko, oproti",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cerca de*",
+       "blízko (čoho), neďaleko"
+      ],
+      [
+       "*lejos de*",
+       "ďaleko od"
+      ],
+      [
+       "*enfrente de*",
+       "oproti (čomu)"
+      ],
+      [
+       "*dentro de*",
+       "vnútri (v čom)"
+      ],
+      [
+       "*fuera de*",
+       "mimo (čoho)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Vivo cerca de la estación.",
+       "Bývam neďaleko stanice."
+      ],
+      [
+       "La tienda está enfrente del hotel.",
+       "Obchod je oproti hotelu."
+      ],
+      [
+       "El perro duerme fuera de la casa.",
+       "Pes spí mimo domu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ak sa miesto nepomenuje, *de* netreba: *Vivo cerca.* — Bývam blízko."
+    }
+   ]
+  },
+  {
+   "title": "*aquí*, *ahí*, *allí*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*aquí*",
+       "tu",
+       "pri mne"
+      ],
+      [
+       "*ahí*",
+       "tam",
+       "pri tebe alebo neďaleko"
+      ],
+      [
+       "*allí*",
+       "tam",
+       "ďalej od nás oboch"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aquí está mi mochila.",
+       "Tu je moja taška."
+      ],
+      [
+       "¿Qué tienes ahí?",
+       "Čo to tam máš?"
+      ],
+      [
+       "Allí, en la montaña, hay un molino.",
+       "Tam na vrchu je mlyn."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Rovnako je to so slovami *este*, *ese*, *aquel* (9. lekcia). V rozhovore nie je hranica medzi *ahí* a *allí* presná."
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*a pie* — *de pie*",
+       "peši — postojačky"
+      ],
+      [
+       "*ahí* — *hay*",
+       "tam — je, nachádza sa"
+      ],
+      [
+       "*a casa* — *a la casa*",
+       "domov — do (určitého) domu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ideme do mesta vlakom.",
+       "Vamos a la ciudad en tren."
+      ],
+      [
+       "Ideme domov peši.",
+       "Vamos a casa a pie."
+      ],
+      [
+       "Dnes idem k starej mame.",
+       "Hoy voy a casa de la abuela."
+      ],
+      [
+       "Deti sa hrajú u Pabla doma.",
+       "Los niños juegan en casa de Pablo."
+      ],
+      [
+       "Ana býva ďaleko od mesta.",
+       "Ana vive lejos de la ciudad."
+      ],
+      [
+       "Škola je neďaleko lesa.",
+       "La escuela está cerca del bosque."
+      ],
+      [
+       "Nastupuje do autobusu.",
+       "Sube al autobús."
+      ],
+      [
+       "Hotel je oproti stanici.",
+       "El hotel está enfrente de la estación."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po 21. lekcii"
+}
