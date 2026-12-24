@@ -1,0 +1,278 @@
+{
+ "id": "pagePorPara",
+ "title": "Por ja para",
+ "subtitle": "por ti, para ti",
+ "intro": "*para* näitab, kellele või milleks miski on mõeldud. *por* näitab põhjust, hinda või teed.",
+ "sections": [
+  {
+   "title": "Peamine erinevus",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*para*",
+       "kellele? milleks?",
+       "eesmärk, saaja, tähtaeg"
+      ],
+      [
+       "*por*",
+       "miks? mis hinnaga? kustkaudu?",
+       "põhjus, hind, tee"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El regalo es para Ana.",
+       "Kingitus on Anale."
+      ],
+      [
+       "Lo hago por Ana.",
+       "Ma teen seda Ana pärast."
+      ],
+      [
+       "Paseamos por el bosque.",
+       "Me jalutame mööda metsa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el regalo",
+       "kingitus"
+      ],
+      [
+       "pasear",
+       "jalutama"
+      ],
+      [
+       "el español",
+       "hispaania keel"
+      ],
+      [
+       "la tarea",
+       "ülesanne, kodutöö"
+      ],
+      [
+       "la lluvia",
+       "vihm"
+      ],
+      [
+       "la ayuda",
+       "abi"
+      ],
+      [
+       "el euro",
+       "euro"
+      ],
+      [
+       "el teléfono",
+       "telefon"
+      ],
+      [
+       "mi",
+       "minu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* — kellele ja milleks",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Compro flores para mi madre.",
+       "Ma ostan oma emale lilli. (saaja)"
+      ],
+      [
+       "Ana estudia español para trabajar en España.",
+       "Ana õpib hispaania keelt, et Hispaanias töötada. (eesmärk)"
+      ],
+      [
+       "El vaso es para el agua.",
+       "Klaas on vee jaoks. (milleks see on mõeldud)"
+      ],
+      [
+       "La tarea es para el lunes.",
+       "Kodutöö on esmaspäevaks. (tähtaeg)"
+      ],
+      [
+       "Para mí, es el mejor libro.",
+       "Minu arvates on see parim raamat. (arvamus)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kui mõlemat tegevust teeb üks ja sama inimene, on sõna *para* järel verb põhivormis: *para trabajar* — et töötada."
+    }
+   ]
+  },
+  {
+   "title": "*por* — põhjus, hind, tee",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salimos por la lluvia.",
+       "Me ei lähe vihma pärast välja. (põhjus)"
+      ],
+      [
+       "Gracias por la ayuda.",
+       "Aitäh abi eest. (mille eest tänatakse)"
+      ],
+      [
+       "Compro el libro por diez euros.",
+       "Ma ostan raamatu kümne euro eest. (hind)"
+      ],
+      [
+       "El gato entra por la ventana.",
+       "Kass tuleb aknast sisse. (tee)"
+      ],
+      [
+       "Hablo con la abuela por teléfono.",
+       "Ma räägin vanaemaga telefoni teel. (suhtlusviis)"
+      ],
+      [
+       "Luis está enfermo y hoy trabajo por él.",
+       "Luis on haige ja täna töötan mina tema eest. (kellegi asemel)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Valmis väljendid sõnaga *por*:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "por eso",
+       "seepärast"
+      ],
+      [
+       "por favor",
+       "palun"
+      ],
+      [
+       "por ejemplo",
+       "näiteks"
+      ],
+      [
+       "por fin",
+       "lõpuks"
+      ],
+      [
+       "por la mañana",
+       "hommikul"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Üks sõna muudab tähendust",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nendes paarides on erinev ainult *por* või *para*, aga tähendus on teine."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué estudias?",
+       "Miks sa õpid? (põhjus)"
+      ],
+      [
+       "¿Para qué estudias?",
+       "Milleks sa õpid? (eesmärk)"
+      ],
+      [
+       "Lo hago por ti.",
+       "Ma teen seda sinu pärast."
+      ],
+      [
+       "Lo hago para ti.",
+       "Ma teen seda sulle. (sina saad selle)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui räägitakse mingist teemast, ei öelda *por*, vaid *hablar de*: *Hablamos de la casa.* — Me räägime majast. Eesti keeles on siin käändelõpp -st."
+    },
+    {
+     "t": "text",
+     "s": "„Et töötada” on *para trabajar*, mitte *por trabajar*."
+    },
+    {
+     "t": "text",
+     "s": "*porque* (sest) kirjutatakse kokku, aga küsimus *¿por qué?* (miks?) — kahe sõnana ja rõhumärgiga."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kiri on vanaisale.",
+       "La carta es para el abuelo."
+      ],
+      [
+       "Ma ostan kahe euro eest õunu.",
+       "Compro manzanas por dos euros."
+      ],
+      [
+       "Aitäh raamatu eest.",
+       "Gracias por el libro."
+      ],
+      [
+       "Koer läheb uksest välja.",
+       "El perro sale por la puerta."
+      ],
+      [
+       "Luis töötab, et autot osta.",
+       "Luis trabaja para comprar un coche."
+      ],
+      [
+       "Ma teen seda laste pärast.",
+       "Lo hago por los niños."
+      ],
+      [
+       "Ma olen haige, seepärast ma täna ei tööta.",
+       "Estoy enfermo, por eso hoy no trabajo."
+      ],
+      [
+       "See koolikott on sulle.",
+       "Esta mochila es para ti."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 21. õppetundi"
+}

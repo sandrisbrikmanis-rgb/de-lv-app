@@ -1,0 +1,471 @@
+{
+ "id": "pageWish",
+ "title": "Ma tahan, et sa …",
+ "subtitle": "quiero que vengas",
+ "intro": "Kui ma tahan, et midagi teeks teine inimene, muutub hispaania keeles teise verbi vorm. Selle vormi nimi on *subjuntivo*; siin nimetame seda subjunktiiviks.",
+ "sections": [
+  {
+   "title": "Lühike ülevaade",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ma tahan ise teha — põhivorm. Ma tahan, et teeks keegi teine, — *que* + subjunktiiv."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero cantar.",
+       "Ma tahan laulda."
+      ],
+      [
+       "Quiero que cantes.",
+       "Ma tahan, et sa laulaksid."
+      ],
+      [
+       "Espero que estés bien.",
+       "Ma loodan, et sul on kõik hästi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Osa vorme tunned sa juba 7. õppetunni viisakast käsust: *¡cante!*, *¡abra!*, *¡venga!*. Ka lausetes *¡Que estés sano!* ja *¡No hables en voz baja!* on see vorm."
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "esperar",
+       "lootma (ka: ootama)"
+      ],
+      [
+       "necesitar",
+       "vajama, vaja olema"
+      ],
+      [
+       "aconsejar",
+       "soovitama"
+      ],
+      [
+       "pedir",
+       "paluma"
+      ],
+      [
+       "pido, pide",
+       "ma palun, ta palub"
+      ],
+      [
+       "importante",
+       "tähtis"
+      ],
+      [
+       "es importante que",
+       "on tähtis, et"
+      ],
+      [
+       "mejor",
+       "parem; paremini"
+      ],
+      [
+       "es mejor que",
+       "on parem, kui"
+      ],
+      [
+       "la verdad",
+       "tõde"
+      ],
+      [
+       "el tiempo",
+       "aeg"
+      ],
+      [
+       "mañana",
+       "homme"
+      ],
+      [
+       "temprano",
+       "vara"
+      ],
+      [
+       "ir al médico",
+       "arsti juurde minema"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Reeglipärased vormid",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lõpud vahetavad justkui kohad: *-ar*-lõpulistel verbidel on *e*, *-er*- ja *-ir*-lõpulistel verbidel aga *a*. Vormid *yo* ja *él / ella* on ühesugused."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "tú",
+       "cantes",
+       "comas",
+       "vivas"
+      ],
+      [
+       "él / ella",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "nosotros",
+       "cantemos",
+       "comamos",
+       "vivamos"
+      ],
+      [
+       "vosotros",
+       "cantéis",
+       "comáis",
+       "viváis"
+      ],
+      [
+       "ellos / ellas",
+       "canten",
+       "coman",
+       "vivan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quiere que los niños coman la sopa.",
+       "Ema tahab, et lapsed suppi sööksid."
+      ],
+      [
+       "El profesor quiere que hablemos en voz alta.",
+       "Õpetaja tahab, et me räägiksime valjult."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mõnikord muutub täht, et häälik jääks samaks: *llegar* → *llegue*, *buscar* → *busque*, *coger* → *coja*."
+    }
+   ]
+  },
+  {
+   "title": "Ebareeglipärased vormid",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sageli aitab oleviku vorm *yo*. Jäta ära *-o* ja lisa *-a, -as, -a* …: *tengo* → *tenga*, *hago* → *haga*, *vengo* → *venga*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*tener*",
+      "*hacer*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "tú",
+       "tengas",
+       "hagas",
+       "vengas"
+      ],
+      [
+       "él / ella",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "tengamos",
+       "hagamos",
+       "vengamos"
+      ],
+      [
+       "vosotros",
+       "tengáis",
+       "hagáis",
+       "vengáis"
+      ],
+      [
+       "ellos / ellas",
+       "tengan",
+       "hagan",
+       "vengan"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decir → *diga*",
+       "ütlema"
+      ],
+      [
+       "salir → *salga*",
+       "välja minema"
+      ],
+      [
+       "poner → *ponga*",
+       "panema"
+      ],
+      [
+       "ver → *vea*",
+       "nägema"
+      ],
+      [
+       "saber → *sepa*",
+       "teadma, oskama",
+       "tuleb pähe õppida, ei järgi seda reeglit"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Verbide *ser* ja *ir* vormid tuleb pähe õppida. Verbi *estar* vormides pane tähele rõhumärki: *esté*, aga *estemos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*estar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "tú",
+       "seas",
+       "vayas",
+       "estés"
+      ],
+      [
+       "él / ella",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "seamos",
+       "vayamos",
+       "estemos"
+      ],
+      [
+       "vosotros",
+       "seáis",
+       "vayáis",
+       "estéis"
+      ],
+      [
+       "ellos / ellas",
+       "sean",
+       "vayan",
+       "estén"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*-ar*- ja *-er*-lõpulistel verbidel on *ie* ja *ue* vaheldus sama mis olevikus: *cerrar* → *cierre*, aga *cerremos*; *poder* → *pueda*, aga *podamos*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito que vengas mañana.",
+       "Mul on vaja, et sa homme tuleksid."
+      ],
+      [
+       "Quiero que seas feliz.",
+       "Ma tahan, et sa oleksid õnnelik."
+      ],
+      [
+       "La abuela quiere que Pablo vaya a la escuela.",
+       "Vanaema tahab, et Pablo läheks kooli."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Milliste sõnade järel seda kasutatakse?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sõnade järel, millega midagi tahetakse, palutakse, soovitatakse või loodetakse, kui teist tegevust teeb teine inimene."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*querer que*",
+       "tahtma, et"
+      ],
+      [
+       "*necesitar que*",
+       "vaja olema, et"
+      ],
+      [
+       "*pedir que*",
+       "paluma, et"
+      ],
+      [
+       "*aconsejar que*",
+       "soovitama, et"
+      ],
+      [
+       "*esperar que*",
+       "lootma, et"
+      ],
+      [
+       "*es importante que*",
+       "on tähtis, et"
+      ],
+      [
+       "*es mejor que*",
+       "on parem, kui"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te pido que me ayudes.",
+       "Ma palun, et sa mind aitaksid."
+      ],
+      [
+       "Te aconsejo que hables con el profesor.",
+       "Ma soovitan sul õpetajaga rääkida."
+      ],
+      [
+       "Espero que Ana tenga tiempo.",
+       "Ma loodan, et Anal on aega."
+      ],
+      [
+       "Es importante que estudies.",
+       "On tähtis, et sa õpiksid."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kui mõlemat tegevust teeb sama inimene, kasutatakse verbide *querer*, *necesitar* ja *esperar* järel tavaliselt põhivormi: *Espero avanzar.* — Ma loodan edasi jõuda."
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Verbi *quiero* järel ei öelda *para que*, kuigi eesti „et” sobib mõlemal juhul („ma tahan, et” ja „selleks et”). Õige on *Quiero que vengas.*"
+    },
+    {
+     "t": "text",
+     "s": "Väljendite *sé que* (ma tean, et) ja *veo que* (ma näen, et) järel kasutatakse tavalist olevikku: *Sé que vienes.* — Ma tean, et sa tuled."
+    },
+    {
+     "t": "text",
+     "s": "Verbi *decir* järel on võimalikud mõlemad ja tähendus muutub:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá dice que Luis viene.",
+       "Ema ütleb, et Luis tuleb."
+      ],
+      [
+       "Mamá dice que Luis venga.",
+       "Ema ütleb, et Luis tulgu. (palve või käsk)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ma tahan, et sa kirja kirjutaksid.",
+       "Quiero que escribas una carta."
+      ],
+      [
+       "Ma ei taha, et sa välja läheksid.",
+       "No quiero que salgas."
+      ],
+      [
+       "Ma loodan, et vanaisa on terve.",
+       "Espero que el abuelo esté sano."
+      ],
+      [
+       "Mul on vaja, et sa teeksid seda täna.",
+       "Necesito que lo hagas hoy."
+      ],
+      [
+       "Ma soovitan sul arsti juurde minna. (sõnaga *que*)",
+       "Te aconsejo que vayas al médico."
+      ],
+      [
+       "On parem, kui lapsed jäävad koju.",
+       "Es mejor que los niños se queden en casa."
+      ],
+      [
+       "María tahab, et me tuleksime vara.",
+       "María quiere que vengamos temprano."
+      ],
+      [
+       "Ma tahan tõtt rääkida. (verbiga *decir*)",
+       "Quiero decir la verdad."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 21. õppetundi"
+}

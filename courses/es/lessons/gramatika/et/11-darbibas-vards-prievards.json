@@ -1,0 +1,442 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Verb koos eessõnaga",
+ "subtitle": "pensar en, soñar con, hablar de",
+ "intro": "Paljudel verbidel on oma eessõna. Eesti keeles on selle asemel sageli käändelõpp, seepärast õpi verb ja eessõna koos.",
+ "sections": [
+  {
+   "title": "Igaühel oma eessõna",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eesti keeles on kõigis kolmes lauses lõpp -st, aga hispaania keeles on igaühes eri eessõna:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso en ti.",
+       "Ma mõtlen sinust."
+      ],
+      [
+       "Sueño con una casa grande.",
+       "Ma unistan suurest majast."
+      ],
+      [
+       "Hablamos de la escuela.",
+       "Me räägime koolist."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Eessõna järel võib olla nimisõna, *mí, ti, él* … või verb põhivormis. Küsimuses on eessõna päris alguses: *¿De qué habláis?* — Millest te räägite?"
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la fiesta",
+       "pidu"
+      ],
+      [
+       "el fútbol",
+       "jalgpall"
+      ],
+      [
+       "el tiempo",
+       "aeg"
+      ],
+      [
+       "la familia",
+       "perekond"
+      ],
+      [
+       "el juego",
+       "mäng"
+      ],
+      [
+       "el viaje",
+       "reis"
+      ],
+      [
+       "el mar",
+       "meri"
+      ],
+      [
+       "la música",
+       "muusika"
+      ],
+      [
+       "llorar",
+       "nutma"
+      ],
+      [
+       "siempre",
+       "alati"
+      ],
+      [
+       "mi, mis",
+       "minu"
+      ],
+      [
+       "su",
+       "tema"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Eessõnaga *a*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ayudar a*",
+       "aitama (kedagi; midagi teha)"
+      ],
+      [
+       "*empezar a*",
+       "hakkama (midagi tegema)",
+       "*empiezo, empieza*"
+      ],
+      [
+       "*aprender a*",
+       "ära õppima (midagi tegema)"
+      ],
+      [
+       "*jugar a*",
+       "mängima (mingit mängu)",
+       "*juego, juega*"
+      ],
+      [
+       "*invitar a*",
+       "kutsuma (kuhugi)"
+      ],
+      [
+       "*parecerse a*",
+       "sarnanema (kellegagi)",
+       "*me parezco, se parece*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a leer.",
+       "Poiss hakkab lugema."
+      ],
+      [
+       "Los niños juegan al fútbol.",
+       "Lapsed mängivad jalgpalli."
+      ],
+      [
+       "Invito a mis amigos a la fiesta.",
+       "Ma kutsun oma sõbrad peole."
+      ],
+      [
+       "Ana se parece a su madre.",
+       "Ana sarnaneb oma emaga."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Eessõnaga *de*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hablar de*",
+       "rääkima (millestki)"
+      ],
+      [
+       "*acordarse de*",
+       "mäletama, meenutama",
+       "*me acuerdo, se acuerda*"
+      ],
+      [
+       "*olvidarse de*",
+       "unustama"
+      ],
+      [
+       "*depender de*",
+       "olenema, sõltuma (millestki)"
+      ],
+      [
+       "*reírse de*",
+       "naerma (kellegi üle)",
+       "*me río, se ríe*"
+      ],
+      [
+       "*enamorarse de*",
+       "armuma (kellessegi)"
+      ],
+      [
+       "*dejar de*",
+       "lõpetama (mingi tegevuse)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me acuerdo de la canción.",
+       "Ma ei mäleta laulu."
+      ],
+      [
+       "Depende del tiempo.",
+       "See oleneb ilmast."
+      ],
+      [
+       "Luis se ríe del gato.",
+       "Luis naerab kassi üle."
+      ],
+      [
+       "La niña deja de llorar.",
+       "Tüdruk lõpetab nutmise."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Eessõnaga *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*pensar en*",
+       "mõtlema (kellestki, millestki)",
+       "*pienso, piensa*"
+      ],
+      [
+       "*creer en*",
+       "uskuma (kellessegi, millessegi)"
+      ],
+      [
+       "*confiar en*",
+       "usaldama",
+       "*confío, confía*"
+      ],
+      [
+       "*participar en*",
+       "osalema (milleski)"
+      ],
+      [
+       "*fijarse en*",
+       "tähele panema"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso mucho en mi familia.",
+       "Ma mõtlen palju oma perekonnast."
+      ],
+      [
+       "Confío en ti.",
+       "Ma usaldan sind."
+      ],
+      [
+       "Los alumnos participan en el juego.",
+       "Õpilased osalevad mängus."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Eessõnaga *con*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*soñar con*",
+       "unistama (millestki), unes nägema",
+       "*sueño, sueña*"
+      ],
+      [
+       "*casarse con*",
+       "abielluma (kellegagi)"
+      ],
+      [
+       "*encontrarse con*",
+       "kohtuma, kokku saama (kellegagi)",
+       "*me encuentro, se encuentra*"
+      ],
+      [
+       "*contar con*",
+       "lootma (kellegi peale)",
+       "*cuento, cuenta*"
+      ],
+      [
+       "*enfadarse con*",
+       "vihastama (kellegi peale)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sueño con vivir junto al mar.",
+       "Ma unistan mere ääres elamisest."
+      ],
+      [
+       "Elena se casa con Pablo.",
+       "Elena abiellub Pabloga."
+      ],
+      [
+       "Siempre cuento contigo.",
+       "Ma loodan alati sinu peale."
+      ],
+      [
+       "La madre se enfada con el perro.",
+       "Ema vihastab koera peale."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Eessõnaga *por*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*preocuparse por*",
+       "muretsema (kellegi pärast)"
+      ],
+      [
+       "*preguntar por*",
+       "küsima (kellegi järele)"
+      ],
+      [
+       "*interesarse por*",
+       "huvi tundma (millegi vastu)"
+      ],
+      [
+       "*dar las gracias por*",
+       "tänama (millegi eest)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La abuela se preocupa por nosotros.",
+       "Vanaema muretseb meie pärast."
+      ],
+      [
+       "Un hombre pregunta por ti.",
+       "Üks mees küsib sinu järele."
+      ],
+      [
+       "María se interesa por la música.",
+       "María tunneb muusika vastu huvi."
+      ],
+      [
+       "Te doy las gracias por la carta.",
+       "Ma tänan sind kirja eest."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eessõna võib verbi tähendust muuta:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "contar — *contar con*",
+       "loendama, jutustama — lootma (kellegi peale)"
+      ],
+      [
+       "dejar — *dejar de*",
+       "maha panema, jätma — lõpetama"
+      ],
+      [
+       "preguntar a — *preguntar por*",
+       "kelleltki küsima — kellegi järele küsima"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mitte iga verb ei vaja eessõna: *mirar el árbol* — puud vaatama."
+    },
+    {
+     "t": "text",
+     "s": "*acordarse de* ja *recordar* tähendavad mõlemad „mäletama”, aga verbi *recordar* järel eessõna ei ole: *Recuerdo la canción.* — Ma mäletan laulu."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Millest sa unistad?",
+       "¿Con qué sueñas?"
+      ],
+      [
+       "Me mõtleme reisist.",
+       "Pensamos en el viaje."
+      ],
+      [
+       "Poiss sarnaneb oma isaga.",
+       "El niño se parece a su padre."
+      ],
+      [
+       "Me hakkame töötama. (verbiga *empezar*)",
+       "Empezamos a trabajar."
+      ],
+      [
+       "Kas sa mäletad mind? (verbiga *acordarse*)",
+       "¿Te acuerdas de mí?"
+      ],
+      [
+       "Nad räägivad raamatust.",
+       "Hablan del libro."
+      ],
+      [
+       "Õpetajanna muretseb õpilaste pärast.",
+       "La profesora se preocupa por los alumnos."
+      ],
+      [
+       "Ana abiellub Luisiga.",
+       "Ana se casa con Luis."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 21. õppetundi"
+}

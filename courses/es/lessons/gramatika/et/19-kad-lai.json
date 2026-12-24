@@ -1,0 +1,343 @@
+{
+ "id": "pageWhenSoThat",
+ "title": "Siis kui, selleks et, enne kui",
+ "subtitle": "cuando, para que, antes de que",
+ "intro": "Subjunktiivi kasutatakse ka sõna „siis kui” järel, kui jutt on tulevikust, ning sõnade „selleks et” ja „enne kui” järel, kui teist tegevust teeb keegi teine.",
+ "sections": [
+  {
+   "title": "Lühike ülevaade",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cuando*",
+       "kui, siis kui",
+       "subjunktiiv, kui see on alles ees"
+      ],
+      [
+       "*para que*",
+       "et, selleks et",
+       "subjunktiiv"
+      ],
+      [
+       "*antes de que*",
+       "enne kui",
+       "subjunktiiv"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando llegues a casa, llámame.",
+       "Kui sa koju jõuad, helista mulle."
+      ],
+      [
+       "Hablo despacio para que me entiendas.",
+       "Ma räägin aeglaselt, et sa minust aru saaksid."
+      ],
+      [
+       "Vamos a casa antes de que llueva.",
+       "Lähme koju, enne kui vihma hakkab sadama."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cuando",
+       "kui, siis kui"
+      ],
+      [
+       "para que",
+       "et, selleks et"
+      ],
+      [
+       "antes de",
+       "enne"
+      ],
+      [
+       "hasta que",
+       "kuni"
+      ],
+      [
+       "en cuanto",
+       "niipea kui"
+      ],
+      [
+       "el tiempo",
+       "aeg"
+      ],
+      [
+       "llámame",
+       "helista mulle"
+      ],
+      [
+       "entender",
+       "aru saama"
+      ],
+      [
+       "llover",
+       "vihma sadama"
+      ],
+      [
+       "lavarse",
+       "end pesema"
+      ],
+      [
+       "esperar",
+       "ootama"
+      ],
+      [
+       "encender la lámpara",
+       "lampi põlema panema"
+      ],
+      [
+       "mañana",
+       "homme"
+      ],
+      [
+       "empezar",
+       "algama, hakkama"
+      ],
+      [
+       "terminar",
+       "lõpetama"
+      ],
+      [
+       "vámonos",
+       "lähme (ära)"
+      ],
+      [
+       "escríbeme",
+       "kirjuta mulle"
+      ],
+      [
+       "la música",
+       "muusika"
+      ],
+      [
+       "ir a dormir",
+       "magama minema"
+      ],
+      [
+       "oír → oiga",
+       "kuulma"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vormid, mida siin vaja läheb",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*llegar*",
+      "*volver*",
+      "*poder*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "tú",
+       "llegues",
+       "vuelvas",
+       "puedas"
+      ],
+      [
+       "él / ella",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "nosotros",
+       "lleguemos",
+       "volvamos",
+       "podamos"
+      ],
+      [
+       "vosotros",
+       "lleguéis",
+       "volváis",
+       "podáis"
+      ],
+      [
+       "ellos / ellas",
+       "lleguen",
+       "vuelvan",
+       "puedan"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ülejäänud vormid on lehel „Ma tahan, et sa …”."
+    }
+   ]
+  },
+  {
+   "title": "*cuando* — siis kui",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui midagi juhtub tavaliselt või iga kord, kasutatakse sõna *cuando* järel tavalist olevikku. Kui see on alles ees, kasutatakse subjunktiivi. Eesti keeles on mõlemal juhul olevik („kui mul on aega”), seepärast vaata tähendust."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando tengo tiempo, leo.",
+       "Kui mul on aega, siis ma loen. (tavaliselt)"
+      ],
+      [
+       "Cuando tenga tiempo, te ayudo.",
+       "Kui mul on aega, aitan ma sind. (siis, kui aeg tuleb)"
+      ],
+      [
+       "Cuando vuelva Pablo, comemos.",
+       "Kui Pablo tagasi tuleb, hakkame me sööma."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Samamoodi kasutatakse *en cuanto* (niipea kui) ja *hasta que* (kuni)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En cuanto llegue Ana, empezamos.",
+       "Niipea kui Ana tuleb, alustame."
+      ],
+      [
+       "Espera aquí hasta que vuelva.",
+       "Oota siin, kuni ma tagasi tulen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Küsimuses on *¿cuándo?* rõhumärgiga ja selle järel seda vormi ei kasutata: *¿Cuándo vienes?* — Millal sa tuled?"
+    }
+   ]
+  },
+  {
+   "title": "*para que* — selleks et",
+   "b": [
+    {
+     "t": "text",
+     "s": "Üks inimene teeb midagi selleks, et teine saaks teha midagi muud. Kui mõlemat tegevust teeb sama inimene, piisab sõnast *para* ja põhivormist."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Enciendo la lámpara para que puedas leer.",
+       "Ma panen lambi põlema, et sa saaksid lugeda."
+      ],
+      [
+       "Enciendo la lámpara para leer.",
+       "Ma panen lambi põlema, et lugeda."
+      ],
+      [
+       "Abro la puerta para que salga el gato.",
+       "Ma teen ukse lahti, et kass välja läheks."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*antes de que* — enne kui",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ka siin: teine tegija — *antes de que* + subjunktiiv, sama tegija — *antes de* + põhivorm."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cierra la ventana antes de que entre el gato.",
+       "Pane aken kinni, enne kui kass sisse tuleb."
+      ],
+      [
+       "Limpiamos la cocina antes de que vuelva mamá.",
+       "Me koristame köögi ära, enne kui ema tagasi tuleb."
+      ],
+      [
+       "Me lavo las manos antes de comer.",
+       "Ma pesen enne söömist käed."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eesti „kui” võib olla nii *cuando* kui ka *si*, hispaania keeles on neil vahe: sõna *si* järel jääb tavaline olevik. *Si tengo tiempo, te ayudo.* — Kui (= juhul kui) mul on aega, aitan ma sind. *Cuando tenga tiempo, te ayudo.* — Kui (= siis, kui) mul on aega, aitan ma sind."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kui sa oled kodus, kirjuta mulle. (sõnaga *cuando*, tulevikus)",
+       "Cuando estés en casa, escríbeme."
+      ],
+      [
+       "Kui ma olen kodus, kuulan ma muusikat. (sõnaga *cuando*, tavaliselt)",
+       "Cuando estoy en casa, escucho música."
+      ],
+      [
+       "Ma annan sulle selle raamatu, et sa õpiksid.",
+       "Te doy este libro para que estudies."
+      ],
+      [
+       "Lähme ära, enne kui õpetaja tuleb.",
+       "Vámonos antes de que llegue el profesor."
+      ],
+      [
+       "Niipea kui ma lõpetan, helistan ma sulle.",
+       "En cuanto termine, te llamo."
+      ],
+      [
+       "Vanaema räägib valjult, et vanaisa teda kuuleks.",
+       "La abuela habla en voz alta para que el abuelo la oiga."
+      ],
+      [
+       "Ma panen ukse kinni, enne kui magama lähen.",
+       "Cierro la puerta antes de ir a dormir."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast lehte „Ma tahan, et sa …”"
+}

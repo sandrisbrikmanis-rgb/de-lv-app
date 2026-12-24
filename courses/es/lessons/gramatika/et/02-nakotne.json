@@ -1,0 +1,438 @@
+{
+ "id": "pageFuture",
+ "title": "Tulevik",
+ "subtitle": "voy a cantar, cantaré",
+ "intro": "Tuleviku jaoks kasutatakse hispaania keeles kõige sagedamini kahte vormi. Õpi kõigepealt esimene: see on lihtsam ja kõnes väga sage.",
+ "sections": [
+  {
+   "title": "Kaks tulevikuvormi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*voy a cantar*",
+       "ma hakkan laulma, ma kavatsen laulda",
+       "plaanid ja see, mis varsti juhtub; kõnes sagedasem vorm"
+      ],
+      [
+       "*cantaré*",
+       "ma laulan (tulevikus)",
+       "lubadused, ennustused, oletused; sageli ka kirjalikes tekstides ja uudistes"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy a trabajar.",
+       "Homme ma töötan."
+      ],
+      [
+       "Te ayudaré.",
+       "Ma aitan sind. (lubadus)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Eesti keeles eraldi tulevikuvormi ei ole: mõlemad vormid tõlgitakse tavaliselt olevikuga ja sageli sobib nii üks kui ka teine."
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "mañana",
+       "homme"
+      ],
+      [
+       "esta tarde",
+       "täna pärastlõunal"
+      ],
+      [
+       "esta noche",
+       "täna õhtul, täna öösel"
+      ],
+      [
+       "el lunes",
+       "esmaspäeval"
+      ],
+      [
+       "la semana que viene",
+       "järgmisel nädalal"
+      ],
+      [
+       "el año que viene",
+       "järgmisel aastal"
+      ],
+      [
+       "pronto",
+       "varsti"
+      ],
+      [
+       "el tiempo",
+       "aeg; ilm"
+      ],
+      [
+       "buen tiempo",
+       "ilus ilm"
+      ],
+      [
+       "la fiesta",
+       "pidu"
+      ],
+      [
+       "la gente",
+       "inimesed"
+      ],
+      [
+       "el médico",
+       "arst"
+      ],
+      [
+       "la verdad",
+       "tõde"
+      ],
+      [
+       "cenar",
+       "õhtust sööma"
+      ],
+      [
+       "llamar",
+       "helistama, kutsuma"
+      ],
+      [
+       "volver",
+       "tagasi tulema"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*voy a* + põhivorm",
+   "b": [
+    {
+     "t": "text",
+     "s": "Võta verbi *ir* oleviku vorm, lisa *a* ja verbi põhivorm. Muutub ainult verbi *ir* vorm, kõik muu jääb samaks."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ir*",
+      "*a* + põhivorm"
+     ],
+     "rows": [
+      [
+       "yo",
+       "voy",
+       "a cantar"
+      ],
+      [
+       "tú",
+       "vas",
+       "a cantar"
+      ],
+      [
+       "él / ella",
+       "va",
+       "a cantar"
+      ],
+      [
+       "nosotros",
+       "vamos",
+       "a cantar"
+      ],
+      [
+       "vosotros",
+       "vais",
+       "a cantar"
+      ],
+      [
+       "ellos / ellas",
+       "van",
+       "a cantar"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Esta tarde voy a comprar pan.",
+       "Täna pärastlõunal ostan ma leiba."
+      ],
+      [
+       "¿Qué vas a hacer mañana?",
+       "Mida sa homme teed?"
+      ],
+      [
+       "Los niños van a jugar en el patio.",
+       "Lapsed hakkavad õues mängima."
+      ],
+      [
+       "María no va a venir hoy.",
+       "María täna ei tule."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* on vormide *voy, vas, va* … ees. Sõnad *me, te, lo* pannakse kas vahetult *voy, vas, va* … ette või põhivormi lõppu: *Lo voy a comprar* või *Voy a comprarlo* — ma ostan selle. Eitusega: *No lo voy a comprar.* — Ma ei osta seda."
+    },
+    {
+     "t": "text",
+     "s": "Vormiga *vamos a* saab ka üles kutsuda: *¡Vamos a comer!* — Lähme sööma!"
+    }
+   ]
+  },
+  {
+   "title": "*cantaré* — üks vorm ilma verbita *ir*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lõpp lisatakse tervele põhivormile, midagi ära võtmata. Lõpud on *-ar*-, *-er*- ja *-ir*-lõpulistel verbidel ühesugused."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantaré",
+       "comeré",
+       "viviré"
+      ],
+      [
+       "tú",
+       "cantarás",
+       "comerás",
+       "vivirás"
+      ],
+      [
+       "él / ella",
+       "cantará",
+       "comerá",
+       "vivirá"
+      ],
+      [
+       "nosotros",
+       "cantaremos",
+       "comeremos",
+       "viviremos"
+      ],
+      [
+       "vosotros",
+       "cantaréis",
+       "comeréis",
+       "viviréis"
+      ],
+      [
+       "ellos / ellas",
+       "cantarán",
+       "comerán",
+       "vivirán"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Rõhk on lõpul. Rõhumärk on kõigis vormides peale *nosotros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El abuelo volverá pronto.",
+       "Vanaisa tuleb varsti tagasi."
+      ],
+      [
+       "El año que viene viviremos en Madrid.",
+       "Järgmisel aastal elame me Madridis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mõnel sageli kasutataval verbil muutub lõpu ees olev osa, aga lõpud jäävad samaks: *haré, harás, hará* …"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer → *haré*",
+       "ma teen"
+      ],
+      [
+       "decir → *diré*",
+       "ma ütlen"
+      ],
+      [
+       "tener → *tendré*",
+       "mul on (tulevikus)"
+      ],
+      [
+       "venir → *vendré*",
+       "ma tulen"
+      ],
+      [
+       "salir → *saldré*",
+       "ma lähen välja"
+      ],
+      [
+       "poner → *pondré*",
+       "ma panen"
+      ],
+      [
+       "poder → *podré*",
+       "ma saan, ma võin"
+      ],
+      [
+       "querer → *querré*",
+       "ma tahan"
+      ],
+      [
+       "hay → *habrá*",
+       "on (kuskil on olemas, tulevikus)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana hará buen tiempo.",
+       "Homme on ilus ilm."
+      ],
+      [
+       "¿Cuándo vendrás?",
+       "Millal sa tuled?"
+      ],
+      [
+       "Mañana no podré ayudarte.",
+       "Homme ei saa ma sind aidata."
+      ],
+      [
+       "En la fiesta habrá mucha gente.",
+       "Peol on palju inimesi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Milline vorm valida?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui sa ei tea, kumba võtta, sobib kõnes tavaliselt *voy a* + põhivorm. Lubaduse ja ennustuse jaoks sobib hästi ka *cantaré*."
+    },
+    {
+     "t": "text",
+     "s": "Kui kõik on juba kokku lepitud, piisab sageli olevikust ja ajasõnast, nii nagu eesti keeles:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes voy al médico.",
+       "Esmaspäeval lähen ma arsti juurde."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Teise vormiga saab ka oletada, mis on praegu. Eesti keeles öeldakse siis „küllap” või „ilmselt”:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Dónde está Pablo? — Estará en la cocina.",
+       "Kus on Pablo? — Ta on ilmselt köögis."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Voy a la cocina.*",
+       "Ma lähen kööki.",
+       "pärast sõna *a* on koht: see on minemine"
+      ],
+      [
+       "*Voy a comer.*",
+       "Ma hakkan sööma.",
+       "pärast sõna *a* on põhivorm: see on tavaliselt tulevik"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ära unusta sõna *a*: õige on *voy a cantar*, mitte *voy cantar*."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Täna õhtul loen ma raamatut. (vormiga *ir a*)",
+       "Esta noche voy a leer un libro."
+      ],
+      [
+       "Mida te homme teete? (sõpradele; vormiga *ir a*)",
+       "¿Qué vais a hacer mañana?"
+      ],
+      [
+       "Me ei söö kodus õhtust. (tulevik, vormiga *ir a*)",
+       "No vamos a cenar en casa."
+      ],
+      [
+       "Ana kirjutab kirja. (tulevik, vormiga *ir a*)",
+       "Ana va a escribir una carta."
+      ],
+      [
+       "Ma helistan sulle esmaspäeval. (üks vorm, ilma verbita *ir*)",
+       "Te llamaré el lunes."
+      ],
+      [
+       "Ma räägin tõtt. (tulevik, verb *decir*, ilma verbita *ir*)",
+       "Diré la verdad."
+      ],
+      [
+       "Järgmisel nädalal on mul palju aega. (ilma verbita *ir*)",
+       "La semana que viene tendré mucho tiempo."
+      ],
+      [
+       "Lapsed tulevad varsti. (ilma verbita *ir*)",
+       "Los niños vendrán pronto."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 20. õppetundi"
+}

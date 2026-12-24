@@ -1,0 +1,306 @@
+{
+ "id": "pageAdjPrep",
+ "title": "Omadussõna või nimisõna koos eessõnaga",
+ "subtitle": "contento con, lleno de, miedo a",
+ "intro": "Oma eessõna on ka paljudel omadussõnadel ja mõnel nimisõnal. Õpi neid koos nagu ühte väljendit.",
+ "sections": [
+  {
+   "title": "Rahul millegagi, täis midagi, hirm millegi ees",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Estoy contento con mi trabajo.",
+       "Ma olen oma tööga rahul."
+      ],
+      [
+       "El vaso está lleno de agua.",
+       "Klaas on vett täis."
+      ],
+      [
+       "Tengo miedo a los lobos.",
+       "Mul on huntide ees hirm."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Omadussõna ühildub nagu tavaliselt, aga eessõna ei muutu: *contento con*, *contenta con*, *contentos con*."
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el trabajo",
+       "töö"
+      ],
+      [
+       "el ruido",
+       "müra"
+      ],
+      [
+       "la fruta",
+       "puuviljad"
+      ],
+      [
+       "la playa",
+       "rand"
+      ],
+      [
+       "el lobo",
+       "hunt"
+      ],
+      [
+       "esperar",
+       "ootama"
+      ],
+      [
+       "el examen",
+       "eksam"
+      ],
+      [
+       "mi",
+       "minu"
+      ],
+      [
+       "su, sus",
+       "tema"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Eessõnadega *de* ja *con*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*lleno de*",
+       "täis (midagi)"
+      ],
+      [
+       "*orgulloso de*",
+       "uhke (kellegi üle)"
+      ],
+      [
+       "*enamorado de*",
+       "armunud (kellessegi)"
+      ],
+      [
+       "*cansado de*",
+       "väsinud (millestki); tüdinud (midagi tegemast)"
+      ],
+      [
+       "*contento con*",
+       "rahul (millegagi)"
+      ],
+      [
+       "*enfadado con*",
+       "vihane (kellegi peale)"
+      ],
+      [
+       "*amable con*",
+       "lahke (kellegi vastu)"
+      ],
+      [
+       "*casado con*",
+       "abielus (kellegagi)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre está orgullosa de su hijo.",
+       "Ema on oma poja üle uhke."
+      ],
+      [
+       "Luis está enamorado de Ana.",
+       "Luis on Anasse armunud."
+      ],
+      [
+       "Estoy cansado de esperar.",
+       "Ma olen ootamisest tüdinud. (naine ütleb *cansada*)"
+      ],
+      [
+       "Pablo está enfadado con su hermano.",
+       "Pablo on oma venna peale vihane."
+      ],
+      [
+       "La profesora es amable con todos.",
+       "Õpetajanna on kõigi vastu lahke."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Eessõnadega *a*, *por* ja *para*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*parecido a*",
+       "sarnane (kellegagi)"
+      ],
+      [
+       "*acostumbrado a*",
+       "harjunud (millegagi)"
+      ],
+      [
+       "*alérgico a*",
+       "allergiline (millegi suhtes)"
+      ],
+      [
+       "*preocupado por*",
+       "mures (kellegi pärast)"
+      ],
+      [
+       "*famoso por*",
+       "kuulus (millegi poolest)"
+      ],
+      [
+       "*bueno para*",
+       "hea, kasulik (kellelegi)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Este perro es parecido a un lobo.",
+       "See koer on hundiga sarnane."
+      ],
+      [
+       "Elena está acostumbrada al ruido.",
+       "Elena on müraga harjunud."
+      ],
+      [
+       "El niño es alérgico a la leche.",
+       "Poiss on piima suhtes allergiline."
+      ],
+      [
+       "Mi padre está preocupado por el examen.",
+       "Minu isa on eksami pärast mures."
+      ],
+      [
+       "La fruta es buena para los niños.",
+       "Puuviljad on lastele kasulikud."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nimisõna koos eessõnaga",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*miedo a*, *miedo de*",
+       "hirm (millegi ees)",
+       "mõlemad on õiged"
+      ],
+      [
+       "*ganas de*",
+       "tahtmine, isu (midagi teha)"
+      ],
+      [
+       "*confianza en*",
+       "usaldus (kellegi vastu)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Neid sõnu kasutatakse sageli koos verbiga *tener*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña tiene miedo a los perros.",
+       "Tüdrukul on koerte ees hirm."
+      ],
+      [
+       "Tengo ganas de ir a la playa.",
+       "Mul on tahtmine randa minna."
+      ],
+      [
+       "Tenemos confianza en ti.",
+       "Meil on sinu vastu usaldus."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Verbiga *estar* öeldakse tavaliselt, kuidas inimene end tunneb või mis seisundis miski on: *estar contento, enfadado, cansado, lleno*. Verbiga *ser* öeldakse, millised omadused inimesel või asjal on: *ser amable, alérgico, famoso, parecido*."
+    },
+    {
+     "t": "text",
+     "s": "Eesti keeles öeldakse „täis vett”, hispaania keeles on vaja eessõna *de*: *lleno de*, mitte *lleno con*."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ma olen oma majaga rahul. (räägib naine)",
+       "Estoy contenta con mi casa."
+      ],
+      [
+       "Korv on õunu täis.",
+       "La cesta está llena de manzanas."
+      ],
+      [
+       "Isa on oma tütre üle uhke.",
+       "El padre está orgulloso de su hija."
+      ],
+      [
+       "Kas sa oled minu peale vihane?",
+       "¿Estás enfadado conmigo?"
+      ],
+      [
+       "Kassil on koera ees hirm.",
+       "El gato tiene miedo al perro."
+      ],
+      [
+       "Mul on tahtmine laulda. (sõnaga *ganas*)",
+       "Tengo ganas de cantar."
+      ],
+      [
+       "Carmen on oma õega sarnane. (sõnaga *parecido*)",
+       "Carmen es parecida a su hermana."
+      ],
+      [
+       "Vanaema on vanaisa pärast mures.",
+       "La abuela está preocupada por el abuelo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast lehte „Verb koos eessõnaga”"
+}

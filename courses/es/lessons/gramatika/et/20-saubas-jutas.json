@@ -1,0 +1,385 @@
+{
+ "id": "pageDoubt",
+ "title": "Kahtlused, soovid, tunded, „isegi kui”",
+ "subtitle": "dudo que venga, ojalá venga, aunque llueva",
+ "intro": "Kui sa kahtled, midagi soovid või ütled, mida sa tunned, muutub hispaania keeles sageli verbi vorm.",
+ "sections": [
+  {
+   "title": "Kas fakt või mitte?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui sa ütled midagi faktina, kasuta tavalist vormi: *viene*. Kui sa kahtled, soovid või ütled, mida sa selle kohta tunned, kasuta subjunktiivi (*subjuntivo*): *venga*. Kuidas seda moodustada, õpetab leht „Ma tahan, et sa …”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que Pablo viene hoy.",
+       "Ma arvan, et Pablo tuleb täna."
+      ],
+      [
+       "No creo que Pablo venga hoy.",
+       "Ma ei usu, et Pablo täna tuleb."
+      ],
+      [
+       "Siento que Pablo no venga hoy.",
+       "Kahju, et Pablo täna ei tule."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*venga* võib käia nii praeguse kui ka tulevase kohta. Ka eesti „tuleb” sobib mõlemaks: „ma ei usu, et ta homme tuleb”."
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dudar",
+       "kahtlema"
+      ],
+      [
+       "creer",
+       "arvama, uskuma"
+      ],
+      [
+       "sentir → *siento*",
+       "tundma; kahetsema"
+      ],
+      [
+       "alegrarse de",
+       "rõõmustama (millegi üle)"
+      ],
+      [
+       "tener miedo de",
+       "kartma (midagi)"
+      ],
+      [
+       "seguro, segura",
+       "kindel"
+      ],
+      [
+       "es verdad",
+       "see on tõsi"
+      ],
+      [
+       "posible",
+       "võimalik"
+      ],
+      [
+       "quizás, tal vez",
+       "võib-olla"
+      ],
+      [
+       "a lo mejor",
+       "võib-olla, ehk"
+      ],
+      [
+       "ojalá",
+       "kui ometi, loodetavasti"
+      ],
+      [
+       "aunque",
+       "kuigi; isegi kui"
+      ],
+      [
+       "llover → *llueve*, *llueva*",
+       "vihma sadama"
+      ],
+      [
+       "hace buen tiempo",
+       "on ilus ilm"
+      ],
+      [
+       "mañana",
+       "homme"
+      ],
+      [
+       "la tienda",
+       "pood"
+      ],
+      [
+       "cansado, cansada",
+       "väsinud"
+      ],
+      [
+       "siempre",
+       "alati"
+      ],
+      [
+       "abierto, abierta",
+       "lahti, avatud"
+      ],
+      [
+       "su",
+       "tema; oma"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kahtlus: *dudo que*, *no creo que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dudo que*",
+       "ma kahtlen, kas"
+      ],
+      [
+       "*no creo que*",
+       "ma ei usu, et"
+      ],
+      [
+       "*es posible que*",
+       "võimalik, et"
+      ],
+      [
+       "*no es verdad que*",
+       "ei ole tõsi, et"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dudo que la tienda esté abierta.",
+       "Ma kahtlen, kas pood on lahti."
+      ],
+      [
+       "No creo que llueva mañana.",
+       "Ma ei usu, et homme vihma sajab."
+      ],
+      [
+       "Es posible que el abuelo esté enfermo.",
+       "Võimalik, et vanaisa on haige."
+      ],
+      [
+       "No es verdad que Ana viva en Sevilla.",
+       "Ei ole tõsi, et Ana elab Sevillas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kui sa oled kindel, jääb tavaline vorm. Nii on väljendite *creo que*, *es verdad que*, *estoy seguro de que* järel:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que el abuelo está enfermo.",
+       "Ma arvan, et vanaisa on haige."
+      ],
+      [
+       "Estoy seguro de que Ana vive en Madrid.",
+       "Ma olen kindel, et Ana elab Madridis. (naine ütleb *segura*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sõnade *quizás* ja *tal vez* järel sobivad mõlemad vormid; subjunktiiviga kõlab see veidi ebakindlamalt. Väljendi *a lo mejor* järel kasutatakse tavalist vormi."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quizás venga Elena.",
+       "Võib-olla tuleb Elena."
+      ],
+      [
+       "A lo mejor viene Elena.",
+       "Võib-olla tuleb Elena."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Soov: *ojalá*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*ojalá* tähendab „kui ometi” või „loodetavasti”. Selle järel kasutatakse subjunktiivi. Sõna *que* võib lisada või ära jätta: *ojalá venga* ja *ojalá que venga* tähendavad sama."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga buen tiempo mañana!",
+       "Oleks homme ometi ilus ilm!"
+      ],
+      [
+       "¡Ojalá encuentres la llave!",
+       "Kui sa ometi võtme leiaksid!"
+      ],
+      [
+       "Ojalá la abuela esté mejor.",
+       "Loodetavasti on vanaemal parem."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tunded: *siento que*, *me alegro de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Siin kasutatakse subjunktiivi ka selle kohta, mis tõesti toimub. Peamine ei ole fakt ise, vaid see, mida sa selle kohta tunned."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siento que*",
+       "kahju, et"
+      ],
+      [
+       "*me alegro de que*",
+       "mul on hea meel, et"
+      ],
+      [
+       "*me gusta que*",
+       "mulle meeldib, et"
+      ],
+      [
+       "*tengo miedo de que*",
+       "ma kardan, et"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Siento que estés enfermo.",
+       "Kahju, et sa haige oled."
+      ],
+      [
+       "Me alegro de que estéis aquí.",
+       "Mul on hea meel, et te siin olete."
+      ],
+      [
+       "Me gusta que me escribas cartas.",
+       "Mulle meeldib, et sa mulle kirju kirjutad."
+      ],
+      [
+       "Tengo miedo de que el perro salga a la calle.",
+       "Ma kardan, et koer läheb tänavale."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kui mõlemad osad käivad sama inimese kohta, piisab tavaliselt põhivormist ilma sõnata *que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me alegro de estar aquí.",
+       "Mul on hea meel siin olla."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*aunque*: „kuigi” ja „isegi kui”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tavalise vormiga tähendab *aunque* „kuigi”: see on fakt. Subjunktiiviga tähendab see tavaliselt „isegi kui”: me ei tea, kas see on nii või kas see juhtub."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque llueve, voy a la playa.",
+       "Kuigi sajab vihma, lähen ma randa."
+      ],
+      [
+       "Aunque mañana llueva, voy a la playa.",
+       "Isegi kui homme sajab vihma, lähen ma randa."
+      ],
+      [
+       "Aunque está cansado, Luis trabaja.",
+       "Kuigi Luis on väsinud, töötab ta."
+      ],
+      [
+       "Aunque esté cansado, Luis siempre ayuda a su madre.",
+       "Isegi kui Luis on väsinud, aitab ta alati oma ema."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eesti keeles on lausetes „ma arvan, et ta tuleb” ja „ma ei usu, et ta tuleb” verb samas vormis. Hispaania keeles vorm muutub: *creo que viene*, aga *no creo que venga*."
+    },
+    {
+     "t": "text",
+     "s": "*siento que* võib tähendada ka „ma tunnen, et”. Siis kasutatakse tavalist vormi: *Siento que estás cansado.* — Ma tunnen, et sa oled väsinud. Vormiga *estés* oleks see „kahju, et sa oled väsinud”."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ma kahtlen, kas Pablo on kodus.",
+       "Dudo que Pablo esté en casa."
+      ],
+      [
+       "Ma ei usu, et see on tõsi.",
+       "No creo que sea verdad."
+      ],
+      [
+       "Ma arvan, et see on tõsi.",
+       "Creo que es verdad."
+      ],
+      [
+       "Kui homme ometi vihma ei sajaks!",
+       "¡Ojalá no llueva mañana!"
+      ],
+      [
+       "Kahju, et sa tulla ei saa.",
+       "Siento que no puedas venir."
+      ],
+      [
+       "Mul on hea meel, et sul läheb hästi.",
+       "Me alegro de que estés bien."
+      ],
+      [
+       "Võimalik, et María töötab täna.",
+       "Es posible que María trabaje hoy."
+      ],
+      [
+       "Isegi kui sajab vihma, läheme me metsa. (teises osas olevik)",
+       "Aunque llueva, vamos al bosque."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast lehte „Ma tahan, et sa …”"
+}

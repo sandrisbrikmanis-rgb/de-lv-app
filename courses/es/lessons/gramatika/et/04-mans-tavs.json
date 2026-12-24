@@ -1,0 +1,363 @@
+{
+ "id": "pagePossessives",
+ "title": "Minu, sinu, tema",
+ "subtitle": "mi, tu, su, mío",
+ "intro": "Omastavad asesõnad näitavad, kellele miski kuulub. Hispaania keeles on lühike vorm nimisõna ees ja pikk vorm, mida saab kasutada üksi.",
+ "sections": [
+  {
+   "title": "Lühike ja pikk vorm",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mi libro*",
+       "minu raamat",
+       "lühike vorm: nimisõna ees"
+      ],
+      [
+       "*El libro es mío.*",
+       "Raamat on minu oma.",
+       "pikk vorm: selle järel nimisõna ei ole"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano vive en Riga.",
+       "Minu vend elab Riias."
+      ],
+      [
+       "¿Dónde está tu mochila?",
+       "Kus on sinu koolikott?"
+      ],
+      [
+       "Este bolígrafo es mío.",
+       "See pastapliiats on minu oma."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "los padres",
+       "vanemad"
+      ],
+      [
+       "el abrigo",
+       "mantel"
+      ],
+      [
+       "el paraguas",
+       "vihmavari"
+      ],
+      [
+       "las gafas",
+       "prillid"
+      ],
+      [
+       "la maleta",
+       "kohver"
+      ],
+      [
+       "el vecino, la vecina",
+       "naaber, naabrinaine"
+      ],
+      [
+       "el nombre",
+       "nimi (inimese)"
+      ],
+      [
+       "nuevo, nueva",
+       "uus (asja kohta)"
+      ],
+      [
+       "simpático, simpática",
+       "tore"
+      ],
+      [
+       "¿de quién?",
+       "kelle?, kelle oma?"
+      ],
+      [
+       "¿cuál?",
+       "milline?, kumb?, mis?"
+      ],
+      [
+       "los hijos",
+       "lapsed (pojad ja tütred); ka pojad"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mi, tu, su* — nimisõna ees",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "üks asi",
+      "mitu asja"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mi",
+       "mis"
+      ],
+      [
+       "tú",
+       "tu",
+       "tus"
+      ],
+      [
+       "él / ella",
+       "su",
+       "sus"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "su",
+       "sus"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Lõpp *-s* näitab, et asju on mitu, mitte et omanikke on mitu: *su libro* — tema või nende raamat, *sus libros* — tema või nende raamatud."
+    },
+    {
+     "t": "text",
+     "s": "Soo järgi muutuvad ainult *nuestro* ja *vuestro* ning need ühilduvad asjaga: *nuestro coche*, *nuestra casa*. Artiklit ette ei panda: *mi casa*, mitte *la mi casa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mis padres trabajan mucho.",
+       "Minu vanemad töötavad palju."
+      ],
+      [
+       "Tus amigos son muy simpáticos.",
+       "Sinu sõbrad on väga toredad."
+      ],
+      [
+       "Nuestra casa es pequeña.",
+       "Meie maja on väike."
+      ],
+      [
+       "¿Vuestros hijos van a la escuela?",
+       "Kas teie lapsed käivad koolis?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mehhikos vormi *vosotros* ei kasutata, seepärast öeldakse seal *vuestro* asemel *su*."
+    }
+   ]
+  },
+  {
+   "title": "*su* — tema, nende või Teie",
+   "b": [
+    {
+     "t": "text",
+     "s": "*su* võib tähendada väga mitut asja. Tavaliselt saab tähendusest aru vestluse põhjal. Kui on vaja selgemalt öelda, öeldakse *de él, de ella, de ellos, de usted* või nimetatakse inimest."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Señora García, ¿es este su abrigo?",
+       "Proua García, kas see on Teie mantel?"
+      ],
+      [
+       "Luis y Ana viven aquí. La casa es de ella.",
+       "Luis ja Ana elavad siin. Maja on tema (Ana) oma."
+      ],
+      [
+       "El coche de Pablo es nuevo.",
+       "Pablo auto on uus."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mío, tuyo, suyo* — ilma järgneva nimisõnata",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "üks asi",
+      "mitu asja"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mío, mía",
+       "míos, mías"
+      ],
+      [
+       "tú",
+       "tuyo, tuya",
+       "tuyos, tuyas"
+      ],
+      [
+       "él / ella",
+       "suyo, suya",
+       "suyos, suyas"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "suyo, suya",
+       "suyos, suyas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Need vormid ühilduvad asjaga soos ja arvus: *el abrigo es mío*, *la maleta es mía*, *las gafas son mías*. Pärast verbi *ser* artiklit tavaliselt ei panda."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Es tuyo este paraguas?",
+       "Kas see vihmavari on sinu oma?"
+      ],
+      [
+       "Estas llaves no son mías.",
+       "Need võtmed ei ole minu omad."
+      ],
+      [
+       "Mi coche es rojo y el tuyo es azul.",
+       "Minu auto on punane ja sinu oma on sinine."
+      ],
+      [
+       "Elena es amiga mía.",
+       "Elena on minu sõbranna. (üks minu sõbrannadest)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Koos artikliga tähendab see „minu oma, sinu oma”: *el mío, la mía, los tuyos*. Pika vormi võib panna ka nimisõna järele: *un amigo mío* — üks minu sõber."
+    }
+   ]
+  },
+  {
+   "title": "Kelle oma see on?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui asi on üks, küsitakse *¿De quién es …?*, kui neid on mitu, siis *¿De quién son …?*. Vastatakse *Es de* + inimene või *Es mío*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿De quién es este abrigo? — Es de mi hermana.",
+       "Kelle oma see mantel on? — See on minu õe oma."
+      ],
+      [
+       "¿De quién son estas gafas? — Son mías.",
+       "Kelle omad need prillid on? — Need on minu omad."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eesti sõnal „oma” ei ole hispaania keeles eraldi vastet. Öeldakse *mi, tu, su* selle järgi, kes midagi teeb: *Busco mi libro.* — Ma otsin oma raamatut. *Pablo busca su libro.* — Pablo otsib oma raamatut (või kellegi teise raamatut — see selgub vestlusest)."
+    },
+    {
+     "t": "text",
+     "s": "Kehaosade ja seljas olevate riiete puhul kasutatakse sageli artiklit, mitte sõna *mi*: *Levanto la mano.* — Ma tõstan käe."
+    },
+    {
+     "t": "text",
+     "s": "Rõhumärk muudab tähendust: *tu* — sinu, *tú* — sina; *mi* — minu, *mí* — mind, mulle (eessõna järel: *para mí* — minu jaoks)."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Minu õde töötab koolis.",
+       "Mi hermana trabaja en una escuela."
+      ],
+      [
+       "Kus on sinu võtmed?",
+       "¿Dónde están tus llaves?"
+      ],
+      [
+       "Meie naabrid on toredad.",
+       "Nuestros vecinos son simpáticos."
+      ],
+      [
+       "Mis on sinu nimi? (sõnadega *cuál* ja *nombre*)",
+       "¿Cuál es tu nombre?"
+      ],
+      [
+       "See kohver ei ole minu oma.",
+       "Esta maleta no es mía."
+      ],
+      [
+       "Kelle oma see koolikott on?",
+       "¿De quién es esta mochila?"
+      ],
+      [
+       "See on Pablo koolikott.",
+       "Es la mochila de Pablo."
+      ],
+      [
+       "María kirjutab oma emale.",
+       "María le escribe a su madre."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 20. õppetundi"
+}

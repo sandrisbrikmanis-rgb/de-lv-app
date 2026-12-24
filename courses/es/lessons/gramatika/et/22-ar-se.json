@@ -1,0 +1,381 @@
+{
+ "id": "pageReflexive",
+ "title": "Verb sõnaga se ja ilma",
+ "subtitle": "levantar — levantarse, ir — irse",
+ "intro": "Eesti keeles on „tõstma” ja „tõusma” kaks eri verbi. Hispaania keeles lisatakse samale verbile väike sõna ja mõnikord muutub ka tähendus.",
+ "sections": [
+  {
+   "title": "Teisele või endale?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ilma sõnata *se* teeb tegija midagi teise inimese või asjaga. Sõnaga *se* toimub see tema endaga."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Levanto la silla.",
+       "Ma tõstan tooli üles."
+      ],
+      [
+       "Me levanto.",
+       "Ma tõusen püsti."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Väike sõna muutub koos isikuga: *me, te, se, nos, os, se* (8. õppetund). Sõnaraamatus on *levantarse*, aga lauses öeldakse *me levanto, te levantas*."
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "despertar → *despierto*",
+       "äratama"
+      ],
+      [
+       "acostar → *acuesto*",
+       "magama panema"
+      ],
+      [
+       "lavar",
+       "pesema"
+      ],
+      [
+       "vestir → *visto*",
+       "riietama"
+      ],
+      [
+       "dormir → *duermo*",
+       "magama"
+      ],
+      [
+       "parecer",
+       "tunduma, näima"
+      ],
+      [
+       "el café",
+       "kohvik (ka kohv)"
+      ],
+      [
+       "cansado, cansada",
+       "väsinud"
+      ],
+      [
+       "temprano",
+       "vara"
+      ],
+      [
+       "tarde",
+       "hilja"
+      ],
+      [
+       "siempre",
+       "alati"
+      ],
+      [
+       "su",
+       "tema; oma"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tõstma — tõusma",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*levantar* — *levantarse*",
+       "tõstma — tõusma"
+      ],
+      [
+       "*sentar* — *sentarse*",
+       "istuma panema — istuma, istet võtma"
+      ],
+      [
+       "*despertar* — *despertarse*",
+       "äratama — ärkama"
+      ],
+      [
+       "*acostar* — *acostarse*",
+       "magama panema — magama minema"
+      ],
+      [
+       "*lavar* — *lavarse*",
+       "pesema — end pesema"
+      ],
+      [
+       "*vestir* — *vestirse*",
+       "riietama — riietuma"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre despierta a los niños.",
+       "Ema äratab lapsi."
+      ],
+      [
+       "Los niños se despiertan.",
+       "Lapsed ärkavad."
+      ],
+      [
+       "Acostamos a la niña.",
+       "Me paneme tüdruku magama."
+      ],
+      [
+       "Nos acostamos tarde.",
+       "Me läheme hilja magama."
+      ],
+      [
+       "Lavo el coche.",
+       "Ma pesen autot."
+      ],
+      [
+       "Me lavo las manos.",
+       "Ma pesen käsi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sõnaga *se* saab öelda ka seda, et asjaga juhtub midagi justkui iseenesest:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana abre la puerta.",
+       "Ana avab ukse."
+      ],
+      [
+       "La puerta se abre.",
+       "Uks avaneb."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Teine tähendus",
+   "b": [
+    {
+     "t": "text",
+     "s": "Neid paare on parem õppida ühekaupa: sõnaga *se* on tähendus teine."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llamar* — *llamarse*",
+       "kutsuma, helistama — (kellegi) nimi olema"
+      ],
+      [
+       "*ir* — *irse*",
+       "minema — ära minema"
+      ],
+      [
+       "*dormir* — *dormirse*",
+       "magama — magama jääma"
+      ],
+      [
+       "*poner* — *ponerse*",
+       "panema — endale selga, jalga või pähe panema"
+      ],
+      [
+       "*quedar con* — *quedarse*",
+       "(kellegagi) kokku leppima, kohtuma — jääma"
+      ],
+      [
+       "*parecer* — *parecerse a*",
+       "näima, tunduma — sarnanema"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*irse*",
+      "*dormirse*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "me voy",
+       "me duermo"
+      ],
+      [
+       "tú",
+       "te vas",
+       "te duermes"
+      ],
+      [
+       "él / ella",
+       "se va",
+       "se duerme"
+      ],
+      [
+       "nosotros",
+       "nos vamos",
+       "nos dormimos"
+      ],
+      [
+       "vosotros",
+       "os vais",
+       "os dormís"
+      ],
+      [
+       "ellos / ellas",
+       "se van",
+       "se duermen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llamo a mi hermana.",
+       "Ma helistan oma õele."
+      ],
+      [
+       "Mi hermana se llama Elena.",
+       "Minu õe nimi on Elena."
+      ],
+      [
+       "Voy a la escuela.",
+       "Ma lähen kooli."
+      ],
+      [
+       "Ya es tarde, me voy.",
+       "On juba hilja, ma lähen ära."
+      ],
+      [
+       "El abuelo duerme.",
+       "Vanaisa magab."
+      ],
+      [
+       "El abuelo se duerme en el sofá.",
+       "Vanaisa jääb diivanil magama."
+      ],
+      [
+       "Pongo el gorro en la mesa.",
+       "Ma panen mütsi lauale."
+      ],
+      [
+       "Me pongo el gorro.",
+       "Ma panen mütsi pähe."
+      ],
+      [
+       "Hoy quedo con Pablo en el café.",
+       "Täna saan ma Pabloga kohvikus kokku."
+      ],
+      [
+       "Hoy me quedo en casa.",
+       "Täna jään ma koju."
+      ],
+      [
+       "Luis parece cansado.",
+       "Luis näib väsinud."
+      ],
+      [
+       "Luis se parece a su padre.",
+       "Luis sarnaneb oma isaga."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*comer* ja *comerse*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Verbide *comer* ja *beber* puhul näitab *se*, et kõik süüakse või juuakse ära, umbes nagu eesti „ära”. Seda kasutatakse siis, kui öeldakse, mida või kui palju."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo come pan.",
+       "Pablo sööb leiba."
+      ],
+      [
+       "Pablo se come todo el pan.",
+       "Pablo sööb kogu leiva ära."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eesti verbi järgi ei saa alati arvata, kas hispaania keeles on *se*. Ilma sõnata *se* on *jugar* (mängima), *estudiar* (õppima), *volver* (tagasi tulema). Sõnaga *se* on *quedarse* (jääma) ja *dormirse* (magama jääma), kuigi eesti keeles sõna „end” ei ole."
+    },
+    {
+     "t": "text",
+     "s": "Ka põhivormi juures muutub väike sõna koos isikuga: *Quiero irme.* — Ma tahan ära minna. *Tienes que levantarte.* — Sa pead üles tõusma."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ma ärkan vara.",
+       "Me despierto temprano."
+      ],
+      [
+       "Isa äratab Elenat.",
+       "El padre despierta a Elena."
+      ],
+      [
+       "Mis su nimi on? (verbiga *llamarse*)",
+       "¿Cómo te llamas?"
+      ],
+      [
+       "Me läheme ära.",
+       "Nos vamos."
+      ],
+      [
+       "Laps jääb magama.",
+       "El niño se duerme."
+      ],
+      [
+       "Kas sa jääd täna koju?",
+       "¿Te quedas hoy en casa?"
+      ],
+      [
+       "Ana peseb koera.",
+       "Ana lava al perro."
+      ],
+      [
+       "Ta istub alati akna juurde.",
+       "Siempre se sienta junto a la ventana."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 21. õppetundi"
+}

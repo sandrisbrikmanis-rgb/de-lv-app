@@ -1,0 +1,348 @@
+{
+ "id": "pageNegation",
+ "title": "Mitte keegi, mitte midagi, mitte kunagi, ka mitte",
+ "subtitle": "nadie, nada, nunca, tampoco",
+ "intro": "Eesti lauses „keegi ei tule” on „ei” alati vajalik. Hispaania keeles sõltub sõna „no” sellest, kus eitav sõna lauses on.",
+ "sections": [
+  {
+   "title": "Põhilised sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nadie*",
+       "mitte keegi",
+       "inimeste kohta"
+      ],
+      [
+       "*nada*",
+       "mitte miski, mitte midagi",
+       "asjade kohta"
+      ],
+      [
+       "*nunca*",
+       "mitte kunagi"
+      ],
+      [
+       "*ninguno, ninguna*",
+       "mitte ükski",
+       "kindlast rühmast"
+      ],
+      [
+       "*tampoco*",
+       "ka mitte"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No hay nadie en casa.",
+       "Kodus ei ole kedagi."
+      ],
+      [
+       "No quiero nada.",
+       "Ma ei taha midagi."
+      ],
+      [
+       "Luis no canta nunca.",
+       "Luis ei laula kunagi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguien",
+       "keegi"
+      ],
+      [
+       "algo",
+       "miski, midagi"
+      ],
+      [
+       "también",
+       "ka"
+      ],
+      [
+       "todavía",
+       "veel"
+      ],
+      [
+       "ya no",
+       "enam mitte"
+      ],
+      [
+       "todavía no",
+       "veel mitte"
+      ],
+      [
+       "la carne",
+       "liha"
+      ],
+      [
+       "el tiempo",
+       "aeg"
+      ],
+      [
+       "la verdad",
+       "tõde"
+      ],
+      [
+       "saber (yo sé)",
+       "teadma (ma tean)"
+      ],
+      [
+       "conocer (yo conozco)",
+       "tundma (ma tunnen)"
+      ],
+      [
+       "mis",
+       "minu (mitu asja)"
+      ],
+      [
+       "fumar",
+       "suitsetama"
+      ],
+      [
+       "dormir",
+       "magama"
+      ],
+      [
+       "el bebé",
+       "beebi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Millal on vaja sõna *no*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui *nadie, nada, nunca, ninguno* või *tampoco* on verbi järel, on verbi ees vaja sõna *no*. Kui need on verbi ees, siis sõna *no* ei panda."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*No viene nadie.*",
+       "Keegi ei tule.",
+       "*no* + verb + *nadie*"
+      ],
+      [
+       "*Nadie viene.*",
+       "Keegi ei tule.",
+       "*nadie* + verb, ilma sõnata *no*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Nunca como carne.",
+       "Ma ei söö kunagi liha."
+      ],
+      [
+       "No como carne nunca.",
+       "Ma ei söö kunagi liha."
+      ],
+      [
+       "Nadie sabe la verdad.",
+       "Keegi ei tea tõde."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* on sihitisena („mitte midagi”) tavaliselt verbi järel: *No veo nada.* — Ma ei näe midagi."
+    },
+    {
+     "t": "text",
+     "s": "Ühes lauses võib olla ka mitu sellist sõna: *Nunca dice nada.* — Ta ei ütle kunagi midagi."
+    }
+   ]
+  },
+  {
+   "title": "*nadie, nada, ninguno*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui „mitte kedagi” või „mitte kellelegi” on sihitis, pannakse sõna *nadie* ette *a*, nii nagu teistegi inimeste puhul."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No conozco a nadie aquí.",
+       "Ma ei tunne siin kedagi."
+      ],
+      [
+       "No le digo nada a nadie.",
+       "Ma ei ütle kellelegi midagi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*ninguno, ninguna* öeldakse, kui jutt on kindlast rühmast: mitte ükski neist. Meessoost nimisõna ees on *ningún* (11. õppetund)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ninguno de mis amigos fuma.",
+       "Ükski minu sõpradest ei suitseta."
+      ],
+      [
+       "No conozco a ninguna de estas mujeres.",
+       "Ma ei tunne neist naistest ühtegi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* võib tähendada ka „üldse mitte”: *No me gusta nada.* — See ei meeldi mulle üldse."
+    }
+   ]
+  },
+  {
+   "title": "*también* ja *tampoco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*también* — ka (jaatavas lauses), *tampoco* — ka mitte. *también no* selles tähenduses ei öelda."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo tiempo. — Yo tampoco.",
+       "Mul ei ole aega. — Minul ka mitte."
+      ],
+      [
+       "Pablo no viene y Ana tampoco.",
+       "Pablo ei tule ja Ana ka mitte."
+      ],
+      [
+       "Yo tampoco lo sé.",
+       "Mina ka ei tea seda."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Lausele, milles on *me gusta*, vastatakse *a mí también* või *a mí tampoco*, mitte *yo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me gusta esta sopa. — A mí tampoco.",
+       "Mulle ei maitse see supp. — Mulle ka mitte."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*todavía no* ja *ya no*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*todavía no*",
+       "veel mitte",
+       "see ei ole veel alanud ega juhtunud"
+      ],
+      [
+       "*ya no*",
+       "enam mitte",
+       "varem oli, nüüd ei ole"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé todavía no habla.",
+       "Beebi ei räägi veel."
+      ],
+      [
+       "El abuelo ya no trabaja.",
+       "Vanaisa ei tööta enam."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eesti keeles öeldakse „keegi ei tule”, aga hispaania keeles on *Nadie no viene* selles tähenduses viga. Õige on *Nadie viene* või *No viene nadie*."
+    },
+    {
+     "t": "text",
+     "s": "Eesti „keegi” ja „midagi” sobivad nii jaatavasse kui ka eitavasse lausesse, hispaania keeles aga sõna vahetub: *alguien* → *nadie*, *algo* → *nada*. *¿Ves algo? — No, no veo nada.* — Kas sa näed midagi? — Ei, ma ei näe midagi."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Õues ei ole kedagi.",
+       "No hay nadie en el patio."
+      ],
+      [
+       "Ta ei suitseta kunagi. (alusta sõnaga *nunca*)",
+       "Nunca fuma."
+      ],
+      [
+       "Täna ei tee ma midagi.",
+       "Hoy no hago nada."
+      ],
+      [
+       "Keegi ei tööta. (alusta sõnaga *nadie*)",
+       "Nadie trabaja."
+      ],
+      [
+       "Ma ei aita kedagi.",
+       "No ayudo a nadie."
+      ],
+      [
+       "María ei taha laulda. Mina ka mitte.",
+       "María no quiere cantar. Yo tampoco."
+      ],
+      [
+       "Lapsed ei maga veel.",
+       "Los niños todavía no duermen."
+      ],
+      [
+       "Me ei ela enam siin.",
+       "Ya no vivimos aquí."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 20. õppetundi"
+}

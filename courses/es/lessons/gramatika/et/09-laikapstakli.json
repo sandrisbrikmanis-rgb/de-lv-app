@@ -1,0 +1,389 @@
+{
+ "id": "pageWeather",
+ "title": "Ilm ja nälg",
+ "subtitle": "hace frío, llueve, tengo hambre",
+ "intro": "Eesti keeles öeldakse „on külm” ja „mul on kõht tühi”. Hispaania keeles ei kasutata siin verbi „olema”, vaid *hace* (teeb) ja *tengo* (mul on, ma oman).",
+ "sections": [
+  {
+   "title": "Kolm viisi, kuidas seda öelda",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "on külm",
+       "*hace* + nimisõna: milline on ilm"
+      ],
+      [
+       "*llueve*",
+       "sajab vihma",
+       "piisab ühest sõnast"
+      ],
+      [
+       "*tengo hambre*",
+       "mul on kõht tühi",
+       "*tener* + nimisõna: kuidas inimene end tunneb"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy hace frío.",
+       "Täna on külm."
+      ],
+      [
+       "Llueve mucho.",
+       "Sajab tugevasti vihma."
+      ],
+      [
+       "Tengo hambre.",
+       "Mul on kõht tühi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el frío",
+       "külm (nimisõna)"
+      ],
+      [
+       "el calor",
+       "kuumus, palavus"
+      ],
+      [
+       "el sol",
+       "päike"
+      ],
+      [
+       "el viento",
+       "tuul"
+      ],
+      [
+       "el tiempo",
+       "aeg"
+      ],
+      [
+       "la niebla",
+       "udu"
+      ],
+      [
+       "llover",
+       "vihma sadama",
+       "*llueve* — sajab vihma"
+      ],
+      [
+       "nevar",
+       "lund sadama",
+       "*nieva* — sajab lund"
+      ],
+      [
+       "el invierno",
+       "talv"
+      ],
+      [
+       "la nube",
+       "pilv"
+      ],
+      [
+       "el hambre",
+       "nälg (naissugu)"
+      ],
+      [
+       "la sed",
+       "janu"
+      ],
+      [
+       "el sueño",
+       "uni, unisus"
+      ],
+      [
+       "el miedo",
+       "hirm"
+      ],
+      [
+       "la prisa",
+       "rutt, kiire"
+      ],
+      [
+       "la razón",
+       "õigus; põhjus"
+      ],
+      [
+       "frío, fría",
+       "külm (omadussõna)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hace* — milline on ilm",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "on külm"
+      ],
+      [
+       "*hace calor*",
+       "on palav"
+      ],
+      [
+       "*hace sol*",
+       "päike paistab"
+      ],
+      [
+       "*hace viento*",
+       "puhub tuul"
+      ],
+      [
+       "*hace buen tiempo*",
+       "on ilus ilm"
+      ],
+      [
+       "*hace mal tiempo*",
+       "on halb ilm"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vorm *hace* siin ei muutu. *bueno* ja *malo* kaotavad sõna *tiempo* ees lõpu -o: *buen tiempo*, *mal tiempo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué tiempo hace?",
+       "Milline ilm on?"
+      ],
+      [
+       "En verano hace mucho calor.",
+       "Suvel on väga palav."
+      ],
+      [
+       "Hoy hace sol, pero también hace viento.",
+       "Täna paistab päike, aga puhub ka tuul."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llueve*, *nieva*, *hay niebla*",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Vihma sadama” on *llover*, „lund sadama” — *nevar*. Ilma kohta kasutatakse ainult ühte vormi: *llueve* (sajab vihma), *nieva* (sajab lund). Udu ja pilvede kohta öeldakse *hay*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llueve y los niños están en casa.",
+       "Sajab vihma ja lapsed on kodus."
+      ],
+      [
+       "En enero nieva mucho.",
+       "Jaanuaris sajab palju lund."
+      ],
+      [
+       "Hay niebla en el bosque.",
+       "Metsas on udu."
+      ],
+      [
+       "Hoy hay muchas nubes.",
+       "Täna on palju pilvi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*tengo hambre* — mul on kõht tühi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*tener hambre*",
+       "(kellelgi on) kõht tühi, süüa tahtma"
+      ],
+      [
+       "*tener sed*",
+       "(kellelgi on) janu, juua tahtma"
+      ],
+      [
+       "*tener sueño*",
+       "(kellelgi on) uni, magada tahtma"
+      ],
+      [
+       "*tener frío*",
+       "(kellelgi on) külm"
+      ],
+      [
+       "*tener calor*",
+       "(kellelgi on) palav"
+      ],
+      [
+       "*tener miedo*",
+       "kartma, (kellelgi on) hirm"
+      ],
+      [
+       "*tener prisa*",
+       "(kellelgi on) kiire"
+      ],
+      [
+       "*tener razón*",
+       "(kellelgi on) õigus"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pöördub ainult *tener*: *tengo, tienes, tiene* … Sõna selle järel ei muutu: mees, naine ja mitu inimest ütlevad ühtemoodi."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños tienen hambre.",
+       "Lastel on kõht tühi."
+      ],
+      [
+       "¿Tienes sed?",
+       "Kas sul on janu?"
+      ],
+      [
+       "María tiene frío.",
+       "Maríal on külm."
+      ],
+      [
+       "Tenemos prisa.",
+       "Meil on kiire."
+      ],
+      [
+       "Elena tiene razón.",
+       "Elenal on õigus."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Väga” on siin *mucho* või *mucha*, mitte *muy*, sest *frío*, *hambre*, *sed* on nimisõnad."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mucho*",
+       "*frío, calor, sol, viento, sueño, miedo*"
+      ],
+      [
+       "*mucha*",
+       "*hambre, sed, prisa, razón*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo mucho sueño.",
+       "Ma olen väga unine."
+      ],
+      [
+       "Pablo tiene mucha sed.",
+       "Pablol on väga suur janu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eesti „külm” väljendatakse hispaania keeles kolmel viisil. Vaata, kellel on külm või mis on külm:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En la montaña hace frío.",
+       "Mägedes on külm. (ilm)"
+      ],
+      [
+       "Tengo frío.",
+       "Mul on külm. (inimene tunneb külma)"
+      ],
+      [
+       "La sopa está fría.",
+       "Supp on külm. (asi)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Soy frío* ei tähenda „mul on külm”: nii öeldakse inimese kohta, kes on teiste vastu jahe."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Täna on palav.",
+       "Hoy hace calor."
+      ],
+      [
+       "Talvel on väga külm.",
+       "En invierno hace mucho frío."
+      ],
+      [
+       "Sajab vihma ja puhub tuul.",
+       "Llueve y hace viento."
+      ],
+      [
+       "Mul on kõht väga tühi.",
+       "Tengo mucha hambre."
+      ],
+      [
+       "Kas teil on kiire? (sõpradele)",
+       "¿Tenéis prisa?"
+      ],
+      [
+       "Vanaisa on unine.",
+       "El abuelo tiene sueño."
+      ],
+      [
+       "Sul on õigus.",
+       "Tienes razón."
+      ],
+      [
+       "Vesi on külm.",
+       "El agua está fría."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 20. õppetundi"
+}

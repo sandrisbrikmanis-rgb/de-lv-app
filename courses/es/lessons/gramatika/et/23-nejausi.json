@@ -1,0 +1,299 @@
+{
+ "id": "pageAccident",
+ "title": "Kogemata: mul ununes, mul kukkus",
+ "subtitle": "se me ha olvidado, se me cayó",
+ "intro": "Kui midagi juhtub kogemata, öeldakse eesti keeles „mul kukkus maha”. Hispaania keeles on mõte väga sarnane.",
+ "sections": [
+  {
+   "title": "„Mul kukkus maha”, mitte „ma viskasin maha”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Öeldakse *se*, siis *me, te, le* … (mul, sul, tal) ja verb. Nii näidatakse, et midagi juhtus, mitte et keegi seda tahtis."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha caído el vaso.",
+       "Mul kukkus klaas maha."
+      ],
+      [
+       "Se me ha olvidado la llave.",
+       "Mul ununes võti maha."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "caerse → *caído*",
+       "kukkuma, maha kukkuma"
+      ],
+      [
+       "olvidarse",
+       "ununema, meelest minema"
+      ],
+      [
+       "romperse → *roto*",
+       "katki minema"
+      ],
+      [
+       "quemarse",
+       "kõrbema minema, ära põlema"
+      ],
+      [
+       "acabarse",
+       "otsa saama, lõppema"
+      ],
+      [
+       "ocurrirse",
+       "pähe tulema"
+      ],
+      [
+       "ayer",
+       "eile"
+      ],
+      [
+       "las gafas",
+       "prillid"
+      ],
+      [
+       "el móvil",
+       "mobiiltelefon"
+      ],
+      [
+       "el café",
+       "kohv"
+      ],
+      [
+       "la idea",
+       "idee, mõte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kuidas seda moodustada",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me ha caído*",
+       "mul kukkus maha"
+      ],
+      [
+       "*se te ha caído*",
+       "sul kukkus maha"
+      ],
+      [
+       "*se le ha caído*",
+       "tal kukkus maha",
+       "ka „Teil”, kui öeldakse *usted*"
+      ],
+      [
+       "*se nos ha caído*",
+       "meil kukkus maha"
+      ],
+      [
+       "*se os ha caído*",
+       "teil kukkus maha"
+      ],
+      [
+       "*se les ha caído*",
+       "neil kukkus maha"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*se* ei muutu; muutuvad *me, te, le* … Eitus *no* pannakse kõige ette: *No se me ha olvidado.* — Mul ei ole see ununenud."
+    },
+    {
+     "t": "text",
+     "s": "Verb ühildub asjaga, mitte inimesega. Üks asi — *ha*, mitu asja — *han*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha roto el plato.",
+       "Mul läks taldrik katki."
+      ],
+      [
+       "Se me han roto los platos.",
+       "Mul läksid taldrikud katki."
+      ],
+      [
+       "Se te ha olvidado el gorro.",
+       "Sul ununes müts maha."
+      ],
+      [
+       "¿Se os han olvidado las llaves?",
+       "Kas teil ununesid võtmed maha?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kui inimest nimetatakse, pannakse tema ette *a* ning *le* või *les* jääb alles:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A María se le ha caído la cuchara.",
+       "Maríal kukkus lusikas maha."
+      ],
+      [
+       "A los niños se les ha roto el trineo.",
+       "Lastel läks kelk katki."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Eile: *se me cayó*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Selle kohta, mis juhtus eile või varem, kasutatakse seda minevikku, kus on *canté* (leht „Minevik”):"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me cayó* — *se me cayeron*",
+       "mul kukkus maha",
+       "üks asi — mitu asja"
+      ],
+      [
+       "*se me olvidó* — *se me olvidaron*",
+       "mul ununes"
+      ],
+      [
+       "*se me rompió* — *se me rompieron*",
+       "mul läks katki"
+      ],
+      [
+       "*se me quemó* — *se me quemaron*",
+       "mul läks kõrbema"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer se me cayeron las gafas al agua.",
+       "Eile kukkusid mul prillid vette."
+      ],
+      [
+       "El lunes se le olvidó el cuaderno.",
+       "Esmaspäeval ununes tal vihik maha."
+      ],
+      [
+       "Ayer se nos quemó la sopa.",
+       "Eile läks meil supp kõrbema."
+      ],
+      [
+       "A la abuela se le rompió el espejo.",
+       "Vanaemal läks peegel katki."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Veel kolm sagedast väljendit",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha acabado el café.",
+       "Mul on kohv otsa saanud."
+      ],
+      [
+       "Se me ha ocurrido una idea.",
+       "Mul tuli üks mõte pähe."
+      ],
+      [
+       "Se me olvidó llamar a Ana.",
+       "Mul läks meelest Anale helistada."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Viimases lauses on väljendi *se me olvidó* järel põhivorm: läks meelest midagi teha."
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Järjekord on *se me*, mitte *me se*."
+    },
+    {
+     "t": "text",
+     "s": "*He roto el plato.* tähendab „ma tegin taldriku katki”: seda tegin mina. *Se me ha roto el plato.* tähendab „mul läks taldrik katki”: nii juhtus."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mul läks klaas katki. (äsja)",
+       "Se me ha roto el vaso."
+      ],
+      [
+       "Täna ununes mul vihik maha. (sõnadega *se me*)",
+       "Hoy se me ha olvidado el cuaderno."
+      ],
+      [
+       "Eile kukkus tal telefon maha.",
+       "Ayer se le cayó el móvil."
+      ],
+      [
+       "Kas sul ununes võti maha? (täna; sõnadega *se te*)",
+       "¿Se te ha olvidado la llave?"
+      ],
+      [
+       "Meil on piim otsa saanud.",
+       "Se nos ha acabado la leche."
+      ],
+      [
+       "Eile läksid Luisil prillid katki.",
+       "Ayer a Luis se le rompieron las gafas."
+      ],
+      [
+       "Mul kukkusid taldrikud maha. (äsja)",
+       "Se me han caído los platos."
+      ],
+      [
+       "Eile läks mul leib kõrbema.",
+       "Ayer se me quemó el pan."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast lehte „Minevik”"
+}

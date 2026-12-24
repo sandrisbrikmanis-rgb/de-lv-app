@@ -1,0 +1,354 @@
+{
+ "id": "pageLikeGustar",
+ "title": "Mul valutab, mind huvitab",
+ "subtitle": "me duele, me interesa",
+ "intro": "Verbi *gustar* sa juba tunned: *me gusta la sopa* — supp maitseb mulle. Täpselt samamoodi kasutatakse veel mitut sageli vajalikku sõna.",
+ "sections": [
+  {
+   "title": "Nii nagu *me gusta*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eesti keeles öeldakse „mul valutab pea”: valutab pea ja valu tunnen mina. Hispaania keeles on samamoodi: *me duele la cabeza*. Verb ühildub sellega, mis valutab või huvitab, mitte inimesega."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me duele la cabeza.",
+       "Mul valutab pea."
+      ],
+      [
+       "Me duelen los pies.",
+       "Mul valutavad jalad (labajalad)."
+      ],
+      [
+       "¿Te interesa este libro?",
+       "Kas see raamat huvitab sind?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doler (duele, duelen)",
+       "valutama"
+      ],
+      [
+       "interesar",
+       "huvitama"
+      ],
+      [
+       "encantar",
+       "väga meeldima"
+      ],
+      [
+       "importar",
+       "tähtis olema, korda minema"
+      ],
+      [
+       "parecer (parece, parecen)",
+       "tunduma, näima"
+      ],
+      [
+       "faltar",
+       "puudu olema"
+      ],
+      [
+       "quedar bien",
+       "hästi sobima, hästi istuma (riiete kohta)"
+      ],
+      [
+       "quedar grande, pequeño",
+       "liiga suur, liiga väike olema"
+      ],
+      [
+       "la barriga",
+       "kõht"
+      ],
+      [
+       "el deporte",
+       "sport"
+      ],
+      [
+       "la música",
+       "muusika"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "la idea",
+       "mõte, idee"
+      ],
+      [
+       "el dinero",
+       "raha"
+      ],
+      [
+       "el vestido",
+       "kleit"
+      ],
+      [
+       "la camisa",
+       "särk"
+      ],
+      [
+       "los pantalones",
+       "püksid"
+      ],
+      [
+       "los zapatos",
+       "kingad"
+      ],
+      [
+       "el vino",
+       "vein"
+      ],
+      [
+       "aburrido, aburrida",
+       "igav"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kuidas seda moodustada?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "kellele?",
+      "üks asi",
+      "mitu asja"
+     ],
+     "rows": [
+      [
+       "a mí",
+       "me",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ti",
+       "te",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a él / a ella",
+       "le",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a nosotros",
+       "nos",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a vosotros",
+       "os",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ellos / a ellas",
+       "les",
+       "duele",
+       "duelen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*me, te, le* … on vajalik, aga *a mí, a ti* … lisatakse ainult siis, kui tahetakse rõhutada või võrrelda. Kui inimest nimetatakse, pannakse tema ette *a* ning *le* või *les* jääb tavaliselt alles. Sõnu *le* ja *les* kasutatakse ka viisakalt: *¿Le duele la cabeza?* — Kas Teil valutab pea?"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A Pablo le duele la pierna.",
+       "Pablol valutab jalg."
+      ],
+      [
+       "A los niños les encanta la música.",
+       "Lastele meeldib muusika väga."
+      ],
+      [
+       "A mí me interesa el deporte, pero a ella no.",
+       "Mind huvitab sport, aga teda (naist) mitte."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* on sõnade *me, te, le* ees: *No me duele nada.* — Mul ei valuta midagi."
+    }
+   ]
+  },
+  {
+   "title": "Huvitab, meeldib, on puudu, tundub",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me interesa*",
+       "mind huvitab"
+      ],
+      [
+       "*me encanta*",
+       "mulle väga meeldib"
+      ],
+      [
+       "*me importa*",
+       "mulle on tähtis, mulle läheb korda"
+      ],
+      [
+       "*me parece*",
+       "mulle tundub"
+      ],
+      [
+       "*me falta*",
+       "mul on puudu"
+      ],
+      [
+       "*me da igual*",
+       "mul on ükskõik"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me encanta cantar.",
+       "Mulle meeldib väga laulda."
+      ],
+      [
+       "Nos falta dinero.",
+       "Meil on raha puudu."
+      ],
+      [
+       "La película me parece aburrida.",
+       "Film tundub mulle igav."
+      ],
+      [
+       "¿Vino o agua? — Me da igual.",
+       "Kas veini või vett? — Mul on ükskõik."
+      ],
+      [
+       "Me parece que Ana está enferma.",
+       "Mulle tundub, et Ana on haige."
+      ],
+      [
+       "No me importa el dinero.",
+       "Raha ei ole mulle tähtis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kui järgneb verbi põhivorm, kasutatakse ainsust: *me encanta cantar*. Verbile *encantar* ei lisata sõna *mucho*, sest see tähendab juba ise „väga meeldima”."
+    }
+   ]
+  },
+  {
+   "title": "Sobib, liiga suur, liiga väike",
+   "b": [
+    {
+     "t": "text",
+     "s": "Riiete ja jalatsite kohta öeldakse *me queda, me quedan*. Omadussõna ühildub asjaga."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Este vestido te queda muy bien.",
+       "See kleit sobib sulle väga hästi."
+      ],
+      [
+       "Los zapatos me quedan pequeños.",
+       "Kingad on mulle väikesed."
+      ],
+      [
+       "La camisa le queda grande.",
+       "Särk on talle suur."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eesti keeles on „mul valutab”, „mind huvitab” ja „mulle meeldib”: kolm eri käänet. Hispaania keeles on kõigil juhtudel üks ja sama rida: *me, te, le, nos, os, les*. Seepärast on „teda huvitab” *le interesa*, mitte *lo interesa*."
+    },
+    {
+     "t": "text",
+     "s": "Kehaosade puhul kasutatakse artiklit: *me duele la cabeza*, mitte *me duele mi cabeza*. Kellel valutab, seda näitab juba *me*."
+    },
+    {
+     "t": "text",
+     "s": "„Minul ka”, „mind ka” ja „mulle ka” on sellistes lausetes *a mí también*, eitavas lauses aga — *a mí tampoco*."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mul valutab kõht.",
+       "Me duele la barriga."
+      ],
+      [
+       "Kas sul käed valutavad? (käelabad)",
+       "¿Te duelen las manos?"
+      ],
+      [
+       "Vanaisal valutab selg.",
+       "Al abuelo le duele la espalda."
+      ],
+      [
+       "Meid huvitab see linn.",
+       "Nos interesa esta ciudad."
+      ],
+      [
+       "Maríale meeldivad lilled väga. (verbiga *encantar*)",
+       "A María le encantan las flores."
+      ],
+      [
+       "See tundub mulle hea mõte.",
+       "Me parece una buena idea."
+      ],
+      [
+       "Mul on kaks raamatut puudu.",
+       "Me faltan dos libros."
+      ],
+      [
+       "Püksid on mulle suured. (verbiga *quedar*)",
+       "Los pantalones me quedan grandes."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 19. õppetundi"
+}

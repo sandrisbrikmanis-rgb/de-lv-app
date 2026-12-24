@@ -1,0 +1,372 @@
+{
+ "id": "pageDont",
+ "title": "Ära tee!",
+ "subtitle": "no comas, no te sientes, no lo hagas",
+ "intro": "Kui kellelegi midagi keelatakse, ei piisa ainult sõnast „no”: hispaania keeles muutub ka verb.",
+ "sections": [
+  {
+   "title": "Teine vorm kui „tee!”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Käsku *come* (söö!) sa juba tunned. Eesti keeles jääb verb samaks: „söö!” ja „ära söö!”. Hispaania keeles ei ole „ära söö!” aga *no come*, vaid *no comas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Come la sopa!",
+       "Söö suppi!"
+      ],
+      [
+       "¡No comas las bayas!",
+       "Ära söö marju!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vormid on samad, mida õpetab leht „Ma tahan, et sa …”. Võib meelde jätta ka nii: võta viisakas käsk (7. õppetund) ja lisa *-s*. *cante* → *no cantes*, *abra* → *no abras*."
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "gritar",
+       "karjuma"
+      ],
+      [
+       "tocar",
+       "puudutama, puutuma"
+      ],
+      [
+       "esperar",
+       "ootama"
+      ],
+      [
+       "olvidar",
+       "unustama"
+      ],
+      [
+       "preocuparse",
+       "muretsema"
+      ],
+      [
+       "fumar",
+       "suitsetama"
+      ],
+      [
+       "nada",
+       "mitte miski, mitte midagi"
+      ],
+      [
+       "sin",
+       "ilma"
+      ],
+      [
+       "todavía",
+       "veel"
+      ],
+      [
+       "por favor",
+       "palun"
+      ],
+      [
+       "triste",
+       "kurb"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kuidas seda moodustada",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-ar*-lõpuliste verbide lõpus on *e*, *-er*- ja *-ir*-lõpuliste verbide lõpus — *a*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*canta* → *no cantes*",
+       "laula! → ära laula!"
+      ],
+      [
+       "*come* → *no comas*",
+       "söö! → ära söö!"
+      ],
+      [
+       "*abre* → *no abras*",
+       "ava! → ära ava!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Lõpp näitab, kelle poole pöördutakse:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*no cantes*, *no comas*, *no abras*",
+       "ära laula, ära söö, ära ava",
+       "tú — ühele sõbrale"
+      ],
+      [
+       "*no cantéis*, *no comáis*, *no abráis*",
+       "ärge laulge, ärge sööge, ärge avage",
+       "vosotros — mitmele sõbrale"
+      ],
+      [
+       "*no cante*, *no coma*, *no abra*",
+       "ärge laulge, ärge sööge, ärge avage",
+       "usted — ühele inimesele, viisakalt"
+      ],
+      [
+       "*no canten*, *no coman*, *no abran*",
+       "ärge laulge, ärge sööge, ärge avage",
+       "ustedes — mitmele, viisakalt"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No cantes ahora.",
+       "Ära praegu laula!"
+      ],
+      [
+       "No abráis la ventana.",
+       "Ärge akent avage! (sõpradele)"
+      ],
+      [
+       "Señora García, no abra la puerta.",
+       "Proua García, ärge avage ust!"
+      ],
+      [
+       "No griten, por favor.",
+       "Palun ärge karjuge! (viisakalt, mitmele)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vormidega *usted* ja *ustedes* on see sama vorm mis tavalises käsus: *abra* — *no abra*. Mehhikos vormi *vosotros* ei kasutata: ka sõpradele öeldakse *no canten*."
+    }
+   ]
+  },
+  {
+   "title": "Sageli kasutatavad ebareeglipärased verbid",
+   "b": [
+    {
+     "t": "text",
+     "s": "Paljude puhul aitab vorm *yo*: *hago* → *no hagas*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer (*hago*) → *no hagas*",
+       "ära tee"
+      ],
+      [
+       "decir (*digo*) → *no digas*",
+       "ära ütle"
+      ],
+      [
+       "salir (*salgo*) → *no salgas*",
+       "ära mine välja"
+      ],
+      [
+       "venir (*vengo*) → *no vengas*",
+       "ära tule"
+      ],
+      [
+       "poner (*pongo*) → *no pongas*",
+       "ära pane"
+      ],
+      [
+       "cerrar (*cierro*) → *no cierres*",
+       "ära pane kinni"
+      ],
+      [
+       "ir → *no vayas*",
+       "ära mine"
+      ],
+      [
+       "ser → *no seas*",
+       "ära ole",
+       "milline sa oled: *no seas perezoso*"
+      ],
+      [
+       "estar → *no estés*",
+       "ära ole",
+       "kuidas sa end tunned: *no estés triste*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mõnikord muutub täht, et häälik jääks samaks: *tocar* → *no toques*, *jugar* → *no juegues*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salgas sin el gorro.",
+       "Ära mine ilma mütsita välja!"
+      ],
+      [
+       "No digas nada.",
+       "Ära ütle midagi!"
+      ],
+      [
+       "No vayas al bosque de noche.",
+       "Ära mine öösel metsa!"
+      ],
+      [
+       "No seas perezoso.",
+       "Ära ole laisk!"
+      ],
+      [
+       "No toques el cuchillo.",
+       "Ära puutu nuga!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kuhu panna *me, te, lo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tavalises käsus kirjutatakse need väikesed sõnad lõppu, verbiga kokku. Eitavas käsus on need eraldi, sõna *no* ja verbi vahel."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siéntate* → *no te sientes*",
+       "istu! → ära istu!"
+      ],
+      [
+       "*sentaos* → *no os sentéis*",
+       "istuge! → ärge istuge! (sõpradele)"
+      ],
+      [
+       "*siéntese* → *no se siente*",
+       "istuge! → ärge istuge! (viisakalt, ühele)"
+      ],
+      [
+       "*ayúdame* → *no me ayudes*",
+       "aita mind! → ära aita mind!"
+      ],
+      [
+       "*hazlo* → *no lo hagas*",
+       "tee seda! → ära tee seda!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No te levantes.",
+       "Ära tõuse püsti!"
+      ],
+      [
+       "No me esperes.",
+       "Ära oota mind!"
+      ],
+      [
+       "No os sentéis en el suelo.",
+       "Ärge istuge põrandale! (sõpradele)"
+      ],
+      [
+       "No lo abras todavía.",
+       "Ära seda veel ava!"
+      ],
+      [
+       "No te preocupes.",
+       "Ära muretse!"
+      ],
+      [
+       "Señora García, no se preocupe.",
+       "Proua García, ärge muretsege!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kui väikesi sõnu on kaks, öeldakse kõigepealt, kellele, ja siis, mida: *No me lo digas.* — Ära ütle mulle seda!"
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "*No canta.* ei ole käsk. See tähendab „ta ei laula”. „Ära laula!” on *No cantes.*"
+    },
+    {
+     "t": "text",
+     "s": "Kõigile mõeldud siltidel kasutatakse sageli põhivormi, umbes nagu eesti keeles: *No tocar.* — Mitte puudutada! *No fumar.* — Mitte suitsetada!"
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ära praegu söö!",
+       "No comas ahora."
+      ],
+      [
+       "Ära ava akent!",
+       "No abras la ventana."
+      ],
+      [
+       "Ärge rääkige! (sõpradele)",
+       "No habléis."
+      ],
+      [
+       "Ära istu laua peale!",
+       "No te sientes en la mesa."
+      ],
+      [
+       "Ära karju!",
+       "No grites."
+      ],
+      [
+       "Ära tee seda!",
+       "No lo hagas."
+      ],
+      [
+       "Proua García, ärge täna tulge!",
+       "Señora García, no venga hoy."
+      ],
+      [
+       "Ära unusta võtmeid!",
+       "No olvides las llaves."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast lehte „Ma tahan, et sa …”"
+}

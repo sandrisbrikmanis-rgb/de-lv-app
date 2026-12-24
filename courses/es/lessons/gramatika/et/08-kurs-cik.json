@@ -1,0 +1,315 @@
+{
+ "id": "pageWhich",
+ "title": "Milline ja kui",
+ "subtitle": "¿cuál?, ¿qué?, ¡qué…!",
+ "intro": "Sõnaga *¿cuál?* küsitakse „milline neist?”. Sõnaga *¡qué…!* hüüatatakse „kui ilus!”, „kui suur!”.",
+ "sections": [
+  {
+   "title": "Milline? Mis? Kui …!",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿cuál?*, *¿cuáles?*",
+       "milline, kumb? millised?",
+       "valik mitme seast; nimisõna tavaliselt kohe ei järgne"
+      ],
+      [
+       "*¿qué libro?*",
+       "mis raamat? milline raamat?",
+       "kohe sõna *qué* järel on nimisõna"
+      ],
+      [
+       "*¡qué grande!*",
+       "kui suur!",
+       "hüüatus"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu mochila?",
+       "Milline on sinu koolikott?"
+      ],
+      [
+       "¿Qué libro lees?",
+       "Mis raamatut sa loed?"
+      ],
+      [
+       "¡Qué grande es el perro!",
+       "Kui suur see koer on!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tu, tus",
+       "sinu"
+      ],
+      [
+       "bonito, bonita",
+       "ilus"
+      ],
+      [
+       "el nombre",
+       "nimi (inimese nimi)"
+      ],
+      [
+       "la dirección",
+       "aadress"
+      ],
+      [
+       "el número de teléfono",
+       "telefoninumber"
+      ],
+      [
+       "preferir",
+       "eelistama, pigem tahtma",
+       "*prefiero*, *prefieres*, *prefiere*"
+      ],
+      [
+       "tarde",
+       "hilja"
+      ],
+      [
+       "el frío",
+       "külm (nimisõna)"
+      ],
+      [
+       "la suerte",
+       "õnn, vedamine"
+      ],
+      [
+       "el zapato",
+       "king"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¿cuál?* — milline neist?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sõnaga *¿cuál?* küsitakse, kui tuleb valida mitme seast. Kui ootad vastuseks mitut, ütle *¿cuáles?*. Mees- ja naissoos on vorm ühesugune."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál quieres, el rojo o el azul?",
+       "Kumba sa tahad, kas punast või sinist?"
+      ],
+      [
+       "¿Cuál de las casas es más vieja?",
+       "Milline majadest on vanem?"
+      ],
+      [
+       "¿Cuáles son tus zapatos?",
+       "Millised on sinu kingad?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sõnadega *¿cuál es…?* küsitakse ka nime, aadressi või numbrit. Eesti keeles küsitakse siis tavaliselt „mis?”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu nombre?",
+       "Mis on sinu nimi? (sõnadega *cuál* ja *nombre*)"
+      ],
+      [
+       "¿Cuál es tu dirección?",
+       "Mis on sinu aadress?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sõnadega *¿qué es…?* palutakse selgitada, mis see on: *¿Qué es un granero?* — Mis on küün?"
+    }
+   ]
+  },
+  {
+   "title": "Nimisõna ees — *¿qué?*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui kohe küsisõna järel on nimisõna, öeldakse tavaliselt *qué*, ka siis, kui eesti keeles küsitakse „milline?” või „kumb?”. *qué* ei muutu. Eessõna on selle ees: *¿en qué…?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué color te gusta más?",
+       "Mis värv sulle kõige rohkem meeldib?"
+      ],
+      [
+       "¿Qué día viene la abuela?",
+       "Mis päeval vanaema tuleb?"
+      ],
+      [
+       "¿En qué planta vives?",
+       "Mis korrusel sa elad?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡qué…!* — kui …!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sõna *qué* järele pannakse omadussõna või selline sõna nagu *bien* ja *tarde*. Siis järgneb verb."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué altos son los árboles!",
+       "Kui kõrged need puud on!"
+      ],
+      [
+       "¡Qué bien cantas!",
+       "Kui hästi sa laulad!"
+      ],
+      [
+       "¡Qué tarde es!",
+       "Kui hilja juba on!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sõna *qué* järel võib olla ka nimisõna. Kui selle juures on omadussõna, pannakse nende vahele sageli *más*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué frío!",
+       "Kui külm!"
+      ],
+      [
+       "¡Qué suerte tienes!",
+       "Kuidas sul veab!"
+      ],
+      [
+       "¡Qué flores más bonitas!",
+       "Kui ilusad lilled!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Valmis hüüatused, mida kuuled sageli:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "¡Qué bien!",
+       "Kui tore!"
+      ],
+      [
+       "¡Qué pena!",
+       "Kui kahju!"
+      ],
+      [
+       "¡Qué rico!",
+       "Kui maitsev!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eesti „kui” vastab siin kahele hispaania sõnale. Kui küsitakse arvu või hulka („kui palju?”, „mitu?”), öeldakse *cuánto*, *cuánta*, *cuántos*, *cuántas*. Kui imestatakse omaduse üle („kui ilus!”), öeldakse *qué*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuántos años tienes?",
+       "Kui vana sa oled? (sõna-sõnalt: mitu aastat sul on?)"
+      ],
+      [
+       "¡Qué alto eres!",
+       "Kui pikk sa oled! (hüüatus)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kui küsitakse „kes?” ja jutt on inimesest, öeldakse *¿quién?*: *¿Quién canta?* — Kes laulab?"
+    },
+    {
+     "t": "text",
+     "s": "Küsimustes ja hüüatustes kirjutatakse *qué*, *cuál* ja *cuánto* rõhumärgiga."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Milline on sinu maja?",
+       "¿Cuál es tu casa?"
+      ],
+      [
+       "Millised on sinu võtmed?",
+       "¿Cuáles son tus llaves?"
+      ],
+      [
+       "Mis laulu sa laulad?",
+       "¿Qué canción cantas?"
+      ],
+      [
+       "Mis on sinu telefoninumber?",
+       "¿Cuál es tu número de teléfono?"
+      ],
+      [
+       "Kumba (koera) sa eelistad, kas suurt või väikest?",
+       "¿Cuál prefieres, el grande o el pequeño?"
+      ],
+      [
+       "Kui väike see maja on!",
+       "¡Qué pequeña es la casa!"
+      ],
+      [
+       "Kui hästi sa joonistad!",
+       "¡Qué bien dibujas!"
+      ],
+      [
+       "Kui ilus aed! (sõnaga *más*)",
+       "¡Qué jardín más bonito!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 20. õppetundi"
+}

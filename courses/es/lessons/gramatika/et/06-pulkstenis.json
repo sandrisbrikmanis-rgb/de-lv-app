@@ -1,0 +1,388 @@
+{
+ "id": "pageTime",
+ "title": "Kell ja aeg",
+ "subtitle": "¿Qué hora es? ¿A qué hora?",
+ "intro": "Siin õpid ütlema, mis kell on, mis kell midagi toimub ja kui pika aja pärast see juhtub.",
+ "sections": [
+  {
+   "title": "Kaks põhiküsimust",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿Qué hora es?*",
+       "Mis kell on?",
+       "vastatakse *es la* … või *son las* …"
+      ],
+      [
+       "*¿A qué hora?*",
+       "Mis kell? (millal?)",
+       "vastatakse *a la* … või *a las* …"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué hora es? — Son las cinco.",
+       "Mis kell on? — Kell on viis."
+      ],
+      [
+       "¿A qué hora cenas? — A las ocho.",
+       "Mis kell sa õhtust sööd? — Kell kaheksa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la hora",
+       "tund; kellaaeg"
+      ],
+      [
+       "el minuto",
+       "minut"
+      ],
+      [
+       "el cuarto",
+       "veerand, neljandik"
+      ],
+      [
+       "media",
+       "pool"
+      ],
+      [
+       "once",
+       "üksteist"
+      ],
+      [
+       "doce",
+       "kaksteist"
+      ],
+      [
+       "veinte",
+       "kakskümmend"
+      ],
+      [
+       "la mañana",
+       "hommik"
+      ],
+      [
+       "el mediodía",
+       "keskpäev"
+      ],
+      [
+       "la tarde",
+       "pärastlõuna"
+      ],
+      [
+       "la noche",
+       "õhtu, öö"
+      ],
+      [
+       "la medianoche",
+       "kesköö"
+      ],
+      [
+       "el lunes",
+       "esmaspäeval"
+      ],
+      [
+       "el sábado",
+       "laupäeval"
+      ],
+      [
+       "estudiar",
+       "õppima"
+      ],
+      [
+       "la reunión",
+       "koosolek"
+      ],
+      [
+       "el tren",
+       "rong"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "empezar (empieza)",
+       "algama, alustama (algab)"
+      ],
+      [
+       "cenar",
+       "õhtust sööma"
+      ],
+      [
+       "llamar",
+       "helistama"
+      ],
+      [
+       "dormir",
+       "magama"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mis kell on?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui kell on üks, öeldakse *es la una*, ülejäänud tundide puhul *son las*. Artikkel *la, las* on vajalik, sest mõeldakse *la hora, las horas*."
+    },
+    {
+     "t": "text",
+     "s": "Kuni poole tunnini lisatakse minutid sõnaga *y*. Pärast poolt lahutatakse need järgmisest tunnist sõnaga *menos*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Es la una.*",
+       "Kell on üks.",
+       "1.00"
+      ],
+      [
+       "*Son las dos.*",
+       "Kell on kaks.",
+       "2.00"
+      ],
+      [
+       "*Son las dos y diez.*",
+       "Kell on kümme minutit kaks läbi.",
+       "2.10"
+      ],
+      [
+       "*Son las dos y cuarto.*",
+       "Kell on veerand kolm. (2.15)",
+       "2.15"
+      ],
+      [
+       "*Son las dos y media.*",
+       "Kell on pool kolm. (2.30)",
+       "2.30"
+      ],
+      [
+       "*Son las tres menos cuarto.*",
+       "Kell on kolmveerand kolm. (2.45)",
+       "2.45"
+      ],
+      [
+       "*Son las tres menos cinco.*",
+       "Kell on viie minuti pärast kolm.",
+       "2.55"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mehhikos kasutatakse *menos* asemel sageli sõna *para*: *cuarto para las tres* — kolmveerand kolm."
+    }
+   ]
+  },
+  {
+   "title": "Mis kell? (millal?)",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tunni ette pannakse *a*: *a la una*, *a las dos*. Päevaosa lisatakse tunni järele sõnaga *de*: *de la mañana, de la tarde, de la noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La reunión es a las cinco de la tarde.",
+       "Koosolek on kell viis pärastlõunal."
+      ],
+      [
+       "El tren sale a las siete y media de la mañana.",
+       "Rong väljub hommikul kell pool kaheksa."
+      ],
+      [
+       "La película empieza a las nueve menos cuarto.",
+       "Film algab kell kolmveerand üheksa."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sobre las seis*",
+       "kella kuue paiku"
+      ],
+      [
+       "*a mediodía*",
+       "keskpäeval"
+      ],
+      [
+       "*a medianoche*",
+       "keskööl"
+      ],
+      [
+       "*de dos a cuatro*",
+       "kella kahest neljani"
+      ],
+      [
+       "*desde las dos hasta las cuatro*",
+       "kella kahest kuni kella neljani"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hommikul, õhtul, esmaspäeval",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui kellaaega ei nimetata, öeldakse *por la mañana, por la tarde, por la noche*. Tänase päevaosa kohta öeldakse ilma eessõnata: *esta tarde, esta noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Por la mañana bebo café.",
+       "Hommikul joon ma kohvi."
+      ],
+      [
+       "¿Qué haces esta noche?",
+       "Mida sa täna õhtul teed?"
+      ],
+      [
+       "El sábado por la tarde jugamos en el patio.",
+       "Laupäeva pärastlõunal mängime me õues."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nädalapäevade ees eessõna *en* ei kasutata: *el lunes* — esmaspäeval, *los lunes* — esmaspäeviti."
+    }
+   ]
+  },
+  {
+   "title": "Tunni aja pärast, tund aega tagasi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dentro de una hora*",
+       "tunni aja pärast",
+       "loetakse praegusest hetkest edasi"
+      ],
+      [
+       "*hace una hora*",
+       "tund aega tagasi",
+       "loetakse praegusest hetkest tagasi"
+      ],
+      [
+       "*después de la cena*",
+       "pärast õhtusööki",
+       "pärast mingit sündmust"
+      ],
+      [
+       "*antes de comer*",
+       "enne söömist",
+       "enne mingit sündmust"
+      ],
+      [
+       "*a partir del lunes*",
+       "alates esmaspäevast"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te llamo dentro de diez minutos.",
+       "Ma helistan sulle kümne minuti pärast."
+      ],
+      [
+       "Después de comer, el abuelo duerme una hora.",
+       "Pärast söömist magab vanaisa tund aega."
+      ],
+      [
+       "A partir del lunes trabajo por la tarde.",
+       "Alates esmaspäevast töötan ma pärastlõunati."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eesti „pool kolm” nimetab järgmist tundi, hispaania keeles aga nimetatakse eelmist: 2.30 on *las dos y media*, mitte *las tres y media*. Sama kehtib väljendi „veerand kolm” kohta: 2.15 on *las dos y cuarto*."
+    },
+    {
+     "t": "text",
+     "s": "Sõna *el reloj* on kell kui ese. Kellaaeg on *la hora*."
+    },
+    {
+     "t": "text",
+     "s": "Eesti „pärast” on nii *dentro de* kui ka *después de*. „Tunni aja pärast”, kui loetakse praegusest hetkest, on *dentro de una hora*, aga „pärast õhtusööki” on *después de la cena*."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kell on üks.",
+       "Es la una."
+      ],
+      [
+       "Kell on pool kuus.",
+       "Son las cinco y media."
+      ],
+      [
+       "Kell on kolmveerand kümme.",
+       "Son las diez menos cuarto."
+      ],
+      [
+       "Mis kell film algab?",
+       "¿A qué hora empieza la película?"
+      ],
+      [
+       "Me sööme õhtust kell üheksa õhtul.",
+       "Cenamos a las nueve de la noche."
+      ],
+      [
+       "Pärastlõunal töötab María aias.",
+       "Por la tarde María trabaja en el jardín."
+      ],
+      [
+       "Rong väljub viie minuti pärast.",
+       "El tren sale dentro de cinco minutos."
+      ],
+      [
+       "Esmaspäeviti õpin ma kella kahest neljani. (sõnadega *de … a*)",
+       "Los lunes estudio de dos a cuatro."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 20. õppetundi"
+}

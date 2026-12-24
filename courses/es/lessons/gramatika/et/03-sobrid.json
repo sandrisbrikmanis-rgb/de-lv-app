@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Mis toimub just praegu",
+ "subtitle": "estoy cantando",
+ "intro": "Eesti „ma laulan” võib tähendada nii „just praegu” kui ka „üldiselt”. Hispaania keeles on eraldi vorm selle jaoks, mis toimub sel hetkel.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — ma laulan just praegu",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + *-ndo*-lõpuline vorm näitab, et tegevus on praegu pooleli: see on alanud, aga ei ole veel lõppenud."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "Mida sa (praegu) teed?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Ma kirjutan parajasti kirja."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "Lapsed mängivad praegu aias."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "praegu, nüüd"
+      ],
+      [
+       "ahora mismo",
+       "just praegu"
+      ],
+      [
+       "todavía",
+       "veel, ikka veel"
+      ],
+      [
+       "el bebé",
+       "beebi"
+      ],
+      [
+       "las gafas",
+       "prillid"
+      ],
+      [
+       "la cena",
+       "õhtusöök"
+      ],
+      [
+       "dormir",
+       "magama"
+      ],
+      [
+       "llorar",
+       "nutma"
+      ],
+      [
+       "llover",
+       "vihma sadama"
+      ],
+      [
+       "cocinar",
+       "süüa tegema"
+      ],
+      [
+       "buscar",
+       "otsima"
+      ],
+      [
+       "esperar",
+       "ootama"
+      ],
+      [
+       "mis",
+       "minu; oma (mitu asja)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kuidas seda moodustada?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Võta *estar* olevikus ja lisa teine sõna: *-ar* → *-ando*, *-er* ja *-ir* → *-iendo*. Teine sõna ei muutu ei isiku ega soo järgi."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mõnes sõnas muutub täishäälik: e → i, o → u. Kui *-iendo* satuks täishääliku järele, kirjutatakse *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "magab"
+      ],
+      [
+       "decir → *diciendo*",
+       "ütleb"
+      ],
+      [
+       "venir → *viniendo*",
+       "tuleb"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "järgneb"
+      ],
+      [
+       "leer → *leyendo*",
+       "loeb"
+      ],
+      [
+       "oír → *oyendo*",
+       "kuuleb"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "Beebi magab praegu."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Mida sa loed?"
+      ],
+      [
+       "Está lloviendo.",
+       "Sajab vihma."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ana ei tööta praegu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* on verbi *estar* ees. Sõnad *me, te, lo, se* pannakse verbi *estar* ette või liidetakse lõppu; siis kirjutatakse rõhumärk: *Lo estoy buscando* või *Estoy buscándolo* — ma otsin seda praegu."
+    }
+   ]
+  },
+  {
+   "title": "*canta* või *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Luis töötab koolis. (üldiselt, see on tema töö)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Luis töötab. (just praegu)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "Elena laulab väga hästi. (üldiselt)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Elena laulab köögis. (just praegu)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ka tavalist olevikku saab kasutada praeguse hetke kohta: *¿Qué haces?* — Mida sa teed? *-ndo*-lõpuline vorm rõhutab seda hetke."
+    }
+   ]
+  },
+  {
+   "title": "Ikka veel tegema: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Verbi *seguir* tunned sa tähenduses „järgnema”. Koos *-ndo*-lõpulise vormiga tähendab see „jätkama, ikka veel tegema”. Samamoodi kasutatakse verbi *continuar*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "Laps nutab ikka veel."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Ma elan ikka veel Riias."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "Beebi magab veel."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Istuma” ja „seisma” ei ole hispaania keeles *-ndo*-lõpulised vormid: *está sentado* — ta istub, *está de pie* — ta seisab."
+    },
+    {
+     "t": "text",
+     "s": "Verbidega *ser, estar, tener, querer* ja *poder* öeldakse praegu toimuv tavaliselt lihtsas olevikus: *Ahora tengo tiempo.* — Nüüd on mul aega. Samamoodi *ir* ja *venir*: *¿Adónde vas?* — Kuhu sa lähed?"
+    },
+    {
+     "t": "text",
+     "s": "Tulevikuplaanide kohta seda vormi ei kasutata, kuigi inglise keeles nii tehakse. „Homme ma töötan” on *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vanaisa magab just praegu.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Me teeme õhtusööki. (praegu)",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "Kellega sa räägid? (praegu)",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "María loeb raamatut. (praegu)",
+       "María está leyendo un libro."
+      ],
+      [
+       "Ma otsin oma prille. (praegu)",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Ikka veel sajab vihma. (verbiga *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "Nad istuvad aias.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Ma ootan sind. (praegu)",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 19. õppetundi"
+}

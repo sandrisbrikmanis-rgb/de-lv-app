@@ -1,0 +1,267 @@
+{
+ "id": "pageLoQue",
+ "title": "See, mis … / see, mida …",
+ "subtitle": "que, lo que, quien",
+ "intro": "Nende sõnadega lisatakse lausele veel üks osa: raamat, mida ma loen; see, mida sa ütled; sõber, kellega ma räägin.",
+ "sections": [
+  {
+   "title": "Lühike ülevaade",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*que*",
+       "kes, mis, keda, mida",
+       "nimisõna järel: *el libro que…*"
+      ],
+      [
+       "*lo que*",
+       "see, mis; see, mida",
+       "kui nimisõna ei ole"
+      ],
+      [
+       "*con quien*, *a quien*",
+       "kellega, kellele",
+       "inimese kohta, eessõna järel"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El libro que leo es largo.",
+       "Raamat, mida ma loen, on pikk."
+      ],
+      [
+       "Lo que dices es interesante.",
+       "See, mida sa ütled, on huvitav."
+      ],
+      [
+       "La niña con quien juego es mi prima.",
+       "Tüdruk, kellega ma mängin, on minu nõbu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "interesante",
+       "huvitav"
+      ],
+      [
+       "la verdad",
+       "tõde"
+      ],
+      [
+       "entender",
+       "aru saama"
+      ],
+      [
+       "no entiendo",
+       "ma ei saa aru"
+      ],
+      [
+       "todo",
+       "kõik"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "la ropa",
+       "riided"
+      ],
+      [
+       "necesitar",
+       "vajama, vaja olema"
+      ],
+      [
+       "necesito",
+       "ma vajan, mul on vaja"
+      ],
+      [
+       "oír (oigo)",
+       "kuulma (ma kuulen)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*que* — kes, mis, keda, mida",
+   "b": [
+    {
+     "t": "text",
+     "s": "*que* ei muutu: see sobib mees- ja naissoole, ainsusele ja mitmusele, inimestele ja asjadele. Eesti keeles eristatakse sõnu „kes” ja „mis”, siin seda vahet ei ole."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña que canta es mi hermana.",
+       "Tüdruk, kes laulab, on minu õde."
+      ],
+      [
+       "El hombre que vive aquí es carpintero.",
+       "Mees, kes siin elab, on tisler."
+      ],
+      [
+       "Las manzanas que están en la cesta son rojas.",
+       "Õunad, mis on korvis, on punased."
+      ],
+      [
+       "La película que vemos es muy larga.",
+       "Film, mida me vaatame, on väga pikk."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*que* tähendab ka „et”: *Ana dice que está enferma.* — Ana ütleb, et ta on haige."
+    }
+   ]
+  },
+  {
+   "title": "*lo que* — see, mis; see, mida",
+   "b": [
+    {
+     "t": "text",
+     "s": "*lo que* kasutatakse, kui asja ei nimetata. Eesti keeles jäetakse „see” mõnikord ära, hispaania keeles jääb *lo* alles."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No entiendo lo que dices.",
+       "Ma ei saa aru, mida sa ütled."
+      ],
+      [
+       "Lo que hay en la cesta es para ti.",
+       "See, mis on korvis, on sulle."
+      ],
+      [
+       "Esto es lo que necesito.",
+       "See on see, mida ma vajan."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*todo lo que* — kõik, mis; kõik, mida. *lo que más me gusta* — see, mis mulle kõige rohkem meeldib."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Todo lo que dice Pablo es verdad.",
+       "Kõik, mida Pablo ütleb, on tõsi."
+      ],
+      [
+       "Lo que más me gusta es cantar.",
+       "Kõige rohkem meeldib mulle laulda."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kirjalikus tekstis võid näha ka väljendit *aquello que*. Tähendus on sama, aga see kõlab pidulikumalt."
+    }
+   ]
+  },
+  {
+   "title": "*con quien* — kellega",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eessõna (*con*, *a*, *para*, *de*) järel võib inimese kohta öelda *quien*, mitme inimese kohta — *quienes*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El hombre con quien hablo es el profesor.",
+       "Mees, kellega ma räägin, on õpetaja."
+      ],
+      [
+       "La señora a quien ayudo es mi tía.",
+       "Proua, keda ma aitan, on minu tädi."
+      ],
+      [
+       "Los amigos con quienes juego viven en esta calle.",
+       "Sõbrad, kellega ma mängin, elavad sellel tänaval."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kõnes öeldakse sageli ka *con el que*, *con la que*: *el hombre con el que hablo*. Nii öeldakse ka asjade kohta, mille puhul *quien* ei sobi: *la pala con la que cavo* — labidas, millega ma kaevan."
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ilma eessõnata öeldakse inimese kohta *que*, mitte *quien*: *el hombre que habla* — mees, kes räägib."
+    },
+    {
+     "t": "text",
+     "s": "Eesti keeles pannakse sõnade „kes” ja „mis” ette koma. Hispaania keeles koma ei ole, kui see osa selgitab, milline inimene või asi täpselt see on: *El libro que leo es largo.*"
+    },
+    {
+     "t": "text",
+     "s": "Küsimuses on rõhumärk: *¿Qué lees?* — Mida sa loed? Lauseosi ühendades rõhumärki ei ole: *el libro que lees* — raamat, mida sa loed."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Poiss, kes jookseb, on minu vend.",
+       "El niño que corre es mi hermano."
+      ],
+      [
+       "Leib, mida vanaema ostab, on maitsev.",
+       "El pan que compra la abuela está bueno."
+      ],
+      [
+       "See, mida sa teed, on väga hea.",
+       "Lo que haces está muy bien."
+      ],
+      [
+       "Ma ei kuule, mida õpetaja ütleb.",
+       "No oigo lo que dice el profesor."
+      ],
+      [
+       "Kõik, mis on kapis, on vana.",
+       "Todo lo que hay en el armario es viejo."
+      ],
+      [
+       "Sõbranna, kellega ma räägin, on Ana.",
+       "La amiga con quien hablo es Ana."
+      ],
+      [
+       "Riided, mis on toolil, on mustad (määrdunud).",
+       "La ropa que está en la silla está sucia."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 21. õppetundi"
+}

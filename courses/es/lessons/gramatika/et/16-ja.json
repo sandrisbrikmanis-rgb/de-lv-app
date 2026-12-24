@@ -1,0 +1,263 @@
+{
+ "id": "pageIf",
+ "title": "Kui (tingimus)",
+ "subtitle": "si + tagadne",
+ "intro": "Sõnaga *si* väljendatakse tingimust: kui on aega, kui tahad, kui sajab vihma. Sõna *si* järel kasutatakse tavalist olevikku ka siis, kui jutt on tulevikust.",
+ "sections": [
+  {
+   "title": "Lühike ülevaade",
+   "b": [
+    {
+     "t": "text",
+     "s": "*si* + olevik ja teises osas olevik, tulevik või käsk."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si quieres, te ayudo.",
+       "Kui sa tahad, aitan ma sind."
+      ],
+      [
+       "Si llueve, jugamos en casa.",
+       "Kui sajab vihma, mängime me kodus."
+      ],
+      [
+       "Si tienes tiempo, ven.",
+       "Kui sul on aega, tule."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el tiempo",
+       "aeg"
+      ],
+      [
+       "llueve",
+       "sajab vihma"
+      ],
+      [
+       "hace frío",
+       "on külm"
+      ],
+      [
+       "mañana",
+       "homme"
+      ],
+      [
+       "el hambre",
+       "nälg"
+      ],
+      [
+       "tener hambre",
+       "(kellelgi on) kõht tühi"
+      ],
+      [
+       "la sed",
+       "janu"
+      ],
+      [
+       "tener sed",
+       "(kellelgi on) janu, juua tahtma"
+      ],
+      [
+       "tarde",
+       "hilja"
+      ],
+      [
+       "llegar tarde",
+       "hiljaks jääma"
+      ],
+      [
+       "saber",
+       "teadma"
+      ],
+      [
+       "no sé",
+       "ma ei tea"
+      ],
+      [
+       "entender (entiendo)",
+       "aru saama (ma saan aru)"
+      ],
+      [
+       "quédate",
+       "jää"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pärast sõna *si* — olevik, mitte tulevik",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eesti keeles öeldakse „kui homme sajab”, samuti olevikus. Ka hispaania keeles ei kasutata pärast sõna *si* sellistes lausetes tulevikuvormi."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "kui sajab vihma",
+       "*si llueve*"
+      ],
+      [
+       "kui sul on aega",
+       "*si tienes tiempo*"
+      ],
+      [
+       "kui nad tulevad",
+       "*si vienen*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si mañana hace frío, no vamos al lago.",
+       "Kui homme on külm, ei lähe me järve äärde."
+      ],
+      [
+       "Si estás enfermo, quédate en casa.",
+       "Kui sa oled haige, jää koju."
+      ],
+      [
+       "Puedes coger una manzana si tienes hambre.",
+       "Sa võid õuna võtta, kui sul on kõht tühi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kui lause algab sõnaga *si*, pannakse selle osa järele koma. Kui *si* on keskel, koma tavaliselt ei panda, kuigi eesti keeles on sõna „kui” ees siis koma."
+    },
+    {
+     "t": "text",
+     "s": "Siin on jutt sellest, mis võib tõesti juhtuda. Lause „kui mul oleks auto” jaoks on vaja teisi vorme ja neid sa sellel lehel ei õpi."
+    }
+   ]
+  },
+  {
+   "title": "*por si* ja *si no*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*por si* — juhuks, kui. Ka väljendi *por si* järel võib kasutada tavalist olevikku."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo el gorro por si hace frío.",
+       "Ma võtan mütsi juhuks, kui on külm."
+      ],
+      [
+       "Lleva agua por si tienes sed.",
+       "Võta vett kaasa juhuks, kui sul tuleb janu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*si no* — kui ei; muidu. See kirjutatakse kahe sõnana. *sino* ühe sõnana tähendab „vaid” (mitte see, vaid teine)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si no quieres la sopa, come pan.",
+       "Kui sa suppi ei taha, söö leiba."
+      ],
+      [
+       "Corre; si no, llegamos tarde.",
+       "Jookse, muidu jääme hiljaks."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*si* — ka „kas”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pärast väljendit „ma ei tea”, verbi „küsima” ja sarnaseid sõnu tähendab *si* „kas”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé si Ana está en casa.",
+       "Ma ei tea, kas Ana on kodus."
+      ],
+      [
+       "¿Sabes si hay pan?",
+       "Kas sa tead, kas leiba on?"
+      ],
+      [
+       "El profesor pregunta si entendemos el libro.",
+       "Õpetaja küsib, kas me saame raamatust aru."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tavalises küsimuses hispaania keeles sõna „kas” ei öelda: *¿Vienes?* — Kas sa tuled?"
+    },
+    {
+     "t": "text",
+     "s": "Pane tähele rõhumärki: *sí* — jah, *si* — kui, kas."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kui sa tahad, võid minuga kaasa tulla.",
+       "Si quieres, puedes venir conmigo."
+      ],
+      [
+       "Kui homme sajab vihma, jään ma koju.",
+       "Si mañana llueve, me quedo en casa."
+      ],
+      [
+       "Kui mul on aega, kirjutan ma sulle kirja.",
+       "Si tengo tiempo, te escribo una carta."
+      ],
+      [
+       "Ava aken, kui sa saad.",
+       "Abre la ventana si puedes."
+      ],
+      [
+       "Ma ei tea, kas Pablo tuleb täna.",
+       "No sé si Pablo viene hoy."
+      ],
+      [
+       "Ma võtan vett juhuks, kui lastel tuleb janu.",
+       "Cojo agua por si los niños tienen sed."
+      ],
+      [
+       "Kui sa aru ei saa, küsi õpetajalt.",
+       "Si no entiendes, pregunta al profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 21. õppetundi"
+}
