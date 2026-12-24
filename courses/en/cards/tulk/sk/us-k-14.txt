@@ -1,0 +1,116 @@
+@ player | Hráč • Prehrávač
+C športovec = Športovci trénujú každý deň.
+
+@ station | Stanica (vlaková) • Stanica (policajná) • Stanica (hasičská)
+X Čerpacia _stanica_ je v americkej angličtine *gas station*, v britskej angličtine *petrol station*.
+C nástupište = Počkaj ma na nástupišti.
+
+@ appointment | Termín (u lekára) • Vymenovanie (do funkcie)
+T Lekár, kaderník, banka — *appointment*. Stôl v reštaurácii alebo hotel — *reservation*.
+
+@ theater | Divadlo • Kino
+X Hlavná myšlienka: *theater* je miesto, kde sa pozerajú divadelné hry, — _divadlo_ — alebo filmy — _kino_.
+X Celý názov _kina_ je *movie theater*, ale ak ide o film, stačí *theater*.
+X _Divadelné_ umenie ako celok je bez člena: *She studies theater.* — Študuje _divadelné_ umenie.
+E V sobotu sme v _divadle_ videli hru.
+E Tento film dávajú len v _kinách_.
+E _Divadlo_ bolo plné.
+E V _kine_ si môžeš kúpiť pukance.
+E V New Yorku je veľa slávnych _divadiel_.
+C kino = Poďme dnes večer do kina.
+C divadelná hra = Hra má tri dejstvá.
+C javisko, pódium = Speváčka vyšla na pódium.
+T Ak je nablízku *movie* alebo *popcorn*, je to _kino_; ak *play* alebo *actors*, je to _divadlo_.
+T V _divadle_ sa pozerá *a play*, v _kine_ *a movie*.
+I Američania píšu *theater*, Briti *theatre*. Kino je v britskej angličtine *cinema*.
+I V britskej angličtine znamená *theatre* aj operačnú sálu. V USA je to *operating room*.
+
+@ deep | Hlboký • Hlboký (hlas)
+X Rozmer stojí pred slovom: *two meters deep* — _hlboký_ dva metre.
+
+@ practice | Cvičiť • Praktizovať (povolanie)
+X Hlavná myšlienka: *practice* ako sloveso znamená robiť niečo znova a znova: _cvičiť_, aby si to vedel lepšie, alebo _praktizovať_ svoje povolanie.
+X Po *practice* má sloveso tvar s -ing: *practice speaking* — _cvičiť_ rozprávanie.
+X Význam _praktizovať_ sa používa pri lekároch, právnikoch a viere: *practice law* — _pracovať ako právnik_.
+E Každý deň _cvičí_ na klavíri.
+E Dr. Brown tu _praktizuje_ od roku 2005.
+E Svoj tanec sme _cvičili_ na dvore.
+E Potrebuješ _cvičiť_ parkovanie.
+E Je _praktizujúci_ právnik.
+C trénovať = Trénujú dvakrát týždenne.
+C opakovať, zopakovať = Zopakuj vetu po mne.
+C učiť sa; študovať = Musím sa učiť na test.
+T Ak po *practice* nasleduje zručnosť (*the guitar*, *English*), znamená _cvičiť_; ak povolanie (*medicine*, *law*), znamená _praktizovať_.
+T Sloveso aj podstatné meno píšu Američania rovnako, s písmenom c: *to practice*, *the practice*.
+I Briti píšu sloveso s písmenom s: *practise*, ale podstatné meno s písmenom c: *practice*.
+I Povedz *practice swimming*, nie „practice to swim“.
+
+@ exercise | Cvičenie (v učebnici) • Cvičenie (pohyb) • Uplatniť (právo)
+X O pohybe všeobecne je slovo nepočítateľné (*get some exercise*), ale jeden _cvik_ alebo jedno _cvičenie_ v učebnici je *an exercise*.
+
+@ practice | Cvičenie • Prax, ambulancia • Zaužívaný postup
+C ambulancia, ordinácia = Ambulancia sa otvára o ôsmej.
+I Američania píšu podstatné meno aj sloveso *practice*. Briti píšu sloveso s písmenom s: *practise*.
+I Študentská prax vo firme nie je *practice*. Povedz *internship*.
+
+@ hike | Túra • Zvýšenie (cien)
+X Hlavná myšlienka: *hike* je dlhá chôdza v prírode — _túra_. V správach je to aj prudké _zvýšenie_ cien.
+X Ako sloveso znamená *hike* _ísť na túru_: *go hiking* — vybrať sa na _túru_.
+X Druh _zvýšenia_ spresní slovo pred ním: *a price hike* — _zvýšenie_ cien, *a tax hike* — _zvýšenie_ daní.
+E Boli sme na dlhej _túre_ v kopcoch.
+E Ľudia sa hnevajú pre _zvýšenie_ cien.
+E Išli na _túru_ k vodopádu.
+E Vezmi si na _túru_ dobré topánky.
+E V januári príde ďalšie _zvýšenie_ nájomného.
+C prechádzka = Poďme na prechádzku.
+C liezť, vystúpiť = Vystúpili sme na vrchol.
+C nárast; zvýšiť sa = Predaj zaznamenal nárast.
+T Ak je nablízku *price*, *rent* alebo *tax*, je to _zvýšenie_; ak *boots*, *hills* alebo *trail*, je to _túra_.
+T *Walk* je krátka a ľahká prechádzka, *hike* je dlhá a v prírode.
+I Povedz *go on a hike* alebo *go hiking*, nie „go to hike“.
+I Vo formálnom texte je pre _zvýšenie_ cien vhodnejšie *increase* alebo *rise*; *hike* je slovo z hovorovej reči a zo správ.
+
+@ laundry | Bielizeň (na pranie) • Práčovňa
+C várka, dávka (bielizne) = Musím vyprať dve várky bielizne.
+
+@ far | Ďaleko • Oveľa (lepšie)
+X Druhý stupeň je *farther* alebo *further* — _ďalej_. O vzdialenosti Američania častejšie hovoria *farther*.
+I S číslom sa *far* nepoužíva: *It's two kilometers away*, nie „It's two kilometers far“.
+
+@ further | Ďalej • Ďalší
+X Pri vzdialenosti sa hodí *further* aj *farther* (Američania si častejšie vyberú *farther*). Vo význame _ďalší_ sa hodí len *further*.
+
+@ workshop | Dielňa • Praktický seminár
+C autoservis, opravovňa = Moje auto je v autoservise.
+
+@ fairly | Pomerne • Spravodlivo
+C celkom, dosť (hovorovo) = Film bol celkom dobrý.
+
+@ fork | Vidlička • Rázcestie
+I *Fork* sú dve cesty z jednej, *intersection* je miesto, kde sa cesty križujú.
+
+@ nurse | Zdravotná sestra • Dojčiť
+T *Nursery* je detská izba, ale starostlivosť o chorých je *nursing*.
+
+@ quiz | Krátka písomka • Kvíz
+X Hlavná myšlienka: *quiz* sú otázky, na ktoré treba odpovedať: v škole _krátka písomka_, pre zábavu _kvíz_.
+X V množnom čísle sa z zdvojuje: *quizzes*.
+X Televízny _kvíz_ je *quiz show* alebo *game show*. Neohlásená _písomka_ v škole je *a pop quiz*.
+E Vyhrali sme rozhlasový _kvíz_.
+E Zajtra máme _krátku písomku_ z matematiky.
+E Urob si tento _kvíz_ a zisti, koľko toho vieš.
+E Moja malá sestra miluje _kvízy_ o zvieratách.
+E Učiteľ nám dal neohlásenú _písomku_.
+C test, skúška = Test som zvládol.
+C skúška = Skúška je v júni.
+C hádanka, puzzle = Toto puzzle má 500 dielikov.
+T Ak je *quiz* v televízii, v rozhlase alebo v časopise, je to _kvíz_; ak v škole, je to _krátka písomka_.
+T Podľa dĺžky: *quiz* – *test* – *exam*, od najkratšieho po najdlhší.
+I V britskej škole je _písomka_ zvyčajne *test*, nie *quiz*.
+I Matematika je v americkej angličtine *math*, v britskej angličtine *maths*.
+
+@ tour | Prehliadka • Turné
+I Školský výlet je *a field trip*, nie *a school tour*.
+
+@ magazine | Časopis • Zásobník (zbrane)
+I *Magazine* nie je obchod, hoci znie podobne ako ruské slovo pre obchod. Obchod je *store* alebo *shop*.
