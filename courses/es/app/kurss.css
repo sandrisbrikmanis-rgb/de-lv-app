@@ -1,0 +1,19 @@
+.es-lang{font:inherit;font-size:16px;max-width:38vw;min-height:44px;padding:6px 8px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:#10263a;color:#fff}
+.kurss-back[hidden]{display:none!important}
+.kurss-example b[lang=es],.gr-t b[lang=es]{font-weight:800}
+.gr-t{margin:0 0 12px;line-height:1.55}
+.gr-pec{margin:0 0 10px;color:#ffd34d;font-weight:700}
+.gr-w{overflow-x:auto;margin:0 0 12px}
+.gr-w table{border-collapse:collapse;width:100%}
+.gr-w th,.gr-w td{padding:8px 10px;border-bottom:1px solid rgba(255,255,255,.16);text-align:left}
+.gr-w th{font-weight:800}
+.es-n{display:block;opacity:.8;font-size:.92em;margin-top:3px}
+.lesson1-card-grid{margin-bottom:12px}
+.es-h{margin:14px 0 8px;font-weight:800}
+.lesson1-training-answer small{display:block;font-size:.8em;opacity:.8;margin-top:6px}
+.es-lang[hidden]{display:none!important}
+.lesson1-number.lesson1-number-red{background:linear-gradient(145deg,#ff5c5c,#d83342)}
+.lesson1-number.lesson1-number-green{background:linear-gradient(145deg,#a6e95a,#51b935)}
+.lesson1-number.lesson1-number-purple{background:linear-gradient(145deg,#c45cff,#7f35d8)}
+.lesson1-number.lesson1-number-blue{background:linear-gradient(145deg,#40b7ff,#1684dd)}
+.lesson1-number.lesson1-number-orange{background:linear-gradient(145deg,#ff9f3d,#f05a24)}
