@@ -989,7 +989,7 @@
      ],
      "purple": [
       "dogoditi se",
-      "događa"
+      "se događa"
      ]
     },
     {
@@ -1020,7 +1020,7 @@
      },
      "lv": {
       "purple": [
-       "dogodilo"
+       "se dogodilo"
       ]
      }
     },
@@ -1068,7 +1068,7 @@
      },
      "lv": {
       "purple": [
-       "dogodilo"
+       "se dogodilo"
       ]
      }
     }
@@ -1432,7 +1432,7 @@
    }
   ],
   "tip": [
-   "Ako reč stoji iza imenice, znači ličan: datos personales. Ako je ispred nje el, to je obično osoblje.",
+   "Ako reč stoji iza imenice, znači ličan: datos personales. Ako ispred nje stoji el, to je obično osoblje.",
    "Los datos personales su lični podaci: ime, adresa, datum rođenja."
   ],
   "important": [
@@ -2574,7 +2574,7 @@
    }
   ],
   "tip": [
-   "Ako iza reči rollo stoji de papel ili neki drugi materijal, to je rolna, a ako je ispred qué ili ser un, to je dosada.",
+   "Ako iza reči rollo stoji de papel ili neki drugi materijal, to je rolna, a ako ispred stoji qué ili ser un, to je dosada.",
    "Buen rollo u svakodnevnom govoru znači dobre odnose ili dobru atmosferu: En el equipo hay buen rollo."
   ],
   "important": [
@@ -3129,7 +3129,7 @@
      },
      "lv": {
       "purple": [
-       "čine"
+       "se čine"
       ]
      }
     }
@@ -3273,7 +3273,7 @@
    }
   ],
   "tip": [
-   "Ako stvar može da se podigne ili nosi, ona je teška, a ako neko stalno priča ili moljaka, on je naporan.",
+   "Ako je reč o nečemu što se podiže ili nosi, znači težak, a ako je reč o nekome ko stalno priča ili moljaka, znači naporan.",
    "Reč potiče od glagola pesar (težiti): Pesa mucho, es muy pesado."
   ],
   "important": [
@@ -3410,7 +3410,7 @@
    "tip": [
     {
      "purple": [
-      "teška",
+      "težak",
       "naporan"
      ]
     },
@@ -3553,7 +3553,7 @@
      },
      "lv": {
       "purple": [
-       "nalazi"
+       "se nalazi"
       ]
      }
     },
@@ -3651,7 +3651,7 @@
       "¿Cómo se encuentra?"
      ],
      "purple": [
-      "osećate"
+      "se osećate"
      ]
     }
    ],
@@ -3710,7 +3710,7 @@
    },
    {
     "es": "No queda pan en casa.",
-    "lv": "Kod kuće nije preostalo hleba."
+    "lv": "Kod kuće nije ostalo hleba."
    }
   ],
   "comparison": [
@@ -3790,7 +3790,8 @@
      },
      "lv": {
       "purple": [
-       "Dogovorio sam se"
+       "Dogovorio",
+       "se"
       ]
      }
     },
@@ -3826,7 +3827,7 @@
      },
      "lv": {
       "purple": [
-       "preostalo"
+       "ostalo"
       ]
      }
     }
@@ -5351,7 +5352,7 @@
    }
   ],
   "tip": [
-   "Ako su navedeni vreme i con s osobom, to je sastanak, a ako je naveden autor ili knjiga, to je citat.",
+   "Ako su navedeni vreme ili con i osoba, to je sastanak, a ako je naveden autor ili knjiga, to je citat.",
    "I glagol citar ima dva značenja: pozvati nekoga da dođe i citirati."
   ],
   "important": [
@@ -6753,7 +6754,7 @@
    }
   ],
   "tip": [
-   "Ako iza volver a stoji mesto, to je vratiti se, a ako stoji glagol, to je ponovo uraditi.",
+   "Ako iza izraza volver a stoji mesto, to je vratiti se, a ako stoji glagol, to je ponovo uraditi.",
    "Vuelvo enseguida znači „odmah se vraćam”."
   ],
   "important": [
@@ -6803,7 +6804,7 @@
      },
      "lv": {
       "purple": [
-       "vraćaš"
+       "se vraćaš"
       ]
      }
     },
@@ -7492,7 +7493,7 @@
      },
      "lv": {
       "purple": [
-       "svađaju"
+       "se svađaju"
       ]
      }
     },
@@ -7516,7 +7517,7 @@
      },
      "lv": {
       "purple": [
-       "svađam"
+       "se svađam"
       ]
      }
     },
@@ -7540,7 +7541,7 @@
      },
      "lv": {
       "purple": [
-       "svađam"
+       "se svađam"
       ]
      }
     }
@@ -7611,7 +7612,8 @@
       "Hemos discutido"
      ],
      "purple": [
-      "posvađali smo se"
+      "posvađali",
+      "se"
      ]
     },
     {
@@ -7637,7 +7639,7 @@
   ],
   "explanation": [
    "Glavna ideja: raro obično znači čudan, ali i redak, kad se nešto viđa veoma malo.",
-   "Ser raro znači biti čudan po prirodi, a estar raro danas se čudno ponašati.",
+   "Ser raro znači biti čudan po prirodi, a estar raro čudno se ponašati, na primer danas.",
    "Oblici se slažu s imenicom: raro, rara, raros, raras."
   ],
   "examples": [
@@ -8339,7 +8341,7 @@
    },
    {
     "es": "Mi hermano ha suspendido el examen de Física.",
-    "lv": "Moj brat je pao ispit iz fizike."
+    "lv": "Moj brat je pao na ispitu iz fizike."
    },
    {
     "es": "Suspendieron una gran lámpara del techo.",
@@ -8540,7 +8542,7 @@
       "suspender un examen"
      ],
      "purple": [
-      "pada"
+      "se pada"
      ]
     }
    ]
@@ -8602,7 +8604,7 @@
    }
   ],
   "tip": [
-   "Ako je ispred el ili la i reč je o prodavnici, to je prodavac, a ako iza reči stoji de i osoba ili stvar, znači zavisan.",
+   "Ako ispred stoji el ili la i reč je o prodavnici, to je prodavac, a ako iza reči stoji de i osoba ili stvar, znači zavisan.",
    "„Zavisi” se u svakodnevnom govoru kaže jednostavno Depende."
   ],
   "important": [
@@ -9059,7 +9061,7 @@
    }
   ],
   "tip": [
-   "Uz llegar a ili sacar to je zaključak, a uz de i tekst, radove ili projekat obično završetak.",
+   "Uz izraz llegar a ili glagol sacar to je zaključak, a uz predlog de i tekst, radove ili projekat obično završetak.",
    "En conclusión na kraju teksta znači „u zaključku” ili „dakle”."
   ],
   "important": [
@@ -9291,7 +9293,7 @@
   ],
   "tip": [
    "Pogledaj šta stoji u blizini: vídeo ili música — reprodukovati, libro ili copias — umnožiti, cuadro ili maqueta — prikazati.",
-   "Sa zamenicom se znači razmnožavati se: Los conejos se reproducen rápido. — Zečevi se brzo razmnožavaju."
+   "Sa zamenicom se znači razmnožavati se: Los conejos se reproducen rápido. — Kunići se brzo razmnožavaju."
   ],
   "important": [
    "U svakodnevnom govoru „pustiti muziku” je poner música; reproducir zvuči tehnički.",
@@ -9519,7 +9521,7 @@
    }
   ],
   "tip": [
-   "Uz dar ili tener i osobu koja nešto traži to je zadatak, a uz pekaru, stolara ili predlog por to je porudžbina.",
+   "Uz glagol dar ili tener i osobu koja nešto traži to je zadatak, a uz pekaru, stolara ili predlog por to je porudžbina.",
    "Oba značenja povezuje ista ideja: neko drugi traži da ti nešto uradiš."
   ],
   "important": [
@@ -10403,7 +10405,7 @@
    },
    {
     "es": "Diríjase a la ventanilla tres, por favor.",
-    "lv": "Obratite se na šalter tri, molim Vas."
+    "lv": "Obratite se na šalteru tri, molim Vas."
    },
    {
     "es": "Nos dirigimos al aeropuerto.",
@@ -10436,7 +10438,7 @@
    }
   ],
   "tip": [
-   "Ako iza a stoji mesto, to je uputiti se, a ako stoji osoba ili ustanova, to je obratiti se.",
+   "Ako iza predloga a stoji mesto, to je uputiti se, a ako stoji osoba ili ustanova, to je obratiti se.",
    "Zvanično pismo često počinje rečima Me dirijo a usted para… — „Obraćam Vam se da bih…”"
   ],
   "important": [
@@ -10887,7 +10889,7 @@
    {
     "word": "suspender",
     "meaning": "pasti; prekinuti",
-    "example": "Ha suspendido Química. – Pao je hemiju."
+    "example": "Ha suspendido Química. – Pao je iz hemije."
    },
    {
     "word": "probar",

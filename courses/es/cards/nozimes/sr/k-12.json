@@ -55,7 +55,7 @@
    }
   ],
   "tip": [
-   "Uz stvari (tiempo, plazas, oferta) znači da je nečeg ograničeno mnogo, a uz čoveka ili reč ideas ponekad znači umno ograničen.",
+   "Uz stvari (tiempo, plazas, oferta) znači ograničen, a uz čoveka ili reč ideas ponekad znači umno ograničen.",
    "Na saobraćajnom znaku velocidad limitada znači ograničenu brzinu."
   ],
   "important": [
@@ -196,7 +196,6 @@
       "ideas"
      ],
      "purple": [
-      "ograničeno",
       "ograničen"
      ]
     },
@@ -503,7 +502,7 @@
   ],
   "tip": [
    "Ako je u blizini reč policía, robar ili banco, to je lopov, a ako je tu enchufe ili lampa — razdelnik.",
-   "Da lakše zapamtiš, pomoći će šala: razdelnik kao da „krade” struju iz utičnice."
+   "Lakše ćeš zapamtiti uz ovu šalu: razdelnik kao da „krade” struju iz utičnice."
   ],
   "important": [
    "Džeparoš je el carterista, od reči la cartera (novčanik).",
@@ -699,7 +698,7 @@
    },
    {
     "es": "Mi hermano ingresó en la universidad en septiembre.",
-    "lv": "Moj brat se upisao na fakultet u septembru."
+    "lv": "Moj brat se u septembru upisao na fakultet."
    },
    {
     "es": "La ingresaron anoche con fiebre alta.",
@@ -788,7 +787,7 @@
      },
      "lv": {
       "purple": [
-       "se upisao"
+       "upisao"
       ]
      }
     },
@@ -1180,7 +1179,7 @@
   "comparison": [
    {
     "word": "la duda",
-    "meaning": "sumnja; nedoumica",
+    "meaning": "sumnja; pitanje",
     "example": "Tengo una duda sobre el horario. – Imam jedno pitanje u vezi s rasporedom."
    },
    {
@@ -1306,7 +1305,7 @@
      "meaning": {
       "purple": [
        "sumnja",
-       "nedoumica"
+       "pitanje"
       ]
      }
     },
@@ -4117,7 +4116,7 @@
    },
    {
     "es": "Llorar no es un signo de debilidad.",
-    "lv": "Plakanje nije znak slabosti."
+    "lv": "Plakati nije znak slabosti."
    }
   ],
   "comparison": [
@@ -4139,7 +4138,7 @@
   ],
   "tip": [
    "U tekstu i matematici to je pisani znak, uz izraze de cansancio ili de debilidad — znak koji na nešto ukazuje, a u horoskopu — horoskopski znak.",
-   "Špansko pitanje ima dva znaka: ¿ na početku i ? na kraju."
+   "U španskom pitanje ima dva znaka: ¿ na početku i ? na kraju."
   ],
   "important": [
    "Saobraćajni znak je la señal de tráfico, a ne el signo.",
@@ -4373,7 +4372,7 @@
   ],
   "important": [
    "Delo naslikano bojama je el cuadro, a ne el dibujo.",
-   "Kad opisuješ jednobojnu tkaninu, kaži sin dibujo: to znači da nema šaru."
+   "U značenju „crtani filmovi” reč je uvek u množini: los dibujos. El dibujo u jednini je crtež, crtanje ili šara."
   ],
   "sectionAccents": {
    "explanation": [
@@ -4527,10 +4526,13 @@
     },
     {
      "blue": [
-      "sin dibujo"
+      "los dibujos",
+      "El dibujo"
      ],
      "purple": [
-      "šaru"
+      "crtež",
+      "crtanje",
+      "šara"
      ]
     }
    ]
@@ -5691,7 +5693,7 @@
   "examples": [
    {
     "es": "La bailarina se mueve con gracia.",
-    "lv": "Balerina se kreće s mnogo gracioznosti."
+    "lv": "Balerina se kreće s gracioznošću."
    },
    {
     "es": "Cuenta los chistes con mucha gracia.",
@@ -5772,7 +5774,7 @@
      },
      "lv": {
       "purple": [
-       "gracioznosti"
+       "gracioznošću"
       ]
      }
     },
@@ -7122,7 +7124,7 @@
   ],
   "important": [
    "Obična razlika između dve stvari zove se la diferencia. La distinción je kad je neko svesno pravi.",
-   "Nagrada na konkursu ili lutriji je el premio, a ne la distinción."
+   "Nagrada na takmičenju ili lutriji je el premio, a ne la distinción."
   ],
   "sectionAccents": {
    "explanation": [
@@ -7552,7 +7554,7 @@
    },
    {
     "es": "La muerte de su perro la afectó mucho.",
-    "lv": "Smrt njenog psa ju je veoma pogodila."
+    "lv": "Smrt psa ju je veoma pogodila."
    },
    {
     "es": "El actor afecta sorpresa.",
@@ -8683,7 +8685,7 @@
    },
    {
     "es": "No consientas tanto al niño.",
-    "lv": "Nemoj toliko da razmaziš dete."
+    "lv": "Nemoj toliko da maziš dete."
    },
    {
     "es": "La profesora no consiente gritos en clase.",
@@ -8789,7 +8791,7 @@
      },
      "lv": {
       "purple": [
-       "razmaziš"
+       "maziš"
       ]
      }
     },
@@ -10297,7 +10299,7 @@
   ],
   "tip": [
    "Iza imenice ili uz glagol ser znači „elastičan”, a sa članom el i komadom odeće — lastiš.",
-   "Trambolina za decu je la cama elástica — doslovno „elastični krevet”."
+   "Trambulina za decu je la cama elástica — doslovno „elastični krevet”."
   ],
   "important": [
    "Gumica za brisanje i guma kao materijal su la goma, a lastiš u pantalonama ili čarapama je el elástico ili la goma.",

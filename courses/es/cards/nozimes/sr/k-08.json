@@ -744,7 +744,7 @@
    "Izraz me da mala espina znači „to mi je sumnjivo”."
   ],
   "important": [
-   "U piletini su kosti huesos, a ne espinas. Espinas imaju samo ribe.",
+   "U piletini su kosti huesos, a ne espinas. Riblju kost ima samo riba.",
    "Drveni iver u prstu obično je la astilla, a ne la espina."
   ],
   "sectionAccents": {
@@ -892,8 +892,10 @@
     {
      "blue": [
       "huesos",
-      "espinas",
-      "Espinas"
+      "espinas"
+     ],
+     "purple": [
+      "Riblju kost"
      ]
     },
     {
@@ -966,8 +968,8 @@
    "Ako pridev hvali, prevedi ga kao izvanredan, a ako je reč o dnevnom redu ili novcu — vanredan."
   ],
   "important": [
-   "Ordinario za osobu znači „prost, vulgaran”, zato budi oprezan s tom rečju.",
-   "Piši extra- sa x, a ne „estraordinario”."
+   "Kad je reč o osobi, ordinario znači „prost, vulgaran”, zato budi oprezan s tom rečju.",
+   "Piši extra- sa slovom x, a ne „estraordinario”."
   ],
   "sectionAccents": {
    "explanation": [
@@ -1114,7 +1116,7 @@
    "important": [
     {
      "blue": [
-      "Ordinario"
+      "ordinario"
      ]
     },
     {
@@ -1181,7 +1183,7 @@
    }
   ],
   "tip": [
-   "Uz al, desde el ili ime meseca to je početak, uz mis, sus ili tener — princip.",
+   "Uz reči al, desde el ili ime meseca to je početak, uz reči mis, sus ili tener — princip.",
    "En principio znači „u principu, zasad”: En principio, sí. — U principu da."
   ],
   "important": [
@@ -2107,7 +2109,7 @@
    }
   ],
   "tip": [
-   "Uz comprar, vender ili ime preduzeća to je akcija na berzi, a inače — delo ili postupak.",
+   "Uz glagole comprar, vender ili ime preduzeća to je akcija na berzi, a inače — delo ili postupak.",
    "Filmski reditelj viče ¡Acción! kada treba početi snimanje."
   ],
   "important": [
@@ -2730,7 +2732,7 @@
   ],
   "explanation": [
    "Glavna ideja: santo je pridev sveti i imenica svetac. Mi santo je i moj imendan.",
-   "Ispred muških imena obično stoji kratki oblik san: San Pedro. Ispred Tomás, Toribio i Domingo ostaje Santo.",
+   "Ispred muških imena obično stoji kratki oblik san: San Pedro. Ispred imena Tomás, Toribio i Domingo ostaje Santo.",
    "U ženskom rodu je santa: la Semana Santa — Strasna nedelja, doslovno „sveta nedelja”."
   ],
   "examples": [
@@ -4608,7 +4610,7 @@
    }
   ],
   "tip": [
-   "Uz hacer i me, te, le to je radost: le hace ilusión. Uz hacerse i množinu — lažne nade.",
+   "Uz glagol hacer i zamenice me, te, le to je radost: le hace ilusión. Uz glagol hacerse i množinu — lažne nade.",
    "Ako nešto samo izgleda kao stvarno, to je iluzija."
   ],
   "important": [
@@ -4655,7 +4657,7 @@
      },
      "lv": {
       "purple": [
-       "radujem"
+       "se radujem"
       ]
      }
     },
@@ -4849,7 +4851,7 @@
   ],
   "important": [
    "„To mi nije važno” kaže se no me importa, a ne „no soy importante”.",
-   "Kad pristaješ, na ¿Te importa...? odgovaraš No, claro: to znači „ne, ne smeta mi”."
+   "Kad pristaješ, na pitanje ¿Te importa...? odgovaraš No, claro: to znači „ne, ne smeta mi”."
   ],
   "sectionAccents": {
    "explanation": [
@@ -5532,7 +5534,7 @@
    "Ako je uz reč carne ili plato, misli se na divljač."
   ],
   "important": [
-   "Ne mešaj la caza i la casa: sa z je lov, sa s — kuća.",
+   "Ne mešaj la caza i la casa: sa slovom z to je lov, sa slovom s — kuća.",
    "Množina los cazas gotovo uvek označava avione."
   ],
   "sectionAccents": {
@@ -5989,7 +5991,7 @@
    "Reč potiče od glagola jurar (zakleti se): i članovi porote polažu zakletvu."
   ],
   "important": [
-   "Uz el jurado glagol je u jednini, isto kao uz srpsku reč „porota”: el jurado decide.",
+   "Uz reč el jurado glagol je u jednini, isto kao uz srpsku reč „porota”: el jurado decide.",
    "Sudija koji vodi suđenje je el juez, a ne el jurado."
   ],
   "sectionAccents": {
@@ -7971,7 +7973,7 @@
    },
    {
     "es": "Recuperó el conocimiento en el hospital.",
-    "lv": "U bolnici je došla svesti."
+    "lv": "U bolnici je povratila svest."
    },
    {
     "es": "Se necesitan conocimientos de cocina.",
@@ -8075,7 +8077,7 @@
      },
      "lv": {
       "purple": [
-       "svesti"
+       "svest"
       ]
      }
     },
@@ -8469,7 +8471,7 @@
       "aclarar el pelo"
      ],
      "purple": [
-      "razjašnjava",
+      "se razjašnjava",
       "ispira"
      ]
     },
@@ -8478,7 +8480,7 @@
       "aclarar el color"
      ],
      "purple": [
-      "posvetljuje"
+      "se posvetljuje"
      ]
     }
    ],
@@ -9353,7 +9355,7 @@
    "El anillo de compromiso je verenički prsten: i to je obećanje."
   ],
   "important": [
-   "Reč podseća na „kompromis”, ali na španskom češće znači obaveza.",
+   "Reč podseća na „kompromis”, ali na španskom češće znači obavezu.",
    "„Dogovoriti se” u sporu obično je llegar a un acuerdo."
   ],
   "sectionAccents": {
@@ -9506,7 +9508,7 @@
     {
      "purple": [
       "kompromis",
-      "obaveza"
+      "obavezu"
      ]
     },
     {
@@ -9572,7 +9574,7 @@
    }
   ],
   "tip": [
-   "Uz dar i jednog govornika to je predavanje, uz države ili organizacije — konferencija.",
+   "Uz glagol dar i jednog govornika to je predavanje, uz države ili organizacije — konferencija.",
    "Predavač je el conferenciante."
   ],
   "important": [
@@ -9803,12 +9805,12 @@
    }
   ],
   "tip": [
-   "Ako reč hvali izgled, znači prelep. Uz metal znači plemenit, a uz piedra ili tiempo — dragocen.",
+   "Ako reč hvali izgled, znači prelep. Uz reč metal znači plemenit, a uz reči piedra ili tiempo — dragocen.",
    "Precioso je jače od reči bonito: samo po sebi već znači „veoma lep”."
   ],
   "important": [
    "Ako nešto mnogo košta, kaži caro, a ne precioso.",
-   "Piši sa c: precioso, a ne „presioso”."
+   "Piši sa slovom c: precioso, a ne „presioso”."
   ],
   "sectionAccents": {
    "explanation": [
@@ -10460,7 +10462,7 @@
    {
     "word": "el atasco",
     "meaning": "zastoj; gužva",
-    "example": "Estamos en un atasco. – Stojimo u zastoju."
+    "example": "Estamos en un atasco. – Zaglavljeni smo u gužvi."
    },
    {
     "word": "la sangre",

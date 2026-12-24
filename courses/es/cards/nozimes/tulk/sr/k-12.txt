@@ -10,7 +10,7 @@ E Ponuda važi _ograničeno_ vreme.
 C neograničen = Imam neograničen internet.
 C oskudan; nedovoljan = Leti nema dovoljno vode.
 C glup; blesav = Nisam glup, samo sam umoran.
-T Uz stvari (*tiempo*, *plazas*, *oferta*) znači da je nečeg _ograničeno_ mnogo, a uz čoveka ili reč *ideas* ponekad znači umno _ograničen_.
+T Uz stvari (*tiempo*, *plazas*, *oferta*) znači _ograničen_, a uz čoveka ili reč *ideas* ponekad znači umno _ograničen_.
 T Na saobraćajnom znaku *velocidad limitada* znači _ograničenu_ brzinu.
 I Kad se kaže za čoveka, *limitado* je potcenjivačka reč, zato je koristi oprezno.
 I Granica je *el límite*, sa znakom za akcenat, a *limitado* se piše bez njega.
@@ -45,7 +45,7 @@ C utičnica; utikač = Utičnica je iza kreveta.
 C krađa; pljačka = Krađa se dogodila noću.
 C krasti; ukrasti = Ukrali su mi torbu.
 T Ako je u blizini reč *policía*, *robar* ili *banco*, to je _lopov_, a ako je tu *enchufe* ili lampa — _razdelnik_.
-T Da lakše zapamtiš, pomoći će šala: _razdelnik_ kao da „krade” struju iz utičnice.
+T Lakše ćeš zapamtiti uz ovu šalu: _razdelnik_ kao da „krade” struju iz utičnice.
 I Džeparoš je *el carterista*, od reči *la cartera* (novčanik).
 I Krađa je *el robo*, a osoba koja krade je *el ladrón*. Nemoj mešati te dve reči.
 
@@ -54,7 +54,7 @@ X Glavna ideja: *ingresar* znači da nešto ili neko dospeva unutra: novac treba
 X Mesto se uvodi predlogom *en*: *ingresar en el ejército* — _stupiti_ u vojsku.
 X Pacijent je *ingresado*: *estar ingresado* — ležati u bolnici.
 E Želim da _uplatim_ novac na svoj račun.
-E Moj brat _se upisao_ na fakultet u septembru.
+E Moj brat se u septembru _upisao_ na fakultet.
 E Sinoć su je zbog visoke temperature _smestili u bolnicu_.
 E Firma mi _uplaćuje_ platu prvog u mesecu.
 E Deda _je u bolnici_ od ponedeljka.
@@ -92,7 +92,7 @@ E Govorila je s velikom _odlučnošću_.
 E Poštujem tvoju _odluku_.
 E Nedostaje mu _odlučnosti_ da promeni posao.
 E To je bila najbolja _odluka_ u mom životu.
-C sumnja; nedoumica = Imam jedno pitanje u vezi s rasporedom.
+C sumnja; pitanje = Imam jedno pitanje u vezi s rasporedom.
 C izbor; izbori = Izbor vina je lak.
 C odlučiti = Odluči ti, meni je svejedno.
 T Uz reč *tomar*, *una* ili *mi* to je _odluka_, a uz predlog *con* bez člana — _odlučnost_.
@@ -312,12 +312,12 @@ E Na kraju nedostaje _znak_ pitanja.
 E Pospanost je _znak_ umora.
 E Moj _horoskopski znak_ je Lav.
 E _Znak_ minus je pogrešno napisan.
-E Plakanje nije _znak_ slabosti.
+E Plakati nije _znak_ slabosti.
 C znak; signal = Nisam video saobraćajni znak.
 C simptom = Temperatura je simptom gripa.
 C potpis = Na papiru nedostaje tvoj potpis.
 T U tekstu i matematici to je pisani _znak_, uz izraze *de cansancio* ili *de debilidad* — _znak_ koji na nešto ukazuje, a u horoskopu — _horoskopski znak_.
-T Špansko pitanje ima dva _znaka_: *¿* na početku i *?* na kraju.
+T U španskom pitanje ima dva _znaka_: *¿* na početku i *?* na kraju.
 I Saobraćajni znak je *la señal de tráfico*, a ne *el signo*.
 I Dati znak rukom obično je *hacer una señal*.
 
@@ -336,7 +336,7 @@ C fotografija = Hoćeš li da nas slikaš?
 T Uz izraz *clase de* to je _crtanje_, na tkanini, tanjiru ili tepihu — _šara_, a na papiru — _crtež_.
 T *Dibujo* je i oblik glagola: *Yo dibujo un gato.* — Crtam mačku.
 I Delo naslikano bojama je *el cuadro*, a ne *el dibujo*.
-I Kad opisuješ jednobojnu tkaninu, kaži *sin dibujo*: to znači da nema _šaru_.
+I U značenju „crtani filmovi” reč je uvek u množini: *los dibujos*. *El dibujo* u jednini je _crtež_, _crtanje_ ili _šara_.
 
 @ central | Centralni • Centrala • Elektrana
 X Glavna ideja: *central* kao pridev znači „_centralni_, glavni”. Sa članom, *la central* je _centrala_ firme ili _elektrana_.
@@ -427,7 +427,7 @@ I Nekada se ta reč koristila za homoseksualce. To je uvredljivo, zato je nemoj 
 X Glavna ideja: *gracia* je _gracioznost_ pokreta, _duhovitost_ koja nasmejava i _milost_ Boga ili vladara. U množini *gracias* izražava _zahvalnost_.
 X *Tener gracia* ili *hacer gracia* znači „biti smešan”: *Me hace gracia.* — To mi je smešno.
 X *Dar las gracias* znači zahvaliti se, a *gracias a* — „zahvaljujući nečemu”.
-E Balerina se kreće s mnogo _gracioznosti_.
+E Balerina se kreće s _gracioznošću_.
 E Priča viceve s mnogo _duhovitosti_.
 E Kralj mu je podario _milost_.
 E Izražavam vam _zahvalnost_ za sve.
@@ -540,7 +540,7 @@ C medalja = Medalja je od srebra.
 T Uz predlog *entre* ili *sin* to je _razlika_, uz glagol *recibir* — _odlikovanje_, a uz izraz *vestir con* — _otmenost_.
 T Sva tri značenja povezuje jedna misao: ono što se razlikuje od drugih primećuje se i poštuje.
 I Obična _razlika_ između dve stvari zove se *la diferencia*. *La distinción* je kad je neko svesno pravi.
-I Nagrada na konkursu ili lutriji je *el premio*, a ne *la distinción*.
+I Nagrada na takmičenju ili lutriji je *el premio*, a ne *la distinción*.
 
 @ precisar | Precizirati • Trebati
 X Glavna ideja: *precisar* znači _precizirati_ — reći jasnije i detaljnije, ali i _trebati_.
@@ -566,7 +566,7 @@ X U značenju „_glumiti_” odmah iza glagola *afectar* stoji osećanje bez č
 E Buka _utiče_ na san.
 E _Glumio_ je radost, ali je bio tužan.
 E Štrajk _pogađa_ hiljade putnika.
-E Smrt njenog psa ju je veoma _pogodila_.
+E Smrt psa ju je veoma _pogodila_.
 E Glumac _glumi_ iznenađenje.
 C uticati na = Vreme utiče na moje raspoloženje.
 C pretvarati se = Pretvara se da spava.
@@ -651,7 +651,7 @@ X Iza izraza *consentir que* stoji subjuntivo: *No consiento que me grites.* —
 E Moj otac ne _dopušta_ telefon za stolom.
 E Babe i dede mnogo _maze_ unuke.
 E Neću _dopustiti_ takvo nepoštovanje.
-E Nemoj toliko da _razmaziš_ dete.
+E Nemoj toliko da _maziš_ dete.
 E Nastavnica ne _dopušta_ viku na času.
 C dozvoliti = U hotelu ne dozvoljavaju pse.
 C maziti; razmaziti = Voli da mazi svoju mačku.
@@ -776,7 +776,7 @@ C guma; gumica za brisanje = Hoćeš li da mi pozajmiš gumicu?
 C savitljiv; fleksibilan = Moja šefica je veoma fleksibilna.
 C krut; strog = Plastika je veoma kruta.
 T Iza imenice ili uz glagol *ser* znači „_elastičan_”, a sa članom *el* i komadom odeće — _lastiš_.
-T Trambolina za decu je *la cama elástica* — doslovno „_elastični_ krevet”.
+T Trambulina za decu je *la cama elástica* — doslovno „_elastični_ krevet”.
 I Gumica za brisanje i guma kao materijal su *la goma*, a _lastiš_ u pantalonama ili čarapama je *el elástico* ili *la goma*.
 I Znak za akcenat stoji u svim oblicima: *elástico*, *elástica*, *elásticos*.
 
