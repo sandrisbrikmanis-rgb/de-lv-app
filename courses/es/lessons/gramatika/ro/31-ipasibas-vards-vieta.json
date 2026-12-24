@@ -1,0 +1,347 @@
+{
+ "id": "pageAdjectivePlace",
+ "title": "Forma și locul adjectivului",
+ "subtitle": "un buen libro, un viejo amigo",
+ "intro": "În spaniolă, ca și în română, adjectivul stă de obicei după substantiv. Unele adjective se scurtează înaintea substantivului, iar la altele sensul depinde de loc.",
+ "sections": [
+  {
+   "title": "Rezumat",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo un coche rojo.",
+       "Am o mașină roșie."
+      ],
+      [
+       "Pablo es un buen amigo.",
+       "Pablo este un bun prieten."
+      ],
+      [
+       "Pablo es un viejo amigo.",
+       "Pablo este un vechi prieten."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguno, alguna",
+       "vreun, vreo; vreunul, vreuna"
+      ],
+      [
+       "cualquiera",
+       "oricare, orice"
+      ],
+      [
+       "nuevo, nueva",
+       "nou, nouă"
+      ],
+      [
+       "viejo, vieja",
+       "bătrân, bătrână; vechi, veche"
+      ],
+      [
+       "solo, sola",
+       "singur, singură"
+      ],
+      [
+       "comprar",
+       "a cumpăra"
+      ],
+      [
+       "pobre",
+       "sărac, săracă; biet, biată"
+      ],
+      [
+       "el dinero",
+       "bani"
+      ],
+      [
+       "el pintor",
+       "pictor"
+      ],
+      [
+       "la camisa",
+       "cămașă"
+      ],
+      [
+       "la idea",
+       "idee"
+      ],
+      [
+       "el mes",
+       "lună (a anului)"
+      ],
+      [
+       "enero",
+       "ianuarie"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Forma scurtă: *buen*, *algún*, *gran*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Aceste cuvinte pierd *-o* imediat înaintea unui substantiv masculin la singular. *ningún*, *primer* și *tercer* le știi deja."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*bueno → un buen día*",
+       "o zi bună",
+       "dar *una buena idea*"
+      ],
+      [
+       "*malo → un mal día*",
+       "o zi proastă",
+       "dar *una mala idea*"
+      ],
+      [
+       "*alguno → algún libro*",
+       "vreo carte",
+       "dar *alguna casa*"
+      ],
+      [
+       "*ninguno → ningún libro*",
+       "nicio carte",
+       "dar *ninguna casa*"
+      ],
+      [
+       "*primero → el primer día*",
+       "prima zi",
+       "dar *la primera casa*"
+      ],
+      [
+       "*tercero → el tercer día*",
+       "a treia zi",
+       "dar *la tercera casa*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Două cuvinte se scurtează la singular atât înaintea masculinelor, cât și înaintea femininelor:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*grande → un gran pintor, una gran idea*",
+       "un mare pictor, o idee grozavă"
+      ],
+      [
+       "*cualquiera → cualquier día, cualquier casa*",
+       "orice zi, orice casă"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy es un mal día.",
+       "Azi este o zi proastă."
+      ],
+      [
+       "¿Hay algún libro en la mesa?",
+       "Este vreo carte pe masă?"
+      ],
+      [
+       "Enero es el primer mes del año.",
+       "Ianuarie este prima lună a anului."
+      ],
+      [
+       "Puedes venir cualquier día.",
+       "Poți veni în orice zi."
+      ],
+      [
+       "¿Qué lápiz quieres? — Cualquiera.",
+       "Ce creion vrei? — Oricare."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "În ultimul răspuns nu există substantiv, de aceea apare forma întreagă, *cualquiera*. Și la plural *bueno* și *grande* au forma întreagă: *buenos amigos*, *grandes ideas*."
+    }
+   ]
+  },
+  {
+   "title": "Locul obișnuit — după substantiv",
+   "b": [
+    {
+     "t": "text",
+     "s": "Adjectivele care numesc culoarea, forma sau mărimea se pun de obicei după substantiv. *bueno* și *malo* stau adesea și înainte."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis compra una camisa blanca.",
+       "Luis cumpără o cămașă albă."
+      ],
+      [
+       "María tiene una mochila pequeña.",
+       "María are un ghiozdan mic."
+      ],
+      [
+       "Es una buena idea.",
+       "Este o idee bună."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Locul poate schimba sensul",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*un viejo amigo*",
+       "un vechi prieten",
+       "prietenia ține de mult"
+      ],
+      [
+       "*un amigo viejo*",
+       "un prieten bătrân",
+       "are mulți ani"
+      ],
+      [
+       "*un pobre hombre*",
+       "un biet om",
+       "îți este milă de el"
+      ],
+      [
+       "*un hombre pobre*",
+       "un om sărac",
+       "nu are bani"
+      ],
+      [
+       "*un gran hombre*",
+       "un mare om",
+       "prin faptele lui"
+      ],
+      [
+       "*un hombre grande*",
+       "un bărbat solid, mare la trup",
+       "ca mărime"
+      ],
+      [
+       "*mi nuevo coche*",
+       "noua mea mașină",
+       "alta decât înainte, poate fi la mâna a doua"
+      ],
+      [
+       "*un coche nuevo*",
+       "o mașină nouă",
+       "de obicei: nou-nouță, nefolosită"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana es una vieja amiga de mi madre.",
+       "Ana este o veche prietenă a mamei mele."
+      ],
+      [
+       "El abuelo tiene un amigo muy viejo.",
+       "Bunicul are un prieten foarte bătrân. (prietenul are mulți ani)"
+      ],
+      [
+       "El pobre hombre está enfermo.",
+       "Bietul om este bolnav."
+      ],
+      [
+       "Es un hombre pobre, no tiene dinero.",
+       "Este un om sărac, nu are bani."
+      ],
+      [
+       "Goya es un gran pintor.",
+       "Goya este un mare pictor."
+      ],
+      [
+       "Mario es un hombre grande.",
+       "Mario este un bărbat solid."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nu este o regulă strictă: uneori sensul îl arată doar restul propoziției. De exemplu, *una gran ciudad* poate fi și un oraș minunat, și un oraș mare."
+    }
+   ]
+  },
+  {
+   "title": "Atenție",
+   "b": [
+    {
+     "t": "text",
+     "s": "Culoarea stă după substantiv, exact ca în „o floare roșie”: *una flor roja*, nu *una roja flor*."
+    },
+    {
+     "t": "text",
+     "s": "Forma scurtă se folosește doar înaintea substantivului: *un buen libro*, dar *El libro es bueno.* — Cartea este bună."
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Am un câine negru.",
+       "Tengo un perro negro."
+      ],
+      [
+       "Azi este o zi bună. (adjectivul înaintea substantivului)",
+       "Hoy es un buen día."
+      ],
+      [
+       "Ai vreun creion? (cu forma scurtă a lui *alguno*)",
+       "¿Tienes algún lápiz?"
+      ],
+      [
+       "Poți lua orice carte. (cu *coger*)",
+       "Puedes coger cualquier libro."
+      ],
+      [
+       "Azi este a treia zi.",
+       "Hoy es el tercer día."
+      ],
+      [
+       "Luis și Pablo sunt vechi prieteni. (prietenia ține de mult)",
+       "Luis y Pablo son viejos amigos."
+      ],
+      [
+       "Madrid este un oraș mare. (adjectivul după substantiv)",
+       "Madrid es una ciudad grande."
+      ],
+      [
+       "Biata femeie este singură. (îți este milă de ea)",
+       "La pobre mujer está sola."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după lecția 20"
+}

@@ -1,0 +1,588 @@
+{
+ "id": "pageIrregularPresent",
+ "title": "Știu, aud, văd: prezentul neregulat",
+ "subtitle": "sé, oigo, veo, traigo, conduzco",
+ "intro": "Unele verbe folosite des au forme neobișnuite la prezent. Cel mai adesea este neobișnuită doar forma pentru *yo* — „eu”.",
+ "sections": [
+  {
+   "title": "Rezumat",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé.",
+       "Nu știu."
+      ],
+      [
+       "No oigo nada.",
+       "Nu aud nimic."
+      ],
+      [
+       "Veo el río.",
+       "Văd râul."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Câteva astfel de forme pentru *yo* le știi deja:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hago, pongo, salgo*",
+       "fac, pun, ies",
+       "celelalte forme sunt obișnuite"
+      ],
+      [
+       "*tengo, vengo, digo*",
+       "am, vin, spun",
+       "se schimbă și altele: *tienes, vienes, dices*"
+      ],
+      [
+       "*doy, voy, estoy, soy*",
+       "dau, merg, sunt (*estar*), sunt (*ser*)",
+       "la sfârșit este *-oy*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "În această pagină înveți încă trei grupe: doar forma pentru *yo* (*sé, veo, traigo*), *-zco* (*conduzco*) și *-y-* (*huyo, oyes*). La sfârșit sunt și două verbe aparte: *oler* și *reír*."
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "saber",
+       "a ști"
+      ],
+      [
+       "ver",
+       "a vedea; a se uita la"
+      ],
+      [
+       "traer",
+       "a aduce (încoace)"
+      ],
+      [
+       "caer, caerse",
+       "a cădea"
+      ],
+      [
+       "conocer",
+       "a cunoaște"
+      ],
+      [
+       "conducir",
+       "a conduce (mașina)"
+      ],
+      [
+       "traducir",
+       "a traduce"
+      ],
+      [
+       "ofrecer",
+       "a oferi"
+      ],
+      [
+       "agradecer",
+       "a mulțumi (pentru), a fi recunoscător"
+      ],
+      [
+       "huir",
+       "a fugi (de cineva, de ceva)"
+      ],
+      [
+       "construir",
+       "a construi"
+      ],
+      [
+       "oír",
+       "a auzi"
+      ],
+      [
+       "oler",
+       "a mirosi"
+      ],
+      [
+       "reír, reírse",
+       "a râde"
+      ],
+      [
+       "la cena",
+       "cină"
+      ],
+      [
+       "la televisión",
+       "televizor, televiziune"
+      ],
+      [
+       "la cama",
+       "pat"
+      ],
+      [
+       "a veces",
+       "uneori"
+      ],
+      [
+       "nada",
+       "nimic"
+      ],
+      [
+       "tu",
+       "tău, ta"
+      ],
+      [
+       "mi",
+       "meu, mea"
+      ],
+      [
+       "el ruido",
+       "zgomot"
+      ],
+      [
+       "el ratón",
+       "șoarece"
+      ],
+      [
+       "el vecino",
+       "vecin"
+      ],
+      [
+       "nadar",
+       "a înota"
+      ],
+      [
+       "la ayuda",
+       "ajutor"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Neobișnuită este doar forma pentru *yo*",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*saber*",
+      "*ver*",
+      "*traer*",
+      "*caer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sé",
+       "veo",
+       "traigo",
+       "caigo"
+      ],
+      [
+       "tú",
+       "sabes",
+       "ves",
+       "traes",
+       "caes"
+      ],
+      [
+       "él / ella",
+       "sabe",
+       "ve",
+       "trae",
+       "cae"
+      ],
+      [
+       "nosotros",
+       "sabemos",
+       "vemos",
+       "traemos",
+       "caemos"
+      ],
+      [
+       "vosotros",
+       "sabéis",
+       "veis",
+       "traéis",
+       "caéis"
+      ],
+      [
+       "ellos / ellas",
+       "saben",
+       "ven",
+       "traen",
+       "caen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar.",
+       "Știu să înot."
+      ],
+      [
+       "No sé quién canta.",
+       "Nu știu cine cântă."
+      ],
+      [
+       "No veo mucho la televisión.",
+       "Nu mă uit mult la televizor."
+      ],
+      [
+       "Traigo pan para la cena.",
+       "Aduc pâine pentru cină."
+      ],
+      [
+       "A veces me caigo de la cama.",
+       "Uneori cad din pat."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*traer* — a aduce încoace, *llevar* — a duce acolo, într-un alt loc: *Te traigo un vaso de agua.* — Îți aduc un pahar cu apă."
+    }
+   ]
+  },
+  {
+   "title": "*-zco*: *conozco, conduzco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dacă înainte de *-cer* sau *-cir* este o vocală, forma pentru *yo* se termină de obicei în *-zco*. Celelalte forme sunt obișnuite. Excepțiile *hacer* → *hago* și *decir* → *digo* le știi deja."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*conocer*",
+      "*conducir*",
+      "*ofrecer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "conozco",
+       "conduzco",
+       "ofrezco"
+      ],
+      [
+       "tú",
+       "conoces",
+       "conduces",
+       "ofreces"
+      ],
+      [
+       "él / ella",
+       "conoce",
+       "conduce",
+       "ofrece"
+      ],
+      [
+       "nosotros",
+       "conocemos",
+       "conducimos",
+       "ofrecemos"
+      ],
+      [
+       "vosotros",
+       "conocéis",
+       "conducís",
+       "ofrecéis"
+      ],
+      [
+       "ellos / ellas",
+       "conocen",
+       "conducen",
+       "ofrecen"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "traducir → *traduzco*",
+       "traduc"
+      ],
+      [
+       "agradecer → *agradezco*",
+       "mulțumesc (pentru)"
+      ],
+      [
+       "obedecer → *obedezco*",
+       "ascult, mă supun (lecția 16)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Conduces tú o conduzco yo?",
+       "Conduci tu sau conduc eu?"
+      ],
+      [
+       "Traduzco una carta.",
+       "Traduc o scrisoare."
+      ],
+      [
+       "Te agradezco la ayuda.",
+       "Îți mulțumesc pentru ajutor."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*conducir* se spune în Spania. În Mexic, „a conduce mașina” este de obicei *manejar*."
+    }
+   ]
+  },
+  {
+   "title": "*sé* sau *conozco*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*saber*",
+       "a ști un lucru; a ști să faci ceva"
+      ],
+      [
+       "*conocer*",
+       "a cunoaște o persoană, un loc sau un lucru"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé dónde vive Ana.",
+       "Știu unde locuiește Ana."
+      ],
+      [
+       "Conozco a Ana.",
+       "O cunosc pe Ana."
+      ],
+      [
+       "¿Conoces esta ciudad?",
+       "Cunoști acest oraș?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dacă după *conocer* numești o persoană, înaintea ei se pune *a*, așa cum în română se pune „pe”: *Conozco a tu padre.* — Îl cunosc pe tatăl tău."
+    }
+   ]
+  },
+  {
+   "title": "Cu *y*: *huyo, oyes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "La verbele în *-uir* și la *oír*, înaintea terminațiilor *-o, -es, -e, -en* apare *y*. La *nosotros* și *vosotros* nu apare. Excepție este *yo oigo*. Pentru *seguir* regula nu este valabilă: *sigo, sigues* (lecția 16)."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*huir*",
+      "*construir*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huyo",
+       "construyo",
+       "oigo"
+      ],
+      [
+       "tú",
+       "huyes",
+       "construyes",
+       "oyes"
+      ],
+      [
+       "él / ella",
+       "huye",
+       "construye",
+       "oye"
+      ],
+      [
+       "nosotros",
+       "huimos",
+       "construimos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "huis",
+       "construís",
+       "oís"
+      ],
+      [
+       "ellos / ellas",
+       "huyen",
+       "construyen",
+       "oyen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El ratón huye del gato.",
+       "Șoarecele fuge de pisică."
+      ],
+      [
+       "Mi vecino construye una casa.",
+       "Vecinul meu construiește o casă."
+      ],
+      [
+       "¿Me oyes? — No, no te oigo.",
+       "Mă auzi? — Nu, nu te aud."
+      ],
+      [
+       "Los niños oyen un ruido.",
+       "Copiii aud un zgomot."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Încă două: *huele* și *río*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*oler* se schimbă ca *poder* (o → ue), dar la începutul cuvântului, înainte de *ue*, se scrie *h*. *reír* se schimbă ca *decir* (e → i) și are accent grafic pe *í* la toate formele de prezent. În conversație se spune des *reírse*: *me río*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*oler*",
+      "*reír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huelo",
+       "río"
+      ],
+      [
+       "tú",
+       "hueles",
+       "ríes"
+      ],
+      [
+       "él / ella",
+       "huele",
+       "ríe"
+      ],
+      [
+       "nosotros",
+       "olemos",
+       "reímos"
+      ],
+      [
+       "vosotros",
+       "oléis",
+       "reís"
+      ],
+      [
+       "ellos / ellas",
+       "huelen",
+       "ríen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué bien huele la sopa!",
+       "Ce bine miroase supa!"
+      ],
+      [
+       "Los niños se ríen mucho.",
+       "Copiii râd mult."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atenție",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nu folosi forma neobișnuită de la *yo* și la alte persoane: *conduzco*, dar *conduces*; *traigo*, dar *traes*."
+    },
+    {
+     "t": "text",
+     "s": "*sé* cu accent grafic înseamnă „știu”, iar *se* fără accent grafic este „se, își”. *río* înseamnă și „râd”, și „râu”."
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nu știu unde este Pablo.",
+       "No sé dónde está Pablo."
+      ],
+      [
+       "Văd două pisici.",
+       "Veo dos gatos."
+      ],
+      [
+       "Te aud bine.",
+       "Te oigo bien."
+      ],
+      [
+       "Aduc apă. (încoace)",
+       "Traigo agua."
+      ],
+      [
+       "Nu o cunosc pe sora ta.",
+       "No conozco a tu hermana."
+      ],
+      [
+       "Azi nu conduc. (cu *conducir*)",
+       "Hoy no conduzco."
+      ],
+      [
+       "Pisicile fug de câine.",
+       "Los gatos huyen del perro."
+      ],
+      [
+       "Construim o casă.",
+       "Construimos una casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după lecția 21"
+}

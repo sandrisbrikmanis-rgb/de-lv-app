@@ -1,0 +1,534 @@
+{
+ "id": "pageNumbers",
+ "title": "Numere și cantități",
+ "subtitle": "treinta y uno, doscientas, la mitad",
+ "intro": "Numerele de la 1 la 10 le știi deja. Aici sunt numerele mai mari, calculele, fracțiile și cum spui „un litru de lapte” și „mai mult de o sută”.",
+ "sections": [
+  {
+   "title": "Rezumat",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo treinta y dos libros.",
+       "Am treizeci și două de cărți."
+      ],
+      [
+       "Dos más dos son cuatro.",
+       "Doi plus doi fac patru."
+      ],
+      [
+       "Compro un litro de leche.",
+       "Cumpăr un litru de lapte."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "costar (cuesta, cuestan)",
+       "a costa"
+      ],
+      [
+       "el euro",
+       "euro"
+      ],
+      [
+       "la página",
+       "pagină"
+      ],
+      [
+       "la persona",
+       "persoană, om"
+      ],
+      [
+       "el pueblo",
+       "sat"
+      ],
+      [
+       "el litro",
+       "litru"
+      ],
+      [
+       "el kilo",
+       "kilogram"
+      ],
+      [
+       "la harina",
+       "făină"
+      ],
+      [
+       "la patata",
+       "cartof"
+      ],
+      [
+       "entender (entiendo)",
+       "a înțelege"
+      ],
+      [
+       "dormir (duermo)",
+       "a dormi"
+      ],
+      [
+       "comprar",
+       "a cumpăra"
+      ],
+      [
+       "necesitar",
+       "a avea nevoie"
+      ],
+      [
+       "beber",
+       "a bea"
+      ],
+      [
+       "estudiar",
+       "a învăța"
+      ],
+      [
+       "caro, cara",
+       "scump, scumpă"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "De la 11 la 100",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "once",
+       "11"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "trece",
+       "13"
+      ],
+      [
+       "catorce",
+       "14"
+      ],
+      [
+       "quince",
+       "15"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "diecisiete",
+       "17"
+      ],
+      [
+       "dieciocho",
+       "18"
+      ],
+      [
+       "diecinueve",
+       "19"
+      ],
+      [
+       "veinte",
+       "20"
+      ],
+      [
+       "veintiuno",
+       "21"
+      ],
+      [
+       "veintidós",
+       "22"
+      ],
+      [
+       "treinta",
+       "30"
+      ],
+      [
+       "treinta y uno",
+       "31"
+      ],
+      [
+       "treinta y dos",
+       "32"
+      ],
+      [
+       "cuarenta",
+       "40"
+      ],
+      [
+       "cincuenta",
+       "50"
+      ],
+      [
+       "sesenta",
+       "60"
+      ],
+      [
+       "setenta",
+       "70"
+      ],
+      [
+       "ochenta",
+       "80"
+      ],
+      [
+       "noventa",
+       "90"
+      ],
+      [
+       "cien",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Până la 29, numerele se scriu într-un singur cuvânt: *veinticuatro* (24). De la 31 la 99, între zeci și unități se pune *y*: *cuarenta y cinco* (45). Accentul grafic apare la *dieciséis, veintidós, veintitrés, veintiséis* și la forma *veintiún*."
+    },
+    {
+     "t": "text",
+     "s": "Dacă numărul se termină cu „unu”, înaintea unui substantiv masculin se spune *veintiún*, *treinta y un*, iar înaintea unuia feminin — *veintiuna*, *treinta y una*. Substantivul este la plural."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi padre tiene cuarenta y un años.",
+       "Tatăl meu are patruzeci și unu de ani."
+      ],
+      [
+       "En la escuela hay veintiuna mesas.",
+       "În școală sunt douăzeci și una de mese."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cien*, *ciento*, *doscientos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Exact o sută este *cien*; așa se spune și înainte de *mil*: *cien mil*. De la 101 la 199 se spune *ciento*, iar după el nu se pune *y*: *ciento uno* (101), *ciento veinte* (120)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doscientos, doscientas",
+       "200"
+      ],
+      [
+       "trescientos, trescientas",
+       "300"
+      ],
+      [
+       "cuatrocientos, cuatrocientas",
+       "400"
+      ],
+      [
+       "quinientos, quinientas",
+       "500",
+       "formă specială"
+      ],
+      [
+       "seiscientos, seiscientas",
+       "600"
+      ],
+      [
+       "setecientos, setecientas",
+       "700",
+       "*sete-*, nu *siete-*"
+      ],
+      [
+       "ochocientos, ochocientas",
+       "800"
+      ],
+      [
+       "novecientos, novecientas",
+       "900",
+       "*nove-*, nu *nueve-*"
+      ],
+      [
+       "mil",
+       "1000"
+      ],
+      [
+       "dos mil",
+       "2000"
+      ],
+      [
+       "un millón",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sutele de la 200 la 900 se acordă cu substantivul: *doscientos libros*, *doscientas casas*. *cien* și *mil* nu se schimbă după gen. O mie este pur și simplu *mil*, fără *un*. Dacă substantivul urmează imediat după *millón*, înaintea lui se pune *de*: *un millón de euros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El coche cuesta cien mil euros.",
+       "Mașina costă o sută de mii de euro."
+      ],
+      [
+       "El libro tiene ciento veinte páginas.",
+       "Cartea are o sută douăzeci de pagini."
+      ],
+      [
+       "En el pueblo hay doscientas casas.",
+       "În sat sunt două sute de case."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Anul se citește ca un număr obișnuit: 2026 este *dos mil veintiséis*, 1985 — *mil novecientos ochenta y cinco*."
+    }
+   ]
+  },
+  {
+   "title": "Calcule",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*más*",
+       "plus"
+      ],
+      [
+       "*menos*",
+       "minus"
+      ],
+      [
+       "*por*",
+       "ori"
+      ],
+      [
+       "*entre*",
+       "împărțit la"
+      ],
+      [
+       "*son*",
+       "fac (rezultatul)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Diez menos tres son siete.",
+       "Zece minus trei fac șapte."
+      ],
+      [
+       "Tres por cinco son quince.",
+       "Trei ori cinci fac cincisprezece."
+      ],
+      [
+       "Veinte entre cuatro son cinco.",
+       "Douăzeci împărțit la patru fac cinci."
+      ],
+      [
+       "¿Cuánto es siete más ocho?",
+       "Cât fac șapte plus opt?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dacă rezultatul este unu, se spune *es*: *Tres menos dos es uno.*"
+    }
+   ]
+  },
+  {
+   "title": "Jumătate, sfert, un litru de lapte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la mitad de*",
+       "jumătate din"
+      ],
+      [
+       "*un tercio de*",
+       "o treime din"
+      ],
+      [
+       "*un cuarto de*",
+       "un sfert de",
+       "adesea cu o unitate de măsură: *un cuarto de kilo*"
+      ],
+      [
+       "*una cuarta parte de*",
+       "un sfert din, o pătrime din",
+       "adesea despre un grup sau o cantitate mai mare"
+      ],
+      [
+       "*medio, media*",
+       "jumătate de",
+       "fără *un*: *medio litro*, *media hora*"
+      ],
+      [
+       "*… y medio, … y media*",
+       "și jumătate",
+       "*un kilo y medio* — un kilogram și jumătate, *dos horas y media* — două ore și jumătate"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "După litru, kilogram sau pahar se pune *de*, iar după el de obicei nu urmează articol: *un litro de leche*, *un vaso de agua*. În română spunem „un litru de lapte”, dar și „un pahar cu apă”; în spaniolă se pune *de* în ambele cazuri."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La mitad de los alumnos tienen hermanos.",
+       "Jumătate dintre elevi au frați sau surori."
+      ],
+      [
+       "Una cuarta parte de los alumnos son niñas.",
+       "Un sfert dintre elevi sunt fete."
+      ],
+      [
+       "Necesito medio kilo de harina.",
+       "Am nevoie de jumătate de kilogram de făină."
+      ],
+      [
+       "El abuelo bebe un vaso de agua.",
+       "Bunicul bea un pahar cu apă."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "După *la mitad de los alumnos* și *una cuarta parte de los alumnos*, verbul este adesea la plural, dar corect este și singularul: *La mitad de los alumnos tiene hermanos.*"
+    }
+   ]
+  },
+  {
+   "title": "Mai mult de o sută; cu cât… cu atât…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Înaintea unui număr, „mai mult de” este *más de*, iar „mai puțin de” — *menos de*. Când compari oameni sau lucruri, „decât” rămâne *que* (lecția 12): *más alto que yo*. „Aproximativ” este *unos* sau *unas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuesta más de cien euros.",
+       "Costă mai mult de o sută de euro."
+      ],
+      [
+       "Aquí trabajan menos de diez personas.",
+       "Aici lucrează mai puțin de zece persoane."
+      ],
+      [
+       "La profesora tiene unos treinta años.",
+       "Profesoara are vreo treizeci de ani."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Cu cât…, cu atât…” este *cuanto más…, más…* sau *cuanto más…, menos…*. Înaintea unui substantiv, *cuanto* se acordă: *cuantos más libros*, *cuantas más casas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuanto más estudio, más entiendo.",
+       "Cu cât învăț mai mult, cu atât înțeleg mai mult."
+      ],
+      [
+       "Cuanto más trabaja Luis, menos duerme.",
+       "Cu cât Luis lucrează mai mult, cu atât doarme mai puțin."
+      ],
+      [
+       "Cuanto más grande es la casa, más cara es.",
+       "Cu cât casa este mai mare, cu atât este mai scumpă."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atenție",
+   "b": [
+    {
+     "t": "text",
+     "s": "În română spunem „douăzeci și unu de ani”, cu „de”. În spaniolă, după astfel de numere nu se pune *de*: *veintiún años*, *cien euros*."
+    },
+    {
+     "t": "text",
+     "s": "*cuarto* înseamnă și „al patrulea”, și „sfert”: *el cuarto día* — a patra zi, *un cuarto de kilo* — un sfert de kilogram."
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mama mea are cincizeci de ani.",
+       "Mi madre tiene cincuenta años."
+      ],
+      [
+       "Cartea costă cincisprezece euro.",
+       "El libro cuesta quince euros."
+      ],
+      [
+       "În școală sunt cinci sute de ferestre.",
+       "En la escuela hay quinientas ventanas."
+      ],
+      [
+       "Zece minus patru fac șase.",
+       "Diez menos cuatro son seis."
+      ],
+      [
+       "Cumpăr un kilogram de cartofi.",
+       "Compro un kilo de patatas."
+      ],
+      [
+       "Mănânc jumătate din acest măr. (cu *la mitad*)",
+       "Como la mitad de esta manzana."
+      ],
+      [
+       "Am mai mult de douăzeci de caiete.",
+       "Tengo más de veinte cuadernos."
+      ],
+      [
+       "Cu cât citesc mai mult, cu atât înțeleg mai mult.",
+       "Cuanto más leo, más entiendo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după lecția 20"
+}

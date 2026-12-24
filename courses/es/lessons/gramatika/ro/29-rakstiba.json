@@ -1,0 +1,586 @@
+{
+ "id": "pageSpelling",
+ "title": "Schimbarea literei și accentul grafic",
+ "subtitle": "busqué, cojo, lápices, envío",
+ "intro": "La unele forme se schimbă o literă, ca sunetul să rămână același. Iar un mic accent grafic poate schimba sensul cuvântului.",
+ "sections": [
+  {
+   "title": "Sunetul rămâne, litera se schimbă",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer busqué la llave.",
+       "Ieri am căutat cheia. (*buscar*)"
+      ],
+      [
+       "Cojo una manzana de la cesta.",
+       "Iau un măr din coș. (*coger*)"
+      ],
+      [
+       "Los lápices son rojos.",
+       "Creioanele sunt roșii. (*el lápiz*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ca în română, literele *c* și *g* se citesc altfel înainte de *e* și *i* decât înainte de *a*, *o* și *u*. De aceea, când se schimbă terminația, uneori trebuie schimbată și litera dinaintea ei. Litera *z* nu se scrie de obicei înainte de *e* și *i*; în locul ei se scrie *c*."
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "buscar",
+       "a căuta"
+      ],
+      [
+       "llegar",
+       "a ajunge, a sosi"
+      ],
+      [
+       "empezar",
+       "a începe"
+      ],
+      [
+       "pagar",
+       "a plăti"
+      ],
+      [
+       "sacar",
+       "a scoate"
+      ],
+      [
+       "recoger",
+       "a strânge, a aduna"
+      ],
+      [
+       "proteger",
+       "a proteja"
+      ],
+      [
+       "seguir",
+       "a urma, a merge după"
+      ],
+      [
+       "enviar",
+       "a trimite"
+      ],
+      [
+       "continuar",
+       "a continua"
+      ],
+      [
+       "esquiar",
+       "a schia"
+      ],
+      [
+       "el pez",
+       "pește (viu)"
+      ],
+      [
+       "la vez",
+       "dată, oară"
+      ],
+      [
+       "el examen",
+       "examen"
+      ],
+      [
+       "el joven",
+       "tânăr"
+      ],
+      [
+       "el regalo",
+       "cadou"
+      ],
+      [
+       "el camino",
+       "drum"
+      ],
+      [
+       "el té",
+       "ceai"
+      ],
+      [
+       "la tienda",
+       "magazin"
+      ],
+      [
+       "tarde",
+       "târziu"
+      ],
+      [
+       "ayer",
+       "ieri"
+      ],
+      [
+       "siempre",
+       "întotdeauna"
+      ],
+      [
+       "nuevo, nueva",
+       "nou, nouă"
+      ],
+      [
+       "llorar",
+       "a plânge"
+      ],
+      [
+       "el sábado",
+       "sâmbătă"
+      ],
+      [
+       "las fotos",
+       "fotografii"
+      ],
+      [
+       "tocar",
+       "a atinge"
+      ],
+      [
+       "cambiar",
+       "a schimba"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Înainte de *e*: *busqué*, *llegué*, *empecé*",
+   "b": [
+    {
+     "t": "text",
+     "s": "La forma de trecut *canté*, verbele în *-ar* au la persoana *yo* terminația *-é*. Dacă înaintea ei este *c*, *g* sau *z*, litera se schimbă:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "c → qu",
+       "*buscar → busqué*, *sacar → saqué*, *tocar → toqué*"
+      ],
+      [
+       "g → gu",
+       "*llegar → llegué*, *jugar → jugué*, *pagar → pagué*"
+      ],
+      [
+       "z → c",
+       "*empezar → empecé*, *cruzar → crucé*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "La celelalte persoane terminația nu începe cu *e*, de aceea litera rămâne:"
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*buscar*",
+      "*llegar*",
+      "*empezar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "busqué",
+       "llegué",
+       "empecé"
+      ],
+      [
+       "tú",
+       "buscaste",
+       "llegaste",
+       "empezaste"
+      ],
+      [
+       "él / ella",
+       "buscó",
+       "llegó",
+       "empezó"
+      ],
+      [
+       "nosotros",
+       "buscamos",
+       "llegamos",
+       "empezamos"
+      ],
+      [
+       "vosotros",
+       "buscasteis",
+       "llegasteis",
+       "empezasteis"
+      ],
+      [
+       "ellos / ellas",
+       "buscaron",
+       "llegaron",
+       "empezaron"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer llegué tarde a la escuela.",
+       "Ieri am ajuns târziu la școală."
+      ],
+      [
+       "El lunes empecé un libro nuevo.",
+       "Luni am început o carte nouă."
+      ],
+      [
+       "El sábado jugué con mi hermano.",
+       "Sâmbătă m-am jucat cu fratele meu."
+      ],
+      [
+       "Pagué el pan y salí de la tienda.",
+       "Am plătit pâinea și am ieșit din magazin."
+      ],
+      [
+       "Saqué las llaves de la mochila.",
+       "Am scos cheile din ghiozdan."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Aceeași schimbare apare și la alte forme la care terminația începe cu *e*, de exemplu la imperativ: *¡Busque usted!* — Căutați! *¡No toques!* — Nu atinge!"
+    }
+   ]
+  },
+  {
+   "title": "Înainte de *o* și *a*: *cojo*, *sigo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Aici este invers: terminația infinitivului începe cu *e* sau *i* (*-er*, *-ir*), iar la forma pentru *yo* terminația este *-o*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "g → j",
+       "*coger → cojo*, *recoger → recojo*, *proteger → protejo*"
+      ],
+      [
+       "gu → g",
+       "*seguir → sigo*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "La celelalte forme de prezent litera rămâne ca la infinitiv: *coges, coge*; *sigues, sigue*. Înainte de *a* schimbarea este aceeași: *¡No cojas el cuchillo!* — Nu lua cuțitul!"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Recojo los platos de la mesa.",
+       "Strâng farfuriile de pe masă."
+      ],
+      [
+       "Sigo al perro.",
+       "Merg după câine."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "La plural: *lápices*, *jóvenes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Cuvintele în *-z* au la plural *-ces*. La fel și adjectivele."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lápiz → los lápices*",
+       "creion → creioane"
+      ],
+      [
+       "*la vez → las veces*",
+       "dată, oară → dăți, ori"
+      ],
+      [
+       "*el pez → los peces*",
+       "pește → pești"
+      ],
+      [
+       "*feliz → felices*",
+       "fericit → fericiți"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "La plural, accentul rămâne de obicei pe aceeași vocală. De aceea accentul grafic poate să dispară sau să apară:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la canción → las canciones*",
+       "cântec → cântece",
+       "accentul grafic dispare"
+      ],
+      [
+       "*el joven → los jóvenes*",
+       "tânăr → tineri",
+       "accentul grafic apare"
+      ],
+      [
+       "*el examen → los exámenes*",
+       "examen → examene",
+       "accentul grafic apare"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En el lago hay muchos peces.",
+       "În lac sunt mulți pești."
+      ],
+      [
+       "Voy al médico dos veces al año.",
+       "Merg la medic de două ori pe an."
+      ],
+      [
+       "Los jóvenes tienen dos exámenes.",
+       "Tinerii au două examene."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*envío*, *continúo* — accent grafic pe *í* și *ú*",
+   "b": [
+    {
+     "t": "text",
+     "s": "La unele verbe în *-iar* și *-uar*, la prezent accentul cade pe *i* sau *u*, iar acolo se scrie accentul grafic. La *nosotros* și *vosotros* accentul cade pe terminație, de aceea *i* și *u* nu au accent grafic."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*enviar*",
+      "*continuar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "envío",
+       "continúo"
+      ],
+      [
+       "tú",
+       "envías",
+       "continúas"
+      ],
+      [
+       "él / ella",
+       "envía",
+       "continúa"
+      ],
+      [
+       "nosotros",
+       "enviamos",
+       "continuamos"
+      ],
+      [
+       "vosotros",
+       "enviáis",
+       "continuáis"
+      ],
+      [
+       "ellos / ellas",
+       "envían",
+       "continúan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy te envío las fotos.",
+       "Azi îți trimit fotografiile."
+      ],
+      [
+       "El camino continúa en el bosque.",
+       "Drumul continuă în pădure."
+      ],
+      [
+       "Mi padre esquía muy bien.",
+       "Tatăl meu schiază foarte bine."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nu este așa la toate verbele de acest fel. La *estudiar*, *limpiar* și *cambiar* nu se pune accent grafic pe *i*: *estudio*, *limpio*, *cambio*."
+    }
+   ]
+  },
+  {
+   "title": "Accentul grafic schimbă sensul",
+   "b": [
+    {
+     "t": "text",
+     "s": "Aceste cuvinte sună la fel sau aproape la fel, dar înseamnă altceva."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por qué — porque*",
+       "de ce — pentru că"
+      ],
+      [
+       "*qué — que*",
+       "ce, care — că, care"
+      ],
+      [
+       "*cuándo — cuando*",
+       "când? — când (atunci când)"
+      ],
+      [
+       "*sí — si*",
+       "da — dacă"
+      ],
+      [
+       "*él — el*",
+       "el — articolul hotărât"
+      ],
+      [
+       "*tú — tu*",
+       "tu — tău, ta"
+      ],
+      [
+       "*mí — mi*",
+       "mine, mie (după prepoziție) — meu, mea"
+      ],
+      [
+       "*té — te*",
+       "ceai — te, îți"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué no comes? — Porque no tengo hambre.",
+       "De ce nu mănânci? — Pentru că nu mi-e foame."
+      ],
+      [
+       "Sí, voy si tú vas.",
+       "Da, merg dacă mergi tu."
+      ],
+      [
+       "El libro es de él.",
+       "Cartea este a lui."
+      ],
+      [
+       "Este té es para mí.",
+       "Acest ceai este pentru mine."
+      ],
+      [
+       "No sé cuándo viene Ana.",
+       "Nu știu când vine Ana."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "În ultima propoziție nu există semnul întrebării, dar întrebarea rămâne („când?”), de aceea se scrie *cuándo*. La fel: *No sé qué hacer.* — Nu știu ce să fac. Așa este și cu *dónde*, *cómo* și *quién*."
+    },
+    {
+     "t": "text",
+     "s": "La cuvântul *solo* (doar; singur) accentul grafic nu mai este necesar astăzi. În unele texte vei vedea încă *sólo* — „doar”."
+    }
+   ]
+  },
+  {
+   "title": "Atenție",
+   "b": [
+    {
+     "t": "text",
+     "s": "Accentul grafic arată și persoana și timpul:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*envío — envió*",
+       "trimit — a trimis"
+      ],
+      [
+       "*busque — busqué*",
+       "căutați! (dumneavoastră) — am căutat (eu)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ieri am căutat caietul.",
+       "Ayer busqué el cuaderno."
+      ],
+      [
+       "Ieri am început să lucrez.",
+       "Ayer empecé a trabajar."
+      ],
+      [
+       "Întotdeauna iau căciula. (cu *coger*)",
+       "Siempre cojo el gorro."
+      ],
+      [
+       "Peștii sunt în apă.",
+       "Los peces están en el agua."
+      ],
+      [
+       "Îi trimit bunicii un cadou. (cu *enviar*)",
+       "Le envío un regalo a la abuela."
+      ],
+      [
+       "Elevii sunt fericiți. (cu *ser*)",
+       "Los alumnos son felices."
+      ],
+      [
+       "De ce plângi?",
+       "¿Por qué lloras?"
+      ],
+      [
+       "Nu știu unde este cheia.",
+       "No sé dónde está la llave."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după pagina „Trecutul”"
+}
