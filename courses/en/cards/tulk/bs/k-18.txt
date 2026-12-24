@@ -450,12 +450,12 @@ E Policijska _operacija_ je trajala cijelu noć.
 E _Rad_ s ovom mašinom je jednostavan.
 E Firma _posluje_ u deset zemalja.
 C hirurgija, operacija = On je sada na operaciji.
-C upravljati (mašinom); operirati = Znaš li upravljati ovom mašinom?
+C upravljati (mašinom); operisati = Znaš li upravljati ovom mašinom?
 C liječenje = Liječenje traje šest sedmica.
 T *Hospital*, *doctor* ili *knee* — _operacija_; *machine*, *factory* ili *company* — _rad_.
 T *Rescue operation* je _akcija spašavanja_.
 I Pacijent kaže *have an operation*, a ne „make an operation“. Hirurg je obavlja: *perform an operation*.
-I Glagolu treba prijedlog *on*: *They operated on him* — _operirali_ su ga.
+I Glagolu treba prijedlog *on*: *They operated on him* — _operisali_ su ga.
 
 @ paste | Pasta • Ljepilo (za papir) • Zalijepiti
 X Glavna ideja: *paste* je gusta, mekana _pasta_, _ljepilo_ za papir i glagol _zalijepiti_ — i na papiru i na računaru.
