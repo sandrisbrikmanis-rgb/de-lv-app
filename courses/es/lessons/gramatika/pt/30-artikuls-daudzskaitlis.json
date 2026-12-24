@@ -1,0 +1,409 @@
+{
+ "id": "pageArticlePlural",
+ "title": "O artigo e o plural",
+ "subtitle": "el lunes, en casa, las gafas",
+ "intro": "Já conheces as bases dos artigos. Aqui estão os casos em que o artigo muda o significado ou não é preciso, e palavras com um plural especial.",
+ "sections": [
+  {
+   "title": "Breve resumo",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes tengo un examen.",
+       "Na segunda-feira tenho um exame."
+      ],
+      [
+       "Los lunes trabajo en casa.",
+       "Às segundas-feiras trabalho em casa."
+      ],
+      [
+       "Tenemos dos paraguas.",
+       "Temos dois guarda-chuvas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palavras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el lunes",
+       "a segunda-feira; na segunda-feira"
+      ],
+      [
+       "el martes",
+       "a terça-feira; na terça-feira"
+      ],
+      [
+       "el viernes",
+       "a sexta-feira; na sexta-feira"
+      ],
+      [
+       "el sábado",
+       "o sábado; no sábado"
+      ],
+      [
+       "el domingo",
+       "o domingo; no domingo"
+      ],
+      [
+       "el fin de semana",
+       "o fim de semana"
+      ],
+      [
+       "el paraguas",
+       "o guarda-chuva"
+      ],
+      [
+       "el cumpleaños",
+       "o dia de anos, o aniversário"
+      ],
+      [
+       "las gafas",
+       "os óculos"
+      ],
+      [
+       "los pantalones",
+       "as calças"
+      ],
+      [
+       "las tijeras",
+       "a tesoura"
+      ],
+      [
+       "los deberes",
+       "os trabalhos de casa"
+      ],
+      [
+       "las vacaciones",
+       "as férias"
+      ],
+      [
+       "la gente",
+       "as pessoas"
+      ],
+      [
+       "el autobús",
+       "o autocarro"
+      ],
+      [
+       "necesitar",
+       "precisar de"
+      ],
+      [
+       "esperar",
+       "esperar"
+      ],
+      [
+       "los abuelos",
+       "os avós"
+      ],
+      [
+       "mi, mis",
+       "o meu, a minha; os meus, as minhas"
+      ],
+      [
+       "nuevo, nueva",
+       "novo, nova"
+      ],
+      [
+       "caro, cara",
+       "caro, cara"
+      ],
+      [
+       "el miércoles",
+       "a quarta-feira; na quarta-feira"
+      ],
+      [
+       "el jueves",
+       "a quinta-feira; na quinta-feira"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*el lunes* e *los lunes*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lunes*",
+       "na segunda-feira",
+       "uma segunda-feira determinada"
+      ],
+      [
+       "*los lunes*",
+       "às segundas-feiras",
+       "todas as segundas-feiras"
+      ],
+      [
+       "*el sábado — los sábados*",
+       "no sábado — aos sábados"
+      ],
+      [
+       "*el fin de semana — los fines de semana*",
+       "no fim de semana — aos fins de semana"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El domingo vamos al lago.",
+       "No domingo vamos ao lago."
+      ],
+      [
+       "Los domingos comemos con los abuelos.",
+       "Aos domingos comemos com os avós."
+      ],
+      [
+       "Hoy es martes.",
+       "Hoje é terça-feira."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Aqui não se põe a preposição *en*: «no domingo» é só *el domingo*, e «aos domingos» é *los domingos*. Para dizer que dia é hoje, não há artigo: *Hoy es martes.*"
+    }
+   ]
+  },
+  {
+   "title": "Quando não há artigo",
+   "b": [
+    {
+     "t": "text",
+     "s": "Quando *casa* significa «a casa onde se vive», depois de *en*, *a* e *de* normalmente não se usa artigo, tal como em português: *en casa* — em casa, *a casa* — para casa, *de casa* — de casa."
+    },
+    {
+     "t": "text",
+     "s": "Depois de *ser*, a profissão diz-se normalmente sem artigo. Se se diz também como é essa pessoa, usa-se *un* ou *una*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños están en casa.",
+       "As crianças estão em casa."
+      ],
+      [
+       "Soy profesor.",
+       "Sou professor. (uma mulher diz *profesora*)"
+      ],
+      [
+       "Mi hermana es médica.",
+       "A minha irmã é médica."
+      ],
+      [
+       "Luis es un profesor muy bueno.",
+       "O Luis é um professor muito bom."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Quando o artigo é preciso: falar de alguma coisa em geral",
+   "b": [
+    {
+     "t": "text",
+     "s": "Quando se fala de alguma coisa em geral — de todo o café, de todos os cães —, usa-se *el, la, los, las*. É assim também depois de *me gusta*, embora em português se diga «gosto de café», sem artigo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me gusta el café.",
+       "Gosto de café."
+      ],
+      [
+       "El café es caro.",
+       "O café é caro."
+      ],
+      [
+       "A los gatos les gusta la leche.",
+       "Os gatos gostam de leite."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se se pensa numa quantidade indeterminada, normalmente não há artigo: *Bebo café.* — Bebo café."
+    }
+   ]
+  },
+  {
+   "title": "No plural não mudam",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se uma palavra termina em *-s* e a última sílaba não é tónica, o singular e o plural são normalmente iguais. É o artigo que mostra o número."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el paraguas — los paraguas*",
+       "o guarda-chuva — os guarda-chuvas"
+      ],
+      [
+       "*el cumpleaños — los cumpleaños*",
+       "o dia de anos — os dias de anos"
+      ],
+      [
+       "*el viernes — los viernes*",
+       "a sexta-feira — as sextas-feiras"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "O mesmo acontece com *lunes, martes, miércoles* e *jueves*. Mas: *el sábado — los sábados*, *el domingo — los domingos*."
+    },
+    {
+     "t": "text",
+     "s": "Se a última sílaba é tónica, acrescenta-se *-es*: *el autobús — los autobuses*, *el mes — los meses* (o mês — os meses)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El paraguas es negro.",
+       "O guarda-chuva é preto."
+      ],
+      [
+       "Los paraguas están en el armario.",
+       "Os guarda-chuvas estão no armário."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Normalmente no plural",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*las gafas*",
+       "os óculos"
+      ],
+      [
+       "*los pantalones*",
+       "as calças",
+       "também vais ouvir *el pantalón*"
+      ],
+      [
+       "*las tijeras*",
+       "a tesoura (em espanhol, no plural)"
+      ],
+      [
+       "*los deberes*",
+       "os trabalhos de casa"
+      ],
+      [
+       "*las vacaciones*",
+       "as férias"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito unas tijeras.",
+       "Preciso de uma tesoura."
+      ],
+      [
+       "Estos pantalones son nuevos.",
+       "Estas calças são novas."
+      ],
+      [
+       "Hoy no tengo deberes.",
+       "Hoje não tenho trabalhos de casa."
+      ],
+      [
+       "Las vacaciones son en verano.",
+       "As férias são no verão."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Uns óculos são *unas gafas*, mas para dois diz-se normalmente *dos pares de gafas* (dois pares), tal como em português."
+    }
+   ]
+  },
+  {
+   "title": "Atenção",
+   "b": [
+    {
+     "t": "text",
+     "s": "*la gente* significa «as pessoas», e não «nós», como «a gente» na linguagem coloquial portuguesa. Em espanhol é singular, e o verbo também fica no singular."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La gente canta en la calle.",
+       "As pessoas cantam na rua."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Na terça-feira vou ao médico.",
+       "El martes voy al médico."
+      ],
+      [
+       "Aos sábados vamos à floresta.",
+       "Los sábados vamos al bosque."
+      ],
+      [
+       "Hoje é sexta-feira.",
+       "Hoy es viernes."
+      ],
+      [
+       "O meu avô é jardineiro.",
+       "Mi abuelo es jardinero."
+      ],
+      [
+       "Gosto de leite.",
+       "Me gusta la leche."
+      ],
+      [
+       "Onde estão os meus óculos?",
+       "¿Dónde están mis gafas?"
+      ],
+      [
+       "Estes guarda-chuvas são novos.",
+       "Estos paraguas son nuevos."
+      ],
+      [
+       "As pessoas esperam o autocarro. (com *la gente*)",
+       "La gente espera el autobús."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado depois da lição 20"
+}

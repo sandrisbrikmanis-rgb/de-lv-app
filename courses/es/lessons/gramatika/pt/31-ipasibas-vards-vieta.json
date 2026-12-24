@@ -1,0 +1,347 @@
+{
+ "id": "pageAdjectivePlace",
+ "title": "Forma e lugar do adjetivo",
+ "subtitle": "un buen libro, un viejo amigo",
+ "intro": "Em espanhol, tal como em português, o adjetivo fica normalmente depois do substantivo. Algumas palavras ficam mais curtas antes do substantivo, e outras mudam de significado conforme o lugar.",
+ "sections": [
+  {
+   "title": "Breve resumo",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo un coche rojo.",
+       "Tenho um carro vermelho."
+      ],
+      [
+       "Pablo es un buen amigo.",
+       "O Pablo é um bom amigo."
+      ],
+      [
+       "Pablo es un viejo amigo.",
+       "O Pablo é um velho amigo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palavras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguno, alguna",
+       "algum, alguma"
+      ],
+      [
+       "cualquiera",
+       "qualquer"
+      ],
+      [
+       "nuevo, nueva",
+       "novo, nova"
+      ],
+      [
+       "viejo, vieja",
+       "velho, velha"
+      ],
+      [
+       "solo, sola",
+       "sozinho, sozinha"
+      ],
+      [
+       "comprar",
+       "comprar"
+      ],
+      [
+       "pobre",
+       "pobre"
+      ],
+      [
+       "el dinero",
+       "o dinheiro"
+      ],
+      [
+       "el pintor",
+       "o pintor"
+      ],
+      [
+       "la camisa",
+       "a camisa"
+      ],
+      [
+       "la idea",
+       "a ideia"
+      ],
+      [
+       "el mes",
+       "o mês"
+      ],
+      [
+       "enero",
+       "janeiro"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A forma curta: *buen*, *algún*, *gran*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Estas palavras perdem o *-o* logo antes de um substantivo masculino no singular. Já conheces *ningún*, *primer* e *tercer*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*bueno → un buen día*",
+       "um bom dia",
+       "mas *una buena idea*"
+      ],
+      [
+       "*malo → un mal día*",
+       "um mau dia",
+       "mas *una mala idea*"
+      ],
+      [
+       "*alguno → algún libro*",
+       "algum livro",
+       "mas *alguna casa*"
+      ],
+      [
+       "*ninguno → ningún libro*",
+       "nenhum livro",
+       "mas *ninguna casa*"
+      ],
+      [
+       "*primero → el primer día*",
+       "o primeiro dia",
+       "mas *la primera casa*"
+      ],
+      [
+       "*tercero → el tercer día*",
+       "o terceiro dia",
+       "mas *la tercera casa*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Duas palavras são mais curtas antes de substantivos dos dois géneros no singular:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*grande → un gran pintor, una gran idea*",
+       "um grande pintor, uma grande ideia"
+      ],
+      [
+       "*cualquiera → cualquier día, cualquier casa*",
+       "qualquer dia, qualquer casa"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy es un mal día.",
+       "Hoje é um mau dia."
+      ],
+      [
+       "¿Hay algún libro en la mesa?",
+       "Há algum livro em cima da mesa?"
+      ],
+      [
+       "Enero es el primer mes del año.",
+       "Janeiro é o primeiro mês do ano."
+      ],
+      [
+       "Puedes venir cualquier día.",
+       "Podes vir em qualquer dia."
+      ],
+      [
+       "¿Qué lápiz quieres? — Cualquiera.",
+       "Que lápis queres? — Qualquer um."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na última resposta não há substantivo, por isso usa-se a forma completa *cualquiera*. No plural a forma também é completa: *buenos amigos*, *grandes ideas*."
+    }
+   ]
+  },
+  {
+   "title": "O lugar habitual: depois do substantivo",
+   "b": [
+    {
+     "t": "text",
+     "s": "Depois do substantivo põem-se normalmente os adjetivos que indicam cor, forma ou tamanho. *bueno* e *malo* também ficam muitas vezes antes."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis compra una camisa blanca.",
+       "O Luis compra uma camisa branca."
+      ],
+      [
+       "María tiene una mochila pequeña.",
+       "A María tem uma mochila pequena."
+      ],
+      [
+       "Es una buena idea.",
+       "É uma boa ideia."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "O lugar pode mudar o significado",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*un viejo amigo*",
+       "um velho amigo",
+       "a amizade é antiga"
+      ],
+      [
+       "*un amigo viejo*",
+       "um amigo velho",
+       "ele tem muitos anos"
+      ],
+      [
+       "*un pobre hombre*",
+       "um pobre homem",
+       "temos pena dele"
+      ],
+      [
+       "*un hombre pobre*",
+       "um homem pobre",
+       "ele não tem dinheiro"
+      ],
+      [
+       "*un gran hombre*",
+       "um grande homem",
+       "pelo que fez"
+      ],
+      [
+       "*un hombre grande*",
+       "um homem grande",
+       "de tamanho"
+      ],
+      [
+       "*mi nuevo coche*",
+       "o meu novo carro",
+       "diferente do anterior, pode ser usado"
+      ],
+      [
+       "*un coche nuevo*",
+       "um carro novo",
+       "normalmente: acabado de fabricar, não usado"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana es una vieja amiga de mi madre.",
+       "A Ana é uma velha amiga da minha mãe."
+      ],
+      [
+       "El abuelo tiene un amigo muy viejo.",
+       "O avô tem um amigo muito velho. (com muitos anos)"
+      ],
+      [
+       "El pobre hombre está enfermo.",
+       "O pobre homem está doente."
+      ],
+      [
+       "Es un hombre pobre, no tiene dinero.",
+       "É um homem pobre, não tem dinheiro."
+      ],
+      [
+       "Goya es un gran pintor.",
+       "Goya é um grande pintor."
+      ],
+      [
+       "Mario es un hombre grande.",
+       "O Mario é um homem grande."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Isto não é uma regra rígida: às vezes só o resto da frase mostra o significado. Por exemplo, *una gran ciudad* pode ser uma cidade magnífica ou uma cidade de grande tamanho."
+    }
+   ]
+  },
+  {
+   "title": "Atenção",
+   "b": [
+    {
+     "t": "text",
+     "s": "Uma flor vermelha é *una flor roja*, e não *una roja flor*: com as cores, a ordem é a mesma que em português."
+    },
+    {
+     "t": "text",
+     "s": "A forma curta só se usa antes do substantivo: *un buen libro*, mas *El libro es bueno.* — O livro é bom."
+    }
+   ]
+  },
+  {
+   "title": "Traduz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Tenho um cão preto.",
+       "Tengo un perro negro."
+      ],
+      [
+       "Hoje é um bom dia. (adjetivo antes do substantivo)",
+       "Hoy es un buen día."
+      ],
+      [
+       "Tens algum lápis?",
+       "¿Tienes algún lápiz?"
+      ],
+      [
+       "Podes pegar em qualquer livro. (com *coger*)",
+       "Puedes coger cualquier libro."
+      ],
+      [
+       "Hoje é o terceiro dia.",
+       "Hoy es el tercer día."
+      ],
+      [
+       "O Luis e o Pablo são velhos amigos. (a amizade é antiga)",
+       "Luis y Pablo son viejos amigos."
+      ],
+      [
+       "Madrid é uma cidade grande. (adjetivo depois do substantivo)",
+       "Madrid es una ciudad grande."
+      ],
+      [
+       "A pobre mulher está sozinha. (temos pena dela)",
+       "La pobre mujer está sola."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado depois da lição 20"
+}
