@@ -1,0 +1,347 @@
+{
+ "id": "pageAdjectivePlace",
+ "title": "Tvar a místo přídavného jména",
+ "subtitle": "un buen libro, un viejo amigo",
+ "intro": "Španělské přídavné jméno stojí obvykle až za podstatným jménem. Některá přídavná jména se před podstatným jménem zkracují a u některých závisí na místě význam.",
+ "sections": [
+  {
+   "title": "Krátký přehled",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo un coche rojo.",
+       "Mám červené auto."
+      ],
+      [
+       "Pablo es un buen amigo.",
+       "Pablo je dobrý přítel."
+      ],
+      [
+       "Pablo es un viejo amigo.",
+       "Pablo je dlouholetý přítel."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguno, alguna",
+       "nějaký, nějaká"
+      ],
+      [
+       "cualquiera",
+       "kterýkoli, jakýkoli"
+      ],
+      [
+       "nuevo, nueva",
+       "nový, nová"
+      ],
+      [
+       "viejo, vieja",
+       "starý, stará"
+      ],
+      [
+       "solo, sola",
+       "sám, sama"
+      ],
+      [
+       "comprar",
+       "kupovat, koupit"
+      ],
+      [
+       "pobre",
+       "chudý; ubohý"
+      ],
+      [
+       "el dinero",
+       "peníze"
+      ],
+      [
+       "el pintor",
+       "malíř"
+      ],
+      [
+       "la camisa",
+       "košile"
+      ],
+      [
+       "la idea",
+       "nápad, myšlenka"
+      ],
+      [
+       "el mes",
+       "měsíc"
+      ],
+      [
+       "enero",
+       "leden"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Krátký tvar: *buen*, *algún*, *gran*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tato slova ztrácejí *-o* těsně před podstatným jménem mužského rodu v jednotném čísle. *ningún*, *primer* a *tercer* už znáš."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*bueno → un buen día*",
+       "dobrý den",
+       "ale *una buena idea*"
+      ],
+      [
+       "*malo → un mal día*",
+       "špatný den",
+       "ale *una mala idea*"
+      ],
+      [
+       "*alguno → algún libro*",
+       "nějaká kniha",
+       "ale *alguna casa*"
+      ],
+      [
+       "*ninguno → ningún libro*",
+       "žádná kniha",
+       "ale *ninguna casa*"
+      ],
+      [
+       "*primero → el primer día*",
+       "první den",
+       "ale *la primera casa*"
+      ],
+      [
+       "*tercero → el tercer día*",
+       "třetí den",
+       "ale *la tercera casa*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dvě slova se zkracují před podstatnými jmény obou rodů v jednotném čísle:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*grande → un gran pintor, una gran idea*",
+       "vynikající malíř, skvělý nápad"
+      ],
+      [
+       "*cualquiera → cualquier día, cualquier casa*",
+       "kterýkoli den, kterýkoli dům"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy es un mal día.",
+       "Dnes je špatný den."
+      ],
+      [
+       "¿Hay algún libro en la mesa?",
+       "Je na stole nějaká kniha?"
+      ],
+      [
+       "Enero es el primer mes del año.",
+       "Leden je první měsíc roku."
+      ],
+      [
+       "Puedes venir cualquier día.",
+       "Můžeš přijít kterýkoli den."
+      ],
+      [
+       "¿Qué lápiz quieres? — Cualquiera.",
+       "Kterou tužku chceš? — Kteroukoli."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V poslední odpovědi podstatné jméno chybí, proto je tam plný tvar *cualquiera*. Plný tvar je i v množném čísle: *buenos amigos*, *grandes ideas*."
+    }
+   ]
+  },
+  {
+   "title": "Obvyklé místo — za podstatným jménem",
+   "b": [
+    {
+     "t": "text",
+     "s": "Za podstatným jménem obvykle stojí přídavná jména, která označují barvu, tvar nebo velikost. *bueno* a *malo* stojí často i před ním."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis compra una camisa blanca.",
+       "Luis kupuje bílou košili."
+      ],
+      [
+       "María tiene una mochila pequeña.",
+       "María má malou tašku."
+      ],
+      [
+       "Es una buena idea.",
+       "To je dobrý nápad."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Místo může změnit význam",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*un viejo amigo*",
+       "dlouholetý přítel",
+       "přátelství trvá dlouho"
+      ],
+      [
+       "*un amigo viejo*",
+       "starý přítel",
+       "je mu hodně let"
+      ],
+      [
+       "*un pobre hombre*",
+       "ubohý muž, chudák",
+       "je ho líto"
+      ],
+      [
+       "*un hombre pobre*",
+       "chudý muž",
+       "nemá peníze"
+      ],
+      [
+       "*un gran hombre*",
+       "velký, významný člověk",
+       "svými činy"
+      ],
+      [
+       "*un hombre grande*",
+       "muž velké postavy",
+       "podle velikosti"
+      ],
+      [
+       "*mi nuevo coche*",
+       "moje nové auto",
+       "jiné než dřív, může být i ojeté"
+      ],
+      [
+       "*un coche nuevo*",
+       "nové auto",
+       "obvykle: úplně nové, nepoužité"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana es una vieja amiga de mi madre.",
+       "Ana je dlouholetá přítelkyně mé matky."
+      ],
+      [
+       "El abuelo tiene un amigo muy viejo.",
+       "Dědeček má velmi starého přítele. (příteli je hodně let)"
+      ],
+      [
+       "El pobre hombre está enfermo.",
+       "Ten ubohý muž je nemocný."
+      ],
+      [
+       "Es un hombre pobre, no tiene dinero.",
+       "Je to chudý muž, nemá peníze."
+      ],
+      [
+       "Goya es un gran pintor.",
+       "Goya je vynikající malíř."
+      ],
+      [
+       "Mario es un hombre grande.",
+       "Mario je muž velké postavy."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Není to přísné pravidlo: někdy význam ukáže až zbytek věty. Například *una gran ciudad* může být skvělé i velké město."
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Česky se říká „červená květina“, ale španělsky *una flor roja*, nikoli *una roja flor*."
+    },
+    {
+     "t": "text",
+     "s": "Krátký tvar se používá jen před podstatným jménem: *un buen libro*, ale *El libro es bueno.* — Kniha je dobrá."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mám černého psa.",
+       "Tengo un perro negro."
+      ],
+      [
+       "Dnes je dobrý den. (přídavné jméno před podstatným)",
+       "Hoy es un buen día."
+      ],
+      [
+       "Máš nějakou tužku? (s krátkým tvarem slova *alguno*)",
+       "¿Tienes algún lápiz?"
+      ],
+      [
+       "Můžeš si vzít kteroukoli knihu. (s *coger*)",
+       "Puedes coger cualquier libro."
+      ],
+      [
+       "Dnes je třetí den.",
+       "Hoy es el tercer día."
+      ],
+      [
+       "Luis a Pablo jsou dlouholetí přátelé. (s *viejo*)",
+       "Luis y Pablo son viejos amigos."
+      ],
+      [
+       "Madrid je velké město. (přídavné jméno za podstatným)",
+       "Madrid es una ciudad grande."
+      ],
+      [
+       "Ta ubohá žena je sama. (je nám jí líto)",
+       "La pobre mujer está sola."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 20. lekci"
+}

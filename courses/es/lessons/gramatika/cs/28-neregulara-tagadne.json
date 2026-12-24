@@ -1,0 +1,588 @@
+{
+ "id": "pageIrregularPresent",
+ "title": "Vím, slyším, vidím: nepravidelný přítomný čas",
+ "subtitle": "sé, oigo, veo, traigo, conduzco",
+ "intro": "Některá často používaná slovesa mají v přítomném čase neobvyklé tvary. Nejčastěji je neobvyklý jen tvar *yo* — „já“.",
+ "sections": [
+  {
+   "title": "Krátký přehled",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé.",
+       "Nevím."
+      ],
+      [
+       "No oigo nada.",
+       "Nic neslyším."
+      ],
+      [
+       "Veo el río.",
+       "Vidím řeku."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Několik takových tvarů *yo* už znáš:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hago, pongo, salgo*",
+       "dělám, pokládám, vycházím",
+       "ostatní tvary jsou běžné"
+      ],
+      [
+       "*tengo, vengo, digo*",
+       "mám, přicházím, říkám",
+       "mění se i jiné: *tienes, vienes, dices*"
+      ],
+      [
+       "*doy, voy, estoy, soy*",
+       "dávám, jdu, jsem (*estar*), jsem (*ser*)",
+       "na konci je *-oy*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na této stránce se naučíš ještě tři skupiny: jen tvar *yo* (*sé, veo, traigo*), *-zco* (*conduzco*) a *-y-* (*huyo, oyes*). Na konci přijdou i dvě samostatná slovesa: *oler* a *reír*."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "saber",
+       "vědět; umět"
+      ],
+      [
+       "ver",
+       "vidět; dívat se"
+      ],
+      [
+       "traer",
+       "přinést, přivézt (sem)"
+      ],
+      [
+       "caer, caerse",
+       "padat, spadnout"
+      ],
+      [
+       "conocer",
+       "znát"
+      ],
+      [
+       "conducir",
+       "řídit (auto)"
+      ],
+      [
+       "traducir",
+       "překládat"
+      ],
+      [
+       "ofrecer",
+       "nabízet"
+      ],
+      [
+       "agradecer",
+       "být vděčný, děkovat (za co)"
+      ],
+      [
+       "huir",
+       "utíkat, prchat"
+      ],
+      [
+       "construir",
+       "stavět"
+      ],
+      [
+       "oír",
+       "slyšet"
+      ],
+      [
+       "oler",
+       "vonět, být cítit; čichat"
+      ],
+      [
+       "reír, reírse",
+       "smát se"
+      ],
+      [
+       "la cena",
+       "večeře"
+      ],
+      [
+       "la televisión",
+       "televize"
+      ],
+      [
+       "la cama",
+       "postel"
+      ],
+      [
+       "a veces",
+       "někdy"
+      ],
+      [
+       "nada",
+       "nic"
+      ],
+      [
+       "tu",
+       "tvůj, tvoje"
+      ],
+      [
+       "mi",
+       "můj, moje"
+      ],
+      [
+       "el ruido",
+       "hluk"
+      ],
+      [
+       "el ratón",
+       "myš"
+      ],
+      [
+       "el vecino",
+       "soused"
+      ],
+      [
+       "nadar",
+       "plavat"
+      ],
+      [
+       "la ayuda",
+       "pomoc"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Neobvyklý jen tvar *yo*",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*saber*",
+      "*ver*",
+      "*traer*",
+      "*caer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sé",
+       "veo",
+       "traigo",
+       "caigo"
+      ],
+      [
+       "tú",
+       "sabes",
+       "ves",
+       "traes",
+       "caes"
+      ],
+      [
+       "él / ella",
+       "sabe",
+       "ve",
+       "trae",
+       "cae"
+      ],
+      [
+       "nosotros",
+       "sabemos",
+       "vemos",
+       "traemos",
+       "caemos"
+      ],
+      [
+       "vosotros",
+       "sabéis",
+       "veis",
+       "traéis",
+       "caéis"
+      ],
+      [
+       "ellos / ellas",
+       "saben",
+       "ven",
+       "traen",
+       "caen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar.",
+       "Umím plavat."
+      ],
+      [
+       "No sé quién canta.",
+       "Nevím, kdo zpívá."
+      ],
+      [
+       "No veo mucho la televisión.",
+       "Nedívám se moc na televizi."
+      ],
+      [
+       "Traigo pan para la cena.",
+       "Nesu chléb k večeři."
+      ],
+      [
+       "A veces me caigo de la cama.",
+       "Někdy spadnu z postele."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*traer* — nést nebo vézt sem, *llevar* — nést nebo vézt pryč, tam: *Te traigo un vaso de agua.* — Nesu ti sklenici vody."
+    }
+   ]
+  },
+  {
+   "title": "*-zco*: *conozco, conduzco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Je-li před *-cer* nebo *-cir* samohláska, končí tvar *yo* obvykle na *-zco*. Ostatní tvary jsou běžné. Výjimky *hacer* → *hago* a *decir* → *digo* už znáš."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*conocer*",
+      "*conducir*",
+      "*ofrecer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "conozco",
+       "conduzco",
+       "ofrezco"
+      ],
+      [
+       "tú",
+       "conoces",
+       "conduces",
+       "ofreces"
+      ],
+      [
+       "él / ella",
+       "conoce",
+       "conduce",
+       "ofrece"
+      ],
+      [
+       "nosotros",
+       "conocemos",
+       "conducimos",
+       "ofrecemos"
+      ],
+      [
+       "vosotros",
+       "conocéis",
+       "conducís",
+       "ofrecéis"
+      ],
+      [
+       "ellos / ellas",
+       "conocen",
+       "conducen",
+       "ofrecen"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "traducir → *traduzco*",
+       "překládám"
+      ],
+      [
+       "agradecer → *agradezco*",
+       "děkuji, jsem vděčný"
+      ],
+      [
+       "obedecer → *obedezco*",
+       "poslouchám, jsem poslušný (16. lekce)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Conduces tú o conduzco yo?",
+       "Budeš řídit ty, nebo já? (španělsky přítomný čas)"
+      ],
+      [
+       "Traduzco una carta.",
+       "Překládám dopis."
+      ],
+      [
+       "Te agradezco la ayuda.",
+       "Děkuji ti za pomoc."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*conducir* se říká ve Španělsku. V Mexiku je „řídit auto“ obvykle *manejar*."
+    }
+   ]
+  },
+  {
+   "title": "*sé*, nebo *conozco*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*saber*",
+       "vědět něco; umět něco dělat"
+      ],
+      [
+       "*conocer*",
+       "znát člověka, místo nebo věc"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé dónde vive Ana.",
+       "Vím, kde bydlí Ana."
+      ],
+      [
+       "Conozco a Ana.",
+       "Znám Anu."
+      ],
+      [
+       "¿Conoces esta ciudad?",
+       "Znáš toto město?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Následuje-li po *conocer* člověk, dává se před něj *a*: *Conozco a tu padre.* — Znám tvého otce."
+    }
+   ]
+  },
+  {
+   "title": "S *y*: *huyo, oyes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "U sloves na *-uir* a u slovesa *oír* se před koncovkami *-o, -es, -e, -en* objevuje *y*. Ve tvarech *nosotros* a *vosotros* není. Výjimkou je *yo oigo*. Pro *seguir* to neplatí: *sigo, sigues* (16. lekce)."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*huir*",
+      "*construir*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huyo",
+       "construyo",
+       "oigo"
+      ],
+      [
+       "tú",
+       "huyes",
+       "construyes",
+       "oyes"
+      ],
+      [
+       "él / ella",
+       "huye",
+       "construye",
+       "oye"
+      ],
+      [
+       "nosotros",
+       "huimos",
+       "construimos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "huis",
+       "construís",
+       "oís"
+      ],
+      [
+       "ellos / ellas",
+       "huyen",
+       "construyen",
+       "oyen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El ratón huye del gato.",
+       "Myš utíká před kočkou."
+      ],
+      [
+       "Mi vecino construye una casa.",
+       "Můj soused staví dům."
+      ],
+      [
+       "¿Me oyes? — No, no te oigo.",
+       "Slyšíš mě? — Ne, neslyším tě."
+      ],
+      [
+       "Los niños oyen un ruido.",
+       "Děti slyší nějaký hluk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ještě dvě: *huele* a *río*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*oler* se mění jako *poder* (o → ue), ale na začátku slova se před *ue* píše *h*. *reír* se mění jako *decir* (e → i) a všechny tvary mají přízvukové znaménko na *í*. V hovoru se často říká *reírse*: *me río*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*oler*",
+      "*reír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huelo",
+       "río"
+      ],
+      [
+       "tú",
+       "hueles",
+       "ríes"
+      ],
+      [
+       "él / ella",
+       "huele",
+       "ríe"
+      ],
+      [
+       "nosotros",
+       "olemos",
+       "reímos"
+      ],
+      [
+       "vosotros",
+       "oléis",
+       "reís"
+      ],
+      [
+       "ellos / ellas",
+       "huelen",
+       "ríen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué bien huele la sopa!",
+       "Jak ta polévka krásně voní!"
+      ],
+      [
+       "Los niños se ríen mucho.",
+       "Děti se hodně smějí."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Neobvyklý tvar *yo* nepřenášej na jiné osoby: *conduzco*, ale *conduces*; *traigo*, ale *traes*."
+    },
+    {
+     "t": "text",
+     "s": "*sé* se znaménkem je „vím“, ale *se* bez znaménka je „se, si“. *río* znamená „směji se“ i „řeka“."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nevím, kde je Pablo.",
+       "No sé dónde está Pablo."
+      ],
+      [
+       "Vidím dvě kočky.",
+       "Veo dos gatos."
+      ],
+      [
+       "Slyším tě dobře.",
+       "Te oigo bien."
+      ],
+      [
+       "Nesu vodu. (sem)",
+       "Traigo agua."
+      ],
+      [
+       "Neznám tvoji sestru.",
+       "No conozco a tu hermana."
+      ],
+      [
+       "Dnes neřídím. (s *conducir*)",
+       "Hoy no conduzco."
+      ],
+      [
+       "Kočky utíkají před psem.",
+       "Los gatos huyen del perro."
+      ],
+      [
+       "Stavíme dům.",
+       "Construimos una casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 21. lekci"
+}

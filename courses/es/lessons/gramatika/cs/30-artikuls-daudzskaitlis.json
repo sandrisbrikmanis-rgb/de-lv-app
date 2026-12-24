@@ -1,0 +1,409 @@
+{
+ "id": "pageArticlePlural",
+ "title": "Člen a množné číslo",
+ "subtitle": "el lunes, en casa, las gafas",
+ "intro": "Základy o členech už znáš. Tady jsou případy, kdy člen mění význam nebo není potřeba, a slova s neobvyklým množným číslem.",
+ "sections": [
+  {
+   "title": "Krátký přehled",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes tengo un examen.",
+       "V pondělí mám zkoušku."
+      ],
+      [
+       "Los lunes trabajo en casa.",
+       "Každé pondělí pracuji doma."
+      ],
+      [
+       "Tenemos dos paraguas.",
+       "Máme dva deštníky."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el lunes",
+       "pondělí, v pondělí"
+      ],
+      [
+       "el martes",
+       "úterý, v úterý"
+      ],
+      [
+       "el viernes",
+       "pátek, v pátek"
+      ],
+      [
+       "el sábado",
+       "sobota, v sobotu"
+      ],
+      [
+       "el domingo",
+       "neděle, v neděli"
+      ],
+      [
+       "el fin de semana",
+       "víkend"
+      ],
+      [
+       "el paraguas",
+       "deštník"
+      ],
+      [
+       "el cumpleaños",
+       "narozeniny"
+      ],
+      [
+       "las gafas",
+       "brýle"
+      ],
+      [
+       "los pantalones",
+       "kalhoty"
+      ],
+      [
+       "las tijeras",
+       "nůžky"
+      ],
+      [
+       "los deberes",
+       "domácí úkoly"
+      ],
+      [
+       "las vacaciones",
+       "prázdniny, dovolená"
+      ],
+      [
+       "la gente",
+       "lidé"
+      ],
+      [
+       "el autobús",
+       "autobus"
+      ],
+      [
+       "necesitar",
+       "potřebovat"
+      ],
+      [
+       "esperar",
+       "čekat"
+      ],
+      [
+       "los abuelos",
+       "prarodiče"
+      ],
+      [
+       "mi, mis",
+       "můj, moje; moji, mé"
+      ],
+      [
+       "nuevo, nueva",
+       "nový, nová"
+      ],
+      [
+       "caro, cara",
+       "drahý, drahá"
+      ],
+      [
+       "el miércoles",
+       "středa, ve středu"
+      ],
+      [
+       "el jueves",
+       "čtvrtek, ve čtvrtek"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*el lunes* a *los lunes*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lunes*",
+       "v pondělí",
+       "jedno určité pondělí"
+      ],
+      [
+       "*los lunes*",
+       "každé pondělí",
+       "pravidelně; česky někdy také jen „v pondělí“"
+      ],
+      [
+       "*el sábado — los sábados*",
+       "v sobotu — každou sobotu"
+      ],
+      [
+       "*el fin de semana — los fines de semana*",
+       "o víkendu — o víkendech"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El domingo vamos al lago.",
+       "V neděli jdeme k jezeru."
+      ],
+      [
+       "Los domingos comemos con los abuelos.",
+       "Každou neděli jíme s prarodiči."
+      ],
+      [
+       "Hoy es martes.",
+       "Dnes je úterý."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Předložka *en* se tu na rozdíl od českého „v“ nepoužívá. Říkáš-li, který den je dnes, člen chybí: *Hoy es martes.*"
+    }
+   ]
+  },
+  {
+   "title": "Kdy člen není",
+   "b": [
+    {
+     "t": "text",
+     "s": "Znamená-li *casa* „domov“, člen se po *en*, *a* a *de* obvykle nepoužívá: *en casa* — doma, *a casa* — domů, *de casa* — z domu."
+    },
+    {
+     "t": "text",
+     "s": "Povolání se po *ser* obvykle říká bez členu. Řekneš-li i to, jaký ten člověk je, použij *un* nebo *una*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños están en casa.",
+       "Děti jsou doma."
+      ],
+      [
+       "Soy profesor.",
+       "Jsem učitel. (žena říká *profesora*)"
+      ],
+      [
+       "Mi hermana es médica.",
+       "Moje sestra je lékařka."
+      ],
+      [
+       "Luis es un profesor muy bueno.",
+       "Luis je velmi dobrý učitel."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kdy je člen potřeba: mluví se o něčem obecně",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mluvíš-li o něčem obecně — o veškeré kávě, o všech psech —, používá se *el, la, los, las*. Platí to i po *me gusta*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me gusta el café.",
+       "Chutná mi káva."
+      ],
+      [
+       "El café es caro.",
+       "Káva je drahá."
+      ],
+      [
+       "A los gatos les gusta la leche.",
+       "Kočkám chutná mléko."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jde-li o neurčité množství, člen obvykle není: *Bebo café.* — Piji kávu."
+    }
+   ]
+  },
+  {
+   "title": "V množném čísle se nemění",
+   "b": [
+    {
+     "t": "text",
+     "s": "Končí-li slovo na *-s* a poslední slabika není přízvučná, jednotné a množné číslo jsou obvykle stejné. Číslo ukazuje člen."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el paraguas — los paraguas*",
+       "deštník — deštníky"
+      ],
+      [
+       "*el cumpleaños — los cumpleaños*",
+       "narozeniny — narozeniny (víckrát)"
+      ],
+      [
+       "*el viernes — los viernes*",
+       "pátek — pátky"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Stejné je to u *lunes, martes, miércoles* a *jueves*. Ale: *el sábado — los sábados*, *el domingo — los domingos*."
+    },
+    {
+     "t": "text",
+     "s": "Je-li poslední slabika přízvučná, přidává se *-es*: *el autobús — los autobuses*, *el mes — los meses* (měsíc — měsíce)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El paraguas es negro.",
+       "Deštník je černý."
+      ],
+      [
+       "Los paraguas están en el armario.",
+       "Deštníky jsou ve skříni."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Obvykle v množném čísle",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*las gafas*",
+       "brýle"
+      ],
+      [
+       "*los pantalones*",
+       "kalhoty",
+       "uslyšíš i *el pantalón*"
+      ],
+      [
+       "*las tijeras*",
+       "nůžky"
+      ],
+      [
+       "*los deberes*",
+       "domácí úkoly"
+      ],
+      [
+       "*las vacaciones*",
+       "prázdniny, dovolená"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito unas tijeras.",
+       "Potřebuji nůžky."
+      ],
+      [
+       "Estos pantalones son nuevos.",
+       "Tyto kalhoty jsou nové."
+      ],
+      [
+       "Hoy no tengo deberes.",
+       "Dnes nemám žádné domácí úkoly."
+      ],
+      [
+       "Las vacaciones son en verano.",
+       "Prázdniny jsou v létě."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Jedny brýle“ jsou *unas gafas*, ale „dvoje brýle“ jsou obvykle *dos pares de gafas* (doslova dva páry)."
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "*la gente* znamená „lidé“, ale španělsky je to jednotné číslo. Také sloveso je v jednotném čísle."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La gente canta en la calle.",
+       "Lidé zpívají na ulici."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "V úterý jdu k lékaři.",
+       "El martes voy al médico."
+      ],
+      [
+       "Každou sobotu chodíme do lesa. (s *los*)",
+       "Los sábados vamos al bosque."
+      ],
+      [
+       "Dnes je pátek.",
+       "Hoy es viernes."
+      ],
+      [
+       "Můj dědeček je zahradník.",
+       "Mi abuelo es jardinero."
+      ],
+      [
+       "Chutná mi mléko.",
+       "Me gusta la leche."
+      ],
+      [
+       "Kde jsou moje brýle?",
+       "¿Dónde están mis gafas?"
+      ],
+      [
+       "Tyto deštníky jsou nové.",
+       "Estos paraguas son nuevos."
+      ],
+      [
+       "Lidé čekají na autobus. (s *la gente*)",
+       "La gente espera el autobús."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 20. lekci"
+}

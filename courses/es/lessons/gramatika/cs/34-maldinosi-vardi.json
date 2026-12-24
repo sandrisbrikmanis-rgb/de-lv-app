@@ -1,0 +1,395 @@
+{
+ "id": "pageFalseFriends",
+ "title": "Zrádná slova",
+ "subtitle": "carta, éxito, gimnasio",
+ "intro": "Některá španělská slova vypadají povědomě, ale znamenají něco jiného. Tady jsou ta, u kterých se snadno udělá chyba.",
+ "sections": [
+  {
+   "title": "Vypadají povědomě, znamenají něco jiného",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermana está en el gimnasio.",
+       "Moje sestra je v tělocvičně. (ne na gymnáziu)"
+      ],
+      [
+       "El conductor abre la puerta.",
+       "Řidič otvírá dveře. (ne konduktér)"
+      ],
+      [
+       "La película tiene mucho éxito.",
+       "Film má velký úspěch. (ne anglické *exit*, východ)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el autobús",
+       "autobus"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "el curso",
+       "kurz"
+      ],
+      [
+       "la estación",
+       "nádraží, stanice"
+      ],
+      [
+       "el vestido",
+       "šaty"
+      ],
+      [
+       "la tía",
+       "teta"
+      ],
+      [
+       "sucio, sucia",
+       "špinavý, špinavá"
+      ],
+      [
+       "comprar",
+       "kupovat, koupit"
+      ],
+      [
+       "necesitar",
+       "potřebovat"
+      ],
+      [
+       "buscar",
+       "hledat"
+      ],
+      [
+       "estudiar",
+       "učit se"
+      ],
+      [
+       "cerca de",
+       "blízko (čeho)"
+      ],
+      [
+       "el restaurante",
+       "restaurace"
+      ],
+      [
+       "trae",
+       "přines; přináší"
+      ],
+      [
+       "interesante",
+       "zajímavý"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Připomíná české nebo mezinárodní slovo",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la carta*",
+       "dopis",
+       "vypadá jako „karta“"
+      ],
+      [
+       "*el conductor*",
+       "řidič (auta, autobusu)",
+       "vypadá jako „konduktér“ (průvodčí)"
+      ],
+      [
+       "*la firma*",
+       "podpis",
+       "vypadá jako „firma“; méně často znamená i podnik"
+      ],
+      [
+       "*el gimnasio*",
+       "tělocvična, posilovna",
+       "vypadá jako „gymnázium“"
+      ],
+      [
+       "*el instituto*",
+       "střední škola (ve Španělsku)",
+       "vypadá jako „institut“; někdy znamená i institut"
+      ],
+      [
+       "*la mermelada*",
+       "džem, marmeláda",
+       "jako české „marmeláda“ v běžné řeči: z jakéhokoli ovoce"
+      ],
+      [
+       "*la novela*",
+       "román",
+       "vypadá jako „novela“, což je kratší próza"
+      ],
+      [
+       "*el profesor*",
+       "učitel, také vyučující na vysoké škole",
+       "vypadá jako „profesor“, ale není to jen profesor na vysoké škole nebo na gymnáziu"
+      ],
+      [
+       "*asistir a*",
+       "navštěvovat, účastnit se",
+       "vypadá jako „asistovat“"
+      ],
+      [
+       "*actualmente*",
+       "v současnosti, nyní",
+       "podobá se českému „aktuálně“; není to anglické *actually* (ve skutečnosti)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito tu firma aquí.",
+       "Potřebuji tady tvůj podpis."
+      ],
+      [
+       "Mi hermano estudia en el instituto.",
+       "Můj bratr studuje na střední škole."
+      ],
+      [
+       "Los niños comen pan con mermelada.",
+       "Děti jedí chléb s džemem."
+      ],
+      [
+       "Leo una novela muy larga.",
+       "Čtu velmi dlouhý román."
+      ],
+      [
+       "Luis asiste a un curso de español.",
+       "Luis chodí na kurz španělštiny."
+      ],
+      [
+       "Actualmente vivimos en Riga.",
+       "V současnosti bydlíme v Rize."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Připomíná anglické slovo",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*constipado*",
+       "nachlazený",
+       "vypadá jako *constipated* (mající zácpu)"
+      ],
+      [
+       "*embarazada*",
+       "těhotná",
+       "vypadá jako *embarrassed* (v rozpacích)"
+      ],
+      [
+       "*el éxito*",
+       "úspěch",
+       "vypadá jako *exit* (východ)"
+      ],
+      [
+       "*largo*",
+       "dlouhý",
+       "vypadá jako *large* (velký); vysoký člověk je *alto*"
+      ],
+      [
+       "*la librería*",
+       "knihkupectví",
+       "vypadá jako *library* (knihovna)"
+      ],
+      [
+       "*once*",
+       "jedenáct",
+       "vypadá jako *once* (jednou)"
+      ],
+      [
+       "*el pariente*",
+       "příbuzný",
+       "vypadá jako *parent* (otec nebo matka)"
+      ],
+      [
+       "*la ropa*",
+       "oblečení, šaty",
+       "vypadá jako *rope* (lano) i jako česká „ropa“; španělsky v jednotném čísle: *la ropa está …*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo está constipado y se queda en casa.",
+       "Pablo je nachlazený a zůstává doma."
+      ],
+      [
+       "Mi tía está embarazada.",
+       "Moje teta je těhotná."
+      ],
+      [
+       "El vestido es muy largo.",
+       "Šaty jsou velmi dlouhé."
+      ],
+      [
+       "Compro libros en esta librería.",
+       "Kupuji knihy v tomto knihkupectví."
+      ],
+      [
+       "Mis parientes viven en Sevilla.",
+       "Moji příbuzní bydlí v Seville."
+      ],
+      [
+       "La ropa está en el armario.",
+       "Oblečení je ve skříni."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*constipado* se v tomto významu říká ve Španělsku. Všude budou rozumět i slovu *resfriado*."
+    }
+   ]
+  },
+  {
+   "title": "Jak to tedy říct?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "mapa (zeměpisná)",
+       "*el mapa*"
+      ],
+      [
+       "platební karta",
+       "*la tarjeta*"
+      ],
+      [
+       "firma, podnik",
+       "*la empresa*"
+      ],
+      [
+       "knihovna",
+       "*la biblioteca*"
+      ],
+      [
+       "východ",
+       "*la salida*"
+      ],
+      [
+       "velký",
+       "*grande*"
+      ],
+      [
+       "rodiče (otec a matka)",
+       "*los padres*"
+      ],
+      [
+       "jednou",
+       "*una vez*"
+      ],
+      [
+       "ve skutečnosti",
+       "*en realidad*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Busco la estación en el mapa.",
+       "Hledám nádraží na mapě."
+      ],
+      [
+       "¿Dónde está la salida?",
+       "Kde je východ?"
+      ],
+      [
+       "Mis padres trabajan en una empresa grande.",
+       "Moji rodiče pracují ve velké firmě."
+      ],
+      [
+       "En realidad, no tengo tiempo.",
+       "Ve skutečnosti nemám čas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jedno slovo může mít několik významů. V restauraci je *la carta* jídelní lístek: *¿Nos trae la carta?* — Přinesete nám jídelní lístek?"
+    },
+    {
+     "t": "text",
+     "s": "Mnoho mezinárodních slov ale znamená to, co čekáš: *el hotel, el restaurante, la música*. Zdá-li se ti nějaké slovo ve větě divné, ověř si ho ve slovníku."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dědečkův dopis je velmi dlouhý.",
+       "La carta del abuelo es muy larga."
+      ],
+      [
+       "Kde je tvůj podpis?",
+       "¿Dónde está tu firma?"
+      ],
+      [
+       "Řidič autobusu je nemocný.",
+       "El conductor del autobús está enfermo."
+      ],
+      [
+       "V současnosti pracuji v jedné škole. (s *actualmente*)",
+       "Actualmente trabajo en una escuela."
+      ],
+      [
+       "Knihkupectví je blízko knihovny.",
+       "La librería está cerca de la biblioteca."
+      ],
+      [
+       "María je těhotná.",
+       "María está embarazada."
+      ],
+      [
+       "Oblečení je špinavé.",
+       "La ropa está sucia."
+      ],
+      [
+       "Tento román je zajímavý.",
+       "Esta novela es interesante."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 21. lekci"
+}

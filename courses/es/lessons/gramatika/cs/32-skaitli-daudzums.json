@@ -1,0 +1,534 @@
+{
+ "id": "pageNumbers",
+ "title": "Čísla a množství",
+ "subtitle": "treinta y uno, doscientas, la mitad",
+ "intro": "Čísla od 1 do 10 už znáš. Tady jsou větší čísla, počítání, zlomky a to, jak říct „litr mléka“ a „víc než sto“.",
+ "sections": [
+  {
+   "title": "Krátký přehled",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo treinta y dos libros.",
+       "Mám třicet dva knih."
+      ],
+      [
+       "Dos más dos son cuatro.",
+       "Dvě plus dvě jsou čtyři."
+      ],
+      [
+       "Compro un litro de leche.",
+       "Kupuji litr mléka."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "costar (cuesta, cuestan)",
+       "stát (o ceně)"
+      ],
+      [
+       "el euro",
+       "euro"
+      ],
+      [
+       "la página",
+       "strana, stránka"
+      ],
+      [
+       "la persona",
+       "člověk, osoba"
+      ],
+      [
+       "el pueblo",
+       "vesnice"
+      ],
+      [
+       "el litro",
+       "litr"
+      ],
+      [
+       "el kilo",
+       "kilogram, kilo"
+      ],
+      [
+       "la harina",
+       "mouka"
+      ],
+      [
+       "la patata",
+       "brambora"
+      ],
+      [
+       "entender (entiendo)",
+       "rozumět"
+      ],
+      [
+       "dormir (duermo)",
+       "spát"
+      ],
+      [
+       "comprar",
+       "kupovat, koupit"
+      ],
+      [
+       "necesitar",
+       "potřebovat"
+      ],
+      [
+       "beber",
+       "pít"
+      ],
+      [
+       "estudiar",
+       "učit se"
+      ],
+      [
+       "caro, cara",
+       "drahý, drahá"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Od 11 do 100",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "once",
+       "11"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "trece",
+       "13"
+      ],
+      [
+       "catorce",
+       "14"
+      ],
+      [
+       "quince",
+       "15"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "diecisiete",
+       "17"
+      ],
+      [
+       "dieciocho",
+       "18"
+      ],
+      [
+       "diecinueve",
+       "19"
+      ],
+      [
+       "veinte",
+       "20"
+      ],
+      [
+       "veintiuno",
+       "21"
+      ],
+      [
+       "veintidós",
+       "22"
+      ],
+      [
+       "treinta",
+       "30"
+      ],
+      [
+       "treinta y uno",
+       "31"
+      ],
+      [
+       "treinta y dos",
+       "32"
+      ],
+      [
+       "cuarenta",
+       "40"
+      ],
+      [
+       "cincuenta",
+       "50"
+      ],
+      [
+       "sesenta",
+       "60"
+      ],
+      [
+       "setenta",
+       "70"
+      ],
+      [
+       "ochenta",
+       "80"
+      ],
+      [
+       "noventa",
+       "90"
+      ],
+      [
+       "cien",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Do 29 se číslo píše jedním slovem: *veinticuatro* (24). Od 31 do 99 se mezi desítky a jednotky dává *y*: *cuarenta y cinco* (45). Znaménko mají slova *dieciséis, veintidós, veintitrés, veintiséis* a také tvar *veintiún*."
+    },
+    {
+     "t": "text",
+     "s": "Končí-li číslo jedničkou, před podstatným jménem mužského rodu se říká *veintiún*, *treinta y un* a před ženským rodem *veintiuna*, *treinta y una*. Podstatné jméno je v množném čísle."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi padre tiene cuarenta y un años.",
+       "Mému otci je čtyřicet jedna let."
+      ],
+      [
+       "En la escuela hay veintiuna mesas.",
+       "Ve škole je dvacet jedna stolů."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cien*, *ciento*, *doscientos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Přesně sto je *cien*; říká se to i před *mil*: *cien mil*. Od 101 do 199 se říká *ciento* a *y* se za ním nepíše: *ciento uno* (101), *ciento veinte* (120)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doscientos, doscientas",
+       "200"
+      ],
+      [
+       "trescientos, trescientas",
+       "300"
+      ],
+      [
+       "cuatrocientos, cuatrocientas",
+       "400"
+      ],
+      [
+       "quinientos, quinientas",
+       "500",
+       "zvláštní tvar"
+      ],
+      [
+       "seiscientos, seiscientas",
+       "600"
+      ],
+      [
+       "setecientos, setecientas",
+       "700",
+       "*sete-*, nikoli *siete-*"
+      ],
+      [
+       "ochocientos, ochocientas",
+       "800"
+      ],
+      [
+       "novecientos, novecientas",
+       "900",
+       "*nove-*, nikoli *nueve-*"
+      ],
+      [
+       "mil",
+       "1000"
+      ],
+      [
+       "dos mil",
+       "2000"
+      ],
+      [
+       "un millón",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Stovky od 200 do 900 se shodují s podstatným jménem: *doscientos libros*, *doscientas casas*. *cien* a *mil* se podle rodu nemění. Tisíc je prostě *mil*, bez *un*. Stojí-li podstatné jméno hned za *millón*, dává se před něj *de*: *un millón de euros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El coche cuesta cien mil euros.",
+       "Auto stojí sto tisíc eur."
+      ],
+      [
+       "El libro tiene ciento veinte páginas.",
+       "Kniha má sto dvacet stran."
+      ],
+      [
+       "En el pueblo hay doscientas casas.",
+       "Ve vesnici je dvě stě domů."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Rok se čte jako běžné číslo: 2026 je *dos mil veintiséis*, 1985 — *mil novecientos ochenta y cinco*."
+    }
+   ]
+  },
+  {
+   "title": "Počítání",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*más*",
+       "plus"
+      ],
+      [
+       "*menos*",
+       "minus"
+      ],
+      [
+       "*por*",
+       "krát"
+      ],
+      [
+       "*entre*",
+       "děleno"
+      ],
+      [
+       "*son*",
+       "je, rovná se (výsledek)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Diez menos tres son siete.",
+       "Deset minus tři je sedm."
+      ],
+      [
+       "Tres por cinco son quince.",
+       "Třikrát pět je patnáct."
+      ],
+      [
+       "Veinte entre cuatro son cinco.",
+       "Dvacet děleno čtyřmi je pět."
+      ],
+      [
+       "¿Cuánto es siete más ocho?",
+       "Kolik je sedm plus osm?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Je-li výsledek jedna, říká se *es*: *Tres menos dos es uno.*"
+    }
+   ]
+  },
+  {
+   "title": "Polovina, čtvrtina, litr mléka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la mitad de*",
+       "polovina (čeho)"
+      ],
+      [
+       "*un tercio de*",
+       "třetina (čeho)"
+      ],
+      [
+       "*un cuarto de*",
+       "čtvrt, čtvrtina",
+       "často s jednotkou míry: *un cuarto de kilo*"
+      ],
+      [
+       "*una cuarta parte de*",
+       "čtvrtina",
+       "často o skupině nebo větším množství"
+      ],
+      [
+       "*medio, media*",
+       "půl",
+       "bez *un*: *medio litro*, *media hora*"
+      ],
+      [
+       "*… y medio, … y media*",
+       "a půl",
+       "*un kilo y medio* — jeden a půl kila, *dos horas y media* — dvě a půl hodiny"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Za litrem, kilogramem nebo sklenicí se píše *de* a za ním člen obvykle není: *un litro de leche*, *un vaso de agua*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La mitad de los alumnos tienen hermanos.",
+       "Polovina žáků má sourozence."
+      ],
+      [
+       "Una cuarta parte de los alumnos son niñas.",
+       "Čtvrtina žáků jsou dívky."
+      ],
+      [
+       "Necesito medio kilo de harina.",
+       "Potřebuji půl kila mouky."
+      ],
+      [
+       "El abuelo bebe un vaso de agua.",
+       "Dědeček pije sklenici vody."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Česky je po „polovina žáků“ sloveso v jednotném čísle. Po *la mitad de los alumnos* a *una cuarta parte de los alumnos* je španělské sloveso často v množném čísle, ale správné je i jednotné: *La mitad de los alumnos tiene hermanos.*"
+    }
+   ]
+  },
+  {
+   "title": "Víc než sto; čím…, tím…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Před číslem je „víc než“ *más de* a „méně než“ *menos de*. Při srovnávání lidí nebo věcí zůstává *que* (12. lekce): *más alto que yo*. „Asi“ je *unos* nebo *unas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuesta más de cien euros.",
+       "Stojí to víc než sto eur."
+      ],
+      [
+       "Aquí trabajan menos de diez personas.",
+       "Pracuje tu méně než deset lidí."
+      ],
+      [
+       "La profesora tiene unos treinta años.",
+       "Učitelce je asi třicet let."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Čím…, tím…“ je *cuanto más…, más…* nebo *cuanto más…, menos…*. Před podstatným jménem se *cuanto* shoduje: *cuantos más libros*, *cuantas más casas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuanto más estudio, más entiendo.",
+       "Čím víc se učím, tím víc rozumím."
+      ],
+      [
+       "Cuanto más trabaja Luis, menos duerme.",
+       "Čím víc Luis pracuje, tím méně spí."
+      ],
+      [
+       "Cuanto más grande es la casa, más cara es.",
+       "Čím je dům větší, tím je dražší."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "České „dvacet jedna“ se podle rodu obvykle nemění: „dvacet jedna let“, „dvacet jedna stran“. Španělsky na rodu záleží: *veintiún años*, ale *veintiuna páginas*."
+    },
+    {
+     "t": "text",
+     "s": "*cuarto* znamená „čtvrtý“ i „čtvrt“: *el cuarto día* — čtvrtý den, *un cuarto de kilo* — čtvrt kila."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mojí matce je padesát let.",
+       "Mi madre tiene cincuenta años."
+      ],
+      [
+       "Kniha stojí patnáct eur.",
+       "El libro cuesta quince euros."
+      ],
+      [
+       "Ve škole je pět set oken.",
+       "En la escuela hay quinientas ventanas."
+      ],
+      [
+       "Deset minus čtyři je šest.",
+       "Diez menos cuatro son seis."
+      ],
+      [
+       "Kupuji kilo brambor.",
+       "Compro un kilo de patatas."
+      ],
+      [
+       "Jím polovinu tohoto jablka. (s *la mitad*)",
+       "Como la mitad de esta manzana."
+      ],
+      [
+       "Mám víc než dvacet sešitů.",
+       "Tengo más de veinte cuadernos."
+      ],
+      [
+       "Čím víc čtu, tím víc rozumím.",
+       "Cuanto más leo, más entiendo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 20. lekci"
+}
