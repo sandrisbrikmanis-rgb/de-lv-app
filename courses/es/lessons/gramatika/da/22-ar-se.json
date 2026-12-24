@@ -1,0 +1,381 @@
+{
+ "id": "pageReflexive",
+ "title": "Verber med og uden se",
+ "subtitle": "levantar — levantarse, ir — irse",
+ "intro": "På dansk siger man »løfte«, men »rejse sig«. På spansk er verbet det samme, man tilføjer bare et lille ord, og nogle gange skifter betydningen også.",
+ "sections": [
+  {
+   "title": "Nogen anden eller sig selv?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Uden *se* gør man noget med en anden person eller en ting. Med *se* sker det med en selv."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Levanto la silla.",
+       "Jeg løfter stolen."
+      ],
+      [
+       "Me levanto.",
+       "Jeg rejser mig."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Det lille ord skifter efter person, ligesom »mig, dig, sig«: *me, te, se, nos, os, se* (lektion 8). I ordbogen står der *levantarse*, men i en sætning siger man *me levanto, te levantas*."
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "despertar → *despierto*",
+       "vække"
+      ],
+      [
+       "acostar → *acuesto*",
+       "lægge i seng"
+      ],
+      [
+       "lavar",
+       "vaske"
+      ],
+      [
+       "vestir → *visto*",
+       "klæde på"
+      ],
+      [
+       "dormir → *duermo*",
+       "sove"
+      ],
+      [
+       "parecer",
+       "virke, se ud"
+      ],
+      [
+       "el café",
+       "café (også kaffe)"
+      ],
+      [
+       "cansado, cansada",
+       "træt"
+      ],
+      [
+       "temprano",
+       "tidligt"
+      ],
+      [
+       "tarde",
+       "sent"
+      ],
+      [
+       "siempre",
+       "altid"
+      ],
+      [
+       "su",
+       "hans, hendes; sin, sit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Løfte — rejse sig",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*levantar* — *levantarse*",
+       "løfte — rejse sig, stå op"
+      ],
+      [
+       "*sentar* — *sentarse*",
+       "sætte (nogen) — sætte sig"
+      ],
+      [
+       "*despertar* — *despertarse*",
+       "vække — vågne"
+      ],
+      [
+       "*acostar* — *acostarse*",
+       "lægge i seng — gå i seng"
+      ],
+      [
+       "*lavar* — *lavarse*",
+       "vaske — vaske sig"
+      ],
+      [
+       "*vestir* — *vestirse*",
+       "klæde på — klæde sig på"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre despierta a los niños.",
+       "Mor vækker børnene."
+      ],
+      [
+       "Los niños se despiertan.",
+       "Børnene vågner."
+      ],
+      [
+       "Acostamos a la niña.",
+       "Vi lægger pigen i seng."
+      ],
+      [
+       "Nos acostamos tarde.",
+       "Vi går sent i seng."
+      ],
+      [
+       "Lavo el coche.",
+       "Jeg vasker bilen."
+      ],
+      [
+       "Me lavo las manos.",
+       "Jeg vasker hænder."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *se* kan man også sige, at der sker noget med en ting, som om det sker af sig selv:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana abre la puerta.",
+       "Ana åbner døren."
+      ],
+      [
+       "La puerta se abre.",
+       "Døren går op."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "En anden betydning",
+   "b": [
+    {
+     "t": "text",
+     "s": "Disse par lærer man bedst ét ad gangen: Med *se* er betydningen en anden."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llamar* — *llamarse*",
+       "kalde på, ringe til — hedde"
+      ],
+      [
+       "*ir* — *irse*",
+       "gå — gå sin vej"
+      ],
+      [
+       "*dormir* — *dormirse*",
+       "sove — falde i søvn"
+      ],
+      [
+       "*poner* — *ponerse*",
+       "stille, lægge — tage på (tøj)"
+      ],
+      [
+       "*quedar con* — *quedarse*",
+       "aftale at mødes med — blive (et sted)"
+      ],
+      [
+       "*parecer* — *parecerse a*",
+       "se ud, virke — ligne"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*irse*",
+      "*dormirse*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "me voy",
+       "me duermo"
+      ],
+      [
+       "tú",
+       "te vas",
+       "te duermes"
+      ],
+      [
+       "él / ella",
+       "se va",
+       "se duerme"
+      ],
+      [
+       "nosotros",
+       "nos vamos",
+       "nos dormimos"
+      ],
+      [
+       "vosotros",
+       "os vais",
+       "os dormís"
+      ],
+      [
+       "ellos / ellas",
+       "se van",
+       "se duermen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llamo a mi hermana.",
+       "Jeg ringer til min søster."
+      ],
+      [
+       "Mi hermana se llama Elena.",
+       "Min søster hedder Elena."
+      ],
+      [
+       "Voy a la escuela.",
+       "Jeg går hen til skolen."
+      ],
+      [
+       "Ya es tarde, me voy.",
+       "Det er allerede sent, jeg går nu."
+      ],
+      [
+       "El abuelo duerme.",
+       "Bedstefar sover."
+      ],
+      [
+       "El abuelo se duerme en el sofá.",
+       "Bedstefar falder i søvn på sofaen."
+      ],
+      [
+       "Pongo el gorro en la mesa.",
+       "Jeg lægger huen på bordet."
+      ],
+      [
+       "Me pongo el gorro.",
+       "Jeg tager huen på."
+      ],
+      [
+       "Hoy quedo con Pablo en el café.",
+       "I dag mødes jeg med Pablo på caféen."
+      ],
+      [
+       "Hoy me quedo en casa.",
+       "I dag bliver jeg hjemme."
+      ],
+      [
+       "Luis parece cansado.",
+       "Luis ser træt ud."
+      ],
+      [
+       "Luis se parece a su padre.",
+       "Luis ligner sin far."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*comer* og *comerse*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ved *comer* og *beber* viser det lille ord *se*, at man spiser eller drikker det hele op. Man bruger det, når man siger, hvad eller hvor meget det er."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo come pan.",
+       "Pablo spiser brød."
+      ],
+      [
+       "Pablo se come todo el pan.",
+       "Pablo spiser alt brødet op."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vær opmærksom",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dansk »sig« og spansk *se* følges ikke altid ad. *quedarse* (blive) og *dormirse* (falde i søvn) har *se*, selvom der ikke er noget »sig« på dansk. Uden *se* er for eksempel *jugar* (lege), *estudiar* (studere) og *volver* (vende tilbage)."
+    },
+    {
+     "t": "text",
+     "s": "Også ved infinitiv skifter det lille ord efter person: *Quiero irme.* — Jeg vil gå min vej. *Tienes que levantarte.* — Du skal stå op."
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jeg vågner tidligt.",
+       "Me despierto temprano."
+      ],
+      [
+       "Far vækker Elena.",
+       "El padre despierta a Elena."
+      ],
+      [
+       "Hvad hedder du?",
+       "¿Cómo te llamas?"
+      ],
+      [
+       "Vi går vores vej.",
+       "Nos vamos."
+      ],
+      [
+       "Barnet falder i søvn.",
+       "El niño se duerme."
+      ],
+      [
+       "Bliver du hjemme i dag?",
+       "¿Te quedas hoy en casa?"
+      ],
+      [
+       "Ana vasker hunden.",
+       "Ana lava al perro."
+      ],
+      [
+       "Han sætter sig altid ved vinduet.",
+       "Siempre se sienta junto a la ventana."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter lektion 21"
+}

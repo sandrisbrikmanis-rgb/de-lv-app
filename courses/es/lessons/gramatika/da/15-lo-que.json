@@ -1,0 +1,267 @@
+{
+ "id": "pageLoQue",
+ "title": "Det, der … / det, som …",
+ "subtitle": "que, lo que, quien",
+ "intro": "Med disse ord føjer man endnu en del til sætningen: bogen, som jeg læser; det, som du siger; vennen, som jeg taler med.",
+ "sections": [
+  {
+   "title": "Kort oversigt",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*que*",
+       "der, som",
+       "efter et navneord: *el libro que…*"
+      ],
+      [
+       "*lo que*",
+       "det, der; det, som",
+       "når der ikke er noget navneord"
+      ],
+      [
+       "*con quien*, *a quien*",
+       "som … med, som … til",
+       "om en person, efter et forholdsord"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El libro que leo es largo.",
+       "Bogen, som jeg læser, er lang."
+      ],
+      [
+       "Lo que dices es interesante.",
+       "Det, som du siger, er interessant."
+      ],
+      [
+       "La niña con quien juego es mi prima.",
+       "Pigen, som jeg leger med, er min kusine."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "interesante",
+       "interessant"
+      ],
+      [
+       "la verdad",
+       "sandhed"
+      ],
+      [
+       "entender",
+       "forstå"
+      ],
+      [
+       "no entiendo",
+       "jeg forstår ikke"
+      ],
+      [
+       "todo",
+       "alt"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "la ropa",
+       "tøj"
+      ],
+      [
+       "necesitar",
+       "have brug for"
+      ],
+      [
+       "necesito",
+       "jeg har brug for"
+      ],
+      [
+       "oír (oigo)",
+       "høre (jeg hører)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*que* — der, som",
+   "b": [
+    {
+     "t": "text",
+     "s": "*que* ændrer sig ikke: Det passer til hankøn og hunkøn, ental og flertal, personer og ting. På dansk kan man udelade »som« (»bogen, jeg læser«), men *que* skal altid med."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña que canta es mi hermana.",
+       "Pigen, der synger, er min søster."
+      ],
+      [
+       "El hombre que vive aquí es carpintero.",
+       "Manden, der bor her, er snedker."
+      ],
+      [
+       "Las manzanas que están en la cesta son rojas.",
+       "Æblerne, der er i kurven, er røde."
+      ],
+      [
+       "La película que vemos es muy larga.",
+       "Filmen, som vi ser, er meget lang."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*que* betyder også »at«: *Ana dice que está enferma.* — Ana siger, at hun er syg."
+    }
+   ]
+  },
+  {
+   "title": "*lo que* — det, der; det, som",
+   "b": [
+    {
+     "t": "text",
+     "s": "*lo que* bruger man, når man ikke nævner tingen med et navneord. På dansk siger vi nogle gange »hvad« i stedet for »det, som«, men på spansk er det stadig *lo que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No entiendo lo que dices.",
+       "Jeg forstår ikke, hvad du siger."
+      ],
+      [
+       "Lo que hay en la cesta es para ti.",
+       "Det, der er i kurven, er til dig."
+      ],
+      [
+       "Esto es lo que necesito.",
+       "Det er det, som jeg har brug for."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*todo lo que* — alt, hvad der; alt, hvad. *lo que más me gusta* — det, som jeg bedst kan lide."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Todo lo que dice Pablo es verdad.",
+       "Alt, hvad Pablo siger, er sandt."
+      ],
+      [
+       "Lo que más me gusta es cantar.",
+       "Det, som jeg bedst kan lide, er at synge."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "På skrift kan du også møde *aquello que*. Betydningen er den samme, men det lyder mere højtideligt."
+    }
+   ]
+  },
+  {
+   "title": "*con quien* — som … med",
+   "b": [
+    {
+     "t": "text",
+     "s": "Efter et forholdsord (*con*, *a*, *para*, *de*) kan man om en person sige *quien*, om flere *quienes*. På dansk står forholdsordet ofte til sidst (»som jeg taler med«), på spansk altid foran."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El hombre con quien hablo es el profesor.",
+       "Manden, som jeg taler med, er læreren."
+      ],
+      [
+       "La señora a quien ayudo es mi tía.",
+       "Damen, som jeg hjælper, er min tante."
+      ],
+      [
+       "Los amigos con quienes juego viven en esta calle.",
+       "Vennerne, som jeg leger med, bor i denne gade."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I daglig tale siger man ofte også *con el que*, *con la que*: *el hombre con el que hablo*. Det siger man også om ting, hvor *quien* ikke passer: *la pala con la que cavo* — skovlen, som jeg graver med."
+    }
+   ]
+  },
+  {
+   "title": "Vær opmærksom",
+   "b": [
+    {
+     "t": "text",
+     "s": "Uden forholdsord siger man *que* om en person, ikke *quien*: *el hombre que habla* — manden, der taler."
+    },
+    {
+     "t": "text",
+     "s": "På dansk sætter man ofte komma foran »der« og »som«. På spansk er der intet komma, når denne del forklarer, præcis hvilken person eller ting det er: *El libro que leo es largo.*"
+    },
+    {
+     "t": "text",
+     "s": "I spørgsmål er der accenttegn: *¿Qué lees?* — Hvad læser du? Når ordet forbinder to dele af en sætning, er der intet accenttegn: *el libro que lees* — bogen, som du læser."
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Drengen, der løber, er min bror.",
+       "El niño que corre es mi hermano."
+      ],
+      [
+       "Brødet, som bedstemor køber, smager godt.",
+       "El pan que compra la abuela está bueno."
+      ],
+      [
+       "Det, som du gør, er rigtig godt.",
+       "Lo que haces está muy bien."
+      ],
+      [
+       "Jeg kan ikke høre, hvad læreren siger. (uden *poder*)",
+       "No oigo lo que dice el profesor."
+      ],
+      [
+       "Alt, hvad der er i skabet, er gammelt.",
+       "Todo lo que hay en el armario es viejo."
+      ],
+      [
+       "Veninden, som jeg taler med, er Ana.",
+       "La amiga con quien hablo es Ana."
+      ],
+      [
+       "Tøjet, der ligger på stolen, er snavset.",
+       "La ropa que está en la silla está sucia."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter lektion 21"
+}

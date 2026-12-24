@@ -1,0 +1,363 @@
+{
+ "id": "pagePossessives",
+ "title": "Min, din, hans",
+ "subtitle": "mi, tu, su, mío",
+ "intro": "Ejestedord viser, hvem noget tilhører. På spansk er der en kort form foran navneordet og en lang form, som kan stå alene.",
+ "sections": [
+  {
+   "title": "Kort og lang form",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mi libro*",
+       "min bog",
+       "kort form: foran navneordet"
+      ],
+      [
+       "*El libro es mío.*",
+       "Bogen er min.",
+       "lang form: Der kommer ikke noget navneord efter"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano vive en Riga.",
+       "Min bror bor i Riga."
+      ],
+      [
+       "¿Dónde está tu mochila?",
+       "Hvor er din skoletaske?"
+      ],
+      [
+       "Este bolígrafo es mío.",
+       "Denne kuglepen er min."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "los padres",
+       "forældre"
+      ],
+      [
+       "el abrigo",
+       "frakke"
+      ],
+      [
+       "el paraguas",
+       "paraply"
+      ],
+      [
+       "las gafas",
+       "briller"
+      ],
+      [
+       "la maleta",
+       "kuffert"
+      ],
+      [
+       "el vecino, la vecina",
+       "nabo (mand, kvinde)"
+      ],
+      [
+       "el nombre",
+       "navn"
+      ],
+      [
+       "nuevo, nueva",
+       "ny (om en ting)"
+      ],
+      [
+       "simpático, simpática",
+       "sød, rar"
+      ],
+      [
+       "¿de quién?",
+       "hvis? (hvem tilhører det?)"
+      ],
+      [
+       "¿cuál?",
+       "hvilken? hvad for en?"
+      ],
+      [
+       "los hijos",
+       "børn (sønner og døtre); også sønner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mi, tu, su* — foran navneordet",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "én ting",
+      "flere ting"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mi",
+       "mis"
+      ],
+      [
+       "tú",
+       "tu",
+       "tus"
+      ],
+      [
+       "él / ella",
+       "su",
+       "sus"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "su",
+       "sus"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Endelsen *-s* viser, at der er flere ting, ikke at der er flere ejere: *su libro* — hans, hendes eller deres bog, *sus libros* — hans, hendes eller deres bøger."
+    },
+    {
+     "t": "text",
+     "s": "Kun *nuestro* og *vuestro* ændrer sig efter køn, og de retter sig efter tingen: *nuestro coche*, *nuestra casa*. Man sætter ikke kendeord foran: *mi casa*, ikke *la mi casa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mis padres trabajan mucho.",
+       "Mine forældre arbejder meget."
+      ],
+      [
+       "Tus amigos son muy simpáticos.",
+       "Dine venner er meget søde."
+      ],
+      [
+       "Nuestra casa es pequeña.",
+       "Vores hus er lille."
+      ],
+      [
+       "¿Vuestros hijos van a la escuela?",
+       "Går jeres børn i skole?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I Mexico bruger man ikke *vosotros*, så i stedet for *vuestro* siger man *su*."
+    }
+   ]
+  },
+  {
+   "title": "*su* — hans, hendes, deres eller Deres",
+   "b": [
+    {
+     "t": "text",
+     "s": "*su* kan betyde mange ting. Som regel fremgår betydningen af samtalen. Hvis det skal være tydeligere, siger man *de él, de ella, de ellos, de usted* eller nævner personen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Señora García, ¿es este su abrigo?",
+       "Fru García, er dette Deres frakke?"
+      ],
+      [
+       "Luis y Ana viven aquí. La casa es de ella.",
+       "Luis og Ana bor her. Huset er hendes."
+      ],
+      [
+       "El coche de Pablo es nuevo.",
+       "Pablos bil er ny."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mío, tuyo, suyo* — uden navneord efter",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "én ting",
+      "flere ting"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mío, mía",
+       "míos, mías"
+      ],
+      [
+       "tú",
+       "tuyo, tuya",
+       "tuyos, tuyas"
+      ],
+      [
+       "él / ella",
+       "suyo, suya",
+       "suyos, suyas"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "suyo, suya",
+       "suyos, suyas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Disse former retter sig efter tingen i køn og tal: *el abrigo es mío*, *la maleta es mía*, *las gafas son mías*. Efter *ser* bruger man som regel ikke kendeord."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Es tuyo este paraguas?",
+       "Er denne paraply din?"
+      ],
+      [
+       "Estas llaves no son mías.",
+       "Disse nøgler er ikke mine."
+      ],
+      [
+       "Mi coche es rojo y el tuyo es azul.",
+       "Min bil er rød, og din er blå."
+      ],
+      [
+       "Elena es amiga mía.",
+       "Elena er en veninde af mig. (en af mine veninder)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med kendeord betyder det »min, din« uden navneord: *el mío, la mía, los tuyos*. Den lange form kan også stå efter navneordet: *un amigo mío* — en ven af mig."
+    }
+   ]
+  },
+  {
+   "title": "Hvis er det?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Man spørger *¿De quién es …?*, når der er én ting, og *¿De quién son …?*, når der er flere. Man svarer *Es de* + personen eller *Es mío*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿De quién es este abrigo? — Es de mi hermana.",
+       "Hvis er denne frakke? — Det er min søsters."
+      ],
+      [
+       "¿De quién son estas gafas? — Son mías.",
+       "Hvis er disse briller? — De er mine."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vær opmærksom",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dansk skelner mellem »sin« og »hans/hendes«, men spansk har kun *su*: *Pablo busca su libro.* — Pablo leder efter sin bog (eller en andens bog — det fremgår af samtalen). Man vælger *mi, tu, su* efter, hvem der gør noget: *Busco mi libro.* — Jeg leder efter min bog."
+    },
+    {
+     "t": "text",
+     "s": "Om kropsdele og tøj, man har på, bruger man ofte kendeord og ikke *mi*. Sådan er det tit også på dansk: *Levanto la mano.* — Jeg løfter hånden."
+    },
+    {
+     "t": "text",
+     "s": "Accenttegnet ændrer betydningen: *tu* — din, *tú* — du; *mi* — min, *mí* — mig (efter et forholdsord: *para mí*)."
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Min søster arbejder på en skole.",
+       "Mi hermana trabaja en una escuela."
+      ],
+      [
+       "Hvor er dine nøgler?",
+       "¿Dónde están tus llaves?"
+      ],
+      [
+       "Vores naboer er søde.",
+       "Nuestros vecinos son simpáticos."
+      ],
+      [
+       "Hvad er dit navn?",
+       "¿Cuál es tu nombre?"
+      ],
+      [
+       "Denne kuffert er ikke min.",
+       "Esta maleta no es mía."
+      ],
+      [
+       "Hvis er denne skoletaske?",
+       "¿De quién es esta mochila?"
+      ],
+      [
+       "Det er Pablos skoletaske.",
+       "Es la mochila de Pablo."
+      ],
+      [
+       "María skriver til sin mor.",
+       "María le escribe a su madre."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter lektion 20"
+}

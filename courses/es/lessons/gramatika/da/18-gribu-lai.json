@@ -1,0 +1,471 @@
+{
+ "id": "pageWish",
+ "title": "Jeg vil have, at du …",
+ "subtitle": "quiero que vengas",
+ "intro": "Når jeg vil have, at en anden gør noget, skifter det andet verbum form på spansk. Formen hedder *subjuntivo*; på dansk kalder vi den konjunktiv.",
+ "sections": [
+  {
+   "title": "Kort oversigt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jeg vil selv gøre noget — infinitiv. Jeg vil have, at en anden gør det — *que* + konjunktiv."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero cantar.",
+       "Jeg vil synge."
+      ],
+      [
+       "Quiero que cantes.",
+       "Jeg vil have, at du synger."
+      ],
+      [
+       "Espero que estés bien.",
+       "Jeg håber, at du har det godt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nogle af formerne kender du allerede fra den høflige bydemåde i lektion 7: *¡cante!*, *¡abra!*, *¡venga!*. Også i sætningerne *¡Que estés sano!* og *¡No hables en voz baja!* finder man denne form."
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "esperar",
+       "håbe (også: vente)"
+      ],
+      [
+       "necesitar",
+       "have brug for"
+      ],
+      [
+       "aconsejar",
+       "råde"
+      ],
+      [
+       "pedir",
+       "bede om"
+      ],
+      [
+       "pido, pide",
+       "jeg beder om, han beder om"
+      ],
+      [
+       "importante",
+       "vigtigt, vigtig"
+      ],
+      [
+       "es importante que",
+       "det er vigtigt, at"
+      ],
+      [
+       "mejor",
+       "bedre"
+      ],
+      [
+       "es mejor que",
+       "det er bedre, at"
+      ],
+      [
+       "la verdad",
+       "sandhed"
+      ],
+      [
+       "el tiempo",
+       "tid"
+      ],
+      [
+       "mañana",
+       "i morgen"
+      ],
+      [
+       "temprano",
+       "tidligt"
+      ],
+      [
+       "ir al médico",
+       "gå til lægen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Regelmæssige former",
+   "b": [
+    {
+     "t": "text",
+     "s": "Det er, som om endelserne bytter plads: Verber på *-ar* får *e*, og verber på *-er* og *-ir* får *a*. Formerne for *yo* og *él / ella* er ens."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "tú",
+       "cantes",
+       "comas",
+       "vivas"
+      ],
+      [
+       "él / ella",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "nosotros",
+       "cantemos",
+       "comamos",
+       "vivamos"
+      ],
+      [
+       "vosotros",
+       "cantéis",
+       "comáis",
+       "viváis"
+      ],
+      [
+       "ellos / ellas",
+       "canten",
+       "coman",
+       "vivan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quiere que los niños coman la sopa.",
+       "Mor vil have, at børnene spiser suppen."
+      ],
+      [
+       "El profesor quiere que hablemos en voz alta.",
+       "Læreren vil have, at vi taler højt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nogle gange skifter et bogstav, for at lyden kan forblive den samme: *llegar* → *llegue*, *buscar* → *busque*, *coger* → *coja*."
+    }
+   ]
+  },
+  {
+   "title": "Uregelmæssige former",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ofte hjælper nutidsformen for *yo*. Fjern *-o*, og tilføj *-a, -as, -a* …: *tengo* → *tenga*, *hago* → *haga*, *vengo* → *venga*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*tener*",
+      "*hacer*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "tú",
+       "tengas",
+       "hagas",
+       "vengas"
+      ],
+      [
+       "él / ella",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "tengamos",
+       "hagamos",
+       "vengamos"
+      ],
+      [
+       "vosotros",
+       "tengáis",
+       "hagáis",
+       "vengáis"
+      ],
+      [
+       "ellos / ellas",
+       "tengan",
+       "hagan",
+       "vengan"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decir → *diga*",
+       "sige"
+      ],
+      [
+       "salir → *salga*",
+       "gå ud"
+      ],
+      [
+       "poner → *ponga*",
+       "stille, lægge"
+      ],
+      [
+       "ver → *vea*",
+       "se"
+      ],
+      [
+       "saber → *sepa*",
+       "vide, kunne",
+       "skal læres udenad, følger ikke denne regel"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Formerne af *ser* og *ir* må man lære udenad. Ved *estar* skal du lægge mærke til accenttegnet: *esté*, men *estemos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*estar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "tú",
+       "seas",
+       "vayas",
+       "estés"
+      ],
+      [
+       "él / ella",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "seamos",
+       "vayamos",
+       "estemos"
+      ],
+      [
+       "vosotros",
+       "seáis",
+       "vayáis",
+       "estéis"
+      ],
+      [
+       "ellos / ellas",
+       "sean",
+       "vayan",
+       "estén"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I verber på *-ar* og *-er* er skiftet til *ie* og *ue* det samme som i nutid: *cerrar* → *cierre*, men *cerremos*; *poder* → *pueda*, men *podamos*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito que vengas mañana.",
+       "Jeg har brug for, at du kommer i morgen."
+      ],
+      [
+       "Quiero que seas feliz.",
+       "Jeg vil have, at du er lykkelig."
+      ],
+      [
+       "La abuela quiere que Pablo vaya a la escuela.",
+       "Bedstemor vil have, at Pablo går i skole."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvilke ord bruger man det efter?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Efter ord, der udtrykker, at man ønsker, beder om, råder til eller håber noget, når det er en anden, der udfører den anden handling."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*querer que*",
+       "ville have, at"
+      ],
+      [
+       "*necesitar que*",
+       "have brug for, at"
+      ],
+      [
+       "*pedir que*",
+       "bede (nogen) om at"
+      ],
+      [
+       "*aconsejar que*",
+       "råde (nogen) til at"
+      ],
+      [
+       "*esperar que*",
+       "håbe, at"
+      ],
+      [
+       "*es importante que*",
+       "det er vigtigt, at"
+      ],
+      [
+       "*es mejor que*",
+       "det er bedre, at"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te pido que me ayudes.",
+       "Jeg beder dig om at hjælpe mig."
+      ],
+      [
+       "Te aconsejo que hables con el profesor.",
+       "Jeg råder dig til at tale med læreren."
+      ],
+      [
+       "Espero que Ana tenga tiempo.",
+       "Jeg håber, at Ana har tid."
+      ],
+      [
+       "Es importante que estudies.",
+       "Det er vigtigt, at du studerer."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når den samme person gør begge dele, bruger man som regel infinitiv efter *querer*, *necesitar* og *esperar*: *Espero avanzar.* — Jeg håber at komme videre."
+    }
+   ]
+  },
+  {
+   "title": "Vær opmærksom",
+   "b": [
+    {
+     "t": "text",
+     "s": "Efter *quiero* siger man ikke *para que*, men kun *que*: *Quiero que vengas.* — Jeg vil have, at du kommer."
+    },
+    {
+     "t": "text",
+     "s": "Efter *sé que* (jeg ved, at) og *veo que* (jeg ser, at) bruger man almindelig nutid: *Sé que vienes.* — Jeg ved, at du kommer."
+    },
+    {
+     "t": "text",
+     "s": "Efter *decir* kan man bruge begge former, og betydningen skifter:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá dice que Luis viene.",
+       "Mor siger, at Luis kommer."
+      ],
+      [
+       "Mamá dice que Luis venga.",
+       "Mor siger, at Luis skal komme."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jeg vil have, at du skriver et brev.",
+       "Quiero que escribas una carta."
+      ],
+      [
+       "Jeg vil ikke have, at du går ud.",
+       "No quiero que salgas."
+      ],
+      [
+       "Jeg håber, at bedstefar er rask.",
+       "Espero que el abuelo esté sano."
+      ],
+      [
+       "Jeg har brug for, at du gør det i dag.",
+       "Necesito que lo hagas hoy."
+      ],
+      [
+       "Jeg råder dig til at gå til lægen. (med *que*)",
+       "Te aconsejo que vayas al médico."
+      ],
+      [
+       "Det er bedre, at børnene bliver hjemme.",
+       "Es mejor que los niños se queden en casa."
+      ],
+      [
+       "María vil have, at vi kommer tidligt.",
+       "María quiere que vengamos temprano."
+      ],
+      [
+       "Jeg vil sige sandheden. (med *querer*)",
+       "Quiero decir la verdad."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter lektion 21"
+}

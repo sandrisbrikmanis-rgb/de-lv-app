@@ -1,0 +1,369 @@
+{
+ "id": "pageBecome",
+ "title": "Blive",
+ "subtitle": "ponerse, quedarse, hacerse, volverse, convertirse en",
+ "intro": "På dansk er ét ord ofte nok: »blive«. På spansk vælger man ordet efter, hvad der forandrer sig, og hvordan.",
+ "sections": [
+  {
+   "title": "Fem verber",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ponerse*",
+       "blive for en tid",
+       "humør, udseende, helbred"
+      ],
+      [
+       "*quedarse*",
+       "blive efter en begivenhed",
+       "alene, tavs, blind"
+      ],
+      [
+       "*hacerse*",
+       "blive lidt efter lidt eller ved egen indsats",
+       "erhverv, rig, gammel"
+      ],
+      [
+       "*volverse*",
+       "blive anderledes",
+       "karakteren ændrer sig, ofte for lang tid"
+      ],
+      [
+       "*convertirse en*",
+       "blive til noget andet, forvandle sig til",
+       "en stor forandring"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña se puso nerviosa.",
+       "Pigen blev nervøs."
+      ],
+      [
+       "Mi primo se hizo jardinero.",
+       "Min fætter blev gartner."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Grænserne er ikke skarpe: Nogle gange kan man bruge to af ordene. Begynd med eksemplerne, og lær dem som faste udtryk."
+    },
+    {
+     "t": "text",
+     "s": "Man bruger dem ofte i fortid:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me puse*, *se puso*",
+       "jeg blev, han blev",
+       "ponerse"
+      ],
+      [
+       "*me quedé*, *se quedó*",
+       "jeg blev, han blev",
+       "quedarse"
+      ],
+      [
+       "*me hice*, *se hizo*",
+       "jeg blev, han blev",
+       "hacerse"
+      ],
+      [
+       "*me volví*, *se volvió*",
+       "jeg blev, han blev",
+       "volverse"
+      ],
+      [
+       "*me convertí*, *se convirtió*",
+       "jeg blev til, han blev til",
+       "convertirse"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "nervioso, nerviosa",
+       "nervøs"
+      ],
+      [
+       "triste",
+       "trist, ked af det"
+      ],
+      [
+       "solo, sola",
+       "alene"
+      ],
+      [
+       "callado, callada",
+       "tavs, stille"
+      ],
+      [
+       "ciego, ciega",
+       "blind"
+      ],
+      [
+       "rico, rica",
+       "rig"
+      ],
+      [
+       "famoso, famosa",
+       "berømt"
+      ],
+      [
+       "loco, loca",
+       "skør, gal"
+      ],
+      [
+       "tranquilo, tranquila",
+       "rolig"
+      ],
+      [
+       "vacío, vacía",
+       "tom"
+      ],
+      [
+       "el accidente",
+       "ulykke"
+      ],
+      [
+       "el hielo",
+       "is (frossent vand)"
+      ],
+      [
+       "el hotel",
+       "hotel"
+      ],
+      [
+       "el pintor",
+       "maler (kunstner)"
+      ],
+      [
+       "el otoño",
+       "efterår"
+      ],
+      [
+       "con los años",
+       "med årene"
+      ],
+      [
+       "ayer",
+       "i går"
+      ],
+      [
+       "siempre",
+       "altid"
+      ],
+      [
+       "tarde",
+       "sent"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ponerse* — for en tid",
+   "b": [
+    {
+     "t": "text",
+     "s": "Efter *ponerse* sætter man et tillægsord. Det retter sig efter personen: *se puso nervioso*, *se puso nerviosa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Elena se puso muy nerviosa.",
+       "Elena blev meget nervøs."
+      ],
+      [
+       "Luis se ha puesto rojo.",
+       "Luis er blevet rød i hovedet. (ordret: blevet rød)"
+      ],
+      [
+       "El niño se puso enfermo.",
+       "Barnet blev sygt."
+      ],
+      [
+       "En otoño siempre me pongo triste.",
+       "Om efteråret bliver jeg altid trist."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*quedarse* — efter en begivenhed",
+   "b": [
+    {
+     "t": "text",
+     "s": "Der er sket noget, og personen eller tingen er derefter i den tilstand. Det danske »blive« har også begge betydninger: »blive hjemme« og »blive blind«."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El abuelo se quedó solo.",
+       "Bedstefar blev alene tilbage."
+      ],
+      [
+       "La niña se quedó callada.",
+       "Pigen blev tavs."
+      ],
+      [
+       "La casa se ha quedado vacía.",
+       "Huset er blevet tomt."
+      ],
+      [
+       "Después del accidente, Mario se quedó ciego.",
+       "Efter ulykken blev Mario blind."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hacerse* — lidt efter lidt eller ved egen indsats",
+   "b": [
+    {
+     "t": "text",
+     "s": "Der kan stå et navneord eller et tillægsord. Foran et erhverv bruger man som regel ikke kendeord, ligesom på dansk."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano se hizo médico.",
+       "Min bror blev læge."
+      ],
+      [
+       "El jardinero se hizo rico.",
+       "Gartneren blev rig."
+      ],
+      [
+       "Ana y Luis se hicieron amigos.",
+       "Ana og Luis blev venner."
+      ],
+      [
+       "Se hace tarde.",
+       "Det er ved at blive sent."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*volverse* og *convertirse en*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*volverse* bruger man ofte om karakteren: En person bliver anderledes end før."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mario se ha vuelto muy perezoso.",
+       "Mario er blevet meget doven."
+      ],
+      [
+       "El molinero se volvió loco.",
+       "Mølleren blev skør."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Efter *convertirse* skal der stå *en* og et navneord. Her bliver nogen eller noget til noget andet."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El agua se convirtió en hielo.",
+       "Vandet blev til is."
+      ],
+      [
+       "La casa vieja se ha convertido en un hotel.",
+       "Det gamle hus er blevet til et hotel."
+      ],
+      [
+       "Goya se convirtió en un pintor famoso.",
+       "Goya blev en berømt maler."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vær opmærksom",
+   "b": [
+    {
+     "t": "text",
+     "s": "»Jeg vil være læge« siger man enklest sådan: *Quiero ser médico.*"
+    },
+    {
+     "t": "text",
+     "s": "Nogle gange har spansk ét verbum, hvor vi på dansk siger »blive« og et tillægsord: *cansarse* — blive træt, *enfadarse* — blive vred."
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "María blev meget trist.",
+       "María se puso muy triste."
+      ],
+      [
+       "I går blev Luis syg.",
+       "Ayer Luis se puso enfermo."
+      ],
+      [
+       "Bedstemor blev alene tilbage.",
+       "La abuela se quedó sola."
+      ],
+      [
+       "Min fætter blev snedker.",
+       "Mi primo se hizo carpintero."
+      ],
+      [
+       "De blev rige.",
+       "Se hicieron ricos."
+      ],
+      [
+       "Med årene blev tanten roligere. (karakteren ændrede sig)",
+       "Con los años, la tía se volvió más tranquila."
+      ],
+      [
+       "Laden er blevet til en skole.",
+       "El granero se ha convertido en una escuela."
+      ],
+      [
+       "Jeg vil være lærer. (den enkleste måde)",
+       "Quiero ser profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter siden »Fortid«"
+}

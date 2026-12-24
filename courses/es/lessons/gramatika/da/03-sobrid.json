@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Hvad der sker lige nu",
+ "subtitle": "estoy cantando",
+ "intro": "På dansk kan »jeg synger« betyde både »lige nu« og »i almindelighed«. På spansk er der en særlig form for det, der sker i dette øjeblik.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — jeg synger lige nu",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + formen på *-ndo* viser, at handlingen er i gang: Den er begyndt og endnu ikke slut."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "Hvad laver du (lige nu)?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Jeg er ved at skrive et brev."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "Børnene er i gang med at lege i haven."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "nu"
+      ],
+      [
+       "ahora mismo",
+       "lige nu"
+      ],
+      [
+       "todavía",
+       "endnu, stadig"
+      ],
+      [
+       "el bebé",
+       "baby"
+      ],
+      [
+       "las gafas",
+       "briller"
+      ],
+      [
+       "la cena",
+       "aftensmad"
+      ],
+      [
+       "dormir",
+       "sove"
+      ],
+      [
+       "llorar",
+       "græde"
+      ],
+      [
+       "llover",
+       "regne (om vejret)"
+      ],
+      [
+       "cocinar",
+       "lave mad"
+      ],
+      [
+       "buscar",
+       "lede efter"
+      ],
+      [
+       "esperar",
+       "vente på"
+      ],
+      [
+       "mis",
+       "mine"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvordan danner man formen?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tag *estar* i nutid, og tilføj det andet ord: *-ar* → *-ando*, *-er* og *-ir* → *-iendo*. Det andet ord ændrer sig hverken efter person eller køn."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I nogle verber skifter vokalen: e → i, o → u. Hvis *-iendo* ville komme lige efter en vokal, skriver man *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "sover"
+      ],
+      [
+       "decir → *diciendo*",
+       "siger"
+      ],
+      [
+       "venir → *viniendo*",
+       "kommer"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "følger"
+      ],
+      [
+       "leer → *leyendo*",
+       "læser"
+      ],
+      [
+       "oír → *oyendo*",
+       "hører"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "Babyen sover."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Hvad er du ved at læse?"
+      ],
+      [
+       "Está lloviendo.",
+       "Det regner."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ana arbejder ikke nu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* står foran *estar*. Ordene *me, te, lo, se* sætter man foran *estar* eller sidst på *-ndo*-formen; så skriver man accenttegn: *Lo estoy buscando* eller *Estoy buscándolo* — jeg leder efter det."
+    }
+   ]
+  },
+  {
+   "title": "*canta* eller *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Luis arbejder på en skole. (i almindelighed, det er hans job)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Luis arbejder. (lige nu)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "Elena synger meget godt. (i almindelighed)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Elena synger i køkkenet. (lige nu)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Man kan også bruge almindelig nutid om dette øjeblik: *¿Qué haces?* — Hvad laver du? Formen på *-ndo* understreger, at det er lige nu."
+    }
+   ]
+  },
+  {
+   "title": "Stadig gøre noget: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*seguir* kender du som »følge«. Sammen med *-ndo* betyder det »fortsætte, stadig gøre noget«. *continuar* bruger man på samme måde."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "Barnet græder stadig."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Jeg bor stadig i Riga."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "Babyen sover stadig."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vær opmærksom",
+   "b": [
+    {
+     "t": "text",
+     "s": "»Sidde« og »stå« udtrykker man ikke med *-ndo* på spansk: *está sentado* — han sidder, *está de pie* — han står. Det danske »jeg sidder og læser« er bare *estoy leyendo*."
+    },
+    {
+     "t": "text",
+     "s": "Med *ser, estar, tener, querer* og *poder* bruger man som regel almindelig nutid om det, der gælder lige nu: *Ahora tengo tiempo.* — Nu har jeg tid. Det samme gælder *ir* og *venir*: *¿Adónde vas?* — Hvor går du hen?"
+    },
+    {
+     "t": "text",
+     "s": "Man bruger ikke denne form om planer for fremtiden, selvom man gør det på engelsk. »I morgen arbejder jeg« hedder *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Bedstefar sover lige nu.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Vi er ved at lave aftensmad.",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "Hvem taler du med? (lige nu)",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "María er ved at læse en bog.",
+       "María está leyendo un libro."
+      ],
+      [
+       "Jeg leder efter mine briller. (lige nu)",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Det regner stadig. (med *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "De sidder i haven.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Jeg venter på dig. (lige nu)",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter lektion 19"
+}

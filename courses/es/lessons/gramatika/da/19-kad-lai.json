@@ -1,0 +1,343 @@
+{
+ "id": "pageWhenSoThat",
+ "title": "Når, for at, før",
+ "subtitle": "cuando, para que, antes de que",
+ "intro": "Man bruger også konjunktiv efter »når«, hvis det drejer sig om fremtiden, og efter »for at« og »før«, hvis det er en anden, der udfører den anden handling.",
+ "sections": [
+  {
+   "title": "Kort oversigt",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cuando*",
+       "når",
+       "konjunktiv, når det først skal ske"
+      ],
+      [
+       "*para que*",
+       "for at, så",
+       "konjunktiv"
+      ],
+      [
+       "*antes de que*",
+       "før",
+       "konjunktiv"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando llegues a casa, llámame.",
+       "Ring til mig, når du kommer hjem."
+      ],
+      [
+       "Hablo despacio para que me entiendas.",
+       "Jeg taler langsomt, for at du kan forstå mig."
+      ],
+      [
+       "Vamos a casa antes de que llueva.",
+       "Lad os gå hjem, før det begynder at regne."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cuando",
+       "når, da"
+      ],
+      [
+       "para que",
+       "for at, så"
+      ],
+      [
+       "antes de",
+       "før"
+      ],
+      [
+       "hasta que",
+       "indtil"
+      ],
+      [
+       "en cuanto",
+       "så snart"
+      ],
+      [
+       "el tiempo",
+       "tid"
+      ],
+      [
+       "llámame",
+       "ring til mig"
+      ],
+      [
+       "entender",
+       "forstå"
+      ],
+      [
+       "llover",
+       "regne (om vejret)"
+      ],
+      [
+       "lavarse",
+       "vaske sig"
+      ],
+      [
+       "esperar",
+       "vente på"
+      ],
+      [
+       "encender la lámpara",
+       "tænde lampen"
+      ],
+      [
+       "mañana",
+       "i morgen"
+      ],
+      [
+       "empezar",
+       "begynde"
+      ],
+      [
+       "terminar",
+       "slutte, blive færdig"
+      ],
+      [
+       "vámonos",
+       "lad os gå, vi går"
+      ],
+      [
+       "escríbeme",
+       "skriv til mig"
+      ],
+      [
+       "la música",
+       "musik"
+      ],
+      [
+       "ir a dormir",
+       "gå i seng"
+      ],
+      [
+       "oír → oiga",
+       "høre"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Former, man har brug for her",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*llegar*",
+      "*volver*",
+      "*poder*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "tú",
+       "llegues",
+       "vuelvas",
+       "puedas"
+      ],
+      [
+       "él / ella",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "nosotros",
+       "lleguemos",
+       "volvamos",
+       "podamos"
+      ],
+      [
+       "vosotros",
+       "lleguéis",
+       "volváis",
+       "podáis"
+      ],
+      [
+       "ellos / ellas",
+       "lleguen",
+       "vuelvan",
+       "puedan"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "De andre former finder du på siden »Jeg vil have, at du …«."
+    }
+   ]
+  },
+  {
+   "title": "*cuando* — når",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når noget sker som regel eller hver gang, bruger man almindelig nutid efter *cuando*. Når det først skal ske, bruger man konjunktiv. På dansk siger man »når« + nutid i begge tilfælde, så her skal du være opmærksom."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando tengo tiempo, leo.",
+       "Når jeg har tid, læser jeg."
+      ],
+      [
+       "Cuando tenga tiempo, te ayudo.",
+       "Når jeg får tid, hjælper jeg dig."
+      ],
+      [
+       "Cuando vuelva Pablo, comemos.",
+       "Når Pablo kommer tilbage, spiser vi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "På samme måde bruger man *en cuanto* (så snart) og *hasta que* (indtil)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En cuanto llegue Ana, empezamos.",
+       "Så snart Ana kommer, begynder vi."
+      ],
+      [
+       "Espera aquí hasta que vuelva.",
+       "Vent her, indtil jeg kommer tilbage."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I spørgsmål har *¿cuándo?* accenttegn og betyder »hvornår«, og efter det bruger man ikke denne form: *¿Cuándo vienes?* — Hvornår kommer du?"
+    }
+   ]
+  },
+  {
+   "title": "*para que* — for at",
+   "b": [
+    {
+     "t": "text",
+     "s": "Én person gør noget, for at en anden kan gøre noget. Når den samme person gør begge dele, er *para* + infinitiv nok."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Enciendo la lámpara para que puedas leer.",
+       "Jeg tænder lampen, for at du kan læse."
+      ],
+      [
+       "Enciendo la lámpara para leer.",
+       "Jeg tænder lampen for at læse."
+      ],
+      [
+       "Abro la puerta para que salga el gato.",
+       "Jeg åbner døren, for at katten kan komme ud."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*antes de que* — før",
+   "b": [
+    {
+     "t": "text",
+     "s": "Også her: En anden gør noget — *antes de que* + konjunktiv, den samme person — *antes de* + infinitiv."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cierra la ventana antes de que entre el gato.",
+       "Luk vinduet, før katten kommer ind."
+      ],
+      [
+       "Limpiamos la cocina antes de que vuelva mamá.",
+       "Vi gør køkkenet rent, før mor kommer tilbage."
+      ],
+      [
+       "Me lavo las manos antes de comer.",
+       "Jeg vasker hænder, før jeg spiser."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vær opmærksom",
+   "b": [
+    {
+     "t": "text",
+     "s": "*cuando* og *si* er forskellige: Efter *si* (hvis) bliver man ved almindelig nutid. *Si tengo tiempo, te ayudo.* — Hvis jeg har tid, hjælper jeg dig. *Cuando tenga tiempo, te ayudo.* — Når jeg får tid, hjælper jeg dig."
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Skriv til mig, når du er hjemme. (begynd med *cuando*)",
+       "Cuando estés en casa, escríbeme."
+      ],
+      [
+       "Når jeg er hjemme, lytter jeg til musik. (hver gang)",
+       "Cuando estoy en casa, escucho música."
+      ],
+      [
+       "Jeg giver dig denne bog, for at du skal studere.",
+       "Te doy este libro para que estudies."
+      ],
+      [
+       "Lad os gå, før læreren kommer.",
+       "Vámonos antes de que llegue el profesor."
+      ],
+      [
+       "Så snart jeg er færdig, ringer jeg til dig.",
+       "En cuanto termine, te llamo."
+      ],
+      [
+       "Bedstemor taler højt, for at bedstefar kan høre hende. (uden *poder*)",
+       "La abuela habla en voz alta para que el abuelo la oiga."
+      ],
+      [
+       "Jeg lukker døren, før jeg går i seng.",
+       "Cierro la puerta antes de ir a dormir."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter siden »Jeg vil have, at du …«"
+}

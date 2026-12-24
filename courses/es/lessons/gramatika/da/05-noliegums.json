@@ -1,0 +1,348 @@
+{
+ "id": "pageNegation",
+ "title": "Ingen, intet, aldrig, heller ikke",
+ "subtitle": "nadie, nada, nunca, tampoco",
+ "intro": "På spansk kan der være to nægtelser i samme sætning. På dansk er én nok: »der kommer ingen«. Her lærer du, hvornår man skal bruge ordet *no*.",
+ "sections": [
+  {
+   "title": "De vigtigste ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nadie*",
+       "ingen",
+       "om personer"
+      ],
+      [
+       "*nada*",
+       "intet, ingenting, ikke noget",
+       "om ting"
+      ],
+      [
+       "*nunca*",
+       "aldrig"
+      ],
+      [
+       "*ninguno, ninguna*",
+       "ingen, intet",
+       "ud af en bestemt gruppe"
+      ],
+      [
+       "*tampoco*",
+       "heller ikke"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No hay nadie en casa.",
+       "Der er ingen hjemme."
+      ],
+      [
+       "No quiero nada.",
+       "Jeg vil ikke have noget."
+      ],
+      [
+       "Luis no canta nunca.",
+       "Luis synger aldrig."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguien",
+       "nogen"
+      ],
+      [
+       "algo",
+       "noget"
+      ],
+      [
+       "también",
+       "også"
+      ],
+      [
+       "todavía",
+       "endnu, stadig"
+      ],
+      [
+       "ya no",
+       "ikke længere"
+      ],
+      [
+       "todavía no",
+       "ikke endnu"
+      ],
+      [
+       "la carne",
+       "kød"
+      ],
+      [
+       "el tiempo",
+       "tid"
+      ],
+      [
+       "la verdad",
+       "sandhed"
+      ],
+      [
+       "saber (yo sé)",
+       "vide (jeg ved)"
+      ],
+      [
+       "conocer (yo conozco)",
+       "kende (jeg kender)"
+      ],
+      [
+       "mis",
+       "mine"
+      ],
+      [
+       "fumar",
+       "ryge"
+      ],
+      [
+       "dormir",
+       "sove"
+      ],
+      [
+       "el bebé",
+       "baby"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvornår skal man bruge *no*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når *nadie, nada, nunca, ninguno* eller *tampoco* står efter verbet, skal der *no* foran verbet. Når de står foran verbet, bruger man ikke *no*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*No viene nadie.*",
+       "Der kommer ingen.",
+       "*no* + verbum + *nadie*"
+      ],
+      [
+       "*Nadie viene.*",
+       "Ingen kommer.",
+       "*nadie* + verbum, uden *no*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Nunca como carne.",
+       "Jeg spiser aldrig kød."
+      ],
+      [
+       "No como carne nunca.",
+       "Jeg spiser aldrig kød."
+      ],
+      [
+       "Nadie sabe la verdad.",
+       "Ingen kender sandheden."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når *nada* er genstandsled, står det som regel efter verbet: *No veo nada.* — Jeg ser ikke noget."
+    },
+    {
+     "t": "text",
+     "s": "Der kan også være flere af disse ord i samme sætning: *Nunca dice nada.* — Han siger aldrig noget."
+    }
+   ]
+  },
+  {
+   "title": "*nadie, nada, ninguno*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når »ingen« er genstandsled eller hensynsled, sætter man *a* foran *nadie*, ligesom foran andre personer."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No conozco a nadie aquí.",
+       "Jeg kender ingen her."
+      ],
+      [
+       "No le digo nada a nadie.",
+       "Jeg siger ikke noget til nogen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*ninguno, ninguna* bruger man, når det drejer sig om en bestemt gruppe: ingen af dem. Foran et navneord i hankøn hedder det *ningún* (lektion 11)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ninguno de mis amigos fuma.",
+       "Ingen af mine venner ryger."
+      ],
+      [
+       "No conozco a ninguna de estas mujeres.",
+       "Jeg kender ingen af disse kvinder."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* kan også betyde »slet ikke«: *No me gusta nada.* — Jeg kan slet ikke lide det."
+    }
+   ]
+  },
+  {
+   "title": "*también* og *tampoco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*también* — også, *tampoco* — heller ikke. *también no* siger man ikke i den betydning."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo tiempo. — Yo tampoco.",
+       "Jeg har ikke tid. — Det har jeg heller ikke."
+      ],
+      [
+       "Pablo no viene y Ana tampoco.",
+       "Pablo kommer ikke, og det gør Ana heller ikke."
+      ],
+      [
+       "Yo tampoco lo sé.",
+       "Jeg ved det heller ikke."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "En sætning med *me gusta* svarer man på med *a mí también* eller *a mí tampoco*, ikke med *yo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me gusta esta sopa. — A mí tampoco.",
+       "Jeg kan ikke lide denne suppe. — Det kan jeg heller ikke."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*todavía no* og *ya no*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*todavía no*",
+       "ikke endnu",
+       "det er ikke begyndt eller sket endnu"
+      ],
+      [
+       "*ya no*",
+       "ikke længere",
+       "sådan var det før, men ikke nu"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé todavía no habla.",
+       "Babyen taler ikke endnu."
+      ],
+      [
+       "El abuelo ya no trabaja.",
+       "Bedstefar arbejder ikke længere."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vær opmærksom",
+   "b": [
+    {
+     "t": "text",
+     "s": "*Nadie no viene* er en fejl, når man mener »ingen kommer«. Det hedder *Nadie viene* eller *No viene nadie*. Den sidste sætning har to nægtelser, selvom den danske kun har én."
+    },
+    {
+     "t": "text",
+     "s": "I en nægtende sætning skifter »nogen« og »noget« form på spansk: *alguien* → *nadie*, *algo* → *nada*. *¿Ves algo? — No, no veo nada.* — Ser du noget? — Nej, jeg ser ikke noget."
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Der er ingen i gården.",
+       "No hay nadie en el patio."
+      ],
+      [
+       "Hun ryger aldrig. (begynd med *nunca*)",
+       "Nunca fuma."
+      ],
+      [
+       "Jeg laver ikke noget i dag.",
+       "Hoy no hago nada."
+      ],
+      [
+       "Ingen arbejder. (begynd med *nadie*)",
+       "Nadie trabaja."
+      ],
+      [
+       "Jeg hjælper ingen.",
+       "No ayudo a nadie."
+      ],
+      [
+       "María vil ikke synge. Det vil jeg heller ikke.",
+       "María no quiere cantar. Yo tampoco."
+      ],
+      [
+       "Børnene sover ikke endnu.",
+       "Los niños todavía no duermen."
+      ],
+      [
+       "Vi bor ikke her længere.",
+       "Ya no vivimos aquí."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter lektion 20"
+}

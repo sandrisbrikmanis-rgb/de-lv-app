@@ -1,0 +1,438 @@
+{
+ "id": "pageFuture",
+ "title": "Fremtid",
+ "subtitle": "voy a cantar, cantaré",
+ "intro": "På spansk bruger man oftest to former om fremtiden. Lær den første først: Den er lettere, og man bruger den meget i daglig tale.",
+ "sections": [
+  {
+   "title": "De to former i fremtid",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*voy a cantar*",
+       "jeg skal synge, jeg har tænkt mig at synge",
+       "planer og det, der snart sker; den mest almindelige form i daglig tale"
+      ],
+      [
+       "*cantaré*",
+       "jeg skal nok synge, jeg kommer til at synge",
+       "løfter, forudsigelser, gæt; ofte også på skrift og i nyhederne"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy a trabajar.",
+       "I morgen skal jeg arbejde."
+      ],
+      [
+       "Te ayudaré.",
+       "Jeg skal nok hjælpe dig."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "På dansk oversætter man ofte begge former ens: med »skal«, »vil« eller bare nutid. Tit kan man bruge både den ene og den anden."
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "mañana",
+       "i morgen"
+      ],
+      [
+       "esta tarde",
+       "i eftermiddag"
+      ],
+      [
+       "esta noche",
+       "i aften, i nat"
+      ],
+      [
+       "el lunes",
+       "i mandags; på mandag"
+      ],
+      [
+       "la semana que viene",
+       "i næste uge"
+      ],
+      [
+       "el año que viene",
+       "næste år"
+      ],
+      [
+       "pronto",
+       "snart"
+      ],
+      [
+       "el tiempo",
+       "tid; vejr"
+      ],
+      [
+       "buen tiempo",
+       "godt vejr"
+      ],
+      [
+       "la fiesta",
+       "fest"
+      ],
+      [
+       "la gente",
+       "folk, mennesker"
+      ],
+      [
+       "el médico",
+       "læge"
+      ],
+      [
+       "la verdad",
+       "sandhed"
+      ],
+      [
+       "cenar",
+       "spise aftensmad"
+      ],
+      [
+       "llamar",
+       "ringe til, kalde på"
+      ],
+      [
+       "volver",
+       "vende tilbage, komme tilbage"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*voy a* + infinitiv",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tag nutidsformen af *ir*, og tilføj *a* og verbets infinitiv. Kun formen af *ir* skifter, resten er uændret."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ir*",
+      "*a* + infinitiv"
+     ],
+     "rows": [
+      [
+       "yo",
+       "voy",
+       "a cantar"
+      ],
+      [
+       "tú",
+       "vas",
+       "a cantar"
+      ],
+      [
+       "él / ella",
+       "va",
+       "a cantar"
+      ],
+      [
+       "nosotros",
+       "vamos",
+       "a cantar"
+      ],
+      [
+       "vosotros",
+       "vais",
+       "a cantar"
+      ],
+      [
+       "ellos / ellas",
+       "van",
+       "a cantar"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Esta tarde voy a comprar pan.",
+       "I eftermiddag skal jeg købe brød."
+      ],
+      [
+       "¿Qué vas a hacer mañana?",
+       "Hvad skal du lave i morgen?"
+      ],
+      [
+       "Los niños van a jugar en el patio.",
+       "Børnene skal lege i gården."
+      ],
+      [
+       "María no va a venir hoy.",
+       "María kommer ikke i dag."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* står foran *voy, vas, va* … Ordene *me, te, lo* sætter man enten lige foran *voy, vas, va* … eller sammen med infinitiven: *Lo voy a comprar* eller *Voy a comprarlo* — jeg køber det. Med nægtelse: *No lo voy a comprar.* — Jeg køber det ikke."
+    },
+    {
+     "t": "text",
+     "s": "Med *vamos a* kan man også komme med en opfordring: *¡Vamos a comer!* — Lad os spise!"
+    }
+   ]
+  },
+  {
+   "title": "*cantaré* — én form uden *ir*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Endelsen sætter man på hele infinitiven uden at fjerne noget. Endelserne er de samme for verber på *-ar*, *-er* og *-ir*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantaré",
+       "comeré",
+       "viviré"
+      ],
+      [
+       "tú",
+       "cantarás",
+       "comerás",
+       "vivirás"
+      ],
+      [
+       "él / ella",
+       "cantará",
+       "comerá",
+       "vivirá"
+      ],
+      [
+       "nosotros",
+       "cantaremos",
+       "comeremos",
+       "viviremos"
+      ],
+      [
+       "vosotros",
+       "cantaréis",
+       "comeréis",
+       "viviréis"
+      ],
+      [
+       "ellos / ellas",
+       "cantarán",
+       "comerán",
+       "vivirán"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Trykket ligger på endelsen. Alle former har accenttegn undtagen *nosotros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El abuelo volverá pronto.",
+       "Bedstefar kommer snart tilbage."
+      ],
+      [
+       "El año que viene viviremos en Madrid.",
+       "Næste år skal vi bo i Madrid."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I nogle meget brugte verber ændrer delen før endelsen sig, men endelserne er de samme: *haré, harás, hará* …"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer → *haré*",
+       "jeg kommer til at gøre"
+      ],
+      [
+       "decir → *diré*",
+       "jeg kommer til at sige"
+      ],
+      [
+       "tener → *tendré*",
+       "jeg får, jeg kommer til at have"
+      ],
+      [
+       "venir → *vendré*",
+       "jeg skal nok komme"
+      ],
+      [
+       "salir → *saldré*",
+       "jeg kommer til at gå ud"
+      ],
+      [
+       "poner → *pondré*",
+       "jeg kommer til at stille"
+      ],
+      [
+       "poder → *podré*",
+       "jeg kommer til at kunne"
+      ],
+      [
+       "querer → *querré*",
+       "jeg kommer til at ville"
+      ],
+      [
+       "hay → *habrá*",
+       "der vil være"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana hará buen tiempo.",
+       "I morgen bliver det godt vejr."
+      ],
+      [
+       "¿Cuándo vendrás?",
+       "Hvornår kommer du?"
+      ],
+      [
+       "Mañana no podré ayudarte.",
+       "I morgen kan jeg ikke hjælpe dig."
+      ],
+      [
+       "En la fiesta habrá mucha gente.",
+       "Der vil være mange mennesker til festen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvilken form skal man vælge?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Hvis du ikke ved, hvilken du skal tage, passer *voy a* + infinitiv som regel i daglig tale. Til et løfte eller en forudsigelse er *cantaré* også god."
+    },
+    {
+     "t": "text",
+     "s": "Når alt allerede er aftalt, er nutid og et tidsudtryk ofte nok, ligesom på dansk:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes voy al médico.",
+       "På mandag går jeg til lægen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med den anden form kan man også gætte på, hvordan noget er nu. På dansk siger vi så »nok« eller »sikkert«:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Dónde está Pablo? — Estará en la cocina.",
+       "Hvor er Pablo? — Han er nok i køkkenet."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vær opmærksom",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Voy a la cocina.*",
+       "Jeg går ud i køkkenet.",
+       "efter *a* kommer et sted: Man er på vej derhen"
+      ],
+      [
+       "*Voy a comer.*",
+       "Jeg skal spise.",
+       "efter *a* kommer en infinitiv: Det er som regel fremtid"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Glem ikke *a*: Det hedder *voy a cantar*, ikke *voy cantar*."
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "I aften skal jeg læse en bog. (med *ir a*)",
+       "Esta noche voy a leer un libro."
+      ],
+      [
+       "Hvad skal I lave i morgen? (til venner; med *ir a*)",
+       "¿Qué vais a hacer mañana?"
+      ],
+      [
+       "Vi skal ikke spise aftensmad hjemme. (med *ir a*)",
+       "No vamos a cenar en casa."
+      ],
+      [
+       "Ana skal skrive et brev. (med *ir a*)",
+       "Ana va a escribir una carta."
+      ],
+      [
+       "Jeg ringer til dig på mandag. (én form uden *ir*)",
+       "Te llamaré el lunes."
+      ],
+      [
+       "Jeg vil sige sandheden. (fremtid uden *ir*)",
+       "Diré la verdad."
+      ],
+      [
+       "I næste uge får jeg meget tid. (fremtid uden *ir*)",
+       "La semana que viene tendré mucho tiempo."
+      ],
+      [
+       "Børnene kommer snart. (fremtid uden *ir*)",
+       "Los niños vendrán pronto."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter lektion 20"
+}
