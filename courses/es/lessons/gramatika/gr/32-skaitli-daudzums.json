@@ -1,0 +1,534 @@
+{
+ "id": "pageNumbers",
+ "title": "Αριθμοί και ποσότητα",
+ "subtitle": "treinta y uno, doscientas, la mitad",
+ "intro": "Τους αριθμούς από το 1 ως το 10 τους ξέρεις ήδη. Εδώ θα βρεις μεγαλύτερους αριθμούς, αριθμητικές πράξεις, κλάσματα και πώς λέμε «ένα λίτρο γάλα» και «πάνω από εκατό».",
+ "sections": [
+  {
+   "title": "Με μια ματιά",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo treinta y dos libros.",
+       "Έχω τριάντα δύο βιβλία."
+      ],
+      [
+       "Dos más dos son cuatro.",
+       "Δύο συν δύο κάνουν τέσσερα."
+      ],
+      [
+       "Compro un litro de leche.",
+       "Αγοράζω ένα λίτρο γάλα."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Λεξιλόγιο",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "costar (cuesta, cuestan)",
+       "κοστίζω"
+      ],
+      [
+       "el euro",
+       "το ευρώ"
+      ],
+      [
+       "la página",
+       "η σελίδα"
+      ],
+      [
+       "la persona",
+       "ο άνθρωπος, το άτομο"
+      ],
+      [
+       "el pueblo",
+       "το χωριό"
+      ],
+      [
+       "el litro",
+       "το λίτρο"
+      ],
+      [
+       "el kilo",
+       "το κιλό"
+      ],
+      [
+       "la harina",
+       "το αλεύρι"
+      ],
+      [
+       "la patata",
+       "η πατάτα"
+      ],
+      [
+       "entender (entiendo)",
+       "καταλαβαίνω"
+      ],
+      [
+       "dormir (duermo)",
+       "κοιμάμαι"
+      ],
+      [
+       "comprar",
+       "αγοράζω"
+      ],
+      [
+       "necesitar",
+       "χρειάζομαι"
+      ],
+      [
+       "beber",
+       "πίνω"
+      ],
+      [
+       "estudiar",
+       "μελετώ, διαβάζω"
+      ],
+      [
+       "caro, cara",
+       "ακριβός, ακριβή"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Από το 11 ως το 100",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "once",
+       "11"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "trece",
+       "13"
+      ],
+      [
+       "catorce",
+       "14"
+      ],
+      [
+       "quince",
+       "15"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "diecisiete",
+       "17"
+      ],
+      [
+       "dieciocho",
+       "18"
+      ],
+      [
+       "diecinueve",
+       "19"
+      ],
+      [
+       "veinte",
+       "20"
+      ],
+      [
+       "veintiuno",
+       "21"
+      ],
+      [
+       "veintidós",
+       "22"
+      ],
+      [
+       "treinta",
+       "30"
+      ],
+      [
+       "treinta y uno",
+       "31"
+      ],
+      [
+       "treinta y dos",
+       "32"
+      ],
+      [
+       "cuarenta",
+       "40"
+      ],
+      [
+       "cincuenta",
+       "50"
+      ],
+      [
+       "sesenta",
+       "60"
+      ],
+      [
+       "setenta",
+       "70"
+      ],
+      [
+       "ochenta",
+       "80"
+      ],
+      [
+       "noventa",
+       "90"
+      ],
+      [
+       "cien",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ως το 29 ο αριθμός γράφεται σε μία λέξη: *veinticuatro* (24). Από το 31 ως το 99 ανάμεσα στις δεκάδες και στις μονάδες βάζουμε *y*: *cuarenta y cinco* (45). Τόνο έχουν τα *dieciséis, veintidós, veintitrés, veintiséis* και ο τύπος *veintiún*."
+    },
+    {
+     "t": "text",
+     "s": "Αν ο αριθμός τελειώνει σε «ένα», πριν από ουσιαστικό αρσενικού γένους λέμε *veintiún*, *treinta y un*, και πριν από ουσιαστικό θηλυκού γένους *veintiuna*, *treinta y una*. Το ουσιαστικό είναι στον πληθυντικό."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi padre tiene cuarenta y un años.",
+       "Ο πατέρας μου είναι σαράντα ενός χρονών."
+      ],
+      [
+       "En la escuela hay veintiuna mesas.",
+       "Στο σχολείο υπάρχουν είκοσι ένα τραπέζια."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cien*, *ciento*, *doscientos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Το εκατό ακριβώς είναι *cien*· έτσι λέμε και πριν από το *mil*: *cien mil*. Από το 101 ως το 199 λέμε *ciento* (όπως στα ελληνικά «εκατόν»), και μετά από αυτό δεν βάζουμε *y*: *ciento uno* (101), *ciento veinte* (120)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doscientos, doscientas",
+       "200"
+      ],
+      [
+       "trescientos, trescientas",
+       "300"
+      ],
+      [
+       "cuatrocientos, cuatrocientas",
+       "400"
+      ],
+      [
+       "quinientos, quinientas",
+       "500",
+       "ιδιαίτερος τύπος"
+      ],
+      [
+       "seiscientos, seiscientas",
+       "600"
+      ],
+      [
+       "setecientos, setecientas",
+       "700",
+       "*sete-*, όχι *siete-*"
+      ],
+      [
+       "ochocientos, ochocientas",
+       "800"
+      ],
+      [
+       "novecientos, novecientas",
+       "900",
+       "*nove-*, όχι *nueve-*"
+      ],
+      [
+       "mil",
+       "1000"
+      ],
+      [
+       "dos mil",
+       "2000"
+      ],
+      [
+       "un millón",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Οι εκατοντάδες από το 200 ως το 900 συμφωνούν με το ουσιαστικό, όπως στα ελληνικά «διακόσιοι, διακόσιες»: *doscientos libros*, *doscientas casas*. Τα *cien* και *mil* δεν αλλάζουν κατά γένος. Το χίλια είναι απλώς *mil*, χωρίς *un*. Αν το ουσιαστικό έρχεται αμέσως μετά το *millón*, βάζουμε πριν από αυτό *de*: *un millón de euros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El coche cuesta cien mil euros.",
+       "Το αυτοκίνητο κοστίζει εκατό χιλιάδες ευρώ."
+      ],
+      [
+       "El libro tiene ciento veinte páginas.",
+       "Το βιβλίο έχει εκατόν είκοσι σελίδες."
+      ],
+      [
+       "En el pueblo hay doscientas casas.",
+       "Στο χωριό υπάρχουν διακόσια σπίτια."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Το έτος το διαβάζουμε σαν απλό αριθμό: το 2026 είναι *dos mil veintiséis*, το 1985 *mil novecientos ochenta y cinco*."
+    }
+   ]
+  },
+  {
+   "title": "Αριθμητικές πράξεις",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*más*",
+       "συν"
+      ],
+      [
+       "*menos*",
+       "μείον, πλην"
+      ],
+      [
+       "*por*",
+       "επί"
+      ],
+      [
+       "*entre*",
+       "διά"
+      ],
+      [
+       "*son*",
+       "κάνουν (αποτέλεσμα)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Diez menos tres son siete.",
+       "Δέκα μείον τρία κάνουν εφτά."
+      ],
+      [
+       "Tres por cinco son quince.",
+       "Τρία επί πέντε κάνουν δεκαπέντε."
+      ],
+      [
+       "Veinte entre cuatro son cinco.",
+       "Είκοσι διά τέσσερα κάνουν πέντε."
+      ],
+      [
+       "¿Cuánto es siete más ocho?",
+       "Πόσο κάνουν εφτά συν οχτώ;"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Αν το αποτέλεσμα είναι ένα, λέμε *es*: *Tres menos dos es uno.*"
+    }
+   ]
+  },
+  {
+   "title": "Μισό, τέταρτο, ένα λίτρο γάλα",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la mitad de*",
+       "το μισό (από κάτι), οι μισοί"
+      ],
+      [
+       "*un tercio de*",
+       "το ένα τρίτο (από κάτι)"
+      ],
+      [
+       "*un cuarto de*",
+       "ένα τέταρτο",
+       "συχνά με μονάδα μέτρησης: *un cuarto de kilo*"
+      ],
+      [
+       "*una cuarta parte de*",
+       "το ένα τέταρτο",
+       "συχνά για μια ομάδα ή για μεγαλύτερη ποσότητα"
+      ],
+      [
+       "*medio, media*",
+       "μισός, μισή, μισό",
+       "χωρίς *un*: *medio litro*, *media hora*"
+      ],
+      [
+       "*… y medio, … y media*",
+       "και μισό, και μισή",
+       "*un kilo y medio* — ενάμισι κιλό, *dos horas y media* — δυόμισι ώρες"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Μετά το λίτρο, το κιλό ή το ποτήρι βάζουμε *de*, και μετά από αυτό συνήθως δεν υπάρχει άρθρο: *un litro de leche*, *un vaso de agua*. Στα ελληνικά εδώ δεν χρειάζεται πρόθεση: «ένα ποτήρι νερό»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La mitad de los alumnos tienen hermanos.",
+       "Οι μισοί μαθητές έχουν αδέλφια."
+      ],
+      [
+       "Una cuarta parte de los alumnos son niñas.",
+       "Το ένα τέταρτο των μαθητών είναι κορίτσια."
+      ],
+      [
+       "Necesito medio kilo de harina.",
+       "Χρειάζομαι μισό κιλό αλεύρι."
+      ],
+      [
+       "El abuelo bebe un vaso de agua.",
+       "Ο παππούς πίνει ένα ποτήρι νερό."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Μετά το *la mitad de los alumnos* και το *una cuarta parte de los alumnos* το ρήμα είναι συχνά στον πληθυντικό, αλλά σωστός είναι και ο ενικός: *La mitad de los alumnos tiene hermanos.*"
+    }
+   ]
+  },
+  {
+   "title": "Πάνω από εκατό· όσο… τόσο…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Πριν από αριθμό το «πάνω από» είναι *más de* και το «λιγότερο από» είναι *menos de*. Όταν συγκρίνουμε ανθρώπους ή πράγματα, μένει το *que* (μάθημα 12): *más alto que yo*. Στα ελληνικά λέμε και στις δύο περιπτώσεις «από». Το «περίπου» είναι *unos* ή *unas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuesta más de cien euros.",
+       "Κοστίζει πάνω από εκατό ευρώ."
+      ],
+      [
+       "Aquí trabajan menos de diez personas.",
+       "Εδώ δουλεύουν λιγότερα από δέκα άτομα."
+      ],
+      [
+       "La profesora tiene unos treinta años.",
+       "Η δασκάλα είναι περίπου τριάντα χρονών."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Το «όσο πιο…, τόσο πιο…» είναι *cuanto más…, más…* ή *cuanto más…, menos…*. Πριν από ουσιαστικό το *cuanto* συμφωνεί με αυτό: *cuantos más libros*, *cuantas más casas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuanto más estudio, más entiendo.",
+       "Όσο περισσότερο μελετάω, τόσο περισσότερο καταλαβαίνω."
+      ],
+      [
+       "Cuanto más trabaja Luis, menos duerme.",
+       "Όσο περισσότερο δουλεύει ο Λουίς, τόσο λιγότερο κοιμάται."
+      ],
+      [
+       "Cuanto más grande es la casa, más cara es.",
+       "Όσο πιο μεγάλο είναι το σπίτι, τόσο πιο ακριβό είναι."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Προσοχή",
+   "b": [
+    {
+     "t": "text",
+     "s": "Μετά το 21, 31, 41 … το ουσιαστικό είναι στον πληθυντικό, όπως και στα ελληνικά. Αλλά το «ένα» γίνεται πιο σύντομο: *veintiún años* — είκοσι ένα χρόνια."
+    },
+    {
+     "t": "text",
+     "s": "Το *cuarto* σημαίνει και «τέταρτος» και «τέταρτο»: *el cuarto día* — η τέταρτη μέρα, *un cuarto de kilo* — ένα τέταρτο του κιλού."
+    }
+   ]
+  },
+  {
+   "title": "Μετάφρασε",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Η μητέρα μου είναι πενήντα χρονών.",
+       "Mi madre tiene cincuenta años."
+      ],
+      [
+       "Το βιβλίο κοστίζει δεκαπέντε ευρώ.",
+       "El libro cuesta quince euros."
+      ],
+      [
+       "Στο σχολείο υπάρχουν πεντακόσια παράθυρα.",
+       "En la escuela hay quinientas ventanas."
+      ],
+      [
+       "Δέκα μείον τέσσερα κάνουν έξι.",
+       "Diez menos cuatro son seis."
+      ],
+      [
+       "Αγοράζω ένα κιλό πατάτες.",
+       "Compro un kilo de patatas."
+      ],
+      [
+       "Τρώω το μισό από αυτό το μήλο. (με *la mitad*)",
+       "Como la mitad de esta manzana."
+      ],
+      [
+       "Έχω πάνω από είκοσι τετράδια.",
+       "Tengo más de veinte cuadernos."
+      ],
+      [
+       "Όσο περισσότερο διαβάζω, τόσο περισσότερο καταλαβαίνω. (με *leer*)",
+       "Cuanto más leo, más entiendo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Προτείνεται μετά το μάθημα 20"
+}
