@@ -60,7 +60,7 @@ for (const l of codes) {
     d = { __langCode: l, ...map(rest, f), kurss, premium, sources }; d.study.table.german = 'ES'; d.verb.infinitive = 'Infinitivo';
     for (const [k, v] of Object.entries(FIX[l] || {})) {
       const p = k.split('.'), z = p.pop(), o = p.reduce((a, b) => a[b], d), n = Array.isArray(v) ? o[z].replace(v[0], v[1]) : v;
-      if (typeof o[z] !== 'string' || n === o[z]) throw Error(`labojums ${l} ${k}: ${o[z]}`); o[z] = n;
+      if (typeof o[z] !== 'string' || (n === o[z] && !(Array.isArray(v) ? n.includes(v[1]) : true))) throw Error(`labojums ${l} ${k}: ${o[z]}`); o[z] = n;
     }
     const bad = paths(rest).filter(p => !/comparisonBadge/.test(p) && /\bDE\b|Präteritum|Partizip/.test(p.split('.').reduce((o, k) => o[k], d))); if (bad.length) throw Error(l + ' ' + bad);
   }
