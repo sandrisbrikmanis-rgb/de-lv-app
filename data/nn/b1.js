@@ -15506,7 +15506,7 @@ const B1_WORDS = [
         {
           "word": "bedienen",
           "meaning": "betene; servere",
-          "example": "Der Kellner bedient die Gäste. – Kelnaren serverer gjestene."
+          "example": "Der Kellner bedient die Gäste. – Kelneren serverer gjestene."
         },
         {
           "word": "nutzen",
@@ -41761,7 +41761,7 @@ const B1_WORDS = [
     "de": "Lackentferner",
     "de_article": "der",
     "de_plural": "die Lackentferner",
-    "lv": "neglelakkfjernar",
+    "lv": "naglelakkfjernar",
     "level": "B1"
   },
   {
@@ -56464,7 +56464,7 @@ const B1_WORDS = [
   },
   {
     "de": "schielen",
-    "lv": "skjele",
+    "lv": "skjegle",
     "level": "B1"
   },
   {
@@ -57719,7 +57719,7 @@ const B1_WORDS = [
         },
         {
           "de": "Sie schmückt sich mit einer Kette.",
-          "lv": "Ho pyntar seg med eit halskjede."
+          "lv": "Ho pyntar seg med ei halskjede."
         },
         {
           "de": "Die Kinder schmücken den Raum mit Luftballons.",

@@ -5011,7 +5011,7 @@
   "explanation": [
    "Hovudpoeng: formal tyder formell eller offisiell, men om ein person tyder det seriøs og påliteleg.",
    "Om språk, eit brev eller klede tyder formal formell: una carta formal.",
-   "Om eit barn tyder formal lydig og veloppdragen."
+   "Om eit barn tyder formal lydig og veloppseda."
   ],
   "examples": [
    {
@@ -5048,7 +5048,7 @@
    },
    {
     "word": "educado",
-    "meaning": "høfleg; veloppdragen",
+    "meaning": "høfleg; veloppseda",
     "example": "Es un niño muy educado. – Han er eit veldig høfleg barn."
    }
   ],
@@ -5184,7 +5184,7 @@
      "meaning": {
       "purple": [
        "høfleg",
-       "veloppdragen"
+       "veloppseda"
       ]
      }
     }
@@ -9260,14 +9260,14 @@
   "level": "B2",
   "es": "el esmalte",
   "type": "POLY",
-  "translation": "Emalje • Neglelakk",
+  "translation": "Emalje • Naglelakk",
   "forms": [
    "esmalte",
    "esmaltes"
   ],
   "explanation": [
    "Hovudpoeng: esmalte er eit hardt, blankt lag: emalje på tenner, metall eller keramikk.",
-   "El esmalte de uñas er neglelakk. Når det er klart kva ein snakkar om, seier ein berre el esmalte.",
+   "El esmalte de uñas er naglelakk. Når det er klart kva ein snakkar om, seier ein berre el esmalte.",
    "Tannlegen snakkar om el esmalte dental — tannemaljen."
   ],
   "examples": [
@@ -9277,7 +9277,7 @@
    },
    {
     "es": "¿Me prestas tu esmalte rojo?",
-    "lv": "Kan eg få låne den raude neglelakken din?"
+    "lv": "Kan eg få låne den raude naglelakken din?"
    },
    {
     "es": "Es una olla vieja con esmalte azul.",
@@ -9285,18 +9285,18 @@
    },
    {
     "es": "Este esmalte de uñas se seca en un minuto.",
-    "lv": "Denne neglelakken tørkar på eitt minutt."
+    "lv": "Denne naglelakken tørkar på eitt minutt."
    },
    {
     "es": "Tiene esmaltes de todos los colores.",
-    "lv": "Ho har neglelakk i alle fargar."
+    "lv": "Ho har naglelakk i alle fargar."
    }
   ],
   "comparison": [
    {
     "word": "la uña",
-    "meaning": "negl",
-    "example": "Me he roto una uña. – Eg har brote ein negl."
+    "meaning": "nagl",
+    "example": "Me he roto una uña. – Eg har brote ein nagl."
    },
    {
     "word": "la laca",
@@ -9310,8 +9310,8 @@
    }
   ],
   "tip": [
-   "Med dientes eller olla er det emalje, med uñas og namnet på ein farge er det vanlegvis neglelakk.",
-   "Eit endå enklare ord for neglelakk er el pintaúñas."
+   "Med dientes eller olla er det emalje, med uñas og namnet på ein farge er det vanlegvis naglelakk.",
+   "Eit endå enklare ord for naglelakk er el pintaúñas."
   ],
   "important": [
    "Hårlakk er la laca, ikkje el esmalte.",
@@ -9333,7 +9333,7 @@
       "el esmalte"
      ],
      "purple": [
-      "neglelakk"
+      "naglelakk"
      ]
     },
     {
@@ -9366,7 +9366,7 @@
      },
      "lv": {
       "purple": [
-       "neglelakken"
+       "naglelakken"
       ]
      }
     },
@@ -9390,7 +9390,7 @@
      },
      "lv": {
       "purple": [
-       "neglelakken"
+       "naglelakken"
       ]
      }
     },
@@ -9402,7 +9402,7 @@
      },
      "lv": {
       "purple": [
-       "neglelakk"
+       "naglelakk"
       ]
      }
     }
@@ -9416,7 +9416,7 @@
      },
      "meaning": {
       "purple": [
-       "negl"
+       "nagl"
       ]
      }
     },
@@ -9455,7 +9455,7 @@
      ],
      "purple": [
       "emalje",
-      "neglelakk"
+      "naglelakk"
      ]
     },
     {
@@ -9463,7 +9463,7 @@
       "el pintaúñas"
      ],
      "purple": [
-      "neglelakk"
+      "naglelakk"
      ]
     }
    ],

@@ -2585,7 +2585,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "tilhengar • støttespelar • anheng",
       "explanation": [
-        "Hovudpoeng: der Anhänger er eit hankjønnssubstantiv med tre hovudtydingar: tilhengar (bak ein bil), tilhengar eller støttespelar (for ein idrettsklubb, eit parti, ein idé) og anheng (smykke i eit kjede).",
+        "Hovudpoeng: der Anhänger er eit hankjønnssubstantiv med tre hovudtydingar: tilhengar (bak ein bil), tilhengar eller støttespelar (for ein idrettsklubb, eit parti, ein idé) og anheng (smykke i ei kjede).",
         "Fleirtal er die Anhänger (uendra). Ein kvinneleg tilhengar heiter die Anhängerin. Tydinga går vanlegvis fram av samanhengen: med bil er det ein tilhengar, med klubb eller parti ein støttespelar, med kjede eit anheng.",
         "Ordet Anhänger er avleidd av anhängen (hengje på, feste til), så i alle tydingane ligg tanken om noko som er festa eller knytt til noko anna."
       ],
@@ -2996,7 +2996,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "legge på • feste",
       "explanation": [
-        "Hovudpoeng: anlegen er eit skiljeleg verb med grunntydinga å leggje noko inntil eller på noko: einen Verband anlegen (leggje på ein bandasje), eine Kette anlegen (leggje på eit kjede).",
+        "Hovudpoeng: anlegen er eit skiljeleg verb med grunntydinga å leggje noko inntil eller på noko: einen Verband anlegen (leggje på ein bandasje), eine Kette anlegen (leggje på ei kjede).",
         "Andre vanlege tydingar: leggje til kai (Das Schiff legt an), opparbeide (einen Garten anlegen), investere pengar (Geld anlegen). Former: legt an, legte an, hat angelegt.",
         "I det refleksive sambandet sich mit jemandem anlegen tyder det å ta ein krangel med nokon. I alle tydingane blir forstavinga an- skild ut i setninga."
       ],
@@ -9053,7 +9053,7 @@ const A2_WORDS = [
         },
         {
           "word": "der Kellner",
-          "meaning": "servitør, kelnar",
+          "meaning": "servitør, kelner",
           "example": "Der Kellner bringt die Speisekarte. – Servitøren kjem med menyen."
         }
       ],
@@ -24070,7 +24070,7 @@ const A2_WORDS = [
     "de": "Kappe",
     "de_article": "die",
     "de_plural": "die Kappen",
-    "lv": "caps • skyggelue",
+    "lv": "kaps • skyggelue",
     "level": "A2"
   },
   {
@@ -32356,15 +32356,15 @@ const A2_WORDS = [
     "de": "Nagel",
     "de_article": "der",
     "de_plural": "die Nägel",
-    "lv": "negl • spikar",
+    "lv": "nagl • spikar",
     "level": "A2",
     "study": {
       "id": "a2-nagel",
       "layout": "standardStudy",
-      "translation": "negl • spikar",
+      "translation": "nagl • spikar",
       "explanation": [
-        "Hovudtanken: der Nagel er eit hankjønnssubstantiv med to tydingar: negl på fingrar og tær (der Fingernagel, der Zehennagel) og spikar som ein slår inn i ein vegg eller ein planke.",
-        "Fleirtal er die Nägel (med omlyd). Neglar klipper ein: Nägel schneiden; lakkere neglar: Nägel lackieren. Ein spikar slår ein inn med hammar: einen Nagel in die Wand schlagen (slå ein spikar i veggen).",
+        "Hovudtanken: der Nagel er eit hankjønnssubstantiv med to tydingar: nagl på fingrar og tær (der Fingernagel, der Zehennagel) og spikar som ein slår inn i ein vegg eller ein planke.",
+        "Fleirtal er die Nägel (med omlyd). Negler klipper ein: Nägel schneiden; lakkere negler: Nägel lackieren. Ein spikar slår ein inn med hammar: einen Nagel in die Wand schlagen (slå ein spikar i veggen).",
         "Samanhengen viser tydinga: Nägel schneiden handlar om fingrane, Nägel einschlagen om snikring."
       ],
       "examples": [
@@ -32422,9 +32422,9 @@ const A2_WORDS = [
             "Zehennagel"
           ],
           "purple": [
-            "negl",
+            "nagl",
             "spikar",
-            "neglar"
+            "negler"
           ]
         },
         "examples": [
@@ -39401,7 +39401,7 @@ const A2_WORDS = [
     "de": "Sohle",
     "de_article": "die",
     "de_plural": "die Sohlen",
-    "lv": "såle",
+    "lv": "sole",
     "level": "A2"
   },
   {

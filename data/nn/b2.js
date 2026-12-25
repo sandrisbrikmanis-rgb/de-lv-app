@@ -12929,7 +12929,7 @@ const B2_WORDS = [
     "de": "Furche",
     "de_article": "die",
     "de_plural": "die Furchen",
-    "lv": "fure • rynke",
+    "lv": "fòr • rynke",
     "level": "B2"
   },
   {
@@ -15083,7 +15083,7 @@ const B2_WORDS = [
   },
   {
     "de": "grässlich",
-    "lv": "grusam • forferdeleg • ekkel",
+    "lv": "gruseleg • forferdeleg • ekkel",
     "level": "B2"
   },
   {
@@ -15277,7 +15277,7 @@ const B2_WORDS = [
   },
   {
     "de": "grausam",
-    "lv": "grusam • brutal",
+    "lv": "grufull • brutal",
     "level": "B2"
   },
   {
