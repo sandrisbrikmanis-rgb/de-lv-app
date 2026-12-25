@@ -12,7 +12,7 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "app": {
     "title": "German • EN-DE",
-    "subtitle": "Your smart German learning guide by level",
+    "subtitle": "Your smart level-by-level guide to German",
     "shellLabel": "German–English cards"
   },
   "menu": {
@@ -51,10 +51,10 @@ window.LANGUAGE_UI_STRINGS = {
     "unwantedWords": "Unwanted words",
     "knownWords": "Known",
     "knownWithCount": "Known ({count})",
-    "markMastered": "I know 100%",
+    "markMastered": "I know it 100%",
     "shuffleVerbs": "Shuffle verbs",
     "restartSession": "🔄 Review the session again",
-    "markSessionLearned": "🏅 Mark the session as taught",
+    "markSessionLearned": "🏅 Mark the session as learned",
     "chooseAnotherGroup": "Choose another group",
     "listen": "Listen",
     "listenPlural": "Listen to the plural",
@@ -128,32 +128,32 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "notices": {
     "chooseNextGroup": "Select the next group in the main menu.",
-    "sessionReloaded": "Session reloaded with mixed order.",
+    "sessionReloaded": "Session reloaded in mixed order.",
     "sessionMovedToKnown": "Session words moved to known.",
     "verbShuffleOn": "Verb shuffle on.",
     "verbShuffleOff": "Verb shuffle off.",
     "spellingOn": "Spelling mode on.",
     "spellingOff": "Spelling mode off.",
-    "showingKnown": "We show the known cards.",
+    "showingKnown": "Showing known cards.",
     "problemModeOff": "Problem word mode off.",
     "showingProblems": "Showing problem words.",
     "noProblems": "No problem words.",
-    "errorLevelReduced": "Error rate reduced.",
+    "errorLevelReduced": "Error level reduced.",
     "movedToKnown": "Word moved to known!",
     "problemsFinishedMoved": "Problem words learned. Word moved to known!",
     "lastSessionDone": "Review of last session completed.",
-    "continueLastSession": "We continue to review the last session.",
-    "knownReviewDone": "Familiar word review complete.",
-    "continueKnownReview": "We continue to review known words.",
+    "continueLastSession": "Continuing the review of the last session.",
+    "knownReviewDone": "Known words review complete.",
+    "continueKnownReview": "Continuing the review of known words.",
     "noVerbToMark": "There are no verbs to mark.",
     "verbMarkedKnown": "Verb marked as known.",
     "noCardToMark": "There are no cards to mark.",
     "markedKnown": "Marked as known.",
-    "noCard": "There are no cards to mark.",
+    "noCard": "There is no card to mark.",
     "answerRevealed": "The answer is revealed. The word remains in the session.",
     "returnedToStudy": "Returned to learning mode.",
-    "leftInProblems": "Left in the problem group.",
-    "leftForReview": "Left for revision.",
+    "leftInProblems": "Left in problem words.",
+    "leftForReview": "Left for review.",
     "showingTimeReview": "Showing: {label}.",
     "continueTimeReview": "Continuing: {label}.",
     "enterAnswerFirst": "First type the correct answer and tap “Check”.",
@@ -162,9 +162,9 @@ window.LANGUAGE_UI_STRINGS = {
     "alreadyMastered": "The word is already in the 100% known list.",
     "noCardForUnwanted": "There is no card to mark as unwanted.",
     "markedUnwanted": "Word marked as unwanted.",
-    "loadFailed": "Failed to load cards. Reloads the page or checks that all data files are available.",
+    "loadFailed": "Failed to load cards. Reload the page or check that all data files are available.",
     "noCompletedSession": "There are no completed sessions to review.",
-    "showingLastSession": "We show you the last completed session.",
+    "showingLastSession": "Showing the last completed session.",
     "sessionArchivedNext": "Last session marked as learned. Next session loaded.",
     "sessionArchived": "Last session marked as learned.",
     "pressBackAgainToExit": "Press back again to exit"
@@ -178,7 +178,7 @@ window.LANGUAGE_UI_STRINGS = {
     "monthEmpty": "There are no learned words for the monthly review.",
     "monthDone": "Monthly review complete.",
     "monthCount": "Words learned this month: {count}",
-    "knownReviewDone": "Familiar word review complete."
+    "knownReviewDone": "Known words review complete."
   },
   "lists": {
     "noUnwanted": "No unwanted words.",
@@ -214,7 +214,7 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Settings"
   },
   "settings": {
-    "appLanguage": "Application language",
+    "appLanguage": "App language",
     "rateApp": "Rate the app",
     "shareApp": "Recommend to a friend",
     "shareText": "I'm learning German with the X - Orbiglot app. Give it a try: {url}"
@@ -256,11 +256,11 @@ window.LANGUAGE_UI_STRINGS = {
       "grammar": "Grammar",
       "exercise": "Exercise",
       "translate": "Translate",
-      "exerciseCombined": "Übung / Exercise",
+      "exerciseCombined": "Exercise",
       "dialogues": "Dialogues / sentences",
       "words": "Words",
       "names": "Names",
-      "reading": "Text/reading"
+      "reading": "Text / reading"
     },
     "hints": {
       "tapToRevealAnswer": "Tap the card to see the answer.",
@@ -272,14 +272,14 @@ window.LANGUAGE_UI_STRINGS = {
     "cta": {
       "tapNextCard": "Tap the next card",
       "tapToRevealAnswer": "Tap to see the answer",
-      "tapContinue": "Tap continue",
-      "transformSentence": "Revise the sentence.",
+      "tapContinue": "Tap to continue",
+      "transformSentence": "Change the sentence.",
       "transformThirdSingular": "Change the sentence to 3rd person singular.",
       "transformFirstPlural": "Change the sentence to 1st person plural."
     },
     "exerciseMeta": {
-      "fillCase": "Übung I - Use the correct conjugation",
-      "chooseCasePlural": "Put the correct conjugation and make it plural!",
+      "fillCase": "Übung I - Use the correct case",
+      "chooseCasePlural": "Use the correct case and make it plural!",
       "answerPlural": "Now answer in the plural.",
       "translate": "Übung II - translate",
       "formDu": "Form 1/3: You (singular)",
@@ -394,28 +394,28 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "study": {
     "hints": {
-      "tapToOpenExplanation": "Click on the card to open the explanation.",
-      "tapToRevealGerman": "Click on the card to see the German word."
+      "tapToOpenExplanation": "Tap the card to open the explanation.",
+      "tapToRevealGerman": "Tap the card to see the German word."
     },
     "sections": {
       "mainIdea": "Main idea",
       "explanation": "Explanation",
       "examples": "Examples",
       "comparison": "Comparison",
-      "tip": "Advice",
+      "tip": "Tip",
       "important": "Important",
       "mistakes": "Typical mistakes",
       "remember": "Remember",
-      "comparisonFocus": "An important comparison",
+      "comparisonFocus": "Important comparison",
       "comparisonBadge": "COMPARISON CARD"
     },
     "table": {
       "word": "Word",
       "meaning": "Meaning",
-      "example": "An example",
+      "example": "Example",
       "native": "EN",
       "german": "DE",
-      "mainMeaning": "The main meaning",
+      "mainMeaning": "Main meaning",
       "describes": "Describes",
       "translation": "Translation"
     },
@@ -423,7 +423,7 @@ window.LANGUAGE_UI_STRINGS = {
       "tipLabel": "Tip:",
       "pluralLabel": "PL.",
       "formsLabel": "Forms:",
-      "noteLabel": "Indication:"
+      "noteLabel": "Note:"
     }
   },
   "premium": {

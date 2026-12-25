@@ -12,8 +12,8 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "app": {
     "title": "Tysk • DA-DE",
-    "subtitle": "Din smarte tysklæringsguide efter niveauer",
-    "shellLabel": "Tysk–dansk kort"
+    "subtitle": "Din smarte guide til tysk, niveau for niveau",
+    "shellLabel": "Tysk-danske kort"
   },
   "menu": {
     "mainNav": "Hovedmenu",
@@ -59,15 +59,15 @@ window.LANGUAGE_UI_STRINGS = {
     "listen": "Lyt",
     "listenPlural": "Lyt til flertal",
     "listenWithWord": "Lyt: {word}",
-    "autoplayOn": "Automatisk udtale til",
-    "autoplayOff": "Automatisk udtale fra",
+    "autoplayOn": "Automatisk udtale slået til",
+    "autoplayOff": "Automatisk udtale slået fra",
     "autoplayLabel": "Automatisk udtale",
-    "autoplayAriaOn": "{label} (automatisk til)",
-    "autoplayAriaOff": "{label} (automatisk fra)",
+    "autoplayAriaOn": "{label} (automatisk: til)",
+    "autoplayAriaOff": "{label} (automatisk: fra)",
     "disableAutoplay": "Slå automatisk udtale fra",
     "enableAutoplay": "Slå automatisk udtale til",
     "markUnwanted": "Markér som uønsket",
-    "masteredWords": "100% kendt"
+    "masteredWords": "100% kendte"
   },
   "tools": {
     "problemShort": "Problematiske",
@@ -87,7 +87,7 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "hints": {
     "tapToReveal": "Tryk på kortet for at se oversættelsen.",
-    "chooseNextStep": "Vælg, hvad du vil gøre næste gang.",
+    "chooseNextStep": "Vælg, hvad du vil gøre nu.",
     "chooseModeOrReturn": "Vælg en anden tilstand, eller kom tilbage senere for at gennemgå.",
     "trainingCard": "{title} øvelseskort"
   },
@@ -130,15 +130,15 @@ window.LANGUAGE_UI_STRINGS = {
     "chooseNextGroup": "Vælg den næste gruppe i hovedmenuen.",
     "sessionReloaded": "Session genindlæst med blandet rækkefølge.",
     "sessionMovedToKnown": "Sessionens ord er flyttet til kendte.",
-    "verbShuffleOn": "Blanding af verber til.",
-    "verbShuffleOff": "Blanding af verber fra.",
-    "spellingOn": "Stavetilstand til.",
-    "spellingOff": "Stavetilstand fra.",
+    "verbShuffleOn": "Blanding af verber er slået til.",
+    "verbShuffleOff": "Blanding af verber er slået fra.",
+    "spellingOn": "Stavetilstand er slået til.",
+    "spellingOff": "Stavetilstand er slået fra.",
     "showingKnown": "Vi viser de kendte kort.",
-    "problemModeOff": "Tilstand for problematiske ord fra.",
+    "problemModeOff": "Tilstand for problematiske ord er slået fra.",
     "showingProblems": "Viser problematiske ord.",
     "noProblems": "Ingen problematiske ord.",
-    "errorLevelReduced": "Fejlprocenten er reduceret.",
+    "errorLevelReduced": "Fejlniveauet er sænket.",
     "movedToKnown": "Ord flyttet til kendte!",
     "problemsFinishedMoved": "Problematiske ord lært. Ord flyttet til kendte!",
     "lastSessionDone": "Gennemgang af sidste session fuldført.",
@@ -152,16 +152,16 @@ window.LANGUAGE_UI_STRINGS = {
     "noCard": "Der er ingen kort at markere.",
     "answerRevealed": "Svaret er vist. Ordet forbliver i sessionen.",
     "returnedToStudy": "Tilbage til læringstilstand.",
-    "leftInProblems": "Efterladt i problemgruppen.",
-    "leftForReview": "Efterladt til gennemgang.",
+    "leftInProblems": "Bliver i gruppen med problematiske ord.",
+    "leftForReview": "Gemt til gennemgang.",
     "showingTimeReview": "Viser: {label}.",
     "continueTimeReview": "Fortsætter: {label}.",
     "enterAnswerFirst": "Skriv først det rigtige svar, og tryk på »Tjek«.",
-    "noCardForMastered": "Der er intet kort at tilføje til 100% kendt.",
-    "addedMastered": "Ord tilføjet til 100% kendt.",
+    "noCardForMastered": "Der er intet kort at tilføje til 100% kendte.",
+    "addedMastered": "Ord tilføjet til 100% kendte.",
     "alreadyMastered": "Ordet er allerede på listen over 100% kendte.",
-    "noCardForUnwanted": "Der er intet kort at markere som unødvendigt.",
-    "markedUnwanted": "Ord markeret som unødvendigt.",
+    "noCardForUnwanted": "Der er intet kort at markere som uønsket.",
+    "markedUnwanted": "Ord markeret som uønsket.",
     "loadFailed": "Kunne ikke indlæse kort. Genindlæs siden, eller tjek at alle datafiler er tilgængelige.",
     "noCompletedSession": "Der er ingen fuldførte sessioner at gennemgå.",
     "showingLastSession": "Vi viser den sidste fuldførte session.",
@@ -181,13 +181,13 @@ window.LANGUAGE_UI_STRINGS = {
     "knownReviewDone": "Gennemgang af kendte ord fuldført."
   },
   "lists": {
-    "noUnwanted": "Ingen unødvendige ord.",
+    "noUnwanted": "Ingen uønskede ord.",
     "noLearned": "Ingen lærte ord.",
     "noMastered": "Der er ingen 100% kendte ord."
   },
   "restore": {
-    "ariaLabel": "Bekræft sletning af al fremgang",
-    "warning": "Advarsel! Al læringsfremgang og ordhistorik slettes permanent."
+    "ariaLabel": "Bekræft sletning af alle fremskridt",
+    "warning": "Advarsel! Alle læringsfremskridt og al ordhistorik slettes permanent."
   },
   "info": {
     "title": "Hvordan virker det?",
@@ -204,9 +204,9 @@ window.LANGUAGE_UI_STRINGS = {
     "unwantedTitle": "Uønskede ord",
     "unwantedBody": "Tryk på det overstregede øje i kortets hjørne, så forsvinder ordet fra sessionen. Du kan hente det tilbage under »Flere indstillinger«.",
     "answersTitle": "Svar",
-    "answersBody": "<strong>Jeg ved det</strong> — du kender svaret. <strong>Jeg ved det ikke</strong> — hjælper dig med at huske og føjer ordet til problemordene. <strong>Videre</strong> — springer over uden vurdering.",
+    "answersBody": "<strong>Jeg ved det</strong> — du kender svaret. <strong>Jeg ved det ikke</strong> — hjælper dig med at huske og føjer ordet til de problematiske ord. <strong>Videre</strong> — springer over uden vurdering.",
     "extraTitle": "Flere indstillinger",
-    "extraBody": "Åbn <strong>Flere indstillinger</strong> for at se ugens og månedens oversigt, kendte ord og hente skjulte ord tilbage."
+    "extraBody": "Åbn <strong>Flere indstillinger</strong> for at se den ugentlige og månedlige gennemgang og kendte ord og for at hente skjulte ord tilbage."
   },
   "extra": {
     "wordManagement": "Ordadministration",
@@ -214,7 +214,7 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Indstillinger"
   },
   "settings": {
-    "appLanguage": "App-sprog",
+    "appLanguage": "Appsprog",
     "rateApp": "Bedøm appen",
     "shareApp": "Anbefal til en ven",
     "shareText": "Jeg lærer tysk med appen X - Orbiglot. Prøv den selv: {url}"
@@ -222,7 +222,7 @@ window.LANGUAGE_UI_STRINGS = {
   "kurss": {
     "panelLabel": "Kursus",
     "title": "Kursus",
-    "subtitle": "Tysk grammatik trin for trin",
+    "subtitle": "Grundlæggende tysk trin for trin",
     "back": "‹ Kursus",
     "closeCourse": "Luk kurset",
     "backToMain": "Tilbage til hovedskærmen",
@@ -284,7 +284,7 @@ window.LANGUAGE_UI_STRINGS = {
       "translate": "Øvelse II — oversæt",
       "formDu": "Form 1/3: Du (ental)",
       "formIhr": "Form 2/3: I (flertal)",
-      "formSie": "Form 3/3: De (høflig form)"
+      "formSie": "Form 3/3: Sie (høflig form)"
     },
     "lessonItems": {
       "1": {
@@ -394,15 +394,15 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "study": {
     "hints": {
-      "tapToOpenExplanation": "Klik på kortet for at åbne forklaringen.",
-      "tapToRevealGerman": "Klik på kortet for at se det tyske ord."
+      "tapToOpenExplanation": "Tryk på kortet for at åbne forklaringen.",
+      "tapToRevealGerman": "Tryk på kortet for at se det tyske ord."
     },
     "sections": {
       "mainIdea": "Hovedidé",
       "explanation": "Forklaring",
       "examples": "Eksempler",
       "comparison": "Sammenligning",
-      "tip": "Råd",
+      "tip": "Tip",
       "important": "Vigtigt",
       "mistakes": "Typiske fejl",
       "remember": "Husk",

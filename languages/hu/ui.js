@@ -20,7 +20,7 @@ window.LANGUAGE_UI_STRINGS = {
     "course": "Kurzus",
     "sentences": "Mondatok",
     "verbs": "Igék",
-    "chooseGroup": "Válasszon egy csoportot",
+    "chooseGroup": "Válassz egy csoportot",
     "learningModes": "Tanulási módok"
   },
   "groups": {
@@ -30,7 +30,7 @@ window.LANGUAGE_UI_STRINGS = {
     "backHome": "Vissza a főmenübe",
     "changeLanguage": "Változtasd meg az anyanyelvedet",
     "howItWorks": "Hogyan működik?",
-    "quickTools": "Gyors szerszámok"
+    "quickTools": "Gyorseszközök"
   },
   "buttons": {
     "known": "Tudom",
@@ -53,11 +53,11 @@ window.LANGUAGE_UI_STRINGS = {
     "knownWithCount": "Ismertek ({count})",
     "markMastered": "100% tudom",
     "shuffleVerbs": "Igék keverése",
-    "restartSession": "🔄 Tekintse át újra a munkamenetet",
-    "markSessionLearned": "🏅 Jelölje meg a foglalkozást tanítottnak",
-    "chooseAnotherGroup": "Válasszon másik csoportot",
+    "restartSession": "🔄 Munkamenet újbóli áttekintése",
+    "markSessionLearned": "🏅 Munkamenet megjelölése tanultként",
+    "chooseAnotherGroup": "Válassz másik csoportot",
     "listen": "Meghallgatás",
-    "listenPlural": "Hallgassa meg a többes számot",
+    "listenPlural": "Többes szám meghallgatása",
     "listenWithWord": "Meghallgatás: {word}",
     "autoplayOn": "Automatikus kiejtés bekapcsolva",
     "autoplayOff": "Automatikus kiejtés kikapcsolva",
@@ -87,21 +87,21 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "hints": {
     "tapToReveal": "Koppints a kártyára a fordítás megtekintéséhez.",
-    "chooseNextStep": "Válassza ki a következő lépést.",
-    "chooseModeOrReturn": "Válasszon másik módot, vagy térjen vissza később az áttekintéshez.",
+    "chooseNextStep": "Válaszd ki a következő lépést.",
+    "chooseModeOrReturn": "Válassz másik módot, vagy térj vissza később az áttekintéshez.",
     "trainingCard": "{title} gyakorlatkártya"
   },
   "card": {
-    "pluralLabel": "Sokan látják",
+    "pluralLabel": "Tsz.",
     "spelling": "Helyesírás",
     "spellingVerbs": "Helyesírás · Igék",
     "verbsShuffleTraining": "Igék · Vegyes gyakorlás",
     "answerPrefix": "Válasz:",
     "sessionComplete": "A munkamenet kész!",
     "sessionLabel": "Munkamenet",
-    "lastSessionLabel": "Utolsó ülés",
-    "problemLabel": "A problémásakat",
-    "levelCompleteTitle": "Kiváló! {label} szint kész! 🎉",
+    "lastSessionLabel": "Utolsó munkamenet",
+    "problemLabel": "Problémás szavak",
+    "levelCompleteTitle": "Kiváló! {label} – szint teljesítve! 🎉",
     "levelCompleteDesc": "Ebben a csoportban minden szót megtanultál. Ideje megtenni a következő lépést!",
     "noActiveWords": "Ebben a csoportban nincsenek aktív szavak.",
     "noCardsInSession": "Ebben a munkamenetben nincsenek kártyák.",
@@ -127,42 +127,42 @@ window.LANGUAGE_UI_STRINGS = {
     "noShuffleForms": "Ennek az igének nincs elég alakja a keveréshez."
   },
   "notices": {
-    "chooseNextGroup": "Válassza ki a következő csoportot a főmenüben.",
+    "chooseNextGroup": "Válaszd ki a következő csoportot a főmenüben.",
     "sessionReloaded": "A munkamenet újratöltve vegyes sorrendben.",
-    "sessionMovedToKnown": "A munkamenetek nevei ismertek közé kerültek.",
+    "sessionMovedToKnown": "A munkamenet szavai átkerültek az ismertek közé.",
     "verbShuffleOn": "Igék keverése bekapcsolva.",
     "verbShuffleOff": "Igék keverése kikapcsolva.",
-    "spellingOn": "Helyesírás mód bekapcsolva.",
-    "spellingOff": "Helyesírás mód kikapcsolva.",
+    "spellingOn": "Helyesírási mód bekapcsolva.",
+    "spellingOff": "Helyesírási mód kikapcsolva.",
     "showingKnown": "Mutatjuk az ismert kártyákat.",
-    "problemModeOff": "Problémás szó mód kikapcsolva.",
+    "problemModeOff": "A problémás szavak módja kikapcsolva.",
     "showingProblems": "Mutatjuk a problémás szavakat.",
     "noProblems": "Nincsenek problémás szavak.",
-    "errorLevelReduced": "A hibaarány csökkent.",
-    "movedToKnown": "A név átkerült az Ismert közé!",
-    "problemsFinishedMoved": "Megtanult problémás szavak. A név átkerült az Ismert közé!",
-    "lastSessionDone": "Az utolsó munkamenet felülvizsgálata befejeződött.",
-    "continueLastSession": "Folytatjuk az utolsó ülés áttekintését.",
-    "knownReviewDone": "Ismerős szó áttekintése kész.",
+    "errorLevelReduced": "A hibaszint csökkent.",
+    "movedToKnown": "A szó átkerült az ismertek közé!",
+    "problemsFinishedMoved": "Megtanultad a problémás szavakat. A szó átkerült az ismertek közé!",
+    "lastSessionDone": "Az utolsó munkamenet áttekintése befejeződött.",
+    "continueLastSession": "Folytatjuk az utolsó munkamenet áttekintését.",
+    "knownReviewDone": "Az ismert szavak áttekintése kész.",
     "continueKnownReview": "Folytatjuk az ismert szavak áttekintését.",
     "noVerbToMark": "Nincs megjelölhető ige.",
     "verbMarkedKnown": "Az ige ismertként megjelölve.",
     "noCardToMark": "Nincsenek megjelölhető kártyák.",
     "markedKnown": "Ismertként megjelölve.",
     "noCard": "Nincsenek megjelölhető kártyák.",
-    "answerRevealed": "A válasz kiderül. A név a munkamenetben marad.",
-    "returnedToStudy": "Visszatért a tanulási módba.",
+    "answerRevealed": "A válasz megjelent. A szó a munkamenetben marad.",
+    "returnedToStudy": "Visszatértél a tanulási módba.",
     "leftInProblems": "A problémás csoportban maradt.",
-    "leftForReview": "Átdolgozásra hagyták.",
+    "leftForReview": "Áttekintésre hagyva.",
     "showingTimeReview": "Megjelenítve: {label}.",
     "continueTimeReview": "Folytatás: {label}.",
     "enterAnswerFirst": "Először írd be a helyes választ, majd koppints erre: „Ellenőrzés”.",
-    "noCardForMastered": "Nincs olyan kártya, amelyet hozzá lehetne adni a 100%-os ismertséghez.",
-    "addedMastered": "A név hozzáadva a 100%-os ismertséghez.",
-    "alreadyMastered": "A név már szerepel a 100%-ban ismert listán.",
+    "noCardForMastered": "Nincs kártya, amelyet a 100%-ban ismertekhez lehetne adni.",
+    "addedMastered": "A szó hozzáadva a 100%-ban ismertekhez.",
+    "alreadyMastered": "A szó már szerepel a 100%-ban ismertek listáján.",
     "noCardForUnwanted": "Nincs kártya, amelyet feleslegesnek jelölhetnél.",
     "markedUnwanted": "A szó feleslegesként megjelölve.",
-    "loadFailed": "Nem sikerült betölteni a kártyákat. Újratölti az oldalt, vagy ellenőrzi, hogy minden adatfájl elérhető-e.",
+    "loadFailed": "Nem sikerült betölteni a kártyákat. Töltsd újra az oldalt, vagy ellenőrizd, hogy minden adatfájl elérhető-e.",
     "noCompletedSession": "Nincsenek áttekinthető befejezett munkamenetek.",
     "showingLastSession": "Mutatjuk az utolsó befejezett munkamenetet.",
     "sessionArchivedNext": "Az utolsó munkamenet tanultként megjelölve. A következő munkamenet betöltve.",
@@ -178,7 +178,7 @@ window.LANGUAGE_UI_STRINGS = {
     "monthEmpty": "A havi áttekintéshez nincsenek tanult szavak.",
     "monthDone": "A havi áttekintés kész.",
     "monthCount": "Ebben a hónapban tanult szavak: {count}",
-    "knownReviewDone": "Ismerős szó áttekintése kész."
+    "knownReviewDone": "Az ismert szavak áttekintése kész."
   },
   "lists": {
     "noUnwanted": "Nincsenek felesleges szavak.",
@@ -194,7 +194,7 @@ window.LANGUAGE_UI_STRINGS = {
     "directionTitle": "Fordítási irány",
     "directionBody": "Koppints a váltáshoz a <strong>DE→{code}</strong> és a <strong>{code}→DE</strong> irány között.",
     "problemTitle": "Problémás szavak",
-    "problemBody": "Koppints a <strong>Problémás</strong> gombra a hibázott szavak gyakorlásához. A „Nem tudom” gomb a szót erre a listára teszi; ebben a módban a „Tudom” csökkenti a hibaszintjét.",
+    "problemBody": "Koppints a <strong>Problémás</strong> gombra az elhibázott szavak gyakorlásához. A „Nem tudom” gomb a szót erre a listára teszi; ebben a módban a „Tudom” csökkenti a hibaszintjét.",
     "spellingTitle": "Helyesírás",
     "spellingBody": "Koppints a <strong>Helyesírás</strong> gombra, hogy a válasz előtt magad írd be a szót.",
     "intensityTitle": "A munkamenet intenzitása",
@@ -211,7 +211,7 @@ window.LANGUAGE_UI_STRINGS = {
   "extra": {
     "wordManagement": "Szókezelés",
     "statistics": "Statisztika",
-    "settings": "Beállítások elemre"
+    "settings": "Beállítások"
   },
   "settings": {
     "appLanguage": "Alkalmazás nyelve",
@@ -256,35 +256,35 @@ window.LANGUAGE_UI_STRINGS = {
       "grammar": "Nyelvtan",
       "exercise": "Gyakorlat",
       "translate": "Fordítás",
-      "exerciseCombined": "Übung / Gyakorlat",
+      "exerciseCombined": "Gyakorlat",
       "dialogues": "Párbeszédek / mondatok",
       "words": "Szavak",
       "names": "Nevek",
       "reading": "Szöveg / olvasás"
     },
     "hints": {
-      "tapToRevealAnswer": "Koppintson a kártyára a válasz megtekintéséhez.",
-      "tapToContinue": "A folytatáshoz érintse meg a kártyát.",
-      "tapToRevealGerman": "Koppintson a kártyára a német fordítás megtekintéséhez.",
-      "tapNextStep": "Érintse meg a kártyát a következő lépéshez.",
+      "tapToRevealAnswer": "Koppints a kártyára a válasz megtekintéséhez.",
+      "tapToContinue": "Koppints a kártyára a folytatáshoz.",
+      "tapToRevealGerman": "Koppints a kártyára a német fordítás megtekintéséhez.",
+      "tapNextStep": "Koppints a kártyára a következő lépéshez.",
       "exerciseCardAria": "{title} gyakorlatkártya"
     },
     "cta": {
-      "tapNextCard": "Koppintson a következő kártyára",
-      "tapToRevealAnswer": "Koppintson a válasz megtekintéséhez",
-      "tapContinue": "Koppintson a folytatásra",
-      "transformSentence": "Módosítsa a mondatot.",
-      "transformThirdSingular": "Módosítsa a mondatot egyes szám 3. személyre.",
-      "transformFirstPlural": "Módosítsa a mondatot többes szám 1. személyűre."
+      "tapNextCard": "Koppints a következő kártyára",
+      "tapToRevealAnswer": "Koppints a válasz megtekintéséhez",
+      "tapContinue": "Koppints a folytatáshoz",
+      "transformSentence": "Alakítsd át a mondatot.",
+      "transformThirdSingular": "Alakítsd át a mondatot egyes szám 3. személybe.",
+      "transformFirstPlural": "Alakítsd át a mondatot többes szám 1. személybe."
     },
     "exerciseMeta": {
-      "fillCase": "Übung I - Használja a megfelelő ragozást",
-      "chooseCasePlural": "Írd be a megfelelő ragozást, és állítsd többes számba!",
-      "answerPlural": "Most többes számban válaszoljon.",
-      "translate": "Übung II - fordítani",
-      "formDu": "1/3 forma: Te (egyes számban)",
-      "formIhr": "2/3 forma: Te (többes szám)",
-      "formSie": "3/3 forma: Sie (tisztességes forma)"
+      "fillCase": "Übung I — használd a megfelelő esetet",
+      "chooseCasePlural": "Használd a megfelelő esetet, és tedd többes számba!",
+      "answerPlural": "Most többes számban válaszolj.",
+      "translate": "Übung II — fordítsd le",
+      "formDu": "Alak 1/3: Te (egyes szám)",
+      "formIhr": "Alak 2/3: Ti (többes szám)",
+      "formSie": "Alak 3/3: Sie (udvarias forma)"
     },
     "lessonItems": {
       "1": {
@@ -375,8 +375,8 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "plural": {
     "wordOne": "szó",
-    "wordsFew": "szavak",
-    "wordsMany": "szavak"
+    "wordsFew": "szó",
+    "wordsMany": "szó"
   },
   "spelling": {
     "writeNative": "Írj magyarul",
@@ -394,8 +394,8 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "study": {
     "hints": {
-      "tapToOpenExplanation": "Kattintson a kártyára a magyarázat megnyitásához.",
-      "tapToRevealGerman": "Kattintson a kártyára a német szó megtekintéséhez."
+      "tapToOpenExplanation": "Koppints a kártyára a magyarázat megnyitásához.",
+      "tapToRevealGerman": "Koppints a kártyára a német szó megtekintéséhez."
     },
     "sections": {
       "mainIdea": "Fő gondolat",
@@ -405,25 +405,25 @@ window.LANGUAGE_UI_STRINGS = {
       "tip": "Tanács",
       "important": "Fontos",
       "mistakes": "Tipikus hibák",
-      "remember": "Emlékezz",
+      "remember": "Jegyezd meg",
       "comparisonFocus": "Fontos összehasonlítás",
       "comparisonBadge": "ÖSSZEHASONLÍTÓ KÁRTYA"
     },
     "table": {
-      "word": "Név",
-      "meaning": "Jelentése",
-      "example": "Egy példa",
+      "word": "Szó",
+      "meaning": "Jelentés",
+      "example": "Példa",
       "native": "HU",
       "german": "DE",
-      "mainMeaning": "A fő jelentés",
-      "describes": "Leírja",
+      "mainMeaning": "Fő jelentés",
+      "describes": "Mit ír le",
       "translation": "Fordítás"
     },
     "minimal": {
       "tipLabel": "Tipp:",
-      "pluralLabel": "SOK",
-      "formsLabel": "Űrlapok:",
-      "noteLabel": "Jelzés:"
+      "pluralLabel": "TSZ.",
+      "formsLabel": "Alakok:",
+      "noteLabel": "Megjegyzés:"
     }
   },
   "premium": {

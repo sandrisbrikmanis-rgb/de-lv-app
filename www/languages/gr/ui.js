@@ -37,10 +37,10 @@ window.LANGUAGE_UI_STRINGS = {
     "unknown": "Δεν ξέρω",
     "next": "Επόμενο",
     "check": "Έλεγχος",
-    "continue": "Συνεχίζω",
+    "continue": "Συνέχεια",
     "close": "Κλείσιμο",
     "delete": "Διαγραφή",
-    "cancel": "Ματαίωση",
+    "cancel": "Ακύρωση",
     "restore": "Επαναφορά",
     "restoreAll": "Διαγραφή προόδου",
     "extraOptions": "Πρόσθετες επιλογές",
@@ -51,10 +51,10 @@ window.LANGUAGE_UI_STRINGS = {
     "unwantedWords": "Περιττές λέξεις",
     "knownWords": "Γνωστές",
     "knownWithCount": "Γνωστές ({count})",
-    "markMastered": "ξερω 100%",
+    "markMastered": "Το ξέρω 100%",
     "shuffleVerbs": "Ανακάτεμα ρημάτων",
-    "restartSession": "🔄 Επανεξετάστε τη συνεδρία ξανά",
-    "markSessionLearned": "🏅 Επισημάνετε τη συνεδρία ως διδασκόμενη",
+    "restartSession": "🔄 Επαναλάβετε τη συνεδρία από την αρχή",
+    "markSessionLearned": "🏅 Επισημάνετε τη συνεδρία ως μαθημένη",
     "chooseAnotherGroup": "Επιλέξτε μια άλλη ομάδα",
     "listen": "Ακρόαση",
     "listenPlural": "Ακούστε τον πληθυντικό",
@@ -66,8 +66,8 @@ window.LANGUAGE_UI_STRINGS = {
     "autoplayAriaOff": "{label} (αυτόματα: ανενεργή)",
     "disableAutoplay": "Απενεργοποιήστε την αυτόματη προφορά",
     "enableAutoplay": "Ενεργοποιήστε την αυτόματη προφορά",
-    "markUnwanted": "Επισήμανση ως περιττό",
-    "masteredWords": "100% γνωστό"
+    "markUnwanted": "Επισήμανση ως περιττή",
+    "masteredWords": "100% γνωστές"
   },
   "tools": {
     "problemShort": "Προβληματικές",
@@ -88,11 +88,11 @@ window.LANGUAGE_UI_STRINGS = {
   "hints": {
     "tapToReveal": "Πατήστε την κάρτα για να δείτε τη μετάφραση.",
     "chooseNextStep": "Επιλέξτε τι να κάνετε στη συνέχεια.",
-    "chooseModeOrReturn": "Επιλέξτε άλλη λειτουργία ή επιστρέψτε αργότερα για έλεγχο.",
+    "chooseModeOrReturn": "Επιλέξτε άλλη λειτουργία ή επιστρέψτε αργότερα για επανάληψη.",
     "trainingCard": "Κάρτα άσκησης {title}"
   },
   "card": {
-    "pluralLabel": "Πολλοί βλέπουν",
+    "pluralLabel": "Πληθ.",
     "spelling": "Ορθογραφία",
     "spellingVerbs": "Ορθογραφία · Ρήματα",
     "verbsShuffleTraining": "Ρήματα · Μικτή εξάσκηση",
@@ -100,8 +100,8 @@ window.LANGUAGE_UI_STRINGS = {
     "sessionComplete": "Η συνεδρία ολοκληρώθηκε!",
     "sessionLabel": "Συνεδρία",
     "lastSessionLabel": "Τελευταία συνεδρία",
-    "problemLabel": "Τα προβληματικά",
-    "levelCompleteTitle": "Εξοχος! Το επίπεδο {label} ολοκληρώθηκε! 🎉",
+    "problemLabel": "Προβληματικές λέξεις",
+    "levelCompleteTitle": "Εξαιρετικά! Το επίπεδο {label} ολοκληρώθηκε! 🎉",
     "levelCompleteDesc": "Έχετε μάθει όλες τις λέξεις σε αυτήν την ομάδα. Ώρα να κάνετε το επόμενο βήμα!",
     "noActiveWords": "Δεν υπάρχουν ενεργές λέξεις σε αυτήν την ομάδα.",
     "noCardsInSession": "Δεν υπάρχουν κάρτες σε αυτήν τη συνεδρία.",
@@ -129,41 +129,41 @@ window.LANGUAGE_UI_STRINGS = {
   "notices": {
     "chooseNextGroup": "Επιλέξτε την επόμενη ομάδα στο κύριο μενού.",
     "sessionReloaded": "Επαναφόρτωση της συνεδρίας με μικτή σειρά.",
-    "sessionMovedToKnown": "Τα ονόματα των συνεδριών μετακινήθηκαν σε γνωστά.",
+    "sessionMovedToKnown": "Οι λέξεις της συνεδρίας μεταφέρθηκαν στις γνωστές.",
     "verbShuffleOn": "Το ανακάτεμα ρημάτων ενεργοποιήθηκε.",
     "verbShuffleOff": "Το ανακάτεμα ρημάτων απενεργοποιήθηκε.",
     "spellingOn": "Η λειτουργία ορθογραφίας ενεργοποιήθηκε.",
     "spellingOff": "Η λειτουργία ορθογραφίας απενεργοποιήθηκε.",
     "showingKnown": "Δείχνουμε τις γνωστές κάρτες.",
-    "problemModeOff": "Προβληματική λειτουργία λέξης απενεργοποιημένη.",
+    "problemModeOff": "Η λειτουργία προβληματικών λέξεων απενεργοποιήθηκε.",
     "showingProblems": "Δείχνουμε τις προβληματικές λέξεις.",
     "noProblems": "Δεν υπάρχουν προβληματικές λέξεις.",
-    "errorLevelReduced": "Μειώθηκε το ποσοστό σφάλματος.",
-    "movedToKnown": "Το όνομα μεταφέρθηκε στο Γνωστό!",
-    "problemsFinishedMoved": "Προβληματικές λέξεις που μάθαμε. Το όνομα μεταφέρθηκε στο Γνωστό!",
-    "lastSessionDone": "Ολοκληρώθηκε ο έλεγχος της τελευταίας συνεδρίας.",
-    "continueLastSession": "Συνεχίζουμε να εξετάζουμε την τελευταία συνεδρία.",
-    "knownReviewDone": "Ολοκληρώθηκε η αναθεώρηση γνωστών λέξεων.",
-    "continueKnownReview": "Συνεχίζουμε να εξετάζουμε γνωστές λέξεις.",
+    "errorLevelReduced": "Μειώθηκε το επίπεδο λάθους.",
+    "movedToKnown": "Η λέξη μεταφέρθηκε στις γνωστές!",
+    "problemsFinishedMoved": "Μάθατε τις προβληματικές λέξεις. Η λέξη μεταφέρθηκε στις γνωστές!",
+    "lastSessionDone": "Η επανάληψη της τελευταίας συνεδρίας ολοκληρώθηκε.",
+    "continueLastSession": "Συνεχίζουμε την επανάληψη της τελευταίας συνεδρίας.",
+    "knownReviewDone": "Η επανάληψη των γνωστών λέξεων ολοκληρώθηκε.",
+    "continueKnownReview": "Συνεχίζουμε την επανάληψη των γνωστών λέξεων.",
     "noVerbToMark": "Δεν υπάρχουν ρήματα για σήμανση.",
     "verbMarkedKnown": "Το ρήμα σημειώθηκε ως γνωστό.",
     "noCardToMark": "Δεν υπάρχουν κάρτες για σήμανση.",
-    "markedKnown": "Σημειώθηκε ως γνωστό.",
+    "markedKnown": "Σημειώθηκε ως γνωστή.",
     "noCard": "Δεν υπάρχουν κάρτες για σήμανση.",
-    "answerRevealed": "Η απάντηση αποκαλύπτεται. Το όνομα παραμένει στη συνεδρία.",
-    "returnedToStudy": "Επέστρεψε στη λειτουργία εκμάθησης.",
-    "leftInProblems": "Αριστερά στην προβληματική ομάδα.",
-    "leftForReview": "Έμεινε για αναθεώρηση.",
+    "answerRevealed": "Η απάντηση εμφανίστηκε. Η λέξη παραμένει στη συνεδρία.",
+    "returnedToStudy": "Επιστρέψατε στη λειτουργία εκμάθησης.",
+    "leftInProblems": "Παρέμεινε στην ομάδα προβληματικών λέξεων.",
+    "leftForReview": "Έμεινε για επανάληψη.",
     "showingTimeReview": "Εμφάνιση: {label}.",
     "continueTimeReview": "Συνέχεια: {label}.",
     "enterAnswerFirst": "Πρώτα γράψτε τη σωστή απάντηση και πατήστε «Έλεγχος».",
-    "noCardForMastered": "Δεν υπάρχει κάρτα για προσθήκη στο 100% γνωστό.",
-    "addedMastered": "Το όνομα προστέθηκε στο 100% γνωστό.",
-    "alreadyMastered": "Το όνομα βρίσκεται ήδη στον 100% γνωστό κατάλογο.",
-    "noCardForUnwanted": "Δεν υπάρχει κάρτα για να επισημάνετε ως περιττή.",
+    "noCardForMastered": "Δεν υπάρχει κάρτα για προσθήκη στις 100% γνωστές.",
+    "addedMastered": "Η λέξη προστέθηκε στις 100% γνωστές.",
+    "alreadyMastered": "Η λέξη βρίσκεται ήδη στη λίστα των 100% γνωστών.",
+    "noCardForUnwanted": "Δεν υπάρχει κάρτα για επισήμανση ως περιττή.",
     "markedUnwanted": "Η λέξη επισημάνθηκε ως περιττή.",
-    "loadFailed": "Αποτυχία φόρτωσης καρτών. Φορτώνει ξανά τη σελίδα ή ελέγχει ότι όλα τα αρχεία δεδομένων είναι διαθέσιμα.",
-    "noCompletedSession": "Δεν υπάρχουν ολοκληρωμένες συνεδρίες για έλεγχο.",
+    "loadFailed": "Η φόρτωση των καρτών απέτυχε. Φορτώστε ξανά τη σελίδα ή ελέγξτε ότι όλα τα αρχεία δεδομένων είναι διαθέσιμα.",
+    "noCompletedSession": "Δεν υπάρχουν ολοκληρωμένες συνεδρίες για επανάληψη.",
     "showingLastSession": "Σας δείχνουμε την τελευταία ολοκληρωμένη συνεδρία.",
     "sessionArchivedNext": "Η τελευταία συνεδρία επισημάνθηκε ως μαθημένη. Η επόμενη συνεδρία φορτώθηκε.",
     "sessionArchived": "Η τελευταία συνεδρία επισημάνθηκε ως μαθημένη.",
@@ -178,7 +178,7 @@ window.LANGUAGE_UI_STRINGS = {
     "monthEmpty": "Δεν υπάρχουν μαθημένες λέξεις για τη μηνιαία ανασκόπηση.",
     "monthDone": "Η μηνιαία ανασκόπηση ολοκληρώθηκε.",
     "monthCount": "Λέξεις που μάθατε αυτόν τον μήνα: {count}",
-    "knownReviewDone": "Ολοκληρώθηκε η αναθεώρηση γνωστών λέξεων."
+    "knownReviewDone": "Η επανάληψη των γνωστών λέξεων ολοκληρώθηκε."
   },
   "lists": {
     "noUnwanted": "Δεν υπάρχουν περιττές λέξεις.",
@@ -210,7 +210,7 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "extra": {
     "wordManagement": "Διαχείριση λέξεων",
-    "statistics": "Στατιστική",
+    "statistics": "Στατιστικά",
     "settings": "Ρυθμίσεις"
   },
   "settings": {
@@ -249,14 +249,14 @@ window.LANGUAGE_UI_STRINGS = {
     "vowelsTitle": "Φωνήεντα — μακρά και βραχέα",
     "vowelsDesc": "Μακρά και βραχέα φωνήεντα με παραδείγματα.",
     "consonantsTitle": "Σύμφωνα και συνδυασμοί γραμμάτων",
-    "consonantsDesc": "Οι πιο σημαντικοί σύμφωνοι ήχοι για τον αρχάριο.",
-    "lessonProgress": "Μάθημα {lesson} · Μετάφρασε: {current} / {total}",
+    "consonantsDesc": "Οι πιο σημαντικοί ήχοι συμφώνων για αρχάριους.",
+    "lessonProgress": "Μάθημα {lesson} · Μεταφράστε: {current} / {total}",
     "exerciseProgress": "Μάθημα {lesson} · Άσκηση",
     "sections": {
       "grammar": "Γραμματική",
-      "exercise": "Ασκηση",
-      "translate": "Μεταφράζω",
-      "exerciseCombined": "Übung / Άσκηση",
+      "exercise": "Άσκηση",
+      "translate": "Μετάφραση",
+      "exerciseCombined": "Άσκηση",
       "dialogues": "Διάλογοι / προτάσεις",
       "words": "Λέξεις",
       "names": "Ονόματα",
@@ -272,19 +272,19 @@ window.LANGUAGE_UI_STRINGS = {
     "cta": {
       "tapNextCard": "Πατήστε την επόμενη κάρτα",
       "tapToRevealAnswer": "Πατήστε για να δείτε την απάντηση",
-      "tapContinue": "Πατήστε συνέχεια",
-      "transformSentence": "Αναθεωρήστε την πρόταση.",
+      "tapContinue": "Πατήστε για να συνεχίσετε",
+      "transformSentence": "Μετατρέψτε την πρόταση.",
       "transformThirdSingular": "Αλλάξτε την πρόταση σε 3ο ενικό πρόσωπο.",
       "transformFirstPlural": "Αλλάξτε την πρόταση σε 1ο πληθυντικό πρόσωπο."
     },
     "exerciseMeta": {
-      "fillCase": "Übung I - Χρησιμοποιήστε τη σωστή σύζευξη",
-      "chooseCasePlural": "Βάλε τη σωστή συζυγία και κάνε τον πληθυντικό!",
+      "fillCase": "Übung I — χρησιμοποιήστε τη σωστή πτώση",
+      "chooseCasePlural": "Βάλτε τη σωστή πτώση και σχηματίστε τον πληθυντικό!",
       "answerPlural": "Τώρα απαντήστε στον πληθυντικό.",
       "translate": "Übung II - μετάφραση",
-      "formDu": "Μορφή 1/3: Εσείς (ενικός αριθμός)",
-      "formIhr": "Μορφή 2/3: Εσείς (πληθυντικός)",
-      "formSie": "Φόρμα 3/3: Sie (αξιοπρεπή φόρμα)"
+      "formDu": "Τύπος 1/3: Εσύ (ενικός)",
+      "formIhr": "Τύπος 2/3: Εσείς (πληθυντικός)",
+      "formSie": "Τύπος 3/3: Sie (τύπος ευγενείας)"
     },
     "lessonItems": {
       "1": {
@@ -375,8 +375,8 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "plural": {
     "wordOne": "λέξη",
-    "wordsFew": "λόγια",
-    "wordsMany": "λόγια"
+    "wordsFew": "λέξεις",
+    "wordsMany": "λέξεις"
   },
   "spelling": {
     "writeNative": "Γράψτε στα ελληνικά",
@@ -394,8 +394,8 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "study": {
     "hints": {
-      "tapToOpenExplanation": "Κάντε κλικ στην κάρτα για να ανοίξετε την εξήγηση.",
-      "tapToRevealGerman": "Κάντε κλικ στην κάρτα για να δείτε τη γερμανική λέξη."
+      "tapToOpenExplanation": "Πατήστε την κάρτα για να ανοίξετε την εξήγηση.",
+      "tapToRevealGerman": "Πατήστε την κάρτα για να δείτε τη γερμανική λέξη."
     },
     "sections": {
       "mainIdea": "Κύρια ιδέα",
@@ -403,27 +403,27 @@ window.LANGUAGE_UI_STRINGS = {
       "examples": "Παραδείγματα",
       "comparison": "Σύγκριση",
       "tip": "Συμβουλή",
-      "important": "Σπουδαίος",
+      "important": "Σημαντικό",
       "mistakes": "Τυπικά λάθη",
-      "remember": "Θυμάμαι",
+      "remember": "Θυμηθείτε",
       "comparisonFocus": "Σημαντική σύγκριση",
       "comparisonBadge": "ΣΥΓΚΡΙΤΙΚΗ ΚΑΡΤΑ"
     },
     "table": {
-      "word": "Ονομα",
-      "meaning": "Εννοια",
-      "example": "Ένα παράδειγμα",
+      "word": "Λέξη",
+      "meaning": "Σημασία",
+      "example": "Παράδειγμα",
       "native": "GR",
       "german": "DE",
-      "mainMeaning": "Το κύριο νόημα",
-      "describes": "περιγράφει",
+      "mainMeaning": "Κύρια σημασία",
+      "describes": "Περιγράφει",
       "translation": "Μετάφραση"
     },
     "minimal": {
-      "tipLabel": "Ακρο:",
-      "pluralLabel": "ΠΟΛΟΙ",
-      "formsLabel": "Έντυπα:",
-      "noteLabel": "Ενδειξη:"
+      "tipLabel": "Συμβουλή:",
+      "pluralLabel": "ΠΛΗΘ.",
+      "formsLabel": "Τύποι:",
+      "noteLabel": "Σημείωση:"
     }
   },
   "premium": {
@@ -441,7 +441,7 @@ window.LANGUAGE_UI_STRINGS = {
     "loading": "Φόρτωση τιμών…",
     "processing": "Παρακαλώ περιμένετε…",
     "success": "Ευχαριστούμε! Το Premium ενεργοποιήθηκε.",
-    "pending": "Η πληρωμή επεξεργάζεται. Το Premium θα ενεργοποιηθεί μόλις επιβεβαιωθεί.",
+    "pending": "Η πληρωμή σας βρίσκεται υπό επεξεργασία. Το Premium θα ενεργοποιηθεί μόλις επιβεβαιωθεί η πληρωμή.",
     "error": "Η αγορά δεν ολοκληρώθηκε. Δοκιμάστε ξανά.",
     "unavailable": "Οι αγορές δεν είναι διαθέσιμες αυτή τη στιγμή. Ελέγξτε τη σύνδεση στο διαδίκτυο και το Google Play.",
     "unavailableIos": "Οι αγορές δεν είναι διαθέσιμες αυτή τη στιγμή. Ελέγξτε τη σύνδεση στο διαδίκτυο και το App Store.",

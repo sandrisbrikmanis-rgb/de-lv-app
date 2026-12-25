@@ -16,7 +16,7 @@ window.LANGUAGE_UI_STRINGS = {
     "shellLabel": "Německo-české kartičky"
   },
   "menu": {
-    "mainNav": "Hlavní menu",
+    "mainNav": "Hlavní nabídka",
     "course": "Kurz",
     "sentences": "Věty",
     "verbs": "Slovesa",
@@ -28,12 +28,12 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "nav": {
     "backHome": "Návrat do hlavní nabídky",
-    "changeLanguage": "Změňte svůj rodný jazyk",
+    "changeLanguage": "Změnit rodný jazyk",
     "howItWorks": "Jak to funguje?",
     "quickTools": "Rychlé nástroje"
   },
   "buttons": {
-    "known": "Vím správně",
+    "known": "Vím",
     "unknown": "Nevím",
     "next": "Dále",
     "check": "Zkontrolovat",
@@ -53,11 +53,11 @@ window.LANGUAGE_UI_STRINGS = {
     "knownWithCount": "Známá ({count})",
     "markMastered": "Vím na 100%",
     "shuffleVerbs": "Zamíchat slovesa",
-    "restartSession": "🔄 Zopakujte si relaci",
-    "markSessionLearned": "🏅 Označte relaci jako odučenou",
-    "chooseAnotherGroup": "Vyberte jinou skupinu",
+    "restartSession": "🔄 Projít relaci znovu",
+    "markSessionLearned": "🏅 Označit relaci jako naučenou",
+    "chooseAnotherGroup": "Vybrat jinou skupinu",
     "listen": "Poslechnout",
-    "listenPlural": "Poslouchejte množné číslo",
+    "listenPlural": "Poslechnout množné číslo",
     "listenWithWord": "Poslechnout: {word}",
     "autoplayOn": "Automatická výslovnost zapnuta",
     "autoplayOff": "Automatická výslovnost vypnuta",
@@ -67,7 +67,7 @@ window.LANGUAGE_UI_STRINGS = {
     "disableAutoplay": "Vypnout automatickou výslovnost",
     "enableAutoplay": "Zapnout automatickou výslovnost",
     "markUnwanted": "Označit jako nepotřebné",
-    "masteredWords": "100% známo"
+    "masteredWords": "100% známá"
   },
   "tools": {
     "problemShort": "Problémová",
@@ -86,26 +86,26 @@ window.LANGUAGE_UI_STRINGS = {
     "nativeToDe": "🔄 {code} ➔ DE"
   },
   "hints": {
-    "tapToReveal": "Klepnutím na kartu zobrazíte překlad.",
+    "tapToReveal": "Klepnutím na kartičku zobrazíte překlad.",
     "chooseNextStep": "Vyberte, co dělat dál.",
-    "chooseModeOrReturn": "Vyberte jiný režim nebo se vraťte později ke kontrole.",
-    "trainingCard": "{title} cvičební karta"
+    "chooseModeOrReturn": "Vyberte jiný režim nebo se vraťte později k opakování.",
+    "trainingCard": "Kartička cvičení: {title}"
   },
   "card": {
-    "pluralLabel": "Množné č.",
+    "pluralLabel": "Mn. č.",
     "spelling": "Pravopis",
     "spellingVerbs": "Pravopis · Slovesa",
     "verbsShuffleTraining": "Slovesa · Smíšený trénink",
     "answerPrefix": "Odpověď:",
     "sessionComplete": "Relace dokončena!",
-    "sessionLabel": "Sezení",
-    "lastSessionLabel": "Poslední sezení",
-    "problemLabel": "Těch problémových",
+    "sessionLabel": "Relace",
+    "lastSessionLabel": "Poslední relace",
+    "problemLabel": "Problémová slova",
     "levelCompleteTitle": "Vynikající! Úroveň {label} je dokončena! 🎉",
     "levelCompleteDesc": "Naučili jste se všechna slova v této skupině. Čas udělat další krok!",
     "noActiveWords": "V této skupině nejsou žádná aktivní slova.",
-    "noCardsInSession": "V této relaci nejsou žádné karty.",
-    "cardNotFound": "Karta nenalezena"
+    "noCardsInSession": "V této relaci nejsou žádné kartičky.",
+    "cardNotFound": "Kartička nenalezena"
   },
   "verb": {
     "infinitive": "Infinitiv",
@@ -121,50 +121,50 @@ window.LANGUAGE_UI_STRINGS = {
     "writePastParticiple": "Napište tvar Partizip II",
     "guessPastParticiple": "Hádejte tvar Partizip II",
     "translationPrefix": "Překlad:",
-    "hintTapAnswer": "Klepnutím na kartu zobrazíte odpověď.",
-    "hintTapSwitch": "Klepnutím na kartu přepnete tvar.",
+    "hintTapAnswer": "Klepnutím na kartičku zobrazíte odpověď.",
+    "hintTapSwitch": "Klepnutím na kartičku přepnete tvar.",
     "hintSessionProgress": "{label}: {current} / {total}. {tap}",
     "noShuffleForms": "Toto sloveso nemá dost tvarů k zamíchání."
   },
   "notices": {
     "chooseNextGroup": "Vyberte další skupinu v hlavní nabídce.",
-    "sessionReloaded": "Relace znovu načtena se smíšeným pořadím.",
-    "sessionMovedToKnown": "Názvy relací přesunuty na známé.",
+    "sessionReloaded": "Relace byla znovu načtena v náhodném pořadí.",
+    "sessionMovedToKnown": "Slova z relace byla přesunuta mezi známá.",
     "verbShuffleOn": "Míchání sloves zapnuto.",
     "verbShuffleOff": "Míchání sloves vypnuto.",
     "spellingOn": "Režim pravopisu je zapnutý.",
     "spellingOff": "Režim pravopisu je vypnutý.",
-    "showingKnown": "Ukazujeme známé karty.",
+    "showingKnown": "Zobrazujeme známé kartičky.",
     "problemModeOff": "Režim problémových slov je vypnutý.",
-    "showingProblems": "Ukazujeme problematická slova.",
+    "showingProblems": "Zobrazujeme problémová slova.",
     "noProblems": "Žádná problémová slova.",
-    "errorLevelReduced": "Snížená chybovost.",
-    "movedToKnown": "Slovo bylo přesunuto na Známé!",
-    "problemsFinishedMoved": "Naučená problémová slova. Slovo bylo přesunuto na Známé!",
-    "lastSessionDone": "Kontrola posledního sezení dokončena.",
-    "continueLastSession": "Pokračujeme v hodnocení posledního sezení.",
-    "knownReviewDone": "Přehled známých slov dokončen.",
-    "continueKnownReview": "Pokračujeme v kontrole známých slov.",
+    "errorLevelReduced": "Úroveň chyb byla snížena.",
+    "movedToKnown": "Slovo bylo přesunuto mezi známá!",
+    "problemsFinishedMoved": "Problémová slova jsou naučená. Slovo bylo přesunuto mezi známá!",
+    "lastSessionDone": "Opakování poslední relace bylo dokončeno.",
+    "continueLastSession": "Pokračujeme v opakování poslední relace.",
+    "knownReviewDone": "Opakování známých slov bylo dokončeno.",
+    "continueKnownReview": "Pokračujeme v opakování známých slov.",
     "noVerbToMark": "Nejsou žádná slovesa k označení.",
     "verbMarkedKnown": "Sloveso je označeno jako známé.",
-    "noCardToMark": "Nejsou zde žádné karty k označení.",
+    "noCardToMark": "Nejsou zde žádné kartičky k označení.",
     "markedKnown": "Označeno jako známé.",
-    "noCard": "Nejsou zde žádné karty k označení.",
+    "noCard": "Není zde žádná kartička k označení.",
     "answerRevealed": "Odpověď je odhalena. Slovo zůstává v relaci.",
     "returnedToStudy": "Návrat do režimu učení.",
-    "leftInProblems": "Vlevo v problematické skupině.",
-    "leftForReview": "Necháno k revizi.",
+    "leftInProblems": "Ponecháno ve skupině problémových slov.",
+    "leftForReview": "Ponecháno k opakování.",
     "showingTimeReview": "Zobrazuje se: {label}.",
     "continueTimeReview": "Pokračování: {label}.",
     "enterAnswerFirst": "Nejprve napište správnou odpověď a klepněte na „Zkontrolovat“.",
-    "noCardForMastered": "Neexistuje žádná karta, kterou by bylo možné přidat ke 100% známosti.",
-    "addedMastered": "Slovo přidáno ke 100% známému.",
-    "alreadyMastered": "Slovo je již ve 100% známém seznamu.",
-    "noCardForUnwanted": "Neexistuje žádná karta, kterou by bylo možné označit jako nepotřebnou.",
+    "noCardForMastered": "Není zde žádná kartička, kterou by bylo možné přidat mezi 100% známá slova.",
+    "addedMastered": "Slovo bylo přidáno mezi 100% známá.",
+    "alreadyMastered": "Slovo už je v seznamu 100% známých slov.",
+    "noCardForUnwanted": "Není zde žádná kartička, kterou by bylo možné označit jako nepotřebnou.",
     "markedUnwanted": "Slovo označeno jako nepotřebné.",
-    "loadFailed": "Karty se nepodařilo načíst. Znovu načte stránku nebo zkontroluje dostupnost všech datových souborů.",
-    "noCompletedSession": "Nejsou žádné dokončené relace ke kontrole.",
-    "showingLastSession": "Ukážeme vám poslední dokončenou relaci.",
+    "loadFailed": "Kartičky se nepodařilo načíst. Načtěte stránku znovu nebo zkontrolujte, zda jsou dostupné všechny datové soubory.",
+    "noCompletedSession": "Není zde žádná dokončená relace k zopakování.",
+    "showingLastSession": "Zobrazujeme poslední dokončenou relaci.",
     "sessionArchivedNext": "Poslední relace označena jako naučená. Načtena další relace.",
     "sessionArchived": "Poslední relace označena jako naučená.",
     "pressBackAgainToExit": "Stiskněte znovu pro ukončení"
@@ -178,7 +178,7 @@ window.LANGUAGE_UI_STRINGS = {
     "monthEmpty": "Pro měsíční přehled nejsou žádná naučená slova.",
     "monthDone": "Měsíční přehled dokončen.",
     "monthCount": "Slova naučená tento měsíc: {count}",
-    "knownReviewDone": "Přehled známých slov dokončen."
+    "knownReviewDone": "Opakování známých slov bylo dokončeno."
   },
   "lists": {
     "noUnwanted": "Žádná nepotřebná slova.",
@@ -186,7 +186,7 @@ window.LANGUAGE_UI_STRINGS = {
     "noMastered": "Neexistují žádná 100% známá slova."
   },
   "restore": {
-    "ariaLabel": "Potvrďte smazání veškerého postupu",
+    "ariaLabel": "Potvrďte smazání veškerého pokroku",
     "warning": "Pozor! Veškerý pokrok v učení a historie slov budou trvale smazány."
   },
   "info": {
@@ -194,17 +194,17 @@ window.LANGUAGE_UI_STRINGS = {
     "directionTitle": "Směr překladu",
     "directionBody": "Klepnutím přepnete mezi <strong>DE→{code}</strong> a <strong>{code}→DE</strong>.",
     "problemTitle": "Problémová slova",
-    "problemBody": "Klepněte na <strong>Problémová</strong> a procvičujte slova, ve kterých jste chybovali. „Nevím“ přidá slovo do tohoto seznamu; v tomto režimu „Vím správně“ snižuje jeho úroveň chyb.",
+    "problemBody": "Klepněte na <strong>Problémová</strong> a procvičujte slova, ve kterých jste chybovali. „Nevím“ přidá slovo do tohoto seznamu; v tomto režimu „Vím“ snižuje jeho úroveň chyb.",
     "spellingTitle": "Pravopis",
     "spellingBody": "Klepněte na <strong>Pravopis</strong> a před zobrazením odpovědi napište slovo sami.",
-    "intensityTitle": "Intenzita sezení",
-    "intensityBody": "Vyberte, kolik slov se naučit v jednom sezení: <strong>Snadný · 10</strong>, <strong>Normální · 20</strong> nebo <strong>Intenzivní · 30</strong>.",
+    "intensityTitle": "Intenzita relace",
+    "intensityBody": "Vyberte, kolik slov se chcete naučit v jedné relaci: <strong>Snadný · 10</strong>, <strong>Normální · 20</strong> nebo <strong>Intenzivní · 30</strong>.",
     "listeningTitle": "Poslech",
-    "listeningBody": "Klepnutím na ikonu reproduktoru na kartě uslyšíte výslovnost.",
+    "listeningBody": "Klepnutím na ikonu reproduktoru na kartičce uslyšíte výslovnost.",
     "unwantedTitle": "Nepotřebná slova",
-    "unwantedBody": "Klepněte na přeškrtnuté oko v rohu karty a slovo zmizí ze sezení. Vrátit ho můžete v „Další možnosti“.",
+    "unwantedBody": "Klepněte na přeškrtnuté oko v rohu kartičky a slovo zmizí z relace. Vrátit ho můžete v části „Další možnosti“.",
     "answersTitle": "Odpovědi",
-    "answersBody": "<strong>Vím správně</strong> — znáte odpověď. <strong>Nevím</strong> — pomůže zapamatovat si a přidá slovo mezi problémová. <strong>Dále</strong> — přeskočí bez hodnocení.",
+    "answersBody": "<strong>Vím</strong> — znáte odpověď. <strong>Nevím</strong> — pomůže vám si slovo zapamatovat a přidá ho mezi problémová. <strong>Dále</strong> — přeskočí bez hodnocení.",
     "extraTitle": "Další možnosti",
     "extraBody": "Otevřete <strong>Další možnosti</strong> a uvidíte týdenní a měsíční přehled, známá slova a můžete vrátit skrytá slova."
   },
@@ -249,31 +249,31 @@ window.LANGUAGE_UI_STRINGS = {
     "vowelsTitle": "Dlouhé a krátké samohlásky",
     "vowelsDesc": "Dlouhé a krátké samohlásky s příklady.",
     "consonantsTitle": "Souhlásky a kombinace písmen",
-    "consonantsDesc": "Nejdůležitější souhláskové zvuky pro začátečníky.",
-    "lessonProgress": "Lekce {lesson} · Přelož: {current} / {total}",
+    "consonantsDesc": "Nejdůležitější souhlásky pro začátečníky.",
+    "lessonProgress": "Lekce {lesson} · Přeložte: {current} / {total}",
     "exerciseProgress": "Lekce {lesson} · Cvičení",
     "sections": {
       "grammar": "Gramatika",
       "exercise": "Cvičení",
       "translate": "Přeložit",
-      "exerciseCombined": "Übung / Cvičení",
+      "exerciseCombined": "Cvičení",
       "dialogues": "Dialogy / věty",
       "words": "Slova",
       "names": "Jména",
       "reading": "Text / čtení"
     },
     "hints": {
-      "tapToRevealAnswer": "Klepnutím na kartu zobrazíte odpověď.",
-      "tapToContinue": "Pokračujte klepnutím na kartu.",
-      "tapToRevealGerman": "Klepnutím na kartu zobrazíte německý překlad.",
-      "tapNextStep": "Klepnutím na kartu přejděte k dalšímu kroku.",
-      "exerciseCardAria": "{title} cvičební karta"
+      "tapToRevealAnswer": "Klepnutím na kartičku zobrazíte odpověď.",
+      "tapToContinue": "Pokračujte klepnutím na kartičku.",
+      "tapToRevealGerman": "Klepnutím na kartičku zobrazíte německý překlad.",
+      "tapNextStep": "Klepnutím na kartičku přejdete k dalšímu kroku.",
+      "exerciseCardAria": "Kartička cvičení: {title}"
     },
     "cta": {
-      "tapNextCard": "Klepněte na další kartu",
+      "tapNextCard": "Klepněte na další kartičku",
       "tapToRevealAnswer": "Klepnutím zobrazíte odpověď",
-      "tapContinue": "Klepněte na tlačítko Pokračovat",
-      "transformSentence": "Opravte větu.",
+      "tapContinue": "Pokračujte klepnutím",
+      "transformSentence": "Změňte větu.",
       "transformThirdSingular": "Změňte větu na 3. osobu jednotného čísla.",
       "transformFirstPlural": "Změňte větu na 1. osobu množného čísla."
     },
@@ -282,9 +282,9 @@ window.LANGUAGE_UI_STRINGS = {
       "chooseCasePlural": "Doplňte správný pád a vytvořte množné číslo!",
       "answerPlural": "Nyní odpovězte v množném čísle.",
       "translate": "Cvičení II – překlad",
-      "formDu": "Forma 1/3: Ty (jednotné číslo)",
-      "formIhr": "Forma 2/3: vy (množné číslo)",
-      "formSie": "Forma 3/3: Sie (zdvořilá forma)"
+      "formDu": "Tvar 1/3: ty (jednotné číslo)",
+      "formIhr": "Tvar 2/3: vy (množné číslo)",
+      "formSie": "Tvar 3/3: Sie (zdvořilý tvar)"
     },
     "lessonItems": {
       "1": {
@@ -374,9 +374,9 @@ window.LANGUAGE_UI_STRINGS = {
     }
   },
   "plural": {
-    "wordOne": "Slovo",
-    "wordsFew": "Slova",
-    "wordsMany": "Slova"
+    "wordOne": "slovo",
+    "wordsFew": "slova",
+    "wordsMany": "slov"
   },
   "spelling": {
     "writeNative": "Pište česky",
@@ -394,20 +394,20 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "study": {
     "hints": {
-      "tapToOpenExplanation": "Kliknutím na kartu otevřete vysvětlení.",
-      "tapToRevealGerman": "Kliknutím na kartu zobrazíte německé slovo."
+      "tapToOpenExplanation": "Klepnutím na kartičku otevřete vysvětlení.",
+      "tapToRevealGerman": "Klepnutím na kartičku zobrazíte německé slovo."
     },
     "sections": {
       "mainIdea": "Hlavní myšlenka",
       "explanation": "Vysvětlení",
       "examples": "Příklady",
       "comparison": "Srovnání",
-      "tip": "Poradenství",
+      "tip": "Tip",
       "important": "Důležité",
       "mistakes": "Typické chyby",
       "remember": "Pamatujte si",
       "comparisonFocus": "Důležité srovnání",
-      "comparisonBadge": "SROVNÁVACÍ KARTA"
+      "comparisonBadge": "SROVNÁVACÍ KARTIČKA"
     },
     "table": {
       "word": "Slovo",
@@ -421,9 +421,9 @@ window.LANGUAGE_UI_STRINGS = {
     },
     "minimal": {
       "tipLabel": "Tip:",
-      "pluralLabel": "MNOHO",
-      "formsLabel": "Formuláře:",
-      "noteLabel": "Indikace:"
+      "pluralLabel": "MN. Č.",
+      "formsLabel": "Tvary:",
+      "noteLabel": "Poznámka:"
     }
   },
   "premium": {

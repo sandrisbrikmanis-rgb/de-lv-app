@@ -6,22 +6,22 @@ window.LANGUAGE_UI_STRINGS = {
     "ariaLabel": "Duke u ngarkuar"
   },
   "languageSelect": {
-    "title": "Zgjidhni gjuhën",
+    "title": "Zgjidh gjuhën",
     "footer": "Mëso gjermanisht",
     "ariaLabel": "Zgjedhja e gjuhës"
   },
   "app": {
     "title": "Gjermanisht • SQ-DE",
-    "subtitle": "Udhëzuesi juaj inteligjent i gjermanishtes sipas niveleve",
+    "subtitle": "Udhëzuesi yt inteligjent i gjermanishtes sipas niveleve",
     "shellLabel": "Karta gjermanisht-shqip"
   },
   "menu": {
-    "mainNav": "Menuja kryesore",
+    "mainNav": "Menyja kryesore",
     "course": "Kursi",
     "sentences": "Fjalitë",
     "verbs": "Folje",
     "chooseGroup": "Zgjidh një grup",
-    "learningModes": "Mënyrat e mësimit"
+    "learningModes": "Modalitetet e mësimit"
   },
   "groups": {
     "sentences": "Fjalitë"
@@ -37,7 +37,7 @@ window.LANGUAGE_UI_STRINGS = {
     "unknown": "Nuk e di",
     "next": "Tjetra",
     "check": "Kontrollo",
-    "continue": "Vazhdoj",
+    "continue": "Vazhdo",
     "close": "Mbyll",
     "delete": "Fshi",
     "cancel": "Anulo",
@@ -53,7 +53,7 @@ window.LANGUAGE_UI_STRINGS = {
     "knownWithCount": "Të njohura ({count})",
     "markMastered": "E di 100%",
     "shuffleVerbs": "Përziej foljet",
-    "restartSession": "🔄 Përsërit seancën përsëri",
+    "restartSession": "🔄 Përsërit seancën nga e para",
     "markSessionLearned": "🏅 Shëno seancën si të mësuar",
     "chooseAnotherGroup": "Zgjidh një grup tjetër",
     "listen": "Dëgjo",
@@ -67,12 +67,12 @@ window.LANGUAGE_UI_STRINGS = {
     "disableAutoplay": "Çaktivizo shqiptimin automatik",
     "enableAutoplay": "Aktivizo shqiptimin automatik",
     "markUnwanted": "Shëno si të panevojshme",
-    "masteredWords": "100% i njohur"
+    "masteredWords": "100% të njohura"
   },
   "tools": {
     "problemShort": "Problematike",
     "problemFull": "Fjalë problematike",
-    "problemWithCount": "Fjalët e problemit ({count})",
+    "problemWithCount": "Fjalë problematike ({count})",
     "spellingShort": "Drejtshkrimi",
     "spellingFull": "Drejtshkrimi"
   },
@@ -88,23 +88,23 @@ window.LANGUAGE_UI_STRINGS = {
   "hints": {
     "tapToReveal": "Prek kartën për të parë përkthimin.",
     "chooseNextStep": "Zgjidh se çfarë do të bësh më pas.",
-    "chooseModeOrReturn": "Zgjidh një modalitet tjetër ose kthehu për ta riprodhuar më vonë.",
-    "trainingCard": "Fleta E ushtrimeve {title}"
+    "chooseModeOrReturn": "Zgjidh një modalitet tjetër ose kthehu më vonë për përsëritje.",
+    "trainingCard": "Karta e ushtrimit {title}"
   },
   "card": {
-    "pluralLabel": "Lm.",
+    "pluralLabel": "Shm.",
     "spelling": "Drejtshkrimi",
     "spellingVerbs": "Drejtshkrimi · Folje",
     "verbsShuffleTraining": "Folje · Ushtrim i përzier",
     "answerPrefix": "Përgjigjja:",
-    "sessionComplete": "Seanca mbaron.",
+    "sessionComplete": "Seanca përfundoi!",
     "sessionLabel": "Seanca",
-    "lastSessionLabel": "Seanca e _fundit",
-    "problemLabel": "Problematike",
-    "levelCompleteTitle": "Shkëlqyeshëm! {label} niveli u përfundua! 🎉",
+    "lastSessionLabel": "Seanca e fundit",
+    "problemLabel": "Fjalë problematike",
+    "levelCompleteTitle": "Shkëlqyeshëm! Niveli {label} u përfundua! 🎉",
     "levelCompleteDesc": "Ke zotëruar të gjitha fjalët e këtij grupi. Është koha për të hedhur hapin tjetër!",
     "noActiveWords": "Nuk ka fjalë aktive në këtë grup.",
-    "noCardsInSession": "Nuk ka libra në këtë seancë.",
+    "noCardsInSession": "Nuk ka karta në këtë seancë.",
     "cardNotFound": "Karta nuk u gjet"
   },
   "verb": {
@@ -113,7 +113,7 @@ window.LANGUAGE_UI_STRINGS = {
     "imperfectIndicative": "Präteritum",
     "imperfectSubjunctive": "Konjunktiv II",
     "pastParticiple": "Partizip II",
-    "infinitiv": "Pafundësi",
+    "infinitiv": "Paskajore",
     "writeInfinitive": "Shkruaj paskajoren",
     "guessInfinitive": "Gjej paskajoren",
     "writeImperfect": "Shkruaj formën Präteritum",
@@ -127,47 +127,47 @@ window.LANGUAGE_UI_STRINGS = {
     "noShuffleForms": "Kjo folje nuk ka mjaft forma për t'u përzier."
   },
   "notices": {
-    "chooseNextGroup": "Zgjidhni grupin tjetër nga menyja kryesore.",
-    "sessionReloaded": "Seanca është ringarkuar në mënyrë të përzier.",
+    "chooseNextGroup": "Zgjidh grupin tjetër nga menyja kryesore.",
+    "sessionReloaded": "Seanca u ringarkua me renditje të përzier.",
     "sessionMovedToKnown": "Fjalët e seancës janë zhvendosur tek ato të njohura.",
     "verbShuffleOn": "Përzierja e foljeve është aktive.",
     "verbShuffleOff": "Përzierja e foljeve është joaktive.",
-    "spellingOn": "Mënyra e drejtshkrimit është aktive.",
-    "spellingOff": "Mënyra e drejtshkrimit është joaktive.",
-    "showingKnown": "Shfaqim libra të famshëm.",
+    "spellingOn": "Modaliteti i drejtshkrimit është aktiv.",
+    "spellingOff": "Modaliteti i drejtshkrimit është joaktiv.",
+    "showingKnown": "Shfaqim kartat e njohura.",
     "problemModeOff": "Modaliteti i fjalëve problematike u çaktivizua.",
     "showingProblems": "Shfaqim fjalë problematike.",
-    "noProblems": "Nuk ka fjalë të mundimshme.",
-    "errorLevelReduced": "Shkalla e gabimit është zvogëluar.",
-    "movedToKnown": "Fjala është zhvendosur në të famshme!",
-    "problemsFinishedMoved": "Fjalë problematike të zotëruara. Fjala është zhvendosur në të famshme!",
-    "lastSessionDone": "Rinisja e seancës së fundit përfundoi.",
+    "noProblems": "Nuk ka fjalë problematike.",
+    "errorLevelReduced": "Niveli i gabimit u ul.",
+    "movedToKnown": "Fjala u zhvendos tek ato të njohura!",
+    "problemsFinishedMoved": "Fjalët problematike u mësuan. Fjala u zhvendos tek ato të njohura!",
+    "lastSessionDone": "Përsëritja e seancës së fundit përfundoi.",
     "continueLastSession": "Vazhdojmë me përsëritjen e seancës së fundit.",
-    "knownReviewDone": "Shqyrtimi i fjalëve të njohura ka përfunduar.",
-    "continueKnownReview": "Vazhdojmë të përsërisim ​​fjalë të njohura.",
+    "knownReviewDone": "Përsëritja e fjalëve të njohura përfundoi.",
+    "continueKnownReview": "Vazhdojmë me përsëritjen e fjalëve të njohura.",
     "noVerbToMark": "Nuk ka folje për t'u shënuar.",
     "verbMarkedKnown": "Folja u shënua si e njohur.",
-    "noCardToMark": "Nuk ka karta të shënuara.",
+    "noCardToMark": "Nuk ka karta për t'u shënuar.",
     "markedKnown": "U shënua si e njohur.",
-    "noCard": "Nuk ka karta të shënuara.",
-    "answerRevealed": "Përgjigja është zbuluar. Fjala mbetet në seancë.",
-    "returnedToStudy": "Kthehuni në modalitetin e të mësuarit.",
-    "leftInProblems": "Mbetja në grupin problematik.",
-    "leftForReview": "Lihet për t 'u përsëritur.",
+    "noCard": "Nuk ka karta për t'u shënuar.",
+    "answerRevealed": "Përgjigjja u zbulua. Fjala mbetet në seancë.",
+    "returnedToStudy": "U ktheve në modalitetin e mësimit.",
+    "leftInProblems": "Mbeti në grupin problematik.",
+    "leftForReview": "U la për përsëritje.",
     "showingTimeReview": "Shfaqim: {label}.",
     "continueTimeReview": "Vazhdojmë: {label}.",
     "enterAnswerFirst": "Fillimisht shkruaj përgjigjen e saktë dhe prek “Kontrollo”.",
-    "noCardForMastered": "Nuk ka kartë të njohur për t 'u shtuar në 100%.",
-    "addedMastered": "Fjala u shtua në 100% të njohur.",
-    "alreadyMastered": "Fjala është tashmë në listë 100% e njohur.",
+    "noCardForMastered": "Nuk ka kartë për t'u shtuar te fjalët e njohura 100%.",
+    "addedMastered": "Fjala u shtua te fjalët e njohura 100%.",
+    "alreadyMastered": "Fjala është tashmë në listën e fjalëve të njohura 100%.",
     "noCardForUnwanted": "Nuk ka kartë për ta shënuar si të panevojshme.",
     "markedUnwanted": "Fjala u shënua si e panevojshme.",
-    "loadFailed": "Nuk ka karta të ngarkuara. Përditëso faqen ose kontrollo disponueshmërinë e skedarëve të të dhënave.",
-    "noCompletedSession": "Nuk ka seanca të përfunduara për të rifilluar.",
-    "showingLastSession": "Prezantojmë seancën e fundit të përfunduar.",
+    "loadFailed": "Kartat nuk u ngarkuan. Ringarko faqen ose kontrollo nëse të gjithë skedarët e të dhënave janë të disponueshëm.",
+    "noCompletedSession": "Nuk ka seanca të përfunduara për t'u përsëritur.",
+    "showingLastSession": "Shfaqim seancën e fundit të përfunduar.",
     "sessionArchivedNext": "Seanca e fundit është shënuar si e mësuar. Seanca tjetër është ngarkuar.",
     "sessionArchived": "Seanca e fundit është shënuar si e mësuar.",
-    "pressBackAgainToExit": "Shtypni përsëri për të dalë"
+    "pressBackAgainToExit": "Shtyp përsëri për të dalë"
   },
   "review": {
     "weekLabel": "Përmbledhje javore",
@@ -178,7 +178,7 @@ window.LANGUAGE_UI_STRINGS = {
     "monthEmpty": "Nuk ka fjalë të mësuara për përmbledhjen mujore.",
     "monthDone": "Përmbledhja mujore përfundoi.",
     "monthCount": "Fjalë të mësuara këtë muaj: {count}",
-    "knownReviewDone": "Shqyrtimi i fjalëve të njohura ka përfunduar."
+    "knownReviewDone": "Përsëritja e fjalëve të njohura përfundoi."
   },
   "lists": {
     "noUnwanted": "Nuk ka fjalë të panevojshme.",
@@ -186,7 +186,7 @@ window.LANGUAGE_UI_STRINGS = {
     "noMastered": "Nuk ka fjalë të njohura 100%."
   },
   "restore": {
-    "ariaLabel": "Konfirmo fshirjen e të gjithë ecurisë",
+    "ariaLabel": "Konfirmo fshirjen e të gjithë progresit",
     "warning": "Kujdes! I gjithë progresi i mësimit dhe historia e fjalëve do të fshihen përgjithmonë."
   },
   "info": {
@@ -194,7 +194,7 @@ window.LANGUAGE_UI_STRINGS = {
     "directionTitle": "Drejtimi i përkthimit",
     "directionBody": "Prek për të kaluar ndërmjet <strong>DE→{code}</strong> dhe <strong>{code}→DE</strong>.",
     "problemTitle": "Fjalë problematike",
-    "problemBody": "Prek <strong>Problematike</strong> për të ushtruar fjalët ku ke gabuar. “Nuk e di” e shton fjalën në këtë listë; në këtë mënyrë “E di” ul nivelin e gabimit.",
+    "problemBody": "Prek <strong>Problematike</strong> për të ushtruar fjalët ku ke gabuar. “Nuk e di” e shton fjalën në këtë listë; në këtë modalitet “E di” ul nivelin e gabimit.",
     "spellingTitle": "Drejtshkrimi",
     "spellingBody": "Prek <strong>Drejtshkrimi</strong> për ta shkruar vetë fjalën para se të shfaqet përgjigjja.",
     "intensityTitle": "Intensiteti i seancës",
@@ -202,7 +202,7 @@ window.LANGUAGE_UI_STRINGS = {
     "listeningTitle": "Dëgjimi",
     "listeningBody": "Prek ikonën e altoparlantit në kartë për të dëgjuar shqiptimin.",
     "unwantedTitle": "Fjalë të panevojshme",
-    "unwantedBody": "Prek syrin e vizuar në cep të kartës dhe fjala zhduket nga seanca. Mund ta rikthesh te “Opsione të tjera”.",
+    "unwantedBody": "Prek syrin e prerë me vijë në cep të kartës dhe fjala zhduket nga seanca. Mund ta rikthesh te “Opsione të tjera”.",
     "answersTitle": "Përgjigjet",
     "answersBody": "<strong>E di</strong> — e di përgjigjen. <strong>Nuk e di</strong> — të ndihmon të kujtosh dhe e shton fjalën te problematiket. <strong>Tjetra</strong> — kalon pa vlerësim.",
     "extraTitle": "Opsione të tjera",
@@ -210,14 +210,14 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "extra": {
     "wordManagement": "Menaxhimi i fjalëve",
-    "statistics": "Gjendja",
+    "statistics": "Statistikat",
     "settings": "Cilësimet"
   },
   "settings": {
     "appLanguage": "Gjuha e aplikacionit",
-    "rateApp": "Vlerësoni aplikacionin",
-    "shareApp": "Rekomandojeni te një mik",
-    "shareText": "Po mësoj gjermanisht me aplikacionin X - Orbiglot. Provojeni edhe ju: {url}"
+    "rateApp": "Vlerëso aplikacionin",
+    "shareApp": "Rekomandoje te një mik",
+    "shareText": "Po mësoj gjermanisht me aplikacionin X - Orbiglot. Provoje edhe ti: {url}"
   },
   "kurss": {
     "panelLabel": "Kursi",
@@ -249,42 +249,42 @@ window.LANGUAGE_UI_STRINGS = {
     "vowelsTitle": "Zanoret — të gjata dhe të shkurtra",
     "vowelsDesc": "Zanore të gjata dhe të shkurtra me shembuj.",
     "consonantsTitle": "Bashkëtingëlloret dhe kombinimet e shkronjave",
-    "consonantsDesc": "Tingujt më të rëndësishëm konsonantë për fillestarët.",
+    "consonantsDesc": "Tingujt bashkëtingëllorë më të rëndësishëm për fillestarët.",
     "lessonProgress": "Mësimi {lesson} · Përkthe: {current} / {total}",
     "exerciseProgress": "Mësimi {lesson} · Ushtrim",
     "sections": {
       "grammar": "Gramatikë",
-      "exercise": "Ushtrime",
-      "translate": "Përkthyesi",
-      "exerciseCombined": "Übung / Ushtrime",
+      "exercise": "Ushtrim",
+      "translate": "Përkthim",
+      "exerciseCombined": "Ushtrime",
       "dialogues": "Dialogë / fjali",
       "words": "Fjalë",
       "names": "Emra",
       "reading": "Tekst / lexim"
     },
     "hints": {
-      "tapToRevealAnswer": "Prekni kartën për të parë përgjigjen.",
-      "tapToContinue": "Shtyp një kartë për të vazhduar.",
-      "tapToRevealGerman": "Prekni kartën për të parë përkthimin në gjermanisht.",
-      "tapNextStep": "Prekni kartën për të vazhduar në hapin tjetër.",
-      "exerciseCardAria": "Fleta E ushtrimeve {title}"
+      "tapToRevealAnswer": "Prek kartën për të parë përgjigjen.",
+      "tapToContinue": "Prek kartën për të vazhduar.",
+      "tapToRevealGerman": "Prek kartën për të parë përkthimin në gjermanisht.",
+      "tapNextStep": "Prek kartën për të kaluar në hapin tjetër.",
+      "exerciseCardAria": "Karta e ushtrimit {title}"
     },
     "cta": {
-      "tapNextCard": "Prek skedën pasardhëse",
-      "tapToRevealAnswer": "Shtyp për të parë përgjigjen",
-      "tapContinue": "Shtyp për të vazhduar",
+      "tapNextCard": "Prek kartën tjetër",
+      "tapToRevealAnswer": "Prek për të parë përgjigjen",
+      "tapContinue": "Prek për të vazhduar",
       "transformSentence": "Rishkruaj fjalinë.",
       "transformThirdSingular": "Rishkruaj fjalinë në vetën e tretë njëjës.",
-      "transformFirstPlural": "Transformon fjalinë në vetën e parë shumës."
+      "transformFirstPlural": "Rishkruaj fjalinë në vetën e parë shumës."
     },
     "exerciseMeta": {
-      "fillCase": "Übung I - përdorni shkronjën e saktë",
-      "chooseCasePlural": "Zgjidhni rastin e duhur dhe formoni shumësin!",
+      "fillCase": "Übung I — përdor rasën e saktë",
+      "chooseCasePlural": "Përdor rasën e saktë dhe formo shumësin!",
       "answerPlural": "Tani përgjigju në shumës.",
-      "translate": "Übung II - përkthyes",
-      "formDu": "Formulari 1/3: tu (njëjës)",
-      "formIhr": "Formulari 2/3: tu (shumës)",
-      "formSie": "Formulari 3/3: Gusht (formulari i mirësjelljes)"
+      "translate": "Übung II — përkthe",
+      "formDu": "Forma 1/3: Ti (njëjës)",
+      "formIhr": "Forma 2/3: Ju (shumës)",
+      "formSie": "Forma 3/3: Sie (forma e mirësjelljes)"
     },
     "lessonItems": {
       "1": {
@@ -374,9 +374,9 @@ window.LANGUAGE_UI_STRINGS = {
     }
   },
   "plural": {
-    "wordOne": "fjala",
-    "wordsFew": "Fjalët",
-    "wordsMany": "Fjalët"
+    "wordOne": "fjalë",
+    "wordsFew": "fjalë",
+    "wordsMany": "fjalë"
   },
   "spelling": {
     "writeNative": "Shkruaj në shqip",
@@ -394,8 +394,8 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "study": {
     "hints": {
-      "tapToOpenExplanation": "Klikoni skedën për të hapur shpjegimin.",
-      "tapToRevealGerman": "Klikoni në kartë për të parë fjalën gjermane."
+      "tapToOpenExplanation": "Prek kartën për të hapur shpjegimin.",
+      "tapToRevealGerman": "Prek kartën për të parë fjalën gjermane."
     },
     "sections": {
       "mainIdea": "Ideja kryesore",
@@ -403,27 +403,27 @@ window.LANGUAGE_UI_STRINGS = {
       "examples": "Shembuj",
       "comparison": "Krahasimi",
       "tip": "Këshillë",
-      "important": "I rëndësishëm",
+      "important": "E rëndësishme",
       "mistakes": "Gabime të zakonshme",
       "remember": "Mos harro",
       "comparisonFocus": "Një krahasim i rëndësishëm",
       "comparisonBadge": "KARTA E KRAHASIMIT"
     },
     "table": {
-      "word": "Cuvânt",
+      "word": "Fjala",
       "meaning": "Kuptimi",
-      "example": "Exemplu",
+      "example": "Shembull",
       "native": "SQ",
       "german": "DE",
-      "mainMeaning": "Sensul principal",
-      "describes": "Descrie",
-      "translation": "Traducere"
+      "mainMeaning": "Kuptimi kryesor",
+      "describes": "Përshkruan",
+      "translation": "Përkthimi"
     },
     "minimal": {
-      "tipLabel": "Sfat:",
-      "pluralLabel": "LM.",
-      "formsLabel": "Forme:",
-      "noteLabel": "Atenţie:"
+      "tipLabel": "Këshillë:",
+      "pluralLabel": "SHM.",
+      "formsLabel": "Format:",
+      "noteLabel": "Shënim:"
     }
   },
   "premium": {
@@ -439,22 +439,22 @@ window.LANGUAGE_UI_STRINGS = {
     "perYear": "{price} / vit",
     "bestValue": "Më e leverdishme",
     "loading": "Po ngarkohen çmimet…",
-    "processing": "Ju lutemi prisni…",
+    "processing": "Të lutem prit…",
     "success": "Faleminderit! Premium është aktivizuar.",
     "pending": "Pagesa po përpunohet. Premium do të aktivizohet sapo të konfirmohet.",
-    "error": "Blerja nuk u krye. Ju lutemi provoni përsëri.",
-    "unavailable": "Blerjet nuk janë të disponueshme tani. Kontrolloni lidhjen me internetin dhe Google Play.",
-    "unavailableIos": "Blerjet nuk janë të disponueshme tani. Kontrolloni lidhjen me internetin dhe App Store.",
+    "error": "Blerja nuk u krye. Të lutem provo përsëri.",
+    "unavailable": "Blerjet nuk janë të disponueshme tani. Kontrollo lidhjen me internetin dhe Google Play.",
+    "unavailableIos": "Blerjet nuk janë të disponueshme tani. Kontrollo lidhjen me internetin dhe App Store.",
     "nothingToRestore": "Nuk u gjet asnjë abonim aktiv.",
     "restore": "Rikthe blerjet",
     "manage": "Menaxho abonimin",
     "terms": "Kushtet e përdorimit",
     "privacy": "Politika e privatësisë",
-    "note": "Abonimi rinovohet automatikisht. Mund ta anuloni në çdo kohë në Google Play.",
-    "noteIos": "Abonimi rinovohet automatikisht. Mund ta anuloni në çdo kohë në App Store.",
+    "note": "Abonimi rinovohet automatikisht. Mund ta anulosh në çdo kohë në Google Play.",
+    "noteIos": "Abonimi rinovohet automatikisht. Mund ta anulosh në çdo kohë në App Store.",
     "lockedLabel": "I disponueshëm me Premium",
     "haveCode": "Kam një kod",
-    "codePlaceholder": "Shkruani kodin",
+    "codePlaceholder": "Shkruaj kodin",
     "codeApply": "Aktivizo",
     "codeSuccess": "Kodi u pranua! Premium është aktivizuar.",
     "codeInvalid": "Ky kod nuk është i vlefshëm."

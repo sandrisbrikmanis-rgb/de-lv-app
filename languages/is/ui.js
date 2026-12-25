@@ -12,7 +12,7 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "app": {
     "title": "Þýska • IS-DE",
-    "subtitle": "Snjall leiðarvísir þinn í þýsku eftir getustigum",
+    "subtitle": "Snjalli leiðarvísirinn þinn í þýsku eftir getustigum",
     "shellLabel": "Þýsk–íslensk spjöld"
   },
   "menu": {
@@ -162,7 +162,7 @@ window.LANGUAGE_UI_STRINGS = {
     "alreadyMastered": "Orðið er þegar á listanum yfir 100% þekkt.",
     "noCardForUnwanted": "Ekkert spjald til að merkja sem óþarft.",
     "markedUnwanted": "Orðið merkt sem óþarft.",
-    "loadFailed": "Ekki tókst að hlaða spjöldunum. Endurhlaðaðu síðuna eða athugaðu hvort allar gagnaskrár séu aðgengilegar.",
+    "loadFailed": "Ekki tókst að hlaða spjöldunum. Hladdu síðunni aftur eða athugaðu hvort allar gagnaskrár séu aðgengilegar.",
     "noCompletedSession": "Engin lokin lota til upprifjunar.",
     "showingLastSession": "Sýnum síðustu loknu lotuna.",
     "sessionArchivedNext": "Síðasta lota merkt sem lærð. Næsta lota hlaðin.",
@@ -206,7 +206,7 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Svör",
     "answersBody": "<strong>Ég kann þetta</strong> — þú kannt svarið. <strong>Ég kann þetta ekki</strong> — hjálpar þér að muna og bætir orðinu við erfiðu orðin. <strong>Áfram</strong> — sleppir án mats.",
     "extraTitle": "Fleiri valkostir",
-    "extraBody": "Opnaðu <strong>Fleiri valkostir</strong> til að sjá viku- og mánaðaryfirlit, þekkt orð og sækja falin orð aftur."
+    "extraBody": "Opnaðu <strong>Fleiri valkostir</strong> til að sjá viku- og mánaðaryfirlit og þekkt orð og til að sækja falin orð aftur."
   },
   "extra": {
     "wordManagement": "Orðastjórnun",
@@ -214,9 +214,9 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Stillingar"
   },
   "settings": {
-    "appLanguage": "Tungumál forrits",
+    "appLanguage": "Tungumál appsins",
     "rateApp": "Gefðu appinu einkunn",
-    "shareApp": "Mæltu með því við vin",
+    "shareApp": "Mæltu með appinu við vin",
     "shareText": "Ég er að læra þýsku með appinu X - Orbiglot. Prófaðu það líka: {url}"
   },
   "kurss": {
@@ -256,7 +256,7 @@ window.LANGUAGE_UI_STRINGS = {
       "grammar": "Málfræði",
       "exercise": "Æfing",
       "translate": "Þýddu",
-      "exerciseCombined": "Übung / Æfing",
+      "exerciseCombined": "Æfing",
       "dialogues": "Samtöl / setningar",
       "words": "Orð",
       "names": "Nöfn",
@@ -279,7 +279,7 @@ window.LANGUAGE_UI_STRINGS = {
     },
     "exerciseMeta": {
       "fillCase": "Übung I — notaðu rétt fall",
-      "chooseCasePlural": "Settu rétt fall og myndaðu fleirtölu!",
+      "chooseCasePlural": "Settu orðið í rétt fall og myndaðu fleirtölu!",
       "answerPlural": "Svaraðu nú í fleirtölu.",
       "translate": "Übung II — þýddu",
       "formDu": "Mynd 1/3: þú (eintala)",
@@ -321,7 +321,7 @@ window.LANGUAGE_UI_STRINGS = {
       },
       "9": {
         "title": "Kennslustund 9",
-        "menuDesc": "Fleiri hlutir, dieser/jener, eintala og fleirtala."
+        "menuDesc": "Nokkrir hlutir, dieser/jener, eintala og fleirtala."
       },
       "10": {
         "title": "Kennslustund 10",
@@ -438,7 +438,7 @@ window.LANGUAGE_UI_STRINGS = {
     "perMonth": "{price} á mánuði",
     "perYear": "{price} á ári",
     "bestValue": "Hagstæðast",
-    "loading": "Hleður verðum…",
+    "loading": "Sæki verð…",
     "processing": "Augnablik…",
     "success": "Takk! Premium er virkt.",
     "pending": "Greiðslan er í vinnslu. Premium verður virkjað þegar hún hefur verið staðfest.",

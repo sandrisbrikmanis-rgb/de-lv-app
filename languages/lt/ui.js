@@ -12,7 +12,7 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "app": {
     "title": "Vokiečių kalba • LT-DE",
-    "subtitle": "Tavo išmanus vokiečių kalbos vadovas pagal lygius",
+    "subtitle": "Jūsų išmanus vokiečių kalbos vadovas pagal lygius",
     "shellLabel": "Vokiečių–lietuvių kortelės"
   },
   "menu": {
@@ -33,7 +33,7 @@ window.LANGUAGE_UI_STRINGS = {
     "quickTools": "Greiti įrankiai"
   },
   "buttons": {
-    "known": "Žinau teisingai",
+    "known": "Žinau",
     "unknown": "Nežinau",
     "next": "Toliau",
     "check": "Tikrinti",
@@ -62,8 +62,8 @@ window.LANGUAGE_UI_STRINGS = {
     "autoplayOn": "Automatinis tarimas įjungtas",
     "autoplayOff": "Automatinis tarimas išjungtas",
     "autoplayLabel": "Automatinis tarimas",
-    "autoplayAriaOn": "{label} (automatiškai įjungta)",
-    "autoplayAriaOff": "{label} (automatiškai išjungta)",
+    "autoplayAriaOn": "{label} (automatinis tarimas įjungtas)",
+    "autoplayAriaOff": "{label} (automatinis tarimas išjungtas)",
     "disableAutoplay": "Išjungti automatinį tarimą",
     "enableAutoplay": "Įjungti automatinį tarimą",
     "markUnwanted": "Pažymėti kaip nereikalingą",
@@ -124,7 +124,7 @@ window.LANGUAGE_UI_STRINGS = {
     "hintTapAnswer": "Bakstelėkite kortelę, kad pamatytumėte atsakymą.",
     "hintTapSwitch": "Bakstelėkite kortelę, kad pakeistumėte formą.",
     "hintSessionProgress": "{label}: {current} / {total}. {tap}",
-    "noShuffleForms": "Šis veiksmažodis neturi pakankamai formų maišymui."
+    "noShuffleForms": "Šis veiksmažodis neturi pakankamai formų, kad jas būtų galima maišyti."
   },
   "notices": {
     "chooseNextGroup": "Pasirinkite kitą grupę pagrindiniame meniu.",
@@ -147,9 +147,9 @@ window.LANGUAGE_UI_STRINGS = {
     "continueKnownReview": "Tęsiame žinomų žodžių peržiūrą.",
     "noVerbToMark": "Nėra veiksmažodžių, kuriuos būtų galima pažymėti.",
     "verbMarkedKnown": "Veiksmažodis pažymėtas kaip žinomas.",
-    "noCardToMark": "Nėra kortelių, kurias pažymėti.",
+    "noCardToMark": "Nėra kortelių, kurias būtų galima pažymėti.",
     "markedKnown": "Pažymėta kaip žinoma.",
-    "noCard": "Nėra kortelės, kurią pažymėti.",
+    "noCard": "Nėra kortelės, kurią būtų galima pažymėti.",
     "answerRevealed": "Atsakymas atskleistas. Žodis lieka sesijoje.",
     "returnedToStudy": "Grąžinta į mokymosi režimą.",
     "leftInProblems": "Palikta probleminėje grupėje.",
@@ -157,10 +157,10 @@ window.LANGUAGE_UI_STRINGS = {
     "showingTimeReview": "Rodome: {label}.",
     "continueTimeReview": "Tęsiame: {label}.",
     "enterAnswerFirst": "Pirmiausia įrašykite teisingą atsakymą ir bakstelėkite „Tikrinti“.",
-    "noCardForMastered": "Nėra kortelės, kurią pridėti prie 100% žinomų.",
+    "noCardForMastered": "Nėra kortelės, kurią būtų galima pridėti prie 100% žinomų.",
     "addedMastered": "Žodis pridėtas prie 100% žinomų.",
     "alreadyMastered": "Žodis jau yra 100% žinomų sąraše.",
-    "noCardForUnwanted": "Nėra kortelės, kurią pažymėti kaip nereikalingą.",
+    "noCardForUnwanted": "Nėra kortelės, kurią būtų galima pažymėti kaip nereikalingą.",
     "markedUnwanted": "Žodis pažymėtas kaip nereikalingas.",
     "loadFailed": "Nepavyko įkelti kortelių. Perkraukite puslapį arba patikrinkite, ar visi duomenų failai pasiekiami.",
     "noCompletedSession": "Nėra užbaigtos sesijos peržiūrai.",
@@ -186,7 +186,7 @@ window.LANGUAGE_UI_STRINGS = {
     "noMastered": "Nėra 100% žinomų žodžių."
   },
   "restore": {
-    "ariaLabel": "Patvirtinti viso progreso ištrynimą",
+    "ariaLabel": "Patvirtinti visos pažangos ištrynimą",
     "warning": "Dėmesio! Visa mokymosi pažanga ir žodžių istorija bus ištrinta negrįžtamai."
   },
   "info": {
@@ -194,7 +194,7 @@ window.LANGUAGE_UI_STRINGS = {
     "directionTitle": "Vertimo kryptis",
     "directionBody": "Bakstelėkite, kad perjungtumėte tarp <strong>DE→{code}</strong> ir <strong>{code}→DE</strong>.",
     "problemTitle": "Probleminiai žodžiai",
-    "problemBody": "Bakstelėkite <strong>Probleminiai</strong>, kad mokytumėtės žodžių, kuriuose klydote. „Nežinau“ prideda žodį į šį sąrašą; šiame režime „Žinau teisingai“ sumažina jo klaidų lygį.",
+    "problemBody": "Bakstelėkite <strong>Probleminiai</strong>, kad mokytumėtės žodžių, kuriuose klydote. „Nežinau“ prideda žodį į šį sąrašą; šiame režime „Žinau“ sumažina jo klaidų lygį.",
     "spellingTitle": "Rašyba",
     "spellingBody": "Bakstelėkite <strong>Rašyba</strong>, kad prieš atsakymą žodį įrašytumėte patys.",
     "intensityTitle": "Sesijos intensyvumas",
@@ -204,7 +204,7 @@ window.LANGUAGE_UI_STRINGS = {
     "unwantedTitle": "Nereikalingi žodžiai",
     "unwantedBody": "Bakstelėkite perbrauktą akį kortelės kampe — žodis dings iš sesijos. Grąžinti jį galite skiltyje „Papildomos parinktys“.",
     "answersTitle": "Atsakymai",
-    "answersBody": "<strong>Žinau teisingai</strong> — žinote atsakymą. <strong>Nežinau</strong> — padeda įsiminti ir prideda žodį prie probleminių. <strong>Toliau</strong> — praleidžia be vertinimo.",
+    "answersBody": "<strong>Žinau</strong> — žinote atsakymą. <strong>Nežinau</strong> — padeda įsiminti ir prideda žodį prie probleminių. <strong>Toliau</strong> — praleidžia be vertinimo.",
     "extraTitle": "Papildomos parinktys",
     "extraBody": "Atidarykite <strong>Papildomos parinktys</strong>, kad pamatytumėte savaitės ir mėnesio apžvalgą, žinomus žodžius ir grąžintumėte paslėptus žodžius."
   },
@@ -214,7 +214,7 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Nustatymai"
   },
   "settings": {
-    "appLanguage": "Programos kalba",
+    "appLanguage": "Programėlės kalba",
     "rateApp": "Įvertinti programėlę",
     "shareApp": "Rekomenduoti draugui",
     "shareText": "Mokausi vokiečių kalbos su programėle X - Orbiglot. Išbandykite ir jūs: {url}"
@@ -243,20 +243,20 @@ window.LANGUAGE_UI_STRINGS = {
     "articlesSubtitle": "Der, die, das ir jų vartojimo pagrindai.",
     "pronounsSubtitle": "Nominativ, Akkusativ ir Dativ — įvardžių formos.",
     "pronunciationSubtitle": "Vokiečių kalbos garsų ir tarimo pagrindai",
-    "vowelsSubtitle": "Balsės — ilgos ir trumpos",
-    "consonantsSubtitle": "Priebalsės ir raidžių junginiai",
+    "vowelsSubtitle": "Balsiai — ilgieji ir trumpieji",
+    "consonantsSubtitle": "Priebalsiai ir raidžių junginiai",
     "lessonsSubtitle": "Pamokos iš eilės nuo 1 iki 21.",
-    "vowelsTitle": "Balsės — ilgos ir trumpos",
-    "vowelsDesc": "Ilgos ir trumpos balsės su pavyzdžiais.",
-    "consonantsTitle": "Priebalsės ir raidžių junginiai",
+    "vowelsTitle": "Balsiai — ilgieji ir trumpieji",
+    "vowelsDesc": "Ilgieji ir trumpieji balsiai su pavyzdžiais.",
+    "consonantsTitle": "Priebalsiai ir raidžių junginiai",
     "consonantsDesc": "Svarbiausi priebalsių garsai pradedantiesiems.",
-    "lessonProgress": "{lesson} pamoka · Išversk: {current} / {total}",
+    "lessonProgress": "{lesson} pamoka · Išverskite: {current} / {total}",
     "exerciseProgress": "{lesson} pamoka · Pratimas",
     "sections": {
       "grammar": "Gramatika",
       "exercise": "Pratimas",
       "translate": "Versti",
-      "exerciseCombined": "Übung / Pratimas",
+      "exerciseCombined": "Pratimas",
       "dialogues": "Dialogai / sakiniai",
       "words": "Žodžiai",
       "names": "Vardai",
@@ -272,10 +272,10 @@ window.LANGUAGE_UI_STRINGS = {
     "cta": {
       "tapNextCard": "Palieskite kitą kortelę",
       "tapToRevealAnswer": "Palieskite, kad pamatytumėte atsakymą",
-      "tapContinue": "Palieskite tęsti",
-      "transformSentence": "Perrašykite sakinį.",
-      "transformThirdSingular": "Perrašykite sakinį 3-ojo asmens vienaskaita.",
-      "transformFirstPlural": "Perrašykite sakinį 1-ojo asmens daugiskaita."
+      "tapContinue": "Palieskite, kad tęstumėte",
+      "transformSentence": "Pertvarkykite sakinį.",
+      "transformThirdSingular": "Pertvarkykite sakinį trečiojo asmens vienaskaita.",
+      "transformFirstPlural": "Pertvarkykite sakinį pirmojo asmens daugiskaita."
     },
     "exerciseMeta": {
       "fillCase": "Übung I — naudokite tinkamą linksnį",
@@ -394,8 +394,8 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "study": {
     "hints": {
-      "tapToOpenExplanation": "Spustelėkite kortelę, kad atidarytumėte paaiškinimą.",
-      "tapToRevealGerman": "Spustelėkite kortelę, kad pamatytumėte vokišką žodį."
+      "tapToOpenExplanation": "Bakstelėkite kortelę, kad atidarytumėte paaiškinimą.",
+      "tapToRevealGerman": "Bakstelėkite kortelę, kad pamatytumėte vokišką žodį."
     },
     "sections": {
       "mainIdea": "Pagrindinė mintis",
@@ -405,7 +405,7 @@ window.LANGUAGE_UI_STRINGS = {
       "tip": "Patarimas",
       "important": "Svarbu",
       "mistakes": "Tipinės klaidos",
-      "remember": "Prisimink",
+      "remember": "Prisiminkite",
       "comparisonFocus": "Svarbus palyginimas",
       "comparisonBadge": "PALYGINIMO KORTELĖ"
     },
@@ -416,12 +416,12 @@ window.LANGUAGE_UI_STRINGS = {
       "native": "LT",
       "german": "DE",
       "mainMeaning": "Pagrindinė reikšmė",
-      "describes": "Aprašo",
+      "describes": "Apibūdina",
       "translation": "Vertimas"
     },
     "minimal": {
       "tipLabel": "Patarimas:",
-      "pluralLabel": "DAUGSK.",
+      "pluralLabel": "DGSK.",
       "formsLabel": "Formos:",
       "noteLabel": "Pastaba:"
     }

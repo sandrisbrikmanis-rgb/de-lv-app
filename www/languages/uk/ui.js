@@ -152,7 +152,7 @@ window.LANGUAGE_UI_STRINGS = {
     "noCard": "Немає картки для позначення.",
     "answerRevealed": "Відповідь відкрито. Слово залишається в сесії.",
     "returnedToStudy": "Повернуто до режиму навчання.",
-    "leftInProblems": "Залишено в проблемній групі.",
+    "leftInProblems": "Залишено в групі проблемних слів.",
     "leftForReview": "Залишено для повторення.",
     "showingTimeReview": "Показуємо: {label}.",
     "continueTimeReview": "Продовжуємо: {label}.",
@@ -160,7 +160,7 @@ window.LANGUAGE_UI_STRINGS = {
     "noCardForMastered": "Немає картки для додавання до 100% відомих.",
     "addedMastered": "Слово додано до 100% відомих.",
     "alreadyMastered": "Слово вже в списку 100% відомих.",
-    "noCardForUnwanted": "Немає картки для позначення як непотрібної.",
+    "noCardForUnwanted": "Немає картки, яку можна позначити як непотрібну.",
     "markedUnwanted": "Слово позначено як непотрібне.",
     "loadFailed": "Не вдалося завантажити картки. Перезавантажте сторінку або перевірте доступність файлів даних.",
     "noCompletedSession": "Немає завершеної сесії для повторення.",
@@ -235,7 +235,7 @@ window.LANGUAGE_UI_STRINGS = {
     "pronouns": "Займенники",
     "pronounsDesc": "Форми Nominativ, Akkusativ та Dativ.",
     "lessons": "Уроки",
-    "lessonsDesc": "Уроки по порядку з 1 по 21.",
+    "lessonsDesc": "Уроки за порядком від 1 до 21.",
     "verbBasics": "Основи дієслів",
     "verbBasicsDesc": "Особи, форми та найуживаніші дієслова.",
     "sentenceStructure": "Будова речення",
@@ -245,21 +245,21 @@ window.LANGUAGE_UI_STRINGS = {
     "pronunciationSubtitle": "Основи звуків і вимови німецької мови",
     "vowelsSubtitle": "Голосні — довгі та короткі",
     "consonantsSubtitle": "Приголосні та літерні поєднання",
-    "lessonsSubtitle": "Уроки по порядку з 1 по 21.",
+    "lessonsSubtitle": "Уроки за порядком від 1 до 21.",
     "vowelsTitle": "Голосні — довгі та короткі",
     "vowelsDesc": "Довгі та короткі голосні з прикладами.",
     "consonantsTitle": "Приголосні та літерні поєднання",
     "consonantsDesc": "Найважливіші приголосні звуки для початківців.",
-    "lessonProgress": "Урок {lesson} · Переклади: {current} / {total}",
+    "lessonProgress": "Урок {lesson} · Перекладіть: {current} / {total}",
     "exerciseProgress": "Урок {lesson} · Вправа",
     "sections": {
       "grammar": "Граматика",
       "exercise": "Вправа",
       "translate": "Переклад",
-      "exerciseCombined": "Übung / Вправа",
+      "exerciseCombined": "Вправа",
       "dialogues": "Діалоги / речення",
       "words": "Слова",
-      "names": "Імена",
+      "names": "Власні назви",
       "reading": "Текст / читання"
     },
     "hints": {
@@ -270,18 +270,18 @@ window.LANGUAGE_UI_STRINGS = {
       "exerciseCardAria": "Картка вправи {title}"
     },
     "cta": {
-      "tapNextCard": "Натисніть наступну картку",
+      "tapNextCard": "Натисніть на наступну картку",
       "tapToRevealAnswer": "Натисніть, щоб побачити відповідь",
       "tapContinue": "Натисніть, щоб продовжити",
       "transformSentence": "Перетворіть речення.",
-      "transformThirdSingular": "Перетворіть речення в 3-й особі однини.",
-      "transformFirstPlural": "Перетворіть речення в 1-й особі множини."
+      "transformThirdSingular": "Поставте речення у форму 3-ї особи однини.",
+      "transformFirstPlural": "Поставте речення у форму 1-ї особи множини."
     },
     "exerciseMeta": {
       "fillCase": "Übung I — використовуйте правильний відмінок",
       "chooseCasePlural": "Оберіть правильний відмінок і утворіть множину!",
       "answerPlural": "Тепер відповідайте у множині.",
-      "translate": "Übung II — перекладайте",
+      "translate": "Übung II — перекладіть",
       "formDu": "Форма 1/3: ти (однина)",
       "formIhr": "Форма 2/3: ви (множина)",
       "formSie": "Форма 3/3: Sie (ввічлива форма)"
@@ -405,7 +405,7 @@ window.LANGUAGE_UI_STRINGS = {
       "tip": "Порада",
       "important": "Важливо",
       "mistakes": "Типові помилки",
-      "remember": "Пам'ятай",
+      "remember": "Запам'ятайте",
       "comparisonFocus": "Важливе порівняння",
       "comparisonBadge": "КАРТКА ПОРІВНЯННЯ"
     },
@@ -421,7 +421,7 @@ window.LANGUAGE_UI_STRINGS = {
     },
     "minimal": {
       "tipLabel": "Порада:",
-      "pluralLabel": "МН. Ч.",
+      "pluralLabel": "МН.",
       "formsLabel": "Форми:",
       "noteLabel": "Примітка:"
     }

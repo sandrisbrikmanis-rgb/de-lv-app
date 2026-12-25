@@ -12,7 +12,7 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "nav": {
     "backHome": "Volver al menú principal",
-    "changeLanguage": "Cambia tu idioma nativo",
+    "changeLanguage": "Cambiar el idioma nativo",
     "howItWorks": "¿Cómo funciona?",
     "quickTools": "Herramientas rápidas"
   },
@@ -30,28 +30,28 @@ window.LANGUAGE_UI_STRINGS = {
     "extraOptions": "Opciones adicionales",
     "extraOptionsOpen": "Opciones adicionales ▼",
     "extraOptionsClose": "Opciones adicionales ▲",
-    "weeklyReview": "Revisión semanal",
-    "monthlyReview": "Revisión mensual",
+    "weeklyReview": "Repaso semanal",
+    "monthlyReview": "Repaso mensual",
     "unwantedWords": "Palabras innecesarias",
     "knownWords": "Conocidas",
     "knownWithCount": "Conocidas ({count})",
-    "markMastered": "100% dominado",
+    "markMastered": "Lo sé al 100%",
     "shuffleVerbs": "Mezclar verbos",
-    "restartSession": "🔄 Revisar la sesión nuevamente",
+    "restartSession": "🔄 Repasar la sesión de nuevo",
     "markSessionLearned": "🏅 Marcar la sesión como aprendida",
-    "chooseAnotherGroup": "Elige otro grupo",
+    "chooseAnotherGroup": "Elegir otro grupo",
     "listen": "Escuchar",
-    "listenPlural": "Escuche el plural",
+    "listenPlural": "Escuchar el plural",
     "listenWithWord": "Escuchar: {word}",
     "autoplayOn": "Pronunciación automática activada",
     "autoplayOff": "Pronunciación automática desactivada",
     "autoplayLabel": "Pronunciación automática",
-    "autoplayAriaOn": "{label} (activado automáticamente)",
-    "autoplayAriaOff": "{label} (desactivado automáticamente)",
+    "autoplayAriaOn": "{label} (automático: activado)",
+    "autoplayAriaOff": "{label} (automático: desactivado)",
     "disableAutoplay": "Desactivar la pronunciación automática",
     "enableAutoplay": "Activar la pronunciación automática",
-    "markUnwanted": "Marcar como innecesario",
-    "masteredWords": "100% conocido"
+    "markUnwanted": "Marcar como innecesaria",
+    "masteredWords": "Conocidas al 100%"
   },
   "tools": {
     "problemShort": "Problemáticas",
@@ -72,8 +72,8 @@ window.LANGUAGE_UI_STRINGS = {
   "hints": {
     "tapToReveal": "Toca la tarjeta para ver la traducción.",
     "chooseNextStep": "Elige qué hacer a continuación.",
-    "chooseModeOrReturn": "Elija otro modo o regrese más tarde para revisar.",
-    "trainingCard": "{title} tarjeta de ejercicio"
+    "chooseModeOrReturn": "Elige otro modo o vuelve más tarde para repasar.",
+    "trainingCard": "Tarjeta de ejercicio: {title}"
   },
   "card": {
     "pluralLabel": "Pl.",
@@ -81,11 +81,11 @@ window.LANGUAGE_UI_STRINGS = {
     "spellingVerbs": "Ortografía · Verbos",
     "verbsShuffleTraining": "Verbos · Entrenamiento mixto",
     "answerPrefix": "Respuesta:",
-    "sessionComplete": "¡Sesión completa!",
+    "sessionComplete": "¡Sesión completada!",
     "sessionLabel": "Sesión",
     "lastSessionLabel": "Última sesión",
-    "problemLabel": "Los problemáticos",
-    "levelCompleteTitle": "¡Excelente! ¡El nivel {label} está completo! 🎉",
+    "problemLabel": "Problemáticas",
+    "levelCompleteTitle": "¡Excelente! ¡Nivel {label} completado! 🎉",
     "levelCompleteDesc": "Has aprendido todas las palabras de este grupo. ¡Es hora de dar el siguiente paso!",
     "noActiveWords": "No hay palabras activas en este grupo.",
     "noCardsInSession": "No hay tarjetas en esta sesión.",
@@ -111,63 +111,63 @@ window.LANGUAGE_UI_STRINGS = {
     "noShuffleForms": "Este verbo no tiene suficientes formas para mezclar."
   },
   "notices": {
-    "chooseNextGroup": "Seleccione el siguiente grupo en el menú principal.",
-    "sessionReloaded": "Sesión recargada con orden mixto.",
+    "chooseNextGroup": "Selecciona el siguiente grupo en el menú principal.",
+    "sessionReloaded": "Sesión recargada en orden aleatorio.",
     "sessionMovedToKnown": "Las palabras de la sesión pasaron a conocidas.",
     "verbShuffleOn": "Mezcla de verbos activada.",
     "verbShuffleOff": "Mezcla de verbos desactivada.",
     "spellingOn": "Modo de ortografía activado.",
     "spellingOff": "Modo de ortografía desactivado.",
-    "showingKnown": "Mostramos las cartas conocidas.",
-    "problemModeOff": "Modo de palabra problemática desactivado.",
+    "showingKnown": "Mostramos las tarjetas conocidas.",
+    "problemModeOff": "Modo de palabras problemáticas desactivado.",
     "showingProblems": "Mostramos las palabras problemáticas.",
     "noProblems": "No hay palabras problemáticas.",
-    "errorLevelReduced": "Tasa de error reducida.",
+    "errorLevelReduced": "Nivel de error reducido.",
     "movedToKnown": "¡Palabra movida a Conocidas!",
     "problemsFinishedMoved": "Palabras problemáticas aprendidas. ¡Palabra movida a Conocidas!",
-    "lastSessionDone": "Revisión de la última sesión completada.",
+    "lastSessionDone": "Repaso de la última sesión completado.",
     "continueLastSession": "Seguimos repasando la última sesión.",
-    "knownReviewDone": "Revisión de palabras familiares completa.",
+    "knownReviewDone": "Repaso de palabras conocidas completado.",
     "continueKnownReview": "Seguimos repasando palabras conocidas.",
     "noVerbToMark": "No hay verbos para marcar.",
     "verbMarkedKnown": "Verbo marcado como conocido.",
-    "noCardToMark": "No hay cartas para marcar.",
+    "noCardToMark": "No hay tarjetas para marcar.",
     "markedKnown": "Marcada como conocida.",
-    "noCard": "No hay cartas para marcar.",
-    "answerRevealed": "La respuesta se revela. La palabra permanece en la sesión.",
-    "returnedToStudy": "Regresó al modo de aprendizaje.",
-    "leftInProblems": "Dejado en el grupo problemático.",
-    "leftForReview": "Dejado para revisión.",
+    "noCard": "No hay ninguna tarjeta para marcar.",
+    "answerRevealed": "Respuesta mostrada. La palabra permanece en la sesión.",
+    "returnedToStudy": "De vuelta en el modo de aprendizaje.",
+    "leftInProblems": "Dejada entre las problemáticas.",
+    "leftForReview": "Dejada para repasar.",
     "showingTimeReview": "Mostrando: {label}.",
     "continueTimeReview": "Continuando: {label}.",
     "enterAnswerFirst": "Primero escribe la respuesta correcta y toca «Comprobar».",
-    "noCardForMastered": "No hay ninguna tarjeta para agregar al 100% conocido.",
-    "addedMastered": "Palabra añadida a 100% conocida.",
-    "alreadyMastered": "La palabra ya está en la lista 100% conocida.",
+    "noCardForMastered": "No hay ninguna tarjeta para añadir a las conocidas al 100%.",
+    "addedMastered": "Palabra añadida a las conocidas al 100%.",
+    "alreadyMastered": "La palabra ya está en la lista de las conocidas al 100%.",
     "noCardForUnwanted": "No hay ninguna tarjeta para marcar como innecesaria.",
     "markedUnwanted": "Palabra marcada como innecesaria.",
     "loadFailed": "No se pudieron cargar las tarjetas. Vuelve a cargar la página o comprueba que todos los archivos de datos estén disponibles.",
-    "noCompletedSession": "No hay sesiones completadas para revisar.",
+    "noCompletedSession": "No hay sesiones completadas para repasar.",
     "showingLastSession": "Te mostramos la última sesión completada.",
     "sessionArchivedNext": "Última sesión marcada como aprendida. Próxima sesión cargada.",
     "sessionArchived": "Última sesión marcada como aprendida.",
     "pressBackAgainToExit": "Pulsa otra vez para salir"
   },
   "review": {
-    "weekLabel": "Revisión semanal",
+    "weekLabel": "Repaso semanal",
     "weekEmpty": "No hay palabras aprendidas para el repaso semanal.",
-    "weekDone": "Revisión semanal completa.",
+    "weekDone": "Repaso semanal completado.",
     "weekCount": "Palabras aprendidas esta semana: {count}",
-    "monthLabel": "Revisión mensual",
-    "monthEmpty": "No hay palabras aprendidas para la revisión mensual.",
-    "monthDone": "Revisión mensual completada.",
+    "monthLabel": "Repaso mensual",
+    "monthEmpty": "No hay palabras aprendidas para el repaso mensual.",
+    "monthDone": "Repaso mensual completado.",
     "monthCount": "Palabras aprendidas este mes: {count}",
-    "knownReviewDone": "Revisión de palabras familiares completa."
+    "knownReviewDone": "Repaso de palabras conocidas completado."
   },
   "lists": {
     "noUnwanted": "No hay palabras innecesarias.",
     "noLearned": "No hay palabras aprendidas.",
-    "noMastered": "No existen palabras 100% conocidas."
+    "noMastered": "No hay palabras conocidas al 100%."
   },
   "restore": {
     "ariaLabel": "Confirmar la eliminación de todo el progreso",
@@ -190,11 +190,11 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Respuestas",
     "answersBody": "<strong>Lo sé</strong>: sabes la respuesta. <strong>No lo sé</strong>: te ayuda a recordar y añade la palabra a las problemáticas. <strong>Siguiente</strong>: la salta sin valorar.",
     "extraTitle": "Opciones adicionales",
-    "extraBody": "Abre <strong>Opciones adicionales</strong> para ver el resumen semanal y mensual, las palabras conocidas y recuperar las ocultas."
+    "extraBody": "Abre <strong>Opciones adicionales</strong> para ver el repaso semanal y mensual y las palabras conocidas, y para recuperar las ocultas."
   },
   "extra": {
     "wordManagement": "Gestión de palabras",
-    "statistics": "Estadística",
+    "statistics": "Estadísticas",
     "settings": "Ajustes"
   },
   "settings": {
@@ -240,34 +240,34 @@ window.LANGUAGE_UI_STRINGS = {
       "grammar": "Gramática",
       "exercise": "Ejercicio",
       "translate": "Traducir",
-      "exerciseCombined": "Ejercicio / Ejercicio",
+      "exerciseCombined": "Ejercicio",
       "dialogues": "Diálogos / frases",
       "words": "Palabras",
-      "names": "Nombres",
+      "names": "Nombres propios",
       "reading": "Texto / lectura"
     },
     "hints": {
       "tapToRevealAnswer": "Toca la tarjeta para ver la respuesta.",
       "tapToContinue": "Toca la tarjeta para continuar.",
       "tapToRevealGerman": "Toca la tarjeta para ver la traducción al alemán.",
-      "tapNextStep": "Toque la tarjeta para ir al siguiente paso.",
-      "exerciseCardAria": "{title} tarjeta de ejercicio"
+      "tapNextStep": "Toca la tarjeta para ir al siguiente paso.",
+      "exerciseCardAria": "Tarjeta de ejercicio: {title}"
     },
     "cta": {
       "tapNextCard": "Toca la siguiente tarjeta",
       "tapToRevealAnswer": "Toca para ver la respuesta",
-      "tapContinue": "Toca continuar",
-      "transformSentence": "Revisa la frase.",
-      "transformThirdSingular": "Cambia la oración a 3ra persona del singular.",
-      "transformFirstPlural": "Cambia la oración a 1ª persona del plural."
+      "tapContinue": "Toca para continuar",
+      "transformSentence": "Transforma la frase.",
+      "transformThirdSingular": "Cambia la oración a la 3.ª persona del singular.",
+      "transformFirstPlural": "Cambia la oración a la 1.ª persona del plural."
     },
     "exerciseMeta": {
       "fillCase": "Ejercicio I — Usa el caso correcto",
       "chooseCasePlural": "¡Pon la palabra en el caso correcto y forma el plural!",
       "answerPlural": "Ahora responde en plural.",
-      "translate": "Ejercicio II — Traducir",
+      "translate": "Ejercicio II — Traduce",
       "formDu": "Forma 1/3: du (singular)",
-      "formIhr": "Formulario 2/3: Tú (plural)",
+      "formIhr": "Forma 2/3: ihr (plural)",
       "formSie": "Forma 3/3: Sie (tratamiento formal)"
     },
     "lessonItems": {
@@ -378,8 +378,8 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "study": {
     "hints": {
-      "tapToOpenExplanation": "Haga clic en la tarjeta para abrir la explicación.",
-      "tapToRevealGerman": "Haga clic en la tarjeta para ver la palabra alemana."
+      "tapToOpenExplanation": "Toca la tarjeta para abrir la explicación.",
+      "tapToRevealGerman": "Toca la tarjeta para ver la palabra alemana."
     },
     "sections": {
       "mainIdea": "Idea principal",
@@ -405,7 +405,7 @@ window.LANGUAGE_UI_STRINGS = {
     },
     "minimal": {
       "tipLabel": "Consejo:",
-      "pluralLabel": "Pl.",
+      "pluralLabel": "PL.",
       "formsLabel": "Formas:",
       "noteLabel": "Indicación:"
     }
@@ -424,7 +424,7 @@ window.LANGUAGE_UI_STRINGS = {
   "app": {
     "title": "Alemán • ES-DE",
     "subtitle": "Tu guía inteligente de alemán por niveles",
-    "shellLabel": "Tarjetas Alemán–Español"
+    "shellLabel": "Tarjetas alemán–español"
   },
   "premium": {
     "title": "X Orbiglot Premium",

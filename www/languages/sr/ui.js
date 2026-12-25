@@ -2,12 +2,12 @@ window.LANGUAGE_UI_STRINGS = {
   "__langCode": "sr",
   "splash": {
     "title": "Nemački",
-    "subtitle": "Uči nemački",
+    "subtitle": "Učite nemački",
     "ariaLabel": "Učitavanje"
   },
   "languageSelect": {
     "title": "Izaberite jezik",
-    "footer": "Uči nemački",
+    "footer": "Učite nemački",
     "ariaLabel": "Izbor jezika"
   },
   "app": {
@@ -21,7 +21,7 @@ window.LANGUAGE_UI_STRINGS = {
     "sentences": "Rečenice",
     "verbs": "Glagoli",
     "chooseGroup": "Izaberite grupu",
-    "learningModes": "Načini učenja"
+    "learningModes": "Režimi učenja"
   },
   "groups": {
     "sentences": "Rečenice"
@@ -202,7 +202,7 @@ window.LANGUAGE_UI_STRINGS = {
     "listeningTitle": "Slušanje",
     "listeningBody": "Dodirnite ikonu zvučnika na kartici da biste čuli izgovor.",
     "unwantedTitle": "Nepotrebne reči",
-    "unwantedBody": "Dodirnite precrtano oko u uglu kartice i reč nestaje iz sesije. Možete je vratiti u „Dodatne opcije“.",
+    "unwantedBody": "Dodirnite precrtano oko u uglu kartice i reč nestaje iz sesije. Možete je vratiti u odeljku „Dodatne opcije“.",
     "answersTitle": "Odgovori",
     "answersBody": "<strong>Znam</strong> — znate odgovor. <strong>Ne znam</strong> — pomaže da zapamtite i dodaje reč među problematične. <strong>Dalje</strong> — preskače bez ocene.",
     "extraTitle": "Dodatne opcije",
@@ -227,7 +227,7 @@ window.LANGUAGE_UI_STRINGS = {
     "closeCourse": "Zatvori kurs",
     "backToMain": "Povratak na glavni ekran",
     "tipTitle": "Savet",
-    "tipBody": "Slušaj, ponavljaj i upoređuj. Tvoje uho je najbolji učitelj!",
+    "tipBody": "Slušajte, ponavljajte i upoređujte. Vaše uvo je najbolji učitelj!",
     "pronunciation": "Izgovor",
     "pronunciationDesc": "Osnove nemačkih glasova i izgovora.",
     "articles": "Članovi",
@@ -250,13 +250,13 @@ window.LANGUAGE_UI_STRINGS = {
     "vowelsDesc": "Dugi i kratki samoglasnici s primerima.",
     "consonantsTitle": "Suglasnici i kombinacije slova",
     "consonantsDesc": "Najvažniji suglasnici za početnike.",
-    "lessonProgress": "Lekcija {lesson} · Prevedi: {current} / {total}",
+    "lessonProgress": "Lekcija {lesson} · Prevedite: {current} / {total}",
     "exerciseProgress": "Lekcija {lesson} · Vežba",
     "sections": {
       "grammar": "Gramatika",
       "exercise": "Vežba",
-      "translate": "Prevedi",
-      "exerciseCombined": "Übung / Vežba",
+      "translate": "Prevedite",
+      "exerciseCombined": "Vežba",
       "dialogues": "Dijalozi / rečenice",
       "words": "Reči",
       "names": "Imena",
@@ -273,15 +273,15 @@ window.LANGUAGE_UI_STRINGS = {
       "tapNextCard": "Dodirnite sledeću karticu",
       "tapToRevealAnswer": "Dodirnite da vidite odgovor",
       "tapContinue": "Dodirnite za nastavak",
-      "transformSentence": "Preoblikuj rečenicu.",
-      "transformThirdSingular": "Preoblikuj rečenicu u 3. lice jednine.",
-      "transformFirstPlural": "Preoblikuj rečenicu u 1. lice množine."
+      "transformSentence": "Preoblikujte rečenicu.",
+      "transformThirdSingular": "Preoblikujte rečenicu u 3. lice jednine.",
+      "transformFirstPlural": "Preoblikujte rečenicu u 1. lice množine."
     },
     "exerciseMeta": {
-      "fillCase": "Übung I – upotrebi pravilan padež",
-      "chooseCasePlural": "Stavi pravilan padež i napravi množinu!",
-      "answerPlural": "Sada odgovori u množini.",
-      "translate": "Übung II – prevedi",
+      "fillCase": "Übung I – upotrebite pravilan padež",
+      "chooseCasePlural": "Stavite pravilan padež i napravite množinu!",
+      "answerPlural": "Sada odgovorite u množini.",
+      "translate": "Übung II – prevedite",
       "formDu": "Oblik 1/3: ti (jednina)",
       "formIhr": "Oblik 2/3: vi (množina)",
       "formSie": "Oblik 3/3: Sie (učtivi oblik)"
@@ -394,8 +394,8 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "study": {
     "hints": {
-      "tapToOpenExplanation": "Kliknite na karticu da otvorite objašnjenje.",
-      "tapToRevealGerman": "Kliknite na karticu da vidite nemačku reč."
+      "tapToOpenExplanation": "Dodirnite karticu da otvorite objašnjenje.",
+      "tapToRevealGerman": "Dodirnite karticu da vidite nemačku reč."
     },
     "sections": {
       "mainIdea": "Glavna ideja",
@@ -405,7 +405,7 @@ window.LANGUAGE_UI_STRINGS = {
       "tip": "Savet",
       "important": "Važno",
       "mistakes": "Česte greške",
-      "remember": "Zapamti",
+      "remember": "Zapamtite",
       "comparisonFocus": "Važno poređenje",
       "comparisonBadge": "KARTICA ZA POREĐENJE"
     },
