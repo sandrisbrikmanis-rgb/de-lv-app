@@ -140,7 +140,7 @@ window.LANGUAGE_UI_STRINGS = {
     "noProblems": "Nav problemātisko vārdu.",
     "errorLevelReduced": "Kļūdu pakāpe samazināta.",
     "movedToKnown": "Vārds pārvietots uz zināmajiem!",
-    "problemsFinishedMoved": "Problemātiskie vārdi izmācīti. Vārds pārvietots uz zināmajiem!",
+    "problemsFinishedMoved": "Problemātiskie vārdi iemācīti. Vārds pārvietots uz zināmajiem!",
     "lastSessionDone": "Pēdējās sesijas pārskatīšana pabeigta.",
     "continueLastSession": "Turpinām pēdējās sesijas pārskatīšanu.",
     "knownReviewDone": "Zināmo vārdu pārskatīšana pabeigta.",
@@ -187,7 +187,7 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "restore": {
     "ariaLabel": "Apstiprināt visa progresa dzēšanu",
-    "warning": "Uzmanību! Viss iemācītais progress un vārdu vēsture tiks neatgriezeniski dzēsti."
+    "warning": "Uzmanību! Viss mācību progress un vārdu vēsture tiks neatgriezeniski dzēsti."
   },
   "info": {
     "title": "Kā tas strādā?",
