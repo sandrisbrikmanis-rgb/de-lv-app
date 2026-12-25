@@ -4234,7 +4234,7 @@ const B1_WORDS = [
       "translation": "tenging",
       "explanation": [
         "Aðalatriðið: der Anschluss er tenging — staður eða leið þar sem eitthvað er tengt eða bundið við annað. Fleirtalan er die Anschlüsse.",
-        "Oftast: tenging við internet eða síma (der Internetanschluss), framhaldstenging í samgöngum (der Anschluss an den Zug — að ná næstu lest) og tengsl við fólk (Anschluss finden — eignast nýja kunningja).",
+        "Oftast: tenging við Internet eða síma (der Internetanschluss), framhaldstenging í samgöngum (der Anschluss an den Zug — að ná næstu lest) og tengsl við fólk (Anschluss finden — eignast nýja kunningja).",
         "Sögnin anschließen (tengja) og sich anschließen (slást í hópinn) eru skyldar, en þær eru önnur orð."
       ],
       "examples": [

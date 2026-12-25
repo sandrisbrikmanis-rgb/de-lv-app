@@ -4497,7 +4497,7 @@ const A1_WORDS = [
     "de": "Brötchen",
     "de_article": "das",
     "de_plural": "die Brötchen",
-    "lv": "rúnnstykki • brauðbolla",
+    "lv": "rúnstykki • brauðbolla",
     "level": "A1"
   },
   {
@@ -8597,7 +8597,7 @@ const A1_WORDS = [
         },
         {
           "de": "Sie isst die ganze Pizza.",
-          "lv": "Hún borðar alla pítsuna."
+          "lv": "Hún borðar alla pitsuna."
         },
         {
           "de": "Das ist ganz einfach.",
@@ -17044,7 +17044,7 @@ const A1_WORDS = [
       "layout": "standardStudy",
       "translation": "gera • búa til",
       "explanation": [
-        "Meginhugmynd: machen er mjög algeng sögn sem merkir „gera“ og „búa til“: Was machst du? (Hvað ertu að gera?), Wir machen Pizza (við búum til pítsu), Ich mache Hausaufgaben (ég geri heimavinnuna).",
+        "Meginhugmynd: machen er mjög algeng sögn sem merkir „gera“ og „búa til“: Was machst du? (Hvað ertu að gera?), Wir machen Pizza (við búum til pitsu), Ich mache Hausaufgaben (ég geri heimavinnuna).",
         "Myndir: macht, machte, hat gemacht. Með þolfalli: etwas machen. Í mörgum orðasamböndum: Spaß machen (vera skemmtilegt), eine Pause machen (taka hlé), Sport machen, Urlaub machen.",
         "Við útreikning merkir machen „gera samtals“: Das macht zehn Euro — það gera tíu evrur."
       ],
@@ -17059,7 +17059,7 @@ const A1_WORDS = [
         },
         {
           "de": "Wir machen Pizza.",
-          "lv": "Við búum til pítsu."
+          "lv": "Við búum til pitsu."
         },
         {
           "de": "Das macht Spaß.",
@@ -20515,7 +20515,7 @@ const A1_WORDS = [
         },
         {
           "de": "Willst du Pizza oder Salat?",
-          "lv": "Viltu pítsu eða salat?"
+          "lv": "Viltu pitsu eða salat?"
         },
         {
           "de": "Du kommst doch, oder?",
@@ -21006,7 +21006,7 @@ const A1_WORDS = [
     "de": "Pizza",
     "de_article": "die",
     "de_plural": "die Pizzen",
-    "lv": "pítsa",
+    "lv": "pitsa",
     "level": "A1"
   },
   {
@@ -28874,7 +28874,7 @@ const A1_WORDS = [
         {
           "word": "die Lust",
           "meaning": "löngun",
-          "example": "Ich habe Lust auf Pizza. – Mig langar í pítsu."
+          "example": "Ich habe Lust auf Pizza. – Mig langar í pitsu."
         },
         {
           "word": "der Durst",
