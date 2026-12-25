@@ -18974,7 +18974,7 @@ const A2_WORDS = [
     "de": "Fliege",
     "de_article": "die",
     "de_plural": "die Fliegen",
-    "lv": "мува • лептир-машна",
+    "lv": "мува • папилотка",
     "level": "A2"
   },
   {

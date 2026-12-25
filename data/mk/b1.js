@@ -31761,7 +31761,7 @@ const B1_WORDS = [
   },
   {
     "de": "hacken",
-    "lv": "сецка",
+    "lv": "сечка",
     "level": "B1"
   },
   {
