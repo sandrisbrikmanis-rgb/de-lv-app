@@ -1,0 +1,12 @@
+# IS (islandiešu) labojumu otrā lasīšana — 2. palīgs (tu NEesi autors)
+Nupat ielikti labojumi islandiešu kartītēs un 2 nodarbībās. Izlasi KATRU un tikai ziņo; repo failus NELABO, git nelieto, citus palīgus nesauc.
+- Labojumi kartītēs: `/home/claude/w/kt/is/vard1f/*.tsv` (angļu vārds, A|B, VECĀ rinda, JAUNĀ rinda, iemesls; jaunā jau ir failā). Kartītes `/home/claude/de-lv-app/courses/en/cards/tulk/is/<fails>.txt`; angļu+latviešu avots `…/cards/tulk/src/<fails>.txt`; noteikumi `…/cards/RULES-tulkosana.md`, `…/tulk/is/NOTEIKUMI.md`.
+- Nodarbības: `/home/claude/w/kt/is/vard1f-nod.tsv` (nr, vecais, jaunais, iemesls); konteksts `/home/claude/w/tr/is/skats-1…5.txt`.
+- Noraidītie ieteikumi: `/home/claude/w/kt/is/noraiditi.tsv` (pēdējā kolonna — kāpēc); par katru pasaki, vai noraidījums pareizs. Neskaidrie: `/home/claude/w/kt/is/vard1-nav.tsv`: vai ir DROŠI apstiprināts labāks vārds (īpaši misheppnun, k-18 failure). Lietotāja noteikums: vārdu, kam avota nav, atstāj, kā ir, un neko nemini.
+## Avoti
+1) `python3 /home/claude/w/bin.py [--f] <vārdi>` (BÍN rakstība, dzimte, normas atzīme, visi locījumi; lietotāja IS–DE; Vikivārdnīca kā palīgs); 2) `python3 /home/claude/w/citas.py <angļu/vācu vārds>`; 3) valsts avoti un prese (WebSearch, ≤15). **Nelietot un neapiet:** islenskordabok.arnastofnun.is, malid.is, snara.is.
+## Ko meklēt
+Katram labojumam izlasi VISU kartīti failā (visas rindas, ne tikai mainīto) un us-kartīti. Jaunajam vārdam cita nozīme; dzimte, locījums, skaitlis, noteiktā forma, rekcija nesakrīt; kādā kartītē, us-kartītē vai nodarbībā (grep) palicis vecais vārds; vecais variants bija labāks un avots to apstiprina; teikums neatbilst angļu teikumam; X/T/I apgalvojums vairs nav patiess. Īpaši: vagnvörður (vilciens, tramvajs, autobuss), hjarðpípa, stundavísir, þeytivinda (lietvārds un darbības vārds vienā kartītē), „þrjátíu gráða hiti” (gráða vai gráðna), vegabréfsáritun til gegnumferðar, ruðningur, neitandi, chili-pipar, Internetið, píramídi, marijúana, rúnstykki.
+Gaumes dēļ nemaini. Katram ieteikumam vajag avotu.
+## Izvade
+`/home/claude/w/kt/is/vard2/<fails>.tsv` (angļu vārds, A|B, rinda BURTISKI kā tagad failā, labotā rinda ar to pašu sākuma burtu, iemesls + avots); nodarbībām `/home/claude/w/kt/is/vard2-nod.tsv` (nr, esošais, labotais, iemesls). Ja kļūdu redzi, bet labojumam avota nav: `/home/claude/w/kt/is/vard2-jautajumi.tsv`. Pārbaudi ar skriptu, ka esošā rinda failā ir burtiski. Atbildē īsi: cik rindu izlasīts, cik A/B, par KATRU atzīmēto vietu viena rinda; spriedums par noraidītajiem un neskaidrajiem.
