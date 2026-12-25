@@ -82,7 +82,7 @@ window.LANGUAGE_UI_STRINGS = {
     "intense": "Интензивен"
   },
   "direction": {
-    "deToNative": "🔄 ОТ ➔ {code}",
+    "deToNative": "🔄 DE ➔ {code}",
     "nativeToDe": "🔄 {code} ➔ DE"
   },
   "hints": {
@@ -414,7 +414,7 @@ window.LANGUAGE_UI_STRINGS = {
       "meaning": "смисъл",
       "example": "Пример",
       "native": "BG",
-      "german": "ОТ",
+      "german": "DE",
       "mainMeaning": "Основното значение",
       "describes": "описвам",
       "translation": "Превод"

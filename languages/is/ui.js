@@ -12,7 +12,7 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "app": {
     "title": "Þýska • IS-DE",
-    "subtitle": "Snjall leiðarvísir þinn í þýsku eftir getustigum",
+    "subtitle": "Snjalli leiðarvísirinn þinn í þýsku eftir getustigum",
     "shellLabel": "Þýsk–íslensk spjöld"
   },
   "menu": {

@@ -265,7 +265,7 @@ window.LANGUAGE_UI_STRINGS = {
     "hints": {
       "tapToRevealAnswer": "Cevabı görmek için karta dokun.",
       "tapToContinue": "Devam etmek için karta dokun.",
-      "tapToRevealGerman": "Almanca çeviriyi görmek için sekmeye dokunun.",
+      "tapToRevealGerman": "Almanca çeviriyi görmek için karta dokunun.",
       "tapNextStep": "Bir sonraki adıma geçmek için karta dokun.",
       "exerciseCardAria": "Egzersiz kartı {title}"
     },

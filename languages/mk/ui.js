@@ -82,7 +82,7 @@ window.LANGUAGE_UI_STRINGS = {
     "intense": "Интензивен"
   },
   "direction": {
-    "deToNative": "🔄 ОД ➔ {code}",
+    "deToNative": "🔄 DE ➔ {code}",
     "nativeToDe": "🔄 {code} ➔ DE"
   },
   "hints": {
@@ -192,7 +192,7 @@ window.LANGUAGE_UI_STRINGS = {
   "info": {
     "title": "Како функционира?",
     "directionTitle": "Насока на преводот",
-    "directionBody": "Допрете за да префрлите меѓу <strong>DE→{code}</strong> и <strong>{code}→DE</strong>.",
+    "directionBody": "Допрете за да се префрлите меѓу <strong>DE→{code}</strong> и <strong>{code}→DE</strong>.",
     "problemTitle": "Проблематични зборови",
     "problemBody": "Допрете <strong>Проблематични</strong> за да ги вежбате зборовите во кои сте згрешиле. „Не знам“ го додава зборот на оваа листа; во овој режим „Знам“ го намалува нивото на грешка.",
     "spellingTitle": "Правопис",
@@ -265,7 +265,7 @@ window.LANGUAGE_UI_STRINGS = {
     "hints": {
       "tapToRevealAnswer": "Допрете ја картичката за да го видите одговорот.",
       "tapToContinue": "Допрете картичка за да продолжите.",
-      "tapToRevealGerman": "Допрете ја картата за да го видите германскиот превод.",
+      "tapToRevealGerman": "Допрете ја картичката за да го видите германскиот превод.",
       "tapNextStep": "Допрете ја картичката за да отидете на следниот чекор.",
       "exerciseCardAria": "Лист за вежбање {title}"
     },
@@ -395,7 +395,7 @@ window.LANGUAGE_UI_STRINGS = {
   "study": {
     "hints": {
       "tapToOpenExplanation": "Кликнете на јазичето за да го отворите објаснувањето.",
-      "tapToRevealGerman": "Кликнете на картата за да го видите германскиот збор."
+      "tapToRevealGerman": "Кликнете на картичката за да го видите германскиот збор."
     },
     "sections": {
       "mainIdea": "главната идеја",
@@ -414,7 +414,7 @@ window.LANGUAGE_UI_STRINGS = {
       "meaning": "значење",
       "example": "Пример",
       "native": "MK",
-      "german": "ОД",
+      "german": "DE",
       "mainMeaning": "Главното значење",
       "describes": "јас опишувам",
       "translation": "Превод"

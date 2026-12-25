@@ -13,7 +13,7 @@ window.LANGUAGE_UI_STRINGS = {
   "app": {
     "title": "Allemand • FR-DE",
     "subtitle": "Votre guide intelligent d'apprentissage de l'allemand par niveau",
-    "shellLabel": "Cartes Allemand–Français"
+    "shellLabel": "Cartes allemand–français"
   },
   "menu": {
     "mainNav": "Menu principal",
@@ -82,7 +82,7 @@ window.LANGUAGE_UI_STRINGS = {
     "intense": "Intense"
   },
   "direction": {
-    "deToNative": "🔄DE ➔ {code}",
+    "deToNative": "🔄 DE ➔ {code}",
     "nativeToDe": "🔄 {code} ➔ DE"
   },
   "hints": {

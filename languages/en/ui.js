@@ -54,7 +54,7 @@ window.LANGUAGE_UI_STRINGS = {
     "markMastered": "I know 100%",
     "shuffleVerbs": "Shuffle verbs",
     "restartSession": "🔄 Review the session again",
-    "markSessionLearned": "🏅 Mark the session as taught",
+    "markSessionLearned": "🏅 Mark the session as learned",
     "chooseAnotherGroup": "Choose another group",
     "listen": "Listen",
     "listenPlural": "Listen to the plural",
@@ -162,7 +162,7 @@ window.LANGUAGE_UI_STRINGS = {
     "alreadyMastered": "The word is already in the 100% known list.",
     "noCardForUnwanted": "There is no card to mark as unwanted.",
     "markedUnwanted": "Word marked as unwanted.",
-    "loadFailed": "Failed to load cards. Reloads the page or checks that all data files are available.",
+    "loadFailed": "Failed to load cards. Reload the page or check that all data files are available.",
     "noCompletedSession": "There are no completed sessions to review.",
     "showingLastSession": "We show you the last completed session.",
     "sessionArchivedNext": "Last session marked as learned. Next session loaded.",
@@ -423,7 +423,7 @@ window.LANGUAGE_UI_STRINGS = {
       "tipLabel": "Tip:",
       "pluralLabel": "PL.",
       "formsLabel": "Forms:",
-      "noteLabel": "Indication:"
+      "noteLabel": "Note:"
     }
   },
   "premium": {

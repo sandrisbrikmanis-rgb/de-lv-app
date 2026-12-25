@@ -13,7 +13,7 @@ window.LANGUAGE_UI_STRINGS = {
   "app": {
     "title": "Duits • NL-DE",
     "subtitle": "Jouw slimme gids voor Duits per niveau",
-    "shellLabel": "Duits–Nederlands kaarten"
+    "shellLabel": "Duits-Nederlandse kaarten"
   },
   "menu": {
     "mainNav": "Hoofdmenu",

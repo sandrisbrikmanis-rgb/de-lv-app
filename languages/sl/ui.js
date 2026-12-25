@@ -2,12 +2,12 @@ window.LANGUAGE_UI_STRINGS = {
   "__langCode": "sl",
   "splash": {
     "title": "Nemščina",
-    "subtitle": "Uči nemščino",
+    "subtitle": "Uči se nemščino",
     "ariaLabel": "Nalaganje"
   },
   "languageSelect": {
     "title": "Izberite jezik",
-    "footer": "Uči nemščino",
+    "footer": "Uči se nemščino",
     "ariaLabel": "Izbira jezika"
   },
   "app": {
@@ -82,7 +82,7 @@ window.LANGUAGE_UI_STRINGS = {
     "intense": "Intenzivno"
   },
   "direction": {
-    "deToNative": "🔄 OD ➔ {code}",
+    "deToNative": "🔄 DE ➔ {code}",
     "nativeToDe": "🔄 {code} ➔ DE"
   },
   "hints": {
@@ -265,7 +265,7 @@ window.LANGUAGE_UI_STRINGS = {
     "hints": {
       "tapToRevealAnswer": "Tapnite kartico, da vidite odgovor.",
       "tapToContinue": "Za nadaljevanje tapnite kartico.",
-      "tapToRevealGerman": "Tapnite zemljevid, da si ogledate nemški prevod.",
+      "tapToRevealGerman": "Tapnite kartico, da si ogledate nemški prevod.",
       "tapNextStep": "Tapnite kartico, da greste na naslednji korak.",
       "exerciseCardAria": "Vadba {title}"
     },
@@ -395,7 +395,7 @@ window.LANGUAGE_UI_STRINGS = {
   "study": {
     "hints": {
       "tapToOpenExplanation": "Kliknite zavihek, da odprete razlago.",
-      "tapToRevealGerman": "Kliknite na zemljevid, da vidite nemško besedo."
+      "tapToRevealGerman": "Kliknite na kartico, da vidite nemško besedo."
     },
     "sections": {
       "mainIdea": "glavna ideja",
@@ -414,7 +414,7 @@ window.LANGUAGE_UI_STRINGS = {
       "meaning": "pomen",
       "example": "Primer",
       "native": "SL",
-      "german": "OF",
+      "german": "DE",
       "mainMeaning": "Glavni pomen",
       "describes": "opisujem",
       "translation": "Prevajanje"

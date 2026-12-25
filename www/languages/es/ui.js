@@ -424,7 +424,7 @@ window.LANGUAGE_UI_STRINGS = {
   "app": {
     "title": "Alemán • ES-DE",
     "subtitle": "Tu guía inteligente de alemán por niveles",
-    "shellLabel": "Tarjetas Alemán–Español"
+    "shellLabel": "Tarjetas alemán–español"
   },
   "premium": {
     "title": "X Orbiglot Premium",
