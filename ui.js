@@ -362,6 +362,7 @@ const legacyUnwantedStorageKey = "deLvFlashcardsUnwanted";
 const unwantedStorageKey = "deLvFlashcardsExplicitUnwanted";
 const masteredStorageKey = "deLvFlashcardsMastered100";
 const groupCompleteShownStorageKey = "deLvFlashcardsGroupCompleteShown";
+const infoPopupAutoShownStorageKey = "deLvInfoPopupAutoShown";
 const sessionModes = getSessionModes();
 
 const MAIN_MENU_ITEMS = getMainMenuItems();
@@ -4651,6 +4652,20 @@ function openInfoPopup() {
   const popup = ensureInfoPopup();
   popup.hidden = false;
   popup.style.display = "block";
+}
+
+// Logs „Kā tas darbojas?” pats atveras vienu reizi (pirmajā palaišanā vai pirmajā reizē pēc atjauninājuma).
+function maybeAutoOpenInfoPopup() {
+  try {
+    if (store.getItem(infoPopupAutoShownStorageKey)) return;
+    store.setItem(infoPopupAutoShownStorageKey, INFO_POPUP_VERSION);
+  } catch (error) {
+    return;
+  }
+  setTimeout(() => {
+    if (document.querySelector(".premium-overlay")) return;
+    openInfoPopup();
+  }, 400);
 }
 
 function closeInfoPopup() {
@@ -9248,6 +9263,7 @@ function bootAppUi() {
   cardPromise.then((activated) => {
     if (activated) return;
     paintShell();
+    maybeAutoOpenInfoPopup();
   }).catch((error) => {
     console.error("Card link failed:", error);
     paintShell();
