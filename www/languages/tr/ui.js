@@ -270,7 +270,7 @@ window.LANGUAGE_UI_STRINGS = {
       "exerciseCardAria": "Egzersiz kartı {title}"
     },
     "cta": {
-      "tapNextCard": "Sonraki sekmeye dokunun",
+      "tapNextCard": "Sonraki karta dokunun",
       "tapToRevealAnswer": "Yanıtı görmek için dokunun",
       "tapContinue": "Devam etmek için dokunun",
       "transformSentence": "Cümleyi dönüştürün.",
@@ -394,7 +394,7 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "study": {
     "hints": {
-      "tapToOpenExplanation": "Açıklamayı açmak için sekmeye tıklayın.",
+      "tapToOpenExplanation": "Açıklamayı açmak için karta tıklayın.",
       "tapToRevealGerman": "Almanca kelimeyi görmek için karta tıklayın."
     },
     "sections": {
