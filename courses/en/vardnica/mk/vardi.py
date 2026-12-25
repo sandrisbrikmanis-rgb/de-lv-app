@@ -1,5 +1,5 @@
 """MK/vardi.tsv: visi kursa vārdi ar godīgu statusu (biblioteka-plans.md, 3. punkts)"""
-import sys,datetime;sys.path.insert(0,'/home/claude/w/mk');from an import *;from viltus import derigs
+import sys,datetime;sys.path.insert(0,'/home/claude/w/mk');from an import *;from viltus import derigs;from baze import baze
 W=json.load(open(D+'W.json'));DAT='2026-12-25';OUT='/home/claude/w/bib/MK/vardi.tsv'
 GR={'м':'m','ж':'f','ср':'n'};VS={'Именка':'lietvārds','Глагол':'darbības vārds','Придавка':'īpašības vārds','Прилог':'apstākļa vārds','Предлог':'prievārds','Заменка':'vietniekvārds','Број':'skaitļa vārds','Сврзник':'saiklis','Извик':'izsauksmes vārds','Честичка':'partikula'}
 WP={'noun':'lietvārds','verb':'darbības vārds','adj':'īpašības vārds','adv':'apstākļa vārds','prep':'prievārds','pron':'vietniekvārds','num':'skaitļa vārds','conj':'saiklis','intj':'izsauksmes vārds','particle':'partikula','name':'īpašvārds','phrase':'izteiciens','det':'noteicējs'}
@@ -12,7 +12,7 @@ for s in open('/home/claude/w/src/mk.jsonl'):
     o=[]
     for f in d.get('forms',[]):
         t=set(f.get('tags',[]));x=f.get('form','').replace('\u0301','')
-        if not re.search('[Ѐ-ӿ]',x) or x==w or t&{'romanization','table-tags','inflection-template','diminutive','augmentative','relational','adjective','noun-from-verb','distal','proximal','vocative','count-form','collective'}:continue
+        if not re.search('[Ѐ-ӿ]',x) or re.search('[A-Za-z]',x) or x==w or t&{'romanization','table-tags','inflection-template','diminutive','augmentative','relational','adjective','noun-from-verb','distal','proximal','vocative','count-form','collective'}:continue
         if x not in o:o.append(x)
         if len(o)>=9:break
     WF[(w,d['pos'])]=o
@@ -33,9 +33,10 @@ def cards(p):
         if s[:2]=='@ ':o.append([s[2:],[]])
         elif s[1:2]==' ' and s[0] in 'XECTI':o[-1][1].append(s)
     return o
+AV='k'
 def add(mk,lv,en,teik):
     mk=re.sub(r'\s*\([^)]*\)','',mk).strip()
-    if mk:rows.append((mk,lv.strip(),en.strip(),teik))
+    if mk:rows.append((mk,lv.strip(),en.strip(),teik,AV))
 for p in sorted(glob.glob(mktok.R+'cards/tulk/mk/*.txt')):
     for (h,L),(h2,L2) in zip(cards(p),cards(p.replace('/mk/','/src/'))):
         en,_,ms=h.partition(' | ');q=h2.split(' | ');lv=next((x for x in q[1:] if ' • ' in x or len(x.split(' • '))==len(ms.split(' • ')) and not re.fullmatch(r'[a-z]*\d*:?\d*|[ABC][12]',x)),'')
@@ -50,6 +51,7 @@ for p in sorted(glob.glob(mktok.R+'cards/tulk/mk/*.txt')):
             if len(A)==len(Z):
                 for x,y in zip(A,Z):add(x,y,e,ex if any(set(lem(w))&set(lem(u)) for w in WR.findall(x) if w.lower() not in FN for u in WR.findall(ex)) else '')
             else:add(A[0],l,e,ex if any(set(lem(w))&set(lem(u)) for w in WR.findall(A[0]) if w.lower() not in FN for u in WR.findall(ex)) else '')
+AV='n'
 LE=[x for x in mktok.lessons()]
 for f,i,t,en,mk,lv in LE:
     if en and mk and '*' not in mk and len(mk.split())<=3 and not re.search(r'[.?!—]',mk):add(mk,lv,en,'')
@@ -67,6 +69,9 @@ for w in W:
 def info(l):
     """(vārdšķira, dzimte, formas, DRMJ ieraksti)"""
     r=dr(l);r=derigs(l,r) if r else r
+    if not r:
+        for k in K.get(l,[]):
+            if len(l)>3 and dr(k) and not k.startswith('се ') and ' ' not in k:r=dr(k);break
     if r:
         g=r[0]['g'];d='m' if 'машки' in g else 'f' if 'женски' in g else 'n' if 'среден' in g else ''
         v=next((VS[k] for k in VS if g.startswith(k)),'')
@@ -79,7 +84,7 @@ out={};
 def en_hit(en,r):
     ks=[x for x in re.findall('[a-z]+',re.sub(r'\(.*?\)','',en.lower())) if x not in('the','a','an','to','be','of','up','out','off','on','in','he','she','it','they','we','you','i','his','her','my')]
     gl=' '.join(' '.join(d['en']).lower() for e in r for d in e['d']);return any(re.search(r'\b'+(k[:-1] if k[-1] in'ey' and len(k)>3 else k),gl) for k in ks)
-def put(v,lv,en,ex,ls):
+def put(v,lv,en,ex,ls,kur=''):
     main=ls[0] if len(ls)==1 else None;vs=dz=fo='';R=[]
     for l in ls:
         a,b,c,r=info(l);R.append(r)
@@ -87,14 +92,19 @@ def put(v,lv,en,ex,ls):
     uf=sorted(set().union(*[LF.get(l,set()) for l in ls])-{main}) if main else []
     fo=', '.join(dict.fromkeys([x for x in fo.split(', ') if x]+uf[:12]))
     ov=[VF[k] for k in ([v.lower()]+ls) if k in VF]
-    if main and R[0]and en and en_hit(en,R[0]):st,av='pārbaudīts vārdnīcā','DRMJ'
-    elif ov and ov[0][0]=='apstiprināts':st,av='pārbaudīts vārdnīcā',ov[0][1]
+    bz=[baze(l) if not r else None for l,r in zip(ls,R)];ok=[bool(r) or bool(b) for r,b in zip(R,bz)]
+    pz=', '.join(dict.fromkeys(b for b in bz if b));pz=f'; pamatvārds {pz}' if pz else '';dau=' (katrs vārds atsevišķi)' if len(ls)>1 else ''
+    PV='pārbaudīts vārdnīcā'
+    if ov and ov[0][0]=='apstiprināts':st,av=PV,ov[0][1]
     elif ov:st,av='neapstiprināts',ov[0][1]
-    elif len(ls)>1 and all(R) and en and any(en_hit(en,r) for r in R):st,av='pārbaudīts vārdnīcā','DRMJ (katrs vārds atsevišķi)'
-    elif any(r==[] or (r is not None and not r) for r in R):
-        st,av='neapstiprināts','DRMJ meklēts, nav'+('; Vikivārdnīcā ir (palīgs)' if all(l in G for l in ls) else '')
-    elif all(R):st,av='mūsu tulkojums','DRMJ vārds ir; nozīme pret angļu vārdu automātiski neapstiprinājās'
-    else:st,av='mūsu tulkojums',('DRMJ vēl nav meklēts; Vikivārdnīcā ir (palīgs)' if all(l in G or l in K for l in ls) else 'vēl nav meklēts')
+    elif all(ok):
+        if not lv and not en:st,av=PV,'DRMJ: rakstība un formas'+pz+'; nozīme nav salīdzināta'
+        elif en and any(r and en_hit(en,r) for r in R):st,av=PV,'DRMJ'+dau+pz
+        elif kur=='k':st,av=PV,'DRMJ'+dau+pz+'; nozīmi ar skaidrojumu salīdzināja palīgs'
+        else:st,av='mūsu tulkojums','DRMJ vārds ir'+dau+pz+'; nozīme automātiski nesakrīt, izlasīja palīgs'
+    else:
+        cap=main and all(w[0].isupper() for w in W if w.lower() in (LF.get(main) or {main}))
+        tr=', '.join(l for l,k in zip(ls,ok) if not k);st,av='neapstiprināts',('īpašvārds; ' if cap else '')+f'DRMJ nav: {tr}'+('; Vikivārdnīcā ir (palīgs)' if all(l in G for l,k in zip(ls,ok) if not k) else '')
     g=''
     if main:
         r=R[0]
@@ -103,10 +113,10 @@ def put(v,lv,en,ex,ls):
     else:g='angļu: '+en
     k=(v,lv.lower());o=out.get(k)
     rk={'pārbaudīts vārdnīcā':2,'neapstiprināts':1,'mūsu tulkojums':0}
-    row=[v,vs,dz,fo,lv,g,ex,'EN kartītes un nodarbības',st,av,DAT if st!='mūsu tulkojums' else '']
+    row=[v,vs,dz,fo,lv,g,ex,'EN kartītes un nodarbības',st,av,DAT]
     if not o or (rk[st],bool(ex))>(rk[o[8]],bool(o[6])):out[k]=row
 seen=set()
-for mk,lv,en,ex in rows:
+for mk,lv,en,ex,kur in rows:
     ws=[w for w in WR.findall(mk)]
     if not ws:continue
     cw=[w for w in ws if w.lower() not in FN] or ws
@@ -116,16 +126,21 @@ for mk,lv,en,ex in rows:
     seen|=set(ls);se=any(w.lower()=='се' for w in ws) and len(cw)==1
     v=(('се ' if se else '')+ls[0]) if len(cw)==1 and len(ws)<=2 else mk
     if len(cw)>1 or not se and len(ws)>1:v=mk
-    put(v,lv,en,ex or (SENT.get(ws[0].lower(),[''])[0] if len(ws)==1 else ''),ls)
+    put(v,lv,en,ex or (SENT.get(ws[0].lower(),[''])[0] if len(ws)==1 and not lv else ''),ls,kur)
+# izrunas pieraksti: vārds sastopams tikai rindās, kur aprakstīta izruna
+IZR=re.compile('изговар|звучи|рима|рими|слуша|акцент|глас[от ]|наглас|наместо „')
+RW=collections.defaultdict(list)
+for x in list(mktok.cards())+LE:
+    for w in set(WR.findall(cln(x[4]))):RW[w.lower()].append(bool(IZR.search(x[4])))
+LATV={w for w,v in RW.items() if all(v)}
 # pārējie vārdi, kas sastopami tikai teikumos
 for l,fs in LF.items():
     if l in seen:continue
+    if (len(l)<3 or l not in G and l not in K and all(x.isupper() or x.islower() is False for x in ())) and l not in G:continue
+    if not dr(l) and l not in G and l not in K and all(x in LATV for x in fs):continue
     v=[x for w in fs for x in W.get(w,[])]
     if l not in G and l not in K and (v and all(x.startswith('nod') for x in v)) and not dr(l):continue  # izrunas pieraksti
     put(l,'','',next((SENT[w][0] for w in sorted(fs) if SENT.get(w)),''),[l])
-# tikai-teikuma vārdi: vārds DRMJ ir -> rakstība un formas apstiprinātas, nozīme nav salīdzināta
-for r in out.values():
-    if not r[4] and r[9].startswith('DRMJ vārds ir'):r[9]='DRMJ: vārds, vārdšķira un formas apstiprinātas; nozīme nav salīdzināta';r[10]=DAT
 H='vards vardskira dzimte formas nozime skaidrojums teikums kurss statuss avots datums'.split()
 with open(OUT,'w') as f:
     f.write('\t'.join(H)+'\n')

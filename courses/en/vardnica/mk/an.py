@@ -5,7 +5,8 @@ D='/home/claude/w/mk/';G=json.load(open(D+'kg.json'));K=json.load(open(D+'kf.jso
 FN='се си на у за со од од до о в во при низ по ја го ги му им ѝ ми ти нѐ нè да не е сум'.split()
 _c={}
 IX=json.load(open(D+'drmj-visi.json')) if os.path.exists(D+'drmj-visi.json') else {}
-def dr(l):
+def dr(l):  # SEFIX
+    if l.startswith('се ') or l.startswith('си '):l=l[3:]
     if l.lower() in IX:return IX[l.lower()]
     if l not in _c:
         p='/home/claude/w/drmj-cache/'+urllib.parse.quote(l,safe='')+'.json';_c[l]=json.load(open(p)) if os.path.exists(p) else None

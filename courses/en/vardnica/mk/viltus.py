@@ -1,6 +1,7 @@
 import sys;sys.path.insert(0,'/home/claude/w/mk');from an import *
 # DRMJ atgriež tuvāko pēc sākuma: šķirklis ir derīgs, ja sakrīt vai vārds ir tā forma (Wikt vai pēc „formas”)
 def derigs(l,r):
+    l=re.sub('^(се|си) ','',l).lower()
     o=[]
     for e in r:
         n=e['n'].split('/')[0].lower();f=set(WR.findall(e['f'].lower()))

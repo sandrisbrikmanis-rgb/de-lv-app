@@ -1,10 +1,11 @@
 import sys;sys.path.insert(0,'/home/claude/w/mk');from an import *
 def baze(l):
     """DRMJ pamatvārds regulāram atvasinājumam vai None"""
-    l=l.lower();T=[]
+    l=re.sub('^(се|си) ','',l.lower());T=[]
+    if l in IX:return l
     def vb(x):
         T.append(x)
-        for a,b in(('ува',('и','е','а','не','ува','')),('јува',('е','и','ја')),('ира',('ира',)),('а',('и','е','не'))):
+        for a,b in(('ува',('и','е','а','не','ува','')),('ива',('ие','и')),('ава',('аде','ае')),('аѓа',('адне','ади')),('егува',('езе',)),('јува',('е','и','ја')),('ира',('ира',)),('а',('и','е','не'))):
             if x.endswith(a):T.extend(x[:-len(a)]+z for z in b)
         if x.endswith('ува'):
             y=x[:-3];
