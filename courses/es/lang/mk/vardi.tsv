@@ -215,7 +215,7 @@ a2:532	A2	fröhlich	alegre	радосен • весел	DE
 a1:104	A1	Blume	la flor	цвет	DE
 a1:195	A1	Foto	la foto	фотографија	DE
 a2:516	A2	Fotografie	la fotografía	фотографија	DE
-a1:204	A1	frisch	fresco	свеж • прохладен	LAB
+a1:204	A1	frisch	fresco	свеж • студеникав	LAB
 a1:575	A1	stark	fuerte	силен	DE
 b1:1223	B1	heftig	violento	насилен • бурен	LAB
 b1:1607	B1	kräftig	vigoroso	силен • јак	DE
@@ -857,7 +857,7 @@ a1:363	A1	legen	poner	става • стави	DE
 a2:1372	A2	stellen	colocar en posición vertical	става • стави (исправено)	DE
 a2:889	A2	legen	colocar en posición horizontal	става • стави	DE
 a1:30	A1	anziehen	ponerse	облекува • облече	DE
-a2:55	A2	anlegen	aplicar	применува • примени • нанесува (крема)	LAB
+a2:55	A2	anlegen	aplicar	применува • примени • нанесува (крем)	LAB
 a1:419	A1	morgens	por la mañana	наутро	DE
 b1:3732	B1	vormittags	antes del mediodía	претпладне	DE
 a1:20	A1	abends	por la tarde	попладне • навечер	LAB
@@ -2669,7 +2669,7 @@ a2:475	A2	Fell	el pelaje	крзно	DE
 a2:642	A2	Haut	la piel	кожа • крзно	LAB
 a2:1091	A2	Platte	la placa	плоча	DE
 b1:2114	B1	Plakette	la insignia	значка • амблем	LAB
-a2:495	A2	flach	plano	рамен • плоснат	LAB
+a2:495	A2	flach	plano	рамен • плоскат	LAB
 b2:1039	B2	Grundriss	el plano de planta	план на кат	LAB
 a2:417	A2	Erdgeschoss	la planta baja	приземје	DE
 a2:1076	A2	pflanzen	plantar	сади • засади	DE
@@ -3561,8 +3561,8 @@ b2:780	B2	Fessel	los grilletes	синџир • окови	DE
 b1:2912	B1	Tresor	la caja fuerte	сеф	DE
 b2:1425	B2	Panzerschrank	el armario blindado	блиндиран орман • сеф	LAB
 b1:2521	B1	Schubfach	el cajón	фиока	DE
-b1:510	B1	Brühe	el caldo	бујон • супа	DE
-b1:907	B1	Fleischbrühe	el caldo de carne	бујон од месо	LAB
+b1:510	B1	Brühe	el caldo	булјон • супа	DE
+b1:907	B1	Fleischbrühe	el caldo de carne	булјон од месо	LAB
 b1:3189	B1	sich wärmen	calentarse	се грее • се загрее	DE
 b1:792	B1	sich erhitzen	subir de temperatura	се загрева • се загрее	DE
 b1:2196	B1	Quergasse	la calle transversal	напречна улица • пресечна улица	LAB
@@ -4148,7 +4148,7 @@ b2:680	B2	erkämpfen	ganar mediante esfuerzo	извојува	DE
 b2:701	B2	erringen	hacerse con	се здобива со • се здобие со • освојува	LAB
 b1:929	B1	Folge	la consecuencia	последица	DE
 b2:1191	B2	Konsequenz	la consecuencia • la coherencia	последица • доследност	LAB
-b1:2343	B1	Rücksicht	la consideración	обзир	DE
+b1:2343	B1	Rücksicht	la consideración	обѕир	DE
 b2:222	B2	Betracht	la toma en consideración	разгледување • земање предвид	DE
 b1:262	B1	bedenken	tener en cuenta	зема предвид • земе предвид	LAB
 b2:719	B2	erwägen	sopesar	разгледува • размислува	DE
@@ -4373,7 +4373,7 @@ b1:2319	B1	rinnen	correr	тече • трча	LAB
 b1:2802	B1	strömen	fluir	тече • се слева	DE
 b2:111	B2	ausströmen	emanar • irradiar	истекува • се излева • зрачи	DE
 b1:2173	B1	Prospekt	el folleto	проспект	DE
-b1:1273	B1	Hintergrund	el fondo	позадина • дно • фонд	LAB
+b1:1273	B1	Hintergrund	el fondo	заднина • дно • фонд	LAB
 b1:2727	B1	stärken	fortalecer	зајакнува • зајакне	DE
 b2:213	B2	bestärken	reafirmar • animar	потврдува • зацврстува • охрабрува	LAB
 b2:781	B2	festigen	consolidar	зацврстува • зацврсти	DE
@@ -4556,7 +4556,7 @@ b1:1875	B1	Minderheit	la minoría	малцинство	DE
 b1:1876	B1	minderjährig	menor de edad	малолетен	DE
 b1:1880	B1	Misserfolg	el fracaso	неуспех	DE
 b1:1882	B1	mitführen	llevar consigo	носи со себе	DE
-b1:1887	B1	mittelmäßig	mediocre	просечен • осреден	DE
+b1:1887	B1	mittelmäßig	mediocre	просечен	DE
 b1:1888	B1	mitten	en el centro	во центарот • во средината	LAB
 b1:1890	B1	Mobbing	el acoso laboral	малтретирање на работното место • мобинг	LAB
 b1:1891	B1	mobil	móvil	мобилен	DE
@@ -5769,7 +5769,7 @@ b1:3246	B1	wetten	apostar	се обложува • се обложи	DE
 b1:3247	B1	Wettkampf	la competición	натпревар	DE
 b1:3249	B1	Widerspruch	la contradicción	противречност	DE
 b1:3250	B1	Widerstand	la resistencia	отпор	DE
-b1:3252	B1	Wiederhören	¡hasta la próxima	до следниот пат! • довидување!	LAB
+b1:3252	B1	Wiederhören	¡hasta la próxima	до следниот пат! • до видување!	LAB
 b1:3253	B1	Wiege	la cuna	лулка	DE
 b1:3254	B1	wieweit	hasta dónde	колку далеку • до кој степен	DE
 b1:3255	B1	wild	salvaje • silvestre	див	DE
@@ -6027,7 +6027,7 @@ b2:1803	B2	umwandeln	transformar	претвора • претвори • пр�
 b2:2103	B2	Zwielicht	el crepúsculo	самрак • полумрак	DE
 b2:342	B2	Dämmerung	el crepúsculo • el amanecer	самрак • зора	DE
 b2:2308	B2	Kreatur	la criatura	суштество	DE
-b2:946	B2	Geschöpf	el ser	суштество • создание	DE
+b2:946	B2	Geschöpf	el ser	суштество	DE
 b2:1023	B2	grausam	cruel	суров • немилосрден	DE
 b2:1808	B2	unbarmherzig	despiadado	безмилосен • бездушен	DE
 b2:582	B2	Einstandsgeld	la cuota de ingreso	уписнина	DE
@@ -7450,7 +7450,7 @@ b2:1409	B2	Opposition	la oposición	опозиција	DE
 b2:1411	B2	Organempfänger	el receptor de órganos	примач на орган	DE
 b2:1412	B2	Organentnahme	la extracción de órganos	вадење орган	DE
 b2:1413	B2	Organspende	la donación de órganos	донирање орган	DE
-b2:1414	B2	Organist	el/la organista	оргулист	DE
+b2:1414	B2	Organist	el/la organista	оргулар	DE
 b2:1415	B2	Orgasmus	el orgasmo	оргазам	DE
 b2:1418	B2	Ortszeit	la hora local	локално време	DE
 b2:1419	B2	sich paaren	aparearse	се пари	DE
