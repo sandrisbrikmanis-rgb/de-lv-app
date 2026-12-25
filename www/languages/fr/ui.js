@@ -256,7 +256,7 @@ window.LANGUAGE_UI_STRINGS = {
       "grammar": "Grammaire",
       "exercise": "Exercice",
       "translate": "Traduire",
-      "exerciseCombined": "Übung / Exercice",
+      "exerciseCombined": "Exercice",
       "dialogues": "Dialogues / phrases",
       "words": "Mots",
       "names": "Noms",

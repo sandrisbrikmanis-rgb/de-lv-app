@@ -256,7 +256,7 @@ window.LANGUAGE_UI_STRINGS = {
       "grammar": "Gramatikë",
       "exercise": "Ushtrime",
       "translate": "Përkthyesi",
-      "exerciseCombined": "Übung / Ushtrime",
+      "exerciseCombined": "Ushtrime",
       "dialogues": "Dialogë / fjali",
       "words": "Fjalë",
       "names": "Emra",

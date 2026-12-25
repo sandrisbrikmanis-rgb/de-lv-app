@@ -256,7 +256,7 @@ window.LANGUAGE_UI_STRINGS = {
       "grammar": "Kielioppi",
       "exercise": "Harjoitus",
       "translate": "Käännä",
-      "exerciseCombined": "Übung / Harjoitus",
+      "exerciseCombined": "Harjoitus",
       "dialogues": "Dialogit / lauseet",
       "words": "Sanasto",
       "names": "Nimet",

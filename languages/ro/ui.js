@@ -256,7 +256,7 @@ window.LANGUAGE_UI_STRINGS = {
       "grammar": "Gramatică",
       "exercise": "Exercita",
       "translate": "Traducător",
-      "exerciseCombined": "Übung / Exercițiu",
+      "exerciseCombined": "Exercițiu",
       "dialogues": "Dialoguri / propoziții",
       "words": "Cuvinte",
       "names": "Nume",
