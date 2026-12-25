@@ -12,78 +12,63 @@
      "items": [
       {
        "id": "d.1",
-       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
-       "lv": "Човекът има глава, шия, торс, две ръце, две длани, два крака и две стъпала."
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet."
       },
       {
        "id": "d.2",
-       "en": "What is the head like? The head is round.",
-       "lv": "Каква е главата? Главата е кръгла."
+       "en": "What is the head like? The head is round."
       },
       {
        "id": "d.3",
-       "en": "The neck is short.",
-       "lv": "Шията е къса."
+       "en": "The neck is short."
       },
       {
        "id": "d.4",
-       "en": "The torso is long.",
-       "lv": "Торсът е дълъг."
+       "en": "The torso is long."
       },
       {
        "id": "d.5",
-       "en": "The arm is also long.",
-       "lv": "Ръката също е дълга."
+       "en": "The arm is also long."
       },
       {
        "id": "d.6",
-       "en": "The hand is small.",
-       "lv": "Дланта е малка."
+       "en": "The hand is small."
       },
       {
        "id": "d.7",
-       "en": "The leg is thick.",
-       "lv": "Кракът е дебел."
+       "en": "The leg is thick."
       },
       {
        "id": "d.8",
-       "en": "The foot is thin.",
-       "lv": "Стъпалото е тънко."
+       "en": "The foot is thin."
       },
       {
        "id": "d.9",
-       "en": "The chest is in front, but the back is behind.",
-       "lv": "Гърдите са отпред, а гърбът е отзад."
+       "en": "The chest is in front, but the back is behind."
       },
       {
        "id": "d.10",
-       "en": "Each hand has five fingers.",
-       "lv": "Всяка длан има пет пръста."
+       "en": "Each hand has five fingers."
       },
       {
        "id": "d.11",
-       "en": "Both hands together have ten fingers.",
-       "lv": "Двете длани заедно имат десет пръста."
+       "en": "Both hands together have ten fingers."
       },
       {
        "id": "d.12",
-       "en": "Each foot has five toes.",
-       "lv": "Всяко стъпало има пет пръста."
+       "en": "Each foot has five toes."
       },
       {
        "id": "d.13",
-       "en": "Both feet together have ten toes.",
-       "lv": "Двете стъпала заедно имат десет пръста."
+       "en": "Both feet together have ten toes."
       },
       {
        "id": "d.14",
-       "en": "Every finger and every toe has a nail.",
-       "lv": "Всеки пръст на ръката и на крака има нокът."
+       "en": "Every finger and every toe has a nail."
       },
       {
        "id": "d.15",
-       "en": "I often cut and clean my nails.",
-       "lv": "Често си режа и чистя ноктите."
+       "en": "I often cut and clean my nails."
       }
      ]
     }
@@ -346,32 +331,6 @@
        "en": "our",
        "lv": "наш, наша",
        "ipa": "ауа"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "key": "izruna",
-   "title": "Произношение",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Буквите th се произнасят по два начина. В думите *thick* (θик), *thin* (θин) и *both* (боуθ) звукът е без глас, а в думата *breathe* (бри:ð) — с глас."
-      },
-      {
-       "id": "i.2",
-       "lv": "Буквите ea често се произнасят като дълго и (и:): *clean* (кли:н), *each* (и:ч), *breathe* (бри:ð). Но *head* звучи с кратко е: (хед)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Буквите oo в думата *foot* се произнасят като кратко у: (фут). В множествено число има дълго и (и:): *feet* (фи:т)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Буквите gh не се произнасят: *right* (райт), *straight* (стрейт)."
       }
      ]
     }
@@ -653,6 +612,32 @@
        "id": "g10.4",
        "en": "the worker — the workers",
        "lv": "работник, работничка — работници, работнички"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буквите th се произнасят по два начина. В думите *thick* (θик), *thin* (θин) и *both* (боуθ) звукът е без глас, а в думата *breathe* (бри:ð) — с глас."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквите ea често се произнасят като дълго и (и:): *clean* (кли:н), *each* (и:ч), *breathe* (бри:ð). Но *head* звучи с кратко е: (хед)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буквите oo в думата *foot* се произнасят като кратко у: (фут). В множествено число има дълго и (и:): *feet* (фи:т)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквите gh не се произнасят: *right* (райт), *straight* (стрейт)."
       }
      ]
     }

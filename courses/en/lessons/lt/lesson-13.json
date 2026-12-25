@@ -12,78 +12,63 @@
      "items": [
       {
        "id": "d.1",
-       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
-       "lv": "Žmogus turi galvą, kaklą, liemenį, dvi rankas, dvi plaštakas, dvi kojas ir dvi pėdas."
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet."
       },
       {
        "id": "d.2",
-       "en": "What is the head like? The head is round.",
-       "lv": "Kokia yra galva? Galva yra apvali."
+       "en": "What is the head like? The head is round."
       },
       {
        "id": "d.3",
-       "en": "The neck is short.",
-       "lv": "Kaklas yra trumpas."
+       "en": "The neck is short."
       },
       {
        "id": "d.4",
-       "en": "The torso is long.",
-       "lv": "Liemuo yra ilgas."
+       "en": "The torso is long."
       },
       {
        "id": "d.5",
-       "en": "The arm is also long.",
-       "lv": "Ranka taip pat yra ilga."
+       "en": "The arm is also long."
       },
       {
        "id": "d.6",
-       "en": "The hand is small.",
-       "lv": "Plaštaka yra maža."
+       "en": "The hand is small."
       },
       {
        "id": "d.7",
-       "en": "The leg is thick.",
-       "lv": "Koja yra stora."
+       "en": "The leg is thick."
       },
       {
        "id": "d.8",
-       "en": "The foot is thin.",
-       "lv": "Pėda yra plona."
+       "en": "The foot is thin."
       },
       {
        "id": "d.9",
-       "en": "The chest is in front, but the back is behind.",
-       "lv": "Krūtinė yra priekyje, o nugara yra užpakalyje."
+       "en": "The chest is in front, but the back is behind."
       },
       {
        "id": "d.10",
-       "en": "Each hand has five fingers.",
-       "lv": "Kiekviena plaštaka turi penkis pirštus."
+       "en": "Each hand has five fingers."
       },
       {
        "id": "d.11",
-       "en": "Both hands together have ten fingers.",
-       "lv": "Abi plaštakos kartu turi dešimt pirštų."
+       "en": "Both hands together have ten fingers."
       },
       {
        "id": "d.12",
-       "en": "Each foot has five toes.",
-       "lv": "Kiekviena pėda turi penkis pirštus."
+       "en": "Each foot has five toes."
       },
       {
        "id": "d.13",
-       "en": "Both feet together have ten toes.",
-       "lv": "Abi pėdos kartu turi dešimt pirštų."
+       "en": "Both feet together have ten toes."
       },
       {
        "id": "d.14",
-       "en": "Every finger and every toe has a nail.",
-       "lv": "Kiekvienas rankos ir kojos pirštas turi nagą."
+       "en": "Every finger and every toe has a nail."
       },
       {
        "id": "d.15",
-       "en": "I often cut and clean my nails.",
-       "lv": "Aš dažnai karpau ir valau nagus."
+       "en": "I often cut and clean my nails."
       }
      ]
     }
@@ -346,32 +331,6 @@
        "en": "our",
        "lv": "mūsų",
        "ipa": "aua"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "key": "izruna",
-   "title": "Tarimas",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Raidės th tariamos dvejopai. Žodžiuose *thick* (thik), *thin* (thin) ir *both* (bouth) garsas yra be balso, o žodyje *breathe* (brydh) — su balsu."
-      },
-      {
-       "id": "i.2",
-       "lv": "Raidės ea dažnai tariamos kaip ilga y: *clean* (klyn), *each* (yč), *breathe* (brydh). Bet *head* skamba su trumpa e: (hed)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Raidės oo žodyje *foot* tariamos kaip trumpa u: (fut). Daugiskaitoje yra ilga y: *feet* (fyt)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Raidės gh netariamos: *right* (rait), *straight* (streit)."
       }
      ]
     }
@@ -653,6 +612,32 @@
        "id": "g10.4",
        "en": "the worker — the workers",
        "lv": "darbininkas, darbininkė — darbininkai, darbininkės"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Raidės th tariamos dvejopai. Žodžiuose *thick* (thik), *thin* (thin) ir *both* (bouth) garsas yra be balso, o žodyje *breathe* (brydh) — su balsu."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidės ea dažnai tariamos kaip ilga y: *clean* (klyn), *each* (yč), *breathe* (brydh). Bet *head* skamba su trumpa e: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Raidės oo žodyje *foot* tariamos kaip trumpa u: (fut). Daugiskaitoje yra ilga y: *feet* (fyt)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Raidės gh netariamos: *right* (rait), *straight* (streit)."
       }
      ]
     }

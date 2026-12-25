@@ -12,78 +12,63 @@
      "items": [
       {
        "id": "d.1",
-       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
-       "lv": "Ο άνθρωπος έχει ένα κεφάλι, έναν λαιμό, έναν κορμό, δύο χέρια, δύο παλάμες, δύο πόδια και δύο πέλματα."
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet."
       },
       {
        "id": "d.2",
-       "en": "What is the head like? The head is round.",
-       "lv": "Πώς είναι το κεφάλι; Το κεφάλι είναι στρογγυλό."
+       "en": "What is the head like? The head is round."
       },
       {
        "id": "d.3",
-       "en": "The neck is short.",
-       "lv": "Ο λαιμός είναι κοντός."
+       "en": "The neck is short."
       },
       {
        "id": "d.4",
-       "en": "The torso is long.",
-       "lv": "Ο κορμός είναι μακρύς."
+       "en": "The torso is long."
       },
       {
        "id": "d.5",
-       "en": "The arm is also long.",
-       "lv": "Και το χέρι είναι μακρύ."
+       "en": "The arm is also long."
       },
       {
        "id": "d.6",
-       "en": "The hand is small.",
-       "lv": "Η παλάμη είναι μικρή."
+       "en": "The hand is small."
       },
       {
        "id": "d.7",
-       "en": "The leg is thick.",
-       "lv": "Το πόδι είναι χοντρό."
+       "en": "The leg is thick."
       },
       {
        "id": "d.8",
-       "en": "The foot is thin.",
-       "lv": "Το πέλμα είναι λεπτό."
+       "en": "The foot is thin."
       },
       {
        "id": "d.9",
-       "en": "The chest is in front, but the back is behind.",
-       "lv": "Το στήθος είναι μπροστά, αλλά η πλάτη είναι πίσω."
+       "en": "The chest is in front, but the back is behind."
       },
       {
        "id": "d.10",
-       "en": "Each hand has five fingers.",
-       "lv": "Κάθε παλάμη έχει πέντε δάχτυλα."
+       "en": "Each hand has five fingers."
       },
       {
        "id": "d.11",
-       "en": "Both hands together have ten fingers.",
-       "lv": "Και οι δύο παλάμες μαζί έχουν δέκα δάχτυλα."
+       "en": "Both hands together have ten fingers."
       },
       {
        "id": "d.12",
-       "en": "Each foot has five toes.",
-       "lv": "Κάθε πέλμα έχει πέντε δάχτυλα."
+       "en": "Each foot has five toes."
       },
       {
        "id": "d.13",
-       "en": "Both feet together have ten toes.",
-       "lv": "Και τα δύο πέλματα μαζί έχουν δέκα δάχτυλα."
+       "en": "Both feet together have ten toes."
       },
       {
        "id": "d.14",
-       "en": "Every finger and every toe has a nail.",
-       "lv": "Κάθε δάχτυλο του χεριού και του ποδιού έχει ένα νύχι."
+       "en": "Every finger and every toe has a nail."
       },
       {
        "id": "d.15",
-       "en": "I often cut and clean my nails.",
-       "lv": "Κόβω και καθαρίζω συχνά τα νύχια μου."
+       "en": "I often cut and clean my nails."
       }
      ]
     }
@@ -346,32 +331,6 @@
        "en": "our",
        "lv": "μας",
        "ipa": "αουα"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "key": "izruna",
-   "title": "Προφορά",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Τα γράμματα th προφέρονται με δύο τρόπους. Στις λέξεις *thick* (θικ), *thin* (θιν) και *both* (μποουθ) ο ήχος είναι άηχος (θ), αλλά στη λέξη *breathe* (μπρι:δ) είναι ηχηρός (δ)."
-      },
-      {
-       "id": "i.2",
-       "lv": "Τα γράμματα ea προφέρονται συχνά σαν μακρό ι: *clean* (κλι:ν), *each* (ι:τσh), *breathe* (μπρι:δ). Αλλά η λέξη *head* έχει βραχύ ε: (χεντ)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Τα γράμματα oo στη λέξη *foot* προφέρονται σαν βραχύ ου: (φουτ). Στον πληθυντικό έχουμε μακρό ι: *feet* (φι:τ)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Τα γράμματα gh δεν προφέρονται: *right* (ραϊτ), *straight* (στρεϊτ)."
       }
      ]
     }
@@ -653,6 +612,32 @@
        "id": "g10.4",
        "en": "the worker — the workers",
        "lv": "ο εργάτης, η εργάτρια — οι εργάτες, οι εργάτριες"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Τα γράμματα th προφέρονται με δύο τρόπους. Στις λέξεις *thick* (θικ), *thin* (θιν) και *both* (μποουθ) ο ήχος είναι άηχος (θ), αλλά στη λέξη *breathe* (μπρι:δ) είναι ηχηρός (δ)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Τα γράμματα ea προφέρονται συχνά σαν μακρό ι: *clean* (κλι:ν), *each* (ι:τσh), *breathe* (μπρι:δ). Αλλά η λέξη *head* έχει βραχύ ε: (χεντ)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Τα γράμματα oo στη λέξη *foot* προφέρονται σαν βραχύ ου: (φουτ). Στον πληθυντικό έχουμε μακρό ι: *feet* (φι:τ)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Τα γράμματα gh δεν προφέρονται: *right* (ραϊτ), *straight* (στρεϊτ)."
       }
      ]
     }

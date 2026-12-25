@@ -48,6 +48,17 @@ def parse(p):
             else:err(p,k,'nezināma rinda',l[:60]);continue
             I.append(i)
     return d
+def tikai_en(d,m):
+    """Kā vācu kursā (lietotājs 2026-12-25): dialogi, teksti un 1. lekcijas piemēri bez tulkojuma; LV paliek lessons/txt un lessons/us. Piezīmes bez angļu teksta paliek."""
+    ids=set()
+    for s in d['sections']:
+        for g in s['groups']:
+            for i in g['items']:
+                if (s['key'] in('dialogi','teksts') or s['key']=='verbi' and i['id'].startswith('p.')) and 'en' in i:ids.add(i['id']);i.pop('lv',None)
+    for k in ids&set(m):
+        if m[k] is not None:
+            m[k].pop('lv',None)
+            if not m[k]:del m[k]
 def its(d):
     for s in d['sections']:
         for g in s['groups']:
@@ -100,6 +111,7 @@ for n in sys.argv[1:]:
     for i in its(u):
         if i.get('type')=='fill' and not re.fullmatch(re.escape(i['en']).replace(re.escape('...'),r"[\w' ’-]+"),i['answer']):err(n,'USA atbilde',i['id'])
     check(n,'GB',d);check(n,'USA',u)
+    tikai_en(d,m)
     json.dump(d,open(f'lessons/lv/{n}.json','w'),ensure_ascii=False,indent=1);json.dump(m,open(f'variants/us/lessons/lv/{n}.json','w'),ensure_ascii=False,indent=1)
     print(n,'rindas',sum(1 for i in its(d) if 'items' not in i),'USA atšķiras',len(m))
 print('KĻŪDAS',E)

@@ -12,78 +12,63 @@
      "items": [
       {
        "id": "d.1",
-       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
-       "lv": "Cilvēkam ir galva, kakls, rumpis, divas rokas, divas plaukstas, divas kājas un divas pēdas."
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet."
       },
       {
        "id": "d.2",
-       "en": "What is the head like? The head is round.",
-       "lv": "Kāda ir galva? Galva ir apaļa."
+       "en": "What is the head like? The head is round."
       },
       {
        "id": "d.3",
-       "en": "The neck is short.",
-       "lv": "Kakls ir īss."
+       "en": "The neck is short."
       },
       {
        "id": "d.4",
-       "en": "The torso is long.",
-       "lv": "Rumpis ir garš."
+       "en": "The torso is long."
       },
       {
        "id": "d.5",
-       "en": "The arm is also long.",
-       "lv": "Roka arī ir gara."
+       "en": "The arm is also long."
       },
       {
        "id": "d.6",
-       "en": "The hand is small.",
-       "lv": "Plauksta ir maza."
+       "en": "The hand is small."
       },
       {
        "id": "d.7",
-       "en": "The leg is thick.",
-       "lv": "Kāja ir resna."
+       "en": "The leg is thick."
       },
       {
        "id": "d.8",
-       "en": "The foot is thin.",
-       "lv": "Pēda ir tieva."
+       "en": "The foot is thin."
       },
       {
        "id": "d.9",
-       "en": "The chest is in front, but the back is behind.",
-       "lv": "Krūtis ir priekšā, bet mugura ir aizmugurē."
+       "en": "The chest is in front, but the back is behind."
       },
       {
        "id": "d.10",
-       "en": "Each hand has five fingers.",
-       "lv": "Katrai plaukstai ir pieci pirksti."
+       "en": "Each hand has five fingers."
       },
       {
        "id": "d.11",
-       "en": "Both hands together have ten fingers.",
-       "lv": "Abām plaukstām kopā ir desmit pirkstu."
+       "en": "Both hands together have ten fingers."
       },
       {
        "id": "d.12",
-       "en": "Each foot has five toes.",
-       "lv": "Katrai pēdai ir pieci pirksti."
+       "en": "Each foot has five toes."
       },
       {
        "id": "d.13",
-       "en": "Both feet together have ten toes.",
-       "lv": "Abām pēdām kopā ir desmit pirkstu."
+       "en": "Both feet together have ten toes."
       },
       {
        "id": "d.14",
-       "en": "Every finger and every toe has a nail.",
-       "lv": "Katram rokas un kājas pirkstam ir nags."
+       "en": "Every finger and every toe has a nail."
       },
       {
        "id": "d.15",
-       "en": "I often cut and clean my nails.",
-       "lv": "Es bieži apgriežu un tīru nagus."
+       "en": "I often cut and clean my nails."
       }
      ]
     }
@@ -346,32 +331,6 @@
        "en": "our",
        "lv": "mūsu",
        "ipa": "aua"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "key": "izruna",
-   "title": "Izruna",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Burtus th izrunā divējādi. Vārdos *thick* (thik), *thin* (thin) un *both* (bouth) skaņa ir bez balss, bet vārdā *breathe* (brīdh) — ar balsi."
-      },
-      {
-       "id": "i.2",
-       "lv": "Burtus ea bieži izrunā kā garu ī: *clean* (klīn), *each* (īč), *breathe* (brīdh). Bet *head* skan ar īsu e: (hed)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Burtus oo vārdā *foot* izrunā kā īsu u: (fut). Daudzskaitlī ir garš ī: *feet* (fīt)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Burtus gh neizrunā: *right* (rait), *straight* (streit)."
       }
      ]
     }
@@ -653,6 +612,32 @@
        "id": "g10.4",
        "en": "the worker — the workers",
        "lv": "strādnieks, strādniece — strādnieki, strādnieces"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Burtus th izrunā divējādi. Vārdos *thick* (thik), *thin* (thin) un *both* (bouth) skaņa ir bez balss, bet vārdā *breathe* (brīdh) — ar balsi."
+      },
+      {
+       "id": "i.2",
+       "lv": "Burtus ea bieži izrunā kā garu ī: *clean* (klīn), *each* (īč), *breathe* (brīdh). Bet *head* skan ar īsu e: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Burtus oo vārdā *foot* izrunā kā īsu u: (fut). Daudzskaitlī ir garš ī: *feet* (fīt)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Burtus gh neizrunā: *right* (rait), *straight* (streit)."
       }
      ]
     }

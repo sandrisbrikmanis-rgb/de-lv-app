@@ -12,78 +12,63 @@
      "items": [
       {
        "id": "d.1",
-       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
-       "lv": "Der Mensch hat einen Kopf, einen Hals, einen Rumpf, zwei Arme, zwei Hände, zwei Beine und zwei Füße."
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet."
       },
       {
        "id": "d.2",
-       "en": "What is the head like? The head is round.",
-       "lv": "Wie ist der Kopf? Der Kopf ist rund."
+       "en": "What is the head like? The head is round."
       },
       {
        "id": "d.3",
-       "en": "The neck is short.",
-       "lv": "Der Hals ist kurz."
+       "en": "The neck is short."
       },
       {
        "id": "d.4",
-       "en": "The torso is long.",
-       "lv": "Der Rumpf ist lang."
+       "en": "The torso is long."
       },
       {
        "id": "d.5",
-       "en": "The arm is also long.",
-       "lv": "Der Arm ist auch lang."
+       "en": "The arm is also long."
       },
       {
        "id": "d.6",
-       "en": "The hand is small.",
-       "lv": "Die Hand ist klein."
+       "en": "The hand is small."
       },
       {
        "id": "d.7",
-       "en": "The leg is thick.",
-       "lv": "Das Bein ist dick."
+       "en": "The leg is thick."
       },
       {
        "id": "d.8",
-       "en": "The foot is thin.",
-       "lv": "Der Fuß ist schmal."
+       "en": "The foot is thin."
       },
       {
        "id": "d.9",
-       "en": "The chest is in front, but the back is behind.",
-       "lv": "Die Brust ist vorn, aber der Rücken ist hinten."
+       "en": "The chest is in front, but the back is behind."
       },
       {
        "id": "d.10",
-       "en": "Each hand has five fingers.",
-       "lv": "Jede Hand hat fünf Finger."
+       "en": "Each hand has five fingers."
       },
       {
        "id": "d.11",
-       "en": "Both hands together have ten fingers.",
-       "lv": "Beide Hände zusammen haben zehn Finger."
+       "en": "Both hands together have ten fingers."
       },
       {
        "id": "d.12",
-       "en": "Each foot has five toes.",
-       "lv": "Jeder Fuß hat fünf Zehen."
+       "en": "Each foot has five toes."
       },
       {
        "id": "d.13",
-       "en": "Both feet together have ten toes.",
-       "lv": "Beide Füße zusammen haben zehn Zehen."
+       "en": "Both feet together have ten toes."
       },
       {
        "id": "d.14",
-       "en": "Every finger and every toe has a nail.",
-       "lv": "Jeder Finger und jede Zehe hat einen Nagel."
+       "en": "Every finger and every toe has a nail."
       },
       {
        "id": "d.15",
-       "en": "I often cut and clean my nails.",
-       "lv": "Ich schneide und putze mir oft die Nägel."
+       "en": "I often cut and clean my nails."
       }
      ]
     }
@@ -346,32 +331,6 @@
        "en": "our",
        "lv": "unser, unsere",
        "ipa": "aua"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "key": "izruna",
-   "title": "Aussprache",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Die Buchstaben th spricht man auf zwei Arten. In den Wörtern *thick* (thik), *thin* (thin) und *both* (bouth) ist der Laut stimmlos, im Wort *breathe* (briedh) aber stimmhaft."
-      },
-      {
-       "id": "i.2",
-       "lv": "Die Buchstaben ea spricht man oft wie ein langes i: *clean* (klien), *each* (ietsch), *breathe* (briedh). Aber *head* hat ein kurzes e: (hed)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Die Buchstaben oo im Wort *foot* spricht man wie ein kurzes u: (fut). Im Plural steht ein langes i: *feet* (fiet)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Die Buchstaben gh spricht man nicht: *right* (rait), *straight* (ßtrejt)."
       }
      ]
     }
@@ -653,6 +612,32 @@
        "id": "g10.4",
        "en": "the worker — the workers",
        "lv": "der Arbeiter, die Arbeiterin — die Arbeiter, die Arbeiterinnen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprache",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Die Buchstaben th spricht man auf zwei Arten. In den Wörtern *thick* (thik), *thin* (thin) und *both* (bouth) ist der Laut stimmlos, im Wort *breathe* (briedh) aber stimmhaft."
+      },
+      {
+       "id": "i.2",
+       "lv": "Die Buchstaben ea spricht man oft wie ein langes i: *clean* (klien), *each* (ietsch), *breathe* (briedh). Aber *head* hat ein kurzes e: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Die Buchstaben oo im Wort *foot* spricht man wie ein kurzes u: (fut). Im Plural steht ein langes i: *feet* (fiet)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Die Buchstaben gh spricht man nicht: *right* (rait), *straight* (ßtrejt)."
       }
      ]
     }

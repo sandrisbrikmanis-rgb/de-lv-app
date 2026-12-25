@@ -12,78 +12,63 @@
      "items": [
       {
        "id": "d.1",
-       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
-       "lv": "Omul are un cap, un gât, un trunchi, două brațe, două mâini, două picioare și două labe ale picioarelor."
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet."
       },
       {
        "id": "d.2",
-       "en": "What is the head like? The head is round.",
-       "lv": "Cum este capul? Capul este rotund."
+       "en": "What is the head like? The head is round."
       },
       {
        "id": "d.3",
-       "en": "The neck is short.",
-       "lv": "Gâtul este scurt."
+       "en": "The neck is short."
       },
       {
        "id": "d.4",
-       "en": "The torso is long.",
-       "lv": "Trunchiul este lung."
+       "en": "The torso is long."
       },
       {
        "id": "d.5",
-       "en": "The arm is also long.",
-       "lv": "Și brațul este lung."
+       "en": "The arm is also long."
       },
       {
        "id": "d.6",
-       "en": "The hand is small.",
-       "lv": "Mâna este mică."
+       "en": "The hand is small."
       },
       {
        "id": "d.7",
-       "en": "The leg is thick.",
-       "lv": "Piciorul este gros."
+       "en": "The leg is thick."
       },
       {
        "id": "d.8",
-       "en": "The foot is thin.",
-       "lv": "Laba piciorului este subțire."
+       "en": "The foot is thin."
       },
       {
        "id": "d.9",
-       "en": "The chest is in front, but the back is behind.",
-       "lv": "Pieptul este în față, dar spatele este în spate."
+       "en": "The chest is in front, but the back is behind."
       },
       {
        "id": "d.10",
-       "en": "Each hand has five fingers.",
-       "lv": "Fiecare mână are cinci degete."
+       "en": "Each hand has five fingers."
       },
       {
        "id": "d.11",
-       "en": "Both hands together have ten fingers.",
-       "lv": "Ambele mâini au împreună zece degete."
+       "en": "Both hands together have ten fingers."
       },
       {
        "id": "d.12",
-       "en": "Each foot has five toes.",
-       "lv": "Fiecare labă a piciorului are cinci degete."
+       "en": "Each foot has five toes."
       },
       {
        "id": "d.13",
-       "en": "Both feet together have ten toes.",
-       "lv": "Ambele labe ale picioarelor au împreună zece degete."
+       "en": "Both feet together have ten toes."
       },
       {
        "id": "d.14",
-       "en": "Every finger and every toe has a nail.",
-       "lv": "Fiecare deget de la mână și de la picior are o unghie."
+       "en": "Every finger and every toe has a nail."
       },
       {
        "id": "d.15",
-       "en": "I often cut and clean my nails.",
-       "lv": "Îmi tai și îmi curăț des unghiile."
+       "en": "I often cut and clean my nails."
       }
      ]
     }
@@ -346,32 +331,6 @@
        "en": "our",
        "lv": "nostru, noastră",
        "ipa": "aua"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "key": "izruna",
-   "title": "Pronunție",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Literele th se pronunță în două feluri. În cuvintele *thick* (thik), *thin* (thin) și *both* (bouth) sunetul este fără voce, iar în cuvântul *breathe* (bri:dh) — cu voce."
-      },
-      {
-       "id": "i.2",
-       "lv": "Literele ea se pronunță adesea ca un i lung (i:): *clean* (kli:n), *each* (i:ci), *breathe* (bri:dh). Dar *head* sună cu un e scurt: (hed)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Literele oo din cuvântul *foot* se pronunță ca un u scurt: (fut). La plural este un i lung (i:): *feet* (fi:t)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Literele gh nu se pronunță: *right* (rait), *straight* (streit)."
       }
      ]
     }
@@ -653,6 +612,32 @@
        "id": "g10.4",
        "en": "the worker — the workers",
        "lv": "muncitor, muncitoare — muncitori, muncitoare"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Literele th se pronunță în două feluri. În cuvintele *thick* (thik), *thin* (thin) și *both* (bouth) sunetul este fără voce, iar în cuvântul *breathe* (bri:dh) — cu voce."
+      },
+      {
+       "id": "i.2",
+       "lv": "Literele ea se pronunță adesea ca un i lung (i:): *clean* (kli:n), *each* (i:ci), *breathe* (bri:dh). Dar *head* sună cu un e scurt: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Literele oo din cuvântul *foot* se pronunță ca un u scurt: (fut). La plural este un i lung (i:): *feet* (fi:t)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Literele gh nu se pronunță: *right* (rait), *straight* (streit)."
       }
      ]
     }

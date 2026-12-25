@@ -12,78 +12,63 @@
      "items": [
       {
        "id": "d.1",
-       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
-       "lv": "İnsanın bir başı, bir boynu, bir gövdesi, iki kolu, iki eli, iki bacağı ve iki ayağı var."
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet."
       },
       {
        "id": "d.2",
-       "en": "What is the head like? The head is round.",
-       "lv": "Baş nasıl? Baş yuvarlak."
+       "en": "What is the head like? The head is round."
       },
       {
        "id": "d.3",
-       "en": "The neck is short.",
-       "lv": "Boyun kısa."
+       "en": "The neck is short."
       },
       {
        "id": "d.4",
-       "en": "The torso is long.",
-       "lv": "Gövde uzun."
+       "en": "The torso is long."
       },
       {
        "id": "d.5",
-       "en": "The arm is also long.",
-       "lv": "Kol da uzun."
+       "en": "The arm is also long."
       },
       {
        "id": "d.6",
-       "en": "The hand is small.",
-       "lv": "El küçük."
+       "en": "The hand is small."
       },
       {
        "id": "d.7",
-       "en": "The leg is thick.",
-       "lv": "Bacak kalın."
+       "en": "The leg is thick."
       },
       {
        "id": "d.8",
-       "en": "The foot is thin.",
-       "lv": "Ayak ince."
+       "en": "The foot is thin."
       },
       {
        "id": "d.9",
-       "en": "The chest is in front, but the back is behind.",
-       "lv": "Göğüs önde ama sırt arkada."
+       "en": "The chest is in front, but the back is behind."
       },
       {
        "id": "d.10",
-       "en": "Each hand has five fingers.",
-       "lv": "Her elin beş parmağı var."
+       "en": "Each hand has five fingers."
       },
       {
        "id": "d.11",
-       "en": "Both hands together have ten fingers.",
-       "lv": "İki elin toplam on parmağı var."
+       "en": "Both hands together have ten fingers."
       },
       {
        "id": "d.12",
-       "en": "Each foot has five toes.",
-       "lv": "Her ayağın beş parmağı var."
+       "en": "Each foot has five toes."
       },
       {
        "id": "d.13",
-       "en": "Both feet together have ten toes.",
-       "lv": "İki ayağın toplam on parmağı var."
+       "en": "Both feet together have ten toes."
       },
       {
        "id": "d.14",
-       "en": "Every finger and every toe has a nail.",
-       "lv": "Her el ve ayak parmağının bir tırnağı var."
+       "en": "Every finger and every toe has a nail."
       },
       {
        "id": "d.15",
-       "en": "I often cut and clean my nails.",
-       "lv": "Tırnaklarımı sık sık keser ve temizlerim."
+       "en": "I often cut and clean my nails."
       }
      ]
     }
@@ -346,32 +331,6 @@
        "en": "our",
        "lv": "bizim",
        "ipa": "aua"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "key": "izruna",
-   "title": "Telaffuz",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "th harfleri iki türlü okunur. *thick* (thik), *thin* (thin) ve *both* (bouth) kelimelerinde ses titreşimsiz, *breathe* (bri:dh) kelimesinde ise titreşimlidir."
-      },
-      {
-       "id": "i.2",
-       "lv": "ea harfleri çoğu zaman uzun i: olarak okunur: *clean* (kli:n), *each* (i:ç), *breathe* (bri:dh). Ama *head* kısa e ile okunur: (hed)."
-      },
-      {
-       "id": "i.3",
-       "lv": "*foot* kelimesindeki iki o harfi (oo) kısa u gibi okunur: (fut). Çoğulda uzun i: vardır: *feet* (fi:t)."
-      },
-      {
-       "id": "i.4",
-       "lv": "gh harfleri okunmaz: *right* (rayt), *straight* (streyt)."
       }
      ]
     }
@@ -653,6 +612,32 @@
        "id": "g10.4",
        "en": "the worker — the workers",
        "lv": "işçi (erkek veya kadın) — işçiler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Telaffuz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "th harfleri iki türlü okunur. *thick* (thik), *thin* (thin) ve *both* (bouth) kelimelerinde ses titreşimsiz, *breathe* (bri:dh) kelimesinde ise titreşimlidir."
+      },
+      {
+       "id": "i.2",
+       "lv": "ea harfleri çoğu zaman uzun i: olarak okunur: *clean* (kli:n), *each* (i:ç), *breathe* (bri:dh). Ama *head* kısa e ile okunur: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "*foot* kelimesindeki iki o harfi (oo) kısa u gibi okunur: (fut). Çoğulda uzun i: vardır: *feet* (fi:t)."
+      },
+      {
+       "id": "i.4",
+       "lv": "gh harfleri okunmaz: *right* (rayt), *straight* (streyt)."
       }
      ]
     }

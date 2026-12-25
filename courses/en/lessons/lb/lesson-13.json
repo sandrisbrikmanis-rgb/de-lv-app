@@ -12,78 +12,63 @@
      "items": [
       {
        "id": "d.1",
-       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
-       "lv": "De Mënsch huet e Kapp, en Hals, en Uewerkierper, zwee Äerm, zwou Hänn, zwee Been an zwee Féiss."
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet."
       },
       {
        "id": "d.2",
-       "en": "What is the head like? The head is round.",
-       "lv": "Wéi ass de Kapp? De Kapp ass ronn."
+       "en": "What is the head like? The head is round."
       },
       {
        "id": "d.3",
-       "en": "The neck is short.",
-       "lv": "Den Hals ass kuerz."
+       "en": "The neck is short."
       },
       {
        "id": "d.4",
-       "en": "The torso is long.",
-       "lv": "Den Uewerkierper ass laang."
+       "en": "The torso is long."
       },
       {
        "id": "d.5",
-       "en": "The arm is also long.",
-       "lv": "Den Aarm ass och laang."
+       "en": "The arm is also long."
       },
       {
        "id": "d.6",
-       "en": "The hand is small.",
-       "lv": "D’Hand ass kleng."
+       "en": "The hand is small."
       },
       {
        "id": "d.7",
-       "en": "The leg is thick.",
-       "lv": "D’Been ass déck."
+       "en": "The leg is thick."
       },
       {
        "id": "d.8",
-       "en": "The foot is thin.",
-       "lv": "De Fouss ass dënn."
+       "en": "The foot is thin."
       },
       {
        "id": "d.9",
-       "en": "The chest is in front, but the back is behind.",
-       "lv": "D’Broscht ass vir, awer de Réck ass hannen."
+       "en": "The chest is in front, but the back is behind."
       },
       {
        "id": "d.10",
-       "en": "Each hand has five fingers.",
-       "lv": "All Hand huet fënnef Fanger."
+       "en": "Each hand has five fingers."
       },
       {
        "id": "d.11",
-       "en": "Both hands together have ten fingers.",
-       "lv": "Béid Hänn zesummen hunn zéng Fanger."
+       "en": "Both hands together have ten fingers."
       },
       {
        "id": "d.12",
-       "en": "Each foot has five toes.",
-       "lv": "All Fouss huet fënnef Zéiwen."
+       "en": "Each foot has five toes."
       },
       {
        "id": "d.13",
-       "en": "Both feet together have ten toes.",
-       "lv": "Béid Féiss zesummen hunn zéng Zéiwen."
+       "en": "Both feet together have ten toes."
       },
       {
        "id": "d.14",
-       "en": "Every finger and every toe has a nail.",
-       "lv": "All Fanger an all Zéif huet en Nol."
+       "en": "Every finger and every toe has a nail."
       },
       {
        "id": "d.15",
-       "en": "I often cut and clean my nails.",
-       "lv": "Ech schneiden a botze mir dacks d’Neel."
+       "en": "I often cut and clean my nails."
       }
      ]
     }
@@ -346,32 +331,6 @@
        "en": "our",
        "lv": "eisen, eis",
        "ipa": "aua"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "key": "izruna",
-   "title": "Aussprooch",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "D’Buschtawen th schwätzt een op zwou Manéieren aus. An de Wierder *thick* (thik), *thin* (thin) a *both* (bouth) ass de Laut stëmmlos, awer am Wuert *breathe* (briidh) — stëmmhaft."
-      },
-      {
-       "id": "i.2",
-       "lv": "D’Buschtawen ea schwätzt een dacks aus wéi e laangen i (ii): *clean* (kliin), *each* (iitsch), *breathe* (briidh). Mee *head* huet e kuerzen e: (héd)."
-      },
-      {
-       "id": "i.3",
-       "lv": "D’Buschtawen oo am Wuert *foot* schwätzt een aus wéi e kuerzen u: (fut). Am Plural ass et e laangen i (ii): *feet* (fiit)."
-      },
-      {
-       "id": "i.4",
-       "lv": "D’Buschtawe gh schwätzt een net aus: *right* (rait), *straight* (sstréit)."
       }
      ]
     }
@@ -653,6 +612,32 @@
        "id": "g10.4",
        "en": "the worker — the workers",
        "lv": "den Aarbechter, d’Aarbechterin — d’Aarbechter, d’Aarbechterinnen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "D’Buschtawen th schwätzt een op zwou Manéieren aus. An de Wierder *thick* (thik), *thin* (thin) a *both* (bouth) ass de Laut stëmmlos, awer am Wuert *breathe* (briidh) — stëmmhaft."
+      },
+      {
+       "id": "i.2",
+       "lv": "D’Buschtawen ea schwätzt een dacks aus wéi e laangen i (ii): *clean* (kliin), *each* (iitsch), *breathe* (briidh). Mee *head* huet e kuerzen e: (héd)."
+      },
+      {
+       "id": "i.3",
+       "lv": "D’Buschtawen oo am Wuert *foot* schwätzt een aus wéi e kuerzen u: (fut). Am Plural ass et e laangen i (ii): *feet* (fiit)."
+      },
+      {
+       "id": "i.4",
+       "lv": "D’Buschtawe gh schwätzt een net aus: *right* (rait), *straight* (sstréit)."
       }
      ]
     }

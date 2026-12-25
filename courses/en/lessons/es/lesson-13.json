@@ -12,78 +12,63 @@
      "items": [
       {
        "id": "d.1",
-       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
-       "lv": "Una persona tiene cabeza, cuello, tronco, dos brazos, dos manos, dos piernas y dos pies."
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet."
       },
       {
        "id": "d.2",
-       "en": "What is the head like? The head is round.",
-       "lv": "¿Cómo es la cabeza? La cabeza es redonda."
+       "en": "What is the head like? The head is round."
       },
       {
        "id": "d.3",
-       "en": "The neck is short.",
-       "lv": "El cuello es corto."
+       "en": "The neck is short."
       },
       {
        "id": "d.4",
-       "en": "The torso is long.",
-       "lv": "El tronco es largo."
+       "en": "The torso is long."
       },
       {
        "id": "d.5",
-       "en": "The arm is also long.",
-       "lv": "El brazo también es largo."
+       "en": "The arm is also long."
       },
       {
        "id": "d.6",
-       "en": "The hand is small.",
-       "lv": "La mano es pequeña."
+       "en": "The hand is small."
       },
       {
        "id": "d.7",
-       "en": "The leg is thick.",
-       "lv": "La pierna es gruesa."
+       "en": "The leg is thick."
       },
       {
        "id": "d.8",
-       "en": "The foot is thin.",
-       "lv": "El pie es delgado."
+       "en": "The foot is thin."
       },
       {
        "id": "d.9",
-       "en": "The chest is in front, but the back is behind.",
-       "lv": "El pecho está delante, pero la espalda está detrás."
+       "en": "The chest is in front, but the back is behind."
       },
       {
        "id": "d.10",
-       "en": "Each hand has five fingers.",
-       "lv": "Cada mano tiene cinco dedos."
+       "en": "Each hand has five fingers."
       },
       {
        "id": "d.11",
-       "en": "Both hands together have ten fingers.",
-       "lv": "Las dos manos juntas tienen diez dedos."
+       "en": "Both hands together have ten fingers."
       },
       {
        "id": "d.12",
-       "en": "Each foot has five toes.",
-       "lv": "Cada pie tiene cinco dedos."
+       "en": "Each foot has five toes."
       },
       {
        "id": "d.13",
-       "en": "Both feet together have ten toes.",
-       "lv": "Los dos pies juntos tienen diez dedos."
+       "en": "Both feet together have ten toes."
       },
       {
        "id": "d.14",
-       "en": "Every finger and every toe has a nail.",
-       "lv": "Cada dedo de la mano y cada dedo del pie tiene una uña."
+       "en": "Every finger and every toe has a nail."
       },
       {
        "id": "d.15",
-       "en": "I often cut and clean my nails.",
-       "lv": "Me corto y me limpio las uñas a menudo."
+       "en": "I often cut and clean my nails."
       }
      ]
     }
@@ -346,32 +331,6 @@
        "en": "our",
        "lv": "nuestro, nuestra",
        "ipa": "aua"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "key": "izruna",
-   "title": "Pronunciación",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Las letras th se pronuncian de dos maneras. En *thick* (thik), *thin* (thin) y *both* (bouth) el sonido es sordo, pero en *breathe* (bri:dh) es sonoro."
-      },
-      {
-       "id": "i.2",
-       "lv": "Las letras ea se pronuncian a menudo como una i larga: *clean* (kli:n), *each* (i:ch), *breathe* (bri:dh). Pero *head* suena con una e breve: (jed)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Las letras oo de *foot* se pronuncian como una u breve: (fut). En plural hay una i larga: *feet* (fi:t)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Las letras gh no se pronuncian: *right* (rait), *straight* (streit)."
       }
      ]
     }
@@ -653,6 +612,32 @@
        "id": "g10.4",
        "en": "the worker — the workers",
        "lv": "el obrero, la obrera — los obreros, las obreras"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunciación",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Las letras th se pronuncian de dos maneras. En *thick* (thik), *thin* (thin) y *both* (bouth) el sonido es sordo, pero en *breathe* (bri:dh) es sonoro."
+      },
+      {
+       "id": "i.2",
+       "lv": "Las letras ea se pronuncian a menudo como una i larga: *clean* (kli:n), *each* (i:ch), *breathe* (bri:dh). Pero *head* suena con una e breve: (jed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Las letras oo de *foot* se pronuncian como una u breve: (fut). En plural hay una i larga: *feet* (fi:t)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Las letras gh no se pronuncian: *right* (rait), *straight* (streit)."
       }
      ]
     }

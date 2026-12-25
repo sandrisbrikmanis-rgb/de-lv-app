@@ -12,78 +12,63 @@
      "items": [
       {
        "id": "d.1",
-       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
-       "lv": "Az embernek van feje, nyaka, törzse, két karja, két keze, két lába és két lábfeje."
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet."
       },
       {
        "id": "d.2",
-       "en": "What is the head like? The head is round.",
-       "lv": "Milyen a fej? A fej kerek."
+       "en": "What is the head like? The head is round."
       },
       {
        "id": "d.3",
-       "en": "The neck is short.",
-       "lv": "A nyak rövid."
+       "en": "The neck is short."
       },
       {
        "id": "d.4",
-       "en": "The torso is long.",
-       "lv": "A törzs hosszú."
+       "en": "The torso is long."
       },
       {
        "id": "d.5",
-       "en": "The arm is also long.",
-       "lv": "A kar is hosszú."
+       "en": "The arm is also long."
       },
       {
        "id": "d.6",
-       "en": "The hand is small.",
-       "lv": "A kéz kicsi."
+       "en": "The hand is small."
       },
       {
        "id": "d.7",
-       "en": "The leg is thick.",
-       "lv": "A láb vastag."
+       "en": "The leg is thick."
       },
       {
        "id": "d.8",
-       "en": "The foot is thin.",
-       "lv": "A lábfej vékony."
+       "en": "The foot is thin."
       },
       {
        "id": "d.9",
-       "en": "The chest is in front, but the back is behind.",
-       "lv": "A mellkas elöl van, a hát viszont hátul."
+       "en": "The chest is in front, but the back is behind."
       },
       {
        "id": "d.10",
-       "en": "Each hand has five fingers.",
-       "lv": "Minden kéznek öt ujja van."
+       "en": "Each hand has five fingers."
       },
       {
        "id": "d.11",
-       "en": "Both hands together have ten fingers.",
-       "lv": "A két kéznek együtt tíz ujja van."
+       "en": "Both hands together have ten fingers."
       },
       {
        "id": "d.12",
-       "en": "Each foot has five toes.",
-       "lv": "Minden lábfejnek öt ujja van."
+       "en": "Each foot has five toes."
       },
       {
        "id": "d.13",
-       "en": "Both feet together have ten toes.",
-       "lv": "A két lábfejnek együtt tíz ujja van."
+       "en": "Both feet together have ten toes."
       },
       {
        "id": "d.14",
-       "en": "Every finger and every toe has a nail.",
-       "lv": "Minden ujjon és minden lábujjon van köröm."
+       "en": "Every finger and every toe has a nail."
       },
       {
        "id": "d.15",
-       "en": "I often cut and clean my nails.",
-       "lv": "Gyakran levágom és megtisztítom a körmömet."
+       "en": "I often cut and clean my nails."
       }
      ]
     }
@@ -346,32 +331,6 @@
        "en": "our",
        "lv": "a mi …",
        "ipa": "áuá"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "key": "izruna",
-   "title": "Kiejtés",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "A th betűket kétféleképpen ejtjük. A *thick* (thik), a *thin* (thin) és a *both* (bouth) szóban a hang zöngétlen, a *breathe* (brídh) szóban zöngés."
-      },
-      {
-       "id": "i.2",
-       "lv": "Az ea betűket gyakran hosszú í-nek ejtjük: *clean* (klín), *each* (ícs), *breathe* (brídh). A *head* szóban viszont rövid e hallható: (hed)."
-      },
-      {
-       "id": "i.3",
-       "lv": "A *foot* szóban az oo betűket rövid u-nak ejtjük: (fut). Többes számban hosszú í hallható: *feet* (fít)."
-      },
-      {
-       "id": "i.4",
-       "lv": "A gh betűket nem ejtjük: *right* (rájt), *straight* (sztrejt)."
       }
      ]
     }
@@ -653,6 +612,32 @@
        "id": "g10.4",
        "en": "the worker — the workers",
        "lv": "a munkás, a munkásnő — a munkások, a munkásnők"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A th betűket kétféleképpen ejtjük. A *thick* (thik), a *thin* (thin) és a *both* (bouth) szóban a hang zöngétlen, a *breathe* (brídh) szóban zöngés."
+      },
+      {
+       "id": "i.2",
+       "lv": "Az ea betűket gyakran hosszú í-nek ejtjük: *clean* (klín), *each* (ícs), *breathe* (brídh). A *head* szóban viszont rövid e hallható: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "A *foot* szóban az oo betűket rövid u-nak ejtjük: (fut). Többes számban hosszú í hallható: *feet* (fít)."
+      },
+      {
+       "id": "i.4",
+       "lv": "A gh betűket nem ejtjük: *right* (rájt), *straight* (sztrejt)."
       }
      ]
     }

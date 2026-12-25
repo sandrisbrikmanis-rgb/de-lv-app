@@ -12,78 +12,63 @@
      "items": [
       {
        "id": "d.1",
-       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
-       "lv": "Človek má hlavu, krk, trup, dve ruky, dve dlane, dve nohy a dve chodidlá."
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet."
       },
       {
        "id": "d.2",
-       "en": "What is the head like? The head is round.",
-       "lv": "Aká je hlava? Hlava je okrúhla."
+       "en": "What is the head like? The head is round."
       },
       {
        "id": "d.3",
-       "en": "The neck is short.",
-       "lv": "Krk je krátky."
+       "en": "The neck is short."
       },
       {
        "id": "d.4",
-       "en": "The torso is long.",
-       "lv": "Trup je dlhý."
+       "en": "The torso is long."
       },
       {
        "id": "d.5",
-       "en": "The arm is also long.",
-       "lv": "Aj ruka je dlhá."
+       "en": "The arm is also long."
       },
       {
        "id": "d.6",
-       "en": "The hand is small.",
-       "lv": "Dlaň je malá."
+       "en": "The hand is small."
       },
       {
        "id": "d.7",
-       "en": "The leg is thick.",
-       "lv": "Noha je hrubá."
+       "en": "The leg is thick."
       },
       {
        "id": "d.8",
-       "en": "The foot is thin.",
-       "lv": "Chodidlo je tenké."
+       "en": "The foot is thin."
       },
       {
        "id": "d.9",
-       "en": "The chest is in front, but the back is behind.",
-       "lv": "Hruď je vpredu, ale chrbát je vzadu."
+       "en": "The chest is in front, but the back is behind."
       },
       {
        "id": "d.10",
-       "en": "Each hand has five fingers.",
-       "lv": "Každá dlaň má päť prstov."
+       "en": "Each hand has five fingers."
       },
       {
        "id": "d.11",
-       "en": "Both hands together have ten fingers.",
-       "lv": "Obe dlane majú spolu desať prstov."
+       "en": "Both hands together have ten fingers."
       },
       {
        "id": "d.12",
-       "en": "Each foot has five toes.",
-       "lv": "Každé chodidlo má päť prstov."
+       "en": "Each foot has five toes."
       },
       {
        "id": "d.13",
-       "en": "Both feet together have ten toes.",
-       "lv": "Obe chodidlá majú spolu desať prstov."
+       "en": "Both feet together have ten toes."
       },
       {
        "id": "d.14",
-       "en": "Every finger and every toe has a nail.",
-       "lv": "Každý prst na ruke aj na nohe má necht."
+       "en": "Every finger and every toe has a nail."
       },
       {
        "id": "d.15",
-       "en": "I often cut and clean my nails.",
-       "lv": "Často si strihám a čistím nechty."
+       "en": "I often cut and clean my nails."
       }
      ]
     }
@@ -346,32 +331,6 @@
        "en": "our",
        "lv": "náš, naša",
        "ipa": "aua"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "key": "izruna",
-   "title": "Výslovnosť",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Písmená th sa vyslovujú dvojako. V slovách *thick* (thik), *thin* (thin) a *both* (bouth) je hláska bez hlasu, ale v slove *breathe* (brídh) s hlasom."
-      },
-      {
-       "id": "i.2",
-       "lv": "Písmená ea sa často vyslovujú ako dlhé í: *clean* (klýn), *each* (íč), *breathe* (brídh). Ale *head* znie s krátkym e: (hed)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Písmená oo sa v slove *foot* vyslovujú ako krátke u: (fut). V množnom čísle je dlhé í: *feet* (fít)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Písmená gh sa nevyslovujú: *right* (rajt), *straight* (strejt)."
       }
      ]
     }
@@ -653,6 +612,32 @@
        "id": "g10.4",
        "en": "the worker — the workers",
        "lv": "robotník, robotníčka — robotníci, robotníčky"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnosť",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Písmená th sa vyslovujú dvojako. V slovách *thick* (thik), *thin* (thin) a *both* (bouth) je hláska bez hlasu, ale v slove *breathe* (brídh) s hlasom."
+      },
+      {
+       "id": "i.2",
+       "lv": "Písmená ea sa často vyslovujú ako dlhé í: *clean* (klýn), *each* (íč), *breathe* (brídh). Ale *head* znie s krátkym e: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Písmená oo sa v slove *foot* vyslovujú ako krátke u: (fut). V množnom čísle je dlhé í: *feet* (fít)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Písmená gh sa nevyslovujú: *right* (rajt), *straight* (strejt)."
       }
      ]
     }

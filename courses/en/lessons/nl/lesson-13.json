@@ -12,78 +12,63 @@
      "items": [
       {
        "id": "d.1",
-       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
-       "lv": "De mens heeft een hoofd, een hals, een romp, twee armen, twee handen, twee benen en twee voeten."
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet."
       },
       {
        "id": "d.2",
-       "en": "What is the head like? The head is round.",
-       "lv": "Hoe is het hoofd? Het hoofd is rond."
+       "en": "What is the head like? The head is round."
       },
       {
        "id": "d.3",
-       "en": "The neck is short.",
-       "lv": "De hals is kort."
+       "en": "The neck is short."
       },
       {
        "id": "d.4",
-       "en": "The torso is long.",
-       "lv": "De romp is lang."
+       "en": "The torso is long."
       },
       {
        "id": "d.5",
-       "en": "The arm is also long.",
-       "lv": "De arm is ook lang."
+       "en": "The arm is also long."
       },
       {
        "id": "d.6",
-       "en": "The hand is small.",
-       "lv": "De hand is klein."
+       "en": "The hand is small."
       },
       {
        "id": "d.7",
-       "en": "The leg is thick.",
-       "lv": "Het been is dik."
+       "en": "The leg is thick."
       },
       {
        "id": "d.8",
-       "en": "The foot is thin.",
-       "lv": "De voet is dun."
+       "en": "The foot is thin."
       },
       {
        "id": "d.9",
-       "en": "The chest is in front, but the back is behind.",
-       "lv": "De borst zit aan de voorkant, maar de rug zit aan de achterkant."
+       "en": "The chest is in front, but the back is behind."
       },
       {
        "id": "d.10",
-       "en": "Each hand has five fingers.",
-       "lv": "Elke hand heeft vijf vingers."
+       "en": "Each hand has five fingers."
       },
       {
        "id": "d.11",
-       "en": "Both hands together have ten fingers.",
-       "lv": "Beide handen samen hebben tien vingers."
+       "en": "Both hands together have ten fingers."
       },
       {
        "id": "d.12",
-       "en": "Each foot has five toes.",
-       "lv": "Elke voet heeft vijf tenen."
+       "en": "Each foot has five toes."
       },
       {
        "id": "d.13",
-       "en": "Both feet together have ten toes.",
-       "lv": "Beide voeten samen hebben tien tenen."
+       "en": "Both feet together have ten toes."
       },
       {
        "id": "d.14",
-       "en": "Every finger and every toe has a nail.",
-       "lv": "Elke vinger en elke teen heeft een nagel."
+       "en": "Every finger and every toe has a nail."
       },
       {
        "id": "d.15",
-       "en": "I often cut and clean my nails.",
-       "lv": "Ik knip mijn nagels vaak en maak ze vaak schoon."
+       "en": "I often cut and clean my nails."
       }
      ]
     }
@@ -346,32 +331,6 @@
        "en": "our",
        "lv": "ons, onze",
        "ipa": "aua"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "key": "izruna",
-   "title": "Uitspraak",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "De letters th spreek je op twee manieren uit. In de woorden *thick* (thik), *thin* (thin) en *both* (boowth) is de klank zonder stem, maar in het woord *breathe* (briedh) met stem."
-      },
-      {
-       "id": "i.2",
-       "lv": "De letters ea spreek je vaak uit als een lange ie: *clean* (klien), *each* (ietsj), *breathe* (briedh). Maar *head* klinkt met een korte e: (hed)."
-      },
-      {
-       "id": "i.3",
-       "lv": "De letters oo in het woord *foot* spreek je uit als een korte oe: (foet). In het meervoud is het een lange ie: *feet* (fiet)."
-      },
-      {
-       "id": "i.4",
-       "lv": "De letters gh spreek je niet uit: *right* (rajt), *straight* (streejt)."
       }
      ]
     }
@@ -653,6 +612,32 @@
        "id": "g10.4",
        "en": "the worker — the workers",
        "lv": "arbeider, arbeidster — arbeiders, arbeidsters"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letters th spreek je op twee manieren uit. In de woorden *thick* (thik), *thin* (thin) en *both* (boowth) is de klank zonder stem, maar in het woord *breathe* (briedh) met stem."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letters ea spreek je vaak uit als een lange ie: *clean* (klien), *each* (ietsj), *breathe* (briedh). Maar *head* klinkt met een korte e: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De letters oo in het woord *foot* spreek je uit als een korte oe: (foet). In het meervoud is het een lange ie: *feet* (fiet)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letters gh spreek je niet uit: *right* (rajt), *straight* (streejt)."
       }
      ]
     }

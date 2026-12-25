@@ -12,78 +12,63 @@
      "items": [
       {
        "id": "d.1",
-       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
-       "lv": "Maðurinn hefur höfuð, háls, bol, tvo handleggi, tvær hendur, tvo fótleggi og tvo fætur."
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet."
       },
       {
        "id": "d.2",
-       "en": "What is the head like? The head is round.",
-       "lv": "Hvernig er höfuðið? Höfuðið er kringlótt."
+       "en": "What is the head like? The head is round."
       },
       {
        "id": "d.3",
-       "en": "The neck is short.",
-       "lv": "Hálsinn er stuttur."
+       "en": "The neck is short."
       },
       {
        "id": "d.4",
-       "en": "The torso is long.",
-       "lv": "Bolurinn er langur."
+       "en": "The torso is long."
       },
       {
        "id": "d.5",
-       "en": "The arm is also long.",
-       "lv": "Handleggurinn er líka langur."
+       "en": "The arm is also long."
       },
       {
        "id": "d.6",
-       "en": "The hand is small.",
-       "lv": "Höndin er lítil."
+       "en": "The hand is small."
       },
       {
        "id": "d.7",
-       "en": "The leg is thick.",
-       "lv": "Fótleggurinn er sver."
+       "en": "The leg is thick."
       },
       {
        "id": "d.8",
-       "en": "The foot is thin.",
-       "lv": "Fóturinn er mjór."
+       "en": "The foot is thin."
       },
       {
        "id": "d.9",
-       "en": "The chest is in front, but the back is behind.",
-       "lv": "Brjóstið er að framan en bakið er að aftan."
+       "en": "The chest is in front, but the back is behind."
       },
       {
        "id": "d.10",
-       "en": "Each hand has five fingers.",
-       "lv": "Hvor hönd hefur fimm fingur."
+       "en": "Each hand has five fingers."
       },
       {
        "id": "d.11",
-       "en": "Both hands together have ten fingers.",
-       "lv": "Báðar hendur saman hafa tíu fingur."
+       "en": "Both hands together have ten fingers."
       },
       {
        "id": "d.12",
-       "en": "Each foot has five toes.",
-       "lv": "Hvor fótur hefur fimm tær."
+       "en": "Each foot has five toes."
       },
       {
        "id": "d.13",
-       "en": "Both feet together have ten toes.",
-       "lv": "Báðir fætur saman hafa tíu tær."
+       "en": "Both feet together have ten toes."
       },
       {
        "id": "d.14",
-       "en": "Every finger and every toe has a nail.",
-       "lv": "Hver fingur og hver tá hefur nögl."
+       "en": "Every finger and every toe has a nail."
       },
       {
        "id": "d.15",
-       "en": "I often cut and clean my nails.",
-       "lv": "Ég klippi og hreinsa neglurnar oft."
+       "en": "I often cut and clean my nails."
       }
      ]
     }
@@ -346,32 +331,6 @@
        "en": "our",
        "lv": "okkar",
        "ipa": "áa"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "key": "izruna",
-   "title": "Framburður",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Stafirnir th eru bornir fram á tvo vegu. Í orðunum *thick* (þik), *thin* (þin) og *both* (bóþ) er hljóðið óraddað, en í orðinu *breathe* (bríð) — raddað."
-      },
-      {
-       "id": "i.2",
-       "lv": "Stafirnir ea eru oft bornir fram eins og langt í: *clean* (klín), *each* (ítsh), *breathe* (bríð). En *head* hljómar með stuttu e: (hed)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Stafirnir oo í orðinu *foot* eru bornir fram eins og stutt ú: (fút). Í fleirtölu er langt í: *feet* (fít)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Stafirnir gh eru ekki bornir fram: *right* (ræt), *straight* (streit)."
       }
      ]
     }
@@ -653,6 +612,32 @@
        "id": "g10.4",
        "en": "the worker — the workers",
        "lv": "verkamaðurinn, verkakonan — verkamennirnir, verkakonurnar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Stafirnir th eru bornir fram á tvo vegu. Í orðunum *thick* (þik), *thin* (þin) og *both* (bóþ) er hljóðið óraddað, en í orðinu *breathe* (bríð) — raddað."
+      },
+      {
+       "id": "i.2",
+       "lv": "Stafirnir ea eru oft bornir fram eins og langt í: *clean* (klín), *each* (ítsh), *breathe* (bríð). En *head* hljómar með stuttu e: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Stafirnir oo í orðinu *foot* eru bornir fram eins og stutt ú: (fút). Í fleirtölu er langt í: *feet* (fít)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Stafirnir gh eru ekki bornir fram: *right* (ræt), *straight* (streit)."
       }
      ]
     }

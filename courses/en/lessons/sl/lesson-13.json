@@ -12,78 +12,63 @@
      "items": [
       {
        "id": "d.1",
-       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
-       "lv": "Človek ima glavo, vrat, trup, dve roki, dve dlani, dve nogi in dve stopali."
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet."
       },
       {
        "id": "d.2",
-       "en": "What is the head like? The head is round.",
-       "lv": "Kakšna je glava? Glava je okrogla."
+       "en": "What is the head like? The head is round."
       },
       {
        "id": "d.3",
-       "en": "The neck is short.",
-       "lv": "Vrat je kratek."
+       "en": "The neck is short."
       },
       {
        "id": "d.4",
-       "en": "The torso is long.",
-       "lv": "Trup je dolg."
+       "en": "The torso is long."
       },
       {
        "id": "d.5",
-       "en": "The arm is also long.",
-       "lv": "Tudi roka je dolga."
+       "en": "The arm is also long."
       },
       {
        "id": "d.6",
-       "en": "The hand is small.",
-       "lv": "Dlan je majhna."
+       "en": "The hand is small."
       },
       {
        "id": "d.7",
-       "en": "The leg is thick.",
-       "lv": "Noga je debela."
+       "en": "The leg is thick."
       },
       {
        "id": "d.8",
-       "en": "The foot is thin.",
-       "lv": "Stopalo je tanko."
+       "en": "The foot is thin."
       },
       {
        "id": "d.9",
-       "en": "The chest is in front, but the back is behind.",
-       "lv": "Prsi so spredaj, hrbet pa je zadaj."
+       "en": "The chest is in front, but the back is behind."
       },
       {
        "id": "d.10",
-       "en": "Each hand has five fingers.",
-       "lv": "Vsaka dlan ima pet prstov."
+       "en": "Each hand has five fingers."
       },
       {
        "id": "d.11",
-       "en": "Both hands together have ten fingers.",
-       "lv": "Obe dlani skupaj imata deset prstov."
+       "en": "Both hands together have ten fingers."
       },
       {
        "id": "d.12",
-       "en": "Each foot has five toes.",
-       "lv": "Vsako stopalo ima pet prstov."
+       "en": "Each foot has five toes."
       },
       {
        "id": "d.13",
-       "en": "Both feet together have ten toes.",
-       "lv": "Obe stopali skupaj imata deset prstov."
+       "en": "Both feet together have ten toes."
       },
       {
        "id": "d.14",
-       "en": "Every finger and every toe has a nail.",
-       "lv": "Vsak prst na roki in na nogi ima noht."
+       "en": "Every finger and every toe has a nail."
       },
       {
        "id": "d.15",
-       "en": "I often cut and clean my nails.",
-       "lv": "Pogosto si strižem in čistim nohte."
+       "en": "I often cut and clean my nails."
       }
      ]
     }
@@ -346,32 +331,6 @@
        "en": "our",
        "lv": "naš",
        "ipa": "aua"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "key": "izruna",
-   "title": "Izgovorjava",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Črki th izgovorimo na dva načina. V besedah *thick* (thik), *thin* (thin) in *both* (bouth) je glas nezveneč, v besedi *breathe* (bri:dh) pa zveneč."
-      },
-      {
-       "id": "i.2",
-       "lv": "Črki ea pogosto izgovorimo kot dolgi i (i:): *clean* (kli:n), *each* (i:č), *breathe* (bri:dh). Toda *head* ima kratki e: (hed)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Črki oo v besedi *foot* izgovorimo kot kratki u: (fut). V množini je dolgi i (i:): *feet* (fi:t)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Črki gh se ne izgovorita: *right* (rajt), *straight* (strejt)."
       }
      ]
     }
@@ -653,6 +612,32 @@
        "id": "g10.4",
        "en": "the worker — the workers",
        "lv": "delavec, delavka — delavci, delavke"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovorjava",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Črki th izgovorimo na dva načina. V besedah *thick* (thik), *thin* (thin) in *both* (bouth) je glas nezveneč, v besedi *breathe* (bri:dh) pa zveneč."
+      },
+      {
+       "id": "i.2",
+       "lv": "Črki ea pogosto izgovorimo kot dolgi i (i:): *clean* (kli:n), *each* (i:č), *breathe* (bri:dh). Toda *head* ima kratki e: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Črki oo v besedi *foot* izgovorimo kot kratki u: (fut). V množini je dolgi i (i:): *feet* (fi:t)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Črki gh se ne izgovorita: *right* (rajt), *straight* (strejt)."
       }
      ]
     }

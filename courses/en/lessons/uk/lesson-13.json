@@ -12,78 +12,63 @@
      "items": [
       {
        "id": "d.1",
-       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
-       "lv": "Людина має голову, шию, тулуб, дві руки, дві кисті, дві ноги й дві стопи."
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet."
       },
       {
        "id": "d.2",
-       "en": "What is the head like? The head is round.",
-       "lv": "Яка голова? Голова кругла."
+       "en": "What is the head like? The head is round."
       },
       {
        "id": "d.3",
-       "en": "The neck is short.",
-       "lv": "Шия коротка."
+       "en": "The neck is short."
       },
       {
        "id": "d.4",
-       "en": "The torso is long.",
-       "lv": "Тулуб довгий."
+       "en": "The torso is long."
       },
       {
        "id": "d.5",
-       "en": "The arm is also long.",
-       "lv": "Рука теж довга."
+       "en": "The arm is also long."
       },
       {
        "id": "d.6",
-       "en": "The hand is small.",
-       "lv": "Кисть маленька."
+       "en": "The hand is small."
       },
       {
        "id": "d.7",
-       "en": "The leg is thick.",
-       "lv": "Нога товста."
+       "en": "The leg is thick."
       },
       {
        "id": "d.8",
-       "en": "The foot is thin.",
-       "lv": "Стопа тонка."
+       "en": "The foot is thin."
       },
       {
        "id": "d.9",
-       "en": "The chest is in front, but the back is behind.",
-       "lv": "Груди спереду, а спина ззаду."
+       "en": "The chest is in front, but the back is behind."
       },
       {
        "id": "d.10",
-       "en": "Each hand has five fingers.",
-       "lv": "На кожній кисті п’ять пальців."
+       "en": "Each hand has five fingers."
       },
       {
        "id": "d.11",
-       "en": "Both hands together have ten fingers.",
-       "lv": "На обох кистях разом десять пальців."
+       "en": "Both hands together have ten fingers."
       },
       {
        "id": "d.12",
-       "en": "Each foot has five toes.",
-       "lv": "На кожній стопі п’ять пальців."
+       "en": "Each foot has five toes."
       },
       {
        "id": "d.13",
-       "en": "Both feet together have ten toes.",
-       "lv": "На обох стопах разом десять пальців."
+       "en": "Both feet together have ten toes."
       },
       {
        "id": "d.14",
-       "en": "Every finger and every toe has a nail.",
-       "lv": "На кожному пальці руки й ноги є ніготь."
+       "en": "Every finger and every toe has a nail."
       },
       {
        "id": "d.15",
-       "en": "I often cut and clean my nails.",
-       "lv": "Я часто обрізаю й чищу нігті."
+       "en": "I often cut and clean my nails."
       }
      ]
     }
@@ -346,32 +331,6 @@
        "en": "our",
        "lv": "наш, наша, наші",
        "ipa": "ауа"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "key": "izruna",
-   "title": "Вимова",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Літери th вимовляють по-різному. У словах *thick* (θик), *thin* (θин) і *both* (боуθ) звук глухий, а в слові *breathe* (брі:ð) — дзвінкий."
-      },
-      {
-       "id": "i.2",
-       "lv": "Літери ea часто вимовляють як довге і: — *clean* (клі:н), *each* (і:ч), *breathe* (брі:ð). Але *head* звучить із коротким е: (гед)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Літери oo у слові *foot* вимовляють як коротке у: (фут). У множині — довге і: — *feet* (фі:т)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Літери gh не вимовляють: *right* (райт), *straight* (стрейт)."
       }
      ]
     }
@@ -653,6 +612,32 @@
        "id": "g10.4",
        "en": "the worker — the workers",
        "lv": "робітник, робітниця — робітники, робітниці"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Вимова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Літери th вимовляють по-різному. У словах *thick* (θик), *thin* (θин) і *both* (боуθ) звук глухий, а в слові *breathe* (брі:ð) — дзвінкий."
+      },
+      {
+       "id": "i.2",
+       "lv": "Літери ea часто вимовляють як довге і: — *clean* (клі:н), *each* (і:ч), *breathe* (брі:ð). Але *head* звучить із коротким е: (гед)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Літери oo у слові *foot* вимовляють як коротке у: (фут). У множині — довге і: — *feet* (фі:т)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Літери gh не вимовляють: *right* (райт), *straight* (стрейт)."
       }
      ]
     }

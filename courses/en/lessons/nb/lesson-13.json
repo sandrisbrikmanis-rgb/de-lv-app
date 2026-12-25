@@ -12,78 +12,63 @@
      "items": [
       {
        "id": "d.1",
-       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
-       "lv": "Et menneske har et hode, en hals, en overkropp, to armer, to hender, to bein og to føtter."
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet."
       },
       {
        "id": "d.2",
-       "en": "What is the head like? The head is round.",
-       "lv": "Hvordan er hodet? Hodet er rundt."
+       "en": "What is the head like? The head is round."
       },
       {
        "id": "d.3",
-       "en": "The neck is short.",
-       "lv": "Halsen er kort."
+       "en": "The neck is short."
       },
       {
        "id": "d.4",
-       "en": "The torso is long.",
-       "lv": "Overkroppen er lang."
+       "en": "The torso is long."
       },
       {
        "id": "d.5",
-       "en": "The arm is also long.",
-       "lv": "Armen er også lang."
+       "en": "The arm is also long."
       },
       {
        "id": "d.6",
-       "en": "The hand is small.",
-       "lv": "Hånden er liten."
+       "en": "The hand is small."
       },
       {
        "id": "d.7",
-       "en": "The leg is thick.",
-       "lv": "Beinet er tykt."
+       "en": "The leg is thick."
       },
       {
        "id": "d.8",
-       "en": "The foot is thin.",
-       "lv": "Foten er tynn."
+       "en": "The foot is thin."
       },
       {
        "id": "d.9",
-       "en": "The chest is in front, but the back is behind.",
-       "lv": "Brystet er foran, men ryggen er bak."
+       "en": "The chest is in front, but the back is behind."
       },
       {
        "id": "d.10",
-       "en": "Each hand has five fingers.",
-       "lv": "Hver hånd har fem fingre."
+       "en": "Each hand has five fingers."
       },
       {
        "id": "d.11",
-       "en": "Both hands together have ten fingers.",
-       "lv": "Begge hendene har til sammen ti fingre."
+       "en": "Both hands together have ten fingers."
       },
       {
        "id": "d.12",
-       "en": "Each foot has five toes.",
-       "lv": "Hver fot har fem tær."
+       "en": "Each foot has five toes."
       },
       {
        "id": "d.13",
-       "en": "Both feet together have ten toes.",
-       "lv": "Begge føttene har til sammen ti tær."
+       "en": "Both feet together have ten toes."
       },
       {
        "id": "d.14",
-       "en": "Every finger and every toe has a nail.",
-       "lv": "Hver finger og hver tå har en negl."
+       "en": "Every finger and every toe has a nail."
       },
       {
        "id": "d.15",
-       "en": "I often cut and clean my nails.",
-       "lv": "Jeg klipper og rengjør ofte neglene mine."
+       "en": "I often cut and clean my nails."
       }
      ]
     }
@@ -346,32 +331,6 @@
        "en": "our",
        "lv": "vår, vårt, våre",
        "ipa": "aoa"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "key": "izruna",
-   "title": "Uttale",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Bokstavene th uttales på to måter. I ordene *thick* (thik), *thin* (thin) og *both* (båoth) er lyden ustemt, men i ordet *breathe* (bri:dh) er den stemt."
-      },
-      {
-       "id": "i.2",
-       "lv": "Bokstavene ea uttales ofte som en lang i: *clean* (kli:n), *each* (i:tsj), *breathe* (bri:dh). Men *head* har en kort e: (hed)."
-      },
-      {
-       "id": "i.3",
-       "lv": "De to o-ene i ordet *foot* uttales som en kort o, som i «bok»: (fot). I flertall er det en lang i: *feet* (fi:t)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Bokstavene gh uttales ikke: *right* (rait), *straight* (streit)."
       }
      ]
     }
@@ -653,6 +612,32 @@
        "id": "g10.4",
        "en": "the worker — the workers",
        "lv": "arbeideren — arbeiderne (menn og kvinner)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstavene th uttales på to måter. I ordene *thick* (thik), *thin* (thin) og *both* (båoth) er lyden ustemt, men i ordet *breathe* (bri:dh) er den stemt."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstavene ea uttales ofte som en lang i: *clean* (kli:n), *each* (i:tsj), *breathe* (bri:dh). Men *head* har en kort e: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De to o-ene i ordet *foot* uttales som en kort o, som i «bok»: (fot). I flertall er det en lang i: *feet* (fi:t)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstavene gh uttales ikke: *right* (rait), *straight* (streit)."
       }
      ]
     }

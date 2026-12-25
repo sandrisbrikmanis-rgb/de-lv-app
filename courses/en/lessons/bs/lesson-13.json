@@ -12,78 +12,63 @@
      "items": [
       {
        "id": "d.1",
-       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
-       "lv": "Čovjek ima glavu, vrat, trup, dvije ruke, dvije šake, dvije noge i dva stopala."
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet."
       },
       {
        "id": "d.2",
-       "en": "What is the head like? The head is round.",
-       "lv": "Kakva je glava? Glava je okrugla."
+       "en": "What is the head like? The head is round."
       },
       {
        "id": "d.3",
-       "en": "The neck is short.",
-       "lv": "Vrat je kratak."
+       "en": "The neck is short."
       },
       {
        "id": "d.4",
-       "en": "The torso is long.",
-       "lv": "Trup je dug."
+       "en": "The torso is long."
       },
       {
        "id": "d.5",
-       "en": "The arm is also long.",
-       "lv": "Ruka je također duga."
+       "en": "The arm is also long."
       },
       {
        "id": "d.6",
-       "en": "The hand is small.",
-       "lv": "Šaka je mala."
+       "en": "The hand is small."
       },
       {
        "id": "d.7",
-       "en": "The leg is thick.",
-       "lv": "Noga je debela."
+       "en": "The leg is thick."
       },
       {
        "id": "d.8",
-       "en": "The foot is thin.",
-       "lv": "Stopalo je tanko."
+       "en": "The foot is thin."
       },
       {
        "id": "d.9",
-       "en": "The chest is in front, but the back is behind.",
-       "lv": "Grudi su sprijeda, a leđa su pozadi."
+       "en": "The chest is in front, but the back is behind."
       },
       {
        "id": "d.10",
-       "en": "Each hand has five fingers.",
-       "lv": "Svaka šaka ima pet prstiju."
+       "en": "Each hand has five fingers."
       },
       {
        "id": "d.11",
-       "en": "Both hands together have ten fingers.",
-       "lv": "Obje šake zajedno imaju deset prstiju."
+       "en": "Both hands together have ten fingers."
       },
       {
        "id": "d.12",
-       "en": "Each foot has five toes.",
-       "lv": "Svako stopalo ima pet prstiju."
+       "en": "Each foot has five toes."
       },
       {
        "id": "d.13",
-       "en": "Both feet together have ten toes.",
-       "lv": "Oba stopala zajedno imaju deset prstiju."
+       "en": "Both feet together have ten toes."
       },
       {
        "id": "d.14",
-       "en": "Every finger and every toe has a nail.",
-       "lv": "Svaki prst na ruci i na nozi ima nokat."
+       "en": "Every finger and every toe has a nail."
       },
       {
        "id": "d.15",
-       "en": "I often cut and clean my nails.",
-       "lv": "Često režem i čistim nokte."
+       "en": "I often cut and clean my nails."
       }
      ]
     }
@@ -346,32 +331,6 @@
        "en": "our",
        "lv": "naš, naša",
        "ipa": "aua"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "key": "izruna",
-   "title": "Izgovor",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Slova th izgovaraju se na dva načina. U riječima *thick* (thik), *thin* (thin) i *both* (bouth) glas je bezvučan, a u riječi *breathe* (bri:dh) zvučan."
-      },
-      {
-       "id": "i.2",
-       "lv": "Slova ea često se izgovaraju kao dugo i (i:): *clean* (kli:n), *each* (i:č), *breathe* (bri:dh). Ali *head* zvuči sa kratkim e: (hed)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Slova oo u riječi *foot* izgovaraju se kao kratko u: (fut). U množini je dugo i (i:): *feet* (fi:t)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Slova gh se ne izgovaraju: *right* (rajt), *straight* (strejt)."
       }
      ]
     }
@@ -653,6 +612,32 @@
        "id": "g10.4",
        "en": "the worker — the workers",
        "lv": "radnik, radnica — radnici, radnice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovor",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Slova th izgovaraju se na dva načina. U riječima *thick* (thik), *thin* (thin) i *both* (bouth) glas je bezvučan, a u riječi *breathe* (bri:dh) zvučan."
+      },
+      {
+       "id": "i.2",
+       "lv": "Slova ea često se izgovaraju kao dugo i (i:): *clean* (kli:n), *each* (i:č), *breathe* (bri:dh). Ali *head* zvuči sa kratkim e: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Slova oo u riječi *foot* izgovaraju se kao kratko u: (fut). U množini je dugo i (i:): *feet* (fi:t)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Slova gh se ne izgovaraju: *right* (rajt), *straight* (strejt)."
       }
      ]
     }

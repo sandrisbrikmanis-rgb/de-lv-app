@@ -12,78 +12,63 @@
      "items": [
       {
        "id": "d.1",
-       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
-       "lv": "Njeriu ka një kokë, një qafë, një trung, dy krahë, dy duar, dy këmbë dhe dy shputa."
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet."
       },
       {
        "id": "d.2",
-       "en": "What is the head like? The head is round.",
-       "lv": "Si është koka? Koka është e rrumbullakët."
+       "en": "What is the head like? The head is round."
       },
       {
        "id": "d.3",
-       "en": "The neck is short.",
-       "lv": "Qafa është e shkurtër."
+       "en": "The neck is short."
       },
       {
        "id": "d.4",
-       "en": "The torso is long.",
-       "lv": "Trungu i trupit është i gjatë."
+       "en": "The torso is long."
       },
       {
        "id": "d.5",
-       "en": "The arm is also long.",
-       "lv": "Edhe krahu është i gjatë."
+       "en": "The arm is also long."
       },
       {
        "id": "d.6",
-       "en": "The hand is small.",
-       "lv": "Dora është e vogël."
+       "en": "The hand is small."
       },
       {
        "id": "d.7",
-       "en": "The leg is thick.",
-       "lv": "Këmba është e trashë."
+       "en": "The leg is thick."
       },
       {
        "id": "d.8",
-       "en": "The foot is thin.",
-       "lv": "Shputa është e hollë."
+       "en": "The foot is thin."
       },
       {
        "id": "d.9",
-       "en": "The chest is in front, but the back is behind.",
-       "lv": "Kraharori është përpara, por shpina është prapa."
+       "en": "The chest is in front, but the back is behind."
       },
       {
        "id": "d.10",
-       "en": "Each hand has five fingers.",
-       "lv": "Çdo dorë ka pesë gishta."
+       "en": "Each hand has five fingers."
       },
       {
        "id": "d.11",
-       "en": "Both hands together have ten fingers.",
-       "lv": "Të dyja duart bashkë kanë dhjetë gishta."
+       "en": "Both hands together have ten fingers."
       },
       {
        "id": "d.12",
-       "en": "Each foot has five toes.",
-       "lv": "Çdo shputë ka pesë gishta."
+       "en": "Each foot has five toes."
       },
       {
        "id": "d.13",
-       "en": "Both feet together have ten toes.",
-       "lv": "Të dyja shputat bashkë kanë dhjetë gishta."
+       "en": "Both feet together have ten toes."
       },
       {
        "id": "d.14",
-       "en": "Every finger and every toe has a nail.",
-       "lv": "Çdo gisht i dorës dhe i këmbës ka një thua."
+       "en": "Every finger and every toe has a nail."
       },
       {
        "id": "d.15",
-       "en": "I often cut and clean my nails.",
-       "lv": "Unë i pres dhe i pastroj shpesh thonjtë."
+       "en": "I often cut and clean my nails."
       }
      ]
     }
@@ -346,32 +331,6 @@
        "en": "our",
        "lv": "ynë, jonë",
        "ipa": "aua"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "key": "izruna",
-   "title": "Shqiptimi",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Shkronjat th shqiptohen në dy mënyra. Në fjalët *thick* (thik), *thin* (thin) dhe *both* (bouth) tingulli është pa zë, kurse në fjalën *breathe* (bri:dh) — me zë."
-      },
-      {
-       "id": "i.2",
-       "lv": "Shkronjat ea shpesh shqiptohen si i e gjatë (i:): *clean* (kli:n), *each* (i:ç), *breathe* (bri:dh). Por *head* tingëllon me e të shkurtër: (hed)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Shkronjat oo në fjalën *foot* shqiptohen si u e shkurtër: (fut). Në shumës ka i të gjatë (i:): *feet* (fi:t)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Shkronjat gh nuk shqiptohen: *right* (rajt), *straight* (strejt)."
       }
      ]
     }
@@ -653,6 +612,32 @@
        "id": "g10.4",
        "en": "the worker — the workers",
        "lv": "punëtori, punëtorja — punëtorët, punëtoret"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shkronjat th shqiptohen në dy mënyra. Në fjalët *thick* (thik), *thin* (thin) dhe *both* (bouth) tingulli është pa zë, kurse në fjalën *breathe* (bri:dh) — me zë."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronjat ea shpesh shqiptohen si i e gjatë (i:): *clean* (kli:n), *each* (i:ç), *breathe* (bri:dh). Por *head* tingëllon me e të shkurtër: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Shkronjat oo në fjalën *foot* shqiptohen si u e shkurtër: (fut). Në shumës ka i të gjatë (i:): *feet* (fi:t)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Shkronjat gh nuk shqiptohen: *right* (rajt), *straight* (strejt)."
       }
      ]
     }

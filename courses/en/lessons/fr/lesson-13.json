@@ -12,78 +12,63 @@
      "items": [
       {
        "id": "d.1",
-       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
-       "lv": "L’être humain a une tête, un cou, un tronc, deux bras, deux mains, deux jambes et deux pieds."
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet."
       },
       {
        "id": "d.2",
-       "en": "What is the head like? The head is round.",
-       "lv": "Comment est la tête ? La tête est ronde."
+       "en": "What is the head like? The head is round."
       },
       {
        "id": "d.3",
-       "en": "The neck is short.",
-       "lv": "Le cou est court."
+       "en": "The neck is short."
       },
       {
        "id": "d.4",
-       "en": "The torso is long.",
-       "lv": "Le tronc est long."
+       "en": "The torso is long."
       },
       {
        "id": "d.5",
-       "en": "The arm is also long.",
-       "lv": "Le bras est long aussi."
+       "en": "The arm is also long."
       },
       {
        "id": "d.6",
-       "en": "The hand is small.",
-       "lv": "La main est petite."
+       "en": "The hand is small."
       },
       {
        "id": "d.7",
-       "en": "The leg is thick.",
-       "lv": "La jambe est grosse."
+       "en": "The leg is thick."
       },
       {
        "id": "d.8",
-       "en": "The foot is thin.",
-       "lv": "Le pied est mince."
+       "en": "The foot is thin."
       },
       {
        "id": "d.9",
-       "en": "The chest is in front, but the back is behind.",
-       "lv": "La poitrine est devant, mais le dos est derrière."
+       "en": "The chest is in front, but the back is behind."
       },
       {
        "id": "d.10",
-       "en": "Each hand has five fingers.",
-       "lv": "Chaque main a cinq doigts."
+       "en": "Each hand has five fingers."
       },
       {
        "id": "d.11",
-       "en": "Both hands together have ten fingers.",
-       "lv": "Les deux mains ensemble ont dix doigts."
+       "en": "Both hands together have ten fingers."
       },
       {
        "id": "d.12",
-       "en": "Each foot has five toes.",
-       "lv": "Chaque pied a cinq orteils."
+       "en": "Each foot has five toes."
       },
       {
        "id": "d.13",
-       "en": "Both feet together have ten toes.",
-       "lv": "Les deux pieds ensemble ont dix orteils."
+       "en": "Both feet together have ten toes."
       },
       {
        "id": "d.14",
-       "en": "Every finger and every toe has a nail.",
-       "lv": "Chaque doigt et chaque orteil a un ongle."
+       "en": "Every finger and every toe has a nail."
       },
       {
        "id": "d.15",
-       "en": "I often cut and clean my nails.",
-       "lv": "Je me coupe et je me nettoie souvent les ongles."
+       "en": "I often cut and clean my nails."
       }
      ]
     }
@@ -346,32 +331,6 @@
        "en": "our",
        "lv": "notre, nos",
        "ipa": "aoua"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "key": "izruna",
-   "title": "Prononciation",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Les lettres th se prononcent de deux façons. Dans *thick* (thik), *thin* (thinn) et *both* (bôouth), le son est sans voix, mais dans *breathe* (bri:dh), il est avec voix."
-      },
-      {
-       "id": "i.2",
-       "lv": "Les lettres ea se prononcent souvent comme un i long, noté « i: » : *clean* (kli:nn), *each* (i:tch), *breathe* (bri:dh). Mais *head* a un « è » bref : (hèd)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Dans *foot*, les lettres oo se prononcent comme un « ou » bref : (fout). Au pluriel, il y a un i long : *feet* (fi:t)."
-      },
-      {
-       "id": "i.4",
-       "lv": "On ne prononce pas les lettres gh : *right* (raït), *straight* (strèït)."
       }
      ]
     }
@@ -653,6 +612,32 @@
        "id": "g10.4",
        "en": "the worker — the workers",
        "lv": "l’ouvrier, l’ouvrière — les ouvriers, les ouvrières"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Prononciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Les lettres th se prononcent de deux façons. Dans *thick* (thik), *thin* (thinn) et *both* (bôouth), le son est sans voix, mais dans *breathe* (bri:dh), il est avec voix."
+      },
+      {
+       "id": "i.2",
+       "lv": "Les lettres ea se prononcent souvent comme un i long, noté « i: » : *clean* (kli:nn), *each* (i:tch), *breathe* (bri:dh). Mais *head* a un « è » bref : (hèd)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Dans *foot*, les lettres oo se prononcent comme un « ou » bref : (fout). Au pluriel, il y a un i long : *feet* (fi:t)."
+      },
+      {
+       "id": "i.4",
+       "lv": "On ne prononce pas les lettres gh : *right* (raït), *straight* (strèït)."
       }
      ]
     }

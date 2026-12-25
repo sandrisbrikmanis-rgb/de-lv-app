@@ -12,78 +12,63 @@
      "items": [
       {
        "id": "d.1",
-       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
-       "lv": "Człowiek ma głowę, szyję, tułów, dwie ręce, dwie dłonie, dwie nogi i dwie stopy."
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet."
       },
       {
        "id": "d.2",
-       "en": "What is the head like? The head is round.",
-       "lv": "Jaka jest głowa? Głowa jest okrągła."
+       "en": "What is the head like? The head is round."
       },
       {
        "id": "d.3",
-       "en": "The neck is short.",
-       "lv": "Szyja jest krótka."
+       "en": "The neck is short."
       },
       {
        "id": "d.4",
-       "en": "The torso is long.",
-       "lv": "Tułów jest długi."
+       "en": "The torso is long."
       },
       {
        "id": "d.5",
-       "en": "The arm is also long.",
-       "lv": "Ręka też jest długa."
+       "en": "The arm is also long."
       },
       {
        "id": "d.6",
-       "en": "The hand is small.",
-       "lv": "Dłoń jest mała."
+       "en": "The hand is small."
       },
       {
        "id": "d.7",
-       "en": "The leg is thick.",
-       "lv": "Noga jest gruba."
+       "en": "The leg is thick."
       },
       {
        "id": "d.8",
-       "en": "The foot is thin.",
-       "lv": "Stopa jest wąska."
+       "en": "The foot is thin."
       },
       {
        "id": "d.9",
-       "en": "The chest is in front, but the back is behind.",
-       "lv": "Klatka piersiowa jest z przodu, ale plecy są z tyłu."
+       "en": "The chest is in front, but the back is behind."
       },
       {
        "id": "d.10",
-       "en": "Each hand has five fingers.",
-       "lv": "Każda dłoń ma pięć palców."
+       "en": "Each hand has five fingers."
       },
       {
        "id": "d.11",
-       "en": "Both hands together have ten fingers.",
-       "lv": "Obie dłonie razem mają dziesięć palców."
+       "en": "Both hands together have ten fingers."
       },
       {
        "id": "d.12",
-       "en": "Each foot has five toes.",
-       "lv": "Każda stopa ma pięć palców."
+       "en": "Each foot has five toes."
       },
       {
        "id": "d.13",
-       "en": "Both feet together have ten toes.",
-       "lv": "Obie stopy razem mają dziesięć palców."
+       "en": "Both feet together have ten toes."
       },
       {
        "id": "d.14",
-       "en": "Every finger and every toe has a nail.",
-       "lv": "Każdy palec u ręki i u nogi ma paznokieć."
+       "en": "Every finger and every toe has a nail."
       },
       {
        "id": "d.15",
-       "en": "I often cut and clean my nails.",
-       "lv": "Często obcinam i czyszczę paznokcie."
+       "en": "I often cut and clean my nails."
       }
      ]
     }
@@ -346,32 +331,6 @@
        "en": "our",
        "lv": "nasz, nasza",
        "ipa": "ała"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "key": "izruna",
-   "title": "Wymowa",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Litery th wymawia się na dwa sposoby. W słowach *thick* (thyk), *thin* (thyn) i *both* (bołth) dźwięk jest bezdźwięczny, a w słowie *breathe* (bri:dh) — dźwięczny."
-      },
-      {
-       "id": "i.2",
-       "lv": "Litery ea często wymawia się jak długie i: *clean* (kli:n), *each* (i:cz), *breathe* (bri:dh). Ale *head* brzmi z krótkim e: (hed)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Litery oo w słowie *foot* wymawia się jak krótkie u: (fut). W liczbie mnogiej jest długie i: *feet* (fi:t)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Liter gh się nie wymawia: *right* (rajt), *straight* (strejt)."
       }
      ]
     }
@@ -653,6 +612,32 @@
        "id": "g10.4",
        "en": "the worker — the workers",
        "lv": "robotnik, robotnica — robotnicy, robotnice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Wymowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Litery th wymawia się na dwa sposoby. W słowach *thick* (thyk), *thin* (thyn) i *both* (bołth) dźwięk jest bezdźwięczny, a w słowie *breathe* (bri:dh) — dźwięczny."
+      },
+      {
+       "id": "i.2",
+       "lv": "Litery ea często wymawia się jak długie i: *clean* (kli:n), *each* (i:cz), *breathe* (bri:dh). Ale *head* brzmi z krótkim e: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Litery oo w słowie *foot* wymawia się jak krótkie u: (fut). W liczbie mnogiej jest długie i: *feet* (fi:t)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Liter gh się nie wymawia: *right* (rajt), *straight* (strejt)."
       }
      ]
     }
