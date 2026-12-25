@@ -12,8 +12,8 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "app": {
     "title": "Tyska • SV-DE",
-    "subtitle": "Din smarta lärguide för tyska efter nivåer",
-    "shellLabel": "Tyska–svenska kort"
+    "subtitle": "Din smarta guide till tyska, nivå för nivå",
+    "shellLabel": "Tysk-svenska kort"
   },
   "menu": {
     "mainNav": "Huvudmeny",
@@ -148,7 +148,7 @@ window.LANGUAGE_UI_STRINGS = {
     "noVerbToMark": "Det finns inga verb att markera.",
     "verbMarkedKnown": "Verbet har markerats som känt.",
     "noCardToMark": "Det finns inga kort att markera.",
-    "markedKnown": "Markerad som känd.",
+    "markedKnown": "Markerat som känt.",
     "noCard": "Det finns inget kort att markera.",
     "answerRevealed": "Svaret har visats. Ordet stannar kvar i sessionen.",
     "returnedToStudy": "Tillbaka till inlärningsläget.",
@@ -206,7 +206,7 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Svar",
     "answersBody": "<strong>Jag kan det</strong> — du kan svaret. <strong>Jag kan det inte</strong> — hjälper dig att minnas och lägger till ordet bland problemorden. <strong>Nästa</strong> — hoppar över utan bedömning.",
     "extraTitle": "Fler alternativ",
-    "extraBody": "Öppna <strong>Fler alternativ</strong> för att se vecko- och månadsöversikten, kända ord och hämta tillbaka dolda ord."
+    "extraBody": "Öppna <strong>Fler alternativ</strong> för att se vecko- och månadsöversikten och kända ord och för att hämta tillbaka dolda ord."
   },
   "extra": {
     "wordManagement": "Ordhantering",
@@ -402,7 +402,7 @@ window.LANGUAGE_UI_STRINGS = {
       "explanation": "Förklaring",
       "examples": "Exempel",
       "comparison": "Jämförelse",
-      "tip": "Råd",
+      "tip": "Tips",
       "important": "Viktigt",
       "mistakes": "Vanliga misstag",
       "remember": "Kom ihåg",

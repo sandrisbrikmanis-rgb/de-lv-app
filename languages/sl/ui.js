@@ -2,12 +2,12 @@ window.LANGUAGE_UI_STRINGS = {
   "__langCode": "sl",
   "splash": {
     "title": "Nemščina",
-    "subtitle": "Uči se nemščino",
+    "subtitle": "Učite se nemščino",
     "ariaLabel": "Nalaganje"
   },
   "languageSelect": {
     "title": "Izberite jezik",
-    "footer": "Uči se nemščino",
+    "footer": "Učite se nemščino",
     "ariaLabel": "Izbira jezika"
   },
   "app": {
@@ -28,7 +28,7 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "nav": {
     "backHome": "Nazaj na glavni meni",
-    "changeLanguage": "Spremeni jezik",
+    "changeLanguage": "Spremeni materni jezik",
     "howItWorks": "Kako deluje?",
     "quickTools": "Hitra orodja"
   },
@@ -51,11 +51,11 @@ window.LANGUAGE_UI_STRINGS = {
     "unwantedWords": "Nepotrebne besede",
     "knownWords": "Znane",
     "knownWithCount": "Znane ({count})",
-    "markMastered": "vem 100%",
+    "markMastered": "Znam 100%",
     "shuffleVerbs": "Premešaj glagole",
-    "restartSession": "🔄 Ponovno ponovite sejo",
+    "restartSession": "🔄 Ponovi sejo",
     "markSessionLearned": "🏅 Označi sejo kot naučeno",
-    "chooseAnotherGroup": "Izberite drugo skupino",
+    "chooseAnotherGroup": "Izberi drugo skupino",
     "listen": "Poslušaj",
     "listenPlural": "Poslušaj množino",
     "listenWithWord": "Poslušaj: {word}",
@@ -67,7 +67,7 @@ window.LANGUAGE_UI_STRINGS = {
     "disableAutoplay": "Izklopi samodejno izgovorjavo",
     "enableAutoplay": "Vklopi samodejno izgovorjavo",
     "markUnwanted": "Označi kot nepotrebno",
-    "masteredWords": "100% poznan"
+    "masteredWords": "100% znane"
   },
   "tools": {
     "problemShort": "Težavne",
@@ -88,20 +88,20 @@ window.LANGUAGE_UI_STRINGS = {
   "hints": {
     "tapToReveal": "Tapnite kartico, da vidite prevod.",
     "chooseNextStep": "Izberite, kaj boste storili naprej.",
-    "chooseModeOrReturn": "Izberite drug način ali se vrnite in poskusite znova pozneje.",
-    "trainingCard": "Vadba {title}"
+    "chooseModeOrReturn": "Izberite drug način ali se vrnite pozneje na ponavljanje.",
+    "trainingCard": "Kartica za vajo: {title}"
   },
   "card": {
-    "pluralLabel": "Lm.",
+    "pluralLabel": "Mn.",
     "spelling": "Črkovanje",
     "spellingVerbs": "Črkovanje · Glagoli",
     "verbsShuffleTraining": "Glagoli · Mešana vadba",
     "answerPrefix": "Odgovor:",
-    "sessionComplete": "Setve je konec!",
+    "sessionComplete": "Seja je končana!",
     "sessionLabel": "Seja",
     "lastSessionLabel": "Zadnja seja",
-    "problemLabel": "Problematično",
-    "levelCompleteTitle": "čudovito! Raven {label} je končan! 🎉",
+    "problemLabel": "Težavne",
+    "levelCompleteTitle": "Odlično! Raven {label} je končana! 🎉",
     "levelCompleteDesc": "Obvladali ste vse besede v tej skupini. Čas je, da naredite naslednji korak!",
     "noActiveWords": "V tej skupini ni aktivnih besed.",
     "noCardsInSession": "V tej seji ni kartic.",
@@ -113,7 +113,7 @@ window.LANGUAGE_UI_STRINGS = {
     "imperfectIndicative": "Präteritum",
     "imperfectSubjunctive": "Konjunktiv II",
     "pastParticiple": "Partizip II",
-    "infinitiv": "nedoločnik",
+    "infinitiv": "Nedoločnik",
     "writeInfinitive": "Napišite nedoločnik",
     "guessInfinitive": "Uganite nedoločnik",
     "writeImperfect": "Napišite obliko Präteritum",
@@ -128,57 +128,57 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "notices": {
     "chooseNextGroup": "V glavnem meniju izberite naslednjo skupino.",
-    "sessionReloaded": "Seja je bila ponovno naložena v mešanem vrstnem redu.",
-    "sessionMovedToKnown": "Besede iz seje so bile premaknjene v Znano.",
+    "sessionReloaded": "Seja je znova naložena v premešanem vrstnem redu.",
+    "sessionMovedToKnown": "Besede iz seje so premaknjene med znane.",
     "verbShuffleOn": "Mešanje glagolov je vklopljeno.",
     "verbShuffleOff": "Mešanje glagolov je izklopljeno.",
     "spellingOn": "Način črkovanja je vklopljen.",
     "spellingOff": "Način črkovanja je izklopljen.",
-    "showingKnown": "Predstavljamo znane knjige.",
-    "problemModeOff": "Način problemske besede je onemogočen.",
-    "showingProblems": "Pokažemo problemske besede.",
-    "noProblems": "Brez težavnih besed.",
-    "errorLevelReduced": "Stopnja napak se zmanjša.",
-    "movedToKnown": "Beseda se je premaknila na slavni!",
-    "problemsFinishedMoved": "Izpopolnjene problemske besede. Beseda se je premaknila na slavni!",
-    "lastSessionDone": "Nadaljujte z zadnjo zaključeno sejo.",
+    "showingKnown": "Prikazujemo znane kartice.",
+    "problemModeOff": "Način za težavne besede je izklopljen.",
+    "showingProblems": "Prikazujemo težavne besede.",
+    "noProblems": "Ni težavnih besed.",
+    "errorLevelReduced": "Raven napak je znižana.",
+    "movedToKnown": "Beseda je premaknjena med znane!",
+    "problemsFinishedMoved": "Težavne besede so naučene. Beseda je premaknjena med znane!",
+    "lastSessionDone": "Ponavljanje zadnje seje je končano.",
     "continueLastSession": "Nadaljujemo s ponavljanjem zadnje seje.",
-    "knownReviewDone": "Pregled znanih besed je končan.",
-    "continueKnownReview": "Ponavljamo znane besede.",
+    "knownReviewDone": "Ponavljanje znanih besed je končano.",
+    "continueKnownReview": "Nadaljujemo s ponavljanjem znanih besed.",
     "noVerbToMark": "Ni glagolov za označevanje.",
     "verbMarkedKnown": "Glagol je označen kot znan.",
-    "noCardToMark": "Brez točk.",
+    "noCardToMark": "Ni kartic za označevanje.",
     "markedKnown": "Označeno kot znano.",
-    "noCard": "Brez točk.",
-    "answerRevealed": "Odgovor se razkriva sam od sebe. Beseda ostaja pri sestanku.",
-    "returnedToStudy": "Nazaj v način vadbe.",
-    "leftInProblems": "Ostal je v problemski skupini.",
-    "leftForReview": "Naj se ponovi.",
+    "noCard": "Ni kartice za označevanje.",
+    "answerRevealed": "Odgovor je razkrit. Beseda ostane v seji.",
+    "returnedToStudy": "Nazaj v način učenja.",
+    "leftInProblems": "Ostaja v skupini težavnih besed.",
+    "leftForReview": "Puščeno za ponavljanje.",
     "showingTimeReview": "Prikaz: {label}.",
     "continueTimeReview": "Nadaljujemo: {label}.",
     "enterAnswerFirst": "Najprej vpišite pravilen odgovor in tapnite »Preveri«.",
-    "noCardForMastered": "Ni znanih kart za 100 % dodajanje.",
-    "addedMastered": "Beseda je bila dodana k 100 % znano.",
-    "alreadyMastered": "Beseda je zdaj na seznamu 100 % znanih.",
+    "noCardForMastered": "Ni kartice, ki bi jo lahko dodali med 100% znane.",
+    "addedMastered": "Beseda je dodana med 100% znane.",
+    "alreadyMastered": "Beseda je že na seznamu 100% znanih.",
     "noCardForUnwanted": "Ni kartice, ki bi jo lahko označili kot nepotrebno.",
     "markedUnwanted": "Beseda je označena kot nepotrebna.",
-    "loadFailed": "Ni naloženih kartic. Osvežite stran ali preverite razpoložljivost podatkovnih datotek.",
-    "noCompletedSession": "Ni dokončanih sej za nadaljevanje.",
-    "showingLastSession": "Predstavljamo vam zadnjo zaključeno sejo.",
+    "loadFailed": "Kartic ni bilo mogoče naložiti. Znova naložite stran ali preverite, ali so vse podatkovne datoteke na voljo.",
+    "noCompletedSession": "Ni končanih sej za ponavljanje.",
+    "showingLastSession": "Prikazujemo zadnjo končano sejo.",
     "sessionArchivedNext": "Zadnja seja je označena kot naučena. Naslednja seja je naložena.",
     "sessionArchived": "Zadnja seja je označena kot naučena.",
     "pressBackAgainToExit": "Pritisnite znova za izhod"
   },
   "review": {
     "weekLabel": "Tedenski pregled",
-    "weekEmpty": "Za tedenski pregled ni bila naučena nobena beseda.",
+    "weekEmpty": "Za tedenski pregled ni naučenih besed.",
     "weekDone": "Tedenski pregled je končan.",
     "weekCount": "Besede, naučene ta teden: {count}",
     "monthLabel": "Mesečni pregled",
     "monthEmpty": "Za mesečni pregled ni naučenih besed.",
     "monthDone": "Mesečni pregled je končan.",
     "monthCount": "Besede, naučene ta mesec: {count}",
-    "knownReviewDone": "Pregled znanih besed je končan."
+    "knownReviewDone": "Ponavljanje znanih besed je končano."
   },
   "lists": {
     "noUnwanted": "Ni nepotrebnih besed.",
@@ -202,16 +202,16 @@ window.LANGUAGE_UI_STRINGS = {
     "listeningTitle": "Poslušanje",
     "listeningBody": "Tapnite ikono zvočnika na kartici, da slišite izgovorjavo.",
     "unwantedTitle": "Nepotrebne besede",
-    "unwantedBody": "Tapnite prečrtano oko v kotu kartice in beseda izgine iz seje. Vrnete jo lahko v »Dodatne možnosti«.",
+    "unwantedBody": "Tapnite prečrtano oko v kotu kartice in beseda izgine iz seje. Vrnete jo lahko v razdelku »Dodatne možnosti«.",
     "answersTitle": "Odgovori",
-    "answersBody": "<strong>Znam</strong> — poznate odgovor. <strong>Ne vem</strong> — pomaga zapomniti in doda besedo med težavne. <strong>Naprej</strong> — preskoči brez ocene.",
+    "answersBody": "<strong>Znam</strong> — poznate odgovor. <strong>Ne vem</strong> — pomaga, da si besedo zapomnite, in jo doda med težavne. <strong>Naprej</strong> — preskoči brez ocene.",
     "extraTitle": "Dodatne možnosti",
     "extraBody": "Odprite <strong>Dodatne možnosti</strong>, da vidite tedenski in mesečni pregled, znane besede in vrnete skrite besede."
   },
   "extra": {
     "wordManagement": "Upravljanje besed",
-    "statistics": "statistično",
-    "settings": "nastavitve"
+    "statistics": "Statistika",
+    "settings": "Nastavitve"
   },
   "settings": {
     "appLanguage": "Jezik aplikacije",
@@ -250,16 +250,16 @@ window.LANGUAGE_UI_STRINGS = {
     "vowelsDesc": "Dolgi in kratki samoglasniki s primeri.",
     "consonantsTitle": "Soglasniki in črkovne kombinacije",
     "consonantsDesc": "Najpomembnejši soglasniki za začetnike.",
-    "lessonProgress": "Lekcija {lesson} · Prevedi: {current} / {total}",
+    "lessonProgress": "Lekcija {lesson} · Prevedite: {current} / {total}",
     "exerciseProgress": "Lekcija {lesson} · Vaja",
     "sections": {
       "grammar": "Slovnica",
-      "exercise": "telovadba",
-      "translate": "Prevajalec",
+      "exercise": "Vaja",
+      "translate": "Prevod",
       "exerciseCombined": "Übung / Vaja",
       "dialogues": "Dialogi / stavki",
       "words": "Besede",
-      "names": "Imena",
+      "names": "Lastna imena",
       "reading": "Besedilo / branje"
     },
     "hints": {
@@ -267,24 +267,24 @@ window.LANGUAGE_UI_STRINGS = {
       "tapToContinue": "Za nadaljevanje tapnite kartico.",
       "tapToRevealGerman": "Tapnite kartico, da si ogledate nemški prevod.",
       "tapNextStep": "Tapnite kartico, da greste na naslednji korak.",
-      "exerciseCardAria": "Vadba {title}"
+      "exerciseCardAria": "Kartica za vajo: {title}"
     },
     "cta": {
-      "tapNextCard": "Dotaknite se naslednjega razdelka",
+      "tapNextCard": "Tapnite naslednjo kartico",
       "tapToRevealAnswer": "Tapnite za ogled odgovora",
       "tapContinue": "Tapnite za nadaljevanje",
-      "transformSentence": "Prepiši stavek.",
-      "transformThirdSingular": "Prepiši poved v 3. osebi ednine.",
-      "transformFirstPlural": "Naredi stavek prve osebe množine."
+      "transformSentence": "Preoblikujte stavek.",
+      "transformThirdSingular": "Preoblikujte stavek v 3. osebo ednine.",
+      "transformFirstPlural": "Preoblikujte stavek v 1. osebo množine."
     },
     "exerciseMeta": {
-      "fillCase": "Übung I - uporabi pravilno črko",
-      "chooseCasePlural": "Izberite pravilni primer in tvorite množino!",
+      "fillCase": "Übung I - uporabite pravilni sklon",
+      "chooseCasePlural": "Izberite pravilni sklon in tvorite množino!",
       "answerPlural": "Zdaj odgovorite v množini.",
-      "translate": "Übung II - prevajalec",
+      "translate": "Übung II - prevedite",
       "formDu": "Oblika 1/3: ti (ednina)",
-      "formIhr": "Oblika 2/3: ti (množina)",
-      "formSie": "3/3: avgust (prijetna oblika)"
+      "formIhr": "Oblika 2/3: vi (množina)",
+      "formSie": "Oblika 3/3: Sie (vljudnostna oblika)"
     },
     "lessonItems": {
       "1": {
@@ -374,13 +374,13 @@ window.LANGUAGE_UI_STRINGS = {
     }
   },
   "plural": {
-    "wordOne": "ena beseda",
-    "wordsFew": "BESEDE",
-    "wordsMany": "BESEDE"
+    "wordOne": "beseda",
+    "wordsFew": "besede",
+    "wordsMany": "besed"
   },
   "spelling": {
-    "writeNative": "Pišite v slovenščini",
-    "writeGerman": "Pišite v nemščini",
+    "writeNative": "Napišite v slovenščini",
+    "writeGerman": "Napišite v nemščini",
     "correct": "Pravilno!",
     "incorrect": "Napačno",
     "expectedLabel": "Pravilno:",
@@ -394,36 +394,36 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "study": {
     "hints": {
-      "tapToOpenExplanation": "Kliknite zavihek, da odprete razlago.",
-      "tapToRevealGerman": "Kliknite na kartico, da vidite nemško besedo."
+      "tapToOpenExplanation": "Tapnite kartico, da odprete razlago.",
+      "tapToRevealGerman": "Tapnite kartico, da vidite nemško besedo."
     },
     "sections": {
-      "mainIdea": "glavna ideja",
+      "mainIdea": "Glavna misel",
       "explanation": "Razlaga",
       "examples": "Primeri",
       "comparison": "Primerjava",
-      "tip": "nasveti",
-      "important": "pomembno",
+      "tip": "Nasvet",
+      "important": "Pomembno",
       "mistakes": "Pogoste napake",
-      "remember": "Ne pozabi",
+      "remember": "Zapomnite si",
       "comparisonFocus": "Pomembna primerjava",
-      "comparisonBadge": "PRIMERJALNA TABELA"
+      "comparisonBadge": "PRIMERJALNA KARTICA"
     },
     "table": {
-      "word": "Ena beseda",
-      "meaning": "pomen",
+      "word": "Beseda",
+      "meaning": "Pomen",
       "example": "Primer",
       "native": "SL",
       "german": "DE",
       "mainMeaning": "Glavni pomen",
-      "describes": "opisujem",
-      "translation": "Prevajanje"
+      "describes": "Opisuje",
+      "translation": "Prevod"
     },
     "minimal": {
-      "tipLabel": "nasvet:",
-      "pluralLabel": "LM.",
-      "formsLabel": "oblike:",
-      "noteLabel": "Pozor:"
+      "tipLabel": "Nasvet:",
+      "pluralLabel": "MN.",
+      "formsLabel": "Oblike:",
+      "noteLabel": "Opomba:"
     }
   },
   "premium": {

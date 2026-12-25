@@ -2,12 +2,12 @@ window.LANGUAGE_UI_STRINGS = {
   "__langCode": "tr",
   "splash": {
     "title": "Almanca",
-    "subtitle": "Almanca öğren",
+    "subtitle": "Almanca öğrenin",
     "ariaLabel": "Yükleniyor"
   },
   "languageSelect": {
     "title": "Dil seçin",
-    "footer": "Almanca öğren",
+    "footer": "Almanca öğrenin",
     "ariaLabel": "Dil seçimi"
   },
   "app": {
@@ -20,7 +20,7 @@ window.LANGUAGE_UI_STRINGS = {
     "course": "Kurs",
     "sentences": "Cümleler",
     "verbs": "Fiiller",
-    "chooseGroup": "Grup Seç...",
+    "chooseGroup": "Grup seçin",
     "learningModes": "Öğrenme modları"
   },
   "groups": {
@@ -30,7 +30,7 @@ window.LANGUAGE_UI_STRINGS = {
     "backHome": "Ana menüye dön",
     "changeLanguage": "Ana dili değiştir",
     "howItWorks": "Bu nasıl çalışır?",
-    "quickTools": "Hızlı Araçlar"
+    "quickTools": "Hızlı araçlar"
   },
   "buttons": {
     "known": "Doğru biliyorum",
@@ -51,14 +51,14 @@ window.LANGUAGE_UI_STRINGS = {
     "unwantedWords": "Gereksiz kelimeler",
     "knownWords": "Bilinenler",
     "knownWithCount": "Bilinenler ({count})",
-    "markMastered": "% 100 biliyorum",
+    "markMastered": "%100 biliyorum",
     "shuffleVerbs": "Fiilleri karıştır",
-    "restartSession": "Oturumu 🔄 Tekrarla",
-    "markSessionLearned": "Oturumu Öğrenildi Olarak 🏅 İşaretle",
-    "chooseAnotherGroup": "Lütfen başka bir grup seçin",
+    "restartSession": "🔄 Oturumu tekrarla",
+    "markSessionLearned": "🏅 Oturumu öğrenildi olarak işaretle",
+    "chooseAnotherGroup": "Başka bir grup seç",
     "listen": "Dinle",
     "listenPlural": "Çoğulu dinle",
-    "listenWithWord": "Dinleyin: {word}",
+    "listenWithWord": "Dinle: {word}",
     "autoplayOn": "Otomatik telaffuz açık",
     "autoplayOff": "Otomatik telaffuz kapalı",
     "autoplayLabel": "Otomatik telaffuz",
@@ -67,14 +67,14 @@ window.LANGUAGE_UI_STRINGS = {
     "disableAutoplay": "Otomatik telaffuzu kapat",
     "enableAutoplay": "Otomatik telaffuzu aç",
     "markUnwanted": "Gereksiz olarak işaretle",
-    "masteredWords": "% 100 biliniyor"
+    "masteredWords": "%100 bilinenler"
   },
   "tools": {
     "problemShort": "Sorunlu",
-    "problemFull": "Problemli Kelimeler",
+    "problemFull": "Sorunlu kelimeler",
     "problemWithCount": "Sorunlu kelimeler ({count})",
     "spellingShort": "Yazım",
-    "spellingFull": "Yazım Denetimi"
+    "spellingFull": "Yazım"
   },
   "modes": {
     "easy": "Kolay",
@@ -88,21 +88,21 @@ window.LANGUAGE_UI_STRINGS = {
   "hints": {
     "tapToReveal": "Çeviriyi görmek için karta dokunun.",
     "chooseNextStep": "Daha sonra ne yapacağınızı seçin.",
-    "chooseModeOrReturn": "Lütfen başka bir mod seçin veya daha sonra tekrar oynatmaya geri dönün.",
-    "trainingCard": "Egzersiz kartı {title}"
+    "chooseModeOrReturn": "Başka bir mod seçin veya tekrar için daha sonra geri dönün.",
+    "trainingCard": "{title} alıştırma kartı"
   },
   "card": {
-    "pluralLabel": "Lm.",
-    "spelling": "Yazım Denetimi",
-    "spellingVerbs": "Yazım Denetimi · Fiiller",
+    "pluralLabel": "Çoğ.",
+    "spelling": "Yazım",
+    "spellingVerbs": "Yazım · Fiiller",
     "verbsShuffleTraining": "Fiiller · Karışık alıştırma",
     "answerPrefix": "Cevap:",
     "sessionComplete": "Oturum tamamlandı!",
     "sessionLabel": "Oturum",
-    "lastSessionLabel": "Son Oturum",
-    "problemLabel": "Sorunlu",
-    "levelCompleteTitle": "Harika! {label} seviye tamamlandı! 🎉",
-    "levelCompleteDesc": "Bu grubun tüm sözlerinde ustalaştın. Bir sonraki adıma geçme zamanı!",
+    "lastSessionLabel": "Son oturum",
+    "problemLabel": "Sorunlu kelimeler",
+    "levelCompleteTitle": "Harika! {label} seviyesi tamamlandı! 🎉",
+    "levelCompleteDesc": "Bu gruptaki tüm kelimeleri öğrendiniz. Bir sonraki adıma geçme zamanı!",
     "noActiveWords": "Bu grupta etkin kelime yok.",
     "noCardsInSession": "Bu oturumda hiç kart yok.",
     "cardNotFound": "Kart bulunamadı"
@@ -113,7 +113,7 @@ window.LANGUAGE_UI_STRINGS = {
     "imperfectIndicative": "Präteritum",
     "imperfectSubjunctive": "Konjunktiv II",
     "pastParticiple": "Partizip II",
-    "infinitiv": "Infinitive",
+    "infinitiv": "Mastar",
     "writeInfinitive": "Mastarı yazın",
     "guessInfinitive": "Mastarı tahmin edin",
     "writeImperfect": "Präteritum biçimini yazın",
@@ -122,49 +122,49 @@ window.LANGUAGE_UI_STRINGS = {
     "guessPastParticiple": "Partizip II biçimini tahmin edin",
     "translationPrefix": "Çeviri:",
     "hintTapAnswer": "Cevabı görmek için karta dokunun.",
-    "hintTapSwitch": "Formu değiştirmek için karta dokunun.",
+    "hintTapSwitch": "Biçimi değiştirmek için karta dokunun.",
     "hintSessionProgress": "{label}: {current}/{total}. {tap}",
     "noShuffleForms": "Bu fiilin karıştırmak için yeterli biçimi yok."
   },
   "notices": {
     "chooseNextGroup": "Ana menüden bir sonraki grubu seçin.",
     "sessionReloaded": "Oturum karışık sırayla yeniden yüklendi.",
-    "sessionMovedToKnown": "Oturum kelimeleri tanıdıklara taşındı.",
+    "sessionMovedToKnown": "Oturum kelimeleri bilinenlere taşındı.",
     "verbShuffleOn": "Fiil karıştırma açık.",
     "verbShuffleOff": "Fiil karıştırma kapalı.",
     "spellingOn": "Yazım modu açık.",
     "spellingOff": "Yazım modu kapalı.",
-    "showingKnown": "Bilinen kartları gösteririz.",
+    "showingKnown": "Bilinen kartları gösteriyoruz.",
     "problemModeOff": "Sorunlu kelime modu devre dışı.",
-    "showingProblems": "Sorunlu kelimeler gösteriyoruz.",
+    "showingProblems": "Sorunlu kelimeleri gösteriyoruz.",
     "noProblems": "Sorunlu kelimeler yok.",
-    "errorLevelReduced": "Hata oranı azaltıldı.",
-    "movedToKnown": "Haber tanıdıklara taşındı!",
-    "problemsFinishedMoved": "Sorunlu kelimelerde ustalaşıldı. Kelime aşinaya taşındı!",
+    "errorLevelReduced": "Hata düzeyi azaltıldı.",
+    "movedToKnown": "Kelime bilinenlere taşındı!",
+    "problemsFinishedMoved": "Sorunlu kelimeler öğrenildi. Kelime bilinenlere taşındı!",
     "lastSessionDone": "Son oturumun tekrarı tamamlandı.",
     "continueLastSession": "Son oturumu tekrarlamaya devam ediyoruz.",
-    "knownReviewDone": "Tanıdık kelimelerin tekrarı tamamlandı.",
-    "continueKnownReview": "Tanıdık kelimelerin tekrarı ile devam ederiz.",
+    "knownReviewDone": "Bilinen kelimelerin tekrarı tamamlandı.",
+    "continueKnownReview": "Bilinen kelimelerin tekrarına devam ediyoruz.",
     "noVerbToMark": "İşaretlenecek fiil yok.",
     "verbMarkedKnown": "Fiil bilinen olarak işaretlendi.",
     "noCardToMark": "İşaretlenecek kart yok.",
     "markedKnown": "Bilinen olarak işaretlendi.",
     "noCard": "İşaretlenecek kart yok.",
-    "answerRevealed": "Cevap ortaya çıktı. Kelime seansta kalıyor.",
-    "returnedToStudy": "Öğrenme moduna geri dön.",
-    "leftInProblems": "Sorun grubunda bırakıldı.",
-    "leftForReview": "Tekrar oynatmak için bırakıldı.",
+    "answerRevealed": "Cevap gösterildi. Kelime oturumda kalıyor.",
+    "returnedToStudy": "Öğrenme moduna dönüldü.",
+    "leftInProblems": "Sorunlu kelimeler grubunda bırakıldı.",
+    "leftForReview": "Tekrar için bırakıldı.",
     "showingTimeReview": "Gösteriyoruz: {label}.",
     "continueTimeReview": "Devam ediyoruz: {label}.",
     "enterAnswerFirst": "Önce doğru cevabı yazın ve “Kontrol et” düğmesine dokunun.",
-    "noCardForMastered": "Bilinen % 100 'e eklenecek kart yok.",
-    "addedMastered": "% 100 bilinen kelimeye eklendi.",
-    "alreadyMastered": "Sözcük zaten % 100 bilinen listesinde.",
+    "noCardForMastered": "%100 bilinenlere eklenecek kart yok.",
+    "addedMastered": "Kelime %100 bilinenlere eklendi.",
+    "alreadyMastered": "Kelime zaten %100 bilinenler listesinde.",
     "noCardForUnwanted": "Gereksiz olarak işaretlenecek kart yok.",
     "markedUnwanted": "Kelime gereksiz olarak işaretlendi.",
-    "loadFailed": "Kartlar yüklenemedi. Lütfen sayfayı yenileyin veya veri dosyalarının kullanılabilirliğini kontrol edin.",
+    "loadFailed": "Kartlar yüklenemedi. Sayfayı yenileyin veya tüm veri dosyalarının mevcut olup olmadığını kontrol edin.",
     "noCompletedSession": "Tekrarlanacak tamamlanmış oturum yok.",
-    "showingLastSession": "Son tamamlanan oturumu gösteririz.",
+    "showingLastSession": "Son tamamlanan oturumu gösteriyoruz.",
     "sessionArchivedNext": "Son oturum öğrenildi olarak işaretlendi. Sonraki oturum yüklendi.",
     "sessionArchived": "Son oturum öğrenildi olarak işaretlendi.",
     "pressBackAgainToExit": "Çıkmak için tekrar basın"
@@ -178,12 +178,12 @@ window.LANGUAGE_UI_STRINGS = {
     "monthEmpty": "Aylık özet için öğrenilmiş kelime yok.",
     "monthDone": "Aylık özet tamamlandı.",
     "monthCount": "Bu ay öğrenilen kelimeler: {count}",
-    "knownReviewDone": "Tanıdık kelimelerin tekrarı tamamlandı."
+    "knownReviewDone": "Bilinen kelimelerin tekrarı tamamlandı."
   },
   "lists": {
     "noUnwanted": "Gereksiz kelime yok.",
     "noLearned": "Öğrenilmiş kelime yok.",
-    "noMastered": "% 100 bilinen kelime yok."
+    "noMastered": "%100 bilinen kelime yok."
   },
   "restore": {
     "ariaLabel": "Tüm ilerlemenin silinmesini onayla",
@@ -193,9 +193,9 @@ window.LANGUAGE_UI_STRINGS = {
     "title": "Bu nasıl çalışır?",
     "directionTitle": "Çeviri yönü",
     "directionBody": "<strong>DE→{code}</strong> ile <strong>{code}→DE</strong> arasında geçiş yapmak için dokunun.",
-    "problemTitle": "Problemli Kelimeler",
+    "problemTitle": "Sorunlu kelimeler",
     "problemBody": "Yanlış yaptığınız kelimeleri çalışmak için <strong>Sorunlu</strong> düğmesine dokunun. “Bilmiyorum” kelimeyi bu listeye ekler; bu modda “Doğru biliyorum” hata düzeyini düşürür.",
-    "spellingTitle": "Yazım Denetimi",
+    "spellingTitle": "Yazım",
     "spellingBody": "Cevabı görmeden önce kelimeyi kendiniz yazmak için <strong>Yazım</strong> düğmesine dokunun.",
     "intensityTitle": "Oturum yoğunluğu",
     "intensityBody": "Bir oturumda kaç kelime öğreneceğinizi seçin: <strong>Kolay · 10</strong>, <strong>Normal · 20</strong> veya <strong>Yoğun · 30</strong>.",
@@ -203,14 +203,14 @@ window.LANGUAGE_UI_STRINGS = {
     "listeningBody": "Telaffuzu duymak için karttaki hoparlör simgesine dokunun.",
     "unwantedTitle": "Gereksiz kelimeler",
     "unwantedBody": "Kartın köşesindeki üstü çizili göze dokunun; kelime oturumdan kaybolur. Onu “Ek seçenekler” bölümünden geri getirebilirsiniz.",
-    "answersTitle": "Yanıtlar",
+    "answersTitle": "Cevaplar",
     "answersBody": "<strong>Doğru biliyorum</strong> — cevabı biliyorsunuz. <strong>Bilmiyorum</strong> — hatırlamanıza yardım eder ve kelimeyi sorunlulara ekler. <strong>İleri</strong> — değerlendirmeden geçer.",
     "extraTitle": "Ek seçenekler",
     "extraBody": "Haftalık ve aylık özeti, bilinen kelimeleri görmek ve gizlenen kelimeleri geri getirmek için <strong>Ek seçenekler</strong> bölümünü açın."
   },
   "extra": {
     "wordManagement": "Kelime yönetimi",
-    "statistics": "Ä°statistikler",
+    "statistics": "İstatistikler",
     "settings": "Ayarlar"
   },
   "settings": {
@@ -247,15 +247,15 @@ window.LANGUAGE_UI_STRINGS = {
     "consonantsSubtitle": "Ünsüzler ve harf kombinasyonları",
     "lessonsSubtitle": "1'den 21'e kadar sırayla dersler.",
     "vowelsTitle": "Ünlü harfler — uzun ve kısa",
-    "vowelsDesc": "Örneklerle birlikte uzun ve kısa sesli harfler.",
+    "vowelsDesc": "Örneklerle birlikte uzun ve kısa ünlü harfler.",
     "consonantsTitle": "Ünsüzler ve harf kombinasyonları",
     "consonantsDesc": "Yeni başlayanlar için en önemli ünsüz sesler.",
-    "lessonProgress": "Ders {lesson} · Çevir: {current} / {total}",
+    "lessonProgress": "Ders {lesson} · Çevirin: {current} / {total}",
     "exerciseProgress": "Ders {lesson} · Alıştırma",
     "sections": {
       "grammar": "Dilbilgisi",
-      "exercise": "& Çalışma",
-      "translate": "Çevirmen",
+      "exercise": "Alıştırma",
+      "translate": "Çeviri",
       "exerciseCombined": "Übung / Egzersiz",
       "dialogues": "Diyaloglar / cümleler",
       "words": "Kelimeler",
@@ -263,28 +263,28 @@ window.LANGUAGE_UI_STRINGS = {
       "reading": "Metin / okuma"
     },
     "hints": {
-      "tapToRevealAnswer": "Cevabı görmek için karta dokun.",
-      "tapToContinue": "Devam etmek için karta dokun.",
+      "tapToRevealAnswer": "Cevabı görmek için karta dokunun.",
+      "tapToContinue": "Devam etmek için karta dokunun.",
       "tapToRevealGerman": "Almanca çeviriyi görmek için karta dokunun.",
-      "tapNextStep": "Bir sonraki adıma geçmek için karta dokun.",
-      "exerciseCardAria": "Egzersiz kartı {title}"
+      "tapNextStep": "Bir sonraki adıma geçmek için karta dokunun.",
+      "exerciseCardAria": "{title} alıştırma kartı"
     },
     "cta": {
       "tapNextCard": "Sonraki karta dokunun",
-      "tapToRevealAnswer": "Yanıtı görmek için dokunun",
+      "tapToRevealAnswer": "Cevabı görmek için dokunun",
       "tapContinue": "Devam etmek için dokunun",
       "transformSentence": "Cümleyi dönüştürün.",
-      "transformThirdSingular": "Cümleyi 3. şahıs tekilinde dönüştürün.",
-      "transformFirstPlural": "Cümleyi 1. şahıs çoğuluna çevirin."
+      "transformThirdSingular": "Cümleyi 3. tekil şahsa çevirin.",
+      "transformFirstPlural": "Cümleyi 1. çoğul şahsa çevirin."
     },
     "exerciseMeta": {
-      "fillCase": "Übung I — doğru kasayı kullanın",
-      "chooseCasePlural": "Doğru büyük/küçük harfi seçin ve bir çoğul oluşturun!",
-      "answerPlural": "Şimdi çoğul cevap verin.",
-      "translate": "Übung II — tercüman",
-      "formDu": "Form 1/3: siz (tekil)",
-      "formIhr": "Form 2/3: siz (çoğul)",
-      "formSie": "Form 3/3: Ağustos (nezaket formu)"
+      "fillCase": "Übung I — ismin doğru hâlini kullanın",
+      "chooseCasePlural": "İsmin doğru hâlini kullanın ve çoğul yapın!",
+      "answerPlural": "Şimdi çoğul olarak cevap verin.",
+      "translate": "Übung II — çevirin",
+      "formDu": "Biçim 1/3: Sen (tekil)",
+      "formIhr": "Biçim 2/3: Siz (çoğul)",
+      "formSie": "Biçim 3/3: Sie (nezaket biçimi)"
     },
     "lessonItems": {
       "1": {
@@ -374,8 +374,8 @@ window.LANGUAGE_UI_STRINGS = {
     }
   },
   "plural": {
-    "wordOne": "söz",
-    "wordsFew": "Sözcükler",
+    "wordOne": "kelime",
+    "wordsFew": "kelime",
     "wordsMany": "kelime"
   },
   "spelling": {
@@ -394,35 +394,35 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "study": {
     "hints": {
-      "tapToOpenExplanation": "Açıklamayı açmak için karta tıklayın.",
-      "tapToRevealGerman": "Almanca kelimeyi görmek için karta tıklayın."
+      "tapToOpenExplanation": "Açıklamayı açmak için karta dokunun.",
+      "tapToRevealGerman": "Almanca kelimeyi görmek için karta dokunun."
     },
     "sections": {
-      "mainIdea": "Ana Düşünce",
+      "mainIdea": "Ana düşünce",
       "explanation": "Açıklama",
-      "examples": "An example of use",
+      "examples": "Örnekler",
       "comparison": "Karşılaştırma",
       "tip": "İpucu",
       "important": "Önemli",
-      "mistakes": "Yaygın Hatalar",
-      "remember": "Hatırla",
+      "mistakes": "Yaygın hatalar",
+      "remember": "Unutmayın",
       "comparisonFocus": "Önemli karşılaştırma",
       "comparisonBadge": "KARŞILAŞTIRMA KARTI"
     },
     "table": {
-      "word": "& Kelime",
-      "meaning": "Öz:",
+      "word": "Kelime",
+      "meaning": "Anlam",
       "example": "Örnek",
       "native": "TR",
       "german": "DE",
-      "mainMeaning": "Birincil önem",
-      "describes": "Açıklar",
+      "mainMeaning": "Ana anlam",
+      "describes": "Tanımlar",
       "translation": "Çeviri"
     },
     "minimal": {
-      "tipLabel": "İpucu",
-      "pluralLabel": "LM.",
-      "formsLabel": "Formlar:",
+      "tipLabel": "İpucu:",
+      "pluralLabel": "ÇOĞ.",
+      "formsLabel": "Biçimler:",
       "noteLabel": "Not:"
     }
   },

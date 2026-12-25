@@ -16,7 +16,7 @@ window.LANGUAGE_UI_STRINGS = {
     "shellLabel": "Nemecko-slovenské kartičky"
   },
   "menu": {
-    "mainNav": "Hlavné menu",
+    "mainNav": "Hlavná ponuka",
     "course": "Kurz",
     "sentences": "Vety",
     "verbs": "Slovesá",
@@ -92,7 +92,7 @@ window.LANGUAGE_UI_STRINGS = {
     "trainingCard": "Cvičná kartička {title}"
   },
   "card": {
-    "pluralLabel": "Lm.",
+    "pluralLabel": "Mn. č.",
     "spelling": "Pravopis",
     "spellingVerbs": "Pravopis · Slovesá",
     "verbsShuffleTraining": "Slovesá · Zmiešaný tréning",
@@ -162,12 +162,12 @@ window.LANGUAGE_UI_STRINGS = {
     "alreadyMastered": "Slovo už je v zozname 100% známych.",
     "noCardForUnwanted": "Nie je žiadna kartička na označenie ako nepotrebná.",
     "markedUnwanted": "Slovo bolo označené ako nepotrebné.",
-    "loadFailed": "Nepodarilo sa načítať karty. Obnovte stránku alebo skontrolujte dostupnosť dátových súborov.",
+    "loadFailed": "Nepodarilo sa načítať kartičky. Obnovte stránku alebo skontrolujte dostupnosť dátových súborov.",
     "noCompletedSession": "Nie je žiadna dokončená relácia na opakovanie.",
     "showingLastSession": "Zobrazujeme poslednú dokončenú reláciu.",
     "sessionArchivedNext": "Posledná relácia bola označená ako naučená. Nasledujúca relácia je načítaná.",
     "sessionArchived": "Posledná relácia bola označená ako naučená.",
-    "pressBackAgainToExit": "Stlačte znova pre ukončenie"
+    "pressBackAgainToExit": "Opätovným stlačením aplikáciu ukončíte"
   },
   "review": {
     "weekLabel": "Týždenné opakovanie",
@@ -198,11 +198,11 @@ window.LANGUAGE_UI_STRINGS = {
     "spellingTitle": "Pravopis",
     "spellingBody": "Ťuknite na <strong>Pravopis</strong> a pred zobrazením odpovede napíšte slovo sami.",
     "intensityTitle": "Intenzita relácie",
-    "intensityBody": "Vyberte, koľko slov sa naučiť v jednej relácii: <strong>Ľahký · 10</strong>, <strong>Normálny · 20</strong> alebo <strong>Intenzívny · 30</strong>.",
+    "intensityBody": "Vyberte, koľko slov sa chcete naučiť v jednej relácii: <strong>Ľahký · 10</strong>, <strong>Normálny · 20</strong> alebo <strong>Intenzívny · 30</strong>.",
     "listeningTitle": "Počúvanie",
     "listeningBody": "Ťuknite na ikonu reproduktora na kartičke a vypočujte si výslovnosť.",
     "unwantedTitle": "Nepotrebné slová",
-    "unwantedBody": "Ťuknite na prečiarknuté oko v rohu kartičky a slovo zmizne z relácie. Vrátiť ho môžete v „Ďalšie možnosti“.",
+    "unwantedBody": "Ťuknite na prečiarknuté oko v rohu kartičky a slovo zmizne z relácie. Vrátiť ho môžete v časti „Ďalšie možnosti“.",
     "answersTitle": "Odpovede",
     "answersBody": "<strong>Viem</strong> — poznáte odpoveď. <strong>Neviem</strong> — pomôže zapamätať si a pridá slovo medzi problematické. <strong>Ďalej</strong> — preskočí bez hodnotenia.",
     "extraTitle": "Ďalšie možnosti",
@@ -249,17 +249,17 @@ window.LANGUAGE_UI_STRINGS = {
     "vowelsTitle": "Samohlásky — dlhé a krátke",
     "vowelsDesc": "Dlhé a krátke samohlásky s príkladmi.",
     "consonantsTitle": "Spoluhlásky a spojenia písmen",
-    "consonantsDesc": "Najdôležitejšie spoluhláskové zvuky pre začiatočníkov.",
-    "lessonProgress": "Lekcia {lesson} · Prelož: {current} / {total}",
+    "consonantsDesc": "Najdôležitejšie spoluhlásky pre začiatočníkov.",
+    "lessonProgress": "Lekcia {lesson} · Preložte: {current} / {total}",
     "exerciseProgress": "Lekcia {lesson} · Cvičenie",
     "sections": {
       "grammar": "Gramatika",
       "exercise": "Cvičenie",
-      "translate": "Prelož",
+      "translate": "Preložte",
       "exerciseCombined": "Übung / Cvičenie",
       "dialogues": "Dialógy / vety",
       "words": "Slová",
-      "names": "Mená",
+      "names": "Vlastné mená",
       "reading": "Text / čítanie"
     },
     "hints": {
@@ -379,8 +379,8 @@ window.LANGUAGE_UI_STRINGS = {
     "wordsMany": "slov"
   },
   "spelling": {
-    "writeNative": "Píšte po slovensky",
-    "writeGerman": "Píšte po nemecky",
+    "writeNative": "Napíšte po slovensky",
+    "writeGerman": "Napíšte po nemecky",
     "correct": "Správne!",
     "incorrect": "Nesprávne",
     "expectedLabel": "Správne:",
@@ -407,7 +407,7 @@ window.LANGUAGE_UI_STRINGS = {
       "mistakes": "Typické chyby",
       "remember": "Zapamätajte si",
       "comparisonFocus": "Dôležité porovnanie",
-      "comparisonBadge": "POROVNÁVACIA KARTA"
+      "comparisonBadge": "POROVNÁVACIA KARTIČKA"
     },
     "table": {
       "word": "Slovo",
@@ -421,7 +421,7 @@ window.LANGUAGE_UI_STRINGS = {
     },
     "minimal": {
       "tipLabel": "Tip:",
-      "pluralLabel": "LM.",
+      "pluralLabel": "MN. Č.",
       "formsLabel": "Tvary:",
       "noteLabel": "Poznámka:"
     }

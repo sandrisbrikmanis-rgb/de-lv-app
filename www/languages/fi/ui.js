@@ -13,7 +13,7 @@ window.LANGUAGE_UI_STRINGS = {
   "app": {
     "title": "Saksan kieli • FI-DE",
     "subtitle": "Älykäs saksan kielen oppaasi tasoittain",
-    "shellLabel": "Saksan–suomen kortit"
+    "shellLabel": "Saksa–suomi-kortit"
   },
   "menu": {
     "mainNav": "Päävalikko",
@@ -62,8 +62,8 @@ window.LANGUAGE_UI_STRINGS = {
     "autoplayOn": "Automaattinen ääntäminen päällä",
     "autoplayOff": "Automaattinen ääntäminen pois",
     "autoplayLabel": "Automaattinen ääntäminen",
-    "autoplayAriaOn": "{label} (automaattisesti: päällä)",
-    "autoplayAriaOff": "{label} (automaattisesti: pois)",
+    "autoplayAriaOn": "{label} (automaattinen ääntäminen päällä)",
+    "autoplayAriaOff": "{label} (automaattinen ääntäminen pois)",
     "disableAutoplay": "Poista automaattinen ääntäminen käytöstä",
     "enableAutoplay": "Ota automaattinen ääntäminen käyttöön",
     "markUnwanted": "Merkitse tarpeettomaksi",
@@ -192,7 +192,7 @@ window.LANGUAGE_UI_STRINGS = {
   "info": {
     "title": "Miten tämä toimii?",
     "directionTitle": "Käännössuunta",
-    "directionBody": "Napauta vaihtaaksesi suunnan <strong>DE→{code}</strong> ja <strong>{code}→DE</strong> välillä.",
+    "directionBody": "Napauta vaihtaaksesi suuntaa <strong>DE→{code}</strong> ja <strong>{code}→DE</strong> välillä.",
     "problemTitle": "Ongelmalliset sanat",
     "problemBody": "Napauta <strong>Ongelmalliset</strong> harjoitellaksesi sanoja, joissa teit virheen. ”En osaa” lisää sanan tähän luetteloon; tässä tilassa ”Osaan” laskee sen virhetasoa.",
     "spellingTitle": "Oikeinkirjoitus",
@@ -206,7 +206,7 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Vastaukset",
     "answersBody": "<strong>Osaan</strong> — tiedät vastauksen. <strong>En osaa</strong> — auttaa muistamaan ja lisää sanan ongelmallisiin. <strong>Seuraava</strong> — ohittaa ilman arviointia.",
     "extraTitle": "Lisää vaihtoehtoja",
-    "extraBody": "Avaa <strong>Lisää vaihtoehtoja</strong> nähdäksesi viikko- ja kuukausikatsauksen, osatut sanat ja palauttaaksesi piilotetut sanat."
+    "extraBody": "Avaa <strong>Lisää vaihtoehtoja</strong> nähdäksesi viikko- ja kuukausikatsauksen sekä osatut sanat ja palauttaaksesi piilotetut sanat."
   },
   "extra": {
     "wordManagement": "Sanojen hallinta",

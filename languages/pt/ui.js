@@ -250,16 +250,16 @@ window.LANGUAGE_UI_STRINGS = {
     "vowelsDesc": "Vogais longas e curtas com exemplos.",
     "consonantsTitle": "Consoantes e combinações de letras",
     "consonantsDesc": "Os sons consonânticos mais importantes para principiantes.",
-    "lessonProgress": "Lição {lesson} · Traduz: {current} / {total}",
+    "lessonProgress": "Lição {lesson} · Traduza: {current} / {total}",
     "exerciseProgress": "Lição {lesson} · Exercício",
     "sections": {
       "grammar": "Gramática",
       "exercise": "Exercício",
-      "translate": "Traduz",
+      "translate": "Traduza",
       "exerciseCombined": "Übung / Exercício",
       "dialogues": "Diálogos / frases",
       "words": "Palavras",
-      "names": "Nomes",
+      "names": "Nomes próprios",
       "reading": "Texto / leitura"
     },
     "hints": {
@@ -274,8 +274,8 @@ window.LANGUAGE_UI_STRINGS = {
       "tapToRevealAnswer": "Toque para ver a resposta",
       "tapContinue": "Toque para continuar",
       "transformSentence": "Transforme a frase.",
-      "transformThirdSingular": "Transforme a frase na 3.ª pessoa do singular.",
-      "transformFirstPlural": "Transforme a frase na 1.ª pessoa do plural."
+      "transformThirdSingular": "Passe a frase para a 3.ª pessoa do singular.",
+      "transformFirstPlural": "Passe a frase para a 1.ª pessoa do plural."
     },
     "exerciseMeta": {
       "fillCase": "Übung I — use o caso correto",
@@ -309,7 +309,7 @@ window.LANGUAGE_UI_STRINGS = {
       },
       "6": {
         "title": "Lição 6",
-        "menuDesc": "Números, plural, tremas e formas do plural dos substantivos."
+        "menuDesc": "Números, plural, Umlaut e formas do plural dos substantivos."
       },
       "7": {
         "title": "Lição 7",

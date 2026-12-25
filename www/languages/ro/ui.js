@@ -13,22 +13,22 @@ window.LANGUAGE_UI_STRINGS = {
   "app": {
     "title": "Limba germană • RO-DE",
     "subtitle": "Ghidul tău inteligent pentru limba germană pe niveluri",
-    "shellLabel": "Fișe germano-române"
+    "shellLabel": "Carduri germano-române"
   },
   "menu": {
     "mainNav": "Meniul principal",
     "course": "Curs",
     "sentences": "Propoziții",
     "verbs": "Verbe",
-    "chooseGroup": "Selectați un grup",
+    "chooseGroup": "Alege un grup",
     "learningModes": "Moduri de învățare"
   },
   "groups": {
     "sentences": "Propoziții"
   },
   "nav": {
-    "backHome": "Reveniți la meniul principal",
-    "changeLanguage": "Schimbați-vă limba maternă",
+    "backHome": "Revino la meniul principal",
+    "changeLanguage": "Schimbă limba maternă",
     "howItWorks": "Cum funcționează?",
     "quickTools": "Instrumente rapide"
   },
@@ -37,7 +37,7 @@ window.LANGUAGE_UI_STRINGS = {
     "unknown": "Nu știu",
     "next": "Înainte",
     "check": "Verifică",
-    "continue": "Continua",
+    "continue": "Continuă",
     "close": "Închide",
     "delete": "Șterge",
     "cancel": "Anulează",
@@ -46,33 +46,33 @@ window.LANGUAGE_UI_STRINGS = {
     "extraOptions": "Opțiuni suplimentare",
     "extraOptionsOpen": "Opțiuni suplimentare ▼",
     "extraOptionsClose": "Opțiuni suplimentare ▲",
-    "weeklyReview": "Revizuire săptămânală",
-    "monthlyReview": "Revizuire lunară",
+    "weeklyReview": "Recapitulare săptămânală",
+    "monthlyReview": "Recapitulare lunară",
     "unwantedWords": "Cuvinte inutile",
     "knownWords": "Cunoscute",
     "knownWithCount": "Cunoscute ({count})",
-    "markMastered": "100% știu",
+    "markMastered": "Știu 100%",
     "shuffleVerbs": "Amestecă verbele",
-    "restartSession": "🔄 Repetați sesiunea din nou",
-    "markSessionLearned": "🏅 Marcați sesiunea ca fiind învățată",
-    "chooseAnotherGroup": "Selectați alt grup",
+    "restartSession": "🔄 Reia sesiunea de la început",
+    "markSessionLearned": "🏅 Marchează sesiunea ca învățată",
+    "chooseAnotherGroup": "Alege alt grup",
     "listen": "Ascultă",
     "listenPlural": "Ascultă pluralul",
     "listenWithWord": "Ascultă: {word}",
     "autoplayOn": "Pronunție automată activată",
     "autoplayOff": "Pronunție automată dezactivată",
     "autoplayLabel": "Pronunție automată",
-    "autoplayAriaOn": "{label} (activat automat)",
-    "autoplayAriaOff": "{label} (dezactivat automat)",
+    "autoplayAriaOn": "{label} (automat: activat)",
+    "autoplayAriaOff": "{label} (automat: dezactivat)",
     "disableAutoplay": "Dezactivează pronunția automată",
     "enableAutoplay": "Activează pronunția automată",
-    "markUnwanted": "Marcați ca inutil",
-    "masteredWords": "100% cunoscut"
+    "markUnwanted": "Marchează ca inutil",
+    "masteredWords": "100% cunoscute"
   },
   "tools": {
     "problemShort": "Problematice",
     "problemFull": "Cuvinte problematice",
-    "problemWithCount": "Cuvinte cu probleme ({count})",
+    "problemWithCount": "Cuvinte problematice ({count})",
     "spellingShort": "Ortografie",
     "spellingFull": "Ortografie"
   },
@@ -87,12 +87,12 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "hints": {
     "tapToReveal": "Atinge cardul pentru a vedea traducerea.",
-    "chooseNextStep": "Alegeți ce să faceți în continuare.",
-    "chooseModeOrReturn": "Alegeți un alt mod sau reveniți la reluare mai târziu.",
-    "trainingCard": "Fișă de exerciții {title}"
+    "chooseNextStep": "Alege ce să faci în continuare.",
+    "chooseModeOrReturn": "Alege alt mod sau revino mai târziu pentru recapitulare.",
+    "trainingCard": "Card de exerciții: {title}"
   },
   "card": {
-    "pluralLabel": "Lm.",
+    "pluralLabel": "Pl.",
     "spelling": "Ortografie",
     "spellingVerbs": "Ortografie · Verbe",
     "verbsShuffleTraining": "Verbe · Antrenament mixt",
@@ -100,11 +100,11 @@ window.LANGUAGE_UI_STRINGS = {
     "sessionComplete": "Sesiune terminată!",
     "sessionLabel": "Sesiune",
     "lastSessionLabel": "Ultima sesiune",
-    "problemLabel": "Problematic",
-    "levelCompleteTitle": "Mare! Nivelul {label} finalizat! 🎉",
-    "levelCompleteDesc": "Ai stăpânit toate cuvintele acestui grup. Este timpul să facem următorul pas!",
+    "problemLabel": "Problematice",
+    "levelCompleteTitle": "Excelent! Nivelul {label} este finalizat! 🎉",
+    "levelCompleteDesc": "Ai învățat toate cuvintele din acest grup. Este timpul să faci următorul pas!",
     "noActiveWords": "Nu există cuvinte active în acest grup.",
-    "noCardsInSession": "Nu există cărți în această sesiune.",
+    "noCardsInSession": "Nu există carduri în această sesiune.",
     "cardNotFound": "Cardul nu a fost găsit"
   },
   "verb": {
@@ -127,58 +127,58 @@ window.LANGUAGE_UI_STRINGS = {
     "noShuffleForms": "Acest verb nu are suficiente forme pentru amestecare."
   },
   "notices": {
-    "chooseNextGroup": "Selectați următorul grup din meniul principal.",
-    "sessionReloaded": "Sesiunea a fost reîncărcată într-o ordine mixtă.",
+    "chooseNextGroup": "Alege următorul grup din meniul principal.",
+    "sessionReloaded": "Sesiunea a fost reîncărcată în ordine amestecată.",
     "sessionMovedToKnown": "Cuvintele sesiunii au fost mutate la cele cunoscute.",
     "verbShuffleOn": "Amestecarea verbelor este activată.",
     "verbShuffleOff": "Amestecarea verbelor este dezactivată.",
     "spellingOn": "Modul de ortografie este activat.",
     "spellingOff": "Modul de ortografie este dezactivat.",
-    "showingKnown": "Arătăm cărți celebre.",
-    "problemModeOff": "Modul cuvinte cu probleme dezactivat.",
-    "showingProblems": "Arătăm cuvinte problematice.",
-    "noProblems": "Fără cuvinte problematice.",
-    "errorLevelReduced": "Rata de eroare a fost redusă.",
-    "movedToKnown": "Cuvântul a fost mutat la faimos!",
-    "problemsFinishedMoved": "Cuvinte problematice stăpânite. Cuvântul a fost mutat la faimos!",
-    "lastSessionDone": "Reluare a ultimei sesiuni finalizată.",
-    "continueLastSession": "Continuăm cu o repetare a ultimei ședințe.",
-    "knownReviewDone": "Revizuirea cuvintelor cunoscute a fost finalizată.",
-    "continueKnownReview": "Continuăm să repetăm ​​cuvinte cunoscute.",
+    "showingKnown": "Afișăm cardurile cunoscute.",
+    "problemModeOff": "Modul pentru cuvinte problematice este dezactivat.",
+    "showingProblems": "Afișăm cuvintele problematice.",
+    "noProblems": "Nu există cuvinte problematice.",
+    "errorLevelReduced": "Nivelul de greșeală a fost redus.",
+    "movedToKnown": "Cuvântul a fost mutat la cele cunoscute!",
+    "problemsFinishedMoved": "Cuvintele problematice au fost învățate. Cuvântul a fost mutat la cele cunoscute!",
+    "lastSessionDone": "Recapitularea ultimei sesiuni s-a încheiat.",
+    "continueLastSession": "Continuăm recapitularea ultimei sesiuni.",
+    "knownReviewDone": "Recapitularea cuvintelor cunoscute s-a încheiat.",
+    "continueKnownReview": "Continuăm recapitularea cuvintelor cunoscute.",
     "noVerbToMark": "Nu există verbe de marcat.",
     "verbMarkedKnown": "Verbul a fost marcat ca cunoscut.",
-    "noCardToMark": "Fără cărți de marcat.",
+    "noCardToMark": "Nu există carduri de marcat.",
     "markedKnown": "Marcat ca cunoscut.",
-    "noCard": "Nicio carte de marcat.",
+    "noCard": "Nu există niciun card de marcat.",
     "answerRevealed": "Răspunsul a fost dezvăluit. Cuvântul rămâne în sesiune.",
     "returnedToStudy": "Înapoi la modul de învățare.",
-    "leftInProblems": "Rămas în grupul problematic.",
-    "leftForReview": "Lăsat să fie repetat.",
+    "leftInProblems": "Lăsat în grupul cuvintelor problematice.",
+    "leftForReview": "Lăsat pentru recapitulare.",
     "showingTimeReview": "Afișăm: {label}.",
     "continueTimeReview": "Continuăm: {label}.",
     "enterAnswerFirst": "Mai întâi scrie răspunsul corect și atinge „Verifică”.",
-    "noCardForMastered": "Nu se cunoaște nicio carte de adăugat la 100%.",
-    "addedMastered": "Cuvânt adăugat la 100% cunoscut.",
-    "alreadyMastered": "Cuvântul este deja pe lista 100% cunoscută.",
+    "noCardForMastered": "Nu există niciun card de adăugat la cele 100% cunoscute.",
+    "addedMastered": "Cuvântul a fost adăugat la cele 100% cunoscute.",
+    "alreadyMastered": "Cuvântul este deja în lista celor 100% cunoscute.",
     "noCardForUnwanted": "Nu există niciun card de marcat ca inutil.",
     "markedUnwanted": "Cuvântul a fost marcat ca inutil.",
-    "loadFailed": "Nu s-au încărcat cardurile. Actualizați pagina sau verificați disponibilitatea fișierelor de date.",
-    "noCompletedSession": "Nicio sesiune finalizată de reluat.",
-    "showingLastSession": "Vă prezentăm ultima sesiune finalizată.",
+    "loadFailed": "Cardurile nu au putut fi încărcate. Reîncarcă pagina sau verifică dacă toate fișierele de date sunt disponibile.",
+    "noCompletedSession": "Nu există nicio sesiune finalizată de recapitulat.",
+    "showingLastSession": "Afișăm ultima sesiune finalizată.",
     "sessionArchivedNext": "Ultima sesiune a fost marcată ca învățată. Următoarea sesiune a fost încărcată.",
     "sessionArchived": "Ultima sesiune a fost marcată ca învățată.",
-    "pressBackAgainToExit": "Apăsați din nou pentru a ieși"
+    "pressBackAgainToExit": "Apasă din nou pentru a ieși"
   },
   "review": {
-    "weekLabel": "Revizuire săptămânală",
-    "weekEmpty": "Nu există cuvinte învățate pentru revizuirea săptămânală.",
-    "weekDone": "Revizuirea săptămânală s-a încheiat.",
+    "weekLabel": "Recapitulare săptămânală",
+    "weekEmpty": "Nu există cuvinte învățate pentru recapitularea săptămânală.",
+    "weekDone": "Recapitularea săptămânală s-a încheiat.",
     "weekCount": "Cuvinte învățate săptămâna aceasta: {count}",
-    "monthLabel": "Revizuire lunară",
-    "monthEmpty": "Nu există cuvinte învățate pentru revizuirea lunară.",
-    "monthDone": "Revizuirea lunară s-a încheiat.",
+    "monthLabel": "Recapitulare lunară",
+    "monthEmpty": "Nu există cuvinte învățate pentru recapitularea lunară.",
+    "monthDone": "Recapitularea lunară s-a încheiat.",
     "monthCount": "Cuvinte învățate luna aceasta: {count}",
-    "knownReviewDone": "Revizuirea cuvintelor cunoscute a fost finalizată."
+    "knownReviewDone": "Recapitularea cuvintelor cunoscute s-a încheiat."
   },
   "lists": {
     "noUnwanted": "Nu există cuvinte inutile.",
@@ -186,7 +186,7 @@ window.LANGUAGE_UI_STRINGS = {
     "noMastered": "Nu există cuvinte 100% cunoscute."
   },
   "restore": {
-    "ariaLabel": "Confirmați ștergerea tuturor progreselor",
+    "ariaLabel": "Confirmă ștergerea întregului progres",
     "warning": "Atenție! Tot progresul învățării și istoricul cuvintelor vor fi șterse definitiv."
   },
   "info": {
@@ -206,18 +206,18 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Răspunsuri",
     "answersBody": "<strong>Știu</strong> — știi răspunsul. <strong>Nu știu</strong> — te ajută să ții minte și adaugă cuvântul la cele problematice. <strong>Înainte</strong> — trece mai departe fără evaluare.",
     "extraTitle": "Opțiuni suplimentare",
-    "extraBody": "Deschide <strong>Opțiuni suplimentare</strong> pentru a vedea rezumatul săptămânal și lunar, cuvintele cunoscute și pentru a readuce cuvintele ascunse."
+    "extraBody": "Deschide <strong>Opțiuni suplimentare</strong> pentru a vedea recapitularea săptămânală și lunară, cuvintele cunoscute și pentru a readuce cuvintele ascunse."
   },
   "extra": {
-    "wordManagement": "Managementul cuvintelor",
+    "wordManagement": "Gestionarea cuvintelor",
     "statistics": "Statistici",
     "settings": "Setări"
   },
   "settings": {
     "appLanguage": "Limba aplicației",
-    "rateApp": "Evaluați aplicația",
-    "shareApp": "Recomandați unui prieten",
-    "shareText": "Învăț germana cu aplicația X - Orbiglot. Încercați-o și dumneavoastră: {url}"
+    "rateApp": "Evaluează aplicația",
+    "shareApp": "Recomandă unui prieten",
+    "shareText": "Învăț germana cu aplicația X - Orbiglot. Încearc-o și tu: {url}"
   },
   "kurss": {
     "panelLabel": "Curs",
@@ -249,42 +249,42 @@ window.LANGUAGE_UI_STRINGS = {
     "vowelsTitle": "Vocale — lungi și scurte",
     "vowelsDesc": "Vocale lungi și scurte cu exemple.",
     "consonantsTitle": "Consoane și combinații de litere",
-    "consonantsDesc": "Cele mai importante sunete consoane pentru începători.",
+    "consonantsDesc": "Cele mai importante sunete consonantice pentru începători.",
     "lessonProgress": "Lecția {lesson} · Tradu: {current} / {total}",
     "exerciseProgress": "Lecția {lesson} · Exercițiu",
     "sections": {
       "grammar": "Gramatică",
-      "exercise": "Exercita",
-      "translate": "Traducător",
+      "exercise": "Exercițiu",
+      "translate": "Traducere",
       "exerciseCombined": "Übung / Exercițiu",
       "dialogues": "Dialoguri / propoziții",
       "words": "Cuvinte",
-      "names": "Nume",
+      "names": "Nume proprii",
       "reading": "Text / lectură"
     },
     "hints": {
-      "tapToRevealAnswer": "Atingeți cardul pentru a vedea răspunsul.",
-      "tapToContinue": "Atingeți un card pentru a continua.",
-      "tapToRevealGerman": "Atingeți cardul pentru a vedea traducerea în germană.",
-      "tapNextStep": "Atingeți cardul pentru a trece la pasul următor.",
-      "exerciseCardAria": "Fișă de exerciții {title}"
+      "tapToRevealAnswer": "Atinge cardul pentru a vedea răspunsul.",
+      "tapToContinue": "Atinge cardul pentru a continua.",
+      "tapToRevealGerman": "Atinge cardul pentru a vedea traducerea în germană.",
+      "tapNextStep": "Atinge cardul pentru a trece la pasul următor.",
+      "exerciseCardAria": "Card de exerciții: {title}"
     },
     "cta": {
-      "tapNextCard": "Atinge fila următoare",
-      "tapToRevealAnswer": "Atingeți pentru a vedea răspunsul",
-      "tapContinue": "Atingeți pentru a continua",
+      "tapNextCard": "Atinge cardul următor",
+      "tapToRevealAnswer": "Atinge pentru a vedea răspunsul",
+      "tapContinue": "Atinge pentru a continua",
       "transformSentence": "Rescrie propoziția.",
       "transformThirdSingular": "Rescrie propoziția la persoana a 3-a singular.",
       "transformFirstPlural": "Transformă propoziția la persoana I plural."
     },
     "exerciseMeta": {
-      "fillCase": "Übung I - folosiți litera corectă",
-      "chooseCasePlural": "Alegeți cazul corect și formați pluralul!",
+      "fillCase": "Übung I - folosește cazul corect",
+      "chooseCasePlural": "Alege cazul corect și formează pluralul!",
       "answerPlural": "Acum răspunde la plural.",
-      "translate": "Übung II - traducător",
+      "translate": "Übung II - tradu",
       "formDu": "Forma 1/3: tu (singular)",
-      "formIhr": "Forma 2/3: tu (plural)",
-      "formSie": "Formularul 3/3: august (formular de curtoazie)"
+      "formIhr": "Forma 2/3: voi (plural)",
+      "formSie": "Forma 3/3: Sie (forma de politețe)"
     },
     "lessonItems": {
       "1": {
@@ -394,14 +394,14 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "study": {
     "hints": {
-      "tapToOpenExplanation": "Faceți clic pe filă pentru a deschide explicația.",
-      "tapToRevealGerman": "Faceți clic pe card pentru a vedea cuvântul german."
+      "tapToOpenExplanation": "Atinge cardul pentru a deschide explicația.",
+      "tapToRevealGerman": "Atinge cardul pentru a vedea cuvântul german."
     },
     "sections": {
       "mainIdea": "Ideea principală",
-      "explanation": "Explicaţie",
+      "explanation": "Explicație",
       "examples": "Exemple",
-      "comparison": "Comparaţie",
+      "comparison": "Comparație",
       "tip": "Sfat",
       "important": "Important",
       "mistakes": "Greșeli comune",
@@ -421,9 +421,9 @@ window.LANGUAGE_UI_STRINGS = {
     },
     "minimal": {
       "tipLabel": "Sfat:",
-      "pluralLabel": "LM.",
+      "pluralLabel": "PL.",
       "formsLabel": "Forme:",
-      "noteLabel": "Atenţie:"
+      "noteLabel": "Notă:"
     }
   },
   "premium": {
@@ -439,22 +439,22 @@ window.LANGUAGE_UI_STRINGS = {
     "perYear": "{price} / an",
     "bestValue": "Cel mai avantajos",
     "loading": "Se încarcă prețurile…",
-    "processing": "Vă rugăm să așteptați…",
+    "processing": "Te rugăm să aștepți…",
     "success": "Mulțumim! Premium este activ.",
     "pending": "Plata este în curs de procesare. Premium va fi activat după confirmarea plății.",
-    "error": "Achiziția nu a reușit. Încercați din nou.",
-    "unavailable": "Achizițiile nu sunt disponibile acum. Verificați conexiunea la internet și Google Play.",
-    "unavailableIos": "Achizițiile nu sunt disponibile acum. Verificați conexiunea la internet și App Store.",
+    "error": "Achiziția nu a reușit. Încearcă din nou.",
+    "unavailable": "Achizițiile nu sunt disponibile acum. Verifică conexiunea la internet și Google Play.",
+    "unavailableIos": "Achizițiile nu sunt disponibile acum. Verifică conexiunea la internet și App Store.",
     "nothingToRestore": "Nu a fost găsit niciun abonament activ.",
     "restore": "Restabilește achizițiile",
     "manage": "Gestionează abonamentul",
     "terms": "Termeni de utilizare",
     "privacy": "Politica de confidențialitate",
-    "note": "Abonamentul se reînnoiește automat. Îl puteți anula oricând în Google Play.",
-    "noteIos": "Abonamentul se reînnoiește automat. Îl puteți anula oricând în App Store.",
+    "note": "Abonamentul se reînnoiește automat. Îl poți anula oricând în Google Play.",
+    "noteIos": "Abonamentul se reînnoiește automat. Îl poți anula oricând în App Store.",
     "lockedLabel": "Disponibil cu Premium",
     "haveCode": "Am un cod",
-    "codePlaceholder": "Introduceți codul",
+    "codePlaceholder": "Introdu codul",
     "codeApply": "Activează",
     "codeSuccess": "Cod acceptat! Premium este activ.",
     "codeInvalid": "Acest cod nu este valid."

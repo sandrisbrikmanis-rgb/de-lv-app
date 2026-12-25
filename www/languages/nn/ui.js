@@ -12,8 +12,8 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "app": {
     "title": "Tysk • NN-DE",
-    "subtitle": "Den smarte læreguiden din for tysk etter nivå",
-    "shellLabel": "Tysk–nynorsk kort"
+    "subtitle": "Den smarte guiden din til tysk, nivå for nivå",
+    "shellLabel": "Tysk-nynorske kort"
   },
   "menu": {
     "mainNav": "Hovudmeny",
@@ -146,9 +146,9 @@ window.LANGUAGE_UI_STRINGS = {
     "knownReviewDone": "Repetisjonen av kjende ord er fullført.",
     "continueKnownReview": "Vi held fram med å repetere kjende ord.",
     "noVerbToMark": "Det finst ingen verb å merke.",
-    "verbMarkedKnown": "Verbet er merkt som kjend.",
+    "verbMarkedKnown": "Verbet er merkt som kjent.",
     "noCardToMark": "Det finst ingen kort å merke.",
-    "markedKnown": "Merkt som kjend.",
+    "markedKnown": "Merkt som kjent.",
     "noCard": "Det finst ikkje noko kort å merke.",
     "answerRevealed": "Svaret er vist. Ordet blir verande i økta.",
     "returnedToStudy": "Tilbake til læringsmodus.",
@@ -202,11 +202,11 @@ window.LANGUAGE_UI_STRINGS = {
     "listeningTitle": "Lytting",
     "listeningBody": "Trykk på høgtalarikonet på kortet for å høyre uttalen.",
     "unwantedTitle": "Unødvendige ord",
-    "unwantedBody": "Trykk på det overstroka auget i hjørnet av kortet, så forsvinn ordet frå økta. Du kan hente det tilbake under «Fleire val».",
+    "unwantedBody": "Trykk på det overstreka auget i hjørnet av kortet, så forsvinn ordet frå økta. Du kan hente det tilbake under «Fleire val».",
     "answersTitle": "Svar",
     "answersBody": "<strong>Eg kan det</strong> — du kan svaret. <strong>Eg kan det ikkje</strong> — hjelper deg å hugse og legg ordet til problemorda. <strong>Neste</strong> — hoppar over utan vurdering.",
     "extraTitle": "Fleire val",
-    "extraBody": "Opna <strong>Fleire val</strong> for å sjå veke- og månadsoversikta, kjende ord og hente fram skjulte ord."
+    "extraBody": "Opna <strong>Fleire val</strong> for å sjå veke- og månadsoversikta og kjende ord og for å hente fram skjulte ord."
   },
   "extra": {
     "wordManagement": "Ordadministrasjon",
@@ -216,7 +216,7 @@ window.LANGUAGE_UI_STRINGS = {
   "settings": {
     "appLanguage": "Appspråk",
     "rateApp": "Vurder appen",
-    "shareApp": "Tilrå til ein ven",
+    "shareApp": "Tilrå appen til ein ven",
     "shareText": "Eg lærer tysk med appen X - Orbiglot. Prøv du òg: {url}"
   },
   "kurss": {
