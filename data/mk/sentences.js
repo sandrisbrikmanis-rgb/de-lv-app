@@ -2201,7 +2201,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Auf Wiedersehen!",
-    "lv": "Довидување!",
+    "lv": "До видување!",
     "level": "Sätze"
   },
   {

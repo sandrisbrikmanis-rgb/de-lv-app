@@ -13890,7 +13890,7 @@ const B2_WORDS = [
     "de": "Geschöpf",
     "de_article": "das",
     "de_plural": "die Geschöpfe",
-    "lv": "суштество • создание",
+    "lv": "суштество",
     "level": "B2"
   },
   {
@@ -20103,7 +20103,7 @@ const B2_WORDS = [
     "de": "Organist",
     "de_article": "der",
     "de_plural": "die Organisten",
-    "lv": "оргулист",
+    "lv": "оргулар",
     "level": "B2"
   },
   {
@@ -26494,7 +26494,7 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "суштество • суштина • карактер",
       "explanation": [
-        "Главна идеја: das Wesen е збор со повеќе значења. Прво, живо суштество или создание (ein fremdes Wesen), второ, суштина на нешто (das Wesen der Sache), трето, карактер или природа на човекот (ein freundliches Wesen).",
+        "Главна идеја: das Wesen е збор со повеќе значења. Прво, живо суштество (ein fremdes Wesen), второ, суштина на нешто (das Wesen der Sache), трето, карактер или природа на човекот (ein freundliches Wesen).",
         "Тоа е именка од среден род: das Wesen. Множината е die Wesen (без умлаут). Во значењето суштина зборот обично нема множина.",
         "Често употребуван израз: im Wesentlichen — главно, во основа."
       ],
@@ -26553,7 +26553,6 @@ const B2_WORDS = [
           ],
           "purple": [
             "суштество",
-            "создание",
             "суштина",
             "карактер"
           ]
@@ -32991,7 +32990,7 @@ const B2_WORDS = [
     "de": "Zauberei",
     "de_article": "die",
     "de_plural": "die Zaubereien",
-    "lv": "волшебство",
+    "lv": "волшепство",
     "level": "B2"
   },
   {

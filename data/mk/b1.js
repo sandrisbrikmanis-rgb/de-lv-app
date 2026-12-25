@@ -13205,7 +13205,7 @@ const B1_WORDS = [
     "de": "Brühe",
     "de_article": "die",
     "de_plural": "die Brühen",
-    "lv": "бујон • супа",
+    "lv": "булјон • супа",
     "level": "B1"
   },
   {
@@ -26401,7 +26401,7 @@ const B1_WORDS = [
     "de": "Fleischbrühe",
     "de_article": "die",
     "de_plural": "die Fleischbrühen",
-    "lv": "супа од месо • бујон",
+    "lv": "супа од месо • булјон",
     "level": "B1"
   },
   {
@@ -33663,7 +33663,7 @@ const B1_WORDS = [
     "de": "Hintergrund",
     "de_article": "der",
     "de_plural": "die Hintergründe",
-    "lv": "позадина",
+    "lv": "заднина",
     "level": "B1"
   },
   {
@@ -44404,7 +44404,7 @@ const B1_WORDS = [
     "de": "Liegeplatz",
     "de_article": "der",
     "de_plural": "die Liegeplätze",
-    "lv": "лежај (во вагон) • кушет",
+    "lv": "легло (во вагон) • кушет",
     "level": "B1"
   },
   {
@@ -46603,7 +46603,7 @@ const B1_WORDS = [
   },
   {
     "de": "mittelmäßig",
-    "lv": "просечен • осреден",
+    "lv": "просечен",
     "level": "B1"
   },
   {
@@ -51068,7 +51068,7 @@ const B1_WORDS = [
   },
   {
     "de": "platt",
-    "lv": "плоснат • рамен",
+    "lv": "плоскат • рамен",
     "level": "B1"
   },
   {
@@ -54908,7 +54908,7 @@ const B1_WORDS = [
     "de": "Rücksicht",
     "de_article": "die",
     "de_plural": "die Rücksichten",
-    "lv": "обзир",
+    "lv": "обѕир",
     "level": "B1"
   },
   {
