@@ -256,7 +256,7 @@ window.LANGUAGE_UI_STRINGS = {
       "grammar": "Gramatika",
       "exercise": "Übung",
       "translate": "Iwwersetzen",
-      "exerciseCombined": "Übung / Übung",
+      "exerciseCombined": "Übung",
       "dialogues": "Dialoger / Sätz",
       "words": "Wierder",
       "names": "Nimm",

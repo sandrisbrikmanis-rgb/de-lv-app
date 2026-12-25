@@ -256,7 +256,7 @@ window.LANGUAGE_UI_STRINGS = {
       "grammar": "Dilbilgisi",
       "exercise": "& Çalışma",
       "translate": "Çevirmen",
-      "exerciseCombined": "Übung / Egzersiz",
+      "exerciseCombined": "Egzersiz",
       "dialogues": "Diyaloglar / cümleler",
       "words": "Kelimeler",
       "names": "İsimler",

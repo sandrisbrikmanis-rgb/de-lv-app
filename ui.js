@@ -693,7 +693,7 @@ function getActiveCourseLanguageCode() {
 
 function getCourseSectionDisplayTitle(title) {
   const key = COURSE_SECTION_I18N_KEYS[title];
-  return key ? t(key) : title;
+  return String(key ? t(key) : title || "").replace(/^Übung \/ /, "");
 }
 
 function getCourseLessonMenuTitle(lessonNumber) {
@@ -734,6 +734,8 @@ function localizeLegacyCourseLessonUi(target, lessonId, lesson) {
       titleSpan.textContent = getCourseSectionDisplayTitle(internalTitle);
       const hint = accordion.querySelector(".lesson1-training-hint");
       if (hint) hint.textContent = getCourseExerciseHint(internalTitle, lessonKey);
+    } else {
+      titleSpan.textContent = getCourseSectionDisplayTitle(rawTitle);
     }
     const progress = accordion.querySelector(".lesson1-training-progress");
     if (progress && lessonNumber && (isCourseTranslateSection(internalTitle) || isCourseTranslateSection(rawTitle))) {

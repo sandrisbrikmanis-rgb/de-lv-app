@@ -240,7 +240,7 @@ window.LANGUAGE_UI_STRINGS = {
       "grammar": "Gramática",
       "exercise": "Ejercicio",
       "translate": "Traducir",
-      "exerciseCombined": "Ejercicio / Ejercicio",
+      "exerciseCombined": "Ejercicio",
       "dialogues": "Diálogos / frases",
       "words": "Palabras",
       "names": "Nombres",
