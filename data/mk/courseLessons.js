@@ -1204,7 +1204,7 @@ const COURSE_LESSON_DATA = {
           "groß (грос) — голем",
           "hell — светол",
           "breit — широк",
-          "der Schreibtisch (дер шрајбтиш) — писална маса",
+          "der Schreibtisch (дер шрајбтиш) — работна маса",
           "da — таму",
           "kein, keine, kein — ниеден, ниедна, ниедно",
           "zusammen (цузамен) — заедно",
@@ -1398,11 +1398,11 @@ const COURSE_LESSON_DATA = {
             "de": "Das Zimmer ist groß, hell und warm."
           },
           {
-            "lv": "Дали имаш писална маса?",
+            "lv": "Дали имаш работна маса?",
             "de": "Hast du einen Schreibtisch?"
           },
           {
-            "lv": "Да, имам писална маса и ламба за маса.",
+            "lv": "Да, имам работна маса и ламба за маса.",
             "de": "Ja, ich habe einen Schreibtisch und eine Tischlampe."
           },
           {
@@ -4213,7 +4213,7 @@ const COURSE_LESSON_DATA = {
       {
         "title": "Зборови",
         "items": [
-          "der Holzhauer — дрвосекач",
+          "der Holzhauer — дрвосечач",
           "sägen — пили",
           "spalten — цепи",
           "die Axt — секира",

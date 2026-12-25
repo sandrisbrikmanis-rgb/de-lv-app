@@ -9314,7 +9314,7 @@ const A1_WORDS = [
       ],
       "tip": [
         "Раскажува приказна = eine Geschichte erzählen.",
-        "Geschichte е и училишен предмет: Geschichte (историја)."
+        "Geschichte е и училиштен предмет: Geschichte (историја)."
       ],
       "important": [
         "Die Geschichte не значи „бајка“ — бајка е das Märchen.",
@@ -29887,7 +29887,7 @@ const A1_WORDS = [
       ],
       "important": [
         "Ferien нема форма за еднина: не може да се каже „eine Ferie”.",
-        "Ferien најчесто значи училишен распуст, а не одмор од работа."
+        "Ferien најчесто значи училиштен распуст, а не одмор од работа."
       ],
       "sectionAccents": {
         "explanation": {

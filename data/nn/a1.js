@@ -27295,7 +27295,7 @@ const A1_WORDS = [
         {
           "word": "das Klima",
           "meaning": "klima",
-          "example": "Das Klima in Lettland ist kühl. – Klimaet i Latvia er kjøleg."
+          "example": "Das Klima in Lettland ist kühl. – Klimaet i Latvia er kjølig."
         },
         {
           "word": "der Regen",

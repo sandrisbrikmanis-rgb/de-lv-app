@@ -443,7 +443,7 @@ const COURSE_LESSON_DATA = {
     "id": "lesson9",
     "title": "Leksjon 9",
     "subtitle": "Fleire ting, dieser/jener, eintal og fleirtal",
-    "intro": "Niande leksjon: fleirtal av substantiv, peikepronomena dieser/jener, øvingar og omsetjing.",
+    "intro": "Niande leksjon: fleirtal av substantiv, peikeorda dieser/jener, øvingar og omsetjing.",
     "sections": [
       {
         "title": "Dialogar / setningar",
@@ -497,8 +497,8 @@ const COURSE_LESSON_DATA = {
         "title": "Grammatikk",
         "items": [
           {
-            "heading": "Peikepronomen",
-            "text": "Peikepronomena dieser og jener blir bøygde som den bundne artikkelen."
+            "heading": "Peikeord",
+            "text": "Peikeorda dieser og jener blir bøygde som den bundne artikkelen."
           },
           {
             "heading": "Eintal",
@@ -1808,7 +1808,7 @@ const COURSE_LESSON_DATA = {
           "der Finger — fingeren",
           "die Zehe — tåa",
           "beide — begge",
-          "der Nagel — neglen",
+          "der Nagel — naglen",
           "die Nägel — neglene",
           "beschneiden — klippe",
           "reinigen — reinse",
@@ -2119,7 +2119,7 @@ const COURSE_LESSON_DATA = {
             "de": "Was hat der Finger?"
           },
           {
-            "lv": "Fingeren har ein negl.",
+            "lv": "Fingeren har ein nagl.",
             "de": "Der Finger hat einen Nagel."
           },
           {

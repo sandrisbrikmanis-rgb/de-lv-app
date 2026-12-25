@@ -12193,7 +12193,7 @@ const A2_WORDS = [
     "de": "Comic",
     "de_article": "der",
     "de_plural": "die Comics",
-    "lv": "tregim me vizatime • libër komik",
+    "lv": "tregim me vizatime • komiks",
     "level": "A2"
   },
   {

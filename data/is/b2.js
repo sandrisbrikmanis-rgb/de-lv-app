@@ -31362,7 +31362,7 @@ const B2_WORDS = [
     "de": "Zentimeter",
     "de_article": "der",
     "de_plural": "die Zentimeter",
-    "lv": "sentímetri",
+    "lv": "sentimetri",
     "level": "B2"
   },
   {

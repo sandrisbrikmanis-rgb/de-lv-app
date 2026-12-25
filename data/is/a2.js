@@ -9905,7 +9905,7 @@ const A2_WORDS = [
       "examples": [
         {
           "de": "Wir bestellen zwei Pizzen.",
-          "lv": "Við pöntum tvær pítsur."
+          "lv": "Við pöntum tvær pitsur."
         },
         {
           "de": "Ich habe ein Buch im Internet bestellt.",
@@ -14316,7 +14316,7 @@ const A2_WORDS = [
         },
         {
           "de": "Die Wand ist dreißig Zentimeter dick.",
-          "lv": "Veggurinn er þrjátíu sentímetra þykkur."
+          "lv": "Veggurinn er þrjátíu sentimetra þykkur."
         },
         {
           "de": "Die Katze ist ziemlich dick geworden.",
@@ -23230,7 +23230,7 @@ const A2_WORDS = [
   {
     "de": "Internet",
     "de_article": "das",
-    "lv": "internet",
+    "lv": "Internet",
     "level": "A2"
   },
   {
@@ -34561,7 +34561,7 @@ const A2_WORDS = [
     "de": "Pizzeria",
     "de_article": "die",
     "de_plural": "die Pizzerien",
-    "lv": "pítsustaður",
+    "lv": "pitsustaður",
     "level": "A2"
   },
   {
@@ -43832,7 +43832,7 @@ const A2_WORDS = [
         },
         {
           "de": "Ich esse nur ein Viertel von der Pizza.",
-          "lv": "Ég borða bara fjórðung af pítsunni."
+          "lv": "Ég borða bara fjórðung af pitsunni."
         },
         {
           "de": "Wir wohnen in einem ruhigen Viertel.",

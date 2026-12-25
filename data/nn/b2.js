@@ -12929,7 +12929,7 @@ const B2_WORDS = [
     "de": "Furche",
     "de_article": "die",
     "de_plural": "die Furchen",
-    "lv": "fure • rynke",
+    "lv": "fòr • rynke",
     "level": "B2"
   },
   {

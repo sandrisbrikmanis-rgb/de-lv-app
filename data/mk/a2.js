@@ -7843,8 +7843,8 @@ const A2_WORDS = [
         },
         {
           "word": "die Schleife",
-          "meaning": "машна",
-          "example": "Sie bindet eine Schleife. – Таа врзува машна."
+          "meaning": "панделка",
+          "example": "Sie bindet eine Schleife. – Таа врзува панделка."
         }
       ],
       "tip": [
@@ -7957,7 +7957,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "машна"
+                "панделка"
               ]
             }
           }
@@ -15556,7 +15556,7 @@ const A2_WORDS = [
       "translation": "штотуку",
       "explanation": [
         "Главна мисла: eben како прилог значи штотуку: Ich bin eben nach Hause gekommen. Во разговорниот јазик може да значи и токму сега.",
-        "Како придавка eben значи рамен, плоснат: Das Land ist eben. Како честичка изразува дека работите не можат да бидат поинаку: Das ist eben so — така си е."
+        "Како придавка eben значи рамен, плоскат: Das Land ist eben. Како честичка изразува дека работите не можат да бидат поинаку: Das ist eben so — така си е."
       ],
       "examples": [
         {
@@ -15589,8 +15589,8 @@ const A2_WORDS = [
         },
         {
           "word": "flach",
-          "meaning": "плоснат",
-          "example": "Der Tisch ist flach. – Масата е плосната."
+          "meaning": "плоскат",
+          "example": "Der Tisch ist flach. – Масата е плоската."
         }
       ],
       "tip": [
@@ -15692,7 +15692,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "плоснат"
+                "плоскат"
               ]
             }
           }
@@ -17827,7 +17827,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "преграда • оддел",
       "explanation": [
-        "Главна мисла: das Fach е именка од среден род, множина die Fächer. Значи оддел, преграда (во торба, орман, фрижидер), а и училишен предмет или област: Mathe ist mein Lieblingsfach.",
+        "Главна мисла: das Fach е именка од среден род, множина die Fächer. Значи оддел, преграда (во торба, орман, фрижидер), а и училиштен предмет или област: Mathe ist mein Lieblingsfach.",
         "Поштенскиот фах се вика Postfach. Во сложенки Fach = област, струка: Fachmann, Fachbuch, Studienfach."
       ],
       "examples": [
@@ -18974,7 +18974,7 @@ const A2_WORDS = [
     "de": "Fliege",
     "de_article": "die",
     "de_plural": "die Fliegen",
-    "lv": "мува • лептир-машна",
+    "lv": "мува • папилотка",
     "level": "A2"
   },
   {
