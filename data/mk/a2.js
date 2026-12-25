@@ -7843,8 +7843,8 @@ const A2_WORDS = [
         },
         {
           "word": "die Schleife",
-          "meaning": "машна",
-          "example": "Sie bindet eine Schleife. – Таа врзува машна."
+          "meaning": "панделка",
+          "example": "Sie bindet eine Schleife. – Таа врзува панделка."
         }
       ],
       "tip": [
@@ -7957,7 +7957,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "машна"
+                "панделка"
               ]
             }
           }

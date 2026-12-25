@@ -32837,7 +32837,7 @@ const B1_WORDS = [
     "de": "Heftklammer",
     "de_article": "die",
     "de_plural": "die Heftklammern",
-    "lv": "спојка (за хефталка)",
+    "lv": "хефта",
     "level": "B1"
   },
   {
