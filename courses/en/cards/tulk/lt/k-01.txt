@@ -283,7 +283,7 @@ C užsisakyti (maisto, prekių) = Užsisakiau žuvies su bulvytėmis.
 C rezervuoti = Ši vieta rezervuota.
 C užrašų knygelė = Užsirašyk tai savo užrašų knygelėje.
 T Jei prieš *book* yra *a*, *the* arba *my*, tai _knyga_; jei *I*, *we* arba *to* – _rezervuoti_.
-T *Booking* yra _rezervacija_: *I have a booking.* – Turiu _rezervaciją_.
+T *Booking* yra _vietos užsakymas_: *I have a booking.* – Turiu _užsakymą_.
 I Kai užsisakomas maistas, sakoma *order*, o kai _rezervuojamas_ staliukas, – *book*.
 I Amerikiečiai apie staliuką restorane dažniau sako *reserve* arba *make a reservation*.
 

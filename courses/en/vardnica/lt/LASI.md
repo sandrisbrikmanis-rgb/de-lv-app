@@ -1,0 +1,5 @@
+# LT vārdnīcas pārbaude (2026-12-25)
+Darba mape `/home/claude/w` (skripti tur, dati `w/lt`, `w/kt/lt`, `w/src`).
+**Avoti:** DLKŽ (Dabartinės lietuvių kalbos žodynas, ekalba.lt/dabartines-lietuviu-kalbos-zodynas/: norma + skaidrojums, PABEIGTA) un BLKŽ (…/bendrines-…: norma; apmēram pusei šķirkļu, burti A I L N P S T U V, ir tikai virsraksts). Abas atveras tikai pārlūkā: datora iebūvētajā pārlūkā ar `ekalba.js` ~1 vārds sekundē. BLKŽ sarakstu var pāršķirstīt pa 1000 (76 lapas, ~10 min) → `lt/blkz.json` „ir/nav”. Skaidrojumi un saraksts paliek darba mapē, repo un bibliotēkā nav kopēti.
+Secība: `lttok.py` → `expand.py` (Hunspell pilna izvēršana: forma → pamatforma) → pārlūks (BLKŽ saraksts, `need.py` → vārdi DLKŽ) → `ielasit.py` → `stem.py`, `saraksti_lt.py`, `gram_lt.py`, `reiskia.py`, `scan2.py` → 1. palīgs → `pienem.py` → `ltapply.py`, `ltnod.py` → 2. palīgs → `ltapply.py` → `vardi_lt.py`, `pab_lt.py`, `saraksts_lt.py`.
+`ltv.py [--f] <vārdi>` = viss par vienu vārdu. `citi-kursi.txt` = tie paši vārdi vācu, spāņu un Meksikas kursā.
