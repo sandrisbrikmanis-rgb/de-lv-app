@@ -1,0 +1,88 @@
+{
+ "bg": {
+  "direction.deToNative": "🔄 ES ➔ {code}"
+ },
+ "mk": {
+  "direction.deToNative": "🔄 ES ➔ {code}",
+  "study.hints.tapToRevealGerman": "Кликнете на картичката за да го видите шпанскиот збор.",
+  "info.directionBody": [
+   "за да префрлите",
+   "за да се префрлите"
+  ]
+ },
+ "sl": {
+  "direction.deToNative": "🔄 ES ➔ {code}",
+  "study.hints.tapToRevealGerman": "Kliknite na kartico, da vidite špansko besedo.",
+  "splash.subtitle": "Uči se španščino",
+  "languageSelect.footer": "Uči se španščino"
+ },
+ "fi": {
+  "verb.writePastParticiple": "Kirjoita Participio-muoto",
+  "verb.guessPastParticiple": "Arvaa Participio-muoto"
+ },
+ "fr": {
+  "verb.writeImperfect": "Écrivez la forme de l'Indefinido",
+  "verb.guessImperfect": "Devinez la forme de l'Indefinido",
+  "app.shellLabel": "Cartes espagnol–français",
+  "direction.deToNative": "🔄 ES ➔ {code}"
+ },
+ "hu": {
+  "verb.writeImperfect": "Írd be az Indefinido alakot",
+  "verb.guessImperfect": "Találd ki az Indefinido alakot",
+  "info.directionBody": [
+   "váltáshoz a <strong>ES",
+   "váltáshoz az <strong>ES"
+  ],
+  "study.hints.tapToRevealGerman": [
+   "Kattintson",
+   "Kattints"
+  ]
+ },
+ "it": {
+  "verb.writeImperfect": "Scrivi la forma dell'Indefinido",
+  "verb.guessImperfect": "Indovina la forma dell'Indefinido"
+ },
+ "ro": {
+  "app.shellLabel": "Fișe spaniol-române",
+  "study.hints.tapToRevealGerman": [
+   "Faceți clic",
+   "Fă clic"
+  ]
+ },
+ "sq": {
+  "app.subtitle": [
+   "Udhëzuesi juaj",
+   "Udhëzuesi yt"
+  ],
+  "study.hints.tapToRevealGerman": [
+   "Klikoni",
+   "Kliko"
+  ]
+ },
+ "lt": {
+  "app.subtitle": [
+   "Tavo",
+   "Jūsų"
+  ]
+ },
+ "nl": {
+  "app.shellLabel": "Spaans-Nederlandse kaarten"
+ },
+ "is": {
+  "app.subtitle": [
+   "Snjall leiðarvísir þinn",
+   "Snjalli leiðarvísirinn þinn"
+  ]
+ },
+ "en": {
+  "buttons.markSessionLearned": [
+   "as taught",
+   "as learned"
+  ],
+  "notices.loadFailed": [
+   "Reloads the page or checks",
+   "Reload the page or check"
+  ],
+  "study.minimal.noteLabel": "Note:"
+ }
+}

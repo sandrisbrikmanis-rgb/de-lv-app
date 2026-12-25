@@ -1,7 +1,7 @@
 // Meksikas slānis: nodarbības (variants/mx/lessons/<l>) un gramatikas lapas (variants/mx/gramatika.json).
 const fs = require('fs'), path = require('path');
 const V = path.resolve(__dirname, '../variants/mx'), rd = f => JSON.parse(fs.readFileSync(f, 'utf8'));
-const M = rd(V + '/gramatika.json'), copy = x => JSON.parse(JSON.stringify(x));
+const VOS = rd(V + '/gramatika-vosotros.json'), M = rd(V + '/gramatika.json'), copy = x => JSON.parse(JSON.stringify(x));
 const lesson = (l, name, d) => {
   const f = `${V}/lessons/${l}/${name}.json`; d = copy(d);
   if (!fs.existsSync(f)) return d;
@@ -13,8 +13,13 @@ const lesson = (l, name, d) => {
   return d;
 };
 const used = new Set();
-const gram = (nr, d, note) => {
+const gram = (nr, d, note, l) => {
   d = copy(d);
+  if (VOS.lapas.includes(nr)) {
+    let n = 0;
+    for (const s of d.sections) for (const b of s.b) if (b.t === 'text') for (const [no, uz] of VOS.valodas[l]) if (b.s.includes(no)) { b.s = b.s.replace(no, uz); n++; }
+    if (n !== 1 || d.sections.some(s => s.b.some(b => b.t === 'text' && /\*vosotros\*/.test(b.s)))) throw Error(`vosotros ${l} ${nr}: ${n}`);
+  }
   const z = M.zvaigznes[nr] || {};
   const dz = (M.dzest_tekstu || {})[nr];
   const st = t => (dz ? t.replace(dz, '') : t).replace(/\*([^*]+)\*/g, (a, s) => { if (s in z) { used.add(nr + s); return `*${z[s]}*`; } return a; }).replace(/, \*os\*/g, '');

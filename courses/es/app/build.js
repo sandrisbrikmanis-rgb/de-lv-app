@@ -42,7 +42,7 @@ for (const l of langs) {
   const tikaiEs = d => { for (const s of d.sections) for (const g of s.groups) for (const i of g.items) if (/^(dialogi|teksts)$/.test(s.key) || (s.key === 'verbi' && /^p\./.test(i.id))) { if (!i.es) throw Error(l + ' ' + i.id); delete i.lv; } return d; };
   save(l, { l, v: 'es', ui, pages, lessons: lessons.map(d => tikaiEs(JSON.parse(JSON.stringify(d)))), gram });
   const note = mx.note(l);
-  save(l + '-mx', { l, v: 'mx', ui, pages: Object.fromEntries(Object.entries(pages).map(([k, d]) => [k, mx.lesson(l, 'page-' + k, d)])), lessons: lessons.map((d, i) => tikaiEs(mx.lesson(l, `lesson-${String(i + 1).padStart(2, '0')}`, d))), gram: gram.map((d, i) => mx.gram(String(i + 1).padStart(2, '0'), d, note)) });
+  save(l + '-mx', { l, v: 'mx', ui, pages: Object.fromEntries(Object.entries(pages).map(([k, d]) => [k, mx.lesson(l, 'page-' + k, d)])), lessons: lessons.map((d, i) => tikaiEs(mx.lesson(l, `lesson-${String(i + 1).padStart(2, '0')}`, d))), gram: gram.map((d, i) => mx.gram(String(i + 1).padStart(2, '0'), d, note, l)) });
   if (l === langs[langs.length - 1] && mx.unused().length) throw Error('Meksikas slānī neizmantots: ' + mx.unused().join(' | '));
 }
 for (const f of ['style.css', 'mobile-home.css']) fs.copyFileSync(path.join(R, f), `${out}/${f}`);

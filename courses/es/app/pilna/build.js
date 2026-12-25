@@ -46,6 +46,7 @@ if (codes.length !== 32) throw Error('valodas ' + codes.length);
 const map = (x, f) => x && typeof x === 'object' ? (Array.isArray(x) ? x.map(y => map(y, f)) : Object.fromEntries(Object.entries(x).map(([k, v]) => [k, map(v, f)]))) : typeof x === 'string' ? f(x) : x;
 const paths = (x, p = '') => Object.entries(x).flatMap(([k, v]) => v && typeof v === 'object' ? paths(v, p + k + '.') : [p + k]);
 const uiOf = l => { const f = path.join(R, 'languages', l, 'ui.js'); delete require.cache[require.resolve(f)]; require(f); return JSON.parse(JSON.stringify(globalThis.LANGUAGE_UI_STRINGS)); };
+const FIX = JSON.parse(me('ui-labojumi.json'));   // pēc izlasīšanas 2026-12-25: atslēga → jaunais teksts vai [bija, ir]
 const EN = uiOf('en');
 for (const l of codes) {
   let d;
@@ -56,7 +57,11 @@ for (const l of codes) {
     const { kurss, premium, sources, __langCode, ...rest } = uiOf(l);
     if (__langCode !== l) throw Error(l);
     const f = s => { for (const [a, b] of W[l]) s = s.split(a).join(b); return s.replace(/\bDE\b(?= ?[→➔])|(?<=[→➔] ?)DE\b|(?<=-)DE$/g, 'ES').replace(/Präteritum/g, 'Indefinido').replace(/Partizip[- ]II/g, 'Participio').replace(/Präsens/g, 'Presente').replace(/Konjunktiv II/g, 'Subjuntivo'); };
-    d = { __langCode: l, ...map(rest, f), kurss, premium, sources }; d.study.table.german = 'ES';
+    d = { __langCode: l, ...map(rest, f), kurss, premium, sources }; d.study.table.german = 'ES'; d.verb.infinitive = 'Infinitivo';
+    for (const [k, v] of Object.entries(FIX[l] || {})) {
+      const p = k.split('.'), z = p.pop(), o = p.reduce((a, b) => a[b], d), n = Array.isArray(v) ? o[z].replace(v[0], v[1]) : v;
+      if (typeof o[z] !== 'string' || n === o[z]) throw Error(`labojums ${l} ${k}: ${o[z]}`); o[z] = n;
+    }
     const bad = paths(rest).filter(p => !/comparisonBadge/.test(p) && /\bDE\b|Präteritum|Partizip/.test(p.split('.').reduce((o, k) => o[k], d))); if (bad.length) throw Error(l + ' ' + bad);
   }
   put(`languages/${l}/ui.js`, 'window.LANGUAGE_UI_STRINGS=' + JSON.stringify(d) + ';\n');
