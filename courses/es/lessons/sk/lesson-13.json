@@ -346,32 +346,6 @@
    ]
   },
   {
-   "key": "izruna",
-   "title": "Výslovnosť",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Písmeno z sa v Španielsku vyslovuje ako th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKJERda)."
-      },
-      {
-       "id": "i.2",
-       "lv": "Písmeno g pred e a i sa vyslovuje ako ch: *gimnasia* (chimNAsja), *girar* (chiRAR)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Dvojhlásky ue a ie sa vyslovujú v jednej slabike: *cuello* (KUEjo), *pierna* (PJERna), *vuelta* (BUELta)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Písmeno h sa nevyslovuje: *hondo* (ONdo), *hacer* (aTHER)."
-      }
-     ]
-    }
-   ]
-  },
-  {
    "key": "gramatika",
    "title": "Gramatika",
    "groups": [
@@ -611,6 +585,32 @@
        "id": "g10.4",
        "es": "el obrero — la obrera — las obreras",
        "lv": "robotník — robotníčka — robotníčky"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnosť",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Písmeno z sa v Španielsku vyslovuje ako th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKJERda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Písmeno g pred e a i sa vyslovuje ako ch: *gimnasia* (chimNAsja), *girar* (chiRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Dvojhlásky ue a ie sa vyslovujú v jednej slabike: *cuello* (KUEjo), *pierna* (PJERna), *vuelta* (BUELta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Písmeno h sa nevyslovuje: *hondo* (ONdo), *hacer* (aTHER)."
       }
      ]
     }

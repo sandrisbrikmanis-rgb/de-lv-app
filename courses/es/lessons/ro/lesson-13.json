@@ -346,32 +346,6 @@
    ]
   },
   {
-   "key": "izruna",
-   "title": "Pronunție",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "În Spania, litera z se pronunță th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKIERda)."
-      },
-      {
-       "id": "i.2",
-       "lv": "Litera g înainte de e și i se pronunță h: *gimnasia* (himNAsia), *girar* (hiRAR)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Diftongii ue și ie se pronunță într-o singură silabă: *cuello* (KUEio), *pierna* (PIERna), *vuelta* (BUELta)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Litera h nu se pronunță: *hondo* (ONdo), *hacer* (aTHER)."
-      }
-     ]
-    }
-   ]
-  },
-  {
    "key": "gramatika",
    "title": "Gramatică",
    "groups": [
@@ -611,6 +585,32 @@
        "id": "g10.4",
        "es": "el obrero — la obrera — las obreras",
        "lv": "muncitor — muncitoare — muncitoare"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunție",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "În Spania, litera z se pronunță th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKIERda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Litera g înainte de e și i se pronunță h: *gimnasia* (himNAsia), *girar* (hiRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Diftongii ue și ie se pronunță într-o singură silabă: *cuello* (KUEio), *pierna* (PIERna), *vuelta* (BUELta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Litera h nu se pronunță: *hondo* (ONdo), *hacer* (aTHER)."
       }
      ]
     }

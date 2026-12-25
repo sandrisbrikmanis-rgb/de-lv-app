@@ -346,32 +346,6 @@
    ]
   },
   {
-   "key": "izruna",
-   "title": "Kiejtés",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "A z betűt Spanyolországban th-nak ejtik: *cabeza* (káBEthá), *brazo* (BRÁtho), *izquierda* (ithKJERdá)."
-      },
-      {
-       "id": "i.2",
-       "lv": "A g betűt e és i előtt h-nak ejtjük: *gimnasia* (himNÁszjá), *girar* (hiRÁR)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Az ue és ie kettőshangzót egy szótagban ejtjük: *cuello* (KUEjo), *pierna* (PJERná), *vuelta* (BUELtá)."
-      },
-      {
-       "id": "i.4",
-       "lv": "A h betűt nem ejtjük ki: *hondo* (ONdo), *hacer* (áTHER)."
-      }
-     ]
-    }
-   ]
-  },
-  {
    "key": "gramatika",
    "title": "Nyelvtan",
    "groups": [
@@ -611,6 +585,32 @@
        "id": "g10.4",
        "es": "el obrero — la obrera — las obreras",
        "lv": "a munkás — a munkásnő — a munkásnők"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kiejtés",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "A z betűt Spanyolországban th-nak ejtik: *cabeza* (káBEthá), *brazo* (BRÁtho), *izquierda* (ithKJERdá)."
+      },
+      {
+       "id": "i.2",
+       "lv": "A g betűt e és i előtt h-nak ejtjük: *gimnasia* (himNÁszjá), *girar* (hiRÁR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Az ue és ie kettőshangzót egy szótagban ejtjük: *cuello* (KUEjo), *pierna* (PJERná), *vuelta* (BUELtá)."
+      },
+      {
+       "id": "i.4",
+       "lv": "A h betűt nem ejtjük ki: *hondo* (ONdo), *hacer* (áTHER)."
       }
      ]
     }

@@ -346,32 +346,6 @@
    ]
   },
   {
-   "key": "izruna",
-   "title": "Prononciation",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "En Espagne, la lettre z se prononce th : *cabeza* (ka-BÉ-tha), *brazo* (BRA-tho), *izquierda* (ith-KYÈR-da)."
-      },
-      {
-       "id": "i.2",
-       "lv": "La lettre g devant e et i se prononce kh : *gimnasia* (khimm-NA-sya), *girar* (khi-RAR)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Les diphtongues ue et ie se prononcent en une seule syllabe : *cuello* (KOUÉ-yo), *pierna* (PYÈR-na), *vuelta* (BOUÈL-ta)."
-      },
-      {
-       "id": "i.4",
-       "lv": "La lettre h ne se prononce pas : *hondo* (ONN-do), *hacer* (a-THÈR)."
-      }
-     ]
-    }
-   ]
-  },
-  {
    "key": "gramatika",
    "title": "Grammaire",
    "groups": [
@@ -611,6 +585,32 @@
        "id": "g10.4",
        "es": "el obrero — la obrera — las obreras",
        "lv": "l’ouvrier — l’ouvrière — les ouvrières"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Prononciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "En Espagne, la lettre z se prononce th : *cabeza* (ka-BÉ-tha), *brazo* (BRA-tho), *izquierda* (ith-KYÈR-da)."
+      },
+      {
+       "id": "i.2",
+       "lv": "La lettre g devant e et i se prononce kh : *gimnasia* (khimm-NA-sya), *girar* (khi-RAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Les diphtongues ue et ie se prononcent en une seule syllabe : *cuello* (KOUÉ-yo), *pierna* (PYÈR-na), *vuelta* (BOUÈL-ta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "La lettre h ne se prononce pas : *hondo* (ONN-do), *hacer* (a-THÈR)."
       }
      ]
     }

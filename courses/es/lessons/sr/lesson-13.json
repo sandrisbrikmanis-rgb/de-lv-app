@@ -346,32 +346,6 @@
    ]
   },
   {
-   "key": "izruna",
-   "title": "Izgovor",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Slovo z se u Španiji izgovara kao th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKJERda)."
-      },
-      {
-       "id": "i.2",
-       "lv": "Slovo g ispred e ili i izgovara se kao h: *gimnasia* (himNAsja), *girar* (hiRAR)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Diftonzi ue i ie izgovaraju se u jednom slogu: *cuello* (KUEjo), *pierna* (PJERna), *vuelta* (BUELta)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Slovo h se ne izgovara: *hondo* (ONdo), *hacer* (aTHER)."
-      }
-     ]
-    }
-   ]
-  },
-  {
    "key": "gramatika",
    "title": "Gramatika",
    "groups": [
@@ -611,6 +585,32 @@
        "id": "g10.4",
        "es": "el obrero — la obrera — las obreras",
        "lv": "radnik — radnica — radnice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovor",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Slovo z se u Španiji izgovara kao th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKJERda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Slovo g ispred e ili i izgovara se kao h: *gimnasia* (himNAsja), *girar* (hiRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Diftonzi ue i ie izgovaraju se u jednom slogu: *cuello* (KUEjo), *pierna* (PJERna), *vuelta* (BUELta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Slovo h se ne izgovara: *hondo* (ONdo), *hacer* (aTHER)."
       }
      ]
     }

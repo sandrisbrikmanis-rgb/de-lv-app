@@ -346,32 +346,6 @@
    ]
   },
   {
-   "key": "izruna",
-   "title": "Pronunciation",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "In Spain the letter z is pronounced like th: *cabeza* (kah-BEH-thah), *brazo* (BRAH-thoh), *izquierda* (eeth-KYEHR-dah)."
-      },
-      {
-       "id": "i.2",
-       "lv": "The letter g before e and i is pronounced like h: *gimnasia* (heem-NAH-syah), *girar* (hee-RAHR)."
-      },
-      {
-       "id": "i.3",
-       "lv": "The diphthongs ue and ie are pronounced in one syllable: *cuello* (KWEH-yoh), *pierna* (PYEHR-nah), *vuelta* (BWEL-tah)."
-      },
-      {
-       "id": "i.4",
-       "lv": "The letter h is not pronounced: *hondo* (ON-doh), *hacer* (ah-THEHR)."
-      }
-     ]
-    }
-   ]
-  },
-  {
    "key": "gramatika",
    "title": "Grammar",
    "groups": [
@@ -611,6 +585,32 @@
        "id": "g10.4",
        "es": "el obrero — la obrera — las obreras",
        "lv": "worker (man) — worker (woman) — workers (women)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "In Spain the letter z is pronounced like th: *cabeza* (kah-BEH-thah), *brazo* (BRAH-thoh), *izquierda* (eeth-KYEHR-dah)."
+      },
+      {
+       "id": "i.2",
+       "lv": "The letter g before e and i is pronounced like h: *gimnasia* (heem-NAH-syah), *girar* (hee-RAHR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "The diphthongs ue and ie are pronounced in one syllable: *cuello* (KWEH-yoh), *pierna* (PYEHR-nah), *vuelta* (BWEL-tah)."
+      },
+      {
+       "id": "i.4",
+       "lv": "The letter h is not pronounced: *hondo* (ON-doh), *hacer* (ah-THEHR)."
       }
      ]
     }

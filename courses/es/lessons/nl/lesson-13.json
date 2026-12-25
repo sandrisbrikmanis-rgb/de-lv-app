@@ -346,32 +346,6 @@
    ]
   },
   {
-   "key": "izruna",
-   "title": "Uitspraak",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "De letter z spreek je in Spanje uit als th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (iethKJERda)."
-      },
-      {
-       "id": "i.2",
-       "lv": "De letter g vóór e en i spreek je uit als ch: *gimnasia* (chiemNAs’ja), *girar* (chieRAR)."
-      },
-      {
-       "id": "i.3",
-       "lv": "De tweeklanken ue en ie spreek je in één lettergreep uit: *cuello* (KWEjo), *pierna* (PJERna), *vuelta* (BWELta)."
-      },
-      {
-       "id": "i.4",
-       "lv": "De letter h spreek je niet uit: *hondo* (ONdo), *hacer* (aTHER)."
-      }
-     ]
-    }
-   ]
-  },
-  {
    "key": "gramatika",
    "title": "Grammatica",
    "groups": [
@@ -611,6 +585,32 @@
        "id": "g10.4",
        "es": "el obrero — la obrera — las obreras",
        "lv": "arbeider — arbeidster — arbeidsters"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uitspraak",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De letter z spreek je in Spanje uit als th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (iethKJERda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De letter g vóór e en i spreek je uit als ch: *gimnasia* (chiemNAs’ja), *girar* (chieRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De tweeklanken ue en ie spreek je in één lettergreep uit: *cuello* (KWEjo), *pierna* (PJERna), *vuelta* (BWELta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De letter h spreek je niet uit: *hondo* (ONdo), *hacer* (aTHER)."
       }
      ]
     }

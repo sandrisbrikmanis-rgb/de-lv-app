@@ -346,32 +346,6 @@
    ]
   },
   {
-   "key": "izruna",
-   "title": "Shqiptimi",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Shkronja z në Spanjë shqiptohet si th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKJERda)."
-      },
-      {
-       "id": "i.2",
-       "lv": "Shkronja g para e dhe i shqiptohet si h: *gimnasia* (himNAsja), *girar* (hiRAR)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Diftongjet ue dhe ie shqiptohen në një rrokje: *cuello* (KUEjo), *pierna* (PJERna), *vuelta* (BUELta)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Shkronja h nuk shqiptohet: *hondo* (ONdo), *hacer* (aTHER)."
-      }
-     ]
-    }
-   ]
-  },
-  {
    "key": "gramatika",
    "title": "Gramatika",
    "groups": [
@@ -611,6 +585,32 @@
        "id": "g10.4",
        "es": "el obrero — la obrera — las obreras",
        "lv": "punëtori — punëtorja — punëtoret"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shkronja z në Spanjë shqiptohet si th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKJERda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronja g para e dhe i shqiptohet si h: *gimnasia* (himNAsja), *girar* (hiRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Diftongjet ue dhe ie shqiptohen në një rrokje: *cuello* (KUEjo), *pierna* (PJERna), *vuelta* (BUELta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Shkronja h nuk shqiptohet: *hondo* (ONdo), *hacer* (aTHER)."
       }
      ]
     }

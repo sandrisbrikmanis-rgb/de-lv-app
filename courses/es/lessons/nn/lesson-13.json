@@ -346,32 +346,6 @@
    ]
   },
   {
-   "key": "izruna",
-   "title": "Uttale",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Bokstaven z blir i Spania uttala som th: *cabeza* (kaBEtha), *brazo* (BRAthå), *izquierda* (ithKIERda)."
-      },
-      {
-       "id": "i.2",
-       "lv": "Bokstaven g framfor e og i blir uttala som h: *gimnasia* (himNAsia), *girar* (hiRAR)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Diftongane ue og ie blir uttala i éi staving: *cuello* (KOEjå), *pierna* (PIERna), *vuelta* (BOELta)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Bokstaven h er stum: *hondo* (ÅNdå), *hacer* (aTHER)."
-      }
-     ]
-    }
-   ]
-  },
-  {
    "key": "gramatika",
    "title": "Grammatikk",
    "groups": [
@@ -611,6 +585,32 @@
        "id": "g10.4",
        "es": "el obrero — la obrera — las obreras",
        "lv": "arbeidaren — arbeidaren (kvinne) — arbeidarane (kvinner)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstaven z blir i Spania uttala som th: *cabeza* (kaBEtha), *brazo* (BRAthå), *izquierda* (ithKIERda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstaven g framfor e og i blir uttala som h: *gimnasia* (himNAsia), *girar* (hiRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Diftongane ue og ie blir uttala i éi staving: *cuello* (KOEjå), *pierna* (PIERna), *vuelta* (BOELta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstaven h er stum: *hondo* (ÅNdå), *hacer* (aTHER)."
       }
      ]
     }

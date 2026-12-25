@@ -346,32 +346,6 @@
    ]
   },
   {
-   "key": "izruna",
-   "title": "Uttale",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Bokstaven z uttales i Spania som th: *cabeza* (kaBEtha), *brazo* (BRAthå), *izquierda* (ithKIERda)."
-      },
-      {
-       "id": "i.2",
-       "lv": "Bokstaven g foran e og i uttales som h: *gimnasia* (himNAsia), *girar* (hiRAR)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Diftongene ue og ie uttales i én stavelse: *cuello* (KOEjå), *pierna* (PJERna), *vuelta* (BOELta)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Bokstaven h uttales ikke: *hondo* (ÅNdå), *hacer* (aTHER)."
-      }
-     ]
-    }
-   ]
-  },
-  {
    "key": "gramatika",
    "title": "Grammatikk",
    "groups": [
@@ -611,6 +585,32 @@
        "id": "g10.4",
        "es": "el obrero — la obrera — las obreras",
        "lv": "arbeideren — den kvinnelige arbeideren — de kvinnelige arbeiderne"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstaven z uttales i Spania som th: *cabeza* (kaBEtha), *brazo* (BRAthå), *izquierda* (ithKIERda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstaven g foran e og i uttales som h: *gimnasia* (himNAsia), *girar* (hiRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Diftongene ue og ie uttales i én stavelse: *cuello* (KOEjå), *pierna* (PJERna), *vuelta* (BOELta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstaven h uttales ikke: *hondo* (ÅNdå), *hacer* (aTHER)."
       }
      ]
     }

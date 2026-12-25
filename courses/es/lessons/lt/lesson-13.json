@@ -346,32 +346,6 @@
    ]
   },
   {
-   "key": "izruna",
-   "title": "Tarimas",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Raidė z Ispanijoje tariama kaip th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKJERda)."
-      },
-      {
-       "id": "i.2",
-       "lv": "Raidė g prieš e ir i tariama kaip ch: *gimnasia* (chimNAsja), *girar* (chiRAR)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Dvibalsiai ue ir ie tariami vienu skiemeniu: *cuello* (KUEjo), *pierna* (PJERna), *vuelta* (BUELta)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Raidė h netariama: *hondo* (ONdo), *hacer* (aTHER)."
-      }
-     ]
-    }
-   ]
-  },
-  {
    "key": "gramatika",
    "title": "Gramatika",
    "groups": [
@@ -611,6 +585,32 @@
        "id": "g10.4",
        "es": "el obrero — la obrera — las obreras",
        "lv": "darbininkas — darbininkė — darbininkės"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Tarimas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Raidė z Ispanijoje tariama kaip th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKJERda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Raidė g prieš e ir i tariama kaip ch: *gimnasia* (chimNAsja), *girar* (chiRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Dvibalsiai ue ir ie tariami vienu skiemeniu: *cuello* (KUEjo), *pierna* (PJERna), *vuelta* (BUELta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Raidė h netariama: *hondo* (ONdo), *hacer* (aTHER)."
       }
      ]
     }

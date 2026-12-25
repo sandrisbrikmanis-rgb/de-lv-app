@@ -346,32 +346,6 @@
    ]
   },
   {
-   "key": "izruna",
-   "title": "Aussprache",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Den Buchstaben z spricht man in Spanien wie th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKJERda)."
-      },
-      {
-       "id": "i.2",
-       "lv": "Den Buchstaben g spricht man vor e und i wie ch in „Bach“: *gimnasia* (chimNAssja), *girar* (chiRAR)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Die Diphthonge ue und ie spricht man in einer Silbe: *cuello* (KUÉjo), *pierna* (PJERna), *vuelta* (BUÉLta)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Den Buchstaben h spricht man nicht: *hondo* (ONdo), *hacer* (aTHER)."
-      }
-     ]
-    }
-   ]
-  },
-  {
    "key": "gramatika",
    "title": "Grammatik",
    "groups": [
@@ -611,6 +585,32 @@
        "id": "g10.4",
        "es": "el obrero — la obrera — las obreras",
        "lv": "der Arbeiter — die Arbeiterin — die Arbeiterinnen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprache",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Den Buchstaben z spricht man in Spanien wie th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKJERda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Den Buchstaben g spricht man vor e und i wie ch in „Bach“: *gimnasia* (chimNAssja), *girar* (chiRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Die Diphthonge ue und ie spricht man in einer Silbe: *cuello* (KUÉjo), *pierna* (PJERna), *vuelta* (BUÉLta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Den Buchstaben h spricht man nicht: *hondo* (ONdo), *hacer* (aTHER)."
       }
      ]
     }

@@ -346,32 +346,6 @@
    ]
   },
   {
-   "key": "izruna",
-   "title": "Izruna",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Burtu z Spānijā izrunā kā th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKJERda)."
-      },
-      {
-       "id": "i.2",
-       "lv": "Burtus g pirms e un i izrunā kā h: *gimnasia* (himNAsja), *girar* (hiRAR)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Divskaņus ue un ie izrunā vienā zilbē: *cuello* (KUEjo), *pierna* (PJERna), *vuelta* (BUELta)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Burtu h neizrunā: *hondo* (ONdo), *hacer* (aTHER)."
-      }
-     ]
-    }
-   ]
-  },
-  {
    "key": "gramatika",
    "title": "Gramatika",
    "groups": [
@@ -611,6 +585,32 @@
        "id": "g10.4",
        "es": "el obrero — la obrera — las obreras",
        "lv": "strādnieks — strādniece — strādnieces"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Burtu z Spānijā izrunā kā th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKJERda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Burtus g pirms e un i izrunā kā h: *gimnasia* (himNAsja), *girar* (hiRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Divskaņus ue un ie izrunā vienā zilbē: *cuello* (KUEjo), *pierna* (PJERna), *vuelta* (BUELta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Burtu h neizrunā: *hondo* (ONdo), *hacer* (aTHER)."
       }
      ]
     }

@@ -346,32 +346,6 @@
    ]
   },
   {
-   "key": "izruna",
-   "title": "Aussprooch",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "De Buschtaf z gëtt a Spuenien ausgeschwat wéi th: *cabeza* (kaBÉtha), *brazo* (BRAtho), *izquierda* (ithKJÉRda)."
-      },
-      {
-       "id": "i.2",
-       "lv": "De Buschtaf g gëtt virun e an i ausgeschwat wéi ch a „Buch“: *gimnasia* (chimNAssja), *girar* (chiRAR)."
-      },
-      {
-       "id": "i.3",
-       "lv": "D’Diphthongen ue an ie ginn an enger Silb ausgeschwat: *cuello* (KUÉjo), *pierna* (PJÉRna), *vuelta* (BUÉLta)."
-      },
-      {
-       "id": "i.4",
-       "lv": "De Buschtaf h gëtt net ausgeschwat: *hondo* (ONdo), *hacer* (aTHÉR)."
-      }
-     ]
-    }
-   ]
-  },
-  {
    "key": "gramatika",
    "title": "Grammaire",
    "groups": [
@@ -611,6 +585,32 @@
        "id": "g10.4",
        "es": "el obrero — la obrera — las obreras",
        "lv": "den Aarbechter — d’Aarbechterin — d’Aarbechterinnen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De Buschtaf z gëtt a Spuenien ausgeschwat wéi th: *cabeza* (kaBÉtha), *brazo* (BRAtho), *izquierda* (ithKJÉRda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De Buschtaf g gëtt virun e an i ausgeschwat wéi ch a „Buch“: *gimnasia* (chimNAssja), *girar* (chiRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "D’Diphthongen ue an ie ginn an enger Silb ausgeschwat: *cuello* (KUÉjo), *pierna* (PJÉRna), *vuelta* (BUÉLta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De Buschtaf h gëtt net ausgeschwat: *hondo* (ONdo), *hacer* (aTHÉR)."
       }
      ]
     }

@@ -346,32 +346,6 @@
    ]
   },
   {
-   "key": "izruna",
-   "title": "Izgovorjava",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Črka z se v Španiji izgovarja kot th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKJERda)."
-      },
-      {
-       "id": "i.2",
-       "lv": "Črka g se pred e in i izgovarja kot h: *gimnasia* (himNAsja), *girar* (hiRAR)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Dvoglasnika ue in ie se izgovarjata v enem zlogu: *cuello* (KUEjo), *pierna* (PJERna), *vuelta* (BUELta)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Črka h se ne izgovarja: *hondo* (ONdo), *hacer* (aTHER)."
-      }
-     ]
-    }
-   ]
-  },
-  {
    "key": "gramatika",
    "title": "Slovnica",
    "groups": [
@@ -611,6 +585,32 @@
        "id": "g10.4",
        "es": "el obrero — la obrera — las obreras",
        "lv": "delavec — delavka — delavke"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovorjava",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Črka z se v Španiji izgovarja kot th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKJERda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Črka g se pred e in i izgovarja kot h: *gimnasia* (himNAsja), *girar* (hiRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Dvoglasnika ue in ie se izgovarjata v enem zlogu: *cuello* (KUEjo), *pierna* (PJERna), *vuelta* (BUELta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Črka h se ne izgovarja: *hondo* (ONdo), *hacer* (aTHER)."
       }
      ]
     }

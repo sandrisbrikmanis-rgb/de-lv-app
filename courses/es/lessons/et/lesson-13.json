@@ -346,32 +346,6 @@
    ]
   },
   {
-   "key": "izruna",
-   "title": "Hääldus",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Tähte z hääldatakse Hispaanias nagu th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKJERda)."
-      },
-      {
-       "id": "i.2",
-       "lv": "Tähte g hääldatakse e ja i ees nagu h: *gimnasia* (himNAsja), *girar* (hiRAR)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Diftonge ue ja ie hääldatakse ühes silbis: *cuello* (KUEjo), *pierna* (PJERna), *vuelta* (BUELta)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Tähte h ei hääldata: *hondo* (ONdo), *hacer* (aTHER)."
-      }
-     ]
-    }
-   ]
-  },
-  {
    "key": "gramatika",
    "title": "Grammatika",
    "groups": [
@@ -611,6 +585,32 @@
        "id": "g10.4",
        "es": "el obrero — la obrera — las obreras",
        "lv": "tööline — naistööline — naistöölised"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hääldus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Tähte z hääldatakse Hispaanias nagu th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKJERda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Tähte g hääldatakse e ja i ees nagu h: *gimnasia* (himNAsja), *girar* (hiRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Diftonge ue ja ie hääldatakse ühes silbis: *cuello* (KUEjo), *pierna* (PJERna), *vuelta* (BUELta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Tähte h ei hääldata: *hondo* (ONdo), *hacer* (aTHER)."
       }
      ]
     }

@@ -38,9 +38,11 @@ for (const l of langs) {
   const sec = k => { for (const x of lessons) for (const s of x.sections) if (s.key === k) return s.title; throw Error(l + k); };
   ui.grammar = sec('gramatika'); ui.pronunciation = sec('izruna');
   const save = (n, d) => fs.writeFileSync(`${out}/data/${n}.js`, 'window.ES_KURSS=' + JSON.stringify(d) + ';\n');
-  save(l, { l, v: 'es', ui, pages, lessons, gram });
+  // kā vācu kursā: dialogi, lasāmie teksti un 1. nodarbības piemēri tikai spāniski (tulkojums paliek avota failos pārbaudei)
+  const tikaiEs = d => { for (const s of d.sections) for (const g of s.groups) for (const i of g.items) if (/^(dialogi|teksts)$/.test(s.key) || (s.key === 'verbi' && /^p\./.test(i.id))) { if (!i.es) throw Error(l + ' ' + i.id); delete i.lv; } return d; };
+  save(l, { l, v: 'es', ui, pages, lessons: lessons.map(d => tikaiEs(JSON.parse(JSON.stringify(d)))), gram });
   const note = mx.note(l);
-  save(l + '-mx', { l, v: 'mx', ui, pages: Object.fromEntries(Object.entries(pages).map(([k, d]) => [k, mx.lesson(l, 'page-' + k, d)])), lessons: lessons.map((d, i) => mx.lesson(l, `lesson-${String(i + 1).padStart(2, '0')}`, d)), gram: gram.map((d, i) => mx.gram(String(i + 1).padStart(2, '0'), d, note)) });
+  save(l + '-mx', { l, v: 'mx', ui, pages: Object.fromEntries(Object.entries(pages).map(([k, d]) => [k, mx.lesson(l, 'page-' + k, d)])), lessons: lessons.map((d, i) => tikaiEs(mx.lesson(l, `lesson-${String(i + 1).padStart(2, '0')}`, d))), gram: gram.map((d, i) => mx.gram(String(i + 1).padStart(2, '0'), d, note)) });
   if (l === langs[langs.length - 1] && mx.unused().length) throw Error('Meksikas slānī neizmantots: ' + mx.unused().join(' | '));
 }
 for (const f of ['style.css', 'mobile-home.css']) fs.copyFileSync(path.join(R, f), `${out}/${f}`);

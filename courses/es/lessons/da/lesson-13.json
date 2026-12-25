@@ -346,32 +346,6 @@
    ]
   },
   {
-   "key": "izruna",
-   "title": "Udtale",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "I Spanien udtales z som th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKIERda)."
-      },
-      {
-       "id": "i.2",
-       "lv": "Bogstavet g foran e og i udtales som h: *gimnasia* (himNAsia), *girar* (hiRAR)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Diftongerne ue og ie udtales i én stavelse: *cuello* (KUÆjo), *pierna* (PJERna), *vuelta* (BUELta)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Bogstavet h er stumt: *hondo* (ONdo), *hacer* (aTHER)."
-      }
-     ]
-    }
-   ]
-  },
-  {
    "key": "gramatika",
    "title": "Grammatik",
    "groups": [
@@ -611,6 +585,32 @@
        "id": "g10.4",
        "es": "el obrero — la obrera — las obreras",
        "lv": "arbejder — arbejderske — arbejdersker"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Udtale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "I Spanien udtales z som th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKIERda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bogstavet g foran e og i udtales som h: *gimnasia* (himNAsia), *girar* (hiRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Diftongerne ue og ie udtales i én stavelse: *cuello* (KUÆjo), *pierna* (PJERna), *vuelta* (BUELta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bogstavet h er stumt: *hondo* (ONdo), *hacer* (aTHER)."
       }
      ]
     }

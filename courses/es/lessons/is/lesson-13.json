@@ -346,32 +346,6 @@
    ]
   },
   {
-   "key": "izruna",
-   "title": "Framburður",
-   "groups": [
-    {
-     "items": [
-      {
-       "id": "i.1",
-       "lv": "Á Spáni er stafurinn z borinn fram eins og þ: *cabeza* (kaBEþa), *brazo* (BRAþo), *izquierda* (íþKJERda)."
-      },
-      {
-       "id": "i.2",
-       "lv": "Stafurinn g á undan e og i er borinn fram eins og h: *gimnasia* (hímNAsja), *girar* (híRAR)."
-      },
-      {
-       "id": "i.3",
-       "lv": "Tvíhljóðin ue og ie eru borin fram í einu atkvæði: *cuello* (KÚEjo), *pierna* (PJER-na), *vuelta* (BÚELta)."
-      },
-      {
-       "id": "i.4",
-       "lv": "Stafurinn h er ekki borinn fram: *hondo* (ONdo), *hacer* (aÞER)."
-      }
-     ]
-    }
-   ]
-  },
-  {
    "key": "gramatika",
    "title": "Málfræði",
    "groups": [
@@ -611,6 +585,32 @@
        "id": "g10.4",
        "es": "el obrero — la obrera — las obreras",
        "lv": "verkamaðurinn — verkakonan — verkakonurnar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Á Spáni er stafurinn z borinn fram eins og þ: *cabeza* (kaBEþa), *brazo* (BRAþo), *izquierda* (íþKJERda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Stafurinn g á undan e og i er borinn fram eins og h: *gimnasia* (hímNAsja), *girar* (híRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Tvíhljóðin ue og ie eru borin fram í einu atkvæði: *cuello* (KÚEjo), *pierna* (PJER-na), *vuelta* (BÚELta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Stafurinn h er ekki borinn fram: *hondo* (ONdo), *hacer* (aÞER)."
       }
      ]
     }
