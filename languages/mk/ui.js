@@ -2,12 +2,12 @@ window.LANGUAGE_UI_STRINGS = {
   "__langCode": "mk",
   "splash": {
     "title": "Германски јазик",
-    "subtitle": "Учи германски",
+    "subtitle": "Учете германски",
     "ariaLabel": "Вчитување"
   },
   "languageSelect": {
     "title": "Изберете јазик",
-    "footer": "Учи германски",
+    "footer": "Учете германски",
     "ariaLabel": "Избор на јазик"
   },
   "app": {
@@ -51,13 +51,13 @@ window.LANGUAGE_UI_STRINGS = {
     "unwantedWords": "Непотребни зборови",
     "knownWords": "Познати",
     "knownWithCount": "Познати ({count})",
-    "markMastered": "100% знам",
+    "markMastered": "Знам 100%",
     "shuffleVerbs": "Измешај ги глаголите",
-    "restartSession": "🔄 Повторете ја сесијата повторно",
-    "markSessionLearned": "🏅 Означете ја сесијата како научена",
-    "chooseAnotherGroup": "Изберете друга група",
+    "restartSession": "🔄 Повтори ја сесијата",
+    "markSessionLearned": "🏅 Означи ја сесијата како научена",
+    "chooseAnotherGroup": "Избери друга група",
     "listen": "Слушај",
-    "listenPlural": "Слушајте ја множина",
+    "listenPlural": "Слушај ја множината",
     "listenWithWord": "Слушај: {word}",
     "autoplayOn": "Автоматскиот изговор е вклучен",
     "autoplayOff": "Автоматскиот изговор е исклучен",
@@ -66,8 +66,8 @@ window.LANGUAGE_UI_STRINGS = {
     "autoplayAriaOff": "{label} (автоматски: исклучено)",
     "disableAutoplay": "Исклучи го автоматскиот изговор",
     "enableAutoplay": "Вклучи го автоматскиот изговор",
-    "markUnwanted": "Означете како непотребно",
-    "masteredWords": "100% познато"
+    "markUnwanted": "Означи како непотребен",
+    "masteredWords": "100% познати"
   },
   "tools": {
     "problemShort": "Проблематични",
@@ -82,17 +82,17 @@ window.LANGUAGE_UI_STRINGS = {
     "intense": "Интензивен"
   },
   "direction": {
-    "deToNative": "🔄 ОД ➔ {code}",
+    "deToNative": "🔄 DE ➔ {code}",
     "nativeToDe": "🔄 {code} ➔ DE"
   },
   "hints": {
     "tapToReveal": "Допрете ја картичката за да го видите преводот.",
     "chooseNextStep": "Изберете што да правите следно.",
-    "chooseModeOrReturn": "Изберете друг режим или вратете се за да повторите подоцна.",
-    "trainingCard": "Лист за вежбање {title}"
+    "chooseModeOrReturn": "Изберете друг режим или вратете се подоцна за повторување.",
+    "trainingCard": "Картичка за вежбање: {title}"
   },
   "card": {
-    "pluralLabel": "Lm.",
+    "pluralLabel": "Мн.",
     "spelling": "Правопис",
     "spellingVerbs": "Правопис · Глаголи",
     "verbsShuffleTraining": "Глаголи · Мешана вежба",
@@ -100,7 +100,7 @@ window.LANGUAGE_UI_STRINGS = {
     "sessionComplete": "Сесијата заврши!",
     "sessionLabel": "Сесија",
     "lastSessionLabel": "Последна сесија",
-    "problemLabel": "Проблематично",
+    "problemLabel": "Проблематични",
     "levelCompleteTitle": "Прекрасно! Нивото {label} е завршено! 🎉",
     "levelCompleteDesc": "Ги совладавте сите зборови во оваа група. Време е да го направите следниот чекор!",
     "noActiveWords": "Нема активни зборови во оваа група.",
@@ -128,56 +128,56 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "notices": {
     "chooseNextGroup": "Изберете ја следната група од главното мени.",
-    "sessionReloaded": "Сесијата беше повторно вчитана во мешан редослед.",
-    "sessionMovedToKnown": "Зборовите од седницата се преместени во познати.",
+    "sessionReloaded": "Сесијата е повторно вчитана во измешан редослед.",
+    "sessionMovedToKnown": "Зборовите од сесијата се преместени меѓу познатите.",
     "verbShuffleOn": "Мешањето глаголи е вклучено.",
     "verbShuffleOff": "Мешањето глаголи е исклучено.",
     "spellingOn": "Режимот за правопис е вклучен.",
     "spellingOff": "Режимот за правопис е исклучен.",
-    "showingKnown": "Покажуваме познати книги.",
-    "problemModeOff": "Режимот на проблематичен збор е оневозможен.",
-    "showingProblems": "Покажуваме проблематични зборови.",
-    "noProblems": "Без проблем зборови.",
-    "errorLevelReduced": "Стапката на грешка е намалена.",
-    "movedToKnown": "Зборот е преместен во славни!",
-    "problemsFinishedMoved": "Усовршени проблематични зборови. Зборот е преместен во славни!",
-    "lastSessionDone": "Продолжете со последната завршена сесија.",
+    "showingKnown": "Ги прикажуваме познатите картички.",
+    "problemModeOff": "Режимот за проблематични зборови е исклучен.",
+    "showingProblems": "Ги прикажуваме проблематичните зборови.",
+    "noProblems": "Нема проблематични зборови.",
+    "errorLevelReduced": "Нивото на грешка е намалено.",
+    "movedToKnown": "Зборот е преместен меѓу познатите!",
+    "problemsFinishedMoved": "Проблематичните зборови се научени. Зборот е преместен меѓу познатите!",
+    "lastSessionDone": "Повторувањето на последната сесија е завршено.",
     "continueLastSession": "Продолжуваме со повторување на последната сесија.",
-    "knownReviewDone": "Прегледот на познатите зборови е завршен.",
-    "continueKnownReview": "Постојано повторуваме познати зборови.",
+    "knownReviewDone": "Повторувањето на познатите зборови е завршено.",
+    "continueKnownReview": "Продолжуваме со повторување на познатите зборови.",
     "noVerbToMark": "Нема глаголи за означување.",
     "verbMarkedKnown": "Глаголот е означен како познат.",
-    "noCardToMark": "Нема бодови.",
+    "noCardToMark": "Нема картички за означување.",
     "markedKnown": "Означено како познато.",
-    "noCard": "Нема бодови.",
-    "answerRevealed": "Одговорот се открива. Зборот останува на состанокот.",
-    "returnedToStudy": "Назад во режим на обука.",
-    "leftInProblems": "Остана во проблематичната група.",
-    "leftForReview": "Нека се случи повторно.",
+    "noCard": "Нема картичка за означување.",
+    "answerRevealed": "Одговорот е откриен. Зборот останува во сесијата.",
+    "returnedToStudy": "Назад во режим на учење.",
+    "leftInProblems": "Остана во групата со проблематични зборови.",
+    "leftForReview": "Оставено за повторување.",
     "showingTimeReview": "Се прикажува: {label}.",
     "continueTimeReview": "Продолжуваме: {label}.",
     "enterAnswerFirst": "Прво внесете го точниот одговор и допрете „Провери“.",
-    "noCardForMastered": "Нема познати картички за додавање на 100%.",
-    "addedMastered": "Зборот е додаден на 100% познат.",
-    "alreadyMastered": "Зборот сега е во 100% познатата листа.",
+    "noCardForMastered": "Нема картичка за додавање меѓу 100% познатите.",
+    "addedMastered": "Зборот е додаден меѓу 100% познатите.",
+    "alreadyMastered": "Зборот веќе е во листата на 100% познати зборови.",
     "noCardForUnwanted": "Нема картичка за означување како непотребна.",
     "markedUnwanted": "Зборот е означен како непотребен.",
-    "loadFailed": "Нема вчитани картички. Освежете ја страницата или проверете ја достапноста на датотеките со податоци.",
-    "noCompletedSession": "Нема завршени сесии за продолжување.",
-    "showingLastSession": "Ви ја претставуваме последната завршена сесија.",
+    "loadFailed": "Картичките не можеа да се вчитаат. Повторно вчитајте ја страницата или проверете дали сите датотеки со податоци се достапни.",
+    "noCompletedSession": "Нема завршени сесии за повторување.",
+    "showingLastSession": "Ја прикажуваме последната завршена сесија.",
     "sessionArchivedNext": "Последната сесија е означена како научена. Следната сесија е вчитана.",
     "sessionArchived": "Последната сесија е означена како научена."
   },
   "review": {
     "weekLabel": "Неделен преглед",
-    "weekEmpty": "За неделниот преглед не се научија зборови.",
+    "weekEmpty": "Нема научени зборови за неделниот преглед.",
     "weekDone": "Неделниот преглед е завршен.",
     "weekCount": "Научени зборови оваа недела: {count}",
     "monthLabel": "Месечен преглед",
     "monthEmpty": "Нема научени зборови за месечниот преглед.",
     "monthDone": "Месечниот преглед е завршен.",
     "monthCount": "Научени зборови овој месец: {count}",
-    "knownReviewDone": "Прегледот на познатите зборови е завршен."
+    "knownReviewDone": "Повторувањето на познатите зборови е завршено."
   },
   "lists": {
     "noUnwanted": "Нема непотребни зборови.",
@@ -185,13 +185,13 @@ window.LANGUAGE_UI_STRINGS = {
     "noMastered": "Нема 100% познати зборови."
   },
   "restore": {
-    "ariaLabel": "Потврдете бришење на целиот напредок",
+    "ariaLabel": "Потврдете го бришењето на целиот напредок",
     "warning": "Внимание! Целиот напредок во учењето и историјата на зборовите ќе бидат трајно избришани."
   },
   "info": {
     "title": "Како функционира?",
     "directionTitle": "Насока на преводот",
-    "directionBody": "Допрете за да префрлите меѓу <strong>DE→{code}</strong> и <strong>{code}→DE</strong>.",
+    "directionBody": "Допрете за да се префрлите меѓу <strong>DE→{code}</strong> и <strong>{code}→DE</strong>.",
     "problemTitle": "Проблематични зборови",
     "problemBody": "Допрете <strong>Проблематични</strong> за да ги вежбате зборовите во кои сте згрешиле. „Не знам“ го додава зборот на оваа листа; во овој режим „Знам“ го намалува нивото на грешка.",
     "spellingTitle": "Правопис",
@@ -209,8 +209,8 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "extra": {
     "wordManagement": "Управување со зборови",
-    "statistics": "статистички",
-    "settings": "поставувања"
+    "statistics": "Статистика",
+    "settings": "Поставки"
   },
   "settings": {
     "appLanguage": "Јазик на апликацијата",
@@ -247,41 +247,41 @@ window.LANGUAGE_UI_STRINGS = {
     "vowelsDesc": "Долги и кратки самогласки со примери.",
     "consonantsTitle": "Согласки и комбинации на букви",
     "consonantsDesc": "Најважните согласки за почетници.",
-    "lessonProgress": "Лекција {lesson} · Преведи: {current} / {total}",
+    "lessonProgress": "Лекција {lesson} · Преведете: {current} / {total}",
     "exerciseProgress": "Лекција {lesson} · Вежба",
     "sections": {
       "grammar": "Граматика",
-      "exercise": "Вежбајте",
-      "translate": "Преведувач",
+      "exercise": "Вежба",
+      "translate": "Превод",
       "exerciseCombined": "Übung / Вежба",
       "dialogues": "Дијалози / реченици",
       "words": "Зборови",
-      "names": "Имиња",
+      "names": "Сопствени имиња",
       "reading": "Текст / читање"
     },
     "hints": {
       "tapToRevealAnswer": "Допрете ја картичката за да го видите одговорот.",
-      "tapToContinue": "Допрете картичка за да продолжите.",
-      "tapToRevealGerman": "Допрете ја картата за да го видите германскиот превод.",
+      "tapToContinue": "Допрете ја картичката за да продолжите.",
+      "tapToRevealGerman": "Допрете ја картичката за да го видите германскиот превод.",
       "tapNextStep": "Допрете ја картичката за да отидете на следниот чекор.",
-      "exerciseCardAria": "Лист за вежбање {title}"
+      "exerciseCardAria": "Картичка за вежбање: {title}"
     },
     "cta": {
-      "tapNextCard": "Допрете го следниот дел",
+      "tapNextCard": "Допрете ја следната картичка",
       "tapToRevealAnswer": "Допрете за да го видите одговорот",
       "tapContinue": "Допрете за да продолжите",
-      "transformSentence": "Препишете ја реченицата.",
-      "transformThirdSingular": "Препишете ја реченицата во 3 лице еднина.",
-      "transformFirstPlural": "Направете ја реченицата прво лице множина."
+      "transformSentence": "Преобразете ја реченицата.",
+      "transformThirdSingular": "Преобразете ја реченицата во 3. лице еднина.",
+      "transformFirstPlural": "Преобразете ја реченицата во 1. лице множина."
     },
     "exerciseMeta": {
-      "fillCase": "Übung I - користете ја точната буква",
-      "chooseCasePlural": "Изберете го точниот случај и формирајте множина!",
-      "answerPlural": "Сега одговори во множина.",
-      "translate": "Übung II - преведувач",
-      "formDu": "Форма 1/3: ti (еднина)",
+      "fillCase": "Übung I - користете го точниот падеж",
+      "chooseCasePlural": "Изберете го точниот падеж и формирајте множина!",
+      "answerPlural": "Сега одговорете во множина.",
+      "translate": "Übung II - преведете",
+      "formDu": "Форма 1/3: ти (еднина)",
       "formIhr": "Форма 2/3: вие (множина)",
-      "formSie": "Форма 3/3: август (поволна форма)"
+      "formSie": "Форма 3/3: Sie (учтива форма)"
     },
     "lessonItems": {
       "1": {
@@ -371,13 +371,13 @@ window.LANGUAGE_UI_STRINGS = {
     }
   },
   "plural": {
-    "wordOne": "еден збор",
-    "wordsFew": "ЗБОРОВИ",
-    "wordsMany": "ЗБОРОВИ"
+    "wordOne": "збор",
+    "wordsFew": "зборови",
+    "wordsMany": "зборови"
   },
   "spelling": {
-    "writeNative": "Пишувајте на македонски",
-    "writeGerman": "Пишувајте на германски",
+    "writeNative": "Напишете на македонски",
+    "writeGerman": "Напишете на германски",
     "correct": "Точно!",
     "incorrect": "Погрешно",
     "expectedLabel": "Точно:",
@@ -391,36 +391,36 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "study": {
     "hints": {
-      "tapToOpenExplanation": "Кликнете на јазичето за да го отворите објаснувањето.",
-      "tapToRevealGerman": "Кликнете на картата за да го видите германскиот збор."
+      "tapToOpenExplanation": "Допрете ја картичката за да го отворите објаснувањето.",
+      "tapToRevealGerman": "Допрете ја картичката за да го видите германскиот збор."
     },
     "sections": {
-      "mainIdea": "главната идеја",
+      "mainIdea": "Главна идеја",
       "explanation": "Објаснување",
       "examples": "Примери",
       "comparison": "Споредба",
-      "tip": "совети",
-      "important": "важно",
+      "tip": "Совет",
+      "important": "Важно",
       "mistakes": "Вообичаени грешки",
       "remember": "Запомнете",
       "comparisonFocus": "Важна споредба",
-      "comparisonBadge": "КАРТА НА СПОРЕДУВАЊЕ"
+      "comparisonBadge": "КАРТИЧКА ЗА СПОРЕДБА"
     },
     "table": {
-      "word": "Еден збор",
-      "meaning": "значење",
+      "word": "Збор",
+      "meaning": "Значење",
       "example": "Пример",
       "native": "MK",
-      "german": "ОД",
-      "mainMeaning": "Главното значење",
-      "describes": "јас опишувам",
+      "german": "DE",
+      "mainMeaning": "Главно значење",
+      "describes": "Опишува",
       "translation": "Превод"
     },
     "minimal": {
-      "tipLabel": "совет:",
-      "pluralLabel": "LM.",
-      "formsLabel": "форми:",
-      "noteLabel": "Внимание:"
+      "tipLabel": "Совет:",
+      "pluralLabel": "МН.",
+      "formsLabel": "Форми:",
+      "noteLabel": "Забелешка:"
     }
   },
   "premium": {

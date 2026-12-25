@@ -2,12 +2,12 @@ window.LANGUAGE_UI_STRINGS = {
   "__langCode": "hr",
   "splash": {
     "title": "Njemački",
-    "subtitle": "Uči njemački",
+    "subtitle": "Učite njemački",
     "ariaLabel": "Učitavanje"
   },
   "languageSelect": {
     "title": "Odaberite jezik",
-    "footer": "Uči njemački",
+    "footer": "Učite njemački",
     "ariaLabel": "Odabir jezika"
   },
   "app": {
@@ -55,7 +55,7 @@ window.LANGUAGE_UI_STRINGS = {
     "shuffleVerbs": "Promiješaj glagole",
     "restartSession": "🔄 Ponovi sesiju još jednom",
     "markSessionLearned": "🏅 Označi sesiju kao naučenu",
-    "chooseAnotherGroup": "Odaberite drugu grupu",
+    "chooseAnotherGroup": "Odaberi drugu grupu",
     "listen": "Slušaj",
     "listenPlural": "Poslušaj množinu",
     "listenWithWord": "Slušaj: {word}",
@@ -88,7 +88,7 @@ window.LANGUAGE_UI_STRINGS = {
   "hints": {
     "tapToReveal": "Dodirnite karticu da biste vidjeli prijevod.",
     "chooseNextStep": "Odaberite što dalje.",
-    "chooseModeOrReturn": "Odaberite drugi režim učenja ili se vratite kasnije na ponavljanje.",
+    "chooseModeOrReturn": "Odaberite drugi način učenja ili se vratite kasnije na ponavljanje.",
     "trainingCard": "{title}: kartica vježbe"
   },
   "card": {
@@ -201,7 +201,7 @@ window.LANGUAGE_UI_STRINGS = {
     "listeningTitle": "Slušanje",
     "listeningBody": "Dodirnite ikonu zvučnika na kartici da biste čuli izgovor.",
     "unwantedTitle": "Nepotrebne riječi",
-    "unwantedBody": "Dodirnite prekriženo oko u kutu kartice i riječ nestaje iz sesije. Možete je vratiti u „Dodatne mogućnosti”.",
+    "unwantedBody": "Dodirnite prekriženo oko u kutu kartice i riječ nestaje iz sesije. Možete je vratiti u odjeljku „Dodatne mogućnosti”.",
     "answersTitle": "Odgovori",
     "answersBody": "<strong>Znam</strong> — znate odgovor. <strong>Ne znam</strong> — pomaže zapamtiti i dodaje riječ među problematične. <strong>Dalje</strong> — preskače bez ocjene.",
     "extraTitle": "Dodatne mogućnosti",
@@ -247,12 +247,12 @@ window.LANGUAGE_UI_STRINGS = {
     "vowelsDesc": "Dugi i kratki samoglasnici s primjerima.",
     "consonantsTitle": "Suglasnici i kombinacije slova",
     "consonantsDesc": "Najvažniji suglasnički glasovi za početnike.",
-    "lessonProgress": "Lekcija {lesson} · Prevedi: {current} / {total}",
+    "lessonProgress": "Lekcija {lesson} · Prevedite: {current} / {total}",
     "exerciseProgress": "Lekcija {lesson} · Vježba",
     "sections": {
       "grammar": "Gramatika",
       "exercise": "Vježba",
-      "translate": "Prevedi",
+      "translate": "Prevedite",
       "exerciseCombined": "Übung / Vježba",
       "dialogues": "Dijalozi / rečenice",
       "words": "Riječi",

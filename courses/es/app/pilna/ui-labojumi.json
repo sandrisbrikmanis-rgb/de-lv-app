@@ -4,21 +4,18 @@
  },
  "mk": {
   "direction.deToNative": "🔄 ES ➔ {code}",
-  "study.hints.tapToRevealGerman": "Кликнете на картичката за да го видите шпанскиот збор.",
   "info.directionBody": [
    "за да префрлите",
    "за да се префрлите"
   ]
  },
  "sl": {
-  "direction.deToNative": "🔄 ES ➔ {code}",
-  "study.hints.tapToRevealGerman": "Kliknite na kartico, da vidite špansko besedo.",
-  "splash.subtitle": "Uči se španščino",
-  "languageSelect.footer": "Uči se španščino"
+  "direction.deToNative": "🔄 ES ➔ {code}"
  },
  "fi": {
   "verb.writePastParticiple": "Kirjoita Participio-muoto",
-  "verb.guessPastParticiple": "Arvaa Participio-muoto"
+  "verb.guessPastParticiple": "Arvaa Participio-muoto",
+  "app.shellLabel": "Espanja–suomi-kortit"
  },
  "fr": {
   "verb.writeImperfect": "Écrivez la forme de l'Indefinido",
@@ -32,38 +29,11 @@
   "info.directionBody": [
    "váltáshoz a <strong>ES",
    "váltáshoz az <strong>ES"
-  ],
-  "study.hints.tapToRevealGerman": [
-   "Kattintson",
-   "Kattints"
   ]
  },
  "it": {
   "verb.writeImperfect": "Scrivi la forma dell'Indefinido",
   "verb.guessImperfect": "Indovina la forma dell'Indefinido"
- },
- "ro": {
-  "app.shellLabel": "Fișe spaniol-române",
-  "study.hints.tapToRevealGerman": [
-   "Faceți clic",
-   "Fă clic"
-  ]
- },
- "sq": {
-  "app.subtitle": [
-   "Udhëzuesi juaj",
-   "Udhëzuesi yt"
-  ],
-  "study.hints.tapToRevealGerman": [
-   "Klikoni",
-   "Kliko"
-  ]
- },
- "lt": {
-  "app.subtitle": [
-   "Tavo",
-   "Jūsų"
-  ]
  },
  "nl": {
   "app.shellLabel": "Spaans-Nederlandse kaarten"
@@ -74,15 +44,10 @@
    "Snjalli leiðarvísirinn þinn"
   ]
  },
- "en": {
-  "buttons.markSessionLearned": [
-   "as taught",
-   "as learned"
-  ],
-  "notices.loadFailed": [
-   "Reloads the page or checks",
-   "Reload the page or check"
-  ],
-  "study.minimal.noteLabel": "Note:"
+ "sv": {
+  "app.shellLabel": "Spansk-svenska kort"
+ },
+ "ro": {
+  "app.shellLabel": "Carduri spaniol-române"
  }
 }

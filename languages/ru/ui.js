@@ -152,7 +152,7 @@ window.LANGUAGE_UI_STRINGS = {
     "noCard": "Нет карточки для отметки.",
     "answerRevealed": "Ответ открыт. Слово остаётся в сессии.",
     "returnedToStudy": "Возвращено в режим обучения.",
-    "leftInProblems": "Оставлено в проблемной группе.",
+    "leftInProblems": "Оставлено в группе проблемных слов.",
     "leftForReview": "Оставлено для повторения.",
     "showingTimeReview": "Показываем: {label}.",
     "continueTimeReview": "Продолжаем: {label}.",
@@ -160,7 +160,7 @@ window.LANGUAGE_UI_STRINGS = {
     "noCardForMastered": "Нет карточки для добавления в 100% известные.",
     "addedMastered": "Слово добавлено в 100% известные.",
     "alreadyMastered": "Слово уже в списке 100% известных.",
-    "noCardForUnwanted": "Нет карточки для отметки как ненужной.",
+    "noCardForUnwanted": "Нет карточки, которую можно отметить как ненужную.",
     "markedUnwanted": "Слово отмечено как ненужное.",
     "loadFailed": "Не удалось загрузить карточки. Перезагрузите страницу или проверьте доступность файлов данных.",
     "noCompletedSession": "Нет завершённой сессии для повторения.",
@@ -199,9 +199,9 @@ window.LANGUAGE_UI_STRINGS = {
     "intensityTitle": "Интенсивность сессии",
     "intensityBody": "Выберите, сколько слов учить за одну сессию: <strong>Лёгкий · 10</strong>, <strong>Нормальный · 20</strong> или <strong>Интенсивный · 30</strong>.",
     "listeningTitle": "Прослушивание",
-    "listeningBody": "Нажмите значок динамика на карточке, чтобы услышать произношение.",
+    "listeningBody": "Нажмите на значок динамика на карточке, чтобы услышать произношение.",
     "unwantedTitle": "Ненужные слова",
-    "unwantedBody": "Нажмите перечёркнутый глаз в углу карточки — слово исчезнет из сессии. Вернуть его можно в разделе «Дополнительные опции».",
+    "unwantedBody": "Нажмите на перечёркнутый глаз в углу карточки — слово исчезнет из сессии. Вернуть его можно в разделе «Дополнительные опции».",
     "answersTitle": "Ответы",
     "answersBody": "<strong>Знаю правильно</strong> — вы знаете ответ. <strong>Не знаю</strong> — помогает запомнить и добавляет слово в проблемные. <strong>Далее</strong> — пропускает без оценки.",
     "extraTitle": "Дополнительные опции",
@@ -247,7 +247,7 @@ window.LANGUAGE_UI_STRINGS = {
     "vowelsDesc": "Долгие и краткие гласные с примерами.",
     "consonantsTitle": "Согласные и буквенные сочетания",
     "consonantsDesc": "Важнейшие согласные звуки для начинающих.",
-    "lessonProgress": "Урок {lesson} · Переведи: {current} / {total}",
+    "lessonProgress": "Урок {lesson} · Переведите: {current} / {total}",
     "exerciseProgress": "Урок {lesson} · Упражнение",
     "sections": {
       "grammar": "Грамматика",
@@ -256,7 +256,7 @@ window.LANGUAGE_UI_STRINGS = {
       "exerciseCombined": "Übung / Упражнение",
       "dialogues": "Диалоги / предложения",
       "words": "Слова",
-      "names": "Имена",
+      "names": "Имена собственные",
       "reading": "Текст / чтение"
     },
     "hints": {
@@ -267,18 +267,18 @@ window.LANGUAGE_UI_STRINGS = {
       "exerciseCardAria": "Карточка упражнения {title}"
     },
     "cta": {
-      "tapNextCard": "Нажмите следующую карточку",
+      "tapNextCard": "Нажмите на следующую карточку",
       "tapToRevealAnswer": "Нажмите, чтобы увидеть ответ",
       "tapContinue": "Нажмите, чтобы продолжить",
       "transformSentence": "Преобразуйте предложение.",
-      "transformThirdSingular": "Преобразуйте предложение в 3-м лице единственного числа.",
-      "transformFirstPlural": "Преобразуйте предложение в 1-м лице множественного числа."
+      "transformThirdSingular": "Поставьте предложение в форму 3-го лица единственного числа.",
+      "transformFirstPlural": "Поставьте предложение в форму 1-го лица множественного числа."
     },
     "exerciseMeta": {
       "fillCase": "Übung I — используйте правильный падеж",
       "chooseCasePlural": "Выберите правильный падеж и образуйте множественное число!",
       "answerPlural": "Теперь ответьте во множественном числе.",
-      "translate": "Übung II — переводите",
+      "translate": "Übung II — переведите",
       "formDu": "Форма 1/3: ты (единственное число)",
       "formIhr": "Форма 2/3: вы (множественное число)",
       "formSie": "Форма 3/3: Sie (вежливая форма)"
@@ -402,7 +402,7 @@ window.LANGUAGE_UI_STRINGS = {
       "tip": "Совет",
       "important": "Важно",
       "mistakes": "Типичные ошибки",
-      "remember": "Запомни",
+      "remember": "Запомните",
       "comparisonFocus": "Важное сравнение",
       "comparisonBadge": "КАРТОЧКА СРАВНЕНИЯ"
     },
@@ -420,7 +420,7 @@ window.LANGUAGE_UI_STRINGS = {
       "tipLabel": "Совет:",
       "pluralLabel": "МН. Ч.",
       "formsLabel": "Формы:",
-      "noteLabel": "Заметка:"
+      "noteLabel": "Примечание:"
     }
   },
   "premium": {

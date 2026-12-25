@@ -13,7 +13,7 @@ window.LANGUAGE_UI_STRINGS = {
   "app": {
     "title": "Duits • NL-DE",
     "subtitle": "Jouw slimme gids voor Duits per niveau",
-    "shellLabel": "Duits–Nederlands kaarten"
+    "shellLabel": "Duits-Nederlandse kaarten"
   },
   "menu": {
     "mainNav": "Hoofdmenu",
@@ -203,7 +203,7 @@ window.LANGUAGE_UI_STRINGS = {
     "unwantedTitle": "Onnodige woorden",
     "unwantedBody": "Tik op het doorgestreepte oog in de hoek van de kaart en het woord verdwijnt uit de sessie. Je kunt het terugzetten via ‘Meer opties’.",
     "answersTitle": "Antwoorden",
-    "answersBody": "<strong>Ik weet het</strong> — je kent het antwoord. <strong>Ik weet het niet</strong> — helpt onthouden en zet het woord bij de probleemwoorden. <strong>Volgende</strong> — slaat over zonder beoordeling.",
+    "answersBody": "<strong>Ik weet het</strong> — je kent het antwoord. <strong>Ik weet het niet</strong> — helpt je het woord te onthouden en zet het bij de probleemwoorden. <strong>Volgende</strong> — slaat over zonder beoordeling.",
     "extraTitle": "Meer opties",
     "extraBody": "Open <strong>Meer opties</strong> om het week- en maandoverzicht en de bekende woorden te zien en verborgen woorden terug te zetten."
   },
@@ -219,7 +219,7 @@ window.LANGUAGE_UI_STRINGS = {
   "kurss": {
     "panelLabel": "Cursus",
     "title": "Cursus",
-    "subtitle": "Basis Duits stap voor stap",
+    "subtitle": "De basis van het Duits, stap voor stap",
     "back": "‹ Cursus",
     "closeCourse": "Cursus sluiten",
     "backToMain": "Terug naar het hoofdscherm",
@@ -306,7 +306,7 @@ window.LANGUAGE_UI_STRINGS = {
       },
       "6": {
         "title": "Les 6",
-        "menuDesc": "Getallen, meervoud, umlauts en meervoudsvormen van zelfstandige naamwoorden."
+        "menuDesc": "Getallen, meervoud, umlauten en meervoudsvormen van zelfstandige naamwoorden."
       },
       "7": {
         "title": "Les 7",
@@ -399,7 +399,7 @@ window.LANGUAGE_UI_STRINGS = {
       "explanation": "Uitleg",
       "examples": "Voorbeelden",
       "comparison": "Vergelijking",
-      "tip": "Advies",
+      "tip": "Tip",
       "important": "Belangrijk",
       "mistakes": "Veelgemaakte fouten",
       "remember": "Onthoud",

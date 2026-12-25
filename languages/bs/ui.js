@@ -2,12 +2,12 @@ window.LANGUAGE_UI_STRINGS = {
   "__langCode": "bs",
   "splash": {
     "title": "Njemački",
-    "subtitle": "Uči njemački",
+    "subtitle": "Učite njemački",
     "ariaLabel": "Učitavanje"
   },
   "languageSelect": {
     "title": "Izaberite jezik",
-    "footer": "Uči njemački",
+    "footer": "Učite njemački",
     "ariaLabel": "Izbor jezika"
   },
   "app": {
@@ -21,7 +21,7 @@ window.LANGUAGE_UI_STRINGS = {
     "sentences": "Rečenice",
     "verbs": "Glagoli",
     "chooseGroup": "Odaberite grupu",
-    "learningModes": "Načini učenja"
+    "learningModes": "Režimi učenja"
   },
   "groups": {
     "sentences": "Rečenice"
@@ -53,11 +53,11 @@ window.LANGUAGE_UI_STRINGS = {
     "knownWithCount": "Poznate ({count})",
     "markMastered": "Znam 100%",
     "shuffleVerbs": "Izmiješaj glagole",
-    "restartSession": "🔄 Pregledajte sesiju",
-    "markSessionLearned": "🏅 Označi sesiju kao podučavanu",
-    "chooseAnotherGroup": "Odaberite drugu grupu",
+    "restartSession": "🔄 Ponovi sesiju ispočetka",
+    "markSessionLearned": "🏅 Označi sesiju kao naučenu",
+    "chooseAnotherGroup": "Odaberi drugu grupu",
     "listen": "Slušaj",
-    "listenPlural": "Slušajte množinu",
+    "listenPlural": "Slušaj množinu",
     "listenWithWord": "Slušaj: {word}",
     "autoplayOn": "Automatski izgovor je uključen",
     "autoplayOff": "Automatski izgovor je isključen",
@@ -66,8 +66,8 @@ window.LANGUAGE_UI_STRINGS = {
     "autoplayAriaOff": "{label} (automatski isključeno)",
     "disableAutoplay": "Isključi automatski izgovor",
     "enableAutoplay": "Uključi automatski izgovor",
-    "markUnwanted": "Označite kao nepotrebno",
-    "masteredWords": "100% poznato"
+    "markUnwanted": "Označi kao nepotrebnu",
+    "masteredWords": "100% poznate"
   },
   "tools": {
     "problemShort": "Problematične",
@@ -88,11 +88,11 @@ window.LANGUAGE_UI_STRINGS = {
   "hints": {
     "tapToReveal": "Dodirnite karticu da biste vidjeli prijevod.",
     "chooseNextStep": "Odaberite šta ćete sljedeće učiniti.",
-    "chooseModeOrReturn": "Odaberite drugi način ili se vratite kasnije na pregled.",
+    "chooseModeOrReturn": "Odaberite drugi režim ili se vratite kasnije na pregled.",
     "trainingCard": "Kartica za vježbu {title}"
   },
   "card": {
-    "pluralLabel": "Kol.",
+    "pluralLabel": "Mn.",
     "spelling": "Pravopis",
     "spellingVerbs": "Pravopis · Glagoli",
     "verbsShuffleTraining": "Glagoli · Mješovita vježba",
@@ -100,7 +100,7 @@ window.LANGUAGE_UI_STRINGS = {
     "sessionComplete": "Sesija je završena!",
     "sessionLabel": "Sesija",
     "lastSessionLabel": "Posljednja sesija",
-    "problemLabel": "Problematično",
+    "problemLabel": "Problematične",
     "levelCompleteTitle": "Odlično! {label} nivo je završen! 🎉",
     "levelCompleteDesc": "Savladali ste sve riječi u ovoj grupi. Vrijeme je da preduzmete sljedeći korak!",
     "noActiveWords": "U ovoj grupi nema aktivnih riječi.",
@@ -128,20 +128,20 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "notices": {
     "chooseNextGroup": "Odaberite sljedeću grupu u glavnom meniju.",
-    "sessionReloaded": "Sesija je ponovo učitana raspršenim redoslijedom.",
-    "sessionMovedToKnown": "Nazivi sesija su premješteni u poznato.",
+    "sessionReloaded": "Sesija je ponovo učitana nasumičnim redoslijedom.",
+    "sessionMovedToKnown": "Riječi iz sesije premještene su u poznate.",
     "verbShuffleOn": "Miješanje glagola je uključeno.",
     "verbShuffleOff": "Miješanje glagola je isključeno.",
     "spellingOn": "Režim pravopisa je uključen.",
     "spellingOff": "Režim pravopisa je isključen.",
-    "showingKnown": "Pokazat ćemo vam karte koje poznajemo.",
-    "problemModeOff": "Režim problematične riječi je isključen.",
-    "showingProblems": "Pokazat ćemo vam problematične riječi.",
+    "showingKnown": "Prikazujemo poznate kartice.",
+    "problemModeOff": "Režim problematičnih riječi je isključen.",
+    "showingProblems": "Prikazujemo problematične riječi.",
     "noProblems": "Nema problematičnih riječi.",
-    "errorLevelReduced": "Stopa grešaka je smanjena.",
-    "movedToKnown": "Riječ je premještena u Poznato!",
-    "problemsFinishedMoved": "Problemske riječi su naučene. Riječ je premještena u Poznato!",
-    "lastSessionDone": "Posljednji pregled sesije je završen.",
+    "errorLevelReduced": "Nivo grešaka je smanjen.",
+    "movedToKnown": "Riječ je premještena u poznate!",
+    "problemsFinishedMoved": "Problematične riječi su naučene. Riječ je premještena u poznate!",
+    "lastSessionDone": "Pregled posljednje sesije je završen.",
     "continueLastSession": "Nastavljamo s pregledom vaše posljednje sesije.",
     "knownReviewDone": "Pregled poznatih riječi je završen.",
     "continueKnownReview": "Nastavljamo s pregledom poznatih riječi.",
@@ -150,20 +150,20 @@ window.LANGUAGE_UI_STRINGS = {
     "noCardToMark": "Nema kartica za označavanje.",
     "markedKnown": "Označeno kao poznato.",
     "noCard": "Nema kartice za označavanje.",
-    "answerRevealed": "Odgovor je otvoren. Riječ ostaje u sesiji.",
+    "answerRevealed": "Odgovor je otkriven. Riječ ostaje u sesiji.",
     "returnedToStudy": "Vraćeno u režim učenja.",
-    "leftInProblems": "Ostavljeno u problematičnoj grupi.",
-    "leftForReview": "Ostavljeno na pregled.",
-    "showingTimeReview": "Prikazuje se {label}.",
-    "continueTimeReview": "Nastavite: {label}.",
+    "leftInProblems": "Ostavljeno u grupi problematičnih riječi.",
+    "leftForReview": "Ostavljeno za pregled.",
+    "showingTimeReview": "Prikazujemo: {label}.",
+    "continueTimeReview": "Nastavljamo: {label}.",
     "enterAnswerFirst": "Prvo unesite tačan odgovor i pritisnite „Provjeri“.",
-    "noCardForMastered": "Nema kartice za dodavanje 100% poznatom.",
-    "addedMastered": "Riječ je dodana 100% poznatom.",
-    "alreadyMastered": "Riječ je već na 100% poznatoj listi.",
-    "noCardForUnwanted": "Nema kartice za označavanje kao nepotrebne.",
+    "noCardForMastered": "Nema kartice za dodavanje u 100% poznate.",
+    "addedMastered": "Riječ je dodana u 100% poznate.",
+    "alreadyMastered": "Riječ je već na listi 100% poznatih.",
+    "noCardForUnwanted": "Nema kartice koju biste označili kao nepotrebnu.",
     "markedUnwanted": "Riječ označena kao nepotrebna.",
     "loadFailed": "Učitavanje kartica nije uspjelo. Ponovo učitajte stranicu ili provjerite jesu li dostupne sve datoteke s podacima.",
-    "noCompletedSession": "Sesije za pregled nisu završene.",
+    "noCompletedSession": "Nema završene sesije za pregled.",
     "showingLastSession": "Prikazujemo posljednju sesiju koju ste dovršili.",
     "sessionArchivedNext": "Posljednja sesija označena kao naučena. Sljedeća sesija je učitana.",
     "sessionArchived": "Posljednja sesija označena kao naučena."
@@ -193,7 +193,7 @@ window.LANGUAGE_UI_STRINGS = {
     "directionTitle": "Smjer prijevoda",
     "directionBody": "Dodirnite za prebacivanje između <strong>DE→{code}</strong> i <strong>{code}→DE</strong>.",
     "problemTitle": "Problematične riječi",
-    "problemBody": "Dodirnite <strong>Problematične</strong> da biste vježbali riječi u kojima ste pogriješili. „Ne znam“ dodaje riječ na ovu listu; u ovom načinu „Znam“ smanjuje njen nivo grešaka.",
+    "problemBody": "Dodirnite <strong>Problematične</strong> da biste vježbali riječi u kojima ste pogriješili. „Ne znam“ dodaje riječ na ovu listu; u ovom režimu „Znam“ smanjuje njen nivo grešaka.",
     "spellingTitle": "Pravopis",
     "spellingBody": "Dodirnite <strong>Pravopis</strong> da biste sami upisali riječ prije prikaza odgovora.",
     "intensityTitle": "Intenzitet sesije",
@@ -201,7 +201,7 @@ window.LANGUAGE_UI_STRINGS = {
     "listeningTitle": "Slušanje",
     "listeningBody": "Dodirnite ikonu zvučnika na kartici da biste čuli izgovor.",
     "unwantedTitle": "Nepotrebne riječi",
-    "unwantedBody": "Dodirnite prekriženo oko u uglu kartice i riječ nestaje iz sesije. Možete je vratiti u „Dodatne opcije“.",
+    "unwantedBody": "Dodirnite prekriženo oko u uglu kartice i riječ nestaje iz sesije. Možete je vratiti u odjeljku „Dodatne opcije“.",
     "answersTitle": "Odgovori",
     "answersBody": "<strong>Znam</strong> — znate odgovor. <strong>Ne znam</strong> — pomaže zapamtiti i dodaje riječ među problematične. <strong>Dalje</strong> — preskače bez ocjene.",
     "extraTitle": "Dodatne opcije",
@@ -247,12 +247,12 @@ window.LANGUAGE_UI_STRINGS = {
     "vowelsDesc": "Dugi i kratki samoglasnici s primjerima.",
     "consonantsTitle": "Suglasnici i kombinacije slova",
     "consonantsDesc": "Najvažniji suglasnički glasovi za početnike.",
-    "lessonProgress": "Lekcija {lesson} · Prevedi: {current} / {total}",
+    "lessonProgress": "Lekcija {lesson} · Prevedite: {current} / {total}",
     "exerciseProgress": "Lekcija {lesson} · Vježba",
     "sections": {
       "grammar": "Gramatika",
       "exercise": "Vježba",
-      "translate": "Prevedi",
+      "translate": "Prevedite",
       "exerciseCombined": "Übung / Vježba",
       "dialogues": "Dijalozi / rečenice",
       "words": "Riječi",
@@ -269,19 +269,19 @@ window.LANGUAGE_UI_STRINGS = {
     "cta": {
       "tapNextCard": "Dodirnite sljedeću karticu",
       "tapToRevealAnswer": "Dodirnite da biste vidjeli odgovor",
-      "tapContinue": "Dodirnite Nastavi",
-      "transformSentence": "Transformiše rečenicu.",
-      "transformThirdSingular": "Pretvara rečenicu u 3. lice jednine.",
-      "transformFirstPlural": "Pretvara rečenicu u množinu u 1. licu."
+      "tapContinue": "Dodirnite za nastavak",
+      "transformSentence": "Preoblikujte rečenicu.",
+      "transformThirdSingular": "Preoblikujte rečenicu u 3. lice jednine.",
+      "transformFirstPlural": "Preoblikujte rečenicu u 1. lice množine."
     },
     "exerciseMeta": {
-      "fillCase": "Übung I — koristite ispravan preklop",
-      "chooseCasePlural": "Stavite desni preklop i napravite množinu!",
-      "answerPlural": "Odgovor je sada u množini.",
-      "translate": "Übung II — prevodilac",
-      "formDu": "Obrazac 1/3: Vi (jednina)",
-      "formIhr": "Obrazac 2/3: Vi (množina)",
-      "formSie": "Obrazac 3/3: Sie (ljubazni oblik)"
+      "fillCase": "Übung I — upotrijebite pravilan padež",
+      "chooseCasePlural": "Stavite pravilan padež i napravite množinu!",
+      "answerPlural": "Sada odgovorite u množini.",
+      "translate": "Übung II — prevedite",
+      "formDu": "Oblik 1/3: ti (jednina)",
+      "formIhr": "Oblik 2/3: vi (množina)",
+      "formSie": "Oblik 3/3: Sie (učtivi oblik)"
     },
     "lessonItems": {
       "1": {
@@ -391,15 +391,15 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "study": {
     "hints": {
-      "tapToOpenExplanation": "Kliknite na karticu da biste otvorili objašnjenje.",
-      "tapToRevealGerman": "Kliknite na karticu da biste vidjeli njemačku riječ."
+      "tapToOpenExplanation": "Dodirnite karticu da biste otvorili objašnjenje.",
+      "tapToRevealGerman": "Dodirnite karticu da biste vidjeli njemačku riječ."
     },
     "sections": {
       "mainIdea": "Glavna misao",
-      "explanation": "Obrazloženje",
+      "explanation": "Objašnjenje",
       "examples": "Primjeri",
       "comparison": "Poređenje",
-      "tip": "Savjeti",
+      "tip": "Savjet",
       "important": "Važno",
       "mistakes": "Tipične greške",
       "remember": "Zapamtite",
@@ -414,13 +414,13 @@ window.LANGUAGE_UI_STRINGS = {
       "german": "DE",
       "mainMeaning": "Glavno značenje",
       "describes": "Opisuje",
-      "translation": "Prevod"
+      "translation": "Prijevod"
     },
     "minimal": {
-      "tipLabel": "opis alata",
-      "pluralLabel": "KOL.",
+      "tipLabel": "Savjet:",
+      "pluralLabel": "MN.",
       "formsLabel": "Oblici:",
-      "noteLabel": "Referenca:"
+      "noteLabel": "Napomena:"
     }
   },
   "premium": {

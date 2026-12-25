@@ -33,7 +33,7 @@ window.LANGUAGE_UI_STRINGS = {
     "quickTools": "Kiirtööriistad"
   },
   "buttons": {
-    "known": "Tean õigesti",
+    "known": "Tean",
     "unknown": "Ei tea",
     "next": "Edasi",
     "check": "Kontrolli",
@@ -53,7 +53,7 @@ window.LANGUAGE_UI_STRINGS = {
     "knownWithCount": "Tuntud ({count})",
     "markMastered": "100% tean",
     "shuffleVerbs": "Sega tegusõnu",
-    "restartSession": "🔄 Vaata seanssi uuesti",
+    "restartSession": "🔄 Korda seanssi uuesti",
     "markSessionLearned": "🏅 Märgi seanss õpituks",
     "chooseAnotherGroup": "Vali teine grupp",
     "listen": "Kuula",
@@ -62,8 +62,8 @@ window.LANGUAGE_UI_STRINGS = {
     "autoplayOn": "Automaatne hääldus sees",
     "autoplayOff": "Automaatne hääldus väljas",
     "autoplayLabel": "Automaatne hääldus",
-    "autoplayAriaOn": "{label} (automaatselt sees)",
-    "autoplayAriaOff": "{label} (automaatselt väljas)",
+    "autoplayAriaOn": "{label} (automaatne hääldus sees)",
+    "autoplayAriaOff": "{label} (automaatne hääldus väljas)",
     "disableAutoplay": "Lülita automaatne hääldus välja",
     "enableAutoplay": "Lülita automaatne hääldus sisse",
     "markUnwanted": "Märgi ebavajalikuks",
@@ -88,7 +88,7 @@ window.LANGUAGE_UI_STRINGS = {
   "hints": {
     "tapToReveal": "Puuduta kaarti, et näha tõlget.",
     "chooseNextStep": "Vali, mida edasi teha.",
-    "chooseModeOrReturn": "Vali teine režiim või tule hiljem ülevaatamiseks tagasi.",
+    "chooseModeOrReturn": "Vali teine režiim või tule hiljem tagasi kordama.",
     "trainingCard": "Harjutuse kaart {title}"
   },
   "card": {
@@ -115,11 +115,11 @@ window.LANGUAGE_UI_STRINGS = {
     "pastParticiple": "Partizip II",
     "infinitiv": "Infinitiiv",
     "writeInfinitive": "Kirjuta infinitiiv",
-    "guessInfinitive": "Arva infinitiiv",
+    "guessInfinitive": "Arva ära infinitiiv",
     "writeImperfect": "Kirjuta Präteritum-vorm",
-    "guessImperfect": "Arva Präteritum-vorm",
+    "guessImperfect": "Arva ära Präteritum-vorm",
     "writePastParticiple": "Kirjuta Partizip II vorm",
-    "guessPastParticiple": "Arva Partizip II vorm",
+    "guessPastParticiple": "Arva ära Partizip II vorm",
     "translationPrefix": "Tõlge:",
     "hintTapAnswer": "Puuduta kaarti, et näha vastust.",
     "hintTapSwitch": "Puuduta kaarti, et vormi vahetada.",
@@ -129,37 +129,37 @@ window.LANGUAGE_UI_STRINGS = {
   "notices": {
     "chooseNextGroup": "Vali järgmine grupp peamenüüst.",
     "sessionReloaded": "Seanss laaditi uuesti segatud järjekorras.",
-    "sessionMovedToKnown": "Seansi sõnad viidi tuntud hulka.",
+    "sessionMovedToKnown": "Seansi sõnad viidi tuntud sõnade hulka.",
     "verbShuffleOn": "Tegusõnade segamine on sees.",
     "verbShuffleOff": "Tegusõnade segamine on väljas.",
     "spellingOn": "Õigekirjarežiim on sees.",
     "spellingOff": "Õigekirjarežiim on väljas.",
-    "showingKnown": "Näitame tuntud kaarte.",
+    "showingKnown": "Näitame tuntud sõnade kaarte.",
     "problemModeOff": "Probleemsete sõnade režiim on väljas.",
     "showingProblems": "Näitame probleemseid sõnu.",
     "noProblems": "Probleemseid sõnu pole.",
-    "errorLevelReduced": "Vigade tase vähenes.",
-    "movedToKnown": "Sõna viidi tuntud hulka!",
-    "problemsFinishedMoved": "Probleemsed sõnad on õpitud. Sõna viidi tuntud hulka!",
-    "lastSessionDone": "Viimase seansi ülevaatus on lõpetatud.",
-    "continueLastSession": "Jätkame viimase seansi ülevaatust.",
-    "knownReviewDone": "Tuntud sõnade ülevaatus on lõpetatud.",
-    "continueKnownReview": "Jätkame tuntud sõnade ülevaatust.",
+    "errorLevelReduced": "Veatase langes.",
+    "movedToKnown": "Sõna viidi tuntud sõnade hulka!",
+    "problemsFinishedMoved": "Probleemsed sõnad on õpitud. Sõna viidi tuntud sõnade hulka!",
+    "lastSessionDone": "Viimase seansi kordamine on lõpetatud.",
+    "continueLastSession": "Jätkame viimase seansi kordamist.",
+    "knownReviewDone": "Tuntud sõnade kordamine on lõpetatud.",
+    "continueKnownReview": "Jätkame tuntud sõnade kordamist.",
     "noVerbToMark": "Pole tegusõnu, mida märkida.",
     "verbMarkedKnown": "Tegusõna märgiti tuntuks.",
     "noCardToMark": "Pole kaarte, mida märkida.",
     "markedKnown": "Märgitud tuntuks.",
     "noCard": "Pole kaarti, mida märkida.",
-    "answerRevealed": "Vastus avalikustati. Sõna jääb seanssi.",
-    "returnedToStudy": "Tagasi õpperežiimi.",
-    "leftInProblems": "Jäeti probleemsesse gruppi.",
-    "leftForReview": "Jäeti ülevaatamiseks.",
+    "answerRevealed": "Vastus on nähtaval. Sõna jääb seanssi.",
+    "returnedToStudy": "Tagasi õpirežiimis.",
+    "leftInProblems": "Jäeti probleemsete sõnade hulka.",
+    "leftForReview": "Jäeti kordamiseks.",
     "showingTimeReview": "Näitame: {label}.",
     "continueTimeReview": "Jätkame: {label}.",
     "enterAnswerFirst": "Kirjuta kõigepealt õige vastus ja puuduta „Kontrolli“.",
-    "noCardForMastered": "Pole kaarti, mida lisada 100% tuntud hulka.",
-    "addedMastered": "Sõna lisati 100% tuntud hulka.",
-    "alreadyMastered": "Sõna on juba 100% tuntud nimekirjas.",
+    "noCardForMastered": "Pole kaarti, mida lisada 100% tuntud sõnade hulka.",
+    "addedMastered": "Sõna lisati 100% tuntud sõnade hulka.",
+    "alreadyMastered": "Sõna on juba 100% tuntud sõnade loendis.",
     "noCardForUnwanted": "Pole kaarti, mida märkida ebavajalikuks.",
     "markedUnwanted": "Sõna märgiti ebavajalikuks.",
     "loadFailed": "Kaartide laadimine ebaõnnestus. Laadi leht uuesti või kontrolli andmefailide kättesaadavust.",
@@ -177,7 +177,7 @@ window.LANGUAGE_UI_STRINGS = {
     "monthEmpty": "Kuu ülevaateks pole õpitud sõnu.",
     "monthDone": "Kuu ülevaade on lõpetatud.",
     "monthCount": "Sel kuul õpitud sõnad: {count}",
-    "knownReviewDone": "Tuntud sõnade ülevaatus on lõpetatud."
+    "knownReviewDone": "Tuntud sõnade kordamine on lõpetatud."
   },
   "lists": {
     "noUnwanted": "Ebavajalikke sõnu pole.",
@@ -193,7 +193,7 @@ window.LANGUAGE_UI_STRINGS = {
     "directionTitle": "Tõlke suund",
     "directionBody": "Puuduta, et vahetada suunda <strong>DE→{code}</strong> ja <strong>{code}→DE</strong> vahel.",
     "problemTitle": "Probleemsed sõnad",
-    "problemBody": "Puuduta <strong>Probleemsed</strong>, et harjutada sõnu, milles eksisid. „Ei tea“ lisab sõna sellesse loendisse; selles režiimis vähendab „Tean õigesti“ selle veataset.",
+    "problemBody": "Puuduta <strong>Probleemsed</strong>, et harjutada sõnu, milles eksisid. „Ei tea“ lisab sõna sellesse loendisse; selles režiimis vähendab „Tean“ selle veataset.",
     "spellingTitle": "Õigekiri",
     "spellingBody": "Puuduta <strong>Õigekiri</strong>, et kirjutada sõna enne vastuse nägemist ise.",
     "intensityTitle": "Seansi intensiivsus",
@@ -203,7 +203,7 @@ window.LANGUAGE_UI_STRINGS = {
     "unwantedTitle": "Ebavajalikud sõnad",
     "unwantedBody": "Puuduta kaardi nurgas läbikriipsutatud silma — sõna kaob seansist. Saad selle tagasi tuua jaotisest „Lisavalikud“.",
     "answersTitle": "Vastused",
-    "answersBody": "<strong>Tean õigesti</strong> — tead vastust. <strong>Ei tea</strong> — aitab meelde jätta ja lisab sõna probleemsete hulka. <strong>Edasi</strong> — jätab hindamata vahele.",
+    "answersBody": "<strong>Tean</strong> — tead vastust. <strong>Ei tea</strong> — aitab meelde jätta ja lisab sõna probleemsete hulka. <strong>Edasi</strong> — jätab hindamata vahele.",
     "extraTitle": "Lisavalikud",
     "extraBody": "Ava <strong>Lisavalikud</strong>, et näha nädala ja kuu ülevaadet, tuntud sõnu ja tuua tagasi peidetud sõnad."
   },
@@ -232,7 +232,7 @@ window.LANGUAGE_UI_STRINGS = {
     "pronouns": "Asesõnad",
     "pronounsDesc": "Nominativ-, Akkusativ- ja Dativ-vormid.",
     "lessons": "Õppetunnid",
-    "lessonsDesc": "Õppetunnid järjest 1. kuni 21.",
+    "lessonsDesc": "Õppetunnid järjest 1–21.",
     "verbBasics": "Tegusõnade alused",
     "verbBasicsDesc": "Isikud, vormid ja sagedasemad tegusõnad.",
     "sentenceStructure": "Lause ülesehitus",
@@ -242,11 +242,11 @@ window.LANGUAGE_UI_STRINGS = {
     "pronunciationSubtitle": "Saksa keele häälikute ja häälduse alused",
     "vowelsSubtitle": "Täishäälikud — pikad ja lühikesed",
     "consonantsSubtitle": "Kaashäälikud ja tähekombinatsioonid",
-    "lessonsSubtitle": "Õppetunnid järjest 1. kuni 21.",
+    "lessonsSubtitle": "Õppetunnid järjest 1–21.",
     "vowelsTitle": "Täishäälikud — pikad ja lühikesed",
     "vowelsDesc": "Pikad ja lühikesed täishäälikud näidetega.",
     "consonantsTitle": "Kaashäälikud ja tähekombinatsioonid",
-    "consonantsDesc": "Olulisemad kaashäälikuhelid algajale.",
+    "consonantsDesc": "Olulisemad kaashäälikud algajale.",
     "lessonProgress": "Õppetund {lesson} · Tõlgi: {current} / {total}",
     "exerciseProgress": "Õppetund {lesson} · Harjutus",
     "sections": {
@@ -260,19 +260,19 @@ window.LANGUAGE_UI_STRINGS = {
       "reading": "Tekst / lugemine"
     },
     "hints": {
-      "tapToRevealAnswer": "Klõpsa kaardil, et näha vastust.",
-      "tapToContinue": "Klõpsa kaardil, et jätkata.",
-      "tapToRevealGerman": "Klõpsa kaardil, et näha saksa tõlget.",
-      "tapNextStep": "Klõpsa kaardil, et minna järgmise sammu juurde.",
+      "tapToRevealAnswer": "Puuduta kaarti, et näha vastust.",
+      "tapToContinue": "Puuduta kaarti, et jätkata.",
+      "tapToRevealGerman": "Puuduta kaarti, et näha saksakeelset tõlget.",
+      "tapNextStep": "Puuduta kaarti, et minna järgmise sammu juurde.",
       "exerciseCardAria": "{title} harjutuskaart"
     },
     "cta": {
-      "tapNextCard": "Klõpsa järgmisele kaardile",
-      "tapToRevealAnswer": "Klõpsa, et näha vastust",
-      "tapContinue": "Klõpsa jätkamiseks",
+      "tapNextCard": "Puuduta järgmist kaarti",
+      "tapToRevealAnswer": "Puuduta, et näha vastust",
+      "tapContinue": "Puuduta jätkamiseks",
       "transformSentence": "Muuda lauset.",
-      "transformThirdSingular": "Muuda lauset 3. isikus ainsuses.",
-      "transformFirstPlural": "Muuda lauset 1. isikus mitmuses."
+      "transformThirdSingular": "Pane lause ainsuse 3. pöördesse.",
+      "transformFirstPlural": "Pane lause mitmuse 1. pöördesse."
     },
     "exerciseMeta": {
       "fillCase": "Harjutus I — kasuta õiget käänet",
@@ -286,7 +286,7 @@ window.LANGUAGE_UI_STRINGS = {
     "lessonItems": {
       "1": {
         "title": "Õppetund 1",
-        "menuDesc": "Verbid olevikus, sõnad, grammatika ja harjutamine."
+        "menuDesc": "Tegusõnad olevikus, sõnad, grammatika ja harjutamine."
       },
       "2": {
         "title": "Õppetund 2",
@@ -354,7 +354,7 @@ window.LANGUAGE_UI_STRINGS = {
       },
       "18": {
         "title": "Õppetund 18",
-        "menuDesc": "wohin / wo, Akkusativ või Dativ koos an / in / auf."
+        "menuDesc": "wohin / wo, Akkusativ või Dativ eessõnadega an / in / auf."
       },
       "19": {
         "title": "Õppetund 19",
@@ -378,8 +378,8 @@ window.LANGUAGE_UI_STRINGS = {
   "spelling": {
     "writeNative": "Kirjuta eesti keeles",
     "writeGerman": "Kirjuta saksa keeles",
-    "correct": "Õigesti!",
-    "incorrect": "Valesti",
+    "correct": "Õige!",
+    "incorrect": "Vale",
     "expectedLabel": "Õige:",
     "noVerbTask": "Selle tegusõna jaoks pole õigekirjaülesannet.",
     "writeAnswer": "Sisesta vastus",
@@ -391,8 +391,8 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "study": {
     "hints": {
-      "tapToOpenExplanation": "Klõpsa kaardil, et avada selgitus.",
-      "tapToRevealGerman": "Klõpsa kaardil, et näha saksa sõna."
+      "tapToOpenExplanation": "Puuduta kaarti, et avada selgitus.",
+      "tapToRevealGerman": "Puuduta kaarti, et näha saksakeelset sõna."
     },
     "sections": {
       "mainIdea": "Põhiidee",

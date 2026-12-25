@@ -54,7 +54,7 @@ window.LANGUAGE_UI_STRINGS = {
     "markMastered": "100% znam",
     "shuffleVerbs": "Wymieszaj czasowniki",
     "restartSession": "🔄 Powtórz sesję od nowa",
-    "markSessionLearned": "🏅 Oznacz sesję jako nauczoną",
+    "markSessionLearned": "🏅 Oznacz sesję jako opanowaną",
     "chooseAnotherGroup": "Wybierz inną grupę",
     "listen": "Słuchaj",
     "listenPlural": "Słuchaj liczby mnogiej",
@@ -86,10 +86,10 @@ window.LANGUAGE_UI_STRINGS = {
     "nativeToDe": "🔄 {code} ➔ DE"
   },
   "hints": {
-    "tapToReveal": "Dotknij karty, aby zobaczyć tłumaczenie.",
+    "tapToReveal": "Dotknij fiszki, aby zobaczyć tłumaczenie.",
     "chooseNextStep": "Wybierz, co zrobić dalej.",
     "chooseModeOrReturn": "Wybierz inny tryb lub wróć później do powtórki.",
-    "trainingCard": "Karta ćwiczenia {title}"
+    "trainingCard": "Fiszka z ćwiczeniem {title}"
   },
   "card": {
     "pluralLabel": "Lm.",
@@ -102,10 +102,10 @@ window.LANGUAGE_UI_STRINGS = {
     "lastSessionLabel": "Ostatnia sesja",
     "problemLabel": "Problematyczne",
     "levelCompleteTitle": "Świetnie! Poziom {label} ukończony! 🎉",
-    "levelCompleteDesc": "Opanowałeś wszystkie słowa tej grupy. Czas zrobić następny krok!",
+    "levelCompleteDesc": "Wszystkie słowa z tej grupy są opanowane. Czas zrobić następny krok!",
     "noActiveWords": "W tej grupie nie ma aktywnych słów.",
-    "noCardsInSession": "W tej sesji nie ma kart.",
-    "cardNotFound": "Nie znaleziono karty"
+    "noCardsInSession": "W tej sesji nie ma fiszek.",
+    "cardNotFound": "Nie znaleziono fiszki"
   },
   "verb": {
     "infinitive": "Infinitiv",
@@ -121,8 +121,8 @@ window.LANGUAGE_UI_STRINGS = {
     "writePastParticiple": "Napisz formę Partizip II",
     "guessPastParticiple": "Zgadnij formę Partizip II",
     "translationPrefix": "Tłumaczenie:",
-    "hintTapAnswer": "Dotknij karty, aby zobaczyć odpowiedź.",
-    "hintTapSwitch": "Dotknij karty, aby zmienić formę.",
+    "hintTapAnswer": "Dotknij fiszki, aby zobaczyć odpowiedź.",
+    "hintTapSwitch": "Dotknij fiszki, aby zmienić formę.",
     "hintSessionProgress": "{label}: {current} / {total}. {tap}",
     "noShuffleForms": "Ten czasownik nie ma wystarczająco wielu form do mieszania."
   },
@@ -134,7 +134,7 @@ window.LANGUAGE_UI_STRINGS = {
     "verbShuffleOff": "Mieszanie czasowników wyłączone.",
     "spellingOn": "Tryb pisowni włączony.",
     "spellingOff": "Tryb pisowni wyłączony.",
-    "showingKnown": "Pokazujemy znane karty.",
+    "showingKnown": "Pokazujemy znane fiszki.",
     "problemModeOff": "Tryb problematycznych słów wyłączony.",
     "showingProblems": "Pokazujemy problematyczne słowa.",
     "noProblems": "Brak problematycznych słów.",
@@ -147,41 +147,41 @@ window.LANGUAGE_UI_STRINGS = {
     "continueKnownReview": "Kontynuujemy powtórkę znanych słów.",
     "noVerbToMark": "Brak czasowników do oznaczenia.",
     "verbMarkedKnown": "Czasownik oznaczony jako znany.",
-    "noCardToMark": "Brak kart do oznaczenia.",
+    "noCardToMark": "Brak fiszek do oznaczenia.",
     "markedKnown": "Oznaczono jako znane.",
-    "noCard": "Brak karty do oznaczenia.",
+    "noCard": "Brak fiszki do oznaczenia.",
     "answerRevealed": "Odpowiedź ujawniona. Słowo pozostaje w sesji.",
     "returnedToStudy": "Powrócono do trybu nauki.",
-    "leftInProblems": "Pozostawiono w grupie problematycznej.",
+    "leftInProblems": "Pozostawiono w grupie problematycznych słów.",
     "leftForReview": "Pozostawiono do powtórki.",
     "showingTimeReview": "Pokazujemy: {label}.",
     "continueTimeReview": "Kontynuujemy: {label}.",
     "enterAnswerFirst": "Najpierw wpisz poprawną odpowiedź i dotknij „Sprawdź”.",
-    "noCardForMastered": "Brak karty do dodania do 100% znanych.",
+    "noCardForMastered": "Brak fiszki do dodania do 100% znanych.",
     "addedMastered": "Słowo dodano do 100% znanych.",
     "alreadyMastered": "Słowo jest już na liście 100% znanych.",
-    "noCardForUnwanted": "Brak karty do oznaczenia jako niepotrzebnej.",
+    "noCardForUnwanted": "Brak fiszki do oznaczenia jako niepotrzebnej.",
     "markedUnwanted": "Słowo oznaczone jako niepotrzebne.",
-    "loadFailed": "Nie udało się załadować kart. Odśwież stronę lub sprawdź dostępność plików danych.",
+    "loadFailed": "Nie udało się załadować fiszek. Odśwież stronę lub sprawdź dostępność plików danych.",
     "noCompletedSession": "Brak ukończonej sesji do powtórki.",
     "showingLastSession": "Pokazujemy ostatnią ukończoną sesję.",
-    "sessionArchivedNext": "Ostatnia sesja oznaczona jako nauczona. Załadowano następną sesję.",
-    "sessionArchived": "Ostatnia sesja oznaczona jako nauczona."
+    "sessionArchivedNext": "Ostatnia sesja oznaczona jako opanowana. Załadowano następną sesję.",
+    "sessionArchived": "Ostatnia sesja oznaczona jako opanowana."
   },
   "review": {
     "weekLabel": "Przegląd tygodniowy",
-    "weekEmpty": "Brak nauczonych słów do przeglądu tygodniowego.",
+    "weekEmpty": "Brak opanowanych słów do przeglądu tygodniowego.",
     "weekDone": "Przegląd tygodniowy zakończony.",
-    "weekCount": "Słowa nauczone w tym tygodniu: {count}",
+    "weekCount": "Słowa opanowane w tym tygodniu: {count}",
     "monthLabel": "Przegląd miesięczny",
-    "monthEmpty": "Brak nauczonych słów do przeglądu miesięcznego.",
+    "monthEmpty": "Brak opanowanych słów do przeglądu miesięcznego.",
     "monthDone": "Przegląd miesięczny zakończony.",
-    "monthCount": "Słowa nauczone w tym miesiącu: {count}",
+    "monthCount": "Słowa opanowane w tym miesiącu: {count}",
     "knownReviewDone": "Powtórka znanych słów zakończona."
   },
   "lists": {
     "noUnwanted": "Brak niepotrzebnych słów.",
-    "noLearned": "Brak nauczonych słów.",
+    "noLearned": "Brak opanowanych słów.",
     "noMastered": "Brak 100% znanych słów."
   },
   "restore": {
@@ -193,15 +193,15 @@ window.LANGUAGE_UI_STRINGS = {
     "directionTitle": "Kierunek tłumaczenia",
     "directionBody": "Dotknij, aby przełączać między <strong>DE→{code}</strong> a <strong>{code}→DE</strong>.",
     "problemTitle": "Problematyczne słowa",
-    "problemBody": "Dotknij <strong>Problematyczne</strong>, aby ćwiczyć słowa, w których się pomyliłeś. „Nie znam” dodaje słowo do tej listy; w tym trybie „Znam” obniża jego poziom błędów.",
+    "problemBody": "Dotknij <strong>Problematyczne</strong>, aby ćwiczyć słowa, w których popełniasz błędy. „Nie znam” dodaje słowo do tej listy; w tym trybie „Znam” obniża jego poziom błędów.",
     "spellingTitle": "Pisownia",
     "spellingBody": "Dotknij <strong>Pisownia</strong>, aby przed odpowiedzią samodzielnie wpisać słowo.",
     "intensityTitle": "Intensywność sesji",
-    "intensityBody": "Wybierz, ile słów uczyć się w jednej sesji: <strong>Łatwy · 10</strong>, <strong>Normalny · 20</strong> lub <strong>Intensywny · 30</strong>.",
+    "intensityBody": "Wybierz, ilu słów chcesz się uczyć w jednej sesji: <strong>Łatwy · 10</strong>, <strong>Normalny · 20</strong> lub <strong>Intensywny · 30</strong>.",
     "listeningTitle": "Słuchanie",
-    "listeningBody": "Dotknij ikony głośnika na karcie, aby usłyszeć wymowę.",
+    "listeningBody": "Dotknij ikony głośnika na fiszce, aby usłyszeć wymowę.",
     "unwantedTitle": "Niepotrzebne słowa",
-    "unwantedBody": "Dotknij przekreślonego oka w rogu karty — słowo zniknie z sesji. Możesz je przywrócić w „Opcje dodatkowe”.",
+    "unwantedBody": "Dotknij przekreślonego oka w rogu fiszki — słowo zniknie z sesji. Możesz je przywrócić w sekcji „Opcje dodatkowe”.",
     "answersTitle": "Odpowiedzi",
     "answersBody": "<strong>Znam</strong> — znasz odpowiedź. <strong>Nie znam</strong> — pomaga zapamiętać i dodaje słowo do problematycznych. <strong>Dalej</strong> — pomija bez oceny.",
     "extraTitle": "Opcje dodatkowe",
@@ -209,7 +209,7 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "extra": {
     "wordManagement": "Zarządzanie słowami",
-    "statistics": "Statystyka",
+    "statistics": "Statystyki",
     "settings": "Ustawienia"
   },
   "settings": {
@@ -252,33 +252,33 @@ window.LANGUAGE_UI_STRINGS = {
     "sections": {
       "grammar": "Gramatyka",
       "exercise": "Ćwiczenie",
-      "translate": "Tłumacz",
+      "translate": "Przetłumacz",
       "exerciseCombined": "Übung / Ćwiczenie",
       "dialogues": "Dialogi / zdania",
       "words": "Słowa",
-      "names": "Imiona",
+      "names": "Nazwy własne",
       "reading": "Tekst / czytanie"
     },
     "hints": {
-      "tapToRevealAnswer": "Dotknij karty, aby zobaczyć odpowiedź.",
-      "tapToContinue": "Dotknij karty, aby kontynuować.",
-      "tapToRevealGerman": "Dotknij karty, aby zobaczyć niemieckie tłumaczenie.",
-      "tapNextStep": "Dotknij karty, aby przejść do następnego kroku.",
-      "exerciseCardAria": "Karta ćwiczenia {title}"
+      "tapToRevealAnswer": "Dotknij fiszki, aby zobaczyć odpowiedź.",
+      "tapToContinue": "Dotknij fiszki, aby kontynuować.",
+      "tapToRevealGerman": "Dotknij fiszki, aby zobaczyć niemieckie tłumaczenie.",
+      "tapNextStep": "Dotknij fiszki, aby przejść do następnego kroku.",
+      "exerciseCardAria": "Fiszka z ćwiczeniem {title}"
     },
     "cta": {
-      "tapNextCard": "Dotknij następnej karty",
+      "tapNextCard": "Dotknij następnej fiszki",
       "tapToRevealAnswer": "Dotknij, aby zobaczyć odpowiedź",
       "tapContinue": "Dotknij, aby kontynuować",
       "transformSentence": "Przekształć zdanie.",
-      "transformThirdSingular": "Przekształć zdanie w 3. osobie liczby pojedynczej.",
-      "transformFirstPlural": "Przekształć zdanie w 1. osobie liczby mnogiej."
+      "transformThirdSingular": "Przekształć zdanie na 3. osobę liczby pojedynczej.",
+      "transformFirstPlural": "Przekształć zdanie na 1. osobę liczby mnogiej."
     },
     "exerciseMeta": {
       "fillCase": "Übung I — użyj właściwego przypadku",
       "chooseCasePlural": "Wybierz właściwy przypadek i utwórz liczbę mnogą!",
       "answerPlural": "Teraz odpowiedz w liczbie mnogiej.",
-      "translate": "Übung II — tłumacz",
+      "translate": "Übung II — przetłumacz",
       "formDu": "Forma 1/3: ty (liczba pojedyncza)",
       "formIhr": "Forma 2/3: wy (liczba mnoga)",
       "formSie": "Forma 3/3: Sie (forma grzecznościowa)"
@@ -391,8 +391,8 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "study": {
     "hints": {
-      "tapToOpenExplanation": "Kliknij kartę, aby otworzyć wyjaśnienie.",
-      "tapToRevealGerman": "Kliknij kartę, aby zobaczyć niemieckie słowo."
+      "tapToOpenExplanation": "Dotknij fiszki, aby otworzyć wyjaśnienie.",
+      "tapToRevealGerman": "Dotknij fiszki, aby zobaczyć niemieckie słowo."
     },
     "sections": {
       "mainIdea": "Główna myśl",
@@ -404,7 +404,7 @@ window.LANGUAGE_UI_STRINGS = {
       "mistakes": "Typowe błędy",
       "remember": "Pamiętaj",
       "comparisonFocus": "Ważne porównanie",
-      "comparisonBadge": "KARTA PORÓWNAWCZA"
+      "comparisonBadge": "FISZKA PORÓWNAWCZA"
     },
     "table": {
       "word": "Słowo",

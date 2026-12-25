@@ -12,8 +12,8 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "app": {
     "title": "Tysk • NB-DE",
-    "subtitle": "Din smarte læreguide for tysk etter nivåer",
-    "shellLabel": "Tysk–norsk kort"
+    "subtitle": "Din smarte guide til tysk, nivå for nivå",
+    "shellLabel": "Tysk-norske kort"
   },
   "menu": {
     "mainNav": "Hovedmeny",
@@ -205,7 +205,7 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Svar",
     "answersBody": "<strong>Jeg kan det</strong> — du kan svaret. <strong>Jeg kan det ikke</strong> — hjelper deg å huske og legger ordet til problemordene. <strong>Neste</strong> — hopper over uten vurdering.",
     "extraTitle": "Flere valg",
-    "extraBody": "Åpne <strong>Flere valg</strong> for å se ukes- og månedsoversikten, kjente ord og hente fram skjulte ord."
+    "extraBody": "Åpne <strong>Flere valg</strong> for å se ukes- og månedsoversikten og kjente ord og for å hente fram skjulte ord."
   },
   "extra": {
     "wordManagement": "Ordadministrasjon",

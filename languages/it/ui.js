@@ -2,17 +2,17 @@ window.LANGUAGE_UI_STRINGS = {
   "__langCode": "it",
   "splash": {
     "title": "Tedesco",
-    "subtitle": "Imparare il tedesco",
+    "subtitle": "Impara il tedesco",
     "ariaLabel": "Caricamento"
   },
   "languageSelect": {
     "title": "Scegli la lingua",
-    "footer": "Imparare il tedesco",
+    "footer": "Impara il tedesco",
     "ariaLabel": "Scelta della lingua"
   },
   "app": {
     "title": "Tedesco • IT-DE",
-    "subtitle": "La tua guida intelligente per imparare il tedesco per livello",
+    "subtitle": "La tua guida intelligente per imparare il tedesco livello per livello",
     "shellLabel": "Schede tedesco–italiano"
   },
   "menu": {
@@ -193,7 +193,7 @@ window.LANGUAGE_UI_STRINGS = {
     "directionTitle": "Direzione di traduzione",
     "directionBody": "Tocca per passare da <strong>DE→{code}</strong> a <strong>{code}→DE</strong> e viceversa.",
     "problemTitle": "Parole problematiche",
-    "problemBody": "Tocca <strong>Problematiche</strong> per esercitarti sulle parole in cui hai sbagliato. «Non lo so» aggiunge la parola a questo elenco; in questa modalità «Lo so» ne riduce il livello di errore.",
+    "problemBody": "Tocca <strong>Problematiche</strong> per esercitarti sulle parole che hai sbagliato. «Non lo so» aggiunge la parola a questo elenco; in questa modalità «Lo so» ne riduce il livello di errore.",
     "spellingTitle": "Ortografia",
     "spellingBody": "Tocca <strong>Ortografia</strong> per scrivere tu stesso la parola prima di vedere la risposta.",
     "intensityTitle": "Intensità della sessione",
@@ -256,7 +256,7 @@ window.LANGUAGE_UI_STRINGS = {
       "exerciseCombined": "Übung / Esercizio",
       "dialogues": "Dialoghi / frasi",
       "words": "Parole",
-      "names": "Nomi",
+      "names": "Nomi propri",
       "reading": "Testo / lettura"
     },
     "hints": {

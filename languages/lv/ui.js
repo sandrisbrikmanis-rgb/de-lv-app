@@ -1,7 +1,7 @@
 window.LANGUAGE_UI_STRINGS = {
   "__langCode": "lv",
   "splash": {
-    "title": "Vācu Valoda",
+    "title": "Vācu valoda",
     "subtitle": "Deutsch lernen",
     "ariaLabel": "Ielāde"
   },
