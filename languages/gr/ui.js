@@ -256,7 +256,7 @@ window.LANGUAGE_UI_STRINGS = {
       "grammar": "Γραμματική",
       "exercise": "Άσκηση",
       "translate": "Μετάφραση",
-      "exerciseCombined": "Übung / Άσκηση",
+      "exerciseCombined": "Άσκηση",
       "dialogues": "Διάλογοι / προτάσεις",
       "words": "Λέξεις",
       "names": "Ονόματα",

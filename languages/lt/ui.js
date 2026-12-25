@@ -256,7 +256,7 @@ window.LANGUAGE_UI_STRINGS = {
       "grammar": "Gramatika",
       "exercise": "Pratimas",
       "translate": "Versti",
-      "exerciseCombined": "Übung / Pratimas",
+      "exerciseCombined": "Pratimas",
       "dialogues": "Dialogai / sakiniai",
       "words": "Žodžiai",
       "names": "Vardai",

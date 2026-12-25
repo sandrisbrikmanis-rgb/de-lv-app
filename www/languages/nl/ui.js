@@ -256,7 +256,7 @@ window.LANGUAGE_UI_STRINGS = {
       "grammar": "Grammatica",
       "exercise": "Oefening",
       "translate": "Vertaal",
-      "exerciseCombined": "Übung / Oefening",
+      "exerciseCombined": "Oefening",
       "dialogues": "Dialogen / zinnen",
       "words": "Woorden",
       "names": "Namen",

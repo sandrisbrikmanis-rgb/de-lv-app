@@ -256,7 +256,7 @@ window.LANGUAGE_UI_STRINGS = {
       "grammar": "Nyelvtan",
       "exercise": "Gyakorlat",
       "translate": "Fordítás",
-      "exerciseCombined": "Übung / Gyakorlat",
+      "exerciseCombined": "Gyakorlat",
       "dialogues": "Párbeszédek / mondatok",
       "words": "Szavak",
       "names": "Nevek",

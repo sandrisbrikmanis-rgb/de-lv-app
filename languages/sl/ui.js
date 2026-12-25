@@ -256,7 +256,7 @@ window.LANGUAGE_UI_STRINGS = {
       "grammar": "Slovnica",
       "exercise": "Vaja",
       "translate": "Prevod",
-      "exerciseCombined": "Übung / Vaja",
+      "exerciseCombined": "Vaja",
       "dialogues": "Dialogi / stavki",
       "words": "Besede",
       "names": "Lastna imena",

@@ -256,7 +256,7 @@ window.LANGUAGE_UI_STRINGS = {
       "grammar": "Gramatika",
       "exercise": "Vežba",
       "translate": "Prevedite",
-      "exerciseCombined": "Übung / Vežba",
+      "exerciseCombined": "Vežba",
       "dialogues": "Dijalozi / rečenice",
       "words": "Reči",
       "names": "Imena",

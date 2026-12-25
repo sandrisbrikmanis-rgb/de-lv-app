@@ -256,7 +256,7 @@ window.LANGUAGE_UI_STRINGS = {
       "grammar": "Grammatikk",
       "exercise": "Øvelse",
       "translate": "Oversett",
-      "exerciseCombined": "Übung / Øvelse",
+      "exerciseCombined": "Øvelse",
       "dialogues": "Dialoger / setninger",
       "words": "Ord",
       "names": "Navn",

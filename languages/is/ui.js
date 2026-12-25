@@ -256,7 +256,7 @@ window.LANGUAGE_UI_STRINGS = {
       "grammar": "Málfræði",
       "exercise": "Æfing",
       "translate": "Þýddu",
-      "exerciseCombined": "Übung / Æfing",
+      "exerciseCombined": "Æfing",
       "dialogues": "Samtöl / setningar",
       "words": "Orð",
       "names": "Nöfn",

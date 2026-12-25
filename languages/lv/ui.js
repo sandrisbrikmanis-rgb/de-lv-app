@@ -256,7 +256,7 @@ window.LANGUAGE_UI_STRINGS = {
       "grammar": "Gramatika",
       "exercise": "Vingrinājums",
       "translate": "Pārtulko",
-      "exerciseCombined": "Übung / Vingrinājums",
+      "exerciseCombined": "Vingrinājums",
       "dialogues": "Dialogi / teikumi",
       "words": "Vārdi",
       "names": "Īpašvārdi",

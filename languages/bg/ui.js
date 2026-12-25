@@ -256,7 +256,7 @@ window.LANGUAGE_UI_STRINGS = {
       "grammar": "Граматика",
       "exercise": "Упражнение",
       "translate": "Превод",
-      "exerciseCombined": "Übung / Упражнение",
+      "exerciseCombined": "Упражнение",
       "dialogues": "Диалози / изречения",
       "words": "Думи",
       "names": "Собствени имена",
