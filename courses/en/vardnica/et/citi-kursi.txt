@@ -1,0 +1,23 @@
+data/et/b1.js:54948 [edasi-tagasi pilet] "lv": "edasi-tagasi pilet",
+data/et/b1.js:66182 [telefoniputka] "lv": "telefoniputka",
+data/et/b2.js:5223 [prahtima] "lv": "prahtima • rentima",
+courses/es/lang/et/vardi.tsv:4861 [edasi-tagasi pilet] b1:2341 | B1 | Rückfahrkarte | el billete de ida y vuelta | edasi-tagasi pilet | DE
+courses/es/lang/et/vardi.tsv:5580 [telefoniputka] b1:2876 | B1 | Telefonzelle | la cabina telefónica | telefoniputka | DE
+courses/es/lang/et/vardi.tsv:6716 [prahtima] b2:323 | B2 | chartern | fletar | prahtima • rentima | DE
+courses/es/cards/nozimes/tulk/et/k-11.txt:384 [tagasiraha] C tagasi antav raha; tagasitee = Jätke tagasiraha endale.
+courses/es/cards/nozimes/tulk/et/k-13.txt:412 [prahtima] X Tegusõna on *fletar*: laeva või lennukit prahtima ehk rentima.
+courses/es/cards/nozimes/tulk/et/k-17.txt:74 [tagasiraha] E _Jäta_ tagasiraha _endale_.
+courses/es/cards/nozimes/tulk/et/k-18.txt:690 [tagasiraha] C vahetus; tagasiraha = Palun, teie tagasiraha.
+courses/es/variants/mx/nozimes-darbs/tulk/et/1.txt:43 [edasi-tagasi pilet] 43 | Üheotsapilet on *boleto sencillo*, edasi-tagasi pilet *boleto de viaje redondo*.
+courses/es/variants/mx/nozimes-darbs/tulk/et/1.txt:436 [tagasiraha] 436 | vahetus; peenraha; tagasiraha
+courses/es/variants/mx/nozimes-darbs/tulk/et/1.txt:437 [edasi-tagasi pilet] 437 | *Ida y vuelta* tähendab „edasi-tagasi“, aga edasi-tagasi pilet on *el boleto de viaje redondo*.
+courses/es/variants/mx/nozimes-darbs/tulk/et/1.txt:438 [Tagasiraha] 438 | Staadionil on *la vuelta* _ring_, tantsus ja tänaval _pööre_, reisil _tagasitulek_. Tagasiraha poes on *el cambio*.
+courses/es/variants/mx/nozimes-darbs/tulk/et/1.txt:476 [tagasiraha] 476 | Muutus, vahetus • Peenraha, tagasiraha • Vahetuskurss
+courses/es/variants/mx/nozimes-darbs/tulk/et/1.txt:477 [tagasiraha_] 477 | Põhiidee: *cambio* on _muutus_ või _vahetus_. Poes on see _peenraha_ või _tagasiraha_, pangas _vahetuskurss_.
+courses/es/variants/mx/nozimes-darbs/tulk/et/1.txt:479 [tagasiraha_] 479 | Palun jätke _tagasiraha_ endale!
+courses/es/variants/mx/nozimes-darbs/tulk/et/1.txt:482 [tagasiraha_] o?* „Kas teil on _peenraha_?“, aga *el cambio*, mis sulle pärast ostu tagasi antakse, on _tagasiraha_. Pangas valuuta puhul on *cambio* _vahetuskurss_.
+== sv-wt 20
+data/et/b1.js:54948 [edasi-tagasi pilet] "lv": "edasi-tagasi pilet",
+data/et/b1.js:66182 [telefoniputka] "lv": "telefoniputka",
+data/et/b2.js:5223 [prahtima] "lv": "prahtima • rentima",
+== pv-wt 4
