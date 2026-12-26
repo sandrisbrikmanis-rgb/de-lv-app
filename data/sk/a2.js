@@ -6093,7 +6093,7 @@ const A2_WORDS = [
         {
           "word": "streichen",
           "meaning": "natierať, maľovať",
-          "example": "Wir streichen die Wand weiß. – Natierame stenu na bielo."
+          "example": "Wir streichen die Wand weiß. – Natierame stenu nabielo."
         }
       ],
       "tip": [
@@ -7853,7 +7853,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Das Band, der Band a die Band sa píšu rovnako, ale znamenajú rôzne veci.",
-        "V anatómii a pri predmetoch je množné číslo die Bänder; v prenesenom význame existuje aj die Bande (familiäre Bande), ale v jednotnom čísle znamená die Bande banda (skupina zločincov)."
+        "V anatómii a pri predmetoch je množné číslo die Bänder; v prenesenom význame existuje aj die Bande (familiäre Bande), ale v jednotnom čísle znamená die Bande bandu (skupinu zločincov)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -32380,7 +32380,7 @@ const A2_WORDS = [
         },
         {
           "de": "Sie lackiert sich die Nägel rot.",
-          "lv": "Lakuje si nechty na červeno."
+          "lv": "Lakuje si nechty načerveno."
         },
         {
           "de": "Er schlägt einen Nagel in die Wand.",
@@ -49005,7 +49005,7 @@ const A2_WORDS = [
       "explanation": [
         "Hlavná myšlienka: klein je prídavné meno s významom malý: o rozmere, rozsahu, veku alebo dôležitosti. Das Zimmer ist klein, ein kleines Problem.",
         "Stupňovanie: klein, kleiner, am kleinsten. O dieťati znamená klein malý vekom: Als ich klein war ...",
-        "Opak je groß. Ako podstatné meno die Kleinen znamená maličkí, deti."
+        "Opak je groß. Ako podstatné meno die Kleinen znamená maličkých, deti."
       ],
       "examples": [
         {
