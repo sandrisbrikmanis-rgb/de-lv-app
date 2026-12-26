@@ -11100,7 +11100,7 @@ const B2_WORDS = [
   },
   {
     "de": "erschüttern",
-    "lv": "sukrėsti • pribloškti • pakirsti",
+    "lv": "sukrėsti • priblokšti • pakirsti",
     "level": "B2"
   },
   {
@@ -21818,7 +21818,7 @@ const B2_WORDS = [
     "de": "Schutzimpfung",
     "de_article": "die",
     "de_plural": "die Schutzimpfungen",
-    "lv": "apsauginis skiepijimas • skiepas",
+    "lv": "apsauginis skiepijimas • skiepai",
     "level": "B2"
   },
   {

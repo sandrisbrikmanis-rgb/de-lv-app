@@ -82387,7 +82387,7 @@ const B1_WORDS = [
     "de": "Reservierung",
     "de_article": "die",
     "de_plural": "die Reservierungen",
-    "lv": "rezervacija",
+    "lv": "vietos užsakymas",
     "level": "B1"
   },
   {

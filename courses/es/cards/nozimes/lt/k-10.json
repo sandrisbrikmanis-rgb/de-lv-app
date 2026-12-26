@@ -1370,20 +1370,20 @@
   "level": "B1",
   "es": "la reserva",
   "type": "POLY",
-  "translation": "Rezervacija • Atsargos • Rezervatas • Santūrumas",
+  "translation": "Vietos užsakymas • Atsargos • Rezervatas • Santūrumas",
   "forms": [
    "reserva",
    "reservas"
   ],
   "explanation": [
-   "Pagrindinė mintis: reserva yra viešbučio rezervacija, vėlesniam laikui laikomos atsargos ir gamtos rezervatas.",
+   "Pagrindinė mintis: reserva yra viešbučio kambario užsakymas, vėlesniam laikui laikomos atsargos ir gamtos rezervatas.",
    "Kalbant apie žmogų, tai santūrumas: hablar con reserva – kalbėti santūriai.",
    "Rezervatas paprastai vadinamas la reserva natural. Atsargos dažnai vartojamos daugiskaita: las reservas de agua."
   ],
   "examples": [
    {
     "es": "Tengo una reserva para dos personas.",
-    "lv": "Turiu rezervaciją dviem žmonėms."
+    "lv": "Turiu vietų užsakymą dviem žmonėms."
    },
    {
     "es": "Las reservas de gas son bajas.",
@@ -1399,7 +1399,7 @@
    },
    {
     "es": "Quiero anular mi reserva de hotel.",
-    "lv": "Noriu atšaukti savo viešbučio rezervaciją."
+    "lv": "Noriu atšaukti savo viešbučio užsakymą."
    }
   ],
   "comparison": [
@@ -1420,7 +1420,7 @@
    }
   ],
   "tip": [
-   "Viešbutis ir restoranas – rezervacija, vanduo ir dujos – atsargos, gyvūnai – rezervatas, kalbėjimo būdas – santūrumas.",
+   "Viešbutis ir restoranas – užsakymas, vanduo ir dujos – atsargos, gyvūnai – rezervatas, kalbėjimo būdas – santūrumas.",
    "Rezervuoti yra hacer una reserva arba tiesiog reservar."
   ],
   "important": [
@@ -1434,7 +1434,7 @@
       "reserva"
      ],
      "purple": [
-      "rezervacija",
+      "užsakymas",
       "atsargos",
       "rezervatas"
      ]
@@ -1468,7 +1468,7 @@
      },
      "lv": {
       "purple": [
-       "rezervaciją"
+       "užsakymą"
       ]
      }
     },
@@ -1516,7 +1516,7 @@
      },
      "lv": {
       "purple": [
-       "rezervaciją"
+       "užsakymą"
       ]
      }
     }
@@ -1563,7 +1563,7 @@
    "tip": [
     {
      "purple": [
-      "rezervacija",
+      "užsakymas",
       "atsargos",
       "rezervatas",
       "santūrumas"
