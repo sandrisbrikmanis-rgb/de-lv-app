@@ -32555,7 +32555,7 @@ const B1_WORDS = [
       "translation": "kopa • hromada",
       "explanation": [
         "Hlavná myšlienka: der Haufen je podstatné meno mužského rodu s významom kopa, hromada — viacero predmetov nahádzaných alebo nahromadených spolu. Množné číslo: die Haufen.",
-        "V hovorovej reči ein Haufen + podstatné meno znamená veľa, kopa: ein Haufen Arbeit (kopa práce), ein Haufen Leute (zástup ľudí). Neznamená usporiadanú kopu — na tú sa používa der Stapel."
+        "V hovorovej reči ein Haufen + podstatné meno znamená veľa, kopu: ein Haufen Arbeit (kopa práce), ein Haufen Leute (zástup ľudí). Neznamená usporiadanú kopu — na tú sa používa der Stapel."
       ],
       "examples": [
         {
@@ -43059,7 +43059,7 @@ const B1_WORDS = [
         "Typické zložené slová: Fahrtkosten, Mietkosten, Nebenkosten (vedľajšie náklady)."
       ],
       "important": [
-        "V tomto význame slovo zvyčajne nemá jednotné číslo; die Kost je iné slovo, ktoré znamená strava.",
+        "V tomto význame slovo zvyčajne nemá jednotné číslo; die Kost je iné slovo, ktoré znamená stravu.",
         "Die Kosten sa zvyčajne používa spolu s tragen, decken, senken (znížiť)."
       ],
       "sectionAccents": {
@@ -61926,7 +61926,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Po spritzen v zmysle nanášania tekutiny nasleduje akuzatív: Er spritzt die Pflanzen.",
-        "Podstatné meno die Spritze znamená injekčná striekačka."
+        "Podstatné meno die Spritze znamená injekčnú striekačku."
       ],
       "sectionAccents": {
         "explanation": {
@@ -63681,7 +63681,7 @@ const B1_WORDS = [
         },
         {
           "de": "Am Wochenende streichen wir die Küche weiß.",
-          "lv": "Cez víkend vymaľujeme kuchyňu na bielo."
+          "lv": "Cez víkend vymaľujeme kuchyňu nabielo."
         },
         {
           "de": "Sie streicht Butter aufs Brot.",

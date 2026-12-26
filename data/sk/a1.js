@@ -9477,7 +9477,7 @@ const A1_WORDS = [
       "layout": "standardStudy",
       "translation": "súrodenci",
       "explanation": [
-        "Hlavná myšlienka: die Geschwister je podstatné meno v množnom čísle, ktoré znamená súrodenci, t. j. bratia a sestry, všetky deti v jednej rodine: Hast du Geschwister? Jednotné číslo sa prakticky nepoužíva.",
+        "Hlavná myšlienka: die Geschwister je podstatné meno v množnom čísle, ktoré znamená súrodencov, t. j. bratov a sestry, všetky deti v jednej rodine: Hast du Geschwister? Jednotné číslo sa prakticky nepoužíva.",
         "Jedného brata alebo sestru označuje der Bruder alebo die Schwester. Člen je die Geschwister a sloveso je v množnom čísle: Meine Geschwister wohnen in Hamburg. V datíve: mit meinen Geschwistern.",
         "Slovo neurčuje pohlavie: Ich habe zwei Geschwister môžu byť bratia, sestry alebo oboje."
       ],
@@ -9538,7 +9538,7 @@ const A1_WORDS = [
             "die Schwester"
           ],
           "purple": [
-            "súrodenci",
+            "súrodencov",
             "brata alebo sestru"
           ],
           "green": [
@@ -10187,7 +10187,7 @@ const A1_WORDS = [
       "layout": "standardStudy",
       "translation": "starí rodičia",
       "explanation": [
-        "Hlavná myšlienka: die Großeltern je podstatné meno v množnom čísle, ktoré znamená starí rodičia — stará mama a starý otec spolu: Meine Großeltern wohnen auf dem Land.",
+        "Hlavná myšlienka: die Großeltern je podstatné meno v množnom čísle, ktoré znamená starých rodičov — starú mamu a starého otca spolu: Meine Großeltern wohnen auf dem Land.",
         "Jednotlivo: der Großvater (starý otec), die Großmutter (stará mama); hovorovo der Opa a die Oma. Tvar Großeltern v jednotnom čísle neexistuje.",
         "V datíve množného čísla sa tvar nemení (slovo sa už končí na -n): bei den Großeltern, mit den Großeltern."
       ],
@@ -10244,7 +10244,7 @@ const A1_WORDS = [
             "Großeltern"
           ],
           "purple": [
-            "starí rodičia"
+            "starých rodičov"
           ],
           "green": [
             "der Opa",
@@ -23654,7 +23654,7 @@ const A1_WORDS = [
       "layout": "standardStudy",
       "translation": "ona • oni • ony",
       "explanation": [
-        "Hlavná myšlienka: sie je osobné zámeno 3. osoby. V jednotnom čísle znamená ona (sie ist), v množnom čísle oni alebo ony (sie sind). Koncovka slovesa ukazuje, ktoré z nich sa myslí: sie kommt (ona) a sie kommen (oni).",
+        "Hlavná myšlienka: sie je osobné zámeno 3. osoby. V jednotnom čísle znamená „ona“ (sie ist), v množnom čísle „oni“ alebo „ony“ (sie sind). Koncovka slovesa ukazuje, ktoré z nich sa myslí: sie kommt (ona) a sie kommen (oni).",
         "Pády: akuzatív sie (ich sehe sie), datív v jednotnom čísle ihr, v množnom čísle ihnen. Aj vec so členom ženského rodu možno nahradiť zámenom sie: die Tasche – sie.",
         "Sie s veľkým písmenom (Sie) je zdvorilé „vy”; na začiatku vety pomáha rozlíšiť obsah a tvar slovesa."
       ],

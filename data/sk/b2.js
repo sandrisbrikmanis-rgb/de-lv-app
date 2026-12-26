@@ -23968,7 +23968,7 @@ const B2_WORDS = [
         },
         {
           "de": "Bitte reichen Sie die Unterlagen bis Freitag ein.",
-          "lv": "Prosím, predložte dokumentáciu do piatku."
+          "lv": "Prosím, predložte dokumentáciu do piatka."
         },
         {
           "de": "Er hat alle Unterlagen für den Antrag gesammelt.",
