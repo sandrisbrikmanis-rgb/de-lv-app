@@ -4748,7 +4748,7 @@ const B2_WORDS = [
   },
   {
     "de": "binnen",
-    "lv": "w ciągu • w obrębie",
+    "lv": "w ciągu",
     "level": "B2"
   },
   {

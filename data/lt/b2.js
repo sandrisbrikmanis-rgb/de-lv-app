@@ -394,7 +394,7 @@ const B2_WORDS = [
   },
   {
     "de": "abblitzen",
-    "lv": "atmesti",
+    "lv": "būti atmestam",
     "level": "B2"
   },
   {
@@ -3487,7 +3487,7 @@ const B2_WORDS = [
   },
   {
     "de": "beredt",
-    "lv": "iškalbingas • kalbus",
+    "lv": "iškalbingas",
     "level": "B2"
   },
   {
@@ -4748,7 +4748,7 @@ const B2_WORDS = [
   },
   {
     "de": "binnen",
-    "lv": "per • viduje",
+    "lv": "per",
     "level": "B2"
   },
   {
@@ -6692,7 +6692,7 @@ const B2_WORDS = [
   },
   {
     "de": "dreschen",
-    "lv": "kulti javus • plakti kiaušinio baltymą",
+    "lv": "kulti javus",
     "level": "B2"
   },
   {

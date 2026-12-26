@@ -12285,7 +12285,7 @@ const B2_WORDS = [
     "de": "Flur",
     "de_article": "die",
     "de_plural": "die Fluren",
-    "lv": "polje • proplanak",
+    "lv": "polje",
     "level": "B2"
   },
   {

@@ -1635,7 +1635,7 @@ a2:23	A2	Acker	el campo de cultivo	Pole	DE
 a2:474	A2	Feld	el campo	Pole	DE
 b1:353	B1	Bereich	el ámbito	Oblast • Obor	LAB
 b1:994	B1	Gebiet	el ámbito • la región	Oblast • Území	LAB
-b2:809	B2	Flur	el campo • el descampado	Pole • Paseka	DE
+b2:809	B2	Flur	el campo • el descampado	Pole	DE
 a2:756	A2	Kanal	el canal	Kanál	DE
 b1:2318	B1	Rinne	la canaleta	Žlab	DE
 a2:11	A2	absagen	cancelar	Zrušit	DE
@@ -3002,7 +3002,7 @@ b1:445	B1	Binde	la venda	Obvaz	DE
 b1:447	B1	Birke	el abedul	Bříza	DE
 b1:448	B1	Bierstube	la cervecería	Pivní hospoda	DE
 b1:453	B1	sich blamieren	hacer el ridículo	Ztrapnit se	DE
-b1:455	B1	Blase	la vejiga	Měchýř	DE
+b1:455	B1	Blase	la vejiga	Měchýř	LAB
 b1:456	B1	blättern	hojear	Prolistovat	DE
 b1:457	B1	Blech	la chapa metálica	Plech	DE
 b1:458	B1	Blei	el plomo	Olovo	DE
@@ -6575,7 +6575,7 @@ b2:185	B2	sich bemächtigen	apoderarse de	Zmocnit se	DE
 b2:186	B2	Benennung	la designación	Označení • Jmenování	LAB
 b2:187	B2	Steuerberater	el asesor fiscal	Daňový poradce	DE
 b2:188	B2	berechtigen	facultar	Oprávnit	DE
-b2:189	B2	beredt	elocuente	Hovorný	DE
+b2:189	B2	beredt	elocuente	Výmluvný	DE
 b2:190	B2	bereichern	enriquecer	Obohatit	DE
 b2:191	B2	Bergbau	la minería	Těžební průmysl	DE
 b2:193	B2	Bergmann	el minero	Horník • Uhelný horník	DE
@@ -6795,7 +6795,7 @@ b2:432	B2	Dramatiker	el dramaturgo	Dramatik • Autor divadelních her	DE
 b2:437	B2	Drehbank	el torno	Soustruh	DE
 b2:438	B2	Drehbleistift	el portaminas	Automatická tužka	DE
 b2:440	B2	Dreisprung	el triple salto	Trojskok	DE
-b2:441	B2	dreschen	trillar	Mlátit obilí • Šlehat bílek	DE
+b2:441	B2	dreschen	trillar	Mlátit obilí	DE
 b2:442	B2	Dressman	el modelo masculino	Model (muž)	LAB
 b2:443	B2	dringen	irrumpir • exigir	Vtrhnout • Požadovat	LAB
 b2:444	B2	Drogensucht	la adicción a las drogas	Drogová závislost	DE

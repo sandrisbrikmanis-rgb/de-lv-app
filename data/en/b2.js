@@ -6440,7 +6440,7 @@ const B2_WORDS = [
   },
   {
     "de": "dreschen",
-    "lv": "Thresh grain • Beat egg whites",
+    "lv": "Thresh grain",
     "level": "B2"
   },
   {
@@ -11992,7 +11992,7 @@ const B2_WORDS = [
     "de": "Flur",
     "de_article": "die",
     "de_plural": "die Fluren",
-    "lv": "Field • Glade",
+    "lv": "Field",
     "level": "B2"
   },
   {

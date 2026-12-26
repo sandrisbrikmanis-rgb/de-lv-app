@@ -11827,12 +11827,12 @@ const B1_WORDS = [
     "de": "Blase",
     "de_article": "die",
     "de_plural": "die Blasen",
-    "lv": "Bladder",
+    "lv": "Bladder • Blister",
     "level": "B1",
     "study": {
       "id": "b1-blase",
       "layout": "standardStudy",
-      "translation": "Bladder",
+      "translation": "Bladder • Blister",
       "explanation": [
         "Main idea: die Blase is a bubble, a small pocket filled with air or liquid, and also a blister or bladder on the body. The plural is die Blasen. Since the card word is Bladder, note that die Blase is also the urinary bladder.",
         "Typical uses: eine Blase am Fuß (a blister on the foot), die Seifenblase (soap bubble), die Luftblase (air bubble), die Harnblase (urinary bladder) or simply die Blase.",

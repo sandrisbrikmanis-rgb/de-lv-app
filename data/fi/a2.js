@@ -1986,12 +1986,12 @@ const A2_WORDS = [
   },
   {
     "de": "ändern",
-    "lv": "muuttaa • muuttua",
+    "lv": "muuttaa",
     "level": "A2",
     "study": {
       "id": "a2--ndern",
       "layout": "standardStudy",
-      "translation": "muuttaa • muuttua",
+      "translation": "muuttaa",
       "explanation": [
         "Pääajatus: ändern tarkoittaa muuttaa jotakin — tehdä siitä erilainen (suunnitelma, mielipide, sääntö): ändert, änderte, hat geändert. Pronominin sich kanssa se tarkoittaa muuttua: Das Wetter ändert sich.",
         "Kun ändern on transitiivinen, se vaatii akkusatiivin: Ich ändere meinen Plan. Refleksiivinen sich ändern vastaa kysymykseen ”mikä muuttuu?”: Seit dem Umzug hat sich viel geändert.",

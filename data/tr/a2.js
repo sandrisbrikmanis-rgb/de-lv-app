@@ -1989,12 +1989,12 @@ const A2_WORDS = [
   },
   {
     "de": "ändern",
-    "lv": "değiştirmek • değişmek",
+    "lv": "değiştirmek",
     "level": "A2",
     "study": {
       "id": "a2--ndern",
       "layout": "standardStudy",
-      "translation": "değiştirmek • değişmek",
+      "translation": "değiştirmek",
       "explanation": [
         "Kısaca: ändern bir şeyi değiştirmek, yani farklı kılmak demektir (bir planı, bir görüşü, bir kuralı): ändert, änderte, hat geändert. sich ile birlikte değişmek anlamına gelir: Das Wetter ändert sich.",
         "ändern geçişli kullanıldığında belirtme hâli (Akkusativ) ister: Ich ändere meinen Plan. Dönüşlü sich ändern \"ne değişiyor?\" sorusuna cevap verir: Seit dem Umzug hat sich viel geändert.",

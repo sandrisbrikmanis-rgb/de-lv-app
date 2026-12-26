@@ -3487,7 +3487,7 @@ const B2_WORDS = [
   },
   {
     "de": "beredt",
-    "lv": "eloquent • schwätzeg",
+    "lv": "eloquent",
     "level": "B2"
   },
   {

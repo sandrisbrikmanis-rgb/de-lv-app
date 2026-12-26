@@ -394,7 +394,7 @@ const B2_WORDS = [
   },
   {
     "de": "abblitzen",
-    "lv": "a fi respins • a respinge",
+    "lv": "a fi respins",
     "level": "B2"
   },
   {
@@ -3487,7 +3487,7 @@ const B2_WORDS = [
   },
   {
     "de": "beredt",
-    "lv": "elocvent • vorbăreț",
+    "lv": "elocvent",
     "level": "B2"
   },
   {
@@ -4748,7 +4748,7 @@ const B2_WORDS = [
   },
   {
     "de": "binnen",
-    "lv": "în decurs de • în interiorul",
+    "lv": "în decurs de",
     "level": "B2"
   },
   {

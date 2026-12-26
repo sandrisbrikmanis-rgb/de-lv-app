@@ -1989,12 +1989,12 @@ const A2_WORDS = [
   },
   {
     "de": "ändern",
-    "lv": "променям • променя • променям се • променя се",
+    "lv": "променям • променя",
     "level": "A2",
     "study": {
       "id": "a2--ndern",
       "layout": "standardStudy",
-      "translation": "променям • променя • променям се • променя се",
+      "translation": "променям • променя",
       "explanation": [
         "Накратко: ändern означава променям нещо — правя го различно (план, мнение, правило): ändert, änderte, hat geändert. Със sich става „променям се“: Das Wetter ändert sich.",
         "Когато ändern е преходен, изисква винителен падеж: Ich ändere meinen Plan. Възвратният sich ändern отговаря на въпроса „какво се променя?“: Seit dem Umzug hat sich viel geändert.",

@@ -6691,7 +6691,7 @@ const B2_WORDS = [
   },
   {
     "de": "dreschen",
-    "lv": "treskje • piske",
+    "lv": "treskje",
     "level": "B2"
   },
   {

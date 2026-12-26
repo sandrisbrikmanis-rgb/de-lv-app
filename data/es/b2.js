@@ -3495,7 +3495,7 @@ const B2_WORDS = [
   },
   {
     "de": "beredt",
-    "lv": "elocuente • persuasivo",
+    "lv": "elocuente",
     "level": "B2"
   },
   {
@@ -12293,7 +12293,7 @@ const B2_WORDS = [
     "de": "Flur",
     "de_article": "die",
     "de_plural": "die Fluren",
-    "lv": "campo • claro",
+    "lv": "campo • campiña",
     "level": "B2"
   },
   {
@@ -24335,7 +24335,7 @@ const B2_WORDS = [
     "de": "Verdienst",
     "de_article": "das",
     "de_plural": "die Verdienste",
-    "lv": "ganancias • mérito",
+    "lv": "mérito",
     "level": "B2"
   },
   {

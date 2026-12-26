@@ -1989,12 +1989,12 @@ const A2_WORDS = [
   },
   {
     "de": "ändern",
-    "lv": "meniť • zmeniť • meniť sa",
+    "lv": "meniť • zmeniť",
     "level": "A2",
     "study": {
       "id": "a2--ndern",
       "layout": "standardStudy",
-      "translation": "meniť • zmeniť • meniť sa",
+      "translation": "meniť • zmeniť",
       "explanation": [
         "Hlavná myšlienka: ändern znamená meniť niečo — robiť to iným (plán, názor, pravidlo): ändert, änderte, hat geändert. So sich z neho vzniká meniť sa: Das Wetter ändert sich.",
         "Ak je ändern prechodné, potrebuje akuzatív: Ich ändere meinen Plan. Zvratné sich ändern odpovedá na otázku „čo sa mení?“: Seit dem Umzug hat sich viel geändert.",

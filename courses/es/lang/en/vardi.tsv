@@ -1635,7 +1635,7 @@ a2:23	A2	Acker	el campo de cultivo	Arable field • Field	LAB
 a2:474	A2	Feld	el campo	Field	DE
 b1:353	B1	Bereich	el ámbito	Field • Sphere	LAB
 b1:994	B1	Gebiet	el ámbito • la región	Field	DE
-b2:809	B2	Flur	el campo • el descampado	Field • Glade	DE
+b2:809	B2	Flur	el campo • el descampado	Field	DE
 a2:756	A2	Kanal	el canal	Channel	DE
 b1:2318	B1	Rinne	la canaleta	Gutter • Channel	LAB
 a2:11	A2	absagen	cancelar	Cancel	DE
@@ -3002,7 +3002,7 @@ b1:445	B1	Binde	la venda	Bandage	DE
 b1:447	B1	Birke	el abedul	Birch	DE
 b1:448	B1	Bierstube	la cervecería	Beer pub	DE
 b1:453	B1	sich blamieren	hacer el ridículo	To embarrass oneself	DE
-b1:455	B1	Blase	la vejiga	Bladder	DE
+b1:455	B1	Blase	la vejiga	Bladder	LAB
 b1:456	B1	blättern	hojear	Flip through	DE
 b1:457	B1	Blech	la chapa metálica	Sheet metal	LAB
 b1:458	B1	Blei	el plomo	Lead	DE
@@ -6795,7 +6795,7 @@ b2:432	B2	Dramatiker	el dramaturgo	Dramatist • Playwright	DE
 b2:437	B2	Drehbank	el torno	Lathe	DE
 b2:438	B2	Drehbleistift	el portaminas	Mechanical pencil	DE
 b2:440	B2	Dreisprung	el triple salto	Triple jump	DE
-b2:441	B2	dreschen	trillar	Thresh grain • Beat egg whites	DE
+b2:441	B2	dreschen	trillar	Thresh grain	DE
 b2:442	B2	Dressman	el modelo masculino	Male model	LAB
 b2:443	B2	dringen	irrumpir • exigir	To break in • To force one's way • To demand	LAB
 b2:444	B2	Drogensucht	la adicción a las drogas	Drug addiction	DE

@@ -24331,7 +24331,7 @@ const B2_WORDS = [
     "de": "Verdienst",
     "de_article": "das",
     "de_plural": "die Verdienste",
-    "lv": "zarada • zasluga",
+    "lv": "zasluga",
     "level": "B2"
   },
   {

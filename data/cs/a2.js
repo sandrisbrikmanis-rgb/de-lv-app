@@ -1988,12 +1988,12 @@ const A2_WORDS = [
   },
   {
     "de": "ändern",
-    "lv": "Změnit • Pozměnit • Předělat • Měnit se • Proměnit se • Změnit se",
+    "lv": "Změnit • Pozměnit • Předělat",
     "level": "A2",
     "study": {
       "id": "a2--ndern",
       "layout": "standardStudy",
-      "translation": "Změnit • Pozměnit • Předělat • Měnit se • Proměnit se • Změnit se",
+      "translation": "Změnit • Pozměnit • Předělat",
       "explanation": [
         "Hlavní myšlenka: ändern znamená změnit něco – učinit to jiným (plán, názor, pravidlo): ändert, änderte, hat geändert. Se sich nabývá významu měnit se: Das Wetter ändert sich.",
         "Je-li ändern přechodné, vyžaduje akuzativ: Ich ändere meinen Plan. Zvratné sich ändern (česky změnit se nebo proměnit se) odpovídá na otázku „co se mění?“: Seit dem Umzug hat sich viel geändert.",

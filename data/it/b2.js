@@ -394,7 +394,7 @@ const B2_WORDS = [
   },
   {
     "de": "abblitzen",
-    "lv": "essere respinto • respingere",
+    "lv": "essere respinto",
     "level": "B2"
   },
   {
@@ -6692,7 +6692,7 @@ const B2_WORDS = [
   },
   {
     "de": "dreschen",
-    "lv": "trebbiare • montare a neve",
+    "lv": "trebbiare",
     "level": "B2"
   },
   {
@@ -24328,7 +24328,7 @@ const B2_WORDS = [
     "de": "Verdienst",
     "de_article": "das",
     "de_plural": "die Verdienste",
-    "lv": "merito • guadagno",
+    "lv": "merito",
     "level": "B2"
   },
   {

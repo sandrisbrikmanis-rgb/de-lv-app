@@ -6692,7 +6692,7 @@ const B2_WORDS = [
   },
   {
     "de": "dreschen",
-    "lv": "dorsen • stijfkloppen",
+    "lv": "dorsen",
     "level": "B2"
   },
   {

@@ -394,7 +394,7 @@ const B2_WORDS = [
   },
   {
     "de": "abblitzen",
-    "lv": "одбива • одбие",
+    "lv": "биде одбиен",
     "level": "B2"
   },
   {
@@ -4748,7 +4748,7 @@ const B2_WORDS = [
   },
   {
     "de": "binnen",
-    "lv": "во рок од • внатре во",
+    "lv": "во рок од",
     "level": "B2"
   },
   {
@@ -6692,7 +6692,7 @@ const B2_WORDS = [
   },
   {
     "de": "dreschen",
-    "lv": "врши (жито) • мати (белки)",
+    "lv": "врши (жито)",
     "level": "B2"
   },
   {
@@ -12283,7 +12283,7 @@ const B2_WORDS = [
     "de": "Flur",
     "de_article": "die",
     "de_plural": "die Fluren",
-    "lv": "поле • чистина",
+    "lv": "поле",
     "level": "B2"
   },
   {
@@ -21354,7 +21354,7 @@ const B2_WORDS = [
   },
   {
     "de": "scharfsinnig",
-    "lv": "остроумен • духовит • досетлив",
+    "lv": "остроумен • досетлив",
     "level": "B2"
   },
   {

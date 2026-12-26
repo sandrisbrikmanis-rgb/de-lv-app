@@ -1989,12 +1989,12 @@ const A2_WORDS = [
   },
   {
     "de": "ändern",
-    "lv": "змінювати • змінити • змінюватися • змінитися",
+    "lv": "змінювати • змінити",
     "level": "A2",
     "study": {
       "id": "a2--ndern",
       "layout": "standardStudy",
-      "translation": "змінювати • змінити • змінюватися • змінитися",
+      "translation": "змінювати • змінити",
       "explanation": [
         "Головна думка: ändern означає змінювати щось — робити іншим (план, думку, правило): ändert, änderte, hat geändert. Із sich воно означає змінюватися: Das Wetter ändert sich.",
         "Якщо ändern перехідне, йому потрібен знахідний відмінок: Ich ändere meinen Plan. Зворотне sich ändern відповідає на запитання «що змінюється?»: Seit dem Umzug hat sich viel geändert.",

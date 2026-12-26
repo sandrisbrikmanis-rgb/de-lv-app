@@ -6692,7 +6692,7 @@ const B2_WORDS = [
   },
   {
     "de": "dreschen",
-    "lv": "þreskja • þeyta",
+    "lv": "þreskja",
     "level": "B2"
   },
   {
@@ -24331,7 +24331,7 @@ const B2_WORDS = [
     "de": "Verdienst",
     "de_article": "das",
     "de_plural": "die Verdienste",
-    "lv": "verðleikar • tekjur",
+    "lv": "verðleikar",
     "level": "B2"
   },
   {
