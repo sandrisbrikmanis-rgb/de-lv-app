@@ -54945,7 +54945,7 @@ const B1_WORDS = [
     "de": "Rückfahrkarte",
     "de_article": "die",
     "de_plural": "die Rückfahrkarten",
-    "lv": "edasi-tagasi pilet",
+    "lv": "edasi-tagasipilet",
     "level": "B1"
   },
   {
@@ -66179,7 +66179,7 @@ const B1_WORDS = [
     "de": "Telefonzelle",
     "de_article": "die",
     "de_plural": "die Telefonzellen",
-    "lv": "telefoniputka",
+    "lv": "telefonikabiin",
     "level": "B1"
   },
   {
