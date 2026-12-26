@@ -12283,7 +12283,7 @@ const B2_WORDS = [
     "de": "Flur",
     "de_article": "die",
     "de_plural": "die Fluren",
-    "lv": "champ • clairière",
+    "lv": "champ • campagne",
     "level": "B2"
   },
   {
@@ -13218,7 +13218,7 @@ const B2_WORDS = [
   },
   {
     "de": "gekünstelt",
-    "lv": "artificiel • contre nature",
+    "lv": "artificiel • affecté",
     "level": "B2"
   },
   {
@@ -24331,7 +24331,7 @@ const B2_WORDS = [
     "de": "Verdienst",
     "de_article": "das",
     "de_plural": "die Verdienste",
-    "lv": "salaire • gain • mérite",
+    "lv": "mérite",
     "level": "B2"
   },
   {

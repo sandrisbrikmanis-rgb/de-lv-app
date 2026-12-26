@@ -455,7 +455,7 @@ a1:213	A1	fünfzehnte	decimoquinto	al cincisprezecelea	DE
 a1:214	A1	fünfzig	cincuenta	cincizeci	DE
 a1:215	A1	fünfzigste	quincuagésimo	al cincizecilea	DE
 a1:216	A1	für	para • por	pentru	DE
-a1:217	A1	Fuß	el pie • la pierna	picior • laba piciorului	DE
+a1:217	A1	Fuß	el pie	picior • laba piciorului	DE
 a1:218	A1	Fußball	el fútbol	fotbal • minge de fotbal	DE
 a1:219	A1	ganz	entero	întreg • complet	LAB
 a1:220	A1	Garage	el garaje	garaj	DE
@@ -3089,7 +3089,7 @@ b1:597	B1	Disziplin	la disciplina	disciplină	DE
 b1:598	B1	Dolmetscher	el/la intérprete	interpret • translator	DE
 b1:599	B1	Domino	el dominó	domino	DE
 b1:600	B1	Donner	el trueno	tunet	DE
-b1:603	B1	Drachen	el dragón	dragon • zmeu	DE
+b1:603	B1	Drachen	la cometa	zmeu	LAB
 b1:604	B1	Draht	el alambre	sârmă	DE
 b1:605	B1	Drama	el drama	dramă	DE
 b1:606	B1	Drehbuch	el guion	scenariu	DE
@@ -6033,7 +6033,7 @@ b2:1808	B2	unbarmherzig	despiadado	nemilos • fără inimă	DE
 b2:582	B2	Einstandsgeld	la cuota de ingreso	taxă de înscriere	DE
 c1:287	C1	Einstandsgebühr	el derecho de entrada	taxă de intrare	LAB
 b2:1329	B2	mitschuldig	corresponsable	responsabil în comun • părtaș	LAB
-b2:1333	B2	Mitwisser	el/la conocedor	cunoscător • persoană avizată	LAB
+b2:1333	B2	Mitwisser	el/la confidente	persoană informată	LAB
 b2:2574	B2	Komplize	el/la cómplice	complice	DE
 b2:2194	B2	entschieden	decidido	hotărât	DE
 b2:1379	B2	Niedergang	el declive	declin • decădere • apus	DE
@@ -7957,7 +7957,7 @@ b2:2234	B2	Priester	el sacerdote	preot	DE
 b2:2237	B2	definitiv	con toda seguridad	cu siguranță	LAB
 b2:2240	B2	betreten	entrar en	a intra în	DE
 b2:2243	B2	segnen	bendecir	a binecuvânta	DE
-b2:2244	B2	ausreden	hablar largo y tendido	a vorbi pe larg	LAB
+b2:2244	B2	ausreden	acabar de hablar	a termina de vorbit	DE
 b2:2247	B2	sexuell	sexual	sexual	DE
 b2:2249	B2	aktivieren	activar	a activa	DE
 b2:2251	B2	erstaunlich	asombroso	uimitor	DE

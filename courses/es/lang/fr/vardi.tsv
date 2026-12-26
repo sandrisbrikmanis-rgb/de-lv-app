@@ -455,7 +455,7 @@ a1:213	A1	fünfzehnte	decimoquinto	quinzième	DE
 a1:214	A1	fünfzig	cincuenta	cinquante	DE
 a1:215	A1	fünfzigste	quincuagésimo	cinquantième	DE
 a1:216	A1	für	para • por	pour • par	LAB
-a1:217	A1	Fuß	el pie • la pierna	pied	DE
+a1:217	A1	Fuß	el pie	pied	DE
 a1:218	A1	Fußball	el fútbol	football	DE
 a1:219	A1	ganz	entero	entier	LAB
 a1:220	A1	Garage	el garaje	garage	DE
@@ -1635,7 +1635,7 @@ a2:23	A2	Acker	el campo de cultivo	champ cultivé • champ	LAB
 a2:474	A2	Feld	el campo	champ	DE
 b1:353	B1	Bereich	el ámbito	domaine • secteur	DE
 b1:994	B1	Gebiet	el ámbito • la región	domaine • région	DE
-b2:809	B2	Flur	el campo • el descampado	champ • clairière	DE
+b2:809	B2	Flur	el campo • el descampado	champ • campagne	DE
 a2:756	A2	Kanal	el canal	canal	DE
 b1:2318	B1	Rinne	la canaleta	rigole • gouttière	LAB
 a2:11	A2	absagen	cancelar	annuler	DE
@@ -3089,7 +3089,7 @@ b1:597	B1	Disziplin	la disciplina	discipline	DE
 b1:598	B1	Dolmetscher	el/la intérprete	interprète	DE
 b1:599	B1	Domino	el dominó	dominos	DE
 b1:600	B1	Donner	el trueno	tonnerre	DE
-b1:603	B1	Drachen	el dragón	dragon	DE
+b1:603	B1	Drachen	la cometa	cerf-volant	DE
 b1:604	B1	Draht	el alambre	fil	DE
 b1:605	B1	Drama	el drama	drame	DE
 b1:606	B1	Drehbuch	el guion	scénario	DE
@@ -6033,7 +6033,7 @@ b2:1808	B2	unbarmherzig	despiadado	impitoyable • sans pitié	LAB
 b2:582	B2	Einstandsgeld	la cuota de ingreso	frais d'adhésion • droit d'entrée	LAB
 c1:287	C1	Einstandsgebühr	el derecho de entrada	droit d'entrée	LAB
 b2:1329	B2	mitschuldig	corresponsable	coresponsable • complice	LAB
-b2:1333	B2	Mitwisser	el/la conocedor	connaisseur • initié	LAB
+b2:1333	B2	Mitwisser	el/la confidente	personne dans le secret	LAB
 b2:2574	B2	Komplize	el/la cómplice	complice	DE
 b2:2194	B2	entschieden	decidido	résolu	DE
 b2:1379	B2	Niedergang	el declive	déclin • décadence	DE
@@ -7957,7 +7957,7 @@ b2:2234	B2	Priester	el sacerdote	prêtre	DE
 b2:2237	B2	definitiv	con toda seguridad	en toute certitude • certainement	LAB
 b2:2240	B2	betreten	entrar en	entrer dans	DE
 b2:2243	B2	segnen	bendecir	bénir	DE
-b2:2244	B2	ausreden	hablar largo y tendido	parler longuement	LAB
+b2:2244	B2	ausreden	acabar de hablar	finir de parler	DE
 b2:2247	B2	sexuell	sexual	sexuel	DE
 b2:2249	B2	aktivieren	activar	activer	DE
 b2:2251	B2	erstaunlich	asombroso	étonnant	DE
@@ -8436,7 +8436,7 @@ c1:191	C1	Landschaft	el paisaje	paysage	DE
 c1:192	C1	Rechtschreibung	la ortografía	orthographe	DE
 c1:193	C1	Straßenkreuzung	el cruce de calles	carrefour • intersection	DE
 c1:197	C1	Abgeordnete	el diputado • el/la representante	député • représentant	LAB
-c1:199	C1	Abschleppdienst	el servicio de grúa	service de dépannage • dépanneuse	DE
+c1:199	C1	Abschleppdienst	el servicio de grúa	service de dépannage	DE
 c1:200	C1	Abteilungsleiter	el/la jefe de departamento	chef de service • chef de département	DE
 c1:201	C1	antifaschistisch	antifascista	antifasciste	DE
 c1:202	C1	Aufenthaltsdauer	la duración de la estancia	durée du séjour	DE

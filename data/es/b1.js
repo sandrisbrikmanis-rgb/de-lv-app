@@ -15761,7 +15761,7 @@ const B1_WORDS = [
     "de": "Drachen",
     "de_article": "der",
     "de_plural": "die Drachen",
-    "lv": "dragón",
+    "lv": "cometa",
     "level": "B1"
   },
   {

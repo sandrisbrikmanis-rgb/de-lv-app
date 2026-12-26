@@ -21073,7 +21073,7 @@ const B2_WORDS = [
   },
   {
     "de": "scharfsinnig",
-    "lv": "Witty • With a sharp mind • Resourceful",
+    "lv": "Astute • With a sharp mind • Resourceful",
     "level": "B2"
   },
   {

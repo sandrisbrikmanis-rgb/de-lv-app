@@ -455,7 +455,7 @@ a1:213	A1	fünfzehnte	decimoquinto	piecpadsmitais	DE
 a1:214	A1	fünfzig	cincuenta	piecdesmit	DE
 a1:215	A1	fünfzigste	quincuagésimo	piecdesmitais	DE
 a1:216	A1	für	para • por	par • priekš	DE
-a1:217	A1	Fuß	el pie • la pierna	pēda • kāja	DE
+a1:217	A1	Fuß	el pie	pēda • kāja	DE
 a1:218	A1	Fußball	el fútbol	futbols	DE
 a1:219	A1	ganz	entero	vesels	LAB
 a1:220	A1	Garage	el garaje	garāža	DE
@@ -1737,7 +1737,7 @@ a2:1335	A2	sorgen	ocuparse de	rūpēties • nodarboties	LAB
 b1:2098	B1	pflegen	cuidar	kopt	DE
 b1:2506	B1	schonen	preservar	pasargāt • saudzēt	LAB
 a2:1254	A2	Schuld	la culpa	vaina	DE
-b1:2525	B1	Schuld	tener la culpa	būt vainīgam	DE
+b1:2525	B1	Schuld	tener la culpa	būt vainīgam	LAB
 a2:646	A2	heilen	curar	ārstēt	DE
 b1:1677	B1	kurieren	sanar	izārstēt • izveseļoties	LAB
 a2:374	A2	egal	dar igual	vienalga	DE
@@ -3002,7 +3002,7 @@ b1:445	B1	Binde	la venda	apsējs	DE
 b1:447	B1	Birke	el abedul	bērzs	DE
 b1:448	B1	Bierstube	la cervecería	alus krodziņš	DE
 b1:453	B1	sich blamieren	hacer el ridículo	izblamēties	DE
-b1:455	B1	Blase	la vejiga	pūslis	DE
+b1:455	B1	Blase	la vejiga	pūslis	LAB
 b1:456	B1	blättern	hojear	šķirstīt	DE
 b1:457	B1	Blech	la chapa metálica	skārds	DE
 b1:458	B1	Blei	el plomo	svins	DE
@@ -3089,7 +3089,7 @@ b1:597	B1	Disziplin	la disciplina	disciplīna	DE
 b1:598	B1	Dolmetscher	el/la intérprete	tulks	DE
 b1:599	B1	Domino	el dominó	domino	DE
 b1:600	B1	Donner	el trueno	pērkons	DE
-b1:603	B1	Drachen	el dragón	pūķis	DE
+b1:603	B1	Drachen	la cometa	pūķis	DE
 b1:604	B1	Draht	el alambre	stieple	DE
 b1:605	B1	Drama	el drama	drāma	DE
 b1:606	B1	Drehbuch	el guion	filmas scenārijs	DE
@@ -5394,7 +5394,7 @@ b1:2554	B1	Schwellung	la hinchazón	pietūkums	DE
 b1:2555	B1	schwerfallen	costar trabajo	sagādāt grūtības	DE
 b1:2556	B1	schwerhörig	hipoacúsico	vājdzirdīgs	DE
 b1:2557	B1	Schwiegersohn	el yerno	znots	DE
-b1:2558	B1	Schwiele	el callo	varžacs • tulzna	DE
+b1:2558	B1	Schwiele	el callo	varžacs • tulzna	LAB
 b1:2559	B1	Schwierigkeit	la dificultad	grūtības	DE
 b1:2560	B1	Schwimmsport	la natación	peldēšanas sports	DE
 b1:2561	B1	Schwindel	el mareo	reibonis	DE
@@ -6033,7 +6033,7 @@ b2:1808	B2	unbarmherzig	despiadado	nežēlīgs • bezsirdīgs	DE
 b2:582	B2	Einstandsgeld	la cuota de ingreso	iestāšanās nauda	DE
 c1:287	C1	Einstandsgebühr	el derecho de entrada	iestāšanās maksa	DE
 b2:1329	B2	mitschuldig	corresponsable	līdzvainīgs	DE
-b2:1333	B2	Mitwisser	el/la conocedor	līdzzinātājs	DE
+b2:1333	B2	Mitwisser	el/la confidente	līdzzinātājs	DE
 b2:2574	B2	Komplize	el/la cómplice	līdzdalībnieks	DE
 b2:2194	B2	entschieden	decidido	apņēmīgs	DE
 b2:1379	B2	Niedergang	el declive	riets • pagrimums • pagrimšana	DE
@@ -6575,7 +6575,7 @@ b2:185	B2	sich bemächtigen	apoderarse de	sagrābt • saņemt savā varā	DE
 b2:186	B2	Benennung	la designación	nosaukums • apzīmējums • iecelšana	LAB
 b2:187	B2	Steuerberater	el asesor fiscal	nodokļu konsultants	DE
 b2:188	B2	berechtigen	facultar	dot tiesības	DE
-b2:189	B2	beredt	elocuente	runīgs	DE
+b2:189	B2	beredt	elocuente	daiļrunīgs	DE
 b2:190	B2	bereichern	enriquecer	bagātināt	DE
 b2:191	B2	Bergbau	la minería	kalnrūpniecība	DE
 b2:193	B2	Bergmann	el minero	kalnracis • ogļracis	DE
@@ -6795,7 +6795,7 @@ b2:432	B2	Dramatiker	el dramaturgo	dramaturgs • lugu rakstnieks	DE
 b2:437	B2	Drehbank	el torno	virpa	DE
 b2:438	B2	Drehbleistift	el portaminas	automātiskais zīmulis	DE
 b2:440	B2	Dreisprung	el triple salto	trīssoļlēkšana	DE
-b2:441	B2	dreschen	trillar	kult labību • kult olas baltumu	DE
+b2:441	B2	dreschen	trillar	kult labību	DE
 b2:442	B2	Dressman	el modelo masculino	modelis (vīrietis)	LAB
 b2:443	B2	dringen	irrumpir • exigir	ielauzties • iespiesties • pieprasīt • prasīt	LAB
 b2:444	B2	Drogensucht	la adicción a las drogas	narkomānija	DE
@@ -7957,7 +7957,7 @@ b2:2234	B2	Priester	el sacerdote	priesteris	DE
 b2:2237	B2	definitiv	con toda seguridad	noteikti	DE
 b2:2240	B2	betreten	entrar en	ieiet	DE
 b2:2243	B2	segnen	bendecir	svētīt	DE
-b2:2244	B2	ausreden	hablar largo y tendido	izrunāties	DE
+b2:2244	B2	ausreden	acabar de hablar	pabeigt runāt	DE
 b2:2247	B2	sexuell	sexual	seksuāls	DE
 b2:2249	B2	aktivieren	activar	aktivizēt	DE
 b2:2251	B2	erstaunlich	asombroso	pārsteidzošs	DE
