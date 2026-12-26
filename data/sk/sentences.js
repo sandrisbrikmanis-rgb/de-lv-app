@@ -3361,7 +3361,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Mia, pack die Sachen bitte in Kisten!",
-    "lv": "Mia, zbaľ, prosím, veci do krabíc!",
+    "lv": "Mia, zbaľ, prosím, veci do škatúľ!",
     "level": "Sätze"
   },
   {
