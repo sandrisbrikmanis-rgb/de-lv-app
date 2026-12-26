@@ -34,3 +34,7 @@ Angļu jautājumus izlemj Claude pēc avotiem (secība RULES-en.md 2. punktā).
 ## Lekciju izruna un gramatika — pārbaude avotos (2026-12-23, lietotājs 21:49)
 - Izruna: visi pieraksti iekavās salīdzināti ar Britfone, CMUdict un ipa-dict (GB un USA atsevišķi), rīks `lessons/tools/check_pron.py`; labots belong ASV (biLŌNG); obey, gazebo — Oxford.
 - Gramatikas un izrunas skaidrojumi: 451, saite pie katra `work/parbaude/lekcijas-avoti-2026-12-23.tsv`.
+
+## 2026-12-26 — nozīmju pārbaude (lietotājs 09:10 „Ja.”)
+- hinterziehen b2:1124: embezzle (DUP) → **evade tax**. Kursā tagad 8 868 vārdi (B2 2 480), DUP 1 118.
+- **4. posmam (LV un citas glosas):** vācu kursā LV glosas mainītas pēc vācu vārda, bet angļu vārds šeit māca citu formu, tāpēc angļu kursā jābūt: b2:35 turn down = „noraidīt” (NE „tikt noraidītam”; ir arī kartīte), b1:2525 be to blame = „būt vainīgam” (NE „vaina”), b1:455 bladder • blister = „urīnpūslis • tulzna (ar šķidrumu)”, b1:2558 callus = „tulzna (sacietējusi āda)”.
