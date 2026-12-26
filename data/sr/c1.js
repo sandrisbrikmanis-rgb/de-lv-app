@@ -3774,7 +3774,7 @@ const C1_WORDS = [
         "U svakodnevnom govoru češće ćeš čuti manchmal; gelegentlich je odmereniji i više pripada pisanom jeziku."
       ],
       "important": [
-        "Gelegentlich ne znači slučaj ili prilika: za to postoji die Gelegenheit (prilika)."
+        "Gelegentlich ne znači slučaj ili priliku: za to postoji die Gelegenheit (prilika)."
       ],
       "sectionAccents": {
         "explanation": {
