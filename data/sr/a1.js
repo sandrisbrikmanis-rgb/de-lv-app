@@ -9477,7 +9477,7 @@ const A1_WORDS = [
       "layout": "standardStudy",
       "translation": "braća i sestre",
       "explanation": [
-        "Osnovna ideja: die Geschwister je imenica u množini koja znači braća i sestre, tj. sva deca u jednoj porodici: Hast du Geschwister? Oblik jednine praktično ne postoji.",
+        "Osnovna ideja: die Geschwister je imenica u množini koja znači braću i sestre, tj. svu decu u jednoj porodici: Hast du Geschwister? Oblik jednine praktično ne postoji.",
         "Jednog brata ili sestru označava der Bruder ili die Schwester. Član je die Geschwister, a glagol je u množini: Meine Geschwister wohnen in Hamburg. U dativu: mit meinen Geschwistern.",
         "Reč ne pokazuje pol: Ich habe zwei Geschwister mogu biti braća, sestre ili i jedno i drugo."
       ],
@@ -9538,7 +9538,7 @@ const A1_WORDS = [
             "die Schwester"
           ],
           "purple": [
-            "braća i sestre",
+            "braću i sestre",
             "brata ili sestru"
           ],
           "green": [
@@ -10187,7 +10187,7 @@ const A1_WORDS = [
       "layout": "standardStudy",
       "translation": "baba i deda",
       "explanation": [
-        "Glavna ideja: die Großeltern je imenica u množini koja znači baba i deda — oboje zajedno: Meine Großeltern wohnen auf dem Land.",
+        "Glavna ideja: die Großeltern je imenica u množini koja znači babu i dedu — oboje zajedno: Meine Großeltern wohnen auf dem Land.",
         "Pojedinačno: der Großvater (deda), die Großmutter (baba); u razgovornom jeziku der Opa i die Oma. Oblik jednine od Großeltern ne postoji.",
         "U dativu množine oblik se ne menja (reč se već završava na -n): bei den Großeltern, mit den Großeltern."
       ],
@@ -10244,7 +10244,7 @@ const A1_WORDS = [
             "Großeltern"
           ],
           "purple": [
-            "baba i deda"
+            "babu i dedu"
           ],
           "green": [
             "der Opa",
@@ -17538,7 +17538,7 @@ const A1_WORDS = [
         }
       ],
       "tip": [
-        "Mein Mann, dein Mann — uz prisvojnu zamenicu der Mann znači muž.",
+        "Mein Mann, dein Mann — uz prisvojnu zamenicu der Mann znači muža.",
         "Množina s umlautom: der Mann → die Männer."
       ],
       "important": [
@@ -27964,7 +27964,7 @@ const A1_WORDS = [
       "explanation": [
         "Glavna ideja: der Zug je imenica muškog roda sa značenjem voz. Množina je die Züge (sa umlautom). Posle predloga se koristi: mit dem Zug (vozom), im Zug (u vozu), in den Zug einsteigen (ući u voz).",
         "Reč Zug ima i druga značenja: potez (u igri), promaja (der Zug), crta karaktera (Charakterzug). Na ovoj kartici obrađuje se voz.",
-        "Blisko je die Bahn, što znači železnica ili vozovi uopšte."
+        "Blisko je die Bahn, što znači železnicu ili vozove uopšte."
       ],
       "examples": [
         {
@@ -29662,7 +29662,7 @@ const A1_WORDS = [
         },
         {
           "de": "Zum Nachtisch gibt es frisches Obst.",
-          "lv": "Za dezert ima svežeg voća."
+          "lv": "Za desert ima svežeg voća."
         }
       ],
       "comparison": [

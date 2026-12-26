@@ -7579,7 +7579,7 @@ const A2_WORDS = [
       "explanation": [
         "Glavna ideja: die Bahn je imenica ženskog roda. Označava železnicu i železnički saobraćaj uopšte (mit der Bahn fahren – putovati vozom). U nazivu preduzeća Deutsche Bahn to je nemačka železnica.",
         "Množina je die Bahnen. Reč se javlja i u složenicama: die Straßenbahn (tramvaj), die U-Bahn (metro), die S-Bahn (gradska železnica), die Eisenbahn (železnica).",
-        "Druga značenja: staza ili traka (die Radrennbahn; die Laufbahn — i karijera) i orbita (die Umlaufbahn). U sportu die Bahn znači trkačka staza."
+        "Druga značenja: staza ili traka (die Radrennbahn; die Laufbahn — i karijera) i orbita (die Umlaufbahn). U sportu die Bahn znači trkačku stazu."
       ],
       "examples": [
         {
@@ -7853,7 +7853,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Das Band, der Band i die Band pišu se isto, ali znače različite stvari.",
-        "U anatomiji i za predmete množina je die Bänder; u prenesenom značenju postoji i die Bande (familiäre Bande), ali u jednini die Bande znači banda (grupa kriminalaca)."
+        "U anatomiji i za predmete množina je die Bänder; u prenesenom značenju postoji i die Bande (familiäre Bande), ali u jednini die Bande znači bandu (grupu kriminalaca)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -47168,7 +47168,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "blizanac",
       "explanation": [
-        "Glavna ideja: der Zwilling je imenica muškog roda koja znači blizanac, jedno od dvoje dece rođene istovremeno. Množina: die Zwillinge.",
+        "Glavna ideja: der Zwilling je imenica muškog roda koja znači blizanca, jedno od dvoje dece rođene istovremeno. Množina: die Zwillinge.",
         "Zwillinge se kaže i za oboje zajedno: Sie hat Zwillinge bekommen. Ako se želi naglasiti pol, kaže se der Zwillingsbruder (brat blizanac) ili die Zwillingsschwester (sestra bliznakinja).",
         "Die Zwillinge je i horoskopski znak Blizanci."
       ],
@@ -47221,6 +47221,7 @@ const A2_WORDS = [
             "Zwillingsschwester"
           ],
           "purple": [
+            "blizanca",
             "blizanac",
             "brat blizanac"
           ]
@@ -49005,7 +49006,7 @@ const A2_WORDS = [
       "explanation": [
         "Glavna ideja: klein je pridev sa značenjem mali: za veličinu, obim, uzrast ili značaj. Das Zimmer ist klein, ein kleines Problem.",
         "Stepeni poređenja: klein, kleiner, am kleinsten. Za dete klein znači mali po uzrastu: Als ich klein war ...",
-        "Suprotnost je groß. Kao imenica die Kleinen znači mališani, deca."
+        "Suprotnost je groß. Kao imenica die Kleinen znači mališane, decu."
       ],
       "examples": [
         {

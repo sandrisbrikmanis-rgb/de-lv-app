@@ -11918,7 +11918,7 @@ const B1_WORDS = [
         "Mehurić u vodi zove se Blase ili Luftblase."
       ],
       "important": [
-        "Die Blase može da znači i mokraćna bešika (u anatomiji).",
+        "Die Blase može da znači i mokraćnu bešiku (u anatomiji).",
         "Mehur od sapunice je die Seifenblase; žulj na koži je takođe die Blase."
       ],
       "sectionAccents": {
@@ -12695,7 +12695,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "ambasada",
       "explanation": [
-        "Glavna ideja: die Botschaft znači ambasada — zvanično predstavništvo države u inostranstvu; takođe poruka, vest koju neko želi da prenese. Množina je die Botschaften.",
+        "Glavna ideja: die Botschaft znači ambasadu — zvanično predstavništvo države u inostranstvu; takođe poruku, vest koju neko želi da prenese. Množina je die Botschaften.",
         "Ambasada: die deutsche Botschaft in Riga (nemačka ambasada u Rigi). Poruka: eine wichtige Botschaft (važna poruka), eine Botschaft hinterlassen (ostaviti poruku).",
         "Ambasador je der Botschafter, a službenik ambasade — der Botschaftsmitarbeiter."
       ],
@@ -12730,7 +12730,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "Die Botschaft najčešće znači ambasada; u značenju poruke proveri kontekst.",
+        "Die Botschaft najčešće znači ambasadu; u značenju poruke proveri kontekst.",
         "Ambasador je der Botschafter."
       ],
       "important": [
@@ -12744,7 +12744,9 @@ const B1_WORDS = [
             "Botschaften"
           ],
           "purple": [
+            "ambasadu",
             "ambasada",
+            "poruku",
             "poruka"
           ]
         },
@@ -27543,7 +27545,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "stočna hrana • hrana za životinje",
       "explanation": [
-        "Glavna ideja: das Futter je imenica srednjeg roda koja znači hrana za životinje (za stoku, kućne ljubimce, ptice). Obično se koristi u jednini, množina se praktično ne koristi.",
+        "Glavna ideja: das Futter je imenica srednjeg roda koja znači hranu za životinje (za stoku, kućne ljubimce, ptice). Obično se koristi u jednini, množina se praktično ne koristi.",
         "Ista reč znači i postavu odeće ili torbe (das Futter einer Jacke). Za hranu za ljude koristi se das Essen, a ne Futter."
       ],
       "examples": [
@@ -27590,7 +27592,7 @@ const B1_WORDS = [
             "Futter"
           ],
           "purple": [
-            "hrana za životinje"
+            "hranu za životinje"
           ],
           "green": [
             "das Essen",
@@ -28399,7 +28401,7 @@ const B1_WORDS = [
       "translation": "plata",
       "explanation": [
         "Glavna ideja: das Gehalt je imenica srednjeg roda sa značenjem plata — redovna mesečna isplata zaposlenom. Množina: die Gehälter.",
-        "Obično se govori o plati zaposlenih ili službenika koja se isplaćuje svakog meseca (monatliches Gehalt). Druga reč, der Gehalt (muški rod), znači sadržaj, a das Gehalt uvek znači plata."
+        "Obično se govori o plati zaposlenih ili službenika koja se isplaćuje svakog meseca (monatliches Gehalt). Druga reč, der Gehalt (muški rod), znači sadržaj, a das Gehalt uvek znači platu."
       ],
       "examples": [
         {
@@ -28447,7 +28449,7 @@ const B1_WORDS = [
           ],
           "purple": [
             "plata",
-            "plata"
+            "platu"
           ]
         },
         "examples": [
@@ -28567,7 +28569,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "sadržaj • sadržina",
       "explanation": [
-        "Glavna ideja: der Gehalt je imenica muškog roda koja znači sadržaj — neka materija ili svojstvo koje se nalazi u nečemu. Množina: die Gehalte. Često sa an: der Gehalt an Zucker (sadržaj šećera).",
+        "Glavna ideja: der Gehalt je imenica muškog roda koja znači sadržaj — neku materiju ili svojstvo koje se nalazi u nečemu. Množina: die Gehalte. Često sa an: der Gehalt an Zucker (sadržaj šećera).",
         "U prenesenom značenju to je i sadržina i vrednost misli ili umetničkog dela (der Gehalt eines Gedichts). Za razliku od das Gehalt (plata), ova reč je muškog roda i nije povezana s novcem."
       ],
       "examples": [
@@ -32555,7 +32557,7 @@ const B1_WORDS = [
       "translation": "gomila",
       "explanation": [
         "Osnovna ideja: der Haufen je imenica muškog roda sa značenjem gomila — više predmeta nagomilanih ili nabacanih na jedno mesto. Množina: die Haufen.",
-        "U razgovornom jeziku ein Haufen + imenica znači mnogo, gomila: ein Haufen Arbeit (gomila posla), ein Haufen Leute (mnoštvo ljudi). To ne znači urednu gomilu — za nju se koristi der Stapel."
+        "U razgovornom jeziku ein Haufen + imenica znači mnogo, gomilu: ein Haufen Arbeit (gomila posla), ein Haufen Leute (mnoštvo ljudi). To ne znači urednu gomilu — za nju se koristi der Stapel."
       ],
       "examples": [
         {
@@ -32606,6 +32608,7 @@ const B1_WORDS = [
             "Haufen"
           ],
           "purple": [
+            "gomilu",
             "gomila",
             "mnoštvo",
             "gomilu"
@@ -43059,7 +43062,7 @@ const B1_WORDS = [
         "Tipične složenice: Fahrtkosten, Mietkosten, Nebenkosten (dodatni troškovi)."
       ],
       "important": [
-        "U ovom značenju reč obično nema jedninu; die Kost je druga reč, koja znači hrana, ishrana.",
+        "U ovom značenju reč obično nema jedninu; die Kost je druga reč, koja znači hranu, ishranu.",
         "Die Kosten se obično koristi zajedno sa tragen, decken, senken (smanjiti)."
       ],
       "sectionAccents": {
@@ -51476,7 +51479,7 @@ const B1_WORDS = [
         "Ako je reč o straži, prevodi se kao stražarsko mesto: auf Posten stehen."
       ],
       "important": [
-        "der Posten i die Post su različite reči: Post znači pošta, Posten – položaj ili stavka.",
+        "der Posten i die Post su različite reči: Post znači poštu, Posten – položaj ili stavku.",
         "U računu ili budžetu der Posten je jedan poseban red (stavka), a ne položaj."
       ],
       "sectionAccents": {
@@ -79268,7 +79271,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "naslednik",
       "explanation": [
-        "Osnovna ideja: der Erbe je imenica muškog roda koja znači naslednik — osoba koja nasleđuje imovinu ili novac. Za ženu se kaže die Erbin.",
+        "Osnovna ideja: der Erbe je imenica muškog roda koja znači naslednika — osobu koja nasleđuje imovinu ili novac. Za ženu se kaže die Erbin.",
         "Reč pripada n-deklinaciji: der Erbe, den Erben, dem Erben, des Erben. Množina je die Erben (takođe sa n na kraju).",
         "Razlika u odnosu na das Erbe: das Erbe je samo nasledstvo, a der Erbe je čovek koji ga dobija."
       ],
@@ -79323,7 +79326,7 @@ const B1_WORDS = [
             "Erbin"
           ],
           "purple": [
-            "naslednik"
+            "naslednika"
           ],
           "green": [
             "das Erbe"
