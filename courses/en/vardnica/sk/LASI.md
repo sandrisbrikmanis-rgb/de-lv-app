@@ -1,3 +1,6 @@
-# SK vārdnīcas pārbaude: SAGATAVE (2026-12-26), pārbaude nav sākta
-`skmd.py taisi` → SNK morfoloģiskā datubāze (JÚĽŠ SAV) un WordNet bez tīkla. Vārdnīcu datus repo NELIKT.
-Avoti, aizliegumi un secība: projekta dokuments `claude/UZDEVUMS-vardnicu-parbaude-30-valodas.md`, „SK sagatave”. Pārējo rīku paraugs: `../sl/` (`LASI.md`).
+# SK vārdnīcas pārbaude (2026-12-26): GATAVA
+Darba mape `/home/claude/w` (skripti tur, dati `w/sk`, `w/dl`, `w/kt/sk`, `w/bib/SK`). Vārdnīcu datus repo NELIKT.
+**Avoti:** SNK morfoloģiskā datubāze (JÚĽŠ SAV; rakstība, dzimte, locījumi) un Hunspell sk_SK; nozīmei ≥2 no: slovāku WordNet, EN/CS/DE/PL/RU/FR Vikivārdnīca. slovnik.juls.savba.sk automātiskiem rīkiem aizliegta: neapiet.
+Secība: `skmd.py taisi` → `bib/_riki/izveidot.py SK Slovak --dati w/dl` → `dl_tr.py` (citu Vikivārdnīcu slovāku tulkojumi, ~2 min) un `dl_en.py` → PONS `en-de.json` → `sktok.py` → `sktag.py` (MorphoDiTa, <1 min) → `lemmas_sk.py` → `gram_sk.py`, `znam.py` → `saraksti_sk.py` → 1. palīgs → `c1_sk.py`, `pienem_sk.py` → `skapply.py`, `sknod.py` → 2. palīgs → `skapply.py` → `vardi_sk.py`, `pab_sk.py`.
+`skv.py [--p] <vārdi>` / `--en <angļu vārds>` = viss par vienu vārdu. `znam_es2.py` = tā pati „znamená” kļūda citos kursos.
+**Pieredze:** `gram_sk.py` PRIEVARDS sarakstu izlasīt līdz galam: tur bija īsta kļūda („do piatku”), ko Claude palaida garām. 2. palīgam rindas dot gabalos ≤22 KB, E un C kopā ar angļu teikumu, un prasīt žurnālu (`UZDEVUMS-vard2b.md`); pirmajā reizē viņš tikai pārskrēja. Šis ceļš (WordNet + 6 Vikivārdnīcas) der arī HR, SR, BG, CS, PL bez lapu lasīšanas.
