@@ -91,7 +91,7 @@ def put(v,lv,en,ex,ws,lemma=None):
         e=ent(ph or L[0])
         if e:
             q=list(dict.fromkeys(x for m in e['m'] for x in m['en']))[:6]
-            if q:g+=('; ' if g else '')+'Sõnaveeb EN: '+', '.join(q)
+            if q:g+=('; ' if g else '')+'vārdnīcā: '+', '.join(q)
             rg=sorted({x for m in e['m'][:1] for x in m['reg']})
             if rg:g+='; stils: '+', '.join(rg)
             rk=list(dict.fromkeys(x for m in e['m'][:2] for x in m['rek']))[:3]
