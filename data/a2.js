@@ -1989,12 +1989,12 @@ const A2_WORDS = [
   },
   {
     "de": "ändern",
-    "lv": "mainīt • pārgrozīt • pārtaisīt • mainīties • pārmainīties • pārgrozīties",
+    "lv": "mainīt • pārgrozīt • pārtaisīt",
     "level": "A2",
     "study": {
       "id": "a2--ndern",
       "layout": "standardStudy",
-      "translation": "mainīt • pārgrozīt • pārtaisīt • mainīties • pārmainīties • pārgrozīties",
+      "translation": "mainīt • pārgrozīt • pārtaisīt",
       "explanation": [
         "Galvenā doma: ändern nozīmē mainīt kaut ko — darīt citādāku (plānu, viedokli, noteikumu): ändert, änderte, hat geändert. Ar sich tas kļūst par mainīties: Das Wetter ändert sich.",
         "Ja ändern ir pārejošs, tam vajag akuzatīvu: Ich ändere meinen Plan. Atgriezeniskais sich ändern atbild uz jautājumu \"kas mainās?\": Seit dem Umzug hat sich viel geändert.",

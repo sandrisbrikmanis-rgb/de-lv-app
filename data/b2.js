@@ -394,7 +394,7 @@ const B2_WORDS = [
   },
   {
     "de": "abblitzen",
-    "lv": "noraidīt",
+    "lv": "tikt noraidītam",
     "level": "B2"
   },
   {
@@ -3487,7 +3487,7 @@ const B2_WORDS = [
   },
   {
     "de": "beredt",
-    "lv": "runīgs",
+    "lv": "daiļrunīgs",
     "level": "B2"
   },
   {
@@ -4748,7 +4748,7 @@ const B2_WORDS = [
   },
   {
     "de": "binnen",
-    "lv": "laikā • iekšpusē",
+    "lv": "laikā",
     "level": "B2"
   },
   {
@@ -6692,7 +6692,7 @@ const B2_WORDS = [
   },
   {
     "de": "dreschen",
-    "lv": "kult labību • kult olas baltumu",
+    "lv": "kult labību",
     "level": "B2"
   },
   {
@@ -29523,7 +29523,7 @@ const B2_WORDS = [
   },
   {
     "de": "ausreden",
-    "lv": "izrunāties",
+    "lv": "pabeigt runāt",
     "level": "B2"
   },
   {

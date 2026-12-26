@@ -11872,12 +11872,12 @@ const B1_WORDS = [
     "de": "Blase",
     "de_article": "die",
     "de_plural": "die Blasen",
-    "lv": "pūslis",
+    "lv": "pūslis • tulzna (ar šķidrumu)",
     "level": "B1",
     "study": {
       "id": "b1-blase",
       "layout": "standardStudy",
-      "translation": "pūslis",
+      "translation": "pūslis • tulzna (ar šķidrumu)",
       "explanation": [
         "Galvenā doma: die Blase ir pūslis — mazs gaisa vai šķidruma pildīts burbulis vai ķermeņa pūslis. Daudzskaitlis ir die Blasen.",
         "Tipiski: eine Blase am Fuß (tulzna uz kājas), die Seifenblase (ziepju burbulis), die Luftblase (gaisa burbulis), die Harnblase (urīnpūslis) jeb vienkārši die Blase.",
@@ -36096,7 +36096,7 @@ const B1_WORDS = [
     "de": "Irrtum",
     "de_article": "der",
     "de_plural": "die Irrtümer",
-    "lv": "maldināšanās • pārpratums",
+    "lv": "maldīšanās • pārpratums",
     "level": "B1"
   },
   {
@@ -58301,7 +58301,7 @@ const B1_WORDS = [
     "de": "Schuld",
     "de_article": "die",
     "de_plural": "die Schulden",
-    "lv": "būt vainīgam",
+    "lv": "vaina",
     "level": "B1"
   },
   {
@@ -59021,7 +59021,7 @@ const B1_WORDS = [
     "de": "Schwiele",
     "de_article": "die",
     "de_plural": "die Schwielen",
-    "lv": "varžacs • tulzna",
+    "lv": "tulzna (sacietējusi āda)",
     "level": "B1"
   },
   {

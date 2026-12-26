@@ -2314,7 +2314,7 @@ const C1_WORDS = [
     "de": "Abschleppdienst",
     "de_article": "der",
     "de_plural": "die Abschleppdienste",
-    "lv": "service de dépannage • dépanneuse",
+    "lv": "service de dépannage",
     "level": "C1"
   },
   {
