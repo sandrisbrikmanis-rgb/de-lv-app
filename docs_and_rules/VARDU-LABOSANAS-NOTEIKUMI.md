@@ -15,6 +15,8 @@ Attiecas uz katru, kas maina tulkojumus (Claude, Codex/ChatGPT, jebkura saruna),
 Vienmēr: labo tikai pēc lietotāja „Jā”; par latviešu tekstiem lemj lietotājs; labo tikai to, kas ir nepareizs.
 Spāņu kursā labojumu ieraksta divās vietās: `courses/es/lang/<l>/vardi.tsv` (avots LAB) un `labojumi.tsv`. Latīņu burtu valodās ne vairāk par 3 nozīmēm.
 
+5. **Izlemtos vārdus vairs neaiztiek** (lietotājs 2026-12-26). Pirms par vārdu jautā vai to labo, skatās `tools/vardu-parbaude/izlemti.tsv` (`python3 tools/vardu-parbaude/izlemti.py <nr>`). Ja vārds tur ir, par to nejautā un to nemaina; ja otrs palīgs to apšauba, atzīmi noraida. Katru jaunu lietotāja lēmumu par vārdu uzreiz ieraksta sarakstā.
+
 ## Automātiskā pārbaude
 `python3 tools/vardu-parbaude/parbaude.py` — tikai lasa un ziņo, tulkojumus nemaina. Sarakstus liek /tmp/vardu-parbaude.
 - `mainas` — kas mainīts kopš pēdējās apstiprinātās pārbaudes (`stavoklis.json`): kurās valodās vārds nav aiztikts, kur otrā kursā vai kartītē palicis vecais tulkojums.
