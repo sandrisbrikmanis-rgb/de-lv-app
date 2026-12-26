@@ -395,7 +395,7 @@ const B2_WORDS = [
   },
   {
     "de": "abblitzen",
-    "lv": "Odmítnout",
+    "lv": "Dostat košem • Být odmítnut",
     "level": "B2"
   },
   {
@@ -3484,7 +3484,7 @@ const B2_WORDS = [
   },
   {
     "de": "beredt",
-    "lv": "Hovorný",
+    "lv": "Výmluvný",
     "level": "B2"
   },
   {
@@ -4742,7 +4742,7 @@ const B2_WORDS = [
   },
   {
     "de": "binnen",
-    "lv": "Během • Uvnitř",
+    "lv": "Během",
     "level": "B2"
   },
   {
@@ -6684,7 +6684,7 @@ const B2_WORDS = [
   },
   {
     "de": "dreschen",
-    "lv": "Mlátit obilí • Šlehat bílek",
+    "lv": "Mlátit obilí",
     "level": "B2"
   },
   {
@@ -12288,7 +12288,7 @@ const B2_WORDS = [
     "de": "Flur",
     "de_article": "die",
     "de_plural": "die Fluren",
-    "lv": "Pole • Paseka",
+    "lv": "Pole",
     "level": "B2"
   },
   {

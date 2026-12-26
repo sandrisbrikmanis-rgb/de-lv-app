@@ -11872,12 +11872,12 @@ const B1_WORDS = [
     "de": "Blase",
     "de_article": "die",
     "de_plural": "die Blasen",
-    "lv": "vejiga",
+    "lv": "vejiga • ampolla",
     "level": "B1",
     "study": {
       "id": "b1-blase",
       "layout": "standardStudy",
-      "translation": "vejiga",
+      "translation": "vejiga • ampolla",
       "explanation": [
         "Idea principal: die Blase es una vejiga o una burbuja: una pequeña bolsa llena de aire o de líquido, también en el cuerpo. El plural es die Blasen.",
         "Usos típicos: eine Blase am Fuß (una ampolla en el pie), die Seifenblase (la pompa de jabón), die Luftblase (la burbuja de aire), die Harnblase (la vejiga urinaria), o simplemente die Blase.",

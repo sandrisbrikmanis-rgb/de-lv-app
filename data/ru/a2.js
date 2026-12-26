@@ -1989,12 +1989,12 @@ const A2_WORDS = [
   },
   {
     "de": "ändern",
-    "lv": "изменять • изменить • изменяться • измениться",
+    "lv": "изменять • изменить",
     "level": "A2",
     "study": {
       "id": "a2--ndern",
       "layout": "standardStudy",
-      "translation": "изменять • изменить • изменяться • измениться",
+      "translation": "изменять • изменить",
       "explanation": [
         "ändern значит изменять что-либо, делать другим (план, мнение, правило): ändert, änderte, hat geändert. С sich оно означает «изменяться»: Das Wetter ändert sich.",
         "Когда ändern выступает как переходный глагол, ему нужен винительный падеж: Ich ändere meinen Plan. Возвратный глагол sich ändern отвечает на вопрос «что меняется?»: Seit dem Umzug hat sich viel geändert.",

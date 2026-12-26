@@ -1989,12 +1989,12 @@ const A2_WORDS = [
   },
   {
     "de": "ändern",
-    "lv": "zmieniać • zmieniać się",
+    "lv": "zmieniać",
     "level": "A2",
     "study": {
       "id": "a2--ndern",
       "layout": "standardStudy",
-      "translation": "zmieniać • zmieniać się",
+      "translation": "zmieniać",
       "explanation": [
         "Najważniejsze: ändern znaczy zmieniać coś — czynić innym (plan, zdanie, przepis): ändert, änderte, hat geändert. Z sich czasownik znaczy „zmieniać się”: Das Wetter ändert sich.",
         "Gdy ändern jest przechodnie, wymaga biernika: Ich ändere meinen Plan. Zwrotne sich ändern odpowiada na pytanie „co się zmienia?”: Seit dem Umzug hat sich viel geändert.",

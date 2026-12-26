@@ -1989,12 +1989,12 @@ const A2_WORDS = [
   },
   {
     "de": "ändern",
-    "lv": "spremeniti • spremeniti se",
+    "lv": "spremeniti",
     "level": "A2",
     "study": {
       "id": "a2--ndern",
       "layout": "standardStudy",
-      "translation": "spremeniti • spremeniti se",
+      "translation": "spremeniti",
       "explanation": [
         "Bistvo: ändern pomeni nekaj spremeniti — narediti drugačno (načrt, mnenje, pravilo): ändert, änderte, hat geändert. S sich postane spremeniti se: Das Wetter ändert sich.",
         "Kadar je ändern prehoden, potrebuje akuzativ: Ich ändere meinen Plan. Povratni sich ändern odgovarja na vprašanje »kaj se spreminja?«: Seit dem Umzug hat sich viel geändert.",

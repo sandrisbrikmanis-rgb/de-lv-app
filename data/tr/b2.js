@@ -3487,7 +3487,7 @@ const B2_WORDS = [
   },
   {
     "de": "beredt",
-    "lv": "güzel konuşan • konuşkan",
+    "lv": "güzel konuşan",
     "level": "B2"
   },
   {

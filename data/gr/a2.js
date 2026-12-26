@@ -1989,12 +1989,12 @@ const A2_WORDS = [
   },
   {
     "de": "ändern",
-    "lv": "αλλάζω • τροποποιώ • μεταβάλλομαι",
+    "lv": "αλλάζω • τροποποιώ",
     "level": "A2",
     "study": {
       "id": "a2--ndern",
       "layout": "standardStudy",
-      "translation": "αλλάζω • τροποποιώ • μεταβάλλομαι",
+      "translation": "αλλάζω • τροποποιώ",
       "explanation": [
         "Βασική ιδέα: το ändern σημαίνει «αλλάζω» κάτι — το κάνω διαφορετικό (σχέδιο, γνώμη, κανόνα): ändert, änderte, hat geändert. Με το sich σημαίνει «αλλάζω, μεταβάλλομαι»: Das Wetter ändert sich.",
         "Όταν το ändern είναι μεταβατικό, χρειάζεται αιτιατική: Ich ändere meinen Plan. Το αυτοπαθές sich ändern απαντά στην ερώτηση «τι αλλάζει;»: Seit dem Umzug hat sich viel geändert.",

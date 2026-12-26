@@ -1989,12 +1989,12 @@ const A2_WORDS = [
   },
   {
     "de": "ändern",
-    "lv": "menjati • promeniti • menjati se",
+    "lv": "menjati • promeniti",
     "level": "A2",
     "study": {
       "id": "a2--ndern",
       "layout": "standardStudy",
-      "translation": "menjati • promeniti • menjati se",
+      "translation": "menjati • promeniti",
       "explanation": [
         "Glavna ideja: ändern znači menjati nešto — činiti ga drugačijim (plan, mišljenje, pravilo): ändert, änderte, hat geändert. Uz sich postaje menjati se: Das Wetter ändert sich.",
         "Kada je ändern prelazni glagol, traži akuzativ: Ich ändere meinen Plan. Povratno sich ändern odgovara na pitanje „šta se menja?”: Seit dem Umzug hat sich viel geändert.",

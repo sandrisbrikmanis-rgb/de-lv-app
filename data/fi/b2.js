@@ -3487,7 +3487,7 @@ const B2_WORDS = [
   },
   {
     "de": "beredt",
-    "lv": "puhelias • kaunopuheinen",
+    "lv": "kaunopuheinen",
     "level": "B2"
   },
   {

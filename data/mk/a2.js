@@ -1989,12 +1989,12 @@ const A2_WORDS = [
   },
   {
     "de": "ändern",
-    "lv": "менува • промени • се менува • се промени",
+    "lv": "менува • промени",
     "level": "A2",
     "study": {
       "id": "a2--ndern",
       "layout": "standardStudy",
-      "translation": "менува • промени • се менува • се промени",
+      "translation": "менува • промени",
       "explanation": [
         "Клучна идеја: ändern значи менува нешто — го прави поинакво (план, мислење, правило): ändert, änderte, hat geändert. Со sich станува „се менува”: Das Wetter ändert sich.",
         "Кога ändern е преоден, бара акузатив: Ich ändere meinen Plan. Повратниот sich ändern одговара на прашањето „што се менува?”: Seit dem Umzug hat sich viel geändert.",

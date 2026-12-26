@@ -1989,12 +1989,12 @@ const A2_WORDS = [
   },
   {
     "de": "ändern",
-    "lv": "a schimba • a modifica • a se schimba",
+    "lv": "a schimba • a modifica",
     "level": "A2",
     "study": {
       "id": "a2--ndern",
       "layout": "standardStudy",
-      "translation": "a schimba • a modifica • a se schimba",
+      "translation": "a schimba • a modifica",
       "explanation": [
         "Ideea principală: ändern înseamnă a schimba ceva — a-l face altfel (un plan, o părere, o regulă): ändert, änderte, hat geändert. Cu sich devine a se schimba: Das Wetter ändert sich.",
         "Când ändern este tranzitiv, cere acuzativul: Ich ändere meinen Plan. Reflexivul sich ändern răspunde la întrebarea „ce se schimbă?”: Seit dem Umzug hat sich viel geändert.",

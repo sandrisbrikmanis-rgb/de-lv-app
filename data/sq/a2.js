@@ -1989,12 +1989,12 @@ const A2_WORDS = [
   },
   {
     "de": "ändern",
-    "lv": "ndryshoj • ndryshohem",
+    "lv": "ndryshoj",
     "level": "A2",
     "study": {
       "id": "a2--ndern",
       "layout": "standardStudy",
-      "translation": "ndryshoj • ndryshohem",
+      "translation": "ndryshoj",
       "explanation": [
         "Ideja kryesore: ändern do të thotë ndryshoj diçka — e bëj ndryshe (një plan, një mendim, një rregull): ändert, änderte, hat geändert. Me sich kuptimi bëhet „ndryshohem, ndryshon”: Das Wetter ändert sich.",
         "Kur ändern është kalimtare, i duhet rasa kallëzore (Akkusativ): Ich ändere meinen Plan. Forma vetvetore sich ändern i përgjigjet pyetjes „çfarë ndryshon?”: Seit dem Umzug hat sich viel geändert.",

@@ -4748,7 +4748,7 @@ const B2_WORDS = [
   },
   {
     "de": "binnen",
-    "lv": "v roku • znotraj",
+    "lv": "v roku",
     "level": "B2"
   },
   {
@@ -6692,7 +6692,7 @@ const B2_WORDS = [
   },
   {
     "de": "dreschen",
-    "lv": "mlatiti • stepati",
+    "lv": "mlatiti",
     "level": "B2"
   },
   {

@@ -11885,12 +11885,12 @@ const B1_WORDS = [
     "de": "Blase",
     "de_article": "die",
     "de_plural": "die Blasen",
-    "lv": "Měchýř",
+    "lv": "Měchýř • Puchýř",
     "level": "B1",
     "study": {
       "id": "b1-blase",
       "layout": "standardStudy",
-      "translation": "Měchýř",
+      "translation": "Měchýř • Puchýř",
       "explanation": [
         "Hlavní myšlenka: die Blase je měchýř nebo puchýř, ale také bublina, tedy malý útvar naplněný vzduchem nebo tekutinou, případně tělesný váček. Množné číslo je die Blasen.",
         "Typicky: eine Blase am Fuß (puchýř na noze), die Seifenblase (mýdlová bublina), die Luftblase (vzduchová bublina), die Harnblase (močový měchýř), případně prostě die Blase.",
