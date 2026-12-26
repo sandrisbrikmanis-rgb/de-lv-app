@@ -7937,7 +7937,7 @@
   ],
   "tip": [
    "Jaamas mõtle piletile, poes rahatähele, loteriist rääkides loteriipiletile.",
-   "Billete de ida on üheotsapilet, billete de ida y vuelta edasi-tagasi pilet."
+   "Billete de ida on üheotsapilet, billete de ida y vuelta edasi-tagasipilet."
   ],
   "important": [
    "Kinno, muuseumisse või kontserdile on vaja una entrada, mitte un billete.",
@@ -8092,7 +8092,7 @@
      ],
      "purple": [
       "üheotsapilet",
-      "pilet"
+      "edasi-tagasipilet"
      ]
     }
    ],
@@ -9322,8 +9322,8 @@
   "comparison": [
    {
     "word": "el cambio",
-    "meaning": "vahetus; tagasiraha",
-    "example": "Aquí tiene el cambio. – Palun, teie tagasiraha."
+    "meaning": "vahetus; vahetusraha",
+    "example": "Aquí tiene el cambio. – Palun, teie vahetusraha."
    },
    {
     "word": "mejorar",
@@ -9448,7 +9448,7 @@
      "meaning": {
       "purple": [
        "vahetus",
-       "tagasiraha"
+       "vahetusraha"
       ]
      }
     },

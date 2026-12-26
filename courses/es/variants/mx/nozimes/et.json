@@ -69223,13 +69223,13 @@
    "level": "B1",
    "es": "el cambio",
    "type": "POLY",
-   "translation": "Muutus, vahetus • Peenraha, tagasiraha • Vahetuskurss",
+   "translation": "Muutus, vahetus • Peenraha, vahetusraha • Vahetuskurss",
    "forms": [
     "cambio",
     "cambios"
    ],
    "explanation": [
-    "Põhiidee: cambio on muutus või vahetus. Poes on see peenraha või tagasiraha, pangas vahetuskurss.",
+    "Põhiidee: cambio on muutus või vahetus. Poes on see peenraha või vahetusraha, pangas vahetuskurss.",
     "Vahetuskursi täisnimetus on el tipo de cambio. Auto käigukast on la caja de velocidades.",
     "En cambio tähendab lauses „seevastu“: Yo trabajo; en cambio, él descansa. – Mina töötan, tema seevastu puhkab."
    ],
@@ -69248,7 +69248,7 @@
     },
     {
      "es": "Quédese con el cambio, por favor.",
-     "lv": "Palun jätke tagasiraha endale!"
+     "lv": "Palun jätke vahetusraha endale!"
     },
     {
      "es": "El cambio de aceite cuesta ochenta euros.",
@@ -69273,7 +69273,7 @@
     }
    ],
    "tip": [
-    "Poes tähendab ¿Tiene cambio? „Kas teil on peenraha?“, aga el cambio, mis sulle pärast ostu tagasi antakse, on tagasiraha. Pangas valuuta puhul on cambio vahetuskurss.",
+    "Poes tähendab ¿Tiene cambio? „Kas teil on peenraha?“, aga el cambio, mis sulle pärast ostu tagasi antakse, on vahetusraha. Pangas valuuta puhul on cambio vahetuskurss.",
     "A cambio de tähendab „millegi vastu, millegi eest“: a cambio de tu ayuda – sinu abi eest."
    ],
    "important": [
@@ -69290,7 +69290,7 @@
        "muutus",
        "vahetus",
        "peenraha",
-       "tagasiraha",
+       "vahetusraha",
        "vahetuskurss"
       ]
      },
@@ -69355,7 +69355,7 @@
       },
       "lv": {
        "purple": [
-        "tagasiraha"
+        "vahetusraha"
        ]
       }
      },
@@ -69421,7 +69421,7 @@
       ],
       "purple": [
        "peenraha",
-       "tagasiraha",
+       "vahetusraha",
        "vahetuskurss"
       ]
      },
@@ -81164,13 +81164,13 @@
     },
     {
      "word": "el cambio",
-     "meaning": "vahetus; peenraha; tagasiraha",
+     "meaning": "vahetus; peenraha; vahetusraha",
      "example": "No tengo cambio. – Mul ei ole peenraha."
     }
    ],
    "tip": [
-    "Ida y vuelta tähendab „edasi-tagasi“, aga edasi-tagasi pilet on el boleto de viaje redondo.",
-    "Staadionil on la vuelta ring, tantsus ja tänaval pööre, reisil tagasitulek. Tagasiraha poes on el cambio."
+    "Ida y vuelta tähendab „edasi-tagasi“, aga edasi-tagasipilet on el boleto de viaje redondo.",
+    "Staadionil on la vuelta ring, tantsus ja tänaval pööre, reisil tagasitulek. Vahetusraha poes on el cambio."
    ],
    "important": [
     "Dar una vuelta on tavaliselt lühike jalutuskäik või väljasõit, mitte staadioniring.",
@@ -81299,7 +81299,7 @@
        "purple": [
         "vahetus",
         "peenraha",
-        "tagasiraha"
+        "vahetusraha"
        ]
       }
      }
@@ -103958,7 +103958,7 @@
     },
     {
      "es": "Quédate con el cambio.",
-     "lv": "Jäta tagasiraha endale."
+     "lv": "Jäta vahetusraha endale."
     },
     {
      "es": "Mi abuelo se quedó ciego.",
@@ -115644,7 +115644,7 @@
    ],
    "tip": [
     "Poes mõtle rahatähele, loteriist rääkides loteriipiletile.",
-    "Üheotsapilet on boleto sencillo, edasi-tagasi pilet boleto de viaje redondo."
+    "Üheotsapilet on boleto sencillo, edasi-tagasipilet boleto de viaje redondo."
    ],
    "important": [
     "Rongi, kino või kontserdi jaoks on vaja un boleto, mitte un billete.",
@@ -116782,8 +116782,8 @@
    "comparison": [
     {
      "word": "el cambio",
-     "meaning": "vahetus; tagasiraha",
-     "example": "Aquí tiene el cambio. – Palun, teie tagasiraha."
+     "meaning": "vahetus; vahetusraha",
+     "example": "Aquí tiene el cambio. – Palun, teie vahetusraha."
     },
     {
      "word": "mejorar",
@@ -116908,7 +116908,7 @@
       "meaning": {
        "purple": [
         "vahetus",
-        "tagasiraha"
+        "vahetusraha"
        ]
       }
      },

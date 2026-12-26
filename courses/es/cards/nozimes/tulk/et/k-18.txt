@@ -589,7 +589,7 @@ C pilet (üritusele); sissepääs = Mul on kaks kontserdipiletit.
 C münt; valuuta = Kas sul on üheeurost münti?
 C kaart = Ma maksan parema meelega kaardiga.
 T Jaamas mõtle _piletile_, poes _rahatähele_, loteriist rääkides _loteriipiletile_.
-T *Billete de ida* on _üheotsapilet_, *billete de ida y vuelta* edasi-tagasi _pilet_.
+T *Billete de ida* on _üheotsapilet_, *billete de ida y vuelta* _edasi-tagasipilet_.
 I Kinno, muuseumisse või kontserdile on vaja *una entrada*, mitte *un billete*.
 I Ära aja seda segi sõnaga *la billetera*: see on rahakott.
 
@@ -687,7 +687,7 @@ E Kas ma saan selle särgi suurema vastu _ümber vahetada_?
 E Linn on väga palju _muutunud_.
 E Mägedes _muutub_ ilm kiiresti.
 E Mu tädi _vahetab_ autot iga kahe aasta tagant.
-C vahetus; tagasiraha = Palun, teie tagasiraha.
+C vahetus; vahetusraha = Palun, teie vahetusraha.
 C parandama; paranema = Mu hispaania keel on paranenud.
 C tagastama = Ma tahan need kingad tagastada.
 T *Cambiar de* koos artiklita nimisõnaga tähendab midagi teise vastu välja _vahetama_: *cambiar de trabajo* – töökohta _vahetama_.
