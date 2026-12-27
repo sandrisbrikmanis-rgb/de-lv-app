@@ -5064,7 +5064,7 @@ const B1_WORDS = [
         },
         {
           "de": "Wir erteilen Ihnen den Auftrag gern.",
-          "lv": "Rado vam dodjeljujemo tu narudžbu (zadatak)."
+          "lv": "Rado Vam dodjeljujemo tu narudžbu (zadatak)."
         }
       ],
       "comparison": [
@@ -5821,7 +5821,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "izgledi • pogled • vidik",
       "explanation": [
-        "Glavna misao: die Aussicht (često u množini die Aussichten) znači izgledi, perspektive – ono što se može očekivati od budućnosti. U jednini die Aussicht često znači i pogled s prozora ili balkona: eine schöne Aussicht.",
+        "Glavna misao: die Aussicht (često u množini die Aussichten) znači izglede, perspektive – ono što se može očekivati od budućnosti. U jednini die Aussicht često znači i pogled s prozora ili balkona: eine schöne Aussicht.",
         "U tom se značenju koristi auf + akuzativ: die Aussicht auf Erfolg (izgledi za uspjeh), die Aussicht auf einen Job. Izrazi: gute Aussichten haben, etwas in Aussicht stellen (obećati nešto), in Aussicht haben (imati izgleda da se nešto dobije).",
         "Riječ je ženskog roda: die Aussicht, množina die Aussichten."
       ],
@@ -5860,7 +5860,7 @@ const B1_WORDS = [
         "U jednini Aussicht je često pogled; u množini Aussichten – izgledi."
       ],
       "important": [
-        "Množina die Aussichten često znači izgledi; u jednini kontekst pokazuje radi li se o pogledu ili o izgledima.",
+        "Množina die Aussichten često znači izglede; u jednini kontekst pokazuje radi li se o pogledu ili o izgledima.",
         "Aussicht nije isto što i Chance: Aussicht naglašava perspektivu u budućnosti."
       ],
       "sectionAccents": {
@@ -8776,7 +8776,7 @@ const B1_WORDS = [
         },
         {
           "de": "Lassen Sie sich vom Anwalt beraten.",
-          "lv": "Neka vas savjetuje odvjetnik."
+          "lv": "Neka Vas savjetuje odvjetnik."
         },
         {
           "de": "Die Eltern beraten sich über die Schule.",
@@ -9212,7 +9212,7 @@ const B1_WORDS = [
         {
           "word": "mitteilen",
           "meaning": "priopćiti",
-          "example": "Wir teilen Ihnen das Ergebnis mit. – Priopćit ćemo vam rezultat."
+          "example": "Wir teilen Ihnen das Ergebnis mit. – Priopćit ćemo Vam rezultat."
         }
       ],
       "tip": [
@@ -9569,7 +9569,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "slava • slavna osoba",
       "explanation": [
-        "Glavna misao: die Berühmtheit znači slava, poznatost — to što su neka osoba ili mjesto poznati mnogim ljudima. Riječ može označavati i slavnu osobu: Er ist eine Berühmtheit (on je slavna osoba). Množina je die Berühmtheiten.",
+        "Glavna misao: die Berühmtheit znači slavu, poznatost — to što su neka osoba ili mjesto poznati mnogim ljudima. Riječ može označavati i slavnu osobu: Er ist eine Berühmtheit (on je slavna osoba). Množina je die Berühmtheiten.",
         "Tipične upotrebe: Berühmtheit erlangen (steći slavu), zu Berühmtheit gelangen, eine Berühmtheit sein. Riječ je ženskog roda.",
         "To je imenica izvedena od pridjeva berühmt (slavan, poznat); u svakodnevnom se govoru slavna osoba češće naziva Star ili Promi."
       ],
@@ -9618,7 +9618,7 @@ const B1_WORDS = [
             "Berühmtheiten"
           ],
           "purple": [
-            "slava",
+            "slavu",
             "slavnu osobu"
           ],
           "green": [
@@ -11700,7 +11700,7 @@ const B1_WORDS = [
         {
           "word": "anbieten",
           "meaning": "ponuditi (nekome)",
-          "example": "Darf ich Ihnen Tee anbieten? – Smijem li vam ponuditi čaj?"
+          "example": "Darf ich Ihnen Tee anbieten? – Smijem li Vam ponuditi čaj?"
         },
         {
           "word": "geben",
@@ -19068,7 +19068,7 @@ const B1_WORDS = [
       "examples": [
         {
           "de": "Fügen Sie hier bitte ein Foto ein.",
-          "lv": "Molim vas, ovdje umetnite fotografiju."
+          "lv": "Molim Vas, ovdje umetnite fotografiju."
         },
         {
           "de": "Ich füge noch einen Satz in den Text ein.",
@@ -20490,7 +20490,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "jedinica za duljinu",
       "explanation": [
-        "Glavna ideja: die Längeneinheit je složena imenica ženskog roda koja znači jedinica za duljinu (metar, kilometar, inč, milja). Tvori se od Länge (duljina) + Einheit (jedinica). Množina: die Längeneinheiten.",
+        "Glavna ideja: die Längeneinheit je složena imenica ženskog roda koja znači jedinicu za duljinu (metar, kilometar, inč, milja). Tvori se od Länge (duljina) + Einheit (jedinica). Množina: die Längeneinheiten.",
         "Za druge jedinice kaže se na isti način: die Gewichtseinheit (jedinica za težinu), die Zeiteinheit (jedinica za vrijeme), die Maßeinheit (mjerna jedinica općenito)."
       ],
       "examples": [
@@ -20547,7 +20547,7 @@ const B1_WORDS = [
             "Länge"
           ],
           "purple": [
-            "jedinica za duljinu",
+            "jedinicu za duljinu",
             "mjerna jedinica"
           ],
           "green": [
@@ -22409,7 +22409,7 @@ const B1_WORDS = [
         },
         {
           "de": "Ich habe Ihre Nachricht gestern empfangen.",
-          "lv": "Jučer sam primio vašu poruku."
+          "lv": "Jučer sam primio Vašu poruku."
         },
         {
           "de": "Die Botschafterin wurde vom Präsidenten empfangen.",
@@ -24019,7 +24019,7 @@ const B1_WORDS = [
       "examples": [
         {
           "de": "Ich habe Ihren Brief heute erhalten.",
-          "lv": "Danas sam primio vaše pismo."
+          "lv": "Danas sam primio Vaše pismo."
         },
         {
           "de": "Sie erhalten die Antwort per E-Mail.",
@@ -32546,7 +32546,7 @@ const B1_WORDS = [
       "translation": "hrpa • gomila",
       "explanation": [
         "Glavna ideja: der Haufen je imenica muškog roda sa značenjem hrpa – više predmeta nagomilanih ili nabacanih zajedno. Množina: die Haufen.",
-        "U razgovornom jeziku ein Haufen + imenica znači mnogo, hrpa: ein Haufen Arbeit (hrpa posla), ein Haufen Leute (gomila ljudi). Ne znači uredno složenu hrpu – za nju se upotrebljava der Stapel."
+        "U razgovornom jeziku ein Haufen + imenica znači mnogo, hrpu: ein Haufen Arbeit (hrpa posla), ein Haufen Leute (gomila ljudi). Ne znači uredno složenu hrpu – za nju se upotrebljava der Stapel."
       ],
       "examples": [
         {
@@ -37657,7 +37657,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "jezgra • srž",
       "explanation": [
-        "Glavna ideja: der Kern je imenica muškog roda koja znači jezgra — najvažniji ili unutarnji dio nečega. Množina: die Kerne. Može značiti košticu ili sjemenku ploda (Kirschkern, Apfelkern), jezgru atoma ili srž neke misli.",
+        "Glavna ideja: der Kern je imenica muškog roda koja znači jezgru — najvažniji ili unutarnji dio nečega. Množina: die Kerne. Može značiti košticu ili sjemenku ploda (Kirschkern, Apfelkern), jezgru atoma ili srž neke misli.",
         "U prenesenom značenju: der Kern der Sache — srž stvari. U fizici i biologiji: Atomkern, Zellkern (stanična jezgra); u politici: Kernenergie (nuklearna energija)."
       ],
       "examples": [
@@ -43050,7 +43050,7 @@ const B1_WORDS = [
         "Tipične složenice: Fahrtkosten, Mietkosten, Nebenkosten (režije)."
       ],
       "important": [
-        "U tom se značenju riječ u pravilu ne koristi u jednini; die Kost je druga riječ i znači hrana.",
+        "U tom se značenju riječ u pravilu ne koristi u jednini; die Kost je druga riječ i znači hranu.",
         "Die Kosten se često koristi s tragen, decken, senken (smanjiti)."
       ],
       "sectionAccents": {
@@ -50426,7 +50426,7 @@ const B1_WORDS = [
       "translation": "razdoblje • period",
       "explanation": [
         "Glavna misao: die Periode je razdoblje — vremenski odsječak koji ima određen početak i kraj ili koji se ponavlja (in dieser Periode). Množina je die Perioden.",
-        "U znanostima Periode znači interval ponavljanja: period titranja, period decimalnog broja. U svakodnevici die Periode znači i mjesečnica (sie hat ihre Periode).",
+        "U znanostima Periode znači interval ponavljanja: period titranja, period decimalnog broja. U svakodnevici die Periode znači i mjesečnicu (sie hat ihre Periode).",
         "U povijesnom i umjetničkom kontekstu češće se upotrebljavaju die Epoche ili der Zeitraum."
       ],
       "examples": [
@@ -50484,7 +50484,7 @@ const B1_WORDS = [
           ],
           "purple": [
             "razdoblje",
-            "mjesečnica"
+            "mjesečnicu"
           ],
           "green": [
             "der Zeitraum",
@@ -51462,7 +51462,7 @@ const B1_WORDS = [
         "Ako je riječ o straži, prevedi kao stražarsko mjesto: auf Posten stehen."
       ],
       "important": [
-        "der Posten i die Post različite su riječi: Post znači pošta, Posten – položaj ili stavka.",
+        "der Posten i die Post različite su riječi: Post znači poštu, Posten – položaj ili stavku.",
         "Na računu ili u proračunu der Posten je zasebna stavka, a ne radno mjesto."
       ],
       "sectionAccents": {
@@ -61608,7 +61608,7 @@ const B1_WORDS = [
       "explanation": [
         "Glavna ideja: die Spitze je imenica ženskog roda koja znači šiljasti kraj ili najvišu točku: Bleistiftspitze, Bergspitze. U prenesenom značenju to je vodstvo ili prvo mjesto: an der Spitze stehen.",
         "Množina je die Spitzen. Često: an der Spitze (na čelu), die Spitze des Berges (vrh planine), die Spitze des Eisbergs (vrh ledenog brijega), die Tabellenspitze (vrh tablice).",
-        "Riječ znači i čipka (ein Kleid aus Spitze), a u razgovornom jeziku Das ist spitze! znači odlično."
+        "Riječ znači i čipku (ein Kleid aus Spitze), a u razgovornom jeziku Das ist spitze! znači odlično."
       ],
       "examples": [
         {
@@ -61660,7 +61660,7 @@ const B1_WORDS = [
             "šiljasti",
             "vrh",
             "vodstvo",
-            "čipka"
+            "čipku"
           ]
         },
         "examples": [
@@ -61913,7 +61913,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Kad spritzen znači nanositi tekućinu na nešto, slijedi akuzativ: Er spritzt die Pflanzen.",
-        "Imenica die Spritze znači šprica (štrcaljka) ili injekcija."
+        "Imenica die Spritze znači špricu (štrcaljku) ili injekciju."
       ],
       "sectionAccents": {
         "explanation": {
@@ -69585,7 +69585,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "pregled • istraga",
       "explanation": [
-        "Glavna ideja: die Untersuchung je imenica ženskog roda koja znači pregled ili istraga – temeljita provjera radi utvrđivanja činjenica: liječnička, policijska ili znanstvena. Množina: die Untersuchungen.",
+        "Glavna ideja: die Untersuchung je imenica ženskog roda koja znači pregled ili istragu – temeljitu provjeru radi utvrđivanja činjenica: liječničku, policijsku ili znanstvenu. Množina: die Untersuchungen.",
         "Izvedena je od glagola untersuchen (pregledati, istražiti). Česte sveze: eine ärztliche Untersuchung (liječnički pregled), eine Untersuchung einleiten (pokrenuti istragu), die Untersuchung ergibt (pregled / istraga pokazuje)."
       ],
       "examples": [
@@ -69642,7 +69642,7 @@ const B1_WORDS = [
           "purple": [
             "pregled",
             "istraga",
-            "provjera"
+            "provjeru"
           ]
         },
         "examples": [
@@ -70262,7 +70262,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "veza • spoj",
       "explanation": [
-        "Glavna ideja: die Verbindung je imenica ženskog roda koja znači veza, spoj – povezanost između dviju točaka, ljudi ili tvari. Množina: die Verbindungen.",
+        "Glavna ideja: die Verbindung je imenica ženskog roda koja znači vezu, spoj – povezanost između dviju točaka, ljudi ili tvari. Množina: die Verbindungen.",
         "Značenja: tehnička ili telefonska veza (die Verbindung ist schlecht), prometna veza (eine direkte Verbindung nach Köln), osobna veza (in Verbindung stehen) i kemijski spoj. Konstrukcije: in Verbindung mit + dativ, die Verbindung zu + dativ."
       ],
       "examples": [
@@ -71207,7 +71207,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "odnos",
       "explanation": [
-        "Glavna ideja: das Verhältnis je imenica srednjeg roda koja označava odnos među ljudima ili omjer, razmjer. Množina: die Verhältnisse, koja znači i prilike, uvjeti (in guten Verhältnissen leben).",
+        "Glavna ideja: das Verhältnis je imenica srednjeg roda koja označava odnos među ljudima ili omjer, razmjer. Množina: die Verhältnisse, koja znači i prilike, uvjete (in guten Verhältnissen leben).",
         "Obično se upotrebljava sa zu + dativ: ein gutes Verhältnis zu den Eltern. Česte sveze: im Verhältnis zu (u usporedbi s), das Verhältnis von A zu B (omjer A prema B). Riječ može označavati i ljubavnu vezu (ein Verhältnis haben), ali najčešće je neutralna."
       ],
       "examples": [
@@ -74559,7 +74559,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "promjena • izmjena",
       "explanation": [
-        "Glavna ideja: der Wechsel je imenica muškog roda koja znači promjena – prijelaz s jednoga na drugo ili redovita izmjena. Množina: die Wechsel.",
+        "Glavna ideja: der Wechsel je imenica muškog roda koja znači promjenu – prijelaz s jednoga na drugo ili redovitu izmjenu. Množina: die Wechsel.",
         "Česte sveze: der Jobwechsel, der Spielerwechsel, der Wechsel der Jahreszeiten (izmjena godišnjih doba), im Wechsel (naizmjence). Der Wechsel označava i mjenicu (financijski dokument) te mijenjanje novca (der Wechselkurs – tečaj, das Wechselgeld – ostatak novca). Glagol je wechseln."
       ],
       "examples": [
@@ -74618,7 +74618,7 @@ const B1_WORDS = [
             "Wechselkurs"
           ],
           "purple": [
-            "promjena",
+            "promjenu",
             "izmjena",
             "mjenicu"
           ]

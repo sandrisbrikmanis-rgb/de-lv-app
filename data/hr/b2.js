@@ -13619,7 +13619,7 @@ const B2_WORDS = [
         },
         {
           "de": "Bitte genieren Sie sich nicht, greifen Sie zu!",
-          "lv": "Molim vas, nemojte se ustručavati, poslužite se!"
+          "lv": "Molim Vas, nemojte se ustručavati, poslužite se!"
         }
       ],
       "comparison": [
@@ -13968,7 +13968,7 @@ const B2_WORDS = [
         },
         {
           "de": "Darf ich mich zu Ihnen gesellen?",
-          "lv": "Smijem li vam se pridružiti?"
+          "lv": "Smijem li Vam se pridružiti?"
         },
         {
           "de": "Sie gesellte sich zu den anderen Gästen.",
@@ -15586,7 +15586,7 @@ const B2_WORDS = [
         },
         {
           "de": "Er öffnet die Haube des Autos.",
-          "lv": "Otvara haubu automobila."
+          "lv": "Otvara poklopac motora automobila."
         },
         {
           "de": "Über dem Herd hängt eine Dunsthaube.",
@@ -15659,7 +15659,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "haubu"
+                "poklopac motora"
               ]
             }
           },
@@ -23356,7 +23356,7 @@ const B2_WORDS = [
         {
           "word": "übermitteln",
           "meaning": "prenijeti, proslijediti",
-          "example": "Ich übermittle Ihnen die Daten. – Prosljeđujem vam podatke."
+          "example": "Ich übermittle Ihnen die Daten. – Prosljeđujem Vam podatke."
         },
         {
           "word": "ausrichten",
@@ -27687,7 +27687,7 @@ const B2_WORDS = [
         {
           "word": "anbieten",
           "meaning": "ponuditi nekome",
-          "example": "Darf ich Ihnen Tee anbieten? – Smijem li vam ponuditi čaj?"
+          "example": "Darf ich Ihnen Tee anbieten? – Smijem li Vam ponuditi čaj?"
         },
         {
           "word": "gewähren",
@@ -27851,7 +27851,7 @@ const B2_WORDS = [
       "examples": [
         {
           "de": "Darf ich Ihnen einen Kaffee anbieten?",
-          "lv": "Smijem li vam ponuditi kavu?"
+          "lv": "Smijem li Vam ponuditi kavu?"
         },
         {
           "de": "Die Firma bietet neue Produkte an.",

@@ -4072,7 +4072,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "vrsta • način",
       "explanation": [
-        "Glavna misao: die Art je imenica ženskog roda koja znači način (auf diese Art – na ovaj način) te vrsta (eine Art von Käse – vrsta sira).",
+        "Glavna misao: die Art je imenica ženskog roda koja znači način (auf diese Art – na ovaj način) te vrstu (eine Art von Käse – vrsta sira).",
         "Množina je die Arten. Česte veze: auf diese Art (na ovaj način), auf eine Art und Weise (na neki način), eine Art von + dativ, eine Art + imenica (eine Art Spiel – nešto poput igre).",
         "Riječ može značiti i nečije ponašanje ili narav: Das ist seine Art (takva mu je narav). U biologiji die Art je vrsta: eine seltene Art."
       ],
@@ -5032,7 +5032,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "naklada",
       "explanation": [
-        "Glavna misao: die Auflage je imenica ženskog roda. Kod knjiga i novina znači naklada (ukupan broj tiskanih primjeraka) i izdanje (die zweite Auflage – drugo izdanje).",
+        "Glavna misao: die Auflage je imenica ženskog roda. Kod knjiga i novina znači nakladu (ukupan broj tiskanih primjeraka) i izdanje (die zweite Auflage – drugo izdanje).",
         "Množina je die Auflagen. Drugo je značenje uvjet ili zahtjev koji postavlja neko tijelo vlasti: eine Auflage erfüllen (ispuniti uvjet), strenge Auflagen (strogi uvjeti).",
         "Izvedena je od auflegen (izdati, položiti): kad se knjiga ponovno tiska, izlazi u novoj Auflage."
       ],
@@ -7071,7 +7071,7 @@ const A2_WORDS = [
         },
         {
           "de": "Bitte wählen Sie ein Gericht aus.",
-          "lv": "Molim vas, odaberite jelo."
+          "lv": "Molim Vas, odaberite jelo."
         },
         {
           "de": "Sie wählt die Gäste sorgfältig aus.",
@@ -7808,7 +7808,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "vrpca • traka • veza",
       "explanation": [
-        "Glavna misao: das Band je imenica srednjeg roda koja znači vrpca ili traka (tkanina kojom se veže poklon ili kosa) te sveza ili veza (u anatomiji: Bänder u koljenu, a u prenesenom značenju veza među ljudima).",
+        "Glavna misao: das Band je imenica srednjeg roda koja znači vrpcu ili traku (tkanina kojom se veže poklon ili kosa) te svezu ili vezu (u anatomiji: Bänder u koljenu, a u prenesenom značenju veza među ljudima).",
         "Množina je obično die Bänder (vrpce, sveze). Koristi se i u značenju magnetofonske vrpce i pokretne trake: das Band läuft, am Band arbeiten.",
         "Ne miješaj s der Band (svezak knjige, u množini die Bände) i die Band (glazbeni sastav, u množini die Bands). Das Band je samo riječ srednjeg roda."
       ],
@@ -7853,7 +7853,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Das Band, der Band i die Band pišu se jednako, ali znače različite stvari.",
-        "Za anatomiju i predmete množina je die Bänder; u prenesenom značenju postoji i die Bande (familiäre Bande), ali u jednini die Bande znači banda (skupina kriminalaca)."
+        "Za anatomiju i predmete množina je die Bänder; u prenesenom značenju postoji i die Bande (familiäre Bande), ali u jednini die Bande znači bandu (skupina kriminalaca)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -7864,8 +7864,8 @@ const A2_WORDS = [
             "Bands"
           ],
           "purple": [
-            "vrpca",
-            "traka",
+            "vrpcu",
+            "traku",
             "vrpce",
             "sveze"
           ],
@@ -8004,8 +8004,8 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "banka",
       "explanation": [
-        "Glavna misao: die Bank je imenica ženskog roda koja znači banka (financijska ustanova). Množina je die Banken.",
-        "Ista riječ znači i klupa (sjedalo u parku ili vrtu). Tada je množina die Bänke (s preglasom). Ta se dva značenja razlikuju po množini.",
+        "Glavna misao: die Bank je imenica ženskog roda koja znači banku (financijska ustanova). Množina je die Banken.",
+        "Ista riječ znači i klupu (sjedalo u parku ili vrtu). Tada je množina die Bänke (s preglasom). Ta se dva značenja razlikuju po množini.",
         "Česte veze: ein Konto bei der Bank haben (imati račun u banci), Geld auf der Bank haben (imati novac u banci), zur Bank gehen."
       ],
       "examples": [
@@ -8059,8 +8059,8 @@ const A2_WORDS = [
             "Bänke"
           ],
           "purple": [
-            "banka",
-            "klupa"
+            "banku",
+            "klupu"
           ],
           "green": [
             "die Bank"
@@ -8472,7 +8472,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "seljak • poljoprivrednik",
       "explanation": [
-        "Glavna misao: der Bauer je imenica muškog roda koja znači seljak, poljoprivrednik koji radi na polju, u poljoprivredi. Žena je die Bäuerin.",
+        "Glavna misao: der Bauer je imenica muškog roda koja znači seljaka, poljoprivrednika koji radi na polju, u poljoprivredi. Žena je die Bäuerin.",
         "Riječ pripada slaboj sklonidbi (na -n): u nominativu jednine der Bauer, a u ostalim padežima Bauern (den Bauern, dem Bauern, des Bauern). Množina je die Bauern.",
         "U šahu der Bauer je pješak. Das Bauer (srednji rod) označava ptičji kavez, ali to je rjeđe."
       ],
@@ -8522,7 +8522,7 @@ const A2_WORDS = [
             "Bäuerin"
           ],
           "purple": [
-            "seljak",
+            "seljaka",
             "pješak"
           ],
           "green": [
@@ -9024,7 +9024,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "posluga • usluga",
       "explanation": [
-        "Glavna ideja: die Bedienung je imenica ženskog roda koja znači posluga, usluga (u hotelu, restoranu, trgovini) te rukovanje ili upravljanje uređajem (die Bedienung des Geräts).",
+        "Glavna ideja: die Bedienung je imenica ženskog roda koja znači poslugu, uslugu (u hotelu, restoranu, trgovini) te rukovanje ili upravljanje uređajem (die Bedienung des Geräts).",
         "U razgovornom jeziku die Bedienung označava i osoblje koje poslužuje, osobito konobara ili konobaricu: Wir rufen die Bedienung. Množina je die Bedienungen, ali se rijetko koristi.",
         "Česte složenice: Bedienungsanleitung (upute za uporabu), Bedienungsgeld (naknada za uslugu), bedienungsfreundlich (jednostavan za rukovanje)."
       ],
@@ -9073,7 +9073,7 @@ const A2_WORDS = [
             "Bedienungsanleitung"
           ],
           "purple": [
-            "posluga"
+            "poslugu"
           ]
         },
         "examples": [
@@ -10364,9 +10364,9 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "kruška • žarulja",
       "explanation": [
-        "Glavna ideja: die Birne je imenica ženskog roda koja znači kruška (voće) i žarulja (električna žarulja, skraćeno od Glühbirne). Množina je die Birnen.",
+        "Glavna ideja: die Birne je imenica ženskog roda koja znači krušku (voće) i žarulju (električna žarulja, skraćeno od Glühbirne). Množina je die Birnen.",
         "Značenje određuje kontekst: uz voće i hranu to je kruška, uz svjetiljku i svjetlo žarulja. Česte riječi: die Glühbirne (žarulja sa žarnom niti), die LED-Birne (LED žarulja).",
-        "U razgovornom jeziku Birne ponekad znači i glava, ali to je neformalno značenje."
+        "U razgovornom jeziku Birne ponekad znači i glavu, ali to je neformalno značenje."
       ],
       "examples": [
         {
@@ -10548,7 +10548,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "molba",
       "explanation": [
-        "Glavna ideja: die Bitte je imenica ženskog roda koja znači molba, zamolba: ono što jedna osoba traži od druge. Množina je die Bitten.",
+        "Glavna ideja: die Bitte je imenica ženskog roda koja znači molbu, zamolbu: ono što jedna osoba traži od druge. Množina je die Bitten.",
         "Česti izrazi: eine Bitte haben (imati molbu), eine Bitte erfüllen (ispuniti molbu), eine Bitte an jemanden richten (uputiti nekome molbu), auf Bitte + genitiv (na nečiju molbu), die Bitte um + akuzativ (molba za nešto).",
         "Riječ bitte malim slovom riječ je uljudnosti „molim, molim te”. To nije imenica: Komm bitte her! (Dođi ovamo, molim te!)."
       ],
@@ -10605,7 +10605,7 @@ const A2_WORDS = [
           "purple": [
             "molba",
             "molbu",
-            "zamolba"
+            "zamolbu"
           ]
         },
         "examples": [
@@ -11008,7 +11008,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "pod • tlo",
       "explanation": [
-        "Glavna ideja: der Boden je imenica muškog roda koja znači pod (u prostoriji) i tlo, zemlja (ono u čemu nešto raste). Množina je die Böden (s preglasom).",
+        "Glavna ideja: der Boden je imenica muškog roda koja znači pod (u prostoriji) i tlo, zemlju (ono u čemu nešto raste). Množina je die Böden (s preglasom).",
         "Druga značenja: dno (der Boden der Flasche – dno boce) i tavan (regionalno, osobito na sjeveru i istoku, umjesto Dachboden). Izraz auf dem Boden može značiti na podu ili na tlu.",
         "Složenice: der Fußboden (pod), der Dachboden (tavan), der Waldboden (šumsko tlo), die Bodenheizung (podno grijanje)."
       ],
@@ -12787,7 +12787,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "zahvala • zahvalnost",
       "explanation": [
-        "Glavna ideja: der Dank je imenica muškog roda koja znači zahvala, zahvalnost: ono što nekome izražavamo za pomoć ili uslugu. Obično se koristi u jednini.",
+        "Glavna ideja: der Dank je imenica muškog roda koja znači zahvalu, zahvalnost: ono što nekome izražavamo za pomoć ili uslugu. Obično se koristi u jednini.",
         "Česti izrazi: Vielen Dank (hvala lijepa), jemandem Dank sagen (zahvaliti nekome), als Dank (u znak zahvalnosti), zum Dank. Malim slovom dank je i prijedlog: dank deiner Hilfe (zahvaljujući tvojoj pomoći), obično s genitivom ili dativom."
       ],
       "examples": [
@@ -16783,7 +16783,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "ulaz • ulaznina",
       "explanation": [
-        "Glavna misao: der Eintritt je imenica muškog roda koja znači ulaz kao pravo ulaska i ulaznina (cijena ulaza): Der Eintritt kostet fünf Euro. Obično se koristi u jednini.",
+        "Glavna misao: der Eintritt je imenica muškog roda koja znači ulaz kao pravo ulaska i ulazninu (cijena ulaza): Der Eintritt kostet fünf Euro. Obično se koristi u jednini.",
         "Na natpisima: Eintritt frei (besplatan ulaz). Vrata ili mjesto ulaza je der Eingang, a ulaznica — die Eintrittskarte."
       ],
       "examples": [
@@ -16832,7 +16832,7 @@ const A2_WORDS = [
           ],
           "purple": [
             "ulaz",
-            "ulaznina"
+            "ulazninu"
           ],
           "green": [
             "der Eingang",
@@ -25170,7 +25170,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "momak • tip",
       "explanation": [
-        "Glavna ideja: der Kerl je razgovorna riječ koja znači momak, muškarac ili tip. Može biti pohvalna (ein netter Kerl, dobar momak) ili pogrdna (ein übler Kerl, gadan tip), ovisno o pridjevu.",
+        "Glavna ideja: der Kerl je razgovorna riječ koja znači momka, muškarca ili tipa. Može biti pohvalna (ein netter Kerl, dobar momak) ili pogrdna (ein übler Kerl, gadan tip), ovisno o pridjevu.",
         "Množina je die Kerle. Riječ je muškog roda i u genitivu dobiva nastavak: der Kerl, den Kerl, dem Kerl, des Kerls.",
         "Koristi se u svakodnevnom govoru, a ne u službenom jeziku; ondje se radije kaže der Mann ili die Person."
       ],
@@ -25232,7 +25232,7 @@ const A2_WORDS = [
           ],
           "purple": [
             "momak",
-            "muškarac",
+            "muškarca",
             "tip"
           ],
           "green": [
@@ -27279,7 +27279,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Riječ se sastoji od dva dijela: Kissen + Bezug; Bezug sam znači navlaka.",
+        "Riječ se sastoji od dva dijela: Kissen + Bezug; Bezug sam znači navlaku.",
         "Posteljina se mijenja: die Bettwäsche wechseln."
       ],
       "important": [
@@ -30090,7 +30090,7 @@ const A2_WORDS = [
         },
         {
           "de": "Bitte bleiben Sie in der Leitung!",
-          "lv": "Molim vas, ostanite na liniji!"
+          "lv": "Molim Vas, ostanite na liniji!"
         },
         {
           "de": "Die Wasserleitung im Keller ist kaputt.",
@@ -37903,7 +37903,7 @@ const A2_WORDS = [
       "translation": "krivnja • dug • odgovornost",
       "explanation": [
         "Glavna ideja: die Schuld je krivnja, odgovornost za loš ishod: Es ist nicht deine Schuld. Izraz Schuld haben an + dativ znači „biti kriv za nešto”.",
-        "U množini die Schulden označava dugove, novac koji netko duguje: Schulden haben. U jednini die Schuld znači krivnja; novčani dugovi obično se izražavaju množinom.",
+        "U množini die Schulden označava dugove, novac koji netko duguje: Schulden haben. U jednini die Schuld znači krivnju; novčani dugovi obično se izražavaju množinom.",
         "Sveze: jemandem die Schuld geben (svaliti krivnju na nekoga), die Schuld auf sich nehmen (preuzeti krivnju)."
       ],
       "examples": [
@@ -40709,7 +40709,7 @@ const A2_WORDS = [
       "translation": "tkanina • tvar • materijal",
       "explanation": [
         "Glavna ideja: der Stoff je riječ s više značenja: tkanina (za haljinu, zavjese), tvar (u fizici, kemiji) i gradivo, tema učenja ili razgovora (der Stoff für die Prüfung).",
-        "Množina: die Stoffe. U svakodnevnom govoru Stoff najčešće znači tkanina: ein Stoff aus Baumwolle. U znanosti je to tvar: ein gefährlicher Stoff."
+        "Množina: die Stoffe. U svakodnevnom govoru Stoff najčešće znači tkaninu: ein Stoff aus Baumwolle. U znanosti je to tvar: ein gefährlicher Stoff."
       ],
       "examples": [
         {
@@ -43265,7 +43265,7 @@ const A2_WORDS = [
       "translation": "povezati • spojiti • previti",
       "explanation": [
         "Glavna misao: verbinden znači povezati, spojiti (dvije stvari, mjesta, ljude telefonom) i previti (ranu). Osnovna konstrukcija: etwas mit etwas verbinden.",
-        "Oblici: verbindet, verband, hat verbunden (prefiks ver- je neodvojiv, pa u perfektu nema ge-). Na telefonu: Ich verbinde Sie (spajam vas). U medicini: eine Wunde verbinden — previti ranu."
+        "Oblici: verbindet, verband, hat verbunden (prefiks ver- je neodvojiv, pa u perfektu nema ge-). Na telefonu: Ich verbinde Sie (spajam Vas). U medicini: eine Wunde verbinden — previti ranu."
       ],
       "examples": [
         {
@@ -43274,7 +43274,7 @@ const A2_WORDS = [
         },
         {
           "de": "Bitte verbinden Sie mich mit Herrn Müller.",
-          "lv": "Molim vas, spojite me s gospodinom Müllerom."
+          "lv": "Molim Vas, spojite me s gospodinom Müllerom."
         },
         {
           "de": "Die Krankenschwester verbindet die Wunde.",
@@ -44742,7 +44742,7 @@ const A2_WORDS = [
         },
         {
           "de": "Wählen Sie bitte die Nummer 112.",
-          "lv": "Molim vas, birajte broj 112."
+          "lv": "Molim Vas, birajte broj 112."
         },
         {
           "de": "Die Bürger wählen einen neuen Bürgermeister.",
@@ -47156,7 +47156,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "blizanac",
       "explanation": [
-        "Glavna misao: der Zwilling je imenica muškog roda koja znači blizanac, jedno od dvoje djece rođene u istom porodu. Množina: die Zwillinge.",
+        "Glavna misao: der Zwilling je imenica muškog roda koja znači blizanca, jedno od dvoje djece rođene u istom porodu. Množina: die Zwillinge.",
         "Zwillinge se kaže i za oboje zajedno: Sie hat Zwillinge bekommen. Kad se želi istaknuti spol, kaže se der Zwillingsbruder (brat blizanac) ili die Zwillingsschwester (sestra blizanka).",
         "Die Zwillinge je i naziv horoskopskog znaka Blizanci."
       ],
@@ -48993,7 +48993,7 @@ const A2_WORDS = [
       "explanation": [
         "Glavna ideja: klein je pridjev koji znači malen: za veličinu, opseg, dob ili važnost. Das Zimmer ist klein, ein kleines Problem.",
         "Stupnjevanje: klein, kleiner, am kleinsten. Za dijete klein znači malen po dobi: Als ich klein war ...",
-        "Suprotnost je groß. Poimeničeno die Kleinen znači mališani, djeca."
+        "Suprotnost je groß. Poimeničeno die Kleinen znači mališane, djecu."
       ],
       "examples": [
         {

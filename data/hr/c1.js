@@ -2108,7 +2108,7 @@ const C1_WORDS = [
       "layout": "standardStudy",
       "translation": "izbor • izbori",
       "explanation": [
-        "Glavna ideja: die Wahl znači izbor (ono što biramo između više mogućnosti) i izbori (biranje nekoga na neku dužnost).",
+        "Glavna ideja: die Wahl znači izbor (ono što biramo između više mogućnosti) i izbore (biranje nekoga na neku dužnost).",
         "Imenica ženskog roda: die Wahl, množina die Wahlen. U značenju izbora za neku dužnost vrlo se često koristi u množini: die Wahlen finden statt. U značenju odabira obično je u jednini: die Wahl haben, keine andere Wahl haben.",
         "Veze: eine Wahl treffen (odabrati, donijeti izbor), zur Wahl gehen (izaći na izbore), die Wahl gewinnen (pobijediti na izborima)."
       ],
@@ -2166,7 +2166,7 @@ const C1_WORDS = [
           ],
           "purple": [
             "izbor",
-            "izbori"
+            "izbore"
           ]
         },
         "examples": [
