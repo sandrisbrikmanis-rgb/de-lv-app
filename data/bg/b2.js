@@ -15103,7 +15103,7 @@ const B2_WORDS = [
       "translation": "страхувам се • ужасявам се",
       "explanation": [
         "Накратко: sich grauen означава да изпитваш страх, тревога, отвращение или неприязън предварително — да се страхуваш от нещо неприятно, което предстои. В стандартния език почти винаги се употребява безлично: Mir graut vor …, Es graut mir vor … (дателен падеж).",
-        "Със vor + дателен падеж се назовава онова, от което се страхуваш: Mir graut vor der Prüfung. Формата с възвратно местоимение (ich graue mich) също се чува, но по-рядко. Сложно минало време: hat gegraut.",
+        "С vor + дателен падеж се назовава онова, от което се страхуваш: Mir graut vor der Prüfung. Формата с възвратно местоимение (ich graue mich) също се чува, но по-рядко. Сложно минало време: hat gegraut.",
         "Думата е свързана с das Grauen (ужас)."
       ],
       "examples": [
@@ -16148,7 +16148,7 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "стоя настрана • не се меся",
       "explanation": [
-        "Накратко: sich heraushalten означава да не се намесваш, да не участваш в конфликт или в някаква работа, да стоиш настрана. Със aus + дателен падеж се назовава онова, от което стоиш настрана: sich aus dem Streit heraushalten.",
+        "Накратко: sich heraushalten означава да не се намесваш, да не участваш в конфликт или в някаква работа, да стоиш настрана. С aus + дателен падеж се назовава онова, от което стоиш настрана: sich aus dem Streit heraushalten.",
         "Отделяема представка heraus-: hält sich heraus, hielt sich heraus, hat sich herausgehalten. Повелително наклонение: Halt dich da heraus! Без sich глаголът heraushalten е преходен: jemanden aus etwas heraushalten — не въвличам някого в нещо."
       ],
       "examples": [
@@ -20138,7 +20138,7 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "чифтосвам се • чифтосам се",
       "explanation": [
-        "Накратко: sich paaren означава чифтосване — за животни, когато се размножават. Със mit + дателен падеж се назовава партньорът: Der Löwe paart sich mit der Löwin. В преносен смисъл две качества или неща се съчетават: Mut paart sich mit Klugheit.",
+        "Накратко: sich paaren означава чифтосване — за животни, когато се размножават. С mit + дателен падеж се назовава партньорът: Der Löwe paart sich mit der Löwin. В преносен смисъл две качества или неща се съчетават: Mut paart sich mit Klugheit.",
         "Форми: paart sich, paarte sich, hat sich gepaart. Без sich глаголът paaren е преходен: Züchter paaren zwei Tiere — развъдчиците чифтосват две животни."
       ],
       "examples": [
@@ -24365,7 +24365,7 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "обединявам се • обединя се",
       "explanation": [
-        "Накратко: sich vereinigen означава обединяване, съединяване — за държави, партии, фирми, сили. Със mit + дателен падеж се назовава партньорът: sich mit einer Gruppe vereinigen. Резултатът се посочва със zu + дателен падеж: sich zu einer Union vereinigen.",
+        "Накратко: sich vereinigen означава обединяване, съединяване — за държави, партии, фирми, сили. С mit + дателен падеж се назовава партньорът: sich mit einer Gruppe vereinigen. Резултатът се посочва със zu + дателен падеж: sich zu einer Union vereinigen.",
         "Форми: vereinigt sich, vereinigte sich, hat sich vereinigt. Без sich глаголът vereinigen е преходен: Länder vereinigen — обединявам държави. Пример в название: die Vereinigten Staaten."
       ],
       "examples": [
