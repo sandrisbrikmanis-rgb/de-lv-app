@@ -7872,7 +7872,7 @@ const A1_WORDS = [
       "layout": "standardStudy",
       "translation": "žena • supruga",
       "explanation": [
-        "Glavna ideja: die Frau je imenica ženskog roda koja znači žena, gospođa (Frau Schmidt) i supruga (meine Frau). Množina glasi die Frauen.",
+        "Glavna ideja: die Frau je imenica ženskog roda koja znači ženu, gospođu (Frau Schmidt) i suprugu (meine Frau). Množina glasi die Frauen.",
         "Ispred prezimena Frau znači „gospođa”: Guten Tag, Frau Berger! Izraz meine Frau obično znači „moja žena” (supruga) kad se govori o obitelji.",
         "U jednini se sama riječ Frau ne mijenja, mijenja se samo član: die Frau, der Frau."
       ],
@@ -9266,7 +9266,7 @@ const A1_WORDS = [
       "layout": "standardStudy",
       "translation": "priča • povijest",
       "explanation": [
-        "Glavna ideja: die Geschichte je imenica ženskog roda koja znači priča, pripovijest o događajima: Opa erzählt eine Geschichte. Množina glasi die Geschichten.",
+        "Glavna ideja: die Geschichte je imenica ženskog roda koja znači priču, pripovijest o događajima: Opa erzählt eine Geschichte. Množina glasi die Geschichten.",
         "Znači i povijest (predmet, prošlost): Geschichte lernen (učiti povijest), die Geschichte Europas. Značenje određuje kontekst.",
         "Česte uporabe: eine Geschichte erzählen (ispričati priču), eine Geschichte lesen (čitati priču)."
       ],
@@ -9326,7 +9326,7 @@ const A1_WORDS = [
             "eine Geschichte erzählen"
           ],
           "purple": [
-            "priča",
+            "priču",
             "povijest",
             "ispričati priču"
           ]
@@ -9474,7 +9474,7 @@ const A1_WORDS = [
       "layout": "standardStudy",
       "translation": "braća i sestre",
       "explanation": [
-        "Glavna ideja: die Geschwister je imenica u množini koja znači braća i sestre, tj. sva djeca iste obitelji: Hast du Geschwister? Oblik u jednini praktički ne postoji.",
+        "Glavna ideja: die Geschwister je imenica u množini koja znači braću i sestre, tj. svu djecu iste obitelji: Hast du Geschwister? Oblik u jednini praktički ne postoji.",
         "Za jednog brata ili jednu sestru kaže se der Bruder ili die Schwester. Član je die Geschwister, a glagol je u množini: Meine Geschwister wohnen in Hamburg. U dativu: mit meinen Geschwistern.",
         "Riječ ne pokazuje spol: Ich habe zwei Geschwister može značiti braću, sestre ili oboje."
       ],
@@ -9535,7 +9535,7 @@ const A1_WORDS = [
             "die Schwester"
           ],
           "purple": [
-            "braća i sestre",
+            "braću i sestre",
             "jednog brata ili jednu sestru"
           ],
           "green": [
@@ -10184,7 +10184,7 @@ const A1_WORDS = [
       "layout": "standardStudy",
       "translation": "djed i baka",
       "explanation": [
-        "Glavna ideja: die Großeltern je imenica u množini koja znači djed i baka zajedno (bake i djedovi): Meine Großeltern wohnen auf dem Land.",
+        "Glavna ideja: die Großeltern je imenica u množini koja znači djeda i baku zajedno (bake i djedovi): Meine Großeltern wohnen auf dem Land.",
         "Odvojeno: der Großvater (djed), die Großmutter (baka); u govoru der Opa i die Oma. Oblik Großeltern u jednini ne postoji.",
         "U dativu množine oblik se ne mijenja (riječ već završava na -n): bei den Großeltern, mit den Großeltern."
       ],
@@ -10241,7 +10241,7 @@ const A1_WORDS = [
             "Großeltern"
           ],
           "purple": [
-            "djed i baka"
+            "djeda i baku"
           ],
           "green": [
             "der Opa",
@@ -11089,7 +11089,7 @@ const A1_WORDS = [
       "layout": "standardStudy",
       "translation": "ruka • šaka",
       "explanation": [
-        "Glavna ideja: die Hand je imenica ženskog roda koja znači šaka, ruka od zapešća naniže: Ich wasche mir die Hände. Množina glasi die Hände (s preglasom).",
+        "Glavna ideja: die Hand je imenica ženskog roda koja znači šaku, ruku od zapešća naniže: Ich wasche mir die Hände. Množina glasi die Hände (s preglasom).",
         "U hrvatskom „ruka” može značiti i šaku i cijelu ruku, a njemački to razlikuje: Hand je dio od zapešća, a cijela ruka od ramena je der Arm.",
         "Česti izrazi: die Hand geben (pružiti ruku, rukovati se), in der Hand (u ruci), mit der Hand (rukom, ručno)."
       ],
@@ -11152,7 +11152,7 @@ const A1_WORDS = [
             "der Arm"
           ],
           "purple": [
-            "šaka",
+            "šaku",
             "ruka",
             "pružiti ruku"
           ],
@@ -12245,7 +12245,7 @@ const A1_WORDS = [
       "explanation": [
         "Glavna ideja: ihr je kratka, ali višeznačna riječ. 1) Osobna zamjenica u nominativu: ihr = vi (više osoba kojima se obraćaš s „ti”): Ihr seid nett. 2) Dativ od sie (ona): Ich helfe ihr — pomažem joj. 3) Posvojna zamjenica: ihr Bruder — njezin/njihov brat.",
         "Posvojni ihr sklanja se kao ein: ihr Buch, ihre Mutter, ihren Vater, ihrem Kind. Može značiti „njezin” (jedne žene) ili „njihov” (više osoba).",
-        "Razlika: ihr (vi, više osoba s kojima si na „ti”) ≠ Sie (vi iz poštovanja, uvijek velikim slovom) ≠ Ihr/Ihnen (iz poštovanja: vaš/vama)."
+        "Razlika: ihr (vi, više osoba s kojima si na „ti”) ≠ Sie (Vi iz poštovanja, uvijek velikim slovom) ≠ Ihr/Ihnen (iz poštovanja: Vaš/Vama)."
       ],
       "examples": [
         {
@@ -12277,13 +12277,13 @@ const A1_WORDS = [
         },
         {
           "word": "Sie",
-          "meaning": "vi (iz poštovanja)",
+          "meaning": "Vi (iz poštovanja)",
           "example": "Wie heißen Sie? – Kako se zovete?"
         },
         {
           "word": "Ihnen",
-          "meaning": "vama (iz poštovanja)",
-          "example": "Ich helfe Ihnen gern. – Rado ću vam pomoći."
+          "meaning": "Vama (iz poštovanja)",
+          "example": "Ich helfe Ihnen gern. – Rado ću Vam pomoći."
         }
       ],
       "tip": [
@@ -12393,7 +12393,7 @@ const A1_WORDS = [
             },
             "meaning": {
               "purple": [
-                "vi"
+                "Vi"
               ]
             }
           },
@@ -12405,7 +12405,7 @@ const A1_WORDS = [
             },
             "meaning": {
               "purple": [
-                "vama"
+                "Vama"
               ]
             }
           }
@@ -17535,7 +17535,7 @@ const A1_WORDS = [
         }
       ],
       "tip": [
-        "Mein Mann, dein Mann — uz posvojnu zamjenicu der Mann znači muž.",
+        "Mein Mann, dein Mann — uz posvojnu zamjenicu der Mann znači muža.",
         "Množina s preglasom: der Mann → die Männer."
       ],
       "important": [
@@ -23011,7 +23011,7 @@ const A1_WORDS = [
       "examples": [
         {
           "de": "Bitte öffnen Sie das Buch auf Seite 20.",
-          "lv": "Molim vas, otvorite knjigu na 20. stranici."
+          "lv": "Molim Vas, otvorite knjigu na 20. stranici."
         },
         {
           "de": "Die Bank ist auf der anderen Seite der Straße.",
@@ -28490,7 +28490,7 @@ const A1_WORDS = [
       ],
       "important": [
         "Ne može se reći „Ich fernsehe”: ispravan oblik je Ich sehe fern.",
-        "Kao imenica (das Fernsehen) Fernsehen znači televizija; kao glagol — gledati televiziju."
+        "Kao imenica (das Fernsehen) Fernsehen znači televiziju; kao glagol — gledati televiziju."
       ],
       "sectionAccents": {
         "explanation": {
@@ -30878,7 +30878,7 @@ const A1_WORDS = [
         {
           "word": "noch einmal",
           "meaning": "još jednom (formalnije)",
-          "example": "Bitte sagen Sie es noch einmal. – Molim vas, recite to još jednom."
+          "example": "Bitte sagen Sie es noch einmal. – Molim Vas, recite to još jednom."
         },
         {
           "word": "wieder",

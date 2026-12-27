@@ -91,7 +91,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Darf ich Sie bitten?",
-    "lv": "Smijem li vas zamoliti?",
+    "lv": "Smijem li Vas zamoliti?",
     "level": "Sätze"
   },
   {
@@ -111,7 +111,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Was wollen Sie eigentlich?",
-    "lv": "Što vi zapravo želite?",
+    "lv": "Što Vi zapravo želite?",
     "level": "Sätze"
   },
   {
@@ -146,7 +146,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Steigen Sie bitte ein!",
-    "lv": "Uđite, molim vas!",
+    "lv": "Uđite, molim Vas!",
     "level": "Sätze"
   },
   {
@@ -171,7 +171,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Entschuldigen Sie bitte!",
-    "lv": "Oprostite, molim vas!",
+    "lv": "Oprostite, molim Vas!",
     "level": "Sätze"
   },
   {
@@ -206,7 +206,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Bitte treten Sie näher heran!",
-    "lv": "Molim vas, priđite bliže!",
+    "lv": "Molim Vas, priđite bliže!",
     "level": "Sätze"
   },
   {
@@ -316,7 +316,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Bitte stellen Sie das Radio ab.",
-    "lv": "Molim vas, isključite radio.",
+    "lv": "Molim Vas, isključite radio.",
     "level": "Sätze"
   },
   {
@@ -921,7 +921,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Nach Ihrem Belieben.",
-    "lv": "Po vašoj želji.",
+    "lv": "Po Vašoj želji.",
     "level": "Sätze"
   },
   {
@@ -1081,7 +1081,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Ich habe eine Bitte an Sie.",
-    "lv": "Imam jednu molbu za vas.",
+    "lv": "Imam jednu molbu za Vas.",
     "level": "Sätze"
   },
   {
@@ -1236,7 +1236,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Gestatten Sie bitte!",
-    "lv": "Dopustite, molim vas!",
+    "lv": "Dopustite, molim Vas!",
     "level": "Sätze"
   },
   {
@@ -1396,7 +1396,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Lassen Sie mich Ihnen helfen!",
-    "lv": "Dopustite da vam pomognem!",
+    "lv": "Dopustite da Vam pomognem!",
     "level": "Sätze"
   },
   {
@@ -1501,7 +1501,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Wir gehen mit Ihnen.",
-    "lv": "Idemo s vama.",
+    "lv": "Idemo s Vama.",
     "level": "Sätze"
   },
   {
@@ -2326,7 +2326,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Machen Sie bitte die Tür zu!",
-    "lv": "Zatvorite, molim vas, vrata!",
+    "lv": "Zatvorite, molim Vas, vrata!",
     "level": "Sätze"
   },
   {
@@ -2411,17 +2411,17 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Es freut mich, Sie kennenzulernen.",
-    "lv": "Drago mi je što sam vas upoznao.",
+    "lv": "Drago mi je što sam Vas upoznao.",
     "level": "Sätze"
   },
   {
     "de": "Wären Sie bitte so nett?",
-    "lv": "Biste li, molim vas, bili tako ljubazni?",
+    "lv": "Biste li, molim Vas, bili tako ljubazni?",
     "level": "Sätze"
   },
   {
     "de": "Ich bin Ihnen sehr dankbar.",
-    "lv": "Vrlo sam vam zahvalan.",
+    "lv": "Vrlo sam Vam zahvalan.",
     "level": "Sätze"
   },
   {
@@ -3261,7 +3261,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Werfen Sie bitte diesen Brief in den Briefkasten.",
-    "lv": "Molim vas, ubacite ovo pismo u poštanski sandučić.",
+    "lv": "Molim Vas, ubacite ovo pismo u poštanski sandučić.",
     "level": "Sätze"
   },
   {
@@ -3281,7 +3281,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Bitte schneiden Sie mir die Haare.",
-    "lv": "Molim vas, ošišajte me.",
+    "lv": "Molim Vas, ošišajte me.",
     "level": "Sätze"
   },
   {
@@ -3581,7 +3581,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Womit kann ich Ihnen helfen?",
-    "lv": "U čemu vam mogu pomoći?",
+    "lv": "U čemu Vam mogu pomoći?",
     "level": "Sätze"
   },
   {
@@ -3616,7 +3616,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Wiegen Sie mir bitte zwei Kilo ab.",
-    "lv": "Izvažite mi, molim vas, dva kilograma.",
+    "lv": "Izvažite mi, molim Vas, dva kilograma.",
     "level": "Sätze"
   },
   {
@@ -3676,7 +3676,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Geben Sie mir bitte ein Kilo Reis.",
-    "lv": "Dajte mi, molim vas, kilogram riže.",
+    "lv": "Dajte mi, molim Vas, kilogram riže.",
     "level": "Sätze"
   },
   {
@@ -3701,7 +3701,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Bitte, machen Sie die Rechnung.",
-    "lv": "Molim vas, napišite mi račun.",
+    "lv": "Molim Vas, napišite mi račun.",
     "level": "Sätze"
   },
   {
@@ -3716,7 +3716,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Schneiden Sie mir bitte drei Meter ab.",
-    "lv": "Odrežite mi, molim vas, tri metra.",
+    "lv": "Odrežite mi, molim Vas, tri metra.",
     "level": "Sätze"
   },
   {
@@ -3781,7 +3781,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Bitte reinigen und bügeln Sie ihn!",
-    "lv": "Molim vas, očistite ga i izglačajte!",
+    "lv": "Molim Vas, očistite ga i izglačajte!",
     "level": "Sätze"
   },
   {
@@ -3846,7 +3846,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Bitte packen Sie es ein und schicken Sie es mir nach Hause.",
-    "lv": "Molim vas, zapakirajte to i pošaljite mi kući.",
+    "lv": "Molim Vas, zapakirajte to i pošaljite mi kući.",
     "level": "Sätze"
   },
   {
@@ -3856,7 +3856,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Bitte, fotografieren Sie mich.",
-    "lv": "Molim vas, fotografirajte me.",
+    "lv": "Molim Vas, fotografirajte me.",
     "level": "Sätze"
   },
   {
@@ -3901,7 +3901,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Zeigen Sie mir bitte Trauringe.",
-    "lv": "Pokažite mi, molim vas, vjenčano prstenje.",
+    "lv": "Pokažite mi, molim Vas, vjenčano prstenje.",
     "level": "Sätze"
   },
   {
@@ -3946,7 +3946,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Dieses Armband kann ich Ihnen besonders empfehlen.",
-    "lv": "Ovu vam narukvicu mogu posebno preporučiti.",
+    "lv": "Ovu Vam narukvicu mogu posebno preporučiti.",
     "level": "Sätze"
   },
   {
