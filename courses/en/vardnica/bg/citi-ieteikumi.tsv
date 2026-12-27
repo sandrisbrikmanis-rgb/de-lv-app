@@ -1,0 +1,29 @@
+data/bg/b1.js	14957	Апартаментът се намира на третия етаж, под него има магазин.	Апартаментът се намира на втория етаж, под него има магазин.	Die Wohnung liegt im zweiten Stock, darunter befindet sich ein Laden. | Dzīvoklis atrodas trešajā stāvā, zem tā ir veikals.	A: Stāvi: Bulgārijā партер + първи етаж = vācu Erdgeschoss + erster Stock; tulkojums pārņēma latviešu skaitli (+1). EN/HR/SR vācu kursā ir pareizi (second floor / drugi kat).
+data/bg/b1.js	78986	Тоалетните се намират на втория етаж.	Тоалетните се намират на първия етаж.	Die Toiletten befinden sich im ersten Stock. | Tualetes atrodas otrajā stāvā.	A: Stāvi: Bulgārijā партер + първи етаж = vācu Erdgeschoss + erster Stock; tulkojums pārņēma latviešu skaitli (+1). EN/HR/SR vācu kursā ir pareizi (second floor / drugi kat).
+data/bg/a1.js	23657	предмет със член от женски род	предмет с член от женски род	die Tasche – sie | Ja runā par lietu ar sieviešu dzimtes artikulu…	A: „със” raksta tikai pirms с/з; „член” sākas ar ч.
+data/bg/b2.js	16151	Със aus + дателен	С aus + дателен	aus + Dativ (skaidrojums)	A: „със” raksta tikai pirms с/з; „aus” ar s nesākas.
+data/bg/b2.js	15106	Със vor + дателен	С vor + дателен	vor + Dativ (skaidrojums)	A: „със” raksta tikai pirms с/з; „vor” ar s nesākas.
+data/bg/b2.js	20141	Със mit + дателен	С mit + дателен	mit + Dativ (skaidrojums)	A: „със” raksta tikai pirms с/з; „mit” ar s nesākas.
+data/bg/b2.js	24368	Със mit + дателен	С mit + дателен	mit + Dativ (skaidrojums)	A: „със” raksta tikai pirms с/з; „mit” ar s nesākas.
+data/bg/b1.js	60765	sowie (както и, щом) с so wie	sowie (както и, щом) със so wie	sowie / so wie (skaidrojums)	A: pirms s [z] skaņas vajag „със”.
+courses/es/cards/bg/k-02.json	516	се обръщаш с señora	се обръщаш със señora	señora (skaidrojums)	A: pirms s skaņas vajag „със”, kā kursā citur („със ser”, „със se”).
+courses/es/cards/nozimes/tulk/bg/k-01.txt	101	С *ser* и члена *un*	Със *ser* и члена *un*	ser (skaidrojums)	A: pirms s skaņas vajag „със”, kā kursā citur („със ser”, „със se”).
+courses/es/cards/nozimes/tulk/bg/k-03.txt	241	или с *ser* често е	или със *ser* често е	ser (skaidrojums)	A: pirms s skaņas vajag „със”, kā kursā citur („със ser”, „със se”).
+courses/es/cards/nozimes/tulk/bg/k-20.txt	489	а с *sentir*, *con*	а със *sentir*, *con*	sentir (skaidrojums)	A: pirms s skaņas vajag „със”, kā kursā citur („със ser”, „със se”).
+courses/es/cards/nozimes/tulk/bg/k-25.txt	576	човек се казва с *ser* и *un*	човек се казва със *ser* и *un*	ser (skaidrojums)	A: pirms s skaņas vajag „със”, kā kursā citur („със ser”, „със se”).
+courses/es/cards/nozimes/bg/k-01.json	1218	С ser и члена un	Със ser и члена un	ser (skaidrojums)	A: pirms s skaņas vajag „със”, kā kursā citur („със ser”, „със se”). Lietotnes fails, būvēts no tulk/bg.
+courses/es/variants/mx/nozimes/bg.json	823	С ser и члена un	Със ser и члена un	ser (skaidrojums)	A: pirms s skaņas vajag „със”, kā kursā citur („със ser”, „със se”).
+courses/es/cards/nozimes/bg/k-03.json	3249	или с ser често е	или със ser често е	ser (skaidrojums)	A: pirms s skaņas vajag „със”, kā kursā citur („със ser”, „със se”). Lietotnes fails, būvēts no tulk/bg.
+courses/es/cards/nozimes/bg/k-20.json	6515	а с sentir, con	а със sentir, con	sentir (skaidrojums)	A: pirms s skaņas vajag „със”, kā kursā citur („със ser”, „със se”). Lietotnes fails, būvēts no tulk/bg.
+courses/es/variants/mx/nozimes/bg.json	129677	а с sentir, con	а със sentir, con	sentir (skaidrojums)	A: pirms s skaņas vajag „със”, kā kursā citur („със ser”, „със se”).
+courses/es/cards/nozimes/bg/k-25.json	7520	човек се казва с ser и un	човек се казва със ser и un	ser (skaidrojums)	A: pirms s skaņas vajag „със”, kā kursā citur („със ser”, „със se”). Lietotnes fails, būvēts no tulk/bg.
+courses/es/variants/mx/nozimes/bg.json	158800	човек се казва с ser и un	човек се казва със ser и un	ser (skaidrojums)	A: pirms s skaņas vajag „със”, kā kursā citur („със ser”, „със se”).
+courses/es/variants/mx/teksti/bg.json	2474	С „se me…“	Със „se me…“	se me… (skaidrojums)	A: pirms s skaņas vajag „със”, kā kursā citur („със ser”, „със se”).
+courses/es/variants/mx/nozimes-darbs/tulk/bg/2.txt	431	С _самобръсначката_ се бръснеш	Със _самобръсначката_ се бръснеш	rasurarse con un rastrillo | Ar skuvekli skujas	A: pirms с vajag „със”.
+courses/es/variants/mx/nozimes/bg.json	50162	С самобръсначката се бръснеш	Със самобръсначката се бръснеш	rasurarse con un rastrillo | Ar skuvekli skujas	A: pirms с vajag „със”.
+courses/es/cards/nozimes/tulk/bg/k-13.txt	492	Не бъркай със *el zurdo*	Не бъркай с *el zurdo*	el zurdo (skaidrojums)	A: „със” raksta tikai pirms с/з; „el” sākas ar e.
+courses/es/cards/nozimes/bg/k-13.json	6367	Не бъркай със el zurdo	Не бъркай с el zurdo	el zurdo (skaidrojums)	A: „със” raksta tikai pirms с/з; „el” sākas ar e.
+courses/es/variants/mx/nozimes/bg.json	84261	Не бъркай със el zurdo	Не бъркай с el zurdo	el zurdo (skaidrojums)	A: „със” raksta tikai pirms с/з; „el” sākas ar e.
+courses/es/cards/nozimes/tulk/bg/k-01.txt	19	означава _всичко_ или _целият_	означава _всичко_ или _целия_	todo | *todo* nozīmē _viss_	A: Aiz „означава” vārds ir papildinātājs, tāpēc īsais artikuls „целия” (tāpat kā labots angļu following / but).
+courses/es/cards/nozimes/bg/k-01.json	236	означава всичко или целият	означава всичко или целия	todo | todo nozīmē viss	A: Aiz „означава” vārds ir papildinātājs, tāpēc īsais artikuls „целия” (tāpat kā labots angļu following / but).
+courses/es/variants/mx/nozimes/bg.json	77	означава всичко или целият	означава всичко или целия	todo | todo nozīmē viss	A: Aiz „означава” vārds ir papildinātājs, tāpēc īsais artikuls „целия” (tāpat kā labots angļu following / but).
