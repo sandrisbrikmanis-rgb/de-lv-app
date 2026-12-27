@@ -58,7 +58,7 @@
       {
        "id": "d.10",
        "es": "El conserje tiene una escoba.",
-       "lv": "Az iskolai takarítónak van egy seprűje."
+       "lv": "Az iskolai gondnoknak van egy seprűje."
       },
       {
        "id": "d.11",
@@ -73,7 +73,7 @@
       {
        "id": "d.13",
        "es": "La conserje tiene un trapo.",
-       "lv": "Az iskolai takarítónőnek van egy törlőrongya."
+       "lv": "Az iskolai gondnoknak (nő) van egy törlőrongya."
       },
       {
        "id": "d.14",
@@ -83,17 +83,17 @@
       {
        "id": "d.15",
        "es": "¿Quién ayuda a la conserje?",
-       "lv": "Ki segít a takarítónőnek?"
+       "lv": "Ki segít a gondnoknak?"
       },
       {
        "id": "d.16",
        "es": "La hermana ayuda a la conserje.",
-       "lv": "A lánytestvér segít a takarítónőnek."
+       "lv": "A lánytestvér segít a gondnoknak."
       },
       {
        "id": "d.17",
        "es": "La conserje le da las gracias a la hermana.",
-       "lv": "A takarítónő köszönetet mond a lánytestvérnek."
+       "lv": "A gondnok köszönetet mond a lánytestvérnek."
       },
       {
        "id": "d.18",
@@ -177,13 +177,13 @@
       {
        "id": "v.10",
        "es": "el conserje",
-       "lv": "az iskolai takarító",
+       "lv": "az iskolai gondnok",
        "ipa": "el konSZERhe"
       },
       {
        "id": "v.11",
        "es": "la conserje",
-       "lv": "az iskolai takarítónő",
+       "lv": "az iskolai gondnok (nő)",
        "ipa": "lá konSZERhe"
       },
       {
@@ -568,7 +568,7 @@
      "items": [
       {
        "id": "g8.1",
-       "lv": "Az *ayudar* és a *dar las gracias* után a személyt az *a* szóval nevezzük meg: *ayudar a la conserje* — segíteni a takarítónőnek, *dar las gracias a la hermana* — köszönetet mondani a lánytestvérnek."
+       "lv": "Az *ayudar* és a *dar las gracias* után a személyt az *a* szóval nevezzük meg: *ayudar a la conserje* — segíteni a gondnoknak, *dar las gracias a la hermana* — köszönetet mondani a lánytestvérnek."
       }
      ],
      "id": "g-ayudar"
