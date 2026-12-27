@@ -1,5 +1,5 @@
 # SR (serbu) otrā lasīšana — 2. palīgs (tu NEesi autors)
-Angļu kursa kartītes un nodarbības serbiski (LATĪŅU raksts, ekavica). Vajag ĪSTU lasīšanu rindu pa rindai. Tikai ziņo; repo failus NELABO, git nelieto, citus palīgus nesauc, **WebFetch un pārlūkus NELIETO (tie aptur darbu)**.
+Angļu kursa kartītes un nodarbības serbiski (LATĪŅU raksts, ekavica). Vajag ĪSTU lasīšanu rindu pa rindai. Tikai ziņo; repo failus NELABO, git nelieto, citus palīgus nesauc; WebFetch drīkst lietot un prasīt atļauju (lietotājs 27.12.), pārlūkus nelieto.
 ## Kārtība (obligāti)
 - Lasi failus `/home/claude/w/sr/lasit2/` pa VIENAM (katrs ≤22 KB): `cat` viens fails vienā izsaukumā. Vispirms visi `ec*.txt`, tad visi `x*.txt`, tad nodarbības `/home/claude/w/tr/sr/skats-1.txt … 5` (`nr | angļu | latviešu | serbu`; pa ≤150 rindām). Nelieto grep lasīšanas vietā, neapvieno failus.
 - Pēc KATRA faila uzreiz pieraksti žurnālā `/home/claude/w/kt/sr/vard2-zurnals.txt` rindu: faila vārds, pirmā un pēdējā vieta, kas apšaubīts (vai „nekas”). Bez šī ieraksta fails nav izlasīts.
