@@ -14954,7 +14954,7 @@ const B1_WORDS = [
         },
         {
           "de": "Die Wohnung liegt im zweiten Stock, darunter befindet sich ein Laden.",
-          "lv": "Апартаментът се намира на третия етаж, под него има магазин."
+          "lv": "Апартаментът се намира на втория етаж, под него има магазин."
         },
         {
           "de": "Was verstehst du darunter?",
@@ -60762,7 +60762,7 @@ const B1_WORDS = [
         "В писмени текстове sowie по-често се среща като официалното „както и“."
       ],
       "important": [
-        "Не бъркай sowie (както и, щом) с so wie (също както).",
+        "Не бъркай sowie (както и, щом) със so wie (също както).",
         "Във времевото значение в ежедневието по-често се използва sobald; sowie е малко по-официално."
       ],
       "sectionAccents": {
@@ -78983,7 +78983,7 @@ const B1_WORDS = [
         },
         {
           "de": "Die Toiletten befinden sich im ersten Stock.",
-          "lv": "Тоалетните се намират на втория етаж."
+          "lv": "Тоалетните се намират на първия етаж."
         },
         {
           "de": "Das Dokument befand sich in einer Mappe.",
