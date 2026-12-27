@@ -45,5 +45,6 @@ H+=f'<h1>Tās pašas kļūdas spāņu un Meksikas kursā: {len(R)} vietas</h1><p
 for t,p in(('Spāņu kurss: kartītes','cards'),('Spāņu kurss: nodarbības','lessons'),('Meksikas kurss','variants')):
     q=[r for r in R if r[0].startswith(p)];H+=f'<h2>{t} ({len(q)})</h2>'
     for f,n,a,b,y in q:
-        c+=1;l=lv(f,int(n),a);nl+=not l;u,v=cl(a),cl(b);H+=f'<div><p><strong>{c}.</strong> Latviski: {html.escape(re.sub("[*_]","",l) or "—")}</p><p>Bija: {mk(u,v,"v")}</p><p>Ir: {mk(v,u,"j")}</p><p><small>Iemesls: {html.escape(y)}</small></p></div>'
+        a0=b if IELIKTS and f.startswith("variants") else a
+        c+=1;l=lv(f,int(n),a0);nl+=not l;u,v=cl(a),cl(b);H+=f'<div><p><strong>{c}.</strong> Latviski: {html.escape(re.sub("[*_]","",l) or "—")}</p><p>Bija: {mk(u,v,"v")}</p><p>Ir: {mk(v,u,"j")}</p><p><small>Iemesls: {html.escape(y)}</small></p></div>'
 open('bib/HU/Ungāru citi kursi - priekšlikumi.html','w').write(H);print(c,'bez LV',nl)
