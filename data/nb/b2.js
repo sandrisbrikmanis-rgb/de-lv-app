@@ -116,7 +116,7 @@ const B2_WORDS = [
       "translation": "passende • på sin plass",
       "explanation": [
         "Hovedtanke: angebracht er et adjektiv (av anbringen) som betyr passende, på sin plass i den konkrete situasjonen. Det brukes vanligvis som predikativ med sein: Vorsicht ist angebracht.",
-        "Med det vurderer man en atferd, en bemerkning eller en handling: den er passende eller upassende (nicht angebracht, unangebracht). Forbindelser: ein angebrachter Ton, eine angebrachte Bemerkung.",
+        "Med det vurderer man en atferd, en bemerkning eller en handling: Den er passende eller upassende (nicht angebracht, unangebracht). Forbindelser: ein angebrachter Ton, eine angebrachte Bemerkung.",
         "I bokstavelig betydning betyr angebracht også festet, montert: Das Schild ist an der Tür angebracht (skiltet er festet på døra). Dette er den samme partisippformen av anbringen (bringt an, brachte an, hat angebracht)."
       ],
       "examples": [
@@ -492,7 +492,7 @@ const B2_WORDS = [
         "Vil du si at du ikke gir deg, sier du Ich finde mich nicht damit ab."
       ],
       "important": [
-        "Ikke forveksle med abfinden uten sich: det betyr å kompensere eller holde noen skadesløs med penger.",
+        "Ikke forveksle med abfinden uten sich: Det betyr å kompensere eller holde noen skadesløs med penger.",
         "Perfektumsformen er hat sich abgefunden (-ge- mellom ab- og stammen), ikke geabfunden."
       ],
       "sectionAccents": {
@@ -1008,7 +1008,7 @@ const B2_WORDS = [
         }
       ],
       "tip": [
-        "Sammenhengen avgjør betydningen: med klær er abtragen å slite ut, med en mur å rive, med mat å bære bort.",
+        "Sammenhengen avgjør betydningen: Med klær er abtragen å slite ut, med en mur å rive, med mat å bære bort.",
         "På restaurant hører man ofte abtragen når bordet ryddes."
       ],
       "important": [
@@ -1235,7 +1235,7 @@ const B2_WORDS = [
         "Husk motsetningen: sich abwenden (vende seg bort) og sich zuwenden (vende seg mot)."
       ],
       "important": [
-        "Sich abwenden og abwenden har ulike betydninger: det refleksive verbet uttrykker å vende seg bort, mens abwenden + akkusativ betyr å avverge en fare.",
+        "Sich abwenden og abwenden har ulike betydninger: Det refleksive verbet uttrykker å vende seg bort, mens abwenden + akkusativ betyr å avverge en fare.",
         "I perfektum av sich abwenden brukes abgewandt oftere enn abgewendet."
       ],
       "sectionAccents": {
@@ -1582,11 +1582,11 @@ const B2_WORDS = [
       ],
       "tip": [
         "Brukes vanligvis med auf (auf Äußerlichkeiten achten) eller med nur: nur eine Äußerlichkeit.",
-        "Ordet låter ofte kritisk: det antyder at noe bare er overfladisk."
+        "Ordet låter ofte kritisk: Det antyder at noe bare er overfladisk."
       ],
       "important": [
         "Flertallsformen Äußerlichkeiten er mye vanligere enn entall.",
-        "Äußerlichkeit betyr ikke nøytralt utseende: utseendet kalles das Äußere."
+        "Äußerlichkeit betyr ikke nøytralt utseende: Utseendet kalles das Äußere."
       ],
       "sectionAccents": {
         "explanation": {
@@ -2002,7 +2002,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Hjelpeverbet i perfektum er sein når noe strømmer ut (ist ausgeströmt), og haben når det er et objekt (hat Ruhe ausgeströmt).",
-        "Ausströmen er ikke det samme som ausschütten (helle ut): det er noe et menneske gjør."
+        "Ausströmen er ikke det samme som ausschütten (helle ut): Det er noe et menneske gjør."
       ],
       "sectionAccents": {
         "explanation": {
@@ -3001,7 +3001,7 @@ const B2_WORDS = [
         "Vanlig motsetning: sich nicht begnügen, når noen vil ha mer."
       ],
       "important": [
-        "Sich begnügen er ikke det samme som zufrieden sein: det sier at man senker kravene sine.",
+        "Sich begnügen er ikke det samme som zufrieden sein: Det sier at man senker kravene sine.",
         "Perfektum er hat sich begnügt (uten ge-)."
       ],
       "sectionAccents": {
@@ -3335,7 +3335,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Sich bemächtigen krever genitiv, ikke akkusativ.",
-        "Ikke forveksle med ermächtigen (gi fullmakt): det er et annet ord."
+        "Ikke forveksle med ermächtigen (gi fullmakt): Det er et annet ord."
       ],
       "sectionAccents": {
         "explanation": {
@@ -3583,7 +3583,7 @@ const B2_WORDS = [
         "I juridisk språk er sich berufen auf en fast grunnformel."
       ],
       "important": [
-        "Sich berufen auf er ikke det samme som berufen: uten sich betyr det å utnevne (til en stilling).",
+        "Sich berufen auf er ikke det samme som berufen: Uten sich betyr det å utnevne (til en stilling).",
         "Perfektum er hat sich berufen (uten ge-)."
       ],
       "sectionAccents": {
@@ -3993,7 +3993,7 @@ const B2_WORDS = [
       ],
       "important": [
         "På norsk begrenser man seg til noe, på tysk brukes auf – ikke mit.",
-        "Sich beschränken er ikke det samme som sich begnügen: det første uttrykker at man begrenser seg selv, det andre at man nøyer seg."
+        "Sich beschränken er ikke det samme som sich begnügen: Det første uttrykker at man begrenser seg selv, det andre at man nøyer seg."
       ],
       "sectionAccents": {
         "explanation": {
@@ -4433,8 +4433,8 @@ const B2_WORDS = [
         "I betydningen være aktiv som noe brukes als: sich als Künstler betätigen."
       ],
       "important": [
-        "Ikke glem sich: uten det betyr betätigen å betjene (en bryter, en brems), ikke å være aktiv.",
-        "Sich betätigen er ikke det samme som arbeiten: det uttrykker aktivt engasjement, ikke bare lønnet arbeid."
+        "Ikke glem sich: Uten det betyr betätigen å betjene (en bryter, en brems), ikke å være aktiv.",
+        "Sich betätigen er ikke det samme som arbeiten: Det uttrykker aktivt engasjement, ikke bare lønnet arbeid."
       ],
       "sectionAccents": {
         "explanation": {
@@ -6381,7 +6381,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Torden: es donnert med hat gedonnert, ikke ist.",
-        "Donnern handler ikke bare om torden: det kan også gjelde tunge kjøretøy eller en rasende stemme."
+        "Donnern handler ikke bare om torden: Det kan også gjelde tunge kjøretøy eller en rasende stemme."
       ],
       "sectionAccents": {
         "explanation": {
@@ -7846,7 +7846,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Sich einlassen mit jemandem høres ofte kritisk ut, som om forholdet er uønsket.",
-        "Ikke forveksle med einlassen uten sich: det betyr å slippe inn."
+        "Ikke forveksle med einlassen uten sich: Det betyr å slippe inn."
       ],
       "sectionAccents": {
         "explanation": {
@@ -9004,7 +9004,7 @@ const B2_WORDS = [
       ],
       "tip": [
         "Lær forbindelsen sich über etwas empören (+ akkusativ).",
-        "sich empören er sterkere enn sich ärgern: det uttrykker moralsk harme."
+        "sich empören er sterkere enn sich ärgern: Det uttrykker moralsk harme."
       ],
       "important": [
         "Etter über følger akkusativ: über die Lüge, ikke über der Lüge.",
@@ -10427,11 +10427,11 @@ const B2_WORDS = [
         }
       ],
       "tip": [
-        "For betydningen følge av: lær Daraus ergibt sich, dass … – av dette følger at …",
+        "For betydningen følge av: Lær Daraus ergibt sich, dass … – av dette følger at …",
         "Når det er snakk om underkastelse, følger ofte dativ: sich dem Willen ergeben."
       ],
       "important": [
-        "Ikke forveksle med ergeben uten sich: det betyr å gi som resultat (Das ergibt Sinn).",
+        "Ikke forveksle med ergeben uten sich: Det betyr å gi som resultat (Das ergibt Sinn).",
         "Betydningen avgjøres som regel av subjektet: en ting – følger av, et menneske – overgir seg."
       ],
       "sectionAccents": {
@@ -12673,7 +12673,7 @@ const B2_WORDS = [
       "explanation": [
         "Hovedidé: sich fügen betyr å føye seg etter en regel, en beslutning eller omstendighetene (sich dem Beschluss fügen), eller å passe inn i en helhet, tilpasse seg (sich in die Gruppe fügen).",
         "Former: fügt sich, fügte sich, hat sich gefügt. I betydningen underkastelse følger ofte dativ (sich dem Willen fügen), i betydningen tilpasning eller forsoning in + akkusativ (sich in sein Schicksal fügen).",
-        "Uttrykket Alles fügt sich betyr: alt faller etter hvert på plass, alt ordner seg. Uten sich er fügen transitivt: Teile zusammenfügen – sette sammen deler."
+        "Uttrykket Alles fügt sich betyr: Alt faller etter hvert på plass, alt ordner seg. Uten sich er fügen transitivt: Teile zusammenfügen – sette sammen deler."
       ],
       "examples": [
         {
@@ -15991,7 +15991,7 @@ const B2_WORDS = [
       ],
       "important": [
         "sich herausbilden uttrykker en gradvis prosess, ikke en enkelthendelse.",
-        "Ikke forveksle med bilden (danne, lage): det er et transitivt verb."
+        "Ikke forveksle med bilden (danne, lage): Det er et transitivt verb."
       ],
       "sectionAccents": {
         "explanation": {
@@ -16582,7 +16582,7 @@ const B2_WORDS = [
       ],
       "important": [
         "sich hervortun er delbart: Er tut sich hervor, men Er hat sich hervorgetan.",
-        "Ikke forveksle med hervorheben (framheve noe): det er transitivt og ikke refleksivt."
+        "Ikke forveksle med hervorheben (framheve noe): Det er transitivt og ikke refleksivt."
       ],
       "sectionAccents": {
         "explanation": {
@@ -17035,7 +17035,7 @@ const B2_WORDS = [
       ],
       "important": [
         "sich hingeben uttrykker ofte at man går helt opp i noe, og lyder høytidelig.",
-        "Ikke forveksle med sich ergeben (overgi seg; følge av): det er et annet verb."
+        "Ikke forveksle med sich ergeben (overgi seg; følge av): Det er et annet verb."
       ],
       "sectionAccents": {
         "explanation": {
@@ -19379,7 +19379,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Nachdruck står i denne betydningen i entall; flertall die Nachdrucke gjelder utgivelser.",
-        "Ikke forveksle med Druck (trykk, press; trykking): det har en annen betydning."
+        "Ikke forveksle med Druck (trykk, press; trykking): Det har en annen betydning."
       ],
       "sectionAccents": {
         "explanation": {
@@ -20980,7 +20980,7 @@ const B2_WORDS = [
       ],
       "tip": [
         "Etter en hyggelig invitasjon kan du si: Beim nächsten Mal revanchiere ich mich!",
-        "Sammenhengen avgjør: når man takker, er ordet positivt; i sport og konflikter handler det om revansj."
+        "Sammenhengen avgjør: Når man takker, er ordet positivt; i sport og konflikter handler det om revansj."
       ],
       "important": [
         "revanchieren betyr ikke alltid ond hevn; i hverdagen gjengjelder man ofte noe godt. Norsk «ta revansj» dekker bare den sportslige eller negative siden.",
@@ -24002,7 +24002,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Unterlagen er ikke ett dokument, men en samling dokumenter; ett enkelt dokument heter das Dokument.",
-        "Ikke forveksle med Grundlage (grunnlag, basis): det er et videre og mer abstrakt ord."
+        "Ikke forveksle med Grundlage (grunnlag, basis): Det er et videre og mer abstrakt ord."
       ],
       "sectionAccents": {
         "explanation": {
@@ -24631,7 +24631,7 @@ const B2_WORDS = [
         "Uttrykket Er verfügt über … betyr «han har …», og det brukes oftere enn den første betydningen."
       ],
       "important": [
-        "Ikke forveksle verfügen (bestemme) med verfügen über (disponere over, ha): preposisjonen endrer betydningen.",
+        "Ikke forveksle verfügen (bestemme) med verfügen über (disponere over, ha): Preposisjonen endrer betydningen.",
         "Når verfügen betyr «bestemme», trengs ikke preposisjonen über."
       ],
       "sectionAccents": {
@@ -25080,7 +25080,7 @@ const B2_WORDS = [
       ],
       "important": [
         "sich versehen betyr ikke norsk «forse seg» (gjøre noe galt mot noen), men å se feil eller ta feil.",
-        "Ikke forveksle sich versehen (se feil) med versehen mit (utstyre med): det har ikke sich."
+        "Ikke forveksle sich versehen (se feil) med versehen mit (utstyre med): Det har ikke sich."
       ],
       "sectionAccents": {
         "explanation": {
