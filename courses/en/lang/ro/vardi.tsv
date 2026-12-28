@@ -37,7 +37,7 @@ a1:34	A1	Antenne	an aerial	antenă	DE
 a1:35	A1	Antwort	an answer	răspuns	DE
 a1:36	A1	antworten	answer	a răspunde	DE
 a1:37	A1	Anzug	a suit	costum	DE
-a1:38	A1	Apfelbaum	an apple tree	pom de măr	DE
+a1:38	A1	Apfelbaum	an apple tree	măr (pom)	LAB
 a1:40	A1	Aprikose	an apricot	caisă	DE
 a1:41	A1	April	April	aprilie	DE
 a1:42	A1	Arbeit	work	muncă • lucru	DE
@@ -724,8 +724,8 @@ a1:750	A1	man	one	se	DE
 a1:751	A1	Mexikaner	a Mexican	mexican	DE
 a1:752	A1	Mexiko	Mexico	Mexic	DE
 a1:753	A1	minus	minus	minus	DE
-a1:754	A1	mitbringen	bring along	a aduce	DE
-a1:755	A1	mitkommen	come along	a veni cu	DE
+a1:754	A1	mitbringen	bring along	a aduce cu sine	LAB
+a1:755	A1	mitkommen	come along	a veni împreună (cu cineva)	LAB
 a1:756	A1	möchten	would like	a dori	DE
 a1:757	A1	Oma	a grandma	bunică	DE
 a1:758	A1	Opa	a grandpa	bunic	DE
@@ -772,7 +772,7 @@ a2:19	A2	abwarten	wait and see	a aștepta • a sta în expectativă	LAB
 a2:20	A2	abwesend	absent	absent	DE
 a2:21	A2	Achse	an axle • an axis	axă • osie	DE
 a2:22	A2	Achtung	respect • attention	respect • atenție	DE
-a2:24	A2	Adler	an eagle	vultur	DE
+a2:24	A2	Adler	an eagle	acvilă • vultur	LAB
 a2:25	A2	Adventszeit	Advent	advent	DE
 a2:26	A2	Aerobic	aerobics	aerobic	DE
 a2:27	A2	ähnlich	similar	asemănător	DE
@@ -903,7 +903,7 @@ a2:159	A2	aussteigen	get off • drop out	a coborî • a se retrage	DE
 a2:160	A2	ausstrahlen	radiate	a radia • a emana	DE
 a2:161	A2	aussuchen	pick	a alege	DE
 a2:162	A2	austrinken	drink up	a bea tot	DE
-a2:163	A2	Ausverkauf	a clearance sale	lichidare de stoc • soldare	DE
+a2:163	A2	Ausverkauf	a clearance sale	lichidare de stoc	LAB
 a2:164	A2	Auswahl	a selection • a choice	alegere • selecție	DE
 a2:165	A2	auswählen	select	a alege • a selecta	DE
 a2:166	A2	auswärts	away from home	în afara casei • în deplasare	DE
@@ -1349,7 +1349,7 @@ a2:628	A2	Handball	handball	handbal	DE
 a2:629	A2	Handgepäck	hand luggage	bagaj de mână	DE
 a2:630	A2	Händler	a trader • a dealer	comerciant • negustor	DE
 a2:631	A2	hängen	hang	a atârna • a agăța	DE
-a2:632	A2	Hantel	a dumbbell	halteră	DE
+a2:632	A2	Hantel	a dumbbell	ganteră	LAB
 a2:633	A2	hart	hard	tare • greu	DE
 a2:634	A2	Hase	a hare	iepure	DE
 a2:635	A2	hässlich	ugly	urât	DE
@@ -1369,7 +1369,7 @@ a2:650	A2	hell	bright • light	luminos • deschis	DE
 a2:652	A2	heraus	out	afară	DE
 a2:653	A2	Herd	a cooker	aragaz • plită	LAB
 a2:654	A2	herein	in	înăuntru	DE
-a2:655	A2	Hering	a herring	hering • scrumbie	DE
+a2:655	A2	Hering	a herring	hering	LAB
 a2:656	A2	herrlich	marvellous	minunat • splendid	DE
 a2:657	A2	herum	around	împrejur • în jur	DE
 a2:658	A2	herunter	down	jos	DE
@@ -1444,7 +1444,7 @@ a2:737	A2	Johannisbeere	a redcurrant	coacăză roșie	LAB
 a2:738	A2	Jugend	youth	tinerețe • tineret	DE
 a2:739	A2	Junge	a boy	băiat	DE
 a2:740	A2	Kabel	a cable	cablu	DE
-a2:741	A2	Käfer	a beetle	gândac • cărăbuș	DE
+a2:741	A2	Käfer	a beetle	gândac	LAB
 a2:742	A2	Kaffeeautomat	a coffee vending machine	automat de cafea	DE
 a2:743	A2	Kaffeebohne	a coffee bean	boabă de cafea	DE
 a2:744	A2	Kaffeehaus	a coffee house	cafenea	DE
@@ -2152,7 +2152,7 @@ a2:1495	A2	unbekannt	unknown	necunoscut	DE
 a2:1496	A2	Unfall	an accident	accident	DE
 a2:1498	A2	Universität	a university	universitate	DE
 a2:1499	A2	unmöglich	impossible	imposibil	DE
-a2:1500	A2	Unterricht	a lesson	lecție • oră • predare	DE
+a2:1500	A2	Unterricht	a lesson	lecție • oră	LAB
 a2:1502	A2	Unterschied	a difference	diferență	DE
 a2:1503	A2	unterschreiben	sign	a semna	DE
 a2:1504	A2	Unterschrift	a signature	semnătură	DE
@@ -2322,7 +2322,7 @@ a2:1693	A2	montags	on Mondays	lunea	DE
 a2:1694	A2	Motorroller	a motor scooter	scuter	DE
 a2:1695	A2	Name	a name	nume	DE
 a2:1696	A2	nebenan	next door	alături	DE
-a2:1697	A2	Nudel	a noodle	tăiței	DE
+a2:1697	A2	Nudel	a noodle	tăieței	LAB
 a2:1699	A2	online	online	online	DE
 a2:1700	A2	planen	plan	a planifica	DE
 a2:1701	A2	Polizist	a police officer	polițist	DE
@@ -2840,7 +2840,7 @@ b1:527	B1	Bündel	a bundle	mănunchi • legătură	DE
 b1:529	B1	Bürger	a citizen	cetățean	DE
 b1:530	B1	bürsten	brush	a peria	DE
 b1:531	B1	Busch	a bush	tufiș	DE
-b1:532	B1	Busen	breasts	sân • piept	DE
+b1:532	B1	Busen	breasts	sâni • piept	LAB
 b1:533	B1	Cabriolet	a convertible	decapotabilă	DE
 b1:534	B1	Camp	a camp	tabără	DE
 b1:535	B1	Cartoon	a cartoon	caricatură • desen umoristic	DE
@@ -3633,7 +3633,7 @@ b1:1425	B1	jenseits	beyond	dincolo de	DE
 b1:1426	B1	Journalist	a journalist	jurnalist • ziarist	DE
 b1:1427	B1	Jubel	cheering	urale • strigăte de bucurie	LAB
 b1:1428	B1	jubeln	cheer	a ovaționa • a striga de bucurie	LAB
-b1:1430	B1	jucken	itch	a mânca pielea • a avea mâncărimi	DE
+b1:1430	B1	jucken	itch	a avea mâncărimi • a mânca (despre piele)	LAB
 b1:1431	B1	Judo	judo	judo	DE
 b1:1432	B1	jugendlich	youthful	tineresc • juvenil	DE
 b1:1433	B1	Jünger	a disciple • a follower	discipol • ucenic • adept	DE
@@ -4125,7 +4125,7 @@ b1:1969	B1	necken	tease	a tachina • a necăji	DE
 b1:1970	B1	Neid	envy	invidie	DE
 b1:1971	B1	neigen	tend	a tinde • a avea tendința	LAB
 b1:1972	B1	Neigung	an inclination	înclinație • tendință	DE
-b1:1973	B1	Gewürznelke	a clove	cuișoară	LAB
+b1:1973	B1	Gewürznelke	a clove	cuișoare	DE
 b1:1974	B1	Nerv	a nerve	nerv	DE
 b1:1975	B1	nerven	irritate	a enerva • a sâcâi	DE
 b1:1977	B1	Neuheit	a novelty	noutate	DE
@@ -4297,7 +4297,7 @@ b1:2157	B1	Preisliste	a price list	listă de prețuri	DE
 b1:2158	B1	Preissenkung	a price reduction	reducere de preț	DE
 b1:2159	B1	Presse	press	presă	DE
 b1:2160	B1	prima	first-class	excelent • grozav	DE
-b1:2162	B1	Prise	a pinch	vârf de cuțit • praf	DE
+b1:2162	B1	Prise	a pinch	praf • vârf de cuțit	LAB
 b1:2164	B1	Probe	a rehearsal	repetiție	LAB
 b1:2165	B1	Produktion	production	producție	DE
 b1:2166	B1	produzieren	produce	a produce	DE
@@ -4969,7 +4969,7 @@ b1:2894	B1	Tonne	a tonne	tonă	DE
 b1:2895	B1	Töpfer	a potter	olar	DE
 b1:2896	B1	töten	kill	a ucide • a omorî	DE
 b1:2898	B1	Tracht	a national costume	costum popular	DE
-b1:2899	B1	träge	sluggish	leneș • indolent	DE
+b1:2899	B1	träge	sluggish	lent • leneș	LAB
 b1:2900	B1	Träger	a carrier	purtător • transportator	LAB
 b1:2901	B1	trampen	hitchhike	a face autostop	DE
 b1:2902	B1	Tramper	a hitchhiker	autostopist	DE
@@ -5093,7 +5093,7 @@ b1:3037	B1	verändern	alter	a schimba • a modifica	DE
 b1:3041	B1	verärgern	anger	a supăra • a enerva	DE
 b1:3042	B1	Verband	a bandage • an association	pansament • asociație	LAB
 b1:3043	B1	verbergen	conceal	a ascunde	DE
-b1:3045	B1	verblühen	finish flowering	a se ofili • a se trece	DE
+b1:3045	B1	verblühen	finish flowering	a se trece (despre flori)	LAB
 b1:3046	B1	Verbot	a ban	interdicție	DE
 b1:3047	B1	Verbrauch	consumption	consum	DE
 b1:3048	B1	verbrauchen	use up	a consuma	DE
@@ -5227,7 +5227,7 @@ b1:3208	B1	weder	neither	nici	DE
 b1:3209	B1	weglegen	put aside	a pune deoparte • a lăsa jos	DE
 b1:3211	B1	Wegweiser	a signpost	indicator rutier	DE
 b1:3213	B1	weiblich	female	de sex feminin • feminin	LAB
-b1:3214	B1	weichen	retreat	a ceda • a se retrage	DE
+b1:3214	B1	weichen	retreat	a se retrage	LAB
 b1:3215	B1	Weide	a pasture	pășune • izlaz	DE
 b1:3216	B1	weiden	graze	a paște	DE
 b1:3217	B1	sich weigern	refuse	a refuza	DE
@@ -5264,7 +5264,7 @@ b1:3250	B1	Widerstand	resistance	rezistență • împotrivire	DE
 b1:3251	B1	widmen	dedicate	a dedica	DE
 b1:3252	B1	Wiederhören	goodbye	la revedere (la telefon)	LAB
 b1:3253	B1	Wiege	a cradle	leagăn	DE
-b1:3254	B1	wieweit	how far	în ce măsură • cât de departe	DE
+b1:3254	B1	wieweit	how far	cât de departe • în ce măsură	LAB
 b1:3255	B1	wild	wild	sălbatic	DE
 b1:3256	B1	Wimper	an eyelash	geană	DE
 b1:3257	B1	Wimperntusche	mascara	rimel	DE
@@ -5309,7 +5309,7 @@ b1:3301	B1	Zweck	a purpose	scop	DE
 b1:3302	B1	zwecklos	futile	inutil • zadarnic	DE
 b1:3304	B1	Zweifel	a doubt	îndoială	DE
 b1:3305	B1	zweifeln	doubt	a se îndoi	DE
-b1:3306	B1	Zweig	a twig	ramură • creangă	DE
+b1:3306	B1	Zweig	a twig	rămurică • crenguță	LAB
 b1:3307	B1	zwingen	force	a obliga • a constrânge	DE
 b1:3308	B1	Abteilung	a department	secție • departament	DE
 b1:3310	B1	Aufklärung	clarification	lămurire • clarificare	DE
@@ -5566,7 +5566,7 @@ b1:3625	B1	Rückmeldung	feedback	feedback	DE
 b1:3626	B1	salzig	salty	sărat	DE
 b1:3629	B1	schick	smart	elegant	DE
 b1:3630	B1	schminken	put on make-up	a se machia	DE
-b1:3631	B1	Schreck	a scare	spaimă	DE
+b1:3631	B1	Schreck	a scare	sperietură • spaimă	LAB
 b1:3632	B1	Schulden	debts	datorii	DE
 b1:3633	B1	Schweiz	Switzerland	Elveția	DE
 b1:3634	B1	selber	myself • yourself	eu însumi • tu însuți • singur	LAB
@@ -5875,7 +5875,7 @@ b2:193	B2	Bergmann	a miner	miner	DE
 b2:195	B2	bersten	crack • burst	a crăpa • a plesni • a exploda	DE
 b2:196	B2	berufen	appoint	a numi (într-o funcție)	LAB
 b2:197	B2	sich berufen	refer to	a invoca • a se referi la	DE
-b2:198	B2	beruhen	be based on	a se baza • a se întemeia	DE
+b2:198	B2	beruhen	be based on	a se baza pe • a se întemeia pe	LAB
 b2:199	B2	besänftigen	soothe • appease	a liniști • a potoli • a calma	DE
 b2:200	B2	Besatzung	a crew • an occupying army	echipaj • trupe de ocupație	DE
 b2:201	B2	beschämen	shame	a rușina • a face de rușine	DE
@@ -5891,7 +5891,7 @@ b2:214	B2	bestechen	bribe	a mitui • a corupe	DE
 b2:216	B2	bestrahlen	irradiate	a iradia	LAB
 b2:217	B2	bestreiten	dispute	a contesta	LAB
 b2:218	B2	bestürzt	dismayed • bewildered	consternat • dezorientat	LAB
-b2:219	B2	sich betätigen	engage in • participate in	a se ocupa • a participa	DE
+b2:219	B2	sich betätigen	engage in • participate in	a se ocupa de • a participa la	LAB
 b2:221	B2	beteuern	assert	a afirma • a susține	LAB
 b2:224	B2	Betriebsrat	a works council	consiliu al salariaților	DE
 b2:225	B2	Betrug	fraud • deceit	înșelăciune • fraudă • escrocherie	DE
@@ -5953,11 +5953,11 @@ b2:284	B2	Bootssteg	a landing stage	debarcader • ponton	DE
 b2:285	B2	Bord	board	bord	DE
 b2:286	B2	Bordbuch	a logbook	jurnal de bord	DE
 b2:287	B2	Börse	a stock exchange	bursă	DE
-b2:288	B2	Borte	a trim	bordură • tiv	DE
+b2:288	B2	Borte	a trim	bordură • garnitură	LAB
 b2:290	B2	Bote	a messenger	mesager • curier • sol	DE
 b2:291	B2	brach	fallow	necultivat • lăsat în pârloagă	DE
 b2:292	B2	Brandschaden	fire damage	pagubă cauzată de incendiu	DE
-b2:293	B2	Brandstätte	the scene of the fire	loc incendiat • zonă afectată de incendiu	DE
+b2:293	B2	Brandstätte	the scene of the fire	locul incendiului	LAB
 b2:294	B2	Brandanschlag	an arson attack	incendiere premeditată • atac incendiar	DE
 b2:295	B2	Brandmal	a burn mark • a burn scar	arsură • cicatrice de arsură	DE
 b2:296	B2	Brandstifter	an arsonist	incendiator • piroman	DE
@@ -6203,12 +6203,12 @@ b2:575	B2	Einschnitt	an incision	incizie • tăietură	LAB
 b2:576	B2	sich einschränken	cut back	a se limita • a face economii	DE
 b2:577	B2	Einschreiben	registered post	scrisoare recomandată	DE
 b2:578	B2	einschulen	enrol at school	a înscrie la școală	DE
-b2:579	B2	einsichtig	reasonable	înțelegător • rezonabil	DE
+b2:579	B2	einsichtig	reasonable	rezonabil	LAB
 b2:580	B2	einspeichern	store	a memora • a salva	DE
 b2:581	B2	Einspruch	an objection	obiecție • protest • contestație	DE
 b2:582	B2	Einstandsgeld	a joining fee	taxă de înscriere	DE
-b2:583	B2	einstimmig	unanimous	unanim • în unanimitate	DE
-b2:584	B2	einströmen	pour in	a intra • a se revărsa	DE
+b2:583	B2	einstimmig	unanimous	unanim	LAB
+b2:584	B2	einströmen	pour in	a se revărsa • a năvăli	LAB
 b2:585	B2	eintauchen	immerse • plunge	a înmuia • a scufunda • a se scufunda	DE
 b2:586	B2	eintönig	monotonous	monoton	DE
 b2:587	B2	Eintracht	concord	concordie • armonie • înțelegere	DE
@@ -6250,7 +6250,7 @@ b2:625	B2	entflammen	kindle	a aprinde • a stârni	LAB
 b2:626	B2	entführen	abduct	a răpi	DE
 b2:627	B2	entgegnen	respond	a replica • a răspunde	DE
 b2:628	B2	entgleisen	derail	a deraia	DE
-b2:629	B2	sich enthalten	abstain from	a se abține	DE
+b2:629	B2	sich enthalten	abstain from	a se abține de la	LAB
 b2:630	B2	enthüllen	unveil	a dezvălui • a descoperi	DE
 b2:631	B2	entkorken	uncork	a destupa	DE
 b2:632	B2	entkräften	weaken	a slăbi • a vlăgui	LAB
@@ -6388,7 +6388,7 @@ b2:786	B2	feuerfest	fireproof	ignifug • rezistent la foc	DE
 b2:787	B2	Filmfestspiele	a film festival	festival de film	DE
 b2:788	B2	Fink	a finch	cinteză	DE
 b2:790	B2	Firmeninhaber	a company owner	proprietar de firmă	DE
-b2:791	B2	Firmenkapital	company capital	capital social	DE
+b2:791	B2	Firmenkapital	company capital	capital al firmei	LAB
 b2:792	B2	Handelsfirma	a trading company	firmă comercială	DE
 b2:793	B2	Lieferfirma	a supplier	firmă furnizoare	DE
 b2:794	B2	Flachs	flax	in	DE
@@ -6421,7 +6421,7 @@ b2:821	B2	fortschreiten	progress	a progresa • a avansa	DE
 b2:822	B2	fortwährend	continual	continuu • neîncetat	DE
 b2:823	B2	Fracht	freight	încărcătură • marfă	DE
 b2:824	B2	fraglich	questionable	îndoielnic • discutabil	DE
-b2:825	B2	fraglos	unquestionable	indiscutabil • fără îndoială	DE
+b2:825	B2	fraglos	unquestionable	indiscutabil • incontestabil	LAB
 b2:826	B2	Fraktion	a parliamentary group	fracțiune • grup parlamentar	DE
 b2:827	B2	fräsen	mill	a freza	DE
 b2:828	B2	Fräser	a milling cutter	freză	LAB
@@ -6547,7 +6547,7 @@ b2:965	B2	Gestrüpp	undergrowth	mărăciniș • tufăriș	DE
 b2:966	B2	Gesuch	a formal request	cerere	DE
 b2:967	B2	Getriebe	a gearbox	cutie de viteze • angrenaj	DE
 b2:968	B2	getüpfelt	dotted	punctat • cu buline	DE
-b2:971	B2	gewaltsam	by force	violent • cu forța	DE
+b2:971	B2	gewaltsam	by force	cu forța	LAB
 b2:972	B2	Gewalttat	an act of violence	act de violență	DE
 b2:973	B2	gewandt	deft	abil • îndemânatic	DE
 b2:974	B2	Gewässer	waters	ape	DE
@@ -6849,7 +6849,7 @@ b2:1287	B2	Marktlücke	a gap in the market	nișă de piață	DE
 b2:1288	B2	Marssonde	a Mars probe	sondă marțiană	DE
 b2:1289	B2	Marschall	a marshal	mareșal	DE
 b2:1290	B2	Marxismus	Marxism	marxism	DE
-b2:1291	B2	Maschinenbau	mechanical engineering	construcție de mașini	DE
+b2:1291	B2	Maschinenbau	mechanical engineering	inginerie mecanică • construcții de mașini	LAB
 b2:1292	B2	Maskenbildner	a make-up artist	machior	DE
 b2:1293	B2	Massaker	a massacre	masacru • măcel	DE
 b2:1294	B2	Massenware	mass-produced goods	produse de serie • produse fabricate în serie	LAB
@@ -7009,7 +7009,7 @@ b2:1452	B2	Pilotsendung	a pilot episode	episod-pilot	LAB
 b2:1453	B2	Pilotstudie	a pilot study	studiu-pilot	DE
 b2:1454	B2	Plädoyer	a closing speech	pledoarie • rechizitoriu	DE
 b2:1455	B2	Plateau	a plateau	platou	DE
-b2:1456	B2	Poltergeist	a poltergeist	spirit zgomotos • fantomă	DE
+b2:1456	B2	Poltergeist	a poltergeist	poltergeist • spirit zgomotos	LAB
 b2:1457	B2	Porno	porn	porno • film porno	DE
 b2:1458	B2	porös	porous	poros	DE
 b2:1459	B2	Posse	a farce	farsă • bufonerie	DE
@@ -7018,7 +7018,7 @@ b2:1462	B2	prägen	shape • mint	a modela • a bate monedă	LAB
 b2:1463	B2	prägnant	succinct	concis • succint	LAB
 b2:1464	B2	prahlen	boast	a se lăuda • a se făli	DE
 b2:1465	B2	prämieren	award a prize	a premia	DE
-b2:1466	B2	Präsidium	an executive committee • a presidium	prezidiu	DE
+b2:1466	B2	Präsidium	an executive committee • a presidium	comitet executiv • prezidiu	LAB
 b2:1467	B2	predigen	preach	a predica	DE
 b2:1468	B2	Preisträger	a prizewinner • a laureate	laureat • premiant	DE
 b2:1469	B2	Presseagentur	a press agency	agenție de presă	DE
@@ -7224,7 +7224,7 @@ b2:1689	B2	stabilisieren	stabilise	a stabiliza	DE
 b2:1690	B2	Stahlwerk	a steelworks	oțelărie	DE
 b2:1691	B2	starr	rigid	rigid • inflexibil	LAB
 b2:1692	B2	starren	stare	a se holba • a privi fix	DE
-b2:1695	B2	Stätte	a site	loc • locaș	DE
+b2:1695	B2	Stätte	a site	loc • sit (istoric, arheologic)	LAB
 b2:1697	B2	Steckbrief	a wanted poster	afiș cu o persoană căutată • anunț de căutare	LAB
 b2:1698	B2	steril	sterile	steril	DE
 b2:1699	B2	Steuergelder	tax revenue	venituri fiscale • încasări fiscale	LAB
@@ -7338,7 +7338,7 @@ b2:1827	B2	ungerade	odd	impar	LAB
 b2:1829	B2	Unkosten	expenses	cheltuieli	DE
 b2:1830	B2	unmenschlich	inhuman	inuman • neomenos	DE
 b2:1832	B2	Unstimmigkeit	a disagreement • a discrepancy	neînțelegere • neconcordanță	LAB
-b2:1833	B2	unterbreiten	put forward	a supune • a prezenta	DE
+b2:1833	B2	unterbreiten	put forward	a prezenta • a propune	LAB
 b2:1834	B2	unterdrücken	suppress • oppress	a reprima • a asupri • a înăbuși	DE
 b2:1835	B2	untereinander	among themselves	între ei • reciproc	DE
 b2:1836	B2	Untergang	a sunset • a downfall	apus • declin • prăbușire	DE
@@ -7671,7 +7671,7 @@ b2:2236	B2	medizinisch	medical	medical	DE
 b2:2241	B2	wegnehmen	take away	a lua	DE
 b2:2242	B2	Herrgott	Lord God	Domnul Dumnezeu	DE
 b2:2243	B2	segnen	bless	a binecuvânta	DE
-b2:2244	B2	ausreden	finish speaking • have your say	a termina de vorbit	DE
+b2:2244	B2	ausreden	finish speaking • have your say	a termina de vorbit • a-și spune părerea	LAB
 b2:2246	B2	Feigling	a coward	laș	DE
 b2:2247	B2	sexuell	sexual	sexual	DE
 b2:2248	B2	vorbeikommen	drop by	a trece pe la	DE
@@ -7711,7 +7711,7 @@ b2:2288	B2	Senator	a senator	senator	DE
 b2:2289	B2	zu Recht	rightly	pe bună dreptate	DE
 b2:2290	B2	kontaktieren	contact	a contacta	DE
 b2:2291	B2	Bursche	a lad	flăcău	DE
-b2:2292	B2	piepen	beep	a piui	DE
+b2:2292	B2	piepen	beep	a bipăi	LAB
 b2:2293	B2	Terrorist	a terrorist	terorist	DE
 b2:2294	B2	beeindruckend	impressive	impresionant	DE
 b2:2295	B2	zerbrechen	shatter	a se sparge	DE
@@ -8075,7 +8075,7 @@ b2:2742	B2	Yankee	a Yankee	yankeu	DE
 b2:2743	B2	hinbringen	take there	a duce acolo	LAB
 b2:2744	B2	hegen	cherish	a prețui • a îngriji cu drag • a nutri (o speranță)	LAB
 b2:2745	B2	auffinden	locate	a localiza • a găsi	LAB
-b2:2746	B2	beinhalten	include	a conține	DE
+b2:2746	B2	beinhalten	include	a include • a conține	LAB
 b2:2747	B2	durchdrehen	lose control	a-și pierde controlul • a o lua razna	LAB
 b2:2748	B2	profitieren	benefit	a profita	DE
 b2:2750	B2	Gestank	a stench	duhoare	DE
@@ -8223,7 +8223,7 @@ c1:42	C1	beschäftigen	employ	a angaja	LAB
 c1:43	C1	sich beschäftigen	occupy oneself	a se ocupa	DE
 c1:44	C1	Beschäftigung	an occupation	ocupație • îndeletnicire	DE
 c1:45	C1	beschleunigen	accelerate • speed up	a accelera • a grăbi	DE
-c1:46	C1	Besichtigung	a viewing	vizitare • inspecție	DE
+c1:46	C1	Besichtigung	a viewing	vizionare • vizitare	LAB
 c1:48	C1	Autobahnbrücke	a motorway bridge	pod de autostradă • pasaj superior	DE
 c1:49	C1	Eisenbahnbrücke	a railway bridge	pod de cale ferată	DE
 c1:50	C1	Dampfbügeleisen	a steam iron	fier de călcat cu abur	DE
@@ -8327,7 +8327,7 @@ c1:171	C1	Vergangenheit	past	trecut	DE
 c1:173	C1	Verlegenheit	embarrassment	jenă • stânjeneală	DE
 c1:176	C1	verschwenden	waste	a risipi	DE
 c1:177	C1	Versicherung	insurance	asigurare	DE
-c1:178	C1	sich verständigen	make oneself understood	a se înțelege • a comunica	DE
+c1:178	C1	sich verständigen	make oneself understood	a se face înțeles	LAB
 c1:179	C1	verständlich	understandable • comprehensible	de înțeles • inteligibil	DE
 c1:180	C1	Vertrag	a contract	contract • tratat	DE
 c1:181	C1	voll beschäftigt	employed full-time	angajat cu normă întreagă	DE
@@ -8336,7 +8336,7 @@ c1:183	C1	vorteilhaft	advantageous	avantajos	DE
 c1:185	C1	sich zufrieden geben	be satisfied • settle for	a se mulțumi	DE
 c1:186	C1	zusammenbringen	bring together	a aduce laolaltă • a reuni	DE
 c1:187	C1	zusammenfassen	summarise	a rezuma	DE
-c1:188	C1	zusammenhängen	be connected	a fi legat de • a depinde de	DE
+c1:188	C1	zusammenhängen	be connected	a fi legat de • a avea legătură cu	LAB
 c1:190	C1	Fernsehsendung	a television programme	emisiune de televiziune	DE
 c1:191	C1	Landschaft	landscape • scenery	peisaj	DE
 c1:192	C1	Rechtschreibung	spelling	ortografie	DE
@@ -8370,7 +8370,7 @@ c1:225	C1	Berufsberatung	careers advice	orientare profesională	DE
 c1:226	C1	Berufsgeheimnis	professional confidentiality	secret profesional	DE
 c1:227	C1	Berufung	a vocation • a calling	vocație • chemare	LAB
 c1:228	C1	Besatzungsmacht	an occupying power	putere de ocupație	DE
-c1:229	C1	Beschaffenheit	nature • quality	natură • proprietate • alcătuire	DE
+c1:229	C1	Beschaffenheit	nature • quality	natură • calitate	LAB
 c1:230	C1	bescheinigen	certify	a atesta • a certifica	DE
 c1:232	C1	beschlagnahmen	confiscate	a confisca	LAB
 c1:235	C1	beträchtlich	substantial	considerabil • însemnat	DE
@@ -8671,7 +8671,7 @@ c1:555	C1	wiederherstellen	restore	a restabili • a restaura • a reface	DE
 c1:556	C1	zusammenfallen	collapse • coincide	a se prăbuși • a coincide	DE
 c1:557	C1	zusammenstellen	compile	a alcătui • a compune	DE
 c1:558	C1	Zuschlag	a surcharge • a supplement	supliment • suprapreț	DE
-c1:559	C1	beziehen auf	relate to	a raporta • a se referi la	DE
+c1:559	C1	beziehen auf	relate to	a se referi la • a raporta la	LAB
 c1:561	C1	unterstellen	insinuate	a insinua • a face aluzie la	LAB
 c1:564	C1	aufrechterhalten	maintain	a menține	DE
 c1:565	C1	Hektar	a hectare	hectar	DE

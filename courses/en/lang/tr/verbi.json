@@ -1,0 +1,5985 @@
+[
+ {
+  "id": "a1:542",
+  "infinitive": {
+   "en": "be",
+   "tr": "olmak"
+  },
+  "present": {
+   "en": "I am · he is",
+   "tr": "ben …-im · o …-dir"
+  },
+  "continuous": {
+   "en": "he is being",
+   "tr": "o şu anda …-dir"
+  },
+  "past": {
+   "en": "he was",
+   "tr": "o …-di"
+  },
+  "perfect": {
+   "en": "he has been",
+   "tr": "o …-di"
+  },
+  "future": {
+   "en": "he will be",
+   "tr": "o olacak"
+  },
+  "participle": {
+   "en": "been",
+   "tr": "olmuş"
+  }
+ },
+ {
+  "id": "a1:261",
+  "infinitive": {
+   "en": "have",
+   "tr": "sahip olmak"
+  },
+  "present": {
+   "en": "I have · he has",
+   "tr": "ben sahibim · o sahip"
+  },
+  "continuous": {
+   "en": "he is having",
+   "tr": "o şu anda sahip"
+  },
+  "past": {
+   "en": "he had",
+   "tr": "o sahipti"
+  },
+  "perfect": {
+   "en": "he has had",
+   "tr": "o sahipti"
+  },
+  "future": {
+   "en": "he will have",
+   "tr": "o sahip olacak"
+  },
+  "participle": {
+   "en": "had",
+   "tr": "sahip olunmuş"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "do",
+   "tr": "yapmak • etmek"
+  },
+  "present": {
+   "en": "I do · he does",
+   "tr": "ben yaparım · o yapar"
+  },
+  "continuous": {
+   "en": "he is doing",
+   "tr": "o yapıyor"
+  },
+  "past": {
+   "en": "he did",
+   "tr": "o yaptı"
+  },
+  "perfect": {
+   "en": "he has done",
+   "tr": "o yaptı"
+  },
+  "future": {
+   "en": "he will do",
+   "tr": "o yapacak"
+  },
+  "participle": {
+   "en": "done",
+   "tr": "yapılmış"
+  }
+ },
+ {
+  "id": "a1:319",
+  "infinitive": {
+   "en": "can",
+   "tr": "yapabilmek • bilmek"
+  },
+  "present": {
+   "en": "I can · he can",
+   "tr": "ben yapabilirim · o yapabilir"
+  },
+  "continuous": {
+   "en": "",
+   "tr": ""
+  },
+  "past": {
+   "en": "he could",
+   "tr": "o yapabiliyordu"
+  },
+  "perfect": {
+   "en": "he has been able to",
+   "tr": "o yapabildi"
+  },
+  "future": {
+   "en": "he will be able to",
+   "tr": "o yapabilecek"
+  },
+  "participle": {
+   "en": "",
+   "tr": ""
+  }
+ },
+ {
+  "id": "a1:423",
+  "infinitive": {
+   "en": "must",
+   "tr": "zorunda olmak • zorunda kalmak"
+  },
+  "present": {
+   "en": "I must · he must",
+   "tr": "ben zorundayım · o zorunda"
+  },
+  "continuous": {
+   "en": "",
+   "tr": ""
+  },
+  "past": {
+   "en": "he had to",
+   "tr": "o zorundaydı"
+  },
+  "perfect": {
+   "en": "he has had to",
+   "tr": "o zorunda kaldı"
+  },
+  "future": {
+   "en": "he will have to",
+   "tr": "o zorunda kalacak"
+  },
+  "participle": {
+   "en": "",
+   "tr": ""
+  }
+ },
+ {
+  "id": "a1:564",
+  "infinitive": {
+   "en": "should",
+   "tr": "gerekmek"
+  },
+  "present": {
+   "en": "I should · he should",
+   "tr": "benim yapmam gerekir · onun yapması gerekir"
+  },
+  "continuous": {
+   "en": "",
+   "tr": ""
+  },
+  "past": {
+   "en": "he should have (+ participle)",
+   "tr": "onun yapması gerekirdi"
+  },
+  "perfect": {
+   "en": "",
+   "tr": ""
+  },
+  "future": {
+   "en": "",
+   "tr": ""
+  },
+  "participle": {
+   "en": "",
+   "tr": ""
+  }
+ },
+ {
+  "id": "a2:125",
+  "infinitive": {
+   "en": "arise",
+   "tr": "ortaya çıkmak • doğmak"
+  },
+  "present": {
+   "en": "it arises",
+   "tr": "o ortaya çıkar"
+  },
+  "continuous": {
+   "en": "it is arising",
+   "tr": "o ortaya çıkıyor"
+  },
+  "past": {
+   "en": "it arose",
+   "tr": "o ortaya çıktı"
+  },
+  "perfect": {
+   "en": "it has arisen",
+   "tr": "o ortaya çıktı"
+  },
+  "future": {
+   "en": "it will arise",
+   "tr": "o ortaya çıkacak"
+  },
+  "participle": {
+   "en": "arisen",
+   "tr": "ortaya çıkmış"
+  }
+ },
+ {
+  "id": "b2:717",
+  "infinitive": {
+   "en": "bear",
+   "tr": "katlanmak • dayanmak"
+  },
+  "present": {
+   "en": "I bear · he bears",
+   "tr": "ben katlanırım · o katlanır"
+  },
+  "continuous": {
+   "en": "he is bearing",
+   "tr": "o katlanıyor"
+  },
+  "past": {
+   "en": "he bore",
+   "tr": "o katlandı"
+  },
+  "perfect": {
+   "en": "he has borne",
+   "tr": "o katlandı"
+  },
+  "future": {
+   "en": "he will bear",
+   "tr": "o katlanacak"
+  },
+  "participle": {
+   "en": "borne",
+   "tr": "katlanılmış"
+  }
+ },
+ {
+  "id": "b1:2178",
+  "infinitive": {
+   "en": "beat",
+   "tr": "dövmek • yenmek"
+  },
+  "present": {
+   "en": "I beat · he beats",
+   "tr": "ben döverim · o döver"
+  },
+  "continuous": {
+   "en": "he is beating",
+   "tr": "o dövüyor"
+  },
+  "past": {
+   "en": "he beat",
+   "tr": "o dövdü"
+  },
+  "perfect": {
+   "en": "he has beaten",
+   "tr": "o dövdü"
+  },
+  "future": {
+   "en": "he will beat",
+   "tr": "o dövecek"
+  },
+  "participle": {
+   "en": "beaten",
+   "tr": "dövülmüş"
+  }
+ },
+ {
+  "id": "a1:657",
+  "infinitive": {
+   "en": "become",
+   "tr": "olmak"
+  },
+  "present": {
+   "en": "I become · he becomes",
+   "tr": "ben olurum · o olur"
+  },
+  "continuous": {
+   "en": "he is becoming",
+   "tr": "o oluyor"
+  },
+  "past": {
+   "en": "he became",
+   "tr": "o oldu"
+  },
+  "perfect": {
+   "en": "he has become",
+   "tr": "o oldu"
+  },
+  "future": {
+   "en": "he will become",
+   "tr": "o olacak"
+  },
+  "participle": {
+   "en": "become",
+   "tr": "olmuş"
+  }
+ },
+ {
+  "id": "a1:77",
+  "infinitive": {
+   "en": "begin",
+   "tr": "başlamak"
+  },
+  "present": {
+   "en": "I begin · he begins",
+   "tr": "ben başlarım · o başlar"
+  },
+  "continuous": {
+   "en": "he is beginning",
+   "tr": "o başlıyor"
+  },
+  "past": {
+   "en": "he began",
+   "tr": "o başladı"
+  },
+  "perfect": {
+   "en": "he has begun",
+   "tr": "o başladı"
+  },
+  "future": {
+   "en": "he will begin",
+   "tr": "o başlayacak"
+  },
+  "participle": {
+   "en": "begun",
+   "tr": "başlamış"
+  }
+ },
+ {
+  "id": "b1:440",
+  "infinitive": {
+   "en": "bend",
+   "tr": "bükmek • eğmek"
+  },
+  "present": {
+   "en": "I bend · he bends",
+   "tr": "ben bükerim · o büker"
+  },
+  "continuous": {
+   "en": "he is bending",
+   "tr": "o büküyor"
+  },
+  "past": {
+   "en": "he bent",
+   "tr": "o büktü"
+  },
+  "perfect": {
+   "en": "he has bent",
+   "tr": "o büktü"
+  },
+  "future": {
+   "en": "he will bend",
+   "tr": "o bükecek"
+  },
+  "participle": {
+   "en": "bent",
+   "tr": "bükülmüş"
+  }
+ },
+ {
+  "id": "b1:3246",
+  "infinitive": {
+   "en": "bet",
+   "tr": "bahse girmek • iddiaya girmek"
+  },
+  "present": {
+   "en": "I bet · he bets",
+   "tr": "ben bahse girerim · o bahse girer"
+  },
+  "continuous": {
+   "en": "he is betting",
+   "tr": "o bahse giriyor"
+  },
+  "past": {
+   "en": "he bet",
+   "tr": "o bahse girdi"
+  },
+  "perfect": {
+   "en": "he has bet",
+   "tr": "o bahse girdi"
+  },
+  "future": {
+   "en": "he will bet",
+   "tr": "o bahse girecek"
+  },
+  "participle": {
+   "en": "bet",
+   "tr": "bahse girmiş"
+  }
+ },
+ {
+  "id": "b2:2381",
+  "infinitive": {
+   "en": "bind",
+   "tr": "bağlamak"
+  },
+  "present": {
+   "en": "I bind · he binds",
+   "tr": "ben bağlarım · o bağlar"
+  },
+  "continuous": {
+   "en": "he is binding",
+   "tr": "o bağlıyor"
+  },
+  "past": {
+   "en": "he bound",
+   "tr": "o bağladı"
+  },
+  "perfect": {
+   "en": "he has bound",
+   "tr": "o bağladı"
+  },
+  "future": {
+   "en": "he will bind",
+   "tr": "o bağlayacak"
+  },
+  "participle": {
+   "en": "bound",
+   "tr": "bağlanmış"
+  }
+ },
+ {
+  "id": "a2:223",
+  "infinitive": {
+   "en": "bite",
+   "tr": "ısırmak"
+  },
+  "present": {
+   "en": "I bite · he bites",
+   "tr": "ben ısırırım · o ısırır"
+  },
+  "continuous": {
+   "en": "he is biting",
+   "tr": "o ısırıyor"
+  },
+  "past": {
+   "en": "he bit",
+   "tr": "o ısırdı"
+  },
+  "perfect": {
+   "en": "he has bitten",
+   "tr": "o ısırdı"
+  },
+  "future": {
+   "en": "he will bite",
+   "tr": "o ısıracak"
+  },
+  "participle": {
+   "en": "bitten",
+   "tr": "ısırılmış"
+  }
+ },
+ {
+  "id": "a2:271",
+  "infinitive": {
+   "en": "bleed",
+   "tr": "kanamak"
+  },
+  "present": {
+   "en": "I bleed · he bleeds",
+   "tr": "ben kanarım · o kanar"
+  },
+  "continuous": {
+   "en": "he is bleeding",
+   "tr": "o kanıyor"
+  },
+  "past": {
+   "en": "he bled",
+   "tr": "o kanadı"
+  },
+  "perfect": {
+   "en": "he has bled",
+   "tr": "o kanadı"
+  },
+  "future": {
+   "en": "he will bleed",
+   "tr": "o kanayacak"
+  },
+  "participle": {
+   "en": "bled",
+   "tr": "kanamış"
+  }
+ },
+ {
+  "id": "a2:259",
+  "infinitive": {
+   "en": "blow",
+   "tr": "üflemek • esmek"
+  },
+  "present": {
+   "en": "I blow · he blows",
+   "tr": "ben üflerim · o üfler"
+  },
+  "continuous": {
+   "en": "he is blowing",
+   "tr": "o üflüyor"
+  },
+  "past": {
+   "en": "he blew",
+   "tr": "o üfledi"
+  },
+  "perfect": {
+   "en": "he has blown",
+   "tr": "o üfledi"
+  },
+  "future": {
+   "en": "he will blow",
+   "tr": "o üfleyecek"
+  },
+  "participle": {
+   "en": "blown",
+   "tr": "üflenmiş"
+  }
+ },
+ {
+  "id": "a2:763",
+  "infinitive": {
+   "en": "break",
+   "tr": "kırmak • kırılmak"
+  },
+  "present": {
+   "en": "I break · he breaks",
+   "tr": "ben kırarım · o kırar"
+  },
+  "continuous": {
+   "en": "he is breaking",
+   "tr": "o kırıyor"
+  },
+  "past": {
+   "en": "he broke",
+   "tr": "o kırdı"
+  },
+  "perfect": {
+   "en": "he has broken",
+   "tr": "o kırdı"
+  },
+  "future": {
+   "en": "he will break",
+   "tr": "o kıracak"
+  },
+  "participle": {
+   "en": "broken",
+   "tr": "kırılmış"
+  }
+ },
+ {
+  "id": "b2:1921",
+  "infinitive": {
+   "en": "breed",
+   "tr": "üremek • yetiştirmek"
+  },
+  "present": {
+   "en": "I breed · he breeds",
+   "tr": "ben ürerim · o ürer"
+  },
+  "continuous": {
+   "en": "he is breeding",
+   "tr": "o ürüyor"
+  },
+  "past": {
+   "en": "he bred",
+   "tr": "o üredi"
+  },
+  "perfect": {
+   "en": "he has bred",
+   "tr": "o üredi"
+  },
+  "future": {
+   "en": "he will breed",
+   "tr": "o üreyecek"
+  },
+  "participle": {
+   "en": "bred",
+   "tr": "üremiş"
+  }
+ },
+ {
+  "id": "a1:111",
+  "infinitive": {
+   "en": "bring",
+   "tr": "getirmek"
+  },
+  "present": {
+   "en": "I bring · he brings",
+   "tr": "ben getiririm · o getirir"
+  },
+  "continuous": {
+   "en": "he is bringing",
+   "tr": "o getiriyor"
+  },
+  "past": {
+   "en": "he brought",
+   "tr": "o getirdi"
+  },
+  "perfect": {
+   "en": "he has brought",
+   "tr": "o getirdi"
+  },
+  "future": {
+   "en": "he will bring",
+   "tr": "o getirecek"
+  },
+  "participle": {
+   "en": "brought",
+   "tr": "getirilmiş"
+  }
+ },
+ {
+  "id": "a2:206",
+  "infinitive": {
+   "en": "build",
+   "tr": "inşa etmek • yapmak"
+  },
+  "present": {
+   "en": "I build · he builds",
+   "tr": "ben inşa ederim · o inşa eder"
+  },
+  "continuous": {
+   "en": "he is building",
+   "tr": "o inşa ediyor"
+  },
+  "past": {
+   "en": "he built",
+   "tr": "o inşa etti"
+  },
+  "perfect": {
+   "en": "he has built",
+   "tr": "o inşa etti"
+  },
+  "future": {
+   "en": "he will build",
+   "tr": "o inşa edecek"
+  },
+  "participle": {
+   "en": "built",
+   "tr": "inşa edilmiş"
+  }
+ },
+ {
+  "id": "a2:289",
+  "infinitive": {
+   "en": "burn",
+   "tr": "yanmak • yakmak"
+  },
+  "present": {
+   "en": "I burn · he burns",
+   "tr": "ben yanarım · o yanar"
+  },
+  "continuous": {
+   "en": "he is burning",
+   "tr": "o yanıyor"
+  },
+  "past": {
+   "en": "he burnt / burned",
+   "tr": "o yandı"
+  },
+  "perfect": {
+   "en": "he has burnt / burned",
+   "tr": "o yandı"
+  },
+  "future": {
+   "en": "he will burn",
+   "tr": "o yanacak"
+  },
+  "participle": {
+   "en": "burnt / burned",
+   "tr": "yanmış"
+  }
+ },
+ {
+  "id": "b1:2122",
+  "infinitive": {
+   "en": "burst",
+   "tr": "patlamak"
+  },
+  "present": {
+   "en": "it bursts",
+   "tr": "o patlar"
+  },
+  "continuous": {
+   "en": "it is bursting",
+   "tr": "o patlıyor"
+  },
+  "past": {
+   "en": "it burst",
+   "tr": "o patladı"
+  },
+  "perfect": {
+   "en": "it has burst",
+   "tr": "o patladı"
+  },
+  "future": {
+   "en": "it will burst",
+   "tr": "o patlayacak"
+  },
+  "participle": {
+   "en": "burst",
+   "tr": "patlamış"
+  }
+ },
+ {
+  "id": "a1:307",
+  "infinitive": {
+   "en": "buy",
+   "tr": "satın almak"
+  },
+  "present": {
+   "en": "I buy · he buys",
+   "tr": "ben satın alırım · o satın alır"
+  },
+  "continuous": {
+   "en": "he is buying",
+   "tr": "o satın alıyor"
+  },
+  "past": {
+   "en": "he bought",
+   "tr": "o satın aldı"
+  },
+  "perfect": {
+   "en": "he has bought",
+   "tr": "o satın aldı"
+  },
+  "future": {
+   "en": "he will buy",
+   "tr": "o satın alacak"
+  },
+  "participle": {
+   "en": "bought",
+   "tr": "satın alınmış"
+  }
+ },
+ {
+  "id": "a2:460",
+  "infinitive": {
+   "en": "catch",
+   "tr": "yakalamak"
+  },
+  "present": {
+   "en": "I catch · he catches",
+   "tr": "ben yakalarım · o yakalar"
+  },
+  "continuous": {
+   "en": "he is catching",
+   "tr": "o yakalıyor"
+  },
+  "past": {
+   "en": "he caught",
+   "tr": "o yakaladı"
+  },
+  "perfect": {
+   "en": "he has caught",
+   "tr": "o yakaladı"
+  },
+  "future": {
+   "en": "he will catch",
+   "tr": "o yakalayacak"
+  },
+  "participle": {
+   "en": "caught",
+   "tr": "yakalanmış"
+  }
+ },
+ {
+  "id": "a2:1549",
+  "infinitive": {
+   "en": "choose",
+   "tr": "seçmek"
+  },
+  "present": {
+   "en": "I choose · he chooses",
+   "tr": "ben seçerim · o seçer"
+  },
+  "continuous": {
+   "en": "he is choosing",
+   "tr": "o seçiyor"
+  },
+  "past": {
+   "en": "he chose",
+   "tr": "o seçti"
+  },
+  "perfect": {
+   "en": "he has chosen",
+   "tr": "o seçti"
+  },
+  "future": {
+   "en": "he will choose",
+   "tr": "o seçecek"
+  },
+  "participle": {
+   "en": "chosen",
+   "tr": "seçilmiş"
+  }
+ },
+ {
+  "id": "b2:2697",
+  "infinitive": {
+   "en": "cling",
+   "tr": "sarılmak • sıkıca tutunmak"
+  },
+  "present": {
+   "en": "I cling · he clings",
+   "tr": "ben sarılırım · o sarılır"
+  },
+  "continuous": {
+   "en": "he is clinging",
+   "tr": "o sarılıyor"
+  },
+  "past": {
+   "en": "he clung",
+   "tr": "o sarıldı"
+  },
+  "perfect": {
+   "en": "he has clung",
+   "tr": "o sarıldı"
+  },
+  "future": {
+   "en": "he will cling",
+   "tr": "o sarılacak"
+  },
+  "participle": {
+   "en": "clung",
+   "tr": "sarılmış"
+  }
+ },
+ {
+  "id": "a1:318",
+  "infinitive": {
+   "en": "come",
+   "tr": "gelmek"
+  },
+  "present": {
+   "en": "I come · he comes",
+   "tr": "ben gelirim · o gelir"
+  },
+  "continuous": {
+   "en": "he is coming",
+   "tr": "o geliyor"
+  },
+  "past": {
+   "en": "he came",
+   "tr": "o geldi"
+  },
+  "perfect": {
+   "en": "he has come",
+   "tr": "o geldi"
+  },
+  "future": {
+   "en": "he will come",
+   "tr": "o gelecek"
+  },
+  "participle": {
+   "en": "come",
+   "tr": "gelmiş"
+  }
+ },
+ {
+  "id": "a1:320",
+  "infinitive": {
+   "en": "cost",
+   "tr": "tutmak • mal olmak"
+  },
+  "present": {
+   "en": "it costs",
+   "tr": "o tutar"
+  },
+  "continuous": {
+   "en": "",
+   "tr": ""
+  },
+  "past": {
+   "en": "it cost",
+   "tr": "o tuttu"
+  },
+  "perfect": {
+   "en": "it has cost",
+   "tr": "o tuttu"
+  },
+  "future": {
+   "en": "it will cost",
+   "tr": "o tutacak"
+  },
+  "participle": {
+   "en": "cost",
+   "tr": "tutmuş"
+  }
+ },
+ {
+  "id": "a2:1241",
+  "infinitive": {
+   "en": "cut",
+   "tr": "kesmek"
+  },
+  "present": {
+   "en": "I cut · he cuts",
+   "tr": "ben keserim · o keser"
+  },
+  "continuous": {
+   "en": "he is cutting",
+   "tr": "o kesiyor"
+  },
+  "past": {
+   "en": "he cut",
+   "tr": "o kesti"
+  },
+  "perfect": {
+   "en": "he has cut",
+   "tr": "o kesti"
+  },
+  "future": {
+   "en": "he will cut",
+   "tr": "o kesecek"
+  },
+  "participle": {
+   "en": "cut",
+   "tr": "kesilmiş"
+  }
+ },
+ {
+  "id": "a2:600",
+  "infinitive": {
+   "en": "dig",
+   "tr": "kazmak"
+  },
+  "present": {
+   "en": "I dig · he digs",
+   "tr": "ben kazarım · o kazar"
+  },
+  "continuous": {
+   "en": "he is digging",
+   "tr": "o kazıyor"
+  },
+  "past": {
+   "en": "he dug",
+   "tr": "o kazdı"
+  },
+  "perfect": {
+   "en": "he has dug",
+   "tr": "o kazdı"
+  },
+  "future": {
+   "en": "he will dig",
+   "tr": "o kazacak"
+  },
+  "participle": {
+   "en": "dug",
+   "tr": "kazılmış"
+  }
+ },
+ {
+  "id": "b1:2857",
+  "infinitive": {
+   "en": "dive",
+   "tr": "dalmak"
+  },
+  "present": {
+   "en": "I dive · he dives",
+   "tr": "ben dalarım · o dalar"
+  },
+  "continuous": {
+   "en": "he is diving",
+   "tr": "o dalıyor"
+  },
+  "past": {
+   "en": "he dived",
+   "tr": "o daldı"
+  },
+  "perfect": {
+   "en": "he has dived",
+   "tr": "o daldı"
+  },
+  "future": {
+   "en": "he will dive",
+   "tr": "o dalacak"
+  },
+  "participle": {
+   "en": "dived",
+   "tr": "dalmış"
+  }
+ },
+ {
+  "id": "a2:1595",
+  "infinitive": {
+   "en": "draw",
+   "tr": "çizmek • resim yapmak"
+  },
+  "present": {
+   "en": "I draw · he draws",
+   "tr": "ben çizerim · o çizer"
+  },
+  "continuous": {
+   "en": "he is drawing",
+   "tr": "o çiziyor"
+  },
+  "past": {
+   "en": "he drew",
+   "tr": "o çizdi"
+  },
+  "perfect": {
+   "en": "he has drawn",
+   "tr": "o çizdi"
+  },
+  "future": {
+   "en": "he will draw",
+   "tr": "o çizecek"
+  },
+  "participle": {
+   "en": "drawn",
+   "tr": "çizilmiş"
+  }
+ },
+ {
+  "id": "a2:1465",
+  "infinitive": {
+   "en": "dream",
+   "tr": "rüya görmek • hayal kurmak"
+  },
+  "present": {
+   "en": "I dream · he dreams",
+   "tr": "ben rüya görürüm · o rüya görür"
+  },
+  "continuous": {
+   "en": "he is dreaming",
+   "tr": "o rüya görüyor"
+  },
+  "past": {
+   "en": "he dreamt / dreamed",
+   "tr": "o rüya gördü"
+  },
+  "perfect": {
+   "en": "he has dreamt / dreamed",
+   "tr": "o rüya gördü"
+  },
+  "future": {
+   "en": "he will dream",
+   "tr": "o rüya görecek"
+  },
+  "participle": {
+   "en": "dreamt / dreamed",
+   "tr": "rüya görmüş"
+  }
+ },
+ {
+  "id": "a1:604",
+  "infinitive": {
+   "en": "drink",
+   "tr": "içmek"
+  },
+  "present": {
+   "en": "I drink · he drinks",
+   "tr": "ben içerim · o içer"
+  },
+  "continuous": {
+   "en": "he is drinking",
+   "tr": "o içiyor"
+  },
+  "past": {
+   "en": "he drank",
+   "tr": "o içti"
+  },
+  "perfect": {
+   "en": "he has drunk",
+   "tr": "o içti"
+  },
+  "future": {
+   "en": "he will drink",
+   "tr": "o içecek"
+  },
+  "participle": {
+   "en": "drunk",
+   "tr": "içilmiş"
+  }
+ },
+ {
+  "id": "a1:172",
+  "infinitive": {
+   "en": "drive",
+   "tr": "sürmek • araçla gitmek"
+  },
+  "present": {
+   "en": "I drive · he drives",
+   "tr": "ben sürerim · o sürer"
+  },
+  "continuous": {
+   "en": "he is driving",
+   "tr": "o sürüyor"
+  },
+  "past": {
+   "en": "he drove",
+   "tr": "o sürdü"
+  },
+  "perfect": {
+   "en": "he has driven",
+   "tr": "o sürdü"
+  },
+  "future": {
+   "en": "he will drive",
+   "tr": "o sürecek"
+  },
+  "participle": {
+   "en": "driven",
+   "tr": "sürülmüş"
+  }
+ },
+ {
+  "id": "a1:690",
+  "infinitive": {
+   "en": "eat",
+   "tr": "yemek"
+  },
+  "present": {
+   "en": "I eat · he eats",
+   "tr": "ben yerim · o yer"
+  },
+  "continuous": {
+   "en": "he is eating",
+   "tr": "o yiyor"
+  },
+  "past": {
+   "en": "he ate",
+   "tr": "o yedi"
+  },
+  "perfect": {
+   "en": "he has eaten",
+   "tr": "o yedi"
+  },
+  "future": {
+   "en": "he will eat",
+   "tr": "o yiyecek"
+  },
+  "participle": {
+   "en": "eaten",
+   "tr": "yenmiş"
+  }
+ },
+ {
+  "id": "a2:456",
+  "infinitive": {
+   "en": "fall",
+   "tr": "düşmek"
+  },
+  "present": {
+   "en": "I fall · he falls",
+   "tr": "ben düşerim · o düşer"
+  },
+  "continuous": {
+   "en": "he is falling",
+   "tr": "o düşüyor"
+  },
+  "past": {
+   "en": "he fell",
+   "tr": "o düştü"
+  },
+  "perfect": {
+   "en": "he has fallen",
+   "tr": "o düştü"
+  },
+  "future": {
+   "en": "he will fall",
+   "tr": "o düşecek"
+  },
+  "participle": {
+   "en": "fallen",
+   "tr": "düşmüş"
+  }
+ },
+ {
+  "id": "a2:549",
+  "infinitive": {
+   "en": "feed",
+   "tr": "beslemek • yem vermek"
+  },
+  "present": {
+   "en": "I feed · he feeds",
+   "tr": "ben beslerim · o besler"
+  },
+  "continuous": {
+   "en": "he is feeding",
+   "tr": "o besliyor"
+  },
+  "past": {
+   "en": "he fed",
+   "tr": "o besledi"
+  },
+  "perfect": {
+   "en": "he has fed",
+   "tr": "o besledi"
+  },
+  "future": {
+   "en": "he will feed",
+   "tr": "o besleyecek"
+  },
+  "participle": {
+   "en": "fed",
+   "tr": "beslenmiş"
+  }
+ },
+ {
+  "id": "a2:538",
+  "infinitive": {
+   "en": "feel",
+   "tr": "hissetmek"
+  },
+  "present": {
+   "en": "I feel · he feels",
+   "tr": "ben hissederim · o hisseder"
+  },
+  "continuous": {
+   "en": "he is feeling",
+   "tr": "o hissediyor"
+  },
+  "past": {
+   "en": "he felt",
+   "tr": "o hissetti"
+  },
+  "perfect": {
+   "en": "he has felt",
+   "tr": "o hissetti"
+  },
+  "future": {
+   "en": "he will feel",
+   "tr": "o hissedecek"
+  },
+  "participle": {
+   "en": "felt",
+   "tr": "hissedilmiş"
+  }
+ },
+ {
+  "id": "b1:1460",
+  "infinitive": {
+   "en": "fight",
+   "tr": "savaşmak • mücadele etmek"
+  },
+  "present": {
+   "en": "I fight · he fights",
+   "tr": "ben savaşırım · o savaşır"
+  },
+  "continuous": {
+   "en": "he is fighting",
+   "tr": "o savaşıyor"
+  },
+  "past": {
+   "en": "he fought",
+   "tr": "o savaştı"
+  },
+  "perfect": {
+   "en": "he has fought",
+   "tr": "o savaştı"
+  },
+  "future": {
+   "en": "he will fight",
+   "tr": "o savaşacak"
+  },
+  "participle": {
+   "en": "fought",
+   "tr": "savaşmış"
+  }
+ },
+ {
+  "id": "a1:187",
+  "infinitive": {
+   "en": "find",
+   "tr": "bulmak"
+  },
+  "present": {
+   "en": "I find · he finds",
+   "tr": "ben bulurum · o bulur"
+  },
+  "continuous": {
+   "en": "he is finding",
+   "tr": "o buluyor"
+  },
+  "past": {
+   "en": "he found",
+   "tr": "o buldu"
+  },
+  "perfect": {
+   "en": "he has found",
+   "tr": "o buldu"
+  },
+  "future": {
+   "en": "he will find",
+   "tr": "o bulacak"
+  },
+  "participle": {
+   "en": "found",
+   "tr": "bulunmuş"
+  }
+ },
+ {
+  "id": "a1:471",
+  "infinitive": {
+   "en": "fit",
+   "tr": "uymak"
+  },
+  "present": {
+   "en": "it fits",
+   "tr": "o uyar"
+  },
+  "continuous": {
+   "en": "",
+   "tr": ""
+  },
+  "past": {
+   "en": "it fitted",
+   "tr": "o uydu"
+  },
+  "perfect": {
+   "en": "it has fitted",
+   "tr": "o uydu"
+  },
+  "future": {
+   "en": "it will fit",
+   "tr": "o uyacak"
+  },
+  "participle": {
+   "en": "fitted",
+   "tr": "uymuş"
+  }
+ },
+ {
+  "id": "b1:910",
+  "infinitive": {
+   "en": "flee",
+   "tr": "kaçmak"
+  },
+  "present": {
+   "en": "I flee · he flees",
+   "tr": "ben kaçarım · o kaçar"
+  },
+  "continuous": {
+   "en": "he is fleeing",
+   "tr": "o kaçıyor"
+  },
+  "past": {
+   "en": "he fled",
+   "tr": "o kaçtı"
+  },
+  "perfect": {
+   "en": "he has fled",
+   "tr": "o kaçtı"
+  },
+  "future": {
+   "en": "he will flee",
+   "tr": "o kaçacak"
+  },
+  "participle": {
+   "en": "fled",
+   "tr": "kaçmış"
+  }
+ },
+ {
+  "id": "a1:192",
+  "infinitive": {
+   "en": "fly",
+   "tr": "uçmak"
+  },
+  "present": {
+   "en": "I fly · he flies",
+   "tr": "ben uçarım · o uçar"
+  },
+  "continuous": {
+   "en": "he is flying",
+   "tr": "o uçuyor"
+  },
+  "past": {
+   "en": "he flew",
+   "tr": "o uçtu"
+  },
+  "perfect": {
+   "en": "he has flown",
+   "tr": "o uçtu"
+  },
+  "future": {
+   "en": "he will fly",
+   "tr": "o uçacak"
+  },
+  "participle": {
+   "en": "flown",
+   "tr": "uçmuş"
+  }
+ },
+ {
+  "id": "a2:1508",
+  "infinitive": {
+   "en": "forbid",
+   "tr": "yasaklamak"
+  },
+  "present": {
+   "en": "I forbid · he forbids",
+   "tr": "ben yasaklarım · o yasaklar"
+  },
+  "continuous": {
+   "en": "he is forbidding",
+   "tr": "o yasaklıyor"
+  },
+  "past": {
+   "en": "he forbade",
+   "tr": "o yasakladı"
+  },
+  "perfect": {
+   "en": "he has forbidden",
+   "tr": "o yasakladı"
+  },
+  "future": {
+   "en": "he will forbid",
+   "tr": "o yasaklayacak"
+  },
+  "participle": {
+   "en": "forbidden",
+   "tr": "yasaklanmış"
+  }
+ },
+ {
+  "id": "b2:1985",
+  "infinitive": {
+   "en": "foresee",
+   "tr": "öngörmek • önceden görmek"
+  },
+  "present": {
+   "en": "I foresee · he foresees",
+   "tr": "ben öngörürüm · o öngörür"
+  },
+  "continuous": {
+   "en": "he is foreseeing",
+   "tr": "o öngörüyor"
+  },
+  "past": {
+   "en": "he foresaw",
+   "tr": "o öngördü"
+  },
+  "perfect": {
+   "en": "he has foreseen",
+   "tr": "o öngördü"
+  },
+  "future": {
+   "en": "he will foresee",
+   "tr": "o öngörecek"
+  },
+  "participle": {
+   "en": "foreseen",
+   "tr": "öngörülmüş"
+  }
+ },
+ {
+  "id": "a2:1513",
+  "infinitive": {
+   "en": "forget",
+   "tr": "unutmak"
+  },
+  "present": {
+   "en": "I forget · he forgets",
+   "tr": "ben unuturum · o unutur"
+  },
+  "continuous": {
+   "en": "he is forgetting",
+   "tr": "o unutuyor"
+  },
+  "past": {
+   "en": "he forgot",
+   "tr": "o unuttu"
+  },
+  "perfect": {
+   "en": "he has forgotten",
+   "tr": "o unuttu"
+  },
+  "future": {
+   "en": "he will forget",
+   "tr": "o unutacak"
+  },
+  "participle": {
+   "en": "forgotten",
+   "tr": "unutulmuş"
+  }
+ },
+ {
+  "id": "b1:3130",
+  "infinitive": {
+   "en": "forgive",
+   "tr": "affetmek • bağışlamak"
+  },
+  "present": {
+   "en": "I forgive · he forgives",
+   "tr": "ben affederim · o affeder"
+  },
+  "continuous": {
+   "en": "he is forgiving",
+   "tr": "o affediyor"
+  },
+  "past": {
+   "en": "he forgave",
+   "tr": "o affetti"
+  },
+  "perfect": {
+   "en": "he has forgiven",
+   "tr": "o affetti"
+  },
+  "future": {
+   "en": "he will forgive",
+   "tr": "o affedecek"
+  },
+  "participle": {
+   "en": "forgiven",
+   "tr": "affedilmiş"
+  }
+ },
+ {
+  "id": "a2:527",
+  "infinitive": {
+   "en": "freeze",
+   "tr": "donmak • üşümek"
+  },
+  "present": {
+   "en": "I freeze · he freezes",
+   "tr": "ben donarım · o donar"
+  },
+  "continuous": {
+   "en": "he is freezing",
+   "tr": "o donuyor"
+  },
+  "past": {
+   "en": "he froze",
+   "tr": "o dondu"
+  },
+  "perfect": {
+   "en": "he has frozen",
+   "tr": "o dondu"
+  },
+  "future": {
+   "en": "he will freeze",
+   "tr": "o donacak"
+  },
+  "participle": {
+   "en": "frozen",
+   "tr": "donmuş"
+  }
+ },
+ {
+  "id": "a1:82",
+  "infinitive": {
+   "en": "get",
+   "tr": "almak • elde etmek"
+  },
+  "present": {
+   "en": "I get · he gets",
+   "tr": "ben alırım · o alır"
+  },
+  "continuous": {
+   "en": "he is getting",
+   "tr": "o alıyor"
+  },
+  "past": {
+   "en": "he got",
+   "tr": "o aldı"
+  },
+  "perfect": {
+   "en": "he has got",
+   "tr": "o aldı"
+  },
+  "future": {
+   "en": "he will get",
+   "tr": "o alacak"
+  },
+  "participle": {
+   "en": "got",
+   "tr": "alınmış"
+  }
+ },
+ {
+  "id": "a1:223",
+  "infinitive": {
+   "en": "give",
+   "tr": "vermek"
+  },
+  "present": {
+   "en": "I give · he gives",
+   "tr": "ben veririm · o verir"
+  },
+  "continuous": {
+   "en": "he is giving",
+   "tr": "o veriyor"
+  },
+  "past": {
+   "en": "he gave",
+   "tr": "o verdi"
+  },
+  "perfect": {
+   "en": "he has given",
+   "tr": "o verdi"
+  },
+  "future": {
+   "en": "he will give",
+   "tr": "o verecek"
+  },
+  "participle": {
+   "en": "given",
+   "tr": "verilmiş"
+  }
+ },
+ {
+  "id": "a1:227",
+  "infinitive": {
+   "en": "go",
+   "tr": "gitmek"
+  },
+  "present": {
+   "en": "I go · he goes",
+   "tr": "ben giderim · o gider"
+  },
+  "continuous": {
+   "en": "he is going",
+   "tr": "o gidiyor"
+  },
+  "past": {
+   "en": "he went",
+   "tr": "o gitti"
+  },
+  "perfect": {
+   "en": "he has gone",
+   "tr": "o gitti"
+  },
+  "future": {
+   "en": "he will go",
+   "tr": "o gidecek"
+  },
+  "participle": {
+   "en": "gone",
+   "tr": "gitmiş"
+  }
+ },
+ {
+  "id": "b1:1817",
+  "infinitive": {
+   "en": "grind",
+   "tr": "öğütmek"
+  },
+  "present": {
+   "en": "I grind · he grinds",
+   "tr": "ben öğütürüm · o öğütür"
+  },
+  "continuous": {
+   "en": "he is grinding",
+   "tr": "o öğütüyor"
+  },
+  "past": {
+   "en": "he ground",
+   "tr": "o öğüttü"
+  },
+  "perfect": {
+   "en": "he has ground",
+   "tr": "o öğüttü"
+  },
+  "future": {
+   "en": "he will grind",
+   "tr": "o öğütecek"
+  },
+  "participle": {
+   "en": "ground",
+   "tr": "öğütülmüş"
+  }
+ },
+ {
+  "id": "a2:1547",
+  "infinitive": {
+   "en": "grow",
+   "tr": "büyümek • yetişmek"
+  },
+  "present": {
+   "en": "I grow · he grows",
+   "tr": "ben büyürüm · o büyür"
+  },
+  "continuous": {
+   "en": "he is growing",
+   "tr": "o büyüyor"
+  },
+  "past": {
+   "en": "he grew",
+   "tr": "o büyüdü"
+  },
+  "perfect": {
+   "en": "he has grown",
+   "tr": "o büyüdü"
+  },
+  "future": {
+   "en": "he will grow",
+   "tr": "o büyüyecek"
+  },
+  "participle": {
+   "en": "grown",
+   "tr": "büyümüş"
+  }
+ },
+ {
+  "id": "a2:631",
+  "infinitive": {
+   "en": "hang",
+   "tr": "asılı durmak • asmak"
+  },
+  "present": {
+   "en": "I hang · he hangs",
+   "tr": "ben asılı dururum · o asılı durur"
+  },
+  "continuous": {
+   "en": "he is hanging",
+   "tr": "o asılı duruyor"
+  },
+  "past": {
+   "en": "he hung",
+   "tr": "o asılı durdu"
+  },
+  "perfect": {
+   "en": "he has hung",
+   "tr": "o asılı durdu"
+  },
+  "future": {
+   "en": "he will hang",
+   "tr": "o asılı duracak"
+  },
+  "participle": {
+   "en": "hung",
+   "tr": "asılı durmuş"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "hear",
+   "tr": "duymak • işitmek"
+  },
+  "present": {
+   "en": "I hear · he hears",
+   "tr": "ben duyarım · o duyar"
+  },
+  "continuous": {
+   "en": "",
+   "tr": ""
+  },
+  "past": {
+   "en": "he heard",
+   "tr": "o duydu"
+  },
+  "perfect": {
+   "en": "he has heard",
+   "tr": "o duydu"
+  },
+  "future": {
+   "en": "he will hear",
+   "tr": "o duyacak"
+  },
+  "participle": {
+   "en": "heard",
+   "tr": "duyulmuş"
+  }
+ },
+ {
+  "id": "a2:1525",
+  "infinitive": {
+   "en": "hide",
+   "tr": "saklamak • saklanmak"
+  },
+  "present": {
+   "en": "I hide · he hides",
+   "tr": "ben saklarım · o saklar"
+  },
+  "continuous": {
+   "en": "he is hiding",
+   "tr": "o saklıyor"
+  },
+  "past": {
+   "en": "he hid",
+   "tr": "o sakladı"
+  },
+  "perfect": {
+   "en": "he has hidden",
+   "tr": "o sakladı"
+  },
+  "future": {
+   "en": "he will hide",
+   "tr": "o saklayacak"
+  },
+  "participle": {
+   "en": "hidden",
+   "tr": "saklanmış"
+  }
+ },
+ {
+  "id": "a2:1225",
+  "infinitive": {
+   "en": "hit",
+   "tr": "vurmak • isabet etmek"
+  },
+  "present": {
+   "en": "I hit · he hits",
+   "tr": "ben vururum · o vurur"
+  },
+  "continuous": {
+   "en": "he is hitting",
+   "tr": "o vuruyor"
+  },
+  "past": {
+   "en": "he hit",
+   "tr": "o vurdu"
+  },
+  "perfect": {
+   "en": "he has hit",
+   "tr": "o vurdu"
+  },
+  "future": {
+   "en": "he will hit",
+   "tr": "o vuracak"
+  },
+  "participle": {
+   "en": "hit",
+   "tr": "vurulmuş"
+  }
+ },
+ {
+  "id": "a1:265",
+  "infinitive": {
+   "en": "hold",
+   "tr": "tutmak"
+  },
+  "present": {
+   "en": "I hold · he holds",
+   "tr": "ben tutarım · o tutar"
+  },
+  "continuous": {
+   "en": "he is holding",
+   "tr": "o tutuyor"
+  },
+  "past": {
+   "en": "he held",
+   "tr": "o tuttu"
+  },
+  "perfect": {
+   "en": "he has held",
+   "tr": "o tuttu"
+  },
+  "future": {
+   "en": "he will hold",
+   "tr": "o tutacak"
+  },
+  "participle": {
+   "en": "held",
+   "tr": "tutulmuş"
+  }
+ },
+ {
+  "id": "a2:1569",
+  "infinitive": {
+   "en": "hurt",
+   "tr": "incitmek • acımak"
+  },
+  "present": {
+   "en": "I hurt · he hurts",
+   "tr": "ben incitirim · o incitir"
+  },
+  "continuous": {
+   "en": "he is hurting",
+   "tr": "o incitiyor"
+  },
+  "past": {
+   "en": "he hurt",
+   "tr": "o incitti"
+  },
+  "perfect": {
+   "en": "he has hurt",
+   "tr": "o incitti"
+  },
+  "future": {
+   "en": "he will hurt",
+   "tr": "o incitecek"
+  },
+  "participle": {
+   "en": "hurt",
+   "tr": "incitilmiş"
+  }
+ },
+ {
+  "id": "a2:221",
+  "infinitive": {
+   "en": "keep",
+   "tr": "saklamak • tutmak"
+  },
+  "present": {
+   "en": "I keep · he keeps",
+   "tr": "ben saklarım · o saklar"
+  },
+  "continuous": {
+   "en": "he is keeping",
+   "tr": "o saklıyor"
+  },
+  "past": {
+   "en": "he kept",
+   "tr": "o sakladı"
+  },
+  "perfect": {
+   "en": "he has kept",
+   "tr": "o sakladı"
+  },
+  "future": {
+   "en": "he will keep",
+   "tr": "o saklayacak"
+  },
+  "participle": {
+   "en": "kept",
+   "tr": "saklanmış"
+  }
+ },
+ {
+  "id": "a2:822",
+  "infinitive": {
+   "en": "kneel",
+   "tr": "diz çökmek"
+  },
+  "present": {
+   "en": "I kneel · he kneels",
+   "tr": "ben diz çökerim · o diz çöker"
+  },
+  "continuous": {
+   "en": "he is kneeling",
+   "tr": "o diz çöküyor"
+  },
+  "past": {
+   "en": "he knelt",
+   "tr": "o diz çöktü"
+  },
+  "perfect": {
+   "en": "he has knelt",
+   "tr": "o diz çöktü"
+  },
+  "future": {
+   "en": "he will kneel",
+   "tr": "o diz çökecek"
+  },
+  "participle": {
+   "en": "knelt",
+   "tr": "diz çökmüş"
+  }
+ },
+ {
+  "id": "a1:311",
+  "infinitive": {
+   "en": "know",
+   "tr": "bilmek • tanımak"
+  },
+  "present": {
+   "en": "I know · he knows",
+   "tr": "ben bilirim · o bilir"
+  },
+  "continuous": {
+   "en": "",
+   "tr": ""
+  },
+  "past": {
+   "en": "he knew",
+   "tr": "o biliyordu"
+  },
+  "perfect": {
+   "en": "he has known",
+   "tr": "o biliyordu"
+  },
+  "future": {
+   "en": "he will know",
+   "tr": "o bilecek"
+  },
+  "participle": {
+   "en": "known",
+   "tr": "bilinmiş"
+  }
+ },
+ {
+  "id": "a2:889",
+  "infinitive": {
+   "en": "lay",
+   "tr": "koymak • yatırmak"
+  },
+  "present": {
+   "en": "I lay · he lays",
+   "tr": "ben koyarım · o koyar"
+  },
+  "continuous": {
+   "en": "he is laying",
+   "tr": "o koyuyor"
+  },
+  "past": {
+   "en": "he laid",
+   "tr": "o koydu"
+  },
+  "perfect": {
+   "en": "he has laid",
+   "tr": "o koydu"
+  },
+  "future": {
+   "en": "he will lay",
+   "tr": "o koyacak"
+  },
+  "participle": {
+   "en": "laid",
+   "tr": "konulmuş"
+  }
+ },
+ {
+  "id": "a2:539",
+  "infinitive": {
+   "en": "lead",
+   "tr": "yönetmek • yol göstermek"
+  },
+  "present": {
+   "en": "I lead · he leads",
+   "tr": "ben yönetirim · o yönetir"
+  },
+  "continuous": {
+   "en": "he is leading",
+   "tr": "o yönetiyor"
+  },
+  "past": {
+   "en": "he led",
+   "tr": "o yönetti"
+  },
+  "perfect": {
+   "en": "he has led",
+   "tr": "o yönetti"
+  },
+  "future": {
+   "en": "he will lead",
+   "tr": "o yönetecek"
+  },
+  "participle": {
+   "en": "led",
+   "tr": "yönetilmiş"
+  }
+ },
+ {
+  "id": "b1:120",
+  "infinitive": {
+   "en": "lean",
+   "tr": "yaslanmak • dayamak"
+  },
+  "present": {
+   "en": "I lean · he leans",
+   "tr": "ben yaslanırım · o yaslanır"
+  },
+  "continuous": {
+   "en": "he is leaning",
+   "tr": "o yaslanıyor"
+  },
+  "past": {
+   "en": "he leaned / leant",
+   "tr": "o yaslandı"
+  },
+  "perfect": {
+   "en": "he has leaned / leant",
+   "tr": "o yaslandı"
+  },
+  "future": {
+   "en": "he will lean",
+   "tr": "o yaslanacak"
+  },
+  "participle": {
+   "en": "leaned / leant",
+   "tr": "yaslanmış"
+  }
+ },
+ {
+  "id": "a1:4",
+  "infinitive": {
+   "en": "learn",
+   "tr": "öğrenmek"
+  },
+  "present": {
+   "en": "I learn · he learns",
+   "tr": "ben öğrenirim · o öğrenir"
+  },
+  "continuous": {
+   "en": "he is learning",
+   "tr": "o öğreniyor"
+  },
+  "past": {
+   "en": "he learnt / learned",
+   "tr": "o öğrendi"
+  },
+  "perfect": {
+   "en": "he has learnt / learned",
+   "tr": "o öğrendi"
+  },
+  "future": {
+   "en": "he will learn",
+   "tr": "o öğrenecek"
+  },
+  "participle": {
+   "en": "learnt / learned",
+   "tr": "öğrenilmiş"
+  }
+ },
+ {
+  "id": "a2:2",
+  "infinitive": {
+   "en": "leave",
+   "tr": "ayrılmak • bırakmak"
+  },
+  "present": {
+   "en": "I leave · he leaves",
+   "tr": "ben ayrılırım · o ayrılır"
+  },
+  "continuous": {
+   "en": "he is leaving",
+   "tr": "o ayrılıyor"
+  },
+  "past": {
+   "en": "he left",
+   "tr": "o ayrıldı"
+  },
+  "perfect": {
+   "en": "he has left",
+   "tr": "o ayrıldı"
+  },
+  "future": {
+   "en": "he will leave",
+   "tr": "o ayrılacak"
+  },
+  "participle": {
+   "en": "left",
+   "tr": "ayrılmış"
+  }
+ },
+ {
+  "id": "a2:877",
+  "infinitive": {
+   "en": "lend",
+   "tr": "ödünç vermek"
+  },
+  "present": {
+   "en": "I lend · he lends",
+   "tr": "ben ödünç veririm · o ödünç verir"
+  },
+  "continuous": {
+   "en": "he is lending",
+   "tr": "o ödünç veriyor"
+  },
+  "past": {
+   "en": "he lent",
+   "tr": "o ödünç verdi"
+  },
+  "perfect": {
+   "en": "he has lent",
+   "tr": "o ödünç verdi"
+  },
+  "future": {
+   "en": "he will lend",
+   "tr": "o ödünç verecek"
+  },
+  "participle": {
+   "en": "lent",
+   "tr": "ödünç verilmiş"
+  }
+ },
+ {
+  "id": "a1:356",
+  "infinitive": {
+   "en": "let",
+   "tr": "izin vermek • bırakmak"
+  },
+  "present": {
+   "en": "I let · he lets",
+   "tr": "ben izin veririm · o izin verir"
+  },
+  "continuous": {
+   "en": "he is letting",
+   "tr": "o izin veriyor"
+  },
+  "past": {
+   "en": "he let",
+   "tr": "o izin verdi"
+  },
+  "perfect": {
+   "en": "he has let",
+   "tr": "o izin verdi"
+  },
+  "future": {
+   "en": "he will let",
+   "tr": "o izin verecek"
+  },
+  "participle": {
+   "en": "let",
+   "tr": "izin verilmiş"
+  }
+ },
+ {
+  "id": "a1:377",
+  "infinitive": {
+   "en": "lie",
+   "tr": "yatmak • bulunmak"
+  },
+  "present": {
+   "en": "I lie · he lies",
+   "tr": "ben yatarım · o yatar"
+  },
+  "continuous": {
+   "en": "he is lying",
+   "tr": "o yatıyor"
+  },
+  "past": {
+   "en": "he lay",
+   "tr": "o yattı"
+  },
+  "perfect": {
+   "en": "he has lain",
+   "tr": "o yattı"
+  },
+  "future": {
+   "en": "he will lie",
+   "tr": "o yatacak"
+  },
+  "participle": {
+   "en": "lain",
+   "tr": "yatmış"
+  }
+ },
+ {
+  "id": "a2:75",
+  "infinitive": {
+   "en": "light",
+   "tr": "yakmak • tutuşturmak"
+  },
+  "present": {
+   "en": "I light · he lights",
+   "tr": "ben yakarım · o yakar"
+  },
+  "continuous": {
+   "en": "he is lighting",
+   "tr": "o yakıyor"
+  },
+  "past": {
+   "en": "he lit",
+   "tr": "o yaktı"
+  },
+  "perfect": {
+   "en": "he has lit",
+   "tr": "o yaktı"
+  },
+  "future": {
+   "en": "he will light",
+   "tr": "o yakacak"
+  },
+  "participle": {
+   "en": "lit",
+   "tr": "yakılmış"
+  }
+ },
+ {
+  "id": "a1:620",
+  "infinitive": {
+   "en": "lose",
+   "tr": "kaybetmek"
+  },
+  "present": {
+   "en": "I lose · he loses",
+   "tr": "ben kaybederim · o kaybeder"
+  },
+  "continuous": {
+   "en": "he is losing",
+   "tr": "o kaybediyor"
+  },
+  "past": {
+   "en": "he lost",
+   "tr": "o kaybetti"
+  },
+  "perfect": {
+   "en": "he has lost",
+   "tr": "o kaybetti"
+  },
+  "future": {
+   "en": "he will lose",
+   "tr": "o kaybedecek"
+  },
+  "participle": {
+   "en": "lost",
+   "tr": "kaybedilmiş"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "make",
+   "tr": "yapmak • üretmek"
+  },
+  "present": {
+   "en": "I make · he makes",
+   "tr": "ben yaparım · o yapar"
+  },
+  "continuous": {
+   "en": "he is making",
+   "tr": "o yapıyor"
+  },
+  "past": {
+   "en": "he made",
+   "tr": "o yaptı"
+  },
+  "perfect": {
+   "en": "he has made",
+   "tr": "o yaptı"
+  },
+  "future": {
+   "en": "he will make",
+   "tr": "o yapacak"
+  },
+  "participle": {
+   "en": "made",
+   "tr": "yapılmış"
+  }
+ },
+ {
+  "id": "a1:75",
+  "infinitive": {
+   "en": "mean",
+   "tr": "kastetmek • anlamına gelmek"
+  },
+  "present": {
+   "en": "I mean · he means",
+   "tr": "ben kastederim · o kasteder"
+  },
+  "continuous": {
+   "en": "",
+   "tr": ""
+  },
+  "past": {
+   "en": "he meant",
+   "tr": "o kastetti"
+  },
+  "perfect": {
+   "en": "he has meant",
+   "tr": "o kastetti"
+  },
+  "future": {
+   "en": "he will mean",
+   "tr": "o kastedecek"
+  },
+  "participle": {
+   "en": "meant",
+   "tr": "kastedilmiş"
+  }
+ },
+ {
+  "id": "a2:1300",
+  "infinitive": {
+   "en": "meet",
+   "tr": "buluşmak • karşılaşmak"
+  },
+  "present": {
+   "en": "I meet · he meets",
+   "tr": "ben buluşurum · o buluşur"
+  },
+  "continuous": {
+   "en": "he is meeting",
+   "tr": "o buluşuyor"
+  },
+  "past": {
+   "en": "he met",
+   "tr": "o buluştu"
+  },
+  "perfect": {
+   "en": "he has met",
+   "tr": "o buluştu"
+  },
+  "future": {
+   "en": "he will meet",
+   "tr": "o buluşacak"
+  },
+  "participle": {
+   "en": "met",
+   "tr": "buluşmuş"
+  }
+ },
+ {
+  "id": "b1:1396",
+  "infinitive": {
+   "en": "mislead",
+   "tr": "yanıltmak"
+  },
+  "present": {
+   "en": "I mislead · he misleads",
+   "tr": "ben yanıltırım · o yanıltır"
+  },
+  "continuous": {
+   "en": "he is misleading",
+   "tr": "o yanıltıyor"
+  },
+  "past": {
+   "en": "he misled",
+   "tr": "o yanılttı"
+  },
+  "perfect": {
+   "en": "he has misled",
+   "tr": "o yanılttı"
+  },
+  "future": {
+   "en": "he will mislead",
+   "tr": "o yanıltacak"
+  },
+  "participle": {
+   "en": "misled",
+   "tr": "yanıltılmış"
+  }
+ },
+ {
+  "id": "b1:1816",
+  "infinitive": {
+   "en": "mow",
+   "tr": "biçmek"
+  },
+  "present": {
+   "en": "I mow · he mows",
+   "tr": "ben biçerim · o biçer"
+  },
+  "continuous": {
+   "en": "he is mowing",
+   "tr": "o biçiyor"
+  },
+  "past": {
+   "en": "he mowed",
+   "tr": "o biçti"
+  },
+  "perfect": {
+   "en": "he has mown / mowed",
+   "tr": "o biçti"
+  },
+  "future": {
+   "en": "he will mow",
+   "tr": "o biçecek"
+  },
+  "participle": {
+   "en": "mown / mowed",
+   "tr": "biçilmiş"
+  }
+ },
+ {
+  "id": "b1:2958",
+  "infinitive": {
+   "en": "overcome",
+   "tr": "aşmak • üstesinden gelmek"
+  },
+  "present": {
+   "en": "I overcome · he overcomes",
+   "tr": "ben aşarım · o aşar"
+  },
+  "continuous": {
+   "en": "he is overcoming",
+   "tr": "o aşıyor"
+  },
+  "past": {
+   "en": "he overcame",
+   "tr": "o aştı"
+  },
+  "perfect": {
+   "en": "he has overcome",
+   "tr": "o aştı"
+  },
+  "future": {
+   "en": "he will overcome",
+   "tr": "o aşacak"
+  },
+  "participle": {
+   "en": "overcome",
+   "tr": "aşılmış"
+  }
+ },
+ {
+  "id": "b1:3101",
+  "infinitive": {
+   "en": "oversleep",
+   "tr": "uyuyakalmak"
+  },
+  "present": {
+   "en": "I oversleep · he oversleeps",
+   "tr": "ben uyuyakalırım · o uyuyakalır"
+  },
+  "continuous": {
+   "en": "he is oversleeping",
+   "tr": "o uyuyakalıyor"
+  },
+  "past": {
+   "en": "he overslept",
+   "tr": "o uyuyakaldı"
+  },
+  "perfect": {
+   "en": "he has overslept",
+   "tr": "o uyuyakaldı"
+  },
+  "future": {
+   "en": "he will oversleep",
+   "tr": "o uyuyakalacak"
+  },
+  "participle": {
+   "en": "overslept",
+   "tr": "uyuyakalmış"
+  }
+ },
+ {
+  "id": "b1:2948",
+  "infinitive": {
+   "en": "overtake",
+   "tr": "sollamak • geçmek"
+  },
+  "present": {
+   "en": "I overtake · he overtakes",
+   "tr": "ben sollarım · o sollar"
+  },
+  "continuous": {
+   "en": "he is overtaking",
+   "tr": "o solluyor"
+  },
+  "past": {
+   "en": "he overtook",
+   "tr": "o solladı"
+  },
+  "perfect": {
+   "en": "he has overtaken",
+   "tr": "o solladı"
+  },
+  "future": {
+   "en": "he will overtake",
+   "tr": "o sollayacak"
+  },
+  "participle": {
+   "en": "overtaken",
+   "tr": "sollanmış"
+  }
+ },
+ {
+  "id": "a1:778",
+  "infinitive": {
+   "en": "pay",
+   "tr": "ödemek"
+  },
+  "present": {
+   "en": "I pay · he pays",
+   "tr": "ben öderim · o öder"
+  },
+  "continuous": {
+   "en": "he is paying",
+   "tr": "o ödüyor"
+  },
+  "past": {
+   "en": "he paid",
+   "tr": "o ödedi"
+  },
+  "perfect": {
+   "en": "he has paid",
+   "tr": "o ödedi"
+  },
+  "future": {
+   "en": "he will pay",
+   "tr": "o ödeyecek"
+  },
+  "participle": {
+   "en": "paid",
+   "tr": "ödenmiş"
+  }
+ },
+ {
+  "id": "b1:424",
+  "infinitive": {
+   "en": "prove",
+   "tr": "kanıtlamak"
+  },
+  "present": {
+   "en": "I prove · he proves",
+   "tr": "ben kanıtlarım · o kanıtlar"
+  },
+  "continuous": {
+   "en": "he is proving",
+   "tr": "o kanıtlıyor"
+  },
+  "past": {
+   "en": "he proved",
+   "tr": "o kanıtladı"
+  },
+  "perfect": {
+   "en": "he has proved / proven",
+   "tr": "o kanıtladı"
+  },
+  "future": {
+   "en": "he will prove",
+   "tr": "o kanıtlayacak"
+  },
+  "participle": {
+   "en": "proved / proven",
+   "tr": "kanıtlanmış"
+  }
+ },
+ {
+  "id": "a1:363",
+  "infinitive": {
+   "en": "put",
+   "tr": "koymak"
+  },
+  "present": {
+   "en": "I put · he puts",
+   "tr": "ben koyarım · o koyar"
+  },
+  "continuous": {
+   "en": "he is putting",
+   "tr": "o koyuyor"
+  },
+  "past": {
+   "en": "he put",
+   "tr": "o koydu"
+  },
+  "perfect": {
+   "en": "he has put",
+   "tr": "o koydu"
+  },
+  "future": {
+   "en": "he will put",
+   "tr": "o koyacak"
+  },
+  "participle": {
+   "en": "put",
+   "tr": "konulmuş"
+  }
+ },
+ {
+  "id": "a1:369",
+  "infinitive": {
+   "en": "read",
+   "tr": "okumak"
+  },
+  "present": {
+   "en": "I read · he reads",
+   "tr": "ben okurum · o okur"
+  },
+  "continuous": {
+   "en": "he is reading",
+   "tr": "o okuyor"
+  },
+  "past": {
+   "en": "he read",
+   "tr": "o okudu"
+  },
+  "perfect": {
+   "en": "he has read",
+   "tr": "o okudu"
+  },
+  "future": {
+   "en": "he will read",
+   "tr": "o okuyacak"
+  },
+  "participle": {
+   "en": "read",
+   "tr": "okunmuş"
+  }
+ },
+ {
+  "id": "a2:1150",
+  "infinitive": {
+   "en": "ride",
+   "tr": "ata binmek • bisiklete binmek"
+  },
+  "present": {
+   "en": "I ride · he rides",
+   "tr": "ben ata binerim · o ata biner"
+  },
+  "continuous": {
+   "en": "he is riding",
+   "tr": "o ata biniyor"
+  },
+  "past": {
+   "en": "he rode",
+   "tr": "o ata bindi"
+  },
+  "perfect": {
+   "en": "he has ridden",
+   "tr": "o ata bindi"
+  },
+  "future": {
+   "en": "he will ride",
+   "tr": "o ata binecek"
+  },
+  "participle": {
+   "en": "ridden",
+   "tr": "ata binmiş"
+  }
+ },
+ {
+  "id": "a2:817",
+  "infinitive": {
+   "en": "ring",
+   "tr": "zil çalmak • telefon etmek"
+  },
+  "present": {
+   "en": "I ring · he rings",
+   "tr": "ben zil çalarım · o zil çalar"
+  },
+  "continuous": {
+   "en": "he is ringing",
+   "tr": "o zil çalıyor"
+  },
+  "past": {
+   "en": "he rang",
+   "tr": "o zil çaldı"
+  },
+  "perfect": {
+   "en": "he has rung",
+   "tr": "o zil çaldı"
+  },
+  "future": {
+   "en": "he will ring",
+   "tr": "o zil çalacak"
+  },
+  "participle": {
+   "en": "rung",
+   "tr": "zil çalmış"
+  }
+ },
+ {
+  "id": "a2:116",
+  "infinitive": {
+   "en": "rise",
+   "tr": "yükselmek • doğmak"
+  },
+  "present": {
+   "en": "I rise · he rises",
+   "tr": "ben yükselirim · o yükselir"
+  },
+  "continuous": {
+   "en": "he is rising",
+   "tr": "o yükseliyor"
+  },
+  "past": {
+   "en": "he rose",
+   "tr": "o yükseldi"
+  },
+  "perfect": {
+   "en": "he has risen",
+   "tr": "o yükseldi"
+  },
+  "future": {
+   "en": "he will rise",
+   "tr": "o yükselecek"
+  },
+  "participle": {
+   "en": "risen",
+   "tr": "yükselmiş"
+  }
+ },
+ {
+  "id": "a1:357",
+  "infinitive": {
+   "en": "run",
+   "tr": "koşmak • çalışmak"
+  },
+  "present": {
+   "en": "I run · he runs",
+   "tr": "ben koşarım · o koşar"
+  },
+  "continuous": {
+   "en": "he is running",
+   "tr": "o koşuyor"
+  },
+  "past": {
+   "en": "he ran",
+   "tr": "o koştu"
+  },
+  "perfect": {
+   "en": "he has run",
+   "tr": "o koştu"
+  },
+  "future": {
+   "en": "he will run",
+   "tr": "o koşacak"
+  },
+  "participle": {
+   "en": "run",
+   "tr": "koşmuş"
+  }
+ },
+ {
+  "id": "a1:505",
+  "infinitive": {
+   "en": "say",
+   "tr": "söylemek • demek"
+  },
+  "present": {
+   "en": "I say · he says",
+   "tr": "ben söylerim · o söyler"
+  },
+  "continuous": {
+   "en": "he is saying",
+   "tr": "o söylüyor"
+  },
+  "past": {
+   "en": "he said",
+   "tr": "o söyledi"
+  },
+  "perfect": {
+   "en": "he has said",
+   "tr": "o söyledi"
+  },
+  "future": {
+   "en": "he will say",
+   "tr": "o söyleyecek"
+  },
+  "participle": {
+   "en": "said",
+   "tr": "söylenmiş"
+  }
+ },
+ {
+  "id": "a1:539",
+  "infinitive": {
+   "en": "see",
+   "tr": "görmek"
+  },
+  "present": {
+   "en": "I see · he sees",
+   "tr": "ben görürüm · o görür"
+  },
+  "continuous": {
+   "en": "",
+   "tr": ""
+  },
+  "past": {
+   "en": "he saw",
+   "tr": "o gördü"
+  },
+  "perfect": {
+   "en": "he has seen",
+   "tr": "o gördü"
+  },
+  "future": {
+   "en": "he will see",
+   "tr": "o görecek"
+  },
+  "participle": {
+   "en": "seen",
+   "tr": "görülmüş"
+  }
+ },
+ {
+  "id": "a1:619",
+  "infinitive": {
+   "en": "sell",
+   "tr": "satmak"
+  },
+  "present": {
+   "en": "I sell · he sells",
+   "tr": "ben satarım · o satar"
+  },
+  "continuous": {
+   "en": "he is selling",
+   "tr": "o satıyor"
+  },
+  "past": {
+   "en": "he sold",
+   "tr": "o sattı"
+  },
+  "perfect": {
+   "en": "he has sold",
+   "tr": "o sattı"
+  },
+  "future": {
+   "en": "he will sell",
+   "tr": "o satacak"
+  },
+  "participle": {
+   "en": "sold",
+   "tr": "satılmış"
+  }
+ },
+ {
+  "id": "a1:511",
+  "infinitive": {
+   "en": "send",
+   "tr": "göndermek"
+  },
+  "present": {
+   "en": "I send · he sends",
+   "tr": "ben gönderirim · o gönderir"
+  },
+  "continuous": {
+   "en": "he is sending",
+   "tr": "o gönderiyor"
+  },
+  "past": {
+   "en": "he sent",
+   "tr": "o gönderdi"
+  },
+  "perfect": {
+   "en": "he has sent",
+   "tr": "o gönderdi"
+  },
+  "future": {
+   "en": "he will send",
+   "tr": "o gönderecek"
+  },
+  "participle": {
+   "en": "sent",
+   "tr": "gönderilmiş"
+  }
+ },
+ {
+  "id": "b1:892",
+  "infinitive": {
+   "en": "set",
+   "tr": "belirlemek • ayarlamak"
+  },
+  "present": {
+   "en": "I set · he sets",
+   "tr": "ben belirlerim · o belirler"
+  },
+  "continuous": {
+   "en": "he is setting",
+   "tr": "o belirliyor"
+  },
+  "past": {
+   "en": "he set",
+   "tr": "o belirledi"
+  },
+  "perfect": {
+   "en": "he has set",
+   "tr": "o belirledi"
+  },
+  "future": {
+   "en": "he will set",
+   "tr": "o belirleyecek"
+  },
+  "participle": {
+   "en": "set",
+   "tr": "belirlenmiş"
+  }
+ },
+ {
+  "id": "a2:991",
+  "infinitive": {
+   "en": "sew",
+   "tr": "dikmek"
+  },
+  "present": {
+   "en": "I sew · he sews",
+   "tr": "ben dikerim · o diker"
+  },
+  "continuous": {
+   "en": "he is sewing",
+   "tr": "o dikiyor"
+  },
+  "past": {
+   "en": "he sewed",
+   "tr": "o dikti"
+  },
+  "perfect": {
+   "en": "he has sewn / sewed",
+   "tr": "o dikti"
+  },
+  "future": {
+   "en": "he will sew",
+   "tr": "o dikecek"
+  },
+  "participle": {
+   "en": "sewn / sewed",
+   "tr": "dikilmiş"
+  }
+ },
+ {
+  "id": "b1:2530",
+  "infinitive": {
+   "en": "shake",
+   "tr": "sallamak • çalkalamak"
+  },
+  "present": {
+   "en": "I shake · he shakes",
+   "tr": "ben sallarım · o sallar"
+  },
+  "continuous": {
+   "en": "he is shaking",
+   "tr": "o sallıyor"
+  },
+  "past": {
+   "en": "he shook",
+   "tr": "o salladı"
+  },
+  "perfect": {
+   "en": "he has shaken",
+   "tr": "o salladı"
+  },
+  "future": {
+   "en": "he will shake",
+   "tr": "o sallayacak"
+  },
+  "participle": {
+   "en": "shaken",
+   "tr": "sallanmış"
+  }
+ },
+ {
+  "id": "a2:1214",
+  "infinitive": {
+   "en": "shine",
+   "tr": "parlamak"
+  },
+  "present": {
+   "en": "it shines",
+   "tr": "o parlar"
+  },
+  "continuous": {
+   "en": "it is shining",
+   "tr": "o parlıyor"
+  },
+  "past": {
+   "en": "it shone",
+   "tr": "o parladı"
+  },
+  "perfect": {
+   "en": "it has shone",
+   "tr": "o parladı"
+  },
+  "future": {
+   "en": "it will shine",
+   "tr": "o parlayacak"
+  },
+  "participle": {
+   "en": "shone",
+   "tr": "parlamış"
+  }
+ },
+ {
+  "id": "a2:1219",
+  "infinitive": {
+   "en": "shoot",
+   "tr": "ateş etmek • vurmak"
+  },
+  "present": {
+   "en": "I shoot · he shoots",
+   "tr": "ben ateş ederim · o ateş eder"
+  },
+  "continuous": {
+   "en": "he is shooting",
+   "tr": "o ateş ediyor"
+  },
+  "past": {
+   "en": "he shot",
+   "tr": "o ateş etti"
+  },
+  "perfect": {
+   "en": "he has shot",
+   "tr": "o ateş etti"
+  },
+  "future": {
+   "en": "he will shoot",
+   "tr": "o ateş edecek"
+  },
+  "participle": {
+   "en": "shot",
+   "tr": "ateş etmiş"
+  }
+ },
+ {
+  "id": "a2:1755",
+  "infinitive": {
+   "en": "show",
+   "tr": "göstermek"
+  },
+  "present": {
+   "en": "I show · he shows",
+   "tr": "ben gösteririm · o gösterir"
+  },
+  "continuous": {
+   "en": "he is showing",
+   "tr": "o gösteriyor"
+  },
+  "past": {
+   "en": "he showed",
+   "tr": "o gösterdi"
+  },
+  "perfect": {
+   "en": "he has shown / showed",
+   "tr": "o gösterdi"
+  },
+  "future": {
+   "en": "he will show",
+   "tr": "o gösterecek"
+  },
+  "participle": {
+   "en": "shown / showed",
+   "tr": "gösterilmiş"
+  }
+ },
+ {
+  "id": "b2:549",
+  "infinitive": {
+   "en": "shrink",
+   "tr": "küçülmek • çekmek"
+  },
+  "present": {
+   "en": "it shrinks",
+   "tr": "o küçülür"
+  },
+  "continuous": {
+   "en": "it is shrinking",
+   "tr": "o küçülüyor"
+  },
+  "past": {
+   "en": "it shrank",
+   "tr": "o küçüldü"
+  },
+  "perfect": {
+   "en": "it has shrunk",
+   "tr": "o küçüldü"
+  },
+  "future": {
+   "en": "it will shrink",
+   "tr": "o küçülecek"
+  },
+  "participle": {
+   "en": "shrunk",
+   "tr": "küçülmüş"
+  }
+ },
+ {
+  "id": "a1:673",
+  "infinitive": {
+   "en": "shut",
+   "tr": "kapatmak"
+  },
+  "present": {
+   "en": "I shut · he shuts",
+   "tr": "ben kapatırım · o kapatır"
+  },
+  "continuous": {
+   "en": "he is shutting",
+   "tr": "o kapatıyor"
+  },
+  "past": {
+   "en": "he shut",
+   "tr": "o kapattı"
+  },
+  "perfect": {
+   "en": "he has shut",
+   "tr": "o kapattı"
+  },
+  "future": {
+   "en": "he will shut",
+   "tr": "o kapatacak"
+  },
+  "participle": {
+   "en": "shut",
+   "tr": "kapatılmış"
+  }
+ },
+ {
+  "id": "a1:557",
+  "infinitive": {
+   "en": "sing",
+   "tr": "şarkı söylemek"
+  },
+  "present": {
+   "en": "I sing · he sings",
+   "tr": "ben şarkı söylerim · o şarkı söyler"
+  },
+  "continuous": {
+   "en": "he is singing",
+   "tr": "o şarkı söylüyor"
+  },
+  "past": {
+   "en": "he sang",
+   "tr": "o şarkı söyledi"
+  },
+  "perfect": {
+   "en": "he has sung",
+   "tr": "o şarkı söyledi"
+  },
+  "future": {
+   "en": "he will sing",
+   "tr": "o şarkı söyleyecek"
+  },
+  "participle": {
+   "en": "sung",
+   "tr": "şarkı söylemiş"
+  }
+ },
+ {
+  "id": "b1:2626",
+  "infinitive": {
+   "en": "sink",
+   "tr": "batmak"
+  },
+  "present": {
+   "en": "I sink · he sinks",
+   "tr": "ben batarım · o batar"
+  },
+  "continuous": {
+   "en": "he is sinking",
+   "tr": "o batıyor"
+  },
+  "past": {
+   "en": "he sank",
+   "tr": "o battı"
+  },
+  "perfect": {
+   "en": "he has sunk",
+   "tr": "o battı"
+  },
+  "future": {
+   "en": "he will sink",
+   "tr": "o batacak"
+  },
+  "participle": {
+   "en": "sunk",
+   "tr": "batmış"
+  }
+ },
+ {
+  "id": "a1:558",
+  "infinitive": {
+   "en": "sit",
+   "tr": "oturmak"
+  },
+  "present": {
+   "en": "I sit · he sits",
+   "tr": "ben otururum · o oturur"
+  },
+  "continuous": {
+   "en": "he is sitting",
+   "tr": "o oturuyor"
+  },
+  "past": {
+   "en": "he sat",
+   "tr": "o oturdu"
+  },
+  "perfect": {
+   "en": "he has sat",
+   "tr": "o oturdu"
+  },
+  "future": {
+   "en": "he will sit",
+   "tr": "o oturacak"
+  },
+  "participle": {
+   "en": "sat",
+   "tr": "oturmuş"
+  }
+ },
+ {
+  "id": "a1:512",
+  "infinitive": {
+   "en": "sleep",
+   "tr": "uyumak"
+  },
+  "present": {
+   "en": "I sleep · he sleeps",
+   "tr": "ben uyurum · o uyur"
+  },
+  "continuous": {
+   "en": "he is sleeping",
+   "tr": "o uyuyor"
+  },
+  "past": {
+   "en": "he slept",
+   "tr": "o uyudu"
+  },
+  "perfect": {
+   "en": "he has slept",
+   "tr": "o uyudu"
+  },
+  "future": {
+   "en": "he will sleep",
+   "tr": "o uyuyacak"
+  },
+  "participle": {
+   "en": "slept",
+   "tr": "uyumuş"
+  }
+ },
+ {
+  "id": "a2:1181",
+  "infinitive": {
+   "en": "slide",
+   "tr": "kaymak"
+  },
+  "present": {
+   "en": "I slide · he slides",
+   "tr": "ben kayarım · o kayar"
+  },
+  "continuous": {
+   "en": "he is sliding",
+   "tr": "o kayıyor"
+  },
+  "past": {
+   "en": "he slid",
+   "tr": "o kaydı"
+  },
+  "perfect": {
+   "en": "he has slid",
+   "tr": "o kaydı"
+  },
+  "future": {
+   "en": "he will slide",
+   "tr": "o kayacak"
+  },
+  "participle": {
+   "en": "slid",
+   "tr": "kaymış"
+  }
+ },
+ {
+  "id": "a2:1163",
+  "infinitive": {
+   "en": "smell",
+   "tr": "koklamak • kokmak"
+  },
+  "present": {
+   "en": "I smell · he smells",
+   "tr": "ben koklarım · o koklar"
+  },
+  "continuous": {
+   "en": "he is smelling",
+   "tr": "o kokluyor"
+  },
+  "past": {
+   "en": "he smelt / smelled",
+   "tr": "o kokladı"
+  },
+  "perfect": {
+   "en": "he has smelt / smelled",
+   "tr": "o kokladı"
+  },
+  "future": {
+   "en": "he will smell",
+   "tr": "o koklayacak"
+  },
+  "participle": {
+   "en": "smelt / smelled",
+   "tr": "koklanmış"
+  }
+ },
+ {
+  "id": "b1:2454",
+  "infinitive": {
+   "en": "sneak",
+   "tr": "gizlice sokulmak • sessizce ilerlemek"
+  },
+  "present": {
+   "en": "I sneak · he sneaks",
+   "tr": "ben gizlice sokulurum · o gizlice sokulur"
+  },
+  "continuous": {
+   "en": "he is sneaking",
+   "tr": "o gizlice sokuluyor"
+  },
+  "past": {
+   "en": "he sneaked",
+   "tr": "o gizlice sokuldu"
+  },
+  "perfect": {
+   "en": "he has sneaked",
+   "tr": "o gizlice sokuldu"
+  },
+  "future": {
+   "en": "he will sneak",
+   "tr": "o gizlice sokulacak"
+  },
+  "participle": {
+   "en": "sneaked",
+   "tr": "gizlice sokulmuş"
+  }
+ },
+ {
+  "id": "b1:2372",
+  "infinitive": {
+   "en": "sow",
+   "tr": "ekmek (tohum)"
+  },
+  "present": {
+   "en": "I sow · he sows",
+   "tr": "ben ekerim · o eker"
+  },
+  "continuous": {
+   "en": "he is sowing",
+   "tr": "o ekiyor"
+  },
+  "past": {
+   "en": "he sowed",
+   "tr": "o ekti"
+  },
+  "perfect": {
+   "en": "he has sown / sowed",
+   "tr": "o ekti"
+  },
+  "future": {
+   "en": "he will sow",
+   "tr": "o ekecek"
+  },
+  "participle": {
+   "en": "sown / sowed",
+   "tr": "ekilmiş"
+  }
+ },
+ {
+  "id": "a1:5",
+  "infinitive": {
+   "en": "speak",
+   "tr": "konuşmak"
+  },
+  "present": {
+   "en": "I speak · he speaks",
+   "tr": "ben konuşurum · o konuşur"
+  },
+  "continuous": {
+   "en": "he is speaking",
+   "tr": "o konuşuyor"
+  },
+  "past": {
+   "en": "he spoke",
+   "tr": "o konuştu"
+  },
+  "perfect": {
+   "en": "he has spoken",
+   "tr": "o konuştu"
+  },
+  "future": {
+   "en": "he will speak",
+   "tr": "o konuşacak"
+  },
+  "participle": {
+   "en": "spoken",
+   "tr": "konuşulmuş"
+  }
+ },
+ {
+  "id": "a1:717",
+  "infinitive": {
+   "en": "spell",
+   "tr": "harf harf söylemek"
+  },
+  "present": {
+   "en": "I spell · he spells",
+   "tr": "ben harf harf söylerim · o harf harf söyler"
+  },
+  "continuous": {
+   "en": "he is spelling",
+   "tr": "o harf harf söylüyor"
+  },
+  "past": {
+   "en": "he spelt / spelled",
+   "tr": "o harf harf söyledi"
+  },
+  "perfect": {
+   "en": "he has spelt / spelled",
+   "tr": "o harf harf söyledi"
+  },
+  "future": {
+   "en": "he will spell",
+   "tr": "o harf harf söyleyecek"
+  },
+  "participle": {
+   "en": "spelt / spelled",
+   "tr": "harf harf söylenmiş"
+  }
+ },
+ {
+  "id": "a2:1511",
+  "infinitive": {
+   "en": "spend",
+   "tr": "geçirmek • harcamak"
+  },
+  "present": {
+   "en": "I spend · he spends",
+   "tr": "ben geçiririm · o geçirir"
+  },
+  "continuous": {
+   "en": "he is spending",
+   "tr": "o geçiriyor"
+  },
+  "past": {
+   "en": "he spent",
+   "tr": "o geçirdi"
+  },
+  "perfect": {
+   "en": "he has spent",
+   "tr": "o geçirdi"
+  },
+  "future": {
+   "en": "he will spend",
+   "tr": "o geçirecek"
+  },
+  "participle": {
+   "en": "spent",
+   "tr": "geçirilmiş"
+  }
+ },
+ {
+  "id": "b1:2684",
+  "infinitive": {
+   "en": "spin",
+   "tr": "eğirmek • dönmek"
+  },
+  "present": {
+   "en": "I spin · he spins",
+   "tr": "ben eğiririm · o eğirir"
+  },
+  "continuous": {
+   "en": "he is spinning",
+   "tr": "o eğiriyor"
+  },
+  "past": {
+   "en": "he spun",
+   "tr": "o eğirdi"
+  },
+  "perfect": {
+   "en": "he has spun",
+   "tr": "o eğirdi"
+  },
+  "future": {
+   "en": "he will spin",
+   "tr": "o eğirecek"
+  },
+  "participle": {
+   "en": "spun",
+   "tr": "eğrilmiş"
+  }
+ },
+ {
+  "id": "b1:2707",
+  "infinitive": {
+   "en": "spit",
+   "tr": "tükürmek"
+  },
+  "present": {
+   "en": "I spit · he spits",
+   "tr": "ben tükürürüm · o tükürür"
+  },
+  "continuous": {
+   "en": "he is spitting",
+   "tr": "o tükürüyor"
+  },
+  "past": {
+   "en": "he spat",
+   "tr": "o tükürdü"
+  },
+  "perfect": {
+   "en": "he has spat",
+   "tr": "o tükürdü"
+  },
+  "future": {
+   "en": "he will spit",
+   "tr": "o tükürecek"
+  },
+  "participle": {
+   "en": "spat",
+   "tr": "tükürülmüş"
+  }
+ },
+ {
+  "id": "b1:2662",
+  "infinitive": {
+   "en": "split",
+   "tr": "yarmak • bölmek"
+  },
+  "present": {
+   "en": "I split · he splits",
+   "tr": "ben yararım · o yarar"
+  },
+  "continuous": {
+   "en": "he is splitting",
+   "tr": "o yarıyor"
+  },
+  "past": {
+   "en": "he split",
+   "tr": "o yardı"
+  },
+  "perfect": {
+   "en": "he has split",
+   "tr": "o yardı"
+  },
+  "future": {
+   "en": "he will split",
+   "tr": "o yaracak"
+  },
+  "participle": {
+   "en": "split",
+   "tr": "yarılmış"
+  }
+ },
+ {
+  "id": "b1:3055",
+  "infinitive": {
+   "en": "spoil",
+   "tr": "bozmak • mahvetmek"
+  },
+  "present": {
+   "en": "I spoil · he spoils",
+   "tr": "ben bozarım · o bozar"
+  },
+  "continuous": {
+   "en": "he is spoiling",
+   "tr": "o bozuyor"
+  },
+  "past": {
+   "en": "he spoilt / spoiled",
+   "tr": "o bozdu"
+  },
+  "perfect": {
+   "en": "he has spoilt / spoiled",
+   "tr": "o bozdu"
+  },
+  "future": {
+   "en": "he will spoil",
+   "tr": "o bozacak"
+  },
+  "participle": {
+   "en": "spoilt / spoiled",
+   "tr": "bozulmuş"
+  }
+ },
+ {
+  "id": "b1:3050",
+  "infinitive": {
+   "en": "spread",
+   "tr": "yaymak • yayılmak"
+  },
+  "present": {
+   "en": "I spread · he spreads",
+   "tr": "ben yayarım · o yayar"
+  },
+  "continuous": {
+   "en": "he is spreading",
+   "tr": "o yayıyor"
+  },
+  "past": {
+   "en": "he spread",
+   "tr": "o yaydı"
+  },
+  "perfect": {
+   "en": "he has spread",
+   "tr": "o yaydı"
+  },
+  "future": {
+   "en": "he will spread",
+   "tr": "o yayacak"
+  },
+  "participle": {
+   "en": "spread",
+   "tr": "yayılmış"
+  }
+ },
+ {
+  "id": "a1:576",
+  "infinitive": {
+   "en": "stand",
+   "tr": "ayakta durmak"
+  },
+  "present": {
+   "en": "I stand · he stands",
+   "tr": "ben ayakta dururum · o ayakta durur"
+  },
+  "continuous": {
+   "en": "he is standing",
+   "tr": "o ayakta duruyor"
+  },
+  "past": {
+   "en": "he stood",
+   "tr": "o ayakta durdu"
+  },
+  "perfect": {
+   "en": "he has stood",
+   "tr": "o ayakta durdu"
+  },
+  "future": {
+   "en": "he will stand",
+   "tr": "o ayakta duracak"
+  },
+  "participle": {
+   "en": "stood",
+   "tr": "ayakta durmuş"
+  }
+ },
+ {
+  "id": "a2:1375",
+  "infinitive": {
+   "en": "steal",
+   "tr": "çalmak"
+  },
+  "present": {
+   "en": "I steal · he steals",
+   "tr": "ben çalarım · o çalar"
+  },
+  "continuous": {
+   "en": "he is stealing",
+   "tr": "o çalıyor"
+  },
+  "past": {
+   "en": "he stole",
+   "tr": "o çaldı"
+  },
+  "perfect": {
+   "en": "he has stolen",
+   "tr": "o çaldı"
+  },
+  "future": {
+   "en": "he will steal",
+   "tr": "o çalacak"
+  },
+  "participle": {
+   "en": "stolen",
+   "tr": "çalınmış"
+  }
+ },
+ {
+  "id": "b1:2731",
+  "infinitive": {
+   "en": "stick",
+   "tr": "sokmak • yapıştırmak"
+  },
+  "present": {
+   "en": "I stick · he sticks",
+   "tr": "ben sokarım · o sokar"
+  },
+  "continuous": {
+   "en": "he is sticking",
+   "tr": "o sokuyor"
+  },
+  "past": {
+   "en": "he stuck",
+   "tr": "o soktu"
+  },
+  "perfect": {
+   "en": "he has stuck",
+   "tr": "o soktu"
+  },
+  "future": {
+   "en": "he will stick",
+   "tr": "o sokacak"
+  },
+  "participle": {
+   "en": "stuck",
+   "tr": "sokulmuş"
+  }
+ },
+ {
+  "id": "a2:1387",
+  "infinitive": {
+   "en": "stink",
+   "tr": "kötü kokmak"
+  },
+  "present": {
+   "en": "it stinks",
+   "tr": "o kötü kokar"
+  },
+  "continuous": {
+   "en": "",
+   "tr": ""
+  },
+  "past": {
+   "en": "it stank",
+   "tr": "o kötü koktu"
+  },
+  "perfect": {
+   "en": "it has stunk",
+   "tr": "o kötü koktu"
+  },
+  "future": {
+   "en": "it will stink",
+   "tr": "o kötü kokacak"
+  },
+  "participle": {
+   "en": "stunk",
+   "tr": "kötü kokmuş"
+  }
+ },
+ {
+  "id": "b1:2791",
+  "infinitive": {
+   "en": "strike",
+   "tr": "grev yapmak • vurmak"
+  },
+  "present": {
+   "en": "I strike · he strikes",
+   "tr": "ben grev yaparım · o grev yapar"
+  },
+  "continuous": {
+   "en": "he is striking",
+   "tr": "o grev yapıyor"
+  },
+  "past": {
+   "en": "he struck",
+   "tr": "o grev yaptı"
+  },
+  "perfect": {
+   "en": "he has struck",
+   "tr": "o grev yaptı"
+  },
+  "future": {
+   "en": "he will strike",
+   "tr": "o grev yapacak"
+  },
+  "participle": {
+   "en": "struck",
+   "tr": "grev yapmış"
+  }
+ },
+ {
+  "id": "b1:919",
+  "infinitive": {
+   "en": "swear",
+   "tr": "küfretmek • yemin etmek"
+  },
+  "present": {
+   "en": "I swear · he swears",
+   "tr": "ben küfrederim · o küfreder"
+  },
+  "continuous": {
+   "en": "he is swearing",
+   "tr": "o küfrediyor"
+  },
+  "past": {
+   "en": "he swore",
+   "tr": "o küfretti"
+  },
+  "perfect": {
+   "en": "he has sworn",
+   "tr": "o küfretti"
+  },
+  "future": {
+   "en": "he will swear",
+   "tr": "o küfredecek"
+  },
+  "participle": {
+   "en": "sworn",
+   "tr": "küfretmiş"
+  }
+ },
+ {
+  "id": "a2:466",
+  "infinitive": {
+   "en": "sweep",
+   "tr": "süpürmek"
+  },
+  "present": {
+   "en": "I sweep · he sweeps",
+   "tr": "ben süpürürüm · o süpürür"
+  },
+  "continuous": {
+   "en": "he is sweeping",
+   "tr": "o süpürüyor"
+  },
+  "past": {
+   "en": "he swept",
+   "tr": "o süpürdü"
+  },
+  "perfect": {
+   "en": "he has swept",
+   "tr": "o süpürdü"
+  },
+  "future": {
+   "en": "he will sweep",
+   "tr": "o süpürecek"
+  },
+  "participle": {
+   "en": "swept",
+   "tr": "süpürülmüş"
+  }
+ },
+ {
+  "id": "b1:2553",
+  "infinitive": {
+   "en": "swell",
+   "tr": "şişmek"
+  },
+  "present": {
+   "en": "it swells",
+   "tr": "o şişer"
+  },
+  "continuous": {
+   "en": "it is swelling",
+   "tr": "o şişiyor"
+  },
+  "past": {
+   "en": "it swelled",
+   "tr": "o şişti"
+  },
+  "perfect": {
+   "en": "it has swollen / swelled",
+   "tr": "o şişti"
+  },
+  "future": {
+   "en": "it will swell",
+   "tr": "o şişecek"
+  },
+  "participle": {
+   "en": "swollen / swelled",
+   "tr": "şişmiş"
+  }
+ },
+ {
+  "id": "a1:531",
+  "infinitive": {
+   "en": "swim",
+   "tr": "yüzmek"
+  },
+  "present": {
+   "en": "I swim · he swims",
+   "tr": "ben yüzerim · o yüzer"
+  },
+  "continuous": {
+   "en": "he is swimming",
+   "tr": "o yüzüyor"
+  },
+  "past": {
+   "en": "he swam",
+   "tr": "o yüzdü"
+  },
+  "perfect": {
+   "en": "he has swum",
+   "tr": "o yüzdü"
+  },
+  "future": {
+   "en": "he will swim",
+   "tr": "o yüzecek"
+  },
+  "participle": {
+   "en": "swum",
+   "tr": "yüzmüş"
+  }
+ },
+ {
+  "id": "a2:1211",
+  "infinitive": {
+   "en": "swing",
+   "tr": "sallanmak"
+  },
+  "present": {
+   "en": "I swing · he swings",
+   "tr": "ben sallanırım · o sallanır"
+  },
+  "continuous": {
+   "en": "he is swinging",
+   "tr": "o sallanıyor"
+  },
+  "past": {
+   "en": "he swung",
+   "tr": "o sallandı"
+  },
+  "perfect": {
+   "en": "he has swung",
+   "tr": "o sallandı"
+  },
+  "future": {
+   "en": "he will swing",
+   "tr": "o sallanacak"
+  },
+  "participle": {
+   "en": "swung",
+   "tr": "sallanmış"
+  }
+ },
+ {
+  "id": "a1:435",
+  "infinitive": {
+   "en": "take",
+   "tr": "almak • götürmek"
+  },
+  "present": {
+   "en": "I take · he takes",
+   "tr": "ben alırım · o alır"
+  },
+  "continuous": {
+   "en": "he is taking",
+   "tr": "o alıyor"
+  },
+  "past": {
+   "en": "he took",
+   "tr": "o aldı"
+  },
+  "perfect": {
+   "en": "he has taken",
+   "tr": "o aldı"
+  },
+  "future": {
+   "en": "he will take",
+   "tr": "o alacak"
+  },
+  "participle": {
+   "en": "taken",
+   "tr": "alınmış"
+  }
+ },
+ {
+  "id": "a2:874",
+  "infinitive": {
+   "en": "teach",
+   "tr": "öğretmek"
+  },
+  "present": {
+   "en": "I teach · he teaches",
+   "tr": "ben öğretirim · o öğretir"
+  },
+  "continuous": {
+   "en": "he is teaching",
+   "tr": "o öğretiyor"
+  },
+  "past": {
+   "en": "he taught",
+   "tr": "o öğretti"
+  },
+  "perfect": {
+   "en": "he has taught",
+   "tr": "o öğretti"
+  },
+  "future": {
+   "en": "he will teach",
+   "tr": "o öğretecek"
+  },
+  "participle": {
+   "en": "taught",
+   "tr": "öğretilmiş"
+  }
+ },
+ {
+  "id": "b1:2275",
+  "infinitive": {
+   "en": "tear",
+   "tr": "yırtmak • yırtılmak"
+  },
+  "present": {
+   "en": "I tear · he tears",
+   "tr": "ben yırtarım · o yırtar"
+  },
+  "continuous": {
+   "en": "he is tearing",
+   "tr": "o yırtıyor"
+  },
+  "past": {
+   "en": "he tore",
+   "tr": "o yırttı"
+  },
+  "perfect": {
+   "en": "he has torn",
+   "tr": "o yırttı"
+  },
+  "future": {
+   "en": "he will tear",
+   "tr": "o yırtacak"
+  },
+  "participle": {
+   "en": "torn",
+   "tr": "yırtılmış"
+  }
+ },
+ {
+  "id": "a2:433",
+  "infinitive": {
+   "en": "tell",
+   "tr": "anlatmak • söylemek"
+  },
+  "present": {
+   "en": "I tell · he tells",
+   "tr": "ben anlatırım · o anlatır"
+  },
+  "continuous": {
+   "en": "he is telling",
+   "tr": "o anlatıyor"
+  },
+  "past": {
+   "en": "he told",
+   "tr": "o anlattı"
+  },
+  "perfect": {
+   "en": "he has told",
+   "tr": "o anlattı"
+  },
+  "future": {
+   "en": "he will tell",
+   "tr": "o anlatacak"
+  },
+  "participle": {
+   "en": "told",
+   "tr": "anlatılmış"
+  }
+ },
+ {
+  "id": "a1:133",
+  "infinitive": {
+   "en": "think",
+   "tr": "düşünmek"
+  },
+  "present": {
+   "en": "I think · he thinks",
+   "tr": "ben düşünürüm · o düşünür"
+  },
+  "continuous": {
+   "en": "he is thinking",
+   "tr": "o düşünüyor"
+  },
+  "past": {
+   "en": "he thought",
+   "tr": "o düşündü"
+  },
+  "perfect": {
+   "en": "he has thought",
+   "tr": "o düşündü"
+  },
+  "future": {
+   "en": "he will think",
+   "tr": "o düşünecek"
+  },
+  "participle": {
+   "en": "thought",
+   "tr": "düşünülmüş"
+  }
+ },
+ {
+  "id": "a2:1578",
+  "infinitive": {
+   "en": "throw",
+   "tr": "atmak • fırlatmak"
+  },
+  "present": {
+   "en": "I throw · he throws",
+   "tr": "ben atarım · o atar"
+  },
+  "continuous": {
+   "en": "he is throwing",
+   "tr": "o atıyor"
+  },
+  "past": {
+   "en": "he threw",
+   "tr": "o attı"
+  },
+  "perfect": {
+   "en": "he has thrown",
+   "tr": "o attı"
+  },
+  "future": {
+   "en": "he will throw",
+   "tr": "o atacak"
+  },
+  "participle": {
+   "en": "thrown",
+   "tr": "atılmış"
+  }
+ },
+ {
+  "id": "c1:520",
+  "infinitive": {
+   "en": "undertake",
+   "tr": "üstlenmek • taahhüt etmek"
+  },
+  "present": {
+   "en": "I undertake · he undertakes",
+   "tr": "ben üstlenirim · o üstlenir"
+  },
+  "continuous": {
+   "en": "he is undertaking",
+   "tr": "o üstleniyor"
+  },
+  "past": {
+   "en": "he undertook",
+   "tr": "o üstlendi"
+  },
+  "perfect": {
+   "en": "he has undertaken",
+   "tr": "o üstlendi"
+  },
+  "future": {
+   "en": "he will undertake",
+   "tr": "o üstlenecek"
+  },
+  "participle": {
+   "en": "undertaken",
+   "tr": "üstlenilmiş"
+  }
+ },
+ {
+  "id": "a1:621",
+  "infinitive": {
+   "en": "understand",
+   "tr": "anlamak"
+  },
+  "present": {
+   "en": "I understand · he understands",
+   "tr": "ben anlarım · o anlar"
+  },
+  "continuous": {
+   "en": "",
+   "tr": ""
+  },
+  "past": {
+   "en": "he understood",
+   "tr": "o anladı"
+  },
+  "perfect": {
+   "en": "he has understood",
+   "tr": "o anladı"
+  },
+  "future": {
+   "en": "he will understand",
+   "tr": "o anlayacak"
+  },
+  "participle": {
+   "en": "understood",
+   "tr": "anlaşılmış"
+  }
+ },
+ {
+  "id": "a2:1563",
+  "infinitive": {
+   "en": "wake",
+   "tr": "uyandırmak • uyanmak"
+  },
+  "present": {
+   "en": "I wake · he wakes",
+   "tr": "ben uyandırırım · o uyandırır"
+  },
+  "continuous": {
+   "en": "he is waking",
+   "tr": "o uyandırıyor"
+  },
+  "past": {
+   "en": "he woke",
+   "tr": "o uyandırdı"
+  },
+  "perfect": {
+   "en": "he has woken",
+   "tr": "o uyandırdı"
+  },
+  "future": {
+   "en": "he will wake",
+   "tr": "o uyandıracak"
+  },
+  "participle": {
+   "en": "woken",
+   "tr": "uyandırılmış"
+  }
+ },
+ {
+  "id": "b1:3377",
+  "infinitive": {
+   "en": "wear",
+   "tr": "giymek • takmak"
+  },
+  "present": {
+   "en": "I wear · he wears",
+   "tr": "ben giyerim · o giyer"
+  },
+  "continuous": {
+   "en": "he is wearing",
+   "tr": "o giyiyor"
+  },
+  "past": {
+   "en": "he wore",
+   "tr": "o giydi"
+  },
+  "perfect": {
+   "en": "he has worn",
+   "tr": "o giydi"
+  },
+  "future": {
+   "en": "he will wear",
+   "tr": "o giyecek"
+  },
+  "participle": {
+   "en": "worn",
+   "tr": "giyilmiş"
+  }
+ },
+ {
+  "id": "b2:2035",
+  "infinitive": {
+   "en": "weave",
+   "tr": "dokumak"
+  },
+  "present": {
+   "en": "I weave · he weaves",
+   "tr": "ben dokurum · o dokur"
+  },
+  "continuous": {
+   "en": "he is weaving",
+   "tr": "o dokuyor"
+  },
+  "past": {
+   "en": "he wove",
+   "tr": "o dokudu"
+  },
+  "perfect": {
+   "en": "he has woven",
+   "tr": "o dokudu"
+  },
+  "future": {
+   "en": "he will weave",
+   "tr": "o dokuyacak"
+  },
+  "participle": {
+   "en": "woven",
+   "tr": "dokunmuş"
+  }
+ },
+ {
+  "id": "a2:591",
+  "infinitive": {
+   "en": "win",
+   "tr": "kazanmak"
+  },
+  "present": {
+   "en": "I win · he wins",
+   "tr": "ben kazanırım · o kazanır"
+  },
+  "continuous": {
+   "en": "he is winning",
+   "tr": "o kazanıyor"
+  },
+  "past": {
+   "en": "he won",
+   "tr": "o kazandı"
+  },
+  "perfect": {
+   "en": "he has won",
+   "tr": "o kazandı"
+  },
+  "future": {
+   "en": "he will win",
+   "tr": "o kazanacak"
+  },
+  "participle": {
+   "en": "won",
+   "tr": "kazanılmış"
+  }
+ },
+ {
+  "id": "b1:2466",
+  "infinitive": {
+   "en": "wind",
+   "tr": "sarmak • dolamak"
+  },
+  "present": {
+   "en": "I wind · he winds",
+   "tr": "ben sararım · o sarar"
+  },
+  "continuous": {
+   "en": "he is winding",
+   "tr": "o sarıyor"
+  },
+  "past": {
+   "en": "he wound",
+   "tr": "o sardı"
+  },
+  "perfect": {
+   "en": "he has wound",
+   "tr": "o sardı"
+  },
+  "future": {
+   "en": "he will wind",
+   "tr": "o saracak"
+  },
+  "participle": {
+   "en": "wound",
+   "tr": "sarılmış"
+  }
+ },
+ {
+  "id": "b1:3361",
+  "infinitive": {
+   "en": "withdraw",
+   "tr": "çekmek (para) • geri çekmek"
+  },
+  "present": {
+   "en": "I withdraw · he withdraws",
+   "tr": "ben çekerim · o çeker"
+  },
+  "continuous": {
+   "en": "he is withdrawing",
+   "tr": "o çekiyor"
+  },
+  "past": {
+   "en": "he withdrew",
+   "tr": "o çekti"
+  },
+  "perfect": {
+   "en": "he has withdrawn",
+   "tr": "o çekti"
+  },
+  "future": {
+   "en": "he will withdraw",
+   "tr": "o çekecek"
+  },
+  "participle": {
+   "en": "withdrawn",
+   "tr": "çekilmiş"
+  }
+ },
+ {
+  "id": "c1:525",
+  "infinitive": {
+   "en": "withhold",
+   "tr": "gizlemek • alıkoymak"
+  },
+  "present": {
+   "en": "I withhold · he withholds",
+   "tr": "ben gizlerim · o gizler"
+  },
+  "continuous": {
+   "en": "he is withholding",
+   "tr": "o gizliyor"
+  },
+  "past": {
+   "en": "he withheld",
+   "tr": "o gizledi"
+  },
+  "perfect": {
+   "en": "he has withheld",
+   "tr": "o gizledi"
+  },
+  "future": {
+   "en": "he will withhold",
+   "tr": "o gizleyecek"
+  },
+  "participle": {
+   "en": "withheld",
+   "tr": "gizlenmiş"
+  }
+ },
+ {
+  "id": "b2:2711",
+  "infinitive": {
+   "en": "withstand",
+   "tr": "dayanmak • karşı koymak"
+  },
+  "present": {
+   "en": "I withstand · he withstands",
+   "tr": "ben dayanırım · o dayanır"
+  },
+  "continuous": {
+   "en": "he is withstanding",
+   "tr": "o dayanıyor"
+  },
+  "past": {
+   "en": "he withstood",
+   "tr": "o dayandı"
+  },
+  "perfect": {
+   "en": "he has withstood",
+   "tr": "o dayandı"
+  },
+  "future": {
+   "en": "he will withstand",
+   "tr": "o dayanacak"
+  },
+  "participle": {
+   "en": "withstood",
+   "tr": "dayanılmış"
+  }
+ },
+ {
+  "id": "a1:524",
+  "infinitive": {
+   "en": "write",
+   "tr": "yazmak"
+  },
+  "present": {
+   "en": "I write · he writes",
+   "tr": "ben yazarım · o yazar"
+  },
+  "continuous": {
+   "en": "he is writing",
+   "tr": "o yazıyor"
+  },
+  "past": {
+   "en": "he wrote",
+   "tr": "o yazdı"
+  },
+  "perfect": {
+   "en": "he has written",
+   "tr": "o yazdı"
+  },
+  "future": {
+   "en": "he will write",
+   "tr": "o yazacak"
+  },
+  "participle": {
+   "en": "written",
+   "tr": "yazılmış"
+  }
+ },
+ {
+  "id": "a1:36",
+  "infinitive": {
+   "en": "answer",
+   "tr": "cevap vermek • yanıtlamak"
+  },
+  "present": {
+   "en": "I answer · he answers",
+   "tr": "ben cevap veririm · o cevap verir"
+  },
+  "continuous": {
+   "en": "he is answering",
+   "tr": "o cevap veriyor"
+  },
+  "past": {
+   "en": "he answered",
+   "tr": "o cevap verdi"
+  },
+  "perfect": {
+   "en": "he has answered",
+   "tr": "o cevap verdi"
+  },
+  "future": {
+   "en": "he will answer",
+   "tr": "o cevap verecek"
+  },
+  "participle": {
+   "en": "answered",
+   "tr": "cevap verilmiş"
+  }
+ },
+ {
+  "id": "a1:28",
+  "infinitive": {
+   "en": "arrive",
+   "tr": "varmak • gelmek"
+  },
+  "present": {
+   "en": "I arrive · he arrives",
+   "tr": "ben varırım · o varır"
+  },
+  "continuous": {
+   "en": "he is arriving",
+   "tr": "o varıyor"
+  },
+  "past": {
+   "en": "he arrived",
+   "tr": "o vardı"
+  },
+  "perfect": {
+   "en": "he has arrived",
+   "tr": "o vardı"
+  },
+  "future": {
+   "en": "he will arrive",
+   "tr": "o varacak"
+  },
+  "participle": {
+   "en": "arrived",
+   "tr": "varmış"
+  }
+ },
+ {
+  "id": "a1:197",
+  "infinitive": {
+   "en": "ask",
+   "tr": "sormak"
+  },
+  "present": {
+   "en": "I ask · he asks",
+   "tr": "ben sorarım · o sorar"
+  },
+  "continuous": {
+   "en": "he is asking",
+   "tr": "o soruyor"
+  },
+  "past": {
+   "en": "he asked",
+   "tr": "o sordu"
+  },
+  "perfect": {
+   "en": "he has asked",
+   "tr": "o sordu"
+  },
+  "future": {
+   "en": "he will ask",
+   "tr": "o soracak"
+  },
+  "participle": {
+   "en": "asked",
+   "tr": "sorulmuş"
+  }
+ },
+ {
+  "id": "a1:242",
+  "infinitive": {
+   "en": "believe",
+   "tr": "inanmak • sanmak"
+  },
+  "present": {
+   "en": "I believe · he believes",
+   "tr": "ben inanırım · o inanır"
+  },
+  "continuous": {
+   "en": "",
+   "tr": ""
+  },
+  "past": {
+   "en": "he believed",
+   "tr": "o inandı"
+  },
+  "perfect": {
+   "en": "he has believed",
+   "tr": "o inandı"
+  },
+  "future": {
+   "en": "he will believe",
+   "tr": "o inanacak"
+  },
+  "participle": {
+   "en": "believed",
+   "tr": "inanılmış"
+  }
+ },
+ {
+  "id": "a1:47",
+  "infinitive": {
+   "en": "breathe",
+   "tr": "nefes almak • solumak"
+  },
+  "present": {
+   "en": "I breathe · he breathes",
+   "tr": "ben nefes alırım · o nefes alır"
+  },
+  "continuous": {
+   "en": "he is breathing",
+   "tr": "o nefes alıyor"
+  },
+  "past": {
+   "en": "he breathed",
+   "tr": "o nefes aldı"
+  },
+  "perfect": {
+   "en": "he has breathed",
+   "tr": "o nefes aldı"
+  },
+  "future": {
+   "en": "he will breathe",
+   "tr": "o nefes alacak"
+  },
+  "participle": {
+   "en": "breathed",
+   "tr": "nefes almış"
+  }
+ },
+ {
+  "id": "a1:16",
+  "infinitive": {
+   "en": "call",
+   "tr": "aramak • çağırmak"
+  },
+  "present": {
+   "en": "I call · he calls",
+   "tr": "ben ararım · o arar"
+  },
+  "continuous": {
+   "en": "he is calling",
+   "tr": "o arıyor"
+  },
+  "past": {
+   "en": "he called",
+   "tr": "o aradı"
+  },
+  "perfect": {
+   "en": "he has called",
+   "tr": "o aradı"
+  },
+  "future": {
+   "en": "he will call",
+   "tr": "o arayacak"
+  },
+  "participle": {
+   "en": "called",
+   "tr": "aranmış"
+  }
+ },
+ {
+  "id": "a2:11",
+  "infinitive": {
+   "en": "cancel",
+   "tr": "iptal etmek"
+  },
+  "present": {
+   "en": "I cancel · he cancels",
+   "tr": "ben iptal ederim · o iptal eder"
+  },
+  "continuous": {
+   "en": "he is cancelling",
+   "tr": "o iptal ediyor"
+  },
+  "past": {
+   "en": "he cancelled",
+   "tr": "o iptal etti"
+  },
+  "perfect": {
+   "en": "he has cancelled",
+   "tr": "o iptal etti"
+  },
+  "future": {
+   "en": "he will cancel",
+   "tr": "o iptal edecek"
+  },
+  "participle": {
+   "en": "cancelled",
+   "tr": "iptal edilmiş"
+  }
+ },
+ {
+  "id": "a2:1456",
+  "infinitive": {
+   "en": "carry",
+   "tr": "taşımak"
+  },
+  "present": {
+   "en": "I carry · he carries",
+   "tr": "ben taşırım · o taşır"
+  },
+  "continuous": {
+   "en": "he is carrying",
+   "tr": "o taşıyor"
+  },
+  "past": {
+   "en": "he carried",
+   "tr": "o taşıdı"
+  },
+  "perfect": {
+   "en": "he has carried",
+   "tr": "o taşıdı"
+  },
+  "future": {
+   "en": "he will carry",
+   "tr": "o taşıyacak"
+  },
+  "participle": {
+   "en": "carried",
+   "tr": "taşınmış"
+  }
+ },
+ {
+  "id": "a1:487",
+  "infinitive": {
+   "en": "clean",
+   "tr": "temizlemek"
+  },
+  "present": {
+   "en": "I clean · he cleans",
+   "tr": "ben temizlerim · o temizler"
+  },
+  "continuous": {
+   "en": "he is cleaning",
+   "tr": "o temizliyor"
+  },
+  "past": {
+   "en": "he cleaned",
+   "tr": "o temizledi"
+  },
+  "perfect": {
+   "en": "he has cleaned",
+   "tr": "o temizledi"
+  },
+  "future": {
+   "en": "he will clean",
+   "tr": "o temizleyecek"
+  },
+  "participle": {
+   "en": "cleaned",
+   "tr": "temizlenmiş"
+  }
+ },
+ {
+  "id": "a2:1228",
+  "infinitive": {
+   "en": "close",
+   "tr": "kapatmak • kapamak"
+  },
+  "present": {
+   "en": "I close · he closes",
+   "tr": "ben kapatırım · o kapatır"
+  },
+  "continuous": {
+   "en": "he is closing",
+   "tr": "o kapatıyor"
+  },
+  "past": {
+   "en": "he closed",
+   "tr": "o kapattı"
+  },
+  "perfect": {
+   "en": "he has closed",
+   "tr": "o kapattı"
+  },
+  "future": {
+   "en": "he will close",
+   "tr": "o kapatacak"
+  },
+  "participle": {
+   "en": "closed",
+   "tr": "kapatılmış"
+  }
+ },
+ {
+  "id": "a1:317",
+  "infinitive": {
+   "en": "cook",
+   "tr": "pişirmek • yemek yapmak"
+  },
+  "present": {
+   "en": "I cook · he cooks",
+   "tr": "ben pişiririm · o pişirir"
+  },
+  "continuous": {
+   "en": "he is cooking",
+   "tr": "o pişiriyor"
+  },
+  "past": {
+   "en": "he cooked",
+   "tr": "o pişirdi"
+  },
+  "perfect": {
+   "en": "he has cooked",
+   "tr": "o pişirdi"
+  },
+  "future": {
+   "en": "he will cook",
+   "tr": "o pişirecek"
+  },
+  "participle": {
+   "en": "cooked",
+   "tr": "pişirilmiş"
+  }
+ },
+ {
+  "id": "a1:650",
+  "infinitive": {
+   "en": "cry",
+   "tr": "ağlamak"
+  },
+  "present": {
+   "en": "I cry · he cries",
+   "tr": "ben ağlarım · o ağlar"
+  },
+  "continuous": {
+   "en": "he is crying",
+   "tr": "o ağlıyor"
+  },
+  "past": {
+   "en": "he cried",
+   "tr": "o ağladı"
+  },
+  "perfect": {
+   "en": "he has cried",
+   "tr": "o ağladı"
+  },
+  "future": {
+   "en": "he will cry",
+   "tr": "o ağlayacak"
+  },
+  "participle": {
+   "en": "cried",
+   "tr": "ağlamış"
+  }
+ },
+ {
+  "id": "a1:588",
+  "infinitive": {
+   "en": "dance",
+   "tr": "dans etmek"
+  },
+  "present": {
+   "en": "I dance · he dances",
+   "tr": "ben dans ederim · o dans eder"
+  },
+  "continuous": {
+   "en": "he is dancing",
+   "tr": "o dans ediyor"
+  },
+  "past": {
+   "en": "he danced",
+   "tr": "o dans etti"
+  },
+  "perfect": {
+   "en": "he has danced",
+   "tr": "o dans etti"
+  },
+  "future": {
+   "en": "he will dance",
+   "tr": "o dans edecek"
+  },
+  "participle": {
+   "en": "danced",
+   "tr": "dans etmiş"
+  }
+ },
+ {
+  "id": "a2:1380",
+  "infinitive": {
+   "en": "die",
+   "tr": "ölmek"
+  },
+  "present": {
+   "en": "I die · he dies",
+   "tr": "ben ölürüm · o ölür"
+  },
+  "continuous": {
+   "en": "he is dying",
+   "tr": "o ölüyor"
+  },
+  "past": {
+   "en": "he died",
+   "tr": "o öldü"
+  },
+  "perfect": {
+   "en": "he has died",
+   "tr": "o öldü"
+  },
+  "future": {
+   "en": "he will die",
+   "tr": "o ölecek"
+  },
+  "participle": {
+   "en": "died",
+   "tr": "ölmüş"
+  }
+ },
+ {
+  "id": "a1:257",
+  "infinitive": {
+   "en": "greet",
+   "tr": "selamlamak • selam vermek"
+  },
+  "present": {
+   "en": "I greet · he greets",
+   "tr": "ben selamlarım · o selamlar"
+  },
+  "continuous": {
+   "en": "he is greeting",
+   "tr": "o selamlıyor"
+  },
+  "past": {
+   "en": "he greeted",
+   "tr": "o selamladı"
+  },
+  "perfect": {
+   "en": "he has greeted",
+   "tr": "o selamladı"
+  },
+  "future": {
+   "en": "he will greet",
+   "tr": "o selamlayacak"
+  },
+  "participle": {
+   "en": "greeted",
+   "tr": "selamlanmış"
+  }
+ },
+ {
+  "id": "a1:277",
+  "infinitive": {
+   "en": "help",
+   "tr": "yardım etmek"
+  },
+  "present": {
+   "en": "I help · he helps",
+   "tr": "ben yardım ederim · o yardım eder"
+  },
+  "continuous": {
+   "en": "he is helping",
+   "tr": "o yardım ediyor"
+  },
+  "past": {
+   "en": "he helped",
+   "tr": "o yardım etti"
+  },
+  "perfect": {
+   "en": "he has helped",
+   "tr": "o yardım etti"
+  },
+  "future": {
+   "en": "he will help",
+   "tr": "o yardım edecek"
+  },
+  "participle": {
+   "en": "helped",
+   "tr": "yardım edilmiş"
+  }
+ },
+ {
+  "id": "a1:321",
+  "infinitive": {
+   "en": "kiss",
+   "tr": "öpmek"
+  },
+  "present": {
+   "en": "I kiss · he kisses",
+   "tr": "ben öperim · o öper"
+  },
+  "continuous": {
+   "en": "he is kissing",
+   "tr": "o öpüyor"
+  },
+  "past": {
+   "en": "he kissed",
+   "tr": "o öptü"
+  },
+  "perfect": {
+   "en": "he has kissed",
+   "tr": "o öptü"
+  },
+  "future": {
+   "en": "he will kiss",
+   "tr": "o öpecek"
+  },
+  "participle": {
+   "en": "kissed",
+   "tr": "öpülmüş"
+  }
+ },
+ {
+  "id": "a1:323",
+  "infinitive": {
+   "en": "laugh",
+   "tr": "gülmek"
+  },
+  "present": {
+   "en": "I laugh · he laughs",
+   "tr": "ben gülerim · o güler"
+  },
+  "continuous": {
+   "en": "he is laughing",
+   "tr": "o gülüyor"
+  },
+  "past": {
+   "en": "he laughed",
+   "tr": "o güldü"
+  },
+  "perfect": {
+   "en": "he has laughed",
+   "tr": "o güldü"
+  },
+  "future": {
+   "en": "he will laugh",
+   "tr": "o gülecek"
+  },
+  "participle": {
+   "en": "laughed",
+   "tr": "gülmüş"
+  }
+ },
+ {
+  "id": "a1:225",
+  "infinitive": {
+   "en": "like",
+   "tr": "beğenmek • hoşlanmak"
+  },
+  "present": {
+   "en": "I like · he likes",
+   "tr": "ben beğenirim · o beğenir"
+  },
+  "continuous": {
+   "en": "",
+   "tr": ""
+  },
+  "past": {
+   "en": "he liked",
+   "tr": "o beğendi"
+  },
+  "perfect": {
+   "en": "he has liked",
+   "tr": "o beğendi"
+  },
+  "future": {
+   "en": "he will like",
+   "tr": "o beğenecek"
+  },
+  "participle": {
+   "en": "liked",
+   "tr": "beğenilmiş"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "listen",
+   "tr": "dinlemek"
+  },
+  "present": {
+   "en": "I listen · he listens",
+   "tr": "ben dinlerim · o dinler"
+  },
+  "continuous": {
+   "en": "he is listening",
+   "tr": "o dinliyor"
+  },
+  "past": {
+   "en": "he listened",
+   "tr": "o dinledi"
+  },
+  "perfect": {
+   "en": "he has listened",
+   "tr": "o dinledi"
+  },
+  "future": {
+   "en": "he will listen",
+   "tr": "o dinleyecek"
+  },
+  "participle": {
+   "en": "listened",
+   "tr": "dinlenmiş"
+  }
+ },
+ {
+  "id": "a1:360",
+  "infinitive": {
+   "en": "live",
+   "tr": "yaşamak • oturmak"
+  },
+  "present": {
+   "en": "I live · he lives",
+   "tr": "ben yaşarım · o yaşar"
+  },
+  "continuous": {
+   "en": "he is living",
+   "tr": "o yaşıyor"
+  },
+  "past": {
+   "en": "he lived",
+   "tr": "o yaşadı"
+  },
+  "perfect": {
+   "en": "he has lived",
+   "tr": "o yaşadı"
+  },
+  "future": {
+   "en": "he will live",
+   "tr": "o yaşayacak"
+  },
+  "participle": {
+   "en": "lived",
+   "tr": "yaşamış"
+  }
+ },
+ {
+  "id": "a1:510",
+  "infinitive": {
+   "en": "look",
+   "tr": "bakmak"
+  },
+  "present": {
+   "en": "I look · he looks",
+   "tr": "ben bakarım · o bakar"
+  },
+  "continuous": {
+   "en": "he is looking",
+   "tr": "o bakıyor"
+  },
+  "past": {
+   "en": "he looked",
+   "tr": "o baktı"
+  },
+  "perfect": {
+   "en": "he has looked",
+   "tr": "o baktı"
+  },
+  "future": {
+   "en": "he will look",
+   "tr": "o bakacak"
+  },
+  "participle": {
+   "en": "looked",
+   "tr": "bakmış"
+  }
+ },
+ {
+  "id": "a1:375",
+  "infinitive": {
+   "en": "love",
+   "tr": "sevmek"
+  },
+  "present": {
+   "en": "I love · he loves",
+   "tr": "ben severim · o sever"
+  },
+  "continuous": {
+   "en": "",
+   "tr": ""
+  },
+  "past": {
+   "en": "he loved",
+   "tr": "o sevdi"
+  },
+  "perfect": {
+   "en": "he has loved",
+   "tr": "o sevdi"
+  },
+  "future": {
+   "en": "he will love",
+   "tr": "o sevecek"
+  },
+  "participle": {
+   "en": "loved",
+   "tr": "sevilmiş"
+  }
+ },
+ {
+  "id": "a1:106",
+  "infinitive": {
+   "en": "need",
+   "tr": "ihtiyaç duymak • ihtiyacı olmak"
+  },
+  "present": {
+   "en": "I need · he needs",
+   "tr": "ben ihtiyaç duyarım · o ihtiyaç duyar"
+  },
+  "continuous": {
+   "en": "",
+   "tr": ""
+  },
+  "past": {
+   "en": "he needed",
+   "tr": "o ihtiyaç duydu"
+  },
+  "perfect": {
+   "en": "he has needed",
+   "tr": "o ihtiyaç duydu"
+  },
+  "future": {
+   "en": "he will need",
+   "tr": "o ihtiyaç duyacak"
+  },
+  "participle": {
+   "en": "needed",
+   "tr": "ihtiyaç duyulmuş"
+  }
+ },
+ {
+  "id": "a1:460",
+  "infinitive": {
+   "en": "open",
+   "tr": "açmak"
+  },
+  "present": {
+   "en": "I open · he opens",
+   "tr": "ben açarım · o açar"
+  },
+  "continuous": {
+   "en": "he is opening",
+   "tr": "o açıyor"
+  },
+  "past": {
+   "en": "he opened",
+   "tr": "o açtı"
+  },
+  "perfect": {
+   "en": "he has opened",
+   "tr": "o açtı"
+  },
+  "future": {
+   "en": "he will open",
+   "tr": "o açacak"
+  },
+  "participle": {
+   "en": "opened",
+   "tr": "açılmış"
+  }
+ },
+ {
+  "id": "a1:391",
+  "infinitive": {
+   "en": "paint",
+   "tr": "boyamak • resim yapmak"
+  },
+  "present": {
+   "en": "I paint · he paints",
+   "tr": "ben boyarım · o boyar"
+  },
+  "continuous": {
+   "en": "he is painting",
+   "tr": "o boyuyor"
+  },
+  "past": {
+   "en": "he painted",
+   "tr": "o boyadı"
+  },
+  "perfect": {
+   "en": "he has painted",
+   "tr": "o boyadı"
+  },
+  "future": {
+   "en": "he will paint",
+   "tr": "o boyayacak"
+  },
+  "participle": {
+   "en": "painted",
+   "tr": "boyanmış"
+  }
+ },
+ {
+  "id": "a2:1700",
+  "infinitive": {
+   "en": "plan",
+   "tr": "planlamak"
+  },
+  "present": {
+   "en": "I plan · he plans",
+   "tr": "ben planlarım · o planlar"
+  },
+  "continuous": {
+   "en": "he is planning",
+   "tr": "o planlıyor"
+  },
+  "past": {
+   "en": "he planned",
+   "tr": "o planladı"
+  },
+  "perfect": {
+   "en": "he has planned",
+   "tr": "o planladı"
+  },
+  "future": {
+   "en": "he will plan",
+   "tr": "o planlayacak"
+  },
+  "participle": {
+   "en": "planned",
+   "tr": "planlanmış"
+  }
+ },
+ {
+  "id": "a1:572",
+  "infinitive": {
+   "en": "play",
+   "tr": "oynamak • çalmak (müzik)"
+  },
+  "present": {
+   "en": "I play · he plays",
+   "tr": "ben oynarım · o oynar"
+  },
+  "continuous": {
+   "en": "he is playing",
+   "tr": "o oynuyor"
+  },
+  "past": {
+   "en": "he played",
+   "tr": "o oynadı"
+  },
+  "perfect": {
+   "en": "he has played",
+   "tr": "o oynadı"
+  },
+  "future": {
+   "en": "he will play",
+   "tr": "o oynayacak"
+  },
+  "participle": {
+   "en": "played",
+   "tr": "oynanmış"
+  }
+ },
+ {
+  "id": "a2:1481",
+  "infinitive": {
+   "en": "practise",
+   "tr": "alıştırma yapmak • pratik yapmak"
+  },
+  "present": {
+   "en": "I practise · he practises",
+   "tr": "ben alıştırma yaparım · o alıştırma yapar"
+  },
+  "continuous": {
+   "en": "he is practising",
+   "tr": "o alıştırma yapıyor"
+  },
+  "past": {
+   "en": "he practised",
+   "tr": "o alıştırma yaptı"
+  },
+  "perfect": {
+   "en": "he has practised",
+   "tr": "o alıştırma yaptı"
+  },
+  "future": {
+   "en": "he will practise",
+   "tr": "o alıştırma yapacak"
+  },
+  "participle": {
+   "en": "practised",
+   "tr": "alıştırma yapmış"
+  }
+ },
+ {
+  "id": "a1:495",
+  "infinitive": {
+   "en": "rain",
+   "tr": "yağmur yağmak"
+  },
+  "present": {
+   "en": "it rains",
+   "tr": "yağmur yağar"
+  },
+  "continuous": {
+   "en": "it is raining",
+   "tr": "yağmur yağıyor"
+  },
+  "past": {
+   "en": "it rained",
+   "tr": "yağmur yağdı"
+  },
+  "perfect": {
+   "en": "it has rained",
+   "tr": "yağmur yağdı"
+  },
+  "future": {
+   "en": "it will rain",
+   "tr": "yağmur yağacak"
+  },
+  "participle": {
+   "en": "rained",
+   "tr": "yağmur yağmış"
+  }
+ },
+ {
+  "id": "a1:322",
+  "infinitive": {
+   "en": "smile",
+   "tr": "gülümsemek"
+  },
+  "present": {
+   "en": "I smile · he smiles",
+   "tr": "ben gülümserim · o gülümser"
+  },
+  "continuous": {
+   "en": "he is smiling",
+   "tr": "o gülümsüyor"
+  },
+  "past": {
+   "en": "he smiled",
+   "tr": "o gülümsedi"
+  },
+  "perfect": {
+   "en": "he has smiled",
+   "tr": "o gülümsedi"
+  },
+  "future": {
+   "en": "he will smile",
+   "tr": "o gülümseyecek"
+  },
+  "participle": {
+   "en": "smiled",
+   "tr": "gülümsemiş"
+  }
+ },
+ {
+  "id": "a1:490",
+  "infinitive": {
+   "en": "smoke",
+   "tr": "sigara içmek"
+  },
+  "present": {
+   "en": "I smoke · he smokes",
+   "tr": "ben sigara içerim · o sigara içer"
+  },
+  "continuous": {
+   "en": "he is smoking",
+   "tr": "o sigara içiyor"
+  },
+  "past": {
+   "en": "he smoked",
+   "tr": "o sigara içti"
+  },
+  "perfect": {
+   "en": "he has smoked",
+   "tr": "o sigara içti"
+  },
+  "future": {
+   "en": "he will smoke",
+   "tr": "o sigara içecek"
+  },
+  "participle": {
+   "en": "smoked",
+   "tr": "sigara içmiş"
+  }
+ },
+ {
+  "id": "a1:518",
+  "infinitive": {
+   "en": "snow",
+   "tr": "kar yağmak"
+  },
+  "present": {
+   "en": "it snows",
+   "tr": "kar yağar"
+  },
+  "continuous": {
+   "en": "it is snowing",
+   "tr": "kar yağıyor"
+  },
+  "past": {
+   "en": "it snowed",
+   "tr": "kar yağdı"
+  },
+  "perfect": {
+   "en": "it has snowed",
+   "tr": "kar yağdı"
+  },
+  "future": {
+   "en": "it will snow",
+   "tr": "kar yağacak"
+  },
+  "participle": {
+   "en": "snowed",
+   "tr": "kar yağmış"
+  }
+ },
+ {
+  "id": "a1:14",
+  "infinitive": {
+   "en": "start",
+   "tr": "başlamak"
+  },
+  "present": {
+   "en": "I start · he starts",
+   "tr": "ben başlarım · o başlar"
+  },
+  "continuous": {
+   "en": "he is starting",
+   "tr": "o başlıyor"
+  },
+  "past": {
+   "en": "he started",
+   "tr": "o başladı"
+  },
+  "perfect": {
+   "en": "he has started",
+   "tr": "o başladı"
+  },
+  "future": {
+   "en": "he will start",
+   "tr": "o başlayacak"
+  },
+  "participle": {
+   "en": "started",
+   "tr": "başlamış"
+  }
+ },
+ {
+  "id": "a1:101",
+  "infinitive": {
+   "en": "stay",
+   "tr": "kalmak"
+  },
+  "present": {
+   "en": "I stay · he stays",
+   "tr": "ben kalırım · o kalır"
+  },
+  "continuous": {
+   "en": "he is staying",
+   "tr": "o kalıyor"
+  },
+  "past": {
+   "en": "he stayed",
+   "tr": "o kaldı"
+  },
+  "perfect": {
+   "en": "he has stayed",
+   "tr": "o kaldı"
+  },
+  "future": {
+   "en": "he will stay",
+   "tr": "o kalacak"
+  },
+  "participle": {
+   "en": "stayed",
+   "tr": "kalmış"
+  }
+ },
+ {
+  "id": "a1:31",
+  "infinitive": {
+   "en": "stop",
+   "tr": "durmak • durdurmak"
+  },
+  "present": {
+   "en": "I stop · he stops",
+   "tr": "ben dururum · o durur"
+  },
+  "continuous": {
+   "en": "he is stopping",
+   "tr": "o duruyor"
+  },
+  "past": {
+   "en": "he stopped",
+   "tr": "o durdu"
+  },
+  "perfect": {
+   "en": "he has stopped",
+   "tr": "o durdu"
+  },
+  "future": {
+   "en": "he will stop",
+   "tr": "o duracak"
+  },
+  "participle": {
+   "en": "stopped",
+   "tr": "durmuş"
+  }
+ },
+ {
+  "id": "a2:1405",
+  "infinitive": {
+   "en": "study",
+   "tr": "öğrenim görmek • ders çalışmak"
+  },
+  "present": {
+   "en": "I study · he studies",
+   "tr": "ben öğrenim görürüm · o öğrenim görür"
+  },
+  "continuous": {
+   "en": "he is studying",
+   "tr": "o öğrenim görüyor"
+  },
+  "past": {
+   "en": "he studied",
+   "tr": "o öğrenim gördü"
+  },
+  "perfect": {
+   "en": "he has studied",
+   "tr": "o öğrenim gördü"
+  },
+  "future": {
+   "en": "he will study",
+   "tr": "o öğrenim görecek"
+  },
+  "participle": {
+   "en": "studied",
+   "tr": "öğrenim görmüş"
+  }
+ },
+ {
+  "id": "a1:492",
+  "infinitive": {
+   "en": "talk",
+   "tr": "konuşmak • sohbet etmek"
+  },
+  "present": {
+   "en": "I talk · he talks",
+   "tr": "ben konuşurum · o konuşur"
+  },
+  "continuous": {
+   "en": "he is talking",
+   "tr": "o konuşuyor"
+  },
+  "past": {
+   "en": "he talked",
+   "tr": "o konuştu"
+  },
+  "perfect": {
+   "en": "he has talked",
+   "tr": "o konuştu"
+  },
+  "future": {
+   "en": "he will talk",
+   "tr": "o konuşacak"
+  },
+  "participle": {
+   "en": "talked",
+   "tr": "konuşulmuş"
+  }
+ },
+ {
+  "id": "a1:515",
+  "infinitive": {
+   "en": "taste",
+   "tr": "tatmak • tadı olmak"
+  },
+  "present": {
+   "en": "I taste · he tastes",
+   "tr": "ben tadarım · o tadar"
+  },
+  "continuous": {
+   "en": "he is tasting",
+   "tr": "o tadıyor"
+  },
+  "past": {
+   "en": "he tasted",
+   "tr": "o tattı"
+  },
+  "perfect": {
+   "en": "he has tasted",
+   "tr": "o tattı"
+  },
+  "future": {
+   "en": "he will taste",
+   "tr": "o tadacak"
+  },
+  "participle": {
+   "en": "tasted",
+   "tr": "tadılmış"
+  }
+ },
+ {
+  "id": "a1:127",
+  "infinitive": {
+   "en": "thank",
+   "tr": "teşekkür etmek"
+  },
+  "present": {
+   "en": "I thank · he thanks",
+   "tr": "ben teşekkür ederim · o teşekkür eder"
+  },
+  "continuous": {
+   "en": "he is thanking",
+   "tr": "o teşekkür ediyor"
+  },
+  "past": {
+   "en": "he thanked",
+   "tr": "o teşekkür etti"
+  },
+  "perfect": {
+   "en": "he has thanked",
+   "tr": "o teşekkür etti"
+  },
+  "future": {
+   "en": "he will thank",
+   "tr": "o teşekkür edecek"
+  },
+  "participle": {
+   "en": "thanked",
+   "tr": "teşekkür etmiş"
+  }
+ },
+ {
+  "id": "a2:1148",
+  "infinitive": {
+   "en": "travel",
+   "tr": "seyahat etmek • yolculuk etmek"
+  },
+  "present": {
+   "en": "I travel · he travels",
+   "tr": "ben seyahat ederim · o seyahat eder"
+  },
+  "continuous": {
+   "en": "he is travelling",
+   "tr": "o seyahat ediyor"
+  },
+  "past": {
+   "en": "he travelled",
+   "tr": "o seyahat etti"
+  },
+  "perfect": {
+   "en": "he has travelled",
+   "tr": "o seyahat etti"
+  },
+  "future": {
+   "en": "he will travel",
+   "tr": "o seyahat edecek"
+  },
+  "participle": {
+   "en": "travelled",
+   "tr": "seyahat etmiş"
+  }
+ },
+ {
+  "id": "a1:622",
+  "infinitive": {
+   "en": "try",
+   "tr": "denemek • çalışmak"
+  },
+  "present": {
+   "en": "I try · he tries",
+   "tr": "ben denerim · o dener"
+  },
+  "continuous": {
+   "en": "he is trying",
+   "tr": "o deniyor"
+  },
+  "past": {
+   "en": "he tried",
+   "tr": "o denedi"
+  },
+  "perfect": {
+   "en": "he has tried",
+   "tr": "o denedi"
+  },
+  "future": {
+   "en": "he will try",
+   "tr": "o deneyecek"
+  },
+  "participle": {
+   "en": "tried",
+   "tr": "denenmiş"
+  }
+ },
+ {
+  "id": "a1:83",
+  "infinitive": {
+   "en": "use",
+   "tr": "kullanmak"
+  },
+  "present": {
+   "en": "I use · he uses",
+   "tr": "ben kullanırım · o kullanır"
+  },
+  "continuous": {
+   "en": "he is using",
+   "tr": "o kullanıyor"
+  },
+  "past": {
+   "en": "he used",
+   "tr": "o kullandı"
+  },
+  "perfect": {
+   "en": "he has used",
+   "tr": "o kullandı"
+  },
+  "future": {
+   "en": "he will use",
+   "tr": "o kullanacak"
+  },
+  "participle": {
+   "en": "used",
+   "tr": "kullanılmış"
+  }
+ },
+ {
+  "id": "a1:89",
+  "infinitive": {
+   "en": "visit",
+   "tr": "ziyaret etmek"
+  },
+  "present": {
+   "en": "I visit · he visits",
+   "tr": "ben ziyaret ederim · o ziyaret eder"
+  },
+  "continuous": {
+   "en": "he is visiting",
+   "tr": "o ziyaret ediyor"
+  },
+  "past": {
+   "en": "he visited",
+   "tr": "o ziyaret etti"
+  },
+  "perfect": {
+   "en": "he has visited",
+   "tr": "o ziyaret etti"
+  },
+  "future": {
+   "en": "he will visit",
+   "tr": "o ziyaret edecek"
+  },
+  "participle": {
+   "en": "visited",
+   "tr": "ziyaret edilmiş"
+  }
+ },
+ {
+  "id": "a1:642",
+  "infinitive": {
+   "en": "wait",
+   "tr": "beklemek"
+  },
+  "present": {
+   "en": "I wait · he waits",
+   "tr": "ben beklerim · o bekler"
+  },
+  "continuous": {
+   "en": "he is waiting",
+   "tr": "o bekliyor"
+  },
+  "past": {
+   "en": "he waited",
+   "tr": "o bekledi"
+  },
+  "perfect": {
+   "en": "he has waited",
+   "tr": "o bekledi"
+  },
+  "future": {
+   "en": "he will wait",
+   "tr": "o bekleyecek"
+  },
+  "participle": {
+   "en": "waited",
+   "tr": "beklenmiş"
+  }
+ },
+ {
+  "id": "a1:413",
+  "infinitive": {
+   "en": "want",
+   "tr": "istemek"
+  },
+  "present": {
+   "en": "I want · he wants",
+   "tr": "ben isterim · o ister"
+  },
+  "continuous": {
+   "en": "",
+   "tr": ""
+  },
+  "past": {
+   "en": "he wanted",
+   "tr": "o istedi"
+  },
+  "perfect": {
+   "en": "he has wanted",
+   "tr": "o istedi"
+  },
+  "future": {
+   "en": "he will want",
+   "tr": "o isteyecek"
+  },
+  "participle": {
+   "en": "wanted",
+   "tr": "istenmiş"
+  }
+ },
+ {
+  "id": "a1:645",
+  "infinitive": {
+   "en": "wash",
+   "tr": "yıkamak"
+  },
+  "present": {
+   "en": "I wash · he washes",
+   "tr": "ben yıkarım · o yıkar"
+  },
+  "continuous": {
+   "en": "he is washing",
+   "tr": "o yıkıyor"
+  },
+  "past": {
+   "en": "he washed",
+   "tr": "o yıkadı"
+  },
+  "perfect": {
+   "en": "he has washed",
+   "tr": "o yıkadı"
+  },
+  "future": {
+   "en": "he will wash",
+   "tr": "o yıkayacak"
+  },
+  "participle": {
+   "en": "washed",
+   "tr": "yıkanmış"
+  }
+ },
+ {
+  "id": "a1:43",
+  "infinitive": {
+   "en": "work",
+   "tr": "çalışmak"
+  },
+  "present": {
+   "en": "I work · he works",
+   "tr": "ben çalışırım · o çalışır"
+  },
+  "continuous": {
+   "en": "he is working",
+   "tr": "o çalışıyor"
+  },
+  "past": {
+   "en": "he worked",
+   "tr": "o çalıştı"
+  },
+  "perfect": {
+   "en": "he has worked",
+   "tr": "o çalıştı"
+  },
+  "future": {
+   "en": "he will work",
+   "tr": "o çalışacak"
+  },
+  "participle": {
+   "en": "worked",
+   "tr": "çalışmış"
+  }
+ }
+]

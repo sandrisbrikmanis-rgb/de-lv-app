@@ -206,7 +206,7 @@ a1:213	A1	fünfzehnte	fifteenth	δέκατος πέμπτος	DE
 a1:214	A1	fünfzig	fifty	πενήντα	DE
 a1:215	A1	fünfzigste	fiftieth	πεντηκοστός	DE
 a1:216	A1	für	for	για	DE
-a1:217	A1	Fuß	a foot	πόδι • πέλμα	DE
+a1:217	A1	Fuß	a foot	πόδι	LAB
 a1:218	A1	Fußball	football	ποδόσφαιρο	DE
 a1:219	A1	ganz	whole • quite	ολόκληρος • αρκετά • εντελώς	LAB
 a1:220	A1	Garage	a garage	γκαράζ	DE
@@ -214,7 +214,7 @@ a1:221	A1	Garten	a garden	κήπος	DE
 a1:222	A1	Gast	a guest	καλεσμένος • φιλοξενούμενος	DE
 a1:223	A1	geben	give	δίνω	DE
 a1:224	A1	geboren	born	γεννημένος	DE
-a1:225	A1	gefallen	like	αρέσω	DE
+a1:225	A1	gefallen	like	μου αρέσει	LAB
 a1:226	A1	gegen	against	εναντίον • κατά	DE
 a1:227	A1	gehen	go	πηγαίνω	DE
 a1:228	A1	gelb	yellow	κίτρινος	DE
@@ -612,7 +612,7 @@ a1:631	A1	vierzigste	fortieth	τεσσαρακοστός	DE
 a1:632	A1	Vogel	a bird	πουλί	DE
 a1:633	A1	voll	full	γεμάτος	DE
 a1:635	A1	von	from	από	DE
-a1:636	A1	vor	before • in front of	πριν • μπροστά	DE
+a1:636	A1	vor	before • in front of	πριν (από) • μπροστά από	LAB
 a1:637	A1	Vorname	a first name	μικρό όνομα	DE
 a1:638	A1	Wald	a forest	δάσος	DE
 a1:639	A1	Wand	a wall	τοίχος • τείχος	LAB
@@ -651,7 +651,7 @@ a1:671	A1	Zug	a train	τρένο	DE
 a1:673	A1	zumachen	shut	κλείνω	DE
 a1:674	A1	zurück	back	πίσω	DE
 a1:675	A1	zusammen	together	μαζί	DE
-a1:676	A1	zu viel	too much • too many	υπερβολικά πολύ • πάρα πολύ	DE
+a1:676	A1	zu viel	too much • too many	υπερβολικά πολύ • υπερβολικά πολλοί	LAB
 a1:677	A1	zwanzig	twenty	είκοσι	DE
 a1:678	A1	zwanzigste	twentieth	εικοστός	DE
 a1:679	A1	zwei	two	δύο	DE
@@ -957,7 +957,7 @@ a2:214	A2	Bedienung	service	εξυπηρέτηση	DE
 a2:215	A2	Beere	a berry	μούρο	DE
 a2:216	A2	Beet	a bed	παρτέρι • βραγιά	DE
 a2:218	A2	begleiten	accompany	συνοδεύω	DE
-a2:221	A2	behalten	keep	κρατώ • θυμάμαι	DE
+a2:221	A2	behalten	keep	κρατώ	LAB
 a2:222	A2	beinahe	nearly	σχεδόν	DE
 a2:223	A2	beißen	bite	δαγκώνω	DE
 a2:224	A2	bekannt	known • familiar	γνωστός	DE
@@ -1058,7 +1058,7 @@ a2:324	A2	darauf	on it • after that	πάνω σε αυτό • έπειτα	DE
 a2:325	A2	darüber	about it	σχετικά με αυτό • γι' αυτό	DE
 a2:326	A2	darum	that's why	γι' αυτό	DE
 a2:327	A2	dauern	last	διαρκώ • συνεχίζομαι	DE
-a2:328	A2	davon	of it • from it	από αυτό • γι' αυτό	DE
+a2:328	A2	davon	of it • from it	από αυτό	LAB
 a2:329	A2	davor	in front	μπροστά	DE
 a2:330	A2	dazu	for that	γι' αυτό	DE
 a2:331	A2	Decke	a blanket	κουβέρτα	DE
@@ -1403,7 +1403,7 @@ a2:690	A2	Hundehaare	dog hair	τρίχες σκύλου	DE
 a2:691	A2	Hundehütte	a kennel	σκυλόσπιτο	DE
 a2:692	A2	Hunderasse	a dog breed	ράτσα σκύλου	DE
 a2:693	A2	Hunger	hunger	πείνα	DE
-a2:694	A2	hungern	starve • go hungry	πεινώ • λιμοκτονώ	DE
+a2:694	A2	hungern	starve • go hungry	λιμοκτονώ • πεινώ	LAB
 a2:695	A2	hüpfen	hop	χοροπηδώ • πηδάω	DE
 a2:696	A2	Husten	a cough	βήχας	DE
 a2:697	A2	Hütte	a hut	καλύβα	DE
@@ -1512,7 +1512,7 @@ a2:807	A2	kleben	glue	κολλώ	DE
 a2:808	A2	Klebestift	a glue stick	κόλλα στικ	DE
 a2:810	A2	Kleidung	clothing	ρουχισμός • ρούχα	DE
 a2:811	A2	Kleinbus	a minibus	μικρό λεωφορείο	DE
-a2:812	A2	Kleingarten	an allotment	λαχανόκηπος • μικρός κήπος	DE
+a2:812	A2	Kleingarten	an allotment	λαχανόκηπος (νοικιασμένος) • μικρός κήπος	LAB
 a2:813	A2	Kleingeld	small change	ψιλά • κέρματα	DE
 a2:814	A2	klettern	climb	σκαρφαλώνω	DE
 a2:815	A2	klicken	click	κάνω κλικ	DE
@@ -1984,7 +1984,7 @@ a2:1321	A2	Ski	a ski	σκι	DE
 a2:1322	A2	so viel	so much • as much as	τόσο πολύ • τόσο όσο	LAB
 a2:1323	A2	sobald	as soon as	μόλις • αμέσως μόλις	DE
 a2:1324	A2	sogar	even	ακόμα και	DE
-a2:1325	A2	Sohle	a sole	σόλα • πάτος	DE
+a2:1325	A2	Sohle	a sole	σόλα • πέλμα	LAB
 a2:1326	A2	solange	as long as	όσο • ενόσω	DE
 a2:1327	A2	solcher	such	τέτοιος	DE
 a2:1328	A2	Soldat	a soldier	στρατιώτης	DE
@@ -2026,7 +2026,7 @@ a2:1365	A2	Stau	a traffic jam	μποτιλιάρισμα • κυκλοφορι�
 a2:1366	A2	Staub	dust	σκόνη	DE
 a2:1367	A2	staubig	dusty	σκονισμένος	DE
 a2:1368	A2	Staubsauger	a vacuum cleaner	ηλεκτρική σκούπα	DE
-a2:1369	A2	staunen	be amazed	απορώ • εκπλήσσομαι	DE
+a2:1369	A2	staunen	be amazed	εκπλήσσομαι • απορώ	LAB
 a2:1370	A2	Stecker	a plug	φις	DE
 a2:1372	A2	stellen	put upright	στήνω • βάζω όρθιο	DE
 a2:1373	A2	stehen bleiben	come to a stop	σταματώ	DE
@@ -2216,7 +2216,7 @@ a2:1563	A2	wecken	wake	ξυπνώ	DE
 a2:1564	A2	Wecker	an alarm clock	ξυπνητήρι	DE
 a2:1566	A2	wegen	because of	λόγω • εξαιτίας	DE
 a2:1567	A2	wegfahren	drive away	φεύγω	DE
-a2:1568	A2	weh	sore	επώδυνος	DE
+a2:1568	A2	weh	sore	πονεμένος • επώδυνος	LAB
 a2:1569	A2	wehtun	hurt	πονάω	DE
 a2:1570	A2	weich	soft	μαλακός	DE
 a2:1571	A2	weich gekocht	soft-boiled	μελάτος	DE
@@ -3020,7 +3020,7 @@ b1:728	B1	Eisen	iron	σίδηρος • σίδερο	DE
 b1:729	B1	eisern	iron	σιδερένιος	DE
 b1:730	B1	eisig	icy	παγωμένος • παγερός	DE
 b1:731	B1	Eiskunstlauf	figure skating	καλλιτεχνικό πατινάζ	DE
-b1:732	B1	Eiszapfen	an icicle	σταλακτίτης πάγου	DE
+b1:732	B1	Eiszapfen	an icicle	παγοκρύσταλλος • σταλακτίτης πάγου	LAB
 b1:733	B1	Eiweiß	protein	πρωτεΐνη	LAB
 b1:734	B1	Elch	an elk	άλκη	DE
 b1:735	B1	Elektrizität	electricity	ηλεκτρισμός	DE
@@ -3053,7 +3053,7 @@ b1:767	B1	erblicken	catch sight of	αντικρίζω • βλέπω	DE
 b1:768	B1	sich erbrechen	vomit	κάνω εμετό	DE
 b1:769	B1	Erdbeben	an earthquake	σεισμός	DE
 b1:770	B1	Walderdbeere	a wild strawberry	αγριοφράουλα	DE
-b1:771	B1	Erdnuss	a peanut	φιστίκι	DE
+b1:771	B1	Erdnuss	a peanut	φιστίκι • αραχίδα	LAB
 b1:772	B1	Erdöl	crude oil	αργό πετρέλαιο	LAB
 b1:774	B1	Ereignis	an event	γεγονός	DE
 b1:775	B1	erfinden	invent	εφευρίσκω	DE
@@ -3201,7 +3201,7 @@ b1:940	B1	fortsetzen	continue	συνεχίζω	DE
 b1:941	B1	Frauenarzt	a gynaecologist	γυναικολόγος	DE
 b1:942	B1	Frauenmannschaft	a women's team	γυναικεία ομάδα	DE
 b1:943	B1	frech	cheeky • insolent	αναιδής • θρασύς	DE
-b1:944	B1	Freie	open air	ύπαιθρος	DE
+b1:944	B1	Freie	open air	ύπαιθρο	LAB
 b1:945	B1	Freikarte	a free ticket	δωρεάν εισιτήριο	DE
 b1:946	B1	freilassen	release	απελευθερώνω • αφήνω ελεύθερο	DE
 b1:947	B1	freiwillig	voluntary	εθελοντικός	DE
@@ -3780,7 +3780,7 @@ b1:1587	B1	Kontrolle	a check • a control	έλεγχος	DE
 b1:1588	B1	Kopiergerät	a photocopier	φωτοτυπικό μηχάνημα	DE
 b1:1589	B1	Korken	a cork	φελλός	DE
 b1:1590	B1	Korkenzieher	a corkscrew	τιρμπουσόν	DE
-b1:1591	B1	Kornblume	a cornflower	κενταύριο	DE
+b1:1591	B1	Kornblume	a cornflower	κύανος	LAB
 b1:1592	B1	Körperbau	a physique	σωματική διάπλαση	DE
 b1:1593	B1	Körperkultur	physical culture	φυσική αγωγή	DE
 b1:1594	B1	körperlich	physical	σωματικός • φυσικός	DE
@@ -4042,7 +4042,7 @@ b1:1882	B1	mitführen	take along	παίρνω μαζί μου • κουβαλώ
 b1:1883	B1	Mitgefühl	sympathy	συμπόνια	DE
 b1:1884	B1	Mitleid	pity	οίκτος • συμπόνια	DE
 b1:1885	B1	Mitteilung	a notification	ανακοίνωση • γνωστοποίηση	DE
-b1:1886	B1	Mittelalter	Middle Ages	μεσαίωνας	DE
+b1:1886	B1	Mittelalter	Middle Ages	Μεσαίωνας	LAB
 b1:1887	B1	mittelmäßig	mediocre	μέτριος	DE
 b1:1888	B1	mitten	in the middle	στη μέση • καταμεσής	DE
 b1:1889	B1	mittlere	middle	μεσαίος • μέσος	DE
@@ -4140,7 +4140,7 @@ b1:1986	B1	Niveau	a level	επίπεδο	DE
 b1:1987	B1	Nonne	a nun	μοναχή • καλόγρια	DE
 b1:1988	B1	nördlich	northern	βόρειος	DE
 b1:1989	B1	Nordlicht	northern lights	βόρειο σέλας	DE
-b1:1990	B1	Nordpol	North Pole	βόρειος πόλος	DE
+b1:1990	B1	Nordpol	North Pole	Βόρειος Πόλος	LAB
 b1:1991	B1	Norm	a norm	κανόνας • πρότυπο	DE
 b1:1992	B1	Not	hardship	στέρηση • κακουχία	LAB
 b1:1993	B1	Notaufnahme	an accident and emergency department	τμήμα επειγόντων	DE
@@ -4271,7 +4271,7 @@ b1:2131	B1	pokern	play poker	παίζω πόκερ	DE
 b1:2132	B1	Pol	a pole	πόλος	DE
 b1:2133	B1	Polarfuchs	an Arctic fox	πολική αλεπού	DE
 b1:2134	B1	Polarkreis	a polar circle	πολικός κύκλος	DE
-b1:2135	B1	Polarlicht	aurora borealis	πολικό σέλας	DE
+b1:2135	B1	Polarlicht	aurora borealis	βόρειο σέλας	LAB
 b1:2136	B1	Police	a policy	ασφαλιστήριο	DE
 b1:2137	B1	Versicherungspolice	an insurance policy	ασφαλιστήριο συμβόλαιο	DE
 b1:2138	B1	Poliklinik	a polyclinic	πολυϊατρείο	DE
@@ -4900,7 +4900,7 @@ b1:2817	B1	Stütze	a prop	στήριγμα	DE
 b1:2818	B1	stützen	prop up	στηρίζω	DE
 b1:2819	B1	Sucht	an addiction	εθισμός • εξάρτηση	DE
 b1:2820	B1	südlich	southern	νότιος	DE
-b1:2821	B1	Südpol	South Pole	νότιος πόλος	DE
+b1:2821	B1	Südpol	South Pole	Νότιος Πόλος	LAB
 b1:2822	B1	Sülze	aspic	πηχτή	DE
 b1:2823	B1	Süßwasser	fresh water	γλυκό νερό	DE
 b1:2824	B1	Symbol	a symbol	σύμβολο	DE
@@ -5162,7 +5162,7 @@ b1:3128	B1	verwechseln	confuse	μπερδεύω • συγχέω	DE
 b1:3130	B1	verzeihen	forgive	συγχωρώ	DE
 b1:3131	B1	Verzeihung	forgiveness	συγχώρεση • συγγνώμη	DE
 b1:3133	B1	Videoclip	a video clip	βιντεοκλίπ	DE
-b1:3134	B1	Vieh	livestock	οικόσιτα ζώα	DE
+b1:3134	B1	Vieh	livestock	ζώα εκτροφής	LAB
 b1:3135	B1	vielfach	multiple • many times	πολλαπλός • συχνά • πολλές φορές	DE
 b1:3136	B1	Viereck	a quadrilateral	τετράπλευρο	DE
 b1:3138	B1	Virus	a virus	ιός	DE
@@ -5342,7 +5342,7 @@ b1:3352	B1	Erbe	an inheritance	κληρονομιά	DE
 b1:3353	B1	Schaden	damage	ζημιά • βλάβη	DE
 b1:3354	B1	schaden	harm	βλάπτω	DE
 b1:3355	B1	Vertrauen	trust	εμπιστοσύνη	DE
-b1:3357	B1	Trotz	defiance	πείσμα • ισχυρογνωμοσύνη	DE
+b1:3357	B1	Trotz	defiance	ανυπακοή • πείσμα	LAB
 b1:3358	B1	trotz	despite • in spite of	παρά	DE
 b1:3359	B1	abbiegen	turn off	στρίβω	DE
 b1:3360	B1	Abfalleimer	a rubbish bin	κάδος απορριμμάτων	DE
@@ -5408,12 +5408,12 @@ b1:3430	B1	Broschüre	a brochure	φυλλάδιο	DE
 b1:3431	B1	Buffet	a buffet	μπουφές	DE
 b1:3432	B1	Bundeskanzler	a Federal Chancellor	ομοσπονδιακός καγκελάριος	DE
 b1:3433	B1	Bundespräsident	a Federal President	ομοσπονδιακός πρόεδρος	DE
-b1:3434	B1	Bundesrat	Bundesrat	Ομοσπονδιακό Συμβούλιο	DE
-b1:3435	B1	Bundestag	Bundestag	Ομοσπονδιακή Βουλή	DE
+b1:3434	B1	Bundesrat	Bundesrat	Μπούντεσρατ (Ομοσπονδιακό Συμβούλιο)	LAB
+b1:3435	B1	Bundestag	Bundestag	Μπούντεσταγκ (Ομοσπονδιακή Βουλή)	LAB
 b1:3436	B1	Bürgermeister	a mayor	δήμαρχος	DE
 b1:3437	B1	chic	chic	κομψός	DE
 b1:3438	B1	City	a city centre	κέντρο της πόλης	DE
-b1:3439	B1	Cola	cola	κόλα	DE
+b1:3439	B1	Cola	cola	κόλα (αναψυκτικό)	LAB
 b1:3440	B1	cool	cool	κουλ	DE
 b1:3441	B1	Couch	a couch	καναπές	DE
 b1:3442	B1	Daten	data	δεδομένα	DE
@@ -5488,7 +5488,7 @@ b1:3526	B1	Killer	a killer	δολοφόνος	DE
 b1:3527	B1	Kindertagesstätte	a nursery	παιδικός σταθμός	DE
 b1:3528	B1	Klassenarbeit	a class test	διαγώνισμα	DE
 b1:3529	B1	Klick	a click	κλικ	DE
-b1:3530	B1	Kloß	a dumpling	κνέντελ	DE
+b1:3530	B1	Kloß	a dumpling	ντάμπλινγκ (βραστό ζυμαράκι)	LAB
 b1:3531	B1	Kneipe	a pub	παμπ	LAB
 b1:3533	B1	Kommunikation	communication	επικοινωνία	DE
 b1:3534	B1	Konkurrenz	competition	ανταγωνισμός	DE
@@ -5723,7 +5723,7 @@ b2:21	B2	Aktienkurs	a share price	τιμή μετοχής	DE
 b2:22	B2	allerhand	all sorts of	κάθε λογής • διάφορα	DE
 b2:23	B2	andererseits	on the other hand	από την άλλη	DE
 b2:24	B2	andernfalls	or else	διαφορετικά	DE
-b2:25	B2	anbrechen	begin • break open	αρχίζω • ανοίγω (συσκευασία)	DE
+b2:25	B2	anbrechen	begin • break open	αρχίζω • παραβιάζω	LAB
 b2:26	B2	anbremsen	start braking	αρχίζω να φρενάρω	DE
 b2:28	B2	angeblich	allegedly	όπως υποστηρίζεται • δήθεν	LAB
 b2:29	B2	angeboren	innate • congenital	έμφυτος • συγγενής	DE
@@ -5783,7 +5783,7 @@ b2:86	B2	annähernd	approximate	προσεγγιστικός	LAB
 b2:87	B2	Anorak	an anorak	μπουφάν με κουκούλα	DE
 b2:88	B2	Anwärter	a contender	υποψήφιος • διεκδικητής	DE
 b2:90	B2	Arie	an aria	άρια	DE
-b2:92	B2	Aster	an aster	αστέρι (λουλούδι)	DE
+b2:92	B2	Aster	an aster	αστράκι (λουλούδι)	LAB
 b2:93	B2	Atombombe	an atomic bomb	ατομική βόμβα	DE
 b2:94	B2	Atomenergie	nuclear energy	ατομική ενέργεια • πυρηνική ενέργεια	DE
 b2:95	B2	ausbeuten	exploit	εκμεταλλεύομαι	DE
@@ -6002,7 +6002,7 @@ b2:335	B2	Computervirus	a computer virus	ιός υπολογιστή	DE
 b2:336	B2	Dachs	a badger	ασβός	DE
 b2:337	B2	Dachziegel	a roof tile	κεραμίδι	DE
 b2:338	B2	Dahlie	a dahlia	ντάλια	DE
-b2:339	B2	damalig	of that time	τότε • της εποχής εκείνης	DE
+b2:339	B2	damalig	of that time	της εποχής εκείνης • τότε	LAB
 b2:341	B2	dämmern	get dark • dawn	σουρουπώνει • χαράζει	DE
 b2:342	B2	Dämmerung	dusk • dawn	σούρουπο • λυκόφως • αυγή	DE
 b2:343	B2	dampfen	steam	αχνίζω • εξατμίζομαι	DE
@@ -6300,7 +6300,7 @@ b2:686	B2	Erle	an alder	σκλήθρο	DE
 b2:687	B2	erleiden	sustain	υφίσταμαι • υπομένω	LAB
 b2:688	B2	erlöschen	go out • expire	σβήνω • λήγω • παύω	DE
 b2:691	B2	ermitteln	ascertain	εξακριβώνω • ερευνώ	DE
-b2:692	B2	erniedrigen	degrade	χαμηλώνω • ταπεινώνω	DE
+b2:692	B2	erniedrigen	degrade	υποβιβάζω • ταπεινώνω	LAB
 b2:693	B2	sich erniedrigen	lower oneself	ταπεινώνομαι • εξευτελίζομαι	DE
 b2:694	B2	Ernteertrag	a crop yield	σοδειά	DE
 b2:695	B2	Eröffnung	an opening	άνοιγμα • εγκαίνια	LAB
@@ -6342,7 +6342,7 @@ b2:732	B2	Euter	an udder	μαστός (ζώου)	DE
 b2:734	B2	Exekutive	the executive	εκτελεστική εξουσία	DE
 b2:735	B2	Exil	exile	εξορία • εκτοπισμός	DE
 b2:737	B2	exklusiv	exclusive	εκλεκτός • πολυτελής	LAB
-b2:738	B2	Exot	an exotic	εξωτικός άνθρωπος • εξωτικό φυτό • εξωτικό ζώο	DE
+b2:738	B2	Exot	an exotic	εξωτικό φυτό • εξωτικό ζώο	LAB
 b2:740	B2	Export	an export	εξαγωγή	DE
 b2:741	B2	exportieren	export	εξάγω	DE
 b2:743	B2	Extremismus	extremism	εξτρεμισμός	DE
@@ -6531,7 +6531,7 @@ b2:947	B2	Geschoss	a projectile	βλήμα	DE
 b2:948	B2	Geschütz	a cannon	κανόνι • πυροβόλο	DE
 b2:949	B2	Geschwätz	chatter	φλυαρία • πολυλογία • κουτσομπολιά	DE
 b2:950	B2	geschweige	let alone	πόσο μάλλον • για να μην πω	DE
-b2:951	B2	geschwind	swift	γρήγορος • σβέλτος • επιδέξιος	DE
+b2:951	B2	geschwind	swift	γρήγορος • σβέλτος	LAB
 b2:953	B2	Geschwür	an ulcer	έλκος	DE
 b2:954	B2	Geselle	a journeyman	τεχνίτης • κάλφας	LAB
 b2:956	B2	Gesichtszug	a facial feature	χαρακτηριστικό προσώπου	DE
@@ -6543,12 +6543,12 @@ b2:961	B2	Geständnis	a confession	ομολογία	DE
 b2:962	B2	gestehen	confess	ομολογώ • παραδέχομαι	DE
 b2:963	B2	Gestein	rock	πέτρωμα	DE
 b2:964	B2	Gestell	a stand • a chassis	βάση • στήριγμα • σασί	DE
-b2:965	B2	Gestrüpp	undergrowth	θαμνότοπος • λόχμη	DE
-b2:966	B2	Gesuch	a formal request	παράκληση • αίτηση	DE
+b2:965	B2	Gestrüpp	undergrowth	χαμόκλαδα • λόχμη	LAB
+b2:966	B2	Gesuch	a formal request	αίτηση	LAB
 b2:967	B2	Getriebe	a gearbox	κιβώτιο ταχυτήτων	DE
 b2:968	B2	getüpfelt	dotted	με βούλες	DE
 b2:971	B2	gewaltsam	by force	με τη βία • αναγκαστικά	DE
-b2:972	B2	Gewalttat	an act of violence	βία • πράξη βίας	DE
+b2:972	B2	Gewalttat	an act of violence	πράξη βίας	LAB
 b2:973	B2	gewandt	deft	επιδέξιος • ευκίνητος	DE
 b2:974	B2	Gewässer	waters	νερά • ύδατα	DE
 b2:975	B2	Gewebe	a fabric • a tissue	ύφασμα • ιστός	DE
@@ -6640,7 +6640,7 @@ b2:1065	B2	Harn	urine	ούρα	DE
 b2:1066	B2	Harsch	a snow crust	παγωμένο χιόνι • κρούστα χιονιού	DE
 b2:1067	B2	härten	harden	σκληραίνω • βάφω (μέταλλο)	DE
 b2:1068	B2	hartnäckig	persistent	επίμονος	LAB
-b2:1069	B2	Haube	a bonnet	σκουφάκι • κάλυμμα	DE
+b2:1069	B2	Haube	a bonnet	σκουφάκι • καπό	LAB
 b2:1070	B2	Haushaltung	housekeeping	νοικοκυριό • οικιακή οικονομία	DE
 b2:1071	B2	Hausherr	a head of the household	νοικοκύρης • οικοδεσπότης	DE
 b2:1072	B2	Hausrat	household goods	οικοσκευή	DE
@@ -6683,7 +6683,7 @@ b2:1109	B2	Herzversagen	heart failure	καρδιακή ανεπάρκεια	LAB
 b2:1110	B2	Hetze	incitement	υποκίνηση • παρακίνηση	DE
 b2:1111	B2	hetzen	incite • hound	υποκινώ • εξωθώ • καταδιώκω	DE
 b2:1112	B2	heucheln	feign	προσποιούμαι • υποκρίνομαι	DE
-b2:1113	B2	Heuschnupfen	hay fever	αλλεργική ρινίτιδα • πυρετός του χόρτου	DE
+b2:1113	B2	Heuschnupfen	hay fever	αλλεργική ρινίτιδα	LAB
 b2:1115	B2	Hilfsaktion	an aid operation	εκστρατεία βοήθειας	DE
 b2:1116	B2	Hilfsdienst	a relief service	υπηρεσία αρωγής	DE
 b2:1117	B2	hingeben	give away	χαρίζω • δίνω δωρεάν	LAB
@@ -7018,7 +7018,7 @@ b2:1462	B2	prägen	shape • mint	διαμορφώνω • κόβω (νομίσ�
 b2:1463	B2	prägnant	succinct	περιεκτικός • εύστοχος	DE
 b2:1464	B2	prahlen	boast	καυχιέμαι • κομπάζω	DE
 b2:1465	B2	prämieren	award a prize	βραβεύω	DE
-b2:1466	B2	Präsidium	an executive committee • a presidium	προεδρείο	DE
+b2:1466	B2	Präsidium	an executive committee • a presidium	εκτελεστική επιτροπή • προεδρείο	LAB
 b2:1467	B2	predigen	preach	κηρύσσω	DE
 b2:1468	B2	Preisträger	a prizewinner • a laureate	βραβευμένος	DE
 b2:1469	B2	Presseagentur	a press agency	πρακτορείο ειδήσεων • πρακτορείο τύπου	DE
@@ -7166,20 +7166,20 @@ b2:1626	B2	Sehkraft	eyesight	όραση • οπτική ικανότητα	DE
 b2:1627	B2	Naturseide	natural silk	φυσικό μετάξι	DE
 b2:1628	B2	Sein	being	ύπαρξη • είναι	DE
 b2:1629	B2	Selbstgefühl	self-esteem	αυτοεκτίμηση	LAB
-b2:1630	B2	Selbstkosten	cost price	κόστος παραγωγής	DE
+b2:1630	B2	Selbstkosten	cost price	τιμή κόστους • κόστος παραγωγής	LAB
 b2:1631	B2	Selbstkritik	self-criticism	αυτοκριτική	DE
 b2:1632	B2	selbstlos	selfless	ανιδιοτελής	DE
 b2:1633	B2	Selbstmord	suicide	αυτοκτονία	DE
 b2:1635	B2	Senat	a senate	γερουσία • σύγκλητος (πανεπιστημίου)	DE
 b2:1636	B2	Sensenblatt	a scythe blade	λεπίδα κόσας	DE
-b2:1638	B2	Separatismus	separatism	αποσχιστικό κίνημα • αυτονομισμός	DE
+b2:1638	B2	Separatismus	separatism	αυτονομισμός • αποσχιστικές τάσεις	LAB
 b2:1640	B2	Seuchenherd	a centre of an epidemic	εστία επιδημίας	DE
 b2:1641	B2	sickern	seep	διαρρέω	LAB
 b2:1642	B2	siegreich	victorious	νικηφόρος	DE
 b2:1643	B2	Silberschmied	a silversmith	αργυροχόος	DE
 b2:1644	B2	Simulator	a simulator	προσομοιωτής	DE
 b2:1645	B2	simulieren	simulate	προσομοιώνω • μιμούμαι • προσποιούμαι	LAB
-b2:1647	B2	sittlich	virtuous	ηθικός	DE
+b2:1647	B2	sittlich	virtuous	ενάρετος • ηθικός	LAB
 b2:1648	B2	Skalpell	a scalpel	νυστέρι	DE
 b2:1650	B2	sofern	provided that	αν • εφόσον	DE
 b2:1651	B2	Söldner	a mercenary	μισθοφόρος	DE
@@ -7265,7 +7265,7 @@ b2:1737	B2	Totenschein	a death certificate	πιστοποιητικό θανάτ
 b2:1741	B2	Tragbahre	a stretcher	φορείο	DE
 b2:1742	B2	Trägerrakete	a launch vehicle	πύραυλος εκτόξευσης	DE
 b2:1743	B2	Transit	transit	διαμετακόμιση • τράνζιτ	DE
-b2:1744	B2	Transvestit	a cross-dresser	τραβεστί	DE
+b2:1744	B2	Transvestit	a cross-dresser	παρενδυσίας • τραβεστί	LAB
 b2:1745	B2	Trauma	trauma	τραύμα	DE
 b2:1746	B2	treffend	apt	εύστοχος • χαρακτηριστικός	DE
 b2:1747	B2	Tretmine	an anti-personnel mine	νάρκη κατά προσωπικού	DE
@@ -7273,7 +7273,7 @@ b2:1748	B2	treuherzig	open-hearted	ειλικρινής • εγκάρδιος	D
 b2:1749	B2	treulos	disloyal • unfaithful	άπιστος • αναξιόπιστος	DE
 b2:1751	B2	Triumphbogen	a triumphal arch	αψίδα θριάμβου	DE
 b2:1752	B2	Triumphzug	a triumphal procession	θριαμβευτική πομπή	DE
-b2:1753	B2	Trockenlegung	drainage	αποξήρανση	DE
+b2:1753	B2	Trockenlegung	drainage	αποστράγγιση • αποξήρανση	LAB
 b2:1754	B2	Trommelfell	an eardrum	τύμπανο (αυτιού)	DE
 b2:1756	B2	trügerisch	deceptive	απατηλός	DE
 b2:1757	B2	Tugend	a virtue	αρετή	DE
@@ -7324,7 +7324,7 @@ b2:1809	B2	unbebaut	uncultivated • undeveloped	ακαλλιέργητος • 
 b2:1811	B2	unbegreiflich	incomprehensible	ακατανόητος • ακατάληπτος	DE
 b2:1812	B2	unbegründet	unfounded	αβάσιμος • αστήρικτος	DE
 b2:1815	B2	unbemerkbar	imperceptible	ανεπαίσθητος	DE
-b2:1816	B2	unberechenbar	unpredictable	απρόβλεπτος • ανυπολόγιστος	DE
+b2:1816	B2	unberechenbar	unpredictable	απρόβλεπτος	LAB
 b2:1817	B2	unbeschränkt	unlimited	απεριόριστος	DE
 b2:1818	B2	unbestechlich	incorruptible	αδιάφθορος	DE
 b2:1819	B2	unbewusst	unconscious	ασυνείδητος • ενστικτώδης	LAB
@@ -7378,7 +7378,7 @@ b2:1870	B2	veranlassen	prompt	προκαλώ • δίνω αφορμή • πα�
 b2:1871	B2	verbittert	embittered	πικραμένος	DE
 b2:1872	B2	verborgen	hidden	κρυμμένος • μυστικός	DE
 b2:1873	B2	verdauen	digest	χωνεύω	DE
-b2:1874	B2	Verdienst	a merit	προσφορά • συμβολή	DE
+b2:1874	B2	Verdienst	a merit	αξία • προσφορά	LAB
 b2:1875	B2	Verdruss	an annoyance	ενόχληση • εκνευρισμός • δυσαρέσκεια	LAB
 b2:1876	B2	verdünnen	dilute • thin	αραιώνω • νερώνω	LAB
 b2:1877	B2	verehren	revere	τιμώ • σέβομαι	LAB
@@ -7520,10 +7520,10 @@ b2:2039	B2	Wehe	a drift	σωρός χιονιού • σωρός άμμου	LAB
 b2:2041	B2	Wehrpflicht	conscription	υποχρεωτική στράτευση	DE
 b2:2043	B2	Weinbau	wine-growing	αμπελουργία	DE
 b2:2044	B2	Weise	a wise man • a sage	σοφός	DE
-b2:2045	B2	weitsichtig	long-sighted • far-sighted	προνοητικός • υπερμέτρωπας	DE
+b2:2045	B2	weitsichtig	long-sighted • far-sighted	υπερμέτρωπας • προνοητικός	LAB
 b2:2046	B2	Welpe	a puppy	κουτάβι	DE
 b2:2047	B2	Weltlage	an international situation	διεθνής κατάσταση	DE
-b2:2048	B2	Weltmacht	a world power	υπερδύναμη • μεγάλη δύναμη	DE
+b2:2048	B2	Weltmacht	a world power	παγκόσμια δύναμη • μεγάλη δύναμη	LAB
 b2:2049	B2	Weltraumfahrt	space travel	διαστημικά ταξίδια	LAB
 b2:2050	B2	Wendepunkt	a turning point	σημείο καμπής	DE
 b2:2051	B2	Werft	a shipyard	ναυπηγείο	DE
@@ -7827,7 +7827,7 @@ b2:2434	B2	Anblick	a sight	θέαμα	DE
 b2:2436	B2	aua	ouch	άου	DE
 b2:2438	B2	Teenager	a teenager	έφηβος	DE
 b2:2440	B2	sacht	gently	απαλά	DE
-b2:2441	B2	Single	a single person	εργένης	DE
+b2:2441	B2	Single	a single person	άγαμος • εργένης	LAB
 b2:2443	B2	Thron	a throne	θρόνος	DE
 b2:2444	B2	riskant	risky	ριψοκίνδυνος	DE
 b2:2445	B2	antreten	take up	αναλαμβάνω	DE
@@ -8197,7 +8197,7 @@ c1:12	C1	Altweibersommer	an Indian summer	μικρό καλοκαιράκι • 
 c1:13	C1	anfechten	contest	αμφισβητώ • προσβάλλω	DE
 c1:14	C1	allerseits	from all sides	από όλες τις πλευρές	DE
 c1:15	C1	anderweitig	elsewhere	αλλού	LAB
-c1:16	C1	Abrüstungsabkommen	a disarmament treaty	συμφωνία αφοπλισμού	DE
+c1:16	C1	Abrüstungsabkommen	a disarmament treaty	συνθήκη αφοπλισμού	LAB
 c1:17	C1	Abrüstungsverhandlungen	disarmament talks	διαπραγματεύσεις αφοπλισμού	DE
 c1:19	C1	Abart	a deviation • an aberration	παρέκκλιση • απόκλιση	DE
 c1:20	C1	abstumpfen	dull • desensitise	αμβλύνω • κάνω αναίσθητο	DE
@@ -8255,7 +8255,7 @@ c1:81	C1	Hausangestellte	a domestic worker	οικιακή βοηθός	DE
 c1:82	C1	hinaufklettern	climb up	σκαρφαλώνω • ανεβαίνω	DE
 c1:83	C1	hintereinander	one behind the other	ο ένας πίσω από τον άλλο	DE
 c1:84	C1	Hochzeitsbrauch	a wedding custom	γαμήλιο έθιμο	DE
-c1:85	C1	Hochzeitsfeier	a wedding celebration • a wedding reception	γαμήλια γιορτή	DE
+c1:85	C1	Hochzeitsfeier	a wedding celebration • a wedding reception	γαμήλια γιορτή • γαμήλια δεξίωση	LAB
 c1:87	C1	identifizieren	identify	αναγνωρίζω • ταυτοποιώ	DE
 c1:88	C1	Inflationsrate	an inflation rate	ποσοστό πληθωρισμού	DE
 c1:89	C1	Schlaginstrument	a percussion instrument	κρουστό όργανο	DE
@@ -8374,7 +8374,7 @@ c1:229	C1	Beschaffenheit	nature • quality	ιδιότητα • φύση • υ
 c1:230	C1	bescheinigen	certify	βεβαιώνω • πιστοποιώ	DE
 c1:232	C1	beschlagnahmen	confiscate	κατάσχω • δημεύω	DE
 c1:235	C1	beträchtlich	substantial	σημαντικός • σεβαστός	DE
-c1:236	C1	Betriebskosten	operating costs	λειτουργικά έξοδα • έξοδα παραγωγής	DE
+c1:236	C1	Betriebskosten	operating costs	λειτουργικά έξοδα	LAB
 c1:237	C1	Betriebssystem	an operating system	λειτουργικό σύστημα	DE
 c1:238	C1	bevollmächtigen	empower	εξουσιοδοτώ	DE
 c1:239	C1	bevorstehend	forthcoming	επικείμενος • προσεχής	DE
@@ -8650,7 +8650,7 @@ c1:531	C1	verurteilen	convict	καταδικάζω	DE
 c1:532	C1	vervielfältigen	duplicate	αναπαράγω • βγάζω αντίγραφα	LAB
 c1:533	C1	vervollkommnen	perfect	τελειοποιώ • βελτιώνω	DE
 c1:534	C1	sich vervollkommnen	improve one's knowledge	βελτιώνω τις γνώσεις μου	DE
-c1:536	C1	Volksabstimmung	a referendum	λαϊκή ψηφοφορία • δημοψήφισμα	DE
+c1:536	C1	Volksabstimmung	a referendum	δημοψήφισμα • λαϊκή ψηφοφορία	LAB
 c1:537	C1	Volksbefragung	a public consultation	δημόσια διαβούλευση	LAB
 c1:538	C1	Vollversammlung	a plenary session • a general assembly	ολομέλεια • γενική συνέλευση	DE
 c1:539	C1	voreingenommen	prejudiced	προκατειλημμένος • μεροληπτικός	DE
@@ -8702,7 +8702,7 @@ c2:23	C2	Bequemlichkeit	convenience	ευκολία • άνεση	LAB
 c2:25	C2	Berufsausbildung	vocational training	επαγγελματική εκπαίδευση	DE
 c2:26	C2	Tintenstrahldrucker	an inkjet printer	εκτυπωτής ψεκασμού μελάνης	DE
 c2:27	C2	Gewichtseinheit	a unit of weight	μονάδα βάρους	DE
-c2:29	C2	entgegenkommen	come to meet • accommodate	έρχομαι από απέναντι • διευκολύνω	DE
+c2:29	C2	entgegenkommen	come to meet • accommodate	προϋπαντώ • διευκολύνω	LAB
 c2:30	C2	Gebrauchtwagen	a second-hand car	μεταχειρισμένο αυτοκίνητο	DE
 c2:32	C2	Gehaltsabrechnung	a payslip	εκκαθαριστικό μισθοδοσίας	DE
 c2:33	C2	Gehaltserhöhung	a salary increase	αύξηση μισθού	DE

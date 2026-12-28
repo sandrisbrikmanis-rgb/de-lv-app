@@ -1,5 +1,6 @@
 id	glosa	kods	iemesls
 a1:30	a îmbrăca • a se îmbrăca • a-și pune (pălăria, ochelarii)	A	cepuri un brilles liek (a pune), ne „îmbrăca”; DUBL
+a1:38	măr (pom)	2S	„pom de măr” vārdnīcā nav, šķiet kalks no vācu Apfelbaum; ābele = măr (vīr. dz.), precizējums iekavās atšķir no augļa (a1:0); meklet.py (măr = apple tree)
 a1:46	medic • doctor • doctoriță	A	angļu vārds abiem dzimumiem; DUBL
 a1:57	din • afară din	P	out of = no iekšas ārā; „de la” = from; meklet.py (din)
 a1:64	cadă • vană	P	baie = vannas istaba (a1:65); te vanna; meklet.py
@@ -45,9 +46,12 @@ a1:702	a pleca	P	„a decola” = pacelties (lidmašīnai); depart arī par vilc
 a1:703	a marca cu o cruciuliță	P!	„a bifa” = atzīmēt ar ķeksīti; cruciuliță meklet.py tikai kā „cruce” atvasinājums
 a1:711	în străinătate	P	apstākļa vārds, nevis lietvārds; meklet.py
 a1:713	a stinge • a opri	A	„a stinge” der gaismai, ierīcei „a opri”; meklet.py
+a1:754	a aduce cu sine	2S	citādi vienāds ar bring (a1:111); bring along = atnest līdzi; bez vārdnīcas apstiprinājuma
+a1:755	a veni împreună (cu cineva)	2S	„a veni cu” ir nepabeigta frāze (prievārds bez papildinātāja); meklet.py (veni), vārdkopa vārdnīcā nav apstiprināta
 a2:13	a încuia	N	„a încheia”, „a termina” no vācu abschließen
 a2:16	a pune jos • a întrerupe (apa, gazul)	N	„a parca” no vācu abstellen; cut off = pārtraukt piegādi; meklet.py
 a2:19	a aștepta • a sta în expectativă	A!	„a aștepta” vien = wait; vārdkopu pārbaudīt normas vārdnīcā
+a2:24	acvilă • vultur	2S	„vultur” ir arī vulture (grifs); viennozīmīgais eagle = acvilă; meklet.py (acvilă, vultur)
 a2:44	remorcă • susținător	N	„pandantiv” (kulons) no vācu Anhänger
 a2:55	a fixa • a atașa	P	attach = piestiprināt; DUBL, meklet.py
 a2:57	a se înscrie	P	sign up = pašam pieteikties; meklet.py (înscrie, atgriezeniski)
@@ -68,6 +72,7 @@ a2:136	a supăra • a tulbura	P	upset = apbēdināt, satraukt; „a enerva” =
 a2:139	a striga • a deschide (date)	N	trešā nozīme „a chema” no vācu aufrufen
 a2:145	a dezgheța • a se dezgheța • a decongela	A	thaw arī nepārejošs; meklet.py
 a2:151	a crește	N	„a tachina” no vācu aufziehen
+a2:163	lichidare de stoc	2S	„soldare” vārdnīcā nav, pirmais variants pietiek; meklet.py
 a2:187	cale ferată • șină	R	trūka track; meklet.py
 a2:193	panglică • sfoară • șnur	R	trūka string; „legătură” neder; meklet.py
 a2:207	fermier • agricultor	P	„țăran” = peasant, arī nievājošs; meklet.py
@@ -101,8 +106,10 @@ a2:601	gratuit • gratis	F	„pe gratis” ir sarunvalodas forma, norma „grat
 a2:612	exerciții fizice • gimnastică	P	angļu physical exercise ir plašāks par vingrošanu; bibl. exercițiu = exercise
 a2:620	carne de pui	P	te gaļa, ne putns (CITUR a1:326 găină • pui); bibl. en chicken (meat): pui
 a2:622	pauză între reprize	P	„repriză” = puslaiks, half-time = pārtraukums; bibl. en half-time: pauză
+a2:632	ganteră	2D	„halteră” = svarstienis (barbell), dumbbell = ganteră; bibl. halteră: barbell, no angļu val. dumbbell: ganteră
 a2:647	cămin • adăpost	R	trūka shelter; bibl. adăpost = shelter
 a2:653	aragaz • plită	P	„sobă” = apkures krāsns (stove a2:1035); bibl. en cooker: aragaz, plită = hotplate, stove
+a2:655	hering	2S	„scrumbie” = makrele (mackerel), ne siļķe; bibl. scrumbie: mackerel
 a2:675	hochei pe iarbă	P	te lauka hokejs, ne vispār hokejs; bibl. en field hockey
 a2:682	pagină principală	P	„pagină de internet” = jebkura tīmekļa lapa; bibl. en home page
 a2:700	gustare	N	„bufet” = ēstuve, bufete, ne uzkoda; bibl. en snack
@@ -111,6 +118,7 @@ a2:716	vreun • oarecare • orice	R	trūka any = jebkāds; bibl. en any: orice
 a2:725	pe • câte	N	„vreodată” = ever, ne per; bibl. pe = each (apiece), câte = distributīvs
 a2:730	acel • acela	P	noteicējs pirms lietvārda ir „acel”; „acela” ir vietniekvārds; bibl. en that: acel
 a2:737	coacăză roșie	P	„coacăză” = jebkura jāņoga vai upene; te sarkanā; bibl. coacăză = currant
+a2:741	gândac	2S	„cărăbuș” = tikai maijvabole (cockchafer), ne vabole vispār; bibl. cărăbuș: cockchafer
 a2:758	cană • ulcior	A	„ibric” = kafijas vai tējas kanna vārīšanai; DUBL ulcior • cană
 a2:763	a se strica • a (se) sparge • a (se) rupe	A	break ir arī pārejošs; DUBL a rupe • a sparge; bibl. rupe = to break
 a2:764	caramea • caramel	R	caramel ir arī dedzināta cukura masa; bibl. en caramel: caramel, caramea
@@ -161,6 +169,7 @@ a2:1474	batic • basma	N	„pânză” = audekls (cloth); „eșarfă” = šal
 a2:1479	pungă de hârtie	P	„pungă” ir jebkurš maisiņš; bibl. hârtie = paper
 a2:1490	degeaba • în zadar	N	„gratuit” = bez maksas (free of charge); bibl. en in vain: degeaba
 a2:1491	a schimba trenul	P	angliski tikai vilciens; bibl. schimba, tren
+a2:1500	lecție • oră	2S	„predare” = mācīšana (teaching) vai nodošana, ne nodarbība; bibl. predare: hand over, capitulation, teaching
 a2:1538	dimineață târzie • înainte de prânz	P	„dimineață” vien = rīts (morning); bibl. dimineață, târziu
 a2:1548	vagon	N	„mașină” = automašīna (car); bibl. vagon = carriage, coach
 a2:1567	a pleca cu mașina	P	trūka „ar auto”; „a pleca” vien = leave, go away (a2:514)
@@ -176,6 +185,7 @@ a2:1643	educație • învățământ	P	formare profesională = arodapmācība (
 a2:1651	a face lucru manual • a meșteri	P!	a meșteri viens = meistarot; lucru manual = rokdarbi, savienojums jāpārbauda
 a2:1674	portofel • portmoneu	R	trūka „purse” (GB); meklet portmoneu = purse, wallet
 a2:1683	asistentă medicală • asistent medical	P	nurse ir abas dzimtes, sieviešu forma biežāka; meklet nurse = asistentă medicală
+a2:1697	tăieței	2S	ŠAUBA izlemta: pamatforma ir tăieței (daudzskaitlinieks), „tăiței” ir tikai tās variants un rakstības sarakstā nav; vienskaitļi tăiețel, tăițel bibliotēkā nav apstiprināti; meklet tăieței, tăiței
 a2:1703	ieftin • avantajos	P	inexpensive = lēts; meklet ieftin = cheap
 a2:1728	a face surfing • a naviga pe internet	P!	a naviga = kuģot vai pārlūkot, trūka „braukt pa viļņiem”; surfing vārdnīcā, savienojums jāpārbauda
 a2:1746	spiritual (cu umor) • amuzant	P!	amuzant = funny; asprātīgs = spiritual, bet bibliotēkā tikai „garīgs”, jāpārbauda DEX
@@ -247,6 +257,7 @@ b1:502	combustibil • carburant	A	trūka „degviela”; meklet fuel = carburan
 b1:510	supă • bulion	P	meklet broth = bulion, supă; zeamă = arī sula, mērce
 b1:512	a rage • a urla	P	a răcni = kliegt (cilvēks); meklet roar = rage, urla
 b1:513	a zumzăi • a bâzâi	P	a mormăi = murmināt, rūkt (vācu brummen); meklet zumzăi = buzz
+b1:532	sâni • piept	2S	angļu „breasts” ir daudzskaitlis; sân = viena krūts, daudzskaitlis sâni; meklet sân, sâni
 b1:546	clip video • clamă	A	trūka „īss video”; meklet clip = clip (video); atšķiras arī no b1:1512
 b1:551	pod (al casei)	P	pod viens = arī tilts
 b1:561	despre aceasta • la aceasta	P	de aceasta nesedz „about it”
@@ -339,6 +350,7 @@ b1:1379	rugător • implorator	P	insistent nav pleading; meklet rugător „ple
 b1:1382	în stare de funcționare • funcțional	P	intact = neskarts; meklet funcționare
 b1:1427	urale • strigăte de bucurie	P	cheering = gavilēšana balsī, ne prieks; meklet urale „cheers”
 b1:1428	a ovaționa • a striga de bucurie	P	cheer = uzgavilēt; meklet ovaționa „to cheer”
+b1:1430	a avea mâncărimi • a mânca (despre piele)	2S	„a mânca pielea” nenoteiksmē burtiski ir „ēst ādu” (saka „mă mănâncă pielea”); meklet mânca „to itch”, mâncărime „itch”
 b1:1436	avocat • jurist	A	lawyer parasti = avocat; meklet avocat
 b1:1437	juriu • jurați	A	arī tiesas zvērinātie; meklet jurat „juror”
 b1:1450	cu sânge rece • nemilos	P	„cu sânge rece” var nozīmēt arī mierīgi; meklet nemilos
@@ -396,7 +408,6 @@ b1:1892	rețea de telefonie mobilă	N	telefonie mobilă = mobilie sakari, ne tī
 b1:1926	major	N	matur = nobriedis
 b1:1965	cheltuieli suplimentare • costuri suplimentare	N	utilități = komunālie maksājumi; meklet cost
 b1:1971	a tinde • a avea tendința	P	„a se înclina” = paklanīties; meklet tendință
-b1:1973	cuișoară	F!	vienskaitlis kā angļu vārdam; bibliotēkā tikai cuișoare (kā TAGAD)
 b1:1992	greutăți • privațiuni • lipsuri	P	difficult conditions; meklet --no en hardship: greutate; privațiune
 b1:1998	treaz • nebăut	N	„pe stomacul gol” ir vācu nüchtern
 b1:2013	pustiu • dezolant • mohorât	R	dreary = drūms; meklet dezolant, mohorât „gloomy”
@@ -411,6 +422,7 @@ b1:2118	planificat • sistematic	R	systematic; meklet sistematic
 b1:2141	tapițerie	N	pernă = spilvens
 b1:2142	a bubui • a hurui	P	„a face zgomot” = trokšņot (b1:1724); meklet hurui „to rumble”
 b1:2147	transfer de bani • mandat poștal	R	money transfer; meklet transfer
+b1:2162	praf • vârf de cuțit	2S	šķipsna starp pirkstiem = „un praf (de sare)”; „vârf de cuțit” ir naža gals, tāpēc otrais; bibliotēkā šīs nozīmes nav, pēc valodas izjūtas
 b1:2164	repetiție	N	probă, test ir vācu Probe; meklet repetiție „rehearsal”
 b1:2173	pliant • prospect	P!	leaflet = pliant; bibliotēkā tikai kā īpašības vārds
 b1:2210	a se înălța	N	„a ieși în afară” = izvirzīties uz āru
@@ -507,6 +519,7 @@ b1:2807	treaptă	N	„nivel” = līmenis, te kāpņu pakāpiens
 b1:2831	a mustra	N	„a critica” = kritizēt; meklet RO (reprimand = mustra)
 b1:2834	măsură (în muzică)	P	„tact” = ritms, takta izjūta; meklet RO (measure, musical)
 b1:2893	ton	N	„sunet” = skaņa (sound)
+b1:2899	lent • leneș	2S	sluggish te = gauss, lēns kustībās vai reakcijā; „leneș • indolent” = slinks, kūtrs pēc rakstura; meklet RO (lent = slow)
 b1:2900	purtător • transportator	N	„hamal” = nesējs, krāvējs (porter); meklet RO
 b1:2908	lovitură reușită	N	„gol” = vārti (goal)
 b1:2909	a mâna • a practica	R	dzīt lopus = a mâna; meklet RO (drive)
@@ -527,6 +540,7 @@ b1:3013	neliniște • tulburări	R	unrest = nemieri sabiedrībā; meklet RO (un
 b1:3030	vreme rea	N	„furtună” = vētra (storm)
 b1:3031	ușor bolnav • indispus	P	„stânjenit” = samulsis; meklet RO (bolnav)
 b1:3042	pansament • asociație	R	trūka „association”; meklet RO
+b1:3045	a se trece (despre flori)	2S	finish flowering = noziedēt; „a se ofili” = vīst un jau ir wilt glosa (b1:3226); meklet RO (ofili = wither), „a se trece” šajā nozīmē pēc valodas izjūtas
 b1:3049	infracțiune	N	viltus draugs: „crimă” galvenokārt = slepkavība; meklet RO (crime)
 b1:3084	a muta • a reprograma	P!	„a amâna” = atlikt uz vēlāku; „reprograma” laika nozīmē jāpārbauda
 b1:3088	a da în chirie • a închiria (cuiva)	P	kails „a închiria” ir arī īrēt; meklet RO (chirie)
@@ -544,10 +558,13 @@ b1:3200	sporturi nautice	F	angļu vārds daudzskaitlī; meklet RO (nautic)
 b1:3201	schi (pentru schi nautic)	P!	„schi nautic” ir sporta veids, te pati slēpe; jāpārbauda
 b1:3203	web • internet	P!	the Web nav tas pats, kas internets; „web” rakstība jāpārbauda
 b1:3213	de sex feminin • feminin	P	kails „feminin” = arī sievišķīgs (feminine)
+b1:3214	a se retrage	2S	retreat (karaspēks) = a se retrage; pirmais variants „a ceda” = piekāpties, padoties (vācu weichen); pēc valodas izjūtas, bibliotēkā retreat nav
 b1:3219	brandy • vinars	P	„coniac” = konjaks (cognac), te ne tikai; meklet RO, W
 b1:3244	vestic • la vest de	R	trūka „west of”; meklet RO (vest)
 b1:3252	la revedere (la telefon)	P	atvadas pa telefonu
+b1:3254	cât de departe • în ce măsură	2S	secība: how far vispirms ir attālums, tad mērs; pēc valodas izjūtas
 b1:3262	carnet de note	N	„certificat” = apliecība vispār, nevis skolēna atzīmes
+b1:3306	rămurică • crenguță	2D	twig = tievs zariņš; „ramură • creangă” = branch, tieši tāda pati glosa jau ir a2:94; meklet RO (rămurică: twig)
 b1:3357	sfidare • îndărătnicie	P	atklāta nepakļaušanās; „încăpățânare” = stubbornness; meklet RO (defiance)
 b1:3374	instituție publică • oficiu	P	valsts iestāde; meklet RO (instituție)
 b1:3381	a achiziționa • a dobândi	A	acquire arī „iegūt”; meklet RO (dobândi = acquire)
@@ -573,6 +590,7 @@ b1:3554	atenționare • somație de plată	P	kails „somație” = juridisks p
 b1:3584	zilele trecute • deunăzi	P	pirms dažām dienām, „recent” = recently; meklet RO (deunăzi)
 b1:3588	a fi de folos	P	„a folosi” parasti = lietot; meklet RO (folos)
 b1:3593	în ansamblu • în general	P	apstākļa vārds, „global” = pasaules mēroga; meklet RO
+b1:3631	sperietură • spaimă	2S	pēkšņs izbīlis = sperietură; „spaimă” vispirms = bailes, šausmas; RO vārdnīca: sperietură = scare, spaimă = fear, terror
 b1:3634	eu însumi • tu însuți • singur	R	„singur” viens pats nozīmē arī „vientuļš”; myself/yourself = însumi/însuți; RO vārdnīca
 b1:3640	astfel încât • ca să	A	arī mērķis (so that = lai); RO vārdnīca
 b1:3659	amendă pentru parcare ilegală	P	„amendă” ir jebkurš naudas sods, te par stāvēšanu; RO vārdnīca (amendă, parcare)
@@ -629,11 +647,13 @@ b2:179	a readuce la viață • a înviora	P	trūka „atdzīvināt”; RO vārd
 b2:182	a expune (la lumină)	P	„a lumina” = apgaismot; RO vārdnīca: expose (film) = expune
 b2:186	denumire	N	„numire” pirmkārt = iecelšana amatā; RO vārdnīca
 b2:196	a numi (într-o funcție)	N	„a chema” = saukt, lieks; precizēts, jo „a numi” arī = nosaukt; RO vārdnīca (funcție)
+b2:198	a se baza pe • a se întemeia pe	2S	angļu vārdā ir prievārds „on”, glosā trūkst „pe” (citur, piem. b2:204, prievārds ir)
 b2:206	a jura • a implora	N	„a invoca” lieks (gari, liecinieki)
 b2:211	stoc • inventar	N	„efectiv” = sastāvs, lieks; secība kā angļu vārdiem
 b2:216	a iradia	N	„a lumina” = apgaismot; RO vārdnīca: iradia = to irradiate
 b2:217	a contesta	N	„a suporta cheltuielile” ir tikai vācu bestreiten
 b2:218	consternat • dezorientat	P	bewildered = apmulsis; RO vārdnīca: dezorientat = bewildered
+b2:219	a se ocupa de • a participa la	2S	angļu vārdā ir prievārdi „in”, glosā trūkst „de” un „la”
 b2:221	a afirma • a susține	P	„a asigura” = apdrošināt, nodrošināt (assure); RO vārdnīca: susține = to claim, affirm
 b2:233	irigare • irigație	N	„sistem de irigații” ir sistēma, nevis darbība; RO vārdnīca: irigație = irrigation
 b2:234	candidatură • cerere de angajare	N	„dosar de candidatură” = dokumentu mape, lieks
@@ -645,6 +665,8 @@ b2:259	a se umfla	N	„a se făli” = lielīties, tikai vācu sich blähen
 b2:263	a albi • a decolora	N	„a păli” = nobālēt, lieks
 b2:264	a orbi (cu o lumină puternică)	N	„a amăgi” = maldināt, tikai vācu blenden; RO vārdnīca (lumină, puternic)
 b2:274	sânge conservat	N	„pungă de sânge” = asins maiss
+b2:288	bordură • garnitură	2S	„tiv” = vīle, atloks (hem), nevis dekoratīva apmale; RO vārdnīca: tiv = hem (garnitură kā „rotājums drēbei” vārdnīcā neapstiprinās, tur tikai gasket; ja šaubas, atstāt tikai „bordură”)
+b2:293	locul incendiului	2S	„loc incendiat” = nodedzis laukums, „zonă afectată…” = skartā zona; scene of the fire = ugunsgrēka vieta; valodas izjūta, vārdkopa vārdnīcā nav meklēta
 b2:310	cocoașă	N	„spinare” = mugura; RO vārdnīca: cocoașă = hump
 b2:311	mâner • umeraș	N	„scară de șa” = kāpslis (stirrup)
 b2:321	civic • burghez	P	„civil” = civils (civil); RO vārdnīca: civic
@@ -680,6 +702,9 @@ b2:566	a iniția • a declanșa	N	„a introduce” = ievadīt, ieviest
 b2:567	a avea sens • a fi logic	P	make sense = a avea sens; RO vārdnīca (en make sense)
 b2:568	a aduce • a interna	A	bring in = atvest; „a preda” = nodot, mācīt; RO vārdnīca: aduce = to bring
 b2:575	incizie • tăietură	N	„cotitură” = pagrieziens
+b2:579	rezonabil	2D	„înțelegător” = saprotošs, iejūtīgs (understanding), no vācu einsichtig; RO vārdnīca: rezonabil = reasonable, sensible; înțelegător = understanding
+b2:583	unanim	2S	„în unanimitate” ir apstākļa vārds (vienbalsīgi), angļu vārds ir īpašības vārds; RO vārdnīca: unanim = unanimous
+b2:584	a se revărsa • a năvăli	2S	„a intra” = vienkārši ieiet, par vispārīgu; RO vārdnīca: revărsa = pour out, gush; năvăli = rush at, invade
 b2:593	a inaugura	N	„a iniția” = iesvētīt, uzsākt
 b2:605	vanitos • îngâmfat	N	„zadarnic” = veltīgs, te ne
 b2:610	a fi recomandabil	N	„a-și lua rămas-bun” = atvadīties, tikai vācu sich empfehlen
@@ -688,6 +713,7 @@ b2:616	a se lipsi de • a se descurca fără	N	„a duce lipsă de” = trūkt;
 b2:618	naștere • eliberare	P	„scutire” = atbrīvojums no pienākuma; secība kā angļu vārdiem; RO vārdnīca: release = eliberare
 b2:622	a fi omis • a-i ieși din minte	N	„a cădea” = krist; „a scăpa din minte” nav pareiza izteiksme; RO vārdnīca (ieși, minte)
 b2:625	a aprinde • a stârni	P	„a entuziasma” = sajūsmināt, „a se aprinde” nav pārejošs; RO vārdnīca: kindle = aprinde, stârni
+b2:629	a se abține de la	2S	angļu vārdā ir „from”, glosā trūkst „de la”
 b2:632	a slăbi • a vlăgui	N	„a combate” = apkarot, atspēkot
 b2:638	a scoate • a deduce	N	„a lua” = ņemt, lieks
 b2:651	a priva de • a se sustrage de la	P	„a retrage, a lua” = atsaukt, ņemt; RO vārdnīca: priva = to deprive
@@ -702,9 +728,11 @@ b2:715	a prinde asupra faptului	P	zuda „nozieguma brīdī”; RO vārdnīca (a
 b2:768	ramă • montură • versiune	R	trūka version; RO vārdnīca: versiune
 b2:780	lanțuri • cătușe	F	angļu daudzskaitlis; RO vārdnīca (lanț)
 b2:782	fermitate • duritate	A	trūka galvenā vārda; „rezistență” = pretestība; RO vārdnīca
+b2:791	capital al firmei	2S	„capital social” = statūtkapitāls (šaurāks jēdziens); vārdnīcā vārdkopas nav
 b2:802	labă de înot	P!	„înotătoare” = zivs spura (un peldētāja); te nirēja pleznas; vārdkopa vārdnīcā nav atrasta
 b2:804	trecător • superficial	N	„volatil” = gaistošs (ķīmijā)
 b2:819	a se reproduce • a se înmulți	N	„a se răspândi” = izplatīties; RO vārdnīca (reproduce)
+b2:825	indiscutabil • incontestabil	2S	„fără îndoială” parasti ir apstākļa vārds (bez šaubām), te vajag īpašības vārdu; RO vārdnīca: indiscutabil = unquestionable, incontestabil = indisputable
 b2:828	freză	N	„frezor” = frēzētājs; RO vārdnīca: freză = milling cutter
 b2:830	desigur • totuși	P	„ce-i drept” = tiesa gan; though = tomēr; RO vārdnīca (totuși)
 b2:835	a fi infidel • a-și înșela partenerul	P	„a înșela” viens pats = krāpt; RO vārdnīca: infidel = unfaithful
@@ -724,6 +752,7 @@ b2:912	soț • soție	A	spouse = abi dzimumi; DUBL, RO vārdnīca
 b2:919	fire • temperament	N	„suflet” = dvēsele; RO vārdnīca: temperament
 b2:921	genetician	P	geneticist = genetician; RO vārdnīca
 b2:943	animat • agitat	P	„harnic” = čakls; bustling = rosīgs; RO vārdnīca: agitat = hectic
+b2:971	cu forța	2S	„violent” = vardarbīgi (violently), by force = ar varu; vismaz „cu forța” jābūt pirmajam; valodas izjūta
 b2:999	membru	N	„verigă” = ķēdes posms
 b2:1000	a subdiviza • a subîmpărți	P	„a împărți” = dalīt vispār; RO vārdnīca: subdiviza = to subdivide
 b2:1003	a fi incandescent • a luci	P	„a arde” = degt; RO vārdnīca (luci)
@@ -763,6 +792,7 @@ b2:1235	acceptabil • suportabil	F	destul de bine ir apstākļa vārds; esošie
 b2:1241	protejat cu parolă	P	bija „aizsargāts pret nolasīšanu”; meklet
 b2:1258	slogan • lozincă	N	parolă = parole; meklet no en
 b2:1278	ospăț • festin	N	masă = maltīte, galds; meklet no en
+b2:1291	inginerie mecanică • construcții de mașini	2S	construcție de mașini = mašīnbūve kā nozare; mechanical engineering kā inženierzinātne = inginerie mecanică; bibliotēkā tikai rakstība, šķirkļa nav
 b2:1294	produse de serie • produse fabricate în serie	P!	masveidā ražotas, ne plaša patēriņa preces
 b2:1310	corsete	N	lenjerie de corp = apakšveļa vispār; meklet
 b2:1319	mai mic • mai puțin important	N	mai puțin = mazāk (apstākļa vārds); meklet
@@ -787,8 +817,10 @@ b2:1437	trafic de navetiști • navetă	P	satiksme, ne tikai braukāšana; nave
 b2:1442	a sechestra • a confisca	P	a popri = apturēt algu, kontu; meklet
 b2:1450	film-pilot	P!	pilot film, ne epizode (epizode ir b2:1452); rakstība ir
 b2:1452	episod-pilot	P!	pilot episode = epizode; rakstība ir
+b2:1456	poltergeist • spirit zgomotos	2S	fantomă = spoks vispār (meklet: phantom, ghost), nav troksnis; rumāniski lieto aizguvumu poltergeist; bibliotēkā šķirkļa nav
 b2:1462	a modela • a bate monedă	R	secība shape • mint; a imprima = drukāt; meklet
 b2:1463	concis • succint	N	expresiv = izteiksmīgs; pregnant = spilgts; meklet
+b2:1466	comitet executiv • prezidiu	2S	angļu ierakstā divi vārdi, prezidiu sedz tikai presidium; meklet: comitet executiv = executive committee
 b2:1478	a se califica • a califica	A	trūka „iegūt kvalifikāciju”; meklet
 b2:1480	a se revărsa • a se umfla	N	a se îmbiba = piesūkties; a izvorî = iztecēt no avota; meklet
 b2:1481	vizavi pe diagonală	P	vizavi = tieši pretī; meklet
@@ -815,6 +847,7 @@ b2:1663	scindare • sciziune	N	despicare = malkas skaldīšana; fisiune = kodol
 b2:1668	echipament de joacă	N	echipament sportiv = sporta inventārs; meklet
 b2:1679	zicală • aforism	P	sentință = tiesas spriedums; vorbă = vārds; meklet no en
 b2:1691	rigid • inflexibil	P	nemișcat = nekustīgs; meklet no en
+b2:1695	loc • sit (istoric, arheologic)	2S	locaș = mītne, mājoklis (meklet: dwelling); site kā nozīmīga vieta = sit (meklet: archeological site)
 b2:1697	afiș cu o persoană căutată • anunț de căutare	P	mandat de urmărire = orderis; meklet
 b2:1699	venituri fiscale • încasări fiscale	P	bani publici = valsts nauda; DUBL, meklet
 b2:1702	trafic la ore de vârf • trafic de vârf	P	oră de vârf = pati stunda; trafic meklet
@@ -834,6 +867,7 @@ b2:1797	a se recalifica • a recalifica	A	arī „pašam apgūt citu profesiju�
 b2:1825	năzbâtie • poznă	N	prostie = muļķība; necuviință = piedauzība; meklet
 b2:1827	impar	N	strâmb = šķībs; meklet no en
 b2:1832	neînțelegere • neconcordanță	R	secība disagreement • discrepancy; esošie vārdi
+b2:1833	a prezenta • a propune	2S	kails „a supune” vispirms = pakļaut (meklet: subdue, force; tāda pati glosa b2:1849); put forward = iesniegt, ierosināt; meklet: propune = to suggest a plan
 b2:1837	mișcare clandestină • clandestinitate	P	pretošanās pagrīde; subteran = pazeme; meklet no en
 b2:1841	suport • document	R	mat • document; bază neder, trūka document; meklet
 b2:1842	a se abține de la	P	a omite = izlaist; meklet
@@ -889,8 +923,10 @@ b2:2217	după ce • din ce	R	by what • of what; la ce = pie kā; esošie vār
 b2:2222	livră • liră sterlină	A	pound arī valūta; meklet no en
 b2:2223	a plânge în hohote • a urla	P	kails a plânge = raudāt; meklet no en
 b2:2235	totuși • la urma urmei	R!	trūka „after all”
+b2:2244	a termina de vorbit • a-și spune părerea	2S	angļu ierakstā divi vārdi, „have your say” nav segts; bibliotēkā frāzes nav
 b2:2270	a reține	P	a aresta = arrest; detain = aizturēt; meklet no en
 b2:2283	a acționa • a lua măsuri	P	a proceda = rīkoties kādā veidā; meklet
+b2:2292	a bipăi	2S	a piui = čiepstēt (meklet: to cheep); beep (elektronisks pīkstiens) = a bipăi (meklet --no en beep); a piui par ierīcēm lieto tikai pārnesti
 b2:2299	a fi învins • a pierde	P	be defeated = tikt uzvarētam; meklet
 b2:2348	a închide telefonul	P	kails a închide = aizvērt; meklet no en
 b2:2359	izbitor • extrem	P	stark (kontrasts) = krass, uzkrītošs; „drastic” ir par pasākumiem; meklet izbitor = striking
@@ -941,6 +977,7 @@ b2:2738	a insufla (un sentiment)	P	instil = iedvest jūtas, ne tikai bailes; mek
 b2:2743	a duce acolo	P	take there: trūka „turp” (sal. bring here = a aduce aici)
 b2:2744	a prețui • a îngriji cu drag • a nutri (o speranță)	P	cherish galvenā nozīme = lolot, augstu vērtēt; meklet prețui = treasure, hold dear
 b2:2745	a localiza • a găsi	P	locate = noteikt atrašanās vietu; meklet localiza = to locate
+b2:2746	a include • a conține	2S	include = a include, tiešais atbilstošais vārds trūkst; „a conține” = contain; meklet include = to include
 b2:2747	a-și pierde controlul • a o lua razna	P	lose control = zaudēt savaldību; „a o lua razna” vien = sajukt prātā
 b2:2751	observator • punct de observație	P	lookout = novērotājs, novērošanas vieta, nevis „pândă” (glūnēšana); meklet observator = observer
 b2:2763	a compensa • a repara (o greșeală)	P	make up for = kompensēt; kails „a repara” = remontēt; meklet compensa = to make up for
@@ -963,6 +1000,7 @@ c1:15	în altă parte	N	„altfel” (citādi) ir vācu anderweitig
 c1:19	abatere • aberație	P	„varietate” = paveids (Abart); meklet aberație, abatere = deviation
 c1:20	a toci • a desensibiliza	P	darbības vārds pārejošs: padarīt nejūtīgu, ne kļūt; meklet desensibiliza
 c1:42	a angaja	N	„a ocupa” = aizņemt, nodarbināt (beschäftigen)
+c1:46	vizionare • vizitare	2S	dzīvokļa apskate = vizionare; „inspecție” = pārbaude; meklet vizionare = viewing
 c1:55	mediu	N	īpašības vārds; „în medie” ir apstākļa vārds
 c1:65	defectuos • greșit	P	faulty pirmkārt = bojāts; meklet defectuos = faulty
 c1:70	hamal	N	„portbagaj” = bagāžnieks (vācu Gepäckträger); meklet --no en porter: hamal
@@ -970,10 +1008,13 @@ c1:71	de afaceri	N	„în interes de serviciu” ir apstākļa vārds (dienesta 
 c1:117	public • opinie publică • publicitate	R	publicity nebija segts; meklet publicitate = publicity
 c1:162	întreprindere • afacere riscantă	R	venture = riskants pasākums; meklet riscant
 c1:166	sentință • verdict	R	verdict nebija segts; „judecată” = tiesāšana; meklet verdict
+c1:178	a se face înțeles	2S	make oneself understood = panākt, ka saprot; „a se înțelege” = saprasties savā starpā (vācu sich verständigen); pēc valodas zināšanām, vārdnīcā frāzes nav
+c1:188	a fi legat de • a avea legătură cu	2D	„a depinde de” = būt atkarīgam (depend), ne be connected; meklet depinde = to depend; legătură = connection
 c1:194	alegeri	N	„alegere” = izvēle (choice)
 c1:197	deputat • membru al parlamentului	N	„delegat”, „reprezentant” nav MP; meklet --no en: deputat
 c1:203	evident	N	„aparent” = šķietami; meklet evident
 c1:227	vocație • chemare	N	„numire”, „apel” ir vācu Berufung; meklet chemare = vocation, calling
+c1:229	natură • calitate	2S	otrs angļu vārds quality = calitate nav segts; „proprietate” pirmkārt = īpašums; meklet calitate = quality, proprietate = property, possession
 c1:232	a confisca	N	„a sechestra” = apķīlāt, arī nolaupīt; meklet --no en confiscate: confisca
 c1:243	persoană de contact • persoană apropiată	R	contact person = kontaktpersona
 c1:250	cetățean german	P	angļu vārdam nav ierobežojuma ar Rietumvāciju
@@ -1000,6 +1041,7 @@ c1:514	sistem de transport	P	system trūka; „transporturi” = pārvadājumi
 c1:536	referendum • plebiscit	P	referendum = referendum; meklet referendum
 c1:537	consultare publică	P	„referendum” ir c1:536 un ir saistošs; meklet consultare
 c1:541	încetare a focului	N	„armistițiu” = armistice (c2:203)
+c1:559	a se referi la • a raporta la	2S	kails „a raporta” = ziņot; trūkst „la”; meklet raporta = to report
 c1:561	a insinua • a face aluzie la	P	„a imputa” = pārmest (unterstellen); meklet insinua, aluzie
 c1:568	zăpadă topită	N	„noroi” = dubļi (Matsch); meklet zăpadă
 c2:16	sală de tratament	N	„cabinet medical” = ārsta kabinets
