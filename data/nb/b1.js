@@ -2926,7 +2926,7 @@ const B1_WORDS = [
       ],
       "tip": [
         "En del av en vei eller av livet: Streckenabschnitt, Lebensabschnitt.",
-        "Abschnitt er videre enn Absatz: en Abschnitt kan bestå av flere avsnitt."
+        "Abschnitt er videre enn Absatz: En Abschnitt kan bestå av flere avsnitt."
       ],
       "important": [
         "der Abschnitt og der Absatz er ikke det samme: Abschnitt – del, Absatz – avsnitt (ny linje).",
@@ -5589,7 +5589,7 @@ const B1_WORDS = [
       "translation": "oppholde seg",
       "explanation": [
         "Hovedtanke: sich aufhalten betyr å oppholde seg et sted en tid – å være der. Det er et refleksivt og delbart verb: ich halte mich auf. Perfektum: hat sich aufgehalten.",
-        "Stedet angis vanligvis med en preposisjon og dativ: sich in der Stadt aufhalten, sich bei Freunden aufhalten. Spørsmålet er wo? (hvor?), ikke wohin? (hvorhen?).",
+        "Stedet angis vanligvis med en preposisjon og dativ: sich in der Stadt aufhalten, sich bei Freunden aufhalten. Spørsmålet er wo? (hvor?), ikke wohin? (hvor hen?).",
         "Ordet har også en overført betydning: sich mit etwas aufhalten – å dvele ved noe, bruke tid på det: Wir halten uns nicht mit Kleinigkeiten auf."
       ],
       "examples": [
@@ -6217,7 +6217,7 @@ const B1_WORDS = [
       ],
       "important": [
         "ausstellen er delbart: Das Amt stellt den Pass aus.",
-        "Ikke forveksle med ausgeben (bruke penger eller dele ut mat): det er et annet verb."
+        "Ikke forveksle med ausgeben (bruke penger eller dele ut mat): Det er et annet verb."
       ],
       "sectionAccents": {
         "explanation": {
@@ -8606,7 +8606,7 @@ const B1_WORDS = [
       ],
       "important": [
         "sich bemühen er refleksivt: ich bemühe mich.",
-        "bemühen er sterkere enn versuchen: det understreker innsatsen."
+        "bemühen er sterkere enn versuchen: Det understreker innsatsen."
       ],
       "sectionAccents": {
         "explanation": {
@@ -9428,7 +9428,7 @@ const B1_WORDS = [
       ],
       "important": [
         "sich beruhigen er refleksivt: ich beruhige mich.",
-        "beruhigen og sich beruhigen er ikke det samme: forskjellen ligger i hvem som blir roet ned."
+        "beruhigen og sich beruhigen er ikke det samme: Forskjellen ligger i hvem som blir roet ned."
       ],
       "sectionAccents": {
         "explanation": {
@@ -9823,7 +9823,7 @@ const B1_WORDS = [
         "Etter beschließen bruker man zu foran infinitiv."
       ],
       "important": [
-        "Ikke bland sammen beschließen og schließen: det andre ordet betyr å lukke.",
+        "Ikke bland sammen beschließen og schließen: Det andre ordet betyr å lukke.",
         "I kollektiv betydning gjelder beschließen ofte institusjoner."
       ],
       "sectionAccents": {
@@ -10011,7 +10011,7 @@ const B1_WORDS = [
         "Verbet: sich beschweren über + akkusativ."
       ],
       "important": [
-        "Die Beschwerde er ikke det samme som die Klage: Klage er et søksmål i retten. Pass på: norsk «klage» tilsvarer vanligvis Beschwerde.",
+        "Die Beschwerde er ikke det samme som die Klage: Klage er et søksmål i retten. Pass på: Norsk «klage» tilsvarer vanligvis Beschwerde.",
         "I betydningen helseplager brukes die Beschwerden i flertall."
       ],
       "sectionAccents": {
@@ -10213,7 +10213,7 @@ const B1_WORDS = [
         "besorgen brukes ofte når man kjøper eller skaffer noe til en annen person, ikke bare til seg selv."
       ],
       "important": [
-        "besorgen er ikke det samme som besorgt sein (bekymret): adjektivet besorgt er et annet ord.",
+        "besorgen er ikke det samme som besorgt sein (bekymret): Adjektivet besorgt er et annet ord.",
         "besorgen er ikke-delbart, i perfektum uten ge-: hat besorgt (gesorgt kommer av et annet verb — sorgen)."
       ],
       "sectionAccents": {
@@ -10813,7 +10813,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "der Betrieb er mer konkret enn das Unternehmen: det kan også være en fabrikk eller et verksted.",
+        "der Betrieb er mer konkret enn das Unternehmen: Det kan også være en fabrikk eller et verksted.",
         "Uttrykket außer Betrieb står på heiser og automater."
       ],
       "important": [
@@ -12140,7 +12140,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Flertall er die Blöcke, med omlyd.",
-        "Ikke bland sammen med der Blog (blogg): skrivemåten ligner, men betydningen er en annen."
+        "Ikke bland sammen med der Blog (blogg): Skrivemåten ligner, men betydningen er en annen."
       ],
       "sectionAccents": {
         "explanation": {
@@ -12734,7 +12734,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Die Botschaft er hunkjønn.",
-        "Ikke bland det sammen med das Konsulat (konsulat): det betjener borgere i et bestemt konsulatdistrikt."
+        "Ikke bland det sammen med das Konsulat (konsulat): Det betjener borgere i et bestemt konsulatdistrikt."
       ],
       "sectionAccents": {
         "explanation": {
@@ -13649,7 +13649,7 @@ const B1_WORDS = [
       "translation": "dermed • på den måten",
       "explanation": [
         "Hovedtanken: dadurch er et adverb som betyr dermed, på den måten, ved det – det viser til en årsak eller et middel. Det knytter vanligvis den foregående setningen til følgen: Er hat viel geübt. Dadurch wurde er besser.",
-        "Ordstilling: etter dadurch står verbet på andreplass: Dadurch wird alles einfacher. Dessuten innleder dadurch, dass som konjunksjon (ved at, fordi) en leddsetning med verbet til slutt.",
+        "Ordstilling: Etter dadurch står verbet på andreplass: Dadurch wird alles einfacher. Dessuten innleder dadurch, dass som konjunksjon (ved at, fordi) en leddsetning med verbet til slutt.",
         "I stedsbetydning betyr dadurch også gjennom det: Die Tür war offen, wir sind dadurch gegangen. Vanligvis ligger trykket på andre stavelse; første stavelse får trykk bare ved spesiell framheving."
       ],
       "examples": [
@@ -14026,7 +14026,7 @@ const B1_WORDS = [
         "Etter daher står verbet på andreplass."
       ],
       "important": [
-        "Daher er ikke en konjunksjon: etter det kommer ikke verbet til slutt.",
+        "Daher er ikke en konjunksjon: Etter det kommer ikke verbet til slutt.",
         "Sjeldnere betyr daher derfra."
       ],
       "sectionAccents": {
@@ -14943,7 +14943,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "blant dem • deriblant",
       "explanation": [
-        "Hovedtanken: darunter er sammensatt av da + unter og kan bety «under det», «blant dem, deriblant» eller «med det». På B1-nivå betyr det oftest deriblant: etter en helhet følger en del av den – Es sind viele Gäste gekommen, darunter auch Kinder.",
+        "Hovedtanken: darunter er sammensatt av da + unter og kan bety «under det», «blant dem, deriblant» eller «med det». På B1-nivå betyr det oftest deriblant: Etter en helhet følger en del av den – Es sind viele Gäste gekommen, darunter auch Kinder.",
         "I romlig betydning betyr darunter «under det»: Im ersten Stock wohnt Frau Berg, darunter ist ein Laden. I uttrykket Was verstehst du darunter? betyr det «hva mener du med det?». Ordet er et ubøyelig adverb."
       ],
       "examples": [
@@ -21464,7 +21464,7 @@ const B1_WORDS = [
         "Gå inn for noe: sich für etwas einsetzen."
       ],
       "important": [
-        "Einsetzen betyr ikke «gå inn for» uten sich: uten det refleksive pronomenet betyr det å bruke, sette inn eller utnevne.",
+        "Einsetzen betyr ikke «gå inn for» uten sich: Uten det refleksive pronomenet betyr det å bruke, sette inn eller utnevne.",
         "Ikke bland det sammen med einstellen (stille inn, ansette)."
       ],
       "sectionAccents": {
@@ -23719,7 +23719,7 @@ const B1_WORDS = [
         "Perfektum: es ist entstanden."
       ],
       "important": [
-        "Entstehen er et intransitivt verb: det har ikke akkusativobjekt og vanligvis ikke passiv.",
+        "Entstehen er et intransitivt verb: Det har ikke akkusativobjekt og vanligvis ikke passiv.",
         "Hjelpeverbet er sein."
       ],
       "sectionAccents": {
@@ -29372,7 +29372,7 @@ const B1_WORDS = [
       "translation": "apparat • redskap",
       "explanation": [
         "Hovedpoenget: das Gerät er et intetkjønnssubstantiv som betyr apparat, innretning eller redskap til et bestemt arbeid. Flertall: die Geräte.",
-        "Brukes om husholdningsmaskiner (Haushaltsgerät), elektronikk (ein elektrisches Gerät), treningsapparater (Turngerät) og arbeidsredskaper. Ordet er generelt: hvis apparatet har et konkret navn (Waschmaschine, Handy), bruker man som regel det."
+        "Brukes om husholdningsmaskiner (Haushaltsgerät), elektronikk (ein elektrisches Gerät), treningsapparater (Turngerät) og arbeidsredskaper. Ordet er generelt: Hvis apparatet har et konkret navn (Waschmaschine, Handy), bruker man som regel det."
       ],
       "examples": [
         {
@@ -29869,7 +29869,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Flertallet die Gesellschaften viser hovedsakelig til bedrifter og sammenslutninger.",
-        "Ikke bland med die Gemeinschaft: det er en mindre, tettere gruppe (fellesskap), mens Gesellschaft er et videre begrep."
+        "Ikke bland med die Gemeinschaft: Det er en mindre, tettere gruppe (fellesskap), mens Gesellschaft er et videre begrep."
       ],
       "sectionAccents": {
         "explanation": {
@@ -30155,7 +30155,7 @@ const B1_WORDS = [
         "Verbet gewinnen (vinne) er beslektet med der Gewinn."
       ],
       "important": [
-        "Ikke bland der Gewinn (fortjeneste) med der Umsatz (omsetning): fortjenesten er det som blir igjen etter utgiftene.",
+        "Ikke bland der Gewinn (fortjeneste) med der Umsatz (omsetning): Fortjenesten er det som blir igjen etter utgiftene.",
         "I flertall får ordet endelsen -e: die Gewinne."
       ],
       "sectionAccents": {
@@ -31905,7 +31905,7 @@ const B1_WORDS = [
       "examples": [
         {
           "de": "In Notfällen muss man schnell handeln.",
-          "lv": "I nødsituasjoner må man handle raskt."
+          "lv": "I nødssituasjoner må man handle raskt."
         },
         {
           "de": "Er handelt mit gebrauchten Autos.",
@@ -33402,7 +33402,7 @@ const B1_WORDS = [
   },
   {
     "de": "hervorragend",
-    "lv": "framragende • utmerket",
+    "lv": "fremragende • utmerket",
     "level": "B1"
   },
   {
@@ -36724,7 +36724,7 @@ const B1_WORDS = [
         "I overført betydning: Jünger der Kunst (kunstens tilhenger)."
       ],
       "important": [
-        "Ikke bland der Jünger (disippel) med jünger (yngre): stor/liten forbokstav og betydningen er forskjellig.",
+        "Ikke bland der Jünger (disippel) med jünger (yngre): Stor/liten forbokstav og betydningen er forskjellig.",
         "I dagens språk er disippel i betydningen «en lærers tilhenger» mindre brukt; i hverdagen bruker man oftere der Schüler eller der Anhänger."
       ],
       "sectionAccents": {
@@ -38362,7 +38362,7 @@ const B1_WORDS = [
         "Om teknikk bruker man heller funktionieren; klappen passer bedre om planer og avtaler."
       ],
       "important": [
-        "Klappen brukes vanligvis ikke med en person som subjekt: man sier Es klappt, ikke Ich klappe.",
+        "Klappen brukes vanligvis ikke med en person som subjekt: Man sier Es klappt, ikke Ich klappe.",
         "I perfektum bruker man hat geklappt, ikke ist geklappt."
       ],
       "sectionAccents": {
@@ -38722,7 +38722,7 @@ const B1_WORDS = [
         "Foran et tall betyr knapp nær verdien, men under: knapp zehn Euro er litt mindre enn ti euro – akkurat som norsk «knapt ti euro»."
       ],
       "important": [
-        "Knapp betyr ikke bare «lite»: det viser til en grense der det nesten ikke strekker til.",
+        "Knapp betyr ikke bare «lite»: Det viser til en grense der det nesten ikke strekker til.",
         "Med knapp uttrykker man ofte en svært liten forskjell: knapp verloren – tapt med knapp margin."
       ],
       "sectionAccents": {
@@ -38903,7 +38903,7 @@ const B1_WORDS = [
     "de": "Knoblauchzehe",
     "de_article": "die",
     "de_plural": "die Knoblauchzehen",
-    "lv": "hvitløksfedd",
+    "lv": "hvitløkfedd",
     "level": "B1"
   },
   {
@@ -40052,7 +40052,7 @@ const B1_WORDS = [
         "Ikke bland sich kreuzen (krysse hverandre) med ankreuzen (krysse av) – på norsk inneholder begge «krysse»."
       ],
       "important": [
-        "Kreuzen og ankreuzen er forskjellige ord: det andre har det delbare prefikset an.",
+        "Kreuzen og ankreuzen er forskjellige ord: Det andre har det delbare prefikset an.",
         "I perfektum bruker man vanligvis hat gekreuzt."
       ],
       "sectionAccents": {
@@ -40828,7 +40828,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Personen som blir sagt opp, står i dativ (jemandem kündigen), mens saken står i akkusativ (etwas kündigen).",
-        "Kündigen betyr ikke bare å slutte: det er et juridisk skritt som avslutter en kontrakt."
+        "Kündigen betyr ikke bare å slutte: Det er et juridisk skritt som avslutter en kontrakt."
       ],
       "sectionAccents": {
         "explanation": {
@@ -43542,7 +43542,7 @@ const B1_WORDS = [
       "translation": "lyd",
       "explanation": [
         "Hovedbetydning: der Laut er en lyd – en språklyd eller en enkelt hørbar lyd fra stemmen. Det er et hankjønnsord, flertall er die Laute (genitiv des Lautes eller des Lauts).",
-        "I språkvitenskapen er Laut en språklyd, i motsetning til en bokstav (der Buchstabe): ordet Schule består av seks bokstaver, men av fire lyder. I hverdagen er Laut også enhver lyd fra stemmen: keinen Laut von sich geben (ikke gi en lyd fra seg).",
+        "I språkvitenskapen er Laut en språklyd, i motsetning til en bokstav (der Buchstabe): Ordet Schule består av seks bokstaver, men av fire lyder. I hverdagen er Laut også enhver lyd fra stemmen: keinen Laut von sich geben (ikke gi en lyd fra seg).",
         "Ordet laut med liten forbokstav er adjektivet høy (om lyd) eller preposisjonen ifølge; det er et annet ord."
       ],
       "examples": [
@@ -43581,7 +43581,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "Skill mellom lyd og bokstav: en Laut uttales, en Buchstabe skrives.",
+        "Skill mellom lyd og bokstav: En Laut uttales, en Buchstabe skrives.",
         "Vanlig uttrykk: keinen Laut von sich geben – ikke gi en lyd fra seg."
       ],
       "important": [
@@ -44153,7 +44153,7 @@ const B1_WORDS = [
         "Ved eksamen er Leistung ofte også prestasjonen som vurderes: Leistungskontrolle (kunnskapsprøve)."
       ],
       "important": [
-        "Die Leistung er ikke det samme som das Ergebnis: det første er det som er utført, det andre er utfallet.",
+        "Die Leistung er ikke det samme som das Ergebnis: Det første er det som er utført, det andre er utfallet.",
         "For maskiner er Leistung effekt (kW eller PS), for mennesker prestasjon eller ytelse."
       ],
       "sectionAccents": {
@@ -44972,7 +44972,7 @@ const B1_WORDS = [
         "Tørsten kan også slokkes med Durst stillen; begge variantene er riktige."
       ],
       "important": [
-        "Löschen er ikke ausschalten: med löschen tilintetgjør man ild eller data, med ausschalten slår man av et apparat.",
+        "Löschen er ikke ausschalten: Med löschen tilintetgjør man ild eller data, med ausschalten slår man av et apparat.",
         "Hjelpeverbet er haben: hat gelöscht."
       ],
       "sectionAccents": {
@@ -46942,7 +46942,7 @@ const B1_WORDS = [
       "translation": "etter at",
       "explanation": [
         "Hovedbetydning: nachdem er en underordnende konjunksjon som betyr etter at. Den innleder en leddsetning der handlingen har skjedd før handlingen i hovedsetningen. Verbet i leddsetningen står til slutt.",
-        "Tidsfølge: når hovedsetningen står i Präteritum, bruker man Plusquamperfekt i leddsetningen (Nachdem ich gegessen hatte, ging ich schlafen). Når hovedsetningen står i Präsens, bruker man Perfekt i leddsetningen (Nachdem sie angekommen ist, ruft sie an).",
+        "Tidsfølge: Når hovedsetningen står i Präteritum, bruker man Plusquamperfekt i leddsetningen (Nachdem ich gegessen hatte, ging ich schlafen). Når hovedsetningen står i Präsens, bruker man Perfekt i leddsetningen (Nachdem sie angekommen ist, ruft sie an).",
         "Forbindelsen je nachdem + spørreord betyr avhengig av hvordan/hva: Je nachdem, wie das Wetter ist, fahren wir los."
       ],
       "examples": [
@@ -46981,11 +46981,11 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "Husk rekkefølgen: først skjer handlingen med nachdem, deretter den andre handlingen.",
+        "Husk rekkefølgen: Først skjer handlingen med nachdem, deretter den andre handlingen.",
         "Hvis setningen begynner med nachdem, står verbet i hovedsetningen rett etter kommaet: Nachdem ich gegessen hatte, ging ich ..."
       ],
       "important": [
-        "Nachdem er en konjunksjon, ikke en preposisjon: etter den følger en hel leddsetning med verbet til slutt.",
+        "Nachdem er en konjunksjon, ikke en preposisjon: Etter den følger en hel leddsetning med verbet til slutt.",
         "Nachdem er ikke det samme som seitdem (siden) eller nach (etter, med substantiv)."
       ],
       "sectionAccents": {
@@ -47738,7 +47738,7 @@ const B1_WORDS = [
         "Uttrykket Ich neige dazu, ... betyr jeg har lett for å ...: Ich neige dazu, zu viel zu reden."
       ],
       "important": [
-        "Neigen betyr ikke bare å ha en tendens: i konkret betydning er det å bøye noe.",
+        "Neigen betyr ikke bare å ha en tendens: I konkret betydning er det å bøye noe.",
         "Riktig preposisjon er zu: neigen zu etwas."
       ],
       "sectionAccents": {
@@ -47919,7 +47919,7 @@ const B1_WORDS = [
         "Ved yrkesvalg nevnes ofte Neigung og Begabung: interesse og anlegg."
       ],
       "important": [
-        "Die Neigung betyr ikke bare tilbøyelighet: i teknisk betydning er det helling.",
+        "Die Neigung betyr ikke bare tilbøyelighet: I teknisk betydning er det helling.",
         "Die Neigung er hunkjønn."
       ],
       "sectionAccents": {
@@ -48624,7 +48624,7 @@ const B1_WORDS = [
         },
         {
           "word": "die Notlage",
-          "meaning": "nødsituasjon, vanskelig situasjon",
+          "meaning": "nødssituasjon, vanskelig situasjon",
           "example": "Er half ihr in ihrer Notlage. – Han hjalp henne i den vanskelige situasjonen hennes."
         }
       ],
@@ -48729,7 +48729,7 @@ const B1_WORDS = [
             },
             "meaning": {
               "purple": [
-                "nødsituasjon"
+                "nødssituasjon"
               ]
             }
           }
@@ -48790,7 +48790,7 @@ const B1_WORDS = [
     "de": "Notfall",
     "de_article": "der",
     "de_plural": "die Notfälle",
-    "lv": "nødstilfelle • nødsituasjon",
+    "lv": "nødstilfelle • nødssituasjon",
     "level": "B1"
   },
   {
@@ -51751,7 +51751,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Ikke bland die Probe med die Prüfung: Prüfung er en offisiell eksamen, Probe en prøve eller øving.",
-        "Probe kan ikke alltid oversettes med kontroll eller test: i musikk og teater er det vanligvis en øving."
+        "Probe kan ikke alltid oversettes med kontroll eller test: I musikk og teater er det vanligvis en øving."
       ],
       "sectionAccents": {
         "explanation": {
@@ -52225,7 +52225,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Flertall er die Ränge med ä, ikke die Range.",
-        "Der Rang er ikke der Rand (kant): det er to forskjellige ord."
+        "Der Rang er ikke der Rand (kant): Det er to forskjellige ord."
       ],
       "sectionAccents": {
         "explanation": {
@@ -52406,7 +52406,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "Med retning: husk sein – ist gerast.",
+        "Med retning: Husk sein – ist gerast.",
         "Både mennesker og kjøretøy kan rase av sted, men hjerte, tid eller tanker bare i overført betydning."
       ],
       "important": [
@@ -53809,7 +53809,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "irritere • pirre",
       "explanation": [
-        "Hovedbetydning: reizen betyr å irritere: noe virker på huden, øynene, slimhinnene eller nervene slik at det oppstår ubehag. I overført betydning betyr reizen også å friste eller lokke (Das Angebot reizt mich) eller å terge (Seine Worte reizen mich).",
+        "Hovedbetydning: reizen betyr å irritere: Noe virker på huden, øynene, slimhinnene eller nervene slik at det oppstår ubehag. I overført betydning betyr reizen også å friste eller lokke (Das Angebot reizt mich) eller å terge (Seine Worte reizen mich).",
         "Former: er reizt, reizte, hat gereizt. Verbet er transitivt og styrer akkusativ: jemanden oder etwas reizen.",
         "Partisippet gereizt som adjektiv betyr irritert, nervøs: Er ist gereizt."
       ],
@@ -53852,7 +53852,7 @@ const B1_WORDS = [
         "Lær å skille: gereizt er en sinnsstemning, reizen en handling."
       ],
       "important": [
-        "reizen er ikke reisen eller reißen: hvert av dem har sin egen betydning.",
+        "reizen er ikke reisen eller reißen: Hvert av dem har sin egen betydning.",
         "Etter jemanden reizen kommer akkusativ: Das reizt mich, ikke mir."
       ],
       "sectionAccents": {
@@ -55187,7 +55187,7 @@ const B1_WORDS = [
         "Ruhen auf + Dat brukes når noe hviler på noe."
       ],
       "important": [
-        "ruhen betyr ikke bare å sove: det betyr også å stanse.",
+        "ruhen betyr ikke bare å sove: Det betyr også å stanse.",
         "Ikke bland ruhen med rufen (rope)."
       ],
       "sectionAccents": {
@@ -55447,7 +55447,7 @@ const B1_WORDS = [
         "Gut gerüstet sein er en nyttig frase."
       ],
       "important": [
-        "rüsten er ikke rüstig (sprek, om eldre mennesker): det er to forskjellige ord.",
+        "rüsten er ikke rüstig (sprek, om eldre mennesker): Det er to forskjellige ord.",
         "Om stater betyr aufrüsten å ruste opp, mens abrüsten betyr å ruste ned."
       ],
       "sectionAccents": {
@@ -55640,7 +55640,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Die Saat er hunkjønn, men der Samen er hankjønn.",
-        "Die Saat er ikke die Saite (streng): ordene ligner, men betydningen er en annen."
+        "Die Saat er ikke die Saite (streng): Ordene ligner, men betydningen er en annen."
       ],
       "sectionAccents": {
         "explanation": {
@@ -56337,7 +56337,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "For arbeidsskift: husk Frühschicht, Spätschicht, Nachtschicht.",
+        "For arbeidsskift: Husk Frühschicht, Spätschicht, Nachtschicht.",
         "Om lag brukes die Schicht, om kake eller papir ofte også die Lage."
       ],
       "important": [
@@ -57039,7 +57039,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "Til sliping: husk den uregelmessige formen schliff; til sleping – den regelmessige schleifte.",
+        "Til sliping: Husk den uregelmessige formen schliff; til sleping – den regelmessige schleifte.",
         "Med prefikset ab- er abschleifen delbart: Ich schleife es ab."
       ],
       "important": [
@@ -58827,7 +58827,7 @@ const B1_WORDS = [
         "Om tvil bruker man schwanken zwischen + Dat."
       ],
       "important": [
-        "schwanken betyr ikke å falle (fallen): det betyr å svaie eller svinge.",
+        "schwanken betyr ikke å falle (fallen): Det betyr å svaie eller svinge.",
         "Ikke bland schwanken og schwenken (svinge med, vifte, dreie)."
       ],
       "sectionAccents": {
@@ -59056,7 +59056,7 @@ const B1_WORDS = [
       "explanation": [
         "Hovedbetydning: schwindeln er et verb med to betydninger. Med mir eller mich: Mir schwindelt – jeg er svimmel. Med en person som subjekt: Er schwindelt – han jukser, fusker eller lyver litt.",
         "Former: er schwindelt, schwindelte, hat geschwindelt. I betydningen svimmelhet er verbet upersonlig: Mir schwindelt eller Mich schwindelt, sjeldnere Es schwindelt mir.",
-        "I betydningen juks er det et muntlig ord: det dreier seg om litt fusk eller en uskyldig løgn (bei der Steuererklärung schwindeln), ikke om alvorlig kriminalitet. Norsk svindle er beslektet, men er mye sterkere."
+        "I betydningen juks er det et muntlig ord: Det dreier seg om litt fusk eller en uskyldig løgn (bei der Steuererklärung schwindeln), ikke om alvorlig kriminalitet. Norsk svindle er beslektet, men er mye sterkere."
       ],
       "examples": [
         {
@@ -59099,7 +59099,7 @@ const B1_WORDS = [
       ],
       "tip": [
         "Si Mir schwindelt (jeg er svimmel), ikke Ich schwindele, når du mener svimmelhet.",
-        "I betydningen juks er schwindeln mildere enn betrügen: det er småfusk, ikke alvorlig bedrageri."
+        "I betydningen juks er schwindeln mildere enn betrügen: Det er småfusk, ikke alvorlig bedrageri."
       ],
       "important": [
         "Schwindeln med mir/mich er en upersonlig konstruksjon, mens Er schwindelt er personlig.",
@@ -59996,7 +59996,7 @@ const B1_WORDS = [
       "explanation": [
         "Hovedbetydning: der Sinn er et substantiv i hankjønn som betyr mening, hensikt eller betydning (der Sinn des Lebens – meningen med livet). Det betyr også sans, evnen til å oppfatte noe (Sinn für Humor), og sans i betydningen sanseorgan (die fünf Sinne).",
         "Flertall er die Sinne. Ofte: Das hat keinen Sinn (det gir ingen mening), Es hat keinen Sinn, zu + Infinitiv (det nytter ikke å gjøre noe), im Sinne von (i betydningen, i ånden av).",
-        "For et ords betydning bruker man vanligvis die Bedeutung, mens der Sinn brukes når man snakker om mening eller innhold. Merk: norsk sinn (sinnelag, humør) er ikke det samme som tysk Sinn."
+        "For et ords betydning bruker man vanligvis die Bedeutung, mens der Sinn brukes når man snakker om mening eller innhold. Merk: Norsk sinn (sinnelag, humør) er ikke det samme som tysk Sinn."
       ],
       "examples": [
         {
@@ -60716,7 +60716,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "samt • og",
       "explanation": [
-        "Hovedbetydning: sowie er en konjunksjon. Hovedbetydningen er samt, og også: den legger til enda et ord eller uttrykk, ofte i offisiell tekst (Studenten sowie Lehrer). Når den binder sammen ord, påvirker den ikke ordstillingen.",
+        "Hovedbetydning: sowie er en konjunksjon. Hovedbetydningen er samt, og også: Den legger til enda et ord eller uttrykk, ofte i offisiell tekst (Studenten sowie Lehrer). Når den binder sammen ord, påvirker den ikke ordstillingen.",
         "Den andre betydningen er så snart, i en tidsleddsetning: Sowie ich Zeit habe, rufe ich dich an. Da er det en underordnende konjunksjon, verbet står sist, og leddsetningen skilles ut med komma.",
         "I motsetning til so wie (to ord: slik som, likesom) skrives sowie i ett ord; betydningen er tilføyende eller tidsmessig."
       ],
@@ -60989,7 +60989,7 @@ const B1_WORDS = [
       ],
       "important": [
         "die Spannung er hunkjønn, ikke das Spannung.",
-        "Spannung er ikke bare negativt: det kan også være en behagelig spenning og forventning."
+        "Spannung er ikke bare negativt: Det kan også være en behagelig spenning og forventning."
       ],
       "sectionAccents": {
         "explanation": {
@@ -61652,7 +61652,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "For den overførte betydningen: lær an der Spitze stehen – å være i ledelsen eller på førsteplass.",
+        "For den overførte betydningen: Lær an der Spitze stehen – å være i ledelsen eller på førsteplass.",
         "Om spissen på en blyant eller en nål sier du die Spitze."
       ],
       "important": [
@@ -61920,7 +61920,7 @@ const B1_WORDS = [
       ],
       "tip": [
         "I medisin sier du eine Spritze geben (gi en sprøyte) eller spritzen.",
-        "Pass på: når fett spruter i panna, sier du Das Fett spritzt."
+        "Pass på: Når fett spruter i panna, sier du Das Fett spritzt."
       ],
       "important": [
         "Etter spritzen i betydningen å sprøyte noe, følger akkusativ: Er spritzt die Pflanzen.",
@@ -62073,7 +62073,7 @@ const B1_WORDS = [
       "explanation": [
         "Hovedbetydning: der Sprung er et substantiv i hankjønn som betyr et hopp, et sprang (i sport, i hverdagen) eller en sprekk i glass, porselen og andre skjøre materialer.",
         "Flertall er die Sprünge. Ofte: ein großer Sprung (et stort hopp), der Sprung ins Wasser (hoppet i vannet), ein Sprung im Glas (en sprekk i glasset), auf einen Sprung vorbeikommen (stikke innom en kort tur).",
-        "Ordet er dannet av springen (hoppe); verbets former: springt, sprang, ist gesprungen. Merk: norsk springe betyr oftest løpe."
+        "Ordet er dannet av springen (hoppe); verbets former: springt, sprang, ist gesprungen. Merk: Norsk springe betyr oftest løpe."
       ],
       "examples": [
         {
@@ -62384,7 +62384,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "For nåværende status: lær der aktuelle Stand eller der Stand der Dinge.",
+        "For nåværende status: Lær der aktuelle Stand eller der Stand der Dinge.",
         "Sammensetninger med -stand for målinger: Wasserstand, Kontostand, Spielstand."
       ],
       "important": [
@@ -62688,7 +62688,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "For å uttrykke et standpunkt: lær Stellung nehmen zu etwas.",
+        "For å uttrykke et standpunkt: Lær Stellung nehmen zu etwas.",
         "Om en jobb bruker man i dag oftere Stelle eller Job; Stellung virker mer offisielt eller gammeldags."
       ],
       "important": [
@@ -63703,7 +63703,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "Når det handler om en liste eller en tekst, betyr streichen å stryke; om en vegg – å male. Merk: norsk stryke betyr ikke male.",
+        "Når det handler om en liste eller en tekst, betyr streichen å stryke; om en vegg – å male. Merk: Norsk stryke betyr ikke male.",
         "På datamaskinen heter å slette löschen, ikke streichen."
       ],
       "important": [
@@ -64547,7 +64547,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "Scene og landskap må ikke blandes sammen: på tysk er det to ord: die Szene (utsnitt, hendelse) og die Landschaft (natur).",
+        "Scene og landskap må ikke blandes sammen: På tysk er det to ord: die Szene (utsnitt, hendelse) og die Landschaft (natur).",
         "Husk uttrykket eine Szene machen – lage en scene."
       ],
       "important": [
@@ -65065,7 +65065,7 @@ const B1_WORDS = [
       "translation": "dugg",
       "explanation": [
         "Hovedbetydning: der Tau (uten flertall) er dugg – små vanndråper som dannes på gress og blader om morgenen. Ordet er hankjønn: der Tau.",
-        "I skrift er der Tau (dugg) likt das Tau (skipstau), men det er to forskjellige ord med ulikt kjønn. Dugg nevnes ofte sammen med morgenen: Morgentau, Tautropfen (duggdråpe). Merk: norsk tau tilsvarer das Tau, ikke der Tau."
+        "I skrift er der Tau (dugg) likt das Tau (skipstau), men det er to forskjellige ord med ulikt kjønn. Dugg nevnes ofte sammen med morgenen: Morgentau, Tautropfen (duggdråpe). Merk: Norsk tau tilsvarer das Tau, ikke der Tau."
       ],
       "examples": [
         {
@@ -65498,7 +65498,7 @@ const B1_WORDS = [
       ],
       "tip": [
         "Å dykke med dykkerutstyr = mit dem Gerät tauchen; den som dykker, er der Taucher.",
-        "Tauchen og schwimmen er ikke synonymer: det første skjer under vann, det andre i vannoverflaten."
+        "Tauchen og schwimmen er ikke synonymer: Det første skjer under vann, det andre i vannoverflaten."
       ],
       "important": [
         "I perfektum brukes ofte hat getaucht; med retning (ins Wasser) er også ist getaucht mulig.",
@@ -68263,7 +68263,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "Übernehmen er det motsatte av übergeben: den ene overtar, den andre overleverer.",
+        "Übernehmen er det motsatte av übergeben: Den ene overtar, den andre overleverer.",
         "Man sier die Verantwortung übernehmen – å påta seg ansvaret."
       ],
       "important": [
@@ -70562,7 +70562,7 @@ const B1_WORDS = [
       ],
       "tip": [
         "Verbrennen (brenne opp) er sterkere enn brennen (brenne).",
-        "Hat eller ist: bruk hat når noen brenner noe, og ist når noe brenner opp av seg selv."
+        "Hat eller ist: Bruk hat når noen brenner noe, og ist når noe brenner opp av seg selv."
       ],
       "important": [
         "Sich verbrennen gjelder brannskader fra varme eller ild; skolder man seg på kokende væske, sier man sich verbrühen.",
@@ -70738,7 +70738,7 @@ const B1_WORDS = [
       "translation": "ødelegge • forderve",
       "explanation": [
         "Hovedtanke: verderben betyr å ødelegge eller å bli ødelagt. Former: verdirbt, verdarb, hat verdorben / ist verdorben. Når noen ødelegger noe, er verbet transitivt og bruker hat: Der Regen hat uns den Urlaub verdorben. Når noe blir ødelagt av seg selv (for eksempel mat), bruker man ist: Die Milch ist verdorben.",
-        "Vanlige forbindelser: jemandem die Laune/den Spaß verderben (ødelegge humøret/moroa for noen), sich den Magen verderben (få vondt i magen), verdorbenes Essen (bedervet mat). Sammenhengen avgjør betydningen: man kan ødelegge både en ting og en stemning."
+        "Vanlige forbindelser: jemandem die Laune/den Spaß verderben (ødelegge humøret/moroa for noen), sich den Magen verderben (få vondt i magen), verdorbenes Essen (bedervet mat). Sammenhengen avgjør betydningen: Man kan ødelegge både en ting og en stemning."
       ],
       "examples": [
         {
@@ -70784,7 +70784,7 @@ const B1_WORDS = [
         "Dette verbet har to former i perfektum: hat verdorben (noen ødela noe) og ist verdorben (noe ble ødelagt av seg selv)."
       ],
       "important": [
-        "Verderben er ikke verändern: det første ordet har negativ betydning (ødelegge), det andre er nøytralt (forandre).",
+        "Verderben er ikke verändern: Det første ordet har negativ betydning (ødelegge), det andre er nøytralt (forandre).",
         "Verderben er et sterkt verb: verdirbt, verdarb, verdorben."
       ],
       "sectionAccents": {
@@ -71511,7 +71511,7 @@ const B1_WORDS = [
       "translation": "flytte • utsette",
       "explanation": [
         "Hovedtanke: verlegen (verb) betyr å flytte – til et annet sted eller et annet tidspunkt: einen Termin verlegen. Former: verlegt, verlegte, hat verlegt. Etter verbet følger akkusativ.",
-        "Andre betydninger: legge (Kabel, Fliesen verlegen – legge kabler, fliser) og forlegge, altså legge noe et sted og glemme hvor (Ich habe die Brille verlegt). Merk: adjektivet verlegen betyr forlegen, sjenert – det er et annet ord med samme skrivemåte."
+        "Andre betydninger: legge (Kabel, Fliesen verlegen – legge kabler, fliser) og forlegge, altså legge noe et sted og glemme hvor (Ich habe die Brille verlegt). Merk: Adjektivet verlegen betyr forlegen, sjenert – det er et annet ord med samme skrivemåte."
       ],
       "examples": [
         {
@@ -71558,7 +71558,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Verlegen som verb og verlegen som adjektiv (forlegen) er forskjellige ord.",
-        "Verlegen og verlieren er ikke det samme: i det første tilfellet ligger tingen et eller annet sted, i det andre er den borte."
+        "Verlegen og verlieren er ikke det samme: I det første tilfellet ligger tingen et eller annet sted, i det andre er den borte."
       ],
       "sectionAccents": {
         "explanation": {
@@ -71758,7 +71758,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "Verletzen er videre enn verwunden: det kan være en hvilken som helst skade, ikke bare en krigsskade.",
+        "Verletzen er videre enn verwunden: Det kan være en hvilken som helst skade, ikke bare en krigsskade.",
         "Substantivet er die Verletzung (skade, brudd)."
       ],
       "important": [
@@ -74792,7 +74792,7 @@ const B1_WORDS = [
       "translation": "verken",
       "explanation": [
         "Hovedtanke: weder … noch … er en todelt konjunksjon som betyr verken … eller …. Den nekter begge leddene samtidig: Er hat weder Zeit noch Geld (han har verken tid eller penger).",
-        "Setningen inneholder allerede en nektelse, så man bruker ikke kein eller nicht: ikke Er hat weder keine Zeit noch ... Ordstillingen er den vanlige: verbet står på andre plass. Når weder … noch binder sammen to subjekter, står verbet vanligvis i entall: Weder er noch sie kommt."
+        "Setningen inneholder allerede en nektelse, så man bruker ikke kein eller nicht: ikke Er hat weder keine Zeit noch ... Ordstillingen er den vanlige: Verbet står på andre plass. Når weder … noch binder sammen to subjekter, står verbet vanligvis i entall: Weder er noch sie kommt."
       ],
       "examples": [
         {
@@ -74839,7 +74839,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Etter weder … noch bruker man ikke kein eller nicht – nektelsen er der allerede.",
-        "Ordstillingen i setningen endres ikke: verbet står på sin vanlige plass, for eksempel på andre plass i en hovedsetning."
+        "Ordstillingen i setningen endres ikke: Verbet står på sin vanlige plass, for eksempel på andre plass i en hovedsetning."
       ],
       "sectionAccents": {
         "explanation": {
@@ -76163,7 +76163,7 @@ const B1_WORDS = [
         "Når man søker jobb, betyr Zeugnis ofte arbeidsgiverens attest om arbeidet ditt."
       ],
       "important": [
-        "Zeugnis er ikke det samme som diplom: et diplom (das Diplom) er en grad fra høyere utdanning, mens Zeugnis er et vitnemål eller en attest.",
+        "Zeugnis er ikke det samme som diplom: Et diplom (das Diplom) er en grad fra høyere utdanning, mens Zeugnis er et vitnemål eller en attest.",
         "Ordet er intetkjønn: das Zeugnis, ikke die Zeugnis."
       ],
       "sectionAccents": {
@@ -76677,7 +76677,7 @@ const B1_WORDS = [
         "Når det gjelder lys, sigaretter eller bål, velger du anzünden, for zünden gjelder heller teknikk og sprengstoff."
       ],
       "important": [
-        "Ikke forveksle med entzünden: det betyr å antenne (Heu entzündete sich) eller å bli betent (Die Wunde ist entzündet).",
+        "Ikke forveksle med entzünden: Det betyr å antenne (Heu entzündete sich) eller å bli betent (Die Wunde ist entzündet).",
         "Zünden er ikke det samme som brennen (brenne): zünden er å sette i gang forbrenningen."
       ],
       "sectionAccents": {
@@ -76880,7 +76880,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Der Zusammenhang er hankjønn, og i flertall får ordet omlyd: Zusammenhänge.",
-        "Zusammenhang er ikke det samme som Beziehung: det er mer en logisk sammenheng eller årsakssammenheng enn et forhold mellom mennesker."
+        "Zusammenhang er ikke det samme som Beziehung: Det er mer en logisk sammenheng eller årsakssammenheng enn et forhold mellom mennesker."
       ],
       "sectionAccents": {
         "explanation": {
@@ -77200,12 +77200,12 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "Når du forteller hva du er, bruker du ikke ordet Beruf: si Ich bin Lehrer eller Ich arbeite als Lehrer.",
+        "Når du forteller hva du er, bruker du ikke ordet Beruf: Si Ich bin Lehrer eller Ich arbeite als Lehrer.",
         "I spørsmål om yrke brukes ofte von Beruf: Was bist du von Beruf?"
       ],
       "important": [
         "Ich bin Lehrer, ikke Ich bin ein Lehrer: yrkesbetegnelser (Lehrer, Arzt) brukes vanligvis uten artikkel – som på norsk: Jeg er lærer.",
-        "Beruf er ikke det samme som Arbeit eller Job: det er et yrke, ikke en konkret jobb."
+        "Beruf er ikke det samme som Arbeit eller Job: Det er et yrke, ikke en konkret jobb."
       ],
       "sectionAccents": {
         "explanation": {
@@ -77472,7 +77472,7 @@ const B1_WORDS = [
         "Før man får skatt tilbake i Tyskland, må man ofte fylle ut en Steuererklärung."
       ],
       "important": [
-        "Die Steuer (skatt) og das Steuer (ratt) er forskjellige ord: både artikkelen og betydningen er ulike.",
+        "Die Steuer (skatt) og das Steuer (ratt) er forskjellige ord: Både artikkelen og betydningen er ulike.",
         "Skatt betaler man med zahlen eller entrichten; Steuern bezahlen er også riktig."
       ],
       "sectionAccents": {
@@ -77827,7 +77827,7 @@ const B1_WORDS = [
       "translation": "fordi",
       "explanation": [
         "Hovedtanke: weil er en underordnende konjunksjon som innleder en årsakssetning og svarer på spørsmålet warum? (hvorfor?). På norsk svarer det til fordi.",
-        "Ordstilling: i weil-setningen står det bøyde verbet sist: Ich bleibe zu Hause, weil ich krank bin. Mellom setningene står det alltid komma.",
+        "Ordstilling: I weil-setningen står det bøyde verbet sist: Ich bleibe zu Hause, weil ich krank bin. Mellom setningene står det alltid komma.",
         "Hvis weil-setningen står først, kommer verbet i hovedsetningen rett etter kommaet: Weil ich krank bin, bleibe ich zu Hause."
       ],
       "examples": [
@@ -78049,7 +78049,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Da som konjunksjon svarer ikke på spørsmålet Warum?; i et kort svar sier man Weil …, ikke Da ….",
-        "Her er da ikke adverbet der: konjunksjonen gjør at verbet står sist i setningen."
+        "Her er da ikke adverbet der: Konjunksjonen gjør at verbet står sist i setningen."
       ],
       "sectionAccents": {
         "explanation": {
@@ -78185,7 +78185,7 @@ const B1_WORDS = [
       "translation": "selv om",
       "explanation": [
         "Hovedtanke: obwohl er en underordnende konjunksjon som uttrykker motsetning: selv om eller til tross for at. Den viser til noe uventet som likevel skjer.",
-        "Ordstilling: verbet står sist i leddsetningen: Obwohl es regnet, gehen wir spazieren. Hvis obwohl-setningen står først, kommer verbet i hovedsetningen rett etter kommaet.",
+        "Ordstilling: Verbet står sist i leddsetningen: Obwohl es regnet, gehen wir spazieren. Hvis obwohl-setningen står først, kommer verbet i hovedsetningen rett etter kommaet.",
         "Etter obwohl bruker man indikativ (obwohl er müde ist). På samme måte brukes obgleich og obschon, men de lyder mer formelle."
       ],
       "examples": [
@@ -78374,7 +78374,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "likevel • tross alt",
       "explanation": [
-        "Hovedtanke: trotzdem er et adverb som betyr likevel eller tross alt: noe skjer på tross av det som er nevnt før.",
+        "Hovedtanke: trotzdem er et adverb som betyr likevel eller tross alt: Noe skjer på tross av det som er nevnt før.",
         "Ordstilling: trotzdem står først i setningen eller midt i den, og verbet står på andre plass: Es regnet. Trotzdem gehen wir spazieren. Hvis trotzdem står først, følger verbet straks etter.",
         "Trotzdem er ikke en underordnende konjunksjon, så verbet havner ikke sist i setningen."
       ],
@@ -78418,7 +78418,7 @@ const B1_WORDS = [
         "Etter trotzdem kommer verbet med en gang: Trotzdem gehe ich, ikke Trotzdem ich gehe – akkurat som på norsk: Likevel går jeg."
       ],
       "important": [
-        "Ikke bruk trotzdem som obwohl: etter trotzdem står verbet ikke sist.",
+        "Ikke bruk trotzdem som obwohl: Etter trotzdem står verbet ikke sist.",
         "Trotz + genitiv er en preposisjon (til tross for), mens trotzdem er et eget adverb."
       ],
       "sectionAccents": {
@@ -78561,7 +78561,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "i stedet for å",
       "explanation": [
-        "Hovedtanke: anstatt … zu (også statt … zu) innleder en infinitivgruppe og betyr i stedet for å: én handling skjer i stedet for en annen som man kunne ventet.",
+        "Hovedtanke: anstatt … zu (også statt … zu) innleder en infinitivgruppe og betyr i stedet for å: Én handling skjer i stedet for en annen som man kunne ventet.",
         "Oppbygning: anstatt + (utfyllinger) + zu + infinitiv: Er spielt, anstatt zu lernen. Ved delbare verb står zu inne i verbet: anstatt aufzuräumen. Infinitivgruppen skilles ut med komma.",
         "Når det er samme subjekt i begge delene, bruker man anstatt … zu. Er subjektene forskjellige, må man bruke anstatt dass + en hel setning."
       ],
@@ -78605,7 +78605,7 @@ const B1_WORDS = [
         "Statt … zu betyr det samme og lyder litt enklere; begge formene er riktige."
       ],
       "important": [
-        "Pass på: hvis subjektet skifter, bruker du anstatt dass: Anstatt dass er hilft, schaut sie zu.",
+        "Pass på: Hvis subjektet skifter, bruker du anstatt dass: Anstatt dass er hilft, schaut sie zu.",
         "Ikke forveksle med preposisjonen anstatt/statt + genitiv (statt des Buches), som betyr i stedet for."
       ],
       "sectionAccents": {
@@ -78759,7 +78759,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "uten å",
       "explanation": [
-        "Hovedtanke: ohne … zu innleder en infinitivgruppe og viser at en handling skjer uten en annen handling: han går uten å si noe. På norsk svarer det nesten alltid til uten å + infinitiv: uten å si, uten å betale.",
+        "Hovedtanke: ohne … zu innleder en infinitivgruppe og viser at en handling skjer uten en annen handling: Han går uten å si noe. På norsk svarer det nesten alltid til uten å + infinitiv: uten å si, uten å betale.",
         "Oppbygning: ohne + (utfyllinger) + zu + infinitiv: Er ging, ohne zu grüßen. Ved delbare verb står zu inne i verbet: ohne aufzuschauen. Infinitivgruppen skilles ut med komma.",
         "Subjektet må være det samme i begge delene. Er subjektene forskjellige, bruker man ohne dass + en hel setning."
       ],
@@ -78799,7 +78799,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "Sjekk subjektet: hvis det skifter, bruker du ohne dass: Ohne dass sie es merkt, nimmt er das Buch.",
+        "Sjekk subjektet: Hvis det skifter, bruker du ohne dass: Ohne dass sie es merkt, nimmt er das Buch.",
         "Uten verb kan du bruke den enkle preposisjonen: ohne Mantel (uten frakk)."
       ],
       "important": [
@@ -79307,7 +79307,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "Husk n-deklinasjonen: i alle kasus unntatt nominativ får ordet -n: Ich sehe den Erben.",
+        "Husk n-deklinasjonen: I alle kasus unntatt nominativ får ordet -n: Ich sehe den Erben.",
         "Hunkjønn: die Erbin, i flertall die Erbinnen."
       ],
       "important": [
@@ -80595,7 +80595,7 @@ const B1_WORDS = [
       "explanation": [
         "Hovedtanke: trotz er en preposisjon som betyr til tross for og viser til et hinder som ikke stoppet handlingen. Den styrer genitiv: trotz des Regens.",
         "I dagligtale hører man også ofte dativ (trotz dem Regen), men i skriftspråket er genitiv det korrekte. I flertall: trotz aller Warnungen.",
-        "Pass på: substantivet der Trotz betyr trass og skrives med stor forbokstav; preposisjonen trotz skrives med liten forbokstav (med stor i begynnelsen av en setning)."
+        "Pass på: Substantivet der Trotz betyr trass og skrives med stor forbokstav; preposisjonen trotz skrives med liten forbokstav (med stor i begynnelsen av en setning)."
       ],
       "examples": [
         {
@@ -80637,7 +80637,7 @@ const B1_WORDS = [
         "Følger det en hel setning, bruker man obwohl eller trotzdem."
       ],
       "important": [
-        "Trotz er en preposisjon, ikke en konjunksjon: etter den kommer ikke en setning, men et substantiv (trotz des Regens).",
+        "Trotz er en preposisjon, ikke en konjunksjon: Etter den kommer ikke en setning, men et substantiv (trotz des Regens).",
         "Trotz er ikke det samme som trotzdem: trotzdem står alene i setningen som adverb."
       ],
       "sectionAccents": {
