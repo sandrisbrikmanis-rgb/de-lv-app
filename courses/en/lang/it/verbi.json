@@ -1,0 +1,5985 @@
+[
+ {
+  "id": "a1:542",
+  "infinitive": {
+   "en": "be",
+   "it": "essere"
+  },
+  "present": {
+   "en": "I am · he is",
+   "it": "io sono · lui è"
+  },
+  "continuous": {
+   "en": "he is being",
+   "it": "lui adesso è"
+  },
+  "past": {
+   "en": "he was",
+   "it": "lui fu"
+  },
+  "perfect": {
+   "en": "he has been",
+   "it": "lui è stato"
+  },
+  "future": {
+   "en": "he will be",
+   "it": "lui sarà"
+  },
+  "participle": {
+   "en": "been",
+   "it": "stato"
+  }
+ },
+ {
+  "id": "a1:261",
+  "infinitive": {
+   "en": "have",
+   "it": "avere"
+  },
+  "present": {
+   "en": "I have · he has",
+   "it": "io ho · lui ha"
+  },
+  "continuous": {
+   "en": "he is having",
+   "it": "lui sta avendo"
+  },
+  "past": {
+   "en": "he had",
+   "it": "lui ebbe"
+  },
+  "perfect": {
+   "en": "he has had",
+   "it": "lui ha avuto"
+  },
+  "future": {
+   "en": "he will have",
+   "it": "lui avrà"
+  },
+  "participle": {
+   "en": "had",
+   "it": "avuto"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "do",
+   "it": "fare"
+  },
+  "present": {
+   "en": "I do · he does",
+   "it": "io faccio · lui fa"
+  },
+  "continuous": {
+   "en": "he is doing",
+   "it": "lui sta facendo"
+  },
+  "past": {
+   "en": "he did",
+   "it": "lui fece"
+  },
+  "perfect": {
+   "en": "he has done",
+   "it": "lui ha fatto"
+  },
+  "future": {
+   "en": "he will do",
+   "it": "lui farà"
+  },
+  "participle": {
+   "en": "done",
+   "it": "fatto"
+  }
+ },
+ {
+  "id": "a1:319",
+  "infinitive": {
+   "en": "can",
+   "it": "potere • sapere"
+  },
+  "present": {
+   "en": "I can · he can",
+   "it": "io posso · lui può"
+  },
+  "continuous": {
+   "en": "",
+   "it": ""
+  },
+  "past": {
+   "en": "he could",
+   "it": "lui poté"
+  },
+  "perfect": {
+   "en": "he has been able to",
+   "it": "lui ha potuto"
+  },
+  "future": {
+   "en": "he will be able to",
+   "it": "lui potrà"
+  },
+  "participle": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "a1:423",
+  "infinitive": {
+   "en": "must",
+   "it": "dovere"
+  },
+  "present": {
+   "en": "I must · he must",
+   "it": "io devo · lui deve"
+  },
+  "continuous": {
+   "en": "",
+   "it": ""
+  },
+  "past": {
+   "en": "he had to",
+   "it": "lui dovette"
+  },
+  "perfect": {
+   "en": "he has had to",
+   "it": "lui ha dovuto"
+  },
+  "future": {
+   "en": "he will have to",
+   "it": "lui dovrà"
+  },
+  "participle": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "a1:564",
+  "infinitive": {
+   "en": "should",
+   "it": "dovere"
+  },
+  "present": {
+   "en": "I should · he should",
+   "it": "io dovrei · lui dovrebbe"
+  },
+  "continuous": {
+   "en": "",
+   "it": ""
+  },
+  "past": {
+   "en": "he should have (+ participle)",
+   "it": "lui avrebbe dovuto (+ infinito)"
+  },
+  "perfect": {
+   "en": "",
+   "it": ""
+  },
+  "future": {
+   "en": "",
+   "it": ""
+  },
+  "participle": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "a2:125",
+  "infinitive": {
+   "en": "arise",
+   "it": "sorgere • nascere"
+  },
+  "present": {
+   "en": "it arises",
+   "it": "sorge"
+  },
+  "continuous": {
+   "en": "it is arising",
+   "it": "sta sorgendo"
+  },
+  "past": {
+   "en": "it arose",
+   "it": "sorse"
+  },
+  "perfect": {
+   "en": "it has arisen",
+   "it": "è sorto"
+  },
+  "future": {
+   "en": "it will arise",
+   "it": "sorgerà"
+  },
+  "participle": {
+   "en": "arisen",
+   "it": "sorto"
+  }
+ },
+ {
+  "id": "b2:717",
+  "infinitive": {
+   "en": "bear",
+   "it": "sopportare • tollerare"
+  },
+  "present": {
+   "en": "I bear · he bears",
+   "it": "io sopporto · lui sopporta"
+  },
+  "continuous": {
+   "en": "he is bearing",
+   "it": "lui sta sopportando"
+  },
+  "past": {
+   "en": "he bore",
+   "it": "lui sopportò"
+  },
+  "perfect": {
+   "en": "he has borne",
+   "it": "lui ha sopportato"
+  },
+  "future": {
+   "en": "he will bear",
+   "it": "lui sopporterà"
+  },
+  "participle": {
+   "en": "borne",
+   "it": "sopportato"
+  }
+ },
+ {
+  "id": "b1:2178",
+  "infinitive": {
+   "en": "beat",
+   "it": "picchiare • battere"
+  },
+  "present": {
+   "en": "I beat · he beats",
+   "it": "io picchio · lui picchia"
+  },
+  "continuous": {
+   "en": "he is beating",
+   "it": "lui sta picchiando"
+  },
+  "past": {
+   "en": "he beat",
+   "it": "lui picchiò"
+  },
+  "perfect": {
+   "en": "he has beaten",
+   "it": "lui ha picchiato"
+  },
+  "future": {
+   "en": "he will beat",
+   "it": "lui picchierà"
+  },
+  "participle": {
+   "en": "beaten",
+   "it": "picchiato"
+  }
+ },
+ {
+  "id": "a1:657",
+  "infinitive": {
+   "en": "become",
+   "it": "diventare"
+  },
+  "present": {
+   "en": "I become · he becomes",
+   "it": "io divento · lui diventa"
+  },
+  "continuous": {
+   "en": "he is becoming",
+   "it": "lui sta diventando"
+  },
+  "past": {
+   "en": "he became",
+   "it": "lui diventò"
+  },
+  "perfect": {
+   "en": "he has become",
+   "it": "lui è diventato"
+  },
+  "future": {
+   "en": "he will become",
+   "it": "lui diventerà"
+  },
+  "participle": {
+   "en": "become",
+   "it": "diventato"
+  }
+ },
+ {
+  "id": "a1:77",
+  "infinitive": {
+   "en": "begin",
+   "it": "cominciare • iniziare"
+  },
+  "present": {
+   "en": "I begin · he begins",
+   "it": "io comincio · lui comincia"
+  },
+  "continuous": {
+   "en": "he is beginning",
+   "it": "lui sta cominciando"
+  },
+  "past": {
+   "en": "he began",
+   "it": "lui cominciò"
+  },
+  "perfect": {
+   "en": "he has begun",
+   "it": "lui ha cominciato"
+  },
+  "future": {
+   "en": "he will begin",
+   "it": "lui comincerà"
+  },
+  "participle": {
+   "en": "begun",
+   "it": "cominciato"
+  }
+ },
+ {
+  "id": "b1:440",
+  "infinitive": {
+   "en": "bend",
+   "it": "piegare • curvare"
+  },
+  "present": {
+   "en": "I bend · he bends",
+   "it": "io piego · lui piega"
+  },
+  "continuous": {
+   "en": "he is bending",
+   "it": "lui sta piegando"
+  },
+  "past": {
+   "en": "he bent",
+   "it": "lui piegò"
+  },
+  "perfect": {
+   "en": "he has bent",
+   "it": "lui ha piegato"
+  },
+  "future": {
+   "en": "he will bend",
+   "it": "lui piegherà"
+  },
+  "participle": {
+   "en": "bent",
+   "it": "piegato"
+  }
+ },
+ {
+  "id": "b1:3246",
+  "infinitive": {
+   "en": "bet",
+   "it": "scommettere"
+  },
+  "present": {
+   "en": "I bet · he bets",
+   "it": "io scommetto · lui scommette"
+  },
+  "continuous": {
+   "en": "he is betting",
+   "it": "lui sta scommettendo"
+  },
+  "past": {
+   "en": "he bet",
+   "it": "lui scommise"
+  },
+  "perfect": {
+   "en": "he has bet",
+   "it": "lui ha scommesso"
+  },
+  "future": {
+   "en": "he will bet",
+   "it": "lui scommetterà"
+  },
+  "participle": {
+   "en": "bet",
+   "it": "scommesso"
+  }
+ },
+ {
+  "id": "b2:2381",
+  "infinitive": {
+   "en": "bind",
+   "it": "legare"
+  },
+  "present": {
+   "en": "I bind · he binds",
+   "it": "io lego · lui lega"
+  },
+  "continuous": {
+   "en": "he is binding",
+   "it": "lui sta legando"
+  },
+  "past": {
+   "en": "he bound",
+   "it": "lui legò"
+  },
+  "perfect": {
+   "en": "he has bound",
+   "it": "lui ha legato"
+  },
+  "future": {
+   "en": "he will bind",
+   "it": "lui legherà"
+  },
+  "participle": {
+   "en": "bound",
+   "it": "legato"
+  }
+ },
+ {
+  "id": "a2:223",
+  "infinitive": {
+   "en": "bite",
+   "it": "mordere"
+  },
+  "present": {
+   "en": "I bite · he bites",
+   "it": "io mordo · lui morde"
+  },
+  "continuous": {
+   "en": "he is biting",
+   "it": "lui sta mordendo"
+  },
+  "past": {
+   "en": "he bit",
+   "it": "lui morse"
+  },
+  "perfect": {
+   "en": "he has bitten",
+   "it": "lui ha morso"
+  },
+  "future": {
+   "en": "he will bite",
+   "it": "lui morderà"
+  },
+  "participle": {
+   "en": "bitten",
+   "it": "morso"
+  }
+ },
+ {
+  "id": "a2:271",
+  "infinitive": {
+   "en": "bleed",
+   "it": "sanguinare"
+  },
+  "present": {
+   "en": "I bleed · he bleeds",
+   "it": "io sanguino · lui sanguina"
+  },
+  "continuous": {
+   "en": "he is bleeding",
+   "it": "lui sta sanguinando"
+  },
+  "past": {
+   "en": "he bled",
+   "it": "lui sanguinò"
+  },
+  "perfect": {
+   "en": "he has bled",
+   "it": "lui ha sanguinato"
+  },
+  "future": {
+   "en": "he will bleed",
+   "it": "lui sanguinerà"
+  },
+  "participle": {
+   "en": "bled",
+   "it": "sanguinato"
+  }
+ },
+ {
+  "id": "a2:259",
+  "infinitive": {
+   "en": "blow",
+   "it": "soffiare"
+  },
+  "present": {
+   "en": "I blow · he blows",
+   "it": "io soffio · lui soffia"
+  },
+  "continuous": {
+   "en": "he is blowing",
+   "it": "lui sta soffiando"
+  },
+  "past": {
+   "en": "he blew",
+   "it": "lui soffiò"
+  },
+  "perfect": {
+   "en": "he has blown",
+   "it": "lui ha soffiato"
+  },
+  "future": {
+   "en": "he will blow",
+   "it": "lui soffierà"
+  },
+  "participle": {
+   "en": "blown",
+   "it": "soffiato"
+  }
+ },
+ {
+  "id": "a2:763",
+  "infinitive": {
+   "en": "break",
+   "it": "rompere • rompersi"
+  },
+  "present": {
+   "en": "I break · he breaks",
+   "it": "io rompo · lui rompe"
+  },
+  "continuous": {
+   "en": "he is breaking",
+   "it": "lui sta rompendo"
+  },
+  "past": {
+   "en": "he broke",
+   "it": "lui ruppe"
+  },
+  "perfect": {
+   "en": "he has broken",
+   "it": "lui ha rotto"
+  },
+  "future": {
+   "en": "he will break",
+   "it": "lui romperà"
+  },
+  "participle": {
+   "en": "broken",
+   "it": "rotto"
+  }
+ },
+ {
+  "id": "b2:1921",
+  "infinitive": {
+   "en": "breed",
+   "it": "riprodursi • allevare"
+  },
+  "present": {
+   "en": "I breed · he breeds",
+   "it": "io mi riproduco · lui si riproduce"
+  },
+  "continuous": {
+   "en": "he is breeding",
+   "it": "lui si sta riproducendo"
+  },
+  "past": {
+   "en": "he bred",
+   "it": "lui si riprodusse"
+  },
+  "perfect": {
+   "en": "he has bred",
+   "it": "lui si è riprodotto"
+  },
+  "future": {
+   "en": "he will breed",
+   "it": "lui si riprodurrà"
+  },
+  "participle": {
+   "en": "bred",
+   "it": "riprodotto"
+  }
+ },
+ {
+  "id": "a1:111",
+  "infinitive": {
+   "en": "bring",
+   "it": "portare"
+  },
+  "present": {
+   "en": "I bring · he brings",
+   "it": "io porto · lui porta"
+  },
+  "continuous": {
+   "en": "he is bringing",
+   "it": "lui sta portando"
+  },
+  "past": {
+   "en": "he brought",
+   "it": "lui portò"
+  },
+  "perfect": {
+   "en": "he has brought",
+   "it": "lui ha portato"
+  },
+  "future": {
+   "en": "he will bring",
+   "it": "lui porterà"
+  },
+  "participle": {
+   "en": "brought",
+   "it": "portato"
+  }
+ },
+ {
+  "id": "a2:206",
+  "infinitive": {
+   "en": "build",
+   "it": "costruire • fabbricare"
+  },
+  "present": {
+   "en": "I build · he builds",
+   "it": "io costruisco · lui costruisce"
+  },
+  "continuous": {
+   "en": "he is building",
+   "it": "lui sta costruendo"
+  },
+  "past": {
+   "en": "he built",
+   "it": "lui costruì"
+  },
+  "perfect": {
+   "en": "he has built",
+   "it": "lui ha costruito"
+  },
+  "future": {
+   "en": "he will build",
+   "it": "lui costruirà"
+  },
+  "participle": {
+   "en": "built",
+   "it": "costruito"
+  }
+ },
+ {
+  "id": "a2:289",
+  "infinitive": {
+   "en": "burn",
+   "it": "bruciare"
+  },
+  "present": {
+   "en": "I burn · he burns",
+   "it": "io brucio · lui brucia"
+  },
+  "continuous": {
+   "en": "he is burning",
+   "it": "lui sta bruciando"
+  },
+  "past": {
+   "en": "he burnt / burned",
+   "it": "lui bruciò"
+  },
+  "perfect": {
+   "en": "he has burnt / burned",
+   "it": "lui è bruciato"
+  },
+  "future": {
+   "en": "he will burn",
+   "it": "lui brucerà"
+  },
+  "participle": {
+   "en": "burnt / burned",
+   "it": "bruciato"
+  }
+ },
+ {
+  "id": "b1:2122",
+  "infinitive": {
+   "en": "burst",
+   "it": "scoppiare"
+  },
+  "present": {
+   "en": "it bursts",
+   "it": "scoppia"
+  },
+  "continuous": {
+   "en": "it is bursting",
+   "it": "sta scoppiando"
+  },
+  "past": {
+   "en": "it burst",
+   "it": "scoppiò"
+  },
+  "perfect": {
+   "en": "it has burst",
+   "it": "è scoppiato"
+  },
+  "future": {
+   "en": "it will burst",
+   "it": "scoppierà"
+  },
+  "participle": {
+   "en": "burst",
+   "it": "scoppiato"
+  }
+ },
+ {
+  "id": "a1:307",
+  "infinitive": {
+   "en": "buy",
+   "it": "comprare"
+  },
+  "present": {
+   "en": "I buy · he buys",
+   "it": "io compro · lui compra"
+  },
+  "continuous": {
+   "en": "he is buying",
+   "it": "lui sta comprando"
+  },
+  "past": {
+   "en": "he bought",
+   "it": "lui comprò"
+  },
+  "perfect": {
+   "en": "he has bought",
+   "it": "lui ha comprato"
+  },
+  "future": {
+   "en": "he will buy",
+   "it": "lui comprerà"
+  },
+  "participle": {
+   "en": "bought",
+   "it": "comprato"
+  }
+ },
+ {
+  "id": "a2:460",
+  "infinitive": {
+   "en": "catch",
+   "it": "prendere • acchiappare"
+  },
+  "present": {
+   "en": "I catch · he catches",
+   "it": "io prendo · lui prende"
+  },
+  "continuous": {
+   "en": "he is catching",
+   "it": "lui sta prendendo"
+  },
+  "past": {
+   "en": "he caught",
+   "it": "lui prese"
+  },
+  "perfect": {
+   "en": "he has caught",
+   "it": "lui ha preso"
+  },
+  "future": {
+   "en": "he will catch",
+   "it": "lui prenderà"
+  },
+  "participle": {
+   "en": "caught",
+   "it": "preso"
+  }
+ },
+ {
+  "id": "a2:1549",
+  "infinitive": {
+   "en": "choose",
+   "it": "scegliere"
+  },
+  "present": {
+   "en": "I choose · he chooses",
+   "it": "io scelgo · lui sceglie"
+  },
+  "continuous": {
+   "en": "he is choosing",
+   "it": "lui sta scegliendo"
+  },
+  "past": {
+   "en": "he chose",
+   "it": "lui scelse"
+  },
+  "perfect": {
+   "en": "he has chosen",
+   "it": "lui ha scelto"
+  },
+  "future": {
+   "en": "he will choose",
+   "it": "lui sceglierà"
+  },
+  "participle": {
+   "en": "chosen",
+   "it": "scelto"
+  }
+ },
+ {
+  "id": "b2:2697",
+  "infinitive": {
+   "en": "cling",
+   "it": "aggrapparsi"
+  },
+  "present": {
+   "en": "I cling · he clings",
+   "it": "io mi aggrappo · lui si aggrappa"
+  },
+  "continuous": {
+   "en": "he is clinging",
+   "it": "lui si sta aggrappando"
+  },
+  "past": {
+   "en": "he clung",
+   "it": "lui si aggrappò"
+  },
+  "perfect": {
+   "en": "he has clung",
+   "it": "lui si è aggrappato"
+  },
+  "future": {
+   "en": "he will cling",
+   "it": "lui si aggrapperà"
+  },
+  "participle": {
+   "en": "clung",
+   "it": "aggrappato"
+  }
+ },
+ {
+  "id": "a1:318",
+  "infinitive": {
+   "en": "come",
+   "it": "venire"
+  },
+  "present": {
+   "en": "I come · he comes",
+   "it": "io vengo · lui viene"
+  },
+  "continuous": {
+   "en": "he is coming",
+   "it": "lui sta venendo"
+  },
+  "past": {
+   "en": "he came",
+   "it": "lui venne"
+  },
+  "perfect": {
+   "en": "he has come",
+   "it": "lui è venuto"
+  },
+  "future": {
+   "en": "he will come",
+   "it": "lui verrà"
+  },
+  "participle": {
+   "en": "come",
+   "it": "venuto"
+  }
+ },
+ {
+  "id": "a1:320",
+  "infinitive": {
+   "en": "cost",
+   "it": "costare"
+  },
+  "present": {
+   "en": "it costs",
+   "it": "costa"
+  },
+  "continuous": {
+   "en": "",
+   "it": ""
+  },
+  "past": {
+   "en": "it cost",
+   "it": "costò"
+  },
+  "perfect": {
+   "en": "it has cost",
+   "it": "è costato"
+  },
+  "future": {
+   "en": "it will cost",
+   "it": "costerà"
+  },
+  "participle": {
+   "en": "cost",
+   "it": "costato"
+  }
+ },
+ {
+  "id": "a2:1241",
+  "infinitive": {
+   "en": "cut",
+   "it": "tagliare"
+  },
+  "present": {
+   "en": "I cut · he cuts",
+   "it": "io taglio · lui taglia"
+  },
+  "continuous": {
+   "en": "he is cutting",
+   "it": "lui sta tagliando"
+  },
+  "past": {
+   "en": "he cut",
+   "it": "lui tagliò"
+  },
+  "perfect": {
+   "en": "he has cut",
+   "it": "lui ha tagliato"
+  },
+  "future": {
+   "en": "he will cut",
+   "it": "lui taglierà"
+  },
+  "participle": {
+   "en": "cut",
+   "it": "tagliato"
+  }
+ },
+ {
+  "id": "a2:600",
+  "infinitive": {
+   "en": "dig",
+   "it": "scavare"
+  },
+  "present": {
+   "en": "I dig · he digs",
+   "it": "io scavo · lui scava"
+  },
+  "continuous": {
+   "en": "he is digging",
+   "it": "lui sta scavando"
+  },
+  "past": {
+   "en": "he dug",
+   "it": "lui scavò"
+  },
+  "perfect": {
+   "en": "he has dug",
+   "it": "lui ha scavato"
+  },
+  "future": {
+   "en": "he will dig",
+   "it": "lui scaverà"
+  },
+  "participle": {
+   "en": "dug",
+   "it": "scavato"
+  }
+ },
+ {
+  "id": "b1:2857",
+  "infinitive": {
+   "en": "dive",
+   "it": "immergersi • tuffarsi"
+  },
+  "present": {
+   "en": "I dive · he dives",
+   "it": "io mi immergo · lui si immerge"
+  },
+  "continuous": {
+   "en": "he is diving",
+   "it": "lui si sta immergendo"
+  },
+  "past": {
+   "en": "he dived",
+   "it": "lui si immerse"
+  },
+  "perfect": {
+   "en": "he has dived",
+   "it": "lui si è immerso"
+  },
+  "future": {
+   "en": "he will dive",
+   "it": "lui si immergerà"
+  },
+  "participle": {
+   "en": "dived",
+   "it": "immerso"
+  }
+ },
+ {
+  "id": "a2:1595",
+  "infinitive": {
+   "en": "draw",
+   "it": "disegnare"
+  },
+  "present": {
+   "en": "I draw · he draws",
+   "it": "io disegno · lui disegna"
+  },
+  "continuous": {
+   "en": "he is drawing",
+   "it": "lui sta disegnando"
+  },
+  "past": {
+   "en": "he drew",
+   "it": "lui disegnò"
+  },
+  "perfect": {
+   "en": "he has drawn",
+   "it": "lui ha disegnato"
+  },
+  "future": {
+   "en": "he will draw",
+   "it": "lui disegnerà"
+  },
+  "participle": {
+   "en": "drawn",
+   "it": "disegnato"
+  }
+ },
+ {
+  "id": "a2:1465",
+  "infinitive": {
+   "en": "dream",
+   "it": "sognare"
+  },
+  "present": {
+   "en": "I dream · he dreams",
+   "it": "io sogno · lui sogna"
+  },
+  "continuous": {
+   "en": "he is dreaming",
+   "it": "lui sta sognando"
+  },
+  "past": {
+   "en": "he dreamt / dreamed",
+   "it": "lui sognò"
+  },
+  "perfect": {
+   "en": "he has dreamt / dreamed",
+   "it": "lui ha sognato"
+  },
+  "future": {
+   "en": "he will dream",
+   "it": "lui sognerà"
+  },
+  "participle": {
+   "en": "dreamt / dreamed",
+   "it": "sognato"
+  }
+ },
+ {
+  "id": "a1:604",
+  "infinitive": {
+   "en": "drink",
+   "it": "bere"
+  },
+  "present": {
+   "en": "I drink · he drinks",
+   "it": "io bevo · lui beve"
+  },
+  "continuous": {
+   "en": "he is drinking",
+   "it": "lui sta bevendo"
+  },
+  "past": {
+   "en": "he drank",
+   "it": "lui bevve"
+  },
+  "perfect": {
+   "en": "he has drunk",
+   "it": "lui ha bevuto"
+  },
+  "future": {
+   "en": "he will drink",
+   "it": "lui berrà"
+  },
+  "participle": {
+   "en": "drunk",
+   "it": "bevuto"
+  }
+ },
+ {
+  "id": "a1:172",
+  "infinitive": {
+   "en": "drive",
+   "it": "guidare • andare (in auto)"
+  },
+  "present": {
+   "en": "I drive · he drives",
+   "it": "io guido · lui guida"
+  },
+  "continuous": {
+   "en": "he is driving",
+   "it": "lui sta guidando"
+  },
+  "past": {
+   "en": "he drove",
+   "it": "lui guidò"
+  },
+  "perfect": {
+   "en": "he has driven",
+   "it": "lui ha guidato"
+  },
+  "future": {
+   "en": "he will drive",
+   "it": "lui guiderà"
+  },
+  "participle": {
+   "en": "driven",
+   "it": "guidato"
+  }
+ },
+ {
+  "id": "a1:690",
+  "infinitive": {
+   "en": "eat",
+   "it": "mangiare"
+  },
+  "present": {
+   "en": "I eat · he eats",
+   "it": "io mangio · lui mangia"
+  },
+  "continuous": {
+   "en": "he is eating",
+   "it": "lui sta mangiando"
+  },
+  "past": {
+   "en": "he ate",
+   "it": "lui mangiò"
+  },
+  "perfect": {
+   "en": "he has eaten",
+   "it": "lui ha mangiato"
+  },
+  "future": {
+   "en": "he will eat",
+   "it": "lui mangerà"
+  },
+  "participle": {
+   "en": "eaten",
+   "it": "mangiato"
+  }
+ },
+ {
+  "id": "a2:456",
+  "infinitive": {
+   "en": "fall",
+   "it": "cadere"
+  },
+  "present": {
+   "en": "I fall · he falls",
+   "it": "io cado · lui cade"
+  },
+  "continuous": {
+   "en": "he is falling",
+   "it": "lui sta cadendo"
+  },
+  "past": {
+   "en": "he fell",
+   "it": "lui cadde"
+  },
+  "perfect": {
+   "en": "he has fallen",
+   "it": "lui è caduto"
+  },
+  "future": {
+   "en": "he will fall",
+   "it": "lui cadrà"
+  },
+  "participle": {
+   "en": "fallen",
+   "it": "caduto"
+  }
+ },
+ {
+  "id": "a2:549",
+  "infinitive": {
+   "en": "feed",
+   "it": "nutrire • dare da mangiare a"
+  },
+  "present": {
+   "en": "I feed · he feeds",
+   "it": "io nutro · lui nutre"
+  },
+  "continuous": {
+   "en": "he is feeding",
+   "it": "lui sta nutrendo"
+  },
+  "past": {
+   "en": "he fed",
+   "it": "lui nutrì"
+  },
+  "perfect": {
+   "en": "he has fed",
+   "it": "lui ha nutrito"
+  },
+  "future": {
+   "en": "he will feed",
+   "it": "lui nutrirà"
+  },
+  "participle": {
+   "en": "fed",
+   "it": "nutrito"
+  }
+ },
+ {
+  "id": "a2:538",
+  "infinitive": {
+   "en": "feel",
+   "it": "sentire • provare"
+  },
+  "present": {
+   "en": "I feel · he feels",
+   "it": "io sento · lui sente"
+  },
+  "continuous": {
+   "en": "he is feeling",
+   "it": "lui sta sentendo"
+  },
+  "past": {
+   "en": "he felt",
+   "it": "lui sentì"
+  },
+  "perfect": {
+   "en": "he has felt",
+   "it": "lui ha sentito"
+  },
+  "future": {
+   "en": "he will feel",
+   "it": "lui sentirà"
+  },
+  "participle": {
+   "en": "felt",
+   "it": "sentito"
+  }
+ },
+ {
+  "id": "b1:1460",
+  "infinitive": {
+   "en": "fight",
+   "it": "lottare • combattere"
+  },
+  "present": {
+   "en": "I fight · he fights",
+   "it": "io lotto · lui lotta"
+  },
+  "continuous": {
+   "en": "he is fighting",
+   "it": "lui sta lottando"
+  },
+  "past": {
+   "en": "he fought",
+   "it": "lui lottò"
+  },
+  "perfect": {
+   "en": "he has fought",
+   "it": "lui ha lottato"
+  },
+  "future": {
+   "en": "he will fight",
+   "it": "lui lotterà"
+  },
+  "participle": {
+   "en": "fought",
+   "it": "lottato"
+  }
+ },
+ {
+  "id": "a1:187",
+  "infinitive": {
+   "en": "find",
+   "it": "trovare • ritenere"
+  },
+  "present": {
+   "en": "I find · he finds",
+   "it": "io trovo · lui trova"
+  },
+  "continuous": {
+   "en": "he is finding",
+   "it": "lui sta trovando"
+  },
+  "past": {
+   "en": "he found",
+   "it": "lui trovò"
+  },
+  "perfect": {
+   "en": "he has found",
+   "it": "lui ha trovato"
+  },
+  "future": {
+   "en": "he will find",
+   "it": "lui troverà"
+  },
+  "participle": {
+   "en": "found",
+   "it": "trovato"
+  }
+ },
+ {
+  "id": "a1:471",
+  "infinitive": {
+   "en": "fit",
+   "it": "andare bene"
+  },
+  "present": {
+   "en": "it fits",
+   "it": "va bene"
+  },
+  "continuous": {
+   "en": "",
+   "it": ""
+  },
+  "past": {
+   "en": "it fitted",
+   "it": "andò bene"
+  },
+  "perfect": {
+   "en": "it has fitted",
+   "it": "è andato bene"
+  },
+  "future": {
+   "en": "it will fit",
+   "it": "andrà bene"
+  },
+  "participle": {
+   "en": "fitted",
+   "it": "andato bene"
+  }
+ },
+ {
+  "id": "b1:910",
+  "infinitive": {
+   "en": "flee",
+   "it": "fuggire"
+  },
+  "present": {
+   "en": "I flee · he flees",
+   "it": "io fuggo · lui fugge"
+  },
+  "continuous": {
+   "en": "he is fleeing",
+   "it": "lui sta fuggendo"
+  },
+  "past": {
+   "en": "he fled",
+   "it": "lui fuggì"
+  },
+  "perfect": {
+   "en": "he has fled",
+   "it": "lui è fuggito"
+  },
+  "future": {
+   "en": "he will flee",
+   "it": "lui fuggirà"
+  },
+  "participle": {
+   "en": "fled",
+   "it": "fuggito"
+  }
+ },
+ {
+  "id": "a1:192",
+  "infinitive": {
+   "en": "fly",
+   "it": "volare"
+  },
+  "present": {
+   "en": "I fly · he flies",
+   "it": "io volo · lui vola"
+  },
+  "continuous": {
+   "en": "he is flying",
+   "it": "lui sta volando"
+  },
+  "past": {
+   "en": "he flew",
+   "it": "lui volò"
+  },
+  "perfect": {
+   "en": "he has flown",
+   "it": "lui ha volato"
+  },
+  "future": {
+   "en": "he will fly",
+   "it": "lui volerà"
+  },
+  "participle": {
+   "en": "flown",
+   "it": "volato"
+  }
+ },
+ {
+  "id": "a2:1508",
+  "infinitive": {
+   "en": "forbid",
+   "it": "vietare • proibire"
+  },
+  "present": {
+   "en": "I forbid · he forbids",
+   "it": "io vieto · lui vieta"
+  },
+  "continuous": {
+   "en": "he is forbidding",
+   "it": "lui sta vietando"
+  },
+  "past": {
+   "en": "he forbade",
+   "it": "lui vietò"
+  },
+  "perfect": {
+   "en": "he has forbidden",
+   "it": "lui ha vietato"
+  },
+  "future": {
+   "en": "he will forbid",
+   "it": "lui vieterà"
+  },
+  "participle": {
+   "en": "forbidden",
+   "it": "vietato"
+  }
+ },
+ {
+  "id": "b2:1985",
+  "infinitive": {
+   "en": "foresee",
+   "it": "prevedere"
+  },
+  "present": {
+   "en": "I foresee · he foresees",
+   "it": "io prevedo · lui prevede"
+  },
+  "continuous": {
+   "en": "he is foreseeing",
+   "it": "lui sta prevedendo"
+  },
+  "past": {
+   "en": "he foresaw",
+   "it": "lui previde"
+  },
+  "perfect": {
+   "en": "he has foreseen",
+   "it": "lui ha previsto"
+  },
+  "future": {
+   "en": "he will foresee",
+   "it": "lui prevederà"
+  },
+  "participle": {
+   "en": "foreseen",
+   "it": "previsto"
+  }
+ },
+ {
+  "id": "a2:1513",
+  "infinitive": {
+   "en": "forget",
+   "it": "dimenticare"
+  },
+  "present": {
+   "en": "I forget · he forgets",
+   "it": "io dimentico · lui dimentica"
+  },
+  "continuous": {
+   "en": "he is forgetting",
+   "it": "lui sta dimenticando"
+  },
+  "past": {
+   "en": "he forgot",
+   "it": "lui dimenticò"
+  },
+  "perfect": {
+   "en": "he has forgotten",
+   "it": "lui ha dimenticato"
+  },
+  "future": {
+   "en": "he will forget",
+   "it": "lui dimenticherà"
+  },
+  "participle": {
+   "en": "forgotten",
+   "it": "dimenticato"
+  }
+ },
+ {
+  "id": "b1:3130",
+  "infinitive": {
+   "en": "forgive",
+   "it": "perdonare"
+  },
+  "present": {
+   "en": "I forgive · he forgives",
+   "it": "io perdono · lui perdona"
+  },
+  "continuous": {
+   "en": "he is forgiving",
+   "it": "lui sta perdonando"
+  },
+  "past": {
+   "en": "he forgave",
+   "it": "lui perdonò"
+  },
+  "perfect": {
+   "en": "he has forgiven",
+   "it": "lui ha perdonato"
+  },
+  "future": {
+   "en": "he will forgive",
+   "it": "lui perdonerà"
+  },
+  "participle": {
+   "en": "forgiven",
+   "it": "perdonato"
+  }
+ },
+ {
+  "id": "a2:527",
+  "infinitive": {
+   "en": "freeze",
+   "it": "gelare • congelarsi"
+  },
+  "present": {
+   "en": "I freeze · he freezes",
+   "it": "io gelo · lui gela"
+  },
+  "continuous": {
+   "en": "he is freezing",
+   "it": "lui sta gelando"
+  },
+  "past": {
+   "en": "he froze",
+   "it": "lui gelò"
+  },
+  "perfect": {
+   "en": "he has frozen",
+   "it": "lui è gelato"
+  },
+  "future": {
+   "en": "he will freeze",
+   "it": "lui gelerà"
+  },
+  "participle": {
+   "en": "frozen",
+   "it": "gelato"
+  }
+ },
+ {
+  "id": "a1:82",
+  "infinitive": {
+   "en": "get",
+   "it": "ricevere • ottenere"
+  },
+  "present": {
+   "en": "I get · he gets",
+   "it": "io ricevo · lui riceve"
+  },
+  "continuous": {
+   "en": "he is getting",
+   "it": "lui sta ricevendo"
+  },
+  "past": {
+   "en": "he got",
+   "it": "lui ricevette"
+  },
+  "perfect": {
+   "en": "he has got",
+   "it": "lui ha ricevuto"
+  },
+  "future": {
+   "en": "he will get",
+   "it": "lui riceverà"
+  },
+  "participle": {
+   "en": "got",
+   "it": "ricevuto"
+  }
+ },
+ {
+  "id": "a1:223",
+  "infinitive": {
+   "en": "give",
+   "it": "dare"
+  },
+  "present": {
+   "en": "I give · he gives",
+   "it": "io do · lui dà"
+  },
+  "continuous": {
+   "en": "he is giving",
+   "it": "lui sta dando"
+  },
+  "past": {
+   "en": "he gave",
+   "it": "lui diede"
+  },
+  "perfect": {
+   "en": "he has given",
+   "it": "lui ha dato"
+  },
+  "future": {
+   "en": "he will give",
+   "it": "lui darà"
+  },
+  "participle": {
+   "en": "given",
+   "it": "dato"
+  }
+ },
+ {
+  "id": "a1:227",
+  "infinitive": {
+   "en": "go",
+   "it": "andare"
+  },
+  "present": {
+   "en": "I go · he goes",
+   "it": "io vado · lui va"
+  },
+  "continuous": {
+   "en": "he is going",
+   "it": "lui sta andando"
+  },
+  "past": {
+   "en": "he went",
+   "it": "lui andò"
+  },
+  "perfect": {
+   "en": "he has gone",
+   "it": "lui è andato"
+  },
+  "future": {
+   "en": "he will go",
+   "it": "lui andrà"
+  },
+  "participle": {
+   "en": "gone",
+   "it": "andato"
+  }
+ },
+ {
+  "id": "b1:1817",
+  "infinitive": {
+   "en": "grind",
+   "it": "macinare"
+  },
+  "present": {
+   "en": "I grind · he grinds",
+   "it": "io macino · lui macina"
+  },
+  "continuous": {
+   "en": "he is grinding",
+   "it": "lui sta macinando"
+  },
+  "past": {
+   "en": "he ground",
+   "it": "lui macinò"
+  },
+  "perfect": {
+   "en": "he has ground",
+   "it": "lui ha macinato"
+  },
+  "future": {
+   "en": "he will grind",
+   "it": "lui macinerà"
+  },
+  "participle": {
+   "en": "ground",
+   "it": "macinato"
+  }
+ },
+ {
+  "id": "a2:1547",
+  "infinitive": {
+   "en": "grow",
+   "it": "crescere"
+  },
+  "present": {
+   "en": "I grow · he grows",
+   "it": "io cresco · lui cresce"
+  },
+  "continuous": {
+   "en": "he is growing",
+   "it": "lui sta crescendo"
+  },
+  "past": {
+   "en": "he grew",
+   "it": "lui crebbe"
+  },
+  "perfect": {
+   "en": "he has grown",
+   "it": "lui è cresciuto"
+  },
+  "future": {
+   "en": "he will grow",
+   "it": "lui crescerà"
+  },
+  "participle": {
+   "en": "grown",
+   "it": "cresciuto"
+  }
+ },
+ {
+  "id": "a2:631",
+  "infinitive": {
+   "en": "hang",
+   "it": "appendere • pendere"
+  },
+  "present": {
+   "en": "I hang · he hangs",
+   "it": "io appendo · lui appende"
+  },
+  "continuous": {
+   "en": "he is hanging",
+   "it": "lui sta appendendo"
+  },
+  "past": {
+   "en": "he hung",
+   "it": "lui appese"
+  },
+  "perfect": {
+   "en": "he has hung",
+   "it": "lui ha appeso"
+  },
+  "future": {
+   "en": "he will hang",
+   "it": "lui appenderà"
+  },
+  "participle": {
+   "en": "hung",
+   "it": "appeso"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "hear",
+   "it": "sentire • udire"
+  },
+  "present": {
+   "en": "I hear · he hears",
+   "it": "io sento · lui sente"
+  },
+  "continuous": {
+   "en": "",
+   "it": ""
+  },
+  "past": {
+   "en": "he heard",
+   "it": "lui sentì"
+  },
+  "perfect": {
+   "en": "he has heard",
+   "it": "lui ha sentito"
+  },
+  "future": {
+   "en": "he will hear",
+   "it": "lui sentirà"
+  },
+  "participle": {
+   "en": "heard",
+   "it": "sentito"
+  }
+ },
+ {
+  "id": "a2:1525",
+  "infinitive": {
+   "en": "hide",
+   "it": "nascondere • nascondersi"
+  },
+  "present": {
+   "en": "I hide · he hides",
+   "it": "io nascondo · lui nasconde"
+  },
+  "continuous": {
+   "en": "he is hiding",
+   "it": "lui sta nascondendo"
+  },
+  "past": {
+   "en": "he hid",
+   "it": "lui nascose"
+  },
+  "perfect": {
+   "en": "he has hidden",
+   "it": "lui ha nascosto"
+  },
+  "future": {
+   "en": "he will hide",
+   "it": "lui nasconderà"
+  },
+  "participle": {
+   "en": "hidden",
+   "it": "nascosto"
+  }
+ },
+ {
+  "id": "a2:1225",
+  "infinitive": {
+   "en": "hit",
+   "it": "colpire • picchiare"
+  },
+  "present": {
+   "en": "I hit · he hits",
+   "it": "io colpisco · lui colpisce"
+  },
+  "continuous": {
+   "en": "he is hitting",
+   "it": "lui sta colpendo"
+  },
+  "past": {
+   "en": "he hit",
+   "it": "lui colpì"
+  },
+  "perfect": {
+   "en": "he has hit",
+   "it": "lui ha colpito"
+  },
+  "future": {
+   "en": "he will hit",
+   "it": "lui colpirà"
+  },
+  "participle": {
+   "en": "hit",
+   "it": "colpito"
+  }
+ },
+ {
+  "id": "a1:265",
+  "infinitive": {
+   "en": "hold",
+   "it": "tenere"
+  },
+  "present": {
+   "en": "I hold · he holds",
+   "it": "io tengo · lui tiene"
+  },
+  "continuous": {
+   "en": "he is holding",
+   "it": "lui sta tenendo"
+  },
+  "past": {
+   "en": "he held",
+   "it": "lui tenne"
+  },
+  "perfect": {
+   "en": "he has held",
+   "it": "lui ha tenuto"
+  },
+  "future": {
+   "en": "he will hold",
+   "it": "lui terrà"
+  },
+  "participle": {
+   "en": "held",
+   "it": "tenuto"
+  }
+ },
+ {
+  "id": "a2:1569",
+  "infinitive": {
+   "en": "hurt",
+   "it": "ferire • fare male"
+  },
+  "present": {
+   "en": "I hurt · he hurts",
+   "it": "io ferisco · lui ferisce"
+  },
+  "continuous": {
+   "en": "he is hurting",
+   "it": "lui sta ferendo"
+  },
+  "past": {
+   "en": "he hurt",
+   "it": "lui ferì"
+  },
+  "perfect": {
+   "en": "he has hurt",
+   "it": "lui ha ferito"
+  },
+  "future": {
+   "en": "he will hurt",
+   "it": "lui ferirà"
+  },
+  "participle": {
+   "en": "hurt",
+   "it": "ferito"
+  }
+ },
+ {
+  "id": "a2:221",
+  "infinitive": {
+   "en": "keep",
+   "it": "tenere • conservare"
+  },
+  "present": {
+   "en": "I keep · he keeps",
+   "it": "io tengo · lui tiene"
+  },
+  "continuous": {
+   "en": "he is keeping",
+   "it": "lui sta tenendo"
+  },
+  "past": {
+   "en": "he kept",
+   "it": "lui tenne"
+  },
+  "perfect": {
+   "en": "he has kept",
+   "it": "lui ha tenuto"
+  },
+  "future": {
+   "en": "he will keep",
+   "it": "lui terrà"
+  },
+  "participle": {
+   "en": "kept",
+   "it": "tenuto"
+  }
+ },
+ {
+  "id": "a2:822",
+  "infinitive": {
+   "en": "kneel",
+   "it": "stare in ginocchio • inginocchiarsi"
+  },
+  "present": {
+   "en": "I kneel · he kneels",
+   "it": "io sto in ginocchio · lui sta in ginocchio"
+  },
+  "continuous": {
+   "en": "he is kneeling",
+   "it": "lui adesso sta in ginocchio"
+  },
+  "past": {
+   "en": "he knelt",
+   "it": "lui stette in ginocchio"
+  },
+  "perfect": {
+   "en": "he has knelt",
+   "it": "lui è stato in ginocchio"
+  },
+  "future": {
+   "en": "he will kneel",
+   "it": "lui starà in ginocchio"
+  },
+  "participle": {
+   "en": "knelt",
+   "it": "stato in ginocchio"
+  }
+ },
+ {
+  "id": "a1:311",
+  "infinitive": {
+   "en": "know",
+   "it": "sapere • conoscere"
+  },
+  "present": {
+   "en": "I know · he knows",
+   "it": "io so · lui sa"
+  },
+  "continuous": {
+   "en": "",
+   "it": ""
+  },
+  "past": {
+   "en": "he knew",
+   "it": "lui seppe"
+  },
+  "perfect": {
+   "en": "he has known",
+   "it": "lui ha saputo"
+  },
+  "future": {
+   "en": "he will know",
+   "it": "lui saprà"
+  },
+  "participle": {
+   "en": "known",
+   "it": "saputo"
+  }
+ },
+ {
+  "id": "a2:889",
+  "infinitive": {
+   "en": "lay",
+   "it": "posare • mettere"
+  },
+  "present": {
+   "en": "I lay · he lays",
+   "it": "io poso · lui posa"
+  },
+  "continuous": {
+   "en": "he is laying",
+   "it": "lui sta posando"
+  },
+  "past": {
+   "en": "he laid",
+   "it": "lui posò"
+  },
+  "perfect": {
+   "en": "he has laid",
+   "it": "lui ha posato"
+  },
+  "future": {
+   "en": "he will lay",
+   "it": "lui poserà"
+  },
+  "participle": {
+   "en": "laid",
+   "it": "posato"
+  }
+ },
+ {
+  "id": "a2:539",
+  "infinitive": {
+   "en": "lead",
+   "it": "guidare • dirigere"
+  },
+  "present": {
+   "en": "I lead · he leads",
+   "it": "io guido · lui guida"
+  },
+  "continuous": {
+   "en": "he is leading",
+   "it": "lui sta guidando"
+  },
+  "past": {
+   "en": "he led",
+   "it": "lui guidò"
+  },
+  "perfect": {
+   "en": "he has led",
+   "it": "lui ha guidato"
+  },
+  "future": {
+   "en": "he will lead",
+   "it": "lui guiderà"
+  },
+  "participle": {
+   "en": "led",
+   "it": "guidato"
+  }
+ },
+ {
+  "id": "b1:120",
+  "infinitive": {
+   "en": "lean",
+   "it": "appoggiarsi • appoggiare"
+  },
+  "present": {
+   "en": "I lean · he leans",
+   "it": "io mi appoggio · lui si appoggia"
+  },
+  "continuous": {
+   "en": "he is leaning",
+   "it": "lui si sta appoggiando"
+  },
+  "past": {
+   "en": "he leaned / leant",
+   "it": "lui si appoggiò"
+  },
+  "perfect": {
+   "en": "he has leaned / leant",
+   "it": "lui si è appoggiato"
+  },
+  "future": {
+   "en": "he will lean",
+   "it": "lui si appoggerà"
+  },
+  "participle": {
+   "en": "leaned / leant",
+   "it": "appoggiato"
+  }
+ },
+ {
+  "id": "a1:4",
+  "infinitive": {
+   "en": "learn",
+   "it": "imparare • studiare"
+  },
+  "present": {
+   "en": "I learn · he learns",
+   "it": "io imparo · lui impara"
+  },
+  "continuous": {
+   "en": "he is learning",
+   "it": "lui sta imparando"
+  },
+  "past": {
+   "en": "he learnt / learned",
+   "it": "lui imparò"
+  },
+  "perfect": {
+   "en": "he has learnt / learned",
+   "it": "lui ha imparato"
+  },
+  "future": {
+   "en": "he will learn",
+   "it": "lui imparerà"
+  },
+  "participle": {
+   "en": "learnt / learned",
+   "it": "imparato"
+  }
+ },
+ {
+  "id": "a2:2",
+  "infinitive": {
+   "en": "leave",
+   "it": "partire • lasciare"
+  },
+  "present": {
+   "en": "I leave · he leaves",
+   "it": "io parto · lui parte"
+  },
+  "continuous": {
+   "en": "he is leaving",
+   "it": "lui sta partendo"
+  },
+  "past": {
+   "en": "he left",
+   "it": "lui partì"
+  },
+  "perfect": {
+   "en": "he has left",
+   "it": "lui è partito"
+  },
+  "future": {
+   "en": "he will leave",
+   "it": "lui partirà"
+  },
+  "participle": {
+   "en": "left",
+   "it": "partito"
+  }
+ },
+ {
+  "id": "a2:877",
+  "infinitive": {
+   "en": "lend",
+   "it": "prestare"
+  },
+  "present": {
+   "en": "I lend · he lends",
+   "it": "io presto · lui presta"
+  },
+  "continuous": {
+   "en": "he is lending",
+   "it": "lui sta prestando"
+  },
+  "past": {
+   "en": "he lent",
+   "it": "lui prestò"
+  },
+  "perfect": {
+   "en": "he has lent",
+   "it": "lui ha prestato"
+  },
+  "future": {
+   "en": "he will lend",
+   "it": "lui presterà"
+  },
+  "participle": {
+   "en": "lent",
+   "it": "prestato"
+  }
+ },
+ {
+  "id": "a1:356",
+  "infinitive": {
+   "en": "let",
+   "it": "lasciare • permettere"
+  },
+  "present": {
+   "en": "I let · he lets",
+   "it": "io lascio · lui lascia"
+  },
+  "continuous": {
+   "en": "he is letting",
+   "it": "lui sta lasciando"
+  },
+  "past": {
+   "en": "he let",
+   "it": "lui lasciò"
+  },
+  "perfect": {
+   "en": "he has let",
+   "it": "lui ha lasciato"
+  },
+  "future": {
+   "en": "he will let",
+   "it": "lui lascerà"
+  },
+  "participle": {
+   "en": "let",
+   "it": "lasciato"
+  }
+ },
+ {
+  "id": "a1:377",
+  "infinitive": {
+   "en": "lie",
+   "it": "stare sdraiato • trovarsi"
+  },
+  "present": {
+   "en": "I lie · he lies",
+   "it": "io sto sdraiato · lui sta sdraiato"
+  },
+  "continuous": {
+   "en": "he is lying",
+   "it": "lui adesso sta sdraiato"
+  },
+  "past": {
+   "en": "he lay",
+   "it": "lui stette sdraiato"
+  },
+  "perfect": {
+   "en": "he has lain",
+   "it": "lui è stato sdraiato"
+  },
+  "future": {
+   "en": "he will lie",
+   "it": "lui starà sdraiato"
+  },
+  "participle": {
+   "en": "lain",
+   "it": "stato sdraiato"
+  }
+ },
+ {
+  "id": "a2:75",
+  "infinitive": {
+   "en": "light",
+   "it": "accendere • dare fuoco a"
+  },
+  "present": {
+   "en": "I light · he lights",
+   "it": "io accendo · lui accende"
+  },
+  "continuous": {
+   "en": "he is lighting",
+   "it": "lui sta accendendo"
+  },
+  "past": {
+   "en": "he lit",
+   "it": "lui accese"
+  },
+  "perfect": {
+   "en": "he has lit",
+   "it": "lui ha acceso"
+  },
+  "future": {
+   "en": "he will light",
+   "it": "lui accenderà"
+  },
+  "participle": {
+   "en": "lit",
+   "it": "acceso"
+  }
+ },
+ {
+  "id": "a1:620",
+  "infinitive": {
+   "en": "lose",
+   "it": "perdere"
+  },
+  "present": {
+   "en": "I lose · he loses",
+   "it": "io perdo · lui perde"
+  },
+  "continuous": {
+   "en": "he is losing",
+   "it": "lui sta perdendo"
+  },
+  "past": {
+   "en": "he lost",
+   "it": "lui perse"
+  },
+  "perfect": {
+   "en": "he has lost",
+   "it": "lui ha perso"
+  },
+  "future": {
+   "en": "he will lose",
+   "it": "lui perderà"
+  },
+  "participle": {
+   "en": "lost",
+   "it": "perso"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "make",
+   "it": "fare"
+  },
+  "present": {
+   "en": "I make · he makes",
+   "it": "io faccio · lui fa"
+  },
+  "continuous": {
+   "en": "he is making",
+   "it": "lui sta facendo"
+  },
+  "past": {
+   "en": "he made",
+   "it": "lui fece"
+  },
+  "perfect": {
+   "en": "he has made",
+   "it": "lui ha fatto"
+  },
+  "future": {
+   "en": "he will make",
+   "it": "lui farà"
+  },
+  "participle": {
+   "en": "made",
+   "it": "fatto"
+  }
+ },
+ {
+  "id": "a1:75",
+  "infinitive": {
+   "en": "mean",
+   "it": "intendere • significare"
+  },
+  "present": {
+   "en": "I mean · he means",
+   "it": "io intendo · lui intende"
+  },
+  "continuous": {
+   "en": "",
+   "it": ""
+  },
+  "past": {
+   "en": "he meant",
+   "it": "lui intese"
+  },
+  "perfect": {
+   "en": "he has meant",
+   "it": "lui ha inteso"
+  },
+  "future": {
+   "en": "he will mean",
+   "it": "lui intenderà"
+  },
+  "participle": {
+   "en": "meant",
+   "it": "inteso"
+  }
+ },
+ {
+  "id": "a2:1300",
+  "infinitive": {
+   "en": "meet",
+   "it": "incontrare • incontrarsi"
+  },
+  "present": {
+   "en": "I meet · he meets",
+   "it": "io incontro · lui incontra"
+  },
+  "continuous": {
+   "en": "he is meeting",
+   "it": "lui sta incontrando"
+  },
+  "past": {
+   "en": "he met",
+   "it": "lui incontrò"
+  },
+  "perfect": {
+   "en": "he has met",
+   "it": "lui ha incontrato"
+  },
+  "future": {
+   "en": "he will meet",
+   "it": "lui incontrerà"
+  },
+  "participle": {
+   "en": "met",
+   "it": "incontrato"
+  }
+ },
+ {
+  "id": "b1:1396",
+  "infinitive": {
+   "en": "mislead",
+   "it": "ingannare • trarre in inganno"
+  },
+  "present": {
+   "en": "I mislead · he misleads",
+   "it": "io inganno · lui inganna"
+  },
+  "continuous": {
+   "en": "he is misleading",
+   "it": "lui sta ingannando"
+  },
+  "past": {
+   "en": "he misled",
+   "it": "lui ingannò"
+  },
+  "perfect": {
+   "en": "he has misled",
+   "it": "lui ha ingannato"
+  },
+  "future": {
+   "en": "he will mislead",
+   "it": "lui ingannerà"
+  },
+  "participle": {
+   "en": "misled",
+   "it": "ingannato"
+  }
+ },
+ {
+  "id": "b1:1816",
+  "infinitive": {
+   "en": "mow",
+   "it": "falciare • tagliare l'erba"
+  },
+  "present": {
+   "en": "I mow · he mows",
+   "it": "io falcio · lui falcia"
+  },
+  "continuous": {
+   "en": "he is mowing",
+   "it": "lui sta falciando"
+  },
+  "past": {
+   "en": "he mowed",
+   "it": "lui falciò"
+  },
+  "perfect": {
+   "en": "he has mown / mowed",
+   "it": "lui ha falciato"
+  },
+  "future": {
+   "en": "he will mow",
+   "it": "lui falcerà"
+  },
+  "participle": {
+   "en": "mown / mowed",
+   "it": "falciato"
+  }
+ },
+ {
+  "id": "b1:2958",
+  "infinitive": {
+   "en": "overcome",
+   "it": "superare"
+  },
+  "present": {
+   "en": "I overcome · he overcomes",
+   "it": "io supero · lui supera"
+  },
+  "continuous": {
+   "en": "he is overcoming",
+   "it": "lui sta superando"
+  },
+  "past": {
+   "en": "he overcame",
+   "it": "lui superò"
+  },
+  "perfect": {
+   "en": "he has overcome",
+   "it": "lui ha superato"
+  },
+  "future": {
+   "en": "he will overcome",
+   "it": "lui supererà"
+  },
+  "participle": {
+   "en": "overcome",
+   "it": "superato"
+  }
+ },
+ {
+  "id": "b1:3101",
+  "infinitive": {
+   "en": "oversleep",
+   "it": "dormire troppo • non svegliarsi in tempo"
+  },
+  "present": {
+   "en": "I oversleep · he oversleeps",
+   "it": "io dormo troppo · lui dorme troppo"
+  },
+  "continuous": {
+   "en": "he is oversleeping",
+   "it": "lui sta dormendo troppo"
+  },
+  "past": {
+   "en": "he overslept",
+   "it": "lui dormì troppo"
+  },
+  "perfect": {
+   "en": "he has overslept",
+   "it": "lui ha dormito troppo"
+  },
+  "future": {
+   "en": "he will oversleep",
+   "it": "lui dormirà troppo"
+  },
+  "participle": {
+   "en": "overslept",
+   "it": "dormito troppo"
+  }
+ },
+ {
+  "id": "b1:2948",
+  "infinitive": {
+   "en": "overtake",
+   "it": "sorpassare • superare"
+  },
+  "present": {
+   "en": "I overtake · he overtakes",
+   "it": "io sorpasso · lui sorpassa"
+  },
+  "continuous": {
+   "en": "he is overtaking",
+   "it": "lui sta sorpassando"
+  },
+  "past": {
+   "en": "he overtook",
+   "it": "lui sorpassò"
+  },
+  "perfect": {
+   "en": "he has overtaken",
+   "it": "lui ha sorpassato"
+  },
+  "future": {
+   "en": "he will overtake",
+   "it": "lui sorpasserà"
+  },
+  "participle": {
+   "en": "overtaken",
+   "it": "sorpassato"
+  }
+ },
+ {
+  "id": "a1:778",
+  "infinitive": {
+   "en": "pay",
+   "it": "pagare"
+  },
+  "present": {
+   "en": "I pay · he pays",
+   "it": "io pago · lui paga"
+  },
+  "continuous": {
+   "en": "he is paying",
+   "it": "lui sta pagando"
+  },
+  "past": {
+   "en": "he paid",
+   "it": "lui pagò"
+  },
+  "perfect": {
+   "en": "he has paid",
+   "it": "lui ha pagato"
+  },
+  "future": {
+   "en": "he will pay",
+   "it": "lui pagherà"
+  },
+  "participle": {
+   "en": "paid",
+   "it": "pagato"
+  }
+ },
+ {
+  "id": "b1:424",
+  "infinitive": {
+   "en": "prove",
+   "it": "dimostrare • provare"
+  },
+  "present": {
+   "en": "I prove · he proves",
+   "it": "io dimostro · lui dimostra"
+  },
+  "continuous": {
+   "en": "he is proving",
+   "it": "lui sta dimostrando"
+  },
+  "past": {
+   "en": "he proved",
+   "it": "lui dimostrò"
+  },
+  "perfect": {
+   "en": "he has proved / proven",
+   "it": "lui ha dimostrato"
+  },
+  "future": {
+   "en": "he will prove",
+   "it": "lui dimostrerà"
+  },
+  "participle": {
+   "en": "proved / proven",
+   "it": "dimostrato"
+  }
+ },
+ {
+  "id": "a1:363",
+  "infinitive": {
+   "en": "put",
+   "it": "mettere • posare"
+  },
+  "present": {
+   "en": "I put · he puts",
+   "it": "io metto · lui mette"
+  },
+  "continuous": {
+   "en": "he is putting",
+   "it": "lui sta mettendo"
+  },
+  "past": {
+   "en": "he put",
+   "it": "lui mise"
+  },
+  "perfect": {
+   "en": "he has put",
+   "it": "lui ha messo"
+  },
+  "future": {
+   "en": "he will put",
+   "it": "lui metterà"
+  },
+  "participle": {
+   "en": "put",
+   "it": "messo"
+  }
+ },
+ {
+  "id": "a1:369",
+  "infinitive": {
+   "en": "read",
+   "it": "leggere"
+  },
+  "present": {
+   "en": "I read · he reads",
+   "it": "io leggo · lui legge"
+  },
+  "continuous": {
+   "en": "he is reading",
+   "it": "lui sta leggendo"
+  },
+  "past": {
+   "en": "he read",
+   "it": "lui lesse"
+  },
+  "perfect": {
+   "en": "he has read",
+   "it": "lui ha letto"
+  },
+  "future": {
+   "en": "he will read",
+   "it": "lui leggerà"
+  },
+  "participle": {
+   "en": "read",
+   "it": "letto"
+  }
+ },
+ {
+  "id": "a2:1150",
+  "infinitive": {
+   "en": "ride",
+   "it": "cavalcare • andare (in bicicletta)"
+  },
+  "present": {
+   "en": "I ride · he rides",
+   "it": "io cavalco · lui cavalca"
+  },
+  "continuous": {
+   "en": "he is riding",
+   "it": "lui sta cavalcando"
+  },
+  "past": {
+   "en": "he rode",
+   "it": "lui cavalcò"
+  },
+  "perfect": {
+   "en": "he has ridden",
+   "it": "lui ha cavalcato"
+  },
+  "future": {
+   "en": "he will ride",
+   "it": "lui cavalcherà"
+  },
+  "participle": {
+   "en": "ridden",
+   "it": "cavalcato"
+  }
+ },
+ {
+  "id": "a2:817",
+  "infinitive": {
+   "en": "ring",
+   "it": "suonare"
+  },
+  "present": {
+   "en": "I ring · he rings",
+   "it": "io suono · lui suona"
+  },
+  "continuous": {
+   "en": "he is ringing",
+   "it": "lui sta suonando"
+  },
+  "past": {
+   "en": "he rang",
+   "it": "lui suonò"
+  },
+  "perfect": {
+   "en": "he has rung",
+   "it": "lui ha suonato"
+  },
+  "future": {
+   "en": "he will ring",
+   "it": "lui suonerà"
+  },
+  "participle": {
+   "en": "rung",
+   "it": "suonato"
+  }
+ },
+ {
+  "id": "a2:116",
+  "infinitive": {
+   "en": "rise",
+   "it": "alzarsi • sorgere"
+  },
+  "present": {
+   "en": "I rise · he rises",
+   "it": "io mi alzo · lui si alza"
+  },
+  "continuous": {
+   "en": "he is rising",
+   "it": "lui si sta alzando"
+  },
+  "past": {
+   "en": "he rose",
+   "it": "lui si alzò"
+  },
+  "perfect": {
+   "en": "he has risen",
+   "it": "lui si è alzato"
+  },
+  "future": {
+   "en": "he will rise",
+   "it": "lui si alzerà"
+  },
+  "participle": {
+   "en": "risen",
+   "it": "alzato"
+  }
+ },
+ {
+  "id": "a1:357",
+  "infinitive": {
+   "en": "run",
+   "it": "correre • funzionare"
+  },
+  "present": {
+   "en": "I run · he runs",
+   "it": "io corro · lui corre"
+  },
+  "continuous": {
+   "en": "he is running",
+   "it": "lui sta correndo"
+  },
+  "past": {
+   "en": "he ran",
+   "it": "lui corse"
+  },
+  "perfect": {
+   "en": "he has run",
+   "it": "lui ha corso"
+  },
+  "future": {
+   "en": "he will run",
+   "it": "lui correrà"
+  },
+  "participle": {
+   "en": "run",
+   "it": "corso"
+  }
+ },
+ {
+  "id": "a1:505",
+  "infinitive": {
+   "en": "say",
+   "it": "dire"
+  },
+  "present": {
+   "en": "I say · he says",
+   "it": "io dico · lui dice"
+  },
+  "continuous": {
+   "en": "he is saying",
+   "it": "lui sta dicendo"
+  },
+  "past": {
+   "en": "he said",
+   "it": "lui disse"
+  },
+  "perfect": {
+   "en": "he has said",
+   "it": "lui ha detto"
+  },
+  "future": {
+   "en": "he will say",
+   "it": "lui dirà"
+  },
+  "participle": {
+   "en": "said",
+   "it": "detto"
+  }
+ },
+ {
+  "id": "a1:539",
+  "infinitive": {
+   "en": "see",
+   "it": "vedere"
+  },
+  "present": {
+   "en": "I see · he sees",
+   "it": "io vedo · lui vede"
+  },
+  "continuous": {
+   "en": "",
+   "it": ""
+  },
+  "past": {
+   "en": "he saw",
+   "it": "lui vide"
+  },
+  "perfect": {
+   "en": "he has seen",
+   "it": "lui ha visto"
+  },
+  "future": {
+   "en": "he will see",
+   "it": "lui vedrà"
+  },
+  "participle": {
+   "en": "seen",
+   "it": "visto"
+  }
+ },
+ {
+  "id": "a1:619",
+  "infinitive": {
+   "en": "sell",
+   "it": "vendere"
+  },
+  "present": {
+   "en": "I sell · he sells",
+   "it": "io vendo · lui vende"
+  },
+  "continuous": {
+   "en": "he is selling",
+   "it": "lui sta vendendo"
+  },
+  "past": {
+   "en": "he sold",
+   "it": "lui vendette"
+  },
+  "perfect": {
+   "en": "he has sold",
+   "it": "lui ha venduto"
+  },
+  "future": {
+   "en": "he will sell",
+   "it": "lui venderà"
+  },
+  "participle": {
+   "en": "sold",
+   "it": "venduto"
+  }
+ },
+ {
+  "id": "a1:511",
+  "infinitive": {
+   "en": "send",
+   "it": "mandare • inviare"
+  },
+  "present": {
+   "en": "I send · he sends",
+   "it": "io mando · lui manda"
+  },
+  "continuous": {
+   "en": "he is sending",
+   "it": "lui sta mandando"
+  },
+  "past": {
+   "en": "he sent",
+   "it": "lui mandò"
+  },
+  "perfect": {
+   "en": "he has sent",
+   "it": "lui ha mandato"
+  },
+  "future": {
+   "en": "he will send",
+   "it": "lui manderà"
+  },
+  "participle": {
+   "en": "sent",
+   "it": "mandato"
+  }
+ },
+ {
+  "id": "b1:892",
+  "infinitive": {
+   "en": "set",
+   "it": "fissare • impostare"
+  },
+  "present": {
+   "en": "I set · he sets",
+   "it": "io fisso · lui fissa"
+  },
+  "continuous": {
+   "en": "he is setting",
+   "it": "lui sta fissando"
+  },
+  "past": {
+   "en": "he set",
+   "it": "lui fissò"
+  },
+  "perfect": {
+   "en": "he has set",
+   "it": "lui ha fissato"
+  },
+  "future": {
+   "en": "he will set",
+   "it": "lui fisserà"
+  },
+  "participle": {
+   "en": "set",
+   "it": "fissato"
+  }
+ },
+ {
+  "id": "a2:991",
+  "infinitive": {
+   "en": "sew",
+   "it": "cucire"
+  },
+  "present": {
+   "en": "I sew · he sews",
+   "it": "io cucio · lui cuce"
+  },
+  "continuous": {
+   "en": "he is sewing",
+   "it": "lui sta cucendo"
+  },
+  "past": {
+   "en": "he sewed",
+   "it": "lui cucì"
+  },
+  "perfect": {
+   "en": "he has sewn / sewed",
+   "it": "lui ha cucito"
+  },
+  "future": {
+   "en": "he will sew",
+   "it": "lui cucirà"
+  },
+  "participle": {
+   "en": "sewn / sewed",
+   "it": "cucito"
+  }
+ },
+ {
+  "id": "b1:2530",
+  "infinitive": {
+   "en": "shake",
+   "it": "scuotere"
+  },
+  "present": {
+   "en": "I shake · he shakes",
+   "it": "io scuoto · lui scuote"
+  },
+  "continuous": {
+   "en": "he is shaking",
+   "it": "lui sta scuotendo"
+  },
+  "past": {
+   "en": "he shook",
+   "it": "lui scosse"
+  },
+  "perfect": {
+   "en": "he has shaken",
+   "it": "lui ha scosso"
+  },
+  "future": {
+   "en": "he will shake",
+   "it": "lui scuoterà"
+  },
+  "participle": {
+   "en": "shaken",
+   "it": "scosso"
+  }
+ },
+ {
+  "id": "a2:1214",
+  "infinitive": {
+   "en": "shine",
+   "it": "brillare • splendere"
+  },
+  "present": {
+   "en": "it shines",
+   "it": "brilla"
+  },
+  "continuous": {
+   "en": "it is shining",
+   "it": "sta brillando"
+  },
+  "past": {
+   "en": "it shone",
+   "it": "brillò"
+  },
+  "perfect": {
+   "en": "it has shone",
+   "it": "ha brillato"
+  },
+  "future": {
+   "en": "it will shine",
+   "it": "brillerà"
+  },
+  "participle": {
+   "en": "shone",
+   "it": "brillato"
+  }
+ },
+ {
+  "id": "a2:1219",
+  "infinitive": {
+   "en": "shoot",
+   "it": "sparare • tirare"
+  },
+  "present": {
+   "en": "I shoot · he shoots",
+   "it": "io sparo · lui spara"
+  },
+  "continuous": {
+   "en": "he is shooting",
+   "it": "lui sta sparando"
+  },
+  "past": {
+   "en": "he shot",
+   "it": "lui sparò"
+  },
+  "perfect": {
+   "en": "he has shot",
+   "it": "lui ha sparato"
+  },
+  "future": {
+   "en": "he will shoot",
+   "it": "lui sparerà"
+  },
+  "participle": {
+   "en": "shot",
+   "it": "sparato"
+  }
+ },
+ {
+  "id": "a2:1755",
+  "infinitive": {
+   "en": "show",
+   "it": "mostrare"
+  },
+  "present": {
+   "en": "I show · he shows",
+   "it": "io mostro · lui mostra"
+  },
+  "continuous": {
+   "en": "he is showing",
+   "it": "lui sta mostrando"
+  },
+  "past": {
+   "en": "he showed",
+   "it": "lui mostrò"
+  },
+  "perfect": {
+   "en": "he has shown / showed",
+   "it": "lui ha mostrato"
+  },
+  "future": {
+   "en": "he will show",
+   "it": "lui mostrerà"
+  },
+  "participle": {
+   "en": "shown / showed",
+   "it": "mostrato"
+  }
+ },
+ {
+  "id": "b2:549",
+  "infinitive": {
+   "en": "shrink",
+   "it": "restringersi • ridursi"
+  },
+  "present": {
+   "en": "it shrinks",
+   "it": "si restringe"
+  },
+  "continuous": {
+   "en": "it is shrinking",
+   "it": "si sta restringendo"
+  },
+  "past": {
+   "en": "it shrank",
+   "it": "si restrinse"
+  },
+  "perfect": {
+   "en": "it has shrunk",
+   "it": "si è ristretto"
+  },
+  "future": {
+   "en": "it will shrink",
+   "it": "si restringerà"
+  },
+  "participle": {
+   "en": "shrunk",
+   "it": "ristretto"
+  }
+ },
+ {
+  "id": "a1:673",
+  "infinitive": {
+   "en": "shut",
+   "it": "chiudere"
+  },
+  "present": {
+   "en": "I shut · he shuts",
+   "it": "io chiudo · lui chiude"
+  },
+  "continuous": {
+   "en": "he is shutting",
+   "it": "lui sta chiudendo"
+  },
+  "past": {
+   "en": "he shut",
+   "it": "lui chiuse"
+  },
+  "perfect": {
+   "en": "he has shut",
+   "it": "lui ha chiuso"
+  },
+  "future": {
+   "en": "he will shut",
+   "it": "lui chiuderà"
+  },
+  "participle": {
+   "en": "shut",
+   "it": "chiuso"
+  }
+ },
+ {
+  "id": "a1:557",
+  "infinitive": {
+   "en": "sing",
+   "it": "cantare"
+  },
+  "present": {
+   "en": "I sing · he sings",
+   "it": "io canto · lui canta"
+  },
+  "continuous": {
+   "en": "he is singing",
+   "it": "lui sta cantando"
+  },
+  "past": {
+   "en": "he sang",
+   "it": "lui cantò"
+  },
+  "perfect": {
+   "en": "he has sung",
+   "it": "lui ha cantato"
+  },
+  "future": {
+   "en": "he will sing",
+   "it": "lui canterà"
+  },
+  "participle": {
+   "en": "sung",
+   "it": "cantato"
+  }
+ },
+ {
+  "id": "b1:2626",
+  "infinitive": {
+   "en": "sink",
+   "it": "affondare"
+  },
+  "present": {
+   "en": "I sink · he sinks",
+   "it": "io affondo · lui affonda"
+  },
+  "continuous": {
+   "en": "he is sinking",
+   "it": "lui sta affondando"
+  },
+  "past": {
+   "en": "he sank",
+   "it": "lui affondò"
+  },
+  "perfect": {
+   "en": "he has sunk",
+   "it": "lui è affondato"
+  },
+  "future": {
+   "en": "he will sink",
+   "it": "lui affonderà"
+  },
+  "participle": {
+   "en": "sunk",
+   "it": "affondato"
+  }
+ },
+ {
+  "id": "a1:558",
+  "infinitive": {
+   "en": "sit",
+   "it": "stare seduto • essere seduto"
+  },
+  "present": {
+   "en": "I sit · he sits",
+   "it": "io sto seduto · lui sta seduto"
+  },
+  "continuous": {
+   "en": "he is sitting",
+   "it": "lui adesso sta seduto"
+  },
+  "past": {
+   "en": "he sat",
+   "it": "lui stette seduto"
+  },
+  "perfect": {
+   "en": "he has sat",
+   "it": "lui è stato seduto"
+  },
+  "future": {
+   "en": "he will sit",
+   "it": "lui starà seduto"
+  },
+  "participle": {
+   "en": "sat",
+   "it": "stato seduto"
+  }
+ },
+ {
+  "id": "a1:512",
+  "infinitive": {
+   "en": "sleep",
+   "it": "dormire"
+  },
+  "present": {
+   "en": "I sleep · he sleeps",
+   "it": "io dormo · lui dorme"
+  },
+  "continuous": {
+   "en": "he is sleeping",
+   "it": "lui sta dormendo"
+  },
+  "past": {
+   "en": "he slept",
+   "it": "lui dormì"
+  },
+  "perfect": {
+   "en": "he has slept",
+   "it": "lui ha dormito"
+  },
+  "future": {
+   "en": "he will sleep",
+   "it": "lui dormirà"
+  },
+  "participle": {
+   "en": "slept",
+   "it": "dormito"
+  }
+ },
+ {
+  "id": "a2:1181",
+  "infinitive": {
+   "en": "slide",
+   "it": "scivolare"
+  },
+  "present": {
+   "en": "I slide · he slides",
+   "it": "io scivolo · lui scivola"
+  },
+  "continuous": {
+   "en": "he is sliding",
+   "it": "lui sta scivolando"
+  },
+  "past": {
+   "en": "he slid",
+   "it": "lui scivolò"
+  },
+  "perfect": {
+   "en": "he has slid",
+   "it": "lui è scivolato"
+  },
+  "future": {
+   "en": "he will slide",
+   "it": "lui scivolerà"
+  },
+  "participle": {
+   "en": "slid",
+   "it": "scivolato"
+  }
+ },
+ {
+  "id": "a2:1163",
+  "infinitive": {
+   "en": "smell",
+   "it": "annusare • avere odore"
+  },
+  "present": {
+   "en": "I smell · he smells",
+   "it": "io annuso · lui annusa"
+  },
+  "continuous": {
+   "en": "he is smelling",
+   "it": "lui sta annusando"
+  },
+  "past": {
+   "en": "he smelt / smelled",
+   "it": "lui annusò"
+  },
+  "perfect": {
+   "en": "he has smelt / smelled",
+   "it": "lui ha annusato"
+  },
+  "future": {
+   "en": "he will smell",
+   "it": "lui annuserà"
+  },
+  "participle": {
+   "en": "smelt / smelled",
+   "it": "annusato"
+  }
+ },
+ {
+  "id": "b1:2454",
+  "infinitive": {
+   "en": "sneak",
+   "it": "sgattaiolare • camminare furtivamente"
+  },
+  "present": {
+   "en": "I sneak · he sneaks",
+   "it": "io sgattaiolo · lui sgattaiola"
+  },
+  "continuous": {
+   "en": "he is sneaking",
+   "it": "lui sta sgattaiolando"
+  },
+  "past": {
+   "en": "he sneaked",
+   "it": "lui sgattaiolò"
+  },
+  "perfect": {
+   "en": "he has sneaked",
+   "it": "lui è sgattaiolato"
+  },
+  "future": {
+   "en": "he will sneak",
+   "it": "lui sgattaiolerà"
+  },
+  "participle": {
+   "en": "sneaked",
+   "it": "sgattaiolato"
+  }
+ },
+ {
+  "id": "b1:2372",
+  "infinitive": {
+   "en": "sow",
+   "it": "seminare"
+  },
+  "present": {
+   "en": "I sow · he sows",
+   "it": "io semino · lui semina"
+  },
+  "continuous": {
+   "en": "he is sowing",
+   "it": "lui sta seminando"
+  },
+  "past": {
+   "en": "he sowed",
+   "it": "lui seminò"
+  },
+  "perfect": {
+   "en": "he has sown / sowed",
+   "it": "lui ha seminato"
+  },
+  "future": {
+   "en": "he will sow",
+   "it": "lui seminerà"
+  },
+  "participle": {
+   "en": "sown / sowed",
+   "it": "seminato"
+  }
+ },
+ {
+  "id": "a1:5",
+  "infinitive": {
+   "en": "speak",
+   "it": "parlare"
+  },
+  "present": {
+   "en": "I speak · he speaks",
+   "it": "io parlo · lui parla"
+  },
+  "continuous": {
+   "en": "he is speaking",
+   "it": "lui sta parlando"
+  },
+  "past": {
+   "en": "he spoke",
+   "it": "lui parlò"
+  },
+  "perfect": {
+   "en": "he has spoken",
+   "it": "lui ha parlato"
+  },
+  "future": {
+   "en": "he will speak",
+   "it": "lui parlerà"
+  },
+  "participle": {
+   "en": "spoken",
+   "it": "parlato"
+  }
+ },
+ {
+  "id": "a1:717",
+  "infinitive": {
+   "en": "spell",
+   "it": "compitare • dire lettera per lettera"
+  },
+  "present": {
+   "en": "I spell · he spells",
+   "it": "io compito · lui compita"
+  },
+  "continuous": {
+   "en": "he is spelling",
+   "it": "lui sta compitando"
+  },
+  "past": {
+   "en": "he spelt / spelled",
+   "it": "lui compitò"
+  },
+  "perfect": {
+   "en": "he has spelt / spelled",
+   "it": "lui ha compitato"
+  },
+  "future": {
+   "en": "he will spell",
+   "it": "lui compiterà"
+  },
+  "participle": {
+   "en": "spelt / spelled",
+   "it": "compitato"
+  }
+ },
+ {
+  "id": "a2:1511",
+  "infinitive": {
+   "en": "spend",
+   "it": "trascorrere • spendere"
+  },
+  "present": {
+   "en": "I spend · he spends",
+   "it": "io trascorro · lui trascorre"
+  },
+  "continuous": {
+   "en": "he is spending",
+   "it": "lui sta trascorrendo"
+  },
+  "past": {
+   "en": "he spent",
+   "it": "lui trascorse"
+  },
+  "perfect": {
+   "en": "he has spent",
+   "it": "lui ha trascorso"
+  },
+  "future": {
+   "en": "he will spend",
+   "it": "lui trascorrerà"
+  },
+  "participle": {
+   "en": "spent",
+   "it": "trascorso"
+  }
+ },
+ {
+  "id": "b1:2684",
+  "infinitive": {
+   "en": "spin",
+   "it": "filare • girare"
+  },
+  "present": {
+   "en": "I spin · he spins",
+   "it": "io filo · lui fila"
+  },
+  "continuous": {
+   "en": "he is spinning",
+   "it": "lui sta filando"
+  },
+  "past": {
+   "en": "he spun",
+   "it": "lui filò"
+  },
+  "perfect": {
+   "en": "he has spun",
+   "it": "lui ha filato"
+  },
+  "future": {
+   "en": "he will spin",
+   "it": "lui filerà"
+  },
+  "participle": {
+   "en": "spun",
+   "it": "filato"
+  }
+ },
+ {
+  "id": "b1:2707",
+  "infinitive": {
+   "en": "spit",
+   "it": "sputare"
+  },
+  "present": {
+   "en": "I spit · he spits",
+   "it": "io sputo · lui sputa"
+  },
+  "continuous": {
+   "en": "he is spitting",
+   "it": "lui sta sputando"
+  },
+  "past": {
+   "en": "he spat",
+   "it": "lui sputò"
+  },
+  "perfect": {
+   "en": "he has spat",
+   "it": "lui ha sputato"
+  },
+  "future": {
+   "en": "he will spit",
+   "it": "lui sputerà"
+  },
+  "participle": {
+   "en": "spat",
+   "it": "sputato"
+  }
+ },
+ {
+  "id": "b1:2662",
+  "infinitive": {
+   "en": "split",
+   "it": "spaccare • dividere"
+  },
+  "present": {
+   "en": "I split · he splits",
+   "it": "io spacco · lui spacca"
+  },
+  "continuous": {
+   "en": "he is splitting",
+   "it": "lui sta spaccando"
+  },
+  "past": {
+   "en": "he split",
+   "it": "lui spaccò"
+  },
+  "perfect": {
+   "en": "he has split",
+   "it": "lui ha spaccato"
+  },
+  "future": {
+   "en": "he will split",
+   "it": "lui spaccherà"
+  },
+  "participle": {
+   "en": "split",
+   "it": "spaccato"
+  }
+ },
+ {
+  "id": "b1:3055",
+  "infinitive": {
+   "en": "spoil",
+   "it": "rovinare • guastare"
+  },
+  "present": {
+   "en": "I spoil · he spoils",
+   "it": "io rovino · lui rovina"
+  },
+  "continuous": {
+   "en": "he is spoiling",
+   "it": "lui sta rovinando"
+  },
+  "past": {
+   "en": "he spoilt / spoiled",
+   "it": "lui rovinò"
+  },
+  "perfect": {
+   "en": "he has spoilt / spoiled",
+   "it": "lui ha rovinato"
+  },
+  "future": {
+   "en": "he will spoil",
+   "it": "lui rovinerà"
+  },
+  "participle": {
+   "en": "spoilt / spoiled",
+   "it": "rovinato"
+  }
+ },
+ {
+  "id": "b1:3050",
+  "infinitive": {
+   "en": "spread",
+   "it": "diffondere • diffondersi"
+  },
+  "present": {
+   "en": "I spread · he spreads",
+   "it": "io diffondo · lui diffonde"
+  },
+  "continuous": {
+   "en": "he is spreading",
+   "it": "lui sta diffondendo"
+  },
+  "past": {
+   "en": "he spread",
+   "it": "lui diffuse"
+  },
+  "perfect": {
+   "en": "he has spread",
+   "it": "lui ha diffuso"
+  },
+  "future": {
+   "en": "he will spread",
+   "it": "lui diffonderà"
+  },
+  "participle": {
+   "en": "spread",
+   "it": "diffuso"
+  }
+ },
+ {
+  "id": "a1:576",
+  "infinitive": {
+   "en": "stand",
+   "it": "stare in piedi"
+  },
+  "present": {
+   "en": "I stand · he stands",
+   "it": "io sto in piedi · lui sta in piedi"
+  },
+  "continuous": {
+   "en": "he is standing",
+   "it": "lui adesso sta in piedi"
+  },
+  "past": {
+   "en": "he stood",
+   "it": "lui stette in piedi"
+  },
+  "perfect": {
+   "en": "he has stood",
+   "it": "lui è stato in piedi"
+  },
+  "future": {
+   "en": "he will stand",
+   "it": "lui starà in piedi"
+  },
+  "participle": {
+   "en": "stood",
+   "it": "stato in piedi"
+  }
+ },
+ {
+  "id": "a2:1375",
+  "infinitive": {
+   "en": "steal",
+   "it": "rubare"
+  },
+  "present": {
+   "en": "I steal · he steals",
+   "it": "io rubo · lui ruba"
+  },
+  "continuous": {
+   "en": "he is stealing",
+   "it": "lui sta rubando"
+  },
+  "past": {
+   "en": "he stole",
+   "it": "lui rubò"
+  },
+  "perfect": {
+   "en": "he has stolen",
+   "it": "lui ha rubato"
+  },
+  "future": {
+   "en": "he will steal",
+   "it": "lui ruberà"
+  },
+  "participle": {
+   "en": "stolen",
+   "it": "rubato"
+  }
+ },
+ {
+  "id": "b1:2731",
+  "infinitive": {
+   "en": "stick",
+   "it": "infilare • attaccare"
+  },
+  "present": {
+   "en": "I stick · he sticks",
+   "it": "io infilo · lui infila"
+  },
+  "continuous": {
+   "en": "he is sticking",
+   "it": "lui sta infilando"
+  },
+  "past": {
+   "en": "he stuck",
+   "it": "lui infilò"
+  },
+  "perfect": {
+   "en": "he has stuck",
+   "it": "lui ha infilato"
+  },
+  "future": {
+   "en": "he will stick",
+   "it": "lui infilerà"
+  },
+  "participle": {
+   "en": "stuck",
+   "it": "infilato"
+  }
+ },
+ {
+  "id": "a2:1387",
+  "infinitive": {
+   "en": "stink",
+   "it": "puzzare"
+  },
+  "present": {
+   "en": "it stinks",
+   "it": "puzza"
+  },
+  "continuous": {
+   "en": "",
+   "it": ""
+  },
+  "past": {
+   "en": "it stank",
+   "it": "puzzò"
+  },
+  "perfect": {
+   "en": "it has stunk",
+   "it": "ha puzzato"
+  },
+  "future": {
+   "en": "it will stink",
+   "it": "puzzerà"
+  },
+  "participle": {
+   "en": "stunk",
+   "it": "puzzato"
+  }
+ },
+ {
+  "id": "b1:2791",
+  "infinitive": {
+   "en": "strike",
+   "it": "scioperare • colpire"
+  },
+  "present": {
+   "en": "I strike · he strikes",
+   "it": "io sciopero · lui sciopera"
+  },
+  "continuous": {
+   "en": "he is striking",
+   "it": "lui sta scioperando"
+  },
+  "past": {
+   "en": "he struck",
+   "it": "lui scioperò"
+  },
+  "perfect": {
+   "en": "he has struck",
+   "it": "lui ha scioperato"
+  },
+  "future": {
+   "en": "he will strike",
+   "it": "lui sciopererà"
+  },
+  "participle": {
+   "en": "struck",
+   "it": "scioperato"
+  }
+ },
+ {
+  "id": "b1:919",
+  "infinitive": {
+   "en": "swear",
+   "it": "imprecare • giurare"
+  },
+  "present": {
+   "en": "I swear · he swears",
+   "it": "io impreco · lui impreca"
+  },
+  "continuous": {
+   "en": "he is swearing",
+   "it": "lui sta imprecando"
+  },
+  "past": {
+   "en": "he swore",
+   "it": "lui imprecò"
+  },
+  "perfect": {
+   "en": "he has sworn",
+   "it": "lui ha imprecato"
+  },
+  "future": {
+   "en": "he will swear",
+   "it": "lui imprecherà"
+  },
+  "participle": {
+   "en": "sworn",
+   "it": "imprecato"
+  }
+ },
+ {
+  "id": "a2:466",
+  "infinitive": {
+   "en": "sweep",
+   "it": "spazzare"
+  },
+  "present": {
+   "en": "I sweep · he sweeps",
+   "it": "io spazzo · lui spazza"
+  },
+  "continuous": {
+   "en": "he is sweeping",
+   "it": "lui sta spazzando"
+  },
+  "past": {
+   "en": "he swept",
+   "it": "lui spazzò"
+  },
+  "perfect": {
+   "en": "he has swept",
+   "it": "lui ha spazzato"
+  },
+  "future": {
+   "en": "he will sweep",
+   "it": "lui spazzerà"
+  },
+  "participle": {
+   "en": "swept",
+   "it": "spazzato"
+  }
+ },
+ {
+  "id": "b1:2553",
+  "infinitive": {
+   "en": "swell",
+   "it": "gonfiarsi"
+  },
+  "present": {
+   "en": "it swells",
+   "it": "si gonfia"
+  },
+  "continuous": {
+   "en": "it is swelling",
+   "it": "si sta gonfiando"
+  },
+  "past": {
+   "en": "it swelled",
+   "it": "si gonfiò"
+  },
+  "perfect": {
+   "en": "it has swollen / swelled",
+   "it": "si è gonfiato"
+  },
+  "future": {
+   "en": "it will swell",
+   "it": "si gonfierà"
+  },
+  "participle": {
+   "en": "swollen / swelled",
+   "it": "gonfiato"
+  }
+ },
+ {
+  "id": "a1:531",
+  "infinitive": {
+   "en": "swim",
+   "it": "nuotare"
+  },
+  "present": {
+   "en": "I swim · he swims",
+   "it": "io nuoto · lui nuota"
+  },
+  "continuous": {
+   "en": "he is swimming",
+   "it": "lui sta nuotando"
+  },
+  "past": {
+   "en": "he swam",
+   "it": "lui nuotò"
+  },
+  "perfect": {
+   "en": "he has swum",
+   "it": "lui ha nuotato"
+  },
+  "future": {
+   "en": "he will swim",
+   "it": "lui nuoterà"
+  },
+  "participle": {
+   "en": "swum",
+   "it": "nuotato"
+  }
+ },
+ {
+  "id": "a2:1211",
+  "infinitive": {
+   "en": "swing",
+   "it": "dondolarsi • dondolare"
+  },
+  "present": {
+   "en": "I swing · he swings",
+   "it": "io mi dondolo · lui si dondola"
+  },
+  "continuous": {
+   "en": "he is swinging",
+   "it": "lui si sta dondolando"
+  },
+  "past": {
+   "en": "he swung",
+   "it": "lui si dondolò"
+  },
+  "perfect": {
+   "en": "he has swung",
+   "it": "lui si è dondolato"
+  },
+  "future": {
+   "en": "he will swing",
+   "it": "lui si dondolerà"
+  },
+  "participle": {
+   "en": "swung",
+   "it": "dondolato"
+  }
+ },
+ {
+  "id": "a1:435",
+  "infinitive": {
+   "en": "take",
+   "it": "prendere"
+  },
+  "present": {
+   "en": "I take · he takes",
+   "it": "io prendo · lui prende"
+  },
+  "continuous": {
+   "en": "he is taking",
+   "it": "lui sta prendendo"
+  },
+  "past": {
+   "en": "he took",
+   "it": "lui prese"
+  },
+  "perfect": {
+   "en": "he has taken",
+   "it": "lui ha preso"
+  },
+  "future": {
+   "en": "he will take",
+   "it": "lui prenderà"
+  },
+  "participle": {
+   "en": "taken",
+   "it": "preso"
+  }
+ },
+ {
+  "id": "a2:874",
+  "infinitive": {
+   "en": "teach",
+   "it": "insegnare"
+  },
+  "present": {
+   "en": "I teach · he teaches",
+   "it": "io insegno · lui insegna"
+  },
+  "continuous": {
+   "en": "he is teaching",
+   "it": "lui sta insegnando"
+  },
+  "past": {
+   "en": "he taught",
+   "it": "lui insegnò"
+  },
+  "perfect": {
+   "en": "he has taught",
+   "it": "lui ha insegnato"
+  },
+  "future": {
+   "en": "he will teach",
+   "it": "lui insegnerà"
+  },
+  "participle": {
+   "en": "taught",
+   "it": "insegnato"
+  }
+ },
+ {
+  "id": "b1:2275",
+  "infinitive": {
+   "en": "tear",
+   "it": "strappare • strapparsi"
+  },
+  "present": {
+   "en": "I tear · he tears",
+   "it": "io strappo · lui strappa"
+  },
+  "continuous": {
+   "en": "he is tearing",
+   "it": "lui sta strappando"
+  },
+  "past": {
+   "en": "he tore",
+   "it": "lui strappò"
+  },
+  "perfect": {
+   "en": "he has torn",
+   "it": "lui ha strappato"
+  },
+  "future": {
+   "en": "he will tear",
+   "it": "lui strapperà"
+  },
+  "participle": {
+   "en": "torn",
+   "it": "strappato"
+  }
+ },
+ {
+  "id": "a2:433",
+  "infinitive": {
+   "en": "tell",
+   "it": "raccontare • dire"
+  },
+  "present": {
+   "en": "I tell · he tells",
+   "it": "io racconto · lui racconta"
+  },
+  "continuous": {
+   "en": "he is telling",
+   "it": "lui sta raccontando"
+  },
+  "past": {
+   "en": "he told",
+   "it": "lui raccontò"
+  },
+  "perfect": {
+   "en": "he has told",
+   "it": "lui ha raccontato"
+  },
+  "future": {
+   "en": "he will tell",
+   "it": "lui racconterà"
+  },
+  "participle": {
+   "en": "told",
+   "it": "raccontato"
+  }
+ },
+ {
+  "id": "a1:133",
+  "infinitive": {
+   "en": "think",
+   "it": "pensare"
+  },
+  "present": {
+   "en": "I think · he thinks",
+   "it": "io penso · lui pensa"
+  },
+  "continuous": {
+   "en": "he is thinking",
+   "it": "lui sta pensando"
+  },
+  "past": {
+   "en": "he thought",
+   "it": "lui pensò"
+  },
+  "perfect": {
+   "en": "he has thought",
+   "it": "lui ha pensato"
+  },
+  "future": {
+   "en": "he will think",
+   "it": "lui penserà"
+  },
+  "participle": {
+   "en": "thought",
+   "it": "pensato"
+  }
+ },
+ {
+  "id": "a2:1578",
+  "infinitive": {
+   "en": "throw",
+   "it": "lanciare • gettare"
+  },
+  "present": {
+   "en": "I throw · he throws",
+   "it": "io lancio · lui lancia"
+  },
+  "continuous": {
+   "en": "he is throwing",
+   "it": "lui sta lanciando"
+  },
+  "past": {
+   "en": "he threw",
+   "it": "lui lanciò"
+  },
+  "perfect": {
+   "en": "he has thrown",
+   "it": "lui ha lanciato"
+  },
+  "future": {
+   "en": "he will throw",
+   "it": "lui lancerà"
+  },
+  "participle": {
+   "en": "thrown",
+   "it": "lanciato"
+  }
+ },
+ {
+  "id": "c1:520",
+  "infinitive": {
+   "en": "undertake",
+   "it": "impegnarsi • intraprendere"
+  },
+  "present": {
+   "en": "I undertake · he undertakes",
+   "it": "io mi impegno · lui si impegna"
+  },
+  "continuous": {
+   "en": "he is undertaking",
+   "it": "lui si sta impegnando"
+  },
+  "past": {
+   "en": "he undertook",
+   "it": "lui si impegnò"
+  },
+  "perfect": {
+   "en": "he has undertaken",
+   "it": "lui si è impegnato"
+  },
+  "future": {
+   "en": "he will undertake",
+   "it": "lui si impegnerà"
+  },
+  "participle": {
+   "en": "undertaken",
+   "it": "impegnato"
+  }
+ },
+ {
+  "id": "a1:621",
+  "infinitive": {
+   "en": "understand",
+   "it": "capire"
+  },
+  "present": {
+   "en": "I understand · he understands",
+   "it": "io capisco · lui capisce"
+  },
+  "continuous": {
+   "en": "",
+   "it": ""
+  },
+  "past": {
+   "en": "he understood",
+   "it": "lui capì"
+  },
+  "perfect": {
+   "en": "he has understood",
+   "it": "lui ha capito"
+  },
+  "future": {
+   "en": "he will understand",
+   "it": "lui capirà"
+  },
+  "participle": {
+   "en": "understood",
+   "it": "capito"
+  }
+ },
+ {
+  "id": "a2:1563",
+  "infinitive": {
+   "en": "wake",
+   "it": "svegliare • svegliarsi"
+  },
+  "present": {
+   "en": "I wake · he wakes",
+   "it": "io sveglio · lui sveglia"
+  },
+  "continuous": {
+   "en": "he is waking",
+   "it": "lui sta svegliando"
+  },
+  "past": {
+   "en": "he woke",
+   "it": "lui svegliò"
+  },
+  "perfect": {
+   "en": "he has woken",
+   "it": "lui ha svegliato"
+  },
+  "future": {
+   "en": "he will wake",
+   "it": "lui sveglierà"
+  },
+  "participle": {
+   "en": "woken",
+   "it": "svegliato"
+  }
+ },
+ {
+  "id": "b1:3377",
+  "infinitive": {
+   "en": "wear",
+   "it": "indossare • portare"
+  },
+  "present": {
+   "en": "I wear · he wears",
+   "it": "io indosso · lui indossa"
+  },
+  "continuous": {
+   "en": "he is wearing",
+   "it": "lui sta indossando"
+  },
+  "past": {
+   "en": "he wore",
+   "it": "lui indossò"
+  },
+  "perfect": {
+   "en": "he has worn",
+   "it": "lui ha indossato"
+  },
+  "future": {
+   "en": "he will wear",
+   "it": "lui indosserà"
+  },
+  "participle": {
+   "en": "worn",
+   "it": "indossato"
+  }
+ },
+ {
+  "id": "b2:2035",
+  "infinitive": {
+   "en": "weave",
+   "it": "tessere"
+  },
+  "present": {
+   "en": "I weave · he weaves",
+   "it": "io tesso · lui tesse"
+  },
+  "continuous": {
+   "en": "he is weaving",
+   "it": "lui sta tessendo"
+  },
+  "past": {
+   "en": "he wove",
+   "it": "lui tessé"
+  },
+  "perfect": {
+   "en": "he has woven",
+   "it": "lui ha tessuto"
+  },
+  "future": {
+   "en": "he will weave",
+   "it": "lui tesserà"
+  },
+  "participle": {
+   "en": "woven",
+   "it": "tessuto"
+  }
+ },
+ {
+  "id": "a2:591",
+  "infinitive": {
+   "en": "win",
+   "it": "vincere"
+  },
+  "present": {
+   "en": "I win · he wins",
+   "it": "io vinco · lui vince"
+  },
+  "continuous": {
+   "en": "he is winning",
+   "it": "lui sta vincendo"
+  },
+  "past": {
+   "en": "he won",
+   "it": "lui vinse"
+  },
+  "perfect": {
+   "en": "he has won",
+   "it": "lui ha vinto"
+  },
+  "future": {
+   "en": "he will win",
+   "it": "lui vincerà"
+  },
+  "participle": {
+   "en": "won",
+   "it": "vinto"
+  }
+ },
+ {
+  "id": "b1:2466",
+  "infinitive": {
+   "en": "wind",
+   "it": "avvolgere • intrecciare"
+  },
+  "present": {
+   "en": "I wind · he winds",
+   "it": "io avvolgo · lui avvolge"
+  },
+  "continuous": {
+   "en": "he is winding",
+   "it": "lui sta avvolgendo"
+  },
+  "past": {
+   "en": "he wound",
+   "it": "lui avvolse"
+  },
+  "perfect": {
+   "en": "he has wound",
+   "it": "lui ha avvolto"
+  },
+  "future": {
+   "en": "he will wind",
+   "it": "lui avvolgerà"
+  },
+  "participle": {
+   "en": "wound",
+   "it": "avvolto"
+  }
+ },
+ {
+  "id": "b1:3361",
+  "infinitive": {
+   "en": "withdraw",
+   "it": "prelevare • ritirare"
+  },
+  "present": {
+   "en": "I withdraw · he withdraws",
+   "it": "io prelevo · lui preleva"
+  },
+  "continuous": {
+   "en": "he is withdrawing",
+   "it": "lui sta prelevando"
+  },
+  "past": {
+   "en": "he withdrew",
+   "it": "lui prelevò"
+  },
+  "perfect": {
+   "en": "he has withdrawn",
+   "it": "lui ha prelevato"
+  },
+  "future": {
+   "en": "he will withdraw",
+   "it": "lui preleverà"
+  },
+  "participle": {
+   "en": "withdrawn",
+   "it": "prelevato"
+  }
+ },
+ {
+  "id": "c1:525",
+  "infinitive": {
+   "en": "withhold",
+   "it": "tacere • trattenere"
+  },
+  "present": {
+   "en": "I withhold · he withholds",
+   "it": "io taccio · lui tace"
+  },
+  "continuous": {
+   "en": "he is withholding",
+   "it": "lui sta tacendo"
+  },
+  "past": {
+   "en": "he withheld",
+   "it": "lui tacque"
+  },
+  "perfect": {
+   "en": "he has withheld",
+   "it": "lui ha taciuto"
+  },
+  "future": {
+   "en": "he will withhold",
+   "it": "lui tacerà"
+  },
+  "participle": {
+   "en": "withheld",
+   "it": "taciuto"
+  }
+ },
+ {
+  "id": "b2:2711",
+  "infinitive": {
+   "en": "withstand",
+   "it": "resistere a • reggere"
+  },
+  "present": {
+   "en": "I withstand · he withstands",
+   "it": "io resisto a · lui resiste a"
+  },
+  "continuous": {
+   "en": "he is withstanding",
+   "it": "lui sta resistendo a"
+  },
+  "past": {
+   "en": "he withstood",
+   "it": "lui resistette a"
+  },
+  "perfect": {
+   "en": "he has withstood",
+   "it": "lui ha resistito a"
+  },
+  "future": {
+   "en": "he will withstand",
+   "it": "lui resisterà a"
+  },
+  "participle": {
+   "en": "withstood",
+   "it": "resistito a"
+  }
+ },
+ {
+  "id": "a1:524",
+  "infinitive": {
+   "en": "write",
+   "it": "scrivere"
+  },
+  "present": {
+   "en": "I write · he writes",
+   "it": "io scrivo · lui scrive"
+  },
+  "continuous": {
+   "en": "he is writing",
+   "it": "lui sta scrivendo"
+  },
+  "past": {
+   "en": "he wrote",
+   "it": "lui scrisse"
+  },
+  "perfect": {
+   "en": "he has written",
+   "it": "lui ha scritto"
+  },
+  "future": {
+   "en": "he will write",
+   "it": "lui scriverà"
+  },
+  "participle": {
+   "en": "written",
+   "it": "scritto"
+  }
+ },
+ {
+  "id": "a1:36",
+  "infinitive": {
+   "en": "answer",
+   "it": "rispondere"
+  },
+  "present": {
+   "en": "I answer · he answers",
+   "it": "io rispondo · lui risponde"
+  },
+  "continuous": {
+   "en": "he is answering",
+   "it": "lui sta rispondendo"
+  },
+  "past": {
+   "en": "he answered",
+   "it": "lui rispose"
+  },
+  "perfect": {
+   "en": "he has answered",
+   "it": "lui ha risposto"
+  },
+  "future": {
+   "en": "he will answer",
+   "it": "lui risponderà"
+  },
+  "participle": {
+   "en": "answered",
+   "it": "risposto"
+  }
+ },
+ {
+  "id": "a1:28",
+  "infinitive": {
+   "en": "arrive",
+   "it": "arrivare"
+  },
+  "present": {
+   "en": "I arrive · he arrives",
+   "it": "io arrivo · lui arriva"
+  },
+  "continuous": {
+   "en": "he is arriving",
+   "it": "lui sta arrivando"
+  },
+  "past": {
+   "en": "he arrived",
+   "it": "lui arrivò"
+  },
+  "perfect": {
+   "en": "he has arrived",
+   "it": "lui è arrivato"
+  },
+  "future": {
+   "en": "he will arrive",
+   "it": "lui arriverà"
+  },
+  "participle": {
+   "en": "arrived",
+   "it": "arrivato"
+  }
+ },
+ {
+  "id": "a1:197",
+  "infinitive": {
+   "en": "ask",
+   "it": "chiedere • domandare"
+  },
+  "present": {
+   "en": "I ask · he asks",
+   "it": "io chiedo · lui chiede"
+  },
+  "continuous": {
+   "en": "he is asking",
+   "it": "lui sta chiedendo"
+  },
+  "past": {
+   "en": "he asked",
+   "it": "lui chiese"
+  },
+  "perfect": {
+   "en": "he has asked",
+   "it": "lui ha chiesto"
+  },
+  "future": {
+   "en": "he will ask",
+   "it": "lui chiederà"
+  },
+  "participle": {
+   "en": "asked",
+   "it": "chiesto"
+  }
+ },
+ {
+  "id": "a1:242",
+  "infinitive": {
+   "en": "believe",
+   "it": "credere"
+  },
+  "present": {
+   "en": "I believe · he believes",
+   "it": "io credo · lui crede"
+  },
+  "continuous": {
+   "en": "",
+   "it": ""
+  },
+  "past": {
+   "en": "he believed",
+   "it": "lui credette"
+  },
+  "perfect": {
+   "en": "he has believed",
+   "it": "lui ha creduto"
+  },
+  "future": {
+   "en": "he will believe",
+   "it": "lui crederà"
+  },
+  "participle": {
+   "en": "believed",
+   "it": "creduto"
+  }
+ },
+ {
+  "id": "a1:47",
+  "infinitive": {
+   "en": "breathe",
+   "it": "respirare"
+  },
+  "present": {
+   "en": "I breathe · he breathes",
+   "it": "io respiro · lui respira"
+  },
+  "continuous": {
+   "en": "he is breathing",
+   "it": "lui sta respirando"
+  },
+  "past": {
+   "en": "he breathed",
+   "it": "lui respirò"
+  },
+  "perfect": {
+   "en": "he has breathed",
+   "it": "lui ha respirato"
+  },
+  "future": {
+   "en": "he will breathe",
+   "it": "lui respirerà"
+  },
+  "participle": {
+   "en": "breathed",
+   "it": "respirato"
+  }
+ },
+ {
+  "id": "a1:16",
+  "infinitive": {
+   "en": "call",
+   "it": "chiamare • telefonare a"
+  },
+  "present": {
+   "en": "I call · he calls",
+   "it": "io chiamo · lui chiama"
+  },
+  "continuous": {
+   "en": "he is calling",
+   "it": "lui sta chiamando"
+  },
+  "past": {
+   "en": "he called",
+   "it": "lui chiamò"
+  },
+  "perfect": {
+   "en": "he has called",
+   "it": "lui ha chiamato"
+  },
+  "future": {
+   "en": "he will call",
+   "it": "lui chiamerà"
+  },
+  "participle": {
+   "en": "called",
+   "it": "chiamato"
+  }
+ },
+ {
+  "id": "a2:11",
+  "infinitive": {
+   "en": "cancel",
+   "it": "annullare • disdire"
+  },
+  "present": {
+   "en": "I cancel · he cancels",
+   "it": "io annullo · lui annulla"
+  },
+  "continuous": {
+   "en": "he is cancelling",
+   "it": "lui sta annullando"
+  },
+  "past": {
+   "en": "he cancelled",
+   "it": "lui annullò"
+  },
+  "perfect": {
+   "en": "he has cancelled",
+   "it": "lui ha annullato"
+  },
+  "future": {
+   "en": "he will cancel",
+   "it": "lui annullerà"
+  },
+  "participle": {
+   "en": "cancelled",
+   "it": "annullato"
+  }
+ },
+ {
+  "id": "a2:1456",
+  "infinitive": {
+   "en": "carry",
+   "it": "portare"
+  },
+  "present": {
+   "en": "I carry · he carries",
+   "it": "io porto · lui porta"
+  },
+  "continuous": {
+   "en": "he is carrying",
+   "it": "lui sta portando"
+  },
+  "past": {
+   "en": "he carried",
+   "it": "lui portò"
+  },
+  "perfect": {
+   "en": "he has carried",
+   "it": "lui ha portato"
+  },
+  "future": {
+   "en": "he will carry",
+   "it": "lui porterà"
+  },
+  "participle": {
+   "en": "carried",
+   "it": "portato"
+  }
+ },
+ {
+  "id": "a1:487",
+  "infinitive": {
+   "en": "clean",
+   "it": "pulire"
+  },
+  "present": {
+   "en": "I clean · he cleans",
+   "it": "io pulisco · lui pulisce"
+  },
+  "continuous": {
+   "en": "he is cleaning",
+   "it": "lui sta pulendo"
+  },
+  "past": {
+   "en": "he cleaned",
+   "it": "lui pulì"
+  },
+  "perfect": {
+   "en": "he has cleaned",
+   "it": "lui ha pulito"
+  },
+  "future": {
+   "en": "he will clean",
+   "it": "lui pulirà"
+  },
+  "participle": {
+   "en": "cleaned",
+   "it": "pulito"
+  }
+ },
+ {
+  "id": "a2:1228",
+  "infinitive": {
+   "en": "close",
+   "it": "chiudere"
+  },
+  "present": {
+   "en": "I close · he closes",
+   "it": "io chiudo · lui chiude"
+  },
+  "continuous": {
+   "en": "he is closing",
+   "it": "lui sta chiudendo"
+  },
+  "past": {
+   "en": "he closed",
+   "it": "lui chiuse"
+  },
+  "perfect": {
+   "en": "he has closed",
+   "it": "lui ha chiuso"
+  },
+  "future": {
+   "en": "he will close",
+   "it": "lui chiuderà"
+  },
+  "participle": {
+   "en": "closed",
+   "it": "chiuso"
+  }
+ },
+ {
+  "id": "a1:317",
+  "infinitive": {
+   "en": "cook",
+   "it": "cucinare"
+  },
+  "present": {
+   "en": "I cook · he cooks",
+   "it": "io cucino · lui cucina"
+  },
+  "continuous": {
+   "en": "he is cooking",
+   "it": "lui sta cucinando"
+  },
+  "past": {
+   "en": "he cooked",
+   "it": "lui cucinò"
+  },
+  "perfect": {
+   "en": "he has cooked",
+   "it": "lui ha cucinato"
+  },
+  "future": {
+   "en": "he will cook",
+   "it": "lui cucinerà"
+  },
+  "participle": {
+   "en": "cooked",
+   "it": "cucinato"
+  }
+ },
+ {
+  "id": "a1:650",
+  "infinitive": {
+   "en": "cry",
+   "it": "piangere"
+  },
+  "present": {
+   "en": "I cry · he cries",
+   "it": "io piango · lui piange"
+  },
+  "continuous": {
+   "en": "he is crying",
+   "it": "lui sta piangendo"
+  },
+  "past": {
+   "en": "he cried",
+   "it": "lui pianse"
+  },
+  "perfect": {
+   "en": "he has cried",
+   "it": "lui ha pianto"
+  },
+  "future": {
+   "en": "he will cry",
+   "it": "lui piangerà"
+  },
+  "participle": {
+   "en": "cried",
+   "it": "pianto"
+  }
+ },
+ {
+  "id": "a1:588",
+  "infinitive": {
+   "en": "dance",
+   "it": "ballare"
+  },
+  "present": {
+   "en": "I dance · he dances",
+   "it": "io ballo · lui balla"
+  },
+  "continuous": {
+   "en": "he is dancing",
+   "it": "lui sta ballando"
+  },
+  "past": {
+   "en": "he danced",
+   "it": "lui ballò"
+  },
+  "perfect": {
+   "en": "he has danced",
+   "it": "lui ha ballato"
+  },
+  "future": {
+   "en": "he will dance",
+   "it": "lui ballerà"
+  },
+  "participle": {
+   "en": "danced",
+   "it": "ballato"
+  }
+ },
+ {
+  "id": "a2:1380",
+  "infinitive": {
+   "en": "die",
+   "it": "morire"
+  },
+  "present": {
+   "en": "I die · he dies",
+   "it": "io muoio · lui muore"
+  },
+  "continuous": {
+   "en": "he is dying",
+   "it": "lui sta morendo"
+  },
+  "past": {
+   "en": "he died",
+   "it": "lui morì"
+  },
+  "perfect": {
+   "en": "he has died",
+   "it": "lui è morto"
+  },
+  "future": {
+   "en": "he will die",
+   "it": "lui morirà"
+  },
+  "participle": {
+   "en": "died",
+   "it": "morto"
+  }
+ },
+ {
+  "id": "a1:257",
+  "infinitive": {
+   "en": "greet",
+   "it": "salutare"
+  },
+  "present": {
+   "en": "I greet · he greets",
+   "it": "io saluto · lui saluta"
+  },
+  "continuous": {
+   "en": "he is greeting",
+   "it": "lui sta salutando"
+  },
+  "past": {
+   "en": "he greeted",
+   "it": "lui salutò"
+  },
+  "perfect": {
+   "en": "he has greeted",
+   "it": "lui ha salutato"
+  },
+  "future": {
+   "en": "he will greet",
+   "it": "lui saluterà"
+  },
+  "participle": {
+   "en": "greeted",
+   "it": "salutato"
+  }
+ },
+ {
+  "id": "a1:277",
+  "infinitive": {
+   "en": "help",
+   "it": "aiutare"
+  },
+  "present": {
+   "en": "I help · he helps",
+   "it": "io aiuto · lui aiuta"
+  },
+  "continuous": {
+   "en": "he is helping",
+   "it": "lui sta aiutando"
+  },
+  "past": {
+   "en": "he helped",
+   "it": "lui aiutò"
+  },
+  "perfect": {
+   "en": "he has helped",
+   "it": "lui ha aiutato"
+  },
+  "future": {
+   "en": "he will help",
+   "it": "lui aiuterà"
+  },
+  "participle": {
+   "en": "helped",
+   "it": "aiutato"
+  }
+ },
+ {
+  "id": "a1:321",
+  "infinitive": {
+   "en": "kiss",
+   "it": "baciare"
+  },
+  "present": {
+   "en": "I kiss · he kisses",
+   "it": "io bacio · lui bacia"
+  },
+  "continuous": {
+   "en": "he is kissing",
+   "it": "lui sta baciando"
+  },
+  "past": {
+   "en": "he kissed",
+   "it": "lui baciò"
+  },
+  "perfect": {
+   "en": "he has kissed",
+   "it": "lui ha baciato"
+  },
+  "future": {
+   "en": "he will kiss",
+   "it": "lui bacerà"
+  },
+  "participle": {
+   "en": "kissed",
+   "it": "baciato"
+  }
+ },
+ {
+  "id": "a1:323",
+  "infinitive": {
+   "en": "laugh",
+   "it": "ridere"
+  },
+  "present": {
+   "en": "I laugh · he laughs",
+   "it": "io rido · lui ride"
+  },
+  "continuous": {
+   "en": "he is laughing",
+   "it": "lui sta ridendo"
+  },
+  "past": {
+   "en": "he laughed",
+   "it": "lui rise"
+  },
+  "perfect": {
+   "en": "he has laughed",
+   "it": "lui ha riso"
+  },
+  "future": {
+   "en": "he will laugh",
+   "it": "lui riderà"
+  },
+  "participle": {
+   "en": "laughed",
+   "it": "riso"
+  }
+ },
+ {
+  "id": "a1:225",
+  "infinitive": {
+   "en": "like",
+   "it": "piacere"
+  },
+  "present": {
+   "en": "I like · he likes",
+   "it": "mi piace · gli piace"
+  },
+  "continuous": {
+   "en": "",
+   "it": ""
+  },
+  "past": {
+   "en": "he liked",
+   "it": "gli piacque"
+  },
+  "perfect": {
+   "en": "he has liked",
+   "it": "gli è piaciuto"
+  },
+  "future": {
+   "en": "he will like",
+   "it": "gli piacerà"
+  },
+  "participle": {
+   "en": "liked",
+   "it": "piaciuto"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "listen",
+   "it": "ascoltare • sentire"
+  },
+  "present": {
+   "en": "I listen · he listens",
+   "it": "io ascolto · lui ascolta"
+  },
+  "continuous": {
+   "en": "he is listening",
+   "it": "lui sta ascoltando"
+  },
+  "past": {
+   "en": "he listened",
+   "it": "lui ascoltò"
+  },
+  "perfect": {
+   "en": "he has listened",
+   "it": "lui ha ascoltato"
+  },
+  "future": {
+   "en": "he will listen",
+   "it": "lui ascolterà"
+  },
+  "participle": {
+   "en": "listened",
+   "it": "ascoltato"
+  }
+ },
+ {
+  "id": "a1:360",
+  "infinitive": {
+   "en": "live",
+   "it": "vivere • abitare"
+  },
+  "present": {
+   "en": "I live · he lives",
+   "it": "io vivo · lui vive"
+  },
+  "continuous": {
+   "en": "he is living",
+   "it": "lui sta vivendo"
+  },
+  "past": {
+   "en": "he lived",
+   "it": "lui visse"
+  },
+  "perfect": {
+   "en": "he has lived",
+   "it": "lui ha vissuto"
+  },
+  "future": {
+   "en": "he will live",
+   "it": "lui vivrà"
+  },
+  "participle": {
+   "en": "lived",
+   "it": "vissuto"
+  }
+ },
+ {
+  "id": "a1:510",
+  "infinitive": {
+   "en": "look",
+   "it": "guardare"
+  },
+  "present": {
+   "en": "I look · he looks",
+   "it": "io guardo · lui guarda"
+  },
+  "continuous": {
+   "en": "he is looking",
+   "it": "lui sta guardando"
+  },
+  "past": {
+   "en": "he looked",
+   "it": "lui guardò"
+  },
+  "perfect": {
+   "en": "he has looked",
+   "it": "lui ha guardato"
+  },
+  "future": {
+   "en": "he will look",
+   "it": "lui guarderà"
+  },
+  "participle": {
+   "en": "looked",
+   "it": "guardato"
+  }
+ },
+ {
+  "id": "a1:375",
+  "infinitive": {
+   "en": "love",
+   "it": "amare"
+  },
+  "present": {
+   "en": "I love · he loves",
+   "it": "io amo · lui ama"
+  },
+  "continuous": {
+   "en": "",
+   "it": ""
+  },
+  "past": {
+   "en": "he loved",
+   "it": "lui amò"
+  },
+  "perfect": {
+   "en": "he has loved",
+   "it": "lui ha amato"
+  },
+  "future": {
+   "en": "he will love",
+   "it": "lui amerà"
+  },
+  "participle": {
+   "en": "loved",
+   "it": "amato"
+  }
+ },
+ {
+  "id": "a1:106",
+  "infinitive": {
+   "en": "need",
+   "it": "avere bisogno di"
+  },
+  "present": {
+   "en": "I need · he needs",
+   "it": "io ho bisogno di · lui ha bisogno di"
+  },
+  "continuous": {
+   "en": "",
+   "it": ""
+  },
+  "past": {
+   "en": "he needed",
+   "it": "lui ebbe bisogno di"
+  },
+  "perfect": {
+   "en": "he has needed",
+   "it": "lui ha avuto bisogno di"
+  },
+  "future": {
+   "en": "he will need",
+   "it": "lui avrà bisogno di"
+  },
+  "participle": {
+   "en": "needed",
+   "it": "avuto bisogno di"
+  }
+ },
+ {
+  "id": "a1:460",
+  "infinitive": {
+   "en": "open",
+   "it": "aprire"
+  },
+  "present": {
+   "en": "I open · he opens",
+   "it": "io apro · lui apre"
+  },
+  "continuous": {
+   "en": "he is opening",
+   "it": "lui sta aprendo"
+  },
+  "past": {
+   "en": "he opened",
+   "it": "lui aprì"
+  },
+  "perfect": {
+   "en": "he has opened",
+   "it": "lui ha aperto"
+  },
+  "future": {
+   "en": "he will open",
+   "it": "lui aprirà"
+  },
+  "participle": {
+   "en": "opened",
+   "it": "aperto"
+  }
+ },
+ {
+  "id": "a1:391",
+  "infinitive": {
+   "en": "paint",
+   "it": "dipingere • verniciare"
+  },
+  "present": {
+   "en": "I paint · he paints",
+   "it": "io dipingo · lui dipinge"
+  },
+  "continuous": {
+   "en": "he is painting",
+   "it": "lui sta dipingendo"
+  },
+  "past": {
+   "en": "he painted",
+   "it": "lui dipinse"
+  },
+  "perfect": {
+   "en": "he has painted",
+   "it": "lui ha dipinto"
+  },
+  "future": {
+   "en": "he will paint",
+   "it": "lui dipingerà"
+  },
+  "participle": {
+   "en": "painted",
+   "it": "dipinto"
+  }
+ },
+ {
+  "id": "a2:1700",
+  "infinitive": {
+   "en": "plan",
+   "it": "pianificare"
+  },
+  "present": {
+   "en": "I plan · he plans",
+   "it": "io pianifico · lui pianifica"
+  },
+  "continuous": {
+   "en": "he is planning",
+   "it": "lui sta pianificando"
+  },
+  "past": {
+   "en": "he planned",
+   "it": "lui pianificò"
+  },
+  "perfect": {
+   "en": "he has planned",
+   "it": "lui ha pianificato"
+  },
+  "future": {
+   "en": "he will plan",
+   "it": "lui pianificherà"
+  },
+  "participle": {
+   "en": "planned",
+   "it": "pianificato"
+  }
+ },
+ {
+  "id": "a1:572",
+  "infinitive": {
+   "en": "play",
+   "it": "giocare • suonare"
+  },
+  "present": {
+   "en": "I play · he plays",
+   "it": "io gioco · lui gioca"
+  },
+  "continuous": {
+   "en": "he is playing",
+   "it": "lui sta giocando"
+  },
+  "past": {
+   "en": "he played",
+   "it": "lui giocò"
+  },
+  "perfect": {
+   "en": "he has played",
+   "it": "lui ha giocato"
+  },
+  "future": {
+   "en": "he will play",
+   "it": "lui giocherà"
+  },
+  "participle": {
+   "en": "played",
+   "it": "giocato"
+  }
+ },
+ {
+  "id": "a2:1481",
+  "infinitive": {
+   "en": "practise",
+   "it": "esercitarsi • allenarsi"
+  },
+  "present": {
+   "en": "I practise · he practises",
+   "it": "io mi esercito · lui si esercita"
+  },
+  "continuous": {
+   "en": "he is practising",
+   "it": "lui si sta esercitando"
+  },
+  "past": {
+   "en": "he practised",
+   "it": "lui si esercitò"
+  },
+  "perfect": {
+   "en": "he has practised",
+   "it": "lui si è esercitato"
+  },
+  "future": {
+   "en": "he will practise",
+   "it": "lui si eserciterà"
+  },
+  "participle": {
+   "en": "practised",
+   "it": "esercitato"
+  }
+ },
+ {
+  "id": "a1:495",
+  "infinitive": {
+   "en": "rain",
+   "it": "piovere"
+  },
+  "present": {
+   "en": "it rains",
+   "it": "piove"
+  },
+  "continuous": {
+   "en": "it is raining",
+   "it": "sta piovendo"
+  },
+  "past": {
+   "en": "it rained",
+   "it": "piovve"
+  },
+  "perfect": {
+   "en": "it has rained",
+   "it": "ha piovuto"
+  },
+  "future": {
+   "en": "it will rain",
+   "it": "pioverà"
+  },
+  "participle": {
+   "en": "rained",
+   "it": "piovuto"
+  }
+ },
+ {
+  "id": "a1:322",
+  "infinitive": {
+   "en": "smile",
+   "it": "sorridere"
+  },
+  "present": {
+   "en": "I smile · he smiles",
+   "it": "io sorrido · lui sorride"
+  },
+  "continuous": {
+   "en": "he is smiling",
+   "it": "lui sta sorridendo"
+  },
+  "past": {
+   "en": "he smiled",
+   "it": "lui sorrise"
+  },
+  "perfect": {
+   "en": "he has smiled",
+   "it": "lui ha sorriso"
+  },
+  "future": {
+   "en": "he will smile",
+   "it": "lui sorriderà"
+  },
+  "participle": {
+   "en": "smiled",
+   "it": "sorriso"
+  }
+ },
+ {
+  "id": "a1:490",
+  "infinitive": {
+   "en": "smoke",
+   "it": "fumare"
+  },
+  "present": {
+   "en": "I smoke · he smokes",
+   "it": "io fumo · lui fuma"
+  },
+  "continuous": {
+   "en": "he is smoking",
+   "it": "lui sta fumando"
+  },
+  "past": {
+   "en": "he smoked",
+   "it": "lui fumò"
+  },
+  "perfect": {
+   "en": "he has smoked",
+   "it": "lui ha fumato"
+  },
+  "future": {
+   "en": "he will smoke",
+   "it": "lui fumerà"
+  },
+  "participle": {
+   "en": "smoked",
+   "it": "fumato"
+  }
+ },
+ {
+  "id": "a1:518",
+  "infinitive": {
+   "en": "snow",
+   "it": "nevicare"
+  },
+  "present": {
+   "en": "it snows",
+   "it": "nevica"
+  },
+  "continuous": {
+   "en": "it is snowing",
+   "it": "sta nevicando"
+  },
+  "past": {
+   "en": "it snowed",
+   "it": "nevicò"
+  },
+  "perfect": {
+   "en": "it has snowed",
+   "it": "ha nevicato"
+  },
+  "future": {
+   "en": "it will snow",
+   "it": "nevicherà"
+  },
+  "participle": {
+   "en": "snowed",
+   "it": "nevicato"
+  }
+ },
+ {
+  "id": "a1:14",
+  "infinitive": {
+   "en": "start",
+   "it": "cominciare • iniziare"
+  },
+  "present": {
+   "en": "I start · he starts",
+   "it": "io comincio · lui comincia"
+  },
+  "continuous": {
+   "en": "he is starting",
+   "it": "lui sta cominciando"
+  },
+  "past": {
+   "en": "he started",
+   "it": "lui cominciò"
+  },
+  "perfect": {
+   "en": "he has started",
+   "it": "lui ha cominciato"
+  },
+  "future": {
+   "en": "he will start",
+   "it": "lui comincerà"
+  },
+  "participle": {
+   "en": "started",
+   "it": "cominciato"
+  }
+ },
+ {
+  "id": "a1:101",
+  "infinitive": {
+   "en": "stay",
+   "it": "rimanere • restare"
+  },
+  "present": {
+   "en": "I stay · he stays",
+   "it": "io rimango · lui rimane"
+  },
+  "continuous": {
+   "en": "he is staying",
+   "it": "lui sta rimanendo"
+  },
+  "past": {
+   "en": "he stayed",
+   "it": "lui rimase"
+  },
+  "perfect": {
+   "en": "he has stayed",
+   "it": "lui è rimasto"
+  },
+  "future": {
+   "en": "he will stay",
+   "it": "lui rimarrà"
+  },
+  "participle": {
+   "en": "stayed",
+   "it": "rimasto"
+  }
+ },
+ {
+  "id": "a1:31",
+  "infinitive": {
+   "en": "stop",
+   "it": "fermare • fermarsi"
+  },
+  "present": {
+   "en": "I stop · he stops",
+   "it": "io fermo · lui ferma"
+  },
+  "continuous": {
+   "en": "he is stopping",
+   "it": "lui sta fermando"
+  },
+  "past": {
+   "en": "he stopped",
+   "it": "lui fermò"
+  },
+  "perfect": {
+   "en": "he has stopped",
+   "it": "lui ha fermato"
+  },
+  "future": {
+   "en": "he will stop",
+   "it": "lui fermerà"
+  },
+  "participle": {
+   "en": "stopped",
+   "it": "fermato"
+  }
+ },
+ {
+  "id": "a2:1405",
+  "infinitive": {
+   "en": "study",
+   "it": "studiare"
+  },
+  "present": {
+   "en": "I study · he studies",
+   "it": "io studio · lui studia"
+  },
+  "continuous": {
+   "en": "he is studying",
+   "it": "lui sta studiando"
+  },
+  "past": {
+   "en": "he studied",
+   "it": "lui studiò"
+  },
+  "perfect": {
+   "en": "he has studied",
+   "it": "lui ha studiato"
+  },
+  "future": {
+   "en": "he will study",
+   "it": "lui studierà"
+  },
+  "participle": {
+   "en": "studied",
+   "it": "studiato"
+  }
+ },
+ {
+  "id": "a1:492",
+  "infinitive": {
+   "en": "talk",
+   "it": "parlare"
+  },
+  "present": {
+   "en": "I talk · he talks",
+   "it": "io parlo · lui parla"
+  },
+  "continuous": {
+   "en": "he is talking",
+   "it": "lui sta parlando"
+  },
+  "past": {
+   "en": "he talked",
+   "it": "lui parlò"
+  },
+  "perfect": {
+   "en": "he has talked",
+   "it": "lui ha parlato"
+  },
+  "future": {
+   "en": "he will talk",
+   "it": "lui parlerà"
+  },
+  "participle": {
+   "en": "talked",
+   "it": "parlato"
+  }
+ },
+ {
+  "id": "a1:515",
+  "infinitive": {
+   "en": "taste",
+   "it": "assaggiare • avere sapore di"
+  },
+  "present": {
+   "en": "I taste · he tastes",
+   "it": "io assaggio · lui assaggia"
+  },
+  "continuous": {
+   "en": "he is tasting",
+   "it": "lui sta assaggiando"
+  },
+  "past": {
+   "en": "he tasted",
+   "it": "lui assaggiò"
+  },
+  "perfect": {
+   "en": "he has tasted",
+   "it": "lui ha assaggiato"
+  },
+  "future": {
+   "en": "he will taste",
+   "it": "lui assaggerà"
+  },
+  "participle": {
+   "en": "tasted",
+   "it": "assaggiato"
+  }
+ },
+ {
+  "id": "a1:127",
+  "infinitive": {
+   "en": "thank",
+   "it": "ringraziare"
+  },
+  "present": {
+   "en": "I thank · he thanks",
+   "it": "io ringrazio · lui ringrazia"
+  },
+  "continuous": {
+   "en": "he is thanking",
+   "it": "lui sta ringraziando"
+  },
+  "past": {
+   "en": "he thanked",
+   "it": "lui ringraziò"
+  },
+  "perfect": {
+   "en": "he has thanked",
+   "it": "lui ha ringraziato"
+  },
+  "future": {
+   "en": "he will thank",
+   "it": "lui ringrazierà"
+  },
+  "participle": {
+   "en": "thanked",
+   "it": "ringraziato"
+  }
+ },
+ {
+  "id": "a2:1148",
+  "infinitive": {
+   "en": "travel",
+   "it": "viaggiare"
+  },
+  "present": {
+   "en": "I travel · he travels",
+   "it": "io viaggio · lui viaggia"
+  },
+  "continuous": {
+   "en": "he is travelling",
+   "it": "lui sta viaggiando"
+  },
+  "past": {
+   "en": "he travelled",
+   "it": "lui viaggiò"
+  },
+  "perfect": {
+   "en": "he has travelled",
+   "it": "lui ha viaggiato"
+  },
+  "future": {
+   "en": "he will travel",
+   "it": "lui viaggerà"
+  },
+  "participle": {
+   "en": "travelled",
+   "it": "viaggiato"
+  }
+ },
+ {
+  "id": "a1:622",
+  "infinitive": {
+   "en": "try",
+   "it": "provare • tentare"
+  },
+  "present": {
+   "en": "I try · he tries",
+   "it": "io provo · lui prova"
+  },
+  "continuous": {
+   "en": "he is trying",
+   "it": "lui sta provando"
+  },
+  "past": {
+   "en": "he tried",
+   "it": "lui provò"
+  },
+  "perfect": {
+   "en": "he has tried",
+   "it": "lui ha provato"
+  },
+  "future": {
+   "en": "he will try",
+   "it": "lui proverà"
+  },
+  "participle": {
+   "en": "tried",
+   "it": "provato"
+  }
+ },
+ {
+  "id": "a1:83",
+  "infinitive": {
+   "en": "use",
+   "it": "usare • utilizzare"
+  },
+  "present": {
+   "en": "I use · he uses",
+   "it": "io uso · lui usa"
+  },
+  "continuous": {
+   "en": "he is using",
+   "it": "lui sta usando"
+  },
+  "past": {
+   "en": "he used",
+   "it": "lui usò"
+  },
+  "perfect": {
+   "en": "he has used",
+   "it": "lui ha usato"
+  },
+  "future": {
+   "en": "he will use",
+   "it": "lui userà"
+  },
+  "participle": {
+   "en": "used",
+   "it": "usato"
+  }
+ },
+ {
+  "id": "a1:89",
+  "infinitive": {
+   "en": "visit",
+   "it": "visitare • andare a trovare"
+  },
+  "present": {
+   "en": "I visit · he visits",
+   "it": "io visito · lui visita"
+  },
+  "continuous": {
+   "en": "he is visiting",
+   "it": "lui sta visitando"
+  },
+  "past": {
+   "en": "he visited",
+   "it": "lui visitò"
+  },
+  "perfect": {
+   "en": "he has visited",
+   "it": "lui ha visitato"
+  },
+  "future": {
+   "en": "he will visit",
+   "it": "lui visiterà"
+  },
+  "participle": {
+   "en": "visited",
+   "it": "visitato"
+  }
+ },
+ {
+  "id": "a1:642",
+  "infinitive": {
+   "en": "wait",
+   "it": "aspettare"
+  },
+  "present": {
+   "en": "I wait · he waits",
+   "it": "io aspetto · lui aspetta"
+  },
+  "continuous": {
+   "en": "he is waiting",
+   "it": "lui sta aspettando"
+  },
+  "past": {
+   "en": "he waited",
+   "it": "lui aspettò"
+  },
+  "perfect": {
+   "en": "he has waited",
+   "it": "lui ha aspettato"
+  },
+  "future": {
+   "en": "he will wait",
+   "it": "lui aspetterà"
+  },
+  "participle": {
+   "en": "waited",
+   "it": "aspettato"
+  }
+ },
+ {
+  "id": "a1:413",
+  "infinitive": {
+   "en": "want",
+   "it": "volere • desiderare"
+  },
+  "present": {
+   "en": "I want · he wants",
+   "it": "io voglio · lui vuole"
+  },
+  "continuous": {
+   "en": "",
+   "it": ""
+  },
+  "past": {
+   "en": "he wanted",
+   "it": "lui volle"
+  },
+  "perfect": {
+   "en": "he has wanted",
+   "it": "lui ha voluto"
+  },
+  "future": {
+   "en": "he will want",
+   "it": "lui vorrà"
+  },
+  "participle": {
+   "en": "wanted",
+   "it": "voluto"
+  }
+ },
+ {
+  "id": "a1:645",
+  "infinitive": {
+   "en": "wash",
+   "it": "lavare"
+  },
+  "present": {
+   "en": "I wash · he washes",
+   "it": "io lavo · lui lava"
+  },
+  "continuous": {
+   "en": "he is washing",
+   "it": "lui sta lavando"
+  },
+  "past": {
+   "en": "he washed",
+   "it": "lui lavò"
+  },
+  "perfect": {
+   "en": "he has washed",
+   "it": "lui ha lavato"
+  },
+  "future": {
+   "en": "he will wash",
+   "it": "lui laverà"
+  },
+  "participle": {
+   "en": "washed",
+   "it": "lavato"
+  }
+ },
+ {
+  "id": "a1:43",
+  "infinitive": {
+   "en": "work",
+   "it": "lavorare"
+  },
+  "present": {
+   "en": "I work · he works",
+   "it": "io lavoro · lui lavora"
+  },
+  "continuous": {
+   "en": "he is working",
+   "it": "lui sta lavorando"
+  },
+  "past": {
+   "en": "he worked",
+   "it": "lui lavorò"
+  },
+  "perfect": {
+   "en": "he has worked",
+   "it": "lui ha lavorato"
+  },
+  "future": {
+   "en": "he will work",
+   "it": "lui lavorerà"
+  },
+  "participle": {
+   "en": "worked",
+   "it": "lavorato"
+  }
+ }
+]

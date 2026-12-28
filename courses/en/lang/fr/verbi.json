@@ -1,0 +1,5985 @@
+[
+ {
+  "id": "a1:542",
+  "infinitive": {
+   "en": "be",
+   "fr": "être"
+  },
+  "present": {
+   "en": "I am · he is",
+   "fr": "je suis · il est"
+  },
+  "continuous": {
+   "en": "he is being",
+   "fr": "il est en ce moment"
+  },
+  "past": {
+   "en": "he was",
+   "fr": "il fut"
+  },
+  "perfect": {
+   "en": "he has been",
+   "fr": "il a été"
+  },
+  "future": {
+   "en": "he will be",
+   "fr": "il sera"
+  },
+  "participle": {
+   "en": "been",
+   "fr": "été"
+  }
+ },
+ {
+  "id": "a1:261",
+  "infinitive": {
+   "en": "have",
+   "fr": "avoir"
+  },
+  "present": {
+   "en": "I have · he has",
+   "fr": "j'ai · il a"
+  },
+  "continuous": {
+   "en": "he is having",
+   "fr": "il a en ce moment"
+  },
+  "past": {
+   "en": "he had",
+   "fr": "il eut"
+  },
+  "perfect": {
+   "en": "he has had",
+   "fr": "il a eu"
+  },
+  "future": {
+   "en": "he will have",
+   "fr": "il aura"
+  },
+  "participle": {
+   "en": "had",
+   "fr": "eu"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "do",
+   "fr": "faire"
+  },
+  "present": {
+   "en": "I do · he does",
+   "fr": "je fais · il fait"
+  },
+  "continuous": {
+   "en": "he is doing",
+   "fr": "il fait en ce moment"
+  },
+  "past": {
+   "en": "he did",
+   "fr": "il fit"
+  },
+  "perfect": {
+   "en": "he has done",
+   "fr": "il a fait"
+  },
+  "future": {
+   "en": "he will do",
+   "fr": "il fera"
+  },
+  "participle": {
+   "en": "done",
+   "fr": "fait"
+  }
+ },
+ {
+  "id": "a1:319",
+  "infinitive": {
+   "en": "can",
+   "fr": "pouvoir • savoir"
+  },
+  "present": {
+   "en": "I can · he can",
+   "fr": "je peux · il peut"
+  },
+  "continuous": {
+   "en": "",
+   "fr": ""
+  },
+  "past": {
+   "en": "he could",
+   "fr": "il put"
+  },
+  "perfect": {
+   "en": "he has been able to",
+   "fr": "il a pu"
+  },
+  "future": {
+   "en": "he will be able to",
+   "fr": "il pourra"
+  },
+  "participle": {
+   "en": "",
+   "fr": ""
+  }
+ },
+ {
+  "id": "a1:423",
+  "infinitive": {
+   "en": "must",
+   "fr": "devoir • falloir"
+  },
+  "present": {
+   "en": "I must · he must",
+   "fr": "je dois · il doit"
+  },
+  "continuous": {
+   "en": "",
+   "fr": ""
+  },
+  "past": {
+   "en": "he had to",
+   "fr": "il dut"
+  },
+  "perfect": {
+   "en": "he has had to",
+   "fr": "il a dû"
+  },
+  "future": {
+   "en": "he will have to",
+   "fr": "il devra"
+  },
+  "participle": {
+   "en": "",
+   "fr": ""
+  }
+ },
+ {
+  "id": "a1:564",
+  "infinitive": {
+   "en": "should",
+   "fr": "devoir"
+  },
+  "present": {
+   "en": "I should · he should",
+   "fr": "je devrais · il devrait"
+  },
+  "continuous": {
+   "en": "",
+   "fr": ""
+  },
+  "past": {
+   "en": "he should have (+ participle)",
+   "fr": "il aurait dû (+ infinitif)"
+  },
+  "perfect": {
+   "en": "",
+   "fr": ""
+  },
+  "future": {
+   "en": "",
+   "fr": ""
+  },
+  "participle": {
+   "en": "",
+   "fr": ""
+  }
+ },
+ {
+  "id": "a2:125",
+  "infinitive": {
+   "en": "arise",
+   "fr": "surgir • se produire"
+  },
+  "present": {
+   "en": "it arises",
+   "fr": "il surgit"
+  },
+  "continuous": {
+   "en": "it is arising",
+   "fr": "il surgit en ce moment"
+  },
+  "past": {
+   "en": "it arose",
+   "fr": "il surgit"
+  },
+  "perfect": {
+   "en": "it has arisen",
+   "fr": "il a surgi"
+  },
+  "future": {
+   "en": "it will arise",
+   "fr": "il surgira"
+  },
+  "participle": {
+   "en": "arisen",
+   "fr": "surgi"
+  }
+ },
+ {
+  "id": "b2:717",
+  "infinitive": {
+   "en": "bear",
+   "fr": "supporter • tolérer"
+  },
+  "present": {
+   "en": "I bear · he bears",
+   "fr": "je supporte · il supporte"
+  },
+  "continuous": {
+   "en": "he is bearing",
+   "fr": "il supporte en ce moment"
+  },
+  "past": {
+   "en": "he bore",
+   "fr": "il supporta"
+  },
+  "perfect": {
+   "en": "he has borne",
+   "fr": "il a supporté"
+  },
+  "future": {
+   "en": "he will bear",
+   "fr": "il supportera"
+  },
+  "participle": {
+   "en": "borne",
+   "fr": "supporté"
+  }
+ },
+ {
+  "id": "b1:2178",
+  "infinitive": {
+   "en": "beat",
+   "fr": "battre • frapper"
+  },
+  "present": {
+   "en": "I beat · he beats",
+   "fr": "je bats · il bat"
+  },
+  "continuous": {
+   "en": "he is beating",
+   "fr": "il bat en ce moment"
+  },
+  "past": {
+   "en": "he beat",
+   "fr": "il battit"
+  },
+  "perfect": {
+   "en": "he has beaten",
+   "fr": "il a battu"
+  },
+  "future": {
+   "en": "he will beat",
+   "fr": "il battra"
+  },
+  "participle": {
+   "en": "beaten",
+   "fr": "battu"
+  }
+ },
+ {
+  "id": "a1:657",
+  "infinitive": {
+   "en": "become",
+   "fr": "devenir"
+  },
+  "present": {
+   "en": "I become · he becomes",
+   "fr": "je deviens · il devient"
+  },
+  "continuous": {
+   "en": "he is becoming",
+   "fr": "il devient en ce moment"
+  },
+  "past": {
+   "en": "he became",
+   "fr": "il devint"
+  },
+  "perfect": {
+   "en": "he has become",
+   "fr": "il est devenu"
+  },
+  "future": {
+   "en": "he will become",
+   "fr": "il deviendra"
+  },
+  "participle": {
+   "en": "become",
+   "fr": "devenu"
+  }
+ },
+ {
+  "id": "a1:77",
+  "infinitive": {
+   "en": "begin",
+   "fr": "commencer"
+  },
+  "present": {
+   "en": "I begin · he begins",
+   "fr": "je commence · il commence"
+  },
+  "continuous": {
+   "en": "he is beginning",
+   "fr": "il commence en ce moment"
+  },
+  "past": {
+   "en": "he began",
+   "fr": "il commença"
+  },
+  "perfect": {
+   "en": "he has begun",
+   "fr": "il a commencé"
+  },
+  "future": {
+   "en": "he will begin",
+   "fr": "il commencera"
+  },
+  "participle": {
+   "en": "begun",
+   "fr": "commencé"
+  }
+ },
+ {
+  "id": "b1:440",
+  "infinitive": {
+   "en": "bend",
+   "fr": "plier • courber"
+  },
+  "present": {
+   "en": "I bend · he bends",
+   "fr": "je plie · il plie"
+  },
+  "continuous": {
+   "en": "he is bending",
+   "fr": "il plie en ce moment"
+  },
+  "past": {
+   "en": "he bent",
+   "fr": "il plia"
+  },
+  "perfect": {
+   "en": "he has bent",
+   "fr": "il a plié"
+  },
+  "future": {
+   "en": "he will bend",
+   "fr": "il pliera"
+  },
+  "participle": {
+   "en": "bent",
+   "fr": "plié"
+  }
+ },
+ {
+  "id": "b1:3246",
+  "infinitive": {
+   "en": "bet",
+   "fr": "parier"
+  },
+  "present": {
+   "en": "I bet · he bets",
+   "fr": "je parie · il parie"
+  },
+  "continuous": {
+   "en": "he is betting",
+   "fr": "il parie en ce moment"
+  },
+  "past": {
+   "en": "he bet",
+   "fr": "il paria"
+  },
+  "perfect": {
+   "en": "he has bet",
+   "fr": "il a parié"
+  },
+  "future": {
+   "en": "he will bet",
+   "fr": "il pariera"
+  },
+  "participle": {
+   "en": "bet",
+   "fr": "parié"
+  }
+ },
+ {
+  "id": "b2:2381",
+  "infinitive": {
+   "en": "bind",
+   "fr": "attacher • ligoter"
+  },
+  "present": {
+   "en": "I bind · he binds",
+   "fr": "j'attache · il attache"
+  },
+  "continuous": {
+   "en": "he is binding",
+   "fr": "il attache en ce moment"
+  },
+  "past": {
+   "en": "he bound",
+   "fr": "il attacha"
+  },
+  "perfect": {
+   "en": "he has bound",
+   "fr": "il a attaché"
+  },
+  "future": {
+   "en": "he will bind",
+   "fr": "il attachera"
+  },
+  "participle": {
+   "en": "bound",
+   "fr": "attaché"
+  }
+ },
+ {
+  "id": "a2:223",
+  "infinitive": {
+   "en": "bite",
+   "fr": "mordre"
+  },
+  "present": {
+   "en": "I bite · he bites",
+   "fr": "je mords · il mord"
+  },
+  "continuous": {
+   "en": "he is biting",
+   "fr": "il mord en ce moment"
+  },
+  "past": {
+   "en": "he bit",
+   "fr": "il mordit"
+  },
+  "perfect": {
+   "en": "he has bitten",
+   "fr": "il a mordu"
+  },
+  "future": {
+   "en": "he will bite",
+   "fr": "il mordra"
+  },
+  "participle": {
+   "en": "bitten",
+   "fr": "mordu"
+  }
+ },
+ {
+  "id": "a2:271",
+  "infinitive": {
+   "en": "bleed",
+   "fr": "saigner"
+  },
+  "present": {
+   "en": "I bleed · he bleeds",
+   "fr": "je saigne · il saigne"
+  },
+  "continuous": {
+   "en": "he is bleeding",
+   "fr": "il saigne en ce moment"
+  },
+  "past": {
+   "en": "he bled",
+   "fr": "il saigna"
+  },
+  "perfect": {
+   "en": "he has bled",
+   "fr": "il a saigné"
+  },
+  "future": {
+   "en": "he will bleed",
+   "fr": "il saignera"
+  },
+  "participle": {
+   "en": "bled",
+   "fr": "saigné"
+  }
+ },
+ {
+  "id": "a2:259",
+  "infinitive": {
+   "en": "blow",
+   "fr": "souffler"
+  },
+  "present": {
+   "en": "I blow · he blows",
+   "fr": "je souffle · il souffle"
+  },
+  "continuous": {
+   "en": "he is blowing",
+   "fr": "il souffle en ce moment"
+  },
+  "past": {
+   "en": "he blew",
+   "fr": "il souffla"
+  },
+  "perfect": {
+   "en": "he has blown",
+   "fr": "il a soufflé"
+  },
+  "future": {
+   "en": "he will blow",
+   "fr": "il soufflera"
+  },
+  "participle": {
+   "en": "blown",
+   "fr": "soufflé"
+  }
+ },
+ {
+  "id": "a2:763",
+  "infinitive": {
+   "en": "break",
+   "fr": "casser • se casser"
+  },
+  "present": {
+   "en": "I break · he breaks",
+   "fr": "je casse · il casse"
+  },
+  "continuous": {
+   "en": "he is breaking",
+   "fr": "il casse en ce moment"
+  },
+  "past": {
+   "en": "he broke",
+   "fr": "il cassa"
+  },
+  "perfect": {
+   "en": "he has broken",
+   "fr": "il a cassé"
+  },
+  "future": {
+   "en": "he will break",
+   "fr": "il cassera"
+  },
+  "participle": {
+   "en": "broken",
+   "fr": "cassé"
+  }
+ },
+ {
+  "id": "b2:1921",
+  "infinitive": {
+   "en": "breed",
+   "fr": "se reproduire • élever"
+  },
+  "present": {
+   "en": "I breed · he breeds",
+   "fr": "je me reproduis · il se reproduit"
+  },
+  "continuous": {
+   "en": "he is breeding",
+   "fr": "il se reproduit en ce moment"
+  },
+  "past": {
+   "en": "he bred",
+   "fr": "il se reproduisit"
+  },
+  "perfect": {
+   "en": "he has bred",
+   "fr": "il s'est reproduit"
+  },
+  "future": {
+   "en": "he will breed",
+   "fr": "il se reproduira"
+  },
+  "participle": {
+   "en": "bred",
+   "fr": "reproduit"
+  }
+ },
+ {
+  "id": "a1:111",
+  "infinitive": {
+   "en": "bring",
+   "fr": "apporter • amener"
+  },
+  "present": {
+   "en": "I bring · he brings",
+   "fr": "j'apporte · il apporte"
+  },
+  "continuous": {
+   "en": "he is bringing",
+   "fr": "il apporte en ce moment"
+  },
+  "past": {
+   "en": "he brought",
+   "fr": "il apporta"
+  },
+  "perfect": {
+   "en": "he has brought",
+   "fr": "il a apporté"
+  },
+  "future": {
+   "en": "he will bring",
+   "fr": "il apportera"
+  },
+  "participle": {
+   "en": "brought",
+   "fr": "apporté"
+  }
+ },
+ {
+  "id": "a2:206",
+  "infinitive": {
+   "en": "build",
+   "fr": "construire • bâtir"
+  },
+  "present": {
+   "en": "I build · he builds",
+   "fr": "je construis · il construit"
+  },
+  "continuous": {
+   "en": "he is building",
+   "fr": "il construit en ce moment"
+  },
+  "past": {
+   "en": "he built",
+   "fr": "il construisit"
+  },
+  "perfect": {
+   "en": "he has built",
+   "fr": "il a construit"
+  },
+  "future": {
+   "en": "he will build",
+   "fr": "il construira"
+  },
+  "participle": {
+   "en": "built",
+   "fr": "construit"
+  }
+ },
+ {
+  "id": "a2:289",
+  "infinitive": {
+   "en": "burn",
+   "fr": "brûler"
+  },
+  "present": {
+   "en": "I burn · he burns",
+   "fr": "je brûle · il brûle"
+  },
+  "continuous": {
+   "en": "he is burning",
+   "fr": "il brûle en ce moment"
+  },
+  "past": {
+   "en": "he burnt / burned",
+   "fr": "il brûla"
+  },
+  "perfect": {
+   "en": "he has burnt / burned",
+   "fr": "il a brûlé"
+  },
+  "future": {
+   "en": "he will burn",
+   "fr": "il brûlera"
+  },
+  "participle": {
+   "en": "burnt / burned",
+   "fr": "brûlé"
+  }
+ },
+ {
+  "id": "b1:2122",
+  "infinitive": {
+   "en": "burst",
+   "fr": "éclater"
+  },
+  "present": {
+   "en": "it bursts",
+   "fr": "il éclate"
+  },
+  "continuous": {
+   "en": "it is bursting",
+   "fr": "il éclate en ce moment"
+  },
+  "past": {
+   "en": "it burst",
+   "fr": "il éclata"
+  },
+  "perfect": {
+   "en": "it has burst",
+   "fr": "il a éclaté"
+  },
+  "future": {
+   "en": "it will burst",
+   "fr": "il éclatera"
+  },
+  "participle": {
+   "en": "burst",
+   "fr": "éclaté"
+  }
+ },
+ {
+  "id": "a1:307",
+  "infinitive": {
+   "en": "buy",
+   "fr": "acheter"
+  },
+  "present": {
+   "en": "I buy · he buys",
+   "fr": "j'achète · il achète"
+  },
+  "continuous": {
+   "en": "he is buying",
+   "fr": "il achète en ce moment"
+  },
+  "past": {
+   "en": "he bought",
+   "fr": "il acheta"
+  },
+  "perfect": {
+   "en": "he has bought",
+   "fr": "il a acheté"
+  },
+  "future": {
+   "en": "he will buy",
+   "fr": "il achètera"
+  },
+  "participle": {
+   "en": "bought",
+   "fr": "acheté"
+  }
+ },
+ {
+  "id": "a2:460",
+  "infinitive": {
+   "en": "catch",
+   "fr": "attraper"
+  },
+  "present": {
+   "en": "I catch · he catches",
+   "fr": "j'attrape · il attrape"
+  },
+  "continuous": {
+   "en": "he is catching",
+   "fr": "il attrape en ce moment"
+  },
+  "past": {
+   "en": "he caught",
+   "fr": "il attrapa"
+  },
+  "perfect": {
+   "en": "he has caught",
+   "fr": "il a attrapé"
+  },
+  "future": {
+   "en": "he will catch",
+   "fr": "il attrapera"
+  },
+  "participle": {
+   "en": "caught",
+   "fr": "attrapé"
+  }
+ },
+ {
+  "id": "a2:1549",
+  "infinitive": {
+   "en": "choose",
+   "fr": "choisir"
+  },
+  "present": {
+   "en": "I choose · he chooses",
+   "fr": "je choisis · il choisit"
+  },
+  "continuous": {
+   "en": "he is choosing",
+   "fr": "il choisit en ce moment"
+  },
+  "past": {
+   "en": "he chose",
+   "fr": "il choisit"
+  },
+  "perfect": {
+   "en": "he has chosen",
+   "fr": "il a choisi"
+  },
+  "future": {
+   "en": "he will choose",
+   "fr": "il choisira"
+  },
+  "participle": {
+   "en": "chosen",
+   "fr": "choisi"
+  }
+ },
+ {
+  "id": "b2:2697",
+  "infinitive": {
+   "en": "cling",
+   "fr": "s'accrocher"
+  },
+  "present": {
+   "en": "I cling · he clings",
+   "fr": "je m'accroche · il s'accroche"
+  },
+  "continuous": {
+   "en": "he is clinging",
+   "fr": "il s'accroche en ce moment"
+  },
+  "past": {
+   "en": "he clung",
+   "fr": "il s'accrocha"
+  },
+  "perfect": {
+   "en": "he has clung",
+   "fr": "il s'est accroché"
+  },
+  "future": {
+   "en": "he will cling",
+   "fr": "il s'accrochera"
+  },
+  "participle": {
+   "en": "clung",
+   "fr": "accroché"
+  }
+ },
+ {
+  "id": "a1:318",
+  "infinitive": {
+   "en": "come",
+   "fr": "venir"
+  },
+  "present": {
+   "en": "I come · he comes",
+   "fr": "je viens · il vient"
+  },
+  "continuous": {
+   "en": "he is coming",
+   "fr": "il vient en ce moment"
+  },
+  "past": {
+   "en": "he came",
+   "fr": "il vint"
+  },
+  "perfect": {
+   "en": "he has come",
+   "fr": "il est venu"
+  },
+  "future": {
+   "en": "he will come",
+   "fr": "il viendra"
+  },
+  "participle": {
+   "en": "come",
+   "fr": "venu"
+  }
+ },
+ {
+  "id": "a1:320",
+  "infinitive": {
+   "en": "cost",
+   "fr": "coûter"
+  },
+  "present": {
+   "en": "it costs",
+   "fr": "il coûte"
+  },
+  "continuous": {
+   "en": "",
+   "fr": ""
+  },
+  "past": {
+   "en": "it cost",
+   "fr": "il coûta"
+  },
+  "perfect": {
+   "en": "it has cost",
+   "fr": "il a coûté"
+  },
+  "future": {
+   "en": "it will cost",
+   "fr": "il coûtera"
+  },
+  "participle": {
+   "en": "cost",
+   "fr": "coûté"
+  }
+ },
+ {
+  "id": "a2:1241",
+  "infinitive": {
+   "en": "cut",
+   "fr": "couper"
+  },
+  "present": {
+   "en": "I cut · he cuts",
+   "fr": "je coupe · il coupe"
+  },
+  "continuous": {
+   "en": "he is cutting",
+   "fr": "il coupe en ce moment"
+  },
+  "past": {
+   "en": "he cut",
+   "fr": "il coupa"
+  },
+  "perfect": {
+   "en": "he has cut",
+   "fr": "il a coupé"
+  },
+  "future": {
+   "en": "he will cut",
+   "fr": "il coupera"
+  },
+  "participle": {
+   "en": "cut",
+   "fr": "coupé"
+  }
+ },
+ {
+  "id": "a2:600",
+  "infinitive": {
+   "en": "dig",
+   "fr": "creuser"
+  },
+  "present": {
+   "en": "I dig · he digs",
+   "fr": "je creuse · il creuse"
+  },
+  "continuous": {
+   "en": "he is digging",
+   "fr": "il creuse en ce moment"
+  },
+  "past": {
+   "en": "he dug",
+   "fr": "il creusa"
+  },
+  "perfect": {
+   "en": "he has dug",
+   "fr": "il a creusé"
+  },
+  "future": {
+   "en": "he will dig",
+   "fr": "il creusera"
+  },
+  "participle": {
+   "en": "dug",
+   "fr": "creusé"
+  }
+ },
+ {
+  "id": "b1:2857",
+  "infinitive": {
+   "en": "dive",
+   "fr": "plonger"
+  },
+  "present": {
+   "en": "I dive · he dives",
+   "fr": "je plonge · il plonge"
+  },
+  "continuous": {
+   "en": "he is diving",
+   "fr": "il plonge en ce moment"
+  },
+  "past": {
+   "en": "he dived",
+   "fr": "il plongea"
+  },
+  "perfect": {
+   "en": "he has dived",
+   "fr": "il a plongé"
+  },
+  "future": {
+   "en": "he will dive",
+   "fr": "il plongera"
+  },
+  "participle": {
+   "en": "dived",
+   "fr": "plongé"
+  }
+ },
+ {
+  "id": "a2:1595",
+  "infinitive": {
+   "en": "draw",
+   "fr": "dessiner"
+  },
+  "present": {
+   "en": "I draw · he draws",
+   "fr": "je dessine · il dessine"
+  },
+  "continuous": {
+   "en": "he is drawing",
+   "fr": "il dessine en ce moment"
+  },
+  "past": {
+   "en": "he drew",
+   "fr": "il dessina"
+  },
+  "perfect": {
+   "en": "he has drawn",
+   "fr": "il a dessiné"
+  },
+  "future": {
+   "en": "he will draw",
+   "fr": "il dessinera"
+  },
+  "participle": {
+   "en": "drawn",
+   "fr": "dessiné"
+  }
+ },
+ {
+  "id": "a2:1465",
+  "infinitive": {
+   "en": "dream",
+   "fr": "rêver"
+  },
+  "present": {
+   "en": "I dream · he dreams",
+   "fr": "je rêve · il rêve"
+  },
+  "continuous": {
+   "en": "he is dreaming",
+   "fr": "il rêve en ce moment"
+  },
+  "past": {
+   "en": "he dreamt / dreamed",
+   "fr": "il rêva"
+  },
+  "perfect": {
+   "en": "he has dreamt / dreamed",
+   "fr": "il a rêvé"
+  },
+  "future": {
+   "en": "he will dream",
+   "fr": "il rêvera"
+  },
+  "participle": {
+   "en": "dreamt / dreamed",
+   "fr": "rêvé"
+  }
+ },
+ {
+  "id": "a1:604",
+  "infinitive": {
+   "en": "drink",
+   "fr": "boire"
+  },
+  "present": {
+   "en": "I drink · he drinks",
+   "fr": "je bois · il boit"
+  },
+  "continuous": {
+   "en": "he is drinking",
+   "fr": "il boit en ce moment"
+  },
+  "past": {
+   "en": "he drank",
+   "fr": "il but"
+  },
+  "perfect": {
+   "en": "he has drunk",
+   "fr": "il a bu"
+  },
+  "future": {
+   "en": "he will drink",
+   "fr": "il boira"
+  },
+  "participle": {
+   "en": "drunk",
+   "fr": "bu"
+  }
+ },
+ {
+  "id": "a1:172",
+  "infinitive": {
+   "en": "drive",
+   "fr": "conduire • aller (en véhicule)"
+  },
+  "present": {
+   "en": "I drive · he drives",
+   "fr": "je conduis · il conduit"
+  },
+  "continuous": {
+   "en": "he is driving",
+   "fr": "il conduit en ce moment"
+  },
+  "past": {
+   "en": "he drove",
+   "fr": "il conduisit"
+  },
+  "perfect": {
+   "en": "he has driven",
+   "fr": "il a conduit"
+  },
+  "future": {
+   "en": "he will drive",
+   "fr": "il conduira"
+  },
+  "participle": {
+   "en": "driven",
+   "fr": "conduit"
+  }
+ },
+ {
+  "id": "a1:690",
+  "infinitive": {
+   "en": "eat",
+   "fr": "manger"
+  },
+  "present": {
+   "en": "I eat · he eats",
+   "fr": "je mange · il mange"
+  },
+  "continuous": {
+   "en": "he is eating",
+   "fr": "il mange en ce moment"
+  },
+  "past": {
+   "en": "he ate",
+   "fr": "il mangea"
+  },
+  "perfect": {
+   "en": "he has eaten",
+   "fr": "il a mangé"
+  },
+  "future": {
+   "en": "he will eat",
+   "fr": "il mangera"
+  },
+  "participle": {
+   "en": "eaten",
+   "fr": "mangé"
+  }
+ },
+ {
+  "id": "a2:456",
+  "infinitive": {
+   "en": "fall",
+   "fr": "tomber"
+  },
+  "present": {
+   "en": "I fall · he falls",
+   "fr": "je tombe · il tombe"
+  },
+  "continuous": {
+   "en": "he is falling",
+   "fr": "il tombe en ce moment"
+  },
+  "past": {
+   "en": "he fell",
+   "fr": "il tomba"
+  },
+  "perfect": {
+   "en": "he has fallen",
+   "fr": "il est tombé"
+  },
+  "future": {
+   "en": "he will fall",
+   "fr": "il tombera"
+  },
+  "participle": {
+   "en": "fallen",
+   "fr": "tombé"
+  }
+ },
+ {
+  "id": "a2:549",
+  "infinitive": {
+   "en": "feed",
+   "fr": "nourrir"
+  },
+  "present": {
+   "en": "I feed · he feeds",
+   "fr": "je nourris · il nourrit"
+  },
+  "continuous": {
+   "en": "he is feeding",
+   "fr": "il nourrit en ce moment"
+  },
+  "past": {
+   "en": "he fed",
+   "fr": "il nourrit"
+  },
+  "perfect": {
+   "en": "he has fed",
+   "fr": "il a nourri"
+  },
+  "future": {
+   "en": "he will feed",
+   "fr": "il nourrira"
+  },
+  "participle": {
+   "en": "fed",
+   "fr": "nourri"
+  }
+ },
+ {
+  "id": "a2:538",
+  "infinitive": {
+   "en": "feel",
+   "fr": "sentir • ressentir"
+  },
+  "present": {
+   "en": "I feel · he feels",
+   "fr": "je sens · il sent"
+  },
+  "continuous": {
+   "en": "he is feeling",
+   "fr": "il sent en ce moment"
+  },
+  "past": {
+   "en": "he felt",
+   "fr": "il sentit"
+  },
+  "perfect": {
+   "en": "he has felt",
+   "fr": "il a senti"
+  },
+  "future": {
+   "en": "he will feel",
+   "fr": "il sentira"
+  },
+  "participle": {
+   "en": "felt",
+   "fr": "senti"
+  }
+ },
+ {
+  "id": "b1:1460",
+  "infinitive": {
+   "en": "fight",
+   "fr": "se battre • lutter"
+  },
+  "present": {
+   "en": "I fight · he fights",
+   "fr": "je me bats · il se bat"
+  },
+  "continuous": {
+   "en": "he is fighting",
+   "fr": "il se bat en ce moment"
+  },
+  "past": {
+   "en": "he fought",
+   "fr": "il se battit"
+  },
+  "perfect": {
+   "en": "he has fought",
+   "fr": "il s'est battu"
+  },
+  "future": {
+   "en": "he will fight",
+   "fr": "il se battra"
+  },
+  "participle": {
+   "en": "fought",
+   "fr": "battu"
+  }
+ },
+ {
+  "id": "a1:187",
+  "infinitive": {
+   "en": "find",
+   "fr": "trouver • considérer"
+  },
+  "present": {
+   "en": "I find · he finds",
+   "fr": "je trouve · il trouve"
+  },
+  "continuous": {
+   "en": "he is finding",
+   "fr": "il trouve en ce moment"
+  },
+  "past": {
+   "en": "he found",
+   "fr": "il trouva"
+  },
+  "perfect": {
+   "en": "he has found",
+   "fr": "il a trouvé"
+  },
+  "future": {
+   "en": "he will find",
+   "fr": "il trouvera"
+  },
+  "participle": {
+   "en": "found",
+   "fr": "trouvé"
+  }
+ },
+ {
+  "id": "a1:471",
+  "infinitive": {
+   "en": "fit",
+   "fr": "être à la bonne taille • aller bien"
+  },
+  "present": {
+   "en": "it fits",
+   "fr": "il est à la bonne taille"
+  },
+  "continuous": {
+   "en": "",
+   "fr": ""
+  },
+  "past": {
+   "en": "it fitted",
+   "fr": "il fut à la bonne taille"
+  },
+  "perfect": {
+   "en": "it has fitted",
+   "fr": "il a été à la bonne taille"
+  },
+  "future": {
+   "en": "it will fit",
+   "fr": "il sera à la bonne taille"
+  },
+  "participle": {
+   "en": "fitted",
+   "fr": "été à la bonne taille"
+  }
+ },
+ {
+  "id": "b1:910",
+  "infinitive": {
+   "en": "flee",
+   "fr": "fuir • s'enfuir"
+  },
+  "present": {
+   "en": "I flee · he flees",
+   "fr": "je fuis · il fuit"
+  },
+  "continuous": {
+   "en": "he is fleeing",
+   "fr": "il fuit en ce moment"
+  },
+  "past": {
+   "en": "he fled",
+   "fr": "il fuit"
+  },
+  "perfect": {
+   "en": "he has fled",
+   "fr": "il a fui"
+  },
+  "future": {
+   "en": "he will flee",
+   "fr": "il fuira"
+  },
+  "participle": {
+   "en": "fled",
+   "fr": "fui"
+  }
+ },
+ {
+  "id": "a1:192",
+  "infinitive": {
+   "en": "fly",
+   "fr": "voler"
+  },
+  "present": {
+   "en": "I fly · he flies",
+   "fr": "je vole · il vole"
+  },
+  "continuous": {
+   "en": "he is flying",
+   "fr": "il vole en ce moment"
+  },
+  "past": {
+   "en": "he flew",
+   "fr": "il vola"
+  },
+  "perfect": {
+   "en": "he has flown",
+   "fr": "il a volé"
+  },
+  "future": {
+   "en": "he will fly",
+   "fr": "il volera"
+  },
+  "participle": {
+   "en": "flown",
+   "fr": "volé"
+  }
+ },
+ {
+  "id": "a2:1508",
+  "infinitive": {
+   "en": "forbid",
+   "fr": "interdire"
+  },
+  "present": {
+   "en": "I forbid · he forbids",
+   "fr": "j'interdis · il interdit"
+  },
+  "continuous": {
+   "en": "he is forbidding",
+   "fr": "il interdit en ce moment"
+  },
+  "past": {
+   "en": "he forbade",
+   "fr": "il interdit"
+  },
+  "perfect": {
+   "en": "he has forbidden",
+   "fr": "il a interdit"
+  },
+  "future": {
+   "en": "he will forbid",
+   "fr": "il interdira"
+  },
+  "participle": {
+   "en": "forbidden",
+   "fr": "interdit"
+  }
+ },
+ {
+  "id": "b2:1985",
+  "infinitive": {
+   "en": "foresee",
+   "fr": "prévoir"
+  },
+  "present": {
+   "en": "I foresee · he foresees",
+   "fr": "je prévois · il prévoit"
+  },
+  "continuous": {
+   "en": "he is foreseeing",
+   "fr": "il prévoit en ce moment"
+  },
+  "past": {
+   "en": "he foresaw",
+   "fr": "il prévit"
+  },
+  "perfect": {
+   "en": "he has foreseen",
+   "fr": "il a prévu"
+  },
+  "future": {
+   "en": "he will foresee",
+   "fr": "il prévoira"
+  },
+  "participle": {
+   "en": "foreseen",
+   "fr": "prévu"
+  }
+ },
+ {
+  "id": "a2:1513",
+  "infinitive": {
+   "en": "forget",
+   "fr": "oublier"
+  },
+  "present": {
+   "en": "I forget · he forgets",
+   "fr": "j'oublie · il oublie"
+  },
+  "continuous": {
+   "en": "he is forgetting",
+   "fr": "il oublie en ce moment"
+  },
+  "past": {
+   "en": "he forgot",
+   "fr": "il oublia"
+  },
+  "perfect": {
+   "en": "he has forgotten",
+   "fr": "il a oublié"
+  },
+  "future": {
+   "en": "he will forget",
+   "fr": "il oubliera"
+  },
+  "participle": {
+   "en": "forgotten",
+   "fr": "oublié"
+  }
+ },
+ {
+  "id": "b1:3130",
+  "infinitive": {
+   "en": "forgive",
+   "fr": "pardonner"
+  },
+  "present": {
+   "en": "I forgive · he forgives",
+   "fr": "je pardonne · il pardonne"
+  },
+  "continuous": {
+   "en": "he is forgiving",
+   "fr": "il pardonne en ce moment"
+  },
+  "past": {
+   "en": "he forgave",
+   "fr": "il pardonna"
+  },
+  "perfect": {
+   "en": "he has forgiven",
+   "fr": "il a pardonné"
+  },
+  "future": {
+   "en": "he will forgive",
+   "fr": "il pardonnera"
+  },
+  "participle": {
+   "en": "forgiven",
+   "fr": "pardonné"
+  }
+ },
+ {
+  "id": "a2:527",
+  "infinitive": {
+   "en": "freeze",
+   "fr": "geler • avoir froid"
+  },
+  "present": {
+   "en": "I freeze · he freezes",
+   "fr": "je gèle · il gèle"
+  },
+  "continuous": {
+   "en": "he is freezing",
+   "fr": "il gèle en ce moment"
+  },
+  "past": {
+   "en": "he froze",
+   "fr": "il gela"
+  },
+  "perfect": {
+   "en": "he has frozen",
+   "fr": "il a gelé"
+  },
+  "future": {
+   "en": "he will freeze",
+   "fr": "il gèlera"
+  },
+  "participle": {
+   "en": "frozen",
+   "fr": "gelé"
+  }
+ },
+ {
+  "id": "a1:82",
+  "infinitive": {
+   "en": "get",
+   "fr": "recevoir • obtenir"
+  },
+  "present": {
+   "en": "I get · he gets",
+   "fr": "je reçois · il reçoit"
+  },
+  "continuous": {
+   "en": "he is getting",
+   "fr": "il reçoit en ce moment"
+  },
+  "past": {
+   "en": "he got",
+   "fr": "il reçut"
+  },
+  "perfect": {
+   "en": "he has got",
+   "fr": "il a reçu"
+  },
+  "future": {
+   "en": "he will get",
+   "fr": "il recevra"
+  },
+  "participle": {
+   "en": "got",
+   "fr": "reçu"
+  }
+ },
+ {
+  "id": "a1:223",
+  "infinitive": {
+   "en": "give",
+   "fr": "donner"
+  },
+  "present": {
+   "en": "I give · he gives",
+   "fr": "je donne · il donne"
+  },
+  "continuous": {
+   "en": "he is giving",
+   "fr": "il donne en ce moment"
+  },
+  "past": {
+   "en": "he gave",
+   "fr": "il donna"
+  },
+  "perfect": {
+   "en": "he has given",
+   "fr": "il a donné"
+  },
+  "future": {
+   "en": "he will give",
+   "fr": "il donnera"
+  },
+  "participle": {
+   "en": "given",
+   "fr": "donné"
+  }
+ },
+ {
+  "id": "a1:227",
+  "infinitive": {
+   "en": "go",
+   "fr": "aller"
+  },
+  "present": {
+   "en": "I go · he goes",
+   "fr": "je vais · il va"
+  },
+  "continuous": {
+   "en": "he is going",
+   "fr": "il va en ce moment"
+  },
+  "past": {
+   "en": "he went",
+   "fr": "il alla"
+  },
+  "perfect": {
+   "en": "he has gone",
+   "fr": "il est allé"
+  },
+  "future": {
+   "en": "he will go",
+   "fr": "il ira"
+  },
+  "participle": {
+   "en": "gone",
+   "fr": "allé"
+  }
+ },
+ {
+  "id": "b1:1817",
+  "infinitive": {
+   "en": "grind",
+   "fr": "moudre"
+  },
+  "present": {
+   "en": "I grind · he grinds",
+   "fr": "je mouds · il moud"
+  },
+  "continuous": {
+   "en": "he is grinding",
+   "fr": "il moud en ce moment"
+  },
+  "past": {
+   "en": "he ground",
+   "fr": "il moulut"
+  },
+  "perfect": {
+   "en": "he has ground",
+   "fr": "il a moulu"
+  },
+  "future": {
+   "en": "he will grind",
+   "fr": "il moudra"
+  },
+  "participle": {
+   "en": "ground",
+   "fr": "moulu"
+  }
+ },
+ {
+  "id": "a2:1547",
+  "infinitive": {
+   "en": "grow",
+   "fr": "grandir • pousser"
+  },
+  "present": {
+   "en": "I grow · he grows",
+   "fr": "je grandis · il grandit"
+  },
+  "continuous": {
+   "en": "he is growing",
+   "fr": "il grandit en ce moment"
+  },
+  "past": {
+   "en": "he grew",
+   "fr": "il grandit"
+  },
+  "perfect": {
+   "en": "he has grown",
+   "fr": "il a grandi"
+  },
+  "future": {
+   "en": "he will grow",
+   "fr": "il grandira"
+  },
+  "participle": {
+   "en": "grown",
+   "fr": "grandi"
+  }
+ },
+ {
+  "id": "a2:631",
+  "infinitive": {
+   "en": "hang",
+   "fr": "pendre • accrocher"
+  },
+  "present": {
+   "en": "I hang · he hangs",
+   "fr": "je pends · il pend"
+  },
+  "continuous": {
+   "en": "he is hanging",
+   "fr": "il pend en ce moment"
+  },
+  "past": {
+   "en": "he hung",
+   "fr": "il pendit"
+  },
+  "perfect": {
+   "en": "he has hung",
+   "fr": "il a pendu"
+  },
+  "future": {
+   "en": "he will hang",
+   "fr": "il pendra"
+  },
+  "participle": {
+   "en": "hung",
+   "fr": "pendu"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "hear",
+   "fr": "entendre"
+  },
+  "present": {
+   "en": "I hear · he hears",
+   "fr": "j'entends · il entend"
+  },
+  "continuous": {
+   "en": "",
+   "fr": ""
+  },
+  "past": {
+   "en": "he heard",
+   "fr": "il entendit"
+  },
+  "perfect": {
+   "en": "he has heard",
+   "fr": "il a entendu"
+  },
+  "future": {
+   "en": "he will hear",
+   "fr": "il entendra"
+  },
+  "participle": {
+   "en": "heard",
+   "fr": "entendu"
+  }
+ },
+ {
+  "id": "a2:1525",
+  "infinitive": {
+   "en": "hide",
+   "fr": "cacher • se cacher"
+  },
+  "present": {
+   "en": "I hide · he hides",
+   "fr": "je cache · il cache"
+  },
+  "continuous": {
+   "en": "he is hiding",
+   "fr": "il cache en ce moment"
+  },
+  "past": {
+   "en": "he hid",
+   "fr": "il cacha"
+  },
+  "perfect": {
+   "en": "he has hidden",
+   "fr": "il a caché"
+  },
+  "future": {
+   "en": "he will hide",
+   "fr": "il cachera"
+  },
+  "participle": {
+   "en": "hidden",
+   "fr": "caché"
+  }
+ },
+ {
+  "id": "a2:1225",
+  "infinitive": {
+   "en": "hit",
+   "fr": "frapper • toucher"
+  },
+  "present": {
+   "en": "I hit · he hits",
+   "fr": "je frappe · il frappe"
+  },
+  "continuous": {
+   "en": "he is hitting",
+   "fr": "il frappe en ce moment"
+  },
+  "past": {
+   "en": "he hit",
+   "fr": "il frappa"
+  },
+  "perfect": {
+   "en": "he has hit",
+   "fr": "il a frappé"
+  },
+  "future": {
+   "en": "he will hit",
+   "fr": "il frappera"
+  },
+  "participle": {
+   "en": "hit",
+   "fr": "frappé"
+  }
+ },
+ {
+  "id": "a1:265",
+  "infinitive": {
+   "en": "hold",
+   "fr": "tenir"
+  },
+  "present": {
+   "en": "I hold · he holds",
+   "fr": "je tiens · il tient"
+  },
+  "continuous": {
+   "en": "he is holding",
+   "fr": "il tient en ce moment"
+  },
+  "past": {
+   "en": "he held",
+   "fr": "il tint"
+  },
+  "perfect": {
+   "en": "he has held",
+   "fr": "il a tenu"
+  },
+  "future": {
+   "en": "he will hold",
+   "fr": "il tiendra"
+  },
+  "participle": {
+   "en": "held",
+   "fr": "tenu"
+  }
+ },
+ {
+  "id": "a2:1569",
+  "infinitive": {
+   "en": "hurt",
+   "fr": "blesser • faire mal"
+  },
+  "present": {
+   "en": "I hurt · he hurts",
+   "fr": "je blesse · il blesse"
+  },
+  "continuous": {
+   "en": "he is hurting",
+   "fr": "il blesse en ce moment"
+  },
+  "past": {
+   "en": "he hurt",
+   "fr": "il blessa"
+  },
+  "perfect": {
+   "en": "he has hurt",
+   "fr": "il a blessé"
+  },
+  "future": {
+   "en": "he will hurt",
+   "fr": "il blessera"
+  },
+  "participle": {
+   "en": "hurt",
+   "fr": "blessé"
+  }
+ },
+ {
+  "id": "a2:221",
+  "infinitive": {
+   "en": "keep",
+   "fr": "garder"
+  },
+  "present": {
+   "en": "I keep · he keeps",
+   "fr": "je garde · il garde"
+  },
+  "continuous": {
+   "en": "he is keeping",
+   "fr": "il garde en ce moment"
+  },
+  "past": {
+   "en": "he kept",
+   "fr": "il garda"
+  },
+  "perfect": {
+   "en": "he has kept",
+   "fr": "il a gardé"
+  },
+  "future": {
+   "en": "he will keep",
+   "fr": "il gardera"
+  },
+  "participle": {
+   "en": "kept",
+   "fr": "gardé"
+  }
+ },
+ {
+  "id": "a2:822",
+  "infinitive": {
+   "en": "kneel",
+   "fr": "être à genoux • s'agenouiller"
+  },
+  "present": {
+   "en": "I kneel · he kneels",
+   "fr": "je suis à genoux · il est à genoux"
+  },
+  "continuous": {
+   "en": "he is kneeling",
+   "fr": "il est à genoux en ce moment"
+  },
+  "past": {
+   "en": "he knelt",
+   "fr": "il fut à genoux"
+  },
+  "perfect": {
+   "en": "he has knelt",
+   "fr": "il a été à genoux"
+  },
+  "future": {
+   "en": "he will kneel",
+   "fr": "il sera à genoux"
+  },
+  "participle": {
+   "en": "knelt",
+   "fr": "été à genoux"
+  }
+ },
+ {
+  "id": "a1:311",
+  "infinitive": {
+   "en": "know",
+   "fr": "savoir • connaître"
+  },
+  "present": {
+   "en": "I know · he knows",
+   "fr": "je sais · il sait"
+  },
+  "continuous": {
+   "en": "",
+   "fr": ""
+  },
+  "past": {
+   "en": "he knew",
+   "fr": "il sut"
+  },
+  "perfect": {
+   "en": "he has known",
+   "fr": "il a su"
+  },
+  "future": {
+   "en": "he will know",
+   "fr": "il saura"
+  },
+  "participle": {
+   "en": "known",
+   "fr": "su"
+  }
+ },
+ {
+  "id": "a2:889",
+  "infinitive": {
+   "en": "lay",
+   "fr": "poser • coucher"
+  },
+  "present": {
+   "en": "I lay · he lays",
+   "fr": "je pose · il pose"
+  },
+  "continuous": {
+   "en": "he is laying",
+   "fr": "il pose en ce moment"
+  },
+  "past": {
+   "en": "he laid",
+   "fr": "il posa"
+  },
+  "perfect": {
+   "en": "he has laid",
+   "fr": "il a posé"
+  },
+  "future": {
+   "en": "he will lay",
+   "fr": "il posera"
+  },
+  "participle": {
+   "en": "laid",
+   "fr": "posé"
+  }
+ },
+ {
+  "id": "a2:539",
+  "infinitive": {
+   "en": "lead",
+   "fr": "diriger • mener"
+  },
+  "present": {
+   "en": "I lead · he leads",
+   "fr": "je dirige · il dirige"
+  },
+  "continuous": {
+   "en": "he is leading",
+   "fr": "il dirige en ce moment"
+  },
+  "past": {
+   "en": "he led",
+   "fr": "il dirigea"
+  },
+  "perfect": {
+   "en": "he has led",
+   "fr": "il a dirigé"
+  },
+  "future": {
+   "en": "he will lead",
+   "fr": "il dirigera"
+  },
+  "participle": {
+   "en": "led",
+   "fr": "dirigé"
+  }
+ },
+ {
+  "id": "b1:120",
+  "infinitive": {
+   "en": "lean",
+   "fr": "s'appuyer • adosser"
+  },
+  "present": {
+   "en": "I lean · he leans",
+   "fr": "je m'appuie · il s'appuie"
+  },
+  "continuous": {
+   "en": "he is leaning",
+   "fr": "il s'appuie en ce moment"
+  },
+  "past": {
+   "en": "he leaned / leant",
+   "fr": "il s'appuya"
+  },
+  "perfect": {
+   "en": "he has leaned / leant",
+   "fr": "il s'est appuyé"
+  },
+  "future": {
+   "en": "he will lean",
+   "fr": "il s'appuiera"
+  },
+  "participle": {
+   "en": "leaned / leant",
+   "fr": "appuyé"
+  }
+ },
+ {
+  "id": "a1:4",
+  "infinitive": {
+   "en": "learn",
+   "fr": "apprendre"
+  },
+  "present": {
+   "en": "I learn · he learns",
+   "fr": "j'apprends · il apprend"
+  },
+  "continuous": {
+   "en": "he is learning",
+   "fr": "il apprend en ce moment"
+  },
+  "past": {
+   "en": "he learnt / learned",
+   "fr": "il apprit"
+  },
+  "perfect": {
+   "en": "he has learnt / learned",
+   "fr": "il a appris"
+  },
+  "future": {
+   "en": "he will learn",
+   "fr": "il apprendra"
+  },
+  "participle": {
+   "en": "learnt / learned",
+   "fr": "appris"
+  }
+ },
+ {
+  "id": "a2:2",
+  "infinitive": {
+   "en": "leave",
+   "fr": "partir • quitter"
+  },
+  "present": {
+   "en": "I leave · he leaves",
+   "fr": "je pars · il part"
+  },
+  "continuous": {
+   "en": "he is leaving",
+   "fr": "il part en ce moment"
+  },
+  "past": {
+   "en": "he left",
+   "fr": "il partit"
+  },
+  "perfect": {
+   "en": "he has left",
+   "fr": "il est parti"
+  },
+  "future": {
+   "en": "he will leave",
+   "fr": "il partira"
+  },
+  "participle": {
+   "en": "left",
+   "fr": "parti"
+  }
+ },
+ {
+  "id": "a2:877",
+  "infinitive": {
+   "en": "lend",
+   "fr": "prêter"
+  },
+  "present": {
+   "en": "I lend · he lends",
+   "fr": "je prête · il prête"
+  },
+  "continuous": {
+   "en": "he is lending",
+   "fr": "il prête en ce moment"
+  },
+  "past": {
+   "en": "he lent",
+   "fr": "il prêta"
+  },
+  "perfect": {
+   "en": "he has lent",
+   "fr": "il a prêté"
+  },
+  "future": {
+   "en": "he will lend",
+   "fr": "il prêtera"
+  },
+  "participle": {
+   "en": "lent",
+   "fr": "prêté"
+  }
+ },
+ {
+  "id": "a1:356",
+  "infinitive": {
+   "en": "let",
+   "fr": "laisser • permettre"
+  },
+  "present": {
+   "en": "I let · he lets",
+   "fr": "je laisse · il laisse"
+  },
+  "continuous": {
+   "en": "he is letting",
+   "fr": "il laisse en ce moment"
+  },
+  "past": {
+   "en": "he let",
+   "fr": "il laissa"
+  },
+  "perfect": {
+   "en": "he has let",
+   "fr": "il a laissé"
+  },
+  "future": {
+   "en": "he will let",
+   "fr": "il laissera"
+  },
+  "participle": {
+   "en": "let",
+   "fr": "laissé"
+  }
+ },
+ {
+  "id": "a1:377",
+  "infinitive": {
+   "en": "lie",
+   "fr": "être couché • se trouver"
+  },
+  "present": {
+   "en": "I lie · he lies",
+   "fr": "je suis couché · il est couché"
+  },
+  "continuous": {
+   "en": "he is lying",
+   "fr": "il est couché en ce moment"
+  },
+  "past": {
+   "en": "he lay",
+   "fr": "il fut couché"
+  },
+  "perfect": {
+   "en": "he has lain",
+   "fr": "il a été couché"
+  },
+  "future": {
+   "en": "he will lie",
+   "fr": "il sera couché"
+  },
+  "participle": {
+   "en": "lain",
+   "fr": "été couché"
+  }
+ },
+ {
+  "id": "a2:75",
+  "infinitive": {
+   "en": "light",
+   "fr": "allumer"
+  },
+  "present": {
+   "en": "I light · he lights",
+   "fr": "j'allume · il allume"
+  },
+  "continuous": {
+   "en": "he is lighting",
+   "fr": "il allume en ce moment"
+  },
+  "past": {
+   "en": "he lit",
+   "fr": "il alluma"
+  },
+  "perfect": {
+   "en": "he has lit",
+   "fr": "il a allumé"
+  },
+  "future": {
+   "en": "he will light",
+   "fr": "il allumera"
+  },
+  "participle": {
+   "en": "lit",
+   "fr": "allumé"
+  }
+ },
+ {
+  "id": "a1:620",
+  "infinitive": {
+   "en": "lose",
+   "fr": "perdre"
+  },
+  "present": {
+   "en": "I lose · he loses",
+   "fr": "je perds · il perd"
+  },
+  "continuous": {
+   "en": "he is losing",
+   "fr": "il perd en ce moment"
+  },
+  "past": {
+   "en": "he lost",
+   "fr": "il perdit"
+  },
+  "perfect": {
+   "en": "he has lost",
+   "fr": "il a perdu"
+  },
+  "future": {
+   "en": "he will lose",
+   "fr": "il perdra"
+  },
+  "participle": {
+   "en": "lost",
+   "fr": "perdu"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "make",
+   "fr": "faire • fabriquer"
+  },
+  "present": {
+   "en": "I make · he makes",
+   "fr": "je fais · il fait"
+  },
+  "continuous": {
+   "en": "he is making",
+   "fr": "il fait en ce moment"
+  },
+  "past": {
+   "en": "he made",
+   "fr": "il fit"
+  },
+  "perfect": {
+   "en": "he has made",
+   "fr": "il a fait"
+  },
+  "future": {
+   "en": "he will make",
+   "fr": "il fera"
+  },
+  "participle": {
+   "en": "made",
+   "fr": "fait"
+  }
+ },
+ {
+  "id": "a1:75",
+  "infinitive": {
+   "en": "mean",
+   "fr": "vouloir dire • signifier"
+  },
+  "present": {
+   "en": "I mean · he means",
+   "fr": "je veux dire · il veut dire"
+  },
+  "continuous": {
+   "en": "",
+   "fr": ""
+  },
+  "past": {
+   "en": "he meant",
+   "fr": "il voulut dire"
+  },
+  "perfect": {
+   "en": "he has meant",
+   "fr": "il a voulu dire"
+  },
+  "future": {
+   "en": "he will mean",
+   "fr": "il voudra dire"
+  },
+  "participle": {
+   "en": "meant",
+   "fr": "voulu dire"
+  }
+ },
+ {
+  "id": "a2:1300",
+  "infinitive": {
+   "en": "meet",
+   "fr": "rencontrer • se retrouver"
+  },
+  "present": {
+   "en": "I meet · he meets",
+   "fr": "je rencontre · il rencontre"
+  },
+  "continuous": {
+   "en": "he is meeting",
+   "fr": "il rencontre en ce moment"
+  },
+  "past": {
+   "en": "he met",
+   "fr": "il rencontra"
+  },
+  "perfect": {
+   "en": "he has met",
+   "fr": "il a rencontré"
+  },
+  "future": {
+   "en": "he will meet",
+   "fr": "il rencontrera"
+  },
+  "participle": {
+   "en": "met",
+   "fr": "rencontré"
+  }
+ },
+ {
+  "id": "b1:1396",
+  "infinitive": {
+   "en": "mislead",
+   "fr": "tromper • induire en erreur"
+  },
+  "present": {
+   "en": "I mislead · he misleads",
+   "fr": "je trompe · il trompe"
+  },
+  "continuous": {
+   "en": "he is misleading",
+   "fr": "il trompe en ce moment"
+  },
+  "past": {
+   "en": "he misled",
+   "fr": "il trompa"
+  },
+  "perfect": {
+   "en": "he has misled",
+   "fr": "il a trompé"
+  },
+  "future": {
+   "en": "he will mislead",
+   "fr": "il trompera"
+  },
+  "participle": {
+   "en": "misled",
+   "fr": "trompé"
+  }
+ },
+ {
+  "id": "b1:1816",
+  "infinitive": {
+   "en": "mow",
+   "fr": "tondre • faucher"
+  },
+  "present": {
+   "en": "I mow · he mows",
+   "fr": "je tonds · il tond"
+  },
+  "continuous": {
+   "en": "he is mowing",
+   "fr": "il tond en ce moment"
+  },
+  "past": {
+   "en": "he mowed",
+   "fr": "il tondit"
+  },
+  "perfect": {
+   "en": "he has mown / mowed",
+   "fr": "il a tondu"
+  },
+  "future": {
+   "en": "he will mow",
+   "fr": "il tondra"
+  },
+  "participle": {
+   "en": "mown / mowed",
+   "fr": "tondu"
+  }
+ },
+ {
+  "id": "b1:2958",
+  "infinitive": {
+   "en": "overcome",
+   "fr": "surmonter"
+  },
+  "present": {
+   "en": "I overcome · he overcomes",
+   "fr": "je surmonte · il surmonte"
+  },
+  "continuous": {
+   "en": "he is overcoming",
+   "fr": "il surmonte en ce moment"
+  },
+  "past": {
+   "en": "he overcame",
+   "fr": "il surmonta"
+  },
+  "perfect": {
+   "en": "he has overcome",
+   "fr": "il a surmonté"
+  },
+  "future": {
+   "en": "he will overcome",
+   "fr": "il surmontera"
+  },
+  "participle": {
+   "en": "overcome",
+   "fr": "surmonté"
+  }
+ },
+ {
+  "id": "b1:3101",
+  "infinitive": {
+   "en": "oversleep",
+   "fr": "se réveiller trop tard • ne pas se réveiller à temps"
+  },
+  "present": {
+   "en": "I oversleep · he oversleeps",
+   "fr": "je me réveille trop tard · il se réveille trop tard"
+  },
+  "continuous": {
+   "en": "he is oversleeping",
+   "fr": "il se réveille trop tard en ce moment"
+  },
+  "past": {
+   "en": "he overslept",
+   "fr": "il se réveilla trop tard"
+  },
+  "perfect": {
+   "en": "he has overslept",
+   "fr": "il s'est réveillé trop tard"
+  },
+  "future": {
+   "en": "he will oversleep",
+   "fr": "il se réveillera trop tard"
+  },
+  "participle": {
+   "en": "overslept",
+   "fr": "réveillé trop tard"
+  }
+ },
+ {
+  "id": "b1:2948",
+  "infinitive": {
+   "en": "overtake",
+   "fr": "dépasser • doubler"
+  },
+  "present": {
+   "en": "I overtake · he overtakes",
+   "fr": "je dépasse · il dépasse"
+  },
+  "continuous": {
+   "en": "he is overtaking",
+   "fr": "il dépasse en ce moment"
+  },
+  "past": {
+   "en": "he overtook",
+   "fr": "il dépassa"
+  },
+  "perfect": {
+   "en": "he has overtaken",
+   "fr": "il a dépassé"
+  },
+  "future": {
+   "en": "he will overtake",
+   "fr": "il dépassera"
+  },
+  "participle": {
+   "en": "overtaken",
+   "fr": "dépassé"
+  }
+ },
+ {
+  "id": "a1:778",
+  "infinitive": {
+   "en": "pay",
+   "fr": "payer"
+  },
+  "present": {
+   "en": "I pay · he pays",
+   "fr": "je paie · il paie"
+  },
+  "continuous": {
+   "en": "he is paying",
+   "fr": "il paie en ce moment"
+  },
+  "past": {
+   "en": "he paid",
+   "fr": "il paya"
+  },
+  "perfect": {
+   "en": "he has paid",
+   "fr": "il a payé"
+  },
+  "future": {
+   "en": "he will pay",
+   "fr": "il paiera"
+  },
+  "participle": {
+   "en": "paid",
+   "fr": "payé"
+  }
+ },
+ {
+  "id": "b1:424",
+  "infinitive": {
+   "en": "prove",
+   "fr": "prouver"
+  },
+  "present": {
+   "en": "I prove · he proves",
+   "fr": "je prouve · il prouve"
+  },
+  "continuous": {
+   "en": "he is proving",
+   "fr": "il prouve en ce moment"
+  },
+  "past": {
+   "en": "he proved",
+   "fr": "il prouva"
+  },
+  "perfect": {
+   "en": "he has proved / proven",
+   "fr": "il a prouvé"
+  },
+  "future": {
+   "en": "he will prove",
+   "fr": "il prouvera"
+  },
+  "participle": {
+   "en": "proved / proven",
+   "fr": "prouvé"
+  }
+ },
+ {
+  "id": "a1:363",
+  "infinitive": {
+   "en": "put",
+   "fr": "mettre • poser"
+  },
+  "present": {
+   "en": "I put · he puts",
+   "fr": "je mets · il met"
+  },
+  "continuous": {
+   "en": "he is putting",
+   "fr": "il met en ce moment"
+  },
+  "past": {
+   "en": "he put",
+   "fr": "il mit"
+  },
+  "perfect": {
+   "en": "he has put",
+   "fr": "il a mis"
+  },
+  "future": {
+   "en": "he will put",
+   "fr": "il mettra"
+  },
+  "participle": {
+   "en": "put",
+   "fr": "mis"
+  }
+ },
+ {
+  "id": "a1:369",
+  "infinitive": {
+   "en": "read",
+   "fr": "lire"
+  },
+  "present": {
+   "en": "I read · he reads",
+   "fr": "je lis · il lit"
+  },
+  "continuous": {
+   "en": "he is reading",
+   "fr": "il lit en ce moment"
+  },
+  "past": {
+   "en": "he read",
+   "fr": "il lut"
+  },
+  "perfect": {
+   "en": "he has read",
+   "fr": "il a lu"
+  },
+  "future": {
+   "en": "he will read",
+   "fr": "il lira"
+  },
+  "participle": {
+   "en": "read",
+   "fr": "lu"
+  }
+ },
+ {
+  "id": "a2:1150",
+  "infinitive": {
+   "en": "ride",
+   "fr": "monter à cheval • faire du vélo"
+  },
+  "present": {
+   "en": "I ride · he rides",
+   "fr": "je monte à cheval · il monte à cheval"
+  },
+  "continuous": {
+   "en": "he is riding",
+   "fr": "il monte à cheval en ce moment"
+  },
+  "past": {
+   "en": "he rode",
+   "fr": "il monta à cheval"
+  },
+  "perfect": {
+   "en": "he has ridden",
+   "fr": "il est monté à cheval"
+  },
+  "future": {
+   "en": "he will ride",
+   "fr": "il montera à cheval"
+  },
+  "participle": {
+   "en": "ridden",
+   "fr": "monté à cheval"
+  }
+ },
+ {
+  "id": "a2:817",
+  "infinitive": {
+   "en": "ring",
+   "fr": "sonner"
+  },
+  "present": {
+   "en": "I ring · he rings",
+   "fr": "je sonne · il sonne"
+  },
+  "continuous": {
+   "en": "he is ringing",
+   "fr": "il sonne en ce moment"
+  },
+  "past": {
+   "en": "he rang",
+   "fr": "il sonna"
+  },
+  "perfect": {
+   "en": "he has rung",
+   "fr": "il a sonné"
+  },
+  "future": {
+   "en": "he will ring",
+   "fr": "il sonnera"
+  },
+  "participle": {
+   "en": "rung",
+   "fr": "sonné"
+  }
+ },
+ {
+  "id": "a2:116",
+  "infinitive": {
+   "en": "rise",
+   "fr": "se lever • monter"
+  },
+  "present": {
+   "en": "I rise · he rises",
+   "fr": "je me lève · il se lève"
+  },
+  "continuous": {
+   "en": "he is rising",
+   "fr": "il se lève en ce moment"
+  },
+  "past": {
+   "en": "he rose",
+   "fr": "il se leva"
+  },
+  "perfect": {
+   "en": "he has risen",
+   "fr": "il s'est levé"
+  },
+  "future": {
+   "en": "he will rise",
+   "fr": "il se lèvera"
+  },
+  "participle": {
+   "en": "risen",
+   "fr": "levé"
+  }
+ },
+ {
+  "id": "a1:357",
+  "infinitive": {
+   "en": "run",
+   "fr": "courir • fonctionner"
+  },
+  "present": {
+   "en": "I run · he runs",
+   "fr": "je cours · il court"
+  },
+  "continuous": {
+   "en": "he is running",
+   "fr": "il court en ce moment"
+  },
+  "past": {
+   "en": "he ran",
+   "fr": "il courut"
+  },
+  "perfect": {
+   "en": "he has run",
+   "fr": "il a couru"
+  },
+  "future": {
+   "en": "he will run",
+   "fr": "il courra"
+  },
+  "participle": {
+   "en": "run",
+   "fr": "couru"
+  }
+ },
+ {
+  "id": "a1:505",
+  "infinitive": {
+   "en": "say",
+   "fr": "dire"
+  },
+  "present": {
+   "en": "I say · he says",
+   "fr": "je dis · il dit"
+  },
+  "continuous": {
+   "en": "he is saying",
+   "fr": "il dit en ce moment"
+  },
+  "past": {
+   "en": "he said",
+   "fr": "il dit"
+  },
+  "perfect": {
+   "en": "he has said",
+   "fr": "il a dit"
+  },
+  "future": {
+   "en": "he will say",
+   "fr": "il dira"
+  },
+  "participle": {
+   "en": "said",
+   "fr": "dit"
+  }
+ },
+ {
+  "id": "a1:539",
+  "infinitive": {
+   "en": "see",
+   "fr": "voir"
+  },
+  "present": {
+   "en": "I see · he sees",
+   "fr": "je vois · il voit"
+  },
+  "continuous": {
+   "en": "",
+   "fr": ""
+  },
+  "past": {
+   "en": "he saw",
+   "fr": "il vit"
+  },
+  "perfect": {
+   "en": "he has seen",
+   "fr": "il a vu"
+  },
+  "future": {
+   "en": "he will see",
+   "fr": "il verra"
+  },
+  "participle": {
+   "en": "seen",
+   "fr": "vu"
+  }
+ },
+ {
+  "id": "a1:619",
+  "infinitive": {
+   "en": "sell",
+   "fr": "vendre"
+  },
+  "present": {
+   "en": "I sell · he sells",
+   "fr": "je vends · il vend"
+  },
+  "continuous": {
+   "en": "he is selling",
+   "fr": "il vend en ce moment"
+  },
+  "past": {
+   "en": "he sold",
+   "fr": "il vendit"
+  },
+  "perfect": {
+   "en": "he has sold",
+   "fr": "il a vendu"
+  },
+  "future": {
+   "en": "he will sell",
+   "fr": "il vendra"
+  },
+  "participle": {
+   "en": "sold",
+   "fr": "vendu"
+  }
+ },
+ {
+  "id": "a1:511",
+  "infinitive": {
+   "en": "send",
+   "fr": "envoyer"
+  },
+  "present": {
+   "en": "I send · he sends",
+   "fr": "j'envoie · il envoie"
+  },
+  "continuous": {
+   "en": "he is sending",
+   "fr": "il envoie en ce moment"
+  },
+  "past": {
+   "en": "he sent",
+   "fr": "il envoya"
+  },
+  "perfect": {
+   "en": "he has sent",
+   "fr": "il a envoyé"
+  },
+  "future": {
+   "en": "he will send",
+   "fr": "il enverra"
+  },
+  "participle": {
+   "en": "sent",
+   "fr": "envoyé"
+  }
+ },
+ {
+  "id": "b1:892",
+  "infinitive": {
+   "en": "set",
+   "fr": "fixer • régler"
+  },
+  "present": {
+   "en": "I set · he sets",
+   "fr": "je fixe · il fixe"
+  },
+  "continuous": {
+   "en": "he is setting",
+   "fr": "il fixe en ce moment"
+  },
+  "past": {
+   "en": "he set",
+   "fr": "il fixa"
+  },
+  "perfect": {
+   "en": "he has set",
+   "fr": "il a fixé"
+  },
+  "future": {
+   "en": "he will set",
+   "fr": "il fixera"
+  },
+  "participle": {
+   "en": "set",
+   "fr": "fixé"
+  }
+ },
+ {
+  "id": "a2:991",
+  "infinitive": {
+   "en": "sew",
+   "fr": "coudre"
+  },
+  "present": {
+   "en": "I sew · he sews",
+   "fr": "je couds · il coud"
+  },
+  "continuous": {
+   "en": "he is sewing",
+   "fr": "il coud en ce moment"
+  },
+  "past": {
+   "en": "he sewed",
+   "fr": "il cousit"
+  },
+  "perfect": {
+   "en": "he has sewn / sewed",
+   "fr": "il a cousu"
+  },
+  "future": {
+   "en": "he will sew",
+   "fr": "il coudra"
+  },
+  "participle": {
+   "en": "sewn / sewed",
+   "fr": "cousu"
+  }
+ },
+ {
+  "id": "b1:2530",
+  "infinitive": {
+   "en": "shake",
+   "fr": "secouer"
+  },
+  "present": {
+   "en": "I shake · he shakes",
+   "fr": "je secoue · il secoue"
+  },
+  "continuous": {
+   "en": "he is shaking",
+   "fr": "il secoue en ce moment"
+  },
+  "past": {
+   "en": "he shook",
+   "fr": "il secoua"
+  },
+  "perfect": {
+   "en": "he has shaken",
+   "fr": "il a secoué"
+  },
+  "future": {
+   "en": "he will shake",
+   "fr": "il secouera"
+  },
+  "participle": {
+   "en": "shaken",
+   "fr": "secoué"
+  }
+ },
+ {
+  "id": "a2:1214",
+  "infinitive": {
+   "en": "shine",
+   "fr": "briller"
+  },
+  "present": {
+   "en": "it shines",
+   "fr": "il brille"
+  },
+  "continuous": {
+   "en": "it is shining",
+   "fr": "il brille en ce moment"
+  },
+  "past": {
+   "en": "it shone",
+   "fr": "il brilla"
+  },
+  "perfect": {
+   "en": "it has shone",
+   "fr": "il a brillé"
+  },
+  "future": {
+   "en": "it will shine",
+   "fr": "il brillera"
+  },
+  "participle": {
+   "en": "shone",
+   "fr": "brillé"
+  }
+ },
+ {
+  "id": "a2:1219",
+  "infinitive": {
+   "en": "shoot",
+   "fr": "tirer"
+  },
+  "present": {
+   "en": "I shoot · he shoots",
+   "fr": "je tire · il tire"
+  },
+  "continuous": {
+   "en": "he is shooting",
+   "fr": "il tire en ce moment"
+  },
+  "past": {
+   "en": "he shot",
+   "fr": "il tira"
+  },
+  "perfect": {
+   "en": "he has shot",
+   "fr": "il a tiré"
+  },
+  "future": {
+   "en": "he will shoot",
+   "fr": "il tirera"
+  },
+  "participle": {
+   "en": "shot",
+   "fr": "tiré"
+  }
+ },
+ {
+  "id": "a2:1755",
+  "infinitive": {
+   "en": "show",
+   "fr": "montrer"
+  },
+  "present": {
+   "en": "I show · he shows",
+   "fr": "je montre · il montre"
+  },
+  "continuous": {
+   "en": "he is showing",
+   "fr": "il montre en ce moment"
+  },
+  "past": {
+   "en": "he showed",
+   "fr": "il montra"
+  },
+  "perfect": {
+   "en": "he has shown / showed",
+   "fr": "il a montré"
+  },
+  "future": {
+   "en": "he will show",
+   "fr": "il montrera"
+  },
+  "participle": {
+   "en": "shown / showed",
+   "fr": "montré"
+  }
+ },
+ {
+  "id": "b2:549",
+  "infinitive": {
+   "en": "shrink",
+   "fr": "rétrécir • se réduire"
+  },
+  "present": {
+   "en": "it shrinks",
+   "fr": "il rétrécit"
+  },
+  "continuous": {
+   "en": "it is shrinking",
+   "fr": "il rétrécit en ce moment"
+  },
+  "past": {
+   "en": "it shrank",
+   "fr": "il rétrécit"
+  },
+  "perfect": {
+   "en": "it has shrunk",
+   "fr": "il a rétréci"
+  },
+  "future": {
+   "en": "it will shrink",
+   "fr": "il rétrécira"
+  },
+  "participle": {
+   "en": "shrunk",
+   "fr": "rétréci"
+  }
+ },
+ {
+  "id": "a1:673",
+  "infinitive": {
+   "en": "shut",
+   "fr": "fermer"
+  },
+  "present": {
+   "en": "I shut · he shuts",
+   "fr": "je ferme · il ferme"
+  },
+  "continuous": {
+   "en": "he is shutting",
+   "fr": "il ferme en ce moment"
+  },
+  "past": {
+   "en": "he shut",
+   "fr": "il ferma"
+  },
+  "perfect": {
+   "en": "he has shut",
+   "fr": "il a fermé"
+  },
+  "future": {
+   "en": "he will shut",
+   "fr": "il fermera"
+  },
+  "participle": {
+   "en": "shut",
+   "fr": "fermé"
+  }
+ },
+ {
+  "id": "a1:557",
+  "infinitive": {
+   "en": "sing",
+   "fr": "chanter"
+  },
+  "present": {
+   "en": "I sing · he sings",
+   "fr": "je chante · il chante"
+  },
+  "continuous": {
+   "en": "he is singing",
+   "fr": "il chante en ce moment"
+  },
+  "past": {
+   "en": "he sang",
+   "fr": "il chanta"
+  },
+  "perfect": {
+   "en": "he has sung",
+   "fr": "il a chanté"
+  },
+  "future": {
+   "en": "he will sing",
+   "fr": "il chantera"
+  },
+  "participle": {
+   "en": "sung",
+   "fr": "chanté"
+  }
+ },
+ {
+  "id": "b1:2626",
+  "infinitive": {
+   "en": "sink",
+   "fr": "couler • sombrer"
+  },
+  "present": {
+   "en": "I sink · he sinks",
+   "fr": "je coule · il coule"
+  },
+  "continuous": {
+   "en": "he is sinking",
+   "fr": "il coule en ce moment"
+  },
+  "past": {
+   "en": "he sank",
+   "fr": "il coula"
+  },
+  "perfect": {
+   "en": "he has sunk",
+   "fr": "il a coulé"
+  },
+  "future": {
+   "en": "he will sink",
+   "fr": "il coulera"
+  },
+  "participle": {
+   "en": "sunk",
+   "fr": "coulé"
+  }
+ },
+ {
+  "id": "a1:558",
+  "infinitive": {
+   "en": "sit",
+   "fr": "être assis"
+  },
+  "present": {
+   "en": "I sit · he sits",
+   "fr": "je suis assis · il est assis"
+  },
+  "continuous": {
+   "en": "he is sitting",
+   "fr": "il est assis en ce moment"
+  },
+  "past": {
+   "en": "he sat",
+   "fr": "il fut assis"
+  },
+  "perfect": {
+   "en": "he has sat",
+   "fr": "il a été assis"
+  },
+  "future": {
+   "en": "he will sit",
+   "fr": "il sera assis"
+  },
+  "participle": {
+   "en": "sat",
+   "fr": "été assis"
+  }
+ },
+ {
+  "id": "a1:512",
+  "infinitive": {
+   "en": "sleep",
+   "fr": "dormir"
+  },
+  "present": {
+   "en": "I sleep · he sleeps",
+   "fr": "je dors · il dort"
+  },
+  "continuous": {
+   "en": "he is sleeping",
+   "fr": "il dort en ce moment"
+  },
+  "past": {
+   "en": "he slept",
+   "fr": "il dormit"
+  },
+  "perfect": {
+   "en": "he has slept",
+   "fr": "il a dormi"
+  },
+  "future": {
+   "en": "he will sleep",
+   "fr": "il dormira"
+  },
+  "participle": {
+   "en": "slept",
+   "fr": "dormi"
+  }
+ },
+ {
+  "id": "a2:1181",
+  "infinitive": {
+   "en": "slide",
+   "fr": "glisser"
+  },
+  "present": {
+   "en": "I slide · he slides",
+   "fr": "je glisse · il glisse"
+  },
+  "continuous": {
+   "en": "he is sliding",
+   "fr": "il glisse en ce moment"
+  },
+  "past": {
+   "en": "he slid",
+   "fr": "il glissa"
+  },
+  "perfect": {
+   "en": "he has slid",
+   "fr": "il a glissé"
+  },
+  "future": {
+   "en": "he will slide",
+   "fr": "il glissera"
+  },
+  "participle": {
+   "en": "slid",
+   "fr": "glissé"
+  }
+ },
+ {
+  "id": "a2:1163",
+  "infinitive": {
+   "en": "smell",
+   "fr": "sentir"
+  },
+  "present": {
+   "en": "I smell · he smells",
+   "fr": "je sens · il sent"
+  },
+  "continuous": {
+   "en": "he is smelling",
+   "fr": "il sent en ce moment"
+  },
+  "past": {
+   "en": "he smelt / smelled",
+   "fr": "il sentit"
+  },
+  "perfect": {
+   "en": "he has smelt / smelled",
+   "fr": "il a senti"
+  },
+  "future": {
+   "en": "he will smell",
+   "fr": "il sentira"
+  },
+  "participle": {
+   "en": "smelt / smelled",
+   "fr": "senti"
+  }
+ },
+ {
+  "id": "b1:2454",
+  "infinitive": {
+   "en": "sneak",
+   "fr": "se faufiler • marcher à pas de loup"
+  },
+  "present": {
+   "en": "I sneak · he sneaks",
+   "fr": "je me faufile · il se faufile"
+  },
+  "continuous": {
+   "en": "he is sneaking",
+   "fr": "il se faufile en ce moment"
+  },
+  "past": {
+   "en": "he sneaked",
+   "fr": "il se faufila"
+  },
+  "perfect": {
+   "en": "he has sneaked",
+   "fr": "il s'est faufilé"
+  },
+  "future": {
+   "en": "he will sneak",
+   "fr": "il se faufilera"
+  },
+  "participle": {
+   "en": "sneaked",
+   "fr": "faufilé"
+  }
+ },
+ {
+  "id": "b1:2372",
+  "infinitive": {
+   "en": "sow",
+   "fr": "semer"
+  },
+  "present": {
+   "en": "I sow · he sows",
+   "fr": "je sème · il sème"
+  },
+  "continuous": {
+   "en": "he is sowing",
+   "fr": "il sème en ce moment"
+  },
+  "past": {
+   "en": "he sowed",
+   "fr": "il sema"
+  },
+  "perfect": {
+   "en": "he has sown / sowed",
+   "fr": "il a semé"
+  },
+  "future": {
+   "en": "he will sow",
+   "fr": "il sèmera"
+  },
+  "participle": {
+   "en": "sown / sowed",
+   "fr": "semé"
+  }
+ },
+ {
+  "id": "a1:5",
+  "infinitive": {
+   "en": "speak",
+   "fr": "parler"
+  },
+  "present": {
+   "en": "I speak · he speaks",
+   "fr": "je parle · il parle"
+  },
+  "continuous": {
+   "en": "he is speaking",
+   "fr": "il parle en ce moment"
+  },
+  "past": {
+   "en": "he spoke",
+   "fr": "il parla"
+  },
+  "perfect": {
+   "en": "he has spoken",
+   "fr": "il a parlé"
+  },
+  "future": {
+   "en": "he will speak",
+   "fr": "il parlera"
+  },
+  "participle": {
+   "en": "spoken",
+   "fr": "parlé"
+  }
+ },
+ {
+  "id": "a1:717",
+  "infinitive": {
+   "en": "spell",
+   "fr": "épeler"
+  },
+  "present": {
+   "en": "I spell · he spells",
+   "fr": "j'épelle · il épelle"
+  },
+  "continuous": {
+   "en": "he is spelling",
+   "fr": "il épelle en ce moment"
+  },
+  "past": {
+   "en": "he spelt / spelled",
+   "fr": "il épela"
+  },
+  "perfect": {
+   "en": "he has spelt / spelled",
+   "fr": "il a épelé"
+  },
+  "future": {
+   "en": "he will spell",
+   "fr": "il épellera"
+  },
+  "participle": {
+   "en": "spelt / spelled",
+   "fr": "épelé"
+  }
+ },
+ {
+  "id": "a2:1511",
+  "infinitive": {
+   "en": "spend",
+   "fr": "passer • dépenser"
+  },
+  "present": {
+   "en": "I spend · he spends",
+   "fr": "je passe · il passe"
+  },
+  "continuous": {
+   "en": "he is spending",
+   "fr": "il passe en ce moment"
+  },
+  "past": {
+   "en": "he spent",
+   "fr": "il passa"
+  },
+  "perfect": {
+   "en": "he has spent",
+   "fr": "il a passé"
+  },
+  "future": {
+   "en": "he will spend",
+   "fr": "il passera"
+  },
+  "participle": {
+   "en": "spent",
+   "fr": "passé"
+  }
+ },
+ {
+  "id": "b1:2684",
+  "infinitive": {
+   "en": "spin",
+   "fr": "filer • tourner"
+  },
+  "present": {
+   "en": "I spin · he spins",
+   "fr": "je file · il file"
+  },
+  "continuous": {
+   "en": "he is spinning",
+   "fr": "il file en ce moment"
+  },
+  "past": {
+   "en": "he spun",
+   "fr": "il fila"
+  },
+  "perfect": {
+   "en": "he has spun",
+   "fr": "il a filé"
+  },
+  "future": {
+   "en": "he will spin",
+   "fr": "il filera"
+  },
+  "participle": {
+   "en": "spun",
+   "fr": "filé"
+  }
+ },
+ {
+  "id": "b1:2707",
+  "infinitive": {
+   "en": "spit",
+   "fr": "cracher"
+  },
+  "present": {
+   "en": "I spit · he spits",
+   "fr": "je crache · il crache"
+  },
+  "continuous": {
+   "en": "he is spitting",
+   "fr": "il crache en ce moment"
+  },
+  "past": {
+   "en": "he spat",
+   "fr": "il cracha"
+  },
+  "perfect": {
+   "en": "he has spat",
+   "fr": "il a craché"
+  },
+  "future": {
+   "en": "he will spit",
+   "fr": "il crachera"
+  },
+  "participle": {
+   "en": "spat",
+   "fr": "craché"
+  }
+ },
+ {
+  "id": "b1:2662",
+  "infinitive": {
+   "en": "split",
+   "fr": "fendre • diviser"
+  },
+  "present": {
+   "en": "I split · he splits",
+   "fr": "je fends · il fend"
+  },
+  "continuous": {
+   "en": "he is splitting",
+   "fr": "il fend en ce moment"
+  },
+  "past": {
+   "en": "he split",
+   "fr": "il fendit"
+  },
+  "perfect": {
+   "en": "he has split",
+   "fr": "il a fendu"
+  },
+  "future": {
+   "en": "he will split",
+   "fr": "il fendra"
+  },
+  "participle": {
+   "en": "split",
+   "fr": "fendu"
+  }
+ },
+ {
+  "id": "b1:3055",
+  "infinitive": {
+   "en": "spoil",
+   "fr": "abîmer • gâcher"
+  },
+  "present": {
+   "en": "I spoil · he spoils",
+   "fr": "j'abîme · il abîme"
+  },
+  "continuous": {
+   "en": "he is spoiling",
+   "fr": "il abîme en ce moment"
+  },
+  "past": {
+   "en": "he spoilt / spoiled",
+   "fr": "il abîma"
+  },
+  "perfect": {
+   "en": "he has spoilt / spoiled",
+   "fr": "il a abîmé"
+  },
+  "future": {
+   "en": "he will spoil",
+   "fr": "il abîmera"
+  },
+  "participle": {
+   "en": "spoilt / spoiled",
+   "fr": "abîmé"
+  }
+ },
+ {
+  "id": "b1:3050",
+  "infinitive": {
+   "en": "spread",
+   "fr": "répandre • se répandre"
+  },
+  "present": {
+   "en": "I spread · he spreads",
+   "fr": "je répands · il répand"
+  },
+  "continuous": {
+   "en": "he is spreading",
+   "fr": "il répand en ce moment"
+  },
+  "past": {
+   "en": "he spread",
+   "fr": "il répandit"
+  },
+  "perfect": {
+   "en": "he has spread",
+   "fr": "il a répandu"
+  },
+  "future": {
+   "en": "he will spread",
+   "fr": "il répandra"
+  },
+  "participle": {
+   "en": "spread",
+   "fr": "répandu"
+  }
+ },
+ {
+  "id": "a1:576",
+  "infinitive": {
+   "en": "stand",
+   "fr": "être debout"
+  },
+  "present": {
+   "en": "I stand · he stands",
+   "fr": "je suis debout · il est debout"
+  },
+  "continuous": {
+   "en": "he is standing",
+   "fr": "il est debout en ce moment"
+  },
+  "past": {
+   "en": "he stood",
+   "fr": "il fut debout"
+  },
+  "perfect": {
+   "en": "he has stood",
+   "fr": "il a été debout"
+  },
+  "future": {
+   "en": "he will stand",
+   "fr": "il sera debout"
+  },
+  "participle": {
+   "en": "stood",
+   "fr": "été debout"
+  }
+ },
+ {
+  "id": "a2:1375",
+  "infinitive": {
+   "en": "steal",
+   "fr": "voler"
+  },
+  "present": {
+   "en": "I steal · he steals",
+   "fr": "je vole · il vole"
+  },
+  "continuous": {
+   "en": "he is stealing",
+   "fr": "il vole en ce moment"
+  },
+  "past": {
+   "en": "he stole",
+   "fr": "il vola"
+  },
+  "perfect": {
+   "en": "he has stolen",
+   "fr": "il a volé"
+  },
+  "future": {
+   "en": "he will steal",
+   "fr": "il volera"
+  },
+  "participle": {
+   "en": "stolen",
+   "fr": "volé"
+  }
+ },
+ {
+  "id": "b1:2731",
+  "infinitive": {
+   "en": "stick",
+   "fr": "planter • coller"
+  },
+  "present": {
+   "en": "I stick · he sticks",
+   "fr": "je plante · il plante"
+  },
+  "continuous": {
+   "en": "he is sticking",
+   "fr": "il plante en ce moment"
+  },
+  "past": {
+   "en": "he stuck",
+   "fr": "il planta"
+  },
+  "perfect": {
+   "en": "he has stuck",
+   "fr": "il a planté"
+  },
+  "future": {
+   "en": "he will stick",
+   "fr": "il plantera"
+  },
+  "participle": {
+   "en": "stuck",
+   "fr": "planté"
+  }
+ },
+ {
+  "id": "a2:1387",
+  "infinitive": {
+   "en": "stink",
+   "fr": "puer"
+  },
+  "present": {
+   "en": "it stinks",
+   "fr": "il pue"
+  },
+  "continuous": {
+   "en": "",
+   "fr": ""
+  },
+  "past": {
+   "en": "it stank",
+   "fr": "il pua"
+  },
+  "perfect": {
+   "en": "it has stunk",
+   "fr": "il a pué"
+  },
+  "future": {
+   "en": "it will stink",
+   "fr": "il puera"
+  },
+  "participle": {
+   "en": "stunk",
+   "fr": "pué"
+  }
+ },
+ {
+  "id": "b1:2791",
+  "infinitive": {
+   "en": "strike",
+   "fr": "faire grève • frapper"
+  },
+  "present": {
+   "en": "I strike · he strikes",
+   "fr": "je fais grève · il fait grève"
+  },
+  "continuous": {
+   "en": "he is striking",
+   "fr": "il fait grève en ce moment"
+  },
+  "past": {
+   "en": "he struck",
+   "fr": "il fit grève"
+  },
+  "perfect": {
+   "en": "he has struck",
+   "fr": "il a fait grève"
+  },
+  "future": {
+   "en": "he will strike",
+   "fr": "il fera grève"
+  },
+  "participle": {
+   "en": "struck",
+   "fr": "fait grève"
+  }
+ },
+ {
+  "id": "b1:919",
+  "infinitive": {
+   "en": "swear",
+   "fr": "jurer"
+  },
+  "present": {
+   "en": "I swear · he swears",
+   "fr": "je jure · il jure"
+  },
+  "continuous": {
+   "en": "he is swearing",
+   "fr": "il jure en ce moment"
+  },
+  "past": {
+   "en": "he swore",
+   "fr": "il jura"
+  },
+  "perfect": {
+   "en": "he has sworn",
+   "fr": "il a juré"
+  },
+  "future": {
+   "en": "he will swear",
+   "fr": "il jurera"
+  },
+  "participle": {
+   "en": "sworn",
+   "fr": "juré"
+  }
+ },
+ {
+  "id": "a2:466",
+  "infinitive": {
+   "en": "sweep",
+   "fr": "balayer"
+  },
+  "present": {
+   "en": "I sweep · he sweeps",
+   "fr": "je balaie · il balaie"
+  },
+  "continuous": {
+   "en": "he is sweeping",
+   "fr": "il balaie en ce moment"
+  },
+  "past": {
+   "en": "he swept",
+   "fr": "il balaya"
+  },
+  "perfect": {
+   "en": "he has swept",
+   "fr": "il a balayé"
+  },
+  "future": {
+   "en": "he will sweep",
+   "fr": "il balaiera"
+  },
+  "participle": {
+   "en": "swept",
+   "fr": "balayé"
+  }
+ },
+ {
+  "id": "b1:2553",
+  "infinitive": {
+   "en": "swell",
+   "fr": "enfler • gonfler"
+  },
+  "present": {
+   "en": "it swells",
+   "fr": "il enfle"
+  },
+  "continuous": {
+   "en": "it is swelling",
+   "fr": "il enfle en ce moment"
+  },
+  "past": {
+   "en": "it swelled",
+   "fr": "il enfla"
+  },
+  "perfect": {
+   "en": "it has swollen / swelled",
+   "fr": "il a enflé"
+  },
+  "future": {
+   "en": "it will swell",
+   "fr": "il enflera"
+  },
+  "participle": {
+   "en": "swollen / swelled",
+   "fr": "enflé"
+  }
+ },
+ {
+  "id": "a1:531",
+  "infinitive": {
+   "en": "swim",
+   "fr": "nager"
+  },
+  "present": {
+   "en": "I swim · he swims",
+   "fr": "je nage · il nage"
+  },
+  "continuous": {
+   "en": "he is swimming",
+   "fr": "il nage en ce moment"
+  },
+  "past": {
+   "en": "he swam",
+   "fr": "il nagea"
+  },
+  "perfect": {
+   "en": "he has swum",
+   "fr": "il a nagé"
+  },
+  "future": {
+   "en": "he will swim",
+   "fr": "il nagera"
+  },
+  "participle": {
+   "en": "swum",
+   "fr": "nagé"
+  }
+ },
+ {
+  "id": "a2:1211",
+  "infinitive": {
+   "en": "swing",
+   "fr": "se balancer"
+  },
+  "present": {
+   "en": "I swing · he swings",
+   "fr": "je me balance · il se balance"
+  },
+  "continuous": {
+   "en": "he is swinging",
+   "fr": "il se balance en ce moment"
+  },
+  "past": {
+   "en": "he swung",
+   "fr": "il se balança"
+  },
+  "perfect": {
+   "en": "he has swung",
+   "fr": "il s'est balancé"
+  },
+  "future": {
+   "en": "he will swing",
+   "fr": "il se balancera"
+  },
+  "participle": {
+   "en": "swung",
+   "fr": "balancé"
+  }
+ },
+ {
+  "id": "a1:435",
+  "infinitive": {
+   "en": "take",
+   "fr": "prendre"
+  },
+  "present": {
+   "en": "I take · he takes",
+   "fr": "je prends · il prend"
+  },
+  "continuous": {
+   "en": "he is taking",
+   "fr": "il prend en ce moment"
+  },
+  "past": {
+   "en": "he took",
+   "fr": "il prit"
+  },
+  "perfect": {
+   "en": "he has taken",
+   "fr": "il a pris"
+  },
+  "future": {
+   "en": "he will take",
+   "fr": "il prendra"
+  },
+  "participle": {
+   "en": "taken",
+   "fr": "pris"
+  }
+ },
+ {
+  "id": "a2:874",
+  "infinitive": {
+   "en": "teach",
+   "fr": "enseigner"
+  },
+  "present": {
+   "en": "I teach · he teaches",
+   "fr": "j'enseigne · il enseigne"
+  },
+  "continuous": {
+   "en": "he is teaching",
+   "fr": "il enseigne en ce moment"
+  },
+  "past": {
+   "en": "he taught",
+   "fr": "il enseigna"
+  },
+  "perfect": {
+   "en": "he has taught",
+   "fr": "il a enseigné"
+  },
+  "future": {
+   "en": "he will teach",
+   "fr": "il enseignera"
+  },
+  "participle": {
+   "en": "taught",
+   "fr": "enseigné"
+  }
+ },
+ {
+  "id": "b1:2275",
+  "infinitive": {
+   "en": "tear",
+   "fr": "déchirer • se déchirer"
+  },
+  "present": {
+   "en": "I tear · he tears",
+   "fr": "je déchire · il déchire"
+  },
+  "continuous": {
+   "en": "he is tearing",
+   "fr": "il déchire en ce moment"
+  },
+  "past": {
+   "en": "he tore",
+   "fr": "il déchira"
+  },
+  "perfect": {
+   "en": "he has torn",
+   "fr": "il a déchiré"
+  },
+  "future": {
+   "en": "he will tear",
+   "fr": "il déchirera"
+  },
+  "participle": {
+   "en": "torn",
+   "fr": "déchiré"
+  }
+ },
+ {
+  "id": "a2:433",
+  "infinitive": {
+   "en": "tell",
+   "fr": "raconter • dire"
+  },
+  "present": {
+   "en": "I tell · he tells",
+   "fr": "je raconte · il raconte"
+  },
+  "continuous": {
+   "en": "he is telling",
+   "fr": "il raconte en ce moment"
+  },
+  "past": {
+   "en": "he told",
+   "fr": "il raconta"
+  },
+  "perfect": {
+   "en": "he has told",
+   "fr": "il a raconté"
+  },
+  "future": {
+   "en": "he will tell",
+   "fr": "il racontera"
+  },
+  "participle": {
+   "en": "told",
+   "fr": "raconté"
+  }
+ },
+ {
+  "id": "a1:133",
+  "infinitive": {
+   "en": "think",
+   "fr": "penser"
+  },
+  "present": {
+   "en": "I think · he thinks",
+   "fr": "je pense · il pense"
+  },
+  "continuous": {
+   "en": "he is thinking",
+   "fr": "il pense en ce moment"
+  },
+  "past": {
+   "en": "he thought",
+   "fr": "il pensa"
+  },
+  "perfect": {
+   "en": "he has thought",
+   "fr": "il a pensé"
+  },
+  "future": {
+   "en": "he will think",
+   "fr": "il pensera"
+  },
+  "participle": {
+   "en": "thought",
+   "fr": "pensé"
+  }
+ },
+ {
+  "id": "a2:1578",
+  "infinitive": {
+   "en": "throw",
+   "fr": "lancer • jeter"
+  },
+  "present": {
+   "en": "I throw · he throws",
+   "fr": "je lance · il lance"
+  },
+  "continuous": {
+   "en": "he is throwing",
+   "fr": "il lance en ce moment"
+  },
+  "past": {
+   "en": "he threw",
+   "fr": "il lança"
+  },
+  "perfect": {
+   "en": "he has thrown",
+   "fr": "il a lancé"
+  },
+  "future": {
+   "en": "he will throw",
+   "fr": "il lancera"
+  },
+  "participle": {
+   "en": "thrown",
+   "fr": "lancé"
+  }
+ },
+ {
+  "id": "c1:520",
+  "infinitive": {
+   "en": "undertake",
+   "fr": "s'engager • entreprendre"
+  },
+  "present": {
+   "en": "I undertake · he undertakes",
+   "fr": "je m'engage · il s'engage"
+  },
+  "continuous": {
+   "en": "he is undertaking",
+   "fr": "il s'engage en ce moment"
+  },
+  "past": {
+   "en": "he undertook",
+   "fr": "il s'engagea"
+  },
+  "perfect": {
+   "en": "he has undertaken",
+   "fr": "il s'est engagé"
+  },
+  "future": {
+   "en": "he will undertake",
+   "fr": "il s'engagera"
+  },
+  "participle": {
+   "en": "undertaken",
+   "fr": "engagé"
+  }
+ },
+ {
+  "id": "a1:621",
+  "infinitive": {
+   "en": "understand",
+   "fr": "comprendre"
+  },
+  "present": {
+   "en": "I understand · he understands",
+   "fr": "je comprends · il comprend"
+  },
+  "continuous": {
+   "en": "",
+   "fr": ""
+  },
+  "past": {
+   "en": "he understood",
+   "fr": "il comprit"
+  },
+  "perfect": {
+   "en": "he has understood",
+   "fr": "il a compris"
+  },
+  "future": {
+   "en": "he will understand",
+   "fr": "il comprendra"
+  },
+  "participle": {
+   "en": "understood",
+   "fr": "compris"
+  }
+ },
+ {
+  "id": "a2:1563",
+  "infinitive": {
+   "en": "wake",
+   "fr": "réveiller • se réveiller"
+  },
+  "present": {
+   "en": "I wake · he wakes",
+   "fr": "je réveille · il réveille"
+  },
+  "continuous": {
+   "en": "he is waking",
+   "fr": "il réveille en ce moment"
+  },
+  "past": {
+   "en": "he woke",
+   "fr": "il réveilla"
+  },
+  "perfect": {
+   "en": "he has woken",
+   "fr": "il a réveillé"
+  },
+  "future": {
+   "en": "he will wake",
+   "fr": "il réveillera"
+  },
+  "participle": {
+   "en": "woken",
+   "fr": "réveillé"
+  }
+ },
+ {
+  "id": "b1:3377",
+  "infinitive": {
+   "en": "wear",
+   "fr": "porter"
+  },
+  "present": {
+   "en": "I wear · he wears",
+   "fr": "je porte · il porte"
+  },
+  "continuous": {
+   "en": "he is wearing",
+   "fr": "il porte en ce moment"
+  },
+  "past": {
+   "en": "he wore",
+   "fr": "il porta"
+  },
+  "perfect": {
+   "en": "he has worn",
+   "fr": "il a porté"
+  },
+  "future": {
+   "en": "he will wear",
+   "fr": "il portera"
+  },
+  "participle": {
+   "en": "worn",
+   "fr": "porté"
+  }
+ },
+ {
+  "id": "b2:2035",
+  "infinitive": {
+   "en": "weave",
+   "fr": "tisser"
+  },
+  "present": {
+   "en": "I weave · he weaves",
+   "fr": "je tisse · il tisse"
+  },
+  "continuous": {
+   "en": "he is weaving",
+   "fr": "il tisse en ce moment"
+  },
+  "past": {
+   "en": "he wove",
+   "fr": "il tissa"
+  },
+  "perfect": {
+   "en": "he has woven",
+   "fr": "il a tissé"
+  },
+  "future": {
+   "en": "he will weave",
+   "fr": "il tissera"
+  },
+  "participle": {
+   "en": "woven",
+   "fr": "tissé"
+  }
+ },
+ {
+  "id": "a2:591",
+  "infinitive": {
+   "en": "win",
+   "fr": "gagner"
+  },
+  "present": {
+   "en": "I win · he wins",
+   "fr": "je gagne · il gagne"
+  },
+  "continuous": {
+   "en": "he is winning",
+   "fr": "il gagne en ce moment"
+  },
+  "past": {
+   "en": "he won",
+   "fr": "il gagna"
+  },
+  "perfect": {
+   "en": "he has won",
+   "fr": "il a gagné"
+  },
+  "future": {
+   "en": "he will win",
+   "fr": "il gagnera"
+  },
+  "participle": {
+   "en": "won",
+   "fr": "gagné"
+  }
+ },
+ {
+  "id": "b1:2466",
+  "infinitive": {
+   "en": "wind",
+   "fr": "enrouler"
+  },
+  "present": {
+   "en": "I wind · he winds",
+   "fr": "j'enroule · il enroule"
+  },
+  "continuous": {
+   "en": "he is winding",
+   "fr": "il enroule en ce moment"
+  },
+  "past": {
+   "en": "he wound",
+   "fr": "il enroula"
+  },
+  "perfect": {
+   "en": "he has wound",
+   "fr": "il a enroulé"
+  },
+  "future": {
+   "en": "he will wind",
+   "fr": "il enroulera"
+  },
+  "participle": {
+   "en": "wound",
+   "fr": "enroulé"
+  }
+ },
+ {
+  "id": "b1:3361",
+  "infinitive": {
+   "en": "withdraw",
+   "fr": "retirer"
+  },
+  "present": {
+   "en": "I withdraw · he withdraws",
+   "fr": "je retire · il retire"
+  },
+  "continuous": {
+   "en": "he is withdrawing",
+   "fr": "il retire en ce moment"
+  },
+  "past": {
+   "en": "he withdrew",
+   "fr": "il retira"
+  },
+  "perfect": {
+   "en": "he has withdrawn",
+   "fr": "il a retiré"
+  },
+  "future": {
+   "en": "he will withdraw",
+   "fr": "il retirera"
+  },
+  "participle": {
+   "en": "withdrawn",
+   "fr": "retiré"
+  }
+ },
+ {
+  "id": "c1:525",
+  "infinitive": {
+   "en": "withhold",
+   "fr": "taire • retenir"
+  },
+  "present": {
+   "en": "I withhold · he withholds",
+   "fr": "je tais · il tait"
+  },
+  "continuous": {
+   "en": "he is withholding",
+   "fr": "il tait en ce moment"
+  },
+  "past": {
+   "en": "he withheld",
+   "fr": "il tut"
+  },
+  "perfect": {
+   "en": "he has withheld",
+   "fr": "il a tu"
+  },
+  "future": {
+   "en": "he will withhold",
+   "fr": "il taira"
+  },
+  "participle": {
+   "en": "withheld",
+   "fr": "tu"
+  }
+ },
+ {
+  "id": "b2:2711",
+  "infinitive": {
+   "en": "withstand",
+   "fr": "résister • supporter"
+  },
+  "present": {
+   "en": "I withstand · he withstands",
+   "fr": "je résiste · il résiste"
+  },
+  "continuous": {
+   "en": "he is withstanding",
+   "fr": "il résiste en ce moment"
+  },
+  "past": {
+   "en": "he withstood",
+   "fr": "il résista"
+  },
+  "perfect": {
+   "en": "he has withstood",
+   "fr": "il a résisté"
+  },
+  "future": {
+   "en": "he will withstand",
+   "fr": "il résistera"
+  },
+  "participle": {
+   "en": "withstood",
+   "fr": "résisté"
+  }
+ },
+ {
+  "id": "a1:524",
+  "infinitive": {
+   "en": "write",
+   "fr": "écrire"
+  },
+  "present": {
+   "en": "I write · he writes",
+   "fr": "j'écris · il écrit"
+  },
+  "continuous": {
+   "en": "he is writing",
+   "fr": "il écrit en ce moment"
+  },
+  "past": {
+   "en": "he wrote",
+   "fr": "il écrivit"
+  },
+  "perfect": {
+   "en": "he has written",
+   "fr": "il a écrit"
+  },
+  "future": {
+   "en": "he will write",
+   "fr": "il écrira"
+  },
+  "participle": {
+   "en": "written",
+   "fr": "écrit"
+  }
+ },
+ {
+  "id": "a1:36",
+  "infinitive": {
+   "en": "answer",
+   "fr": "répondre"
+  },
+  "present": {
+   "en": "I answer · he answers",
+   "fr": "je réponds · il répond"
+  },
+  "continuous": {
+   "en": "he is answering",
+   "fr": "il répond en ce moment"
+  },
+  "past": {
+   "en": "he answered",
+   "fr": "il répondit"
+  },
+  "perfect": {
+   "en": "he has answered",
+   "fr": "il a répondu"
+  },
+  "future": {
+   "en": "he will answer",
+   "fr": "il répondra"
+  },
+  "participle": {
+   "en": "answered",
+   "fr": "répondu"
+  }
+ },
+ {
+  "id": "a1:28",
+  "infinitive": {
+   "en": "arrive",
+   "fr": "arriver"
+  },
+  "present": {
+   "en": "I arrive · he arrives",
+   "fr": "j'arrive · il arrive"
+  },
+  "continuous": {
+   "en": "he is arriving",
+   "fr": "il arrive en ce moment"
+  },
+  "past": {
+   "en": "he arrived",
+   "fr": "il arriva"
+  },
+  "perfect": {
+   "en": "he has arrived",
+   "fr": "il est arrivé"
+  },
+  "future": {
+   "en": "he will arrive",
+   "fr": "il arrivera"
+  },
+  "participle": {
+   "en": "arrived",
+   "fr": "arrivé"
+  }
+ },
+ {
+  "id": "a1:197",
+  "infinitive": {
+   "en": "ask",
+   "fr": "demander"
+  },
+  "present": {
+   "en": "I ask · he asks",
+   "fr": "je demande · il demande"
+  },
+  "continuous": {
+   "en": "he is asking",
+   "fr": "il demande en ce moment"
+  },
+  "past": {
+   "en": "he asked",
+   "fr": "il demanda"
+  },
+  "perfect": {
+   "en": "he has asked",
+   "fr": "il a demandé"
+  },
+  "future": {
+   "en": "he will ask",
+   "fr": "il demandera"
+  },
+  "participle": {
+   "en": "asked",
+   "fr": "demandé"
+  }
+ },
+ {
+  "id": "a1:242",
+  "infinitive": {
+   "en": "believe",
+   "fr": "croire"
+  },
+  "present": {
+   "en": "I believe · he believes",
+   "fr": "je crois · il croit"
+  },
+  "continuous": {
+   "en": "",
+   "fr": ""
+  },
+  "past": {
+   "en": "he believed",
+   "fr": "il crut"
+  },
+  "perfect": {
+   "en": "he has believed",
+   "fr": "il a cru"
+  },
+  "future": {
+   "en": "he will believe",
+   "fr": "il croira"
+  },
+  "participle": {
+   "en": "believed",
+   "fr": "cru"
+  }
+ },
+ {
+  "id": "a1:47",
+  "infinitive": {
+   "en": "breathe",
+   "fr": "respirer"
+  },
+  "present": {
+   "en": "I breathe · he breathes",
+   "fr": "je respire · il respire"
+  },
+  "continuous": {
+   "en": "he is breathing",
+   "fr": "il respire en ce moment"
+  },
+  "past": {
+   "en": "he breathed",
+   "fr": "il respira"
+  },
+  "perfect": {
+   "en": "he has breathed",
+   "fr": "il a respiré"
+  },
+  "future": {
+   "en": "he will breathe",
+   "fr": "il respirera"
+  },
+  "participle": {
+   "en": "breathed",
+   "fr": "respiré"
+  }
+ },
+ {
+  "id": "a1:16",
+  "infinitive": {
+   "en": "call",
+   "fr": "appeler • téléphoner"
+  },
+  "present": {
+   "en": "I call · he calls",
+   "fr": "j'appelle · il appelle"
+  },
+  "continuous": {
+   "en": "he is calling",
+   "fr": "il appelle en ce moment"
+  },
+  "past": {
+   "en": "he called",
+   "fr": "il appela"
+  },
+  "perfect": {
+   "en": "he has called",
+   "fr": "il a appelé"
+  },
+  "future": {
+   "en": "he will call",
+   "fr": "il appellera"
+  },
+  "participle": {
+   "en": "called",
+   "fr": "appelé"
+  }
+ },
+ {
+  "id": "a2:11",
+  "infinitive": {
+   "en": "cancel",
+   "fr": "annuler"
+  },
+  "present": {
+   "en": "I cancel · he cancels",
+   "fr": "j'annule · il annule"
+  },
+  "continuous": {
+   "en": "he is cancelling",
+   "fr": "il annule en ce moment"
+  },
+  "past": {
+   "en": "he cancelled",
+   "fr": "il annula"
+  },
+  "perfect": {
+   "en": "he has cancelled",
+   "fr": "il a annulé"
+  },
+  "future": {
+   "en": "he will cancel",
+   "fr": "il annulera"
+  },
+  "participle": {
+   "en": "cancelled",
+   "fr": "annulé"
+  }
+ },
+ {
+  "id": "a2:1456",
+  "infinitive": {
+   "en": "carry",
+   "fr": "porter"
+  },
+  "present": {
+   "en": "I carry · he carries",
+   "fr": "je porte · il porte"
+  },
+  "continuous": {
+   "en": "he is carrying",
+   "fr": "il porte en ce moment"
+  },
+  "past": {
+   "en": "he carried",
+   "fr": "il porta"
+  },
+  "perfect": {
+   "en": "he has carried",
+   "fr": "il a porté"
+  },
+  "future": {
+   "en": "he will carry",
+   "fr": "il portera"
+  },
+  "participle": {
+   "en": "carried",
+   "fr": "porté"
+  }
+ },
+ {
+  "id": "a1:487",
+  "infinitive": {
+   "en": "clean",
+   "fr": "nettoyer"
+  },
+  "present": {
+   "en": "I clean · he cleans",
+   "fr": "je nettoie · il nettoie"
+  },
+  "continuous": {
+   "en": "he is cleaning",
+   "fr": "il nettoie en ce moment"
+  },
+  "past": {
+   "en": "he cleaned",
+   "fr": "il nettoya"
+  },
+  "perfect": {
+   "en": "he has cleaned",
+   "fr": "il a nettoyé"
+  },
+  "future": {
+   "en": "he will clean",
+   "fr": "il nettoiera"
+  },
+  "participle": {
+   "en": "cleaned",
+   "fr": "nettoyé"
+  }
+ },
+ {
+  "id": "a2:1228",
+  "infinitive": {
+   "en": "close",
+   "fr": "fermer"
+  },
+  "present": {
+   "en": "I close · he closes",
+   "fr": "je ferme · il ferme"
+  },
+  "continuous": {
+   "en": "he is closing",
+   "fr": "il ferme en ce moment"
+  },
+  "past": {
+   "en": "he closed",
+   "fr": "il ferma"
+  },
+  "perfect": {
+   "en": "he has closed",
+   "fr": "il a fermé"
+  },
+  "future": {
+   "en": "he will close",
+   "fr": "il fermera"
+  },
+  "participle": {
+   "en": "closed",
+   "fr": "fermé"
+  }
+ },
+ {
+  "id": "a1:317",
+  "infinitive": {
+   "en": "cook",
+   "fr": "cuisiner"
+  },
+  "present": {
+   "en": "I cook · he cooks",
+   "fr": "je cuisine · il cuisine"
+  },
+  "continuous": {
+   "en": "he is cooking",
+   "fr": "il cuisine en ce moment"
+  },
+  "past": {
+   "en": "he cooked",
+   "fr": "il cuisina"
+  },
+  "perfect": {
+   "en": "he has cooked",
+   "fr": "il a cuisiné"
+  },
+  "future": {
+   "en": "he will cook",
+   "fr": "il cuisinera"
+  },
+  "participle": {
+   "en": "cooked",
+   "fr": "cuisiné"
+  }
+ },
+ {
+  "id": "a1:650",
+  "infinitive": {
+   "en": "cry",
+   "fr": "pleurer"
+  },
+  "present": {
+   "en": "I cry · he cries",
+   "fr": "je pleure · il pleure"
+  },
+  "continuous": {
+   "en": "he is crying",
+   "fr": "il pleure en ce moment"
+  },
+  "past": {
+   "en": "he cried",
+   "fr": "il pleura"
+  },
+  "perfect": {
+   "en": "he has cried",
+   "fr": "il a pleuré"
+  },
+  "future": {
+   "en": "he will cry",
+   "fr": "il pleurera"
+  },
+  "participle": {
+   "en": "cried",
+   "fr": "pleuré"
+  }
+ },
+ {
+  "id": "a1:588",
+  "infinitive": {
+   "en": "dance",
+   "fr": "danser"
+  },
+  "present": {
+   "en": "I dance · he dances",
+   "fr": "je danse · il danse"
+  },
+  "continuous": {
+   "en": "he is dancing",
+   "fr": "il danse en ce moment"
+  },
+  "past": {
+   "en": "he danced",
+   "fr": "il dansa"
+  },
+  "perfect": {
+   "en": "he has danced",
+   "fr": "il a dansé"
+  },
+  "future": {
+   "en": "he will dance",
+   "fr": "il dansera"
+  },
+  "participle": {
+   "en": "danced",
+   "fr": "dansé"
+  }
+ },
+ {
+  "id": "a2:1380",
+  "infinitive": {
+   "en": "die",
+   "fr": "mourir"
+  },
+  "present": {
+   "en": "I die · he dies",
+   "fr": "je meurs · il meurt"
+  },
+  "continuous": {
+   "en": "he is dying",
+   "fr": "il meurt en ce moment"
+  },
+  "past": {
+   "en": "he died",
+   "fr": "il mourut"
+  },
+  "perfect": {
+   "en": "he has died",
+   "fr": "il est mort"
+  },
+  "future": {
+   "en": "he will die",
+   "fr": "il mourra"
+  },
+  "participle": {
+   "en": "died",
+   "fr": "mort"
+  }
+ },
+ {
+  "id": "a1:257",
+  "infinitive": {
+   "en": "greet",
+   "fr": "saluer"
+  },
+  "present": {
+   "en": "I greet · he greets",
+   "fr": "je salue · il salue"
+  },
+  "continuous": {
+   "en": "he is greeting",
+   "fr": "il salue en ce moment"
+  },
+  "past": {
+   "en": "he greeted",
+   "fr": "il salua"
+  },
+  "perfect": {
+   "en": "he has greeted",
+   "fr": "il a salué"
+  },
+  "future": {
+   "en": "he will greet",
+   "fr": "il saluera"
+  },
+  "participle": {
+   "en": "greeted",
+   "fr": "salué"
+  }
+ },
+ {
+  "id": "a1:277",
+  "infinitive": {
+   "en": "help",
+   "fr": "aider"
+  },
+  "present": {
+   "en": "I help · he helps",
+   "fr": "j'aide · il aide"
+  },
+  "continuous": {
+   "en": "he is helping",
+   "fr": "il aide en ce moment"
+  },
+  "past": {
+   "en": "he helped",
+   "fr": "il aida"
+  },
+  "perfect": {
+   "en": "he has helped",
+   "fr": "il a aidé"
+  },
+  "future": {
+   "en": "he will help",
+   "fr": "il aidera"
+  },
+  "participle": {
+   "en": "helped",
+   "fr": "aidé"
+  }
+ },
+ {
+  "id": "a1:321",
+  "infinitive": {
+   "en": "kiss",
+   "fr": "embrasser"
+  },
+  "present": {
+   "en": "I kiss · he kisses",
+   "fr": "j'embrasse · il embrasse"
+  },
+  "continuous": {
+   "en": "he is kissing",
+   "fr": "il embrasse en ce moment"
+  },
+  "past": {
+   "en": "he kissed",
+   "fr": "il embrassa"
+  },
+  "perfect": {
+   "en": "he has kissed",
+   "fr": "il a embrassé"
+  },
+  "future": {
+   "en": "he will kiss",
+   "fr": "il embrassera"
+  },
+  "participle": {
+   "en": "kissed",
+   "fr": "embrassé"
+  }
+ },
+ {
+  "id": "a1:323",
+  "infinitive": {
+   "en": "laugh",
+   "fr": "rire"
+  },
+  "present": {
+   "en": "I laugh · he laughs",
+   "fr": "je ris · il rit"
+  },
+  "continuous": {
+   "en": "he is laughing",
+   "fr": "il rit en ce moment"
+  },
+  "past": {
+   "en": "he laughed",
+   "fr": "il rit"
+  },
+  "perfect": {
+   "en": "he has laughed",
+   "fr": "il a ri"
+  },
+  "future": {
+   "en": "he will laugh",
+   "fr": "il rira"
+  },
+  "participle": {
+   "en": "laughed",
+   "fr": "ri"
+  }
+ },
+ {
+  "id": "a1:225",
+  "infinitive": {
+   "en": "like",
+   "fr": "aimer bien • plaire"
+  },
+  "present": {
+   "en": "I like · he likes",
+   "fr": "j'aime bien · il aime bien"
+  },
+  "continuous": {
+   "en": "",
+   "fr": ""
+  },
+  "past": {
+   "en": "he liked",
+   "fr": "il aima bien"
+  },
+  "perfect": {
+   "en": "he has liked",
+   "fr": "il a bien aimé"
+  },
+  "future": {
+   "en": "he will like",
+   "fr": "il aimera bien"
+  },
+  "participle": {
+   "en": "liked",
+   "fr": "bien aimé"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "listen",
+   "fr": "écouter"
+  },
+  "present": {
+   "en": "I listen · he listens",
+   "fr": "j'écoute · il écoute"
+  },
+  "continuous": {
+   "en": "he is listening",
+   "fr": "il écoute en ce moment"
+  },
+  "past": {
+   "en": "he listened",
+   "fr": "il écouta"
+  },
+  "perfect": {
+   "en": "he has listened",
+   "fr": "il a écouté"
+  },
+  "future": {
+   "en": "he will listen",
+   "fr": "il écoutera"
+  },
+  "participle": {
+   "en": "listened",
+   "fr": "écouté"
+  }
+ },
+ {
+  "id": "a1:360",
+  "infinitive": {
+   "en": "live",
+   "fr": "vivre • habiter"
+  },
+  "present": {
+   "en": "I live · he lives",
+   "fr": "je vis · il vit"
+  },
+  "continuous": {
+   "en": "he is living",
+   "fr": "il vit en ce moment"
+  },
+  "past": {
+   "en": "he lived",
+   "fr": "il vécut"
+  },
+  "perfect": {
+   "en": "he has lived",
+   "fr": "il a vécu"
+  },
+  "future": {
+   "en": "he will live",
+   "fr": "il vivra"
+  },
+  "participle": {
+   "en": "lived",
+   "fr": "vécu"
+  }
+ },
+ {
+  "id": "a1:510",
+  "infinitive": {
+   "en": "look",
+   "fr": "regarder"
+  },
+  "present": {
+   "en": "I look · he looks",
+   "fr": "je regarde · il regarde"
+  },
+  "continuous": {
+   "en": "he is looking",
+   "fr": "il regarde en ce moment"
+  },
+  "past": {
+   "en": "he looked",
+   "fr": "il regarda"
+  },
+  "perfect": {
+   "en": "he has looked",
+   "fr": "il a regardé"
+  },
+  "future": {
+   "en": "he will look",
+   "fr": "il regardera"
+  },
+  "participle": {
+   "en": "looked",
+   "fr": "regardé"
+  }
+ },
+ {
+  "id": "a1:375",
+  "infinitive": {
+   "en": "love",
+   "fr": "aimer"
+  },
+  "present": {
+   "en": "I love · he loves",
+   "fr": "j'aime · il aime"
+  },
+  "continuous": {
+   "en": "",
+   "fr": ""
+  },
+  "past": {
+   "en": "he loved",
+   "fr": "il aima"
+  },
+  "perfect": {
+   "en": "he has loved",
+   "fr": "il a aimé"
+  },
+  "future": {
+   "en": "he will love",
+   "fr": "il aimera"
+  },
+  "participle": {
+   "en": "loved",
+   "fr": "aimé"
+  }
+ },
+ {
+  "id": "a1:106",
+  "infinitive": {
+   "en": "need",
+   "fr": "avoir besoin de"
+  },
+  "present": {
+   "en": "I need · he needs",
+   "fr": "j'ai besoin de · il a besoin de"
+  },
+  "continuous": {
+   "en": "",
+   "fr": ""
+  },
+  "past": {
+   "en": "he needed",
+   "fr": "il eut besoin de"
+  },
+  "perfect": {
+   "en": "he has needed",
+   "fr": "il a eu besoin de"
+  },
+  "future": {
+   "en": "he will need",
+   "fr": "il aura besoin de"
+  },
+  "participle": {
+   "en": "needed",
+   "fr": "eu besoin de"
+  }
+ },
+ {
+  "id": "a1:460",
+  "infinitive": {
+   "en": "open",
+   "fr": "ouvrir"
+  },
+  "present": {
+   "en": "I open · he opens",
+   "fr": "j'ouvre · il ouvre"
+  },
+  "continuous": {
+   "en": "he is opening",
+   "fr": "il ouvre en ce moment"
+  },
+  "past": {
+   "en": "he opened",
+   "fr": "il ouvrit"
+  },
+  "perfect": {
+   "en": "he has opened",
+   "fr": "il a ouvert"
+  },
+  "future": {
+   "en": "he will open",
+   "fr": "il ouvrira"
+  },
+  "participle": {
+   "en": "opened",
+   "fr": "ouvert"
+  }
+ },
+ {
+  "id": "a1:391",
+  "infinitive": {
+   "en": "paint",
+   "fr": "peindre"
+  },
+  "present": {
+   "en": "I paint · he paints",
+   "fr": "je peins · il peint"
+  },
+  "continuous": {
+   "en": "he is painting",
+   "fr": "il peint en ce moment"
+  },
+  "past": {
+   "en": "he painted",
+   "fr": "il peignit"
+  },
+  "perfect": {
+   "en": "he has painted",
+   "fr": "il a peint"
+  },
+  "future": {
+   "en": "he will paint",
+   "fr": "il peindra"
+  },
+  "participle": {
+   "en": "painted",
+   "fr": "peint"
+  }
+ },
+ {
+  "id": "a2:1700",
+  "infinitive": {
+   "en": "plan",
+   "fr": "planifier"
+  },
+  "present": {
+   "en": "I plan · he plans",
+   "fr": "je planifie · il planifie"
+  },
+  "continuous": {
+   "en": "he is planning",
+   "fr": "il planifie en ce moment"
+  },
+  "past": {
+   "en": "he planned",
+   "fr": "il planifia"
+  },
+  "perfect": {
+   "en": "he has planned",
+   "fr": "il a planifié"
+  },
+  "future": {
+   "en": "he will plan",
+   "fr": "il planifiera"
+  },
+  "participle": {
+   "en": "planned",
+   "fr": "planifié"
+  }
+ },
+ {
+  "id": "a1:572",
+  "infinitive": {
+   "en": "play",
+   "fr": "jouer"
+  },
+  "present": {
+   "en": "I play · he plays",
+   "fr": "je joue · il joue"
+  },
+  "continuous": {
+   "en": "he is playing",
+   "fr": "il joue en ce moment"
+  },
+  "past": {
+   "en": "he played",
+   "fr": "il joua"
+  },
+  "perfect": {
+   "en": "he has played",
+   "fr": "il a joué"
+  },
+  "future": {
+   "en": "he will play",
+   "fr": "il jouera"
+  },
+  "participle": {
+   "en": "played",
+   "fr": "joué"
+  }
+ },
+ {
+  "id": "a2:1481",
+  "infinitive": {
+   "en": "practise",
+   "fr": "s'exercer • s'entraîner"
+  },
+  "present": {
+   "en": "I practise · he practises",
+   "fr": "je m'exerce · il s'exerce"
+  },
+  "continuous": {
+   "en": "he is practising",
+   "fr": "il s'exerce en ce moment"
+  },
+  "past": {
+   "en": "he practised",
+   "fr": "il s'exerça"
+  },
+  "perfect": {
+   "en": "he has practised",
+   "fr": "il s'est exercé"
+  },
+  "future": {
+   "en": "he will practise",
+   "fr": "il s'exercera"
+  },
+  "participle": {
+   "en": "practised",
+   "fr": "exercé"
+  }
+ },
+ {
+  "id": "a1:495",
+  "infinitive": {
+   "en": "rain",
+   "fr": "pleuvoir"
+  },
+  "present": {
+   "en": "it rains",
+   "fr": "il pleut"
+  },
+  "continuous": {
+   "en": "it is raining",
+   "fr": "il pleut en ce moment"
+  },
+  "past": {
+   "en": "it rained",
+   "fr": "il plut"
+  },
+  "perfect": {
+   "en": "it has rained",
+   "fr": "il a plu"
+  },
+  "future": {
+   "en": "it will rain",
+   "fr": "il pleuvra"
+  },
+  "participle": {
+   "en": "rained",
+   "fr": "plu"
+  }
+ },
+ {
+  "id": "a1:322",
+  "infinitive": {
+   "en": "smile",
+   "fr": "sourire"
+  },
+  "present": {
+   "en": "I smile · he smiles",
+   "fr": "je souris · il sourit"
+  },
+  "continuous": {
+   "en": "he is smiling",
+   "fr": "il sourit en ce moment"
+  },
+  "past": {
+   "en": "he smiled",
+   "fr": "il sourit"
+  },
+  "perfect": {
+   "en": "he has smiled",
+   "fr": "il a souri"
+  },
+  "future": {
+   "en": "he will smile",
+   "fr": "il sourira"
+  },
+  "participle": {
+   "en": "smiled",
+   "fr": "souri"
+  }
+ },
+ {
+  "id": "a1:490",
+  "infinitive": {
+   "en": "smoke",
+   "fr": "fumer"
+  },
+  "present": {
+   "en": "I smoke · he smokes",
+   "fr": "je fume · il fume"
+  },
+  "continuous": {
+   "en": "he is smoking",
+   "fr": "il fume en ce moment"
+  },
+  "past": {
+   "en": "he smoked",
+   "fr": "il fuma"
+  },
+  "perfect": {
+   "en": "he has smoked",
+   "fr": "il a fumé"
+  },
+  "future": {
+   "en": "he will smoke",
+   "fr": "il fumera"
+  },
+  "participle": {
+   "en": "smoked",
+   "fr": "fumé"
+  }
+ },
+ {
+  "id": "a1:518",
+  "infinitive": {
+   "en": "snow",
+   "fr": "neiger"
+  },
+  "present": {
+   "en": "it snows",
+   "fr": "il neige"
+  },
+  "continuous": {
+   "en": "it is snowing",
+   "fr": "il neige en ce moment"
+  },
+  "past": {
+   "en": "it snowed",
+   "fr": "il neigea"
+  },
+  "perfect": {
+   "en": "it has snowed",
+   "fr": "il a neigé"
+  },
+  "future": {
+   "en": "it will snow",
+   "fr": "il neigera"
+  },
+  "participle": {
+   "en": "snowed",
+   "fr": "neigé"
+  }
+ },
+ {
+  "id": "a1:14",
+  "infinitive": {
+   "en": "start",
+   "fr": "commencer"
+  },
+  "present": {
+   "en": "I start · he starts",
+   "fr": "je commence · il commence"
+  },
+  "continuous": {
+   "en": "he is starting",
+   "fr": "il commence en ce moment"
+  },
+  "past": {
+   "en": "he started",
+   "fr": "il commença"
+  },
+  "perfect": {
+   "en": "he has started",
+   "fr": "il a commencé"
+  },
+  "future": {
+   "en": "he will start",
+   "fr": "il commencera"
+  },
+  "participle": {
+   "en": "started",
+   "fr": "commencé"
+  }
+ },
+ {
+  "id": "a1:101",
+  "infinitive": {
+   "en": "stay",
+   "fr": "rester"
+  },
+  "present": {
+   "en": "I stay · he stays",
+   "fr": "je reste · il reste"
+  },
+  "continuous": {
+   "en": "he is staying",
+   "fr": "il reste en ce moment"
+  },
+  "past": {
+   "en": "he stayed",
+   "fr": "il resta"
+  },
+  "perfect": {
+   "en": "he has stayed",
+   "fr": "il est resté"
+  },
+  "future": {
+   "en": "he will stay",
+   "fr": "il restera"
+  },
+  "participle": {
+   "en": "stayed",
+   "fr": "resté"
+  }
+ },
+ {
+  "id": "a1:31",
+  "infinitive": {
+   "en": "stop",
+   "fr": "arrêter • s'arrêter"
+  },
+  "present": {
+   "en": "I stop · he stops",
+   "fr": "j'arrête · il arrête"
+  },
+  "continuous": {
+   "en": "he is stopping",
+   "fr": "il arrête en ce moment"
+  },
+  "past": {
+   "en": "he stopped",
+   "fr": "il arrêta"
+  },
+  "perfect": {
+   "en": "he has stopped",
+   "fr": "il a arrêté"
+  },
+  "future": {
+   "en": "he will stop",
+   "fr": "il arrêtera"
+  },
+  "participle": {
+   "en": "stopped",
+   "fr": "arrêté"
+  }
+ },
+ {
+  "id": "a2:1405",
+  "infinitive": {
+   "en": "study",
+   "fr": "étudier"
+  },
+  "present": {
+   "en": "I study · he studies",
+   "fr": "j'étudie · il étudie"
+  },
+  "continuous": {
+   "en": "he is studying",
+   "fr": "il étudie en ce moment"
+  },
+  "past": {
+   "en": "he studied",
+   "fr": "il étudia"
+  },
+  "perfect": {
+   "en": "he has studied",
+   "fr": "il a étudié"
+  },
+  "future": {
+   "en": "he will study",
+   "fr": "il étudiera"
+  },
+  "participle": {
+   "en": "studied",
+   "fr": "étudié"
+  }
+ },
+ {
+  "id": "a1:492",
+  "infinitive": {
+   "en": "talk",
+   "fr": "parler"
+  },
+  "present": {
+   "en": "I talk · he talks",
+   "fr": "je parle · il parle"
+  },
+  "continuous": {
+   "en": "he is talking",
+   "fr": "il parle en ce moment"
+  },
+  "past": {
+   "en": "he talked",
+   "fr": "il parla"
+  },
+  "perfect": {
+   "en": "he has talked",
+   "fr": "il a parlé"
+  },
+  "future": {
+   "en": "he will talk",
+   "fr": "il parlera"
+  },
+  "participle": {
+   "en": "talked",
+   "fr": "parlé"
+  }
+ },
+ {
+  "id": "a1:515",
+  "infinitive": {
+   "en": "taste",
+   "fr": "goûter • avoir le goût de"
+  },
+  "present": {
+   "en": "I taste · he tastes",
+   "fr": "je goûte · il goûte"
+  },
+  "continuous": {
+   "en": "he is tasting",
+   "fr": "il goûte en ce moment"
+  },
+  "past": {
+   "en": "he tasted",
+   "fr": "il goûta"
+  },
+  "perfect": {
+   "en": "he has tasted",
+   "fr": "il a goûté"
+  },
+  "future": {
+   "en": "he will taste",
+   "fr": "il goûtera"
+  },
+  "participle": {
+   "en": "tasted",
+   "fr": "goûté"
+  }
+ },
+ {
+  "id": "a1:127",
+  "infinitive": {
+   "en": "thank",
+   "fr": "remercier"
+  },
+  "present": {
+   "en": "I thank · he thanks",
+   "fr": "je remercie · il remercie"
+  },
+  "continuous": {
+   "en": "he is thanking",
+   "fr": "il remercie en ce moment"
+  },
+  "past": {
+   "en": "he thanked",
+   "fr": "il remercia"
+  },
+  "perfect": {
+   "en": "he has thanked",
+   "fr": "il a remercié"
+  },
+  "future": {
+   "en": "he will thank",
+   "fr": "il remerciera"
+  },
+  "participle": {
+   "en": "thanked",
+   "fr": "remercié"
+  }
+ },
+ {
+  "id": "a2:1148",
+  "infinitive": {
+   "en": "travel",
+   "fr": "voyager"
+  },
+  "present": {
+   "en": "I travel · he travels",
+   "fr": "je voyage · il voyage"
+  },
+  "continuous": {
+   "en": "he is travelling",
+   "fr": "il voyage en ce moment"
+  },
+  "past": {
+   "en": "he travelled",
+   "fr": "il voyagea"
+  },
+  "perfect": {
+   "en": "he has travelled",
+   "fr": "il a voyagé"
+  },
+  "future": {
+   "en": "he will travel",
+   "fr": "il voyagera"
+  },
+  "participle": {
+   "en": "travelled",
+   "fr": "voyagé"
+  }
+ },
+ {
+  "id": "a1:622",
+  "infinitive": {
+   "en": "try",
+   "fr": "essayer"
+  },
+  "present": {
+   "en": "I try · he tries",
+   "fr": "j'essaie · il essaie"
+  },
+  "continuous": {
+   "en": "he is trying",
+   "fr": "il essaie en ce moment"
+  },
+  "past": {
+   "en": "he tried",
+   "fr": "il essaya"
+  },
+  "perfect": {
+   "en": "he has tried",
+   "fr": "il a essayé"
+  },
+  "future": {
+   "en": "he will try",
+   "fr": "il essaiera"
+  },
+  "participle": {
+   "en": "tried",
+   "fr": "essayé"
+  }
+ },
+ {
+  "id": "a1:83",
+  "infinitive": {
+   "en": "use",
+   "fr": "utiliser"
+  },
+  "present": {
+   "en": "I use · he uses",
+   "fr": "j'utilise · il utilise"
+  },
+  "continuous": {
+   "en": "he is using",
+   "fr": "il utilise en ce moment"
+  },
+  "past": {
+   "en": "he used",
+   "fr": "il utilisa"
+  },
+  "perfect": {
+   "en": "he has used",
+   "fr": "il a utilisé"
+  },
+  "future": {
+   "en": "he will use",
+   "fr": "il utilisera"
+  },
+  "participle": {
+   "en": "used",
+   "fr": "utilisé"
+  }
+ },
+ {
+  "id": "a1:89",
+  "infinitive": {
+   "en": "visit",
+   "fr": "visiter • rendre visite à"
+  },
+  "present": {
+   "en": "I visit · he visits",
+   "fr": "je visite · il visite"
+  },
+  "continuous": {
+   "en": "he is visiting",
+   "fr": "il visite en ce moment"
+  },
+  "past": {
+   "en": "he visited",
+   "fr": "il visita"
+  },
+  "perfect": {
+   "en": "he has visited",
+   "fr": "il a visité"
+  },
+  "future": {
+   "en": "he will visit",
+   "fr": "il visitera"
+  },
+  "participle": {
+   "en": "visited",
+   "fr": "visité"
+  }
+ },
+ {
+  "id": "a1:642",
+  "infinitive": {
+   "en": "wait",
+   "fr": "attendre"
+  },
+  "present": {
+   "en": "I wait · he waits",
+   "fr": "j'attends · il attend"
+  },
+  "continuous": {
+   "en": "he is waiting",
+   "fr": "il attend en ce moment"
+  },
+  "past": {
+   "en": "he waited",
+   "fr": "il attendit"
+  },
+  "perfect": {
+   "en": "he has waited",
+   "fr": "il a attendu"
+  },
+  "future": {
+   "en": "he will wait",
+   "fr": "il attendra"
+  },
+  "participle": {
+   "en": "waited",
+   "fr": "attendu"
+  }
+ },
+ {
+  "id": "a1:413",
+  "infinitive": {
+   "en": "want",
+   "fr": "vouloir"
+  },
+  "present": {
+   "en": "I want · he wants",
+   "fr": "je veux · il veut"
+  },
+  "continuous": {
+   "en": "",
+   "fr": ""
+  },
+  "past": {
+   "en": "he wanted",
+   "fr": "il voulut"
+  },
+  "perfect": {
+   "en": "he has wanted",
+   "fr": "il a voulu"
+  },
+  "future": {
+   "en": "he will want",
+   "fr": "il voudra"
+  },
+  "participle": {
+   "en": "wanted",
+   "fr": "voulu"
+  }
+ },
+ {
+  "id": "a1:645",
+  "infinitive": {
+   "en": "wash",
+   "fr": "laver"
+  },
+  "present": {
+   "en": "I wash · he washes",
+   "fr": "je lave · il lave"
+  },
+  "continuous": {
+   "en": "he is washing",
+   "fr": "il lave en ce moment"
+  },
+  "past": {
+   "en": "he washed",
+   "fr": "il lava"
+  },
+  "perfect": {
+   "en": "he has washed",
+   "fr": "il a lavé"
+  },
+  "future": {
+   "en": "he will wash",
+   "fr": "il lavera"
+  },
+  "participle": {
+   "en": "washed",
+   "fr": "lavé"
+  }
+ },
+ {
+  "id": "a1:43",
+  "infinitive": {
+   "en": "work",
+   "fr": "travailler"
+  },
+  "present": {
+   "en": "I work · he works",
+   "fr": "je travaille · il travaille"
+  },
+  "continuous": {
+   "en": "he is working",
+   "fr": "il travaille en ce moment"
+  },
+  "past": {
+   "en": "he worked",
+   "fr": "il travailla"
+  },
+  "perfect": {
+   "en": "he has worked",
+   "fr": "il a travaillé"
+  },
+  "future": {
+   "en": "he will work",
+   "fr": "il travaillera"
+  },
+  "participle": {
+   "en": "worked",
+   "fr": "travaillé"
+  }
+ }
+]
