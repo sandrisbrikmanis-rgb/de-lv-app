@@ -10548,7 +10548,7 @@ const B1_WORDS = [
       "explanation": [
         "Perusajatus: bestimmen tarkoittaa määrätä, päättää, ratkaista, millainen jonkin pitää olla, tai myös määrittää, mikä jokin on. Se on erottamaton; perfekti: hat bestimmt. Sen jälkeen tulee akkusatiivi.",
         "Esimerkkejä: einen Termin bestimmen (määrätä ajankohta), die Regeln bestimmen (määrätä säännöt), eine Pflanze bestimmen (määrittää kasvi), über etwas bestimmen (määrätä jostakin, päättää jostakin).",
-        "Partisiippi bestimmt tarkoittaa adverbina varmasti: Ich komme bestimmt. Adjektiivina se tarkoittaa tietty: ein bestimmter Artikel."
+        "Partisiippi bestimmt tarkoittaa adverbina varmasti: Ich komme bestimmt. Adjektiivina se tarkoittaa tiettyä: ein bestimmter Artikel."
       ],
       "examples": [
         {
@@ -11008,7 +11008,7 @@ const B1_WORDS = [
       "translation": "liikuttaa",
       "explanation": [
         "Perusajatus: bewegen tarkoittaa liikuttaa — saada jokin siirtymään tai muuttamaan asentoaan: den Arm bewegen, einen Stein bewegen. Refleksiivisenä sich bewegen tarkoittaa liikkua. Tässä merkityksessä verbi on säännöllinen: bewegt, bewegte, hat bewegt.",
-        "Kuvaannollisesti bewegen tarkoittaa myös koskettaa, liikuttaa tunteita: Die Geschichte bewegt mich (tarina koskettaa minua). Partisiippi bewegt adjektiivina tarkoittaa liikuttunut, myös levoton tai tapahtumarikas (ein bewegtes Leben).",
+        "Kuvaannollisesti bewegen tarkoittaa myös koskettaa, liikuttaa tunteita: Die Geschichte bewegt mich (tarina koskettaa minua). Partisiippi bewegt adjektiivina tarkoittaa liikuttunutta, myös levotonta tai tapahtumarikasta (ein bewegtes Leben).",
         "On myös vahva verbi bewegen, bewog, hat bewogen = saada joku tekemään jotakin: Was hat dich dazu bewogen? Sitä käytetään pääasiassa kirjakielessä."
       ],
       "examples": [
@@ -11047,7 +11047,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Merkityksessä saada tekemään bewegen on vahva verbi (bewog, bewogen); merkityksessä liikuttaa se on säännöllinen (bewegte, bewegt).",
-        "Bewegt adjektiivina voi tarkoittaa myös tapahtumarikas (bewegtes Leben — tapahtumarikas elämä)."
+        "Bewegt adjektiivina voi tarkoittaa myös tapahtumarikasta (bewegtes Leben — tapahtumarikas elämä)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -11062,7 +11062,7 @@ const B1_WORDS = [
             "liikkua",
             "liikuttaa tunteita",
             "koskettaa minua",
-            "liikuttunut"
+            "liikuttunutta"
           ]
         },
         "examples": [
@@ -12265,7 +12265,7 @@ const B1_WORDS = [
       "explanation": [
         "Perusajatus: bloß tarkoittaa vain, pelkästään — se ilmaisee, että määrä, arvo tai syy on pieni tai rajallinen. Puhekielessä se on lähellä sanaa nur.",
         "Lisäksi bloß tehostaa kysymyksiä ja kehotuksia: Wie konnte das bloß passieren? (Miten ihmeessä niin saattoi käydä?), Lass das bloß! (Anna sen olla!). Näin se ilmaisee huolta tai varoitusta.",
-        "Adjektiivina bloß tarkoittaa paljas: mit bloßen Händen (paljain käsin). Silloin se taipuu kuten tavallinen adjektiivi."
+        "Adjektiivina bloß tarkoittaa paljasta: mit bloßen Händen (paljain käsin). Silloin se taipuu kuten tavallinen adjektiivi."
       ],
       "examples": [
         {
@@ -12313,7 +12313,7 @@ const B1_WORDS = [
           ],
           "purple": [
             "vain",
-            "paljas"
+            "paljasta"
           ],
           "green": [
             "nur"
@@ -17513,7 +17513,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "yksiselitteinen",
       "explanation": [
-        "Perusajatus: eindeutig tarkoittaa yksiselitteinen, selvästi ymmärrettävä, kiistaton. Se kuvaa vastausta, tulosta, todistetta tai sanottua, jolla ei ole kahta merkitystä.",
+        "Perusajatus: eindeutig tarkoittaa yksiselitteistä, selvästi ymmärrettävää, kiistatonta. Se kuvaa vastausta, tulosta, todistetta tai sanottua, jolla ei ole kahta merkitystä.",
         "Sana on sekä adjektiivi että adverbi: eine eindeutige Antwort (yksiselitteinen vastaus), Das war eindeutig ein Fehler (se oli ehdottomasti virhe). Vastakohta on mehrdeutig tai zweideutig – monitulkintainen."
       ],
       "examples": [
@@ -17571,9 +17571,10 @@ const B1_WORDS = [
             "zweideutig"
           ],
           "purple": [
+            "yksiselitteistä",
             "yksiselitteinen",
             "selvästi",
-            "kiistaton"
+            "kiistatonta"
           ]
         },
         "examples": [
@@ -17921,7 +17922,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "yhdentekevä • sama",
       "explanation": [
-        "Perusajatus: einerlei tarkoittaa yhdentekevä – se ei muuta mitään, sillä ei ole väliä. Sana on taipumaton adjektiivi: Das ist mir einerlei. – Se on minulle yhdentekevää.",
+        "Perusajatus: einerlei tarkoittaa yhdentekevää – se ei muuta mitään, sillä ei ole väliä. Sana on taipumaton adjektiivi: Das ist mir einerlei. – Se on minulle yhdentekevää.",
         "Yleisiä rakenteita: Es ist mir einerlei, ob/was/wie … ja einerlei, wo/was/wer … (riippumatta siitä, missä/mitä/kuka …). Puhekielessä käytetään useammin sanaa egal, ja einerlei kuulostaa hieman kirjakieliseltä."
       ],
       "examples": [
@@ -17977,7 +17978,7 @@ const B1_WORDS = [
             "einerlei"
           ],
           "purple": [
-            "yhdentekevä"
+            "yhdentekevää"
           ],
           "green": [
             "egal"
@@ -18687,7 +18688,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "yksivärinen",
       "explanation": [
-        "Perusajatus: einfarbig on adjektiivi, joka tarkoittaa yksivärinen – sellainen, jossa on vain yksi väri eikä kuvioita tai raitoja. Se kuvaa yleensä vaatetta, kangasta, seinää tai muotoilua.",
+        "Perusajatus: einfarbig on adjektiivi, joka tarkoittaa yksiväristä – sellaista, jossa on vain yksi väri eikä kuvioita tai raitoja. Se kuvaa yleensä vaatetta, kangasta, seinää tai muotoilua.",
         "Sana koostuu osista ein- (yksi) + Farbe (väri) + -ig. Vastakohta on mehrfarbig (monivärinen), bunt (kirjava, värikäs) tai gemustert (kuviollinen). Taipuu tavalliseen tapaan: ein einfarbiges Hemd, einfarbige Kleider."
       ],
       "examples": [
@@ -18743,7 +18744,7 @@ const B1_WORDS = [
             "gemustert"
           ],
           "purple": [
-            "yksivärinen"
+            "yksiväristä"
           ]
         },
         "examples": [
@@ -29084,7 +29085,7 @@ const B1_WORDS = [
       "translation": "ilkeä • halpamainen",
       "explanation": [
         "Perusajatus: gemein on adjektiivi, joka kuvaa halpamaista, ilkeää tai pahantahtoista tekoa tai ihmistä. Vertailumuodot: gemeiner, am gemeinsten.",
-        "Puhekielessä sanotaan Das ist gemein!, kun teko on epäreilu tai loukkaava. Harvemmin, lähinnä kirjakielessä, gemein tarkoittaa yhteinen: etwas mit jemandem gemein haben (jollakulla on jotakin yhteistä jonkun kanssa)."
+        "Puhekielessä sanotaan Das ist gemein!, kun teko on epäreilu tai loukkaava. Harvemmin, lähinnä kirjakielessä, gemein tarkoittaa yhteistä: etwas mit jemandem gemein haben (jollakulla on jotakin yhteistä jonkun kanssa)."
       ],
       "examples": [
         {
@@ -29141,7 +29142,7 @@ const B1_WORDS = [
           "purple": [
             "ilkeää",
             "halpamaista",
-            "yhteinen"
+            "yhteistä"
           ]
         },
         "examples": [
@@ -32553,7 +32554,7 @@ const B1_WORDS = [
       "translation": "kasa • läjä",
       "explanation": [
         "Perusajatus: der Haufen on maskuliinisubstantiivi, joka tarkoittaa kasaa — useita esineitä, jotka on kasattu tai heitetty yhteen. Monikko: die Haufen.",
-        "Puhekielessä ein Haufen + substantiivi tarkoittaa paljon, kasa: ein Haufen Arbeit (kasa töitä), ein Haufen Leute (joukko ihmisiä). Sana ei tarkoita siistiä pinoa — sellaisesta käytetään sanaa der Stapel."
+        "Puhekielessä ein Haufen + substantiivi tarkoittaa ”paljon, kasa”: ein Haufen Arbeit (kasa töitä), ein Haufen Leute (joukko ihmisiä). Sana ei tarkoita siistiä pinoa — sellaisesta käytetään sanaa der Stapel."
       ],
       "examples": [
         {
@@ -38675,7 +38676,7 @@ const B1_WORDS = [
       "translation": "niukka • täpärä",
       "explanation": [
         "Perusajatus: knapp on sekä adjektiivi että adverbi. Ajasta, rahasta tai varastoista puhuttaessa se tarkoittaa, että jotakin on liian vähän, niukasti: Die Zeit ist knapp.",
-        "Adverbina knapp tarkoittaa täpärästi, pienellä erolla (knapp gewinnen) tai vajaa (knapp zwei Stunden). Vaatteista puhuttaessa se tarkoittaa liian tiukka, liian pieni.",
+        "Adverbina knapp tarkoittaa täpärästi, pienellä erolla (knapp gewinnen) tai vajaata (knapp zwei Stunden). Vaatteista puhuttaessa se tarkoittaa liian tiukkaa, liian pientä.",
         "Vertailumuodot: knapp, knapper, am knappsten. Substantiivin edellä se taipuu: ein knapper Sieg, knappe Kassen."
       ],
       "examples": [
@@ -38736,7 +38737,7 @@ const B1_WORDS = [
           "purple": [
             "vähän",
             "niukasti",
-            "vajaa",
+            "vajaata",
             "täpärästi"
           ]
         },

@@ -712,7 +712,7 @@ const A1_WORDS = [
         },
         {
           "de": "Ab 18 Uhr ist das Büro geschlossen.",
-          "lv": "Kello 18 alkaen toimisto on suljettu."
+          "lv": "Kello 18 alkaen toimisto on suljettuna."
         },
         {
           "de": "Ab wann hast du frei?",
@@ -18026,7 +18026,7 @@ const A1_WORDS = [
       "layout": "standardStudy",
       "translation": "pitää • haluta",
       "explanation": [
-        "Perusajatus: mögen tarkoittaa “pitää jostakin, tykätä”, kun puhutaan ihmisistä, ruoasta, musiikista tai asioista: Ich mag Musik — pidän musiikista. Saksan lauseessa se, josta pidetään, on akkusatiiviobjekti, ja se, joka pitää, on lauseen subjekti: Ich mag dich.",
+        "Perusajatus: mögen tarkoittaa “pitää jostakin”, kun puhutaan ihmisistä, ruoasta, musiikista tai asioista: Ich mag Musik — pidän musiikista. Saksan lauseessa se, josta pidetään, on akkusatiiviobjekti, ja se, joka pitää, on lauseen subjekti: Ich mag dich.",
         "Muodot: ich mag, du magst, er/sie/es mag, wir mögen, ihr mögt, sie mögen; mochte, hat gemocht. Se on modaaliverbi, mutta esiintyy usein yksinään akkusatiivin kanssa.",
         "Kohteliaaseen pyyntöön käytetään muotoa möchte: Ich möchte einen Kaffee — haluaisin kahvin (muodostettu verbistä mögen, mutta käytetään omana muotonaan)."
       ],
@@ -21789,7 +21789,7 @@ const A1_WORDS = [
       "translation": "katsoa",
       "explanation": [
         "Perusajatus: schauen tarkoittaa ”katsoa, vilkaista” — suunnata katse johonkin: Wir schauen aus dem Fenster. Etelä-Saksassa, Itävallassa ja Sveitsissä se on hyvin yleinen; pohjoisessa käytetään useammin sanoja gucken tai sehen.",
-        "Taivutusmuodot: schaut, schaute, hat geschaut. Usein prepositioiden kanssa: auf + akkusatiivi (Er schaut auf die Uhr), aus dem Fenster (ikkunasta), nach + datiivi (Sie schaut nach dem Kind — hän katsoo lapsen perään). Imperatiivi: Schau mal! — Katsopa!",
+        "Taivutusmuodot: schaut, schaute, hat geschaut. Usein prepositioiden kanssa: auf + akkusatiivi (Er schaut auf die Uhr), aus dem Fenster (ikkunasta), nach + datiivi (Sie schaut nach dem Kind — hän huolehtii lapsesta). Imperatiivi: Schau mal! — Katsopa!",
         "Ilmaus Ich schaue fern (verbistä fernschauen — Etelä-Saksassa ja Itävallassa; muualla fernsehen) tarkoittaa ”katson televisiota”."
       ],
       "examples": [
@@ -21811,7 +21811,7 @@ const A1_WORDS = [
         },
         {
           "de": "Sie schaut nach dem Kind.",
-          "lv": "Hän katsoo lapsen perään."
+          "lv": "Hän huolehtii lapsesta."
         }
       ],
       "comparison": [
@@ -21854,7 +21854,7 @@ const A1_WORDS = [
           "purple": [
             "katsoa",
             "vilkaista",
-            "katsoo"
+            "huolehtii"
           ],
           "green": [
             "sehen"
@@ -21917,7 +21917,7 @@ const A1_WORDS = [
             },
             "lv": {
               "purple": [
-                "katsoo"
+                "huolehtii"
               ]
             }
           }
@@ -23442,7 +23442,7 @@ const A1_WORDS = [
       "layout": "standardStudy",
       "translation": "turvallinen • varmasti",
       "explanation": [
-        "Perusajatus: sicher on adjektiivi ja adverbi. Adjektiivina se tarkoittaa turvallinen (vaaraton: ein sicherer Weg) tai varma (Ich bin sicher). Adverbina se tarkoittaa varmasti tai tietysti: Er kommt sicher.",
+        "Perusajatus: sicher on adjektiivi ja adverbi. Adjektiivina se tarkoittaa turvallista (vaaraton: ein sicherer Weg) tai varmaa (Ich bin sicher). Adverbina se tarkoittaa varmasti tai tietysti: Er kommt sicher.",
         "Ilmaus sich (Dat) sicher sein tarkoittaa olla varma: Ich bin mir sicher. Vertailumuodot: sicherer, am sichersten; substantiivi on die Sicherheit.",
         "Sicher voi olla myös yksinään vastauksena: Sicher! — Tietysti!"
       ],
@@ -23503,7 +23503,8 @@ const A1_WORDS = [
             "Sicherheit"
           ],
           "purple": [
-            "turvallinen",
+            "turvallista",
+            "varmaa",
             "varma",
             "varmasti",
             "tietysti"
