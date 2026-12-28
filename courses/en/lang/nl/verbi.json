@@ -1,0 +1,5985 @@
+[
+ {
+  "id": "a1:542",
+  "infinitive": {
+   "en": "be",
+   "nl": "zijn"
+  },
+  "present": {
+   "en": "I am · he is",
+   "nl": "ik ben · hij is"
+  },
+  "continuous": {
+   "en": "he is being",
+   "nl": "hij is nu"
+  },
+  "past": {
+   "en": "he was",
+   "nl": "hij was"
+  },
+  "perfect": {
+   "en": "he has been",
+   "nl": "hij is geweest"
+  },
+  "future": {
+   "en": "he will be",
+   "nl": "hij zal zijn"
+  },
+  "participle": {
+   "en": "been",
+   "nl": "geweest"
+  }
+ },
+ {
+  "id": "a1:261",
+  "infinitive": {
+   "en": "have",
+   "nl": "hebben"
+  },
+  "present": {
+   "en": "I have · he has",
+   "nl": "ik heb · hij heeft"
+  },
+  "continuous": {
+   "en": "he is having",
+   "nl": "hij heeft nu"
+  },
+  "past": {
+   "en": "he had",
+   "nl": "hij had"
+  },
+  "perfect": {
+   "en": "he has had",
+   "nl": "hij heeft gehad"
+  },
+  "future": {
+   "en": "he will have",
+   "nl": "hij zal hebben"
+  },
+  "participle": {
+   "en": "had",
+   "nl": "gehad"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "do",
+   "nl": "doen • maken"
+  },
+  "present": {
+   "en": "I do · he does",
+   "nl": "ik doe · hij doet"
+  },
+  "continuous": {
+   "en": "he is doing",
+   "nl": "hij doet nu"
+  },
+  "past": {
+   "en": "he did",
+   "nl": "hij deed"
+  },
+  "perfect": {
+   "en": "he has done",
+   "nl": "hij heeft gedaan"
+  },
+  "future": {
+   "en": "he will do",
+   "nl": "hij zal doen"
+  },
+  "participle": {
+   "en": "done",
+   "nl": "gedaan"
+  }
+ },
+ {
+  "id": "a1:319",
+  "infinitive": {
+   "en": "can",
+   "nl": "kunnen"
+  },
+  "present": {
+   "en": "I can · he can",
+   "nl": "ik kan · hij kan"
+  },
+  "continuous": {
+   "en": "",
+   "nl": ""
+  },
+  "past": {
+   "en": "he could",
+   "nl": "hij kon"
+  },
+  "perfect": {
+   "en": "he has been able to",
+   "nl": "hij heeft gekund"
+  },
+  "future": {
+   "en": "he will be able to",
+   "nl": "hij zal kunnen"
+  },
+  "participle": {
+   "en": "",
+   "nl": ""
+  }
+ },
+ {
+  "id": "a1:423",
+  "infinitive": {
+   "en": "must",
+   "nl": "moeten"
+  },
+  "present": {
+   "en": "I must · he must",
+   "nl": "ik moet · hij moet"
+  },
+  "continuous": {
+   "en": "",
+   "nl": ""
+  },
+  "past": {
+   "en": "he had to",
+   "nl": "hij moest"
+  },
+  "perfect": {
+   "en": "he has had to",
+   "nl": "hij heeft gemoeten"
+  },
+  "future": {
+   "en": "he will have to",
+   "nl": "hij zal moeten"
+  },
+  "participle": {
+   "en": "",
+   "nl": ""
+  }
+ },
+ {
+  "id": "a1:564",
+  "infinitive": {
+   "en": "should",
+   "nl": "zouden moeten • behoren"
+  },
+  "present": {
+   "en": "I should · he should",
+   "nl": "ik zou moeten · hij zou moeten"
+  },
+  "continuous": {
+   "en": "",
+   "nl": ""
+  },
+  "past": {
+   "en": "he should have (+ participle)",
+   "nl": "hij had moeten (+ infinitief)"
+  },
+  "perfect": {
+   "en": "",
+   "nl": ""
+  },
+  "future": {
+   "en": "",
+   "nl": ""
+  },
+  "participle": {
+   "en": "",
+   "nl": ""
+  }
+ },
+ {
+  "id": "a2:125",
+  "infinitive": {
+   "en": "arise",
+   "nl": "ontstaan • opkomen"
+  },
+  "present": {
+   "en": "it arises",
+   "nl": "het ontstaat"
+  },
+  "continuous": {
+   "en": "it is arising",
+   "nl": "het ontstaat nu"
+  },
+  "past": {
+   "en": "it arose",
+   "nl": "het ontstond"
+  },
+  "perfect": {
+   "en": "it has arisen",
+   "nl": "het is ontstaan"
+  },
+  "future": {
+   "en": "it will arise",
+   "nl": "het zal ontstaan"
+  },
+  "participle": {
+   "en": "arisen",
+   "nl": "ontstaan"
+  }
+ },
+ {
+  "id": "b2:717",
+  "infinitive": {
+   "en": "bear",
+   "nl": "verdragen • uithouden"
+  },
+  "present": {
+   "en": "I bear · he bears",
+   "nl": "ik verdraag · hij verdraagt"
+  },
+  "continuous": {
+   "en": "he is bearing",
+   "nl": "hij verdraagt nu"
+  },
+  "past": {
+   "en": "he bore",
+   "nl": "hij verdroeg"
+  },
+  "perfect": {
+   "en": "he has borne",
+   "nl": "hij heeft verdragen"
+  },
+  "future": {
+   "en": "he will bear",
+   "nl": "hij zal verdragen"
+  },
+  "participle": {
+   "en": "borne",
+   "nl": "verdragen"
+  }
+ },
+ {
+  "id": "b1:2178",
+  "infinitive": {
+   "en": "beat",
+   "nl": "slaan • afranselen"
+  },
+  "present": {
+   "en": "I beat · he beats",
+   "nl": "ik sla · hij slaat"
+  },
+  "continuous": {
+   "en": "he is beating",
+   "nl": "hij slaat nu"
+  },
+  "past": {
+   "en": "he beat",
+   "nl": "hij sloeg"
+  },
+  "perfect": {
+   "en": "he has beaten",
+   "nl": "hij heeft geslagen"
+  },
+  "future": {
+   "en": "he will beat",
+   "nl": "hij zal slaan"
+  },
+  "participle": {
+   "en": "beaten",
+   "nl": "geslagen"
+  }
+ },
+ {
+  "id": "a1:657",
+  "infinitive": {
+   "en": "become",
+   "nl": "worden"
+  },
+  "present": {
+   "en": "I become · he becomes",
+   "nl": "ik word · hij wordt"
+  },
+  "continuous": {
+   "en": "he is becoming",
+   "nl": "hij wordt nu"
+  },
+  "past": {
+   "en": "he became",
+   "nl": "hij werd"
+  },
+  "perfect": {
+   "en": "he has become",
+   "nl": "hij is geworden"
+  },
+  "future": {
+   "en": "he will become",
+   "nl": "hij zal worden"
+  },
+  "participle": {
+   "en": "become",
+   "nl": "geworden"
+  }
+ },
+ {
+  "id": "a1:77",
+  "infinitive": {
+   "en": "begin",
+   "nl": "beginnen"
+  },
+  "present": {
+   "en": "I begin · he begins",
+   "nl": "ik begin · hij begint"
+  },
+  "continuous": {
+   "en": "he is beginning",
+   "nl": "hij begint nu"
+  },
+  "past": {
+   "en": "he began",
+   "nl": "hij begon"
+  },
+  "perfect": {
+   "en": "he has begun",
+   "nl": "hij is begonnen"
+  },
+  "future": {
+   "en": "he will begin",
+   "nl": "hij zal beginnen"
+  },
+  "participle": {
+   "en": "begun",
+   "nl": "begonnen"
+  }
+ },
+ {
+  "id": "b1:440",
+  "infinitive": {
+   "en": "bend",
+   "nl": "buigen"
+  },
+  "present": {
+   "en": "I bend · he bends",
+   "nl": "ik buig · hij buigt"
+  },
+  "continuous": {
+   "en": "he is bending",
+   "nl": "hij buigt nu"
+  },
+  "past": {
+   "en": "he bent",
+   "nl": "hij boog"
+  },
+  "perfect": {
+   "en": "he has bent",
+   "nl": "hij heeft gebogen"
+  },
+  "future": {
+   "en": "he will bend",
+   "nl": "hij zal buigen"
+  },
+  "participle": {
+   "en": "bent",
+   "nl": "gebogen"
+  }
+ },
+ {
+  "id": "b1:3246",
+  "infinitive": {
+   "en": "bet",
+   "nl": "wedden"
+  },
+  "present": {
+   "en": "I bet · he bets",
+   "nl": "ik wed · hij wedt"
+  },
+  "continuous": {
+   "en": "he is betting",
+   "nl": "hij wedt nu"
+  },
+  "past": {
+   "en": "he bet",
+   "nl": "hij wedde"
+  },
+  "perfect": {
+   "en": "he has bet",
+   "nl": "hij heeft gewed"
+  },
+  "future": {
+   "en": "he will bet",
+   "nl": "hij zal wedden"
+  },
+  "participle": {
+   "en": "bet",
+   "nl": "gewed"
+  }
+ },
+ {
+  "id": "b2:2381",
+  "infinitive": {
+   "en": "bind",
+   "nl": "binden • vastbinden"
+  },
+  "present": {
+   "en": "I bind · he binds",
+   "nl": "ik bind · hij bindt"
+  },
+  "continuous": {
+   "en": "he is binding",
+   "nl": "hij bindt nu"
+  },
+  "past": {
+   "en": "he bound",
+   "nl": "hij bond"
+  },
+  "perfect": {
+   "en": "he has bound",
+   "nl": "hij heeft gebonden"
+  },
+  "future": {
+   "en": "he will bind",
+   "nl": "hij zal binden"
+  },
+  "participle": {
+   "en": "bound",
+   "nl": "gebonden"
+  }
+ },
+ {
+  "id": "a2:223",
+  "infinitive": {
+   "en": "bite",
+   "nl": "bijten"
+  },
+  "present": {
+   "en": "I bite · he bites",
+   "nl": "ik bijt · hij bijt"
+  },
+  "continuous": {
+   "en": "he is biting",
+   "nl": "hij bijt nu"
+  },
+  "past": {
+   "en": "he bit",
+   "nl": "hij beet"
+  },
+  "perfect": {
+   "en": "he has bitten",
+   "nl": "hij heeft gebeten"
+  },
+  "future": {
+   "en": "he will bite",
+   "nl": "hij zal bijten"
+  },
+  "participle": {
+   "en": "bitten",
+   "nl": "gebeten"
+  }
+ },
+ {
+  "id": "a2:271",
+  "infinitive": {
+   "en": "bleed",
+   "nl": "bloeden"
+  },
+  "present": {
+   "en": "I bleed · he bleeds",
+   "nl": "ik bloed · hij bloedt"
+  },
+  "continuous": {
+   "en": "he is bleeding",
+   "nl": "hij bloedt nu"
+  },
+  "past": {
+   "en": "he bled",
+   "nl": "hij bloedde"
+  },
+  "perfect": {
+   "en": "he has bled",
+   "nl": "hij heeft gebloed"
+  },
+  "future": {
+   "en": "he will bleed",
+   "nl": "hij zal bloeden"
+  },
+  "participle": {
+   "en": "bled",
+   "nl": "gebloed"
+  }
+ },
+ {
+  "id": "a2:259",
+  "infinitive": {
+   "en": "blow",
+   "nl": "blazen • waaien"
+  },
+  "present": {
+   "en": "I blow · he blows",
+   "nl": "ik blaas · hij blaast"
+  },
+  "continuous": {
+   "en": "he is blowing",
+   "nl": "hij blaast nu"
+  },
+  "past": {
+   "en": "he blew",
+   "nl": "hij blies"
+  },
+  "perfect": {
+   "en": "he has blown",
+   "nl": "hij heeft geblazen"
+  },
+  "future": {
+   "en": "he will blow",
+   "nl": "hij zal blazen"
+  },
+  "participle": {
+   "en": "blown",
+   "nl": "geblazen"
+  }
+ },
+ {
+  "id": "a2:763",
+  "infinitive": {
+   "en": "break",
+   "nl": "breken • kapotgaan"
+  },
+  "present": {
+   "en": "I break · he breaks",
+   "nl": "ik breek · hij breekt"
+  },
+  "continuous": {
+   "en": "he is breaking",
+   "nl": "hij breekt nu"
+  },
+  "past": {
+   "en": "he broke",
+   "nl": "hij brak"
+  },
+  "perfect": {
+   "en": "he has broken",
+   "nl": "hij heeft gebroken"
+  },
+  "future": {
+   "en": "he will break",
+   "nl": "hij zal breken"
+  },
+  "participle": {
+   "en": "broken",
+   "nl": "gebroken"
+  }
+ },
+ {
+  "id": "b2:1921",
+  "infinitive": {
+   "en": "breed",
+   "nl": "fokken • zich voortplanten"
+  },
+  "present": {
+   "en": "I breed · he breeds",
+   "nl": "ik fok · hij fokt"
+  },
+  "continuous": {
+   "en": "he is breeding",
+   "nl": "hij fokt nu"
+  },
+  "past": {
+   "en": "he bred",
+   "nl": "hij fokte"
+  },
+  "perfect": {
+   "en": "he has bred",
+   "nl": "hij heeft gefokt"
+  },
+  "future": {
+   "en": "he will breed",
+   "nl": "hij zal fokken"
+  },
+  "participle": {
+   "en": "bred",
+   "nl": "gefokt"
+  }
+ },
+ {
+  "id": "a1:111",
+  "infinitive": {
+   "en": "bring",
+   "nl": "brengen"
+  },
+  "present": {
+   "en": "I bring · he brings",
+   "nl": "ik breng · hij brengt"
+  },
+  "continuous": {
+   "en": "he is bringing",
+   "nl": "hij brengt nu"
+  },
+  "past": {
+   "en": "he brought",
+   "nl": "hij bracht"
+  },
+  "perfect": {
+   "en": "he has brought",
+   "nl": "hij heeft gebracht"
+  },
+  "future": {
+   "en": "he will bring",
+   "nl": "hij zal brengen"
+  },
+  "participle": {
+   "en": "brought",
+   "nl": "gebracht"
+  }
+ },
+ {
+  "id": "a2:206",
+  "infinitive": {
+   "en": "build",
+   "nl": "bouwen"
+  },
+  "present": {
+   "en": "I build · he builds",
+   "nl": "ik bouw · hij bouwt"
+  },
+  "continuous": {
+   "en": "he is building",
+   "nl": "hij bouwt nu"
+  },
+  "past": {
+   "en": "he built",
+   "nl": "hij bouwde"
+  },
+  "perfect": {
+   "en": "he has built",
+   "nl": "hij heeft gebouwd"
+  },
+  "future": {
+   "en": "he will build",
+   "nl": "hij zal bouwen"
+  },
+  "participle": {
+   "en": "built",
+   "nl": "gebouwd"
+  }
+ },
+ {
+  "id": "a2:289",
+  "infinitive": {
+   "en": "burn",
+   "nl": "branden • verbranden"
+  },
+  "present": {
+   "en": "I burn · he burns",
+   "nl": "ik brand · hij brandt"
+  },
+  "continuous": {
+   "en": "he is burning",
+   "nl": "hij brandt nu"
+  },
+  "past": {
+   "en": "he burnt / burned",
+   "nl": "hij brandde"
+  },
+  "perfect": {
+   "en": "he has burnt / burned",
+   "nl": "hij heeft gebrand"
+  },
+  "future": {
+   "en": "he will burn",
+   "nl": "hij zal branden"
+  },
+  "participle": {
+   "en": "burnt / burned",
+   "nl": "gebrand"
+  }
+ },
+ {
+  "id": "b1:2122",
+  "infinitive": {
+   "en": "burst",
+   "nl": "barsten • knappen"
+  },
+  "present": {
+   "en": "it bursts",
+   "nl": "het barst"
+  },
+  "continuous": {
+   "en": "it is bursting",
+   "nl": "het barst nu"
+  },
+  "past": {
+   "en": "it burst",
+   "nl": "het barstte"
+  },
+  "perfect": {
+   "en": "it has burst",
+   "nl": "het is gebarsten"
+  },
+  "future": {
+   "en": "it will burst",
+   "nl": "het zal barsten"
+  },
+  "participle": {
+   "en": "burst",
+   "nl": "gebarsten"
+  }
+ },
+ {
+  "id": "a1:307",
+  "infinitive": {
+   "en": "buy",
+   "nl": "kopen"
+  },
+  "present": {
+   "en": "I buy · he buys",
+   "nl": "ik koop · hij koopt"
+  },
+  "continuous": {
+   "en": "he is buying",
+   "nl": "hij koopt nu"
+  },
+  "past": {
+   "en": "he bought",
+   "nl": "hij kocht"
+  },
+  "perfect": {
+   "en": "he has bought",
+   "nl": "hij heeft gekocht"
+  },
+  "future": {
+   "en": "he will buy",
+   "nl": "hij zal kopen"
+  },
+  "participle": {
+   "en": "bought",
+   "nl": "gekocht"
+  }
+ },
+ {
+  "id": "a2:460",
+  "infinitive": {
+   "en": "catch",
+   "nl": "vangen"
+  },
+  "present": {
+   "en": "I catch · he catches",
+   "nl": "ik vang · hij vangt"
+  },
+  "continuous": {
+   "en": "he is catching",
+   "nl": "hij vangt nu"
+  },
+  "past": {
+   "en": "he caught",
+   "nl": "hij ving"
+  },
+  "perfect": {
+   "en": "he has caught",
+   "nl": "hij heeft gevangen"
+  },
+  "future": {
+   "en": "he will catch",
+   "nl": "hij zal vangen"
+  },
+  "participle": {
+   "en": "caught",
+   "nl": "gevangen"
+  }
+ },
+ {
+  "id": "a2:1549",
+  "infinitive": {
+   "en": "choose",
+   "nl": "kiezen"
+  },
+  "present": {
+   "en": "I choose · he chooses",
+   "nl": "ik kies · hij kiest"
+  },
+  "continuous": {
+   "en": "he is choosing",
+   "nl": "hij kiest nu"
+  },
+  "past": {
+   "en": "he chose",
+   "nl": "hij koos"
+  },
+  "perfect": {
+   "en": "he has chosen",
+   "nl": "hij heeft gekozen"
+  },
+  "future": {
+   "en": "he will choose",
+   "nl": "hij zal kiezen"
+  },
+  "participle": {
+   "en": "chosen",
+   "nl": "gekozen"
+  }
+ },
+ {
+  "id": "b2:2697",
+  "infinitive": {
+   "en": "cling",
+   "nl": "zich vastklampen"
+  },
+  "present": {
+   "en": "I cling · he clings",
+   "nl": "ik klamp me vast · hij klampt zich vast"
+  },
+  "continuous": {
+   "en": "he is clinging",
+   "nl": "hij klampt zich nu vast"
+  },
+  "past": {
+   "en": "he clung",
+   "nl": "hij klampte zich vast"
+  },
+  "perfect": {
+   "en": "he has clung",
+   "nl": "hij heeft zich vastgeklampt"
+  },
+  "future": {
+   "en": "he will cling",
+   "nl": "hij zal zich vastklampen"
+  },
+  "participle": {
+   "en": "clung",
+   "nl": "zich vastgeklampt"
+  }
+ },
+ {
+  "id": "a1:318",
+  "infinitive": {
+   "en": "come",
+   "nl": "komen"
+  },
+  "present": {
+   "en": "I come · he comes",
+   "nl": "ik kom · hij komt"
+  },
+  "continuous": {
+   "en": "he is coming",
+   "nl": "hij komt nu"
+  },
+  "past": {
+   "en": "he came",
+   "nl": "hij kwam"
+  },
+  "perfect": {
+   "en": "he has come",
+   "nl": "hij is gekomen"
+  },
+  "future": {
+   "en": "he will come",
+   "nl": "hij zal komen"
+  },
+  "participle": {
+   "en": "come",
+   "nl": "gekomen"
+  }
+ },
+ {
+  "id": "a1:320",
+  "infinitive": {
+   "en": "cost",
+   "nl": "kosten"
+  },
+  "present": {
+   "en": "it costs",
+   "nl": "het kost"
+  },
+  "continuous": {
+   "en": "",
+   "nl": ""
+  },
+  "past": {
+   "en": "it cost",
+   "nl": "het kostte"
+  },
+  "perfect": {
+   "en": "it has cost",
+   "nl": "het heeft gekost"
+  },
+  "future": {
+   "en": "it will cost",
+   "nl": "het zal kosten"
+  },
+  "participle": {
+   "en": "cost",
+   "nl": "gekost"
+  }
+ },
+ {
+  "id": "a2:1241",
+  "infinitive": {
+   "en": "cut",
+   "nl": "snijden • knippen"
+  },
+  "present": {
+   "en": "I cut · he cuts",
+   "nl": "ik snijd · hij snijdt"
+  },
+  "continuous": {
+   "en": "he is cutting",
+   "nl": "hij snijdt nu"
+  },
+  "past": {
+   "en": "he cut",
+   "nl": "hij sneed"
+  },
+  "perfect": {
+   "en": "he has cut",
+   "nl": "hij heeft gesneden"
+  },
+  "future": {
+   "en": "he will cut",
+   "nl": "hij zal snijden"
+  },
+  "participle": {
+   "en": "cut",
+   "nl": "gesneden"
+  }
+ },
+ {
+  "id": "a2:600",
+  "infinitive": {
+   "en": "dig",
+   "nl": "graven"
+  },
+  "present": {
+   "en": "I dig · he digs",
+   "nl": "ik graaf · hij graaft"
+  },
+  "continuous": {
+   "en": "he is digging",
+   "nl": "hij graaft nu"
+  },
+  "past": {
+   "en": "he dug",
+   "nl": "hij groef"
+  },
+  "perfect": {
+   "en": "he has dug",
+   "nl": "hij heeft gegraven"
+  },
+  "future": {
+   "en": "he will dig",
+   "nl": "hij zal graven"
+  },
+  "participle": {
+   "en": "dug",
+   "nl": "gegraven"
+  }
+ },
+ {
+  "id": "b1:2857",
+  "infinitive": {
+   "en": "dive",
+   "nl": "duiken"
+  },
+  "present": {
+   "en": "I dive · he dives",
+   "nl": "ik duik · hij duikt"
+  },
+  "continuous": {
+   "en": "he is diving",
+   "nl": "hij duikt nu"
+  },
+  "past": {
+   "en": "he dived",
+   "nl": "hij dook"
+  },
+  "perfect": {
+   "en": "he has dived",
+   "nl": "hij heeft gedoken"
+  },
+  "future": {
+   "en": "he will dive",
+   "nl": "hij zal duiken"
+  },
+  "participle": {
+   "en": "dived",
+   "nl": "gedoken"
+  }
+ },
+ {
+  "id": "a2:1595",
+  "infinitive": {
+   "en": "draw",
+   "nl": "tekenen"
+  },
+  "present": {
+   "en": "I draw · he draws",
+   "nl": "ik teken · hij tekent"
+  },
+  "continuous": {
+   "en": "he is drawing",
+   "nl": "hij tekent nu"
+  },
+  "past": {
+   "en": "he drew",
+   "nl": "hij tekende"
+  },
+  "perfect": {
+   "en": "he has drawn",
+   "nl": "hij heeft getekend"
+  },
+  "future": {
+   "en": "he will draw",
+   "nl": "hij zal tekenen"
+  },
+  "participle": {
+   "en": "drawn",
+   "nl": "getekend"
+  }
+ },
+ {
+  "id": "a2:1465",
+  "infinitive": {
+   "en": "dream",
+   "nl": "dromen"
+  },
+  "present": {
+   "en": "I dream · he dreams",
+   "nl": "ik droom · hij droomt"
+  },
+  "continuous": {
+   "en": "he is dreaming",
+   "nl": "hij droomt nu"
+  },
+  "past": {
+   "en": "he dreamt / dreamed",
+   "nl": "hij droomde"
+  },
+  "perfect": {
+   "en": "he has dreamt / dreamed",
+   "nl": "hij heeft gedroomd"
+  },
+  "future": {
+   "en": "he will dream",
+   "nl": "hij zal dromen"
+  },
+  "participle": {
+   "en": "dreamt / dreamed",
+   "nl": "gedroomd"
+  }
+ },
+ {
+  "id": "a1:604",
+  "infinitive": {
+   "en": "drink",
+   "nl": "drinken"
+  },
+  "present": {
+   "en": "I drink · he drinks",
+   "nl": "ik drink · hij drinkt"
+  },
+  "continuous": {
+   "en": "he is drinking",
+   "nl": "hij drinkt nu"
+  },
+  "past": {
+   "en": "he drank",
+   "nl": "hij dronk"
+  },
+  "perfect": {
+   "en": "he has drunk",
+   "nl": "hij heeft gedronken"
+  },
+  "future": {
+   "en": "he will drink",
+   "nl": "hij zal drinken"
+  },
+  "participle": {
+   "en": "drunk",
+   "nl": "gedronken"
+  }
+ },
+ {
+  "id": "a1:172",
+  "infinitive": {
+   "en": "drive",
+   "nl": "rijden"
+  },
+  "present": {
+   "en": "I drive · he drives",
+   "nl": "ik rijd · hij rijdt"
+  },
+  "continuous": {
+   "en": "he is driving",
+   "nl": "hij rijdt nu"
+  },
+  "past": {
+   "en": "he drove",
+   "nl": "hij reed"
+  },
+  "perfect": {
+   "en": "he has driven",
+   "nl": "hij heeft gereden"
+  },
+  "future": {
+   "en": "he will drive",
+   "nl": "hij zal rijden"
+  },
+  "participle": {
+   "en": "driven",
+   "nl": "gereden"
+  }
+ },
+ {
+  "id": "a1:690",
+  "infinitive": {
+   "en": "eat",
+   "nl": "eten"
+  },
+  "present": {
+   "en": "I eat · he eats",
+   "nl": "ik eet · hij eet"
+  },
+  "continuous": {
+   "en": "he is eating",
+   "nl": "hij eet nu"
+  },
+  "past": {
+   "en": "he ate",
+   "nl": "hij at"
+  },
+  "perfect": {
+   "en": "he has eaten",
+   "nl": "hij heeft gegeten"
+  },
+  "future": {
+   "en": "he will eat",
+   "nl": "hij zal eten"
+  },
+  "participle": {
+   "en": "eaten",
+   "nl": "gegeten"
+  }
+ },
+ {
+  "id": "a2:456",
+  "infinitive": {
+   "en": "fall",
+   "nl": "vallen"
+  },
+  "present": {
+   "en": "I fall · he falls",
+   "nl": "ik val · hij valt"
+  },
+  "continuous": {
+   "en": "he is falling",
+   "nl": "hij valt nu"
+  },
+  "past": {
+   "en": "he fell",
+   "nl": "hij viel"
+  },
+  "perfect": {
+   "en": "he has fallen",
+   "nl": "hij is gevallen"
+  },
+  "future": {
+   "en": "he will fall",
+   "nl": "hij zal vallen"
+  },
+  "participle": {
+   "en": "fallen",
+   "nl": "gevallen"
+  }
+ },
+ {
+  "id": "a2:549",
+  "infinitive": {
+   "en": "feed",
+   "nl": "voeren"
+  },
+  "present": {
+   "en": "I feed · he feeds",
+   "nl": "ik voer · hij voert"
+  },
+  "continuous": {
+   "en": "he is feeding",
+   "nl": "hij voert nu"
+  },
+  "past": {
+   "en": "he fed",
+   "nl": "hij voerde"
+  },
+  "perfect": {
+   "en": "he has fed",
+   "nl": "hij heeft gevoerd"
+  },
+  "future": {
+   "en": "he will feed",
+   "nl": "hij zal voeren"
+  },
+  "participle": {
+   "en": "fed",
+   "nl": "gevoerd"
+  }
+ },
+ {
+  "id": "a2:538",
+  "infinitive": {
+   "en": "feel",
+   "nl": "voelen"
+  },
+  "present": {
+   "en": "I feel · he feels",
+   "nl": "ik voel · hij voelt"
+  },
+  "continuous": {
+   "en": "he is feeling",
+   "nl": "hij voelt nu"
+  },
+  "past": {
+   "en": "he felt",
+   "nl": "hij voelde"
+  },
+  "perfect": {
+   "en": "he has felt",
+   "nl": "hij heeft gevoeld"
+  },
+  "future": {
+   "en": "he will feel",
+   "nl": "hij zal voelen"
+  },
+  "participle": {
+   "en": "felt",
+   "nl": "gevoeld"
+  }
+ },
+ {
+  "id": "b1:1460",
+  "infinitive": {
+   "en": "fight",
+   "nl": "vechten • strijden"
+  },
+  "present": {
+   "en": "I fight · he fights",
+   "nl": "ik vecht · hij vecht"
+  },
+  "continuous": {
+   "en": "he is fighting",
+   "nl": "hij vecht nu"
+  },
+  "past": {
+   "en": "he fought",
+   "nl": "hij vocht"
+  },
+  "perfect": {
+   "en": "he has fought",
+   "nl": "hij heeft gevochten"
+  },
+  "future": {
+   "en": "he will fight",
+   "nl": "hij zal vechten"
+  },
+  "participle": {
+   "en": "fought",
+   "nl": "gevochten"
+  }
+ },
+ {
+  "id": "a1:187",
+  "infinitive": {
+   "en": "find",
+   "nl": "vinden"
+  },
+  "present": {
+   "en": "I find · he finds",
+   "nl": "ik vind · hij vindt"
+  },
+  "continuous": {
+   "en": "he is finding",
+   "nl": "hij vindt nu"
+  },
+  "past": {
+   "en": "he found",
+   "nl": "hij vond"
+  },
+  "perfect": {
+   "en": "he has found",
+   "nl": "hij heeft gevonden"
+  },
+  "future": {
+   "en": "he will find",
+   "nl": "hij zal vinden"
+  },
+  "participle": {
+   "en": "found",
+   "nl": "gevonden"
+  }
+ },
+ {
+  "id": "a1:471",
+  "infinitive": {
+   "en": "fit",
+   "nl": "passen"
+  },
+  "present": {
+   "en": "it fits",
+   "nl": "het past"
+  },
+  "continuous": {
+   "en": "",
+   "nl": ""
+  },
+  "past": {
+   "en": "it fitted",
+   "nl": "het paste"
+  },
+  "perfect": {
+   "en": "it has fitted",
+   "nl": "het heeft gepast"
+  },
+  "future": {
+   "en": "it will fit",
+   "nl": "het zal passen"
+  },
+  "participle": {
+   "en": "fitted",
+   "nl": "gepast"
+  }
+ },
+ {
+  "id": "b1:910",
+  "infinitive": {
+   "en": "flee",
+   "nl": "vluchten"
+  },
+  "present": {
+   "en": "I flee · he flees",
+   "nl": "ik vlucht · hij vlucht"
+  },
+  "continuous": {
+   "en": "he is fleeing",
+   "nl": "hij vlucht nu"
+  },
+  "past": {
+   "en": "he fled",
+   "nl": "hij vluchtte"
+  },
+  "perfect": {
+   "en": "he has fled",
+   "nl": "hij is gevlucht"
+  },
+  "future": {
+   "en": "he will flee",
+   "nl": "hij zal vluchten"
+  },
+  "participle": {
+   "en": "fled",
+   "nl": "gevlucht"
+  }
+ },
+ {
+  "id": "a1:192",
+  "infinitive": {
+   "en": "fly",
+   "nl": "vliegen"
+  },
+  "present": {
+   "en": "I fly · he flies",
+   "nl": "ik vlieg · hij vliegt"
+  },
+  "continuous": {
+   "en": "he is flying",
+   "nl": "hij vliegt nu"
+  },
+  "past": {
+   "en": "he flew",
+   "nl": "hij vloog"
+  },
+  "perfect": {
+   "en": "he has flown",
+   "nl": "hij heeft gevlogen"
+  },
+  "future": {
+   "en": "he will fly",
+   "nl": "hij zal vliegen"
+  },
+  "participle": {
+   "en": "flown",
+   "nl": "gevlogen"
+  }
+ },
+ {
+  "id": "a2:1508",
+  "infinitive": {
+   "en": "forbid",
+   "nl": "verbieden"
+  },
+  "present": {
+   "en": "I forbid · he forbids",
+   "nl": "ik verbied · hij verbiedt"
+  },
+  "continuous": {
+   "en": "he is forbidding",
+   "nl": "hij verbiedt nu"
+  },
+  "past": {
+   "en": "he forbade",
+   "nl": "hij verbood"
+  },
+  "perfect": {
+   "en": "he has forbidden",
+   "nl": "hij heeft verboden"
+  },
+  "future": {
+   "en": "he will forbid",
+   "nl": "hij zal verbieden"
+  },
+  "participle": {
+   "en": "forbidden",
+   "nl": "verboden"
+  }
+ },
+ {
+  "id": "b2:1985",
+  "infinitive": {
+   "en": "foresee",
+   "nl": "voorzien"
+  },
+  "present": {
+   "en": "I foresee · he foresees",
+   "nl": "ik voorzie · hij voorziet"
+  },
+  "continuous": {
+   "en": "he is foreseeing",
+   "nl": "hij voorziet nu"
+  },
+  "past": {
+   "en": "he foresaw",
+   "nl": "hij voorzag"
+  },
+  "perfect": {
+   "en": "he has foreseen",
+   "nl": "hij heeft voorzien"
+  },
+  "future": {
+   "en": "he will foresee",
+   "nl": "hij zal voorzien"
+  },
+  "participle": {
+   "en": "foreseen",
+   "nl": "voorzien"
+  }
+ },
+ {
+  "id": "a2:1513",
+  "infinitive": {
+   "en": "forget",
+   "nl": "vergeten"
+  },
+  "present": {
+   "en": "I forget · he forgets",
+   "nl": "ik vergeet · hij vergeet"
+  },
+  "continuous": {
+   "en": "he is forgetting",
+   "nl": "hij vergeet nu"
+  },
+  "past": {
+   "en": "he forgot",
+   "nl": "hij vergat"
+  },
+  "perfect": {
+   "en": "he has forgotten",
+   "nl": "hij is vergeten"
+  },
+  "future": {
+   "en": "he will forget",
+   "nl": "hij zal vergeten"
+  },
+  "participle": {
+   "en": "forgotten",
+   "nl": "vergeten"
+  }
+ },
+ {
+  "id": "b1:3130",
+  "infinitive": {
+   "en": "forgive",
+   "nl": "vergeven"
+  },
+  "present": {
+   "en": "I forgive · he forgives",
+   "nl": "ik vergeef · hij vergeeft"
+  },
+  "continuous": {
+   "en": "he is forgiving",
+   "nl": "hij vergeeft nu"
+  },
+  "past": {
+   "en": "he forgave",
+   "nl": "hij vergaf"
+  },
+  "perfect": {
+   "en": "he has forgiven",
+   "nl": "hij heeft vergeven"
+  },
+  "future": {
+   "en": "he will forgive",
+   "nl": "hij zal vergeven"
+  },
+  "participle": {
+   "en": "forgiven",
+   "nl": "vergeven"
+  }
+ },
+ {
+  "id": "a2:527",
+  "infinitive": {
+   "en": "freeze",
+   "nl": "het koud hebben • bevriezen"
+  },
+  "present": {
+   "en": "I freeze · he freezes",
+   "nl": "ik heb het koud · hij heeft het koud"
+  },
+  "continuous": {
+   "en": "he is freezing",
+   "nl": "hij heeft het nu koud"
+  },
+  "past": {
+   "en": "he froze",
+   "nl": "hij had het koud"
+  },
+  "perfect": {
+   "en": "he has frozen",
+   "nl": "hij heeft het koud gehad"
+  },
+  "future": {
+   "en": "he will freeze",
+   "nl": "hij zal het koud hebben"
+  },
+  "participle": {
+   "en": "frozen",
+   "nl": "het koud gehad"
+  }
+ },
+ {
+  "id": "a1:82",
+  "infinitive": {
+   "en": "get",
+   "nl": "krijgen • ontvangen"
+  },
+  "present": {
+   "en": "I get · he gets",
+   "nl": "ik krijg · hij krijgt"
+  },
+  "continuous": {
+   "en": "he is getting",
+   "nl": "hij krijgt nu"
+  },
+  "past": {
+   "en": "he got",
+   "nl": "hij kreeg"
+  },
+  "perfect": {
+   "en": "he has got",
+   "nl": "hij heeft gekregen"
+  },
+  "future": {
+   "en": "he will get",
+   "nl": "hij zal krijgen"
+  },
+  "participle": {
+   "en": "got",
+   "nl": "gekregen"
+  }
+ },
+ {
+  "id": "a1:223",
+  "infinitive": {
+   "en": "give",
+   "nl": "geven"
+  },
+  "present": {
+   "en": "I give · he gives",
+   "nl": "ik geef · hij geeft"
+  },
+  "continuous": {
+   "en": "he is giving",
+   "nl": "hij geeft nu"
+  },
+  "past": {
+   "en": "he gave",
+   "nl": "hij gaf"
+  },
+  "perfect": {
+   "en": "he has given",
+   "nl": "hij heeft gegeven"
+  },
+  "future": {
+   "en": "he will give",
+   "nl": "hij zal geven"
+  },
+  "participle": {
+   "en": "given",
+   "nl": "gegeven"
+  }
+ },
+ {
+  "id": "a1:227",
+  "infinitive": {
+   "en": "go",
+   "nl": "gaan"
+  },
+  "present": {
+   "en": "I go · he goes",
+   "nl": "ik ga · hij gaat"
+  },
+  "continuous": {
+   "en": "he is going",
+   "nl": "hij gaat nu"
+  },
+  "past": {
+   "en": "he went",
+   "nl": "hij ging"
+  },
+  "perfect": {
+   "en": "he has gone",
+   "nl": "hij is gegaan"
+  },
+  "future": {
+   "en": "he will go",
+   "nl": "hij zal gaan"
+  },
+  "participle": {
+   "en": "gone",
+   "nl": "gegaan"
+  }
+ },
+ {
+  "id": "b1:1817",
+  "infinitive": {
+   "en": "grind",
+   "nl": "malen"
+  },
+  "present": {
+   "en": "I grind · he grinds",
+   "nl": "ik maal · hij maalt"
+  },
+  "continuous": {
+   "en": "he is grinding",
+   "nl": "hij maalt nu"
+  },
+  "past": {
+   "en": "he ground",
+   "nl": "hij maalde"
+  },
+  "perfect": {
+   "en": "he has ground",
+   "nl": "hij heeft gemalen"
+  },
+  "future": {
+   "en": "he will grind",
+   "nl": "hij zal malen"
+  },
+  "participle": {
+   "en": "ground",
+   "nl": "gemalen"
+  }
+ },
+ {
+  "id": "a2:1547",
+  "infinitive": {
+   "en": "grow",
+   "nl": "groeien"
+  },
+  "present": {
+   "en": "I grow · he grows",
+   "nl": "ik groei · hij groeit"
+  },
+  "continuous": {
+   "en": "he is growing",
+   "nl": "hij groeit nu"
+  },
+  "past": {
+   "en": "he grew",
+   "nl": "hij groeide"
+  },
+  "perfect": {
+   "en": "he has grown",
+   "nl": "hij is gegroeid"
+  },
+  "future": {
+   "en": "he will grow",
+   "nl": "hij zal groeien"
+  },
+  "participle": {
+   "en": "grown",
+   "nl": "gegroeid"
+  }
+ },
+ {
+  "id": "a2:631",
+  "infinitive": {
+   "en": "hang",
+   "nl": "hangen • ophangen"
+  },
+  "present": {
+   "en": "I hang · he hangs",
+   "nl": "ik hang · hij hangt"
+  },
+  "continuous": {
+   "en": "he is hanging",
+   "nl": "hij hangt nu"
+  },
+  "past": {
+   "en": "he hung",
+   "nl": "hij hing"
+  },
+  "perfect": {
+   "en": "he has hung",
+   "nl": "hij heeft gehangen"
+  },
+  "future": {
+   "en": "he will hang",
+   "nl": "hij zal hangen"
+  },
+  "participle": {
+   "en": "hung",
+   "nl": "gehangen"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "hear",
+   "nl": "horen"
+  },
+  "present": {
+   "en": "I hear · he hears",
+   "nl": "ik hoor · hij hoort"
+  },
+  "continuous": {
+   "en": "",
+   "nl": ""
+  },
+  "past": {
+   "en": "he heard",
+   "nl": "hij hoorde"
+  },
+  "perfect": {
+   "en": "he has heard",
+   "nl": "hij heeft gehoord"
+  },
+  "future": {
+   "en": "he will hear",
+   "nl": "hij zal horen"
+  },
+  "participle": {
+   "en": "heard",
+   "nl": "gehoord"
+  }
+ },
+ {
+  "id": "a2:1525",
+  "infinitive": {
+   "en": "hide",
+   "nl": "verstoppen • zich verstoppen"
+  },
+  "present": {
+   "en": "I hide · he hides",
+   "nl": "ik verstop · hij verstopt"
+  },
+  "continuous": {
+   "en": "he is hiding",
+   "nl": "hij verstopt nu"
+  },
+  "past": {
+   "en": "he hid",
+   "nl": "hij verstopte"
+  },
+  "perfect": {
+   "en": "he has hidden",
+   "nl": "hij heeft verstopt"
+  },
+  "future": {
+   "en": "he will hide",
+   "nl": "hij zal verstoppen"
+  },
+  "participle": {
+   "en": "hidden",
+   "nl": "verstopt"
+  }
+ },
+ {
+  "id": "a2:1225",
+  "infinitive": {
+   "en": "hit",
+   "nl": "slaan • raken"
+  },
+  "present": {
+   "en": "I hit · he hits",
+   "nl": "ik sla · hij slaat"
+  },
+  "continuous": {
+   "en": "he is hitting",
+   "nl": "hij slaat nu"
+  },
+  "past": {
+   "en": "he hit",
+   "nl": "hij sloeg"
+  },
+  "perfect": {
+   "en": "he has hit",
+   "nl": "hij heeft geslagen"
+  },
+  "future": {
+   "en": "he will hit",
+   "nl": "hij zal slaan"
+  },
+  "participle": {
+   "en": "hit",
+   "nl": "geslagen"
+  }
+ },
+ {
+  "id": "a1:265",
+  "infinitive": {
+   "en": "hold",
+   "nl": "houden • vasthouden"
+  },
+  "present": {
+   "en": "I hold · he holds",
+   "nl": "ik houd · hij houdt"
+  },
+  "continuous": {
+   "en": "he is holding",
+   "nl": "hij houdt nu"
+  },
+  "past": {
+   "en": "he held",
+   "nl": "hij hield"
+  },
+  "perfect": {
+   "en": "he has held",
+   "nl": "hij heeft gehouden"
+  },
+  "future": {
+   "en": "he will hold",
+   "nl": "hij zal houden"
+  },
+  "participle": {
+   "en": "held",
+   "nl": "gehouden"
+  }
+ },
+ {
+  "id": "a2:1569",
+  "infinitive": {
+   "en": "hurt",
+   "nl": "pijn doen • bezeren"
+  },
+  "present": {
+   "en": "I hurt · he hurts",
+   "nl": "ik doe pijn · hij doet pijn"
+  },
+  "continuous": {
+   "en": "he is hurting",
+   "nl": "hij doet nu pijn"
+  },
+  "past": {
+   "en": "he hurt",
+   "nl": "hij deed pijn"
+  },
+  "perfect": {
+   "en": "he has hurt",
+   "nl": "hij heeft pijn gedaan"
+  },
+  "future": {
+   "en": "he will hurt",
+   "nl": "hij zal pijn doen"
+  },
+  "participle": {
+   "en": "hurt",
+   "nl": "pijn gedaan"
+  }
+ },
+ {
+  "id": "a2:221",
+  "infinitive": {
+   "en": "keep",
+   "nl": "houden • bewaren"
+  },
+  "present": {
+   "en": "I keep · he keeps",
+   "nl": "ik houd · hij houdt"
+  },
+  "continuous": {
+   "en": "he is keeping",
+   "nl": "hij houdt nu"
+  },
+  "past": {
+   "en": "he kept",
+   "nl": "hij hield"
+  },
+  "perfect": {
+   "en": "he has kept",
+   "nl": "hij heeft gehouden"
+  },
+  "future": {
+   "en": "he will keep",
+   "nl": "hij zal houden"
+  },
+  "participle": {
+   "en": "kept",
+   "nl": "gehouden"
+  }
+ },
+ {
+  "id": "a2:822",
+  "infinitive": {
+   "en": "kneel",
+   "nl": "knielen"
+  },
+  "present": {
+   "en": "I kneel · he kneels",
+   "nl": "ik kniel · hij knielt"
+  },
+  "continuous": {
+   "en": "he is kneeling",
+   "nl": "hij knielt nu"
+  },
+  "past": {
+   "en": "he knelt",
+   "nl": "hij knielde"
+  },
+  "perfect": {
+   "en": "he has knelt",
+   "nl": "hij heeft geknield"
+  },
+  "future": {
+   "en": "he will kneel",
+   "nl": "hij zal knielen"
+  },
+  "participle": {
+   "en": "knelt",
+   "nl": "geknield"
+  }
+ },
+ {
+  "id": "a1:311",
+  "infinitive": {
+   "en": "know",
+   "nl": "weten • kennen"
+  },
+  "present": {
+   "en": "I know · he knows",
+   "nl": "ik weet · hij weet"
+  },
+  "continuous": {
+   "en": "",
+   "nl": ""
+  },
+  "past": {
+   "en": "he knew",
+   "nl": "hij wist"
+  },
+  "perfect": {
+   "en": "he has known",
+   "nl": "hij heeft geweten"
+  },
+  "future": {
+   "en": "he will know",
+   "nl": "hij zal weten"
+  },
+  "participle": {
+   "en": "known",
+   "nl": "geweten"
+  }
+ },
+ {
+  "id": "a2:889",
+  "infinitive": {
+   "en": "lay",
+   "nl": "leggen"
+  },
+  "present": {
+   "en": "I lay · he lays",
+   "nl": "ik leg · hij legt"
+  },
+  "continuous": {
+   "en": "he is laying",
+   "nl": "hij legt nu"
+  },
+  "past": {
+   "en": "he laid",
+   "nl": "hij legde"
+  },
+  "perfect": {
+   "en": "he has laid",
+   "nl": "hij heeft gelegd"
+  },
+  "future": {
+   "en": "he will lay",
+   "nl": "hij zal leggen"
+  },
+  "participle": {
+   "en": "laid",
+   "nl": "gelegd"
+  }
+ },
+ {
+  "id": "a2:539",
+  "infinitive": {
+   "en": "lead",
+   "nl": "leiden"
+  },
+  "present": {
+   "en": "I lead · he leads",
+   "nl": "ik leid · hij leidt"
+  },
+  "continuous": {
+   "en": "he is leading",
+   "nl": "hij leidt nu"
+  },
+  "past": {
+   "en": "he led",
+   "nl": "hij leidde"
+  },
+  "perfect": {
+   "en": "he has led",
+   "nl": "hij heeft geleid"
+  },
+  "future": {
+   "en": "he will lead",
+   "nl": "hij zal leiden"
+  },
+  "participle": {
+   "en": "led",
+   "nl": "geleid"
+  }
+ },
+ {
+  "id": "b1:120",
+  "infinitive": {
+   "en": "lean",
+   "nl": "leunen"
+  },
+  "present": {
+   "en": "I lean · he leans",
+   "nl": "ik leun · hij leunt"
+  },
+  "continuous": {
+   "en": "he is leaning",
+   "nl": "hij leunt nu"
+  },
+  "past": {
+   "en": "he leaned / leant",
+   "nl": "hij leunde"
+  },
+  "perfect": {
+   "en": "he has leaned / leant",
+   "nl": "hij heeft geleund"
+  },
+  "future": {
+   "en": "he will lean",
+   "nl": "hij zal leunen"
+  },
+  "participle": {
+   "en": "leaned / leant",
+   "nl": "geleund"
+  }
+ },
+ {
+  "id": "a1:4",
+  "infinitive": {
+   "en": "learn",
+   "nl": "leren"
+  },
+  "present": {
+   "en": "I learn · he learns",
+   "nl": "ik leer · hij leert"
+  },
+  "continuous": {
+   "en": "he is learning",
+   "nl": "hij leert nu"
+  },
+  "past": {
+   "en": "he learnt / learned",
+   "nl": "hij leerde"
+  },
+  "perfect": {
+   "en": "he has learnt / learned",
+   "nl": "hij heeft geleerd"
+  },
+  "future": {
+   "en": "he will learn",
+   "nl": "hij zal leren"
+  },
+  "participle": {
+   "en": "learnt / learned",
+   "nl": "geleerd"
+  }
+ },
+ {
+  "id": "a2:2",
+  "infinitive": {
+   "en": "leave",
+   "nl": "vertrekken • verlaten"
+  },
+  "present": {
+   "en": "I leave · he leaves",
+   "nl": "ik vertrek · hij vertrekt"
+  },
+  "continuous": {
+   "en": "he is leaving",
+   "nl": "hij vertrekt nu"
+  },
+  "past": {
+   "en": "he left",
+   "nl": "hij vertrok"
+  },
+  "perfect": {
+   "en": "he has left",
+   "nl": "hij is vertrokken"
+  },
+  "future": {
+   "en": "he will leave",
+   "nl": "hij zal vertrekken"
+  },
+  "participle": {
+   "en": "left",
+   "nl": "vertrokken"
+  }
+ },
+ {
+  "id": "a2:877",
+  "infinitive": {
+   "en": "lend",
+   "nl": "uitlenen • lenen"
+  },
+  "present": {
+   "en": "I lend · he lends",
+   "nl": "ik leen uit · hij leent uit"
+  },
+  "continuous": {
+   "en": "he is lending",
+   "nl": "hij leent nu uit"
+  },
+  "past": {
+   "en": "he lent",
+   "nl": "hij leende uit"
+  },
+  "perfect": {
+   "en": "he has lent",
+   "nl": "hij heeft uitgeleend"
+  },
+  "future": {
+   "en": "he will lend",
+   "nl": "hij zal uitlenen"
+  },
+  "participle": {
+   "en": "lent",
+   "nl": "uitgeleend"
+  }
+ },
+ {
+  "id": "a1:356",
+  "infinitive": {
+   "en": "let",
+   "nl": "laten • toestaan"
+  },
+  "present": {
+   "en": "I let · he lets",
+   "nl": "ik laat · hij laat"
+  },
+  "continuous": {
+   "en": "he is letting",
+   "nl": "hij laat nu"
+  },
+  "past": {
+   "en": "he let",
+   "nl": "hij liet"
+  },
+  "perfect": {
+   "en": "he has let",
+   "nl": "hij heeft gelaten"
+  },
+  "future": {
+   "en": "he will let",
+   "nl": "hij zal laten"
+  },
+  "participle": {
+   "en": "let",
+   "nl": "gelaten"
+  }
+ },
+ {
+  "id": "a1:377",
+  "infinitive": {
+   "en": "lie",
+   "nl": "liggen"
+  },
+  "present": {
+   "en": "I lie · he lies",
+   "nl": "ik lig · hij ligt"
+  },
+  "continuous": {
+   "en": "he is lying",
+   "nl": "hij ligt nu"
+  },
+  "past": {
+   "en": "he lay",
+   "nl": "hij lag"
+  },
+  "perfect": {
+   "en": "he has lain",
+   "nl": "hij heeft gelegen"
+  },
+  "future": {
+   "en": "he will lie",
+   "nl": "hij zal liggen"
+  },
+  "participle": {
+   "en": "lain",
+   "nl": "gelegen"
+  }
+ },
+ {
+  "id": "a2:75",
+  "infinitive": {
+   "en": "light",
+   "nl": "aansteken"
+  },
+  "present": {
+   "en": "I light · he lights",
+   "nl": "ik steek aan · hij steekt aan"
+  },
+  "continuous": {
+   "en": "he is lighting",
+   "nl": "hij steekt nu aan"
+  },
+  "past": {
+   "en": "he lit",
+   "nl": "hij stak aan"
+  },
+  "perfect": {
+   "en": "he has lit",
+   "nl": "hij heeft aangestoken"
+  },
+  "future": {
+   "en": "he will light",
+   "nl": "hij zal aansteken"
+  },
+  "participle": {
+   "en": "lit",
+   "nl": "aangestoken"
+  }
+ },
+ {
+  "id": "a1:620",
+  "infinitive": {
+   "en": "lose",
+   "nl": "verliezen"
+  },
+  "present": {
+   "en": "I lose · he loses",
+   "nl": "ik verlies · hij verliest"
+  },
+  "continuous": {
+   "en": "he is losing",
+   "nl": "hij verliest nu"
+  },
+  "past": {
+   "en": "he lost",
+   "nl": "hij verloor"
+  },
+  "perfect": {
+   "en": "he has lost",
+   "nl": "hij heeft verloren"
+  },
+  "future": {
+   "en": "he will lose",
+   "nl": "hij zal verliezen"
+  },
+  "participle": {
+   "en": "lost",
+   "nl": "verloren"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "make",
+   "nl": "maken"
+  },
+  "present": {
+   "en": "I make · he makes",
+   "nl": "ik maak · hij maakt"
+  },
+  "continuous": {
+   "en": "he is making",
+   "nl": "hij maakt nu"
+  },
+  "past": {
+   "en": "he made",
+   "nl": "hij maakte"
+  },
+  "perfect": {
+   "en": "he has made",
+   "nl": "hij heeft gemaakt"
+  },
+  "future": {
+   "en": "he will make",
+   "nl": "hij zal maken"
+  },
+  "participle": {
+   "en": "made",
+   "nl": "gemaakt"
+  }
+ },
+ {
+  "id": "a1:75",
+  "infinitive": {
+   "en": "mean",
+   "nl": "bedoelen • betekenen"
+  },
+  "present": {
+   "en": "I mean · he means",
+   "nl": "ik bedoel · hij bedoelt"
+  },
+  "continuous": {
+   "en": "",
+   "nl": ""
+  },
+  "past": {
+   "en": "he meant",
+   "nl": "hij bedoelde"
+  },
+  "perfect": {
+   "en": "he has meant",
+   "nl": "hij heeft bedoeld"
+  },
+  "future": {
+   "en": "he will mean",
+   "nl": "hij zal bedoelen"
+  },
+  "participle": {
+   "en": "meant",
+   "nl": "bedoeld"
+  }
+ },
+ {
+  "id": "a2:1300",
+  "infinitive": {
+   "en": "meet",
+   "nl": "ontmoeten • afspreken"
+  },
+  "present": {
+   "en": "I meet · he meets",
+   "nl": "ik ontmoet · hij ontmoet"
+  },
+  "continuous": {
+   "en": "he is meeting",
+   "nl": "hij ontmoet nu"
+  },
+  "past": {
+   "en": "he met",
+   "nl": "hij ontmoette"
+  },
+  "perfect": {
+   "en": "he has met",
+   "nl": "hij heeft ontmoet"
+  },
+  "future": {
+   "en": "he will meet",
+   "nl": "hij zal ontmoeten"
+  },
+  "participle": {
+   "en": "met",
+   "nl": "ontmoet"
+  }
+ },
+ {
+  "id": "b1:1396",
+  "infinitive": {
+   "en": "mislead",
+   "nl": "misleiden"
+  },
+  "present": {
+   "en": "I mislead · he misleads",
+   "nl": "ik misleid · hij misleidt"
+  },
+  "continuous": {
+   "en": "he is misleading",
+   "nl": "hij misleidt nu"
+  },
+  "past": {
+   "en": "he misled",
+   "nl": "hij misleidde"
+  },
+  "perfect": {
+   "en": "he has misled",
+   "nl": "hij heeft misleid"
+  },
+  "future": {
+   "en": "he will mislead",
+   "nl": "hij zal misleiden"
+  },
+  "participle": {
+   "en": "misled",
+   "nl": "misleid"
+  }
+ },
+ {
+  "id": "b1:1816",
+  "infinitive": {
+   "en": "mow",
+   "nl": "maaien"
+  },
+  "present": {
+   "en": "I mow · he mows",
+   "nl": "ik maai · hij maait"
+  },
+  "continuous": {
+   "en": "he is mowing",
+   "nl": "hij maait nu"
+  },
+  "past": {
+   "en": "he mowed",
+   "nl": "hij maaide"
+  },
+  "perfect": {
+   "en": "he has mown / mowed",
+   "nl": "hij heeft gemaaid"
+  },
+  "future": {
+   "en": "he will mow",
+   "nl": "hij zal maaien"
+  },
+  "participle": {
+   "en": "mown / mowed",
+   "nl": "gemaaid"
+  }
+ },
+ {
+  "id": "b1:2958",
+  "infinitive": {
+   "en": "overcome",
+   "nl": "overwinnen"
+  },
+  "present": {
+   "en": "I overcome · he overcomes",
+   "nl": "ik overwin · hij overwint"
+  },
+  "continuous": {
+   "en": "he is overcoming",
+   "nl": "hij overwint nu"
+  },
+  "past": {
+   "en": "he overcame",
+   "nl": "hij overwon"
+  },
+  "perfect": {
+   "en": "he has overcome",
+   "nl": "hij heeft overwonnen"
+  },
+  "future": {
+   "en": "he will overcome",
+   "nl": "hij zal overwinnen"
+  },
+  "participle": {
+   "en": "overcome",
+   "nl": "overwonnen"
+  }
+ },
+ {
+  "id": "b1:3101",
+  "infinitive": {
+   "en": "oversleep",
+   "nl": "zich verslapen"
+  },
+  "present": {
+   "en": "I oversleep · he oversleeps",
+   "nl": "ik verslaap me · hij verslaapt zich"
+  },
+  "continuous": {
+   "en": "he is oversleeping",
+   "nl": "hij verslaapt zich nu"
+  },
+  "past": {
+   "en": "he overslept",
+   "nl": "hij versliep zich"
+  },
+  "perfect": {
+   "en": "he has overslept",
+   "nl": "hij heeft zich verslapen"
+  },
+  "future": {
+   "en": "he will oversleep",
+   "nl": "hij zal zich verslapen"
+  },
+  "participle": {
+   "en": "overslept",
+   "nl": "zich verslapen"
+  }
+ },
+ {
+  "id": "b1:2948",
+  "infinitive": {
+   "en": "overtake",
+   "nl": "inhalen"
+  },
+  "present": {
+   "en": "I overtake · he overtakes",
+   "nl": "ik haal in · hij haalt in"
+  },
+  "continuous": {
+   "en": "he is overtaking",
+   "nl": "hij haalt nu in"
+  },
+  "past": {
+   "en": "he overtook",
+   "nl": "hij haalde in"
+  },
+  "perfect": {
+   "en": "he has overtaken",
+   "nl": "hij heeft ingehaald"
+  },
+  "future": {
+   "en": "he will overtake",
+   "nl": "hij zal inhalen"
+  },
+  "participle": {
+   "en": "overtaken",
+   "nl": "ingehaald"
+  }
+ },
+ {
+  "id": "a1:778",
+  "infinitive": {
+   "en": "pay",
+   "nl": "betalen"
+  },
+  "present": {
+   "en": "I pay · he pays",
+   "nl": "ik betaal · hij betaalt"
+  },
+  "continuous": {
+   "en": "he is paying",
+   "nl": "hij betaalt nu"
+  },
+  "past": {
+   "en": "he paid",
+   "nl": "hij betaalde"
+  },
+  "perfect": {
+   "en": "he has paid",
+   "nl": "hij heeft betaald"
+  },
+  "future": {
+   "en": "he will pay",
+   "nl": "hij zal betalen"
+  },
+  "participle": {
+   "en": "paid",
+   "nl": "betaald"
+  }
+ },
+ {
+  "id": "b1:424",
+  "infinitive": {
+   "en": "prove",
+   "nl": "bewijzen"
+  },
+  "present": {
+   "en": "I prove · he proves",
+   "nl": "ik bewijs · hij bewijst"
+  },
+  "continuous": {
+   "en": "he is proving",
+   "nl": "hij bewijst nu"
+  },
+  "past": {
+   "en": "he proved",
+   "nl": "hij bewees"
+  },
+  "perfect": {
+   "en": "he has proved / proven",
+   "nl": "hij heeft bewezen"
+  },
+  "future": {
+   "en": "he will prove",
+   "nl": "hij zal bewijzen"
+  },
+  "participle": {
+   "en": "proved / proven",
+   "nl": "bewezen"
+  }
+ },
+ {
+  "id": "a1:363",
+  "infinitive": {
+   "en": "put",
+   "nl": "leggen • zetten"
+  },
+  "present": {
+   "en": "I put · he puts",
+   "nl": "ik leg · hij legt"
+  },
+  "continuous": {
+   "en": "he is putting",
+   "nl": "hij legt nu"
+  },
+  "past": {
+   "en": "he put",
+   "nl": "hij legde"
+  },
+  "perfect": {
+   "en": "he has put",
+   "nl": "hij heeft gelegd"
+  },
+  "future": {
+   "en": "he will put",
+   "nl": "hij zal leggen"
+  },
+  "participle": {
+   "en": "put",
+   "nl": "gelegd"
+  }
+ },
+ {
+  "id": "a1:369",
+  "infinitive": {
+   "en": "read",
+   "nl": "lezen"
+  },
+  "present": {
+   "en": "I read · he reads",
+   "nl": "ik lees · hij leest"
+  },
+  "continuous": {
+   "en": "he is reading",
+   "nl": "hij leest nu"
+  },
+  "past": {
+   "en": "he read",
+   "nl": "hij las"
+  },
+  "perfect": {
+   "en": "he has read",
+   "nl": "hij heeft gelezen"
+  },
+  "future": {
+   "en": "he will read",
+   "nl": "hij zal lezen"
+  },
+  "participle": {
+   "en": "read",
+   "nl": "gelezen"
+  }
+ },
+ {
+  "id": "a2:1150",
+  "infinitive": {
+   "en": "ride",
+   "nl": "paardrijden • rijden"
+  },
+  "present": {
+   "en": "I ride · he rides",
+   "nl": "ik rijd paard · hij rijdt paard"
+  },
+  "continuous": {
+   "en": "he is riding",
+   "nl": "hij rijdt nu paard"
+  },
+  "past": {
+   "en": "he rode",
+   "nl": "hij reed paard"
+  },
+  "perfect": {
+   "en": "he has ridden",
+   "nl": "hij heeft paardgereden"
+  },
+  "future": {
+   "en": "he will ride",
+   "nl": "hij zal paardrijden"
+  },
+  "participle": {
+   "en": "ridden",
+   "nl": "paardgereden"
+  }
+ },
+ {
+  "id": "a2:817",
+  "infinitive": {
+   "en": "ring",
+   "nl": "bellen • aanbellen"
+  },
+  "present": {
+   "en": "I ring · he rings",
+   "nl": "ik bel · hij belt"
+  },
+  "continuous": {
+   "en": "he is ringing",
+   "nl": "hij belt nu"
+  },
+  "past": {
+   "en": "he rang",
+   "nl": "hij belde"
+  },
+  "perfect": {
+   "en": "he has rung",
+   "nl": "hij heeft gebeld"
+  },
+  "future": {
+   "en": "he will ring",
+   "nl": "hij zal bellen"
+  },
+  "participle": {
+   "en": "rung",
+   "nl": "gebeld"
+  }
+ },
+ {
+  "id": "a2:116",
+  "infinitive": {
+   "en": "rise",
+   "nl": "opstaan • opkomen (zon)"
+  },
+  "present": {
+   "en": "I rise · he rises",
+   "nl": "ik sta op · hij staat op"
+  },
+  "continuous": {
+   "en": "he is rising",
+   "nl": "hij staat nu op"
+  },
+  "past": {
+   "en": "he rose",
+   "nl": "hij stond op"
+  },
+  "perfect": {
+   "en": "he has risen",
+   "nl": "hij is opgestaan"
+  },
+  "future": {
+   "en": "he will rise",
+   "nl": "hij zal opstaan"
+  },
+  "participle": {
+   "en": "risen",
+   "nl": "opgestaan"
+  }
+ },
+ {
+  "id": "a1:357",
+  "infinitive": {
+   "en": "run",
+   "nl": "rennen • lopen"
+  },
+  "present": {
+   "en": "I run · he runs",
+   "nl": "ik ren · hij rent"
+  },
+  "continuous": {
+   "en": "he is running",
+   "nl": "hij rent nu"
+  },
+  "past": {
+   "en": "he ran",
+   "nl": "hij rende"
+  },
+  "perfect": {
+   "en": "he has run",
+   "nl": "hij heeft gerend"
+  },
+  "future": {
+   "en": "he will run",
+   "nl": "hij zal rennen"
+  },
+  "participle": {
+   "en": "run",
+   "nl": "gerend"
+  }
+ },
+ {
+  "id": "a1:505",
+  "infinitive": {
+   "en": "say",
+   "nl": "zeggen"
+  },
+  "present": {
+   "en": "I say · he says",
+   "nl": "ik zeg · hij zegt"
+  },
+  "continuous": {
+   "en": "he is saying",
+   "nl": "hij zegt nu"
+  },
+  "past": {
+   "en": "he said",
+   "nl": "hij zei"
+  },
+  "perfect": {
+   "en": "he has said",
+   "nl": "hij heeft gezegd"
+  },
+  "future": {
+   "en": "he will say",
+   "nl": "hij zal zeggen"
+  },
+  "participle": {
+   "en": "said",
+   "nl": "gezegd"
+  }
+ },
+ {
+  "id": "a1:539",
+  "infinitive": {
+   "en": "see",
+   "nl": "zien"
+  },
+  "present": {
+   "en": "I see · he sees",
+   "nl": "ik zie · hij ziet"
+  },
+  "continuous": {
+   "en": "",
+   "nl": ""
+  },
+  "past": {
+   "en": "he saw",
+   "nl": "hij zag"
+  },
+  "perfect": {
+   "en": "he has seen",
+   "nl": "hij heeft gezien"
+  },
+  "future": {
+   "en": "he will see",
+   "nl": "hij zal zien"
+  },
+  "participle": {
+   "en": "seen",
+   "nl": "gezien"
+  }
+ },
+ {
+  "id": "a1:619",
+  "infinitive": {
+   "en": "sell",
+   "nl": "verkopen"
+  },
+  "present": {
+   "en": "I sell · he sells",
+   "nl": "ik verkoop · hij verkoopt"
+  },
+  "continuous": {
+   "en": "he is selling",
+   "nl": "hij verkoopt nu"
+  },
+  "past": {
+   "en": "he sold",
+   "nl": "hij verkocht"
+  },
+  "perfect": {
+   "en": "he has sold",
+   "nl": "hij heeft verkocht"
+  },
+  "future": {
+   "en": "he will sell",
+   "nl": "hij zal verkopen"
+  },
+  "participle": {
+   "en": "sold",
+   "nl": "verkocht"
+  }
+ },
+ {
+  "id": "a1:511",
+  "infinitive": {
+   "en": "send",
+   "nl": "sturen • zenden"
+  },
+  "present": {
+   "en": "I send · he sends",
+   "nl": "ik stuur · hij stuurt"
+  },
+  "continuous": {
+   "en": "he is sending",
+   "nl": "hij stuurt nu"
+  },
+  "past": {
+   "en": "he sent",
+   "nl": "hij stuurde"
+  },
+  "perfect": {
+   "en": "he has sent",
+   "nl": "hij heeft gestuurd"
+  },
+  "future": {
+   "en": "he will send",
+   "nl": "hij zal sturen"
+  },
+  "participle": {
+   "en": "sent",
+   "nl": "gestuurd"
+  }
+ },
+ {
+  "id": "b1:892",
+  "infinitive": {
+   "en": "set",
+   "nl": "vaststellen • instellen"
+  },
+  "present": {
+   "en": "I set · he sets",
+   "nl": "ik stel vast · hij stelt vast"
+  },
+  "continuous": {
+   "en": "he is setting",
+   "nl": "hij stelt nu vast"
+  },
+  "past": {
+   "en": "he set",
+   "nl": "hij stelde vast"
+  },
+  "perfect": {
+   "en": "he has set",
+   "nl": "hij heeft vastgesteld"
+  },
+  "future": {
+   "en": "he will set",
+   "nl": "hij zal vaststellen"
+  },
+  "participle": {
+   "en": "set",
+   "nl": "vastgesteld"
+  }
+ },
+ {
+  "id": "a2:991",
+  "infinitive": {
+   "en": "sew",
+   "nl": "naaien"
+  },
+  "present": {
+   "en": "I sew · he sews",
+   "nl": "ik naai · hij naait"
+  },
+  "continuous": {
+   "en": "he is sewing",
+   "nl": "hij naait nu"
+  },
+  "past": {
+   "en": "he sewed",
+   "nl": "hij naaide"
+  },
+  "perfect": {
+   "en": "he has sewn / sewed",
+   "nl": "hij heeft genaaid"
+  },
+  "future": {
+   "en": "he will sew",
+   "nl": "hij zal naaien"
+  },
+  "participle": {
+   "en": "sewn / sewed",
+   "nl": "genaaid"
+  }
+ },
+ {
+  "id": "b1:2530",
+  "infinitive": {
+   "en": "shake",
+   "nl": "schudden"
+  },
+  "present": {
+   "en": "I shake · he shakes",
+   "nl": "ik schud · hij schudt"
+  },
+  "continuous": {
+   "en": "he is shaking",
+   "nl": "hij schudt nu"
+  },
+  "past": {
+   "en": "he shook",
+   "nl": "hij schudde"
+  },
+  "perfect": {
+   "en": "he has shaken",
+   "nl": "hij heeft geschud"
+  },
+  "future": {
+   "en": "he will shake",
+   "nl": "hij zal schudden"
+  },
+  "participle": {
+   "en": "shaken",
+   "nl": "geschud"
+  }
+ },
+ {
+  "id": "a2:1214",
+  "infinitive": {
+   "en": "shine",
+   "nl": "schijnen"
+  },
+  "present": {
+   "en": "it shines",
+   "nl": "het schijnt"
+  },
+  "continuous": {
+   "en": "it is shining",
+   "nl": "het schijnt nu"
+  },
+  "past": {
+   "en": "it shone",
+   "nl": "het scheen"
+  },
+  "perfect": {
+   "en": "it has shone",
+   "nl": "het heeft geschenen"
+  },
+  "future": {
+   "en": "it will shine",
+   "nl": "het zal schijnen"
+  },
+  "participle": {
+   "en": "shone",
+   "nl": "geschenen"
+  }
+ },
+ {
+  "id": "a2:1219",
+  "infinitive": {
+   "en": "shoot",
+   "nl": "schieten"
+  },
+  "present": {
+   "en": "I shoot · he shoots",
+   "nl": "ik schiet · hij schiet"
+  },
+  "continuous": {
+   "en": "he is shooting",
+   "nl": "hij schiet nu"
+  },
+  "past": {
+   "en": "he shot",
+   "nl": "hij schoot"
+  },
+  "perfect": {
+   "en": "he has shot",
+   "nl": "hij heeft geschoten"
+  },
+  "future": {
+   "en": "he will shoot",
+   "nl": "hij zal schieten"
+  },
+  "participle": {
+   "en": "shot",
+   "nl": "geschoten"
+  }
+ },
+ {
+  "id": "a2:1755",
+  "infinitive": {
+   "en": "show",
+   "nl": "tonen • laten zien"
+  },
+  "present": {
+   "en": "I show · he shows",
+   "nl": "ik toon · hij toont"
+  },
+  "continuous": {
+   "en": "he is showing",
+   "nl": "hij toont nu"
+  },
+  "past": {
+   "en": "he showed",
+   "nl": "hij toonde"
+  },
+  "perfect": {
+   "en": "he has shown / showed",
+   "nl": "hij heeft getoond"
+  },
+  "future": {
+   "en": "he will show",
+   "nl": "hij zal tonen"
+  },
+  "participle": {
+   "en": "shown / showed",
+   "nl": "getoond"
+  }
+ },
+ {
+  "id": "b2:549",
+  "infinitive": {
+   "en": "shrink",
+   "nl": "krimpen"
+  },
+  "present": {
+   "en": "it shrinks",
+   "nl": "het krimpt"
+  },
+  "continuous": {
+   "en": "it is shrinking",
+   "nl": "het krimpt nu"
+  },
+  "past": {
+   "en": "it shrank",
+   "nl": "het kromp"
+  },
+  "perfect": {
+   "en": "it has shrunk",
+   "nl": "het is gekrompen"
+  },
+  "future": {
+   "en": "it will shrink",
+   "nl": "het zal krimpen"
+  },
+  "participle": {
+   "en": "shrunk",
+   "nl": "gekrompen"
+  }
+ },
+ {
+  "id": "a1:673",
+  "infinitive": {
+   "en": "shut",
+   "nl": "dichtdoen • sluiten"
+  },
+  "present": {
+   "en": "I shut · he shuts",
+   "nl": "ik doe dicht · hij doet dicht"
+  },
+  "continuous": {
+   "en": "he is shutting",
+   "nl": "hij doet nu dicht"
+  },
+  "past": {
+   "en": "he shut",
+   "nl": "hij deed dicht"
+  },
+  "perfect": {
+   "en": "he has shut",
+   "nl": "hij heeft dichtgedaan"
+  },
+  "future": {
+   "en": "he will shut",
+   "nl": "hij zal dichtdoen"
+  },
+  "participle": {
+   "en": "shut",
+   "nl": "dichtgedaan"
+  }
+ },
+ {
+  "id": "a1:557",
+  "infinitive": {
+   "en": "sing",
+   "nl": "zingen"
+  },
+  "present": {
+   "en": "I sing · he sings",
+   "nl": "ik zing · hij zingt"
+  },
+  "continuous": {
+   "en": "he is singing",
+   "nl": "hij zingt nu"
+  },
+  "past": {
+   "en": "he sang",
+   "nl": "hij zong"
+  },
+  "perfect": {
+   "en": "he has sung",
+   "nl": "hij heeft gezongen"
+  },
+  "future": {
+   "en": "he will sing",
+   "nl": "hij zal zingen"
+  },
+  "participle": {
+   "en": "sung",
+   "nl": "gezongen"
+  }
+ },
+ {
+  "id": "b1:2626",
+  "infinitive": {
+   "en": "sink",
+   "nl": "zinken"
+  },
+  "present": {
+   "en": "I sink · he sinks",
+   "nl": "ik zink · hij zinkt"
+  },
+  "continuous": {
+   "en": "he is sinking",
+   "nl": "hij zinkt nu"
+  },
+  "past": {
+   "en": "he sank",
+   "nl": "hij zonk"
+  },
+  "perfect": {
+   "en": "he has sunk",
+   "nl": "hij is gezonken"
+  },
+  "future": {
+   "en": "he will sink",
+   "nl": "hij zal zinken"
+  },
+  "participle": {
+   "en": "sunk",
+   "nl": "gezonken"
+  }
+ },
+ {
+  "id": "a1:558",
+  "infinitive": {
+   "en": "sit",
+   "nl": "zitten"
+  },
+  "present": {
+   "en": "I sit · he sits",
+   "nl": "ik zit · hij zit"
+  },
+  "continuous": {
+   "en": "he is sitting",
+   "nl": "hij zit nu"
+  },
+  "past": {
+   "en": "he sat",
+   "nl": "hij zat"
+  },
+  "perfect": {
+   "en": "he has sat",
+   "nl": "hij heeft gezeten"
+  },
+  "future": {
+   "en": "he will sit",
+   "nl": "hij zal zitten"
+  },
+  "participle": {
+   "en": "sat",
+   "nl": "gezeten"
+  }
+ },
+ {
+  "id": "a1:512",
+  "infinitive": {
+   "en": "sleep",
+   "nl": "slapen"
+  },
+  "present": {
+   "en": "I sleep · he sleeps",
+   "nl": "ik slaap · hij slaapt"
+  },
+  "continuous": {
+   "en": "he is sleeping",
+   "nl": "hij slaapt nu"
+  },
+  "past": {
+   "en": "he slept",
+   "nl": "hij sliep"
+  },
+  "perfect": {
+   "en": "he has slept",
+   "nl": "hij heeft geslapen"
+  },
+  "future": {
+   "en": "he will sleep",
+   "nl": "hij zal slapen"
+  },
+  "participle": {
+   "en": "slept",
+   "nl": "geslapen"
+  }
+ },
+ {
+  "id": "a2:1181",
+  "infinitive": {
+   "en": "slide",
+   "nl": "glijden"
+  },
+  "present": {
+   "en": "I slide · he slides",
+   "nl": "ik glijd · hij glijdt"
+  },
+  "continuous": {
+   "en": "he is sliding",
+   "nl": "hij glijdt nu"
+  },
+  "past": {
+   "en": "he slid",
+   "nl": "hij gleed"
+  },
+  "perfect": {
+   "en": "he has slid",
+   "nl": "hij is gegleden"
+  },
+  "future": {
+   "en": "he will slide",
+   "nl": "hij zal glijden"
+  },
+  "participle": {
+   "en": "slid",
+   "nl": "gegleden"
+  }
+ },
+ {
+  "id": "a2:1163",
+  "infinitive": {
+   "en": "smell",
+   "nl": "ruiken"
+  },
+  "present": {
+   "en": "I smell · he smells",
+   "nl": "ik ruik · hij ruikt"
+  },
+  "continuous": {
+   "en": "he is smelling",
+   "nl": "hij ruikt nu"
+  },
+  "past": {
+   "en": "he smelt / smelled",
+   "nl": "hij rook"
+  },
+  "perfect": {
+   "en": "he has smelt / smelled",
+   "nl": "hij heeft geroken"
+  },
+  "future": {
+   "en": "he will smell",
+   "nl": "hij zal ruiken"
+  },
+  "participle": {
+   "en": "smelt / smelled",
+   "nl": "geroken"
+  }
+ },
+ {
+  "id": "b1:2454",
+  "infinitive": {
+   "en": "sneak",
+   "nl": "sluipen"
+  },
+  "present": {
+   "en": "I sneak · he sneaks",
+   "nl": "ik sluip · hij sluipt"
+  },
+  "continuous": {
+   "en": "he is sneaking",
+   "nl": "hij sluipt nu"
+  },
+  "past": {
+   "en": "he sneaked",
+   "nl": "hij sloop"
+  },
+  "perfect": {
+   "en": "he has sneaked",
+   "nl": "hij is geslopen"
+  },
+  "future": {
+   "en": "he will sneak",
+   "nl": "hij zal sluipen"
+  },
+  "participle": {
+   "en": "sneaked",
+   "nl": "geslopen"
+  }
+ },
+ {
+  "id": "b1:2372",
+  "infinitive": {
+   "en": "sow",
+   "nl": "zaaien"
+  },
+  "present": {
+   "en": "I sow · he sows",
+   "nl": "ik zaai · hij zaait"
+  },
+  "continuous": {
+   "en": "he is sowing",
+   "nl": "hij zaait nu"
+  },
+  "past": {
+   "en": "he sowed",
+   "nl": "hij zaaide"
+  },
+  "perfect": {
+   "en": "he has sown / sowed",
+   "nl": "hij heeft gezaaid"
+  },
+  "future": {
+   "en": "he will sow",
+   "nl": "hij zal zaaien"
+  },
+  "participle": {
+   "en": "sown / sowed",
+   "nl": "gezaaid"
+  }
+ },
+ {
+  "id": "a1:5",
+  "infinitive": {
+   "en": "speak",
+   "nl": "spreken • praten"
+  },
+  "present": {
+   "en": "I speak · he speaks",
+   "nl": "ik spreek · hij spreekt"
+  },
+  "continuous": {
+   "en": "he is speaking",
+   "nl": "hij spreekt nu"
+  },
+  "past": {
+   "en": "he spoke",
+   "nl": "hij sprak"
+  },
+  "perfect": {
+   "en": "he has spoken",
+   "nl": "hij heeft gesproken"
+  },
+  "future": {
+   "en": "he will speak",
+   "nl": "hij zal spreken"
+  },
+  "participle": {
+   "en": "spoken",
+   "nl": "gesproken"
+  }
+ },
+ {
+  "id": "a1:717",
+  "infinitive": {
+   "en": "spell",
+   "nl": "spellen"
+  },
+  "present": {
+   "en": "I spell · he spells",
+   "nl": "ik spel · hij spelt"
+  },
+  "continuous": {
+   "en": "he is spelling",
+   "nl": "hij spelt nu"
+  },
+  "past": {
+   "en": "he spelt / spelled",
+   "nl": "hij spelde"
+  },
+  "perfect": {
+   "en": "he has spelt / spelled",
+   "nl": "hij heeft gespeld"
+  },
+  "future": {
+   "en": "he will spell",
+   "nl": "hij zal spellen"
+  },
+  "participle": {
+   "en": "spelt / spelled",
+   "nl": "gespeld"
+  }
+ },
+ {
+  "id": "a2:1511",
+  "infinitive": {
+   "en": "spend",
+   "nl": "doorbrengen (tijd) • uitgeven (geld)"
+  },
+  "present": {
+   "en": "I spend · he spends",
+   "nl": "ik breng door · hij brengt door"
+  },
+  "continuous": {
+   "en": "he is spending",
+   "nl": "hij brengt nu door"
+  },
+  "past": {
+   "en": "he spent",
+   "nl": "hij bracht door"
+  },
+  "perfect": {
+   "en": "he has spent",
+   "nl": "hij heeft doorgebracht"
+  },
+  "future": {
+   "en": "he will spend",
+   "nl": "hij zal doorbrengen"
+  },
+  "participle": {
+   "en": "spent",
+   "nl": "doorgebracht"
+  }
+ },
+ {
+  "id": "b1:2684",
+  "infinitive": {
+   "en": "spin",
+   "nl": "spinnen (garen) • draaien"
+  },
+  "present": {
+   "en": "I spin · he spins",
+   "nl": "ik spin · hij spint"
+  },
+  "continuous": {
+   "en": "he is spinning",
+   "nl": "hij spint nu"
+  },
+  "past": {
+   "en": "he spun",
+   "nl": "hij spon"
+  },
+  "perfect": {
+   "en": "he has spun",
+   "nl": "hij heeft gesponnen"
+  },
+  "future": {
+   "en": "he will spin",
+   "nl": "hij zal spinnen"
+  },
+  "participle": {
+   "en": "spun",
+   "nl": "gesponnen"
+  }
+ },
+ {
+  "id": "b1:2707",
+  "infinitive": {
+   "en": "spit",
+   "nl": "spugen • spuwen"
+  },
+  "present": {
+   "en": "I spit · he spits",
+   "nl": "ik spuug · hij spuugt"
+  },
+  "continuous": {
+   "en": "he is spitting",
+   "nl": "hij spuugt nu"
+  },
+  "past": {
+   "en": "he spat",
+   "nl": "hij spuugde"
+  },
+  "perfect": {
+   "en": "he has spat",
+   "nl": "hij heeft gespuugd"
+  },
+  "future": {
+   "en": "he will spit",
+   "nl": "hij zal spugen"
+  },
+  "participle": {
+   "en": "spat",
+   "nl": "gespuugd"
+  }
+ },
+ {
+  "id": "b1:2662",
+  "infinitive": {
+   "en": "split",
+   "nl": "splijten • kloven"
+  },
+  "present": {
+   "en": "I split · he splits",
+   "nl": "ik splijt · hij splijt"
+  },
+  "continuous": {
+   "en": "he is splitting",
+   "nl": "hij splijt nu"
+  },
+  "past": {
+   "en": "he split",
+   "nl": "hij spleet"
+  },
+  "perfect": {
+   "en": "he has split",
+   "nl": "hij heeft gespleten"
+  },
+  "future": {
+   "en": "he will split",
+   "nl": "hij zal splijten"
+  },
+  "participle": {
+   "en": "split",
+   "nl": "gespleten"
+  }
+ },
+ {
+  "id": "b1:3055",
+  "infinitive": {
+   "en": "spoil",
+   "nl": "bederven"
+  },
+  "present": {
+   "en": "I spoil · he spoils",
+   "nl": "ik bederf · hij bederft"
+  },
+  "continuous": {
+   "en": "he is spoiling",
+   "nl": "hij bederft nu"
+  },
+  "past": {
+   "en": "he spoilt / spoiled",
+   "nl": "hij bedierf"
+  },
+  "perfect": {
+   "en": "he has spoilt / spoiled",
+   "nl": "hij heeft bedorven"
+  },
+  "future": {
+   "en": "he will spoil",
+   "nl": "hij zal bederven"
+  },
+  "participle": {
+   "en": "spoilt / spoiled",
+   "nl": "bedorven"
+  }
+ },
+ {
+  "id": "b1:3050",
+  "infinitive": {
+   "en": "spread",
+   "nl": "verspreiden • zich verspreiden"
+  },
+  "present": {
+   "en": "I spread · he spreads",
+   "nl": "ik verspreid · hij verspreidt"
+  },
+  "continuous": {
+   "en": "he is spreading",
+   "nl": "hij verspreidt nu"
+  },
+  "past": {
+   "en": "he spread",
+   "nl": "hij verspreidde"
+  },
+  "perfect": {
+   "en": "he has spread",
+   "nl": "hij heeft verspreid"
+  },
+  "future": {
+   "en": "he will spread",
+   "nl": "hij zal verspreiden"
+  },
+  "participle": {
+   "en": "spread",
+   "nl": "verspreid"
+  }
+ },
+ {
+  "id": "a1:576",
+  "infinitive": {
+   "en": "stand",
+   "nl": "staan"
+  },
+  "present": {
+   "en": "I stand · he stands",
+   "nl": "ik sta · hij staat"
+  },
+  "continuous": {
+   "en": "he is standing",
+   "nl": "hij staat nu"
+  },
+  "past": {
+   "en": "he stood",
+   "nl": "hij stond"
+  },
+  "perfect": {
+   "en": "he has stood",
+   "nl": "hij heeft gestaan"
+  },
+  "future": {
+   "en": "he will stand",
+   "nl": "hij zal staan"
+  },
+  "participle": {
+   "en": "stood",
+   "nl": "gestaan"
+  }
+ },
+ {
+  "id": "a2:1375",
+  "infinitive": {
+   "en": "steal",
+   "nl": "stelen"
+  },
+  "present": {
+   "en": "I steal · he steals",
+   "nl": "ik steel · hij steelt"
+  },
+  "continuous": {
+   "en": "he is stealing",
+   "nl": "hij steelt nu"
+  },
+  "past": {
+   "en": "he stole",
+   "nl": "hij stal"
+  },
+  "perfect": {
+   "en": "he has stolen",
+   "nl": "hij heeft gestolen"
+  },
+  "future": {
+   "en": "he will steal",
+   "nl": "hij zal stelen"
+  },
+  "participle": {
+   "en": "stolen",
+   "nl": "gestolen"
+  }
+ },
+ {
+  "id": "b1:2731",
+  "infinitive": {
+   "en": "stick",
+   "nl": "steken • plakken"
+  },
+  "present": {
+   "en": "I stick · he sticks",
+   "nl": "ik steek · hij steekt"
+  },
+  "continuous": {
+   "en": "he is sticking",
+   "nl": "hij steekt nu"
+  },
+  "past": {
+   "en": "he stuck",
+   "nl": "hij stak"
+  },
+  "perfect": {
+   "en": "he has stuck",
+   "nl": "hij heeft gestoken"
+  },
+  "future": {
+   "en": "he will stick",
+   "nl": "hij zal steken"
+  },
+  "participle": {
+   "en": "stuck",
+   "nl": "gestoken"
+  }
+ },
+ {
+  "id": "a2:1387",
+  "infinitive": {
+   "en": "stink",
+   "nl": "stinken"
+  },
+  "present": {
+   "en": "it stinks",
+   "nl": "het stinkt"
+  },
+  "continuous": {
+   "en": "",
+   "nl": ""
+  },
+  "past": {
+   "en": "it stank",
+   "nl": "het stonk"
+  },
+  "perfect": {
+   "en": "it has stunk",
+   "nl": "het heeft gestonken"
+  },
+  "future": {
+   "en": "it will stink",
+   "nl": "het zal stinken"
+  },
+  "participle": {
+   "en": "stunk",
+   "nl": "gestonken"
+  }
+ },
+ {
+  "id": "b1:2791",
+  "infinitive": {
+   "en": "strike",
+   "nl": "staken • slaan"
+  },
+  "present": {
+   "en": "I strike · he strikes",
+   "nl": "ik staak · hij staakt"
+  },
+  "continuous": {
+   "en": "he is striking",
+   "nl": "hij staakt nu"
+  },
+  "past": {
+   "en": "he struck",
+   "nl": "hij staakte"
+  },
+  "perfect": {
+   "en": "he has struck",
+   "nl": "hij heeft gestaakt"
+  },
+  "future": {
+   "en": "he will strike",
+   "nl": "hij zal staken"
+  },
+  "participle": {
+   "en": "struck",
+   "nl": "gestaakt"
+  }
+ },
+ {
+  "id": "b1:919",
+  "infinitive": {
+   "en": "swear",
+   "nl": "vloeken • zweren"
+  },
+  "present": {
+   "en": "I swear · he swears",
+   "nl": "ik vloek · hij vloekt"
+  },
+  "continuous": {
+   "en": "he is swearing",
+   "nl": "hij vloekt nu"
+  },
+  "past": {
+   "en": "he swore",
+   "nl": "hij vloekte"
+  },
+  "perfect": {
+   "en": "he has sworn",
+   "nl": "hij heeft gevloekt"
+  },
+  "future": {
+   "en": "he will swear",
+   "nl": "hij zal vloeken"
+  },
+  "participle": {
+   "en": "sworn",
+   "nl": "gevloekt"
+  }
+ },
+ {
+  "id": "a2:466",
+  "infinitive": {
+   "en": "sweep",
+   "nl": "vegen"
+  },
+  "present": {
+   "en": "I sweep · he sweeps",
+   "nl": "ik veeg · hij veegt"
+  },
+  "continuous": {
+   "en": "he is sweeping",
+   "nl": "hij veegt nu"
+  },
+  "past": {
+   "en": "he swept",
+   "nl": "hij veegde"
+  },
+  "perfect": {
+   "en": "he has swept",
+   "nl": "hij heeft geveegd"
+  },
+  "future": {
+   "en": "he will sweep",
+   "nl": "hij zal vegen"
+  },
+  "participle": {
+   "en": "swept",
+   "nl": "geveegd"
+  }
+ },
+ {
+  "id": "b1:2553",
+  "infinitive": {
+   "en": "swell",
+   "nl": "zwellen • opzwellen"
+  },
+  "present": {
+   "en": "it swells",
+   "nl": "het zwelt"
+  },
+  "continuous": {
+   "en": "it is swelling",
+   "nl": "het zwelt nu"
+  },
+  "past": {
+   "en": "it swelled",
+   "nl": "het zwol"
+  },
+  "perfect": {
+   "en": "it has swollen / swelled",
+   "nl": "het is gezwollen"
+  },
+  "future": {
+   "en": "it will swell",
+   "nl": "het zal zwellen"
+  },
+  "participle": {
+   "en": "swollen / swelled",
+   "nl": "gezwollen"
+  }
+ },
+ {
+  "id": "a1:531",
+  "infinitive": {
+   "en": "swim",
+   "nl": "zwemmen"
+  },
+  "present": {
+   "en": "I swim · he swims",
+   "nl": "ik zwem · hij zwemt"
+  },
+  "continuous": {
+   "en": "he is swimming",
+   "nl": "hij zwemt nu"
+  },
+  "past": {
+   "en": "he swam",
+   "nl": "hij zwom"
+  },
+  "perfect": {
+   "en": "he has swum",
+   "nl": "hij heeft gezwommen"
+  },
+  "future": {
+   "en": "he will swim",
+   "nl": "hij zal zwemmen"
+  },
+  "participle": {
+   "en": "swum",
+   "nl": "gezwommen"
+  }
+ },
+ {
+  "id": "a2:1211",
+  "infinitive": {
+   "en": "swing",
+   "nl": "schommelen"
+  },
+  "present": {
+   "en": "I swing · he swings",
+   "nl": "ik schommel · hij schommelt"
+  },
+  "continuous": {
+   "en": "he is swinging",
+   "nl": "hij schommelt nu"
+  },
+  "past": {
+   "en": "he swung",
+   "nl": "hij schommelde"
+  },
+  "perfect": {
+   "en": "he has swung",
+   "nl": "hij heeft geschommeld"
+  },
+  "future": {
+   "en": "he will swing",
+   "nl": "hij zal schommelen"
+  },
+  "participle": {
+   "en": "swung",
+   "nl": "geschommeld"
+  }
+ },
+ {
+  "id": "a1:435",
+  "infinitive": {
+   "en": "take",
+   "nl": "nemen • pakken"
+  },
+  "present": {
+   "en": "I take · he takes",
+   "nl": "ik neem · hij neemt"
+  },
+  "continuous": {
+   "en": "he is taking",
+   "nl": "hij neemt nu"
+  },
+  "past": {
+   "en": "he took",
+   "nl": "hij nam"
+  },
+  "perfect": {
+   "en": "he has taken",
+   "nl": "hij heeft genomen"
+  },
+  "future": {
+   "en": "he will take",
+   "nl": "hij zal nemen"
+  },
+  "participle": {
+   "en": "taken",
+   "nl": "genomen"
+  }
+ },
+ {
+  "id": "a2:874",
+  "infinitive": {
+   "en": "teach",
+   "nl": "onderwijzen • leren"
+  },
+  "present": {
+   "en": "I teach · he teaches",
+   "nl": "ik onderwijs · hij onderwijst"
+  },
+  "continuous": {
+   "en": "he is teaching",
+   "nl": "hij onderwijst nu"
+  },
+  "past": {
+   "en": "he taught",
+   "nl": "hij onderwees"
+  },
+  "perfect": {
+   "en": "he has taught",
+   "nl": "hij heeft onderwezen"
+  },
+  "future": {
+   "en": "he will teach",
+   "nl": "hij zal onderwijzen"
+  },
+  "participle": {
+   "en": "taught",
+   "nl": "onderwezen"
+  }
+ },
+ {
+  "id": "b1:2275",
+  "infinitive": {
+   "en": "tear",
+   "nl": "scheuren"
+  },
+  "present": {
+   "en": "I tear · he tears",
+   "nl": "ik scheur · hij scheurt"
+  },
+  "continuous": {
+   "en": "he is tearing",
+   "nl": "hij scheurt nu"
+  },
+  "past": {
+   "en": "he tore",
+   "nl": "hij scheurde"
+  },
+  "perfect": {
+   "en": "he has torn",
+   "nl": "hij heeft gescheurd"
+  },
+  "future": {
+   "en": "he will tear",
+   "nl": "hij zal scheuren"
+  },
+  "participle": {
+   "en": "torn",
+   "nl": "gescheurd"
+  }
+ },
+ {
+  "id": "a2:433",
+  "infinitive": {
+   "en": "tell",
+   "nl": "vertellen • zeggen"
+  },
+  "present": {
+   "en": "I tell · he tells",
+   "nl": "ik vertel · hij vertelt"
+  },
+  "continuous": {
+   "en": "he is telling",
+   "nl": "hij vertelt nu"
+  },
+  "past": {
+   "en": "he told",
+   "nl": "hij vertelde"
+  },
+  "perfect": {
+   "en": "he has told",
+   "nl": "hij heeft verteld"
+  },
+  "future": {
+   "en": "he will tell",
+   "nl": "hij zal vertellen"
+  },
+  "participle": {
+   "en": "told",
+   "nl": "verteld"
+  }
+ },
+ {
+  "id": "a1:133",
+  "infinitive": {
+   "en": "think",
+   "nl": "denken"
+  },
+  "present": {
+   "en": "I think · he thinks",
+   "nl": "ik denk · hij denkt"
+  },
+  "continuous": {
+   "en": "he is thinking",
+   "nl": "hij denkt nu"
+  },
+  "past": {
+   "en": "he thought",
+   "nl": "hij dacht"
+  },
+  "perfect": {
+   "en": "he has thought",
+   "nl": "hij heeft gedacht"
+  },
+  "future": {
+   "en": "he will think",
+   "nl": "hij zal denken"
+  },
+  "participle": {
+   "en": "thought",
+   "nl": "gedacht"
+  }
+ },
+ {
+  "id": "a2:1578",
+  "infinitive": {
+   "en": "throw",
+   "nl": "gooien • werpen"
+  },
+  "present": {
+   "en": "I throw · he throws",
+   "nl": "ik gooi · hij gooit"
+  },
+  "continuous": {
+   "en": "he is throwing",
+   "nl": "hij gooit nu"
+  },
+  "past": {
+   "en": "he threw",
+   "nl": "hij gooide"
+  },
+  "perfect": {
+   "en": "he has thrown",
+   "nl": "hij heeft gegooid"
+  },
+  "future": {
+   "en": "he will throw",
+   "nl": "hij zal gooien"
+  },
+  "participle": {
+   "en": "thrown",
+   "nl": "gegooid"
+  }
+ },
+ {
+  "id": "c1:520",
+  "infinitive": {
+   "en": "undertake",
+   "nl": "zich verplichten • ondernemen"
+  },
+  "present": {
+   "en": "I undertake · he undertakes",
+   "nl": "ik verplicht me · hij verplicht zich"
+  },
+  "continuous": {
+   "en": "he is undertaking",
+   "nl": "hij verplicht zich nu"
+  },
+  "past": {
+   "en": "he undertook",
+   "nl": "hij verplichtte zich"
+  },
+  "perfect": {
+   "en": "he has undertaken",
+   "nl": "hij heeft zich verplicht"
+  },
+  "future": {
+   "en": "he will undertake",
+   "nl": "hij zal zich verplichten"
+  },
+  "participle": {
+   "en": "undertaken",
+   "nl": "zich verplicht"
+  }
+ },
+ {
+  "id": "a1:621",
+  "infinitive": {
+   "en": "understand",
+   "nl": "begrijpen • verstaan"
+  },
+  "present": {
+   "en": "I understand · he understands",
+   "nl": "ik begrijp · hij begrijpt"
+  },
+  "continuous": {
+   "en": "",
+   "nl": ""
+  },
+  "past": {
+   "en": "he understood",
+   "nl": "hij begreep"
+  },
+  "perfect": {
+   "en": "he has understood",
+   "nl": "hij heeft begrepen"
+  },
+  "future": {
+   "en": "he will understand",
+   "nl": "hij zal begrijpen"
+  },
+  "participle": {
+   "en": "understood",
+   "nl": "begrepen"
+  }
+ },
+ {
+  "id": "a2:1563",
+  "infinitive": {
+   "en": "wake",
+   "nl": "wekken • wakker worden"
+  },
+  "present": {
+   "en": "I wake · he wakes",
+   "nl": "ik wek · hij wekt"
+  },
+  "continuous": {
+   "en": "he is waking",
+   "nl": "hij wekt nu"
+  },
+  "past": {
+   "en": "he woke",
+   "nl": "hij wekte"
+  },
+  "perfect": {
+   "en": "he has woken",
+   "nl": "hij heeft gewekt"
+  },
+  "future": {
+   "en": "he will wake",
+   "nl": "hij zal wekken"
+  },
+  "participle": {
+   "en": "woken",
+   "nl": "gewekt"
+  }
+ },
+ {
+  "id": "b1:3377",
+  "infinitive": {
+   "en": "wear",
+   "nl": "dragen • aanhebben"
+  },
+  "present": {
+   "en": "I wear · he wears",
+   "nl": "ik draag · hij draagt"
+  },
+  "continuous": {
+   "en": "he is wearing",
+   "nl": "hij draagt nu"
+  },
+  "past": {
+   "en": "he wore",
+   "nl": "hij droeg"
+  },
+  "perfect": {
+   "en": "he has worn",
+   "nl": "hij heeft gedragen"
+  },
+  "future": {
+   "en": "he will wear",
+   "nl": "hij zal dragen"
+  },
+  "participle": {
+   "en": "worn",
+   "nl": "gedragen"
+  }
+ },
+ {
+  "id": "b2:2035",
+  "infinitive": {
+   "en": "weave",
+   "nl": "weven"
+  },
+  "present": {
+   "en": "I weave · he weaves",
+   "nl": "ik weef · hij weeft"
+  },
+  "continuous": {
+   "en": "he is weaving",
+   "nl": "hij weeft nu"
+  },
+  "past": {
+   "en": "he wove",
+   "nl": "hij weefde"
+  },
+  "perfect": {
+   "en": "he has woven",
+   "nl": "hij heeft geweven"
+  },
+  "future": {
+   "en": "he will weave",
+   "nl": "hij zal weven"
+  },
+  "participle": {
+   "en": "woven",
+   "nl": "geweven"
+  }
+ },
+ {
+  "id": "a2:591",
+  "infinitive": {
+   "en": "win",
+   "nl": "winnen"
+  },
+  "present": {
+   "en": "I win · he wins",
+   "nl": "ik win · hij wint"
+  },
+  "continuous": {
+   "en": "he is winning",
+   "nl": "hij wint nu"
+  },
+  "past": {
+   "en": "he won",
+   "nl": "hij won"
+  },
+  "perfect": {
+   "en": "he has won",
+   "nl": "hij heeft gewonnen"
+  },
+  "future": {
+   "en": "he will win",
+   "nl": "hij zal winnen"
+  },
+  "participle": {
+   "en": "won",
+   "nl": "gewonnen"
+  }
+ },
+ {
+  "id": "b1:2466",
+  "infinitive": {
+   "en": "wind",
+   "nl": "winden • wikkelen"
+  },
+  "present": {
+   "en": "I wind · he winds",
+   "nl": "ik wind · hij windt"
+  },
+  "continuous": {
+   "en": "he is winding",
+   "nl": "hij windt nu"
+  },
+  "past": {
+   "en": "he wound",
+   "nl": "hij wond"
+  },
+  "perfect": {
+   "en": "he has wound",
+   "nl": "hij heeft gewonden"
+  },
+  "future": {
+   "en": "he will wind",
+   "nl": "hij zal winden"
+  },
+  "participle": {
+   "en": "wound",
+   "nl": "gewonden"
+  }
+ },
+ {
+  "id": "b1:3361",
+  "infinitive": {
+   "en": "withdraw",
+   "nl": "opnemen (geld)"
+  },
+  "present": {
+   "en": "I withdraw · he withdraws",
+   "nl": "ik neem op · hij neemt op"
+  },
+  "continuous": {
+   "en": "he is withdrawing",
+   "nl": "hij neemt nu op"
+  },
+  "past": {
+   "en": "he withdrew",
+   "nl": "hij nam op"
+  },
+  "perfect": {
+   "en": "he has withdrawn",
+   "nl": "hij heeft opgenomen"
+  },
+  "future": {
+   "en": "he will withdraw",
+   "nl": "hij zal opnemen"
+  },
+  "participle": {
+   "en": "withdrawn",
+   "nl": "opgenomen"
+  }
+ },
+ {
+  "id": "c1:525",
+  "infinitive": {
+   "en": "withhold",
+   "nl": "verzwijgen • achterhouden"
+  },
+  "present": {
+   "en": "I withhold · he withholds",
+   "nl": "ik verzwijg · hij verzwijgt"
+  },
+  "continuous": {
+   "en": "he is withholding",
+   "nl": "hij verzwijgt nu"
+  },
+  "past": {
+   "en": "he withheld",
+   "nl": "hij verzweeg"
+  },
+  "perfect": {
+   "en": "he has withheld",
+   "nl": "hij heeft verzwegen"
+  },
+  "future": {
+   "en": "he will withhold",
+   "nl": "hij zal verzwijgen"
+  },
+  "participle": {
+   "en": "withheld",
+   "nl": "verzwegen"
+  }
+ },
+ {
+  "id": "b2:2711",
+  "infinitive": {
+   "en": "withstand",
+   "nl": "doorstaan • weerstaan"
+  },
+  "present": {
+   "en": "I withstand · he withstands",
+   "nl": "ik doorsta · hij doorstaat"
+  },
+  "continuous": {
+   "en": "he is withstanding",
+   "nl": "hij doorstaat nu"
+  },
+  "past": {
+   "en": "he withstood",
+   "nl": "hij doorstond"
+  },
+  "perfect": {
+   "en": "he has withstood",
+   "nl": "hij heeft doorstaan"
+  },
+  "future": {
+   "en": "he will withstand",
+   "nl": "hij zal doorstaan"
+  },
+  "participle": {
+   "en": "withstood",
+   "nl": "doorstaan"
+  }
+ },
+ {
+  "id": "a1:524",
+  "infinitive": {
+   "en": "write",
+   "nl": "schrijven"
+  },
+  "present": {
+   "en": "I write · he writes",
+   "nl": "ik schrijf · hij schrijft"
+  },
+  "continuous": {
+   "en": "he is writing",
+   "nl": "hij schrijft nu"
+  },
+  "past": {
+   "en": "he wrote",
+   "nl": "hij schreef"
+  },
+  "perfect": {
+   "en": "he has written",
+   "nl": "hij heeft geschreven"
+  },
+  "future": {
+   "en": "he will write",
+   "nl": "hij zal schrijven"
+  },
+  "participle": {
+   "en": "written",
+   "nl": "geschreven"
+  }
+ },
+ {
+  "id": "a1:36",
+  "infinitive": {
+   "en": "answer",
+   "nl": "antwoorden"
+  },
+  "present": {
+   "en": "I answer · he answers",
+   "nl": "ik antwoord · hij antwoordt"
+  },
+  "continuous": {
+   "en": "he is answering",
+   "nl": "hij antwoordt nu"
+  },
+  "past": {
+   "en": "he answered",
+   "nl": "hij antwoordde"
+  },
+  "perfect": {
+   "en": "he has answered",
+   "nl": "hij heeft geantwoord"
+  },
+  "future": {
+   "en": "he will answer",
+   "nl": "hij zal antwoorden"
+  },
+  "participle": {
+   "en": "answered",
+   "nl": "geantwoord"
+  }
+ },
+ {
+  "id": "a1:28",
+  "infinitive": {
+   "en": "arrive",
+   "nl": "aankomen"
+  },
+  "present": {
+   "en": "I arrive · he arrives",
+   "nl": "ik kom aan · hij komt aan"
+  },
+  "continuous": {
+   "en": "he is arriving",
+   "nl": "hij komt nu aan"
+  },
+  "past": {
+   "en": "he arrived",
+   "nl": "hij kwam aan"
+  },
+  "perfect": {
+   "en": "he has arrived",
+   "nl": "hij is aangekomen"
+  },
+  "future": {
+   "en": "he will arrive",
+   "nl": "hij zal aankomen"
+  },
+  "participle": {
+   "en": "arrived",
+   "nl": "aangekomen"
+  }
+ },
+ {
+  "id": "a1:197",
+  "infinitive": {
+   "en": "ask",
+   "nl": "vragen"
+  },
+  "present": {
+   "en": "I ask · he asks",
+   "nl": "ik vraag · hij vraagt"
+  },
+  "continuous": {
+   "en": "he is asking",
+   "nl": "hij vraagt nu"
+  },
+  "past": {
+   "en": "he asked",
+   "nl": "hij vroeg"
+  },
+  "perfect": {
+   "en": "he has asked",
+   "nl": "hij heeft gevraagd"
+  },
+  "future": {
+   "en": "he will ask",
+   "nl": "hij zal vragen"
+  },
+  "participle": {
+   "en": "asked",
+   "nl": "gevraagd"
+  }
+ },
+ {
+  "id": "a1:242",
+  "infinitive": {
+   "en": "believe",
+   "nl": "geloven"
+  },
+  "present": {
+   "en": "I believe · he believes",
+   "nl": "ik geloof · hij gelooft"
+  },
+  "continuous": {
+   "en": "",
+   "nl": ""
+  },
+  "past": {
+   "en": "he believed",
+   "nl": "hij geloofde"
+  },
+  "perfect": {
+   "en": "he has believed",
+   "nl": "hij heeft geloofd"
+  },
+  "future": {
+   "en": "he will believe",
+   "nl": "hij zal geloven"
+  },
+  "participle": {
+   "en": "believed",
+   "nl": "geloofd"
+  }
+ },
+ {
+  "id": "a1:47",
+  "infinitive": {
+   "en": "breathe",
+   "nl": "ademen"
+  },
+  "present": {
+   "en": "I breathe · he breathes",
+   "nl": "ik adem · hij ademt"
+  },
+  "continuous": {
+   "en": "he is breathing",
+   "nl": "hij ademt nu"
+  },
+  "past": {
+   "en": "he breathed",
+   "nl": "hij ademde"
+  },
+  "perfect": {
+   "en": "he has breathed",
+   "nl": "hij heeft geademd"
+  },
+  "future": {
+   "en": "he will breathe",
+   "nl": "hij zal ademen"
+  },
+  "participle": {
+   "en": "breathed",
+   "nl": "geademd"
+  }
+ },
+ {
+  "id": "a1:16",
+  "infinitive": {
+   "en": "call",
+   "nl": "opbellen • roepen"
+  },
+  "present": {
+   "en": "I call · he calls",
+   "nl": "ik bel op · hij belt op"
+  },
+  "continuous": {
+   "en": "he is calling",
+   "nl": "hij belt nu op"
+  },
+  "past": {
+   "en": "he called",
+   "nl": "hij belde op"
+  },
+  "perfect": {
+   "en": "he has called",
+   "nl": "hij heeft opgebeld"
+  },
+  "future": {
+   "en": "he will call",
+   "nl": "hij zal opbellen"
+  },
+  "participle": {
+   "en": "called",
+   "nl": "opgebeld"
+  }
+ },
+ {
+  "id": "a2:11",
+  "infinitive": {
+   "en": "cancel",
+   "nl": "afzeggen • annuleren"
+  },
+  "present": {
+   "en": "I cancel · he cancels",
+   "nl": "ik zeg af · hij zegt af"
+  },
+  "continuous": {
+   "en": "he is cancelling",
+   "nl": "hij zegt nu af"
+  },
+  "past": {
+   "en": "he cancelled",
+   "nl": "hij zei af"
+  },
+  "perfect": {
+   "en": "he has cancelled",
+   "nl": "hij heeft afgezegd"
+  },
+  "future": {
+   "en": "he will cancel",
+   "nl": "hij zal afzeggen"
+  },
+  "participle": {
+   "en": "cancelled",
+   "nl": "afgezegd"
+  }
+ },
+ {
+  "id": "a2:1456",
+  "infinitive": {
+   "en": "carry",
+   "nl": "dragen"
+  },
+  "present": {
+   "en": "I carry · he carries",
+   "nl": "ik draag · hij draagt"
+  },
+  "continuous": {
+   "en": "he is carrying",
+   "nl": "hij draagt nu"
+  },
+  "past": {
+   "en": "he carried",
+   "nl": "hij droeg"
+  },
+  "perfect": {
+   "en": "he has carried",
+   "nl": "hij heeft gedragen"
+  },
+  "future": {
+   "en": "he will carry",
+   "nl": "hij zal dragen"
+  },
+  "participle": {
+   "en": "carried",
+   "nl": "gedragen"
+  }
+ },
+ {
+  "id": "a1:487",
+  "infinitive": {
+   "en": "clean",
+   "nl": "schoonmaken • poetsen"
+  },
+  "present": {
+   "en": "I clean · he cleans",
+   "nl": "ik maak schoon · hij maakt schoon"
+  },
+  "continuous": {
+   "en": "he is cleaning",
+   "nl": "hij maakt nu schoon"
+  },
+  "past": {
+   "en": "he cleaned",
+   "nl": "hij maakte schoon"
+  },
+  "perfect": {
+   "en": "he has cleaned",
+   "nl": "hij heeft schoongemaakt"
+  },
+  "future": {
+   "en": "he will clean",
+   "nl": "hij zal schoonmaken"
+  },
+  "participle": {
+   "en": "cleaned",
+   "nl": "schoongemaakt"
+  }
+ },
+ {
+  "id": "a2:1228",
+  "infinitive": {
+   "en": "close",
+   "nl": "sluiten"
+  },
+  "present": {
+   "en": "I close · he closes",
+   "nl": "ik sluit · hij sluit"
+  },
+  "continuous": {
+   "en": "he is closing",
+   "nl": "hij sluit nu"
+  },
+  "past": {
+   "en": "he closed",
+   "nl": "hij sloot"
+  },
+  "perfect": {
+   "en": "he has closed",
+   "nl": "hij heeft gesloten"
+  },
+  "future": {
+   "en": "he will close",
+   "nl": "hij zal sluiten"
+  },
+  "participle": {
+   "en": "closed",
+   "nl": "gesloten"
+  }
+ },
+ {
+  "id": "a1:317",
+  "infinitive": {
+   "en": "cook",
+   "nl": "koken"
+  },
+  "present": {
+   "en": "I cook · he cooks",
+   "nl": "ik kook · hij kookt"
+  },
+  "continuous": {
+   "en": "he is cooking",
+   "nl": "hij kookt nu"
+  },
+  "past": {
+   "en": "he cooked",
+   "nl": "hij kookte"
+  },
+  "perfect": {
+   "en": "he has cooked",
+   "nl": "hij heeft gekookt"
+  },
+  "future": {
+   "en": "he will cook",
+   "nl": "hij zal koken"
+  },
+  "participle": {
+   "en": "cooked",
+   "nl": "gekookt"
+  }
+ },
+ {
+  "id": "a1:650",
+  "infinitive": {
+   "en": "cry",
+   "nl": "huilen"
+  },
+  "present": {
+   "en": "I cry · he cries",
+   "nl": "ik huil · hij huilt"
+  },
+  "continuous": {
+   "en": "he is crying",
+   "nl": "hij huilt nu"
+  },
+  "past": {
+   "en": "he cried",
+   "nl": "hij huilde"
+  },
+  "perfect": {
+   "en": "he has cried",
+   "nl": "hij heeft gehuild"
+  },
+  "future": {
+   "en": "he will cry",
+   "nl": "hij zal huilen"
+  },
+  "participle": {
+   "en": "cried",
+   "nl": "gehuild"
+  }
+ },
+ {
+  "id": "a1:588",
+  "infinitive": {
+   "en": "dance",
+   "nl": "dansen"
+  },
+  "present": {
+   "en": "I dance · he dances",
+   "nl": "ik dans · hij danst"
+  },
+  "continuous": {
+   "en": "he is dancing",
+   "nl": "hij danst nu"
+  },
+  "past": {
+   "en": "he danced",
+   "nl": "hij danste"
+  },
+  "perfect": {
+   "en": "he has danced",
+   "nl": "hij heeft gedanst"
+  },
+  "future": {
+   "en": "he will dance",
+   "nl": "hij zal dansen"
+  },
+  "participle": {
+   "en": "danced",
+   "nl": "gedanst"
+  }
+ },
+ {
+  "id": "a2:1380",
+  "infinitive": {
+   "en": "die",
+   "nl": "sterven • doodgaan"
+  },
+  "present": {
+   "en": "I die · he dies",
+   "nl": "ik sterf · hij sterft"
+  },
+  "continuous": {
+   "en": "he is dying",
+   "nl": "hij sterft nu"
+  },
+  "past": {
+   "en": "he died",
+   "nl": "hij stierf"
+  },
+  "perfect": {
+   "en": "he has died",
+   "nl": "hij is gestorven"
+  },
+  "future": {
+   "en": "he will die",
+   "nl": "hij zal sterven"
+  },
+  "participle": {
+   "en": "died",
+   "nl": "gestorven"
+  }
+ },
+ {
+  "id": "a1:257",
+  "infinitive": {
+   "en": "greet",
+   "nl": "groeten • begroeten"
+  },
+  "present": {
+   "en": "I greet · he greets",
+   "nl": "ik groet · hij groet"
+  },
+  "continuous": {
+   "en": "he is greeting",
+   "nl": "hij groet nu"
+  },
+  "past": {
+   "en": "he greeted",
+   "nl": "hij groette"
+  },
+  "perfect": {
+   "en": "he has greeted",
+   "nl": "hij heeft gegroet"
+  },
+  "future": {
+   "en": "he will greet",
+   "nl": "hij zal groeten"
+  },
+  "participle": {
+   "en": "greeted",
+   "nl": "gegroet"
+  }
+ },
+ {
+  "id": "a1:277",
+  "infinitive": {
+   "en": "help",
+   "nl": "helpen"
+  },
+  "present": {
+   "en": "I help · he helps",
+   "nl": "ik help · hij helpt"
+  },
+  "continuous": {
+   "en": "he is helping",
+   "nl": "hij helpt nu"
+  },
+  "past": {
+   "en": "he helped",
+   "nl": "hij hielp"
+  },
+  "perfect": {
+   "en": "he has helped",
+   "nl": "hij heeft geholpen"
+  },
+  "future": {
+   "en": "he will help",
+   "nl": "hij zal helpen"
+  },
+  "participle": {
+   "en": "helped",
+   "nl": "geholpen"
+  }
+ },
+ {
+  "id": "a1:321",
+  "infinitive": {
+   "en": "kiss",
+   "nl": "kussen"
+  },
+  "present": {
+   "en": "I kiss · he kisses",
+   "nl": "ik kus · hij kust"
+  },
+  "continuous": {
+   "en": "he is kissing",
+   "nl": "hij kust nu"
+  },
+  "past": {
+   "en": "he kissed",
+   "nl": "hij kuste"
+  },
+  "perfect": {
+   "en": "he has kissed",
+   "nl": "hij heeft gekust"
+  },
+  "future": {
+   "en": "he will kiss",
+   "nl": "hij zal kussen"
+  },
+  "participle": {
+   "en": "kissed",
+   "nl": "gekust"
+  }
+ },
+ {
+  "id": "a1:323",
+  "infinitive": {
+   "en": "laugh",
+   "nl": "lachen"
+  },
+  "present": {
+   "en": "I laugh · he laughs",
+   "nl": "ik lach · hij lacht"
+  },
+  "continuous": {
+   "en": "he is laughing",
+   "nl": "hij lacht nu"
+  },
+  "past": {
+   "en": "he laughed",
+   "nl": "hij lachte"
+  },
+  "perfect": {
+   "en": "he has laughed",
+   "nl": "hij heeft gelachen"
+  },
+  "future": {
+   "en": "he will laugh",
+   "nl": "hij zal lachen"
+  },
+  "participle": {
+   "en": "laughed",
+   "nl": "gelachen"
+  }
+ },
+ {
+  "id": "a1:225",
+  "infinitive": {
+   "en": "like",
+   "nl": "leuk vinden • bevallen"
+  },
+  "present": {
+   "en": "I like · he likes",
+   "nl": "ik vind leuk · hij vindt leuk"
+  },
+  "continuous": {
+   "en": "",
+   "nl": ""
+  },
+  "past": {
+   "en": "he liked",
+   "nl": "hij vond leuk"
+  },
+  "perfect": {
+   "en": "he has liked",
+   "nl": "hij heeft leuk gevonden"
+  },
+  "future": {
+   "en": "he will like",
+   "nl": "hij zal leuk vinden"
+  },
+  "participle": {
+   "en": "liked",
+   "nl": "leuk gevonden"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "listen",
+   "nl": "luisteren"
+  },
+  "present": {
+   "en": "I listen · he listens",
+   "nl": "ik luister · hij luistert"
+  },
+  "continuous": {
+   "en": "he is listening",
+   "nl": "hij luistert nu"
+  },
+  "past": {
+   "en": "he listened",
+   "nl": "hij luisterde"
+  },
+  "perfect": {
+   "en": "he has listened",
+   "nl": "hij heeft geluisterd"
+  },
+  "future": {
+   "en": "he will listen",
+   "nl": "hij zal luisteren"
+  },
+  "participle": {
+   "en": "listened",
+   "nl": "geluisterd"
+  }
+ },
+ {
+  "id": "a1:360",
+  "infinitive": {
+   "en": "live",
+   "nl": "leven • wonen"
+  },
+  "present": {
+   "en": "I live · he lives",
+   "nl": "ik leef · hij leeft"
+  },
+  "continuous": {
+   "en": "he is living",
+   "nl": "hij leeft nu"
+  },
+  "past": {
+   "en": "he lived",
+   "nl": "hij leefde"
+  },
+  "perfect": {
+   "en": "he has lived",
+   "nl": "hij heeft geleefd"
+  },
+  "future": {
+   "en": "he will live",
+   "nl": "hij zal leven"
+  },
+  "participle": {
+   "en": "lived",
+   "nl": "geleefd"
+  }
+ },
+ {
+  "id": "a1:510",
+  "infinitive": {
+   "en": "look",
+   "nl": "kijken"
+  },
+  "present": {
+   "en": "I look · he looks",
+   "nl": "ik kijk · hij kijkt"
+  },
+  "continuous": {
+   "en": "he is looking",
+   "nl": "hij kijkt nu"
+  },
+  "past": {
+   "en": "he looked",
+   "nl": "hij keek"
+  },
+  "perfect": {
+   "en": "he has looked",
+   "nl": "hij heeft gekeken"
+  },
+  "future": {
+   "en": "he will look",
+   "nl": "hij zal kijken"
+  },
+  "participle": {
+   "en": "looked",
+   "nl": "gekeken"
+  }
+ },
+ {
+  "id": "a1:375",
+  "infinitive": {
+   "en": "love",
+   "nl": "houden van • liefhebben"
+  },
+  "present": {
+   "en": "I love · he loves",
+   "nl": "ik houd van · hij houdt van"
+  },
+  "continuous": {
+   "en": "",
+   "nl": ""
+  },
+  "past": {
+   "en": "he loved",
+   "nl": "hij hield van"
+  },
+  "perfect": {
+   "en": "he has loved",
+   "nl": "hij heeft gehouden van"
+  },
+  "future": {
+   "en": "he will love",
+   "nl": "hij zal houden van"
+  },
+  "participle": {
+   "en": "loved",
+   "nl": "gehouden van"
+  }
+ },
+ {
+  "id": "a1:106",
+  "infinitive": {
+   "en": "need",
+   "nl": "nodig hebben"
+  },
+  "present": {
+   "en": "I need · he needs",
+   "nl": "ik heb nodig · hij heeft nodig"
+  },
+  "continuous": {
+   "en": "",
+   "nl": ""
+  },
+  "past": {
+   "en": "he needed",
+   "nl": "hij had nodig"
+  },
+  "perfect": {
+   "en": "he has needed",
+   "nl": "hij heeft nodig gehad"
+  },
+  "future": {
+   "en": "he will need",
+   "nl": "hij zal nodig hebben"
+  },
+  "participle": {
+   "en": "needed",
+   "nl": "nodig gehad"
+  }
+ },
+ {
+  "id": "a1:460",
+  "infinitive": {
+   "en": "open",
+   "nl": "openen • opendoen"
+  },
+  "present": {
+   "en": "I open · he opens",
+   "nl": "ik open · hij opent"
+  },
+  "continuous": {
+   "en": "he is opening",
+   "nl": "hij opent nu"
+  },
+  "past": {
+   "en": "he opened",
+   "nl": "hij opende"
+  },
+  "perfect": {
+   "en": "he has opened",
+   "nl": "hij heeft geopend"
+  },
+  "future": {
+   "en": "he will open",
+   "nl": "hij zal openen"
+  },
+  "participle": {
+   "en": "opened",
+   "nl": "geopend"
+  }
+ },
+ {
+  "id": "a1:391",
+  "infinitive": {
+   "en": "paint",
+   "nl": "schilderen • verven"
+  },
+  "present": {
+   "en": "I paint · he paints",
+   "nl": "ik schilder · hij schildert"
+  },
+  "continuous": {
+   "en": "he is painting",
+   "nl": "hij schildert nu"
+  },
+  "past": {
+   "en": "he painted",
+   "nl": "hij schilderde"
+  },
+  "perfect": {
+   "en": "he has painted",
+   "nl": "hij heeft geschilderd"
+  },
+  "future": {
+   "en": "he will paint",
+   "nl": "hij zal schilderen"
+  },
+  "participle": {
+   "en": "painted",
+   "nl": "geschilderd"
+  }
+ },
+ {
+  "id": "a2:1700",
+  "infinitive": {
+   "en": "plan",
+   "nl": "plannen"
+  },
+  "present": {
+   "en": "I plan · he plans",
+   "nl": "ik plan · hij plant"
+  },
+  "continuous": {
+   "en": "he is planning",
+   "nl": "hij plant nu"
+  },
+  "past": {
+   "en": "he planned",
+   "nl": "hij plande"
+  },
+  "perfect": {
+   "en": "he has planned",
+   "nl": "hij heeft gepland"
+  },
+  "future": {
+   "en": "he will plan",
+   "nl": "hij zal plannen"
+  },
+  "participle": {
+   "en": "planned",
+   "nl": "gepland"
+  }
+ },
+ {
+  "id": "a1:572",
+  "infinitive": {
+   "en": "play",
+   "nl": "spelen"
+  },
+  "present": {
+   "en": "I play · he plays",
+   "nl": "ik speel · hij speelt"
+  },
+  "continuous": {
+   "en": "he is playing",
+   "nl": "hij speelt nu"
+  },
+  "past": {
+   "en": "he played",
+   "nl": "hij speelde"
+  },
+  "perfect": {
+   "en": "he has played",
+   "nl": "hij heeft gespeeld"
+  },
+  "future": {
+   "en": "he will play",
+   "nl": "hij zal spelen"
+  },
+  "participle": {
+   "en": "played",
+   "nl": "gespeeld"
+  }
+ },
+ {
+  "id": "a2:1481",
+  "infinitive": {
+   "en": "practise",
+   "nl": "oefenen"
+  },
+  "present": {
+   "en": "I practise · he practises",
+   "nl": "ik oefen · hij oefent"
+  },
+  "continuous": {
+   "en": "he is practising",
+   "nl": "hij oefent nu"
+  },
+  "past": {
+   "en": "he practised",
+   "nl": "hij oefende"
+  },
+  "perfect": {
+   "en": "he has practised",
+   "nl": "hij heeft geoefend"
+  },
+  "future": {
+   "en": "he will practise",
+   "nl": "hij zal oefenen"
+  },
+  "participle": {
+   "en": "practised",
+   "nl": "geoefend"
+  }
+ },
+ {
+  "id": "a1:495",
+  "infinitive": {
+   "en": "rain",
+   "nl": "regenen"
+  },
+  "present": {
+   "en": "it rains",
+   "nl": "het regent"
+  },
+  "continuous": {
+   "en": "it is raining",
+   "nl": "het regent nu"
+  },
+  "past": {
+   "en": "it rained",
+   "nl": "het regende"
+  },
+  "perfect": {
+   "en": "it has rained",
+   "nl": "het heeft geregend"
+  },
+  "future": {
+   "en": "it will rain",
+   "nl": "het zal regenen"
+  },
+  "participle": {
+   "en": "rained",
+   "nl": "geregend"
+  }
+ },
+ {
+  "id": "a1:322",
+  "infinitive": {
+   "en": "smile",
+   "nl": "glimlachen"
+  },
+  "present": {
+   "en": "I smile · he smiles",
+   "nl": "ik glimlach · hij glimlacht"
+  },
+  "continuous": {
+   "en": "he is smiling",
+   "nl": "hij glimlacht nu"
+  },
+  "past": {
+   "en": "he smiled",
+   "nl": "hij glimlachte"
+  },
+  "perfect": {
+   "en": "he has smiled",
+   "nl": "hij heeft geglimlacht"
+  },
+  "future": {
+   "en": "he will smile",
+   "nl": "hij zal glimlachen"
+  },
+  "participle": {
+   "en": "smiled",
+   "nl": "geglimlacht"
+  }
+ },
+ {
+  "id": "a1:490",
+  "infinitive": {
+   "en": "smoke",
+   "nl": "roken"
+  },
+  "present": {
+   "en": "I smoke · he smokes",
+   "nl": "ik rook · hij rookt"
+  },
+  "continuous": {
+   "en": "he is smoking",
+   "nl": "hij rookt nu"
+  },
+  "past": {
+   "en": "he smoked",
+   "nl": "hij rookte"
+  },
+  "perfect": {
+   "en": "he has smoked",
+   "nl": "hij heeft gerookt"
+  },
+  "future": {
+   "en": "he will smoke",
+   "nl": "hij zal roken"
+  },
+  "participle": {
+   "en": "smoked",
+   "nl": "gerookt"
+  }
+ },
+ {
+  "id": "a1:518",
+  "infinitive": {
+   "en": "snow",
+   "nl": "sneeuwen"
+  },
+  "present": {
+   "en": "it snows",
+   "nl": "het sneeuwt"
+  },
+  "continuous": {
+   "en": "it is snowing",
+   "nl": "het sneeuwt nu"
+  },
+  "past": {
+   "en": "it snowed",
+   "nl": "het sneeuwde"
+  },
+  "perfect": {
+   "en": "it has snowed",
+   "nl": "het heeft gesneeuwd"
+  },
+  "future": {
+   "en": "it will snow",
+   "nl": "het zal sneeuwen"
+  },
+  "participle": {
+   "en": "snowed",
+   "nl": "gesneeuwd"
+  }
+ },
+ {
+  "id": "a1:14",
+  "infinitive": {
+   "en": "start",
+   "nl": "beginnen • starten"
+  },
+  "present": {
+   "en": "I start · he starts",
+   "nl": "ik begin · hij begint"
+  },
+  "continuous": {
+   "en": "he is starting",
+   "nl": "hij begint nu"
+  },
+  "past": {
+   "en": "he started",
+   "nl": "hij begon"
+  },
+  "perfect": {
+   "en": "he has started",
+   "nl": "hij is begonnen"
+  },
+  "future": {
+   "en": "he will start",
+   "nl": "hij zal beginnen"
+  },
+  "participle": {
+   "en": "started",
+   "nl": "begonnen"
+  }
+ },
+ {
+  "id": "a1:101",
+  "infinitive": {
+   "en": "stay",
+   "nl": "blijven"
+  },
+  "present": {
+   "en": "I stay · he stays",
+   "nl": "ik blijf · hij blijft"
+  },
+  "continuous": {
+   "en": "he is staying",
+   "nl": "hij blijft nu"
+  },
+  "past": {
+   "en": "he stayed",
+   "nl": "hij bleef"
+  },
+  "perfect": {
+   "en": "he has stayed",
+   "nl": "hij is gebleven"
+  },
+  "future": {
+   "en": "he will stay",
+   "nl": "hij zal blijven"
+  },
+  "participle": {
+   "en": "stayed",
+   "nl": "gebleven"
+  }
+ },
+ {
+  "id": "a1:31",
+  "infinitive": {
+   "en": "stop",
+   "nl": "stoppen • ophouden"
+  },
+  "present": {
+   "en": "I stop · he stops",
+   "nl": "ik stop · hij stopt"
+  },
+  "continuous": {
+   "en": "he is stopping",
+   "nl": "hij stopt nu"
+  },
+  "past": {
+   "en": "he stopped",
+   "nl": "hij stopte"
+  },
+  "perfect": {
+   "en": "he has stopped",
+   "nl": "hij is gestopt"
+  },
+  "future": {
+   "en": "he will stop",
+   "nl": "hij zal stoppen"
+  },
+  "participle": {
+   "en": "stopped",
+   "nl": "gestopt"
+  }
+ },
+ {
+  "id": "a2:1405",
+  "infinitive": {
+   "en": "study",
+   "nl": "studeren • leren"
+  },
+  "present": {
+   "en": "I study · he studies",
+   "nl": "ik studeer · hij studeert"
+  },
+  "continuous": {
+   "en": "he is studying",
+   "nl": "hij studeert nu"
+  },
+  "past": {
+   "en": "he studied",
+   "nl": "hij studeerde"
+  },
+  "perfect": {
+   "en": "he has studied",
+   "nl": "hij heeft gestudeerd"
+  },
+  "future": {
+   "en": "he will study",
+   "nl": "hij zal studeren"
+  },
+  "participle": {
+   "en": "studied",
+   "nl": "gestudeerd"
+  }
+ },
+ {
+  "id": "a1:492",
+  "infinitive": {
+   "en": "talk",
+   "nl": "praten • spreken"
+  },
+  "present": {
+   "en": "I talk · he talks",
+   "nl": "ik praat · hij praat"
+  },
+  "continuous": {
+   "en": "he is talking",
+   "nl": "hij praat nu"
+  },
+  "past": {
+   "en": "he talked",
+   "nl": "hij praatte"
+  },
+  "perfect": {
+   "en": "he has talked",
+   "nl": "hij heeft gepraat"
+  },
+  "future": {
+   "en": "he will talk",
+   "nl": "hij zal praten"
+  },
+  "participle": {
+   "en": "talked",
+   "nl": "gepraat"
+  }
+ },
+ {
+  "id": "a1:515",
+  "infinitive": {
+   "en": "taste",
+   "nl": "proeven • smaken"
+  },
+  "present": {
+   "en": "I taste · he tastes",
+   "nl": "ik proef · hij proeft"
+  },
+  "continuous": {
+   "en": "he is tasting",
+   "nl": "hij proeft nu"
+  },
+  "past": {
+   "en": "he tasted",
+   "nl": "hij proefde"
+  },
+  "perfect": {
+   "en": "he has tasted",
+   "nl": "hij heeft geproefd"
+  },
+  "future": {
+   "en": "he will taste",
+   "nl": "hij zal proeven"
+  },
+  "participle": {
+   "en": "tasted",
+   "nl": "geproefd"
+  }
+ },
+ {
+  "id": "a1:127",
+  "infinitive": {
+   "en": "thank",
+   "nl": "bedanken • danken"
+  },
+  "present": {
+   "en": "I thank · he thanks",
+   "nl": "ik bedank · hij bedankt"
+  },
+  "continuous": {
+   "en": "he is thanking",
+   "nl": "hij bedankt nu"
+  },
+  "past": {
+   "en": "he thanked",
+   "nl": "hij bedankte"
+  },
+  "perfect": {
+   "en": "he has thanked",
+   "nl": "hij heeft bedankt"
+  },
+  "future": {
+   "en": "he will thank",
+   "nl": "hij zal bedanken"
+  },
+  "participle": {
+   "en": "thanked",
+   "nl": "bedankt"
+  }
+ },
+ {
+  "id": "a2:1148",
+  "infinitive": {
+   "en": "travel",
+   "nl": "reizen"
+  },
+  "present": {
+   "en": "I travel · he travels",
+   "nl": "ik reis · hij reist"
+  },
+  "continuous": {
+   "en": "he is travelling",
+   "nl": "hij reist nu"
+  },
+  "past": {
+   "en": "he travelled",
+   "nl": "hij reisde"
+  },
+  "perfect": {
+   "en": "he has travelled",
+   "nl": "hij heeft gereisd"
+  },
+  "future": {
+   "en": "he will travel",
+   "nl": "hij zal reizen"
+  },
+  "participle": {
+   "en": "travelled",
+   "nl": "gereisd"
+  }
+ },
+ {
+  "id": "a1:622",
+  "infinitive": {
+   "en": "try",
+   "nl": "proberen"
+  },
+  "present": {
+   "en": "I try · he tries",
+   "nl": "ik probeer · hij probeert"
+  },
+  "continuous": {
+   "en": "he is trying",
+   "nl": "hij probeert nu"
+  },
+  "past": {
+   "en": "he tried",
+   "nl": "hij probeerde"
+  },
+  "perfect": {
+   "en": "he has tried",
+   "nl": "hij heeft geprobeerd"
+  },
+  "future": {
+   "en": "he will try",
+   "nl": "hij zal proberen"
+  },
+  "participle": {
+   "en": "tried",
+   "nl": "geprobeerd"
+  }
+ },
+ {
+  "id": "a1:83",
+  "infinitive": {
+   "en": "use",
+   "nl": "gebruiken"
+  },
+  "present": {
+   "en": "I use · he uses",
+   "nl": "ik gebruik · hij gebruikt"
+  },
+  "continuous": {
+   "en": "he is using",
+   "nl": "hij gebruikt nu"
+  },
+  "past": {
+   "en": "he used",
+   "nl": "hij gebruikte"
+  },
+  "perfect": {
+   "en": "he has used",
+   "nl": "hij heeft gebruikt"
+  },
+  "future": {
+   "en": "he will use",
+   "nl": "hij zal gebruiken"
+  },
+  "participle": {
+   "en": "used",
+   "nl": "gebruikt"
+  }
+ },
+ {
+  "id": "a1:89",
+  "infinitive": {
+   "en": "visit",
+   "nl": "bezoeken"
+  },
+  "present": {
+   "en": "I visit · he visits",
+   "nl": "ik bezoek · hij bezoekt"
+  },
+  "continuous": {
+   "en": "he is visiting",
+   "nl": "hij bezoekt nu"
+  },
+  "past": {
+   "en": "he visited",
+   "nl": "hij bezocht"
+  },
+  "perfect": {
+   "en": "he has visited",
+   "nl": "hij heeft bezocht"
+  },
+  "future": {
+   "en": "he will visit",
+   "nl": "hij zal bezoeken"
+  },
+  "participle": {
+   "en": "visited",
+   "nl": "bezocht"
+  }
+ },
+ {
+  "id": "a1:642",
+  "infinitive": {
+   "en": "wait",
+   "nl": "wachten"
+  },
+  "present": {
+   "en": "I wait · he waits",
+   "nl": "ik wacht · hij wacht"
+  },
+  "continuous": {
+   "en": "he is waiting",
+   "nl": "hij wacht nu"
+  },
+  "past": {
+   "en": "he waited",
+   "nl": "hij wachtte"
+  },
+  "perfect": {
+   "en": "he has waited",
+   "nl": "hij heeft gewacht"
+  },
+  "future": {
+   "en": "he will wait",
+   "nl": "hij zal wachten"
+  },
+  "participle": {
+   "en": "waited",
+   "nl": "gewacht"
+  }
+ },
+ {
+  "id": "a1:413",
+  "infinitive": {
+   "en": "want",
+   "nl": "willen"
+  },
+  "present": {
+   "en": "I want · he wants",
+   "nl": "ik wil · hij wil"
+  },
+  "continuous": {
+   "en": "",
+   "nl": ""
+  },
+  "past": {
+   "en": "he wanted",
+   "nl": "hij wilde"
+  },
+  "perfect": {
+   "en": "he has wanted",
+   "nl": "hij heeft gewild"
+  },
+  "future": {
+   "en": "he will want",
+   "nl": "hij zal willen"
+  },
+  "participle": {
+   "en": "wanted",
+   "nl": "gewild"
+  }
+ },
+ {
+  "id": "a1:645",
+  "infinitive": {
+   "en": "wash",
+   "nl": "wassen"
+  },
+  "present": {
+   "en": "I wash · he washes",
+   "nl": "ik was · hij wast"
+  },
+  "continuous": {
+   "en": "he is washing",
+   "nl": "hij wast nu"
+  },
+  "past": {
+   "en": "he washed",
+   "nl": "hij waste"
+  },
+  "perfect": {
+   "en": "he has washed",
+   "nl": "hij heeft gewassen"
+  },
+  "future": {
+   "en": "he will wash",
+   "nl": "hij zal wassen"
+  },
+  "participle": {
+   "en": "washed",
+   "nl": "gewassen"
+  }
+ },
+ {
+  "id": "a1:43",
+  "infinitive": {
+   "en": "work",
+   "nl": "werken"
+  },
+  "present": {
+   "en": "I work · he works",
+   "nl": "ik werk · hij werkt"
+  },
+  "continuous": {
+   "en": "he is working",
+   "nl": "hij werkt nu"
+  },
+  "past": {
+   "en": "he worked",
+   "nl": "hij werkte"
+  },
+  "perfect": {
+   "en": "he has worked",
+   "nl": "hij heeft gewerkt"
+  },
+  "future": {
+   "en": "he will work",
+   "nl": "hij zal werken"
+  },
+  "participle": {
+   "en": "worked",
+   "nl": "gewerkt"
+  }
+ }
+]

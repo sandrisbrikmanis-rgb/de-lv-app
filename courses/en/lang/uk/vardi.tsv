@@ -595,7 +595,7 @@ a1:614	A1	unten	at the bottom	унизу	DE
 a1:615	A1	unter	under	під	DE
 a1:616	A1	Vase	a vase	ваза	DE
 a1:617	A1	Vater	a father	батько	DE
-a1:618	A1	verheiratet	married	одружений	DE
+a1:618	A1	verheiratet	married	одружений • заміжня	LAB
 a1:619	A1	verkaufen	sell	продавати • продати	DE
 a1:620	A1	verlieren	lose	втрачати • втратити	DE
 a1:621	A1	verstehen	understand	розуміти • зрозуміти	DE
@@ -621,7 +621,7 @@ a1:641	A1	warm	warm	теплий	DE
 a1:642	A1	warten	wait	чекати	DE
 a1:643	A1	warum	why	чому	DE
 a1:644	A1	was	what	що	DE
-a1:645	A1	waschen	wash	мити • помити	DE
+a1:645	A1	waschen	wash	мити • помити • прати • випрати	LAB
 a1:646	A1	sich waschen	have a wash	митися • помитися	DE
 a1:647	A1	Weg	a way • a path	дорога • шлях	DE
 a1:648	A1	Weihnachten	Christmas	Різдво	DE
@@ -802,7 +802,7 @@ a2:52	A2	Ankunft	an arrival	прибуття • приїзд	DE
 a2:53	A2	Anlass	an occasion	привід • нагода	DE
 a2:54	A2	anlässlich	on the occasion of	з нагоди • у зв’язку з	DE
 a2:55	A2	anlegen	attach	прикріплювати • прикріпити • додавати • додати	LAB
-a2:56	A2	Anleitung	instructions	посібник • інструкція	DE
+a2:56	A2	Anleitung	instructions	інструкція • посібник	LAB
 a2:57	A2	anmelden	sign up	реєструватися • зареєструватися • записуватися • записатися	LAB
 a2:58	A2	Anmeldung	an application • a registration	заявка • реєстрація	DE
 a2:60	A2	anordnen	order • arrange	наказувати • наказати • упорядковувати • упорядкувати	DE
@@ -962,7 +962,7 @@ a2:222	A2	beinahe	nearly	майже	DE
 a2:223	A2	beißen	bite	кусати • вкусити	DE
 a2:224	A2	bekannt	known • familiar	знайомий • відомий	DE
 a2:226	A2	Bekannte	an acquaintance	знайомий	DE
-a2:227	A2	beliebt	popular	улюблений • популярний	DE
+a2:227	A2	beliebt	popular	популярний	LAB
 a2:228	A2	bellen	bark	гавкати	DE
 a2:229	A2	benötigen	require	потребувати	DE
 a2:231	A2	Benzin	petrol	бензин	DE
@@ -1086,7 +1086,7 @@ a2:355	A2	dreiviertel	three quarters	три чверті	DE
 a2:356	A2	dreizehnte	thirteenth	тринадцятий	DE
 a2:357	A2	drinnen	inside	всередині	DE
 a2:358	A2	Drittel	a third	третина	DE
-a2:359	A2	drüben	over there • on the other side	по той бік • там	DE
+a2:359	A2	drüben	over there • on the other side	там • по той бік	LAB
 a2:360	A2	drücken	press	натискати • натиснути • тиснути	DE
 a2:361	A2	Drucker	a printer	принтер	DE
 a2:362	A2	dumm	stupid	дурний • нерозумний	DE
@@ -1158,7 +1158,7 @@ a2:428	A2	erreichen	reach • catch	досягати • досягти • вс
 a2:429	A2	erstens	firstly	по-перше	DE
 a2:430	A2	erwachsen	grown-up	дорослий	DE
 a2:431	A2	erwärmen	heat	зігрівати • зігріти • підігрівати • підігріти	DE
-a2:432	A2	erwarten	expect	очікувати • чекати	DE
+a2:432	A2	erwarten	expect	очікувати	LAB
 a2:433	A2	erzählen	tell	розповідати • розповісти	DE
 a2:434	A2	Esel	a donkey	віслюк	DE
 a2:436	A2	Essig	vinegar	оцет	DE
@@ -1473,7 +1473,7 @@ a2:766	A2	Karte	a card	картка	LAB
 a2:767	A2	Kartoffelbrei	mashed potatoes	картопляне пюре	DE
 a2:768	A2	Kartoffelchips	crisps	картопляні чипси	DE
 a2:769	A2	Kartoffelkloß	a potato dumpling	картопляна галушка	DE
-a2:770	A2	Käsekuchen	a cheesecake	сирник • сирний пиріг	DE
+a2:770	A2	Käsekuchen	a cheesecake	чизкейк • сирний пиріг	LAB
 a2:771	A2	Kasino	a casino	казино	DE
 a2:772	A2	Kasse	a till • a checkout	каса	DE
 a2:773	A2	Kassette	a cassette	касета	DE
@@ -2139,7 +2139,7 @@ a2:1482	A2	übernachten	stay overnight	ночувати • переночува
 a2:1483	A2	überraschen	surprise	дивувати • здивувати	DE
 a2:1484	A2	Überschrift	a heading	заголовок	DE
 a2:1485	A2	übersetzen	translate	перекладати • перекласти	DE
-a2:1486	A2	übrig	left • remaining	що залишився • решта	DE
+a2:1486	A2	übrig	left • remaining	що залишився	LAB
 a2:1487	A2	Übung	an exercise • a practice	вправа • тренування	LAB
 a2:1488	A2	Ufer	a shore • a bank	берег	DE
 a2:1489	A2	umarmen	hug	обіймати • обійняти	DE
@@ -2287,16 +2287,16 @@ a2:1654	A2	beenden	finish	закінчувати • закінчити	DE
 a2:1655	A2	Blog	a blog	блог	DE
 a2:1657	A2	buchen	book	бронювати • забронювати	DE
 a2:1658	A2	chatten	chat	листуватися в чаті	DE
-a2:1660	A2	dienstags	on Tuesdays	по вівторках	DE
+a2:1660	A2	dienstags	on Tuesdays	щовівторка	LAB
 a2:1661	A2	diskutieren	discuss	обговорювати • обговорити	DE
-a2:1662	A2	donnerstags	on Thursdays	по четвергах	DE
+a2:1662	A2	donnerstags	on Thursdays	щочетверга	LAB
 a2:1664	A2	Ermäßigung	a discount	знижка	DE
 a2:1665	A2	Europa	Europe	Європа	DE
 a2:1666	A2	Fahrplan	a timetable	розклад руху	DE
 a2:1667	A2	fantastisch	fantastic	фантастичний	DE
 a2:1668	A2	Festival	a festival	фестиваль	DE
 a2:1670	A2	fotografieren	take photos	фотографувати • сфотографувати	DE
-a2:1671	A2	freitags	on Fridays	по п’ятницях	DE
+a2:1671	A2	freitags	on Fridays	щоп’ятниці	LAB
 a2:1672	A2	Fundsachen	lost property	загублені речі • знахідки	LAB
 a2:1673	A2	Gabel	a fork	виделка	DE
 a2:1674	A2	Geldbörse	a wallet • a purse	гаманець	DE
@@ -2317,8 +2317,8 @@ a2:1688	A2	Luxemburg	Luxembourg	Люксембург	DE
 a2:1689	A2	Luxemburger	a Luxembourger	люксембуржець	DE
 a2:1690	A2	luxemburgisch	Luxembourgish	люксембурзький	DE
 a2:1691	A2	Mechaniker	a mechanic	механік	DE
-a2:1692	A2	mittwochs	on Wednesdays	по середах	DE
-a2:1693	A2	montags	on Mondays	по понеділках	DE
+a2:1692	A2	mittwochs	on Wednesdays	щосереди	LAB
+a2:1693	A2	montags	on Mondays	щопонеділка	LAB
 a2:1694	A2	Motorroller	a motor scooter	моторолер	DE
 a2:1695	A2	Name	a name	ім’я	DE
 a2:1696	A2	nebenan	next door	по сусідству	DE
@@ -2336,11 +2336,11 @@ a2:1710	A2	renovieren	renovate	ремонтувати • відремонтув
 a2:1711	A2	Rezept	a recipe • a prescription	рецепт	DE
 a2:1712	A2	romantisch	romantic	романтичний	DE
 a2:1713	A2	Rundgang	a tour	оглядова екскурсія	DE
-a2:1714	A2	samstags	on Saturdays	по суботах	DE
+a2:1714	A2	samstags	on Saturdays	щосуботи	LAB
 a2:1715	A2	Schlafzimmer	a bedroom	спальня	DE
 a2:1716	A2	Schweizer	a Swiss	швейцарець	DE
 a2:1717	A2	schweizerisch	Swiss	швейцарський	DE
-a2:1718	A2	sonntags	on Sundays	по неділях	DE
+a2:1718	A2	sonntags	on Sundays	щонеділі	LAB
 a2:1719	A2	sportlich	sporty	спортивний	DE
 a2:1720	A2	Sportplatz	a sports ground	спортивний майданчик	DE
 a2:1721	A2	Stadtplan	a street map	план міста	DE
@@ -2644,7 +2644,7 @@ b1:296	B1	Begräbnis	a funeral	похорон	DE
 b1:298	B1	begrenzen	limit	обмежувати • обмежити	DE
 b1:299	B1	Begriff	a concept	поняття	DE
 b1:300	B1	begründen	give reasons for	обґрунтовувати • обґрунтувати	DE
-b1:302	B1	Behälter	a container	резервуар • контейнер	DE
+b1:302	B1	Behälter	a container	контейнер • ємність	LAB
 b1:303	B1	behandeln	treat	лікувати • ставитися до	LAB
 b1:304	B1	Behandlung	a treatment	лікування	DE
 b1:305	B1	behaupten	claim	стверджувати	DE
@@ -2794,7 +2794,7 @@ b1:470	B1	Blutdruck	blood pressure	кров’яний тиск	DE
 b1:471	B1	Blüte	a blossom	квітка	DE
 b1:472	B1	blutig	bloody	кривавий	DE
 b1:474	B1	Bogen	a bow • an arc	дуга • лук	DE
-b1:475	B1	Bohnenkaffee	real coffee	зернова кава	DE
+b1:475	B1	Bohnenkaffee	real coffee	натуральна кава	LAB
 b1:476	B1	bohren	drill	свердлити • просвердлити	DE
 b1:477	B1	Bohrer	a drill	свердло • дриль	DE
 b1:478	B1	Bombe	a bomb	бомба	DE
@@ -2921,7 +2921,7 @@ b1:617	B1	Laserdrucker	a laser printer	лазерний принтер	DE
 b1:618	B1	Duft	a scent	аромат	DE
 b1:619	B1	duften	smell good	приємно пахнути	LAB
 b1:620	B1	Dummheit	stupidity	дурість • безглуздя	DE
-b1:621	B1	Dummkopf	a fool	нерозумна людина	DE
+b1:621	B1	Dummkopf	a fool	дурень	LAB
 b1:622	B1	Dunkelheit	darkness	темрява	DE
 b1:623	B1	Duo	a duet	дует	DE
 b1:624	B1	Durcheinander	a mess	безлад • плутанина	DE
@@ -3936,7 +3936,7 @@ b1:1770	B1	Lichtung	a clearing	галявина • вирубка	DE
 b1:1772	B1	Lidschatten	eye shadow	тіні для повік	DE
 b1:1773	B1	Liederbuch	a songbook	збірка пісень • пісенник	DE
 b1:1774	B1	Lieferschein	a delivery note	товарна накладна	DE
-b1:1775	B1	Liefertermin	a delivery date	термін постачання	DE
+b1:1775	B1	Liefertermin	a delivery date	дата доставки • термін постачання	LAB
 b1:1776	B1	Lieferwagen	a delivery van	розвізний фургон	DE
 b1:1777	B1	liegen lassen	leave behind	залишати • залишити	DE
 b1:1778	B1	Liegeplatz	a berth	спальне місце (у вагоні чи на кораблі)	LAB
@@ -4149,7 +4149,7 @@ b1:1995	B1	Notdienst	an emergency service	аварійна служба	DE
 b1:1996	B1	Notfall	an emergency	надзвичайний випадок	DE
 b1:1998	B1	nüchtern	sober	тверезий	DE
 b1:2000	B1	Nutzen	a benefit	користь	DE
-b1:2001	B1	nutzlos	useless	непотрібний • марний	LAB
+b1:2001	B1	nutzlos	useless	марний • непридатний	LAB
 b1:2002	B1	Oase	an oasis	оаза	DE
 b1:2003	B1	Obdach	shelter	притулок	DE
 b1:2004	B1	Obdachlose	a homeless person	безпритульний	DE
@@ -4690,7 +4690,7 @@ b1:2580	B1	Sehnsucht	a longing	туга	DE
 b1:2581	B1	Seide	silk	шовк	DE
 b1:2582	B1	seiden	silk	шовковий	DE
 b1:2583	B1	Seifenblase	a soap bubble	мильна бульбашка	DE
-b1:2584	B1	Seifenoper	a soap opera	телесеріал • мильна опера	DE
+b1:2584	B1	Seifenoper	a soap opera	мильна опера • телесеріал	LAB
 b1:2585	B1	Seifenschale	a soap dish	мильниця	DE
 b1:2586	B1	Seilbahn	a cable car • a cable railway	канатна дорога • фунікулер	LAB
 b1:2587	B1	seinetwegen	because of him	через нього	LAB
@@ -5074,7 +5074,7 @@ b1:3015	B1	unterbrechen	interrupt	переривати • перервати	DE
 b1:3016	B1	unterbringen	accommodate	розміщувати • розмістити	DE
 b1:3018	B1	Unterführung	an underpass	тунель • підземний перехід	DE
 b1:3019	B1	unterhalten	entertain	розважати • розважити	DE
-b1:3020	B1	Unterkunft	accommodation	нічліг	DE
+b1:3020	B1	Unterkunft	accommodation	житло • нічліг	LAB
 b1:3021	B1	unterscheiden	distinguish	відрізняти • відрізнити	DE
 b1:3022	B1	sich unterscheiden	differ	відрізнятися • відрізнитися	DE
 b1:3023	B1	unterstützen	support	підтримувати • підтримати	DE
@@ -5262,7 +5262,7 @@ b1:3247	B1	Wettkampf	a competition	змагання	DE
 b1:3249	B1	Widerspruch	a contradiction	суперечність	DE
 b1:3250	B1	Widerstand	resistance	опір	DE
 b1:3251	B1	widmen	dedicate	присвячувати • присвятити	DE
-b1:3252	B1	Wiederhören	goodbye	до зв’язку!	DE
+b1:3252	B1	Wiederhören	goodbye	до почутого!	LAB
 b1:3253	B1	Wiege	a cradle	колиска	DE
 b1:3254	B1	wieweit	how far	як далеко • наскільки	LAB
 b1:3255	B1	wild	wild	дикий	DE
@@ -5348,7 +5348,7 @@ b1:3359	B1	abbiegen	turn off	повертати • повернути	DE
 b1:3360	B1	Abfalleimer	a rubbish bin	смітник	DE
 b1:3361	B1	abheben	withdraw	знімати • зняти	DE
 b1:3362	B1	abmachen	agree	домовлятися • домовитися	DE
-b1:3364	B1	Abonnement	a subscription	передплата • підписка	LAB
+b1:3364	B1	Abonnement	a subscription	передплата	LAB
 b1:3365	B1	abonnieren	subscribe	передплачувати • передплатити	DE
 b1:3366	B1	absolut	absolutely	абсолютно	DE
 b1:3367	B1	abwaschen	wash up	мити посуд • помити посуд	DE
@@ -5421,7 +5421,7 @@ b1:3443	B1	dauernd	continuously	постійно	DE
 b1:3444	B1	dekorieren	decorate	прикрашати • прикрасити	DE
 b1:3446	B1	digital	digital	цифровий	DE
 b1:3449	B1	DVD	a DVD	DVD	DE
-b1:3450	B1	Einbrecher	a burglar	зломщик	DE
+b1:3450	B1	Einbrecher	a burglar	зламник	LAB
 b1:3451	B1	Einbruch	a burglary	крадіжка зі зломом	DE
 b1:3454	B1	einzahlen	pay in	вносити • внести	DE
 b1:3455	B1	Einzahlung	a deposit	внесок	DE
@@ -5433,7 +5433,7 @@ b1:3460	B1	Enttäuschung	a disappointment	розчарування	DE
 b1:3461	B1	Erholung	relaxation	відпочинок • розслаблення	LAB
 b1:3462	B1	Erhöhung	an increase	збільшення • підвищення	LAB
 b1:3463	B1	erkältet	have a cold	бути застудженим	LAB
-b1:3464	B1	Erlebnis	an experience	переживання	DE
+b1:3464	B1	Erlebnis	an experience	пригода • переживання	LAB
 b1:3468	B1	fair	fair	чесний	DE
 b1:3469	B1	Faktor	a factor	чинник	DE
 b1:3470	B1	Fantasie	imagination	уява • фантазія	LAB
@@ -5581,7 +5581,7 @@ b1:3644	B1	soviel	as far as	наскільки	DE
 b1:3645	B1	Sozialarbeiter	a social worker	соціальний працівник	DE
 b1:3647	B1	speziell	special	особливий • спеціальний	LAB
 b1:3648	B1	Spot	a commercial	рекламний ролик	DE
-b1:3649	B1	spätestens	at the latest	не пізніше	DE
+b1:3649	B1	spätestens	at the latest	щонайпізніше • не пізніше ніж	LAB
 b1:3650	B1	spüren	sense	відчувати • відчути	DE
 b1:3651	B1	Statistik	statistics	статистика	DE
 b1:3652	B1	statistisch	statistical	статистичний	DE
@@ -5700,7 +5700,7 @@ b1:3788	B1	überprüfen	examine	перевіряти • перевірити	DE
 b1:3789	B1	Überraschung	a surprise	сюрприз	DE
 b1:3790	B1	Übersetzer	a translator	перекладач	DE
 b1:3791	B1	Übersetzung	a translation	переклад	DE
-b1:3793	B1	Überweisung	a bank transfer	грошовий переказ	DE
+b1:3793	B1	Überweisung	a bank transfer	банківський переказ	LAB
 b1:3794	B1	Überzeugung	a conviction	переконання	DE
 b2:0	B2	Verantwortung	responsibility	відповідальність	DE
 b2:1	B2	beeinflussen	influence	впливати • вплинути	DE
@@ -5802,7 +5802,7 @@ b2:108	B2	ausstatten	equip	оснащувати • оснастити	LAB
 b2:109	B2	aussterben	die out	вимирати • вимерти	DE
 b2:111	B2	ausströmen	flow out	витікати • витекти	LAB
 b2:113	B2	austreiben	drive out • wean off	виганяти • вигнати • відучувати • відучити	DE
-b2:114	B2	austreten	stamp out • leave	витоптувати • витоптати • виходити з організації • вийти з організації	DE
+b2:114	B2	austreten	stamp out • leave	затоптувати • затоптати • виходити з організації • вийти з організації	LAB
 b2:116	B2	ausweichend	evasive	ухильний • невизначений	DE
 b2:117	B2	ausweisen	expel • prove	висилати • вислати • доводити • довести	LAB
 b2:118	B2	auswerfen	throw out • eject	викидати • викинути	DE
@@ -6141,7 +6141,7 @@ b2:505	B2	ehren	honour	шанувати • поважати • вшанову�
 b2:506	B2	Ehrenamt	an honorary post	почесна посада	DE
 b2:507	B2	ehrenamtlich	unpaid	безоплатний • неоплачуваний	LAB
 b2:508	B2	Ehrenmitglied	an honorary member	почесний член	DE
-b2:509	B2	Ehrenpflicht	an obligation of honour	почесний обов’язок	DE
+b2:509	B2	Ehrenpflicht	an obligation of honour	обов’язок честі	LAB
 b2:510	B2	Ehrenplatz	a place of honour	почесне місце	DE
 b2:511	B2	Ehrensache	a matter of honour	справа честі	DE
 b2:512	B2	ehrenvoll	honourable	гідний пошани • почесний	LAB
@@ -6193,7 +6193,7 @@ b2:563	B2	Einklang	harmony	злагода • узгодженість	DE
 b2:564	B2	einkleiden	clothe	одягати • одягнути	DE
 b2:565	B2	sich einlassen	get involved	втягуватися • втягнутися	DE
 b2:566	B2	einleiten	initiate	розпочинати • розпочати • ініціювати	LAB
-b2:567	B2	einleuchten	make sense	бути зрозумілим • бути ясним	DE
+b2:567	B2	einleuchten	make sense	мати сенс • бути зрозумілим	LAB
 b2:568	B2	einliefern	bring in	доставляти • доставити • привозити • привезти	DE
 b2:569	B2	einmachen	preserve • pickle	консервувати • законсервувати • маринувати • замаринувати	DE
 b2:572	B2	einrechnen	factor in	враховувати • врахувати	LAB
@@ -6295,7 +6295,7 @@ b2:676	B2	erhaben	sublime • raised	величний • піднесений �
 b2:681	B2	Erkenntnis	an insight	усвідомлення • розуміння	DE
 b2:682	B2	erlangen	attain	досягати • досягти • здобувати • здобути	DE
 b2:683	B2	Erlass	a decree	розпорядження • наказ • декрет	DE
-b2:684	B2	erlassen	issue • waive	видавати • видати • звільняти • звільнити	DE
+b2:684	B2	erlassen	issue • waive	видавати • видати • звільняти (від сплати) • звільнити (від сплати)	LAB
 b2:686	B2	Erle	an alder	вільха	DE
 b2:687	B2	erleiden	sustain	зазнавати • зазнати • переносити • перенести	DE
 b2:688	B2	erlöschen	go out • expire	гаснути • згаснути • втрачати чинність • втратити чинність	DE
@@ -6555,7 +6555,7 @@ b2:975	B2	Gewebe	a fabric • a tissue	тканина	DE
 b2:976	B2	Gewerbe	a trade	ремесло • фах	LAB
 b2:977	B2	gewieft	shrewd	кмітливий • хитрий • спритний	LAB
 b2:978	B2	gewissenlos	unscrupulous	безсовісний • нечесний	DE
-b2:979	B2	Gewissheit	certainty	ясність • певність • визначеність	DE
+b2:979	B2	Gewissheit	certainty	певність • впевненість	LAB
 b2:980	B2	Gezeiten	tides	припливи й відпливи	DE
 b2:981	B2	gierig	greedy	жадібний • пожадливий	DE
 b2:982	B2	geldgierig	avaricious	жадібний до грошей	DE
@@ -6604,7 +6604,7 @@ b2:1026	B2	grell	dazzling • glaring	яскравий • сліпучий	DE
 b2:1027	B2	Grenzbeamte	a border guard	прикордонник	DE
 b2:1028	B2	Grenzbezirk	a border district	прикордонний район	DE
 b2:1029	B2	Grenzkonflikt	a border conflict	прикордонний конфлікт	DE
-b2:1030	B2	Grenzverkehr	cross-border traffic	прикордонне сполучення	DE
+b2:1030	B2	Grenzverkehr	cross-border traffic	транскордонне сполучення	LAB
 b2:1031	B2	Grenzbereich	a border zone	прикордонна смуга • прикордонна зона	DE
 b2:1032	B2	Grimm	fury	лють • гнів	DE
 b2:1033	B2	grinsen	grin	широко усміхатися • широко усміхнутися • шкіритися	LAB
@@ -6998,7 +6998,7 @@ b2:1441	B2	Pfahlbau	a stilt house	пальова споруда	DE
 b2:1442	B2	pfänden	impound	конфіскувати • накладати арешт • накласти арешт (на майно)	LAB
 b2:1443	B2	Pfandschein	a pawn ticket	заставна квитанція	DE
 b2:1444	B2	Pflichtbesuch	a courtesy call	візит ввічливості	DE
-b2:1445	B2	pfuschen	do shoddy work • botch	працювати недбало	DE
+b2:1445	B2	pfuschen	do shoddy work • botch	працювати недбало • псувати • зіпсувати (роботу)	LAB
 b2:1446	B2	Philologie	philology	філологія	DE
 b2:1447	B2	Philosophie	philosophy	філософія	DE
 b2:1448	B2	Pieper	a pager	пейджер	DE
@@ -7007,7 +7007,7 @@ b2:1450	B2	Pilotfilm	a pilot film	пілотна серія	DE
 b2:1451	B2	Pilotprojekt	a pilot project	пілотний проєкт	DE
 b2:1452	B2	Pilotsendung	a pilot episode	пілотний випуск	DE
 b2:1453	B2	Pilotstudie	a pilot study	пілотне дослідження	DE
-b2:1454	B2	Plädoyer	a closing speech	судова промова	DE
+b2:1454	B2	Plädoyer	a closing speech	завершальна промова (в суді)	LAB
 b2:1455	B2	Plateau	a plateau	плато	DE
 b2:1456	B2	Poltergeist	a poltergeist	полтергейст	DE
 b2:1457	B2	Porno	porn	порнографія • порно	LAB
@@ -7079,7 +7079,7 @@ b2:1531	B2	rückständig	backward • overdue	відсталий • прост�
 b2:1532	B2	Rücktritt	a resignation	відставка	DE
 b2:1533	B2	Rüge	a rebuke	догана	DE
 b2:1535	B2	rührselig	sentimental	сентиментальний	DE
-b2:1536	B2	runzeln	wrinkle • frown	зморщувати • зморщити • насуплювати • насупити	DE
+b2:1536	B2	runzeln	wrinkle • frown	зморщувати • зморщити • хмуритися • нахмуритися	LAB
 b2:1538	B2	Sabotage	sabotage	саботаж	DE
 b2:1539	B2	Sachkenntnis	expertise	обізнаність • компетентність	DE
 b2:1540	B2	sachkundig	knowledgeable	обізнаний • компетентний	DE
@@ -7209,11 +7209,11 @@ b2:1674	B2	spöttisch	mocking	глузливий • насмішкуватий	
 b2:1675	B2	Sprechanlage	an intercom	домофон	DE
 b2:1676	B2	sprengen	blow up • sprinkle	підривати • підірвати • поливати • полити	DE
 b2:1677	B2	Sprengstoff	an explosive	вибухова речовина	DE
-b2:1678	B2	Spross	a shoot • an offspring	(бот.) пагін • нащадок	DE
+b2:1678	B2	Spross	a shoot • an offspring	пагін • нащадок	LAB
 b2:1679	B2	Spruch	a saying	вислів • афоризм	LAB
 b2:1680	B2	Spruchband	a banner	транспарант • плакат	DE
 b2:1681	B2	Spuk	an apparition	привид • примара • видіння	DE
-b2:1682	B2	spurlos	without a trace	безслідно • без вісті	DE
+b2:1682	B2	spurlos	without a trace	безслідно • безвісти	LAB
 b2:1683	B2	Staatenlose	a stateless person	особа без громадянства	DE
 b2:1684	B2	Staatsbesuch	a state visit	державний візит	DE
 b2:1685	B2	Staatsexamen	a state examination	державний іспит	DE
@@ -7454,7 +7454,7 @@ b2:1961	B2	verwundern	astonish	дивувати • здивувати	DE
 b2:1962	B2	sich verwundern	be astonished	дивуватися • здивуватися	DE
 b2:1963	B2	Verwüstung	devastation	спустошення	DE
 b2:1964	B2	Verzeichnis	a directory	довідник • каталог • список (адрес, телефонів)	LAB
-b2:1966	B2	sich verzögern	be delayed	затримуватися • затриматися • зволікати	DE
+b2:1966	B2	sich verzögern	be delayed	затримуватися • затриматися	LAB
 b2:1967	B2	verzollen	pay duty on	сплачувати мито • сплатити мито	DE
 b2:1968	B2	verzweifeln	despair	впадати у відчай • впасти у відчай	DE
 b2:1969	B2	verzweifelt	desperate	зневірений • відчайдушний • сповнений відчаю	DE
@@ -7517,7 +7517,7 @@ b2:2036	B2	Weber	a weaver	ткач	DE
 b2:2037	B2	Wegstrecke	a stretch of road	ділянка шляху • відрізок шляху	DE
 b2:2038	B2	Wegwerfware	a disposable item	предмет одноразового використання	DE
 b2:2039	B2	Wehe	a drift	замет • кучугура (снігу, піску)	LAB
-b2:2041	B2	Wehrpflicht	conscription	військовий обов’язок	DE
+b2:2041	B2	Wehrpflicht	conscription	військовий обов’язок • призов	LAB
 b2:2043	B2	Weinbau	wine-growing	виноградарство	DE
 b2:2044	B2	Weise	a wise man • a sage	мудрець	DE
 b2:2045	B2	weitsichtig	long-sighted • far-sighted	далекоглядний • далекозорий	DE
@@ -7529,7 +7529,7 @@ b2:2050	B2	Wendepunkt	a turning point	поворотний пункт	DE
 b2:2051	B2	Werft	a shipyard	верф	DE
 b2:2052	B2	Werkbank	a workbench	верстак	DE
 b2:2053	B2	Werkhalle	a factory building • a workshop	цех	DE
-b2:2055	B2	Werktätige	a working person	трудящий	DE
+b2:2055	B2	Werktätige	a working person	працівник	LAB
 b2:2057	B2	Wertpapier	a security	цінний папір	DE
 b2:2058	B2	Wesen	a being • an essence	істота • сутність	LAB
 b2:2059	B2	Wettlauf	a running race	змагання з бігу	LAB
@@ -7548,7 +7548,7 @@ b2:2074	B2	winden	wind • twist	вити • звити • мотати • н
 b2:2075	B2	zielbewusst	purposeful	цілеспрямований	DE
 b2:2076	B2	Zivildienst	civilian service	альтернативна служба	DE
 b2:2077	B2	zollfrei	duty-free	безмитний	DE
-b2:2078	B2	zollpflichtig	dutiable	обкладений митом	DE
+b2:2078	B2	zollpflichtig	dutiable	що підлягає обкладенню митом	LAB
 b2:2079	B2	Zucht	breeding	розведення (тварин)	LAB
 b2:2080	B2	Zuckerrübe	sugar beet	цукровий буряк	DE
 b2:2081	B2	zuerkennen	award	присуджувати • присудити • надавати • надати	DE
@@ -7729,7 +7729,7 @@ b2:2307	B2	Albtraum	a nightmare	кошмар	DE
 b2:2309	B2	Klient	a client	клієнт	DE
 b2:2310	B2	Tiger	a tiger	тигр	DE
 b2:2311	B2	albern	silly	дурнуватий	DE
-b2:2312	B2	sicherlich	certainly	напевно	DE
+b2:2312	B2	sicherlich	certainly	безперечно • неодмінно	LAB
 b2:2313	B2	umlegen	reposition	перекладати • перекласти (в інше місце)	LAB
 b2:2314	B2	Franzose	a Frenchman	француз	DE
 b2:2315	B2	Lektion	a lesson	урок	DE
@@ -7764,7 +7764,7 @@ b2:2353	B2	Chinese	a Chinese	китаєць	DE
 b2:2354	B2	aushalten	endure	витримувати • витримати	DE
 b2:2355	B2	wegwerfen	throw away	викидати • викинути	DE
 b2:2356	B2	Clown	a clown	клоун	DE
-b2:2359	B2	krass	stark	жорсткий	DE
+b2:2359	B2	krass	stark	різкий • разючий	LAB
 b2:2360	B2	Kommissar	a commissioner	комісар	DE
 b2:2361	B2	Phase	a phase	фаза	DE
 b2:2363	B2	wovor	of what	чого	DE
@@ -7916,7 +7916,7 @@ b2:2551	B2	zart	tender	ніжний	DE
 b2:2552	B2	genetisch	genetic	генетичний	DE
 b2:2553	B2	verdorben	spoilt	зіпсований • розпещений	LAB
 b2:2554	B2	Marsch	a march	марш	DE
-b2:2555	B2	abgefahren	wild	відпадний	DE
+b2:2555	B2	abgefahren	wild	шалений • крутий (розм.)	LAB
 b2:2556	B2	Anfall	a fit	напад	DE
 b2:2557	B2	Zentimeter	a centimetre	сантиметр	DE
 b2:2558	B2	Kombination	a combination	поєднання	DE
@@ -8083,7 +8083,7 @@ b2:2751	B2	Ausschau	a lookout	спостерігач • вартовий • с
 b2:2752	B2	Exemplar	a copy	примірник	DE
 b2:2754	B2	Heiligkeit	holiness	святість	DE
 b2:2755	B2	anschreien	shout at	кричати на • накричати на	DE
-b2:2756	B2	stellvertretend	deputy	заступницький	DE
+b2:2756	B2	stellvertretend	deputy	заступник (перед назвою посади)	LAB
 b2:2757	B2	Halluzination	a hallucination	галюцинація	DE
 b2:2758	B2	wiehern	neigh	іржати • заіржати	DE
 b2:2759	B2	pennen	kip	спати (розм.)	DE
