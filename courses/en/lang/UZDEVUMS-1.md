@@ -6,7 +6,7 @@ id|angļu vārds (US …)|vārdšķira|vācu vārds (tikai, ja vajag)|TAGAD: glo
 Tas pats angļu vārds divās rindās nedrīkst palikt ar pilnīgi vienādu glosu, ja nozīmes atšķiras (CITUR).
 **Vārdnīca** (bez tīkla; savāc vārdus un meklē partijām pa 20–60, viens izsaukums, `2>/dev/null`):
 `cd "/mnt/user-data/uploads/X - Orbiglot/Biblioteka"; python3 _riki/meklet.py <L> vārds1 vārds2 …` (mūsu pārbaudītie vārdi, rakstība, nozīmes) · `python3 _riki/meklet.py <L> --no en "angļu vārds" …` (tulkojumi) · angļu nozīmes: `python3 /home/claude/de-lv-app/courses/en/tools/lang_mekle.py en vārds …`.
-KATRU jaunu vārdu, ko ieliec, sameklē. Ko nevar apstiprināt, atzīmē ar `!` aiz koda (P!, A! …): un ieraksti to arī atskaitē; ar `!` atzīmēts vārds nav gatavs, kamēr nav pārbaudīts internetā. Tīklu nelieto; citus bibliotēkas skriptus (onto.py, drmj.py, lod.py, hjp.py …) nelaid, procesus neapturi.
+KATRU jaunu vārdu, ko ieliec, sameklē. Ko nevar apstiprināt, atzīmē ar `!` aiz koda (P!, A! …): un ieraksti to arī atskaitē; ar `!` atzīmēts vārds nav gatavs, kamēr nav pārbaudīts internetā. Citus bibliotēkas skriptus (onto.py, drmj.py, lod.py, hjp.py …) nelaid, procesus neapturi.
 Raksti `/home/claude/w/<l>/out/f-NN.txt`: `id|jaunā glosa|kods|īss iemesls latviski; avots`. Šaubas: `id|esošā glosa|?|kas šaubīgs`. Atdalītājs glosā tikai „ • ”, ne vairāk kā 3 varianti, bez „;” un „/”. Citus failus nemaini.
 
 
