@@ -19,7 +19,7 @@ if os.path.exists(p):
     T=[s.split('\t') for s in open(p,encoding='utf-8').read().rstrip('\n').split('\n')]; h=T[0]
     if 'nozimes_nr' not in h: h=h+['nozimes_nr']
     assert h==H,h
-    R=[r+['']*(12-len(r)) for r in T[1:]]
+    R=[r+['']*(12-len(r)) for r in T[1:]]; R=[r for r in R if not r[7].startswith(K)]
 X=m.Val(L) if os.path.isdir(f'{B}/{L}') else None
 pons=json.load(open('/home/claude/w/pons-en.json')) if l=='de' else {}
 en=lambda s:re.sub(r'^(to be|to|be|a|an|the) ','',bare(s).lower())
@@ -49,11 +49,16 @@ def noz(w,ens):
         for sk in SK.get(n,[])+(SK.get(n2,[]) if n2!=n else []):
             if re.search(r'(^|[;,(:] ?|to |an? |the )'+re.escape(e)+r'($|[;,.:)( ])',sk): return True
     return False
+N='/home/claude/w/net/'
+AP={(i,bare(v).lower()) for i,v in (json.load(open(f'{N}visi/{l}.json')) if os.path.exists(f'{N}visi/{l}.json') else [])}
+PO={(i,bare(v).lower()) for i,v in json.load(open(N+'de-apst.json'))} if l=='de' else set()
+IN={x.split('|')[0]:x.rstrip('\n').split('|',3) for x in open(f'{N}{l}/spriedumi.txt',encoding='utf-8') if x.count('|')>2} if os.path.exists(f'{N}{l}/spriedumi.txt') else {}
+IN={i:a for i,a in IN.items() if a[1] in('OK','LABOT')}
 gloss={}
 for r in V:
     ens=[en(e) for e in r['en'].split(' • ')]
     for w in r['glosa'].split(' • '):
-        w=bare(w)
+        w0=w; w=bare(w)
         if not w: continue
         dz=''
         if l=='de':
@@ -64,8 +69,11 @@ for r in V:
             q=seen[k]
             if K not in q[7]: q[7]=(q[7]+'; ' if q[7] else '')+f'{K} {r["id"]}'
             c['jau']+=1; continue
-        a,b=rakst(w),noz(w,ens)
+        a,b=rakst(w),noz(w,ens); wo=bare(w0).lower(); q=IN.get(r['id']); q=q if q and (q[1]=='OK' or q[2].strip()==r['glosa']) else None
         if l=='lb': s,av='pārbaudīts vārdnīcā','LOD.lu: vārds un nozīme (visas 4. posma glosas)'
+        elif (r['id'],wo) in PO: s,av='pārbaudīts vārdnīcā','nozīmi apstiprina PONS EN–DE'
+        elif (r['id'],wo) in AP: s,av='pārbaudīts vārdnīcā','nozīmi apstiprina Vikivārdnīcas (12 valodu izdevumi)'+('; DE–IS vārdnīca' if l=='is' else '')
+        elif q: s,av='pārbaudīts vārdnīcā','28.12. vārdnīcās, foto vai internetā: '+q[3].replace('\t',' ')[:250]
         elif b: s,av='pārbaudīts vārdnīcā','nozīmi apstiprina angļu Vikivārdnīca'+('; rakstība bibliotēkā' if a else '')
         elif a: s,av='neapstiprināts','rakstība bibliotēkā ir; nozīmi avoti tieši neapstiprina, salīdzinājuši divi palīgi'
         elif l=='de': s,av='neapstiprināts','rakstība vārdnīcā igerman98 nav; salīdzinājuši divi palīgi'
@@ -84,5 +92,6 @@ new=[]
 for f in FX:
     i=f['id']; b=next((y for y in base[i] if y.startswith('TAGAD')),None); b=re.sub(r'^TAGAD:? *','',b) if b else ''
     new.append('\t'.join([b,i,f'{K} (angļu: {G[i]["en"]})','labots angļu kursam (salīdzināts ar angļu vārdu; vācu kursā var būt pareizi)',f['glosa'],f['iemesls'].replace('\t',' '),D]))
-if K not in old: open(f'{O}/{L}/parbauditie.tsv','w',encoding='utf-8',newline='').write(old+'\n'+'\n'.join(new)+'\n')
+old='\n'.join(x for x in old.split('\n') if len(x.split('\t'))<3 or not x.split('\t')[2].startswith(K))
+if 1: open(f'{O}/{L}/parbauditie.tsv','w',encoding='utf-8',newline='').write(old+'\n'+'\n'.join(new)+'\n')
 print(l,len(R),c,{f'{k[0]}/{"rakst" if k[1] else "-"}':v for k,v in st.items()},'labojumi',len(new))

@@ -532,7 +532,7 @@ b1:3160	szándékozik • tervez	P	előirányoz = paredzēt budžetā; no_en int
 b1:3165	előadás • elképzelés	R	trūka „an idea”, bemutató = pirmizrāde; no_en idea, notion: elképzelés
 b1:3168	elhalad • elmegy mellette	N	elmúlik = paiet (laiks, sāpes); no_en pass: elhalad
 b1:3172	őrség • őrszolgálat	P!	őr = sargs (persona); őrszolgálat Hunspell ir
-b1:3190	meleg vizes palack	F!	Hunspell kopā NAV, šķirti ir; jāpārbauda helyesiras.mta.hu
+b1:3190	melegvizes palack • ágymelegítő	P	internets: https://www.alza.hu/olcso-melegvizes-palack/18895551.htm (preču grupa „melegvizes palack”, šķirti nav); https://github.com/freedict/fd-dictionaries (eng-hun/hun-eng): hot-water bottle = ágymelegítő; poļu Vikivārdnīca ágymelegítő = termofor; https://helyesiras.mta.hu pieņem gan melegvizes, gan meleg 
 b1:3192	gondozó (állatkertben) • őr	P	zooloģiskā dārza kopējs; felügyelő = inspektors; vārdnīca gondoz = tend, look after
 b1:3200	vízi sportok	F!	Hunspell „vízisport” NAV, „vízi sport” ir (no_en watersport); angļu daudzskaitlis
 b1:3214	visszavonul • hátrál	P	enged = piekāpties, atļaut; HU vardi visszavonul = retreat
