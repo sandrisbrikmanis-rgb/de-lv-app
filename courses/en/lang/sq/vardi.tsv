@@ -71,7 +71,7 @@ a1:71	A1	Ball	a ball	top	DE
 a1:72	A1	Banane	a banana	banane	DE
 a1:73	A1	Bauch	a belly	bark	DE
 a1:74	A1	Baum	a tree	pemë • dru	DE
-a1:75	A1	bedeuten	mean	nënkuptoj • do të thotë	DE
+a1:75	A1	bedeuten	mean	do të thotë • nënkuptoj	LAB
 a1:76	A1	Erdbeere	a strawberry	luleshtrydhe	DE
 a1:77	A1	beginnen	begin	filloj	DE
 a1:78	A1	bei	by	pranë • te	DE
@@ -95,7 +95,7 @@ a1:95	A1	billig	cheap	i lirë	DE
 a1:96	A1	Bier	a beer	birrë	DE
 a1:97	A1	Bild	a picture	figurë • pikturë	DE
 a1:98	A1	bitten	ask for	lutem • kërkoj	DE
-a1:99	A1	Blatt	a leaf • a sheet	fletë	DE
+a1:99	A1	Blatt	a leaf • a sheet	gjethe • fletë	LAB
 a1:100	A1	blau	blue	blu • i kaltër	DE
 a1:101	A1	bleiben	stay	mbetem • qëndroj	DE
 a1:102	A1	Bleistift	a pencil	laps	DE
@@ -107,9 +107,9 @@ a1:107	A1	braun	brown	kafe	DE
 a1:108	A1	breit	wide	i gjerë	DE
 a1:109	A1	Brief	a letter	letër	DE
 a1:110	A1	Brille	glasses	syze	DE
-a1:111	A1	bringen	bring	sjell • çoj	DE
+a1:111	A1	bringen	bring	sjell	LAB
 a1:112	A1	Butterbrot	a sandwich	sanduiç	LAB
-a1:113	A1	Brötchen	a bread roll	bukë e vogël	DE
+a1:113	A1	Brötchen	a bread roll	simite • bukë e vogël	LAB
 a1:114	A1	Brücke	a bridge	urë	DE
 a1:115	A1	Bruder	a brother	vëlla	DE
 a1:116	A1	Buch	a book	libër	DE
@@ -206,7 +206,7 @@ a1:213	A1	fünfzehnte	fifteenth	i pesëmbëdhjeti	DE
 a1:214	A1	fünfzig	fifty	pesëdhjetë	DE
 a1:215	A1	fünfzigste	fiftieth	i pesëdhjeti	DE
 a1:216	A1	für	for	për	DE
-a1:217	A1	Fuß	a foot	shputë • këmbë	DE
+a1:217	A1	Fuß	a foot	këmbë • shputë	LAB
 a1:218	A1	Fußball	football	futboll	DE
 a1:219	A1	ganz	whole • quite	i tërë • i gjithë • krejt	DE
 a1:220	A1	Garage	a garage	garazh	DE
@@ -769,7 +769,7 @@ a2:16	A2	abstellen	put down • cut off	vë • ndërpres (furnizimin)	LAB
 a2:17	A2	abtauen	defrost	shkrij	DE
 a2:18	A2	Abteil	a compartment	kupe • ndarje vagoni	DE
 a2:19	A2	abwarten	wait and see	pres të shoh	LAB
-a2:20	A2	abwesend	absent	mungues	DE
+a2:20	A2	abwesend	absent	që mungon	LAB
 a2:21	A2	Achse	an axle • an axis	bosht	DE
 a2:22	A2	Achtung	respect • attention	respekt • vëmendje	DE
 a2:24	A2	Adler	an eagle	shqiponjë	DE
@@ -1043,7 +1043,7 @@ a2:309	A2	Chor	a choir	kor	DE
 a2:310	A2	Cocktail	a cocktail	koktej	DE
 a2:311	A2	Comic	a comic	tregim me vizatime • komiks	DE
 a2:312	A2	Computerspiel	a computer game	lojë kompjuterike	DE
-a2:313	A2	Cornflakes	cornflakes	drithëra misri	DE
+a2:313	A2	Cornflakes	cornflakes	thekon misri	LAB
 a2:314	A2	Creme	cream	krem	DE
 a2:315	A2	dabei	present • in addition	i pranishëm • përveç kësaj	LAB
 a2:316	A2	dabei sein	be present	jam i pranishëm • marr pjesë	DE
@@ -1085,7 +1085,7 @@ a2:354	A2	dreißigste	thirtieth	i tridhjeti	DE
 a2:355	A2	dreiviertel	three quarters	tre të katërtat	DE
 a2:356	A2	dreizehnte	thirteenth	i trembëdhjeti	DE
 a2:357	A2	drinnen	inside	brenda	DE
-a2:358	A2	Drittel	a third	pjesë e tretë	DE
+a2:358	A2	Drittel	a third	një e treta	LAB
 a2:359	A2	drüben	over there • on the other side	matanë • përtej	DE
 a2:360	A2	drücken	press	shtyp	DE
 a2:361	A2	Drucker	a printer	printer • shtypës	DE
@@ -1393,7 +1393,7 @@ a2:680	A2	höher	higher	më i lartë • më lart	DE
 a2:681	A2	Holz	wood	dru	DE
 a2:682	A2	Homepage	a home page	faqe kryesore (në internet)	LAB
 a2:683	A2	Hosenbein	a trouser leg	këmbë pantallonash	DE
-a2:684	A2	Hosenträger	braces	aski • rripa supesh	DE
+a2:684	A2	Hosenträger	braces	tiranda • aski	LAB
 a2:685	A2	Hotel	a hotel	hotel	DE
 a2:686	A2	Hügel	a hill	kodër	DE
 a2:687	A2	Humor	humour	humor	DE
@@ -1846,7 +1846,7 @@ a2:1167	A2	rodeln	sledge	rrëshqas me slitë	DE
 a2:1168	A2	Roggenbrot	rye bread	bukë thekre	DE
 a2:1169	A2	roh	raw	i papjekur • i papërpunuar	DE
 a2:1170	A2	Rolle	a role • a roll	rol • rrotull	DE
-a2:1171	A2	Roller	a scooter	trotinet • patinë me timon	DE
+a2:1171	A2	Roller	a scooter	monopatinë • skuter	LAB
 a2:1173	A2	Roman	a novel	roman	DE
 a2:1174	A2	Rosine	a raisin	rrush i thatë	DE
 a2:1175	A2	Rücken	a back	shpinë • kurriz	DE
@@ -1868,7 +1868,7 @@ a2:1191	A2	satt	full	i ngopur	DE
 a2:1192	A2	Satz	a sentence	fjali	DE
 a2:1193	A2	sauer	sour	i thartë	DE
 a2:1194	A2	Sauerkraut	sauerkraut	lakër e thartë	DE
-a2:1195	A2	saure Sahne	sour cream	ajkë e thartë	DE
+a2:1195	A2	saure Sahne	sour cream	salcë kosi • ajkë e thartë	LAB
 a2:1196	A2	Schach	chess	shah	DE
 a2:1198	A2	schade	what a pity	sa keq	DE
 a2:1199	A2	schaffen	accomplish	arrij • kryej	DE
@@ -1910,8 +1910,8 @@ a2:1238	A2	Schmerz	a pain	dhimbje	DE
 a2:1239	A2	Schmetterling	a butterfly	flutur	DE
 a2:1240	A2	Schmutz	dirt	papastërti • fëlliqësi	DE
 a2:1241	A2	schneiden	cut	pres	DE
-a2:1242	A2	Schnitzel	a schnitzel	kotëletë	DE
-a2:1243	A2	Schnuller	a dummy	biberon • thithë	DE
+a2:1242	A2	Schnitzel	a schnitzel	shnicel	LAB
+a2:1243	A2	Schnuller	a dummy	biberon	LAB
 a2:1244	A2	Schnupfen	a runny nose	rrufë	DE
 a2:1245	A2	Schnurrbart	a moustache	mustaqe	DE
 a2:1246	A2	Schnürsenkel	a shoelace	lidhëse këpucësh	DE
@@ -2102,7 +2102,7 @@ a2:1444	A2	Tischtennis	table tennis	pingpong • tenis tavoline	DE
 a2:1445	A2	Toast	toast	bukë e thekur	DE
 a2:1446	A2	Tod	death	vdekje	DE
 a2:1447	A2	toll	great	i shkëlqyer • fantastik • i mrekullueshëm	DE
-a2:1448	A2	Top	a top	bluzë pa mëngë	DE
+a2:1448	A2	Top	a top	bluzë	LAB
 a2:1449	A2	Topf	a pot	tenxhere	DE
 a2:1450	A2	Tor	a gate • a goal	portë	DE
 a2:1451	A2	Torte	a gateau	tortë	DE
@@ -2278,7 +2278,7 @@ a2:1643	A2	Ausbildung	education	arsim • arsimim	LAB
 a2:1644	A2	ausgeben	spend	shpenzoj	DE
 a2:1645	A2	ausgehen	go out	dal	DE
 a2:1646	A2	auspacken	unpack	shpaketoj	DE
-a2:1648	A2	Auszubildende	an apprentice	nxënës praktikant	DE
+a2:1648	A2	Auszubildende	an apprentice	çirak • nxënës praktikant	LAB
 a2:1649	A2	außer	except	përveç	DE
 a2:1650	A2	Babysitter	a babysitter	dado	DE
 a2:1651	A2	basteln	do crafts	bëj punë dore	DE
@@ -2319,10 +2319,10 @@ a2:1690	A2	luxemburgisch	Luxembourgish	luksemburgas	DE
 a2:1691	A2	Mechaniker	a mechanic	mekanik	DE
 a2:1692	A2	mittwochs	on Wednesdays	çdo të mërkurë	DE
 a2:1693	A2	montags	on Mondays	çdo të hënë	DE
-a2:1694	A2	Motorroller	a motor scooter	motoçikletë e vogël	DE
+a2:1694	A2	Motorroller	a motor scooter	skuter	LAB
 a2:1695	A2	Name	a name	emër	DE
 a2:1696	A2	nebenan	next door	ngjitur	DE
-a2:1697	A2	Nudel	a noodle	makarona	DE
+a2:1697	A2	Nudel	a noodle	jufkë • makarona	LAB
 a2:1699	A2	online	online	në internet	DE
 a2:1700	A2	planen	plan	planifikoj	DE
 a2:1701	A2	Polizist	a police officer	polic	DE
@@ -2388,7 +2388,7 @@ b1:3	B1	Gewohnheit	a habit	zakon	DE
 b1:4	B1	vergleichen	compare	krahasoj	DE
 b1:5	B1	Meinung	an opinion	mendim	DE
 b1:6	B1	Umgebung	surroundings	rrethinë • mjedis	DE
-b1:7	B1	sich erinnern	remember	kujtohem	DE
+b1:7	B1	sich erinnern	remember	kujtoj • mbaj mend	LAB
 b1:8	B1	Aktentasche	a briefcase	çantë dokumentesh	DE
 b1:9	B1	Aktion	a special offer	ofertë speciale	LAB
 b1:10	B1	Akzent	an accent	theks	DE
@@ -2770,7 +2770,7 @@ b1:442	B1	Biss	a bite	kafshim	DE
 b1:443	B1	Bildschirm	a screen	ekran	DE
 b1:445	B1	Binde	a bandage	fashë	DE
 b1:446	B1	binden	tie	lidh	DE
-b1:447	B1	Birke	a birch	mështekën	DE
+b1:447	B1	Birke	a birch	mështekër	LAB
 b1:449	B1	bieten	offer	ofroj	DE
 b1:450	B1	Buchhalter	an accountant	llogaritar • kontabilist	DE
 b1:451	B1	bilden	form	formoj • krijoj	DE
@@ -2782,7 +2782,7 @@ b1:456	B1	blättern	leaf through	shfletoj	DE
 b1:457	B1	Blech	sheet metal	llamarinë	DE
 b1:458	B1	Blei	lead	plumb	DE
 b1:461	B1	Blinde	a blind person	i verbër	DE
-b1:462	B1	blinken	blink	ndez e fik • xixëllon	DE
+b1:462	B1	blinken	blink	ndizet e fiket • xixëllon	LAB
 b1:463	B1	Blitzschlag	a lightning strike	rrufe	DE
 b1:464	B1	blitzen	flash	vetëton	DE
 b1:465	B1	Block	a block	bllok	DE
@@ -2919,7 +2919,7 @@ b1:615	B1	Druck	pressure	presion • shtypje	DE
 b1:616	B1	drucken	print	shtyp	DE
 b1:617	B1	Laserdrucker	a laser printer	printer me lazer	DE
 b1:618	B1	Duft	a scent	aromë • erë	DE
-b1:619	B1	duften	smell good	kundërmoj	DE
+b1:619	B1	duften	smell good	mban erë të mirë	LAB
 b1:620	B1	Dummheit	stupidity	marrëzi • budallallëk	DE
 b1:621	B1	Dummkopf	a fool	kokëtrashë • torollak	DE
 b1:622	B1	Dunkelheit	darkness	errësirë	DE
@@ -3379,9 +3379,9 @@ b1:1137	B1	Graffiti	graffiti	grafiti • vizatime në mure	DE
 b1:1138	B1	Gräte	a fish bone	halë peshku	DE
 b1:1140	B1	greifen	grasp	kap • rrok	DE
 b1:1142	B1	Grenzübergang	a border crossing	pikë kalimi kufitar	DE
-b1:1143	B1	Grieß	semolina	bollgur gruri • griz	DE
+b1:1143	B1	Grieß	semolina	griz • bollgur gruri	LAB
 b1:1144	B1	Griff	a handle	dorezë	DE
-b1:1145	B1	griffbereit	at hand	në dorë • gati për përdorim	DE
+b1:1145	B1	griffbereit	at hand	gati për përdorim • pranë	LAB
 b1:1146	B1	Grillkohle	charcoal	qymyr druri	LAB
 b1:1147	B1	Grillrost	a grill	skarë • rrjetë skare	DE
 b1:1148	B1	Grillspieß	a skewer	hell	DE
@@ -3402,7 +3402,7 @@ b1:1163	B1	Gummischuh	a galosh	galloshe	DE
 b1:1164	B1	günstig	favourable	i favorshëm • i leverdishëm	DE
 b1:1165	B1	Gut	an estate	pronë e madhe në fshat • çiflig	LAB
 b1:1166	B1	Güterzug	a goods train	tren mallrash	DE
-b1:1167	B1	gutmachen	put right	ndreq • zhdëmtoj	DE
+b1:1167	B1	gutmachen	put right	ndreq • korrigjoj	LAB
 b1:1168	B1	Haarausfall	hair loss	rënie e flokëve	DE
 b1:1169	B1	Haarbüschel	a lock of hair	tufë flokësh • kaçurrel	DE
 b1:1170	B1	Hackbraten	a meatloaf	rosto me mish të grirë	DE
@@ -3702,7 +3702,7 @@ b1:1500	B1	Kettenglied	a link	hallkë zinxhiri	DE
 b1:1501	B1	keuchen	pant	gulçoj • dihas	DE
 b1:1502	B1	keusch	chaste	i dëlirë • i pastër	DE
 b1:1503	B1	Kiefer	a jaw	nofull	DE
-b1:1504	B1	Kieme	a gill	verzë • velëz	DE
+b1:1504	B1	Kieme	a gill	verzë	LAB
 b1:1505	B1	Kinderkrippe	a day nursery	çerdhe	DE
 b1:1506	B1	kindisch	childish	fëmijëror • si fëmijë	DE
 b1:1507	B1	Kinn	a chin	mjekër	DE
@@ -3796,7 +3796,7 @@ b1:1604	B1	Kostensenkung	a cost reduction	ulje shpenzimesh	DE
 b1:1605	B1	köstlich	tasty	i shijshëm	DE
 b1:1606	B1	krächzen	caw	krrokat	DE
 b1:1607	B1	kräftig	powerful	i fuqishëm • i fortë	DE
-b1:1608	B1	Kraftverkehr	motor traffic	transport automobilistik	DE
+b1:1608	B1	Kraftverkehr	motor traffic	trafik automobilistik • qarkullim automjetesh	LAB
 b1:1609	B1	Kraftwerk	a power station	central elektrik	DE
 b1:1610	B1	Kragen	a collar	jakë	DE
 b1:1611	B1	Krähe	a crow	sorrë	DE
@@ -3953,7 +3953,7 @@ b1:1788	B1	locken	lure • tempt	josh • tërheq	DE
 b1:1789	B1	Lockenwickler	a hair roller	bigudi	DE
 b1:1791	B1	lockig	curly	kaçurrel	DE
 b1:1792	B1	Loge	a box	lozhë	DE
-b1:1793	B1	Loggia	a loggia	lozhë	DE
+b1:1793	B1	Loggia	a loggia	ballkon i mbuluar • lozhë	LAB
 b1:1794	B1	sich lohnen	be worth it	ia vlen • shpërblehet	DE
 b1:1795	B1	Lohnsteuer	a wage tax	tatim mbi pagën	DE
 b1:1796	B1	Lorbeer	a laurel	dafinë	DE
@@ -4014,7 +4014,7 @@ b1:1853	B1	Maulkorb	a muzzle	turizë	DE
 b1:1854	B1	Maulwurf	a mole	urith	DE
 b1:1855	B1	Maurer	a bricklayer	murator	DE
 b1:1856	B1	mechanisch	mechanical	mekanik	DE
-b1:1857	B1	Meerrettich	horseradish	rrikë	DE
+b1:1857	B1	Meerrettich	horseradish	rrikë • rrepë e egër	LAB
 b1:1858	B1	mehrfach	repeated	i përsëritur	LAB
 b1:1859	B1	Mehrheit	a majority	shumicë	DE
 b1:1860	B1	meinetwegen	as far as I'm concerned • for my sake	sa për mua • për hatrin tim	LAB
@@ -4049,7 +4049,7 @@ b1:1889	B1	mittlere	middle	i mesëm	DE
 b1:1890	B1	Mobbing	bullying	bullizëm • ngacmim psikologjik	LAB
 b1:1891	B1	mobil	mobile	i lëvizshëm	LAB
 b1:1892	B1	Mobilfunk	a mobile phone network	rrjet celular	DE
-b1:1893	B1	Model	a model	modele	DE
+b1:1893	B1	Model	a model	model • modele	LAB
 b1:1894	B1	Modem	a modem	modem	DE
 b1:1895	B1	Modenschau	a fashion show	shfaqje mode • parakalim mode	DE
 b1:1896	B1	Mohn	a poppy	lulëkuqe	DE
@@ -4061,7 +4061,7 @@ b1:1901	B1	Mondschein	moonlight	dritë hëne	DE
 b1:1902	B1	Montage	assembly	montim	DE
 b1:1903	B1	Moor	a bog	moçal • kënetë	DE
 b1:1904	B1	Moos	moss	myshk	DE
-b1:1905	B1	Moosbeere	a cranberry	boronicë e kuqe	DE
+b1:1905	B1	Moosbeere	a cranberry	boronicë moçali • boronicë e kuqe	LAB
 b1:1906	B1	Moral	morality	moral	DE
 b1:1907	B1	Mord	a murder	vrasje	DE
 b1:1908	B1	Morgenpost	morning post	postë e mëngjesit	DE
@@ -4571,7 +4571,7 @@ b1:2452	B1	Schlauch	a hose	zorrë • tub gome	DE
 b1:2453	B1	Schlauchboot	a rubber dinghy	varkë gome • gomone	DE
 b1:2454	B1	schleichen	sneak	eci tinëzisht • përvidhem	DE
 b1:2455	B1	Schleier	a veil	vel	DE
-b1:2456	B1	Schleife	a loop	lak • fjongo	DE
+b1:2456	B1	Schleife	a loop	lak	LAB
 b1:2457	B1	schleifen	grind	lëmoj • mpreh	DE
 b1:2458	B1	Schleim	mucus	jargë • këlbazë	DE
 b1:2459	B1	schlendern	stroll	shëtis ngadalë • endem	DE
@@ -5027,7 +5027,7 @@ b1:2964	B1	übrigens	by the way	meqë ra fjala	DE
 b1:2965	B1	Umbau	rebuilding	rindërtim	LAB
 b1:2966	B1	umdrehen	turn over	kthej • rrotulloj	DE
 b1:2967	B1	sich umdrehen	turn round	kthehem	DE
-b1:2968	B1	Umfang	extent	vëllim • përmasë	DE
+b1:2968	B1	Umfang	extent	përmasë • shtrirje	LAB
 b1:2969	B1	Umgang	handling	trajtim	LAB
 b1:2970	B1	umgeben	surround	rrethoj	DE
 b1:2971	B1	umgehen	handle	trajtoj • merrem me	LAB
@@ -5361,7 +5361,7 @@ b1:3373	B1	alternativ	alternative	alternativ	DE
 b1:3374	B1	Amt	a government agency	agjenci shtetërore • zyrë shtetërore	LAB
 b1:3375	B1	Anbieter	a provider	ofrues	DE
 b1:3376	B1	anerkennen	acknowledge	njoh zyrtarisht • pranoj	LAB
-b1:3377	B1	anhaben	wear	vesh	DE
+b1:3377	B1	anhaben	wear	mbaj veshur • vesh	LAB
 b1:3378	B1	ankündigen	announce	njoftoj	DE
 b1:3379	B1	Annonce	an advert	njoftim	DE
 b1:3380	B1	Anrufbeantworter	an answering machine	sekretari telefonike	DE
@@ -5562,7 +5562,7 @@ b1:3618	B1	regional	regional	rajonal	DE
 b1:3621	B1	Reservierung	a reservation	rezervim	DE
 b1:3623	B1	Rufnummer	a phone number	numër telefoni	DE
 b1:3624	B1	runterwerfen	throw down	hedh poshtë	DE
-b1:3625	B1	Rückmeldung	feedback	reagim	DE
+b1:3625	B1	Rückmeldung	feedback	reagim • komente	LAB
 b1:3626	B1	salzig	salty	i kripur	DE
 b1:3629	B1	schick	smart	elegant	DE
 b1:3630	B1	schminken	put on make-up	grimohem	DE
@@ -5748,7 +5748,7 @@ b2:48	B2	Abgrund	an abyss	humnerë	DE
 b2:49	B2	abhören	tap • bug	përgjoj	DE
 b2:50	B2	ableiten	divert • derive	largoj • devijoj • nxjerr	DE
 b2:51	B2	Abneigung	a dislike • an antipathy	antipati • neveri	DE
-b2:52	B2	Abnutzung	wear and tear	konsumim • gërryerje	DE
+b2:52	B2	Abnutzung	wear and tear	konsumim	LAB
 b2:53	B2	Abonnent	a subscriber	pajtimtar • abonent	DE
 b2:54	B2	abrichten	train	stërvit	DE
 b2:55	B2	Abrüstung	disarmament	çarmatim	DE
@@ -6302,7 +6302,7 @@ b2:688	B2	erlöschen	go out • expire	shuhem • skadoj	DE
 b2:691	B2	ermitteln	ascertain	hetoj • përcaktoj	DE
 b2:692	B2	erniedrigen	degrade	ul • poshtëroj	DE
 b2:693	B2	sich erniedrigen	lower oneself	poshtërohem • përulem	DE
-b2:694	B2	Ernteertrag	a crop yield	prodhim i të korrave	DE
+b2:694	B2	Ernteertrag	a crop yield	rendiment i të korrave	LAB
 b2:695	B2	Eröffnung	an opening	hapje • përurim	LAB
 b2:696	B2	erörtern	debate	shqyrtoj • diskutoj	DE
 b2:697	B2	erpressen	blackmail	bëj shantazh	DE
@@ -6525,7 +6525,7 @@ b2:941	B2	Gesamtzahl	a total number	numër i përgjithshëm	DE
 b2:942	B2	Gesandte	an envoy	i dërguar • emisar	DE
 b2:943	B2	geschäftig	bustling	aktiv • i zellshëm	DE
 b2:944	B2	Geschehnis	an occurrence	ngjarje • ndodhi • rast	DE
-b2:945	B2	Geschiedene	a divorcee	i divorcuar	DE
+b2:945	B2	Geschiedene	a divorcee	i divorcuar • e divorcuar	LAB
 b2:946	B2	Geschöpf	a creature	krijesë • qenie	DE
 b2:947	B2	Geschoss	a projectile	predhë	DE
 b2:948	B2	Geschütz	a cannon	top	DE
@@ -6764,7 +6764,7 @@ b2:1196	B2	Konzept	a concept • a draft	koncept • skicë • plan	DE
 b2:1197	B2	Korps	a corps	korpus (ushtarak) • trup (diplomatik)	LAB
 b2:1199	B2	korrupt	corrupt	i korruptuar	DE
 b2:1200	B2	Kosmonaut	a cosmonaut	kozmonaut	DE
-b2:1201	B2	Krebs	a cancer • a crayfish	kancer • gaforre	DE
+b2:1201	B2	Krebs	a cancer • a crayfish	kancer • karavidhe	LAB
 b2:1202	B2	Kriegszustand	a state of war	gjendje lufte	DE
 b2:1203	B2	Lähmung	paralysis	paralizë	DE
 b2:1204	B2	Laie	a layperson	joprofesionist • njeri pa njohuri të posaçme	LAB
@@ -6792,7 +6792,7 @@ b2:1226	B2	legalisieren	legalise	legalizoj • ligjëroj	DE
 b2:1227	B2	Lehrstuhl	a professorship	post profesori • katedër	LAB
 b2:1228	B2	leiblich	bodily • biological	trupor • biologjik	DE
 b2:1229	B2	Leibwächter	a bodyguard	truprojë	DE
-b2:1230	B2	Leichenhalle	a mortuary	morg • kufomore	DE
+b2:1230	B2	Leichenhalle	a mortuary	morg	LAB
 b2:1231	B2	Leichtgewicht	a lightweight	peshë e lehtë	DE
 b2:1232	B2	leichtgläubig	gullible	naiv • që beson lehtë	DE
 b2:1233	B2	leichtsinnig	reckless	i pamatur • i pakujdesshëm	LAB
@@ -6811,7 +6811,7 @@ b2:1245	B2	Liebesaffäre	a love affair	lidhje dashurie	DE
 b2:1246	B2	liebkosen	caress	përkëdhel • ledhatoj	DE
 b2:1247	B2	liederlich	slovenly	i shkujdesur • i çrregullt	DE
 b2:1248	B2	lindern	relieve	lehtësoj • qetësoj	DE
-b2:1249	B2	lispeln	lisp	flas me fishkëllimë	DE
+b2:1249	B2	lispeln	lisp	flas si thuthuq	LAB
 b2:1250	B2	List	a ruse	dinakëri • dredhi	DE
 b2:1251	B2	listig	crafty	dinak	DE
 b2:1252	B2	Litfaßsäule	an advertising pillar	shtyllë afishesh	DE
@@ -6819,7 +6819,7 @@ b2:1253	B2	Lochband	punched tape	shirit i shpuar	DE
 b2:1254	B2	Lochkarte	a punch card	kartë e shpuar	DE
 b2:1255	B2	Lohnabbau	a wage cut	ulje e pagave	DE
 b2:1256	B2	Lohnerhöhung	a pay rise	rritje e pagës	DE
-b2:1257	B2	Lösegeld	a ransom	shpërblim për lirim	DE
+b2:1257	B2	Lösegeld	a ransom	shpërblesë • shpërblim për lirim	LAB
 b2:1258	B2	Losung	a slogan	parullë • slogan	LAB
 b2:1259	B2	Löwenmähne	a lion's mane	krifë luani	DE
 b2:1260	B2	Löwenpranke	a lion's paw	putër luani	DE
@@ -6849,7 +6849,7 @@ b2:1287	B2	Marktlücke	a gap in the market	zbrazëti në treg	DE
 b2:1288	B2	Marssonde	a Mars probe	sondë e Marsit	DE
 b2:1289	B2	Marschall	a marshal	mareshal	DE
 b2:1290	B2	Marxismus	Marxism	marksizëm	DE
-b2:1291	B2	Maschinenbau	mechanical engineering	ndërtim makinash	DE
+b2:1291	B2	Maschinenbau	mechanical engineering	inxhinieri mekanike	LAB
 b2:1292	B2	Maskenbildner	a make-up artist	grimier • specialist grimi	LAB
 b2:1293	B2	Massaker	a massacre	masakër • gjakderdhje	DE
 b2:1294	B2	Massenware	mass-produced goods	mallra të prodhuara në seri	LAB
@@ -6870,8 +6870,8 @@ b2:1308	B2	meutern	mutiny	rebelohem • ngre krye	DE
 b2:1309	B2	Mieder	a girdle • a bodice	korse • pjesë e sipërme e fustanit	LAB
 b2:1310	B2	Miederwaren	corsetry	korse • mbajtëse gjiri	DE
 b2:1311	B2	Mikrofilm	microfilm	mikrofilm	DE
-b2:1312	B2	Milbe	a mite	rriqër	DE
-b2:1313	B2	Hausstaubmilbe	a dust mite	rriqër pluhuri	DE
+b2:1312	B2	Milbe	a mite	akar • rriqër	LAB
+b2:1313	B2	Hausstaubmilbe	a dust mite	akar pluhuri	LAB
 b2:1314	B2	mildern	alleviate • mitigate	zbus • lehtësoj	DE
 b2:1315	B2	militant	militant	luftarak • militant	DE
 b2:1316	B2	Militär	the military	ushtri • forca të armatosura	DE
@@ -7032,7 +7032,7 @@ b2:1476	B2	Psychoterror	psychological terror	terror psikologjik	DE
 b2:1477	B2	Putsch	a putsch	grusht shteti	DE
 b2:1478	B2	qualifizieren	qualify	kualifikohem • kualifikoj	LAB
 b2:1480	B2	quellen	pour out • swell	rrjedh • fryhem	DE
-b2:1481	B2	querüber	diagonally opposite	përballë pjerrtas	LAB
+b2:1481	B2	querüber	diagonally opposite	përballë në diagonale	LAB
 b2:1482	B2	quittieren	sign for	vërtetoj marrjen	DE
 b2:1483	B2	Quote	a quota	kuotë	DE
 b2:1484	B2	Rabbiner	a rabbi	rabin	DE
@@ -7244,7 +7244,7 @@ b2:1714	B2	Studiengebühr	tuition fees	tarifë studimi	DE
 b2:1715	B2	stur	stubborn	kokëfortë • kryeneç	DE
 b2:1717	B2	Suchaktion	a search operation	operacion kërkimi	DE
 b2:1718	B2	Täfelung	panelling	veshje me dërrasa • veshje muri	DE
-b2:1719	B2	Tagebau	opencast mining	minierë në qiell të hapur	DE
+b2:1719	B2	Tagebau	opencast mining	nxjerrje minerali në qiell të hapur	LAB
 b2:1720	B2	Tagegeld	a daily allowance	dietë • shpenzime ditore udhëtimi	DE
 b2:1721	B2	Tagelohn	a daily wage	mëditje • pagë ditore	DE
 b2:1722	B2	Tagelöhner	a day labourer	mëditës • punëtor me mëditje	DE
@@ -7691,7 +7691,7 @@ b2:2263	B2	spanisch	Spanish	spanjoll	DE
 b2:2264	B2	bestens	very well	shkëlqyeshëm	DE
 b2:2265	B2	wonach	after which	pas çfarë	DE
 b2:2268	B2	Inspektor	an inspector	inspektor	DE
-b2:2270	B2	festnehmen	detain	arrestoj	DE
+b2:2270	B2	festnehmen	detain	ndaloj • arrestoj	LAB
 b2:2271	B2	Wut	rage	tërbim	DE
 b2:2272	B2	Kommandant	a commander	komandant	DE
 b2:2273	B2	hiermit	hereby	me këtë	DE
@@ -7772,7 +7772,7 @@ b2:2364	B2	durchziehen	go through with	çoj deri në fund	DE
 b2:2365	B2	verhungern	starve to death	vdes urie	DE
 b2:2366	B2	vertreiben	chase away	dëboj	DE
 b2:2367	B2	verwunden	wound	plagos	DE
-b2:2368	B2	Teddy	a teddy bear	arushë pelushi	DE
+b2:2368	B2	Teddy	a teddy bear	arushkë prej pelushi	LAB
 b2:2370	B2	Munition	ammunition	municion	DE
 b2:2372	B2	Kram	clutter	rraqe	DE
 b2:2373	B2	keinerlei	absolutely no	asnjë	DE
@@ -7801,12 +7801,12 @@ b2:2400	B2	Verlass	reliance	besim • mbështetje	LAB
 b2:2401	B2	Gebiss	a set of teeth	dhëmbët (të gjithë bashkë) • protezë dhëmbësh	LAB
 b2:2404	B2	Bande	a gang	bandë	DE
 b2:2405	B2	Witwe	a widow	e ve	DE
-b2:2407	B2	kichern	giggle	qesh me vete	DE
+b2:2407	B2	kichern	giggle	qesh nën zë	LAB
 b2:2408	B2	Zwerg	a dwarf	xhuxh	DE
 b2:2409	B2	Admiral	an admiral	admiral	DE
 b2:2410	B2	einzigartig	unique	unik	DE
 b2:2411	B2	Segen	a blessing	bekim	DE
-b2:2412	B2	pervers	perverted	i perversuar • i çoroditur	LAB
+b2:2412	B2	pervers	perverted	pervers • i çoroditur	LAB
 b2:2413	B2	Motel	a motel	motel	DE
 b2:2414	B2	Pirat	a pirate	pirat	DE
 b2:2415	B2	anonym	anonymous	anonim	DE
@@ -7990,7 +7990,7 @@ b2:2634	B2	plagen	plague	mundoj	DE
 b2:2638	B2	verfehlen	miss	nuk godas	DE
 b2:2639	B2	Einsamkeit	loneliness	vetmi	DE
 b2:2640	B2	mitfahren	get a lift	shkoj me makinën e dikujt	LAB
-b2:2641	B2	Butler	a butler	shërbëtor	DE
+b2:2641	B2	Butler	a butler	kryeshërbëtor	LAB
 b2:2642	B2	bunkern	hoard	grumbulloj	DE
 b2:2643	B2	taugen	be good for	vlen	DE
 b2:2644	B2	Schurke	a villain	horr	DE
@@ -8017,12 +8017,12 @@ b2:2667	B2	herrje	oh dear	o Zot	DE
 b2:2669	B2	Henker	an executioner	xhelat	DE
 b2:2670	B2	ergehen	fare	i shkon	DE
 b2:2672	B2	heimkommen	come home	kthehem në shtëpi	DE
-b2:2673	B2	schmuggeln	smuggle	kontrabandoj	DE
+b2:2673	B2	schmuggeln	smuggle	bëj kontrabandë	LAB
 b2:2674	B2	auffliegen	be exposed	zbulohet	DE
 b2:2675	B2	Donut	a doughnut	petull	DE
 b2:2676	B2	Charme	charm	hijeshi	DE
 b2:2677	B2	Depression	depression	depresion	DE
-b2:2679	B2	reichlich	plentiful	me bollëk	DE
+b2:2679	B2	reichlich	plentiful	i bollshëm	LAB
 b2:2680	B2	Bischof	a bishop	peshkop	DE
 b2:2682	B2	liebevoll	loving	i dashur	DE
 b2:2683	B2	schnallen	catch on	kuptoj	DE
@@ -8051,7 +8051,7 @@ b2:2712	B2	Outfit	an outfit	veshje	DE
 b2:2713	B2	rammen	ram	përplasem	DE
 b2:2714	B2	Jet	a jet	avion reaktiv	DE
 b2:2715	B2	Funktion	a function	funksion	DE
-b2:2716	B2	igitt	yuck	pu • uf	LAB
+b2:2716	B2	igitt	yuck	sa e pështirë! • pu	LAB
 b2:2717	B2	runterkommen	come down	zbres	DE
 b2:2719	B2	Revolver	a revolver	revole	DE
 b2:2721	B2	aufteilen	share out	ndaj	DE
@@ -8141,7 +8141,7 @@ b2:2818	B2	Medaille	a medal	medalje	DE
 b2:2819	B2	Wanze	a bedbug	çimkë	DE
 b2:2820	B2	Pony	a pony	poni	DE
 b2:2822	B2	Kompanie	a company	kompani	DE
-b2:2823	B2	Wrack	a wreck	rrënojë	DE
+b2:2823	B2	Wrack	a wreck	mbetje anijeje • mbetje makine	LAB
 b2:2824	B2	Impuls	an impulse	impuls	DE
 b2:2825	B2	Invasion	an invasion	pushtim	DE
 b2:2827	B2	Pest	plague	murtajë	DE
@@ -8244,7 +8244,7 @@ c1:67	C1	Geburtsschein	a birth certificate	certifikatë lindjeje	DE
 c1:68	C1	gegeneinander	against each other	kundër njëri-tjetrit	DE
 c1:69	C1	Gemüsegarten	a vegetable garden	kopsht perimesh	DE
 c1:70	C1	Gepäckträger	a porter	hamall	LAB
-c1:71	C1	geschäftlich	business	për punë • afarist	DE
+c1:71	C1	geschäftlich	business	i biznesit • tregtar	LAB
 c1:72	C1	Geschäftsmann	a businessman	biznesmen • afarist	DE
 c1:74	C1	geschmacklos	tasteless	pa shije	DE
 c1:75	C1	geschmackvoll	tasteful	me shije	DE
@@ -8685,7 +8685,7 @@ c2:4	C2	Wechselwirkung	an interaction	bashkëveprim • ndërveprim	DE
 c2:5	C2	veranschaulichen	illustrate	ilustroj • tregoj qartë	DE
 c2:6	C2	Schlussfolgerung	a conclusion	përfundim	DE
 c2:8	C2	Anfangsbuchstabe	an initial letter	shkronjë fillestare • iniciale	DE
-c2:9	C2	Anführungszeichen	a quotation mark	thonjëza	DE
+c2:9	C2	Anführungszeichen	a quotation mark	thonjëz	LAB
 c2:11	C2	Arbeitserlaubnis	a work permit	leje pune	DE
 c2:12	C2	Teilnehmerausweis	a participant card	kartë pjesëmarrësi	DE
 c2:13	C2	batteriebetrieben	battery-powered	me bateri	DE
@@ -8748,7 +8748,7 @@ c2:76	C2	Sehenswürdigkeit	a sight	vend i shquar • objekt turistik	DE
 c2:77	C2	Abenteuergeschichte	an adventure story	tregim aventurash	DE
 c2:79	C2	Aufenthaltsgenehmigung	a residence permit	leje qëndrimi	DE
 c2:80	C2	Gedankenaustausch	an exchange of ideas	shkëmbim mendimesh	DE
-c2:81	C2	Behindertenausweis	a disability card	kartë invalidi	DE
+c2:81	C2	Behindertenausweis	a disability card	kartë e personit me aftësi të kufizuara	LAB
 c2:82	C2	Baugenossenschaft	a housing cooperative	kooperativë banesash	LAB
 c2:83	C2	Arbeitslosenbeihilfe	unemployment benefit	ndihmë papunësie	DE
 c2:84	C2	Ausbildungsbeihilfe	an educational grant	bursë • ndihmë për shkollim	DE

@@ -131,8 +131,8 @@ idx	en	teikums	avots
 129	In private.	Ënner véier Aen.	DE
 130	For lack of time.	Aus Mangel un Zäit.	DE
 131	For this reason.	Aus dësem Grond.	DE
-132	Everyone except you.	All ausser dir.	DE
-133	To set great store by appearances.	Op d'Ausgesinn vill Wäert leeën.	LAB
+132	Everyone except you.	Jiddereen ausser dir.	LAB
+133	To set great store by appearances.	Op d'Ausgesi vill Wäert leeën.	LAB
 134	If the worst comes to the worst.	Am schlëmmste Fall.	DE
 135	Extremely important.	Äusserst wichteg.	DE
 136	A view of the sea.	Aussiicht op d'Mier.	DE
@@ -172,7 +172,7 @@ idx	en	teikums	avots
 170	To be in one's right mind.	Bei Trouscht sinn.	DE
 171	By day.	Bei Dag.	DE
 172	Not nearly so...	Bei Wäitem net esou.	DE
-173	Both of them.	Alle béid.	DE
+173	Both of them.	Béid.	LAB
 174	Thunderous applause broke out.	Stiermeschen Applaus ass lassgaangen.	DE
 175	To meet with approval.	Zoustëmmung fannen.	DE
 176	To express one's condolences.	Bäileed ausdrécken.	DE
@@ -209,7 +209,7 @@ idx	en	teikums	avots
 207	To take into consideration.	A Betruecht zéien.	DE
 208	To leave out of consideration.	Ausser Betruecht loossen.	DE
 209	He runs a hotel.	Hie bedreift en Hotel.	DE
-210	Both of them.	Alle béid.	DE
+210	Both of them.	Béid.	LAB
 211	To pay for everything.	Alles bezuelen.	DE
 212	With regard to something.	Wat eppes ugeet.	DE
 213	You're welcome. • Here you are.	Gär geschitt. • Wannechgelift.	DE
@@ -236,7 +236,7 @@ idx	en	teikums	avots
 234	You can count on it.	Do kanns de dech drop verloossen.	DE
 235	Nothing will come of it.	Doraus gëtt näischt.	DE
 236	So that...	Sou datt...	DE
-237	Who do you take me for?	Fir wie haalt Dir mech?	DE
+237	Who do you take me for?	Fir wien haalt Dir mech?	LAB
 238	Hands off!	Hänn ewech!	DE
 239	Keep your chin up!	Looss de Kapp net hänken!	DE
 240	at home	doheem	DE
@@ -395,7 +395,7 @@ idx	en	teikums	avots
 393	To be awake.	Waakreg sinn.	DE
 394	To wake up.	Waakreg ginn.	DE
 395	To be on guard duty.	Wuecht halen.	DE
-396	In the course of a year.	Wärend engem Joer.	DE
+396	In the course of a year.	Am Laf vun engem Joer.	LAB
 397	During the war.	Wärend dem Krich.	DE
 398	To talk to a brick wall.	Géint eng Mauer schwätzen.	DE
 399	The walls have ears here.	Hei hunn d'Maueren Oueren.	DE
@@ -451,9 +451,9 @@ idx	en	teikums	avots
 449	To stay at home.	Doheem bleiwen.	DE
 450	Day by day.	Vun Dag zu Dag.	DE
 451	Luckily.	Zum Gléck.	DE
-452	Drinking water.	Waasser fir ze drénken.	DE
+452	Drinking water.	Drénkwaasser.	LAB
 453	On foot.	Zu Fouss.	DE
-454	On horseback.	Op engem Päerd.	DE
+454	On horseback.	Zu Päerd.	LAB
 455	By bike.	Mam Vëlo.	DE
 456	It stopped raining.	Et huet opgehalen ze reenen.	DE
 457	I've still got a lot to do.	Ech hunn nach vill ze dinn.	DE
@@ -463,7 +463,7 @@ idx	en	teikums	avots
 461	To drink in one go.	An enger Schlupp drénken.	DE
 462	To perish.	Zugronn goen.	DE
 463	To take as a basis.	Als Basis huelen.	DE
-464	For the first time.	Fir déi éischte Kéier.	DE
+464	For the first time.	Fir d'éischte Kéier.	LAB
 465	Please close the door!	Maacht wannechgelift d'Dier zou!	DE
 466	He's put on weight.	Hien huet zougeholl.	DE
 467	The days are getting longer.	D'Deeg gi méi laang.	LAB
@@ -484,7 +484,7 @@ idx	en	teikums	avots
 482	It's a pleasure to meet you.	Et freet mech, Iech kennen ze léieren.	DE
 483	Would you be so kind?	Wiert Dir wannechgelift sou léif?	DE
 484	I'm very grateful to you.	Ech sinn Iech ganz dankbar.	DE
-485	Sit down, please!	Setzt iech wannechgelift!	DE
+485	Sit down, please!	Setzt Iech wannechgelift!	LAB
 486	Ben, please come up to the board!	Ben, komm wannechgelift un d'Tafel!	DE
 487	Open your textbooks, please!	Maacht wannechgelift d'Léierbicher op!	DE
 488	Please go to the sports hall!	Gitt wannechgelift an d'Sportshal!	DE
@@ -581,7 +581,7 @@ idx	en	teikums	avots
 579	Do you fancy going to the park with me?	Hues du Loscht, mat mir an de Park ze goen?	DE
 580	I've come to take you out for a walk.	Ech kommen, fir dech fir e Spadséiergank ofzehuelen.	DE
 581	Please walk a bit more slowly. I can't keep up with you!	Géi wannechgelift e bësse méi lues, ech kann dir net nokommen!	DE
-582	This is my first time in this area.	Ech si fir déi éischte Kéier an dëser Géigend.	LAB
+582	This is my first time in this area.	Ech si fir d'éischte Kéier an dëser Géigend.	LAB
 583	Let's have a little rest.	Loosse mer e bësse raschten.	DE
 584	Now we can go back.	Elo kënne mir zeréckgoen.	DE
 585	To be honest, I'm rather tired.	Éierlech gesot sinn ech zimmlech midd.	DE
@@ -667,7 +667,7 @@ idx	en	teikums	avots
 665	May I have this dance?	Däerf ech dech zum Danz froen?	DE
 666	When's your wedding?	Wéini ass är Hochzäit?	DE
 667	I'm looking for a flat.	Ech sichen eng Wunneng.	DE
-668	Is there a flat available in this building?	Ass an dësem Haus eng Wunneng fräi?	DE
+668	Is there a flat available in this building?	Ass an dësem Gebai eng Wunneng fräi?	LAB
 669	How much is the rent?	Wéi vill kascht de Loyer?	DE
 670	The flat has three rooms and a kitchen.	D'Wunneng huet dräi Zëmmer an eng Kichen.	DE
 671	We're moving house today.	Haut plënnere mer.	DE

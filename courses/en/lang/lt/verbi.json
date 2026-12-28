@@ -1,0 +1,5985 @@
+[
+ {
+  "id": "a1:542",
+  "infinitive": {
+   "en": "be",
+   "lt": "būti"
+  },
+  "present": {
+   "en": "I am · he is",
+   "lt": "aš esu · jis yra"
+  },
+  "continuous": {
+   "en": "he is being",
+   "lt": "jis dabar yra"
+  },
+  "past": {
+   "en": "he was",
+   "lt": "jis buvo"
+  },
+  "perfect": {
+   "en": "he has been",
+   "lt": "jis yra buvęs"
+  },
+  "future": {
+   "en": "he will be",
+   "lt": "jis bus"
+  },
+  "participle": {
+   "en": "been",
+   "lt": "buvęs"
+  }
+ },
+ {
+  "id": "a1:261",
+  "infinitive": {
+   "en": "have",
+   "lt": "turėti"
+  },
+  "present": {
+   "en": "I have · he has",
+   "lt": "aš turiu · jis turi"
+  },
+  "continuous": {
+   "en": "he is having",
+   "lt": "jis dabar turi"
+  },
+  "past": {
+   "en": "he had",
+   "lt": "jis turėjo"
+  },
+  "perfect": {
+   "en": "he has had",
+   "lt": "jis yra turėjęs"
+  },
+  "future": {
+   "en": "he will have",
+   "lt": "jis turės"
+  },
+  "participle": {
+   "en": "had",
+   "lt": "turėjęs"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "do",
+   "lt": "daryti"
+  },
+  "present": {
+   "en": "I do · he does",
+   "lt": "aš darau · jis daro"
+  },
+  "continuous": {
+   "en": "he is doing",
+   "lt": "jis dabar daro"
+  },
+  "past": {
+   "en": "he did",
+   "lt": "jis darė"
+  },
+  "perfect": {
+   "en": "he has done",
+   "lt": "jis yra daręs"
+  },
+  "future": {
+   "en": "he will do",
+   "lt": "jis darys"
+  },
+  "participle": {
+   "en": "done",
+   "lt": "darytas"
+  }
+ },
+ {
+  "id": "a1:319",
+  "infinitive": {
+   "en": "can",
+   "lt": "galėti • mokėti"
+  },
+  "present": {
+   "en": "I can · he can",
+   "lt": "aš galiu · jis gali"
+  },
+  "continuous": {
+   "en": "",
+   "lt": ""
+  },
+  "past": {
+   "en": "he could",
+   "lt": "jis galėjo"
+  },
+  "perfect": {
+   "en": "he has been able to",
+   "lt": "jis yra galėjęs"
+  },
+  "future": {
+   "en": "he will be able to",
+   "lt": "jis galės"
+  },
+  "participle": {
+   "en": "",
+   "lt": ""
+  }
+ },
+ {
+  "id": "a1:423",
+  "infinitive": {
+   "en": "must",
+   "lt": "reikėti • privalėti"
+  },
+  "present": {
+   "en": "I must · he must",
+   "lt": "man reikia · jam reikia"
+  },
+  "continuous": {
+   "en": "",
+   "lt": ""
+  },
+  "past": {
+   "en": "he had to",
+   "lt": "jam reikėjo"
+  },
+  "perfect": {
+   "en": "he has had to",
+   "lt": "jam yra reikėję"
+  },
+  "future": {
+   "en": "he will have to",
+   "lt": "jam reikės"
+  },
+  "participle": {
+   "en": "",
+   "lt": ""
+  }
+ },
+ {
+  "id": "a1:564",
+  "infinitive": {
+   "en": "should",
+   "lt": "turėti (ką nors daryti)"
+  },
+  "present": {
+   "en": "I should · he should",
+   "lt": "aš turėčiau · jis turėtų"
+  },
+  "continuous": {
+   "en": "",
+   "lt": ""
+  },
+  "past": {
+   "en": "he should have (+ participle)",
+   "lt": "jis būtų turėjęs (+ bendratis)"
+  },
+  "perfect": {
+   "en": "",
+   "lt": ""
+  },
+  "future": {
+   "en": "",
+   "lt": ""
+  },
+  "participle": {
+   "en": "",
+   "lt": ""
+  }
+ },
+ {
+  "id": "a2:125",
+  "infinitive": {
+   "en": "arise",
+   "lt": "atsirasti"
+  },
+  "present": {
+   "en": "it arises",
+   "lt": "tai atsiranda"
+  },
+  "continuous": {
+   "en": "it is arising",
+   "lt": "tai dabar atsiranda"
+  },
+  "past": {
+   "en": "it arose",
+   "lt": "tai atsirado"
+  },
+  "perfect": {
+   "en": "it has arisen",
+   "lt": "tai yra atsiradę"
+  },
+  "future": {
+   "en": "it will arise",
+   "lt": "tai atsiras"
+  },
+  "participle": {
+   "en": "arisen",
+   "lt": "atsiradęs"
+  }
+ },
+ {
+  "id": "b2:717",
+  "infinitive": {
+   "en": "bear",
+   "lt": "pakęsti • pakelti"
+  },
+  "present": {
+   "en": "I bear · he bears",
+   "lt": "aš pakenčiu · jis pakenčia"
+  },
+  "continuous": {
+   "en": "he is bearing",
+   "lt": "jis dabar pakenčia"
+  },
+  "past": {
+   "en": "he bore",
+   "lt": "jis pakentė"
+  },
+  "perfect": {
+   "en": "he has borne",
+   "lt": "jis yra pakentęs"
+  },
+  "future": {
+   "en": "he will bear",
+   "lt": "jis pakęs"
+  },
+  "participle": {
+   "en": "borne",
+   "lt": "pakęstas"
+  }
+ },
+ {
+  "id": "b1:2178",
+  "infinitive": {
+   "en": "beat",
+   "lt": "mušti"
+  },
+  "present": {
+   "en": "I beat · he beats",
+   "lt": "aš mušu · jis muša"
+  },
+  "continuous": {
+   "en": "he is beating",
+   "lt": "jis dabar muša"
+  },
+  "past": {
+   "en": "he beat",
+   "lt": "jis mušė"
+  },
+  "perfect": {
+   "en": "he has beaten",
+   "lt": "jis yra mušęs"
+  },
+  "future": {
+   "en": "he will beat",
+   "lt": "jis muš"
+  },
+  "participle": {
+   "en": "beaten",
+   "lt": "muštas"
+  }
+ },
+ {
+  "id": "a1:657",
+  "infinitive": {
+   "en": "become",
+   "lt": "tapti"
+  },
+  "present": {
+   "en": "I become · he becomes",
+   "lt": "aš tampu · jis tampa"
+  },
+  "continuous": {
+   "en": "he is becoming",
+   "lt": "jis dabar tampa"
+  },
+  "past": {
+   "en": "he became",
+   "lt": "jis tapo"
+  },
+  "perfect": {
+   "en": "he has become",
+   "lt": "jis yra tapęs"
+  },
+  "future": {
+   "en": "he will become",
+   "lt": "jis taps"
+  },
+  "participle": {
+   "en": "become",
+   "lt": "tapęs"
+  }
+ },
+ {
+  "id": "a1:77",
+  "infinitive": {
+   "en": "begin",
+   "lt": "pradėti"
+  },
+  "present": {
+   "en": "I begin · he begins",
+   "lt": "aš pradedu · jis pradeda"
+  },
+  "continuous": {
+   "en": "he is beginning",
+   "lt": "jis dabar pradeda"
+  },
+  "past": {
+   "en": "he began",
+   "lt": "jis pradėjo"
+  },
+  "perfect": {
+   "en": "he has begun",
+   "lt": "jis yra pradėjęs"
+  },
+  "future": {
+   "en": "he will begin",
+   "lt": "jis pradės"
+  },
+  "participle": {
+   "en": "begun",
+   "lt": "pradėtas"
+  }
+ },
+ {
+  "id": "b1:440",
+  "infinitive": {
+   "en": "bend",
+   "lt": "lenkti"
+  },
+  "present": {
+   "en": "I bend · he bends",
+   "lt": "aš lenkiu · jis lenkia"
+  },
+  "continuous": {
+   "en": "he is bending",
+   "lt": "jis dabar lenkia"
+  },
+  "past": {
+   "en": "he bent",
+   "lt": "jis lenkė"
+  },
+  "perfect": {
+   "en": "he has bent",
+   "lt": "jis yra lenkęs"
+  },
+  "future": {
+   "en": "he will bend",
+   "lt": "jis lenks"
+  },
+  "participle": {
+   "en": "bent",
+   "lt": "lenktas"
+  }
+ },
+ {
+  "id": "b1:3246",
+  "infinitive": {
+   "en": "bet",
+   "lt": "lažintis"
+  },
+  "present": {
+   "en": "I bet · he bets",
+   "lt": "aš lažinuosi · jis lažinasi"
+  },
+  "continuous": {
+   "en": "he is betting",
+   "lt": "jis dabar lažinasi"
+  },
+  "past": {
+   "en": "he bet",
+   "lt": "jis lažinosi"
+  },
+  "perfect": {
+   "en": "he has bet",
+   "lt": "jis yra lažinęsis"
+  },
+  "future": {
+   "en": "he will bet",
+   "lt": "jis lažinsis"
+  },
+  "participle": {
+   "en": "bet",
+   "lt": "lažinęsis"
+  }
+ },
+ {
+  "id": "b2:2381",
+  "infinitive": {
+   "en": "bind",
+   "lt": "rišti • surišti"
+  },
+  "present": {
+   "en": "I bind · he binds",
+   "lt": "aš rišu · jis riša"
+  },
+  "continuous": {
+   "en": "he is binding",
+   "lt": "jis dabar riša"
+  },
+  "past": {
+   "en": "he bound",
+   "lt": "jis rišo"
+  },
+  "perfect": {
+   "en": "he has bound",
+   "lt": "jis yra rišęs"
+  },
+  "future": {
+   "en": "he will bind",
+   "lt": "jis riš"
+  },
+  "participle": {
+   "en": "bound",
+   "lt": "rištas"
+  }
+ },
+ {
+  "id": "a2:223",
+  "infinitive": {
+   "en": "bite",
+   "lt": "kąsti • įkąsti"
+  },
+  "present": {
+   "en": "I bite · he bites",
+   "lt": "aš kandu · jis kanda"
+  },
+  "continuous": {
+   "en": "he is biting",
+   "lt": "jis dabar kanda"
+  },
+  "past": {
+   "en": "he bit",
+   "lt": "jis kando"
+  },
+  "perfect": {
+   "en": "he has bitten",
+   "lt": "jis yra kandęs"
+  },
+  "future": {
+   "en": "he will bite",
+   "lt": "jis kąs"
+  },
+  "participle": {
+   "en": "bitten",
+   "lt": "kąstas"
+  }
+ },
+ {
+  "id": "a2:271",
+  "infinitive": {
+   "en": "bleed",
+   "lt": "kraujuoti"
+  },
+  "present": {
+   "en": "I bleed · he bleeds",
+   "lt": "aš kraujuoju · jis kraujuoja"
+  },
+  "continuous": {
+   "en": "he is bleeding",
+   "lt": "jis dabar kraujuoja"
+  },
+  "past": {
+   "en": "he bled",
+   "lt": "jis kraujavo"
+  },
+  "perfect": {
+   "en": "he has bled",
+   "lt": "jis yra kraujavęs"
+  },
+  "future": {
+   "en": "he will bleed",
+   "lt": "jis kraujuos"
+  },
+  "participle": {
+   "en": "bled",
+   "lt": "kraujavęs"
+  }
+ },
+ {
+  "id": "a2:259",
+  "infinitive": {
+   "en": "blow",
+   "lt": "pūsti"
+  },
+  "present": {
+   "en": "I blow · he blows",
+   "lt": "aš pučiu · jis pučia"
+  },
+  "continuous": {
+   "en": "he is blowing",
+   "lt": "jis dabar pučia"
+  },
+  "past": {
+   "en": "he blew",
+   "lt": "jis pūtė"
+  },
+  "perfect": {
+   "en": "he has blown",
+   "lt": "jis yra pūtęs"
+  },
+  "future": {
+   "en": "he will blow",
+   "lt": "jis pūs"
+  },
+  "participle": {
+   "en": "blown",
+   "lt": "pūstas"
+  }
+ },
+ {
+  "id": "a2:763",
+  "infinitive": {
+   "en": "break",
+   "lt": "sulaužyti • sulūžti"
+  },
+  "present": {
+   "en": "I break · he breaks",
+   "lt": "aš sulaužau · jis sulaužo"
+  },
+  "continuous": {
+   "en": "he is breaking",
+   "lt": "jis dabar sulaužo"
+  },
+  "past": {
+   "en": "he broke",
+   "lt": "jis sulaužė"
+  },
+  "perfect": {
+   "en": "he has broken",
+   "lt": "jis yra sulaužęs"
+  },
+  "future": {
+   "en": "he will break",
+   "lt": "jis sulaužys"
+  },
+  "participle": {
+   "en": "broken",
+   "lt": "sulaužytas"
+  }
+ },
+ {
+  "id": "b2:1921",
+  "infinitive": {
+   "en": "breed",
+   "lt": "daugintis • veisti"
+  },
+  "present": {
+   "en": "I breed · he breeds",
+   "lt": "aš dauginuosi · jis dauginasi"
+  },
+  "continuous": {
+   "en": "he is breeding",
+   "lt": "jis dabar dauginasi"
+  },
+  "past": {
+   "en": "he bred",
+   "lt": "jis dauginosi"
+  },
+  "perfect": {
+   "en": "he has bred",
+   "lt": "jis yra dauginęsis"
+  },
+  "future": {
+   "en": "he will breed",
+   "lt": "jis dauginsis"
+  },
+  "participle": {
+   "en": "bred",
+   "lt": "dauginęsis"
+  }
+ },
+ {
+  "id": "a1:111",
+  "infinitive": {
+   "en": "bring",
+   "lt": "atnešti"
+  },
+  "present": {
+   "en": "I bring · he brings",
+   "lt": "aš atnešu · jis atneša"
+  },
+  "continuous": {
+   "en": "he is bringing",
+   "lt": "jis dabar atneša"
+  },
+  "past": {
+   "en": "he brought",
+   "lt": "jis atnešė"
+  },
+  "perfect": {
+   "en": "he has brought",
+   "lt": "jis yra atnešęs"
+  },
+  "future": {
+   "en": "he will bring",
+   "lt": "jis atneš"
+  },
+  "participle": {
+   "en": "brought",
+   "lt": "atneštas"
+  }
+ },
+ {
+  "id": "a2:206",
+  "infinitive": {
+   "en": "build",
+   "lt": "statyti • kurti"
+  },
+  "present": {
+   "en": "I build · he builds",
+   "lt": "aš statau · jis stato"
+  },
+  "continuous": {
+   "en": "he is building",
+   "lt": "jis dabar stato"
+  },
+  "past": {
+   "en": "he built",
+   "lt": "jis statė"
+  },
+  "perfect": {
+   "en": "he has built",
+   "lt": "jis yra statęs"
+  },
+  "future": {
+   "en": "he will build",
+   "lt": "jis statys"
+  },
+  "participle": {
+   "en": "built",
+   "lt": "statytas"
+  }
+ },
+ {
+  "id": "a2:289",
+  "infinitive": {
+   "en": "burn",
+   "lt": "degti • deginti"
+  },
+  "present": {
+   "en": "I burn · he burns",
+   "lt": "aš degu · jis dega"
+  },
+  "continuous": {
+   "en": "he is burning",
+   "lt": "jis dabar dega"
+  },
+  "past": {
+   "en": "he burnt / burned",
+   "lt": "jis degė"
+  },
+  "perfect": {
+   "en": "he has burnt / burned",
+   "lt": "jis yra degęs"
+  },
+  "future": {
+   "en": "he will burn",
+   "lt": "jis degs"
+  },
+  "participle": {
+   "en": "burnt / burned",
+   "lt": "degęs"
+  }
+ },
+ {
+  "id": "b1:2122",
+  "infinitive": {
+   "en": "burst",
+   "lt": "sprogti"
+  },
+  "present": {
+   "en": "it bursts",
+   "lt": "tai sprogsta"
+  },
+  "continuous": {
+   "en": "it is bursting",
+   "lt": "tai dabar sprogsta"
+  },
+  "past": {
+   "en": "it burst",
+   "lt": "tai sprogo"
+  },
+  "perfect": {
+   "en": "it has burst",
+   "lt": "tai yra sprogę"
+  },
+  "future": {
+   "en": "it will burst",
+   "lt": "tai sprogs"
+  },
+  "participle": {
+   "en": "burst",
+   "lt": "sprogęs"
+  }
+ },
+ {
+  "id": "a1:307",
+  "infinitive": {
+   "en": "buy",
+   "lt": "pirkti"
+  },
+  "present": {
+   "en": "I buy · he buys",
+   "lt": "aš perku · jis perka"
+  },
+  "continuous": {
+   "en": "he is buying",
+   "lt": "jis dabar perka"
+  },
+  "past": {
+   "en": "he bought",
+   "lt": "jis pirko"
+  },
+  "perfect": {
+   "en": "he has bought",
+   "lt": "jis yra pirkęs"
+  },
+  "future": {
+   "en": "he will buy",
+   "lt": "jis pirks"
+  },
+  "participle": {
+   "en": "bought",
+   "lt": "pirktas"
+  }
+ },
+ {
+  "id": "a2:460",
+  "infinitive": {
+   "en": "catch",
+   "lt": "pagauti • gaudyti"
+  },
+  "present": {
+   "en": "I catch · he catches",
+   "lt": "aš pagaunu · jis pagauna"
+  },
+  "continuous": {
+   "en": "he is catching",
+   "lt": "jis dabar pagauna"
+  },
+  "past": {
+   "en": "he caught",
+   "lt": "jis pagavo"
+  },
+  "perfect": {
+   "en": "he has caught",
+   "lt": "jis yra pagavęs"
+  },
+  "future": {
+   "en": "he will catch",
+   "lt": "jis pagaus"
+  },
+  "participle": {
+   "en": "caught",
+   "lt": "pagautas"
+  }
+ },
+ {
+  "id": "a2:1549",
+  "infinitive": {
+   "en": "choose",
+   "lt": "pasirinkti"
+  },
+  "present": {
+   "en": "I choose · he chooses",
+   "lt": "aš pasirenku · jis pasirenka"
+  },
+  "continuous": {
+   "en": "he is choosing",
+   "lt": "jis dabar pasirenka"
+  },
+  "past": {
+   "en": "he chose",
+   "lt": "jis pasirinko"
+  },
+  "perfect": {
+   "en": "he has chosen",
+   "lt": "jis yra pasirinkęs"
+  },
+  "future": {
+   "en": "he will choose",
+   "lt": "jis pasirinks"
+  },
+  "participle": {
+   "en": "chosen",
+   "lt": "pasirinktas"
+  }
+ },
+ {
+  "id": "b2:2697",
+  "infinitive": {
+   "en": "cling",
+   "lt": "įsikibti"
+  },
+  "present": {
+   "en": "I cling · he clings",
+   "lt": "aš įsikimbu · jis įsikimba"
+  },
+  "continuous": {
+   "en": "he is clinging",
+   "lt": "jis dabar įsikimba"
+  },
+  "past": {
+   "en": "he clung",
+   "lt": "jis įsikibo"
+  },
+  "perfect": {
+   "en": "he has clung",
+   "lt": "jis yra įsikibęs"
+  },
+  "future": {
+   "en": "he will cling",
+   "lt": "jis įsikibs"
+  },
+  "participle": {
+   "en": "clung",
+   "lt": "įsikibęs"
+  }
+ },
+ {
+  "id": "a1:318",
+  "infinitive": {
+   "en": "come",
+   "lt": "ateiti • atvykti"
+  },
+  "present": {
+   "en": "I come · he comes",
+   "lt": "aš ateinu · jis ateina"
+  },
+  "continuous": {
+   "en": "he is coming",
+   "lt": "jis dabar ateina"
+  },
+  "past": {
+   "en": "he came",
+   "lt": "jis atėjo"
+  },
+  "perfect": {
+   "en": "he has come",
+   "lt": "jis yra atėjęs"
+  },
+  "future": {
+   "en": "he will come",
+   "lt": "jis ateis"
+  },
+  "participle": {
+   "en": "come",
+   "lt": "atėjęs"
+  }
+ },
+ {
+  "id": "a1:320",
+  "infinitive": {
+   "en": "cost",
+   "lt": "kainuoti"
+  },
+  "present": {
+   "en": "it costs",
+   "lt": "tai kainuoja"
+  },
+  "continuous": {
+   "en": "",
+   "lt": ""
+  },
+  "past": {
+   "en": "it cost",
+   "lt": "tai kainavo"
+  },
+  "perfect": {
+   "en": "it has cost",
+   "lt": "tai yra kainavę"
+  },
+  "future": {
+   "en": "it will cost",
+   "lt": "tai kainuos"
+  },
+  "participle": {
+   "en": "cost",
+   "lt": "kainavęs"
+  }
+ },
+ {
+  "id": "a2:1241",
+  "infinitive": {
+   "en": "cut",
+   "lt": "pjauti • kirpti"
+  },
+  "present": {
+   "en": "I cut · he cuts",
+   "lt": "aš pjaunu · jis pjauna"
+  },
+  "continuous": {
+   "en": "he is cutting",
+   "lt": "jis dabar pjauna"
+  },
+  "past": {
+   "en": "he cut",
+   "lt": "jis pjovė"
+  },
+  "perfect": {
+   "en": "he has cut",
+   "lt": "jis yra pjovęs"
+  },
+  "future": {
+   "en": "he will cut",
+   "lt": "jis pjaus"
+  },
+  "participle": {
+   "en": "cut",
+   "lt": "pjautas"
+  }
+ },
+ {
+  "id": "a2:600",
+  "infinitive": {
+   "en": "dig",
+   "lt": "kasti"
+  },
+  "present": {
+   "en": "I dig · he digs",
+   "lt": "aš kasu · jis kasa"
+  },
+  "continuous": {
+   "en": "he is digging",
+   "lt": "jis dabar kasa"
+  },
+  "past": {
+   "en": "he dug",
+   "lt": "jis kasė"
+  },
+  "perfect": {
+   "en": "he has dug",
+   "lt": "jis yra kasęs"
+  },
+  "future": {
+   "en": "he will dig",
+   "lt": "jis kas"
+  },
+  "participle": {
+   "en": "dug",
+   "lt": "kastas"
+  }
+ },
+ {
+  "id": "b1:2857",
+  "infinitive": {
+   "en": "dive",
+   "lt": "nardyti • nerti"
+  },
+  "present": {
+   "en": "I dive · he dives",
+   "lt": "aš nardau · jis nardo"
+  },
+  "continuous": {
+   "en": "he is diving",
+   "lt": "jis dabar nardo"
+  },
+  "past": {
+   "en": "he dived",
+   "lt": "jis nardė"
+  },
+  "perfect": {
+   "en": "he has dived",
+   "lt": "jis yra nardęs"
+  },
+  "future": {
+   "en": "he will dive",
+   "lt": "jis nardys"
+  },
+  "participle": {
+   "en": "dived",
+   "lt": "nardęs"
+  }
+ },
+ {
+  "id": "a2:1595",
+  "infinitive": {
+   "en": "draw",
+   "lt": "piešti"
+  },
+  "present": {
+   "en": "I draw · he draws",
+   "lt": "aš piešiu · jis piešia"
+  },
+  "continuous": {
+   "en": "he is drawing",
+   "lt": "jis dabar piešia"
+  },
+  "past": {
+   "en": "he drew",
+   "lt": "jis piešė"
+  },
+  "perfect": {
+   "en": "he has drawn",
+   "lt": "jis yra piešęs"
+  },
+  "future": {
+   "en": "he will draw",
+   "lt": "jis pieš"
+  },
+  "participle": {
+   "en": "drawn",
+   "lt": "pieštas"
+  }
+ },
+ {
+  "id": "a2:1465",
+  "infinitive": {
+   "en": "dream",
+   "lt": "sapnuoti • svajoti"
+  },
+  "present": {
+   "en": "I dream · he dreams",
+   "lt": "aš sapnuoju · jis sapnuoja"
+  },
+  "continuous": {
+   "en": "he is dreaming",
+   "lt": "jis dabar sapnuoja"
+  },
+  "past": {
+   "en": "he dreamt / dreamed",
+   "lt": "jis sapnavo"
+  },
+  "perfect": {
+   "en": "he has dreamt / dreamed",
+   "lt": "jis yra sapnavęs"
+  },
+  "future": {
+   "en": "he will dream",
+   "lt": "jis sapnuos"
+  },
+  "participle": {
+   "en": "dreamt / dreamed",
+   "lt": "sapnavęs"
+  }
+ },
+ {
+  "id": "a1:604",
+  "infinitive": {
+   "en": "drink",
+   "lt": "gerti"
+  },
+  "present": {
+   "en": "I drink · he drinks",
+   "lt": "aš geriu · jis geria"
+  },
+  "continuous": {
+   "en": "he is drinking",
+   "lt": "jis dabar geria"
+  },
+  "past": {
+   "en": "he drank",
+   "lt": "jis gėrė"
+  },
+  "perfect": {
+   "en": "he has drunk",
+   "lt": "jis yra gėręs"
+  },
+  "future": {
+   "en": "he will drink",
+   "lt": "jis gers"
+  },
+  "participle": {
+   "en": "drunk",
+   "lt": "gertas"
+  }
+ },
+ {
+  "id": "a1:172",
+  "infinitive": {
+   "en": "drive",
+   "lt": "važiuoti • vairuoti"
+  },
+  "present": {
+   "en": "I drive · he drives",
+   "lt": "aš važiuoju · jis važiuoja"
+  },
+  "continuous": {
+   "en": "he is driving",
+   "lt": "jis dabar važiuoja"
+  },
+  "past": {
+   "en": "he drove",
+   "lt": "jis važiavo"
+  },
+  "perfect": {
+   "en": "he has driven",
+   "lt": "jis yra važiavęs"
+  },
+  "future": {
+   "en": "he will drive",
+   "lt": "jis važiuos"
+  },
+  "participle": {
+   "en": "driven",
+   "lt": "važiavęs"
+  }
+ },
+ {
+  "id": "a1:690",
+  "infinitive": {
+   "en": "eat",
+   "lt": "valgyti"
+  },
+  "present": {
+   "en": "I eat · he eats",
+   "lt": "aš valgau · jis valgo"
+  },
+  "continuous": {
+   "en": "he is eating",
+   "lt": "jis dabar valgo"
+  },
+  "past": {
+   "en": "he ate",
+   "lt": "jis valgė"
+  },
+  "perfect": {
+   "en": "he has eaten",
+   "lt": "jis yra valgęs"
+  },
+  "future": {
+   "en": "he will eat",
+   "lt": "jis valgys"
+  },
+  "participle": {
+   "en": "eaten",
+   "lt": "valgytas"
+  }
+ },
+ {
+  "id": "a2:456",
+  "infinitive": {
+   "en": "fall",
+   "lt": "kristi • nukristi"
+  },
+  "present": {
+   "en": "I fall · he falls",
+   "lt": "aš krintu · jis krinta"
+  },
+  "continuous": {
+   "en": "he is falling",
+   "lt": "jis dabar krinta"
+  },
+  "past": {
+   "en": "he fell",
+   "lt": "jis krito"
+  },
+  "perfect": {
+   "en": "he has fallen",
+   "lt": "jis yra kritęs"
+  },
+  "future": {
+   "en": "he will fall",
+   "lt": "jis kris"
+  },
+  "participle": {
+   "en": "fallen",
+   "lt": "kritęs"
+  }
+ },
+ {
+  "id": "a2:549",
+  "infinitive": {
+   "en": "feed",
+   "lt": "šerti • maitinti"
+  },
+  "present": {
+   "en": "I feed · he feeds",
+   "lt": "aš šeriu · jis šeria"
+  },
+  "continuous": {
+   "en": "he is feeding",
+   "lt": "jis dabar šeria"
+  },
+  "past": {
+   "en": "he fed",
+   "lt": "jis šėrė"
+  },
+  "perfect": {
+   "en": "he has fed",
+   "lt": "jis yra šėręs"
+  },
+  "future": {
+   "en": "he will feed",
+   "lt": "jis šers"
+  },
+  "participle": {
+   "en": "fed",
+   "lt": "šertas"
+  }
+ },
+ {
+  "id": "a2:538",
+  "infinitive": {
+   "en": "feel",
+   "lt": "jausti • pajusti"
+  },
+  "present": {
+   "en": "I feel · he feels",
+   "lt": "aš jaučiu · jis jaučia"
+  },
+  "continuous": {
+   "en": "he is feeling",
+   "lt": "jis dabar jaučia"
+  },
+  "past": {
+   "en": "he felt",
+   "lt": "jis jautė"
+  },
+  "perfect": {
+   "en": "he has felt",
+   "lt": "jis yra jautęs"
+  },
+  "future": {
+   "en": "he will feel",
+   "lt": "jis jaus"
+  },
+  "participle": {
+   "en": "felt",
+   "lt": "jaustas"
+  }
+ },
+ {
+  "id": "b1:1460",
+  "infinitive": {
+   "en": "fight",
+   "lt": "kovoti • muštis"
+  },
+  "present": {
+   "en": "I fight · he fights",
+   "lt": "aš kovoju · jis kovoja"
+  },
+  "continuous": {
+   "en": "he is fighting",
+   "lt": "jis dabar kovoja"
+  },
+  "past": {
+   "en": "he fought",
+   "lt": "jis kovojo"
+  },
+  "perfect": {
+   "en": "he has fought",
+   "lt": "jis yra kovojęs"
+  },
+  "future": {
+   "en": "he will fight",
+   "lt": "jis kovos"
+  },
+  "participle": {
+   "en": "fought",
+   "lt": "kovojęs"
+  }
+ },
+ {
+  "id": "a1:187",
+  "infinitive": {
+   "en": "find",
+   "lt": "rasti • manyti"
+  },
+  "present": {
+   "en": "I find · he finds",
+   "lt": "aš randu · jis randa"
+  },
+  "continuous": {
+   "en": "he is finding",
+   "lt": "jis dabar randa"
+  },
+  "past": {
+   "en": "he found",
+   "lt": "jis rado"
+  },
+  "perfect": {
+   "en": "he has found",
+   "lt": "jis yra radęs"
+  },
+  "future": {
+   "en": "he will find",
+   "lt": "jis ras"
+  },
+  "participle": {
+   "en": "found",
+   "lt": "rastas"
+  }
+ },
+ {
+  "id": "a1:471",
+  "infinitive": {
+   "en": "fit",
+   "lt": "tikti"
+  },
+  "present": {
+   "en": "it fits",
+   "lt": "tai tinka"
+  },
+  "continuous": {
+   "en": "",
+   "lt": ""
+  },
+  "past": {
+   "en": "it fitted",
+   "lt": "tai tiko"
+  },
+  "perfect": {
+   "en": "it has fitted",
+   "lt": "tai yra tikę"
+  },
+  "future": {
+   "en": "it will fit",
+   "lt": "tai tiks"
+  },
+  "participle": {
+   "en": "fitted",
+   "lt": "tikęs"
+  }
+ },
+ {
+  "id": "b1:910",
+  "infinitive": {
+   "en": "flee",
+   "lt": "bėgti • pabėgti"
+  },
+  "present": {
+   "en": "I flee · he flees",
+   "lt": "aš bėgu · jis bėga"
+  },
+  "continuous": {
+   "en": "he is fleeing",
+   "lt": "jis dabar bėga"
+  },
+  "past": {
+   "en": "he fled",
+   "lt": "jis bėgo"
+  },
+  "perfect": {
+   "en": "he has fled",
+   "lt": "jis yra bėgęs"
+  },
+  "future": {
+   "en": "he will flee",
+   "lt": "jis bėgs"
+  },
+  "participle": {
+   "en": "fled",
+   "lt": "bėgęs"
+  }
+ },
+ {
+  "id": "a1:192",
+  "infinitive": {
+   "en": "fly",
+   "lt": "skristi"
+  },
+  "present": {
+   "en": "I fly · he flies",
+   "lt": "aš skrendu · jis skrenda"
+  },
+  "continuous": {
+   "en": "he is flying",
+   "lt": "jis dabar skrenda"
+  },
+  "past": {
+   "en": "he flew",
+   "lt": "jis skrido"
+  },
+  "perfect": {
+   "en": "he has flown",
+   "lt": "jis yra skridęs"
+  },
+  "future": {
+   "en": "he will fly",
+   "lt": "jis skris"
+  },
+  "participle": {
+   "en": "flown",
+   "lt": "skridęs"
+  }
+ },
+ {
+  "id": "a2:1508",
+  "infinitive": {
+   "en": "forbid",
+   "lt": "drausti • uždrausti"
+  },
+  "present": {
+   "en": "I forbid · he forbids",
+   "lt": "aš draudžiu · jis draudžia"
+  },
+  "continuous": {
+   "en": "he is forbidding",
+   "lt": "jis dabar draudžia"
+  },
+  "past": {
+   "en": "he forbade",
+   "lt": "jis draudė"
+  },
+  "perfect": {
+   "en": "he has forbidden",
+   "lt": "jis yra draudęs"
+  },
+  "future": {
+   "en": "he will forbid",
+   "lt": "jis draus"
+  },
+  "participle": {
+   "en": "forbidden",
+   "lt": "draustas"
+  }
+ },
+ {
+  "id": "b2:1985",
+  "infinitive": {
+   "en": "foresee",
+   "lt": "numatyti"
+  },
+  "present": {
+   "en": "I foresee · he foresees",
+   "lt": "aš numatau · jis numato"
+  },
+  "continuous": {
+   "en": "he is foreseeing",
+   "lt": "jis dabar numato"
+  },
+  "past": {
+   "en": "he foresaw",
+   "lt": "jis numatė"
+  },
+  "perfect": {
+   "en": "he has foreseen",
+   "lt": "jis yra numatęs"
+  },
+  "future": {
+   "en": "he will foresee",
+   "lt": "jis numatys"
+  },
+  "participle": {
+   "en": "foreseen",
+   "lt": "numatytas"
+  }
+ },
+ {
+  "id": "a2:1513",
+  "infinitive": {
+   "en": "forget",
+   "lt": "pamiršti"
+  },
+  "present": {
+   "en": "I forget · he forgets",
+   "lt": "aš pamirštu · jis pamiršta"
+  },
+  "continuous": {
+   "en": "he is forgetting",
+   "lt": "jis dabar pamiršta"
+  },
+  "past": {
+   "en": "he forgot",
+   "lt": "jis pamiršo"
+  },
+  "perfect": {
+   "en": "he has forgotten",
+   "lt": "jis yra pamiršęs"
+  },
+  "future": {
+   "en": "he will forget",
+   "lt": "jis pamirš"
+  },
+  "participle": {
+   "en": "forgotten",
+   "lt": "pamirštas"
+  }
+ },
+ {
+  "id": "b1:3130",
+  "infinitive": {
+   "en": "forgive",
+   "lt": "atleisti"
+  },
+  "present": {
+   "en": "I forgive · he forgives",
+   "lt": "aš atleidžiu · jis atleidžia"
+  },
+  "continuous": {
+   "en": "he is forgiving",
+   "lt": "jis dabar atleidžia"
+  },
+  "past": {
+   "en": "he forgave",
+   "lt": "jis atleido"
+  },
+  "perfect": {
+   "en": "he has forgiven",
+   "lt": "jis yra atleidęs"
+  },
+  "future": {
+   "en": "he will forgive",
+   "lt": "jis atleis"
+  },
+  "participle": {
+   "en": "forgiven",
+   "lt": "atleistas"
+  }
+ },
+ {
+  "id": "a2:527",
+  "infinitive": {
+   "en": "freeze",
+   "lt": "šalti • užšalti"
+  },
+  "present": {
+   "en": "I freeze · he freezes",
+   "lt": "aš šąlu · jis šąla"
+  },
+  "continuous": {
+   "en": "he is freezing",
+   "lt": "jis dabar šąla"
+  },
+  "past": {
+   "en": "he froze",
+   "lt": "jis šalo"
+  },
+  "perfect": {
+   "en": "he has frozen",
+   "lt": "jis yra šalęs"
+  },
+  "future": {
+   "en": "he will freeze",
+   "lt": "jis šals"
+  },
+  "participle": {
+   "en": "frozen",
+   "lt": "šalęs"
+  }
+ },
+ {
+  "id": "a1:82",
+  "infinitive": {
+   "en": "get",
+   "lt": "gauti"
+  },
+  "present": {
+   "en": "I get · he gets",
+   "lt": "aš gaunu · jis gauna"
+  },
+  "continuous": {
+   "en": "he is getting",
+   "lt": "jis dabar gauna"
+  },
+  "past": {
+   "en": "he got",
+   "lt": "jis gavo"
+  },
+  "perfect": {
+   "en": "he has got",
+   "lt": "jis yra gavęs"
+  },
+  "future": {
+   "en": "he will get",
+   "lt": "jis gaus"
+  },
+  "participle": {
+   "en": "got",
+   "lt": "gautas"
+  }
+ },
+ {
+  "id": "a1:223",
+  "infinitive": {
+   "en": "give",
+   "lt": "duoti"
+  },
+  "present": {
+   "en": "I give · he gives",
+   "lt": "aš duodu · jis duoda"
+  },
+  "continuous": {
+   "en": "he is giving",
+   "lt": "jis dabar duoda"
+  },
+  "past": {
+   "en": "he gave",
+   "lt": "jis davė"
+  },
+  "perfect": {
+   "en": "he has given",
+   "lt": "jis yra davęs"
+  },
+  "future": {
+   "en": "he will give",
+   "lt": "jis duos"
+  },
+  "participle": {
+   "en": "given",
+   "lt": "duotas"
+  }
+ },
+ {
+  "id": "a1:227",
+  "infinitive": {
+   "en": "go",
+   "lt": "eiti • vykti"
+  },
+  "present": {
+   "en": "I go · he goes",
+   "lt": "aš einu · jis eina"
+  },
+  "continuous": {
+   "en": "he is going",
+   "lt": "jis dabar eina"
+  },
+  "past": {
+   "en": "he went",
+   "lt": "jis ėjo"
+  },
+  "perfect": {
+   "en": "he has gone",
+   "lt": "jis yra ėjęs"
+  },
+  "future": {
+   "en": "he will go",
+   "lt": "jis eis"
+  },
+  "participle": {
+   "en": "gone",
+   "lt": "ėjęs"
+  }
+ },
+ {
+  "id": "b1:1817",
+  "infinitive": {
+   "en": "grind",
+   "lt": "malti • sumalti"
+  },
+  "present": {
+   "en": "I grind · he grinds",
+   "lt": "aš malu · jis mala"
+  },
+  "continuous": {
+   "en": "he is grinding",
+   "lt": "jis dabar mala"
+  },
+  "past": {
+   "en": "he ground",
+   "lt": "jis malė"
+  },
+  "perfect": {
+   "en": "he has ground",
+   "lt": "jis yra malęs"
+  },
+  "future": {
+   "en": "he will grind",
+   "lt": "jis mals"
+  },
+  "participle": {
+   "en": "ground",
+   "lt": "maltas"
+  }
+ },
+ {
+  "id": "a2:1547",
+  "infinitive": {
+   "en": "grow",
+   "lt": "augti • auginti"
+  },
+  "present": {
+   "en": "I grow · he grows",
+   "lt": "aš augu · jis auga"
+  },
+  "continuous": {
+   "en": "he is growing",
+   "lt": "jis dabar auga"
+  },
+  "past": {
+   "en": "he grew",
+   "lt": "jis augo"
+  },
+  "perfect": {
+   "en": "he has grown",
+   "lt": "jis yra augęs"
+  },
+  "future": {
+   "en": "he will grow",
+   "lt": "jis augs"
+  },
+  "participle": {
+   "en": "grown",
+   "lt": "augęs"
+  }
+ },
+ {
+  "id": "a2:631",
+  "infinitive": {
+   "en": "hang",
+   "lt": "kaboti • kabinti"
+  },
+  "present": {
+   "en": "I hang · he hangs",
+   "lt": "aš kabau · jis kabo"
+  },
+  "continuous": {
+   "en": "he is hanging",
+   "lt": "jis dabar kabo"
+  },
+  "past": {
+   "en": "he hung",
+   "lt": "jis kabojo"
+  },
+  "perfect": {
+   "en": "he has hung",
+   "lt": "jis yra kabojęs"
+  },
+  "future": {
+   "en": "he will hang",
+   "lt": "jis kabos"
+  },
+  "participle": {
+   "en": "hung",
+   "lt": "kabojęs"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "hear",
+   "lt": "girdėti • išgirsti"
+  },
+  "present": {
+   "en": "I hear · he hears",
+   "lt": "aš girdžiu · jis girdi"
+  },
+  "continuous": {
+   "en": "",
+   "lt": ""
+  },
+  "past": {
+   "en": "he heard",
+   "lt": "jis girdėjo"
+  },
+  "perfect": {
+   "en": "he has heard",
+   "lt": "jis yra girdėjęs"
+  },
+  "future": {
+   "en": "he will hear",
+   "lt": "jis girdės"
+  },
+  "participle": {
+   "en": "heard",
+   "lt": "girdėtas"
+  }
+ },
+ {
+  "id": "a2:1525",
+  "infinitive": {
+   "en": "hide",
+   "lt": "slėpti • slėptis"
+  },
+  "present": {
+   "en": "I hide · he hides",
+   "lt": "aš slepiu · jis slepia"
+  },
+  "continuous": {
+   "en": "he is hiding",
+   "lt": "jis dabar slepia"
+  },
+  "past": {
+   "en": "he hid",
+   "lt": "jis slėpė"
+  },
+  "perfect": {
+   "en": "he has hidden",
+   "lt": "jis yra slėpęs"
+  },
+  "future": {
+   "en": "he will hide",
+   "lt": "jis slėps"
+  },
+  "participle": {
+   "en": "hidden",
+   "lt": "slėptas"
+  }
+ },
+ {
+  "id": "a2:1225",
+  "infinitive": {
+   "en": "hit",
+   "lt": "mušti • pataikyti"
+  },
+  "present": {
+   "en": "I hit · he hits",
+   "lt": "aš mušu · jis muša"
+  },
+  "continuous": {
+   "en": "he is hitting",
+   "lt": "jis dabar muša"
+  },
+  "past": {
+   "en": "he hit",
+   "lt": "jis mušė"
+  },
+  "perfect": {
+   "en": "he has hit",
+   "lt": "jis yra mušęs"
+  },
+  "future": {
+   "en": "he will hit",
+   "lt": "jis muš"
+  },
+  "participle": {
+   "en": "hit",
+   "lt": "muštas"
+  }
+ },
+ {
+  "id": "a1:265",
+  "infinitive": {
+   "en": "hold",
+   "lt": "laikyti"
+  },
+  "present": {
+   "en": "I hold · he holds",
+   "lt": "aš laikau · jis laiko"
+  },
+  "continuous": {
+   "en": "he is holding",
+   "lt": "jis dabar laiko"
+  },
+  "past": {
+   "en": "he held",
+   "lt": "jis laikė"
+  },
+  "perfect": {
+   "en": "he has held",
+   "lt": "jis yra laikęs"
+  },
+  "future": {
+   "en": "he will hold",
+   "lt": "jis laikys"
+  },
+  "participle": {
+   "en": "held",
+   "lt": "laikytas"
+  }
+ },
+ {
+  "id": "a2:1569",
+  "infinitive": {
+   "en": "hurt",
+   "lt": "sužeisti • skaudėti"
+  },
+  "present": {
+   "en": "I hurt · he hurts",
+   "lt": "aš sužeidžiu · jis sužeidžia"
+  },
+  "continuous": {
+   "en": "he is hurting",
+   "lt": "jis dabar sužeidžia"
+  },
+  "past": {
+   "en": "he hurt",
+   "lt": "jis sužeidė"
+  },
+  "perfect": {
+   "en": "he has hurt",
+   "lt": "jis yra sužeidęs"
+  },
+  "future": {
+   "en": "he will hurt",
+   "lt": "jis sužeis"
+  },
+  "participle": {
+   "en": "hurt",
+   "lt": "sužeistas"
+  }
+ },
+ {
+  "id": "a2:221",
+  "infinitive": {
+   "en": "keep",
+   "lt": "pasilikti • laikyti"
+  },
+  "present": {
+   "en": "I keep · he keeps",
+   "lt": "aš pasilieku · jis pasilieka"
+  },
+  "continuous": {
+   "en": "he is keeping",
+   "lt": "jis dabar pasilieka"
+  },
+  "past": {
+   "en": "he kept",
+   "lt": "jis pasiliko"
+  },
+  "perfect": {
+   "en": "he has kept",
+   "lt": "jis yra pasilikęs"
+  },
+  "future": {
+   "en": "he will keep",
+   "lt": "jis pasiliks"
+  },
+  "participle": {
+   "en": "kept",
+   "lt": "pasiliktas"
+  }
+ },
+ {
+  "id": "a2:822",
+  "infinitive": {
+   "en": "kneel",
+   "lt": "klūpėti • atsiklaupti"
+  },
+  "present": {
+   "en": "I kneel · he kneels",
+   "lt": "aš klūpiu · jis klūpi"
+  },
+  "continuous": {
+   "en": "he is kneeling",
+   "lt": "jis dabar klūpi"
+  },
+  "past": {
+   "en": "he knelt",
+   "lt": "jis klūpėjo"
+  },
+  "perfect": {
+   "en": "he has knelt",
+   "lt": "jis yra klūpėjęs"
+  },
+  "future": {
+   "en": "he will kneel",
+   "lt": "jis klūpės"
+  },
+  "participle": {
+   "en": "knelt",
+   "lt": "klūpėjęs"
+  }
+ },
+ {
+  "id": "a1:311",
+  "infinitive": {
+   "en": "know",
+   "lt": "žinoti • pažinti"
+  },
+  "present": {
+   "en": "I know · he knows",
+   "lt": "aš žinau · jis žino"
+  },
+  "continuous": {
+   "en": "",
+   "lt": ""
+  },
+  "past": {
+   "en": "he knew",
+   "lt": "jis žinojo"
+  },
+  "perfect": {
+   "en": "he has known",
+   "lt": "jis yra žinojęs"
+  },
+  "future": {
+   "en": "he will know",
+   "lt": "jis žinos"
+  },
+  "participle": {
+   "en": "known",
+   "lt": "žinotas"
+  }
+ },
+ {
+  "id": "a2:889",
+  "infinitive": {
+   "en": "lay",
+   "lt": "padėti (gulsčiai)"
+  },
+  "present": {
+   "en": "I lay · he lays",
+   "lt": "aš padedu · jis padeda"
+  },
+  "continuous": {
+   "en": "he is laying",
+   "lt": "jis dabar padeda"
+  },
+  "past": {
+   "en": "he laid",
+   "lt": "jis padėjo"
+  },
+  "perfect": {
+   "en": "he has laid",
+   "lt": "jis yra padėjęs"
+  },
+  "future": {
+   "en": "he will lay",
+   "lt": "jis padės"
+  },
+  "participle": {
+   "en": "laid",
+   "lt": "padėtas"
+  }
+ },
+ {
+  "id": "a2:539",
+  "infinitive": {
+   "en": "lead",
+   "lt": "vesti • vadovauti"
+  },
+  "present": {
+   "en": "I lead · he leads",
+   "lt": "aš vedu · jis veda"
+  },
+  "continuous": {
+   "en": "he is leading",
+   "lt": "jis dabar veda"
+  },
+  "past": {
+   "en": "he led",
+   "lt": "jis vedė"
+  },
+  "perfect": {
+   "en": "he has led",
+   "lt": "jis yra vedęs"
+  },
+  "future": {
+   "en": "he will lead",
+   "lt": "jis ves"
+  },
+  "participle": {
+   "en": "led",
+   "lt": "vestas"
+  }
+ },
+ {
+  "id": "b1:120",
+  "infinitive": {
+   "en": "lean",
+   "lt": "remtis • atremti"
+  },
+  "present": {
+   "en": "I lean · he leans",
+   "lt": "aš remiuosi · jis remiasi"
+  },
+  "continuous": {
+   "en": "he is leaning",
+   "lt": "jis dabar remiasi"
+  },
+  "past": {
+   "en": "he leaned / leant",
+   "lt": "jis rėmėsi"
+  },
+  "perfect": {
+   "en": "he has leaned / leant",
+   "lt": "jis yra rėmęsis"
+  },
+  "future": {
+   "en": "he will lean",
+   "lt": "jis remsis"
+  },
+  "participle": {
+   "en": "leaned / leant",
+   "lt": "rėmęsis"
+  }
+ },
+ {
+  "id": "a1:4",
+  "infinitive": {
+   "en": "learn",
+   "lt": "mokytis • išmokti"
+  },
+  "present": {
+   "en": "I learn · he learns",
+   "lt": "aš mokausi · jis mokosi"
+  },
+  "continuous": {
+   "en": "he is learning",
+   "lt": "jis dabar mokosi"
+  },
+  "past": {
+   "en": "he learnt / learned",
+   "lt": "jis mokėsi"
+  },
+  "perfect": {
+   "en": "he has learnt / learned",
+   "lt": "jis yra mokęsis"
+  },
+  "future": {
+   "en": "he will learn",
+   "lt": "jis mokysis"
+  },
+  "participle": {
+   "en": "learnt / learned",
+   "lt": "mokęsis"
+  }
+ },
+ {
+  "id": "a2:2",
+  "infinitive": {
+   "en": "leave",
+   "lt": "išvažiuoti • palikti"
+  },
+  "present": {
+   "en": "I leave · he leaves",
+   "lt": "aš išvažiuoju · jis išvažiuoja"
+  },
+  "continuous": {
+   "en": "he is leaving",
+   "lt": "jis dabar išvažiuoja"
+  },
+  "past": {
+   "en": "he left",
+   "lt": "jis išvažiavo"
+  },
+  "perfect": {
+   "en": "he has left",
+   "lt": "jis yra išvažiavęs"
+  },
+  "future": {
+   "en": "he will leave",
+   "lt": "jis išvažiuos"
+  },
+  "participle": {
+   "en": "left",
+   "lt": "išvažiavęs"
+  }
+ },
+ {
+  "id": "a2:877",
+  "infinitive": {
+   "en": "lend",
+   "lt": "skolinti • paskolinti"
+  },
+  "present": {
+   "en": "I lend · he lends",
+   "lt": "aš skolinu · jis skolina"
+  },
+  "continuous": {
+   "en": "he is lending",
+   "lt": "jis dabar skolina"
+  },
+  "past": {
+   "en": "he lent",
+   "lt": "jis skolino"
+  },
+  "perfect": {
+   "en": "he has lent",
+   "lt": "jis yra skolinęs"
+  },
+  "future": {
+   "en": "he will lend",
+   "lt": "jis skolins"
+  },
+  "participle": {
+   "en": "lent",
+   "lt": "skolintas"
+  }
+ },
+ {
+  "id": "a1:356",
+  "infinitive": {
+   "en": "let",
+   "lt": "leisti"
+  },
+  "present": {
+   "en": "I let · he lets",
+   "lt": "aš leidžiu · jis leidžia"
+  },
+  "continuous": {
+   "en": "he is letting",
+   "lt": "jis dabar leidžia"
+  },
+  "past": {
+   "en": "he let",
+   "lt": "jis leido"
+  },
+  "perfect": {
+   "en": "he has let",
+   "lt": "jis yra leidęs"
+  },
+  "future": {
+   "en": "he will let",
+   "lt": "jis leis"
+  },
+  "participle": {
+   "en": "let",
+   "lt": "leistas"
+  }
+ },
+ {
+  "id": "a1:377",
+  "infinitive": {
+   "en": "lie",
+   "lt": "gulėti • būti"
+  },
+  "present": {
+   "en": "I lie · he lies",
+   "lt": "aš guliu · jis guli"
+  },
+  "continuous": {
+   "en": "he is lying",
+   "lt": "jis dabar guli"
+  },
+  "past": {
+   "en": "he lay",
+   "lt": "jis gulėjo"
+  },
+  "perfect": {
+   "en": "he has lain",
+   "lt": "jis yra gulėjęs"
+  },
+  "future": {
+   "en": "he will lie",
+   "lt": "jis gulės"
+  },
+  "participle": {
+   "en": "lain",
+   "lt": "gulėjęs"
+  }
+ },
+ {
+  "id": "a2:75",
+  "infinitive": {
+   "en": "light",
+   "lt": "uždegti • įžiebti"
+  },
+  "present": {
+   "en": "I light · he lights",
+   "lt": "aš uždegu · jis uždega"
+  },
+  "continuous": {
+   "en": "he is lighting",
+   "lt": "jis dabar uždega"
+  },
+  "past": {
+   "en": "he lit",
+   "lt": "jis uždegė"
+  },
+  "perfect": {
+   "en": "he has lit",
+   "lt": "jis yra uždegęs"
+  },
+  "future": {
+   "en": "he will light",
+   "lt": "jis uždegs"
+  },
+  "participle": {
+   "en": "lit",
+   "lt": "uždegtas"
+  }
+ },
+ {
+  "id": "a1:620",
+  "infinitive": {
+   "en": "lose",
+   "lt": "pamesti • prarasti"
+  },
+  "present": {
+   "en": "I lose · he loses",
+   "lt": "aš pametu · jis pameta"
+  },
+  "continuous": {
+   "en": "he is losing",
+   "lt": "jis dabar pameta"
+  },
+  "past": {
+   "en": "he lost",
+   "lt": "jis pametė"
+  },
+  "perfect": {
+   "en": "he has lost",
+   "lt": "jis yra pametęs"
+  },
+  "future": {
+   "en": "he will lose",
+   "lt": "jis pames"
+  },
+  "participle": {
+   "en": "lost",
+   "lt": "pamestas"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "make",
+   "lt": "daryti • gaminti"
+  },
+  "present": {
+   "en": "I make · he makes",
+   "lt": "aš darau · jis daro"
+  },
+  "continuous": {
+   "en": "he is making",
+   "lt": "jis dabar daro"
+  },
+  "past": {
+   "en": "he made",
+   "lt": "jis darė"
+  },
+  "perfect": {
+   "en": "he has made",
+   "lt": "jis yra daręs"
+  },
+  "future": {
+   "en": "he will make",
+   "lt": "jis darys"
+  },
+  "participle": {
+   "en": "made",
+   "lt": "darytas"
+  }
+ },
+ {
+  "id": "a1:75",
+  "infinitive": {
+   "en": "mean",
+   "lt": "turėti omenyje • reikšti"
+  },
+  "present": {
+   "en": "I mean · he means",
+   "lt": "aš turiu omenyje · jis turi omenyje"
+  },
+  "continuous": {
+   "en": "",
+   "lt": ""
+  },
+  "past": {
+   "en": "he meant",
+   "lt": "jis turėjo omenyje"
+  },
+  "perfect": {
+   "en": "he has meant",
+   "lt": "jis yra turėjęs omenyje"
+  },
+  "future": {
+   "en": "he will mean",
+   "lt": "jis turės omenyje"
+  },
+  "participle": {
+   "en": "meant",
+   "lt": "turėtas omenyje"
+  }
+ },
+ {
+  "id": "a2:1300",
+  "infinitive": {
+   "en": "meet",
+   "lt": "susitikti • sutikti"
+  },
+  "present": {
+   "en": "I meet · he meets",
+   "lt": "aš susitinku · jis susitinka"
+  },
+  "continuous": {
+   "en": "he is meeting",
+   "lt": "jis dabar susitinka"
+  },
+  "past": {
+   "en": "he met",
+   "lt": "jis susitiko"
+  },
+  "perfect": {
+   "en": "he has met",
+   "lt": "jis yra susitikęs"
+  },
+  "future": {
+   "en": "he will meet",
+   "lt": "jis susitiks"
+  },
+  "participle": {
+   "en": "met",
+   "lt": "susitikęs"
+  }
+ },
+ {
+  "id": "b1:1396",
+  "infinitive": {
+   "en": "mislead",
+   "lt": "klaidinti"
+  },
+  "present": {
+   "en": "I mislead · he misleads",
+   "lt": "aš klaidinu · jis klaidina"
+  },
+  "continuous": {
+   "en": "he is misleading",
+   "lt": "jis dabar klaidina"
+  },
+  "past": {
+   "en": "he misled",
+   "lt": "jis klaidino"
+  },
+  "perfect": {
+   "en": "he has misled",
+   "lt": "jis yra klaidinęs"
+  },
+  "future": {
+   "en": "he will mislead",
+   "lt": "jis klaidins"
+  },
+  "participle": {
+   "en": "misled",
+   "lt": "klaidintas"
+  }
+ },
+ {
+  "id": "b1:1816",
+  "infinitive": {
+   "en": "mow",
+   "lt": "pjauti (žolę) • šienauti"
+  },
+  "present": {
+   "en": "I mow · he mows",
+   "lt": "aš pjaunu · jis pjauna"
+  },
+  "continuous": {
+   "en": "he is mowing",
+   "lt": "jis dabar pjauna"
+  },
+  "past": {
+   "en": "he mowed",
+   "lt": "jis pjovė"
+  },
+  "perfect": {
+   "en": "he has mown / mowed",
+   "lt": "jis yra pjovęs"
+  },
+  "future": {
+   "en": "he will mow",
+   "lt": "jis pjaus"
+  },
+  "participle": {
+   "en": "mown / mowed",
+   "lt": "pjautas"
+  }
+ },
+ {
+  "id": "b1:2958",
+  "infinitive": {
+   "en": "overcome",
+   "lt": "įveikti"
+  },
+  "present": {
+   "en": "I overcome · he overcomes",
+   "lt": "aš įveikiu · jis įveikia"
+  },
+  "continuous": {
+   "en": "he is overcoming",
+   "lt": "jis dabar įveikia"
+  },
+  "past": {
+   "en": "he overcame",
+   "lt": "jis įveikė"
+  },
+  "perfect": {
+   "en": "he has overcome",
+   "lt": "jis yra įveikęs"
+  },
+  "future": {
+   "en": "he will overcome",
+   "lt": "jis įveiks"
+  },
+  "participle": {
+   "en": "overcome",
+   "lt": "įveiktas"
+  }
+ },
+ {
+  "id": "b1:3101",
+  "infinitive": {
+   "en": "oversleep",
+   "lt": "pramiegoti"
+  },
+  "present": {
+   "en": "I oversleep · he oversleeps",
+   "lt": "aš pramiegu · jis pramiega"
+  },
+  "continuous": {
+   "en": "he is oversleeping",
+   "lt": "jis dabar pramiega"
+  },
+  "past": {
+   "en": "he overslept",
+   "lt": "jis pramiegojo"
+  },
+  "perfect": {
+   "en": "he has overslept",
+   "lt": "jis yra pramiegojęs"
+  },
+  "future": {
+   "en": "he will oversleep",
+   "lt": "jis pramiegos"
+  },
+  "participle": {
+   "en": "overslept",
+   "lt": "pramiegojęs"
+  }
+ },
+ {
+  "id": "b1:2948",
+  "infinitive": {
+   "en": "overtake",
+   "lt": "pralenkti • aplenkti"
+  },
+  "present": {
+   "en": "I overtake · he overtakes",
+   "lt": "aš pralenkiu · jis pralenkia"
+  },
+  "continuous": {
+   "en": "he is overtaking",
+   "lt": "jis dabar pralenkia"
+  },
+  "past": {
+   "en": "he overtook",
+   "lt": "jis pralenkė"
+  },
+  "perfect": {
+   "en": "he has overtaken",
+   "lt": "jis yra pralenkęs"
+  },
+  "future": {
+   "en": "he will overtake",
+   "lt": "jis pralenks"
+  },
+  "participle": {
+   "en": "overtaken",
+   "lt": "pralenktas"
+  }
+ },
+ {
+  "id": "a1:778",
+  "infinitive": {
+   "en": "pay",
+   "lt": "mokėti • sumokėti"
+  },
+  "present": {
+   "en": "I pay · he pays",
+   "lt": "aš moku · jis moka"
+  },
+  "continuous": {
+   "en": "he is paying",
+   "lt": "jis dabar moka"
+  },
+  "past": {
+   "en": "he paid",
+   "lt": "jis mokėjo"
+  },
+  "perfect": {
+   "en": "he has paid",
+   "lt": "jis yra mokėjęs"
+  },
+  "future": {
+   "en": "he will pay",
+   "lt": "jis mokės"
+  },
+  "participle": {
+   "en": "paid",
+   "lt": "mokėtas"
+  }
+ },
+ {
+  "id": "b1:424",
+  "infinitive": {
+   "en": "prove",
+   "lt": "įrodyti"
+  },
+  "present": {
+   "en": "I prove · he proves",
+   "lt": "aš įrodau · jis įrodo"
+  },
+  "continuous": {
+   "en": "he is proving",
+   "lt": "jis dabar įrodo"
+  },
+  "past": {
+   "en": "he proved",
+   "lt": "jis įrodė"
+  },
+  "perfect": {
+   "en": "he has proved / proven",
+   "lt": "jis yra įrodęs"
+  },
+  "future": {
+   "en": "he will prove",
+   "lt": "jis įrodys"
+  },
+  "participle": {
+   "en": "proved / proven",
+   "lt": "įrodytas"
+  }
+ },
+ {
+  "id": "a1:363",
+  "infinitive": {
+   "en": "put",
+   "lt": "dėti • padėti"
+  },
+  "present": {
+   "en": "I put · he puts",
+   "lt": "aš dedu · jis deda"
+  },
+  "continuous": {
+   "en": "he is putting",
+   "lt": "jis dabar deda"
+  },
+  "past": {
+   "en": "he put",
+   "lt": "jis dėjo"
+  },
+  "perfect": {
+   "en": "he has put",
+   "lt": "jis yra dėjęs"
+  },
+  "future": {
+   "en": "he will put",
+   "lt": "jis dės"
+  },
+  "participle": {
+   "en": "put",
+   "lt": "dėtas"
+  }
+ },
+ {
+  "id": "a1:369",
+  "infinitive": {
+   "en": "read",
+   "lt": "skaityti"
+  },
+  "present": {
+   "en": "I read · he reads",
+   "lt": "aš skaitau · jis skaito"
+  },
+  "continuous": {
+   "en": "he is reading",
+   "lt": "jis dabar skaito"
+  },
+  "past": {
+   "en": "he read",
+   "lt": "jis skaitė"
+  },
+  "perfect": {
+   "en": "he has read",
+   "lt": "jis yra skaitęs"
+  },
+  "future": {
+   "en": "he will read",
+   "lt": "jis skaitys"
+  },
+  "participle": {
+   "en": "read",
+   "lt": "skaitytas"
+  }
+ },
+ {
+  "id": "a2:1150",
+  "infinitive": {
+   "en": "ride",
+   "lt": "joti • važiuoti (dviračiu)"
+  },
+  "present": {
+   "en": "I ride · he rides",
+   "lt": "aš joju · jis joja"
+  },
+  "continuous": {
+   "en": "he is riding",
+   "lt": "jis dabar joja"
+  },
+  "past": {
+   "en": "he rode",
+   "lt": "jis jojo"
+  },
+  "perfect": {
+   "en": "he has ridden",
+   "lt": "jis yra jojęs"
+  },
+  "future": {
+   "en": "he will ride",
+   "lt": "jis jos"
+  },
+  "participle": {
+   "en": "ridden",
+   "lt": "jojęs"
+  }
+ },
+ {
+  "id": "a2:817",
+  "infinitive": {
+   "en": "ring",
+   "lt": "skambinti • skambėti"
+  },
+  "present": {
+   "en": "I ring · he rings",
+   "lt": "aš skambinu · jis skambina"
+  },
+  "continuous": {
+   "en": "he is ringing",
+   "lt": "jis dabar skambina"
+  },
+  "past": {
+   "en": "he rang",
+   "lt": "jis skambino"
+  },
+  "perfect": {
+   "en": "he has rung",
+   "lt": "jis yra skambinęs"
+  },
+  "future": {
+   "en": "he will ring",
+   "lt": "jis skambins"
+  },
+  "participle": {
+   "en": "rung",
+   "lt": "skambinęs"
+  }
+ },
+ {
+  "id": "a2:116",
+  "infinitive": {
+   "en": "rise",
+   "lt": "kilti • tekėti (apie saulę)"
+  },
+  "present": {
+   "en": "I rise · he rises",
+   "lt": "aš kylu · jis kyla"
+  },
+  "continuous": {
+   "en": "he is rising",
+   "lt": "jis dabar kyla"
+  },
+  "past": {
+   "en": "he rose",
+   "lt": "jis kilo"
+  },
+  "perfect": {
+   "en": "he has risen",
+   "lt": "jis yra kilęs"
+  },
+  "future": {
+   "en": "he will rise",
+   "lt": "jis kils"
+  },
+  "participle": {
+   "en": "risen",
+   "lt": "kilęs"
+  }
+ },
+ {
+  "id": "a1:357",
+  "infinitive": {
+   "en": "run",
+   "lt": "bėgti • veikti"
+  },
+  "present": {
+   "en": "I run · he runs",
+   "lt": "aš bėgu · jis bėga"
+  },
+  "continuous": {
+   "en": "he is running",
+   "lt": "jis dabar bėga"
+  },
+  "past": {
+   "en": "he ran",
+   "lt": "jis bėgo"
+  },
+  "perfect": {
+   "en": "he has run",
+   "lt": "jis yra bėgęs"
+  },
+  "future": {
+   "en": "he will run",
+   "lt": "jis bėgs"
+  },
+  "participle": {
+   "en": "run",
+   "lt": "bėgęs"
+  }
+ },
+ {
+  "id": "a1:505",
+  "infinitive": {
+   "en": "say",
+   "lt": "sakyti • pasakyti"
+  },
+  "present": {
+   "en": "I say · he says",
+   "lt": "aš sakau · jis sako"
+  },
+  "continuous": {
+   "en": "he is saying",
+   "lt": "jis dabar sako"
+  },
+  "past": {
+   "en": "he said",
+   "lt": "jis sakė"
+  },
+  "perfect": {
+   "en": "he has said",
+   "lt": "jis yra sakęs"
+  },
+  "future": {
+   "en": "he will say",
+   "lt": "jis sakys"
+  },
+  "participle": {
+   "en": "said",
+   "lt": "sakytas"
+  }
+ },
+ {
+  "id": "a1:539",
+  "infinitive": {
+   "en": "see",
+   "lt": "matyti • pamatyti"
+  },
+  "present": {
+   "en": "I see · he sees",
+   "lt": "aš matau · jis mato"
+  },
+  "continuous": {
+   "en": "",
+   "lt": ""
+  },
+  "past": {
+   "en": "he saw",
+   "lt": "jis matė"
+  },
+  "perfect": {
+   "en": "he has seen",
+   "lt": "jis yra matęs"
+  },
+  "future": {
+   "en": "he will see",
+   "lt": "jis matys"
+  },
+  "participle": {
+   "en": "seen",
+   "lt": "matytas"
+  }
+ },
+ {
+  "id": "a1:619",
+  "infinitive": {
+   "en": "sell",
+   "lt": "parduoti"
+  },
+  "present": {
+   "en": "I sell · he sells",
+   "lt": "aš parduodu · jis parduoda"
+  },
+  "continuous": {
+   "en": "he is selling",
+   "lt": "jis dabar parduoda"
+  },
+  "past": {
+   "en": "he sold",
+   "lt": "jis pardavė"
+  },
+  "perfect": {
+   "en": "he has sold",
+   "lt": "jis yra pardavęs"
+  },
+  "future": {
+   "en": "he will sell",
+   "lt": "jis parduos"
+  },
+  "participle": {
+   "en": "sold",
+   "lt": "parduotas"
+  }
+ },
+ {
+  "id": "a1:511",
+  "infinitive": {
+   "en": "send",
+   "lt": "siųsti • išsiųsti"
+  },
+  "present": {
+   "en": "I send · he sends",
+   "lt": "aš siunčiu · jis siunčia"
+  },
+  "continuous": {
+   "en": "he is sending",
+   "lt": "jis dabar siunčia"
+  },
+  "past": {
+   "en": "he sent",
+   "lt": "jis siuntė"
+  },
+  "perfect": {
+   "en": "he has sent",
+   "lt": "jis yra siuntęs"
+  },
+  "future": {
+   "en": "he will send",
+   "lt": "jis siųs"
+  },
+  "participle": {
+   "en": "sent",
+   "lt": "siųstas"
+  }
+ },
+ {
+  "id": "b1:892",
+  "infinitive": {
+   "en": "set",
+   "lt": "nustatyti"
+  },
+  "present": {
+   "en": "I set · he sets",
+   "lt": "aš nustatau · jis nustato"
+  },
+  "continuous": {
+   "en": "he is setting",
+   "lt": "jis dabar nustato"
+  },
+  "past": {
+   "en": "he set",
+   "lt": "jis nustatė"
+  },
+  "perfect": {
+   "en": "he has set",
+   "lt": "jis yra nustatęs"
+  },
+  "future": {
+   "en": "he will set",
+   "lt": "jis nustatys"
+  },
+  "participle": {
+   "en": "set",
+   "lt": "nustatytas"
+  }
+ },
+ {
+  "id": "a2:991",
+  "infinitive": {
+   "en": "sew",
+   "lt": "siūti"
+  },
+  "present": {
+   "en": "I sew · he sews",
+   "lt": "aš siuvu · jis siuva"
+  },
+  "continuous": {
+   "en": "he is sewing",
+   "lt": "jis dabar siuva"
+  },
+  "past": {
+   "en": "he sewed",
+   "lt": "jis siuvo"
+  },
+  "perfect": {
+   "en": "he has sewn / sewed",
+   "lt": "jis yra siuvęs"
+  },
+  "future": {
+   "en": "he will sew",
+   "lt": "jis siūs"
+  },
+  "participle": {
+   "en": "sewn / sewed",
+   "lt": "siūtas"
+  }
+ },
+ {
+  "id": "b1:2530",
+  "infinitive": {
+   "en": "shake",
+   "lt": "kratyti • purtyti"
+  },
+  "present": {
+   "en": "I shake · he shakes",
+   "lt": "aš kratau · jis krato"
+  },
+  "continuous": {
+   "en": "he is shaking",
+   "lt": "jis dabar krato"
+  },
+  "past": {
+   "en": "he shook",
+   "lt": "jis kratė"
+  },
+  "perfect": {
+   "en": "he has shaken",
+   "lt": "jis yra kratęs"
+  },
+  "future": {
+   "en": "he will shake",
+   "lt": "jis kratys"
+  },
+  "participle": {
+   "en": "shaken",
+   "lt": "kratytas"
+  }
+ },
+ {
+  "id": "a2:1214",
+  "infinitive": {
+   "en": "shine",
+   "lt": "šviesti"
+  },
+  "present": {
+   "en": "it shines",
+   "lt": "tai šviečia"
+  },
+  "continuous": {
+   "en": "it is shining",
+   "lt": "tai dabar šviečia"
+  },
+  "past": {
+   "en": "it shone",
+   "lt": "tai švietė"
+  },
+  "perfect": {
+   "en": "it has shone",
+   "lt": "tai yra švietę"
+  },
+  "future": {
+   "en": "it will shine",
+   "lt": "tai švies"
+  },
+  "participle": {
+   "en": "shone",
+   "lt": "švietęs"
+  }
+ },
+ {
+  "id": "a2:1219",
+  "infinitive": {
+   "en": "shoot",
+   "lt": "šauti"
+  },
+  "present": {
+   "en": "I shoot · he shoots",
+   "lt": "aš šaunu · jis šauna"
+  },
+  "continuous": {
+   "en": "he is shooting",
+   "lt": "jis dabar šauna"
+  },
+  "past": {
+   "en": "he shot",
+   "lt": "jis šovė"
+  },
+  "perfect": {
+   "en": "he has shot",
+   "lt": "jis yra šovęs"
+  },
+  "future": {
+   "en": "he will shoot",
+   "lt": "jis šaus"
+  },
+  "participle": {
+   "en": "shot",
+   "lt": "šautas"
+  }
+ },
+ {
+  "id": "a2:1755",
+  "infinitive": {
+   "en": "show",
+   "lt": "rodyti • parodyti"
+  },
+  "present": {
+   "en": "I show · he shows",
+   "lt": "aš rodau · jis rodo"
+  },
+  "continuous": {
+   "en": "he is showing",
+   "lt": "jis dabar rodo"
+  },
+  "past": {
+   "en": "he showed",
+   "lt": "jis rodė"
+  },
+  "perfect": {
+   "en": "he has shown / showed",
+   "lt": "jis yra rodęs"
+  },
+  "future": {
+   "en": "he will show",
+   "lt": "jis rodys"
+  },
+  "participle": {
+   "en": "shown / showed",
+   "lt": "rodytas"
+  }
+ },
+ {
+  "id": "b2:549",
+  "infinitive": {
+   "en": "shrink",
+   "lt": "susitraukti • mažėti"
+  },
+  "present": {
+   "en": "it shrinks",
+   "lt": "tai susitraukia"
+  },
+  "continuous": {
+   "en": "it is shrinking",
+   "lt": "tai dabar susitraukia"
+  },
+  "past": {
+   "en": "it shrank",
+   "lt": "tai susitraukė"
+  },
+  "perfect": {
+   "en": "it has shrunk",
+   "lt": "tai yra susitraukę"
+  },
+  "future": {
+   "en": "it will shrink",
+   "lt": "tai susitrauks"
+  },
+  "participle": {
+   "en": "shrunk",
+   "lt": "susitraukęs"
+  }
+ },
+ {
+  "id": "a1:673",
+  "infinitive": {
+   "en": "shut",
+   "lt": "uždaryti"
+  },
+  "present": {
+   "en": "I shut · he shuts",
+   "lt": "aš uždarau · jis uždaro"
+  },
+  "continuous": {
+   "en": "he is shutting",
+   "lt": "jis dabar uždaro"
+  },
+  "past": {
+   "en": "he shut",
+   "lt": "jis uždarė"
+  },
+  "perfect": {
+   "en": "he has shut",
+   "lt": "jis yra uždaręs"
+  },
+  "future": {
+   "en": "he will shut",
+   "lt": "jis uždarys"
+  },
+  "participle": {
+   "en": "shut",
+   "lt": "uždarytas"
+  }
+ },
+ {
+  "id": "a1:557",
+  "infinitive": {
+   "en": "sing",
+   "lt": "dainuoti"
+  },
+  "present": {
+   "en": "I sing · he sings",
+   "lt": "aš dainuoju · jis dainuoja"
+  },
+  "continuous": {
+   "en": "he is singing",
+   "lt": "jis dabar dainuoja"
+  },
+  "past": {
+   "en": "he sang",
+   "lt": "jis dainavo"
+  },
+  "perfect": {
+   "en": "he has sung",
+   "lt": "jis yra dainavęs"
+  },
+  "future": {
+   "en": "he will sing",
+   "lt": "jis dainuos"
+  },
+  "participle": {
+   "en": "sung",
+   "lt": "dainuotas"
+  }
+ },
+ {
+  "id": "b1:2626",
+  "infinitive": {
+   "en": "sink",
+   "lt": "grimzti • skęsti"
+  },
+  "present": {
+   "en": "I sink · he sinks",
+   "lt": "aš grimztu · jis grimzta"
+  },
+  "continuous": {
+   "en": "he is sinking",
+   "lt": "jis dabar grimzta"
+  },
+  "past": {
+   "en": "he sank",
+   "lt": "jis grimzdo"
+  },
+  "perfect": {
+   "en": "he has sunk",
+   "lt": "jis yra grimzdęs"
+  },
+  "future": {
+   "en": "he will sink",
+   "lt": "jis grims"
+  },
+  "participle": {
+   "en": "sunk",
+   "lt": "grimzdęs"
+  }
+ },
+ {
+  "id": "a1:558",
+  "infinitive": {
+   "en": "sit",
+   "lt": "sėdėti"
+  },
+  "present": {
+   "en": "I sit · he sits",
+   "lt": "aš sėdžiu · jis sėdi"
+  },
+  "continuous": {
+   "en": "he is sitting",
+   "lt": "jis dabar sėdi"
+  },
+  "past": {
+   "en": "he sat",
+   "lt": "jis sėdėjo"
+  },
+  "perfect": {
+   "en": "he has sat",
+   "lt": "jis yra sėdėjęs"
+  },
+  "future": {
+   "en": "he will sit",
+   "lt": "jis sėdės"
+  },
+  "participle": {
+   "en": "sat",
+   "lt": "sėdėjęs"
+  }
+ },
+ {
+  "id": "a1:512",
+  "infinitive": {
+   "en": "sleep",
+   "lt": "miegoti"
+  },
+  "present": {
+   "en": "I sleep · he sleeps",
+   "lt": "aš miegu · jis miega"
+  },
+  "continuous": {
+   "en": "he is sleeping",
+   "lt": "jis dabar miega"
+  },
+  "past": {
+   "en": "he slept",
+   "lt": "jis miegojo"
+  },
+  "perfect": {
+   "en": "he has slept",
+   "lt": "jis yra miegojęs"
+  },
+  "future": {
+   "en": "he will sleep",
+   "lt": "jis miegos"
+  },
+  "participle": {
+   "en": "slept",
+   "lt": "miegojęs"
+  }
+ },
+ {
+  "id": "a2:1181",
+  "infinitive": {
+   "en": "slide",
+   "lt": "slysti"
+  },
+  "present": {
+   "en": "I slide · he slides",
+   "lt": "aš slystu · jis slysta"
+  },
+  "continuous": {
+   "en": "he is sliding",
+   "lt": "jis dabar slysta"
+  },
+  "past": {
+   "en": "he slid",
+   "lt": "jis slydo"
+  },
+  "perfect": {
+   "en": "he has slid",
+   "lt": "jis yra slydęs"
+  },
+  "future": {
+   "en": "he will slide",
+   "lt": "jis slys"
+  },
+  "participle": {
+   "en": "slid",
+   "lt": "slydęs"
+  }
+ },
+ {
+  "id": "a2:1163",
+  "infinitive": {
+   "en": "smell",
+   "lt": "uosti • kvepėti"
+  },
+  "present": {
+   "en": "I smell · he smells",
+   "lt": "aš uodžiu · jis uodžia"
+  },
+  "continuous": {
+   "en": "he is smelling",
+   "lt": "jis dabar uodžia"
+  },
+  "past": {
+   "en": "he smelt / smelled",
+   "lt": "jis uodė"
+  },
+  "perfect": {
+   "en": "he has smelt / smelled",
+   "lt": "jis yra uodęs"
+  },
+  "future": {
+   "en": "he will smell",
+   "lt": "jis uos"
+  },
+  "participle": {
+   "en": "smelt / smelled",
+   "lt": "uostas"
+  }
+ },
+ {
+  "id": "b1:2454",
+  "infinitive": {
+   "en": "sneak",
+   "lt": "sėlinti"
+  },
+  "present": {
+   "en": "I sneak · he sneaks",
+   "lt": "aš sėlinu · jis sėlina"
+  },
+  "continuous": {
+   "en": "he is sneaking",
+   "lt": "jis dabar sėlina"
+  },
+  "past": {
+   "en": "he sneaked",
+   "lt": "jis sėlino"
+  },
+  "perfect": {
+   "en": "he has sneaked",
+   "lt": "jis yra sėlinęs"
+  },
+  "future": {
+   "en": "he will sneak",
+   "lt": "jis sėlins"
+  },
+  "participle": {
+   "en": "sneaked",
+   "lt": "sėlinęs"
+  }
+ },
+ {
+  "id": "b1:2372",
+  "infinitive": {
+   "en": "sow",
+   "lt": "sėti"
+  },
+  "present": {
+   "en": "I sow · he sows",
+   "lt": "aš sėju · jis sėja"
+  },
+  "continuous": {
+   "en": "he is sowing",
+   "lt": "jis dabar sėja"
+  },
+  "past": {
+   "en": "he sowed",
+   "lt": "jis sėjo"
+  },
+  "perfect": {
+   "en": "he has sown / sowed",
+   "lt": "jis yra sėjęs"
+  },
+  "future": {
+   "en": "he will sow",
+   "lt": "jis sės"
+  },
+  "participle": {
+   "en": "sown / sowed",
+   "lt": "sėtas"
+  }
+ },
+ {
+  "id": "a1:5",
+  "infinitive": {
+   "en": "speak",
+   "lt": "kalbėti"
+  },
+  "present": {
+   "en": "I speak · he speaks",
+   "lt": "aš kalbu · jis kalba"
+  },
+  "continuous": {
+   "en": "he is speaking",
+   "lt": "jis dabar kalba"
+  },
+  "past": {
+   "en": "he spoke",
+   "lt": "jis kalbėjo"
+  },
+  "perfect": {
+   "en": "he has spoken",
+   "lt": "jis yra kalbėjęs"
+  },
+  "future": {
+   "en": "he will speak",
+   "lt": "jis kalbės"
+  },
+  "participle": {
+   "en": "spoken",
+   "lt": "kalbėtas"
+  }
+ },
+ {
+  "id": "a1:717",
+  "infinitive": {
+   "en": "spell",
+   "lt": "sakyti paraidžiui"
+  },
+  "present": {
+   "en": "I spell · he spells",
+   "lt": "aš sakau paraidžiui · jis sako paraidžiui"
+  },
+  "continuous": {
+   "en": "he is spelling",
+   "lt": "jis dabar sako paraidžiui"
+  },
+  "past": {
+   "en": "he spelt / spelled",
+   "lt": "jis sakė paraidžiui"
+  },
+  "perfect": {
+   "en": "he has spelt / spelled",
+   "lt": "jis yra sakęs paraidžiui"
+  },
+  "future": {
+   "en": "he will spell",
+   "lt": "jis sakys paraidžiui"
+  },
+  "participle": {
+   "en": "spelt / spelled",
+   "lt": "sakytas paraidžiui"
+  }
+ },
+ {
+  "id": "a2:1511",
+  "infinitive": {
+   "en": "spend",
+   "lt": "praleisti • išleisti (pinigus)"
+  },
+  "present": {
+   "en": "I spend · he spends",
+   "lt": "aš praleidžiu · jis praleidžia"
+  },
+  "continuous": {
+   "en": "he is spending",
+   "lt": "jis dabar praleidžia"
+  },
+  "past": {
+   "en": "he spent",
+   "lt": "jis praleido"
+  },
+  "perfect": {
+   "en": "he has spent",
+   "lt": "jis yra praleidęs"
+  },
+  "future": {
+   "en": "he will spend",
+   "lt": "jis praleis"
+  },
+  "participle": {
+   "en": "spent",
+   "lt": "praleistas"
+  }
+ },
+ {
+  "id": "b1:2684",
+  "infinitive": {
+   "en": "spin",
+   "lt": "verpti • suktis"
+  },
+  "present": {
+   "en": "I spin · he spins",
+   "lt": "aš verpiu · jis verpia"
+  },
+  "continuous": {
+   "en": "he is spinning",
+   "lt": "jis dabar verpia"
+  },
+  "past": {
+   "en": "he spun",
+   "lt": "jis verpė"
+  },
+  "perfect": {
+   "en": "he has spun",
+   "lt": "jis yra verpęs"
+  },
+  "future": {
+   "en": "he will spin",
+   "lt": "jis verps"
+  },
+  "participle": {
+   "en": "spun",
+   "lt": "verptas"
+  }
+ },
+ {
+  "id": "b1:2707",
+  "infinitive": {
+   "en": "spit",
+   "lt": "spjauti • spjaudyti"
+  },
+  "present": {
+   "en": "I spit · he spits",
+   "lt": "aš spjaunu · jis spjauna"
+  },
+  "continuous": {
+   "en": "he is spitting",
+   "lt": "jis dabar spjauna"
+  },
+  "past": {
+   "en": "he spat",
+   "lt": "jis spjovė"
+  },
+  "perfect": {
+   "en": "he has spat",
+   "lt": "jis yra spjovęs"
+  },
+  "future": {
+   "en": "he will spit",
+   "lt": "jis spjaus"
+  },
+  "participle": {
+   "en": "spat",
+   "lt": "spjovęs"
+  }
+ },
+ {
+  "id": "b1:2662",
+  "infinitive": {
+   "en": "split",
+   "lt": "skaldyti • perskelti"
+  },
+  "present": {
+   "en": "I split · he splits",
+   "lt": "aš skaldau · jis skaldo"
+  },
+  "continuous": {
+   "en": "he is splitting",
+   "lt": "jis dabar skaldo"
+  },
+  "past": {
+   "en": "he split",
+   "lt": "jis skaldė"
+  },
+  "perfect": {
+   "en": "he has split",
+   "lt": "jis yra skaldęs"
+  },
+  "future": {
+   "en": "he will split",
+   "lt": "jis skaldys"
+  },
+  "participle": {
+   "en": "split",
+   "lt": "skaldytas"
+  }
+ },
+ {
+  "id": "b1:3055",
+  "infinitive": {
+   "en": "spoil",
+   "lt": "gadinti • sugadinti"
+  },
+  "present": {
+   "en": "I spoil · he spoils",
+   "lt": "aš gadinu · jis gadina"
+  },
+  "continuous": {
+   "en": "he is spoiling",
+   "lt": "jis dabar gadina"
+  },
+  "past": {
+   "en": "he spoilt / spoiled",
+   "lt": "jis gadino"
+  },
+  "perfect": {
+   "en": "he has spoilt / spoiled",
+   "lt": "jis yra gadinęs"
+  },
+  "future": {
+   "en": "he will spoil",
+   "lt": "jis gadins"
+  },
+  "participle": {
+   "en": "spoilt / spoiled",
+   "lt": "gadintas"
+  }
+ },
+ {
+  "id": "b1:3050",
+  "infinitive": {
+   "en": "spread",
+   "lt": "platinti • skleisti"
+  },
+  "present": {
+   "en": "I spread · he spreads",
+   "lt": "aš platinu · jis platina"
+  },
+  "continuous": {
+   "en": "he is spreading",
+   "lt": "jis dabar platina"
+  },
+  "past": {
+   "en": "he spread",
+   "lt": "jis platino"
+  },
+  "perfect": {
+   "en": "he has spread",
+   "lt": "jis yra platinęs"
+  },
+  "future": {
+   "en": "he will spread",
+   "lt": "jis platins"
+  },
+  "participle": {
+   "en": "spread",
+   "lt": "platintas"
+  }
+ },
+ {
+  "id": "a1:576",
+  "infinitive": {
+   "en": "stand",
+   "lt": "stovėti"
+  },
+  "present": {
+   "en": "I stand · he stands",
+   "lt": "aš stoviu · jis stovi"
+  },
+  "continuous": {
+   "en": "he is standing",
+   "lt": "jis dabar stovi"
+  },
+  "past": {
+   "en": "he stood",
+   "lt": "jis stovėjo"
+  },
+  "perfect": {
+   "en": "he has stood",
+   "lt": "jis yra stovėjęs"
+  },
+  "future": {
+   "en": "he will stand",
+   "lt": "jis stovės"
+  },
+  "participle": {
+   "en": "stood",
+   "lt": "stovėjęs"
+  }
+ },
+ {
+  "id": "a2:1375",
+  "infinitive": {
+   "en": "steal",
+   "lt": "vogti"
+  },
+  "present": {
+   "en": "I steal · he steals",
+   "lt": "aš vagiu · jis vagia"
+  },
+  "continuous": {
+   "en": "he is stealing",
+   "lt": "jis dabar vagia"
+  },
+  "past": {
+   "en": "he stole",
+   "lt": "jis vogė"
+  },
+  "perfect": {
+   "en": "he has stolen",
+   "lt": "jis yra vogęs"
+  },
+  "future": {
+   "en": "he will steal",
+   "lt": "jis vogs"
+  },
+  "participle": {
+   "en": "stolen",
+   "lt": "vogtas"
+  }
+ },
+ {
+  "id": "b1:2731",
+  "infinitive": {
+   "en": "stick",
+   "lt": "įsmeigti • priklijuoti"
+  },
+  "present": {
+   "en": "I stick · he sticks",
+   "lt": "aš įsmeigiu · jis įsmeigia"
+  },
+  "continuous": {
+   "en": "he is sticking",
+   "lt": "jis dabar įsmeigia"
+  },
+  "past": {
+   "en": "he stuck",
+   "lt": "jis įsmeigė"
+  },
+  "perfect": {
+   "en": "he has stuck",
+   "lt": "jis yra įsmeigęs"
+  },
+  "future": {
+   "en": "he will stick",
+   "lt": "jis įsmeigs"
+  },
+  "participle": {
+   "en": "stuck",
+   "lt": "įsmeigtas"
+  }
+ },
+ {
+  "id": "a2:1387",
+  "infinitive": {
+   "en": "stink",
+   "lt": "dvokti"
+  },
+  "present": {
+   "en": "it stinks",
+   "lt": "tai dvokia"
+  },
+  "continuous": {
+   "en": "",
+   "lt": ""
+  },
+  "past": {
+   "en": "it stank",
+   "lt": "tai dvokė"
+  },
+  "perfect": {
+   "en": "it has stunk",
+   "lt": "tai yra dvokę"
+  },
+  "future": {
+   "en": "it will stink",
+   "lt": "tai dvoks"
+  },
+  "participle": {
+   "en": "stunk",
+   "lt": "dvokęs"
+  }
+ },
+ {
+  "id": "b1:2791",
+  "infinitive": {
+   "en": "strike",
+   "lt": "streikuoti • smogti"
+  },
+  "present": {
+   "en": "I strike · he strikes",
+   "lt": "aš streikuoju · jis streikuoja"
+  },
+  "continuous": {
+   "en": "he is striking",
+   "lt": "jis dabar streikuoja"
+  },
+  "past": {
+   "en": "he struck",
+   "lt": "jis streikavo"
+  },
+  "perfect": {
+   "en": "he has struck",
+   "lt": "jis yra streikavęs"
+  },
+  "future": {
+   "en": "he will strike",
+   "lt": "jis streikuos"
+  },
+  "participle": {
+   "en": "struck",
+   "lt": "streikavęs"
+  }
+ },
+ {
+  "id": "b1:919",
+  "infinitive": {
+   "en": "swear",
+   "lt": "keiktis • prisiekti"
+  },
+  "present": {
+   "en": "I swear · he swears",
+   "lt": "aš keikiuosi · jis keikiasi"
+  },
+  "continuous": {
+   "en": "he is swearing",
+   "lt": "jis dabar keikiasi"
+  },
+  "past": {
+   "en": "he swore",
+   "lt": "jis keikėsi"
+  },
+  "perfect": {
+   "en": "he has sworn",
+   "lt": "jis yra keikęsis"
+  },
+  "future": {
+   "en": "he will swear",
+   "lt": "jis keiksis"
+  },
+  "participle": {
+   "en": "sworn",
+   "lt": "keikęsis"
+  }
+ },
+ {
+  "id": "a2:466",
+  "infinitive": {
+   "en": "sweep",
+   "lt": "šluoti"
+  },
+  "present": {
+   "en": "I sweep · he sweeps",
+   "lt": "aš šluoju · jis šluoja"
+  },
+  "continuous": {
+   "en": "he is sweeping",
+   "lt": "jis dabar šluoja"
+  },
+  "past": {
+   "en": "he swept",
+   "lt": "jis šlavė"
+  },
+  "perfect": {
+   "en": "he has swept",
+   "lt": "jis yra šlavęs"
+  },
+  "future": {
+   "en": "he will sweep",
+   "lt": "jis šluos"
+  },
+  "participle": {
+   "en": "swept",
+   "lt": "šluotas"
+  }
+ },
+ {
+  "id": "b1:2553",
+  "infinitive": {
+   "en": "swell",
+   "lt": "tinti • patinti"
+  },
+  "present": {
+   "en": "it swells",
+   "lt": "tai tinsta"
+  },
+  "continuous": {
+   "en": "it is swelling",
+   "lt": "tai dabar tinsta"
+  },
+  "past": {
+   "en": "it swelled",
+   "lt": "tai tino"
+  },
+  "perfect": {
+   "en": "it has swollen / swelled",
+   "lt": "tai yra tinę"
+  },
+  "future": {
+   "en": "it will swell",
+   "lt": "tai tins"
+  },
+  "participle": {
+   "en": "swollen / swelled",
+   "lt": "tinęs"
+  }
+ },
+ {
+  "id": "a1:531",
+  "infinitive": {
+   "en": "swim",
+   "lt": "plaukti • plaukioti"
+  },
+  "present": {
+   "en": "I swim · he swims",
+   "lt": "aš plaukiu · jis plaukia"
+  },
+  "continuous": {
+   "en": "he is swimming",
+   "lt": "jis dabar plaukia"
+  },
+  "past": {
+   "en": "he swam",
+   "lt": "jis plaukė"
+  },
+  "perfect": {
+   "en": "he has swum",
+   "lt": "jis yra plaukęs"
+  },
+  "future": {
+   "en": "he will swim",
+   "lt": "jis plauks"
+  },
+  "participle": {
+   "en": "swum",
+   "lt": "plaukęs"
+  }
+ },
+ {
+  "id": "a2:1211",
+  "infinitive": {
+   "en": "swing",
+   "lt": "sūpuotis • siūbuoti"
+  },
+  "present": {
+   "en": "I swing · he swings",
+   "lt": "aš sūpuojuosi · jis sūpuojasi"
+  },
+  "continuous": {
+   "en": "he is swinging",
+   "lt": "jis dabar sūpuojasi"
+  },
+  "past": {
+   "en": "he swung",
+   "lt": "jis sūpavosi"
+  },
+  "perfect": {
+   "en": "he has swung",
+   "lt": "jis yra sūpavęsis"
+  },
+  "future": {
+   "en": "he will swing",
+   "lt": "jis sūpuosis"
+  },
+  "participle": {
+   "en": "swung",
+   "lt": "sūpavęsis"
+  }
+ },
+ {
+  "id": "a1:435",
+  "infinitive": {
+   "en": "take",
+   "lt": "imti • paimti"
+  },
+  "present": {
+   "en": "I take · he takes",
+   "lt": "aš imu · jis ima"
+  },
+  "continuous": {
+   "en": "he is taking",
+   "lt": "jis dabar ima"
+  },
+  "past": {
+   "en": "he took",
+   "lt": "jis ėmė"
+  },
+  "perfect": {
+   "en": "he has taken",
+   "lt": "jis yra ėmęs"
+  },
+  "future": {
+   "en": "he will take",
+   "lt": "jis ims"
+  },
+  "participle": {
+   "en": "taken",
+   "lt": "imtas"
+  }
+ },
+ {
+  "id": "a2:874",
+  "infinitive": {
+   "en": "teach",
+   "lt": "mokyti"
+  },
+  "present": {
+   "en": "I teach · he teaches",
+   "lt": "aš mokau · jis moko"
+  },
+  "continuous": {
+   "en": "he is teaching",
+   "lt": "jis dabar moko"
+  },
+  "past": {
+   "en": "he taught",
+   "lt": "jis mokė"
+  },
+  "perfect": {
+   "en": "he has taught",
+   "lt": "jis yra mokęs"
+  },
+  "future": {
+   "en": "he will teach",
+   "lt": "jis mokys"
+  },
+  "participle": {
+   "en": "taught",
+   "lt": "mokytas"
+  }
+ },
+ {
+  "id": "b1:2275",
+  "infinitive": {
+   "en": "tear",
+   "lt": "plėšti • suplėšyti"
+  },
+  "present": {
+   "en": "I tear · he tears",
+   "lt": "aš plėšiu · jis plėšia"
+  },
+  "continuous": {
+   "en": "he is tearing",
+   "lt": "jis dabar plėšia"
+  },
+  "past": {
+   "en": "he tore",
+   "lt": "jis plėšė"
+  },
+  "perfect": {
+   "en": "he has torn",
+   "lt": "jis yra plėšęs"
+  },
+  "future": {
+   "en": "he will tear",
+   "lt": "jis plėš"
+  },
+  "participle": {
+   "en": "torn",
+   "lt": "plėštas"
+  }
+ },
+ {
+  "id": "a2:433",
+  "infinitive": {
+   "en": "tell",
+   "lt": "pasakoti • pasakyti"
+  },
+  "present": {
+   "en": "I tell · he tells",
+   "lt": "aš pasakoju · jis pasakoja"
+  },
+  "continuous": {
+   "en": "he is telling",
+   "lt": "jis dabar pasakoja"
+  },
+  "past": {
+   "en": "he told",
+   "lt": "jis pasakojo"
+  },
+  "perfect": {
+   "en": "he has told",
+   "lt": "jis yra pasakojęs"
+  },
+  "future": {
+   "en": "he will tell",
+   "lt": "jis pasakos"
+  },
+  "participle": {
+   "en": "told",
+   "lt": "pasakotas"
+  }
+ },
+ {
+  "id": "a1:133",
+  "infinitive": {
+   "en": "think",
+   "lt": "galvoti • manyti"
+  },
+  "present": {
+   "en": "I think · he thinks",
+   "lt": "aš galvoju · jis galvoja"
+  },
+  "continuous": {
+   "en": "he is thinking",
+   "lt": "jis dabar galvoja"
+  },
+  "past": {
+   "en": "he thought",
+   "lt": "jis galvojo"
+  },
+  "perfect": {
+   "en": "he has thought",
+   "lt": "jis yra galvojęs"
+  },
+  "future": {
+   "en": "he will think",
+   "lt": "jis galvos"
+  },
+  "participle": {
+   "en": "thought",
+   "lt": "galvojęs"
+  }
+ },
+ {
+  "id": "a2:1578",
+  "infinitive": {
+   "en": "throw",
+   "lt": "mesti"
+  },
+  "present": {
+   "en": "I throw · he throws",
+   "lt": "aš metu · jis meta"
+  },
+  "continuous": {
+   "en": "he is throwing",
+   "lt": "jis dabar meta"
+  },
+  "past": {
+   "en": "he threw",
+   "lt": "jis metė"
+  },
+  "perfect": {
+   "en": "he has thrown",
+   "lt": "jis yra metęs"
+  },
+  "future": {
+   "en": "he will throw",
+   "lt": "jis mes"
+  },
+  "participle": {
+   "en": "thrown",
+   "lt": "mestas"
+  }
+ },
+ {
+  "id": "c1:520",
+  "infinitive": {
+   "en": "undertake",
+   "lt": "imtis • įsipareigoti"
+  },
+  "present": {
+   "en": "I undertake · he undertakes",
+   "lt": "aš imuosi · jis imasi"
+  },
+  "continuous": {
+   "en": "he is undertaking",
+   "lt": "jis dabar imasi"
+  },
+  "past": {
+   "en": "he undertook",
+   "lt": "jis ėmėsi"
+  },
+  "perfect": {
+   "en": "he has undertaken",
+   "lt": "jis yra ėmęsis"
+  },
+  "future": {
+   "en": "he will undertake",
+   "lt": "jis imsis"
+  },
+  "participle": {
+   "en": "undertaken",
+   "lt": "ėmęsis"
+  }
+ },
+ {
+  "id": "a1:621",
+  "infinitive": {
+   "en": "understand",
+   "lt": "suprasti"
+  },
+  "present": {
+   "en": "I understand · he understands",
+   "lt": "aš suprantu · jis supranta"
+  },
+  "continuous": {
+   "en": "",
+   "lt": ""
+  },
+  "past": {
+   "en": "he understood",
+   "lt": "jis suprato"
+  },
+  "perfect": {
+   "en": "he has understood",
+   "lt": "jis yra supratęs"
+  },
+  "future": {
+   "en": "he will understand",
+   "lt": "jis supras"
+  },
+  "participle": {
+   "en": "understood",
+   "lt": "suprastas"
+  }
+ },
+ {
+  "id": "a2:1563",
+  "infinitive": {
+   "en": "wake",
+   "lt": "žadinti • pabusti"
+  },
+  "present": {
+   "en": "I wake · he wakes",
+   "lt": "aš žadinu · jis žadina"
+  },
+  "continuous": {
+   "en": "he is waking",
+   "lt": "jis dabar žadina"
+  },
+  "past": {
+   "en": "he woke",
+   "lt": "jis žadino"
+  },
+  "perfect": {
+   "en": "he has woken",
+   "lt": "jis yra žadinęs"
+  },
+  "future": {
+   "en": "he will wake",
+   "lt": "jis žadins"
+  },
+  "participle": {
+   "en": "woken",
+   "lt": "žadintas"
+  }
+ },
+ {
+  "id": "b1:3377",
+  "infinitive": {
+   "en": "wear",
+   "lt": "dėvėti • vilkėti"
+  },
+  "present": {
+   "en": "I wear · he wears",
+   "lt": "aš dėviu · jis dėvi"
+  },
+  "continuous": {
+   "en": "he is wearing",
+   "lt": "jis dabar dėvi"
+  },
+  "past": {
+   "en": "he wore",
+   "lt": "jis dėvėjo"
+  },
+  "perfect": {
+   "en": "he has worn",
+   "lt": "jis yra dėvėjęs"
+  },
+  "future": {
+   "en": "he will wear",
+   "lt": "jis dėvės"
+  },
+  "participle": {
+   "en": "worn",
+   "lt": "dėvėtas"
+  }
+ },
+ {
+  "id": "b2:2035",
+  "infinitive": {
+   "en": "weave",
+   "lt": "austi"
+  },
+  "present": {
+   "en": "I weave · he weaves",
+   "lt": "aš audžiu · jis audžia"
+  },
+  "continuous": {
+   "en": "he is weaving",
+   "lt": "jis dabar audžia"
+  },
+  "past": {
+   "en": "he wove",
+   "lt": "jis audė"
+  },
+  "perfect": {
+   "en": "he has woven",
+   "lt": "jis yra audęs"
+  },
+  "future": {
+   "en": "he will weave",
+   "lt": "jis aus"
+  },
+  "participle": {
+   "en": "woven",
+   "lt": "austas"
+  }
+ },
+ {
+  "id": "a2:591",
+  "infinitive": {
+   "en": "win",
+   "lt": "laimėti • nugalėti"
+  },
+  "present": {
+   "en": "I win · he wins",
+   "lt": "aš laimiu · jis laimi"
+  },
+  "continuous": {
+   "en": "he is winning",
+   "lt": "jis dabar laimi"
+  },
+  "past": {
+   "en": "he won",
+   "lt": "jis laimėjo"
+  },
+  "perfect": {
+   "en": "he has won",
+   "lt": "jis yra laimėjęs"
+  },
+  "future": {
+   "en": "he will win",
+   "lt": "jis laimės"
+  },
+  "participle": {
+   "en": "won",
+   "lt": "laimėtas"
+  }
+ },
+ {
+  "id": "b1:2466",
+  "infinitive": {
+   "en": "wind",
+   "lt": "vynioti • vyti"
+  },
+  "present": {
+   "en": "I wind · he winds",
+   "lt": "aš vynioju · jis vynioja"
+  },
+  "continuous": {
+   "en": "he is winding",
+   "lt": "jis dabar vynioja"
+  },
+  "past": {
+   "en": "he wound",
+   "lt": "jis vyniojo"
+  },
+  "perfect": {
+   "en": "he has wound",
+   "lt": "jis yra vyniojęs"
+  },
+  "future": {
+   "en": "he will wind",
+   "lt": "jis vynios"
+  },
+  "participle": {
+   "en": "wound",
+   "lt": "vyniotas"
+  }
+ },
+ {
+  "id": "b1:3361",
+  "infinitive": {
+   "en": "withdraw",
+   "lt": "išimti • atsiimti"
+  },
+  "present": {
+   "en": "I withdraw · he withdraws",
+   "lt": "aš išimu · jis išima"
+  },
+  "continuous": {
+   "en": "he is withdrawing",
+   "lt": "jis dabar išima"
+  },
+  "past": {
+   "en": "he withdrew",
+   "lt": "jis išėmė"
+  },
+  "perfect": {
+   "en": "he has withdrawn",
+   "lt": "jis yra išėmęs"
+  },
+  "future": {
+   "en": "he will withdraw",
+   "lt": "jis išims"
+  },
+  "participle": {
+   "en": "withdrawn",
+   "lt": "išimtas"
+  }
+ },
+ {
+  "id": "c1:525",
+  "infinitive": {
+   "en": "withhold",
+   "lt": "nutylėti • sulaikyti"
+  },
+  "present": {
+   "en": "I withhold · he withholds",
+   "lt": "aš nutyliu · jis nutyli"
+  },
+  "continuous": {
+   "en": "he is withholding",
+   "lt": "jis dabar nutyli"
+  },
+  "past": {
+   "en": "he withheld",
+   "lt": "jis nutylėjo"
+  },
+  "perfect": {
+   "en": "he has withheld",
+   "lt": "jis yra nutylėjęs"
+  },
+  "future": {
+   "en": "he will withhold",
+   "lt": "jis nutylės"
+  },
+  "participle": {
+   "en": "withheld",
+   "lt": "nutylėtas"
+  }
+ },
+ {
+  "id": "b2:2711",
+  "infinitive": {
+   "en": "withstand",
+   "lt": "ištverti • atlaikyti"
+  },
+  "present": {
+   "en": "I withstand · he withstands",
+   "lt": "aš ištveriu · jis ištveria"
+  },
+  "continuous": {
+   "en": "he is withstanding",
+   "lt": "jis dabar ištveria"
+  },
+  "past": {
+   "en": "he withstood",
+   "lt": "jis ištvėrė"
+  },
+  "perfect": {
+   "en": "he has withstood",
+   "lt": "jis yra ištvėręs"
+  },
+  "future": {
+   "en": "he will withstand",
+   "lt": "jis ištvers"
+  },
+  "participle": {
+   "en": "withstood",
+   "lt": "ištvertas"
+  }
+ },
+ {
+  "id": "a1:524",
+  "infinitive": {
+   "en": "write",
+   "lt": "rašyti"
+  },
+  "present": {
+   "en": "I write · he writes",
+   "lt": "aš rašau · jis rašo"
+  },
+  "continuous": {
+   "en": "he is writing",
+   "lt": "jis dabar rašo"
+  },
+  "past": {
+   "en": "he wrote",
+   "lt": "jis rašė"
+  },
+  "perfect": {
+   "en": "he has written",
+   "lt": "jis yra rašęs"
+  },
+  "future": {
+   "en": "he will write",
+   "lt": "jis rašys"
+  },
+  "participle": {
+   "en": "written",
+   "lt": "rašytas"
+  }
+ },
+ {
+  "id": "a1:36",
+  "infinitive": {
+   "en": "answer",
+   "lt": "atsakyti"
+  },
+  "present": {
+   "en": "I answer · he answers",
+   "lt": "aš atsakau · jis atsako"
+  },
+  "continuous": {
+   "en": "he is answering",
+   "lt": "jis dabar atsako"
+  },
+  "past": {
+   "en": "he answered",
+   "lt": "jis atsakė"
+  },
+  "perfect": {
+   "en": "he has answered",
+   "lt": "jis yra atsakęs"
+  },
+  "future": {
+   "en": "he will answer",
+   "lt": "jis atsakys"
+  },
+  "participle": {
+   "en": "answered",
+   "lt": "atsakytas"
+  }
+ },
+ {
+  "id": "a1:28",
+  "infinitive": {
+   "en": "arrive",
+   "lt": "atvykti"
+  },
+  "present": {
+   "en": "I arrive · he arrives",
+   "lt": "aš atvykstu · jis atvyksta"
+  },
+  "continuous": {
+   "en": "he is arriving",
+   "lt": "jis dabar atvyksta"
+  },
+  "past": {
+   "en": "he arrived",
+   "lt": "jis atvyko"
+  },
+  "perfect": {
+   "en": "he has arrived",
+   "lt": "jis yra atvykęs"
+  },
+  "future": {
+   "en": "he will arrive",
+   "lt": "jis atvyks"
+  },
+  "participle": {
+   "en": "arrived",
+   "lt": "atvykęs"
+  }
+ },
+ {
+  "id": "a1:197",
+  "infinitive": {
+   "en": "ask",
+   "lt": "klausti"
+  },
+  "present": {
+   "en": "I ask · he asks",
+   "lt": "aš klausiu · jis klausia"
+  },
+  "continuous": {
+   "en": "he is asking",
+   "lt": "jis dabar klausia"
+  },
+  "past": {
+   "en": "he asked",
+   "lt": "jis klausė"
+  },
+  "perfect": {
+   "en": "he has asked",
+   "lt": "jis yra klausęs"
+  },
+  "future": {
+   "en": "he will ask",
+   "lt": "jis klaus"
+  },
+  "participle": {
+   "en": "asked",
+   "lt": "klaustas"
+  }
+ },
+ {
+  "id": "a1:242",
+  "infinitive": {
+   "en": "believe",
+   "lt": "tikėti"
+  },
+  "present": {
+   "en": "I believe · he believes",
+   "lt": "aš tikiu · jis tiki"
+  },
+  "continuous": {
+   "en": "",
+   "lt": ""
+  },
+  "past": {
+   "en": "he believed",
+   "lt": "jis tikėjo"
+  },
+  "perfect": {
+   "en": "he has believed",
+   "lt": "jis yra tikėjęs"
+  },
+  "future": {
+   "en": "he will believe",
+   "lt": "jis tikės"
+  },
+  "participle": {
+   "en": "believed",
+   "lt": "tikėjęs"
+  }
+ },
+ {
+  "id": "a1:47",
+  "infinitive": {
+   "en": "breathe",
+   "lt": "kvėpuoti"
+  },
+  "present": {
+   "en": "I breathe · he breathes",
+   "lt": "aš kvėpuoju · jis kvėpuoja"
+  },
+  "continuous": {
+   "en": "he is breathing",
+   "lt": "jis dabar kvėpuoja"
+  },
+  "past": {
+   "en": "he breathed",
+   "lt": "jis kvėpavo"
+  },
+  "perfect": {
+   "en": "he has breathed",
+   "lt": "jis yra kvėpavęs"
+  },
+  "future": {
+   "en": "he will breathe",
+   "lt": "jis kvėpuos"
+  },
+  "participle": {
+   "en": "breathed",
+   "lt": "kvėpavęs"
+  }
+ },
+ {
+  "id": "a1:16",
+  "infinitive": {
+   "en": "call",
+   "lt": "skambinti • vadinti"
+  },
+  "present": {
+   "en": "I call · he calls",
+   "lt": "aš skambinu · jis skambina"
+  },
+  "continuous": {
+   "en": "he is calling",
+   "lt": "jis dabar skambina"
+  },
+  "past": {
+   "en": "he called",
+   "lt": "jis skambino"
+  },
+  "perfect": {
+   "en": "he has called",
+   "lt": "jis yra skambinęs"
+  },
+  "future": {
+   "en": "he will call",
+   "lt": "jis skambins"
+  },
+  "participle": {
+   "en": "called",
+   "lt": "skambinęs"
+  }
+ },
+ {
+  "id": "a2:11",
+  "infinitive": {
+   "en": "cancel",
+   "lt": "atšaukti"
+  },
+  "present": {
+   "en": "I cancel · he cancels",
+   "lt": "aš atšaukiu · jis atšaukia"
+  },
+  "continuous": {
+   "en": "he is cancelling",
+   "lt": "jis dabar atšaukia"
+  },
+  "past": {
+   "en": "he cancelled",
+   "lt": "jis atšaukė"
+  },
+  "perfect": {
+   "en": "he has cancelled",
+   "lt": "jis yra atšaukęs"
+  },
+  "future": {
+   "en": "he will cancel",
+   "lt": "jis atšauks"
+  },
+  "participle": {
+   "en": "cancelled",
+   "lt": "atšauktas"
+  }
+ },
+ {
+  "id": "a2:1456",
+  "infinitive": {
+   "en": "carry",
+   "lt": "nešti"
+  },
+  "present": {
+   "en": "I carry · he carries",
+   "lt": "aš nešu · jis neša"
+  },
+  "continuous": {
+   "en": "he is carrying",
+   "lt": "jis dabar neša"
+  },
+  "past": {
+   "en": "he carried",
+   "lt": "jis nešė"
+  },
+  "perfect": {
+   "en": "he has carried",
+   "lt": "jis yra nešęs"
+  },
+  "future": {
+   "en": "he will carry",
+   "lt": "jis neš"
+  },
+  "participle": {
+   "en": "carried",
+   "lt": "neštas"
+  }
+ },
+ {
+  "id": "a1:487",
+  "infinitive": {
+   "en": "clean",
+   "lt": "valyti"
+  },
+  "present": {
+   "en": "I clean · he cleans",
+   "lt": "aš valau · jis valo"
+  },
+  "continuous": {
+   "en": "he is cleaning",
+   "lt": "jis dabar valo"
+  },
+  "past": {
+   "en": "he cleaned",
+   "lt": "jis valė"
+  },
+  "perfect": {
+   "en": "he has cleaned",
+   "lt": "jis yra valęs"
+  },
+  "future": {
+   "en": "he will clean",
+   "lt": "jis valys"
+  },
+  "participle": {
+   "en": "cleaned",
+   "lt": "valytas"
+  }
+ },
+ {
+  "id": "a2:1228",
+  "infinitive": {
+   "en": "close",
+   "lt": "uždaryti"
+  },
+  "present": {
+   "en": "I close · he closes",
+   "lt": "aš uždarau · jis uždaro"
+  },
+  "continuous": {
+   "en": "he is closing",
+   "lt": "jis dabar uždaro"
+  },
+  "past": {
+   "en": "he closed",
+   "lt": "jis uždarė"
+  },
+  "perfect": {
+   "en": "he has closed",
+   "lt": "jis yra uždaręs"
+  },
+  "future": {
+   "en": "he will close",
+   "lt": "jis uždarys"
+  },
+  "participle": {
+   "en": "closed",
+   "lt": "uždarytas"
+  }
+ },
+ {
+  "id": "a1:317",
+  "infinitive": {
+   "en": "cook",
+   "lt": "gaminti (maistą)"
+  },
+  "present": {
+   "en": "I cook · he cooks",
+   "lt": "aš gaminu · jis gamina"
+  },
+  "continuous": {
+   "en": "he is cooking",
+   "lt": "jis dabar gamina"
+  },
+  "past": {
+   "en": "he cooked",
+   "lt": "jis gamino"
+  },
+  "perfect": {
+   "en": "he has cooked",
+   "lt": "jis yra gaminęs"
+  },
+  "future": {
+   "en": "he will cook",
+   "lt": "jis gamins"
+  },
+  "participle": {
+   "en": "cooked",
+   "lt": "gamintas"
+  }
+ },
+ {
+  "id": "a1:650",
+  "infinitive": {
+   "en": "cry",
+   "lt": "verkti"
+  },
+  "present": {
+   "en": "I cry · he cries",
+   "lt": "aš verkiu · jis verkia"
+  },
+  "continuous": {
+   "en": "he is crying",
+   "lt": "jis dabar verkia"
+  },
+  "past": {
+   "en": "he cried",
+   "lt": "jis verkė"
+  },
+  "perfect": {
+   "en": "he has cried",
+   "lt": "jis yra verkęs"
+  },
+  "future": {
+   "en": "he will cry",
+   "lt": "jis verks"
+  },
+  "participle": {
+   "en": "cried",
+   "lt": "verkęs"
+  }
+ },
+ {
+  "id": "a1:588",
+  "infinitive": {
+   "en": "dance",
+   "lt": "šokti"
+  },
+  "present": {
+   "en": "I dance · he dances",
+   "lt": "aš šoku · jis šoka"
+  },
+  "continuous": {
+   "en": "he is dancing",
+   "lt": "jis dabar šoka"
+  },
+  "past": {
+   "en": "he danced",
+   "lt": "jis šoko"
+  },
+  "perfect": {
+   "en": "he has danced",
+   "lt": "jis yra šokęs"
+  },
+  "future": {
+   "en": "he will dance",
+   "lt": "jis šoks"
+  },
+  "participle": {
+   "en": "danced",
+   "lt": "šokęs"
+  }
+ },
+ {
+  "id": "a2:1380",
+  "infinitive": {
+   "en": "die",
+   "lt": "mirti"
+  },
+  "present": {
+   "en": "I die · he dies",
+   "lt": "aš mirštu · jis miršta"
+  },
+  "continuous": {
+   "en": "he is dying",
+   "lt": "jis dabar miršta"
+  },
+  "past": {
+   "en": "he died",
+   "lt": "jis mirė"
+  },
+  "perfect": {
+   "en": "he has died",
+   "lt": "jis yra miręs"
+  },
+  "future": {
+   "en": "he will die",
+   "lt": "jis mirs"
+  },
+  "participle": {
+   "en": "died",
+   "lt": "miręs"
+  }
+ },
+ {
+  "id": "a1:257",
+  "infinitive": {
+   "en": "greet",
+   "lt": "sveikinti"
+  },
+  "present": {
+   "en": "I greet · he greets",
+   "lt": "aš sveikinu · jis sveikina"
+  },
+  "continuous": {
+   "en": "he is greeting",
+   "lt": "jis dabar sveikina"
+  },
+  "past": {
+   "en": "he greeted",
+   "lt": "jis sveikino"
+  },
+  "perfect": {
+   "en": "he has greeted",
+   "lt": "jis yra sveikinęs"
+  },
+  "future": {
+   "en": "he will greet",
+   "lt": "jis sveikins"
+  },
+  "participle": {
+   "en": "greeted",
+   "lt": "sveikintas"
+  }
+ },
+ {
+  "id": "a1:277",
+  "infinitive": {
+   "en": "help",
+   "lt": "padėti"
+  },
+  "present": {
+   "en": "I help · he helps",
+   "lt": "aš padedu · jis padeda"
+  },
+  "continuous": {
+   "en": "he is helping",
+   "lt": "jis dabar padeda"
+  },
+  "past": {
+   "en": "he helped",
+   "lt": "jis padėjo"
+  },
+  "perfect": {
+   "en": "he has helped",
+   "lt": "jis yra padėjęs"
+  },
+  "future": {
+   "en": "he will help",
+   "lt": "jis padės"
+  },
+  "participle": {
+   "en": "helped",
+   "lt": "padėjęs"
+  }
+ },
+ {
+  "id": "a1:321",
+  "infinitive": {
+   "en": "kiss",
+   "lt": "bučiuoti"
+  },
+  "present": {
+   "en": "I kiss · he kisses",
+   "lt": "aš bučiuoju · jis bučiuoja"
+  },
+  "continuous": {
+   "en": "he is kissing",
+   "lt": "jis dabar bučiuoja"
+  },
+  "past": {
+   "en": "he kissed",
+   "lt": "jis bučiavo"
+  },
+  "perfect": {
+   "en": "he has kissed",
+   "lt": "jis yra bučiavęs"
+  },
+  "future": {
+   "en": "he will kiss",
+   "lt": "jis bučiuos"
+  },
+  "participle": {
+   "en": "kissed",
+   "lt": "bučiuotas"
+  }
+ },
+ {
+  "id": "a1:323",
+  "infinitive": {
+   "en": "laugh",
+   "lt": "juoktis"
+  },
+  "present": {
+   "en": "I laugh · he laughs",
+   "lt": "aš juokiuosi · jis juokiasi"
+  },
+  "continuous": {
+   "en": "he is laughing",
+   "lt": "jis dabar juokiasi"
+  },
+  "past": {
+   "en": "he laughed",
+   "lt": "jis juokėsi"
+  },
+  "perfect": {
+   "en": "he has laughed",
+   "lt": "jis yra juokęsis"
+  },
+  "future": {
+   "en": "he will laugh",
+   "lt": "jis juoksis"
+  },
+  "participle": {
+   "en": "laughed",
+   "lt": "juokęsis"
+  }
+ },
+ {
+  "id": "a1:225",
+  "infinitive": {
+   "en": "like",
+   "lt": "patikti"
+  },
+  "present": {
+   "en": "I like · he likes",
+   "lt": "man patinka · jam patinka"
+  },
+  "continuous": {
+   "en": "",
+   "lt": ""
+  },
+  "past": {
+   "en": "he liked",
+   "lt": "jam patiko"
+  },
+  "perfect": {
+   "en": "he has liked",
+   "lt": "jam yra patikę"
+  },
+  "future": {
+   "en": "he will like",
+   "lt": "jam patiks"
+  },
+  "participle": {
+   "en": "liked",
+   "lt": "patikęs"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "listen",
+   "lt": "klausytis"
+  },
+  "present": {
+   "en": "I listen · he listens",
+   "lt": "aš klausausi · jis klausosi"
+  },
+  "continuous": {
+   "en": "he is listening",
+   "lt": "jis dabar klausosi"
+  },
+  "past": {
+   "en": "he listened",
+   "lt": "jis klausėsi"
+  },
+  "perfect": {
+   "en": "he has listened",
+   "lt": "jis yra klausęsis"
+  },
+  "future": {
+   "en": "he will listen",
+   "lt": "jis klausysis"
+  },
+  "participle": {
+   "en": "listened",
+   "lt": "klausęsis"
+  }
+ },
+ {
+  "id": "a1:360",
+  "infinitive": {
+   "en": "live",
+   "lt": "gyventi"
+  },
+  "present": {
+   "en": "I live · he lives",
+   "lt": "aš gyvenu · jis gyvena"
+  },
+  "continuous": {
+   "en": "he is living",
+   "lt": "jis dabar gyvena"
+  },
+  "past": {
+   "en": "he lived",
+   "lt": "jis gyveno"
+  },
+  "perfect": {
+   "en": "he has lived",
+   "lt": "jis yra gyvenęs"
+  },
+  "future": {
+   "en": "he will live",
+   "lt": "jis gyvens"
+  },
+  "participle": {
+   "en": "lived",
+   "lt": "gyvenęs"
+  }
+ },
+ {
+  "id": "a1:510",
+  "infinitive": {
+   "en": "look",
+   "lt": "žiūrėti"
+  },
+  "present": {
+   "en": "I look · he looks",
+   "lt": "aš žiūriu · jis žiūri"
+  },
+  "continuous": {
+   "en": "he is looking",
+   "lt": "jis dabar žiūri"
+  },
+  "past": {
+   "en": "he looked",
+   "lt": "jis žiūrėjo"
+  },
+  "perfect": {
+   "en": "he has looked",
+   "lt": "jis yra žiūrėjęs"
+  },
+  "future": {
+   "en": "he will look",
+   "lt": "jis žiūrės"
+  },
+  "participle": {
+   "en": "looked",
+   "lt": "žiūrėjęs"
+  }
+ },
+ {
+  "id": "a1:375",
+  "infinitive": {
+   "en": "love",
+   "lt": "mylėti"
+  },
+  "present": {
+   "en": "I love · he loves",
+   "lt": "aš myliu · jis myli"
+  },
+  "continuous": {
+   "en": "",
+   "lt": ""
+  },
+  "past": {
+   "en": "he loved",
+   "lt": "jis mylėjo"
+  },
+  "perfect": {
+   "en": "he has loved",
+   "lt": "jis yra mylėjęs"
+  },
+  "future": {
+   "en": "he will love",
+   "lt": "jis mylės"
+  },
+  "participle": {
+   "en": "loved",
+   "lt": "mylėtas"
+  }
+ },
+ {
+  "id": "a1:106",
+  "infinitive": {
+   "en": "need",
+   "lt": "reikėti"
+  },
+  "present": {
+   "en": "I need · he needs",
+   "lt": "man reikia · jam reikia"
+  },
+  "continuous": {
+   "en": "",
+   "lt": ""
+  },
+  "past": {
+   "en": "he needed",
+   "lt": "jam reikėjo"
+  },
+  "perfect": {
+   "en": "he has needed",
+   "lt": "jam yra reikėję"
+  },
+  "future": {
+   "en": "he will need",
+   "lt": "jam reikės"
+  },
+  "participle": {
+   "en": "needed",
+   "lt": "reikėjęs"
+  }
+ },
+ {
+  "id": "a1:460",
+  "infinitive": {
+   "en": "open",
+   "lt": "atidaryti"
+  },
+  "present": {
+   "en": "I open · he opens",
+   "lt": "aš atidarau · jis atidaro"
+  },
+  "continuous": {
+   "en": "he is opening",
+   "lt": "jis dabar atidaro"
+  },
+  "past": {
+   "en": "he opened",
+   "lt": "jis atidarė"
+  },
+  "perfect": {
+   "en": "he has opened",
+   "lt": "jis yra atidaręs"
+  },
+  "future": {
+   "en": "he will open",
+   "lt": "jis atidarys"
+  },
+  "participle": {
+   "en": "opened",
+   "lt": "atidarytas"
+  }
+ },
+ {
+  "id": "a1:391",
+  "infinitive": {
+   "en": "paint",
+   "lt": "tapyti • dažyti"
+  },
+  "present": {
+   "en": "I paint · he paints",
+   "lt": "aš tapau · jis tapo"
+  },
+  "continuous": {
+   "en": "he is painting",
+   "lt": "jis dabar tapo"
+  },
+  "past": {
+   "en": "he painted",
+   "lt": "jis tapė"
+  },
+  "perfect": {
+   "en": "he has painted",
+   "lt": "jis yra tapęs"
+  },
+  "future": {
+   "en": "he will paint",
+   "lt": "jis tapys"
+  },
+  "participle": {
+   "en": "painted",
+   "lt": "tapytas"
+  }
+ },
+ {
+  "id": "a2:1700",
+  "infinitive": {
+   "en": "plan",
+   "lt": "planuoti"
+  },
+  "present": {
+   "en": "I plan · he plans",
+   "lt": "aš planuoju · jis planuoja"
+  },
+  "continuous": {
+   "en": "he is planning",
+   "lt": "jis dabar planuoja"
+  },
+  "past": {
+   "en": "he planned",
+   "lt": "jis planavo"
+  },
+  "perfect": {
+   "en": "he has planned",
+   "lt": "jis yra planavęs"
+  },
+  "future": {
+   "en": "he will plan",
+   "lt": "jis planuos"
+  },
+  "participle": {
+   "en": "planned",
+   "lt": "planuotas"
+  }
+ },
+ {
+  "id": "a1:572",
+  "infinitive": {
+   "en": "play",
+   "lt": "žaisti • groti"
+  },
+  "present": {
+   "en": "I play · he plays",
+   "lt": "aš žaidžiu · jis žaidžia"
+  },
+  "continuous": {
+   "en": "he is playing",
+   "lt": "jis dabar žaidžia"
+  },
+  "past": {
+   "en": "he played",
+   "lt": "jis žaidė"
+  },
+  "perfect": {
+   "en": "he has played",
+   "lt": "jis yra žaidęs"
+  },
+  "future": {
+   "en": "he will play",
+   "lt": "jis žais"
+  },
+  "participle": {
+   "en": "played",
+   "lt": "žaistas"
+  }
+ },
+ {
+  "id": "a2:1481",
+  "infinitive": {
+   "en": "practise",
+   "lt": "lavintis • treniruotis"
+  },
+  "present": {
+   "en": "I practise · he practises",
+   "lt": "aš lavinuosi · jis lavinasi"
+  },
+  "continuous": {
+   "en": "he is practising",
+   "lt": "jis dabar lavinasi"
+  },
+  "past": {
+   "en": "he practised",
+   "lt": "jis lavinosi"
+  },
+  "perfect": {
+   "en": "he has practised",
+   "lt": "jis yra lavinęsis"
+  },
+  "future": {
+   "en": "he will practise",
+   "lt": "jis lavinsis"
+  },
+  "participle": {
+   "en": "practised",
+   "lt": "lavinęsis"
+  }
+ },
+ {
+  "id": "a1:495",
+  "infinitive": {
+   "en": "rain",
+   "lt": "lyti"
+  },
+  "present": {
+   "en": "it rains",
+   "lt": "lyja"
+  },
+  "continuous": {
+   "en": "it is raining",
+   "lt": "dabar lyja"
+  },
+  "past": {
+   "en": "it rained",
+   "lt": "lijo"
+  },
+  "perfect": {
+   "en": "it has rained",
+   "lt": "yra liję"
+  },
+  "future": {
+   "en": "it will rain",
+   "lt": "lis"
+  },
+  "participle": {
+   "en": "rained",
+   "lt": "lijęs"
+  }
+ },
+ {
+  "id": "a1:322",
+  "infinitive": {
+   "en": "smile",
+   "lt": "šypsotis"
+  },
+  "present": {
+   "en": "I smile · he smiles",
+   "lt": "aš šypsausi · jis šypsosi"
+  },
+  "continuous": {
+   "en": "he is smiling",
+   "lt": "jis dabar šypsosi"
+  },
+  "past": {
+   "en": "he smiled",
+   "lt": "jis šypsojosi"
+  },
+  "perfect": {
+   "en": "he has smiled",
+   "lt": "jis yra šypsojęsis"
+  },
+  "future": {
+   "en": "he will smile",
+   "lt": "jis šypsosis"
+  },
+  "participle": {
+   "en": "smiled",
+   "lt": "šypsojęsis"
+  }
+ },
+ {
+  "id": "a1:490",
+  "infinitive": {
+   "en": "smoke",
+   "lt": "rūkyti"
+  },
+  "present": {
+   "en": "I smoke · he smokes",
+   "lt": "aš rūkau · jis rūko"
+  },
+  "continuous": {
+   "en": "he is smoking",
+   "lt": "jis dabar rūko"
+  },
+  "past": {
+   "en": "he smoked",
+   "lt": "jis rūkė"
+  },
+  "perfect": {
+   "en": "he has smoked",
+   "lt": "jis yra rūkęs"
+  },
+  "future": {
+   "en": "he will smoke",
+   "lt": "jis rūkys"
+  },
+  "participle": {
+   "en": "smoked",
+   "lt": "rūkytas"
+  }
+ },
+ {
+  "id": "a1:518",
+  "infinitive": {
+   "en": "snow",
+   "lt": "snigti"
+  },
+  "present": {
+   "en": "it snows",
+   "lt": "sninga"
+  },
+  "continuous": {
+   "en": "it is snowing",
+   "lt": "dabar sninga"
+  },
+  "past": {
+   "en": "it snowed",
+   "lt": "snigo"
+  },
+  "perfect": {
+   "en": "it has snowed",
+   "lt": "yra snigę"
+  },
+  "future": {
+   "en": "it will snow",
+   "lt": "snigs"
+  },
+  "participle": {
+   "en": "snowed",
+   "lt": "snigęs"
+  }
+ },
+ {
+  "id": "a1:14",
+  "infinitive": {
+   "en": "start",
+   "lt": "pradėti"
+  },
+  "present": {
+   "en": "I start · he starts",
+   "lt": "aš pradedu · jis pradeda"
+  },
+  "continuous": {
+   "en": "he is starting",
+   "lt": "jis dabar pradeda"
+  },
+  "past": {
+   "en": "he started",
+   "lt": "jis pradėjo"
+  },
+  "perfect": {
+   "en": "he has started",
+   "lt": "jis yra pradėjęs"
+  },
+  "future": {
+   "en": "he will start",
+   "lt": "jis pradės"
+  },
+  "participle": {
+   "en": "started",
+   "lt": "pradėtas"
+  }
+ },
+ {
+  "id": "a1:101",
+  "infinitive": {
+   "en": "stay",
+   "lt": "likti • pasilikti"
+  },
+  "present": {
+   "en": "I stay · he stays",
+   "lt": "aš lieku · jis lieka"
+  },
+  "continuous": {
+   "en": "he is staying",
+   "lt": "jis dabar lieka"
+  },
+  "past": {
+   "en": "he stayed",
+   "lt": "jis liko"
+  },
+  "perfect": {
+   "en": "he has stayed",
+   "lt": "jis yra likęs"
+  },
+  "future": {
+   "en": "he will stay",
+   "lt": "jis liks"
+  },
+  "participle": {
+   "en": "stayed",
+   "lt": "likęs"
+  }
+ },
+ {
+  "id": "a1:31",
+  "infinitive": {
+   "en": "stop",
+   "lt": "sustoti • sustabdyti"
+  },
+  "present": {
+   "en": "I stop · he stops",
+   "lt": "aš sustoju · jis sustoja"
+  },
+  "continuous": {
+   "en": "he is stopping",
+   "lt": "jis dabar sustoja"
+  },
+  "past": {
+   "en": "he stopped",
+   "lt": "jis sustojo"
+  },
+  "perfect": {
+   "en": "he has stopped",
+   "lt": "jis yra sustojęs"
+  },
+  "future": {
+   "en": "he will stop",
+   "lt": "jis sustos"
+  },
+  "participle": {
+   "en": "stopped",
+   "lt": "sustojęs"
+  }
+ },
+ {
+  "id": "a2:1405",
+  "infinitive": {
+   "en": "study",
+   "lt": "studijuoti • mokytis"
+  },
+  "present": {
+   "en": "I study · he studies",
+   "lt": "aš studijuoju · jis studijuoja"
+  },
+  "continuous": {
+   "en": "he is studying",
+   "lt": "jis dabar studijuoja"
+  },
+  "past": {
+   "en": "he studied",
+   "lt": "jis studijavo"
+  },
+  "perfect": {
+   "en": "he has studied",
+   "lt": "jis yra studijavęs"
+  },
+  "future": {
+   "en": "he will study",
+   "lt": "jis studijuos"
+  },
+  "participle": {
+   "en": "studied",
+   "lt": "studijuotas"
+  }
+ },
+ {
+  "id": "a1:492",
+  "infinitive": {
+   "en": "talk",
+   "lt": "kalbėti • kalbėtis"
+  },
+  "present": {
+   "en": "I talk · he talks",
+   "lt": "aš kalbu · jis kalba"
+  },
+  "continuous": {
+   "en": "he is talking",
+   "lt": "jis dabar kalba"
+  },
+  "past": {
+   "en": "he talked",
+   "lt": "jis kalbėjo"
+  },
+  "perfect": {
+   "en": "he has talked",
+   "lt": "jis yra kalbėjęs"
+  },
+  "future": {
+   "en": "he will talk",
+   "lt": "jis kalbės"
+  },
+  "participle": {
+   "en": "talked",
+   "lt": "kalbėtas"
+  }
+ },
+ {
+  "id": "a1:515",
+  "infinitive": {
+   "en": "taste",
+   "lt": "ragauti • būti skaniam"
+  },
+  "present": {
+   "en": "I taste · he tastes",
+   "lt": "aš ragauju · jis ragauja"
+  },
+  "continuous": {
+   "en": "he is tasting",
+   "lt": "jis dabar ragauja"
+  },
+  "past": {
+   "en": "he tasted",
+   "lt": "jis ragavo"
+  },
+  "perfect": {
+   "en": "he has tasted",
+   "lt": "jis yra ragavęs"
+  },
+  "future": {
+   "en": "he will taste",
+   "lt": "jis ragaus"
+  },
+  "participle": {
+   "en": "tasted",
+   "lt": "ragautas"
+  }
+ },
+ {
+  "id": "a1:127",
+  "infinitive": {
+   "en": "thank",
+   "lt": "dėkoti"
+  },
+  "present": {
+   "en": "I thank · he thanks",
+   "lt": "aš dėkoju · jis dėkoja"
+  },
+  "continuous": {
+   "en": "he is thanking",
+   "lt": "jis dabar dėkoja"
+  },
+  "past": {
+   "en": "he thanked",
+   "lt": "jis dėkojo"
+  },
+  "perfect": {
+   "en": "he has thanked",
+   "lt": "jis yra dėkojęs"
+  },
+  "future": {
+   "en": "he will thank",
+   "lt": "jis dėkos"
+  },
+  "participle": {
+   "en": "thanked",
+   "lt": "dėkojęs"
+  }
+ },
+ {
+  "id": "a2:1148",
+  "infinitive": {
+   "en": "travel",
+   "lt": "keliauti"
+  },
+  "present": {
+   "en": "I travel · he travels",
+   "lt": "aš keliauju · jis keliauja"
+  },
+  "continuous": {
+   "en": "he is travelling",
+   "lt": "jis dabar keliauja"
+  },
+  "past": {
+   "en": "he travelled",
+   "lt": "jis keliavo"
+  },
+  "perfect": {
+   "en": "he has travelled",
+   "lt": "jis yra keliavęs"
+  },
+  "future": {
+   "en": "he will travel",
+   "lt": "jis keliaus"
+  },
+  "participle": {
+   "en": "travelled",
+   "lt": "keliavęs"
+  }
+ },
+ {
+  "id": "a1:622",
+  "infinitive": {
+   "en": "try",
+   "lt": "bandyti • mėginti"
+  },
+  "present": {
+   "en": "I try · he tries",
+   "lt": "aš bandau · jis bando"
+  },
+  "continuous": {
+   "en": "he is trying",
+   "lt": "jis dabar bando"
+  },
+  "past": {
+   "en": "he tried",
+   "lt": "jis bandė"
+  },
+  "perfect": {
+   "en": "he has tried",
+   "lt": "jis yra bandęs"
+  },
+  "future": {
+   "en": "he will try",
+   "lt": "jis bandys"
+  },
+  "participle": {
+   "en": "tried",
+   "lt": "bandytas"
+  }
+ },
+ {
+  "id": "a1:83",
+  "infinitive": {
+   "en": "use",
+   "lt": "naudoti • vartoti"
+  },
+  "present": {
+   "en": "I use · he uses",
+   "lt": "aš naudoju · jis naudoja"
+  },
+  "continuous": {
+   "en": "he is using",
+   "lt": "jis dabar naudoja"
+  },
+  "past": {
+   "en": "he used",
+   "lt": "jis naudojo"
+  },
+  "perfect": {
+   "en": "he has used",
+   "lt": "jis yra naudojęs"
+  },
+  "future": {
+   "en": "he will use",
+   "lt": "jis naudos"
+  },
+  "participle": {
+   "en": "used",
+   "lt": "naudotas"
+  }
+ },
+ {
+  "id": "a1:89",
+  "infinitive": {
+   "en": "visit",
+   "lt": "lankyti • aplankyti"
+  },
+  "present": {
+   "en": "I visit · he visits",
+   "lt": "aš lankau · jis lanko"
+  },
+  "continuous": {
+   "en": "he is visiting",
+   "lt": "jis dabar lanko"
+  },
+  "past": {
+   "en": "he visited",
+   "lt": "jis lankė"
+  },
+  "perfect": {
+   "en": "he has visited",
+   "lt": "jis yra lankęs"
+  },
+  "future": {
+   "en": "he will visit",
+   "lt": "jis lankys"
+  },
+  "participle": {
+   "en": "visited",
+   "lt": "lankytas"
+  }
+ },
+ {
+  "id": "a1:642",
+  "infinitive": {
+   "en": "wait",
+   "lt": "laukti"
+  },
+  "present": {
+   "en": "I wait · he waits",
+   "lt": "aš laukiu · jis laukia"
+  },
+  "continuous": {
+   "en": "he is waiting",
+   "lt": "jis dabar laukia"
+  },
+  "past": {
+   "en": "he waited",
+   "lt": "jis laukė"
+  },
+  "perfect": {
+   "en": "he has waited",
+   "lt": "jis yra laukęs"
+  },
+  "future": {
+   "en": "he will wait",
+   "lt": "jis lauks"
+  },
+  "participle": {
+   "en": "waited",
+   "lt": "lauktas"
+  }
+ },
+ {
+  "id": "a1:413",
+  "infinitive": {
+   "en": "want",
+   "lt": "norėti"
+  },
+  "present": {
+   "en": "I want · he wants",
+   "lt": "aš noriu · jis nori"
+  },
+  "continuous": {
+   "en": "",
+   "lt": ""
+  },
+  "past": {
+   "en": "he wanted",
+   "lt": "jis norėjo"
+  },
+  "perfect": {
+   "en": "he has wanted",
+   "lt": "jis yra norėjęs"
+  },
+  "future": {
+   "en": "he will want",
+   "lt": "jis norės"
+  },
+  "participle": {
+   "en": "wanted",
+   "lt": "norėtas"
+  }
+ },
+ {
+  "id": "a1:645",
+  "infinitive": {
+   "en": "wash",
+   "lt": "plauti • skalbti"
+  },
+  "present": {
+   "en": "I wash · he washes",
+   "lt": "aš plaunu · jis plauna"
+  },
+  "continuous": {
+   "en": "he is washing",
+   "lt": "jis dabar plauna"
+  },
+  "past": {
+   "en": "he washed",
+   "lt": "jis plovė"
+  },
+  "perfect": {
+   "en": "he has washed",
+   "lt": "jis yra plovęs"
+  },
+  "future": {
+   "en": "he will wash",
+   "lt": "jis plaus"
+  },
+  "participle": {
+   "en": "washed",
+   "lt": "plautas"
+  }
+ },
+ {
+  "id": "a1:43",
+  "infinitive": {
+   "en": "work",
+   "lt": "dirbti"
+  },
+  "present": {
+   "en": "I work · he works",
+   "lt": "aš dirbu · jis dirba"
+  },
+  "continuous": {
+   "en": "he is working",
+   "lt": "jis dabar dirba"
+  },
+  "past": {
+   "en": "he worked",
+   "lt": "jis dirbo"
+  },
+  "perfect": {
+   "en": "he has worked",
+   "lt": "jis yra dirbęs"
+  },
+  "future": {
+   "en": "he will work",
+   "lt": "jis dirbs"
+  },
+  "participle": {
+   "en": "worked",
+   "lt": "dirbęs"
+  }
+ }
+]

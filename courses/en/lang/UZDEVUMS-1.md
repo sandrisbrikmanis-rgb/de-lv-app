@@ -11,3 +11,5 @@ Raksti `/home/claude/w/<l>/out/f-NN.txt`: `id|jaunā glosa|kods|īss iemesls lat
 Atbildē tikai: cik izlasīts, cik f, cik !, cik ?.
 
 **Kārtība:** pagaidu failus raksti tikai savā mapē `mktemp -d /home/claude/w/tmp-XXXXXX` (nevis tieši /tmp: tur strādā arī citi). Tīklu nelieto. **Atbildes ziņa ne garāka par 4 īsām rindām** (skaitļi un, ja ir, viens jautājums, kas attiecas uz visu valodu); viss pārējais ir failos.
+
+Tautību un personu pāriem (German / a German), kur mērķvalodā vārds sakrīt, glosu atstāj vienādu; piebildes neliec.

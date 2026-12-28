@@ -1,0 +1,5985 @@
+[
+ {
+  "id": "a1:542",
+  "infinitive": {
+   "en": "be",
+   "is": "vera"
+  },
+  "present": {
+   "en": "I am · he is",
+   "is": "ég er · hann er"
+  },
+  "continuous": {
+   "en": "he is being",
+   "is": "hann er núna"
+  },
+  "past": {
+   "en": "he was",
+   "is": "hann var"
+  },
+  "perfect": {
+   "en": "he has been",
+   "is": "hann hefur verið"
+  },
+  "future": {
+   "en": "he will be",
+   "is": "hann mun vera"
+  },
+  "participle": {
+   "en": "been",
+   "is": "verið"
+  }
+ },
+ {
+  "id": "a1:261",
+  "infinitive": {
+   "en": "have",
+   "is": "hafa • eiga"
+  },
+  "present": {
+   "en": "I have · he has",
+   "is": "ég hef · hann hefur"
+  },
+  "continuous": {
+   "en": "he is having",
+   "is": "hann hefur núna"
+  },
+  "past": {
+   "en": "he had",
+   "is": "hann hafði"
+  },
+  "perfect": {
+   "en": "he has had",
+   "is": "hann hefur haft"
+  },
+  "future": {
+   "en": "he will have",
+   "is": "hann mun hafa"
+  },
+  "participle": {
+   "en": "had",
+   "is": "haft"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "do",
+   "is": "gera"
+  },
+  "present": {
+   "en": "I do · he does",
+   "is": "ég geri · hann gerir"
+  },
+  "continuous": {
+   "en": "he is doing",
+   "is": "hann er að gera"
+  },
+  "past": {
+   "en": "he did",
+   "is": "hann gerði"
+  },
+  "perfect": {
+   "en": "he has done",
+   "is": "hann hefur gert"
+  },
+  "future": {
+   "en": "he will do",
+   "is": "hann mun gera"
+  },
+  "participle": {
+   "en": "done",
+   "is": "gert"
+  }
+ },
+ {
+  "id": "a1:319",
+  "infinitive": {
+   "en": "can",
+   "is": "geta • kunna"
+  },
+  "present": {
+   "en": "I can · he can",
+   "is": "ég get · hann getur"
+  },
+  "continuous": {
+   "en": "",
+   "is": ""
+  },
+  "past": {
+   "en": "he could",
+   "is": "hann gat"
+  },
+  "perfect": {
+   "en": "he has been able to",
+   "is": "hann hefur getað"
+  },
+  "future": {
+   "en": "he will be able to",
+   "is": "hann mun geta"
+  },
+  "participle": {
+   "en": "",
+   "is": ""
+  }
+ },
+ {
+  "id": "a1:423",
+  "infinitive": {
+   "en": "must",
+   "is": "þurfa • verða"
+  },
+  "present": {
+   "en": "I must · he must",
+   "is": "ég þarf · hann þarf"
+  },
+  "continuous": {
+   "en": "",
+   "is": ""
+  },
+  "past": {
+   "en": "he had to",
+   "is": "hann þurfti"
+  },
+  "perfect": {
+   "en": "he has had to",
+   "is": "hann hefur þurft"
+  },
+  "future": {
+   "en": "he will have to",
+   "is": "hann mun þurfa"
+  },
+  "participle": {
+   "en": "",
+   "is": ""
+  }
+ },
+ {
+  "id": "a1:564",
+  "infinitive": {
+   "en": "should",
+   "is": "eiga að • skulu"
+  },
+  "present": {
+   "en": "I should · he should",
+   "is": "ég ætti að · hann ætti að"
+  },
+  "continuous": {
+   "en": "",
+   "is": ""
+  },
+  "past": {
+   "en": "he should have (+ participle)",
+   "is": "hann hefði átt að (+ nafnháttur)"
+  },
+  "perfect": {
+   "en": "",
+   "is": ""
+  },
+  "future": {
+   "en": "",
+   "is": ""
+  },
+  "participle": {
+   "en": "",
+   "is": ""
+  }
+ },
+ {
+  "id": "a2:125",
+  "infinitive": {
+   "en": "arise",
+   "is": "koma upp • myndast"
+  },
+  "present": {
+   "en": "it arises",
+   "is": "það kemur upp"
+  },
+  "continuous": {
+   "en": "it is arising",
+   "is": "það er að koma upp"
+  },
+  "past": {
+   "en": "it arose",
+   "is": "það kom upp"
+  },
+  "perfect": {
+   "en": "it has arisen",
+   "is": "það hefur komið upp"
+  },
+  "future": {
+   "en": "it will arise",
+   "is": "það mun koma upp"
+  },
+  "participle": {
+   "en": "arisen",
+   "is": "komið upp"
+  }
+ },
+ {
+  "id": "b2:717",
+  "infinitive": {
+   "en": "bear",
+   "is": "þola • umbera"
+  },
+  "present": {
+   "en": "I bear · he bears",
+   "is": "ég þoli · hann þolir"
+  },
+  "continuous": {
+   "en": "he is bearing",
+   "is": "hann þolir núna"
+  },
+  "past": {
+   "en": "he bore",
+   "is": "hann þoldi"
+  },
+  "perfect": {
+   "en": "he has borne",
+   "is": "hann hefur þolað"
+  },
+  "future": {
+   "en": "he will bear",
+   "is": "hann mun þola"
+  },
+  "participle": {
+   "en": "borne",
+   "is": "þolað"
+  }
+ },
+ {
+  "id": "b1:2178",
+  "infinitive": {
+   "en": "beat",
+   "is": "berja"
+  },
+  "present": {
+   "en": "I beat · he beats",
+   "is": "ég ber · hann ber"
+  },
+  "continuous": {
+   "en": "he is beating",
+   "is": "hann er að berja"
+  },
+  "past": {
+   "en": "he beat",
+   "is": "hann barði"
+  },
+  "perfect": {
+   "en": "he has beaten",
+   "is": "hann hefur barið"
+  },
+  "future": {
+   "en": "he will beat",
+   "is": "hann mun berja"
+  },
+  "participle": {
+   "en": "beaten",
+   "is": "barið"
+  }
+ },
+ {
+  "id": "a1:657",
+  "infinitive": {
+   "en": "become",
+   "is": "verða"
+  },
+  "present": {
+   "en": "I become · he becomes",
+   "is": "ég verð · hann verður"
+  },
+  "continuous": {
+   "en": "he is becoming",
+   "is": "hann er að verða"
+  },
+  "past": {
+   "en": "he became",
+   "is": "hann varð"
+  },
+  "perfect": {
+   "en": "he has become",
+   "is": "hann hefur orðið"
+  },
+  "future": {
+   "en": "he will become",
+   "is": "hann mun verða"
+  },
+  "participle": {
+   "en": "become",
+   "is": "orðið"
+  }
+ },
+ {
+  "id": "a1:77",
+  "infinitive": {
+   "en": "begin",
+   "is": "byrja • hefja"
+  },
+  "present": {
+   "en": "I begin · he begins",
+   "is": "ég byrja · hann byrjar"
+  },
+  "continuous": {
+   "en": "he is beginning",
+   "is": "hann er að byrja"
+  },
+  "past": {
+   "en": "he began",
+   "is": "hann byrjaði"
+  },
+  "perfect": {
+   "en": "he has begun",
+   "is": "hann hefur byrjað"
+  },
+  "future": {
+   "en": "he will begin",
+   "is": "hann mun byrja"
+  },
+  "participle": {
+   "en": "begun",
+   "is": "byrjað"
+  }
+ },
+ {
+  "id": "b1:440",
+  "infinitive": {
+   "en": "bend",
+   "is": "beygja"
+  },
+  "present": {
+   "en": "I bend · he bends",
+   "is": "ég beygi · hann beygir"
+  },
+  "continuous": {
+   "en": "he is bending",
+   "is": "hann er að beygja"
+  },
+  "past": {
+   "en": "he bent",
+   "is": "hann beygði"
+  },
+  "perfect": {
+   "en": "he has bent",
+   "is": "hann hefur beygt"
+  },
+  "future": {
+   "en": "he will bend",
+   "is": "hann mun beygja"
+  },
+  "participle": {
+   "en": "bent",
+   "is": "beygt"
+  }
+ },
+ {
+  "id": "b1:3246",
+  "infinitive": {
+   "en": "bet",
+   "is": "veðja"
+  },
+  "present": {
+   "en": "I bet · he bets",
+   "is": "ég veðja · hann veðjar"
+  },
+  "continuous": {
+   "en": "he is betting",
+   "is": "hann er að veðja"
+  },
+  "past": {
+   "en": "he bet",
+   "is": "hann veðjaði"
+  },
+  "perfect": {
+   "en": "he has bet",
+   "is": "hann hefur veðjað"
+  },
+  "future": {
+   "en": "he will bet",
+   "is": "hann mun veðja"
+  },
+  "participle": {
+   "en": "bet",
+   "is": "veðjað"
+  }
+ },
+ {
+  "id": "b2:2381",
+  "infinitive": {
+   "en": "bind",
+   "is": "binda"
+  },
+  "present": {
+   "en": "I bind · he binds",
+   "is": "ég bind · hann bindur"
+  },
+  "continuous": {
+   "en": "he is binding",
+   "is": "hann er að binda"
+  },
+  "past": {
+   "en": "he bound",
+   "is": "hann batt"
+  },
+  "perfect": {
+   "en": "he has bound",
+   "is": "hann hefur bundið"
+  },
+  "future": {
+   "en": "he will bind",
+   "is": "hann mun binda"
+  },
+  "participle": {
+   "en": "bound",
+   "is": "bundið"
+  }
+ },
+ {
+  "id": "a2:223",
+  "infinitive": {
+   "en": "bite",
+   "is": "bíta"
+  },
+  "present": {
+   "en": "I bite · he bites",
+   "is": "ég bít · hann bítur"
+  },
+  "continuous": {
+   "en": "he is biting",
+   "is": "hann er að bíta"
+  },
+  "past": {
+   "en": "he bit",
+   "is": "hann beit"
+  },
+  "perfect": {
+   "en": "he has bitten",
+   "is": "hann hefur bitið"
+  },
+  "future": {
+   "en": "he will bite",
+   "is": "hann mun bíta"
+  },
+  "participle": {
+   "en": "bitten",
+   "is": "bitið"
+  }
+ },
+ {
+  "id": "a2:271",
+  "infinitive": {
+   "en": "bleed",
+   "is": "blæða"
+  },
+  "present": {
+   "en": "I bleed · he bleeds",
+   "is": "mér blæðir · honum blæðir"
+  },
+  "continuous": {
+   "en": "he is bleeding",
+   "is": "honum er að blæða"
+  },
+  "past": {
+   "en": "he bled",
+   "is": "honum blæddi"
+  },
+  "perfect": {
+   "en": "he has bled",
+   "is": "honum hefur blætt"
+  },
+  "future": {
+   "en": "he will bleed",
+   "is": "honum mun blæða"
+  },
+  "participle": {
+   "en": "bled",
+   "is": "blætt"
+  }
+ },
+ {
+  "id": "a2:259",
+  "infinitive": {
+   "en": "blow",
+   "is": "blása"
+  },
+  "present": {
+   "en": "I blow · he blows",
+   "is": "ég blæs · hann blæs"
+  },
+  "continuous": {
+   "en": "he is blowing",
+   "is": "hann er að blása"
+  },
+  "past": {
+   "en": "he blew",
+   "is": "hann blés"
+  },
+  "perfect": {
+   "en": "he has blown",
+   "is": "hann hefur blásið"
+  },
+  "future": {
+   "en": "he will blow",
+   "is": "hann mun blása"
+  },
+  "participle": {
+   "en": "blown",
+   "is": "blásið"
+  }
+ },
+ {
+  "id": "a2:763",
+  "infinitive": {
+   "en": "break",
+   "is": "brjóta • brotna"
+  },
+  "present": {
+   "en": "I break · he breaks",
+   "is": "ég brýt · hann brýtur"
+  },
+  "continuous": {
+   "en": "he is breaking",
+   "is": "hann er að brjóta"
+  },
+  "past": {
+   "en": "he broke",
+   "is": "hann braut"
+  },
+  "perfect": {
+   "en": "he has broken",
+   "is": "hann hefur brotið"
+  },
+  "future": {
+   "en": "he will break",
+   "is": "hann mun brjóta"
+  },
+  "participle": {
+   "en": "broken",
+   "is": "brotið"
+  }
+ },
+ {
+  "id": "b2:1921",
+  "infinitive": {
+   "en": "breed",
+   "is": "fjölga sér • rækta"
+  },
+  "present": {
+   "en": "I breed · he breeds",
+   "is": "ég fjölga mér · hann fjölgar sér"
+  },
+  "continuous": {
+   "en": "he is breeding",
+   "is": "hann er að fjölga sér"
+  },
+  "past": {
+   "en": "he bred",
+   "is": "hann fjölgaði sér"
+  },
+  "perfect": {
+   "en": "he has bred",
+   "is": "hann hefur fjölgað sér"
+  },
+  "future": {
+   "en": "he will breed",
+   "is": "hann mun fjölga sér"
+  },
+  "participle": {
+   "en": "bred",
+   "is": "fjölgað sér"
+  }
+ },
+ {
+  "id": "a1:111",
+  "infinitive": {
+   "en": "bring",
+   "is": "koma með • færa"
+  },
+  "present": {
+   "en": "I bring · he brings",
+   "is": "ég kem með · hann kemur með"
+  },
+  "continuous": {
+   "en": "he is bringing",
+   "is": "hann er að koma með"
+  },
+  "past": {
+   "en": "he brought",
+   "is": "hann kom með"
+  },
+  "perfect": {
+   "en": "he has brought",
+   "is": "hann hefur komið með"
+  },
+  "future": {
+   "en": "he will bring",
+   "is": "hann mun koma með"
+  },
+  "participle": {
+   "en": "brought",
+   "is": "komið með"
+  }
+ },
+ {
+  "id": "a2:206",
+  "infinitive": {
+   "en": "build",
+   "is": "byggja • smíða"
+  },
+  "present": {
+   "en": "I build · he builds",
+   "is": "ég byggi · hann byggir"
+  },
+  "continuous": {
+   "en": "he is building",
+   "is": "hann er að byggja"
+  },
+  "past": {
+   "en": "he built",
+   "is": "hann byggði"
+  },
+  "perfect": {
+   "en": "he has built",
+   "is": "hann hefur byggt"
+  },
+  "future": {
+   "en": "he will build",
+   "is": "hann mun byggja"
+  },
+  "participle": {
+   "en": "built",
+   "is": "byggt"
+  }
+ },
+ {
+  "id": "a2:289",
+  "infinitive": {
+   "en": "burn",
+   "is": "brenna • loga"
+  },
+  "present": {
+   "en": "I burn · he burns",
+   "is": "ég brenn · hann brennur"
+  },
+  "continuous": {
+   "en": "he is burning",
+   "is": "hann er að brenna"
+  },
+  "past": {
+   "en": "he burnt / burned",
+   "is": "hann brann"
+  },
+  "perfect": {
+   "en": "he has burnt / burned",
+   "is": "hann hefur brunnið"
+  },
+  "future": {
+   "en": "he will burn",
+   "is": "hann mun brenna"
+  },
+  "participle": {
+   "en": "burnt / burned",
+   "is": "brunnið"
+  }
+ },
+ {
+  "id": "b1:2122",
+  "infinitive": {
+   "en": "burst",
+   "is": "springa"
+  },
+  "present": {
+   "en": "it bursts",
+   "is": "það springur"
+  },
+  "continuous": {
+   "en": "it is bursting",
+   "is": "það er að springa"
+  },
+  "past": {
+   "en": "it burst",
+   "is": "það sprakk"
+  },
+  "perfect": {
+   "en": "it has burst",
+   "is": "það hefur sprungið"
+  },
+  "future": {
+   "en": "it will burst",
+   "is": "það mun springa"
+  },
+  "participle": {
+   "en": "burst",
+   "is": "sprungið"
+  }
+ },
+ {
+  "id": "a1:307",
+  "infinitive": {
+   "en": "buy",
+   "is": "kaupa"
+  },
+  "present": {
+   "en": "I buy · he buys",
+   "is": "ég kaupi · hann kaupir"
+  },
+  "continuous": {
+   "en": "he is buying",
+   "is": "hann er að kaupa"
+  },
+  "past": {
+   "en": "he bought",
+   "is": "hann keypti"
+  },
+  "perfect": {
+   "en": "he has bought",
+   "is": "hann hefur keypt"
+  },
+  "future": {
+   "en": "he will buy",
+   "is": "hann mun kaupa"
+  },
+  "participle": {
+   "en": "bought",
+   "is": "keypt"
+  }
+ },
+ {
+  "id": "a2:460",
+  "infinitive": {
+   "en": "catch",
+   "is": "grípa • veiða"
+  },
+  "present": {
+   "en": "I catch · he catches",
+   "is": "ég gríp · hann grípur"
+  },
+  "continuous": {
+   "en": "he is catching",
+   "is": "hann er að grípa"
+  },
+  "past": {
+   "en": "he caught",
+   "is": "hann greip"
+  },
+  "perfect": {
+   "en": "he has caught",
+   "is": "hann hefur gripið"
+  },
+  "future": {
+   "en": "he will catch",
+   "is": "hann mun grípa"
+  },
+  "participle": {
+   "en": "caught",
+   "is": "gripið"
+  }
+ },
+ {
+  "id": "a2:1549",
+  "infinitive": {
+   "en": "choose",
+   "is": "velja"
+  },
+  "present": {
+   "en": "I choose · he chooses",
+   "is": "ég vel · hann velur"
+  },
+  "continuous": {
+   "en": "he is choosing",
+   "is": "hann er að velja"
+  },
+  "past": {
+   "en": "he chose",
+   "is": "hann valdi"
+  },
+  "perfect": {
+   "en": "he has chosen",
+   "is": "hann hefur valið"
+  },
+  "future": {
+   "en": "he will choose",
+   "is": "hann mun velja"
+  },
+  "participle": {
+   "en": "chosen",
+   "is": "valið"
+  }
+ },
+ {
+  "id": "b2:2697",
+  "infinitive": {
+   "en": "cling",
+   "is": "halda dauðahaldi"
+  },
+  "present": {
+   "en": "I cling · he clings",
+   "is": "ég held dauðahaldi · hann heldur dauðahaldi"
+  },
+  "continuous": {
+   "en": "he is clinging",
+   "is": "hann heldur dauðahaldi núna"
+  },
+  "past": {
+   "en": "he clung",
+   "is": "hann hélt dauðahaldi"
+  },
+  "perfect": {
+   "en": "he has clung",
+   "is": "hann hefur haldið dauðahaldi"
+  },
+  "future": {
+   "en": "he will cling",
+   "is": "hann mun halda dauðahaldi"
+  },
+  "participle": {
+   "en": "clung",
+   "is": "haldið dauðahaldi"
+  }
+ },
+ {
+  "id": "a1:318",
+  "infinitive": {
+   "en": "come",
+   "is": "koma"
+  },
+  "present": {
+   "en": "I come · he comes",
+   "is": "ég kem · hann kemur"
+  },
+  "continuous": {
+   "en": "he is coming",
+   "is": "hann er að koma"
+  },
+  "past": {
+   "en": "he came",
+   "is": "hann kom"
+  },
+  "perfect": {
+   "en": "he has come",
+   "is": "hann hefur komið"
+  },
+  "future": {
+   "en": "he will come",
+   "is": "hann mun koma"
+  },
+  "participle": {
+   "en": "come",
+   "is": "komið"
+  }
+ },
+ {
+  "id": "a1:320",
+  "infinitive": {
+   "en": "cost",
+   "is": "kosta"
+  },
+  "present": {
+   "en": "it costs",
+   "is": "það kostar"
+  },
+  "continuous": {
+   "en": "",
+   "is": ""
+  },
+  "past": {
+   "en": "it cost",
+   "is": "það kostaði"
+  },
+  "perfect": {
+   "en": "it has cost",
+   "is": "það hefur kostað"
+  },
+  "future": {
+   "en": "it will cost",
+   "is": "það mun kosta"
+  },
+  "participle": {
+   "en": "cost",
+   "is": "kostað"
+  }
+ },
+ {
+  "id": "a2:1241",
+  "infinitive": {
+   "en": "cut",
+   "is": "skera • klippa"
+  },
+  "present": {
+   "en": "I cut · he cuts",
+   "is": "ég sker · hann sker"
+  },
+  "continuous": {
+   "en": "he is cutting",
+   "is": "hann er að skera"
+  },
+  "past": {
+   "en": "he cut",
+   "is": "hann skar"
+  },
+  "perfect": {
+   "en": "he has cut",
+   "is": "hann hefur skorið"
+  },
+  "future": {
+   "en": "he will cut",
+   "is": "hann mun skera"
+  },
+  "participle": {
+   "en": "cut",
+   "is": "skorið"
+  }
+ },
+ {
+  "id": "a2:600",
+  "infinitive": {
+   "en": "dig",
+   "is": "grafa"
+  },
+  "present": {
+   "en": "I dig · he digs",
+   "is": "ég gref · hann grefur"
+  },
+  "continuous": {
+   "en": "he is digging",
+   "is": "hann er að grafa"
+  },
+  "past": {
+   "en": "he dug",
+   "is": "hann gróf"
+  },
+  "perfect": {
+   "en": "he has dug",
+   "is": "hann hefur grafið"
+  },
+  "future": {
+   "en": "he will dig",
+   "is": "hann mun grafa"
+  },
+  "participle": {
+   "en": "dug",
+   "is": "grafið"
+  }
+ },
+ {
+  "id": "b1:2857",
+  "infinitive": {
+   "en": "dive",
+   "is": "kafa"
+  },
+  "present": {
+   "en": "I dive · he dives",
+   "is": "ég kafa · hann kafar"
+  },
+  "continuous": {
+   "en": "he is diving",
+   "is": "hann er að kafa"
+  },
+  "past": {
+   "en": "he dived",
+   "is": "hann kafaði"
+  },
+  "perfect": {
+   "en": "he has dived",
+   "is": "hann hefur kafað"
+  },
+  "future": {
+   "en": "he will dive",
+   "is": "hann mun kafa"
+  },
+  "participle": {
+   "en": "dived",
+   "is": "kafað"
+  }
+ },
+ {
+  "id": "a2:1595",
+  "infinitive": {
+   "en": "draw",
+   "is": "teikna"
+  },
+  "present": {
+   "en": "I draw · he draws",
+   "is": "ég teikna · hann teiknar"
+  },
+  "continuous": {
+   "en": "he is drawing",
+   "is": "hann er að teikna"
+  },
+  "past": {
+   "en": "he drew",
+   "is": "hann teiknaði"
+  },
+  "perfect": {
+   "en": "he has drawn",
+   "is": "hann hefur teiknað"
+  },
+  "future": {
+   "en": "he will draw",
+   "is": "hann mun teikna"
+  },
+  "participle": {
+   "en": "drawn",
+   "is": "teiknað"
+  }
+ },
+ {
+  "id": "a2:1465",
+  "infinitive": {
+   "en": "dream",
+   "is": "dreyma"
+  },
+  "present": {
+   "en": "I dream · he dreams",
+   "is": "mig dreymir · hann dreymir"
+  },
+  "continuous": {
+   "en": "he is dreaming",
+   "is": "hann er að dreyma"
+  },
+  "past": {
+   "en": "he dreamt / dreamed",
+   "is": "hann dreymdi"
+  },
+  "perfect": {
+   "en": "he has dreamt / dreamed",
+   "is": "hann hefur dreymt"
+  },
+  "future": {
+   "en": "he will dream",
+   "is": "hann mun dreyma"
+  },
+  "participle": {
+   "en": "dreamt / dreamed",
+   "is": "dreymt"
+  }
+ },
+ {
+  "id": "a1:604",
+  "infinitive": {
+   "en": "drink",
+   "is": "drekka"
+  },
+  "present": {
+   "en": "I drink · he drinks",
+   "is": "ég drekk · hann drekkur"
+  },
+  "continuous": {
+   "en": "he is drinking",
+   "is": "hann er að drekka"
+  },
+  "past": {
+   "en": "he drank",
+   "is": "hann drakk"
+  },
+  "perfect": {
+   "en": "he has drunk",
+   "is": "hann hefur drukkið"
+  },
+  "future": {
+   "en": "he will drink",
+   "is": "hann mun drekka"
+  },
+  "participle": {
+   "en": "drunk",
+   "is": "drukkið"
+  }
+ },
+ {
+  "id": "a1:172",
+  "infinitive": {
+   "en": "drive",
+   "is": "aka • keyra"
+  },
+  "present": {
+   "en": "I drive · he drives",
+   "is": "ég ek · hann ekur"
+  },
+  "continuous": {
+   "en": "he is driving",
+   "is": "hann er að aka"
+  },
+  "past": {
+   "en": "he drove",
+   "is": "hann ók"
+  },
+  "perfect": {
+   "en": "he has driven",
+   "is": "hann hefur ekið"
+  },
+  "future": {
+   "en": "he will drive",
+   "is": "hann mun aka"
+  },
+  "participle": {
+   "en": "driven",
+   "is": "ekið"
+  }
+ },
+ {
+  "id": "a1:690",
+  "infinitive": {
+   "en": "eat",
+   "is": "borða"
+  },
+  "present": {
+   "en": "I eat · he eats",
+   "is": "ég borða · hann borðar"
+  },
+  "continuous": {
+   "en": "he is eating",
+   "is": "hann er að borða"
+  },
+  "past": {
+   "en": "he ate",
+   "is": "hann borðaði"
+  },
+  "perfect": {
+   "en": "he has eaten",
+   "is": "hann hefur borðað"
+  },
+  "future": {
+   "en": "he will eat",
+   "is": "hann mun borða"
+  },
+  "participle": {
+   "en": "eaten",
+   "is": "borðað"
+  }
+ },
+ {
+  "id": "a2:456",
+  "infinitive": {
+   "en": "fall",
+   "is": "falla • detta"
+  },
+  "present": {
+   "en": "I fall · he falls",
+   "is": "ég fell · hann fellur"
+  },
+  "continuous": {
+   "en": "he is falling",
+   "is": "hann er að falla"
+  },
+  "past": {
+   "en": "he fell",
+   "is": "hann féll"
+  },
+  "perfect": {
+   "en": "he has fallen",
+   "is": "hann hefur fallið"
+  },
+  "future": {
+   "en": "he will fall",
+   "is": "hann mun falla"
+  },
+  "participle": {
+   "en": "fallen",
+   "is": "fallið"
+  }
+ },
+ {
+  "id": "a2:549",
+  "infinitive": {
+   "en": "feed",
+   "is": "fóðra • gefa að borða"
+  },
+  "present": {
+   "en": "I feed · he feeds",
+   "is": "ég fóðra · hann fóðrar"
+  },
+  "continuous": {
+   "en": "he is feeding",
+   "is": "hann er að fóðra"
+  },
+  "past": {
+   "en": "he fed",
+   "is": "hann fóðraði"
+  },
+  "perfect": {
+   "en": "he has fed",
+   "is": "hann hefur fóðrað"
+  },
+  "future": {
+   "en": "he will feed",
+   "is": "hann mun fóðra"
+  },
+  "participle": {
+   "en": "fed",
+   "is": "fóðrað"
+  }
+ },
+ {
+  "id": "a2:538",
+  "infinitive": {
+   "en": "feel",
+   "is": "finna • skynja"
+  },
+  "present": {
+   "en": "I feel · he feels",
+   "is": "ég finn · hann finnur"
+  },
+  "continuous": {
+   "en": "he is feeling",
+   "is": "hann finnur núna"
+  },
+  "past": {
+   "en": "he felt",
+   "is": "hann fann"
+  },
+  "perfect": {
+   "en": "he has felt",
+   "is": "hann hefur fundið"
+  },
+  "future": {
+   "en": "he will feel",
+   "is": "hann mun finna"
+  },
+  "participle": {
+   "en": "felt",
+   "is": "fundið"
+  }
+ },
+ {
+  "id": "b1:1460",
+  "infinitive": {
+   "en": "fight",
+   "is": "berjast"
+  },
+  "present": {
+   "en": "I fight · he fights",
+   "is": "ég berst · hann berst"
+  },
+  "continuous": {
+   "en": "he is fighting",
+   "is": "hann er að berjast"
+  },
+  "past": {
+   "en": "he fought",
+   "is": "hann barðist"
+  },
+  "perfect": {
+   "en": "he has fought",
+   "is": "hann hefur barist"
+  },
+  "future": {
+   "en": "he will fight",
+   "is": "hann mun berjast"
+  },
+  "participle": {
+   "en": "fought",
+   "is": "barist"
+  }
+ },
+ {
+  "id": "a1:187",
+  "infinitive": {
+   "en": "find",
+   "is": "finna • álíta"
+  },
+  "present": {
+   "en": "I find · he finds",
+   "is": "ég finn · hann finnur"
+  },
+  "continuous": {
+   "en": "he is finding",
+   "is": "hann er að finna"
+  },
+  "past": {
+   "en": "he found",
+   "is": "hann fann"
+  },
+  "perfect": {
+   "en": "he has found",
+   "is": "hann hefur fundið"
+  },
+  "future": {
+   "en": "he will find",
+   "is": "hann mun finna"
+  },
+  "participle": {
+   "en": "found",
+   "is": "fundið"
+  }
+ },
+ {
+  "id": "a1:471",
+  "infinitive": {
+   "en": "fit",
+   "is": "passa"
+  },
+  "present": {
+   "en": "it fits",
+   "is": "það passar"
+  },
+  "continuous": {
+   "en": "",
+   "is": ""
+  },
+  "past": {
+   "en": "it fitted",
+   "is": "það passaði"
+  },
+  "perfect": {
+   "en": "it has fitted",
+   "is": "það hefur passað"
+  },
+  "future": {
+   "en": "it will fit",
+   "is": "það mun passa"
+  },
+  "participle": {
+   "en": "fitted",
+   "is": "passað"
+  }
+ },
+ {
+  "id": "b1:910",
+  "infinitive": {
+   "en": "flee",
+   "is": "flýja"
+  },
+  "present": {
+   "en": "I flee · he flees",
+   "is": "ég flý · hann flýr"
+  },
+  "continuous": {
+   "en": "he is fleeing",
+   "is": "hann er að flýja"
+  },
+  "past": {
+   "en": "he fled",
+   "is": "hann flúði"
+  },
+  "perfect": {
+   "en": "he has fled",
+   "is": "hann hefur flúið"
+  },
+  "future": {
+   "en": "he will flee",
+   "is": "hann mun flýja"
+  },
+  "participle": {
+   "en": "fled",
+   "is": "flúið"
+  }
+ },
+ {
+  "id": "a1:192",
+  "infinitive": {
+   "en": "fly",
+   "is": "fljúga"
+  },
+  "present": {
+   "en": "I fly · he flies",
+   "is": "ég flýg · hann flýgur"
+  },
+  "continuous": {
+   "en": "he is flying",
+   "is": "hann er að fljúga"
+  },
+  "past": {
+   "en": "he flew",
+   "is": "hann flaug"
+  },
+  "perfect": {
+   "en": "he has flown",
+   "is": "hann hefur flogið"
+  },
+  "future": {
+   "en": "he will fly",
+   "is": "hann mun fljúga"
+  },
+  "participle": {
+   "en": "flown",
+   "is": "flogið"
+  }
+ },
+ {
+  "id": "a2:1508",
+  "infinitive": {
+   "en": "forbid",
+   "is": "banna"
+  },
+  "present": {
+   "en": "I forbid · he forbids",
+   "is": "ég banna · hann bannar"
+  },
+  "continuous": {
+   "en": "he is forbidding",
+   "is": "hann er að banna"
+  },
+  "past": {
+   "en": "he forbade",
+   "is": "hann bannaði"
+  },
+  "perfect": {
+   "en": "he has forbidden",
+   "is": "hann hefur bannað"
+  },
+  "future": {
+   "en": "he will forbid",
+   "is": "hann mun banna"
+  },
+  "participle": {
+   "en": "forbidden",
+   "is": "bannað"
+  }
+ },
+ {
+  "id": "b2:1985",
+  "infinitive": {
+   "en": "foresee",
+   "is": "sjá fyrir"
+  },
+  "present": {
+   "en": "I foresee · he foresees",
+   "is": "ég sé fyrir · hann sér fyrir"
+  },
+  "continuous": {
+   "en": "he is foreseeing",
+   "is": "hann sér fyrir núna"
+  },
+  "past": {
+   "en": "he foresaw",
+   "is": "hann sá fyrir"
+  },
+  "perfect": {
+   "en": "he has foreseen",
+   "is": "hann hefur séð fyrir"
+  },
+  "future": {
+   "en": "he will foresee",
+   "is": "hann mun sjá fyrir"
+  },
+  "participle": {
+   "en": "foreseen",
+   "is": "séð fyrir"
+  }
+ },
+ {
+  "id": "a2:1513",
+  "infinitive": {
+   "en": "forget",
+   "is": "gleyma"
+  },
+  "present": {
+   "en": "I forget · he forgets",
+   "is": "ég gleymi · hann gleymir"
+  },
+  "continuous": {
+   "en": "he is forgetting",
+   "is": "hann er að gleyma"
+  },
+  "past": {
+   "en": "he forgot",
+   "is": "hann gleymdi"
+  },
+  "perfect": {
+   "en": "he has forgotten",
+   "is": "hann hefur gleymt"
+  },
+  "future": {
+   "en": "he will forget",
+   "is": "hann mun gleyma"
+  },
+  "participle": {
+   "en": "forgotten",
+   "is": "gleymt"
+  }
+ },
+ {
+  "id": "b1:3130",
+  "infinitive": {
+   "en": "forgive",
+   "is": "fyrirgefa"
+  },
+  "present": {
+   "en": "I forgive · he forgives",
+   "is": "ég fyrirgef · hann fyrirgefur"
+  },
+  "continuous": {
+   "en": "he is forgiving",
+   "is": "hann er að fyrirgefa"
+  },
+  "past": {
+   "en": "he forgave",
+   "is": "hann fyrirgaf"
+  },
+  "perfect": {
+   "en": "he has forgiven",
+   "is": "hann hefur fyrirgefið"
+  },
+  "future": {
+   "en": "he will forgive",
+   "is": "hann mun fyrirgefa"
+  },
+  "participle": {
+   "en": "forgiven",
+   "is": "fyrirgefið"
+  }
+ },
+ {
+  "id": "a2:527",
+  "infinitive": {
+   "en": "freeze",
+   "is": "frjósa • vera kalt"
+  },
+  "present": {
+   "en": "I freeze · he freezes",
+   "is": "ég frýs · hann frýs"
+  },
+  "continuous": {
+   "en": "he is freezing",
+   "is": "hann er að frjósa"
+  },
+  "past": {
+   "en": "he froze",
+   "is": "hann fraus"
+  },
+  "perfect": {
+   "en": "he has frozen",
+   "is": "hann hefur frosið"
+  },
+  "future": {
+   "en": "he will freeze",
+   "is": "hann mun frjósa"
+  },
+  "participle": {
+   "en": "frozen",
+   "is": "frosið"
+  }
+ },
+ {
+  "id": "a1:82",
+  "infinitive": {
+   "en": "get",
+   "is": "fá"
+  },
+  "present": {
+   "en": "I get · he gets",
+   "is": "ég fæ · hann fær"
+  },
+  "continuous": {
+   "en": "he is getting",
+   "is": "hann er að fá"
+  },
+  "past": {
+   "en": "he got",
+   "is": "hann fékk"
+  },
+  "perfect": {
+   "en": "he has got",
+   "is": "hann hefur fengið"
+  },
+  "future": {
+   "en": "he will get",
+   "is": "hann mun fá"
+  },
+  "participle": {
+   "en": "got",
+   "is": "fengið"
+  }
+ },
+ {
+  "id": "a1:223",
+  "infinitive": {
+   "en": "give",
+   "is": "gefa"
+  },
+  "present": {
+   "en": "I give · he gives",
+   "is": "ég gef · hann gefur"
+  },
+  "continuous": {
+   "en": "he is giving",
+   "is": "hann er að gefa"
+  },
+  "past": {
+   "en": "he gave",
+   "is": "hann gaf"
+  },
+  "perfect": {
+   "en": "he has given",
+   "is": "hann hefur gefið"
+  },
+  "future": {
+   "en": "he will give",
+   "is": "hann mun gefa"
+  },
+  "participle": {
+   "en": "given",
+   "is": "gefið"
+  }
+ },
+ {
+  "id": "a1:227",
+  "infinitive": {
+   "en": "go",
+   "is": "fara • ganga"
+  },
+  "present": {
+   "en": "I go · he goes",
+   "is": "ég fer · hann fer"
+  },
+  "continuous": {
+   "en": "he is going",
+   "is": "hann er að fara"
+  },
+  "past": {
+   "en": "he went",
+   "is": "hann fór"
+  },
+  "perfect": {
+   "en": "he has gone",
+   "is": "hann hefur farið"
+  },
+  "future": {
+   "en": "he will go",
+   "is": "hann mun fara"
+  },
+  "participle": {
+   "en": "gone",
+   "is": "farið"
+  }
+ },
+ {
+  "id": "b1:1817",
+  "infinitive": {
+   "en": "grind",
+   "is": "mala"
+  },
+  "present": {
+   "en": "I grind · he grinds",
+   "is": "ég mala · hann malar"
+  },
+  "continuous": {
+   "en": "he is grinding",
+   "is": "hann er að mala"
+  },
+  "past": {
+   "en": "he ground",
+   "is": "hann malaði"
+  },
+  "perfect": {
+   "en": "he has ground",
+   "is": "hann hefur malað"
+  },
+  "future": {
+   "en": "he will grind",
+   "is": "hann mun mala"
+  },
+  "participle": {
+   "en": "ground",
+   "is": "malað"
+  }
+ },
+ {
+  "id": "a2:1547",
+  "infinitive": {
+   "en": "grow",
+   "is": "vaxa"
+  },
+  "present": {
+   "en": "I grow · he grows",
+   "is": "ég vex · hann vex"
+  },
+  "continuous": {
+   "en": "he is growing",
+   "is": "hann er að vaxa"
+  },
+  "past": {
+   "en": "he grew",
+   "is": "hann óx"
+  },
+  "perfect": {
+   "en": "he has grown",
+   "is": "hann hefur vaxið"
+  },
+  "future": {
+   "en": "he will grow",
+   "is": "hann mun vaxa"
+  },
+  "participle": {
+   "en": "grown",
+   "is": "vaxið"
+  }
+ },
+ {
+  "id": "a2:631",
+  "infinitive": {
+   "en": "hang",
+   "is": "hanga • hengja"
+  },
+  "present": {
+   "en": "I hang · he hangs",
+   "is": "ég hangi · hann hangir"
+  },
+  "continuous": {
+   "en": "he is hanging",
+   "is": "hann hangir núna"
+  },
+  "past": {
+   "en": "he hung",
+   "is": "hann hékk"
+  },
+  "perfect": {
+   "en": "he has hung",
+   "is": "hann hefur hangið"
+  },
+  "future": {
+   "en": "he will hang",
+   "is": "hann mun hanga"
+  },
+  "participle": {
+   "en": "hung",
+   "is": "hangið"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "hear",
+   "is": "heyra"
+  },
+  "present": {
+   "en": "I hear · he hears",
+   "is": "ég heyri · hann heyrir"
+  },
+  "continuous": {
+   "en": "",
+   "is": ""
+  },
+  "past": {
+   "en": "he heard",
+   "is": "hann heyrði"
+  },
+  "perfect": {
+   "en": "he has heard",
+   "is": "hann hefur heyrt"
+  },
+  "future": {
+   "en": "he will hear",
+   "is": "hann mun heyra"
+  },
+  "participle": {
+   "en": "heard",
+   "is": "heyrt"
+  }
+ },
+ {
+  "id": "a2:1525",
+  "infinitive": {
+   "en": "hide",
+   "is": "fela • fela sig"
+  },
+  "present": {
+   "en": "I hide · he hides",
+   "is": "ég fel · hann felur"
+  },
+  "continuous": {
+   "en": "he is hiding",
+   "is": "hann er að fela"
+  },
+  "past": {
+   "en": "he hid",
+   "is": "hann faldi"
+  },
+  "perfect": {
+   "en": "he has hidden",
+   "is": "hann hefur falið"
+  },
+  "future": {
+   "en": "he will hide",
+   "is": "hann mun fela"
+  },
+  "participle": {
+   "en": "hidden",
+   "is": "falið"
+  }
+ },
+ {
+  "id": "a2:1225",
+  "infinitive": {
+   "en": "hit",
+   "is": "slá • hitta"
+  },
+  "present": {
+   "en": "I hit · he hits",
+   "is": "ég slæ · hann slær"
+  },
+  "continuous": {
+   "en": "he is hitting",
+   "is": "hann er að slá"
+  },
+  "past": {
+   "en": "he hit",
+   "is": "hann sló"
+  },
+  "perfect": {
+   "en": "he has hit",
+   "is": "hann hefur slegið"
+  },
+  "future": {
+   "en": "he will hit",
+   "is": "hann mun slá"
+  },
+  "participle": {
+   "en": "hit",
+   "is": "slegið"
+  }
+ },
+ {
+  "id": "a1:265",
+  "infinitive": {
+   "en": "hold",
+   "is": "halda"
+  },
+  "present": {
+   "en": "I hold · he holds",
+   "is": "ég held · hann heldur"
+  },
+  "continuous": {
+   "en": "he is holding",
+   "is": "hann heldur núna"
+  },
+  "past": {
+   "en": "he held",
+   "is": "hann hélt"
+  },
+  "perfect": {
+   "en": "he has held",
+   "is": "hann hefur haldið"
+  },
+  "future": {
+   "en": "he will hold",
+   "is": "hann mun halda"
+  },
+  "participle": {
+   "en": "held",
+   "is": "haldið"
+  }
+ },
+ {
+  "id": "a2:1569",
+  "infinitive": {
+   "en": "hurt",
+   "is": "meiða • verkja"
+  },
+  "present": {
+   "en": "I hurt · he hurts",
+   "is": "ég meiði · hann meiðir"
+  },
+  "continuous": {
+   "en": "he is hurting",
+   "is": "hann er að meiða"
+  },
+  "past": {
+   "en": "he hurt",
+   "is": "hann meiddi"
+  },
+  "perfect": {
+   "en": "he has hurt",
+   "is": "hann hefur meitt"
+  },
+  "future": {
+   "en": "he will hurt",
+   "is": "hann mun meiða"
+  },
+  "participle": {
+   "en": "hurt",
+   "is": "meitt"
+  }
+ },
+ {
+  "id": "a2:221",
+  "infinitive": {
+   "en": "keep",
+   "is": "halda • geyma"
+  },
+  "present": {
+   "en": "I keep · he keeps",
+   "is": "ég held · hann heldur"
+  },
+  "continuous": {
+   "en": "he is keeping",
+   "is": "hann heldur núna"
+  },
+  "past": {
+   "en": "he kept",
+   "is": "hann hélt"
+  },
+  "perfect": {
+   "en": "he has kept",
+   "is": "hann hefur haldið"
+  },
+  "future": {
+   "en": "he will keep",
+   "is": "hann mun halda"
+  },
+  "participle": {
+   "en": "kept",
+   "is": "haldið"
+  }
+ },
+ {
+  "id": "a2:822",
+  "infinitive": {
+   "en": "kneel",
+   "is": "krjúpa"
+  },
+  "present": {
+   "en": "I kneel · he kneels",
+   "is": "ég krýp · hann krýpur"
+  },
+  "continuous": {
+   "en": "he is kneeling",
+   "is": "hann krýpur núna"
+  },
+  "past": {
+   "en": "he knelt",
+   "is": "hann kraup"
+  },
+  "perfect": {
+   "en": "he has knelt",
+   "is": "hann hefur kropið"
+  },
+  "future": {
+   "en": "he will kneel",
+   "is": "hann mun krjúpa"
+  },
+  "participle": {
+   "en": "knelt",
+   "is": "kropið"
+  }
+ },
+ {
+  "id": "a1:311",
+  "infinitive": {
+   "en": "know",
+   "is": "vita • þekkja"
+  },
+  "present": {
+   "en": "I know · he knows",
+   "is": "ég veit · hann veit"
+  },
+  "continuous": {
+   "en": "",
+   "is": ""
+  },
+  "past": {
+   "en": "he knew",
+   "is": "hann vissi"
+  },
+  "perfect": {
+   "en": "he has known",
+   "is": "hann hefur vitað"
+  },
+  "future": {
+   "en": "he will know",
+   "is": "hann mun vita"
+  },
+  "participle": {
+   "en": "known",
+   "is": "vitað"
+  }
+ },
+ {
+  "id": "a2:889",
+  "infinitive": {
+   "en": "lay",
+   "is": "leggja"
+  },
+  "present": {
+   "en": "I lay · he lays",
+   "is": "ég legg · hann leggur"
+  },
+  "continuous": {
+   "en": "he is laying",
+   "is": "hann er að leggja"
+  },
+  "past": {
+   "en": "he laid",
+   "is": "hann lagði"
+  },
+  "perfect": {
+   "en": "he has laid",
+   "is": "hann hefur lagt"
+  },
+  "future": {
+   "en": "he will lay",
+   "is": "hann mun leggja"
+  },
+  "participle": {
+   "en": "laid",
+   "is": "lagt"
+  }
+ },
+ {
+  "id": "a2:539",
+  "infinitive": {
+   "en": "lead",
+   "is": "leiða • stjórna"
+  },
+  "present": {
+   "en": "I lead · he leads",
+   "is": "ég leiði · hann leiðir"
+  },
+  "continuous": {
+   "en": "he is leading",
+   "is": "hann er að leiða"
+  },
+  "past": {
+   "en": "he led",
+   "is": "hann leiddi"
+  },
+  "perfect": {
+   "en": "he has led",
+   "is": "hann hefur leitt"
+  },
+  "future": {
+   "en": "he will lead",
+   "is": "hann mun leiða"
+  },
+  "participle": {
+   "en": "led",
+   "is": "leitt"
+  }
+ },
+ {
+  "id": "b1:120",
+  "infinitive": {
+   "en": "lean",
+   "is": "halla sér"
+  },
+  "present": {
+   "en": "I lean · he leans",
+   "is": "ég halla mér · hann hallar sér"
+  },
+  "continuous": {
+   "en": "he is leaning",
+   "is": "hann hallar sér núna"
+  },
+  "past": {
+   "en": "he leaned / leant",
+   "is": "hann hallaði sér"
+  },
+  "perfect": {
+   "en": "he has leaned / leant",
+   "is": "hann hefur hallað sér"
+  },
+  "future": {
+   "en": "he will lean",
+   "is": "hann mun halla sér"
+  },
+  "participle": {
+   "en": "leaned / leant",
+   "is": "hallað sér"
+  }
+ },
+ {
+  "id": "a1:4",
+  "infinitive": {
+   "en": "learn",
+   "is": "læra"
+  },
+  "present": {
+   "en": "I learn · he learns",
+   "is": "ég læri · hann lærir"
+  },
+  "continuous": {
+   "en": "he is learning",
+   "is": "hann er að læra"
+  },
+  "past": {
+   "en": "he learnt / learned",
+   "is": "hann lærði"
+  },
+  "perfect": {
+   "en": "he has learnt / learned",
+   "is": "hann hefur lært"
+  },
+  "future": {
+   "en": "he will learn",
+   "is": "hann mun læra"
+  },
+  "participle": {
+   "en": "learnt / learned",
+   "is": "lært"
+  }
+ },
+ {
+  "id": "a2:2",
+  "infinitive": {
+   "en": "leave",
+   "is": "fara • skilja eftir"
+  },
+  "present": {
+   "en": "I leave · he leaves",
+   "is": "ég fer · hann fer"
+  },
+  "continuous": {
+   "en": "he is leaving",
+   "is": "hann er að fara"
+  },
+  "past": {
+   "en": "he left",
+   "is": "hann fór"
+  },
+  "perfect": {
+   "en": "he has left",
+   "is": "hann hefur farið"
+  },
+  "future": {
+   "en": "he will leave",
+   "is": "hann mun fara"
+  },
+  "participle": {
+   "en": "left",
+   "is": "farið"
+  }
+ },
+ {
+  "id": "a2:877",
+  "infinitive": {
+   "en": "lend",
+   "is": "lána"
+  },
+  "present": {
+   "en": "I lend · he lends",
+   "is": "ég lána · hann lánar"
+  },
+  "continuous": {
+   "en": "he is lending",
+   "is": "hann er að lána"
+  },
+  "past": {
+   "en": "he lent",
+   "is": "hann lánaði"
+  },
+  "perfect": {
+   "en": "he has lent",
+   "is": "hann hefur lánað"
+  },
+  "future": {
+   "en": "he will lend",
+   "is": "hann mun lána"
+  },
+  "participle": {
+   "en": "lent",
+   "is": "lánað"
+  }
+ },
+ {
+  "id": "a1:356",
+  "infinitive": {
+   "en": "let",
+   "is": "leyfa • láta"
+  },
+  "present": {
+   "en": "I let · he lets",
+   "is": "ég leyfi · hann leyfir"
+  },
+  "continuous": {
+   "en": "he is letting",
+   "is": "hann er að leyfa"
+  },
+  "past": {
+   "en": "he let",
+   "is": "hann leyfði"
+  },
+  "perfect": {
+   "en": "he has let",
+   "is": "hann hefur leyft"
+  },
+  "future": {
+   "en": "he will let",
+   "is": "hann mun leyfa"
+  },
+  "participle": {
+   "en": "let",
+   "is": "leyft"
+  }
+ },
+ {
+  "id": "a1:377",
+  "infinitive": {
+   "en": "lie",
+   "is": "liggja"
+  },
+  "present": {
+   "en": "I lie · he lies",
+   "is": "ég ligg · hann liggur"
+  },
+  "continuous": {
+   "en": "he is lying",
+   "is": "hann liggur núna"
+  },
+  "past": {
+   "en": "he lay",
+   "is": "hann lá"
+  },
+  "perfect": {
+   "en": "he has lain",
+   "is": "hann hefur legið"
+  },
+  "future": {
+   "en": "he will lie",
+   "is": "hann mun liggja"
+  },
+  "participle": {
+   "en": "lain",
+   "is": "legið"
+  }
+ },
+ {
+  "id": "a2:75",
+  "infinitive": {
+   "en": "light",
+   "is": "kveikja • kveikja í"
+  },
+  "present": {
+   "en": "I light · he lights",
+   "is": "ég kveiki · hann kveikir"
+  },
+  "continuous": {
+   "en": "he is lighting",
+   "is": "hann er að kveikja"
+  },
+  "past": {
+   "en": "he lit",
+   "is": "hann kveikti"
+  },
+  "perfect": {
+   "en": "he has lit",
+   "is": "hann hefur kveikt"
+  },
+  "future": {
+   "en": "he will light",
+   "is": "hann mun kveikja"
+  },
+  "participle": {
+   "en": "lit",
+   "is": "kveikt"
+  }
+ },
+ {
+  "id": "a1:620",
+  "infinitive": {
+   "en": "lose",
+   "is": "tapa • týna"
+  },
+  "present": {
+   "en": "I lose · he loses",
+   "is": "ég tapa · hann tapar"
+  },
+  "continuous": {
+   "en": "he is losing",
+   "is": "hann er að tapa"
+  },
+  "past": {
+   "en": "he lost",
+   "is": "hann tapaði"
+  },
+  "perfect": {
+   "en": "he has lost",
+   "is": "hann hefur tapað"
+  },
+  "future": {
+   "en": "he will lose",
+   "is": "hann mun tapa"
+  },
+  "participle": {
+   "en": "lost",
+   "is": "tapað"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "make",
+   "is": "búa til • gera"
+  },
+  "present": {
+   "en": "I make · he makes",
+   "is": "ég bý til · hann býr til"
+  },
+  "continuous": {
+   "en": "he is making",
+   "is": "hann er að búa til"
+  },
+  "past": {
+   "en": "he made",
+   "is": "hann bjó til"
+  },
+  "perfect": {
+   "en": "he has made",
+   "is": "hann hefur búið til"
+  },
+  "future": {
+   "en": "he will make",
+   "is": "hann mun búa til"
+  },
+  "participle": {
+   "en": "made",
+   "is": "búið til"
+  }
+ },
+ {
+  "id": "a1:75",
+  "infinitive": {
+   "en": "mean",
+   "is": "meina • þýða"
+  },
+  "present": {
+   "en": "I mean · he means",
+   "is": "ég meina · hann meinar"
+  },
+  "continuous": {
+   "en": "",
+   "is": ""
+  },
+  "past": {
+   "en": "he meant",
+   "is": "hann meinti"
+  },
+  "perfect": {
+   "en": "he has meant",
+   "is": "hann hefur meint"
+  },
+  "future": {
+   "en": "he will mean",
+   "is": "hann mun meina"
+  },
+  "participle": {
+   "en": "meant",
+   "is": "meint"
+  }
+ },
+ {
+  "id": "a2:1300",
+  "infinitive": {
+   "en": "meet",
+   "is": "hitta • hittast"
+  },
+  "present": {
+   "en": "I meet · he meets",
+   "is": "ég hitti · hann hittir"
+  },
+  "continuous": {
+   "en": "he is meeting",
+   "is": "hann er að hitta"
+  },
+  "past": {
+   "en": "he met",
+   "is": "hann hitti"
+  },
+  "perfect": {
+   "en": "he has met",
+   "is": "hann hefur hitt"
+  },
+  "future": {
+   "en": "he will meet",
+   "is": "hann mun hitta"
+  },
+  "participle": {
+   "en": "met",
+   "is": "hitt"
+  }
+ },
+ {
+  "id": "b1:1396",
+  "infinitive": {
+   "en": "mislead",
+   "is": "afvegaleiða • blekkja"
+  },
+  "present": {
+   "en": "I mislead · he misleads",
+   "is": "ég afvegaleiði · hann afvegaleiðir"
+  },
+  "continuous": {
+   "en": "he is misleading",
+   "is": "hann er að afvegaleiða"
+  },
+  "past": {
+   "en": "he misled",
+   "is": "hann afvegaleiddi"
+  },
+  "perfect": {
+   "en": "he has misled",
+   "is": "hann hefur afvegaleitt"
+  },
+  "future": {
+   "en": "he will mislead",
+   "is": "hann mun afvegaleiða"
+  },
+  "participle": {
+   "en": "misled",
+   "is": "afvegaleitt"
+  }
+ },
+ {
+  "id": "b1:1816",
+  "infinitive": {
+   "en": "mow",
+   "is": "slá"
+  },
+  "present": {
+   "en": "I mow · he mows",
+   "is": "ég slæ · hann slær"
+  },
+  "continuous": {
+   "en": "he is mowing",
+   "is": "hann er að slá"
+  },
+  "past": {
+   "en": "he mowed",
+   "is": "hann sló"
+  },
+  "perfect": {
+   "en": "he has mown / mowed",
+   "is": "hann hefur slegið"
+  },
+  "future": {
+   "en": "he will mow",
+   "is": "hann mun slá"
+  },
+  "participle": {
+   "en": "mown / mowed",
+   "is": "slegið"
+  }
+ },
+ {
+  "id": "b1:2958",
+  "infinitive": {
+   "en": "overcome",
+   "is": "sigrast á"
+  },
+  "present": {
+   "en": "I overcome · he overcomes",
+   "is": "ég sigrast á · hann sigrast á"
+  },
+  "continuous": {
+   "en": "he is overcoming",
+   "is": "hann er að sigrast á"
+  },
+  "past": {
+   "en": "he overcame",
+   "is": "hann sigraðist á"
+  },
+  "perfect": {
+   "en": "he has overcome",
+   "is": "hann hefur sigrast á"
+  },
+  "future": {
+   "en": "he will overcome",
+   "is": "hann mun sigrast á"
+  },
+  "participle": {
+   "en": "overcome",
+   "is": "sigrast á"
+  }
+ },
+ {
+  "id": "b1:3101",
+  "infinitive": {
+   "en": "oversleep",
+   "is": "sofa yfir sig"
+  },
+  "present": {
+   "en": "I oversleep · he oversleeps",
+   "is": "ég sef yfir mig · hann sefur yfir sig"
+  },
+  "continuous": {
+   "en": "he is oversleeping",
+   "is": "hann er að sofa yfir sig"
+  },
+  "past": {
+   "en": "he overslept",
+   "is": "hann svaf yfir sig"
+  },
+  "perfect": {
+   "en": "he has overslept",
+   "is": "hann hefur sofið yfir sig"
+  },
+  "future": {
+   "en": "he will oversleep",
+   "is": "hann mun sofa yfir sig"
+  },
+  "participle": {
+   "en": "overslept",
+   "is": "sofið yfir sig"
+  }
+ },
+ {
+  "id": "b1:2948",
+  "infinitive": {
+   "en": "overtake",
+   "is": "taka fram úr"
+  },
+  "present": {
+   "en": "I overtake · he overtakes",
+   "is": "ég tek fram úr · hann tekur fram úr"
+  },
+  "continuous": {
+   "en": "he is overtaking",
+   "is": "hann er að taka fram úr"
+  },
+  "past": {
+   "en": "he overtook",
+   "is": "hann tók fram úr"
+  },
+  "perfect": {
+   "en": "he has overtaken",
+   "is": "hann hefur tekið fram úr"
+  },
+  "future": {
+   "en": "he will overtake",
+   "is": "hann mun taka fram úr"
+  },
+  "participle": {
+   "en": "overtaken",
+   "is": "tekið fram úr"
+  }
+ },
+ {
+  "id": "a1:778",
+  "infinitive": {
+   "en": "pay",
+   "is": "borga"
+  },
+  "present": {
+   "en": "I pay · he pays",
+   "is": "ég borga · hann borgar"
+  },
+  "continuous": {
+   "en": "he is paying",
+   "is": "hann er að borga"
+  },
+  "past": {
+   "en": "he paid",
+   "is": "hann borgaði"
+  },
+  "perfect": {
+   "en": "he has paid",
+   "is": "hann hefur borgað"
+  },
+  "future": {
+   "en": "he will pay",
+   "is": "hann mun borga"
+  },
+  "participle": {
+   "en": "paid",
+   "is": "borgað"
+  }
+ },
+ {
+  "id": "b1:424",
+  "infinitive": {
+   "en": "prove",
+   "is": "sanna"
+  },
+  "present": {
+   "en": "I prove · he proves",
+   "is": "ég sanna · hann sannar"
+  },
+  "continuous": {
+   "en": "he is proving",
+   "is": "hann er að sanna"
+  },
+  "past": {
+   "en": "he proved",
+   "is": "hann sannaði"
+  },
+  "perfect": {
+   "en": "he has proved / proven",
+   "is": "hann hefur sannað"
+  },
+  "future": {
+   "en": "he will prove",
+   "is": "hann mun sanna"
+  },
+  "participle": {
+   "en": "proved / proven",
+   "is": "sannað"
+  }
+ },
+ {
+  "id": "a1:363",
+  "infinitive": {
+   "en": "put",
+   "is": "setja • leggja"
+  },
+  "present": {
+   "en": "I put · he puts",
+   "is": "ég set · hann setur"
+  },
+  "continuous": {
+   "en": "he is putting",
+   "is": "hann er að setja"
+  },
+  "past": {
+   "en": "he put",
+   "is": "hann setti"
+  },
+  "perfect": {
+   "en": "he has put",
+   "is": "hann hefur sett"
+  },
+  "future": {
+   "en": "he will put",
+   "is": "hann mun setja"
+  },
+  "participle": {
+   "en": "put",
+   "is": "sett"
+  }
+ },
+ {
+  "id": "a1:369",
+  "infinitive": {
+   "en": "read",
+   "is": "lesa"
+  },
+  "present": {
+   "en": "I read · he reads",
+   "is": "ég les · hann les"
+  },
+  "continuous": {
+   "en": "he is reading",
+   "is": "hann er að lesa"
+  },
+  "past": {
+   "en": "he read",
+   "is": "hann las"
+  },
+  "perfect": {
+   "en": "he has read",
+   "is": "hann hefur lesið"
+  },
+  "future": {
+   "en": "he will read",
+   "is": "hann mun lesa"
+  },
+  "participle": {
+   "en": "read",
+   "is": "lesið"
+  }
+ },
+ {
+  "id": "a2:1150",
+  "infinitive": {
+   "en": "ride",
+   "is": "ríða • hjóla"
+  },
+  "present": {
+   "en": "I ride · he rides",
+   "is": "ég ríð · hann ríður"
+  },
+  "continuous": {
+   "en": "he is riding",
+   "is": "hann er að ríða"
+  },
+  "past": {
+   "en": "he rode",
+   "is": "hann reið"
+  },
+  "perfect": {
+   "en": "he has ridden",
+   "is": "hann hefur riðið"
+  },
+  "future": {
+   "en": "he will ride",
+   "is": "hann mun ríða"
+  },
+  "participle": {
+   "en": "ridden",
+   "is": "riðið"
+  }
+ },
+ {
+  "id": "a2:817",
+  "infinitive": {
+   "en": "ring",
+   "is": "hringja"
+  },
+  "present": {
+   "en": "I ring · he rings",
+   "is": "ég hringi · hann hringir"
+  },
+  "continuous": {
+   "en": "he is ringing",
+   "is": "hann er að hringja"
+  },
+  "past": {
+   "en": "he rang",
+   "is": "hann hringdi"
+  },
+  "perfect": {
+   "en": "he has rung",
+   "is": "hann hefur hringt"
+  },
+  "future": {
+   "en": "he will ring",
+   "is": "hann mun hringja"
+  },
+  "participle": {
+   "en": "rung",
+   "is": "hringt"
+  }
+ },
+ {
+  "id": "a2:116",
+  "infinitive": {
+   "en": "rise",
+   "is": "rísa • koma upp"
+  },
+  "present": {
+   "en": "I rise · he rises",
+   "is": "ég rís · hann rís"
+  },
+  "continuous": {
+   "en": "he is rising",
+   "is": "hann er að rísa"
+  },
+  "past": {
+   "en": "he rose",
+   "is": "hann reis"
+  },
+  "perfect": {
+   "en": "he has risen",
+   "is": "hann hefur risið"
+  },
+  "future": {
+   "en": "he will rise",
+   "is": "hann mun rísa"
+  },
+  "participle": {
+   "en": "risen",
+   "is": "risið"
+  }
+ },
+ {
+  "id": "a1:357",
+  "infinitive": {
+   "en": "run",
+   "is": "hlaupa • ganga"
+  },
+  "present": {
+   "en": "I run · he runs",
+   "is": "ég hleyp · hann hleypur"
+  },
+  "continuous": {
+   "en": "he is running",
+   "is": "hann er að hlaupa"
+  },
+  "past": {
+   "en": "he ran",
+   "is": "hann hljóp"
+  },
+  "perfect": {
+   "en": "he has run",
+   "is": "hann hefur hlaupið"
+  },
+  "future": {
+   "en": "he will run",
+   "is": "hann mun hlaupa"
+  },
+  "participle": {
+   "en": "run",
+   "is": "hlaupið"
+  }
+ },
+ {
+  "id": "a1:505",
+  "infinitive": {
+   "en": "say",
+   "is": "segja"
+  },
+  "present": {
+   "en": "I say · he says",
+   "is": "ég segi · hann segir"
+  },
+  "continuous": {
+   "en": "he is saying",
+   "is": "hann er að segja"
+  },
+  "past": {
+   "en": "he said",
+   "is": "hann sagði"
+  },
+  "perfect": {
+   "en": "he has said",
+   "is": "hann hefur sagt"
+  },
+  "future": {
+   "en": "he will say",
+   "is": "hann mun segja"
+  },
+  "participle": {
+   "en": "said",
+   "is": "sagt"
+  }
+ },
+ {
+  "id": "a1:539",
+  "infinitive": {
+   "en": "see",
+   "is": "sjá"
+  },
+  "present": {
+   "en": "I see · he sees",
+   "is": "ég sé · hann sér"
+  },
+  "continuous": {
+   "en": "",
+   "is": ""
+  },
+  "past": {
+   "en": "he saw",
+   "is": "hann sá"
+  },
+  "perfect": {
+   "en": "he has seen",
+   "is": "hann hefur séð"
+  },
+  "future": {
+   "en": "he will see",
+   "is": "hann mun sjá"
+  },
+  "participle": {
+   "en": "seen",
+   "is": "séð"
+  }
+ },
+ {
+  "id": "a1:619",
+  "infinitive": {
+   "en": "sell",
+   "is": "selja"
+  },
+  "present": {
+   "en": "I sell · he sells",
+   "is": "ég sel · hann selur"
+  },
+  "continuous": {
+   "en": "he is selling",
+   "is": "hann er að selja"
+  },
+  "past": {
+   "en": "he sold",
+   "is": "hann seldi"
+  },
+  "perfect": {
+   "en": "he has sold",
+   "is": "hann hefur selt"
+  },
+  "future": {
+   "en": "he will sell",
+   "is": "hann mun selja"
+  },
+  "participle": {
+   "en": "sold",
+   "is": "selt"
+  }
+ },
+ {
+  "id": "a1:511",
+  "infinitive": {
+   "en": "send",
+   "is": "senda"
+  },
+  "present": {
+   "en": "I send · he sends",
+   "is": "ég sendi · hann sendir"
+  },
+  "continuous": {
+   "en": "he is sending",
+   "is": "hann er að senda"
+  },
+  "past": {
+   "en": "he sent",
+   "is": "hann sendi"
+  },
+  "perfect": {
+   "en": "he has sent",
+   "is": "hann hefur sent"
+  },
+  "future": {
+   "en": "he will send",
+   "is": "hann mun senda"
+  },
+  "participle": {
+   "en": "sent",
+   "is": "sent"
+  }
+ },
+ {
+  "id": "b1:892",
+  "infinitive": {
+   "en": "set",
+   "is": "ákveða • stilla"
+  },
+  "present": {
+   "en": "I set · he sets",
+   "is": "ég ákveð · hann ákveður"
+  },
+  "continuous": {
+   "en": "he is setting",
+   "is": "hann er að ákveða"
+  },
+  "past": {
+   "en": "he set",
+   "is": "hann ákvað"
+  },
+  "perfect": {
+   "en": "he has set",
+   "is": "hann hefur ákveðið"
+  },
+  "future": {
+   "en": "he will set",
+   "is": "hann mun ákveða"
+  },
+  "participle": {
+   "en": "set",
+   "is": "ákveðið"
+  }
+ },
+ {
+  "id": "a2:991",
+  "infinitive": {
+   "en": "sew",
+   "is": "sauma"
+  },
+  "present": {
+   "en": "I sew · he sews",
+   "is": "ég sauma · hann saumar"
+  },
+  "continuous": {
+   "en": "he is sewing",
+   "is": "hann er að sauma"
+  },
+  "past": {
+   "en": "he sewed",
+   "is": "hann saumaði"
+  },
+  "perfect": {
+   "en": "he has sewn / sewed",
+   "is": "hann hefur saumað"
+  },
+  "future": {
+   "en": "he will sew",
+   "is": "hann mun sauma"
+  },
+  "participle": {
+   "en": "sewn / sewed",
+   "is": "saumað"
+  }
+ },
+ {
+  "id": "b1:2530",
+  "infinitive": {
+   "en": "shake",
+   "is": "hrista"
+  },
+  "present": {
+   "en": "I shake · he shakes",
+   "is": "ég hristi · hann hristir"
+  },
+  "continuous": {
+   "en": "he is shaking",
+   "is": "hann er að hrista"
+  },
+  "past": {
+   "en": "he shook",
+   "is": "hann hristi"
+  },
+  "perfect": {
+   "en": "he has shaken",
+   "is": "hann hefur hrist"
+  },
+  "future": {
+   "en": "he will shake",
+   "is": "hann mun hrista"
+  },
+  "participle": {
+   "en": "shaken",
+   "is": "hrist"
+  }
+ },
+ {
+  "id": "a2:1214",
+  "infinitive": {
+   "en": "shine",
+   "is": "skína"
+  },
+  "present": {
+   "en": "it shines",
+   "is": "það skín"
+  },
+  "continuous": {
+   "en": "it is shining",
+   "is": "það skín núna"
+  },
+  "past": {
+   "en": "it shone",
+   "is": "það skein"
+  },
+  "perfect": {
+   "en": "it has shone",
+   "is": "það hefur skinið"
+  },
+  "future": {
+   "en": "it will shine",
+   "is": "það mun skína"
+  },
+  "participle": {
+   "en": "shone",
+   "is": "skinið"
+  }
+ },
+ {
+  "id": "a2:1219",
+  "infinitive": {
+   "en": "shoot",
+   "is": "skjóta"
+  },
+  "present": {
+   "en": "I shoot · he shoots",
+   "is": "ég skýt · hann skýtur"
+  },
+  "continuous": {
+   "en": "he is shooting",
+   "is": "hann er að skjóta"
+  },
+  "past": {
+   "en": "he shot",
+   "is": "hann skaut"
+  },
+  "perfect": {
+   "en": "he has shot",
+   "is": "hann hefur skotið"
+  },
+  "future": {
+   "en": "he will shoot",
+   "is": "hann mun skjóta"
+  },
+  "participle": {
+   "en": "shot",
+   "is": "skotið"
+  }
+ },
+ {
+  "id": "a2:1755",
+  "infinitive": {
+   "en": "show",
+   "is": "sýna"
+  },
+  "present": {
+   "en": "I show · he shows",
+   "is": "ég sýni · hann sýnir"
+  },
+  "continuous": {
+   "en": "he is showing",
+   "is": "hann er að sýna"
+  },
+  "past": {
+   "en": "he showed",
+   "is": "hann sýndi"
+  },
+  "perfect": {
+   "en": "he has shown / showed",
+   "is": "hann hefur sýnt"
+  },
+  "future": {
+   "en": "he will show",
+   "is": "hann mun sýna"
+  },
+  "participle": {
+   "en": "shown / showed",
+   "is": "sýnt"
+  }
+ },
+ {
+  "id": "b2:549",
+  "infinitive": {
+   "en": "shrink",
+   "is": "skreppa saman • hlaupa"
+  },
+  "present": {
+   "en": "it shrinks",
+   "is": "það skreppur saman"
+  },
+  "continuous": {
+   "en": "it is shrinking",
+   "is": "það er að skreppa saman"
+  },
+  "past": {
+   "en": "it shrank",
+   "is": "það skrapp saman"
+  },
+  "perfect": {
+   "en": "it has shrunk",
+   "is": "það hefur skroppið saman"
+  },
+  "future": {
+   "en": "it will shrink",
+   "is": "það mun skreppa saman"
+  },
+  "participle": {
+   "en": "shrunk",
+   "is": "skroppið saman"
+  }
+ },
+ {
+  "id": "a1:673",
+  "infinitive": {
+   "en": "shut",
+   "is": "loka"
+  },
+  "present": {
+   "en": "I shut · he shuts",
+   "is": "ég loka · hann lokar"
+  },
+  "continuous": {
+   "en": "he is shutting",
+   "is": "hann er að loka"
+  },
+  "past": {
+   "en": "he shut",
+   "is": "hann lokaði"
+  },
+  "perfect": {
+   "en": "he has shut",
+   "is": "hann hefur lokað"
+  },
+  "future": {
+   "en": "he will shut",
+   "is": "hann mun loka"
+  },
+  "participle": {
+   "en": "shut",
+   "is": "lokað"
+  }
+ },
+ {
+  "id": "a1:557",
+  "infinitive": {
+   "en": "sing",
+   "is": "syngja"
+  },
+  "present": {
+   "en": "I sing · he sings",
+   "is": "ég syng · hann syngur"
+  },
+  "continuous": {
+   "en": "he is singing",
+   "is": "hann er að syngja"
+  },
+  "past": {
+   "en": "he sang",
+   "is": "hann söng"
+  },
+  "perfect": {
+   "en": "he has sung",
+   "is": "hann hefur sungið"
+  },
+  "future": {
+   "en": "he will sing",
+   "is": "hann mun syngja"
+  },
+  "participle": {
+   "en": "sung",
+   "is": "sungið"
+  }
+ },
+ {
+  "id": "b1:2626",
+  "infinitive": {
+   "en": "sink",
+   "is": "sökkva"
+  },
+  "present": {
+   "en": "I sink · he sinks",
+   "is": "ég sekk · hann sekkur"
+  },
+  "continuous": {
+   "en": "he is sinking",
+   "is": "hann er að sökkva"
+  },
+  "past": {
+   "en": "he sank",
+   "is": "hann sökk"
+  },
+  "perfect": {
+   "en": "he has sunk",
+   "is": "hann hefur sokkið"
+  },
+  "future": {
+   "en": "he will sink",
+   "is": "hann mun sökkva"
+  },
+  "participle": {
+   "en": "sunk",
+   "is": "sokkið"
+  }
+ },
+ {
+  "id": "a1:558",
+  "infinitive": {
+   "en": "sit",
+   "is": "sitja"
+  },
+  "present": {
+   "en": "I sit · he sits",
+   "is": "ég sit · hann situr"
+  },
+  "continuous": {
+   "en": "he is sitting",
+   "is": "hann situr núna"
+  },
+  "past": {
+   "en": "he sat",
+   "is": "hann sat"
+  },
+  "perfect": {
+   "en": "he has sat",
+   "is": "hann hefur setið"
+  },
+  "future": {
+   "en": "he will sit",
+   "is": "hann mun sitja"
+  },
+  "participle": {
+   "en": "sat",
+   "is": "setið"
+  }
+ },
+ {
+  "id": "a1:512",
+  "infinitive": {
+   "en": "sleep",
+   "is": "sofa"
+  },
+  "present": {
+   "en": "I sleep · he sleeps",
+   "is": "ég sef · hann sefur"
+  },
+  "continuous": {
+   "en": "he is sleeping",
+   "is": "hann sefur núna"
+  },
+  "past": {
+   "en": "he slept",
+   "is": "hann svaf"
+  },
+  "perfect": {
+   "en": "he has slept",
+   "is": "hann hefur sofið"
+  },
+  "future": {
+   "en": "he will sleep",
+   "is": "hann mun sofa"
+  },
+  "participle": {
+   "en": "slept",
+   "is": "sofið"
+  }
+ },
+ {
+  "id": "a2:1181",
+  "infinitive": {
+   "en": "slide",
+   "is": "renna • skrika"
+  },
+  "present": {
+   "en": "I slide · he slides",
+   "is": "ég renn · hann rennur"
+  },
+  "continuous": {
+   "en": "he is sliding",
+   "is": "hann er að renna"
+  },
+  "past": {
+   "en": "he slid",
+   "is": "hann rann"
+  },
+  "perfect": {
+   "en": "he has slid",
+   "is": "hann hefur runnið"
+  },
+  "future": {
+   "en": "he will slide",
+   "is": "hann mun renna"
+  },
+  "participle": {
+   "en": "slid",
+   "is": "runnið"
+  }
+ },
+ {
+  "id": "a2:1163",
+  "infinitive": {
+   "en": "smell",
+   "is": "lykta • finna lykt"
+  },
+  "present": {
+   "en": "I smell · he smells",
+   "is": "ég lykta · hann lyktar"
+  },
+  "continuous": {
+   "en": "he is smelling",
+   "is": "hann er að lykta"
+  },
+  "past": {
+   "en": "he smelt / smelled",
+   "is": "hann lyktaði"
+  },
+  "perfect": {
+   "en": "he has smelt / smelled",
+   "is": "hann hefur lyktað"
+  },
+  "future": {
+   "en": "he will smell",
+   "is": "hann mun lykta"
+  },
+  "participle": {
+   "en": "smelt / smelled",
+   "is": "lyktað"
+  }
+ },
+ {
+  "id": "b1:2454",
+  "infinitive": {
+   "en": "sneak",
+   "is": "læðast"
+  },
+  "present": {
+   "en": "I sneak · he sneaks",
+   "is": "ég læðist · hann læðist"
+  },
+  "continuous": {
+   "en": "he is sneaking",
+   "is": "hann er að læðast"
+  },
+  "past": {
+   "en": "he sneaked",
+   "is": "hann læddist"
+  },
+  "perfect": {
+   "en": "he has sneaked",
+   "is": "hann hefur læðst"
+  },
+  "future": {
+   "en": "he will sneak",
+   "is": "hann mun læðast"
+  },
+  "participle": {
+   "en": "sneaked",
+   "is": "læðst"
+  }
+ },
+ {
+  "id": "b1:2372",
+  "infinitive": {
+   "en": "sow",
+   "is": "sá"
+  },
+  "present": {
+   "en": "I sow · he sows",
+   "is": "ég sái · hann sáir"
+  },
+  "continuous": {
+   "en": "he is sowing",
+   "is": "hann er að sá"
+  },
+  "past": {
+   "en": "he sowed",
+   "is": "hann sáði"
+  },
+  "perfect": {
+   "en": "he has sown / sowed",
+   "is": "hann hefur sáð"
+  },
+  "future": {
+   "en": "he will sow",
+   "is": "hann mun sá"
+  },
+  "participle": {
+   "en": "sown / sowed",
+   "is": "sáð"
+  }
+ },
+ {
+  "id": "a1:5",
+  "infinitive": {
+   "en": "speak",
+   "is": "tala"
+  },
+  "present": {
+   "en": "I speak · he speaks",
+   "is": "ég tala · hann talar"
+  },
+  "continuous": {
+   "en": "he is speaking",
+   "is": "hann er að tala"
+  },
+  "past": {
+   "en": "he spoke",
+   "is": "hann talaði"
+  },
+  "perfect": {
+   "en": "he has spoken",
+   "is": "hann hefur talað"
+  },
+  "future": {
+   "en": "he will speak",
+   "is": "hann mun tala"
+  },
+  "participle": {
+   "en": "spoken",
+   "is": "talað"
+  }
+ },
+ {
+  "id": "a1:717",
+  "infinitive": {
+   "en": "spell",
+   "is": "stafa"
+  },
+  "present": {
+   "en": "I spell · he spells",
+   "is": "ég stafa · hann stafar"
+  },
+  "continuous": {
+   "en": "he is spelling",
+   "is": "hann er að stafa"
+  },
+  "past": {
+   "en": "he spelt / spelled",
+   "is": "hann stafaði"
+  },
+  "perfect": {
+   "en": "he has spelt / spelled",
+   "is": "hann hefur stafað"
+  },
+  "future": {
+   "en": "he will spell",
+   "is": "hann mun stafa"
+  },
+  "participle": {
+   "en": "spelt / spelled",
+   "is": "stafað"
+  }
+ },
+ {
+  "id": "a2:1511",
+  "infinitive": {
+   "en": "spend",
+   "is": "eyða • verja"
+  },
+  "present": {
+   "en": "I spend · he spends",
+   "is": "ég eyði · hann eyðir"
+  },
+  "continuous": {
+   "en": "he is spending",
+   "is": "hann er að eyða"
+  },
+  "past": {
+   "en": "he spent",
+   "is": "hann eyddi"
+  },
+  "perfect": {
+   "en": "he has spent",
+   "is": "hann hefur eytt"
+  },
+  "future": {
+   "en": "he will spend",
+   "is": "hann mun eyða"
+  },
+  "participle": {
+   "en": "spent",
+   "is": "eytt"
+  }
+ },
+ {
+  "id": "b1:2684",
+  "infinitive": {
+   "en": "spin",
+   "is": "spinna • snúast"
+  },
+  "present": {
+   "en": "I spin · he spins",
+   "is": "ég spinn · hann spinnur"
+  },
+  "continuous": {
+   "en": "he is spinning",
+   "is": "hann er að spinna"
+  },
+  "past": {
+   "en": "he spun",
+   "is": "hann spann"
+  },
+  "perfect": {
+   "en": "he has spun",
+   "is": "hann hefur spunnið"
+  },
+  "future": {
+   "en": "he will spin",
+   "is": "hann mun spinna"
+  },
+  "participle": {
+   "en": "spun",
+   "is": "spunnið"
+  }
+ },
+ {
+  "id": "b1:2707",
+  "infinitive": {
+   "en": "spit",
+   "is": "hrækja • spýta"
+  },
+  "present": {
+   "en": "I spit · he spits",
+   "is": "ég hræki · hann hrækir"
+  },
+  "continuous": {
+   "en": "he is spitting",
+   "is": "hann er að hrækja"
+  },
+  "past": {
+   "en": "he spat",
+   "is": "hann hrækti"
+  },
+  "perfect": {
+   "en": "he has spat",
+   "is": "hann hefur hrækt"
+  },
+  "future": {
+   "en": "he will spit",
+   "is": "hann mun hrækja"
+  },
+  "participle": {
+   "en": "spat",
+   "is": "hrækt"
+  }
+ },
+ {
+  "id": "b1:2662",
+  "infinitive": {
+   "en": "split",
+   "is": "kljúfa"
+  },
+  "present": {
+   "en": "I split · he splits",
+   "is": "ég klýf · hann klýfur"
+  },
+  "continuous": {
+   "en": "he is splitting",
+   "is": "hann er að kljúfa"
+  },
+  "past": {
+   "en": "he split",
+   "is": "hann klauf"
+  },
+  "perfect": {
+   "en": "he has split",
+   "is": "hann hefur klofið"
+  },
+  "future": {
+   "en": "he will split",
+   "is": "hann mun kljúfa"
+  },
+  "participle": {
+   "en": "split",
+   "is": "klofið"
+  }
+ },
+ {
+  "id": "b1:3055",
+  "infinitive": {
+   "en": "spoil",
+   "is": "spilla • skemma"
+  },
+  "present": {
+   "en": "I spoil · he spoils",
+   "is": "ég spilli · hann spillir"
+  },
+  "continuous": {
+   "en": "he is spoiling",
+   "is": "hann er að spilla"
+  },
+  "past": {
+   "en": "he spoilt / spoiled",
+   "is": "hann spillti"
+  },
+  "perfect": {
+   "en": "he has spoilt / spoiled",
+   "is": "hann hefur spillt"
+  },
+  "future": {
+   "en": "he will spoil",
+   "is": "hann mun spilla"
+  },
+  "participle": {
+   "en": "spoilt / spoiled",
+   "is": "spillt"
+  }
+ },
+ {
+  "id": "b1:3050",
+  "infinitive": {
+   "en": "spread",
+   "is": "dreifa • breiða út"
+  },
+  "present": {
+   "en": "I spread · he spreads",
+   "is": "ég dreifi · hann dreifir"
+  },
+  "continuous": {
+   "en": "he is spreading",
+   "is": "hann er að dreifa"
+  },
+  "past": {
+   "en": "he spread",
+   "is": "hann dreifði"
+  },
+  "perfect": {
+   "en": "he has spread",
+   "is": "hann hefur dreift"
+  },
+  "future": {
+   "en": "he will spread",
+   "is": "hann mun dreifa"
+  },
+  "participle": {
+   "en": "spread",
+   "is": "dreift"
+  }
+ },
+ {
+  "id": "a1:576",
+  "infinitive": {
+   "en": "stand",
+   "is": "standa"
+  },
+  "present": {
+   "en": "I stand · he stands",
+   "is": "ég stend · hann stendur"
+  },
+  "continuous": {
+   "en": "he is standing",
+   "is": "hann stendur núna"
+  },
+  "past": {
+   "en": "he stood",
+   "is": "hann stóð"
+  },
+  "perfect": {
+   "en": "he has stood",
+   "is": "hann hefur staðið"
+  },
+  "future": {
+   "en": "he will stand",
+   "is": "hann mun standa"
+  },
+  "participle": {
+   "en": "stood",
+   "is": "staðið"
+  }
+ },
+ {
+  "id": "a2:1375",
+  "infinitive": {
+   "en": "steal",
+   "is": "stela"
+  },
+  "present": {
+   "en": "I steal · he steals",
+   "is": "ég stel · hann stelur"
+  },
+  "continuous": {
+   "en": "he is stealing",
+   "is": "hann er að stela"
+  },
+  "past": {
+   "en": "he stole",
+   "is": "hann stal"
+  },
+  "perfect": {
+   "en": "he has stolen",
+   "is": "hann hefur stolið"
+  },
+  "future": {
+   "en": "he will steal",
+   "is": "hann mun stela"
+  },
+  "participle": {
+   "en": "stolen",
+   "is": "stolið"
+  }
+ },
+ {
+  "id": "b1:2731",
+  "infinitive": {
+   "en": "stick",
+   "is": "stinga • líma"
+  },
+  "present": {
+   "en": "I stick · he sticks",
+   "is": "ég sting · hann stingur"
+  },
+  "continuous": {
+   "en": "he is sticking",
+   "is": "hann er að stinga"
+  },
+  "past": {
+   "en": "he stuck",
+   "is": "hann stakk"
+  },
+  "perfect": {
+   "en": "he has stuck",
+   "is": "hann hefur stungið"
+  },
+  "future": {
+   "en": "he will stick",
+   "is": "hann mun stinga"
+  },
+  "participle": {
+   "en": "stuck",
+   "is": "stungið"
+  }
+ },
+ {
+  "id": "a2:1387",
+  "infinitive": {
+   "en": "stink",
+   "is": "lykta illa"
+  },
+  "present": {
+   "en": "it stinks",
+   "is": "það lyktar illa"
+  },
+  "continuous": {
+   "en": "",
+   "is": ""
+  },
+  "past": {
+   "en": "it stank",
+   "is": "það lyktaði illa"
+  },
+  "perfect": {
+   "en": "it has stunk",
+   "is": "það hefur lyktað illa"
+  },
+  "future": {
+   "en": "it will stink",
+   "is": "það mun lykta illa"
+  },
+  "participle": {
+   "en": "stunk",
+   "is": "lyktað illa"
+  }
+ },
+ {
+  "id": "b1:2791",
+  "infinitive": {
+   "en": "strike",
+   "is": "vera í verkfalli • slá"
+  },
+  "present": {
+   "en": "I strike · he strikes",
+   "is": "ég er í verkfalli · hann er í verkfalli"
+  },
+  "continuous": {
+   "en": "he is striking",
+   "is": "hann er í verkfalli núna"
+  },
+  "past": {
+   "en": "he struck",
+   "is": "hann var í verkfalli"
+  },
+  "perfect": {
+   "en": "he has struck",
+   "is": "hann hefur verið í verkfalli"
+  },
+  "future": {
+   "en": "he will strike",
+   "is": "hann mun vera í verkfalli"
+  },
+  "participle": {
+   "en": "struck",
+   "is": "verið í verkfalli"
+  }
+ },
+ {
+  "id": "b1:919",
+  "infinitive": {
+   "en": "swear",
+   "is": "bölva • sverja"
+  },
+  "present": {
+   "en": "I swear · he swears",
+   "is": "ég bölva · hann bölvar"
+  },
+  "continuous": {
+   "en": "he is swearing",
+   "is": "hann er að bölva"
+  },
+  "past": {
+   "en": "he swore",
+   "is": "hann bölvaði"
+  },
+  "perfect": {
+   "en": "he has sworn",
+   "is": "hann hefur bölvað"
+  },
+  "future": {
+   "en": "he will swear",
+   "is": "hann mun bölva"
+  },
+  "participle": {
+   "en": "sworn",
+   "is": "bölvað"
+  }
+ },
+ {
+  "id": "a2:466",
+  "infinitive": {
+   "en": "sweep",
+   "is": "sópa"
+  },
+  "present": {
+   "en": "I sweep · he sweeps",
+   "is": "ég sópa · hann sópar"
+  },
+  "continuous": {
+   "en": "he is sweeping",
+   "is": "hann er að sópa"
+  },
+  "past": {
+   "en": "he swept",
+   "is": "hann sópaði"
+  },
+  "perfect": {
+   "en": "he has swept",
+   "is": "hann hefur sópað"
+  },
+  "future": {
+   "en": "he will sweep",
+   "is": "hann mun sópa"
+  },
+  "participle": {
+   "en": "swept",
+   "is": "sópað"
+  }
+ },
+ {
+  "id": "b1:2553",
+  "infinitive": {
+   "en": "swell",
+   "is": "bólgna • þrútna"
+  },
+  "present": {
+   "en": "it swells",
+   "is": "það bólgnar"
+  },
+  "continuous": {
+   "en": "it is swelling",
+   "is": "það er að bólgna"
+  },
+  "past": {
+   "en": "it swelled",
+   "is": "það bólgnaði"
+  },
+  "perfect": {
+   "en": "it has swollen / swelled",
+   "is": "það hefur bólgnað"
+  },
+  "future": {
+   "en": "it will swell",
+   "is": "það mun bólgna"
+  },
+  "participle": {
+   "en": "swollen / swelled",
+   "is": "bólgnað"
+  }
+ },
+ {
+  "id": "a1:531",
+  "infinitive": {
+   "en": "swim",
+   "is": "synda"
+  },
+  "present": {
+   "en": "I swim · he swims",
+   "is": "ég syndi · hann syndir"
+  },
+  "continuous": {
+   "en": "he is swimming",
+   "is": "hann er að synda"
+  },
+  "past": {
+   "en": "he swam",
+   "is": "hann synti"
+  },
+  "perfect": {
+   "en": "he has swum",
+   "is": "hann hefur synt"
+  },
+  "future": {
+   "en": "he will swim",
+   "is": "hann mun synda"
+  },
+  "participle": {
+   "en": "swum",
+   "is": "synt"
+  }
+ },
+ {
+  "id": "a2:1211",
+  "infinitive": {
+   "en": "swing",
+   "is": "róla sér • sveiflast"
+  },
+  "present": {
+   "en": "I swing · he swings",
+   "is": "ég róla mér · hann rólar sér"
+  },
+  "continuous": {
+   "en": "he is swinging",
+   "is": "hann er að róla sér"
+  },
+  "past": {
+   "en": "he swung",
+   "is": "hann rólaði sér"
+  },
+  "perfect": {
+   "en": "he has swung",
+   "is": "hann hefur rólað sér"
+  },
+  "future": {
+   "en": "he will swing",
+   "is": "hann mun róla sér"
+  },
+  "participle": {
+   "en": "swung",
+   "is": "rólað sér"
+  }
+ },
+ {
+  "id": "a1:435",
+  "infinitive": {
+   "en": "take",
+   "is": "taka"
+  },
+  "present": {
+   "en": "I take · he takes",
+   "is": "ég tek · hann tekur"
+  },
+  "continuous": {
+   "en": "he is taking",
+   "is": "hann er að taka"
+  },
+  "past": {
+   "en": "he took",
+   "is": "hann tók"
+  },
+  "perfect": {
+   "en": "he has taken",
+   "is": "hann hefur tekið"
+  },
+  "future": {
+   "en": "he will take",
+   "is": "hann mun taka"
+  },
+  "participle": {
+   "en": "taken",
+   "is": "tekið"
+  }
+ },
+ {
+  "id": "a2:874",
+  "infinitive": {
+   "en": "teach",
+   "is": "kenna"
+  },
+  "present": {
+   "en": "I teach · he teaches",
+   "is": "ég kenni · hann kennir"
+  },
+  "continuous": {
+   "en": "he is teaching",
+   "is": "hann er að kenna"
+  },
+  "past": {
+   "en": "he taught",
+   "is": "hann kenndi"
+  },
+  "perfect": {
+   "en": "he has taught",
+   "is": "hann hefur kennt"
+  },
+  "future": {
+   "en": "he will teach",
+   "is": "hann mun kenna"
+  },
+  "participle": {
+   "en": "taught",
+   "is": "kennt"
+  }
+ },
+ {
+  "id": "b1:2275",
+  "infinitive": {
+   "en": "tear",
+   "is": "rífa • rifna"
+  },
+  "present": {
+   "en": "I tear · he tears",
+   "is": "ég ríf · hann rífur"
+  },
+  "continuous": {
+   "en": "he is tearing",
+   "is": "hann er að rífa"
+  },
+  "past": {
+   "en": "he tore",
+   "is": "hann reif"
+  },
+  "perfect": {
+   "en": "he has torn",
+   "is": "hann hefur rifið"
+  },
+  "future": {
+   "en": "he will tear",
+   "is": "hann mun rífa"
+  },
+  "participle": {
+   "en": "torn",
+   "is": "rifið"
+  }
+ },
+ {
+  "id": "a2:433",
+  "infinitive": {
+   "en": "tell",
+   "is": "segja frá • segja"
+  },
+  "present": {
+   "en": "I tell · he tells",
+   "is": "ég segi frá · hann segir frá"
+  },
+  "continuous": {
+   "en": "he is telling",
+   "is": "hann er að segja frá"
+  },
+  "past": {
+   "en": "he told",
+   "is": "hann sagði frá"
+  },
+  "perfect": {
+   "en": "he has told",
+   "is": "hann hefur sagt frá"
+  },
+  "future": {
+   "en": "he will tell",
+   "is": "hann mun segja frá"
+  },
+  "participle": {
+   "en": "told",
+   "is": "sagt frá"
+  }
+ },
+ {
+  "id": "a1:133",
+  "infinitive": {
+   "en": "think",
+   "is": "hugsa"
+  },
+  "present": {
+   "en": "I think · he thinks",
+   "is": "ég hugsa · hann hugsar"
+  },
+  "continuous": {
+   "en": "he is thinking",
+   "is": "hann er að hugsa"
+  },
+  "past": {
+   "en": "he thought",
+   "is": "hann hugsaði"
+  },
+  "perfect": {
+   "en": "he has thought",
+   "is": "hann hefur hugsað"
+  },
+  "future": {
+   "en": "he will think",
+   "is": "hann mun hugsa"
+  },
+  "participle": {
+   "en": "thought",
+   "is": "hugsað"
+  }
+ },
+ {
+  "id": "a2:1578",
+  "infinitive": {
+   "en": "throw",
+   "is": "kasta"
+  },
+  "present": {
+   "en": "I throw · he throws",
+   "is": "ég kasta · hann kastar"
+  },
+  "continuous": {
+   "en": "he is throwing",
+   "is": "hann er að kasta"
+  },
+  "past": {
+   "en": "he threw",
+   "is": "hann kastaði"
+  },
+  "perfect": {
+   "en": "he has thrown",
+   "is": "hann hefur kastað"
+  },
+  "future": {
+   "en": "he will throw",
+   "is": "hann mun kasta"
+  },
+  "participle": {
+   "en": "thrown",
+   "is": "kastað"
+  }
+ },
+ {
+  "id": "c1:520",
+  "infinitive": {
+   "en": "undertake",
+   "is": "taka að sér • skuldbinda sig"
+  },
+  "present": {
+   "en": "I undertake · he undertakes",
+   "is": "ég tek að mér · hann tekur að sér"
+  },
+  "continuous": {
+   "en": "he is undertaking",
+   "is": "hann er að taka að sér"
+  },
+  "past": {
+   "en": "he undertook",
+   "is": "hann tók að sér"
+  },
+  "perfect": {
+   "en": "he has undertaken",
+   "is": "hann hefur tekið að sér"
+  },
+  "future": {
+   "en": "he will undertake",
+   "is": "hann mun taka að sér"
+  },
+  "participle": {
+   "en": "undertaken",
+   "is": "tekið að sér"
+  }
+ },
+ {
+  "id": "a1:621",
+  "infinitive": {
+   "en": "understand",
+   "is": "skilja"
+  },
+  "present": {
+   "en": "I understand · he understands",
+   "is": "ég skil · hann skilur"
+  },
+  "continuous": {
+   "en": "",
+   "is": ""
+  },
+  "past": {
+   "en": "he understood",
+   "is": "hann skildi"
+  },
+  "perfect": {
+   "en": "he has understood",
+   "is": "hann hefur skilið"
+  },
+  "future": {
+   "en": "he will understand",
+   "is": "hann mun skilja"
+  },
+  "participle": {
+   "en": "understood",
+   "is": "skilið"
+  }
+ },
+ {
+  "id": "a2:1563",
+  "infinitive": {
+   "en": "wake",
+   "is": "vekja • vakna"
+  },
+  "present": {
+   "en": "I wake · he wakes",
+   "is": "ég vek · hann vekur"
+  },
+  "continuous": {
+   "en": "he is waking",
+   "is": "hann er að vekja"
+  },
+  "past": {
+   "en": "he woke",
+   "is": "hann vakti"
+  },
+  "perfect": {
+   "en": "he has woken",
+   "is": "hann hefur vakið"
+  },
+  "future": {
+   "en": "he will wake",
+   "is": "hann mun vekja"
+  },
+  "participle": {
+   "en": "woken",
+   "is": "vakið"
+  }
+ },
+ {
+  "id": "b1:3377",
+  "infinitive": {
+   "en": "wear",
+   "is": "vera í • klæðast"
+  },
+  "present": {
+   "en": "I wear · he wears",
+   "is": "ég er í · hann er í"
+  },
+  "continuous": {
+   "en": "he is wearing",
+   "is": "hann er í núna"
+  },
+  "past": {
+   "en": "he wore",
+   "is": "hann var í"
+  },
+  "perfect": {
+   "en": "he has worn",
+   "is": "hann hefur verið í"
+  },
+  "future": {
+   "en": "he will wear",
+   "is": "hann mun vera í"
+  },
+  "participle": {
+   "en": "worn",
+   "is": "verið í"
+  }
+ },
+ {
+  "id": "b2:2035",
+  "infinitive": {
+   "en": "weave",
+   "is": "vefa"
+  },
+  "present": {
+   "en": "I weave · he weaves",
+   "is": "ég vef · hann vefur"
+  },
+  "continuous": {
+   "en": "he is weaving",
+   "is": "hann er að vefa"
+  },
+  "past": {
+   "en": "he wove",
+   "is": "hann óf"
+  },
+  "perfect": {
+   "en": "he has woven",
+   "is": "hann hefur ofið"
+  },
+  "future": {
+   "en": "he will weave",
+   "is": "hann mun vefa"
+  },
+  "participle": {
+   "en": "woven",
+   "is": "ofið"
+  }
+ },
+ {
+  "id": "a2:591",
+  "infinitive": {
+   "en": "win",
+   "is": "vinna • sigra"
+  },
+  "present": {
+   "en": "I win · he wins",
+   "is": "ég vinn · hann vinnur"
+  },
+  "continuous": {
+   "en": "he is winning",
+   "is": "hann er að vinna"
+  },
+  "past": {
+   "en": "he won",
+   "is": "hann vann"
+  },
+  "perfect": {
+   "en": "he has won",
+   "is": "hann hefur unnið"
+  },
+  "future": {
+   "en": "he will win",
+   "is": "hann mun vinna"
+  },
+  "participle": {
+   "en": "won",
+   "is": "unnið"
+  }
+ },
+ {
+  "id": "b1:2466",
+  "infinitive": {
+   "en": "wind",
+   "is": "vefja • flétta"
+  },
+  "present": {
+   "en": "I wind · he winds",
+   "is": "ég vef · hann vefur"
+  },
+  "continuous": {
+   "en": "he is winding",
+   "is": "hann er að vefja"
+  },
+  "past": {
+   "en": "he wound",
+   "is": "hann vafði"
+  },
+  "perfect": {
+   "en": "he has wound",
+   "is": "hann hefur vafið"
+  },
+  "future": {
+   "en": "he will wind",
+   "is": "hann mun vefja"
+  },
+  "participle": {
+   "en": "wound",
+   "is": "vafið"
+  }
+ },
+ {
+  "id": "b1:3361",
+  "infinitive": {
+   "en": "withdraw",
+   "is": "taka út"
+  },
+  "present": {
+   "en": "I withdraw · he withdraws",
+   "is": "ég tek út · hann tekur út"
+  },
+  "continuous": {
+   "en": "he is withdrawing",
+   "is": "hann er að taka út"
+  },
+  "past": {
+   "en": "he withdrew",
+   "is": "hann tók út"
+  },
+  "perfect": {
+   "en": "he has withdrawn",
+   "is": "hann hefur tekið út"
+  },
+  "future": {
+   "en": "he will withdraw",
+   "is": "hann mun taka út"
+  },
+  "participle": {
+   "en": "withdrawn",
+   "is": "tekið út"
+  }
+ },
+ {
+  "id": "c1:525",
+  "infinitive": {
+   "en": "withhold",
+   "is": "þegja yfir • halda eftir"
+  },
+  "present": {
+   "en": "I withhold · he withholds",
+   "is": "ég þegi yfir · hann þegir yfir"
+  },
+  "continuous": {
+   "en": "he is withholding",
+   "is": "hann þegir yfir núna"
+  },
+  "past": {
+   "en": "he withheld",
+   "is": "hann þagði yfir"
+  },
+  "perfect": {
+   "en": "he has withheld",
+   "is": "hann hefur þagað yfir"
+  },
+  "future": {
+   "en": "he will withhold",
+   "is": "hann mun þegja yfir"
+  },
+  "participle": {
+   "en": "withheld",
+   "is": "þagað yfir"
+  }
+ },
+ {
+  "id": "b2:2711",
+  "infinitive": {
+   "en": "withstand",
+   "is": "standast • þola"
+  },
+  "present": {
+   "en": "I withstand · he withstands",
+   "is": "ég stenst · hann stenst"
+  },
+  "continuous": {
+   "en": "he is withstanding",
+   "is": "hann stenst núna"
+  },
+  "past": {
+   "en": "he withstood",
+   "is": "hann stóðst"
+  },
+  "perfect": {
+   "en": "he has withstood",
+   "is": "hann hefur staðist"
+  },
+  "future": {
+   "en": "he will withstand",
+   "is": "hann mun standast"
+  },
+  "participle": {
+   "en": "withstood",
+   "is": "staðist"
+  }
+ },
+ {
+  "id": "a1:524",
+  "infinitive": {
+   "en": "write",
+   "is": "skrifa"
+  },
+  "present": {
+   "en": "I write · he writes",
+   "is": "ég skrifa · hann skrifar"
+  },
+  "continuous": {
+   "en": "he is writing",
+   "is": "hann er að skrifa"
+  },
+  "past": {
+   "en": "he wrote",
+   "is": "hann skrifaði"
+  },
+  "perfect": {
+   "en": "he has written",
+   "is": "hann hefur skrifað"
+  },
+  "future": {
+   "en": "he will write",
+   "is": "hann mun skrifa"
+  },
+  "participle": {
+   "en": "written",
+   "is": "skrifað"
+  }
+ },
+ {
+  "id": "a1:36",
+  "infinitive": {
+   "en": "answer",
+   "is": "svara"
+  },
+  "present": {
+   "en": "I answer · he answers",
+   "is": "ég svara · hann svarar"
+  },
+  "continuous": {
+   "en": "he is answering",
+   "is": "hann er að svara"
+  },
+  "past": {
+   "en": "he answered",
+   "is": "hann svaraði"
+  },
+  "perfect": {
+   "en": "he has answered",
+   "is": "hann hefur svarað"
+  },
+  "future": {
+   "en": "he will answer",
+   "is": "hann mun svara"
+  },
+  "participle": {
+   "en": "answered",
+   "is": "svarað"
+  }
+ },
+ {
+  "id": "a1:28",
+  "infinitive": {
+   "en": "arrive",
+   "is": "koma"
+  },
+  "present": {
+   "en": "I arrive · he arrives",
+   "is": "ég kem · hann kemur"
+  },
+  "continuous": {
+   "en": "he is arriving",
+   "is": "hann er að koma"
+  },
+  "past": {
+   "en": "he arrived",
+   "is": "hann kom"
+  },
+  "perfect": {
+   "en": "he has arrived",
+   "is": "hann hefur komið"
+  },
+  "future": {
+   "en": "he will arrive",
+   "is": "hann mun koma"
+  },
+  "participle": {
+   "en": "arrived",
+   "is": "komið"
+  }
+ },
+ {
+  "id": "a1:197",
+  "infinitive": {
+   "en": "ask",
+   "is": "spyrja"
+  },
+  "present": {
+   "en": "I ask · he asks",
+   "is": "ég spyr · hann spyr"
+  },
+  "continuous": {
+   "en": "he is asking",
+   "is": "hann er að spyrja"
+  },
+  "past": {
+   "en": "he asked",
+   "is": "hann spurði"
+  },
+  "perfect": {
+   "en": "he has asked",
+   "is": "hann hefur spurt"
+  },
+  "future": {
+   "en": "he will ask",
+   "is": "hann mun spyrja"
+  },
+  "participle": {
+   "en": "asked",
+   "is": "spurt"
+  }
+ },
+ {
+  "id": "a1:242",
+  "infinitive": {
+   "en": "believe",
+   "is": "trúa"
+  },
+  "present": {
+   "en": "I believe · he believes",
+   "is": "ég trúi · hann trúir"
+  },
+  "continuous": {
+   "en": "",
+   "is": ""
+  },
+  "past": {
+   "en": "he believed",
+   "is": "hann trúði"
+  },
+  "perfect": {
+   "en": "he has believed",
+   "is": "hann hefur trúað"
+  },
+  "future": {
+   "en": "he will believe",
+   "is": "hann mun trúa"
+  },
+  "participle": {
+   "en": "believed",
+   "is": "trúað"
+  }
+ },
+ {
+  "id": "a1:47",
+  "infinitive": {
+   "en": "breathe",
+   "is": "anda"
+  },
+  "present": {
+   "en": "I breathe · he breathes",
+   "is": "ég anda · hann andar"
+  },
+  "continuous": {
+   "en": "he is breathing",
+   "is": "hann er að anda"
+  },
+  "past": {
+   "en": "he breathed",
+   "is": "hann andaði"
+  },
+  "perfect": {
+   "en": "he has breathed",
+   "is": "hann hefur andað"
+  },
+  "future": {
+   "en": "he will breathe",
+   "is": "hann mun anda"
+  },
+  "participle": {
+   "en": "breathed",
+   "is": "andað"
+  }
+ },
+ {
+  "id": "a1:16",
+  "infinitive": {
+   "en": "call",
+   "is": "hringja • kalla"
+  },
+  "present": {
+   "en": "I call · he calls",
+   "is": "ég hringi · hann hringir"
+  },
+  "continuous": {
+   "en": "he is calling",
+   "is": "hann er að hringja"
+  },
+  "past": {
+   "en": "he called",
+   "is": "hann hringdi"
+  },
+  "perfect": {
+   "en": "he has called",
+   "is": "hann hefur hringt"
+  },
+  "future": {
+   "en": "he will call",
+   "is": "hann mun hringja"
+  },
+  "participle": {
+   "en": "called",
+   "is": "hringt"
+  }
+ },
+ {
+  "id": "a2:11",
+  "infinitive": {
+   "en": "cancel",
+   "is": "aflýsa • afboða"
+  },
+  "present": {
+   "en": "I cancel · he cancels",
+   "is": "ég aflýsi · hann aflýsir"
+  },
+  "continuous": {
+   "en": "he is cancelling",
+   "is": "hann er að aflýsa"
+  },
+  "past": {
+   "en": "he cancelled",
+   "is": "hann aflýsti"
+  },
+  "perfect": {
+   "en": "he has cancelled",
+   "is": "hann hefur aflýst"
+  },
+  "future": {
+   "en": "he will cancel",
+   "is": "hann mun aflýsa"
+  },
+  "participle": {
+   "en": "cancelled",
+   "is": "aflýst"
+  }
+ },
+ {
+  "id": "a2:1456",
+  "infinitive": {
+   "en": "carry",
+   "is": "bera"
+  },
+  "present": {
+   "en": "I carry · he carries",
+   "is": "ég ber · hann ber"
+  },
+  "continuous": {
+   "en": "he is carrying",
+   "is": "hann er að bera"
+  },
+  "past": {
+   "en": "he carried",
+   "is": "hann bar"
+  },
+  "perfect": {
+   "en": "he has carried",
+   "is": "hann hefur borið"
+  },
+  "future": {
+   "en": "he will carry",
+   "is": "hann mun bera"
+  },
+  "participle": {
+   "en": "carried",
+   "is": "borið"
+  }
+ },
+ {
+  "id": "a1:487",
+  "infinitive": {
+   "en": "clean",
+   "is": "þrífa • hreinsa"
+  },
+  "present": {
+   "en": "I clean · he cleans",
+   "is": "ég þríf · hann þrífur"
+  },
+  "continuous": {
+   "en": "he is cleaning",
+   "is": "hann er að þrífa"
+  },
+  "past": {
+   "en": "he cleaned",
+   "is": "hann þreif"
+  },
+  "perfect": {
+   "en": "he has cleaned",
+   "is": "hann hefur þrifið"
+  },
+  "future": {
+   "en": "he will clean",
+   "is": "hann mun þrífa"
+  },
+  "participle": {
+   "en": "cleaned",
+   "is": "þrifið"
+  }
+ },
+ {
+  "id": "a2:1228",
+  "infinitive": {
+   "en": "close",
+   "is": "loka"
+  },
+  "present": {
+   "en": "I close · he closes",
+   "is": "ég loka · hann lokar"
+  },
+  "continuous": {
+   "en": "he is closing",
+   "is": "hann er að loka"
+  },
+  "past": {
+   "en": "he closed",
+   "is": "hann lokaði"
+  },
+  "perfect": {
+   "en": "he has closed",
+   "is": "hann hefur lokað"
+  },
+  "future": {
+   "en": "he will close",
+   "is": "hann mun loka"
+  },
+  "participle": {
+   "en": "closed",
+   "is": "lokað"
+  }
+ },
+ {
+  "id": "a1:317",
+  "infinitive": {
+   "en": "cook",
+   "is": "elda"
+  },
+  "present": {
+   "en": "I cook · he cooks",
+   "is": "ég elda · hann eldar"
+  },
+  "continuous": {
+   "en": "he is cooking",
+   "is": "hann er að elda"
+  },
+  "past": {
+   "en": "he cooked",
+   "is": "hann eldaði"
+  },
+  "perfect": {
+   "en": "he has cooked",
+   "is": "hann hefur eldað"
+  },
+  "future": {
+   "en": "he will cook",
+   "is": "hann mun elda"
+  },
+  "participle": {
+   "en": "cooked",
+   "is": "eldað"
+  }
+ },
+ {
+  "id": "a1:650",
+  "infinitive": {
+   "en": "cry",
+   "is": "gráta"
+  },
+  "present": {
+   "en": "I cry · he cries",
+   "is": "ég græt · hann grætur"
+  },
+  "continuous": {
+   "en": "he is crying",
+   "is": "hann er að gráta"
+  },
+  "past": {
+   "en": "he cried",
+   "is": "hann grét"
+  },
+  "perfect": {
+   "en": "he has cried",
+   "is": "hann hefur grátið"
+  },
+  "future": {
+   "en": "he will cry",
+   "is": "hann mun gráta"
+  },
+  "participle": {
+   "en": "cried",
+   "is": "grátið"
+  }
+ },
+ {
+  "id": "a1:588",
+  "infinitive": {
+   "en": "dance",
+   "is": "dansa"
+  },
+  "present": {
+   "en": "I dance · he dances",
+   "is": "ég dansa · hann dansar"
+  },
+  "continuous": {
+   "en": "he is dancing",
+   "is": "hann er að dansa"
+  },
+  "past": {
+   "en": "he danced",
+   "is": "hann dansaði"
+  },
+  "perfect": {
+   "en": "he has danced",
+   "is": "hann hefur dansað"
+  },
+  "future": {
+   "en": "he will dance",
+   "is": "hann mun dansa"
+  },
+  "participle": {
+   "en": "danced",
+   "is": "dansað"
+  }
+ },
+ {
+  "id": "a2:1380",
+  "infinitive": {
+   "en": "die",
+   "is": "deyja"
+  },
+  "present": {
+   "en": "I die · he dies",
+   "is": "ég dey · hann deyr"
+  },
+  "continuous": {
+   "en": "he is dying",
+   "is": "hann er að deyja"
+  },
+  "past": {
+   "en": "he died",
+   "is": "hann dó"
+  },
+  "perfect": {
+   "en": "he has died",
+   "is": "hann hefur dáið"
+  },
+  "future": {
+   "en": "he will die",
+   "is": "hann mun deyja"
+  },
+  "participle": {
+   "en": "died",
+   "is": "dáið"
+  }
+ },
+ {
+  "id": "a1:257",
+  "infinitive": {
+   "en": "greet",
+   "is": "heilsa"
+  },
+  "present": {
+   "en": "I greet · he greets",
+   "is": "ég heilsa · hann heilsar"
+  },
+  "continuous": {
+   "en": "he is greeting",
+   "is": "hann er að heilsa"
+  },
+  "past": {
+   "en": "he greeted",
+   "is": "hann heilsaði"
+  },
+  "perfect": {
+   "en": "he has greeted",
+   "is": "hann hefur heilsað"
+  },
+  "future": {
+   "en": "he will greet",
+   "is": "hann mun heilsa"
+  },
+  "participle": {
+   "en": "greeted",
+   "is": "heilsað"
+  }
+ },
+ {
+  "id": "a1:277",
+  "infinitive": {
+   "en": "help",
+   "is": "hjálpa"
+  },
+  "present": {
+   "en": "I help · he helps",
+   "is": "ég hjálpa · hann hjálpar"
+  },
+  "continuous": {
+   "en": "he is helping",
+   "is": "hann er að hjálpa"
+  },
+  "past": {
+   "en": "he helped",
+   "is": "hann hjálpaði"
+  },
+  "perfect": {
+   "en": "he has helped",
+   "is": "hann hefur hjálpað"
+  },
+  "future": {
+   "en": "he will help",
+   "is": "hann mun hjálpa"
+  },
+  "participle": {
+   "en": "helped",
+   "is": "hjálpað"
+  }
+ },
+ {
+  "id": "a1:321",
+  "infinitive": {
+   "en": "kiss",
+   "is": "kyssa"
+  },
+  "present": {
+   "en": "I kiss · he kisses",
+   "is": "ég kyssi · hann kyssir"
+  },
+  "continuous": {
+   "en": "he is kissing",
+   "is": "hann er að kyssa"
+  },
+  "past": {
+   "en": "he kissed",
+   "is": "hann kyssti"
+  },
+  "perfect": {
+   "en": "he has kissed",
+   "is": "hann hefur kysst"
+  },
+  "future": {
+   "en": "he will kiss",
+   "is": "hann mun kyssa"
+  },
+  "participle": {
+   "en": "kissed",
+   "is": "kysst"
+  }
+ },
+ {
+  "id": "a1:323",
+  "infinitive": {
+   "en": "laugh",
+   "is": "hlæja"
+  },
+  "present": {
+   "en": "I laugh · he laughs",
+   "is": "ég hlæ · hann hlær"
+  },
+  "continuous": {
+   "en": "he is laughing",
+   "is": "hann er að hlæja"
+  },
+  "past": {
+   "en": "he laughed",
+   "is": "hann hló"
+  },
+  "perfect": {
+   "en": "he has laughed",
+   "is": "hann hefur hlegið"
+  },
+  "future": {
+   "en": "he will laugh",
+   "is": "hann mun hlæja"
+  },
+  "participle": {
+   "en": "laughed",
+   "is": "hlegið"
+  }
+ },
+ {
+  "id": "a1:225",
+  "infinitive": {
+   "en": "like",
+   "is": "líka"
+  },
+  "present": {
+   "en": "I like · he likes",
+   "is": "mér líkar · honum líkar"
+  },
+  "continuous": {
+   "en": "",
+   "is": ""
+  },
+  "past": {
+   "en": "he liked",
+   "is": "honum líkaði"
+  },
+  "perfect": {
+   "en": "he has liked",
+   "is": "honum hefur líkað"
+  },
+  "future": {
+   "en": "he will like",
+   "is": "honum mun líka"
+  },
+  "participle": {
+   "en": "liked",
+   "is": "líkað"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "listen",
+   "is": "hlusta"
+  },
+  "present": {
+   "en": "I listen · he listens",
+   "is": "ég hlusta · hann hlustar"
+  },
+  "continuous": {
+   "en": "he is listening",
+   "is": "hann er að hlusta"
+  },
+  "past": {
+   "en": "he listened",
+   "is": "hann hlustaði"
+  },
+  "perfect": {
+   "en": "he has listened",
+   "is": "hann hefur hlustað"
+  },
+  "future": {
+   "en": "he will listen",
+   "is": "hann mun hlusta"
+  },
+  "participle": {
+   "en": "listened",
+   "is": "hlustað"
+  }
+ },
+ {
+  "id": "a1:360",
+  "infinitive": {
+   "en": "live",
+   "is": "búa • lifa"
+  },
+  "present": {
+   "en": "I live · he lives",
+   "is": "ég bý · hann býr"
+  },
+  "continuous": {
+   "en": "he is living",
+   "is": "hann býr núna"
+  },
+  "past": {
+   "en": "he lived",
+   "is": "hann bjó"
+  },
+  "perfect": {
+   "en": "he has lived",
+   "is": "hann hefur búið"
+  },
+  "future": {
+   "en": "he will live",
+   "is": "hann mun búa"
+  },
+  "participle": {
+   "en": "lived",
+   "is": "búið"
+  }
+ },
+ {
+  "id": "a1:510",
+  "infinitive": {
+   "en": "look",
+   "is": "horfa • líta"
+  },
+  "present": {
+   "en": "I look · he looks",
+   "is": "ég horfi · hann horfir"
+  },
+  "continuous": {
+   "en": "he is looking",
+   "is": "hann er að horfa"
+  },
+  "past": {
+   "en": "he looked",
+   "is": "hann horfði"
+  },
+  "perfect": {
+   "en": "he has looked",
+   "is": "hann hefur horft"
+  },
+  "future": {
+   "en": "he will look",
+   "is": "hann mun horfa"
+  },
+  "participle": {
+   "en": "looked",
+   "is": "horft"
+  }
+ },
+ {
+  "id": "a1:375",
+  "infinitive": {
+   "en": "love",
+   "is": "elska"
+  },
+  "present": {
+   "en": "I love · he loves",
+   "is": "ég elska · hann elskar"
+  },
+  "continuous": {
+   "en": "",
+   "is": ""
+  },
+  "past": {
+   "en": "he loved",
+   "is": "hann elskaði"
+  },
+  "perfect": {
+   "en": "he has loved",
+   "is": "hann hefur elskað"
+  },
+  "future": {
+   "en": "he will love",
+   "is": "hann mun elska"
+  },
+  "participle": {
+   "en": "loved",
+   "is": "elskað"
+  }
+ },
+ {
+  "id": "a1:106",
+  "infinitive": {
+   "en": "need",
+   "is": "þurfa"
+  },
+  "present": {
+   "en": "I need · he needs",
+   "is": "ég þarf · hann þarf"
+  },
+  "continuous": {
+   "en": "",
+   "is": ""
+  },
+  "past": {
+   "en": "he needed",
+   "is": "hann þurfti"
+  },
+  "perfect": {
+   "en": "he has needed",
+   "is": "hann hefur þurft"
+  },
+  "future": {
+   "en": "he will need",
+   "is": "hann mun þurfa"
+  },
+  "participle": {
+   "en": "needed",
+   "is": "þurft"
+  }
+ },
+ {
+  "id": "a1:460",
+  "infinitive": {
+   "en": "open",
+   "is": "opna"
+  },
+  "present": {
+   "en": "I open · he opens",
+   "is": "ég opna · hann opnar"
+  },
+  "continuous": {
+   "en": "he is opening",
+   "is": "hann er að opna"
+  },
+  "past": {
+   "en": "he opened",
+   "is": "hann opnaði"
+  },
+  "perfect": {
+   "en": "he has opened",
+   "is": "hann hefur opnað"
+  },
+  "future": {
+   "en": "he will open",
+   "is": "hann mun opna"
+  },
+  "participle": {
+   "en": "opened",
+   "is": "opnað"
+  }
+ },
+ {
+  "id": "a1:391",
+  "infinitive": {
+   "en": "paint",
+   "is": "mála"
+  },
+  "present": {
+   "en": "I paint · he paints",
+   "is": "ég mála · hann málar"
+  },
+  "continuous": {
+   "en": "he is painting",
+   "is": "hann er að mála"
+  },
+  "past": {
+   "en": "he painted",
+   "is": "hann málaði"
+  },
+  "perfect": {
+   "en": "he has painted",
+   "is": "hann hefur málað"
+  },
+  "future": {
+   "en": "he will paint",
+   "is": "hann mun mála"
+  },
+  "participle": {
+   "en": "painted",
+   "is": "málað"
+  }
+ },
+ {
+  "id": "a2:1700",
+  "infinitive": {
+   "en": "plan",
+   "is": "skipuleggja"
+  },
+  "present": {
+   "en": "I plan · he plans",
+   "is": "ég skipulegg · hann skipuleggur"
+  },
+  "continuous": {
+   "en": "he is planning",
+   "is": "hann er að skipuleggja"
+  },
+  "past": {
+   "en": "he planned",
+   "is": "hann skipulagði"
+  },
+  "perfect": {
+   "en": "he has planned",
+   "is": "hann hefur skipulagt"
+  },
+  "future": {
+   "en": "he will plan",
+   "is": "hann mun skipuleggja"
+  },
+  "participle": {
+   "en": "planned",
+   "is": "skipulagt"
+  }
+ },
+ {
+  "id": "a1:572",
+  "infinitive": {
+   "en": "play",
+   "is": "spila • leika sér"
+  },
+  "present": {
+   "en": "I play · he plays",
+   "is": "ég spila · hann spilar"
+  },
+  "continuous": {
+   "en": "he is playing",
+   "is": "hann er að spila"
+  },
+  "past": {
+   "en": "he played",
+   "is": "hann spilaði"
+  },
+  "perfect": {
+   "en": "he has played",
+   "is": "hann hefur spilað"
+  },
+  "future": {
+   "en": "he will play",
+   "is": "hann mun spila"
+  },
+  "participle": {
+   "en": "played",
+   "is": "spilað"
+  }
+ },
+ {
+  "id": "a2:1481",
+  "infinitive": {
+   "en": "practise",
+   "is": "æfa • æfa sig"
+  },
+  "present": {
+   "en": "I practise · he practises",
+   "is": "ég æfi · hann æfir"
+  },
+  "continuous": {
+   "en": "he is practising",
+   "is": "hann er að æfa"
+  },
+  "past": {
+   "en": "he practised",
+   "is": "hann æfði"
+  },
+  "perfect": {
+   "en": "he has practised",
+   "is": "hann hefur æft"
+  },
+  "future": {
+   "en": "he will practise",
+   "is": "hann mun æfa"
+  },
+  "participle": {
+   "en": "practised",
+   "is": "æft"
+  }
+ },
+ {
+  "id": "a1:495",
+  "infinitive": {
+   "en": "rain",
+   "is": "rigna"
+  },
+  "present": {
+   "en": "it rains",
+   "is": "það rignir"
+  },
+  "continuous": {
+   "en": "it is raining",
+   "is": "það er að rigna"
+  },
+  "past": {
+   "en": "it rained",
+   "is": "það rigndi"
+  },
+  "perfect": {
+   "en": "it has rained",
+   "is": "það hefur rignt"
+  },
+  "future": {
+   "en": "it will rain",
+   "is": "það mun rigna"
+  },
+  "participle": {
+   "en": "rained",
+   "is": "rignt"
+  }
+ },
+ {
+  "id": "a1:322",
+  "infinitive": {
+   "en": "smile",
+   "is": "brosa"
+  },
+  "present": {
+   "en": "I smile · he smiles",
+   "is": "ég brosi · hann brosir"
+  },
+  "continuous": {
+   "en": "he is smiling",
+   "is": "hann er að brosa"
+  },
+  "past": {
+   "en": "he smiled",
+   "is": "hann brosti"
+  },
+  "perfect": {
+   "en": "he has smiled",
+   "is": "hann hefur brosað"
+  },
+  "future": {
+   "en": "he will smile",
+   "is": "hann mun brosa"
+  },
+  "participle": {
+   "en": "smiled",
+   "is": "brosað"
+  }
+ },
+ {
+  "id": "a1:490",
+  "infinitive": {
+   "en": "smoke",
+   "is": "reykja"
+  },
+  "present": {
+   "en": "I smoke · he smokes",
+   "is": "ég reyki · hann reykir"
+  },
+  "continuous": {
+   "en": "he is smoking",
+   "is": "hann er að reykja"
+  },
+  "past": {
+   "en": "he smoked",
+   "is": "hann reykti"
+  },
+  "perfect": {
+   "en": "he has smoked",
+   "is": "hann hefur reykt"
+  },
+  "future": {
+   "en": "he will smoke",
+   "is": "hann mun reykja"
+  },
+  "participle": {
+   "en": "smoked",
+   "is": "reykt"
+  }
+ },
+ {
+  "id": "a1:518",
+  "infinitive": {
+   "en": "snow",
+   "is": "snjóa"
+  },
+  "present": {
+   "en": "it snows",
+   "is": "það snjóar"
+  },
+  "continuous": {
+   "en": "it is snowing",
+   "is": "það er að snjóa"
+  },
+  "past": {
+   "en": "it snowed",
+   "is": "það snjóaði"
+  },
+  "perfect": {
+   "en": "it has snowed",
+   "is": "það hefur snjóað"
+  },
+  "future": {
+   "en": "it will snow",
+   "is": "það mun snjóa"
+  },
+  "participle": {
+   "en": "snowed",
+   "is": "snjóað"
+  }
+ },
+ {
+  "id": "a1:14",
+  "infinitive": {
+   "en": "start",
+   "is": "byrja"
+  },
+  "present": {
+   "en": "I start · he starts",
+   "is": "ég byrja · hann byrjar"
+  },
+  "continuous": {
+   "en": "he is starting",
+   "is": "hann er að byrja"
+  },
+  "past": {
+   "en": "he started",
+   "is": "hann byrjaði"
+  },
+  "perfect": {
+   "en": "he has started",
+   "is": "hann hefur byrjað"
+  },
+  "future": {
+   "en": "he will start",
+   "is": "hann mun byrja"
+  },
+  "participle": {
+   "en": "started",
+   "is": "byrjað"
+  }
+ },
+ {
+  "id": "a1:101",
+  "infinitive": {
+   "en": "stay",
+   "is": "vera um kyrrt • dvelja"
+  },
+  "present": {
+   "en": "I stay · he stays",
+   "is": "ég er um kyrrt · hann er um kyrrt"
+  },
+  "continuous": {
+   "en": "he is staying",
+   "is": "hann er um kyrrt núna"
+  },
+  "past": {
+   "en": "he stayed",
+   "is": "hann var um kyrrt"
+  },
+  "perfect": {
+   "en": "he has stayed",
+   "is": "hann hefur verið um kyrrt"
+  },
+  "future": {
+   "en": "he will stay",
+   "is": "hann mun vera um kyrrt"
+  },
+  "participle": {
+   "en": "stayed",
+   "is": "verið um kyrrt"
+  }
+ },
+ {
+  "id": "a1:31",
+  "infinitive": {
+   "en": "stop",
+   "is": "stoppa • nema staðar"
+  },
+  "present": {
+   "en": "I stop · he stops",
+   "is": "ég stoppa · hann stoppar"
+  },
+  "continuous": {
+   "en": "he is stopping",
+   "is": "hann er að stoppa"
+  },
+  "past": {
+   "en": "he stopped",
+   "is": "hann stoppaði"
+  },
+  "perfect": {
+   "en": "he has stopped",
+   "is": "hann hefur stoppað"
+  },
+  "future": {
+   "en": "he will stop",
+   "is": "hann mun stoppa"
+  },
+  "participle": {
+   "en": "stopped",
+   "is": "stoppað"
+  }
+ },
+ {
+  "id": "a2:1405",
+  "infinitive": {
+   "en": "study",
+   "is": "stunda nám • læra"
+  },
+  "present": {
+   "en": "I study · he studies",
+   "is": "ég stunda nám · hann stundar nám"
+  },
+  "continuous": {
+   "en": "he is studying",
+   "is": "hann stundar nám núna"
+  },
+  "past": {
+   "en": "he studied",
+   "is": "hann stundaði nám"
+  },
+  "perfect": {
+   "en": "he has studied",
+   "is": "hann hefur stundað nám"
+  },
+  "future": {
+   "en": "he will study",
+   "is": "hann mun stunda nám"
+  },
+  "participle": {
+   "en": "studied",
+   "is": "stundað nám"
+  }
+ },
+ {
+  "id": "a1:492",
+  "infinitive": {
+   "en": "talk",
+   "is": "tala"
+  },
+  "present": {
+   "en": "I talk · he talks",
+   "is": "ég tala · hann talar"
+  },
+  "continuous": {
+   "en": "he is talking",
+   "is": "hann er að tala"
+  },
+  "past": {
+   "en": "he talked",
+   "is": "hann talaði"
+  },
+  "perfect": {
+   "en": "he has talked",
+   "is": "hann hefur talað"
+  },
+  "future": {
+   "en": "he will talk",
+   "is": "hann mun tala"
+  },
+  "participle": {
+   "en": "talked",
+   "is": "talað"
+  }
+ },
+ {
+  "id": "a1:515",
+  "infinitive": {
+   "en": "taste",
+   "is": "smakka • bragðast"
+  },
+  "present": {
+   "en": "I taste · he tastes",
+   "is": "ég smakka · hann smakkar"
+  },
+  "continuous": {
+   "en": "he is tasting",
+   "is": "hann er að smakka"
+  },
+  "past": {
+   "en": "he tasted",
+   "is": "hann smakkaði"
+  },
+  "perfect": {
+   "en": "he has tasted",
+   "is": "hann hefur smakkað"
+  },
+  "future": {
+   "en": "he will taste",
+   "is": "hann mun smakka"
+  },
+  "participle": {
+   "en": "tasted",
+   "is": "smakkað"
+  }
+ },
+ {
+  "id": "a1:127",
+  "infinitive": {
+   "en": "thank",
+   "is": "þakka"
+  },
+  "present": {
+   "en": "I thank · he thanks",
+   "is": "ég þakka · hann þakkar"
+  },
+  "continuous": {
+   "en": "he is thanking",
+   "is": "hann er að þakka"
+  },
+  "past": {
+   "en": "he thanked",
+   "is": "hann þakkaði"
+  },
+  "perfect": {
+   "en": "he has thanked",
+   "is": "hann hefur þakkað"
+  },
+  "future": {
+   "en": "he will thank",
+   "is": "hann mun þakka"
+  },
+  "participle": {
+   "en": "thanked",
+   "is": "þakkað"
+  }
+ },
+ {
+  "id": "a2:1148",
+  "infinitive": {
+   "en": "travel",
+   "is": "ferðast"
+  },
+  "present": {
+   "en": "I travel · he travels",
+   "is": "ég ferðast · hann ferðast"
+  },
+  "continuous": {
+   "en": "he is travelling",
+   "is": "hann er að ferðast"
+  },
+  "past": {
+   "en": "he travelled",
+   "is": "hann ferðaðist"
+  },
+  "perfect": {
+   "en": "he has travelled",
+   "is": "hann hefur ferðast"
+  },
+  "future": {
+   "en": "he will travel",
+   "is": "hann mun ferðast"
+  },
+  "participle": {
+   "en": "travelled",
+   "is": "ferðast"
+  }
+ },
+ {
+  "id": "a1:622",
+  "infinitive": {
+   "en": "try",
+   "is": "reyna"
+  },
+  "present": {
+   "en": "I try · he tries",
+   "is": "ég reyni · hann reynir"
+  },
+  "continuous": {
+   "en": "he is trying",
+   "is": "hann er að reyna"
+  },
+  "past": {
+   "en": "he tried",
+   "is": "hann reyndi"
+  },
+  "perfect": {
+   "en": "he has tried",
+   "is": "hann hefur reynt"
+  },
+  "future": {
+   "en": "he will try",
+   "is": "hann mun reyna"
+  },
+  "participle": {
+   "en": "tried",
+   "is": "reynt"
+  }
+ },
+ {
+  "id": "a1:83",
+  "infinitive": {
+   "en": "use",
+   "is": "nota"
+  },
+  "present": {
+   "en": "I use · he uses",
+   "is": "ég nota · hann notar"
+  },
+  "continuous": {
+   "en": "he is using",
+   "is": "hann er að nota"
+  },
+  "past": {
+   "en": "he used",
+   "is": "hann notaði"
+  },
+  "perfect": {
+   "en": "he has used",
+   "is": "hann hefur notað"
+  },
+  "future": {
+   "en": "he will use",
+   "is": "hann mun nota"
+  },
+  "participle": {
+   "en": "used",
+   "is": "notað"
+  }
+ },
+ {
+  "id": "a1:89",
+  "infinitive": {
+   "en": "visit",
+   "is": "heimsækja"
+  },
+  "present": {
+   "en": "I visit · he visits",
+   "is": "ég heimsæki · hann heimsækir"
+  },
+  "continuous": {
+   "en": "he is visiting",
+   "is": "hann er að heimsækja"
+  },
+  "past": {
+   "en": "he visited",
+   "is": "hann heimsótti"
+  },
+  "perfect": {
+   "en": "he has visited",
+   "is": "hann hefur heimsótt"
+  },
+  "future": {
+   "en": "he will visit",
+   "is": "hann mun heimsækja"
+  },
+  "participle": {
+   "en": "visited",
+   "is": "heimsótt"
+  }
+ },
+ {
+  "id": "a1:642",
+  "infinitive": {
+   "en": "wait",
+   "is": "bíða"
+  },
+  "present": {
+   "en": "I wait · he waits",
+   "is": "ég bíð · hann bíður"
+  },
+  "continuous": {
+   "en": "he is waiting",
+   "is": "hann er að bíða"
+  },
+  "past": {
+   "en": "he waited",
+   "is": "hann beið"
+  },
+  "perfect": {
+   "en": "he has waited",
+   "is": "hann hefur beðið"
+  },
+  "future": {
+   "en": "he will wait",
+   "is": "hann mun bíða"
+  },
+  "participle": {
+   "en": "waited",
+   "is": "beðið"
+  }
+ },
+ {
+  "id": "a1:413",
+  "infinitive": {
+   "en": "want",
+   "is": "vilja • langa"
+  },
+  "present": {
+   "en": "I want · he wants",
+   "is": "ég vil · hann vill"
+  },
+  "continuous": {
+   "en": "",
+   "is": ""
+  },
+  "past": {
+   "en": "he wanted",
+   "is": "hann vildi"
+  },
+  "perfect": {
+   "en": "he has wanted",
+   "is": "hann hefur viljað"
+  },
+  "future": {
+   "en": "he will want",
+   "is": "hann mun vilja"
+  },
+  "participle": {
+   "en": "wanted",
+   "is": "viljað"
+  }
+ },
+ {
+  "id": "a1:645",
+  "infinitive": {
+   "en": "wash",
+   "is": "þvo"
+  },
+  "present": {
+   "en": "I wash · he washes",
+   "is": "ég þvæ · hann þvær"
+  },
+  "continuous": {
+   "en": "he is washing",
+   "is": "hann er að þvo"
+  },
+  "past": {
+   "en": "he washed",
+   "is": "hann þvoði"
+  },
+  "perfect": {
+   "en": "he has washed",
+   "is": "hann hefur þvegið"
+  },
+  "future": {
+   "en": "he will wash",
+   "is": "hann mun þvo"
+  },
+  "participle": {
+   "en": "washed",
+   "is": "þvegið"
+  }
+ },
+ {
+  "id": "a1:43",
+  "infinitive": {
+   "en": "work",
+   "is": "vinna"
+  },
+  "present": {
+   "en": "I work · he works",
+   "is": "ég vinn · hann vinnur"
+  },
+  "continuous": {
+   "en": "he is working",
+   "is": "hann er að vinna"
+  },
+  "past": {
+   "en": "he worked",
+   "is": "hann vann"
+  },
+  "perfect": {
+   "en": "he has worked",
+   "is": "hann hefur unnið"
+  },
+  "future": {
+   "en": "he will work",
+   "is": "hann mun vinna"
+  },
+  "participle": {
+   "en": "worked",
+   "is": "unnið"
+  }
+ }
+]

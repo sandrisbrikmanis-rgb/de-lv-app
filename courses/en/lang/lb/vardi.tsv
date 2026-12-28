@@ -90,7 +90,7 @@ a1:90	A1	Bett	a bed	Bett	DE
 a1:91	A1	bis	until	bis	DE
 a1:92	A1	bisschen	a bit	e bëssen	LAB
 a1:93	A1	bitte	please	wannechgelift	DE
-a1:94	A1	Bitte	a request	Ufro • Demande	DE
+a1:94	A1	Bitte	a request	Begier • Ufro	LAB
 a1:95	A1	billig	cheap	bëlleg	DE
 a1:96	A1	Bier	a beer	Béier	DE
 a1:97	A1	Bild	a picture	Bild	DE
@@ -122,7 +122,7 @@ a1:122	A1	CD	a CD	CD	DE
 a1:123	A1	Computer	a computer	Computer	DE
 a1:124	A1	Cousin	a cousin	Cousin • Cousine	LAB
 a1:126	A1	da	there	do	DE
-a1:127	A1	danken	thank	merci soen • sech bedanken	DE
+a1:127	A1	danken	thank	Merci soen • sech bedanken	LAB
 a1:128	A1	dann	then	dann	DE
 a1:130	A1	dass	that	datt	DE
 a1:131	A1	Datum	a date	Datum	DE
@@ -171,7 +171,7 @@ a1:178	A1	Februar	February	Februar	DE
 a1:179	A1	Fehler	a mistake	Feeler	DE
 a1:180	A1	Fenster	a window	Fënster	DE
 a1:181	A1	Wochenende	a weekend	Weekend	DE
-a1:182	A1	Fernseher	a TV	Televisioun • Fernseh	DE
+a1:182	A1	Fernseher	a TV	Tëlee • Televisioun	LAB
 a1:183	A1	fertig	ready	prett • fäerdeg	LAB
 a1:184	A1	fett	fatty	fett	DE
 a1:185	A1	Film	a film	Film	DE
@@ -662,8 +662,8 @@ a1:683	A1	Zwiebel	an onion	Ënn	DE
 a1:684	A1	zwischen	between	tëscht	DE
 a1:685	A1	zwölf	twelve	zwielef	DE
 a1:686	A1	zwölfte	twelfth	zwieleft	DE
-a1:687	A1	fernsehen	watch TV	Tëlee kucken • Fernseh kucken	DE
-a1:688	A1	Fernsehen	television	Televisioun • Fernseh	DE
+a1:687	A1	fernsehen	watch TV	Tëlee kucken	LAB
+a1:688	A1	Fernsehen	television	Televisioun • Tëlee	LAB
 a1:689	A1	Appetit	an appetite	Appetit	DE
 a1:690	A1	essen	eat	iessen	DE
 a1:691	A1	Essen	food	Iessen	DE
@@ -802,7 +802,7 @@ a2:52	A2	Ankunft	an arrival	Arrivée	DE
 a2:53	A2	Anlass	an occasion	Ulass • Geleeënheet	DE
 a2:54	A2	anlässlich	on the occasion of	bei Geleeënheet vun	DE
 a2:55	A2	anlegen	attach	festmaachen • fixéieren	LAB
-a2:56	A2	Anleitung	instructions	Uleedung • Instruktioun	DE
+a2:56	A2	Anleitung	instructions	Gebrauchsanweisung • Instruktioun	LAB
 a2:57	A2	anmelden	sign up	sech umellen • sech aschreiwen	LAB
 a2:58	A2	Anmeldung	an application • a registration	Umeldung • Aschreiwung	DE
 a2:60	A2	anordnen	order • arrange	ordonéieren • arrangéieren	DE
@@ -812,7 +812,7 @@ a2:63	A2	anstecken	pin on • infect	ustiechen • uspéngelen	DE
 a2:64	A2	ansteckend	contagious • infectious	ustiechend	DE
 a2:65	A2	anstellen	turn on • employ	umaachen • astellen	DE
 a2:66	A2	anstreichen	paint • underline	usträichen • ënnersträichen	DE
-a2:67	A2	anstrengend	tiring	ustrengend • ermiddend	DE
+a2:67	A2	anstrengend	tiring	ustrengend	LAB
 a2:68	A2	Antibiotikum	an antibiotic	Antibiotique	DE
 a2:70	A2	Anwendung	a use • an application	Uwendung • Applikatioun	DE
 a2:71	A2	anwesend	present	present • do	DE
@@ -875,7 +875,7 @@ a2:130	A2	aufmerksam	attentive	opmierksam	DE
 a2:131	A2	aufmuntern	encourage	opmonteren	DE
 a2:132	A2	Aufnahme	a recording • an admission	Opnam	LAB
 a2:133	A2	aufnehmen	admit	ophuelen	DE
-a2:134	A2	Aufprall	an impact	Opprall • Schock	DE
+a2:134	A2	Aufprall	an impact	Opschlag • Schock	LAB
 a2:135	A2	aufräumen	tidy up	opraumen	DE
 a2:136	A2	aufregen	upset	opreegen	DE
 a2:137	A2	Aufregung	excitement	Opreegung	DE
@@ -935,7 +935,7 @@ a2:191	A2	Ballett	ballet	Ballet	DE
 a2:192	A2	Ballon	a balloon	Ballon	DE
 a2:193	A2	Band	a ribbon • a string	Band • Schnouer	DE
 a2:194	A2	Bank	a bank	Bank	DE
-a2:195	A2	Bankautomat	a cash machine	Bankomat	DE
+a2:195	A2	Bankautomat	a cash machine	Bancomat	LAB
 a2:196	A2	Bankkonto	a bank account	Bankkonto	DE
 a2:197	A2	bar	in cash	cash • boer	DE
 a2:198	A2	Bär	a bear	Bier	DE
@@ -949,7 +949,7 @@ a2:205	A2	Bauchweh	a stomach ache	Bauchwéi	DE
 a2:206	A2	bauen	build	bauen	DE
 a2:207	A2	Bauer	a farmer	Bauer	DE
 a2:209	A2	Baumwolle	cotton	Kotteng	DE
-a2:210	A2	beachten	observe • take into account	beuechten • respektéieren	DE
+a2:210	A2	beachten	observe • take into account	beuechten • berücksichtegen	LAB
 a2:211	A2	Becher	a mug	Becher	DE
 a2:212	A2	Bedeutung	a meaning	Bedeitung	DE
 a2:213	A2	bedienen	serve	zerwéieren	DE
@@ -981,7 +981,7 @@ a2:244	A2	bestimmt	definitely	bestëmmt • sécher	DE
 a2:246	A2	beten	pray	bieden	DE
 a2:247	A2	Bettlaken	a sheet	Läinduch	DE
 a2:248	A2	bevor	before	ier	DE
-a2:249	A2	bewölkt	cloudy	bedeckt • wollekeg	DE
+a2:249	A2	bewölkt	cloudy	bedeckt	LAB
 a2:250	A2	bewundern	admire	bewonneren	DE
 a2:252	A2	Bibliothek	a library	Bibliothéik	DE
 a2:253	A2	Bibliotheksausweis	a library card	Bibliothéikskaart	DE
@@ -991,7 +991,7 @@ a2:256	A2	bisher	so far	bis elo	DE
 a2:258	A2	bitter	bitter	batter	DE
 a2:259	A2	blasen	blow	blosen	DE
 a2:260	A2	blass	pale	bleech	DE
-a2:261	A2	Blick	a look • a glance	Bléck • Vue	DE
+a2:261	A2	Blick	a look • a glance	Bléck	LAB
 a2:262	A2	blind	blind	blann	DE
 a2:263	A2	Blitz	lightning	Blëtz	DE
 a2:264	A2	blühen	bloom	bléien	DE
@@ -1031,7 +1031,7 @@ a2:297	A2	Buchladen	a bookshop	Librairie • Bicherbuttek	DE
 a2:298	A2	Bügeleisen	an iron	Streckeisen	DE
 a2:299	A2	bügeln	iron	strecken	DE
 a2:300	A2	bunt	colourful	faarweg	DE
-a2:301	A2	Buntstift	a coloured pencil	Faarfstëft	DE
+a2:301	A2	Buntstift	a coloured pencil	Bläistëftsfaarf	LAB
 a2:302	A2	Bürgersteig	a pavement	Trottoir	DE
 a2:303	A2	Bürste	a brush	Biischt	DE
 a2:304	A2	Cafeteria	a cafeteria	Cafeteria	DE
@@ -1053,12 +1053,12 @@ a2:319	A2	damals	at that time	deemools	DE
 a2:320	A2	Dame	a lady	Madame • Damm	DE
 a2:321	A2	damit	with that	domat	DE
 a2:322	A2	danach	afterwards	duerno • dono	DE
-a2:323	A2	Dank	gratitude	Merci • Dank	DE
+a2:323	A2	Dank	gratitude	Dankbarkeet • Dank	LAB
 a2:324	A2	darauf	on it • after that	drop • duerno	DE
 a2:325	A2	darüber	about it	doriwwer	DE
 a2:326	A2	darum	that's why	dofir	DE
 a2:327	A2	dauern	last	daueren	DE
-a2:328	A2	davon	of it • from it	dovun • doriwwer	DE
+a2:328	A2	davon	of it • from it	dovun	LAB
 a2:329	A2	davor	in front	virdrun	DE
 a2:330	A2	dazu	for that	dozou	LAB
 a2:331	A2	Decke	a blanket	Decken	DE
@@ -1108,7 +1108,7 @@ a2:377	A2	ehrlich	honest	éierlech	DE
 a2:378	A2	eigentlich	actually	eigentlech	DE
 a2:379	A2	Eile	hurry	Hetz	DE
 a2:380	A2	Eimer	a bucket	Eemer	DE
-a2:381	A2	einander	each other	géigesäiteg	DE
+a2:381	A2	einander	each other	een deen aneren • géigesäiteg	LAB
 a2:382	A2	eineinhalb	one and a half	annerhallef	DE
 a2:383	A2	Eingang	an entrance	Entrée • Agang	DE
 a2:384	A2	einige	some • a few	e puer • verschidden	DE
@@ -1122,7 +1122,7 @@ a2:391	A2	einschalten	switch on	umaachen	DE
 a2:392	A2	einschenken	pour	aschëdden • schëdden	LAB
 a2:393	A2	einschlafen	fall asleep • go numb	aschlofen	DE
 a2:394	A2	einsteigen	get on • get in	eraklammen	DE
-a2:395	A2	Eintritt	admission	Entrée • Zoutrëtt	LAB
+a2:395	A2	Eintritt	admission	Entrée	LAB
 a2:396	A2	Eintrittskarte	an admission ticket	Entréesbilljee • Ticket	DE
 a2:397	A2	einverstanden	in agreement	d'accord • eens	LAB
 a2:398	A2	Einwohner	an inhabitant	Awunner	DE
@@ -1174,7 +1174,7 @@ a2:445	A2	Fächer	a fan	Fächer	DE
 a2:446	A2	Faden	a thread	Fuedem	DE
 a2:447	A2	Fahne	a flag	Fändel	DE
 a2:448	A2	Fähre	a ferry	Fär	DE
-a2:449	A2	Fahrer	a driver	Chauffer • Fuerer	LAB
+a2:449	A2	Fahrer	a driver	Chauffer	LAB
 a2:450	A2	Fahrgast	a passenger	Passagéier	DE
 a2:451	A2	Fahrkartenautomat	a ticket machine	Ticketsautomat	DE
 a2:452	A2	Fahrt	a trip	Faart • Rees	DE
@@ -1451,7 +1451,7 @@ a2:744	A2	Kaffeehaus	a coffee house	Café	DE
 a2:745	A2	Kaffeekanne	a coffee pot	Kaffiskrou	DE
 a2:746	A2	Kaffeemaschine	a coffee machine	Kaffismaschinn	DE
 a2:747	A2	Kaffeepulver	ground coffee	Kaffispolver	DE
-a2:748	A2	Kaffeesatz	coffee grounds	Kaffissaz	DE
+a2:748	A2	Kaffeesatz	coffee grounds	Kaffismott	LAB
 a2:749	A2	Kakao	cocoa	Kakao	DE
 a2:750	A2	Kalb	a calf	Kallef	DE
 a2:751	A2	kalt	cold	kal	DE
@@ -1467,7 +1467,7 @@ a2:760	A2	Kapitel	a chapter	Kapitel	DE
 a2:761	A2	Kappe	a baseball cap	Kap	DE
 a2:762	A2	kaputt	broken	futti • kapott	DE
 a2:763	A2	kaputtgehen	break	futtigoen • futti maachen • briechen	LAB
-a2:764	A2	Karamelle	a toffee • a caramel	Karamell	DE
+a2:764	A2	Karamelle	a toffee • a caramel	Karamell • Kamell	LAB
 a2:765	A2	Karate	karate	Karate	DE
 a2:766	A2	Karte	a card	Kaart	DE
 a2:767	A2	Kartoffelbrei	mashed potatoes	Gromperepüree	LAB
@@ -1568,7 +1568,7 @@ a2:867	A2	Lebensmittel	groceries	Liewensmëttel	DE
 a2:868	A2	Lebensmittelgeschäft	a grocery shop	Epicerie • Liewensmëttelgeschäft	DE
 a2:869	A2	lecken	lick	lecken	DE
 a2:870	A2	Leder	leather	Lieder	DE
-a2:871	A2	ledig	single	celibataire • netbestuet	DE
+a2:871	A2	ledig	single	celibataire • net bestuet	LAB
 a2:872	A2	leeren	empty	eidel maachen	DE
 a2:873	A2	Lehrbuch	a textbook	Léierbuch	DE
 a2:874	A2	lehren	teach	léieren	DE
@@ -1846,7 +1846,7 @@ a2:1167	A2	rodeln	sledge	Schlitt fueren	DE
 a2:1168	A2	Roggenbrot	rye bread	Karbrout	DE
 a2:1169	A2	roh	raw	réi	DE
 a2:1170	A2	Rolle	a role • a roll	Roll • Rull	DE
-a2:1171	A2	Roller	a scooter	Trottinett	DE
+a2:1171	A2	Roller	a scooter	Trottinett • Scooter	LAB
 a2:1173	A2	Roman	a novel	Roman	DE
 a2:1174	A2	Rosine	a raisin	Roséng	DE
 a2:1175	A2	Rücken	a back	Réck	DE
@@ -1893,7 +1893,7 @@ a2:1217	A2	scherzen	joke	Witzer maachen	DE
 a2:1218	A2	schieben	push	drécken • stoussen	DE
 a2:1219	A2	schießen	shoot	schéissen	DE
 a2:1220	A2	Schiff	a ship	Schëff	DE
-a2:1221	A2	Schild	a sign • a label	Schëld	DE
+a2:1221	A2	Schild	a sign • a label	Schëld • Etikett	LAB
 a2:1222	A2	Schinken	ham	Ham	DE
 a2:1224	A2	Schlaf	sleep	Schlof	DE
 a2:1225	A2	schlagen	hit	schloen	DE
@@ -1938,7 +1938,7 @@ a2:1267	A2	Schwimmer	a swimmer	Schwëmmer	DE
 a2:1268	A2	schwitzen	sweat	schweessen	DE
 a2:1269	A2	See	a lake	Séi • Weier	DE
 a2:1270	A2	Seil	a rope	Seel	DE
-a2:1271	A2	Seilspringen	skipping	Seelsprangen	DE
+a2:1271	A2	Seilspringen	skipping	am Seel sprangen	LAB
 a2:1272	A2	seitdem	since then	zënterhier	DE
 a2:1273	A2	Sekretär	a secretary	Sekretär	DE
 a2:1274	A2	selbst	himself • herself	selwer	DE
@@ -2480,7 +2480,7 @@ b1:107	B1	amüsieren	amuse	ameséieren	LAB
 b1:108	B1	sich amüsieren	have fun	sech ameséieren	LAB
 b1:109	B1	angemessen	appropriate	adequat • passend	DE
 b1:110	B1	angeregt	animated	ugereegt • lieweg	DE
-b1:111	B1	angesichts	in view of	ugesiichts • wéinst	LAB
+b1:111	B1	angesichts	in view of	wéinst	DE
 b1:112	B1	Angler	an angler	Fëscher	DE
 b1:114	B1	angrenzen	border	grenzen un	DE
 b1:115	B1	Anklang	a positive response	Zoustëmmung • Echo	DE
@@ -2540,8 +2540,8 @@ b1:178	B1	Aufforderung	a call	Opfuerderung • Opruff	LAB
 b1:179	B1	Auflauf	a bake	Gratin	DE
 b1:180	B1	aufleben	come back to life	opliewen	DE
 b1:181	B1	aufrecht	upright	riicht	LAB
-b1:182	B1	aufrüsten	arm	oprüsten	DE
-b1:183	B1	Aufrüstung	armament	Oprüstung • Rüstung	LAB
+b1:182	B1	aufrüsten	arm	mat Waffe versuergen	LAB
+b1:183	B1	Aufrüstung	armament	Rüstung	LAB
 b1:184	B1	Aufsatz	an essay	Aufsatz • Redaktioun	LAB
 b1:185	B1	Aufschnitt	cold meats	Charcuterie	DE
 b1:187	B1	Aufschwung	a boom	Opschwong	DE
@@ -2579,7 +2579,7 @@ b1:223	B1	auszahlen	pay out	ausbezuelen	DE
 b1:224	B1	ausziehbar	extendable	auszéibar	DE
 b1:225	B1	Auszug	an extract	Auszuch	DE
 b1:226	B1	Bankauszug	a bank statement	Extrait	LAB
-b1:227	B1	Autoabgase	exhaust fumes	Autosgasen • Ofgasen	DE
+b1:227	B1	Autoabgase	exhaust fumes	Ofgasen	LAB
 b1:228	B1	Autogeschäft	a car dealership	Autosgeschäft • Garage	DE
 b1:229	B1	Autorennen	a motor race	Autosrennen • Autoscourse	DE
 b1:230	B1	Autoverleih	car hire	Autosverlounung	DE
@@ -2635,7 +2635,7 @@ b1:284	B1	begabt	gifted	begaabt	DE
 b1:286	B1	sich begeben	make one's way	sech beginn	DE
 b1:287	B1	begegnen	encounter	begéinen • treffen	DE
 b1:288	B1	Begegnung	an encounter	Begéinung • Treffen	DE
-b1:289	B1	begehen	mark	feieren • begoen	DE
+b1:289	B1	begehen	mark	feieren	LAB
 b1:290	B1	begeistern	thrill	begeeschteren	DE
 b1:291	B1	sich begeistern	be enthusiastic	sech begeeschteren	DE
 b1:293	B1	Begleiter	a companion	Begleeder • Komerod	LAB
@@ -2697,13 +2697,13 @@ b1:359	B1	bergauf	uphill	biergop	DE
 b1:360	B1	Bergbahn	a mountain railway	Biergbunn	LAB
 b1:361	B1	bergig	mountainous	biergeg	DE
 b1:362	B1	Bericht	a report	Bericht • Rapport	DE
-b1:364	B1	Bernstein	amber	Bernstein	DE
+b1:364	B1	Bernstein	amber	Bernsteen	LAB
 b1:365	B1	Berufserfahrung	work experience	Beruffserfarung	DE
 b1:366	B1	Berufswahl	a choice of career	Beruffswiel	DE
 b1:367	B1	berufstätig	working	beruffstäteg • schaffend	DE
 b1:368	B1	beruhigen	calm	berouegen	DE
 b1:369	B1	sich beruhigen	calm down	sech berouegen	DE
-b1:370	B1	Berühmtheit	a celebrity	Berüümtheet	LAB
+b1:370	B1	Berühmtheit	a celebrity	berüümt Persoun	LAB
 b1:371	B1	berühren	touch	beréieren • upaken	DE
 b1:373	B1	Berührung	a touch	Beréierung • Kontakt	DE
 b1:374	B1	beschädigen	damage	beschiedegen	DE
@@ -3173,7 +3173,7 @@ b1:910	B1	fliehen	flee	flüchten • fortlafen	DE
 b1:911	B1	fließen	flow	fléissen	DE
 b1:912	B1	fließend	flowing	fléissend	DE
 b1:913	B1	flink	nimble	flénk	LAB
-b1:914	B1	Flitterwochen	a honeymoon	Flitterwochen • Hochzäitsrees	LAB
+b1:914	B1	Flitterwochen	a honeymoon	Hochzäitsrees	DE
 b1:915	B1	Flocke	a flake	Flack	DE
 b1:916	B1	Floh	a flea	Flou	DE
 b1:917	B1	Floß	a raft	Flooss	DE
@@ -3181,7 +3181,7 @@ b1:918	B1	Flöte	a flute	Flütt	DE
 b1:919	B1	fluchen	swear	fluchen	DE
 b1:920	B1	Flucht	an escape	Flucht	DE
 b1:921	B1	Flüchtling	a refugee	Flüchtling	DE
-b1:922	B1	Flügel	a wing	Fligel	DE
+b1:922	B1	Flügel	a wing	Flillek • Fligel	LAB
 b1:923	B1	Fluggast	an air passenger	Passagéier	DE
 b1:924	B1	Flugschein	a plane ticket	Fligerbilljee	DE
 b1:925	B1	flüssig	liquid	flësseg	DE
@@ -3284,7 +3284,7 @@ b1:1030	B1	Gehilfe	a helper	Assistent • Hëllef	DE
 b1:1031	B1	Gehirn	a brain	Gehier	DE
 b1:1032	B1	Gehör	hearing	Gehéier	DE
 b1:1033	B1	gehorchen	obey	follegen	DE
-b1:1035	B1	Gehorsam	obedience	Gehorsam	DE
+b1:1035	B1	Gehorsam	obedience	Follegen	LAB
 b1:1036	B1	Geist	a spirit	Geescht	DE
 b1:1037	B1	geistig	spiritual • mental	geeschteg	DE
 b1:1038	B1	Geiz	stinginess	Gäiz	DE
@@ -3336,7 +3336,7 @@ b1:1090	B1	Gespenst	a ghost	Gespenst • Geescht	DE
 b1:1091	B1	gesprächig	talkative	gespréicheg	DE
 b1:1093	B1	gestalten	design	entwerfen • gestalten	LAB
 b1:1094	B1	gestatten	permit	erlaben	DE
-b1:1095	B1	Geste	a gesture	Geste	DE
+b1:1095	B1	Geste	a gesture	Gest	LAB
 b1:1096	B1	gestrig	yesterday's	vu gëschter	DE
 b1:1097	B1	Getreide	a cereal	Fruucht • Kär	DE
 b1:1098	B1	geübt	practised	erfueren	DE
@@ -3585,7 +3585,7 @@ b1:1374	B1	Inschrift	an inscription	Inschrift	DE
 b1:1375	B1	Insektenstich	an insect bite	Insektestach	DE
 b1:1377	B1	insofern	to that extent	souwäit	DE
 b1:1378	B1	Inspiration	inspiration	Inspiratioun	DE
-b1:1379	B1	inständig	pleading	dréngend	DE
+b1:1379	B1	inständig	pleading	biedend	LAB
 b1:1380	B1	Instinkt	an instinct	Instinkt	DE
 b1:1381	B1	Institut	an institute	Institut	DE
 b1:1382	B1	intakt	in working order	operationell • a Stand	LAB
@@ -3700,7 +3700,7 @@ b1:1498	B1	Kessel	a cauldron • a boiler	Kessel	DE
 b1:1499	B1	Kette	a chain	Ketten	DE
 b1:1500	B1	Kettenglied	a link	Glidd (vun enger Ketten)	LAB
 b1:1501	B1	keuchen	pant	käichen	DE
-b1:1502	B1	keusch	chaste	keesch	DE
+b1:1502	B1	keusch	chaste	reng	LAB
 b1:1503	B1	Kiefer	a jaw	Kifer	DE
 b1:1504	B1	Kieme	a gill	Kim	DE
 b1:1505	B1	Kinderkrippe	a day nursery	Crèche	DE
@@ -3726,7 +3726,7 @@ b1:1526	B1	Klee	clover	Kléi	DE
 b1:1527	B1	Kleinauto	a small car	klengen Auto	DE
 b1:1528	B1	Kleinigkeit	a trifle	Klengegkeet	DE
 b1:1529	B1	kleinlich	petty	klenglech	DE
-b1:1530	B1	kleinmütig	faint-hearted	decouragéiert	DE
+b1:1530	B1	kleinmütig	faint-hearted	ängschtlech	LAB
 b1:1531	B1	Klemme	a clamp • a terminal	Klamer • Born	LAB
 b1:1532	B1	Klima	a climate	Klima	DE
 b1:1533	B1	Klimaanlage	an air conditioner	Klimaanlag	DE
@@ -3753,7 +3753,7 @@ b1:1555	B1	Knoten	a knot	Knuet	DE
 b1:1556	B1	knüllen	crumple	zerdruddelen	DE
 b1:1557	B1	Knüller	a smash hit	Hit • grousse Succès	DE
 b1:1559	B1	knurren	growl	grommelen • knurren	DE
-b1:1560	B1	Köder	bait	Kéider	DE
+b1:1560	B1	Köder	bait	Fudder fir ze lackelen	LAB
 b1:1561	B1	Kohle	coal	Kuel	DE
 b1:1562	B1	Kollegbuch	a lecture notebook	Coursheft	DE
 b1:1564	B1	Kollektiv	a collective	Kollektiv	DE
@@ -3915,7 +3915,7 @@ b1:1742	B1	lediglich	merely	nëmmen • blouss	DE
 b1:1743	B1	Leertaste	a space bar	Espace-Tast	DE
 b1:1744	B1	legal	legal	legal	DE
 b1:1745	B1	Lehm	clay	Leem	DE
-b1:1747	B1	Lehre	a teaching • an apprenticeship	Léier • Apprentissage	LAB
+b1:1747	B1	Lehre	a teaching • an apprenticeship	Léier	LAB
 b1:1749	B1	Lehrmittel	a teaching aid	Léiermëttel	DE
 b1:1751	B1	Leibgericht	a favourite dish	Liblingsplat • Liblingsiessen	DE
 b1:1752	B1	Leiche	a corpse	Läich	DE
@@ -4248,7 +4248,7 @@ b1:2104	B1	Pfote	a paw	Patt • Tatz	DE
 b1:2105	B1	Pfropfen	a stopper	Stopp • Bouchon	DE
 b1:2106	B1	Pfütze	a puddle	Pull	DE
 b1:2107	B1	Pickel	a pimple	Eess • Pautsch	DE
-b1:2108	B1	Pier	a pier	Pier	DE
+b1:2108	B1	Pier	a pier	Damm am Hafen	LAB
 b1:2109	B1	pikant	spicy	pikant • schaarf	LAB
 b1:2110	B1	Pilger	a pilgrim	Pilger	DE
 b1:2111	B1	Pionier	a pioneer	Pionéier	DE
@@ -4332,7 +4332,7 @@ b1:2195	B1	quer	crosswise	queesch	DE
 b1:2197	B1	Querstraße	a side street	Querstrooss	DE
 b1:2198	B1	quetschen	squeeze	zesummendrécken • compriméieren	LAB
 b1:2199	B1	Quirl	a whisk	Schnéibiesem	DE
-b1:2200	B1	Rabe	a raven	Kueb	DE
+b1:2200	B1	Rabe	a raven	Ramm • Kueb	LAB
 b1:2201	B1	Rache	revenge	Revanche	DE
 b1:2203	B1	rächen	avenge	rächen	DE
 b1:2204	B1	sich rächen	take revenge	sech rächen	DE
@@ -4398,7 +4398,7 @@ b1:2267	B1	Reim	a rhyme	Reim	DE
 b1:2268	B1	Reinemachen	cleaning	Botzen	DE
 b1:2270	B1	Reisegefährte	a travelling companion	Reesbegleeder	DE
 b1:2271	B1	Reiseroute	an itinerary	Reesroute	DE
-b1:2272	B1	Reisescheck	a traveller's cheque	Reescheck	DE
+b1:2272	B1	Reisescheck	a traveller's cheque	Reesscheck	LAB
 b1:2273	B1	Reisespesen	travel expenses	Reeskäschten	DE
 b1:2274	B1	Reisende	a traveller	Reesenden	DE
 b1:2275	B1	reißen	tear • rip	räissen	DE
@@ -4450,7 +4450,7 @@ b1:2324	B1	Ritual	a ritual	Ritual	DE
 b1:2325	B1	Ritze	a crevice	Spléck • Splack	DE
 b1:2326	B1	Roggen	rye	Kar	DE
 b1:2327	B1	Rohr	a pipe	Rouer	DE
-b1:2328	B1	Röhre	a tube • an oven	Rouer	DE
+b1:2328	B1	Röhre	a tube • an oven	Rouer • Uewen	LAB
 b1:2329	B1	Rohstoff	a raw material	Réistoff	LAB
 b1:2330	B1	rollen	roll	rullen	DE
 b1:2331	B1	Rollschuh	a roller skate	Rollschong	DE
@@ -4466,7 +4466,7 @@ b1:2340	B1	Ruck	a jerk • a jolt	Hoff • Stouss	LAB
 b1:2341	B1	Rückfahrkarte	a return ticket	Aller-retour	DE
 b1:2342	B1	Rückkehr	return	Retour	DE
 b1:2343	B1	Rücksicht	consideration	Récksiicht	DE
-b1:2344	B1	Rückstrahler	a reflector	Reflekter • Kazena	LAB
+b1:2344	B1	Rückstrahler	a reflector	Kazena	DE
 b1:2345	B1	rückwärts	backwards	no hannen • hannerzeg	DE
 b1:2346	B1	Rückwärtsgang	reverse gear	Réckgang	DE
 b1:2347	B1	Ruder	an oar	Rudder	DE
@@ -4480,10 +4480,10 @@ b1:2356	B1	Rührei	scrambled eggs	Eeërtriwwel	DE
 b1:2357	B1	Ruine	ruins	Ruin	DE
 b1:2358	B1	Rumpf	a torso	Uewerkierper	DE
 b1:2359	B1	Runde	a round • a lap	Ronn	DE
-b1:2360	B1	Rundfahrt	a sightseeing tour	Rondfaart	DE
+b1:2360	B1	Rundfahrt	a sightseeing tour	Ronnfaart	LAB
 b1:2361	B1	Rundreise	a tour	Rondrees	DE
-b1:2362	B1	rupfen	pluck	rappen • zupfen	DE
-b1:2363	B1	Ruß	soot	Rous	DE
+b1:2362	B1	rupfen	pluck	plëmmen	LAB
+b1:2363	B1	Ruß	soot	schwaarze Stëbs (aus dem Kamäin)	LAB
 b1:2364	B1	Rüssel	a trunk	Rüssel	DE
 b1:2366	B1	Rute	a rod	Staang • Rutt	LAB
 b1:2367	B1	Rutschbahn	a slide	Rutschban • Rëtsch	DE
@@ -4494,7 +4494,7 @@ b1:2372	B1	säen	sow	séien	DE
 b1:2373	B1	Sage	a legend	So • Legend	DE
 b1:2374	B1	Sägemehl	sawdust	Seemiel	DE
 b1:2375	B1	Saite	a string	Säit	DE
-b1:2376	B1	Salbe	an ointment	Salef	DE
+b1:2376	B1	Salbe	an ointment	Sallef	LAB
 b1:2377	B1	Salon	a salon	Salon	DE
 b1:2378	B1	Samen	a seed	Som	DE
 b1:2379	B1	Sammlung	a collection	Sammlung	DE
@@ -4579,7 +4579,7 @@ b1:2460	B1	schleppen	drag	schleefen	DE
 b1:2461	B1	schleudern	hurl	schleideren • geheien	DE
 b1:2462	B1	Schleuse	a lock	Schleis	DE
 b1:2463	B1	schlicht	plain	einfach • sober	DE
-b1:2464	B1	Schließfach	a locker	Casier	DE
+b1:2464	B1	Schließfach	a locker	Case • Consigne	LAB
 b1:2465	B1	Schlinge	a noose	Schléng	DE
 b1:2466	B1	schlingen	wind	wéckelen	DE
 b1:2467	B1	Schlitz	a slot • a slit	Schlitz	DE
@@ -4782,7 +4782,7 @@ b1:2688	B1	Splitter	a splinter	Spläiter	DE
 b1:2689	B1	sponsern	sponsor	sponseren	DE
 b1:2690	B1	spontan	spontaneous	spontan	DE
 b1:2691	B1	Sportfunk	sports broadcasts	Sportsendungen	LAB
-b1:2692	B1	Sprachführer	a phrase book	Sproochféierer	DE
+b1:2692	B1	Sprachführer	a phrase book	Konversatiounsguide	LAB
 b1:2694	B1	Sprechstunde	surgery hours	Consultatiounszäit	DE
 b1:2695	B1	Sprechzimmer	a consulting room	Consultatiounszëmmer	DE
 b1:2696	B1	Sprichwort	a proverb	Spréchwuert	DE
@@ -4811,7 +4811,7 @@ b1:2719	B1	stammen	come from	ofstamen • hierkommen	DE
 b1:2720	B1	Stand	a state	Zoustand	LAB
 b1:2721	B1	Standesamt	a registry office	État civil • Zivilstand	DE
 b1:2722	B1	ständig	constant	stänneg	DE
-b1:2723	B1	Standlicht	a sidelight	Standliicht	DE
+b1:2723	B1	Standlicht	a sidelight	Standluucht	LAB
 b1:2724	B1	Standpunkt	a point of view	Standpunkt	DE
 b1:2725	B1	Stange	a pole	Staang	DE
 b1:2727	B1	stärken	strengthen	stäerken	DE
@@ -4849,7 +4849,7 @@ b1:2759	B1	stillen	breastfeed	stëllen	DE
 b1:2760	B1	Stimmabgabe	voting	Ofstëmmung	DE
 b1:2761	B1	Stimmrecht	voting rights	Stëmmrecht	DE
 b1:2762	B1	Stimmung	an atmosphere	Stëmmung	DE
-b1:2763	B1	Stimmzettel	a ballot paper	Wahlziedel	DE
+b1:2763	B1	Stimmzettel	a ballot paper	Walziedel	LAB
 b1:2764	B1	Stipendium	a scholarship	Bourse	DE
 b1:2765	B1	Stöckelschuh	a high-heeled shoe	Tallekeschong	DE
 b1:2766	B1	stöhnen	moan	keimen • jéimeren	DE
@@ -4859,7 +4859,7 @@ b1:2770	B1	Störung	a disturbance	Stéierung	DE
 b1:2771	B1	Stoß	a blow • a push	Stouss	DE
 b1:2772	B1	Stoßdämpfer	a shock absorber	Stoussdämpfer	DE
 b1:2774	B1	Stoßzahn	a tusk	Stousszant	DE
-b1:2775	B1	stottern	stutter	stotteren	DE
+b1:2775	B1	stottern	stutter	tuddelen	LAB
 b1:2777	B1	Strahl	a ray • a beam	Stral	DE
 b1:2778	B1	strahlen	beam	stralen	DE
 b1:2779	B1	Strähne	a strand of hair	Fliicht • Buuscht	DE
@@ -4947,7 +4947,7 @@ b1:2871	B1	teils	partly	deelweis	DE
 b1:2872	B1	teilweise	partially	deelweis	DE
 b1:2873	B1	Teilzahlung	payment in instalments	Bezuelung an Tranchen	DE
 b1:2875	B1	Telefonkarte	a phonecard	Telefonskaart	DE
-b1:2876	B1	Telefonzelle	a phone box	Telefonscabine	DE
+b1:2876	B1	Telefonzelle	a phone box	Telefonskabinn	LAB
 b1:2877	B1	Telegramm	a telegram	Telegramm	DE
 b1:2878	B1	Tempo	a pace • a tempo	Tempo	DE
 b1:2879	B1	Testament	a will	Testament	DE
@@ -4957,7 +4957,7 @@ b1:2882	B1	Theke	a counter	Comptoir • Théik	DE
 b1:2883	B1	Tiefe	a depth	Déift	DE
 b1:2884	B1	Tiefgarage	an underground car park	ënnerierdesch Garage	DE
 b1:2885	B1	Tiefkühlfach	a freezer	Tifküler	DE
-b1:2886	B1	Tiefland	lowlands	Déifland	DE
+b1:2886	B1	Tiefland	lowlands	Flaachland	LAB
 b1:2887	B1	Tierhandlung	a pet shop	Déierebuttek	DE
 b1:2888	B1	Titel	a title	Titel	DE
 b1:2889	B1	toasten	toast	toasten	DE
@@ -4971,7 +4971,7 @@ b1:2896	B1	töten	kill	ëmbréngen • dout maachen	DE
 b1:2898	B1	Tracht	a national costume	Truecht	DE
 b1:2899	B1	träge	sluggish	faul • liddereg	DE
 b1:2900	B1	Träger	a carrier	Träger	DE
-b1:2901	B1	trampen	hitchhike	mam Autostop reesen	DE
+b1:2901	B1	trampen	hitchhike	mam Autostopp reesen	LAB
 b1:2902	B1	Tramper	a hitchhiker	Tramper	DE
 b1:2903	B1	trauen	trust	vertrauen • trauen	DE
 b1:2904	B1	Trauer	mourning	Trauer	DE
@@ -5082,7 +5082,7 @@ b1:3024	B1	untersuchen	investigate	ënnersichen	DE
 b1:3025	B1	Untersuchung	an investigation	Ënnersichung	DE
 b1:3027	B1	unvernünftig	unreasonable	onverstänneg	DE
 b1:3028	B1	unverschämt	impudent	onverschimmt	DE
-b1:3029	B1	unweit	not far from	net wäit	DE
+b1:3029	B1	unweit	not far from	net wäit vun	LAB
 b1:3030	B1	Unwetter	bad weather	schlecht Wieder • Onwieder	DE
 b1:3031	B1	unwohl	unwell	net wuel	DE
 b1:3032	B1	uralt	ancient	ural	DE
@@ -5236,7 +5236,7 @@ b1:3219	B1	Weinbrand	brandy	Drëpp aus Wäin • Cognac	LAB
 b1:3220	B1	weise	wise	gescheit • klug	DE
 b1:3221	B1	weisen	point	weisen • uweisen	DE
 b1:3222	B1	Weisheit	wisdom	Weisheet	DE
-b1:3223	B1	Weite	an expanse	Wäit	DE
+b1:3223	B1	Weite	an expanse	wäit Fläch	LAB
 b1:3224	B1	Weitsprung	long jump	Wäitsprong	DE
 b1:3225	B1	Weizen	wheat	Weess	DE
 b1:3226	B1	welken	wilt	verwielegen	DE
@@ -5270,7 +5270,7 @@ b1:3256	B1	Wimper	an eyelash	Wimper	DE
 b1:3257	B1	Wimperntusche	mascara	Mascara	DE
 b1:3258	B1	Windmühle	a windmill	Wandmillen	DE
 b1:3259	B1	Windel	a nappy	Wëndel • Pampers	DE
-b1:3260	B1	Wink	a hint	Wénk • Hiwäis	DE
+b1:3260	B1	Wink	a hint	Wénk • Hiweis	LAB
 b1:3261	B1	Winkel	an angle	Wénkel	DE
 b1:3262	B1	Zeugnis	a school report	Zensur • Bulletin	DE
 b1:3263	B1	Ziegel	a brick	Zill	DE
@@ -5349,7 +5349,7 @@ b1:3360	B1	Abfalleimer	a rubbish bin	Dreckskëscht	DE
 b1:3361	B1	abheben	withdraw	ophiewen	DE
 b1:3362	B1	abmachen	agree	ofmaachen	DE
 b1:3364	B1	Abonnement	a subscription	Abonnement	DE
-b1:3365	B1	abonnieren	subscribe	abonéieren	DE
+b1:3365	B1	abonnieren	subscribe	sech abonéieren	LAB
 b1:3366	B1	absolut	absolutely	absolut	DE
 b1:3367	B1	abwaschen	wash up	ofwäschen	DE
 b1:3368	B1	abwärts	downwards	erof	DE
@@ -5367,7 +5367,7 @@ b1:3379	B1	Annonce	an advert	Annonce	DE
 b1:3380	B1	Anrufbeantworter	an answering machine	Repondeur	DE
 b1:3381	B1	anschaffen	acquire	uschafen	DE
 b1:3382	B1	anschließen	connect	uschléissen	DE
-b1:3383	B1	anschnallen	fasten your seat belt	uschnallen	DE
+b1:3383	B1	anschnallen	fasten your seat belt	sech uschnallen	LAB
 b1:3384	B1	ansprechen	address	uschwätzen	DE
 b1:3385	B1	Anspruch	a claim	Usproch	DE
 b1:3386	B1	Antwortbogen	an answer sheet	Blat mat den Äntwerten	DE
@@ -5539,7 +5539,7 @@ b1:3589	B1	okay	okay	ok	DE
 b1:3590	B1	operieren	operate	operéieren	DE
 b1:3591	B1	Ostsee	Baltic Sea	Ostsee	DE
 b1:3592	B1	passiv	passive	passiv	DE
-b1:3593	B1	pauschal	overall	pauschal	DE
+b1:3593	B1	pauschal	overall	am Ganzen • insgesamt	LAB
 b1:3594	B1	Personalien	personal details	perséinlech Donnéeën	DE
 b1:3596	B1	Pinguin	a penguin	Pinguin	DE
 b1:3597	B1	Planung	planning	Planifikatioun	DE
@@ -5801,7 +5801,7 @@ b2:107	B2	ausspannen	unharness • relax	ausspanen • sech erhuelen	LAB
 b2:108	B2	ausstatten	equip	equipéieren • ariichten	DE
 b2:109	B2	aussterben	die out	ausstierwen	DE
 b2:111	B2	ausströmen	flow out	ausstréimen	DE
-b2:113	B2	austreiben	drive out • wean off	ausdreiwen	DE
+b2:113	B2	austreiben	drive out • wean off	ausdreiwen • ofgewinnen	LAB
 b2:114	B2	austreten	stamp out • leave	austrieden	DE
 b2:116	B2	ausweichend	evasive	auswäichend	DE
 b2:117	B2	ausweisen	expel • prove	ausweisen • beweisen	DE
@@ -6004,7 +6004,7 @@ b2:337	B2	Dachziegel	a roof tile	Daachzill	DE
 b2:338	B2	Dahlie	a dahlia	Dahlie	DE
 b2:339	B2	damalig	of that time	deemoleg	DE
 b2:341	B2	dämmern	get dark • dawn	däischter ginn • hell ginn	DE
-b2:342	B2	Dämmerung	dusk • dawn	Dämmerung	DE
+b2:342	B2	Dämmerung	dusk • dawn	Dämmerung • Sonnenopgang	LAB
 b2:343	B2	dampfen	steam	dämpen	DE
 b2:344	B2	dämpfen	muffle • steam	dämpfen • dëmpen	DE
 b2:345	B2	Dämpfer	a damper	Dämpfer	DE
@@ -6041,7 +6041,7 @@ b2:387	B2	Dezernat	a squad	Abteilung vun der Police	DE
 b2:388	B2	Morddezernat	a murder squad	Mordkommissioun	DE
 b2:389	B2	Dia	a slide	Dia	DE
 b2:390	B2	Diagnose	a diagnosis	Diagnos	DE
-b2:392	B2	Diätkost	dietary food	Regimm	DE
+b2:392	B2	Diätkost	dietary food	Kascht fir de Regimm	LAB
 b2:393	B2	dichten	write poetry	dichten	DE
 b2:395	B2	Dickicht	a thicket	Gestrëpp	DE
 b2:396	B2	dickköpfig	pig-headed	stuer	DE
@@ -6236,7 +6236,7 @@ b2:609	B2	Empfangschef	a head receptionist	Chef vun der Receptioun	DE
 b2:610	B2	sich empfehlen	be advisable	ze recommandéiere sinn	DE
 b2:612	B2	empören	outrage	revoltéieren • opreegen	DE
 b2:613	B2	sich empören	be outraged	sech opreegen • skandaliséiert sinn	LAB
-b2:614	B2	Empörung	indignation	Entrëschtung • Roserei	LAB
+b2:614	B2	Empörung	indignation	Roserei	LAB
 b2:615	B2	emsig	industrious	fläisseg	DE
 b2:616	B2	entbehren	do without	entbieren • ouni eppes auskommen	DE
 b2:618	B2	Entbindung	childbirth • release	Gebuert • Befreiung	DE
@@ -6433,7 +6433,7 @@ b2:833	B2	freisprechen	acquit	fräispriechen	DE
 b2:834	B2	Fremde	foreign parts	Friemd	DE
 b2:835	B2	fremdgehen	be unfaithful	friemgoen	DE
 b2:836	B2	friedfertig	peaceable	friddlech	DE
-b2:837	B2	fristlos	without notice	ouni Preavis • ouni Virwarnung	LAB
+b2:837	B2	fristlos	without notice	ouni Virwarnung	DE
 b2:838	B2	fromm	devout	fromm	DE
 b2:839	B2	Frosteinbruch	onset of frost	Ufank vum Frascht	DE
 b2:840	B2	Frostschaden	frost damage	Fraschtschued	DE
@@ -6498,7 +6498,7 @@ b2:908	B2	Gelehrte	a scholar	Geléierten	DE
 b2:909	B2	Geliebte	a lover	Libhaber	DE
 b2:910	B2	Gelöbnis	a vow	feierlecht Verspriechen	DE
 b2:911	B2	Geltung	significance	Bedeitung • Wichtegkeet	LAB
-b2:912	B2	Gemahl	a spouse	Conjoint • Conjointe	LAB
+b2:912	B2	Gemahl	a spouse	Mann • Fra	LAB
 b2:914	B2	gemäß	in accordance with	geméiss • no	DE
 b2:915	B2	gemessen	measured	iwwerluecht • sober	DE
 b2:916	B2	Gemetzel	a bloodbath	Massaker • Bluttbad	DE
@@ -6593,7 +6593,7 @@ b2:1014	B2	Gondel	a gondola	Gondel	DE
 b2:1015	B2	Gönner	a benefactor • a patron	Donateur • Sponsor	DE
 b2:1016	B2	Gottheit	a deity	Gottheet	DE
 b2:1017	B2	Götze	an idol	falsche Gott	LAB
-b2:1018	B2	Götzendienst	idolatry	Götzendéngscht	DE
+b2:1018	B2	Götzendienst	idolatry	Veréierung vu falsche Gëtter	LAB
 b2:1019	B2	Grabung	an excavation	Ausgruewung	DE
 b2:1020	B2	grässlich	horrible	grujeleg • eekleg	DE
 b2:1022	B2	sich grauen	dread	fäerten	DE
@@ -6694,8 +6694,8 @@ b2:1121	B2	hinsichtlich	with regard to	betreffend • wat ubelaangt	DE
 b2:1123	B2	Hinterhalt	an ambush	Hannerhalt	DE
 b2:1124	B2	hinterziehen	evade tax	hannerzéien	DE
 b2:1125	B2	hinüberfahren	drive across	eriwwerfueren	DE
-b2:1126	B2	Hirntumor	a brain tumour	Gehirtumor	DE
-b2:1127	B2	Hirnzelle	a brain cell	Gehirzell	DE
+b2:1126	B2	Hirntumor	a brain tumour	Gehiertumor	LAB
+b2:1127	B2	Hirnzelle	a brain cell	Gehierzell	LAB
 b2:1128	B2	Hirschgeweih	deer antlers	Hirschgewei	DE
 b2:1129	B2	Hirschkuh	a hind	Hirschkou	DE
 b2:1130	B2	hitzig	fiery • quick-tempered	hëtzeg • choleeresch	DE
@@ -6704,7 +6704,7 @@ b2:1132	B2	HIV	HIV	HIV	DE
 b2:1133	B2	HIV-negativ	HIV-negative	HIV-negativ	DE
 b2:1134	B2	HIV-positiv	HIV-positive	HIV-positiv	DE
 b2:1135	B2	Hobelbank	a carpenter's bench	Huwwelbänk	DE
-b2:1136	B2	Hoch	a toast • an anticyclone	Toast • Héichdrockgebitt	DE
+b2:1136	B2	Hoch	a toast • an anticyclone	Ustoussen • Héichdrockgebitt	LAB
 b2:1137	B2	Hochachtung	deep respect	Héichuechtung • Respekt	DE
 b2:1138	B2	Hochmut	arrogance	Arroganz • Houfert	DE
 b2:1139	B2	hochmütig	arrogant	arrogant • iwwerhieflech	DE
@@ -6798,10 +6798,10 @@ b2:1232	B2	leichtgläubig	gullible	liichtgleeweg	DE
 b2:1233	B2	leichtsinnig	reckless	liichtsënneg	DE
 b2:1234	B2	Leiden	a chronic illness	chronesch Krankheet	LAB
 b2:1235	B2	leidlich	tolerable	passabel • akzeptabel	DE
-b2:1236	B2	Leistungslohn	a piece rate	Akkordloun	LAB
+b2:1236	B2	Leistungslohn	a piece rate	Stéckloun	LAB
 b2:1237	B2	Leitartikel	an editorial	Leitartikel • Editorial	DE
 b2:1238	B2	Leitfaden	a handbook	Leitfaden • Handbuch	DE
-b2:1239	B2	Lektor	a lecturer	Dozent (op der Uni)	LAB
+b2:1239	B2	Lektor	a lecturer	Professer (op der Uni)	LAB
 b2:1240	B2	Lesbe	a lesbian	Lesb	DE
 b2:1241	B2	lesegeschützt	password-protected	mat Passwuert geschützt	LAB
 b2:1242	B2	Leuchtreklame	a neon sign	Liichtreklamm	DE
@@ -6818,7 +6818,7 @@ b2:1252	B2	Litfaßsäule	an advertising pillar	Litfasssail	DE
 b2:1253	B2	Lochband	punched tape	Lachband	DE
 b2:1254	B2	Lochkarte	a punch card	Lachkaart	DE
 b2:1255	B2	Lohnabbau	a wage cut	Lounofbau	DE
-b2:1256	B2	Lohnerhöhung	a pay rise	Lounerhéijung	DE
+b2:1256	B2	Lohnerhöhung	a pay rise	Gehaltserhéijung	LAB
 b2:1257	B2	Lösegeld	a ransom	Léisegeld	DE
 b2:1258	B2	Losung	a slogan	Parol • Slogan	DE
 b2:1259	B2	Löwenmähne	a lion's mane	Kamp vum Léiw	DE
@@ -6860,7 +6860,7 @@ b2:1298	B2	mechanisieren	mechanise	mechaniséieren	DE
 b2:1299	B2	Meerbusen	a gulf	Golf (am Mier)	LAB
 b2:1300	B2	Meerenge	a strait	Mieresstrooss	DE
 b2:1301	B2	Meeresspiegel	sea level	Mieresspigel	DE
-b2:1302	B2	mehren	augment	vermeeren	DE
+b2:1302	B2	mehren	augment	vergréisseren	LAB
 b2:1303	B2	meiden	shun	vermeiden	DE
 b2:1304	B2	Meisterwerk	a masterpiece	Meeschterwierk	DE
 b2:1305	B2	Meldefrist	a registration deadline	Umeldungsfrist	DE
@@ -6889,7 +6889,7 @@ b2:1328	B2	misstrauen	distrust	mësstrauen	DE
 b2:1329	B2	mitschuldig	complicit	matschëlleg	DE
 b2:1330	B2	mittels	by means of	mat Hëllef vun	DE
 b2:1331	B2	Mittelsmann	an intermediary	Mëttelsmann • Vermëttler	DE
-b2:1332	B2	mitwirken	collaborate	zesummeschaffen • matwierken	LAB
+b2:1332	B2	mitwirken	collaborate	zesummeschaffen	LAB
 b2:1333	B2	Mitwisser	a person in the know	Matwësser	DE
 b2:1334	B2	mobilisieren	mobilise	mobiliséieren	DE
 b2:1335	B2	moderieren	present • moderate	presentéieren • moderéieren	LAB
@@ -6900,7 +6900,7 @@ b2:1339	B2	Atommüll	radioactive waste	Atomoffall	DE
 b2:1340	B2	mulmig	uneasy	onwuel • onroueg	DE
 b2:1341	B2	münden	flow into • lead into	lafen an • féieren op	LAB
 b2:1342	B2	Muße	leisure	Fräizäit	DE
-b2:1343	B2	müßig	idle	ouni Beschäftegung • inaktiv	LAB
+b2:1343	B2	müßig	idle	ouni Beschäftegung • net aktiv	LAB
 b2:1344	B2	mutieren	mutate	mutéieren	DE
 b2:1345	B2	Mystik	mysticism	Mystik	DE
 b2:1346	B2	Nabelschnur	an umbilical cord	Nuebelschnouer	DE
@@ -6923,7 +6923,7 @@ b2:1362	B2	Narkosearzt	an anaesthetist	Anästhesist	DE
 b2:1363	B2	Teilnarkose	a regional anaesthetic	regional Anästhesie	LAB
 b2:1364	B2	Vollnarkose	a general anaesthetic	Vollnarkos	DE
 b2:1365	B2	Naturgewalten	forces of nature	Naturgewalten	DE
-b2:1366	B2	Nebelschwaden	a patch of mist	décken Niwwel	DE
+b2:1366	B2	Nebelschwaden	a patch of mist	liichten Niwwel	LAB
 b2:1367	B2	Nebenprodukt	a by-product	Nieweprodukt	DE
 b2:1368	B2	Nenner	a denominator	Nenner	DE
 b2:1369	B2	Nervenarzt	a neurologist	Neurolog	DE
@@ -6974,7 +6974,7 @@ b2:1415	B2	Orgasmus	an orgasm	Orgasmus	DE
 b2:1416	B2	orientalisch	Eastern	orientalesch	DE
 b2:1417	B2	orten	pinpoint	lokaliséieren	DE
 b2:1418	B2	Ortszeit	local time	Lokalzäit	DE
-b2:1419	B2	sich paaren	mate	sech paren	DE
+b2:1419	B2	sich paaren	mate	kopuléieren	LAB
 b2:1420	B2	Pacht	a lease	Pacht	DE
 b2:1421	B2	Pachtvertrag	a lease agreement	Bail	LAB
 b2:1422	B2	pachten	lease	pachten	DE
@@ -7162,7 +7162,7 @@ b2:1622	B2	Seenot	distress at sea	Séinout	DE
 b2:1623	B2	Seemacht	a naval power	Séimuecht	DE
 b2:1624	B2	Segelflieger	a glider pilot	Seegelfligerpilot	DE
 b2:1625	B2	Segelflugzeug	a glider	Seegelfliger	DE
-b2:1626	B2	Sehkraft	eyesight	Siicht	DE
+b2:1626	B2	Sehkraft	eyesight	Vue	LAB
 b2:1627	B2	Naturseide	natural silk	Naturseid	DE
 b2:1628	B2	Sein	being	Existenz	DE
 b2:1629	B2	Selbstgefühl	self-esteem	Selbstwäertgefill	LAB
@@ -7191,10 +7191,10 @@ b2:1656	B2	Sonnenuhr	a sundial	Sonnenauer	DE
 b2:1657	B2	Sonnenwende	a solstice	Sonnewend	DE
 b2:1658	B2	Sorgenkind	a problem child	Suergekand	DE
 b2:1659	B2	Sorgepflicht	a duty of care	Suergflicht	DE
-b2:1660	B2	Sorgerecht	custody	Suergerecht	DE
+b2:1660	B2	Sorgerecht	custody	Gard (vun engem Kand)	LAB
 b2:1661	B2	Sozialismus	socialism	Sozialismus	DE
 b2:1662	B2	sozialistisch	socialist	sozialistesch	DE
-b2:1663	B2	Spaltung	a split	Spaltung • Trennung	DE
+b2:1663	B2	Spaltung	a split	Trennung	LAB
 b2:1664	B2	spärlich	sparse	knapp • dënn	DE
 b2:1665	B2	Sperma	sperm	Sperma	DE
 b2:1666	B2	spezifisch	specific	spezifesch	DE
@@ -7410,7 +7410,7 @@ b2:1908	B2	Vernehmung	police questioning	Verhéier • Auditioun	DE
 b2:1909	B2	Verrat	betrayal • treason	Verrot	DE
 b2:1910	B2	Vers	a verse	Vers	DE
 b2:1911	B2	Versager	a failure	Verléierer	DE
-b2:1912	B2	Verschluss	a fastener	Verschloss	DE
+b2:1912	B2	Verschluss	a fastener	Befestegung	LAB
 b2:1913	B2	Versehen	an oversight	Versinn • Feeler	DE
 b2:1914	B2	verkommen	degenerate	verkommen • erofkommen	DE
 b2:1915	B2	verkörpern	embody	verkierperen	DE
@@ -8040,7 +8040,7 @@ b2:2697	B2	klammern	cling	sech klameren	LAB
 b2:2699	B2	Therapeut	a therapist	Therapeut	DE
 b2:2700	B2	Dimension	a dimension	Dimensioun	DE
 b2:2701	B2	Highway	a main road	Haaptstrooss • Landstrooss	LAB
-b2:2703	B2	Psychopath	a psychopath	Psychopath	DE
+b2:2703	B2	Psychopath	a psychopath	Psychopat	LAB
 b2:2704	B2	stundenlang	for hours	stonnelaang	DE
 b2:2706	B2	herbringen	bring here	erbäibréngen	DE
 b2:2708	B2	loslegen	get going	lassleeën	DE
@@ -8148,7 +8148,7 @@ b2:2827	B2	Pest	plague	Pescht	DE
 b2:2828	B2	Ermittler	an investigator	Enquêteur	DE
 b2:2829	B2	spendieren	treat	spendéieren	DE
 b2:2830	B2	hinkommen	get there	hikommen	DE
-b2:2831	B2	zuliebe	for the sake of	zu Léift	LAB
+b2:2831	B2	zuliebe	for the sake of	fir (een) • (engem) zu Léift	LAB
 b2:2832	B2	involvieren	involve	involvéieren	DE
 b2:2833	B2	Araber	an Arab	Araber	DE
 b2:2834	B2	homosexuell	homosexual	homosexuell	DE
@@ -8193,7 +8193,7 @@ c1:8	C1	akkreditieren	accredit	akkreditéieren	DE
 c1:9	C1	Aktiengesellschaft	a public limited company	Aktiegesellschaft • Société anonyme	DE
 c1:10	C1	Aktionsprogramm	an action programme	Aktiounsprogramm	DE
 c1:11	C1	Alarmbereitschaft	a state of alert	Alarmbereetschaft	DE
-c1:12	C1	Altweibersommer	an Indian summer	Altweibersummer	DE
+c1:12	C1	Altweibersommer	an Indian summer	waarmt Hierschtwieder	LAB
 c1:13	C1	anfechten	contest	ufechten • contestéieren	DE
 c1:14	C1	allerseits	from all sides	vun alle Säiten	DE
 c1:15	C1	anderweitig	elsewhere	soss anzwousch	LAB
@@ -8210,8 +8210,8 @@ c1:26	C1	Frachtbrief	a consignment note	Frachtbréif	DE
 c1:27	C1	Frachtgeld	freight charges	Frachtgeld	DE
 c1:28	C1	Frauenrechtlerin	a women's rights activist	Feministin • Fraerechtlerin	DE
 c1:29	C1	Freikörperkultur	nudism	Nudismus • FKK	DE
-c1:30	C1	Kinderschänder	a paedophile	Pedophilen	LAB
-c1:31	C1	Kindesmisshandlung	child abuse	Kannermësshandlung	DE
+c1:30	C1	Kinderschänder	a paedophile	Pedophil	LAB
+c1:31	C1	Kindesmisshandlung	child abuse	Kandsmësshandlung	LAB
 c1:32	C1	Zivilgesetzbuch	a civil code	Code civil	DE
 c1:33	C1	Aktie	a share	Aktie	DE
 c1:36	C1	außergewöhnlich	out of the ordinary	aussergewéinlech	DE
@@ -8227,7 +8227,7 @@ c1:46	C1	Besichtigung	a viewing	Visitt	DE
 c1:48	C1	Autobahnbrücke	a motorway bridge	Autobunnsbréck	DE
 c1:49	C1	Eisenbahnbrücke	a railway bridge	Eisebunnsbréck	DE
 c1:50	C1	Dampfbügeleisen	a steam iron	Dampstreckeisen	DE
-c1:51	C1	Büroangestellte	an office worker	Büroemployé	DE
+c1:51	C1	Büroangestellte	an office worker	Bürosemployé	LAB
 c1:52	C1	charakteristisch	characteristic	charakteristesch	DE
 c1:53	C1	Diplomat	a diplomat	Diplomat	DE
 c1:54	C1	Dokumentarfilm	a documentary	Dokumentarfilm	DE
@@ -8308,7 +8308,7 @@ c1:144	C1	Schwiegermutter	a mother-in-law	Schwéiermamm	DE
 c1:145	C1	Schwiegertochter	a daughter-in-law	Schnauer	DE
 c1:146	C1	Schwiegervater	a father-in-law	Schwéierpapp	DE
 c1:147	C1	Selbstbedienung	self-service	Selfservice	DE
-c1:148	C1	Stabhochspringen	pole vaulting	Stabhéichsprong	DE
+c1:148	C1	Stabhochspringen	pole vaulting	Stafhéichsprong	LAB
 c1:150	C1	stecken bleiben	get stuck	stieche bleiwen	DE
 c1:151	C1	Stellvertreter	a deputy	Stellvertrieder	DE
 c1:152	C1	Steuererklärung	a tax return	Steiererklärung	DE
@@ -8420,7 +8420,7 @@ c1:281	C1	Einkommensteuer	income tax	Akommessteier	DE
 c1:282	C1	Einlage	a deposit • an enclosure	Depot • Annex	LAB
 c1:283	C1	einreden	make somebody believe • talk into	arieden	DE
 c1:284	C1	sich einschmeicheln	ingratiate oneself • curry favour	sech bäischmieren	DE
-c1:286	C1	Einspruchsrecht	a right to object • a right of veto	Vetorecht • Recht op Awand	LAB
+c1:286	C1	Einspruchsrecht	a right to object • a right of veto	Vetorecht • Recht op Protest	LAB
 c1:288	C1	Einverständnis	mutual understanding • consent	Averständnes • Accord	DE
 c1:289	C1	Eisenbahnunglück	a train crash • a rail disaster	Eisebunnsongléck	DE
 c1:290	C1	Eisenbahnverkehr	rail traffic	Eisebunnsverkéier	DE
@@ -8457,7 +8457,7 @@ c1:322	C1	Fuhrunternehmen	a haulage company	Transportfirma • Spediteur	DE
 c1:323	C1	soziale Fürsorge	social welfare	sozial Hëllef	DE
 c1:324	C1	Auffassungsgabe	powers of comprehension	Versteesdemech	DE
 c1:325	C1	Gebrauchtwaren	second-hand goods	Occasiounswueren	DE
-c1:326	C1	Geburtenrate	a birth rate	Gebuertentaux	DE
+c1:326	C1	Geburtenrate	a birth rate	Gebuertstaux	LAB
 c1:327	C1	Gefängniszelle	a prison cell	Prisongszell	DE
 c1:328	C1	Gefäßverengung	vasoconstriction	Gefäässverengung	DE
 c1:329	C1	Geflügelzucht	poultry farming	Gefligelzuucht	DE
@@ -8485,7 +8485,7 @@ c1:353	C1	Gerichtshof	a court of law • a tribunal	Geriicht • Tribunal	LAB
 c1:354	C1	geringschätzig	contemptuous • disdainful	verächtlech	DE
 c1:355	C1	Gesamteindruck	an overall impression	Gesamtandrock	DE
 c1:356	C1	Gesamtergebnis	a final result • an overall result	Gesamtresultat	DE
-c1:357	C1	Gesandtschaft	a legation	Ambassade	DE
+c1:357	C1	Gesandtschaft	a legation	diplomatesch Vertriedung	LAB
 c1:358	C1	Geschäftshaus	a commercial building	Geschäftshaus	DE
 c1:359	C1	Geschäftsjahr	a financial year	Geschäftsjoer • Exercice	DE
 c1:360	C1	geschlechtsreif	sexually mature	geschlechtsräif	DE
@@ -8531,7 +8531,7 @@ c1:403	C1	Kapitalverbrechen	a serious crime	Kapitalverbriechen	DE
 c1:404	C1	Kaution	security deposit • bail	Kautioun	DE
 c1:405	C1	Koalition	a coalition	Koalitioun	DE
 c1:406	C1	körperbehindert	physically disabled	kierperbehënnert	DE
-c1:408	C1	Kriegsbeschädigte	a disabled war veteran	Krichsversehrten	DE
+c1:408	C1	Kriegsbeschädigte	a disabled war veteran	Krichsinvalid	LAB
 c1:409	C1	Kriegsgefangene	a prisoner of war	Krichsgefaangenen	DE
 c1:411	C1	Lawinenwarnung	an avalanche warning	Lawinewarnung	DE
 c1:412	C1	Lebenserwartung	life expectancy	Liewenserwaardung	DE
@@ -8598,7 +8598,7 @@ c1:475	C1	Konfliktsituation	a conflict situation	Konfliktsituatioun	DE
 c1:476	C1	Krisensituation	a crisis situation	Krisesituatioun	DE
 c1:477	C1	Sommersonnenwende	a summer solstice	Summersonnewend	DE
 c1:478	C1	Sonnenfinsternis	a solar eclipse	Sonnendäischtert • Sonnenfinsternis	LAB
-c1:479	C1	Spitzenleistung	a top performance	Spëtzeleeschtung	DE
+c1:479	C1	Spitzenleistung	a top performance	Toppleeschtung	LAB
 c1:480	C1	Staatsangehörige	a national	Staatsbierger • Staatsugehéiregen	DE
 c1:481	C1	Staatsanwalt	a public prosecutor	Procureur	DE
 c1:482	C1	Staatsgeheimnis	a state secret	Staatsgeheimnis	DE
@@ -8618,7 +8618,7 @@ c1:496	C1	unausgeglichen	unbalanced	onausgeglach	DE
 c1:497	C1	unerschütterlich	unshakeable	fest	DE
 c1:498	C1	Unterschätzung	underestimation	Ënnerschätzung	DE
 c1:499	C1	urteilen	judge	urteelen	DE
-c1:500	C1	verabschieden	see off • pass	verabschieden • Äddi soen • (e Gesetz) stëmmen	LAB
+c1:500	C1	verabschieden	see off • pass	Äddi soen • (e Gesetz) stëmmen	LAB
 c1:501	C1	veränderlich	changeable	variabel	DE
 c1:502	C1	veranschlagen	estimate	schätzen • en Devis maachen	DE
 c1:503	C1	verdrießlich	sullen	verdrësslech • motzeg	DE
@@ -8724,7 +8724,7 @@ c2:49	C2	Krankheitsüberträger	a disease carrier	Krankheetsiwwerdréier	DE
 c2:51	C2	Luftverschmutzung	air pollution	Loftverschmotzung	DE
 c2:52	C2	Lungenentzündung	pneumonia	Longenentzündung	DE
 c2:53	C2	Nebelscheinwerfer	a fog light	Niwwelluucht	DE
-c2:54	C2	Personenkraftwagen	a passenger car	Auto • Personewon	DE
+c2:54	C2	Personenkraftwagen	a passenger car	Auto • Persounewon	LAB
 c2:55	C2	Reisebeschreibung	a travelogue	Reesbeschreiwung	DE
 c2:56	C2	Reparaturwerkstatt	a repair shop	Garage • Atelier	DE
 c2:57	C2	Rundfunkempfänger	a radio receiver	Radio • Radioempfänger	DE
@@ -8780,7 +8780,7 @@ c2:113	C2	Entschlossenheit	determination	Entschlossenheet	DE
 c2:114	C2	Entwicklungsland	a developing country	Entwécklungsland	DE
 c2:115	C2	Erfrischungsraum	a snack bar	Buvette	LAB
 c2:116	C2	Regierungserklärung	a government statement	Regierungserklärung	DE
-c2:117	C2	Errungenschaft	an accomplishment	Errungenschaft	DE
+c2:117	C2	Errungenschaft	an accomplishment	Errongenschaft	LAB
 c2:118	C2	Erwachsenenbildung	adult education	Erwuessenebildung	DE
 c2:119	C2	Fallschirmspringen	parachuting	Fallschiermsprangen	DE
 c2:120	C2	Friedensbedingungen	peace terms	Friddensbedéngungen	DE

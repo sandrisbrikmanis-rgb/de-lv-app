@@ -8,3 +8,8 @@ Raksti `/home/claude/w/<l>/rev/r-NN.txt`: `id|ieteiktā glosa|D/S (droša kļūd
 Atbildē: cik izlasīts, cik D, cik S.
 
 **Kārtība:** pagaidu failus raksti tikai savā mapē `mktemp -d /home/claude/w/tmp-XXXXXX` (nevis tieši /tmp: tur strādā arī citi). Tīklu nelieto. **Atbildes ziņa ne garāka par 4 īsām rindām** (skaitļi un, ja ir, viens jautājums, kas attiecas uz visu valodu); viss pārējais ir failos.
+
+Islandiešu valodai (is) BÍN darbojas bez tīkla: `python3 -c "from islenska import Bin; print(Bin().lookup('vārds')[1][:3])"` (tukšs = formas nav). Glosa ar defisi (iðnaðar-) atļauta tikai tad, ja īpašības vārda nav.
+Ja vārds paliek, kā ir, r-failā to neraksti.
+
+Nynorsk (nn): nenoteiksmes -e/-a jaukums nav kļūda (galotni pēc tam vienādo skripts), to neraksti.
