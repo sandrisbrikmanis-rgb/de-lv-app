@@ -392,7 +392,7 @@ a1:406	A1	Million	million	million	DE
 a1:407	A1	Minute	a minute	minutt	DE
 a1:408	A1	mit	with	med	DE
 a1:409	A1	mitnehmen	take with you	ta med	DE
-a1:410	A1	Mittag	midday	midt på dagen • tolvtiden	DE
+a1:410	A1	Mittag	midday	middagstid • midt på dagen	LAB
 a1:411	A1	Mittagessen	a lunch	lunsj	DE
 a1:412	A1	Mittwoch	a Wednesday	onsdag	DE
 a1:413	A1	mögen	want	ville • ville ha	LAB
@@ -623,7 +623,7 @@ a1:643	A1	warum	why	hvorfor	DE
 a1:644	A1	was	what	hva	DE
 a1:645	A1	waschen	wash	vaske	DE
 a1:646	A1	sich waschen	have a wash	vaske seg	DE
-a1:647	A1	Weg	a way • a path	vei	DE
+a1:647	A1	Weg	a way • a path	vei • sti	LAB
 a1:648	A1	Weihnachten	Christmas	jul	DE
 a1:649	A1	Wein	wine	vin	DE
 a1:650	A1	weinen	cry	gråte	DE
@@ -651,7 +651,7 @@ a1:671	A1	Zug	a train	tog	DE
 a1:673	A1	zumachen	shut	lukke	DE
 a1:674	A1	zurück	back	tilbake	DE
 a1:675	A1	zusammen	together	sammen	DE
-a1:676	A1	zu viel	too much • too many	for mye	DE
+a1:676	A1	zu viel	too much • too many	for mye • for mange	LAB
 a1:677	A1	zwanzig	twenty	tjue	DE
 a1:678	A1	zwanzigste	twentieth	tjuende	DE
 a1:679	A1	zwei	two	to	DE
@@ -1363,7 +1363,7 @@ a2:642	A2	Haut	skin	hud	DE
 a2:644	A2	Hefe	yeast	gjær	DE
 a2:645	A2	Heidelbeere	a bilberry	blåbær	DE
 a2:646	A2	heilen	cure • heal	helbrede • lege	DE
-a2:647	A2	Heim	a home • a shelter	hjem • tilfluktssted	LAB
+a2:647	A2	Heim	a home • a shelter	hjem • herberge	LAB
 a2:649	A2	Heizung	heating	oppvarming • varmeanlegg	LAB
 a2:650	A2	hell	bright • light	lys	DE
 a2:652	A2	heraus	out	ut	DE
@@ -3017,7 +3017,7 @@ b1:725	B1	Eisbahn	an ice rink	skøytebane	DE
 b1:726	B1	Eisberg	an iceberg	isfjell	DE
 b1:727	B1	Eisdiele	an ice cream parlour	isbar • iskremkafé	DE
 b1:728	B1	Eisen	iron	jern	DE
-b1:729	B1	eisern	iron	av jern • jernhard	DE
+b1:729	B1	eisern	iron	av jern	LAB
 b1:730	B1	eisig	icy	iskald • isete	DE
 b1:731	B1	Eiskunstlauf	figure skating	kunstløp	DE
 b1:732	B1	Eiszapfen	an icicle	istapp	DE
@@ -3269,7 +3269,7 @@ b1:1015	B1	Gefangene	a prisoner	fange	DE
 b1:1016	B1	gefleckt	spotted	flekkete	DE
 b1:1017	B1	Geflügel	poultry	fjærfe	DE
 b1:1018	B1	Geflüster	whispering	hvisking	DE
-b1:1019	B1	Gefrierfach	a freezer compartment	fryseavdeling • fryser	DE
+b1:1019	B1	Gefrierfach	a freezer compartment	fryser (i kjøleskap)	LAB
 b1:1020	B1	gefühllos	insensitive	ufølsom • følelsesløs	DE
 b1:1021	B1	gefüllt	filled • stuffed	fylt	DE
 b1:1022	B1	gegenseitig	mutual	gjensidig	DE
@@ -3681,7 +3681,7 @@ b1:1477	B1	Kartei	a card index	kartotek	DE
 b1:1478	B1	Karteizettel	an index card	kartotekkort	DE
 b1:1479	B1	Kartoffelerntemaschine	a potato harvester	potetopptaker	DE
 b1:1480	B1	Kartoffellegemaschine	a potato planter	potetsetter	DE
-b1:1481	B1	Kassenpatient	a publicly insured patient	trygdepasient	DE
+b1:1481	B1	Kassenpatient	a publicly insured patient	offentlig forsikret pasient	LAB
 b1:1482	B1	Katastrophe	a catastrophe • a disaster	katastrofe	DE
 b1:1483	B1	Kategorie	a category	kategori	DE
 b1:1484	B1	Kaufmann	a merchant	kjøpmann • handelsmann	DE
@@ -4037,7 +4037,7 @@ b1:1876	B1	minderjährig	underage	mindreårig	DE
 b1:1877	B1	Mine	a mine	gruve • mine	DE
 b1:1878	B1	Mischung	a mixture	blanding	DE
 b1:1879	B1	miserabel	pitiful	elendig • miserabel	DE
-b1:1880	B1	Misserfolg	a failure	fiasko • nederlag	DE
+b1:1880	B1	Misserfolg	a failure	fiasko	LAB
 b1:1882	B1	mitführen	take along	ha med seg • føre med seg	DE
 b1:1883	B1	Mitgefühl	sympathy	medfølelse	DE
 b1:1884	B1	Mitleid	pity	medlidenhet	DE
@@ -4289,7 +4289,7 @@ b1:2149	B1	Postfach	a PO box	postboks	DE
 b1:2150	B1	prächtig	magnificent	prektig • praktfull	DE
 b1:2151	B1	prachtvoll	splendid	praktfull • utmerket	LAB
 b1:2152	B1	Praline	a filled chocolate	konfekt • fylt sjokolade	DE
-b1:2153	B1	Prämie	a bonus	premie • bonus	DE
+b1:2153	B1	Prämie	a bonus	bonus • premie	LAB
 b1:2154	B1	Präsident	a president	president	DE
 b1:2155	B1	präzise	precise	presis	DE
 b1:2156	B1	Preiselbeere	a lingonberry	tyttebær	DE
@@ -4428,7 +4428,7 @@ b1:2301	B1	Reue	remorse • regret	anger	DE
 b1:2303	B1	Revolution	a revolution	revolusjon	DE
 b1:2304	B1	rezeptfrei	over-the-counter	reseptfri	DE
 b1:2305	B1	Rhythmus	a rhythm	rytme	DE
-b1:2306	B1	richten	direct • aim	rette • vende	DE
+b1:2306	B1	richten	direct • aim	rette • sikte	LAB
 b1:2307	B1	Richter	a judge	dommer	DE
 b1:2308	B1	Riegel	a bolt	slå • skyvelås	DE
 b1:2309	B1	Riemen	a strap	rem • reim	DE
@@ -4598,7 +4598,7 @@ b1:2480	B1	schmerzlos	painless	smertefri	DE
 b1:2481	B1	Schmied	a blacksmith	smed	DE
 b1:2482	B1	schmieden	forge	smi	DE
 b1:2483	B1	schmieren	smear • spread	smøre	DE
-b1:2485	B1	schmoren	braise • stew	småkoke • braisere	DE
+b1:2485	B1	schmoren	braise • stew	småkoke • bresere	LAB
 b1:2486	B1	Schmuck	jewellery	smykker	DE
 b1:2487	B1	schmücken	adorn	pynte	DE
 b1:2488	B1	Schnabel	a beak	nebb	DE
@@ -4931,7 +4931,7 @@ b1:2851	B1	tatsächlich	in fact	faktisk • virkelig	DE
 b1:2853	B1	Tau	dew	dugg	DE
 b1:2854	B1	Tau	a mooring line	tau • trosse	DE
 b1:2855	B1	Taubenschlag	a pigeon loft	dueslag	DE
-b1:2857	B1	tauchen	dive	dykke	DE
+b1:2857	B1	tauchen	dive	dykke • stupe	LAB
 b1:2858	B1	Taucher	a diver	dykker	DE
 b1:2859	B1	Taufe	a baptism • a christening	dåp	DE
 b1:2860	B1	taufen	baptise • christen	døpe	DE
@@ -4998,7 +4998,7 @@ b1:2927	B1	trotzig	defiant	trassig • sta	DE
 b1:2928	B1	trübe	murky	grumset • uklar	DE
 b1:2929	B1	Trümmer	rubble	murbrokker • ruiner	LAB
 b1:2930	B1	Trumpf	a trump card	trumf	DE
-b1:2932	B1	Truppe	a troupe • a military unit	trupp • ensemble	DE
+b1:2932	B1	Truppe	a troupe • a military unit	trupp • tropp	LAB
 b1:2933	B1	Truthahn	a turkey	kalkun	DE
 b1:2934	B1	Truthenne	a turkey hen	kalkunhøne	DE
 b1:2936	B1	Turner	a gymnast	turner • gymnast	DE
@@ -5502,7 +5502,7 @@ b1:3544	B1	kritisch	critical	kritisk	DE
 b1:3546	B1	Kursleiter	a course leader	kursleder	DE
 b1:3547	B1	Laster	a lorry	lastebil	DE
 b1:3548	B1	Lehrstelle	an apprenticeship	læreplass	DE
-b1:3549	B1	Lerner	a learner	en som lærer • elev	LAB
+b1:3549	B1	Lerner	a learner	elev • innlærer	LAB
 b1:3550	B1	Lexikon	an encyclopedia	leksikon	DE
 b1:3552	B1	lila	purple	lilla	DE
 b1:3553	B1	live	live	direkte (i radio, TV)	LAB
@@ -5985,9 +5985,9 @@ b2:317	B2	Bündnis	an alliance	forbund • allianse	DE
 b2:319	B2	Bürge	a guarantor	kausjonist • garantist	DE
 b2:320	B2	bürgen	vouch for	kausjonere • gå god for	DE
 b2:321	B2	bürgerlich	civic • bourgeois	borgerlig • sivil	DE
-b2:322	B2	Chaot	a chaotic person	rotekopp • kaosmaker	DE
+b2:322	B2	Chaot	a chaotic person	rotekopp	LAB
 b2:323	B2	chartern	charter	chartre • leie	DE
-b2:324	B2	Chefarzt	a chief physician	overlege	DE
+b2:324	B2	Chefarzt	a chief physician	sjeflege • overlege	LAB
 b2:325	B2	Chefingenieur	a chief engineer	sjefingeniør	DE
 b2:326	B2	Chefredakteur	an editor-in-chief	sjefredaktør • ansvarlig redaktør	DE
 b2:327	B2	Chemotherapie	chemotherapy	cellegift • kjemoterapi	DE
@@ -6088,7 +6088,7 @@ b2:445	B2	Drohung	a threat	trussel	DE
 b2:446	B2	Drops	a fruit drop	drops	DE
 b2:447	B2	Drossel	a thrush	trost	DE
 b2:448	B2	drosseln	throttle	strupe • begrense	DE
-b2:449	B2	Nadeldrucker	a dot-matrix printer	nålskriver • matriseskriver	DE
+b2:449	B2	Nadeldrucker	a dot-matrix printer	matriseskriver	LAB
 b2:450	B2	Druckerei	a printing house	trykkeri	DE
 b2:451	B2	Druckfehler	a misprint	trykkfeil	DE
 b2:452	B2	Druckmaschine	a printing press	trykkpresse	DE
@@ -6266,7 +6266,7 @@ b2:641	B2	entseuchen	disinfect	desinfisere	DE
 b2:642	B2	sich entsinnen	recollect	huske • erindre	DE
 b2:644	B2	entstellen	disfigure • distort	forvrenge • vansire • fordreie	DE
 b2:646	B2	entwerfen	draft • sketch	skissere • utforme	DE
-b2:647	B2	Entwerter	a ticket validator	billettstempler • stempelautomat	DE
+b2:647	B2	Entwerter	a ticket validator	stemplingsautomat	LAB
 b2:648	B2	Entwertung	a devaluation	verdiforringelse • devaluering	DE
 b2:649	B2	Entwurf	a draft • a sketch	utkast • skisse • prosjekt	DE
 b2:650	B2	entwurzeln	uproot • eradicate	rykke opp med rot • utrydde	DE
@@ -6490,7 +6490,7 @@ b2:898	B2	gekünstelt	unnatural	kunstlet • unaturlig	DE
 b2:899	B2	Geländelauf	a cross-country run	terrengløp	DE
 b2:900	B2	gelassen	calm • self-controlled	rolig • behersket	DE
 b2:901	B2	geläufig	familiar • fluent	velkjent • vanlig • flytende	DE
-b2:902	B2	gelaunt	in a good mood	i humør • opplagt	DE
+b2:902	B2	gelaunt	in a good mood	i godt humør • opplagt	LAB
 b2:903	B2	Geldbuße	a fine	bot • pengebot	DE
 b2:905	B2	Geldeinlage	a bank deposit	innskudd • pengeinnskudd	DE
 b2:906	B2	Geldumlauf	circulation of money	pengeomløp	DE
@@ -6515,7 +6515,7 @@ b2:930	B2	genügsam	undemanding	nøysom • beskjeden	DE
 b2:931	B2	Genugtuung	satisfaction	tilfredsstillelse • oppreisning	DE
 b2:932	B2	Gepäcknetz	a luggage rack	bagasjenett	DE
 b2:933	B2	Gepäckwagen	a luggage van	bagasjevogn	DE
-b2:934	B2	geraten	end up • turn out	havne • komme • lykkes	DE
+b2:934	B2	geraten	end up • turn out	havne • falle ut	LAB
 b2:935	B2	aufs Geratewohl	at random	på måfå • på lykke og fromme	DE
 b2:936	B2	geräuschlos	silently	lydløst • stille	LAB
 b2:938	B2	gerinnen	clot • curdle	koagulere • størkne	DE
@@ -6532,7 +6532,7 @@ b2:948	B2	Geschütz	a cannon	kanon	DE
 b2:949	B2	Geschwätz	chatter	snakk • sladder • tøv	DE
 b2:950	B2	geschweige	let alone	for ikke å snakke om • langt mindre	DE
 b2:951	B2	geschwind	swift	rask • kvikk	DE
-b2:953	B2	Geschwür	an ulcer	sår • byll	DE
+b2:953	B2	Geschwür	an ulcer	sår • magesår	LAB
 b2:954	B2	Geselle	a journeyman	svenn	LAB
 b2:956	B2	Gesichtszug	a facial feature	ansiktstrekk	DE
 b2:957	B2	Gesinnung	a mindset	sinnelag • holdning	DE
@@ -6640,7 +6640,7 @@ b2:1065	B2	Harn	urine	urin	DE
 b2:1066	B2	Harsch	a snow crust	skare • skaresnø	DE
 b2:1067	B2	härten	harden	herde	DE
 b2:1068	B2	hartnäckig	persistent	iherdig • vedholdende	LAB
-b2:1069	B2	Haube	a bonnet	lue • hette • panser	DE
+b2:1069	B2	Haube	a bonnet	kyse • panser	LAB
 b2:1070	B2	Haushaltung	housekeeping	husholdning	DE
 b2:1071	B2	Hausherr	a head of the household	husherre • vert	DE
 b2:1072	B2	Hausrat	household goods	innbo • husgeråd	DE
@@ -6652,7 +6652,7 @@ b2:1077	B2	Heckklappe	a tailgate	bakluke	DE
 b2:1078	B2	Heilige	a saint	helgen	DE
 b2:1079	B2	Heiligtum	a shrine	helligdom	DE
 b2:1080	B2	Heilkunde	medical science	legekunst • medisin	DE
-b2:1081	B2	Heilquelle	a medicinal spring	helsekilde	DE
+b2:1081	B2	Heilquelle	a medicinal spring	helsebringende kilde	LAB
 b2:1083	B2	Heilpraktiker	an alternative practitioner	naturlege • alternativ behandler	DE
 b2:1084	B2	heimatlos	stateless	statsløs	LAB
 b2:1085	B2	Heimkehr	a homecoming	hjemkomst	LAB
@@ -6868,7 +6868,7 @@ b2:1306	B2	menschenscheu	unsociable	usosial • menneskesky	LAB
 b2:1307	B2	merklich	noticeable	merkbar	DE
 b2:1308	B2	meutern	mutiny	gjøre mytteri • gjøre opprør	DE
 b2:1309	B2	Mieder	a girdle • a bodice	hofteholder • snøreliv	LAB
-b2:1310	B2	Miederwaren	corsetry	korsettvarer • undertøy	DE
+b2:1310	B2	Miederwaren	corsetry	korsettvarer • korsetter	LAB
 b2:1311	B2	Mikrofilm	microfilm	mikrofilm	DE
 b2:1312	B2	Milbe	a mite	midd	DE
 b2:1313	B2	Hausstaubmilbe	a dust mite	husstøvmidd	DE
@@ -7269,7 +7269,7 @@ b2:1744	B2	Transvestit	a cross-dresser	transvestitt	DE
 b2:1745	B2	Trauma	trauma	traume	DE
 b2:1746	B2	treffend	apt	treffende • rammende	DE
 b2:1747	B2	Tretmine	an anti-personnel mine	personellmine • landmine	DE
-b2:1748	B2	treuherzig	open-hearted	troskyldig • oppriktig	DE
+b2:1748	B2	treuherzig	open-hearted	åpenhjertig • oppriktig	LAB
 b2:1749	B2	treulos	disloyal • unfaithful	troløs • utro	DE
 b2:1751	B2	Triumphbogen	a triumphal arch	triumfbue	DE
 b2:1752	B2	Triumphzug	a triumphal procession	triumftog	DE
@@ -7523,11 +7523,11 @@ b2:2044	B2	Weise	a wise man • a sage	vismann	DE
 b2:2045	B2	weitsichtig	long-sighted • far-sighted	langsynt • framsynt	DE
 b2:2046	B2	Welpe	a puppy	valp	DE
 b2:2047	B2	Weltlage	an international situation	verdenssituasjon	DE
-b2:2048	B2	Weltmacht	a world power	stormakt • verdensmakt	DE
+b2:2048	B2	Weltmacht	a world power	verdensmakt • stormakt	LAB
 b2:2049	B2	Weltraumfahrt	space travel	romfart	DE
 b2:2050	B2	Wendepunkt	a turning point	vendepunkt	DE
 b2:2051	B2	Werft	a shipyard	skipsverft • verft	DE
-b2:2052	B2	Werkbank	a workbench	arbeidsbenk • høvelbenk	DE
+b2:2052	B2	Werkbank	a workbench	arbeidsbenk	LAB
 b2:2053	B2	Werkhalle	a factory building • a workshop	verkstedhall • fabrikkhall	DE
 b2:2055	B2	Werktätige	a working person	arbeider • arbeidstaker	DE
 b2:2057	B2	Wertpapier	a security	verdipapir	DE
@@ -7599,7 +7599,7 @@ b2:2141	B2	Perspektive	a perspective	perspektiv	DE
 b2:2143	B2	Trompete	a trumpet	trompet	DE
 b2:2144	B2	schwindlig	dizzy	svimmel	DE
 b2:2145	B2	abwischen	wipe off	tørke av	DE
-b2:2146	B2	Knecht	a farmhand	dreng	DE
+b2:2146	B2	Knecht	a farmhand	gårdsarbeider • dreng	LAB
 b2:2147	B2	Reiz	appeal	tiltrekningskraft	LAB
 b2:2148	B2	Pasta	pasta	pasta	DE
 b2:2149	B2	Magd	a maid	tjenestepike	DE
@@ -8162,7 +8162,7 @@ b2:2843	B2	Alkoholiker	an alcoholic	alkoholiker	DE
 b2:2844	B2	Kurier	a courier	kurer	DE
 b2:2845	B2	evakuieren	evacuate	evakuere	DE
 b2:2846	B2	Chauffeur	a chauffeur	privatsjåfør • sjåfør	LAB
-b2:2848	B2	ihretwegen	because of her	for hennes skyld	DE
+b2:2848	B2	ihretwegen	because of her	på grunn av henne • for hennes skyld	LAB
 b2:2849	B2	ausfindig machen	track down	spore opp	DE
 b2:2850	B2	christlich	Christian	kristen	DE
 b2:2851	B2	Motto	a motto	motto	DE
@@ -8193,7 +8193,7 @@ c1:8	C1	akkreditieren	accredit	akkreditere	DE
 c1:9	C1	Aktiengesellschaft	a public limited company	allmennaksjeselskap • aksjeselskap	LAB
 c1:10	C1	Aktionsprogramm	an action programme	handlingsprogram	DE
 c1:11	C1	Alarmbereitschaft	a state of alert	beredskap • alarmberedskap	DE
-c1:12	C1	Altweibersommer	an Indian summer	ettersommer • indiansommer	DE
+c1:12	C1	Altweibersommer	an Indian summer	indiansommer • ettersommer	LAB
 c1:13	C1	anfechten	contest	bestride • anfekte	DE
 c1:14	C1	allerseits	from all sides	fra alle kanter • på alle kanter	DE
 c1:15	C1	anderweitig	elsewhere	annetsteds • andre steder	LAB
@@ -8396,7 +8396,7 @@ c1:256	C1	dazwischenkommen	crop up	dukke opp • komme i veien	LAB
 c1:257	C1	Haushaltsdefizit	a budget deficit	budsjettunderskudd	DE
 c1:258	C1	Zolldeklaration	a customs declaration	tolldeklarasjon	DE
 c1:259	C1	Delegation	a delegation	delegasjon	DE
-c1:260	C1	Eigentumsdelikt	a property offence	eiendomsforbrytelse	DE
+c1:260	C1	Eigentumsdelikt	a property offence	formuesforbrytelse • vinningsforbrytelse	LAB
 c1:261	C1	Verkehrsdelikt	a traffic offence	trafikkforseelse	DE
 c1:262	C1	dementsprechend	accordingly	tilsvarende • følgelig	DE
 c1:263	C1	dessen ungeachtet	nonetheless	likevel • til tross for det	DE
@@ -8638,7 +8638,7 @@ c1:517	C1	verklagen	sue	saksøke	DE
 c1:518	C1	vernachlässigen	neglect	forsømme • neglisjere	DE
 c1:519	C1	verpflichten	oblige	forplikte	DE
 c1:520	C1	sich verpflichten	undertake	forplikte seg • påta seg	DE
-c1:521	C1	sich verschließen	withdraw	lukke seg inne • isolere seg	DE
+c1:521	C1	sich verschließen	withdraw	trekke seg tilbake • isolere seg	LAB
 c1:522	C1	verschlossen	locked • reserved	låst • lukket • innesluttet	DE
 c1:523	C1	verschlüsseln	encrypt	kryptere • kode	DE
 c1:525	C1	verschweigen	withhold	fortie • tie med	DE

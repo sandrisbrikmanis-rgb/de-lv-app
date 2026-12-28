@@ -132,7 +132,7 @@ a1:134	A1	der	the	Bestemt artikel	LAB
 a1:135	A1	deutsch	German	Tysk	DE
 a1:136	A1	Dezember	December	December	DE
 a1:138	A1	Dienstag	a Tuesday	Tirsdag	DE
-a1:139	A1	dieser	this	Denne	DE
+a1:139	A1	dieser	this	Denne • Dette	LAB
 a1:140	A1	Ding	a thing	Ting	DE
 a1:141	A1	Donnerstag	a Thursday	Torsdag	DE
 a1:143	A1	drei	three	Tre	DE
@@ -188,7 +188,7 @@ a1:195	A1	Foto	a photo	Fotografi	DE
 a1:196	A1	Frage	a question	Spørgsmål	DE
 a1:197	A1	fragen	ask	At spørge	DE
 a1:198	A1	Frau	a woman	Kvinde	LAB
-a1:199	A1	frei	free	Fri • Gratis	DE
+a1:199	A1	frei	free	Fri • Ledig	LAB
 a1:200	A1	Freitag	a Friday	Fredag	DE
 a1:201	A1	Freund	a friend	Ven	DE
 a1:202	A1	Freundin	a friend • a girlfriend	Veninde • Kæreste	DE
@@ -726,7 +726,7 @@ a1:752	A1	Mexiko	Mexico	Mexico	DE
 a1:753	A1	minus	minus	Minus	DE
 a1:754	A1	mitbringen	bring along	At medbringe • At tage med	LAB
 a1:755	A1	mitkommen	come along	At komme med	DE
-a1:756	A1	möchten	would like	At gerne ville	DE
+a1:756	A1	möchten	would like	Gerne ville • Gerne ville have	LAB
 a1:757	A1	Oma	a grandma	Bedstemor	DE
 a1:758	A1	Opa	a grandpa	Bedstefar	DE
 a1:759	A1	Papiere	papers	Papirer	DE
@@ -799,7 +799,7 @@ a2:48	A2	anklagen	accuse	At anklage • At beskylde	DE
 a2:49	A2	ankleiden	dress	At klæde på	DE
 a2:50	A2	anklicken	click on	At klikke på	LAB
 a2:52	A2	Ankunft	an arrival	Ankomst	DE
-a2:53	A2	Anlass	an occasion	Anledning • Årsag	DE
+a2:53	A2	Anlass	an occasion	Anledning • Lejlighed	LAB
 a2:54	A2	anlässlich	on the occasion of	I anledning af	DE
 a2:55	A2	anlegen	attach	At fastgøre • At vedhæfte	LAB
 a2:56	A2	Anleitung	instructions	Vejledning • Instruktion	DE
@@ -832,7 +832,7 @@ a2:84	A2	ärgern	annoy	At ærgre • At irritere	DE
 a2:86	A2	Armband	a bracelet	Armbånd	DE
 a2:87	A2	Ärmel	a sleeve	Ærme	DE
 a2:88	A2	Art	a kind • a way	Måde • Art • Slags	DE
-a2:89	A2	artig	well-behaved	Lydig	DE
+a2:89	A2	artig	well-behaved	Artig • Velopdragen	LAB
 a2:90	A2	Artikel	an article	Artikel	DE
 a2:92	A2	Asche	ash	Aske	DE
 a2:93	A2	Aschenputtel	Cinderella	Askepot	DE
@@ -1058,7 +1058,7 @@ a2:324	A2	darauf	on it • after that	På det • Derefter	DE
 a2:325	A2	darüber	about it	Om det	DE
 a2:326	A2	darum	that's why	Derfor	DE
 a2:327	A2	dauern	last	At vare	DE
-a2:328	A2	davon	of it • from it	Af det • Om det	DE
+a2:328	A2	davon	of it • from it	Af det • Fra det	LAB
 a2:329	A2	davor	in front	Foran	DE
 a2:330	A2	dazu	for that	Dertil • Til det	DE
 a2:331	A2	Decke	a blanket	Tæppe	DE
@@ -1472,7 +1472,7 @@ a2:765	A2	Karate	karate	Karate	DE
 a2:766	A2	Karte	a card	Kort	DE
 a2:767	A2	Kartoffelbrei	mashed potatoes	Kartoffelmos	DE
 a2:768	A2	Kartoffelchips	crisps	Kartoffelchips	DE
-a2:769	A2	Kartoffelkloß	a potato dumpling	Kartoffelbolle	DE
+a2:769	A2	Kartoffelkloß	a potato dumpling	Kartoffelbolle (kogt)	LAB
 a2:770	A2	Käsekuchen	a cheesecake	Ostekage	DE
 a2:771	A2	Kasino	a casino	Kasino	DE
 a2:772	A2	Kasse	a till • a checkout	Kasse	DE
@@ -1545,7 +1545,7 @@ a2:842	A2	Krankenhaus	a hospital	Hospital	DE
 a2:843	A2	Krankheit	an illness • a disease	Sygdom	DE
 a2:844	A2	Kreditkarte	a credit card	Kreditkort	DE
 a2:845	A2	Kreis	a circle	Cirkel	DE
-a2:846	A2	Kreuz	a cross	Kryds	DE
+a2:846	A2	Kreuz	a cross	Kryds • Kors	LAB
 a2:847	A2	Krieg	a war	Krig	DE
 a2:848	A2	Kugel	a bullet • a sphere	Kugle	DE
 a2:849	A2	Kugelschreiber	a ballpoint pen	Kuglepen	DE
@@ -1832,7 +1832,7 @@ a2:1153	A2	Rente	a pension	Pension	DE
 a2:1154	A2	Rentner	a pensioner	Pensionist	DE
 a2:1155	A2	Reparatur	a repair	Reparation	DE
 a2:1156	A2	reparieren	repair	At reparere	DE
-a2:1157	A2	reservieren	reserve	At booke	DE
+a2:1157	A2	reservieren	reserve	At reservere • At booke	LAB
 a2:1158	A2	Rest	a rest	Rest • Levning	DE
 a2:1159	A2	Restaurant	a restaurant	Restaurant	DE
 a2:1160	A2	retten	rescue	At redde	DE
@@ -2005,7 +2005,7 @@ a2:1342	A2	Sparkasse	a savings bank	Sparekasse	DE
 a2:1343	A2	Spaß	fun	Sjov • Fornøjelse	LAB
 a2:1344	A2	Spaziergang	a walk	Gåtur	DE
 a2:1345	A2	Speck	bacon	Bacon • Flæsk	LAB
-a2:1347	A2	Speisekarte	a menu	Menu	DE
+a2:1347	A2	Speisekarte	a menu	Menukort • Menu	LAB
 a2:1348	A2	Spiegel	a mirror	Spejl	DE
 a2:1349	A2	Spiegelei	a fried egg	Spejlæg	DE
 a2:1350	A2	Spieler	a player	Spiller	DE
@@ -2052,7 +2052,7 @@ a2:1393	A2	Storch	a stork	Stork	DE
 a2:1394	A2	stören	disturb	At forstyrre	DE
 a2:1395	A2	Strafe	a punishment	Straf	DE
 a2:1396	A2	Strand	a beach	Strand	DE
-a2:1397	A2	Straßenverkehr	road traffic	Gadetrafik	DE
+a2:1397	A2	Straßenverkehr	road traffic	Vejtrafik • Gadetrafik	LAB
 a2:1398	A2	Strauß	a bunch of flowers	Buket	DE
 a2:1399	A2	streicheln	stroke	At ae • At kærtegne	DE
 a2:1400	A2	Streichholz	a match	Tændstik	DE
@@ -2144,7 +2144,7 @@ a2:1487	A2	Übung	an exercise • a practice	Øvelse • Træning	DE
 a2:1488	A2	Ufer	a shore • a bank	Bred • Kyst	DE
 a2:1489	A2	umarmen	hug	At omfavne	DE
 a2:1490	A2	umsonst	in vain	Forgæves	LAB
-a2:1491	A2	umsteigen	change trains	At skifte	DE
+a2:1491	A2	umsteigen	change trains	At skifte tog	LAB
 a2:1492	A2	umtauschen	exchange	At bytte	DE
 a2:1493	A2	umziehen	move house	At flytte	DE
 a2:1494	A2	unangenehm	unpleasant	Ubehagelig	DE
@@ -2255,7 +2255,7 @@ a2:1604	A2	zubereiten	prepare food	At tilberede	DE
 a2:1605	A2	zudecken	cover up	At dække til	DE
 a2:1606	A2	zufrieden	satisfied	Tilfreds	DE
 a2:1607	A2	Zuhause	home	Hjem	DE
-a2:1608	A2	zuhören	listen to	At lytte	DE
+a2:1608	A2	zuhören	listen to	At lytte til	LAB
 a2:1609	A2	Zukunft	a future	Fremtid	DE
 a2:1610	A2	zuletzt	last	Sidst	LAB
 a2:1611	A2	zunächst	to begin with	Først • Til at begynde med	DE
@@ -2341,7 +2341,7 @@ a2:1715	A2	Schlafzimmer	a bedroom	Soveværelse	DE
 a2:1716	A2	Schweizer	a Swiss	Schweizer	DE
 a2:1717	A2	schweizerisch	Swiss	Schweizisk	DE
 a2:1718	A2	sonntags	on Sundays	Om søndagen	DE
-a2:1719	A2	sportlich	sporty	Sportslig	DE
+a2:1719	A2	sportlich	sporty	Sporty	LAB
 a2:1720	A2	Sportplatz	a sports ground	Sportsplads	DE
 a2:1721	A2	Stadtplan	a street map	Bykort	DE
 a2:1722	A2	Star	a star	Stjerne (berømthed)	LAB
@@ -2431,7 +2431,7 @@ b1:53	B1	abhängen	depend	At afhænge • At være afhængig	LAB
 b1:54	B1	abhängig	dependent	Afhængig	DE
 b1:55	B1	Abhängigkeit	dependence	Afhængighed	DE
 b1:56	B1	Abitur	a final exam	Studentereksamen	DE
-b1:57	B1	Abiturient	a school leaver	Gymnasieelev • Student	DE
+b1:57	B1	Abiturient	a school leaver	Student (fra gymnasiet)	LAB
 b1:58	B1	Abkürzung	an abbreviation	Forkortelse	DE
 b1:59	B1	Ablauf	a course	Forløb	DE
 b1:61	B1	ablehnen	reject	At afvise	DE
@@ -2573,7 +2573,7 @@ b1:217	B1	austrocknen	dry out	At tørre ud	DE
 b1:218	B1	ausüben	perform	At udføre • At udøve	LAB
 b1:219	B1	auswandern	emigrate	At emigrere	DE
 b1:220	B1	Ausweg	a way out	Udvej	LAB
-b1:221	B1	ausweichen	dodge	At vige • At undgå	DE
+b1:221	B1	ausweichen	dodge	At undvige • At undgå	LAB
 b1:222	B1	sich ausweisen	show ID	At legitimere sig	DE
 b1:223	B1	auszahlen	pay out	At udbetale	DE
 b1:224	B1	ausziehbar	extendable	Udtrækkelig	DE
@@ -2913,7 +2913,7 @@ b1:609	B1	dringend	urgent	Presserende	DE
 b1:610	B1	zu dritt	in threes	Tre sammen	DE
 b1:611	B1	drittens	thirdly	For det tredje	DE
 b1:612	B1	Droge	a drug	Narkotika	DE
-b1:613	B1	Drogerie	a chemist's	Materialist • Drogeri	DE
+b1:613	B1	Drogerie	a chemist's	Materialist	LAB
 b1:614	B1	drohen	threaten	At true	DE
 b1:615	B1	Druck	pressure	Tryk	DE
 b1:616	B1	drucken	print	At trykke	DE
@@ -3142,7 +3142,7 @@ b1:875	B1	Fax	a fax	Fax	DE
 b1:876	B1	faxen	fax	At faxe	DE
 b1:877	B1	Feder	a feather	Fjer	DE
 b1:878	B1	feierlich	solemn	Højtidelig	DE
-b1:879	B1	Feige	a fig	Fig	DE
+b1:879	B1	Feige	a fig	Figen	LAB
 b1:880	B1	feige	cowardly	Fej	DE
 b1:881	B1	feindlich	hostile	Fjendtlig	DE
 b1:882	B1	Feinwäsche	delicates	Finvask	DE
@@ -3201,7 +3201,7 @@ b1:940	B1	fortsetzen	continue	At fortsætte	DE
 b1:941	B1	Frauenarzt	a gynaecologist	Gynækolog	DE
 b1:942	B1	Frauenmannschaft	a women's team	Kvindehold	DE
 b1:943	B1	frech	cheeky • insolent	Fræk	DE
-b1:944	B1	Freie	open air	Fri natur	DE
+b1:944	B1	Freie	open air	Det fri	LAB
 b1:945	B1	Freikarte	a free ticket	Fribillet	DE
 b1:946	B1	freilassen	release	At løslade	DE
 b1:947	B1	freiwillig	voluntary	Frivillig	DE
@@ -3232,7 +3232,7 @@ b1:974	B1	gähnen	yawn	At gabe	DE
 b1:975	B1	Gänsebraten	roast goose	Gåsesteg	DE
 b1:976	B1	Gänsefüßchen	inverted commas	Anførselstegn	DE
 b1:977	B1	Gänsehaut	goosebumps	Gåsehud	DE
-b1:978	B1	ganztägig	all-day	Heldags • Hele dagen	DE
+b1:978	B1	ganztägig	all-day	Heldags	LAB
 b1:979	B1	Garantie	a guarantee	Garanti	DE
 b1:980	B1	Garn	yarn	Garn	DE
 b1:981	B1	Garnele	a prawn	Reje	DE
@@ -3333,7 +3333,7 @@ b1:1086	B1	Geschlecht	a sex • a gender	Køn	DE
 b1:1087	B1	Geschwindigkeit	a speed	Hastighed	DE
 b1:1088	B1	Gesellschaft	a society	Samfund	DE
 b1:1090	B1	Gespenst	a ghost	Spøgelse	DE
-b1:1091	B1	gesprächig	talkative	Snakkerig	DE
+b1:1091	B1	gesprächig	talkative	Snakkesalig • Snaksom	LAB
 b1:1093	B1	gestalten	design	At designe • At udforme	LAB
 b1:1094	B1	gestatten	permit	At tillade	DE
 b1:1095	B1	Geste	a gesture	Gestus	DE
@@ -3459,7 +3459,7 @@ b1:1227	B1	heilig	holy	Hellig	DE
 b1:1228	B1	Heilmittel	a remedy	Lægemiddel	DE
 b1:1231	B1	Tierheim	an animal shelter	Dyreinternat	DE
 b1:1232	B1	Heimat	a homeland	Hjemland	DE
-b1:1233	B1	heimlich	furtive	Hemmelig	DE
+b1:1233	B1	heimlich	furtive	Fordækt • Stjålen	LAB
 b1:1234	B1	Heimweh	homesickness	Hjemve	DE
 b1:1235	B1	Heiratsantrag	a marriage proposal	Frieri	DE
 b1:1236	B1	heiser	hoarse	Hæs	DE
@@ -3699,7 +3699,7 @@ b1:1497	B1	Kern	a core	Kerne	DE
 b1:1498	B1	Kessel	a cauldron • a boiler	Kedel	DE
 b1:1499	B1	Kette	a chain	Kæde	DE
 b1:1500	B1	Kettenglied	a link	Kædeled	DE
-b1:1501	B1	keuchen	pant	At pæse • At gispe	DE
+b1:1501	B1	keuchen	pant	At gispe • At stønne	LAB
 b1:1502	B1	keusch	chaste	Kysk	DE
 b1:1503	B1	Kiefer	a jaw	Kæbe	DE
 b1:1504	B1	Kieme	a gill	Gælle	DE
@@ -3726,7 +3726,7 @@ b1:1526	B1	Klee	clover	Kløver	DE
 b1:1527	B1	Kleinauto	a small car	Lille bil	DE
 b1:1528	B1	Kleinigkeit	a trifle	Bagatel	DE
 b1:1529	B1	kleinlich	petty	Smålig	DE
-b1:1530	B1	kleinmütig	faint-hearted	Modløs	DE
+b1:1530	B1	kleinmütig	faint-hearted	Forsagt	LAB
 b1:1531	B1	Klemme	a clamp • a terminal	Klemme	DE
 b1:1532	B1	Klima	a climate	Klima	DE
 b1:1533	B1	Klimaanlage	an air conditioner	Klimaanlæg	DE
@@ -3740,7 +3740,7 @@ b1:1541	B1	klug	clever	Klog	DE
 b1:1542	B1	Klumpen	a lump	Klump	DE
 b1:1543	B1	knacken	crack	At knage • At knække	DE
 b1:1544	B1	knallen	bang	At knalde	DE
-b1:1545	B1	knapp	scarce • tight	Knap • Sparsom	DE
+b1:1545	B1	knapp	scarce • tight	Knap • Stram	LAB
 b1:1546	B1	knattern	rattle	At klapre • At rasle	LAB
 b1:1547	B1	kneifen	pinch	At knibe	DE
 b1:1548	B1	kneten	knead	At ælte	DE
@@ -4145,7 +4145,7 @@ b1:1991	B1	Norm	a norm	Norm	DE
 b1:1992	B1	Not	hardship	Nød • Mangel	DE
 b1:1993	B1	Notaufnahme	an accident and emergency department	Akutmodtagelse • Skadestue	DE
 b1:1994	B1	Notausgang	an emergency exit	Nødudgang	DE
-b1:1995	B1	Notdienst	an emergency service	Beredskab	DE
+b1:1995	B1	Notdienst	an emergency service	Vagttjeneste • Beredskab	LAB
 b1:1996	B1	Notfall	an emergency	Nødstilfælde • Nødsituation	DE
 b1:1998	B1	nüchtern	sober	Ædru	LAB
 b1:2000	B1	Nutzen	a benefit	Nytte • Gavn	DE
@@ -4170,7 +4170,7 @@ b1:2021	B1	Ohrfeige	a slap	Lussing • Øretæve	DE
 b1:2022	B1	Ökologie	ecology	Økologi	DE
 b1:2023	B1	ökologisch	ecological	Økologisk	DE
 b1:2024	B1	ökonomisch	economic • economical	Økonomisk	DE
-b1:2025	B1	ölen	oil	At smøre • At olie	DE
+b1:2025	B1	ölen	oil	At smøre • At oliere	LAB
 b1:2026	B1	Ölgemälde	an oil painting	Oliemaleri	DE
 b1:2027	B1	Olympiade	Olympic Games	Olympiske Lege • OL	LAB
 b1:2028	B1	olympisch	Olympic	Olympisk	DE
@@ -4235,7 +4235,7 @@ b1:2090	B1	pfeifen	whistle	At fløjte	DE
 b1:2091	B1	Pfeiler	a pillar	Søjle	DE
 b1:2093	B1	Pfingsten	Whitsun	Pinse	DE
 b1:2094	B1	Pfingstrose	a peony	Pæon	DE
-b1:2095	B1	Pfirsichhaut	peach skin	Ferskenskal	DE
+b1:2095	B1	Pfirsichhaut	peach skin	Ferskenskind	LAB
 b1:2096	B1	Pflege	care	Pleje	DE
 b1:2097	B1	pflegeleicht	low-maintenance • easy-care	Nem at vedligeholde	DE
 b1:2098	B1	pflegen	care for	At pleje • At passe	DE
@@ -4363,7 +4363,7 @@ b1:2228	B1	Ratte	a rat	Rotte	DE
 b1:2229	B1	Rattenfalle	a rat trap	Rottefælde	DE
 b1:2230	B1	Rattengift	rat poison	Rottegift	DE
 b1:2231	B1	rauben	rob • steal	At røve • At stjæle	DE
-b1:2232	B1	Raucherabteil	a smoking compartment	Rygeafdeling	DE
+b1:2232	B1	Raucherabteil	a smoking compartment	Rygekupé	LAB
 b1:2233	B1	räuchern	smoke	At ryge (fisk, kød)	LAB
 b1:2234	B1	räumen	clear • vacate	At rydde • At rømme	DE
 b1:2235	B1	Raumschiff	a spaceship	Rumskib	DE
@@ -4372,7 +4372,7 @@ b1:2239	B1	reagieren	react	At reagere	DE
 b1:2240	B1	Reaktion	a reaction	Reaktion	DE
 b1:2241	B1	realisieren	implement	At realisere • At virkeliggøre	DE
 b1:2243	B1	rechtfertigen	justify	At retfærdiggøre	DE
-b1:2244	B1	rechtzeitig	in time	Rettidigt	DE
+b1:2244	B1	rechtzeitig	in time	I tide • Rettidigt	LAB
 b1:2245	B1	Reck	a high bar	Reck	DE
 b1:2246	B1	Redakteur	an editor	Redaktør	DE
 b1:2247	B1	Redaktion	an editorial office	Redaktion	DE
@@ -4486,7 +4486,7 @@ b1:2362	B1	rupfen	pluck	At plukke	LAB
 b1:2363	B1	Ruß	soot	Sod	DE
 b1:2364	B1	Rüssel	a trunk	Snabel	LAB
 b1:2366	B1	Rute	a rod	Stang • Kæp	LAB
-b1:2367	B1	Rutschbahn	a slide	Rutschebane	DE
+b1:2367	B1	Rutschbahn	a slide	Rutsjebane	LAB
 b1:2369	B1	Saat	sowing	Såning	LAB
 b1:2370	B1	sachlich	objective • matter-of-fact	Objektiv • Saglig	LAB
 b1:2371	B1	Sackgasse	a dead end	Blindgyde	DE
@@ -4809,7 +4809,7 @@ b1:2717	B1	Stall	a cowshed	Kostald	LAB
 b1:2718	B1	Stamm	a trunk	Stamme	DE
 b1:2719	B1	stammen	come from	At stamme fra	DE
 b1:2720	B1	Stand	a state	Tilstand	DE
-b1:2721	B1	Standesamt	a registry office	Vielseskontor	DE
+b1:2721	B1	Standesamt	a registry office	Folkeregister • Vielseskontor	LAB
 b1:2722	B1	ständig	constant	Konstant • Stadig	DE
 b1:2723	B1	Standlicht	a sidelight	Parkeringslys	DE
 b1:2724	B1	Standpunkt	a point of view	Standpunkt • Synspunkt	DE
@@ -4833,7 +4833,7 @@ b1:2743	B1	Sternschnuppe	a shooting star	Stjerneskud	DE
 b1:2744	B1	Sternwarte	an observatory	Observatorium	DE
 b1:2745	B1	stets	at all times	Altid	DE
 b1:2746	B1	Stewardess	a flight attendant	Stewardesse • Steward	LAB
-b1:2747	B1	Stich	a stab	Stik • Sting	DE
+b1:2747	B1	Stich	a stab	Stik • Knivstik	LAB
 b1:2748	B1	sticken	embroider	At brodere	DE
 b1:2749	B1	Stiefmutter	a stepmother	Stedmor	DE
 b1:2750	B1	Stiefsohn	a stepson	Stedsøn	DE
@@ -5757,7 +5757,7 @@ b2:57	B2	abscheulich	revolting	Afskyelig • Modbydelig	DE
 b2:58	B2	abschieben	push away • deport	At udvise • At skubbe væk	DE
 b2:59	B2	abschlagen	chop off	At hugge af	LAB
 b2:60	B2	abschleppen	tow away	At bugsere • At slæbe væk	DE
-b2:61	B2	abschrecken	deter • cool rapidly	At afskrække • At bratkøle	DE
+b2:61	B2	abschrecken	deter • cool rapidly	At afskrække • At nedkøle hurtigt	LAB
 b2:62	B2	Abschrift	a transcript	Afskrift • Transskription	LAB
 b2:63	B2	absondern	secrete • isolate	At udskille • At adskille	DE
 b2:64	B2	Abstammung	descent	Oprindelse	DE
@@ -5862,7 +5862,7 @@ b2:176	B2	belanglos	insignificant	Ubetydelig • Uvigtig	DE
 b2:177	B2	belästigen	bother • harass	At chikanere • At genere	DE
 b2:178	B2	belauschen	eavesdrop on	At aflytte	DE
 b2:179	B2	beleben	revive	At genoplive • At oplive	DE
-b2:180	B2	sich beleben	come to life	At livne op	DE
+b2:180	B2	sich beleben	come to life	At live op • At blive levende	LAB
 b2:181	B2	beleibt	stout	Korpulent • Fyldig	DE
 b2:182	B2	belichten	expose	At belyse • At eksponere	DE
 b2:186	B2	Benennung	a designation	Betegnelse • Benævnelse	LAB
@@ -5891,7 +5891,7 @@ b2:214	B2	bestechen	bribe	At bestikke	DE
 b2:216	B2	bestrahlen	irradiate	At bestråle	LAB
 b2:217	B2	bestreiten	dispute	At bestride	LAB
 b2:218	B2	bestürzt	dismayed • bewildered	Forfærdet • Forvirret	LAB
-b2:219	B2	sich betätigen	engage in • participate in	At være aktiv • At deltage	DE
+b2:219	B2	sich betätigen	engage in • participate in	At være aktiv i • At deltage i	LAB
 b2:221	B2	beteuern	assert	At forsikre • At bedyre	DE
 b2:224	B2	Betriebsrat	a works council	Samarbejdsudvalg	DE
 b2:225	B2	Betrug	fraud • deceit	Bedrageri • Svindel	DE
@@ -6139,7 +6139,7 @@ b2:502	B2	ehelich	marital	Ægteskabelig	LAB
 b2:504	B2	Eheschließung	a marriage ceremony	Vielse • Indgåelse af ægteskab	DE
 b2:505	B2	ehren	honour	At ære • At hædre	DE
 b2:506	B2	Ehrenamt	an honorary post	Æreshverv	DE
-b2:507	B2	ehrenamtlich	unpaid	Frivillig • Ulønnet	DE
+b2:507	B2	ehrenamtlich	unpaid	Ulønnet • Frivillig	LAB
 b2:508	B2	Ehrenmitglied	an honorary member	Æresmedlem	DE
 b2:509	B2	Ehrenpflicht	an obligation of honour	Ærespligt	DE
 b2:510	B2	Ehrenplatz	a place of honour	Æresplads	DE
@@ -6354,7 +6354,7 @@ b2:750	B2	fahnden	search for	At efterlyse • At eftersøge	DE
 b2:751	B2	Fahndungsliste	a wanted list	Efterlysningsliste	DE
 b2:752	B2	Fahrdamm	a carriageway	Kørebane	DE
 b2:753	B2	Fahrerflucht	hit-and-run	Flugtbilisme	DE
-b2:754	B2	fahrlässig	negligent	Skødesløs • Sjusket	DE
+b2:754	B2	fahrlässig	negligent	Uagtsom • Skødesløs	LAB
 b2:755	B2	Falke	a falcon	Falk	DE
 b2:756	B2	Fallschirmturm	a parachute tower	Faldskærmstårn	DE
 b2:757	B2	Falltür	a trapdoor	Faldlem • Lem	DE
@@ -6470,7 +6470,7 @@ b2:873	B2	Gattung	a species	Art	LAB
 b2:875	B2	Gebot	a commandment • a requirement	Bud • Krav	LAB
 b2:876	B2	gebrechlich	frail	Skrøbelig • Svagelig	DE
 b2:877	B2	gedämpft	muffled • steamed	Dæmpet • Dampet	LAB
-b2:878	B2	Gedeck	a place setting	Kuvert	DE
+b2:878	B2	Gedeck	a place setting	Kuvert (på bordet)	LAB
 b2:879	B2	gedeihen	thrive	At trives • At blomstre	DE
 b2:880	B2	gedenken	commemorate	At mindes	LAB
 b2:881	B2	Gedenktafel	a commemorative plaque	Mindeplade	DE
@@ -6515,7 +6515,7 @@ b2:930	B2	genügsam	undemanding	Beskeden	DE
 b2:931	B2	Genugtuung	satisfaction	Tilfredsstillelse • Oprejsning	DE
 b2:932	B2	Gepäcknetz	a luggage rack	Bagagenet	DE
 b2:933	B2	Gepäckwagen	a luggage van	Bagagevogn	DE
-b2:934	B2	geraten	end up • turn out	At havne • At komme • At lykkes	DE
+b2:934	B2	geraten	end up • turn out	At havne • At falde ud	LAB
 b2:935	B2	aufs Geratewohl	at random	På lykke og fromme	DE
 b2:936	B2	geräuschlos	silently	Lydløst • Støjfrit	LAB
 b2:938	B2	gerinnen	clot • curdle	At størkne • At koagulere	DE
@@ -6939,7 +6939,7 @@ b2:1378	B2	nichtig	void • trivial	Ugyldig • Ubetydelig	DE
 b2:1379	B2	Niedergang	a decline	Nedgang • Forfald	DE
 b2:1380	B2	niederlegen	lay down • stop work	At lægge ned • At nedlægge arbejdet	LAB
 b2:1381	B2	Niederschlag	precipitation	Nedbør	LAB
-b2:1382	B2	Niedertracht	vileness	Nederdrægtighed • Lumskhed	DE
+b2:1382	B2	Niedertracht	vileness	Nederdrægtighed • Gemenhed	LAB
 b2:1383	B2	nimmermehr	never again	Aldrig igen	DE
 b2:1384	B2	nominieren	nominate	At nominere	DE
 b2:1385	B2	normieren	standardise	At standardisere	LAB
@@ -6967,7 +6967,7 @@ b2:1407	B2	Olympiasieger	an Olympic champion	Olympisk mester	DE
 b2:1408	B2	Operator	a computer operator	Operatør	DE
 b2:1409	B2	Opposition	opposition	Opposition	DE
 b2:1411	B2	Organempfänger	an organ recipient	Organmodtager	DE
-b2:1412	B2	Organentnahme	organ retrieval	Organfjernelse	DE
+b2:1412	B2	Organentnahme	organ retrieval	Organudtagning	LAB
 b2:1413	B2	Organspende	organ donation	Organdonation	DE
 b2:1414	B2	Organist	an organist	Organist	DE
 b2:1415	B2	Orgasmus	an orgasm	Orgasme	DE
@@ -7032,7 +7032,7 @@ b2:1476	B2	Psychoterror	psychological terror	Psykoterror	DE
 b2:1477	B2	Putsch	a putsch	Kup • Statskup	DE
 b2:1478	B2	qualifizieren	qualify	At kvalificere sig • At kvalificere	LAB
 b2:1480	B2	quellen	pour out • swell	At vælde frem • At svulme	DE
-b2:1481	B2	querüber	diagonally opposite	Skråt over for	LAB
+b2:1481	B2	querüber	diagonally opposite	Skråt overfor	LAB
 b2:1482	B2	quittieren	sign for	At kvittere	DE
 b2:1483	B2	Quote	a quota	Kvote	DE
 b2:1484	B2	Rabbiner	a rabbi	Rabbiner	DE
@@ -7151,7 +7151,7 @@ b2:1611	B2	schwärmen	enthuse • rave	At sværme • At være begejstret	DE
 b2:1612	B2	Schwarzarbeit	undeclared work	Sort arbejde	DE
 b2:1613	B2	Schwarze	a Black person	Sort person	DE
 b2:1614	B2	Schwarzmarkt	a black market	Sort marked	DE
-b2:1615	B2	Schwebebahn	a suspension railway	Svævebane • Hængebane	DE
+b2:1615	B2	Schwebebahn	a suspension railway	Hængebane	LAB
 b2:1616	B2	Schweinezucht	pig farming	Svineavl	DE
 b2:1617	B2	schwelen	smoulder	At ulme	DE
 b2:1618	B2	Schwerathletik	strength sports	Sværatletik • Vægtløftning	DE
@@ -7343,7 +7343,7 @@ b2:1834	B2	unterdrücken	suppress • oppress	At undertrykke • At kvæle	DE
 b2:1835	B2	untereinander	among themselves	Indbyrdes • Gensidigt	DE
 b2:1836	B2	Untergang	a sunset • a downfall	Solnedgang • Undergang	LAB
 b2:1837	B2	Untergrund	underground	Undergrund	DE
-b2:1838	B2	Unterhalt	maintenance	Underhold • Forsørgelse	DE
+b2:1838	B2	Unterhalt	maintenance	Underholdsbidrag • Underhold	LAB
 b2:1839	B2	unterirdisch	underground	Underjordisk	DE
 b2:1840	B2	unterjochen	subjugate	At undertvinge • At underkue	DE
 b2:1841	B2	Unterlage	a mat • a document	Underlag • Dokument	LAB
@@ -7857,7 +7857,7 @@ b2:2469	B2	besagen	signify	At betyde	DE
 b2:2470	B2	letztendlich	ultimately	I sidste ende	DE
 b2:2471	B2	Whisky	whisky	Whisky	DE
 b2:2472	B2	Spinner	a crackpot	Tosse	DE
-b2:2473	B2	Shuttle	a shuttle	Shuttle	DE
+b2:2473	B2	Shuttle	a shuttle	Shuttlebus	LAB
 b2:2474	B2	Herzog	a duke	Hertug	DE
 b2:2477	B2	hinfahren	drive there	At køre derhen	DE
 b2:2478	B2	fernhalten	keep away	At holde væk • At holde sig væk	LAB
@@ -7984,7 +7984,7 @@ b2:2626	B2	Tower	a control tower	Kontroltårn	DE
 b2:2628	B2	Fee	a fairy	Fe	DE
 b2:2630	B2	zusammenhalten	stick together	At holde sammen	DE
 b2:2631	B2	wegtreten	step back	At træde tilbage • At træde et skridt tilbage	LAB
-b2:2632	B2	vorgeben	pretend	At foregive	DE
+b2:2632	B2	vorgeben	pretend	At lade som om • At foregive	LAB
 b2:2633	B2	mittlerweile	in the meantime	I mellemtiden	DE
 b2:2634	B2	plagen	plague	At plage	DE
 b2:2638	B2	verfehlen	miss	At ramme ved siden af	DE
@@ -7992,7 +7992,7 @@ b2:2639	B2	Einsamkeit	loneliness	Ensomhed	DE
 b2:2640	B2	mitfahren	get a lift	At køre med	DE
 b2:2641	B2	Butler	a butler	Butler	DE
 b2:2642	B2	bunkern	hoard	At hamstre	DE
-b2:2643	B2	taugen	be good for	At duge	DE
+b2:2643	B2	taugen	be good for	At du • At være egnet	LAB
 b2:2644	B2	Schurke	a villain	Skurk	DE
 b2:2645	B2	Drohne	a drone	Drone	DE
 b2:2646	B2	mexikanisch	Mexican	Mexicansk	DE
@@ -8404,7 +8404,7 @@ c1:264	C1	Nachrichtendienst	an intelligence service	Efterretningstjeneste	DE
 c1:265	C1	Rettungsdienst	a rescue service	Redningstjeneste	DE
 c1:266	C1	Dienstleistung	a service	Tjenesteydelse	DE
 c1:267	C1	dienstpflichtig	liable for military service	Værnepligtig	DE
-c1:268	C1	diensttauglich	fit for military service	Velegnet til militærtjeneste	DE
+c1:268	C1	diensttauglich	fit for military service	Egnet til militærtjeneste	LAB
 c1:269	C1	Dieseltreibstoff	diesel fuel	Dieselbrændstof	DE
 c1:270	C1	Diplomatie	diplomacy	Diplomati	DE
 c1:271	C1	diplomatisch	diplomatic	Diplomatisk	DE
@@ -8671,7 +8671,7 @@ c1:555	C1	wiederherstellen	restore	At genoprette • At restaurere	DE
 c1:556	C1	zusammenfallen	collapse • coincide	At falde sammen • At styrte sammen • At sammenfalde	DE
 c1:557	C1	zusammenstellen	compile	At sammensætte • At sammenstille	DE
 c1:558	C1	Zuschlag	a surcharge • a supplement	Tillæg • Pristillæg	DE
-c1:559	C1	beziehen auf	relate to	At henføre • At henvise til	DE
+c1:559	C1	beziehen auf	relate to	At henføre til • At henvise til	LAB
 c1:561	C1	unterstellen	insinuate	At insinuere • At antyde	LAB
 c1:564	C1	aufrechterhalten	maintain	At opretholde	DE
 c1:565	C1	Hektar	a hectare	Hektar	DE
@@ -8729,7 +8729,7 @@ c2:55	C2	Reisebeschreibung	a travelogue	Rejsebeskrivelse	DE
 c2:56	C2	Reparaturwerkstatt	a repair shop	Reparationsværksted	DE
 c2:57	C2	Rundfunkempfänger	a radio receiver	Radiomodtager	DE
 c2:58	C2	Schlafwagenabteil	a sleeping compartment	Sovevognskupé	DE
-c2:59	C2	Schlittschuhkufe	a skate blade	Skøjteskinne	DE
+c2:59	C2	Schlittschuhkufe	a skate blade	Skøjteklinge	LAB
 c2:60	C2	Schornsteinfeger	a chimney sweep	Skorstensfejer	DE
 c2:61	C2	selbstverständlich	self-evident	Selvfølgelig • Selvindlysende	DE
 c2:62	C2	sicherheitshalber	to be on the safe side	For sikkerheds skyld	DE
@@ -8748,7 +8748,7 @@ c2:76	C2	Sehenswürdigkeit	a sight	Seværdighed	DE
 c2:77	C2	Abenteuergeschichte	an adventure story	Eventyrhistorie	DE
 c2:79	C2	Aufenthaltsgenehmigung	a residence permit	Opholdstilladelse	DE
 c2:80	C2	Gedankenaustausch	an exchange of ideas	Udveksling af ideer	DE
-c2:81	C2	Behindertenausweis	a disability card	Handicapbevis	DE
+c2:81	C2	Behindertenausweis	a disability card	Handicapkort	LAB
 c2:82	C2	Baugenossenschaft	a housing cooperative	Boligforening	DE
 c2:83	C2	Arbeitslosenbeihilfe	unemployment benefit	Dagpenge	DE
 c2:84	C2	Ausbildungsbeihilfe	an educational grant	Uddannelsesstøtte	DE

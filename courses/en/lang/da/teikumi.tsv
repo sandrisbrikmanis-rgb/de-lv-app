@@ -46,7 +46,7 @@ idx	en	teikums	avots
 44	Ladies and gentlemen!	Mine damer og herrer!	DE
 45	from today onwards	fra i dag af	DE
 46	this morning	i morges	DE
-47	tonight • last night	i nat • sidste nat	LAB
+47	tonight • last night	i aften • sidste nat	LAB
 48	Help!	Hjælp!	DE
 49	I study German every day.	Jeg lærer tysk hver dag.	DE
 50	Can you repeat that, please?	Kan du venligst gentage det?	DE
@@ -84,7 +84,7 @@ idx	en	teikums	avots
 82	This dress is stylishly conservative.	Denne kjole er stilfuldt konservativ.	DE
 83	I like listening to accordion music.	Jeg kan godt lide at lytte til harmonikamusik.	DE
 84	Can you click on the device?	Kan du klikke på enheden?	DE
-85	Please open the file and click on it.	Åbn venligst filen og klik på den.	DE
+85	Please open the file and click on it.	Åbn venligst filen, og klik på den.	LAB
 86	I've had an accident.	Jeg har været ude for en ulykke.	DE
 87	We're walking to the station.	Vi går til stationen.	DE
 88	Please turn the TV on.	Tænd venligst for tv'et.	DE
@@ -98,7 +98,7 @@ idx	en	teikums	avots
 96	I'm afraid of spiders.	Jeg er bange for edderkopper.	DE
 97	Don't worry, everything's going to be fine.	Bare rolig, alt skal nok gå godt.	DE
 98	To meet with approval. • To strike a chord.	At vinde bifald. • At vække genklang.	LAB
-99	It depends.	Det kommer an på det.	DE
+99	It depends.	Det kommer an på.	LAB
 100	On this occasion. • For this reason.	Ved denne lejlighed. • Af denne grund.	LAB
 101	Let's suppose that...	Lad os antage, at...	DE
 102	What on earth have you done?	Hvad i alverden har du lavet?	LAB
@@ -132,7 +132,7 @@ idx	en	teikums	avots
 130	For lack of time.	Af mangel på tid.	DE
 131	For this reason.	Af denne grund.	DE
 132	Everyone except you.	Alle undtagen dig.	DE
-133	To set great store by appearances.	At lægge vægt på det ydre.	DE
+133	To set great store by appearances.	At lægge stor vægt på det ydre.	LAB
 134	If the worst comes to the worst.	I værste fald.	DE
 135	Extremely important.	Yderst vigtigt.	DE
 136	A view of the sea.	Udsigt over havet.	DE
@@ -224,7 +224,7 @@ idx	en	teikums	avots
 222	Everything's fine.	Alt i den skønneste orden.	DE
 223	Please check.	Tjek venligst.	DE
 224	There he is!	Der er han!	DE
-225	Everything points to it.	Alt taler for det.	DE
+225	Everything points to it.	Alt tyder på det.	LAB
 226	It's not my fault.	Det er ikke min skyld.	DE
 227	I'm against it.	Jeg er imod det.	DE
 228	I have no objection.	Det har jeg ikke noget imod.	DE
@@ -309,7 +309,7 @@ idx	en	teikums	avots
 307	in the morning	om morgenen	DE
 308	Good night!	Godnat!	DE
 309	Please take a seat!	Sæt dig venligst ned!	LAB
-310	The latest thing!	Sidste nyhed!	DE
+310	The latest thing!	Det nyeste nye!	LAB
 311	Isn't that right?	Ikke sandt?	DE
 312	Oh no! • Don't!	Åh nej! • Lad være!	LAB
 313	At last!	Nå, endelig!	DE
@@ -431,7 +431,7 @@ idx	en	teikums	avots
 429	From the west.	Fra vest.	DE
 430	To enter into competition.	At deltage i en konkurrence.	DE
 431	To race each other.	At løbe om kap.	DE
-432	What shall we bet?	Hvad skal vi vædde?	DE
+432	What shall we bet?	Hvad skal vi vædde om?	LAB
 433	What's the weather going to be like?	Hvordan bliver vejret?	DE
 434	Gymnastics competition.	Konkurrence i gymnastik.	DE
 435	Against my will.	Mod min vilje.	DE
@@ -560,7 +560,7 @@ idx	en	teikums	avots
 558	There's going to be a thunderstorm any minute.	Vi får tordenvejr om lidt.	DE
 559	The thunderstorm is passing over.	Tordenvejret trækker over.	DE
 560	The clouds are clearing.	Skyerne trækker væk.	DE
-561	Can you see the rainbow?	Ser du regnbuen?	DE
+561	Can you see the rainbow?	Kan du se regnbuen?	LAB
 562	Winter's here. It's been snowing.	Vinteren er her, det har sneet.	DE
 563	It's snowing.	Det sner.	DE
 564	How lovely it is in the woods in winter!	Hvor er det smukt i skoven om vinteren!	DE
@@ -645,7 +645,7 @@ idx	en	teikums	avots
 643	Faster, please! I'm in a hurry!	Hurtigere, tak, jeg har travlt!	DE
 644	Don't let your coffee go cold!	Lad ikke kaffen blive kold!	DE
 645	Have you got anything refreshing?	Har du noget forfriskende?	DE
-646	An ice cream, please!	En portion is, tak!	DE
+646	An ice cream, please!	En is, tak!	LAB
 647	I got a letter this morning.	Jeg modtog et brev i morges.	DE
 648	I must write to him straight away.	Jeg må skrive til ham med det samme.	DE
 649	Where's the nearest postbox?	Hvor er den nærmeste postkasse?	DE
@@ -668,7 +668,7 @@ idx	en	teikums	avots
 666	When's your wedding?	Hvornår er jeres bryllup?	DE
 667	I'm looking for a flat.	Jeg leder efter en lejlighed.	DE
 668	Is there a flat available in this building?	Er der en ledig lejlighed i dette hus?	DE
-669	How much is the rent?	Hvor meget er huslejen?	DE
+669	How much is the rent?	Hvor høj er huslejen?	LAB
 670	The flat has three rooms and a kitchen.	Lejligheden har tre værelser og køkken.	DE
 671	We're moving house today.	Vi flytter i dag.	DE
 672	Mia, please pack the things into boxes!	Mia, pak tingene ned i kasser, tak!	DE
@@ -775,7 +775,7 @@ idx	en	teikums	avots
 773	When can I see the proof?	Hvornår kan jeg se prøvebilledet?	DE
 774	When will the photos be ready?	Hvornår er billederne klar?	DE
 775	The shot has come out well.	Optagelsen er vellykket.	DE
-776	The photos have turned out well.	Billederne blev gode.	DE
+776	The photos have turned out well.	Billederne er blevet gode.	LAB
 777	Can you enlarge the photo as well?	Kan du også forstørre billedet?	DE
 778	Are these stones real?	Er disse sten ægte?	DE
 779	Is that real gold?	Er det ægte guld?	DE

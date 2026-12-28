@@ -12,10 +12,12 @@ a1:124	Fætter • Kusine	A	cousin ir arī māsīca; vardi.tsv
 a1:132	Din • Dit • Jeres	A	your arī daudzskaitlī; vardi.tsv
 a1:133	At tænke • At mene	P	trūka „būt domās”; W: mene, tænke
 a1:134	Bestemt artikel	P	angļu artikulam nav dzimtes; DUBL
+a1:139	Denne • Dette	2S	trūkst intetkøn „dette” (denne bog, dette hus); a1:132 un a1:401 dod abas dzimtes; COR: dette = denne, pron.sg.itk
 a1:149	Du • I • De (høflig tiltale)	A	you arī daudzskaitlī un pieklājības forma; vardi.tsv, DUBL
 a1:150	At måtte • At have lov til	P	„få lov” = saņemt atļauju; modāli may = måtte; vardi.tsv (måtte, lov)
 a1:169	Noget	N	„lidt” = mazliet, ne something; vardi.tsv
 a1:198	Kvinde	N	woman nav sieva; vardi.tsv
+a1:199	Fri • Ledig	2S	„gratis” = bez maksas, tā ir citu rindu nozīme (a2:601, a2:837); NOZĪME šeit: not restricted, available = ledig; LV: brīvs; COR.SEM ledig ~ bar, tom
 a1:219	Hel • Helt • Ganske	R	quite = arī diezgan; meklet: ganske
 a1:243	Straks • Den samme • Ens	A	the same = den samme; vardi.tsv samme
 a1:244	Lykke • Held	R	luck = held; vardi.tsv
@@ -53,18 +55,21 @@ a1:710	Information • Oplysning	A	information tiešais vārds; vardi.tsv
 a1:711	I udlandet • Til udlandet	P	apstākļa vārds, ne lietvārds; vardi.tsv „bor i udlandet”
 a1:746	Lektier	F	mājasdarbi = daudzskaitlis lektier; vardi.tsv „Har du lavet dine lektier?”
 a1:754	At medbringe • At tage med	P	lai atšķirtos no a1:409; meklet: medbringe = to bring along
+a1:756	Gerne ville • Gerne ville have	2S	1. palīga ŠAUBA: „at gerne ville” kā šķirkļa forma ir neveikla; dabiski „gerne ville (have)”: jeg vil gerne (have); meklet apstiprina tikai gerne = gladly, vārdu kārta pēc valodas izjūtas
 a1:768	Ekspedient • Butiksassistent	P	„sælger” = tirdzniecības pārstāvis; vardi.tsv shop assistant
 a2:1	Eventyr (spændende oplevelse)	N	„affære” = mīlas dēka (affair); „eventyr” ir arī pasaka; vardi.tsv
 a2:13	At låse	N	lock nav pabeigt (afslutte); vardi.tsv
 a2:16	At stille • At lukke for	P	gāzi, ūdeni atslēdz = lukke for; „slukke” = izslēgt gaismu, ierīci; vardi.tsv
 a2:19	At vente og se • At se tiden an	P!	„vente” vien = wait; izteicieni bibliotēkā nav apstiprināti
 a2:50	At klikke på	P	click on = klikke på; vardi.tsv „Klik på menuen”
+a2:53	Anledning • Lejlighed	2S	„årsag” = cēlonis (cause), ne occasion; lejlighed = occasion; meklet DA lejlighed 3, COR.SEM anledning ~ lejlighed
 a2:55	At fastgøre • At vedhæfte	P	attach = piestiprināt, pievienot; „anlægge” cita nozīme; vardi.tsv
 a2:57	At tilmelde sig • At melde sig til	P!	pieteikties pašam = tilmelde sig (vardi.tsv); „anmelde” = ziņot policijai, recenzēt; „melde sig til” nav apstiprināts
 a2:58	Ansøgning • Tilmelding • Registrering	R	application = ansøgning; vardi.tsv
 a2:74	Annonce • Reklame	N	„anmeldelse” = recenzija vai ziņojums policijai; vardi.tsv reklame
 a2:82	Vrede	N	„ærgrelse” = īgnums (annoyance), ne anger; meklet
 a2:83	Irriterende • Irriteret	P	annoyed = irriteret; „vred” = dusmīgs; meklet
+a2:89	Artig • Velopdragen	2S	„lydig” = paklausīgs (obedient, a2:285); well-behaved = artig, velopdragen; meklet DA artig 1, velopdragen 1
 a2:96	Åndedrag	P	a breath (viena ieelpa) = åndedrag; „ånde” = izelpotais gaiss; meklet
 a2:112	At fortolke • At tolke	P	„forstå” = saprast; vardi.tsv fortolke = interpret
 a2:116	At stå op (om solen) • At åbne sig	P	saule lec = står op; vardi.tsv „Solen står op i øst”
@@ -87,6 +92,7 @@ a2:286	Grød	N	„mos” = biezenis, ne porridge; meklet
 a2:294	Brød (et helt)	P	loaf = vesels klaips; citādi sakrīt ar bread; vardi.tsv „et brød”
 a2:315	Til stede • Desuden	R	trūka in addition; „samtidig” = vienlaikus; meklet: desuden
 a2:323	Taknemmelighed	N	„tak” = paldies; meklet
+a2:328	Af det • Fra det	2D	„from it” nav segts: „om det” = par to (about it, a2:325); NOZĪME: of/from that thing; a1:635 from = fra
 a2:334	Fordi • For	A	parastais because = fordi; vardi.tsv
 a2:336	Peberfrugt • Paprika	R	dārzenis = peberfrugt, „paprika” dāniski tikai garšviela; vardi.tsv
 a2:346	Dog • Imidlertid	N	„jo” ir vācu doch, ne however; vardi.tsv
@@ -141,6 +147,7 @@ a2:747	Malet kaffe	N	kaffepulver = šķīstošās kafijas pulveris; vardi.tsv ma
 a2:761	Baseballkasket • Kasket	N	hætte = kapuce; vardi.tsv baseballkasket
 a2:763	At gå i stykker • At slå i stykker	A	trūka „salauzt”; vardi.tsv slå i stykker = break
 a2:764	Flødekaramel • Karamel	R	trūka toffee; Vikivārdnīca toffee = flødekaramel
+a2:769	Kartoffelbolle (kogt)	2S	ŠAUBA: vārds der klimpai, bet kartoffelbolle mēdz būt arī cepta maizīte ar kartupeļiem; precizējums novērš pārpratumu; bibliotēkā tikai rakstība (da_DK), nozīme pēc valodas izjūtas
 a2:774	Kasseassistent • Kasserer	P	veikala kasieris; kasserer ir arī biedrības mantzinis; vardi.tsv kasseassistent = cashier
 a2:775	Kasse • Æske	P	boks = nodalījums, bokss; vardi.tsv box = kasse, æske
 a2:793	Keyboard • Tastatur	A	trūka mūzikas instrumenta; vardi.tsv keyboard = sintezators
@@ -148,6 +155,7 @@ a2:795	Børneprogram	P!	børneradio = bērnu radio; te jebkurš raidījums; apst
 a2:804	Kasse (til transport)	P	boks neder transporta kastei; vardi.tsv kasse
 a2:820	At gnave • At småspise	A	trūka „našķēties, ēst pa drusciņai”; Vikivārdnīca småspise = to snack
 a2:838	Spadseredragt • Dragt	P!	kostume = tērps, maskas (viltus draugs); Vikivārdnīca skirt suit = dragt; spadseredragt apstiprināta tikai rakstība
+a2:846	Kryds • Kors	2S	cross kā simbols (arī kristiešu krusts) = kors, kryds = divas krustotas līnijas; vardi.tsv kors = cross, Vikivārdnīca kors = Christian symbol
 a2:854	Kort • Lav (om person)	A	trūka „maza auguma”; vardi.tsv lav = short
 a2:862	At kede	N	kede sig = garlaikoties, ne garlaikot
 a2:877	At låne ud	N	låne ir arī aizņemties; vardi.tsv låne ud = lend
@@ -175,6 +183,7 @@ a2:1130	At beregne • At regne	A	calculate = aprēķināt; vardi.tsv beregne
 a2:1137	Regelmæssig • Regelmæssigt	R	bija tikai apstākļa vārds; Vikivārdnīca regular = regelmæssig
 a2:1141	Imperium • Kongerige	R	rige = valsts vispār; trūka karalistes; vardi.tsv kongerige
 a2:1147	Rejseguide • Guidebog	P	guide ir arī cilvēks; vardi.tsv rejseguide, guidebog = guidebook
+a2:1157	At reservere • At booke	2S	trūkst tiešās atbilsmes, booke ir sarunvalodiskāks aizguvums; vardi.tsv un Vikivārdnīca reservere = reserve, book
 a2:1166	Nederdel	N	blazer = žakete, kļūda
 a2:1171	Løbehjul • Scooter	A	trūka motorollera; Vikivārdnīca scooter = scooter, løbehjul
 a2:1177	Fred og ro	P!	ro = miers vien; izteiciens „fred og ro”, vārdnīcā tikai rakstība
@@ -189,11 +198,13 @@ a2:1325	Sål	N	indlægssål = ieliekamā zolīte (insole)
 a2:1332	Solskin	P	sollys = saules gaisma (sunlight); Vikivārdnīca solskin = sunshine
 a2:1343	Sjov • Fornøjelse	N	spøg = joks; vardi.tsv fornøjelse = fun
 a2:1345	Bacon • Flæsk	P	spæk = tauki, speķis; Vikivārdnīca bacon = flæsk, bacon
+a2:1347	Menukort • Menu	2S	ēdienu saraksts nepārprotami = menukort; menu ir arī ēdienu komplekts un datora izvēlne (vardi.tsv menu = izvēlne, menukort = ēdienkarte)
 a2:1356	Sportsudøver • Atlet	A	atlet galvenokārt vieglatlēts; Vikivārdnīca athlete = sportsudøver
 a2:1362	At lette	P	starte = sākt, iedarbināt; vardi.tsv lette = take off
 a2:1369	At blive forbløffet • At undre sig	P!	undre sig = brīnīties, prātot; te ļoti pārsteigts; forbløffet apstiprināta tikai rakstība
 a2:1378	Sted	N	stilling = amats, pozīcija (vācu Stelle)
 a2:1390	Stof	N	stof sedz audumu un vielu; materiale = materiāls (a2:918)
+a2:1397	Vejtrafik • Gadetrafik	2S	road traffic = satiksme uz ceļiem vispār, gadetrafik = tikai ielu satiksme; vejtrafik rakstība da_DK, nozīme bibliotēkā nav
 a2:1413	Tablet (medicin) • Pille	P	a2:1731 ir dators ar to pašu glosu; vardi.tsv pille = pill
 a2:1419	Juletræ	N	grantræ = egle vispār; vardi.tsv juletræ
 a2:1422	Paperback • Pocketbog	P	lommebog = piezīmju grāmatiņa, maks; Vikivārdnīca paperback = pocketbog
@@ -206,6 +217,7 @@ a2:1462	Drueklase	P!	drue = viena vīnoga, klase = ķekars vispār; apstiprināt
 a2:1474	Hovedtørklæde • Tørklæde	P	klæde = audums; Vikivārdnīca hovedtørklæde = headscarf
 a2:1479	Papirspose	P!	pose = jebkurš maisiņš; apstiprināta tikai rakstība
 a2:1490	Forgæves	N	gratis = bez maksas; NOZĪME to izslēdz
+a2:1491	At skifte tog	2S	„skifte” viens pats = mainīt (sk. a2:1202 switch); vardi.tsv „Vi skal skifte tog i Berlin”
 a2:1500	Time • Undervisningstime	P	undervisning = mācības vispār; vardi.tsv time = lesson
 a2:1539	Forrest	P	foran = priekšā (kaut kam); te priekšējā daļā; Vikivārdnīca forrest = in front
 a2:1542	At præsentere	N	forestille sig = iztēloties
@@ -213,6 +225,7 @@ a2:1548	Togvogn • Vogn	N	bil = automašīna; vardi.tsv togvogn = carriage
 a2:1555	Varer	F	goods = daudzskaitlis
 a2:1568	Øm	P	smertefuld = sāpju pilns (painful); par ķermeņa daļu øm; Vikivārdnīca øm = aching, tender
 a2:1576	Længere • Videre	A	trūka „tālāk, uz priekšu” (onward), „længere” viens pats lasās arī kā „ilgāk/garāk”; meklet videre: further
+a2:1608	At lytte til	2S	angļu ierakstā ir „listen to” (ar objektu); bez „til” atbilst tikai „listen”; COR lytte
 a2:1610	Sidst	N	„til sidst” = beigās, nevis pēdējoreiz; meklet sidst
 a2:1612	At tage på	N	„tiltage” = pieaugt, nevis pieņemties svarā; esošā glosa
 a2:1632	Først • Ikke før	P	„kun” = tikai (only), nav not until; ikke før = ne agrāk kā
@@ -223,6 +236,7 @@ a2:1651	At lave håndarbejde • At lave kreative ting	P!	„sysle” = krāmēt
 a2:1674	Tegnebog • Pung	R	wallet = tegnebog, purse = pung; b1:505
 a2:1679	Viden • Kundskaber	A	trūka galvenā vārda; meklet viden: knowledge
 a2:1711	Opskrift • Recept	R	trūka ārsta receptes; meklet recept: prescription
+a2:1719	Sporty	2S	ŠAUBA izlemta: par cilvēku, kam patīk sports, dabiskāk „sporty” (COR īp. v.); „sportslig” ir arī „ar sportu saistīts” un „godīgs” (COR.SEM: sportiv, sporty / fair). Var arī „Sporty • Sportslig”
 a2:1722	Stjerne (berømthed)	P	atšķirt no a1:577 (debess zvaigzne); meklet berømthed: celebrity
 a2:1731	Tablet (computer)	P	atšķirt no a2:1413 (zāles)
 a2:1740	På forhånd	P	„før” = before; meklet på forhånd: beforehand
@@ -237,6 +251,7 @@ b1:38	At reducere • At mindske	N	„afmontere” = demontēt; meklet mindske: 
 b1:42	At dække til • At dække	N	„afdække” = atsegt, atklāt; meklet afdække: uncover, dække: cover
 b1:51	At afskrække • At afholde	P	trūka deter galvenās nozīmes; meklet afskrække: deter
 b1:53	At afhænge • At være afhængig	A	trūka galvenā darbības vārda; meklet afhænge: depend
+b1:57	Student (fra gymnasiet)	2S	ŠAUBA izlemta: „gymnasieelev” vēl mācās skolā, nav beidzējs; bibliotēka: student = a person who has graduated from gymnasium; iekavas atšķir no augstskolas studenta
 b1:65	Afløser • Erstatning	P	cilvēks vai lieta, kas aizstāj, nevis nomaiņas process; meklet afløser: substitute, erstatning: replacement
 b1:67	At fjerne • At tage af	N	„tabe sig” = notievēt; W: fjerne
 b1:72	Afsked • Farvel	P	lietvārds „atvadīšanās” = afsked; meklet afsked: farewell
@@ -269,6 +284,7 @@ b1:212	At udtale	N	„udtrykke” = izteikt; W: udtale
 b1:213	At udstede • At udstille	R	trūka exhibit; meklet udstille: exhibit
 b1:218	At udføre • At udøve	P	pienākumu veic = udføre; meklet udføre: perform, carry out
 b1:220	Udvej	F	lielais sākumburts
+b1:221	At undvige • At undgå	2D	„vige” = atkāpties, dot ceļu (yield, give way); izvairīties no sitiena = undvige (COR.SEM: bevæge sig, flytte sig • undgå; bibliotēka: undvige = elude, duck)
 b1:239	Transportbånd	P	„samlebånd” = montāžas līnija; meklet conveyor belt: transportbånd
 b1:241	Database	P	mūsdienu parastais vārds; meklet database: database
 b1:258	Bassin • Svømmebassin	N	„bækken” = iegurnis, bļoda; meklet svømmebassin: pool
@@ -319,6 +335,7 @@ b1:569	Derimellem • Ind imellem	P!	„ind imellem” galvenokārt = šad tad; 
 b1:570	At dække bord	P	„dække” vien = apklāt; meklet dække, bord
 b1:599	Domino	P	spēle, nevis kauliņi; meklet dominoes: domino (game)
 b1:601	Dåse	P	„boks” = nodalījums, kaste, nevis konservu bundža; meklet dåse: can, tin
+b1:613	Materialist	2S	„drogeri” nav COR (tikai da_DK pareizrakstības sarakstā), izskatās pēc vācu „Drogerie”; „materialist” ir COR
 b1:623	Duet	N	„duo” = divu izpildītāju sastāvs
 b1:640	Slette	N	„plan, niveau” = plakne, līmenis, nevis līdzenums
 b1:662	Inkluderet • Inklusive	A	īpašības vārds = inkluderet; meklet inkludere: include
@@ -349,20 +366,24 @@ b1:831	At udvide • At udvide sig	A	expand ir arī nepārejošs; DUBL
 b1:835	At frembringe • At producere	A	generate = radīt; meklet frembringe: generate
 b1:841	Muligvis • Eventuelt	F	vajag apstākļa vārdu, „eventuel” ir īpašības vārds; meklet muligvis: possibly
 b1:850	Ekstra • Særskilt	N	„særlig” = īpašs, nevis atsevišķi; meklet særskilt adv: separately
+b1:879	Figen	2D	„fig” nav dāņu vārds (nav COR, nav da_DK); auglis = figen (COR fk.; bibliotēka: figen = fig (fruit))
 b1:891	Festlig	N	„højtidelig” = svinīgi nopietns (solemn, sk. b1:878)
 b1:894	At skyde • At fyre	A	trūka „atlaist”; meklet fyre: fire
 b1:904	Overflade • Areal	R	trūka area; meklet areal: area
 b1:913	Adræt • Kvik	P	„hurtig” = ātrs (quick); meklet adræt: nimble
 b1:914	Hvedebrødsdage • Bryllupsrejse	A	trūka medusmēneša laika; meklet honeymoon: hvedebrødsdage, bryllupsrejse
+b1:944	Det fri	2S	„open air” = ārā, zem klajas debess = det fri (i det fri); „fri natur” ir vairāk neskarta daba; nozīme rīkos nav apstiprināta
 b1:949	Guide • Rejseleder	A	trūka galvenā vārda; meklet guide: guide
 b1:956	Front	N	domāta karadarbības fronte, „forside” = priekšpuse, vāks
 b1:959	Rettidig • I god tid	P!	„tidlig” = agrs; rettidig: tikai rakstība
 b1:961	Leder • Guide	R	trūka guide (arī ceļvedis); meklet guide: someone who guides; book
+b1:978	Heldags	2S	ŠAUBA izlemta: „heldags” ir patstāvīgs īpašības vārds (COR: adj., nelokāms); „hele dagen” ir laika apstāklis „visu dienu”, nevis īpašības vārds
 b1:1007	Menneskemængde • Trængsel	P	crowd = pūlis; meklet menneskemængde: crowd
 b1:1013	At bringe i fare	P	„true” = draudēt (threaten, sk. b1:614); meklet bringe i fare
 b1:1037	Åndelig • Mental	R	trūka spiritual; meklet åndelig: spiritual
 b1:1051	Led • Ubehagelig • Nedrig	A	trūka „nejauks, nepatīkams”; meklet ubehagelig: unpleasant
 b1:1075	Let • Lille	A	small in degree; meklet let: slight (Jeg har en let forkølelse)
+b1:1091	Snakkesalig • Snaksom	2D	„snakkerig” dāņu normā nav (forma kā norvēģu „snakkerik”); COR: snakkesalig, snaksom; Vikivārdnīca: talkative
 b1:1093	At designe • At udforme	P!	skabe = radīt; šeit projektēt, veidot formu; da_DK tikai rakstība
 b1:1128	Jernbanespor	P	sliežu ceļš; citādi vienāds ar b1:2709 Spor; mūsu vārdi, Vikivārdnīca
 b1:1146	Trækul	P	charcoal = kokogles, ne tikai grila ogles; Vikivārdnīca
@@ -376,6 +397,7 @@ b1:1181	Udendørssko	P!	„lav sko” = zems apavs; outdoor shoe = ielas kurpe; 
 b1:1189	Vædder	P	bede = kastrēts auns; mūsu vārdi, Vikivārdnīca
 b1:1194	Teknik • Håndgreb	P	technique = teknik; Vikivārdnīca
 b1:1213	Opgang • Trappehus	P	gang = gaitenis; stairwell = kāpņu telpa; Vikivārdnīca
+b1:1233	Fordækt • Stjålen	2S	furtive = zagšus darīts; hemmelig = slepens vispār; Vikivārdnīca (fordækt = furtive, covert; stjålen = stealthy), COR rakstība
 b1:1247	At udgive • At offentliggøre	N	udlevere = izsniegt; Vikivārdnīca (publish)
 b1:1253	At komme herhen	N	stamme fra = būt cēlies no; Vikivārdnīca (herhen)
 b1:1261	Om dette • Herom	P	om det = par to; šeit „par šo”; Vikivārdnīca
@@ -404,7 +426,10 @@ b1:1466	Advokatkontor	P!	kontor = jebkurš birojs; da_DK tikai rakstība
 b1:1486	At bowle • At spille bowling	P	kegler = ķegļi; tenpin bowling = bowling; Vikivārdnīca
 b1:1489	Fejeskarn	N	affald = atkritumi vispār; esošais vārds
 b1:1492	Kim • Spire	R	trūka „sprout”; mūsu vārdi, Vikivārdnīca
+b1:1501	At gispe • At stønne	2D	„pæse” nav ne COR, ne da_DK (norvēģu „pese” ietekme); stønne = pant, gispe = elpot saraustīti; COR, Vikivārdnīca
 b1:1512	Hæfteklamme • Klemme	R	trūka „staple”; mūsu vārdi, Vikivārdnīca
+b1:1530	Forsagt	2S	modløs = zaudējis drosmi (tāda pati glosa b1:1935 discouraged); faint-hearted = forsagt; COR, Vikivārdnīca (fainthearted)
+b1:1545	Knap • Stram	2D	nav segts „tight” (cieši pieguļošs); sparsom = trūcīgs, taupīgs; mūsu vārdi (stram = tight), COR.SEM (kropsnær)
 b1:1546	At klapre • At rasle	P!	smatre, knitre = sprakšķēt; rattle = klapre, rasle; rasle Vikivārdnīcā tikai kā rotaļlieta
 b1:1550	At rasle • At knitre	P!	lapu un papīra čaukstēšana = rasle; darbības vārda nozīme nav apstiprināta
 b1:1566	Kolonne (af biler, mennesker)	P	citādi vienāds ar b1:2661 Kolonne
@@ -436,16 +461,19 @@ b1:1960	Narkose • Bedøvelse	A	anaesthesia = arī bedøvelse; Vikivārdnīca, 
 b1:1971	At være tilbøjelig til • At have tendens til	P	hælde = slīpt, liet; mūsu vārdi, Vikivārdnīca (tendens)
 b1:1972	Tilbøjelighed	N	hældning = slīpums, NOZĪME to izslēdz; esošais vārds
 b1:1975	At irritere • At ærgre	P	kaitināt; citādi vienāds ar b1:2278; mūsu vārdi, Vikivārdnīca
+b1:1995	Vagttjeneste • Beredskab	2S	dežūrdienests ārpus darba laika = vagttjeneste; beredskab = gatavība, glābšanas dienesti kopumā (var palikt otrais); COR rakstība, Vikivārdnīca (beredskab)
 b1:1998	Ædru	N	fastende = tukšā dūšā; Vikivārdnīca
 b1:2001	Ubrugelig • Nytteløs	A	having no use = ubrugelig; Vikivārdnīca, DUBL
 b1:2013	Øde • Trist	R	trūka „dreary”; tom = tukšs; mūsu vārdi, Vikivārdnīca
 b1:2015	Åbenlys • Åbenbar	N	tilsyneladende = šķietams; mūsu vārdi, Vikivārdnīca
+b1:2025	At smøre • At oliere	2D	„olie” dāniski ir tikai lietvārds; darbības vārds ir oliere; COR
 b1:2027	Olympiske Lege • OL	P!	olympiade = arī četrgade, citu jomu olimpiāde; pārbaudīt lielos burtus normā
 b1:2052	Uheld	N	motorstop, punktering = auto avārijas (vācu Panne); Vikivārdnīca (mishap)
 b1:2055	Kampvogn • Tank	P	citādi vienāds ar b1:2838 Tank (tvertne); mūsu vārdi, Vikivārdnīca
 b1:2067	Pasta (blød masse)	P	lai nejauc ar makaroniem (NOZĪME: not pasta)
 b1:2074	Pelsfrakke • Pels	P	kažoks, ne kažokāda; Vikivārdnīca (fur coat)
 b1:2089	Fløjte • Pibe	R	trūka „pipe”; mūsu vārdi, Vikivārdnīca
+b1:2095	Ferskenskind	2S	persikam plānā, pūkainā miza = skind; skal = cieta čaula, biezāka miza; saliktenis COR nav, da_DK rakstība ir
 b1:2105	Prop	P	kork = materiāls; aizbāznis = prop; mūsu vārdi, Vikivārdnīca
 b1:2117	Planmæssigt • Efter planen	F	apstākļa vārds, tātad -t; da_DK
 b1:2118	Planlagt • Systematisk • Planmæssig	R	trūka „planned”, „systematic”; Vikivārdnīca
@@ -458,7 +486,9 @@ b1:2173	Folder • Brochure	P!	reklāmas lapiņa = folder; lietvārds folder vā
 b1:2189	Tyk røg • Os	P	biezi dūmi; citādi vienāds ar a2:1127 Røg; mūsu vārdi, Vikivārdnīca
 b1:2197	Sidegade • Tværgade	A	side street = sidegade; Vikivārdnīca
 b1:2222	At holde pause • At hvile	P	take a break = holde pause; mūsu vārdi (pause)
+b1:2232	Rygekupé	2D	compartment vilcienā = kupé; „rygeafdeling” COR nav, afdeling = nodaļa; COR: rygekupé
 b1:2233	At ryge (fisk, kød)	P	kūpināt; citādi vienāds ar a1:490 At ryge (smēķēt)
+b1:2244	I tide • Rettidigt	2S	in time = i tide (nav par vēlu); rettidig COR.SEM sinonīmi præcis, punktlig, ko NOZĪME izslēdz; Vikivārdnīca (i tide)
 b1:2253	Regnskyl • Skybrud	P	regnbyge = lietus brāzma; Vikivārdnīca (downpour, cloudburst)
 b1:2257	Region • Område	A	region = region; mūsu vārdi, Vikivārdnīca
 b1:2277	Ridning • Ridesport	A	jāšana vispār = ridning; Vikivārdnīca
@@ -477,6 +507,7 @@ b1:2359	Runde • Omgang	R	lap = omgang (mūsu vārdi); Kreds = cilvēku loks, i
 b1:2362	At plukke	N	rive op = uzplēst, izraut; putnam spalvas plukke
 b1:2364	Snabel	N	Snude = purns, ne ziloņa snuķis
 b1:2366	Stang • Kæp	P	Ris, Kvist = žagari, zariņš; meklet stang (rod), kæp (stick)
+b1:2367	Rutsjebane	2D	rakstības kļūda: normā ir tikai rutsjebane; „rutschebane” nav ne COR, ne da_DK; COR, meklet rutsjebane (slide)
 b1:2369	Såning	N!	Frø = sēkla; meklet tikai rakstība
 b1:2370	Objektiv • Saglig	R	trūka pirmā vārda (objective); mūsu vārdi objektiv
 b1:2373	Sagn • Legende	A	trūka „leģenda”; meklet legende
@@ -518,9 +549,11 @@ b1:2702	Danskvand • Mineralvand med brus	P	jābūt gāzētam; meklet danskvand
 b1:2712	Brod	N	Pig = dzelksnis, metāla smaile; meklet brod (sting, stinger)
 b1:2714	Bybane • Letbane	P	S-tog = Kopenhāgenas vilciens; W light rail: letbane
 b1:2717	Kostald	P	Stald = arī zirgu stallis; mūsu vārdi kostald = barn
+b1:2721	Folkeregister • Vielseskontor	2S	vielseskontor vien = tikai laulības (nav COR); folkeregister = iedzīvotāju reģistra iestāde, ir COR; precīzas dāņu atbilsmes nav, dzimšanu un nāvi Dānijā reģistrē citādi; nozīme bibliotēkā nav apstiprināta
 b1:2736	Lertøj	P!	Fajance = tikai glazēta fajansa; lertøj tikai rakstība
 b1:2742	Stjernebillede	P	Konstellation = izkārtojums, apstākļu sakritība; W constellation: stjernebillede
 b1:2746	Stewardesse • Steward	P	vīrietis vai sieviete; W flight attendant: steward
+b1:2747	Stik • Knivstik	2S	sting galvenokārt = adatas dūriens, šuve, durstošas sāpes; naža dūriens = stik, knivstik; COR.SEM stik (knivstik), meklet sting (stitch)
 b1:2753	Stilk • Skaft	R	trūka otrā vārda (handle); meklet skaft
 b1:2755	Pen • Kuglepen	P	Blyant = zīmulis; W pen: pen
 b1:2762	Stemning • Atmosfære	P!	Humør = cilvēka garastāvoklis; W atmosphere (mood): atmosfære; stemning ir da_DK
@@ -636,6 +669,7 @@ b2:36	At tale fra • At fraråde	N	aflede = novērst uzmanību, novadīt; tulko
 b2:41	Nedsættende	N	nedladende = augstprātīgi laipns; tulkojumi: derogatory = nedsættende
 b2:42	At ekspedere • At afsende	N!	affærdige = atraidīt; afsende: rakstība da_DK
 b2:59	At hugge af	N	afslå = noraidīt (vācu abschlagen)
+b2:61	At afskrække • At nedkøle hurtigt	2S	„bratkøle” nav ne COR, ne da_DK, ne vārdnīcā; nedkøle ir da_DK un visiem saprotams
 b2:62	Afskrift • Transskription	N	kopi = jebkura kopija; tulkojumi: transcript; rakstība transskription da_DK
 b2:65	Omvej • Smuttur	P	detour = apkārtceļš; tulkojumi: omvej
 b2:69	Styrt • Nedstyrtning	P	fald = jebkurš kritiens; vardi.tsv styrt = crash; nedstyrtning rakstība da_DK
@@ -656,6 +690,7 @@ b2:153	Ivrig	N	begærlig = alkatīgs; tulkojumi: eager = ivrig
 b2:161	Ydelse • Tilskud	N	medvirken = līdzdalība (vācu Beihilfe); vārdnīca: ydelse
 b2:162	Tilfældig • Underordnet	P	henkastet = nevērīgi izmests (vācu beiläufig); vārdnīca abiem
 b2:170	Ældre	P	pieklājīgi par vecu cilvēku; gammel ir parastais „vecs”; vārdnīca: ældre = elderly, more polite than gammel
+b2:180	At live op • At blive levende	2S	„livne” nav COR normā; „live op” = atdzīvoties; COR live
 b2:186	Betegnelse • Benævnelse	N	navngivning = vārda došana; tulkojumi: designation = betegnelse
 b2:196	At udnævne	N	kalde = saukt
 b2:200	Besætning • Besættelseshær	R!	trūka okupācijas karaspēka; rakstība da_DK
@@ -664,6 +699,7 @@ b2:211	Beholdning • Inventarliste	R!	trūka „inventory” (saraksts); rakst�
 b2:216	At bestråle	N	belyse = izgaismot
 b2:217	At bestride	N	afholde = segt izdevumus, rīkot (vācu bestreiten)
 b2:218	Forfærdet • Forvirret	R	trūka „bewildered”; vārdnīca: forvirre = confuse, bewilder
+b2:219	At være aktiv i • At deltage i	2S	angļu vārdos ir „in” (engage in • participate in), glosā prievārda trūkst; tāpat labots b2:77 un b2:401
 b2:226	At give orlov • At suspendere	P	suspend = atstādināt; vardi.tsv suspendere = atstādināt
 b2:233	Vanding • Kunstvanding	N	vandingsanlæg = apūdeņošanas iekārta; kunstvanding: rakstība da_DK
 b2:234	Jobansøgning	P	kandidatur = kandidatūra; vārdnīca: jobansøgning = job application
@@ -699,6 +735,7 @@ b2:484	At si • At gennembore	P!	slå/kæmpe sig igennem = izsisties; vārdnīc
 b2:488	Vissen • Mager	P	tør = sauss; vārdnīca: vissen = withered
 b2:491	Jetmotor	N	jetdrift = reaktīvā piedziņa; tulkojumi: jet engine = jetmotor
 b2:502	Ægteskabelig	N	ægte = īsts, laulībā dzimis; vārdnīca: marital
+b2:507	Ulønnet • Frivillig	2S	unpaid = ulønnet; frivillig = brīvprātīgs, tāpēc nevar būt pirmais; vārdnīca: ulønnet = unpaid (done without agreed payment)
 b2:516	Hyldest • Hædersbevisning	P	„hædring” rakstības sarakstā nav; vārdnīca: hyldest = homage, tribute
 b2:522	Flittig • Arbejdsom	P	ivrig = dedzīgs, eager; tulkojumi: diligent = arbejdsom
 b2:524	Egenhændigt	F	apstākļa vārds ar -t
@@ -725,6 +762,7 @@ b2:707	At ryste • At undergrave	R	trūka „undermine”; vārdnīca: undergra
 b2:715	At gribe på fersk gerning	P	fange = noķert; tulkojumi: in the act = på fersk gerning
 b2:723	Gevinst • Erhvervelse	P	erhverv = nodarbošanās; tulkojumi: gain = gevinst
 b2:738	Eksotisk plante • Eksotisk dyr	P	angļu exotic = augs vai dzīvnieks, ne cilvēks; vārdnīca: plante
+b2:754	Uagtsom • Skødesløs	2S	negligent (ar kaitējumu, arī juridiski) = uagtsom; sjusket = nekārtīgs, paviršs; vārdnīca: uagtsom = careless, not paying appropriate attention
 b2:759	Fejlagtigt • Ved en fejl	F	apstākļa vārds ar -t; vārdnīca: fejlagtigt = mistakenly
 b2:768	Indfatning • Version	P	fatning = spuldzes ietvere; tulkojumi: rim = indfatning
 b2:780	Lænker • Fodlænker	F	angļu vārds ir daudzskaitlī; vardi.tsv lænke, tulkojumi: fetter
@@ -740,6 +778,7 @@ b2:862	Efterspurgt	P	gængs = ierasts, izplatīts; tulkojumi: in demand = efters
 b2:873	Art	N	slægt = ģints, genre = žanrs; NOZĪME biological species
 b2:875	Bud • Krav	R	trūka „requirement”; vārdnīca: krav = requirement
 b2:877	Dæmpet • Dampet	R	trūka „steamed”; vārdnīca: dampe = process by exposing to steam
+b2:878	Kuvert (på bordet)	2S	kuvert parasti saprot kā aploksni; vārdnīca: envelope un place setting
 b2:880	At mindes	N	have til hensigt = būt nodomājušam (vācu gedenken)
 b2:895	Behørig • Tilhørende	R	trūka „belonging to”; vārdnīca: tilhørende
 b2:902	I godt humør	P	til mode = omā (neitrāli); vardi.tsv humør
@@ -748,6 +787,7 @@ b2:909	Elsker • Elskerinde	P	kæreste = draugs, draudzene; tulkojumi: lover
 b2:912	Ægtefælle	P	mand ir tikai vīrs; tulkojumi: spouse = ægtefælle
 b2:920	Hjertelig • Varmhjertet	P!	hyggelig = mājīgs; vārdnīca: hjertelig; varmhjertet rakstība da_DK
 b2:927	At være flov • At føle sig flov	P	skamme sig = kaunēties par vainu; vārdnīca: flov = embarrassed
+b2:934	At havne • At falde ud	2S	„komme” (nākt) ir lieks, „lykkes” = izdoties veiksmīgi, bet turn out = izvērsties (labi vai slikti) = falde ud; izteiciens vārdnīcā tieši nav
 b2:936	Lydløst • Støjfrit	F	apstākļa vārds ar -t; tulkojumi: soundlessly = lydløst
 b2:950	Endsige • For slet ikke at tale om	P	„for ikke at nævne” = kā arī; vārdnīca: endsige = let alone
 b2:953	Sår (fx mavesår)	P	byld = augonis; vārdnīca: mavesår = peptic ulcer
@@ -823,11 +863,13 @@ b2:1363	Regional bedøvelse • Regional anæstesi	P	reģionālā, ne „daļēj
 b2:1371	Ny udgave • Revideret udgave	R	trūka „revised”; Vikiv. revidere = revise
 b2:1380	At lægge ned • At nedlægge arbejdet	R	trūka „stop work”; mūsu vārds nedlægge
 b2:1381	Nedbør	N	sediment = nogulsnes; Vikiv. nedbør = precipitation
+b2:1382	Nederdrægtighed • Gemenhed	2S	„lumskhed” nav ne COR, ne da_DK (COR ir tikai lumskeri = viltus, ne zemiskums); gemenhed COR sb. fk., Vikiv. = meanness, nastiness
 b2:1385	At standardisere	P	normere = noteikt normu; rakstība da_DK
 b2:1387	Undtagelsestilstand • Nødsituation	P	oficiāli izsludināts stāvoklis pirmais; Vikiv. = state of emergency
 b2:1388	Selvforsvar • Nødværge	A	pašaizsardzība (DUBL); Vikiv. selvforsvar = self-defense
 b2:1389	Effektivitet • Nyttevirkning • Virkningsgrad	P	galvenā nozīme trūka; Vikiv. effektivitet = efficiency
 b2:1396	At overvåge • At skygge	P	novērot ilgstoši; Vikiv. overvåge = surveil
+b2:1412	Organudtagning	2S	orgāna izņemšanu transplantācijai dāniski parasti sauc „organudtagning”, „organfjernelse” ir jebkura orgāna izoperēšana; organudtagning rakstība da_DK, organfjernelse nav COR; nozīmei avota nav (valodas zināšanas)
 b2:1416	Østerlandsk • Orientalsk	P!	Austrumzemju; østerlandsk tikai rakstība
 b2:1417	At lokalisere præcist • At fastslå præcist	P	precīzi noteikt vietu vai cēloni, ne tikai uztvert virzienu; Vikiv. fastslå = pinpoint
 b2:1423	Palmesøndag	P	svētku nosaukums, ne „svētdiena pirms Lieldienām”; Vikiv. palmesøndag = Palm Sunday
@@ -839,7 +881,7 @@ b2:1449	Fornærmet • Indigneret	R	trūka „sašutis”; Vikiv. indigneret = i
 b2:1459	Farce	N	løjer = joki, jautrība
 b2:1463	Kortfattet • Koncis	P	īss un skaidrs; Vikiv. koncis = succinct
 b2:1478	At kvalificere sig • At kvalificere	A	trūka „kvalificēties”; Vikiv. kvalificere = qualify
-b2:1481	Skråt over for	P	slīpi iepretī, ne tieši; mūsu vārds skråt
+b2:1481	Skråt overfor	2S	adverbs bez papildinājuma rakstāms kopā; „over for” ir prievārds ar papildinājumu; COR: overfor præp, adv; Vikiv. overfor adv = opposite
 b2:1488	Raffineret • Forfinet	N	udspekuleret = viltīgs; Vikiv. forfinet = refined
 b2:1491	Ru • Ujævn • Hæs	R	trūka „aizsmacis”; barsk = skarbs; Vikiv. ujævn = rough, hæs = hoarse
 b2:1493	Rumflyvning	N	„starpplanētu” lieks
@@ -856,6 +898,7 @@ b2:1600	Andragende • Petition	P	bønskrift novecojis; Vikiv. abi = petition
 b2:1606	Beskyttelsesmaling	P!	krāsa kā viela, ne maskēšanās krāsa; tikai rakstība
 b2:1608	Forsvarsløs • Værgeløs	P	ubeskyttet = nenosargāts; Vikiv. abi = defenceless
 b2:1610	Sværm • Stime	R	zivju bars = stime (Vikiv.)
+b2:1615	Hængebane	2S	svævebane parasti = gaisa trošu ceļš (Vikiv. cable car; COR.SEM blakus gondol, lift), vajag vilcienu, kas karājas zem sliedes = hængebane; hængebane rakstība da_DK, nozīmei avota nav
 b2:1629	Selvværd • Selvagtelse	P	selvbevidsthed = pašapziņa, selvtillid = pašpaļāvība; Vikiv. selvværd = self-esteem
 b2:1635	Senat	N	akademisk råd šeit lieks
 b2:1641	At sive	N	dryppe = pilēt; Vikiv. sive
@@ -889,6 +932,7 @@ b2:1819	Ubevidst • Instinktiv	N	utilsigtet = netīšs
 b2:1825	Narrestreger	N	sludder = muļķības; ugagn nav rakstības vārdnīcā; Vikiv. narrestreger = mischievous play
 b2:1827	Ulige (om tal)	N	skæv = līks; Vikiv. ulige = odd (2n+1)
 b2:1836	Solnedgang • Undergang	R	trūka saulrieta; forlis = kuģa bojāeja; Vikiv. solnedgang = sunset
+b2:1838	Underholdsbidrag • Underhold	2S	domāta nauda bijušajam laulātajam vai bērniem; mūsu vārds underholdsbidrag = maintenance, COR.SEM: beløb, hustrubidrag; underhold un forsørgelse ir plašāks (uzturēšana, apgāde)
 b2:1841	Underlag • Dokument	R	dokumentation = dokumentācija; Vikiv. underlag
 b2:1845	Insinuation • Antydning	P	bagvaskelse = nomelnošana; Vikiv. abi = innuendo, insinuation
 b2:1847	At nedsænke • At dykke ned	P!	„gå under jorden” = slēpties; nedsænke tikai rakstība
@@ -960,6 +1004,7 @@ b2:2427	At skaffe (penge) • At indsamle (penge)	P	bez precizējuma = sagādāt
 b2:2432	At udlevere (en forbryder)	P	bez precizējuma = izsniegt; precizēts kā LV; esošais vārds
 b2:2440	Blidt • Forsigtigt	P	sagte = klusi; gently = maigi, saudzīgi; vardi.tsv blidt, forsigtigt
 b2:2454	At deltage • At være med • At spille med	P	ne tikai spēlēt līdzi, arī piedalīties; vardi.tsv deltage
+b2:2473	Shuttlebus	2S	„shuttle” viens pats COR un da_DK sarakstā nav; „shuttlebus” ir normā un skaidri nosauc maršruta transportu; COR
 b2:2478	At holde væk • At holde sig væk	P	trūka „turēties pa gabalu”; esošais vārds, atgriezeniskā forma
 b2:2513	Enkeltstående	P	enestående = unikāls, izcils; one-off = vienreizējs gadījums; Vikivārdnīca enkeltstående (isolated, single)
 b2:2532	Hvori	P!	hvorved = ar ko (whereby); in which = kurā; apstiprināta tikai rakstība
@@ -968,6 +1013,8 @@ b2:2584	Gedebuk	P	buk = arī stirnāzis; billy goat = āzis; Vikivārdnīca gede
 b2:2601	Fremtrædende • Fornem	P	trūka „ievērojams”; Vikivārdnīca fremtrædende (distinguished)
 b2:2605	At slippe billigt	P	slippe viens pats = palaist vaļā, izbēgt; get off lightly = tikt cauri sveikā; izteiciens no zināmiem vārdiem
 b2:2631	At træde tilbage • At træde et skridt tilbage	P	træde af = atkāpties no amata; te solis atpakaļ
+b2:2632	At lade som om • At foregive	2S	parastais „izlikties, it kā …” ir „lade som om”; foregive ir pareizs, bet grāmatisks; vardi.tsv lade som om (pretend)
+b2:2643	At du • At være egnet	2D	rakstība: darbības vārda „duge” normā nav (COR „duge” ir tikai lietvārda „dug” daudzskaitlis); derēt = du (dur, duede); otrs variants, lai nesajauktu ar vietniekvārdu „du”; COR du vb.inf, Vikivārdnīca du (be good, be fit)
 b2:2650	Råben	P	skrigen = spiegšana; shouting = kliegšana; Vikivārdnīca råben (yelling)
 b2:2670	At klare sig	P	gå viens pats = iet; fare = klāties; vardi.tsv klare sig
 b2:2701	Hovedvej • Landevej	P	motorvej = autobānis (motorway); vardi.tsv hovedvej, Vikivārdnīca landevej (main road)
@@ -1015,6 +1062,7 @@ c1:250	Tysk statsborger	P	vesttysker = rietumvācietis; vardi.tsv statsborger
 c1:255	Varig • Vedvarende	N	holdbar = izturīgs (durable); vardi.tsv vedvarende
 c1:256	At dukke uventet op • At komme i vejen	P	komme imellem = nostāties starpā; te negaidīti gadīties; Vikivārdnīca dukke op
 c1:260	Formueforbrydelse • Ejendomsforbrydelse	P!	bija „īpašuma tiesību aizskārums”; te noziegums; apstiprināta tikai rakstība
+c1:268	Egnet til militærtjeneste	2S	„velegnet” = ļoti piemērots; „derīgs” dienestam = egnet; vardi.tsv un Vikivārdnīca egnet (suitable)
 c1:277	Respektabel • Hæderlig	N	ærefuld = godpilns (honourable); Vikivārdnīca respektabel
 c1:279	Registreret • Anbefalet (om et brev)	P	indskrevet = uzņemts skolā, ierakstīts; anbefalet bez piebildes = ieteikts; vardi.tsv registrere
 c1:282	Indskud • Depositum • Bilag (i et brev)	R	trūka „enclosure”; Vikivārdnīca bilag (enclosure)
@@ -1039,6 +1087,7 @@ c1:503	Mut • Gnaven	N	irriteret = nokaitināts; Vikivārdnīca mut (sullen)
 c1:522	Aflåst • Reserveret	P!	lukket = aizvērts, slēgts; locked = aizslēgts; aflåst: apstiprināta tikai rakstība
 c1:537	Folkehøring • Offentlig høring	N!	folkeafstemning = referendums (c1:536); folkehøring: apstiprināta tikai rakstība
 c1:544	Virkelig • Sandelig	F	sand = īpašības vārds, te apstākļa vārds; Vikivārdnīca sandelig (truly)
+c1:559	At henføre til • At henvise til	2S	„henføre” prasa „til” (attiecināt uz), otrajā variantā „til” jau ir; valodas zināšanas, avotā atsevišķi nav pārbaudīts
 c1:561	At insinuere • At antyde	P	„piedēvēt bez pamata” = vācu unterstellen; Vikivārdnīca antyde (imply)
 c1:568	Sjap	N	mudder = dubļi; te kūstošs sniegs; esošais vārds
 c2:0	Upartiskhed • Neutralitet	P	objektivitet = objectivity; Vikivārdnīca upartiskhed (impartiality)
@@ -1046,6 +1095,8 @@ c2:19	At underrette • At give besked	P	meddele = paziņot ko; notify = inform�
 c2:32	Lønseddel	P!	lønberegning = algas aprēķināšana; payslip = algas lapiņa; apstiprināta tikai rakstība
 c2:36	Administrerende direktør • Virksomhedsleder	P!	managing director = konkrēts amats; savienojums avotā nav apstiprināts
 c2:42	Strengeinstrument	P	strygeinstrument = tikai lociņinstruments; Vikivārdnīca strengeinstrument (string instrument)
+c2:59	Skøjteklinge	2S	domāts metāla asmens = klinge; „skinne” = sliede; COR nav neviena no abiem, da_DK rakstība ir abiem
+c2:81	Handicapkort	2S	karte, ne tikai apliecinājums (bevis); da_DK rakstība ir, COR nav neviena; oficiālais nosaukums vietējos avotos nav apstiprināts
 c2:91	Fotojournalist • Pressefotograf	P!	„fotokorrespondent” ir kalks; apstiprināta tikai rakstība
 c2:115	Snackbar • Buffet	P!	buffet galvenokārt = zviedru galds; apstiprināta tikai rakstība
 c2:173	Produktivitet • Kapacitet	R!	trūka „productivity” (ražīgums), ydeevne = capacity; produktivitet: apstiprināta tikai rakstība
