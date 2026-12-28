@@ -1,0 +1,5985 @@
+[
+ {
+  "id": "a1:542",
+  "infinitive": {
+   "en": "be",
+   "lv": "būt"
+  },
+  "present": {
+   "en": "I am · he is",
+   "lv": "es esmu · viņš ir"
+  },
+  "continuous": {
+   "en": "he is being",
+   "lv": "viņš pašlaik ir"
+  },
+  "past": {
+   "en": "he was",
+   "lv": "viņš bija"
+  },
+  "perfect": {
+   "en": "he has been",
+   "lv": "viņš ir bijis"
+  },
+  "future": {
+   "en": "he will be",
+   "lv": "viņš būs"
+  },
+  "participle": {
+   "en": "been",
+   "lv": "bijis"
+  }
+ },
+ {
+  "id": "a1:261",
+  "infinitive": {
+   "en": "have",
+   "lv": "būt (izsaka piederību)"
+  },
+  "present": {
+   "en": "I have · he has",
+   "lv": "man ir · viņam ir"
+  },
+  "continuous": {
+   "en": "he is having",
+   "lv": "viņam pašlaik ir"
+  },
+  "past": {
+   "en": "he had",
+   "lv": "viņam bija"
+  },
+  "perfect": {
+   "en": "he has had",
+   "lv": "viņam ir bijis"
+  },
+  "future": {
+   "en": "he will have",
+   "lv": "viņam būs"
+  },
+  "participle": {
+   "en": "had",
+   "lv": "bijis"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "do",
+   "lv": "darīt"
+  },
+  "present": {
+   "en": "I do · he does",
+   "lv": "es daru · viņš dara"
+  },
+  "continuous": {
+   "en": "he is doing",
+   "lv": "viņš pašlaik dara"
+  },
+  "past": {
+   "en": "he did",
+   "lv": "viņš darīja"
+  },
+  "perfect": {
+   "en": "he has done",
+   "lv": "viņš ir darījis"
+  },
+  "future": {
+   "en": "he will do",
+   "lv": "viņš darīs"
+  },
+  "participle": {
+   "en": "done",
+   "lv": "darīts"
+  }
+ },
+ {
+  "id": "a1:319",
+  "infinitive": {
+   "en": "can",
+   "lv": "varēt • prast"
+  },
+  "present": {
+   "en": "I can · he can",
+   "lv": "es varu · viņš var"
+  },
+  "continuous": {
+   "en": "",
+   "lv": ""
+  },
+  "past": {
+   "en": "he could",
+   "lv": "viņš varēja"
+  },
+  "perfect": {
+   "en": "he has been able to",
+   "lv": "viņš ir varējis"
+  },
+  "future": {
+   "en": "he will be able to",
+   "lv": "viņš varēs"
+  },
+  "participle": {
+   "en": "",
+   "lv": ""
+  }
+ },
+ {
+  "id": "a1:423",
+  "infinitive": {
+   "en": "must",
+   "lv": "vajadzēt (man jā…)"
+  },
+  "present": {
+   "en": "I must · he must",
+   "lv": "man jā… · viņam jā…"
+  },
+  "continuous": {
+   "en": "",
+   "lv": ""
+  },
+  "past": {
+   "en": "he had to",
+   "lv": "viņam bija jā…"
+  },
+  "perfect": {
+   "en": "he has had to",
+   "lv": "viņam ir bijis jā…"
+  },
+  "future": {
+   "en": "he will have to",
+   "lv": "viņam būs jā…"
+  },
+  "participle": {
+   "en": "",
+   "lv": ""
+  }
+ },
+ {
+  "id": "a1:564",
+  "infinitive": {
+   "en": "should",
+   "lv": "vajadzētu"
+  },
+  "present": {
+   "en": "I should · he should",
+   "lv": "man vajadzētu · viņam vajadzētu"
+  },
+  "continuous": {
+   "en": "",
+   "lv": ""
+  },
+  "past": {
+   "en": "he should have (+ participle)",
+   "lv": "viņam būtu vajadzējis (+ nenoteiksme)"
+  },
+  "perfect": {
+   "en": "",
+   "lv": ""
+  },
+  "future": {
+   "en": "",
+   "lv": ""
+  },
+  "participle": {
+   "en": "",
+   "lv": ""
+  }
+ },
+ {
+  "id": "a2:125",
+  "infinitive": {
+   "en": "arise",
+   "lv": "rasties"
+  },
+  "present": {
+   "en": "it arises",
+   "lv": "tas rodas"
+  },
+  "continuous": {
+   "en": "it is arising",
+   "lv": "tas pašlaik rodas"
+  },
+  "past": {
+   "en": "it arose",
+   "lv": "tas radās"
+  },
+  "perfect": {
+   "en": "it has arisen",
+   "lv": "tas ir radies"
+  },
+  "future": {
+   "en": "it will arise",
+   "lv": "tas radīsies"
+  },
+  "participle": {
+   "en": "arisen",
+   "lv": "radies"
+  }
+ },
+ {
+  "id": "b2:717",
+  "infinitive": {
+   "en": "bear",
+   "lv": "paciest • panest"
+  },
+  "present": {
+   "en": "I bear · he bears",
+   "lv": "es paciešu · viņš pacieš"
+  },
+  "continuous": {
+   "en": "he is bearing",
+   "lv": "viņš pašlaik pacieš"
+  },
+  "past": {
+   "en": "he bore",
+   "lv": "viņš pacieta"
+  },
+  "perfect": {
+   "en": "he has borne",
+   "lv": "viņš ir pacietis"
+  },
+  "future": {
+   "en": "he will bear",
+   "lv": "viņš pacietīs"
+  },
+  "participle": {
+   "en": "borne",
+   "lv": "paciests"
+  }
+ },
+ {
+  "id": "b1:2178",
+  "infinitive": {
+   "en": "beat",
+   "lv": "sist"
+  },
+  "present": {
+   "en": "I beat · he beats",
+   "lv": "es situ · viņš sit"
+  },
+  "continuous": {
+   "en": "he is beating",
+   "lv": "viņš pašlaik sit"
+  },
+  "past": {
+   "en": "he beat",
+   "lv": "viņš sita"
+  },
+  "perfect": {
+   "en": "he has beaten",
+   "lv": "viņš ir sitis"
+  },
+  "future": {
+   "en": "he will beat",
+   "lv": "viņš sitīs"
+  },
+  "participle": {
+   "en": "beaten",
+   "lv": "sists"
+  }
+ },
+ {
+  "id": "a1:657",
+  "infinitive": {
+   "en": "become",
+   "lv": "kļūt"
+  },
+  "present": {
+   "en": "I become · he becomes",
+   "lv": "es kļūstu · viņš kļūst"
+  },
+  "continuous": {
+   "en": "he is becoming",
+   "lv": "viņš pašlaik kļūst"
+  },
+  "past": {
+   "en": "he became",
+   "lv": "viņš kļuva"
+  },
+  "perfect": {
+   "en": "he has become",
+   "lv": "viņš ir kļuvis"
+  },
+  "future": {
+   "en": "he will become",
+   "lv": "viņš kļūs"
+  },
+  "participle": {
+   "en": "become",
+   "lv": "kļuvis"
+  }
+ },
+ {
+  "id": "a1:77",
+  "infinitive": {
+   "en": "begin",
+   "lv": "sākt"
+  },
+  "present": {
+   "en": "I begin · he begins",
+   "lv": "es sāku · viņš sāk"
+  },
+  "continuous": {
+   "en": "he is beginning",
+   "lv": "viņš pašlaik sāk"
+  },
+  "past": {
+   "en": "he began",
+   "lv": "viņš sāka"
+  },
+  "perfect": {
+   "en": "he has begun",
+   "lv": "viņš ir sācis"
+  },
+  "future": {
+   "en": "he will begin",
+   "lv": "viņš sāks"
+  },
+  "participle": {
+   "en": "begun",
+   "lv": "sākts"
+  }
+ },
+ {
+  "id": "b1:440",
+  "infinitive": {
+   "en": "bend",
+   "lv": "locīt • liekt"
+  },
+  "present": {
+   "en": "I bend · he bends",
+   "lv": "es loku · viņš loka"
+  },
+  "continuous": {
+   "en": "he is bending",
+   "lv": "viņš pašlaik loka"
+  },
+  "past": {
+   "en": "he bent",
+   "lv": "viņš locīja"
+  },
+  "perfect": {
+   "en": "he has bent",
+   "lv": "viņš ir locījis"
+  },
+  "future": {
+   "en": "he will bend",
+   "lv": "viņš locīs"
+  },
+  "participle": {
+   "en": "bent",
+   "lv": "locīts"
+  }
+ },
+ {
+  "id": "b1:3246",
+  "infinitive": {
+   "en": "bet",
+   "lv": "slēgt derības"
+  },
+  "present": {
+   "en": "I bet · he bets",
+   "lv": "es slēdzu derības · viņš slēdz derības"
+  },
+  "continuous": {
+   "en": "he is betting",
+   "lv": "viņš pašlaik slēdz derības"
+  },
+  "past": {
+   "en": "he bet",
+   "lv": "viņš slēdza derības"
+  },
+  "perfect": {
+   "en": "he has bet",
+   "lv": "viņš ir slēdzis derības"
+  },
+  "future": {
+   "en": "he will bet",
+   "lv": "viņš slēgs derības"
+  },
+  "participle": {
+   "en": "bet",
+   "lv": "slēdzis derības"
+  }
+ },
+ {
+  "id": "b2:2381",
+  "infinitive": {
+   "en": "bind",
+   "lv": "sasiet"
+  },
+  "present": {
+   "en": "I bind · he binds",
+   "lv": "es sasienu · viņš sasien"
+  },
+  "continuous": {
+   "en": "he is binding",
+   "lv": "viņš pašlaik sasien"
+  },
+  "past": {
+   "en": "he bound",
+   "lv": "viņš sasēja"
+  },
+  "perfect": {
+   "en": "he has bound",
+   "lv": "viņš ir sasējis"
+  },
+  "future": {
+   "en": "he will bind",
+   "lv": "viņš sasies"
+  },
+  "participle": {
+   "en": "bound",
+   "lv": "sasiets"
+  }
+ },
+ {
+  "id": "a2:223",
+  "infinitive": {
+   "en": "bite",
+   "lv": "kost • iekost"
+  },
+  "present": {
+   "en": "I bite · he bites",
+   "lv": "es kožu · viņš kož"
+  },
+  "continuous": {
+   "en": "he is biting",
+   "lv": "viņš pašlaik kož"
+  },
+  "past": {
+   "en": "he bit",
+   "lv": "viņš koda"
+  },
+  "perfect": {
+   "en": "he has bitten",
+   "lv": "viņš ir kodis"
+  },
+  "future": {
+   "en": "he will bite",
+   "lv": "viņš kodīs"
+  },
+  "participle": {
+   "en": "bitten",
+   "lv": "kosts"
+  }
+ },
+ {
+  "id": "a2:271",
+  "infinitive": {
+   "en": "bleed",
+   "lv": "asiņot"
+  },
+  "present": {
+   "en": "I bleed · he bleeds",
+   "lv": "es asiņoju · viņš asiņo"
+  },
+  "continuous": {
+   "en": "he is bleeding",
+   "lv": "viņš pašlaik asiņo"
+  },
+  "past": {
+   "en": "he bled",
+   "lv": "viņš asiņoja"
+  },
+  "perfect": {
+   "en": "he has bled",
+   "lv": "viņš ir asiņojis"
+  },
+  "future": {
+   "en": "he will bleed",
+   "lv": "viņš asiņos"
+  },
+  "participle": {
+   "en": "bled",
+   "lv": "asiņojis"
+  }
+ },
+ {
+  "id": "a2:259",
+  "infinitive": {
+   "en": "blow",
+   "lv": "pūst"
+  },
+  "present": {
+   "en": "I blow · he blows",
+   "lv": "es pūšu · viņš pūš"
+  },
+  "continuous": {
+   "en": "he is blowing",
+   "lv": "viņš pašlaik pūš"
+  },
+  "past": {
+   "en": "he blew",
+   "lv": "viņš pūta"
+  },
+  "perfect": {
+   "en": "he has blown",
+   "lv": "viņš ir pūtis"
+  },
+  "future": {
+   "en": "he will blow",
+   "lv": "viņš pūtīs"
+  },
+  "participle": {
+   "en": "blown",
+   "lv": "pūsts"
+  }
+ },
+ {
+  "id": "a2:763",
+  "infinitive": {
+   "en": "break",
+   "lv": "salauzt • salūzt"
+  },
+  "present": {
+   "en": "I break · he breaks",
+   "lv": "es salaužu · viņš salauž"
+  },
+  "continuous": {
+   "en": "he is breaking",
+   "lv": "viņš pašlaik salauž"
+  },
+  "past": {
+   "en": "he broke",
+   "lv": "viņš salauza"
+  },
+  "perfect": {
+   "en": "he has broken",
+   "lv": "viņš ir salauzis"
+  },
+  "future": {
+   "en": "he will break",
+   "lv": "viņš salauzīs"
+  },
+  "participle": {
+   "en": "broken",
+   "lv": "salauzts"
+  }
+ },
+ {
+  "id": "b2:1921",
+  "infinitive": {
+   "en": "breed",
+   "lv": "vairoties • audzēt (dzīvniekus)"
+  },
+  "present": {
+   "en": "I breed · he breeds",
+   "lv": "es vairojos · viņš vairojas"
+  },
+  "continuous": {
+   "en": "he is breeding",
+   "lv": "viņš pašlaik vairojas"
+  },
+  "past": {
+   "en": "he bred",
+   "lv": "viņš vairojās"
+  },
+  "perfect": {
+   "en": "he has bred",
+   "lv": "viņš ir vairojies"
+  },
+  "future": {
+   "en": "he will breed",
+   "lv": "viņš vairosies"
+  },
+  "participle": {
+   "en": "bred",
+   "lv": "vairojies"
+  }
+ },
+ {
+  "id": "a1:111",
+  "infinitive": {
+   "en": "bring",
+   "lv": "atnest"
+  },
+  "present": {
+   "en": "I bring · he brings",
+   "lv": "es atnesu · viņš atnes"
+  },
+  "continuous": {
+   "en": "he is bringing",
+   "lv": "viņš pašlaik atnes"
+  },
+  "past": {
+   "en": "he brought",
+   "lv": "viņš atnesa"
+  },
+  "perfect": {
+   "en": "he has brought",
+   "lv": "viņš ir atnesis"
+  },
+  "future": {
+   "en": "he will bring",
+   "lv": "viņš atnesīs"
+  },
+  "participle": {
+   "en": "brought",
+   "lv": "atnests"
+  }
+ },
+ {
+  "id": "a2:206",
+  "infinitive": {
+   "en": "build",
+   "lv": "būvēt • celt"
+  },
+  "present": {
+   "en": "I build · he builds",
+   "lv": "es būvēju · viņš būvē"
+  },
+  "continuous": {
+   "en": "he is building",
+   "lv": "viņš pašlaik būvē"
+  },
+  "past": {
+   "en": "he built",
+   "lv": "viņš būvēja"
+  },
+  "perfect": {
+   "en": "he has built",
+   "lv": "viņš ir būvējis"
+  },
+  "future": {
+   "en": "he will build",
+   "lv": "viņš būvēs"
+  },
+  "participle": {
+   "en": "built",
+   "lv": "būvēts"
+  }
+ },
+ {
+  "id": "a2:289",
+  "infinitive": {
+   "en": "burn",
+   "lv": "degt"
+  },
+  "present": {
+   "en": "I burn · he burns",
+   "lv": "es degu · viņš deg"
+  },
+  "continuous": {
+   "en": "he is burning",
+   "lv": "viņš pašlaik deg"
+  },
+  "past": {
+   "en": "he burnt / burned",
+   "lv": "viņš dega"
+  },
+  "perfect": {
+   "en": "he has burnt / burned",
+   "lv": "viņš ir dedzis"
+  },
+  "future": {
+   "en": "he will burn",
+   "lv": "viņš degs"
+  },
+  "participle": {
+   "en": "burnt / burned",
+   "lv": "dedzis"
+  }
+ },
+ {
+  "id": "b1:2122",
+  "infinitive": {
+   "en": "burst",
+   "lv": "pārsprāgt"
+  },
+  "present": {
+   "en": "it bursts",
+   "lv": "tas pārsprāgst"
+  },
+  "continuous": {
+   "en": "it is bursting",
+   "lv": "tas pašlaik pārsprāgst"
+  },
+  "past": {
+   "en": "it burst",
+   "lv": "tas pārsprāga"
+  },
+  "perfect": {
+   "en": "it has burst",
+   "lv": "tas ir pārsprādzis"
+  },
+  "future": {
+   "en": "it will burst",
+   "lv": "tas pārsprāgs"
+  },
+  "participle": {
+   "en": "burst",
+   "lv": "pārsprādzis"
+  }
+ },
+ {
+  "id": "a1:307",
+  "infinitive": {
+   "en": "buy",
+   "lv": "pirkt"
+  },
+  "present": {
+   "en": "I buy · he buys",
+   "lv": "es pērku · viņš pērk"
+  },
+  "continuous": {
+   "en": "he is buying",
+   "lv": "viņš pašlaik pērk"
+  },
+  "past": {
+   "en": "he bought",
+   "lv": "viņš pirka"
+  },
+  "perfect": {
+   "en": "he has bought",
+   "lv": "viņš ir pircis"
+  },
+  "future": {
+   "en": "he will buy",
+   "lv": "viņš pirks"
+  },
+  "participle": {
+   "en": "bought",
+   "lv": "pirkts"
+  }
+ },
+ {
+  "id": "a2:460",
+  "infinitive": {
+   "en": "catch",
+   "lv": "ķert • noķert"
+  },
+  "present": {
+   "en": "I catch · he catches",
+   "lv": "es ķeru · viņš ķer"
+  },
+  "continuous": {
+   "en": "he is catching",
+   "lv": "viņš pašlaik ķer"
+  },
+  "past": {
+   "en": "he caught",
+   "lv": "viņš ķēra"
+  },
+  "perfect": {
+   "en": "he has caught",
+   "lv": "viņš ir ķēris"
+  },
+  "future": {
+   "en": "he will catch",
+   "lv": "viņš ķers"
+  },
+  "participle": {
+   "en": "caught",
+   "lv": "ķerts"
+  }
+ },
+ {
+  "id": "a2:1549",
+  "infinitive": {
+   "en": "choose",
+   "lv": "izvēlēties"
+  },
+  "present": {
+   "en": "I choose · he chooses",
+   "lv": "es izvēlos · viņš izvēlas"
+  },
+  "continuous": {
+   "en": "he is choosing",
+   "lv": "viņš pašlaik izvēlas"
+  },
+  "past": {
+   "en": "he chose",
+   "lv": "viņš izvēlējās"
+  },
+  "perfect": {
+   "en": "he has chosen",
+   "lv": "viņš ir izvēlējies"
+  },
+  "future": {
+   "en": "he will choose",
+   "lv": "viņš izvēlēsies"
+  },
+  "participle": {
+   "en": "chosen",
+   "lv": "izvēlēts"
+  }
+ },
+ {
+  "id": "b2:2697",
+  "infinitive": {
+   "en": "cling",
+   "lv": "pieķerties • cieši turēties"
+  },
+  "present": {
+   "en": "I cling · he clings",
+   "lv": "es pieķeros · viņš pieķeras"
+  },
+  "continuous": {
+   "en": "he is clinging",
+   "lv": "viņš pašlaik pieķeras"
+  },
+  "past": {
+   "en": "he clung",
+   "lv": "viņš pieķērās"
+  },
+  "perfect": {
+   "en": "he has clung",
+   "lv": "viņš ir pieķēries"
+  },
+  "future": {
+   "en": "he will cling",
+   "lv": "viņš pieķersies"
+  },
+  "participle": {
+   "en": "clung",
+   "lv": "pieķēries"
+  }
+ },
+ {
+  "id": "a1:318",
+  "infinitive": {
+   "en": "come",
+   "lv": "nākt"
+  },
+  "present": {
+   "en": "I come · he comes",
+   "lv": "es nāku · viņš nāk"
+  },
+  "continuous": {
+   "en": "he is coming",
+   "lv": "viņš pašlaik nāk"
+  },
+  "past": {
+   "en": "he came",
+   "lv": "viņš nāca"
+  },
+  "perfect": {
+   "en": "he has come",
+   "lv": "viņš ir nācis"
+  },
+  "future": {
+   "en": "he will come",
+   "lv": "viņš nāks"
+  },
+  "participle": {
+   "en": "come",
+   "lv": "nācis"
+  }
+ },
+ {
+  "id": "a1:320",
+  "infinitive": {
+   "en": "cost",
+   "lv": "maksāt"
+  },
+  "present": {
+   "en": "it costs",
+   "lv": "tas maksā"
+  },
+  "continuous": {
+   "en": "",
+   "lv": ""
+  },
+  "past": {
+   "en": "it cost",
+   "lv": "tas maksāja"
+  },
+  "perfect": {
+   "en": "it has cost",
+   "lv": "tas ir maksājis"
+  },
+  "future": {
+   "en": "it will cost",
+   "lv": "tas maksās"
+  },
+  "participle": {
+   "en": "cost",
+   "lv": "maksājis"
+  }
+ },
+ {
+  "id": "a2:1241",
+  "infinitive": {
+   "en": "cut",
+   "lv": "griezt"
+  },
+  "present": {
+   "en": "I cut · he cuts",
+   "lv": "es griežu · viņš griež"
+  },
+  "continuous": {
+   "en": "he is cutting",
+   "lv": "viņš pašlaik griež"
+  },
+  "past": {
+   "en": "he cut",
+   "lv": "viņš grieza"
+  },
+  "perfect": {
+   "en": "he has cut",
+   "lv": "viņš ir griezis"
+  },
+  "future": {
+   "en": "he will cut",
+   "lv": "viņš griezīs"
+  },
+  "participle": {
+   "en": "cut",
+   "lv": "griezts"
+  }
+ },
+ {
+  "id": "a2:600",
+  "infinitive": {
+   "en": "dig",
+   "lv": "rakt"
+  },
+  "present": {
+   "en": "I dig · he digs",
+   "lv": "es roku · viņš rok"
+  },
+  "continuous": {
+   "en": "he is digging",
+   "lv": "viņš pašlaik rok"
+  },
+  "past": {
+   "en": "he dug",
+   "lv": "viņš raka"
+  },
+  "perfect": {
+   "en": "he has dug",
+   "lv": "viņš ir racis"
+  },
+  "future": {
+   "en": "he will dig",
+   "lv": "viņš raks"
+  },
+  "participle": {
+   "en": "dug",
+   "lv": "rakts"
+  }
+ },
+ {
+  "id": "b1:2857",
+  "infinitive": {
+   "en": "dive",
+   "lv": "nirt"
+  },
+  "present": {
+   "en": "I dive · he dives",
+   "lv": "es nirstu · viņš nirst"
+  },
+  "continuous": {
+   "en": "he is diving",
+   "lv": "viņš pašlaik nirst"
+  },
+  "past": {
+   "en": "he dived",
+   "lv": "viņš nira"
+  },
+  "perfect": {
+   "en": "he has dived",
+   "lv": "viņš ir niris"
+  },
+  "future": {
+   "en": "he will dive",
+   "lv": "viņš nirs"
+  },
+  "participle": {
+   "en": "dived",
+   "lv": "niris"
+  }
+ },
+ {
+  "id": "a2:1595",
+  "infinitive": {
+   "en": "draw",
+   "lv": "zīmēt"
+  },
+  "present": {
+   "en": "I draw · he draws",
+   "lv": "es zīmēju · viņš zīmē"
+  },
+  "continuous": {
+   "en": "he is drawing",
+   "lv": "viņš pašlaik zīmē"
+  },
+  "past": {
+   "en": "he drew",
+   "lv": "viņš zīmēja"
+  },
+  "perfect": {
+   "en": "he has drawn",
+   "lv": "viņš ir zīmējis"
+  },
+  "future": {
+   "en": "he will draw",
+   "lv": "viņš zīmēs"
+  },
+  "participle": {
+   "en": "drawn",
+   "lv": "zīmēts"
+  }
+ },
+ {
+  "id": "a2:1465",
+  "infinitive": {
+   "en": "dream",
+   "lv": "sapņot"
+  },
+  "present": {
+   "en": "I dream · he dreams",
+   "lv": "es sapņoju · viņš sapņo"
+  },
+  "continuous": {
+   "en": "he is dreaming",
+   "lv": "viņš pašlaik sapņo"
+  },
+  "past": {
+   "en": "he dreamt / dreamed",
+   "lv": "viņš sapņoja"
+  },
+  "perfect": {
+   "en": "he has dreamt / dreamed",
+   "lv": "viņš ir sapņojis"
+  },
+  "future": {
+   "en": "he will dream",
+   "lv": "viņš sapņos"
+  },
+  "participle": {
+   "en": "dreamt / dreamed",
+   "lv": "sapņojis"
+  }
+ },
+ {
+  "id": "a1:604",
+  "infinitive": {
+   "en": "drink",
+   "lv": "dzert"
+  },
+  "present": {
+   "en": "I drink · he drinks",
+   "lv": "es dzeru · viņš dzer"
+  },
+  "continuous": {
+   "en": "he is drinking",
+   "lv": "viņš pašlaik dzer"
+  },
+  "past": {
+   "en": "he drank",
+   "lv": "viņš dzēra"
+  },
+  "perfect": {
+   "en": "he has drunk",
+   "lv": "viņš ir dzēris"
+  },
+  "future": {
+   "en": "he will drink",
+   "lv": "viņš dzers"
+  },
+  "participle": {
+   "en": "drunk",
+   "lv": "dzerts"
+  }
+ },
+ {
+  "id": "a1:172",
+  "infinitive": {
+   "en": "drive",
+   "lv": "braukt • vadīt (auto)"
+  },
+  "present": {
+   "en": "I drive · he drives",
+   "lv": "es braucu · viņš brauc"
+  },
+  "continuous": {
+   "en": "he is driving",
+   "lv": "viņš pašlaik brauc"
+  },
+  "past": {
+   "en": "he drove",
+   "lv": "viņš brauca"
+  },
+  "perfect": {
+   "en": "he has driven",
+   "lv": "viņš ir braucis"
+  },
+  "future": {
+   "en": "he will drive",
+   "lv": "viņš brauks"
+  },
+  "participle": {
+   "en": "driven",
+   "lv": "braucis"
+  }
+ },
+ {
+  "id": "a1:690",
+  "infinitive": {
+   "en": "eat",
+   "lv": "ēst"
+  },
+  "present": {
+   "en": "I eat · he eats",
+   "lv": "es ēdu · viņš ēd"
+  },
+  "continuous": {
+   "en": "he is eating",
+   "lv": "viņš pašlaik ēd"
+  },
+  "past": {
+   "en": "he ate",
+   "lv": "viņš ēda"
+  },
+  "perfect": {
+   "en": "he has eaten",
+   "lv": "viņš ir ēdis"
+  },
+  "future": {
+   "en": "he will eat",
+   "lv": "viņš ēdīs"
+  },
+  "participle": {
+   "en": "eaten",
+   "lv": "ēsts"
+  }
+ },
+ {
+  "id": "a2:456",
+  "infinitive": {
+   "en": "fall",
+   "lv": "krist • nokrist"
+  },
+  "present": {
+   "en": "I fall · he falls",
+   "lv": "es krītu · viņš krīt"
+  },
+  "continuous": {
+   "en": "he is falling",
+   "lv": "viņš pašlaik krīt"
+  },
+  "past": {
+   "en": "he fell",
+   "lv": "viņš krita"
+  },
+  "perfect": {
+   "en": "he has fallen",
+   "lv": "viņš ir kritis"
+  },
+  "future": {
+   "en": "he will fall",
+   "lv": "viņš kritīs"
+  },
+  "participle": {
+   "en": "fallen",
+   "lv": "kritis"
+  }
+ },
+ {
+  "id": "a2:549",
+  "infinitive": {
+   "en": "feed",
+   "lv": "barot"
+  },
+  "present": {
+   "en": "I feed · he feeds",
+   "lv": "es baroju · viņš baro"
+  },
+  "continuous": {
+   "en": "he is feeding",
+   "lv": "viņš pašlaik baro"
+  },
+  "past": {
+   "en": "he fed",
+   "lv": "viņš baroja"
+  },
+  "perfect": {
+   "en": "he has fed",
+   "lv": "viņš ir barojis"
+  },
+  "future": {
+   "en": "he will feed",
+   "lv": "viņš baros"
+  },
+  "participle": {
+   "en": "fed",
+   "lv": "barots"
+  }
+ },
+ {
+  "id": "a2:538",
+  "infinitive": {
+   "en": "feel",
+   "lv": "just • sajust"
+  },
+  "present": {
+   "en": "I feel · he feels",
+   "lv": "es jūtu · viņš jūt"
+  },
+  "continuous": {
+   "en": "he is feeling",
+   "lv": "viņš pašlaik jūt"
+  },
+  "past": {
+   "en": "he felt",
+   "lv": "viņš juta"
+  },
+  "perfect": {
+   "en": "he has felt",
+   "lv": "viņš ir jutis"
+  },
+  "future": {
+   "en": "he will feel",
+   "lv": "viņš jutīs"
+  },
+  "participle": {
+   "en": "felt",
+   "lv": "justs"
+  }
+ },
+ {
+  "id": "b1:1460",
+  "infinitive": {
+   "en": "fight",
+   "lv": "cīnīties"
+  },
+  "present": {
+   "en": "I fight · he fights",
+   "lv": "es cīnos · viņš cīnās"
+  },
+  "continuous": {
+   "en": "he is fighting",
+   "lv": "viņš pašlaik cīnās"
+  },
+  "past": {
+   "en": "he fought",
+   "lv": "viņš cīnījās"
+  },
+  "perfect": {
+   "en": "he has fought",
+   "lv": "viņš ir cīnījies"
+  },
+  "future": {
+   "en": "he will fight",
+   "lv": "viņš cīnīsies"
+  },
+  "participle": {
+   "en": "fought",
+   "lv": "cīnījies"
+  }
+ },
+ {
+  "id": "a1:187",
+  "infinitive": {
+   "en": "find",
+   "lv": "atrast • uzskatīt"
+  },
+  "present": {
+   "en": "I find · he finds",
+   "lv": "es atrodu · viņš atrod"
+  },
+  "continuous": {
+   "en": "he is finding",
+   "lv": "viņš pašlaik atrod"
+  },
+  "past": {
+   "en": "he found",
+   "lv": "viņš atrada"
+  },
+  "perfect": {
+   "en": "he has found",
+   "lv": "viņš ir atradis"
+  },
+  "future": {
+   "en": "he will find",
+   "lv": "viņš atradīs"
+  },
+  "participle": {
+   "en": "found",
+   "lv": "atrasts"
+  }
+ },
+ {
+  "id": "a1:471",
+  "infinitive": {
+   "en": "fit",
+   "lv": "derēt (pēc izmēra)"
+  },
+  "present": {
+   "en": "it fits",
+   "lv": "tas der"
+  },
+  "continuous": {
+   "en": "",
+   "lv": ""
+  },
+  "past": {
+   "en": "it fitted",
+   "lv": "tas derēja"
+  },
+  "perfect": {
+   "en": "it has fitted",
+   "lv": "tas ir derējis"
+  },
+  "future": {
+   "en": "it will fit",
+   "lv": "tas derēs"
+  },
+  "participle": {
+   "en": "fitted",
+   "lv": "derējis"
+  }
+ },
+ {
+  "id": "b1:910",
+  "infinitive": {
+   "en": "flee",
+   "lv": "bēgt"
+  },
+  "present": {
+   "en": "I flee · he flees",
+   "lv": "es bēgu · viņš bēg"
+  },
+  "continuous": {
+   "en": "he is fleeing",
+   "lv": "viņš pašlaik bēg"
+  },
+  "past": {
+   "en": "he fled",
+   "lv": "viņš bēga"
+  },
+  "perfect": {
+   "en": "he has fled",
+   "lv": "viņš ir bēdzis"
+  },
+  "future": {
+   "en": "he will flee",
+   "lv": "viņš bēgs"
+  },
+  "participle": {
+   "en": "fled",
+   "lv": "bēdzis"
+  }
+ },
+ {
+  "id": "a1:192",
+  "infinitive": {
+   "en": "fly",
+   "lv": "lidot"
+  },
+  "present": {
+   "en": "I fly · he flies",
+   "lv": "es lidoju · viņš lido"
+  },
+  "continuous": {
+   "en": "he is flying",
+   "lv": "viņš pašlaik lido"
+  },
+  "past": {
+   "en": "he flew",
+   "lv": "viņš lidoja"
+  },
+  "perfect": {
+   "en": "he has flown",
+   "lv": "viņš ir lidojis"
+  },
+  "future": {
+   "en": "he will fly",
+   "lv": "viņš lidos"
+  },
+  "participle": {
+   "en": "flown",
+   "lv": "lidojis"
+  }
+ },
+ {
+  "id": "a2:1508",
+  "infinitive": {
+   "en": "forbid",
+   "lv": "aizliegt"
+  },
+  "present": {
+   "en": "I forbid · he forbids",
+   "lv": "es aizliedzu · viņš aizliedz"
+  },
+  "continuous": {
+   "en": "he is forbidding",
+   "lv": "viņš pašlaik aizliedz"
+  },
+  "past": {
+   "en": "he forbade",
+   "lv": "viņš aizliedza"
+  },
+  "perfect": {
+   "en": "he has forbidden",
+   "lv": "viņš ir aizliedzis"
+  },
+  "future": {
+   "en": "he will forbid",
+   "lv": "viņš aizliegs"
+  },
+  "participle": {
+   "en": "forbidden",
+   "lv": "aizliegts"
+  }
+ },
+ {
+  "id": "b2:1985",
+  "infinitive": {
+   "en": "foresee",
+   "lv": "paredzēt"
+  },
+  "present": {
+   "en": "I foresee · he foresees",
+   "lv": "es paredzu · viņš paredz"
+  },
+  "continuous": {
+   "en": "he is foreseeing",
+   "lv": "viņš pašlaik paredz"
+  },
+  "past": {
+   "en": "he foresaw",
+   "lv": "viņš paredzēja"
+  },
+  "perfect": {
+   "en": "he has foreseen",
+   "lv": "viņš ir paredzējis"
+  },
+  "future": {
+   "en": "he will foresee",
+   "lv": "viņš paredzēs"
+  },
+  "participle": {
+   "en": "foreseen",
+   "lv": "paredzēts"
+  }
+ },
+ {
+  "id": "a2:1513",
+  "infinitive": {
+   "en": "forget",
+   "lv": "aizmirst"
+  },
+  "present": {
+   "en": "I forget · he forgets",
+   "lv": "es aizmirstu · viņš aizmirst"
+  },
+  "continuous": {
+   "en": "he is forgetting",
+   "lv": "viņš pašlaik aizmirst"
+  },
+  "past": {
+   "en": "he forgot",
+   "lv": "viņš aizmirsa"
+  },
+  "perfect": {
+   "en": "he has forgotten",
+   "lv": "viņš ir aizmirsis"
+  },
+  "future": {
+   "en": "he will forget",
+   "lv": "viņš aizmirsīs"
+  },
+  "participle": {
+   "en": "forgotten",
+   "lv": "aizmirsts"
+  }
+ },
+ {
+  "id": "b1:3130",
+  "infinitive": {
+   "en": "forgive",
+   "lv": "piedot"
+  },
+  "present": {
+   "en": "I forgive · he forgives",
+   "lv": "es piedodu · viņš piedod"
+  },
+  "continuous": {
+   "en": "he is forgiving",
+   "lv": "viņš pašlaik piedod"
+  },
+  "past": {
+   "en": "he forgave",
+   "lv": "viņš piedeva"
+  },
+  "perfect": {
+   "en": "he has forgiven",
+   "lv": "viņš ir piedevis"
+  },
+  "future": {
+   "en": "he will forgive",
+   "lv": "viņš piedos"
+  },
+  "participle": {
+   "en": "forgiven",
+   "lv": "piedots"
+  }
+ },
+ {
+  "id": "a2:527",
+  "infinitive": {
+   "en": "freeze",
+   "lv": "salt • sasalt"
+  },
+  "present": {
+   "en": "I freeze · he freezes",
+   "lv": "es salstu · viņš salst"
+  },
+  "continuous": {
+   "en": "he is freezing",
+   "lv": "viņš pašlaik salst"
+  },
+  "past": {
+   "en": "he froze",
+   "lv": "viņš sala"
+  },
+  "perfect": {
+   "en": "he has frozen",
+   "lv": "viņš ir salis"
+  },
+  "future": {
+   "en": "he will freeze",
+   "lv": "viņš sals"
+  },
+  "participle": {
+   "en": "frozen",
+   "lv": "salis"
+  }
+ },
+ {
+  "id": "a1:82",
+  "infinitive": {
+   "en": "get",
+   "lv": "saņemt • dabūt"
+  },
+  "present": {
+   "en": "I get · he gets",
+   "lv": "es saņemu · viņš saņem"
+  },
+  "continuous": {
+   "en": "he is getting",
+   "lv": "viņš pašlaik saņem"
+  },
+  "past": {
+   "en": "he got",
+   "lv": "viņš saņēma"
+  },
+  "perfect": {
+   "en": "he has got",
+   "lv": "viņš ir saņēmis"
+  },
+  "future": {
+   "en": "he will get",
+   "lv": "viņš saņems"
+  },
+  "participle": {
+   "en": "got",
+   "lv": "saņemts"
+  }
+ },
+ {
+  "id": "a1:223",
+  "infinitive": {
+   "en": "give",
+   "lv": "dot"
+  },
+  "present": {
+   "en": "I give · he gives",
+   "lv": "es dodu · viņš dod"
+  },
+  "continuous": {
+   "en": "he is giving",
+   "lv": "viņš pašlaik dod"
+  },
+  "past": {
+   "en": "he gave",
+   "lv": "viņš deva"
+  },
+  "perfect": {
+   "en": "he has given",
+   "lv": "viņš ir devis"
+  },
+  "future": {
+   "en": "he will give",
+   "lv": "viņš dos"
+  },
+  "participle": {
+   "en": "given",
+   "lv": "dots"
+  }
+ },
+ {
+  "id": "a1:227",
+  "infinitive": {
+   "en": "go",
+   "lv": "iet • doties"
+  },
+  "present": {
+   "en": "I go · he goes",
+   "lv": "es eju · viņš iet"
+  },
+  "continuous": {
+   "en": "he is going",
+   "lv": "viņš pašlaik iet"
+  },
+  "past": {
+   "en": "he went",
+   "lv": "viņš gāja"
+  },
+  "perfect": {
+   "en": "he has gone",
+   "lv": "viņš ir gājis"
+  },
+  "future": {
+   "en": "he will go",
+   "lv": "viņš ies"
+  },
+  "participle": {
+   "en": "gone",
+   "lv": "gājis"
+  }
+ },
+ {
+  "id": "b1:1817",
+  "infinitive": {
+   "en": "grind",
+   "lv": "malt • samalt"
+  },
+  "present": {
+   "en": "I grind · he grinds",
+   "lv": "es maļu · viņš maļ"
+  },
+  "continuous": {
+   "en": "he is grinding",
+   "lv": "viņš pašlaik maļ"
+  },
+  "past": {
+   "en": "he ground",
+   "lv": "viņš mala"
+  },
+  "perfect": {
+   "en": "he has ground",
+   "lv": "viņš ir malis"
+  },
+  "future": {
+   "en": "he will grind",
+   "lv": "viņš mals"
+  },
+  "participle": {
+   "en": "ground",
+   "lv": "malts"
+  }
+ },
+ {
+  "id": "a2:1547",
+  "infinitive": {
+   "en": "grow",
+   "lv": "augt"
+  },
+  "present": {
+   "en": "I grow · he grows",
+   "lv": "es augu · viņš aug"
+  },
+  "continuous": {
+   "en": "he is growing",
+   "lv": "viņš pašlaik aug"
+  },
+  "past": {
+   "en": "he grew",
+   "lv": "viņš auga"
+  },
+  "perfect": {
+   "en": "he has grown",
+   "lv": "viņš ir audzis"
+  },
+  "future": {
+   "en": "he will grow",
+   "lv": "viņš augs"
+  },
+  "participle": {
+   "en": "grown",
+   "lv": "audzis"
+  }
+ },
+ {
+  "id": "a2:631",
+  "infinitive": {
+   "en": "hang",
+   "lv": "karāties • kārt"
+  },
+  "present": {
+   "en": "I hang · he hangs",
+   "lv": "es karājos · viņš karājas"
+  },
+  "continuous": {
+   "en": "he is hanging",
+   "lv": "viņš pašlaik karājas"
+  },
+  "past": {
+   "en": "he hung",
+   "lv": "viņš karājās"
+  },
+  "perfect": {
+   "en": "he has hung",
+   "lv": "viņš ir karājies"
+  },
+  "future": {
+   "en": "he will hang",
+   "lv": "viņš karāsies"
+  },
+  "participle": {
+   "en": "hung",
+   "lv": "karājies"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "hear",
+   "lv": "dzirdēt"
+  },
+  "present": {
+   "en": "I hear · he hears",
+   "lv": "es dzirdu · viņš dzird"
+  },
+  "continuous": {
+   "en": "",
+   "lv": ""
+  },
+  "past": {
+   "en": "he heard",
+   "lv": "viņš dzirdēja"
+  },
+  "perfect": {
+   "en": "he has heard",
+   "lv": "viņš ir dzirdējis"
+  },
+  "future": {
+   "en": "he will hear",
+   "lv": "viņš dzirdēs"
+  },
+  "participle": {
+   "en": "heard",
+   "lv": "dzirdēts"
+  }
+ },
+ {
+  "id": "a2:1525",
+  "infinitive": {
+   "en": "hide",
+   "lv": "paslēpt • paslēpties"
+  },
+  "present": {
+   "en": "I hide · he hides",
+   "lv": "es paslēpju · viņš paslēpj"
+  },
+  "continuous": {
+   "en": "he is hiding",
+   "lv": "viņš pašlaik paslēpj"
+  },
+  "past": {
+   "en": "he hid",
+   "lv": "viņš paslēpa"
+  },
+  "perfect": {
+   "en": "he has hidden",
+   "lv": "viņš ir paslēpis"
+  },
+  "future": {
+   "en": "he will hide",
+   "lv": "viņš paslēps"
+  },
+  "participle": {
+   "en": "hidden",
+   "lv": "paslēpts"
+  }
+ },
+ {
+  "id": "a2:1225",
+  "infinitive": {
+   "en": "hit",
+   "lv": "sist • trāpīt"
+  },
+  "present": {
+   "en": "I hit · he hits",
+   "lv": "es situ · viņš sit"
+  },
+  "continuous": {
+   "en": "he is hitting",
+   "lv": "viņš pašlaik sit"
+  },
+  "past": {
+   "en": "he hit",
+   "lv": "viņš sita"
+  },
+  "perfect": {
+   "en": "he has hit",
+   "lv": "viņš ir sitis"
+  },
+  "future": {
+   "en": "he will hit",
+   "lv": "viņš sitīs"
+  },
+  "participle": {
+   "en": "hit",
+   "lv": "sists"
+  }
+ },
+ {
+  "id": "a1:265",
+  "infinitive": {
+   "en": "hold",
+   "lv": "turēt"
+  },
+  "present": {
+   "en": "I hold · he holds",
+   "lv": "es turu · viņš tur"
+  },
+  "continuous": {
+   "en": "he is holding",
+   "lv": "viņš pašlaik tur"
+  },
+  "past": {
+   "en": "he held",
+   "lv": "viņš turēja"
+  },
+  "perfect": {
+   "en": "he has held",
+   "lv": "viņš ir turējis"
+  },
+  "future": {
+   "en": "he will hold",
+   "lv": "viņš turēs"
+  },
+  "participle": {
+   "en": "held",
+   "lv": "turēts"
+  }
+ },
+ {
+  "id": "a2:1569",
+  "infinitive": {
+   "en": "hurt",
+   "lv": "savainot • sāpēt"
+  },
+  "present": {
+   "en": "I hurt · he hurts",
+   "lv": "es savainoju · viņš savaino"
+  },
+  "continuous": {
+   "en": "he is hurting",
+   "lv": "viņš pašlaik savaino"
+  },
+  "past": {
+   "en": "he hurt",
+   "lv": "viņš savainoja"
+  },
+  "perfect": {
+   "en": "he has hurt",
+   "lv": "viņš ir savainojis"
+  },
+  "future": {
+   "en": "he will hurt",
+   "lv": "viņš savainos"
+  },
+  "participle": {
+   "en": "hurt",
+   "lv": "savainots"
+  }
+ },
+ {
+  "id": "a2:221",
+  "infinitive": {
+   "en": "keep",
+   "lv": "paturēt • glabāt"
+  },
+  "present": {
+   "en": "I keep · he keeps",
+   "lv": "es paturu · viņš patur"
+  },
+  "continuous": {
+   "en": "he is keeping",
+   "lv": "viņš pašlaik patur"
+  },
+  "past": {
+   "en": "he kept",
+   "lv": "viņš paturēja"
+  },
+  "perfect": {
+   "en": "he has kept",
+   "lv": "viņš ir paturējis"
+  },
+  "future": {
+   "en": "he will keep",
+   "lv": "viņš paturēs"
+  },
+  "participle": {
+   "en": "kept",
+   "lv": "paturēts"
+  }
+ },
+ {
+  "id": "a2:822",
+  "infinitive": {
+   "en": "kneel",
+   "lv": "stāvēt uz ceļiem • nomesties ceļos"
+  },
+  "present": {
+   "en": "I kneel · he kneels",
+   "lv": "es stāvu uz ceļiem · viņš stāv uz ceļiem"
+  },
+  "continuous": {
+   "en": "he is kneeling",
+   "lv": "viņš pašlaik stāv uz ceļiem"
+  },
+  "past": {
+   "en": "he knelt",
+   "lv": "viņš stāvēja uz ceļiem"
+  },
+  "perfect": {
+   "en": "he has knelt",
+   "lv": "viņš ir stāvējis uz ceļiem"
+  },
+  "future": {
+   "en": "he will kneel",
+   "lv": "viņš stāvēs uz ceļiem"
+  },
+  "participle": {
+   "en": "knelt",
+   "lv": "stāvējis uz ceļiem"
+  }
+ },
+ {
+  "id": "a1:311",
+  "infinitive": {
+   "en": "know",
+   "lv": "zināt • pazīt"
+  },
+  "present": {
+   "en": "I know · he knows",
+   "lv": "es zinu · viņš zina"
+  },
+  "continuous": {
+   "en": "",
+   "lv": ""
+  },
+  "past": {
+   "en": "he knew",
+   "lv": "viņš zināja"
+  },
+  "perfect": {
+   "en": "he has known",
+   "lv": "viņš ir zinājis"
+  },
+  "future": {
+   "en": "he will know",
+   "lv": "viņš zinās"
+  },
+  "participle": {
+   "en": "known",
+   "lv": "zināts"
+  }
+ },
+ {
+  "id": "a2:889",
+  "infinitive": {
+   "en": "lay",
+   "lv": "nolikt (guļus)"
+  },
+  "present": {
+   "en": "I lay · he lays",
+   "lv": "es nolieku · viņš noliek"
+  },
+  "continuous": {
+   "en": "he is laying",
+   "lv": "viņš pašlaik noliek"
+  },
+  "past": {
+   "en": "he laid",
+   "lv": "viņš nolika"
+  },
+  "perfect": {
+   "en": "he has laid",
+   "lv": "viņš ir nolicis"
+  },
+  "future": {
+   "en": "he will lay",
+   "lv": "viņš noliks"
+  },
+  "participle": {
+   "en": "laid",
+   "lv": "nolikts"
+  }
+ },
+ {
+  "id": "a2:539",
+  "infinitive": {
+   "en": "lead",
+   "lv": "vadīt • vest"
+  },
+  "present": {
+   "en": "I lead · he leads",
+   "lv": "es vadu · viņš vada"
+  },
+  "continuous": {
+   "en": "he is leading",
+   "lv": "viņš pašlaik vada"
+  },
+  "past": {
+   "en": "he led",
+   "lv": "viņš vadīja"
+  },
+  "perfect": {
+   "en": "he has led",
+   "lv": "viņš ir vadījis"
+  },
+  "future": {
+   "en": "he will lead",
+   "lv": "viņš vadīs"
+  },
+  "participle": {
+   "en": "led",
+   "lv": "vadīts"
+  }
+ },
+ {
+  "id": "b1:120",
+  "infinitive": {
+   "en": "lean",
+   "lv": "atbalstīties • piesliet"
+  },
+  "present": {
+   "en": "I lean · he leans",
+   "lv": "es atbalstos · viņš atbalstās"
+  },
+  "continuous": {
+   "en": "he is leaning",
+   "lv": "viņš pašlaik atbalstās"
+  },
+  "past": {
+   "en": "he leaned / leant",
+   "lv": "viņš atbalstījās"
+  },
+  "perfect": {
+   "en": "he has leaned / leant",
+   "lv": "viņš ir atbalstījies"
+  },
+  "future": {
+   "en": "he will lean",
+   "lv": "viņš atbalstīsies"
+  },
+  "participle": {
+   "en": "leaned / leant",
+   "lv": "atbalstījies"
+  }
+ },
+ {
+  "id": "a1:4",
+  "infinitive": {
+   "en": "learn",
+   "lv": "mācīties • iemācīties"
+  },
+  "present": {
+   "en": "I learn · he learns",
+   "lv": "es mācos · viņš mācās"
+  },
+  "continuous": {
+   "en": "he is learning",
+   "lv": "viņš pašlaik mācās"
+  },
+  "past": {
+   "en": "he learnt / learned",
+   "lv": "viņš mācījās"
+  },
+  "perfect": {
+   "en": "he has learnt / learned",
+   "lv": "viņš ir mācījies"
+  },
+  "future": {
+   "en": "he will learn",
+   "lv": "viņš mācīsies"
+  },
+  "participle": {
+   "en": "learnt / learned",
+   "lv": "mācījies"
+  }
+ },
+ {
+  "id": "a2:2",
+  "infinitive": {
+   "en": "leave",
+   "lv": "aizbraukt • atstāt"
+  },
+  "present": {
+   "en": "I leave · he leaves",
+   "lv": "es aizbraucu · viņš aizbrauc"
+  },
+  "continuous": {
+   "en": "he is leaving",
+   "lv": "viņš pašlaik aizbrauc"
+  },
+  "past": {
+   "en": "he left",
+   "lv": "viņš aizbrauca"
+  },
+  "perfect": {
+   "en": "he has left",
+   "lv": "viņš ir aizbraucis"
+  },
+  "future": {
+   "en": "he will leave",
+   "lv": "viņš aizbrauks"
+  },
+  "participle": {
+   "en": "left",
+   "lv": "aizbraucis"
+  }
+ },
+ {
+  "id": "a2:877",
+  "infinitive": {
+   "en": "lend",
+   "lv": "aizdot"
+  },
+  "present": {
+   "en": "I lend · he lends",
+   "lv": "es aizdodu · viņš aizdod"
+  },
+  "continuous": {
+   "en": "he is lending",
+   "lv": "viņš pašlaik aizdod"
+  },
+  "past": {
+   "en": "he lent",
+   "lv": "viņš aizdeva"
+  },
+  "perfect": {
+   "en": "he has lent",
+   "lv": "viņš ir aizdevis"
+  },
+  "future": {
+   "en": "he will lend",
+   "lv": "viņš aizdos"
+  },
+  "participle": {
+   "en": "lent",
+   "lv": "aizdots"
+  }
+ },
+ {
+  "id": "a1:356",
+  "infinitive": {
+   "en": "let",
+   "lv": "ļaut • atļaut"
+  },
+  "present": {
+   "en": "I let · he lets",
+   "lv": "es ļauju · viņš ļauj"
+  },
+  "continuous": {
+   "en": "he is letting",
+   "lv": "viņš pašlaik ļauj"
+  },
+  "past": {
+   "en": "he let",
+   "lv": "viņš ļāva"
+  },
+  "perfect": {
+   "en": "he has let",
+   "lv": "viņš ir ļāvis"
+  },
+  "future": {
+   "en": "he will let",
+   "lv": "viņš ļaus"
+  },
+  "participle": {
+   "en": "let",
+   "lv": "ļauts"
+  }
+ },
+ {
+  "id": "a1:377",
+  "infinitive": {
+   "en": "lie",
+   "lv": "gulēt (būt guļus) • atrasties"
+  },
+  "present": {
+   "en": "I lie · he lies",
+   "lv": "es guļu · viņš guļ"
+  },
+  "continuous": {
+   "en": "he is lying",
+   "lv": "viņš pašlaik guļ"
+  },
+  "past": {
+   "en": "he lay",
+   "lv": "viņš gulēja"
+  },
+  "perfect": {
+   "en": "he has lain",
+   "lv": "viņš ir gulējis"
+  },
+  "future": {
+   "en": "he will lie",
+   "lv": "viņš gulēs"
+  },
+  "participle": {
+   "en": "lain",
+   "lv": "gulējis"
+  }
+ },
+ {
+  "id": "a2:75",
+  "infinitive": {
+   "en": "light",
+   "lv": "aizdedzināt • iedegt"
+  },
+  "present": {
+   "en": "I light · he lights",
+   "lv": "es aizdedzinu · viņš aizdedzina"
+  },
+  "continuous": {
+   "en": "he is lighting",
+   "lv": "viņš pašlaik aizdedzina"
+  },
+  "past": {
+   "en": "he lit",
+   "lv": "viņš aizdedzināja"
+  },
+  "perfect": {
+   "en": "he has lit",
+   "lv": "viņš ir aizdedzinājis"
+  },
+  "future": {
+   "en": "he will light",
+   "lv": "viņš aizdedzinās"
+  },
+  "participle": {
+   "en": "lit",
+   "lv": "aizdedzināts"
+  }
+ },
+ {
+  "id": "a1:620",
+  "infinitive": {
+   "en": "lose",
+   "lv": "pazaudēt • zaudēt"
+  },
+  "present": {
+   "en": "I lose · he loses",
+   "lv": "es pazaudēju · viņš pazaudē"
+  },
+  "continuous": {
+   "en": "he is losing",
+   "lv": "viņš pašlaik pazaudē"
+  },
+  "past": {
+   "en": "he lost",
+   "lv": "viņš pazaudēja"
+  },
+  "perfect": {
+   "en": "he has lost",
+   "lv": "viņš ir pazaudējis"
+  },
+  "future": {
+   "en": "he will lose",
+   "lv": "viņš pazaudēs"
+  },
+  "participle": {
+   "en": "lost",
+   "lv": "pazaudēts"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "make",
+   "lv": "taisīt • izgatavot"
+  },
+  "present": {
+   "en": "I make · he makes",
+   "lv": "es taisu · viņš taisa"
+  },
+  "continuous": {
+   "en": "he is making",
+   "lv": "viņš pašlaik taisa"
+  },
+  "past": {
+   "en": "he made",
+   "lv": "viņš taisīja"
+  },
+  "perfect": {
+   "en": "he has made",
+   "lv": "viņš ir taisījis"
+  },
+  "future": {
+   "en": "he will make",
+   "lv": "viņš taisīs"
+  },
+  "participle": {
+   "en": "made",
+   "lv": "taisīts"
+  }
+ },
+ {
+  "id": "a1:75",
+  "infinitive": {
+   "en": "mean",
+   "lv": "domāt (gribēt teikt) • nozīmēt"
+  },
+  "present": {
+   "en": "I mean · he means",
+   "lv": "es domāju · viņš domā"
+  },
+  "continuous": {
+   "en": "",
+   "lv": ""
+  },
+  "past": {
+   "en": "he meant",
+   "lv": "viņš domāja"
+  },
+  "perfect": {
+   "en": "he has meant",
+   "lv": "viņš ir domājis"
+  },
+  "future": {
+   "en": "he will mean",
+   "lv": "viņš domās"
+  },
+  "participle": {
+   "en": "meant",
+   "lv": "domāts"
+  }
+ },
+ {
+  "id": "a2:1300",
+  "infinitive": {
+   "en": "meet",
+   "lv": "satikt • satikties"
+  },
+  "present": {
+   "en": "I meet · he meets",
+   "lv": "es satieku · viņš satiek"
+  },
+  "continuous": {
+   "en": "he is meeting",
+   "lv": "viņš pašlaik satiek"
+  },
+  "past": {
+   "en": "he met",
+   "lv": "viņš satika"
+  },
+  "perfect": {
+   "en": "he has met",
+   "lv": "viņš ir saticis"
+  },
+  "future": {
+   "en": "he will meet",
+   "lv": "viņš satiks"
+  },
+  "participle": {
+   "en": "met",
+   "lv": "satikts"
+  }
+ },
+ {
+  "id": "b1:1396",
+  "infinitive": {
+   "en": "mislead",
+   "lv": "maldināt"
+  },
+  "present": {
+   "en": "I mislead · he misleads",
+   "lv": "es maldinu · viņš maldina"
+  },
+  "continuous": {
+   "en": "he is misleading",
+   "lv": "viņš pašlaik maldina"
+  },
+  "past": {
+   "en": "he misled",
+   "lv": "viņš maldināja"
+  },
+  "perfect": {
+   "en": "he has misled",
+   "lv": "viņš ir maldinājis"
+  },
+  "future": {
+   "en": "he will mislead",
+   "lv": "viņš maldinās"
+  },
+  "participle": {
+   "en": "misled",
+   "lv": "maldināts"
+  }
+ },
+ {
+  "id": "b1:1816",
+  "infinitive": {
+   "en": "mow",
+   "lv": "pļaut"
+  },
+  "present": {
+   "en": "I mow · he mows",
+   "lv": "es pļauju · viņš pļauj"
+  },
+  "continuous": {
+   "en": "he is mowing",
+   "lv": "viņš pašlaik pļauj"
+  },
+  "past": {
+   "en": "he mowed",
+   "lv": "viņš pļāva"
+  },
+  "perfect": {
+   "en": "he has mown / mowed",
+   "lv": "viņš ir pļāvis"
+  },
+  "future": {
+   "en": "he will mow",
+   "lv": "viņš pļaus"
+  },
+  "participle": {
+   "en": "mown / mowed",
+   "lv": "pļauts"
+  }
+ },
+ {
+  "id": "b1:2958",
+  "infinitive": {
+   "en": "overcome",
+   "lv": "pārvarēt"
+  },
+  "present": {
+   "en": "I overcome · he overcomes",
+   "lv": "es pārvaru · viņš pārvar"
+  },
+  "continuous": {
+   "en": "he is overcoming",
+   "lv": "viņš pašlaik pārvar"
+  },
+  "past": {
+   "en": "he overcame",
+   "lv": "viņš pārvarēja"
+  },
+  "perfect": {
+   "en": "he has overcome",
+   "lv": "viņš ir pārvarējis"
+  },
+  "future": {
+   "en": "he will overcome",
+   "lv": "viņš pārvarēs"
+  },
+  "participle": {
+   "en": "overcome",
+   "lv": "pārvarēts"
+  }
+ },
+ {
+  "id": "b1:3101",
+  "infinitive": {
+   "en": "oversleep",
+   "lv": "aizgulēties"
+  },
+  "present": {
+   "en": "I oversleep · he oversleeps",
+   "lv": "es aizguļos · viņš aizguļas"
+  },
+  "continuous": {
+   "en": "he is oversleeping",
+   "lv": "viņš pašlaik aizguļas"
+  },
+  "past": {
+   "en": "he overslept",
+   "lv": "viņš aizgulējās"
+  },
+  "perfect": {
+   "en": "he has overslept",
+   "lv": "viņš ir aizgulējies"
+  },
+  "future": {
+   "en": "he will oversleep",
+   "lv": "viņš aizgulēsies"
+  },
+  "participle": {
+   "en": "overslept",
+   "lv": "aizgulējies"
+  }
+ },
+ {
+  "id": "b1:2948",
+  "infinitive": {
+   "en": "overtake",
+   "lv": "apdzīt"
+  },
+  "present": {
+   "en": "I overtake · he overtakes",
+   "lv": "es apdzenu · viņš apdzen"
+  },
+  "continuous": {
+   "en": "he is overtaking",
+   "lv": "viņš pašlaik apdzen"
+  },
+  "past": {
+   "en": "he overtook",
+   "lv": "viņš apdzina"
+  },
+  "perfect": {
+   "en": "he has overtaken",
+   "lv": "viņš ir apdzinis"
+  },
+  "future": {
+   "en": "he will overtake",
+   "lv": "viņš apdzīs"
+  },
+  "participle": {
+   "en": "overtaken",
+   "lv": "apdzīts"
+  }
+ },
+ {
+  "id": "a1:778",
+  "infinitive": {
+   "en": "pay",
+   "lv": "maksāt • samaksāt"
+  },
+  "present": {
+   "en": "I pay · he pays",
+   "lv": "es maksāju · viņš maksā"
+  },
+  "continuous": {
+   "en": "he is paying",
+   "lv": "viņš pašlaik maksā"
+  },
+  "past": {
+   "en": "he paid",
+   "lv": "viņš maksāja"
+  },
+  "perfect": {
+   "en": "he has paid",
+   "lv": "viņš ir maksājis"
+  },
+  "future": {
+   "en": "he will pay",
+   "lv": "viņš maksās"
+  },
+  "participle": {
+   "en": "paid",
+   "lv": "maksāts"
+  }
+ },
+ {
+  "id": "b1:424",
+  "infinitive": {
+   "en": "prove",
+   "lv": "pierādīt"
+  },
+  "present": {
+   "en": "I prove · he proves",
+   "lv": "es pierādu · viņš pierāda"
+  },
+  "continuous": {
+   "en": "he is proving",
+   "lv": "viņš pašlaik pierāda"
+  },
+  "past": {
+   "en": "he proved",
+   "lv": "viņš pierādīja"
+  },
+  "perfect": {
+   "en": "he has proved / proven",
+   "lv": "viņš ir pierādījis"
+  },
+  "future": {
+   "en": "he will prove",
+   "lv": "viņš pierādīs"
+  },
+  "participle": {
+   "en": "proved / proven",
+   "lv": "pierādīts"
+  }
+ },
+ {
+  "id": "a1:363",
+  "infinitive": {
+   "en": "put",
+   "lv": "nolikt • likt"
+  },
+  "present": {
+   "en": "I put · he puts",
+   "lv": "es nolieku · viņš noliek"
+  },
+  "continuous": {
+   "en": "he is putting",
+   "lv": "viņš pašlaik noliek"
+  },
+  "past": {
+   "en": "he put",
+   "lv": "viņš nolika"
+  },
+  "perfect": {
+   "en": "he has put",
+   "lv": "viņš ir nolicis"
+  },
+  "future": {
+   "en": "he will put",
+   "lv": "viņš noliks"
+  },
+  "participle": {
+   "en": "put",
+   "lv": "nolikts"
+  }
+ },
+ {
+  "id": "a1:369",
+  "infinitive": {
+   "en": "read",
+   "lv": "lasīt"
+  },
+  "present": {
+   "en": "I read · he reads",
+   "lv": "es lasu · viņš lasa"
+  },
+  "continuous": {
+   "en": "he is reading",
+   "lv": "viņš pašlaik lasa"
+  },
+  "past": {
+   "en": "he read",
+   "lv": "viņš lasīja"
+  },
+  "perfect": {
+   "en": "he has read",
+   "lv": "viņš ir lasījis"
+  },
+  "future": {
+   "en": "he will read",
+   "lv": "viņš lasīs"
+  },
+  "participle": {
+   "en": "read",
+   "lv": "lasīts"
+  }
+ },
+ {
+  "id": "a2:1150",
+  "infinitive": {
+   "en": "ride",
+   "lv": "jāt • braukt (ar velosipēdu)"
+  },
+  "present": {
+   "en": "I ride · he rides",
+   "lv": "es jāju · viņš jāj"
+  },
+  "continuous": {
+   "en": "he is riding",
+   "lv": "viņš pašlaik jāj"
+  },
+  "past": {
+   "en": "he rode",
+   "lv": "viņš jāja"
+  },
+  "perfect": {
+   "en": "he has ridden",
+   "lv": "viņš ir jājis"
+  },
+  "future": {
+   "en": "he will ride",
+   "lv": "viņš jās"
+  },
+  "participle": {
+   "en": "ridden",
+   "lv": "jājis"
+  }
+ },
+ {
+  "id": "a2:817",
+  "infinitive": {
+   "en": "ring",
+   "lv": "zvanīt"
+  },
+  "present": {
+   "en": "I ring · he rings",
+   "lv": "es zvanu · viņš zvana"
+  },
+  "continuous": {
+   "en": "he is ringing",
+   "lv": "viņš pašlaik zvana"
+  },
+  "past": {
+   "en": "he rang",
+   "lv": "viņš zvanīja"
+  },
+  "perfect": {
+   "en": "he has rung",
+   "lv": "viņš ir zvanījis"
+  },
+  "future": {
+   "en": "he will ring",
+   "lv": "viņš zvanīs"
+  },
+  "participle": {
+   "en": "rung",
+   "lv": "zvanījis"
+  }
+ },
+ {
+  "id": "a2:116",
+  "infinitive": {
+   "en": "rise",
+   "lv": "celties • uzlēkt (par sauli)"
+  },
+  "present": {
+   "en": "I rise · he rises",
+   "lv": "es ceļos · viņš ceļas"
+  },
+  "continuous": {
+   "en": "he is rising",
+   "lv": "viņš pašlaik ceļas"
+  },
+  "past": {
+   "en": "he rose",
+   "lv": "viņš cēlās"
+  },
+  "perfect": {
+   "en": "he has risen",
+   "lv": "viņš ir cēlies"
+  },
+  "future": {
+   "en": "he will rise",
+   "lv": "viņš celsies"
+  },
+  "participle": {
+   "en": "risen",
+   "lv": "cēlies"
+  }
+ },
+ {
+  "id": "a1:357",
+  "infinitive": {
+   "en": "run",
+   "lv": "skriet • darboties"
+  },
+  "present": {
+   "en": "I run · he runs",
+   "lv": "es skrienu · viņš skrien"
+  },
+  "continuous": {
+   "en": "he is running",
+   "lv": "viņš pašlaik skrien"
+  },
+  "past": {
+   "en": "he ran",
+   "lv": "viņš skrēja"
+  },
+  "perfect": {
+   "en": "he has run",
+   "lv": "viņš ir skrējis"
+  },
+  "future": {
+   "en": "he will run",
+   "lv": "viņš skries"
+  },
+  "participle": {
+   "en": "run",
+   "lv": "skrējis"
+  }
+ },
+ {
+  "id": "a1:505",
+  "infinitive": {
+   "en": "say",
+   "lv": "teikt • sacīt"
+  },
+  "present": {
+   "en": "I say · he says",
+   "lv": "es saku · viņš saka"
+  },
+  "continuous": {
+   "en": "he is saying",
+   "lv": "viņš pašlaik saka"
+  },
+  "past": {
+   "en": "he said",
+   "lv": "viņš teica"
+  },
+  "perfect": {
+   "en": "he has said",
+   "lv": "viņš ir teicis"
+  },
+  "future": {
+   "en": "he will say",
+   "lv": "viņš teiks"
+  },
+  "participle": {
+   "en": "said",
+   "lv": "teikts"
+  }
+ },
+ {
+  "id": "a1:539",
+  "infinitive": {
+   "en": "see",
+   "lv": "redzēt"
+  },
+  "present": {
+   "en": "I see · he sees",
+   "lv": "es redzu · viņš redz"
+  },
+  "continuous": {
+   "en": "",
+   "lv": ""
+  },
+  "past": {
+   "en": "he saw",
+   "lv": "viņš redzēja"
+  },
+  "perfect": {
+   "en": "he has seen",
+   "lv": "viņš ir redzējis"
+  },
+  "future": {
+   "en": "he will see",
+   "lv": "viņš redzēs"
+  },
+  "participle": {
+   "en": "seen",
+   "lv": "redzēts"
+  }
+ },
+ {
+  "id": "a1:619",
+  "infinitive": {
+   "en": "sell",
+   "lv": "pārdot"
+  },
+  "present": {
+   "en": "I sell · he sells",
+   "lv": "es pārdodu · viņš pārdod"
+  },
+  "continuous": {
+   "en": "he is selling",
+   "lv": "viņš pašlaik pārdod"
+  },
+  "past": {
+   "en": "he sold",
+   "lv": "viņš pārdeva"
+  },
+  "perfect": {
+   "en": "he has sold",
+   "lv": "viņš ir pārdevis"
+  },
+  "future": {
+   "en": "he will sell",
+   "lv": "viņš pārdos"
+  },
+  "participle": {
+   "en": "sold",
+   "lv": "pārdots"
+  }
+ },
+ {
+  "id": "a1:511",
+  "infinitive": {
+   "en": "send",
+   "lv": "sūtīt • nosūtīt"
+  },
+  "present": {
+   "en": "I send · he sends",
+   "lv": "es sūtu · viņš sūta"
+  },
+  "continuous": {
+   "en": "he is sending",
+   "lv": "viņš pašlaik sūta"
+  },
+  "past": {
+   "en": "he sent",
+   "lv": "viņš sūtīja"
+  },
+  "perfect": {
+   "en": "he has sent",
+   "lv": "viņš ir sūtījis"
+  },
+  "future": {
+   "en": "he will send",
+   "lv": "viņš sūtīs"
+  },
+  "participle": {
+   "en": "sent",
+   "lv": "sūtīts"
+  }
+ },
+ {
+  "id": "b1:892",
+  "infinitive": {
+   "en": "set",
+   "lv": "noteikt • iestatīt"
+  },
+  "present": {
+   "en": "I set · he sets",
+   "lv": "es nosaku · viņš nosaka"
+  },
+  "continuous": {
+   "en": "he is setting",
+   "lv": "viņš pašlaik nosaka"
+  },
+  "past": {
+   "en": "he set",
+   "lv": "viņš noteica"
+  },
+  "perfect": {
+   "en": "he has set",
+   "lv": "viņš ir noteicis"
+  },
+  "future": {
+   "en": "he will set",
+   "lv": "viņš noteiks"
+  },
+  "participle": {
+   "en": "set",
+   "lv": "noteikts"
+  }
+ },
+ {
+  "id": "a2:991",
+  "infinitive": {
+   "en": "sew",
+   "lv": "šūt"
+  },
+  "present": {
+   "en": "I sew · he sews",
+   "lv": "es šuju · viņš šuj"
+  },
+  "continuous": {
+   "en": "he is sewing",
+   "lv": "viņš pašlaik šuj"
+  },
+  "past": {
+   "en": "he sewed",
+   "lv": "viņš šuva"
+  },
+  "perfect": {
+   "en": "he has sewn / sewed",
+   "lv": "viņš ir šuvis"
+  },
+  "future": {
+   "en": "he will sew",
+   "lv": "viņš šūs"
+  },
+  "participle": {
+   "en": "sewn / sewed",
+   "lv": "šūts"
+  }
+ },
+ {
+  "id": "b1:2530",
+  "infinitive": {
+   "en": "shake",
+   "lv": "kratīt"
+  },
+  "present": {
+   "en": "I shake · he shakes",
+   "lv": "es kratu · viņš krata"
+  },
+  "continuous": {
+   "en": "he is shaking",
+   "lv": "viņš pašlaik krata"
+  },
+  "past": {
+   "en": "he shook",
+   "lv": "viņš kratīja"
+  },
+  "perfect": {
+   "en": "he has shaken",
+   "lv": "viņš ir kratījis"
+  },
+  "future": {
+   "en": "he will shake",
+   "lv": "viņš kratīs"
+  },
+  "participle": {
+   "en": "shaken",
+   "lv": "kratīts"
+  }
+ },
+ {
+  "id": "a2:1214",
+  "infinitive": {
+   "en": "shine",
+   "lv": "spīdēt"
+  },
+  "present": {
+   "en": "it shines",
+   "lv": "tas spīd"
+  },
+  "continuous": {
+   "en": "it is shining",
+   "lv": "tas pašlaik spīd"
+  },
+  "past": {
+   "en": "it shone",
+   "lv": "tas spīdēja"
+  },
+  "perfect": {
+   "en": "it has shone",
+   "lv": "tas ir spīdējis"
+  },
+  "future": {
+   "en": "it will shine",
+   "lv": "tas spīdēs"
+  },
+  "participle": {
+   "en": "shone",
+   "lv": "spīdējis"
+  }
+ },
+ {
+  "id": "a2:1219",
+  "infinitive": {
+   "en": "shoot",
+   "lv": "šaut"
+  },
+  "present": {
+   "en": "I shoot · he shoots",
+   "lv": "es šauju · viņš šauj"
+  },
+  "continuous": {
+   "en": "he is shooting",
+   "lv": "viņš pašlaik šauj"
+  },
+  "past": {
+   "en": "he shot",
+   "lv": "viņš šāva"
+  },
+  "perfect": {
+   "en": "he has shot",
+   "lv": "viņš ir šāvis"
+  },
+  "future": {
+   "en": "he will shoot",
+   "lv": "viņš šaus"
+  },
+  "participle": {
+   "en": "shot",
+   "lv": "šauts"
+  }
+ },
+ {
+  "id": "a2:1755",
+  "infinitive": {
+   "en": "show",
+   "lv": "rādīt • parādīt"
+  },
+  "present": {
+   "en": "I show · he shows",
+   "lv": "es rādu · viņš rāda"
+  },
+  "continuous": {
+   "en": "he is showing",
+   "lv": "viņš pašlaik rāda"
+  },
+  "past": {
+   "en": "he showed",
+   "lv": "viņš rādīja"
+  },
+  "perfect": {
+   "en": "he has shown / showed",
+   "lv": "viņš ir rādījis"
+  },
+  "future": {
+   "en": "he will show",
+   "lv": "viņš rādīs"
+  },
+  "participle": {
+   "en": "shown / showed",
+   "lv": "rādīts"
+  }
+ },
+ {
+  "id": "b2:549",
+  "infinitive": {
+   "en": "shrink",
+   "lv": "sarauties • sarukt"
+  },
+  "present": {
+   "en": "it shrinks",
+   "lv": "tas saraujas"
+  },
+  "continuous": {
+   "en": "it is shrinking",
+   "lv": "tas pašlaik saraujas"
+  },
+  "past": {
+   "en": "it shrank",
+   "lv": "tas sarāvās"
+  },
+  "perfect": {
+   "en": "it has shrunk",
+   "lv": "tas ir sarāvies"
+  },
+  "future": {
+   "en": "it will shrink",
+   "lv": "tas sarausies"
+  },
+  "participle": {
+   "en": "shrunk",
+   "lv": "sarāvies"
+  }
+ },
+ {
+  "id": "a1:673",
+  "infinitive": {
+   "en": "shut",
+   "lv": "aiztaisīt • aizvērt"
+  },
+  "present": {
+   "en": "I shut · he shuts",
+   "lv": "es aiztaisu · viņš aiztaisa"
+  },
+  "continuous": {
+   "en": "he is shutting",
+   "lv": "viņš pašlaik aiztaisa"
+  },
+  "past": {
+   "en": "he shut",
+   "lv": "viņš aiztaisīja"
+  },
+  "perfect": {
+   "en": "he has shut",
+   "lv": "viņš ir aiztaisījis"
+  },
+  "future": {
+   "en": "he will shut",
+   "lv": "viņš aiztaisīs"
+  },
+  "participle": {
+   "en": "shut",
+   "lv": "aiztaisīts"
+  }
+ },
+ {
+  "id": "a1:557",
+  "infinitive": {
+   "en": "sing",
+   "lv": "dziedāt"
+  },
+  "present": {
+   "en": "I sing · he sings",
+   "lv": "es dziedu · viņš dzied"
+  },
+  "continuous": {
+   "en": "he is singing",
+   "lv": "viņš pašlaik dzied"
+  },
+  "past": {
+   "en": "he sang",
+   "lv": "viņš dziedāja"
+  },
+  "perfect": {
+   "en": "he has sung",
+   "lv": "viņš ir dziedājis"
+  },
+  "future": {
+   "en": "he will sing",
+   "lv": "viņš dziedās"
+  },
+  "participle": {
+   "en": "sung",
+   "lv": "dziedāts"
+  }
+ },
+ {
+  "id": "b1:2626",
+  "infinitive": {
+   "en": "sink",
+   "lv": "grimt • nogrimt"
+  },
+  "present": {
+   "en": "I sink · he sinks",
+   "lv": "es grimstu · viņš grimst"
+  },
+  "continuous": {
+   "en": "he is sinking",
+   "lv": "viņš pašlaik grimst"
+  },
+  "past": {
+   "en": "he sank",
+   "lv": "viņš grima"
+  },
+  "perfect": {
+   "en": "he has sunk",
+   "lv": "viņš ir grimis"
+  },
+  "future": {
+   "en": "he will sink",
+   "lv": "viņš grims"
+  },
+  "participle": {
+   "en": "sunk",
+   "lv": "grimis"
+  }
+ },
+ {
+  "id": "a1:558",
+  "infinitive": {
+   "en": "sit",
+   "lv": "sēdēt"
+  },
+  "present": {
+   "en": "I sit · he sits",
+   "lv": "es sēžu · viņš sēž"
+  },
+  "continuous": {
+   "en": "he is sitting",
+   "lv": "viņš pašlaik sēž"
+  },
+  "past": {
+   "en": "he sat",
+   "lv": "viņš sēdēja"
+  },
+  "perfect": {
+   "en": "he has sat",
+   "lv": "viņš ir sēdējis"
+  },
+  "future": {
+   "en": "he will sit",
+   "lv": "viņš sēdēs"
+  },
+  "participle": {
+   "en": "sat",
+   "lv": "sēdējis"
+  }
+ },
+ {
+  "id": "a1:512",
+  "infinitive": {
+   "en": "sleep",
+   "lv": "gulēt"
+  },
+  "present": {
+   "en": "I sleep · he sleeps",
+   "lv": "es guļu · viņš guļ"
+  },
+  "continuous": {
+   "en": "he is sleeping",
+   "lv": "viņš pašlaik guļ"
+  },
+  "past": {
+   "en": "he slept",
+   "lv": "viņš gulēja"
+  },
+  "perfect": {
+   "en": "he has slept",
+   "lv": "viņš ir gulējis"
+  },
+  "future": {
+   "en": "he will sleep",
+   "lv": "viņš gulēs"
+  },
+  "participle": {
+   "en": "slept",
+   "lv": "gulējis"
+  }
+ },
+ {
+  "id": "a2:1181",
+  "infinitive": {
+   "en": "slide",
+   "lv": "slīdēt"
+  },
+  "present": {
+   "en": "I slide · he slides",
+   "lv": "es slīdu · viņš slīd"
+  },
+  "continuous": {
+   "en": "he is sliding",
+   "lv": "viņš pašlaik slīd"
+  },
+  "past": {
+   "en": "he slid",
+   "lv": "viņš slīdēja"
+  },
+  "perfect": {
+   "en": "he has slid",
+   "lv": "viņš ir slīdējis"
+  },
+  "future": {
+   "en": "he will slide",
+   "lv": "viņš slīdēs"
+  },
+  "participle": {
+   "en": "slid",
+   "lv": "slīdējis"
+  }
+ },
+ {
+  "id": "a2:1163",
+  "infinitive": {
+   "en": "smell",
+   "lv": "ost • smaržot"
+  },
+  "present": {
+   "en": "I smell · he smells",
+   "lv": "es ožu · viņš ož"
+  },
+  "continuous": {
+   "en": "he is smelling",
+   "lv": "viņš pašlaik ož"
+  },
+  "past": {
+   "en": "he smelt / smelled",
+   "lv": "viņš oda"
+  },
+  "perfect": {
+   "en": "he has smelt / smelled",
+   "lv": "viņš ir odis"
+  },
+  "future": {
+   "en": "he will smell",
+   "lv": "viņš odīs"
+  },
+  "participle": {
+   "en": "smelt / smelled",
+   "lv": "osts"
+  }
+ },
+ {
+  "id": "b1:2454",
+  "infinitive": {
+   "en": "sneak",
+   "lv": "zagties • lavīties"
+  },
+  "present": {
+   "en": "I sneak · he sneaks",
+   "lv": "es zogos · viņš zogas"
+  },
+  "continuous": {
+   "en": "he is sneaking",
+   "lv": "viņš pašlaik zogas"
+  },
+  "past": {
+   "en": "he sneaked",
+   "lv": "viņš zagās"
+  },
+  "perfect": {
+   "en": "he has sneaked",
+   "lv": "viņš ir zadzies"
+  },
+  "future": {
+   "en": "he will sneak",
+   "lv": "viņš zagsies"
+  },
+  "participle": {
+   "en": "sneaked",
+   "lv": "zadzies"
+  }
+ },
+ {
+  "id": "b1:2372",
+  "infinitive": {
+   "en": "sow",
+   "lv": "sēt"
+  },
+  "present": {
+   "en": "I sow · he sows",
+   "lv": "es sēju · viņš sēj"
+  },
+  "continuous": {
+   "en": "he is sowing",
+   "lv": "viņš pašlaik sēj"
+  },
+  "past": {
+   "en": "he sowed",
+   "lv": "viņš sēja"
+  },
+  "perfect": {
+   "en": "he has sown / sowed",
+   "lv": "viņš ir sējis"
+  },
+  "future": {
+   "en": "he will sow",
+   "lv": "viņš sēs"
+  },
+  "participle": {
+   "en": "sown / sowed",
+   "lv": "sēts"
+  }
+ },
+ {
+  "id": "a1:5",
+  "infinitive": {
+   "en": "speak",
+   "lv": "runāt"
+  },
+  "present": {
+   "en": "I speak · he speaks",
+   "lv": "es runāju · viņš runā"
+  },
+  "continuous": {
+   "en": "he is speaking",
+   "lv": "viņš pašlaik runā"
+  },
+  "past": {
+   "en": "he spoke",
+   "lv": "viņš runāja"
+  },
+  "perfect": {
+   "en": "he has spoken",
+   "lv": "viņš ir runājis"
+  },
+  "future": {
+   "en": "he will speak",
+   "lv": "viņš runās"
+  },
+  "participle": {
+   "en": "spoken",
+   "lv": "runāts"
+  }
+ },
+ {
+  "id": "a1:717",
+  "infinitive": {
+   "en": "spell",
+   "lv": "nosaukt pa burtiem"
+  },
+  "present": {
+   "en": "I spell · he spells",
+   "lv": "es nosaucu pa burtiem · viņš nosauc pa burtiem"
+  },
+  "continuous": {
+   "en": "he is spelling",
+   "lv": "viņš pašlaik nosauc pa burtiem"
+  },
+  "past": {
+   "en": "he spelt / spelled",
+   "lv": "viņš nosauca pa burtiem"
+  },
+  "perfect": {
+   "en": "he has spelt / spelled",
+   "lv": "viņš ir nosaucis pa burtiem"
+  },
+  "future": {
+   "en": "he will spell",
+   "lv": "viņš nosauks pa burtiem"
+  },
+  "participle": {
+   "en": "spelt / spelled",
+   "lv": "nosaukts pa burtiem"
+  }
+ },
+ {
+  "id": "a2:1511",
+  "infinitive": {
+   "en": "spend",
+   "lv": "pavadīt (laiku) • tērēt (naudu)"
+  },
+  "present": {
+   "en": "I spend · he spends",
+   "lv": "es pavadu · viņš pavada"
+  },
+  "continuous": {
+   "en": "he is spending",
+   "lv": "viņš pašlaik pavada"
+  },
+  "past": {
+   "en": "he spent",
+   "lv": "viņš pavadīja"
+  },
+  "perfect": {
+   "en": "he has spent",
+   "lv": "viņš ir pavadījis"
+  },
+  "future": {
+   "en": "he will spend",
+   "lv": "viņš pavadīs"
+  },
+  "participle": {
+   "en": "spent",
+   "lv": "pavadīts"
+  }
+ },
+ {
+  "id": "b1:2684",
+  "infinitive": {
+   "en": "spin",
+   "lv": "vērpt • griezties"
+  },
+  "present": {
+   "en": "I spin · he spins",
+   "lv": "es vērpju · viņš vērpj"
+  },
+  "continuous": {
+   "en": "he is spinning",
+   "lv": "viņš pašlaik vērpj"
+  },
+  "past": {
+   "en": "he spun",
+   "lv": "viņš vērpa"
+  },
+  "perfect": {
+   "en": "he has spun",
+   "lv": "viņš ir vērpis"
+  },
+  "future": {
+   "en": "he will spin",
+   "lv": "viņš vērps"
+  },
+  "participle": {
+   "en": "spun",
+   "lv": "vērpts"
+  }
+ },
+ {
+  "id": "b1:2707",
+  "infinitive": {
+   "en": "spit",
+   "lv": "spļaut"
+  },
+  "present": {
+   "en": "I spit · he spits",
+   "lv": "es spļauju · viņš spļauj"
+  },
+  "continuous": {
+   "en": "he is spitting",
+   "lv": "viņš pašlaik spļauj"
+  },
+  "past": {
+   "en": "he spat",
+   "lv": "viņš spļāva"
+  },
+  "perfect": {
+   "en": "he has spat",
+   "lv": "viņš ir spļāvis"
+  },
+  "future": {
+   "en": "he will spit",
+   "lv": "viņš spļaus"
+  },
+  "participle": {
+   "en": "spat",
+   "lv": "spļauts"
+  }
+ },
+ {
+  "id": "b1:2662",
+  "infinitive": {
+   "en": "split",
+   "lv": "skaldīt • sašķelt"
+  },
+  "present": {
+   "en": "I split · he splits",
+   "lv": "es skaldu · viņš skalda"
+  },
+  "continuous": {
+   "en": "he is splitting",
+   "lv": "viņš pašlaik skalda"
+  },
+  "past": {
+   "en": "he split",
+   "lv": "viņš skaldīja"
+  },
+  "perfect": {
+   "en": "he has split",
+   "lv": "viņš ir skaldījis"
+  },
+  "future": {
+   "en": "he will split",
+   "lv": "viņš skaldīs"
+  },
+  "participle": {
+   "en": "split",
+   "lv": "skaldīts"
+  }
+ },
+ {
+  "id": "b1:3055",
+  "infinitive": {
+   "en": "spoil",
+   "lv": "bojāt • sabojāt"
+  },
+  "present": {
+   "en": "I spoil · he spoils",
+   "lv": "es bojāju · viņš bojā"
+  },
+  "continuous": {
+   "en": "he is spoiling",
+   "lv": "viņš pašlaik bojā"
+  },
+  "past": {
+   "en": "he spoilt / spoiled",
+   "lv": "viņš bojāja"
+  },
+  "perfect": {
+   "en": "he has spoilt / spoiled",
+   "lv": "viņš ir bojājis"
+  },
+  "future": {
+   "en": "he will spoil",
+   "lv": "viņš bojās"
+  },
+  "participle": {
+   "en": "spoilt / spoiled",
+   "lv": "bojāts"
+  }
+ },
+ {
+  "id": "b1:3050",
+  "infinitive": {
+   "en": "spread",
+   "lv": "izplatīt • izplatīties"
+  },
+  "present": {
+   "en": "I spread · he spreads",
+   "lv": "es izplatu · viņš izplata"
+  },
+  "continuous": {
+   "en": "he is spreading",
+   "lv": "viņš pašlaik izplata"
+  },
+  "past": {
+   "en": "he spread",
+   "lv": "viņš izplatīja"
+  },
+  "perfect": {
+   "en": "he has spread",
+   "lv": "viņš ir izplatījis"
+  },
+  "future": {
+   "en": "he will spread",
+   "lv": "viņš izplatīs"
+  },
+  "participle": {
+   "en": "spread",
+   "lv": "izplatīts"
+  }
+ },
+ {
+  "id": "a1:576",
+  "infinitive": {
+   "en": "stand",
+   "lv": "stāvēt"
+  },
+  "present": {
+   "en": "I stand · he stands",
+   "lv": "es stāvu · viņš stāv"
+  },
+  "continuous": {
+   "en": "he is standing",
+   "lv": "viņš pašlaik stāv"
+  },
+  "past": {
+   "en": "he stood",
+   "lv": "viņš stāvēja"
+  },
+  "perfect": {
+   "en": "he has stood",
+   "lv": "viņš ir stāvējis"
+  },
+  "future": {
+   "en": "he will stand",
+   "lv": "viņš stāvēs"
+  },
+  "participle": {
+   "en": "stood",
+   "lv": "stāvējis"
+  }
+ },
+ {
+  "id": "a2:1375",
+  "infinitive": {
+   "en": "steal",
+   "lv": "zagt"
+  },
+  "present": {
+   "en": "I steal · he steals",
+   "lv": "es zogu · viņš zog"
+  },
+  "continuous": {
+   "en": "he is stealing",
+   "lv": "viņš pašlaik zog"
+  },
+  "past": {
+   "en": "he stole",
+   "lv": "viņš zaga"
+  },
+  "perfect": {
+   "en": "he has stolen",
+   "lv": "viņš ir zadzis"
+  },
+  "future": {
+   "en": "he will steal",
+   "lv": "viņš zags"
+  },
+  "participle": {
+   "en": "stolen",
+   "lv": "zagts"
+  }
+ },
+ {
+  "id": "b1:2731",
+  "infinitive": {
+   "en": "stick",
+   "lv": "iespraust • pielīmēt"
+  },
+  "present": {
+   "en": "I stick · he sticks",
+   "lv": "es iespraužu · viņš iesprauž"
+  },
+  "continuous": {
+   "en": "he is sticking",
+   "lv": "viņš pašlaik iesprauž"
+  },
+  "past": {
+   "en": "he stuck",
+   "lv": "viņš iesprauda"
+  },
+  "perfect": {
+   "en": "he has stuck",
+   "lv": "viņš ir iespraudis"
+  },
+  "future": {
+   "en": "he will stick",
+   "lv": "viņš iespraudīs"
+  },
+  "participle": {
+   "en": "stuck",
+   "lv": "iesprausts"
+  }
+ },
+ {
+  "id": "a2:1387",
+  "infinitive": {
+   "en": "stink",
+   "lv": "smirdēt"
+  },
+  "present": {
+   "en": "it stinks",
+   "lv": "tas smird"
+  },
+  "continuous": {
+   "en": "",
+   "lv": ""
+  },
+  "past": {
+   "en": "it stank",
+   "lv": "tas smirdēja"
+  },
+  "perfect": {
+   "en": "it has stunk",
+   "lv": "tas ir smirdējis"
+  },
+  "future": {
+   "en": "it will stink",
+   "lv": "tas smirdēs"
+  },
+  "participle": {
+   "en": "stunk",
+   "lv": "smirdējis"
+  }
+ },
+ {
+  "id": "b1:2791",
+  "infinitive": {
+   "en": "strike",
+   "lv": "streikot • sist"
+  },
+  "present": {
+   "en": "I strike · he strikes",
+   "lv": "es streikoju · viņš streiko"
+  },
+  "continuous": {
+   "en": "he is striking",
+   "lv": "viņš pašlaik streiko"
+  },
+  "past": {
+   "en": "he struck",
+   "lv": "viņš streikoja"
+  },
+  "perfect": {
+   "en": "he has struck",
+   "lv": "viņš ir streikojis"
+  },
+  "future": {
+   "en": "he will strike",
+   "lv": "viņš streikos"
+  },
+  "participle": {
+   "en": "struck",
+   "lv": "streikojis"
+  }
+ },
+ {
+  "id": "b1:919",
+  "infinitive": {
+   "en": "swear",
+   "lv": "lamāties • zvērēt"
+  },
+  "present": {
+   "en": "I swear · he swears",
+   "lv": "es lamājos · viņš lamājas"
+  },
+  "continuous": {
+   "en": "he is swearing",
+   "lv": "viņš pašlaik lamājas"
+  },
+  "past": {
+   "en": "he swore",
+   "lv": "viņš lamājās"
+  },
+  "perfect": {
+   "en": "he has sworn",
+   "lv": "viņš ir lamājies"
+  },
+  "future": {
+   "en": "he will swear",
+   "lv": "viņš lamāsies"
+  },
+  "participle": {
+   "en": "sworn",
+   "lv": "lamājies"
+  }
+ },
+ {
+  "id": "a2:466",
+  "infinitive": {
+   "en": "sweep",
+   "lv": "slaucīt"
+  },
+  "present": {
+   "en": "I sweep · he sweeps",
+   "lv": "es slauku · viņš slauka"
+  },
+  "continuous": {
+   "en": "he is sweeping",
+   "lv": "viņš pašlaik slauka"
+  },
+  "past": {
+   "en": "he swept",
+   "lv": "viņš slaucīja"
+  },
+  "perfect": {
+   "en": "he has swept",
+   "lv": "viņš ir slaucījis"
+  },
+  "future": {
+   "en": "he will sweep",
+   "lv": "viņš slaucīs"
+  },
+  "participle": {
+   "en": "swept",
+   "lv": "slaucīts"
+  }
+ },
+ {
+  "id": "b1:2553",
+  "infinitive": {
+   "en": "swell",
+   "lv": "pampt • pietūkt"
+  },
+  "present": {
+   "en": "it swells",
+   "lv": "tas pampst"
+  },
+  "continuous": {
+   "en": "it is swelling",
+   "lv": "tas pašlaik pampst"
+  },
+  "past": {
+   "en": "it swelled",
+   "lv": "tas pampa"
+  },
+  "perfect": {
+   "en": "it has swollen / swelled",
+   "lv": "tas ir pampis"
+  },
+  "future": {
+   "en": "it will swell",
+   "lv": "tas pamps"
+  },
+  "participle": {
+   "en": "swollen / swelled",
+   "lv": "pampis"
+  }
+ },
+ {
+  "id": "a1:531",
+  "infinitive": {
+   "en": "swim",
+   "lv": "peldēt"
+  },
+  "present": {
+   "en": "I swim · he swims",
+   "lv": "es peldu · viņš peld"
+  },
+  "continuous": {
+   "en": "he is swimming",
+   "lv": "viņš pašlaik peld"
+  },
+  "past": {
+   "en": "he swam",
+   "lv": "viņš peldēja"
+  },
+  "perfect": {
+   "en": "he has swum",
+   "lv": "viņš ir peldējis"
+  },
+  "future": {
+   "en": "he will swim",
+   "lv": "viņš peldēs"
+  },
+  "participle": {
+   "en": "swum",
+   "lv": "peldējis"
+  }
+ },
+ {
+  "id": "a2:1211",
+  "infinitive": {
+   "en": "swing",
+   "lv": "šūpoties"
+  },
+  "present": {
+   "en": "I swing · he swings",
+   "lv": "es šūpojos · viņš šūpojas"
+  },
+  "continuous": {
+   "en": "he is swinging",
+   "lv": "viņš pašlaik šūpojas"
+  },
+  "past": {
+   "en": "he swung",
+   "lv": "viņš šūpojās"
+  },
+  "perfect": {
+   "en": "he has swung",
+   "lv": "viņš ir šūpojies"
+  },
+  "future": {
+   "en": "he will swing",
+   "lv": "viņš šūposies"
+  },
+  "participle": {
+   "en": "swung",
+   "lv": "šūpojies"
+  }
+ },
+ {
+  "id": "a1:435",
+  "infinitive": {
+   "en": "take",
+   "lv": "ņemt • paņemt"
+  },
+  "present": {
+   "en": "I take · he takes",
+   "lv": "es ņemu · viņš ņem"
+  },
+  "continuous": {
+   "en": "he is taking",
+   "lv": "viņš pašlaik ņem"
+  },
+  "past": {
+   "en": "he took",
+   "lv": "viņš ņēma"
+  },
+  "perfect": {
+   "en": "he has taken",
+   "lv": "viņš ir ņēmis"
+  },
+  "future": {
+   "en": "he will take",
+   "lv": "viņš ņems"
+  },
+  "participle": {
+   "en": "taken",
+   "lv": "ņemts"
+  }
+ },
+ {
+  "id": "a2:874",
+  "infinitive": {
+   "en": "teach",
+   "lv": "mācīt"
+  },
+  "present": {
+   "en": "I teach · he teaches",
+   "lv": "es mācu · viņš māca"
+  },
+  "continuous": {
+   "en": "he is teaching",
+   "lv": "viņš pašlaik māca"
+  },
+  "past": {
+   "en": "he taught",
+   "lv": "viņš mācīja"
+  },
+  "perfect": {
+   "en": "he has taught",
+   "lv": "viņš ir mācījis"
+  },
+  "future": {
+   "en": "he will teach",
+   "lv": "viņš mācīs"
+  },
+  "participle": {
+   "en": "taught",
+   "lv": "mācīts"
+  }
+ },
+ {
+  "id": "b1:2275",
+  "infinitive": {
+   "en": "tear",
+   "lv": "plēst • saplēst"
+  },
+  "present": {
+   "en": "I tear · he tears",
+   "lv": "es plēšu · viņš plēš"
+  },
+  "continuous": {
+   "en": "he is tearing",
+   "lv": "viņš pašlaik plēš"
+  },
+  "past": {
+   "en": "he tore",
+   "lv": "viņš plēsa"
+  },
+  "perfect": {
+   "en": "he has torn",
+   "lv": "viņš ir plēsis"
+  },
+  "future": {
+   "en": "he will tear",
+   "lv": "viņš plēsīs"
+  },
+  "participle": {
+   "en": "torn",
+   "lv": "plēsts"
+  }
+ },
+ {
+  "id": "a2:433",
+  "infinitive": {
+   "en": "tell",
+   "lv": "stāstīt • pateikt"
+  },
+  "present": {
+   "en": "I tell · he tells",
+   "lv": "es stāstu · viņš stāsta"
+  },
+  "continuous": {
+   "en": "he is telling",
+   "lv": "viņš pašlaik stāsta"
+  },
+  "past": {
+   "en": "he told",
+   "lv": "viņš stāstīja"
+  },
+  "perfect": {
+   "en": "he has told",
+   "lv": "viņš ir stāstījis"
+  },
+  "future": {
+   "en": "he will tell",
+   "lv": "viņš stāstīs"
+  },
+  "participle": {
+   "en": "told",
+   "lv": "stāstīts"
+  }
+ },
+ {
+  "id": "a1:133",
+  "infinitive": {
+   "en": "think",
+   "lv": "domāt"
+  },
+  "present": {
+   "en": "I think · he thinks",
+   "lv": "es domāju · viņš domā"
+  },
+  "continuous": {
+   "en": "he is thinking",
+   "lv": "viņš pašlaik domā"
+  },
+  "past": {
+   "en": "he thought",
+   "lv": "viņš domāja"
+  },
+  "perfect": {
+   "en": "he has thought",
+   "lv": "viņš ir domājis"
+  },
+  "future": {
+   "en": "he will think",
+   "lv": "viņš domās"
+  },
+  "participle": {
+   "en": "thought",
+   "lv": "domāts"
+  }
+ },
+ {
+  "id": "a2:1578",
+  "infinitive": {
+   "en": "throw",
+   "lv": "mest"
+  },
+  "present": {
+   "en": "I throw · he throws",
+   "lv": "es metu · viņš met"
+  },
+  "continuous": {
+   "en": "he is throwing",
+   "lv": "viņš pašlaik met"
+  },
+  "past": {
+   "en": "he threw",
+   "lv": "viņš meta"
+  },
+  "perfect": {
+   "en": "he has thrown",
+   "lv": "viņš ir metis"
+  },
+  "future": {
+   "en": "he will throw",
+   "lv": "viņš metīs"
+  },
+  "participle": {
+   "en": "thrown",
+   "lv": "mests"
+  }
+ },
+ {
+  "id": "c1:520",
+  "infinitive": {
+   "en": "undertake",
+   "lv": "uzņemties"
+  },
+  "present": {
+   "en": "I undertake · he undertakes",
+   "lv": "es uzņemos · viņš uzņemas"
+  },
+  "continuous": {
+   "en": "he is undertaking",
+   "lv": "viņš pašlaik uzņemas"
+  },
+  "past": {
+   "en": "he undertook",
+   "lv": "viņš uzņēmās"
+  },
+  "perfect": {
+   "en": "he has undertaken",
+   "lv": "viņš ir uzņēmies"
+  },
+  "future": {
+   "en": "he will undertake",
+   "lv": "viņš uzņemsies"
+  },
+  "participle": {
+   "en": "undertaken",
+   "lv": "uzņēmies"
+  }
+ },
+ {
+  "id": "a1:621",
+  "infinitive": {
+   "en": "understand",
+   "lv": "saprast"
+  },
+  "present": {
+   "en": "I understand · he understands",
+   "lv": "es saprotu · viņš saprot"
+  },
+  "continuous": {
+   "en": "",
+   "lv": ""
+  },
+  "past": {
+   "en": "he understood",
+   "lv": "viņš saprata"
+  },
+  "perfect": {
+   "en": "he has understood",
+   "lv": "viņš ir sapratis"
+  },
+  "future": {
+   "en": "he will understand",
+   "lv": "viņš sapratīs"
+  },
+  "participle": {
+   "en": "understood",
+   "lv": "saprasts"
+  }
+ },
+ {
+  "id": "a2:1563",
+  "infinitive": {
+   "en": "wake",
+   "lv": "pamodināt • pamosties"
+  },
+  "present": {
+   "en": "I wake · he wakes",
+   "lv": "es pamodinu · viņš pamodina"
+  },
+  "continuous": {
+   "en": "he is waking",
+   "lv": "viņš pašlaik pamodina"
+  },
+  "past": {
+   "en": "he woke",
+   "lv": "viņš pamodināja"
+  },
+  "perfect": {
+   "en": "he has woken",
+   "lv": "viņš ir pamodinājis"
+  },
+  "future": {
+   "en": "he will wake",
+   "lv": "viņš pamodinās"
+  },
+  "participle": {
+   "en": "woken",
+   "lv": "pamodināts"
+  }
+ },
+ {
+  "id": "b1:3377",
+  "infinitive": {
+   "en": "wear",
+   "lv": "valkāt • būt mugurā"
+  },
+  "present": {
+   "en": "I wear · he wears",
+   "lv": "es valkāju · viņš valkā"
+  },
+  "continuous": {
+   "en": "he is wearing",
+   "lv": "viņš pašlaik valkā"
+  },
+  "past": {
+   "en": "he wore",
+   "lv": "viņš valkāja"
+  },
+  "perfect": {
+   "en": "he has worn",
+   "lv": "viņš ir valkājis"
+  },
+  "future": {
+   "en": "he will wear",
+   "lv": "viņš valkās"
+  },
+  "participle": {
+   "en": "worn",
+   "lv": "valkāts"
+  }
+ },
+ {
+  "id": "b2:2035",
+  "infinitive": {
+   "en": "weave",
+   "lv": "aust"
+  },
+  "present": {
+   "en": "I weave · he weaves",
+   "lv": "es aužu · viņš auž"
+  },
+  "continuous": {
+   "en": "he is weaving",
+   "lv": "viņš pašlaik auž"
+  },
+  "past": {
+   "en": "he wove",
+   "lv": "viņš auda"
+  },
+  "perfect": {
+   "en": "he has woven",
+   "lv": "viņš ir audis"
+  },
+  "future": {
+   "en": "he will weave",
+   "lv": "viņš audīs"
+  },
+  "participle": {
+   "en": "woven",
+   "lv": "austs"
+  }
+ },
+ {
+  "id": "a2:591",
+  "infinitive": {
+   "en": "win",
+   "lv": "uzvarēt • laimēt"
+  },
+  "present": {
+   "en": "I win · he wins",
+   "lv": "es uzvaru · viņš uzvar"
+  },
+  "continuous": {
+   "en": "he is winning",
+   "lv": "viņš pašlaik uzvar"
+  },
+  "past": {
+   "en": "he won",
+   "lv": "viņš uzvarēja"
+  },
+  "perfect": {
+   "en": "he has won",
+   "lv": "viņš ir uzvarējis"
+  },
+  "future": {
+   "en": "he will win",
+   "lv": "viņš uzvarēs"
+  },
+  "participle": {
+   "en": "won",
+   "lv": "uzvarēts"
+  }
+ },
+ {
+  "id": "b1:2466",
+  "infinitive": {
+   "en": "wind",
+   "lv": "tīt • vīt"
+  },
+  "present": {
+   "en": "I wind · he winds",
+   "lv": "es tinu · viņš tin"
+  },
+  "continuous": {
+   "en": "he is winding",
+   "lv": "viņš pašlaik tin"
+  },
+  "past": {
+   "en": "he wound",
+   "lv": "viņš tina"
+  },
+  "perfect": {
+   "en": "he has wound",
+   "lv": "viņš ir tinis"
+  },
+  "future": {
+   "en": "he will wind",
+   "lv": "viņš tīs"
+  },
+  "participle": {
+   "en": "wound",
+   "lv": "tīts"
+  }
+ },
+ {
+  "id": "b1:3361",
+  "infinitive": {
+   "en": "withdraw",
+   "lv": "izņemt (naudu)"
+  },
+  "present": {
+   "en": "I withdraw · he withdraws",
+   "lv": "es izņemu · viņš izņem"
+  },
+  "continuous": {
+   "en": "he is withdrawing",
+   "lv": "viņš pašlaik izņem"
+  },
+  "past": {
+   "en": "he withdrew",
+   "lv": "viņš izņēma"
+  },
+  "perfect": {
+   "en": "he has withdrawn",
+   "lv": "viņš ir izņēmis"
+  },
+  "future": {
+   "en": "he will withdraw",
+   "lv": "viņš izņems"
+  },
+  "participle": {
+   "en": "withdrawn",
+   "lv": "izņemts"
+  }
+ },
+ {
+  "id": "c1:525",
+  "infinitive": {
+   "en": "withhold",
+   "lv": "noklusēt • aizturēt"
+  },
+  "present": {
+   "en": "I withhold · he withholds",
+   "lv": "es noklusēju · viņš noklusē"
+  },
+  "continuous": {
+   "en": "he is withholding",
+   "lv": "viņš pašlaik noklusē"
+  },
+  "past": {
+   "en": "he withheld",
+   "lv": "viņš noklusēja"
+  },
+  "perfect": {
+   "en": "he has withheld",
+   "lv": "viņš ir noklusējis"
+  },
+  "future": {
+   "en": "he will withhold",
+   "lv": "viņš noklusēs"
+  },
+  "participle": {
+   "en": "withheld",
+   "lv": "noklusēts"
+  }
+ },
+ {
+  "id": "b2:2711",
+  "infinitive": {
+   "en": "withstand",
+   "lv": "izturēt"
+  },
+  "present": {
+   "en": "I withstand · he withstands",
+   "lv": "es izturu · viņš iztur"
+  },
+  "continuous": {
+   "en": "he is withstanding",
+   "lv": "viņš pašlaik iztur"
+  },
+  "past": {
+   "en": "he withstood",
+   "lv": "viņš izturēja"
+  },
+  "perfect": {
+   "en": "he has withstood",
+   "lv": "viņš ir izturējis"
+  },
+  "future": {
+   "en": "he will withstand",
+   "lv": "viņš izturēs"
+  },
+  "participle": {
+   "en": "withstood",
+   "lv": "izturēts"
+  }
+ },
+ {
+  "id": "a1:524",
+  "infinitive": {
+   "en": "write",
+   "lv": "rakstīt"
+  },
+  "present": {
+   "en": "I write · he writes",
+   "lv": "es rakstu · viņš raksta"
+  },
+  "continuous": {
+   "en": "he is writing",
+   "lv": "viņš pašlaik raksta"
+  },
+  "past": {
+   "en": "he wrote",
+   "lv": "viņš rakstīja"
+  },
+  "perfect": {
+   "en": "he has written",
+   "lv": "viņš ir rakstījis"
+  },
+  "future": {
+   "en": "he will write",
+   "lv": "viņš rakstīs"
+  },
+  "participle": {
+   "en": "written",
+   "lv": "rakstīts"
+  }
+ },
+ {
+  "id": "a1:36",
+  "infinitive": {
+   "en": "answer",
+   "lv": "atbildēt"
+  },
+  "present": {
+   "en": "I answer · he answers",
+   "lv": "es atbildu · viņš atbild"
+  },
+  "continuous": {
+   "en": "he is answering",
+   "lv": "viņš pašlaik atbild"
+  },
+  "past": {
+   "en": "he answered",
+   "lv": "viņš atbildēja"
+  },
+  "perfect": {
+   "en": "he has answered",
+   "lv": "viņš ir atbildējis"
+  },
+  "future": {
+   "en": "he will answer",
+   "lv": "viņš atbildēs"
+  },
+  "participle": {
+   "en": "answered",
+   "lv": "atbildēts"
+  }
+ },
+ {
+  "id": "a1:28",
+  "infinitive": {
+   "en": "arrive",
+   "lv": "ierasties"
+  },
+  "present": {
+   "en": "I arrive · he arrives",
+   "lv": "es ierodos · viņš ierodas"
+  },
+  "continuous": {
+   "en": "he is arriving",
+   "lv": "viņš pašlaik ierodas"
+  },
+  "past": {
+   "en": "he arrived",
+   "lv": "viņš ieradās"
+  },
+  "perfect": {
+   "en": "he has arrived",
+   "lv": "viņš ir ieradies"
+  },
+  "future": {
+   "en": "he will arrive",
+   "lv": "viņš ieradīsies"
+  },
+  "participle": {
+   "en": "arrived",
+   "lv": "ieradies"
+  }
+ },
+ {
+  "id": "a1:197",
+  "infinitive": {
+   "en": "ask",
+   "lv": "jautāt"
+  },
+  "present": {
+   "en": "I ask · he asks",
+   "lv": "es jautāju · viņš jautā"
+  },
+  "continuous": {
+   "en": "he is asking",
+   "lv": "viņš pašlaik jautā"
+  },
+  "past": {
+   "en": "he asked",
+   "lv": "viņš jautāja"
+  },
+  "perfect": {
+   "en": "he has asked",
+   "lv": "viņš ir jautājis"
+  },
+  "future": {
+   "en": "he will ask",
+   "lv": "viņš jautās"
+  },
+  "participle": {
+   "en": "asked",
+   "lv": "jautāts"
+  }
+ },
+ {
+  "id": "a1:242",
+  "infinitive": {
+   "en": "believe",
+   "lv": "ticēt"
+  },
+  "present": {
+   "en": "I believe · he believes",
+   "lv": "es ticu · viņš tic"
+  },
+  "continuous": {
+   "en": "",
+   "lv": ""
+  },
+  "past": {
+   "en": "he believed",
+   "lv": "viņš ticēja"
+  },
+  "perfect": {
+   "en": "he has believed",
+   "lv": "viņš ir ticējis"
+  },
+  "future": {
+   "en": "he will believe",
+   "lv": "viņš ticēs"
+  },
+  "participle": {
+   "en": "believed",
+   "lv": "ticējis"
+  }
+ },
+ {
+  "id": "a1:47",
+  "infinitive": {
+   "en": "breathe",
+   "lv": "elpot"
+  },
+  "present": {
+   "en": "I breathe · he breathes",
+   "lv": "es elpoju · viņš elpo"
+  },
+  "continuous": {
+   "en": "he is breathing",
+   "lv": "viņš pašlaik elpo"
+  },
+  "past": {
+   "en": "he breathed",
+   "lv": "viņš elpoja"
+  },
+  "perfect": {
+   "en": "he has breathed",
+   "lv": "viņš ir elpojis"
+  },
+  "future": {
+   "en": "he will breathe",
+   "lv": "viņš elpos"
+  },
+  "participle": {
+   "en": "breathed",
+   "lv": "elpojis"
+  }
+ },
+ {
+  "id": "a1:16",
+  "infinitive": {
+   "en": "call",
+   "lv": "zvanīt • saukt"
+  },
+  "present": {
+   "en": "I call · he calls",
+   "lv": "es zvanu · viņš zvana"
+  },
+  "continuous": {
+   "en": "he is calling",
+   "lv": "viņš pašlaik zvana"
+  },
+  "past": {
+   "en": "he called",
+   "lv": "viņš zvanīja"
+  },
+  "perfect": {
+   "en": "he has called",
+   "lv": "viņš ir zvanījis"
+  },
+  "future": {
+   "en": "he will call",
+   "lv": "viņš zvanīs"
+  },
+  "participle": {
+   "en": "called",
+   "lv": "zvanījis"
+  }
+ },
+ {
+  "id": "a2:11",
+  "infinitive": {
+   "en": "cancel",
+   "lv": "atcelt"
+  },
+  "present": {
+   "en": "I cancel · he cancels",
+   "lv": "es atceļu · viņš atceļ"
+  },
+  "continuous": {
+   "en": "he is cancelling",
+   "lv": "viņš pašlaik atceļ"
+  },
+  "past": {
+   "en": "he cancelled",
+   "lv": "viņš atcēla"
+  },
+  "perfect": {
+   "en": "he has cancelled",
+   "lv": "viņš ir atcēlis"
+  },
+  "future": {
+   "en": "he will cancel",
+   "lv": "viņš atcels"
+  },
+  "participle": {
+   "en": "cancelled",
+   "lv": "atcelts"
+  }
+ },
+ {
+  "id": "a2:1456",
+  "infinitive": {
+   "en": "carry",
+   "lv": "nest"
+  },
+  "present": {
+   "en": "I carry · he carries",
+   "lv": "es nesu · viņš nes"
+  },
+  "continuous": {
+   "en": "he is carrying",
+   "lv": "viņš pašlaik nes"
+  },
+  "past": {
+   "en": "he carried",
+   "lv": "viņš nesa"
+  },
+  "perfect": {
+   "en": "he has carried",
+   "lv": "viņš ir nesis"
+  },
+  "future": {
+   "en": "he will carry",
+   "lv": "viņš nesīs"
+  },
+  "participle": {
+   "en": "carried",
+   "lv": "nests"
+  }
+ },
+ {
+  "id": "a1:487",
+  "infinitive": {
+   "en": "clean",
+   "lv": "tīrīt"
+  },
+  "present": {
+   "en": "I clean · he cleans",
+   "lv": "es tīru · viņš tīra"
+  },
+  "continuous": {
+   "en": "he is cleaning",
+   "lv": "viņš pašlaik tīra"
+  },
+  "past": {
+   "en": "he cleaned",
+   "lv": "viņš tīrīja"
+  },
+  "perfect": {
+   "en": "he has cleaned",
+   "lv": "viņš ir tīrījis"
+  },
+  "future": {
+   "en": "he will clean",
+   "lv": "viņš tīrīs"
+  },
+  "participle": {
+   "en": "cleaned",
+   "lv": "tīrīts"
+  }
+ },
+ {
+  "id": "a2:1228",
+  "infinitive": {
+   "en": "close",
+   "lv": "aizvērt • slēgt"
+  },
+  "present": {
+   "en": "I close · he closes",
+   "lv": "es aizveru · viņš aizver"
+  },
+  "continuous": {
+   "en": "he is closing",
+   "lv": "viņš pašlaik aizver"
+  },
+  "past": {
+   "en": "he closed",
+   "lv": "viņš aizvēra"
+  },
+  "perfect": {
+   "en": "he has closed",
+   "lv": "viņš ir aizvēris"
+  },
+  "future": {
+   "en": "he will close",
+   "lv": "viņš aizvērs"
+  },
+  "participle": {
+   "en": "closed",
+   "lv": "aizvērts"
+  }
+ },
+ {
+  "id": "a1:317",
+  "infinitive": {
+   "en": "cook",
+   "lv": "gatavot"
+  },
+  "present": {
+   "en": "I cook · he cooks",
+   "lv": "es gatavoju · viņš gatavo"
+  },
+  "continuous": {
+   "en": "he is cooking",
+   "lv": "viņš pašlaik gatavo"
+  },
+  "past": {
+   "en": "he cooked",
+   "lv": "viņš gatavoja"
+  },
+  "perfect": {
+   "en": "he has cooked",
+   "lv": "viņš ir gatavojis"
+  },
+  "future": {
+   "en": "he will cook",
+   "lv": "viņš gatavos"
+  },
+  "participle": {
+   "en": "cooked",
+   "lv": "gatavots"
+  }
+ },
+ {
+  "id": "a1:650",
+  "infinitive": {
+   "en": "cry",
+   "lv": "raudāt"
+  },
+  "present": {
+   "en": "I cry · he cries",
+   "lv": "es raudu · viņš raud"
+  },
+  "continuous": {
+   "en": "he is crying",
+   "lv": "viņš pašlaik raud"
+  },
+  "past": {
+   "en": "he cried",
+   "lv": "viņš raudāja"
+  },
+  "perfect": {
+   "en": "he has cried",
+   "lv": "viņš ir raudājis"
+  },
+  "future": {
+   "en": "he will cry",
+   "lv": "viņš raudās"
+  },
+  "participle": {
+   "en": "cried",
+   "lv": "raudājis"
+  }
+ },
+ {
+  "id": "a1:588",
+  "infinitive": {
+   "en": "dance",
+   "lv": "dejot"
+  },
+  "present": {
+   "en": "I dance · he dances",
+   "lv": "es dejoju · viņš dejo"
+  },
+  "continuous": {
+   "en": "he is dancing",
+   "lv": "viņš pašlaik dejo"
+  },
+  "past": {
+   "en": "he danced",
+   "lv": "viņš dejoja"
+  },
+  "perfect": {
+   "en": "he has danced",
+   "lv": "viņš ir dejojis"
+  },
+  "future": {
+   "en": "he will dance",
+   "lv": "viņš dejos"
+  },
+  "participle": {
+   "en": "danced",
+   "lv": "dejojis"
+  }
+ },
+ {
+  "id": "a2:1380",
+  "infinitive": {
+   "en": "die",
+   "lv": "mirt • nomirt"
+  },
+  "present": {
+   "en": "I die · he dies",
+   "lv": "es mirstu · viņš mirst"
+  },
+  "continuous": {
+   "en": "he is dying",
+   "lv": "viņš pašlaik mirst"
+  },
+  "past": {
+   "en": "he died",
+   "lv": "viņš mira"
+  },
+  "perfect": {
+   "en": "he has died",
+   "lv": "viņš ir miris"
+  },
+  "future": {
+   "en": "he will die",
+   "lv": "viņš mirs"
+  },
+  "participle": {
+   "en": "died",
+   "lv": "miris"
+  }
+ },
+ {
+  "id": "a1:257",
+  "infinitive": {
+   "en": "greet",
+   "lv": "sveicināt"
+  },
+  "present": {
+   "en": "I greet · he greets",
+   "lv": "es sveicinu · viņš sveicina"
+  },
+  "continuous": {
+   "en": "he is greeting",
+   "lv": "viņš pašlaik sveicina"
+  },
+  "past": {
+   "en": "he greeted",
+   "lv": "viņš sveicināja"
+  },
+  "perfect": {
+   "en": "he has greeted",
+   "lv": "viņš ir sveicinājis"
+  },
+  "future": {
+   "en": "he will greet",
+   "lv": "viņš sveicinās"
+  },
+  "participle": {
+   "en": "greeted",
+   "lv": "sveicināts"
+  }
+ },
+ {
+  "id": "a1:277",
+  "infinitive": {
+   "en": "help",
+   "lv": "palīdzēt"
+  },
+  "present": {
+   "en": "I help · he helps",
+   "lv": "es palīdzu · viņš palīdz"
+  },
+  "continuous": {
+   "en": "he is helping",
+   "lv": "viņš pašlaik palīdz"
+  },
+  "past": {
+   "en": "he helped",
+   "lv": "viņš palīdzēja"
+  },
+  "perfect": {
+   "en": "he has helped",
+   "lv": "viņš ir palīdzējis"
+  },
+  "future": {
+   "en": "he will help",
+   "lv": "viņš palīdzēs"
+  },
+  "participle": {
+   "en": "helped",
+   "lv": "palīdzējis"
+  }
+ },
+ {
+  "id": "a1:321",
+  "infinitive": {
+   "en": "kiss",
+   "lv": "skūpstīt"
+  },
+  "present": {
+   "en": "I kiss · he kisses",
+   "lv": "es skūpstu · viņš skūpsta"
+  },
+  "continuous": {
+   "en": "he is kissing",
+   "lv": "viņš pašlaik skūpsta"
+  },
+  "past": {
+   "en": "he kissed",
+   "lv": "viņš skūpstīja"
+  },
+  "perfect": {
+   "en": "he has kissed",
+   "lv": "viņš ir skūpstījis"
+  },
+  "future": {
+   "en": "he will kiss",
+   "lv": "viņš skūpstīs"
+  },
+  "participle": {
+   "en": "kissed",
+   "lv": "skūpstīts"
+  }
+ },
+ {
+  "id": "a1:323",
+  "infinitive": {
+   "en": "laugh",
+   "lv": "smieties"
+  },
+  "present": {
+   "en": "I laugh · he laughs",
+   "lv": "es smejos · viņš smejas"
+  },
+  "continuous": {
+   "en": "he is laughing",
+   "lv": "viņš pašlaik smejas"
+  },
+  "past": {
+   "en": "he laughed",
+   "lv": "viņš smējās"
+  },
+  "perfect": {
+   "en": "he has laughed",
+   "lv": "viņš ir smējies"
+  },
+  "future": {
+   "en": "he will laugh",
+   "lv": "viņš smiesies"
+  },
+  "participle": {
+   "en": "laughed",
+   "lv": "smējies"
+  }
+ },
+ {
+  "id": "a1:225",
+  "infinitive": {
+   "en": "like",
+   "lv": "patikt"
+  },
+  "present": {
+   "en": "I like · he likes",
+   "lv": "man patīk · viņam patīk"
+  },
+  "continuous": {
+   "en": "",
+   "lv": ""
+  },
+  "past": {
+   "en": "he liked",
+   "lv": "viņam patika"
+  },
+  "perfect": {
+   "en": "he has liked",
+   "lv": "viņam ir paticis"
+  },
+  "future": {
+   "en": "he will like",
+   "lv": "viņam patiks"
+  },
+  "participle": {
+   "en": "liked",
+   "lv": "paticis"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "listen",
+   "lv": "klausīties"
+  },
+  "present": {
+   "en": "I listen · he listens",
+   "lv": "es klausos · viņš klausās"
+  },
+  "continuous": {
+   "en": "he is listening",
+   "lv": "viņš pašlaik klausās"
+  },
+  "past": {
+   "en": "he listened",
+   "lv": "viņš klausījās"
+  },
+  "perfect": {
+   "en": "he has listened",
+   "lv": "viņš ir klausījies"
+  },
+  "future": {
+   "en": "he will listen",
+   "lv": "viņš klausīsies"
+  },
+  "participle": {
+   "en": "listened",
+   "lv": "klausījies"
+  }
+ },
+ {
+  "id": "a1:360",
+  "infinitive": {
+   "en": "live",
+   "lv": "dzīvot"
+  },
+  "present": {
+   "en": "I live · he lives",
+   "lv": "es dzīvoju · viņš dzīvo"
+  },
+  "continuous": {
+   "en": "he is living",
+   "lv": "viņš pašlaik dzīvo"
+  },
+  "past": {
+   "en": "he lived",
+   "lv": "viņš dzīvoja"
+  },
+  "perfect": {
+   "en": "he has lived",
+   "lv": "viņš ir dzīvojis"
+  },
+  "future": {
+   "en": "he will live",
+   "lv": "viņš dzīvos"
+  },
+  "participle": {
+   "en": "lived",
+   "lv": "dzīvojis"
+  }
+ },
+ {
+  "id": "a1:510",
+  "infinitive": {
+   "en": "look",
+   "lv": "skatīties"
+  },
+  "present": {
+   "en": "I look · he looks",
+   "lv": "es skatos · viņš skatās"
+  },
+  "continuous": {
+   "en": "he is looking",
+   "lv": "viņš pašlaik skatās"
+  },
+  "past": {
+   "en": "he looked",
+   "lv": "viņš skatījās"
+  },
+  "perfect": {
+   "en": "he has looked",
+   "lv": "viņš ir skatījies"
+  },
+  "future": {
+   "en": "he will look",
+   "lv": "viņš skatīsies"
+  },
+  "participle": {
+   "en": "looked",
+   "lv": "skatījies"
+  }
+ },
+ {
+  "id": "a1:375",
+  "infinitive": {
+   "en": "love",
+   "lv": "mīlēt"
+  },
+  "present": {
+   "en": "I love · he loves",
+   "lv": "es mīlu · viņš mīl"
+  },
+  "continuous": {
+   "en": "",
+   "lv": ""
+  },
+  "past": {
+   "en": "he loved",
+   "lv": "viņš mīlēja"
+  },
+  "perfect": {
+   "en": "he has loved",
+   "lv": "viņš ir mīlējis"
+  },
+  "future": {
+   "en": "he will love",
+   "lv": "viņš mīlēs"
+  },
+  "participle": {
+   "en": "loved",
+   "lv": "mīlēts"
+  }
+ },
+ {
+  "id": "a1:106",
+  "infinitive": {
+   "en": "need",
+   "lv": "vajadzēt"
+  },
+  "present": {
+   "en": "I need · he needs",
+   "lv": "man vajag · viņam vajag"
+  },
+  "continuous": {
+   "en": "",
+   "lv": ""
+  },
+  "past": {
+   "en": "he needed",
+   "lv": "viņam vajadzēja"
+  },
+  "perfect": {
+   "en": "he has needed",
+   "lv": "viņam ir vajadzējis"
+  },
+  "future": {
+   "en": "he will need",
+   "lv": "viņam vajadzēs"
+  },
+  "participle": {
+   "en": "needed",
+   "lv": "vajadzējis"
+  }
+ },
+ {
+  "id": "a1:460",
+  "infinitive": {
+   "en": "open",
+   "lv": "atvērt"
+  },
+  "present": {
+   "en": "I open · he opens",
+   "lv": "es atveru · viņš atver"
+  },
+  "continuous": {
+   "en": "he is opening",
+   "lv": "viņš pašlaik atver"
+  },
+  "past": {
+   "en": "he opened",
+   "lv": "viņš atvēra"
+  },
+  "perfect": {
+   "en": "he has opened",
+   "lv": "viņš ir atvēris"
+  },
+  "future": {
+   "en": "he will open",
+   "lv": "viņš atvērs"
+  },
+  "participle": {
+   "en": "opened",
+   "lv": "atvērts"
+  }
+ },
+ {
+  "id": "a1:391",
+  "infinitive": {
+   "en": "paint",
+   "lv": "gleznot • krāsot"
+  },
+  "present": {
+   "en": "I paint · he paints",
+   "lv": "es gleznoju · viņš glezno"
+  },
+  "continuous": {
+   "en": "he is painting",
+   "lv": "viņš pašlaik glezno"
+  },
+  "past": {
+   "en": "he painted",
+   "lv": "viņš gleznoja"
+  },
+  "perfect": {
+   "en": "he has painted",
+   "lv": "viņš ir gleznojis"
+  },
+  "future": {
+   "en": "he will paint",
+   "lv": "viņš gleznos"
+  },
+  "participle": {
+   "en": "painted",
+   "lv": "gleznots"
+  }
+ },
+ {
+  "id": "a2:1700",
+  "infinitive": {
+   "en": "plan",
+   "lv": "plānot"
+  },
+  "present": {
+   "en": "I plan · he plans",
+   "lv": "es plānoju · viņš plāno"
+  },
+  "continuous": {
+   "en": "he is planning",
+   "lv": "viņš pašlaik plāno"
+  },
+  "past": {
+   "en": "he planned",
+   "lv": "viņš plānoja"
+  },
+  "perfect": {
+   "en": "he has planned",
+   "lv": "viņš ir plānojis"
+  },
+  "future": {
+   "en": "he will plan",
+   "lv": "viņš plānos"
+  },
+  "participle": {
+   "en": "planned",
+   "lv": "plānots"
+  }
+ },
+ {
+  "id": "a1:572",
+  "infinitive": {
+   "en": "play",
+   "lv": "spēlēt • spēlēties"
+  },
+  "present": {
+   "en": "I play · he plays",
+   "lv": "es spēlēju · viņš spēlē"
+  },
+  "continuous": {
+   "en": "he is playing",
+   "lv": "viņš pašlaik spēlē"
+  },
+  "past": {
+   "en": "he played",
+   "lv": "viņš spēlēja"
+  },
+  "perfect": {
+   "en": "he has played",
+   "lv": "viņš ir spēlējis"
+  },
+  "future": {
+   "en": "he will play",
+   "lv": "viņš spēlēs"
+  },
+  "participle": {
+   "en": "played",
+   "lv": "spēlēts"
+  }
+ },
+ {
+  "id": "a2:1481",
+  "infinitive": {
+   "en": "practise",
+   "lv": "vingrināties • trenēties"
+  },
+  "present": {
+   "en": "I practise · he practises",
+   "lv": "es vingrinos · viņš vingrinās"
+  },
+  "continuous": {
+   "en": "he is practising",
+   "lv": "viņš pašlaik vingrinās"
+  },
+  "past": {
+   "en": "he practised",
+   "lv": "viņš vingrinājās"
+  },
+  "perfect": {
+   "en": "he has practised",
+   "lv": "viņš ir vingrinājies"
+  },
+  "future": {
+   "en": "he will practise",
+   "lv": "viņš vingrināsies"
+  },
+  "participle": {
+   "en": "practised",
+   "lv": "vingrinājies"
+  }
+ },
+ {
+  "id": "a1:495",
+  "infinitive": {
+   "en": "rain",
+   "lv": "līt"
+  },
+  "present": {
+   "en": "it rains",
+   "lv": "līst"
+  },
+  "continuous": {
+   "en": "it is raining",
+   "lv": "pašlaik līst"
+  },
+  "past": {
+   "en": "it rained",
+   "lv": "lija"
+  },
+  "perfect": {
+   "en": "it has rained",
+   "lv": "ir lijis"
+  },
+  "future": {
+   "en": "it will rain",
+   "lv": "līs"
+  },
+  "participle": {
+   "en": "rained",
+   "lv": "lijis"
+  }
+ },
+ {
+  "id": "a1:322",
+  "infinitive": {
+   "en": "smile",
+   "lv": "smaidīt"
+  },
+  "present": {
+   "en": "I smile · he smiles",
+   "lv": "es smaidu · viņš smaida"
+  },
+  "continuous": {
+   "en": "he is smiling",
+   "lv": "viņš pašlaik smaida"
+  },
+  "past": {
+   "en": "he smiled",
+   "lv": "viņš smaidīja"
+  },
+  "perfect": {
+   "en": "he has smiled",
+   "lv": "viņš ir smaidījis"
+  },
+  "future": {
+   "en": "he will smile",
+   "lv": "viņš smaidīs"
+  },
+  "participle": {
+   "en": "smiled",
+   "lv": "smaidījis"
+  }
+ },
+ {
+  "id": "a1:490",
+  "infinitive": {
+   "en": "smoke",
+   "lv": "smēķēt"
+  },
+  "present": {
+   "en": "I smoke · he smokes",
+   "lv": "es smēķēju · viņš smēķē"
+  },
+  "continuous": {
+   "en": "he is smoking",
+   "lv": "viņš pašlaik smēķē"
+  },
+  "past": {
+   "en": "he smoked",
+   "lv": "viņš smēķēja"
+  },
+  "perfect": {
+   "en": "he has smoked",
+   "lv": "viņš ir smēķējis"
+  },
+  "future": {
+   "en": "he will smoke",
+   "lv": "viņš smēķēs"
+  },
+  "participle": {
+   "en": "smoked",
+   "lv": "smēķēts"
+  }
+ },
+ {
+  "id": "a1:518",
+  "infinitive": {
+   "en": "snow",
+   "lv": "snigt"
+  },
+  "present": {
+   "en": "it snows",
+   "lv": "snieg"
+  },
+  "continuous": {
+   "en": "it is snowing",
+   "lv": "pašlaik snieg"
+  },
+  "past": {
+   "en": "it snowed",
+   "lv": "sniga"
+  },
+  "perfect": {
+   "en": "it has snowed",
+   "lv": "ir snidzis"
+  },
+  "future": {
+   "en": "it will snow",
+   "lv": "snigs"
+  },
+  "participle": {
+   "en": "snowed",
+   "lv": "snidzis"
+  }
+ },
+ {
+  "id": "a1:14",
+  "infinitive": {
+   "en": "start",
+   "lv": "sākt"
+  },
+  "present": {
+   "en": "I start · he starts",
+   "lv": "es sāku · viņš sāk"
+  },
+  "continuous": {
+   "en": "he is starting",
+   "lv": "viņš pašlaik sāk"
+  },
+  "past": {
+   "en": "he started",
+   "lv": "viņš sāka"
+  },
+  "perfect": {
+   "en": "he has started",
+   "lv": "viņš ir sācis"
+  },
+  "future": {
+   "en": "he will start",
+   "lv": "viņš sāks"
+  },
+  "participle": {
+   "en": "started",
+   "lv": "sākts"
+  }
+ },
+ {
+  "id": "a1:101",
+  "infinitive": {
+   "en": "stay",
+   "lv": "palikt"
+  },
+  "present": {
+   "en": "I stay · he stays",
+   "lv": "es palieku · viņš paliek"
+  },
+  "continuous": {
+   "en": "he is staying",
+   "lv": "viņš pašlaik paliek"
+  },
+  "past": {
+   "en": "he stayed",
+   "lv": "viņš palika"
+  },
+  "perfect": {
+   "en": "he has stayed",
+   "lv": "viņš ir palicis"
+  },
+  "future": {
+   "en": "he will stay",
+   "lv": "viņš paliks"
+  },
+  "participle": {
+   "en": "stayed",
+   "lv": "palicis"
+  }
+ },
+ {
+  "id": "a1:31",
+  "infinitive": {
+   "en": "stop",
+   "lv": "apturēt • apstāties"
+  },
+  "present": {
+   "en": "I stop · he stops",
+   "lv": "es apturu · viņš aptur"
+  },
+  "continuous": {
+   "en": "he is stopping",
+   "lv": "viņš pašlaik aptur"
+  },
+  "past": {
+   "en": "he stopped",
+   "lv": "viņš apturēja"
+  },
+  "perfect": {
+   "en": "he has stopped",
+   "lv": "viņš ir apturējis"
+  },
+  "future": {
+   "en": "he will stop",
+   "lv": "viņš apturēs"
+  },
+  "participle": {
+   "en": "stopped",
+   "lv": "apturēts"
+  }
+ },
+ {
+  "id": "a2:1405",
+  "infinitive": {
+   "en": "study",
+   "lv": "studēt • mācīties"
+  },
+  "present": {
+   "en": "I study · he studies",
+   "lv": "es studēju · viņš studē"
+  },
+  "continuous": {
+   "en": "he is studying",
+   "lv": "viņš pašlaik studē"
+  },
+  "past": {
+   "en": "he studied",
+   "lv": "viņš studēja"
+  },
+  "perfect": {
+   "en": "he has studied",
+   "lv": "viņš ir studējis"
+  },
+  "future": {
+   "en": "he will study",
+   "lv": "viņš studēs"
+  },
+  "participle": {
+   "en": "studied",
+   "lv": "studēts"
+  }
+ },
+ {
+  "id": "a1:492",
+  "infinitive": {
+   "en": "talk",
+   "lv": "runāt"
+  },
+  "present": {
+   "en": "I talk · he talks",
+   "lv": "es runāju · viņš runā"
+  },
+  "continuous": {
+   "en": "he is talking",
+   "lv": "viņš pašlaik runā"
+  },
+  "past": {
+   "en": "he talked",
+   "lv": "viņš runāja"
+  },
+  "perfect": {
+   "en": "he has talked",
+   "lv": "viņš ir runājis"
+  },
+  "future": {
+   "en": "he will talk",
+   "lv": "viņš runās"
+  },
+  "participle": {
+   "en": "talked",
+   "lv": "runāts"
+  }
+ },
+ {
+  "id": "a1:515",
+  "infinitive": {
+   "en": "taste",
+   "lv": "nogaršot • garšot"
+  },
+  "present": {
+   "en": "I taste · he tastes",
+   "lv": "es nogaršoju · viņš nogaršo"
+  },
+  "continuous": {
+   "en": "he is tasting",
+   "lv": "viņš pašlaik nogaršo"
+  },
+  "past": {
+   "en": "he tasted",
+   "lv": "viņš nogaršoja"
+  },
+  "perfect": {
+   "en": "he has tasted",
+   "lv": "viņš ir nogaršojis"
+  },
+  "future": {
+   "en": "he will taste",
+   "lv": "viņš nogaršos"
+  },
+  "participle": {
+   "en": "tasted",
+   "lv": "nogaršots"
+  }
+ },
+ {
+  "id": "a1:127",
+  "infinitive": {
+   "en": "thank",
+   "lv": "pateikties"
+  },
+  "present": {
+   "en": "I thank · he thanks",
+   "lv": "es pateicos · viņš pateicas"
+  },
+  "continuous": {
+   "en": "he is thanking",
+   "lv": "viņš pašlaik pateicas"
+  },
+  "past": {
+   "en": "he thanked",
+   "lv": "viņš pateicās"
+  },
+  "perfect": {
+   "en": "he has thanked",
+   "lv": "viņš ir pateicies"
+  },
+  "future": {
+   "en": "he will thank",
+   "lv": "viņš pateiksies"
+  },
+  "participle": {
+   "en": "thanked",
+   "lv": "pateicies"
+  }
+ },
+ {
+  "id": "a2:1148",
+  "infinitive": {
+   "en": "travel",
+   "lv": "ceļot"
+  },
+  "present": {
+   "en": "I travel · he travels",
+   "lv": "es ceļoju · viņš ceļo"
+  },
+  "continuous": {
+   "en": "he is travelling",
+   "lv": "viņš pašlaik ceļo"
+  },
+  "past": {
+   "en": "he travelled",
+   "lv": "viņš ceļoja"
+  },
+  "perfect": {
+   "en": "he has travelled",
+   "lv": "viņš ir ceļojis"
+  },
+  "future": {
+   "en": "he will travel",
+   "lv": "viņš ceļos"
+  },
+  "participle": {
+   "en": "travelled",
+   "lv": "ceļojis"
+  }
+ },
+ {
+  "id": "a1:622",
+  "infinitive": {
+   "en": "try",
+   "lv": "mēģināt"
+  },
+  "present": {
+   "en": "I try · he tries",
+   "lv": "es mēģinu · viņš mēģina"
+  },
+  "continuous": {
+   "en": "he is trying",
+   "lv": "viņš pašlaik mēģina"
+  },
+  "past": {
+   "en": "he tried",
+   "lv": "viņš mēģināja"
+  },
+  "perfect": {
+   "en": "he has tried",
+   "lv": "viņš ir mēģinājis"
+  },
+  "future": {
+   "en": "he will try",
+   "lv": "viņš mēģinās"
+  },
+  "participle": {
+   "en": "tried",
+   "lv": "mēģināts"
+  }
+ },
+ {
+  "id": "a1:83",
+  "infinitive": {
+   "en": "use",
+   "lv": "lietot"
+  },
+  "present": {
+   "en": "I use · he uses",
+   "lv": "es lietoju · viņš lieto"
+  },
+  "continuous": {
+   "en": "he is using",
+   "lv": "viņš pašlaik lieto"
+  },
+  "past": {
+   "en": "he used",
+   "lv": "viņš lietoja"
+  },
+  "perfect": {
+   "en": "he has used",
+   "lv": "viņš ir lietojis"
+  },
+  "future": {
+   "en": "he will use",
+   "lv": "viņš lietos"
+  },
+  "participle": {
+   "en": "used",
+   "lv": "lietots"
+  }
+ },
+ {
+  "id": "a1:89",
+  "infinitive": {
+   "en": "visit",
+   "lv": "apmeklēt"
+  },
+  "present": {
+   "en": "I visit · he visits",
+   "lv": "es apmeklēju · viņš apmeklē"
+  },
+  "continuous": {
+   "en": "he is visiting",
+   "lv": "viņš pašlaik apmeklē"
+  },
+  "past": {
+   "en": "he visited",
+   "lv": "viņš apmeklēja"
+  },
+  "perfect": {
+   "en": "he has visited",
+   "lv": "viņš ir apmeklējis"
+  },
+  "future": {
+   "en": "he will visit",
+   "lv": "viņš apmeklēs"
+  },
+  "participle": {
+   "en": "visited",
+   "lv": "apmeklēts"
+  }
+ },
+ {
+  "id": "a1:642",
+  "infinitive": {
+   "en": "wait",
+   "lv": "gaidīt"
+  },
+  "present": {
+   "en": "I wait · he waits",
+   "lv": "es gaidu · viņš gaida"
+  },
+  "continuous": {
+   "en": "he is waiting",
+   "lv": "viņš pašlaik gaida"
+  },
+  "past": {
+   "en": "he waited",
+   "lv": "viņš gaidīja"
+  },
+  "perfect": {
+   "en": "he has waited",
+   "lv": "viņš ir gaidījis"
+  },
+  "future": {
+   "en": "he will wait",
+   "lv": "viņš gaidīs"
+  },
+  "participle": {
+   "en": "waited",
+   "lv": "gaidīts"
+  }
+ },
+ {
+  "id": "a1:413",
+  "infinitive": {
+   "en": "want",
+   "lv": "gribēt • vēlēties"
+  },
+  "present": {
+   "en": "I want · he wants",
+   "lv": "es gribu · viņš grib"
+  },
+  "continuous": {
+   "en": "",
+   "lv": ""
+  },
+  "past": {
+   "en": "he wanted",
+   "lv": "viņš gribēja"
+  },
+  "perfect": {
+   "en": "he has wanted",
+   "lv": "viņš ir gribējis"
+  },
+  "future": {
+   "en": "he will want",
+   "lv": "viņš gribēs"
+  },
+  "participle": {
+   "en": "wanted",
+   "lv": "gribēts"
+  }
+ },
+ {
+  "id": "a1:645",
+  "infinitive": {
+   "en": "wash",
+   "lv": "mazgāt"
+  },
+  "present": {
+   "en": "I wash · he washes",
+   "lv": "es mazgāju · viņš mazgā"
+  },
+  "continuous": {
+   "en": "he is washing",
+   "lv": "viņš pašlaik mazgā"
+  },
+  "past": {
+   "en": "he washed",
+   "lv": "viņš mazgāja"
+  },
+  "perfect": {
+   "en": "he has washed",
+   "lv": "viņš ir mazgājis"
+  },
+  "future": {
+   "en": "he will wash",
+   "lv": "viņš mazgās"
+  },
+  "participle": {
+   "en": "washed",
+   "lv": "mazgāts"
+  }
+ },
+ {
+  "id": "a1:43",
+  "infinitive": {
+   "en": "work",
+   "lv": "strādāt"
+  },
+  "present": {
+   "en": "I work · he works",
+   "lv": "es strādāju · viņš strādā"
+  },
+  "continuous": {
+   "en": "he is working",
+   "lv": "viņš pašlaik strādā"
+  },
+  "past": {
+   "en": "he worked",
+   "lv": "viņš strādāja"
+  },
+  "perfect": {
+   "en": "he has worked",
+   "lv": "viņš ir strādājis"
+  },
+  "future": {
+   "en": "he will work",
+   "lv": "viņš strādās"
+  },
+  "participle": {
+   "en": "worked",
+   "lv": "strādājis"
+  }
+ }
+]

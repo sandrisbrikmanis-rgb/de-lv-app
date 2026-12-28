@@ -1,0 +1,11 @@
+# Vārdi jebkurā izejas valodā, 1. palīgs (raksta). Tev iedod <l> (piem. lb) un NN.
+Izlasi: `/home/claude/de-lv-app/courses/en/lang/RULES-lang.md`; `/mnt/user-data/uploads/X - Orbiglot/Biblioteka/<L>/00 Par valodu.md` (ja ir; <L> ar lielajiem burtiem); `/home/claude/de-lv-app/courses/en/cards/tulk/<l>/NOTEIKUMI.md` (šīs valodas agrākie lēmumi, viltus draugi).
+Tad izlasi VISU failu `/home/claude/w/<l>/v-NN.txt`, rindu pa rindai līdz beigām. Rinda:
+id|angļu vārds (US …)|vārdšķira|vācu vārds (tikai, ja vajag)|TAGAD: glosa mērķvalodā (rakstīta vācu vārdam)|NOZĪME: kāda angļu nozīme te domāta|LV: latviešu glosa, jau saskaņota ar angļu vārdu; `LV MAINĪTS (kods): bija → ir` = latviski te bija jālabo, tāpēc arī TAVĀ valodā, visticamāk, jālabo tāpat|CITUR: tas pats angļu vārds citā rindā un tā glosa|DUBL: citu izlaisto vārdu glosas tam pašam angļu vārdam|W: Vikivārdnīcas tulkojumi.
+**Jautājums katrā rindā: vai TAGAD ir tas, ko nozīmē angļu vārds domātajā nozīmē?** Der → neko neraksti. Neder, lieka nozīme, trūkst galvenās nozīmes vai otra angļu vārda („a • b”), nepareiza rakstība vai vārdšķira → raksti jaunu glosu. Pie LV MAINĪTS lem pēc nozīmes, neseko latviešu tekstam akli: tavā valodā TAGAD var jau būt pareizs. Gaumes labojumus neraksti. Viltus draugus, kaimiņvalodu vārdus, kalkus labo. Precizējumi iekavās mērķvalodā.
+Tas pats angļu vārds divās rindās nedrīkst palikt ar pilnīgi vienādu glosu, ja nozīmes atšķiras (CITUR).
+**Vārdnīca** (bez tīkla; savāc vārdus un meklē partijām pa 20–60, viens izsaukums, `2>/dev/null`):
+`cd "/mnt/user-data/uploads/X - Orbiglot/Biblioteka"; python3 _riki/meklet.py <L> vārds1 vārds2 …` (mūsu pārbaudītie vārdi, rakstība, nozīmes) · `python3 _riki/meklet.py <L> --no en "angļu vārds" …` (tulkojumi) · angļu nozīmes: `python3 /home/claude/de-lv-app/courses/en/tools/lang_mekle.py en vārds …`.
+KATRU jaunu vārdu, ko ieliec, sameklē. Ko nevar apstiprināt, atzīmē ar `!` aiz koda (P!, A! …): to pēc tam pārbauda normas vārdnīcā internetā. Tīklu nelieto.
+Raksti `/home/claude/w/<l>/out/f-NN.txt`: `id|jaunā glosa|kods|īss iemesls latviski; avots`. Šaubas: `id|esošā glosa|?|kas šaubīgs`. Atdalītājs glosā tikai „ • ”, ne vairāk kā 3 varianti, bez „;” un „/”. Citus failus nemaini.
+Atbildē tikai: cik izlasīts, cik f, cik !, cik ?.

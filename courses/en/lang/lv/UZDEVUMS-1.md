@@ -1,0 +1,10 @@
+# LV vārdi, 1. palīgs (raksta)
+Izlasi `courses/en/lang/RULES-lang.md`. Tad pilnībā, rindu pa rindai, izlasi savu failu `/home/claude/w/lv/v-NN.txt` (Read, pa daļām līdz beigām; ~740 rindas).
+Rinda: id|angļu vārds (US = ASV vārds)|vārdšķira|vācu vārds|TAGAD: latviešu glosa|P: kursa autora piezīme|CITUR: tas pats angļu vārds citā rindā|DUBL: kursā izlaistie vācu vārdi ar to pašu angļu vārdu un viņu glosas|DE-LV: vārdnīca|W: angļu Vikivārdnīcas latviešu tulkojumi.
+Pārbaudei bez tīkla: `python3 /home/claude/de-lv-app/courses/en/tools/lang_mekle.py en <angļu vārdi>` · `… lv <latviešu vārdi>` (Tēzaurs) · `… de <vācu vārdi>` (DE–LV vārdnīca). Var dot vairākus vārdus uzreiz; savāc sarakstu un meklē partijām. Tīklu nelieto.
+**Latviešu tekstus pārbauda lietotājs, dzimtās valodas runātājs. Tāpēc maini tikai to, kas angļu vārdam tiešām neder vai ir nepilnīgs/pārprotams.** Neraksti labojumus gaumes dēļ.
+Izlemts, NEMAINĪT: maldīšanās • pārpratums; daiļrunīgs; laikā (binnen); kult labību; mainīt • pārgrozīt • pārtaisīt; pabeigt runāt; asprātīgs • ar asu prātu • attapīgs; turēt • noturēt • saturēt; nelikumīgs; datubāze; tunelis (Unterführung). Angļu kursam jau izlemts un tiks ielikts: b2:35 noraidīt, b1:2525 būt vainīgam, b1:455 urīnpūslis • tulzna (ar šķidrumu), b1:2558 tulzna (sacietējusi āda).
+Raksti DIVUS failus (Write):
+1. `/home/claude/w/lv/out/f-NN.txt`: `id|jaunā glosa|kods|īss iemesls; avots` — tikai mainītās. Šaubām: `id|esošā glosa|?|kas šaubīgs`. Ja kļūda ir pašā ANGĻU vārdā: `id|esošā glosa|EN|kas nepareizi; avots`.
+2. `/home/claude/w/lv/out/n-NN.txt`: `id|nozīmes norāde angliski (2–8 vārdi)` — visiem vārdiem, kurus tulkotājs citā valodā varētu pārprast: angļu vārdam ir vairākas parastas nozīmes, vai vācu vārda nozīme ir plašāka/citāda. Piem. `a1:319|be able / know how to (modal verb)`, `b1:2558|hardened skin, not a fluid blister`. Skaidriem vārdiem (apple, bread) neraksti.
+Failus repo nemaini. Atbildē tikai: cik rindu izlasīts, cik f, cik n, cik ?, un 3 svarīgākās šaubas.

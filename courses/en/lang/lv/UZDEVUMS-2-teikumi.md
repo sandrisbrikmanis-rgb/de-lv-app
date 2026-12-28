@@ -1,0 +1,4 @@
+# LV teikumi un darbības vārdi, 2. palīgs (pārbauda; nav rakstījis; tikai ziņo)
+1. `/home/claude/w/lv/p-teikumi.txt` (796): vai latviešu teikums atbilst ANGĻU teikumam (nozīme, persona, laiks, visi varianti „•”) un ir pareiza, dabiska latviešu valoda. Raksti `/home/claude/w/lv/rev/r-t.txt`: `idx|ieteikums|D/S|iemesls`.
+2. `/home/claude/de-lv-app/courses/en/lang/lv/verbi.tsv` (193) pret `/home/claude/de-lv-app/courses/en/verbs/verbs-en.tsv`: katra forma katrā kolonnā (tagadne 1. un 3. persona, pagātne, saliktā tagadne, nākotne, divdabis), vai nozīme atbilst angļu vārdam. Formas pārbaudi ar `python3 /home/claude/de-lv-app/courses/en/tools/lang_mekle.py lv <formas>`. Raksti `/home/claude/w/lv/rev/r-v.txt`: `id|kolonna|ieteikums|D/S|iemesls`.
+Izlasi visu līdz galam. Gaumes labojumus neiesaki. Neko citu nemaini. Atbildē: cik izlasīts, cik D, cik S.

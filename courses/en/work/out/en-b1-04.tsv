@@ -139,7 +139,7 @@ b1:1486	kegeln	go bowling				v	R3-EXPR	USAGE	I went bowling; ķegļi ar 9 = skit
 b1:1487	Kehle	throat	a	throats	c	n			
 b1:1488	kehren	sweep				v	DUP		a2:466
 b1:1489	Kehricht	sweepings			pl	n			saslaucītie gruži
-b1:1490	Kehrseite	other side	an	other sides	c	n			
+b1:1490	Kehrseite	the other side			np	n			
 b1:1491	Keil	wedge	a	wedges	c	n			
 b1:1492	Keim	germ • sprout	a • a	germs • sprouts	c	n	R1		germ arī mikrobs
 b1:1493	Kelch	goblet • chalice	a • a	goblets • chalices	c	n	R1		chalice = baznīcas biķeris
@@ -211,7 +211,7 @@ b1:1558	knüpfen	tie				v	DUP		b1:446
 b1:1559	knurren	growl				v			
 b1:1560	Köder	bait			u	n			
 b1:1561	Kohle	coal			u	n		USAGE	ogles = coal, vienskaitlī
-b1:1562	Kollegbuch	student record book	a	student record books	c	n			pēc LV glosas; Kollegbuch īstenībā = lekciju pierakstu klade
+b1:1562	Kollegbuch	lecture notebook	a	lecture notebooks	c	n			lekciju pierakstu klade (28.12.: bija student record book, tā ir atzīmju grāmatiņa)
 b1:1563	Kollektion	collection	a	collections	c	n	DUP		b1:2379
 b1:1564	Kollektiv	collective	a	collectives	c	n			
 b1:1565	Kolonie	colony	a	colonies	c	n			
