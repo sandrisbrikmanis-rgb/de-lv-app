@@ -38,3 +38,13 @@ Angļu jautājumus izlemj Claude pēc avotiem (secība RULES-en.md 2. punktā).
 ## 2026-12-26 — nozīmju pārbaude (lietotājs 09:10 „Ja.”)
 - hinterziehen b2:1124: embezzle (DUP) → **evade tax**. Kursā tagad 8 868 vārdi (B2 2 480), DUP 1 118.
 - **4. posmam (LV un citas glosas):** vācu kursā LV glosas mainītas pēc vācu vārda, bet angļu vārds šeit māca citu formu, tāpēc angļu kursā jābūt: b2:35 turn down = „noraidīt” (NE „tikt noraidītam”; ir arī kartīte), b1:2525 be to blame = „būt vainīgam” (NE „vaina”), b1:455 bladder • blister = „urīnpūslis • tulzna (ar šķidrumu)”, b1:2558 callus = „tulzna (sacietējusi āda)”.
+
+## 2026-12-28 — 4. posms: vārdi, teikumi, darbības vārdi 32 izejas valodās (`lang/`)
+- Lietotājs 28.12. 15:17: „Ja. Driksti nemt paligus cik vien nepieciesams.” Pamats: vācu kursa glosas (zars `papildinajums-vardi`), katra salīdzināta ar ANGĻU vārda nozīmi. Raksta viens, visas rindas pārlasa cits; katrā valodā 16 tīšas kļūdas (LV 20), visas atrastas.
+- Angļu ieraksti laboti: b1:1490 the other side, b1:1562 lecture notebook, b2:293 the scene of the fire, b2:734 the executive, c1:191 landscape • scenery, c1:404 security deposit • bail, b2:1316 the military, c1:334 the witching hour, c1:401 the judiciary.
+- Teikumos „tu”/„Jūs” izvēle paliek kā vācu kursā. DA un CS glosas sākas ar lielo burtu, kā vācu kursā.
+- Glosā ne vairāk kā 3 varianti; slāvu valodās 4 daļas (veidu pāris = viens variants).
+- Darbības vārdi: kur valodā nav saliktās pagātnes, perfect = past (slāvu val., PT). IT past = passato remoto, FR = passé simple, RO = perfectul simplu (kā vācu kursā). Vēlējuma formas nākotnes ailē nav ņemtas.
+- ES: artikuli glosās noņemti (348 rindas, vienādi ar pārējām); kur bez artikula vārds ir divnozīmīgs, precizējums iekavās.
+- IT, FR: taisnais apostrofs, kā esošajos teikumos.
+- Bibliotēka: `tools/lang_bib.py` ieliek visus vārdus un labojumus `Biblioteka/<L>/`.

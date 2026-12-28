@@ -1,0 +1,81 @@
+"""Ieliek 4. posma vārdus bibliotēkā: python3 tools/lang_bib.py <l> <Biblioteka> <izvades mape>
+vardi.tsv: jauna rinda katram vārdam+nozīmei, kas vēl nav; esošajām rindām pieliek kursu. parbauditie.tsv: labojumi pret vācu kursa glosu."""
+import csv,re,sys,os,html,unicodedata,json,tempfile
+l,B,O=sys.argv[1:4]; L=l.upper(); sys.path.insert(0,f'{B}/_riki'); import meklet as m; m.B=B
+D='2026-12-28'; K='EN kurss: vārdi'
+def rd(p): 
+    r=[x.rstrip('\n').split('\t') for x in open(p,encoding='utf-8')]; return [dict(zip(r[0],y+['']*(len(r[0])-len(y)))) for y in r[1:] if y!=['']]
+V=rd(f'lang/{l}/vardi.tsv'); LV={r['id']:r['glosa'] for r in rd('lang/lv/vardi.tsv')}; FX=rd(f'lang/{l}/labojumi.tsv')
+pos={}
+for i in [x for x in range(1,13) if os.path.exists(f'/home/claude/w/{l}/v-{x:02d}.txt')]:
+    for x in open(f'/home/claude/w/{l}/v-{i:02d}.txt',encoding='utf-8'):
+        x=x.split('|'); pos[x[0]]=x[2]
+P={'n':'lietvārds','v':'darbības vārds','adj':'īpašības vārds','adv':'apstākļa vārds','pron':'vietniekvārds','prep':'prievārds','conj':'saiklis','num':'skaitļa vārds','art':'artikuls'}
+AR=re.compile(r"^(der/die|der|die|das|ein|eine|el|la|los|las|un|una|de|het|en|ei|et|den|d'|l'|le|les|une|il|lo|o|a|os|as|um|uma|ο|η|το|ένας|μια|μία|ένα) ?(?=\S)",re.I)
+bare=lambda s:re.sub(r'\s+',' ',re.sub(r'\([^)]*\)','',s)).strip(' .!?…,')
+H=['vards','vardskira','dzimte','formas','nozime','skaidrojums','teikums','kurss','statuss','avots','datums','nozimes_nr']
+p=f'{B}/{L}/vardi.tsv'; R=[]
+if os.path.exists(p):
+    T=[s.split('\t') for s in open(p,encoding='utf-8').read().rstrip('\n').split('\n')]; h=T[0]
+    if 'nozimes_nr' not in h: h=h+['nozimes_nr']
+    assert h==H,h
+    R=[r+['']*(12-len(r)) for r in T[1:]]
+X=m.Val(L) if os.path.isdir(f'{B}/{L}') else None
+pons=json.load(open('/home/claude/w/pons-en.json')) if l=='de' else {}
+en=lambda s:re.sub(r'^(to be|to|be|a|an|the) ','',bare(s).lower())
+seen={}
+for r in R: seen.setdefault((r[0].lower(),r[4]),r)
+c={'jau':0,'jauni':0}; st={}
+def rakst(w):
+    if not X: return False
+    for t in re.findall(r"[^\W\d_]+(?:[’'][^\W\d_]+)*",w):
+        if X.V and X.V.execute('select 1 from nozimes where v=? or v=? limit 1',(t,t.lower())).fetchone(): continue
+        if X.F and X.F.execute('select 1 from formas where f=? or f=? limit 1',(t,t.lower())).fetchone(): continue
+        if any(h.lookup(t) or h.lookup(t.lower()) for h in X.H.values()): continue
+        return False
+    return True
+def noz(w,ens):
+    if not X or not X.V: return False
+    n=m.n(w); n2=m.n(AR.sub('',w)); 
+    for e in ens:
+        if X.T and any(m.n(re.sub(r"\([^)]*\)",'',s)) in (n,n2) for (s,) in X.T.execute('select es from no_en where en=? collate nocase',(e,))): return True
+        for (s,) in X.V.execute("select sk from nozimes where n in (?,?) and a='en'",(n,n2)):
+            if re.search(r'(^|[;,(:] ?|to |an? |the )'+re.escape(e)+r'($|[;,.:)( ])',s.lower()): return True
+    return False
+gloss={}
+for r in V:
+    ens=[en(e) for e in r['en'].split(' • ')]
+    for w in r['glosa'].split(' • '):
+        w=bare(w)
+        if not w: continue
+        dz=''
+        if l=='de':
+            a=re.match(r'(der/die|der|die|das) (?=[A-ZÄÖÜ])',w)
+            if a: dz=a[1]; w=w[a.end():]
+        lv='' if l=='lv' else LV[r['id']]; k=(w.lower(),lv)
+        if k in seen:
+            q=seen[k]
+            if K not in q[7]: q[7]=(q[7]+'; ' if q[7] else '')+f'{K} {r["id"]}'
+            c['jau']+=1; continue
+        a,b=rakst(w),noz(w,ens)
+        if l=='lb': s,av='pārbaudīts vārdnīcā','LOD.lu: vārds un nozīme (visas 4. posma glosas)'
+        elif b: s,av='pārbaudīts vārdnīcā','nozīmi apstiprina angļu Vikivārdnīca'+('; rakstība bibliotēkā' if a else '')
+        elif a: s,av='neapstiprināts','rakstība bibliotēkā ir; nozīmi avoti tieši neapstiprina, salīdzinājuši divi palīgi'
+        elif l=='de': s,av='neapstiprināts','rakstība vārdnīcā igerman98 nav; salīdzinājuši divi palīgi'
+        else: s,av='neapstiprināts','rakstība bibliotēkā nav atrasta; salīdzinājuši divi palīgi'
+        st[(s,a)]=st.get((s,a),0)+1; c['jauni']+=1
+        q=[w,P.get(pos.get(r['id'],''),''),dz,'',lv,'angļu: '+r['en'],'',f'{K} {r["id"]}',s,av,D,'']; seen[k]=q; R.append(q)
+R.sort(key=lambda r:(m.n(r[0]),r[0],r[4]))
+os.makedirs(f'{O}/{L}',exist_ok=True); assert all(len(r)==12 and not any('\n' in x or '\t' in x for x in r) for r in R)
+open(f'{O}/{L}/vardi.tsv','w',encoding='utf-8',newline='').write('\n'.join('\t'.join(r) for r in [H]+R)+'\n')
+pp=f'{B}/{L}/parbauditie.tsv'; old=open(pp,encoding='utf-8').read().rstrip('\n') if os.path.exists(pp) else 'vards\tnr\tkurss\tspriedums\taizstaj\tavots\tdatums'
+G={x['id']:x for x in V}; base={}
+for i in [x for x in range(1,13) if os.path.exists(f'/home/claude/w/{l}/v-{x:02d}.txt')]:
+    for x in open(f'/home/claude/w/{l}/v-{i:02d}.txt',encoding='utf-8'):
+        x=x.rstrip('\n').split('|'); base[x[0]]=x
+new=[]
+for f in FX:
+    i=f['id']; b=next((y for y in base[i] if y.startswith('TAGAD')),None); b=re.sub(r'^TAGAD:? *','',b) if b else ''
+    new.append('\t'.join([b,i,f'{K} (angļu: {G[i]["en"]})','labots angļu kursam (salīdzināts ar angļu vārdu; vācu kursā var būt pareizi)',f['glosa'],f['iemesls'].replace('\t',' '),D]))
+if K not in old: open(f'{O}/{L}/parbauditie.tsv','w',encoding='utf-8',newline='').write(old+'\n'+'\n'.join(new)+'\n')
+print(l,len(R),c,{f'{k[0]}/{"rakst" if k[1] else "-"}':v for k,v in st.items()},'labojumi',len(new))
