@@ -848,7 +848,7 @@ const COURSE_LESSON_DATA = {
             "de": "Herr Lehrer, bitte spitzen Sie diesen Bleistift an!"
           },
           {
-            "lv": "Læg den blyant der fra dig!",
+            "lv": "Læg den blyant dér fra dig!",
             "de": "Leg jenen Bleistift hin!"
           },
           {
