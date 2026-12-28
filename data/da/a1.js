@@ -30009,7 +30009,7 @@ const A1_WORDS = [
       "explanation": [
         "Hovedpointe: der Urlaub er et hankønsnavneord, der betyder ferie fra arbejdet. Flertal die Urlaube er sjældent. Man siger Urlaub haben, Urlaub nehmen, Urlaub machen (holde ferie), im Urlaub sein, in den Urlaub fahren.",
         "Det gælder folk i arbejde; elever og studerende har die Ferien.",
-        "Urlaub kan også betyde ferie i bred forstand, altså den tid man har fri og rejser: Wir machen Urlaub in Italien."
+        "Urlaub kan også betyde ferie i bred forstand, altså den tid, man har fri og rejser: Wir machen Urlaub in Italien."
       ],
       "examples": [
         {

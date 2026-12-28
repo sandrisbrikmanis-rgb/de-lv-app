@@ -51468,7 +51468,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "Stilling • Post",
       "explanation": [
-        "Grundbetydning: der Posten er et hankønsnavneord, der betyder en stilling eller et embede i en organisation (einen Posten bekommen – få en stilling). Det betyder også vagtpost, et sted hvor nogen står vagt, og en enkelt post på en regning eller et budget.",
+        "Grundbetydning: der Posten er et hankønsnavneord, der betyder en stilling eller et embede i en organisation (einen Posten bekommen – få en stilling). Det betyder også vagtpost, et sted, hvor nogen står vagt, og en enkelt post på en regning eller et budget.",
         "Flertal er die Posten. Betydningen afgøres af sammenhængen: i et ministerium eller en virksomhed – stilling; for en soldat – vagtpost; på en regning – post.",
         "Om en stilling bruger man i hverdagen ofte også die Stelle, men der Posten lyder lidt mere officielt og drejer sig som regel om en mere ansvarsfuld eller fremtrædende stilling."
       ],

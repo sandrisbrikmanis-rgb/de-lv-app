@@ -8474,7 +8474,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Landmand",
       "explanation": [
-        "Hovedtanken: der Bauer er et navneord i hankøn, der betyder landmand, altså en der arbejder på marken og i landbruget (sammenlign dansk bonde). En kvinde er die Bäuerin.",
+        "Hovedtanken: der Bauer er et navneord i hankøn, der betyder landmand, altså en, der arbejder på marken og i landbruget (sammenlign dansk bonde). En kvinde er die Bäuerin.",
         "Ordet hører til n-bøjningen: i nominativ ental hedder det der Bauer, men i de andre kasus Bauern (den Bauern, dem Bauern, des Bauern). Flertal er die Bauern.",
         "I skak er der Bauer en bonde. Das Bauer (intetkøn) betyder fuglebur, men det er sjældent."
       ],
@@ -26492,7 +26492,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Biograf",
       "explanation": [
-        "Kort sagt: das Kino er et navneord i intetkøn og betyder biograf, stedet hvor man ser film, og også selve film som fritidsaktivitet: ins Kino gehen (gå i biografen). Bemærk: dansk siger biograf, ikke kino.",
+        "Kort sagt: das Kino er et navneord i intetkøn og betyder biograf, stedet, hvor man ser film, og også selve film som fritidsaktivitet: ins Kino gehen (gå i biografen). Bemærk: dansk siger biograf, ikke kino.",
         "Flertal er die Kinos. Sted (hvor?) er im Kino (in + dativ), retning (hvorhen?) er ins Kino (in + akkusativ). Filmen, der vises, hedder der Film.",
         "Man køber billet: eine Kinokarte kaufen; selve forestillingen hedder die Vorstellung."
       ],
@@ -31720,7 +31720,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Middel",
       "explanation": [
-        "Kort sagt: das Mittel er et navneord i intetkøn og betyder middel, noget man når et mål med eller behandler noget med (ein Mittel gegen Husten, et middel mod hoste). I flertal betyder die Mittel normalt pengemidler.",
+        "Kort sagt: das Mittel er et navneord i intetkøn og betyder middel, noget, man når et mål med eller behandler noget med (ein Mittel gegen Husten, et middel mod hoste). I flertal betyder die Mittel normalt pengemidler.",
         "Flertal er die Mittel (uden endelse). Hyppige sammensætninger: das Lebensmittel (fødevare), das Waschmittel (vaskemiddel), das Verkehrsmittel (transportmiddel), das Zahlungsmittel (betalingsmiddel).",
         "Udtrykket Mittel zum Zweck betyder et middel til at nå et mål; im Mittel betyder i gennemsnit."
       ],
@@ -35822,7 +35822,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "At lugte • At dufte",
       "explanation": [
-        "Grundbetydning: riechen betyder at lugte – både om at noget afgiver en lugt (lugte, dufte) og om at opfatte en lugt med næsen. Afgive lugt: Es riecht gut / nach Kaffee. Opfatte lugt: Ich rieche Rauch.",
+        "Grundbetydning: riechen betyder at lugte – både om, at noget afgiver en lugt (lugte, dufte), og om at opfatte en lugt med næsen. Afgive lugt: Es riecht gut / nach Kaffee. Opfatte lugt: Ich rieche Rauch.",
         "Former: riecht, roch, hat gerochen (stærkt udsagnsord). Med nach + dativ angiver man, hvad noget lugter af: Es riecht nach Rauch. Den upersonlige konstruktion Es riecht … er meget almindelig – ligesom det danske det lugter af …",
         "Ordet riechen er i sig selv neutralt: det kan bruges både om en behagelig og en ubehagelig lugt."
       ],
