@@ -10096,7 +10096,7 @@ const A2_WORDS = [
       "translation": "varmasti",
       "explanation": [
         "Perusajatus: bestimmt adverbina tarkoittaa varmasti, todennäköisesti, suurella varmuudella: Er kommt bestimmt (hän tulee varmasti). Se ilmaisee varmuutta tulevasta tai oletusta.",
-        "Bestimmt on myös adjektiivi, joka tarkoittaa tietty tai määrätty (eine bestimmte Idee, ein bestimmter Tag), sekä bestimmen-verbin partisiippi. Yhdessä für-preposition kanssa se tarkoittaa jollekulle tarkoitettua: Das Geschenk ist für dich bestimmt.",
+        "Bestimmt on myös adjektiivi, joka tarkoittaa tiettyä tai määrättyä (eine bestimmte Idee, ein bestimmter Tag), sekä bestimmen-verbin partisiippi. Yhdessä für-preposition kanssa se tarkoittaa jollekulle tarkoitettua: Das Geschenk ist für dich bestimmt.",
         "Adverbina käytettynä sana ei taivu, ja se on lauseen keskellä tai lopussa, usein verbin jälkeen."
       ],
       "examples": [
@@ -10155,7 +10155,7 @@ const A2_WORDS = [
           ],
           "purple": [
             "varmasti",
-            "tietty",
+            "tiettyä",
             "tarkoitettua"
           ]
         },
@@ -32082,7 +32082,7 @@ const A2_WORDS = [
       "translation": "no hyvä",
       "explanation": [
         "Pääajatus: na gut on puhekielen huudahdus, jolla myönnytään vastahakoisesti tai suostuttelun jälkeen: no hyvä, olkoon sitten. Siinä kuuluu pieni helpotus, kädenheilautus tai vastahakoinen myöntyminen.",
-        "Na on keskustelua aloittava sana, gut tarkoittaa hyvä. Yhdessä na gut on yleensä virkkeen alussa, ja sen jälkeen tulee pilkku: Na gut, ich komme mit.",
+        "Na on keskustelua aloittava sana, gut tarkoittaa hyvää. Yhdessä na gut on yleensä virkkeen alussa, ja sen jälkeen tulee pilkku: Na gut, ich komme mit.",
         "Ilmauksen na gut jälkeen tulee päätös tai suostumus. Sitä käytetään enemmän puheessa ja epämuodollisessa kirjoituksessa kuin virallisissa teksteissä."
       ],
       "examples": [
@@ -32981,7 +32981,7 @@ const A2_WORDS = [
         },
         {
           "de": "Die Polizei notiert das Nummernschild.",
-          "lv": "Poliisi kirjaa ylös rekisterinumeron."
+          "lv": "Poliisi kirjaa rekisterinumeron muistiin."
         },
         {
           "de": "Auf deutschen Nummernschildern steht ein Kürzel der Stadt.",
@@ -37453,7 +37453,7 @@ const A2_WORDS = [
         },
         {
           "de": "Die Bank ist am Sonntag geschlossen.",
-          "lv": "Pankki on suljettu sunnuntaina."
+          "lv": "Pankki on kiinni sunnuntaina."
         }
       ],
       "comparison": [
@@ -37536,7 +37536,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "suljettu"
+                "kiinni"
               ]
             }
           }
@@ -45690,7 +45690,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "kaukainen • laaja",
       "explanation": [
-        "Perusajatus: weit on adjektiivi ja adverbi. Etäisyydestä puhuttaessa se tarkoittaa kaukainen, kaukana: Die Schule ist weit. Vaatteista, tiloista ja pelloista puhuttaessa se tarkoittaa väljä, laaja, avara.",
+        "Perusajatus: weit on adjektiivi ja adverbi. Etäisyydestä puhuttaessa se tarkoittaa kaukaista, kaukana: Die Schule ist weit. Vaatteista, tiloista ja pelloista puhuttaessa se tarkoittaa väljää, laajaa, avaraa.",
         "Vertailumuodot: weit, weiter, am weitesten. Adjektiivin vertailumuotojen kanssa weit tarkoittaa paljon: weit besser (paljon parempi).",
         "Yleisiä ilmauksia: wie weit? (kuinka kaukana?), weit weg (kaukana), von weitem (kaukaa)."
       ],
@@ -45750,10 +45750,10 @@ const A2_WORDS = [
             "weitem"
           ],
           "purple": [
-            "kaukainen",
+            "kaukaista",
             "kaukana",
-            "väljä",
-            "laaja",
+            "väljää",
+            "laajaa",
             "kaukaa"
           ]
         },
@@ -46979,7 +46979,7 @@ const A2_WORDS = [
         {
           "word": "derzeit",
           "meaning": "parhaillaan, nykyisin",
-          "example": "Derzeit ist das Museum geschlossen. – Museo on parhaillaan suljettu."
+          "example": "Derzeit ist das Museum geschlossen. – Museo on parhaillaan suljettuna."
         },
         {
           "word": "im Moment",
@@ -47553,7 +47553,7 @@ const A2_WORDS = [
       "translation": "katsoa",
       "explanation": [
         "Perusajatus: schauen tarkoittaa katsoa, vilkaista. Se on säännöllinen verbi: schaut, schaute, hat geschaut.",
-        "Sitä käytetään yleensä preposition kanssa: schauen auf (johonkin), aus dem Fenster schauen (katsoa ikkunasta), schauen nach (tarkistaa, katsoa perään). Imperatiivi Schau mal! tarkoittaa Katso!",
+        "Sitä käytetään yleensä preposition kanssa: schauen auf (johonkin), aus dem Fenster schauen (katsoa ikkunasta), schauen nach (tarkistaa, huolehtia). Imperatiivi Schau mal! tarkoittaa Katso!",
         "Etelä-Saksassa, Itävallassa ja Sveitsissä schauen on hyvin yleinen; pohjoisessa kuulee useammin gucken."
       ],
       "examples": [
@@ -47597,7 +47597,7 @@ const A2_WORDS = [
       ],
       "tip": [
         "schauen kuulee useammin puhekielessä; opiskelussa varmempia ovat ansehen ja sehen.",
-        "schauen + nach = katsoa perään, tarkistaa (Ich schaue nach dem Essen)."
+        "schauen + nach = huolehtia, tarkistaa (Ich schaue nach dem Essen)."
       ],
       "important": [
         "schauen kuvaa katsomista toimintana, ei kykyä nähdä: Ohne Brille sehe ich schlecht (ei schaue).",
@@ -48575,7 +48575,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "suuri • iso",
       "explanation": [
-        "Perusajatus: groß on adjektiivi, jonka merkitys on suuri, iso: kooltaan, määrältään tai merkitykseltään. Ihmisestä puhuttaessa groß tarkoittaa pitkä: Er ist 1,90 m groß.",
+        "Perusajatus: groß on adjektiivi, jonka merkitys on suuri, iso: kooltaan, määrältään tai merkitykseltään. Ihmisestä puhuttaessa groß tarkoittaa pitkää: Er ist 1,90 m groß.",
         "Vertailumuodot: groß, größer, am größten (ß). Substantiivi on die Größe (koko, pituus).",
         "Kuvaannollisesti: ein großes Problem (suuri ongelma), ein großer Tag (suuri päivä). Vastakohta on klein."
       ],
@@ -48638,7 +48638,7 @@ const A2_WORDS = [
           ],
           "purple": [
             "suuri",
-            "pitkä",
+            "pitkää",
             "iso"
           ],
           "green": [
@@ -50638,7 +50638,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "sama • heti",
       "explanation": [
-        "Perusajatus: gleich on sana, jolla on kaksi päämerkitystä. Adjektiivina se tarkoittaa samanlainen, sama: Die beiden Taschen sind gleich. Adverbina se tarkoittaa heti, kohta: Ich komme gleich.",
+        "Perusajatus: gleich on sana, jolla on kaksi päämerkitystä. Adjektiivina se tarkoittaa samanlaista, samaa: Die beiden Taschen sind gleich. Adverbina se tarkoittaa heti, kohta: Ich komme gleich.",
         "Adjektiivi: das gleiche Problem (sama ongelma). Ilmaus Das ist mir gleich tarkoittaa, että asia on minulle yhdentekevä. Adverbi viittaa lähitulevaisuuteen tai toimintaan heti jonkin jälkeen: gleich nach dem Essen.",
         "Merkityksen ratkaisee asiayhteys: vertailussa samanlainen, ajasta puhuttaessa heti."
       ],
@@ -50696,9 +50696,11 @@ const A2_WORDS = [
             "gleiche"
           ],
           "purple": [
+            "samanlaista",
             "samanlainen",
             "heti",
             "kohta",
+            "samaa",
             "sama"
           ]
         },

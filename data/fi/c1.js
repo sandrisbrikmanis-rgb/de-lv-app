@@ -3730,7 +3730,7 @@ const C1_WORDS = [
       "layout": "standardStudy",
       "translation": "toisinaan • satunnainen",
       "explanation": [
-        "Perusajatus: gelegentlich on useimmiten adverbi, joka tarkoittaa toisinaan, aika ajoin: jotakin tapahtuu ei säännöllisesti vaan silloin tällöin. Adjektiivina se tarkoittaa satunnainen tai yksittäinen: gelegentliche Schauer — yksittäisiä sadekuuroja.",
+        "Perusajatus: gelegentlich on useimmiten adverbi, joka tarkoittaa toisinaan, aika ajoin: jotakin tapahtuu ei säännöllisesti vaan silloin tällöin. Adjektiivina se tarkoittaa satunnaista tai yksittäistä: gelegentliche Schauer — yksittäisiä sadekuuroja.",
         "Harvemmin ja muodollisemmin gelegentlich on genetiiviä vaativa prepositio, joka tarkoittaa jonkin johdosta: gelegentlich seines Geburtstags — hänen syntymäpäivänsä johdosta. Tämä käyttö kuulostaa nykyään hyvin viralliselta tai vanhahtavalta.",
         "Adverbina gelegentlich ei taivu; adjektiivina se saa päätteet."
       ],
@@ -3785,7 +3785,7 @@ const C1_WORDS = [
           ],
           "purple": [
             "toisinaan",
-            "satunnainen",
+            "satunnaista",
             "johdosta",
             "yksittäisiä"
           ]
