@@ -102,7 +102,7 @@ a2:580	jedlo • súd	R	trūka tiesas; Vikiv. en court: súd, vardi.tsv
 a2:594	polievať	N	liať = liet (pour), ne laistīt augus
 a2:599	boh	P	dievība vispār, sugasvārds ar mazo burtu; Vikiv. en god (deity): boh
 a2:620	kuracie mäso	N	te tikai gaļa, ne putns; Vikiv. en chicken (meat): kuracina, kurča = bird
-a2:622	prestávka medzi polčasmi	P!	domāts pārtraukums, polčas ir arī pats puslaiks; vārdi atsevišķi apstiprināti (Vikiv.)
+a2:622	polčasová prestávka	P	internets: https://www.teraz.sk/sport/polcasova-prestavka-finale-ms-2026-b/978010-clanok.html un futbalref.sk futbola noteikumi („v polčasovej prestávke”); iemesls: tas ir iegājies termins, „prestávka medzi polčasmi” avotos nav atrasta
 a2:625	stáť! • stoj!	P	komanda; „stop” jau ir b2:2195; vardi.tsv, Vikiv. stáť = to stop
 a2:646	vyliečiť • zahojiť (sa)	R	cure = izārstēt (pabeigta), heal = sadzīt; Vikiv. en heal: vyliečiť; zahojiť sa
 a2:647	domov • útulok	R	trūka patversmes; útulok: vardi.tsv (Adoptovali sme si psa z útulku)
@@ -119,7 +119,7 @@ a2:764	karamelka • karamel	R!	toffee = karamelka, caramel arī karamel; sk_SK 
 a2:766	karta • kartička	N!	mapa = karte (map), nav card; kartička: vardi.tsv (tikai rakstība)
 a2:775	škatuľa • debna	P	skriňa = skapis; Vikiv. en box: škatuľa, vardi.tsv
 a2:804	debna • prepravka	P	škatuľa = kartona kaste; Vikiv. en crate: debna, prepravka
-a2:820	odhrýzať po kúskoch • chrúmať	P!	hrýzť = grauzt, kost; te ēst sīkiem kodieniem; sk_SK rakstība
+a2:820	obhrýzať • chrúmať	P	internets: https://glosbe.com/en/sk/nibble (obhrýzať) un https://ensk.dict.cc/?s=nibble (to nibble at = obhrýzať); iemesls: abi avoti dod obhrýzať, odhrýzať = nokost gabalu, šajā nozīmē nav
 a2:837	zadarmo • bezplatne	F	bezplatný ir īpašības vārds, te apstākļa vārds; tāpat a2:601
 a2:848	guľka • guľa	F	secība pēc angļu „bullet • sphere”; Vikiv. en bullet: guľka, sphere: guľa
 a2:854	krátky • nízky (o postave)	P	trūka „maza auguma”; Vikiv. en short: krátky, nízky
@@ -497,7 +497,7 @@ b1:3463	byť prechladnutý • mať nádchu	F	vajag darbības vārdu; Vikivārdn
 b1:3470	predstavivosť • fantázia	A	Vikivārdnīca: imagination = predstavivosť
 b1:3472	byť pevne stanovený • byť istý	P!	nolemts, noteikts; stanovený tikai rakstība
 b1:3491	schváliť • oprávniť	A	DUBL (oprávniť)
-b1:3496	aj tebe • aj vám	P!	rovnako = tikpat, vienādi (b1:3490); vai šāda atbilde ir parastākā
+b1:3496	nápodobne • aj tebe • aj vám	P	internets: https://desk.dict.cc/?s=gleichfalls (gleichfalls = nápodobne; „Ďakujem, podobne.”); iemesls: vārdnīcā šī atbilde ir nápodobne / podobne; „aj tebe/aj vám” kā atbilde nav atrasta, bet atstāta
 b1:3498	partia golfu	P	„hra golfu” nav dabisks; vardi.tsv: partia šachu
 b1:3503	domovník • správca budovy	A	Vikivārdnīca: janitor = správca, domovník
 b1:3519	raz • niekedy (v budúcnosti)	P!	niekedy viens = arī dažreiz; raz šajā nozīmē („kaut kad”) nav apstiprināts
@@ -510,7 +510,7 @@ b1:3699	o to viac	F	„o to” viens pats nav pilns izteiciens; esošais vārds 
 b1:3706	dokumenty • podklady	P	documents = dokumenti, podklady ir tikai pamatmateriāli; Biblioteka SK (dokument)
 b1:3708	odlišný • rôzny	A	trūka galvenās nozīmes „nav tāds pats”; Biblioteka SK (odlišný = different)
 b1:3710	rande • stretnutie	P	date = randiņš; Biblioteka SK (rande)
-b1:3718	chýbať (niekomu) • postrádať • cnieť sa (za niekým)	A!	chýbať ir ar apgrieztu teikuma uzbūvi, pievienoti vārdi ar „miss” uzbūvi; rakstība sk_SK, nozīme postrádať nav apstiprināta
+b1:3718	chýbať (niekomu) • cnieť sa (za niekým)	P	internets: https://desk.dict.cc/?s=vermissen (chýbať; postrádať ar norādi „nespisovne”), SNK datubāzē *postrádať; https://ensk.dict.cc/?s=cnieť+sa (cnieť sa po domove = be homesick); iemesls: postrádať šajā nozīmē ir ārpus literārās normas
 b1:3723	porozumenie • pochopenie	A	arī izpratne; Biblioteka SK (pochopenie = understanding)
 b1:3737	prací prostriedok	P	detergent ir arī šķidrums, ne tikai pulveris; Biblioteka SK (prostriedok)
 b1:3740	začať pôsobiť • nadobudnúť účinnosť	P	take effect = sākt iedarboties, stāties spēkā; Biblioteka SK (účinnosť = effect, binding)
@@ -759,7 +759,7 @@ b2:1575	závora • šmelinár	N	posúvač = slīdnis; šmelinár = black market
 b2:1577	stroskotanie lode	P	bez „lode” = arī pārn. izgāšanās
 b2:1581	chodiť v spánku • byť námesačný	P	darbība, ne stāvoklis; spánok: mūsu vārdi, Viki
 b2:1591	odškodné • bolestné	P	compensation = plašāk; odškodné: Viki (indemnity)
-b2:1599	kráčať (dlhými krokmi) • vykračovať	P!	trūka „plašiem soļiem”; vykračovať: tikai rakstība
+b2:1599	kráčať (dlhými krokmi) • vykračovať si	P	internets: https://ensk.dict.cc/?s=vykračovať (vykračovať si = to stride); iemesls: šajā nozīmē vārdnīcā ar „si”
 b2:1602	príkry • strohý • úsečný	N	strmý = stāvs (kalns); príkry (tonis): mūsu pārbaudītie; strohý: Viki
 b2:1606	ochranný náter • ochranná farba	N	sfarbenie = dzīvnieka krāsojums; náter = paint: Viki
 b2:1610	roj • húf (rýb)	P!	kŕdeľ = putnu bars; húf: tikai rakstība

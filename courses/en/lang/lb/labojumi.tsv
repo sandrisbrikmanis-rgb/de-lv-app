@@ -70,7 +70,7 @@ a2:449	Chauffer	2D	Fuerer LOD nav (nav-lod), Vikiv. nav, tikai lb_LU; Chauffer =
 a2:503	Flughafen	F	LOD Fluchhafen ir variants, pamatforma Flughafen (mūsu spriedums)
 a2:535	Uebstjus	2S	PALIEK, nemainīt: LOD šķirkļa nav, bet saliktenis der: Uebst (augļi) + Jus (sula); Vikiv. Uebstjus = fruit juice, arī lb_LU
 a2:544	Fussballterrain	F!	„Fussballsterrain” nav lb_LU; ir Fussballterrain
-a2:548	Fousswee	2S	PALIEK, nemainīt: LOD šķirkļa nav, bet saliktenis der: Fouss + Wee, lb_LU ir (vīr.), veidots kā Vëloswee, Spadséierwee; Vikiv. nav. Ja vajag citu: lb_LU ir Foussgängerwee (LOD nav pārbaudīts)
+a2:548	Foussgängerwee	P	internets: https://lod.lu/artikel/FOUSSGANGERWEE1 (= Fußgängerweg / footpath); Fousswee LOD nav, lietojumu tīmeklī neatradu
 a2:554	Garderob • Vestiär	F	LOD: Vestiaire → Vestiär (mūsu spriedums)
 a2:569	Géigestand • Saach • Theema	R	trūka „a subject” (temats); Theema LOD (mūsu spriedums)
 a2:570	vis-à-vis • géintiwwer	F	LOD pamatforma géintiwwer (mūsu spriedums)
@@ -80,7 +80,7 @@ a2:675	Hockey (um Gras)	P	britu hockey = lauka hokejs, jāatšķir no Äishockey
 a2:682	Homepage	N!	Websäit = visa vietne, ne sākumlapa; Homepage ir lb_LU
 a2:702	andeems • wärend	R	andeems = tikai „by” (Vikiv.); trūka „while”; wärend mūsu spriedumos (LOD)
 a2:725	pro	N	jee = ever (Vikiv.); pro = per (Vikiv.)
-a2:737	rout Kréischel	P!	Kréischel viens pats = arī ērkšķoga un upene (Vikiv.); vārdkopa jāpārbauda LOD
+a2:737	Rout Kréischel	P	internets: https://lod.lu/artikel/KREISCHEL1 (redcurrant; piemērs „mat denge Roude Kréischele”): LOD sugas nosaukumā raksta lielo burtu
 a2:748	Kaffismott	2S	Kaffissaz nav ne lb_LU, ne Vikiv.; lb_LU ir Kaffismott un Mott (vīr.); nozīme „biezumi” pēc atmiņas, vārdnīcā neapstiprināta – pirms maiņas pārbaudīt LOD abus
 a2:758	Krou • Kan	A	trūka „krūka”; Krou = jug (Vikiv.), mūsu spriedumos Kan → Krou
 a2:763	futtigoen • futti maachen • briechen	A	break ir arī „salauzt” (ar objektu); briechen = to break, futti = broken (Vikiv.)
@@ -229,10 +229,10 @@ b1:1379	biedend	2S	dréngend = steidzams, nozīme nepareiza (parbauditie b1:1379
 b1:1382	operationell • a Stand	P	LOD intakt = nebojāts; darba kārtībā = operationell (parbauditie b1:1382), a Stand (parbauditie c2, DUBL)
 b1:1394	vun dëser Welt	P	„ierdesch” nav LOD (parbauditie b1:1394); earthly = šīs pasaules; aprakstoši no parastiem vārdiem
 b1:1414	Joer vun der Publikatioun	P	LOD Joergang = dzimšanas gads, izlaidums (parbauditie b1:1414)
-b1:1427	Gejäiz viru Freed	P!	cheering = gaviļu saucieni, ne „liels prieks”; Gejäiz lb_LU ir, LOD jāpārbauda
+b1:1427	Gejäiz vu Freed	P	internets: https://lod.lu/artikel/GEJAIZ1 (Gejäiz = screaming, yelling); https://lod.lu/artikel/FREED1 („ausser sech vu Freed”) un https://lod.lu/artikel/LUUCHT1 („vu Freed an d'Luucht gesprongen”): cēloni LOD saka ar „vu(n)”, ne „viru(n)”
 b1:1436	Affekot • Jurist	A	lawyer parasti = advokāts; Vikivārdnīca Affekot = lawyer
 b1:1442	Ministerrot • Regierung	P	cabinet = ministru kabinets, Regierung = valdība (b1:2256); kartīte cabinet = Ministerrot, lb_LU ir
-b1:1466	Affekotebüro • Cabinet	2S	NEMAINĪT (nav-lod): saliktenis der, Affekot (Vikivārdnīca lawyer) + Büro (office); -n pirms b pareizi izkrīt; lb_LU ir
+b1:1466	Cabinet • Etüd	P	internets: https://lod.lu/artikel/CABINET1 (= Kanzlei; „d'Affekotin huet fënnef Leit an hirem Cabinet”); https://lod.lu/artikel/ETUD1 (= Notariat, Anwaltskanzlei); Affekotebüro LOD nav, lietojumu neatradu
 b1:1486	Bowling spillen • Keele spillen	P!	go bowling = spēlēt boulingu; dillen = ķegļi; Bowling lb_LU ir, LOD jāpārbauda
 b1:1489	zesummegekierten Dreck	P	sweepings = saslaukas, ne jebkuri netīrumi; LOD kieren = fegen, zesummegekiert lb_LU ir
 b1:1492	Keim • Kéng	R	sprout = asns = LOD Kéng (parbauditie, EN sprout)
@@ -287,7 +287,7 @@ b1:2315	Kampf • Réngen	P	„a struggle” = cīņa, piepūle, ne tikai cīkst
 b1:2316	Match am Réngen	P!	cīkstēšanās mačs, nevis cīkstēšanās kopumā; „Match” lb_LU ir, salikums jāpārbauda
 b1:2319	lues fléissen (an engem dënne Stral)	P	tecēt lēni, tievā strūklā, nevis vienkārši plūst; LOD spriedumi fléissen, dënn, Stral
 b1:2328	Rouer • Uewen	2D	„an oven” nav segts: Rouer = tikai caurule; vārdnīca: Uewen = oven, stove (DE Bratröhre spriedums: Uewen • Bakuewen)
-b1:2329	Réistoff	2S	DER, nemainīt: LOD šķirkļa nav, bet lb_LU ir Réistoff, réistoffintensiv, Réistoffverschwendung; daļas: réi (jēls) + Stoff; „Rohstoff” lb_LU nav; lb_LU
+b1:2329	Rostoff	P	internets: https://lod.lu/artikel/ROSTOFF1 (= Rohstoff / raw material; dsk. Rostoffer); Réistoff LOD nav
 b1:2340	Hoff • Stouss	R	trūka „jolt” (grūdiens); Hoff un Stouss ir spriedumos
 b1:2360	Ronnfaart	2S	„Rondfaart” lb_LU nav, ir Ronnfaart (arī Haferonnfaart); LOD pārbaudāms (bez tīkla nevarēju); lb_LU
 b1:2362	plëmmen	2D	putnam plūkt spalvas = plëmmen (LOD: rupfen, „d'Hong … plëmmen”; vārdnīca: to pluck, to plume); rappen = raut, rīvēt; spriedums ES b1:2362
@@ -296,7 +296,7 @@ b1:2366	Staang • Rutt	P	„rod” = stienis, ne tikai rīkste; vārdnīca: Sta
 b1:2369	Séien • Sot	N	Som = sēkla (b1:2378), šeit sēšana; séien un Sot apstiprināti
 b1:2370	objektiv • sachlech	R!	trūka „objective”; objektiv lb_LU ir
 b1:2376	Sallef	2D	ziede = Sallef (f., „ointment, salve”); „Salef” nav ne lb_LU, ne vārdnīcā; vārdnīca + lb_LU
-b1:2428	balucken • d'Aen zesummepëtzen	P!	trūka „samiegt acis”; zesummepëtzen lb_LU ir
+b1:2428	balucken • d'Aen zoupëtzen	P	internets: https://lod.lu/artikel/ZOUPETZEN1 („bei greller Luucht pëtzt een d'Aen automatesch zou”); zesummepëtzen LOD tikai par lūpām
 b1:2464	Case • Consigne	2S	Casier LOD = sodāmības reģistrs, pudeļu kaste; Case = nodalījums (compartment), Consigne = bagāžas glabātava; spriedums ES b1:2464 „neizlemts”
 b1:2511	Strumm	F	LOD galvenā forma ir Strumm (spriedums ES b1:2511), Schrumm ir tikai variants
 b1:2525	schold sinn	P	angļu „be to blame” ir darbības vārds; LOD spriedums: schold sinn (un)
@@ -499,7 +499,7 @@ b2:1335	presentéieren • moderéieren	R	trūka „present” (vadīt raidījum
 b2:1341	lafen an • féieren op	R	trūka „lead into” (iela iziet uz); parbauditie b2:1341, a2:539
 b2:1343	ouni Beschäftegung • net aktiv	2S	inaktiv nav LOD (lb_LU ir); aktiv ir apstiprināts parbauditie, tāpēc „net aktiv”
 b2:1348	Nodrock (vun engem Buch)	N	Betounung = uzsvars, reprint tā nenozīmē; esošais vārds
-b2:1356	spéider • uschléissend	P!	nodréiglech = papildus, ar atpakaļejošu datumu, subsequent = vēlāks; spéider vardnica, uschléissend lb_LU
+b2:1356	spéider • follgend	P	internets: https://lod.lu/artikel/USCHLEISSEND1: uschléissend LOD ir tikai apstākļa vārds (= subsequently); https://lod.lu/artikel/FOLLGEND1 (īpašības vārds, = following)
 b2:1360	mam Numm • am Numm vun	R	trūka „by the name of” (vārdā Anna); parbauditie b2:1360 (LOD)
 b2:1363	regional Anästhesie	P	Lokalnarkos = vietējā anestēzija, te reģionālā; vardnica (Anästhesie), parbauditie b2:1209 (regional)
 b2:1366	liichten Niwwel	2D	„décken Niwwel” = bieza migla, bet NOZĪME ir vieglas miglas vāls; īsta vārda „vāls” avotos nav, tāpēc apraksts; lb_LU liichten, Niwwel (LOD). Atrisina ŠAUBU
@@ -566,7 +566,7 @@ b2:2092	erastréimen	P	stréimen = plūst, trūka „iekšā”; parbauditie b2:
 b2:2099	géint • am Géigesaz zu	P!	géint viens pats = pret, trūka „pretēji”; lb_LU
 b2:2100	ongezwongen • informell	P!	spontan = spontāns, informal = neformāls; lb_LU
 b2:2101	zweckméisseg • praktesch	R	trūka „practical”; parbauditie a2:232 (LOD)
-b2:2120	wouzou • fir wat	P!	firwat = kāpēc, what for = kādam nolūkam; lb_LU
+b2:2120	wouzou	P	internets: https://lod.lu/artikel/WOUZOU1 (wou- + zu); „fir wat” atsevišķi noraida https://luxembourgishwithanne.lu/2019/02/10/learn-to-understand-and-to-use-correctly-the-couple-wat-fir/ (dzirdams kā firwat = kāpēc)
 b2:2123	schlecht • verfault	P!	trūka „sapuvis”; lb_LU
 b2:2130	d'Gesiicht verzéien	P	verzéien viens pats = savilkt, vajag seju; parbauditie b2:2130 (LOD)
 b2:2157	drun • un der Rei	R	trūka skaidra „one's turn”; parbauditie b2:2157 (LOD), vardnica (Rei)
@@ -591,11 +591,10 @@ b2:2631	e Schrëtt zeréckgoen • zerécktrieden	P	„ewechgoen” = aiziet pro
 b2:2697	sech klameren	F	trūka „sech”; spriedums ES b2:2697
 b2:2701	Haaptstrooss • Landstrooss	P	Autobunn = autostrāde (motorway), nevis galvenais ceļš; lb_LU, Vikivārdnīca (Landstrooss = highway)
 b2:2703	Psychopat	2S	lb_LU Psychopat (bez h), „Psychopath” nav; bet psychopathesch, Psychopathie ar h; jāskatās LOD
-b2:2710	prett halen	F!	„bereethalen” nav rakstības vārdnīcā; prett = gatavs (LOD), vārdkopa nav apstiprināta
 b2:2711	aushalen • standhalen	P	duerchhalen = noturēties līdz galam (bez papildinātāja); LOD aushalen = aushalten, ertragen
 b2:2726	al Kar	P	Kar viens pats ir arī ķerra un rudzi; Vikivārdnīca: Kar = banger (old car)
 b2:2729	zeréckkréien • erëmkréien	P!	get back = dabūt atpakaļ, ne „atkal būt”; lb_LU, LOD erëmkréien galvenokārt = panākt
-b2:2738	(e Gefill) afléissen	P!	instil = iedvest jūtas vispār; „Angscht maachen” = biedēt; afléissen ir lb_LU, nozīme nav apstiprināta
+b2:2738	(e Gefill) andreiwen	P	internets: https://lod.lu/artikel/ANDREIWEN1 (= einflößen, ein Gefühl / to instil); afléissen LOD = tikt ņemts vērā, iekļauts (https://lod.lu/artikel/AFLEISSEN1)
 b2:2751	Wuechtposten • Observateur	P!	lookout = novērotājs vai novērošanas vieta; „Ausschau” nav rakstības vārdnīcā; jaunie vārdi tikai lb_LU
 b2:2785	delikat • zerbriechlech	P!	„heikel” nav rakstības vārdnīcā un trūka „trausls”; LOD delikat = köstlich, nozīme „jutīgs jautājums” jāpārbauda
 b2:2791	zerrappt	P!	saplēsts; „fatzeg” nozīmi neapstiprina; zerrappen un zerrappt ir lb_LU, rappen = to rip (Vikivārdnīca)

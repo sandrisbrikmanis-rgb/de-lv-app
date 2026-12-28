@@ -1269,7 +1269,7 @@ a2:543	A2	furchtbar	terrible	schrecklech • fuerchtbar	DE
 a2:544	A2	Fußballfeld	a football pitch	Fussballterrain	LAB
 a2:545	A2	Fußballspieler	a footballer	Fussballspiller	DE
 a2:547	A2	Fußgänger	a pedestrian	Foussgänger	DE
-a2:548	A2	Fußweg	a footpath	Fousswee	LAB
+a2:548	A2	Fußweg	a footpath	Foussgängerwee	LAB
 a2:549	A2	füttern	feed	fidderen	DE
 a2:550	A2	Galerie	a gallery	Galerie	DE
 a2:551	A2	Gang	a passage • a course	Gank • Plat	DE
@@ -1440,7 +1440,7 @@ a2:733	A2	jobben	do casual work	jobben	DE
 a2:734	A2	joggen	jog	joggen	DE
 a2:735	A2	Jogging	jogging	Jogging	DE
 a2:736	A2	Joghurt / Jogurt	yogurt	Jugurt	DE
-a2:737	A2	Johannisbeere	a redcurrant	rout Kréischel	LAB
+a2:737	A2	Johannisbeere	a redcurrant	Rout Kréischel	LAB
 a2:738	A2	Jugend	youth	Jugend	DE
 a2:739	A2	Junge	a boy	Jong	DE
 a2:740	A2	Kabel	a cable	Kabel	DE
@@ -3631,7 +3631,7 @@ b1:1423	B1	jedenfalls	at any rate	jiddefalls	DE
 b1:1424	B1	jeher	since time immemorial	säit jeehier	DE
 b1:1425	B1	jenseits	beyond	op der anerer Säit vu	DE
 b1:1426	B1	Journalist	a journalist	Journalist	DE
-b1:1427	B1	Jubel	cheering	Gejäiz viru Freed	LAB
+b1:1427	B1	Jubel	cheering	Gejäiz vu Freed	LAB
 b1:1428	B1	jubeln	cheer	viru Freed jäizen	DE
 b1:1430	B1	jucken	itch	bäissen	DE
 b1:1431	B1	Judo	judo	Judo	DE
@@ -3667,7 +3667,7 @@ b1:1461	B1	Kämpfer	a fighter	Kämpfer	DE
 b1:1462	B1	Kandidat	a candidate	Kandidat	DE
 b1:1463	B1	Kanister	a jerrycan • a canister	Kanister • Bidon	DE
 b1:1465	B1	Kantine	a canteen	Kantin	DE
-b1:1466	B1	Kanzlei	a law office	Affekotebüro • Cabinet	LAB
+b1:1466	B1	Kanzlei	a law office	Cabinet • Etüd	LAB
 b1:1467	B1	Kapelle	a chapel	Kapell	DE
 b1:1468	B1	Kapital	capital	Kapital	DE
 b1:1469	B1	Kapitän	a captain	Kapitän	DE
@@ -4451,7 +4451,7 @@ b1:2325	B1	Ritze	a crevice	Spléck • Splack	DE
 b1:2326	B1	Roggen	rye	Kar	DE
 b1:2327	B1	Rohr	a pipe	Rouer	DE
 b1:2328	B1	Röhre	a tube • an oven	Rouer • Uewen	LAB
-b1:2329	B1	Rohstoff	a raw material	Réistoff	LAB
+b1:2329	B1	Rohstoff	a raw material	Rostoff	LAB
 b1:2330	B1	rollen	roll	rullen	DE
 b1:2331	B1	Rollschuh	a roller skate	Rollschong	DE
 b1:2332	B1	Rollstuhl	a wheelchair	Rollstull	DE
@@ -4544,7 +4544,7 @@ b1:2424	B1	scheu	bashful	schei	DE
 b1:2425	B1	Scheune	a barn	Scheier	DE
 b1:2426	B1	Schicht	a layer	Schicht	DE
 b1:2427	B1	schief	lopsided	schif • kromm	DE
-b1:2428	B1	schielen	squint	balucken • d'Aen zesummepëtzen	LAB
+b1:2428	B1	schielen	squint	balucken • d'Aen zoupëtzen	LAB
 b1:2429	B1	Schiene	a rail	Schinn	DE
 b1:2430	B1	Schifffahrt	shipping	Schëfffaart	DE
 b1:2431	B1	Schild	a shield	Schëld	DE
@@ -6913,7 +6913,7 @@ b2:1352	B2	Nachlass	an estate	Ierfschaft	DE
 b2:1353	B2	Nachruf	an obituary	Noruff	DE
 b2:1354	B2	Nachsicht	leniency	Toleranz • Versteesdemech	DE
 b2:1355	B2	nachsitzen	have detention	Retenue hunn	DE
-b2:1356	B2	nachträglich	subsequent	spéider • uschléissend	LAB
+b2:1356	B2	nachträglich	subsequent	spéider • follgend	LAB
 b2:1357	B2	Nachweis	evidence	Beweis	DE
 b2:1358	B2	Nachwort	an afterword • an epilogue	Nowuert • Epilog	DE
 b2:1359	B2	Nährboden	a culture medium	Nährbuedem	DE
@@ -7577,7 +7577,7 @@ b2:2113	B2	verlaufen	proceed	verlafen • oflafen	DE
 b2:2116	B2	Suche	a search	Sich	DE
 b2:2118	B2	zehn	ten	zéng	DE
 b2:2119	B2	wovon	from what	vu wat	DE
-b2:2120	B2	wozu	what for	wouzou • fir wat	LAB
+b2:2120	B2	wozu	what for	wouzou	LAB
 b2:2121	B2	diesmal	this time	dës Kéier	DE
 b2:2122	B2	Fang	a catch	Fang	DE
 b2:2123	B2	mies	rotten	schlecht • verfault	LAB
@@ -8045,7 +8045,7 @@ b2:2704	B2	stundenlang	for hours	stonnelaang	DE
 b2:2706	B2	herbringen	bring here	erbäibréngen	DE
 b2:2708	B2	loslegen	get going	lassleeën	DE
 b2:2709	B2	Nachtisch	a pudding	Dessert	DE
-b2:2710	B2	bereithalten	keep ready	prett halen	LAB
+b2:2710	B2	bereithalten	keep ready	bereethalen	DE
 b2:2711	B2	durchstehen	withstand	aushalen • standhalen	LAB
 b2:2712	B2	Outfit	an outfit	Outfit	DE
 b2:2713	B2	rammen	ram	rammen	DE
@@ -8068,7 +8068,7 @@ b2:2734	B2	Logik	logic	Logik	DE
 b2:2735	B2	klappern	clatter	klabberen	DE
 b2:2736	B2	definieren	define	definéieren	DE
 b2:2737	B2	jedermann	everybody	jiddereen	DE
-b2:2738	B2	einjagen	instil	(e Gefill) afléissen	LAB
+b2:2738	B2	einjagen	instil	(e Gefill) andreiwen	LAB
 b2:2740	B2	Ego	an ego	Ego	DE
 b2:2741	B2	Ausbruch	a breakout	Ausbroch	DE
 b2:2742	B2	Yankee	a Yankee	Yankee	DE

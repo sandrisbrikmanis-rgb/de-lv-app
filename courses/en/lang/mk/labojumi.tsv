@@ -33,7 +33,7 @@ a1:691	храна • јадење	N	„оброк“ ir viena maltīte (meal); 
 a1:702	тргнува • тргне • полетува • полета	P	depart arī vilcienam, autobusam; vardi.tsv (DRMJ)
 a1:705	стан • апартман	P	apartment = dzīvoklis; апартман ir viesnīcas numurs; vardi.tsv (DRMJ)
 a1:711	во странство	P	abroad ir apstākļa vārds; piemērs vardi.tsv
-a1:729	оди на пазарување	P!	„купува“ ir tikai pirkt (a1:307); пазарување ir a2:385 un mk_MK, vārdnīcā nav atrasts
+a1:729	оди на пазар • оди да пазари	P	internets: http://drmj.eu/search/пазар (3. noz. [shopping]: „Одат на пазар, одат да пазарат”), http://drmj.eu/search/пазари („Отиде да пазари”); „пазарување” DRMJ ir „Ретко”, = пазарење [negotiation]
 a1:743	затворен	F	īpašības vārds vīr. dz.; vardi.tsv, Vikivārdnīca
 a1:744	отворен	F	īpašības vārds vīr. dz.; vardi.tsv (DRMJ)
 a1:750	човек (воопшто)	P	vispārīgs teikuma priekšmets, lai nesajauc ar a person (a1:402); воопшто: vardi.tsv
@@ -268,7 +268,7 @@ b1:1019	замрзнувач (во фрижидер)	P	nodalījums ledusskapī, 
 b1:1077	мирис • миризба	A	trūka „smaka”; W: миризба
 b1:1093	обликува • дизајнира • проектира	P	design = izstrādāt formu un projektu, trūka „проектира”; Bibliotēka
 b1:1146	дрвен јаглен • ќумур	P	charcoal ir kokogles, ne tikai grila; Bibliotēka (јаглен, ќумур)
-b1:1161	дробено жито • крупа	P!	„каша од жито” ir putra, nevis putraimi; „крупа” tikai mk_MK rakstībā, nozīme nav apstiprināta
+b1:1161	дробено жито	P	internets: http://drmj.eu/search/крупа: „зрнест снег [hail]”, arhaisms, putraimu nozīmes nav, tāpēc „крупа” izņemt; pati vārdkopa „дробено жито” avotā nav redzēta
 b1:1165	имот (на село) • посед	P	domāts liels lauku īpašums; Bibliotēka (estate: посед, имот)
 b1:1200	гребло	2S	„грибло” ir tikai mk_MK rakstībā, vārdnīcā nav; dārza grābeklis = гребло; Bibliotēka (гребло = rake, garden tool)
 b1:1213	скалиште	P	bija gaitenis/priekšnams, vajag kāpņu telpu; Bibliotēka (скалиште = staircase)
@@ -351,7 +351,7 @@ b1:2176	процент	N	процентуална стапка = procentu likme
 b1:2177	пробен период	P	„период на проверка” = pārbaudes periods, kalks; Bibliotēka (пробен)
 b1:2187	агонија • силни маки	P	bija viens vārds vsk. un dsk.; Bibliotēka (агонија)
 b1:2189	густ чад	P	biezi dūmi, atšķirt no a2:1127 чад; Bibliotēka (густ)
-b1:2199	жица за матење • матилка	P!	мешалка = mikseris; „матилка” tikai mk_MK rakstībā
+b1:2199	маталка • жица за матење	P	internets: http://drmj.eu/search/маталка („направа за матење” [whisk], „маталка за јајца”); pareizi маталка, „матилка” DRMJ nav
 b1:2231	ограбува • ограби • краде • украде	R	trūka „steal”; DUBL
 b1:2248	идиом • израз	P	изрека = paruna; Bibliotēka (идиом)
 b1:2275	кине • скине • се кине • се скине	N	пука = plīst ar troksni; Bibliotēka (кине)
@@ -941,7 +941,7 @@ c1:522	заклучен • затворен • повлечен во себе	
 c1:536	референдум • народно гласање	P	trūka paša „referendum”; meklet: референдум
 c1:537	јавна расправа • јавна консултација	P	„референдум” ir cits (c1:536); meklet: расправа, консултација
 c1:561	намекнува • намекне • инсинуира	P	„префрла” = pārmest; meklet: намекнува, инсинуира (insinuate)
-c1:568	расквасен снег	N!	„кал” = dubļi, „лапавица” = slapjš sniegs, kas krīt (sleet); meklet: лапавица, расквасен
+c1:568	лепавица • каша (од снег)	P	internets: http://drmj.eu/search/лепавица („Влажен снег што се лепи за чевлите” [slush]), http://drmj.eu/search/каша ([slush], „снегот cе престори во каша”); „расквасен снег” avotā nav
 c2:0	непристрасност • објективност	P	trūka tiešās nozīmes; meklet --no en impartiality: непристрасност
 c2:9	наводник	F!	angļu vārds ir vienskaitlī; Vikivārdnīcā ir, DRMJ vienskaitļa nav
 c2:16	просторија за третмани	P	„лекарска ординација” = ārsta kabinets; meklet: просторија, третман

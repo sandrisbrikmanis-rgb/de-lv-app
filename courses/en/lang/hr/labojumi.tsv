@@ -640,7 +640,7 @@ b2:264	zaslijepiti	N	obmanuti (maldināt) nav dazzle; vārdi jau bija glosā
 b2:265	neeksplodirana bomba	P	granata = šāviņš, granāta; angliski bomba; meklet.py HR
 b2:271	idiotski • glup	P	idiotic = idiotisks; besmislen ir bezjēdzīgs; meklet.py HR
 b2:275	razina alkohola u krvi	P	level = līmenis; meklet.py HR
-b2:279	jako krvarenje • krvoizljev	P!	haemorrhage ir jebkura stipra asiņošana, ne tikai no mutes vai deguna; „krvoizljev”: nozīme bibliotēkā nav apstiprināta, jāpārbauda HJP
+b2:279	jako krvarenje • izljev krvi	P	internets: https://hjp.znanje.hr/ (krvarenje: jako krvarenje, izljev: izljev krvi u mozak); https://www.clarin.si/ske/ (CLASSLA-web.hr 2.0 korpuss, trāpījumi: „jako krvarenje” 643, „izljev krvi” 421, „krvoizljev” 0) — „krvoizljev” nav ne HJP, ne 3,4 miljardu vārdu korpusā; vārdnīcas forma ir „izljev krvi”
 b2:304	ležati na jajima • sumorno razmišljati	P	brood = drūmi domāt; razmišljati, mozgati ir neitrāli; meklet.py HR
 b2:310	grba	N	leđa (mugura) nav hump; vārdi jau bija glosā
 b2:311	ručka • vješalica	N	stremen (kāpslis) lieks; secība kā angļu ierakstā; vārdi jau bija glosā
@@ -951,7 +951,7 @@ b2:2447	sezona (serije)	P	jānošķir no gadalaika vai sporta sezonas; Bibliotek
 b2:2448	odabir pravog trenutka	P	tajming nav Hunspell hr_HR, žargons; Biblioteka HR: odabir = choice, trenutak = moment
 b2:2454	pridružiti se • sudjelovati	P	igrati zajedno = tikai spēlēt kopā; Biblioteka HR: pridružiti se = join, sudjelovati = take part
 b2:2466	zaposliti • angažirati	P	unajmiti galvenokārt = īrēt; Biblioteka HR: zaposliti = hire, angažirati = hire
-b2:2473	vozilo koje redovito vozi amo-tamo	P!	autobusni prijevoz = autobusu pārvadājumi vispār; shuttle = transports turp un atpakaļ; aprakstošs, jāpārbauda, vai nav īsāka vārda
+b2:2473	shuttle • shuttle prijevoz	P	internets: https://www.clarin.si/ske/ (CLASSLA-web.hr 2.0 korpuss, trāpījumi: „shuttle prijevoz” 91, „shuttle bus” 182, „shuttle” 2036) — ir īsāks lietots vārds; bija tikai apraksts
 b2:2478	držati podalje • držati se podalje	P	trūka „turēties pa gabalu”; tas pats vārds ar „se”
 b2:2486	puno puta • mnogo puta	P	puno = daudz; vajag „daudzkārt”; Biblioteka HR: puta = times
 b2:2503	očijukati • flertovati	2S	flertati nav Hunspell hr_HR (sarunvalodā plaši lietots); flertovati un očijukati hr_HR ir; Biblioteka HR: flertovati = to flirt; očijukati apstiprināta tikai rakstība

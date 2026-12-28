@@ -347,7 +347,7 @@ b1:1436	юрист • адвокат	A	lawyer parasti = advokāts; DUBL; meklet
 b1:1437	жюри • присяжные	A	jury arī tiesā; meklet RU: jury (law)
 b1:1441	кабина • каюта	A	kuģa cabin = каюта; meklet RU: cabin (private room on a ship)
 b1:1444	состав (команды) • отряд • ядро (коллектива)	P	squad = komandas sastāvs, vienība; „состав” viens pats neskaidrs; DUBL; meklet RU: отряд = squad
-b1:1466	адвокатская контора • юридическая контора	P!	law office = advokātu birojs, „канцелярия” neder; meklet RU: law firm = адвокатская контора; „юридическая контора” vārdnīcā nav
+b1:1466	адвокатская контора • юридическая фирма	P	internets: https://www.multitran.com/m.exe?l1=1&l2=2&s=law+office (abi varianti; «юридическая контора» neviens avots nedod)
 b1:1486	играть в боулинг	P	go bowling = boulings, „кегли” ir cita spēle (skittles); meklet RU: боулинг = bowling
 b1:1489	сор • мусор (после подметания)	P	sweepings = saslaukas, ne jebkuri atkritumi; meklet RU: сор = rubbish
 b1:1508	опрокидывать • опрокинуть • опрокидываться • опрокинуться	A	tip over arī = apgāzties pašam; meklet RU: опрокидываться = to tip over
@@ -861,7 +861,7 @@ b2:1493	полёт в космос	N	межпланетный = starpplanētu, p
 b2:1507	беспорядочный	N	нерегулярный = irregular
 b2:1511	движение • эмоция	R	стремление = tieksme; V эмоция = emotion
 b2:1514	выпускной экзамен (в школе)	P	экзамен на аттестат зрелости novecojis; V выпускной = graduation
-b2:1515	аттестат о среднем образовании	P!	аттестат зрелости novecojis; V аттестат, viss nosaukums jāpārbauda
+b2:1515	аттестат о среднем общем образовании	P	internets: https://internat.msu.ru/media/uploads/2024/04/o-medalyah-2024.pdf (pašreizējais oficiālais nosaukums)
 b2:1517	относящийся к делу • существенный	P	важный = important; V relevant = относящийся к делу
 b2:1528	снижение • уменьшение	N	упадок = decline, движение назад = atpakaļgaita; V уменьшение = reduction
 b2:1530	невнимательный (к другим) • безжалостный • беспощадный	P	bez precizējuma saprot kā „izklaidīgs”, грубый = rude; V безжалостный = ruthless
@@ -906,7 +906,7 @@ b2:1766	игнорировать • пропускать • пропустит
 b2:1770	размышление • обдумывание	N	осмотрительность = prudence; V размышление = reflection
 b2:1771	пересылать • переслать (письмо)	P	передавать = nodot; V forward = пересылать, переслать
 b2:1774	превышать • превысить	P	переходить = iet pāri, нарушать = pārkāpt; V exceed
-b2:1775	наглядный • чётко организованный	P!	обозримый = saskatāms, paredzams (будущее); V наглядный = clear, visual, otrs variants tikai aprakstošs
+b2:1775	наглядный • ясный	P	internets: foto lpp. 1726 (наглядный) ; https://www.multitran.com/m.exe?s=übersichtlich&l1=3&l2=2 (наглядный, ясный; «чётко организованный» nav)
 b2:1778	передавать • передать • транслировать	N	переводить = tulkot
 b2:1781	категоричный • повелительный	P	V abi = peremptory
 b2:1784	потрясение • большие перемены	P	nav tikai politikā; V потрясение = shock, turmoil
@@ -1088,7 +1088,7 @@ c1:214	двусторонний • взаимный	P	bilateral vispirms = divp
 c1:217	оплакивать • сетовать • сожалеть	F	bija 4 varianti; Vikiv. сетовать = lament
 c1:220	ставить в невыгодное положение • поставить в невыгодное положение • ущемлять	P	disadvantage = nostādīt neizdevīgā stāvoklī, nevis kaitēt; Vikiv. невыгодный = disadvantageous
 c1:227	призвание	N	«ссылка» = atsauce, tikai vācu Berufung; Vikiv. призвание = vocation, calling
-c1:228	держава-оккупант • оккупационная власть	P!	occupying power = valsts, kas okupē; Vikiv. держава = power, оккупант = occupier
+c1:228	оккупирующая держава • оккупационная власть	P	internets: https://www.icrc.org/ru/law-and-policy/occupation (оккупирующая держава) ; foto lpp. 1136 (оккупационная власть)
 c1:232	конфисковать • изымать • изъять	N	«налагать арест» = apķīlāt, angļu vārdam nav; Vikiv. confiscate = изъять
 c1:236	эксплуатационные расходы	N	«производственные расходы» = production costs (c1:446)
 c1:250	гражданин Германии	P	Vācijas pilsonis; saīsinājums «ФРГ» lieks

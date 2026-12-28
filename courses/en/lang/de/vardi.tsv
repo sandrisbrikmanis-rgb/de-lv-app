@@ -3755,7 +3755,7 @@ b1:1557	B1	Knüller	a smash hit	der Knüller	DE
 b1:1559	B1	knurren	growl	knurren	DE
 b1:1560	B1	Köder	bait	der Köder	DE
 b1:1561	B1	Kohle	coal	die Kohle	DE
-b1:1562	B1	Kollegbuch	a lecture notebook	das Kollegbuch	DE
+b1:1562	B1	Kollegbuch	a lecture notebook	das Kollegheft	LAB
 b1:1564	B1	Kollektiv	a collective	das Kollektiv	DE
 b1:1565	B1	Kolonie	a colony	die Kolonie	DE
 b1:1566	B1	Kolonne	a column	die Kolonne	DE
@@ -4048,7 +4048,7 @@ b1:1888	B1	mitten	in the middle	in der Mitte	LAB
 b1:1889	B1	mittlere	middle	mittlere	DE
 b1:1890	B1	Mobbing	bullying	das Mobbing	DE
 b1:1891	B1	mobil	mobile	mobil	DE
-b1:1892	B1	Mobilfunk	a mobile phone network	der Mobilfunk	DE
+b1:1892	B1	Mobilfunk	a mobile phone network	das Mobilfunknetz	LAB
 b1:1893	B1	Model	a model	das Model	DE
 b1:1894	B1	Modem	a modem	das Modem	DE
 b1:1895	B1	Modenschau	a fashion show	die Modenschau	DE
@@ -5970,7 +5970,7 @@ b2:302	B2	Briefbombe	a letter bomb	die Briefbombe	DE
 b2:303	B2	brillant	brilliant	brillant	DE
 b2:304	B2	brüten	brood	brüten	DE
 b2:305	B2	Buche	a beech	die Buche	DE
-b2:306	B2	Buchführer	a bookkeeper	der Buchführer	DE
+b2:306	B2	Buchführer	a bookkeeper	der Buchhalter	LAB
 b2:307	B2	Buchführung	bookkeeping	die Buchführung	DE
 b2:308	B2	Buchhaltung	accounting	die Buchhaltung	DE
 b2:309	B2	buchstäblich	literal	buchstäblich	DE
@@ -6284,7 +6284,7 @@ b2:663	B2	Erbanspruch	inheritance rights	der Erbanspruch	DE
 b2:665	B2	Erdgas	natural gas	das Erdgas	DE
 b2:666	B2	erdrücken	crush • overwhelm	erdrücken	DE
 b2:667	B2	Erdrutsch	a landslide	der Erdrutsch	DE
-b2:668	B2	Erdsatellit	an artificial satellite	der Erdsatellit	DE
+b2:668	B2	Erdsatellit	an artificial satellite	der künstliche Satellit	LAB
 b2:669	B2	Erdtrabant	a natural satellite	der Trabant • der natürliche Satellit	LAB
 b2:671	B2	erforschen	explore	erforschen	DE
 b2:672	B2	Erfrierung	frostbite	die Erfrierung	DE
@@ -6356,7 +6356,7 @@ b2:752	B2	Fahrdamm	a carriageway	die Fahrbahn	LAB
 b2:753	B2	Fahrerflucht	hit-and-run	die Fahrerflucht	DE
 b2:754	B2	fahrlässig	negligent	fahrlässig	DE
 b2:755	B2	Falke	a falcon	der Falke	DE
-b2:756	B2	Fallschirmturm	a parachute tower	der Fallschirmturm	DE
+b2:756	B2	Fallschirmturm	a parachute tower	der Fallschirmsprungturm	LAB
 b2:757	B2	Falltür	a trapdoor	die Falltür	DE
 b2:758	B2	fälschen	forge	fälschen	DE
 b2:759	B2	fälschlich	mistakenly	fälschlich	DE
@@ -7515,7 +7515,7 @@ b2:2034	B2	Wasserwerfer	a water cannon	der Wasserwerfer	DE
 b2:2035	B2	weben	weave	weben	DE
 b2:2036	B2	Weber	a weaver	der Weber	DE
 b2:2037	B2	Wegstrecke	a stretch of road	die Wegstrecke	DE
-b2:2038	B2	Wegwerfware	a disposable item	die Wegwerfware	DE
+b2:2038	B2	Wegwerfware	a disposable item	der Wegwerfartikel	LAB
 b2:2039	B2	Wehe	a drift	die Schneewehe • die Wehe (Schnee, Sand)	LAB
 b2:2041	B2	Wehrpflicht	conscription	die Wehrpflicht	DE
 b2:2043	B2	Weinbau	wine-growing	der Weinbau	DE
@@ -8330,7 +8330,7 @@ c1:177	C1	Versicherung	insurance	die Versicherung	DE
 c1:178	C1	sich verständigen	make oneself understood	sich verständigen	DE
 c1:179	C1	verständlich	understandable • comprehensible	verständlich	DE
 c1:180	C1	Vertrag	a contract	der Vertrag	DE
-c1:181	C1	voll beschäftigt	employed full-time	voll beschäftigt	DE
+c1:181	C1	voll beschäftigt	employed full-time	vollzeitbeschäftigt • vollbeschäftigt	LAB
 c1:182	C1	Vorgesetzte	a superior	der Vorgesetzte	DE
 c1:183	C1	vorteilhaft	advantageous	vorteilhaft	DE
 c1:185	C1	sich zufrieden geben	be satisfied • settle for	sich zufriedengeben	LAB
@@ -8425,7 +8425,7 @@ c1:288	C1	Einverständnis	mutual understanding • consent	das Einverständnis	D
 c1:289	C1	Eisenbahnunglück	a train crash • a rail disaster	das Eisenbahnunglück	DE
 c1:290	C1	Eisenbahnverkehr	rail traffic	der Eisenbahnverkehr	DE
 c1:292	C1	Elementarbegriff	a basic concept	der Elementarbegriff	DE
-c1:293	C1	Elementarregel	a basic rule	die Elementarregel	DE
+c1:293	C1	Elementarregel	a basic rule	die Grundregel	LAB
 c1:294	C1	Energieerzeugung	energy production	die Energieerzeugung	DE
 c1:295	C1	Energieversorgung	an energy supply	die Energieversorgung	DE
 c1:296	C1	entgegensetzen	counter • set against	entgegensetzen	DE
@@ -8829,7 +8829,7 @@ c2:166	C2	Kabinettsmitglied	a cabinet member	das Kabinettsmitglied	DE
 c2:167	C2	Koalitionspartner	a coalition partner	der Koalitionspartner	DE
 c2:168	C2	Koalitionsregierung	a coalition government	die Koalitionsregierung	DE
 c2:169	C2	Kriegsentschädigung	war reparations	die Kriegsentschädigung	DE
-c2:170	C2	Lebenserhaltungstrieb	a survival instinct	der Lebenserhaltungstrieb	DE
+c2:170	C2	Lebenserhaltungstrieb	a survival instinct	der Selbsterhaltungstrieb	LAB
 c2:171	C2	Lebenshaltungskosten	cost of living	die Lebenshaltungskosten	DE
 c2:172	C2	Lebensversicherung	life insurance	die Lebensversicherung	DE
 c2:173	C2	Leistungsfähigkeit	productivity • capacity	die Leistungsfähigkeit	DE

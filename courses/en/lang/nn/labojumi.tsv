@@ -254,7 +254,7 @@ b1:452	gjere flau • dumme ut	P	likt kādam kaunēties; vardi.tsv
 b1:455	blære • blemme	R	„boble” = burbulis; tulzna = blemme; vardi.tsv
 b1:503	fjøl • planke • bord	P	„brett” = paplāte, spēles dēlis; vardi.tsv
 b1:514	brønn	N	„fontene” = strūklaka; vardi.tsv
-b1:536	casting • rollebesetjing	P!	„audition” = noklausīšanās; casting vardi.tsv
+b1:536	casting • rollebesetning	P	internets: https://ord.uib.no/nn/article/119920.json (casting → rollebesetning); https://ord.uib.no/nn/article/62134.json; „rollebesetjing” nav ne Nynorskordboka, ne Nacionālās bibliotēkas nynorsk grāmatās (0)
 b1:543	smartkort • chipkort	N!	„betalingskort” = maksājumu karte
 b1:546	klipp • klips	P!	trūka īsā video
 b1:564	inkludert • medrekna • mellom anna	A	trūka galvenās nozīmes; vardi.tsv (inkludere)
@@ -670,7 +670,7 @@ b2:1204	lekmann	N	amatør = amatieris; vārds bija TAGAD
 b2:1207	rullebane	P	landingsbane = tikai nolaišanās josla; Vikiv.
 b2:1219	maske som har rakna	2S	„løpemaske” nav ne nn_NO, ne vārdnīcā; maske = valdziņš (Nynorskordboka, vardi.tsv), rakne ir nn_NO
 b2:1230	likhus	N	gravkapell = kapela kapsētā, mauzolejs; vārds bija TAGAD
-b2:1233	uvøren • uvettig • lettsindig	P!	reckless = pārgalvīgs; uforsiktig par vāju; Vikiv.; jāpārbauda: uvøren
+b2:1233	uvyrden • uvettig • lettsindig	P	internets: https://ord.uib.no/nn/article/86870.json (uvyrden/uvørden, „uvyrden køyring”); https://ord.uib.no/nn/article/86826.json; „uvøren” ir tikai Bokmålsordboka, Nynorskordboka tā nav
 b2:1234	kronisk sjukdom	P	trūka „hroniska”; Vikiv. + mūsu vārds
 b2:1235	tolleg • brukbar	F	nokolunde = apstākļa vārds; mūsu vārds
 b2:1236	akkordløn	N	prestasjonsløn = samaksa pēc snieguma; vārds bija TAGAD
@@ -696,7 +696,7 @@ b2:1354	mildskap • skånsel	P!	toleranse, forståing nav leniency; Vikiv.; jā
 b2:1355	sitte att (på skulen som straff)	P	sitte att viens pats = palikt sēžam; mūsu vārds
 b2:1356	etterfølgjande • seinare	N	i ettertid = apstākļa vārds; mūsu vārds
 b2:1361	namne • namnebror	A	namne der jebkuram dzimumam; Vikiv.
-b2:1363	regionalbedøving • delvis bedøving	P!	lokalbedøving = vietējā anestēzija; nn_NO; jāpārbauda: regionalbedøving (nn_NO nav)
+b2:1363	regional bedøving • delvis bedøving	P	internets: https://www.nb.no/items/URN:NBN:no-nb_digibok_2020092107504 (mācību grāmata „Helsefremjande arbeid 2”: „ei regional bedøving”); saliktenis „regionalbedøving” nynorsk grāmatās nav (0) un vārdnīcā nav
 b2:1371	nyutgåve • revidert utgåve	R!	trūka „pārstrādāts”; mūsu vārds; jāpārbauda: revidert
 b2:1372	i det siste • nyleg	N	på nytt = no jauna; Vikiv.
 b2:1381	nedbør	N	botnfall = nogulsnes; vārds bija TAGAD
@@ -958,7 +958,7 @@ b2:2783	overlate • tru til	F	nenoteiksme ar -e visā kursā
 b2:2784	spenne	F	nenoteiksme ar -e visā kursā
 b2:2785	ømtolig • skjør	A	trūka „trausls”; vardi.tsv skjør = delicate
 b2:2790	kaste mynt	F	nenoteiksme ar -e visā kursā
-b2:2793	time-out • pause	P!	pause viens pats par plašu (sporta pārtraukums); time-out rakstība jāpārbauda
+b2:2793	timeout • pause	P	internets: https://ord.uib.no/nn/article/137649.json; Nynorskordboka raksta „timeout” (sporta pauze), „time-out” tur nav
 b2:2800	sende bort	F	nenoteiksme ar -e visā kursā
 b2:2801	vedlegg • tillegg	R	appendix = tillegg, attachment = vedlegg; vardi.tsv
 b2:2805	ved å gjera det	P	ved dette = ar šo; vajag „to darot”

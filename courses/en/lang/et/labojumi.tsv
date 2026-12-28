@@ -196,7 +196,7 @@ a2:1275	haruldane • harva	R	trūka īpašības vārds; mūsu vārds haruldane 
 a2:1291	puhkama • taastuma	R	trūka recover; mūsu vārds taastuma
 a2:1310	ohutus • turvalisus	2S	divi angļu vārdi: safety (pret negadījumiem) = ohutus, security (pret noziegumiem) = turvalisus; meklet (mūsu vārdi)
 a2:1319	istuma panema	N	panema un asetama = likt, nevis nosēdināt; rakstība meklet
-a2:1322	nii palju • sama palju kui	R!	trūka as much as; savienojums nav apstiprināts
+a2:1322	nii palju • samapalju kui	P	internets: https://sonaveeb.ee/search/unif/dlall/dsall/samapalju — Sõnaveeb šķirklis ir kopā rakstīts samapalju (= samal määral, niisama palju); „sama palju” šķirkļa nav
 a2:1343	lõbu	N	nali = joks; mūsu vārds lõbu = fun
 a2:1345	peekon	P	pekk = speķis; meklet: no en bacon
 a2:1362	õhku tõusma	P	startima = arī startēt sacensībās; mūsu izteiciens õhku tõusma = take off
@@ -255,7 +255,7 @@ b1:197	erutatud • elevil	R!	trūka „excited” (priecīgi satraukts)
 b1:207	kommenteerima • arvamust avaldama	P	tiešais „komentēt”; Vikiv. kommenteerima = to comment
 b1:212	hääldama	N	izteikt/paziņot nav domāts; Vikiv.
 b1:213	väljastama • eksponeerima	R!	trūka „exhibit” (izstādīt)
-b1:221	kõrvale põiklema	P!	„vältima” = izvairīties vispār (avoid); te strauja kustība sānis
+b1:221	kõrvale põikama	P	internets: https://sonaveeb.ee/search/unif/dlall/dsall/k%C3%B5rvale%20p%C3%B5ikama, https://sonaveeb.ee/search/unif/dlall/dsall/k%C3%B5rvale%20p%C3%B5iklema — kõrvale põikama = ar strauju kustību izvairīties no trieciena/šķēršļa; kõrvale põiklema = izvairīties no pienākuma vai atbildes
 b1:259	vajadus • nõue	P	trūka „prasība”
 b1:264	endale võtma	N	„kasutama” = lietot, neder
 b1:275	terviseseisund	P	„enesetunne” = pašsajūta; te veselības stāvoklis; vardi.tsv terviseseisund
@@ -320,7 +320,7 @@ b1:997	kumer • kaarjas	2S	„kõverdatud” = saliekts (divdabis, piem., ceļg
 b1:1001	tasu • lõiv	P	„lõiv” = tikai valsts nodeva; vardi.tsv tasu = fee
 b1:1002	seotud • köidetud	P	trūka „iesiets”; vardi.tsv köitma = bind
 b1:1007	rahvahulk	P	„tunglemine • trügimine” = drūzmēšanās (darbība); vardi.tsv, Vikiv. rahvahulk = crowd
-b1:1019	sügavkülmik (külmkapi osa)	P!	„külmutuskamber” = saldētava telpa; te nodalījums ledusskapī
+b1:1019	sügavkülmkamber	P	internets: https://sonaveeb.ee/search/unif/dlall/dsall/s%C3%BCgavk%C3%BClmkamber, https://sonaveeb.ee/search/unif/dlall/dsall/s%C3%BCgavk%C3%BClmik — sügavkülmkamber = ledusskapja saldējošā daļa; sügavkülmik = atsevišķs skapis
 b1:1028	sisaldus	P	„sisu” = saturs (teksta); te vielas daudzums; Vikiv. sisaldus = content (amount)
 b1:1051	vastik • alatu	A	trūka „nejauks”; vardi.tsv vastik = nasty
 b1:1079	kogutud	N	„keskendunud” = koncentrējies, NOZĪME to izslēdz
@@ -355,7 +355,7 @@ b1:1437	žürii • vandekohus	P	jury = arī zvērinātie; Sõnaveeb
 b1:1446	paljas • kiilas	R	bald = kiilas; Vikivārdnīca
 b1:1450	halastamatu • külmavereline	P!	cold-blooded = bez žēluma; külmavereline = arī mierīgs; halastamatu tikai rakstības vārdnīcā
 b1:1466	advokaadibüroo	P!	kantselei = kanceleja; law office = advokātu birojs; tikai rakstības vārdnīcā (advokaat Sõnaveeb)
-b1:1486	bowlingut mängima	P!	keegel = ķegļi, te boulings; bowling rakstības vārdnīcā nav
+b1:1486	bowling'ut mängima	P	internets: https://sonaveeb.ee/search/unif/dlall/dsall/bowling — Sõnaveeb piemērs „bowling'ut mängida”: citātvārdu loka ar apostrofu
 b1:1487	kurk • kõri	P	throat vispirms = kurk; kõri = balsene, rīkle; Vikivārdnīca
 b1:1489	pühkmed	P!	praht = atkritumi; sweepings = saslaukas; tikai rakstības vārdnīcā
 b1:1502	karske • süütu	P	puhas = tīrs, kõlbeline = morāls; chaste = karske; Vikivārdnīca
@@ -781,8 +781,8 @@ b2:1249	pudistama • susistama	P!	sosistama = čukstēt (vārdnīca); susistama
 b2:1258	loosung • hüüdlause	N!	parool tagad = password; vārdnīca: slogan = loosung; hüüdlause tikai rakstība
 b2:1278	pidusöök	N	eine = viegla maltīte (vārdnīca: meal, snack)
 b2:1284	merevägi • meremaal	R!	trūka ainavas (glezna); vārdnīca: navy = merevägi; meremaal tikai rakstība
-b2:1294	masstoodang • masskaup	P!	laiatarbekaup = plaša patēriņa prece; tikai rakstība
-b2:1306	ebaseltskondlik • inimpelglik	N!	arg = gļēvs (vārdnīca: cowardly, shy); ebaseltskondlik tikai rakstība
+b2:1294	masstoodang • massikaup	P	internets: https://sonaveeb.ee/search/unif/dlall/dsall/masstoodang, https://sonaveeb.ee/search/unif/dlall/dsall/massikaup — Sõnaveeb: masskaup nav, šķirklis ir massikaup = suurtes kogustes toodetud kaup
+b2:1306	seltsimatu • inimpelglik	P	internets: https://sonaveeb.ee/search/unif/dlall/dsall/seltsimatu, https://sonaveeb.ee/search/unif/dlall/dsall/inimpelglik — ebaseltskondlik nav atrasts; seltsimatu = teistega mitte sõbrustav, üksi hoidev
 b2:1309	korsett • pihik	2S	secība kā angļu ierakstā: girdle = korsett, bodice = pihik
 b2:1312	lest (ämblikulaadne)	P!	lest ir arī zivs plekste (vārdnīca); vajag precizējumu
 b2:1319	väiksem • vähem tähtis	P	vähem ir apstākļa vārds; mūsu vārdi: väiksem = smaller
@@ -794,8 +794,8 @@ b2:1343	tegevusetu	N	asjatu = veltīgs; mūsu vārdi: idle = tegevusetu
 b2:1348	kordustrükk	N	rõhk = uzsvars, spiediens
 b2:1350	järgnema • uurima	N	tegelema = nodarboties
 b2:1356	hilisem • järgnev	N	tagantjärele ir apstākļa vārds; mūsu vārdi: järgnev = following
-b2:1363	regionaalanesteesia • piirkondlik tuimestus	P!	kohalik tuimestus = vietējā (lokālā) anestēzija; vārdnīcā nav
-b2:1371	uus väljaanne • parandatud väljaanne	R!	kordustrükk = reprint; trūka pārstrādātā izdevuma
+b2:1363	regionaalanesteesia • regionaalne anesteesia	P	internets: https://confido.ee/wp-content/uploads/2024/10/anesteesia_voldik_a655mm_print_new_2024.pdf, https://perh.dbweb.ee/sites/default/files/documents/Anesteesia.pdf — slimnīcu lapās šie termini; „piirkondlik tuimestus” nekur nav
+b2:1371	uus väljaanne • parandatud trükk	P	internets: https://sonaveeb.ee/search/unif/dlall/dsall/revised%20edition/1/eng — Raamatukogusõnastik: revised edition = parandatud trükk
 b2:1372	viimasel ajal	N	hiljuti = nesen (vienreiz), ne pēdējā laikā
 b2:1380	maha panema • tööd katkestama	R!	loobuma = atteikties; trūka darba pārtraukšanas; izteiciens vārdnīcā nav
 b2:1381	sademed	N	sete = nogulsnes
@@ -834,7 +834,7 @@ b2:1672	ironiseerima	P!	irvitama = ņirgties; tikai rakstība
 b2:1679	ütlus • aforism	N	kohtuotsus = tiesas spriedums
 b2:1699	maksutulud	N!	maksuraha = nodokļu nauda; DUBL maksutulu; tikai rakstība
 b2:1736	mahakandmisele kuuluv auto	2S	totaalkahju = zaudējums (Totalschaden kalks), angļu write-off šeit ir pats auto; totaalkahju rakstības sarakstā un vārdnīcā nav
-b2:1748	avala südamega • siiras	P!	lihtsameelne = vientiesīgs; truusüdamlik rakstības sarakstā nav; mūsu vārdi: siiras = sincere
+b2:1748	avasüdamlik • siiras	P	internets: https://sonaveeb.ee/search/unif/dlall/dsall/avas%C3%BCdamlik, https://sonaveeb.ee/search/unif/dlall/dsall/aval — „avala südamega” nav atrasts; avasüdamlik = puhtast südamest tulev, sincere
 b2:1749	truudusetu • ebalojaalne	N!	ebausaldusväärne = neuzticams (unreliable); ebalojaalne tikai rakstība
 b2:1771	edastama • edasi saatma	P	üle andma = nodot rokās; mūsu vārdi: forward = edasi saatma
 b2:1774	ületama	N	rikkuma = pārkāpt (likumu), bojāt
@@ -854,7 +854,7 @@ b2:1837	põrandaalune liikumine	N!	aluspinnas = grunts; tikai rakstība
 b2:1841	alus • matt • dokument	P	aluspind = pamatvirsma; dokumendid daudzskaitlī; vārdnīca: mat = matt
 b2:1842	hoiduma (millestki)	P	vārdnīca: hoiduma = refrain
 b2:1845	insinuatsioon • varjatud süüdistus	P!	laim = apmelojums; insinuatsioon tikai rakstība
-b2:1847	sukelduma • vee alla kastma	N!	peitu minema = paslēpties; tikai rakstība
+b2:1847	sukelduma • vette kastma	P	internets: https://sonaveeb.ee/search/unif/dlall/dsall/kastma, https://sonaveeb.ee/search/unif/dlall/dsall/sukelduma — piemēri „vette kasta”; „vee alla kastma” nav atrasts
 b2:1859	lopsakas • rikkalik	N	priske = tukls, sārtvaidzis
 b2:1866	isapoolne • isalik	R!	trūka „no tēva puses“; isapoolne tikai rakstība
 b2:1867	põlgama	2S	halvustama = noniecināt vārdos (belittle, sk. b2:1093), ne nicināt; mūsu vārdi: halvustama = disparage, put down
@@ -946,7 +946,7 @@ b2:2432	välja andma (kurjategijat)	P	LV MAINĪTS; bez precizējuma „välja an
 b2:2440	õrnalt • tasakesi	P	LV MAINĪTS; õrnalt = gently (vardi.tsv)
 b2:2445	ametisse asuma	P!	„asuma” viens pats = atrasties; te stāties amatā; asuma = get down to (Vikivārdnīca)
 b2:2454	osalema • kaasa mängima	P	LV MAINĪTS; osalema = take part (vardi.tsv, Vikivārdnīca)
-b2:2478	eemal hoidma • eemale hoiduma	A!	LV MAINĪTS; trūka „turēties pa gabalu”; rakstība et_EE
+b2:2478	eemal hoidma • eemale hoidma	P	internets: https://sonaveeb.ee/search/unif/dlall/dsall/eemale%20hoidma — eemale hoiduma nav; „Hoia lapsest eemale!” = vairīties, turēties pa gabalu
 b2:2486	palju kordi • mitu korda	P	„väga” = ļoti; mitu, kord (reize): vardi.tsv
 b2:2532	milles • kus	P	LV MAINĪTS; „kusjuures” = turklāt; te attieksmes „kurā”; Vikivārdnīca
 b2:2553	riknenud • ärahellitatud	A	LV MAINĪTS; trūka „izlutināts”; ärahellitatud laps (vardi.tsv)
@@ -1023,7 +1023,7 @@ c1:378	vastutama	N	LV MAINĪTS; „külge kleepuma” = pielipt, tikai vācu haf
 c1:389	valitsemine • võim	R	trūka dominion (vara); võim = power (vardi.tsv)
 c1:390	alla käima	N	LV MAINĪTS; „alla tulema” = nonākt lejā
 c1:391	järsult langema • alla sööstma	P	LV MAINĪTS; arī par cenām; langema = fall, drop (vardi.tsv), sööstma = dash (Vikivārdnīca)
-c1:393	tööstusheited	P!	LV MAINĪTS; „heitgaasid” = tikai izplūdes gāzes; rakstība et_EE
+c1:393	tööstusheitmed	P	internets: https://sonaveeb.ee/search/unif/dlall/dsall/t%C3%B6%C3%B6stusheide — Sõnaveeb: daudzskaitlis ir tööstusheitmed (= saasteainete kogum), ne tööstusheited
 c1:395	tööstuskompleks • tehas	R	LV MAINĪTS; trūka plant; tehas = factory, plant (vardi.tsv, Vikivārdnīca)
 c1:401	kohtuvõim • kohtusüsteem	P	„õigusemõistmine” = tiesas spriešana (process); te tiesu sistēma un tiesneši; vardi.tsv
 c1:404	tagatisraha • kautsjon	R	trūka bail (kautsjon); tagatisraha = deposit (vardi.tsv)
@@ -1042,7 +1042,7 @@ c1:538	pleenum • üldkogu	R!	trūka general assembly; rakstība et_EE
 c1:561	vihjama (halvale)	P!	LV MAINĪTS; „ette heitma” = pārmest; te netieši norādīt; rakstība et_EE
 c1:568	lörts	P	LV MAINĪTS; „pori” = dubļi; lörts = slush (Vikivārdnīca)
 c2:0	erapooletus	P	„objektiivsus” = objectivity; erapooletu = impartial (Vikivārdnīca)
-c2:32	palgaleht • palgateatis	P!	LV MAINĪTS; „palgaarvestus” = algu aprēķins, uzskaite; te lapiņa; rakstība et_EE
+c2:32	palgateatis • palgalipik	P	internets: https://sonaveeb.ee/search/unif/dlall/dsall/palgateatis, https://sonaveeb.ee/search/unif/dlall/dsall/palgalipik, https://sonaveeb.ee/search/unif/dlall/dsall/palgaleht — palgaleht = visu darbinieku algu saraksts; palgateatis/palgalipik = lapiņa darbiniekam
 c2:42	keelpill	P	LV MAINĪTS; „poogenpill” = tikai lociņinstruments; keelpill = stringed instrument (Vikivārdnīca)
 c2:47	ravikindlustus • tervisekindlustus	P!	LV MAINĪTS; veselības apdrošināšana; rakstība et_EE
 c2:82	elamuühistu • elamukooperatiiv	P!	LV MAINĪTS; ne tikai celtniecība; rakstība et_EE
