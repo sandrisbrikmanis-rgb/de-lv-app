@@ -1,7 +1,7 @@
 idx	en	teikums	avots
 0	Watch out for that!	Saugokis to!	DE
 1	If nothing comes up. • If all goes to plan.	Jei niekas nesutrukdys. • Jei viskas vyks pagal planą.	DE
-2	I can well imagine!	Galiu įsivaizduoti!	DE
+2	I can well imagine!	Puikiai galiu įsivaizduoti!	LAB
 3	Is he ill, then?	Tai jis serga?	LAB
 4	What is it?	Kas yra?	LAB
 5	All the more.	Juo labiau.	DE
@@ -81,7 +81,7 @@ idx	en	teikums	avots
 79	We've had similar problems before.	Panašių problemų jau turėjome ir anksčiau.	DE
 80	No idea!	Nė nenutuokiu!	DE
 81	Stop moaning.	Liaukis dejuoti.	DE
-82	This dress is stylishly conservative.	Ši suknelė stilinga ir konservatyvi.	DE
+82	This dress is stylishly conservative.	Ši suknelė stilingai konservatyvi.	LAB
 83	I like listening to accordion music.	Mėgstu klausytis akordeono muzikos.	DE
 84	Can you click on the device?	Ar gali spustelėti įrenginį?	DE
 85	Please open the file and click on it.	Prašom atidaryti failą ir jį spustelėti.	DE
@@ -167,7 +167,7 @@ idx	en	teikums	avots
 165	Accompanied.	Su palyda.	DE
 166	With his companion.	Su savo palydovu.	DE
 167	He's slow on the uptake.	Jis lėtai suvokia.	DE
-168	To remember.	Išlaikyti atmintyje.	DE
+168	To remember.	Atsiminti.	LAB
 169	At the table.	Prie stalo.	DE
 170	To be in one's right mind.	Būti sveiko proto.	DE
 171	By day.	Dieną.	DE
@@ -268,7 +268,7 @@ idx	en	teikums	avots
 266	Do you remember me? • Do you think of me?	Ar prisimeni mane? • Ar galvoji apie mane?	DE
 267	in winter	žiemą	DE
 268	What year were you born in?	Kuriais metais jūs gimėte?	DE
-269	It pains me to see...	Man gaila matyti...	DE
+269	It pains me to see...	Man skaudu matyti...	LAB
 270	the more, the better	kuo daugiau, tuo geriau	DE
 271	until now	iki šiol	DE
 272	How do I get to the station?	Kaip patekti į stotį?	DE
@@ -340,7 +340,7 @@ idx	en	teikums	avots
 338	Do you speak German?	Ar jūs kalbate vokiškai?	DE
 339	Instead of...	Užuot...	DE
 340	How are things?	Kaip sekasi?	DE
-341	This hat suits her.	Ši skrybėlė jai labai tinka.	DE
+341	This hat suits her.	Ši skrybėlė jai tinka.	LAB
 342	Hello!	Laba diena!	DE
 343	Where shall we meet?	Kur susitiksime?	DE
 344	Please come closer!	Prieikite arčiau!	DE
@@ -579,7 +579,7 @@ idx	en	teikums	avots
 577	Sorry, there's something I'd like to discuss with you.	Atleisk, norėčiau su tavimi kai ką aptarti.	DE
 578	Let's go for a walk!	Eikime pasivaikščioti!	DE
 579	Do you fancy going to the park with me?	Ar norėtum su manimi nueiti į parką?	DE
-580	I've come to take you out for a walk.	Ateinu tavęs pasiimti pasivaikščioti.	DE
+580	I've come to take you out for a walk.	Atėjau tavęs pasiimti pasivaikščioti.	LAB
 581	Please walk a bit more slowly. I can't keep up with you!	Prašom eiti kiek lėčiau, negaliu paskui tave suspėti!	DE
 582	This is my first time in this area.	Šioje apylinkėje esu pirmą kartą.	DE
 583	Let's have a little rest.	Truputį pailsėkime.	DE
@@ -592,7 +592,7 @@ idx	en	teikums	avots
 590	I'm planning to go away tomorrow.	Rytoj ketinu išvykti į kelionę.	DE
 591	Where do you want to go?	Kur tu nori važiuoti?	DE
 592	Are you travelling on business or for pleasure?	Ar keliauji darbo reikalais, ar savo malonumui?	LAB
-593	Finn's coming with us as far as Berlin, and then he's going to the seaside.	Finnas važiuos kartu iki Berlyno, o paskui vyks prie jūros.	DE
+593	Finn's coming with us as far as Berlin, and then he's going to the seaside.	Finnas važiuos su mumis iki Berlyno, o paskui vyks prie jūros.	LAB
 594	When does the ship sail?	Kada išplaukia laivas?	DE
 595	In half an hour.	Po pusvalandžio.	DE
 596	Can I still get a cabin?	Ar dar galiu gauti kajutę?	DE
@@ -600,7 +600,7 @@ idx	en	teikums	avots
 598	It's time to pack the suitcase.	Laikas susidėti daiktus į lagaminą.	DE
 599	The train leaves at half past six.	Traukinys išvyksta pusę septynių.	DE
 600	Get me a taxi, please, or I'll miss the train!	Prašom iškviesti man taksi, antraip pavėluosiu į traukinį!	DE
-601	Take me to the station, please!	Prašom nuvežti į stotį!	DE
+601	Take me to the station, please!	Prašom nuvežti mane į stotį!	LAB
 602	I have to hurry.	Turiu skubėti.	DE
 603	Is the ticket office open yet?	Ar kasa jau atidaryta?	DE
 604	A ticket to Cologne, please.	Prašom vieną bilietą į Kelną.	DE
@@ -716,7 +716,7 @@ idx	en	teikums	avots
 714	I'm afraid the book is sold out.	Deja, knyga išparduota.	DE
 715	When's the new edition coming out?	Kada išeis naujas leidimas?	DE
 716	How can I help you?	Kuo galiu jums padėti?	DE
-717	Have you got really fresh eggs?	Ar turite visai šviežių kiaušinių?	DE
+717	Have you got really fresh eggs?	Ar turite tikrai šviežių kiaušinių?	LAB
 718	How much are they?	Kiek jie kainuoja?	DE
 719	That's too expensive.	Tai per brangu.	DE
 720	Could you weigh out half a kilo for me?	Ar galite man pasverti pusę kilogramo?	DE

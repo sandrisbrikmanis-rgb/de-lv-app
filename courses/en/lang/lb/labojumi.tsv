@@ -45,6 +45,7 @@ a2:147	erschéngen • optauchen	P	optrieden = uzstāties, rīkoties; parbauditi
 a2:151	grousszéien	N	nerven = kaitināt, bring up tā nenozīmē; parbauditie
 a2:155	flécken • reparéieren	P	verbesseren = uzlabot; mend = salabot; vārdnīca flécken, a2:1156
 a2:156	ausbilden • forméieren	P!	formen = veidot formu; apmācīt = forméieren; vārdnīcā tikai „to form”, pārbaudīt LOD
+a2:167	Carte d'identité • Identitéitskaart	S	„Ausweis” kā lietvārds nav LOD; LOD: Carte d'identité, Identitéitskaart = Personalausweis
 a2:187	Eisebunn • Schinnen • Bunn	P	trūka „sliedes” (track); Schinnen kā a2:188, Bunn = lane, track vārdnīcā
 a2:195	Bancomat	2D	rakstība: LOD raksta Bancomat (m.); parbauditie (EN withdraw)
 a2:210	beuechten • berücksichtegen	2S	otrā puse „take into account” nav segta: respektéieren = cienīt, ievērot; LOD berücksichtegen = ņemt vērā; parbauditie (ES a2:210)
@@ -152,10 +153,13 @@ b1:183	Rüstung	2S	„Oprüstung” nav LOD (nav-lod.txt) un nav lb_LU; LOD Rüs
 b1:184	Aufsatz • Redaktioun	P	LOD: Opsaz = tikai uzliktnis, piederums; skolas sacerējums = Aufsatz; spriedums EN
 b1:188	ëffentlech Opmierksamkeet	P	Sensatioun = sensācija; te sabiedrības uzmanība; LOD Opmierksamkeet (spriedums ES a2:214), kursa ëffentlech
 b1:190	Eropgoen	P	„Opstig” nav LOD; spriedums EN (descent)
+b1:202	Aeklinick	S	LOD pamatforma Klinick (Klinik = variants); parbauditie ES b1:202
 b1:207	sech äusseren • kommentéieren	P!	trūka „komentēt”; kommentéieren ir lb_LU, LOD jāpārbauda
 b1:212	ausschwätzen	N	ausdrécken = izteikt (express, b1:206); Vikivārdnīca
 b1:226	Extrait	P	„Kontoauszuch” nav LOD; LOD Extrait = bank statement; spriedums ES b1:1586
 b1:227	Ofgasen	2S	„Autosgasen” nav lb_LU un vārdnīcā; LOD Ofgasen (dsk.) = exhaust fumes (EN kartītes exhaust) nozīmi sedz pilnībā
+b1:229	Autoscourse	S	LOD: Autoscourse = Autorennen / motor race; „Autosrennen” nav, rennen LOD tikai darb. v.
+b1:251	Bamstomp • Wuerzelstack	S	LOD: Wuerzelstack = Baumstumpf / stump
 b1:259	Bedarf • Ufuerderung	P!	trūka „prasība”; Ufuerderung ir lb_LU, LOD jāpārbauda
 b1:289	feieren	2S	begoen nozīmē „atzīmēt svētkus” bibliotēkā neapstiprinās, kartītēs tas ir „izdarīt (noziegumu)”; feieren viens pats nozīmi sedz; Vikivārdnīca
 b1:293	Begleeder • Komerod	A	trūka „biedrs”; DUBL, Vikivārdnīca
@@ -176,6 +180,7 @@ b1:490	gebrodene Poulet	2S	NEMAINĪT: gebrodene ir locīts divdabis no broden = 
 b1:502	Brennstoff • Sprit	A	trūka „degviela”; DUBL, LOD Sprit = fuel (spriedums ES b1:2910)
 b1:532	Brëscht	F	breasts ir daudzskaitlis; Vikivārdnīca (Broscht, dsk. Brëscht)
 b1:543	Chipkaart	2S	NEMAINĪT: caurspīdīgs saliktenis Chip + Kaart, ir lb_LU; Bankkaart būtu par šauru
+b1:557	Dammespill • Damm	S	LOD: Damm (F) = draughts; Dammespill nav LOD
 b1:564	inklusiv • dorënner	A	trūka „ieskaitot”; DUBL (b1:3514)
 b1:570	den Dësch decken	P	decken viens pats nepasaka „klāt galdu”; lb_LU
 b1:621	Geck • Topert	P	„Dommkapp” nav LOD; LOD Geck = fool, Topert = Trottel; spriedumi EN, ES b1:1961
@@ -206,6 +211,7 @@ b1:1146	Holzkuel	2S	NEMAINĪT (nav-lod): saliktenis der, Holz + Kuel (f. = coal)
 b1:1149	Grill (Insekt)	P	bez precizējuma lasa „grils” (b1:1147, a2:605); LOD Grill (f) = Grille, kartīte cricket „Grill (Insekt)”
 b1:1165	Domän • Gutt	P	estate = lauku īpašums, muiža; Besëtz = tikai „īpašums”; mūsu LOD labojums Landgutt → Domän, kartīte estate
 b1:1172	haen • kleng schneiden	P	LOD hacken = uzlauzt datoru; kapāt = haen (parbauditie, EN chop), kartīte chop
+b1:1184	Foulard • Schnappech • Halsduch	S	LOD: Foulard = Halstuch, Schnappech = neckerchief; Halsduch nav LOD
 b1:1188	stoe bleiwen • unhalen	P	ophalen = beigt, pārstāt; apstāties = stoe bleiwen, unhalen (kartīte stop)
 b1:1189	Widder • Schofsbock	P	Hammel = kastrēts auns; LOD Widder, Schofsbock = ram (parbauditie b1:1189)
 b1:1194	Technik • Handgrëff	A	trūka galvenā vārda „technique”; Technik lb_LU ir, lietots kartītēs
@@ -241,11 +247,13 @@ b1:1635	krauchen • krabbelen	A	crawl = arī rāpot četrrāpus; kartīte crawl
 b1:1660	Noriichten • Neiegkeeten	P	news = ziņas (daudzskaitlis), Noriicht = viena ziņa; Vikivārdnīca Noriicht, Neiegkeet, abas daudzskaitļa formas ir
 b1:1663	Meeting • Manifestatioun	A	rally = mītiņš; kartīte rally = Meeting, lb_LU ir
 b1:1747	Léier	2S	„Apprentissage” nav LOD; Léier viens sedz abus angļu vārdus: Vikivārdnīca Léier = apprenticeship, lesson; LOD Léier (parbauditie b1:1747)
+b1:1779	Ligestull • Chaise longue	S	„Transat” nav LOD; LOD: Chaise longue = Liegestuhl / deckchair
 b1:1806	Lück • Splack	A	gap = arī sprauga; LOD Splack = gap (parbauditie, EN opening)
 b1:1814	dënn • moer (Fleesch)	A	trūka „liesa (gaļa)”; LOD moer = mager / lean (parbauditie b2:488), kartīte lean
 b1:1815	Magie • Zauber	A	parasta nozīme no DUBL; Vikivārdnīca Zauber = magic
 b1:1861	bewältegen • meeschteren	R	cope with = bewältegen (DUBL), master = meeschteren; lb_LU ir
 b1:1877	Minière	P	raktuve = LOD Minière (parbauditie, EN mine); Minn ir arī sejas izteiksme (b1:1872) un sprāgstoša mīna
+b1:1895	Defilé • Fashionshow	S	„Moudeschau” nav LOD; LOD: Fashionshow = Modenschau
 b1:1926	volljäreg • groussjäreg	F	LOD volljäreg, groussjäreg = of age; „mëndeg” rakstība pēc LOD nav pareiza (parbauditie b1:1926)
 b1:1929	lieweg • monter	A	lively = rosīgs; Vikivārdnīca lieweg = lively; lëschteg = jautrs
 b1:1936	vun enger Mamm • wéi eng Mamm	R	maternal = mātes, motherly = mātišķs; aprakstoši, LOD īpašības vārda nav
@@ -261,13 +269,17 @@ b1:2096	Fleeg • Betreiung	A	aprūpe no DUBL; Betreiung parbauditie b2:855
 b1:2098	fleegen • sech këmmeren ëm	A	care for = arī rūpēties; Vikivārdnīca (sech) këmmeren = to look after
 b1:2108	Damm am Hafen	2S	„Pier” nav LOD (RTL tikai uzvārds), lb_LU nav; aprakstoši no LOD Damm + Hafen (parbauditie b1:2108, tur atstāts neizlemts)
 b1:2109	pikant • schaarf	A	spicy parasti = ass; Vikivārdnīca schaarf = hot, spicy
+b1:2137	Police • Versécherungspolice	S	LOD: Police = (insurance) policy
+b1:2139	Kommissariat • Policebüro	D	LOD rakstība Kommissariat; „Commissariat” nav
 b1:2147	Iwwerweisung • Postmandat	2S	NEMAINĪT (nav-lod): saliktenis der, Post + Mandat (lb_LU ir abas daļas; vrd. franču mandat postal); pats saliktenis vārdnīcā nav apstiprināts, labāka vārda bibliotēkā nav
 b1:2151	prachtvoll • groussaarteg	A	splendid = arī lielisks; LOD groussaarteg (parbauditie b1:1151)
 b1:2164	Prouf (fir en Optrëtt)	N	Muster = paraugs, nav rehearsal; Prouf vien = arī pārbaude; Optrëtt = performance (Vikivārdnīca)
 b1:2189	décken Damp	P	biezi dūmi; citādi tieši tas pats, kas a2:1127 Damp
+b1:2197	Säitestrooss • Niewestrooss	S	„Querstrooss” (vācu) nav LOD; LOD: abi = side street
 b1:2198	zesummendrécken • compriméieren	F	„quetschen” LOD bez nozīmes, lb_LU nav; zesummendrécken, compriméieren LOD (parbauditie b1:2198)
 b1:2200	Ramm • Kueb	2S	Vikivārdnīca raven = Ramm (f.); Kueb der arī krauklim (LOD Krähe, Rabe), bet tas pats vārds jau ir b1:1611 crow; Ramm jāpārbauda LOD
 b1:2231	ausraiberen • klauen	R	rob = ausraiberen (LOD, parbauditie b1:2128), steal = klauen; ewechhuelen = tikai atņemt
+b1:2271	Reesroute • Trajet	S	LOD: Trajet = route, itinerary; Reesroute nav LOD
 b1:2272	Reesscheck	2S	Rees + Scheck = divi s (vrd. Reeskäschten, Reesroute); „Reescheck” izskatās pēc izlaista burta; lb_LU nav nevienas formas, jāpārbauda LOD
 b1:2289	séiert Motorboot • Rennboot	2S	NEMAINĪT (nav-lod): saliktenis der, veidots kā Rennauto, Rennstreck (b1:2287, b1:2288) + Boot; galvenais variants séiert Motorboot ir pirmais
 b1:2312	Véi	P	cattle = lopi kopumā; Vikivārdnīca Véi = cattle; Rand = viens liellops vai „mala”
@@ -296,6 +308,7 @@ b1:2627	Sënn • Bedeitung	R	trūka „meaning”; vārdnīca: Bedeitung = mean
 b1:2683	Repertoire	P!	Spillplang = izrāžu plāns, nevis repertuārs; Repertoire lb_LU ir
 b1:2691	Sportsendungen	2S	DER, nemainīt: Sportsendung lb_LU ir, daudzskaitlis kā angļu vārdam; daļas Sport + Sendung, tāpat Musekssendung, Quizsendung; lb_LU
 b1:2692	Konversatiounsguide	2D	„Sproochféierer” ir vācu Sprachführer kalks („Féierer” LOD nav, RTL 0; spriedums ES b1:2692); Konversatiounsguide lb_LU ir, Guide = guidebook vārdnīcā
+b1:2694	Spriechstonn • Consultatioun • Consultatiounszäit	S	LOD: Spriechstonn, Consultatioun = Sprechstunde / surgery hours
 b1:2702	Spruddel	N	Mineralwaasser = jebkurš minerālūdens (b1:3567); LOD: Spruddel = sparkling water
 b1:2720	Zoustand	P	state = stāvoklis; vārdnīca: Zoustand = condition, state, bet Stand = līmenis, posms, stends
 b1:2723	Standluucht	2S	„Standliicht” lb_LU nav, ir Standluucht (un Positiounsliicht); lb_LU
@@ -383,6 +396,7 @@ b2:297	Verbrennung • Brandwonn	A	a burn = apdegums; LOD Verbrennung = burn
 b2:311	Hänk • Kleederbigel	2S	NAV LOD, bet der, nemainīt: Kleeder + Bigel (LOD Bigel = coat hanger), ir lb_LU; ja vajag tikai LOD vārdu: Hänk • Bigel
 b2:342	Dämmerung • Sonnenopgang	2S	dawn (rītausma) nav skaidri segta; parbauditie ES b2:342: LOD Sonnenopgang (saullēkts) ir tuvākais, precīza vārda rītausmai LOD nav
 b2:349	duerleeën • erklären	R	trūka set out (izklāstīt); kartīte set out: duerleeën
+b2:358	Support • Datenträger	S	LOD: Support = Speichermedium; Datenträger nav LOD
 b2:381	deen • déi • dat	A	the one visās dzimtēs; kartīte one (LOD), DUBL
 b2:392	Kascht fir de Regimm	2S	ŠAUBA: Regimm = diēta, ne diētiskais uzturs; daļas apstiprinātas (LOD Kascht v. dz. = uzturs, Regimm = diēta; parbauditie b1:1602), vārdkopa pati nav
 b2:401	op dëser Säit vun	P	prievārds: šaipus kaut kam; daļas LOD
@@ -417,8 +431,10 @@ b2:703	Erscheinung • Ausgesinn	P	Optrëtt = uzstāšanās; LOD Ausgesinn = app
 b2:707	rëselen • schockéieren • ënnergruewen	R	trūka shake (kratīt, satricināt); LOD rëselen
 b2:738	exotesch Planz • exotescht Déier	P!	an exotic = augs vai dzīvnieks, ne cilvēks; exotesch tikai lb_LU
 b2:775	Sensibilitéit • Takt	A!	sensitivity = jutīgums, Takt ir arī mūzikas takts; tikai lb_LU
+b2:793	Liwwerant • Fournisseur • Liwwerfirma	S	LOD: Liwwerant, Fournisseur = supplier
 b2:804	flüchteg • iwwerflächlech	P	cursory = paviršs, kuerz to nesedz; parbauditie b2:804
 b2:819	sech reproduzéieren	N	sech verbreeden = izplatīties
+b2:820	ewechhuelen	D	LOD: schaffen = strādāt; „ewechschaffen” nav; ewechhuelen = wegnehmen, abfahren (parbauditie DE wegschaffen)
 b2:825	ouni Zweiwel	F	LOD galvenā forma Zweiwel; parbauditie b2:825
 b2:841	ouni Resultat • ëmsoss	P	onfruchtbar = neauglīgs; LOD ëmsoss = in vain
 b2:843	sech fügen • d'Reegelen anhalen	2S	NAV LOD tikai artikula dēļ, nemainīt: d' + Reegelen (Reegel dsk.); anhalen = einhalten (LOD)
@@ -439,6 +455,7 @@ b2:920	häerzlech	N	gemittlech = mājīgs; LOD häerzlech = herzlich
 b2:921	Genetiker • Genfuerscher	2S	NAV LOD, bet der, nemainīt: Genetiker no genetesch, Genfuerscher = Gen + Fuerscher; abi ir lb_LU
 b2:943	lieweg • aktiv	P	bustling = rosīgs; Vikivārdnīca lieweg = lively
 b2:976	Handwierk • Beruff	N	Commerce = tirdzniecība; LOD Beruff = profesija
+b2:988	Gips	S	LOD: Gips = Gipsverband; parbauditie ES b2:988
 b2:1000	ënnerdeelen • glidderen	P!	glidderen = strukturēt tekstu; ënnerdeelen tikai lb_LU
 b2:1017	falsche Gott	P	Idol = arī popzvaigzne; daļas LOD
 b2:1018	Veréierung vu falsche Gëtter	2S	ŠAUBA: Götzendéngscht nav LOD un RTL 0; parbauditie b2:1018 min šo vārdkopu kā varbūtēju; saskan ar b2:1017 falsche Gott
@@ -463,6 +480,7 @@ b2:1207	Pist (um Fluchhafen) • Landepist	P	Landepist = tikai nosēšanās, run
 b2:1222	lauschteren • heemlech lauschteren	R	trūka „slepeni noklausīties” (eavesdrop); parbauditie b2:178 (LOD)
 b2:1234	chronesch Krankheet	P	trūka „hroniska”; parbauditie b2:1234 (LOD)
 b2:1236	Stéckloun	2S	Akkordloun nav LOD; Stéckloun = alga par gabalu, parbauditie (b2:1721) to min pie LOD Loun kā salikteni (LOD tiešsaistē nepārbaudīju)
+b2:1238	Handbuch • Guide	S	„Leitfaden” (vācu) nav LOD kā LB vārds; LOD: Guide = guidebook; Handbuch nav LOD, bet jau atstāts sarakstā
 b2:1239	Professer (op der Uni)	2S	Dozent nav LOD (lb_LU ir); LOD Professer = Dozent; parbauditie b2:1239
 b2:1241	mat Passwuert geschützt	P	liesgeschützt = aizsargāts pret lasīšanu, ne ar paroli; vardnica, parbauditie b2:1258
 b2:1256	Gehaltserhéijung	2S	LOD: pay rise = Gehaltserhéijung; parbauditie (EN kartītes promotion); Lounerhéijung nav kļūda, bet LOD vārds drošāks
@@ -475,6 +493,7 @@ b2:1312	Milb	F!	„Mëlb” nav LOD, RTL 0; RTL „Milben”; parbauditie b2:131
 b2:1313	Stëbsmilb	F!	„Mëlb” nav LOD; parbauditie b2:1313 (neizlemts)
 b2:1314	erliichteren • ofschwächen	P	berouegen = nomierināt, te remdināt sāpes, mazināt; parbauditie b2:1248, b2:1314 (LOD)
 b2:1319	méi kleng • manner wichteg	P	manner viens pats = mazāk (skaits), lesser = mazāks, mazsvarīgāks; parbauditie b2:1319 (LOD)
+b2:1326	schifgoen	S	„mëssglécken” nav LOD; LOD: schifgoen = to fail, to go wrong
 b2:1332	zesummeschaffen	2S	matwierken nav LOD un nozīmē līdzdarboties; zesummeschaffen viens pats sedz „collaborate” (kā b2:2330)
 b2:1335	presentéieren • moderéieren	R	trūka „present” (vadīt raidījumu); vardnica
 b2:1341	lafen an • féieren op	R	trūka „lead into” (iela iziet uz); parbauditie b2:1341, a2:539
@@ -487,8 +506,11 @@ b2:1366	liichten Niwwel	2D	„décken Niwwel” = bieza migla, bet NOZĪME ir vi
 b2:1372	neierdéngs • an der leschter Zäit	N	erëm = atkal, angļu vārdam šīs nozīmes nav; parbauditie b2:1372 (LOD)
 b2:1379	Niddergang • Verfall	F	LOD galvenā forma Niddergang, RTL 4 pret 0; parbauditie b2:1379
 b2:1388	Noutwier • Selbstverdeedegung	A	DUBL: pašaizsardzība; lb_LU
+b2:1407	Olympiachampion	S	„Sieger” nav LOD; LOD: Champion (saliktenis pats nav LOD)
 b2:1419	kopuléieren	2D	„sech paren” nav LOD; LOD kopuléieren; parbauditie (EN kartītes mate, 2026-12-24), atrisina ŠAUBU
 b2:1421	Bail	F	„Pachtvertrag” ir vācu vārds, nav LOD, RTL 0; parbauditie b2:1421 (LOD: Bail = lease)
+b2:1440	Personaldossier	S	LOD: Akte = Dossier; Akt = darbība, dokuments (saliktenis pats nav LOD)
+b2:1475	PS • Päerd	S	„Päerdsstäerkt” nav LOD; LOD: Päerd = arī Pferdestärke / horsepower
 b2:1478	sech qualifizéieren • qualifizéieren	A	trūka „kvalificēties” (iegūt kvalifikāciju); esošais vārds
 b2:1481	schréi vis-à-vis	P	vis-à-vis = tieši pretī, vajag slīpi pretī; parbauditie b1:2510, b2:1481 (LOD)
 b2:1488	raffinéiert • elegant	N	lous = viltīgs, refined tā nenozīmē; lb_LU
@@ -496,11 +518,14 @@ b2:1507	onuerdentlech	N	„ouni Reegelen” = bez noteikumiem; parbauditie b2:15
 b2:1516	séier gereizt	P	„liicht gereizt” var saprast kā „mazliet aizkaitināts”; parbauditie b2:1516 (gereizt), vardnica (séier)
 b2:1529	Ënnerstëtzung	F	„Réckhalt” nav LOD un tikai atkārto „atbalsts”; parbauditie b2:1529
 b2:1551	Statuten	F	statutes ir daudzskaitlis; parbauditie b2:1551 (LOD, RTL 54)
+b2:1554	Schuedenersatz • Entschiedegung	D	LOD rakstība Ersatz („Ersaz” nav); Entschiedegung = compensation
+b2:1557	Insonorisatioun • Schallisolatioun	S	LOD: Insonorisatioun = Schallisolierung / soundproofing
 b2:1567	sech scheede loossen • sech scheeden	N	trennen = šķirt, atdalīt; te tikai laulības šķiršana; vardnica (scheeden, reflexive: to divorce)
 b2:1569	Kappspëtzt • Scheet	R	secība kā angļu vārdiem: crown = galvvidus, parting = celiņš; parbauditie b2:1569 (LOD)
 b2:1573	sech interesséieren (fir) • sech Suerge maachen (ëm)	P	sech këmmeren = gādāt par, te „interesēties, raizēties”; vardnica (Suerg), lb_LU
 b2:1575	Reedel • Schwaarzhändler	P!	Spekulant = finanšu spekulants, black marketeer = melnā tirgus tirgonis; lb_LU
 b2:1602	sec • onfrëndlech	N	géi = stāvs (nogāze), brusque tā nenozīmē; parbauditie b2:1602 (LOD: sec), vardnica (onfrëndlech)
+b2:1615	Schwiewebunn	S	LOD: schwiewen = schweben („schweewen” nav); saliktenis pats nav LOD
 b2:1619	schwéierfälleg • plomp	R!	lues = lēns, trūka „clumsy”; DUBL plomp, lb_LU
 b2:1626	Vue	2D	redze = Vue (LOD „meng Vue hëlt of”), Siicht = redzamība, skats; parbauditie (EN kartītes vision). b2:2331 visibility = Siicht paliek
 b2:1629	Selbstwäertgefill	P!	Selbstvertrauen = pašpaļāvība, self-esteem = pašcieņa; lb_LU
@@ -534,6 +559,7 @@ b2:2032	Waasseruewerfläch • Waasserspigel	N!	Waasserstand = ūdens līmenis, 
 b2:2070	reproduzéieren • erëmginn	N!	zeréckginn = atdot atpakaļ, te atveidot; lb_LU, parbauditie b2:819
 b2:2079	Zuucht	N	Erzéiung = bērnu audzināšana; parbauditie b2:2079 (LOD)
 b2:2083	Niewefloss	P	LOD: Zoufloss = pieplūde, tributary = pieteka; vardnica (tributary), parbauditie b2:2083
+b2:2086	zeréckprallen • fiederen	S	LOD: fiederen = to rebound, to bounce; zeréckprallen nav LOD
 b2:2088	Zouso	N	Verspriechen = solījums, ne piekrišana; parbauditie b2:2088 (LOD)
 b2:2091	ausschneiden • zouschneiden	R!	trūka „cut out” (izgriezt); lb_LU
 b2:2092	erastréimen	P	stréimen = plūst, trūka „iekšā”; parbauditie b2:584
@@ -557,7 +583,6 @@ b2:2454	matmaachen • matspillen	P	piedalīties jebkurā darbībā, ne tikai sp
 b2:2458	ouni Bewosstsinn	P	„bewosstlos” nav LOD; spriedums EN (unconscious): „ouni Bewosstsinn”
 b2:2478	ewechhalen • ewechbleiwen	A	trūka „turēties pa gabalu” (stay away); lb_LU
 b2:2486	dacks • oft	P	LOD: „villmools” tikai pateicībā (villmools merci); spriedums ES b2:2486
-b2:2494	bedroend	P!	„bedrolech” nav rakstības vārdnīcā; LOD ir darbības vārds „bedroen”, no tā divdabis
 b2:2530	laut • no	P	„no” viens pats ir arī „pēc, uz”; laut = according to; Vikivārdnīca
 b2:2532	an deem • an där • an deenen	P	attieksmes „kurā”, nevis „pie kam” (woubäi); lb_LU
 b2:2553	verduerwen • verwinnt	A	trūka „izlutināts” (bērns); LOD verwinnen = verwöhnen
@@ -589,17 +614,22 @@ c1:31	Kandsmësshandlung	2S	lb_LU ir tikai Kandsmësshandlung; „Kannermësshan
 c1:51	Bürosemployé	2S	lb_LU salikteņos konsekventi Büros- (Bürosemployé, Bürosaarbecht), „Büroemployé” nav; jāskatās LOD
 c1:65	defekt • falsch	P!	faulty = bojāts, arī kļūdains; trūka „bojāts”; lb_LU, LOD ir lietvārds Defekt
 c1:109	Mëssverständnes	F	LOD galvenā forma; spriedums ES c1:109
+c1:142	Ëmschlag • Schutzëmschlag	S	LOD: Ëmschlag = jacket, dust cover
 c1:148	Stafhéichsprong	2D	kārts, nūja = Staf, nevis „Stab”; lb_LU Stafhéichsprong, Stafhéichsprénger, „Stabhéichsprong” nav
 c1:162	Entreprise • Projet	R	trūka venture = pasākums; lb_LU, LOD Projet saliktenī Gesetzesprojet
 c1:168	veräntwerten • d'Responsabilitéit iwwerhuelen	F	LOD galvenā forma veräntwerten; pievienots „uzņemties atbildību”; LOD Responsabilitéit
 c1:194	Wal • Walen	N	Wiel = izvēle; Wal = election (Vikivārdnīca)
 c1:214	bilateral • géigesäiteg	P	divpusējs pirmais; géigesäiteg = savstarpējs; Vikivārdnīca bilateral
+c1:218	Belag • Zännbelag	S	LOD: Belag = plaque; „Plaque” nav LOD
 c1:243	Kontaktpersoun • Bezuchspersoun	R	trūka contact person; lb_LU
+c1:246	Finanzblockad	D	LOD pamatforma Blockad; parbauditie ES b2:269
+c1:247	Bluttanalys • Bluttprouf	S	LOD: abi = blood test; Ënnersichung tikai variants → Untersuchung
 c1:250	däitsche Staatsbierger	P	Vācijas pilsonis, ne tikai VFR; LOD Staatsbierger = Staatsangehöriger
 c1:272	Baguette (vum Dirigent)	P	bez precizējuma saprot maizi; LOD Baguette = arī Taktstock
 c1:277	éierbar • respektabel	N	éierlech = godīgs (honest), te lieka nozīme; lb_LU
 c1:282	Depot • Annex	P	LOD Bäilag = avīzes pielikums, Annex = Anlage; spriedums ES c1:282
 c1:286	Vetorecht • Recht op Protest	2S	„Recht op Awand” skan mākslīgi, vārdkopa nav apstiprināta; Protest ir LOD (spriedums b2:581); right to object = tiesības protestēt
+c1:289	Zuchongléck • Zuchaccident • Eisebunnsongléck	S	LOD: Zuchongléck, Zuchaccident = Zugunglück / train crash
 c1:312	Rakéit • Knuppert	P	Freedefeier = viss uguņošanas skats (LOD); Knuppert = banger, firework (Vikivārdnīca)
 c1:315	Weiderbildungscours	F	angliski vienskaitlis; lb_LU
 c1:326	Gebuertstaux	2S	lb_LU Gebuertstaux, „Gebuertentaux” nav; jāskatās LOD
@@ -608,10 +638,12 @@ c1:357	diplomatesch Vertriedung	2S	Ambassade = vēstniecība (embassy), bet lega
 c1:364	gesetzlech • legal	N	reegelméisseg = regulārs, lieka nozīme; LOD gesetzlech = legal
 c1:369	gewëssermoossen	N	souzesoen = tā sakot, lieka nozīme; LOD gewëssermoossen
 c1:376	Untersuchungshaft • Detentioun	P	„Haft” kā lietvārda nav LOD, Prisong = cietums; LOD Untersuchungshaft, Detentioun ir lb_LU
+c1:380	Haltbarkeet • Haltbarkeetsdauer	S	LOD: Haltbarkeet = shelf life
 c1:390	verkommen • zerfalen	N	erofkommen = nokāpt lejā (jau b2:2717), lieka nozīme; lb_LU
 c1:391	ofstierzen	F	„erofstierzen” nav LOD; LOD ofstierzen; spriedums EN (crash)
 c1:392	sech matrappe loossen	P!	mathuelen = ņemt līdzi; matrappen ir LOD (spriedums EN stream), bet nozīme „aizrauties” nav apstiprināta
 c1:393	Industrieemissiounen • Industrieofgasen	P	emissions ir plašāk nekā izplūdes gāzes; lb_LU, Emissioun = emission
+c1:402	Regierungsrot • Conseil de gouvernement	S	„Kabinett” nav LOD (parbauditie ES b1:1442); LOD: Regierungsrot = council of ministers
 c1:408	Krichsinvalid	2D	„-versehrten” ir vācisms (LOD nav, RTL 0, spriedums ES c1:408); lb_LU lietvārds „Krichsinvalid” vienskaitlī; LOD tikai īp. v. invalid
 c1:416	Kompetitiounssport • Leeschtungssport	P	sacensību sports; lb_LU, LOD Kompetitioun = Wettkampf
 c1:442	Quizfro	P	viktorīnas jautājums; lb_LU
@@ -625,6 +657,8 @@ c1:532	kopéieren	N	LOD multiplizéieren = tikai reizināt; spriedums EN (propag
 c1:537	ëffentlech Consultatioun • Volleksbefroung	N	Referendum = cita nozīme (c1:536); LOD Consultatioun, ëffentlech
 c1:561	undeiten (eppes Schlechtes)	P!	netieši norādīt; ënnerstellen = piedēvēt, pieņemt; undeiten tikai lb_LU
 c1:568	Mätsch (vum Schnéi)	P	Bulli = dubļi, lieka nozīme; LOD galvenā forma Mätsch; spriedums ES c1:568
+c2:9	Gänseféisercher • Guillemeten	S	„Uféierungszeechen” nav LOD; LOD: Guillemeten = quotation marks
+c2:18	Cotisatioun • Memberscotisatioun	D	LOD rakstība Cotisatioun („Kotisatioun” nav) = Mitgliedsbeitrag / membership fee
 c2:36	Generaldirekter • Gerant	P	uzņēmuma vadītājs; LOD Generaldirekter; spriedums ES c2:36
 c2:42	Säiteninstrument	P	visi stīgu instrumenti, ne tikai lociņinstrumenti; LOD Säiteninstrument
 c2:54	Auto • Persounewon	2D	rakstība: Persoun → Persoune-; lb_LU Persounewon (tāpat Persounenauto, Persounenzuch), „Personewon” nav
@@ -632,9 +666,16 @@ c2:64	Tramschauffer	F	LOD galvenā forma Chauffer; spriedums ES c2:64
 c2:74	Wiederprevisioun • Wiederprognos	F	„Wiederbericht” nav LOD; LOD Wiederprevisioun = Wettervorhersage
 c2:75	Glace (vir am Auto)	P	Glace ir arī saldējums; LOD Glace = Windschutzscheibe
 c2:82	Wunnkooperativ • Baugenossenschaft	P!	dzīvokļu kooperatīvs; Wunnkooperativ tikai lb_LU
+c2:93	Wirtschaftsblockad	D	LOD pamatforma Blockad; parbauditie ES b2:269
 c2:103	duerchsträichen • duerchkräizen	P	secība: cross out = duerchsträichen, foil = duerchkräizen (tikai plānus); spriedums ES c2:103
+c2:110	Recommandatioun • Empfielung • Recommandatiounsbréif	S	LOD: Recommandatioun, Empfielung = letter of recommendation; „Empfeelung” = variants
 c2:115	Buvette	N	„Erfrëschungsraum” ir vācu vārda kalks, nav rakstības vārdnīcā; Buvette ir lb_LU
 c2:117	Errongenschaft	2S	lb_LU Errongenschaft, „Errungenschaft” (vācu rakstība) nav; jāskatās LOD
+c2:128	Giischtjen • Prisongswärter • Gardien	S	LOD: Giischtjen = Gefängniswärter / prison guard
+c2:137	Fuerschungsgrupp	S	LOD: Gemeinschaft = community, Grupp = group (saliktenis pats nav LOD)
+c2:165	Regierungsdecisioun	S	„Kabinett” un lietvārds „Beschloss” nav LOD; LOD: Regierung, Decisioun (parbauditie ES b1:380, b1:1442)
+c2:166	Regierungsmember • Minister	S	„Kabinett” nav LOD; LOD: Regierungsmember = member of the government
 c2:173	Produktivitéit • Leeschtungsfäegkeet	P	trūka productivity; lb_LU
+c2:174	Ekippekompetitioun	S	„Mannschaft” nav LOD; LOD: Ekipp, Kompetitioun = Wettkampf (saliktenis pats nav LOD)
 c2:202	Verhütungsmëttel	F	LOD galvenā forma; spriedums ES c2:202
 c2:210	a guddem Zoustand • an der Rei	P	labā stāvoklī; LOD Zoustand; spriedums ES c2:210

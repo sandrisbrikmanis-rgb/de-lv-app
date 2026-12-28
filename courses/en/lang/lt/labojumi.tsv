@@ -58,15 +58,19 @@ a1:744	atviras • atidarytas	F	īpašības vārds vīriešu dz. vienskaitlī; v
 a1:746	namų darbai	F	homework = daudzskaitlis; bibliotēka: homework = namų darbai
 a1:747	namų šeimininkas (vyras, tvarkantis namų ūkį)	P	citādi saprot kā mājas saimnieku, īpašnieku
 a1:750	žmogus (apskritai)	P	vispārīgs „cilvēks”, ne konkrēts; vardi.tsv: žmogus, apskritai
+a2:1	nuotykis	2S	„avantiūra” lietuviski ir riskants, apšaubāms pasākums, ne parasts piedzīvojums (nozīme pēc atmiņas, bibliotēkā avantiūra bez šķirkļa); nuotykis = adventure apstiprināts
 a2:13	užrakinti	N	sudaryti (līgumu), baigti ir vācu abschließen, ne lock
+a2:30	dabartinis • aktualus	2S	current vispirms „pašreizējs”; „aktualus” = svarīgs, tagad būtisks; bibliotēka: dabartinis = current, aktualus = relevant, topical
 a2:44	priekaba • šalininkas	N	pakabukas = pendant, ne trailer/supporter
 a2:53	proga • priežastis	P	occasion vispirms „proga”; abi vārdi jau bija glosā
 a2:55	pritvirtinti • pridėti	P	attach = piestiprināt, pievienot; vardi.tsv: pritvirtinti, pridėti
+a2:56	instrukcija • nurodymai	2S	instructions = lietošanas pamācība, tāpēc instrukcija pirmā; „nurodymas” vienskaitlī ir viens rīkojums; vardi.tsv: nurodymai = norādījumi
 a2:57	registruotis • užsirašyti	P!	pašam pieteikties = atgriezeniski; registruotis vardi.tsv; užsirašyti nozīme „pierakstīties kursā” bibliotēkā nav
 a2:63	prisegti • užkrėsti	R	infect trūka; vardi.tsv: užkrėsti = infect
 a2:65	įjungti • įdarbinti	R	employ trūka; vardi.tsv: įdarbinti = hire
 a2:67	varginantis	N	įtemptas = saspringts, ne tiring
 a2:72	buvimas (kur nors) • dalyvavimas	P	presence = klātbūtne, ne tikai dalība; vardi.tsv: buvimas
+a2:73	kiekis • skaičius	P	daudzums
 a2:74	skelbimas • reklama	P	pranešimas = announcement; vardi.tsv: reklama = advert
 a2:77	prietaisas • aparatas	A	device = prietaisas; Vikivārdnīca: device
 a2:82	pyktis	N	anger = dusmas; susierzinimas = annoyance
@@ -83,9 +87,11 @@ a2:131	padrąsinti • paskatinti	P	pradžiuginti = iepriecināt; vardi.tsv: pad
 a2:132	įrašas • priėmimas	N	nuotrauka = photo, ne recording/admission; secība kā angļu vārdiem
 a2:138	nuoširdus • atviras	P	sincere = nuoširdus; tikras = īsts; Vikivārdnīca: nuoširdus = sincere
 a2:139	pašaukti • atverti (duomenis)	N	pakviesti = uzaicināt, ne call out/call up
+a2:144	užtepėlė	2S	izlemta ŠAUBA: ne užtepas, ne užtepėlė vārdnīcā nav, bet užtepėlė jau ir kursā (vardi.tsv, atvasinājums no užtepti); vienādībai labāk tas pats vārds
 a2:145	atitirpinti • atitirpti	A!	thaw arī „atkust”; atitirpti tikai lt_LT rakstībā, nozīme bibliotēkā nav
 a2:146	užduoti • užtepti (dažus, kremą)	R	apply trūka; vardi.tsv: užtepti = apply
 a2:151	išauginti	N	erzinti = ķircināt (aufziehen), ne bring up
+a2:184	glaudės • maudymosi kelnaitės	2S	glaudės ir parastais vārds vīriešu peldbiksēm; Vikivārdnīca: swimming trunks = glaudės
 a2:187	geležinkelis • bėgiai	R	a track trūka; vardi.tsv: bėgiai = track
 a2:190	peronas	P	stacijas platforma = peronas, atšķiras no b1:3599; vardi.tsv: peronas = platform
 a2:193	kaspinas • virvelė	P	saitas = saite, ne string; vardi.tsv: virvelė = string
@@ -115,6 +121,7 @@ a2:444	skyrelis • mokomasis dalykas	R	trūka „a subject“; vardi.tsv (mokom
 a2:463	ferma • ūkis	A	farm = arī lauku saimniecība; Vikiv., DUBL
 a2:479	pasiruošęs • linkęs (sutikti)	R	abi glosas nozīmēja tikai „gatavs“, trūka „willing“; vardi.tsv (linkęs), c1:224
 a2:481	kietas • tvirtas	R	trūka „solid“ = ciets; vardi.tsv, Vikiv.
+a2:509	kitas • toliau nurodytas	2S	„toks“ = such (tāds), ne following; Vikiv., vardi.tsv (toks = such); „toliau nurodytas“ = mentioned below (savienojums bibliotēkā nav)
 a2:541	automatinis plunksnakotis	P	„rašiklis“ = jebkura pildspalva; fountain pen = automatinis plunksnakotis; Vikiv.
 a2:548	pėsčiųjų takas	N	„šaligatvis“ = ietve (pavement), ne footpath; LV tāpat
 a2:549	šerti • maitinti	A!	šerti ir tikai dzīvniekus, cilvēku (bērnu) = maitinti; maitinti nozīme bibliotēkā nav salīdzināta
@@ -150,10 +157,13 @@ a2:763	sulūžti • sulaužyti	A	break = arī salauzt; vardi.tsv, Vikiv., DUBL
 a2:764	irisas • karamelė	R!	trūka „toffee“; irisas (konfekte) nozīme bibliotēkā nav
 a2:766	kortelė • atvirukas	P	„žemėlapis“ = map; card = kortelė, atvirukas; vardi.tsv
 a2:770	sūrio pyragas • varškės pyragas	A!	cheesecake vispirms sūrio pyragas; LV ir abi; savienojums bibliotēkā nav
+a2:782	vos • beveik ne	2S	„beveik nė kiek“ = gandrīz nemaz (daudzums), hardly/barely ar darbības vārdu neder; Vikiv. vos = hardly, barely
 a2:805	aiškus • skaidrus	A	clear = arī dzidrs; vardi.tsv, Vikiv.
 a2:814	lipti • kopti	P	kāpt kalnā, klintīs = kopti; vardi.tsv, Vikiv.
 a2:820	krimsnoti	P!	„graužti“ = grauzt; nibble = pa druskai; rakstība lt_LT, nozīme bibliotēkā nav
+a2:824	saga • mygtukas	2D	NOZĪME: apģērba poga un ierīces poga; „saga“ ir tikai apģērbam, ierīces poga = mygtukas; vardi.tsv (button: saga, mygtukas), Vikiv. (mygtukas = button (switch))
 a2:830	sąskaita • paskyra	A	lietotāja konts = paskyra; vardi.tsv, Vikiv.
+a2:837	nemokamai • veltui	2S	„veltui“ vispirms ir „velti“ (tā arī a2:1490 in vain); viennozīmīgais „bez maksas“ = nemokamai (kā a2:601); Vikiv. (veltui: 1. in vain, 2. for free)
 a2:848	kulka • rutulys	F	secība kā angļu ierakstā (bullet • sphere); Vikiv.
 a2:854	trumpas • žemas (apie ūgį)	A	short = arī maza auguma; vardi.tsv, Vikiv.
 a2:867	maisto prekės	P	groceries = veikala preces; maisto prekių kā a2:868, prekė vardi.tsv
@@ -169,12 +179,15 @@ a2:943	darbuotojas	P	„bendradarbis“ = kolēģis; vardi.tsv, Vikiv.
 a2:953	baldai	N	furniture = daudzskaitlis kopā, „baldas“ = viena mēbele
 a2:962	variklis • motoras	R	engine = variklis; Vikiv.
 a2:975	į išorę	P	outwards = uz ārpusi; „į lauką“ = ārā no telpas (out); vardi.tsv (išorė)
+a2:977	apgalvoti • apsvarstyti	2S	ŠAUBA: „permąstyti“ parasti saprot kā pārdomāt no jauna (rethink); rūpīgi apsvērt = apgalvoti, apsvarstyti; vardi.tsv (apsvarstyti = consider), apgalvoti tikai rakstība lt_LT
 a2:994	maisto produktas	F	a foodstuff = vienskaitlis; vardi.tsv (produktas)
 a2:995	būtent • tai yra	A	namely = būtent; Vikiv.
 a2:997	pilietybė • tautybė	A	nationality = arī pilsonība; vardi.tsv (nationality = pilietybė), Vikiv.
 a2:1021	užrašas • pastaba	P	īss pieraksts = užrašas, „pastaba“ = piebilde; vardi.tsv (note)
 a2:1028	pasinaudoti • panaudoti	P	make use of = izmantot savā labā; vardi.tsv (pasinaudoti = exploit)
+a2:1048	vandenynas • okeanas	2S	parastais vārds ir vandenynas, tam jābūt pirmajam; Vikiv. (vandenynas = ocean; okeanas arī der)
 a2:1056	stovėjimo vieta • stovėjimo aikštelė	R	trūka „a car park“; vardi.tsv, Vikiv. (aikštelė)
+a2:1070	asmeninis • asmeniškas	2S	personal (privāts, paša) = asmeninis; Vikiv. (asmeninis = personal); asmeniškas tikai rakstība lt_LT
 a2:1117	kvitas • čekis	A	receipt = arī kases čeks; vardi.tsv, Vikiv.
 a2:1129	vieta • erdvė	P	„patalpa“ = telpa (a room); space = vieta, erdvė; vardi.tsv (room = vieta), Vikiv.
 a2:1132	teisė	F	a right = vienskaitlis teisė; „teisės“ arī autovadītāja apliecība; vardi.tsv, Vikiv.
@@ -183,6 +196,7 @@ a2:1141	imperija • karalystė	N	„valstybė“ = valsts, angļu vārdiem nav
 a2:1144	grynas	P	not mixed = grynas, „švarus“ = clean; Vikiv.
 a2:1158	likutis	N	„medžiagos atraiža“, „perteklius“ (pārpalikums virs vajadzīgā) neder; Vikiv. (likutis)
 a2:1166	sijonas	N	„švarkas“ = žakete; vardi.tsv, Vikiv.
+a2:1171	paspirtukas • motoroleris	2S	NOZĪME min arī motorolleru; Vikiv. scooter = paspirtukas (ar kāju), motoroleris (ar motoru)
 a2:1195	grietinė	P	skābs krējums = grietinė, „rūgšti“ lieks; Vikiv.
 a2:1207	įvertinti • vertinti	R	value (cienīt, augstu vērtēt) = vertinti; vardi.tsv, Vikiv.
 a2:1213	riekė • griežinėlis	A	riekė = maizes šķēle, augļa = griežinėlis; vardi.tsv (slice)
@@ -190,6 +204,8 @@ a2:1254	kaltė	N	„skola“ = parāds (vācu Schuld), „atsakomybė“ = atbil
 a2:1274	pats • pati	R	trūka „herself“; Vikiv.
 a2:1275	retas • retai	R	trūka „rarely“; vardi.tsv, Vikiv.
 a2:1322	tiek daug • tiek pat, kiek	P	so much = tiek daug, „kiek“ viens pats = cik; rakstība lt_LT
+a2:1325	padas	2D	„vidpadis“ = apavu iekšzole (insole), angļu sole to nenozīmē; sole = padas gan pēdai, gan apavam; vardi.tsv (padas = sole); vidpadis nozīme bibliotēkā nav (pēc valodas zināšanām)
+a2:1340	jaudinantis • įtraukiantis	2S	ŠAUBA: „jaudinantis“ viens pats var nozīmēt „aizkustinošs“ (Vikiv. heart-warming); „įtraukiantis“ precizē spriedzi; rakstība lt_LT, nozīme bibliotēkā nav
 a2:1343	linksmybė • smagumas	P	„juokas“ = smiekli, joks; vardi.tsv (fun = smagumas; linksmybė rakstība)
 a2:1345	bekonas • šoninė	P!	„lašiniai“ = speķis; bekonas Vikiv.; šoninė (gaļa) nozīme bibliotēkā nav
 a2:1357	šokti (aukštyn) • pašokti	P	„šokti“ vien ir arī dejot (a1:588); vardi.tsv (pašokti)
@@ -200,6 +216,7 @@ a2:1386	būti teisingam • derėti	N	„balsuoti“ = balsot (vācu stimmen); s
 a2:1390	audinys • medžiaga	N	„materija“ lieks; Vikiv. (medžiaga)
 a2:1404	ilga kojinė	P	„kojinė“ = a sock (a1:560); stocking garā; vardi.tsv, Vikiv.
 a2:1405	studijuoti • mokytis	A	study = arī mācīties; vardi.tsv, Vikiv.
+a2:1418	kėnis	2S	„eglė“ = spruce (a2:487), fir = kėnis; Vikiv. (kėnis = fir, Abies)
 a2:1419	kalėdinė eglutė	N	„eglė“ = egle kā koks; vardi.tsv (eglutė)
 a2:1422	knyga minkštais viršeliais	P	paperback = mīkstie vāki, ne kabatas formāts; vardi.tsv (viršelis, minkštas)
 a2:1424	mainyti • keistis	P!	„keisti“ = mainīt, grozīt (change); samainīt ar kādu = mainyti, keistis; nozīme bibliotēkā nav
@@ -208,6 +225,7 @@ a2:1429	dalis • detalė	N	„gabalas“ = piece; LV tāpat
 a2:1430	dalytis • padalyti	R	share = dalytis, divide = padalyti; vardi.tsv
 a2:1441	gilus	N	„žemas“ = low; LV tāpat
 a2:1443	stalius • dailidė	A	carpenter = arī namdaris; Vikiv. (dailidė)
+a2:1448	palaidinė	2D	„topas“ lt_LT nepazīst un vārdnīcā nav; vardi.tsv top = palaidinė (BLKŽ, DLKŽ)
 a2:1454	visiškas • visiškai	R	trūka īpašības vārds „total“; vardi.tsv, Vikiv.
 a2:1462	vynuogių kekė	P	bunch = ķekars, bija tikai vīnogas; Vikiv. (kekė)
 a2:1479	popierinis maišelis	P	a paper bag, bija tikai maisiņš; vardi.tsv (popierinis)
@@ -215,6 +233,7 @@ a2:1487	pratimas • pratybos	R	practice = atkārtota vingrināšanās, „prakt
 a2:1490	veltui • bergždžiai	N	„nemokamai“ = bez maksas; Vikiv. (veltui = in vain), vardi.tsv (bergždžias = vain)
 a2:1518	reikalauti	N	„prašyti“ = lūgt, demand ir stingri prasīt; vardi.tsv, Vikiv.
 a2:1527	ketvirtadalis • ketvirtis	P	te viena ceturtdaļa; „ketvirtis“ vien = ceturksnis (b1:2191); vardi.tsv, Vikiv.
+a2:1538	priešpietis	2S	laiks pirms pusdienlaika vienskaitlī = priešpietis; „priešpiečiai“ mūsdienās vispirms ir maltīte; vardi.tsv (priešpietis, BLKŽ, tikai rakstība)
 a2:1548	vagonas	N	„automobilis“ = auto (vācu Wagen); LV tāpat
 a2:1555	prekės	F	goods = daudzskaitlis; vardi.tsv
 a2:1568	skaudamas	P!	„skausmingas“ = tāds, kas sagādā sāpes; sāpoša ķermeņa daļa = skaudamas; Vikiv. rāda tikai kā skaudėti formu
@@ -231,6 +250,7 @@ a2:1683	slaugytoja • slaugytojas	P	nurse = abas dzimtes; vardi.tsv slaugytoja 
 a2:1684	detektyvinis filmas	P!	detektyvas ir arī cilvēks (b1:581) un romāns; detektyvinis tikai Hunspell
 a2:1713	ekskursija • apžiūra	P	tour ar gidu = ekskursija; vardi.tsv
 a2:1722	žvaigždė (įžymybė)	P	jāatšķir no a1:577 (debesu zvaigzne); vardi.tsv, Vikiv.
+a2:1726	prekybos centras (maisto prekių parduotuvė)	2S	atbilde uz ŠAUBA: pati glosa ir pareiza (Lietuvā tā sauc arī lielveikalu), bet sakrīt ar a2:386 shopping centre; precizējums tikai atšķiršanai; supermarketas Hunspell nav
 a2:1728	plaukioti banglente • naršyti (internete)	P!	surf vispirms = braukt pa viļņiem; banglentė nav bibliotēkā, jāpārbauda
 a2:1731	planšetinis kompiuteris	P	DLKŽ planšetė = plakana soma; BLKŽ virsraksts planšetinis; parbauditie.tsv, Vikiv.
 a2:1740	iš anksto • prieš tai	A	beforehand = iepriekš, laikus; vardi.tsv (iš, anksto)
@@ -272,6 +292,7 @@ b1:237	karnavalo pokylis	P	karnavalas = pats karnevāls; vardi.tsv, Vikiv. pokyl
 b1:259	poreikis • reikalavimas	A	requirement arī = prasība; vardi.tsv (reikalauti)
 b1:264	vaišintis • apsitarnauti	A!	help yourself pie galda = cienāties; vaišintis tikai Hunspell
 b1:275	sveikatos būklė	P	savijauta = pašsajūta; vardi.tsv, Vikiv.
+b1:287	sutikti • susidurti	2S	„meet by chance” ar tiešo papildinātāju = sutikti (ką); susitikti (su kuo) biežāk ir norunāta tikšanās; Vikiv. sutikti = meet by accident, susitikti = meet up, get together; susidurti bibliotēkā nav pārbaudīts
 b1:289	paminėti (šventę, sukaktį) • pažymėti	P!	pažymėti viens pats = atzīmēt ar zīmi; paminėti nozīme „svinēt” jāpārbauda DLKŽ
 b1:293	palydovas • bičiulis	A	companion arī = biedrs; DUBL, Vikiv.
 b1:294	akompanimentas • pritarimas	P!	palydėjimas = pavadīšana; te mūzikas pavadījums; akompanimentas tikai Hunspell
@@ -344,9 +365,12 @@ b1:914	medaus mėnuo • vestuvinė kelionė	A	arī kāzu ceļojums; DUBL
 b1:938	pabėgti • nubėgti	A	run away = aizbēgt; vardi.tsv pabėgti = escape, DUBL
 b1:944	grynas oras	F	vajag lietvārdu, lauke = ārā (apst. vārds); vardi.tsv (grynas)
 b1:951	ryti • ėsti	A	devour = rīt; vardi.tsv ryti = scoff
+b1:959	laiku atliekamas	2S	atbilde uz ŠAUBA: savalaikis, cik zinu, normā nav ieteicams (kalks), iesaka „laiku atliekamas”; bibliotēkā šķirkļa nav (tikai Hunspell), jāapstiprina ekalba.lt vai VLKK
 b1:961	vadovas • gidas	R	guide = gids; glosa b1:949
 b1:962	vadovavimas • vadovybė	P	leadership = vadīšana, vadovybė = vadītāju grupa; Vikiv. vadovavimas = direction
 b1:973	talentas • dovana	A	trūka „present”; vardi.tsv, Vikiv. dovana = gift
+b1:978	visą dieną trunkantis	2D	vārdšķira: „per visą dieną” ir apstākļa vārda savienojums, all-day šeit ir īpašības vārds; paliek tikai otrais variants; vardi.tsv (trukti, trunkantis)
+b1:980	verpalai • siūlai	2S	dzija lietuviski parasti daudzskaitlī; verpalas Hunspell nav, Vikiv. yarn = verpalai; siūlai (diegi, dzija) pēc valodas zināšanām, bibliotēkā nav pārbaudīts
 b1:1002	įpareigotas • įrištas (apie knygą)	P	susijęs = saistīts ar kaut ko; vardi.tsv įpareigoti, įrišti = bind
 b1:1007	minia • spūstis	P	spūstis = drūzma, sastrēgums; vardi.tsv, Vikiv. minia = crowd
 b1:1015	kalinys • belaisvis	P	belaisvis = karagūsteknis; Vikiv. kalinys = prisoner
@@ -356,8 +380,12 @@ b1:1037	dvasinis • protinis	R	trūka „spiritual”; Vikiv. dvasinis
 b1:1051	bjaurus • niekšingas	A	nasty = nejauks; vardi.tsv, Vikiv. bjaurus = nasty
 b1:1085	sumanus • įgudęs	P!	vikrus = izveicīgs, žigls (nimble), nevis prasmīgs; sumanus vardi.tsv, įgudęs tikai lt_LT
 b1:1093	kurti • projektuoti	P	formuoti = veidot formu, nav design; kurti Vikiv., projektuoti vardi.tsv (cita nozīme)
+b1:1137	grafičiai • sienų piešiniai	2S	„grafiti” ir nelocīta svešforma; lietuviski grafitis, dgs. grafičiai (pēc zināšanām, bibliotēkā nav nevienas formas); drošākais variants: tikai „sienų piešiniai”
+b1:1142	pasienio kontrolės punktas • sienos perėjimo punktas	2S	„pasienio perėjimo” burtiski = pierobežas šķērsošana; šķērso robežu (siena); vardi.tsv siena = border, Vikiv. pasienis = borderland; vārdkopu bibliotēkā nav
+b1:1143	manų kruopos	2S	„manai” viens pats sakrīt ar manyti formu (tu manai); „manų kruopos” ir nepārprotams; kruopos lt_LT, vārdkopas bibliotēkā nav
 b1:1145	po ranka	F	parankus = ērts (īpašības vārds), te vajag apstākļa vārdu; ranka vardi.tsv
 b1:1146	medžio anglys	P	charcoal = kokogles, ne tikai grilam; anglis Vikiv. charcoal
+b1:1148	iešmas	2S	skewer nav tikai grilam (tāpat kā labots charcoal); No angļu val. (Vikiv.) skewer = iešmas
 b1:1165	dvaras • valda	P	estate = lauku īpašums, muiža; valda vardi.tsv estate, dvaras Vikiv. manor
 b1:1176	kristi (apie krušą)	F	bija 3. personas teikums, vajag nenoteiksmi; kristi vardi.tsv
 b1:1178	kablys • kabliukas	A	hook = kablys, kabliukas ir tikai mazs āķis; Vikiv. hook
@@ -397,8 +425,11 @@ b1:1510	juodraščių sąsiuvinis	P	sąsiuvinis = jebkura burtnīca; vardi.tsv j
 b1:1512	sąsagėlė • sąvaržėlė	R	staple un clip; vardi.tsv abi
 b1:1531	spaustuvas • gnybtas (elektros)	R!	clamp un terminal tajā pašā secībā, spaustukas = knaģis; gnybtas vardi.tsv, spaustuvas tikai lt_LT
 b1:1545	negausus • ankštas	R	trūka tight; vardi.tsv ankštas = tight
+b1:1551	neglamžus	2S	neglamžomas = ciešamās kārtas divdabis (tāds, ko neburza); īpašība „neburzīgs” = neglamžus; lt_LT ir neglamžus, nesiglamžantis nav
 b1:1566	kolona (automobilių, žygiuojančių žmonių)	P	jāatšķir no b1:2394 kolona (ēkas)
 b1:1572	pilnas • visas	P	visiškas = absolūts; te „nekas netrūkst”; vardi.tsv visas = whole, pilnas = full
+b1:1576	konditerijos parduotuvė • cukrainė	2S	angļu vārds ir veikals; konditerija var saprast arī kā izstrādājumus vai nozari; konditerijos, cukrainė ir lt_LT, nozīme bibliotēkā nav apstiprināta
+b1:1577	prezervatyvas	2S	parastais vārds; kondomas nav ne lt_LT, ne Vikiv.; Vikiv. prezervatyvas = condom, vardi.tsv (BLKŽ rakstība)
 b1:1600	mityba • maistas	P	diet = uzturs, ko parasti ēd; vardi.tsv mityba = diet
 b1:1601	žalias maistas • termiškai neapdorotas maistas	P!	neapdorotas = arī nepārstrādāts; vardi.tsv žalias = raw; daļa vārdu tikai lt_LT vai nav atrasta
 b1:1603	vertingas • brangus	P	precious = vērtīgs; brangus viens = dārgs (cena); Vikiv. valuable
@@ -423,6 +454,7 @@ b1:1747	mokymas • mokymasis pas meistrą	R	trūka apprenticeship; mokytis vard
 b1:1757	pavadėlis	P	suņa pavada = pavadėlis, pavadis Vikiv. = rein; vardi.tsv pavadėlis = lead
 b1:1778	miegamoji vieta traukinyje ar laive	P	berth ir arī kuģī
 b1:1797	burtas • likimas	P	lot = loze, liktenis, loterijas biļete ir b1:1804; vardi.tsv burtas = lot, likimas
+b1:1799	ištrinti • užgesinti	2S	secība neatbilst „delete • extinguish” (tagad otrādi); nozīmes segtas abas
 b1:1815	magija • burtai	A	Vikiv. burtas = magic, witchcraft (daudzsk.)
 b1:1816	pjauti (žolę) • šienauti	P!	pjauti viens = griezt; šienauti tikai lt_LT
 b1:1839	mezginio akis • kilpa	P!	adījuma valdziņš = akis; Vikiv. loop (knitting); daļa vārdu tikai lt_LT vai nav atrasta
@@ -453,7 +485,7 @@ b1:2027	olimpinės žaidynės • olimpiada	P	vardi.tsv žaidynės, olimpinis
 b1:2032	operos teatras • opera	P	house = ēka; vardi.tsv teatras
 b1:2074	kailiniai	N	kailis = kažokāda; Vikiv. kailiniai = fur coat
 b1:2076	autobusas, kursuojantis tarp dviejų vietų	P	pavėžėjimas = pavizināšana; vardi.tsv kursuoti = run
-b1:2078	per (kokia priemone: paštu, traukiniu)	P	per viens = cauri, pāri; angļu by te = ar ko; vai glosa saprotama
+b1:2078	per (paštą) • reiškiama įnagininku (traukiniu)	2S	iekavās instrumentālis (paštu, traukiniu) nesader ar „per” + galininkas: saka „per paštą”, bet „traukiniu” bez prievārda; pēc gramatikas, vārdnīcā nav pārbaudīts
 b1:2089	švilpukas • pypkė	R	trūka pīpes; vardi.tsv pypkė = pipe
 b1:2096	priežiūra • slauga	A	cilvēku kopšana = slauga; vardi.tsv
 b1:2098	prižiūrėti • slaugyti • rūpintis	A	vardi.tsv slaugyti = tend, rūpintis = care
@@ -491,6 +523,7 @@ b1:2340	trūktelėjimas • krestelėjimas	R!	trūka jolt; krestelėjimas: tikai
 b1:2343	dėmesingumas • atsižvelgimas (į kitus)	P	„dėmesys” = uzmanība vispār; mūsu vārds dėmesingumas = consideration
 b1:2344	atšvaitas	P!	angļu vārds ir jebkurš atstarotājs, ne tikai auto vai velosipēda aizmugurē; tikai rakstība
 b1:2345	atgal • atbulomis	P!	trūka „atmuguriski”; atbulomis: tikai rakstība
+b1:2356	plakta kiaušinienė	2S	kiaušinienė viena der gan ceptām olām (fried egg), gan kultenim; „plakta” precizē; bibliotēka LT (kiaušinienė = fried egg, scrambled egg), savienojums pēc atmiņas
 b1:2364	straublys	N	snukis = purns, ne ziloņa snuķis; mūsu vārds straublys = trunk
 b1:2366	strypas • rykštė	P	galvenā nozīme ir stienis; mūsu vārdi strypas = bar, rykštė = rod
 b1:2367	čiuožykla (žaidimų aikštelėje)	P	mūsu vārds un bibl. en: slide (item of play equipment) = čiuožykla; iekavas, jo čiuožykla ir arī slidotava
@@ -519,6 +552,7 @@ b1:2475	lydyti kiaulių taukai	P	trūka „cūku”; bibl. taukai, kiaulė
 b1:2477	tirpti • lydyti	P	trūka pārejošās nozīmes (kausēt); lydyti rakstība bibl.
 b1:2525	būti kaltam	P	bija lietvārdi „vaina • parāds”, angļu ir darbības vārds; bibl. kaltas = guilty
 b1:2538	silpnumas • silpnybė	P	lack of strength = silpnumas; bibl.: silpnybė šai nozīmē reta, parasti „vājība”
+b1:2540	svainė • brolienė • moša	2S	svainė = sievas māsa; brāļa sieva = brolienė, vīra māsa = moša; NOZĪME ietver visas; bibliotēka LT en: sister-in-law
 b1:2560	plaukimas	P	angļu swimming = peldēšana; bibl. en: swimming = plaukimas
 b1:2562	sukčiauti • jausti svaigulį	P	meluoti lieks; „svaigti” viens nenozīmē „just reiboni”; kārtība pēc angļu vārda
 b1:2568	polėkis • energija	R	trūka vigour; bibl. energija
@@ -531,6 +565,7 @@ b1:2626	skęsti • kristi	R	trūka fall; bibl. kristi
 b1:2643	patvarus • tvirtas	P	solidus = cienījams, respektabls; bibl. patvarus = durable, tvirtas = solid
 b1:2644	taigi • todėl	F	„tuo būdu” secinājuma nozīmē nav normā; bibl. todėl = therefore
 b1:2651	rūpestis • nerimas	R	trūka worry; mūsu vārds nerimas = worry
+b1:2654	be rūpesčių • nerūpestingas	2S	nerūpestingas mūsu vārdos = careless (paviršs), ko NOZĪME izslēdz; „be rūpesčių” ir viennozīmīgi; bibliotēka LT vardi.tsv
 b1:2663	sagtis • plaukų segtukas	R	trūka hairslide; mūsu vārds segtukas = clip
 b1:2676	pietauti • vakarieniauti	P	dine = ieturēt maltīti, ne vienkārši ēst; bibl. abi
 b1:2683	repertuaras	P	angļu vārds nav tikai par teātri
@@ -556,6 +591,7 @@ b1:2802	plūsti • srūti	P	trūka „lielā daudzumā”; bibl. srūti = strea
 b1:2803	srovė • tėkmė	P	srautas = plūsma; bibl. en: current = srovė, tėkmė
 b1:2814	audringas	P	vėjuotas = windy; bibl. en: stormy = audringas
 b1:2821	Pietų ašigalis	F	vietvārds, lielais burts; bibl. ašigalis = pole
+b1:2822	šaltiena • drebučiai	2S	aspic = šaltiena; drebučiai bibliotēkā = jelly (deserts); bibliotēka LT en: aspic
 b1:2825	simpatija • palankumas	A	DUBL; bibl. palankumas
 b1:2864	apgaudinėti • klaidinti	P	klaidinti = maldināt, mulsināt; deceive = krāpt; bibl. apgaudinėti = cheat
 b1:2880	patikrinti • išbandyti	P	check quality = patikrinti; mūsu vārds patikrinti, patikrinimas = check, test
@@ -590,6 +626,7 @@ b1:3083	pasikliauti	P	pasitikėti = trust (b1:2903); mūsu vārds pasikliauti = 
 b1:3089	įtarti • spėti	P	nujausti = nojaust; mūsu vārdi įtarti = suspect, spėti = guess
 b1:3100	atidėti	P	mūsu vārds atidėti = put off; perkelti = pārcelt
 b1:3118	pakęsti • toleruoti	P	ištverti = izturēt līdz galam; mūsu vārds pakęsti = stand
+b1:3128	supainioti • sumaišyti	2S	„noturēt vienu par otru” mūsu vārdos = supainioti (confuse); sumaišyti ir arī sajaukt kopā; bibliotēka LT vardi.tsv
 b1:3134	gyvuliai	P	galvijai = tikai liellopi; mūsu vārds gyvuliai = stock
 b1:3149	procesas • eiga	P	mūsu vārds un bibl. en: process = procesas; eiga = norise
 b1:3160	ketinti • numatyti	A	DUBL; bibl. ketinti = intend
@@ -598,6 +635,7 @@ b1:3166	pranešimas • paskaita	P	paskaita = lecture (b1:3154); talk = praneši
 b1:3169	parodyti • pateikti	R	trūka produce; mūsu vārds pateikti = produce
 b1:3173	nemiegoti • budėti	P	budėti vispirms = dežurēt, būt nomodā sardzē; rakstība bibl.
 b1:3180	prekinis vagonas	P	vagonas ir arī pasažieru; prekinis, vagonas bibl.
+b1:3190	šildyklė (guminė, su karštu vandeniu)	2S	ŠAUBA: termoforas nav ne lt_LT, ne bibliotēkā; šildyklė ir lt_LT, bet nozīme bibliotēkā nav apstiprināta
 b1:3192	prižiūrėtojas	P	sargas = guard (b1:3176); te dzīvnieku kopējs; bibl. prižiūrėtojas = overseer
 b1:3195	automobilių plovykla	P!	įranga = iekārta; car wash parasti ir vieta; plovykla: tikai rakstība
 b1:3199	vandentiekio vamzdis	P	vandentiekis = ūdensapgādes sistēma; te caurule; bibl. vamzdis
@@ -610,6 +648,7 @@ b1:3237	kūrinys • veikalas	P	darbas = work (strādāšana); bibl. kūrinys, v
 b1:3244	vakarų • į vakarus nuo	R	trūka west of; bibl. vakarai, vakarų = western
 b1:3252	viso gero (telefonu)	P!	„iki pasiklausymo” ir kalks no vācu Wiederhören; angļu goodbye
 b1:3262	pažymėjimas (su pažymiais)	P	pažymėjimas viens = jebkura apliecība; bibl. pažymys = mark
+b1:3274	muitinė	2D	NOZĪME ir robežas nodokļu iestāde; muitas = muitas nodoklis (duty), iestāde = muitinė; bibliotēka LT (muitas = duty; muitinė = customs, authority)
 b1:3279	priedai • aksesuarai	P	reikmenys = piederumi, rīki; bibl. aksesuaras = accessory, priedas
 b1:3306	šakelė	P	šaka = branch; bibl. šakelė = twig
 b1:3310	paaiškinimas • patikslinimas	P	išsiaiškinimas = noskaidrošana sev; te paskaidrojums; bibl. paaiškinimas = explanation
@@ -632,15 +671,19 @@ b1:3459	atsikratyti • utilizuoti	P	get rid of = atsikratyti (bibl.); utilizuot
 b1:3461	poilsis • atsipalaidavimas	A	DUBL, being relaxed; rakstība bibl.
 b1:3462	padidėjimas	P	rise = padidėjimas (mūsu vārds = increase); padidinimas = palielināšana
 b1:3463	būti peršalusiam	F	bija divdabis, angļu ir darbības vārds; bibl. peršalti
+b1:3476	fitnesas • kūno rengyba	2S	ŠAUBA: fitnesas nav ne lt_LT, ne bibliotēkā; plaši lietots, blakus lietuviskais „kūno rengyba”; pēc atmiņas, vārdnīcā neapstiprināts
 b1:3479	moksliniai tyrimai	P	tyrimas viens = arī izmeklēšana, pētījums (b1:3025, b1:2806); bibl. mokslinis
 b1:3491	leisti • įgalioti	A	DUBL; įgalioti bibl.
 b1:3496	jums taip pat	P	„taip pat” viens = arī (b1:2657); te atbilde uz novēlējumu
+b1:3499	ieškoti „Google“	2S	ŠAUBA: gūglinti ir neoloģisms (Vikivārdnīca: = ieškoti informacijos „Google“), nav lt_LT; neitrālāk aprakstoši; bibliotēka LT
 b1:3515	įdiegti • įrengti	A	iekārtām = įrengti (mūsu vārds = set up); įdiegti programmatūrai
 b1:3548	pameistrio vieta	P!	mokinio vieta = skolēna vieta; te amata mācekļa; tikai rakstība
+b1:3579	javainiai • dribsnių mišinys	2S	musli lietuviski parasti javainiai; pēc atmiņas, bibliotēkā un lt_LT vārda nav, jāpārbauda
 b1:3584	anądien	P!	neseniai = recently; anądien = nesen, kādā no iepriekšējām dienām; tikai rakstība
 b1:3593	apskritai	F	„bendras” ir īpašības vārds; mūsu vārds apskritai = overall
 b1:3640	taip kad • kad	A	„so that” ir arī nolūks (lai); bibl.
 b1:3659	baudos kvitas už stovėjimą	P!	tikai sods par stāvēšanu, ne jebkurš sods; bibl. (bauda, kvitas, stovėjimas atsevišķi)
+b1:3692	rašyti tviteryje	2S	„tviteriuoti” nav ne vārdnīcā, ne rakstības sarakstā; aprakstošs variants drošāks; bibl. tviteris = Twitter (Vikivārdnīca)
 b1:3710	pasimatymas • susitikimas	P	date = randiņš; bibl. pasimatymas = date
 b1:3729	numatomas • tikėtinas	P	„tikėtina” ir nelokāmā forma, vajag īpašības vārdu; bibl. tikėtinas = likely, numatyti = foresee
 b1:3740	pradėti veikti • įsigalioti	P	take effect = sākt iedarboties, stāties spēkā, ne vienkārši „darboties”; bibl. įsigalioti
@@ -668,8 +711,10 @@ b2:78	posūkis • atšaka	P!	a turn-off = nogriešanās no ceļa, „šaka” =
 b2:80	manieringas • nenatūralus	N!	„pasipūtęs” = iedomīgs, angļu vārdam nav
 b2:85	grakštumas • gracija • žavesys	P	grace = kustību grācija; „grožis” par plašu; bibl. grakštumas = grace
 b2:86	apytikslis	N	„apytiksliai” ir apstākļa vārds; bibl. apytikslis
+b2:92	astras	2D	lietuviski puķe ir vīriešu dzimtē: astras; „astra” rakstības sarakstā nav (LV astere ietekme); lt_LT: astras ir, astra NAV
 b2:98	pirštis • įkyriai siūlytis	P!	uzmākties ar savu klātbūtni; „priekabiauti” = piesieties, harass; bibl. tikai rakstība
 b2:100	paaiškinimas	N	„informacija” nav explanation
+b2:102	gebėjimas iš akies nustatyti atstumą	2S	„akimatis” bibliotēkā un lt_LT nav apstiprināms (DLKŽ bez tīkla nav pārbaudīts); ja DLKŽ to atrod, atstāt „akimatis”
 b2:103	paviršutiniškumas	N	„išorinis dalykas” nav superficiality; bibl. rakstība
 b2:105	išstatyti pavojui • laikinai sustabdyti	P!	expose = atstāt bez aizsardzības, suspend = uz laiku apturēt; „prieštarauti” lieks; bibl. pavojus, sustabdyti
 b2:107	iškinkyti • atsipalaiduoti	N	„atimti partnerį” tikai vācu vārdam
@@ -752,6 +797,7 @@ b2:537	įsiskverbti • įsilaužti	N	„įsigilinti” = iedziļināties, tikai
 b2:545	importo draudimas	P	ban = aizliegums, ne blokāde; bibl. draudimas = ban
 b2:549	ateiti • susitraukti	N	„sutikti” (piekrist) lieks; par pastu = ateiti
 b2:550	nuodugnus • išsamus	N	„įeinantis” = ienākošs, tikai vācu vārdam; bibl. išsamus
+b2:557	vienvėžis	2S	„vienkelis” lt_LT NAV, „vienvėžis” lt_LT ir; nozīme bibliotēkā nav aprakstīta, tāpēc šaubas
 b2:566	pradėti • inicijuoti	P!	initiate = uzsākt, ierosināt; „įvesti” = ieviest, ievadīt; bibl. tikai rakstība
 b2:576	mažinti (išlaidas) • apsiriboti	P	cut back = samazināt tēriņus; bibl. mažinti = cut, išlaidos
 b2:580	išsaugoti (duomenis)	N	„įvesti duomenis” = input, ne store
@@ -767,6 +813,7 @@ b2:622	būti praleistam • užsimiršti	P	be omitted = tikt izlaistam; „iškr
 b2:625	uždegti • įžiebti	N!	„sužavėti” (apburt) un „užsidegti” (aizdegties) nav kindle; bibl. uždegti
 b2:626	pagrobti	N	„nuvežti” = aizvest ar transportu; bibl. pagrobti = abduct
 b2:632	susilpninti • atimti jėgas	N!	„paneigti” = noliegt, atspēkot, tikai vācu vārdam; bibl. rakstība
+b2:656	užsidegti • paraudonuoti ir patinti	2D	otrais vārds (become inflamed = iekaist, piesarkt un pietūkt) nav segts: „užsidegti” un „įsiliepsnoti” abi ir par uguni; bibl. uždegimas = inflammation (medical), jauno vārdu rakstība lt_LT ir
 b2:666	sutraiškyti • prislėgti	P	crush = saspiest; „prispausti” = piespiest; bibl. sutraiškyti = crush
 b2:669	natūralus palydovas	P	jebkuras planētas pavadonis, ne tikai Zemes; bibl. palydovas = satellite, natūralus
 b2:671	tyrinėti • ištirti	P	explore = pētīt, arī nezināmas vietas; bibl. abi
@@ -816,6 +863,7 @@ b2:892	kontrargumentas • prieštaravimas	A!	precīzais vārds; „atsikirtimas
 b2:893	priešybė • kontrastas	N	„prieštara” = pretruna; bibl. priešybė
 b2:895	tinkamas • deramas • priklausantis	F	secība kā „proper • belonging to”; vārdi tie paši
 b2:902	gerai nusiteikęs	P	„nusiteikęs” viens nesaka, ka labā omā; bibl. rakstība
+b2:905	indėlis • depozitas	2S	noguldījums bankā = indėlis; „piniginis įnašas” drīzāk ir iemaksa, dalības maksājums; bibl. vardi.tsv: indėlis = noguldījums, deposit (BLKŽ, DLKŽ)
 b2:912	sutuoktinis • sutuoktinė	A	spouse = abi dzimumi, ne tikai vīrs; bibl. sutuoktinis = spouse; DUBL
 b2:914	pagal	N	„atitinkamai” ir apstākļa vārds (attiecīgi)
 b2:919	būdas • charakteris • prigimtis	N	„protas” = prāts; bibl. būdas = character
@@ -840,7 +888,11 @@ b2:1025	senas vyras • senis	P	old man nav tikai sirmgalvis; bibl. senis = old 
 b2:1033	plačiai šypsotis • šaipytis	A	„šaipytis” viens = ņirgāties (bibl. scoff); grin = plati smaidīt; bibl. šypsotis
 b2:1039	aukšto planas	P	„planas” viens = jebkurš plāns; bibl. aukštas, planas
 b2:1040	sveikinimo kalba	P	welcoming = apsveikuma, trūka; bibl. sveikinimas
+b2:1046	eksperto išvada • eksperto nuomonė	2S	„atsiliepimas” = atsauksme (vācu/LV glosas atlieka), expert report = eksperta atzinums; bibl. išvada, ekspertas; savienojums nav pārbaudīts vārdnīcā
+b2:1060	kokybės klasė	2S	„prekių kategorija” saprot kā preču grupu (product category), bet quality grade = kvalitātes šķira; bibl. kokybė = quality, klasė = class
 b2:1068	atkaklus	N	„užsispyręs” = ietiepīgs; bibl. atkaklus = persistent
+b2:1070	namų ūkio tvarkymas • namų ruoša	2S	„namų ūkis” = mājsaimniecība (household), bet housekeeping = mājas darbu veikšana, saimniekošana; bibl. „namų ruošos darbai” (vardi.tsv), tvarkymas lt_LT ir
+b2:1079	šventovė • šventa vieta	2S	„šventumas” = svētums kā īpašība (holiness), ne vieta; bibl. šventovė = shrine
 b2:1080	medicinos mokslas • medicina	P	medical science; „gydymas” = ārstēšana; bibl. medicina, mokslas
 b2:1084	be pilietybės	P	be tėvynės = bez dzimtenes, vajag „bez pavalstniecības”; mūsu vārdi pilietybė, sakrīt ar b2:1683
 b2:1090	trukdyti • stabdyti	P	vilkinti = novilcināt, sulaikyti = aizturēt; mūsu vārdi un Vikiv. trukdyti = to hinder, impede
@@ -867,6 +919,7 @@ b2:1179	visuomenės klasė	N	klasė ir kategorija vienas pašas nozīmē arī sk
 b2:1191	pasekmė • nuoseklumas	P	išvada = secinājums, lieks; kārtība kā angļu vārdiem; mūsu vārdi pasekmė, nuoseklumas = consistency
 b2:1195	konvertuoti • paversti	A	parastā nozīme no DUBL; mūsu vārdi paversti = convert
 b2:1197	korpusas (karinis, diplomatinis)	P	korpusas ir arī ēkas vai kuģa korpuss; vārds jau bija glosā
+b2:1202	karo būklė • karo padėtis	2S	„karo padėtis” viena pati juridiski ir arī karastāvoklis valsts iekšienē (martial law), a state of war = stāvoklis, kad valsts karo; būklė mūsu vārdos, savienojums vārdnīcā nav pārbaudīts
 b2:1204	nespecialistas • neprofesionalas	P!	diletantas = pavirši zinošs cilvēks, nievājoši; nespecialistas nav lt_LT, neprofesionalas ir
 b2:1207	kilimo ir tūpimo takas	P	nusileidimo takas = tikai nosēšanās; Vikiv. runway = kilimo ir tūpimo takas
 b2:1210	tautietis • tėvynainis	N	kraštietis = novadnieks; Vikiv. abi = compatriot
@@ -905,6 +958,7 @@ b2:1354	atlaidumas • pakantumas	P!	supratimas = sapratne, lieks; Vikiv. pakant
 b2:1356	vėlesnis • tolesnis	N!	vėliau = apstākļa vārds, papildomas = papildu; tolesnis tikai rakstība (lt_LT)
 b2:1360	vardu (pvz., Ona) • kieno nors vardu	R	pavarde = uzvārdā; trūka „kāda vārdā”; mūsu vārdi vardu
 b2:1363	regioninė anestezija	P!	dalinė narkozė ir kalks (Teilnarkose), narkoze ir tikai vispārējā; Vikiv. regioninis = regional; anestezija tikai rakstība
+b2:1371	naujas leidimas • pataisytas leidimas	2S	pakartotinis leidimas = atkārtots izdevums (tā jau ir b2:1348 reprint), a new edition = jauns izdevums; leidimas = edition mūsu vārdos
 b2:1372	pastaruoju metu	N	iš naujo = no jauna; neseniai = nesen (vienreiz); mūsu vārdi pastaruoju metu = lately
 b2:1374	naujas leidinys • naujiena	P	naujas leidimas = atkārtots izdevums (b2:1371), te jauna grāmata; Vikiv. leidinys = publication
 b2:1381	krituliai	N	nuosėdos = nogulsnes; jau bija glosā
@@ -922,6 +976,7 @@ b2:1434	katalikų kunigas • tėvas (kreipinys į kunigą)	R	trūka uzrunas „
 b2:1435	erotinis pasirodymas, žiūrimas pro langelį	F	bija „programma, ko skatās atsevišķi”; mūsu vārdi pasirodymas = show, langelis; Vikiv. erotinis
 b2:1437	priemiestinis eismas (į darbą ir atgal)	P	vietinis susisiekimas neizsaka braukšanu uz darbu; mūsu vārdi eismas = traffic
 b2:1442	konfiskuoti • areštuoti (turtą, automobilį)	P	aprašyti turtą = aprakstīt mantu, tikai viena stadija; mūsu vārdi konfiskuoti = seize
+b2:1451	bandomasis projektas	2S	ŠAUBA izlemta: „pilotinis” nav lt_LT un vārdnīcā nav atrasts; bandomasis pietiek un saskan ar b2:1453; normas avots nav pārbaudīts (bez tīkla)
 b2:1453	bandomasis tyrimas	P	tyrimų serijos įvadas = sērijas ievads; mūsu vārdi tyrimas, bandomasis (kā b2:1451)
 b2:1454	baigiamoji kalba (teisme)	P	trūka „noslēguma”; mūsu vārdi kalba = speech, teismas, baigiamasis
 b2:1457	pornografija	P	bija „pornogrāfisks darbs”; Vikiv. pornografija = pornography
@@ -949,6 +1004,7 @@ b2:1552	švilpti • lėkti	N	ošti = šalkt; Vikiv. švilpti = to whistle, lėk
 b2:1554	žalos atlyginimas • nuostolių atlyginimas	P	juridiskais termins, nevis apraksts; mūsu vārdi žala = damage, Vikiv. atlyginimas = compensation
 b2:1556	kūryba • kūrybinis darbas	N	darbas viens pats = jebkurš darbs; Vikiv. kūryba = creation, kūrybinis = creative
 b2:1557	garso izoliacija • triukšmo slopinimas	P!	vajag „skaņas izolācija”; Vikiv. izoliacija tikai = isolation (nošķirtība)
+b2:1561	akylas • pastabus	2S	„aštriai stebintis” ir vārdkopa „asi vērojošs”, burtiski no scharfsichtig; sharp-eyed = akylas; tikai rakstība (lt_LT)
 b2:1562	įžvalgus • aštraus proto	P	sąmojingas = asprātīgs (joki), išradingas = izdomas bagāts; Vikiv. įžvalgus = perspicacious
 b2:1563	atspalvis • niuansas	F!	lietuviski raksta niuansas, ne nuansas (nav lt_LT); niuansas ir lt_LT
 b2:1567	išsituokti • išsiskirti (su sutuoktiniu)	N	atskirti = atdalīt; mūsu vārdi išsituokti = divorce, išsiskirti = split
@@ -999,6 +1055,7 @@ b2:1834	slopinti • engti	P!	prislėgti = piespiest, nomākt ar smagumu; Vikiv.
 b2:1841	padėklas • kilimėlis • dokumentas	R	pagrindas = pamats, dokumentacija = dokumentu kopums; mūsu vārdi kilimėlis, dokumentas
 b2:1842	susilaikyti nuo	P!	nebedaryti = vairs nedarīt; tikai rakstība (lt_LT)
 b2:1845	insinuacija • užuomina	P	šmeižtas = apmelojums; mūsu vārdi užuomina = hint
+b2:1849	pajungti • priversti paklusti	2S	ŠAUBA izlemta: „paklusdinti” nav lt_LT un vārdnīcā nav; paklusti mūsu vārdos (BLKŽ, DLKŽ)
 b2:1875	apmaudas • susierzinimas	N!	nepatika = nepatika, antipātija; irzulys nav lt_LT; tikai rakstība
 b2:1877	garbinti • gerbti	N	dovanoti = dāvināt; jau bija glosā
 b2:1879	susivienyti • susijungti	F	lieks „su” glosas beigās; mūsu vārdi susivienyti
@@ -1017,6 +1074,7 @@ b2:1934	perkelti (į kitas pareigas, vietą)	N	perstatyti = pārbūvēt, pārstu
 b2:1939	susitaikyti	F	lieks „su” glosas beigās; mūsu vārdi susitaikyti
 b2:1940	pralošti (pinigus, turtą)	N	prarasti = zaudēt vispār; jau bija glosā
 b2:1948	atidėti • pertraukti (posėdį)	P	trūka „pārtraukt sēdi”; mūsu vārdi pertraukti = interrupt, Vikiv. posėdis
+b2:1950	pavadavimas • atstovavimas	2D	atstovybė = pārstāvniecība (iestāde), nevis darbība kāda vārdā; Vikiv. atstovybė = representation office, mūsu vārdi atstovavimas = representation
 b2:1954	užsibūti • lūkuriuoti	P	trumpam apsistoti = uz īsu brīdi apmesties, pretēja nozīme; Vikiv. užsibūti = to linger
 b2:1958	sutrikdyti • supainioti	P	sumaišyti = samaisīt un vienāds ar b1:3128; mūsu vārdi supainioti = confuse
 b2:1959	sumišimas • sąmyšis	P	sumaišymas = samaisīšana; mūsu vārdi abi = confusion
@@ -1038,11 +1096,13 @@ b2:2003	iškyša • persvara	R	trūka „kas izvirzās”; mūsu vārdi iškyš
 b2:2004	valdyba • vadovybė	N	vadovas = viens vadītājs; Vikiv. valdyba = board
 b2:2006	atlikti • deklamuoti	N	skaityti paskaitą = lasīt lekciju; jau bija glosā
 b2:2009	telefono kodas (miesto ar šalies)	P	kods nav „telefona sarunā”; mūsu vārdi telefonas, kodas
+b2:2027	nepastovus • neryžtingas	2S	„svyruojantis” sedz tikai indecisive, trūka „nepastāvīgs” (fickle); neryžtingas mūsu vārdos, nepastovus tikai rakstība (lt_LT)
 b2:2029	prekių atsiėmimo vieta	P!	kontrolė ir išdavimas = process, te vieta; mūsu vārdi prekė, vieta; atsiėmimas tikai rakstība
 b2:2030	įspėjimo sistema	P	signalizacijos įrenginys = signalizācijas ierīce; mūsu vārdi įspėjimas = warning, Vikiv. sistema
 b2:2031	techninė priežiūra	P	aptarnavimas = apkalpošana (klientu); mūsu vārdi techninė priežiūra = maintenance
 b2:2032	vandens paviršius	N	vandens lygis = ūdens līmenis (b2:1436); jau bija glosā
 b2:2034	vandens patranka	P	policijos automobilis nav angļu vārda nozīme; Vikiv. water cannon = vandens patranka
+b2:2043	vynuogininkystė • vynininkystė	2S	vynininkystė saistās ar vīna darīšanu, wine-growing = vīnogu audzēšana; abi lt_LT, nozīme vārdnīcā nav atrasta
 b2:2045	toliaregis • įžvalgus	R!	trūka redzes nozīmes (long-sighted); Vikiv. įžvalgus; toliaregis tikai rakstība
 b2:2049	kosminiai skrydžiai	P	vispārīgs jēdziens, nevis viens lidojums; mūsu vārdi skrydis, kosminis
 b2:2058	būtybė • esmė	N	charakteris = raksturs; Vikiv. būtybė = being, esmė = essence
@@ -1069,6 +1129,7 @@ b2:2223	garsiai verkti • kaukti	P	verkti = raudāt vispār, trūka vilka kauk�
 b2:2235	vis dėlto • galų gale	R	trūka otrā vārda (after all); Vikiv. galų gale = in the end
 b2:2265	po ko	P	ko = kā (ģenitīvs), burtiski no wonach; vajag „pēc kā”
 b2:2315	pamoka (gyvenimo patirtis)	P	bija vienāda ar a2:1500 (skolas stunda), te mācība no pieredzes; mūsu vārdi pamoka, patirtis
+b2:2359	ryškus (apie kontrastą)	2D	žiaurus = nežēlīgs (mūsu vārdi, Vikiv.: cruel); stark = ass, krass kontrasts; ryškus: mūsu vārdi, Vikiv. (bright, matomas, aiškus)
 b2:2384	nagi • pirmyn	P	„op” ir lēciena sauciens, angļu come on = pamudinājums; mūsu vārdi: nagi = come on
 b2:2401	dantys (visi kartu) • dantų protezas	P	visi zobi kopā, arī protēze; protezas: Vikiv. (prosthesis)
 b2:2423	pabėgti • kilti (apie karą, gaisrą)	P	trūka „izcelties”; mūsu vārdi: kilti = break out
@@ -1086,6 +1147,7 @@ b2:2553	sugedęs • išlepintas	P	trūka „izlutināts”; mūsu vārdi: išle
 b2:2554	žygiavimas • maršas	P	trūka mūzikas nozīmes; Vikiv.: march = maršas
 b2:2561	taip sakant • tarsi	P	as it were = tā teikt; tarsi = it kā; sakant: mūsu vārdi, Vikiv.
 b2:2580	vaikštinėti	P!	slankioti = slaistīties; vaikštinėti mūsu vārdos, nozīme nav salīdzināta
+b2:2582	pasiekiamumas • veikimo nuotolis	2S	1. palīga šaubas: veikimo nuotolis ir ierīces, ieroča vai signāla darbības attālums, cilvēka sniedzamībai neder; pasiekiamumas: tikai rakstība lt_LT
 b2:2597	ryti • godžiai valgyti	P!	kirsti pamatnozīme = cirst, maldina; mūsu vārdi: ryti = scoff; godžiai tikai rakstība lt_LT
 b2:2601	žymus • garbus	P!	kilmingas = dižciltīgs; mūsu vārdi: žymus = prominent; garbus tikai rakstība
 b2:2602	suplanuoti • paskirti (laiką)	P	paskirti vien = iecelt; suplanuoti mūsu vārdos
@@ -1129,17 +1191,20 @@ c1:217	apraudoti • skųstis • apgailestauti	P	galvenais = apraudāt, skaļi 
 c1:220	skriausti • pastatyti į nepalankią padėtį	P!	kenkti, padaryti nuostolių = kaitēt; skriausti, nepalankus tikai rakstība
 c1:227	pašaukimas	N	paskyrimas, apeliacija ir tikai vācu Berufung
 c1:232	konfiskuoti • nusavinti	N	areštuoti = apķīlāt, arestēt
+c1:241	daiktiniai įrodymai	2S	tiesību termins par lietiskajiem pierādījumiem, pēc atmiņas, ir daiktiniai, ne materialiniai; bibliotēkā tikai rakstība lt_LT
 c1:250	Vokietijos pilietis	P	VFR un „ar pilietė” lieks; angļu a German citizen
 c1:255	ilgalaikis • ilgas	N	patvarus = izturīgs (par lietu)
 c1:256	netikėtai atsitikti • pasitaikyti	N	įsikišti = iejaukties; Vikiv.: netikėtai = unexpectedly
 c1:260	nusikaltimas nuosavybei	P	noziegums, ne tiesību pārkāpums; mūsu vārdi: nusikaltimas, nuosavybė
 c1:264	žvalgybos tarnyba	P	izlūkdienests; mūsu vārdi: žvalgyba = intelligence
 c1:266	paslauga	P	buitinė = sadzīves, par šauru; Vikiv.: service
+c1:275	tranzito draudimas	2S	pravažiavimo draudimas saprotams kā aizliegums braukt cauri (ceļa zīme), bet NOZĪME = preču tranzīts; mūsu vārdi: tranzitas = transit
 c1:279	registruotas • įregistruotas	P!	įrašytas = ierakstīts, neder par vēstuli; abi tikai rakstība
 c1:288	tarpusavio supratimas • sutarimas • sutikimas	P	vieningumas = vienotība; mūsu vārdi: supratimas; Vikiv.: sutarimas = agreement
 c1:296	priešpriešinti • supriešinti	F!	priešpastatyti, šķiet, normā neieteikts, jāpārbauda; priešpriešinti mūsu vārdos (BLKŽ)
 c1:303	priklausomybės gydymas	P!	bija „kurss alkoholiķiem vai narkomāniem”; priklausomybė tikai rakstība
 c1:307	atsarginis žaidėjas	P	rezervistas = karavīrs rezervē (Vikiv.: reservist)
+c1:310	degus	2S	„gaisrui pavojingas” burtiski „ugunsgrēkam bīstams”, vācu feuergefährlich kalks; ar „degus” pietiek; degus: rakstība lt_LT
 c1:312	fejerverkas • fejerverko raketa	P	ne tikai raķete; Vikiv.: fejerverkas = firework (exploding device)
 c1:330	užšalimo taškas	N	nulinis taškas = nullpunkts
 c1:337	turintis intelekto sutrikimą	X	silpnaprotis, atsilikęs aizskaroši; mūsu vārdi: intelektas; Vikiv.: sutrikimas = disorder
@@ -1161,6 +1226,7 @@ c1:401	teisminė valdžia • teismų sistema	P	teisingumas = taisnīgums; tiesu
 c1:404	užstatas	N	laidavimas, garantija = galvojums; užstatas sedz abus angļu vārdus
 c1:406	turintis fizinę negalią	X!	neitrāls īpašības vārds; negalia tikai rakstība
 c1:416	aukšto meistriškumo sportas	P!	ne obligāti profesionāls; termins jāpārbauda
+c1:426	materialistiškas	2S	1. palīga šaubas: par cilvēku, kam rūp manta, dabiskāk -iškas; materialistinis vairāk par filozofiju; abiem tikai rakstība lt_LT, nozīme bibliotēkā nav atrodama
 c1:430	žinynas	P!	žodynas, enciklopedija ir tikai piemēri; žinynas tikai rakstība
 c1:442	viktorinos klausimas	P	mūsu vārdi: viktorina = quiz
 c1:446	gamybos išlaidos • gamybos sąnaudos	P	savikaina = pašizmaksa; sąnaudos mūsu vārdos
@@ -1177,18 +1243,23 @@ c1:514	transporto sistema	P	angļu vārdā ir sistēma; Vikiv.: sistema = system
 c1:536	referendumas • tautos balsavimas	P	Vikiv.: referendum = referendumas
 c1:537	visuomenės apklausa • viešas svarstymas	P!	referendumas ir cits vārds (c1:536); apklausa mūsu vārdos; svarstymas tikai rakstība
 c1:541	ugnies nutraukimas • laikinos paliaubos	P!	„kovų pertrauka” neparasts; ugnis, nutraukimas mūsu vārdos; termins jāpārbauda
+c1:558	priemoka • priedas	2S	antkainis = tirdzniecības uzcenojums (Vikiv.: increase in price), surcharge = piemaksa; priemoka: mūsu vārdi (tikai rakstība)
 c1:559	susieti su • būti susijusiam su	P!	priskirti = piešķirt, ieskaitīt; susieti tikai rakstība lt_LT
 c1:561	užsiminti (apie ką nors bloga) • duoti suprasti	P!	priekaištauti = pārmest; užsiminti tikai rakstība
 c1:568	tižė (tirpstantis sniegas)	N!	purvas = dubļi; tižė bija jau iepriekš; tirpstantis tikai rakstība lt_LT
 c2:16	procedūrų kabinetas	P	ne ārsta kabinets; Vikiv.: procedūra = medical treatment
+c2:29	eiti pasitikti • nusileisti • padaryti nuolaidų	2S	„eiti priešais” var saprast kā „iet pa priekšu” (Vikiv.: priešais = in front of, opposite); mūsu vārdi: pasitikti = meet
 c2:32	atlyginimo lapelis	P!	apskaičiavimas = aprēķins; lapelis mūsu vārdos; termins jāpārbauda
 c2:42	styginis instrumentas	P	strykinis = tikai lociņinstruments; styginis mūsu vārdos
+c2:44	pagalbos nelaimės atveju tarnyba	2S	1. palīga šaubas: katastrofų tarnyba burtiski „katastrofu dienests”, trūkst „palīdzība”; termins bibliotēkā nav apstiprināts
 c2:46	išlaidų padidėjimas	P	didinimas = palielināšana ar nolūku; mūsu vārdi: padidėjimas = increase
 c2:47	sveikatos draudimas	P	parastais termins; mūsu vārdi: sveikata = health
 c2:82	būsto kooperatyvas	P	ne tikai celtniecība; abi vārdi jau bija glosā
 c2:95	kompiuterinis modeliavimas	P!	simuliacija = slimības tēlošana, jāpārbauda DLKŽ; modeliavimas tikai rakstība
+c2:102	tranzito leidimas	2S	tas pats, kas c1:275; mūsu vārdi: tranzitas = transit
 c2:103	perbraukti • sužlugdyti (planą)	N	kirsti = šķērsot, cirst
 c2:117	pasiekimas • laimėjimas	N	laimikis = loms, gautoji nauda neder; Vikiv.: laimėjimas = achievement
+c2:123	įgimtas lyderis	2S	„lyderio asmenybė” ir vācu Führerpersönlichkeit kalks un nosauc īpašību, ne cilvēku; įgimtas: Vikiv. innate
 c2:127	atminties sutrikimas	F	angļu vienskaitlis; Vikiv.: sutrikimas = disorder
 c2:141	teisingumo jausmas	N	teisingumas = taisnīgums, ne izjūta
 c2:162	biudžeto komitetas	P	parlamenta committee; Vikiv.: komitetas = committee

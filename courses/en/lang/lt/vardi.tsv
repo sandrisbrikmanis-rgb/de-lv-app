@@ -751,7 +751,7 @@ a1:778	A1	zahlen	pay	mokėti	DE
 a1:779	A1	Zeitung	a newspaper	laikraštis	DE
 a1:780	A1	überweisen	transfer	pervesti	DE
 a2:0	A2	ab und zu	now and then	kartkartėmis • kartais	DE
-a2:1	A2	Abenteuer	an adventure	nuotykis • avantiūra	DE
+a2:1	A2	Abenteuer	an adventure	nuotykis	LAB
 a2:2	A2	abfahren	leave	išvažiuoti	DE
 a2:3	A2	Abfahrt	a departure	išvažiavimas • išvykimas	DE
 a2:4	A2	Abfall	rubbish	šiukšlės	DE
@@ -778,7 +778,7 @@ a2:26	A2	Aerobic	aerobics	aerobika	DE
 a2:27	A2	ähnlich	similar	panašus	DE
 a2:28	A2	aktiv	active	aktyvus • veiklus	DE
 a2:29	A2	Aktivität	an activity	veikla	DE
-a2:30	A2	aktuell	current	aktualus • dabartinis	DE
+a2:30	A2	aktuell	current	dabartinis • aktualus	LAB
 a2:31	A2	akzeptieren	accept	priimti	DE
 a2:32	A2	Alkohol	alcohol	alkoholis	DE
 a2:33	A2	allgemein	general	bendras	DE
@@ -802,7 +802,7 @@ a2:52	A2	Ankunft	an arrival	atvykimas	DE
 a2:53	A2	Anlass	an occasion	proga • priežastis	LAB
 a2:54	A2	anlässlich	on the occasion of	proga • ryšium su	DE
 a2:55	A2	anlegen	attach	pritvirtinti • pridėti	LAB
-a2:56	A2	Anleitung	instructions	nurodymas • instrukcija	DE
+a2:56	A2	Anleitung	instructions	instrukcija • nurodymai	LAB
 a2:57	A2	anmelden	sign up	registruotis • užsirašyti	LAB
 a2:58	A2	Anmeldung	an application • a registration	paraiška • registracija	DE
 a2:60	A2	anordnen	order • arrange	įsakyti • sutvarkyti	DE
@@ -817,7 +817,7 @@ a2:68	A2	Antibiotikum	an antibiotic	antibiotikas	DE
 a2:70	A2	Anwendung	a use • an application	naudojimas • taikymas	DE
 a2:71	A2	anwesend	present	esantis • dalyvaujantis	DE
 a2:72	A2	Anwesenheit	presence	buvimas (kur nors) • dalyvavimas	LAB
-a2:73	A2	Anzahl	a number	skaičius	DE
+a2:73	A2	Anzahl	a number	kiekis • skaičius	LAB
 a2:74	A2	Anzeige	an advertisement	skelbimas • reklama	LAB
 a2:75	A2	anzünden	light	uždegti	DE
 a2:76	A2	Apotheke	a pharmacy	vaistinė	DE
@@ -885,7 +885,7 @@ a2:140	A2	aufschieben	postpone	atidėti	DE
 a2:141	A2	Aufschub	a postponement	atidėjimas	DE
 a2:142	A2	aufspringen	jump up • burst open	pašokti • atsidaryti	DE
 a2:143	A2	aufstellen	set up	pastatyti • įrengti	DE
-a2:144	A2	Aufstrich	a spread	užtepas	DE
+a2:144	A2	Aufstrich	a spread	užtepėlė	LAB
 a2:145	A2	auftauen	thaw	atitirpinti • atitirpti	LAB
 a2:146	A2	auftragen	assign • apply	užduoti • užtepti (dažus, kremą)	LAB
 a2:147	A2	auftreten	appear	pasirodyti • atsirasti	DE
@@ -924,7 +924,7 @@ a2:180	A2	backen	bake	kepti	DE
 a2:181	A2	Bäcker	a baker	kepėjas	DE
 a2:182	A2	Bäckerei	a bakery	kepykla	DE
 a2:183	A2	Backofen	an oven	orkaitė	DE
-a2:184	A2	Badehose	swimming trunks	maudymosi kelnaitės	DE
+a2:184	A2	Badehose	swimming trunks	glaudės • maudymosi kelnaitės	LAB
 a2:185	A2	Badetuch	a bath towel	vonios rankšluostis • paplūdimio rankšluostis	DE
 a2:186	A2	Badminton	badminton	badmintonas	DE
 a2:187	A2	Bahn	a railway • a track	geležinkelis • bėgiai	LAB
@@ -1232,7 +1232,7 @@ a2:505	A2	Flur	a hallway	prieškambaris • koridorius	DE
 a2:506	A2	flüstern	whisper	šnabždėti	DE
 a2:507	A2	föhnen	blow-dry	džiovinti plaukus fenu	DE
 a2:508	A2	folgen	follow	sekti	DE
-a2:509	A2	folgend	following	toks • kitas	DE
+a2:509	A2	folgend	following	kitas • toliau nurodytas	LAB
 a2:510	A2	Form	a shape • a form	forma • pavidalas	DE
 a2:511	A2	formen	shape	formuoti	DE
 a2:512	A2	Formular	a form	forma • blankas	DE
@@ -1485,7 +1485,7 @@ a2:778	A2	Kauf	a purchase	pirkinys	DE
 a2:779	A2	Käufer	a buyer	pirkėjas	DE
 a2:780	A2	Kaufhaus	a department store	universalinė parduotuvė	DE
 a2:781	A2	Kaugummi	chewing gum	kramtomoji guma	DE
-a2:782	A2	kaum	hardly • barely	beveik nė kiek • vos	DE
+a2:782	A2	kaum	hardly • barely	vos • beveik ne	LAB
 a2:783	A2	Kefir	kefir	kefyras	DE
 a2:784	A2	keinesfalls	under no circumstances	jokiu būdu	DE
 a2:785	A2	Keller	a cellar	rūsys	DE
@@ -1524,7 +1524,7 @@ a2:820	A2	knabbern	nibble	krimsnoti	LAB
 a2:821	A2	Knie	a knee	kelis	DE
 a2:822	A2	knien	kneel	stovėti ant kelių	DE
 a2:823	A2	Knochen	a bone	kaulas	DE
-a2:824	A2	Knopf	a button	saga	DE
+a2:824	A2	Knopf	a button	saga • mygtukas	LAB
 a2:825	A2	Koffer	a suitcase	lagaminas	DE
 a2:827	A2	König	a king	karalius	DE
 a2:828	A2	Königin	a queen	karalienė	DE
@@ -1536,7 +1536,7 @@ a2:833	A2	Korb	a basket	krepšys	DE
 a2:834	A2	Korn	a grain	grūdas	DE
 a2:835	A2	Körper	a body	kūnas	DE
 a2:836	A2	Korridor	a corridor	koridorius	DE
-a2:837	A2	kostenlos	for free	veltui	DE
+a2:837	A2	kostenlos	for free	nemokamai • veltui	LAB
 a2:838	A2	Kostüm	a skirt suit	moteriškas kostiumas	DE
 a2:839	A2	Kraft	strength	jėga	DE
 a2:840	A2	Kraftrad	a motorcycle	motociklas	DE
@@ -1663,7 +1663,7 @@ a2:973	A2	Muttersprache	a native language	gimtoji kalba	DE
 a2:974	A2	na gut	all right	na gerai	DE
 a2:975	A2	nach außen	outwards	į išorę	LAB
 a2:976	A2	Nachbar	a neighbour	kaimynas	DE
-a2:977	A2	nachdenken	think over	permąstyti	DE
+a2:977	A2	nachdenken	think over	apgalvoti • apsvarstyti	LAB
 a2:978	A2	nacheinander	one after another	vienas po kito	DE
 a2:980	A2	nachmachen	imitate	mėgdžioti	DE
 a2:981	A2	Nachricht	a message	žinia	DE
@@ -1726,7 +1726,7 @@ a2:1044	A2	ordnen	put in order	sutvarkyti	DE
 a2:1045	A2	Ordnung	order	tvarka	DE
 a2:1046	A2	Ort	a location	vieta	DE
 a2:1047	A2	Osten	east	rytai	DE
-a2:1048	A2	Ozean	an ocean	okeanas	DE
+a2:1048	A2	Ozean	an ocean	vandenynas • okeanas	LAB
 a2:1049	A2	Päckchen	a packet	pakelis	DE
 a2:1050	A2	packen	pack	susikrauti	DE
 a2:1051	A2	Packung	packaging	pakuotė	DE
@@ -1747,7 +1747,7 @@ a2:1066	A2	perfekt	perfect	tobulas	DE
 a2:1067	A2	Personal	staff	personalas	DE
 a2:1068	A2	Personalausweis	an identity card	asmens tapatybės kortelė	DE
 a2:1069	A2	Personenzug	a passenger train	keleivinis traukinys	DE
-a2:1070	A2	persönlich	personal	asmeniškas	DE
+a2:1070	A2	persönlich	personal	asmeninis • asmeniškas	LAB
 a2:1071	A2	Pfanne	a frying pan	keptuvė	DE
 a2:1072	A2	Pfannkuchen	a pancake	blynas	DE
 a2:1073	A2	Pfeffer	pepper	pipirai	DE
@@ -1846,7 +1846,7 @@ a2:1167	A2	rodeln	sledge	važiuoti rogutėmis nuo kalno	DE
 a2:1168	A2	Roggenbrot	rye bread	ruginė duona	DE
 a2:1169	A2	roh	raw	žalias	DE
 a2:1170	A2	Rolle	a role • a roll	vaidmuo • rulonas	DE
-a2:1171	A2	Roller	a scooter	paspirtukas	DE
+a2:1171	A2	Roller	a scooter	paspirtukas • motoroleris	LAB
 a2:1173	A2	Roman	a novel	romanas	DE
 a2:1174	A2	Rosine	a raisin	razina	DE
 a2:1175	A2	Rücken	a back	nugara	DE
@@ -1984,7 +1984,7 @@ a2:1321	A2	Ski	a ski	slidė	DE
 a2:1322	A2	so viel	so much • as much as	tiek daug • tiek pat, kiek	LAB
 a2:1323	A2	sobald	as soon as	kai tik • vos tik	DE
 a2:1324	A2	sogar	even	net	DE
-a2:1325	A2	Sohle	a sole	padas • vidpadis	DE
+a2:1325	A2	Sohle	a sole	padas	LAB
 a2:1326	A2	solange	as long as	kol	DE
 a2:1327	A2	solcher	such	toks	DE
 a2:1328	A2	Soldat	a soldier	karys	DE
@@ -1999,7 +1999,7 @@ a2:1336	A2	sortieren	sort	rūšiuoti	DE
 a2:1337	A2	Soße	a sauce	padažas	DE
 a2:1338	A2	sozial	social	socialinis	DE
 a2:1339	A2	Spaghetti	spaghetti	spagečiai	DE
-a2:1340	A2	spannend	thrilling	jaudinantis	DE
+a2:1340	A2	spannend	thrilling	jaudinantis • įtraukiantis	LAB
 a2:1341	A2	sparen	save	taupyti	DE
 a2:1342	A2	Sparkasse	a savings bank	taupomasis bankas • taupomoji kasa	DE
 a2:1343	A2	Spaß	fun	linksmybė • smagumas	LAB
@@ -2073,7 +2073,7 @@ a2:1414	A2	Tafel	a blackboard • a plaque	lenta • plokštė	DE
 a2:1415	A2	täglich	daily	kiekvieną dieną	DE
 a2:1416	A2	Tal	a valley	slėnis	DE
 a2:1417	A2	Tankstelle	a petrol station	degalinė	DE
-a2:1418	A2	Tanne	a fir tree	kėnis • eglė	DE
+a2:1418	A2	Tanne	a fir tree	kėnis	LAB
 a2:1419	A2	Tannenbaum	a Christmas tree	kalėdinė eglutė	LAB
 a2:1420	A2	Tanz	a dance	šokis	DE
 a2:1421	A2	Tapete	wallpaper	tapetai	DE
@@ -2102,7 +2102,7 @@ a2:1444	A2	Tischtennis	table tennis	stalo tenisas	DE
 a2:1445	A2	Toast	toast	skrebutis	DE
 a2:1446	A2	Tod	death	mirtis	DE
 a2:1447	A2	toll	great	puikus • šaunus • nuostabus	DE
-a2:1448	A2	Top	a top	topas	DE
+a2:1448	A2	Top	a top	palaidinė	LAB
 a2:1449	A2	Topf	a pot	puodas	DE
 a2:1450	A2	Tor	a gate • a goal	vartai	DE
 a2:1451	A2	Torte	a gateau	tortas	DE
@@ -2188,7 +2188,7 @@ a2:1534	A2	vorbereiten	prepare	paruošti	DE
 a2:1535	A2	vorgestern	the day before yesterday	užvakar	DE
 a2:1536	A2	Vorhang	a curtain	užuolaida • uždanga	DE
 a2:1537	A2	vorlesen	read aloud	skaityti garsiai	DE
-a2:1538	A2	Vormittag	a late morning	priešpiečiai	DE
+a2:1538	A2	Vormittag	a late morning	priešpietis	LAB
 a2:1539	A2	vorn[e]	at the front	priekyje	DE
 a2:1540	A2	Vorschlag	a suggestion	pasiūlymas	DE
 a2:1541	A2	vorsichtig	careful	atsargus	DE
@@ -2348,7 +2348,7 @@ a2:1722	A2	Star	a star	žvaigždė (įžymybė)	LAB
 a2:1723	A2	Stockwerk	a storey	aukštas	DE
 a2:1724	A2	stressig	stressful	įtemptas	DE
 a2:1725	A2	super	super	puikus	DE
-a2:1726	A2	Supermarkt	a supermarket	prekybos centras	DE
+a2:1726	A2	Supermarkt	a supermarket	prekybos centras (maisto prekių parduotuvė)	LAB
 a2:1727	A2	Suppe	soup	sriuba	DE
 a2:1728	A2	surfen	surf	plaukioti banglente • naršyti (internete)	LAB
 a2:1729	A2	sympathisch	likeable	simpatiškas	DE
@@ -2633,7 +2633,7 @@ b1:282	B1	befriedigen	satisfy	patenkinti	DE
 b1:283	B1	befühlen	feel	apčiupinėti	DE
 b1:284	B1	begabt	gifted	gabus	DE
 b1:286	B1	sich begeben	make one's way	vykti	DE
-b1:287	B1	begegnen	encounter	susitikti	DE
+b1:287	B1	begegnen	encounter	sutikti • susidurti	LAB
 b1:288	B1	Begegnung	an encounter	susitikimas	DE
 b1:289	B1	begehen	mark	paminėti (šventę, sukaktį) • pažymėti	LAB
 b1:290	B1	begeistern	thrill	sužavėti	DE
@@ -3215,7 +3215,7 @@ b1:954	B1	Frische	freshness	šviežumas	DE
 b1:956	B1	Front	a front	frontas	DE
 b1:957	B1	Frost	frost	šaltis • šalna	DE
 b1:958	B1	fruchtbar	fertile	derlingas	DE
-b1:959	B1	frühzeitig	timely	savalaikis	DE
+b1:959	B1	frühzeitig	timely	laiku atliekamas	LAB
 b1:960	B1	Fuchsbau	a fox den	lapės urvas	DE
 b1:961	B1	Führer	a leader • a guide	vadovas • gidas	LAB
 b1:962	B1	Führung	leadership	vadovavimas • vadovybė	LAB
@@ -3232,9 +3232,9 @@ b1:974	B1	gähnen	yawn	žiovauti	DE
 b1:975	B1	Gänsebraten	roast goose	žąsies kepsnys	DE
 b1:976	B1	Gänsefüßchen	inverted commas	kabutės	DE
 b1:977	B1	Gänsehaut	goosebumps	pagaugai • žąsies oda	DE
-b1:978	B1	ganztägig	all-day	per visą dieną • visą dieną trunkantis	DE
+b1:978	B1	ganztägig	all-day	visą dieną trunkantis	LAB
 b1:979	B1	Garantie	a guarantee	garantija	DE
-b1:980	B1	Garn	yarn	verpalas	DE
+b1:980	B1	Garn	yarn	verpalai • siūlai	LAB
 b1:981	B1	Garnele	a prawn	krevetė	DE
 b1:982	B1	Gartenbau	horticulture	sodininkystė	DE
 b1:983	B1	Gasfeuerzeug	a gas lighter	dujinis žiebtuvėlis	DE
@@ -3375,16 +3375,16 @@ b1:1132	B1	golden	golden	auksinis	DE
 b1:1134	B1	Grab	a grave	kapas	DE
 b1:1135	B1	Graben	a ditch	griovys	DE
 b1:1136	B1	Grad	a degree	laipsnis	DE
-b1:1137	B1	Graffiti	graffiti	grafiti • sienų piešiniai	DE
+b1:1137	B1	Graffiti	graffiti	grafičiai • sienų piešiniai	LAB
 b1:1138	B1	Gräte	a fish bone	ašaka	DE
 b1:1140	B1	greifen	grasp	sugriebti	DE
-b1:1142	B1	Grenzübergang	a border crossing	pasienio perėjimo punktas	DE
-b1:1143	B1	Grieß	semolina	manai	DE
+b1:1142	B1	Grenzübergang	a border crossing	pasienio kontrolės punktas • sienos perėjimo punktas	LAB
+b1:1143	B1	Grieß	semolina	manų kruopos	LAB
 b1:1144	B1	Griff	a handle	rankena	DE
 b1:1145	B1	griffbereit	at hand	po ranka	LAB
 b1:1146	B1	Grillkohle	charcoal	medžio anglys	LAB
 b1:1147	B1	Grillrost	a grill	grilio grotelės	DE
-b1:1148	B1	Grillspieß	a skewer	grilio iešmas	DE
+b1:1148	B1	Grillspieß	a skewer	iešmas	LAB
 b1:1149	B1	Grille	a cricket	svirplys	DE
 b1:1150	B1	grob	coarse • rude	grubus	DE
 b1:1151	B1	großartig	superb	puikus	DE
@@ -3746,7 +3746,7 @@ b1:1547	B1	kneifen	pinch	žnybti	DE
 b1:1548	B1	kneten	knead	minkyti	DE
 b1:1549	B1	Kniegelenk	a knee joint	kelio sąnarys	DE
 b1:1550	B1	knistern	rustle	čežėti	DE
-b1:1551	B1	knitterfrei	wrinkle-free	neglamžomas	DE
+b1:1551	B1	knitterfrei	wrinkle-free	neglamžus	LAB
 b1:1552	B1	Knoblauchzehe	a clove of garlic	česnako skiltelė	DE
 b1:1554	B1	Knospe	a bud	pumpuras	DE
 b1:1555	B1	Knoten	a knot	mazgas	DE
@@ -3767,8 +3767,8 @@ b1:1572	B1	komplett	complete	pilnas • visas	LAB
 b1:1573	B1	kompliziert	complicated	sudėtingas	DE
 b1:1574	B1	Komponist	a composer	kompozitorius	DE
 b1:1575	B1	Kompromiss	a compromise	kompromisas	DE
-b1:1576	B1	Konditorei	a patisserie • a cake shop	konditerija	DE
-b1:1577	B1	Kondom	a condom	kondomas	DE
+b1:1576	B1	Konditorei	a patisserie • a cake shop	konditerijos parduotuvė • cukrainė	LAB
+b1:1577	B1	Kondom	a condom	prezervatyvas	LAB
 b1:1578	B1	Konferenz	a conference	konferencija	DE
 b1:1579	B1	Konflikt	a conflict	konfliktas	DE
 b1:1580	B1	konjugieren	conjugate	asmenuoti veiksmažodį	DE
@@ -3958,7 +3958,7 @@ b1:1794	B1	sich lohnen	be worth it	atsipirkti	DE
 b1:1795	B1	Lohnsteuer	a wage tax	algos mokestis	DE
 b1:1796	B1	Lorbeer	a laurel	lauras	DE
 b1:1797	B1	Los	a lot	burtas • likimas	LAB
-b1:1799	B1	löschen	delete • extinguish	gesinti • ištrinti	DE
+b1:1799	B1	löschen	delete • extinguish	ištrinti • užgesinti	LAB
 b1:1800	B1	lösen	solve	išspręsti	DE
 b1:1801	B1	loslassen	let go	paleisti	DE
 b1:1802	B1	Lösung	a solution	sprendimas	DE
@@ -4219,7 +4219,7 @@ b1:2074	B1	Pelz	a fur coat	kailiniai	LAB
 b1:2075	B1	Pendel	a pendulum	švytuoklė	DE
 b1:2076	B1	Pendelbus	a shuttle bus	autobusas, kursuojantis tarp dviejų vietų	LAB
 b1:2077	B1	Pendelzug	a commuter train	priemiestinis traukinys	DE
-b1:2078	B1	per	by	per (kokia priemone: paštu, traukiniu)	LAB
+b1:2078	B1	per	by	per (paštą) • reiškiama įnagininku (traukiniu)	LAB
 b1:2079	B1	Periode	a period	periodas	DE
 b1:2080	B1	Personalabteilung	a human resources department	personalo skyrius	DE
 b1:2081	B1	Petroleum	paraffin	žibalas	DE
@@ -4476,7 +4476,7 @@ b1:2350	B1	Rudern	rowing	irklavimas	DE
 b1:2352	B1	Ruf	a shout • a call	šauksmas	DE
 b1:2354	B1	Ruhetag	a rest day	poilsio diena	DE
 b1:2355	B1	Ruhm	fame	šlovė	DE
-b1:2356	B1	Rührei	scrambled eggs	kiaušinienė	DE
+b1:2356	B1	Rührei	scrambled eggs	plakta kiaušinienė	LAB
 b1:2357	B1	Ruine	ruins	griuvėsiai	DE
 b1:2358	B1	Rumpf	a torso	liemuo	DE
 b1:2359	B1	Runde	a round • a lap	ratas • raundas	DE
@@ -4650,7 +4650,7 @@ b1:2535	B1	Schutzhülle	a protective cover	apsauginis apvalkalas	DE
 b1:2536	B1	Schütze	a marksman	šaulys	DE
 b1:2538	B1	Schwäche	a weakness	silpnumas • silpnybė	LAB
 b1:2539	B1	Schwager	a brother-in-law	svainis	DE
-b1:2540	B1	Schwägerin	a sister-in-law	svainė	DE
+b1:2540	B1	Schwägerin	a sister-in-law	svainė • brolienė • moša	LAB
 b1:2541	B1	Schwalbe	a swallow	kregždė	DE
 b1:2542	B1	Schwan	a swan	gulbė	DE
 b1:2543	B1	Schwangerschaft	a pregnancy	nėštumas	DE
@@ -4750,7 +4750,7 @@ b1:2650	B1	Sonnenstich	sunstroke	saulės smūgis	DE
 b1:2651	B1	Sorge	a concern • a worry	rūpestis • nerimas	LAB
 b1:2652	B1	sich sorgen	worry	nerimauti	DE
 b1:2653	B1	sorgfältig	careful	rūpestingas	DE
-b1:2654	B1	sorglos	carefree	nerūpestingas	DE
+b1:2654	B1	sorglos	carefree	be rūpesčių • nerūpestingas	LAB
 b1:2655	B1	Sorte	a variety	rūšis • veislė	DE
 b1:2657	B1	sowie	as well as	taip pat • bei	DE
 b1:2658	B1	sowieso	anyway	vis tiek	DE
@@ -4901,7 +4901,7 @@ b1:2818	B1	stützen	prop up	remti	DE
 b1:2819	B1	Sucht	an addiction	priklausomybė	DE
 b1:2820	B1	südlich	southern	pietų	DE
 b1:2821	B1	Südpol	South Pole	Pietų ašigalis	LAB
-b1:2822	B1	Sülze	aspic	drebučiai	DE
+b1:2822	B1	Sülze	aspic	šaltiena • drebučiai	LAB
 b1:2823	B1	Süßwasser	fresh water	gėlas vanduo	DE
 b1:2824	B1	Symbol	a symbol	simbolis	DE
 b1:2825	B1	Sympathie	liking	simpatija • palankumas	LAB
@@ -5158,7 +5158,7 @@ b1:3122	B1	Vertreter	a representative	atstovas	DE
 b1:3124	B1	Verwaltung	an administration	administracija	DE
 b1:3125	B1	verwandt	related	giminingas	DE
 b1:3126	B1	Verwandte	a relative	giminaitis	DE
-b1:3128	B1	verwechseln	confuse	sumaišyti	DE
+b1:3128	B1	verwechseln	confuse	supainioti • sumaišyti	LAB
 b1:3130	B1	verzeihen	forgive	atleisti	DE
 b1:3131	B1	Verzeihung	forgiveness	atleidimas	DE
 b1:3133	B1	Videoclip	a video clip	vaizdo klipas	DE
@@ -5207,7 +5207,7 @@ b1:3183	B1	Waise	an orphan	našlaitis	DE
 b1:3184	B1	Walzer	a waltz	valsas	DE
 b1:3186	B1	Wappen	a coat of arms	herbas	DE
 b1:3188	B1	wärmen	warm	šildyti	DE
-b1:3190	B1	Wärmflasche	a hot-water bottle	termoforas	DE
+b1:3190	B1	Wärmflasche	a hot-water bottle	šildyklė (guminė, su karštu vandeniu)	LAB
 b1:3191	B1	Warnung	a warning	įspėjimas	DE
 b1:3192	B1	Wärter	a keeper	prižiūrėtojas	LAB
 b1:3193	B1	Warteraum	a waiting room	laukiamasis	DE
@@ -5282,7 +5282,7 @@ b1:3270	B1	zitieren	quote	cituoti	DE
 b1:3271	B1	zittern	shiver	drebėti	DE
 b1:3272	B1	zivil	civilian	civilinis	DE
 b1:3273	B1	zögern	hesitate	dvejoti	DE
-b1:3274	B1	Zoll	customs	muitas	DE
+b1:3274	B1	Zoll	customs	muitinė	LAB
 b1:3275	B1	Zollamt	a customs office	muitinė	DE
 b1:3276	B1	Zone	a zone	zona	DE
 b1:3278	B1	zornig	angry	piktas	DE
@@ -5442,7 +5442,7 @@ b1:3472	B1	feststehen	be fixed	būti nuspręstam	DE
 b1:3473	B1	feucht	damp	drėgnas	DE
 b1:3474	B1	Feuerwehr	a fire brigade	ugniagesiai	DE
 b1:3475	B1	finanziell	financial	finansinis	DE
-b1:3476	B1	Fitness	fitness	fitnesas	DE
+b1:3476	B1	Fitness	fitness	fitnesas • kūno rengyba	LAB
 b1:3477	B1	flexibel	flexible	lankstus	DE
 b1:3478	B1	Forderung	a demand	reikalavimas	DE
 b1:3479	B1	Forschung	research	moksliniai tyrimai	LAB
@@ -5462,7 +5462,7 @@ b1:3495	B1	Gitarre	a guitar	gitara	DE
 b1:3496	B1	gleichfalls	the same to you	jums taip pat	LAB
 b1:3497	B1	Golf	golf	golfas	DE
 b1:3498	B1	Golfspiel	a game of golf	golfo žaidimas	DE
-b1:3499	B1	googeln	google	gūglinti	DE
+b1:3499	B1	googeln	google	ieškoti „Google“	LAB
 b1:3500	B1	Grafik	graphics	grafika	DE
 b1:3502	B1	Halbpension	half board	dalinis maitinimas	DE
 b1:3503	B1	Hausmeister	a caretaker	namo prižiūrėtojas	DE
@@ -5526,7 +5526,7 @@ b1:3575	B1	Modul	a module	modulis	DE
 b1:3576	B1	Mountainbike	a mountain bike	kalnų dviratis	DE
 b1:3577	B1	Müllabfuhr	refuse collection	šiukšlių išvežimas	DE
 b1:3578	B1	Mülltonne	a dustbin	šiukšlių konteineris	DE
-b1:3579	B1	Müsli	muesli	dribsnių mišinys	DE
+b1:3579	B1	Müsli	muesli	javainiai • dribsnių mišinys	LAB
 b1:3580	B1	Nachhilfe	private tuition	korepetitoriaus pamokos	DE
 b1:3581	B1	national	national	nacionalinis	DE
 b1:3582	B1	Nationalfeiertag	a national holiday	valstybinė šventė	DE
@@ -5616,7 +5616,7 @@ b1:3688	B1	Transport	transport	transportas	DE
 b1:3689	B1	Trend	a trend	tendencija	DE
 b1:3690	B1	Trennung	a separation	išsiskyrimas	DE
 b1:3691	B1	Trinkgeld	a tip	arbatpinigiai	DE
-b1:3692	B1	twittern	tweet	tviteriuoti	DE
+b1:3692	B1	twittern	tweet	rašyti tviteryje	LAB
 b1:3693	B1	Türkei	Turkey	Turkija	DE
 b1:3694	B1	türkisch	Turkish	turkiškas	DE
 b1:3695	B1	Ukraine	Ukraine	Ukraina	DE
@@ -5783,7 +5783,7 @@ b2:86	B2	annähernd	approximate	apytikslis	LAB
 b2:87	B2	Anorak	an anorak	sportinė striukė su gobtuvu	DE
 b2:88	B2	Anwärter	a contender	pretendentas • kandidatas	DE
 b2:90	B2	Arie	an aria	arija	DE
-b2:92	B2	Aster	an aster	astra	DE
+b2:92	B2	Aster	an aster	astras	LAB
 b2:93	B2	Atombombe	an atomic bomb	atominė bomba	DE
 b2:94	B2	Atomenergie	nuclear energy	atominė energija	DE
 b2:95	B2	ausbeuten	exploit	išnaudoti • eksploatuoti	DE
@@ -5792,7 +5792,7 @@ b2:97	B2	Auktion	an auction	aukcionas	DE
 b2:98	B2	sich aufdrängen	impose oneself on	pirštis • įkyriai siūlytis	LAB
 b2:100	B2	Aufschluss	an explanation	paaiškinimas	LAB
 b2:101	B2	Augenleiden	an eye disease	akių liga	DE
-b2:102	B2	Augenmaß	eye for distance	akimatis	DE
+b2:102	B2	Augenmaß	eye for distance	gebėjimas iš akies nustatyti atstumą	LAB
 b2:103	B2	Äußerlichkeit	superficiality	paviršutiniškumas	LAB
 b2:104	B2	Äußerung	a comment • an expression	pasakymas • pasireiškimas • išraiška	DE
 b2:105	B2	aussetzen	expose • suspend	išstatyti pavojui • laikinai sustabdyti	LAB
@@ -6183,7 +6183,7 @@ b2:551	B2	Eingemachte	preserves	uogienė • konservuoti vaisiai	DE
 b2:553	B2	Eingeständnis	an admission	prisipažinimas	DE
 b2:555	B2	Eingeweide	entrails	viduriai • vidaus organai	DE
 b2:556	B2	eingewurzelt	deep-rooted	įsišaknijęs	DE
-b2:557	B2	eingleisig	single-track	vienkelis	DE
+b2:557	B2	eingleisig	single-track	vienvėžis	LAB
 b2:558	B2	eingrenzen	delimit	apriboti • atriboti	DE
 b2:559	B2	Eingriff	an intervention • an operation	įsikišimas • operacija	DE
 b2:560	B2	einhüllen	envelop	suvystyti • suvynioti • įvystyti	DE
@@ -6274,7 +6274,7 @@ b2:651	B2	entziehen	deprive • evade	atimti • atitraukti • išvengti	DE
 b2:652	B2	entziffern	decipher	iššifruoti	DE
 b2:653	B2	entzückend	delightful	nuostabus • žavingas • žavus	DE
 b2:654	B2	entzückt	delighted	sužavėtas	DE
-b2:656	B2	sich entzünden	catch fire • become inflamed	užsidegti • įsiliepsnoti	DE
+b2:656	B2	sich entzünden	catch fire • become inflamed	užsidegti • paraudonuoti ir patinti	LAB
 b2:657	B2	Entzündung	inflammation • ignition	uždegimas • užsidegimas	DE
 b2:658	B2	Epidemie	an epidemic	epidemija	DE
 b2:659	B2	Epoche	an epoch	epocha	DE
@@ -6492,7 +6492,7 @@ b2:900	B2	gelassen	calm • self-controlled	ramus • santūrus	DE
 b2:901	B2	geläufig	familiar • fluent	žinomas • įprastas • sklandus	DE
 b2:902	B2	gelaunt	in a good mood	gerai nusiteikęs	LAB
 b2:903	B2	Geldbuße	a fine	piniginė bauda	DE
-b2:905	B2	Geldeinlage	a bank deposit	piniginis įnašas • depozitas	DE
+b2:905	B2	Geldeinlage	a bank deposit	indėlis • depozitas	LAB
 b2:906	B2	Geldumlauf	circulation of money	pinigų apyvarta	DE
 b2:908	B2	Gelehrte	a scholar	mokslininkas	DE
 b2:909	B2	Geliebte	a lover	mylimasis • meilužis	DE
@@ -6620,7 +6620,7 @@ b2:1042	B2	Gunst	goodwill	palankumas	DE
 b2:1043	B2	Günstling	a protégé	favoritas • globotinis	DE
 b2:1044	B2	gurgeln	gargle	skalauti gerklę	DE
 b2:1045	B2	Guss	a casting • a downpour	liejinys • liejimas • liūtis	DE
-b2:1046	B2	Gutachten	an expert report	atsiliepimas • eksperto nuomonė	DE
+b2:1046	B2	Gutachten	an expert report	eksperto išvada • eksperto nuomonė	LAB
 b2:1047	B2	Güte	kindness • quality	geraširdiškumas • kokybė • gerumas	DE
 b2:1048	B2	Güterversand	a shipment of goods	prekių siuntimas	DE
 b2:1049	B2	Gütezeichen	a mark of quality	kokybės ženklas	DE
@@ -6633,7 +6633,7 @@ b2:1056	B2	Hafengelände	a port area	uosto teritorija	DE
 b2:1057	B2	Hahnenkamm	a cockscomb	gaidžio skiauterė	DE
 b2:1058	B2	Haltung	posture • bearing	laikysena • elgesys	DE
 b2:1059	B2	Handelsflotte	a merchant fleet	prekybinis laivynas	DE
-b2:1060	B2	Handelsklasse	a quality grade	prekių kategorija	DE
+b2:1060	B2	Handelsklasse	a quality grade	kokybės klasė	LAB
 b2:1061	B2	Hängebrücke	a suspension bridge	kabamasis tiltas	DE
 b2:1062	B2	Hängsel	a hanging loop	pakabinimo kilpa	DE
 b2:1065	B2	Harn	urine	šlapimas	DE
@@ -6641,7 +6641,7 @@ b2:1066	B2	Harsch	a snow crust	sniego pluta • suledėjęs sniegas	DE
 b2:1067	B2	härten	harden	grūdinti	DE
 b2:1068	B2	hartnäckig	persistent	atkaklus	LAB
 b2:1069	B2	Haube	a bonnet	kepurėlė • gaubtas	DE
-b2:1070	B2	Haushaltung	housekeeping	namų ūkis	DE
+b2:1070	B2	Haushaltung	housekeeping	namų ūkio tvarkymas • namų ruoša	LAB
 b2:1071	B2	Hausherr	a head of the household	šeimininkas • šeimos galva	DE
 b2:1072	B2	Hausrat	household goods	namų apyvokos daiktai	DE
 b2:1073	B2	Hautjucken	itchy skin	odos niežėjimas	DE
@@ -6650,7 +6650,7 @@ b2:1075	B2	hauteng	skintight	prigludęs • aptemptas	DE
 b2:1076	B2	Heck	a stern	laivagalis	DE
 b2:1077	B2	Heckklappe	a tailgate	automobilio bagažinės dangtis	DE
 b2:1078	B2	Heilige	a saint	šventasis	DE
-b2:1079	B2	Heiligtum	a shrine	šventovė • šventumas	DE
+b2:1079	B2	Heiligtum	a shrine	šventovė • šventa vieta	LAB
 b2:1080	B2	Heilkunde	medical science	medicinos mokslas • medicina	LAB
 b2:1081	B2	Heilquelle	a medicinal spring	gydomasis šaltinis	DE
 b2:1083	B2	Heilpraktiker	an alternative practitioner	gydūnas • liaudies gydytojas	DE
@@ -6765,7 +6765,7 @@ b2:1197	B2	Korps	a corps	korpusas (karinis, diplomatinis)	LAB
 b2:1199	B2	korrupt	corrupt	korumpuotas • paperkamas	DE
 b2:1200	B2	Kosmonaut	a cosmonaut	kosmonautas	DE
 b2:1201	B2	Krebs	a cancer • a crayfish	vėžys	DE
-b2:1202	B2	Kriegszustand	a state of war	karo padėtis	DE
+b2:1202	B2	Kriegszustand	a state of war	karo būklė • karo padėtis	LAB
 b2:1203	B2	Lähmung	paralysis	paralyžius	DE
 b2:1204	B2	Laie	a layperson	nespecialistas • neprofesionalas	LAB
 b2:1205	B2	Laienkunst	amateur art	meninė mėgėjų veikla	DE
@@ -6928,7 +6928,7 @@ b2:1367	B2	Nebenprodukt	a by-product	šalutinis produktas	DE
 b2:1368	B2	Nenner	a denominator	vardiklis	DE
 b2:1369	B2	Nervenarzt	a neurologist	gydytojas neurologas	DE
 b2:1370	B2	Nesselfieber	hives • nettle rash	dilgėlinė	DE
-b2:1371	B2	Neuauflage	a new edition • a revised edition	pakartotinis leidimas • pataisytas leidimas	DE
+b2:1371	B2	Neuauflage	a new edition • a revised edition	naujas leidimas • pataisytas leidimas	LAB
 b2:1372	B2	neuerdings	lately	pastaruoju metu	LAB
 b2:1373	B2	Neuerer	an innovator	novatorius	DE
 b2:1374	B2	Neuerscheinung	a new publication • a new release	naujas leidinys • naujiena	LAB
@@ -7004,7 +7004,7 @@ b2:1447	B2	Philosophie	philosophy	filosofija	DE
 b2:1448	B2	Pieper	a pager	peidžeris	DE
 b2:1449	B2	pikiert	offended • indignant	įsižeidęs • įskaudintas • pasipiktinęs	DE
 b2:1450	B2	Pilotfilm	a pilot film	serialo įžanginis filmas	DE
-b2:1451	B2	Pilotprojekt	a pilot project	bandomasis projektas • pilotinis projektas	DE
+b2:1451	B2	Pilotprojekt	a pilot project	bandomasis projektas	LAB
 b2:1452	B2	Pilotsendung	a pilot episode	serijos įžanginė laida	DE
 b2:1453	B2	Pilotstudie	a pilot study	bandomasis tyrimas	LAB
 b2:1454	B2	Plädoyer	a closing speech	baigiamoji kalba (teisme)	LAB
@@ -7102,7 +7102,7 @@ b2:1557	B2	Schalldämmung	sound insulation	garso izoliacija • triukšmo slopin
 b2:1558	B2	Schalldämpfer	a silencer	duslintuvas • garso slopintuvas	DE
 b2:1559	B2	Schallmauer	a sound barrier	garso barjeras	DE
 b2:1560	B2	schalldicht	soundproof	garsui nelaidus • garsoizoliacinis	DE
-b2:1561	B2	scharfsichtig	sharp-eyed • observant	aštriai stebintis • pastabus	DE
+b2:1561	B2	scharfsichtig	sharp-eyed • observant	akylas • pastabus	LAB
 b2:1562	B2	scharfsinnig	astute • sharp-witted	įžvalgus • aštraus proto	LAB
 b2:1563	B2	Schattierung	a shade • a nuance	atspalvis • niuansas	LAB
 b2:1564	B2	schaudern	shudder	šiurpti • drebėti	DE
@@ -7354,7 +7354,7 @@ b2:1845	B2	Unterstellung	an insinuation	insinuacija • užuomina	LAB
 b2:1846	B2	Untertan	a subject	pavaldinys	DE
 b2:1847	B2	untertauchen	submerge	panirti • palįsti po vandeniu • panardinti	DE
 b2:1848	B2	unterweisen	instruct	apmokyti • pamokyti • instruktuoti	DE
-b2:1849	B2	unterwerfen	subdue	pajungti • paklusdinti	DE
+b2:1849	B2	unterwerfen	subdue	pajungti • priversti paklusti	LAB
 b2:1850	B2	sich unterwerfen	submit	paklusti • pasiduoti	DE
 b2:1851	B2	untragbar	intolerable	nepriimtinas • nepakenčiamas	DE
 b2:1852	B2	unüberlegt	rash	neapdairus • lengvabūdiškas	DE
@@ -7442,7 +7442,7 @@ b2:1946	B2	Verstorbene	deceased	velionis • mirusysis	DE
 b2:1947	B2	Versuchung	a temptation	pagunda • gundymas	DE
 b2:1948	B2	vertagen	adjourn	atidėti • pertraukti (posėdį)	LAB
 b2:1949	B2	vertiefen	deepen	pagilinti	DE
-b2:1950	B2	Vertretung	substitution • representation	pavadavimas • atstovybė • atstovavimas	DE
+b2:1950	B2	Vertretung	substitution • representation	pavadavimas • atstovavimas	LAB
 b2:1951	B2	verwalten	administer	valdyti	DE
 b2:1952	B2	verwandeln	transform	paversti • pertvarkyti	DE
 b2:1954	B2	verweilen	linger	užsibūti • lūkuriuoti	LAB
@@ -7504,7 +7504,7 @@ b2:2023	B2	wahren	preserve	išsaugoti	DE
 b2:2024	B2	wahrnehmen	perceive	suvokti • pastebėti	DE
 b2:2025	B2	Waisenheim	an orphanage	našlaičių prieglauda	DE
 b2:2026	B2	Wall	an embankment	pylimas • sankasa	DE
-b2:2027	B2	wankelmütig	fickle • indecisive	svyruojantis	DE
+b2:2027	B2	wankelmütig	fickle • indecisive	nepastovus • neryžtingas	LAB
 b2:2028	B2	wanken	sway	svyruoti • svirduliuoti	DE
 b2:2029	B2	Warenausgabe	a collection point	prekių atsiėmimo vieta	LAB
 b2:2030	B2	Warnanlage	a warning system	įspėjimo sistema	LAB
@@ -7518,7 +7518,7 @@ b2:2037	B2	Wegstrecke	a stretch of road	kelio atkarpa • ruožas	DE
 b2:2038	B2	Wegwerfware	a disposable item	vienkartinio naudojimo daiktas	DE
 b2:2039	B2	Wehe	a drift	kopa • pusnis	DE
 b2:2041	B2	Wehrpflicht	conscription	karo prievolė	DE
-b2:2043	B2	Weinbau	wine-growing	vynininkystė	DE
+b2:2043	B2	Weinbau	wine-growing	vynuogininkystė • vynininkystė	LAB
 b2:2044	B2	Weise	a wise man • a sage	išminčius	DE
 b2:2045	B2	weitsichtig	long-sighted • far-sighted	toliaregis • įžvalgus	LAB
 b2:2046	B2	Welpe	a puppy	šuniukas	DE
@@ -7764,7 +7764,7 @@ b2:2353	B2	Chinese	a Chinese	kinas	DE
 b2:2354	B2	aushalten	endure	ištverti	DE
 b2:2355	B2	wegwerfen	throw away	išmesti	DE
 b2:2356	B2	Clown	a clown	klounas	DE
-b2:2359	B2	krass	stark	žiaurus	DE
+b2:2359	B2	krass	stark	ryškus (apie kontrastą)	LAB
 b2:2360	B2	Kommissar	a commissioner	komisaras	DE
 b2:2361	B2	Phase	a phase	fazė	DE
 b2:2363	B2	wovor	of what	ko	DE
@@ -7941,7 +7941,7 @@ b2:2578	B2	komplex	complex	sudėtingas	DE
 b2:2579	B2	kommunizieren	communicate	bendrauti	DE
 b2:2580	B2	rumlaufen	walk around	vaikštinėti	LAB
 b2:2581	B2	Orden	a decoration	ordinas	DE
-b2:2582	B2	Reichweite	reach	veikimo nuotolis	DE
+b2:2582	B2	Reichweite	reach	pasiekiamumas • veikimo nuotolis	LAB
 b2:2583	B2	Statue	a statue	statula	DE
 b2:2584	B2	Bock	a billy goat	ožys	DE
 b2:2585	B2	Kater	a tomcat	katinas	DE
@@ -8378,7 +8378,7 @@ c1:236	C1	Betriebskosten	operating costs	įmonės eksploatavimo išlaidos • ga
 c1:237	C1	Betriebssystem	an operating system	operacinė sistema	DE
 c1:238	C1	bevollmächtigen	empower	įgalioti • suteikti įgaliojimą	DE
 c1:239	C1	bevorstehend	forthcoming	būsimasis • kitas	DE
-c1:241	C1	Beweismaterial	physical evidence	materialiniai įrodymai	DE
+c1:241	C1	Beweismaterial	physical evidence	daiktiniai įrodymai	LAB
 c1:243	C1	Bezugsperson	a contact person • an attachment figure	kontaktinis asmuo • artimiausias žmogus	DE
 c1:244	C1	Bildhauerkunst	sculpture	skulptūra	DE
 c1:245	C1	Bilanz	a balance sheet	balansas	DE
@@ -8411,7 +8411,7 @@ c1:271	C1	diplomatisch	diplomatic	diplomatinis	DE
 c1:272	C1	Dirigentenstab	a conductor's baton	dirigento lazdelė	DE
 c1:273	C1	Diskettenlaufwerk	a floppy disk drive	diskelių įrenginys	DE
 c1:274	C1	disqualifizieren	disqualify	diskvalifikuoti	DE
-c1:275	C1	Durchfuhrverbot	a transit ban	pravažiavimo draudimas	DE
+c1:275	C1	Durchfuhrverbot	a transit ban	tranzito draudimas	LAB
 c1:276	C1	Durchgangsverkehr	through traffic	tranzitinis eismas	DE
 c1:277	C1	ehrenhaft	respectable	garbingas • gerbiamas • pagarbos vertas	DE
 c1:279	C1	eingeschrieben	registered	registruotas • įregistruotas	LAB
@@ -8441,7 +8441,7 @@ c1:306	C1	Erntearbeiten	harvesting	derliaus nuėmimo darbai	DE
 c1:307	C1	Ersatzspieler	a substitute • a reserve player	atsarginis žaidėjas	LAB
 c1:308	C1	Erstaufführung	a premiere	spektaklio premjera • filmo premjera	DE
 c1:309	C1	festgesetzt	fixed	nustatytas • paskirtas	DE
-c1:310	C1	feuergefährlich	flammable	degus • gaisrui pavojingas	DE
+c1:310	C1	feuergefährlich	flammable	degus	LAB
 c1:311	C1	Feuerversicherung	fire insurance	draudimas nuo gaisro	DE
 c1:312	C1	Feuerwerkskörper	a firework	fejerverkas • fejerverko raketa	LAB
 c1:313	C1	Fleckenentferner	a stain remover	dėmių valiklis	DE
@@ -8548,7 +8548,7 @@ c1:422	C1	Machtübernahme	an assumption of power	valdžios perėmimas	DE
 c1:423	C1	Magnetstreifen	a magnetic strip	magnetinė juostelė	DE
 c1:424	C1	Marschflugkörper	a cruise missile	sparnuotoji raketa • kruizinė raketa	DE
 c1:425	C1	Massenherstellung	mass production	masinė gamyba	DE
-c1:426	C1	materialistisch	materialistic	materialistinis	DE
+c1:426	C1	materialistisch	materialistic	materialistiškas	LAB
 c1:427	C1	Meineid	perjury	sąmoningai melagingas parodymas teisme	DE
 c1:428	C1	menschenfeindlich	misanthropic	priešiškas žmonėms	DE
 c1:429	C1	militärpflichtig	subject to conscription	šaukiamas į karo tarnybą	DE
@@ -8670,7 +8670,7 @@ c1:553	C1	Wetterleuchten	sheet lightning	amalas • tolimas žaibavimas	DE
 c1:555	C1	wiederherstellen	restore	atnaujinti • restauruoti	DE
 c1:556	C1	zusammenfallen	collapse • coincide	sugriūti • sutapti	DE
 c1:557	C1	zusammenstellen	compile	sudaryti	DE
-c1:558	C1	Zuschlag	a surcharge • a supplement	priedas • antkainis	DE
+c1:558	C1	Zuschlag	a surcharge • a supplement	priemoka • priedas	LAB
 c1:559	C1	beziehen auf	relate to	susieti su • būti susijusiam su	LAB
 c1:561	C1	unterstellen	insinuate	užsiminti (apie ką nors bloga) • duoti suprasti	LAB
 c1:564	C1	aufrechterhalten	maintain	išlaikyti • palaikyti	DE
@@ -8702,7 +8702,7 @@ c2:23	C2	Bequemlichkeit	convenience	patogumas	DE
 c2:25	C2	Berufsausbildung	vocational training	profesinis mokymas	DE
 c2:26	C2	Tintenstrahldrucker	an inkjet printer	rašalinis spausdintuvas	DE
 c2:27	C2	Gewichtseinheit	a unit of weight	svorio matavimo vienetas	DE
-c2:29	C2	entgegenkommen	come to meet • accommodate	eiti priešais • nusileisti • padaryti nuolaidų	DE
+c2:29	C2	entgegenkommen	come to meet • accommodate	eiti pasitikti • nusileisti • padaryti nuolaidų	LAB
 c2:30	C2	Gebrauchtwagen	a second-hand car	naudotas automobilis	DE
 c2:32	C2	Gehaltsabrechnung	a payslip	atlyginimo lapelis	LAB
 c2:33	C2	Gehaltserhöhung	a salary increase	atlyginimo padidinimas	DE
@@ -8716,7 +8716,7 @@ c2:40	C2	Gleichheitszeichen	an equals sign	lygybės ženklas	DE
 c2:41	C2	Inhaltsverzeichnis	a table of contents	turinys	DE
 c2:42	C2	Streichinstrument	a string instrument	styginis instrumentas	LAB
 c2:43	C2	Kassettenrecorder	a cassette recorder	kasetinis magnetofonas	DE
-c2:44	C2	Katastrophendienst	a disaster relief service	katastrofų tarnyba	DE
+c2:44	C2	Katastrophendienst	a disaster relief service	pagalbos nelaimės atveju tarnyba	LAB
 c2:45	C2	Kostenerstattung	reimbursement of expenses	išlaidų kompensavimas	DE
 c2:46	C2	Kostensteigerung	a cost increase	išlaidų padidėjimas	LAB
 c2:47	C2	Krankenversicherung	health insurance	sveikatos draudimas	LAB
@@ -8766,7 +8766,7 @@ c2:98	C2	Sittlichkeitsdelikt	an offence against public morals	dorovės normų pa
 c2:99	C2	Rauschgiftdezernat	a drug squad	narkotikų kontrolės padalinys	DE
 c2:100	C2	Dialektik	dialectics	dialektika	DE
 c2:101	C2	Bereitschaftsdienst	an on-call service	budėjimo tarnyba	DE
-c2:102	C2	Durchfuhrerlaubnis	a transit permit	pravažiavimo leidimas	DE
+c2:102	C2	Durchfuhrerlaubnis	a transit permit	tranzito leidimas	LAB
 c2:103	C2	durchkreuzen	cross out • foil	perbraukti • sužlugdyti (planą)	LAB
 c2:104	C2	Durchschnittsalter	an average age	vidutinis amžius	DE
 c2:105	C2	Durchschnittsverdienst	average earnings	vidutinis uždarbis	DE
@@ -8786,7 +8786,7 @@ c2:119	C2	Fallschirmspringen	parachuting	šokimas su parašiutu	DE
 c2:120	C2	Friedensbedingungen	peace terms	taikos sąlygos	DE
 c2:121	C2	Friedensverhandlungen	peace talks	taikos derybos	DE
 c2:122	C2	Führereigenschaften	leadership qualities	lyderio savybės	DE
-c2:123	C2	Führerpersönlichkeit	a natural leader	lyderio asmenybė	DE
+c2:123	C2	Führerpersönlichkeit	a natural leader	įgimtas lyderis	LAB
 c2:124	C2	Fußballweltmeisterschaft	a football World Cup	pasaulio futbolo čempionatas	DE
 c2:125	C2	Geburtenkontrolle	birth control	gimstamumo kontrolė	DE
 c2:126	C2	Gedächtnisschwäche	a poor memory	prasta atmintis	DE

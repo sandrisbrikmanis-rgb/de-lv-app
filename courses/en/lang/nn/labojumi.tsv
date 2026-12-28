@@ -38,10 +38,18 @@ a1:676	for mykje • for mange	R	trūka too many; vardi.tsv (mykje, mange)
 a1:691	mat	N	«måltid» = maltīte (meal); vardi.tsv
 a1:700	éin gong • ein gong	P	atšķirt no b1:710 (reiz senāk); vienreiz = éin gong; vardi.tsv
 a1:702	dra • reise • fly av garde	P	depart ir arī ar vilcienu un autobusu; vardi.tsv
+a1:703	krysse av	F	nenoteiksme ar -e visā kursā
 a1:707	tur • utflukt	P	trip = tur; vardi.tsv
+a1:708	fylle ut	F	nenoteiksme ar -e visā kursā
 a1:710	informasjon • opplysning	A	galvenais vārds ir informasjon; vardi.tsv
 a1:711	i utlandet • til utlandet	P	abroad ir adverbs; vardi.tsv
+a1:717	stave	F	nenoteiksme ar -e visā kursā
+a1:726	dusje	F	nenoteiksme ar -e visā kursā
+a1:729	handle	F	nenoteiksme ar -e visā kursā
+a1:756	vilje gjerne	F	nenoteiksme ar -e visā kursā
 a1:759	dokument • papir	P	papers te ir dokumenti; vardi.tsv
+a1:778	betale	F	nenoteiksme ar -e visā kursā
+a1:780	overføre	F	nenoteiksme ar -e visā kursā
 a2:1	eventyr (spennande oppleving)	N	«affære» = mīlas dēka (affair); «eventyr» ir arī pasaka; vardi.tsv
 a2:5	levere inn • overlevere	P	«gi bort» = atdāvināt; hand over = overlevere; vardi.tsv
 a2:13	låse	N	«avslutte», «fullføre» = pabeigt, ne lock; vardi.tsv
@@ -53,10 +61,12 @@ a2:57	melde seg på • registrere seg	P	sign up = pieteikties pašam; vardi.tsv
 a2:67	slitsam • trøyttande	N	«krevjande» = prasīgs (demanding); Vikiv.
 a2:74	annonse • reklame	N	«kunngjering», «melding» = paziņojums; vardi.tsv
 a2:82	sinne • vreide	N	«irritasjon» = aizkaitinājums, ne anger; Vikiv.
+a2:93	Oskepott	2S	Nynorskordboka forma ir «oskepott» (kā «oske» rindā a2:92; tā arī kursa teikumā); «Askepott» ir tikai Vikiv.; vardi.tsv
 a2:109	oppå kvarandre	P	viens uz otra (sakrauts); Vikiv.
 a2:112	tolke • tyde	P	interpret = tolke; «oppfatte», «forstå» = uztvert, saprast; vardi.tsv
 a2:118	løfte • ta vare på	P	lift = løfte; «oppheve» = atcelt; vardi.tsv
 a2:126	lade	N	charge te ir uzlādēt bateriju; «laste» = kraut kravu
+a2:131	oppmuntre	2S	encourage = oppmuntre; «muntre opp» = uzlabot garastāvokli (cheer up, a2:119); vardi.tsv
 a2:132	opptak • innlegging	N	«bilete» = attēls, ne recording
 a2:139	rope opp • opne (data)	N	«oppmode» = aicināt (vācu auffordern); call up = atvērt datus
 a2:144	pålegg (til å smørje på brød)	P	«pålegg» ir arī siers un desa; spread tikai ziežams; vardi.tsv (smørje på)
@@ -67,7 +77,9 @@ a2:160	stråle ut	N	«kringkaste» = raidīt (broadcast), ne radiate
 a2:193	band • snor	P	string = snor; «tape» = līmlente; vardi.tsv
 a2:210	følgje • ta omsyn til	P	observe te ir ievērot (noteikumus); «legge merke til» = pamanīt; vardi.tsv
 a2:211	krus	N	«beger» = kauss, glāze bez osas; vardi.tsv
+a2:212	tyding • meining	2S	«betydning» Nynorskordboka nav apstiprināts (Vikiv. to min kā «meining» sinonīmu, tāpēc var arī atstāt); drošāk «meining»; vardi.tsv (tyding, meining)
 a2:221	behalde	N	«hugse» = atcerēties, ne keep
+a2:228	bjeffe • gøy	2D	nynorskā «gjø» = barot, nobarot; riet = bjeffe, gøy; vardi.tsv (bjeffe), Vikiv. (gjø, gøy)
 a2:261	blikk	N	«utsikt» = skats pa logu (view); Vikiv.
 a2:276	låne (av nokon)	N	«låne ut» = aizdot (lend); «låne» viens pats ir divnozīmīgs
 a2:286	graut	N	«mos» = biezenis, ne porridge
@@ -79,6 +91,7 @@ a2:330	til det	N	«i tillegg» = turklāt; te for that purpose
 a2:346	likevel • men	N	«jo» = taču (vācu doch), ne however
 a2:363	mørk	N	«uklar» = neskaidrs, ne dark
 a2:374	det er det same • det spelar inga rolle	P	izteiciens, ne «likegyldig» (vienaldzīgs); Vikiv.
+a2:379	hast • hastverk	2S	«travelheit» = aizņemtība (travel = busy), ne steiga; hurry = hastverk; Vikiv. (hastverk)
 a2:384	nokre • nokre få	P	„få” = maz, nevis „a few” (nokre få); saskan ar CITUR; Nynorskordboka (vardi.tsv)
 a2:385	shopping • det å handle	N!	„kjøp” ir pirkums, „handling” galvenokārt = rīcība; iepirkšanās kā nodarbe; shopping: tikai rakstība nn_NO
 a2:389	pakke inn • vikle inn	A	„pakke ned” = sakravāt, nevis ietīt; vikle: vardi.tsv
@@ -99,6 +112,7 @@ a2:594	vatne	N	„helle” = liet, nevis laistīt
 a2:622	pause (mellom omgangane) • halvtid	P	„omgang” = puslaiks, te pārtraukums; Vikivārdnīca half-time = pause, halvtid
 a2:625	stopp!	P	izsauksmes vārds; atšķirt no b2:2195 „a stop” (stopp)
 a2:631	henge • henge opp	P	karāties un pakārt (priekšmetu); atšķirt no b2:1092 (sodīt pakarot); vardi.tsv
+a2:632	manual	2S	„hantel” nav ne nn_NO rakstībā, ne Vikivārdnīcā, nevar apstiprināt; manual apstiprināts
 a2:647	heim • herberge	R	trūka „shelter” (patversme); „bustad” = dzīvesvieta; Vikivārdnīca herberge = shelter
 a2:649	oppvarming • varmeanlegg	P	„varmeomn” = viens sildītājs, te apkures sistēma; vardi.tsv varmeanlegg
 a2:650	lys • klar	R	trūka „bright”; atšķirt no a1:372 „lys” (gaisma); vardi.tsv klar = bright
@@ -127,9 +141,12 @@ a2:984	neste	N	„nærmaste” = tuvākais
 a2:994	matvare • næringsmiddel	F	vienskaitlis: a foodstuff; vardi.tsv matvare
 a2:1005	nett • garn	N	„nettverk” = (datoru) tīkls, tas te nav domāts; vardi.tsv garn = zvejas tīkls
 a2:1023	på eit blunk • på ein augeblink	F	augeblink ir vīriešu dzimtē; vardi.tsv
+a2:1051	emballasje • innpakning	2S	„pakke” = paka, paciņa (jau a2:1049, a2:1052), nevis iepakojums; packaging = emballasje; vardi.tsv + Vikivārdnīca; „innpakning” apstiprina tikai nn_NO rakstība, nozīme vārdnīcā nav (drošāk var atstāt tikai „emballasje”)
+a2:1091	plate • helle	2S	„a slab” = plakans akmens gabals (NOZĪME: flat stone piece), „plate” to sedz vāji; helle = flat stone; Vikivārdnīca (NN)
 a2:1113	reinhaldar • vaskehjelp	P	„vaskedame” tikai par sievieti; vardi.tsv cleaner = reinhaldar
 a2:1129	rom • plass	P	„lokale” = telpas (uzņēmumam); space = arī vieta; vardi.tsv plass
 a2:1147	reisehandbok • reiseguide	N!	„guide” = arī gids (cilvēks); reisehandbok vardi.tsv neapstiprināts saliktenis
+a2:1171	sparkesykkel • skuter	2S	NOZĪME min arī motorolleri, „sparkesykkel” ir tikai skrejritenis; skuter = scooter; Vikivārdnīca (NN), nn_NO rakstībā ir
 a2:1177	fred og ro	P	peace and quiet; Vikivārdnīca
 a2:1232	slede	N	„kjelke” = mazās ragaviņas; vardi.tsv slede
 a2:1254	skuld	N	„gjeld” = parāds
@@ -166,15 +183,27 @@ a2:1612	legge på seg • gå opp i vekt	P!	„auke” viens pats = palielināti
 a2:1634	over • ovanfor • tvers over	P	„om” ir vāciskā über nozīme; trūka above un across; vardi.tsv, Vikivārdnīca
 a2:1639	som • enn	R	trūka than; vardi.tsv
 a2:1644	bruke (pengar)	P	nauda, ne laiks: citādi sakrīt ar a2:1511; vardi.tsv
+a2:1646	pakke ut	F	nenoteiksme ar -e visā kursā
 a2:1651	drive med hobbyarbeid	P!	„snikra” = galdniekot; hobbyarbeid vardi.tsv neapstiprināts
+a2:1654	avslutte	F	nenoteiksme ar -e visā kursā
+a2:1657	bestille	F	nenoteiksme ar -e visā kursā
+a2:1658	chatte	F	nenoteiksme ar -e visā kursā
+a2:1661	diskutere	F	nenoteiksme ar -e visā kursā
+a2:1670	fotografere	F	nenoteiksme ar -e visā kursā
 a2:1674	lommebok • pengepung	R	trūka purse; Vikivārdnīca
 a2:1679	kunnskap	F	lietvārds vienskaitlī; vardi.tsv
+a2:1681	kontrollere	F	nenoteiksme ar -e visā kursā
 a2:1684	krimfilm	P!	„krim” ir žanrs, vajag filmu
+a2:1700	planleggje	F	nenoteiksme ar -e visā kursā
+a2:1710	pusse opp	F	nenoteiksme ar -e visā kursā
 a2:1711	oppskrift • resept	R	trūka ārsta receptes; vardi.tsv
+a2:1719	sprek • sporty	2S	ŠAUBA: „sporty” viens pats vairāk ir stils vai izskats; nozīmei „labs sportā, trenēts” der „sprek”; vardi.tsv (sprek = sportisks, vesels; Vikiv.: agile, sporty)
 a2:1722	stjerne (kjendis)	P	slavenība, citādi sakrīt ar a1:577; vardi.tsv
 a2:1725	super • topp	F!	„supert” ir nekatrās dzimtes vai apstākļa forma
+a2:1728	surfe	F	nenoteiksme ar -e visā kursā
 a2:1740	på førehand • før	P	in advance; vardi.tsv (førehand)
 a2:1746	vittig	P	„morosam” = jautrs, ne asprātīgs; Vikivārdnīca
+a2:1752	ønskje	F	nenoteiksme ar -e visā kursā
 a2:1756	blad • magasin • tidsskrift	P	„tidsskrift” viens pats vairāk ir zinātnisks žurnāls; vardi.tsv
 b1:9	spesialtilbod • tilbod	P!	„aksjon” nav veikala piedāvājums; tilbod vardi.tsv
 b1:21	teikn • indikasjon • opplysing	P	„oppgåve” = uzdevums, trūka pazīmes; vardi.tsv, Vikivārdnīca
@@ -199,6 +228,7 @@ b1:125	antaking	N	„mottak” = pieņemšana (saņemšana)
 b1:130	føreslå	N	„stimulere” nav propose; vardi.tsv
 b1:141	notere • skrive opp	P	„skrive til” = rakstīt kādam; vardi.tsv
 b1:145	oppfatning • meining	N	„utsikt” ir skats pa logu, tas ir b1:209
+b1:163	forskotsbetaling • forskot	2S	„depositum” = drošības nauda, ko atdod atpakaļ, nevis cenas pirmā daļa; vardi.tsv (depositum = drošības nauda, deposit)
 b1:174	friidrett	P	vieglatlētika; Vikivārdnīca
 b1:182	væpne • ruste opp	P	trūka galvenā vārda; vardi.tsv
 b1:185	kjøtpålegg	P!	„pålegg” ir jebkas uz maizes, arī siers
@@ -210,6 +240,7 @@ b1:239	transportband	P	„samleband” = montāžas līnija; vardi.tsv
 b1:258	symjebasseng • basseng	N	„bekken” = bļoda, iegurnis; vardi.tsv
 b1:259	behov • krav	P	trūka prasības; vardi.tsv
 b1:320	etsande • bitande • skarp	A!	trūka kodīgs (ķīmiski)
+b1:325	kjennskap	2S	„kjenning” parasti ir pazīstams cilvēks, bet NOZĪME saka: ne persona; Vikivārdnīca: kjenning = someone one knows
 b1:329	oppta • ta (plass, tid)	N	„reservere” = rezervēt; vardi.tsv
 b1:360	fjellbane	N	„taubane” = trošu ceļš, tā nav railway
 b1:370	kjendis	P	„ry” = slava, vajag personu; vardi.tsv
@@ -230,6 +261,7 @@ b1:564	inkludert • medrekna • mellom anna	A	trūka galvenās nozīmes; vardi
 b1:570	dekke bordet	P	„dekke” viens pats = klāt, segt; vardi.tsv (bord)
 b1:659	presserande • som hastar	N	„hastig” = steidzīgs, ātrs; vardi.tsv
 b1:676	finne seg til rette	P	„venne seg til” = pierast pie kaut kā
+b1:688	eitt år gammal • eittårig	2S	„a • b”: „eittårig” vispirms saprot par augu (annual), par bērnu vai dzīvnieku dabiskāk „eitt år gammal”; Vikivārdnīcā eittårig der abām nozīmēm
 b1:696	kategorisere • klassifisere	P!	„plassere • ordne” par plašu; kategorisere Vikivārdnīca
 b1:699	innreie • møblere	P	„ordne” nav furnish; vardi.tsv
 b1:700	innreiing • møblement	N	„institusjon” = iestāde; vardi.tsv
@@ -247,15 +279,20 @@ b1:894	skyte • gi sparken	A	trūka atlaist no darba; vardi.tsv
 b1:927	høgvatn • flod	N	„flaum” = plūdi; Vikivārdnīca (high tide)
 b1:951	sluke	P	„ete” = ēst; vardi.tsv
 b1:956	front	N	„fasade” = ēkas priekšpuse, te militārā fronte
+b1:978	heildags	2S	„heile dagen” ir apstākļa vārdkopa (visu dienu), bet all-day ir īpašības vārds; heildags nn_NO ir, vārdnīcā skaidrojuma nav
+b1:983	gasslighter	2S	rakstība: Nynorskordboka forma ir „lighter” (lighteren), „lightar” nn_NO nav; vardi.tsv (lighter)
 b1:1007	folkemengd • trengsel	P	„trengsel” = drūzmēšanās; vardi.tsv
 b1:1013	sette i fare	N	„truge” = draudēt
 b1:1019	fryseavdeling (i kjøleskap)	N	„frysar” = atsevišķa saldētava; vardi.tsv (kjøleskap)
+b1:1025	for tida • no	2D	„noverande” ir īpašības vārds (= pašreizējais), bet at present ir apstākļa vārds; vardi.tsv (noverande, īpašības vārds)
 b1:1093	utforme • forme	P	design = izstrādāt veidolu, „forme” par vispārīgu; Vikiv. utforme = to design
 b1:1128	jernbanespor • skjener	P	sliežu ceļš; citādi sakrīt ar b1:2709 „spor” (pēdas); Vikiv. jernbanespor, vardi.tsv skjener
 b1:1146	trekol	P	charcoal = kokogles, ne tikai grila ogles; Vikiv. trekol
+b1:1153	grop • hol	2S	domāts caurums zemē (grop, hol: vardi.tsv); „gruve” = raktuve (Vikiv.: a mine), un tā jau ir b1:1877 glosa
 b1:1161	gryn	N	graut = putra, ne putraimi
 b1:1165	gods • herregard	P	estate = lauku īpašums, muiža; „eigedom” ir jebkurš īpašums; vardi.tsv gods, Vikiv. herregard
 b1:1167	gjere godt att • rette opp	A	trūka „izlabot”; rette vardi.tsv
+b1:1170	kjøtpudding	2S	meatloaf = kjøtpudding (Vikiv.); „farsbrød” nav ne vārdnīcā, ne nn_NO rakstībā
 b1:1181	utesko	P!	outdoor shoe = ielas kurpe, lågsko = zema kurpe; vārdnīcā nav, nn_NO rakstībā nav
 b1:1189	vêr (hannsau)	P	gjeldvêr = kastrēts auns; iekavas, jo vêr ir arī laikapstākļi; vardi.tsv
 b1:1213	trappeoppgang	N	gang un entré = gaitenis, ne kāpņu telpa; Vikiv. stairwell
@@ -299,6 +336,7 @@ b1:1707	lyttar • tilhøyrar	N	telefonrøyr = klausule; vardi.tsv
 b1:1747	lære • læretid	R!	lærdom = zināšanas; apprenticeship = mācības pie meistara; læretid tikai nn_NO rakstībā
 b1:1806	hol • mellomrom • tomrom	A	trūka „atstarpe”; vardi.tsv
 b1:1815	magi • trolldom	A	DUBL; vardi.tsv, Vikiv.
+b1:1818	første mai	2S	May Day = pati diena (1. maija svētki), „maifeiring” = svinēšana; „første mai” rakstība nn_NO ir, vārdnīcas šķirkļa nav
 b1:1851	matt • glanslaus	P!	svak = vājš; dull = bez spīduma; tikai nn_NO rakstībā
 b1:1852	snute • mule	P	kjeft = mute, rīkle; Vikiv. snute = snout
 b1:1858	gjenteken	F	fleire gonger ir apstākļa vārds, vajag īpašības vārdu
@@ -311,6 +349,7 @@ b1:1971	ha ein tendens til • vere tilbøyeleg til	P	helle = sasvērties; vardi
 b1:1972	tilbøyelegheit • tendens	P	helling = slīpums; vardi.tsv
 b1:1990	Nordpolen	F	vietvārds ar lielo burtu un noteikto galotni; vardi.tsv teikums
 b1:1998	edru	N	fastande = tukšā dūšā
+b1:2004	heimlaus person	2S	angļu ierakstā lietvārds (cilvēks); „heimlaus” vardi.tsv un Vikiv. ir īpašības vārds; tāpat kā b1:1783 „keivhendt person”
 b1:2013	øyde • trist • tom	R	trūka dreary = drūms; vardi.tsv trist
 b1:2027	olympiske leikar • OL	P	olympiade = olimpiāde (arī skolēnu, šaha); Vikiv. OL
 b1:2041	orientere seg	N	orientere = informēt kādu
@@ -343,12 +382,16 @@ b1:2395	fald • kant	P!	søm = šuve, ne vīle; fald vārdnīcā tikai rakstīb
 b1:2396	falde • kante	P!	sømme = vispār šūt; falde MŪSU VĀRDOS, bet nozīme nav salīdzināta
 b1:2406	gjalle • ljome	P	lyde = tikai „skanēt”; Vikiv. ljome = reverberate
 b1:2428	skjegle • myse	P	trūkst „samiegt acis”; MŪSU VĀRDS myse = squint
+b1:2429	skjene	2S	MŪSU VĀRDOS (Nynorskordboka) sliede = skjene; „skinne” ir tikai rakstības vārdnīcā, izskatās pēc bokmål formas
+b1:2434	siv • takrøyr	2S	siv Vikiv. = rush (doņi); reed = takrøyr (Vikiv. common reed)
 b1:2438	banneord • skjellsord	P	swear word = lamuvārds, rupjš vārds; skjellsord = apvainojums; MŪSU VĀRDS banneord
 b1:2448	balltre • racket	P	kølle = golfa nūja, vāle; MŪSU VĀRDS balltre = bat
 b1:2464	oppbevaringsboks • låsbart skap	P	locker nav tikai bagāžai; Vikiv. låsbar, MŪSU VĀRDS skap
 b1:2467	spalte • splitt	R	sprekk = plaisa; Vikiv. splitt = slit, spalte
 b1:2474	smette ut • snike seg ut	P!	trūkst „ārā”; smette, snike vārdnīcā tikai rakstība
+b1:2494	snøstorm • snøfokk	2D	snøfokk = tikai sniega putināšana (drifting or blowing snow); blizzard = snøstorm; Vikiv., MŪSU VĀRDS snøstorm
 b1:2525	ha skulda • vere skuldig	P	vajag darbības vārdu; gjeld = parāds; MŪSU VĀRDI skuld, skuldig
+b1:2535	vernetrekk	2S	vernedeksel = ciets vāks; protective cover / Schutzhülle parasti ir apvalks = trekk; vernetrekk un vernedeksel rakstības vārdnīcā nav, saliktenis pēc atmiņas
 b1:2545	svinge • variere	P	vakle = ļodzīties; MŪSU VĀRDS variere = to vary
 b1:2560	symjing	P	swimming nav tikai sporta veids; MŪSU VĀRDS symjing
 b1:2562	jukse • vere svimmel	P	secība kā angļu vārdam; ljuge = melot; MŪSU VĀRDS jukse
@@ -360,7 +403,7 @@ b1:2691	sportssendingar	F	angļu vārds daudzskaitlī; sportsradio = tikai radio
 b1:2702	mineralvatn med kolsyre	P	trūkst „gāzēts”, sakrita ar b1:3567; MŪSU VĀRDS kolsyre
 b1:2712	brodd	N	pigg = dzelksnis, smaile; Vikiv. brodd = stinger
 b1:2717	fjøs	N	stall = zirgu stallis; MŪSU VĀRDS fjøs = byre
-b1:2736	steintøy • keramikk	P!	fajanse ir šaurāk; steintøy vārdnīcā tikai rakstība, vai tas nav stoneware
+b1:2736	keramikk	2S	steintøy = akmensmasa (stoneware), cieti apdedzināta, nevis earthenware; pēc atmiņas, vārdnīcā tikai rakstība; keramikk MŪSU VĀRDOS
 b1:2746	flyvert • flyvertinne	P	jāsedz vīrietis un sieviete; MŪSU VĀRDS flyvert
 b1:2755	penn • kulepenn	P	blyant = zīmulis; MŪSU VĀRDS penn = pen
 b1:2762	stemning • atmosfære	N	humør = cilvēka garastāvoklis; Vikiv. atmosfære = mood of a place
@@ -378,6 +421,7 @@ b1:2932	trupp • militær eining	R	trūkst karaspēka vienības; ensemble sedz 
 b1:2955	kort oversikt	P	sakrita ar b1:2940 overview; outline = īss pārskats; MŪSU VĀRDS kort
 b1:2965	gjenoppbygging • ombygging	P	rebuilding = uzcelt no jauna; Vikiv. gjenoppbygging = rebuilding
 b1:2971	handtere • behandle	N	omgå = apiet, izvairīties; MŪSU VĀRDI handtere, behandle
+b1:2975	kle om • skifte på	2S	„skifte” viens pats = pārģērbties pašam; vajag pārģērbt citu; pēc atmiņas, savienojums vārdnīcā nav pārbaudāms
 b1:3008	direkte • umiddelbar	R!	trūkst „immediate”; umiddelbar vārdnīcā tikai rakstība
 b1:3042	bandasje • forbund	R	trūkst „association”; Vikiv. forbund = association
 b1:3045	avblomstre • bløme av	P!	visne = vīst; avblomstre vārdnīcā tikai rakstība
@@ -396,52 +440,88 @@ b1:3219	brandy	N	konjakk = tikai konjaks; Vikiv. brandy
 b1:3223	vidd	N	breidd = platums
 b1:3234	snu seg • vende seg til	R	trūkst „turn to” = vērsties pie; MŪSU VĀRDS vende
 b1:3244	vestleg • vest for	R	trūkst „west of”; MŪSU VĀRDS vest
-b1:3359	svinga av	P	svinga = šūpot, pagriezties; turn off = nogriezties no ceļa
+b1:3359	svinge av	F	nenoteiksme ar -e visā kursā
+b1:3362	avtale	F	nenoteiksme ar -e visā kursā
+b1:3365	abonnere	F	nenoteiksme ar -e visā kursā
+b1:3367	vaske opp	F	nenoteiksme ar -e visā kursā
 b1:3370	oppladbart batteri	P!	batteri = jebkura baterija; oppladbar rakstības vārdnīcā nav
 b1:3374	offentleg etat • styresmakt	P	kontor = birojs; MŪSU VĀRDI etat, styresmakt = authority
-b1:3376	anerkjenna • vedkjenna seg	P	godkjenna = apstiprināt, atļaut; MŪSU VĀRDS anerkjenne, Vikiv. vedkjenne = acknowledge
+b1:3376	anerkjenne • vedkjenne seg	F	nenoteiksme ar -e visā kursā
+b1:3378	kunngjere	F	nenoteiksme ar -e visā kursā
+b1:3381	skaffe	F	nenoteiksme ar -e visā kursā
+b1:3382	kople til	F	nenoteiksme ar -e visā kursā
+b1:3383	spenne seg fast	F	nenoteiksme ar -e visā kursā
+b1:3384	vende seg til	F	nenoteiksme ar -e visā kursā
 b1:3389	jobb • stilling	P	arbeidsplass = darba vieta (telpa); MŪSU VĀRDI jobb, stilling
-b1:3392	vakna • vekkja	A	wake up = arī pamodināt; DUBL, MŪSU VĀRDS vekkje
+b1:3392	vakne • vekkje	F	nenoteiksme ar -e visā kursā
+b1:3394	skrive ut	F	nenoteiksme ar -e visā kursā
+b1:3397	verte avlyst	F	nenoteiksme ar -e visā kursā
+b1:3402	strekkje til	F	nenoteiksme ar -e visā kursā
 b1:3404	gi vidare	P	bringe vidare ir bokmål stils; MŪSU VĀRDS gi
+b1:3405	utelukke	F	nenoteiksme ar -e visā kursā
 b1:3407	utanpå • på utsida	P	utanfor = ārpus, blakus; on the outside = no ārpuses; MŪSU VĀRDS utanpå
-b1:3459	kvitta seg med • kasta	P	dispose of = atbrīvoties no; MŪSU VĀRDS kvitte = get rid
+b1:3411	søkje om	F	nenoteiksme ar -e visā kursā
+b1:3429	blogge	F	nenoteiksme ar -e visā kursā
+b1:3444	dekorere	F	nenoteiksme ar -e visā kursā
+b1:3454	setje inn	F	nenoteiksme ar -e visā kursā
+b1:3459	kvitte seg med • kaste	F	nenoteiksme ar -e visā kursā
 b1:3461	avslapping • kvile	A	trūkst „atslābināšanās”; MŪSU VĀRDS avslapping = relaxation
 b1:3463	vera forkjølt	F	angļu darbības vārds, glosā bija īpašības vārds
 b1:3471	farga	P	fargerik = krāsains, košs (colourful); MŪSU VĀRDS farge
 b1:3472	vera fastsett • vera bestemt	P	stå fast = iestrēgt; Vikiv. fastsette = fix, bestemt = fixed, settled
 b1:3476	fysisk form • trening	P	trening = treniņš, fitness = fiziskā forma; MŪSU VĀRDI fysisk, form
 b1:3485	forfallen (til betaling)	P	forfallen viens pats = nolaists, sabrucis
+b1:3487	garantere	F	nenoteiksme ar -e visā kursā
 b1:3490	akkurat likeins • på same måten	P	like = vienlīdz; MŪSU VĀRDS likeins
-b1:3491	godkjenna • gi fullmakt	A	trūkst „pilnvarot”; DUBL, MŪSU VĀRDS fullmakt
-b1:3508	gjera merksam på • peika på	P	visa til = atsaukties uz; MŪSU VĀRDI merksam, peike
+b1:3491	godkjenne • gi fullmakt	F	nenoteiksme ar -e visā kursā
+b1:3508	gjere merksam på • peike på	F	nenoteiksme ar -e visā kursā
+b1:3509	laste opp	F	nenoteiksme ar -e visā kursā
+b1:3515	installere	F	nenoteiksme ar -e visā kursā
 b1:3519	ein eller annan gong	P	ein gong = vienreiz, reiz; MŪSU VĀRDS annan
 b1:3530	klubb (matrett) • komle	P!	klubb sakrīt ar klubu (club); Vikiv. komle = potato dumpling; klubb ēdiena nozīme jāpārbauda
 b1:3531	pub • kneipe	P	MŪSU VĀRDS pub = pub; kneipe ir lētāka dzertuve
+b1:3536	konsumere	F	nenoteiksme ar -e visā kursā
+b1:3540	rette	F	nenoteiksme ar -e visā kursā
 b1:3542	sjuk person	F	sjuk = īpašības vārds; MŪSU VĀRDS person
 b1:3554	påminning • purring	P	purring = tikai par parādu vai kavējumu; Vikiv. påminning = reminder
+b1:3555	sende e-post	F	nenoteiksme ar -e visā kursā
 b1:3559	media • massemedium	F	medium izskatās kā vienskaitlis; Vikiv. massemedium = mass media
 b1:3570	midt på dagen • ved middagstid	P!	lunsjtid = pusdienu pārtraukums; MŪSU VĀRDI midt, middag = noon
 b1:3580	privatundervisning	P!	leksehjelp = palīdzība mājasdarbos; vārdnīcā tikai rakstība, undervisning MŪSU VĀRDOS
 b1:3584	her om dagen	P!	nyleg = nesen vispār; the other day = pirms dažām dienām; savienojums jāpārbauda
 b1:3588	vera til nytte	P	nytta = izmantot (to use); MŪSU VĀRDS nytte
+b1:3590	operere	F	nenoteiksme ar -e visā kursā
 b1:3593	samla sett	P	samla = savākt, kopā; overall = kopumā; MŪSU VĀRDS samla = overall
+b1:3606	presentere	F	nenoteiksme ar -e visā kursā
+b1:3624	kaste ned	F	nenoteiksme ar -e visā kursā
+b1:3630	sminke seg	F	nenoteiksme ar -e visā kursā
+b1:3650	merke	F	nenoteiksme ar -e visā kursā
+b1:3653	støvsuge	F	nenoteiksme ar -e visā kursā
 b1:3659	parkeringsbot	P	„bot” ir jebkurš naudas sods; te par stāvēšanu; vardi.tsv
 b1:3663	kommunal • bymessig	R	trūka „municipal” (pašvaldības); Vikiv. kommunal = municipal
 b1:3664	vanedannande stoff • rusmiddel	P!	„rusmiddel” ir apreibinoša, ne atkarību izraisoša viela; „vanedannande” tikai nn_NO rakstībā
 b1:3667	dagleg rutine • dagsrytme	P	dagsrytme ir diennakts ritms; Vikiv. rutine = routine
-b1:3669	fylla drivstoff • fylla bensin	P	ne tikai benzīns; vardi.tsv drivstoff = fuel
+b1:3669	fylle drivstoff • fylle bensin	F	nenoteiksme ar -e visā kursā
+b1:3682	taste	F	nenoteiksme ar -e visā kursā
 b1:3683	daud person • avliden	F	kails „daud” ir īpašības vārds; vajag lietvārdu; vardi.tsv avliden
 b1:3691	driks • drikkepengar	P	citādi sakrīt ar a2:1735 „tips” (padoms); vardi.tsv driks, Vikiv. sinonīms drikkepengar
+b1:3692	tvitre	F	nenoteiksme ar -e visā kursā
 b1:3699	desto meir	P	kails „desto” ir tikai „jo”; Vikiv. desto, vardi.tsv meir
 b1:3707	gründer • entreprenør	P	næringsdrivande = pašnodarbināts saimnieciskās darbības veicējs; Vikiv. gründer, entreprenør = entrepreneur
 b1:3710	stemnemøte • avtale	P	randiņš; „avtale” viens pats = vienošanās; vardi.tsv stemnemøte = date
+b1:3718	sakne	F	nenoteiksme ar -e visā kursā
 b1:3719	mekling	P!	formidling = nodošana tālāk; strīdā starpniecība ir mekling; tikai nn_NO rakstībā
+b1:3720	forpleie	F	nenoteiksme ar -e visā kursā
+b1:3721	ureine	F	nenoteiksme ar -e visā kursā
 b1:3729	venta • forventa	P!	„truleg” = droši vien (apstākļa vārds); venta: vardi.tsv (due); forventa tikai nn_NO rakstībā
-b1:3740	begynna å verka • tre i kraft	P	„verka” = iedarboties vispār, te sākt iedarboties; vardi.tsv begynne, kraft
+b1:3740	begynne å verke • tre i kraft	F	nenoteiksme ar -e visā kursā
 b1:3748	registrert bustadadresse	P!	bustad = dzīvesvieta (jau b1:3747); te oficiāli reģistrētā adrese; bustadadresse tikai nn_NO rakstībā
 b1:3763	linje (i tekst)	P	citādi sakrīt ar a2:890 „linje” (vilkta līnija); vardi.tsv linje, tekst
+b1:3765	telte	F	nenoteiksme ar -e visā kursā
+b1:3767	øydeleggje	F	nenoteiksme ar -e visā kursā
 b1:3768	attest • sertifikat	A	trūka „apliecība”; Vikiv. attest = certificate
-b1:3788	undersøkja • kontrollera	P	examine = izmeklēt, rūpīgi pārbaudīt; vardi.tsv undersøkje
+b1:3784	telje	F	nenoteiksme ar -e visā kursā
+b1:3788	undersøkje • kontrollere	F	nenoteiksme ar -e visā kursā
 b2:5	motseie • vere i strid med	P	protestere = iebilst, ne runāt pretī; trūka „būt pretrunā”; nn_NO rakstība, frāze no parastiem vārdiem
 b2:9	akt • dokument	R	trūka „document”; „handling” = darbība; vardi.tsv dokument
 b2:17	nemne • sitere	N	„leie” = vadīt, nav cite; vardi.tsv sitere = quote, cite
@@ -453,6 +533,7 @@ b2:35	avvise • avslå	P	ciešamā nozīme aizstāta ar darāmo; vardi.tsv avvi
 b2:36	snakke frå • rå frå	N	„avleie” = novirzīt; rå frå nn_NO rakstība
 b2:41	nedsetjande	N	„negativ”, „avvisande” nav derogatory; Vikiv. nedsetjande = derogatory
 b2:42	sende av garde • ekspedere	P	„ekspedere” ir arī apkalpot; vardi.tsv sende, Vikiv. av garde
+b2:54	dressere	2S	„avrette” kursā ir „sodīt ar nāvi” (vardi.tsv avrette = execute); pie dzīvnieka var pārprast, „dressere” pietiek
 b2:59	hogge av	N	„slå tilbake”, „avslå” ir vācu vārda nozīmes
 b2:61	avskrekke • bråkjøle	N	„skremme” ir tikai nobiedēt; paliek esošie vārdi
 b2:62	avskrift	N	„kopi” nav transcript
@@ -460,6 +541,8 @@ b2:65	omveg • avstikkar • snartur	R	trūka detour = apkārtceļš; vardi.tsv
 b2:69	krasj • styrt	P	„fall” = kritiens; crash = avārija; vardi.tsv krasj, Vikiv. styrt = a crash
 b2:71	rydde bort • slite ut	P	„rive” = nojaukt; clear away = novākt; vardi.tsv rydde
 b2:80	jålete • tilgjord	N!	„innbilsk” = iedomīgs; tilgjord tikai nn_NO rakstībā
+b2:95	utnytte • utbyte	2D	darbības vārds nynorskā ir „utbyte” (utbyter, utbytte, utbytt); „utbytte” ir pagātne vai lietvārds „dividende”; vardi.tsv utbyte = exploit
+b2:96	utbyting • utnytting	2S	saskaņā ar darbības vārdu „utbyte” (b2:95); abas rakstības ir nn_NO, „utbytting” ir tuvāk bokmål
 b2:100	forklaring	N	„opplysning” = informācija
 b2:103	overflatiskheit	P!	„det ytre” = ārpuse, ne paviršība; atvasinājumu vārdnīca nerāda
 b2:105	utsette for • avbryte mellombels	P	„sette ut” ir vācu aussetzen; suspend = uz laiku; vardi.tsv utsette for
@@ -470,6 +553,7 @@ b2:117	utvise • dokumentere	N	„legitimere seg” = uzrādīt dokumentus; pal
 b2:135	miskunnsam • medfølande	R!	trūka „compassionate”; medfølande tikai nn_NO rakstībā
 b2:150	forfremjing • opprykk	N	„transport” ir vācu Beförderung otra nozīme; vardi.tsv forfremjing = promotion
 b2:152	trå etter • ønskje sterkt	N	„krevje” = pieprasīt; Vikiv. trå = yearn, long
+b2:153	ivrig • huga	2S	„begjærleg” nav ne vārdnīcā, ne nn_NO (ir tikai lietvārds „begjær”), nynorskā nav apstiprināms; Vikiv. ivrig = avid, eager, keen; huga = inclined, lysten
 b2:162	tilfeldig • uvesentleg	N!	„i forbifarten”, „forresten” ir apstākļa vārdi; uvesentleg tikai nn_NO rakstībā
 b2:167	vere til stades på • delta på	A	trūka „apmeklēt, piedalīties”; vardi.tsv delta på = attend
 b2:170	eldre • til års	P	elderly ir pieklājīgs vārds, „gammal” nav; vardi.tsv eldre
@@ -491,6 +575,7 @@ b2:248	godta • vere einig i	P	„godkjenne” = oficiāli atļaut, tieši to N
 b2:255	sensor • eksaminator • revisor	P!	trūka „eksaminētājs”; Vikiv. sensor = examiner, revisor = auditor; eksaminator tikai nn_NO rakstībā
 b2:257	visuell • lærerik	P	visual = vizuāls; „dannande” ir vācu bildend; Vikiv. visuell
 b2:264	blende	N	„villeie” = maldināt
+b2:274	lagra blod	2S	„blodkonserve” nav ne vārdnīcā, ne nn_NO, līdzinās vācu Blutkonserve; vardi.tsv lagre = store
 b2:281	mineralressursar • mineralførekomstar	P!	„naturressursar” ir plašāk (arī meži, ūdens); caurskatāms saliktenis mineral+ressurs
 b2:310	pukkel	N	„rygg” = mugura
 b2:311	handtak • bøyel • kleshengar	N	„stigbøyel” = kāpslis; vardi.tsv handtak = handle
@@ -523,6 +608,7 @@ b2:618	fødsel • fritak	P	childbirth ir pirmā nozīme; vardi.tsv fødsel
 b2:625	tenne • begeistre	N	„ta fyr” = aizdegties (bez objekta)
 b2:632	svekkje	N	„avkrefte” = atspēkot
 b2:646	skissere • lage utkast til	A	trūka „draft”; vardi.tsv utkast
+b2:657	betennelse • tenning	2S	secība: angļu ierakstā pirmais ir inflammation (iekaisums), tad ignition
 b2:669	måne • naturleg satellitt	P	„jordsatellitt” ir tikai Zemei un arī mākslīgais (b2:668); vardi.tsv satellitt
 b2:674	fruktbar • givande • produktiv	N	„rik” = bagāts; Vikiv. fruktbar = fruitful
 b2:683	forordning • dekret	N	„ettergjeving” = atlaišana
@@ -532,6 +618,7 @@ b2:695	opning • innviing	N	„kunngjering” = paziņojums
 b2:697	drive utpressing mot	P!	„presse” viens pats = spiest; utpressing tikai nn_NO rakstībā, „utpresse” nav
 b2:721	vise • yte	N	„prove” = pārbaudīt, pierādīt
 b2:738	eksotisk plante • eksotisk dyr	N	exotic (n) nav par cilvēku
+b2:754	aktlaus	2S	„uaktsam” nav ne vārdnīcā, ne nn_NO; „aktlaus” ir nn_NO un pietiek
 b2:768	innfatning • versjon • ordlyd	P	version = versija; „ramme” jau b1:2211; vardi.tsv versjon, Vikiv. ordlyd
 b2:780	lenkjer • fotlenkjer	F	shackles ir daudzskaitlis; vardi.tsv lenkje
 b2:801	hagle	N	„jaktgevær” = jebkurš medību ierocis; Vikiv. hagle = shotgun
@@ -549,9 +636,12 @@ b2:912	ektefelle • ektemake	A	spouse ir abu dzimumu; Vikiv. ektefelle, ektemak
 b2:953	sår • magesår	N	„byll” = augonis; Vikiv. magesår = peptic ulcer
 b2:954	svein	N	„kar” = puisis; Vikiv. svein = journeyman
 b2:976	yrke • handverk	N	„næring” = saimnieciska darbība
+b2:981	grådig • grisk	2S	„begjærleg” nav apstiprināms (sk. b2:153); Vikiv. grisk = avaricious, greedy, sinonīms grådig
+b2:983	maktsjuk	2S	„maktbegjærleg” nav apstiprināms (sk. b2:153); „maktsjuk” ir nn_NO un pietiek
 b2:999	lem (arm eller bein)	N	„medlem” = biedrs, „ledd” = posms; lem ir arī lūka (b2:757); Vikiv. lem = limb
 b2:1047	venlegheit • godleik • kvalitet	A	trūka „laipnība”; vardi.tsv venlegheit = kindness
 b2:1068	iherdig • uthaldande	N	„sta” = stūrgalvīgs; vardi.tsv iherdig = persistent
+b2:1083	naturterapeut • alternativ behandlar	2S	„lege” = ārsts, bet domāts dziednieks bez ārsta izglītības; naturterapeut nav nn_NO (caurskatāms saliktenis)
 b2:1084	statslaus	P	heimlaus = bez mājām; te bez pavalstniecības; Vikiv.
 b2:1085	heimkomst	N	heimreise = mājupceļš, ne atgriešanās; vārds bija TAGAD
 b2:1087	varmekraftverk	P!	kraftvarmeverk = koģenerācijas stacija; nn_NO; jāpārbauda: varmekraftverk
@@ -566,6 +656,7 @@ b2:1105	vekke • framkalle	N	forårsake = būt par cēloni; te jūtas un atmiņ
 b2:1108	veikt hjarte	N	hjartesvikt = sirds mazspēja (b2:1109); vārds bija TAGAD
 b2:1109	hjartesvikt	N	hjartestans = sirds apstāšanās; vārds bija TAGAD
 b2:1110	hets • oppvigling	N!	jag = dzīšanās, steiga; nn_NO; jāpārbauda: oppvigling
+b2:1118	gje seg over til • gje seg hen til	2S	„vie seg” = veltīt sevi (darbam, lietai); te ļauties jūtām, un trūkst „til”; Vikiv. (hen), valodas izjūta
 b2:1120	måte (i så måte) • omsyn	P	aspekts, ne ievērība; mūsu vārds
 b2:1124	unndra skatt • snyte på skatten	P	underslå = piesavināties; Vikiv. + mūsu vārds
 b2:1136	skål • høgtrykk	R!	trūka „anticiklons”; hurrarop = urravas; nn_NO; jāpārbauda: høgtrykk
@@ -577,6 +668,7 @@ b2:1195	konvertere • gjere om	A	pārvērst; mūsu vārds
 b2:1201	kreft • kreps	R	secība kā angļu ierakstā (slimība, tad dzīvnieks); vārds bija TAGAD
 b2:1204	lekmann	N	amatør = amatieris; vārds bija TAGAD
 b2:1207	rullebane	P	landingsbane = tikai nolaišanās josla; Vikiv.
+b2:1219	maske som har rakna	2S	„løpemaske” nav ne nn_NO, ne vārdnīcā; maske = valdziņš (Nynorskordboka, vardi.tsv), rakne ir nn_NO
 b2:1230	likhus	N	gravkapell = kapela kapsētā, mauzolejs; vārds bija TAGAD
 b2:1233	uvøren • uvettig • lettsindig	P!	reckless = pārgalvīgs; uforsiktig par vāju; Vikiv.; jāpārbauda: uvøren
 b2:1234	kronisk sjukdom	P	trūka „hroniska”; Vikiv. + mūsu vārds
@@ -616,6 +708,7 @@ b2:1405	oljeutslepp • oljesøl	P!	oljeureining = piesārņojums; nn_NO; jāpā
 b2:1434	katolsk prest • pater	R	trūka „katoļu priesteris”; mūsu vārds
 b2:1436	vasstand	N	vasstandsmålar = mērierīce; vārds bija TAGAD
 b2:1442	beslaglegge • ta beslag i	P!	ta utlegg i = aprakstīt mantu par parādu; mūsu vārds; jāpārbauda: beslag
+b2:1443	pantesetel • pantekvittering	2S	„pantelapp” parasti = taras (pudeļu) čeks; ķīlu zīme = pantesetel; nn_NO ir pantesetel
 b2:1449	fornærma • støytt • indignert	R!	trūka indignant; nn_NO; jāpārbauda: indignert
 b2:1454	sluttinnlegg • prosedyre	P!	forsvarstale = tikai aizstāvja runa; nn_NO; jāpārbauda: sluttinnlegg
 b2:1459	farse • lystspel	N	spelopp = blēņas; vārds bija TAGAD
@@ -627,6 +720,7 @@ b2:1488	raffinert • forfina • elegant	N	slu = viltīgs; mūsu vārds
 b2:1507	uryddig • uordna	P!	utan reglar = bez noteikumiem; nn_NO; jāpārbauda: uryddig, uordna
 b2:1514	avgangseksamen (i vidaregåande skule) • artium	P!	artium, studenteksamen = novecojis norvēģu eksāmens; mūsu vārds; jāpārbauda: avgangseksamen
 b2:1517	relevant • aktuell	N	viktig = svarīgs; mūsu vārds
+b2:1542	inkjekjønns- • i inkjekjønn	2S	„inkjekjønns” viens pats nav īpašības vārds, tikai salikteņa daļa; nn_NO nav
 b2:1556	skapande verksemd • skapande arbeid	N	virke = darbība vispār; Vikiv. + mūsu vārds
 b2:1562	skarpsindig • kløktig	P!	kvikk, oppvakt = žirgts, attapīgs; te ass prāts; Vikiv.; jāpārbauda: kløktig
 b2:1567	skilje seg	N	skilje viens pats = atdalīt; vārds bija TAGAD
@@ -661,6 +755,7 @@ b2:1774	overskride • overstige	P!	krysse = šķērsot; bryte = pārkāpt; nn_N
 b2:1778	overføre • sende	N	omsette = tulkot, pārdot; vārds bija TAGAD
 b2:1781	kategorisk • bydande	P!	ultimativ = ultimatīvs; te pavēlošs; Vikiv.; jāpārbauda: kategorisk
 b2:1785	tenke gjennom på nytt • tenke nytt	P	pārdomāt no jauna; mūsu vārds
+b2:1790	nærleik • omkrins	2S	omkrins vispirms = aploce, apkārtmērs; vicinity = nærleik (Vikiv.: proximity, vicinity)
 b2:1791	krinse rundt • gå i bane rundt	N!	omringe = ielenkt; mūsu vārds; jāpārbauda: krinse
 b2:1796	omskrive • skrive om	P	skildre = attēlot, aprakstīt; mūsu vārds
 b2:1797	omskulere • omskulere seg	A!	arī pārkvalificēties; Vikiv.; jāpārbauda: omskulere
@@ -679,6 +774,7 @@ b2:1900	vakte seg for • førebygge	P	sargāties no; Vikiv. + mūsu vārds
 b2:1904	arv	N	testamente = dokuments (will); vārds bija TAGAD
 b2:1906	formue • evne	R	trūka ability; mūsu vārds
 b2:1911	tapar • mislukka person	N	fiasko = notikums (b1:1880); mūsu vārds
+b2:1913	mistak • feil	2S	„forsjåing” nav ne nn_NO, ne vārdnīcā; mistak ir nn_NO
 b2:1924	mekle • formidle	N	skaffe = sagādāt; vārds bija TAGAD
 b2:1926	negere • nekte for	P!	seie nei = teikt „nē”; mūsu vārds; jāpārbauda: negere
 b2:1928	skrive ut (medisin) • føreskrive • påby	R	trūka zāļu izrakstīšanas un pavēles; Vikiv. + mūsu vārds
@@ -709,65 +805,182 @@ b2:2113	gå føre seg • utvikle seg	P	gå viens pats = iet; mūsu vārds
 b2:2120	til kva	P	kvifor = kāpēc; te kādam nolūkam; mūsu vārds
 b2:2123	elendig • roten	A	arī sapuvis; mūsu vārds
 b2:2130	gjere grimasar • skjere grimasar	P	forvri = izmežģīt, sagrozīt; Vikiv. + mūsu vārds
+b2:2137	refundere	F	nenoteiksme ar -e visā kursā
+b2:2145	tørke av	F	nenoteiksme ar -e visā kursā
 b2:2154	skjere (greiner) • stusse	P	skjere til = piegriezt; mūsu vārds
 b2:2157	på det • (nokon sin) tur	F	„;” glosā; angļu ierakstā divi vārdi; mūsu vārds
 b2:2158	bortkomen • tapt	P!	pazudis, nav atrodams; nn_NO; jāpārbauda: bortkomen
+b2:2171	snappe	F	nenoteiksme ar -e visā kursā
+b2:2172	gjere mot	F	nenoteiksme ar -e visā kursā
+b2:2173	myrde	F	nenoteiksme ar -e visā kursā
 b2:2174	noko • kva som helst	A	jebkas; mūsu vārds
+b2:2183	stikke av	F	nenoteiksme ar -e visā kursā
 b2:2185	så langt som • i den grad	P	så vidt = arī tik tikko; mūsu vārds
+b2:2187	slappe av	F	nenoteiksme ar -e visā kursā
 b2:2195	stopp • stans	P	apstāšanās; citādi kā a2:625; mūsu vārds
 b2:2212	spå • føreseie	P	sjå føre = paredzēt; predict = pateikt iepriekš; mūsu vārds
+b2:2213	halde fram	F	nenoteiksme ar -e visā kursā
+b2:2214	verte kvitt	F	nenoteiksme ar -e visā kursā
 b2:2216	nokon • kven som helst	A	jebkurš; mūsu vārds
 b2:2217	kva ... på • kva ... av	R	trūka of what; mūsu vārds
 b2:2218	såra	P	sår = jēls, sāpīgs; te ievainots; mūsu vārds
+b2:2219	gjennomsøkje	F	nenoteiksme ar -e visā kursā
 b2:2223	gråte høgt • ule	P	grine = raudāt; trūka gaudot (vilki); mūsu vārds
 b2:2231	dra ut • trekke ut	P	få ut = dabūt ārā; mūsu vārds
 b2:2235	likevel • trass alt	R	jāsedz all the same un after all; mūsu vārds
+b2:2243	velsigne	F	nenoteiksme ar -e visā kursā
+b2:2244	snakke ferdig	F	nenoteiksme ar -e visā kursā
+b2:2248	stikke innom	F	nenoteiksme ar -e visā kursā
+b2:2249	aktivere	F	nenoteiksme ar -e visā kursā
+b2:2250	vekse opp	F	nenoteiksme ar -e visā kursā
+b2:2257	forbanne	F	nenoteiksme ar -e visā kursā
+b2:2270	arrestere	F	nenoteiksme ar -e visā kursā
+b2:2276	skaffe	F	nenoteiksme ar -e visā kursā
 b2:2279	eigedel • eigedom	A!	viena manta = eigedel; nn_NO; jāpārbauda: eigedel
 b2:2283	gå til handling • gripe inn	P	gå fram = rīkoties (veids), iet uz priekšu; mūsu vārds
+b2:2284	trygle	F	nenoteiksme ar -e visā kursā
+b2:2287	ruinere	F	nenoteiksme ar -e visā kursā
+b2:2290	kontakte	F	nenoteiksme ar -e visā kursā
 b2:2291	gut • ung kar	P	kar viens pats = vīrietis; mūsu vārds
 b2:2295	knuse • gå i tusen bitar	P	sašķīst daudzos gabalos; gå i stykke = saplīst, sabojāties; mūsu vārds
 b2:2299	tape • bli slått	A	tikt uzvarētam; mūsu vārds
+b2:2306	byrje	F	nenoteiksme ar -e visā kursā
+b2:2312	heilt sikkert	2S	„sikkert” viens pats bieži = droši vien (vardi.tsv: must); te „bez šaubām”; Vikiv.: certainly / probably
+b2:2313	flytte	F	nenoteiksme ar -e visā kursā
 b2:2315	lærdom • lærepenge	P!	leksjon = mācību stunda; te gūta mācība; mūsu vārds; jāpārbauda: lærdom
+b2:2323	tisse	F	nenoteiksme ar -e visā kursā
+b2:2330	samarbeide	F	nenoteiksme ar -e visā kursā
+b2:2342	engasjere	F	nenoteiksme ar -e visā kursā
+b2:2343	skjere av	F	nenoteiksme ar -e visā kursā
+b2:2348	leggje på	F	nenoteiksme ar -e visā kursā
+b2:2352	finne på	F	nenoteiksme ar -e visā kursā
+b2:2354	halde ut	F	nenoteiksme ar -e visā kursā
+b2:2355	kaste	F	nenoteiksme ar -e visā kursā
 b2:2360	kommissær	P	politiinspektør = policijas inspektors; šeit iestādes augsta amatpersona; meklet NN, W
+b2:2364	gjennomføre	F	nenoteiksme ar -e visā kursā
+b2:2365	svelte i hel	F	nenoteiksme ar -e visā kursā
+b2:2366	fordrive	F	nenoteiksme ar -e visā kursā
 b2:2372	rot • skrot	P	skrot = lūžņi; clutter = nekārtīgas mantas; vardi.tsv (rot)
+b2:2381	binde	F	nenoteiksme ar -e visā kursā
 b2:2384	kom igjen	P!	hopp = lec; vajag uzmundrinājumu; vārdi ir vārdnīcā, frāze jāpārbauda
+b2:2391	lengte	F	nenoteiksme ar -e visā kursā
+b2:2393	kvine • knirke	F	nenoteiksme ar -e visā kursā
+b2:2399	merkeleg • underleg	2D	eigenarta = savdabīgs, raksturīgs (Vikiv.: distinctive, peculiar), bet domāts „strange, odd”; vardi.tsv underleg = peculiar, merkeleg = odd
 b2:2400	tillit	P	pålitelegheit = uzticamība (īpašība); reliance = paļaušanās; vardi.tsv
 b2:2401	tannsett • gebiss	P!	tenner = tikai „zobi”; gebiss = protēze (Vikiv.), tannsett tikai rakstība
-b2:2423	rømma • bryta ut	A	trūka „izcelties” (karš, uguns); meklet NN bryte
-b2:2427	skaffa (pengar) • samla inn	P	precizēts: vākt naudu; meklet NN samle, pengar
+b2:2407	fnise	F	nenoteiksme ar -e visā kursā
+b2:2416	sikre	F	nenoteiksme ar -e visā kursā
+b2:2423	rømme • bryte ut	F	nenoteiksme ar -e visā kursā
+b2:2424	utnytte	F	nenoteiksme ar -e visā kursā
+b2:2427	skaffe (pengar) • samle inn	F	nenoteiksme ar -e visā kursā
+b2:2432	utlevere	F	nenoteiksme ar -e visā kursā
 b2:2441	einsleg person • singel	P	singel ir īpašības vārds vai plate; vajag cilvēku; vardi.tsv einsleg
-b2:2454	vera med • spela med	P	join in = piedalīties, ne tikai spēlē; LV; vardi.tsv
+b2:2451	skrike	F	nenoteiksme ar -e visā kursā
+b2:2454	vera med • spele med	F	nenoteiksme ar -e visā kursā
 b2:2461	hestevogn	P	vogn = arī vagons, auto; vardi.tsv hestevogn = carriage
-b2:2478	halda seg unna • halda unna	A	trūka „turēties pa gabalu”
+b2:2463	køyre fram	F	nenoteiksme ar -e visā kursā
+b2:2465	imponere	F	nenoteiksme ar -e visā kursā
+b2:2466	tilsetje • leige inn	F	nenoteiksme ar -e visā kursā
+b2:2477	køyre dit	F	nenoteiksme ar -e visā kursā
+b2:2478	halde seg unna • halde unna	F	nenoteiksme ar -e visā kursā
+b2:2479	inspirere	F	nenoteiksme ar -e visā kursā
+b2:2482	adoptere	F	nenoteiksme ar -e visā kursā
+b2:2493	skrifte	F	nenoteiksme ar -e visā kursā
+b2:2503	flørte	F	nenoteiksme ar -e visā kursā
+b2:2512	tigge	F	nenoteiksme ar -e visā kursā
 b2:2513	eingongs-	P!	eineståande = unikāls; vajag „vienreizējs”; tikai rakstība
+b2:2521	samarbeide	F	nenoteiksme ar -e visā kursā
+b2:2522	utarbeide	F	nenoteiksme ar -e visā kursā
+b2:2525	registrere	F	nenoteiksme ar -e visā kursā
 b2:2532	der	P	og samstundes = un vienlaikus; in which = kurā (saista palīgteikumu)
+b2:2536	dytte	F	nenoteiksme ar -e visā kursā
 b2:2553	skjemd • bortskjemd	A	trūka „izlutināts”; Vikiv. bortskjemt = spoilt (child)
+b2:2559	stikke i hel	F	nenoteiksme ar -e visā kursā
 b2:2562	oppsiktsvekkjande • merkverdig	P	merkverdig vispirms = savāds; oppsiktsvekkjande = remarkable; Vikiv., vardi.tsv
-b2:2597	sluka • eta grådig	P	eta = parasts „ēst”; scoff = rīt; vardi.tsv sluke = scoff
+b2:2566	avrette	F	nenoteiksme ar -e visā kursā
+b2:2579	kommunisere	F	nenoteiksme ar -e visā kursā
+b2:2587	eksplodere	F	nenoteiksme ar -e visā kursā
+b2:2590	stire på	F	nenoteiksme ar -e visā kursā
+b2:2596	programmere	F	nenoteiksme ar -e visā kursā
+b2:2597	sluke • ete grådig	F	nenoteiksme ar -e visā kursā
+b2:2600	klandre	F	nenoteiksme ar -e visā kursā
 b2:2601	framståande • fornem	P	trūka „ievērojams”; vardi.tsv framståande = prominent
-b2:2605	sleppa billeg • sleppa unna	P!	sleppa unna = izbēgt; trūka „viegli tikt cauri”; frāze jāpārbauda
+b2:2602	fastsetje	F	nenoteiksme ar -e visā kursā
+b2:2603	provosere	F	nenoteiksme ar -e visā kursā
+b2:2605	sleppe billeg • sleppe unna	F	nenoteiksme ar -e visā kursā
+b2:2608	sleppe ut	F	nenoteiksme ar -e visā kursā
+b2:2612	tikke	F	nenoteiksme ar -e visā kursā
+b2:2617	forvise	F	nenoteiksme ar -e visā kursā
+b2:2620	byggje på	F	nenoteiksme ar -e visā kursā
+b2:2621	øydeleggje	F	nenoteiksme ar -e visā kursā
+b2:2630	halde saman	F	nenoteiksme ar -e visā kursā
 b2:2631	gå eit steg tilbake	P	tre av = militārs „izklīst”; vajag atkāpties soli; vardi.tsv steg, tilbake
-b2:2670	gå (bra eller dårleg) • klara seg	P	kails gå = iet
+b2:2634	plage	F	nenoteiksme ar -e visā kursā
+b2:2638	bomme	F	nenoteiksme ar -e visā kursā
+b2:2640	sitje på	F	nenoteiksme ar -e visā kursā
+b2:2641	butler	2S	butlar nn_NO vārdnīcā ir tikai kā butel (pudele) daudzskaitlis, sulaiņa nozīmē nav apstiprināts; pēc atmiņas norma ir butler, bet arī to vietējie avoti neapstiprina: jāpārbauda Nynorskordboka
+b2:2642	hamstre	F	nenoteiksme ar -e visā kursā
+b2:2648	skanne	F	nenoteiksme ar -e visā kursā
+b2:2649	utelate	F	nenoteiksme ar -e visā kursā
+b2:2656	oppsøkje	F	nenoteiksme ar -e visā kursā
+b2:2665	klynke	F	nenoteiksme ar -e visā kursā
+b2:2670	gå (bra eller dårleg) • klare seg	F	nenoteiksme ar -e visā kursā
+b2:2673	smugle	F	nenoteiksme ar -e visā kursā
+b2:2674	verte avslørt	F	nenoteiksme ar -e visā kursā
+b2:2683	skjøne	F	nenoteiksme ar -e visā kursā
+b2:2687	dukke seg	F	nenoteiksme ar -e visā kursā
+b2:2693	gripe inn	F	nenoteiksme ar -e visā kursā
 b2:2696	sump • myr	P	swamp = sump (vardi.tsv); myr jau ir pie bog (b1:1903)
+b2:2697	klamre seg	F	nenoteiksme ar -e visā kursā
 b2:2701	hovudveg	P	motorveg = autostrāde; vardi.tsv, Vikiv.: a main road
-b2:2711	halda ut • stå imot	P	koma gjennom = tikt cauri; withstand = izturēt, pretoties
+b2:2708	setje i gang	F	nenoteiksme ar -e visā kursā
+b2:2710	halde klar	F	nenoteiksme ar -e visā kursā
+b2:2711	halde ut • stå imot	F	nenoteiksme ar -e visā kursā
+b2:2713	ramme	F	nenoteiksme ar -e visā kursā
+b2:2721	fordele	F	nenoteiksme ar -e visā kursā
 b2:2726	gammal kjerre (bil)	P	kjerre viens pats = rati; Vikiv. kjerre = a car (humorous)
+b2:2735	klapre	F	nenoteiksme ar -e visā kursā
+b2:2736	definere	F	nenoteiksme ar -e visā kursā
 b2:2737	alle • kvar og ein	P	galvenais tulkojums ir alle; vardi.tsv alle = everybody
-b2:2738	innprenta • vekkja (ei kjensle)	P!	skremma = biedēt; instil = iedvest sajūtu; innprente tikai rakstība
-b2:2744	verna om • næra (eit håp)	P	kails næra = barot; vardi.tsv verne
-b2:2747	mista kontrollen • flippa ut	P	flippa ut jau ir pie freak out (b2:2854); vardi.tsv miste, kontroll
+b2:2738	innprente • vekkje (ei kjensle)	F	nenoteiksme ar -e visā kursā
+b2:2744	verne om • nære (eit håp)	F	nenoteiksme ar -e visā kursā
+b2:2745	finne	F	nenoteiksme ar -e visā kursā
+b2:2746	innehalde	F	nenoteiksme ar -e visā kursā
+b2:2747	miste kontrollen • flippe ut	F	nenoteiksme ar -e visā kursā
 b2:2751	utkikksmann • utkikkspost	P!	utkikk vispirms = skatīšanās; vajag cilvēku un vietu; tikai rakstība
+b2:2755	skrike til	F	nenoteiksme ar -e visā kursā
 b2:2756	stadfortredande • vise-	P!	fungerande = pienākumu izpildītājs; deputy = vietnieka; tikai rakstība
+b2:2758	kneggje	F	nenoteiksme ar -e visā kursā
+b2:2763	gjere godt att	F	nenoteiksme ar -e visā kursā
 b2:2773	ta ein kikk	P	sjå etter = meklēt, pieskatīt; Vikiv. kikk = a look
-b2:2782	avsløra • openberra	P	openberra galvenokārt reliģisks; reveal = atklāt noslēpumu; vardi.tsv avsløre
-b2:2783	overlata • tru til	P!	tru til šaubīgs viens pats; overlate tikai rakstība
+b2:2782	avsløre • openberre	F	nenoteiksme ar -e visā kursā
+b2:2783	overlate • tru til	F	nenoteiksme ar -e visā kursā
+b2:2784	spenne	F	nenoteiksme ar -e visā kursā
 b2:2785	ømtolig • skjør	A	trūka „trausls”; vardi.tsv skjør = delicate
+b2:2790	kaste mynt	F	nenoteiksme ar -e visā kursā
 b2:2793	time-out • pause	P!	pause viens pats par plašu (sporta pārtraukums); time-out rakstība jāpārbauda
+b2:2800	sende bort	F	nenoteiksme ar -e visā kursā
 b2:2801	vedlegg • tillegg	R	appendix = tillegg, attachment = vedlegg; vardi.tsv
 b2:2805	ved å gjera det	P	ved dette = ar šo; vajag „to darot”
+b2:2806	kline	F	nenoteiksme ar -e visā kursā
+b2:2807	bløffe	F	nenoteiksme ar -e visā kursā
+b2:2809	byggje inn	F	nenoteiksme ar -e visā kursā
+b2:2817	avsløre	F	nenoteiksme ar -e visā kursā
+b2:2819	veggedyr • veggelus	2S	veggdyr nn_NO nav; veggedyr un veggelus tur ir un Vikiv. abi = bedbug
+b2:2829	spandere	F	nenoteiksme ar -e visā kursā
+b2:2832	involvere	F	nenoteiksme ar -e visā kursā
+b2:2837	stikke innom	F	nenoteiksme ar -e visā kursā
+b2:2845	evakuere	F	nenoteiksme ar -e visā kursā
 b2:2846	privatsjåfør	P!	sjåfør jau ir pie driver (a2:449); chauffeur = personīgais šoferis; tikai rakstība
 b2:2848	på grunn av henne • for hennar skuld	P	trūka cēloņa nozīmes „viņas dēļ”
+b2:2849	spore opp	F	nenoteiksme ar -e visā kursā
+b2:2854	flippe ut	F	nenoteiksme ar -e visā kursā
+b2:2855	gjere klart	F	nenoteiksme ar -e visā kursā
 b2:2856	beklageleg • lei	P!	leitt ir nekatrās dzimtes forma; vajag pamatformu; beklageleg tikai rakstība
+b2:2857	hende	F	nenoteiksme ar -e visā kursā
+b2:2859	køyre på	F	nenoteiksme ar -e visā kursā
+b2:2865	fange inn	F	nenoteiksme ar -e visā kursā
+b2:2867	klikke	F	nenoteiksme ar -e visā kursā
 c1:4	offisiell fråsegn	N	standpunkt = viedoklis, ne paziņojums; vardi.tsv fråsegn
 c1:9	allmennaksjeselskap	P!	aksjeselskap (AS) = Ltd; publiska sabiedrība = allmennaksjeselskap (ASA); tikai rakstība
 c1:13	protestere mot • dra i tvil	P	angripe = uzbrukt; SPRIEDUMS k-26 contest → protestere mot
@@ -785,6 +998,8 @@ c1:117	ålmenta • offentlegheit • publisitet	R	trūka publicity; Vikiv. publ
 c1:178	gjere seg forstått	P	forstå kvarandre • bli samde = saprasties, vienoties; make oneself understood = panākt, ka saprot
 c1:203	openbert • tydelegvis	P	tilsynelatande = šķietami; Vikiv. tydelegvis = evidently
 c1:207	verd å merke seg	N	monaleg = krietns (apjoms)
+c1:208	krevje • gjere krav på	2D	belaste = noslogot (vācu beanspruchen cita nozīme); angļu demand/claim tā nenozīmē
+c1:211	sjenanse • forlegenheit	2S	self-consciousness = kautrība, tāpēc sjenanse pirmais; forlegenheit jau ir pie embarrassment (c1:173); abi vārdi ir vardi.tsv
 c1:214	bilateral • tosidig	P	gjensidig = savstarpējs; Vikiv. bilateral
 c1:217	sørgje over • klage	P	beklage = nožēlot, atvainoties; lament = apraudāt
 c1:220	stille dårlegare • diskriminere	P	forfordele ir divnozīmīgs (arī „dot priekšroku”)
@@ -819,6 +1034,7 @@ c1:537	folkehøyring • offentleg høyring	P	folkerøysting = referendums (c1:5
 c1:561	insinuere • antyde	P!	tillegge = piedēvēt; Vikiv. insinuere (jaunais vārds tikai rakstībā)
 c1:568	slaps • sørpe	N	søle = dubļi; Vikiv. slaps = slush, sørpe sinonīms
 c2:1	forpurre • hindre	P	motarbeide = darboties pretī; thwart = izjaukt; vardi.tsv forpurre
+c2:23	komfort • det at noko er lettvint	2S	komfort = tikai comfort (vardi.tsv, Vikiv.); trūkst „parocīgums”; viena vārda atbilsme bibliotēkā nav apstiprināta (bekvemmelegheit, lettvinnheit nn_NO nav)
 c2:42	strengeinstrument	P	strykeinstrument = tikai lociņinstruments; Vikiv.
 c2:82	burettslag • bustadbyggjelag	P!	bustadbyggjelag = celtniecības kooperatīvs; dzīvokļu kooperatīvs = burettslag; tikai rakstība
 c2:113	viljestyrke • fast vilje	P	fastheit = stingrība; Vikiv. viljestyrke, vilje
