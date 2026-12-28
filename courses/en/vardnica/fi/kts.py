@@ -2,7 +2,7 @@
 Keša mape: $KTS_KESS vai /home/claude/w/fi/kts (repo NELIKT). Ja lapa prasa cilvēka pārbaudi vai atsaka (401/403/429): APSTĀTIES, neapiet."""
 import sys,os,json,re,time,urllib.request,urllib.parse,urllib.error
 B='https://www.kielitoimistonsanakirja.fi/api/'
-K=os.environ.get('KTS_KESS','/home/claude/w/fi/kts');T=None;PAUZE=1.0
+K=os.environ.get('KTS_KESS','/home/claude/w/fi/kts');T=None;PAUZE=1.0;NAVM=[]
 def _get(p,h={}):
     r=urllib.request.Request(B+p,headers={'Accept':'application/json',**h})
     try:
@@ -15,6 +15,7 @@ def mekle(w):
     global T
     os.makedirs(K,exist_ok=True);f=os.path.join(K,urllib.parse.quote(w,safe='')+'.json')
     if os.path.exists(f):return json.load(open(f))
+    if os.environ.get('KTS_TIKAI_KESS','1')=='1':return NAVM  # 2026-12-28: KTS atteica ar 429; ar tīklu tikai KTS_TIKAI_KESS=0, VIENS darbs, garākas pauzes
     if not T:T=_get('auth/anon-login')['access_token']
     time.sleep(PAUZE)
     d=_get('search/api/v1/search?keyword='+urllib.parse.quote(w),{'Authorization':'Bearer '+T})

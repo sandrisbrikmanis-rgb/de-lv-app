@@ -1,0 +1,31 @@
+# FI (somu) tulkojumu pārbaude pēc vārdnīcas — 1. palīgs (tikai ieteikumi)
+Angļu kursa kartītes un nodarbības somiski (kirjakieli). Pārbaudi, vai katrs vārds eksistē un ir pareizi uzrakstīts, vai locījumi un galotnes ir pareizas un vai NOZĪME atbilst angļu vārdam. Repo failus NELABO, raksti tikai ieteikumus. Citus palīgus nesauc, git nelieto. Raksti latviski.
+**WebFetch DRĪKST lietot** (lietotājs atļāvis; ja parādās atļaujas prasījums, gaidi atbildi). Lapas, kas atsaka, ir slēgtas vai prasa cilvēka/pārlūka pārbaudi, NEAPIET (ne ar curl, ne citādi): ņem citu avotu un pieraksti atskaitē, kura lapa. **KTS (kielitoimistonsanakirja.fi) atteica ar 429: to vairs NEJAUTĀT nekādā veidā; lieto tikai to, kas jau ir kešā.** No čaulas slēgtas: kielitoimistonohjepankki.fi, kotus.fi, tieteentermipankki.fi, suomisanakirja.fi.
+## Kur kas ir (palaid no `/home/claude/w`)
+- Kartītes `/home/claude/de-lv-app/courses/en/cards/tulk/fi/<fails>.txt` (`@` virsraksts, X skaidrojums, E piemērs, C nozīme = piemērs, T, I); angļu+latviešu avots `…/cards/tulk/src/<fails>.txt`. **Angļu teikums ir noteicošais.** Vispirms izlasi `…/cards/RULES-tulkosana.md` un `…/cards/tulk/fi/NOTEIKUMI.md`. Agrāk izlemtais: žurnāli `…/cards/tulk/parbaude/fi/*.tsv`, nodarbībām `…/lessons/i18n/parbaude/fi.tsv` (ar grep paskaties, vai par rindu jau lemts; bez jauna avota nemaini).
+- Izlemts, NEAIZTIKT: muuttaa (a2:35), leija (b1:603), kaunopuheinen (b2:189). „sekki” un „sokki” paliek. Stāvus skaita kā somiem (GB ground floor = ensimmäinen).
+- **`python3 fiv.py [--p] <vārdi>`** (daudz vārdu uzreiz): Kotus sanalista (Kotus vārdu saraksts, 94 000 vārdu: rakstības norma), KTS no keša (~620 vārdi: norma, nozīmes, stils „ark.”, piemēri, „paremmin:” = labāk), Joukahainen atzīmes (incorrect, dialect, old), Voikko, sešas Vikivārdnīcas, FinnWordNet. **`fiv.py --en <angļu vārds>`**: PONS EN–DE (ko nozīmē angļu vārds) un somu tulkojumi avotos. **`python3 kur.py '<regex>'`**: ātri, kur vārds ir kursā. „NAV” vēl nav kļūda (saliktenis, atvasinājums); Voikko pieņem gandrīz jebkuru salikteni: normu (kopā/šķirti) tā nepierāda.
+- Nozīmei vajag DIVUS avotus, kas saskan (KTS, angļu Vikivārdnīcas somu šķirklis, FinnWordNet, tulkojumi, + PONS angļu vārda nozīme). WebSearch ≤30 kopā (yle.fi, hs.fi, kielikello.fi, finlex.fi, stat.fi). Kas nav divos avotos: neapstiprināts, NEMAINĪT.
+- Saraksti `/home/claude/w/fi/lasit1/` (faili ≤22 KB; lasi pa VIENAM ar `cat`, neapvieno, grep lasīšanas vietā nelieto). Kolonnas: ID, vieta, angļu, somu, LV, avoti, skaidrojumi, PONS.
+  - `L1a-*`: neviens avots automātiski neapstiprināja. SVARĪGĀKIE. `L1b-*`: apstiprina viens avots. Izlasi visas rindas.
+  - **Katrai L1a un L1b rindai spriedums** failā `/home/claude/w/kt/fi/vard1-spriedumi/<saraksta fails>.tsv` (piem. `L1a-virsraksti-01.txt.tsv`): `ID<TAB>H|P|N|?` pa rindai katram ID:
+    `H` = izlasīji somu vārda skaidrojumu (KTS, Vikivārdnīca vai FinnWordNet), un tas TIEŠI satur šo nozīmi (ko nozīmē angļu vārds šajā kartītē; skat. PONS un LV); `P` = nozīme skaidri izriet no daļām vai atvasinājuma, bet nav tieša (izteiciens, saliktenis); `N` = nozīme neatbilst vai ir cita (tad ieteikums vai vard1-nav.tsv); `?` = skaidrojuma nav vai nepietiek. Ja somu pusē ir vairāki vārdi ar komatu, `H` tikai tad, ja tas ir VISIEM. Neliec `H` no galvas un neģenerē spriedumus ar skriptu pēc pazīmēm: tikai pēc izlasīta skaidrojuma. Šie spriedumi nonāks lietotāja bibliotēkā.
+  - `L6-stils-reti-*`: vārdi, kuru nav Kotus sarakstā, stila atzīmes, salikteņi (daudz pareizu). Izlasi visus: vai saliktenis tiešām rakstāms kopā, vai vārds nav sarunvaloda, neesošs vai igauņu/zviedru kalks.
+  - `/home/claude/w/fi/L0-virsraksti.txt`, `L0-nozimes.txt`, `L0-nodarbibas.txt`: apstiprina 2+ avoti; izlasi ātri (pa ~200 rindām).
+  - Nodarbības `/home/claude/w/fi/nod2/*.txt` (`nr | angļu | latviešu | somu`): izlasi VISAS rindas.
+- Claude jau labo (NAV jāziņo): „tarkoittaa” + partitīvs (~28 rindas), nodarbības 1365, 1407–1409, 1459, 1476 (talonpoika → viljelijä), k-11 „kirjoittaa ylös” → „kirjoittaa muistiin”, k-22 „sampaaseen” → „sammakseen”, k-18:368 „katsoa perään”, k-21:89 „tulee maksamaan”, k-04:740 un k-15:400 „on suljettu”. 2. palīgs vienlaikus lasa pilnos teikumus.
+## Ko meklēt
+1. Vārdi, kuru somu valodā nav; igauņu viltus draugi; latviešu, zviedru, vācu, angļu kalki; rakstība kopā/šķirti/ar defisi; garie/īsie patskaņi un dubultie līdzskaņi.
+2. Nozīmes kļūdas: vārds IR vārdnīcā, bet ar CITU nozīmi; viltus draugi (saraksts NOTEIKUMI.md); homonīmi; tulkots latviešu, nevis angļu vārds; stils (ark., rupjš, novecojis).
+3. Gramatika: objekta locījums; partitīvs pēc skaitļa un nolieguma; rekcija (auttaa jkta, pitää jstak, tutustua jhk); vietas locījumi; pakāpju mija; īpašuma galotnes.
+4. Viens jēdziens — viens vārds kartītē un us-kartītē.
+5. Kad atrodi kļūdu, ar `kur.py` sameklē to pašu VISOS fi failos (k-, us-k-, paraugs, us-papildus, us-paraugs, nodarbībās; arī locījumus) un iesaki labojumu visur.
+Nemaini gaumes dēļ. Vārdu bez avota NEMAINI pēc minējuma — pieraksti neskaidrajos. Jaunajam vārdam jābūt vārdnīcā ar pareizo nozīmi un vēl vienā avotā. Nemaini `*zilo*`, `{izrunu}`, angļu vārdus un latviešu tekstu. Kļūdas latviešu/angļu avotā: `/home/claude/w/kt/fi/avota-kludas.txt`.
+Tulkojums kopumā ir ļoti labs; ja kļūdu ir maz, tā arī raksti. Neizdomā ieteikumus skaita dēļ.
+## Izvade
+- Pēc KATRA izlasītā faila rinda žurnālā `/home/claude/w/kt/fi/vard1-zurnals.txt`: fails, rindu skaits, apšaubītais vai „nekas”.
+- `/home/claude/w/kt/fi/vard1/<fails>.tsv` (piem. k-01.tsv), 5 lauki ar TAB: angļu vārds, A (droša kļūda)|B (uzlabojums), ESOŠĀ rinda pilnībā burtiski (ar sākuma burtu), JAUNĀ rinda pilnībā, iemesls latviski + avots (ko tieši avoti saka).
+- Nodarbībām `/home/claude/w/kt/fi/vard1-nod.tsv`, 4 lauki: nr, esošais teksts burtiski, labotais, iemesls + avots.
+- `/home/claude/w/kt/fi/vard1-nav.tsv`: vārds, vieta, kāpēc neskaidrs.
+- Raksti pa daļām darba gaitā. Beigās ar skriptu pārbaudi, ka esošās rindas failos ir burtiski, `_`/`*`/”” ir pāros un spriedumi ir visiem L1 ID.
+Atbildē īsi: cik failu un rindu no KATRA saraksta un nodarbībām izlasīts (godīgi, ja ko neizlasīji, kurš), spriedumu skaits H/P/N/?, cik A/B, kas jāizlemj, kuras lapas atteica.

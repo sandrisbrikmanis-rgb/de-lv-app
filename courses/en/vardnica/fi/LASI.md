@@ -1,5 +1,6 @@
-# FI vārdnīcas pārbaude: sagatave (2026-12-28); pārbaude vēl NAV sākta
-Uzdevums: projekta fails `claude/UZDEVUMS-vardnicu-parbaude-30-valodas.md`, sadaļa „FI sagatave”. Paraugs visiem pārējiem skriptiem: `../hu/` (`../hu/LASI.md`).
-- `kts.py` = Kielitoimiston sanakirja (Kotus): `isi(vārds)` → nozīmes ar numuriem, stila atzīmes (ark., vanh.…), piemēri, locījumi. Kešs `/home/claude/w/fi/kts` (repo NELIKT), 1 s pauze. Ja atsaka vai prasa cilvēka pārbaudi: apstāties, neapiet.
-- `fitok.py` (palaist no `/home/claude/w`, vajag mapi `fi/`): vārdi no kartītēm un nodarbībām → `fi/W.json`.
-- Voikko: `apt-get install libvoikko1 voikko-fi python3-libvoikko` (pareizrakstība, pamatforma, locījums).
+# FI vārdnīcas pārbaude (2026-12-28): angļu kurss
+Darba mape `/home/claude/w` (skripti tur, dati `w/fi`, `w/dl`, `w/kt/fi`, `w/bib/FI`). Vārdnīcu datus repo NELIKT.
+**Avoti:** KTS (`kts.py`, Kielitoimiston sanakirja: norma, stils, „paremmin:”; pēc ~620 vārdiem atteica ar 429, jo vienlaikus jautāja vairāki darbi: tagad noklusējumā tikai kešs), Kotus sanalista (`w/fi/kotus.txt`, github.com/hugovk/everyfinnishword kaikkisanat.txt), Joukahainen (`joukahainen.xml`, voikko/corevoikko), Voikko (`voi.py`), kaikki.org Finnish un angļu WordNet + FinnWordNet (`kaik_fi.py`), sešas Vikivārdnīcas (`dl_en.py`, `dl_tr.py`), PONS EN–DE (`../hr/pons.js`).
+Secība: `dl_*`, `kaik_fi.py` → `fitok.py` → `lem_fi.py` → (`kts_fona.py`) → `gram_fi.py` (likumi pirms palīgiem) → `saraksti_fi.py`, `lasit1_fi.py`, `c1_fi.py`, `lasit2_fi.py` → abi palīgi → `c2_fi.py`, `c_raksti.py`, `pienem_fi.py`, `fiapply.py`, `finod.py` → 2. palīgs izlasa ielikto → `formas_fi.py`, `vardi_fi.py`, `pab_fi.py`, `pielikt_numurus.py FI`.
+Citi kursi: `citi_priek.py` → `citi-ieteikumi.tsv` (70 vietas) un `citi-krasas.tsv` (iekrāsojumu vārdi, kas jāmaina līdzi). **VĒL NAV IELIKTS, gaida lietotāja „jā”.** `citi_priek.py` otrreiz nelaist: 2. palīga vietas ir tikai tsv failā.
+`cards_i18n.py build`: `build_us_cards.py` vajag VISAS partijas, arī `paraugs`, un `papildus` (citādi trūkst 10 kartīšu); vajag `pip install spylls`.
