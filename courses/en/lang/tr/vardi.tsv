@@ -400,7 +400,7 @@ a1:415	A1	Monat	a month	ay	DE
 a1:416	A1	Montag	a Monday	pazartesi	DE
 a1:417	A1	morgen	tomorrow	yarın	DE
 a1:418	A1	Morgen	a morning	sabah	DE
-a1:419	A1	morgens	in the morning	sabahları	DE
+a1:419	A1	morgens	in the morning	sabahleyin • sabahları	LAB
 a1:420	A1	müde	tired	yorgun	DE
 a1:421	A1	Mund	a mouth	ağız	DE
 a1:422	A1	Musik	music	müzik	DE
@@ -409,7 +409,7 @@ a1:424	A1	Mutter	a mother	anne	DE
 a1:425	A1	Mütze	a cap	bere • kasket	DE
 a1:426	A1	nach	after	-den sonra • -dan sonra	LAB
 a1:427	A1	Nachmittag	an afternoon	öğleden sonra	DE
-a1:428	A1	nachmittags	in the afternoon	öğleden sonraları	DE
+a1:428	A1	nachmittags	in the afternoon	öğleden sonra • öğleden sonraları	LAB
 a1:429	A1	Nacht	a night	gece	DE
 a1:430	A1	Nase	a nose	burun	DE
 a1:431	A1	nass	wet	ıslak	DE
@@ -500,7 +500,7 @@ a1:517	A1	Schnee	snow	kar	DE
 a1:518	A1	schneien	snow	kar yağmak	DE
 a1:519	A1	schnell	fast	hızlı	DE
 a1:520	A1	Schokolade	chocolate	çikolata	DE
-a1:521	A1	schon	already	zaten • artık	DE
+a1:521	A1	schon	already	çoktan • zaten	LAB
 a1:522	A1	schön	beautiful	güzel	DE
 a1:523	A1	Schrank	a wardrobe • a cupboard	dolap	DE
 a1:524	A1	schreiben	write	yazmak	DE
@@ -859,7 +859,7 @@ a2:113	A2	auffordern	call on	davet etmek • istemek	DE
 a2:114	A2	Aufgabe	a task	görev • ödev	DE
 a2:115	A2	aufgeben	give up	vazgeçmek • pes etmek	DE
 a2:116	A2	aufgehen	rise • open	doğmak (güneş) • açılmak	LAB
-a2:117	A2	aufhalten	delay	alıkoymak • geciktirmek	DE
+a2:117	A2	aufhalten	delay	geciktirmek • alıkoymak	LAB
 a2:118	A2	aufheben	lift • keep	kaldırmak • saklamak	LAB
 a2:119	A2	aufheitern	cheer up	neşelendirmek	DE
 a2:120	A2	aufholen	catch up	yetişmek • açığı kapatmak	DE
@@ -1011,7 +1011,7 @@ a2:277	A2	böse	evil • angry	kötü • kızgın	DE
 a2:278	A2	Bowling	bowling	bovling	DE
 a2:279	A2	Boxen	boxing	boks	DE
 a2:280	A2	Boxer	a boxer	boksör	DE
-a2:281	A2	Braten	a roast	kızartma • rosto	DE
+a2:281	A2	Braten	a roast	rosto • kızartma	LAB
 a2:282	A2	Bratkartoffeln	fried potatoes	tavada kızarmış patates	DE
 a2:283	A2	Braut	a bride	gelin	DE
 a2:284	A2	Bräutigam	a groom	damat	DE
@@ -1053,7 +1053,7 @@ a2:319	A2	damals	at that time	o zaman • o zamanlar	DE
 a2:320	A2	Dame	a lady	hanım • bayan	DE
 a2:321	A2	damit	with that	bununla • onunla	DE
 a2:322	A2	danach	afterwards	ondan sonra • sonra	DE
-a2:323	A2	Dank	gratitude	teşekkür • minnettarlık	DE
+a2:323	A2	Dank	gratitude	minnettarlık • şükran	LAB
 a2:324	A2	darauf	on it • after that	üstüne • ardından	DE
 a2:325	A2	darüber	about it	bunun hakkında • bu konuda	DE
 a2:326	A2	darum	that's why	bu yüzden	DE
@@ -1117,7 +1117,7 @@ a2:386	A2	Einkaufszentrum	a shopping centre	alışveriş merkezi	DE
 a2:387	A2	einladen	invite	davet etmek	DE
 a2:388	A2	Einladung	an invitation	davet • davetiye	DE
 a2:389	A2	einpacken	wrap	paketlemek • sarmak	DE
-a2:390	A2	einsam	lonely	yalnız • ıssız	DE
+a2:390	A2	einsam	lonely	yalnız	LAB
 a2:391	A2	einschalten	switch on	açmak	DE
 a2:392	A2	einschenken	pour	dökmek • doldurmak	LAB
 a2:393	A2	einschlafen	fall asleep • go numb	uykuya dalmak • uyuşmak	DE
@@ -1199,7 +1199,7 @@ a2:472	A2	fein	fine • exquisite	ince • zarif	DE
 a2:473	A2	Feind	an enemy	düşman	DE
 a2:474	A2	Feld	a field	tarla • alan	DE
 a2:475	A2	Fell	fur	post • kürk	DE
-a2:476	A2	Fensterbrett	a windowsill	pencere pervazı	DE
+a2:476	A2	Fensterbrett	a windowsill	pencere denizliği • pencere pervazı	LAB
 a2:477	A2	Ferienhaus	a holiday home	yazlık • tatil evi	DE
 a2:478	A2	fern	distant	uzak	DE
 a2:479	A2	bereit	prepared • willing	hazır • istekli	DE
@@ -1317,7 +1317,7 @@ a2:595	A2	glatt	smooth • slippery	pürüzsüz • kaygan	LAB
 a2:596	A2	Glückwunsch	congratulations	tebrik • kutlama	DE
 a2:597	A2	Glühwein	mulled wine	sıcak şarap	DE
 a2:598	A2	Gold	gold	altın	DE
-a2:599	A2	Gott	a god	Tanrı • ilah	DE
+a2:599	A2	Gott	a god	tanrı • ilah	LAB
 a2:600	A2	graben	dig	kazmak	DE
 a2:601	A2	gratis	free of charge	bedava • ücretsiz	DE
 a2:602	A2	gratulieren	congratulate	tebrik etmek • kutlamak	DE
@@ -1435,7 +1435,7 @@ a2:726	A2	jedes Mal	every time	her seferinde	DE
 a2:728	A2	jemals	ever	hiç	DE
 a2:729	A2	jemanden baden	bath	yıkamak • banyo yaptırmak	DE
 a2:730	A2	jener	that	o • şu	DE
-a2:732	A2	Job	a temporary job	iş • geçici iş	DE
+a2:732	A2	Job	a temporary job	geçici iş	LAB
 a2:733	A2	jobben	do casual work	geçici işte çalışmak	DE
 a2:734	A2	joggen	jog	koşu yapmak • hafif tempoda koşmak	DE
 a2:735	A2	Jogging	jogging	koşu • hafif tempolu koşu	DE
@@ -1444,7 +1444,7 @@ a2:737	A2	Johannisbeere	a redcurrant	frenk üzümü	DE
 a2:738	A2	Jugend	youth	gençlik	DE
 a2:739	A2	Junge	a boy	erkek çocuk • oğlan	DE
 a2:740	A2	Kabel	a cable	kablo	DE
-a2:741	A2	Käfer	a beetle	böcek • kın kanatlı böcek	DE
+a2:741	A2	Käfer	a beetle	kın kanatlı böcek • böcek	LAB
 a2:742	A2	Kaffeeautomat	a coffee vending machine	kahve otomatı	DE
 a2:743	A2	Kaffeebohne	a coffee bean	kahve çekirdeği	DE
 a2:744	A2	Kaffeehaus	a coffee house	kafe • kahvehane	DE
@@ -1491,7 +1491,7 @@ a2:784	A2	keinesfalls	under no circumstances	hiçbir şekilde • asla	DE
 a2:785	A2	Keller	a cellar	bodrum • mahzen	DE
 a2:786	A2	Kellner	a waiter	garson	DE
 a2:789	A2	kennenlernen	get to know	tanışmak • tanımak	DE
-a2:790	A2	Kerl	a guy	herif • adam	DE
+a2:790	A2	Kerl	a guy	adam • herif	LAB
 a2:791	A2	Kerze	a candle	mum	DE
 a2:792	A2	Ketchup	ketchup	ketçap	DE
 a2:793	A2	Keyboard	a keyboard	klavye	DE
@@ -1891,7 +1891,7 @@ a2:1215	A2	schenken	give as a present	hediye etmek	DE
 a2:1216	A2	Schere	scissors	makas	DE
 a2:1217	A2	scherzen	joke	şaka yapmak	DE
 a2:1218	A2	schieben	push	itmek	DE
-a2:1219	A2	schießen	shoot	ateş etmek • şut çekmek	DE
+a2:1219	A2	schießen	shoot	ateş etmek	LAB
 a2:1220	A2	Schiff	a ship	gemi	DE
 a2:1221	A2	Schild	a sign • a label	tabela • levha • etiket	DE
 a2:1222	A2	Schinken	ham	jambon	DE
@@ -2070,7 +2070,7 @@ a2:1411	A2	Tabelle	a table	tablo • çizelge	DE
 a2:1412	A2	Tablett	a tray	tepsi	DE
 a2:1413	A2	Tablette	a tablet	tablet • hap	DE
 a2:1414	A2	Tafel	a blackboard • a plaque	yazı tahtası • levha	DE
-a2:1415	A2	täglich	daily	her gün • günlük	DE
+a2:1415	A2	täglich	daily	her gün	LAB
 a2:1416	A2	Tal	a valley	vadi	DE
 a2:1417	A2	Tankstelle	a petrol station	benzin istasyonu	DE
 a2:1418	A2	Tanne	a fir tree	köknar	DE
@@ -2201,7 +2201,7 @@ a2:1547	A2	wachsen	grow	büyümek • yetişmek	DE
 a2:1548	A2	Wagen	a carriage	vagon	LAB
 a2:1549	A2	wählen	choose	seçmek	DE
 a2:1550	A2	wahr	true	doğru • gerçek	DE
-a2:1551	A2	während	while	iken • sırasında	DE
+a2:1551	A2	während	while	iken	LAB
 a2:1552	A2	Wahrheit	truth	gerçek • hakikat	DE
 a2:1553	A2	wahrscheinlich	probably	muhtemelen • büyük olasılıkla	DE
 a2:1554	A2	wandern	hike	doğa yürüyüşü yapmak • yürüyüşe çıkmak	DE
@@ -2293,7 +2293,7 @@ a2:1662	A2	donnerstags	on Thursdays	perşembe günleri	DE
 a2:1664	A2	Ermäßigung	a discount	indirim	DE
 a2:1665	A2	Europa	Europe	Avrupa	DE
 a2:1666	A2	Fahrplan	a timetable	sefer tarifesi	DE
-a2:1667	A2	fantastisch	fantastic	fantastik	DE
+a2:1667	A2	fantastisch	fantastic	harika • muhteşem	LAB
 a2:1668	A2	Festival	a festival	festival	DE
 a2:1670	A2	fotografieren	take photos	fotoğraf çekmek	DE
 a2:1671	A2	freitags	on Fridays	cuma günleri	DE
@@ -2439,7 +2439,7 @@ b1:62	B1	ablenken	distract	dikkat dağıtmak	DE
 b1:65	B1	Ablösung	a replacement	yerine geçen kişi • değiştirme	LAB
 b1:66	B1	Abmachung	an agreement	anlaşma • uzlaşma	DE
 b1:67	B1	abnehmen	remove	çıkarmak • kaldırmak	LAB
-b1:68	B1	Abrechnung	a settlement	hesaplaşma • ödeme	LAB
+b1:68	B1	Abrechnung	a settlement	hesap kapatma • ödeme	LAB
 b1:69	B1	abreißen	demolish	yıkmak	LAB
 b1:70	B1	Absatz	a paragraph	paragraf	DE
 b1:71	B1	abschaffen	abolish	kaldırmak • yürürlükten kaldırmak	DE
@@ -3286,7 +3286,7 @@ b1:1032	B1	Gehör	hearing	işitme	DE
 b1:1033	B1	gehorchen	obey	itaat etmek • söz dinlemek	DE
 b1:1035	B1	Gehorsam	obedience	itaat	DE
 b1:1036	B1	Geist	a spirit	ruh • zihin	DE
-b1:1037	B1	geistig	spiritual • mental	zihinsel • ruhsal	DE
+b1:1037	B1	geistig	spiritual • mental	ruhsal • zihinsel	LAB
 b1:1038	B1	Geiz	stinginess	cimrilik	DE
 b1:1039	B1	geizig	stingy	cimri	DE
 b1:1040	B1	Gelächter	laughter	kahkaha • gülüşme	DE
@@ -3525,7 +3525,7 @@ b1:1310	B1	Horizont	a horizon	ufuk	DE
 b1:1311	B1	Horn	a horn	boynuz	DE
 b1:1312	B1	Hörsaal	a lecture theatre	amfi	LAB
 b1:1313	B1	Hörspiel	a radio play	radyo tiyatrosu	DE
-b1:1314	B1	Hort	an after-school club	etüt merkezi • okul sonrası bakımevi	DE
+b1:1314	B1	Hort	an after-school club	etüt merkezi • okul sonrası bakım merkezi	LAB
 b1:1315	B1	Hubschrauber	a helicopter	helikopter	DE
 b1:1316	B1	Huf	a hoof	toynak	DE
 b1:1317	B1	Hufeisen	a horseshoe	nal	DE
@@ -3725,7 +3725,7 @@ b1:1525	B1	Klecks	a blot	leke	DE
 b1:1526	B1	Klee	clover	yonca	DE
 b1:1527	B1	Kleinauto	a small car	küçük otomobil	DE
 b1:1528	B1	Kleinigkeit	a trifle	ufak şey • önemsiz şey	DE
-b1:1529	B1	kleinlich	petty	küçük hesaplı • dar görüşlü	DE
+b1:1529	B1	kleinlich	petty	kılı kırk yaran • dar kafalı	LAB
 b1:1530	B1	kleinmütig	faint-hearted	yüreksiz • ürkek	DE
 b1:1531	B1	Klemme	a clamp • a terminal	bağlantı ucu • kıskaç	DE
 b1:1532	B1	Klima	a climate	iklim	DE
@@ -3845,7 +3845,7 @@ b1:1660	B1	Kunde	news	haber	DE
 b1:1661	B1	Kundendienst	customer service	müşteri hizmetleri	DE
 b1:1663	B1	Kundgebung	a rally	miting • gösteri	LAB
 b1:1664	B1	kündigen	give notice	istifa etmek • feshetmek	DE
-b1:1665	B1	Kündigung	notice	işten çıkarma • istifa	DE
+b1:1665	B1	Kündigung	notice	fesih bildirimi • işten çıkarma	LAB
 b1:1666	B1	Kundschaft	clientele	müşteri kitlesi	DE
 b1:1669	B1	künstlerisch	artistic	sanatsal	DE
 b1:1670	B1	künstlich	artificial	yapay	DE
@@ -3953,7 +3953,7 @@ b1:1788	B1	locken	lure • tempt	cezbetmek • ayartmak	DE
 b1:1789	B1	Lockenwickler	a hair roller	bigudi	DE
 b1:1791	B1	lockig	curly	kıvırcık • bukleli	DE
 b1:1792	B1	Loge	a box	loca	DE
-b1:1793	B1	Loggia	a loggia	kapalı balkon	DE
+b1:1793	B1	Loggia	a loggia	gömme balkon	LAB
 b1:1794	B1	sich lohnen	be worth it	değmek • kârlı olmak	DE
 b1:1795	B1	Lohnsteuer	a wage tax	ücret vergisi • gelir vergisi	DE
 b1:1796	B1	Lorbeer	a laurel	defne	DE
@@ -4254,7 +4254,7 @@ b1:2110	B1	Pilger	a pilgrim	hacı	DE
 b1:2111	B1	Pionier	a pioneer	öncü	DE
 b1:2112	B1	Pistole	a pistol	tabanca	DE
 b1:2113	B1	Plage	torment	eziyet • bela	DE
-b1:2114	B1	Plakette	a badge	rozet • plaket	DE
+b1:2114	B1	Plakette	a badge	rozet	LAB
 b1:2115	B1	Plane	a tarpaulin	branda	DE
 b1:2116	B1	Planetarium	a planetarium	planetaryum	DE
 b1:2117	B1	plangemäß	according to plan	plana göre • plana uygun olarak	LAB
@@ -4537,7 +4537,7 @@ b1:2416	B1	Schauspiel	a play	oyun • tiyatro oyunu	DE
 b1:2417	B1	Scheck	a cheque	çek	DE
 b1:2418	B1	Scheidung	a divorce	boşanma	DE
 b1:2420	B1	scheinbar	apparent	görünürdeki • sözde	LAB
-b1:2421	B1	Scheinwerfer	a spotlight • a headlight	far • projektör	DE
+b1:2421	B1	Scheinwerfer	a spotlight • a headlight	projektör • far	LAB
 b1:2422	B1	Schenkel	a thigh	uyluk	DE
 b1:2423	B1	scheren	shear	kırkmak • kesmek	DE
 b1:2424	B1	scheu	bashful	utangaç • çekingen	LAB
@@ -4713,7 +4713,7 @@ b1:2607	B1	seufzen	sigh	iç çekmek	DE
 b1:2608	B1	Sex	sex	seks • cinsellik	DE
 b1:2609	B1	sexy	sexy	seksi	DE
 b1:2610	B1	Sichel	a sickle	orak	DE
-b1:2611	B1	sichern	secure	güvenceye almak • sağlamak	DE
+b1:2611	B1	sichern	secure	güvenceye almak • emniyete almak	LAB
 b1:2612	B1	sichtbar	visible	görünür • görülebilir	DE
 b1:2613	B1	Sieb	a sieve	elek • süzgeç	DE
 b1:2614	B1	sieben	sift	elemek	DE
@@ -4754,7 +4754,7 @@ b1:2654	B1	sorglos	carefree	kaygısız • tasasız	DE
 b1:2655	B1	Sorte	a variety	çeşit • tür	DE
 b1:2657	B1	sowie	as well as	ayrıca • ve de	DE
 b1:2658	B1	sowieso	anyway	zaten • nasılsa	DE
-b1:2659	B1	sowohl	both ... and	hem hem de	DE
+b1:2659	B1	sowohl	both ... and	hem … hem de	LAB
 b1:2660	B1	sozusagen	so to speak	deyim yerindeyse • bir bakıma	DE
 b1:2661	B1	Spalte	a column	sütun (gazetede, tabloda)	LAB
 b1:2662	B1	spalten	split	yarmak • bölmek	DE
@@ -4817,7 +4817,7 @@ b1:2725	B1	Stange	a pole	sırık • çubuk	DE
 b1:2727	B1	stärken	strengthen	güçlendirmek	DE
 b1:2728	B1	statt	instead of	yerine	DE
 b1:2729	B1	Staudamm	a dam	baraj • set	DE
-b1:2730	B1	stechen	prick • stab	batırmak • sokmak	DE
+b1:2730	B1	stechen	prick • stab	batırmak • bıçaklamak	LAB
 b1:2731	B1	stecken	stick	sokmak • takmak	DE
 b1:2732	B1	Stecknadel	a pin	toplu iğne	DE
 b1:2733	B1	steif	stiff	sert • katı	DE
@@ -5156,7 +5156,7 @@ b1:3119	B1	sich vertragen	get on	geçinmek • anlaşmak	DE
 b1:3121	B1	vertreten	represent	temsil etmek • vekâlet etmek	DE
 b1:3122	B1	Vertreter	a representative	temsilci	DE
 b1:3124	B1	Verwaltung	an administration	yönetim • idare	DE
-b1:3125	B1	verwandt	related	akraba • benzer	DE
+b1:3125	B1	verwandt	related	akraba	LAB
 b1:3126	B1	Verwandte	a relative	akraba	DE
 b1:3128	B1	verwechseln	confuse	karıştırmak	DE
 b1:3130	B1	verzeihen	forgive	affetmek • bağışlamak	DE
@@ -5446,7 +5446,7 @@ b1:3476	B1	Fitness	fitness	fitnes	DE
 b1:3477	B1	flexibel	flexible	esnek	DE
 b1:3478	B1	Forderung	a demand	talep	DE
 b1:3479	B1	Forschung	research	araştırma	DE
-b1:3480	B1	Fortbildung	further training	mesleki gelişim	DE
+b1:3480	B1	Fortbildung	further training	meslek içi eğitim	LAB
 b1:3481	B1	Fortsetzung	a continuation	devam	DE
 b1:3482	B1	Forum	a forum	forum	DE
 b1:3484	B1	Fußgängerzone	a pedestrian precinct	yaya bölgesi	DE
@@ -5730,7 +5730,7 @@ b2:29	B2	angeboren	innate • congenital	doğuştan	DE
 b2:30	B2	angelegt	created • invested	kurulmuş • yatırılmış	DE
 b2:31	B2	angeordnet	ordered	belirlenmiş • emredilmiş	DE
 b2:32	B2	angehoben	raised	yükseltilmiş	DE
-b2:33	B2	angegriffen	exhausted • attacked	yorgun • saldırıya uğramış	DE
+b2:33	B2	angegriffen	exhausted • attacked	bitkin • saldırıya uğramış	LAB
 b2:34	B2	abberufen	recall • remove from office	geri çağırmak • görevden almak	DE
 b2:35	B2	abblitzen	turn down	geri çevirmek • reddetmek	LAB
 b2:36	B2	abbringen	dissuade	vazgeçirmek • caydırmak	LAB
@@ -6105,7 +6105,7 @@ b2:462	B2	düngen	fertilise	gübrelemek	DE
 b2:463	B2	Dünkel	conceit	kibir • kendini beğenmişlik	DE
 b2:466	B2	Dunst	haze • vapour	pus • buhar	LAB
 b2:467	B2	durcharbeiten	work through	baştan sona çalışmak • dikkatle okumak	LAB
-b2:468	B2	durchaus	thoroughly	tamamen • kesinlikle • büsbütün	DE
+b2:468	B2	durchaus	thoroughly	iyice • tamamen	LAB
 b2:469	B2	durchbrechen	break through	yarıp geçmek • ortaya çıkmak	LAB
 b2:470	B2	durchbrennen	burn out	yanıp bitmek • yanmak (sigorta)	LAB
 b2:472	B2	Durchbruch	a breakthrough • a breach	atılım • yarma • gedik	LAB
@@ -6573,13 +6573,13 @@ b2:993	B2	Glasur	a glaze	sır • şeker kaplama	DE
 b2:994	B2	Glatze	a bald head	kel kafa • kellik	DE
 b2:995	B2	Stirnglatze	a receding hairline	alından kelleşme	DE
 b2:996	B2	gleichmütig	composed	soğukkanlı • ölçülü	DE
-b2:997	B2	Gleichnis	a parable	benzetme • mesel	DE
+b2:997	B2	Gleichnis	a parable	mesel • kıssa	LAB
 b2:998	B2	gleiten	glide	kaymak • süzülmek	DE
 b2:999	B2	Glied	a limb	uzuv	LAB
 b2:1000	B2	gliedern	subdivide	bölümlere ayırmak	DE
 b2:1002	B2	glotzen	gape	aval aval bakmak • gözünü dikip bakmak	DE
 b2:1003	B2	glühen	glow	kor gibi parlamak • yanmak	DE
-b2:1004	B2	Glut	intense heat	kor • kavurucu sıcak	DE
+b2:1004	B2	Glut	intense heat	kavurucu sıcak	LAB
 b2:1005	B2	Gnade	mercy	merhamet • af	DE
 b2:1006	B2	Gnadenbrot	bread of charity	merhametle sağlanan geçim	DE
 b2:1007	B2	gnädig	gracious	merhametli • lütufkâr	LAB
@@ -6650,7 +6650,7 @@ b2:1075	B2	hauteng	skintight	vücuda yapışan • dar	DE
 b2:1076	B2	Heck	a stern	pupa • kıç	DE
 b2:1077	B2	Heckklappe	a tailgate	bagaj kapağı	DE
 b2:1078	B2	Heilige	a saint	aziz • ermiş	DE
-b2:1079	B2	Heiligtum	a shrine	kutsal yer • kutsal değer	DE
+b2:1079	B2	Heiligtum	a shrine	kutsal yer • türbe	LAB
 b2:1080	B2	Heilkunde	medical science	tıp • hekimlik	DE
 b2:1081	B2	Heilquelle	a medicinal spring	şifalı kaynak	DE
 b2:1083	B2	Heilpraktiker	an alternative practitioner	alternatif tıp uygulayıcısı	DE
@@ -7090,7 +7090,7 @@ b2:1544	B2	Sämaschine	a seed drill	ekim makinesi • mibzer	DE
 b2:1545	B2	sämtlich	all without exception	istisnasız hepsi • tümü	LAB
 b2:1546	B2	Sandbank	a sandbank	kum sığlığı • sığlık	DE
 b2:1547	B2	sanieren	renovate • make profitable	yenilemek • kârlı hâle getirmek	LAB
-b2:1548	B2	Sanitätsstelle	a first aid post	revir • sağlık noktası	DE
+b2:1548	B2	Sanitätsstelle	a first aid post	ilk yardım noktası • revir	LAB
 b2:1549	B2	Satellit	a satellite	uydu	DE
 b2:1550	B2	sättigen	satiate • saturate	doyurmak • doygun hâle getirmek	DE
 b2:1551	B2	Satzung	statutes	tüzük	DE
@@ -7121,7 +7121,7 @@ b2:1576	B2	Schiffbau	shipbuilding	gemi inşası	DE
 b2:1577	B2	Schiffbruch	a shipwreck	gemi kazası	DE
 b2:1580	B2	Schlachtfeld	a battlefield	savaş alanı • muharebe meydanı	DE
 b2:1581	B2	schlafwandeln	sleepwalk	uykuda yürümek • uyurgezer olmak	DE
-b2:1582	B2	Schlaganfall	a stroke	felç • inme	DE
+b2:1582	B2	Schlaganfall	a stroke	inme • felç	LAB
 b2:1583	B2	schlagfertig	quick-witted	hazırcevap	DE
 b2:1584	B2	Schlagwort	a catchword	slogan	DE
 b2:1585	B2	Schleudersitz	an ejector seat	fırlatma koltuğu	DE
@@ -7241,7 +7241,7 @@ b2:1709	B2	Stripper	a stripper	striptizci	DE
 b2:1711	B2	Striptease	a striptease	striptiz	DE
 b2:1712	B2	Strolch	a vagrant	serseri • avare	DE
 b2:1714	B2	Studiengebühr	tuition fees	öğrenim ücreti • harç	DE
-b2:1715	B2	stur	stubborn	inatçı • dikkafalı	DE
+b2:1715	B2	stur	stubborn	inatçı • dik kafalı	LAB
 b2:1717	B2	Suchaktion	a search operation	arama çalışması • arama operasyonu	DE
 b2:1718	B2	Täfelung	panelling	ahşap kaplama • lambri	DE
 b2:1719	B2	Tagebau	opencast mining	açık ocak madenciliği	DE
@@ -7315,7 +7315,7 @@ b2:1797	B2	umschulen	retrain	yeniden eğitmek • yeni meslek öğrenmek	LAB
 b2:1798	B2	Umschwung	a reversal • a sudden change	tersine dönme • ani değişiklik	LAB
 b2:1799	B2	Umsicht	prudence	ihtiyat • sağduyu	DE
 b2:1800	B2	umsiedeln	resettle	başka yere yerleştirmek • iskân etmek	DE
-b2:1801	B2	umständlich	cumbersome • long-winded	zahmetli • karmaşık • uzun uzadıya	DE
+b2:1801	B2	umständlich	cumbersome • long-winded	zahmetli • karmaşık • fazla ayrıntılı	LAB
 b2:1805	B2	unangebracht	inappropriate	yersiz • uygunsuz	DE
 b2:1806	B2	unanständig	indecent • improper	edepsiz • müstehcen • uygunsuz	LAB
 b2:1807	B2	unaufhörlich	incessant	sürekli • aralıksız	DE
@@ -7361,7 +7361,7 @@ b2:1852	B2	unüberlegt	rash	düşüncesiz • pervasız	DE
 b2:1853	B2	unvermeidlich	inevitable	kaçınılmaz	DE
 b2:1854	B2	unverzeihlich	unforgivable	affedilmez	DE
 b2:1855	B2	unwiderlegbar	irrefutable	çürütülemez • tartışılmaz	DE
-b2:1856	B2	unwillkürlich	involuntary	istemsiz • istemeden	DE
+b2:1856	B2	unwillkürlich	involuntary	istemsiz • istem dışı	LAB
 b2:1857	B2	unzählig	countless	sayısız	DE
 b2:1858	B2	unzulässig	inadmissible	kabul edilemez • izin verilmez	DE
 b2:1859	B2	üppig	lush	gür • bol	LAB
@@ -7924,7 +7924,7 @@ b2:2559	B2	erstechen	stab to death	bıçaklayarak öldürmek	DE
 b2:2560	B2	Halloween	Halloween	Cadılar Bayramı	DE
 b2:2561	B2	quasi	as it were	adeta	DE
 b2:2562	B2	bemerkenswert	remarkable	dikkate değer	DE
-b2:2563	B2	Abschaum	scum	ayaktakımı	DE
+b2:2563	B2	Abschaum	scum	pislik • ayaktakımı	LAB
 b2:2564	B2	andermal	another time	başka zaman	DE
 b2:2566	B2	hinrichten	execute	idam etmek	DE
 b2:2567	B2	Profil	a profile	profil	DE
@@ -8162,7 +8162,7 @@ b2:2843	B2	Alkoholiker	an alcoholic	alkolik	DE
 b2:2844	B2	Kurier	a courier	kurye	DE
 b2:2845	B2	evakuieren	evacuate	tahliye etmek	DE
 b2:2846	B2	Chauffeur	a chauffeur	özel şoför	LAB
-b2:2848	B2	ihretwegen	because of her	onun yüzünden	DE
+b2:2848	B2	ihretwegen	because of her	onun için • onun yüzünden	LAB
 b2:2849	B2	ausfindig machen	track down	arayıp bulmak • izini bulmak	LAB
 b2:2850	B2	christlich	Christian	Hristiyan	DE
 b2:2851	B2	Motto	a motto	düstur • şiar	LAB
@@ -8307,7 +8307,7 @@ c1:143	C1	Schwiegereltern	parents-in-law	eşin anne babası • kayınvalide ve 
 c1:144	C1	Schwiegermutter	a mother-in-law	kayınvalide • kaynana	DE
 c1:145	C1	Schwiegertochter	a daughter-in-law	gelin	DE
 c1:146	C1	Schwiegervater	a father-in-law	kayınpeder • kaynata	DE
-c1:147	C1	Selbstbedienung	self-service	self servis	DE
+c1:147	C1	Selbstbedienung	self-service	selfservis	LAB
 c1:148	C1	Stabhochspringen	pole vaulting	sırıkla atlama	DE
 c1:150	C1	stecken bleiben	get stuck	sıkışıp kalmak • saplanıp kalmak	DE
 c1:151	C1	Stellvertreter	a deputy	vekil • yardımcı	DE

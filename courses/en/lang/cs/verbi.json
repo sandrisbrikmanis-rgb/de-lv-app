@@ -1,0 +1,5985 @@
+[
+ {
+  "id": "a1:542",
+  "infinitive": {
+   "en": "be",
+   "cs": "být"
+  },
+  "present": {
+   "en": "I am · he is",
+   "cs": "já jsem · on je"
+  },
+  "continuous": {
+   "en": "he is being",
+   "cs": "on teď je"
+  },
+  "past": {
+   "en": "he was",
+   "cs": "on byl"
+  },
+  "perfect": {
+   "en": "he has been",
+   "cs": "on byl"
+  },
+  "future": {
+   "en": "he will be",
+   "cs": "on bude"
+  },
+  "participle": {
+   "en": "been",
+   "cs": "byl"
+  }
+ },
+ {
+  "id": "a1:261",
+  "infinitive": {
+   "en": "have",
+   "cs": "mít"
+  },
+  "present": {
+   "en": "I have · he has",
+   "cs": "já mám · on má"
+  },
+  "continuous": {
+   "en": "he is having",
+   "cs": "on teď má"
+  },
+  "past": {
+   "en": "he had",
+   "cs": "on měl"
+  },
+  "perfect": {
+   "en": "he has had",
+   "cs": "on měl"
+  },
+  "future": {
+   "en": "he will have",
+   "cs": "on bude mít"
+  },
+  "participle": {
+   "en": "had",
+   "cs": "měl"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "do",
+   "cs": "udělat • dělat"
+  },
+  "present": {
+   "en": "I do · he does",
+   "cs": "já dělám · on dělá"
+  },
+  "continuous": {
+   "en": "he is doing",
+   "cs": "on teď dělá"
+  },
+  "past": {
+   "en": "he did",
+   "cs": "on udělal"
+  },
+  "perfect": {
+   "en": "he has done",
+   "cs": "on udělal"
+  },
+  "future": {
+   "en": "he will do",
+   "cs": "on udělá"
+  },
+  "participle": {
+   "en": "done",
+   "cs": "udělán"
+  }
+ },
+ {
+  "id": "a1:319",
+  "infinitive": {
+   "en": "can",
+   "cs": "moct • umět"
+  },
+  "present": {
+   "en": "I can · he can",
+   "cs": "já můžu · on může"
+  },
+  "continuous": {
+   "en": "",
+   "cs": ""
+  },
+  "past": {
+   "en": "he could",
+   "cs": "on mohl"
+  },
+  "perfect": {
+   "en": "he has been able to",
+   "cs": "on mohl"
+  },
+  "future": {
+   "en": "he will be able to",
+   "cs": "on bude moct"
+  },
+  "participle": {
+   "en": "",
+   "cs": ""
+  }
+ },
+ {
+  "id": "a1:423",
+  "infinitive": {
+   "en": "must",
+   "cs": "muset"
+  },
+  "present": {
+   "en": "I must · he must",
+   "cs": "já musím · on musí"
+  },
+  "continuous": {
+   "en": "",
+   "cs": ""
+  },
+  "past": {
+   "en": "he had to",
+   "cs": "on musel"
+  },
+  "perfect": {
+   "en": "he has had to",
+   "cs": "on musel"
+  },
+  "future": {
+   "en": "he will have to",
+   "cs": "on bude muset"
+  },
+  "participle": {
+   "en": "",
+   "cs": ""
+  }
+ },
+ {
+  "id": "a1:564",
+  "infinitive": {
+   "en": "should",
+   "cs": "mít (měl bych)"
+  },
+  "present": {
+   "en": "I should · he should",
+   "cs": "já bych měl · on by měl"
+  },
+  "continuous": {
+   "en": "",
+   "cs": ""
+  },
+  "past": {
+   "en": "he should have (+ participle)",
+   "cs": "on měl (+ infinitiv)"
+  },
+  "perfect": {
+   "en": "",
+   "cs": ""
+  },
+  "future": {
+   "en": "",
+   "cs": ""
+  },
+  "participle": {
+   "en": "",
+   "cs": ""
+  }
+ },
+ {
+  "id": "a2:125",
+  "infinitive": {
+   "en": "arise",
+   "cs": "vzniknout • vznikat"
+  },
+  "present": {
+   "en": "it arises",
+   "cs": "to vzniká"
+  },
+  "continuous": {
+   "en": "it is arising",
+   "cs": "to teď vzniká"
+  },
+  "past": {
+   "en": "it arose",
+   "cs": "to vzniklo"
+  },
+  "perfect": {
+   "en": "it has arisen",
+   "cs": "to vzniklo"
+  },
+  "future": {
+   "en": "it will arise",
+   "cs": "to vznikne"
+  },
+  "participle": {
+   "en": "arisen",
+   "cs": "vznikl"
+  }
+ },
+ {
+  "id": "b2:717",
+  "infinitive": {
+   "en": "bear",
+   "cs": "snést • snášet"
+  },
+  "present": {
+   "en": "I bear · he bears",
+   "cs": "já snáším · on snáší"
+  },
+  "continuous": {
+   "en": "he is bearing",
+   "cs": "on teď snáší"
+  },
+  "past": {
+   "en": "he bore",
+   "cs": "on snesl"
+  },
+  "perfect": {
+   "en": "he has borne",
+   "cs": "on snesl"
+  },
+  "future": {
+   "en": "he will bear",
+   "cs": "on snese"
+  },
+  "participle": {
+   "en": "borne",
+   "cs": "snesen"
+  }
+ },
+ {
+  "id": "b1:2178",
+  "infinitive": {
+   "en": "beat",
+   "cs": "bít"
+  },
+  "present": {
+   "en": "I beat · he beats",
+   "cs": "já biji · on bije"
+  },
+  "continuous": {
+   "en": "he is beating",
+   "cs": "on teď bije"
+  },
+  "past": {
+   "en": "he beat",
+   "cs": "on bil"
+  },
+  "perfect": {
+   "en": "he has beaten",
+   "cs": "on bil"
+  },
+  "future": {
+   "en": "he will beat",
+   "cs": "on bude bít"
+  },
+  "participle": {
+   "en": "beaten",
+   "cs": "bit"
+  }
+ },
+ {
+  "id": "a1:657",
+  "infinitive": {
+   "en": "become",
+   "cs": "stát se • stávat se"
+  },
+  "present": {
+   "en": "I become · he becomes",
+   "cs": "já se stávám · on se stává"
+  },
+  "continuous": {
+   "en": "he is becoming",
+   "cs": "on se teď stává"
+  },
+  "past": {
+   "en": "he became",
+   "cs": "on se stal"
+  },
+  "perfect": {
+   "en": "he has become",
+   "cs": "on se stal"
+  },
+  "future": {
+   "en": "he will become",
+   "cs": "on se stane"
+  },
+  "participle": {
+   "en": "become",
+   "cs": "stal se"
+  }
+ },
+ {
+  "id": "a1:77",
+  "infinitive": {
+   "en": "begin",
+   "cs": "začít • začínat"
+  },
+  "present": {
+   "en": "I begin · he begins",
+   "cs": "já začínám · on začíná"
+  },
+  "continuous": {
+   "en": "he is beginning",
+   "cs": "on teď začíná"
+  },
+  "past": {
+   "en": "he began",
+   "cs": "on začal"
+  },
+  "perfect": {
+   "en": "he has begun",
+   "cs": "on začal"
+  },
+  "future": {
+   "en": "he will begin",
+   "cs": "on začne"
+  },
+  "participle": {
+   "en": "begun",
+   "cs": "začat"
+  }
+ },
+ {
+  "id": "b1:440",
+  "infinitive": {
+   "en": "bend",
+   "cs": "ohýbat"
+  },
+  "present": {
+   "en": "I bend · he bends",
+   "cs": "já ohýbám · on ohýbá"
+  },
+  "continuous": {
+   "en": "he is bending",
+   "cs": "on teď ohýbá"
+  },
+  "past": {
+   "en": "he bent",
+   "cs": "on ohýbal"
+  },
+  "perfect": {
+   "en": "he has bent",
+   "cs": "on ohýbal"
+  },
+  "future": {
+   "en": "he will bend",
+   "cs": "on bude ohýbat"
+  },
+  "participle": {
+   "en": "bent",
+   "cs": "ohýbán"
+  }
+ },
+ {
+  "id": "b1:3246",
+  "infinitive": {
+   "en": "bet",
+   "cs": "vsadit se • sázet se"
+  },
+  "present": {
+   "en": "I bet · he bets",
+   "cs": "já se sázím · on se sází"
+  },
+  "continuous": {
+   "en": "he is betting",
+   "cs": "on se teď sází"
+  },
+  "past": {
+   "en": "he bet",
+   "cs": "on se vsadil"
+  },
+  "perfect": {
+   "en": "he has bet",
+   "cs": "on se vsadil"
+  },
+  "future": {
+   "en": "he will bet",
+   "cs": "on se vsadí"
+  },
+  "participle": {
+   "en": "bet",
+   "cs": "vsadil se"
+  }
+ },
+ {
+  "id": "b2:2381",
+  "infinitive": {
+   "en": "bind",
+   "cs": "svázat • svazovat"
+  },
+  "present": {
+   "en": "I bind · he binds",
+   "cs": "já svazuji · on svazuje"
+  },
+  "continuous": {
+   "en": "he is binding",
+   "cs": "on teď svazuje"
+  },
+  "past": {
+   "en": "he bound",
+   "cs": "on svázal"
+  },
+  "perfect": {
+   "en": "he has bound",
+   "cs": "on svázal"
+  },
+  "future": {
+   "en": "he will bind",
+   "cs": "on sváže"
+  },
+  "participle": {
+   "en": "bound",
+   "cs": "svázán"
+  }
+ },
+ {
+  "id": "a2:223",
+  "infinitive": {
+   "en": "bite",
+   "cs": "kousat"
+  },
+  "present": {
+   "en": "I bite · he bites",
+   "cs": "já koušu · on kouše"
+  },
+  "continuous": {
+   "en": "he is biting",
+   "cs": "on teď kouše"
+  },
+  "past": {
+   "en": "he bit",
+   "cs": "on kousal"
+  },
+  "perfect": {
+   "en": "he has bitten",
+   "cs": "on kousal"
+  },
+  "future": {
+   "en": "he will bite",
+   "cs": "on bude kousat"
+  },
+  "participle": {
+   "en": "bitten",
+   "cs": "kousán"
+  }
+ },
+ {
+  "id": "a2:271",
+  "infinitive": {
+   "en": "bleed",
+   "cs": "krvácet"
+  },
+  "present": {
+   "en": "I bleed · he bleeds",
+   "cs": "já krvácím · on krvácí"
+  },
+  "continuous": {
+   "en": "he is bleeding",
+   "cs": "on teď krvácí"
+  },
+  "past": {
+   "en": "he bled",
+   "cs": "on krvácel"
+  },
+  "perfect": {
+   "en": "he has bled",
+   "cs": "on krvácel"
+  },
+  "future": {
+   "en": "he will bleed",
+   "cs": "on bude krvácet"
+  },
+  "participle": {
+   "en": "bled",
+   "cs": "krvácel"
+  }
+ },
+ {
+  "id": "a2:259",
+  "infinitive": {
+   "en": "blow",
+   "cs": "foukat"
+  },
+  "present": {
+   "en": "I blow · he blows",
+   "cs": "já foukám · on fouká"
+  },
+  "continuous": {
+   "en": "he is blowing",
+   "cs": "on teď fouká"
+  },
+  "past": {
+   "en": "he blew",
+   "cs": "on foukal"
+  },
+  "perfect": {
+   "en": "he has blown",
+   "cs": "on foukal"
+  },
+  "future": {
+   "en": "he will blow",
+   "cs": "on bude foukat"
+  },
+  "participle": {
+   "en": "blown",
+   "cs": "foukán"
+  }
+ },
+ {
+  "id": "a2:763",
+  "infinitive": {
+   "en": "break",
+   "cs": "rozbít • rozbíjet"
+  },
+  "present": {
+   "en": "I break · he breaks",
+   "cs": "já rozbíjím · on rozbíjí"
+  },
+  "continuous": {
+   "en": "he is breaking",
+   "cs": "on teď rozbíjí"
+  },
+  "past": {
+   "en": "he broke",
+   "cs": "on rozbil"
+  },
+  "perfect": {
+   "en": "he has broken",
+   "cs": "on rozbil"
+  },
+  "future": {
+   "en": "he will break",
+   "cs": "on rozbije"
+  },
+  "participle": {
+   "en": "broken",
+   "cs": "rozbit"
+  }
+ },
+ {
+  "id": "b2:1921",
+  "infinitive": {
+   "en": "breed",
+   "cs": "rozmnožovat se • chovat (zvířata)"
+  },
+  "present": {
+   "en": "I breed · he breeds",
+   "cs": "já se rozmnožuji · on se rozmnožuje"
+  },
+  "continuous": {
+   "en": "he is breeding",
+   "cs": "on se teď rozmnožuje"
+  },
+  "past": {
+   "en": "he bred",
+   "cs": "on se rozmnožoval"
+  },
+  "perfect": {
+   "en": "he has bred",
+   "cs": "on se rozmnožoval"
+  },
+  "future": {
+   "en": "he will breed",
+   "cs": "on se bude rozmnožovat"
+  },
+  "participle": {
+   "en": "bred",
+   "cs": "rozmnožoval se"
+  }
+ },
+ {
+  "id": "a1:111",
+  "infinitive": {
+   "en": "bring",
+   "cs": "přinést • přinášet"
+  },
+  "present": {
+   "en": "I bring · he brings",
+   "cs": "já přináším · on přináší"
+  },
+  "continuous": {
+   "en": "he is bringing",
+   "cs": "on teď přináší"
+  },
+  "past": {
+   "en": "he brought",
+   "cs": "on přinesl"
+  },
+  "perfect": {
+   "en": "he has brought",
+   "cs": "on přinesl"
+  },
+  "future": {
+   "en": "he will bring",
+   "cs": "on přinese"
+  },
+  "participle": {
+   "en": "brought",
+   "cs": "přinesen"
+  }
+ },
+ {
+  "id": "a2:206",
+  "infinitive": {
+   "en": "build",
+   "cs": "stavět"
+  },
+  "present": {
+   "en": "I build · he builds",
+   "cs": "já stavím · on staví"
+  },
+  "continuous": {
+   "en": "he is building",
+   "cs": "on teď staví"
+  },
+  "past": {
+   "en": "he built",
+   "cs": "on stavěl"
+  },
+  "perfect": {
+   "en": "he has built",
+   "cs": "on stavěl"
+  },
+  "future": {
+   "en": "he will build",
+   "cs": "on bude stavět"
+  },
+  "participle": {
+   "en": "built",
+   "cs": "stavěn"
+  }
+ },
+ {
+  "id": "a2:289",
+  "infinitive": {
+   "en": "burn",
+   "cs": "hořet"
+  },
+  "present": {
+   "en": "I burn · he burns",
+   "cs": "já hořím · on hoří"
+  },
+  "continuous": {
+   "en": "he is burning",
+   "cs": "on teď hoří"
+  },
+  "past": {
+   "en": "he burnt / burned",
+   "cs": "on hořel"
+  },
+  "perfect": {
+   "en": "he has burnt / burned",
+   "cs": "on hořel"
+  },
+  "future": {
+   "en": "he will burn",
+   "cs": "on bude hořet"
+  },
+  "participle": {
+   "en": "burnt / burned",
+   "cs": "hořel"
+  }
+ },
+ {
+  "id": "b1:2122",
+  "infinitive": {
+   "en": "burst",
+   "cs": "prasknout • praskat"
+  },
+  "present": {
+   "en": "it bursts",
+   "cs": "to praská"
+  },
+  "continuous": {
+   "en": "it is bursting",
+   "cs": "to teď praská"
+  },
+  "past": {
+   "en": "it burst",
+   "cs": "to prasklo"
+  },
+  "perfect": {
+   "en": "it has burst",
+   "cs": "to prasklo"
+  },
+  "future": {
+   "en": "it will burst",
+   "cs": "to praskne"
+  },
+  "participle": {
+   "en": "burst",
+   "cs": "praskl"
+  }
+ },
+ {
+  "id": "a1:307",
+  "infinitive": {
+   "en": "buy",
+   "cs": "koupit • kupovat"
+  },
+  "present": {
+   "en": "I buy · he buys",
+   "cs": "já kupuji · on kupuje"
+  },
+  "continuous": {
+   "en": "he is buying",
+   "cs": "on teď kupuje"
+  },
+  "past": {
+   "en": "he bought",
+   "cs": "on koupil"
+  },
+  "perfect": {
+   "en": "he has bought",
+   "cs": "on koupil"
+  },
+  "future": {
+   "en": "he will buy",
+   "cs": "on koupí"
+  },
+  "participle": {
+   "en": "bought",
+   "cs": "koupen"
+  }
+ },
+ {
+  "id": "a2:460",
+  "infinitive": {
+   "en": "catch",
+   "cs": "chytit • chytat"
+  },
+  "present": {
+   "en": "I catch · he catches",
+   "cs": "já chytám · on chytá"
+  },
+  "continuous": {
+   "en": "he is catching",
+   "cs": "on teď chytá"
+  },
+  "past": {
+   "en": "he caught",
+   "cs": "on chytil"
+  },
+  "perfect": {
+   "en": "he has caught",
+   "cs": "on chytil"
+  },
+  "future": {
+   "en": "he will catch",
+   "cs": "on chytí"
+  },
+  "participle": {
+   "en": "caught",
+   "cs": "chycen"
+  }
+ },
+ {
+  "id": "a2:1549",
+  "infinitive": {
+   "en": "choose",
+   "cs": "vybrat si • vybírat si"
+  },
+  "present": {
+   "en": "I choose · he chooses",
+   "cs": "já si vybírám · on si vybírá"
+  },
+  "continuous": {
+   "en": "he is choosing",
+   "cs": "on si teď vybírá"
+  },
+  "past": {
+   "en": "he chose",
+   "cs": "on si vybral"
+  },
+  "perfect": {
+   "en": "he has chosen",
+   "cs": "on si vybral"
+  },
+  "future": {
+   "en": "he will choose",
+   "cs": "on si vybere"
+  },
+  "participle": {
+   "en": "chosen",
+   "cs": "vybrán"
+  }
+ },
+ {
+  "id": "b2:2697",
+  "infinitive": {
+   "en": "cling",
+   "cs": "držet se"
+  },
+  "present": {
+   "en": "I cling · he clings",
+   "cs": "já se držím · on se drží"
+  },
+  "continuous": {
+   "en": "he is clinging",
+   "cs": "on se teď drží"
+  },
+  "past": {
+   "en": "he clung",
+   "cs": "on se držel"
+  },
+  "perfect": {
+   "en": "he has clung",
+   "cs": "on se držel"
+  },
+  "future": {
+   "en": "he will cling",
+   "cs": "on se bude držet"
+  },
+  "participle": {
+   "en": "clung",
+   "cs": "držel se"
+  }
+ },
+ {
+  "id": "a1:318",
+  "infinitive": {
+   "en": "come",
+   "cs": "přijít • přicházet"
+  },
+  "present": {
+   "en": "I come · he comes",
+   "cs": "já přicházím · on přichází"
+  },
+  "continuous": {
+   "en": "he is coming",
+   "cs": "on teď přichází"
+  },
+  "past": {
+   "en": "he came",
+   "cs": "on přišel"
+  },
+  "perfect": {
+   "en": "he has come",
+   "cs": "on přišel"
+  },
+  "future": {
+   "en": "he will come",
+   "cs": "on přijde"
+  },
+  "participle": {
+   "en": "come",
+   "cs": "přišel"
+  }
+ },
+ {
+  "id": "a1:320",
+  "infinitive": {
+   "en": "cost",
+   "cs": "stát (o ceně)"
+  },
+  "present": {
+   "en": "it costs",
+   "cs": "to stojí"
+  },
+  "continuous": {
+   "en": "",
+   "cs": ""
+  },
+  "past": {
+   "en": "it cost",
+   "cs": "to stálo"
+  },
+  "perfect": {
+   "en": "it has cost",
+   "cs": "to stálo"
+  },
+  "future": {
+   "en": "it will cost",
+   "cs": "to bude stát"
+  },
+  "participle": {
+   "en": "cost",
+   "cs": "stál"
+  }
+ },
+ {
+  "id": "a2:1241",
+  "infinitive": {
+   "en": "cut",
+   "cs": "řezat • krájet"
+  },
+  "present": {
+   "en": "I cut · he cuts",
+   "cs": "já řežu · on řeže"
+  },
+  "continuous": {
+   "en": "he is cutting",
+   "cs": "on teď řeže"
+  },
+  "past": {
+   "en": "he cut",
+   "cs": "on řezal"
+  },
+  "perfect": {
+   "en": "he has cut",
+   "cs": "on řezal"
+  },
+  "future": {
+   "en": "he will cut",
+   "cs": "on bude řezat"
+  },
+  "participle": {
+   "en": "cut",
+   "cs": "řezán"
+  }
+ },
+ {
+  "id": "a2:600",
+  "infinitive": {
+   "en": "dig",
+   "cs": "kopat"
+  },
+  "present": {
+   "en": "I dig · he digs",
+   "cs": "já kopu · on kope"
+  },
+  "continuous": {
+   "en": "he is digging",
+   "cs": "on teď kope"
+  },
+  "past": {
+   "en": "he dug",
+   "cs": "on kopal"
+  },
+  "perfect": {
+   "en": "he has dug",
+   "cs": "on kopal"
+  },
+  "future": {
+   "en": "he will dig",
+   "cs": "on bude kopat"
+  },
+  "participle": {
+   "en": "dug",
+   "cs": "kopán"
+  }
+ },
+ {
+  "id": "b1:2857",
+  "infinitive": {
+   "en": "dive",
+   "cs": "potápět se"
+  },
+  "present": {
+   "en": "I dive · he dives",
+   "cs": "já se potápím · on se potápí"
+  },
+  "continuous": {
+   "en": "he is diving",
+   "cs": "on se teď potápí"
+  },
+  "past": {
+   "en": "he dived",
+   "cs": "on se potápěl"
+  },
+  "perfect": {
+   "en": "he has dived",
+   "cs": "on se potápěl"
+  },
+  "future": {
+   "en": "he will dive",
+   "cs": "on se bude potápět"
+  },
+  "participle": {
+   "en": "dived",
+   "cs": "potápěl se"
+  }
+ },
+ {
+  "id": "a2:1595",
+  "infinitive": {
+   "en": "draw",
+   "cs": "kreslit"
+  },
+  "present": {
+   "en": "I draw · he draws",
+   "cs": "já kreslím · on kreslí"
+  },
+  "continuous": {
+   "en": "he is drawing",
+   "cs": "on teď kreslí"
+  },
+  "past": {
+   "en": "he drew",
+   "cs": "on kreslil"
+  },
+  "perfect": {
+   "en": "he has drawn",
+   "cs": "on kreslil"
+  },
+  "future": {
+   "en": "he will draw",
+   "cs": "on bude kreslit"
+  },
+  "participle": {
+   "en": "drawn",
+   "cs": "kreslen"
+  }
+ },
+ {
+  "id": "a2:1465",
+  "infinitive": {
+   "en": "dream",
+   "cs": "snít"
+  },
+  "present": {
+   "en": "I dream · he dreams",
+   "cs": "já sním · on sní"
+  },
+  "continuous": {
+   "en": "he is dreaming",
+   "cs": "on teď sní"
+  },
+  "past": {
+   "en": "he dreamt / dreamed",
+   "cs": "on snil"
+  },
+  "perfect": {
+   "en": "he has dreamt / dreamed",
+   "cs": "on snil"
+  },
+  "future": {
+   "en": "he will dream",
+   "cs": "on bude snít"
+  },
+  "participle": {
+   "en": "dreamt / dreamed",
+   "cs": "snil"
+  }
+ },
+ {
+  "id": "a1:604",
+  "infinitive": {
+   "en": "drink",
+   "cs": "pít"
+  },
+  "present": {
+   "en": "I drink · he drinks",
+   "cs": "já piji · on pije"
+  },
+  "continuous": {
+   "en": "he is drinking",
+   "cs": "on teď pije"
+  },
+  "past": {
+   "en": "he drank",
+   "cs": "on pil"
+  },
+  "perfect": {
+   "en": "he has drunk",
+   "cs": "on pil"
+  },
+  "future": {
+   "en": "he will drink",
+   "cs": "on bude pít"
+  },
+  "participle": {
+   "en": "drunk",
+   "cs": "pit"
+  }
+ },
+ {
+  "id": "a1:172",
+  "infinitive": {
+   "en": "drive",
+   "cs": "jet (autem) • řídit (auto)"
+  },
+  "present": {
+   "en": "I drive · he drives",
+   "cs": "já jedu · on jede"
+  },
+  "continuous": {
+   "en": "he is driving",
+   "cs": "on teď jede"
+  },
+  "past": {
+   "en": "he drove",
+   "cs": "on jel"
+  },
+  "perfect": {
+   "en": "he has driven",
+   "cs": "on jel"
+  },
+  "future": {
+   "en": "he will drive",
+   "cs": "on pojede"
+  },
+  "participle": {
+   "en": "driven",
+   "cs": "jel"
+  }
+ },
+ {
+  "id": "a1:690",
+  "infinitive": {
+   "en": "eat",
+   "cs": "jíst"
+  },
+  "present": {
+   "en": "I eat · he eats",
+   "cs": "já jím · on jí"
+  },
+  "continuous": {
+   "en": "he is eating",
+   "cs": "on teď jí"
+  },
+  "past": {
+   "en": "he ate",
+   "cs": "on jedl"
+  },
+  "perfect": {
+   "en": "he has eaten",
+   "cs": "on jedl"
+  },
+  "future": {
+   "en": "he will eat",
+   "cs": "on bude jíst"
+  },
+  "participle": {
+   "en": "eaten",
+   "cs": "jeden"
+  }
+ },
+ {
+  "id": "a2:456",
+  "infinitive": {
+   "en": "fall",
+   "cs": "spadnout • padat"
+  },
+  "present": {
+   "en": "I fall · he falls",
+   "cs": "já padám · on padá"
+  },
+  "continuous": {
+   "en": "he is falling",
+   "cs": "on teď padá"
+  },
+  "past": {
+   "en": "he fell",
+   "cs": "on spadl"
+  },
+  "perfect": {
+   "en": "he has fallen",
+   "cs": "on spadl"
+  },
+  "future": {
+   "en": "he will fall",
+   "cs": "on spadne"
+  },
+  "participle": {
+   "en": "fallen",
+   "cs": "spadl"
+  }
+ },
+ {
+  "id": "a2:549",
+  "infinitive": {
+   "en": "feed",
+   "cs": "krmit"
+  },
+  "present": {
+   "en": "I feed · he feeds",
+   "cs": "já krmím · on krmí"
+  },
+  "continuous": {
+   "en": "he is feeding",
+   "cs": "on teď krmí"
+  },
+  "past": {
+   "en": "he fed",
+   "cs": "on krmil"
+  },
+  "perfect": {
+   "en": "he has fed",
+   "cs": "on krmil"
+  },
+  "future": {
+   "en": "he will feed",
+   "cs": "on bude krmit"
+  },
+  "participle": {
+   "en": "fed",
+   "cs": "krmen"
+  }
+ },
+ {
+  "id": "a2:538",
+  "infinitive": {
+   "en": "feel",
+   "cs": "cítit"
+  },
+  "present": {
+   "en": "I feel · he feels",
+   "cs": "já cítím · on cítí"
+  },
+  "continuous": {
+   "en": "he is feeling",
+   "cs": "on teď cítí"
+  },
+  "past": {
+   "en": "he felt",
+   "cs": "on cítil"
+  },
+  "perfect": {
+   "en": "he has felt",
+   "cs": "on cítil"
+  },
+  "future": {
+   "en": "he will feel",
+   "cs": "on bude cítit"
+  },
+  "participle": {
+   "en": "felt",
+   "cs": "cítěn"
+  }
+ },
+ {
+  "id": "b1:1460",
+  "infinitive": {
+   "en": "fight",
+   "cs": "bojovat"
+  },
+  "present": {
+   "en": "I fight · he fights",
+   "cs": "já bojuji · on bojuje"
+  },
+  "continuous": {
+   "en": "he is fighting",
+   "cs": "on teď bojuje"
+  },
+  "past": {
+   "en": "he fought",
+   "cs": "on bojoval"
+  },
+  "perfect": {
+   "en": "he has fought",
+   "cs": "on bojoval"
+  },
+  "future": {
+   "en": "he will fight",
+   "cs": "on bude bojovat"
+  },
+  "participle": {
+   "en": "fought",
+   "cs": "bojoval"
+  }
+ },
+ {
+  "id": "a1:187",
+  "infinitive": {
+   "en": "find",
+   "cs": "najít • nacházet"
+  },
+  "present": {
+   "en": "I find · he finds",
+   "cs": "já nacházím · on nachází"
+  },
+  "continuous": {
+   "en": "he is finding",
+   "cs": "on teď nachází"
+  },
+  "past": {
+   "en": "he found",
+   "cs": "on našel"
+  },
+  "perfect": {
+   "en": "he has found",
+   "cs": "on našel"
+  },
+  "future": {
+   "en": "he will find",
+   "cs": "on najde"
+  },
+  "participle": {
+   "en": "found",
+   "cs": "nalezen"
+  }
+ },
+ {
+  "id": "a1:471",
+  "infinitive": {
+   "en": "fit",
+   "cs": "sedět (o oblečení) • pasovat"
+  },
+  "present": {
+   "en": "it fits",
+   "cs": "to sedí"
+  },
+  "continuous": {
+   "en": "",
+   "cs": ""
+  },
+  "past": {
+   "en": "it fitted",
+   "cs": "to sedělo"
+  },
+  "perfect": {
+   "en": "it has fitted",
+   "cs": "to sedělo"
+  },
+  "future": {
+   "en": "it will fit",
+   "cs": "to bude sedět"
+  },
+  "participle": {
+   "en": "fitted",
+   "cs": "seděl"
+  }
+ },
+ {
+  "id": "b1:910",
+  "infinitive": {
+   "en": "flee",
+   "cs": "utéct • utíkat"
+  },
+  "present": {
+   "en": "I flee · he flees",
+   "cs": "já utíkám · on utíká"
+  },
+  "continuous": {
+   "en": "he is fleeing",
+   "cs": "on teď utíká"
+  },
+  "past": {
+   "en": "he fled",
+   "cs": "on utekl"
+  },
+  "perfect": {
+   "en": "he has fled",
+   "cs": "on utekl"
+  },
+  "future": {
+   "en": "he will flee",
+   "cs": "on uteče"
+  },
+  "participle": {
+   "en": "fled",
+   "cs": "utekl"
+  }
+ },
+ {
+  "id": "a1:192",
+  "infinitive": {
+   "en": "fly",
+   "cs": "letět • létat"
+  },
+  "present": {
+   "en": "I fly · he flies",
+   "cs": "já letím · on letí"
+  },
+  "continuous": {
+   "en": "he is flying",
+   "cs": "on teď letí"
+  },
+  "past": {
+   "en": "he flew",
+   "cs": "on letěl"
+  },
+  "perfect": {
+   "en": "he has flown",
+   "cs": "on letěl"
+  },
+  "future": {
+   "en": "he will fly",
+   "cs": "on poletí"
+  },
+  "participle": {
+   "en": "flown",
+   "cs": "letěl"
+  }
+ },
+ {
+  "id": "a2:1508",
+  "infinitive": {
+   "en": "forbid",
+   "cs": "zakázat • zakazovat"
+  },
+  "present": {
+   "en": "I forbid · he forbids",
+   "cs": "já zakazuji · on zakazuje"
+  },
+  "continuous": {
+   "en": "he is forbidding",
+   "cs": "on teď zakazuje"
+  },
+  "past": {
+   "en": "he forbade",
+   "cs": "on zakázal"
+  },
+  "perfect": {
+   "en": "he has forbidden",
+   "cs": "on zakázal"
+  },
+  "future": {
+   "en": "he will forbid",
+   "cs": "on zakáže"
+  },
+  "participle": {
+   "en": "forbidden",
+   "cs": "zakázán"
+  }
+ },
+ {
+  "id": "b2:1985",
+  "infinitive": {
+   "en": "foresee",
+   "cs": "předvídat"
+  },
+  "present": {
+   "en": "I foresee · he foresees",
+   "cs": "já předvídám · on předvídá"
+  },
+  "continuous": {
+   "en": "he is foreseeing",
+   "cs": "on teď předvídá"
+  },
+  "past": {
+   "en": "he foresaw",
+   "cs": "on předvídal"
+  },
+  "perfect": {
+   "en": "he has foreseen",
+   "cs": "on předvídal"
+  },
+  "future": {
+   "en": "he will foresee",
+   "cs": "on bude předvídat"
+  },
+  "participle": {
+   "en": "foreseen",
+   "cs": "předvídán"
+  }
+ },
+ {
+  "id": "a2:1513",
+  "infinitive": {
+   "en": "forget",
+   "cs": "zapomenout • zapomínat"
+  },
+  "present": {
+   "en": "I forget · he forgets",
+   "cs": "já zapomínám · on zapomíná"
+  },
+  "continuous": {
+   "en": "he is forgetting",
+   "cs": "on teď zapomíná"
+  },
+  "past": {
+   "en": "he forgot",
+   "cs": "on zapomněl"
+  },
+  "perfect": {
+   "en": "he has forgotten",
+   "cs": "on zapomněl"
+  },
+  "future": {
+   "en": "he will forget",
+   "cs": "on zapomene"
+  },
+  "participle": {
+   "en": "forgotten",
+   "cs": "zapomenut"
+  }
+ },
+ {
+  "id": "b1:3130",
+  "infinitive": {
+   "en": "forgive",
+   "cs": "odpustit • odpouštět"
+  },
+  "present": {
+   "en": "I forgive · he forgives",
+   "cs": "já odpouštím · on odpouští"
+  },
+  "continuous": {
+   "en": "he is forgiving",
+   "cs": "on teď odpouští"
+  },
+  "past": {
+   "en": "he forgave",
+   "cs": "on odpustil"
+  },
+  "perfect": {
+   "en": "he has forgiven",
+   "cs": "on odpustil"
+  },
+  "future": {
+   "en": "he will forgive",
+   "cs": "on odpustí"
+  },
+  "participle": {
+   "en": "forgiven",
+   "cs": "odpuštěn"
+  }
+ },
+ {
+  "id": "a2:527",
+  "infinitive": {
+   "en": "freeze",
+   "cs": "mrznout"
+  },
+  "present": {
+   "en": "I freeze · he freezes",
+   "cs": "já mrznu · on mrzne"
+  },
+  "continuous": {
+   "en": "he is freezing",
+   "cs": "on teď mrzne"
+  },
+  "past": {
+   "en": "he froze",
+   "cs": "on mrzl"
+  },
+  "perfect": {
+   "en": "he has frozen",
+   "cs": "on mrzl"
+  },
+  "future": {
+   "en": "he will freeze",
+   "cs": "on bude mrznout"
+  },
+  "participle": {
+   "en": "frozen",
+   "cs": "mrzl"
+  }
+ },
+ {
+  "id": "a1:82",
+  "infinitive": {
+   "en": "get",
+   "cs": "dostat • dostávat"
+  },
+  "present": {
+   "en": "I get · he gets",
+   "cs": "já dostávám · on dostává"
+  },
+  "continuous": {
+   "en": "he is getting",
+   "cs": "on teď dostává"
+  },
+  "past": {
+   "en": "he got",
+   "cs": "on dostal"
+  },
+  "perfect": {
+   "en": "he has got",
+   "cs": "on dostal"
+  },
+  "future": {
+   "en": "he will get",
+   "cs": "on dostane"
+  },
+  "participle": {
+   "en": "got",
+   "cs": "dostal"
+  }
+ },
+ {
+  "id": "a1:223",
+  "infinitive": {
+   "en": "give",
+   "cs": "dát • dávat"
+  },
+  "present": {
+   "en": "I give · he gives",
+   "cs": "já dávám · on dává"
+  },
+  "continuous": {
+   "en": "he is giving",
+   "cs": "on teď dává"
+  },
+  "past": {
+   "en": "he gave",
+   "cs": "on dal"
+  },
+  "perfect": {
+   "en": "he has given",
+   "cs": "on dal"
+  },
+  "future": {
+   "en": "he will give",
+   "cs": "on dá"
+  },
+  "participle": {
+   "en": "given",
+   "cs": "dán"
+  }
+ },
+ {
+  "id": "a1:227",
+  "infinitive": {
+   "en": "go",
+   "cs": "jít"
+  },
+  "present": {
+   "en": "I go · he goes",
+   "cs": "já jdu · on jde"
+  },
+  "continuous": {
+   "en": "he is going",
+   "cs": "on teď jde"
+  },
+  "past": {
+   "en": "he went",
+   "cs": "on šel"
+  },
+  "perfect": {
+   "en": "he has gone",
+   "cs": "on šel"
+  },
+  "future": {
+   "en": "he will go",
+   "cs": "on půjde"
+  },
+  "participle": {
+   "en": "gone",
+   "cs": "šel"
+  }
+ },
+ {
+  "id": "b1:1817",
+  "infinitive": {
+   "en": "grind",
+   "cs": "mlít"
+  },
+  "present": {
+   "en": "I grind · he grinds",
+   "cs": "já melu · on mele"
+  },
+  "continuous": {
+   "en": "he is grinding",
+   "cs": "on teď mele"
+  },
+  "past": {
+   "en": "he ground",
+   "cs": "on mlel"
+  },
+  "perfect": {
+   "en": "he has ground",
+   "cs": "on mlel"
+  },
+  "future": {
+   "en": "he will grind",
+   "cs": "on bude mlít"
+  },
+  "participle": {
+   "en": "ground",
+   "cs": "mlet"
+  }
+ },
+ {
+  "id": "a2:1547",
+  "infinitive": {
+   "en": "grow",
+   "cs": "růst"
+  },
+  "present": {
+   "en": "I grow · he grows",
+   "cs": "já rostu · on roste"
+  },
+  "continuous": {
+   "en": "he is growing",
+   "cs": "on teď roste"
+  },
+  "past": {
+   "en": "he grew",
+   "cs": "on rostl"
+  },
+  "perfect": {
+   "en": "he has grown",
+   "cs": "on rostl"
+  },
+  "future": {
+   "en": "he will grow",
+   "cs": "on poroste"
+  },
+  "participle": {
+   "en": "grown",
+   "cs": "rostl"
+  }
+ },
+ {
+  "id": "a2:631",
+  "infinitive": {
+   "en": "hang",
+   "cs": "viset • věšet"
+  },
+  "present": {
+   "en": "I hang · he hangs",
+   "cs": "já visím · on visí"
+  },
+  "continuous": {
+   "en": "he is hanging",
+   "cs": "on teď visí"
+  },
+  "past": {
+   "en": "he hung",
+   "cs": "on visel"
+  },
+  "perfect": {
+   "en": "he has hung",
+   "cs": "on visel"
+  },
+  "future": {
+   "en": "he will hang",
+   "cs": "on bude viset"
+  },
+  "participle": {
+   "en": "hung",
+   "cs": "visel"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "hear",
+   "cs": "slyšet"
+  },
+  "present": {
+   "en": "I hear · he hears",
+   "cs": "já slyším · on slyší"
+  },
+  "continuous": {
+   "en": "",
+   "cs": ""
+  },
+  "past": {
+   "en": "he heard",
+   "cs": "on slyšel"
+  },
+  "perfect": {
+   "en": "he has heard",
+   "cs": "on slyšel"
+  },
+  "future": {
+   "en": "he will hear",
+   "cs": "on bude slyšet"
+  },
+  "participle": {
+   "en": "heard",
+   "cs": "slyšen"
+  }
+ },
+ {
+  "id": "a2:1525",
+  "infinitive": {
+   "en": "hide",
+   "cs": "schovat • schovávat"
+  },
+  "present": {
+   "en": "I hide · he hides",
+   "cs": "já schovávám · on schovává"
+  },
+  "continuous": {
+   "en": "he is hiding",
+   "cs": "on teď schovává"
+  },
+  "past": {
+   "en": "he hid",
+   "cs": "on schoval"
+  },
+  "perfect": {
+   "en": "he has hidden",
+   "cs": "on schoval"
+  },
+  "future": {
+   "en": "he will hide",
+   "cs": "on schová"
+  },
+  "participle": {
+   "en": "hidden",
+   "cs": "schován"
+  }
+ },
+ {
+  "id": "a2:1225",
+  "infinitive": {
+   "en": "hit",
+   "cs": "udeřit • bít"
+  },
+  "present": {
+   "en": "I hit · he hits",
+   "cs": "já biji · on bije"
+  },
+  "continuous": {
+   "en": "he is hitting",
+   "cs": "on teď bije"
+  },
+  "past": {
+   "en": "he hit",
+   "cs": "on udeřil"
+  },
+  "perfect": {
+   "en": "he has hit",
+   "cs": "on udeřil"
+  },
+  "future": {
+   "en": "he will hit",
+   "cs": "on udeří"
+  },
+  "participle": {
+   "en": "hit",
+   "cs": "udeřen"
+  }
+ },
+ {
+  "id": "a1:265",
+  "infinitive": {
+   "en": "hold",
+   "cs": "držet"
+  },
+  "present": {
+   "en": "I hold · he holds",
+   "cs": "já držím · on drží"
+  },
+  "continuous": {
+   "en": "he is holding",
+   "cs": "on teď drží"
+  },
+  "past": {
+   "en": "he held",
+   "cs": "on držel"
+  },
+  "perfect": {
+   "en": "he has held",
+   "cs": "on držel"
+  },
+  "future": {
+   "en": "he will hold",
+   "cs": "on bude držet"
+  },
+  "participle": {
+   "en": "held",
+   "cs": "držen"
+  }
+ },
+ {
+  "id": "a2:1569",
+  "infinitive": {
+   "en": "hurt",
+   "cs": "zranit • zraňovat"
+  },
+  "present": {
+   "en": "I hurt · he hurts",
+   "cs": "já zraňuji · on zraňuje"
+  },
+  "continuous": {
+   "en": "he is hurting",
+   "cs": "on teď zraňuje"
+  },
+  "past": {
+   "en": "he hurt",
+   "cs": "on zranil"
+  },
+  "perfect": {
+   "en": "he has hurt",
+   "cs": "on zranil"
+  },
+  "future": {
+   "en": "he will hurt",
+   "cs": "on zraní"
+  },
+  "participle": {
+   "en": "hurt",
+   "cs": "zraněn"
+  }
+ },
+ {
+  "id": "a2:221",
+  "infinitive": {
+   "en": "keep",
+   "cs": "ponechat si • ponechávat si"
+  },
+  "present": {
+   "en": "I keep · he keeps",
+   "cs": "já si ponechávám · on si ponechává"
+  },
+  "continuous": {
+   "en": "he is keeping",
+   "cs": "on si teď ponechává"
+  },
+  "past": {
+   "en": "he kept",
+   "cs": "on si ponechal"
+  },
+  "perfect": {
+   "en": "he has kept",
+   "cs": "on si ponechal"
+  },
+  "future": {
+   "en": "he will keep",
+   "cs": "on si ponechá"
+  },
+  "participle": {
+   "en": "kept",
+   "cs": "ponechán"
+  }
+ },
+ {
+  "id": "a2:822",
+  "infinitive": {
+   "en": "kneel",
+   "cs": "klečet"
+  },
+  "present": {
+   "en": "I kneel · he kneels",
+   "cs": "já klečím · on klečí"
+  },
+  "continuous": {
+   "en": "he is kneeling",
+   "cs": "on teď klečí"
+  },
+  "past": {
+   "en": "he knelt",
+   "cs": "on klečel"
+  },
+  "perfect": {
+   "en": "he has knelt",
+   "cs": "on klečel"
+  },
+  "future": {
+   "en": "he will kneel",
+   "cs": "on bude klečet"
+  },
+  "participle": {
+   "en": "knelt",
+   "cs": "klečel"
+  }
+ },
+ {
+  "id": "a1:311",
+  "infinitive": {
+   "en": "know",
+   "cs": "vědět • znát"
+  },
+  "present": {
+   "en": "I know · he knows",
+   "cs": "já vím · on ví"
+  },
+  "continuous": {
+   "en": "",
+   "cs": ""
+  },
+  "past": {
+   "en": "he knew",
+   "cs": "on věděl"
+  },
+  "perfect": {
+   "en": "he has known",
+   "cs": "on věděl"
+  },
+  "future": {
+   "en": "he will know",
+   "cs": "on bude vědět"
+  },
+  "participle": {
+   "en": "known",
+   "cs": "věděl"
+  }
+ },
+ {
+  "id": "a2:889",
+  "infinitive": {
+   "en": "lay",
+   "cs": "položit • pokládat"
+  },
+  "present": {
+   "en": "I lay · he lays",
+   "cs": "já pokládám · on pokládá"
+  },
+  "continuous": {
+   "en": "he is laying",
+   "cs": "on teď pokládá"
+  },
+  "past": {
+   "en": "he laid",
+   "cs": "on položil"
+  },
+  "perfect": {
+   "en": "he has laid",
+   "cs": "on položil"
+  },
+  "future": {
+   "en": "he will lay",
+   "cs": "on položí"
+  },
+  "participle": {
+   "en": "laid",
+   "cs": "položen"
+  }
+ },
+ {
+  "id": "a2:539",
+  "infinitive": {
+   "en": "lead",
+   "cs": "vést"
+  },
+  "present": {
+   "en": "I lead · he leads",
+   "cs": "já vedu · on vede"
+  },
+  "continuous": {
+   "en": "he is leading",
+   "cs": "on teď vede"
+  },
+  "past": {
+   "en": "he led",
+   "cs": "on vedl"
+  },
+  "perfect": {
+   "en": "he has led",
+   "cs": "on vedl"
+  },
+  "future": {
+   "en": "he will lead",
+   "cs": "on povede"
+  },
+  "participle": {
+   "en": "led",
+   "cs": "veden"
+  }
+ },
+ {
+  "id": "b1:120",
+  "infinitive": {
+   "en": "lean",
+   "cs": "opřít se • opírat se"
+  },
+  "present": {
+   "en": "I lean · he leans",
+   "cs": "já se opírám · on se opírá"
+  },
+  "continuous": {
+   "en": "he is leaning",
+   "cs": "on se teď opírá"
+  },
+  "past": {
+   "en": "he leaned / leant",
+   "cs": "on se opřel"
+  },
+  "perfect": {
+   "en": "he has leaned / leant",
+   "cs": "on se opřel"
+  },
+  "future": {
+   "en": "he will lean",
+   "cs": "on se opře"
+  },
+  "participle": {
+   "en": "leaned / leant",
+   "cs": "opřel se"
+  }
+ },
+ {
+  "id": "a1:4",
+  "infinitive": {
+   "en": "learn",
+   "cs": "učit se"
+  },
+  "present": {
+   "en": "I learn · he learns",
+   "cs": "já se učím · on se učí"
+  },
+  "continuous": {
+   "en": "he is learning",
+   "cs": "on se teď učí"
+  },
+  "past": {
+   "en": "he learnt / learned",
+   "cs": "on se učil"
+  },
+  "perfect": {
+   "en": "he has learnt / learned",
+   "cs": "on se učil"
+  },
+  "future": {
+   "en": "he will learn",
+   "cs": "on se bude učit"
+  },
+  "participle": {
+   "en": "learnt / learned",
+   "cs": "učil se"
+  }
+ },
+ {
+  "id": "a2:2",
+  "infinitive": {
+   "en": "leave",
+   "cs": "odjet • odjíždět"
+  },
+  "present": {
+   "en": "I leave · he leaves",
+   "cs": "já odjíždím · on odjíždí"
+  },
+  "continuous": {
+   "en": "he is leaving",
+   "cs": "on teď odjíždí"
+  },
+  "past": {
+   "en": "he left",
+   "cs": "on odjel"
+  },
+  "perfect": {
+   "en": "he has left",
+   "cs": "on odjel"
+  },
+  "future": {
+   "en": "he will leave",
+   "cs": "on odjede"
+  },
+  "participle": {
+   "en": "left",
+   "cs": "odjel"
+  }
+ },
+ {
+  "id": "a2:877",
+  "infinitive": {
+   "en": "lend",
+   "cs": "půjčit • půjčovat"
+  },
+  "present": {
+   "en": "I lend · he lends",
+   "cs": "já půjčuji · on půjčuje"
+  },
+  "continuous": {
+   "en": "he is lending",
+   "cs": "on teď půjčuje"
+  },
+  "past": {
+   "en": "he lent",
+   "cs": "on půjčil"
+  },
+  "perfect": {
+   "en": "he has lent",
+   "cs": "on půjčil"
+  },
+  "future": {
+   "en": "he will lend",
+   "cs": "on půjčí"
+  },
+  "participle": {
+   "en": "lent",
+   "cs": "půjčen"
+  }
+ },
+ {
+  "id": "a1:356",
+  "infinitive": {
+   "en": "let",
+   "cs": "nechat • nechávat"
+  },
+  "present": {
+   "en": "I let · he lets",
+   "cs": "já nechávám · on nechává"
+  },
+  "continuous": {
+   "en": "he is letting",
+   "cs": "on teď nechává"
+  },
+  "past": {
+   "en": "he let",
+   "cs": "on nechal"
+  },
+  "perfect": {
+   "en": "he has let",
+   "cs": "on nechal"
+  },
+  "future": {
+   "en": "he will let",
+   "cs": "on nechá"
+  },
+  "participle": {
+   "en": "let",
+   "cs": "nechán"
+  }
+ },
+ {
+  "id": "a1:377",
+  "infinitive": {
+   "en": "lie",
+   "cs": "ležet"
+  },
+  "present": {
+   "en": "I lie · he lies",
+   "cs": "já ležím · on leží"
+  },
+  "continuous": {
+   "en": "he is lying",
+   "cs": "on teď leží"
+  },
+  "past": {
+   "en": "he lay",
+   "cs": "on ležel"
+  },
+  "perfect": {
+   "en": "he has lain",
+   "cs": "on ležel"
+  },
+  "future": {
+   "en": "he will lie",
+   "cs": "on bude ležet"
+  },
+  "participle": {
+   "en": "lain",
+   "cs": "ležel"
+  }
+ },
+ {
+  "id": "a2:75",
+  "infinitive": {
+   "en": "light",
+   "cs": "zapálit • zapalovat"
+  },
+  "present": {
+   "en": "I light · he lights",
+   "cs": "já zapaluji · on zapaluje"
+  },
+  "continuous": {
+   "en": "he is lighting",
+   "cs": "on teď zapaluje"
+  },
+  "past": {
+   "en": "he lit",
+   "cs": "on zapálil"
+  },
+  "perfect": {
+   "en": "he has lit",
+   "cs": "on zapálil"
+  },
+  "future": {
+   "en": "he will light",
+   "cs": "on zapálí"
+  },
+  "participle": {
+   "en": "lit",
+   "cs": "zapálen"
+  }
+ },
+ {
+  "id": "a1:620",
+  "infinitive": {
+   "en": "lose",
+   "cs": "ztratit • ztrácet"
+  },
+  "present": {
+   "en": "I lose · he loses",
+   "cs": "já ztrácím · on ztrácí"
+  },
+  "continuous": {
+   "en": "he is losing",
+   "cs": "on teď ztrácí"
+  },
+  "past": {
+   "en": "he lost",
+   "cs": "on ztratil"
+  },
+  "perfect": {
+   "en": "he has lost",
+   "cs": "on ztratil"
+  },
+  "future": {
+   "en": "he will lose",
+   "cs": "on ztratí"
+  },
+  "participle": {
+   "en": "lost",
+   "cs": "ztracen"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "make",
+   "cs": "udělat • dělat"
+  },
+  "present": {
+   "en": "I make · he makes",
+   "cs": "já dělám · on dělá"
+  },
+  "continuous": {
+   "en": "he is making",
+   "cs": "on teď dělá"
+  },
+  "past": {
+   "en": "he made",
+   "cs": "on udělal"
+  },
+  "perfect": {
+   "en": "he has made",
+   "cs": "on udělal"
+  },
+  "future": {
+   "en": "he will make",
+   "cs": "on udělá"
+  },
+  "participle": {
+   "en": "made",
+   "cs": "udělán"
+  }
+ },
+ {
+  "id": "a1:75",
+  "infinitive": {
+   "en": "mean",
+   "cs": "myslet (chtít říct) • znamenat"
+  },
+  "present": {
+   "en": "I mean · he means",
+   "cs": "já myslím · on myslí"
+  },
+  "continuous": {
+   "en": "",
+   "cs": ""
+  },
+  "past": {
+   "en": "he meant",
+   "cs": "on myslel"
+  },
+  "perfect": {
+   "en": "he has meant",
+   "cs": "on myslel"
+  },
+  "future": {
+   "en": "he will mean",
+   "cs": "on bude myslet"
+  },
+  "participle": {
+   "en": "meant",
+   "cs": "myšlen"
+  }
+ },
+ {
+  "id": "a2:1300",
+  "infinitive": {
+   "en": "meet",
+   "cs": "setkat se • setkávat se"
+  },
+  "present": {
+   "en": "I meet · he meets",
+   "cs": "já se setkávám · on se setkává"
+  },
+  "continuous": {
+   "en": "he is meeting",
+   "cs": "on se teď setkává"
+  },
+  "past": {
+   "en": "he met",
+   "cs": "on se setkal"
+  },
+  "perfect": {
+   "en": "he has met",
+   "cs": "on se setkal"
+  },
+  "future": {
+   "en": "he will meet",
+   "cs": "on se setká"
+  },
+  "participle": {
+   "en": "met",
+   "cs": "setkal se"
+  }
+ },
+ {
+  "id": "b1:1396",
+  "infinitive": {
+   "en": "mislead",
+   "cs": "uvést v omyl • uvádět v omyl"
+  },
+  "present": {
+   "en": "I mislead · he misleads",
+   "cs": "já uvádím v omyl · on uvádí v omyl"
+  },
+  "continuous": {
+   "en": "he is misleading",
+   "cs": "on teď uvádí v omyl"
+  },
+  "past": {
+   "en": "he misled",
+   "cs": "on uvedl v omyl"
+  },
+  "perfect": {
+   "en": "he has misled",
+   "cs": "on uvedl v omyl"
+  },
+  "future": {
+   "en": "he will mislead",
+   "cs": "on uvede v omyl"
+  },
+  "participle": {
+   "en": "misled",
+   "cs": "uveden v omyl"
+  }
+ },
+ {
+  "id": "b1:1816",
+  "infinitive": {
+   "en": "mow",
+   "cs": "sekat (trávu) • kosit"
+  },
+  "present": {
+   "en": "I mow · he mows",
+   "cs": "já sekám · on seká"
+  },
+  "continuous": {
+   "en": "he is mowing",
+   "cs": "on teď seká"
+  },
+  "past": {
+   "en": "he mowed",
+   "cs": "on sekal"
+  },
+  "perfect": {
+   "en": "he has mown / mowed",
+   "cs": "on sekal"
+  },
+  "future": {
+   "en": "he will mow",
+   "cs": "on bude sekat"
+  },
+  "participle": {
+   "en": "mown / mowed",
+   "cs": "sekán"
+  }
+ },
+ {
+  "id": "b1:2958",
+  "infinitive": {
+   "en": "overcome",
+   "cs": "překonat • překonávat"
+  },
+  "present": {
+   "en": "I overcome · he overcomes",
+   "cs": "já překonávám · on překonává"
+  },
+  "continuous": {
+   "en": "he is overcoming",
+   "cs": "on teď překonává"
+  },
+  "past": {
+   "en": "he overcame",
+   "cs": "on překonal"
+  },
+  "perfect": {
+   "en": "he has overcome",
+   "cs": "on překonal"
+  },
+  "future": {
+   "en": "he will overcome",
+   "cs": "on překoná"
+  },
+  "participle": {
+   "en": "overcome",
+   "cs": "překonán"
+  }
+ },
+ {
+  "id": "b1:3101",
+  "infinitive": {
+   "en": "oversleep",
+   "cs": "zaspat • zaspávat"
+  },
+  "present": {
+   "en": "I oversleep · he oversleeps",
+   "cs": "já zaspávám · on zaspává"
+  },
+  "continuous": {
+   "en": "he is oversleeping",
+   "cs": "on teď zaspává"
+  },
+  "past": {
+   "en": "he overslept",
+   "cs": "on zaspal"
+  },
+  "perfect": {
+   "en": "he has overslept",
+   "cs": "on zaspal"
+  },
+  "future": {
+   "en": "he will oversleep",
+   "cs": "on zaspí"
+  },
+  "participle": {
+   "en": "overslept",
+   "cs": "zaspal"
+  }
+ },
+ {
+  "id": "b1:2948",
+  "infinitive": {
+   "en": "overtake",
+   "cs": "předjet • předjíždět"
+  },
+  "present": {
+   "en": "I overtake · he overtakes",
+   "cs": "já předjíždím · on předjíždí"
+  },
+  "continuous": {
+   "en": "he is overtaking",
+   "cs": "on teď předjíždí"
+  },
+  "past": {
+   "en": "he overtook",
+   "cs": "on předjel"
+  },
+  "perfect": {
+   "en": "he has overtaken",
+   "cs": "on předjel"
+  },
+  "future": {
+   "en": "he will overtake",
+   "cs": "on předjede"
+  },
+  "participle": {
+   "en": "overtaken",
+   "cs": "předjet"
+  }
+ },
+ {
+  "id": "a1:778",
+  "infinitive": {
+   "en": "pay",
+   "cs": "platit"
+  },
+  "present": {
+   "en": "I pay · he pays",
+   "cs": "já platím · on platí"
+  },
+  "continuous": {
+   "en": "he is paying",
+   "cs": "on teď platí"
+  },
+  "past": {
+   "en": "he paid",
+   "cs": "on platil"
+  },
+  "perfect": {
+   "en": "he has paid",
+   "cs": "on platil"
+  },
+  "future": {
+   "en": "he will pay",
+   "cs": "on bude platit"
+  },
+  "participle": {
+   "en": "paid",
+   "cs": "placen"
+  }
+ },
+ {
+  "id": "b1:424",
+  "infinitive": {
+   "en": "prove",
+   "cs": "dokázat • dokazovat"
+  },
+  "present": {
+   "en": "I prove · he proves",
+   "cs": "já dokazuji · on dokazuje"
+  },
+  "continuous": {
+   "en": "he is proving",
+   "cs": "on teď dokazuje"
+  },
+  "past": {
+   "en": "he proved",
+   "cs": "on dokázal"
+  },
+  "perfect": {
+   "en": "he has proved / proven",
+   "cs": "on dokázal"
+  },
+  "future": {
+   "en": "he will prove",
+   "cs": "on dokáže"
+  },
+  "participle": {
+   "en": "proved / proven",
+   "cs": "dokázán"
+  }
+ },
+ {
+  "id": "a1:363",
+  "infinitive": {
+   "en": "put",
+   "cs": "položit • pokládat"
+  },
+  "present": {
+   "en": "I put · he puts",
+   "cs": "já pokládám · on pokládá"
+  },
+  "continuous": {
+   "en": "he is putting",
+   "cs": "on teď pokládá"
+  },
+  "past": {
+   "en": "he put",
+   "cs": "on položil"
+  },
+  "perfect": {
+   "en": "he has put",
+   "cs": "on položil"
+  },
+  "future": {
+   "en": "he will put",
+   "cs": "on položí"
+  },
+  "participle": {
+   "en": "put",
+   "cs": "položen"
+  }
+ },
+ {
+  "id": "a1:369",
+  "infinitive": {
+   "en": "read",
+   "cs": "číst"
+  },
+  "present": {
+   "en": "I read · he reads",
+   "cs": "já čtu · on čte"
+  },
+  "continuous": {
+   "en": "he is reading",
+   "cs": "on teď čte"
+  },
+  "past": {
+   "en": "he read",
+   "cs": "on četl"
+  },
+  "perfect": {
+   "en": "he has read",
+   "cs": "on četl"
+  },
+  "future": {
+   "en": "he will read",
+   "cs": "on bude číst"
+  },
+  "participle": {
+   "en": "read",
+   "cs": "čten"
+  }
+ },
+ {
+  "id": "a2:1150",
+  "infinitive": {
+   "en": "ride",
+   "cs": "jezdit na koni"
+  },
+  "present": {
+   "en": "I ride · he rides",
+   "cs": "já jezdím na koni · on jezdí na koni"
+  },
+  "continuous": {
+   "en": "he is riding",
+   "cs": "on teď jezdí na koni"
+  },
+  "past": {
+   "en": "he rode",
+   "cs": "on jezdil na koni"
+  },
+  "perfect": {
+   "en": "he has ridden",
+   "cs": "on jezdil na koni"
+  },
+  "future": {
+   "en": "he will ride",
+   "cs": "on bude jezdit na koni"
+  },
+  "participle": {
+   "en": "ridden",
+   "cs": "jezdil na koni"
+  }
+ },
+ {
+  "id": "a2:817",
+  "infinitive": {
+   "en": "ring",
+   "cs": "zvonit"
+  },
+  "present": {
+   "en": "I ring · he rings",
+   "cs": "já zvoním · on zvoní"
+  },
+  "continuous": {
+   "en": "he is ringing",
+   "cs": "on teď zvoní"
+  },
+  "past": {
+   "en": "he rang",
+   "cs": "on zvonil"
+  },
+  "perfect": {
+   "en": "he has rung",
+   "cs": "on zvonil"
+  },
+  "future": {
+   "en": "he will ring",
+   "cs": "on bude zvonit"
+  },
+  "participle": {
+   "en": "rung",
+   "cs": "zvonil"
+  }
+ },
+ {
+  "id": "a2:116",
+  "infinitive": {
+   "en": "rise",
+   "cs": "zvednout se • zvedat se"
+  },
+  "present": {
+   "en": "I rise · he rises",
+   "cs": "já se zvedám · on se zvedá"
+  },
+  "continuous": {
+   "en": "he is rising",
+   "cs": "on se teď zvedá"
+  },
+  "past": {
+   "en": "he rose",
+   "cs": "on se zvedl"
+  },
+  "perfect": {
+   "en": "he has risen",
+   "cs": "on se zvedl"
+  },
+  "future": {
+   "en": "he will rise",
+   "cs": "on se zvedne"
+  },
+  "participle": {
+   "en": "risen",
+   "cs": "zvedl se"
+  }
+ },
+ {
+  "id": "a1:357",
+  "infinitive": {
+   "en": "run",
+   "cs": "běžet • fungovat"
+  },
+  "present": {
+   "en": "I run · he runs",
+   "cs": "já běžím · on běží"
+  },
+  "continuous": {
+   "en": "he is running",
+   "cs": "on teď běží"
+  },
+  "past": {
+   "en": "he ran",
+   "cs": "on běžel"
+  },
+  "perfect": {
+   "en": "he has run",
+   "cs": "on běžel"
+  },
+  "future": {
+   "en": "he will run",
+   "cs": "on poběží"
+  },
+  "participle": {
+   "en": "run",
+   "cs": "běžel"
+  }
+ },
+ {
+  "id": "a1:505",
+  "infinitive": {
+   "en": "say",
+   "cs": "říct • říkat"
+  },
+  "present": {
+   "en": "I say · he says",
+   "cs": "já říkám · on říká"
+  },
+  "continuous": {
+   "en": "he is saying",
+   "cs": "on teď říká"
+  },
+  "past": {
+   "en": "he said",
+   "cs": "on řekl"
+  },
+  "perfect": {
+   "en": "he has said",
+   "cs": "on řekl"
+  },
+  "future": {
+   "en": "he will say",
+   "cs": "on řekne"
+  },
+  "participle": {
+   "en": "said",
+   "cs": "řečen"
+  }
+ },
+ {
+  "id": "a1:539",
+  "infinitive": {
+   "en": "see",
+   "cs": "vidět"
+  },
+  "present": {
+   "en": "I see · he sees",
+   "cs": "já vidím · on vidí"
+  },
+  "continuous": {
+   "en": "",
+   "cs": ""
+  },
+  "past": {
+   "en": "he saw",
+   "cs": "on viděl"
+  },
+  "perfect": {
+   "en": "he has seen",
+   "cs": "on viděl"
+  },
+  "future": {
+   "en": "he will see",
+   "cs": "on bude vidět"
+  },
+  "participle": {
+   "en": "seen",
+   "cs": "viděn"
+  }
+ },
+ {
+  "id": "a1:619",
+  "infinitive": {
+   "en": "sell",
+   "cs": "prodat • prodávat"
+  },
+  "present": {
+   "en": "I sell · he sells",
+   "cs": "já prodávám · on prodává"
+  },
+  "continuous": {
+   "en": "he is selling",
+   "cs": "on teď prodává"
+  },
+  "past": {
+   "en": "he sold",
+   "cs": "on prodal"
+  },
+  "perfect": {
+   "en": "he has sold",
+   "cs": "on prodal"
+  },
+  "future": {
+   "en": "he will sell",
+   "cs": "on prodá"
+  },
+  "participle": {
+   "en": "sold",
+   "cs": "prodán"
+  }
+ },
+ {
+  "id": "a1:511",
+  "infinitive": {
+   "en": "send",
+   "cs": "poslat • posílat"
+  },
+  "present": {
+   "en": "I send · he sends",
+   "cs": "já posílám · on posílá"
+  },
+  "continuous": {
+   "en": "he is sending",
+   "cs": "on teď posílá"
+  },
+  "past": {
+   "en": "he sent",
+   "cs": "on poslal"
+  },
+  "perfect": {
+   "en": "he has sent",
+   "cs": "on poslal"
+  },
+  "future": {
+   "en": "he will send",
+   "cs": "on pošle"
+  },
+  "participle": {
+   "en": "sent",
+   "cs": "poslán"
+  }
+ },
+ {
+  "id": "b1:892",
+  "infinitive": {
+   "en": "set",
+   "cs": "určit • určovat"
+  },
+  "present": {
+   "en": "I set · he sets",
+   "cs": "já určuji · on určuje"
+  },
+  "continuous": {
+   "en": "he is setting",
+   "cs": "on teď určuje"
+  },
+  "past": {
+   "en": "he set",
+   "cs": "on určil"
+  },
+  "perfect": {
+   "en": "he has set",
+   "cs": "on určil"
+  },
+  "future": {
+   "en": "he will set",
+   "cs": "on určí"
+  },
+  "participle": {
+   "en": "set",
+   "cs": "určen"
+  }
+ },
+ {
+  "id": "a2:991",
+  "infinitive": {
+   "en": "sew",
+   "cs": "šít"
+  },
+  "present": {
+   "en": "I sew · he sews",
+   "cs": "já šiji · on šije"
+  },
+  "continuous": {
+   "en": "he is sewing",
+   "cs": "on teď šije"
+  },
+  "past": {
+   "en": "he sewed",
+   "cs": "on šil"
+  },
+  "perfect": {
+   "en": "he has sewn / sewed",
+   "cs": "on šil"
+  },
+  "future": {
+   "en": "he will sew",
+   "cs": "on bude šít"
+  },
+  "participle": {
+   "en": "sewn / sewed",
+   "cs": "šit"
+  }
+ },
+ {
+  "id": "b1:2530",
+  "infinitive": {
+   "en": "shake",
+   "cs": "třást"
+  },
+  "present": {
+   "en": "I shake · he shakes",
+   "cs": "já třesu · on třese"
+  },
+  "continuous": {
+   "en": "he is shaking",
+   "cs": "on teď třese"
+  },
+  "past": {
+   "en": "he shook",
+   "cs": "on třásl"
+  },
+  "perfect": {
+   "en": "he has shaken",
+   "cs": "on třásl"
+  },
+  "future": {
+   "en": "he will shake",
+   "cs": "on bude třást"
+  },
+  "participle": {
+   "en": "shaken",
+   "cs": "třesen"
+  }
+ },
+ {
+  "id": "a2:1214",
+  "infinitive": {
+   "en": "shine",
+   "cs": "svítit"
+  },
+  "present": {
+   "en": "it shines",
+   "cs": "to svítí"
+  },
+  "continuous": {
+   "en": "it is shining",
+   "cs": "to teď svítí"
+  },
+  "past": {
+   "en": "it shone",
+   "cs": "to svítilo"
+  },
+  "perfect": {
+   "en": "it has shone",
+   "cs": "to svítilo"
+  },
+  "future": {
+   "en": "it will shine",
+   "cs": "to bude svítit"
+  },
+  "participle": {
+   "en": "shone",
+   "cs": "svítil"
+  }
+ },
+ {
+  "id": "a2:1219",
+  "infinitive": {
+   "en": "shoot",
+   "cs": "střílet"
+  },
+  "present": {
+   "en": "I shoot · he shoots",
+   "cs": "já střílím · on střílí"
+  },
+  "continuous": {
+   "en": "he is shooting",
+   "cs": "on teď střílí"
+  },
+  "past": {
+   "en": "he shot",
+   "cs": "on střílel"
+  },
+  "perfect": {
+   "en": "he has shot",
+   "cs": "on střílel"
+  },
+  "future": {
+   "en": "he will shoot",
+   "cs": "on bude střílet"
+  },
+  "participle": {
+   "en": "shot",
+   "cs": "střílen"
+  }
+ },
+ {
+  "id": "a2:1755",
+  "infinitive": {
+   "en": "show",
+   "cs": "ukázat • ukazovat"
+  },
+  "present": {
+   "en": "I show · he shows",
+   "cs": "já ukazuji · on ukazuje"
+  },
+  "continuous": {
+   "en": "he is showing",
+   "cs": "on teď ukazuje"
+  },
+  "past": {
+   "en": "he showed",
+   "cs": "on ukázal"
+  },
+  "perfect": {
+   "en": "he has shown / showed",
+   "cs": "on ukázal"
+  },
+  "future": {
+   "en": "he will show",
+   "cs": "on ukáže"
+  },
+  "participle": {
+   "en": "shown / showed",
+   "cs": "ukázán"
+  }
+ },
+ {
+  "id": "b2:549",
+  "infinitive": {
+   "en": "shrink",
+   "cs": "srazit se (o látce) • srážet se"
+  },
+  "present": {
+   "en": "it shrinks",
+   "cs": "to se sráží"
+  },
+  "continuous": {
+   "en": "it is shrinking",
+   "cs": "to se teď sráží"
+  },
+  "past": {
+   "en": "it shrank",
+   "cs": "to se srazilo"
+  },
+  "perfect": {
+   "en": "it has shrunk",
+   "cs": "to se srazilo"
+  },
+  "future": {
+   "en": "it will shrink",
+   "cs": "to se srazí"
+  },
+  "participle": {
+   "en": "shrunk",
+   "cs": "srazil se"
+  }
+ },
+ {
+  "id": "a1:673",
+  "infinitive": {
+   "en": "shut",
+   "cs": "zavřít • zavírat"
+  },
+  "present": {
+   "en": "I shut · he shuts",
+   "cs": "já zavírám · on zavírá"
+  },
+  "continuous": {
+   "en": "he is shutting",
+   "cs": "on teď zavírá"
+  },
+  "past": {
+   "en": "he shut",
+   "cs": "on zavřel"
+  },
+  "perfect": {
+   "en": "he has shut",
+   "cs": "on zavřel"
+  },
+  "future": {
+   "en": "he will shut",
+   "cs": "on zavře"
+  },
+  "participle": {
+   "en": "shut",
+   "cs": "zavřen"
+  }
+ },
+ {
+  "id": "a1:557",
+  "infinitive": {
+   "en": "sing",
+   "cs": "zpívat"
+  },
+  "present": {
+   "en": "I sing · he sings",
+   "cs": "já zpívám · on zpívá"
+  },
+  "continuous": {
+   "en": "he is singing",
+   "cs": "on teď zpívá"
+  },
+  "past": {
+   "en": "he sang",
+   "cs": "on zpíval"
+  },
+  "perfect": {
+   "en": "he has sung",
+   "cs": "on zpíval"
+  },
+  "future": {
+   "en": "he will sing",
+   "cs": "on bude zpívat"
+  },
+  "participle": {
+   "en": "sung",
+   "cs": "zpíván"
+  }
+ },
+ {
+  "id": "b1:2626",
+  "infinitive": {
+   "en": "sink",
+   "cs": "potopit se • potápět se"
+  },
+  "present": {
+   "en": "I sink · he sinks",
+   "cs": "já se potápím · on se potápí"
+  },
+  "continuous": {
+   "en": "he is sinking",
+   "cs": "on se teď potápí"
+  },
+  "past": {
+   "en": "he sank",
+   "cs": "on se potopil"
+  },
+  "perfect": {
+   "en": "he has sunk",
+   "cs": "on se potopil"
+  },
+  "future": {
+   "en": "he will sink",
+   "cs": "on se potopí"
+  },
+  "participle": {
+   "en": "sunk",
+   "cs": "potopil se"
+  }
+ },
+ {
+  "id": "a1:558",
+  "infinitive": {
+   "en": "sit",
+   "cs": "sedět"
+  },
+  "present": {
+   "en": "I sit · he sits",
+   "cs": "já sedím · on sedí"
+  },
+  "continuous": {
+   "en": "he is sitting",
+   "cs": "on teď sedí"
+  },
+  "past": {
+   "en": "he sat",
+   "cs": "on seděl"
+  },
+  "perfect": {
+   "en": "he has sat",
+   "cs": "on seděl"
+  },
+  "future": {
+   "en": "he will sit",
+   "cs": "on bude sedět"
+  },
+  "participle": {
+   "en": "sat",
+   "cs": "seděl"
+  }
+ },
+ {
+  "id": "a1:512",
+  "infinitive": {
+   "en": "sleep",
+   "cs": "spát"
+  },
+  "present": {
+   "en": "I sleep · he sleeps",
+   "cs": "já spím · on spí"
+  },
+  "continuous": {
+   "en": "he is sleeping",
+   "cs": "on teď spí"
+  },
+  "past": {
+   "en": "he slept",
+   "cs": "on spal"
+  },
+  "perfect": {
+   "en": "he has slept",
+   "cs": "on spal"
+  },
+  "future": {
+   "en": "he will sleep",
+   "cs": "on bude spát"
+  },
+  "participle": {
+   "en": "slept",
+   "cs": "spal"
+  }
+ },
+ {
+  "id": "a2:1181",
+  "infinitive": {
+   "en": "slide",
+   "cs": "klouzat"
+  },
+  "present": {
+   "en": "I slide · he slides",
+   "cs": "já kloužu · on klouže"
+  },
+  "continuous": {
+   "en": "he is sliding",
+   "cs": "on teď klouže"
+  },
+  "past": {
+   "en": "he slid",
+   "cs": "on klouzal"
+  },
+  "perfect": {
+   "en": "he has slid",
+   "cs": "on klouzal"
+  },
+  "future": {
+   "en": "he will slide",
+   "cs": "on bude klouzat"
+  },
+  "participle": {
+   "en": "slid",
+   "cs": "klouzal"
+  }
+ },
+ {
+  "id": "a2:1163",
+  "infinitive": {
+   "en": "smell",
+   "cs": "vonět • čichat"
+  },
+  "present": {
+   "en": "I smell · he smells",
+   "cs": "já voním · on voní"
+  },
+  "continuous": {
+   "en": "he is smelling",
+   "cs": "on teď voní"
+  },
+  "past": {
+   "en": "he smelt / smelled",
+   "cs": "on voněl"
+  },
+  "perfect": {
+   "en": "he has smelt / smelled",
+   "cs": "on voněl"
+  },
+  "future": {
+   "en": "he will smell",
+   "cs": "on bude vonět"
+  },
+  "participle": {
+   "en": "smelt / smelled",
+   "cs": "voněl"
+  }
+ },
+ {
+  "id": "b1:2454",
+  "infinitive": {
+   "en": "sneak",
+   "cs": "plížit se"
+  },
+  "present": {
+   "en": "I sneak · he sneaks",
+   "cs": "já se plížím · on se plíží"
+  },
+  "continuous": {
+   "en": "he is sneaking",
+   "cs": "on se teď plíží"
+  },
+  "past": {
+   "en": "he sneaked",
+   "cs": "on se plížil"
+  },
+  "perfect": {
+   "en": "he has sneaked",
+   "cs": "on se plížil"
+  },
+  "future": {
+   "en": "he will sneak",
+   "cs": "on se bude plížit"
+  },
+  "participle": {
+   "en": "sneaked",
+   "cs": "plížil se"
+  }
+ },
+ {
+  "id": "b1:2372",
+  "infinitive": {
+   "en": "sow",
+   "cs": "sít"
+  },
+  "present": {
+   "en": "I sow · he sows",
+   "cs": "já seji · on seje"
+  },
+  "continuous": {
+   "en": "he is sowing",
+   "cs": "on teď seje"
+  },
+  "past": {
+   "en": "he sowed",
+   "cs": "on sil"
+  },
+  "perfect": {
+   "en": "he has sown / sowed",
+   "cs": "on sil"
+  },
+  "future": {
+   "en": "he will sow",
+   "cs": "on bude sít"
+  },
+  "participle": {
+   "en": "sown / sowed",
+   "cs": "set"
+  }
+ },
+ {
+  "id": "a1:5",
+  "infinitive": {
+   "en": "speak",
+   "cs": "mluvit"
+  },
+  "present": {
+   "en": "I speak · he speaks",
+   "cs": "já mluvím · on mluví"
+  },
+  "continuous": {
+   "en": "he is speaking",
+   "cs": "on teď mluví"
+  },
+  "past": {
+   "en": "he spoke",
+   "cs": "on mluvil"
+  },
+  "perfect": {
+   "en": "he has spoken",
+   "cs": "on mluvil"
+  },
+  "future": {
+   "en": "he will speak",
+   "cs": "on bude mluvit"
+  },
+  "participle": {
+   "en": "spoken",
+   "cs": "mluven"
+  }
+ },
+ {
+  "id": "a1:717",
+  "infinitive": {
+   "en": "spell",
+   "cs": "hláskovat"
+  },
+  "present": {
+   "en": "I spell · he spells",
+   "cs": "já hláskuji · on hláskuje"
+  },
+  "continuous": {
+   "en": "he is spelling",
+   "cs": "on teď hláskuje"
+  },
+  "past": {
+   "en": "he spelt / spelled",
+   "cs": "on hláskoval"
+  },
+  "perfect": {
+   "en": "he has spelt / spelled",
+   "cs": "on hláskoval"
+  },
+  "future": {
+   "en": "he will spell",
+   "cs": "on bude hláskovat"
+  },
+  "participle": {
+   "en": "spelt / spelled",
+   "cs": "hláskován"
+  }
+ },
+ {
+  "id": "a2:1511",
+  "infinitive": {
+   "en": "spend",
+   "cs": "strávit • trávit"
+  },
+  "present": {
+   "en": "I spend · he spends",
+   "cs": "já trávím · on tráví"
+  },
+  "continuous": {
+   "en": "he is spending",
+   "cs": "on teď tráví"
+  },
+  "past": {
+   "en": "he spent",
+   "cs": "on strávil"
+  },
+  "perfect": {
+   "en": "he has spent",
+   "cs": "on strávil"
+  },
+  "future": {
+   "en": "he will spend",
+   "cs": "on stráví"
+  },
+  "participle": {
+   "en": "spent",
+   "cs": "stráven"
+  }
+ },
+ {
+  "id": "b1:2684",
+  "infinitive": {
+   "en": "spin",
+   "cs": "příst • točit se"
+  },
+  "present": {
+   "en": "I spin · he spins",
+   "cs": "já předu · on přede"
+  },
+  "continuous": {
+   "en": "he is spinning",
+   "cs": "on teď přede"
+  },
+  "past": {
+   "en": "he spun",
+   "cs": "on předl"
+  },
+  "perfect": {
+   "en": "he has spun",
+   "cs": "on předl"
+  },
+  "future": {
+   "en": "he will spin",
+   "cs": "on bude příst"
+  },
+  "participle": {
+   "en": "spun",
+   "cs": "předen"
+  }
+ },
+ {
+  "id": "b1:2707",
+  "infinitive": {
+   "en": "spit",
+   "cs": "plivat"
+  },
+  "present": {
+   "en": "I spit · he spits",
+   "cs": "já plivu · on plive"
+  },
+  "continuous": {
+   "en": "he is spitting",
+   "cs": "on teď plive"
+  },
+  "past": {
+   "en": "he spat",
+   "cs": "on plival"
+  },
+  "perfect": {
+   "en": "he has spat",
+   "cs": "on plival"
+  },
+  "future": {
+   "en": "he will spit",
+   "cs": "on bude plivat"
+  },
+  "participle": {
+   "en": "spat",
+   "cs": "plival"
+  }
+ },
+ {
+  "id": "b1:2662",
+  "infinitive": {
+   "en": "split",
+   "cs": "rozštípnout • štípat"
+  },
+  "present": {
+   "en": "I split · he splits",
+   "cs": "já štípám · on štípá"
+  },
+  "continuous": {
+   "en": "he is splitting",
+   "cs": "on teď štípá"
+  },
+  "past": {
+   "en": "he split",
+   "cs": "on rozštípl"
+  },
+  "perfect": {
+   "en": "he has split",
+   "cs": "on rozštípl"
+  },
+  "future": {
+   "en": "he will split",
+   "cs": "on rozštípne"
+  },
+  "participle": {
+   "en": "split",
+   "cs": "rozštípnut"
+  }
+ },
+ {
+  "id": "b1:3055",
+  "infinitive": {
+   "en": "spoil",
+   "cs": "zkazit • kazit"
+  },
+  "present": {
+   "en": "I spoil · he spoils",
+   "cs": "já kazím · on kazí"
+  },
+  "continuous": {
+   "en": "he is spoiling",
+   "cs": "on teď kazí"
+  },
+  "past": {
+   "en": "he spoilt / spoiled",
+   "cs": "on zkazil"
+  },
+  "perfect": {
+   "en": "he has spoilt / spoiled",
+   "cs": "on zkazil"
+  },
+  "future": {
+   "en": "he will spoil",
+   "cs": "on zkazí"
+  },
+  "participle": {
+   "en": "spoilt / spoiled",
+   "cs": "zkažen"
+  }
+ },
+ {
+  "id": "b1:3050",
+  "infinitive": {
+   "en": "spread",
+   "cs": "šířit"
+  },
+  "present": {
+   "en": "I spread · he spreads",
+   "cs": "já šířím · on šíří"
+  },
+  "continuous": {
+   "en": "he is spreading",
+   "cs": "on teď šíří"
+  },
+  "past": {
+   "en": "he spread",
+   "cs": "on šířil"
+  },
+  "perfect": {
+   "en": "he has spread",
+   "cs": "on šířil"
+  },
+  "future": {
+   "en": "he will spread",
+   "cs": "on bude šířit"
+  },
+  "participle": {
+   "en": "spread",
+   "cs": "šířen"
+  }
+ },
+ {
+  "id": "a1:576",
+  "infinitive": {
+   "en": "stand",
+   "cs": "stát"
+  },
+  "present": {
+   "en": "I stand · he stands",
+   "cs": "já stojím · on stojí"
+  },
+  "continuous": {
+   "en": "he is standing",
+   "cs": "on teď stojí"
+  },
+  "past": {
+   "en": "he stood",
+   "cs": "on stál"
+  },
+  "perfect": {
+   "en": "he has stood",
+   "cs": "on stál"
+  },
+  "future": {
+   "en": "he will stand",
+   "cs": "on bude stát"
+  },
+  "participle": {
+   "en": "stood",
+   "cs": "stál"
+  }
+ },
+ {
+  "id": "a2:1375",
+  "infinitive": {
+   "en": "steal",
+   "cs": "krást"
+  },
+  "present": {
+   "en": "I steal · he steals",
+   "cs": "já kradu · on krade"
+  },
+  "continuous": {
+   "en": "he is stealing",
+   "cs": "on teď krade"
+  },
+  "past": {
+   "en": "he stole",
+   "cs": "on kradl"
+  },
+  "perfect": {
+   "en": "he has stolen",
+   "cs": "on kradl"
+  },
+  "future": {
+   "en": "he will steal",
+   "cs": "on bude krást"
+  },
+  "participle": {
+   "en": "stolen",
+   "cs": "kraden"
+  }
+ },
+ {
+  "id": "b1:2731",
+  "infinitive": {
+   "en": "stick",
+   "cs": "strčit • strkat"
+  },
+  "present": {
+   "en": "I stick · he sticks",
+   "cs": "já strkám · on strká"
+  },
+  "continuous": {
+   "en": "he is sticking",
+   "cs": "on teď strká"
+  },
+  "past": {
+   "en": "he stuck",
+   "cs": "on strčil"
+  },
+  "perfect": {
+   "en": "he has stuck",
+   "cs": "on strčil"
+  },
+  "future": {
+   "en": "he will stick",
+   "cs": "on strčí"
+  },
+  "participle": {
+   "en": "stuck",
+   "cs": "strčen"
+  }
+ },
+ {
+  "id": "a2:1387",
+  "infinitive": {
+   "en": "stink",
+   "cs": "smrdět"
+  },
+  "present": {
+   "en": "it stinks",
+   "cs": "to smrdí"
+  },
+  "continuous": {
+   "en": "",
+   "cs": ""
+  },
+  "past": {
+   "en": "it stank",
+   "cs": "to smrdělo"
+  },
+  "perfect": {
+   "en": "it has stunk",
+   "cs": "to smrdělo"
+  },
+  "future": {
+   "en": "it will stink",
+   "cs": "to bude smrdět"
+  },
+  "participle": {
+   "en": "stunk",
+   "cs": "smrděl"
+  }
+ },
+ {
+  "id": "b1:2791",
+  "infinitive": {
+   "en": "strike",
+   "cs": "stávkovat"
+  },
+  "present": {
+   "en": "I strike · he strikes",
+   "cs": "já stávkuji · on stávkuje"
+  },
+  "continuous": {
+   "en": "he is striking",
+   "cs": "on teď stávkuje"
+  },
+  "past": {
+   "en": "he struck",
+   "cs": "on stávkoval"
+  },
+  "perfect": {
+   "en": "he has struck",
+   "cs": "on stávkoval"
+  },
+  "future": {
+   "en": "he will strike",
+   "cs": "on bude stávkovat"
+  },
+  "participle": {
+   "en": "struck",
+   "cs": "stávkoval"
+  }
+ },
+ {
+  "id": "b1:919",
+  "infinitive": {
+   "en": "swear",
+   "cs": "nadávat • přísahat"
+  },
+  "present": {
+   "en": "I swear · he swears",
+   "cs": "já nadávám · on nadává"
+  },
+  "continuous": {
+   "en": "he is swearing",
+   "cs": "on teď nadává"
+  },
+  "past": {
+   "en": "he swore",
+   "cs": "on nadával"
+  },
+  "perfect": {
+   "en": "he has sworn",
+   "cs": "on nadával"
+  },
+  "future": {
+   "en": "he will swear",
+   "cs": "on bude nadávat"
+  },
+  "participle": {
+   "en": "sworn",
+   "cs": "nadával"
+  }
+ },
+ {
+  "id": "a2:466",
+  "infinitive": {
+   "en": "sweep",
+   "cs": "zametat"
+  },
+  "present": {
+   "en": "I sweep · he sweeps",
+   "cs": "já zametám · on zametá"
+  },
+  "continuous": {
+   "en": "he is sweeping",
+   "cs": "on teď zametá"
+  },
+  "past": {
+   "en": "he swept",
+   "cs": "on zametal"
+  },
+  "perfect": {
+   "en": "he has swept",
+   "cs": "on zametal"
+  },
+  "future": {
+   "en": "he will sweep",
+   "cs": "on bude zametat"
+  },
+  "participle": {
+   "en": "swept",
+   "cs": "zametán"
+  }
+ },
+ {
+  "id": "b1:2553",
+  "infinitive": {
+   "en": "swell",
+   "cs": "otéct • otékat"
+  },
+  "present": {
+   "en": "it swells",
+   "cs": "to otéká"
+  },
+  "continuous": {
+   "en": "it is swelling",
+   "cs": "to teď otéká"
+  },
+  "past": {
+   "en": "it swelled",
+   "cs": "to oteklo"
+  },
+  "perfect": {
+   "en": "it has swollen / swelled",
+   "cs": "to oteklo"
+  },
+  "future": {
+   "en": "it will swell",
+   "cs": "to oteče"
+  },
+  "participle": {
+   "en": "swollen / swelled",
+   "cs": "otekl"
+  }
+ },
+ {
+  "id": "a1:531",
+  "infinitive": {
+   "en": "swim",
+   "cs": "plavat"
+  },
+  "present": {
+   "en": "I swim · he swims",
+   "cs": "já plavu · on plave"
+  },
+  "continuous": {
+   "en": "he is swimming",
+   "cs": "on teď plave"
+  },
+  "past": {
+   "en": "he swam",
+   "cs": "on plaval"
+  },
+  "perfect": {
+   "en": "he has swum",
+   "cs": "on plaval"
+  },
+  "future": {
+   "en": "he will swim",
+   "cs": "on bude plavat"
+  },
+  "participle": {
+   "en": "swum",
+   "cs": "plaval"
+  }
+ },
+ {
+  "id": "a2:1211",
+  "infinitive": {
+   "en": "swing",
+   "cs": "houpat se"
+  },
+  "present": {
+   "en": "I swing · he swings",
+   "cs": "já se houpám · on se houpá"
+  },
+  "continuous": {
+   "en": "he is swinging",
+   "cs": "on se teď houpá"
+  },
+  "past": {
+   "en": "he swung",
+   "cs": "on se houpal"
+  },
+  "perfect": {
+   "en": "he has swung",
+   "cs": "on se houpal"
+  },
+  "future": {
+   "en": "he will swing",
+   "cs": "on se bude houpat"
+  },
+  "participle": {
+   "en": "swung",
+   "cs": "houpal se"
+  }
+ },
+ {
+  "id": "a1:435",
+  "infinitive": {
+   "en": "take",
+   "cs": "vzít • brát"
+  },
+  "present": {
+   "en": "I take · he takes",
+   "cs": "já beru · on bere"
+  },
+  "continuous": {
+   "en": "he is taking",
+   "cs": "on teď bere"
+  },
+  "past": {
+   "en": "he took",
+   "cs": "on vzal"
+  },
+  "perfect": {
+   "en": "he has taken",
+   "cs": "on vzal"
+  },
+  "future": {
+   "en": "he will take",
+   "cs": "on vezme"
+  },
+  "participle": {
+   "en": "taken",
+   "cs": "vzat"
+  }
+ },
+ {
+  "id": "a2:874",
+  "infinitive": {
+   "en": "teach",
+   "cs": "učit"
+  },
+  "present": {
+   "en": "I teach · he teaches",
+   "cs": "já učím · on učí"
+  },
+  "continuous": {
+   "en": "he is teaching",
+   "cs": "on teď učí"
+  },
+  "past": {
+   "en": "he taught",
+   "cs": "on učil"
+  },
+  "perfect": {
+   "en": "he has taught",
+   "cs": "on učil"
+  },
+  "future": {
+   "en": "he will teach",
+   "cs": "on bude učit"
+  },
+  "participle": {
+   "en": "taught",
+   "cs": "učen"
+  }
+ },
+ {
+  "id": "b1:2275",
+  "infinitive": {
+   "en": "tear",
+   "cs": "roztrhnout • trhat"
+  },
+  "present": {
+   "en": "I tear · he tears",
+   "cs": "já trhám · on trhá"
+  },
+  "continuous": {
+   "en": "he is tearing",
+   "cs": "on teď trhá"
+  },
+  "past": {
+   "en": "he tore",
+   "cs": "on roztrhl"
+  },
+  "perfect": {
+   "en": "he has torn",
+   "cs": "on roztrhl"
+  },
+  "future": {
+   "en": "he will tear",
+   "cs": "on roztrhne"
+  },
+  "participle": {
+   "en": "torn",
+   "cs": "roztržen"
+  }
+ },
+ {
+  "id": "a2:433",
+  "infinitive": {
+   "en": "tell",
+   "cs": "vyprávět • říct"
+  },
+  "present": {
+   "en": "I tell · he tells",
+   "cs": "já vyprávím · on vypráví"
+  },
+  "continuous": {
+   "en": "he is telling",
+   "cs": "on teď vypráví"
+  },
+  "past": {
+   "en": "he told",
+   "cs": "on vyprávěl"
+  },
+  "perfect": {
+   "en": "he has told",
+   "cs": "on vyprávěl"
+  },
+  "future": {
+   "en": "he will tell",
+   "cs": "on bude vyprávět"
+  },
+  "participle": {
+   "en": "told",
+   "cs": "vyprávěn"
+  }
+ },
+ {
+  "id": "a1:133",
+  "infinitive": {
+   "en": "think",
+   "cs": "myslet • přemýšlet"
+  },
+  "present": {
+   "en": "I think · he thinks",
+   "cs": "já myslím · on myslí"
+  },
+  "continuous": {
+   "en": "he is thinking",
+   "cs": "on teď myslí"
+  },
+  "past": {
+   "en": "he thought",
+   "cs": "on myslel"
+  },
+  "perfect": {
+   "en": "he has thought",
+   "cs": "on myslel"
+  },
+  "future": {
+   "en": "he will think",
+   "cs": "on bude myslet"
+  },
+  "participle": {
+   "en": "thought",
+   "cs": "myšlen"
+  }
+ },
+ {
+  "id": "a2:1578",
+  "infinitive": {
+   "en": "throw",
+   "cs": "hodit • házet"
+  },
+  "present": {
+   "en": "I throw · he throws",
+   "cs": "já házím · on hází"
+  },
+  "continuous": {
+   "en": "he is throwing",
+   "cs": "on teď hází"
+  },
+  "past": {
+   "en": "he threw",
+   "cs": "on hodil"
+  },
+  "perfect": {
+   "en": "he has thrown",
+   "cs": "on hodil"
+  },
+  "future": {
+   "en": "he will throw",
+   "cs": "on hodí"
+  },
+  "participle": {
+   "en": "thrown",
+   "cs": "hozen"
+  }
+ },
+ {
+  "id": "c1:520",
+  "infinitive": {
+   "en": "undertake",
+   "cs": "zavázat se • zavazovat se"
+  },
+  "present": {
+   "en": "I undertake · he undertakes",
+   "cs": "já se zavazuji · on se zavazuje"
+  },
+  "continuous": {
+   "en": "he is undertaking",
+   "cs": "on se teď zavazuje"
+  },
+  "past": {
+   "en": "he undertook",
+   "cs": "on se zavázal"
+  },
+  "perfect": {
+   "en": "he has undertaken",
+   "cs": "on se zavázal"
+  },
+  "future": {
+   "en": "he will undertake",
+   "cs": "on se zaváže"
+  },
+  "participle": {
+   "en": "undertaken",
+   "cs": "zavázal se"
+  }
+ },
+ {
+  "id": "a1:621",
+  "infinitive": {
+   "en": "understand",
+   "cs": "rozumět"
+  },
+  "present": {
+   "en": "I understand · he understands",
+   "cs": "já rozumím · on rozumí"
+  },
+  "continuous": {
+   "en": "",
+   "cs": ""
+  },
+  "past": {
+   "en": "he understood",
+   "cs": "on rozuměl"
+  },
+  "perfect": {
+   "en": "he has understood",
+   "cs": "on rozuměl"
+  },
+  "future": {
+   "en": "he will understand",
+   "cs": "on bude rozumět"
+  },
+  "participle": {
+   "en": "understood",
+   "cs": "rozuměl"
+  }
+ },
+ {
+  "id": "a2:1563",
+  "infinitive": {
+   "en": "wake",
+   "cs": "probudit • probouzet"
+  },
+  "present": {
+   "en": "I wake · he wakes",
+   "cs": "já probouzím · on probouzí"
+  },
+  "continuous": {
+   "en": "he is waking",
+   "cs": "on teď probouzí"
+  },
+  "past": {
+   "en": "he woke",
+   "cs": "on probudil"
+  },
+  "perfect": {
+   "en": "he has woken",
+   "cs": "on probudil"
+  },
+  "future": {
+   "en": "he will wake",
+   "cs": "on probudí"
+  },
+  "participle": {
+   "en": "woken",
+   "cs": "probuzen"
+  }
+ },
+ {
+  "id": "b1:3377",
+  "infinitive": {
+   "en": "wear",
+   "cs": "nosit (oblečení) • mít na sobě"
+  },
+  "present": {
+   "en": "I wear · he wears",
+   "cs": "já nosím · on nosí"
+  },
+  "continuous": {
+   "en": "he is wearing",
+   "cs": "on teď nosí"
+  },
+  "past": {
+   "en": "he wore",
+   "cs": "on nosil"
+  },
+  "perfect": {
+   "en": "he has worn",
+   "cs": "on nosil"
+  },
+  "future": {
+   "en": "he will wear",
+   "cs": "on bude nosit"
+  },
+  "participle": {
+   "en": "worn",
+   "cs": "nošen"
+  }
+ },
+ {
+  "id": "b2:2035",
+  "infinitive": {
+   "en": "weave",
+   "cs": "tkát"
+  },
+  "present": {
+   "en": "I weave · he weaves",
+   "cs": "já tkám · on tká"
+  },
+  "continuous": {
+   "en": "he is weaving",
+   "cs": "on teď tká"
+  },
+  "past": {
+   "en": "he wove",
+   "cs": "on tkal"
+  },
+  "perfect": {
+   "en": "he has woven",
+   "cs": "on tkal"
+  },
+  "future": {
+   "en": "he will weave",
+   "cs": "on bude tkát"
+  },
+  "participle": {
+   "en": "woven",
+   "cs": "tkán"
+  }
+ },
+ {
+  "id": "a2:591",
+  "infinitive": {
+   "en": "win",
+   "cs": "vyhrát • vyhrávat"
+  },
+  "present": {
+   "en": "I win · he wins",
+   "cs": "já vyhrávám · on vyhrává"
+  },
+  "continuous": {
+   "en": "he is winning",
+   "cs": "on teď vyhrává"
+  },
+  "past": {
+   "en": "he won",
+   "cs": "on vyhrál"
+  },
+  "perfect": {
+   "en": "he has won",
+   "cs": "on vyhrál"
+  },
+  "future": {
+   "en": "he will win",
+   "cs": "on vyhraje"
+  },
+  "participle": {
+   "en": "won",
+   "cs": "vyhrán"
+  }
+ },
+ {
+  "id": "b1:2466",
+  "infinitive": {
+   "en": "wind",
+   "cs": "ovinout • ovíjet"
+  },
+  "present": {
+   "en": "I wind · he winds",
+   "cs": "já ovíjím · on ovíjí"
+  },
+  "continuous": {
+   "en": "he is winding",
+   "cs": "on teď ovíjí"
+  },
+  "past": {
+   "en": "he wound",
+   "cs": "on ovinul"
+  },
+  "perfect": {
+   "en": "he has wound",
+   "cs": "on ovinul"
+  },
+  "future": {
+   "en": "he will wind",
+   "cs": "on ovine"
+  },
+  "participle": {
+   "en": "wound",
+   "cs": "ovinut"
+  }
+ },
+ {
+  "id": "b1:3361",
+  "infinitive": {
+   "en": "withdraw",
+   "cs": "vybrat (peníze) • vybírat"
+  },
+  "present": {
+   "en": "I withdraw · he withdraws",
+   "cs": "já vybírám · on vybírá"
+  },
+  "continuous": {
+   "en": "he is withdrawing",
+   "cs": "on teď vybírá"
+  },
+  "past": {
+   "en": "he withdrew",
+   "cs": "on vybral"
+  },
+  "perfect": {
+   "en": "he has withdrawn",
+   "cs": "on vybral"
+  },
+  "future": {
+   "en": "he will withdraw",
+   "cs": "on vybere"
+  },
+  "participle": {
+   "en": "withdrawn",
+   "cs": "vybrán"
+  }
+ },
+ {
+  "id": "c1:525",
+  "infinitive": {
+   "en": "withhold",
+   "cs": "zamlčet • zamlčovat"
+  },
+  "present": {
+   "en": "I withhold · he withholds",
+   "cs": "já zamlčuji · on zamlčuje"
+  },
+  "continuous": {
+   "en": "he is withholding",
+   "cs": "on teď zamlčuje"
+  },
+  "past": {
+   "en": "he withheld",
+   "cs": "on zamlčel"
+  },
+  "perfect": {
+   "en": "he has withheld",
+   "cs": "on zamlčel"
+  },
+  "future": {
+   "en": "he will withhold",
+   "cs": "on zamlčí"
+  },
+  "participle": {
+   "en": "withheld",
+   "cs": "zamlčen"
+  }
+ },
+ {
+  "id": "b2:2711",
+  "infinitive": {
+   "en": "withstand",
+   "cs": "odolat • odolávat"
+  },
+  "present": {
+   "en": "I withstand · he withstands",
+   "cs": "já odolávám · on odolává"
+  },
+  "continuous": {
+   "en": "he is withstanding",
+   "cs": "on teď odolává"
+  },
+  "past": {
+   "en": "he withstood",
+   "cs": "on odolal"
+  },
+  "perfect": {
+   "en": "he has withstood",
+   "cs": "on odolal"
+  },
+  "future": {
+   "en": "he will withstand",
+   "cs": "on odolá"
+  },
+  "participle": {
+   "en": "withstood",
+   "cs": "odolal"
+  }
+ },
+ {
+  "id": "a1:524",
+  "infinitive": {
+   "en": "write",
+   "cs": "psát"
+  },
+  "present": {
+   "en": "I write · he writes",
+   "cs": "já píšu · on píše"
+  },
+  "continuous": {
+   "en": "he is writing",
+   "cs": "on teď píše"
+  },
+  "past": {
+   "en": "he wrote",
+   "cs": "on psal"
+  },
+  "perfect": {
+   "en": "he has written",
+   "cs": "on psal"
+  },
+  "future": {
+   "en": "he will write",
+   "cs": "on bude psát"
+  },
+  "participle": {
+   "en": "written",
+   "cs": "psán"
+  }
+ },
+ {
+  "id": "a1:36",
+  "infinitive": {
+   "en": "answer",
+   "cs": "odpovědět • odpovídat"
+  },
+  "present": {
+   "en": "I answer · he answers",
+   "cs": "já odpovídám · on odpovídá"
+  },
+  "continuous": {
+   "en": "he is answering",
+   "cs": "on teď odpovídá"
+  },
+  "past": {
+   "en": "he answered",
+   "cs": "on odpověděl"
+  },
+  "perfect": {
+   "en": "he has answered",
+   "cs": "on odpověděl"
+  },
+  "future": {
+   "en": "he will answer",
+   "cs": "on odpoví"
+  },
+  "participle": {
+   "en": "answered",
+   "cs": "odpověděl"
+  }
+ },
+ {
+  "id": "a1:28",
+  "infinitive": {
+   "en": "arrive",
+   "cs": "přijet • přijíždět"
+  },
+  "present": {
+   "en": "I arrive · he arrives",
+   "cs": "já přijíždím · on přijíždí"
+  },
+  "continuous": {
+   "en": "he is arriving",
+   "cs": "on teď přijíždí"
+  },
+  "past": {
+   "en": "he arrived",
+   "cs": "on přijel"
+  },
+  "perfect": {
+   "en": "he has arrived",
+   "cs": "on přijel"
+  },
+  "future": {
+   "en": "he will arrive",
+   "cs": "on přijede"
+  },
+  "participle": {
+   "en": "arrived",
+   "cs": "přijel"
+  }
+ },
+ {
+  "id": "a1:197",
+  "infinitive": {
+   "en": "ask",
+   "cs": "zeptat se • ptát se"
+  },
+  "present": {
+   "en": "I ask · he asks",
+   "cs": "já se ptám · on se ptá"
+  },
+  "continuous": {
+   "en": "he is asking",
+   "cs": "on se teď ptá"
+  },
+  "past": {
+   "en": "he asked",
+   "cs": "on se zeptal"
+  },
+  "perfect": {
+   "en": "he has asked",
+   "cs": "on se zeptal"
+  },
+  "future": {
+   "en": "he will ask",
+   "cs": "on se zeptá"
+  },
+  "participle": {
+   "en": "asked",
+   "cs": "zeptal se"
+  }
+ },
+ {
+  "id": "a1:242",
+  "infinitive": {
+   "en": "believe",
+   "cs": "věřit"
+  },
+  "present": {
+   "en": "I believe · he believes",
+   "cs": "já věřím · on věří"
+  },
+  "continuous": {
+   "en": "",
+   "cs": ""
+  },
+  "past": {
+   "en": "he believed",
+   "cs": "on věřil"
+  },
+  "perfect": {
+   "en": "he has believed",
+   "cs": "on věřil"
+  },
+  "future": {
+   "en": "he will believe",
+   "cs": "on bude věřit"
+  },
+  "participle": {
+   "en": "believed",
+   "cs": "věřil"
+  }
+ },
+ {
+  "id": "a1:47",
+  "infinitive": {
+   "en": "breathe",
+   "cs": "dýchat"
+  },
+  "present": {
+   "en": "I breathe · he breathes",
+   "cs": "já dýchám · on dýchá"
+  },
+  "continuous": {
+   "en": "he is breathing",
+   "cs": "on teď dýchá"
+  },
+  "past": {
+   "en": "he breathed",
+   "cs": "on dýchal"
+  },
+  "perfect": {
+   "en": "he has breathed",
+   "cs": "on dýchal"
+  },
+  "future": {
+   "en": "he will breathe",
+   "cs": "on bude dýchat"
+  },
+  "participle": {
+   "en": "breathed",
+   "cs": "dýchal"
+  }
+ },
+ {
+  "id": "a1:16",
+  "infinitive": {
+   "en": "call",
+   "cs": "zavolat • volat"
+  },
+  "present": {
+   "en": "I call · he calls",
+   "cs": "já volám · on volá"
+  },
+  "continuous": {
+   "en": "he is calling",
+   "cs": "on teď volá"
+  },
+  "past": {
+   "en": "he called",
+   "cs": "on zavolal"
+  },
+  "perfect": {
+   "en": "he has called",
+   "cs": "on zavolal"
+  },
+  "future": {
+   "en": "he will call",
+   "cs": "on zavolá"
+  },
+  "participle": {
+   "en": "called",
+   "cs": "zavolán"
+  }
+ },
+ {
+  "id": "a2:11",
+  "infinitive": {
+   "en": "cancel",
+   "cs": "zrušit • rušit"
+  },
+  "present": {
+   "en": "I cancel · he cancels",
+   "cs": "já ruším · on ruší"
+  },
+  "continuous": {
+   "en": "he is cancelling",
+   "cs": "on teď ruší"
+  },
+  "past": {
+   "en": "he cancelled",
+   "cs": "on zrušil"
+  },
+  "perfect": {
+   "en": "he has cancelled",
+   "cs": "on zrušil"
+  },
+  "future": {
+   "en": "he will cancel",
+   "cs": "on zruší"
+  },
+  "participle": {
+   "en": "cancelled",
+   "cs": "zrušen"
+  }
+ },
+ {
+  "id": "a2:1456",
+  "infinitive": {
+   "en": "carry",
+   "cs": "nést"
+  },
+  "present": {
+   "en": "I carry · he carries",
+   "cs": "já nesu · on nese"
+  },
+  "continuous": {
+   "en": "he is carrying",
+   "cs": "on teď nese"
+  },
+  "past": {
+   "en": "he carried",
+   "cs": "on nesl"
+  },
+  "perfect": {
+   "en": "he has carried",
+   "cs": "on nesl"
+  },
+  "future": {
+   "en": "he will carry",
+   "cs": "on ponese"
+  },
+  "participle": {
+   "en": "carried",
+   "cs": "nesen"
+  }
+ },
+ {
+  "id": "a1:487",
+  "infinitive": {
+   "en": "clean",
+   "cs": "čistit • uklízet"
+  },
+  "present": {
+   "en": "I clean · he cleans",
+   "cs": "já čistím · on čistí"
+  },
+  "continuous": {
+   "en": "he is cleaning",
+   "cs": "on teď čistí"
+  },
+  "past": {
+   "en": "he cleaned",
+   "cs": "on čistil"
+  },
+  "perfect": {
+   "en": "he has cleaned",
+   "cs": "on čistil"
+  },
+  "future": {
+   "en": "he will clean",
+   "cs": "on bude čistit"
+  },
+  "participle": {
+   "en": "cleaned",
+   "cs": "čištěn"
+  }
+ },
+ {
+  "id": "a2:1228",
+  "infinitive": {
+   "en": "close",
+   "cs": "zavřít • zavírat"
+  },
+  "present": {
+   "en": "I close · he closes",
+   "cs": "já zavírám · on zavírá"
+  },
+  "continuous": {
+   "en": "he is closing",
+   "cs": "on teď zavírá"
+  },
+  "past": {
+   "en": "he closed",
+   "cs": "on zavřel"
+  },
+  "perfect": {
+   "en": "he has closed",
+   "cs": "on zavřel"
+  },
+  "future": {
+   "en": "he will close",
+   "cs": "on zavře"
+  },
+  "participle": {
+   "en": "closed",
+   "cs": "zavřen"
+  }
+ },
+ {
+  "id": "a1:317",
+  "infinitive": {
+   "en": "cook",
+   "cs": "vařit"
+  },
+  "present": {
+   "en": "I cook · he cooks",
+   "cs": "já vařím · on vaří"
+  },
+  "continuous": {
+   "en": "he is cooking",
+   "cs": "on teď vaří"
+  },
+  "past": {
+   "en": "he cooked",
+   "cs": "on vařil"
+  },
+  "perfect": {
+   "en": "he has cooked",
+   "cs": "on vařil"
+  },
+  "future": {
+   "en": "he will cook",
+   "cs": "on bude vařit"
+  },
+  "participle": {
+   "en": "cooked",
+   "cs": "vařen"
+  }
+ },
+ {
+  "id": "a1:650",
+  "infinitive": {
+   "en": "cry",
+   "cs": "plakat"
+  },
+  "present": {
+   "en": "I cry · he cries",
+   "cs": "já pláču · on pláče"
+  },
+  "continuous": {
+   "en": "he is crying",
+   "cs": "on teď pláče"
+  },
+  "past": {
+   "en": "he cried",
+   "cs": "on plakal"
+  },
+  "perfect": {
+   "en": "he has cried",
+   "cs": "on plakal"
+  },
+  "future": {
+   "en": "he will cry",
+   "cs": "on bude plakat"
+  },
+  "participle": {
+   "en": "cried",
+   "cs": "plakal"
+  }
+ },
+ {
+  "id": "a1:588",
+  "infinitive": {
+   "en": "dance",
+   "cs": "tančit"
+  },
+  "present": {
+   "en": "I dance · he dances",
+   "cs": "já tančím · on tančí"
+  },
+  "continuous": {
+   "en": "he is dancing",
+   "cs": "on teď tančí"
+  },
+  "past": {
+   "en": "he danced",
+   "cs": "on tančil"
+  },
+  "perfect": {
+   "en": "he has danced",
+   "cs": "on tančil"
+  },
+  "future": {
+   "en": "he will dance",
+   "cs": "on bude tančit"
+  },
+  "participle": {
+   "en": "danced",
+   "cs": "tančil"
+  }
+ },
+ {
+  "id": "a2:1380",
+  "infinitive": {
+   "en": "die",
+   "cs": "zemřít • umírat"
+  },
+  "present": {
+   "en": "I die · he dies",
+   "cs": "já umírám · on umírá"
+  },
+  "continuous": {
+   "en": "he is dying",
+   "cs": "on teď umírá"
+  },
+  "past": {
+   "en": "he died",
+   "cs": "on zemřel"
+  },
+  "perfect": {
+   "en": "he has died",
+   "cs": "on zemřel"
+  },
+  "future": {
+   "en": "he will die",
+   "cs": "on zemře"
+  },
+  "participle": {
+   "en": "died",
+   "cs": "zemřel"
+  }
+ },
+ {
+  "id": "a1:257",
+  "infinitive": {
+   "en": "greet",
+   "cs": "pozdravit • zdravit"
+  },
+  "present": {
+   "en": "I greet · he greets",
+   "cs": "já zdravím · on zdraví"
+  },
+  "continuous": {
+   "en": "he is greeting",
+   "cs": "on teď zdraví"
+  },
+  "past": {
+   "en": "he greeted",
+   "cs": "on pozdravil"
+  },
+  "perfect": {
+   "en": "he has greeted",
+   "cs": "on pozdravil"
+  },
+  "future": {
+   "en": "he will greet",
+   "cs": "on pozdraví"
+  },
+  "participle": {
+   "en": "greeted",
+   "cs": "pozdraven"
+  }
+ },
+ {
+  "id": "a1:277",
+  "infinitive": {
+   "en": "help",
+   "cs": "pomoct • pomáhat"
+  },
+  "present": {
+   "en": "I help · he helps",
+   "cs": "já pomáhám · on pomáhá"
+  },
+  "continuous": {
+   "en": "he is helping",
+   "cs": "on teď pomáhá"
+  },
+  "past": {
+   "en": "he helped",
+   "cs": "on pomohl"
+  },
+  "perfect": {
+   "en": "he has helped",
+   "cs": "on pomohl"
+  },
+  "future": {
+   "en": "he will help",
+   "cs": "on pomůže"
+  },
+  "participle": {
+   "en": "helped",
+   "cs": "pomohl"
+  }
+ },
+ {
+  "id": "a1:321",
+  "infinitive": {
+   "en": "kiss",
+   "cs": "políbit • líbat"
+  },
+  "present": {
+   "en": "I kiss · he kisses",
+   "cs": "já líbám · on líbá"
+  },
+  "continuous": {
+   "en": "he is kissing",
+   "cs": "on teď líbá"
+  },
+  "past": {
+   "en": "he kissed",
+   "cs": "on políbil"
+  },
+  "perfect": {
+   "en": "he has kissed",
+   "cs": "on políbil"
+  },
+  "future": {
+   "en": "he will kiss",
+   "cs": "on políbí"
+  },
+  "participle": {
+   "en": "kissed",
+   "cs": "políben"
+  }
+ },
+ {
+  "id": "a1:323",
+  "infinitive": {
+   "en": "laugh",
+   "cs": "smát se"
+  },
+  "present": {
+   "en": "I laugh · he laughs",
+   "cs": "já se směji · on se směje"
+  },
+  "continuous": {
+   "en": "he is laughing",
+   "cs": "on se teď směje"
+  },
+  "past": {
+   "en": "he laughed",
+   "cs": "on se smál"
+  },
+  "perfect": {
+   "en": "he has laughed",
+   "cs": "on se smál"
+  },
+  "future": {
+   "en": "he will laugh",
+   "cs": "on se bude smát"
+  },
+  "participle": {
+   "en": "laughed",
+   "cs": "smál se"
+  }
+ },
+ {
+  "id": "a1:225",
+  "infinitive": {
+   "en": "like",
+   "cs": "líbit se • mít rád"
+  },
+  "present": {
+   "en": "I like · he likes",
+   "cs": "mně se líbí · jemu se líbí"
+  },
+  "continuous": {
+   "en": "",
+   "cs": ""
+  },
+  "past": {
+   "en": "he liked",
+   "cs": "jemu se líbilo"
+  },
+  "perfect": {
+   "en": "he has liked",
+   "cs": "jemu se líbilo"
+  },
+  "future": {
+   "en": "he will like",
+   "cs": "jemu se bude líbit"
+  },
+  "participle": {
+   "en": "liked",
+   "cs": "líbil se"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "listen",
+   "cs": "poslouchat"
+  },
+  "present": {
+   "en": "I listen · he listens",
+   "cs": "já poslouchám · on poslouchá"
+  },
+  "continuous": {
+   "en": "he is listening",
+   "cs": "on teď poslouchá"
+  },
+  "past": {
+   "en": "he listened",
+   "cs": "on poslouchal"
+  },
+  "perfect": {
+   "en": "he has listened",
+   "cs": "on poslouchal"
+  },
+  "future": {
+   "en": "he will listen",
+   "cs": "on bude poslouchat"
+  },
+  "participle": {
+   "en": "listened",
+   "cs": "poslouchán"
+  }
+ },
+ {
+  "id": "a1:360",
+  "infinitive": {
+   "en": "live",
+   "cs": "žít • bydlet"
+  },
+  "present": {
+   "en": "I live · he lives",
+   "cs": "já žiji · on žije"
+  },
+  "continuous": {
+   "en": "he is living",
+   "cs": "on teď žije"
+  },
+  "past": {
+   "en": "he lived",
+   "cs": "on žil"
+  },
+  "perfect": {
+   "en": "he has lived",
+   "cs": "on žil"
+  },
+  "future": {
+   "en": "he will live",
+   "cs": "on bude žít"
+  },
+  "participle": {
+   "en": "lived",
+   "cs": "žil"
+  }
+ },
+ {
+  "id": "a1:510",
+  "infinitive": {
+   "en": "look",
+   "cs": "dívat se"
+  },
+  "present": {
+   "en": "I look · he looks",
+   "cs": "já se dívám · on se dívá"
+  },
+  "continuous": {
+   "en": "he is looking",
+   "cs": "on se teď dívá"
+  },
+  "past": {
+   "en": "he looked",
+   "cs": "on se díval"
+  },
+  "perfect": {
+   "en": "he has looked",
+   "cs": "on se díval"
+  },
+  "future": {
+   "en": "he will look",
+   "cs": "on se bude dívat"
+  },
+  "participle": {
+   "en": "looked",
+   "cs": "díval se"
+  }
+ },
+ {
+  "id": "a1:375",
+  "infinitive": {
+   "en": "love",
+   "cs": "milovat"
+  },
+  "present": {
+   "en": "I love · he loves",
+   "cs": "já miluji · on miluje"
+  },
+  "continuous": {
+   "en": "",
+   "cs": ""
+  },
+  "past": {
+   "en": "he loved",
+   "cs": "on miloval"
+  },
+  "perfect": {
+   "en": "he has loved",
+   "cs": "on miloval"
+  },
+  "future": {
+   "en": "he will love",
+   "cs": "on bude milovat"
+  },
+  "participle": {
+   "en": "loved",
+   "cs": "milován"
+  }
+ },
+ {
+  "id": "a1:106",
+  "infinitive": {
+   "en": "need",
+   "cs": "potřebovat"
+  },
+  "present": {
+   "en": "I need · he needs",
+   "cs": "já potřebuji · on potřebuje"
+  },
+  "continuous": {
+   "en": "",
+   "cs": ""
+  },
+  "past": {
+   "en": "he needed",
+   "cs": "on potřeboval"
+  },
+  "perfect": {
+   "en": "he has needed",
+   "cs": "on potřeboval"
+  },
+  "future": {
+   "en": "he will need",
+   "cs": "on bude potřebovat"
+  },
+  "participle": {
+   "en": "needed",
+   "cs": "potřebován"
+  }
+ },
+ {
+  "id": "a1:460",
+  "infinitive": {
+   "en": "open",
+   "cs": "otevřít • otevírat"
+  },
+  "present": {
+   "en": "I open · he opens",
+   "cs": "já otevírám · on otevírá"
+  },
+  "continuous": {
+   "en": "he is opening",
+   "cs": "on teď otevírá"
+  },
+  "past": {
+   "en": "he opened",
+   "cs": "on otevřel"
+  },
+  "perfect": {
+   "en": "he has opened",
+   "cs": "on otevřel"
+  },
+  "future": {
+   "en": "he will open",
+   "cs": "on otevře"
+  },
+  "participle": {
+   "en": "opened",
+   "cs": "otevřen"
+  }
+ },
+ {
+  "id": "a1:391",
+  "infinitive": {
+   "en": "paint",
+   "cs": "malovat"
+  },
+  "present": {
+   "en": "I paint · he paints",
+   "cs": "já maluji · on maluje"
+  },
+  "continuous": {
+   "en": "he is painting",
+   "cs": "on teď maluje"
+  },
+  "past": {
+   "en": "he painted",
+   "cs": "on maloval"
+  },
+  "perfect": {
+   "en": "he has painted",
+   "cs": "on maloval"
+  },
+  "future": {
+   "en": "he will paint",
+   "cs": "on bude malovat"
+  },
+  "participle": {
+   "en": "painted",
+   "cs": "malován"
+  }
+ },
+ {
+  "id": "a2:1700",
+  "infinitive": {
+   "en": "plan",
+   "cs": "plánovat"
+  },
+  "present": {
+   "en": "I plan · he plans",
+   "cs": "já plánuji · on plánuje"
+  },
+  "continuous": {
+   "en": "he is planning",
+   "cs": "on teď plánuje"
+  },
+  "past": {
+   "en": "he planned",
+   "cs": "on plánoval"
+  },
+  "perfect": {
+   "en": "he has planned",
+   "cs": "on plánoval"
+  },
+  "future": {
+   "en": "he will plan",
+   "cs": "on bude plánovat"
+  },
+  "participle": {
+   "en": "planned",
+   "cs": "plánován"
+  }
+ },
+ {
+  "id": "a1:572",
+  "infinitive": {
+   "en": "play",
+   "cs": "hrát • hrát si"
+  },
+  "present": {
+   "en": "I play · he plays",
+   "cs": "já hraji · on hraje"
+  },
+  "continuous": {
+   "en": "he is playing",
+   "cs": "on teď hraje"
+  },
+  "past": {
+   "en": "he played",
+   "cs": "on hrál"
+  },
+  "perfect": {
+   "en": "he has played",
+   "cs": "on hrál"
+  },
+  "future": {
+   "en": "he will play",
+   "cs": "on bude hrát"
+  },
+  "participle": {
+   "en": "played",
+   "cs": "hrán"
+  }
+ },
+ {
+  "id": "a2:1481",
+  "infinitive": {
+   "en": "practise",
+   "cs": "cvičit"
+  },
+  "present": {
+   "en": "I practise · he practises",
+   "cs": "já cvičím · on cvičí"
+  },
+  "continuous": {
+   "en": "he is practising",
+   "cs": "on teď cvičí"
+  },
+  "past": {
+   "en": "he practised",
+   "cs": "on cvičil"
+  },
+  "perfect": {
+   "en": "he has practised",
+   "cs": "on cvičil"
+  },
+  "future": {
+   "en": "he will practise",
+   "cs": "on bude cvičit"
+  },
+  "participle": {
+   "en": "practised",
+   "cs": "cvičen"
+  }
+ },
+ {
+  "id": "a1:495",
+  "infinitive": {
+   "en": "rain",
+   "cs": "pršet"
+  },
+  "present": {
+   "en": "it rains",
+   "cs": "prší"
+  },
+  "continuous": {
+   "en": "it is raining",
+   "cs": "teď prší"
+  },
+  "past": {
+   "en": "it rained",
+   "cs": "pršelo"
+  },
+  "perfect": {
+   "en": "it has rained",
+   "cs": "pršelo"
+  },
+  "future": {
+   "en": "it will rain",
+   "cs": "bude pršet"
+  },
+  "participle": {
+   "en": "rained",
+   "cs": "pršelo"
+  }
+ },
+ {
+  "id": "a1:322",
+  "infinitive": {
+   "en": "smile",
+   "cs": "usmívat se"
+  },
+  "present": {
+   "en": "I smile · he smiles",
+   "cs": "já se usmívám · on se usmívá"
+  },
+  "continuous": {
+   "en": "he is smiling",
+   "cs": "on se teď usmívá"
+  },
+  "past": {
+   "en": "he smiled",
+   "cs": "on se usmíval"
+  },
+  "perfect": {
+   "en": "he has smiled",
+   "cs": "on se usmíval"
+  },
+  "future": {
+   "en": "he will smile",
+   "cs": "on se bude usmívat"
+  },
+  "participle": {
+   "en": "smiled",
+   "cs": "usmíval se"
+  }
+ },
+ {
+  "id": "a1:490",
+  "infinitive": {
+   "en": "smoke",
+   "cs": "kouřit"
+  },
+  "present": {
+   "en": "I smoke · he smokes",
+   "cs": "já kouřím · on kouří"
+  },
+  "continuous": {
+   "en": "he is smoking",
+   "cs": "on teď kouří"
+  },
+  "past": {
+   "en": "he smoked",
+   "cs": "on kouřil"
+  },
+  "perfect": {
+   "en": "he has smoked",
+   "cs": "on kouřil"
+  },
+  "future": {
+   "en": "he will smoke",
+   "cs": "on bude kouřit"
+  },
+  "participle": {
+   "en": "smoked",
+   "cs": "kouřen"
+  }
+ },
+ {
+  "id": "a1:518",
+  "infinitive": {
+   "en": "snow",
+   "cs": "sněžit"
+  },
+  "present": {
+   "en": "it snows",
+   "cs": "sněží"
+  },
+  "continuous": {
+   "en": "it is snowing",
+   "cs": "teď sněží"
+  },
+  "past": {
+   "en": "it snowed",
+   "cs": "sněžilo"
+  },
+  "perfect": {
+   "en": "it has snowed",
+   "cs": "sněžilo"
+  },
+  "future": {
+   "en": "it will snow",
+   "cs": "bude sněžit"
+  },
+  "participle": {
+   "en": "snowed",
+   "cs": "sněžilo"
+  }
+ },
+ {
+  "id": "a1:14",
+  "infinitive": {
+   "en": "start",
+   "cs": "začít • začínat"
+  },
+  "present": {
+   "en": "I start · he starts",
+   "cs": "já začínám · on začíná"
+  },
+  "continuous": {
+   "en": "he is starting",
+   "cs": "on teď začíná"
+  },
+  "past": {
+   "en": "he started",
+   "cs": "on začal"
+  },
+  "perfect": {
+   "en": "he has started",
+   "cs": "on začal"
+  },
+  "future": {
+   "en": "he will start",
+   "cs": "on začne"
+  },
+  "participle": {
+   "en": "started",
+   "cs": "začat"
+  }
+ },
+ {
+  "id": "a1:101",
+  "infinitive": {
+   "en": "stay",
+   "cs": "zůstat • zůstávat"
+  },
+  "present": {
+   "en": "I stay · he stays",
+   "cs": "já zůstávám · on zůstává"
+  },
+  "continuous": {
+   "en": "he is staying",
+   "cs": "on teď zůstává"
+  },
+  "past": {
+   "en": "he stayed",
+   "cs": "on zůstal"
+  },
+  "perfect": {
+   "en": "he has stayed",
+   "cs": "on zůstal"
+  },
+  "future": {
+   "en": "he will stay",
+   "cs": "on zůstane"
+  },
+  "participle": {
+   "en": "stayed",
+   "cs": "zůstal"
+  }
+ },
+ {
+  "id": "a1:31",
+  "infinitive": {
+   "en": "stop",
+   "cs": "zastavit • zastavovat"
+  },
+  "present": {
+   "en": "I stop · he stops",
+   "cs": "já zastavuji · on zastavuje"
+  },
+  "continuous": {
+   "en": "he is stopping",
+   "cs": "on teď zastavuje"
+  },
+  "past": {
+   "en": "he stopped",
+   "cs": "on zastavil"
+  },
+  "perfect": {
+   "en": "he has stopped",
+   "cs": "on zastavil"
+  },
+  "future": {
+   "en": "he will stop",
+   "cs": "on zastaví"
+  },
+  "participle": {
+   "en": "stopped",
+   "cs": "zastaven"
+  }
+ },
+ {
+  "id": "a2:1405",
+  "infinitive": {
+   "en": "study",
+   "cs": "studovat"
+  },
+  "present": {
+   "en": "I study · he studies",
+   "cs": "já studuji · on studuje"
+  },
+  "continuous": {
+   "en": "he is studying",
+   "cs": "on teď studuje"
+  },
+  "past": {
+   "en": "he studied",
+   "cs": "on studoval"
+  },
+  "perfect": {
+   "en": "he has studied",
+   "cs": "on studoval"
+  },
+  "future": {
+   "en": "he will study",
+   "cs": "on bude studovat"
+  },
+  "participle": {
+   "en": "studied",
+   "cs": "studován"
+  }
+ },
+ {
+  "id": "a1:492",
+  "infinitive": {
+   "en": "talk",
+   "cs": "mluvit • povídat si"
+  },
+  "present": {
+   "en": "I talk · he talks",
+   "cs": "já mluvím · on mluví"
+  },
+  "continuous": {
+   "en": "he is talking",
+   "cs": "on teď mluví"
+  },
+  "past": {
+   "en": "he talked",
+   "cs": "on mluvil"
+  },
+  "perfect": {
+   "en": "he has talked",
+   "cs": "on mluvil"
+  },
+  "future": {
+   "en": "he will talk",
+   "cs": "on bude mluvit"
+  },
+  "participle": {
+   "en": "talked",
+   "cs": "mluven"
+  }
+ },
+ {
+  "id": "a1:515",
+  "infinitive": {
+   "en": "taste",
+   "cs": "ochutnat • ochutnávat"
+  },
+  "present": {
+   "en": "I taste · he tastes",
+   "cs": "já ochutnávám · on ochutnává"
+  },
+  "continuous": {
+   "en": "he is tasting",
+   "cs": "on teď ochutnává"
+  },
+  "past": {
+   "en": "he tasted",
+   "cs": "on ochutnal"
+  },
+  "perfect": {
+   "en": "he has tasted",
+   "cs": "on ochutnal"
+  },
+  "future": {
+   "en": "he will taste",
+   "cs": "on ochutná"
+  },
+  "participle": {
+   "en": "tasted",
+   "cs": "ochutnán"
+  }
+ },
+ {
+  "id": "a1:127",
+  "infinitive": {
+   "en": "thank",
+   "cs": "poděkovat • děkovat"
+  },
+  "present": {
+   "en": "I thank · he thanks",
+   "cs": "já děkuji · on děkuje"
+  },
+  "continuous": {
+   "en": "he is thanking",
+   "cs": "on teď děkuje"
+  },
+  "past": {
+   "en": "he thanked",
+   "cs": "on poděkoval"
+  },
+  "perfect": {
+   "en": "he has thanked",
+   "cs": "on poděkoval"
+  },
+  "future": {
+   "en": "he will thank",
+   "cs": "on poděkuje"
+  },
+  "participle": {
+   "en": "thanked",
+   "cs": "poděkoval"
+  }
+ },
+ {
+  "id": "a2:1148",
+  "infinitive": {
+   "en": "travel",
+   "cs": "cestovat"
+  },
+  "present": {
+   "en": "I travel · he travels",
+   "cs": "já cestuji · on cestuje"
+  },
+  "continuous": {
+   "en": "he is travelling",
+   "cs": "on teď cestuje"
+  },
+  "past": {
+   "en": "he travelled",
+   "cs": "on cestoval"
+  },
+  "perfect": {
+   "en": "he has travelled",
+   "cs": "on cestoval"
+  },
+  "future": {
+   "en": "he will travel",
+   "cs": "on bude cestovat"
+  },
+  "participle": {
+   "en": "travelled",
+   "cs": "cestoval"
+  }
+ },
+ {
+  "id": "a1:622",
+  "infinitive": {
+   "en": "try",
+   "cs": "pokusit se • pokoušet se"
+  },
+  "present": {
+   "en": "I try · he tries",
+   "cs": "já se pokouším · on se pokouší"
+  },
+  "continuous": {
+   "en": "he is trying",
+   "cs": "on se teď pokouší"
+  },
+  "past": {
+   "en": "he tried",
+   "cs": "on se pokusil"
+  },
+  "perfect": {
+   "en": "he has tried",
+   "cs": "on se pokusil"
+  },
+  "future": {
+   "en": "he will try",
+   "cs": "on se pokusí"
+  },
+  "participle": {
+   "en": "tried",
+   "cs": "pokusil se"
+  }
+ },
+ {
+  "id": "a1:83",
+  "infinitive": {
+   "en": "use",
+   "cs": "používat"
+  },
+  "present": {
+   "en": "I use · he uses",
+   "cs": "já používám · on používá"
+  },
+  "continuous": {
+   "en": "he is using",
+   "cs": "on teď používá"
+  },
+  "past": {
+   "en": "he used",
+   "cs": "on používal"
+  },
+  "perfect": {
+   "en": "he has used",
+   "cs": "on používal"
+  },
+  "future": {
+   "en": "he will use",
+   "cs": "on bude používat"
+  },
+  "participle": {
+   "en": "used",
+   "cs": "používán"
+  }
+ },
+ {
+  "id": "a1:89",
+  "infinitive": {
+   "en": "visit",
+   "cs": "navštívit • navštěvovat"
+  },
+  "present": {
+   "en": "I visit · he visits",
+   "cs": "já navštěvuji · on navštěvuje"
+  },
+  "continuous": {
+   "en": "he is visiting",
+   "cs": "on teď navštěvuje"
+  },
+  "past": {
+   "en": "he visited",
+   "cs": "on navštívil"
+  },
+  "perfect": {
+   "en": "he has visited",
+   "cs": "on navštívil"
+  },
+  "future": {
+   "en": "he will visit",
+   "cs": "on navštíví"
+  },
+  "participle": {
+   "en": "visited",
+   "cs": "navštíven"
+  }
+ },
+ {
+  "id": "a1:642",
+  "infinitive": {
+   "en": "wait",
+   "cs": "čekat"
+  },
+  "present": {
+   "en": "I wait · he waits",
+   "cs": "já čekám · on čeká"
+  },
+  "continuous": {
+   "en": "he is waiting",
+   "cs": "on teď čeká"
+  },
+  "past": {
+   "en": "he waited",
+   "cs": "on čekal"
+  },
+  "perfect": {
+   "en": "he has waited",
+   "cs": "on čekal"
+  },
+  "future": {
+   "en": "he will wait",
+   "cs": "on bude čekat"
+  },
+  "participle": {
+   "en": "waited",
+   "cs": "čekal"
+  }
+ },
+ {
+  "id": "a1:413",
+  "infinitive": {
+   "en": "want",
+   "cs": "chtít"
+  },
+  "present": {
+   "en": "I want · he wants",
+   "cs": "já chci · on chce"
+  },
+  "continuous": {
+   "en": "",
+   "cs": ""
+  },
+  "past": {
+   "en": "he wanted",
+   "cs": "on chtěl"
+  },
+  "perfect": {
+   "en": "he has wanted",
+   "cs": "on chtěl"
+  },
+  "future": {
+   "en": "he will want",
+   "cs": "on bude chtít"
+  },
+  "participle": {
+   "en": "wanted",
+   "cs": "chtěn"
+  }
+ },
+ {
+  "id": "a1:645",
+  "infinitive": {
+   "en": "wash",
+   "cs": "mýt • prát"
+  },
+  "present": {
+   "en": "I wash · he washes",
+   "cs": "já myji · on myje"
+  },
+  "continuous": {
+   "en": "he is washing",
+   "cs": "on teď myje"
+  },
+  "past": {
+   "en": "he washed",
+   "cs": "on myl"
+  },
+  "perfect": {
+   "en": "he has washed",
+   "cs": "on myl"
+  },
+  "future": {
+   "en": "he will wash",
+   "cs": "on bude mýt"
+  },
+  "participle": {
+   "en": "washed",
+   "cs": "myt"
+  }
+ },
+ {
+  "id": "a1:43",
+  "infinitive": {
+   "en": "work",
+   "cs": "pracovat"
+  },
+  "present": {
+   "en": "I work · he works",
+   "cs": "já pracuji · on pracuje"
+  },
+  "continuous": {
+   "en": "he is working",
+   "cs": "on teď pracuje"
+  },
+  "past": {
+   "en": "he worked",
+   "cs": "on pracoval"
+  },
+  "perfect": {
+   "en": "he has worked",
+   "cs": "on pracoval"
+  },
+  "future": {
+   "en": "he will work",
+   "cs": "on bude pracovat"
+  },
+  "participle": {
+   "en": "worked",
+   "cs": "pracoval"
+  }
+ }
+]

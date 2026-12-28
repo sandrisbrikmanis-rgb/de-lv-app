@@ -1,0 +1,5985 @@
+[
+ {
+  "id": "a1:542",
+  "infinitive": {
+   "en": "be",
+   "uk": "бути"
+  },
+  "present": {
+   "en": "I am · he is",
+   "uk": "я є · він є"
+  },
+  "continuous": {
+   "en": "he is being",
+   "uk": "він зараз є"
+  },
+  "past": {
+   "en": "he was",
+   "uk": "він був"
+  },
+  "perfect": {
+   "en": "he has been",
+   "uk": "він був"
+  },
+  "future": {
+   "en": "he will be",
+   "uk": "він буде"
+  },
+  "participle": {
+   "en": "been",
+   "uk": "був"
+  }
+ },
+ {
+  "id": "a1:261",
+  "infinitive": {
+   "en": "have",
+   "uk": "мати"
+  },
+  "present": {
+   "en": "I have · he has",
+   "uk": "я маю · він має"
+  },
+  "continuous": {
+   "en": "he is having",
+   "uk": "він зараз має"
+  },
+  "past": {
+   "en": "he had",
+   "uk": "він мав"
+  },
+  "perfect": {
+   "en": "he has had",
+   "uk": "він мав"
+  },
+  "future": {
+   "en": "he will have",
+   "uk": "він буде мати"
+  },
+  "participle": {
+   "en": "had",
+   "uk": "мав"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "do",
+   "uk": "робити • зробити"
+  },
+  "present": {
+   "en": "I do · he does",
+   "uk": "я роблю · він робить"
+  },
+  "continuous": {
+   "en": "he is doing",
+   "uk": "він зараз робить"
+  },
+  "past": {
+   "en": "he did",
+   "uk": "він зробив"
+  },
+  "perfect": {
+   "en": "he has done",
+   "uk": "він зробив"
+  },
+  "future": {
+   "en": "he will do",
+   "uk": "він зробить"
+  },
+  "participle": {
+   "en": "done",
+   "uk": "зроблений"
+  }
+ },
+ {
+  "id": "a1:319",
+  "infinitive": {
+   "en": "can",
+   "uk": "могти • змогти"
+  },
+  "present": {
+   "en": "I can · he can",
+   "uk": "я можу · він може"
+  },
+  "continuous": {
+   "en": "",
+   "uk": ""
+  },
+  "past": {
+   "en": "he could",
+   "uk": "він міг"
+  },
+  "perfect": {
+   "en": "he has been able to",
+   "uk": "він міг"
+  },
+  "future": {
+   "en": "he will be able to",
+   "uk": "він зможе"
+  },
+  "participle": {
+   "en": "",
+   "uk": ""
+  }
+ },
+ {
+  "id": "a1:423",
+  "infinitive": {
+   "en": "must",
+   "uk": "мусити"
+  },
+  "present": {
+   "en": "I must · he must",
+   "uk": "я мушу · він мусить"
+  },
+  "continuous": {
+   "en": "",
+   "uk": ""
+  },
+  "past": {
+   "en": "he had to",
+   "uk": "він мусив"
+  },
+  "perfect": {
+   "en": "he has had to",
+   "uk": "він мусив"
+  },
+  "future": {
+   "en": "he will have to",
+   "uk": "він буде мусити"
+  },
+  "participle": {
+   "en": "",
+   "uk": ""
+  }
+ },
+ {
+  "id": "a1:564",
+  "infinitive": {
+   "en": "should",
+   "uk": "бути повинним"
+  },
+  "present": {
+   "en": "I should · he should",
+   "uk": "я повинен · він повинен"
+  },
+  "continuous": {
+   "en": "",
+   "uk": ""
+  },
+  "past": {
+   "en": "he should have (+ participle)",
+   "uk": "він повинен був (+ інфінітив)"
+  },
+  "perfect": {
+   "en": "",
+   "uk": ""
+  },
+  "future": {
+   "en": "",
+   "uk": ""
+  },
+  "participle": {
+   "en": "",
+   "uk": ""
+  }
+ },
+ {
+  "id": "a2:125",
+  "infinitive": {
+   "en": "arise",
+   "uk": "виникати • виникнути"
+  },
+  "present": {
+   "en": "it arises",
+   "uk": "воно виникає"
+  },
+  "continuous": {
+   "en": "it is arising",
+   "uk": "воно зараз виникає"
+  },
+  "past": {
+   "en": "it arose",
+   "uk": "воно виникло"
+  },
+  "perfect": {
+   "en": "it has arisen",
+   "uk": "воно виникло"
+  },
+  "future": {
+   "en": "it will arise",
+   "uk": "воно виникне"
+  },
+  "participle": {
+   "en": "arisen",
+   "uk": "виниклий"
+  }
+ },
+ {
+  "id": "b2:717",
+  "infinitive": {
+   "en": "bear",
+   "uk": "витримувати • витримати"
+  },
+  "present": {
+   "en": "I bear · he bears",
+   "uk": "я витримую · він витримує"
+  },
+  "continuous": {
+   "en": "he is bearing",
+   "uk": "він зараз витримує"
+  },
+  "past": {
+   "en": "he bore",
+   "uk": "він витримав"
+  },
+  "perfect": {
+   "en": "he has borne",
+   "uk": "він витримав"
+  },
+  "future": {
+   "en": "he will bear",
+   "uk": "він витримає"
+  },
+  "participle": {
+   "en": "borne",
+   "uk": "витриманий"
+  }
+ },
+ {
+  "id": "b1:2178",
+  "infinitive": {
+   "en": "beat",
+   "uk": "бити • побити"
+  },
+  "present": {
+   "en": "I beat · he beats",
+   "uk": "я б’ю · він б’є"
+  },
+  "continuous": {
+   "en": "he is beating",
+   "uk": "він зараз б’є"
+  },
+  "past": {
+   "en": "he beat",
+   "uk": "він побив"
+  },
+  "perfect": {
+   "en": "he has beaten",
+   "uk": "він побив"
+  },
+  "future": {
+   "en": "he will beat",
+   "uk": "він поб’є"
+  },
+  "participle": {
+   "en": "beaten",
+   "uk": "побитий"
+  }
+ },
+ {
+  "id": "a1:657",
+  "infinitive": {
+   "en": "become",
+   "uk": "ставати • стати"
+  },
+  "present": {
+   "en": "I become · he becomes",
+   "uk": "я стаю · він стає"
+  },
+  "continuous": {
+   "en": "he is becoming",
+   "uk": "він зараз стає"
+  },
+  "past": {
+   "en": "he became",
+   "uk": "він став"
+  },
+  "perfect": {
+   "en": "he has become",
+   "uk": "він став"
+  },
+  "future": {
+   "en": "he will become",
+   "uk": "він стане"
+  },
+  "participle": {
+   "en": "become",
+   "uk": "став"
+  }
+ },
+ {
+  "id": "a1:77",
+  "infinitive": {
+   "en": "begin",
+   "uk": "починати • почати"
+  },
+  "present": {
+   "en": "I begin · he begins",
+   "uk": "я починаю · він починає"
+  },
+  "continuous": {
+   "en": "he is beginning",
+   "uk": "він зараз починає"
+  },
+  "past": {
+   "en": "he began",
+   "uk": "він почав"
+  },
+  "perfect": {
+   "en": "he has begun",
+   "uk": "він почав"
+  },
+  "future": {
+   "en": "he will begin",
+   "uk": "він почне"
+  },
+  "participle": {
+   "en": "begun",
+   "uk": "початий"
+  }
+ },
+ {
+  "id": "b1:440",
+  "infinitive": {
+   "en": "bend",
+   "uk": "гнути • зігнути"
+  },
+  "present": {
+   "en": "I bend · he bends",
+   "uk": "я гну · він гне"
+  },
+  "continuous": {
+   "en": "he is bending",
+   "uk": "він зараз гне"
+  },
+  "past": {
+   "en": "he bent",
+   "uk": "він зігнув"
+  },
+  "perfect": {
+   "en": "he has bent",
+   "uk": "він зігнув"
+  },
+  "future": {
+   "en": "he will bend",
+   "uk": "він зігне"
+  },
+  "participle": {
+   "en": "bent",
+   "uk": "зігнутий"
+  }
+ },
+ {
+  "id": "b1:3246",
+  "infinitive": {
+   "en": "bet",
+   "uk": "битися об заклад • побитися об заклад"
+  },
+  "present": {
+   "en": "I bet · he bets",
+   "uk": "я б’юся об заклад · він б’ється об заклад"
+  },
+  "continuous": {
+   "en": "he is betting",
+   "uk": "він зараз б’ється об заклад"
+  },
+  "past": {
+   "en": "he bet",
+   "uk": "він побився об заклад"
+  },
+  "perfect": {
+   "en": "he has bet",
+   "uk": "він побився об заклад"
+  },
+  "future": {
+   "en": "he will bet",
+   "uk": "він поб’ється об заклад"
+  },
+  "participle": {
+   "en": "bet",
+   "uk": "побився об заклад"
+  }
+ },
+ {
+  "id": "b2:2381",
+  "infinitive": {
+   "en": "bind",
+   "uk": "зв’язувати • зв’язати"
+  },
+  "present": {
+   "en": "I bind · he binds",
+   "uk": "я зв’язую · він зв’язує"
+  },
+  "continuous": {
+   "en": "he is binding",
+   "uk": "він зараз зв’язує"
+  },
+  "past": {
+   "en": "he bound",
+   "uk": "він зв’язав"
+  },
+  "perfect": {
+   "en": "he has bound",
+   "uk": "він зв’язав"
+  },
+  "future": {
+   "en": "he will bind",
+   "uk": "він зв’яже"
+  },
+  "participle": {
+   "en": "bound",
+   "uk": "зв’язаний"
+  }
+ },
+ {
+  "id": "a2:223",
+  "infinitive": {
+   "en": "bite",
+   "uk": "кусати • вкусити"
+  },
+  "present": {
+   "en": "I bite · he bites",
+   "uk": "я кусаю · він кусає"
+  },
+  "continuous": {
+   "en": "he is biting",
+   "uk": "він зараз кусає"
+  },
+  "past": {
+   "en": "he bit",
+   "uk": "він укусив"
+  },
+  "perfect": {
+   "en": "he has bitten",
+   "uk": "він укусив"
+  },
+  "future": {
+   "en": "he will bite",
+   "uk": "він укусить"
+  },
+  "participle": {
+   "en": "bitten",
+   "uk": "вкушений"
+  }
+ },
+ {
+  "id": "a2:271",
+  "infinitive": {
+   "en": "bleed",
+   "uk": "кровоточити"
+  },
+  "present": {
+   "en": "I bleed · he bleeds",
+   "uk": "я кровоточу · він кровоточить"
+  },
+  "continuous": {
+   "en": "he is bleeding",
+   "uk": "він зараз кровоточить"
+  },
+  "past": {
+   "en": "he bled",
+   "uk": "він кровоточив"
+  },
+  "perfect": {
+   "en": "he has bled",
+   "uk": "він кровоточив"
+  },
+  "future": {
+   "en": "he will bleed",
+   "uk": "він буде кровоточити"
+  },
+  "participle": {
+   "en": "bled",
+   "uk": "кровоточив"
+  }
+ },
+ {
+  "id": "a2:259",
+  "infinitive": {
+   "en": "blow",
+   "uk": "дути"
+  },
+  "present": {
+   "en": "I blow · he blows",
+   "uk": "я дую · він дує"
+  },
+  "continuous": {
+   "en": "he is blowing",
+   "uk": "він зараз дує"
+  },
+  "past": {
+   "en": "he blew",
+   "uk": "він дув"
+  },
+  "perfect": {
+   "en": "he has blown",
+   "uk": "він дув"
+  },
+  "future": {
+   "en": "he will blow",
+   "uk": "він буде дути"
+  },
+  "participle": {
+   "en": "blown",
+   "uk": "дутий"
+  }
+ },
+ {
+  "id": "a2:763",
+  "infinitive": {
+   "en": "break",
+   "uk": "ламати • зламати"
+  },
+  "present": {
+   "en": "I break · he breaks",
+   "uk": "я ламаю · він ламає"
+  },
+  "continuous": {
+   "en": "he is breaking",
+   "uk": "він зараз ламає"
+  },
+  "past": {
+   "en": "he broke",
+   "uk": "він зламав"
+  },
+  "perfect": {
+   "en": "he has broken",
+   "uk": "він зламав"
+  },
+  "future": {
+   "en": "he will break",
+   "uk": "він зламає"
+  },
+  "participle": {
+   "en": "broken",
+   "uk": "зламаний"
+  }
+ },
+ {
+  "id": "b2:1921",
+  "infinitive": {
+   "en": "breed",
+   "uk": "розмножуватися • розмножитися"
+  },
+  "present": {
+   "en": "I breed · he breeds",
+   "uk": "я розмножуюся · він розмножується"
+  },
+  "continuous": {
+   "en": "he is breeding",
+   "uk": "він зараз розмножується"
+  },
+  "past": {
+   "en": "he bred",
+   "uk": "він розмножився"
+  },
+  "perfect": {
+   "en": "he has bred",
+   "uk": "він розмножився"
+  },
+  "future": {
+   "en": "he will breed",
+   "uk": "він розмножиться"
+  },
+  "participle": {
+   "en": "bred",
+   "uk": "розмножився"
+  }
+ },
+ {
+  "id": "a1:111",
+  "infinitive": {
+   "en": "bring",
+   "uk": "приносити • принести"
+  },
+  "present": {
+   "en": "I bring · he brings",
+   "uk": "я приношу · він приносить"
+  },
+  "continuous": {
+   "en": "he is bringing",
+   "uk": "він зараз приносить"
+  },
+  "past": {
+   "en": "he brought",
+   "uk": "він приніс"
+  },
+  "perfect": {
+   "en": "he has brought",
+   "uk": "він приніс"
+  },
+  "future": {
+   "en": "he will bring",
+   "uk": "він принесе"
+  },
+  "participle": {
+   "en": "brought",
+   "uk": "принесений"
+  }
+ },
+ {
+  "id": "a2:206",
+  "infinitive": {
+   "en": "build",
+   "uk": "будувати • збудувати"
+  },
+  "present": {
+   "en": "I build · he builds",
+   "uk": "я будую · він будує"
+  },
+  "continuous": {
+   "en": "he is building",
+   "uk": "він зараз будує"
+  },
+  "past": {
+   "en": "he built",
+   "uk": "він збудував"
+  },
+  "perfect": {
+   "en": "he has built",
+   "uk": "він збудував"
+  },
+  "future": {
+   "en": "he will build",
+   "uk": "він збудує"
+  },
+  "participle": {
+   "en": "built",
+   "uk": "збудований"
+  }
+ },
+ {
+  "id": "a2:289",
+  "infinitive": {
+   "en": "burn",
+   "uk": "горіти"
+  },
+  "present": {
+   "en": "I burn · he burns",
+   "uk": "я горю · він горить"
+  },
+  "continuous": {
+   "en": "he is burning",
+   "uk": "він зараз горить"
+  },
+  "past": {
+   "en": "he burnt / burned",
+   "uk": "він горів"
+  },
+  "perfect": {
+   "en": "he has burnt / burned",
+   "uk": "він горів"
+  },
+  "future": {
+   "en": "he will burn",
+   "uk": "він буде горіти"
+  },
+  "participle": {
+   "en": "burnt / burned",
+   "uk": "горів"
+  }
+ },
+ {
+  "id": "b1:2122",
+  "infinitive": {
+   "en": "burst",
+   "uk": "лопатися • лопнути"
+  },
+  "present": {
+   "en": "it bursts",
+   "uk": "воно лопається"
+  },
+  "continuous": {
+   "en": "it is bursting",
+   "uk": "воно зараз лопається"
+  },
+  "past": {
+   "en": "it burst",
+   "uk": "воно лопнуло"
+  },
+  "perfect": {
+   "en": "it has burst",
+   "uk": "воно лопнуло"
+  },
+  "future": {
+   "en": "it will burst",
+   "uk": "воно лопне"
+  },
+  "participle": {
+   "en": "burst",
+   "uk": "лопнув"
+  }
+ },
+ {
+  "id": "a1:307",
+  "infinitive": {
+   "en": "buy",
+   "uk": "купувати • купити"
+  },
+  "present": {
+   "en": "I buy · he buys",
+   "uk": "я купую · він купує"
+  },
+  "continuous": {
+   "en": "he is buying",
+   "uk": "він зараз купує"
+  },
+  "past": {
+   "en": "he bought",
+   "uk": "він купив"
+  },
+  "perfect": {
+   "en": "he has bought",
+   "uk": "він купив"
+  },
+  "future": {
+   "en": "he will buy",
+   "uk": "він купить"
+  },
+  "participle": {
+   "en": "bought",
+   "uk": "куплений"
+  }
+ },
+ {
+  "id": "a2:460",
+  "infinitive": {
+   "en": "catch",
+   "uk": "ловити • зловити"
+  },
+  "present": {
+   "en": "I catch · he catches",
+   "uk": "я ловлю · він ловить"
+  },
+  "continuous": {
+   "en": "he is catching",
+   "uk": "він зараз ловить"
+  },
+  "past": {
+   "en": "he caught",
+   "uk": "він зловив"
+  },
+  "perfect": {
+   "en": "he has caught",
+   "uk": "він зловив"
+  },
+  "future": {
+   "en": "he will catch",
+   "uk": "він зловить"
+  },
+  "participle": {
+   "en": "caught",
+   "uk": "зловлений"
+  }
+ },
+ {
+  "id": "a2:1549",
+  "infinitive": {
+   "en": "choose",
+   "uk": "вибирати • вибрати"
+  },
+  "present": {
+   "en": "I choose · he chooses",
+   "uk": "я вибираю · він вибирає"
+  },
+  "continuous": {
+   "en": "he is choosing",
+   "uk": "він зараз вибирає"
+  },
+  "past": {
+   "en": "he chose",
+   "uk": "він вибрав"
+  },
+  "perfect": {
+   "en": "he has chosen",
+   "uk": "він вибрав"
+  },
+  "future": {
+   "en": "he will choose",
+   "uk": "він вибере"
+  },
+  "participle": {
+   "en": "chosen",
+   "uk": "вибраний"
+  }
+ },
+ {
+  "id": "b2:2697",
+  "infinitive": {
+   "en": "cling",
+   "uk": "чіплятися • вчепитися"
+  },
+  "present": {
+   "en": "I cling · he clings",
+   "uk": "я чіпляюся · він чіпляється"
+  },
+  "continuous": {
+   "en": "he is clinging",
+   "uk": "він зараз чіпляється"
+  },
+  "past": {
+   "en": "he clung",
+   "uk": "він учепився"
+  },
+  "perfect": {
+   "en": "he has clung",
+   "uk": "він учепився"
+  },
+  "future": {
+   "en": "he will cling",
+   "uk": "він учепиться"
+  },
+  "participle": {
+   "en": "clung",
+   "uk": "вчепився"
+  }
+ },
+ {
+  "id": "a1:318",
+  "infinitive": {
+   "en": "come",
+   "uk": "приходити • прийти"
+  },
+  "present": {
+   "en": "I come · he comes",
+   "uk": "я приходжу · він приходить"
+  },
+  "continuous": {
+   "en": "he is coming",
+   "uk": "він зараз приходить"
+  },
+  "past": {
+   "en": "he came",
+   "uk": "він прийшов"
+  },
+  "perfect": {
+   "en": "he has come",
+   "uk": "він прийшов"
+  },
+  "future": {
+   "en": "he will come",
+   "uk": "він прийде"
+  },
+  "participle": {
+   "en": "come",
+   "uk": "прийшов"
+  }
+ },
+ {
+  "id": "a1:320",
+  "infinitive": {
+   "en": "cost",
+   "uk": "коштувати"
+  },
+  "present": {
+   "en": "it costs",
+   "uk": "воно коштує"
+  },
+  "continuous": {
+   "en": "",
+   "uk": ""
+  },
+  "past": {
+   "en": "it cost",
+   "uk": "воно коштувало"
+  },
+  "perfect": {
+   "en": "it has cost",
+   "uk": "воно коштувало"
+  },
+  "future": {
+   "en": "it will cost",
+   "uk": "воно буде коштувати"
+  },
+  "participle": {
+   "en": "cost",
+   "uk": "коштував"
+  }
+ },
+ {
+  "id": "a2:1241",
+  "infinitive": {
+   "en": "cut",
+   "uk": "різати • порізати"
+  },
+  "present": {
+   "en": "I cut · he cuts",
+   "uk": "я ріжу · він ріже"
+  },
+  "continuous": {
+   "en": "he is cutting",
+   "uk": "він зараз ріже"
+  },
+  "past": {
+   "en": "he cut",
+   "uk": "він порізав"
+  },
+  "perfect": {
+   "en": "he has cut",
+   "uk": "він порізав"
+  },
+  "future": {
+   "en": "he will cut",
+   "uk": "він поріже"
+  },
+  "participle": {
+   "en": "cut",
+   "uk": "порізаний"
+  }
+ },
+ {
+  "id": "a2:600",
+  "infinitive": {
+   "en": "dig",
+   "uk": "копати • викопати"
+  },
+  "present": {
+   "en": "I dig · he digs",
+   "uk": "я копаю · він копає"
+  },
+  "continuous": {
+   "en": "he is digging",
+   "uk": "він зараз копає"
+  },
+  "past": {
+   "en": "he dug",
+   "uk": "він викопав"
+  },
+  "perfect": {
+   "en": "he has dug",
+   "uk": "він викопав"
+  },
+  "future": {
+   "en": "he will dig",
+   "uk": "він викопає"
+  },
+  "participle": {
+   "en": "dug",
+   "uk": "викопаний"
+  }
+ },
+ {
+  "id": "b1:2857",
+  "infinitive": {
+   "en": "dive",
+   "uk": "пірнати • пірнути"
+  },
+  "present": {
+   "en": "I dive · he dives",
+   "uk": "я пірнаю · він пірнає"
+  },
+  "continuous": {
+   "en": "he is diving",
+   "uk": "він зараз пірнає"
+  },
+  "past": {
+   "en": "he dived",
+   "uk": "він пірнув"
+  },
+  "perfect": {
+   "en": "he has dived",
+   "uk": "він пірнув"
+  },
+  "future": {
+   "en": "he will dive",
+   "uk": "він пірне"
+  },
+  "participle": {
+   "en": "dived",
+   "uk": "пірнув"
+  }
+ },
+ {
+  "id": "a2:1595",
+  "infinitive": {
+   "en": "draw",
+   "uk": "малювати • намалювати"
+  },
+  "present": {
+   "en": "I draw · he draws",
+   "uk": "я малюю · він малює"
+  },
+  "continuous": {
+   "en": "he is drawing",
+   "uk": "він зараз малює"
+  },
+  "past": {
+   "en": "he drew",
+   "uk": "він намалював"
+  },
+  "perfect": {
+   "en": "he has drawn",
+   "uk": "він намалював"
+  },
+  "future": {
+   "en": "he will draw",
+   "uk": "він намалює"
+  },
+  "participle": {
+   "en": "drawn",
+   "uk": "намальований"
+  }
+ },
+ {
+  "id": "a2:1465",
+  "infinitive": {
+   "en": "dream",
+   "uk": "мріяти • бачити сон"
+  },
+  "present": {
+   "en": "I dream · he dreams",
+   "uk": "я мрію · він мріє"
+  },
+  "continuous": {
+   "en": "he is dreaming",
+   "uk": "він зараз мріє"
+  },
+  "past": {
+   "en": "he dreamt / dreamed",
+   "uk": "він мріяв"
+  },
+  "perfect": {
+   "en": "he has dreamt / dreamed",
+   "uk": "він мріяв"
+  },
+  "future": {
+   "en": "he will dream",
+   "uk": "він буде мріяти"
+  },
+  "participle": {
+   "en": "dreamt / dreamed",
+   "uk": "мріяв"
+  }
+ },
+ {
+  "id": "a1:604",
+  "infinitive": {
+   "en": "drink",
+   "uk": "пити • випити"
+  },
+  "present": {
+   "en": "I drink · he drinks",
+   "uk": "я п’ю · він п’є"
+  },
+  "continuous": {
+   "en": "he is drinking",
+   "uk": "він зараз п’є"
+  },
+  "past": {
+   "en": "he drank",
+   "uk": "він випив"
+  },
+  "perfect": {
+   "en": "he has drunk",
+   "uk": "він випив"
+  },
+  "future": {
+   "en": "he will drink",
+   "uk": "він вип’є"
+  },
+  "participle": {
+   "en": "drunk",
+   "uk": "випитий"
+  }
+ },
+ {
+  "id": "a1:172",
+  "infinitive": {
+   "en": "drive",
+   "uk": "їхати • поїхати"
+  },
+  "present": {
+   "en": "I drive · he drives",
+   "uk": "я їду · він їде"
+  },
+  "continuous": {
+   "en": "he is driving",
+   "uk": "він зараз їде"
+  },
+  "past": {
+   "en": "he drove",
+   "uk": "він поїхав"
+  },
+  "perfect": {
+   "en": "he has driven",
+   "uk": "він поїхав"
+  },
+  "future": {
+   "en": "he will drive",
+   "uk": "він поїде"
+  },
+  "participle": {
+   "en": "driven",
+   "uk": "поїхав"
+  }
+ },
+ {
+  "id": "a1:690",
+  "infinitive": {
+   "en": "eat",
+   "uk": "їсти • з’їсти"
+  },
+  "present": {
+   "en": "I eat · he eats",
+   "uk": "я їм · він їсть"
+  },
+  "continuous": {
+   "en": "he is eating",
+   "uk": "він зараз їсть"
+  },
+  "past": {
+   "en": "he ate",
+   "uk": "він з’їв"
+  },
+  "perfect": {
+   "en": "he has eaten",
+   "uk": "він з’їв"
+  },
+  "future": {
+   "en": "he will eat",
+   "uk": "він з’їсть"
+  },
+  "participle": {
+   "en": "eaten",
+   "uk": "з’їдений"
+  }
+ },
+ {
+  "id": "a2:456",
+  "infinitive": {
+   "en": "fall",
+   "uk": "падати • впасти"
+  },
+  "present": {
+   "en": "I fall · he falls",
+   "uk": "я падаю · він падає"
+  },
+  "continuous": {
+   "en": "he is falling",
+   "uk": "він зараз падає"
+  },
+  "past": {
+   "en": "he fell",
+   "uk": "він упав"
+  },
+  "perfect": {
+   "en": "he has fallen",
+   "uk": "він упав"
+  },
+  "future": {
+   "en": "he will fall",
+   "uk": "він упаде"
+  },
+  "participle": {
+   "en": "fallen",
+   "uk": "впав"
+  }
+ },
+ {
+  "id": "a2:549",
+  "infinitive": {
+   "en": "feed",
+   "uk": "годувати • нагодувати"
+  },
+  "present": {
+   "en": "I feed · he feeds",
+   "uk": "я годую · він годує"
+  },
+  "continuous": {
+   "en": "he is feeding",
+   "uk": "він зараз годує"
+  },
+  "past": {
+   "en": "he fed",
+   "uk": "він нагодував"
+  },
+  "perfect": {
+   "en": "he has fed",
+   "uk": "він нагодував"
+  },
+  "future": {
+   "en": "he will feed",
+   "uk": "він нагодує"
+  },
+  "participle": {
+   "en": "fed",
+   "uk": "нагодований"
+  }
+ },
+ {
+  "id": "a2:538",
+  "infinitive": {
+   "en": "feel",
+   "uk": "відчувати • відчути"
+  },
+  "present": {
+   "en": "I feel · he feels",
+   "uk": "я відчуваю · він відчуває"
+  },
+  "continuous": {
+   "en": "he is feeling",
+   "uk": "він зараз відчуває"
+  },
+  "past": {
+   "en": "he felt",
+   "uk": "він відчув"
+  },
+  "perfect": {
+   "en": "he has felt",
+   "uk": "він відчув"
+  },
+  "future": {
+   "en": "he will feel",
+   "uk": "він відчує"
+  },
+  "participle": {
+   "en": "felt",
+   "uk": "відчутий"
+  }
+ },
+ {
+  "id": "b1:1460",
+  "infinitive": {
+   "en": "fight",
+   "uk": "боротися"
+  },
+  "present": {
+   "en": "I fight · he fights",
+   "uk": "я борюся · він бореться"
+  },
+  "continuous": {
+   "en": "he is fighting",
+   "uk": "він зараз бореться"
+  },
+  "past": {
+   "en": "he fought",
+   "uk": "він боровся"
+  },
+  "perfect": {
+   "en": "he has fought",
+   "uk": "він боровся"
+  },
+  "future": {
+   "en": "he will fight",
+   "uk": "він буде боротися"
+  },
+  "participle": {
+   "en": "fought",
+   "uk": "боровся"
+  }
+ },
+ {
+  "id": "a1:187",
+  "infinitive": {
+   "en": "find",
+   "uk": "знаходити • знайти"
+  },
+  "present": {
+   "en": "I find · he finds",
+   "uk": "я знаходжу · він знаходить"
+  },
+  "continuous": {
+   "en": "he is finding",
+   "uk": "він зараз знаходить"
+  },
+  "past": {
+   "en": "he found",
+   "uk": "він знайшов"
+  },
+  "perfect": {
+   "en": "he has found",
+   "uk": "він знайшов"
+  },
+  "future": {
+   "en": "he will find",
+   "uk": "він знайде"
+  },
+  "participle": {
+   "en": "found",
+   "uk": "знайдений"
+  }
+ },
+ {
+  "id": "a1:471",
+  "infinitive": {
+   "en": "fit",
+   "uk": "підходити • підійти"
+  },
+  "present": {
+   "en": "it fits",
+   "uk": "воно підходить"
+  },
+  "continuous": {
+   "en": "",
+   "uk": ""
+  },
+  "past": {
+   "en": "it fitted",
+   "uk": "воно підійшло"
+  },
+  "perfect": {
+   "en": "it has fitted",
+   "uk": "воно підійшло"
+  },
+  "future": {
+   "en": "it will fit",
+   "uk": "воно підійде"
+  },
+  "participle": {
+   "en": "fitted",
+   "uk": "підійшов"
+  }
+ },
+ {
+  "id": "b1:910",
+  "infinitive": {
+   "en": "flee",
+   "uk": "тікати • втекти"
+  },
+  "present": {
+   "en": "I flee · he flees",
+   "uk": "я тікаю · він тікає"
+  },
+  "continuous": {
+   "en": "he is fleeing",
+   "uk": "він зараз тікає"
+  },
+  "past": {
+   "en": "he fled",
+   "uk": "він утік"
+  },
+  "perfect": {
+   "en": "he has fled",
+   "uk": "він утік"
+  },
+  "future": {
+   "en": "he will flee",
+   "uk": "він утече"
+  },
+  "participle": {
+   "en": "fled",
+   "uk": "втік"
+  }
+ },
+ {
+  "id": "a1:192",
+  "infinitive": {
+   "en": "fly",
+   "uk": "летіти • полетіти"
+  },
+  "present": {
+   "en": "I fly · he flies",
+   "uk": "я лечу · він летить"
+  },
+  "continuous": {
+   "en": "he is flying",
+   "uk": "він зараз летить"
+  },
+  "past": {
+   "en": "he flew",
+   "uk": "він полетів"
+  },
+  "perfect": {
+   "en": "he has flown",
+   "uk": "він полетів"
+  },
+  "future": {
+   "en": "he will fly",
+   "uk": "він полетить"
+  },
+  "participle": {
+   "en": "flown",
+   "uk": "полетів"
+  }
+ },
+ {
+  "id": "a2:1508",
+  "infinitive": {
+   "en": "forbid",
+   "uk": "забороняти • заборонити"
+  },
+  "present": {
+   "en": "I forbid · he forbids",
+   "uk": "я забороняю · він забороняє"
+  },
+  "continuous": {
+   "en": "he is forbidding",
+   "uk": "він зараз забороняє"
+  },
+  "past": {
+   "en": "he forbade",
+   "uk": "він заборонив"
+  },
+  "perfect": {
+   "en": "he has forbidden",
+   "uk": "він заборонив"
+  },
+  "future": {
+   "en": "he will forbid",
+   "uk": "він заборонить"
+  },
+  "participle": {
+   "en": "forbidden",
+   "uk": "заборонений"
+  }
+ },
+ {
+  "id": "b2:1985",
+  "infinitive": {
+   "en": "foresee",
+   "uk": "передбачати • передбачити"
+  },
+  "present": {
+   "en": "I foresee · he foresees",
+   "uk": "я передбачаю · він передбачає"
+  },
+  "continuous": {
+   "en": "he is foreseeing",
+   "uk": "він зараз передбачає"
+  },
+  "past": {
+   "en": "he foresaw",
+   "uk": "він передбачив"
+  },
+  "perfect": {
+   "en": "he has foreseen",
+   "uk": "він передбачив"
+  },
+  "future": {
+   "en": "he will foresee",
+   "uk": "він передбачить"
+  },
+  "participle": {
+   "en": "foreseen",
+   "uk": "передбачений"
+  }
+ },
+ {
+  "id": "a2:1513",
+  "infinitive": {
+   "en": "forget",
+   "uk": "забувати • забути"
+  },
+  "present": {
+   "en": "I forget · he forgets",
+   "uk": "я забуваю · він забуває"
+  },
+  "continuous": {
+   "en": "he is forgetting",
+   "uk": "він зараз забуває"
+  },
+  "past": {
+   "en": "he forgot",
+   "uk": "він забув"
+  },
+  "perfect": {
+   "en": "he has forgotten",
+   "uk": "він забув"
+  },
+  "future": {
+   "en": "he will forget",
+   "uk": "він забуде"
+  },
+  "participle": {
+   "en": "forgotten",
+   "uk": "забутий"
+  }
+ },
+ {
+  "id": "b1:3130",
+  "infinitive": {
+   "en": "forgive",
+   "uk": "прощати • простити"
+  },
+  "present": {
+   "en": "I forgive · he forgives",
+   "uk": "я прощаю · він прощає"
+  },
+  "continuous": {
+   "en": "he is forgiving",
+   "uk": "він зараз прощає"
+  },
+  "past": {
+   "en": "he forgave",
+   "uk": "він простив"
+  },
+  "perfect": {
+   "en": "he has forgiven",
+   "uk": "він простив"
+  },
+  "future": {
+   "en": "he will forgive",
+   "uk": "він простить"
+  },
+  "participle": {
+   "en": "forgiven",
+   "uk": "прощений"
+  }
+ },
+ {
+  "id": "a2:527",
+  "infinitive": {
+   "en": "freeze",
+   "uk": "мерзнути • змерзнути"
+  },
+  "present": {
+   "en": "I freeze · he freezes",
+   "uk": "я мерзну · він мерзне"
+  },
+  "continuous": {
+   "en": "he is freezing",
+   "uk": "він зараз мерзне"
+  },
+  "past": {
+   "en": "he froze",
+   "uk": "він змерз"
+  },
+  "perfect": {
+   "en": "he has frozen",
+   "uk": "він змерз"
+  },
+  "future": {
+   "en": "he will freeze",
+   "uk": "він змерзне"
+  },
+  "participle": {
+   "en": "frozen",
+   "uk": "змерзлий"
+  }
+ },
+ {
+  "id": "a1:82",
+  "infinitive": {
+   "en": "get",
+   "uk": "отримувати • отримати"
+  },
+  "present": {
+   "en": "I get · he gets",
+   "uk": "я отримую · він отримує"
+  },
+  "continuous": {
+   "en": "he is getting",
+   "uk": "він зараз отримує"
+  },
+  "past": {
+   "en": "he got",
+   "uk": "він отримав"
+  },
+  "perfect": {
+   "en": "he has got",
+   "uk": "він отримав"
+  },
+  "future": {
+   "en": "he will get",
+   "uk": "він отримає"
+  },
+  "participle": {
+   "en": "got",
+   "uk": "отриманий"
+  }
+ },
+ {
+  "id": "a1:223",
+  "infinitive": {
+   "en": "give",
+   "uk": "давати • дати"
+  },
+  "present": {
+   "en": "I give · he gives",
+   "uk": "я даю · він дає"
+  },
+  "continuous": {
+   "en": "he is giving",
+   "uk": "він зараз дає"
+  },
+  "past": {
+   "en": "he gave",
+   "uk": "він дав"
+  },
+  "perfect": {
+   "en": "he has given",
+   "uk": "він дав"
+  },
+  "future": {
+   "en": "he will give",
+   "uk": "він дасть"
+  },
+  "participle": {
+   "en": "given",
+   "uk": "даний"
+  }
+ },
+ {
+  "id": "a1:227",
+  "infinitive": {
+   "en": "go",
+   "uk": "іти • піти"
+  },
+  "present": {
+   "en": "I go · he goes",
+   "uk": "я йду · він іде"
+  },
+  "continuous": {
+   "en": "he is going",
+   "uk": "він зараз іде"
+  },
+  "past": {
+   "en": "he went",
+   "uk": "він пішов"
+  },
+  "perfect": {
+   "en": "he has gone",
+   "uk": "він пішов"
+  },
+  "future": {
+   "en": "he will go",
+   "uk": "він піде"
+  },
+  "participle": {
+   "en": "gone",
+   "uk": "пішов"
+  }
+ },
+ {
+  "id": "b1:1817",
+  "infinitive": {
+   "en": "grind",
+   "uk": "молоти • змолоти"
+  },
+  "present": {
+   "en": "I grind · he grinds",
+   "uk": "я мелю · він меле"
+  },
+  "continuous": {
+   "en": "he is grinding",
+   "uk": "він зараз меле"
+  },
+  "past": {
+   "en": "he ground",
+   "uk": "він змолов"
+  },
+  "perfect": {
+   "en": "he has ground",
+   "uk": "він змолов"
+  },
+  "future": {
+   "en": "he will grind",
+   "uk": "він змеле"
+  },
+  "participle": {
+   "en": "ground",
+   "uk": "змелений"
+  }
+ },
+ {
+  "id": "a2:1547",
+  "infinitive": {
+   "en": "grow",
+   "uk": "рости • вирости"
+  },
+  "present": {
+   "en": "I grow · he grows",
+   "uk": "я росту · він росте"
+  },
+  "continuous": {
+   "en": "he is growing",
+   "uk": "він зараз росте"
+  },
+  "past": {
+   "en": "he grew",
+   "uk": "він виріс"
+  },
+  "perfect": {
+   "en": "he has grown",
+   "uk": "він виріс"
+  },
+  "future": {
+   "en": "he will grow",
+   "uk": "він виросте"
+  },
+  "participle": {
+   "en": "grown",
+   "uk": "виріс"
+  }
+ },
+ {
+  "id": "a2:631",
+  "infinitive": {
+   "en": "hang",
+   "uk": "висіти"
+  },
+  "present": {
+   "en": "I hang · he hangs",
+   "uk": "я вишу · він висить"
+  },
+  "continuous": {
+   "en": "he is hanging",
+   "uk": "він зараз висить"
+  },
+  "past": {
+   "en": "he hung",
+   "uk": "він висів"
+  },
+  "perfect": {
+   "en": "he has hung",
+   "uk": "він висів"
+  },
+  "future": {
+   "en": "he will hang",
+   "uk": "він буде висіти"
+  },
+  "participle": {
+   "en": "hung",
+   "uk": "висів"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "hear",
+   "uk": "чути • почути"
+  },
+  "present": {
+   "en": "I hear · he hears",
+   "uk": "я чую · він чує"
+  },
+  "continuous": {
+   "en": "",
+   "uk": ""
+  },
+  "past": {
+   "en": "he heard",
+   "uk": "він почув"
+  },
+  "perfect": {
+   "en": "he has heard",
+   "uk": "він почув"
+  },
+  "future": {
+   "en": "he will hear",
+   "uk": "він почує"
+  },
+  "participle": {
+   "en": "heard",
+   "uk": "почутий"
+  }
+ },
+ {
+  "id": "a2:1525",
+  "infinitive": {
+   "en": "hide",
+   "uk": "ховати • сховати"
+  },
+  "present": {
+   "en": "I hide · he hides",
+   "uk": "я ховаю · він ховає"
+  },
+  "continuous": {
+   "en": "he is hiding",
+   "uk": "він зараз ховає"
+  },
+  "past": {
+   "en": "he hid",
+   "uk": "він сховав"
+  },
+  "perfect": {
+   "en": "he has hidden",
+   "uk": "він сховав"
+  },
+  "future": {
+   "en": "he will hide",
+   "uk": "він сховає"
+  },
+  "participle": {
+   "en": "hidden",
+   "uk": "схований"
+  }
+ },
+ {
+  "id": "a2:1225",
+  "infinitive": {
+   "en": "hit",
+   "uk": "бити • вдарити"
+  },
+  "present": {
+   "en": "I hit · he hits",
+   "uk": "я б’ю · він б’є"
+  },
+  "continuous": {
+   "en": "he is hitting",
+   "uk": "він зараз б’є"
+  },
+  "past": {
+   "en": "he hit",
+   "uk": "він ударив"
+  },
+  "perfect": {
+   "en": "he has hit",
+   "uk": "він ударив"
+  },
+  "future": {
+   "en": "he will hit",
+   "uk": "він ударить"
+  },
+  "participle": {
+   "en": "hit",
+   "uk": "вдарений"
+  }
+ },
+ {
+  "id": "a1:265",
+  "infinitive": {
+   "en": "hold",
+   "uk": "тримати"
+  },
+  "present": {
+   "en": "I hold · he holds",
+   "uk": "я тримаю · він тримає"
+  },
+  "continuous": {
+   "en": "he is holding",
+   "uk": "він зараз тримає"
+  },
+  "past": {
+   "en": "he held",
+   "uk": "він тримав"
+  },
+  "perfect": {
+   "en": "he has held",
+   "uk": "він тримав"
+  },
+  "future": {
+   "en": "he will hold",
+   "uk": "він буде тримати"
+  },
+  "participle": {
+   "en": "held",
+   "uk": "триманий"
+  }
+ },
+ {
+  "id": "a2:1569",
+  "infinitive": {
+   "en": "hurt",
+   "uk": "ранити • поранити"
+  },
+  "present": {
+   "en": "I hurt · he hurts",
+   "uk": "я раню · він ранить"
+  },
+  "continuous": {
+   "en": "he is hurting",
+   "uk": "він зараз ранить"
+  },
+  "past": {
+   "en": "he hurt",
+   "uk": "він поранив"
+  },
+  "perfect": {
+   "en": "he has hurt",
+   "uk": "він поранив"
+  },
+  "future": {
+   "en": "he will hurt",
+   "uk": "він поранить"
+  },
+  "participle": {
+   "en": "hurt",
+   "uk": "поранений"
+  }
+ },
+ {
+  "id": "a2:221",
+  "infinitive": {
+   "en": "keep",
+   "uk": "залишати собі • залишити собі"
+  },
+  "present": {
+   "en": "I keep · he keeps",
+   "uk": "я залишаю собі · він залишає собі"
+  },
+  "continuous": {
+   "en": "he is keeping",
+   "uk": "він зараз залишає собі"
+  },
+  "past": {
+   "en": "he kept",
+   "uk": "він залишив собі"
+  },
+  "perfect": {
+   "en": "he has kept",
+   "uk": "він залишив собі"
+  },
+  "future": {
+   "en": "he will keep",
+   "uk": "він залишить собі"
+  },
+  "participle": {
+   "en": "kept",
+   "uk": "залишений собі"
+  }
+ },
+ {
+  "id": "a2:822",
+  "infinitive": {
+   "en": "kneel",
+   "uk": "стояти на колінах"
+  },
+  "present": {
+   "en": "I kneel · he kneels",
+   "uk": "я стою на колінах · він стоїть на колінах"
+  },
+  "continuous": {
+   "en": "he is kneeling",
+   "uk": "він зараз стоїть на колінах"
+  },
+  "past": {
+   "en": "he knelt",
+   "uk": "він стояв на колінах"
+  },
+  "perfect": {
+   "en": "he has knelt",
+   "uk": "він стояв на колінах"
+  },
+  "future": {
+   "en": "he will kneel",
+   "uk": "він буде стояти на колінах"
+  },
+  "participle": {
+   "en": "knelt",
+   "uk": "стояв на колінах"
+  }
+ },
+ {
+  "id": "a1:311",
+  "infinitive": {
+   "en": "know",
+   "uk": "знати"
+  },
+  "present": {
+   "en": "I know · he knows",
+   "uk": "я знаю · він знає"
+  },
+  "continuous": {
+   "en": "",
+   "uk": ""
+  },
+  "past": {
+   "en": "he knew",
+   "uk": "він знав"
+  },
+  "perfect": {
+   "en": "he has known",
+   "uk": "він знав"
+  },
+  "future": {
+   "en": "he will know",
+   "uk": "він буде знати"
+  },
+  "participle": {
+   "en": "known",
+   "uk": "знаний"
+  }
+ },
+ {
+  "id": "a2:889",
+  "infinitive": {
+   "en": "lay",
+   "uk": "класти • покласти"
+  },
+  "present": {
+   "en": "I lay · he lays",
+   "uk": "я кладу · він кладе"
+  },
+  "continuous": {
+   "en": "he is laying",
+   "uk": "він зараз кладе"
+  },
+  "past": {
+   "en": "he laid",
+   "uk": "він поклав"
+  },
+  "perfect": {
+   "en": "he has laid",
+   "uk": "він поклав"
+  },
+  "future": {
+   "en": "he will lay",
+   "uk": "він покладе"
+  },
+  "participle": {
+   "en": "laid",
+   "uk": "покладений"
+  }
+ },
+ {
+  "id": "a2:539",
+  "infinitive": {
+   "en": "lead",
+   "uk": "вести • керувати"
+  },
+  "present": {
+   "en": "I lead · he leads",
+   "uk": "я веду · він веде"
+  },
+  "continuous": {
+   "en": "he is leading",
+   "uk": "він зараз веде"
+  },
+  "past": {
+   "en": "he led",
+   "uk": "він вів"
+  },
+  "perfect": {
+   "en": "he has led",
+   "uk": "він вів"
+  },
+  "future": {
+   "en": "he will lead",
+   "uk": "він буде вести"
+  },
+  "participle": {
+   "en": "led",
+   "uk": "ведений"
+  }
+ },
+ {
+  "id": "b1:120",
+  "infinitive": {
+   "en": "lean",
+   "uk": "притулятися • притулитися"
+  },
+  "present": {
+   "en": "I lean · he leans",
+   "uk": "я притуляюся · він притуляється"
+  },
+  "continuous": {
+   "en": "he is leaning",
+   "uk": "він зараз притуляється"
+  },
+  "past": {
+   "en": "he leaned / leant",
+   "uk": "він притулився"
+  },
+  "perfect": {
+   "en": "he has leaned / leant",
+   "uk": "він притулився"
+  },
+  "future": {
+   "en": "he will lean",
+   "uk": "він притулиться"
+  },
+  "participle": {
+   "en": "leaned / leant",
+   "uk": "притулився"
+  }
+ },
+ {
+  "id": "a1:4",
+  "infinitive": {
+   "en": "learn",
+   "uk": "вчитися • навчитися"
+  },
+  "present": {
+   "en": "I learn · he learns",
+   "uk": "я вчуся · він учиться"
+  },
+  "continuous": {
+   "en": "he is learning",
+   "uk": "він зараз учиться"
+  },
+  "past": {
+   "en": "he learnt / learned",
+   "uk": "він навчився"
+  },
+  "perfect": {
+   "en": "he has learnt / learned",
+   "uk": "він навчився"
+  },
+  "future": {
+   "en": "he will learn",
+   "uk": "він навчиться"
+  },
+  "participle": {
+   "en": "learnt / learned",
+   "uk": "навчився"
+  }
+ },
+ {
+  "id": "a2:2",
+  "infinitive": {
+   "en": "leave",
+   "uk": "від’їжджати • від’їхати"
+  },
+  "present": {
+   "en": "I leave · he leaves",
+   "uk": "я від’їжджаю · він від’їжджає"
+  },
+  "continuous": {
+   "en": "he is leaving",
+   "uk": "він зараз від’їжджає"
+  },
+  "past": {
+   "en": "he left",
+   "uk": "він від’їхав"
+  },
+  "perfect": {
+   "en": "he has left",
+   "uk": "він від’їхав"
+  },
+  "future": {
+   "en": "he will leave",
+   "uk": "він від’їде"
+  },
+  "participle": {
+   "en": "left",
+   "uk": "від’їхав"
+  }
+ },
+ {
+  "id": "a2:877",
+  "infinitive": {
+   "en": "lend",
+   "uk": "позичати • позичити"
+  },
+  "present": {
+   "en": "I lend · he lends",
+   "uk": "я позичаю · він позичає"
+  },
+  "continuous": {
+   "en": "he is lending",
+   "uk": "він зараз позичає"
+  },
+  "past": {
+   "en": "he lent",
+   "uk": "він позичив"
+  },
+  "perfect": {
+   "en": "he has lent",
+   "uk": "він позичив"
+  },
+  "future": {
+   "en": "he will lend",
+   "uk": "він позичить"
+  },
+  "participle": {
+   "en": "lent",
+   "uk": "позичений"
+  }
+ },
+ {
+  "id": "a1:356",
+  "infinitive": {
+   "en": "let",
+   "uk": "дозволяти • дозволити"
+  },
+  "present": {
+   "en": "I let · he lets",
+   "uk": "я дозволяю · він дозволяє"
+  },
+  "continuous": {
+   "en": "he is letting",
+   "uk": "він зараз дозволяє"
+  },
+  "past": {
+   "en": "he let",
+   "uk": "він дозволив"
+  },
+  "perfect": {
+   "en": "he has let",
+   "uk": "він дозволив"
+  },
+  "future": {
+   "en": "he will let",
+   "uk": "він дозволить"
+  },
+  "participle": {
+   "en": "let",
+   "uk": "дозволений"
+  }
+ },
+ {
+  "id": "a1:377",
+  "infinitive": {
+   "en": "lie",
+   "uk": "лежати"
+  },
+  "present": {
+   "en": "I lie · he lies",
+   "uk": "я лежу · він лежить"
+  },
+  "continuous": {
+   "en": "he is lying",
+   "uk": "він зараз лежить"
+  },
+  "past": {
+   "en": "he lay",
+   "uk": "він лежав"
+  },
+  "perfect": {
+   "en": "he has lain",
+   "uk": "він лежав"
+  },
+  "future": {
+   "en": "he will lie",
+   "uk": "він буде лежати"
+  },
+  "participle": {
+   "en": "lain",
+   "uk": "лежав"
+  }
+ },
+ {
+  "id": "a2:75",
+  "infinitive": {
+   "en": "light",
+   "uk": "запалювати • запалити"
+  },
+  "present": {
+   "en": "I light · he lights",
+   "uk": "я запалюю · він запалює"
+  },
+  "continuous": {
+   "en": "he is lighting",
+   "uk": "він зараз запалює"
+  },
+  "past": {
+   "en": "he lit",
+   "uk": "він запалив"
+  },
+  "perfect": {
+   "en": "he has lit",
+   "uk": "він запалив"
+  },
+  "future": {
+   "en": "he will light",
+   "uk": "він запалить"
+  },
+  "participle": {
+   "en": "lit",
+   "uk": "запалений"
+  }
+ },
+ {
+  "id": "a1:620",
+  "infinitive": {
+   "en": "lose",
+   "uk": "втрачати • втратити"
+  },
+  "present": {
+   "en": "I lose · he loses",
+   "uk": "я втрачаю · він втрачає"
+  },
+  "continuous": {
+   "en": "he is losing",
+   "uk": "він зараз втрачає"
+  },
+  "past": {
+   "en": "he lost",
+   "uk": "він втратив"
+  },
+  "perfect": {
+   "en": "he has lost",
+   "uk": "він втратив"
+  },
+  "future": {
+   "en": "he will lose",
+   "uk": "він втратить"
+  },
+  "participle": {
+   "en": "lost",
+   "uk": "втрачений"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "make",
+   "uk": "робити • зробити"
+  },
+  "present": {
+   "en": "I make · he makes",
+   "uk": "я роблю · він робить"
+  },
+  "continuous": {
+   "en": "he is making",
+   "uk": "він зараз робить"
+  },
+  "past": {
+   "en": "he made",
+   "uk": "він зробив"
+  },
+  "perfect": {
+   "en": "he has made",
+   "uk": "він зробив"
+  },
+  "future": {
+   "en": "he will make",
+   "uk": "він зробить"
+  },
+  "participle": {
+   "en": "made",
+   "uk": "зроблений"
+  }
+ },
+ {
+  "id": "a1:75",
+  "infinitive": {
+   "en": "mean",
+   "uk": "мати на увазі • означати"
+  },
+  "present": {
+   "en": "I mean · he means",
+   "uk": "я маю на увазі · він має на увазі"
+  },
+  "continuous": {
+   "en": "",
+   "uk": ""
+  },
+  "past": {
+   "en": "he meant",
+   "uk": "він мав на увазі"
+  },
+  "perfect": {
+   "en": "he has meant",
+   "uk": "він мав на увазі"
+  },
+  "future": {
+   "en": "he will mean",
+   "uk": "він буде мати на увазі"
+  },
+  "participle": {
+   "en": "meant",
+   "uk": "мав на увазі"
+  }
+ },
+ {
+  "id": "a2:1300",
+  "infinitive": {
+   "en": "meet",
+   "uk": "зустрічати • зустріти"
+  },
+  "present": {
+   "en": "I meet · he meets",
+   "uk": "я зустрічаю · він зустрічає"
+  },
+  "continuous": {
+   "en": "he is meeting",
+   "uk": "він зараз зустрічає"
+  },
+  "past": {
+   "en": "he met",
+   "uk": "він зустрів"
+  },
+  "perfect": {
+   "en": "he has met",
+   "uk": "він зустрів"
+  },
+  "future": {
+   "en": "he will meet",
+   "uk": "він зустріне"
+  },
+  "participle": {
+   "en": "met",
+   "uk": "зустрінутий"
+  }
+ },
+ {
+  "id": "b1:1396",
+  "infinitive": {
+   "en": "mislead",
+   "uk": "вводити в оману • ввести в оману"
+  },
+  "present": {
+   "en": "I mislead · he misleads",
+   "uk": "я вводжу в оману · він уводить в оману"
+  },
+  "continuous": {
+   "en": "he is misleading",
+   "uk": "він зараз уводить в оману"
+  },
+  "past": {
+   "en": "he misled",
+   "uk": "він увів в оману"
+  },
+  "perfect": {
+   "en": "he has misled",
+   "uk": "він увів в оману"
+  },
+  "future": {
+   "en": "he will mislead",
+   "uk": "він уведе в оману"
+  },
+  "participle": {
+   "en": "misled",
+   "uk": "введений в оману"
+  }
+ },
+ {
+  "id": "b1:1816",
+  "infinitive": {
+   "en": "mow",
+   "uk": "косити • скосити"
+  },
+  "present": {
+   "en": "I mow · he mows",
+   "uk": "я кошу · він косить"
+  },
+  "continuous": {
+   "en": "he is mowing",
+   "uk": "він зараз косить"
+  },
+  "past": {
+   "en": "he mowed",
+   "uk": "він скосив"
+  },
+  "perfect": {
+   "en": "he has mown / mowed",
+   "uk": "він скосив"
+  },
+  "future": {
+   "en": "he will mow",
+   "uk": "він скосить"
+  },
+  "participle": {
+   "en": "mown / mowed",
+   "uk": "скошений"
+  }
+ },
+ {
+  "id": "b1:2958",
+  "infinitive": {
+   "en": "overcome",
+   "uk": "долати • подолати"
+  },
+  "present": {
+   "en": "I overcome · he overcomes",
+   "uk": "я долаю · він долає"
+  },
+  "continuous": {
+   "en": "he is overcoming",
+   "uk": "він зараз долає"
+  },
+  "past": {
+   "en": "he overcame",
+   "uk": "він подолав"
+  },
+  "perfect": {
+   "en": "he has overcome",
+   "uk": "він подолав"
+  },
+  "future": {
+   "en": "he will overcome",
+   "uk": "він подолає"
+  },
+  "participle": {
+   "en": "overcome",
+   "uk": "подоланий"
+  }
+ },
+ {
+  "id": "b1:3101",
+  "infinitive": {
+   "en": "oversleep",
+   "uk": "просипати • проспати"
+  },
+  "present": {
+   "en": "I oversleep · he oversleeps",
+   "uk": "я просипаю · він просипає"
+  },
+  "continuous": {
+   "en": "he is oversleeping",
+   "uk": "він зараз просипає"
+  },
+  "past": {
+   "en": "he overslept",
+   "uk": "він проспав"
+  },
+  "perfect": {
+   "en": "he has overslept",
+   "uk": "він проспав"
+  },
+  "future": {
+   "en": "he will oversleep",
+   "uk": "він проспить"
+  },
+  "participle": {
+   "en": "overslept",
+   "uk": "проспав"
+  }
+ },
+ {
+  "id": "b1:2948",
+  "infinitive": {
+   "en": "overtake",
+   "uk": "обганяти • обігнати"
+  },
+  "present": {
+   "en": "I overtake · he overtakes",
+   "uk": "я обганяю · він обганяє"
+  },
+  "continuous": {
+   "en": "he is overtaking",
+   "uk": "він зараз обганяє"
+  },
+  "past": {
+   "en": "he overtook",
+   "uk": "він обігнав"
+  },
+  "perfect": {
+   "en": "he has overtaken",
+   "uk": "він обігнав"
+  },
+  "future": {
+   "en": "he will overtake",
+   "uk": "він обжене"
+  },
+  "participle": {
+   "en": "overtaken",
+   "uk": "обігнаний"
+  }
+ },
+ {
+  "id": "a1:778",
+  "infinitive": {
+   "en": "pay",
+   "uk": "платити • заплатити"
+  },
+  "present": {
+   "en": "I pay · he pays",
+   "uk": "я плачу · він платить"
+  },
+  "continuous": {
+   "en": "he is paying",
+   "uk": "він зараз платить"
+  },
+  "past": {
+   "en": "he paid",
+   "uk": "він заплатив"
+  },
+  "perfect": {
+   "en": "he has paid",
+   "uk": "він заплатив"
+  },
+  "future": {
+   "en": "he will pay",
+   "uk": "він заплатить"
+  },
+  "participle": {
+   "en": "paid",
+   "uk": "заплачений"
+  }
+ },
+ {
+  "id": "b1:424",
+  "infinitive": {
+   "en": "prove",
+   "uk": "доводити • довести"
+  },
+  "present": {
+   "en": "I prove · he proves",
+   "uk": "я доводжу · він доводить"
+  },
+  "continuous": {
+   "en": "he is proving",
+   "uk": "він зараз доводить"
+  },
+  "past": {
+   "en": "he proved",
+   "uk": "він довів"
+  },
+  "perfect": {
+   "en": "he has proved / proven",
+   "uk": "він довів"
+  },
+  "future": {
+   "en": "he will prove",
+   "uk": "він доведе"
+  },
+  "participle": {
+   "en": "proved / proven",
+   "uk": "доведений"
+  }
+ },
+ {
+  "id": "a1:363",
+  "infinitive": {
+   "en": "put",
+   "uk": "класти • покласти"
+  },
+  "present": {
+   "en": "I put · he puts",
+   "uk": "я кладу · він кладе"
+  },
+  "continuous": {
+   "en": "he is putting",
+   "uk": "він зараз кладе"
+  },
+  "past": {
+   "en": "he put",
+   "uk": "він поклав"
+  },
+  "perfect": {
+   "en": "he has put",
+   "uk": "він поклав"
+  },
+  "future": {
+   "en": "he will put",
+   "uk": "він покладе"
+  },
+  "participle": {
+   "en": "put",
+   "uk": "покладений"
+  }
+ },
+ {
+  "id": "a1:369",
+  "infinitive": {
+   "en": "read",
+   "uk": "читати • прочитати"
+  },
+  "present": {
+   "en": "I read · he reads",
+   "uk": "я читаю · він читає"
+  },
+  "continuous": {
+   "en": "he is reading",
+   "uk": "він зараз читає"
+  },
+  "past": {
+   "en": "he read",
+   "uk": "він прочитав"
+  },
+  "perfect": {
+   "en": "he has read",
+   "uk": "він прочитав"
+  },
+  "future": {
+   "en": "he will read",
+   "uk": "він прочитає"
+  },
+  "participle": {
+   "en": "read",
+   "uk": "прочитаний"
+  }
+ },
+ {
+  "id": "a2:1150",
+  "infinitive": {
+   "en": "ride",
+   "uk": "їздити верхи"
+  },
+  "present": {
+   "en": "I ride · he rides",
+   "uk": "я їжджу верхи · він їздить верхи"
+  },
+  "continuous": {
+   "en": "he is riding",
+   "uk": "він зараз їздить верхи"
+  },
+  "past": {
+   "en": "he rode",
+   "uk": "він їздив верхи"
+  },
+  "perfect": {
+   "en": "he has ridden",
+   "uk": "він їздив верхи"
+  },
+  "future": {
+   "en": "he will ride",
+   "uk": "він буде їздити верхи"
+  },
+  "participle": {
+   "en": "ridden",
+   "uk": "їздив верхи"
+  }
+ },
+ {
+  "id": "a2:817",
+  "infinitive": {
+   "en": "ring",
+   "uk": "дзвонити • подзвонити"
+  },
+  "present": {
+   "en": "I ring · he rings",
+   "uk": "я дзвоню · він дзвонить"
+  },
+  "continuous": {
+   "en": "he is ringing",
+   "uk": "він зараз дзвонить"
+  },
+  "past": {
+   "en": "he rang",
+   "uk": "він подзвонив"
+  },
+  "perfect": {
+   "en": "he has rung",
+   "uk": "він подзвонив"
+  },
+  "future": {
+   "en": "he will ring",
+   "uk": "він подзвонить"
+  },
+  "participle": {
+   "en": "rung",
+   "uk": "подзвонив"
+  }
+ },
+ {
+  "id": "a2:116",
+  "infinitive": {
+   "en": "rise",
+   "uk": "підніматися • піднятися"
+  },
+  "present": {
+   "en": "I rise · he rises",
+   "uk": "я піднімаюся · він піднімається"
+  },
+  "continuous": {
+   "en": "he is rising",
+   "uk": "він зараз піднімається"
+  },
+  "past": {
+   "en": "he rose",
+   "uk": "він піднявся"
+  },
+  "perfect": {
+   "en": "he has risen",
+   "uk": "він піднявся"
+  },
+  "future": {
+   "en": "he will rise",
+   "uk": "він підніметься"
+  },
+  "participle": {
+   "en": "risen",
+   "uk": "піднявся"
+  }
+ },
+ {
+  "id": "a1:357",
+  "infinitive": {
+   "en": "run",
+   "uk": "бігти • побігти"
+  },
+  "present": {
+   "en": "I run · he runs",
+   "uk": "я біжу · він біжить"
+  },
+  "continuous": {
+   "en": "he is running",
+   "uk": "він зараз біжить"
+  },
+  "past": {
+   "en": "he ran",
+   "uk": "він побіг"
+  },
+  "perfect": {
+   "en": "he has run",
+   "uk": "він побіг"
+  },
+  "future": {
+   "en": "he will run",
+   "uk": "він побіжить"
+  },
+  "participle": {
+   "en": "run",
+   "uk": "побіг"
+  }
+ },
+ {
+  "id": "a1:505",
+  "infinitive": {
+   "en": "say",
+   "uk": "казати • сказати"
+  },
+  "present": {
+   "en": "I say · he says",
+   "uk": "я кажу · він каже"
+  },
+  "continuous": {
+   "en": "he is saying",
+   "uk": "він зараз каже"
+  },
+  "past": {
+   "en": "he said",
+   "uk": "він сказав"
+  },
+  "perfect": {
+   "en": "he has said",
+   "uk": "він сказав"
+  },
+  "future": {
+   "en": "he will say",
+   "uk": "він скаже"
+  },
+  "participle": {
+   "en": "said",
+   "uk": "сказаний"
+  }
+ },
+ {
+  "id": "a1:539",
+  "infinitive": {
+   "en": "see",
+   "uk": "бачити • побачити"
+  },
+  "present": {
+   "en": "I see · he sees",
+   "uk": "я бачу · він бачить"
+  },
+  "continuous": {
+   "en": "",
+   "uk": ""
+  },
+  "past": {
+   "en": "he saw",
+   "uk": "він побачив"
+  },
+  "perfect": {
+   "en": "he has seen",
+   "uk": "він побачив"
+  },
+  "future": {
+   "en": "he will see",
+   "uk": "він побачить"
+  },
+  "participle": {
+   "en": "seen",
+   "uk": "побачений"
+  }
+ },
+ {
+  "id": "a1:619",
+  "infinitive": {
+   "en": "sell",
+   "uk": "продавати • продати"
+  },
+  "present": {
+   "en": "I sell · he sells",
+   "uk": "я продаю · він продає"
+  },
+  "continuous": {
+   "en": "he is selling",
+   "uk": "він зараз продає"
+  },
+  "past": {
+   "en": "he sold",
+   "uk": "він продав"
+  },
+  "perfect": {
+   "en": "he has sold",
+   "uk": "він продав"
+  },
+  "future": {
+   "en": "he will sell",
+   "uk": "він продасть"
+  },
+  "participle": {
+   "en": "sold",
+   "uk": "проданий"
+  }
+ },
+ {
+  "id": "a1:511",
+  "infinitive": {
+   "en": "send",
+   "uk": "надсилати • надіслати"
+  },
+  "present": {
+   "en": "I send · he sends",
+   "uk": "я надсилаю · він надсилає"
+  },
+  "continuous": {
+   "en": "he is sending",
+   "uk": "він зараз надсилає"
+  },
+  "past": {
+   "en": "he sent",
+   "uk": "він надіслав"
+  },
+  "perfect": {
+   "en": "he has sent",
+   "uk": "він надіслав"
+  },
+  "future": {
+   "en": "he will send",
+   "uk": "він надішле"
+  },
+  "participle": {
+   "en": "sent",
+   "uk": "надісланий"
+  }
+ },
+ {
+  "id": "b1:892",
+  "infinitive": {
+   "en": "set",
+   "uk": "встановлювати • встановити"
+  },
+  "present": {
+   "en": "I set · he sets",
+   "uk": "я встановлюю · він установлює"
+  },
+  "continuous": {
+   "en": "he is setting",
+   "uk": "він зараз установлює"
+  },
+  "past": {
+   "en": "he set",
+   "uk": "він установив"
+  },
+  "perfect": {
+   "en": "he has set",
+   "uk": "він установив"
+  },
+  "future": {
+   "en": "he will set",
+   "uk": "він установить"
+  },
+  "participle": {
+   "en": "set",
+   "uk": "встановлений"
+  }
+ },
+ {
+  "id": "a2:991",
+  "infinitive": {
+   "en": "sew",
+   "uk": "шити • пошити"
+  },
+  "present": {
+   "en": "I sew · he sews",
+   "uk": "я шию · він шиє"
+  },
+  "continuous": {
+   "en": "he is sewing",
+   "uk": "він зараз шиє"
+  },
+  "past": {
+   "en": "he sewed",
+   "uk": "він пошив"
+  },
+  "perfect": {
+   "en": "he has sewn / sewed",
+   "uk": "він пошив"
+  },
+  "future": {
+   "en": "he will sew",
+   "uk": "він пошиє"
+  },
+  "participle": {
+   "en": "sewn / sewed",
+   "uk": "пошитий"
+  }
+ },
+ {
+  "id": "b1:2530",
+  "infinitive": {
+   "en": "shake",
+   "uk": "трусити • струсити"
+  },
+  "present": {
+   "en": "I shake · he shakes",
+   "uk": "я трушу · він трусить"
+  },
+  "continuous": {
+   "en": "he is shaking",
+   "uk": "він зараз трусить"
+  },
+  "past": {
+   "en": "he shook",
+   "uk": "він струсив"
+  },
+  "perfect": {
+   "en": "he has shaken",
+   "uk": "він струсив"
+  },
+  "future": {
+   "en": "he will shake",
+   "uk": "він струсить"
+  },
+  "participle": {
+   "en": "shaken",
+   "uk": "струшений"
+  }
+ },
+ {
+  "id": "a2:1214",
+  "infinitive": {
+   "en": "shine",
+   "uk": "світити • сяяти"
+  },
+  "present": {
+   "en": "it shines",
+   "uk": "воно світить"
+  },
+  "continuous": {
+   "en": "it is shining",
+   "uk": "воно зараз світить"
+  },
+  "past": {
+   "en": "it shone",
+   "uk": "воно світило"
+  },
+  "perfect": {
+   "en": "it has shone",
+   "uk": "воно світило"
+  },
+  "future": {
+   "en": "it will shine",
+   "uk": "воно буде світити"
+  },
+  "participle": {
+   "en": "shone",
+   "uk": "світив"
+  }
+ },
+ {
+  "id": "a2:1219",
+  "infinitive": {
+   "en": "shoot",
+   "uk": "стріляти • вистрілити"
+  },
+  "present": {
+   "en": "I shoot · he shoots",
+   "uk": "я стріляю · він стріляє"
+  },
+  "continuous": {
+   "en": "he is shooting",
+   "uk": "він зараз стріляє"
+  },
+  "past": {
+   "en": "he shot",
+   "uk": "він вистрілив"
+  },
+  "perfect": {
+   "en": "he has shot",
+   "uk": "він вистрілив"
+  },
+  "future": {
+   "en": "he will shoot",
+   "uk": "він вистрілить"
+  },
+  "participle": {
+   "en": "shot",
+   "uk": "вистрілений"
+  }
+ },
+ {
+  "id": "a2:1755",
+  "infinitive": {
+   "en": "show",
+   "uk": "показувати • показати"
+  },
+  "present": {
+   "en": "I show · he shows",
+   "uk": "я показую · він показує"
+  },
+  "continuous": {
+   "en": "he is showing",
+   "uk": "він зараз показує"
+  },
+  "past": {
+   "en": "he showed",
+   "uk": "він показав"
+  },
+  "perfect": {
+   "en": "he has shown / showed",
+   "uk": "він показав"
+  },
+  "future": {
+   "en": "he will show",
+   "uk": "він покаже"
+  },
+  "participle": {
+   "en": "shown / showed",
+   "uk": "показаний"
+  }
+ },
+ {
+  "id": "b2:549",
+  "infinitive": {
+   "en": "shrink",
+   "uk": "стискатися • стиснутися"
+  },
+  "present": {
+   "en": "it shrinks",
+   "uk": "воно стискається"
+  },
+  "continuous": {
+   "en": "it is shrinking",
+   "uk": "воно зараз стискається"
+  },
+  "past": {
+   "en": "it shrank",
+   "uk": "воно стиснулося"
+  },
+  "perfect": {
+   "en": "it has shrunk",
+   "uk": "воно стиснулося"
+  },
+  "future": {
+   "en": "it will shrink",
+   "uk": "воно стиснеться"
+  },
+  "participle": {
+   "en": "shrunk",
+   "uk": "стиснувся"
+  }
+ },
+ {
+  "id": "a1:673",
+  "infinitive": {
+   "en": "shut",
+   "uk": "закривати • закрити"
+  },
+  "present": {
+   "en": "I shut · he shuts",
+   "uk": "я закриваю · він закриває"
+  },
+  "continuous": {
+   "en": "he is shutting",
+   "uk": "він зараз закриває"
+  },
+  "past": {
+   "en": "he shut",
+   "uk": "він закрив"
+  },
+  "perfect": {
+   "en": "he has shut",
+   "uk": "він закрив"
+  },
+  "future": {
+   "en": "he will shut",
+   "uk": "він закриє"
+  },
+  "participle": {
+   "en": "shut",
+   "uk": "закритий"
+  }
+ },
+ {
+  "id": "a1:557",
+  "infinitive": {
+   "en": "sing",
+   "uk": "співати • заспівати"
+  },
+  "present": {
+   "en": "I sing · he sings",
+   "uk": "я співаю · він співає"
+  },
+  "continuous": {
+   "en": "he is singing",
+   "uk": "він зараз співає"
+  },
+  "past": {
+   "en": "he sang",
+   "uk": "він заспівав"
+  },
+  "perfect": {
+   "en": "he has sung",
+   "uk": "він заспівав"
+  },
+  "future": {
+   "en": "he will sing",
+   "uk": "він заспіває"
+  },
+  "participle": {
+   "en": "sung",
+   "uk": "заспіваний"
+  }
+ },
+ {
+  "id": "b1:2626",
+  "infinitive": {
+   "en": "sink",
+   "uk": "тонути • потонути"
+  },
+  "present": {
+   "en": "I sink · he sinks",
+   "uk": "я тону · він тоне"
+  },
+  "continuous": {
+   "en": "he is sinking",
+   "uk": "він зараз тоне"
+  },
+  "past": {
+   "en": "he sank",
+   "uk": "він потонув"
+  },
+  "perfect": {
+   "en": "he has sunk",
+   "uk": "він потонув"
+  },
+  "future": {
+   "en": "he will sink",
+   "uk": "він потоне"
+  },
+  "participle": {
+   "en": "sunk",
+   "uk": "потонулий"
+  }
+ },
+ {
+  "id": "a1:558",
+  "infinitive": {
+   "en": "sit",
+   "uk": "сидіти"
+  },
+  "present": {
+   "en": "I sit · he sits",
+   "uk": "я сиджу · він сидить"
+  },
+  "continuous": {
+   "en": "he is sitting",
+   "uk": "він зараз сидить"
+  },
+  "past": {
+   "en": "he sat",
+   "uk": "він сидів"
+  },
+  "perfect": {
+   "en": "he has sat",
+   "uk": "він сидів"
+  },
+  "future": {
+   "en": "he will sit",
+   "uk": "він буде сидіти"
+  },
+  "participle": {
+   "en": "sat",
+   "uk": "сидів"
+  }
+ },
+ {
+  "id": "a1:512",
+  "infinitive": {
+   "en": "sleep",
+   "uk": "спати"
+  },
+  "present": {
+   "en": "I sleep · he sleeps",
+   "uk": "я сплю · він спить"
+  },
+  "continuous": {
+   "en": "he is sleeping",
+   "uk": "він зараз спить"
+  },
+  "past": {
+   "en": "he slept",
+   "uk": "він спав"
+  },
+  "perfect": {
+   "en": "he has slept",
+   "uk": "він спав"
+  },
+  "future": {
+   "en": "he will sleep",
+   "uk": "він буде спати"
+  },
+  "participle": {
+   "en": "slept",
+   "uk": "спав"
+  }
+ },
+ {
+  "id": "a2:1181",
+  "infinitive": {
+   "en": "slide",
+   "uk": "ковзати"
+  },
+  "present": {
+   "en": "I slide · he slides",
+   "uk": "я ковзаю · він ковзає"
+  },
+  "continuous": {
+   "en": "he is sliding",
+   "uk": "він зараз ковзає"
+  },
+  "past": {
+   "en": "he slid",
+   "uk": "він ковзав"
+  },
+  "perfect": {
+   "en": "he has slid",
+   "uk": "він ковзав"
+  },
+  "future": {
+   "en": "he will slide",
+   "uk": "він буде ковзати"
+  },
+  "participle": {
+   "en": "slid",
+   "uk": "ковзав"
+  }
+ },
+ {
+  "id": "a2:1163",
+  "infinitive": {
+   "en": "smell",
+   "uk": "нюхати • понюхати"
+  },
+  "present": {
+   "en": "I smell · he smells",
+   "uk": "я нюхаю · він нюхає"
+  },
+  "continuous": {
+   "en": "he is smelling",
+   "uk": "він зараз нюхає"
+  },
+  "past": {
+   "en": "he smelt / smelled",
+   "uk": "він понюхав"
+  },
+  "perfect": {
+   "en": "he has smelt / smelled",
+   "uk": "він понюхав"
+  },
+  "future": {
+   "en": "he will smell",
+   "uk": "він понюхає"
+  },
+  "participle": {
+   "en": "smelt / smelled",
+   "uk": "понюханий"
+  }
+ },
+ {
+  "id": "b1:2454",
+  "infinitive": {
+   "en": "sneak",
+   "uk": "крастися"
+  },
+  "present": {
+   "en": "I sneak · he sneaks",
+   "uk": "я крадуся · він крадеться"
+  },
+  "continuous": {
+   "en": "he is sneaking",
+   "uk": "він зараз крадеться"
+  },
+  "past": {
+   "en": "he sneaked",
+   "uk": "він крався"
+  },
+  "perfect": {
+   "en": "he has sneaked",
+   "uk": "він крався"
+  },
+  "future": {
+   "en": "he will sneak",
+   "uk": "він буде крастися"
+  },
+  "participle": {
+   "en": "sneaked",
+   "uk": "крався"
+  }
+ },
+ {
+  "id": "b1:2372",
+  "infinitive": {
+   "en": "sow",
+   "uk": "сіяти • посіяти"
+  },
+  "present": {
+   "en": "I sow · he sows",
+   "uk": "я сію · він сіє"
+  },
+  "continuous": {
+   "en": "he is sowing",
+   "uk": "він зараз сіє"
+  },
+  "past": {
+   "en": "he sowed",
+   "uk": "він посіяв"
+  },
+  "perfect": {
+   "en": "he has sown / sowed",
+   "uk": "він посіяв"
+  },
+  "future": {
+   "en": "he will sow",
+   "uk": "він посіє"
+  },
+  "participle": {
+   "en": "sown / sowed",
+   "uk": "посіяний"
+  }
+ },
+ {
+  "id": "a1:5",
+  "infinitive": {
+   "en": "speak",
+   "uk": "говорити • розмовляти"
+  },
+  "present": {
+   "en": "I speak · he speaks",
+   "uk": "я говорю · він говорить"
+  },
+  "continuous": {
+   "en": "he is speaking",
+   "uk": "він зараз говорить"
+  },
+  "past": {
+   "en": "he spoke",
+   "uk": "він говорив"
+  },
+  "perfect": {
+   "en": "he has spoken",
+   "uk": "він говорив"
+  },
+  "future": {
+   "en": "he will speak",
+   "uk": "він буде говорити"
+  },
+  "participle": {
+   "en": "spoken",
+   "uk": "говорив"
+  }
+ },
+ {
+  "id": "a1:717",
+  "infinitive": {
+   "en": "spell",
+   "uk": "називати по літерах • назвати по літерах"
+  },
+  "present": {
+   "en": "I spell · he spells",
+   "uk": "я називаю по літерах · він називає по літерах"
+  },
+  "continuous": {
+   "en": "he is spelling",
+   "uk": "він зараз називає по літерах"
+  },
+  "past": {
+   "en": "he spelt / spelled",
+   "uk": "він назвав по літерах"
+  },
+  "perfect": {
+   "en": "he has spelt / spelled",
+   "uk": "він назвав по літерах"
+  },
+  "future": {
+   "en": "he will spell",
+   "uk": "він назве по літерах"
+  },
+  "participle": {
+   "en": "spelt / spelled",
+   "uk": "названий по літерах"
+  }
+ },
+ {
+  "id": "a2:1511",
+  "infinitive": {
+   "en": "spend",
+   "uk": "проводити • провести"
+  },
+  "present": {
+   "en": "I spend · he spends",
+   "uk": "я проводжу · він проводить"
+  },
+  "continuous": {
+   "en": "he is spending",
+   "uk": "він зараз проводить"
+  },
+  "past": {
+   "en": "he spent",
+   "uk": "він провів"
+  },
+  "perfect": {
+   "en": "he has spent",
+   "uk": "він провів"
+  },
+  "future": {
+   "en": "he will spend",
+   "uk": "він проведе"
+  },
+  "participle": {
+   "en": "spent",
+   "uk": "проведений"
+  }
+ },
+ {
+  "id": "b1:2684",
+  "infinitive": {
+   "en": "spin",
+   "uk": "прясти • спрясти"
+  },
+  "present": {
+   "en": "I spin · he spins",
+   "uk": "я пряду · він пряде"
+  },
+  "continuous": {
+   "en": "he is spinning",
+   "uk": "він зараз пряде"
+  },
+  "past": {
+   "en": "he spun",
+   "uk": "він спряв"
+  },
+  "perfect": {
+   "en": "he has spun",
+   "uk": "він спряв"
+  },
+  "future": {
+   "en": "he will spin",
+   "uk": "він спряде"
+  },
+  "participle": {
+   "en": "spun",
+   "uk": "спрядений"
+  }
+ },
+ {
+  "id": "b1:2707",
+  "infinitive": {
+   "en": "spit",
+   "uk": "плювати • плюнути"
+  },
+  "present": {
+   "en": "I spit · he spits",
+   "uk": "я плюю · він плює"
+  },
+  "continuous": {
+   "en": "he is spitting",
+   "uk": "він зараз плює"
+  },
+  "past": {
+   "en": "he spat",
+   "uk": "він плюнув"
+  },
+  "perfect": {
+   "en": "he has spat",
+   "uk": "він плюнув"
+  },
+  "future": {
+   "en": "he will spit",
+   "uk": "він плюне"
+  },
+  "participle": {
+   "en": "spat",
+   "uk": "плюнув"
+  }
+ },
+ {
+  "id": "b1:2662",
+  "infinitive": {
+   "en": "split",
+   "uk": "розколювати • розколоти"
+  },
+  "present": {
+   "en": "I split · he splits",
+   "uk": "я розколюю · він розколює"
+  },
+  "continuous": {
+   "en": "he is splitting",
+   "uk": "він зараз розколює"
+  },
+  "past": {
+   "en": "he split",
+   "uk": "він розколов"
+  },
+  "perfect": {
+   "en": "he has split",
+   "uk": "він розколов"
+  },
+  "future": {
+   "en": "he will split",
+   "uk": "він розколе"
+  },
+  "participle": {
+   "en": "split",
+   "uk": "розколотий"
+  }
+ },
+ {
+  "id": "b1:3055",
+  "infinitive": {
+   "en": "spoil",
+   "uk": "псувати • зіпсувати"
+  },
+  "present": {
+   "en": "I spoil · he spoils",
+   "uk": "я псую · він псує"
+  },
+  "continuous": {
+   "en": "he is spoiling",
+   "uk": "він зараз псує"
+  },
+  "past": {
+   "en": "he spoilt / spoiled",
+   "uk": "він зіпсував"
+  },
+  "perfect": {
+   "en": "he has spoilt / spoiled",
+   "uk": "він зіпсував"
+  },
+  "future": {
+   "en": "he will spoil",
+   "uk": "він зіпсує"
+  },
+  "participle": {
+   "en": "spoilt / spoiled",
+   "uk": "зіпсований"
+  }
+ },
+ {
+  "id": "b1:3050",
+  "infinitive": {
+   "en": "spread",
+   "uk": "поширювати • поширити"
+  },
+  "present": {
+   "en": "I spread · he spreads",
+   "uk": "я поширюю · він поширює"
+  },
+  "continuous": {
+   "en": "he is spreading",
+   "uk": "він зараз поширює"
+  },
+  "past": {
+   "en": "he spread",
+   "uk": "він поширив"
+  },
+  "perfect": {
+   "en": "he has spread",
+   "uk": "він поширив"
+  },
+  "future": {
+   "en": "he will spread",
+   "uk": "він поширить"
+  },
+  "participle": {
+   "en": "spread",
+   "uk": "поширений"
+  }
+ },
+ {
+  "id": "a1:576",
+  "infinitive": {
+   "en": "stand",
+   "uk": "стояти"
+  },
+  "present": {
+   "en": "I stand · he stands",
+   "uk": "я стою · він стоїть"
+  },
+  "continuous": {
+   "en": "he is standing",
+   "uk": "він зараз стоїть"
+  },
+  "past": {
+   "en": "he stood",
+   "uk": "він стояв"
+  },
+  "perfect": {
+   "en": "he has stood",
+   "uk": "він стояв"
+  },
+  "future": {
+   "en": "he will stand",
+   "uk": "він буде стояти"
+  },
+  "participle": {
+   "en": "stood",
+   "uk": "стояв"
+  }
+ },
+ {
+  "id": "a2:1375",
+  "infinitive": {
+   "en": "steal",
+   "uk": "красти • вкрасти"
+  },
+  "present": {
+   "en": "I steal · he steals",
+   "uk": "я краду · він краде"
+  },
+  "continuous": {
+   "en": "he is stealing",
+   "uk": "він зараз краде"
+  },
+  "past": {
+   "en": "he stole",
+   "uk": "він украв"
+  },
+  "perfect": {
+   "en": "he has stolen",
+   "uk": "він украв"
+  },
+  "future": {
+   "en": "he will steal",
+   "uk": "він украде"
+  },
+  "participle": {
+   "en": "stolen",
+   "uk": "вкрадений"
+  }
+ },
+ {
+  "id": "b1:2731",
+  "infinitive": {
+   "en": "stick",
+   "uk": "встромляти • встромити"
+  },
+  "present": {
+   "en": "I stick · he sticks",
+   "uk": "я встромляю · він устромляє"
+  },
+  "continuous": {
+   "en": "he is sticking",
+   "uk": "він зараз устромляє"
+  },
+  "past": {
+   "en": "he stuck",
+   "uk": "він устромив"
+  },
+  "perfect": {
+   "en": "he has stuck",
+   "uk": "він устромив"
+  },
+  "future": {
+   "en": "he will stick",
+   "uk": "він устромить"
+  },
+  "participle": {
+   "en": "stuck",
+   "uk": "встромлений"
+  }
+ },
+ {
+  "id": "a2:1387",
+  "infinitive": {
+   "en": "stink",
+   "uk": "смердіти"
+  },
+  "present": {
+   "en": "it stinks",
+   "uk": "воно смердить"
+  },
+  "continuous": {
+   "en": "",
+   "uk": ""
+  },
+  "past": {
+   "en": "it stank",
+   "uk": "воно смерділо"
+  },
+  "perfect": {
+   "en": "it has stunk",
+   "uk": "воно смерділо"
+  },
+  "future": {
+   "en": "it will stink",
+   "uk": "воно буде смердіти"
+  },
+  "participle": {
+   "en": "stunk",
+   "uk": "смердів"
+  }
+ },
+ {
+  "id": "b1:2791",
+  "infinitive": {
+   "en": "strike",
+   "uk": "страйкувати"
+  },
+  "present": {
+   "en": "I strike · he strikes",
+   "uk": "я страйкую · він страйкує"
+  },
+  "continuous": {
+   "en": "he is striking",
+   "uk": "він зараз страйкує"
+  },
+  "past": {
+   "en": "he struck",
+   "uk": "він страйкував"
+  },
+  "perfect": {
+   "en": "he has struck",
+   "uk": "він страйкував"
+  },
+  "future": {
+   "en": "he will strike",
+   "uk": "він буде страйкувати"
+  },
+  "participle": {
+   "en": "struck",
+   "uk": "страйкував"
+  }
+ },
+ {
+  "id": "b1:919",
+  "infinitive": {
+   "en": "swear",
+   "uk": "лаятися • вилаятися"
+  },
+  "present": {
+   "en": "I swear · he swears",
+   "uk": "я лаюся · він лається"
+  },
+  "continuous": {
+   "en": "he is swearing",
+   "uk": "він зараз лається"
+  },
+  "past": {
+   "en": "he swore",
+   "uk": "він вилаявся"
+  },
+  "perfect": {
+   "en": "he has sworn",
+   "uk": "він вилаявся"
+  },
+  "future": {
+   "en": "he will swear",
+   "uk": "він вилається"
+  },
+  "participle": {
+   "en": "sworn",
+   "uk": "вилаявся"
+  }
+ },
+ {
+  "id": "a2:466",
+  "infinitive": {
+   "en": "sweep",
+   "uk": "підмітати • підмести"
+  },
+  "present": {
+   "en": "I sweep · he sweeps",
+   "uk": "я підмітаю · він підмітає"
+  },
+  "continuous": {
+   "en": "he is sweeping",
+   "uk": "він зараз підмітає"
+  },
+  "past": {
+   "en": "he swept",
+   "uk": "він підмів"
+  },
+  "perfect": {
+   "en": "he has swept",
+   "uk": "він підмів"
+  },
+  "future": {
+   "en": "he will sweep",
+   "uk": "він підмете"
+  },
+  "participle": {
+   "en": "swept",
+   "uk": "підметений"
+  }
+ },
+ {
+  "id": "b1:2553",
+  "infinitive": {
+   "en": "swell",
+   "uk": "пухнути • спухнути"
+  },
+  "present": {
+   "en": "it swells",
+   "uk": "воно пухне"
+  },
+  "continuous": {
+   "en": "it is swelling",
+   "uk": "воно зараз пухне"
+  },
+  "past": {
+   "en": "it swelled",
+   "uk": "воно спухло"
+  },
+  "perfect": {
+   "en": "it has swollen / swelled",
+   "uk": "воно спухло"
+  },
+  "future": {
+   "en": "it will swell",
+   "uk": "воно спухне"
+  },
+  "participle": {
+   "en": "swollen / swelled",
+   "uk": "спухлий"
+  }
+ },
+ {
+  "id": "a1:531",
+  "infinitive": {
+   "en": "swim",
+   "uk": "плавати"
+  },
+  "present": {
+   "en": "I swim · he swims",
+   "uk": "я плаваю · він плаває"
+  },
+  "continuous": {
+   "en": "he is swimming",
+   "uk": "він зараз плаває"
+  },
+  "past": {
+   "en": "he swam",
+   "uk": "він плавав"
+  },
+  "perfect": {
+   "en": "he has swum",
+   "uk": "він плавав"
+  },
+  "future": {
+   "en": "he will swim",
+   "uk": "він буде плавати"
+  },
+  "participle": {
+   "en": "swum",
+   "uk": "плавав"
+  }
+ },
+ {
+  "id": "a2:1211",
+  "infinitive": {
+   "en": "swing",
+   "uk": "гойдатися"
+  },
+  "present": {
+   "en": "I swing · he swings",
+   "uk": "я гойдаюся · він гойдається"
+  },
+  "continuous": {
+   "en": "he is swinging",
+   "uk": "він зараз гойдається"
+  },
+  "past": {
+   "en": "he swung",
+   "uk": "він гойдався"
+  },
+  "perfect": {
+   "en": "he has swung",
+   "uk": "він гойдався"
+  },
+  "future": {
+   "en": "he will swing",
+   "uk": "він буде гойдатися"
+  },
+  "participle": {
+   "en": "swung",
+   "uk": "гойдався"
+  }
+ },
+ {
+  "id": "a1:435",
+  "infinitive": {
+   "en": "take",
+   "uk": "брати • взяти"
+  },
+  "present": {
+   "en": "I take · he takes",
+   "uk": "я беру · він бере"
+  },
+  "continuous": {
+   "en": "he is taking",
+   "uk": "він зараз бере"
+  },
+  "past": {
+   "en": "he took",
+   "uk": "він узяв"
+  },
+  "perfect": {
+   "en": "he has taken",
+   "uk": "він узяв"
+  },
+  "future": {
+   "en": "he will take",
+   "uk": "він візьме"
+  },
+  "participle": {
+   "en": "taken",
+   "uk": "взятий"
+  }
+ },
+ {
+  "id": "a2:874",
+  "infinitive": {
+   "en": "teach",
+   "uk": "навчати • навчити"
+  },
+  "present": {
+   "en": "I teach · he teaches",
+   "uk": "я навчаю · він навчає"
+  },
+  "continuous": {
+   "en": "he is teaching",
+   "uk": "він зараз навчає"
+  },
+  "past": {
+   "en": "he taught",
+   "uk": "він навчив"
+  },
+  "perfect": {
+   "en": "he has taught",
+   "uk": "він навчив"
+  },
+  "future": {
+   "en": "he will teach",
+   "uk": "він навчить"
+  },
+  "participle": {
+   "en": "taught",
+   "uk": "навчений"
+  }
+ },
+ {
+  "id": "b1:2275",
+  "infinitive": {
+   "en": "tear",
+   "uk": "рвати • порвати"
+  },
+  "present": {
+   "en": "I tear · he tears",
+   "uk": "я рву · він рве"
+  },
+  "continuous": {
+   "en": "he is tearing",
+   "uk": "він зараз рве"
+  },
+  "past": {
+   "en": "he tore",
+   "uk": "він порвав"
+  },
+  "perfect": {
+   "en": "he has torn",
+   "uk": "він порвав"
+  },
+  "future": {
+   "en": "he will tear",
+   "uk": "він порве"
+  },
+  "participle": {
+   "en": "torn",
+   "uk": "порваний"
+  }
+ },
+ {
+  "id": "a2:433",
+  "infinitive": {
+   "en": "tell",
+   "uk": "розповідати • розповісти"
+  },
+  "present": {
+   "en": "I tell · he tells",
+   "uk": "я розповідаю · він розповідає"
+  },
+  "continuous": {
+   "en": "he is telling",
+   "uk": "він зараз розповідає"
+  },
+  "past": {
+   "en": "he told",
+   "uk": "він розповів"
+  },
+  "perfect": {
+   "en": "he has told",
+   "uk": "він розповів"
+  },
+  "future": {
+   "en": "he will tell",
+   "uk": "він розповість"
+  },
+  "participle": {
+   "en": "told",
+   "uk": "розповів"
+  }
+ },
+ {
+  "id": "a1:133",
+  "infinitive": {
+   "en": "think",
+   "uk": "думати • подумати"
+  },
+  "present": {
+   "en": "I think · he thinks",
+   "uk": "я думаю · він думає"
+  },
+  "continuous": {
+   "en": "he is thinking",
+   "uk": "він зараз думає"
+  },
+  "past": {
+   "en": "he thought",
+   "uk": "він подумав"
+  },
+  "perfect": {
+   "en": "he has thought",
+   "uk": "він подумав"
+  },
+  "future": {
+   "en": "he will think",
+   "uk": "він подумає"
+  },
+  "participle": {
+   "en": "thought",
+   "uk": "подумав"
+  }
+ },
+ {
+  "id": "a2:1578",
+  "infinitive": {
+   "en": "throw",
+   "uk": "кидати • кинути"
+  },
+  "present": {
+   "en": "I throw · he throws",
+   "uk": "я кидаю · він кидає"
+  },
+  "continuous": {
+   "en": "he is throwing",
+   "uk": "він зараз кидає"
+  },
+  "past": {
+   "en": "he threw",
+   "uk": "він кинув"
+  },
+  "perfect": {
+   "en": "he has thrown",
+   "uk": "він кинув"
+  },
+  "future": {
+   "en": "he will throw",
+   "uk": "він кине"
+  },
+  "participle": {
+   "en": "thrown",
+   "uk": "кинутий"
+  }
+ },
+ {
+  "id": "c1:520",
+  "infinitive": {
+   "en": "undertake",
+   "uk": "брати на себе • взяти на себе"
+  },
+  "present": {
+   "en": "I undertake · he undertakes",
+   "uk": "я беру на себе · він бере на себе"
+  },
+  "continuous": {
+   "en": "he is undertaking",
+   "uk": "він зараз бере на себе"
+  },
+  "past": {
+   "en": "he undertook",
+   "uk": "він узяв на себе"
+  },
+  "perfect": {
+   "en": "he has undertaken",
+   "uk": "він узяв на себе"
+  },
+  "future": {
+   "en": "he will undertake",
+   "uk": "він візьме на себе"
+  },
+  "participle": {
+   "en": "undertaken",
+   "uk": "взятий на себе"
+  }
+ },
+ {
+  "id": "a1:621",
+  "infinitive": {
+   "en": "understand",
+   "uk": "розуміти • зрозуміти"
+  },
+  "present": {
+   "en": "I understand · he understands",
+   "uk": "я розумію · він розуміє"
+  },
+  "continuous": {
+   "en": "",
+   "uk": ""
+  },
+  "past": {
+   "en": "he understood",
+   "uk": "він зрозумів"
+  },
+  "perfect": {
+   "en": "he has understood",
+   "uk": "він зрозумів"
+  },
+  "future": {
+   "en": "he will understand",
+   "uk": "він зрозуміє"
+  },
+  "participle": {
+   "en": "understood",
+   "uk": "зрозумілий"
+  }
+ },
+ {
+  "id": "a2:1563",
+  "infinitive": {
+   "en": "wake",
+   "uk": "будити • розбудити"
+  },
+  "present": {
+   "en": "I wake · he wakes",
+   "uk": "я буджу · він будить"
+  },
+  "continuous": {
+   "en": "he is waking",
+   "uk": "він зараз будить"
+  },
+  "past": {
+   "en": "he woke",
+   "uk": "він розбудив"
+  },
+  "perfect": {
+   "en": "he has woken",
+   "uk": "він розбудив"
+  },
+  "future": {
+   "en": "he will wake",
+   "uk": "він розбудить"
+  },
+  "participle": {
+   "en": "woken",
+   "uk": "розбуджений"
+  }
+ },
+ {
+  "id": "b1:3377",
+  "infinitive": {
+   "en": "wear",
+   "uk": "носити"
+  },
+  "present": {
+   "en": "I wear · he wears",
+   "uk": "я ношу · він носить"
+  },
+  "continuous": {
+   "en": "he is wearing",
+   "uk": "він зараз носить"
+  },
+  "past": {
+   "en": "he wore",
+   "uk": "він носив"
+  },
+  "perfect": {
+   "en": "he has worn",
+   "uk": "він носив"
+  },
+  "future": {
+   "en": "he will wear",
+   "uk": "він буде носити"
+  },
+  "participle": {
+   "en": "worn",
+   "uk": "ношений"
+  }
+ },
+ {
+  "id": "b2:2035",
+  "infinitive": {
+   "en": "weave",
+   "uk": "ткати • виткати"
+  },
+  "present": {
+   "en": "I weave · he weaves",
+   "uk": "я тчу · він тче"
+  },
+  "continuous": {
+   "en": "he is weaving",
+   "uk": "він зараз тче"
+  },
+  "past": {
+   "en": "he wove",
+   "uk": "він виткав"
+  },
+  "perfect": {
+   "en": "he has woven",
+   "uk": "він виткав"
+  },
+  "future": {
+   "en": "he will weave",
+   "uk": "він витче"
+  },
+  "participle": {
+   "en": "woven",
+   "uk": "витканий"
+  }
+ },
+ {
+  "id": "a2:591",
+  "infinitive": {
+   "en": "win",
+   "uk": "вигравати • виграти"
+  },
+  "present": {
+   "en": "I win · he wins",
+   "uk": "я виграю · він виграє"
+  },
+  "continuous": {
+   "en": "he is winning",
+   "uk": "він зараз виграє"
+  },
+  "past": {
+   "en": "he won",
+   "uk": "він виграв"
+  },
+  "perfect": {
+   "en": "he has won",
+   "uk": "він виграв"
+  },
+  "future": {
+   "en": "he will win",
+   "uk": "він виграє"
+  },
+  "participle": {
+   "en": "won",
+   "uk": "виграний"
+  }
+ },
+ {
+  "id": "b1:2466",
+  "infinitive": {
+   "en": "wind",
+   "uk": "намотувати • намотати"
+  },
+  "present": {
+   "en": "I wind · he winds",
+   "uk": "я намотую · він намотує"
+  },
+  "continuous": {
+   "en": "he is winding",
+   "uk": "він зараз намотує"
+  },
+  "past": {
+   "en": "he wound",
+   "uk": "він намотав"
+  },
+  "perfect": {
+   "en": "he has wound",
+   "uk": "він намотав"
+  },
+  "future": {
+   "en": "he will wind",
+   "uk": "він намотає"
+  },
+  "participle": {
+   "en": "wound",
+   "uk": "намотаний"
+  }
+ },
+ {
+  "id": "b1:3361",
+  "infinitive": {
+   "en": "withdraw",
+   "uk": "знімати • зняти"
+  },
+  "present": {
+   "en": "I withdraw · he withdraws",
+   "uk": "я знімаю · він знімає"
+  },
+  "continuous": {
+   "en": "he is withdrawing",
+   "uk": "він зараз знімає"
+  },
+  "past": {
+   "en": "he withdrew",
+   "uk": "він зняв"
+  },
+  "perfect": {
+   "en": "he has withdrawn",
+   "uk": "він зняв"
+  },
+  "future": {
+   "en": "he will withdraw",
+   "uk": "він зніме"
+  },
+  "participle": {
+   "en": "withdrawn",
+   "uk": "знятий"
+  }
+ },
+ {
+  "id": "c1:525",
+  "infinitive": {
+   "en": "withhold",
+   "uk": "замовчувати • замовчати"
+  },
+  "present": {
+   "en": "I withhold · he withholds",
+   "uk": "я замовчую · він замовчує"
+  },
+  "continuous": {
+   "en": "he is withholding",
+   "uk": "він зараз замовчує"
+  },
+  "past": {
+   "en": "he withheld",
+   "uk": "він замовчав"
+  },
+  "perfect": {
+   "en": "he has withheld",
+   "uk": "він замовчав"
+  },
+  "future": {
+   "en": "he will withhold",
+   "uk": "він замовчить"
+  },
+  "participle": {
+   "en": "withheld",
+   "uk": "замовчаний"
+  }
+ },
+ {
+  "id": "b2:2711",
+  "infinitive": {
+   "en": "withstand",
+   "uk": "витримувати • витримати"
+  },
+  "present": {
+   "en": "I withstand · he withstands",
+   "uk": "я витримую · він витримує"
+  },
+  "continuous": {
+   "en": "he is withstanding",
+   "uk": "він зараз витримує"
+  },
+  "past": {
+   "en": "he withstood",
+   "uk": "він витримав"
+  },
+  "perfect": {
+   "en": "he has withstood",
+   "uk": "він витримав"
+  },
+  "future": {
+   "en": "he will withstand",
+   "uk": "він витримає"
+  },
+  "participle": {
+   "en": "withstood",
+   "uk": "витриманий"
+  }
+ },
+ {
+  "id": "a1:524",
+  "infinitive": {
+   "en": "write",
+   "uk": "писати • написати"
+  },
+  "present": {
+   "en": "I write · he writes",
+   "uk": "я пишу · він пише"
+  },
+  "continuous": {
+   "en": "he is writing",
+   "uk": "він зараз пише"
+  },
+  "past": {
+   "en": "he wrote",
+   "uk": "він написав"
+  },
+  "perfect": {
+   "en": "he has written",
+   "uk": "він написав"
+  },
+  "future": {
+   "en": "he will write",
+   "uk": "він напише"
+  },
+  "participle": {
+   "en": "written",
+   "uk": "написаний"
+  }
+ },
+ {
+  "id": "a1:36",
+  "infinitive": {
+   "en": "answer",
+   "uk": "відповідати • відповісти"
+  },
+  "present": {
+   "en": "I answer · he answers",
+   "uk": "я відповідаю · він відповідає"
+  },
+  "continuous": {
+   "en": "he is answering",
+   "uk": "він зараз відповідає"
+  },
+  "past": {
+   "en": "he answered",
+   "uk": "він відповів"
+  },
+  "perfect": {
+   "en": "he has answered",
+   "uk": "він відповів"
+  },
+  "future": {
+   "en": "he will answer",
+   "uk": "він відповість"
+  },
+  "participle": {
+   "en": "answered",
+   "uk": "відповів"
+  }
+ },
+ {
+  "id": "a1:28",
+  "infinitive": {
+   "en": "arrive",
+   "uk": "прибувати • прибути"
+  },
+  "present": {
+   "en": "I arrive · he arrives",
+   "uk": "я прибуваю · він прибуває"
+  },
+  "continuous": {
+   "en": "he is arriving",
+   "uk": "він зараз прибуває"
+  },
+  "past": {
+   "en": "he arrived",
+   "uk": "він прибув"
+  },
+  "perfect": {
+   "en": "he has arrived",
+   "uk": "він прибув"
+  },
+  "future": {
+   "en": "he will arrive",
+   "uk": "він прибуде"
+  },
+  "participle": {
+   "en": "arrived",
+   "uk": "прибулий"
+  }
+ },
+ {
+  "id": "a1:197",
+  "infinitive": {
+   "en": "ask",
+   "uk": "запитувати • запитати"
+  },
+  "present": {
+   "en": "I ask · he asks",
+   "uk": "я запитую · він запитує"
+  },
+  "continuous": {
+   "en": "he is asking",
+   "uk": "він зараз запитує"
+  },
+  "past": {
+   "en": "he asked",
+   "uk": "він запитав"
+  },
+  "perfect": {
+   "en": "he has asked",
+   "uk": "він запитав"
+  },
+  "future": {
+   "en": "he will ask",
+   "uk": "він запитає"
+  },
+  "participle": {
+   "en": "asked",
+   "uk": "запитаний"
+  }
+ },
+ {
+  "id": "a1:242",
+  "infinitive": {
+   "en": "believe",
+   "uk": "вірити • повірити"
+  },
+  "present": {
+   "en": "I believe · he believes",
+   "uk": "я вірю · він вірить"
+  },
+  "continuous": {
+   "en": "",
+   "uk": ""
+  },
+  "past": {
+   "en": "he believed",
+   "uk": "він повірив"
+  },
+  "perfect": {
+   "en": "he has believed",
+   "uk": "він повірив"
+  },
+  "future": {
+   "en": "he will believe",
+   "uk": "він повірить"
+  },
+  "participle": {
+   "en": "believed",
+   "uk": "повірив"
+  }
+ },
+ {
+  "id": "a1:47",
+  "infinitive": {
+   "en": "breathe",
+   "uk": "дихати"
+  },
+  "present": {
+   "en": "I breathe · he breathes",
+   "uk": "я дихаю · він дихає"
+  },
+  "continuous": {
+   "en": "he is breathing",
+   "uk": "він зараз дихає"
+  },
+  "past": {
+   "en": "he breathed",
+   "uk": "він дихав"
+  },
+  "perfect": {
+   "en": "he has breathed",
+   "uk": "він дихав"
+  },
+  "future": {
+   "en": "he will breathe",
+   "uk": "він буде дихати"
+  },
+  "participle": {
+   "en": "breathed",
+   "uk": "дихав"
+  }
+ },
+ {
+  "id": "a1:16",
+  "infinitive": {
+   "en": "call",
+   "uk": "телефонувати • зателефонувати"
+  },
+  "present": {
+   "en": "I call · he calls",
+   "uk": "я телефоную · він телефонує"
+  },
+  "continuous": {
+   "en": "he is calling",
+   "uk": "він зараз телефонує"
+  },
+  "past": {
+   "en": "he called",
+   "uk": "він зателефонував"
+  },
+  "perfect": {
+   "en": "he has called",
+   "uk": "він зателефонував"
+  },
+  "future": {
+   "en": "he will call",
+   "uk": "він зателефонує"
+  },
+  "participle": {
+   "en": "called",
+   "uk": "зателефонував"
+  }
+ },
+ {
+  "id": "a2:11",
+  "infinitive": {
+   "en": "cancel",
+   "uk": "скасовувати • скасувати"
+  },
+  "present": {
+   "en": "I cancel · he cancels",
+   "uk": "я скасовую · він скасовує"
+  },
+  "continuous": {
+   "en": "he is cancelling",
+   "uk": "він зараз скасовує"
+  },
+  "past": {
+   "en": "he cancelled",
+   "uk": "він скасував"
+  },
+  "perfect": {
+   "en": "he has cancelled",
+   "uk": "він скасував"
+  },
+  "future": {
+   "en": "he will cancel",
+   "uk": "він скасує"
+  },
+  "participle": {
+   "en": "cancelled",
+   "uk": "скасований"
+  }
+ },
+ {
+  "id": "a2:1456",
+  "infinitive": {
+   "en": "carry",
+   "uk": "нести"
+  },
+  "present": {
+   "en": "I carry · he carries",
+   "uk": "я несу · він несе"
+  },
+  "continuous": {
+   "en": "he is carrying",
+   "uk": "він зараз несе"
+  },
+  "past": {
+   "en": "he carried",
+   "uk": "він ніс"
+  },
+  "perfect": {
+   "en": "he has carried",
+   "uk": "він ніс"
+  },
+  "future": {
+   "en": "he will carry",
+   "uk": "він буде нести"
+  },
+  "participle": {
+   "en": "carried",
+   "uk": "несений"
+  }
+ },
+ {
+  "id": "a1:487",
+  "infinitive": {
+   "en": "clean",
+   "uk": "чистити • почистити"
+  },
+  "present": {
+   "en": "I clean · he cleans",
+   "uk": "я чищу · він чистить"
+  },
+  "continuous": {
+   "en": "he is cleaning",
+   "uk": "він зараз чистить"
+  },
+  "past": {
+   "en": "he cleaned",
+   "uk": "він почистив"
+  },
+  "perfect": {
+   "en": "he has cleaned",
+   "uk": "він почистив"
+  },
+  "future": {
+   "en": "he will clean",
+   "uk": "він почистить"
+  },
+  "participle": {
+   "en": "cleaned",
+   "uk": "почищений"
+  }
+ },
+ {
+  "id": "a2:1228",
+  "infinitive": {
+   "en": "close",
+   "uk": "зачиняти • зачинити"
+  },
+  "present": {
+   "en": "I close · he closes",
+   "uk": "я зачиняю · він зачиняє"
+  },
+  "continuous": {
+   "en": "he is closing",
+   "uk": "він зараз зачиняє"
+  },
+  "past": {
+   "en": "he closed",
+   "uk": "він зачинив"
+  },
+  "perfect": {
+   "en": "he has closed",
+   "uk": "він зачинив"
+  },
+  "future": {
+   "en": "he will close",
+   "uk": "він зачинить"
+  },
+  "participle": {
+   "en": "closed",
+   "uk": "зачинений"
+  }
+ },
+ {
+  "id": "a1:317",
+  "infinitive": {
+   "en": "cook",
+   "uk": "готувати • приготувати"
+  },
+  "present": {
+   "en": "I cook · he cooks",
+   "uk": "я готую · він готує"
+  },
+  "continuous": {
+   "en": "he is cooking",
+   "uk": "він зараз готує"
+  },
+  "past": {
+   "en": "he cooked",
+   "uk": "він приготував"
+  },
+  "perfect": {
+   "en": "he has cooked",
+   "uk": "він приготував"
+  },
+  "future": {
+   "en": "he will cook",
+   "uk": "він приготує"
+  },
+  "participle": {
+   "en": "cooked",
+   "uk": "приготований"
+  }
+ },
+ {
+  "id": "a1:650",
+  "infinitive": {
+   "en": "cry",
+   "uk": "плакати"
+  },
+  "present": {
+   "en": "I cry · he cries",
+   "uk": "я плачу · він плаче"
+  },
+  "continuous": {
+   "en": "he is crying",
+   "uk": "він зараз плаче"
+  },
+  "past": {
+   "en": "he cried",
+   "uk": "він плакав"
+  },
+  "perfect": {
+   "en": "he has cried",
+   "uk": "він плакав"
+  },
+  "future": {
+   "en": "he will cry",
+   "uk": "він буде плакати"
+  },
+  "participle": {
+   "en": "cried",
+   "uk": "плакав"
+  }
+ },
+ {
+  "id": "a1:588",
+  "infinitive": {
+   "en": "dance",
+   "uk": "танцювати • станцювати"
+  },
+  "present": {
+   "en": "I dance · he dances",
+   "uk": "я танцюю · він танцює"
+  },
+  "continuous": {
+   "en": "he is dancing",
+   "uk": "він зараз танцює"
+  },
+  "past": {
+   "en": "he danced",
+   "uk": "він станцював"
+  },
+  "perfect": {
+   "en": "he has danced",
+   "uk": "він станцював"
+  },
+  "future": {
+   "en": "he will dance",
+   "uk": "він станцює"
+  },
+  "participle": {
+   "en": "danced",
+   "uk": "станцював"
+  }
+ },
+ {
+  "id": "a2:1380",
+  "infinitive": {
+   "en": "die",
+   "uk": "помирати • померти"
+  },
+  "present": {
+   "en": "I die · he dies",
+   "uk": "я помираю · він помирає"
+  },
+  "continuous": {
+   "en": "he is dying",
+   "uk": "він зараз помирає"
+  },
+  "past": {
+   "en": "he died",
+   "uk": "він помер"
+  },
+  "perfect": {
+   "en": "he has died",
+   "uk": "він помер"
+  },
+  "future": {
+   "en": "he will die",
+   "uk": "він помре"
+  },
+  "participle": {
+   "en": "died",
+   "uk": "померлий"
+  }
+ },
+ {
+  "id": "a1:257",
+  "infinitive": {
+   "en": "greet",
+   "uk": "вітати • привітати"
+  },
+  "present": {
+   "en": "I greet · he greets",
+   "uk": "я вітаю · він вітає"
+  },
+  "continuous": {
+   "en": "he is greeting",
+   "uk": "він зараз вітає"
+  },
+  "past": {
+   "en": "he greeted",
+   "uk": "він привітав"
+  },
+  "perfect": {
+   "en": "he has greeted",
+   "uk": "він привітав"
+  },
+  "future": {
+   "en": "he will greet",
+   "uk": "він привітає"
+  },
+  "participle": {
+   "en": "greeted",
+   "uk": "привітаний"
+  }
+ },
+ {
+  "id": "a1:277",
+  "infinitive": {
+   "en": "help",
+   "uk": "допомагати • допомогти"
+  },
+  "present": {
+   "en": "I help · he helps",
+   "uk": "я допомагаю · він допомагає"
+  },
+  "continuous": {
+   "en": "he is helping",
+   "uk": "він зараз допомагає"
+  },
+  "past": {
+   "en": "he helped",
+   "uk": "він допоміг"
+  },
+  "perfect": {
+   "en": "he has helped",
+   "uk": "він допоміг"
+  },
+  "future": {
+   "en": "he will help",
+   "uk": "він допоможе"
+  },
+  "participle": {
+   "en": "helped",
+   "uk": "допоміг"
+  }
+ },
+ {
+  "id": "a1:321",
+  "infinitive": {
+   "en": "kiss",
+   "uk": "цілувати • поцілувати"
+  },
+  "present": {
+   "en": "I kiss · he kisses",
+   "uk": "я цілую · він цілує"
+  },
+  "continuous": {
+   "en": "he is kissing",
+   "uk": "він зараз цілує"
+  },
+  "past": {
+   "en": "he kissed",
+   "uk": "він поцілував"
+  },
+  "perfect": {
+   "en": "he has kissed",
+   "uk": "він поцілував"
+  },
+  "future": {
+   "en": "he will kiss",
+   "uk": "він поцілує"
+  },
+  "participle": {
+   "en": "kissed",
+   "uk": "поцілований"
+  }
+ },
+ {
+  "id": "a1:323",
+  "infinitive": {
+   "en": "laugh",
+   "uk": "сміятися"
+  },
+  "present": {
+   "en": "I laugh · he laughs",
+   "uk": "я сміюся · він сміється"
+  },
+  "continuous": {
+   "en": "he is laughing",
+   "uk": "він зараз сміється"
+  },
+  "past": {
+   "en": "he laughed",
+   "uk": "він сміявся"
+  },
+  "perfect": {
+   "en": "he has laughed",
+   "uk": "він сміявся"
+  },
+  "future": {
+   "en": "he will laugh",
+   "uk": "він буде сміятися"
+  },
+  "participle": {
+   "en": "laughed",
+   "uk": "сміявся"
+  }
+ },
+ {
+  "id": "a1:225",
+  "infinitive": {
+   "en": "like",
+   "uk": "подобатися • сподобатися"
+  },
+  "present": {
+   "en": "I like · he likes",
+   "uk": "мені подобається · йому подобається"
+  },
+  "continuous": {
+   "en": "",
+   "uk": ""
+  },
+  "past": {
+   "en": "he liked",
+   "uk": "йому сподобалося"
+  },
+  "perfect": {
+   "en": "he has liked",
+   "uk": "йому сподобалося"
+  },
+  "future": {
+   "en": "he will like",
+   "uk": "йому сподобається"
+  },
+  "participle": {
+   "en": "liked",
+   "uk": "сподобався"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "listen",
+   "uk": "слухати • послухати"
+  },
+  "present": {
+   "en": "I listen · he listens",
+   "uk": "я слухаю · він слухає"
+  },
+  "continuous": {
+   "en": "he is listening",
+   "uk": "він зараз слухає"
+  },
+  "past": {
+   "en": "he listened",
+   "uk": "він послухав"
+  },
+  "perfect": {
+   "en": "he has listened",
+   "uk": "він послухав"
+  },
+  "future": {
+   "en": "he will listen",
+   "uk": "він послухає"
+  },
+  "participle": {
+   "en": "listened",
+   "uk": "послухав"
+  }
+ },
+ {
+  "id": "a1:360",
+  "infinitive": {
+   "en": "live",
+   "uk": "жити"
+  },
+  "present": {
+   "en": "I live · he lives",
+   "uk": "я живу · він живе"
+  },
+  "continuous": {
+   "en": "he is living",
+   "uk": "він зараз живе"
+  },
+  "past": {
+   "en": "he lived",
+   "uk": "він жив"
+  },
+  "perfect": {
+   "en": "he has lived",
+   "uk": "він жив"
+  },
+  "future": {
+   "en": "he will live",
+   "uk": "він буде жити"
+  },
+  "participle": {
+   "en": "lived",
+   "uk": "жив"
+  }
+ },
+ {
+  "id": "a1:510",
+  "infinitive": {
+   "en": "look",
+   "uk": "дивитися • подивитися"
+  },
+  "present": {
+   "en": "I look · he looks",
+   "uk": "я дивлюся · він дивиться"
+  },
+  "continuous": {
+   "en": "he is looking",
+   "uk": "він зараз дивиться"
+  },
+  "past": {
+   "en": "he looked",
+   "uk": "він подивився"
+  },
+  "perfect": {
+   "en": "he has looked",
+   "uk": "він подивився"
+  },
+  "future": {
+   "en": "he will look",
+   "uk": "він подивиться"
+  },
+  "participle": {
+   "en": "looked",
+   "uk": "подивився"
+  }
+ },
+ {
+  "id": "a1:375",
+  "infinitive": {
+   "en": "love",
+   "uk": "любити • кохати"
+  },
+  "present": {
+   "en": "I love · he loves",
+   "uk": "я люблю · він любить"
+  },
+  "continuous": {
+   "en": "",
+   "uk": ""
+  },
+  "past": {
+   "en": "he loved",
+   "uk": "він любив"
+  },
+  "perfect": {
+   "en": "he has loved",
+   "uk": "він любив"
+  },
+  "future": {
+   "en": "he will love",
+   "uk": "він буде любити"
+  },
+  "participle": {
+   "en": "loved",
+   "uk": "люблений"
+  }
+ },
+ {
+  "id": "a1:106",
+  "infinitive": {
+   "en": "need",
+   "uk": "потребувати"
+  },
+  "present": {
+   "en": "I need · he needs",
+   "uk": "я потребую · він потребує"
+  },
+  "continuous": {
+   "en": "",
+   "uk": ""
+  },
+  "past": {
+   "en": "he needed",
+   "uk": "він потребував"
+  },
+  "perfect": {
+   "en": "he has needed",
+   "uk": "він потребував"
+  },
+  "future": {
+   "en": "he will need",
+   "uk": "він буде потребувати"
+  },
+  "participle": {
+   "en": "needed",
+   "uk": "потребував"
+  }
+ },
+ {
+  "id": "a1:460",
+  "infinitive": {
+   "en": "open",
+   "uk": "відкривати • відкрити"
+  },
+  "present": {
+   "en": "I open · he opens",
+   "uk": "я відкриваю · він відкриває"
+  },
+  "continuous": {
+   "en": "he is opening",
+   "uk": "він зараз відкриває"
+  },
+  "past": {
+   "en": "he opened",
+   "uk": "він відкрив"
+  },
+  "perfect": {
+   "en": "he has opened",
+   "uk": "він відкрив"
+  },
+  "future": {
+   "en": "he will open",
+   "uk": "він відкриє"
+  },
+  "participle": {
+   "en": "opened",
+   "uk": "відкритий"
+  }
+ },
+ {
+  "id": "a1:391",
+  "infinitive": {
+   "en": "paint",
+   "uk": "малювати • намалювати"
+  },
+  "present": {
+   "en": "I paint · he paints",
+   "uk": "я малюю · він малює"
+  },
+  "continuous": {
+   "en": "he is painting",
+   "uk": "він зараз малює"
+  },
+  "past": {
+   "en": "he painted",
+   "uk": "він намалював"
+  },
+  "perfect": {
+   "en": "he has painted",
+   "uk": "він намалював"
+  },
+  "future": {
+   "en": "he will paint",
+   "uk": "він намалює"
+  },
+  "participle": {
+   "en": "painted",
+   "uk": "намальований"
+  }
+ },
+ {
+  "id": "a2:1700",
+  "infinitive": {
+   "en": "plan",
+   "uk": "планувати • запланувати"
+  },
+  "present": {
+   "en": "I plan · he plans",
+   "uk": "я планую · він планує"
+  },
+  "continuous": {
+   "en": "he is planning",
+   "uk": "він зараз планує"
+  },
+  "past": {
+   "en": "he planned",
+   "uk": "він запланував"
+  },
+  "perfect": {
+   "en": "he has planned",
+   "uk": "він запланував"
+  },
+  "future": {
+   "en": "he will plan",
+   "uk": "він запланує"
+  },
+  "participle": {
+   "en": "planned",
+   "uk": "запланований"
+  }
+ },
+ {
+  "id": "a1:572",
+  "infinitive": {
+   "en": "play",
+   "uk": "грати • зіграти"
+  },
+  "present": {
+   "en": "I play · he plays",
+   "uk": "я граю · він грає"
+  },
+  "continuous": {
+   "en": "he is playing",
+   "uk": "він зараз грає"
+  },
+  "past": {
+   "en": "he played",
+   "uk": "він зіграв"
+  },
+  "perfect": {
+   "en": "he has played",
+   "uk": "він зіграв"
+  },
+  "future": {
+   "en": "he will play",
+   "uk": "він зіграє"
+  },
+  "participle": {
+   "en": "played",
+   "uk": "зіграний"
+  }
+ },
+ {
+  "id": "a2:1481",
+  "infinitive": {
+   "en": "practise",
+   "uk": "вправлятися • тренуватися"
+  },
+  "present": {
+   "en": "I practise · he practises",
+   "uk": "я вправляюся · він вправляється"
+  },
+  "continuous": {
+   "en": "he is practising",
+   "uk": "він зараз вправляється"
+  },
+  "past": {
+   "en": "he practised",
+   "uk": "він вправлявся"
+  },
+  "perfect": {
+   "en": "he has practised",
+   "uk": "він вправлявся"
+  },
+  "future": {
+   "en": "he will practise",
+   "uk": "він буде вправлятися"
+  },
+  "participle": {
+   "en": "practised",
+   "uk": "вправлявся"
+  }
+ },
+ {
+  "id": "a1:495",
+  "infinitive": {
+   "en": "rain",
+   "uk": "іти (про дощ)"
+  },
+  "present": {
+   "en": "it rains",
+   "uk": "іде дощ"
+  },
+  "continuous": {
+   "en": "it is raining",
+   "uk": "зараз іде дощ"
+  },
+  "past": {
+   "en": "it rained",
+   "uk": "ішов дощ"
+  },
+  "perfect": {
+   "en": "it has rained",
+   "uk": "ішов дощ"
+  },
+  "future": {
+   "en": "it will rain",
+   "uk": "буде йти дощ"
+  },
+  "participle": {
+   "en": "rained",
+   "uk": "ішов (дощ)"
+  }
+ },
+ {
+  "id": "a1:322",
+  "infinitive": {
+   "en": "smile",
+   "uk": "усміхатися • усміхнутися"
+  },
+  "present": {
+   "en": "I smile · he smiles",
+   "uk": "я усміхаюся · він усміхається"
+  },
+  "continuous": {
+   "en": "he is smiling",
+   "uk": "він зараз усміхається"
+  },
+  "past": {
+   "en": "he smiled",
+   "uk": "він усміхнувся"
+  },
+  "perfect": {
+   "en": "he has smiled",
+   "uk": "він усміхнувся"
+  },
+  "future": {
+   "en": "he will smile",
+   "uk": "він усміхнеться"
+  },
+  "participle": {
+   "en": "smiled",
+   "uk": "усміхнувся"
+  }
+ },
+ {
+  "id": "a1:490",
+  "infinitive": {
+   "en": "smoke",
+   "uk": "курити"
+  },
+  "present": {
+   "en": "I smoke · he smokes",
+   "uk": "я курю · він курить"
+  },
+  "continuous": {
+   "en": "he is smoking",
+   "uk": "він зараз курить"
+  },
+  "past": {
+   "en": "he smoked",
+   "uk": "він курив"
+  },
+  "perfect": {
+   "en": "he has smoked",
+   "uk": "він курив"
+  },
+  "future": {
+   "en": "he will smoke",
+   "uk": "він буде курити"
+  },
+  "participle": {
+   "en": "smoked",
+   "uk": "курив"
+  }
+ },
+ {
+  "id": "a1:518",
+  "infinitive": {
+   "en": "snow",
+   "uk": "іти (про сніг)"
+  },
+  "present": {
+   "en": "it snows",
+   "uk": "іде сніг"
+  },
+  "continuous": {
+   "en": "it is snowing",
+   "uk": "зараз іде сніг"
+  },
+  "past": {
+   "en": "it snowed",
+   "uk": "ішов сніг"
+  },
+  "perfect": {
+   "en": "it has snowed",
+   "uk": "ішов сніг"
+  },
+  "future": {
+   "en": "it will snow",
+   "uk": "буде йти сніг"
+  },
+  "participle": {
+   "en": "snowed",
+   "uk": "ішов (сніг)"
+  }
+ },
+ {
+  "id": "a1:14",
+  "infinitive": {
+   "en": "start",
+   "uk": "починати • почати"
+  },
+  "present": {
+   "en": "I start · he starts",
+   "uk": "я починаю · він починає"
+  },
+  "continuous": {
+   "en": "he is starting",
+   "uk": "він зараз починає"
+  },
+  "past": {
+   "en": "he started",
+   "uk": "він почав"
+  },
+  "perfect": {
+   "en": "he has started",
+   "uk": "він почав"
+  },
+  "future": {
+   "en": "he will start",
+   "uk": "він почне"
+  },
+  "participle": {
+   "en": "started",
+   "uk": "початий"
+  }
+ },
+ {
+  "id": "a1:101",
+  "infinitive": {
+   "en": "stay",
+   "uk": "залишатися • залишитися"
+  },
+  "present": {
+   "en": "I stay · he stays",
+   "uk": "я залишаюся · він залишається"
+  },
+  "continuous": {
+   "en": "he is staying",
+   "uk": "він зараз залишається"
+  },
+  "past": {
+   "en": "he stayed",
+   "uk": "він залишився"
+  },
+  "perfect": {
+   "en": "he has stayed",
+   "uk": "він залишився"
+  },
+  "future": {
+   "en": "he will stay",
+   "uk": "він залишиться"
+  },
+  "participle": {
+   "en": "stayed",
+   "uk": "залишився"
+  }
+ },
+ {
+  "id": "a1:31",
+  "infinitive": {
+   "en": "stop",
+   "uk": "зупинятися • зупинитися"
+  },
+  "present": {
+   "en": "I stop · he stops",
+   "uk": "я зупиняюся · він зупиняється"
+  },
+  "continuous": {
+   "en": "he is stopping",
+   "uk": "він зараз зупиняється"
+  },
+  "past": {
+   "en": "he stopped",
+   "uk": "він зупинився"
+  },
+  "perfect": {
+   "en": "he has stopped",
+   "uk": "він зупинився"
+  },
+  "future": {
+   "en": "he will stop",
+   "uk": "він зупиниться"
+  },
+  "participle": {
+   "en": "stopped",
+   "uk": "зупинився"
+  }
+ },
+ {
+  "id": "a2:1405",
+  "infinitive": {
+   "en": "study",
+   "uk": "вивчати • вивчити"
+  },
+  "present": {
+   "en": "I study · he studies",
+   "uk": "я вивчаю · він вивчає"
+  },
+  "continuous": {
+   "en": "he is studying",
+   "uk": "він зараз вивчає"
+  },
+  "past": {
+   "en": "he studied",
+   "uk": "він вивчив"
+  },
+  "perfect": {
+   "en": "he has studied",
+   "uk": "він вивчив"
+  },
+  "future": {
+   "en": "he will study",
+   "uk": "він вивчить"
+  },
+  "participle": {
+   "en": "studied",
+   "uk": "вивчений"
+  }
+ },
+ {
+  "id": "a1:492",
+  "infinitive": {
+   "en": "talk",
+   "uk": "говорити • розмовляти"
+  },
+  "present": {
+   "en": "I talk · he talks",
+   "uk": "я говорю · він говорить"
+  },
+  "continuous": {
+   "en": "he is talking",
+   "uk": "він зараз говорить"
+  },
+  "past": {
+   "en": "he talked",
+   "uk": "він говорив"
+  },
+  "perfect": {
+   "en": "he has talked",
+   "uk": "він говорив"
+  },
+  "future": {
+   "en": "he will talk",
+   "uk": "він буде говорити"
+  },
+  "participle": {
+   "en": "talked",
+   "uk": "говорив"
+  }
+ },
+ {
+  "id": "a1:515",
+  "infinitive": {
+   "en": "taste",
+   "uk": "куштувати • скуштувати"
+  },
+  "present": {
+   "en": "I taste · he tastes",
+   "uk": "я куштую · він куштує"
+  },
+  "continuous": {
+   "en": "he is tasting",
+   "uk": "він зараз куштує"
+  },
+  "past": {
+   "en": "he tasted",
+   "uk": "він скуштував"
+  },
+  "perfect": {
+   "en": "he has tasted",
+   "uk": "він скуштував"
+  },
+  "future": {
+   "en": "he will taste",
+   "uk": "він скуштує"
+  },
+  "participle": {
+   "en": "tasted",
+   "uk": "скуштований"
+  }
+ },
+ {
+  "id": "a1:127",
+  "infinitive": {
+   "en": "thank",
+   "uk": "дякувати • подякувати"
+  },
+  "present": {
+   "en": "I thank · he thanks",
+   "uk": "я дякую · він дякує"
+  },
+  "continuous": {
+   "en": "he is thanking",
+   "uk": "він зараз дякує"
+  },
+  "past": {
+   "en": "he thanked",
+   "uk": "він подякував"
+  },
+  "perfect": {
+   "en": "he has thanked",
+   "uk": "він подякував"
+  },
+  "future": {
+   "en": "he will thank",
+   "uk": "він подякує"
+  },
+  "participle": {
+   "en": "thanked",
+   "uk": "подякував"
+  }
+ },
+ {
+  "id": "a2:1148",
+  "infinitive": {
+   "en": "travel",
+   "uk": "подорожувати"
+  },
+  "present": {
+   "en": "I travel · he travels",
+   "uk": "я подорожую · він подорожує"
+  },
+  "continuous": {
+   "en": "he is travelling",
+   "uk": "він зараз подорожує"
+  },
+  "past": {
+   "en": "he travelled",
+   "uk": "він подорожував"
+  },
+  "perfect": {
+   "en": "he has travelled",
+   "uk": "він подорожував"
+  },
+  "future": {
+   "en": "he will travel",
+   "uk": "він буде подорожувати"
+  },
+  "participle": {
+   "en": "travelled",
+   "uk": "подорожував"
+  }
+ },
+ {
+  "id": "a1:622",
+  "infinitive": {
+   "en": "try",
+   "uk": "пробувати • спробувати"
+  },
+  "present": {
+   "en": "I try · he tries",
+   "uk": "я пробую · він пробує"
+  },
+  "continuous": {
+   "en": "he is trying",
+   "uk": "він зараз пробує"
+  },
+  "past": {
+   "en": "he tried",
+   "uk": "він спробував"
+  },
+  "perfect": {
+   "en": "he has tried",
+   "uk": "він спробував"
+  },
+  "future": {
+   "en": "he will try",
+   "uk": "він спробує"
+  },
+  "participle": {
+   "en": "tried",
+   "uk": "спробуваний"
+  }
+ },
+ {
+  "id": "a1:83",
+  "infinitive": {
+   "en": "use",
+   "uk": "використовувати • використати"
+  },
+  "present": {
+   "en": "I use · he uses",
+   "uk": "я використовую · він використовує"
+  },
+  "continuous": {
+   "en": "he is using",
+   "uk": "він зараз використовує"
+  },
+  "past": {
+   "en": "he used",
+   "uk": "він використав"
+  },
+  "perfect": {
+   "en": "he has used",
+   "uk": "він використав"
+  },
+  "future": {
+   "en": "he will use",
+   "uk": "він використає"
+  },
+  "participle": {
+   "en": "used",
+   "uk": "використаний"
+  }
+ },
+ {
+  "id": "a1:89",
+  "infinitive": {
+   "en": "visit",
+   "uk": "відвідувати • відвідати"
+  },
+  "present": {
+   "en": "I visit · he visits",
+   "uk": "я відвідую · він відвідує"
+  },
+  "continuous": {
+   "en": "he is visiting",
+   "uk": "він зараз відвідує"
+  },
+  "past": {
+   "en": "he visited",
+   "uk": "він відвідав"
+  },
+  "perfect": {
+   "en": "he has visited",
+   "uk": "він відвідав"
+  },
+  "future": {
+   "en": "he will visit",
+   "uk": "він відвідає"
+  },
+  "participle": {
+   "en": "visited",
+   "uk": "відвіданий"
+  }
+ },
+ {
+  "id": "a1:642",
+  "infinitive": {
+   "en": "wait",
+   "uk": "чекати"
+  },
+  "present": {
+   "en": "I wait · he waits",
+   "uk": "я чекаю · він чекає"
+  },
+  "continuous": {
+   "en": "he is waiting",
+   "uk": "він зараз чекає"
+  },
+  "past": {
+   "en": "he waited",
+   "uk": "він чекав"
+  },
+  "perfect": {
+   "en": "he has waited",
+   "uk": "він чекав"
+  },
+  "future": {
+   "en": "he will wait",
+   "uk": "він буде чекати"
+  },
+  "participle": {
+   "en": "waited",
+   "uk": "чекав"
+  }
+ },
+ {
+  "id": "a1:413",
+  "infinitive": {
+   "en": "want",
+   "uk": "хотіти • бажати"
+  },
+  "present": {
+   "en": "I want · he wants",
+   "uk": "я хочу · він хоче"
+  },
+  "continuous": {
+   "en": "",
+   "uk": ""
+  },
+  "past": {
+   "en": "he wanted",
+   "uk": "він хотів"
+  },
+  "perfect": {
+   "en": "he has wanted",
+   "uk": "він хотів"
+  },
+  "future": {
+   "en": "he will want",
+   "uk": "він буде хотіти"
+  },
+  "participle": {
+   "en": "wanted",
+   "uk": "хотів"
+  }
+ },
+ {
+  "id": "a1:645",
+  "infinitive": {
+   "en": "wash",
+   "uk": "мити • помити"
+  },
+  "present": {
+   "en": "I wash · he washes",
+   "uk": "я мию · він миє"
+  },
+  "continuous": {
+   "en": "he is washing",
+   "uk": "він зараз миє"
+  },
+  "past": {
+   "en": "he washed",
+   "uk": "він помив"
+  },
+  "perfect": {
+   "en": "he has washed",
+   "uk": "він помив"
+  },
+  "future": {
+   "en": "he will wash",
+   "uk": "він помиє"
+  },
+  "participle": {
+   "en": "washed",
+   "uk": "помитий"
+  }
+ },
+ {
+  "id": "a1:43",
+  "infinitive": {
+   "en": "work",
+   "uk": "працювати"
+  },
+  "present": {
+   "en": "I work · he works",
+   "uk": "я працюю · він працює"
+  },
+  "continuous": {
+   "en": "he is working",
+   "uk": "він зараз працює"
+  },
+  "past": {
+   "en": "he worked",
+   "uk": "він працював"
+  },
+  "perfect": {
+   "en": "he has worked",
+   "uk": "він працював"
+  },
+  "future": {
+   "en": "he will work",
+   "uk": "він буде працювати"
+  },
+  "participle": {
+   "en": "worked",
+   "uk": "працював"
+  }
+ }
+]

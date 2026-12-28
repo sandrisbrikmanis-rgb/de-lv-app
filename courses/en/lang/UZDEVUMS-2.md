@@ -13,3 +13,5 @@ Islandiešu valodai (is) BÍN darbojas bez tīkla: `python3 -c "from islenska im
 Ja vārds paliek, kā ir, r-failā to neraksti.
 
 Nynorsk (nn): nenoteiksmes -e/-a jaukums nav kļūda (galotni pēc tam vienādo skripts), to neraksti.
+
+Valodām tr, pl, it, es ir arī PONS vārdnīca (tikai pārbaudei, bez tīkla): `python3 /home/claude/w/pons/pons.py <l> vārdi…` (uz vācu val.) un `… <l> --de vācu vārdi…`. Lieto to PIRMO; ja tā nozīmi apstiprina, „!” neliec. Ja nav „00 Par valodu.md”, tas nav jāpiemin.
