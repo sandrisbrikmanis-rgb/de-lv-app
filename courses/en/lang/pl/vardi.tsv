@@ -362,7 +362,7 @@ a1:376	A1	Lied	a song	piosenka • pieśń	DE
 a1:377	A1	liegen	lie	leżeć • znajdować się	DE
 a1:378	A1	Limonade	lemonade	lemoniada	DE
 a1:379	A1	Lineal	a ruler	linijka	DE
-a1:380	A1	links	left	w lewo • lewy	DE
+a1:380	A1	links	left	w lewo • po lewej	LAB
 a1:381	A1	Liste	a list	lista	DE
 a1:382	A1	Liter	a litre	litr	DE
 a1:383	A1	Löffel	a spoon	łyżka	DE
@@ -870,7 +870,7 @@ a2:125	A2	aufkommen	arise	powstawać • pojawiać się	DE
 a2:126	A2	aufladen	charge	ładować	DE
 a2:127	A2	Auflage	circulation	nakład	DE
 a2:128	A2	auflösen	dissolve	rozpuszczać	DE
-a2:129	A2	Aufmarsch	a march	pochód • demonstracja	DE
+a2:129	A2	Aufmarsch	a march	marsz • pochód	LAB
 a2:130	A2	aufmerksam	attentive	uważny	DE
 a2:131	A2	aufmuntern	encourage	zachęcać • dodawać otuchy	LAB
 a2:132	A2	Aufnahme	a recording • an admission	nagranie • przyjęcie	LAB
@@ -1034,7 +1034,7 @@ a2:300	A2	bunt	colourful	kolorowy • pstry	DE
 a2:301	A2	Buntstift	a coloured pencil	kredka	DE
 a2:302	A2	Bürgersteig	a pavement	chodnik	DE
 a2:303	A2	Bürste	a brush	szczotka	DE
-a2:304	A2	Cafeteria	a cafeteria	kafeteria • bufet	DE
+a2:304	A2	Cafeteria	a cafeteria	stołówka • bufet	LAB
 a2:305	A2	CD-Player	a CD player	odtwarzacz CD	DE
 a2:306	A2	Chance	a chance	szansa	DE
 a2:307	A2	Charakter	a character	charakter	DE
@@ -1051,7 +1051,7 @@ a2:317	A2	Dach	a roof	dach	DE
 a2:318	A2	dafür	for it • in return	za to • w zamian	DE
 a2:319	A2	damals	at that time	wtedy • wówczas	DE
 a2:320	A2	Dame	a lady	pani • dama	DE
-a2:321	A2	damit	with that	z tym	DE
+a2:321	A2	damit	with that	tym • z tym	LAB
 a2:322	A2	danach	afterwards	potem • następnie	DE
 a2:323	A2	Dank	gratitude	wdzięczność	LAB
 a2:324	A2	darauf	on it • after that	na tym • na to • potem	DE
@@ -1061,7 +1061,7 @@ a2:327	A2	dauern	last	trwać	DE
 a2:328	A2	davon	of it • from it	z tego • o tym	DE
 a2:329	A2	davor	in front	z przodu	LAB
 a2:330	A2	dazu	for that	do tego • w tym celu	DE
-a2:331	A2	Decke	a blanket	koc • kołdra	DE
+a2:331	A2	Decke	a blanket	koc	LAB
 a2:332	A2	Deckel	a lid	pokrywka • wieczko	DE
 a2:333	A2	demnächst	shortly	wkrótce • niebawem	DE
 a2:334	A2	denn	because	bo • ponieważ	DE
@@ -1111,7 +1111,7 @@ a2:380	A2	Eimer	a bucket	wiadro	DE
 a2:381	A2	einander	each other	siebie nawzajem • wzajemnie	DE
 a2:382	A2	eineinhalb	one and a half	półtora	DE
 a2:383	A2	Eingang	an entrance	wejście	DE
-a2:384	A2	einige	some • a few	kilka • niektórzy	DE
+a2:384	A2	einige	some • a few	kilka • parę	LAB
 a2:385	A2	Einkauf	shopping	zakupy	LAB
 a2:386	A2	Einkaufszentrum	a shopping centre	centrum handlowe	DE
 a2:387	A2	einladen	invite	zaprosić	DE
@@ -1268,7 +1268,7 @@ a2:542	A2	funktionieren	function	działać • funkcjonować	DE
 a2:543	A2	furchtbar	terrible	straszny • okropny	DE
 a2:544	A2	Fußballfeld	a football pitch	boisko piłkarskie	DE
 a2:545	A2	Fußballspieler	a footballer	piłkarz	DE
-a2:547	A2	Fußgänger	a pedestrian	pieszy • przechodzień	DE
+a2:547	A2	Fußgänger	a pedestrian	pieszy	LAB
 a2:548	A2	Fußweg	a footpath	ścieżka • droga dla pieszych	LAB
 a2:549	A2	füttern	feed	karmić	DE
 a2:550	A2	Galerie	a gallery	galeria	DE
@@ -1361,7 +1361,7 @@ a2:640	A2	Hausarzt	a family doctor	lekarz rodzinny	DE
 a2:641	A2	Hausfrau	a housewife	gospodyni domowa	DE
 a2:642	A2	Haut	skin	skóra	DE
 a2:644	A2	Hefe	yeast	drożdże	DE
-a2:645	A2	Heidelbeere	a bilberry	borówka • jagoda	DE
+a2:645	A2	Heidelbeere	a bilberry	jagoda • borówka czarna	LAB
 a2:646	A2	heilen	cure • heal	wyleczyć • goić się	LAB
 a2:647	A2	Heim	a home • a shelter	dom • schronisko	LAB
 a2:649	A2	Heizung	heating	ogrzewanie	DE
@@ -1581,7 +1581,7 @@ a2:880	A2	Leitung	management	kierownictwo • zarząd	DE
 a2:881	A2	Lenkrad	a steering wheel	kierownica	DE
 a2:882	A2	Leser	a reader	czytelnik	DE
 a2:884	A2	lieber	rather	raczej • chętniej	DE
-a2:885	A2	Liebling	a darling • a favourite	ulubieniec • kochanie	DE
+a2:885	A2	Liebling	a darling • a favourite	kochanie • ulubieniec	LAB
 a2:886	A2	liefern	deliver	dostarczać	DE
 a2:887	A2	Lieferung	a delivery	dostawa	DE
 a2:888	A2	liegen	be situated	leżeć • znajdować się	DE
@@ -1810,7 +1810,7 @@ a2:1131	A2	Rechnung	a bill	rachunek	DE
 a2:1132	A2	Recht	a right	prawo	DE
 a2:1133	A2	Rechte	a right hand	prawa ręka	DE
 a2:1134	A2	Rede	a speech	przemówienie • mowa	DE
-a2:1135	A2	Regal	a shelf	regał • półka	DE
+a2:1135	A2	Regal	a shelf	półka • regał	LAB
 a2:1136	A2	Regel	a rule	reguła • zasada	DE
 a2:1137	A2	regelmäßig	regular • regularly	regularny • regularnie	LAB
 a2:1138	A2	Regenbogen	a rainbow	tęcza	DE
@@ -1968,7 +1968,7 @@ a2:1302	A2	sich umziehen	get changed	przebierać się	DE
 a2:1303	A2	sich unterhalten	have a conversation	rozmawiać	DE
 a2:1304	A2	sich verabreden	arrange to meet	umawiać się	DE
 a2:1305	A2	sich verabschieden	say goodbye	żegnać się	DE
-a2:1306	A2	sich verheiraten	marry	pobrać się • wziąć ślub	DE
+a2:1306	A2	sich verheiraten	marry	wziąć ślub • poślubić	LAB
 a2:1307	A2	sich verlieben	fall in love	zakochać się	DE
 a2:1310	A2	Sicherheit	safety • security	bezpieczeństwo	LAB
 a2:1311	A2	Sicherheitsgurt	a seat belt	pas bezpieczeństwa	DE
@@ -2069,7 +2069,7 @@ a2:1410	A2	Tabak	tobacco	tytoń	DE
 a2:1411	A2	Tabelle	a table	tabela	DE
 a2:1412	A2	Tablett	a tray	taca	DE
 a2:1413	A2	Tablette	a tablet	tabletka	DE
-a2:1414	A2	Tafel	a blackboard • a plaque	tablica • płyta	DE
+a2:1414	A2	Tafel	a blackboard • a plaque	tablica • tabliczka	LAB
 a2:1415	A2	täglich	daily	codziennie	LAB
 a2:1416	A2	Tal	a valley	dolina	DE
 a2:1417	A2	Tankstelle	a petrol station	stacja benzynowa	DE
@@ -2091,7 +2091,7 @@ a2:1432	A2	Temperatur	a temperature	temperatura	DE
 a2:1433	A2	Tennisplatz	a tennis court	kort tenisowy	DE
 a2:1434	A2	Tennisschläger	a tennis racket	rakieta tenisowa	DE
 a2:1435	A2	Teppich	a carpet	dywan	DE
-a2:1436	A2	Termin	an appointment • a deadline	termin • umówione spotkanie	DE
+a2:1436	A2	Termin	an appointment • a deadline	umówione spotkanie • termin	LAB
 a2:1437	A2	Theater	a theatre	teatr	DE
 a2:1438	A2	Thema	a topic	temat	DE
 a2:1439	A2	Thermometer	a thermometer	termometr	DE
@@ -2119,7 +2119,7 @@ a2:1461	A2	Träne	a tear	łza	DE
 a2:1462	A2	Traube	a bunch of grapes	kiść winogron	LAB
 a2:1463	A2	Traubensaft	grape juice	sok winogronowy	DE
 a2:1464	A2	Traum	a dream	sen • marzenie	DE
-a2:1465	A2	träumen	dream	marzyć • śnić	DE
+a2:1465	A2	träumen	dream	śnić • marzyć	LAB
 a2:1466	A2	traurig	sad	smutny	DE
 a2:1468	A2	Treffpunkt	a meeting point	miejsce spotkania	DE
 a2:1469	A2	Trick	a trick	sztuczka • trik	DE
@@ -3107,7 +3107,7 @@ b1:834	B1	Erzählung	a tale	opowiadanie • opowieść	DE
 b1:835	B1	erzeugen	generate	wytwarzać • produkować	DE
 b1:838	B1	Erziehung	upbringing	wychowanie	DE
 b1:839	B1	etliche	quite a few	sporo • niemało	LAB
-b1:840	B1	euretwegen	because of you	przez was • ze względu na was	DE
+b1:840	B1	euretwegen	because of you	z twojego powodu • z waszego powodu	LAB
 b1:841	B1	eventuell	possibly	być może	LAB
 b1:842	B1	ewig	eternal	wieczny	DE
 b1:845	B1	existieren	exist	istnieć	DE
@@ -3215,7 +3215,7 @@ b1:954	B1	Frische	freshness	świeżość	DE
 b1:956	B1	Front	a front	front	DE
 b1:957	B1	Frost	frost	mróz	DE
 b1:958	B1	fruchtbar	fertile	urodzajny • płodny	DE
-b1:959	B1	frühzeitig	timely	terminowy • w porę	LAB
+b1:959	B1	frühzeitig	timely	terminowy	LAB
 b1:960	B1	Fuchsbau	a fox den	lisia nora	DE
 b1:961	B1	Führer	a leader • a guide	przywódca • przewodnik	LAB
 b1:962	B1	Führung	leadership	kierownictwo • przywództwo	DE
@@ -3626,7 +3626,7 @@ b1:1418	B1	jammern	wail	lamentować • narzekać	DE
 b1:1419	B1	Jasmin	jasmine	jaśmin	DE
 b1:1420	B1	jäten	weed	pielić	DE
 b1:1421	B1	jauchzen	shout for joy	wiwatować	DE
-b1:1422	B1	jaulen	howl	skomleć • wyć	DE
+b1:1422	B1	jaulen	howl	wyć	LAB
 b1:1423	B1	jedenfalls	at any rate	w każdym razie	DE
 b1:1424	B1	jeher	since time immemorial	od zawsze • odwiecznie	DE
 b1:1425	B1	jenseits	beyond	po drugiej stronie • za	DE
@@ -3813,7 +3813,7 @@ b1:1621	B1	kraus	frizzy	kędzierzawy	DE
 b1:1622	B1	Kraut	a herb • a cabbage	zioło • kapusta	LAB
 b1:1623	B1	Krautmarkt	a vegetable market	targ warzywny	DE
 b1:1626	B1	kreativ	creative	twórczy • kreatywny	DE
-b1:1627	B1	Kredit	a loan • a credit	kredyt	DE
+b1:1627	B1	Kredit	a loan • a credit	kredyt • pożyczka	LAB
 b1:1628	B1	Kreide	chalk	kreda	DE
 b1:1629	B1	kreieren	create	tworzyć • kreować	DE
 b1:1630	B1	kreisen	circle	krążyć	DE
@@ -4306,7 +4306,7 @@ b1:2169	B1	Projektor	a projector	projektor	DE
 b1:2170	B1	Promenade	a promenade	promenada • deptak	DE
 b1:2171	B1	prominent	prominent	wybitny • znany	DE
 b1:2172	B1	prompt	promptly	natychmiast • niezwłocznie	DE
-b1:2173	B1	Prospekt	a leaflet	prospekt • broszura	DE
+b1:2173	B1	Prospekt	a leaflet	ulotka • broszura	LAB
 b1:2174	B1	protestieren	protest	protestować	DE
 b1:2175	B1	Protokoll	minutes	protokół	DE
 b1:2176	B1	Prozentsatz	a percentage	odsetek • procent	LAB
@@ -4357,7 +4357,7 @@ b1:2222	B1	rasten	take a break	robić sobie przerwę • odpoczywać	LAB
 b1:2223	B1	Rat	a council	rada	DE
 b1:2224	B1	Rate	an instalment	rata	DE
 b1:2225	B1	Ratenzahlung	payment by instalments	płatność ratalna	DE
-b1:2226	B1	ratlos	perplexed	bezradny • zakłopotany	DE
+b1:2226	B1	ratlos	perplexed	zakłopotany • zdezorientowany	LAB
 b1:2227	B1	Ratschlag	advice	rada • porada	DE
 b1:2228	B1	Ratte	a rat	szczur	DE
 b1:2229	B1	Rattenfalle	a rat trap	pułapka na szczury	DE
@@ -4376,7 +4376,7 @@ b1:2244	B1	rechtzeitig	in time	na czas • w porę	DE
 b1:2245	B1	Reck	a high bar	drążek gimnastyczny	DE
 b1:2246	B1	Redakteur	an editor	redaktor	DE
 b1:2247	B1	Redaktion	an editorial office	redakcja	DE
-b1:2248	B1	Redensart	an idiom	powiedzenie • zwrot	DE
+b1:2248	B1	Redensart	an idiom	idiom • zwrot	LAB
 b1:2249	B1	Redner	a speaker	mówca • prelegent	DE
 b1:2250	B1	Referat	a paper • a presentation	referat	DE
 b1:2251	B1	regeln	sort out • regulate	regulować • załatwiać	DE
@@ -5428,7 +5428,7 @@ b1:3455	B1	Einzahlung	a deposit	wpłata	DE
 b1:3456	B1	Elefant	an elephant	słoń	DE
 b1:3457	B1	Entlassung	a dismissal	zwolnienie	DE
 b1:3458	B1	Entscheidung	a decision	decyzja	DE
-b1:3459	B1	entsorgen	dispose of	utylizować	DE
+b1:3459	B1	entsorgen	dispose of	usuwać • utylizować	LAB
 b1:3460	B1	Enttäuschung	a disappointment	rozczarowanie	DE
 b1:3461	B1	Erholung	relaxation	odprężenie • wypoczynek • relaks	LAB
 b1:3462	B1	Erhöhung	an increase	wzrost • podwyżka	LAB
@@ -5442,7 +5442,7 @@ b1:3472	B1	feststehen	be fixed	być ustalonym	DE
 b1:3473	B1	feucht	damp	wilgotny	DE
 b1:3474	B1	Feuerwehr	a fire brigade	straż pożarna	DE
 b1:3475	B1	finanziell	financial	finansowy	DE
-b1:3476	B1	Fitness	fitness	fitness	DE
+b1:3476	B1	Fitness	fitness	sprawność fizyczna • kondycja	LAB
 b1:3477	B1	flexibel	flexible	elastyczny	DE
 b1:3478	B1	Forderung	a demand	żądanie	DE
 b1:3479	B1	Forschung	research	badania	DE
@@ -5640,7 +5640,7 @@ b1:3715	B1	verliebt	in love	zakochany	DE
 b1:3716	B1	Verlierer	a loser	przegrany	DE
 b1:3717	B1	Vermietung	renting out	wynajem	DE
 b1:3718	B1	vermissen	miss	tęsknić	DE
-b1:3719	B1	Vermittlung	mediation	pośrednictwo	DE
+b1:3719	B1	Vermittlung	mediation	mediacja • pośrednictwo	LAB
 b1:3720	B1	verpflegen	cater for	żywić	DE
 b1:3721	B1	verschmutzen	pollute	zanieczyszczać	DE
 b1:3722	B1	Versichertenkarte	a health insurance card	karta ubezpieczenia zdrowotnego	DE
@@ -5864,7 +5864,7 @@ b2:178	B2	belauschen	eavesdrop on	podsłuchiwać	DE
 b2:179	B2	beleben	revive	ożywiać	DE
 b2:180	B2	sich beleben	come to life	ożywiać się	DE
 b2:181	B2	beleibt	stout	tęgi • korpulentny	DE
-b2:182	B2	belichten	expose	oświetlić • naświetlić	DE
+b2:182	B2	belichten	expose	naświetlić	LAB
 b2:186	B2	Benennung	a designation	nazwa • określenie	LAB
 b2:187	B2	Steuerberater	a tax consultant	doradca podatkowy	DE
 b2:188	B2	berechtigen	entitle	uprawniać	DE
@@ -5920,7 +5920,7 @@ b2:251	B2	Binnenhandel	domestic trade	handel wewnętrzny	DE
 b2:252	B2	Bienenwachs	beeswax	wosk pszczeli	DE
 b2:253	B2	Bienenstock	a beehive	ul	DE
 b2:254	B2	Bienenzucht	beekeeping	pszczelarstwo	DE
-b2:255	B2	Prüfer	an examiner • an auditor	rewident • kontroler	DE
+b2:255	B2	Prüfer	an examiner • an auditor	egzaminator • rewident	LAB
 b2:256	B2	Bildbericht	a photo essay	fotoreportaż	DE
 b2:257	B2	bildend	visual • educational	wizualny • edukacyjny	LAB
 b2:258	B2	blähen	inflate • puff up	nadmuchiwać • nadymać	LAB
@@ -6036,7 +6036,7 @@ b2:380	B2	derartig	such	taki • tego rodzaju	DE
 b2:381	B2	derjenige	the one	ten (który) • ta (która)	LAB
 b2:383	B2	Deutung	an interpretation	interpretacja • wykładnia	DE
 b2:384	B2	Devisen	foreign currency	dewizy • waluta obca	DE
-b2:385	B2	Devisenbörse	a foreign exchange market	giełda walutowa	DE
+b2:385	B2	Devisenbörse	a foreign exchange market	rynek walutowy	LAB
 b2:387	B2	Dezernat	a squad	wydział policji	DE
 b2:388	B2	Morddezernat	a murder squad	wydział zabójstw	DE
 b2:389	B2	Dia	a slide	przezrocze • slajd	DE
@@ -6124,7 +6124,7 @@ b2:486	B2	durchsetzen	push through	przeforsować • przeprowadzić	DE
 b2:487	B2	durchstellen	put through	połączyć rozmowę • przełączyć	DE
 b2:488	B2	dürr	withered • gaunt	suchy • uschnięty • chudy	DE
 b2:489	B2	Dürre	a drought	susza	DE
-b2:490	B2	dürsten	be thirsty • thirst for	pragnąć • łaknąć	DE
+b2:490	B2	dürsten	be thirsty • thirst for	być spragnionym • pragnąć	LAB
 b2:491	B2	Düsenantrieb	a jet engine	silnik odrzutowy	LAB
 b2:492	B2	Ebbe	a low tide	odpływ	DE
 b2:493	B2	ebenbürtig	equal	równy • równorzędny	LAB
@@ -6171,7 +6171,7 @@ b2:538	B2	eindringlich	insistent • persuasive	dobitny • przekonujący	DE
 b2:539	B2	einfältig	simple-minded	naiwny • prostoduszny	DE
 b2:540	B2	einfassen	enclose • set	obramować • oprawić	DE
 b2:541	B2	einflussreich	influential	wpływowy	DE
-b2:543	B2	einfrieren	freeze • suspend	zamrozić	DE
+b2:543	B2	einfrieren	freeze • suspend	zamrozić • zawiesić	LAB
 b2:544	B2	Einfuhr	importation	import • przywóz	DE
 b2:545	B2	Einfuhrsperre	an import ban	zakaz importu	DE
 b2:546	B2	Eingabe	a petition • an input	podanie • wprowadzanie danych	DE
@@ -6246,7 +6246,7 @@ b2:621	B2	enterben	disinherit	wydziedziczyć	DE
 b2:622	B2	entfallen	be omitted • slip one's mind	odpaść • wypaść z pamięci	DE
 b2:623	B2	entfalten	unfold	rozwinąć • rozłożyć	DE
 b2:624	B2	sich entfalten	open up	rozwinąć się • otworzyć się	DE
-b2:625	B2	entflammen	kindle	rozpalić • zapalić się	DE
+b2:625	B2	entflammen	kindle	rozpalić • rozniecić	LAB
 b2:626	B2	entführen	abduct	uprowadzić • porwać	DE
 b2:627	B2	entgegnen	respond	odpowiedzieć • odrzec	DE
 b2:628	B2	entgleisen	derail	wykoleić się	DE
@@ -6317,8 +6317,8 @@ b2:705	B2	erschlagen	beat to death	zatłuc • zabić	DE
 b2:706	B2	erschöpfen	exhaust	wyczerpać	DE
 b2:707	B2	erschüttern	shake • undermine	wstrząsnąć • zachwiać	DE
 b2:708	B2	erschweren	make more difficult	utrudnić	DE
-b2:709	B2	ersehen	discern	wywnioskować • wyczytać	DE
-b2:711	B2	Ersparnis	a saving	oszczędności	DE
+b2:709	B2	ersehen	discern	dostrzec • rozpoznać	LAB
+b2:711	B2	Ersparnis	a saving	oszczędność • oszczędności	LAB
 b2:712	B2	erstarren	stiffen	zastygnąć • zesztywnieć	DE
 b2:713	B2	ersticken	suffocate • stifle	udusić • stłumić • udusić się	DE
 b2:714	B2	sich erstrecken	extend	rozciągać się • sięgać	DE
@@ -6381,7 +6381,7 @@ b2:778	B2	fernstudieren	study by distance learning	studiować zaocznie	DE
 b2:779	B2	Fernstudium	distance learning	studia zaoczne • nauczanie na odległość	DE
 b2:780	B2	Fessel	shackles	kajdany • okowy	DE
 b2:781	B2	festigen	consolidate	umacniać • wzmacniać	DE
-b2:782	B2	Festigkeit	firmness	wytrzymałość • twardość	DE
+b2:782	B2	Festigkeit	firmness	twardość • wytrzymałość	LAB
 b2:784	B2	Festung	a fortress	twierdza	DE
 b2:785	B2	Fetzen	a rag	strzęp • szmata	DE
 b2:786	B2	feuerfest	fireproof	ognioodporny • ogniotrwały	DE
@@ -6606,7 +6606,7 @@ b2:1028	B2	Grenzbezirk	a border district	okręg przygraniczny	DE
 b2:1029	B2	Grenzkonflikt	a border conflict	konflikt graniczny	DE
 b2:1030	B2	Grenzverkehr	cross-border traffic	ruch graniczny	DE
 b2:1031	B2	Grenzbereich	a border zone	strefa przygraniczna • pogranicze	DE
-b2:1032	B2	Grimm	fury	gniew • złość • wściekłość	DE
+b2:1032	B2	Grimm	fury	wściekłość • furia	LAB
 b2:1033	B2	grinsen	grin	uśmiechać się szeroko • szczerzyć zęby	DE
 b2:1034	B2	Großmacht	a great power	mocarstwo	DE
 b2:1035	B2	Großmut	magnanimity	wielkoduszność	DE
@@ -6640,7 +6640,7 @@ b2:1065	B2	Harn	urine	mocz	DE
 b2:1066	B2	Harsch	a snow crust	szreń	DE
 b2:1067	B2	härten	harden	hartować	DE
 b2:1068	B2	hartnäckig	persistent	wytrwały • uporczywy	LAB
-b2:1069	B2	Haube	a bonnet	czepek • osłona	DE
+b2:1069	B2	Haube	a bonnet	czepek • maska (samochodu)	LAB
 b2:1070	B2	Haushaltung	housekeeping	prowadzenie domu	LAB
 b2:1071	B2	Hausherr	a head of the household	gospodarz • pan domu	DE
 b2:1072	B2	Hausrat	household goods	sprzęty domowe • dobytek	DE
@@ -7089,7 +7089,7 @@ b2:1543	B2	Sägewerk	a sawmill	tartak	DE
 b2:1544	B2	Sämaschine	a seed drill	siewnik	DE
 b2:1545	B2	sämtlich	all without exception	wszyscy bez wyjątku	LAB
 b2:1546	B2	Sandbank	a sandbank	mielizna • ławica piaszczysta	DE
-b2:1547	B2	sanieren	renovate • make profitable	remontować • modernizować • uzdrawiać	DE
+b2:1547	B2	sanieren	renovate • make profitable	remontować • modernizować • uzdrawiać (firmę)	LAB
 b2:1548	B2	Sanitätsstelle	a first aid post	punkt pierwszej pomocy	LAB
 b2:1549	B2	Satellit	a satellite	satelita	DE
 b2:1550	B2	sättigen	satiate • saturate	nasycać • sycić	DE
@@ -7245,7 +7245,7 @@ b2:1715	B2	stur	stubborn	uparty • zawzięty	DE
 b2:1717	B2	Suchaktion	a search operation	akcja poszukiwawcza	DE
 b2:1718	B2	Täfelung	panelling	boazeria • okładzina	DE
 b2:1719	B2	Tagebau	opencast mining	wydobycie odkrywkowe • górnictwo odkrywkowe	LAB
-b2:1720	B2	Tagegeld	a daily allowance	dieta	DE
+b2:1720	B2	Tagegeld	a daily allowance	dieta (w podróży służbowej)	LAB
 b2:1721	B2	Tagelohn	a daily wage	dniówka	DE
 b2:1722	B2	Tagelöhner	a day labourer	dniówkarz • wyrobnik	DE
 b2:1723	B2	tagen	be in session	obradować	DE
@@ -7417,7 +7417,7 @@ b2:1915	B2	verkörpern	embody	uosabiać • ucieleśniać	DE
 b2:1917	B2	verkümmern	wither	więdnąć • usychać • marnieć	LAB
 b2:1918	B2	verkünden	proclaim	ogłosić • obwieścić	DE
 b2:1919	B2	verleumden	slander	oczerniać • zniesławiać	DE
-b2:1920	B2	vermehren	increase • propagate	zwiększać • pomnażać	DE
+b2:1920	B2	vermehren	increase • propagate	zwiększać • rozmnażać (rośliny)	LAB
 b2:1921	B2	sich vermehren	multiply • breed	rozmnażać się • mnożyć się	DE
 b2:1922	B2	vermessen	survey	zmierzyć (teren) • wymierzyć	LAB
 b2:1923	B2	vermindern	lessen	zmniejszyć • obniżyć	DE
@@ -7436,7 +7436,7 @@ b2:1936	B2	versiegeln	seal	zapieczętować • opieczętować	DE
 b2:1938	B2	versöhnen	reconcile	pogodzić • pojednać	DE
 b2:1939	B2	sich versöhnen	be reconciled	pogodzić się • pojednać się	DE
 b2:1940	B2	verspielen	gamble away	przegrać (w grach hazardowych)	LAB
-b2:1943	B2	verstauchen	sprain	skręcić	DE
+b2:1943	B2	verstauchen	sprain	skręcić (np. kostkę)	LAB
 b2:1944	B2	versteigern	auction	sprzedać na licytacji • zlicytować	DE
 b2:1946	B2	Verstorbene	deceased	zmarły • nieboszczyk	DE
 b2:1947	B2	Versuchung	a temptation	pokusa	DE
@@ -7814,7 +7814,7 @@ b2:2416	B2	sicherstellen	ensure	zapewniać	DE
 b2:2417	B2	tragisch	tragic	tragiczny	DE
 b2:2418	B2	Folter	torture	tortury	DE
 b2:2419	B2	Pfeil	an arrow	strzała	DE
-b2:2420	B2	hinweg	over	ponad	DE
+b2:2420	B2	hinweg	over	na drugą stronę • ponad	LAB
 b2:2423	B2	ausbrechen	break out	uciekać (z więzienia) • wybuchać (o wojnie, pożarze)	LAB
 b2:2424	B2	ausnutzen	take advantage of	wykorzystywać	DE
 b2:2425	B2	Abdruck	an imprint	odcisk	DE
@@ -8128,7 +8128,7 @@ b2:2804	B2	Nickerchen	a nap	drzemka	DE
 b2:2805	B2	hierbei	in doing so	przy tym	DE
 b2:2806	B2	rummachen	snog	obściskiwać się	DE
 b2:2807	B2	bluffen	bluff	blefować	DE
-b2:2808	B2	hiervon	of this	z tego	DE
+b2:2808	B2	hiervon	of this	tego • o tym	LAB
 b2:2809	B2	einbauen	build in	wbudowywać	DE
 b2:2810	B2	Angreifer	an attacker	napastnik	DE
 b2:2811	B2	Archiv	an archive	archiwum	DE
@@ -8199,11 +8199,11 @@ c1:14	C1	allerseits	from all sides	ze wszystkich stron	DE
 c1:15	C1	anderweitig	elsewhere	gdzie indziej	LAB
 c1:16	C1	Abrüstungsabkommen	a disarmament treaty	traktat rozbrojeniowy	DE
 c1:17	C1	Abrüstungsverhandlungen	disarmament talks	rozmowy rozbrojeniowe	DE
-c1:19	C1	Abart	a deviation • an aberration	odmiana • odchylenie	DE
+c1:19	C1	Abart	a deviation • an aberration	odchylenie • aberracja	LAB
 c1:20	C1	abstumpfen	dull • desensitise	stępić • znieczulić	DE
 c1:21	C1	Abtreibung	an abortion	aborcja	DE
 c1:22	C1	Affekt	an emotional outburst	wybuch emocji • wzburzenie	LAB
-c1:23	C1	ächten	ostracise	wykluczyć • potępić	DE
+c1:23	C1	ächten	ostracise	wykluczyć • poddać ostracyzmowi	LAB
 c1:24	C1	Flottenstützpunkt	a naval base	baza marynarki wojennej • baza morska	LAB
 c1:25	C1	Flugwetter	flying weather	warunki lotne	DE
 c1:26	C1	Frachtbrief	a consignment note	list przewozowy	DE
@@ -8350,7 +8350,7 @@ c1:202	C1	Aufenthaltsdauer	length of stay	czas pobytu • długość pobytu	DE
 c1:203	C1	augenscheinlich	evidently	najwyraźniej • widocznie	DE
 c1:204	C1	Güteraustausch	an exchange of goods	wymiana towarowa	DE
 c1:206	C1	Basisforschung	basic research	badania podstawowe	DE
-c1:207	C1	beachtenswert	noteworthy	godny uwagi • znaczny	DE
+c1:207	C1	beachtenswert	noteworthy	godny uwagi	LAB
 c1:208	C1	beanspruchen	demand • claim	żądać • rościć sobie prawo	LAB
 c1:210	C1	bedingungslos	unconditional • unreserved	bezwarunkowy • bez zastrzeżeń	DE
 c1:211	C1	Befangenheit	self-consciousness	skrępowanie • zakłopotanie	DE
@@ -8639,7 +8639,7 @@ c1:518	C1	vernachlässigen	neglect	zaniedbywać	DE
 c1:519	C1	verpflichten	oblige	zobowiązywać	DE
 c1:520	C1	sich verpflichten	undertake	zobowiązać się	DE
 c1:521	C1	sich verschließen	withdraw	zamykać się w sobie • odgradzać się	DE
-c1:522	C1	verschlossen	locked • reserved	zamknięty • skryty	DE
+c1:522	C1	verschlossen	locked • reserved	zamknięty na klucz • skryty	LAB
 c1:523	C1	verschlüsseln	encrypt	szyfrować • kodować	DE
 c1:525	C1	verschweigen	withhold	przemilczeć • zataić	DE
 c1:527	C1	Versuchsanlage	a test facility	instalacja doświadczalna	DE
@@ -8786,7 +8786,7 @@ c2:119	C2	Fallschirmspringen	parachuting	skoki spadochronowe	DE
 c2:120	C2	Friedensbedingungen	peace terms	warunki pokoju	DE
 c2:121	C2	Friedensverhandlungen	peace talks	rokowania pokojowe • negocjacje pokojowe	DE
 c2:122	C2	Führereigenschaften	leadership qualities	cechy przywódcze	DE
-c2:123	C2	Führerpersönlichkeit	a natural leader	osobowość przywódcza	DE
+c2:123	C2	Führerpersönlichkeit	a natural leader	urodzony przywódca	LAB
 c2:124	C2	Fußballweltmeisterschaft	a football World Cup	mistrzostwa świata w piłce nożnej	DE
 c2:125	C2	Geburtenkontrolle	birth control	kontrola urodzeń	DE
 c2:126	C2	Gedächtnisschwäche	a poor memory	słaba pamięć	DE

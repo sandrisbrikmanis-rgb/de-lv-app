@@ -18,6 +18,7 @@ a1:154	artigo indefinido (um, uma)	N	skaitlis „viens” te neder; W
 a1:169	algo • alguma coisa	N	„um pouco” ir vācu etwas, ne something; Biblioteka
 a1:172	ir (num veículo) • conduzir	R	go • drive: jāsedz abi; Biblioteka
 a1:184	gorduroso • gordo (alimento)	P	par ēdienu, ne par cilvēku; W: gorduroso
+a1:205	cedo • precoce	2S	ŠAUBA: early te ir īpašības vārds, „cedo” ir tikai apstākļa vārds (paliek, jo biežākais), „precoce” sedz īpašības vārdu; Biblioteka: precoce = early
 a1:219	inteiro • completamente • bastante	R	trūka quite = diezgan; Biblioteka: quite = bastante
 a1:225	gostar de	P	like: teikuma priekšmets ir cilvēks, agradar ir otrādi; Biblioteka: gostar
 a1:230	suficientemente • bastante	F	vajag apstākļa vārdu; Biblioteka: enough (sufficiently)
@@ -56,8 +57,10 @@ a2:82	raiva • ira	P	„irritação” ir vājāka par anger; Biblioteka
 a2:106	estrutura • criação	R	trūka creation; Biblioteka
 a2:112	interpretar • explicar	P	interpret, ne vienkārši saprast; Biblioteka, DUBL
 a2:116	nascer (o sol) • abrir-se	R	trūka rise; Biblioteka: nascer = to rise
+a2:117	atrasar • deter	2S	secība: delay pirmā nozīme ir atrasar, „deter” = aizturēt, apturēt; Biblioteka: atrasar = to delay
 a2:118	levantar • guardar	P	„anular” neder; lift = levantar; Biblioteka
 a2:120	alcançar • recuperar o atraso	P	catch up; Biblioteka
+a2:129	marcha • desfile	2S	trūkst tiešā vārda marcha; Biblioteka: marcha = march (political rally or parade)
 a2:132	gravação • admissão	N	„fotografia” neder; secība kā angliski; Biblioteka
 a2:139	chamar em voz alta • abrir (dados)	N	„apelar” neder; Biblioteka
 a2:146	atribuir • aplicar	P	assign a task = atribuir; Biblioteka
@@ -78,7 +81,9 @@ a2:336	pimento • colorau	R	trūka paprika (garšviela); Biblioteka, W
 a2:344	direto	N	„diretamente” ir apstākļa vārds; Biblioteka
 a2:363	escuro	N	„obscuro” = neskaidrs; W
 a2:368	enviar um e-mail	P	bija „nosūtīt pa e-pastu”; kā b1:3555
+a2:372	outro tanto	2S	ŠAUBA: „tanto quanto” = as much as (prasa turpinājumu); just as much bez salīdzinājuma = outro tanto; Biblioteka: tanto quanto = as much as; „outro tanto” vārdnīcā nav atrasts
 a2:374	tanto faz • é indiferente	F	izteiciens, nevis īpašības vārds
+a2:378	na verdade • na realidade	2S	„afinal” = after all (galu galā), ne actually; Biblioteka: afinal = after all
 a2:385	compras	N	shopping = iepirkšanās (darbība), nevis viens pirkums; „compra” ir a2:778; meklet
 a2:389	embrulhar • envolver	P	„fazer as malas” (rakstīts „malas”) = kravāt koferus, nav wrap; meklet, DUBL
 a2:417	rés do chão	F	AO90: bez defisēm; meklet, NOTEIKUMI
@@ -113,7 +118,7 @@ a2:763	partir-se • quebrar • avariar	A	trūka break = salūzt, saplīst; mek
 a2:766	cartão	N	„mapa” = map (a2:859), NOZĪME: not map; meklet
 a2:768	batatas fritas de pacote	P!	„batatas fritas” ir arī frī kartupeļi (meklet: French fries); precizējums nav vārdnīcā
 a2:782	mal • quase não	P	„quase nada” = gandrīz nekas; hardly = quase não; meklet --no en
-a2:804	caixote • engradado	P	crate; bija vienāds ar a2:775 box; meklet
+a2:804	caixote • grade	2S	„engradado” vairāk brazīliešu lietojums, Portugālē dzērienu kaste = „grade (de cerveja)”; meklet dod engradado = crate, bet „grade” šajā nozīmē nav, tāpēc tikai šaubas
 a2:820	mordiscar • petiscar	P	nibble; „roer” = grauzt; meklet
 a2:837	de graça • gratuitamente	P	apstākļa vārds; „gratuito” ir īpašības vārds
 a2:848	bala • esfera	N	bullet = bala, sphere = esfera; „bola” = bumba; secība kā angļu ierakstā
@@ -129,12 +134,14 @@ a2:953	mobília • móveis	P	furniture = mēbeles kopā; „móvel” = viena m
 a2:959	mensal	N	īpašības vārds; „mensalmente” ir apstākļa vārds; meklet
 a2:970	amostra	N	„padrão” = raksts, pattern; meklet
 a2:981	mensagem	N	„notícia” = news; meklet
+a2:989	próximo	2S	near šeit īpašības vārds; „perto” ir apstākļa vārds; meklet: perto = adv
 a2:994	género alimentício • alimento	F!	vienskaitlis (a foodstuff); alimento: meklet --no en
 a2:995	ou seja • a saber	P	„é que” = jo, tāpēc ka (vācu nämlich), nav namely; meklet
 a2:1035	salamandra • fogão de aquecimento	P!	sildkrāsns; „forno” = cepeškrāsns (a2:183 oven); meklet salamandra šajā nozīmē nav
 a2:1056	lugar de estacionamento • parque de estacionamento	R	secība kā angļu ierakstā: parking space • car park
 a2:1068	cartão de cidadão • bilhete de identidade	A	mūsdienu Portugāles personas apliecība; meklet
 a2:1091	placa • laje	R	slab = laje; „chapa” = tikai plate; meklet
+a2:1116	queijo quark	2S	ŠAUBA izlemta: „requeijão” ir ricotta/cottage cheese (cits produkts); siera nozīmē vārdnīcā „quark”, „queijo” to nošķir no daļiņas; meklet, vārdkopa pati vārdnīcā nav pārbaudīta
 a2:1129	espaço • lugar	P	„sala” = istaba/zāle, nav space; W, LV
 a2:1137	regular • regularmente	R	trūka īpašības vārda; W
 a2:1144	puro	N	pure = nesajaukts; „limpo” = clean
@@ -168,11 +175,13 @@ a2:1490	em vão	N	„de graça” = bez maksas; meklet
 a2:1500	aula	N	„ensino” = mācīšana, izglītība, nav a lesson
 a2:1522	diversos • diferentes	F	various lieto ar daudzskaitli; „vário” vienskaitlī nedabiski; meklet
 a2:1527	quarta parte • quarto	A	viens „quarto” saprotams kā istaba (a2:1715 bedroom)
+a2:1533	por (passar por algo) • terminado	2S	ŠAUBA izlemta: „de passagem” = garāmejot, caurbraucot, nevis garām; virziena nozīmē vārdnīcā „por (aqui)”; „terminado” (over) paliek; meklet --no en
 a2:1538	fim da manhã	P!	a late morning; bija vienāds ar a1:418 morning; vārdkopa vārdnīcā nav
 a2:1548	carruagem (de comboio)	P	dzelzceļa pasažieru vagons; „carro” = automašīna; meklet --no en: railroad car = carruagem
 a2:1551	enquanto	N	saiklis; „durante” ir prievārds (during)
 a2:1555	mercadorias • artigos	F	goods ir daudzskaitlis; meklet
 a2:1559	roupa para lavar • roupa lavada	P!	„roupa interior” = apakšveļa; meklet: laundry = roupa suja; vārdkopas nav atrastas
+a2:1571	pouco cozido (ovo quente)	2S	„pouco cozido” viens pats nozīmē tikai „nepietiekami vārīts”; mīksti vārīta ola = ovo quente; meklet „ovo quente” = soft-boiled egg
 a2:1577	publicidade	N	anúncio = viens sludinājums, te nozare; NOZĪME
 a2:1610	pela última vez	N	por fim = beidzot, te pēdējoreiz; LV
 a2:1612	engordar • aumentar de peso	P	aumentar viens pats = palielināt; meklet
@@ -275,7 +284,7 @@ b1:795	declaração	N	explicação = paskaidrojums (vācu Erklärung)
 b1:823	fornecer • dar	P	conceder = piešķirt; te sniegt informāciju; meklet
 b1:824	produção • rendimento	P	lucro = peļņa; te raža, ienesīgums; meklet
 b1:831	ampliar • expandir-se	A	arī nepārejošs; DUBL, meklet
-b1:840	bastantes • vários	P	alguns = daži; te diezgan daudz; meklet
+b1:839	bastantes • vários	2D	samainīts ar b1:840: tur ielikta šīs rindas glosa un labojuma iemesls (quite a few = diezgan daudz); meklet bastante = quite a few
 b1:841	possivelmente • eventualmente	F	possível ir īpašības vārds; meklet
 b1:850	a mais • à parte	N!	especial = īpašs; te papildus; „a mais” bibliotēkā nav
 b1:883	falésia • penhasco	P	rocha = klintsakmens; meklet en cliff
@@ -288,6 +297,7 @@ b1:959	atempado • oportuno	P	antecipado = pirms laika; te savlaicīgs; W
 b1:961	líder • guia	R	a guide trūka; meklet
 b1:962	liderança • direção	P	gestão = pārvaldība; meklet
 b1:973	dom • talento • presente	A	dāvanas nozīme trūka; NOZĪME, meklet
+b1:978	de dia inteiro	2S	„a tempo inteiro” = pilna laika (full-time), nevis visu dienu ilgs; NOZĪME, vārdnīcā frāzes nav
 b1:1002	ligado • preso • encadernado	A	iesiets (grāmata) trūka; NOZĪME, meklet
 b1:1006	irrefletido • desatencioso	P	distraído = izklaidīgs; te neapdomīgs; meklet
 b1:1007	multidão • aglomeração	P	aperto = drūzmēšanās, spiešana; te cilvēki; meklet
@@ -328,6 +338,7 @@ b1:1373	sincero • afetuoso	P	íntimo = intīms; heartfelt → sincero, meklet 
 b1:1377	nessa medida • até esse ponto	N!	na medida em que ir saiklis; vārdkopa nav meklet
 b1:1379	suplicante	P	lūdzošs, ne neatlaidīgs; meklet PT
 b1:1382	em bom estado de funcionamento • em condições	P!	intacto = neskarts; DUBL daļēji, vārdkopa nav meklet
+b1:1422	uivar	2S	ganir = smilkstēt, kaukstēt (no vācu jaulen); howl = ilgi gaudot, tas ir tikai uivar; bez vārdnīcas pārbaudes
 b1:1434	solteiro	P	solteirão = vecpuisis, noniecinošs; meklet PT
 b1:1436	advogado • jurista	A	lawyer galvenā nozīme; DUBL, meklet PT
 b1:1450	impiedoso • frio	P	bez žēluma, ne bezkaislīgs; meklet PT
@@ -346,6 +357,7 @@ b1:1587	controlo • verificação	R	trūka „check”; meklet PT
 b1:1593	cultura física	P!	educação física = sporta stunda; vārdkopa nav meklet
 b1:1597	cosméticos • cosmética	P	cosmetics = kosmētikas līdzekļi; meklet PT
 b1:1605	saboroso	P	tasty = garšīgs, delicioso ir stiprāks; meklet PT
+b1:1608	tráfego rodoviário • trânsito automóvel	2S	transporte rodoviário = autotransports, pārvadājumi; traffic = satiksme; meklet PT (tráfego, trânsito), vārdkopa nav meklēta atsevišķi
 b1:1612	cantar (o galo)	P	bez precizējuma pārprotams; LV tāpat
 b1:1616	caixa de seguro de doença	P!	kase, ne pati apdrošināšana; vārdkopa nav meklet
 b1:1619	arranhar • raspar • coçar	A	trūka „kasīt”; meklet PT
@@ -372,6 +384,7 @@ b1:1870	feira comercial	P!	nozares izstāde, ne tirdziņš (b1:1416); vārdkopa 
 b1:1889	do meio • médio	A	middle = arī vidū esošs; a2:948
 b1:1890	intimidação • bullying • assédio moral	P	ne tikai darbā; meklet PT
 b1:1893	modelo (de moda) • manequim	P	jāatšķir no a2:955; meklet PT
+b1:1940	depois de • depois que	2S	angļu vārds šeit ir saiklis; „depois de” ir prievārda savienojums (ar nenoteiksmi), saiklis ir „depois que”; gramatika, meklet PT vārdkopu nedod
 b1:1942	procura	N	pedido de informação = uzziņa, no vācu; meklet PT
 b1:1953	nova geração • geração mais nova	N	descendência = pēcnācēji; gramatika
 b1:1960	anestesia	P	anaesthesia nav tikai vispārējā; meklet PT
@@ -476,6 +489,7 @@ b1:2787	riscar	N	eliminar = likvidēt; domāts pārvilkt tekstam svītru
 b1:2801	corrente elétrica	N	rio caudaloso = liela upe (Strom); W corrente elétrica
 b1:2807	degrau	N	nível = līmenis (Stufe); domāts kāpņu pakāpiens
 b1:2814	tempestuoso	N	impetuoso = straujš, dedzīgs (stürmisch); domāts laiks
+b1:2821	Polo Sul	2S	Zemes Dienvidpols ir īpašvārds ar lielajiem burtiem; mazie burti = jebkura debess ķermeņa pols; meklet PT: Polo Sul (southernmost point on Earth)
 b1:2825	simpatia • agrado	A	DUBL agrado; liking = patika pret kādu
 b1:2834	compasso	N	ritmo = ritms (Takt); bar = takts
 b1:2866	lago pequeno • charco	P	lago = ezers, lagoa = lagūna, ezers; pond = dīķis; meklet: charco (pool)
@@ -539,6 +553,7 @@ b1:3370	bateria recarregável	P	trūka „rechargeable”; meklet: recarregável
 b1:3374	repartição pública • organismo público	P!	domāta valsts iestāde, ne jebkura nodaļa
 b1:3377	usar • vestir	A	vestir galvenokārt = ģērbt; W usar (have on clothes)
 b1:3385	reivindicação • direito	P	direito viens pats = tiesības, likums; W reivindicação (claim)
+b1:3395	à parte • separadamente	2S	ŠAUBA izlemta: vajag apstākļa vārdu, separados ir īpašības vārds daudzskaitlī; meklet PT: à parte (apart; separately), separadamente (separately)
 b1:3407	por fora • do lado de fora	P	fora = ārā, prom; on the outside = ārpusē
 b1:3416	justificação • fundamentação	A	trūka parastā vārda; meklet: justificação
 b1:3422	cuidar de • tomar conta de	P	acompanhar = pavadīt (betreuen); meklet en look after: cuidar
@@ -552,6 +567,7 @@ b1:3485	a pagar • exigível	P!	vencido = nokavēts vai beidzies termiņš; due
 b1:3500	gráficos	F	graphics ir daudzskaitlis; gráfico = diagramma
 b1:3503	zelador • porteiro	P	porteiro = durvju sargs; meklet: zelador (caretaker, janitor)
 b1:3508	chamar a atenção para • assinalar	P!	indicar = norādīt vispār; NOZĪME: vērst uzmanību uz faktu
+b1:3522	todas as vezes • de cada vez	2S	„cada vez” viens pats parasti = arvien (cada vez mais); meklet PT: cada vez (increasingly); ieteiktais variants nav vārdnīcā (tikai rakstība), pēc valodas izjūtas
 b1:3531	bar • taberna	P	tasca = vienkārša ēstuve ar vīnu; meklet en pub: bar, taberna
 b1:3554	aviso • lembrete	P	aviso de pagamento par šauru (Mahnung); meklet: lembrete (reminder)
 b1:3584	no outro dia • há dias	P	recentemente = nesen vispār (recently); meklet en the other day: no outro dia
@@ -616,6 +632,7 @@ b2:172	reafirmar	P	vajag „vēlreiz apstiprināt”; meklet
 b2:182	expor à luz (película)	P	iluminar = apgaismot; atšķirt no b2:105; meklet película
 b2:196	nomear	N	chamar neder
 b2:211	existências • inventário	N	composição neder; „existências” (preču krājums) jau bija glosā
+b2:216	irradiar	2S	„iluminar” = apgaismot, neder nozīmei „apstarot ar stariem”; meklet PT iluminar, irradiar
 b2:217	contestar	N	custear neder; meklet
 b2:219	dedicar-se a • participar em	P	trūkst prievārda; „engage in”
 b2:234	candidatura (a emprego)	N	requerimento = iesniegums; meklet candidatura = application
@@ -693,6 +710,7 @@ b2:853	dirigente • funcionário	P	ativista neder; meklet funcionário = offici
 b2:855	cuidado • assistência	N	tutela = aizbildniecība
 b2:862	procurado • com muita procura	P	corrente, usual = parasts; meklet procura = demand
 b2:873	espécie	N	género = ģints; meklet
+b2:877	abafado • atenuado • cozido a vapor	2S	„estufado” = sautēts (braised), nevis tvaicēts; steamed = cozido a vapor, kā b2:344 „cozer a vapor”; meklet PT estufado, vapor
 b2:880	comemorar • recordar	N	tencionar neder
 b2:892	contra-argumento	P	réplica = atbilde; meklet
 b2:893	contraste • oposto	N	contradição = pretruna
@@ -745,6 +763,7 @@ b2:1201	cancro • lagostim	R	trūka dzīvnieka; en crayfish = lagostim
 b2:1204	leigo • não especialista	P	„amador” = amatieris
 b2:1207	pista (de aeroporto) • pista de descolagem e aterragem	P	ne tikai nosēšanās; en runway = pista
 b2:1210	compatriota	N	„conterrâneo” biežāk = novadnieks
+b2:1212	promontório • língua de terra	2S	headland = augsts zemes izcilnis jūrā; „língua de terra” ir tikai zema, šaura strēle; meklet promontório = headland
 b2:1219	malha caída (em meias)	P!	jāprecizē, ka runa par zeķēm
 b2:1234	doença crónica	N	„sofrimento” = ciešanas
 b2:1235	tolerável • razoável	N	„razoavelmente” ir apstākļa vārds
@@ -756,6 +775,7 @@ b2:1258	slogan • lema	P	„senha” = parole; en slogan = slogan
 b2:1276	corte da relva • ceifa	P!	zāles pļaušana, ne tikai labības
 b2:1278	banquete • festim	N	„refeição” = maltīte; festim meklet
 b2:1284	marinha (de guerra) • marinha (pintura)	R	jāredz abas nozīmes
+b2:1294	artigos de produção em série	2S	angliski „goods” ir daudzskaitlis, glosa ir vienskaitlī (sal. b2:1194 bens de consumo); valodas izjūta, vārdnīcā nav pārbaudīts
 b2:1297	sessão da manhã • espetáculo matinal	P	„matiné” portugāliski ir pēcpusdienas izrāde; matinal meklet
 b2:1309	cinta • corpete	R	girdle = cinta; en bodice = corpete
 b2:1319	menor	N	„menos” ir apstākļa vārds
@@ -769,6 +789,7 @@ b2:1363	anestesia regional	P!	regional anaesthetic, nevis „daļēja”
 b2:1379	declínio • decadência	N	„ocaso” = saulriets
 b2:1381	precipitação	N	„sedimento” = nogulsnes; en precipitation = precipitação
 b2:1388	autodefesa • legítima defesa	A	DUBL autodefesa
+b2:1402	poço de petróleo • furo de petróleo	2S	oil well parastais vārds ir „poço de petróleo”; meklet oil well = poço de petróleo; „perfuração” vairāk ir urbšana kā darbība
 b2:1405	derrame de petróleo • maré negra	P!	maré negra ir tikai jūrā; derrame meklet
 b2:1417	localizar com precisão • determinar	P	pinpoint = precīzi noteikt
 b2:1434	padre católico • padre (forma de tratamento)	R	trūka uzrunas; „frade” = mūks
@@ -797,6 +818,7 @@ b2:1575	ferrolho • candongueiro	P!	„corrediça” lieka; „especulador” n
 b2:1592	doloroso • triste	R	trūka „sad”
 b2:1599	andar a passos largos • caminhar com passos largos	P	stride = lieliem soļiem; en stride = andar com passos largos
 b2:1602	brusco • ríspido	N	„íngreme”, „escarpado” = stāvs; ríspido meklet
+b2:1604	declaração de dívida • livrança	2S	IOU = privāta parādzīme; „título de dívida” parasti ir parāda vērtspapīrs (obligācija); meklet apstiprina tikai livrança = promissory note, „declaração de dívida” vārdnīcā nav
 b2:1611	entusiasmar-se • falar com entusiasmo	N	„sonhar” = sapņot
 b2:1619	pesado • desajeitado	R	trūka „clumsy”; en clumsy = desajeitado
 b2:1629	autoestima • amor-próprio	P	„autoconfiança” = self-confidence; en self-esteem
@@ -811,6 +833,7 @@ b2:1702	trânsito da hora de ponta	P	bija „sastrēgumstunda”
 b2:1704	encalhar	N	„naufragar” = nogrimt; en run aground = encalhar
 b2:1714	propinas	F	angliski daudzskaitlis; mācību maksa parasti „propinas”
 b2:1743	trânsito (de mercadorias, pessoas)	P	„trânsito” viens pats = satiksme
+b2:1744	crossdresser	2S	meklet: „travesti” = cross-dresser, bet ar atzīmi „offensive”, bez tam Brazīlijā arī transpersonu identitāte; NOZĪME prasa neitrālu vārdu; „crossdresser” vārdnīcā nav pārbaudīts
 b2:1748	sincero • de coração aberto	P!	„ingénuo” = naivs
 b2:1765	transferir • declarar culpado	R	trūka „convict”; declarar, culpado meklet
 b2:1771	reencaminhar	P	pārsūtīt tālāk; en forward = reencaminhar
@@ -822,6 +845,7 @@ b2:1790	arredores • imediações	N	„raio” = rādiuss
 b2:1791	orbitar • girar à volta de	P	„rodear” = ielenkt; en orbit = orbitar
 b2:1796	parafrasear • reescrever	P	„descrever” = aprakstīt; en rewrite = reescrever
 b2:1801	incómodo • complicado • prolixo	R	trūka „long-winded”; en long-winded = prolixo
+b2:1816	imprevisível	2D	„incalculável” = neaprēķināmi liels vai neizrēķināms (meklet incalculable), kalks no vācu unberechenbar; unpredictable = imprevisível
 b2:1825	travessura • traquinice	N	„disparate” = muļķības
 b2:1827	ímpar	N	„torto” = līks
 b2:1836	pôr do sol • ruína • queda	P	„ocaso” grāmatisks; en sunset = pôr do sol
@@ -835,7 +859,9 @@ b2:1876	diluir • tornar menos espesso	P	„adelgaçar” = padarīt tievāku; 
 b2:1877	venerar • honrar	N	„oferecer” = dāvināt
 b2:1878	unificar • unir	P	„reunir” = savākt; en unify = unificar
 b2:1880	associação • unificação	R	trūka „unification”; meklet
+b2:1886	ordenar • determinar • dispor de	2S	„have at your disposal” = „dispor de”; bez „de” dispor = izkārtot, noteikt
 b2:1900	precaver-se contra • prevenir	P	guard against = sargāties no; en beware = precaver-se
+b2:1903	aluguer	2D	„empréstimo” = aizdevums (meklet loan), no vācu Verleih; hire, rental = aluguer
 b2:1904	legado • herança	N	„testamento” ir dokuments
 b2:1906	fortuna • capacidade	R	trūka „ability”
 b2:1910	estrofe • verso	P	dziesmas vai dzejoļa pants; „verso” = arī rinda; en stanza = estrofe
@@ -853,6 +879,7 @@ b2:1967	pagar direitos aduaneiros sobre	P	„desalfandegar” = atmuitot
 b2:1980	todos presentes	P	„completo” = pilnīgs
 b2:1990	conhecimentos prévios	N	„formação prévia” = iepriekšēja izglītība
 b2:1995	antes do prazo • antecipadamente	F	„antecipado” ir īpašības vārds
+b2:2002	prelúdio • prólogo	2D	„preliminares” kā lietvārds = seksuālā priekšspēle (meklet foreplay), no vācu Vorspiel; angļu prelude to nenozīmē
 b2:2006	interpretar • recitar	N	„expor” = izklāstīt
 b2:2026	aterro • talude	P	„muralha” = mūris; en bank (embankment) = talude
 b2:2028	balançar • oscilar • vacilar	P	„cambalear” = streipuļot; balançar = sway
@@ -902,6 +929,7 @@ b2:2425	marca • impressão	P	„impressão” vien = iespaids, druka; meklet.p
 b2:2432	extraditar	P	izdot noziedznieku; „entregar” = atdot, nodot; meklet.py extraditar
 b2:2434	vista • visão	P	ieraudzītais skats; „visão” vien = redze; meklet.py --no en sight (something seen: vista)
 b2:2440	suavemente • com cuidado	P	„devagar” = lēnām; meklet.py suavemente
+b2:2448	timing • momento oportuno	2S	ŠAUBA izlemta: „timing” portugāliski lieto, bet kā glosa tas tikai atkārto angļu vārdu; otrs variants paskaidro; meklet.py timing (ir), vārdkopa vārdnīcā nav pārbaudīta
 b2:2453	bebida	P	„poção” = burvju dzira, mikstūra; meklet.py --no en beverage
 b2:2463	chegar de carro	P!	„parar à frente” = apstāties priekšā; vārdkopa jāpārbauda
 b2:2470	em última análise • no fim de contas	P	„afinal de contas” = galu galā, tomēr (after all); meklet.py em última análise, --no en ultimately (no fim das contas)
@@ -920,6 +948,7 @@ b2:2559	matar à facada	P!	„apunhalar” = sadurt, ne obligāti nāvējoši; v
 b2:2564	noutra altura • noutra ocasião	P!	„outra vez” = atkal; te citreiz; vārdkopas jāpārbauda
 b2:2568	inconcebível • inimaginável	P	„inacreditável” = neticams; meklet.py
 b2:2597	devorar • enfardar (coloquial)	P	rīt, tiesāt, ne vienkārši ēst; meklet.py devorar, enfardar (Portugāle, sarunv.)
+b2:2600	repreender • censurar	2S	„censurar” vien viegli saprot kā „cenzēt”; reproach = repreender; meklet.py --no en reproach
 b2:2630	manter-se unido	F	nenoteiksme vienskaitlī ar daudzskaitļa īpašības vārdu nesaskan
 b2:2631	recuar • dar um passo atrás	P	„afastar-se” = attālināties; meklet.py recuar
 b2:2643	ser bom para • servir para	P	trūka „kam”; meklet.py servir (to be good enough, to be for)
@@ -945,6 +974,7 @@ b2:2804	soneca • sesta	P	„sesta” = pēcpusdienas miegs; meklet.py --no en 
 b2:2805	ao fazê-lo • ao fazer isso	P	„neste caso” = šajā gadījumā; te „to darot”
 b2:2809	embutir • incorporar	P	iebūvēt; „instalar” par vispārīgu; meklet.py embutir, incorporar
 b2:2829	pagar (comida ou bebida a alguém)	P	„pagar” vien = maksāt
+b2:2831	pelo bem de • por amor de	2S	„por amor de” vien saprot kā „aiz mīlestības uz”; meklet.py --no en for the sake of (pelo bem de)
 b2:2835	feitiçaria • bruxaria	P	„magia” = maģija; meklet.py --no en sorcery (feitiçaria)
 b2:2837	aparecer • passar por (casa de alguém)	P	„passar por” vien = iet garām; meklet.py --no en drop in (aparecer)
 b2:2846	motorista particular	P!	„motorista” = jebkurš šoferis; vārdkopa jāpārbauda
@@ -984,6 +1014,7 @@ c1:277	respeitável • honrado	N	„honroso” = godpilns (par lietu); svarīg�
 c1:282	depósito • anexo	N	„entrada” = ieeja, pirmā iemaksa
 c1:312	artigo de pirotecnia • foguete	P!	ne tikai raķete; meklet.py pirotecnia; vārdkopa jāpārbauda
 c1:315	curso de formação contínua	F	angļu vārds vienskaitlī
+c1:336	com doença mental	2S	ŠAUBA izlemta: neitrālāk un saskan ar c1:337, c1:406 („com deficiência …”); „doente mental” nav kļūda; vārdkopa vārdnīcā nav pārbaudīta
 c1:337	com deficiência intelectual	X!	„débil mental” aizskarošs; vārdkopa jāpārbauda
 c1:359	exercício financeiro • ano fiscal	P!	„exercício” vien = vingrinājums; ano fiscal apstiprināts, exercício financeiro jāpārbauda
 c1:361	código (de leis)	P	„código” vien = kods

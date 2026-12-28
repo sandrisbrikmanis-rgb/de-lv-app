@@ -194,7 +194,7 @@ a1:201	A1	Freund	a friend	amigo	DE
 a1:202	A1	Freundin	a friend • a girlfriend	amiga • namorada	DE
 a1:203	A1	freundlich	friendly • kind	amável • simpático	DE
 a1:204	A1	frisch	fresh	fresco	DE
-a1:205	A1	früh	early	cedo	DE
+a1:205	A1	früh	early	cedo • precoce	LAB
 a1:206	A1	Frühling	a spring	primavera	DE
 a1:207	A1	Frühstück	a breakfast	pequeno-almoço	DE
 a1:208	A1	frühstücken	have breakfast	tomar o pequeno-almoço	DE
@@ -859,7 +859,7 @@ a2:113	A2	auffordern	call on	convidar • solicitar	DE
 a2:114	A2	Aufgabe	a task	tarefa	DE
 a2:115	A2	aufgeben	give up	desistir	DE
 a2:116	A2	aufgehen	rise • open	nascer (o sol) • abrir-se	LAB
-a2:117	A2	aufhalten	delay	deter • atrasar	DE
+a2:117	A2	aufhalten	delay	atrasar • deter	LAB
 a2:118	A2	aufheben	lift • keep	levantar • guardar	LAB
 a2:119	A2	aufheitern	cheer up	animar • alegrar	DE
 a2:120	A2	aufholen	catch up	alcançar • recuperar o atraso	LAB
@@ -870,7 +870,7 @@ a2:125	A2	aufkommen	arise	surgir	DE
 a2:126	A2	aufladen	charge	carregar	DE
 a2:127	A2	Auflage	circulation	tiragem	DE
 a2:128	A2	auflösen	dissolve	dissolver	DE
-a2:129	A2	Aufmarsch	a march	desfile • manifestação	DE
+a2:129	A2	Aufmarsch	a march	marcha • desfile	LAB
 a2:130	A2	aufmerksam	attentive	atento	DE
 a2:131	A2	aufmuntern	encourage	animar • encorajar	DE
 a2:132	A2	Aufnahme	a recording • an admission	gravação • admissão	LAB
@@ -1099,13 +1099,13 @@ a2:368	A2	e-mailen	send an email	enviar um e-mail	LAB
 a2:369	A2	eben	just now	agora mesmo • há pouco	DE
 a2:370	A2	ebenfalls	as well	também • igualmente	DE
 a2:371	A2	ebenso	likewise	igualmente • da mesma forma	DE
-a2:372	A2	ebenso viel	just as much	tanto quanto	DE
+a2:372	A2	ebenso viel	just as much	outro tanto	LAB
 a2:373	A2	echt	real • genuine	verdadeiro • autêntico	DE
 a2:374	A2	egal	it doesn't matter	tanto faz • é indiferente	LAB
 a2:375	A2	Ehe	a marriage	casamento • matrimónio	DE
 a2:376	A2	Ehepaar	a married couple	casal	DE
 a2:377	A2	ehrlich	honest	honesto • sincero	DE
-a2:378	A2	eigentlich	actually	na verdade • afinal	DE
+a2:378	A2	eigentlich	actually	na verdade • na realidade	LAB
 a2:379	A2	Eile	hurry	pressa	DE
 a2:380	A2	Eimer	a bucket	balde	DE
 a2:381	A2	einander	each other	um ao outro • mutuamente	DE
@@ -1505,7 +1505,7 @@ a2:800	A2	Kiosk	a kiosk	quiosque	DE
 a2:801	A2	Kirsche	a cherry	cereja	DE
 a2:802	A2	Kissen	a pillow • a cushion	almofada	DE
 a2:803	A2	Kissenbezug	a pillowcase	fronha	DE
-a2:804	A2	Kiste	a crate	caixote • engradado	LAB
+a2:804	A2	Kiste	a crate	caixote • grade	LAB
 a2:805	A2	klar	clear	claro	DE
 a2:806	A2	Klavier	a piano	piano	DE
 a2:807	A2	kleben	glue	colar	DE
@@ -1674,7 +1674,7 @@ a2:985	A2	nachts	at night	de noite • à noite	DE
 a2:986	A2	nackt	naked	nu	DE
 a2:987	A2	Nadel	a needle	agulha	DE
 a2:988	A2	Nagel	a nail	unha • prego	DE
-a2:989	A2	nah	near	próximo • perto	DE
+a2:989	A2	nah	near	próximo	LAB
 a2:990	A2	Nähe	proximity	proximidade	DE
 a2:991	A2	nähen	sew	coser	DE
 a2:992	A2	näher	closer	mais próximo	DE
@@ -1791,7 +1791,7 @@ a2:1112	A2	Puppe	a doll	boneca	DE
 a2:1113	A2	Putzfrau	a cleaner	empregada de limpeza • mulher da limpeza	DE
 a2:1114	A2	Quadrat	a square	quadrado	DE
 a2:1115	A2	Qualität	a quality	qualidade	DE
-a2:1116	A2	Quark	quark	requeijão	DE
+a2:1116	A2	Quark	quark	queijo quark	LAB
 a2:1117	A2	Quittung	a receipt	recibo	DE
 a2:1118	A2	Rad	a wheel	roda	DE
 a2:1119	A2	radieren	rub out	apagar	DE
@@ -2183,7 +2183,7 @@ a2:1529	A2	Visum	a visa	visto	DE
 a2:1530	A2	Vitamin	a vitamin	vitamina	DE
 a2:1531	A2	Volleyball	volleyball	voleibol	DE
 a2:1532	A2	Vollkornbrot	wholemeal bread	pão integral	DE
-a2:1533	A2	vorbei	past	de passagem • terminado	DE
+a2:1533	A2	vorbei	past	por (passar por algo) • terminado	LAB
 a2:1534	A2	vorbereiten	prepare	preparar	DE
 a2:1535	A2	vorgestern	the day before yesterday	anteontem	DE
 a2:1536	A2	Vorhang	a curtain	cortina • pano de boca	DE
@@ -2219,7 +2219,7 @@ a2:1567	A2	wegfahren	drive away	partir • ir-se embora	DE
 a2:1568	A2	weh	sore	dorido • doloroso	DE
 a2:1569	A2	wehtun	hurt	doer	DE
 a2:1570	A2	weich	soft	mole • macio	DE
-a2:1571	A2	weich gekocht	soft-boiled	pouco cozido	DE
+a2:1571	A2	weich gekocht	soft-boiled	pouco cozido (ovo quente)	LAB
 a2:1572	A2	Weintraube	a grape	uva	DE
 a2:1573	A2	Weise	a manner	maneira • modo	DE
 a2:1574	A2	Weißbrot	white bread	pão branco	DE
@@ -3106,8 +3106,8 @@ b1:832	B1	erwidern	reply	responder • retorquir	DE
 b1:834	B1	Erzählung	a tale	conto • narrativa	DE
 b1:835	B1	erzeugen	generate	produzir • gerar	DE
 b1:838	B1	Erziehung	upbringing	educação	DE
-b1:839	B1	etliche	quite a few	vários • alguns	DE
-b1:840	B1	euretwegen	because of you	bastantes • vários	LAB
+b1:839	B1	etliche	quite a few	bastantes • vários	LAB
+b1:840	B1	euretwegen	because of you	por vossa causa	DE
 b1:841	B1	eventuell	possibly	possivelmente • eventualmente	LAB
 b1:842	B1	ewig	eternal	eterno	DE
 b1:845	B1	existieren	exist	existir	DE
@@ -3232,7 +3232,7 @@ b1:974	B1	gähnen	yawn	bocejar	DE
 b1:975	B1	Gänsebraten	roast goose	ganso assado	DE
 b1:976	B1	Gänsefüßchen	inverted commas	aspas	DE
 b1:977	B1	Gänsehaut	goosebumps	pele de galinha	DE
-b1:978	B1	ganztägig	all-day	de dia inteiro • a tempo inteiro	DE
+b1:978	B1	ganztägig	all-day	de dia inteiro	LAB
 b1:979	B1	Garantie	a guarantee	garantia	DE
 b1:980	B1	Garn	yarn	fio	DE
 b1:981	B1	Garnele	a prawn	camarão	DE
@@ -3626,7 +3626,7 @@ b1:1418	B1	jammern	wail	lamentar-se • queixar-se	DE
 b1:1419	B1	Jasmin	jasmine	jasmim	DE
 b1:1420	B1	jäten	weed	mondar • sachar	DE
 b1:1421	B1	jauchzen	shout for joy	exultar • gritar de alegria	DE
-b1:1422	B1	jaulen	howl	uivar • ganir	DE
+b1:1422	B1	jaulen	howl	uivar	LAB
 b1:1423	B1	jedenfalls	at any rate	de qualquer modo • em todo o caso	DE
 b1:1424	B1	jeher	since time immemorial	desde sempre	DE
 b1:1425	B1	jenseits	beyond	do outro lado de • além de	DE
@@ -3796,7 +3796,7 @@ b1:1604	B1	Kostensenkung	a cost reduction	redução de custos	DE
 b1:1605	B1	köstlich	tasty	saboroso	LAB
 b1:1606	B1	krächzen	caw	grasnar • crocitar	DE
 b1:1607	B1	kräftig	powerful	forte • vigoroso	DE
-b1:1608	B1	Kraftverkehr	motor traffic	transporte rodoviário	DE
+b1:1608	B1	Kraftverkehr	motor traffic	tráfego rodoviário • trânsito automóvel	LAB
 b1:1609	B1	Kraftwerk	a power station	central elétrica	DE
 b1:1610	B1	Kragen	a collar	colarinho • gola	DE
 b1:1611	B1	Krähe	a crow	gralha	DE
@@ -4094,7 +4094,7 @@ b1:1935	B1	mutlos	discouraged	desanimado • desalentado	DE
 b1:1936	B1	mütterlich	maternal • motherly	materno • maternal	DE
 b1:1937	B1	Muttermal	a birthmark	sinal de nascença	DE
 b1:1938	B1	Nabel	a navel	umbigo	DE
-b1:1940	B1	nachdem	after	depois de	DE
+b1:1940	B1	nachdem	after	depois de • depois que	LAB
 b1:1941	B1	Nachfolger	a successor	sucessor	DE
 b1:1942	B1	Nachfrage	demand	procura	LAB
 b1:1943	B1	nachgeben	give in	ceder	DE
@@ -4900,7 +4900,7 @@ b1:2817	B1	Stütze	a prop	apoio • suporte	DE
 b1:2818	B1	stützen	prop up	apoiar • suster	DE
 b1:2819	B1	Sucht	an addiction	dependência • vício	DE
 b1:2820	B1	südlich	southern	do sul • meridional	DE
-b1:2821	B1	Südpol	South Pole	polo sul	DE
+b1:2821	B1	Südpol	South Pole	Polo Sul	LAB
 b1:2822	B1	Sülze	aspic	carne em gelatina	DE
 b1:2823	B1	Süßwasser	fresh water	água doce	DE
 b1:2824	B1	Symbol	a symbol	símbolo	DE
@@ -5376,7 +5376,7 @@ b1:3390	B1	Architekt	an architect	arquiteto	DE
 b1:3392	B1	aufwachen	wake up	acordar	DE
 b1:3393	B1	Ausdruck	an expression	expressão	DE
 b1:3394	B1	ausdrucken	print out	imprimir	DE
-b1:3395	B1	auseinander	apart	separados	DE
+b1:3395	B1	auseinander	apart	à parte • separadamente	LAB
 b1:3397	B1	ausfallen	be cancelled	ser cancelado	DE
 b1:3398	B1	Ausgabe	an edition	edição	DE
 b1:3399	B1	Aushilfe	a temporary worker	trabalhador temporário	DE
@@ -5482,7 +5482,7 @@ b1:3518	B1	interkulturell	intercultural	intercultural	DE
 b1:3519	B1	irgendwann	sometime	um dia	DE
 b1:3520	B1	Jahrtausend	a millennium	milénio	DE
 b1:3521	B1	jederzeit	at any time	a qualquer momento	DE
-b1:3522	B1	jeweils	each time	cada vez	DE
+b1:3522	B1	jeweils	each time	todas as vezes • de cada vez	LAB
 b1:3523	B1	Jugendherberge	a youth hostel	pousada da juventude	DE
 b1:3526	B1	Killer	a killer	assassino	DE
 b1:3527	B1	Kindertagesstätte	a nursery	creche	DE
@@ -5888,7 +5888,7 @@ b2:207	B2	besessen	obsessed • possessed	possesso • obcecado	DE
 b2:208	B2	besiedeln	settle • populate	povoar • colonizar	DE
 b2:211	B2	Bestand	a stock • an inventory	existências • inventário	LAB
 b2:214	B2	bestechen	bribe	subornar	DE
-b2:216	B2	bestrahlen	irradiate	irradiar • iluminar	DE
+b2:216	B2	bestrahlen	irradiate	irradiar	LAB
 b2:217	B2	bestreiten	dispute	contestar	LAB
 b2:218	B2	bestürzt	dismayed • bewildered	consternado • perturbado	DE
 b2:219	B2	sich betätigen	engage in • participate in	dedicar-se a • participar em	LAB
@@ -6469,7 +6469,7 @@ b2:870	B2	Gastarbeiter	a guest worker	trabalhador imigrante • trabalhador estr
 b2:873	B2	Gattung	a species	espécie	LAB
 b2:875	B2	Gebot	a commandment • a requirement	ordem • exigência • mandamento	DE
 b2:876	B2	gebrechlich	frail	frágil • débil • achacoso	DE
-b2:877	B2	gedämpft	muffled • steamed	abafado • atenuado • estufado	DE
+b2:877	B2	gedämpft	muffled • steamed	abafado • atenuado • cozido a vapor	LAB
 b2:878	B2	Gedeck	a place setting	talher	DE
 b2:879	B2	gedeihen	thrive	prosperar • desenvolver-se bem	DE
 b2:880	B2	gedenken	commemorate	comemorar • recordar	LAB
@@ -6775,7 +6775,7 @@ b2:1208	B2	Landenge	an isthmus	istmo	DE
 b2:1209	B2	Länderkunde	regional geography	geografia regional	DE
 b2:1210	B2	Landsmann	a compatriot	compatriota	LAB
 b2:1211	B2	Landung	a landing	aterragem • desembarque	DE
-b2:1212	B2	Landzunge	a headland	língua de terra	DE
+b2:1212	B2	Landzunge	a headland	promontório • língua de terra	LAB
 b2:1213	B2	langfristig	long-term	a longo prazo • duradouro	DE
 b2:1214	B2	länglich	elongated	alongado • oblongo	DE
 b2:1215	B2	lästig	bothersome	incómodo • maçador	DE
@@ -6852,7 +6852,7 @@ b2:1290	B2	Marxismus	Marxism	marxismo	DE
 b2:1291	B2	Maschinenbau	mechanical engineering	engenharia mecânica	DE
 b2:1292	B2	Maskenbildner	a make-up artist	caracterizador • maquilhador	DE
 b2:1293	B2	Massaker	a massacre	massacre • carnificina	DE
-b2:1294	B2	Massenware	mass-produced goods	artigo de produção em série	DE
+b2:1294	B2	Massenware	mass-produced goods	artigos de produção em série	LAB
 b2:1295	B2	maßlos	boundless	desmedido • ilimitado	DE
 b2:1296	B2	Materialismus	materialism	materialismo	DE
 b2:1297	B2	Matinee	a morning performance	sessão da manhã • espetáculo matinal	LAB
@@ -6958,7 +6958,7 @@ b2:1398	B2	Offenbarung	a revelation	revelação	DE
 b2:1399	B2	offenherzig	frank	franco • sincero	DE
 b2:1400	B2	Ökobauer	an organic farmer	agricultor biológico	DE
 b2:1401	B2	Ökosystem	an ecosystem	ecossistema	DE
-b2:1402	B2	Ölbohrung	an oil well	perfuração petrolífera • furo de petróleo	DE
+b2:1402	B2	Ölbohrung	an oil well	poço de petróleo • furo de petróleo	LAB
 b2:1403	B2	Ölgewinnung	oil extraction	extração de petróleo	DE
 b2:1404	B2	Ölraffinerie	an oil refinery	refinaria de petróleo	DE
 b2:1405	B2	Ölpest	an oil spill	derrame de petróleo • maré negra	LAB
@@ -7140,7 +7140,7 @@ b2:1600	B2	Bittschrift	a petition	petição • requerimento	DE
 b2:1601	B2	schrill	shrill	estridente	DE
 b2:1602	B2	schroff	brusque	brusco • ríspido	LAB
 b2:1603	B2	Schuhfabrik	a shoe factory	fábrica de calçado	DE
-b2:1604	B2	Schuldschein	an IOU • a promissory note	livrança • título de dívida	DE
+b2:1604	B2	Schuldschein	an IOU • a promissory note	declaração de dívida • livrança	LAB
 b2:1605	B2	Schusswaffe	a firearm	arma de fogo	DE
 b2:1606	B2	Schutzfarbe	protective paint	tinta protetora	DE
 b2:1607	B2	Schutzimpfung	a vaccination	vacinação preventiva	DE
@@ -7265,7 +7265,7 @@ b2:1737	B2	Totenschein	a death certificate	certidão de óbito	DE
 b2:1741	B2	Tragbahre	a stretcher	maca	DE
 b2:1742	B2	Trägerrakete	a launch vehicle	foguetão lançador	DE
 b2:1743	B2	Transit	transit	trânsito (de mercadorias, pessoas)	LAB
-b2:1744	B2	Transvestit	a cross-dresser	travesti	DE
+b2:1744	B2	Transvestit	a cross-dresser	crossdresser	LAB
 b2:1745	B2	Trauma	trauma	trauma	DE
 b2:1746	B2	treffend	apt	certeiro • acertado • pertinente	DE
 b2:1747	B2	Tretmine	an anti-personnel mine	mina antipessoal	DE
@@ -7324,7 +7324,7 @@ b2:1809	B2	unbebaut	uncultivated • undeveloped	inculto • não edificado	DE
 b2:1811	B2	unbegreiflich	incomprehensible	incompreensível • inconcebível	DE
 b2:1812	B2	unbegründet	unfounded	infundado	DE
 b2:1815	B2	unbemerkbar	imperceptible	impercetível	DE
-b2:1816	B2	unberechenbar	unpredictable	incalculável • imprevisível	DE
+b2:1816	B2	unberechenbar	unpredictable	imprevisível	LAB
 b2:1817	B2	unbeschränkt	unlimited	ilimitado	DE
 b2:1818	B2	unbestechlich	incorruptible	incorruptível	DE
 b2:1819	B2	unbewusst	unconscious	inconsciente • instintivo • involuntário	DE
@@ -7389,7 +7389,7 @@ b2:1881	B2	vererben	bequeath	deixar em herança • legar	DE
 b2:1882	B2	Verfahren	a procedure	procedimento • método • processo	DE
 b2:1883	B2	Verfall	decay	decadência • ruína • declínio	DE
 b2:1884	B2	verfallen	decay • decline	arruinar-se • decair • degradar-se	DE
-b2:1886	B2	verfügen	decree • have at your disposal	ordenar • determinar • dispor	DE
+b2:1886	B2	verfügen	decree • have at your disposal	ordenar • determinar • dispor de	LAB
 b2:1888	B2	verführen	seduce	seduzir • tentar	DE
 b2:1891	B2	vergeuden	squander	desperdiçar • esbanjar	DE
 b2:1892	B2	vergiften	poison	envenenar	DE
@@ -7402,7 +7402,7 @@ b2:1898	B2	verhören	interrogate	interrogar	DE
 b2:1899	B2	sich verhören	mishear	ouvir mal	DE
 b2:1900	B2	verhüten	guard against	precaver-se contra • prevenir	LAB
 b2:1902	B2	Verleger	a publisher	editor	DE
-b2:1903	B2	Verleih	hire	aluguer • empréstimo	DE
+b2:1903	B2	Verleih	hire	aluguer	LAB
 b2:1904	B2	Vermächtnis	a legacy	legado • herança	LAB
 b2:1906	B2	Vermögen	a fortune • an ability	fortuna • capacidade	LAB
 b2:1907	B2	Vermutung	a supposition	suposição • hipótese	DE
@@ -7482,7 +7482,7 @@ b2:1997	B2	Vorliebe	a preference	predileção • preferência	DE
 b2:1999	B2	vornherein	from the outset	desde o início • à partida	DE
 b2:2000	B2	Vorrecht	a prerogative	prerrogativa • privilégio	DE
 b2:2001	B2	vorsätzlich	deliberate	intencional • premeditado • deliberado	DE
-b2:2002	B2	Vorspiel	a prelude	prelúdio • prólogo • preliminares	DE
+b2:2002	B2	Vorspiel	a prelude	prelúdio • prólogo	LAB
 b2:2003	B2	Vorsprung	a projection • a lead	saliência • vantagem • avanço	DE
 b2:2004	B2	Vorstand	an executive board	direção • conselho de administração	DE
 b2:2005	B2	Vorstrafe	a previous conviction	condenação anterior	DE
@@ -7833,7 +7833,7 @@ b2:2444	B2	riskant	risky	arriscado	DE
 b2:2445	B2	antreten	take up	assumir	DE
 b2:2446	B2	Bandit	a bandit	bandido	DE
 b2:2447	B2	Staffel	a series	temporada	DE
-b2:2448	B2	Timing	timing	timing	DE
+b2:2448	B2	Timing	timing	timing • momento oportuno	LAB
 b2:2449	B2	hinkriegen	manage	conseguir	DE
 b2:2451	B2	kreischen	shriek	guinchar	DE
 b2:2452	B2	geheimnisvoll	mysterious	misterioso	DE
@@ -7957,7 +7957,7 @@ b2:2596	B2	programmieren	program	programar	DE
 b2:2597	B2	futtern	scoff	devorar • enfardar (coloquial)	LAB
 b2:2598	B2	Autopsie	an autopsy	autópsia	DE
 b2:2599	B2	durchgeknallt	bonkers	maluco	DE
-b2:2600	B2	vorwerfen	reproach	censurar	DE
+b2:2600	B2	vorwerfen	reproach	repreender • censurar	LAB
 b2:2601	B2	vornehm	distinguished	distinto	DE
 b2:2602	B2	ansetzen	schedule	marcar	DE
 b2:2603	B2	provozieren	provoke	provocar	DE
@@ -8148,7 +8148,7 @@ b2:2827	B2	Pest	plague	peste	DE
 b2:2828	B2	Ermittler	an investigator	investigador	DE
 b2:2829	B2	spendieren	treat	pagar (comida ou bebida a alguém)	LAB
 b2:2830	B2	hinkommen	get there	chegar lá	DE
-b2:2831	B2	zuliebe	for the sake of	por amor de	DE
+b2:2831	B2	zuliebe	for the sake of	pelo bem de • por amor de	LAB
 b2:2832	B2	involvieren	involve	envolver	DE
 b2:2833	B2	Araber	an Arab	árabe	DE
 b2:2834	B2	homosexuell	homosexual	homossexual	DE
@@ -8466,7 +8466,7 @@ c1:331	C1	Gehaltskürzung	a salary cut	redução salarial	DE
 c1:332	C1	Beichtgeheimnis	seal of confession	segredo de confissão	DE
 c1:334	C1	Geisterstunde	the witching hour	hora das bruxas	DE
 c1:335	C1	geistesabwesend	absent-minded	distraído • ausente	DE
-c1:336	C1	geisteskrank	mentally ill	doente mental	DE
+c1:336	C1	geisteskrank	mentally ill	com doença mental	LAB
 c1:337	C1	geistesschwach	intellectually disabled	com deficiência intelectual	LAB
 c1:338	C1	Geländefahrt	an off-road drive	passeio todo-o-terreno	DE
 c1:341	C1	Gemäldegalerie	a picture gallery	galeria de pintura	DE
