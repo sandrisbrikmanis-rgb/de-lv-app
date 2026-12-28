@@ -51,7 +51,7 @@ a1:49	A1	auf	on	su • sopra	DE
 a1:51	A1	aufpassen	be careful	fare attenzione • stare attento	DE
 a1:52	A1	aufstehen	get up	alzarsi	DE
 a1:53	A1	aufwärts	upwards	in su • verso l'alto	DE
-a1:54	A1	Auge	an eye	momento • attimo	LAB
+a1:54	A1	Auge	an eye	occhio	DE
 a1:55	A1	Augenblick	a moment	attimo • istante	DE
 a1:56	A1	August	August	agosto	DE
 a1:57	A1	aus	out of	da • fuori da	DE
@@ -924,7 +924,7 @@ a2:180	A2	backen	bake	cuocere al forno	DE
 a2:181	A2	Bäcker	a baker	fornaio • panettiere	DE
 a2:182	A2	Bäckerei	a bakery	panetteria • panificio	DE
 a2:183	A2	Backofen	an oven	forno	DE
-a2:184	A2	Badehose	swimming trunks	costume da bagno	DE
+a2:184	A2	Badehose	swimming trunks	calzoncini da bagno • costume da bagno (da uomo)	LAB
 a2:185	A2	Badetuch	a bath towel	telo da bagno	DE
 a2:186	A2	Badminton	badminton	badminton	DE
 a2:187	A2	Bahn	a railway • a track	ferrovia • binario	LAB
@@ -1158,7 +1158,7 @@ a2:428	A2	erreichen	reach • catch	raggiungere • fare in tempo	DE
 a2:429	A2	erstens	firstly	in primo luogo • primo	DE
 a2:430	A2	erwachsen	grown-up	adulto	DE
 a2:431	A2	erwärmen	heat	riscaldare	DE
-a2:432	A2	erwarten	expect	aspettare • aspettarsi	DE
+a2:432	A2	erwarten	expect	aspettarsi • aspettare	LAB
 a2:433	A2	erzählen	tell	raccontare	DE
 a2:434	A2	Esel	a donkey	asino	DE
 a2:436	A2	Essig	vinegar	aceto	DE
@@ -1709,7 +1709,7 @@ a2:1022	A2	Notizbuch	a notebook	taccuino	DE
 a2:1023	A2	im Nu	instantly	in un attimo	DE
 a2:1024	A2	Nudeln	noodles	tagliatelle • noodles	LAB
 a2:1025	A2	Nummernschild	a number plate	targa	DE
-a2:1027	A2	Nuss	a nut	noce • frutta a guscio	LAB
+a2:1027	A2	Nuss	a nut	noce • frutto a guscio	LAB
 a2:1028	A2	nutzen	make use of	usare • utilizzare	DE
 a2:1029	A2	nützlich	useful	utile	DE
 a2:1031	A2	obere	upper	superiore	DE
@@ -1742,7 +1742,7 @@ a2:1061	A2	passieren	happen	succedere • accadere	DE
 a2:1062	A2	Passwort	a password	password	DE
 a2:1063	A2	Patient	a patient	paziente	DE
 a2:1064	A2	Pech	bad luck	sfortuna	DE
-a2:1065	A2	Pension	a guest house	pensione • affittacamere	DE
+a2:1065	A2	Pension	a guest house	pensione	LAB
 a2:1066	A2	perfekt	perfect	perfetto	DE
 a2:1067	A2	Personal	staff	personale	DE
 a2:1068	A2	Personalausweis	an identity card	carta d'identità	DE
@@ -2168,7 +2168,7 @@ a2:1514	A2	Verkauf	a sale	vendita	DE
 a2:1515	A2	Verkehr	traffic	traffico	DE
 a2:1516	A2	Verkehrsampel	traffic lights	semaforo	DE
 a2:1517	A2	Verkehrsmittel	a means of transport	mezzo di trasporto	DE
-a2:1518	A2	verlangen	demand	chiedere • esigere	DE
+a2:1518	A2	verlangen	demand	esigere • pretendere	LAB
 a2:1519	A2	verlassen	leave	lasciare • abbandonare	DE
 a2:1520	A2	verpassen	miss	perdere	DE
 a2:1521	A2	verrückt	crazy	pazzo	DE
@@ -2425,7 +2425,7 @@ b1:47	B1	Abgang	leaving	uscita • partenza	DE
 b1:48	B1	Abgas	an exhaust gas	gas di scarico	DE
 b1:49	B1	abgehen	leave	andarsene • partire	DE
 b1:50	B1	abgekürzt	abbreviated	abbreviato	DE
-b1:51	B1	abhalten	deter	trattenere • dissuadere	DE
+b1:51	B1	abhalten	deter	dissuadere • scoraggiare	LAB
 b1:52	B1	Abhang	a slope	pendio	DE
 b1:53	B1	abhängen	depend	dipendere	DE
 b1:54	B1	abhängig	dependent	dipendente	DE
@@ -2447,7 +2447,7 @@ b1:72	B1	Abschied	a farewell	addio • congedo	DE
 b1:73	B1	Abschluss	a conclusion	conclusione • fine	LAB
 b1:74	B1	Abschnitt	a section • a stage	sezione • tratto • fase	LAB
 b1:75	B1	abschreiben	copy	copiare • trascrivere	LAB
-b1:76	B1	abseits	out of the way	in disparte • lontano	DE
+b1:76	B1	abseits	out of the way	fuori mano • in disparte	LAB
 b1:77	B1	absenden	send off	spedire • inviare	DE
 b1:78	B1	Absender	a sender	mittente	DE
 b1:79	B1	absetzen	set down	posare • deporre	LAB
@@ -2484,7 +2484,7 @@ b1:111	B1	angesichts	in view of	in considerazione di • di fronte a	DE
 b1:112	B1	Angler	an angler	pescatore	DE
 b1:114	B1	angrenzen	border	confinare	DE
 b1:115	B1	Anklang	a positive response	risposta positiva • consenso	LAB
-b1:116	B1	anknüpfen	link	allacciare • ricollegarsi	DE
+b1:116	B1	anknüpfen	link	collegare • connettere	LAB
 b1:117	B1	Anlauf	a run-up	rincorsa	LAB
 b1:118	B1	anlaufen	start up	avviarsi • partire	DE
 b1:119	B1	Anlage	an installation	impianto • struttura	DE
@@ -2659,7 +2659,7 @@ b1:315	B1	Beilage	a side dish	contorno	DE
 b1:316	B1	Beileid	condolences	condoglianze	DE
 b1:317	B1	Beiname	a nickname	soprannome	DE
 b1:319	B1	beiseite	aside	da parte • in disparte	DE
-b1:320	B1	beißend	caustic	pungente • mordace	DE
+b1:320	B1	beißend	caustic	caustico • pungente	LAB
 b1:321	B1	Beitrag	a contribution	contributo	DE
 b1:322	B1	beitragen	contribute	contribuire	DE
 b1:323	B1	beitreten	join	aderire • iscriversi • unirsi	LAB
@@ -2819,7 +2819,7 @@ b1:502	B1	Brennstoff	fuel	combustibile • carburante	LAB
 b1:503	B1	Brett	a board	asse • tavola	DE
 b1:504	B1	Briefpapier	writing paper	carta da lettere	DE
 b1:505	B1	Brieftasche	a wallet	portafoglio	DE
-b1:506	B1	Brocken	a chunk	pezzo • boccone	DE
+b1:506	B1	Brocken	a chunk	pezzo	LAB
 b1:507	B1	Brosche	a brooch	spilla	DE
 b1:509	B1	Bruch	a fracture	frattura • rottura	DE
 b1:510	B1	Brühe	broth	brodo	DE
@@ -3396,7 +3396,7 @@ b1:1157	B1	Grundkenntnis	basic knowledge	conoscenze di base	DE
 b1:1158	B1	gründlich	thorough	accurato • approfondito	DE
 b1:1159	B1	Grundsatz	a principle	principio	DE
 b1:1160	B1	Grundstück	a plot of land	terreno • appezzamento	DE
-b1:1161	B1	Grütze	groats	cereali decorticati • semola	LAB
+b1:1161	B1	Grütze	groats	cereali decorticati	LAB
 b1:1162	B1	gültig	valid	valido	DE
 b1:1163	B1	Gummischuh	a galosh	soprascarpa • galoscia	DE
 b1:1164	B1	günstig	favourable	favorevole • vantaggioso	LAB
@@ -3774,7 +3774,7 @@ b1:1579	B1	Konflikt	a conflict	conflitto	DE
 b1:1580	B1	konjugieren	conjugate	coniugare	DE
 b1:1581	B1	konkret	concrete • specific	concreto • specifico	LAB
 b1:1582	B1	Konkurrent	a competitor	concorrente	DE
-b1:1584	B1	Konserve	tinned food	conserva • scatoletta	DE
+b1:1584	B1	Konserve	tinned food	cibo in scatola • scatoletta	LAB
 b1:1585	B1	Kontaktlinse	a contact lens	lente a contatto	DE
 b1:1587	B1	Kontrolle	a check • a control	controllo	DE
 b1:1588	B1	Kopiergerät	a photocopier	fotocopiatrice	DE
@@ -4378,11 +4378,11 @@ b1:2246	B1	Redakteur	an editor	redattore	DE
 b1:2247	B1	Redaktion	an editorial office	redazione	DE
 b1:2248	B1	Redensart	an idiom	modo di dire • locuzione	DE
 b1:2249	B1	Redner	a speaker	oratore	DE
-b1:2250	B1	Referat	a paper • a presentation	relazione	DE
+b1:2250	B1	Referat	a paper • a presentation	relazione • presentazione	LAB
 b1:2251	B1	regeln	sort out • regulate	regolare • sistemare	DE
 b1:2253	B1	Regenschauer	a downpour	acquazzone	DE
 b1:2254	B1	Regie	direction	regia	DE
-b1:2255	B1	regieren	govern	governare • regnare	DE
+b1:2255	B1	regieren	govern	governare	LAB
 b1:2256	B1	Regierung	a government	governo	DE
 b1:2257	B1	Region	a region	regione	DE
 b1:2258	B1	Regisseur	a director	regista	DE
@@ -4445,7 +4445,7 @@ b1:2319	B1	rinnen	trickle	gocciolare • colare	LAB
 b1:2320	B1	Rippe	a rib	costola	DE
 b1:2321	B1	Risiko	a risk	rischio	DE
 b1:2322	B1	riskieren	risk	rischiare	DE
-b1:2323	B1	Riss	a crack	crepa • strappo	DE
+b1:2323	B1	Riss	a crack	crepa • incrinatura	LAB
 b1:2324	B1	Ritual	a ritual	rituale	DE
 b1:2325	B1	Ritze	a crevice	fessura	DE
 b1:2326	B1	Roggen	rye	segale	DE
@@ -4788,7 +4788,7 @@ b1:2695	B1	Sprechzimmer	a consulting room	studio medico • ambulatorio	DE
 b1:2696	B1	Sprichwort	a proverb	proverbio	DE
 b1:2697	B1	sprießen	sprout	germogliare • spuntare	DE
 b1:2698	B1	Springbrunnen	a fountain	fontana	DE
-b1:2699	B1	Springer	a knight	cavallo	DE
+b1:2699	B1	Springer	a knight	cavallo (negli scacchi)	LAB
 b1:2700	B1	Spritze	a syringe	siringa	LAB
 b1:2701	B1	spritzen	splash	spruzzare • schizzare	DE
 b1:2702	B1	Sprudel	sparkling mineral water	acqua minerale frizzante	LAB
@@ -5342,7 +5342,7 @@ b1:3352	B1	Erbe	an inheritance	eredità	DE
 b1:3353	B1	Schaden	damage	danno • perdita	DE
 b1:3354	B1	schaden	harm	nuocere • danneggiare	DE
 b1:3355	B1	Vertrauen	trust	fiducia	DE
-b1:3357	B1	Trotz	defiance	ostinazione • caparbietà	DE
+b1:3357	B1	Trotz	defiance	sfida • ribellione	LAB
 b1:3358	B1	trotz	despite • in spite of	nonostante • malgrado	DE
 b1:3359	B1	abbiegen	turn off	svoltare	DE
 b1:3360	B1	Abfalleimer	a rubbish bin	cestino	DE
@@ -5792,7 +5792,7 @@ b2:97	B2	Auktion	an auction	asta	DE
 b2:98	B2	sich aufdrängen	impose oneself on	imporsi a	LAB
 b2:100	B2	Aufschluss	an explanation	spiegazione • chiarimento	LAB
 b2:101	B2	Augenleiden	an eye disease	malattia degli occhi	DE
-b2:102	B2	Augenmaß	eye for distance	colpo d'occhio • senso della misura	DE
+b2:102	B2	Augenmaß	eye for distance	colpo d'occhio	LAB
 b2:103	B2	Äußerlichkeit	superficiality	superficialità	LAB
 b2:104	B2	Äußerung	a comment • an expression	osservazione • commento • espressione	LAB
 b2:105	B2	aussetzen	expose • suspend	esporre • sospendere	LAB
@@ -5846,7 +5846,7 @@ b2:158	B2	beharren	insist • persist	insistere • perseverare	DE
 b2:160	B2	behüten	safeguard	proteggere • custodire	DE
 b2:161	B2	Beihilfe	an allowance • a grant	sussidio • sovvenzione	DE
 b2:162	B2	beiläufig	incidental	casuale • secondario	LAB
-b2:163	B2	beispiellos	unprecedented	senza precedenti • ineguagliabile	DE
+b2:163	B2	beispiellos	unprecedented	senza precedenti • inaudito	LAB
 b2:164	B2	Beistand	assistance	aiuto • assistenza	DE
 b2:165	B2	beistehen	assist	aiutare • assistere	DE
 b2:166	B2	beistimmen	concur	essere d'accordo • concordare	LAB
@@ -5864,7 +5864,7 @@ b2:178	B2	belauschen	eavesdrop on	origliare • spiare	DE
 b2:179	B2	beleben	revive	rianimare • ravvivare	LAB
 b2:180	B2	sich beleben	come to life	animarsi • rianimarsi	DE
 b2:181	B2	beleibt	stout	corpulento • grasso	DE
-b2:182	B2	belichten	expose	illuminare • esporre	DE
+b2:182	B2	belichten	expose	esporre • impressionare	LAB
 b2:186	B2	Benennung	a designation	denominazione • nome	DE
 b2:187	B2	Steuerberater	a tax consultant	consulente fiscale • commercialista	DE
 b2:188	B2	berechtigen	entitle	autorizzare • dare diritto	DE
@@ -5884,7 +5884,7 @@ b2:203	B2	beschimpfen	insult • swear at	insultare • ingiuriare	DE
 b2:204	B2	sich beschränken	limit oneself to	limitarsi a	LAB
 b2:205	B2	Beschützer	a protector	protettore • difensore	DE
 b2:206	B2	beschwören	swear • implore	giurare • scongiurare • implorare	DE
-b2:207	B2	besessen	obsessed • possessed	posseduto • ossessionato	DE
+b2:207	B2	besessen	obsessed • possessed	ossessionato • posseduto	LAB
 b2:208	B2	besiedeln	settle • populate	popolare • colonizzare	DE
 b2:211	B2	Bestand	a stock • an inventory	scorta • inventario	LAB
 b2:214	B2	bestechen	bribe	corrompere	DE
@@ -5907,7 +5907,7 @@ b2:236	B2	Bewusstsein	consciousness	coscienza • conoscenza	DE
 b2:237	B2	bezähmen	restrain	domare • frenare	DE
 b2:238	B2	bezeugen	testify to	testimoniare • attestare	DE
 b2:239	B2	Bezug	a relation	rapporto • relazione	LAB
-b2:240	B2	bezüglich	regarding	riguardo a • relativo a	DE
+b2:240	B2	bezüglich	regarding	riguardo a • per quanto riguarda	LAB
 b2:241	B2	bezwingen	conquer	vincere • superare • dominare	DE
 b2:242	B2	biegsam	supple	flessibile • pieghevole	DE
 b2:243	B2	Biegung	a curve	curva • curvatura	DE
@@ -6003,7 +6003,7 @@ b2:336	B2	Dachs	a badger	tasso	DE
 b2:337	B2	Dachziegel	a roof tile	tegola	DE
 b2:338	B2	Dahlie	a dahlia	dalia	DE
 b2:339	B2	damalig	of that time	di allora • dell'epoca	DE
-b2:341	B2	dämmern	get dark • dawn	albeggiare • imbrunire	DE
+b2:341	B2	dämmern	get dark • dawn	imbrunire • albeggiare	LAB
 b2:342	B2	Dämmerung	dusk • dawn	crepuscolo • alba	DE
 b2:343	B2	dampfen	steam	fumare • emettere vapore	LAB
 b2:344	B2	dämpfen	muffle • steam	attutire • smorzare • cuocere a vapore	DE
@@ -6026,7 +6026,7 @@ b2:364	B2	Defekt	a defect	difetto • guasto	DE
 b2:365	B2	Defizit	a deficit • a shortage	deficit • carenza • ammanco	DE
 b2:366	B2	dehnbar	elastic • stretchy	estensibile • elastico	DE
 b2:368	B2	deinerseits	on your part	da parte tua	DE
-b2:369	B2	deinetwegen	for your sake	per causa tua • per te	DE
+b2:369	B2	deinetwegen	for your sake	per te • per amor tuo	LAB
 b2:371	B2	Delegierte	a delegate	delegato	DE
 b2:376	B2	demütigen	humiliate	umiliare	DE
 b2:377	B2	denkbar	conceivable	pensabile • immaginabile • possibile	DE
@@ -6261,7 +6261,7 @@ b2:636	B2	entlegen	remote	remoto • isolato • fuori mano	DE
 b2:637	B2	entmutigen	discourage	scoraggiare	DE
 b2:638	B2	entnehmen	take out • infer	prendere • prelevare • dedurre	DE
 b2:639	B2	sich entrüsten	be indignant	indignarsi	DE
-b2:640	B2	entsagen	renounce	rinunciare	DE
+b2:640	B2	entsagen	renounce	rinunciare a	LAB
 b2:641	B2	entseuchen	disinfect	disinfettare • decontaminare	DE
 b2:642	B2	sich entsinnen	recollect	ricordarsi	DE
 b2:644	B2	entstellen	disfigure • distort	deformare • sfigurare • travisare	DE
@@ -6275,7 +6275,7 @@ b2:652	B2	entziffern	decipher	decifrare	DE
 b2:653	B2	entzückend	delightful	incantevole • delizioso • affascinante	DE
 b2:654	B2	entzückt	delighted	incantato • entusiasta	DE
 b2:656	B2	sich entzünden	catch fire • become inflamed	accendersi • prendere fuoco • infiammarsi	DE
-b2:657	B2	Entzündung	inflammation • ignition	accensione • infiammazione	DE
+b2:657	B2	Entzündung	inflammation • ignition	infiammazione • accensione	LAB
 b2:658	B2	Epidemie	an epidemic	epidemia	DE
 b2:659	B2	Epoche	an epoch	epoca	DE
 b2:660	B2	Erachten	estimation	parere • giudizio	DE
@@ -6291,7 +6291,7 @@ b2:672	B2	Erfrierung	frostbite	congelamento	DE
 b2:673	B2	sich ergeben	result • surrender	risultare • arrendersi	DE
 b2:674	B2	ergiebig	fruitful • productive	produttivo • fruttuoso	LAB
 b2:675	B2	ergrauen	turn grey	incanutire • ingrigire	DE
-b2:676	B2	erhaben	sublime • raised	in rilievo • sublime • elevato	DE
+b2:676	B2	erhaben	sublime • raised	sublime • in rilievo	LAB
 b2:681	B2	Erkenntnis	an insight	intuizione • comprensione	LAB
 b2:682	B2	erlangen	attain	ottenere • raggiungere • conseguire	DE
 b2:683	B2	Erlass	a decree	decreto • ordinanza	LAB
@@ -6317,7 +6317,7 @@ b2:705	B2	erschlagen	beat to death	ammazzare di botte • uccidere	DE
 b2:706	B2	erschöpfen	exhaust	esaurire • sfinire	DE
 b2:707	B2	erschüttern	shake • undermine	scuotere • sconvolgere • minare	DE
 b2:708	B2	erschweren	make more difficult	rendere difficile • complicare • ostacolare	DE
-b2:709	B2	ersehen	discern	vedere • desumere • rilevare	DE
+b2:709	B2	ersehen	discern	scorgere • discernere	LAB
 b2:711	B2	Ersparnis	a saving	risparmio • risparmi	DE
 b2:712	B2	erstarren	stiffen	irrigidirsi • intorpidirsi • solidificarsi	DE
 b2:713	B2	ersticken	suffocate • stifle	soffocare • reprimere	DE
@@ -6353,7 +6353,7 @@ b2:748	B2	Fackel	a torch	fiaccola • torcia	DE
 b2:750	B2	fahnden	search for	ricercare • braccare	DE
 b2:751	B2	Fahndungsliste	a wanted list	lista dei ricercati	DE
 b2:752	B2	Fahrdamm	a carriageway	carreggiata	DE
-b2:753	B2	Fahrerflucht	hit-and-run	fuga del conducente	DE
+b2:753	B2	Fahrerflucht	hit-and-run	omissione di soccorso • fuga del conducente	LAB
 b2:754	B2	fahrlässig	negligent	negligente • imprudente	DE
 b2:755	B2	Falke	a falcon	falco	DE
 b2:756	B2	Fallschirmturm	a parachute tower	torre per paracadutisti	DE
@@ -6401,7 +6401,7 @@ b2:800	B2	flimmern	flicker	tremolare • scintillare	DE
 b2:801	B2	Flinte	a shotgun	fucile da caccia	DE
 b2:802	B2	Flosse	a flipper	pinna	DE
 b2:803	B2	Flotte	a fleet	flotta	DE
-b2:804	B2	flüchtig	fleeting • cursory	fugace • superficiale • volatile	DE
+b2:804	B2	flüchtig	fleeting • cursory	fugace • superficiale	LAB
 b2:806	B2	Flugverkehr	air traffic	traffico aereo	DE
 b2:807	B2	Flugwesen	aviation	aviazione	DE
 b2:808	B2	Flunder	a flounder	passera di mare	DE
@@ -6422,7 +6422,7 @@ b2:822	B2	fortwährend	continual	continuo • incessante	DE
 b2:823	B2	Fracht	freight	carico • merci	DE
 b2:824	B2	fraglich	questionable	dubbio • discutibile	DE
 b2:825	B2	fraglos	unquestionable	indiscutibile • indubbio	LAB
-b2:826	B2	Fraktion	a parliamentary group	gruppo parlamentare • fazione	DE
+b2:826	B2	Fraktion	a parliamentary group	gruppo parlamentare	LAB
 b2:827	B2	fräsen	mill	fresare	DE
 b2:828	B2	Fräser	a milling cutter	fresa	LAB
 b2:829	B2	Freiheitskampf	a struggle for freedom	lotta per la libertà	DE
@@ -6483,7 +6483,7 @@ b2:890	B2	Gegengift	an antidote	antidoto	DE
 b2:892	B2	Gegenrede	a counterargument	obiezione • argomento contrario	LAB
 b2:893	B2	Gegensatz	a contrast	contrasto • opposizione	LAB
 b2:894	B2	Amtsgeheimnis	an official secret	segreto d'ufficio	DE
-b2:895	B2	gehörig	proper • belonging to	appartenente • dovuto	DE
+b2:895	B2	gehörig	proper • belonging to	dovuto • appartenente a	LAB
 b2:896	B2	Geiselnahme	hostage-taking	presa di ostaggi	DE
 b2:897	B2	Geistliche	a cleric	ecclesiastico • sacerdote	DE
 b2:898	B2	gekünstelt	unnatural	artificioso • innaturale	DE
@@ -6495,7 +6495,7 @@ b2:903	B2	Geldbuße	a fine	multa • ammenda	DE
 b2:905	B2	Geldeinlage	a bank deposit	deposito in denaro • deposito	DE
 b2:906	B2	Geldumlauf	circulation of money	circolazione monetaria	DE
 b2:908	B2	Gelehrte	a scholar	studioso • erudito	DE
-b2:909	B2	Geliebte	a lover	amato • amante	DE
+b2:909	B2	Geliebte	a lover	amante	LAB
 b2:910	B2	Gelöbnis	a vow	promessa solenne • giuramento	DE
 b2:911	B2	Geltung	significance	importanza	LAB
 b2:912	B2	Gemahl	a spouse	coniuge • consorte	LAB
@@ -6607,7 +6607,7 @@ b2:1029	B2	Grenzkonflikt	a border conflict	conflitto di confine	DE
 b2:1030	B2	Grenzverkehr	cross-border traffic	traffico frontaliero	DE
 b2:1031	B2	Grenzbereich	a border zone	zona di confine • fascia di confine	DE
 b2:1032	B2	Grimm	fury	collera • furia	DE
-b2:1033	B2	grinsen	grin	sogghignare • sorridere	DE
+b2:1033	B2	grinsen	grin	sogghignare • ghignare	LAB
 b2:1034	B2	Großmacht	a great power	grande potenza	DE
 b2:1035	B2	Großmut	magnanimity	magnanimità • generosità	DE
 b2:1036	B2	großmütig	magnanimous	magnanimo • generoso	DE
@@ -6811,7 +6811,7 @@ b2:1245	B2	Liebesaffäre	a love affair	relazione amorosa • avventura	DE
 b2:1246	B2	liebkosen	caress	accarezzare • coccolare	DE
 b2:1247	B2	liederlich	slovenly	trasandato • sciatto	DE
 b2:1248	B2	lindern	relieve	alleviare • lenire	DE
-b2:1249	B2	lispeln	lisp	parlare con la lisca • parlare con la zeppola	LAB
+b2:1249	B2	lispeln	lisp	avere la lisca • avere la zeppola	LAB
 b2:1250	B2	List	a ruse	astuzia • stratagemma	DE
 b2:1251	B2	listig	crafty	astuto • furbo	DE
 b2:1252	B2	Litfaßsäule	an advertising pillar	colonna per affissioni	DE
@@ -7039,7 +7039,7 @@ b2:1484	B2	Rabbiner	a rabbi	rabbino	DE
 b2:1485	B2	Radierung	an etching	acquaforte	DE
 b2:1486	B2	Radioaktivität	radioactivity	radioattività	DE
 b2:1488	B2	raffiniert	refined	raffinato • ricercato	LAB
-b2:1489	B2	Rain	a field margin	proda • margine del campo	DE
+b2:1489	B2	Rain	a field margin	margine del campo • proda	LAB
 b2:1490	B2	ranzig	rancid	rancido	DE
 b2:1491	B2	rau	rough • hoarse	ruvido • rauco	LAB
 b2:1492	B2	Rauchwaren	furs	pellicce	DE
@@ -7598,7 +7598,7 @@ b2:2140	B2	Ehrlichkeit	honesty	onestà	DE
 b2:2141	B2	Perspektive	a perspective	prospettiva	DE
 b2:2143	B2	Trompete	a trumpet	tromba	DE
 b2:2144	B2	schwindlig	dizzy	con le vertigini	DE
-b2:2145	B2	abwischen	wipe off	pulire	DE
+b2:2145	B2	abwischen	wipe off	pulire • togliere	LAB
 b2:2146	B2	Knecht	a farmhand	bracciante • garzone di fattoria	LAB
 b2:2147	B2	Reiz	appeal	fascino	DE
 b2:2148	B2	Pasta	pasta	pasta	DE
@@ -7927,14 +7927,14 @@ b2:2562	B2	bemerkenswert	remarkable	notevole	DE
 b2:2563	B2	Abschaum	scum	feccia	DE
 b2:2564	B2	andermal	another time	un'altra volta	DE
 b2:2566	B2	hinrichten	execute	giustiziare	DE
-b2:2567	B2	Profil	a profile	inconcepibile	LAB
-b2:2568	B2	unfassbar	inconceivable	incredibile	DE
+b2:2567	B2	Profil	a profile	profilo	DE
+b2:2568	B2	unfassbar	inconceivable	inconcepibile	LAB
 b2:2569	B2	weltweit	worldwide	in tutto il mondo	DE
 b2:2571	B2	zukommen	come towards	avvicinarsi	DE
 b2:2572	B2	Perle	a pearl	perla	DE
 b2:2573	B2	biologisch	biological	biologico	DE
 b2:2574	B2	Komplize	an accomplice	complice	DE
-b2:2575	B2	Ranger	a ranger	ranger	DE
+b2:2575	B2	Ranger	a ranger	guardaparco • guardia forestale	LAB
 b2:2576	B2	Wurzel	a root	radice	DE
 b2:2577	B2	Produzent	a producer	produttore	DE
 b2:2578	B2	komplex	complex	complesso	DE
@@ -8378,7 +8378,7 @@ c1:236	C1	Betriebskosten	operating costs	costi di esercizio	DE
 c1:237	C1	Betriebssystem	an operating system	sistema operativo	DE
 c1:238	C1	bevollmächtigen	empower	autorizzare • delegare	DE
 c1:239	C1	bevorstehend	forthcoming	imminente • prossimo	DE
-c1:241	C1	Beweismaterial	physical evidence	materiale probatorio	DE
+c1:241	C1	Beweismaterial	physical evidence	prove materiali	LAB
 c1:243	C1	Bezugsperson	a contact person • an attachment figure	persona di riferimento	DE
 c1:244	C1	Bildhauerkunst	sculpture	scultura	DE
 c1:245	C1	Bilanz	a balance sheet	bilancio	DE

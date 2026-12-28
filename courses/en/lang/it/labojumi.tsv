@@ -1,6 +1,5 @@
 id	glosa	kods	iemesls
 a1:46	medico • dottore • dottoressa	A	doctor = abi dzimumi, medico pirmais; DUBL, Biblioteka
-a1:54	momento • attimo	A	trūka parastākā vārda; Biblioteka: moment = momento, attimo
 a1:64	vasca da bagno	P	bath = vanna, ne vannas istaba; Biblioteka, PONS
 a1:68	fare il bagno (nella vasca)	P	bez precizējuma nozīmē arī peldēties; Biblioteka: vasca
 a1:78	vicino a • accanto a	N	„da” ir vācu bei (pie kāda mājās), ne by; Biblioteka: by = vicino, accanto
@@ -106,6 +105,7 @@ a2:146	assegnare • applicare	P	incaricare prasa cilvēku, assign = uzdot uzdev
 a2:151	allevare • crescere	N	prendere in giro ir vācu aufziehen; Biblioteka: bring up = crescere, allevare
 a2:160	irradiare • emanare	N	trasmettere = pārraidīt, NOZĪME: siltums, gaisma; Biblioteka, PONS
 a2:173	distributore automatico	N	macchina = mašīna vispār vai auto; Biblioteka
+a2:184	calzoncini da bagno • costume da bagno (da uomo)	2S	costume da bagno ir jebkurš peldkostīms, arī sieviešu; swimming trunks = tikai vīriešu peldbikses; PONS: Badehose = calzoncini da bagno
 a2:187	ferrovia • binario	R	trūka „track”; Biblioteka
 a2:192	palloncino • mongolfiera	A	NOZĪME min arī gaisa balonu; Biblioteka
 a2:193	nastro • spago	R	legame = saite (attiecības), ne string; Biblioteka, PONS
@@ -132,6 +132,7 @@ a2:389	incartare • avvolgere	A	pievienots „ietīt”; Wikt en wrap: avvolger
 a2:403	pattinaggio su ghiaccio	P	pattinaggio vien ir arī skrituļslidošana; PONS Eislaufen
 a2:416	o (o … o …)	P	jāatšķir no or = o; PONS entweder … oder = o … o
 a2:418	venire a sapere • scoprire	P	sperimentare = pieredzēt, neder; Wikt en find out: scoprire
+a2:432	aspettarsi • aspettare	2S	NOZĪME ir „think something will happen; not wait”; aspettare vispirms ir „gaidīt (wait)”, tāpēc pirmais jābūt aspettarsi; Wikt aspettarsi = to expect
 a2:444	scomparto • materia	R	trūka mācību priekšmeta; Wikt en subject: materia
 a2:481	solido • sodo	P	firm = stingrs uz tausti; fermo = nekustīgs; PONS sodo = fest, hart
 a2:548	sentiero pedonale • sentiero	N	marciapiede = ietve (pavement); Wikt sentiero = path
@@ -173,9 +174,10 @@ a2:953	mobili • mobilio	P	kopnozīme, ne viena mēbele; Wikt en furniture: mob
 a2:994	prodotto alimentare • alimento	F	vajag vienskaitli; Wikt alimento
 a2:995	cioè • vale a dire	N	infatti = jo, patiešām, nav namely; Wikt en namely, PONS nämlich
 a2:1024	tagliatelle • noodles	P	pasta = pasta (b2:2148) un plašāks; Wikt en noodle: tagliatella, noodle
-a2:1027	noce • frutta a guscio	P	noce vien ir arī valrieksts; Wikt frutta a guscio = nuts
+a2:1027	noce • frutto a guscio	2S	angļu vārds ir vienskaitlī (a nut), „frutta a guscio” ir kopnozīme (nuts); Wikt guscio = shell (of a nut), forma „frutto a guscio” vārdnīcā nav apstiprināta
 a2:1035	stufa	N	te krāsns apkurei; forno = cepeškrāsns (a2:183); Wikt en stove: stufa (heater)
 a2:1051	confezione • imballaggio	P	pacchetto = paciņa; Wikt en packaging, PONS Verpackung = imballaggio
+a2:1065	pensione	2S	affittacamere vārdnīcās ir persona (istabu izīrētājs), ne viesu nams; PONS affittacamere = Vermieter(in), Wikt landlord; Wikt en guesthouse = pensione
 a2:1113	addetto alle pulizie • donna delle pulizie	P	cleaner nav tikai sieviete; Wikt en cleaner
 a2:1117	ricevuta • scontrino	A	trūka čeka; Wikt en receipt: scontrino, PONS
 a2:1129	spazio • posto	P	stanza = room, ne space
@@ -219,6 +221,7 @@ a2:1479	sacchetto di carta • busta di carta	P	jābūt „papīra”; Wikt en p
 a2:1490	invano • inutilmente	N	gratis = bez maksas; Wikt en in vain: invano
 a2:1491	cambiare treno	P!	change trains; „mezzo” = jebkurš transports
 a2:1500	lezione • ora di lezione	P!	insegnamento = teaching; atšķir no b2:2315 lezione
+a2:1518	esigere • pretendere	2S	demand = stingri pieprasīt; chiedere ir „jautāt, lūgt” (ask); PONS verlangen (fordern) = esigere, pretendere, Wikt pretendere = to demand
 a2:1522	vario • diverso	P	various vispirms ir vario; Wikt en various
 a2:1533	davanti (passando) • oltre • finito	P	trūka „garām”; Wikt en past: davanti, oltre = past
 a2:1538	tarda mattinata	P!	late morning, ne viss rīts; mattinata Wikt
@@ -249,6 +252,7 @@ b1:9	offerta speciale • promozione	P	«azione» itāliski nav veikala akcija (
 b1:21	indicazione • indizio • segno	A	DUBL: arī pazīme; „dato” = dati
 b1:37	riduzione • diminuzione	N	smantellamento = nojaukšana (Abbau); W
 b1:38	ridurre • diminuire	N	smantellare = nojaukt (abbauen); W
+b1:51	dissuadere • scoraggiare	2S	«trattenere» = aizkavēt, aizturēt (abhalten), ne atturēt ar iebiedēšanu; W scoraggiare = deter, PONS trattenere = zurückhalten, aufhalten
 b1:56	esame finale • esame di maturità	P	maturità viena pati = arī briedums
 b1:57	diplomato • maturando	P	skolu beidzis; W diplomato = school-leaver, US high school graduate
 b1:59	svolgimento • corso	P	procedura = kārtība, procedūra; te norise; W, PONS decorso
@@ -259,11 +263,13 @@ b1:69	demolire • abbattere	N	strappare = noraut (abreißen); W
 b1:73	conclusione • fine	P	CITUR c2:6 conclusione = secinājums
 b1:74	sezione • tratto • fase	R	trūka „a stage”; W
 b1:75	copiare • trascrivere	N	ammortizzare = norakstīt (grāmatvedībā); W
+b1:76	fuori mano • in disparte	2S	out of the way = nomaļus; «lontano» = tālu vispār; W fuori mano / fuorimano
 b1:79	posare • deporre	N	togliersi = noņemt sev (cepuri); W
 b1:83	laurearsi • diplomarsi	P	graduate = pabeigt mācības; „portare a termine” par plašu; W
 b1:90	coltivazione dei campi • agricoltura	P!	agricoltura aptver arī lopkopību; kolokācija jāpārbauda, coltivazione W
 b1:96	vena • vaso sanguigno	R	trūka „a blood vessel”; W
 b1:115	risposta positiva • consenso	P!	„eco” viens pats = atbalss; savienojums jāpārbauda
+b1:116	collegare • connettere	2D	trūkst pamatnozīmes „savienot, saistīt”; «ricollegarsi» = atsaukties, atkal pieslēgties (anknüpfen an), «allacciare» galvenokārt = sasiet; W collegare = to link, connettere sinonīms, PONS collegare = verbinden
 b1:117	rincorsa	N	tentativo = mēģinājums (Anlauf)
 b1:128	prova (di un abito)	P	prova viena pati = pierādījums, mēģinājums
 b1:129	appellativo	N	formula di saluto = sveiciena formula; PONS Anrede: appellativo
@@ -287,6 +293,7 @@ b1:259	fabbisogno • requisito	P	trūka prasība; W
 b1:277	trasportare	N	promuovere = paaugstināt amatā (befördern)
 b1:289	celebrare • commemorare	N	commettere = pastrādāt (begehen); W, PONS
 b1:299	concetto • nozione	N	termine = vārds, termins; W
+b1:320	caustico • pungente	2D	trūkst tiešās nozīmes „kodīgs, ķīmiski kodinošs”; «mordace» = tikai dzēlīgs; W caustico = caustic (abas nozīmes), PONS caustico = ätzend, beißend
 b1:323	aderire • iscriversi • unirsi	A	DUBL; W
 b1:329	occupare (spazio, tempo)	N	comprovare = pierādīt (belegen); W
 b1:335	qualsiasi • qualunque	P	„a piacere” ir apstākļa izteiksme, ne determinants; W
@@ -304,6 +311,7 @@ b1:433	ricevere • andare ad abitare in	R	trūka „move into”; percepire = s
 b1:475	vero caffè • caffè in chicchi	P	real coffee = ne aizstājējs; caffè in chicchi PONS (Bohnenkaffee)
 b1:500	in fiamme • ardente	P	on fire; bruciante = dedzinošs; W
 b1:502	combustibile • carburante	A	DUBL: arī degviela; W
+b1:506	pezzo	2S	«boccone» = kumoss, ne biezs gabals; W boccone = mouthful, morsel, PONS Bissen, Happen; Brocken = pezzo
 b1:514	pozzo	N	fontana = strūklaka; W
 b1:561	ne • ci • a ciò	R	trūka „about it” (ne: parlarne, pensarne)
 b1:564	compreso • tra cui	A	DUBL; W
@@ -365,7 +373,7 @@ b1:1118	lucido • patinato	N	splendido = lielisks, nevis spīdīgs; Vikivārdn�
 b1:1127	contemporaneamente • allo stesso tempo	F	simultaneo ir īpašības vārds; Vikivārdnīca allo stesso tempo = at the same time
 b1:1146	carbone di legna • carbonella	P	charcoal = kokogles vispār, ne tikai griliem; PONS Holzkohle = carbone di legna
 b1:1150	grossolano • ruvido • maleducato	R	trūka rude = nepieklājīgs; Vikivārdnīca ruvido = coarse, maleducato = rude
-b1:1161	cereali decorticati • semola	P!	farinata = biezputra (Grütze), nevis putraimi; decorticato = hulled Vikivārdnīcā, viss izteiciens nav atrasts
+b1:1161	cereali decorticati	2S	semola = manna, smalki malti kviešu milti vai klijas, nevis putraimi; PONS semola = Grieß, Kleie; Vikivārdnīca semola = semolina, bran
 b1:1164	favorevole • vantaggioso	N	conveniente galvenokārt = lēts, izdevīgs (günstig); PONS vantaggioso = vorteilhaft, günstig
 b1:1165	tenuta • proprietà terriera	P	bene = labums, manta; PONS tenuta = Landgut, proprietà terriera
 b1:1169	ciocca di capelli	P	ciuffo = kušķis (Haarbüschel); Vikivārdnīca ciocca = lock (of hair)
@@ -429,6 +437,7 @@ b1:1550	frusciare	P	crepitare = sprakšķēt, vācu knistern; Vikivārdnīca fru
 b1:1557	successone • grande successo	N	scoop = žurnālista sensācija, vācu Knüller nozīme
 b1:1566	colonna (di veicoli, di persone)	P	citādi vienāda ar b1:2394 colonna
 b1:1581	concreto • specifico	R	trūka specific; Vikivārdnīca specifico = specific
+b1:1584	cibo in scatola • scatoletta	2S	conserva = arī mājas ievārījumi un konservējumi burkās; tinned food = ēdiens skārda kārbā; Vikivārdnīca scatola = tin, can, conserva = conserve, preserve; izteiciena cibo in scatola vietējās vārdnīcās nav
 b1:1607	potente • forte	P	robusto = spēcīgas miesasbūves; Vikivārdnīca, PONS potente = powerful
 b1:1612	cantare (del gallo)	P	kails cantare = dziedāt (sing)
 b1:1622	erba aromatica • erba medicinale • cavolo	P	erba = zāle (grass); Vikivārdnīca herb = erba aromatica, erba medicinale
@@ -494,6 +503,8 @@ b1:2180	cipria	N	talco = talks, vācu Puder; Vikivārdnīca face powder = cipria
 b1:2199	frusta • frullino	P	frullino = putotājs ar rokturi (Quirl); Vikivārdnīca whisk, PONS Schneebesen = frusta
 b1:2210	ergersi • innalzarsi	N	sporgere = izvirzīties, vācu ragen; Vikivārdnīca innalzarsi = to rise, tower over
 b1:2211	cornice • struttura	R	ambito = joma, vācu Rahmen; Vikivārdnīca struttura = frame, framework
+b1:2250	relazione • presentazione	2S	angļu ierakstā divi vārdi, a presentation nav tieši segts; PONS Präsentation = presentazione
+b1:2255	governare	2S	regnare = valdīt kā karalim (reign), nāk no vācu regieren; Vikivārdnīca regnare = to reign; PONS regieren (vt) = governare
 b1:2262	abbondante • copioso	P	ricco = bagāts (reich); Vikivārdnīca, PONS copioso = reichlich
 b1:2278	irritare (pelle, occhi)	P	stuzzicare = ķircināt; citādi pārklājas ar b1:1975
 b1:2285	relativo	N	relativamente ir apstākļa vārds
@@ -503,6 +514,7 @@ b1:2306	dirigere • puntare	R	trūka aim = tēmēt; Vikivārdnīca aim, PONS pu
 b1:2312	bestiame • bovini	P	manzo = liellopu gaļa, vērsis; Vikivārdnīca cattle = bestiame, bovini
 b1:2316	incontro di lotta	P!	lotta ir cīņa vispār (tā jau b1:2315); a wrestling match = cīkstēšanās mačs; PONS lotta=Ringkampf, savienojums vārdnīcā nav
 b1:2319	gocciolare • colare	P	scorrere = plūst; trickle = lēni, tievā strūklā; Vikiv. trickle=gocciolare
+b1:2323	crepa • incrinatura	2D	strappo = plīsums audumā vai papīrā; crack = plaisa; PONS incrinatura=Sprung, Riss (stiklā, porcelānā), crepa=Riss (sienā)
 b1:2327	tubo • tubatura	N	canna = niedre, stobrs, makšķere; PONS tubatura=Rohrleitung
 b1:2328	tubo • forno	R	trūka otrā vārda oven; a2:183 forno
 b1:2352	grido • richiamo	N	reputazione = slava (vācu Ruf); a call = richiamo; PONS richiamo=Ruf
@@ -551,6 +563,7 @@ b1:2663	fermaglio • fermacapelli	R	fibbia = jostas sprādze; Vikiv. fermacapel
 b1:2676	cenare • pranzare	P	mangiare = ēst vispār; dine = ieturēt maltīti; PONS cenare
 b1:2683	repertorio	P	cartellone, programma = sezonas programma; PONS repertorio=Repertoire
 b1:2686	punta • estremità	N	vetta = kalna virsotne; Vikiv. tip=punta, estremità
+b1:2699	cavallo (negli scacchi)	2S	cavallo viens pats = zirgs (tā pati glosa a1:474 a horse); te šaha figūra
 b1:2700	siringa	N	iniezione = injekcija, ne šļirce; PONS siringa
 b1:2702	acqua minerale frizzante	P	acqua minerale var būt arī negāzēts (tā b1:3567)
 b1:2712	pungiglione	N	spina = ērkšķis; PONS pungiglione=Stachel
@@ -623,6 +636,7 @@ b1:3282	casuale • accidentale	F	per caso ir apstākļa vārds; PONS accidental
 b1:3291	nesso • connessione	N	contesto = konteksts; PONS nesso=Zusammenhang, connessione=Verbindung (fra due fatti)
 b1:3292	sala (di teatro) • platea	P	sala viena pati = istaba, zāle
 b1:3306	ramoscello • rametto	N	ramo = zars, twig = mazs zariņš; Vikiv. twig=rametto, ramoscello
+b1:3357	sfida • ribellione	2D	ostinazione, caparbietà = stūrgalvība (vācu Trotz); defiance = atklāta nepakļaušanās; saskan ar b1:2927 defiant; Vikiv. sfida=defiance, PONS ribellione=Rebellion
 b1:3370	batteria ricaricabile	P	batteria viena pati = jebkura baterija; PONS ricaricabile=aufladbar
 b1:3374	ente pubblico • ufficio pubblico	P	ufficio viens pats = birojs; PONS Amt=ufficio, ente
 b1:3381	acquistare • acquisire	A	acquire arī = iegūt; PONS acquisire=erwerben
@@ -684,6 +698,7 @@ b2:92	astro (fiore)	P	astro arī debess spīdeklis; PONS Aster = astro
 b2:94	energia nucleare	P	nuclear = nucleare, ierastais termins; vārdnīca nucleare
 b2:98	imporsi a	F	trūka prievārda (on)
 b2:100	spiegazione • chiarimento	P	informazione nav explanation; vārdnīca spiegazione
+b2:102	colpo d'occhio	2S	senso della misura = mēra izjūta pārnestā nozīmē (PONS senso delle proporzioni = fig.), angļu vārds ir tikai par attālumu; pēc nozīmes
 b2:103	superficialità	P	esteriorità = ārišķība; vārdnīca superficialità
 b2:104	osservazione • commento • espressione	P	comment = piezīme; vārdnīca osservazione = remark
 b2:105	esporre • sospendere	N	trovare da ridire nav
@@ -698,14 +713,17 @@ b2:150	promozione	N	trasporto nav
 b2:152	desiderare • bramare	N	pretendere = pieprasīt
 b2:155	accontentarsi di	F	trūka prievārda (with)
 b2:162	casuale • secondario	N	di passaggio, per inciso ir apstākļa vārdi; vārdnīca secondario
+b2:163	senza precedenti • inaudito	2S	ineguagliabile = nesasniedzams, nepārspējams, nevis nebijis; PONS beispiellos, vārdnīca inaudito = unprecedented
 b2:166	essere d'accordo • concordare	P	approvare = approve; W concordare
 b2:167	partecipare a • assistere a • presenziare	A	trūka galvenās nozīmes; W partecipare
 b2:168	incidere (con acido) • mordenzare (legno)	P	decapare nav ne etch, ne stain; en→it incidere, mordenzare
 b2:172	ribadire • riaffermare	P	confermare = confirm; vārdnīca ribadire, riaffermare = reaffirm
 b2:179	rianimare • ravvivare	P	atgriezt dzīvē; vārdnīca rianimare
+b2:182	esporre • impressionare	2S	illuminare = apgaismot, nav expose (filmu); PONS belichten = esporre, impressionare (FOTO) = belichten
 b2:196	nominare	N	chiamare nav
 b2:198	basarsi su • fondarsi su	F	trūka prievārda (on)
 b2:204	limitarsi a	F	trūka prievārda (to)
+b2:207	ossessionato • posseduto	2S	secība otrādi nekā angļu vārdos obsessed • possessed; pēc nozīmes
 b2:211	scorta • inventario	N	consistenza nav
 b2:216	irradiare	N	illuminare = apgaismot
 b2:217	contestare	N	sostenere le spese nav
@@ -715,6 +733,7 @@ b2:221	affermare • asserire	P	assicurare = apgalvot, lai pārliecinātu, arī 
 b2:227	bottino • preda	N	trofeo nav
 b2:233	irrigazione	N	impianto d'irrigazione nav
 b2:239	rapporto • relazione	N	fodera nav; vārdnīca relazione = relation, connection
+b2:240	riguardo a • per quanto riguarda	2S	relativo a ir īpašības vārds, vajag prievārdu; PONS bezüglich = per quanto riguarda, relativo = agg
 b2:249	legame • vincolo	N	attacco nav
 b2:257	visivo (arti) • educativo	P	formativo, figurativo neprecīzi; vārdnīca visivo, educativo
 b2:259	gonfiarsi	N	pavoneggiarsi nav
@@ -725,8 +744,10 @@ b2:295	segno di bruciatura • cicatrice da ustione	P	ustione = apdegums; PONS s
 b2:310	gobba	N	schiena = mugura
 b2:311	manico • gruccia	N	staffa nav; secība kā angļu vārdos
 b2:321	civico • borghese	P	civile daudznozīmīgs; en→it civico
+b2:341	imbrunire • albeggiare	2S	secība otrādi nekā angļu vārdos get dark • dawn; pēc nozīmes
 b2:343	fumare • emettere vapore	P	evaporare = iztvaikot; vārdnīca emettere, vapore
 b2:363	ponte (di nave)	P	ponte arī tilts; vārdnīca ponte = deck
+b2:369	per te • per amor tuo	2S	per causa tua galvenokārt = tevis (vainas) dēļ, for your sake = tavā labā; PONS deinetwegen = per te; „per amor tuo” vārdnīcā nav pārbaudīts
 b2:381	quello (che) • quella (che)	A	the one arī sieviešu dzimtē; DUBL quella
 b2:392	alimenti dietetici	P	alimentazione = uztura veids; vārdnīca alimento, dietetico
 b2:398	asse del pavimento • ingresso	P	pavimento = grīda, ne grīdas dēlis; PONS asse
@@ -772,21 +793,28 @@ b2:622	essere omesso • sfuggire di mente	P	cadere = krist; vārdnīca omettere
 b2:629	astenersi da	F	trūka prievārda (from)
 b2:632	indebolire	N	confutare = atspēkot
 b2:635	sbarazzarsi di • liberarsi di	F	trūka prievārda (of)
+b2:640	rinunciare a	2S	renounce ir pārejošs, trūkst prievārda „a” (kā citās labotajās rindās); pēc gramatikas
+b2:657	infiammazione • accensione	2S	secība otrādi nekā angļu vārdos inflammation • ignition; pēc nozīmes
 b2:669	satellite naturale	P	natural satellite nav tikai Mēness
 b2:674	produttivo • fruttuoso	N	abbondante nav
+b2:676	sublime • in rilievo	2S	secība otrādi nekā angļu vārdos sublime • raised; pēc nozīmes
 b2:681	intuizione • comprensione	P	conoscenza = zināšanas; en→it intuizione = insight
 b2:683	decreto • ordinanza	N	condono nav
 b2:695	apertura • inaugurazione	N	comunicazione nav
 b2:697	ricattare	N	estorcere = izspiest (extort)
 b2:704	uccidere a colpi di arma da fuoco	N	fucilare = sodīt ar nošaušanu
+b2:709	scorgere • discernere	2S	vedere par vispārīgu, desumere = secināt (vācu ersehen), nav discern; PONS discernere = klar erkennen, scorgere = bemerken
 b2:725	minerale metallifero	P	minerale = arī jebkurš minerāls; PONS Erz = minerale metallico, vārdnīca metallifero
 b2:730	budget • bilancio	A	bilancio arī bilance; vārdnīca budget
 b2:738	pianta esotica • animale esotico	N	persona esotica nav domāta
+b2:753	omissione di soccorso • fuga del conducente	2S	hit-and-run ierastais termins ir omissione di soccorso; vārdnīca omissione di soccorso = hit and run, PONS Fahrerflucht = fuga del conducente
 b2:768	montatura • versione (di un testo)	P	formulazione = formulējums; vārdnīca versione
 b2:775	sensibilità • delicatezza • tatto	A	trūka galvenā vārda; W sensibilità
 b2:780	catene • ceppi	F	daudzskaitlis kā angļu vārdam
+b2:804	fugace • superficiale	2S	volatile = gaistošs (ķīmijā), nav fleeting • cursory; PONS flüchtig 4. (CHEM) volatile
 b2:816	formale • ufficiale	P	corretto = pareizs; vārdnīca ufficiale
 b2:825	indiscutibile • indubbio	F	senza dubbio ir apstāklis; vārdnīca indubbio
+b2:826	gruppo parlamentare	2S	fazione = grupējums, šķelšanās partijā, ne parlamenta frakcija; PONS Fraktion = gruppo parlamentare, fazione = Faktion
 b2:828	fresa	N	fresatore = frēzētājs (cilvēks); vārdnīca fresa = milling cutter
 b2:843	conformarsi • ubbidire	P	comply = ievērot, paklausīt; en→it conformarsi, vārdnīca ubbidire
 b2:862	richiesto	P	corrente, comune = parasts; PONS gängig (Ware) = richiesto
@@ -797,7 +825,9 @@ b2:880	commemorare • ricordare	N	avere intenzione di nav
 b2:888	seguito • entourage	N	corteo = gājiens; vārdnīca entourage
 b2:892	obiezione • argomento contrario	P	replica = atbilde; PONS Gegenargument = obiezione
 b2:893	contrasto • opposizione	N	contraddizione = pretruna, contrario = pretējais; vārdnīca opposizione
+b2:895	dovuto • appartenente a	2S	secība otrādi nekā angļu vārdos proper • belonging to, un trūkst prievārda „a”; pēc nozīmes
 b2:902	di buon umore	P	trūka „labā”; PONS di buon umore
+b2:909	amante	2S	amato = mīļotais (kuru mīl), lover = mīļākais; PONS Geliebte = amante
 b2:911	importanza	N	validità = derīgums; vārdnīca importanza = significance
 b2:912	coniuge • consorte	P	marito tikai vīrs; vārdnīca coniuge = spouse
 b2:936	silenziosamente • senza rumore	F	silenzioso ir īpašības vārds; en→it silenziosamente
@@ -811,6 +841,7 @@ b2:1002	guardare a bocca aperta • guardare imbambolato	P	fissare = cieši skat
 b2:1004	calore intenso • calore ardente	P	brace = ogles; vārdnīca intenso
 b2:1022	temere • provare orrore	P	en→it dread = temere
 b2:1024	grave • serio	N	rilevante = būtisks
+b2:1033	sogghignare • ghignare	2S	sorridere = smaidīt, par vispārīgu; PONS grinsen = [sog]ghignare
 b2:1047	gentilezza • bontà • qualità	A	kindness = laipnība; W gentilezza
 b2:1069	cuffia • cofano	P	motora pārsegs = cofano; en→it, PONS
 b2:1071	capofamiglia	P	padrone di casa = mājas īpašnieks; en→it capofamiglia
@@ -847,7 +878,7 @@ b2:1234	malattia cronica	N	sofferenza = ciešanas; esošā glosa
 b2:1235	tollerabile • passabile	P	discreto = diezgan labs; PONS tollerabile
 b2:1239	docente universitario	P	lettore = valodas pasniedzējs, redattore = redaktors; PONS docente universitario
 b2:1242	insegna al neon • insegna luminosa	P	neon sign; pubblicità luminosa vispārīgāk; PONS insegna
-b2:1249	parlare con la lisca • parlare con la zeppola	N	bisbigliare = čukstēt; EN→IT lisp
+b2:1249	avere la lisca • avere la zeppola	2S	parastais izteiciens ir ar „avere”, ne „parlare con”; PONS lispeln: avere la lisca
 b2:1258	slogan • motto	N	parola d'ordine = arī parole; PONS motto
 b2:1269	dirottatore • pirata dell'aria	P	parastais vārds; PONS dirottatore
 b2:1274	acido gastrico	N	succhi gastrici = kuņģa sula; esošā glosa
@@ -882,6 +913,7 @@ b2:1466	comitato esecutivo • presidium	R	presidenza = priekšsēdētāja amats
 b2:1478	qualificarsi • qualificare	A	arī iegūt kvalifikāciju; esošais qualificare
 b2:1481	di fronte in diagonale	P!	trūka „slīpi”; vārdkopa vārdnīcā nav
 b2:1488	raffinato • ricercato	N	astuto = viltīgs; PONS ricercato (maniere)
+b2:1489	margine del campo • proda	2S	proda pirmām kārtām ir krasts, mala pie ūdens (PONS Ufer, vārdnīca „edge of the shore”); skaidrāko variantu likt pirmo
 b2:1491	ruvido • rauco	N	rude = skarbs; esošā glosa
 b2:1507	disordinato • irregolare	P	senza regole = bez noteikumiem; esošais irregolare
 b2:1511	movimento • emozione	N	impulso = tieksme; moto = arī motocikls; esošie vārdi (b1:422, b2:2534)
@@ -983,6 +1015,7 @@ b2:2119	da che cosa	P	from = da; di che cosa = par ko
 b2:2123	schifoso • marcio	A	arī sapuvis; vārdnīca marcio
 b2:2130	fare una smorfia	P	storcere = saliekt, bez „bocca” nav skaidrs; PONS smorfia
 b2:2131	recinzione • steccato	P	recinto vispirms = iežogojums; PONS recinzione, steccato
+b2:2145	pulire • togliere	2S	wipe off = noslaucīt nost, pulire viens ir „tīrīt”; PONS abwischen: pulire, togliere qc da qc
 b2:2146	bracciante • garzone di fattoria	P	servo = kalps vispār; EN→IT farmhand garzone di fattoria, PONS Knecht
 b2:2150	di che cosa (materiale)	P	made out of what = di che cosa; da che cosa tagad b2:2119
 b2:2157	su di esso • il proprio turno	R	vicino = blakus, formāts ar „;”; PONS turno
@@ -1028,7 +1061,8 @@ b2:2513	unico • una tantum	A!	unico viens pats sakrīt ar unique (b2:2410); un
 b2:2522	redigere • stilare	P	creare = radīt; te sastādīt dokumentu; PONS redigere, stilare
 b2:2532	in cui • nel quale	P	e inoltre = un turklāt (vācu wobei); angļu in which = kurā
 b2:2553	guasto • viziato	A	trūka „izlutināts”; PONS viziato
-b2:2567	inconcepibile	P	incredibile = neticams; PONS inconcepibile
+b2:2568	inconcepibile	2D	labojums nonācis pie b2:2567; inconceivable = inconcepibile, incredibile ir tikai „neticams”; PONS unfassbar: inconcepibile, Vikivārdnīca inconcepibile: inconceivable
+b2:2575	guardaparco • guardia forestale	2S	domātā nozīme ir meža vai parka sargs, „ranger” itāliski to skaidri nepasaka; Vikivārdnīca guardaparco: forester, game warden; guardia forestale: forest ranger
 b2:2597	divorare • sbafare (colloquiale)	P	mangiare ir tikai „ēst”; PONS divorare, sbafare
 b2:2601	distinto • illustre	A	trūka „ievērojams”; PONS illustre
 b2:2602	programmare • fissare (una data)	P	fissare viens pats = arī blenzt (b2:2590); tikai precizējums
@@ -1089,6 +1123,7 @@ c1:208	rivendicare • esigere	N	impegnare = aizņemt (laiku), vācu beanspruche
 c1:214	bilaterale	N	reciproco = savstarpējs (mutual); Vikivārdnīca bilaterale
 c1:220	svantaggiare	N	discriminare = diskriminēt, cits vārds
 c1:227	vocazione	N	appello = apelācija, uzsaukums (vācu Berufung)
+c1:241	prove materiali	2S	physical evidence = lietiskie pierādījumi (priekšmeti); materiale probatorio = pierādījumu materiāls vispār (PONS Beweismaterial: materiale probante); vārdkopa vārdnīcā nav apstiprināta
 c1:250	cittadino tedesco	P	RFT un „rietumvācietis” ir vēsturiski; angļu German citizen = Vācijas pilsonis
 c1:256	sopraggiungere • saltare fuori	N	intromettersi = iejaukties; Vikivārdnīca saltare fuori, sopraggiungere
 c1:279	registrato • raccomandato (lettera)	P	galvenais ir „reģistrēts”; raccomandato tikai par vēstuli; Vikivārdnīca registrato

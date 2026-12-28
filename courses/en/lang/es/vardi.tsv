@@ -1,5 +1,5 @@
 id	level	de	en	glosa	avots
-a1:0	A1	Apfel	an apple	una manzana	DE
+a1:0	A1	Apfel	an apple	manzana	LAB
 a1:1	A1	Brot	bread	pan	DE
 a1:2	A1	Wasser	water	agua	DE
 a1:3	A1	Haus	a house	casa	DE
@@ -34,9 +34,9 @@ a1:31	A1	anhalten	stop	parar	DE
 a1:32	A1	Angst	a fear	miedo	DE
 a1:33	A1	angenehm	pleasant	agradable	DE
 a1:34	A1	Antenne	an aerial	antena	DE
-a1:35	A1	Antwort	an answer	la respuesta	DE
+a1:35	A1	Antwort	an answer	respuesta	LAB
 a1:36	A1	antworten	answer	responder	DE
-a1:37	A1	Anzug	a suit	un traje	DE
+a1:37	A1	Anzug	a suit	traje	LAB
 a1:38	A1	Apfelbaum	an apple tree	manzano	DE
 a1:40	A1	Aprikose	an apricot	albaricoque	DE
 a1:41	A1	April	April	abril	DE
@@ -52,7 +52,7 @@ a1:51	A1	aufpassen	be careful	tener cuidado	DE
 a1:52	A1	aufstehen	get up	levantarse	LAB
 a1:53	A1	aufwärts	upwards	hacia arriba	DE
 a1:54	A1	Auge	an eye	ojo	DE
-a1:55	A1	Augenblick	a moment	un instante	DE
+a1:55	A1	Augenblick	a moment	instante	LAB
 a1:56	A1	August	August	agosto	DE
 a1:57	A1	aus	out of	de • fuera de	DE
 a1:58	A1	auf dem Boden	on the floor	en el suelo	DE
@@ -70,23 +70,23 @@ a1:70	A1	Balkon	a balcony	balcón	DE
 a1:71	A1	Ball	a ball	pelota	DE
 a1:72	A1	Banane	a banana	plátano	DE
 a1:73	A1	Bauch	a belly	barriga	DE
-a1:74	A1	Baum	a tree	un árbol	DE
+a1:74	A1	Baum	a tree	árbol	LAB
 a1:75	A1	bedeuten	mean	significar	DE
 a1:76	A1	Erdbeere	a strawberry	fresa	DE
 a1:77	A1	beginnen	begin	empezar	DE
 a1:78	A1	bei	by	junto a • cerca de	LAB
 a1:79	A1	beide	both	ambos	DE
 a1:80	A1	Bein	a leg	pierna	DE
-a1:81	A1	Beispiel	an example	un ejemplo	DE
+a1:81	A1	Beispiel	an example	ejemplo	LAB
 a1:82	A1	bekommen	get	recibir • conseguir	LAB
 a1:83	A1	benutzen	use	usar	DE
 a1:84	A1	Berg	a mountain	montaña	DE
 a1:85	A1	besser	better	mejor	DE
 a1:86	A1	beste	best	el mejor	DE
-a1:87	A1	Besuch	a visit	una visita	DE
+a1:87	A1	Besuch	a visit	visita	LAB
 a1:88	A1	Besucher	a visitor	visitante	DE
 a1:89	A1	besuchen	visit	visitar	DE
-a1:90	A1	Bett	a bed	la cama	DE
+a1:90	A1	Bett	a bed	cama	LAB
 a1:91	A1	bis	until	hasta	DE
 a1:92	A1	bisschen	a bit	un poco	DE
 a1:93	A1	bitte	please	por favor	DE
@@ -100,7 +100,7 @@ a1:100	A1	blau	blue	azul	DE
 a1:101	A1	bleiben	stay	permanecer	DE
 a1:102	A1	Bleistift	a pencil	lápiz	DE
 a1:103	A1	blond	blond	rubio	DE
-a1:104	A1	Blume	a flower	una flor	DE
+a1:104	A1	Blume	a flower	flor	LAB
 a1:105	A1	Boot	a boat	barca • bote	DE
 a1:106	A1	brauchen	need	necesitar	DE
 a1:107	A1	braun	brown	marrón	DE
@@ -125,7 +125,7 @@ a1:126	A1	da	there	ahí • allí	DE
 a1:127	A1	danken	thank	agradecer	DE
 a1:128	A1	dann	then	entonces	DE
 a1:130	A1	dass	that	que	DE
-a1:131	A1	Datum	a date	la fecha	DE
+a1:131	A1	Datum	a date	fecha	LAB
 a1:132	A1	dein	your	tu • vuestro • su (de usted)	LAB
 a1:133	A1	denken	think	pensar	DE
 a1:134	A1	der	the	el • la (artículo definido)	LAB
@@ -140,12 +140,12 @@ a1:144	A1	dreihundert	three hundred	trescientos	DE
 a1:145	A1	dreimal	three times	tres veces	DE
 a1:146	A1	dreißig	thirty	treinta	DE
 a1:147	A1	dreizehn	thirteen	trece	DE
-a1:148	A1	dritte	third	el tercero	DE
+a1:148	A1	dritte	third	tercero	LAB
 a1:149	A1	du	you	tú • vosotros • usted	LAB
 a1:150	A1	dürfen	be allowed to • may	poder	DE
 a1:151	A1	Dusche	a shower	ducha	DE
 a1:152	A1	Ecke	a corner	esquina • rincón	LAB
-a1:153	A1	Ei	an egg	un huevo	DE
+a1:153	A1	Ei	an egg	huevo	LAB
 a1:154	A1	ein	a • an	un • una	LAB
 a1:155	A1	einfach	simple	simple	DE
 a1:156	A1	eins	one	uno	DE
@@ -155,7 +155,7 @@ a1:159	A1	E-Mail	an email	correo electrónico	DE
 a1:160	A1	Eltern	parents	padres	DE
 a1:161	A1	Ende	an end	fin • final	DE
 a1:162	A1	er	he	él	DE
-a1:163	A1	Erbse	a pea	un guisante	DE
+a1:163	A1	Erbse	a pea	guisante	LAB
 a1:164	A1	Erde	earth	tierra	DE
 a1:166	A1	erste	first	primero	DE
 a1:167	A1	es	it	ello • lo (de cosas)	LAB
@@ -170,7 +170,7 @@ a1:177	A1	fast	almost	casi	DE
 a1:178	A1	Februar	February	febrero	DE
 a1:179	A1	Fehler	a mistake	error	DE
 a1:180	A1	Fenster	a window	ventana	DE
-a1:181	A1	Wochenende	a weekend	el fin de semana	DE
+a1:181	A1	Wochenende	a weekend	fin de semana	LAB
 a1:182	A1	Fernseher	a TV	televisor	DE
 a1:183	A1	fertig	ready	listo	DE
 a1:184	A1	fett	fatty	graso	LAB
@@ -182,15 +182,15 @@ a1:189	A1	Fisch	a fish	pez • pescado (comida)	LAB
 a1:190	A1	Flasche	a bottle	botella	DE
 a1:191	A1	Fleisch	meat	carne	DE
 a1:192	A1	fliegen	fly	volar	DE
-a1:193	A1	Flugzeug	a plane	un avión	DE
-a1:194	A1	Fluss	a river	el río	DE
+a1:193	A1	Flugzeug	a plane	avión	LAB
+a1:194	A1	Fluss	a river	río	LAB
 a1:195	A1	Foto	a photo	fotografía	DE
 a1:196	A1	Frage	a question	pregunta	DE
 a1:197	A1	fragen	ask	preguntar	DE
 a1:198	A1	Frau	a woman	mujer	LAB
 a1:199	A1	frei	free	libre	DE
 a1:200	A1	Freitag	a Friday	viernes	DE
-a1:201	A1	Freund	a friend	un amigo	DE
+a1:201	A1	Freund	a friend	amigo	LAB
 a1:202	A1	Freundin	a friend • a girlfriend	amiga • novia	DE
 a1:203	A1	freundlich	friendly • kind	amistoso • amable	LAB
 a1:204	A1	frisch	fresh	fresco	DE
@@ -202,16 +202,16 @@ a1:209	A1	fünf	five	cinco	DE
 a1:210	A1	fünfhundert	five hundred	quinientos	DE
 a1:211	A1	fünfte	fifth	quinto	DE
 a1:212	A1	fünfzehn	fifteen	quince	DE
-a1:213	A1	fünfzehnte	fifteenth	el decimoquinto	DE
+a1:213	A1	fünfzehnte	fifteenth	decimoquinto	LAB
 a1:214	A1	fünfzig	fifty	cincuenta	DE
-a1:215	A1	fünfzigste	fiftieth	el quincuagésimo	DE
+a1:215	A1	fünfzigste	fiftieth	quincuagésimo	LAB
 a1:216	A1	für	for	para • por	DE
 a1:217	A1	Fuß	a foot	pie	DE
 a1:218	A1	Fußball	football	fútbol	DE
 a1:219	A1	ganz	whole • quite	entero • bastante	LAB
 a1:220	A1	Garage	a garage	garaje	DE
 a1:221	A1	Garten	a garden	jardín	DE
-a1:222	A1	Gast	a guest	un invitado	DE
+a1:222	A1	Gast	a guest	invitado	LAB
 a1:223	A1	geben	give	dar	DE
 a1:224	A1	geboren	born	nacido	DE
 a1:225	A1	gefallen	like	gustar	DE
@@ -228,9 +228,9 @@ a1:235	A1	Gesicht	a face	rostro	DE
 a1:236	A1	gestern	yesterday	ayer	DE
 a1:237	A1	gesund	healthy	sano • saludable	DE
 a1:238	A1	Gesundheit	health	salud	DE
-a1:239	A1	Getränk	a drink	una bebida	DE
+a1:239	A1	Getränk	a drink	bebida	LAB
 a1:240	A1	Giraffe	a giraffe	jirafa	DE
-a1:241	A1	Glas	a glass	un vaso	DE
+a1:241	A1	Glas	a glass	vaso	LAB
 a1:242	A1	glauben	believe	creer	DE
 a1:243	A1	gleich	straight away • the same	inmediatamente • el mismo • igual	LAB
 a1:244	A1	Glück	happiness • luck	felicidad • suerte	LAB
@@ -253,21 +253,21 @@ a1:260	A1	Haar	hair	cabello	DE
 a1:261	A1	haben	have	tener	DE
 a1:262	A1	halb	half	medio	DE
 a1:263	A1	Hälfte	a half	mitad	DE
-a1:264	A1	Hals	a neck	el cuello	DE
+a1:264	A1	Hals	a neck	cuello	LAB
 a1:265	A1	halten	hold	sujetar • sostener	LAB
 a1:266	A1	Haltestelle	a stop	parada	DE
 a1:267	A1	Hand	a hand	mano	DE
-a1:268	A1	Handschuh	a glove	un guante	DE
+a1:268	A1	Handschuh	a glove	guante	LAB
 a1:269	A1	Handtasche	a handbag	bolso	DE
-a1:270	A1	Handtuch	a towel	una toalla	DE
+a1:270	A1	Handtuch	a towel	toalla	LAB
 a1:271	A1	Handy	a mobile phone	teléfono móvil	DE
-a1:272	A1	Hauptstadt	a capital	la capital	DE
+a1:272	A1	Hauptstadt	a capital	capital (de un país)	LAB
 a1:273	A1	Heft	an exercise book	cuaderno	DE
 a1:274	A1	heiraten	get married	casarse	DE
 a1:275	A1	heiß	hot	caliente	DE
 a1:276	A1	heißen	be called • mean	llamarse • significar	DE
 a1:277	A1	helfen	help	ayudar	DE
-a1:278	A1	Hemd	a shirt	una camisa	DE
+a1:278	A1	Hemd	a shirt	camisa	LAB
 a1:279	A1	Herbst	an autumn	otoño	DE
 a1:280	A1	Herr	gentleman • Mr	señor	DE
 a1:281	A1	heute	today	hoy	DE
@@ -299,7 +299,7 @@ a1:309	A1	Keks	a biscuit	galleta	DE
 a1:311	A1	wissen	know	saber • conocer	LAB
 a1:312	A1	Kilogramm	a kilogram	kilogramo	DE
 a1:313	A1	Kilometer	a kilometre	kilómetro	DE
-a1:314	A1	Kind	a child	un niño	DE
+a1:314	A1	Kind	a child	niño	LAB
 a1:315	A1	Kindergarten	a nursery school	guardería • jardín de infancia	DE
 a1:316	A1	Kirche	a church	iglesia	DE
 a1:317	A1	kochen	cook	cocinar	DE
@@ -312,7 +312,7 @@ a1:323	A1	lachen	laugh	reír	DE
 a1:324	A1	Honig	honey	miel	DE
 a1:325	A1	Hose	trousers	pantalones	DE
 a1:326	A1	Huhn	a chicken	gallina • pollo	DE
-a1:327	A1	Hund	a dog	un perro	DE
+a1:327	A1	Hund	a dog	perro	LAB
 a1:328	A1	Hut	a hat	sombrero	DE
 a1:329	A1	Jahr	a year	año	DE
 a1:330	A1	Kaffee	coffee	café	DE
@@ -322,16 +322,16 @@ a1:333	A1	Karotte	a carrot	zanahoria	DE
 a1:334	A1	Kartoffel	a potato	patata	DE
 a1:335	A1	Käse	cheese	queso	DE
 a1:336	A1	Katze	a cat	gato	DE
-a1:337	A1	Kleid	a dress	un vestido	DE
+a1:337	A1	Kleid	a dress	vestido	LAB
 a1:338	A1	Kleidung	clothes	ropa	DE
 a1:339	A1	Knoblauch	garlic	ajo	DE
 a1:340	A1	Koch	a cook	cocinero	DE
-a1:342	A1	Kopf	a head	la cabeza	DE
+a1:342	A1	Kopf	a head	cabeza	LAB
 a1:344	A1	Küche	a kitchen	cocina	DE
 a1:345	A1	Kuchen	a cake	pastel • tarta	LAB
-a1:346	A1	Kuh	a cow	una vaca	DE
+a1:346	A1	Kuh	a cow	vaca	LAB
 a1:347	A1	Kühlschrank	a fridge	frigorífico • nevera	DE
-a1:348	A1	Kuss	a kiss	un beso	DE
+a1:348	A1	Kuss	a kiss	beso	LAB
 a1:349	A1	Laden	a shop	tienda	DE
 a1:350	A1	Lampe	a lamp	lámpara	DE
 a1:351	A1	Land	a country • a land	país • tierra	DE
@@ -342,7 +342,7 @@ a1:355	A1	langweilig	boring	aburrido	DE
 a1:356	A1	lassen	leave • let	dejar • permitir	DE
 a1:357	A1	laufen	run	correr • funcionar	DE
 a1:358	A1	laut	loud	ruidoso • fuerte	DE
-a1:359	A1	Laut	a sound	el sonido	DE
+a1:359	A1	Laut	a sound	sonido	LAB
 a1:360	A1	leben	live	vivir	DE
 a1:361	A1	lecker	delicious	delicioso	DE
 a1:362	A1	leer	empty	vacío	DE
@@ -369,8 +369,8 @@ a1:383	A1	Löffel	a spoon	cuchara	DE
 a1:384	A1	Luft	air	aire	DE
 a1:385	A1	lustig	cheerful • fun	alegre • divertido	LAB
 a1:386	A1	machen	do • make	hacer	DE
-a1:387	A1	Mädchen	a girl	una chica	DE
-a1:388	A1	Mahlzeit	a meal	una comida	DE
+a1:387	A1	Mädchen	a girl	chica	LAB
+a1:388	A1	Mahlzeit	a meal	comida	LAB
 a1:389	A1	Mai	May	mayo	DE
 a1:390	A1	Mal	a time	vez	DE
 a1:391	A1	malen	paint	pintar	DE
@@ -380,16 +380,16 @@ a1:394	A1	Mann	a man	hombre	LAB
 a1:395	A1	Marmelade	jam	mermelada	DE
 a1:396	A1	März	March	marzo	DE
 a1:397	A1	Maus	a mouse	ratón	DE
-a1:398	A1	Meer	a sea	el mar	DE
+a1:398	A1	Meer	a sea	mar	LAB
 a1:399	A1	Mehl	flour	harina	DE
 a1:400	A1	mehr	more	más	DE
 a1:401	A1	mein	my	mi	DE
-a1:402	A1	Mensch	a person	una persona	DE
-a1:403	A1	Messer	a knife	un cuchillo	DE
+a1:402	A1	Mensch	a person	persona	LAB
+a1:403	A1	Messer	a knife	cuchillo	LAB
 a1:404	A1	Meter	a metre	metro	DE
 a1:405	A1	Milch	milk	leche	DE
 a1:406	A1	Million	million	millón	DE
-a1:407	A1	Minute	a minute	un minuto	DE
+a1:407	A1	Minute	a minute	minuto	LAB
 a1:408	A1	mit	with	con	DE
 a1:409	A1	mitnehmen	take with you	llevarse	DE
 a1:410	A1	Mittag	midday	mediodía	DE
@@ -399,10 +399,10 @@ a1:413	A1	mögen	want	querer	LAB
 a1:415	A1	Monat	a month	mes	DE
 a1:416	A1	Montag	a Monday	lunes	DE
 a1:417	A1	morgen	tomorrow	mañana	DE
-a1:418	A1	Morgen	a morning	la mañana	DE
+a1:418	A1	Morgen	a morning	mañana (parte del día)	LAB
 a1:419	A1	morgens	in the morning	por la mañana	DE
 a1:420	A1	müde	tired	cansado	DE
-a1:421	A1	Mund	a mouth	la boca	DE
+a1:421	A1	Mund	a mouth	boca	LAB
 a1:422	A1	Musik	music	música	DE
 a1:423	A1	müssen	must • have to	tener que • deber	DE
 a1:424	A1	Mutter	a mother	madre	DE
@@ -411,7 +411,7 @@ a1:426	A1	nach	after	después de	LAB
 a1:427	A1	Nachmittag	an afternoon	tarde	DE
 a1:428	A1	nachmittags	in the afternoon	por la tarde	DE
 a1:429	A1	Nacht	a night	noche	DE
-a1:430	A1	Nase	a nose	la nariz	DE
+a1:430	A1	Nase	a nose	nariz	LAB
 a1:431	A1	nass	wet	mojado	DE
 a1:432	A1	Natur	nature	naturaleza	DE
 a1:433	A1	natürlich	of course • natural	por supuesto • natural	DE
@@ -423,11 +423,11 @@ a1:438	A1	nett	nice	simpático • amable	DE
 a1:439	A1	neu	new	nuevo	LAB
 a1:440	A1	neun	nine	nueve	DE
 a1:441	A1	neunhundert	nine hundred	novecientos	DE
-a1:442	A1	neunte	ninth	el noveno	DE
+a1:442	A1	neunte	ninth	noveno	LAB
 a1:443	A1	neunzehn	nineteen	diecinueve	DE
-a1:444	A1	neunzehnte	nineteenth	el decimonoveno	DE
+a1:444	A1	neunzehnte	nineteenth	decimonoveno	LAB
 a1:445	A1	neunzig	ninety	noventa	DE
-a1:446	A1	neunzigste	ninetieth	el nonagésimo	DE
+a1:446	A1	neunzigste	ninetieth	nonagésimo	LAB
 a1:447	A1	nicht	not	no	LAB
 a1:448	A1	nichts	nothing	nada	DE
 a1:449	A1	nie	never	nunca	DE
@@ -447,19 +447,19 @@ a1:462	A1	ohne	without	sin	DE
 a1:463	A1	Ohr	an ear	oreja	DE
 a1:464	A1	Oktober	October	octubre	DE
 a1:465	A1	Onkel	an uncle	tío	DE
-a1:466	A1	Orange	an orange	una naranja	DE
+a1:466	A1	Orange	an orange	naranja	LAB
 a1:467	A1	Ostern	Easter	Pascua de Resurrección	DE
 a1:468	A1	Paar	a pair • a couple	par • pareja	DE
 a1:469	A1	Papier	paper	papel	DE
 a1:470	A1	Park	a park	parque	DE
 a1:471	A1	passen	fit • suit	quedar bien • servir	DE
-a1:472	A1	Pause	a break	un descanso	DE
-a1:474	A1	Pferd	a horse	un caballo	DE
+a1:472	A1	Pause	a break	descanso	LAB
+a1:474	A1	Pferd	a horse	caballo	LAB
 a1:475	A1	Pflanze	a plant	planta	DE
 a1:476	A1	Pizza	a pizza	pizza	DE
 a1:477	A1	Plan	a plan	plan	DE
 a1:478	A1	Platz	a place	lugar	DE
-a1:479	A1	Polizei	police	la policía	DE
+a1:479	A1	Polizei	police	policía	LAB
 a1:480	A1	Post	post	correo	DE
 a1:481	A1	Preis	a price	precio	DE
 a1:482	A1	probieren	try out • taste	probar • degustar	DE
@@ -474,7 +474,7 @@ a1:490	A1	rauchen	smoke	fumar	DE
 a1:491	A1	rechts	right	a la derecha • la derecha	DE
 a1:492	A1	reden	talk	hablar	DE
 a1:493	A1	Regen	rain	lluvia	DE
-a1:494	A1	Regenschirm	an umbrella	un paraguas	DE
+a1:494	A1	Regenschirm	an umbrella	paraguas	LAB
 a1:495	A1	regnen	rain	llover	DE
 a1:496	A1	Reis	rice	arroz	DE
 a1:497	A1	richtig	correct	correcto	DE
@@ -482,13 +482,13 @@ a1:498	A1	rosa	pink	rosa	DE
 a1:499	A1	rot	red	rojo	DE
 a1:500	A1	rufen	call	llamar (en voz alta)	LAB
 a1:501	A1	rund	round	redondo	DE
-a1:502	A1	Rose	a rose	una rosa	DE
+a1:502	A1	Rose	a rose	rosa (flor)	LAB
 a1:504	A1	Saft	juice	zumo	DE
 a1:505	A1	sagen	say	decir	DE
 a1:506	A1	Salat	a salad	ensalada	DE
 a1:507	A1	Salz	salt	sal	DE
 a1:508	A1	sauber	clean	limpio	DE
-a1:509	A1	Schaf	a sheep	una oveja	DE
+a1:509	A1	Schaf	a sheep	oveja	LAB
 a1:510	A1	schauen	look	mirar	DE
 a1:511	A1	schicken	send	enviar	DE
 a1:512	A1	schlafen	sleep	dormir	DE
@@ -508,50 +508,50 @@ a1:525	A1	Schuh	a shoe	zapato	DE
 a1:526	A1	Schule	a school	escuela	DE
 a1:527	A1	Schüler	a pupil	alumno	DE
 a1:528	A1	schwarz	black	negro	DE
-a1:529	A1	Schwein	a pig	un cerdo	DE
+a1:529	A1	Schwein	a pig	cerdo	LAB
 a1:530	A1	Schwester	a sister	hermana	DE
 a1:531	A1	schwimmen	swim	nadar	DE
 a1:532	A1	sechs	six	seis	DE
 a1:533	A1	sechshundert	six hundred	seiscientos	DE
-a1:534	A1	sechste	sixth	el sexto	DE
+a1:534	A1	sechste	sixth	sexto	LAB
 a1:535	A1	sechzehn	sixteen	dieciséis	DE
-a1:536	A1	sechzehnte	sixteenth	el decimosexto	DE
+a1:536	A1	sechzehnte	sixteenth	decimosexto	LAB
 a1:537	A1	sechzig	sixty	sesenta	DE
-a1:538	A1	sechzigste	sixtieth	el sexagésimo	DE
+a1:538	A1	sechzigste	sixtieth	sexagésimo	LAB
 a1:539	A1	sehen	see	ver	DE
 a1:540	A1	sehr	very	muy	DE
 a1:541	A1	Seife	soap	jabón	DE
 a1:542	A1	sein	be	ser • estar	LAB
 a1:543	A1	seit	since	desde	DE
 a1:544	A1	Seite	a page • a side	página • lado	DE
-a1:545	A1	Sekunde	a second	un segundo	DE
+a1:545	A1	Sekunde	a second	segundo (de tiempo)	LAB
 a1:546	A1	September	September	septiembre	DE
 a1:547	A1	sich	oneself	se • sí mismo	DE
 a1:548	A1	sicher	safe • certainly	seguro • ciertamente	DE
 a1:549	A1	sie	she • they	ella • ellos • ellas	LAB
 a1:551	A1	siebenhundert	seven hundred	setecientos	DE
-a1:552	A1	siebente	seventh	el séptimo	DE
+a1:552	A1	siebente	seventh	séptimo	LAB
 a1:553	A1	siebzehn	seventeen	diecisiete	DE
-a1:554	A1	siebzehnte	seventeenth	el decimoséptimo	DE
+a1:554	A1	siebzehnte	seventeenth	decimoséptimo	LAB
 a1:555	A1	siebzig	seventy	setenta	DE
-a1:556	A1	siebzigste	seventieth	el septuagésimo	DE
+a1:556	A1	siebzigste	seventieth	septuagésimo	LAB
 a1:557	A1	singen	sing	cantar	DE
 a1:558	A1	sitzen	sit	estar sentado	DE
 a1:559	A1	so	like this	así	DE
-a1:560	A1	Socke	a sock	un calcetín	DE
+a1:560	A1	Socke	a sock	calcetín	LAB
 a1:561	A1	Sofa	a sofa	sofá	DE
 a1:562	A1	sofort	immediately	inmediatamente	DE
 a1:563	A1	Sohn	a son	hijo	DE
 a1:564	A1	sollen	should	debería • deber	LAB
 a1:565	A1	Sommer	a summer	verano	DE
 a1:566	A1	Samstag	a Saturday	sábado	DE
-a1:567	A1	Sonne	a sun	el sol	DE
+a1:567	A1	Sonne	a sun	sol	LAB
 a1:568	A1	Sonntag	a Sunday	domingo	DE
 a1:569	A1	spät	late	tarde • tardío	LAB
 a1:570	A1	spazieren gehen	go for a walk	dar un paseo	DE
-a1:571	A1	Spiel	a game	el juego	DE
+a1:571	A1	Spiel	a game	juego	LAB
 a1:572	A1	spielen	play	jugar • tocar (un instrumento)	LAB
-a1:573	A1	Spielzeug	a toy	un juguete	DE
+a1:573	A1	Spielzeug	a toy	juguete	LAB
 a1:574	A1	Sprache	a language	idioma	DE
 a1:575	A1	stark	strong	fuerte	DE
 a1:576	A1	stehen	stand	estar de pie	DE
@@ -559,16 +559,16 @@ a1:577	A1	Stern	a star	estrella	DE
 a1:578	A1	Straße	a street	calle	DE
 a1:579	A1	Straßenbahn	a tram	tranvía	DE
 a1:580	A1	Stück	a piece	pedazo	DE
-a1:581	A1	Student	a student	un estudiante	DE
-a1:582	A1	Stuhl	a chair	una silla	DE
-a1:583	A1	Stunde	an hour	una hora	DE
+a1:581	A1	Student	a student	estudiante	LAB
+a1:582	A1	Stuhl	a chair	silla	LAB
+a1:583	A1	Stunde	an hour	hora	LAB
 a1:584	A1	suchen	look for	buscar	DE
 a1:585	A1	süß	sweet	dulce	DE
 a1:586	A1	Tag	a day	día	DE
 a1:587	A1	Tante	an aunt	tía	DE
 a1:588	A1	tanzen	dance	bailar	DE
 a1:589	A1	Tasche	a bag	bolsa • bolso	LAB
-a1:590	A1	Tasse	a cup	una taza	DE
+a1:590	A1	Tasse	a cup	taza	LAB
 a1:591	A1	Taxi	a taxi	taxi	DE
 a1:592	A1	Tee	tea	té	DE
 a1:593	A1	Telefon	a phone	teléfono	DE
@@ -576,14 +576,14 @@ a1:594	A1	telefonieren	make a phone call	llamar por teléfono	DE
 a1:595	A1	Teller	a plate	plato	DE
 a1:596	A1	teuer	expensive	caro	DE
 a1:597	A1	Text	a text	texto	DE
-a1:598	A1	Tier	an animal	un animal	DE
+a1:598	A1	Tier	an animal	animal	LAB
 a1:599	A1	Tisch	a table	mesa	DE
 a1:600	A1	Tochter	a daughter	hija	DE
 a1:601	A1	Toilette	a toilet	baño • inodoro	LAB
 a1:602	A1	Tomate	a tomato	tomate	DE
 a1:603	A1	Treppe	stairs	escalera	DE
 a1:604	A1	trinken	drink	beber	DE
-a1:606	A1	Tür	a door	la puerta	DE
+a1:606	A1	Tür	a door	puerta	LAB
 a1:607	A1	U-Bahn	underground	metro	DE
 a1:608	A1	über	over • about	sobre • encima de • acerca de	DE
 a1:609	A1	überall	everywhere	en todos lados	DE
@@ -604,12 +604,12 @@ a1:623	A1	viel	much • many	mucho	DE
 a1:624	A1	vielleicht	maybe	tal vez	DE
 a1:625	A1	vier	four	cuatro	DE
 a1:626	A1	vierhundert	four hundred	cuatrocientos	DE
-a1:627	A1	vierte	fourth	el cuarto	DE
+a1:627	A1	vierte	fourth	cuarto	LAB
 a1:628	A1	vierzehn	fourteen	catorce	DE
-a1:629	A1	vierzehnte	fourteenth	el decimocuarto	DE
+a1:629	A1	vierzehnte	fourteenth	decimocuarto	LAB
 a1:630	A1	vierzig	forty	cuarenta	DE
-a1:631	A1	vierzigste	fortieth	el cuadragésimo	DE
-a1:632	A1	Vogel	a bird	un pájaro	DE
+a1:631	A1	vierzigste	fortieth	cuadragésimo	LAB
+a1:632	A1	Vogel	a bird	pájaro	LAB
 a1:633	A1	voll	full	lleno	DE
 a1:635	A1	von	from	de	DE
 a1:636	A1	vor	before • in front of	antes de • delante de	LAB
@@ -629,7 +629,7 @@ a1:649	A1	Wein	wine	vino	DE
 a1:650	A1	weinen	cry	llorar	DE
 a1:651	A1	weiß	white	blanco	DE
 a1:652	A1	welcher	which	qué • cuál	LAB
-a1:653	A1	Welt	a world	el mundo	DE
+a1:653	A1	Welt	a world	mundo	LAB
 a1:654	A1	wenig	little • few	poco	DE
 a1:655	A1	wenn	if • when	si • cuando	DE
 a1:656	A1	wer	who	quién	DE
@@ -639,29 +639,29 @@ a1:659	A1	wichtig	important	importante	DE
 a1:660	A1	wie	how	cómo • cuánto	DE
 a1:661	A1	wieder	again	de nuevo	DE
 a1:662	A1	wie viel	how much • how many	cuánto	DE
-a1:663	A1	Wind	a wind	el viento	DE
-a1:664	A1	Zigarette	a cigarette	un cigarrillo	DE
+a1:663	A1	Wind	a wind	viento	LAB
+a1:664	A1	Zigarette	a cigarette	cigarrillo	LAB
 a1:665	A1	Zimmer	a room	habitación	DE
 a1:666	A1	Zitrone	a lemon	limón	DE
-a1:667	A1	Zoo	a zoo	el zoológico	DE
+a1:667	A1	Zoo	a zoo	zoológico	LAB
 a1:668	A1	zu	to	a • hacia	LAB
 a1:669	A1	Zucker	sugar	azúcar	DE
 a1:670	A1	zuerst	first of all	en primer lugar	DE
-a1:671	A1	Zug	a train	el tren	DE
+a1:671	A1	Zug	a train	tren	LAB
 a1:673	A1	zumachen	shut	cerrar	DE
 a1:674	A1	zurück	back	de vuelta • atrás	LAB
 a1:675	A1	zusammen	together	juntos	DE
 a1:676	A1	zu viel	too much • too many	demasiado	DE
 a1:677	A1	zwanzig	twenty	veinte	DE
-a1:678	A1	zwanzigste	twentieth	el vigésimo	DE
+a1:678	A1	zwanzigste	twentieth	vigésimo	LAB
 a1:679	A1	zwei	two	dos	DE
 a1:680	A1	zweihundert	two hundred	doscientos	DE
 a1:681	A1	zweimal	twice	dos veces	DE
-a1:682	A1	zweite	second	el segundo	DE
+a1:682	A1	zweite	second	segundo	LAB
 a1:683	A1	Zwiebel	an onion	cebolla	DE
 a1:684	A1	zwischen	between	entre	DE
 a1:685	A1	zwölf	twelve	doce	DE
-a1:686	A1	zwölfte	twelfth	el duodécimo	DE
+a1:686	A1	zwölfte	twelfth	duodécimo	LAB
 a1:687	A1	fernsehen	watch TV	ver la televisión	DE
 a1:688	A1	Fernsehen	television	televisión	DE
 a1:689	A1	Appetit	an appetite	apetito	DE
@@ -787,7 +787,7 @@ a2:36	A2	Änderung	a change	cambio	DE
 a2:37	A2	Angebot	an offer	oferta	DE
 a2:38	A2	angesehen	respected	respetado • prestigioso	DE
 a2:39	A2	angespannt	tense	tenso	DE
-a2:40	A2	Angestellte	an employee	un empleado	DE
+a2:40	A2	Angestellte	an employee	empleado	LAB
 a2:41	A2	angewandt	applied	aplicado • práctico	DE
 a2:42	A2	angreifen	attack	atacar	DE
 a2:43	A2	Angriff	an attack	ataque	DE
@@ -813,7 +813,7 @@ a2:64	A2	ansteckend	contagious • infectious	contagioso • infeccioso	DE
 a2:65	A2	anstellen	turn on • employ	encender • contratar	LAB
 a2:66	A2	anstreichen	paint • underline	pintar • subrayar	LAB
 a2:67	A2	anstrengend	tiring	agotador	LAB
-a2:68	A2	Antibiotikum	an antibiotic	un antibiótico	DE
+a2:68	A2	Antibiotikum	an antibiotic	antibiótico	LAB
 a2:70	A2	Anwendung	a use • an application	uso • aplicación	DE
 a2:71	A2	anwesend	present	presente	DE
 a2:72	A2	Anwesenheit	presence	presencia	DE
@@ -822,7 +822,7 @@ a2:74	A2	Anzeige	an advertisement	anuncio	LAB
 a2:75	A2	anzünden	light	encender	DE
 a2:76	A2	Apotheke	a pharmacy	farmacia	DE
 a2:77	A2	Apparat	a device	aparato • dispositivo	LAB
-a2:78	A2	Äquator	equator	el ecuador	DE
+a2:78	A2	Äquator	equator	ecuador	LAB
 a2:79	A2	Arbeiter	a worker	obrero	DE
 a2:80	A2	arbeitslos	unemployed	sin trabajo	DE
 a2:81	A2	Arbeitslose	an unemployed person	parado • desempleado	DE
@@ -833,7 +833,7 @@ a2:86	A2	Armband	a bracelet	pulsera	DE
 a2:87	A2	Ärmel	a sleeve	manga	DE
 a2:88	A2	Art	a kind • a way	manera • tipo	DE
 a2:89	A2	artig	well-behaved	obediente	DE
-a2:90	A2	Artikel	an article	el artículo	DE
+a2:90	A2	Artikel	an article	artículo	LAB
 a2:92	A2	Asche	ash	ceniza	DE
 a2:93	A2	Aschenputtel	Cinderella	Cenicienta	DE
 a2:94	A2	Ast	a branch	rama	DE
@@ -878,7 +878,7 @@ a2:133	A2	aufnehmen	admit	admitir	DE
 a2:134	A2	Aufprall	an impact	impacto • choque	LAB
 a2:135	A2	aufräumen	tidy up	ordenar	DE
 a2:136	A2	aufregen	upset	alterar	DE
-a2:137	A2	Aufregung	excitement	nerviosismo • agitación	DE
+a2:137	A2	Aufregung	excitement	emoción • agitación	LAB
 a2:138	A2	aufrichtig	sincere	sincero • franco	DE
 a2:139	A2	aufrufen	call out • call up	llamar • abrir (datos)	LAB
 a2:140	A2	aufschieben	postpone	posponer	DE
@@ -916,8 +916,8 @@ a2:172	A2	Automarke	a car make	marca de coches	DE
 a2:173	A2	Automat	a vending machine	máquina expendedora	DE
 a2:174	A2	automatisch	automatic	automático	DE
 a2:175	A2	Autopanne	a breakdown	avería del coche	DE
-a2:176	A2	Autor	an author	el autor	DE
-a2:177	A2	Autounfall	a car accident	accidente de tráfico • accidente	DE
+a2:176	A2	Autor	an author	autor	LAB
+a2:177	A2	Autounfall	a car accident	accidente de coche • accidente de tráfico	LAB
 a2:178	A2	Bach	a stream	arroyo	DE
 a2:179	A2	Backe	a cheek	mejilla	DE
 a2:180	A2	backen	bake	hornear	DE
@@ -962,7 +962,7 @@ a2:222	A2	beinahe	nearly	casi	DE
 a2:223	A2	beißen	bite	morder	DE
 a2:224	A2	bekannt	known • familiar	familiar • conocido	DE
 a2:226	A2	Bekannte	an acquaintance	conocido	DE
-a2:227	A2	beliebt	popular	querido • popular	DE
+a2:227	A2	beliebt	popular	popular	LAB
 a2:228	A2	bellen	bark	ladrar	DE
 a2:229	A2	benötigen	require	requerir • necesitar	LAB
 a2:231	A2	Benzin	petrol	gasolina	DE
@@ -997,7 +997,7 @@ a2:263	A2	Blitz	lightning	relámpago	DE
 a2:264	A2	blühen	bloom	florecer	DE
 a2:265	A2	Blumenkohl	a cauliflower	coliflor	DE
 a2:266	A2	Blumenladen	a flower shop	floristería	DE
-a2:267	A2	Blumenstrauß	a bouquet	un ramo de flores	DE
+a2:267	A2	Blumenstrauß	a bouquet	ramo de flores	LAB
 a2:268	A2	Blumentopf	a flowerpot	maceta	DE
 a2:269	A2	Bluse	a blouse	blusa	DE
 a2:270	A2	Blut	blood	sangre	DE
@@ -1010,10 +1010,10 @@ a2:276	A2	borgen	borrow	pedir prestado	LAB
 a2:277	A2	böse	evil • angry	malo • enfadado	DE
 a2:278	A2	Bowling	bowling	bolos	DE
 a2:279	A2	Boxen	boxing	boxeo	DE
-a2:280	A2	Boxer	a boxer	un boxeador	DE
+a2:280	A2	Boxer	a boxer	boxeador	LAB
 a2:281	A2	Braten	a roast	asado	DE
 a2:282	A2	Bratkartoffeln	fried potatoes	patatas salteadas	DE
-a2:283	A2	Braut	a bride	la novia	DE
+a2:283	A2	Braut	a bride	novia	LAB
 a2:284	A2	Bräutigam	a groom	novio	DE
 a2:285	A2	brav	obedient	obediente	DE
 a2:286	A2	Brei	porridge	papilla • gachas	DE
@@ -1022,10 +1022,10 @@ a2:288	A2	bremsen	brake	frenar	DE
 a2:289	A2	brennen	burn	arder • quemar	DE
 a2:290	A2	Briefkasten	a postbox • a letterbox	buzón	DE
 a2:291	A2	Briefmarke	a stamp	sello	DE
-a2:292	A2	Briefträger	a postman	el cartero	DE
+a2:292	A2	Briefträger	a postman	cartero	LAB
 a2:293	A2	Briefumschlag	an envelope	sobre	DE
 a2:294	A2	Brotlaib	a loaf	hogaza	DE
-a2:295	A2	Brotschnitte	a slice of bread	una rebanada de pan	DE
+a2:295	A2	Brotschnitte	a slice of bread	rebanada de pan	LAB
 a2:296	A2	Brust	a chest • a breast	pecho • seno	DE
 a2:297	A2	Buchladen	a bookshop	librería	DE
 a2:298	A2	Bügeleisen	an iron	plancha	DE
@@ -1040,8 +1040,8 @@ a2:306	A2	Chance	a chance	oportunidad • posibilidad	LAB
 a2:307	A2	Charakter	a character	carácter	DE
 a2:308	A2	Chemie	chemistry	química	DE
 a2:309	A2	Chor	a choir	coro	DE
-a2:310	A2	Cocktail	a cocktail	un cóctel	DE
-a2:311	A2	Comic	a comic	un cómic	DE
+a2:310	A2	Cocktail	a cocktail	cóctel	LAB
+a2:311	A2	Comic	a comic	cómic	LAB
 a2:312	A2	Computerspiel	a computer game	videojuego • juego de ordenador	DE
 a2:313	A2	Cornflakes	cornflakes	copos de maíz	DE
 a2:314	A2	Creme	cream	crema	DE
@@ -1056,9 +1056,9 @@ a2:322	A2	danach	afterwards	después • luego	DE
 a2:323	A2	Dank	gratitude	gratitud	DE
 a2:324	A2	darauf	on it • after that	encima • en eso • después	DE
 a2:325	A2	darüber	about it	sobre eso	DE
-a2:326	A2	darum	that's why	por lo tanto	DE
+a2:326	A2	darum	that's why	por eso	LAB
 a2:327	A2	dauern	last	durar • continuar	DE
-a2:328	A2	davon	of it • from it	de ello • sobre ello	DE
+a2:328	A2	davon	of it • from it	de ello • de eso	LAB
 a2:329	A2	davor	in front	delante	LAB
 a2:330	A2	dazu	for that	para eso	LAB
 a2:331	A2	Decke	a blanket	manta	DE
@@ -1081,12 +1081,12 @@ a2:349	A2	doppelt	double	doble	DE
 a2:350	A2	Dorf	a village	aldea	DE
 a2:352	A2	draußen	outside	fuera	DE
 a2:353	A2	drehen	turn	girar	DE
-a2:354	A2	dreißigste	thirtieth	el trigésimo	DE
+a2:354	A2	dreißigste	thirtieth	trigésimo	LAB
 a2:355	A2	dreiviertel	three quarters	tres cuartos	DE
-a2:356	A2	dreizehnte	thirteenth	el decimotercero	DE
+a2:356	A2	dreizehnte	thirteenth	decimotercero	LAB
 a2:357	A2	drinnen	inside	dentro	DE
-a2:358	A2	Drittel	a third	un tercio	DE
-a2:359	A2	drüben	over there • on the other side	al otro lado	DE
+a2:358	A2	Drittel	a third	tercio	LAB
+a2:359	A2	drüben	over there • on the other side	allá • al otro lado	LAB
 a2:360	A2	drücken	press	presionar	DE
 a2:361	A2	Drucker	a printer	impresora	DE
 a2:362	A2	dumm	stupid	tonto • estúpido	DE
@@ -1108,14 +1108,14 @@ a2:377	A2	ehrlich	honest	honesto • sincero	DE
 a2:378	A2	eigentlich	actually	en realidad	LAB
 a2:379	A2	Eile	hurry	prisa	DE
 a2:380	A2	Eimer	a bucket	cubo	DE
-a2:381	A2	einander	each other	uno a otro • mutuamente	DE
+a2:381	A2	einander	each other	el uno al otro • mutuamente	LAB
 a2:382	A2	eineinhalb	one and a half	uno y medio	DE
 a2:383	A2	Eingang	an entrance	entrada	DE
 a2:384	A2	einige	some • a few	algunos	DE
 a2:385	A2	Einkauf	shopping	compras	LAB
 a2:386	A2	Einkaufszentrum	a shopping centre	centro comercial	DE
 a2:387	A2	einladen	invite	invitar	DE
-a2:388	A2	Einladung	an invitation	una invitación	DE
+a2:388	A2	Einladung	an invitation	invitación	LAB
 a2:389	A2	einpacken	wrap	envolver • empaquetar	DE
 a2:390	A2	einsam	lonely	solitario • solo	DE
 a2:391	A2	einschalten	switch on	encender	DE
@@ -1139,7 +1139,7 @@ a2:409	A2	endlich	at last	por fin • finalmente	LAB
 a2:410	A2	eng	narrow • tight	estrecho • apretado	DE
 a2:411	A2	Enkel	a grandson	nieto	DE
 a2:412	A2	entdecken	discover	descubrir	DE
-a2:413	A2	Ente	a duck	un pato	DE
+a2:413	A2	Ente	a duck	pato	LAB
 a2:414	A2	entlang	along	a lo largo de	DE
 a2:415	A2	entschuldigen	excuse	disculpar	DE
 a2:416	A2	entweder	either	o bien	DE
@@ -1148,7 +1148,7 @@ a2:418	A2	erfahren	find out	averiguar • enterarse	LAB
 a2:419	A2	Erfolg	success	éxito	DE
 a2:420	A2	erinnern	remind	recordar	DE
 a2:421	A2	Erinnerung	a memory	recuerdo • memoria	LAB
-a2:422	A2	Erkältung	a cold	un resfriado	DE
+a2:422	A2	Erkältung	a cold	resfriado	LAB
 a2:423	A2	erkennen	recognise • realise	reconocer • darse cuenta	LAB
 a2:424	A2	erklären	explain	explicar	DE
 a2:425	A2	erlauben	allow	permitir • dejar	DE
@@ -1160,19 +1160,19 @@ a2:430	A2	erwachsen	grown-up	adulto	DE
 a2:431	A2	erwärmen	heat	calentar	DE
 a2:432	A2	erwarten	expect	esperar	DE
 a2:433	A2	erzählen	tell	contar • narrar	DE
-a2:434	A2	Esel	a donkey	un burro	DE
+a2:434	A2	Esel	a donkey	burro	LAB
 a2:436	A2	Essig	vinegar	vinagre	DE
 a2:437	A2	Etage	a floor	planta • piso	LAB
 a2:438	A2	Etikett	a label	etiqueta	DE
 a2:439	A2	etwa	roughly	aproximadamente	DE
-a2:440	A2	Eule	an owl	un búho	DE
+a2:440	A2	Eule	an owl	búho	LAB
 a2:441	A2	Europäer	a European	europeo	DE
 a2:442	A2	europäisch	European	europeo	DE
 a2:443	A2	Fabrik	a factory	fábrica	DE
 a2:444	A2	Fach	a compartment • a subject	compartimento • asignatura	LAB
 a2:445	A2	Fächer	a fan	abanico	DE
 a2:446	A2	Faden	a thread	hilo	DE
-a2:447	A2	Fahne	a flag	la bandera	DE
+a2:447	A2	Fahne	a flag	bandera	LAB
 a2:448	A2	Fähre	a ferry	ferri	DE
 a2:449	A2	Fahrer	a driver	conductor	DE
 a2:450	A2	Fahrgast	a passenger	pasajero	DE
@@ -1196,7 +1196,7 @@ a2:469	A2	Feierabend	end of work	fin de jornada laboral	DE
 a2:470	A2	feiern	celebrate	celebrar	DE
 a2:471	A2	Feiertag	a public holiday	día festivo	DE
 a2:472	A2	fein	fine • exquisite	fino • exquisito	DE
-a2:473	A2	Feind	an enemy	el enemigo	DE
+a2:473	A2	Feind	an enemy	enemigo	LAB
 a2:474	A2	Feld	a field	campo	DE
 a2:475	A2	Fell	fur	piel • pelaje	LAB
 a2:476	A2	Fensterbrett	a windowsill	alféizar	DE
@@ -1226,7 +1226,7 @@ a2:499	A2	Fliege	a fly • a bow tie	mosca • pajarita	LAB
 a2:500	A2	Fliese	a tile	baldosa • azulejo	LAB
 a2:501	A2	Flohmarkt	a flea market	mercadillo • rastro	DE
 a2:502	A2	Flug	a flight	vuelo	DE
-a2:503	A2	Flughafen	an airport	el aeropuerto	DE
+a2:503	A2	Flughafen	an airport	aeropuerto	LAB
 a2:504	A2	Flugplatz	an airfield	aeródromo	DE
 a2:505	A2	Flur	a hallway	vestíbulo • pasillo	DE
 a2:506	A2	flüstern	whisper	susurrar	DE
@@ -1293,7 +1293,7 @@ a2:569	A2	Gegenstand	an object • a subject	objeto • tema	LAB
 a2:570	A2	gegenüber	opposite	enfrente de • frente a	LAB
 a2:571	A2	Geheimnis	a secret	secreto	DE
 a2:572	A2	gehören	belong	pertenecer	DE
-a2:573	A2	Geige	a violin	el violín	DE
+a2:573	A2	Geige	a violin	violín	LAB
 a2:574	A2	gemeinsam	common • joint	común • conjunto	DE
 a2:575	A2	gemütlich	cosy	acogedor • agradable • cómodo	DE
 a2:576	A2	genau	exact • exactly	exacto • exactamente • precisamente	DE
@@ -1301,10 +1301,10 @@ a2:577	A2	Geografie	geography	geografía	DE
 a2:578	A2	Gepäck	luggage	equipaje	DE
 a2:579	A2	gerade	straight	recto	LAB
 a2:580	A2	Gericht	a dish • a court	plato • tribunal	LAB
-a2:582	A2	Geschenk	a present	un regalo	DE
+a2:582	A2	Geschenk	a present	regalo	LAB
 a2:583	A2	Geschirr	dishes	vajilla	DE
 a2:584	A2	Geschmack	a taste	sabor • gusto	DE
-a2:586	A2	Gesetz	a law	la ley	DE
+a2:586	A2	Gesetz	a law	ley	LAB
 a2:587	A2	Gespräch	a conversation	conversación	DE
 a2:588	A2	gestreift	striped	a rayas	DE
 a2:589	A2	getrennt	separate • separately	separado • por separado	DE
@@ -1344,7 +1344,7 @@ a2:622	A2	Halbzeit	half-time	descanso	LAB
 a2:624	A2	Hallenbad	an indoor swimming pool	piscina cubierta	DE
 a2:625	A2	halt!	stop	¡alto!	DE
 a2:626	A2	Hammer	a hammer	martillo	DE
-a2:627	A2	Hamster	a hamster	un hámster	DE
+a2:627	A2	Hamster	a hamster	hámster	LAB
 a2:628	A2	Handball	handball	balonmano	DE
 a2:629	A2	Handgepäck	hand luggage	equipaje de mano	DE
 a2:630	A2	Händler	a trader • a dealer	comerciante	DE
@@ -1358,7 +1358,7 @@ a2:637	A2	Hauptbahnhof	a central station	estación principal	DE
 a2:638	A2	Hauptsache	a main thing	lo principal	DE
 a2:639	A2	hauptsächlich	mainly	principalmente	DE
 a2:640	A2	Hausarzt	a family doctor	médico de familia	DE
-a2:641	A2	Hausfrau	a housewife	un ama de casa	DE
+a2:641	A2	Hausfrau	a housewife	ama de casa	LAB
 a2:642	A2	Haut	skin	piel	DE
 a2:644	A2	Hefe	yeast	levadura	DE
 a2:645	A2	Heidelbeere	a bilberry	arándano	DE
@@ -1376,10 +1376,10 @@ a2:658	A2	herunter	down	abajo	DE
 a2:659	A2	herunterladen	download	descargar	DE
 a2:660	A2	Herz	a heart	corazón	DE
 a2:661	A2	herzlich	warm • cordial	afectuoso • cordial	LAB
-a2:662	A2	Hexe	a witch	una bruja	DE
+a2:662	A2	Hexe	a witch	bruja	LAB
 a2:663	A2	hierher	over here	aquí	DE
 a2:664	A2	Himbeere	a raspberry	frambuesa	DE
-a2:665	A2	Himmel	a sky	el cielo	DE
+a2:665	A2	Himmel	a sky	cielo	LAB
 a2:669	A2	hineingehen	go in	entrar	DE
 a2:670	A2	hinfallen	fall over	caerse	DE
 a2:671	A2	hinten	at the back	en la parte de atrás	DE
@@ -1408,10 +1408,10 @@ a2:695	A2	hüpfen	hop	dar saltitos • saltar	LAB
 a2:696	A2	Husten	a cough	tos	DE
 a2:697	A2	Hütte	a hut	cabaña	DE
 a2:698	A2	Idee	an idea	idea	DE
-a2:699	A2	Igel	a hedgehog	el erizo	DE
+a2:699	A2	Igel	a hedgehog	erizo	LAB
 a2:700	A2	Imbiss	a snack	tentempié	LAB
 a2:701	A2	immens	immense	inmenso	DE
-a2:702	A2	indem	by • while	(+ gerundio) • al (+ infinitivo)	DE
+a2:702	A2	indem	by • while	al (+ infinitivo) • mientras	LAB
 a2:704	A2	informieren	inform	informar	DE
 a2:706	A2	insbesondere	in particular	especialmente	DE
 a2:707	A2	Insekt	an insect	insecto	DE
@@ -1455,7 +1455,7 @@ a2:748	A2	Kaffeesatz	coffee grounds	posos de café	DE
 a2:749	A2	Kakao	cocoa	cacao	DE
 a2:750	A2	Kalb	a calf	ternero • becerro	LAB
 a2:751	A2	kalt	cold	frío	DE
-a2:752	A2	Kälte	cold	el frío	DE
+a2:752	A2	Kälte	cold	frío	LAB
 a2:753	A2	Kamel	a camel	camello	DE
 a2:754	A2	Kamm	a comb	peine	DE
 a2:755	A2	kämmen	comb	peinar	DE
@@ -1492,7 +1492,7 @@ a2:785	A2	Keller	a cellar	sótano	DE
 a2:786	A2	Kellner	a waiter	camarero	DE
 a2:789	A2	kennenlernen	get to know	conocer	DE
 a2:790	A2	Kerl	a guy	tipo • tío	DE
-a2:791	A2	Kerze	a candle	una vela	DE
+a2:791	A2	Kerze	a candle	vela (de cera)	LAB
 a2:792	A2	Ketchup	ketchup	ketchup	DE
 a2:793	A2	Keyboard	a keyboard	teclado	DE
 a2:794	A2	Kinderarzt	a paediatrician	pediatra	DE
@@ -1507,7 +1507,7 @@ a2:802	A2	Kissen	a pillow • a cushion	almohada • cojín	LAB
 a2:803	A2	Kissenbezug	a pillowcase	funda de almohada	DE
 a2:804	A2	Kiste	a crate	caja	DE
 a2:805	A2	klar	clear	claro	DE
-a2:806	A2	Klavier	a piano	el piano	DE
+a2:806	A2	Klavier	a piano	piano	LAB
 a2:807	A2	kleben	glue	pegar	DE
 a2:808	A2	Klebestift	a glue stick	barra de pegamento	DE
 a2:810	A2	Kleidung	clothing	ropa	DE
@@ -1521,20 +1521,20 @@ a2:817	A2	klingeln	ring	sonar	DE
 a2:818	A2	klopfen	knock	llamar (a la puerta) • golpear	DE
 a2:819	A2	Klub	a club	club	DE
 a2:820	A2	knabbern	nibble	mordisquear	DE
-a2:821	A2	Knie	a knee	la rodilla	DE
+a2:821	A2	Knie	a knee	rodilla	LAB
 a2:822	A2	knien	kneel	estar de rodillas • arrodillarse	DE
 a2:823	A2	Knochen	a bone	hueso	DE
 a2:824	A2	Knopf	a button	botón	DE
-a2:825	A2	Koffer	a suitcase	una maleta	DE
-a2:827	A2	König	a king	el rey	DE
-a2:828	A2	Königin	a queen	la reina	DE
+a2:825	A2	Koffer	a suitcase	maleta	LAB
+a2:827	A2	König	a king	rey	LAB
+a2:828	A2	Königin	a queen	reina	LAB
 a2:829	A2	Kontakt	a contact	contacto	DE
 a2:830	A2	Konto	an account	cuenta	DE
 a2:831	A2	Kopfschmerzen	a headache	dolor de cabeza	DE
-a2:832	A2	Kopie	a copy	una copia	DE
+a2:832	A2	Kopie	a copy	copia	LAB
 a2:833	A2	Korb	a basket	cesta	DE
 a2:834	A2	Korn	a grain	grano	DE
-a2:835	A2	Körper	a body	el cuerpo	DE
+a2:835	A2	Körper	a body	cuerpo	LAB
 a2:836	A2	Korridor	a corridor	pasillo	DE
 a2:837	A2	kostenlos	for free	gratis	DE
 a2:838	A2	Kostüm	a skirt suit	traje de chaqueta	LAB
@@ -1544,7 +1544,7 @@ a2:841	A2	krank	ill	enfermo	DE
 a2:842	A2	Krankenhaus	a hospital	hospital	DE
 a2:843	A2	Krankheit	an illness • a disease	enfermedad	DE
 a2:844	A2	Kreditkarte	a credit card	tarjeta de crédito	DE
-a2:845	A2	Kreis	a circle	un círculo	DE
+a2:845	A2	Kreis	a circle	círculo	LAB
 a2:846	A2	Kreuz	a cross	cruz	DE
 a2:847	A2	Krieg	a war	guerra	DE
 a2:848	A2	Kugel	a bullet • a sphere	bala • esfera	LAB
@@ -1552,7 +1552,7 @@ a2:849	A2	Kugelschreiber	a ballpoint pen	bolígrafo	DE
 a2:850	A2	kühl	cool	fresco	DE
 a2:851	A2	kühlen	chill	enfriar	DE
 a2:852	A2	Kunst	art	arte	DE
-a2:853	A2	Künstler	an artist	un artista	DE
+a2:853	A2	Künstler	an artist	artista	LAB
 a2:854	A2	kurz	short	corto • bajo	LAB
 a2:855	A2	Kuscheltier	a soft toy	peluche	DE
 a2:857	A2	Laken	a bed sheet	sábana	DE
@@ -1579,7 +1579,7 @@ a2:878	A2	leiten	manage	dirigir	DE
 a2:879	A2	Leiter	a manager	director • jefe	DE
 a2:880	A2	Leitung	management	dirección	DE
 a2:881	A2	Lenkrad	a steering wheel	volante	DE
-a2:882	A2	Leser	a reader	el lector	DE
+a2:882	A2	Leser	a reader	lector	LAB
 a2:884	A2	lieber	rather	mejor	DE
 a2:885	A2	Liebling	a darling • a favourite	cariño • favorito	DE
 a2:886	A2	liefern	deliver	entregar	DE
@@ -1587,7 +1587,7 @@ a2:887	A2	Lieferung	a delivery	entrega	DE
 a2:888	A2	liegen	be situated	estar situado	LAB
 a2:889	A2	legen	lay	poner • colocar	DE
 a2:890	A2	Linie	a line	línea	DE
-a2:891	A2	Lippe	a lip	el labio	DE
+a2:891	A2	Lippe	a lip	labio	LAB
 a2:892	A2	Lippenstift	a lipstick	pintalabios	DE
 a2:893	A2	Literatur	literature	literatura	DE
 a2:894	A2	loben	praise	elogiar	DE
@@ -1604,11 +1604,11 @@ a2:906	A2	Magen	a stomach	estómago	DE
 a2:907	A2	Make-up	make-up	maquillaje	DE
 a2:908	A2	Maler	a painter	pintor	DE
 a2:910	A2	männlich	male	masculino	DE
-a2:911	A2	Mantel	a coat	un abrigo	DE
+a2:911	A2	Mantel	a coat	abrigo	LAB
 a2:912	A2	Mappe	a folder	carpeta	DE
-a2:913	A2	Märchen	a fairy tale	un cuento de hadas	DE
+a2:913	A2	Märchen	a fairy tale	cuento de hadas	LAB
 a2:914	A2	Marke	a brand	marca	DE
-a2:915	A2	Markt	a market	el mercado	DE
+a2:915	A2	Markt	a market	mercado	LAB
 a2:916	A2	Maschine	a machine	máquina	DE
 a2:917	A2	Maske	a mask	máscara • mascarilla	DE
 a2:918	A2	Material	a material	material	DE
@@ -1636,7 +1636,7 @@ a2:942	A2	mischen	mix	mezclar	DE
 a2:943	A2	Mitarbeiter	a member of staff	empleado	LAB
 a2:944	A2	miteinander	with each other	uno con otro	DE
 a2:945	A2	mitgehen	go along	acompañar • ir también	DE
-a2:946	A2	Mitglied	a member	un miembro	DE
+a2:946	A2	Mitglied	a member	miembro	LAB
 a2:947	A2	mitmachen	take part	participar	DE
 a2:948	A2	Mitte	a middle	medio • centro	DE
 a2:950	A2	Mittel	a means	medio	LAB
@@ -1648,14 +1648,14 @@ a2:955	A2	Modell	a model	modelo	DE
 a2:956	A2	modern	modern	moderno	DE
 a2:957	A2	möglich	possible	posible	DE
 a2:959	A2	monatlich	monthly	mensual	DE
-a2:960	A2	Mond	a moon	la luna	DE
+a2:960	A2	Mond	a moon	luna	LAB
 a2:961	A2	Monitor	a monitor	monitor	DE
 a2:962	A2	Motor	an engine • a motor	motor	DE
 a2:963	A2	Motorrad	a motorbike	motocicleta	DE
 a2:964	A2	Mücke	a mosquito	mosquito	DE
 a2:967	A2	Münze	a coin	moneda	DE
 a2:968	A2	Museum	a museum	museo	DE
-a2:969	A2	Musiker	a musician	un músico	DE
+a2:969	A2	Musiker	a musician	músico	LAB
 a2:970	A2	Muster	a sample	muestra	DE
 a2:971	A2	Mut	courage	coraje	DE
 a2:972	A2	mutig	brave	valiente	DE
@@ -1693,14 +1693,14 @@ a2:1005	A2	Netz	a net	red	DE
 a2:1006	A2	neugierig	curious	curioso	DE
 a2:1007	A2	Neujahr	New Year	Año Nuevo	DE
 a2:1008	A2	Nichte	a niece	sobrina	DE
-a2:1009	A2	Nichtraucher	a non-smoker	un no fumador	DE
+a2:1009	A2	Nichtraucher	a non-smoker	no fumador	LAB
 a2:1010	A2	nicken	nod	asentir con la cabeza	DE
 a2:1011	A2	niedlich	cute	mono • bonito	DE
 a2:1012	A2	niedrig	low	bajo	DE
 a2:1014	A2	niesen	sneeze	estornudar	DE
 a2:1015	A2	nirgends	nowhere	en ningún lugar	DE
 a2:1016	A2	nochmals	once again	de nuevo	DE
-a2:1017	A2	Norden	north	el norte	DE
+a2:1017	A2	Norden	north	norte	LAB
 a2:1018	A2	Note	a mark	nota	DE
 a2:1019	A2	notieren	write down	anotar	DE
 a2:1020	A2	nötig	necessary	necesario	DE
@@ -1719,14 +1719,14 @@ a2:1035	A2	Ofen	a stove	estufa	LAB
 a2:1037	A2	Öffnungszeit	opening hours	horario de apertura	DE
 a2:1038	A2	Öl	oil	aceite • petróleo	DE
 a2:1039	A2	Olive	an olive	aceituna	DE
-a2:1040	A2	Omelett	an omelette	tortilla	DE
+a2:1040	A2	Omelett	an omelette	tortilla francesa	LAB
 a2:1041	A2	Oper	an opera	ópera	DE
 a2:1043	A2	ordentlich	tidy	ordenado	DE
 a2:1044	A2	ordnen	put in order	ordenar	DE
 a2:1045	A2	Ordnung	order	orden	DE
 a2:1046	A2	Ort	a location	lugar	DE
-a2:1047	A2	Osten	east	el este	DE
-a2:1048	A2	Ozean	an ocean	el océano	DE
+a2:1047	A2	Osten	east	este (punto cardinal)	LAB
+a2:1048	A2	Ozean	an ocean	océano	LAB
 a2:1049	A2	Päckchen	a packet	paquete pequeño	DE
 a2:1050	A2	packen	pack	hacer la maleta • empaquetar	LAB
 a2:1051	A2	Packung	packaging	embalaje • envase	LAB
@@ -1736,11 +1736,11 @@ a2:1054	A2	Parfüm	a perfume	perfume	DE
 a2:1055	A2	parken	park	aparcar	DE
 a2:1056	A2	Parkplatz	a parking space • a car park	plaza de aparcamiento • aparcamiento	LAB
 a2:1057	A2	Partner	a partner	compañero • pareja	LAB
-a2:1058	A2	Party	a party	una fiesta	DE
+a2:1058	A2	Party	a party	fiesta	LAB
 a2:1059	A2	Pass	a passport	pasaporte	DE
 a2:1061	A2	passieren	happen	suceder	DE
 a2:1062	A2	Passwort	a password	contraseña	DE
-a2:1063	A2	Patient	a patient	el paciente	DE
+a2:1063	A2	Patient	a patient	paciente	LAB
 a2:1064	A2	Pech	bad luck	mala suerte	DE
 a2:1065	A2	Pension	a guest house	casa de huéspedes • pensión	DE
 a2:1066	A2	perfekt	perfect	perfecto	DE
@@ -1758,9 +1758,9 @@ a2:1078	A2	Pflaume	a plum	ciruela	DE
 a2:1079	A2	Pflicht	a duty	obligación	DE
 a2:1080	A2	pflücken	pick	coger • recoger	DE
 a2:1081	A2	Physik	physics	física	DE
-a2:1082	A2	Picknick	a picnic	un picnic	DE
+a2:1082	A2	Picknick	a picnic	picnic	LAB
 a2:1083	A2	Pille	a pill	pastilla • píldora	DE
-a2:1084	A2	Pilot	a pilot	el piloto	DE
+a2:1084	A2	Pilot	a pilot	piloto	LAB
 a2:1085	A2	Pilz	a mushroom	seta • hongo	DE
 a2:1086	A2	Pinsel	a paintbrush	pincel	DE
 a2:1087	A2	Pizzeria	a pizzeria	pizzería	DE
@@ -1771,7 +1771,7 @@ a2:1091	A2	Platte	a plate • a slab	placa • plancha	DE
 a2:1092	A2	plötzlich	suddenly	de repente	DE
 a2:1093	A2	Pokal	a trophy	copa • trofeo	DE
 a2:1094	A2	Politik	politics	política	DE
-a2:1095	A2	Politiker	a politician	un político	DE
+a2:1095	A2	Politiker	a politician	político	LAB
 a2:1096	A2	politisch	political	político	DE
 a2:1097	A2	Popcorn	popcorn	palomitas	DE
 a2:1099	A2	Portion	a portion	porción	DE
@@ -1788,12 +1788,12 @@ a2:1109	A2	Prüfung	an exam	examen	DE
 a2:1110	A2	Publikum	an audience	público	DE
 a2:1111	A2	pünktlich	punctual	puntual	DE
 a2:1112	A2	Puppe	a doll	muñeca	DE
-a2:1113	A2	Putzfrau	a cleaner	la limpiadora	DE
+a2:1113	A2	Putzfrau	a cleaner	limpiadora	LAB
 a2:1114	A2	Quadrat	a square	cuadrado	DE
 a2:1115	A2	Qualität	a quality	calidad	DE
 a2:1116	A2	Quark	quark	requesón	DE
 a2:1117	A2	Quittung	a receipt	recibo	DE
-a2:1118	A2	Rad	a wheel	la rueda	DE
+a2:1118	A2	Rad	a wheel	rueda	LAB
 a2:1119	A2	radieren	rub out	borrar	DE
 a2:1120	A2	Radieschen	a radish	rábano	DE
 a2:1121	A2	Rand	an edge	borde	DE
@@ -1803,7 +1803,7 @@ a2:1124	A2	raten	advise • guess	aconsejar • adivinar	DE
 a2:1125	A2	Rathaus	a town hall	ayuntamiento	DE
 a2:1126	A2	Rätsel	a riddle	acertijo • enigma	DE
 a2:1127	A2	Rauch	smoke	humo	DE
-a2:1128	A2	Raucher	a smoker	un fumador	DE
+a2:1128	A2	Raucher	a smoker	fumador	LAB
 a2:1129	A2	Raum	space	espacio • sitio	LAB
 a2:1130	A2	rechnen	calculate	calcular	DE
 a2:1131	A2	Rechnung	a bill	factura • cuenta	LAB
@@ -1840,7 +1840,7 @@ a2:1161	A2	Rezeption	a reception	recepción	DE
 a2:1162	A2	Richtung	a direction	dirección	DE
 a2:1163	A2	riechen	smell	oler	DE
 a2:1164	A2	Rindfleisch	beef	carne de vaca • ternera	DE
-a2:1165	A2	Ring	a ring	un anillo	DE
+a2:1165	A2	Ring	a ring	anillo	LAB
 a2:1166	A2	Rock	a skirt	falda	DE
 a2:1167	A2	rodeln	sledge	montar en trineo	DE
 a2:1168	A2	Roggenbrot	rye bread	pan de centeno	DE
@@ -1848,8 +1848,8 @@ a2:1169	A2	roh	raw	crudo	DE
 a2:1170	A2	Rolle	a role • a roll	rol • rollo	DE
 a2:1171	A2	Roller	a scooter	patinete • escúter	LAB
 a2:1173	A2	Roman	a novel	novela	DE
-a2:1174	A2	Rosine	a raisin	una pasa	DE
-a2:1175	A2	Rücken	a back	la espalda	DE
+a2:1174	A2	Rosine	a raisin	pasa	LAB
+a2:1175	A2	Rücken	a back	espalda	LAB
 a2:1176	A2	Rucksack	a rucksack	mochila	DE
 a2:1177	A2	Ruhe	peace and quiet	tranquilidad	DE
 a2:1178	A2	ruhig	calm	tranquilo	DE
@@ -1857,13 +1857,13 @@ a2:1179	A2	rühren	stir	remover	DE
 a2:1181	A2	rutschen	slide	deslizarse	DE
 a2:1182	A2	Saal	a hall	sala	DE
 a2:1183	A2	Sack	a sack	saco	DE
-a2:1184	A2	Säge	a saw	una sierra	DE
+a2:1184	A2	Säge	a saw	sierra	LAB
 a2:1185	A2	Sahne	cream	nata	DE
 a2:1186	A2	Saison	a season	temporada	DE
 a2:1187	A2	salzen	salt	salar	DE
 a2:1188	A2	sammeln	collect	recoger	DE
 a2:1189	A2	Sand	sand	arena	DE
-a2:1190	A2	Sänger	a singer	un cantante	DE
+a2:1190	A2	Sänger	a singer	cantante	LAB
 a2:1191	A2	satt	full	lleno • saciado	DE
 a2:1192	A2	Satz	a sentence	frase • oración	DE
 a2:1193	A2	sauer	sour	agrio	DE
@@ -1872,7 +1872,7 @@ a2:1195	A2	saure Sahne	sour cream	nata agria	DE
 a2:1196	A2	Schach	chess	ajedrez	DE
 a2:1198	A2	schade	what a pity	qué pena	DE
 a2:1199	A2	schaffen	accomplish	lograr	DE
-a2:1200	A2	Schal	a scarf	una bufanda	DE
+a2:1200	A2	Schal	a scarf	bufanda	LAB
 a2:1201	A2	schälen	peel	pelar	DE
 a2:1202	A2	schalten	switch	cambiar (de marcha, de canal)	LAB
 a2:1203	A2	Schalter	a switch	interruptor	LAB
@@ -1884,7 +1884,7 @@ a2:1208	A2	Schaufel	a shovel	pala	DE
 a2:1209	A2	Schaufenster	a shop window	escaparate	DE
 a2:1210	A2	Schaukel	a swing	columpio	DE
 a2:1211	A2	schaukeln	swing	balancearse	DE
-a2:1212	A2	Schauspieler	an actor	un actor	DE
+a2:1212	A2	Schauspieler	an actor	actor	LAB
 a2:1213	A2	Scheibe	a slice	rebanada • loncha	DE
 a2:1214	A2	scheinen	shine • seem	brillar • parecer	DE
 a2:1215	A2	schenken	give as a present	regalar	DE
@@ -1918,14 +1918,14 @@ a2:1246	A2	Schnürsenkel	a shoelace	cordón	DE
 a2:1247	A2	Schönheit	beauty	belleza	DE
 a2:1248	A2	schreien	shout	gritar	DE
 a2:1249	A2	schriftlich	written	escrito	DE
-a2:1250	A2	Schriftsteller	a writer	el escritor	DE
+a2:1250	A2	Schriftsteller	a writer	escritor	LAB
 a2:1251	A2	Schritt	a step	paso	DE
 a2:1252	A2	schüchtern	shy	tímido	DE
 a2:1253	A2	Schulbank	a school desk	pupitre	DE
 a2:1254	A2	Schuld	a fault	culpa	LAB
 a2:1255	A2	Schulter	a shoulder	hombro	DE
-a2:1256	A2	Schürze	an apron	un delantal	DE
-a2:1257	A2	Schüssel	a bowl	un cuenco	DE
+a2:1256	A2	Schürze	an apron	delantal	LAB
+a2:1257	A2	Schüssel	a bowl	cuenco	LAB
 a2:1258	A2	schwach	weak	débil	DE
 a2:1259	A2	Schwamm	a sponge	esponja	DE
 a2:1260	A2	schwanger	pregnant	embarazada	DE
@@ -1936,9 +1936,9 @@ a2:1264	A2	schwer	heavy • hard	pesado • difícil	DE
 a2:1265	A2	schwierig	difficult	difícil	DE
 a2:1267	A2	Schwimmer	a swimmer	nadador	DE
 a2:1268	A2	schwitzen	sweat	sudar	DE
-a2:1269	A2	See	a lake	el lago	DE
-a2:1270	A2	Seil	a rope	una cuerda	DE
-a2:1271	A2	Seilspringen	skipping	saltar a la comba	DE
+a2:1269	A2	See	a lake	lago	LAB
+a2:1270	A2	Seil	a rope	cuerda	LAB
+a2:1271	A2	Seilspringen	skipping	comba	LAB
 a2:1272	A2	seitdem	since then	desde ese momento	DE
 a2:1273	A2	Sekretär	a secretary	secretario	DE
 a2:1274	A2	selbst	himself • herself	él mismo • ella misma	LAB
@@ -1973,11 +1973,11 @@ a2:1307	A2	sich verlieben	fall in love	enamorarse	DE
 a2:1310	A2	Sicherheit	safety • security	seguridad	DE
 a2:1311	A2	Sicherheitsgurt	a seat belt	cinturón de seguridad	DE
 a2:1312	A2	Sieg	a victory	victoria	DE
-a2:1313	A2	Sieger	a winner	el ganador	DE
+a2:1313	A2	Sieger	a winner	ganador	LAB
 a2:1314	A2	Signal	a signal	señal	DE
 a2:1315	A2	Silber	silver	plata	DE
 a2:1316	A2	Silvester	New Year's Eve	Nochevieja	DE
-a2:1317	A2	Situation	a situation	la situación	DE
+a2:1317	A2	Situation	a situation	situación	LAB
 a2:1319	A2	setzen	seat	sentar • colocar	DE
 a2:1320	A2	Skateboard	a skateboard	monopatín	DE
 a2:1321	A2	Ski	a ski	esquí	DE
@@ -1987,7 +1987,7 @@ a2:1324	A2	sogar	even	incluso	DE
 a2:1325	A2	Sohle	a sole	suela • planta del pie	LAB
 a2:1326	A2	solange	as long as	mientras • siempre que	LAB
 a2:1327	A2	solcher	such	tal • semejante	LAB
-a2:1328	A2	Soldat	a soldier	un soldado	DE
+a2:1328	A2	Soldat	a soldier	soldado	LAB
 a2:1329	A2	sondern	but rather	sino	DE
 a2:1330	A2	Sonnenblume	a sunflower	girasol	DE
 a2:1331	A2	Sonnenbrille	sunglasses	gafas de sol	DE
@@ -2003,10 +2003,10 @@ a2:1340	A2	spannend	thrilling	emocionante	DE
 a2:1341	A2	sparen	save	ahorrar	DE
 a2:1342	A2	Sparkasse	a savings bank	caja de ahorros	DE
 a2:1343	A2	Spaß	fun	diversión	DE
-a2:1344	A2	Spaziergang	a walk	un paseo	DE
+a2:1344	A2	Spaziergang	a walk	paseo	LAB
 a2:1345	A2	Speck	bacon	beicon • tocino	LAB
 a2:1347	A2	Speisekarte	a menu	carta	DE
-a2:1348	A2	Spiegel	a mirror	un espejo	DE
+a2:1348	A2	Spiegel	a mirror	espejo	LAB
 a2:1349	A2	Spiegelei	a fried egg	huevo frito	DE
 a2:1350	A2	Spieler	a player	jugador	DE
 a2:1351	A2	Spielplatz	a playground	parque infantil	DE
@@ -2038,30 +2038,30 @@ a2:1378	A2	Stelle	a spot	lugar	DE
 a2:1379	A2	Stempel	a stamp	sello (de goma)	LAB
 a2:1380	A2	sterben	die	morir	DE
 a2:1381	A2	steuern	steer	dirigir (un vehículo) • conducir	LAB
-a2:1382	A2	Stiefel	a boot	una bota	DE
+a2:1382	A2	Stiefel	a boot	bota	LAB
 a2:1383	A2	Stil	a style	estilo	DE
-a2:1384	A2	still	silent • calm	tranquilo • silencioso	DE
+a2:1384	A2	still	silent • calm	silencioso • tranquilo	LAB
 a2:1385	A2	Stimme	a voice	voz	DE
 a2:1386	A2	stimmen	be right • match	ser correcto • cuadrar	LAB
 a2:1387	A2	stinken	stink	apestar	DE
 a2:1388	A2	Stirn	a forehead	frente	DE
-a2:1389	A2	Stock	a walking stick	un bastón	DE
+a2:1389	A2	Stock	a walking stick	bastón	LAB
 a2:1390	A2	Stoff	a fabric • a substance	tela • sustancia	LAB
 a2:1391	A2	stolz	proud	orgulloso	DE
 a2:1393	A2	Storch	a stork	cigüeña	DE
 a2:1394	A2	stören	disturb	molestar	DE
 a2:1395	A2	Strafe	a punishment	castigo	DE
-a2:1396	A2	Strand	a beach	la playa	DE
+a2:1396	A2	Strand	a beach	playa	LAB
 a2:1397	A2	Straßenverkehr	road traffic	tráfico	DE
-a2:1398	A2	Strauß	a bunch of flowers	un ramo de flores	DE
+a2:1398	A2	Strauß	a bunch of flowers	ramo de flores	LAB
 a2:1399	A2	streicheln	stroke	acariciar	DE
-a2:1400	A2	Streichholz	a match	una cerilla	DE
+a2:1400	A2	Streichholz	a match	cerilla	LAB
 a2:1401	A2	Streit	an argument	discusión	DE
 a2:1402	A2	Stress	stress	estrés	DE
 a2:1403	A2	stricken	knit	hacer punto • tejer	DE
 a2:1404	A2	Strumpf	a stocking	media	LAB
 a2:1405	A2	studieren	study	estudiar	DE
-a2:1406	A2	Süden	south	el sur	DE
+a2:1406	A2	Süden	south	sur	LAB
 a2:1407	A2	Summe	a sum	suma	DE
 a2:1408	A2	Sweater	a sweater	jersey	DE
 a2:1409	A2	System	a system	sistema	DE
@@ -2071,7 +2071,7 @@ a2:1412	A2	Tablett	a tray	bandeja	DE
 a2:1413	A2	Tablette	a tablet	comprimido • pastilla	LAB
 a2:1414	A2	Tafel	a blackboard • a plaque	pizarra • placa	LAB
 a2:1415	A2	täglich	daily	cada día	DE
-a2:1416	A2	Tal	a valley	el valle	DE
+a2:1416	A2	Tal	a valley	valle	LAB
 a2:1417	A2	Tankstelle	a petrol station	gasolinera	DE
 a2:1418	A2	Tanne	a fir tree	abeto	DE
 a2:1419	A2	Tannenbaum	a Christmas tree	árbol de Navidad	LAB
@@ -2082,7 +2082,7 @@ a2:1423	A2	Taube	a pigeon	paloma	DE
 a2:1424	A2	tauschen	swap	cambiar	DE
 a2:1425	A2	Taxistand	a taxi rank	parada de taxis	DE
 a2:1426	A2	Technik	technology	tecnología • técnica	LAB
-a2:1427	A2	Teebeutel	a tea bag	una bolsita de té	DE
+a2:1427	A2	Teebeutel	a tea bag	bolsita de té	LAB
 a2:1428	A2	Teekanne	a teapot	tetera	DE
 a2:1429	A2	Teil	a part	parte • pieza	LAB
 a2:1430	A2	teilen	share • divide	compartir • dividir	LAB
@@ -2109,16 +2109,16 @@ a2:1451	A2	Torte	a gateau	tarta	DE
 a2:1452	A2	Torwart	a goalkeeper	portero	DE
 a2:1453	A2	tot	dead	muerto	DE
 a2:1454	A2	total	total • totally	total • totalmente	LAB
-a2:1455	A2	Tourist	a tourist	un turista	DE
+a2:1455	A2	Tourist	a tourist	turista	LAB
 a2:1456	A2	tragen	carry	llevar	DE
 a2:1457	A2	Trainer	a coach	entrenador	DE
 a2:1458	A2	trainieren	train	entrenar	DE
 a2:1459	A2	Training	training	entrenamiento	DE
 a2:1460	A2	Traktor	a tractor	tractor	DE
-a2:1461	A2	Träne	a tear	una lágrima	DE
+a2:1461	A2	Träne	a tear	lágrima	LAB
 a2:1462	A2	Traube	a bunch of grapes	racimo de uvas	LAB
 a2:1463	A2	Traubensaft	grape juice	zumo de uva	DE
-a2:1464	A2	Traum	a dream	un sueño	DE
+a2:1464	A2	Traum	a dream	sueño (al dormir)	LAB
 a2:1465	A2	träumen	dream	soñar	DE
 a2:1466	A2	traurig	sad	triste	DE
 a2:1468	A2	Treffpunkt	a meeting point	lugar de encuentro	DE
@@ -2126,7 +2126,7 @@ a2:1469	A2	Trick	a trick	truco	DE
 a2:1470	A2	trocken	dry	seco	DE
 a2:1471	A2	trocknen	dry	secar	DE
 a2:1472	A2	Trommel	a drum	tambor	DE
-a2:1473	A2	Tropfen	a drop	una gota	DE
+a2:1473	A2	Tropfen	a drop	gota	LAB
 a2:1474	A2	Tuch	a headscarf	pañuelo (para la cabeza)	LAB
 a2:1475	A2	Tulpe	a tulip	tulipán	DE
 a2:1476	A2	Tunnel	a tunnel	túnel	DE
@@ -2149,14 +2149,14 @@ a2:1492	A2	umtauschen	exchange	cambiar • canjear	DE
 a2:1493	A2	umziehen	move house	mudarse	DE
 a2:1494	A2	unangenehm	unpleasant	desagradable	DE
 a2:1495	A2	unbekannt	unknown	desconocido	DE
-a2:1496	A2	Unfall	an accident	un accidente	DE
+a2:1496	A2	Unfall	an accident	accidente	LAB
 a2:1498	A2	Universität	a university	universidad	DE
 a2:1499	A2	unmöglich	impossible	imposible	DE
 a2:1500	A2	Unterricht	a lesson	clase	LAB
-a2:1502	A2	Unterschied	a difference	la diferencia	DE
+a2:1502	A2	Unterschied	a difference	diferencia	LAB
 a2:1503	A2	unterschreiben	sign	firmar	DE
 a2:1504	A2	Unterschrift	a signature	firma	DE
-a2:1505	A2	Untertasse	a saucer	un platillo	DE
+a2:1505	A2	Untertasse	a saucer	platillo	LAB
 a2:1506	A2	unterwegs	on the way	en camino	DE
 a2:1508	A2	verbieten	forbid	prohibir	DE
 a2:1509	A2	verbinden	connect • bandage	conectar • vendar	LAB
@@ -2174,10 +2174,10 @@ a2:1520	A2	verpassen	miss	perder	DE
 a2:1521	A2	verrückt	crazy	loco	DE
 a2:1522	A2	verschieden	various	diverso • diferente	LAB
 a2:1523	A2	verschwinden	disappear	desaparecer	DE
-a2:1524	A2	Versprechen	a promise	una promesa	DE
+a2:1524	A2	Versprechen	a promise	promesa	LAB
 a2:1525	A2	verstecken	hide	esconder	DE
 a2:1526	A2	Video	a video	vídeo	DE
-a2:1527	A2	Viertel	a quarter	un cuarto	DE
+a2:1527	A2	Viertel	a quarter	cuarto (cuarta parte)	LAB
 a2:1528	A2	Visitenkarte	a business card	tarjeta de visita	DE
 a2:1529	A2	Visum	a visa	visado	DE
 a2:1530	A2	Vitamin	a vitamin	vitamina	DE
@@ -2202,7 +2202,7 @@ a2:1548	A2	Wagen	a carriage	vagón • coche (de tren)	LAB
 a2:1549	A2	wählen	choose	elegir	DE
 a2:1550	A2	wahr	true	verdadero	DE
 a2:1551	A2	während	while	mientras	DE
-a2:1552	A2	Wahrheit	truth	la verdad	DE
+a2:1552	A2	Wahrheit	truth	verdad	LAB
 a2:1553	A2	wahrscheinlich	probably	probablemente	DE
 a2:1554	A2	wandern	hike	hacer senderismo • ir de excursión	LAB
 a2:1555	A2	Ware	goods	mercancía	DE
@@ -2231,7 +2231,7 @@ a2:1579	A2	Werkstatt	a workshop	taller	DE
 a2:1580	A2	Werkzeug	a tool	herramienta	DE
 a2:1581	A2	Wert	a value	valor	DE
 a2:1582	A2	Weste	a waistcoat	chaleco	DE
-a2:1583	A2	Westen	west	el oeste	DE
+a2:1583	A2	Westen	west	oeste	LAB
 a2:1584	A2	Wetterbericht	a weather report	parte meteorológico • previsión del tiempo	DE
 a2:1585	A2	wiederholen	repeat	repetir	DE
 a2:1586	A2	Wiedersehen	a reunion	reencuentro	DE
@@ -2243,7 +2243,7 @@ a2:1592	A2	willkommen	welcome	bienvenido	DE
 a2:1593	A2	windig	windy	ventoso	DE
 a2:1594	A2	winken	wave	saludar con la mano • hacer señas	DE
 a2:1595	A2	zeichnen	draw	dibujar	DE
-a2:1596	A2	Ziege	a goat	una cabra	DE
+a2:1596	A2	Ziege	a goat	cabra	LAB
 a2:1597	A2	ziehen	pull	tirar de	LAB
 a2:1598	A2	Ziel	an aim	objetivo	DE
 a2:1599	A2	ziemlich	fairly	bastante	DE
@@ -2256,15 +2256,15 @@ a2:1605	A2	zudecken	cover up	cubrir	DE
 a2:1606	A2	zufrieden	satisfied	satisfecho	DE
 a2:1607	A2	Zuhause	home	hogar	DE
 a2:1608	A2	zuhören	listen to	escuchar	DE
-a2:1609	A2	Zukunft	a future	el futuro	DE
+a2:1609	A2	Zukunft	a future	futuro	LAB
 a2:1610	A2	zuletzt	last	por última vez • la última vez	LAB
 a2:1611	A2	zunächst	to begin with	en primer lugar	DE
 a2:1612	A2	zunehmen	put on weight	engordar • ganar peso	LAB
-a2:1613	A2	Zunge	a tongue	la lengua	DE
+a2:1613	A2	Zunge	a tongue	lengua	LAB
 a2:1614	A2	zurückgeben	give back	devolver	DE
 a2:1615	A2	zurückkommen	come back	regresar	DE
 a2:1616	A2	zurzeit	currently	actualmente	DE
-a2:1617	A2	Zuschauer	a spectator	el espectador	DE
+a2:1617	A2	Zuschauer	a spectator	espectador	LAB
 a2:1618	A2	zweitens	secondly	en segundo lugar	DE
 a2:1619	A2	Zwilling	a twin	gemelo	DE
 a2:1622	A2	ansehen	watch	ver • mirar	DE
@@ -2396,14 +2396,14 @@ b1:11	B1	Alarm	an alarm	alarma	DE
 b1:12	B1	Alkoholtest	a breath test	prueba de alcoholemia	LAB
 b1:14	B1	alltäglich	everyday	cotidiano	DE
 b1:15	B1	Altersheim	a retirement home	residencia de ancianos	DE
-b1:16	B1	Alternative	an alternative	una alternativa	DE
+b1:16	B1	Alternative	an alternative	alternativa	LAB
 b1:17	B1	Amateur	an amateur	aficionado	DE
 b1:18	B1	anbauen	grow	cultivar	DE
 b1:19	B1	Anfrage	an enquiry	consulta	DE
 b1:21	B1	Angabe	an indication	indicio • indicación	LAB
 b1:22	B1	angeben	indicate	indicar	DE
 b1:23	B1	Angehörige	a family member	familiar	DE
-b1:24	B1	Angel	a fishing rod	una caña de pescar	DE
+b1:24	B1	Angel	a fishing rod	caña de pescar	LAB
 b1:25	B1	Angelegenheit	a matter	asunto	DE
 b1:26	B1	Aktenmappe	a document folder	carpeta de documentos	DE
 b1:27	B1	allergisch	allergic	alérgico	DE
@@ -2485,7 +2485,7 @@ b1:112	B1	Angler	an angler	pescador (con caña)	LAB
 b1:114	B1	angrenzen	border	lindar con	DE
 b1:115	B1	Anklang	a positive response	buena acogida • aceptación	LAB
 b1:116	B1	anknüpfen	link	vincular • enlazar	LAB
-b1:117	B1	Anlauf	a run-up	carrera de impulso	DE
+b1:117	B1	Anlauf	a run-up	carrerilla • carrera de impulso	LAB
 b1:118	B1	anlaufen	start up	ponerse en marcha	DE
 b1:119	B1	Anlage	an installation	instalación	DE
 b1:120	B1	anlehnen	lean	apoyar	DE
@@ -2499,7 +2499,7 @@ b1:130	B1	anregen	propose	proponer	DE
 b1:131	B1	anregend	stimulating	estimulante	DE
 b1:133	B1	anrichten	cause	causar	LAB
 b1:134	B1	Anruf	a phone call	llamada	DE
-b1:135	B1	Ansager	an announcer	el locutor	DE
+b1:135	B1	Ansager	an announcer	locutor	LAB
 b1:136	B1	anschaulich	illustrative	ilustrativo	DE
 b1:138	B1	anscheinend	apparently	aparentemente	DE
 b1:139	B1	Anschlag	an assassination attempt	atentado	DE
@@ -2522,7 +2522,7 @@ b1:158	B1	Antrieb	a drive • a driving force	propulsión • motor • impulso	
 b1:159	B1	Antritt	taking office	toma de posesión	LAB
 b1:160	B1	anweisen	instruct	dar instrucciones	LAB
 b1:161	B1	Anweisung	an instruction	instrucción	DE
-b1:162	B1	Anwender	a user	el usuario	DE
+b1:162	B1	Anwender	a user	usuario	LAB
 b1:163	B1	Anzahlung	a down payment	pago inicial	DE
 b1:164	B1	Appell	an appeal	llamamiento	DE
 b1:165	B1	Arbeitslosigkeit	unemployment	desempleo	DE
@@ -2651,7 +2651,7 @@ b1:305	B1	behaupten	claim	afirmar	DE
 b1:306	B1	beherrschen	control	dominar	DE
 b1:307	B1	behilflich	helpful	servicial	DE
 b1:308	B1	behindern	hinder	obstaculizar	DE
-b1:309	B1	Behinderte	a disabled person	una persona con discapacidad	DE
+b1:309	B1	Behinderte	a disabled person	persona con discapacidad	LAB
 b1:310	B1	Behörde	an authority	autoridad	DE
 b1:313	B1	Beifall	applause	aplausos	DE
 b1:314	B1	Beil	a hatchet	hacha pequeña	LAB
@@ -2762,11 +2762,11 @@ b1:433	B1	beziehen	receive • move into	recibir • mudarse a	LAB
 b1:434	B1	Beziehung	a relationship	relación	DE
 b1:435	B1	Bezirk	a district	distrito	DE
 b1:437	B1	Biathlon	a biathlon	biatlón	DE
-b1:438	B1	Bibel	Bible	la Biblia	DE
+b1:438	B1	Bibel	Bible	Biblia	LAB
 b1:439	B1	Biber	a beaver	castor	DE
 b1:440	B1	biegen	bend	doblar	DE
 b1:441	B1	Biskuit	a sponge cake	bizcocho	DE
-b1:442	B1	Biss	a bite	un mordisco	DE
+b1:442	B1	Biss	a bite	mordisco	LAB
 b1:443	B1	Bildschirm	a screen	pantalla	DE
 b1:445	B1	Binde	a bandage	venda	DE
 b1:446	B1	binden	tie	atar	DE
@@ -2783,7 +2783,7 @@ b1:457	B1	Blech	sheet metal	chapa metálica	DE
 b1:458	B1	Blei	lead	plomo	DE
 b1:461	B1	Blinde	a blind person	persona ciega	DE
 b1:462	B1	blinken	blink	parpadear	DE
-b1:463	B1	Blitzschlag	a lightning strike	un rayo	DE
+b1:463	B1	Blitzschlag	a lightning strike	rayo	LAB
 b1:464	B1	blitzen	flash	relampaguear	DE
 b1:465	B1	Block	a block	bloque	DE
 b1:466	B1	blockieren	block	bloquear	DE
@@ -2791,12 +2791,12 @@ b1:467	B1	bloß	just	solo	DE
 b1:468	B1	Blumenbeet	a flower bed	macizo de flores	DE
 b1:469	B1	Blumenzwiebel	a bulb	bulbo de flor	DE
 b1:470	B1	Blutdruck	blood pressure	presión arterial	DE
-b1:471	B1	Blüte	a blossom	una flor	DE
+b1:471	B1	Blüte	a blossom	flor	LAB
 b1:472	B1	blutig	bloody	ensangrentado • sangriento	LAB
 b1:474	B1	Bogen	a bow • an arc	arco	DE
-b1:475	B1	Bohnenkaffee	real coffee	café en grano	DE
+b1:475	B1	Bohnenkaffee	real coffee	café de verdad • café en grano	LAB
 b1:476	B1	bohren	drill	perforar	DE
-b1:477	B1	Bohrer	a drill	el taladro	DE
+b1:477	B1	Bohrer	a drill	taladro	LAB
 b1:478	B1	Bombe	a bomb	bomba	DE
 b1:479	B1	Bon	a sales receipt	tique de caja • recibo	DE
 b1:480	B1	Bootspartie	a boat trip	paseo en barca	DE
@@ -2852,7 +2852,7 @@ b1:541	B1	chemisch	chemical	químico	DE
 b1:542	B1	Chip	a microchip	chip	DE
 b1:543	B1	Chipkarte	a smart card	tarjeta con chip	DE
 b1:544	B1	Chirurg	a surgeon	cirujano	DE
-b1:545	B1	Christ	a Christian	un cristiano	DE
+b1:545	B1	Christ	a Christian	cristiano	LAB
 b1:546	B1	Clip	a clip	clip	DE
 b1:547	B1	Code	a code	código	DE
 b1:548	B1	College	a college	colegio universitario	DE
@@ -2887,7 +2887,7 @@ b1:581	B1	Detektiv	a detective	detective	DE
 b1:582	B1	Dialog	a dialogue	diálogo	DE
 b1:583	B1	Diät	a diet	dieta	DE
 b1:584	B1	dicht	dense	denso	DE
-b1:585	B1	Dichter	a poet	el poeta	DE
+b1:585	B1	Dichter	a poet	poeta	LAB
 b1:586	B1	Dieb	a thief	ladrón	DE
 b1:587	B1	Diebstahl	a theft	robo	DE
 b1:588	B1	dienen	serve	servir	DE
@@ -2910,7 +2910,7 @@ b1:606	B1	Drehbuch	a screenplay	guion	DE
 b1:607	B1	Dreieck	a triangle	triángulo	DE
 b1:608	B1	dreifach	triple	triple	DE
 b1:609	B1	dringend	urgent	urgente	DE
-b1:610	B1	zu dritt	in threes	entre tres • los tres juntos	DE
+b1:610	B1	zu dritt	in threes	de tres en tres • los tres juntos	LAB
 b1:611	B1	drittens	thirdly	en tercer lugar	DE
 b1:612	B1	Droge	a drug	droga	DE
 b1:613	B1	Drogerie	a chemist's	droguería	DE
@@ -2938,7 +2938,7 @@ b1:634	B1	durchlesen	read through	leer de principio a fin	DE
 b1:635	B1	Durchschnitt	an average	promedio • media	DE
 b1:636	B1	durchsichtig	transparent	transparente	DE
 b1:637	B1	düster	gloomy	sombrío	DE
-b1:638	B1	Dutzend	a dozen	una docena	DE
+b1:638	B1	Dutzend	a dozen	docena	LAB
 b1:640	B1	Ebene	a plain	llanura • planicie	LAB
 b1:641	B1	eckig	angular	anguloso	DE
 b1:642	B1	Effekt	an effect	efecto	DE
@@ -3015,7 +3015,7 @@ b1:723	B1	einzeln	individual	individual • por separado	DE
 b1:724	B1	einziehen	move in	mudarse • instalarse	DE
 b1:725	B1	Eisbahn	an ice rink	pista de hielo	DE
 b1:726	B1	Eisberg	an iceberg	iceberg	DE
-b1:727	B1	Eisdiele	an ice cream parlour	una heladería	DE
+b1:727	B1	Eisdiele	an ice cream parlour	heladería	LAB
 b1:728	B1	Eisen	iron	hierro	DE
 b1:729	B1	eisern	iron	de hierro • férreo	LAB
 b1:730	B1	eisig	icy	helado	DE
@@ -3111,7 +3111,7 @@ b1:840	B1	euretwegen	because of you	por vosotros	DE
 b1:841	B1	eventuell	possibly	posiblemente	DE
 b1:842	B1	ewig	eternal	eterno	DE
 b1:845	B1	existieren	exist	existir	DE
-b1:846	B1	Experte	an expert	un experto	DE
+b1:846	B1	Experte	an expert	experto	LAB
 b1:847	B1	explodieren	explode	explotar	DE
 b1:848	B1	Explosion	an explosion	explosión	DE
 b1:849	B1	Express	an express train	tren expreso	DE
@@ -3128,7 +3128,7 @@ b1:859	B1	Fahrerlaubnis	a driving licence	permiso de conducir	DE
 b1:860	B1	Fakultät	a faculty	facultad	DE
 b1:861	B1	Falle	a trap	trampa	DE
 b1:863	B1	Fallschirm	a parachute	paracaídas	DE
-b1:864	B1	Falte	a wrinkle	una arruga	DE
+b1:864	B1	Falte	a wrinkle	arruga	LAB
 b1:865	B1	farbenfroh	brightly coloured	colorido	DE
 b1:866	B1	Farbfilm	a colour film	película en color	LAB
 b1:867	B1	Fasching	a carnival	carnaval	DE
@@ -3166,7 +3166,7 @@ b1:902	B1	Fischgericht	a fish dish	plato de pescado	DE
 b1:903	B1	fix	quick	rápido	DE
 b1:904	B1	Fläche	a surface • an area	superficie • área	LAB
 b1:905	B1	Flamme	a flame	llama	DE
-b1:906	B1	Fledermaus	a bat	un murciélago	DE
+b1:906	B1	Fledermaus	a bat	murciélago	LAB
 b1:908	B1	flicken	patch	remendar	DE
 b1:909	B1	Flieder	lilac	lila	DE
 b1:910	B1	fliehen	flee	huir	DE
@@ -3180,7 +3180,7 @@ b1:917	B1	Floß	a raft	balsa	DE
 b1:918	B1	Flöte	a flute	flauta	DE
 b1:919	B1	fluchen	swear	maldecir • soltar tacos	DE
 b1:920	B1	Flucht	an escape	huida	DE
-b1:921	B1	Flüchtling	a refugee	un refugiado	DE
+b1:921	B1	Flüchtling	a refugee	refugiado	LAB
 b1:922	B1	Flügel	a wing	ala	DE
 b1:923	B1	Fluggast	an air passenger	pasajero (de avión)	DE
 b1:924	B1	Flugschein	a plane ticket	billete de avión	DE
@@ -3200,8 +3200,8 @@ b1:939	B1	Fortschritt	progress	progreso	DE
 b1:940	B1	fortsetzen	continue	continuar	DE
 b1:941	B1	Frauenarzt	a gynaecologist	ginecólogo	DE
 b1:942	B1	Frauenmannschaft	a women's team	equipo femenino	DE
-b1:943	B1	frech	cheeky • insolent	desvergonzado	DE
-b1:944	B1	Freie	open air	el aire libre	DE
+b1:943	B1	frech	cheeky • insolent	descarado • insolente	LAB
+b1:944	B1	Freie	open air	aire libre	LAB
 b1:945	B1	Freikarte	a free ticket	entrada gratuita • billete gratuito	LAB
 b1:946	B1	freilassen	release	liberar	DE
 b1:947	B1	freiwillig	voluntary	voluntario	DE
@@ -3212,7 +3212,7 @@ b1:951	B1	fressen	devour	devorar • comer (animales)	DE
 b1:952	B1	freundschaftlich	amicable	amigable	DE
 b1:953	B1	friedlich	peaceful	pacífico	DE
 b1:954	B1	Frische	freshness	frescura	DE
-b1:956	B1	Front	a front	el frente	DE
+b1:956	B1	Front	a front	frente (de guerra)	LAB
 b1:957	B1	Frost	frost	helada	DE
 b1:958	B1	fruchtbar	fertile	fértil	DE
 b1:959	B1	frühzeitig	timely	oportuno • a tiempo	LAB
@@ -3221,7 +3221,7 @@ b1:961	B1	Führer	a leader • a guide	líder • guía	LAB
 b1:962	B1	Führung	leadership	liderazgo • dirección	LAB
 b1:963	B1	Fülle	abundance	abundancia	DE
 b1:964	B1	sich füllen	fill up	llenarse	DE
-b1:965	B1	Fund	a find	un hallazgo	DE
+b1:965	B1	Fund	a find	hallazgo	LAB
 b1:966	B1	Fundbüro	a lost property office	oficina de objetos perdidos	DE
 b1:967	B1	Funke	a spark	chispa	DE
 b1:970	B1	Fußballelf	a football team	equipo de fútbol	DE
@@ -3274,14 +3274,14 @@ b1:1020	B1	gefühllos	insensitive	insensible	DE
 b1:1021	B1	gefüllt	filled • stuffed	relleno	DE
 b1:1022	B1	gegenseitig	mutual	mutuo	DE
 b1:1023	B1	Gegenteil	an opposite	lo contrario	DE
-b1:1024	B1	Gegenwart	present	el presente	DE
+b1:1024	B1	Gegenwart	present	presente	LAB
 b1:1025	B1	gegenwärtig	at present	actualmente • en la actualidad	LAB
 b1:1026	B1	Gegner	an opponent	adversario • oponente	DE
 b1:1027	B1	Gehalt	a salary	salario	DE
 b1:1028	B1	Gehalt	content	contenido	DE
 b1:1029	B1	geheim	secret	secreto	DE
 b1:1030	B1	Gehilfe	a helper	ayudante	DE
-b1:1031	B1	Gehirn	a brain	el cerebro	DE
+b1:1031	B1	Gehirn	a brain	cerebro	LAB
 b1:1032	B1	Gehör	hearing	oído	DE
 b1:1033	B1	gehorchen	obey	obedecer	DE
 b1:1035	B1	Gehorsam	obedience	obediencia	DE
@@ -3294,7 +3294,7 @@ b1:1041	B1	Gelände	terrain	terreno	DE
 b1:1042	B1	Geländer	a railing	barandilla	DE
 b1:1043	B1	gelangen	get to	llegar a	DE
 b1:1045	B1	Geldwechsel	currency exchange	cambio de dinero	DE
-b1:1046	B1	Gelegenheit	an opportunity	una oportunidad	DE
+b1:1046	B1	Gelegenheit	an opportunity	oportunidad	LAB
 b1:1047	B1	Gelenk	a joint	articulación	DE
 b1:1048	B1	gelingen	succeed	tener éxito	DE
 b1:1049	B1	gelten	be valid	ser válido	DE
@@ -3332,11 +3332,11 @@ b1:1085	B1	geschickt	skilful	hábil	DE
 b1:1086	B1	Geschlecht	a sex • a gender	sexo • género	LAB
 b1:1087	B1	Geschwindigkeit	a speed	velocidad	DE
 b1:1088	B1	Gesellschaft	a society	sociedad	DE
-b1:1090	B1	Gespenst	a ghost	un fantasma	DE
+b1:1090	B1	Gespenst	a ghost	fantasma	LAB
 b1:1091	B1	gesprächig	talkative	parlanchín	DE
 b1:1093	B1	gestalten	design	diseñar	LAB
 b1:1094	B1	gestatten	permit	permitir	DE
-b1:1095	B1	Geste	a gesture	un gesto	DE
+b1:1095	B1	Geste	a gesture	gesto	LAB
 b1:1096	B1	gestrig	yesterday's	de ayer	DE
 b1:1097	B1	Getreide	a cereal	cereal	LAB
 b1:1098	B1	geübt	practised	experimentado • entrenado	DE
@@ -3361,11 +3361,11 @@ b1:1118	B1	glänzend	glossy	brillante	DE
 b1:1119	B1	Glatteis	black ice	placa de hielo	DE
 b1:1120	B1	glätten	smooth out	alisar	DE
 b1:1121	B1	Glaube	faith	fe	DE
-b1:1122	B1	gleichen	resemble	parecerse	DE
+b1:1122	B1	gleichen	resemble	parecerse a	LAB
 b1:1123	B1	Gleichgewicht	balance	equilibrio	DE
 b1:1124	B1	gleichgültig	indifferent	indiferente	DE
 b1:1125	B1	gleichmäßig	even	uniforme	DE
-b1:1126	B1	Gleichung	an equation	la ecuación	DE
+b1:1126	B1	Gleichung	an equation	ecuación	LAB
 b1:1127	B1	gleichzeitig	at the same time	al mismo tiempo	DE
 b1:1128	B1	Gleis	a track	vía	DE
 b1:1129	B1	global	global	global	DE
@@ -3391,7 +3391,7 @@ b1:1151	B1	großartig	superb	excelente	DE
 b1:1152	B1	Größe	a size	tamaño	DE
 b1:1153	B1	Grube	a pit	hoyo • fosa	DE
 b1:1154	B1	gründen	found	fundar	DE
-b1:1155	B1	Gründer	a founder	el fundador	DE
+b1:1155	B1	Gründer	a founder	fundador	LAB
 b1:1157	B1	Grundkenntnis	basic knowledge	conocimientos básicos	DE
 b1:1158	B1	gründlich	thorough	exhaustivo	DE
 b1:1159	B1	Grundsatz	a principle	principio	DE
@@ -3406,7 +3406,7 @@ b1:1167	B1	gutmachen	put right	enmendar • reparar	LAB
 b1:1168	B1	Haarausfall	hair loss	pérdida de cabello	DE
 b1:1169	B1	Haarbüschel	a lock of hair	mechón de pelo	DE
 b1:1170	B1	Hackbraten	a meatloaf	rollo de carne picada	DE
-b1:1171	B1	Hacke	a hoe	una azada	DE
+b1:1171	B1	Hacke	a hoe	azada	LAB
 b1:1172	B1	hacken	chop	picar	DE
 b1:1173	B1	Hacker	a hacker	hacker	DE
 b1:1174	B1	Hafer	oats	avena	DE
@@ -3432,7 +3432,7 @@ b1:1194	B1	Handgriff	a technique	técnica	LAB
 b1:1195	B1	Handlung	an action	acción	DE
 b1:1196	B1	Handschrift	handwriting	letra • caligrafía	LAB
 b1:1197	B1	Handwerk	a craft	oficio	DE
-b1:1198	B1	Happen	a mouthful	un bocado	DE
+b1:1198	B1	Happen	a mouthful	bocado	LAB
 b1:1199	B1	Harfe	a harp	arpa	DE
 b1:1200	B1	Harke	a rake	rastrillo	DE
 b1:1201	B1	harmlos	harmless	inofensivo	DE
@@ -3450,7 +3450,7 @@ b1:1216	B1	Hautausschlag	a skin rash	erupción cutánea	DE
 b1:1217	B1	Hebamme	a midwife	comadrona	DE
 b1:1218	B1	Hebel	a lever	palanca	DE
 b1:1219	B1	Hecht	a pike	lucio	DE
-b1:1220	B1	Hecke	a hedge	un seto	DE
+b1:1220	B1	Hecke	a hedge	seto	LAB
 b1:1223	B1	heftig	intense	intenso • fuerte	LAB
 b1:1224	B1	Heftklammer	a staple	grapa	DE
 b1:1225	B1	Heftpflaster	a sticking plaster	tirita	LAB
@@ -3486,7 +3486,7 @@ b1:1262	B1	hierzu	for this purpose	para ello • con este fin	LAB
 b1:1263	B1	hilflos	helpless	indefenso	DE
 b1:1266	B1	hinaufgehen	go up	subir	DE
 b1:1268	B1	hindern	hamper	dificultar • obstaculizar	LAB
-b1:1269	B1	Hindernis	an obstacle	un obstáculo	DE
+b1:1269	B1	Hindernis	an obstacle	obstáculo	LAB
 b1:1270	B1	hindurch	through	de lado a lado • a través	LAB
 b1:1271	B1	hineinsehen	look inside	mirar dentro	DE
 b1:1272	B1	hinken	limp	cojear	DE
@@ -3497,7 +3497,7 @@ b1:1278	B1	hinzufügen	add	añadir	DE
 b1:1280	B1	Hirsch	a deer	ciervo	DE
 b1:1281	B1	Hirte	a shepherd	pastor	DE
 b1:1282	B1	historisch	historical	histórico	DE
-b1:1283	B1	Hitze	heat	el calor	DE
+b1:1283	B1	Hitze	heat	calor	LAB
 b1:1284	B1	Hobel	a plane	cepillo de carpintero	DE
 b1:1285	B1	hobeln	plane	cepillar	DE
 b1:1286	B1	Hochhaus	a high-rise	rascacielos • edificio alto	DE
@@ -3505,7 +3505,7 @@ b1:1288	B1	höchst	highest	el más alto • máximo	LAB
 b1:1289	B1	höchstens	at most	como máximo	DE
 b1:1290	B1	Hochzeitspaar	newlyweds • bride and groom	recién casados • novios	DE
 b1:1291	B1	hocken	squat	estar en cuclillas	DE
-b1:1292	B1	Hocker	a stool	un taburete	DE
+b1:1292	B1	Hocker	a stool	taburete	LAB
 b1:1293	B1	Hof	a courtyard	patio	DE
 b1:1294	B1	Höhenangst	fear of heights	miedo a las alturas	DE
 b1:1295	B1	Höhepunkt	a climax	clímax	DE
@@ -3552,7 +3552,7 @@ b1:1337	B1	Identität	an identity	identidad	DE
 b1:1338	B1	ignorieren	ignore	ignorar	DE
 b1:1339	B1	ihrerseits	for her part • for their part	por su parte	DE
 b1:1340	B1	illegal	illegal	ilegal	DE
-b1:1341	B1	Illusion	an illusion	una ilusión	DE
+b1:1341	B1	Illusion	an illusion	ilusión	LAB
 b1:1342	B1	Illustration	an illustration	ilustración	DE
 b1:1344	B1	Imker	a beekeeper	apicultor	DE
 b1:1345	B1	immerfort	constantly	constantemente	DE
@@ -3594,7 +3594,7 @@ b1:1384	B1	Intelligenz	intelligence	inteligencia	DE
 b1:1385	B1	intensiv	intensive	intensivo	LAB
 b1:1386	B1	intern	internal	interno	DE
 b1:1387	B1	international	international	internacional	DE
-b1:1388	B1	Interview	an interview	una entrevista	DE
+b1:1388	B1	Interview	an interview	entrevista	LAB
 b1:1389	B1	intim	intimate	íntimo	DE
 b1:1390	B1	intolerant	intolerant	intolerante	DE
 b1:1391	B1	Intrige	intrigue	intriga	DE
@@ -3630,7 +3630,7 @@ b1:1422	B1	jaulen	howl	aullar	DE
 b1:1423	B1	jedenfalls	at any rate	en todo caso	DE
 b1:1424	B1	jeher	since time immemorial	desde tiempos inmemoriales	LAB
 b1:1425	B1	jenseits	beyond	más allá de	DE
-b1:1426	B1	Journalist	a journalist	un periodista	DE
+b1:1426	B1	Journalist	a journalist	periodista	LAB
 b1:1427	B1	Jubel	cheering	júbilo	DE
 b1:1428	B1	jubeln	cheer	vitorear	DE
 b1:1430	B1	jucken	itch	picar	DE
@@ -3640,14 +3640,14 @@ b1:1433	B1	Jünger	a disciple • a follower	discípulo • seguidor	DE
 b1:1434	B1	Junggeselle	a bachelor	soltero	DE
 b1:1435	B1	jüngst	recently	recientemente	DE
 b1:1436	B1	Jurist	a lawyer	abogado • jurista	LAB
-b1:1437	B1	Jury	a jury	el jurado	DE
+b1:1437	B1	Jury	a jury	jurado	LAB
 b1:1438	B1	Juwel	a jewel	joya • piedra preciosa	DE
 b1:1439	B1	Kabarett	a cabaret	cabaret	DE
 b1:1440	B1	Kabelkanal	a cable channel	canal de televisión por cable	DE
 b1:1441	B1	Kabine	a cabin	cabina	DE
 b1:1442	B1	Kabinett	a cabinet	gabinete de ministros	DE
 b1:1444	B1	Kader	a squad • a cadre	plantilla • cuadro	DE
-b1:1445	B1	Käfig	a cage	la jaula	DE
+b1:1445	B1	Käfig	a cage	jaula	LAB
 b1:1446	B1	kahl	bare • bald	desnudo • calvo	LAB
 b1:1447	B1	Kahn	a small boat	barca	DE
 b1:1448	B1	Kai	a quay	muelle	DE
@@ -3670,7 +3670,7 @@ b1:1465	B1	Kantine	a canteen	comedor (de empresa, de colegio)	LAB
 b1:1466	B1	Kanzlei	a law office	bufete • despacho de abogados	LAB
 b1:1467	B1	Kapelle	a chapel	capilla	DE
 b1:1468	B1	Kapital	capital	capital	DE
-b1:1469	B1	Kapitän	a captain	el capitán	DE
+b1:1469	B1	Kapitän	a captain	capitán	LAB
 b1:1470	B1	Karaffe	a carafe	jarra	DE
 b1:1471	B1	karg	meagre	escaso	DE
 b1:1472	B1	Karies	tooth decay	caries	DE
@@ -3753,13 +3753,13 @@ b1:1555	B1	Knoten	a knot	nudo	DE
 b1:1556	B1	knüllen	crumple	arrugar	DE
 b1:1557	B1	Knüller	a smash hit	éxito • bombazo	DE
 b1:1559	B1	knurren	growl	gruñir	DE
-b1:1560	B1	Köder	bait	el cebo	DE
+b1:1560	B1	Köder	bait	cebo	LAB
 b1:1561	B1	Kohle	coal	carbón	DE
 b1:1562	B1	Kollegbuch	a lecture notebook	cuaderno de apuntes de clase	DE
 b1:1564	B1	Kollektiv	a collective	colectivo	DE
 b1:1565	B1	Kolonie	a colony	colonia	DE
 b1:1566	B1	Kolonne	a column	columna (de vehículos, de personas)	LAB
-b1:1567	B1	Komet	a comet	un cometa	DE
+b1:1567	B1	Komet	a comet	cometa	LAB
 b1:1568	B1	Komfort	comfort	comodidad	DE
 b1:1569	B1	Komma	a comma	coma	DE
 b1:1571	B1	Kommentar	a comment	comentario	DE
@@ -3768,7 +3768,7 @@ b1:1573	B1	kompliziert	complicated	complicado	DE
 b1:1574	B1	Komponist	a composer	compositor	DE
 b1:1575	B1	Kompromiss	a compromise	acuerdo • solución de compromiso	LAB
 b1:1576	B1	Konditorei	a patisserie • a cake shop	pastelería	DE
-b1:1577	B1	Kondom	a condom	un condón	DE
+b1:1577	B1	Kondom	a condom	condón	LAB
 b1:1578	B1	Konferenz	a conference	conferencia	DE
 b1:1579	B1	Konflikt	a conflict	conflicto	DE
 b1:1580	B1	konjugieren	conjugate	conjugar	DE
@@ -3831,8 +3831,8 @@ b1:1641	B1	Kristall	a crystal	cristal	DE
 b1:1642	B1	Kritik	criticism	crítica	DE
 b1:1643	B1	kritisieren	criticise	criticar	DE
 b1:1644	B1	Krone	a crown	corona	DE
-b1:1645	B1	Kröte	a toad	un sapo	DE
-b1:1646	B1	Krücke	a crutch	una muleta	DE
+b1:1645	B1	Kröte	a toad	sapo	LAB
+b1:1646	B1	Krücke	a crutch	muleta	LAB
 b1:1648	B1	krumm	crooked	torcido	DE
 b1:1651	B1	Kruste	a crust	corteza • costra	LAB
 b1:1652	B1	Kuckuck	a cuckoo	cuco	DE
@@ -3844,13 +3844,13 @@ b1:1659	B1	Kunde	a customer	cliente	DE
 b1:1660	B1	Kunde	news	noticias	LAB
 b1:1661	B1	Kundendienst	customer service	servicio al cliente	DE
 b1:1663	B1	Kundgebung	a rally	mitin • concentración	LAB
-b1:1664	B1	kündigen	give notice	dejar el trabajo • despedir • rescindir	DE
+b1:1664	B1	kündigen	give notice	dejar el trabajo • despedir • rescindir el contrato	LAB
 b1:1665	B1	Kündigung	notice	rescisión del contrato	DE
 b1:1666	B1	Kundschaft	clientele	clientela	DE
 b1:1669	B1	künstlerisch	artistic	artístico	DE
 b1:1670	B1	künstlich	artificial	artificial	DE
 b1:1671	B1	Kunstseide	artificial silk	seda artificial	DE
-b1:1672	B1	Kunstwerk	a work of art	una obra de arte	DE
+b1:1672	B1	Kunstwerk	a work of art	obra de arte	LAB
 b1:1673	B1	Kupfer	copper	cobre	DE
 b1:1674	B1	kuppeln	couple	acoplar • enganchar	LAB
 b1:1675	B1	Kur	a course of treatment	tratamiento	DE
@@ -3882,7 +3882,7 @@ b1:1703	B1	Lager	a warehouse	almacén	DE
 b1:1704	B1	lagern	store	almacenar	DE
 b1:1705	B1	lahm	lame	cojo • poco convincente	LAB
 b1:1706	B1	lahmlegen	paralyse	paralizar	DE
-b1:1707	B1	Hörer	a listener	el oyente	DE
+b1:1707	B1	Hörer	a listener	oyente	LAB
 b1:1708	B1	Inhalt	contents	contenido	DE
 b1:1710	B1	Kastanie	a chestnut	castaña	DE
 b1:1711	B1	Kosten	costs	costes	DE
@@ -3898,7 +3898,7 @@ b1:1723	B1	Lappen	a cloth	trapo	DE
 b1:1724	B1	lärmen	make a noise	hacer ruido	DE
 b1:1725	B1	Laser	a laser	láser	DE
 b1:1726	B1	lässig	casual	relajado • informal	DE
-b1:1727	B1	Last	a burden	una carga	DE
+b1:1727	B1	Last	a burden	carga	LAB
 b1:1728	B1	Laterne	a lantern	farol • farola	DE
 b1:1729	B1	Laub	foliage	follaje	DE
 b1:1730	B1	Laube	an arbour • a gazebo	cenador	DE
@@ -3908,7 +3908,7 @@ b1:1734	B1	Läufer	a runner	corredor	DE
 b1:1736	B1	Lautsprecher	a loudspeaker	altavoz	DE
 b1:1737	B1	Lawine	an avalanche	avalancha	DE
 b1:1738	B1	Lebenslauf	a CV	currículum vitae (CV)	DE
-b1:1739	B1	Leber	a liver	el hígado	DE
+b1:1739	B1	Leber	a liver	hígado	LAB
 b1:1740	B1	Leberwurst	liver sausage	paté de hígado • embutido de hígado	DE
 b1:1741	B1	Leckerbissen	a delicacy	manjar	DE
 b1:1742	B1	lediglich	merely	solo	DE
@@ -3957,11 +3957,11 @@ b1:1793	B1	Loggia	a loggia	logia	DE
 b1:1794	B1	sich lohnen	be worth it	valer la pena	DE
 b1:1795	B1	Lohnsteuer	a wage tax	impuesto sobre el salario	DE
 b1:1796	B1	Lorbeer	a laurel	laurel	DE
-b1:1797	B1	Los	a lot	boleto • suerte	DE
+b1:1797	B1	Los	a lot	suerte • destino	LAB
 b1:1799	B1	löschen	delete • extinguish	apagar • borrar	DE
 b1:1800	B1	lösen	solve	resolver	DE
 b1:1801	B1	loslassen	let go	soltar	DE
-b1:1802	B1	Lösung	a solution	la solución	DE
+b1:1802	B1	Lösung	a solution	solución	LAB
 b1:1803	B1	Lotion	a lotion	loción	DE
 b1:1804	B1	Lottoschein	a lottery ticket	billete de lotería	DE
 b1:1805	B1	Luchs	a lynx	lince	DE
@@ -3981,7 +3981,7 @@ b1:1818	B1	Maifeier	May Day	celebración del Primero de Mayo	DE
 b1:1819	B1	Maiglöckchen	a lily of the valley	lirio de los valles	DE
 b1:1820	B1	Mailbox	a mailbox	buzón de correo electrónico	LAB
 b1:1821	B1	Mais	maize	maíz	DE
-b1:1822	B1	Maiskolben	a corncob	una mazorca de maíz	DE
+b1:1822	B1	Maiskolben	a corncob	mazorca de maíz	LAB
 b1:1823	B1	Makler	an estate agent • a broker	corredor • agente inmobiliario	DE
 b1:1824	B1	Makulatur	waste paper	papel usado	DE
 b1:1825	B1	Mal	a mark	marca	DE
@@ -4007,16 +4007,16 @@ b1:1846	B1	Masseur	a masseur	masajista	DE
 b1:1847	B1	mäßig	moderate	moderado	DE
 b1:1848	B1	Maßnahme	a measure	medida (para lograr algo)	LAB
 b1:1849	B1	Mast	a mast	mástil	DE
-b1:1850	B1	Matrose	a sailor	un marinero	DE
+b1:1850	B1	Matrose	a sailor	marinero	LAB
 b1:1851	B1	matt	dull • matt	apagado • mate	LAB
 b1:1852	B1	Maul	a snout	hocico	DE
 b1:1853	B1	Maulkorb	a muzzle	bozal	DE
-b1:1854	B1	Maulwurf	a mole	un topo	DE
+b1:1854	B1	Maulwurf	a mole	topo	LAB
 b1:1855	B1	Maurer	a bricklayer	albañil	DE
 b1:1856	B1	mechanisch	mechanical	mecánico	DE
 b1:1857	B1	Meerrettich	horseradish	rábano picante	DE
 b1:1858	B1	mehrfach	repeated	repetido	LAB
-b1:1859	B1	Mehrheit	a majority	la mayoría	DE
+b1:1859	B1	Mehrheit	a majority	mayoría	LAB
 b1:1860	B1	meinetwegen	as far as I'm concerned • for my sake	por mí	DE
 b1:1861	B1	meistern	cope with • master	hacer frente a • dominar	LAB
 b1:1862	B1	Meldung	a notice	notificación	DE
@@ -4035,14 +4035,14 @@ b1:1874	B1	mild	mild	suave	DE
 b1:1875	B1	Minderheit	a minority	minoría	DE
 b1:1876	B1	minderjährig	underage	menor de edad	DE
 b1:1877	B1	Mine	a mine	mina	DE
-b1:1878	B1	Mischung	a mixture	una mezcla	DE
+b1:1878	B1	Mischung	a mixture	mezcla	LAB
 b1:1879	B1	miserabel	pitiful	miserable • pésimo	DE
 b1:1880	B1	Misserfolg	a failure	fracaso	DE
 b1:1882	B1	mitführen	take along	llevar consigo	DE
 b1:1883	B1	Mitgefühl	sympathy	compasión	DE
 b1:1884	B1	Mitleid	pity	lástima • compasión	LAB
 b1:1885	B1	Mitteilung	a notification	notificación	DE
-b1:1886	B1	Mittelalter	Middle Ages	la Edad Media	DE
+b1:1886	B1	Mittelalter	Middle Ages	Edad Media	LAB
 b1:1887	B1	mittelmäßig	mediocre	mediocre	DE
 b1:1888	B1	mitten	in the middle	en el centro	DE
 b1:1889	B1	mittlere	middle	medio	DE
@@ -4056,7 +4056,7 @@ b1:1896	B1	Mohn	a poppy	amapola	DE
 b1:1897	B1	Molkerei	a dairy	central lechera • lechería	DE
 b1:1898	B1	momentan	at the moment	actualmente	DE
 b1:1899	B1	Monatsgehalt	a monthly salary	salario mensual	DE
-b1:1900	B1	Mönch	a monk	un monje	DE
+b1:1900	B1	Mönch	a monk	monje	LAB
 b1:1901	B1	Mondschein	moonlight	luz de luna	DE
 b1:1902	B1	Montage	assembly	montaje	DE
 b1:1903	B1	Moor	a bog	pantano	DE
@@ -4067,17 +4067,17 @@ b1:1907	B1	Mord	a murder	asesinato	DE
 b1:1908	B1	Morgenpost	morning post	correo de la mañana	DE
 b1:1909	B1	Morgenrock	a dressing gown	bata	DE
 b1:1910	B1	Morgenrot	a red dawn	aurora • arrebol	DE
-b1:1911	B1	Moslem	a Muslim	un musulmán	DE
+b1:1911	B1	Moslem	a Muslim	musulmán	LAB
 b1:1913	B1	motivieren	motivate	motivar	DE
 b1:1914	B1	Motorboot	a motorboat	lancha motora	DE
 b1:1915	B1	Motorsport	motorsport	deporte de motor	DE
 b1:1916	B1	Mousepad	a mouse mat	alfombrilla de ratón	DE
 b1:1917	B1	Möwe	a seagull	gaviota	DE
-b1:1918	B1	Mühle	a mill	el molino	DE
+b1:1918	B1	Mühle	a mill	molino	LAB
 b1:1919	B1	mühsam	arduous	laborioso • penoso	DE
 b1:1920	B1	Mull	gauze	gasa	DE
 b1:1921	B1	Hausmüll	household waste	residuos domésticos	DE
-b1:1922	B1	Müller	a miller	el molinero	DE
+b1:1922	B1	Müller	a miller	molinero	LAB
 b1:1923	B1	Müllkippe	a rubbish dump	vertedero	DE
 b1:1924	B1	Mumps	mumps	paperas	DE
 b1:1925	B1	Mundart	a dialect	dialecto	DE
@@ -4087,7 +4087,7 @@ b1:1928	B1	Mündung	a mouth	desembocadura	DE
 b1:1929	B1	munter	lively	animado • vivaz	LAB
 b1:1930	B1	murmeln	mutter	murmurar	DE
 b1:1931	B1	Muschel	a seashell	concha	DE
-b1:1932	B1	Musikstück	a piece of music	una pieza musical	DE
+b1:1932	B1	Musikstück	a piece of music	pieza musical	LAB
 b1:1933	B1	Muskel	a muscle	músculo	DE
 b1:1934	B1	mustern	scrutinise	examinar atentamente	DE
 b1:1935	B1	mutlos	discouraged	desanimado	DE
@@ -4112,7 +4112,7 @@ b1:1955	B1	nagen	gnaw	roer	DE
 b1:1956	B1	sich nähern	approach	acercarse	DE
 b1:1957	B1	nähren	nourish	alimentar	DE
 b1:1958	B1	Naht	a seam	costura	DE
-b1:1959	B1	Narbe	a scar	una cicatriz	DE
+b1:1959	B1	Narbe	a scar	cicatriz	LAB
 b1:1960	B1	Narkose	anaesthesia	anestesia	DE
 b1:1962	B1	Naschwerk	confectionery	dulces	DE
 b1:1963	B1	Nation	a nation	nación	DE
@@ -4137,11 +4137,11 @@ b1:1983	B1	Niere	a kidney	riñón	DE
 b1:1984	B1	Nikotin	nicotine	nicotina	DE
 b1:1985	B1	Nische	a niche	nicho	DE
 b1:1986	B1	Niveau	a level	nivel	DE
-b1:1987	B1	Nonne	a nun	una monja	DE
+b1:1987	B1	Nonne	a nun	monja	LAB
 b1:1988	B1	nördlich	northern	del norte	DE
 b1:1989	B1	Nordlicht	northern lights	aurora boreal	DE
-b1:1990	B1	Nordpol	North Pole	el polo norte	DE
-b1:1991	B1	Norm	a norm	la norma	DE
+b1:1990	B1	Nordpol	North Pole	polo norte	LAB
+b1:1991	B1	Norm	a norm	norma	LAB
 b1:1992	B1	Not	hardship	necesidad • miseria • apuro	DE
 b1:1993	B1	Notaufnahme	an accident and emergency department	urgencias	DE
 b1:1994	B1	Notausgang	an emergency exit	salida de emergencia	DE
@@ -4150,7 +4150,7 @@ b1:1996	B1	Notfall	an emergency	emergencia	DE
 b1:1998	B1	nüchtern	sober	sobrio	LAB
 b1:2000	B1	Nutzen	a benefit	beneficio	DE
 b1:2001	B1	nutzlos	useless	inútil	DE
-b1:2002	B1	Oase	an oasis	un oasis	DE
+b1:2002	B1	Oase	an oasis	oasis	LAB
 b1:2003	B1	Obdach	shelter	refugio	DE
 b1:2004	B1	Obdachlose	a homeless person	persona sin hogar • sin techo	DE
 b1:2005	B1	Oberfläche	a surface	superficie	DE
@@ -4163,7 +4163,7 @@ b1:2014	B1	ofenfrisch	freshly baked	recién horneado	DE
 b1:2015	B1	offenbar	evident	evidente	LAB
 b1:2016	B1	öffentlich	public	público	DE
 b1:2017	B1	offiziell	official	oficial	DE
-b1:2018	B1	Offizier	an officer	un oficial	DE
+b1:2018	B1	Offizier	an officer	oficial	LAB
 b1:2019	B1	Öffnung	an opening	abertura	LAB
 b1:2020	B1	Ohnmacht	unconsciousness	desmayo • pérdida del conocimiento	DE
 b1:2021	B1	Ohrfeige	a slap	bofetada	DE
@@ -4180,11 +4180,11 @@ b1:2031	B1	Opernglas	opera glasses	gemelos de teatro	DE
 b1:2032	B1	Opernhaus	an opera house	teatro de ópera	DE
 b1:2033	B1	Opfer	a victim • a sacrifice	víctima • sacrificio	LAB
 b1:2034	B1	opfern	sacrifice	sacrificar	DE
-b1:2035	B1	Orchester	an orchestra	la orquesta	DE
-b1:2037	B1	Organ	an organ	un órgano (del cuerpo)	LAB
+b1:2035	B1	Orchester	an orchestra	orquesta	LAB
+b1:2037	B1	Organ	an organ	órgano (del cuerpo)	LAB
 b1:2038	B1	Organisation	an organisation	organización	DE
 b1:2039	B1	Organismus	an organism	organismo	DE
-b1:2040	B1	Orgel	an organ	el órgano (instrumento musical)	LAB
+b1:2040	B1	Orgel	an organ	órgano (instrumento musical)	LAB
 b1:2041	B1	sich orientieren	orientate oneself	orientarse	LAB
 b1:2042	B1	Original	an original	original	DE
 b1:2043	B1	örtlich	local	local	DE
@@ -4201,7 +4201,7 @@ b1:2054	B1	Pantoffel	a slipper	zapatilla	DE
 b1:2055	B1	Panzer	a tank	tanque	DE
 b1:2056	B1	Pappe	cardboard	cartón	DE
 b1:2057	B1	Pappel	a poplar	álamo	DE
-b1:2058	B1	Papst	a pope	el papa	DE
+b1:2058	B1	Papst	a pope	papa	LAB
 b1:2059	B1	Paradies	paradise	paraíso	DE
 b1:2060	B1	parallel	parallel	paralelo	DE
 b1:2061	B1	Parkgebühr	a parking fee	tarifa de aparcamiento	DE
@@ -4228,7 +4228,7 @@ b1:2083	B1	Pfadfinder	a scout	scout	DE
 b1:2084	B1	Pfahl	a post	poste	LAB
 b1:2085	B1	Pfand	a deposit • a pledge	prenda • fianza	DE
 b1:2086	B1	Pfarrer	a minister	párroco • cura	DE
-b1:2087	B1	Pfau	a peacock	el pavo real	DE
+b1:2087	B1	Pfau	a peacock	pavo real	LAB
 b1:2088	B1	Pfefferminze	peppermint	menta piperita	DE
 b1:2089	B1	Pfeife	a whistle • a pipe	silbato • pipa	LAB
 b1:2090	B1	pfeifen	whistle	silbar	DE
@@ -4243,15 +4243,15 @@ b1:2099	B1	Pflichtgefühl	sense of duty	sentido del deber	DE
 b1:2100	B1	Pflichtfach	a compulsory subject	materia obligatoria	DE
 b1:2101	B1	Pflug	a plough	arado	DE
 b1:2102	B1	pflügen	plough	arar	DE
-b1:2103	B1	Pförtner	a gatekeeper	el portero	DE
+b1:2103	B1	Pförtner	a gatekeeper	portero	LAB
 b1:2104	B1	Pfote	a paw	pata	DE
 b1:2105	B1	Pfropfen	a stopper	tapón	DE
-b1:2106	B1	Pfütze	a puddle	un charco	DE
-b1:2107	B1	Pickel	a pimple	un grano	DE
+b1:2106	B1	Pfütze	a puddle	charco	LAB
+b1:2107	B1	Pickel	a pimple	grano (en la piel)	LAB
 b1:2108	B1	Pier	a pier	muelle	DE
 b1:2109	B1	pikant	spicy	picante	DE
-b1:2110	B1	Pilger	a pilgrim	un peregrino	DE
-b1:2111	B1	Pionier	a pioneer	un pionero	DE
+b1:2110	B1	Pilger	a pilgrim	peregrino	LAB
+b1:2111	B1	Pionier	a pioneer	pionero	LAB
 b1:2112	B1	Pistole	a pistol	pistola	DE
 b1:2113	B1	Plage	torment	tormento	DE
 b1:2114	B1	Plakette	a badge	chapa • insignia	LAB
@@ -4290,12 +4290,12 @@ b1:2150	B1	prächtig	magnificent	espléndido	DE
 b1:2151	B1	prachtvoll	splendid	espléndido	DE
 b1:2152	B1	Praline	a filled chocolate	bombón de chocolate relleno	DE
 b1:2153	B1	Prämie	a bonus	prima	DE
-b1:2154	B1	Präsident	a president	el presidente	DE
+b1:2154	B1	Präsident	a president	presidente	LAB
 b1:2155	B1	präzise	precise	preciso	DE
 b1:2156	B1	Preiselbeere	a lingonberry	arándano rojo	DE
 b1:2157	B1	Preisliste	a price list	lista de precios	DE
 b1:2158	B1	Preissenkung	a price reduction	reducción de precio	DE
-b1:2159	B1	Presse	press	la prensa	DE
+b1:2159	B1	Presse	press	prensa	LAB
 b1:2160	B1	prima	first-class	excelente	DE
 b1:2162	B1	Prise	a pinch	pizca	DE
 b1:2164	B1	Probe	a rehearsal	ensayo	LAB
@@ -4359,7 +4359,7 @@ b1:2224	B1	Rate	an instalment	plazo • cuota	DE
 b1:2225	B1	Ratenzahlung	payment by instalments	pago a plazos	DE
 b1:2226	B1	ratlos	perplexed	desconcertado	DE
 b1:2227	B1	Ratschlag	advice	consejo	DE
-b1:2228	B1	Ratte	a rat	una rata	DE
+b1:2228	B1	Ratte	a rat	rata	LAB
 b1:2229	B1	Rattenfalle	a rat trap	trampa para ratas	DE
 b1:2230	B1	Rattengift	rat poison	raticida	DE
 b1:2231	B1	rauben	rob • steal	robar	DE
@@ -4383,7 +4383,7 @@ b1:2251	B1	regeln	sort out • regulate	regular • arreglar	DE
 b1:2253	B1	Regenschauer	a downpour	chubasco	DE
 b1:2254	B1	Regie	direction	dirección (de cine, de teatro)	LAB
 b1:2255	B1	regieren	govern	gobernar	DE
-b1:2256	B1	Regierung	a government	el gobierno	DE
+b1:2256	B1	Regierung	a government	gobierno	LAB
 b1:2257	B1	Region	a region	región	DE
 b1:2258	B1	Regisseur	a director	director (de cine, de teatro)	LAB
 b1:2259	B1	Reh	a roe deer	corzo	DE
@@ -4400,7 +4400,7 @@ b1:2270	B1	Reisegefährte	a travelling companion	compañero de viaje	DE
 b1:2271	B1	Reiseroute	an itinerary	ruta de viaje	DE
 b1:2272	B1	Reisescheck	a traveller's cheque	cheque de viajero	DE
 b1:2273	B1	Reisespesen	travel expenses	gastos de viaje	DE
-b1:2274	B1	Reisende	a traveller	un viajero	DE
+b1:2274	B1	Reisende	a traveller	viajero	LAB
 b1:2275	B1	reißen	tear • rip	romper • rasgar • romperse	DE
 b1:2276	B1	Reiter	a rider	jinete	DE
 b1:2277	B1	Reitsport	horse riding	equitación	LAB
@@ -4423,13 +4423,13 @@ b1:2294	B1	Reserve	a reserve	reserva	DE
 b1:2296	B1	restlos	entirely	completamente	DE
 b1:2298	B1	Rettung	a rescue	rescate	DE
 b1:2299	B1	Rettungsboot	a lifeboat	bote salvavidas	DE
-b1:2300	B1	Rettungswagen	an ambulance	una ambulancia	DE
+b1:2300	B1	Rettungswagen	an ambulance	ambulancia	LAB
 b1:2301	B1	Reue	remorse • regret	arrepentimiento	DE
 b1:2303	B1	Revolution	a revolution	revolución	DE
 b1:2304	B1	rezeptfrei	over-the-counter	sin receta	DE
 b1:2305	B1	Rhythmus	a rhythm	ritmo	DE
 b1:2306	B1	richten	direct • aim	dirigir • apuntar	LAB
-b1:2307	B1	Richter	a judge	el juez	DE
+b1:2307	B1	Richter	a judge	juez	LAB
 b1:2308	B1	Riegel	a bolt	pestillo	DE
 b1:2309	B1	Riemen	a strap	correa	DE
 b1:2310	B1	Riesenrad	a big wheel	noria	DE
@@ -4450,7 +4450,7 @@ b1:2324	B1	Ritual	a ritual	ritual	DE
 b1:2325	B1	Ritze	a crevice	rendija	DE
 b1:2326	B1	Roggen	rye	centeno	DE
 b1:2327	B1	Rohr	a pipe	tubo	DE
-b1:2328	B1	Röhre	a tube • an oven	tubo	DE
+b1:2328	B1	Röhre	a tube • an oven	tubo • horno	LAB
 b1:2329	B1	Rohstoff	a raw material	materia prima	DE
 b1:2330	B1	rollen	roll	rodar	DE
 b1:2331	B1	Rollschuh	a roller skate	patín de ruedas	LAB
@@ -4493,14 +4493,14 @@ b1:2371	B1	Sackgasse	a dead end	callejón sin salida	DE
 b1:2372	B1	säen	sow	sembrar	DE
 b1:2373	B1	Sage	a legend	leyenda	DE
 b1:2374	B1	Sägemehl	sawdust	serrín	DE
-b1:2375	B1	Saite	a string	una cuerda	DE
+b1:2375	B1	Saite	a string	cuerda (de instrumento)	LAB
 b1:2376	B1	Salbe	an ointment	ungüento	DE
 b1:2377	B1	Salon	a salon	salón	DE
 b1:2378	B1	Samen	a seed	semilla	DE
 b1:2379	B1	Sammlung	a collection	colección	DE
 b1:2380	B1	Samt	velvet	terciopelo	DE
 b1:2381	B1	Sanatorium	a sanatorium	sanatorio	DE
-b1:2382	B1	Sandkorn	a grain of sand	un grano de arena	DE
+b1:2382	B1	Sandkorn	a grain of sand	grano de arena	LAB
 b1:2383	B1	sanft	gentle	suave	DE
 b1:2384	B1	Sanitäter	a paramedic	paramédico	DE
 b1:2385	B1	Sarg	a coffin	ataúd	DE
@@ -4561,7 +4561,7 @@ b1:2442	B1	Schlaflosigkeit	insomnia	insomnio	DE
 b1:2443	B1	Schlafmittel	a sleeping pill	somnífero	DE
 b1:2444	B1	schläfrig	sleepy	somnoliento	DE
 b1:2445	B1	Schlafwagen	a sleeping car	coche cama	DE
-b1:2446	B1	Schlag	a blow	un golpe	DE
+b1:2446	B1	Schlag	a blow	golpe	LAB
 b1:2447	B1	Schlager	a hit	éxito musical • canción de moda	DE
 b1:2448	B1	Schläger	a bat	bate • pala • raqueta	LAB
 b1:2449	B1	Schlamm	mud	lodo	DE
@@ -4570,7 +4570,7 @@ b1:2451	B1	schlau	cunning	astuto	DE
 b1:2452	B1	Schlauch	a hose	manguera	DE
 b1:2453	B1	Schlauchboot	a rubber dinghy	lancha neumática	DE
 b1:2454	B1	schleichen	sneak	andar a hurtadillas	DE
-b1:2455	B1	Schleier	a veil	el velo	DE
+b1:2455	B1	Schleier	a veil	velo	LAB
 b1:2456	B1	Schleife	a loop	bucle	DE
 b1:2457	B1	schleifen	grind	afilar • pulir • lijar	DE
 b1:2458	B1	Schleim	mucus	moco	DE
@@ -4595,7 +4595,7 @@ b1:2477	B1	schmelzen	melt	derretirse • derretir	LAB
 b1:2478	B1	Schmerzmittel	a painkiller	analgésico	DE
 b1:2479	B1	schmerzen	ache	doler	DE
 b1:2480	B1	schmerzlos	painless	sin dolor	DE
-b1:2481	B1	Schmied	a blacksmith	un herrero	DE
+b1:2481	B1	Schmied	a blacksmith	herrero	LAB
 b1:2482	B1	schmieden	forge	forjar	DE
 b1:2483	B1	schmieren	smear • spread	untar • embadurnar	LAB
 b1:2485	B1	schmoren	braise • stew	guisar	DE
@@ -4630,8 +4630,8 @@ b1:2514	B1	Schraube	a screw	tornillo	DE
 b1:2515	B1	schrauben	screw	atornillar	DE
 b1:2516	B1	Schrecken	a fright	susto	LAB
 b1:2517	B1	schrecklich	awful	horrible	DE
-b1:2518	B1	Schrei	a scream	un grito	DE
-b1:2519	B1	Schrift	writing	la escritura	DE
+b1:2518	B1	Schrei	a scream	grito	LAB
+b1:2519	B1	Schrift	writing	escritura	LAB
 b1:2520	B1	Schrott	scrap	chatarra	DE
 b1:2521	B1	Schubfach	a drawer	cajón	DE
 b1:2522	B1	Schubkarren	a wheelbarrow	carretilla	DE
@@ -4639,7 +4639,7 @@ b1:2523	B1	Schuhmacher	a shoemaker	zapatero	DE
 b1:2524	B1	Schuhwerk	footwear	calzado	DE
 b1:2525	B1	Schuld	be to blame	tener la culpa	LAB
 b1:2526	B1	schuldig	guilty	culpable	DE
-b1:2527	B1	Schuppen	a shed	un cobertizo	DE
+b1:2527	B1	Schuppen	a shed	cobertizo	LAB
 b1:2528	B1	Schuss	a shot	disparo	DE
 b1:2529	B1	Schüttelfrost	shivers • chills	escalofríos	DE
 b1:2530	B1	schütteln	shake	sacudir	DE
@@ -4652,11 +4652,11 @@ b1:2538	B1	Schwäche	a weakness	debilidad	DE
 b1:2539	B1	Schwager	a brother-in-law	cuñado	DE
 b1:2540	B1	Schwägerin	a sister-in-law	cuñada	DE
 b1:2541	B1	Schwalbe	a swallow	golondrina	DE
-b1:2542	B1	Schwan	a swan	el cisne	DE
+b1:2542	B1	Schwan	a swan	cisne	LAB
 b1:2543	B1	Schwangerschaft	a pregnancy	embarazo	DE
 b1:2544	B1	Schwangerschaftstest	a pregnancy test	prueba de embarazo	DE
 b1:2545	B1	schwanken	fluctuate	fluctuar	DE
-b1:2546	B1	Schwanz	a tail	la cola	DE
+b1:2546	B1	Schwanz	a tail	cola	LAB
 b1:2547	B1	schwarzfahren	travel without a ticket	viajar en tren o autobús sin billete	DE
 b1:2549	B1	schweben	hover • float	cernerse • flotar	LAB
 b1:2550	B1	Schwefel	sulphur	azufre	DE
@@ -4667,7 +4667,7 @@ b1:2554	B1	Schwellung	a swelling	hinchazón	DE
 b1:2555	B1	schwerfallen	be difficult for	costar (trabajo)	DE
 b1:2556	B1	schwerhörig	hard of hearing	con problemas auditivos	DE
 b1:2557	B1	Schwiegersohn	a son-in-law	yerno	DE
-b1:2558	B1	Schwiele	a callus	un callo	DE
+b1:2558	B1	Schwiele	a callus	callo	LAB
 b1:2559	B1	Schwierigkeit	a difficulty	dificultad	DE
 b1:2560	B1	Schwimmsport	swimming	natación	DE
 b1:2561	B1	Schwindel	dizziness	mareo	DE
@@ -4680,8 +4680,8 @@ b1:2569	B1	Schwur	an oath	juramento	DE
 b1:2571	B1	Seegang	swell	oleaje	DE
 b1:2572	B1	Seefahrt	seafaring	navegación marítima	DE
 b1:2573	B1	seekrank	seasick	mareado (en barco)	DE
-b1:2574	B1	Seele	a soul	el alma	DE
-b1:2575	B1	Seemann	a seaman	un marinero	DE
+b1:2574	B1	Seele	a soul	alma	LAB
+b1:2575	B1	Seemann	a seaman	marinero	LAB
 b1:2576	B1	Segelboot	a sailing boat	barco de vela	DE
 b1:2577	B1	Segelsport	sailing	deporte de vela	DE
 b1:2578	B1	segeln	sail	navegar a vela	LAB
@@ -4706,7 +4706,7 @@ b1:2599	B1	Senior	a senior citizen	persona mayor	LAB
 b1:2600	B1	senken	lower	bajar	DE
 b1:2601	B1	sich senken	drop	bajar • caer	LAB
 b1:2602	B1	senkrecht	vertical	vertical	DE
-b1:2603	B1	Sensation	a sensation	una sensación	DE
+b1:2603	B1	Sensation	a sensation	sensación	LAB
 b1:2604	B1	Sense	a scythe	guadaña	DE
 b1:2605	B1	Server	a server	servidor	DE
 b1:2607	B1	seufzen	sigh	suspirar	DE
@@ -4741,7 +4741,7 @@ b1:2639	B1	Smog	smog	niebla tóxica	DE
 b1:2641	B1	sogenannt	so-called	llamado • denominado	DE
 b1:2642	B1	Solarium	a solarium	solárium	DE
 b1:2643	B1	solide	solid	sólido	DE
-b1:2644	B1	somit	thus	de este modo	DE
+b1:2644	B1	somit	thus	por lo tanto • por consiguiente	LAB
 b1:2645	B1	Sommerhitze	summer heat	calor de verano	DE
 b1:2646	B1	Sommersprosse	a freckle	peca	DE
 b1:2648	B1	Sonnenbrand	sunburn	quemadura solar	DE
@@ -4773,12 +4773,12 @@ b1:2677	B1	Speisesaal	a dining hall	comedor	DE
 b1:2678	B1	Speisewagen	a restaurant car	vagón restaurante	DE
 b1:2679	B1	Speisezimmer	a dining room	comedor	DE
 b1:2680	B1	Spende	a donation	donación	DE
-b1:2682	B1	Spezialist	a specialist	un especialista	DE
+b1:2682	B1	Spezialist	a specialist	especialista	LAB
 b1:2683	B1	Spielplan	a repertoire	repertorio	LAB
 b1:2684	B1	spinnen	spin	hilar	DE
 b1:2685	B1	spitz	pointed	puntiagudo	DE
 b1:2686	B1	Spitze	a tip	punta	DE
-b1:2688	B1	Splitter	a splinter	una astilla	DE
+b1:2688	B1	Splitter	a splinter	astilla	LAB
 b1:2689	B1	sponsern	sponsor	patrocinar	DE
 b1:2690	B1	spontan	spontaneous	espontáneo	DE
 b1:2691	B1	Sportfunk	sports broadcasts	programas deportivos	DE
@@ -4829,7 +4829,7 @@ b1:2738	B1	Steinkohle	hard coal	hulla	DE
 b1:2739	B1	Steinpilz	a cep	boleto	DE
 b1:2741	B1	sterblich	mortal	mortal	DE
 b1:2742	B1	Sternbild	a constellation	constelación	DE
-b1:2743	B1	Sternschnuppe	a shooting star	la estrella fugaz	DE
+b1:2743	B1	Sternschnuppe	a shooting star	estrella fugaz	LAB
 b1:2744	B1	Sternwarte	an observatory	observatorio	DE
 b1:2745	B1	stets	at all times	siempre	DE
 b1:2746	B1	Stewardess	a flight attendant	auxiliar de vuelo	DE
@@ -4891,7 +4891,7 @@ b1:2807	B1	Stufe	a step	escalón • peldaño	LAB
 b1:2808	B1	stumm	mute	mudo	DE
 b1:2809	B1	stumpf	blunt	desafilado	DE
 b1:2810	B1	stündlich	hourly	cada hora	DE
-b1:2812	B1	Sturm	a storm	una tormenta	DE
+b1:2812	B1	Sturm	a storm	tormenta	LAB
 b1:2813	B1	Stürmer	a striker • a forward	delantero	DE
 b1:2814	B1	stürmisch	stormy	tormentoso • tempestuoso	LAB
 b1:2815	B1	Sturz	a fall	caída	DE
@@ -4900,14 +4900,14 @@ b1:2817	B1	Stütze	a prop	puntal • apoyo	LAB
 b1:2818	B1	stützen	prop up	apuntalar	LAB
 b1:2819	B1	Sucht	an addiction	adicción	DE
 b1:2820	B1	südlich	southern	del sur	DE
-b1:2821	B1	Südpol	South Pole	el polo sur	DE
+b1:2821	B1	Südpol	South Pole	polo sur	LAB
 b1:2822	B1	Sülze	aspic	carne en gelatina	DE
 b1:2823	B1	Süßwasser	fresh water	agua dulce	DE
 b1:2824	B1	Symbol	a symbol	símbolo	DE
 b1:2825	B1	Sympathie	liking	simpatía • agrado	LAB
 b1:2826	B1	Symptom	a symptom	síntoma	DE
-b1:2827	B1	Szene	a scene	la escena	DE
-b1:2828	B1	Tabakmischung	a tobacco blend	una mezcla de tabaco	DE
+b1:2827	B1	Szene	a scene	escena	LAB
+b1:2828	B1	Tabakmischung	a tobacco blend	mezcla de tabaco	LAB
 b1:2829	B1	Tadel	a reprimand	reprimenda	DE
 b1:2830	B1	tadellos	impeccable	impecable	DE
 b1:2831	B1	tadeln	reprimand	reprender	DE
@@ -4926,13 +4926,13 @@ b1:2843	B1	Taste	a key	tecla	DE
 b1:2845	B1	Tat	an act	acción	DE
 b1:2846	B1	Täter	an offender	delincuente	LAB
 b1:2849	B1	Tatort	a crime scene	escena del crimen	DE
-b1:2850	B1	Tatsache	a fact	un hecho	DE
+b1:2850	B1	Tatsache	a fact	hecho	LAB
 b1:2851	B1	tatsächlich	in fact	de hecho • en realidad	LAB
 b1:2853	B1	Tau	dew	rocío	DE
 b1:2854	B1	Tau	a mooring line	cabo • maroma	DE
 b1:2855	B1	Taubenschlag	a pigeon loft	palomar	DE
 b1:2857	B1	tauchen	dive	bucear • zambullirse	LAB
-b1:2858	B1	Taucher	a diver	un buzo	DE
+b1:2858	B1	Taucher	a diver	buzo	LAB
 b1:2859	B1	Taufe	a baptism • a christening	bautismo	DE
 b1:2860	B1	taufen	baptise • christen	bautizar	DE
 b1:2861	B1	tauglich	fit	apto	DE
@@ -4966,7 +4966,7 @@ b1:2891	B1	tolerant	tolerant	tolerante	DE
 b1:2892	B1	Tomatenmark	tomato puree	concentrado de tomate	DE
 b1:2893	B1	Ton	a tone	tono	LAB
 b1:2894	B1	Tonne	a tonne	tonelada	DE
-b1:2895	B1	Töpfer	a potter	un alfarero	DE
+b1:2895	B1	Töpfer	a potter	alfarero	LAB
 b1:2896	B1	töten	kill	matar	DE
 b1:2898	B1	Tracht	a national costume	traje tradicional	DE
 b1:2899	B1	träge	sluggish	lento • perezoso	LAB
@@ -4981,7 +4981,7 @@ b1:2907	B1	Treffen	a meeting	encuentro	LAB
 b1:2908	B1	Treffer	a hit	acierto • impacto	DE
 b1:2909	B1	treiben	drive • do	arrear (animales) • practicar (un deporte)	LAB
 b1:2911	B1	trennen	separate	separar	DE
-b1:2912	B1	Tresor	a safe	una caja fuerte	DE
+b1:2912	B1	Tresor	a safe	caja fuerte	LAB
 b1:2913	B1	treten	step • kick	pisar • patear	DE
 b1:2914	B1	treu	faithful • loyal	fiel	DE
 b1:2915	B1	Treue	loyalty	lealtad	DE
@@ -4989,20 +4989,20 @@ b1:2916	B1	Tribüne	a grandstand	tribuna	DE
 b1:2917	B1	Trieb	an urge	impulso	DE
 b1:2918	B1	Tritt	a footstep • a kick	pisada • patada	LAB
 b1:2919	B1	Trittbrett	a footboard	estribo	DE
-b1:2920	B1	Triumph	a triumph	un triunfo	DE
+b1:2920	B1	Triumph	a triumph	triunfo	LAB
 b1:2922	B1	trommeln	drum	tocar el tambor	DE
-b1:2923	B1	Tropen	tropics	los trópicos	DE
+b1:2923	B1	Tropen	tropics	trópicos	LAB
 b1:2925	B1	Trost	a consolation	consuelo	DE
 b1:2926	B1	trösten	comfort	consolar	DE
 b1:2927	B1	trotzig	defiant	desafiante	DE
 b1:2928	B1	trübe	murky	turbio	LAB
 b1:2929	B1	Trümmer	rubble	escombros • ruinas	DE
-b1:2930	B1	Trumpf	a trump card	triunfo • baza	DE
+b1:2930	B1	Trumpf	a trump card	triunfo	LAB
 b1:2932	B1	Truppe	a troupe • a military unit	compañía teatral • tropa	DE
 b1:2933	B1	Truthahn	a turkey	pavo	DE
 b1:2934	B1	Truthenne	a turkey hen	pava	DE
-b1:2936	B1	Turner	a gymnast	un gimnasta	DE
-b1:2937	B1	Turnhalle	a gym	el gimnasio	DE
+b1:2936	B1	Turner	a gymnast	gimnasta	LAB
+b1:2937	B1	Turnhalle	a gym	gimnasio	LAB
 b1:2938	B1	Turnübung	a gymnastic exercise	ejercicio gimnástico	DE
 b1:2940	B1	Überblick	an overview	visión de conjunto • resumen	DE
 b1:2942	B1	Überfahrt	a crossing	travesía	DE
@@ -5086,7 +5086,7 @@ b1:3029	B1	unweit	not far from	cerca de	LAB
 b1:3030	B1	Unwetter	bad weather	mal tiempo	LAB
 b1:3031	B1	unwohl	unwell	indispuesto	DE
 b1:3032	B1	uralt	ancient	antiquísimo	DE
-b1:3033	B1	Ursache	a cause	la causa	DE
+b1:3033	B1	Ursache	a cause	causa	LAB
 b1:3034	B1	Vaterland	a fatherland	patria	DE
 b1:3035	B1	Veilchen	a violet	violeta	DE
 b1:3037	B1	verändern	alter	cambiar	DE
@@ -5147,7 +5147,7 @@ b1:3110	B1	verstärken	reinforce	reforzar	DE
 b1:3111	B1	sich verstärken	intensify	intensificarse	DE
 b1:3112	B1	Versteck	a hiding place	escondite	DE
 b1:3113	B1	verstopfen	plug	tapar • taponar	LAB
-b1:3114	B1	Versuch	an attempt	un intento	DE
+b1:3114	B1	Versuch	an attempt	intento	LAB
 b1:3115	B1	verteidigen	defend	defender	DE
 b1:3116	B1	sich verteidigen	defend oneself	defenderse	DE
 b1:3117	B1	verteilen	distribute	repartir	DE
@@ -5157,7 +5157,7 @@ b1:3121	B1	vertreten	represent	representar	DE
 b1:3122	B1	Vertreter	a representative	representante	DE
 b1:3124	B1	Verwaltung	an administration	administración	DE
 b1:3125	B1	verwandt	related	emparentado	DE
-b1:3126	B1	Verwandte	a relative	un pariente	DE
+b1:3126	B1	Verwandte	a relative	pariente	LAB
 b1:3128	B1	verwechseln	confuse	confundir	DE
 b1:3130	B1	verzeihen	forgive	perdonar	DE
 b1:3131	B1	Verzeihung	forgiveness	perdón	DE
@@ -5165,7 +5165,7 @@ b1:3133	B1	Videoclip	a video clip	videoclip	DE
 b1:3134	B1	Vieh	livestock	ganado	DE
 b1:3135	B1	vielfach	multiple • many times	múltiple • muchas veces	LAB
 b1:3136	B1	Viereck	a quadrilateral	cuadrilátero	DE
-b1:3138	B1	Virus	a virus	un virus	DE
+b1:3138	B1	Virus	a virus	virus	LAB
 b1:3139	B1	Volk	a people	pueblo	DE
 b1:3140	B1	Volkslied	a folk song	canción popular	DE
 b1:3141	B1	völlig	completely	completamente	DE
@@ -5199,11 +5199,11 @@ b1:3174	B1	Wachs	wax	cera	DE
 b1:3175	B1	Wachstum	growth	crecimiento	DE
 b1:3176	B1	Wächter	a guard	guarda • vigilante	DE
 b1:3177	B1	wackeln	wobble	tambalearse	DE
-b1:3178	B1	Waffe	a weapon	un arma	DE
+b1:3178	B1	Waffe	a weapon	arma	LAB
 b1:3180	B1	Waggon	a wagon	vagón	DE
 b1:3181	B1	Wähler	a voter	votante	DE
 b1:3182	B1	Währung	a currency	moneda (de un país) • divisa	LAB
-b1:3183	B1	Waise	an orphan	un huérfano	DE
+b1:3183	B1	Waise	an orphan	huérfano	LAB
 b1:3184	B1	Walzer	a waltz	vals	DE
 b1:3186	B1	Wappen	a coat of arms	escudo de armas	DE
 b1:3188	B1	wärmen	warm	calentar	DE
@@ -5247,7 +5247,7 @@ b1:3230	B1	Weltmeister	a world champion	campeón mundial	DE
 b1:3231	B1	Weltraum	space	espacio exterior	DE
 b1:3232	B1	Weltteil	a part of the world	parte del mundo	DE
 b1:3234	B1	sich wenden	turn round • turn to	girarse • recurrir (a alguien)	LAB
-b1:3235	B1	Wendung	a turn	un giro	DE
+b1:3235	B1	Wendung	a turn	giro	LAB
 b1:3236	B1	werben	advertise	anunciar	DE
 b1:3237	B1	Werk	a work	obra	LAB
 b1:3238	B1	Werktag	a weekday	día laborable	DE
@@ -5259,11 +5259,11 @@ b1:3244	B1	westlich	western • west of	occidental • al oeste de	LAB
 b1:3245	B1	Wette	a bet	apuesta	DE
 b1:3246	B1	wetten	bet	apostar	DE
 b1:3247	B1	Wettkampf	a competition	competición	DE
-b1:3249	B1	Widerspruch	a contradiction	una contradicción	DE
+b1:3249	B1	Widerspruch	a contradiction	contradicción	LAB
 b1:3250	B1	Widerstand	resistance	resistencia	DE
 b1:3251	B1	widmen	dedicate	dedicar	DE
 b1:3252	B1	Wiederhören	goodbye	adiós (por teléfono)	LAB
-b1:3253	B1	Wiege	a cradle	la cuna	DE
+b1:3253	B1	Wiege	a cradle	cuna	LAB
 b1:3254	B1	wieweit	how far	hasta dónde	DE
 b1:3255	B1	wild	wild	salvaje • silvestre	DE
 b1:3256	B1	Wimper	an eyelash	pestaña	DE
@@ -5273,7 +5273,7 @@ b1:3259	B1	Windel	a nappy	pañal	DE
 b1:3260	B1	Wink	a hint	indirecta • insinuación	LAB
 b1:3261	B1	Winkel	an angle	ángulo	DE
 b1:3262	B1	Zeugnis	a school report	boletín de notas	LAB
-b1:3263	B1	Ziegel	a brick	un ladrillo	DE
+b1:3263	B1	Ziegel	a brick	ladrillo	LAB
 b1:3264	B1	zielen	aim	apuntar	DE
 b1:3267	B1	Zirkel	compasses	compás	DE
 b1:3268	B1	zischen	hiss	sisear	DE
@@ -5337,7 +5337,7 @@ b1:3345	B1	sich langweilen	be bored	aburrirse	DE
 b1:3346	B1	sich scheiden	get divorced	divorciarse	DE
 b1:3348	B1	sich vergnügen	enjoy oneself	divertirse	DE
 b1:3350	B1	sich wundern	be surprised	sorprenderse	DE
-b1:3351	B1	Erbe	an heir	el heredero	DE
+b1:3351	B1	Erbe	an heir	heredero	LAB
 b1:3352	B1	Erbe	an inheritance	herencia	DE
 b1:3353	B1	Schaden	damage	daño • pérdida	LAB
 b1:3354	B1	schaden	harm	hacer daño	DE
@@ -5408,7 +5408,7 @@ b1:3430	B1	Broschüre	a brochure	folleto	DE
 b1:3431	B1	Buffet	a buffet	bufé	DE
 b1:3432	B1	Bundeskanzler	a Federal Chancellor	canciller federal	DE
 b1:3433	B1	Bundespräsident	a Federal President	presidente federal	DE
-b1:3434	B1	Bundesrat	Bundesrat	Consejo Federal	DE
+b1:3434	B1	Bundesrat	Bundesrat	Bundesrat	LAB
 b1:3435	B1	Bundestag	Bundestag	Bundestag	DE
 b1:3436	B1	Bürgermeister	a mayor	alcalde	DE
 b1:3437	B1	chic	chic	elegante	DE
@@ -5531,7 +5531,7 @@ b1:3580	B1	Nachhilfe	private tuition	clases particulares	DE
 b1:3581	B1	national	national	nacional	DE
 b1:3582	B1	Nationalfeiertag	a national holiday	fiesta nacional	DE
 b1:3583	B1	Netzwerk	a network	red	DE
-b1:3584	B1	neulich	the other day	hace poco	DE
+b1:3584	B1	neulich	the other day	el otro día • hace poco	LAB
 b1:3586	B1	normalerweise	normally	normalmente	DE
 b1:3587	B1	Notruf	an emergency call	llamada de emergencia	DE
 b1:3588	B1	nützen	be of use	servir	DE
@@ -5709,7 +5709,7 @@ b2:3	B2	nachhaltig	sustainable	sostenible	DE
 b2:4	B2	zustimmen	agree	estar de acuerdo	DE
 b2:5	B2	widersprechen	contradict	contradecir	DE
 b2:6	B2	Entwicklung	development	desarrollo	DE
-b2:7	B2	Akrobat	an acrobat	un acróbata	DE
+b2:7	B2	Akrobat	an acrobat	acróbata	LAB
 b2:8	B2	Akrobatik	acrobatics	acrobacia	DE
 b2:9	B2	Akt	an act • a document	acto • documento	LAB
 b2:11	B2	Alibi	an alibi	coartada	DE
@@ -5741,10 +5741,10 @@ b2:40	B2	Abfallprodukt	a waste product	producto de desecho	DE
 b2:41	B2	abfällig	derogatory	despectivo	DE
 b2:42	B2	abfertigen	dispatch	despachar • enviar	LAB
 b2:43	B2	sich abfinden	come to terms with	resignarse • conformarse	DE
-b2:44	B2	abgesehen	apart from	aparte de • además de	DE
+b2:44	B2	abgesehen	apart from	aparte de • excepto	LAB
 b2:45	B2	abgespannt	weary	cansado • agotado	DE
 b2:47	B2	abgrenzen	demarcate • distance oneself	demarcar • distanciarse	DE
-b2:48	B2	Abgrund	an abyss	el abismo	DE
+b2:48	B2	Abgrund	an abyss	abismo	LAB
 b2:49	B2	abhören	tap • bug	pinchar (un teléfono) • poner micrófonos	LAB
 b2:50	B2	ableiten	divert • derive	desviar • derivar	LAB
 b2:51	B2	Abneigung	a dislike • an antipathy	aversión • antipatía	DE
@@ -5785,7 +5785,7 @@ b2:88	B2	Anwärter	a contender	aspirante • candidato	LAB
 b2:90	B2	Arie	an aria	aria	DE
 b2:92	B2	Aster	an aster	áster	DE
 b2:93	B2	Atombombe	an atomic bomb	bomba atómica	DE
-b2:94	B2	Atomenergie	nuclear energy	energía atómica	DE
+b2:94	B2	Atomenergie	nuclear energy	energía nuclear	LAB
 b2:95	B2	ausbeuten	exploit	explotar	DE
 b2:96	B2	Ausbeutung	exploitation	explotación	DE
 b2:97	B2	Auktion	an auction	subasta	DE
@@ -5817,7 +5817,7 @@ b2:127	B2	Bankgeheimnis	bank secrecy	secreto bancario	DE
 b2:128	B2	Bankleitzahl	a sort code	código bancario	DE
 b2:129	B2	Bankraub	a bank robbery	robo de banco	DE
 b2:130	B2	Bankscheck	a banker's draft	cheque bancario	DE
-b2:131	B2	Banküberfall	a bank raid	robo de banco	DE
+b2:131	B2	Banküberfall	a bank raid	atraco a un banco	LAB
 b2:133	B2	Barbarei	barbarism	barbarie	DE
 b2:134	B2	barhäuptig	bareheaded	con la cabeza descubierta	DE
 b2:135	B2	barmherzig	merciful • compassionate	misericordioso • compasivo	DE
@@ -5874,7 +5874,7 @@ b2:191	B2	Bergbau	mining	industria minera	DE
 b2:193	B2	Bergmann	a miner	minero	DE
 b2:195	B2	bersten	crack • burst	agrietarse • reventar • estallar	DE
 b2:196	B2	berufen	appoint	nombrar	LAB
-b2:197	B2	sich berufen	refer to	referirse a	DE
+b2:197	B2	sich berufen	refer to	remitirse a • apelar a	LAB
 b2:198	B2	beruhen	be based on	fundarse en • basarse en	DE
 b2:199	B2	besänftigen	soothe • appease	calmar • apaciguar • sosegar	DE
 b2:200	B2	Besatzung	a crew • an occupying army	tripulación • dotación • fuerzas de ocupación	DE
@@ -5891,7 +5891,7 @@ b2:214	B2	bestechen	bribe	sobornar	DE
 b2:216	B2	bestrahlen	irradiate	irradiar	DE
 b2:217	B2	bestreiten	dispute	negar • rebatir	LAB
 b2:218	B2	bestürzt	dismayed • bewildered	consternado • confundido • perplejo	DE
-b2:219	B2	sich betätigen	engage in • participate in	dedicarse a • participar	DE
+b2:219	B2	sich betätigen	engage in • participate in	dedicarse a • participar en	LAB
 b2:221	B2	beteuern	assert	asegurar enfáticamente • afirmar	DE
 b2:224	B2	Betriebsrat	a works council	comité de empresa	DE
 b2:225	B2	Betrug	fraud • deceit	fraude • engaño • estafa	DE
@@ -5902,7 +5902,7 @@ b2:230	B2	bewährt	tried and tested	probado • fiable	DE
 b2:232	B2	bewandert	well-versed	versado • competente	DE
 b2:233	B2	Bewässerung	irrigation	riego • irrigación	LAB
 b2:234	B2	Bewerbung	a job application	solicitud de empleo	LAB
-b2:235	B2	bewilligen	grant	permitir • asignar • otorgar	DE
+b2:235	B2	bewilligen	grant	conceder • otorgar	LAB
 b2:236	B2	Bewusstsein	consciousness	conocimiento • conciencia	DE
 b2:237	B2	bezähmen	restrain	refrenar • contener	LAB
 b2:238	B2	bezeugen	testify to	atestiguar • dar testimonio de	DE
@@ -5950,7 +5950,7 @@ b2:281	B2	Bodenschätze	mineral resources	recursos minerales	DE
 b2:282	B2	bohnern	wax	encerar (el suelo)	DE
 b2:283	B2	Bootsmann	a boatswain	contramaestre	DE
 b2:284	B2	Bootssteg	a landing stage	embarcadero • pantalán	DE
-b2:285	B2	Bord	board	borda	DE
+b2:285	B2	Bord	board	borda • bordo	LAB
 b2:286	B2	Bordbuch	a logbook	cuaderno de bitácora	DE
 b2:287	B2	Börse	a stock exchange	bolsa (de valores)	DE
 b2:288	B2	Borte	a trim	ribete • galón	DE
@@ -6005,7 +6005,7 @@ b2:338	B2	Dahlie	a dahlia	dalia	DE
 b2:339	B2	damalig	of that time	de entonces • de aquella época	DE
 b2:341	B2	dämmern	get dark • dawn	oscurecer • amanecer	LAB
 b2:342	B2	Dämmerung	dusk • dawn	crepúsculo • amanecer	DE
-b2:343	B2	dampfen	steam	echar vapor • evaporarse	DE
+b2:343	B2	dampfen	steam	echar vapor • humear	LAB
 b2:344	B2	dämpfen	muffle • steam	amortiguar • atenuar • cocer al vapor	DE
 b2:345	B2	Dämpfer	a damper	amortiguador • sordina	DE
 b2:346	B2	Dampfheizung	steam heating	calefacción de vapor	DE
@@ -6030,7 +6030,7 @@ b2:369	B2	deinetwegen	for your sake	por ti • por tu bien	LAB
 b2:371	B2	Delegierte	a delegate	delegado	DE
 b2:376	B2	demütigen	humiliate	humillar	DE
 b2:377	B2	denkbar	conceivable	concebible • imaginable	LAB
-b2:378	B2	deplatziert	out of place	inapropiado • fuera de lugar • fuera de tiempo	DE
+b2:378	B2	deplatziert	out of place	fuera de lugar • inapropiado	LAB
 b2:379	B2	deponieren	deposit	depositar	DE
 b2:380	B2	derartig	such	tal • de ese tipo	LAB
 b2:381	B2	derjenige	the one	el que • la que	LAB
@@ -6099,17 +6099,17 @@ b2:456	B2	dulden	put up with	sufrir • soportar	DE
 b2:457	B2	dumpf	dull • musty	sordo (sonido) • viciado (aire)	LAB
 b2:458	B2	Dumping	dumping	dumping	DE
 b2:459	B2	Dumpingpreis	a dumping price	precio de dumping	DE
-b2:460	B2	Düne	a dune	la duna	DE
+b2:460	B2	Düne	a dune	duna	LAB
 b2:461	B2	Düngemittel	a fertiliser	fertilizante • abono	DE
 b2:462	B2	düngen	fertilise	fertilizar	DE
-b2:463	B2	Dünkel	conceit	arrogancia	DE
+b2:463	B2	Dünkel	conceit	engreimiento • presunción	LAB
 b2:466	B2	Dunst	haze • vapour	vapor • bruma • neblina	DE
 b2:467	B2	durcharbeiten	work through	leer detenidamente • estudiar a fondo	LAB
 b2:468	B2	durchaus	thoroughly	a fondo • completamente	LAB
 b2:469	B2	durchbrechen	break through	romper • abrirse paso • aparecer	DE
 b2:470	B2	durchbrennen	burn out	fundirse • consumirse	LAB
 b2:472	B2	Durchbruch	a breakthrough • a breach	avance decisivo • brecha	DE
-b2:474	B2	Durchfahrt	a thoroughfare	paso • tránsito	DE
+b2:474	B2	Durchfahrt	a thoroughfare	vía de paso • paso	LAB
 b2:476	B2	Durchführung	implementation	ejecución • realización • puesta en práctica	DE
 b2:477	B2	durchgreifend	drastic	drástico • radical	LAB
 b2:478	B2	durchlaufen	run through	recorrer • atravesar	DE
@@ -6131,19 +6131,19 @@ b2:493	B2	ebenbürtig	equal	igual • equivalente	LAB
 b2:494	B2	Eberesche	a rowan	serbal	DE
 b2:495	B2	ebnen	level	allanar • nivelar	DE
 b2:497	B2	edel	noble	noble • sublime	DE
-b2:498	B2	Edelstein	a precious stone	una piedra preciosa	DE
+b2:498	B2	Edelstein	a precious stone	piedra preciosa	LAB
 b2:499	B2	effektvoll	striking	impactante	DE
 b2:500	B2	Egge	a harrow	grada	DE
 b2:501	B2	Eheberatung	marriage counselling	asesoramiento matrimonial	DE
 b2:502	B2	ehelich	marital	conyugal • matrimonial	DE
-b2:504	B2	Eheschließung	a marriage ceremony	matrimonio • boda	DE
+b2:504	B2	Eheschließung	a marriage ceremony	boda • ceremonia matrimonial	LAB
 b2:505	B2	ehren	honour	honrar • respetar • rendir homenaje	DE
 b2:506	B2	Ehrenamt	an honorary post	cargo honorífico	LAB
-b2:507	B2	ehrenamtlich	unpaid	voluntario • no remunerado	DE
+b2:507	B2	ehrenamtlich	unpaid	no remunerado	LAB
 b2:508	B2	Ehrenmitglied	an honorary member	miembro honorario	DE
 b2:509	B2	Ehrenpflicht	an obligation of honour	deber de honor	DE
 b2:510	B2	Ehrenplatz	a place of honour	sitio de honor	DE
-b2:511	B2	Ehrensache	a matter of honour	una cuestión de honor	DE
+b2:511	B2	Ehrensache	a matter of honour	cuestión de honor	LAB
 b2:512	B2	ehrenvoll	honourable	honorable • honroso	DE
 b2:513	B2	Ehrenwache	a guard of honour	guardia de honor	DE
 b2:514	B2	Ehrenwort	a word of honour	palabra de honor	DE
@@ -6155,12 +6155,12 @@ b2:520	B2	Eidotter	an egg yolk	yema	DE
 b2:521	B2	Eifer	zeal	afán • celo • entusiasmo	DE
 b2:522	B2	eifrig	diligent	diligente • aplicado • afanoso	DE
 b2:523	B2	Eigenart	a peculiarity	peculiaridad • originalidad	DE
-b2:524	B2	eigenhändig	with one's own hands	de propia mano	DE
+b2:524	B2	eigenhändig	with one's own hands	con sus propias manos	LAB
 b2:525	B2	Eigenliebe	self-love	amor propio • egoísmo	DE
 b2:526	B2	eigensinnig	obstinate	obstinado • testarudo	DE
 b2:527	B2	eigentümlich	distinctive	peculiar • característico	DE
 b2:528	B2	eigenwillig	headstrong	voluntarioso • obstinado	LAB
-b2:530	B2	Eilbrief	an express letter	una carta urgente	DE
+b2:530	B2	Eilbrief	an express letter	carta urgente	LAB
 b2:531	B2	einäschern	cremate • reduce to ashes	cremar • reducir a cenizas	DE
 b2:532	B2	Einband	a binding	encuadernación	DE
 b2:533	B2	einberufen	convene • conscript	convocar • reclutar para el servicio militar	DE
@@ -6184,7 +6184,7 @@ b2:553	B2	Eingeständnis	an admission	confesión	DE
 b2:555	B2	Eingeweide	entrails	entrañas • órganos internos	DE
 b2:556	B2	eingewurzelt	deep-rooted	arraigado	DE
 b2:557	B2	eingleisig	single-track	de una sola vía	DE
-b2:558	B2	eingrenzen	delimit	limitar • demarcar	DE
+b2:558	B2	eingrenzen	delimit	delimitar • demarcar	LAB
 b2:559	B2	Eingriff	an intervention • an operation	intervención • operación	DE
 b2:560	B2	einhüllen	envelop	envolver	DE
 b2:561	B2	Einigkeit	unity	unidad • unanimidad	DE
@@ -6264,7 +6264,7 @@ b2:639	B2	sich entrüsten	be indignant	indignarse	DE
 b2:640	B2	entsagen	renounce	renunciar • privarse de	DE
 b2:641	B2	entseuchen	disinfect	desinfectar	DE
 b2:642	B2	sich entsinnen	recollect	recordar • acordarse	DE
-b2:644	B2	entstellen	disfigure • distort	distorsionar • desfigurar • tergiversar	DE
+b2:644	B2	entstellen	disfigure • distort	desfigurar • distorsionar • tergiversar	LAB
 b2:646	B2	entwerfen	draft • sketch	diseñar • esbozar	DE
 b2:647	B2	Entwerter	a ticket validator	máquina validadora • canceladora	DE
 b2:648	B2	Entwertung	a devaluation	reducción de valor • devaluación	DE
@@ -6275,8 +6275,8 @@ b2:652	B2	entziffern	decipher	descifrar	DE
 b2:653	B2	entzückend	delightful	encantador • precioso	DE
 b2:654	B2	entzückt	delighted	encantado	LAB
 b2:656	B2	sich entzünden	catch fire • become inflamed	prenderse • inflamarse	DE
-b2:657	B2	Entzündung	inflammation • ignition	ignición • inflamación	DE
-b2:658	B2	Epidemie	an epidemic	una epidemia	DE
+b2:657	B2	Entzündung	inflammation • ignition	inflamación • ignición	LAB
+b2:658	B2	Epidemie	an epidemic	epidemia	LAB
 b2:659	B2	Epoche	an epoch	época	LAB
 b2:660	B2	Erachten	estimation	opinión • parecer	DE
 b2:661	B2	sich erbarmen	take pity	apiadarse • compadecerse	DE
@@ -6326,7 +6326,7 @@ b2:715	B2	ertappen	catch in the act	sorprender in fraganti	DE
 b2:716	B2	ertönen	ring out	resonar • sonar	DE
 b2:717	B2	ertragen	bear	tolerar • aguantar	DE
 b2:718	B2	erträglich	bearable	soportable • tolerable	DE
-b2:719	B2	erwägen	weigh up	considerar	DE
+b2:719	B2	erwägen	weigh up	sopesar • considerar	LAB
 b2:720	B2	Erwägung	a consideration	consideración • reflexión	DE
 b2:721	B2	erweisen	show • render	demostrar • hacer (un favor)	DE
 b2:722	B2	sich erweisen	prove to be	resultar ser	DE
@@ -6346,7 +6346,7 @@ b2:738	B2	Exot	an exotic	planta exótica • animal exótico	LAB
 b2:740	B2	Export	an export	exportación	DE
 b2:741	B2	exportieren	export	exportar	DE
 b2:743	B2	Extremismus	extremism	extremismo	DE
-b2:744	B2	Fabel	a fable	una fábula	DE
+b2:744	B2	Fabel	a fable	fábula	LAB
 b2:745	B2	Fabrikat	a manufactured product	producto manufacturado	LAB
 b2:747	B2	fachmännisch	expert	experto • competente	LAB
 b2:748	B2	Fackel	a torch	antorcha	DE
@@ -6355,7 +6355,7 @@ b2:751	B2	Fahndungsliste	a wanted list	lista de buscados	DE
 b2:752	B2	Fahrdamm	a carriageway	calzada	DE
 b2:753	B2	Fahrerflucht	hit-and-run	fuga tras un accidente	DE
 b2:754	B2	fahrlässig	negligent	negligente • imprudente	DE
-b2:755	B2	Falke	a falcon	un halcón	DE
+b2:755	B2	Falke	a falcon	halcón	LAB
 b2:756	B2	Fallschirmturm	a parachute tower	torre de paracaidismo	DE
 b2:757	B2	Falltür	a trapdoor	trampilla • puerta empotrada en el suelo	DE
 b2:758	B2	fälschen	forge	falsificar	DE
@@ -6376,8 +6376,8 @@ b2:772	B2	Fehlalarm	a false alarm	falsa alarma	DE
 b2:773	B2	feilen	file	limar	DE
 b2:775	B2	Feingefühl	sensitivity	delicadeza • tacto	DE
 b2:776	B2	Feldmesser	a land surveyor	topógrafo	DE
-b2:777	B2	Ferkel	a piglet	un lechón	DE
-b2:778	B2	fernstudieren	study by distance learning	estudiar por correspondencia	DE
+b2:777	B2	Ferkel	a piglet	lechón	LAB
+b2:778	B2	fernstudieren	study by distance learning	estudiar a distancia	LAB
 b2:779	B2	Fernstudium	distance learning	enseñanza a distancia	DE
 b2:780	B2	Fessel	shackles	grilletes • cadenas	LAB
 b2:781	B2	festigen	consolidate	fortalecer • consolidar	DE
@@ -6387,7 +6387,7 @@ b2:785	B2	Fetzen	a rag	harapo • jirón	DE
 b2:786	B2	feuerfest	fireproof	incombustible	DE
 b2:787	B2	Filmfestspiele	a film festival	festival de cine	DE
 b2:788	B2	Fink	a finch	pinzón	DE
-b2:790	B2	Firmeninhaber	a company owner	el dueño de la empresa	DE
+b2:790	B2	Firmeninhaber	a company owner	dueño de la empresa	LAB
 b2:791	B2	Firmenkapital	company capital	capital de la empresa	DE
 b2:792	B2	Handelsfirma	a trading company	compañía comercial	DE
 b2:793	B2	Lieferfirma	a supplier	proveedor • empresa proveedora	LAB
@@ -6430,7 +6430,7 @@ b2:830	B2	freilich	of course • though	por supuesto • sin embargo	DE
 b2:831	B2	Freilichtbühne	an open-air theatre	teatro al aire libre	DE
 b2:832	B2	freimütig	candid	sincero • franco	DE
 b2:833	B2	freisprechen	acquit	absolver	DE
-b2:834	B2	Fremde	foreign parts	el extranjero • tierra extraña	DE
+b2:834	B2	Fremde	foreign parts	extranjero • tierra extraña	LAB
 b2:835	B2	fremdgehen	be unfaithful	ser infiel	DE
 b2:836	B2	friedfertig	peaceable	pacífico • conciliador	DE
 b2:837	B2	fristlos	without notice	sin preaviso	DE
@@ -6483,7 +6483,7 @@ b2:890	B2	Gegengift	an antidote	antídoto	DE
 b2:892	B2	Gegenrede	a counterargument	réplica • objeción	DE
 b2:893	B2	Gegensatz	a contrast	contraste • oposición	LAB
 b2:894	B2	Amtsgeheimnis	an official secret	secreto oficial	DE
-b2:895	B2	gehörig	proper • belonging to	perteneciente • apropiado • decoroso	DE
+b2:895	B2	gehörig	proper • belonging to	apropiado • perteneciente a	LAB
 b2:896	B2	Geiselnahme	hostage-taking	toma de rehenes	DE
 b2:897	B2	Geistliche	a cleric	clérigo	DE
 b2:898	B2	gekünstelt	unnatural	artificial • antinatural	DE
@@ -6497,7 +6497,7 @@ b2:906	B2	Geldumlauf	circulation of money	circulación de dinero	DE
 b2:908	B2	Gelehrte	a scholar	erudito • académico	DE
 b2:909	B2	Geliebte	a lover	amante • amado	LAB
 b2:910	B2	Gelöbnis	a vow	promesa solemne	DE
-b2:911	B2	Geltung	significance	validez • importancia	DE
+b2:911	B2	Geltung	significance	importancia • significación	LAB
 b2:912	B2	Gemahl	a spouse	cónyuge	LAB
 b2:914	B2	gemäß	in accordance with	según • conforme a	DE
 b2:915	B2	gemessen	measured	mesurado • comedido	DE
@@ -6523,14 +6523,14 @@ b2:939	B2	Gerippe	a skeleton	esqueleto • armazón	DE
 b2:940	B2	Gerüst	scaffolding	andamio	DE
 b2:941	B2	Gesamtzahl	a total number	número total	DE
 b2:942	B2	Gesandte	an envoy	enviado	DE
-b2:943	B2	geschäftig	bustling	activo • atareado	DE
+b2:943	B2	geschäftig	bustling	animado • bullicioso	LAB
 b2:944	B2	Geschehnis	an occurrence	suceso • acontecimiento • incidente	DE
 b2:945	B2	Geschiedene	a divorcee	divorciado	DE
 b2:946	B2	Geschöpf	a creature	criatura • ser	DE
 b2:947	B2	Geschoss	a projectile	proyectil	DE
 b2:948	B2	Geschütz	a cannon	cañón	DE
 b2:949	B2	Geschwätz	chatter	parloteo • cháchara • tonterías	DE
-b2:950	B2	geschweige	let alone	y mucho menos • ni hablar de	DE
+b2:950	B2	geschweige	let alone	y mucho menos • por no hablar de	LAB
 b2:951	B2	geschwind	swift	rápido • ágil	DE
 b2:953	B2	Geschwür	an ulcer	úlcera • llaga	DE
 b2:954	B2	Geselle	a journeyman	oficial (artesano)	LAB
@@ -6541,7 +6541,7 @@ b2:959	B2	Gespür	intuition	intuición	DE
 b2:960	B2	sich gestalten	take shape	configurarse • desarrollarse	DE
 b2:961	B2	Geständnis	a confession	confesión	DE
 b2:962	B2	gestehen	confess	admitir • confesar	DE
-b2:963	B2	Gestein	rock	la roca	DE
+b2:963	B2	Gestein	rock	roca	LAB
 b2:964	B2	Gestell	a stand • a chassis	soporte • bastidor • chasis	DE
 b2:965	B2	Gestrüpp	undergrowth	matorral	DE
 b2:966	B2	Gesuch	a formal request	solicitud • petición	DE
@@ -6592,7 +6592,7 @@ b2:1013	B2	Goldschmied	a goldsmith	orfebre	DE
 b2:1014	B2	Gondel	a gondola	góndola • cabina de teleférico	DE
 b2:1015	B2	Gönner	a benefactor • a patron	benefactor • mecenas	LAB
 b2:1016	B2	Gottheit	a deity	deidad	DE
-b2:1017	B2	Götze	an idol	un ídolo	DE
+b2:1017	B2	Götze	an idol	ídolo	LAB
 b2:1018	B2	Götzendienst	idolatry	idolatría	DE
 b2:1019	B2	Grabung	an excavation	excavación	DE
 b2:1020	B2	grässlich	horrible	horrible • espantoso • repugnante	LAB
@@ -6609,12 +6609,12 @@ b2:1031	B2	Grenzbereich	a border zone	zona fronteriza • franja fronteriza	DE
 b2:1032	B2	Grimm	fury	ira • furia	DE
 b2:1033	B2	grinsen	grin	sonreír de oreja a oreja • sonreír burlonamente	LAB
 b2:1034	B2	Großmacht	a great power	gran potencia	DE
-b2:1035	B2	Großmut	magnanimity	generosidad	DE
-b2:1036	B2	großmütig	magnanimous	generoso	DE
+b2:1035	B2	Großmut	magnanimity	magnanimidad • generosidad	LAB
+b2:1036	B2	großmütig	magnanimous	magnánimo • generoso	LAB
 b2:1037	B2	Gründonnerstag	Maundy Thursday	Jueves Santo	DE
 b2:1038	B2	Grundrecht	a basic right	derecho fundamental	DE
 b2:1039	B2	Grundriss	a floor plan	plano de planta	LAB
-b2:1040	B2	Grußwort	a welcoming speech	palabras de bienvenida • discurso de saludo	DE
+b2:1040	B2	Grußwort	a welcoming speech	discurso de bienvenida • palabras de bienvenida	LAB
 b2:1041	B2	Gummizug	elastic	goma elástica • elástico	DE
 b2:1042	B2	Gunst	goodwill	buena voluntad • benevolencia	LAB
 b2:1043	B2	Günstling	a protégé	favorito • protegido	DE
@@ -6649,7 +6649,7 @@ b2:1074	B2	Hautrötung	redness of the skin	enrojecimiento de la piel	DE
 b2:1075	B2	hauteng	skintight	muy ajustado	DE
 b2:1076	B2	Heck	a stern	popa • parte trasera	DE
 b2:1077	B2	Heckklappe	a tailgate	portón trasero	DE
-b2:1078	B2	Heilige	a saint	el santo	DE
+b2:1078	B2	Heilige	a saint	santo	LAB
 b2:1079	B2	Heiligtum	a shrine	santuario	DE
 b2:1080	B2	Heilkunde	medical science	medicina	DE
 b2:1081	B2	Heilquelle	a medicinal spring	manantial medicinal	DE
@@ -6680,7 +6680,7 @@ b2:1106	B2	sich hervortun	distinguish oneself	distinguirse • destacarse	DE
 b2:1107	B2	Herzflattern	palpitations	palpitaciones	DE
 b2:1108	B2	Herzschwäche	a weak heart	corazón débil	LAB
 b2:1109	B2	Herzversagen	heart failure	insuficiencia cardíaca	DE
-b2:1110	B2	Hetze	incitement	incitación • hostigamiento	DE
+b2:1110	B2	Hetze	incitement	incitación • instigación	LAB
 b2:1111	B2	hetzen	incite • hound	incitar • acosar	LAB
 b2:1112	B2	heucheln	feign	fingir	LAB
 b2:1113	B2	Heuschnupfen	hay fever	rinitis alérgica por polen	DE
@@ -6763,13 +6763,13 @@ b2:1195	B2	konvertieren	convert	convertir	DE
 b2:1196	B2	Konzept	a concept • a draft	concepto • borrador • plan	DE
 b2:1197	B2	Korps	a corps	cuerpo	DE
 b2:1199	B2	korrupt	corrupt	corrupto	DE
-b2:1200	B2	Kosmonaut	a cosmonaut	un cosmonauta	DE
+b2:1200	B2	Kosmonaut	a cosmonaut	cosmonauta	LAB
 b2:1201	B2	Krebs	a cancer • a crayfish	cáncer • cangrejo de río	LAB
 b2:1202	B2	Kriegszustand	a state of war	estado de guerra	DE
 b2:1203	B2	Lähmung	paralysis	parálisis	DE
 b2:1204	B2	Laie	a layperson	profano • lego	DE
 b2:1205	B2	Laienkunst	amateur art	arte amateur	DE
-b2:1206	B2	Landarbeiter	a farm worker	un trabajador agrícola	DE
+b2:1206	B2	Landarbeiter	a farm worker	trabajador agrícola	LAB
 b2:1207	B2	Landebahn	a runway	pista (de aterrizaje y despegue)	LAB
 b2:1208	B2	Landenge	an isthmus	istmo	DE
 b2:1209	B2	Länderkunde	regional geography	geografía regional	DE
@@ -6802,7 +6802,7 @@ b2:1236	B2	Leistungslohn	a piece rate	pago a destajo	DE
 b2:1237	B2	Leitartikel	an editorial	artículo editorial	DE
 b2:1238	B2	Leitfaden	a handbook	manual	DE
 b2:1239	B2	Lektor	a lecturer	profesor universitario	LAB
-b2:1240	B2	Lesbe	a lesbian	una lesbiana	DE
+b2:1240	B2	Lesbe	a lesbian	lesbiana	LAB
 b2:1241	B2	lesegeschützt	password-protected	protegido con contraseña	LAB
 b2:1242	B2	Leuchtreklame	a neon sign	letrero luminoso • letrero de neón	LAB
 b2:1243	B2	leugnen	deny	negar	DE
@@ -6862,7 +6862,7 @@ b2:1300	B2	Meerenge	a strait	estrecho	DE
 b2:1301	B2	Meeresspiegel	sea level	nivel del mar	DE
 b2:1302	B2	mehren	augment	aumentar • incrementar	LAB
 b2:1303	B2	meiden	shun	evitar	DE
-b2:1304	B2	Meisterwerk	a masterpiece	una obra maestra	DE
+b2:1304	B2	Meisterwerk	a masterpiece	obra maestra	LAB
 b2:1305	B2	Meldefrist	a registration deadline	plazo de inscripción	DE
 b2:1306	B2	menschenscheu	unsociable	insociable • huraño	LAB
 b2:1307	B2	merklich	noticeable	perceptible • visible	LAB
@@ -6925,14 +6925,14 @@ b2:1364	B2	Vollnarkose	a general anaesthetic	anestesia general	DE
 b2:1365	B2	Naturgewalten	forces of nature	fuerzas de la naturaleza	DE
 b2:1366	B2	Nebelschwaden	a patch of mist	jirón de niebla • banco de niebla	DE
 b2:1367	B2	Nebenprodukt	a by-product	subproducto	DE
-b2:1368	B2	Nenner	a denominator	el denominador	DE
+b2:1368	B2	Nenner	a denominator	denominador	LAB
 b2:1369	B2	Nervenarzt	a neurologist	neurólogo	DE
 b2:1370	B2	Nesselfieber	hives • nettle rash	urticaria	DE
 b2:1371	B2	Neuauflage	a new edition • a revised edition	nueva edición • edición revisada	LAB
 b2:1372	B2	neuerdings	lately	últimamente	DE
 b2:1373	B2	Neuerer	an innovator	innovador	DE
 b2:1374	B2	Neuerscheinung	a new publication • a new release	nueva publicación • novedad • lanzamiento	LAB
-b2:1375	B2	Neuerung	an innovation	una innovación	DE
+b2:1375	B2	Neuerung	an innovation	innovación	LAB
 b2:1376	B2	Neutralität	neutrality	neutralidad	DE
 b2:1377	B2	Nichtbeachtung	disregard • non-compliance	inobservancia • incumplimiento	DE
 b2:1378	B2	nichtig	void • trivial	nulo • inválido • insignificante	DE
@@ -6951,10 +6951,10 @@ b2:1390	B2	Nutzholz	timber	madera (de construcción)	LAB
 b2:1391	B2	Oberhand	upper hand	ventaja • control	LAB
 b2:1392	B2	Oberst	a colonel	coronel	DE
 b2:1393	B2	obgleich	even though	aunque	DE
-b2:1395	B2	Oboe	an oboe	el oboe	DE
+b2:1395	B2	Oboe	an oboe	oboe	LAB
 b2:1396	B2	observieren	keep under surveillance	vigilar • observar	DE
 b2:1397	B2	Obstbau	fruit growing	fruticultura	DE
-b2:1398	B2	Offenbarung	a revelation	una revelación	DE
+b2:1398	B2	Offenbarung	a revelation	revelación	LAB
 b2:1399	B2	offenherzig	frank	sincero	DE
 b2:1400	B2	Ökobauer	an organic farmer	agricultor ecológico	DE
 b2:1401	B2	Ökosystem	an ecosystem	ecosistema	DE
@@ -6965,7 +6965,7 @@ b2:1405	B2	Ölpest	an oil spill	vertido de petróleo • marea negra	LAB
 b2:1406	B2	Ölpflanze	an oil crop	planta oleaginosa	DE
 b2:1407	B2	Olympiasieger	an Olympic champion	campeón olímpico	DE
 b2:1408	B2	Operator	a computer operator	operador informático	DE
-b2:1409	B2	Opposition	opposition	la oposición	DE
+b2:1409	B2	Opposition	opposition	oposición	LAB
 b2:1411	B2	Organempfänger	an organ recipient	receptor de trasplante de órganos	DE
 b2:1412	B2	Organentnahme	organ retrieval	extracción de órganos	DE
 b2:1413	B2	Organspende	organ donation	donación de órganos	DE
@@ -7127,7 +7127,7 @@ b2:1584	B2	Schlagwort	a catchword	eslogan • palabra clave	DE
 b2:1585	B2	Schleudersitz	an ejector seat	asiento eyectable	DE
 b2:1586	B2	schleunigst	as quickly as possible	lo más rápido posible • cuanto antes	LAB
 b2:1587	B2	Schlusswort	a final word	palabras finales • discurso de clausura	DE
-b2:1589	B2	Schmarotzer	a parasite	gorrón • parásito	DE
+b2:1589	B2	Schmarotzer	a parasite	parásito • gorrón	LAB
 b2:1590	B2	schmeicheln	flatter	adular	DE
 b2:1591	B2	Schmerzensgeld	compensation	indemnización por daños morales	DE
 b2:1592	B2	schmerzlich	painful • sad	doloroso	DE
@@ -7218,7 +7218,7 @@ b2:1683	B2	Staatenlose	a stateless person	apátrida	DE
 b2:1684	B2	Staatsbesuch	a state visit	visita de Estado	DE
 b2:1685	B2	Staatsexamen	a state examination	examen estatal	DE
 b2:1686	B2	Staatshaushalt	a national budget	presupuesto estatal	DE
-b2:1687	B2	Staatsmann	a statesman	un estadista	DE
+b2:1687	B2	Staatsmann	a statesman	estadista	LAB
 b2:1688	B2	Staatsstreich	a coup	golpe de Estado	DE
 b2:1689	B2	stabilisieren	stabilise	estabilizar	DE
 b2:1690	B2	Stahlwerk	a steelworks	acería	DE
@@ -7265,7 +7265,7 @@ b2:1737	B2	Totenschein	a death certificate	certificado de defunción	DE
 b2:1741	B2	Tragbahre	a stretcher	camilla	DE
 b2:1742	B2	Trägerrakete	a launch vehicle	cohete portador	DE
 b2:1743	B2	Transit	transit	tránsito	DE
-b2:1744	B2	Transvestit	a cross-dresser	un travesti	DE
+b2:1744	B2	Transvestit	a cross-dresser	travesti	LAB
 b2:1745	B2	Trauma	trauma	trauma	DE
 b2:1746	B2	treffend	apt	acertado • oportuno	LAB
 b2:1747	B2	Tretmine	an anti-personnel mine	mina antipersonal	DE
@@ -7401,7 +7401,7 @@ b2:1897	B2	Verhör	an interrogation	interrogatorio	DE
 b2:1898	B2	verhören	interrogate	interrogar	DE
 b2:1899	B2	sich verhören	mishear	oír mal	DE
 b2:1900	B2	verhüten	guard against	prevenir • protegerse contra	DE
-b2:1902	B2	Verleger	a publisher	el editor	DE
+b2:1902	B2	Verleger	a publisher	editor	LAB
 b2:1903	B2	Verleih	hire	alquiler	DE
 b2:1904	B2	Vermächtnis	a legacy	legado	DE
 b2:1906	B2	Vermögen	a fortune • an ability	fortuna • capacidad	LAB
@@ -7525,7 +7525,7 @@ b2:2046	B2	Welpe	a puppy	cachorro	DE
 b2:2047	B2	Weltlage	an international situation	situación mundial • situación internacional	DE
 b2:2048	B2	Weltmacht	a world power	potencia mundial	DE
 b2:2049	B2	Weltraumfahrt	space travel	viajes espaciales	DE
-b2:2050	B2	Wendepunkt	a turning point	un punto de inflexión	DE
+b2:2050	B2	Wendepunkt	a turning point	punto de inflexión	LAB
 b2:2051	B2	Werft	a shipyard	astillero	DE
 b2:2052	B2	Werkbank	a workbench	banco de trabajo	DE
 b2:2053	B2	Werkhalle	a factory building • a workshop	nave industrial • taller	LAB
@@ -7571,7 +7571,7 @@ b2:2100	B2	zwanglos	informal	informal • espontáneo	DE
 b2:2101	B2	zweckmäßig	suitable • practical	adecuado • práctico	LAB
 b2:2102	B2	zweifellos	undoubtedly	sin duda • indudablemente	DE
 b2:2103	B2	Zwielicht	twilight	crepúsculo	DE
-b2:2105	B2	Zwischenfall	an incident	un incidente	DE
+b2:2105	B2	Zwischenfall	an incident	incidente	LAB
 b2:2112	B2	sich verlaufen	lose one's way	perderse	DE
 b2:2113	B2	verlaufen	proceed	transcurrir • desarrollarse	DE
 b2:2116	B2	Suche	a search	búsqueda	DE
@@ -7925,7 +7925,7 @@ b2:2560	B2	Halloween	Halloween	Halloween	DE
 b2:2561	B2	quasi	as it were	por así decirlo	DE
 b2:2562	B2	bemerkenswert	remarkable	notable	DE
 b2:2563	B2	Abschaum	scum	escoria	DE
-b2:2564	B2	andermal	another time	otro día	DE
+b2:2564	B2	andermal	another time	en otra ocasión	LAB
 b2:2566	B2	hinrichten	execute	ejecutar	DE
 b2:2567	B2	Profil	a profile	perfil	DE
 b2:2568	B2	unfassbar	inconceivable	inconcebible	LAB
@@ -8229,7 +8229,7 @@ c1:49	C1	Eisenbahnbrücke	a railway bridge	puente ferroviario	DE
 c1:50	C1	Dampfbügeleisen	a steam iron	plancha de vapor	DE
 c1:51	C1	Büroangestellte	an office worker	trabajador de oficina	DE
 c1:52	C1	charakteristisch	characteristic	característico	DE
-c1:53	C1	Diplomat	a diplomat	un diplomático	DE
+c1:53	C1	Diplomat	a diplomat	diplomático	LAB
 c1:54	C1	Dokumentarfilm	a documentary	película documental	DE
 c1:55	C1	durchschnittlich	average	medio • corriente	LAB
 c1:57	C1	Einfamilienhaus	a detached house	casa unifamiliar	DE
@@ -8291,7 +8291,7 @@ c1:124	C1	Polstergarnitur	a three-piece suite	tresillo (sofá y dos sillones)	LA
 c1:126	C1	Prozess	a process • a trial	proceso • juicio	LAB
 c1:127	C1	Prozessor	a processor	procesador	DE
 c1:128	C1	Radioübertragung	a radio broadcast	transmisión de radio	DE
-c1:129	C1	Rechtsanwalt	a solicitor • a barrister	un abogado	DE
+c1:129	C1	Rechtsanwalt	a solicitor • a barrister	abogado	LAB
 c1:131	C1	Rennen mit Hindernissen	an obstacle race	carrera de obstáculos	DE
 c1:132	C1	Reparaturkosten	repair costs	costes de reparación	DE
 c1:134	C1	rezeptpflichtig	prescription-only	por prescripción médica	DE
@@ -8323,7 +8323,7 @@ c1:162	C1	Unternehmen	an enterprise • a venture	empresa	DE
 c1:165	C1	Heiratsurkunde	a marriage certificate	certificado de matrimonio	DE
 c1:166	C1	Urteil	a judgement • a verdict	sentencia • veredicto	LAB
 c1:168	C1	verantworten	take responsibility for	asumir la responsabilidad de	DE
-c1:171	C1	Vergangenheit	past	el pasado	DE
+c1:171	C1	Vergangenheit	past	pasado	LAB
 c1:173	C1	Verlegenheit	embarrassment	vergüenza • bochorno	LAB
 c1:176	C1	verschwenden	waste	desperdiciar	DE
 c1:177	C1	Versicherung	insurance	seguro	DE
@@ -8428,7 +8428,7 @@ c1:292	C1	Elementarbegriff	a basic concept	concepto básico	DE
 c1:293	C1	Elementarregel	a basic rule	regla básica	DE
 c1:294	C1	Energieerzeugung	energy production	producción de energía	DE
 c1:295	C1	Energieversorgung	an energy supply	suministro de energía	DE
-c1:296	C1	entgegensetzen	counter • set against	oponer	DE
+c1:296	C1	entgegensetzen	counter • set against	contrarrestar • oponer	LAB
 c1:298	C1	entschädigen	compensate	compensar • indemnizar	DE
 c1:299	C1	sich entschließen	make up one's mind	decidirse	DE
 c1:300	C1	entschlossen	resolute	decidido	DE
@@ -8470,7 +8470,7 @@ c1:336	C1	geisteskrank	mentally ill	mentalmente enfermo	DE
 c1:337	C1	geistesschwach	intellectually disabled	con discapacidad intelectual	LAB
 c1:338	C1	Geländefahrt	an off-road drive	viaje todoterreno	DE
 c1:341	C1	Gemäldegalerie	a picture gallery	galería de pintura	DE
-c1:342	C1	Gemäldesammlung	a collection of paintings	una colección de pinturas	DE
+c1:342	C1	Gemäldesammlung	a collection of paintings	colección de pinturas	LAB
 c1:343	C1	Gemeineigentum	public property	propiedad pública	DE
 c1:344	C1	Gemütsmensch	a good-natured person	persona amable y bondadosa	DE
 c1:345	C1	Genmanipulation	genetic manipulation	modificación genética	DE
@@ -8523,7 +8523,7 @@ c1:394	C1	Industrieabwässer	industrial wastewater	aguas residuales industriales
 c1:395	C1	Industrieanlage	an industrial complex • an industrial plant	complejo industrial • planta industrial	LAB
 c1:396	C1	inhaftieren	take into custody	detener • poner bajo custodia	LAB
 c1:397	C1	Innenarchitekt	an interior designer	diseñador de interiores • interiorista	LAB
-c1:398	C1	Innenminister	an interior minister	el ministro del interior	DE
+c1:398	C1	Innenminister	an interior minister	ministro del interior	LAB
 c1:399	C1	Intensivstation	an intensive care unit	unidad de cuidados intensivos • UCI	DE
 c1:401	C1	Justiz	the judiciary	justicia • poder judicial	DE
 c1:402	C1	Kabinettsitzung	a cabinet meeting	reunión de gabinete	DE
@@ -8532,7 +8532,7 @@ c1:404	C1	Kaution	security deposit • bail	fianza • depósito de garantía	DE
 c1:405	C1	Koalition	a coalition	coalición	DE
 c1:406	C1	körperbehindert	physically disabled	con discapacidad física	DE
 c1:408	C1	Kriegsbeschädigte	a disabled war veteran	mutilado de guerra • inválido de guerra	DE
-c1:409	C1	Kriegsgefangene	a prisoner of war	un prisionero de guerra	DE
+c1:409	C1	Kriegsgefangene	a prisoner of war	prisionero de guerra	LAB
 c1:411	C1	Lawinenwarnung	an avalanche warning	aviso de avalancha	DE
 c1:412	C1	Lebenserwartung	life expectancy	esperanza de vida	DE
 c1:413	C1	lebensgefährlich	life-threatening	potencialmente mortal	DE
@@ -8557,7 +8557,7 @@ c1:431	C1	namhaft	renowned	famoso • notable	DE
 c1:432	C1	Nichtangriffspakt	a non-aggression pact	pacto de no agresión	DE
 c1:433	C1	niedergeschlagen	dejected	abatido • deprimido	DE
 c1:434	C1	Ölembargo	an oil embargo	embargo petrolero	DE
-c1:435	C1	Oppositionsführer	an opposition leader	el líder de la oposición	DE
+c1:435	C1	Oppositionsführer	an opposition leader	líder de la oposición	LAB
 c1:436	C1	Oppositionspartei	an opposition party	partido de oposición	DE
 c1:437	C1	Originalausgabe	an original edition	edición original	DE
 c1:438	C1	Originalfassung	an original version	versión original	DE
@@ -8584,7 +8584,7 @@ c1:460	C1	Sanktion	a sanction	sanción	DE
 c1:461	C1	sanktionieren	sanction	sancionar	DE
 c1:462	C1	Lüftungsschacht	a ventilation shaft	conducto de ventilación	DE
 c1:463	C1	Scheidungsgrund	grounds for divorce	causa de divorcio • motivo de divorcio	DE
-c1:464	C1	Schicksalsschlag	a stroke of fate	un golpe del destino	DE
+c1:464	C1	Schicksalsschlag	a stroke of fate	golpe del destino	LAB
 c1:465	C1	schmerzstillend	painkilling	analgésico	DE
 c1:466	C1	Anklageschrift	an indictment	escrito de acusación	DE
 c1:467	C1	Schwerindustrie	heavy industry	industria pesada	DE
@@ -8744,7 +8744,7 @@ c2:72	C2	sich verschlechtern	deteriorate	empeorar	DE
 c2:73	C2	Vorstellungsgespräch	a job interview	entrevista de trabajo	DE
 c2:74	C2	Wettervorhersage	a weather forecast	previsión del tiempo	DE
 c2:75	C2	Windschutzscheibe	a windscreen	parabrisas	DE
-c2:76	C2	Sehenswürdigkeit	a sight	un lugar de interés	DE
+c2:76	C2	Sehenswürdigkeit	a sight	lugar de interés	LAB
 c2:77	C2	Abenteuergeschichte	an adventure story	relato de aventuras	DE
 c2:79	C2	Aufenthaltsgenehmigung	a residence permit	permiso de residencia	DE
 c2:80	C2	Gedankenaustausch	an exchange of ideas	intercambio de ideas	DE
@@ -8851,7 +8851,7 @@ c2:189	C2	Satellitenübertragung	a satellite broadcast	transmisión vía satéli
 c2:190	C2	Scheidungsprozess	divorce proceedings	proceso de divorcio	DE
 c2:191	C2	Beschwerdeschrift	a written complaint	escrito de queja	DE
 c2:192	C2	Schwangerschaftsabbruch	a termination of pregnancy	interrupción del embarazo	DE
-c2:193	C2	Selbstbestimmungsrecht	right to self-determination	el derecho de autodeterminación	DE
+c2:193	C2	Selbstbestimmungsrecht	right to self-determination	derecho de autodeterminación	LAB
 c2:196	C2	Staatsangehörigkeit	citizenship	ciudadanía • nacionalidad	LAB
 c2:197	C2	Steuererleichterung	tax relief	desgravación fiscal	DE
 c2:198	C2	Strafgesetzbuch	a penal code	código penal	DE

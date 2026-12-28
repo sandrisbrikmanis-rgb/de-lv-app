@@ -20,13 +20,17 @@ a1:124	cousin • cousine	A	angļu vārds abiem dzimumiem; DUBL, meklet.py
 a1:128	ensuite • puis • alors	A	trūka „tajā laikā” = alors; meklet.py (alors = then, at that time)
 a1:132	ton • votre	A	your = arī daudzskaitlis un pieklājības forma; DUBL, meklet.py
 a1:134	le • la • les (article défini)	P	angļu artikulam nav dzimtes; W, meklet.py
+a1:139	ce • cette	2S	vārdšķira: „celui-ci” ir vietniekvārds (this one), te noteicējs pirms lietvārda; tāpat labots a1:300; meklet.py (celui-ci = pron)
 a1:149	tu • vous	A	you = arī daudzskaitlis un pieklājības forma; DUBL, meklet.py
 a1:154	un • une (article indéfini)	P	„un” viens pats = skaitlis (a1:156); W
 a1:163	petit pois	P	dārzenis = petit pois; „pois” arī punktiņš; meklet.py
 a1:167	il • elle • ça	A	it par lietu = il vai elle; meklet.py --no en it
 a1:169	quelque chose	N	„un peu” no vācu etwas
 a1:198	femme	N	„épouse” = wife (a1:727)
+a1:199	libre	2S	„gratuit” = bez maksas, bet domātā nozīme ir „nav ierobežots, pieejams” (LV brīvs); meklet.py (gratuit = free of charge)
 a1:203	amical • gentil	R	trūka friendly = amical; meklet.py
+a1:205	tôt • précoce	2S	early te ir īpašības vārds, „tôt” ir tikai apstākļa vārds; sal. a1:569 „tard • tardif”; meklet.py (précoce = adj, early)
+a1:207	petit déjeuner	2S	pamatforma ir bez defises; „petit-déjeuner” ir tikai rakstības variants, un a1:208 ir „petit déjeuner”; meklet.py
 a1:219	entier • tout à fait • assez	A	quite = arī diezgan; meklet.py --no en quite
 a1:225	aimer bien	P	plaire ir vācu gefallen uzbūve (patīk kādam); like (to enjoy) = (bien) aimer; W, meklet.py
 a1:243	tout de suite • le même	P	„égal” = vienlīdzīgs, vienalga (vācu gleich); the same = le même; DUBL, meklet.py
@@ -74,6 +78,8 @@ a2:38	respecté	P	respectable = cienījams, kārtīgs; respected = respecté; me
 a2:44	remorque • partisan	N	„pendentif” (kulons) no vācu Anhänger
 a2:45	allumer un feu	P	trūka „fire”; „allumer” arī = ieslēgt; meklet.py
 a2:49	habiller • s'habiller	A	dress = arī ģērbties; W
+a2:50	cliquer sur	2S	click on = cliquer sur; bez „sur” trūkst „on”; meklet.py --no en click („(sur) cliquer”)
+a2:53	occasion • raison	2S	occasion = gadījums, notikums; „raison” (iemesls) pirmajā vietā nāk no vācu Anlass; meklet.py --no en occasion (occasion)
 a2:55	attacher • fixer	P	poser, appliquer = uzlikt; attach = piestiprināt; DUBL, meklet.py
 a2:57	s'inscrire	P	sign up = pieteikties pašam; „déclarer” no vācu anmelden; meklet.py --no en sign up
 a2:62	adapter • ajuster	A	galvenais vārds ir adapter; meklet.py
@@ -83,6 +89,7 @@ a2:71	présent (≠ absent)	P	vienāds ar b1:1024 (tagadne), nozīme cita
 a2:73	nombre (quantité)	P	vienāds ar a2:1753 (skaitlis), nozīme cita
 a2:89	sage • bien élevé	P	obéissant = obedient (a2:285); meklet.py (sage = well-behaved)
 a2:93	Cendrillon	F	īpašvārds ar lielo burtu; meklet.py
+a2:106	structure • création	2S	a structure (kā kaut kas uzbūvēts) = structure; „construction” = būvēšana, būve; meklet.py --no en structure
 a2:108	imposer	N	„s'imposer” = uzbāzties, izcelties, no vācu sich aufdrängen
 a2:112	interpréter	P	comprendre = saprast (a1:621); DUBL, meklet.py
 a2:113	inviter à • exhorter à	P!	„inviter” viens pats = ielūgt; te mudināt kaut ko darīt; meklet.py (exhorter = to urge), izteiciena call on vārdnīcā nav
@@ -94,6 +101,7 @@ a2:136	bouleverser • inquiéter	P	énerver = kaitināt; upset = satraukt, apb�
 a2:137	excitation • agitation	P	énervement = nervozitāte, aizkaitinājums; meklet.py --no en excitement
 a2:139	appeler • ouvrir (des données)	N	„inviter” no vācu aufrufen; ouvrir bez piebildes = atvērt (a1:460)
 a2:151	élever	N	„taquiner” no vācu aufziehen
+a2:167	pièce d'identité • carte d'identité	2S	„carte” viens pats = jebkura karte; ID card = carte d'identité; meklet.py (carte d'identité = ID card)
 a2:171	trajet en voiture	P	balade = izpriecas brauciens; te jebkurš brauciens; meklet.py (trajet = ride, run)
 a2:173	distributeur automatique	N	„machine” ir jebkura mašīna; meklet.py
 a2:177	accident de voiture	P	„accident” viens pats = jebkurš nelaimes gadījums; W: motor accident
@@ -195,6 +203,7 @@ a2:1016	encore une fois • de nouveau	P	encore ir arī „vēl”; Vikiv. once 
 a2:1035	poêle (de chauffage)	P	four = cepeškrāsns; Vikiv. stove (heater) = poêle; a2:1071 panna
 a2:1043	ordonné • bien rangé • soigné	A	soigné = kopts, trūka „sakārtots”; Vikiv. tidy = ordonné, rangé
 a2:1047	est	F	debespuses kā nord, sud ar mazo burtu
+a2:1051	emballage	2S	paquet = paciņa (a2:1049), pati saiņotā lieta; packaging = emballage; Vikiv. emballage = packaging, paquet šādas nozīmes nav
 a2:1056	place de parking • parking	R	trūka car park; Vikiv. parking lot = parking
 a2:1079	devoir • obligation	A	trūka galvenā duty = devoir; Vikiv.
 a2:1091	plaque • dalle	R	akmens plāksne slab = dalle; Vikiv.
@@ -294,6 +303,7 @@ b1:96	veine • vaisseau sanguin	R	trūka blood vessel; en→fr vaisseau sanguin
 b1:106	service des urgences • service de consultations externes	R!	ambulance franciski = ātrās palīdzības auto; „consultation externe” vārdnīcā nav
 b1:116	relier • lier	P	renouer, faire suite à = vācu anknüpfen; en→fr link: relier
 b1:117	élan	N	tentative = mēģinājums, run-up to nenozīmē; FR: élan = run up
+b1:122	ci-joint • en annexe	2S	vēstulei vai e-pastam pievienots = ci-joint; annexe ir pielikums; FR: ci-joint adj = enclosed, attached
 b1:141	noter	N	écrire à = rakstīt kādam (vācu anschreiben)
 b1:144	considérable • notable	P	remarquable = izcils; en→fr considerable: considérable
 b1:151	choquant • offensant • indécent	A	trūka galvenās nozīmes „aizvainojošs”; en→fr offensive: offensant
@@ -340,6 +350,7 @@ b1:479	ticket de caisse	N	bon = kupons, talons
 b1:500	en feu • en flammes	P	brûlant = ļoti karsts; en→fr on fire: en feu
 b1:502	combustible • carburant	A	trūka „degviela”; en→fr fuel: abi; LV saskaņots
 b1:514	puits	N	fontaine = strūklaka
+b1:532	seins • poitrine	2S	angļu vārds ir daudzskaitlis (krūtis); poitrine ir arī krūškurvis; FR: sein = breast
 b1:535	dessin humoristique • caricature	P!	cartoon nav tikai karikatūra par kādu personu; „dessin humoristique” vārdnīcā nav
 b1:570	mettre la table • dresser la table	P	couvrir = apsegt; en→fr set the table: abi
 b1:574	manifestation • démonstration	A	trūka „ielas protests”; en→fr demonstration: manifestation
@@ -400,6 +411,7 @@ b1:956	front (militaire)	N	façade = ēkas priekšpuse, te frontes līnija; fron
 b1:959	opportun • en temps utile	P	précoce = pāragrs; en→fr timely: opportun
 b1:962	direction	N	visite guidée = ekskursija (vācu Führung)
 b1:973	cadeau • don • talent	A	trūka parastākā „dāvana”; en→fr gift: visi trīs
+b1:978	toute la journée	2S	à plein temps = pilnas slodzes (vācu ganztägig), all-day to nenozīmē; FR: à temps plein / à plein temps = full-time; en: all-day = lasting throughout the whole day
 b1:982	horticulture	P	jardinage = dārza darbi vaļaspriekam; en→fr horticulture
 b1:1001	frais • redevance	P	taxe = nodoklis; frais = maksa par pakalpojumu; LV saskaņots
 b1:1002	lié • relié	R	trūka „iesiets”; FR: relier = to bind (as a book)
@@ -444,6 +456,7 @@ b1:1262	à cet effet	N	en outre = turklāt, neder; esošā glosa
 b1:1268	gêner • entraver	P	empêcher = nepieļaut, par stipru; meklet FR --no en hamper
 b1:1271	regarder à l'intérieur • jeter un coup d'œil à l'intérieur	P!	trūka „iekšā”; vārdkopa nav vārdnīcā
 b1:1301	bûche • rondin	A	arī baļķis; meklet FR (rondin = log)
+b1:1320	tour de hanches	2S	parasti daudzskaitlī (mērs ap abiem gurniem); vārdkopa nav vārdnīcā
 b1:1324	coque • cosse • douille	P	étui = maciņš; trūka vispārīgā čaula; meklet FR
 b1:1339	de son côté • de leur côté	R	jāsedz arī „for their part”; meklet FR
 b1:1368	pays d'origine • patrie	P!	intérieur du pays = iekšzeme; patrie apstiprināts (home country), pays d'origine nav vārdnīcā
@@ -491,6 +504,7 @@ b1:1653	radiateur (de voiture)	P	jāatšķir no b1:1238 (telpu radiators); esoš
 b1:1660	nouvelles • informations	P	news = ziņas, daudzskaitlis; meklet FR
 b1:1674	accoupler • atteler	N	embrayer = ieslēgt sajūgu, neder; esošā glosa
 b1:1688	douillet • confortable	P	câlin = pieglaudīgs (cilvēks); meklet FR --no en snug
+b1:1701	cale • soute	2S	„espace de chargement” = kravas vieta vispār (arī autobusā, bagāžniekā); kuģa kravas telpa = cale; meklet FR (cale = hold of a ship); soute (lidmašīnā) vārdnīcā bez šīs nozīmes apstiprinājuma
 b1:1710	châtaigne • marron	A	arī zirgkastanis; meklet FR
 b1:1722	il y a longtemps	N	depuis longtemps = jau sen (joprojām); esošā glosa
 b1:1740	saucisse de foie	P!	pâté de foie = aknu pastēte; vārdkopa nav vārdnīcā
@@ -523,6 +537,7 @@ b1:1937	tache de naissance	N	grain de beauté = mole; meklet FR
 b1:1962	sucreries • friandises	F	kopvārds, franciski daudzskaitlis; meklet FR
 b1:1965	frais supplémentaires • frais annexes	P!	charges = komunālie maksājumi; vārdkopa nav vārdnīcā
 b1:1971	avoir tendance à • tendre à	P	pencher = sasvērties; meklet FR (tend)
+b1:1990	pôle Nord	2D	rakstība: ģeogrāfiskais pols ar lielo N; „pôle nord” = magnēta pols; meklet FR
 b1:1998	sobre	N	à jeun = tukšā dūšā, neder; meklet FR
 b1:2015	évident • manifeste	F	bija apstākļa vārdi, vajag īpašības vārdu; meklet FR
 b1:2020	perte de connaissance • inconscience	P	impuissance = bezspēcība; meklet FR
@@ -549,8 +564,10 @@ b1:2175	procès-verbal • compte rendu	P	protocole = etiķete, noteikumi (viltu
 b1:2176	pourcentage	N	taux = likme; esošā glosa
 b1:2189	fumée (épaisse)	P	jāatšķir no a2:1127 (dūmi vispār); esošā glosa ar precizējumu
 b1:2199	fouet	N	batteur = elektriskais mikseris; meklet FR --no en whisk
+b1:2207	radioamateur	2S	parastā rakstība kopā; meklet FR (radioamateur ir, radio-amateur nav)
 b1:2222	faire une pause	P	se reposer = atpūsties; meklet FR --no en break
 b1:2231	dévaliser • voler • dérober	R	rob = aplaupīt; meklet FR, DUBL
+b1:2232	compartiment fumeurs	2S	parasti daudzskaitlī (nodalījums smēķētājiem); vārdkopa nav vārdnīcā
 b1:2233	fumer (des aliments)	P	jāatšķir no a1:490 (smēķēt); esošā glosa ar precizējumu
 b1:2234	débarrasser • libérer • évacuer	R	clear = novākt; ranger = sakārtot; meklet FR
 b1:2248	expression idiomatique	P!	expression viens pats = izteiciens vispār; vārdkopa nav vārdnīcā
@@ -649,6 +666,7 @@ b1:2768	bourrer • farcir	N	repriser = lāpīt; nozīme pēc rindas
 b1:2770	perturbation • dérangement	P	trouble neskaidrs; bibl. FR
 b1:2771	coup • poussée	R	trūka „push”; bibl. FR
 b1:2777	rayon • faisceau	N	jet = strūkla; nozīme pēc rindas
+b1:2780	serré • robuste	2S	„fitting closely” = serré (tendu = nostiepts), „sturdy” = robuste (ferme = stingrs); bibl. FR: serré = tight (fitting close), robuste = sturdy
 b1:2783	arbuste • buisson	P	shrub = arbuste; bibl. FR
 b1:2787	rayer • barrer	N	peindre, étaler ir vācu streichen; bibl. FR
 b1:2794	éparpiller • répandre	P	saupoudrer = apkaisīt; bibl. FR
@@ -707,6 +725,7 @@ b1:3103	s'assurer • souscrire une assurance	R!	abas nozīmes skaidri; „sousc
 b1:3104	approvisionner • fournir	P	prendre soin de neder; bibl. FR
 b1:3121	représenter	N	remplacer = aizvietot; nozīme pēc rindas
 b1:3126	membre de la famille • parent	P	„parent” vispirms = tēvs vai māte; bibl. FR
+b1:3135	multiple • de nombreuses fois	2S	„many times” = daudzkārt; souvent = often (bieži); nozīme pēc rindas, izteiciens bibliotēkā nav pārbaudīts
 b1:3150	disponible • existant	R	trūka „existing”; bibl. FR
 b1:3153	provisoire • temporaire	P	bibl. FR: provisional = provisoire
 b1:3158	souffler (une réponse)	P	„souffler” vienam pašam = pūst; nozīme pēc rindas
@@ -753,6 +772,7 @@ b1:3374	organisme public • administration	P!	valsts iestāde; „organisme pub
 b1:3384	s'adresser à • aborder	P	bibl. FR: address = s'adresser à
 b1:3385	droit • revendication	P	prasība un tiesības; bibl. FR
 b1:3392	se réveiller • réveiller	A	trūka pārejošā nozīme; bibl. FR
+b1:3395	séparément • à distance l'un de l'autre	2S	apart ir apstākļa vārds, „séparés” ir divdabis daudzskaitlī; nozīme pēc rindas, bibliotēkā nav apstiprināts
 b1:3407	à l'extérieur	P	dehors = ārā; bibl. FR
 b1:3411	faire une demande de • solliciter	P	demander = lūgt, jautāt; bibl. FR
 b1:3423	soignant • aidant	P	accompagnateur = pavadonis; bibl. FR
@@ -761,6 +781,7 @@ b1:3459	se débarrasser de • éliminer	P	bibl. FR
 b1:3461	détente • relaxation	P	repos = rest; bibl. FR
 b1:3463	être enrhumé	F	darbības vārds; nozīme pēc rindas
 b1:3464	expérience (vécue)	P	piedzīvojums, atšķirt no b1:1; bibl. FR: vécu
+b1:3472	être fixé • être décidé	2S	„be decided”: être certain = būt drošam, pārliecinātam (nāk no vācu feststehen); nozīme pēc rindas, bibliotēkā nav apstiprināts
 b1:3489	distributeur automatique de billets	P	bez „de billets” arī preču automāts; nozīme pēc rindas
 b1:3490	exactement de la même façon	P	tout aussi = tikpat; bibl. FR
 b1:3500	graphismes	P	graphique = diagramma; bibl. FR
@@ -889,12 +910,14 @@ b2:467	étudier à fond	N	travailler sans relâche, pétrir neder
 b2:468	minutieusement • complètement	P	absolument, tout à fait = katrā ziņā, gluži; meklet minutieusement, en thoroughly
 b2:470	griller (ampoule) • s'éteindre	N	fuguer = aizbēgt, neder; griller bez precizējuma = grilēt
 b2:478	traverser en courant • parcourir	P	traverser = šķērsot (b2:481)
+b2:490	avoir soif • être assoiffé de	2S	„thirst for” prasa papildinātāju (alkt pēc kā); bez „de” abi varianti nozīmē tikai „būt izslāpušam”; meklet assoiffé = very thirsty
 b2:502	conjugal • matrimonial	N	légitime = likumīgs (bērns), neder
 b2:504	cérémonie de mariage • mariage	P	„mariage” viens pats arī = laulība; meklet cérémonie, en wedding
 b2:506	fonction honorifique	N	bénévolat = brīvprātīgais darbs
 b2:507	bénévole • non rémunéré	N	honorifique = goda (amats), ne bezatlīdzības; meklet rémunérer
 b2:517	gland (de chêne)	X	„gland” viens pats arī ķermeņa daļa un rupjš vārds; meklet gland
 b2:524	de ses propres mains	P	„de sa propre main” galvenokārt par rakstīšanu; en personne = personīgi
+b2:530	lettre exprès	2S	„lettre urgente” = steidzama vēstule vispār; pasta termins ir „exprès” (nelokāms); meklet exprès = express (post), special delivery
 b2:536	subir des pertes	N	perdre = pazaudēt, zaudēt, par plašu
 b2:537	entrer de force • pénétrer de force	P	trūkst „ar varu”, s'infiltrer neder; meklet de force
 b2:538	insistant • persuasif	P	persistant = ilgstošs; meklet insistant = insistent
@@ -922,6 +945,7 @@ b2:622	être omis • sortir de l'esprit	P	être supprimé = tikt atceltam, tomb
 b2:625	allumer • enflammer	P	s'enflammer nav pārejošs; meklet enflammer
 b2:632	affaiblir	N	réfuter, infirmer = atspēkot, neder
 b2:638	retirer • déduire	N	prendre = ņemt, par plašu
+b2:659	époque • ère	2S	trūkst tiešākā vārda; „ère” = era; meklet époque = epoch, ère = era
 b2:663	droits successoraux	P!	droits de succession = mantojuma nodoklis; meklet successoral
 b2:668	satellite artificiel	P	„de la Terre” lieks
 b2:669	satellite naturel	P	bija „Zemes pavadonis”; meklet naturel
@@ -933,6 +957,7 @@ b2:691	déterminer • découvrir	N	enquêter = izmeklēt, nav pārejošs
 b2:695	ouverture • inauguration	N	annonce = paziņojums, neder
 b2:705	battre à mort	P	assommer = apdullināt, tuer = nogalināt; meklet battre, à mort
 b2:709	discerner • distinguer	P	déduire = secināt; meklet discerner, distinguer
+b2:719	soupeser • considérer	2S	„envisager” = apsvērt iespēju, plānot, nevis rūpīgi izsvērt; meklet soupeser = to weigh up (options etc.), envisager = to envisage, contemplate
 b2:721	montrer • rendre	N	prouver = pierādīt, neder
 b2:727	rendre furieux • exaspérer	P	irriter = kaitināt, par vāju; meklet furieux, exaspérer
 b2:738	plante exotique • animal exotique	N	NOZĪME: augs vai dzīvnieks, ne cilvēks
@@ -1038,6 +1063,7 @@ b2:1297	spectacle du matin	P	matinée = rīts, bet teātrī pēcpusdienas izrād
 b2:1302	augmenter • accroître	P	multiplier = reizināt, pavairot; Vikivārdnīca (augment)
 b2:1305	date limite d'inscription	P	termiņa beigas, nevis laikposms; déclaration lieks; Vikivārdnīca (deadline)
 b2:1309	gaine • corsage	P	girdle = gaine, nevis korsete; Vikivārdnīca (girdle, bodice)
+b2:1313	acarien de la poussière	2S	acarien viens pats = jebkura ērcīte, tā pati glosa kā b2:1312 (mite); trūkst „putekļu”; Vikivārdnīca (acarien: mite), vārdkopa vārdnīcā nav pārbaudīta
 b2:1319	moindre	P	moins = apstākļa vārds; plus petit = mazāks izmērā; rakstībā ir (moindre, no petit)
 b2:1322	ignorer • ne pas tenir compte de	N	enfreindre = pārkāpt; Vikivārdnīca (disregard; tenir compte)
 b2:1332	collaborer	N	participer = piedalīties; Vikivārdnīca (collaborate)
@@ -1091,6 +1117,7 @@ b2:1610	essaim • banc (de poissons)	P	trūka shoal; idole = elks (vācu Schwar
 b2:1611	s'enthousiasmer • s'extasier	N	rêver = sapņot, essaimer = spietot; Vikivārdnīca (rave)
 b2:1629	estime de soi	P	confiance en soi = pašpārliecība; Vikivārdnīca (self-esteem)
 b2:1635	sénat	N	conseil scientifique = zinātniskā padome
+b2:1640	foyer d'épidémie	2S	centre = perēklis, foyer; source = avots, izcelsme; Vikivārdnīca (foyer: source, centre, seat), vārdkopa nav pārbaudīta
 b2:1659	devoir de prise en charge	N	obligation d'entretien = uzturēšanas pienākums (nauda)
 b2:1663	division • scission	N	fission = kodola dalīšanās; Vikivārdnīca
 b2:1667	domaine • sphère (d'activité)	P	darbības joma, nevis lode vai zona; Vikivārdnīca (sphère: area)
@@ -1100,6 +1127,7 @@ b2:1699	recettes fiscales	N	deniers publics = valsts nauda vispār
 b2:1702	trafic aux heures de pointe	P	heure de pointe = pati stunda, nevis satiksme; Vikivārdnīca (rush hour)
 b2:1704	s'échouer	N	faire naufrage = ciest kuģa bojāeju; Vikivārdnīca (run aground)
 b2:1712	vagabond • clochard	P	klaidonis; Vikivārdnīca (vagrant)
+b2:1748	sincère • franc	2S	candide un ingénu galvenokārt = naivs, lētticīgs, bet open-hearted = sirsnīgs, atklāts; Vikivārdnīca (candide: naive; ingénu: ingenuous; sincère)
 b2:1761	écraser • renverser	N	badigeonner = apsmērēt, krāsot; Vikivārdnīca (renverser: run over)
 b2:1765	transférer • déclarer coupable	P	confondre = sajaukt, atmaskot; Vikivārdnīca (déclarer, coupable)
 b2:1771	faire suivre • transmettre	P	pārsūtīt tālāk, nevis tikai nosūtīt; Vikivārdnīca (forward)
@@ -1109,6 +1137,7 @@ b2:1791	tourner autour de • graviter autour de	N	encercler = ielenkt
 b2:1796	paraphraser • réécrire	P	décrire = aprakstīt; Vikivārdnīca (paraphrase, rewrite)
 b2:1797	reconvertir • se reconvertir	A	arī pašam mācīties; recycler viens pats = pārstrādāt atkritumus; Vikivārdnīca (retrain)
 b2:1805	inapproprié • déplacé	P	hors de propos = ne par tēmu; Vikivārdnīca (inappropriate)
+b2:1808	impitoyable • sans cœur	2S	cruel = cietsirdīgs (cruel), pitiless = bez žēlastības; Vikivārdnīca (impitoyable: pitiless)
 b2:1825	bêtise • sottise	N	trouble à l'ordre public = juridisks pārkāpums
 b2:1827	impair	N	tordu, pas droit = līks
 b2:1836	coucher du soleil • déclin • chute	R	trūka „saulriets”; Vikivārdnīca (coucher de soleil, downfall: chute)
@@ -1145,6 +1174,7 @@ b2:1995	avant la date prévue • avant terme	N!	anticipé = īpašības vārds;
 b2:2001	délibéré • intentionnel	F	délibérément = apstākļa vārds; Vikivārdnīca (intentional)
 b2:2004	directoire • conseil d'administration	N	directeur = persona; Vikivārdnīca (board of directors)
 b2:2006	interpréter • réciter	N	exposer = izklāstīt, izstādīt
+b2:2026	remblai • talus	2S	rempart = aizsargmūris, nocietinājuma valnis (rampart), nevis parasts uzbērums; Vikivārdnīca (remblai, talus: embankment)
 b2:2027	inconstant • indécis	P	vacillant = ļodzīgs, mirgojošs; Vikivārdnīca (fickle, indecisive)
 b2:2028	se balancer • osciller • vaciller	P	chanceler = grīļoties; Vikivārdnīca (sway, swing)
 b2:2029	point de retrait (des marchandises)	P!	vieta, nevis darbība; vārdkopas vārdnīcā nav
@@ -1240,6 +1270,7 @@ b2:2706	apporter ici • amener ici	A	amener = atvest (cilvēku), priekšmetu ap
 b2:2711	résister à • supporter	P	surmonter = pārvarēt; bibl. résister = withstand
 b2:2714	avion à réaction • jet	P	jet franciski ir arī strūkla; bibl. avion à réaction = jet plane, jet
 b2:2723	massif • plein	R	solid = bez dobumiem; bibl. massif = large, massive; plein = lacking holes or hollows
+b2:2742	Yankee	2S	cilvēka nosaukums (lietvārds) franciski ar lielo burtu, kā Japonais, Arabe, Italien; bibl. mazais burts dots īpašības vārdam
 b2:2743	y emmener • y apporter	P	trūka „turp” un nešanas; bibl. emmener, apporter = to take
 b2:2744	chérir	P	nourrir = barot; bibl. chérir = cherish
 b2:2745	localiser • repérer	P	retrouver = atkal atrast; bibl. localiser = locate, repérer = to spot
@@ -1261,6 +1292,7 @@ b2:2846	chauffeur particulier	P!	chauffeur franciski = jebkurš šoferis; bibl. 
 b2:2857	arriver à (quelqu'un)	P	arriver vien = ierasties; bibl. arriver = survenir, notikt
 c1:3	contesté • controversé	R!	trūka disputed; bibl. controversé = controversial, contesté tikai rakstībā
 c1:4	déclaration officielle	N	prise de position = viedoklis (vācu Stellungnahme)
+c1:9	société anonyme	2S	(ŠAUBA) bibl. société anonyme = public limited company, corporation; société par actions = joint-stock company (plašāks jēdziens)
 c1:14	de tous côtés • de toutes parts	N	à tous = visiem (vācu sveiciens allerseits); bibl. de toutes parts = from all sides
 c1:15	ailleurs	N	autrement = citādi, elsewhere tā nav
 c1:19	déviation • aberration	P	variété = paveids; bibl. déviation = deviation, aberration = aberration
@@ -1336,7 +1368,9 @@ c1:558	supplément • majoration	P	prime = prēmija; bibl. majoration = surchar
 c1:561	insinuer • sous-entendre	P	imputer = piedēvēt (vācu unterstellen); bibl. insinuer = insinuate
 c1:568	neige fondue (au sol) • gadoue	N	boue = dubļi; bibl. neige fondue = slush (on the ground), gadoue = slush
 c2:0	impartialité	P	objectivité, neutralité ir citi vārdi; bibl. impartialité = impartiality
+c2:18	cotisation	2S	parastais vārds biedru maksai, kā c2:154 cotisation syndicale; „frais d'adhésion” drīzāk iestāšanās maksa; bibl. cotisation = subscription, dues
 c2:32	fiche de paie	N	calcul du salaire = algas aprēķins (process)
+c2:38	chèque cadeau • carte cadeau	2D	trūka „gift voucher”; bibl. chèque cadeau = gift certificate, voucher; carte cadeau = gift card
 c2:42	instrument à cordes	P	string instrument = visi stīgu instrumenti, ne tikai lociņa; bibl. = string instrument
 c2:44	service de secours en cas de catastrophe	P	trūka „palīdzības”; bibl. service de secours = emergency service
 c2:61	évident • qui va de soi	F	bien entendu ir apstākļa vārds; bibl. qui va de soi = self-explanatory
@@ -1344,9 +1378,12 @@ c2:91	photojournaliste	P	correspondant photo ir šaurāks; bibl. photojournalist
 c2:103	barrer • contrecarrer (un plan)	N	traverser = šķērsot; bibl. barrer = cross out, contrecarrer = foil
 c2:115	snack-bar • buffet	P	buffet ir arī bufete (mēbele) un zviedru galds; bibl. snack-bar = snack bar
 c2:117	réalisation • réussite	P	conquête = iekarojums, acquis = ieguvums; bibl. réalisation = accomplishment, réussite = success
+c2:123	leader naturel • meneur	2S	„personnalité dirigeante” ir kalks no Führerpersönlichkeit, drīzāk „vadošs darbinieks”; bibl. leader, meneur = leader, salikuma nav
 c2:126	mauvaise mémoire	N	trouble de la mémoire = atmiņas traucējumi (c2:127)
 c2:138	révision complète • remise en état	P!	révision vien = arī pārskatīšana, tehniskā apskate; bibl. révision = overhaul, remise en état nav
 c2:173	productivité • capacité	N	capacité de travail = darbaspējas (vācu Leistungsfähigkeit)
+c2:181	second emploi • activité secondaire	2S	jāsedz abi vārdi; „travail secondaire” neskaidrs (arī „mazsvarīgs darbs”); bibl. activité secondaire = side hustle, „second emploi” bibl. nav
 c2:187	jeu-concours	P!	concours ir arī iestājkonkurss; bibl. tikai rakstībā
 c2:191	plainte écrite	P	trūka „rakstiska”
 c2:203	armistice	P	trêve = īslaicīgs pamiers (truce); bibl. armistice = armistice
+c2:206	comme base	2D	„à la base” sarunvalodā = sākotnēji, pēc būtības (bibl. originally, basically), nevis „par pamatu”; salikuma „comme base” bibl. nav
