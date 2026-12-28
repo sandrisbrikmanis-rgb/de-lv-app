@@ -802,7 +802,7 @@ a2:52	A2	Ankunft	an arrival	prihod	DE
 a2:53	A2	Anlass	an occasion	povod • priložnost	DE
 a2:54	A2	anlässlich	on the occasion of	ob priložnosti	DE
 a2:55	A2	anlegen	attach	pritrditi • pripeti	LAB
-a2:56	A2	Anleitung	instructions	navodilo	DE
+a2:56	A2	Anleitung	instructions	navodila	LAB
 a2:57	A2	anmelden	sign up	prijaviti se	LAB
 a2:58	A2	Anmeldung	an application • a registration	prijava	DE
 a2:60	A2	anordnen	order • arrange	odrediti • urediti	DE
@@ -1288,7 +1288,7 @@ a2:564	A2	Gefahr	a danger	nevarnost	DE
 a2:565	A2	gefährlich	dangerous	nevaren • tvegan	DE
 a2:566	A2	Gefängnis	a prison	zapor	DE
 a2:567	A2	Gefühl	a feeling	občutek • čustvo	DE
-a2:568	A2	Gegend	an area • a neighbourhood	pokrajina • okolica	DE
+a2:568	A2	Gegend	an area • a neighbourhood	območje • soseska	LAB
 a2:569	A2	Gegenstand	an object • a subject	predmet • tema	DE
 a2:570	A2	gegenüber	opposite	nasproti	LAB
 a2:571	A2	Geheimnis	a secret	skrivnost	DE
@@ -1322,7 +1322,7 @@ a2:600	A2	graben	dig	kopati	DE
 a2:601	A2	gratis	free of charge	brezplačno • zastonj	DE
 a2:602	A2	gratulieren	congratulate	čestitati	DE
 a2:603	A2	Grenze	a border	meja	DE
-a2:604	A2	Grießbrei	a semolina pudding	zdrobova kaša	DE
+a2:604	A2	Grießbrei	a semolina pudding	mlečni zdrob	LAB
 a2:605	A2	Grill	a barbecue • a grill	žar	DE
 a2:606	A2	Grund	a reason	razlog	DE
 a2:607	A2	Grundschule	a primary school	osnovna šola	DE
@@ -1485,7 +1485,7 @@ a2:778	A2	Kauf	a purchase	nakup	DE
 a2:779	A2	Käufer	a buyer	kupec	DE
 a2:780	A2	Kaufhaus	a department store	blagovnica	DE
 a2:781	A2	Kaugummi	chewing gum	žvečilni gumi	DE
-a2:782	A2	kaum	hardly • barely	komaj • skoraj nič	DE
+a2:782	A2	kaum	hardly • barely	komaj • komajda	LAB
 a2:783	A2	Kefir	kefir	kefir	DE
 a2:784	A2	keinesfalls	under no circumstances	nikakor • v nobenem primeru	DE
 a2:785	A2	Keller	a cellar	klet	DE
@@ -2965,7 +2965,7 @@ b1:665	B1	eindeutig	unambiguous	nedvoumen • jasen	DE
 b1:666	B1	Eindruck	an impression	vtis	DE
 b1:667	B1	einerlei	all the same	vseeno	DE
 b1:668	B1	einerseits	on the one hand	po eni strani	DE
-b1:669	B1	Einfahrt	a driveway	uvoz	DE
+b1:669	B1	Einfahrt	a driveway	dovoz	LAB
 b1:670	B1	einfallen	occur to	domisliti se • priti na misel	DE
 b1:671	B1	einfarbig	plain	enobarven	DE
 b1:672	B1	Einfluss	an influence	vpliv	DE
@@ -3108,7 +3108,7 @@ b1:835	B1	erzeugen	generate	proizvajati • ustvarjati	DE
 b1:838	B1	Erziehung	upbringing	vzgoja	DE
 b1:839	B1	etliche	quite a few	precej • kar nekaj	LAB
 b1:840	B1	euretwegen	because of you	zaradi vas	DE
-b1:841	B1	eventuell	possibly	morebiten • morda	DE
+b1:841	B1	eventuell	possibly	morda • morebiti	LAB
 b1:842	B1	ewig	eternal	večen	DE
 b1:845	B1	existieren	exist	obstajati	DE
 b1:846	B1	Experte	an expert	strokovnjak	DE
@@ -3201,7 +3201,7 @@ b1:940	B1	fortsetzen	continue	nadaljevati	DE
 b1:941	B1	Frauenarzt	a gynaecologist	ginekolog	DE
 b1:942	B1	Frauenmannschaft	a women's team	ženska ekipa	DE
 b1:943	B1	frech	cheeky • insolent	predrzen • nesramen	DE
-b1:944	B1	Freie	open air	narava • na prostem	DE
+b1:944	B1	Freie	open air	prosto (na prostem)	LAB
 b1:945	B1	Freikarte	a free ticket	brezplačna vstopnica	DE
 b1:946	B1	freilassen	release	izpustiti	DE
 b1:947	B1	freiwillig	voluntary	prostovoljen	DE
@@ -3271,7 +3271,7 @@ b1:1017	B1	Geflügel	poultry	perutnina	DE
 b1:1018	B1	Geflüster	whispering	šepetanje	DE
 b1:1019	B1	Gefrierfach	a freezer compartment	zamrzovalnik (v hladilniku)	LAB
 b1:1020	B1	gefühllos	insensitive	brezčuten • neobčutljiv	DE
-b1:1021	B1	gefüllt	filled • stuffed	polnjen	DE
+b1:1021	B1	gefüllt	filled • stuffed	napolnjen • polnjen	LAB
 b1:1022	B1	gegenseitig	mutual	vzajemen • medsebojen	DE
 b1:1023	B1	Gegenteil	an opposite	nasprotje	DE
 b1:1024	B1	Gegenwart	present	sedanjost	DE
@@ -3384,7 +3384,7 @@ b1:1144	B1	Griff	a handle	ročaj • držaj	LAB
 b1:1145	B1	griffbereit	at hand	pri roki	DE
 b1:1146	B1	Grillkohle	charcoal	oglje	LAB
 b1:1147	B1	Grillrost	a grill	rešetka za žar	DE
-b1:1148	B1	Grillspieß	a skewer	raženj	DE
+b1:1148	B1	Grillspieß	a skewer	nabodalo	LAB
 b1:1149	B1	Grille	a cricket	muren	DE
 b1:1150	B1	grob	coarse • rude	grob • nesramen	DE
 b1:1151	B1	großartig	superb	izvrsten • čudovit	DE
@@ -3689,7 +3689,7 @@ b1:1485	B1	Kegel	a cone	stožec	LAB
 b1:1486	B1	kegeln	go bowling	igrati bowling	LAB
 b1:1487	B1	Kehle	a throat	grlo	DE
 b1:1489	B1	Kehricht	sweepings	smeti	DE
-b1:1490	B1	Kehrseite	the other side	druga stran • senčna stran	DE
+b1:1490	B1	Kehrseite	the other side	druga stran • nasprotna stran	LAB
 b1:1491	B1	Keil	a wedge	klin • zagozda	DE
 b1:1492	B1	Keim	a germ • a sprout	kalček • kal	DE
 b1:1493	B1	Kelch	a goblet • a chalice	kelih • čaša	DE
@@ -3700,7 +3700,7 @@ b1:1498	B1	Kessel	a cauldron • a boiler	kotel	DE
 b1:1499	B1	Kette	a chain	veriga	DE
 b1:1500	B1	Kettenglied	a link	člen verige	DE
 b1:1501	B1	keuchen	pant	sopihati • hropeti	DE
-b1:1502	B1	keusch	chaste	čist • nedolžen	DE
+b1:1502	B1	keusch	chaste	čist • kreposten	LAB
 b1:1503	B1	Kiefer	a jaw	čeljust	DE
 b1:1504	B1	Kieme	a gill	škrga	DE
 b1:1505	B1	Kinderkrippe	a day nursery	jasli	DE
@@ -3710,7 +3710,7 @@ b1:1508	B1	kippen	tip over	prevrniti • prevrniti se	LAB
 b1:1509	B1	kitzeln	tickle	žgečkati	DE
 b1:1510	B1	Kladde	a rough book	zvezek za osnutke	LAB
 b1:1511	B1	kläglich	pathetic	klavrn • beden	DE
-b1:1512	B1	Klammer	a staple • a clip	sponka • spojka	DE
+b1:1512	B1	Klammer	a staple • a clip	sponka	LAB
 b1:1514	B1	klanglos	toneless	brezzvočen	DE
 b1:1515	B1	klangvoll	sonorous	zveneč • zvočen	DE
 b1:1516	B1	klappen	work out	uspeti • posrečiti se	DE
@@ -3987,7 +3987,7 @@ b1:1824	B1	Makulatur	waste paper	odpadni papir	DE
 b1:1825	B1	Mal	a mark	znamenje • znak	DE
 b1:1826	B1	Malerei	painting	slikarstvo	DE
 b1:1828	B1	Mandel	an almond	mandelj	DE
-b1:1829	B1	Mangel	lack	pomanjkanje • pomanjkljivost	DE
+b1:1829	B1	Mangel	lack	pomanjkanje	LAB
 b1:1830	B1	mangeln	lack	primanjkovati	DE
 b1:1831	B1	Marathonlauf	a marathon	maratonski tek	DE
 b1:1832	B1	Marinade	a marinade	marinada	DE
@@ -4019,12 +4019,12 @@ b1:1858	B1	mehrfach	repeated	večkraten	DE
 b1:1859	B1	Mehrheit	a majority	večina	DE
 b1:1860	B1	meinetwegen	as far as I'm concerned • for my sake	zaradi mene • kar se mene tiče	DE
 b1:1861	B1	meistern	cope with • master	obvladati	DE
-b1:1862	B1	Meldung	a notice	sporočilo • poročilo	DE
+b1:1862	B1	Meldung	a notice	obvestilo • sporočilo	LAB
 b1:1863	B1	melken	milk	molsti	DE
 b1:1864	B1	Melkerin	a milkmaid	molznica	DE
 b1:1865	B1	Mensa	a university canteen	študentska menza	DE
 b1:1866	B1	Menschheit	humanity	človeštvo	DE
-b1:1867	B1	menschlich	humane	človeški • človečen	DE
+b1:1867	B1	menschlich	humane	človečen • človeški	LAB
 b1:1868	B1	Merkmal	a feature	značilnost • znak	DE
 b1:1869	B1	merkwürdig	odd	čuden • nenavaden	DE
 b1:1870	B1	Messe	a trade fair	sejem	DE
@@ -4253,7 +4253,7 @@ b1:2109	B1	pikant	spicy	pikanten • pekoč	LAB
 b1:2110	B1	Pilger	a pilgrim	romar	DE
 b1:2111	B1	Pionier	a pioneer	pionir	DE
 b1:2112	B1	Pistole	a pistol	pištola	DE
-b1:2113	B1	Plage	torment	nadloga • muka	DE
+b1:2113	B1	Plage	torment	muka • trpljenje	LAB
 b1:2114	B1	Plakette	a badge	značka • plaketa	DE
 b1:2115	B1	Plane	a tarpaulin	ponjava • cerada	DE
 b1:2116	B1	Planetarium	a planetarium	planetarij	DE
@@ -4353,7 +4353,7 @@ b1:2218	B1	Rasierzeug	a shaving kit	pribor za britje	DE
 b1:2219	B1	raspeln	grate	strgati • ribati	DE
 b1:2220	B1	Rasse	a breed • a race	pasma • rasa	DE
 b1:2221	B1	Rast	rest	počitek • postanek	DE
-b1:2222	B1	rasten	take a break	počivati	DE
+b1:2222	B1	rasten	take a break	narediti premor • počivati	LAB
 b1:2223	B1	Rat	a council	svet	DE
 b1:2224	B1	Rate	an instalment	obrok	DE
 b1:2225	B1	Ratenzahlung	payment by instalments	obročno plačilo	DE
@@ -4371,7 +4371,7 @@ b1:2236	B1	Rausch	intoxication	opitost • zanos	DE
 b1:2239	B1	reagieren	react	reagirati • odzvati se	DE
 b1:2240	B1	Reaktion	a reaction	reakcija • odziv	DE
 b1:2241	B1	realisieren	implement	uresničiti • izvesti	DE
-b1:2243	B1	rechtfertigen	justify	opravičiti • upravičiti	DE
+b1:2243	B1	rechtfertigen	justify	upravičiti • opravičiti	LAB
 b1:2244	B1	rechtzeitig	in time	pravočasno	DE
 b1:2245	B1	Reck	a high bar	drog	DE
 b1:2246	B1	Redakteur	an editor	urednik	DE
@@ -4530,7 +4530,7 @@ b1:2409	B1	Schar	a flock	trop • jata	DE
 b1:2410	B1	schärfen	sharpen	brusiti • ostriti	DE
 b1:2411	B1	schattig	shady	senčen	DE
 b1:2412	B1	Schau	a show	razstava	DE
-b1:2413	B1	schaufeln	shovel	kidati • lopatati	DE
+b1:2413	B1	schaufeln	shovel	kidati • metati z lopato	LAB
 b1:2414	B1	Schaum	foam	pena	DE
 b1:2415	B1	schäumen	foam	peniti se	DE
 b1:2416	B1	Schauspiel	a play	igra • gledališka igra	DE
@@ -4562,7 +4562,7 @@ b1:2443	B1	Schlafmittel	a sleeping pill	uspavalo • uspavalno sredstvo	DE
 b1:2444	B1	schläfrig	sleepy	zaspan	DE
 b1:2445	B1	Schlafwagen	a sleeping car	spalnik • spalni vagon	DE
 b1:2446	B1	Schlag	a blow	udarec	DE
-b1:2447	B1	Schlager	a hit	popevka • uspešnica	DE
+b1:2447	B1	Schlager	a hit	uspešnica • popevka	LAB
 b1:2448	B1	Schläger	a bat	lopar • palica	DE
 b1:2449	B1	Schlamm	mud	blato	DE
 b1:2450	B1	schlank	slim	vitek	DE
@@ -4655,7 +4655,7 @@ b1:2541	B1	Schwalbe	a swallow	lastovka	DE
 b1:2542	B1	Schwan	a swan	labod	DE
 b1:2543	B1	Schwangerschaft	a pregnancy	nosečnost	DE
 b1:2544	B1	Schwangerschaftstest	a pregnancy test	nosečniški test • test nosečnosti	DE
-b1:2545	B1	schwanken	fluctuate	nihati • omahovati	DE
+b1:2545	B1	schwanken	fluctuate	nihati • spreminjati se	LAB
 b1:2546	B1	Schwanz	a tail	rep	DE
 b1:2547	B1	schwarzfahren	travel without a ticket	voziti se brez vozovnice	DE
 b1:2549	B1	schweben	hover • float	lebdeti	DE
@@ -4679,7 +4679,7 @@ b1:2568	B1	Schwung	verve • vigour	zagon • polet	DE
 b1:2569	B1	Schwur	an oath	prisega	DE
 b1:2571	B1	Seegang	swell	valovanje morja	DE
 b1:2572	B1	Seefahrt	seafaring	pomorstvo • plovba po morju	DE
-b1:2573	B1	seekrank	seasick	morsko bolan	DE
+b1:2573	B1	seekrank	seasick	ki ima morsko bolezen	LAB
 b1:2574	B1	Seele	a soul	duša	DE
 b1:2575	B1	Seemann	a seaman	mornar • pomorščak	DE
 b1:2576	B1	Segelboot	a sailing boat	jadrnica	DE
@@ -4833,7 +4833,7 @@ b1:2743	B1	Sternschnuppe	a shooting star	utrinek • zvezdni utrinek	DE
 b1:2744	B1	Sternwarte	an observatory	observatorij • zvezdarna	DE
 b1:2745	B1	stets	at all times	vedno • zmeraj	DE
 b1:2746	B1	Stewardess	a flight attendant	stevardesa • stevard	LAB
-b1:2747	B1	Stich	a stab	vbod • pik	DE
+b1:2747	B1	Stich	a stab	vbod • sunek z nožem	LAB
 b1:2748	B1	sticken	embroider	vesti	DE
 b1:2749	B1	Stiefmutter	a stepmother	mačeha	DE
 b1:2750	B1	Stiefsohn	a stepson	pastorek	DE
@@ -4912,7 +4912,7 @@ b1:2829	B1	Tadel	a reprimand	graja • ukor	DE
 b1:2830	B1	tadellos	impeccable	brezhiben	DE
 b1:2831	B1	tadeln	reprimand	grajati	DE
 b1:2832	B1	Tagesordnung	an agenda	dnevni red	DE
-b1:2833	B1	Tagung	a conference • a session	zasedanje • posvet	DE
+b1:2833	B1	Tagung	a conference • a session	konferenca • zasedanje	LAB
 b1:2834	B1	Takt	a bar	takt	DE
 b1:2835	B1	Taktik	tactics	taktika	DE
 b1:2836	B1	Talent	a talent	talent • nadarjenost	DE
@@ -5009,7 +5009,7 @@ b1:2942	B1	Überfahrt	a crossing	prečkanje (morja, reke)	LAB
 b1:2943	B1	überflüssig	superfluous	odveč • nepotreben	DE
 b1:2944	B1	überfüllt	overcrowded	prenapolnjen • natlačen	DE
 b1:2945	B1	Übergang	a transition	prehod	DE
-b1:2947	B1	überhaupt	in general • at all	sploh	DE
+b1:2947	B1	überhaupt	in general • at all	na splošno • sploh	LAB
 b1:2948	B1	überholen	overtake	prehiteti	DE
 b1:2949	B1	überleben	survive	preživeti	DE
 b1:2951	B1	übernehmen	take over	prevzeti	DE
@@ -5023,7 +5023,7 @@ b1:2959	B1	überzeugen	convince	prepričati	DE
 b1:2960	B1	sich überzeugen	make sure	prepričati se	DE
 b1:2962	B1	üblich	usual	običajen • navaden	DE
 b1:2963	B1	U-Boot	a submarine	podmornica	DE
-b1:2964	B1	übrigens	by the way	mimogrede • sicer	DE
+b1:2964	B1	übrigens	by the way	mimogrede	LAB
 b1:2965	B1	Umbau	rebuilding	prezidava • preureditev	DE
 b1:2966	B1	umdrehen	turn over	obrniti	DE
 b1:2967	B1	sich umdrehen	turn round	obrniti se	DE
@@ -5131,7 +5131,7 @@ b1:3089	B1	vermuten	suspect	domnevati • slutiti	DE
 b1:3090	B1	vermutlich	presumably	verjetno • najbrž	DE
 b1:3091	B1	vernünftig	sensible	pameten • razumen	DE
 b1:3093	B1	verraten	betray	izdati	DE
-b1:3094	B1	sich verrechnen	miscalculate	uračunati se • zmotiti se	DE
+b1:3094	B1	sich verrechnen	miscalculate	ušteti se • zmotiti se pri računanju	LAB
 b1:3096	B1	versammeln	assemble	zbrati • zbirati	DE
 b1:3097	B1	sich versammeln	gather	zbrati se • zbirati se	DE
 b1:3100	B1	verschieben	put off	odložiti • preložiti	LAB
@@ -5216,7 +5216,7 @@ b1:3196	B1	Wäscherei	a laundry	pralnica	DE
 b1:3197	B1	wasserdicht	waterproof	nepremočljiv • vodotesen	DE
 b1:3198	B1	Wasserfall	a waterfall	slap	DE
 b1:3199	B1	Wasserleitung	a water pipe	vodovodna cev	LAB
-b1:3200	B1	Wassersport	water sports	vodni šport	DE
+b1:3200	B1	Wassersport	water sports	vodni športi	LAB
 b1:3201	B1	Wasserski	a water ski	vodna smučka	DE
 b1:3202	B1	Watte	cotton wool	vata	DE
 b1:3203	B1	Web	web	splet	DE
@@ -5232,7 +5232,7 @@ b1:3215	B1	Weide	a pasture	pašnik	DE
 b1:3216	B1	weiden	graze	pasti se	DE
 b1:3217	B1	sich weigern	refuse	zavrniti • odkloniti	LAB
 b1:3218	B1	Weile	while	trenutek • hip	DE
-b1:3219	B1	Weinbrand	brandy	brendi • vinjak	LAB
+b1:3219	B1	Weinbrand	brandy	vinjak • brandy	LAB
 b1:3220	B1	weise	wise	moder	DE
 b1:3221	B1	weisen	point	kazati • pokazati	LAB
 b1:3222	B1	Weisheit	wisdom	modrost	DE
@@ -5309,7 +5309,7 @@ b1:3301	B1	Zweck	a purpose	namen • smoter	DE
 b1:3302	B1	zwecklos	futile	brezploden • nesmiseln	DE
 b1:3304	B1	Zweifel	a doubt	dvom	DE
 b1:3305	B1	zweifeln	doubt	dvomiti	DE
-b1:3306	B1	Zweig	a twig	veja	DE
+b1:3306	B1	Zweig	a twig	vejica • veja	LAB
 b1:3307	B1	zwingen	force	prisiliti • siliti	DE
 b1:3308	B1	Abteilung	a department	oddelek	DE
 b1:3310	B1	Aufklärung	clarification	pojasnitev • razjasnitev	DE
@@ -5442,7 +5442,7 @@ b1:3472	B1	feststehen	be fixed	biti določen	LAB
 b1:3473	B1	feucht	damp	vlažen	DE
 b1:3474	B1	Feuerwehr	a fire brigade	gasilci	DE
 b1:3475	B1	finanziell	financial	finančen	DE
-b1:3476	B1	Fitness	fitness	fitnes	DE
+b1:3476	B1	Fitness	fitness	telesna pripravljenost • fitnes	LAB
 b1:3477	B1	flexibel	flexible	prilagodljiv	DE
 b1:3478	B1	Forderung	a demand	zahteva	DE
 b1:3479	B1	Forschung	research	raziskovanje	DE
@@ -5595,7 +5595,7 @@ b1:3659	B1	Strafzettel	a parking ticket	plačilni nalog (za nepravilno parkiranj
 b1:3662	B1	Studio	a studio	studio	DE
 b1:3663	B1	städtisch	municipal • urban	mestni	DE
 b1:3664	B1	Suchtmittel	an addictive substance	snov, ki povzroča zasvojenost	DE
-b1:3667	B1	Tagesablauf	a daily routine	dnevni potek	DE
+b1:3667	B1	Tagesablauf	a daily routine	dnevna rutina	LAB
 b1:3668	B1	tagsüber	during the day	podnevi	DE
 b1:3669	B1	tanken	refuel	natočiti gorivo	DE
 b1:3670	B1	Taschentuch	a handkerchief	robec	DE
@@ -6006,7 +6006,7 @@ b2:339	B2	damalig	of that time	takratni • tedanji	DE
 b2:341	B2	dämmern	get dark • dawn	mračiti se • daniti se	DE
 b2:342	B2	Dämmerung	dusk • dawn	mrak • somrak • svit	DE
 b2:343	B2	dampfen	steam	kaditi se • izparevati	DE
-b2:344	B2	dämpfen	muffle • steam	blažiti • dušiti • pariti	DE
+b2:344	B2	dämpfen	muffle • steam	dušiti (zvok) • kuhati v sopari	LAB
 b2:345	B2	Dämpfer	a damper	dušilec • blažilec	DE
 b2:346	B2	Dampfheizung	steam heating	parno ogrevanje	DE
 b2:349	B2	darlegen	set out • explain	razložiti • pojasniti	DE
@@ -6015,7 +6015,7 @@ b2:351	B2	Darm	an intestine	črevo	DE
 b2:352	B2	Darminfektion	an intestinal infection	črevesna okužba	DE
 b2:353	B2	Darstellung	a portrayal • an account	prikaz • upodobitev • predstavitev	DE
 b2:356	B2	Datei	a file	datoteka	DE
-b2:357	B2	Datenspeicher	data storage	pomnilnik	DE
+b2:357	B2	Datenspeicher	data storage	shramba podatkov • pomnilnik	LAB
 b2:358	B2	Datenträger	a storage medium	nosilec podatkov	DE
 b2:359	B2	Dattel	a date	datelj	DE
 b2:360	B2	Daune	down	puh	DE
@@ -6109,7 +6109,7 @@ b2:468	B2	durchaus	thoroughly	temeljito • povsem	LAB
 b2:469	B2	durchbrechen	break through	prebiti • prebiti se • predreti	DE
 b2:470	B2	durchbrennen	burn out	pregoreti • dogoreti	LAB
 b2:472	B2	Durchbruch	a breakthrough • a breach	preboj • prodor	DE
-b2:474	B2	Durchfahrt	a thoroughfare	vožnja skozi • prehod	DE
+b2:474	B2	Durchfahrt	a thoroughfare	prometnica • prehodna cesta	LAB
 b2:476	B2	Durchführung	implementation	izvedba • izvajanje	DE
 b2:477	B2	durchgreifend	drastic	korenit • radikalen	DE
 b2:478	B2	durchlaufen	run through	preteči • teči skozi	DE
@@ -6148,7 +6148,7 @@ b2:512	B2	ehrenvoll	honourable	časten	DE
 b2:513	B2	Ehrenwache	a guard of honour	častna straža	DE
 b2:514	B2	Ehrenwort	a word of honour	častna beseda	DE
 b2:515	B2	ehrgeizig	ambitious	častihlepen • ambiciozen	DE
-b2:516	B2	Ehrung	a tribute	počastitev • slovesnost	DE
+b2:516	B2	Ehrung	a tribute	počastitev • poklon	LAB
 b2:517	B2	Eichel	an acorn	želod	DE
 b2:519	B2	Eidechse	a lizard	kuščarica	DE
 b2:520	B2	Eidotter	an egg yolk	rumenjak	DE
@@ -6171,7 +6171,7 @@ b2:538	B2	eindringlich	insistent • persuasive	vztrajen • prepričljiv	DE
 b2:539	B2	einfältig	simple-minded	preprost • naiven	DE
 b2:540	B2	einfassen	enclose • set	obrobiti • uokviriti • vdelati	DE
 b2:541	B2	einflussreich	influential	vpliven	DE
-b2:543	B2	einfrieren	freeze • suspend	zamrzniti • zamrzovati	DE
+b2:543	B2	einfrieren	freeze • suspend	zamrzniti • začasno prekiniti	LAB
 b2:544	B2	Einfuhr	importation	uvoz	DE
 b2:545	B2	Einfuhrsperre	an import ban	prepoved uvoza • uvozna zapora	DE
 b2:546	B2	Eingabe	a petition • an input	vloga • vnos podatkov	DE
@@ -6342,7 +6342,7 @@ b2:732	B2	Euter	an udder	vime	DE
 b2:734	B2	Exekutive	the executive	izvršna oblast	DE
 b2:735	B2	Exil	exile	izgnanstvo • eksil	DE
 b2:737	B2	exklusiv	exclusive	ekskluziven • izbran	DE
-b2:738	B2	Exot	an exotic	eksot	DE
+b2:738	B2	Exot	an exotic	eksotična rastlina • eksotična žival	LAB
 b2:740	B2	Export	an export	izvoz	DE
 b2:741	B2	exportieren	export	izvažati • izvoziti	DE
 b2:743	B2	Extremismus	extremism	ekstremizem	DE
@@ -6399,7 +6399,7 @@ b2:798	B2	fleckig	stained • blotchy	lisast • pegast • zamazan	DE
 b2:799	B2	fliederfarben	lilac	lila • svetlo vijoličen	DE
 b2:800	B2	flimmern	flicker	migetati • lesketati se	DE
 b2:801	B2	Flinte	a shotgun	lovska puška • šibrenica	DE
-b2:802	B2	Flosse	a flipper	plavut	DE
+b2:802	B2	Flosse	a flipper	plavutka	LAB
 b2:803	B2	Flotte	a fleet	flota • ladjevje	DE
 b2:804	B2	flüchtig	fleeting • cursory	bežen • površen	LAB
 b2:806	B2	Flugverkehr	air traffic	zračni promet	DE
@@ -6422,7 +6422,7 @@ b2:822	B2	fortwährend	continual	nenehen • neprekinjen	DE
 b2:823	B2	Fracht	freight	tovor	DE
 b2:824	B2	fraglich	questionable	vprašljiv • dvomljiv	DE
 b2:825	B2	fraglos	unquestionable	nedvomen • nesporen	DE
-b2:826	B2	Fraktion	a parliamentary group	frakcija • poslanska skupina	DE
+b2:826	B2	Fraktion	a parliamentary group	poslanska skupina	LAB
 b2:827	B2	fräsen	mill	rezkati • frezati	DE
 b2:828	B2	Fräser	a milling cutter	rezkalo	LAB
 b2:829	B2	Freiheitskampf	a struggle for freedom	boj za svobodo	DE
@@ -6469,7 +6469,7 @@ b2:870	B2	Gastarbeiter	a guest worker	gostujoči delavec • tuji delavec	DE
 b2:873	B2	Gattung	a species	vrsta	LAB
 b2:875	B2	Gebot	a commandment • a requirement	zapoved • ukaz • zahteva	DE
 b2:876	B2	gebrechlich	frail	slaboten • onemogel • krhek	DE
-b2:877	B2	gedämpft	muffled • steamed	pridušen • dušen	DE
+b2:877	B2	gedämpft	muffled • steamed	pridušen • kuhan v sopari	LAB
 b2:878	B2	Gedeck	a place setting	pogrinjek	DE
 b2:879	B2	gedeihen	thrive	uspevati • cveteti	DE
 b2:880	B2	gedenken	commemorate	spominjati se • počastiti spomin	LAB
@@ -6579,7 +6579,7 @@ b2:999	B2	Glied	a limb	ud • člen	DE
 b2:1000	B2	gliedern	subdivide	razčleniti • razdeliti	DE
 b2:1002	B2	glotzen	gape	buljiti • zijati	DE
 b2:1003	B2	glühen	glow	žareti • goreti	DE
-b2:1004	B2	Glut	intense heat	žerjavica • žar • vročina	DE
+b2:1004	B2	Glut	intense heat	huda vročina • žar	LAB
 b2:1005	B2	Gnade	mercy	milost • pomilostitev	DE
 b2:1006	B2	Gnadenbrot	bread of charity	milostni kruh	DE
 b2:1007	B2	gnädig	gracious	milostljiv • usmiljen	DE
@@ -6601,7 +6601,7 @@ b2:1023	B2	grausam	cruel	krut • okruten	DE
 b2:1024	B2	gravierend	grave	resen • hud	LAB
 b2:1025	B2	Greis	an old man	starec	DE
 b2:1026	B2	grell	dazzling • glaring	bleščeč • kričeč	DE
-b2:1027	B2	Grenzbeamte	a border guard	obmejni uradnik	DE
+b2:1027	B2	Grenzbeamte	a border guard	obmejni policist	LAB
 b2:1028	B2	Grenzbezirk	a border district	obmejni okraj	DE
 b2:1029	B2	Grenzkonflikt	a border conflict	mejni spor • mejni konflikt	DE
 b2:1030	B2	Grenzverkehr	cross-border traffic	čezmejni promet	LAB
@@ -6739,7 +6739,7 @@ b2:1169	B2	Kapitalismus	capitalism	kapitalizem	DE
 b2:1170	B2	Kapitalist	a capitalist	kapitalist	DE
 b2:1171	B2	kapitalistisch	capitalist	kapitalističen	DE
 b2:1172	B2	Kapitulation	capitulation	kapitulacija • predaja	DE
-b2:1173	B2	Karrierefrau	a career woman	poslovna ženska	DE
+b2:1173	B2	Karrierefrau	a career woman	karierna ženska	LAB
 b2:1174	B2	Kaufkraft	purchasing power	kupna moč	DE
 b2:1175	B2	Keuchhusten	whooping cough	oslovski kašelj	DE
 b2:1176	B2	kidnappen	kidnap	ugrabiti	DE
@@ -6754,7 +6754,7 @@ b2:1185	B2	Knochenmark	bone marrow	kostni mozeg	DE
 b2:1186	B2	Kolben	a flask • a piston	bučka • bat	DE
 b2:1187	B2	Kommunismus	communism	komunizem	DE
 b2:1188	B2	kompatibel	compatible	združljiv • kompatibilen	DE
-b2:1189	B2	kompetent	competent	pristojen • usposobljen	DE
+b2:1189	B2	kompetent	competent	usposobljen • kompetenten	LAB
 b2:1190	B2	Komplott	a plot	zarota	DE
 b2:1191	B2	Konsequenz	a consequence • a consistency	posledica • doslednost	DE
 b2:1192	B2	Konsulat	a consulate	konzulat	DE
@@ -6783,13 +6783,13 @@ b2:1216	B2	latent	latent	prikrit • latenten	DE
 b2:1217	B2	lauern	lie in wait	prežati • oprezati	DE
 b2:1218	B2	Staffellauf	a relay race	štafetni tek	DE
 b2:1219	B2	Laufmasche	a ladder	spuščena zanka	DE
-b2:1220	B2	Laufsteg	a catwalk	modna steza	DE
+b2:1220	B2	Laufsteg	a catwalk	modna brv • modna pista	LAB
 b2:1221	B2	Laufwerk	a disk drive	pogon • diskovni pogon	DE
 b2:1222	B2	lauschen	listen carefully • eavesdrop	prisluškovati • prisluhniti	DE
 b2:1223	B2	Lawinengefahr	risk of avalanches	nevarnost plazov	DE
 b2:1224	B2	Lawinenopfer	an avalanche victim	žrtev plazu	DE
 b2:1226	B2	legalisieren	legalise	legalizirati	DE
-b2:1227	B2	Lehrstuhl	a professorship	katedra • stolica	DE
+b2:1227	B2	Lehrstuhl	a professorship	profesura • katedra	LAB
 b2:1228	B2	leiblich	bodily • biological	telesen • rodni	DE
 b2:1229	B2	Leibwächter	a bodyguard	telesni stražar	DE
 b2:1230	B2	Leichenhalle	a mortuary	mrtvašnica • mrliška vežica	LAB
@@ -6798,7 +6798,7 @@ b2:1232	B2	leichtgläubig	gullible	lahkoveren	DE
 b2:1233	B2	leichtsinnig	reckless	lahkomiseln • nepremišljen	DE
 b2:1234	B2	Leiden	a chronic illness	kronična bolezen	LAB
 b2:1235	B2	leidlich	tolerable	znosen • kar dober	DE
-b2:1236	B2	Leistungslohn	a piece rate	plačilo po učinku	DE
+b2:1236	B2	Leistungslohn	a piece rate	plačilo po kosu • akordna postavka	LAB
 b2:1237	B2	Leitartikel	an editorial	uvodnik	DE
 b2:1238	B2	Leitfaden	a handbook	priročnik	LAB
 b2:1239	B2	Lektor	a lecturer	predavatelj	LAB
@@ -6916,7 +6916,7 @@ b2:1355	B2	nachsitzen	have detention	ostati po pouku	DE
 b2:1356	B2	nachträglich	subsequent	poznejši • naknaden	LAB
 b2:1357	B2	Nachweis	evidence	dokaz • dokazno gradivo	LAB
 b2:1358	B2	Nachwort	an afterword • an epilogue	spremna beseda • epilog	DE
-b2:1359	B2	Nährboden	a culture medium	gojišče • plodna tla	DE
+b2:1359	B2	Nährboden	a culture medium	gojišče	LAB
 b2:1360	B2	namens	by the name of • in the name of	po imenu • v imenu	DE
 b2:1361	B2	Namensvetter	a namesake	soimenjak	DE
 b2:1362	B2	Narkosearzt	an anaesthetist	anesteziolog	DE
@@ -6983,7 +6983,7 @@ b2:1424	B2	Panzerglas	bulletproof glass	neprebojno steklo	DE
 b2:1427	B2	Parteibuch	a party membership card	strankarska izkaznica	DE
 b2:1428	B2	parteiisch	biased	pristranski	DE
 b2:1429	B2	parteilich	partisan	strankarski • pristranski	DE
-b2:1430	B2	parteilos	independent	nestrankarski	DE
+b2:1430	B2	parteilos	independent	neodvisen • nestrankarski	LAB
 b2:1431	B2	Parteimitglied	a party member	član stranke	DE
 b2:1432	B2	Parteitag	a party conference	kongres stranke	DE
 b2:1433	B2	Partikel	a particle	delec • zrnce	DE
@@ -6994,9 +6994,9 @@ b2:1437	B2	Pendelverkehr	commuter traffic	primestni promet (na delo in domov)	LA
 b2:1438	B2	penibel	fastidious	pedanten • natančen	DE
 b2:1439	B2	Penis	a penis	penis	DE
 b2:1440	B2	Personalakte	a personnel file	kadrovska mapa • osebni spis	DE
-b2:1441	B2	Pfahlbau	a stilt house	kolišče	DE
+b2:1441	B2	Pfahlbau	a stilt house	hiša na kolih	LAB
 b2:1442	B2	pfänden	impound	zaseči	LAB
-b2:1443	B2	Pfandschein	a pawn ticket	zastavni list	DE
+b2:1443	B2	Pfandschein	a pawn ticket	zastavni listek	LAB
 b2:1444	B2	Pflichtbesuch	a courtesy call	vljudnostni obisk	DE
 b2:1445	B2	pfuschen	do shoddy work • botch	šušmariti • površno delati	DE
 b2:1446	B2	Philologie	philology	filologija	DE
@@ -7010,7 +7010,7 @@ b2:1453	B2	Pilotstudie	a pilot study	pilotna študija	DE
 b2:1454	B2	Plädoyer	a closing speech	sklepna beseda (na sodišču)	LAB
 b2:1455	B2	Plateau	a plateau	planota	DE
 b2:1456	B2	Poltergeist	a poltergeist	hrupni duh	DE
-b2:1457	B2	Porno	porn	porno • pornografski film	DE
+b2:1457	B2	Porno	porn	pornografija • pornič	LAB
 b2:1458	B2	porös	porous	porozen • luknjičav	DE
 b2:1459	B2	Posse	a farce	burka • farsa	DE
 b2:1461	B2	postlagernd	poste restante	poštno ležeče • poste restante	LAB
@@ -7039,7 +7039,7 @@ b2:1484	B2	Rabbiner	a rabbi	rabin	DE
 b2:1485	B2	Radierung	an etching	jedkanica • bakropis	DE
 b2:1486	B2	Radioaktivität	radioactivity	radioaktivnost	DE
 b2:1488	B2	raffiniert	refined	rafiniran • prefinjen	LAB
-b2:1489	B2	Rain	a field margin	ozara • meja	DE
+b2:1489	B2	Rain	a field margin	omejek • meja	LAB
 b2:1490	B2	ranzig	rancid	žarek	DE
 b2:1491	B2	rau	rough • hoarse	hrapav • raskav • hripav	DE
 b2:1492	B2	Rauchwaren	furs	krzno • krznarski izdelki	DE
@@ -7082,7 +7082,7 @@ b2:1535	B2	rührselig	sentimental	solzav • sentimentalen	DE
 b2:1536	B2	runzeln	wrinkle • frown	gubati • nagubati čelo	DE
 b2:1538	B2	Sabotage	sabotage	sabotaža	DE
 b2:1539	B2	Sachkenntnis	expertise	strokovnost • strokovno znanje	DE
-b2:1540	B2	sachkundig	knowledgeable	strokoven • poznavalski	DE
+b2:1540	B2	sachkundig	knowledgeable	dobro poučen • razgledan	LAB
 b2:1541	B2	Sachlage	a state of affairs	stanje stvari • položaj	DE
 b2:1542	B2	sächlich	neuter	srednjega spola	LAB
 b2:1543	B2	Sägewerk	a sawmill	žaga (obrat)	LAB
@@ -7179,7 +7179,7 @@ b2:1642	B2	siegreich	victorious	zmagovit	DE
 b2:1643	B2	Silberschmied	a silversmith	srebrar	DE
 b2:1644	B2	Simulator	a simulator	simulator	DE
 b2:1645	B2	simulieren	simulate	simulirati • posnemati	DE
-b2:1647	B2	sittlich	virtuous	nraven • moralen	DE
+b2:1647	B2	sittlich	virtuous	kreposten • moralen	LAB
 b2:1648	B2	Skalpell	a scalpel	skalpel	DE
 b2:1650	B2	sofern	provided that	pod pogojem, da • če	LAB
 b2:1651	B2	Söldner	a mercenary	plačanec • najemniški vojak	DE
@@ -7330,7 +7330,7 @@ b2:1818	B2	unbestechlich	incorruptible	nepodkupljiv	DE
 b2:1819	B2	unbewusst	unconscious	nezaveden	LAB
 b2:1820	B2	undenkbar	unthinkable	nezamisljiv	DE
 b2:1821	B2	unentbehrlich	indispensable	nepogrešljiv • nujno potreben	DE
-b2:1822	B2	unentgeltlich	free of charge	brezplačen • brezplačno	DE
+b2:1822	B2	unentgeltlich	free of charge	brezplačen	LAB
 b2:1823	B2	unerhört	unheard-of	nezaslišan	DE
 b2:1824	B2	unerträglich	unbearable	neznosen • nevzdržen	DE
 b2:1825	B2	Unfug	mischief	nagajanje • vragolije	LAB
@@ -7365,7 +7365,7 @@ b2:1856	B2	unwillkürlich	involuntary	nehoten • nezaveden	DE
 b2:1857	B2	unzählig	countless	neštet • brezštevilen	DE
 b2:1858	B2	unzulässig	inadmissible	nedopusten	DE
 b2:1859	B2	üppig	lush	bujen • obilen • razkošen	DE
-b2:1860	B2	Urheber	an originator	povzročitelj • pobudnik • avtor	DE
+b2:1860	B2	Urheber	an originator	avtor • začetnik • pobudnik	LAB
 b2:1861	B2	Urheberrecht	copyright	avtorska pravica	DE
 b2:1862	B2	Urkunde	an official document	listina • dokument	DE
 b2:1864	B2	ursprünglich	original	prvoten • izviren	DE
@@ -7373,7 +7373,7 @@ b2:1865	B2	vage	vague	nejasen • nedoločen	DE
 b2:1866	B2	väterlich	paternal • fatherly	očetov • očetovski	DE
 b2:1867	B2	verachten	despise	prezirati • zaničevati	DE
 b2:1868	B2	veraltet	outdated • obsolete	zastarel	DE
-b2:1869	B2	Veranlagung	an aptitude	nagnjenje • nadarjenost	DE
+b2:1869	B2	Veranlagung	an aptitude	nadarjenost • dar	LAB
 b2:1870	B2	veranlassen	prompt	spodbuditi • povzročiti	LAB
 b2:1871	B2	verbittert	embittered	zagrenjen	DE
 b2:1872	B2	verborgen	hidden	skrit • tajen	DE
@@ -7689,7 +7689,7 @@ b2:2261	B2	Kaiser	an emperor	cesar	DE
 b2:2262	B2	dahinter	behind it	za tem	DE
 b2:2263	B2	spanisch	Spanish	španski	DE
 b2:2264	B2	bestens	very well	odlično	DE
-b2:2265	B2	wonach	after which	po čem	DE
+b2:2265	B2	wonach	after which	nakar • po čem	LAB
 b2:2268	B2	Inspektor	an inspector	inšpektor	DE
 b2:2270	B2	festnehmen	detain	pridržati	LAB
 b2:2271	B2	Wut	rage	bes	DE
@@ -7823,7 +7823,7 @@ b2:2427	B2	aufbringen	raise	zbrati (denar)	LAB
 b2:2430	B2	charmant	charming	očarljiv	DE
 b2:2432	B2	ausliefern	extradite	izročiti (storilca drugi državi)	LAB
 b2:2433	B2	zuschlagen	strike	udariti	DE
-b2:2434	B2	Anblick	a sight	pogled	DE
+b2:2434	B2	Anblick	a sight	prizor • pogled	LAB
 b2:2436	B2	aua	ouch	av	DE
 b2:2438	B2	Teenager	a teenager	najstnik	DE
 b2:2440	B2	sacht	gently	nežno	DE
@@ -7976,7 +7976,7 @@ b2:2617	B2	verbannen	banish	izgnati	DE
 b2:2618	B2	Schuft	a scoundrel	baraba	DE
 b2:2619	B2	Kommunist	a communist	komunist	DE
 b2:2620	B2	basieren	be based	temeljiti	DE
-b2:2621	B2	vermasseln	mess up	zafrkniti	DE
+b2:2621	B2	vermasseln	mess up	pokvariti	LAB
 b2:2622	B2	Italiener	an Italian	Italijan	DE
 b2:2623	B2	quitt	quits	kvit	DE
 b2:2625	B2	Champion	a champion	prvak	DE
@@ -8319,7 +8319,7 @@ c1:156	C1	Teilzeitarbeit	a part-time job	delo s krajšim delovnim časom	DE
 c1:157	C1	Terminkalender	an appointments diary	rokovnik	DE
 c1:158	C1	Thermosflasche	a Thermos flask	termovka	DE
 c1:159	C1	Tierkreiszeichen	a sign of the zodiac	zodiakalno znamenje	DE
-c1:162	C1	Unternehmen	an enterprise • a venture	podjetje • podvig	DE
+c1:162	C1	Unternehmen	an enterprise • a venture	podjetje • tvegan podvig	LAB
 c1:165	C1	Heiratsurkunde	a marriage certificate	poročni list	DE
 c1:166	C1	Urteil	a judgement • a verdict	sodba • razsodba	LAB
 c1:168	C1	verantworten	take responsibility for	odgovarjati za • prevzeti odgovornost	DE
@@ -8618,7 +8618,7 @@ c1:496	C1	unausgeglichen	unbalanced	neuravnovešen	DE
 c1:497	C1	unerschütterlich	unshakeable	neomajen • nezlomljiv	DE
 c1:498	C1	Unterschätzung	underestimation	podcenjevanje	DE
 c1:499	C1	urteilen	judge	soditi • presojati	DE
-c1:500	C1	verabschieden	see off • pass	posloviti se • sprejeti	DE
+c1:500	C1	verabschieden	see off • pass	posloviti se • sprejeti (zakon)	LAB
 c1:501	C1	veränderlich	changeable	spremenljiv • nestanoviten	DE
 c1:502	C1	veranschlagen	estimate	oceniti • približno izračunati	LAB
 c1:503	C1	verdrießlich	sullen	čemeren • slabe volje	LAB
@@ -8711,7 +8711,7 @@ c2:35	C2	Gepäckaufbewahrung	a left-luggage office	garderoba za prtljago • shr
 c2:36	C2	Geschäftsführer	a managing director	direktor • poslovodja	DE
 c2:37	C2	Geschäftspartner	a business partner	poslovni partner	DE
 c2:38	C2	Geschenkgutschein	a gift voucher • a gift card	darilni bon	DE
-c2:39	C2	Geschenkpackung	gift wrap	darilna embalaža	DE
+c2:39	C2	Geschenkpackung	gift wrap	darilni papir • darilna embalaža	LAB
 c2:40	C2	Gleichheitszeichen	an equals sign	enačaj	DE
 c2:41	C2	Inhaltsverzeichnis	a table of contents	kazalo • kazalo vsebine	DE
 c2:42	C2	Streichinstrument	a string instrument	strunsko glasbilo	LAB

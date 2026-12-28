@@ -726,7 +726,7 @@ a1:752	A1	Mexiko	Mexico	Mexiko	DE
 a1:753	A1	minus	minus	mínus	DE
 a1:754	A1	mitbringen	bring along	priniesť	DE
 a1:755	A1	mitkommen	come along	ísť s niekým	DE
-a1:756	A1	möchten	would like	chcieť	DE
+a1:756	A1	möchten	would like	želať si • chcieť (zdvorilo)	LAB
 a1:757	A1	Oma	a grandma	babka	DE
 a1:758	A1	Opa	a grandpa	dedko	DE
 a1:759	A1	Papiere	papers	doklady	DE
@@ -796,7 +796,7 @@ a2:45	A2	anheizen	light a fire	zakúriť	DE
 a2:46	A2	Anker	an anchor	kotva	DE
 a2:47	A2	Anklage	an accusation	obžaloba • obvinenie	DE
 a2:48	A2	anklagen	accuse	obžalovať • obviniť	DE
-a2:49	A2	ankleiden	dress	obliecť	DE
+a2:49	A2	ankleiden	dress	obliecť sa • obliecť	LAB
 a2:50	A2	anklicken	click on	kliknúť	DE
 a2:52	A2	Ankunft	an arrival	príchod	DE
 a2:53	A2	Anlass	an occasion	príležitosť • dôvod	LAB
@@ -946,7 +946,7 @@ a2:202	A2	Basketball	basketball	basketbal	DE
 a2:203	A2	Batterie	a battery	batéria	DE
 a2:204	A2	Bauarbeiter	a builder	stavebný robotník • stavbár	DE
 a2:205	A2	Bauchweh	a stomach ache	bolesť brucha	DE
-a2:206	A2	bauen	build	stavať • vyrábať	DE
+a2:206	A2	bauen	build	stavať • postaviť	LAB
 a2:207	A2	Bauer	a farmer	roľník • farmár	DE
 a2:209	A2	Baumwolle	cotton	bavlna	DE
 a2:210	A2	beachten	observe • take into account	dodržiavať • brať do úvahy	DE
@@ -964,7 +964,7 @@ a2:224	A2	bekannt	known • familiar	známy	DE
 a2:226	A2	Bekannte	an acquaintance	známy	DE
 a2:227	A2	beliebt	popular	obľúbený • populárny	DE
 a2:228	A2	bellen	bark	štekať	DE
-a2:229	A2	benötigen	require	potrebovať	DE
+a2:229	A2	benötigen	require	vyžadovať • potrebovať	LAB
 a2:231	A2	Benzin	petrol	benzín	DE
 a2:232	A2	bequem	comfortable • convenient	pohodlný	DE
 a2:234	A2	berühmt	famous	slávny	DE
@@ -1011,7 +1011,7 @@ a2:277	A2	böse	evil • angry	zlý • nahnevaný	DE
 a2:278	A2	Bowling	bowling	bowling	DE
 a2:279	A2	Boxen	boxing	box	DE
 a2:280	A2	Boxer	a boxer	boxer	DE
-a2:281	A2	Braten	a roast	pečienka	DE
+a2:281	A2	Braten	a roast	pečené mäso • pečienka	LAB
 a2:282	A2	Bratkartoffeln	fried potatoes	opekané zemiaky	DE
 a2:283	A2	Braut	a bride	nevesta	DE
 a2:284	A2	Bräutigam	a groom	ženích	DE
@@ -1053,7 +1053,7 @@ a2:319	A2	damals	at that time	vtedy • v tom čase	DE
 a2:320	A2	Dame	a lady	dáma	DE
 a2:321	A2	damit	with that	s tým	DE
 a2:322	A2	danach	afterwards	potom • nato	DE
-a2:323	A2	Dank	gratitude	vďaka	DE
+a2:323	A2	Dank	gratitude	vďačnosť • vďaka	LAB
 a2:324	A2	darauf	on it • after that	na tom • na to • potom	DE
 a2:325	A2	darüber	about it	o tom • nad tým	DE
 a2:326	A2	darum	that's why	preto	DE
@@ -1075,7 +1075,7 @@ a2:342	A2	dies und jenes	this and that	to i ono • všeličo	DE
 a2:343	A2	Dill	dill	kôpor	DE
 a2:344	A2	direkt	direct	priamy	LAB
 a2:345	A2	Direktor	a director	riaditeľ	DE
-a2:346	A2	doch	however	predsa • však	DE
+a2:346	A2	doch	however	však • avšak	LAB
 a2:348	A2	Dokument	a document	dokument	DE
 a2:349	A2	doppelt	double	dvojitý • dvojnásobný	DE
 a2:350	A2	Dorf	a village	dedina	DE
@@ -1101,7 +1101,7 @@ a2:370	A2	ebenfalls	as well	tiež • takisto	DE
 a2:371	A2	ebenso	likewise	takisto • rovnako	DE
 a2:372	A2	ebenso viel	just as much	rovnako veľa	DE
 a2:373	A2	echt	real • genuine	pravý • skutočný	DE
-a2:374	A2	egal	it doesn't matter	jedno • všetko jedno	DE
+a2:374	A2	egal	it doesn't matter	to je jedno • nezáleží na tom	LAB
 a2:375	A2	Ehe	a marriage	manželstvo	DE
 a2:376	A2	Ehepaar	a married couple	manželský pár • manželia	DE
 a2:377	A2	ehrlich	honest	čestný • úprimný	DE
@@ -2009,8 +2009,8 @@ a2:1347	A2	Speisekarte	a menu	jedálny lístok	DE
 a2:1348	A2	Spiegel	a mirror	zrkadlo	DE
 a2:1349	A2	Spiegelei	a fried egg	volské oko	DE
 a2:1350	A2	Spieler	a player	hráč	DE
-a2:1351	A2	Spielplatz	a playground	ihrisko	DE
-a2:1352	A2	Spinne	a spider	detské ihrisko	LAB
+a2:1351	A2	Spielplatz	a playground	detské ihrisko	LAB
+a2:1352	A2	Spinne	a spider	pavúk	DE
 a2:1353	A2	Spitzer	a pencil sharpener	strúhadlo na ceruzky	LAB
 a2:1354	A2	Sport	sport	šport	DE
 a2:1355	A2	Sportart	a type of sport	druh športu • športové odvetvie	DE
@@ -2345,7 +2345,7 @@ a2:1719	A2	sportlich	sporty	športový	DE
 a2:1720	A2	Sportplatz	a sports ground	ihrisko	DE
 a2:1721	A2	Stadtplan	a street map	plán mesta	DE
 a2:1722	A2	Star	a star	hviezda (celebrita)	LAB
-a2:1723	A2	Stockwerk	a storey	poschodie	DE
+a2:1723	A2	Stockwerk	a storey	poschodie • podlažie	LAB
 a2:1724	A2	stressig	stressful	stresujúci	DE
 a2:1725	A2	super	super	super	DE
 a2:1726	A2	Supermarkt	a supermarket	supermarket	DE
@@ -2562,7 +2562,7 @@ b1:205	B1	äußerlich	external	vonkajší	DE
 b1:206	B1	äußern	express	vyjadriť • prejaviť	DE
 b1:207	B1	sich äußern	comment	vyjadriť sa • komentovať	LAB
 b1:208	B1	äußerst	extremely	mimoriadne • krajne	DE
-b1:209	B1	Aussicht	a view • a prospect	vyhliadky • výhľad	DE
+b1:209	B1	Aussicht	a view • a prospect	výhľad • vyhliadky	LAB
 b1:210	B1	Aussichtsturm	an observation tower	vyhliadková veža	DE
 b1:211	B1	Aussprache	a pronunciation	výslovnosť	DE
 b1:212	B1	aussprechen	pronounce	vysloviť • vyslovovať	LAB
@@ -2796,7 +2796,7 @@ b1:472	B1	blutig	bloody	krvavý	DE
 b1:474	B1	Bogen	a bow • an arc	oblúk • luk	DE
 b1:475	B1	Bohnenkaffee	real coffee	zrnková káva	DE
 b1:476	B1	bohren	drill	vŕtať	DE
-b1:477	B1	Bohrer	a drill	vrták	DE
+b1:477	B1	Bohrer	a drill	vŕtačka • vrták	LAB
 b1:478	B1	Bombe	a bomb	bomba	DE
 b1:479	B1	Bon	a sales receipt	pokladničný blok	DE
 b1:480	B1	Bootspartie	a boat trip	výlet na člne	DE
@@ -3028,7 +3028,7 @@ b1:736	B1	Element	an element	prvok • element	DE
 b1:737	B1	elementar	elementary	základný • elementárny	DE
 b1:738	B1	Elend	misery	bieda • nešťastie	DE
 b1:739	B1	Empfang	a reception	prijatie • príjem	DE
-b1:740	B1	empfangen	receive	prijať	DE
+b1:740	B1	empfangen	receive	dostať • prijať	LAB
 b1:741	B1	Empfänger	a recipient	príjemca • adresát	DE
 b1:742	B1	Empfehlung	a recommendation	odporúčanie	DE
 b1:744	B1	empfindlich	sensitive	citlivý	DE
@@ -3227,7 +3227,7 @@ b1:967	B1	Funke	a spark	iskra	DE
 b1:970	B1	Fußballelf	a football team	futbalové mužstvo • jedenástka	DE
 b1:971	B1	Fußnote	a footnote	poznámka pod čiarou	DE
 b1:972	B1	Futter	animal feed	krmivo	DE
-b1:973	B1	Gabe	a gift	nadanie • dar	DE
+b1:973	B1	Gabe	a gift	dar • nadanie	LAB
 b1:974	B1	gähnen	yawn	zívať	DE
 b1:975	B1	Gänsebraten	roast goose	pečená hus	DE
 b1:976	B1	Gänsefüßchen	inverted commas	úvodzovky	DE
@@ -3384,7 +3384,7 @@ b1:1144	B1	Griff	a handle	rukoväť • držadlo	DE
 b1:1145	B1	griffbereit	at hand	poruke	DE
 b1:1146	B1	Grillkohle	charcoal	drevené uhlie	DE
 b1:1147	B1	Grillrost	a grill	grilovací rošt	DE
-b1:1148	B1	Grillspieß	a skewer	ihlica na špíz • ražeň	LAB
+b1:1148	B1	Grillspieß	a skewer	ihlica na špíz • špajdľa	LAB
 b1:1149	B1	Grille	a cricket	svrček	DE
 b1:1150	B1	grob	coarse • rude	hrubý	DE
 b1:1151	B1	großartig	superb	skvelý • vynikajúci	DE
@@ -3480,7 +3480,7 @@ b1:1254	B1	Herkunft	an origin	pôvod	DE
 b1:1255	B1	herstellen	manufacture	vyrábať • vyrobiť	DE
 b1:1257	B1	hervorragend	outstanding	vynikajúci	DE
 b1:1258	B1	Heu	hay	seno	DE
-b1:1259	B1	Heuschrecke	a grasshopper	kobylka • saranča	DE
+b1:1259	B1	Heuschrecke	a grasshopper	kobylka • koník	LAB
 b1:1261	B1	hierüber	about this	o tom	DE
 b1:1262	B1	hierzu	for this purpose	na tento účel	LAB
 b1:1263	B1	hilflos	helpless	bezmocný	DE
@@ -3564,7 +3564,7 @@ b1:1352	B1	indirekt	indirect	nepriamy	DE
 b1:1353	B1	indiskret	indiscreet	netaktný • indiskrétny	DE
 b1:1355	B1	Industrie	an industry	priemysel	DE
 b1:1356	B1	industriell	industrial	priemyselný	DE
-b1:1357	B1	ineinander	in each other	jeden do druhého	DE
+b1:1357	B1	ineinander	in each other	jeden v druhom	LAB
 b1:1358	B1	Inflation	inflation	inflácia	DE
 b1:1359	B1	infolge	as a result of	v dôsledku	DE
 b1:1360	B1	infolgedessen	consequently	preto • v dôsledku toho	DE
@@ -3699,7 +3699,7 @@ b1:1497	B1	Kern	a core	jadro	DE
 b1:1498	B1	Kessel	a cauldron • a boiler	kotol • kotlík	DE
 b1:1499	B1	Kette	a chain	reťaz • retiazka	DE
 b1:1500	B1	Kettenglied	a link	článok reťaze	DE
-b1:1501	B1	keuchen	pant	lapať po dychu	DE
+b1:1501	B1	keuchen	pant	dychčať • lapať po dychu	LAB
 b1:1502	B1	keusch	chaste	cudný	DE
 b1:1503	B1	Kiefer	a jaw	čeľusť	DE
 b1:1504	B1	Kieme	a gill	žiabre	DE
@@ -3752,7 +3752,7 @@ b1:1554	B1	Knospe	a bud	púčik	DE
 b1:1555	B1	Knoten	a knot	uzol	DE
 b1:1556	B1	knüllen	crumple	krčiť • pokrčiť	DE
 b1:1557	B1	Knüller	a smash hit	trhák • hit	DE
-b1:1559	B1	knurren	growl	vrčať • škvŕkať	DE
+b1:1559	B1	knurren	growl	vrčať	LAB
 b1:1560	B1	Köder	bait	návnada	DE
 b1:1561	B1	Kohle	coal	uhlie	DE
 b1:1562	B1	Kollegbuch	a lecture notebook	zošit z prednášok	DE
@@ -3958,7 +3958,7 @@ b1:1794	B1	sich lohnen	be worth it	oplatiť sa • vyplatiť sa	DE
 b1:1795	B1	Lohnsteuer	a wage tax	daň zo mzdy	DE
 b1:1796	B1	Lorbeer	a laurel	vavrín	DE
 b1:1797	B1	Los	a lot	žreb • osud	LAB
-b1:1799	B1	löschen	delete • extinguish	hasiť • zmazať	DE
+b1:1799	B1	löschen	delete • extinguish	zmazať • hasiť	LAB
 b1:1800	B1	lösen	solve	riešiť • vyriešiť	DE
 b1:1801	B1	loslassen	let go	pustiť	DE
 b1:1802	B1	Lösung	a solution	riešenie	DE
@@ -4278,7 +4278,7 @@ b1:2138	B1	Poliklinik	a polyclinic	poliklinika	DE
 b1:2139	B1	Polizeirevier	a police station	policajná stanica	DE
 b1:2140	B1	Pollen	pollen	peľ	DE
 b1:2141	B1	Polster	upholstery	čalúnenie	LAB
-b1:2142	B1	poltern	rumble	hrmotať • lomoziť	DE
+b1:2142	B1	poltern	rumble	dunieť • hrmotať	LAB
 b1:2143	B1	Porto	postage	poštovné	DE
 b1:2144	B1	Porträt	a portrait	portrét	DE
 b1:2145	B1	Porzellan	porcelain	porcelán	DE
@@ -4329,7 +4329,7 @@ b1:2192	B1	Quatsch	nonsense	nezmysel • hlúposť	DE
 b1:2193	B1	quatschen	chatter	tárať • trepať	DE
 b1:2194	B1	Quelle	a source • a spring	prameň • zdroj	DE
 b1:2195	B1	quer	crosswise	naprieč • priečne	DE
-b1:2197	B1	Querstraße	a side street	priečna ulica	DE
+b1:2197	B1	Querstraße	a side street	bočná ulica • priečna ulica	LAB
 b1:2198	B1	quetschen	squeeze	stlačiť • pricviknúť	DE
 b1:2199	B1	Quirl	a whisk	metlička	DE
 b1:2200	B1	Rabe	a raven	krkavec	DE
@@ -4342,7 +4342,7 @@ b1:2207	B1	Radioamateur	a radio amateur	rádioamatér	DE
 b1:2208	B1	Radiosendung	a radio programme	rozhlasová relácia	DE
 b1:2209	B1	Radspur	a wheel track	koľaj • stopa kolesa	DE
 b1:2210	B1	ragen	rise up	týčiť sa • vyčnievať	DE
-b1:2211	B1	Rahmen	a frame • a framework	rámec • rám	DE
+b1:2211	B1	Rahmen	a frame • a framework	rám • rámec	LAB
 b1:2212	B1	Rang	a rank	hodnosť • postavenie	DE
 b1:2213	B1	Ranzen	a satchel	školská taška • aktovka	DE
 b1:2214	B1	rasch	rapid	rýchly	DE
@@ -4485,7 +4485,7 @@ b1:2361	B1	Rundreise	a tour	okružná cesta	DE
 b1:2362	B1	rupfen	pluck	šklbať • trhať	DE
 b1:2363	B1	Ruß	soot	sadze	DE
 b1:2364	B1	Rüssel	a trunk	chobot	LAB
-b1:2366	B1	Rute	a rod	prút	DE
+b1:2366	B1	Rute	a rod	tyč • prút	LAB
 b1:2367	B1	Rutschbahn	a slide	šmýkačka	DE
 b1:2369	B1	Saat	sowing	siatie • sejba	LAB
 b1:2370	B1	sachlich	objective • matter-of-fact	objektívny • vecný	LAB
@@ -4556,7 +4556,7 @@ b1:2437	B1	schimpfen	tell off	vynadať • vyhrešiť	LAB
 b1:2438	B1	Schimpfwort	a swear word	nadávka	DE
 b1:2439	B1	Schlacht	a battle	bitka	DE
 b1:2440	B1	schlachten	slaughter	zabíjať • porážať	DE
-b1:2441	B1	Schläfe	a temple	spánok	DE
+b1:2441	B1	Schläfe	a temple	spánok (na hlave)	LAB
 b1:2442	B1	Schlaflosigkeit	insomnia	nespavosť	DE
 b1:2443	B1	Schlafmittel	a sleeping pill	liek na spanie	DE
 b1:2444	B1	schläfrig	sleepy	ospalý	DE
@@ -4693,7 +4693,7 @@ b1:2583	B1	Seifenblase	a soap bubble	mydlová bublina	DE
 b1:2584	B1	Seifenoper	a soap opera	telenovela	DE
 b1:2585	B1	Seifenschale	a soap dish	miska na mydlo	DE
 b1:2586	B1	Seilbahn	a cable car • a cable railway	lanovka • lanová dráha	LAB
-b1:2587	B1	seinetwegen	because of him	kvôli nemu	DE
+b1:2587	B1	seinetwegen	because of him	preňho • kvôli nemu	LAB
 b1:2588	B1	seitwärts	sideways	nabok • bokom	DE
 b1:2589	B1	Sekt	a sparkling wine	šumivé víno	DE
 b1:2590	B1	Sektion	a section	sekcia • oddiel	DE
@@ -4805,7 +4805,7 @@ b1:2713	B1	Stachelbeere	a gooseberry	egreš	DE
 b1:2714	B1	Stadtbahn	a city railway	mestská železnica	DE
 b1:2715	B1	Städter	a city dweller	obyvateľ mesta • mešťan	LAB
 b1:2716	B1	Stahl	steel	oceľ	DE
-b1:2717	B1	Stall	a cowshed	maštaľ • chliev	DE
+b1:2717	B1	Stall	a cowshed	kravín • maštaľ	LAB
 b1:2718	B1	Stamm	a trunk	kmeň	DE
 b1:2719	B1	stammen	come from	pochádzať	DE
 b1:2720	B1	Stand	a state	stav	LAB
@@ -5282,7 +5282,7 @@ b1:3270	B1	zitieren	quote	citovať	DE
 b1:3271	B1	zittern	shiver	triasť sa	DE
 b1:3272	B1	zivil	civilian	civilný	DE
 b1:3273	B1	zögern	hesitate	váhať	DE
-b1:3274	B1	Zoll	customs	clo	DE
+b1:3274	B1	Zoll	customs	colnica • clo	LAB
 b1:3275	B1	Zollamt	a customs office	colný úrad	DE
 b1:3276	B1	Zone	a zone	zóna	DE
 b1:3278	B1	zornig	angry	nahnevaný	DE
@@ -5410,7 +5410,7 @@ b1:3432	B1	Bundeskanzler	a Federal Chancellor	spolkový kancelár	DE
 b1:3433	B1	Bundespräsident	a Federal President	spolkový prezident	DE
 b1:3434	B1	Bundesrat	Bundesrat	Spolková rada	DE
 b1:3435	B1	Bundestag	Bundestag	Spolkový snem	DE
-b1:3436	B1	Bürgermeister	a mayor	starosta	DE
+b1:3436	B1	Bürgermeister	a mayor	starosta • primátor	LAB
 b1:3437	B1	chic	chic	elegantný	DE
 b1:3438	B1	City	a city centre	centrum mesta	DE
 b1:3439	B1	Cola	cola	kola	DE
@@ -5519,7 +5519,7 @@ b1:3566	B1	Milliarde	billion	miliarda	DE
 b1:3567	B1	Mineralwasser	mineral water	minerálna voda	DE
 b1:3568	B1	minimal	minimal	minimálny	DE
 b1:3569	B1	Minister	a minister	minister	DE
-b1:3570	B1	mittags	at midday	na obed	DE
+b1:3570	B1	mittags	at midday	napoludnie • na obed	LAB
 b1:3572	B1	Mobilität	mobility	mobilita	DE
 b1:3574	B1	Moderator	a presenter	moderátor	DE
 b1:3575	B1	Modul	a module	modul	DE
@@ -5930,7 +5930,7 @@ b2:261	B2	Bleigehalt	lead content	obsah olova	DE
 b2:262	B2	bleihaltig	containing lead	olovnatý	DE
 b2:263	B2	bleichen	bleach	bieliť • vyblednúť	DE
 b2:264	B2	blenden	dazzle	oslniť • oslepiť	LAB
-b2:265	B2	Blindgänger	an unexploded bomb • a dud	nevybuchnutá strela	DE
+b2:265	B2	Blindgänger	an unexploded bomb • a dud	nevybuchnutá bomba	LAB
 b2:266	B2	Blitzableiter	a lightning conductor	bleskozvod	DE
 b2:267	B2	Blitzlicht	a flash	blesk (fotoaparátu)	LAB
 b2:268	B2	Militärblock	a military bloc	vojenský blok	DE
@@ -6275,7 +6275,7 @@ b2:652	B2	entziffern	decipher	rozlúštiť • dešifrovať	DE
 b2:653	B2	entzückend	delightful	očarujúci • rozkošný • nádherný	DE
 b2:654	B2	entzückt	delighted	nadšený • očarený	DE
 b2:656	B2	sich entzünden	catch fire • become inflamed	vznietiť sa • zapáliť sa	DE
-b2:657	B2	Entzündung	inflammation • ignition	zapálenie • zápal	DE
+b2:657	B2	Entzündung	inflammation • ignition	zápal • zapálenie	LAB
 b2:658	B2	Epidemie	an epidemic	epidémia	DE
 b2:659	B2	Epoche	an epoch	epocha • obdobie	DE
 b2:660	B2	Erachten	estimation	názor • úsudok	DE
@@ -6464,7 +6464,7 @@ b2:865	B2	Garde	a guard	garda	DE
 b2:866	B2	gären	ferment	kvasiť	DE
 b2:867	B2	Garnknäuel	a ball of yarn	klbko	DE
 b2:868	B2	Garnspule	a bobbin	cievka	DE
-b2:869	B2	Gasableser	a gas meter reader	kontrolór plynomerov	DE
+b2:869	B2	Gasableser	a gas meter reader	odpočtár plynomerov	LAB
 b2:870	B2	Gastarbeiter	a guest worker	zahraničný robotník	DE
 b2:873	B2	Gattung	a species	druh	LAB
 b2:875	B2	Gebot	a commandment • a requirement	prikázanie • požiadavka	LAB
@@ -6500,7 +6500,7 @@ b2:910	B2	Gelöbnis	a vow	slávnostný sľub	DE
 b2:911	B2	Geltung	significance	význam • dôležitosť	LAB
 b2:912	B2	Gemahl	a spouse	manžel • manželka	LAB
 b2:914	B2	gemäß	in accordance with	podľa • v súlade s	DE
-b2:915	B2	gemessen	measured	odmeraný • rozvážny	DE
+b2:915	B2	gemessen	measured	rozvážny • uvážený	LAB
 b2:916	B2	Gemetzel	a bloodbath	masaker • krviprelievanie	DE
 b2:918	B2	Gemüsebau	vegetable growing	zeleninárstvo	DE
 b2:919	B2	Gemüt	a disposition	povaha	LAB
@@ -6513,7 +6513,7 @@ b2:925	B2	Genesung	recovery	uzdravenie • zotavenie	DE
 b2:927	B2	sich genieren	feel embarrassed	hanbiť sa • ostýchať sa	DE
 b2:930	B2	genügsam	undemanding	skromný • nenáročný	DE
 b2:931	B2	Genugtuung	satisfaction	uspokojenie • spokojnosť • zadosťučinenie	LAB
-b2:932	B2	Gepäcknetz	a luggage rack	sieťka na batožinu	DE
+b2:932	B2	Gepäcknetz	a luggage rack	polica na batožinu	LAB
 b2:933	B2	Gepäckwagen	a luggage van	batožinový vozeň	DE
 b2:934	B2	geraten	end up • turn out	dostať sa • ocitnúť sa • podariť sa	DE
 b2:935	B2	aufs Geratewohl	at random	náhodne • naslepo	LAB
@@ -6571,7 +6571,7 @@ b2:991	B2	Glasfiber	glass fibre	sklené vlákno	DE
 b2:992	B2	Glashütte	a glassworks	skláreň	DE
 b2:993	B2	Glasur	a glaze	glazúra • poleva	DE
 b2:994	B2	Glatze	a bald head	plešina • pleš	DE
-b2:995	B2	Stirnglatze	a receding hairline	pleš nad čelom	DE
+b2:995	B2	Stirnglatze	a receding hairline	ustupujúca línia vlasov	LAB
 b2:996	B2	gleichmütig	composed	vyrovnaný • chladnokrvný	DE
 b2:997	B2	Gleichnis	a parable	podobenstvo	DE
 b2:998	B2	gleiten	glide	kĺzať sa • plachtiť	DE
@@ -6685,7 +6685,7 @@ b2:1111	B2	hetzen	incite • hound	štvať • prenasledovať • naháňať	DE
 b2:1112	B2	heucheln	feign	pretvarovať sa • predstierať	DE
 b2:1113	B2	Heuschnupfen	hay fever	senná nádcha	DE
 b2:1115	B2	Hilfsaktion	an aid operation	humanitárna akcia • akcia pomoci	LAB
-b2:1116	B2	Hilfsdienst	a relief service	pomocná služba	DE
+b2:1116	B2	Hilfsdienst	a relief service	humanitárna služba	LAB
 b2:1117	B2	hingeben	give away	darovať • rozdať	LAB
 b2:1118	B2	sich hingeben	abandon oneself to	oddať sa (niečomu)	LAB
 b2:1119	B2	hinreißen	captivate	uchvátiť • strhnúť	DE
@@ -6706,8 +6706,8 @@ b2:1134	B2	HIV-positiv	HIV-positive	HIV pozitívny	DE
 b2:1135	B2	Hobelbank	a carpenter's bench	stolárska hoblica	DE
 b2:1136	B2	Hoch	a toast • an anticyclone	prípitok • tlaková výš	LAB
 b2:1137	B2	Hochachtung	deep respect	hlboká úcta	DE
-b2:1138	B2	Hochmut	arrogance	pýcha • povýšenosť	DE
-b2:1139	B2	hochmütig	arrogant	pyšný • povýšený	DE
+b2:1138	B2	Hochmut	arrogance	arogancia • povýšenosť	LAB
+b2:1139	B2	hochmütig	arrogant	arogantný • povýšený	LAB
 b2:1140	B2	Hochspannung	high voltage	vysoké napätie	DE
 b2:1141	B2	Hochsprung	high jump	skok do výšky	DE
 b2:1142	B2	Höchstleistung	maximum performance	najvyšší výkon • maximálny výkon	LAB
@@ -6775,10 +6775,10 @@ b2:1208	B2	Landenge	an isthmus	pevninská šija	DE
 b2:1209	B2	Länderkunde	regional geography	regionálna geografia	DE
 b2:1210	B2	Landsmann	a compatriot	krajan	LAB
 b2:1211	B2	Landung	a landing	pristátie • vylodenie	DE
-b2:1212	B2	Landzunge	a headland	pevninský výbežok • kosa	DE
+b2:1212	B2	Landzunge	a headland	mys • pevninský výbežok	LAB
 b2:1213	B2	langfristig	long-term	dlhodobý	DE
 b2:1214	B2	länglich	elongated	podlhovastý	DE
-b2:1215	B2	lästig	bothersome	obťažný • nepríjemný	DE
+b2:1215	B2	lästig	bothersome	nepríjemný • obťažujúci	LAB
 b2:1216	B2	latent	latent	latentný • skrytý	DE
 b2:1217	B2	lauern	lie in wait	striehnuť • číhať	DE
 b2:1218	B2	Staffellauf	a relay race	štafetový beh	DE
@@ -7720,11 +7720,11 @@ b2:2297	B2	Gouverneur	a governor	guvernér	DE
 b2:2298	B2	Rakete	a rocket	raketa	DE
 b2:2299	B2	unterliegen	be defeated	podľahnúť	DE
 b2:2301	B2	beeindruckt	impressed	ohromený	DE
-b2:2302	B2	aufgrund	due to	kvôli	DE
+b2:2302	B2	aufgrund	due to	v dôsledku • z dôvodu	LAB
 b2:2303	B2	Vision	a vision	vízia	DE
 b2:2304	B2	stattdessen	instead	namiesto toho	DE
 b2:2305	B2	Ritter	a knight	rytier	DE
-b2:2306	B2	losgehen	kick off	začať	DE
+b2:2306	B2	losgehen	kick off	začať sa • začať	LAB
 b2:2307	B2	Albtraum	a nightmare	nočná mora	DE
 b2:2309	B2	Klient	a client	klient	DE
 b2:2310	B2	Tiger	a tiger	tiger	DE
@@ -7764,11 +7764,11 @@ b2:2353	B2	Chinese	a Chinese	Číňan	DE
 b2:2354	B2	aushalten	endure	vydržať	DE
 b2:2355	B2	wegwerfen	throw away	vyhodiť	DE
 b2:2356	B2	Clown	a clown	klaun	DE
-b2:2359	B2	krass	stark	drsný	DE
+b2:2359	B2	krass	stark	ostrý (kontrast) • príkry	LAB
 b2:2360	B2	Kommissar	a commissioner	komisár	DE
 b2:2361	B2	Phase	a phase	fáza	DE
 b2:2363	B2	wovor	of what	čoho	DE
-b2:2364	B2	durchziehen	go through with	dotiahnuť	DE
+b2:2364	B2	durchziehen	go through with	dotiahnuť do konca	LAB
 b2:2365	B2	verhungern	starve to death	umrieť od hladu	DE
 b2:2366	B2	vertreiben	chase away	vyhnať	DE
 b2:2367	B2	verwunden	wound	zraniť	DE
@@ -8598,7 +8598,7 @@ c1:475	C1	Konfliktsituation	a conflict situation	konfliktná situácia	DE
 c1:476	C1	Krisensituation	a crisis situation	krízová situácia • kríza	DE
 c1:477	C1	Sommersonnenwende	a summer solstice	letný slnovrat	DE
 c1:478	C1	Sonnenfinsternis	a solar eclipse	zatmenie Slnka	DE
-c1:479	C1	Spitzenleistung	a top performance	špičkový výkon • rekord	DE
+c1:479	C1	Spitzenleistung	a top performance	špičkový výkon • vrcholný výkon	LAB
 c1:480	C1	Staatsangehörige	a national	štátny príslušník	DE
 c1:481	C1	Staatsanwalt	a public prosecutor	prokurátor	DE
 c1:482	C1	Staatsgeheimnis	a state secret	štátne tajomstvo	DE
@@ -8622,7 +8622,7 @@ c1:500	C1	verabschieden	see off • pass	odprevadiť • schváliť (zákon)	LAB
 c1:501	C1	veränderlich	changeable	premenlivý • nestály	DE
 c1:502	C1	veranschlagen	estimate	odhadnúť • vyčísliť	DE
 c1:503	C1	verdrießlich	sullen	mrzutý • namrzený	LAB
-c1:504	C1	Verfallsdatum	an expiry date	dátum spotreby	DE
+c1:504	C1	Verfallsdatum	an expiry date	dátum spotreby • dátum exspirácie	LAB
 c1:505	C1	Verfassung	a constitution	ústava	DE
 c1:506	C1	vergewaltigen	rape	znásilniť	DE
 c1:508	C1	Vergünstigung	a benefit • a concession	výhoda • zľava • úľava	DE

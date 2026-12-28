@@ -1,0 +1,5985 @@
+[
+ {
+  "id": "a1:542",
+  "infinitive": {
+   "en": "be",
+   "sr": "biti"
+  },
+  "present": {
+   "en": "I am · he is",
+   "sr": "ja sam · on je"
+  },
+  "continuous": {
+   "en": "he is being",
+   "sr": "on je sada"
+  },
+  "past": {
+   "en": "he was",
+   "sr": "on je bio"
+  },
+  "perfect": {
+   "en": "he has been",
+   "sr": "on je bio"
+  },
+  "future": {
+   "en": "he will be",
+   "sr": "on će biti"
+  },
+  "participle": {
+   "en": "been",
+   "sr": "bio"
+  }
+ },
+ {
+  "id": "a1:261",
+  "infinitive": {
+   "en": "have",
+   "sr": "imati"
+  },
+  "present": {
+   "en": "I have · he has",
+   "sr": "ja imam · on ima"
+  },
+  "continuous": {
+   "en": "he is having",
+   "sr": "on sada ima"
+  },
+  "past": {
+   "en": "he had",
+   "sr": "on je imao"
+  },
+  "perfect": {
+   "en": "he has had",
+   "sr": "on je imao"
+  },
+  "future": {
+   "en": "he will have",
+   "sr": "on će imati"
+  },
+  "participle": {
+   "en": "had",
+   "sr": "imao"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "do",
+   "sr": "raditi"
+  },
+  "present": {
+   "en": "I do · he does",
+   "sr": "ja radim · on radi"
+  },
+  "continuous": {
+   "en": "he is doing",
+   "sr": "on sada radi"
+  },
+  "past": {
+   "en": "he did",
+   "sr": "on je radio"
+  },
+  "perfect": {
+   "en": "he has done",
+   "sr": "on je radio"
+  },
+  "future": {
+   "en": "he will do",
+   "sr": "on će raditi"
+  },
+  "participle": {
+   "en": "done",
+   "sr": "rađen"
+  }
+ },
+ {
+  "id": "a1:319",
+  "infinitive": {
+   "en": "can",
+   "sr": "moći"
+  },
+  "present": {
+   "en": "I can · he can",
+   "sr": "ja mogu · on može"
+  },
+  "continuous": {
+   "en": "",
+   "sr": ""
+  },
+  "past": {
+   "en": "he could",
+   "sr": "on je mogao"
+  },
+  "perfect": {
+   "en": "he has been able to",
+   "sr": "on je mogao"
+  },
+  "future": {
+   "en": "he will be able to",
+   "sr": "on će moći"
+  },
+  "participle": {
+   "en": "",
+   "sr": ""
+  }
+ },
+ {
+  "id": "a1:423",
+  "infinitive": {
+   "en": "must",
+   "sr": "morati"
+  },
+  "present": {
+   "en": "I must · he must",
+   "sr": "ja moram · on mora"
+  },
+  "continuous": {
+   "en": "",
+   "sr": ""
+  },
+  "past": {
+   "en": "he had to",
+   "sr": "on je morao"
+  },
+  "perfect": {
+   "en": "he has had to",
+   "sr": "on je morao"
+  },
+  "future": {
+   "en": "he will have to",
+   "sr": "on će morati"
+  },
+  "participle": {
+   "en": "",
+   "sr": ""
+  }
+ },
+ {
+  "id": "a1:564",
+  "infinitive": {
+   "en": "should",
+   "sr": "trebati"
+  },
+  "present": {
+   "en": "I should · he should",
+   "sr": "trebalo bi da ja (+ prezent) · trebalo bi da on (+ prezent)"
+  },
+  "continuous": {
+   "en": "",
+   "sr": ""
+  },
+  "past": {
+   "en": "he should have (+ participle)",
+   "sr": "trebalo je da on (+ prezent)"
+  },
+  "perfect": {
+   "en": "",
+   "sr": ""
+  },
+  "future": {
+   "en": "",
+   "sr": ""
+  },
+  "participle": {
+   "en": "",
+   "sr": ""
+  }
+ },
+ {
+  "id": "a2:125",
+  "infinitive": {
+   "en": "arise",
+   "sr": "nastati • nastajati"
+  },
+  "present": {
+   "en": "it arises",
+   "sr": "ono nastaje"
+  },
+  "continuous": {
+   "en": "it is arising",
+   "sr": "ono sada nastaje"
+  },
+  "past": {
+   "en": "it arose",
+   "sr": "ono je nastalo"
+  },
+  "perfect": {
+   "en": "it has arisen",
+   "sr": "ono je nastalo"
+  },
+  "future": {
+   "en": "it will arise",
+   "sr": "ono će nastati"
+  },
+  "participle": {
+   "en": "arisen",
+   "sr": "nastao"
+  }
+ },
+ {
+  "id": "b2:717",
+  "infinitive": {
+   "en": "bear",
+   "sr": "podnositi • trpeti"
+  },
+  "present": {
+   "en": "I bear · he bears",
+   "sr": "ja podnosim · on podnosi"
+  },
+  "continuous": {
+   "en": "he is bearing",
+   "sr": "on sada podnosi"
+  },
+  "past": {
+   "en": "he bore",
+   "sr": "on je podnosio"
+  },
+  "perfect": {
+   "en": "he has borne",
+   "sr": "on je podnosio"
+  },
+  "future": {
+   "en": "he will bear",
+   "sr": "on će podnositi"
+  },
+  "participle": {
+   "en": "borne",
+   "sr": "podnošen"
+  }
+ },
+ {
+  "id": "b1:2178",
+  "infinitive": {
+   "en": "beat",
+   "sr": "tući"
+  },
+  "present": {
+   "en": "I beat · he beats",
+   "sr": "ja tučem · on tuče"
+  },
+  "continuous": {
+   "en": "he is beating",
+   "sr": "on sada tuče"
+  },
+  "past": {
+   "en": "he beat",
+   "sr": "on je tukao"
+  },
+  "perfect": {
+   "en": "he has beaten",
+   "sr": "on je tukao"
+  },
+  "future": {
+   "en": "he will beat",
+   "sr": "on će tući"
+  },
+  "participle": {
+   "en": "beaten",
+   "sr": "tučen"
+  }
+ },
+ {
+  "id": "a1:657",
+  "infinitive": {
+   "en": "become",
+   "sr": "postati • postajati"
+  },
+  "present": {
+   "en": "I become · he becomes",
+   "sr": "ja postajem · on postaje"
+  },
+  "continuous": {
+   "en": "he is becoming",
+   "sr": "on sada postaje"
+  },
+  "past": {
+   "en": "he became",
+   "sr": "on je postao"
+  },
+  "perfect": {
+   "en": "he has become",
+   "sr": "on je postao"
+  },
+  "future": {
+   "en": "he will become",
+   "sr": "on će postati"
+  },
+  "participle": {
+   "en": "become",
+   "sr": "postao"
+  }
+ },
+ {
+  "id": "a1:77",
+  "infinitive": {
+   "en": "begin",
+   "sr": "početi • počinjati"
+  },
+  "present": {
+   "en": "I begin · he begins",
+   "sr": "ja počinjem · on počinje"
+  },
+  "continuous": {
+   "en": "he is beginning",
+   "sr": "on sada počinje"
+  },
+  "past": {
+   "en": "he began",
+   "sr": "on je počeo"
+  },
+  "perfect": {
+   "en": "he has begun",
+   "sr": "on je počeo"
+  },
+  "future": {
+   "en": "he will begin",
+   "sr": "on će početi"
+  },
+  "participle": {
+   "en": "begun",
+   "sr": "počet"
+  }
+ },
+ {
+  "id": "b1:440",
+  "infinitive": {
+   "en": "bend",
+   "sr": "saviti • savijati"
+  },
+  "present": {
+   "en": "I bend · he bends",
+   "sr": "ja savijam · on savija"
+  },
+  "continuous": {
+   "en": "he is bending",
+   "sr": "on sada savija"
+  },
+  "past": {
+   "en": "he bent",
+   "sr": "on je savio"
+  },
+  "perfect": {
+   "en": "he has bent",
+   "sr": "on je savio"
+  },
+  "future": {
+   "en": "he will bend",
+   "sr": "on će saviti"
+  },
+  "participle": {
+   "en": "bent",
+   "sr": "savijen"
+  }
+ },
+ {
+  "id": "b1:3246",
+  "infinitive": {
+   "en": "bet",
+   "sr": "kladiti se"
+  },
+  "present": {
+   "en": "I bet · he bets",
+   "sr": "ja se kladim · on se kladi"
+  },
+  "continuous": {
+   "en": "he is betting",
+   "sr": "on se sada kladi"
+  },
+  "past": {
+   "en": "he bet",
+   "sr": "on se kladio"
+  },
+  "perfect": {
+   "en": "he has bet",
+   "sr": "on se kladio"
+  },
+  "future": {
+   "en": "he will bet",
+   "sr": "on će se kladiti"
+  },
+  "participle": {
+   "en": "bet",
+   "sr": "kladio se"
+  }
+ },
+ {
+  "id": "b2:2381",
+  "infinitive": {
+   "en": "bind",
+   "sr": "svezati • vezati"
+  },
+  "present": {
+   "en": "I bind · he binds",
+   "sr": "ja vežem · on veže"
+  },
+  "continuous": {
+   "en": "he is binding",
+   "sr": "on sada veže"
+  },
+  "past": {
+   "en": "he bound",
+   "sr": "on je svezao"
+  },
+  "perfect": {
+   "en": "he has bound",
+   "sr": "on je svezao"
+  },
+  "future": {
+   "en": "he will bind",
+   "sr": "on će svezati"
+  },
+  "participle": {
+   "en": "bound",
+   "sr": "svezan"
+  }
+ },
+ {
+  "id": "a2:223",
+  "infinitive": {
+   "en": "bite",
+   "sr": "ugristi • gristi"
+  },
+  "present": {
+   "en": "I bite · he bites",
+   "sr": "ja grizem · on grize"
+  },
+  "continuous": {
+   "en": "he is biting",
+   "sr": "on sada grize"
+  },
+  "past": {
+   "en": "he bit",
+   "sr": "on je ugrizao"
+  },
+  "perfect": {
+   "en": "he has bitten",
+   "sr": "on je ugrizao"
+  },
+  "future": {
+   "en": "he will bite",
+   "sr": "on će ugristi"
+  },
+  "participle": {
+   "en": "bitten",
+   "sr": "ugrizen"
+  }
+ },
+ {
+  "id": "a2:271",
+  "infinitive": {
+   "en": "bleed",
+   "sr": "krvariti"
+  },
+  "present": {
+   "en": "I bleed · he bleeds",
+   "sr": "ja krvarim · on krvari"
+  },
+  "continuous": {
+   "en": "he is bleeding",
+   "sr": "on sada krvari"
+  },
+  "past": {
+   "en": "he bled",
+   "sr": "on je krvario"
+  },
+  "perfect": {
+   "en": "he has bled",
+   "sr": "on je krvario"
+  },
+  "future": {
+   "en": "he will bleed",
+   "sr": "on će krvariti"
+  },
+  "participle": {
+   "en": "bled",
+   "sr": "krvario"
+  }
+ },
+ {
+  "id": "a2:259",
+  "infinitive": {
+   "en": "blow",
+   "sr": "duvati"
+  },
+  "present": {
+   "en": "I blow · he blows",
+   "sr": "ja duvam · on duva"
+  },
+  "continuous": {
+   "en": "he is blowing",
+   "sr": "on sada duva"
+  },
+  "past": {
+   "en": "he blew",
+   "sr": "on je duvao"
+  },
+  "perfect": {
+   "en": "he has blown",
+   "sr": "on je duvao"
+  },
+  "future": {
+   "en": "he will blow",
+   "sr": "on će duvati"
+  },
+  "participle": {
+   "en": "blown",
+   "sr": "duvan"
+  }
+ },
+ {
+  "id": "a2:763",
+  "infinitive": {
+   "en": "break",
+   "sr": "slomiti • lomiti"
+  },
+  "present": {
+   "en": "I break · he breaks",
+   "sr": "ja lomim · on lomi"
+  },
+  "continuous": {
+   "en": "he is breaking",
+   "sr": "on sada lomi"
+  },
+  "past": {
+   "en": "he broke",
+   "sr": "on je slomio"
+  },
+  "perfect": {
+   "en": "he has broken",
+   "sr": "on je slomio"
+  },
+  "future": {
+   "en": "he will break",
+   "sr": "on će slomiti"
+  },
+  "participle": {
+   "en": "broken",
+   "sr": "slomljen"
+  }
+ },
+ {
+  "id": "b2:1921",
+  "infinitive": {
+   "en": "breed",
+   "sr": "razmnožavati se • uzgajati"
+  },
+  "present": {
+   "en": "I breed · he breeds",
+   "sr": "ja se razmnožavam · on se razmnožava"
+  },
+  "continuous": {
+   "en": "he is breeding",
+   "sr": "on se sada razmnožava"
+  },
+  "past": {
+   "en": "he bred",
+   "sr": "on se razmnožavao"
+  },
+  "perfect": {
+   "en": "he has bred",
+   "sr": "on se razmnožavao"
+  },
+  "future": {
+   "en": "he will breed",
+   "sr": "on će se razmnožavati"
+  },
+  "participle": {
+   "en": "bred",
+   "sr": "razmnožavao se"
+  }
+ },
+ {
+  "id": "a1:111",
+  "infinitive": {
+   "en": "bring",
+   "sr": "doneti • donositi"
+  },
+  "present": {
+   "en": "I bring · he brings",
+   "sr": "ja donosim · on donosi"
+  },
+  "continuous": {
+   "en": "he is bringing",
+   "sr": "on sada donosi"
+  },
+  "past": {
+   "en": "he brought",
+   "sr": "on je doneo"
+  },
+  "perfect": {
+   "en": "he has brought",
+   "sr": "on je doneo"
+  },
+  "future": {
+   "en": "he will bring",
+   "sr": "on će doneti"
+  },
+  "participle": {
+   "en": "brought",
+   "sr": "donet"
+  }
+ },
+ {
+  "id": "a2:206",
+  "infinitive": {
+   "en": "build",
+   "sr": "graditi"
+  },
+  "present": {
+   "en": "I build · he builds",
+   "sr": "ja gradim · on gradi"
+  },
+  "continuous": {
+   "en": "he is building",
+   "sr": "on sada gradi"
+  },
+  "past": {
+   "en": "he built",
+   "sr": "on je gradio"
+  },
+  "perfect": {
+   "en": "he has built",
+   "sr": "on je gradio"
+  },
+  "future": {
+   "en": "he will build",
+   "sr": "on će graditi"
+  },
+  "participle": {
+   "en": "built",
+   "sr": "građen"
+  }
+ },
+ {
+  "id": "a2:289",
+  "infinitive": {
+   "en": "burn",
+   "sr": "goreti"
+  },
+  "present": {
+   "en": "I burn · he burns",
+   "sr": "ja gorim · on gori"
+  },
+  "continuous": {
+   "en": "he is burning",
+   "sr": "on sada gori"
+  },
+  "past": {
+   "en": "he burnt / burned",
+   "sr": "on je goreo"
+  },
+  "perfect": {
+   "en": "he has burnt / burned",
+   "sr": "on je goreo"
+  },
+  "future": {
+   "en": "he will burn",
+   "sr": "on će goreti"
+  },
+  "participle": {
+   "en": "burnt / burned",
+   "sr": "goreo"
+  }
+ },
+ {
+  "id": "b1:2122",
+  "infinitive": {
+   "en": "burst",
+   "sr": "pući • pucati"
+  },
+  "present": {
+   "en": "it bursts",
+   "sr": "ono puca"
+  },
+  "continuous": {
+   "en": "it is bursting",
+   "sr": "ono sada puca"
+  },
+  "past": {
+   "en": "it burst",
+   "sr": "ono je puklo"
+  },
+  "perfect": {
+   "en": "it has burst",
+   "sr": "ono je puklo"
+  },
+  "future": {
+   "en": "it will burst",
+   "sr": "ono će pući"
+  },
+  "participle": {
+   "en": "burst",
+   "sr": "pukao"
+  }
+ },
+ {
+  "id": "a1:307",
+  "infinitive": {
+   "en": "buy",
+   "sr": "kupiti • kupovati"
+  },
+  "present": {
+   "en": "I buy · he buys",
+   "sr": "ja kupujem · on kupuje"
+  },
+  "continuous": {
+   "en": "he is buying",
+   "sr": "on sada kupuje"
+  },
+  "past": {
+   "en": "he bought",
+   "sr": "on je kupio"
+  },
+  "perfect": {
+   "en": "he has bought",
+   "sr": "on je kupio"
+  },
+  "future": {
+   "en": "he will buy",
+   "sr": "on će kupiti"
+  },
+  "participle": {
+   "en": "bought",
+   "sr": "kupljen"
+  }
+ },
+ {
+  "id": "a2:460",
+  "infinitive": {
+   "en": "catch",
+   "sr": "uhvatiti • hvatati"
+  },
+  "present": {
+   "en": "I catch · he catches",
+   "sr": "ja hvatam · on hvata"
+  },
+  "continuous": {
+   "en": "he is catching",
+   "sr": "on sada hvata"
+  },
+  "past": {
+   "en": "he caught",
+   "sr": "on je uhvatio"
+  },
+  "perfect": {
+   "en": "he has caught",
+   "sr": "on je uhvatio"
+  },
+  "future": {
+   "en": "he will catch",
+   "sr": "on će uhvatiti"
+  },
+  "participle": {
+   "en": "caught",
+   "sr": "uhvaćen"
+  }
+ },
+ {
+  "id": "a2:1549",
+  "infinitive": {
+   "en": "choose",
+   "sr": "izabrati • birati"
+  },
+  "present": {
+   "en": "I choose · he chooses",
+   "sr": "ja biram · on bira"
+  },
+  "continuous": {
+   "en": "he is choosing",
+   "sr": "on sada bira"
+  },
+  "past": {
+   "en": "he chose",
+   "sr": "on je izabrao"
+  },
+  "perfect": {
+   "en": "he has chosen",
+   "sr": "on je izabrao"
+  },
+  "future": {
+   "en": "he will choose",
+   "sr": "on će izabrati"
+  },
+  "participle": {
+   "en": "chosen",
+   "sr": "izabran"
+  }
+ },
+ {
+  "id": "b2:2697",
+  "infinitive": {
+   "en": "cling",
+   "sr": "grčevito se držati"
+  },
+  "present": {
+   "en": "I cling · he clings",
+   "sr": "ja se grčevito držim · on se grčevito drži"
+  },
+  "continuous": {
+   "en": "he is clinging",
+   "sr": "on se sada grčevito drži"
+  },
+  "past": {
+   "en": "he clung",
+   "sr": "on se grčevito držao"
+  },
+  "perfect": {
+   "en": "he has clung",
+   "sr": "on se grčevito držao"
+  },
+  "future": {
+   "en": "he will cling",
+   "sr": "on će se grčevito držati"
+  },
+  "participle": {
+   "en": "clung",
+   "sr": "grčevito se držao"
+  }
+ },
+ {
+  "id": "a1:318",
+  "infinitive": {
+   "en": "come",
+   "sr": "doći • dolaziti"
+  },
+  "present": {
+   "en": "I come · he comes",
+   "sr": "ja dolazim · on dolazi"
+  },
+  "continuous": {
+   "en": "he is coming",
+   "sr": "on sada dolazi"
+  },
+  "past": {
+   "en": "he came",
+   "sr": "on je došao"
+  },
+  "perfect": {
+   "en": "he has come",
+   "sr": "on je došao"
+  },
+  "future": {
+   "en": "he will come",
+   "sr": "on će doći"
+  },
+  "participle": {
+   "en": "come",
+   "sr": "došao"
+  }
+ },
+ {
+  "id": "a1:320",
+  "infinitive": {
+   "en": "cost",
+   "sr": "koštati"
+  },
+  "present": {
+   "en": "it costs",
+   "sr": "ono košta"
+  },
+  "continuous": {
+   "en": "",
+   "sr": ""
+  },
+  "past": {
+   "en": "it cost",
+   "sr": "ono je koštalo"
+  },
+  "perfect": {
+   "en": "it has cost",
+   "sr": "ono je koštalo"
+  },
+  "future": {
+   "en": "it will cost",
+   "sr": "ono će koštati"
+  },
+  "participle": {
+   "en": "cost",
+   "sr": "koštao"
+  }
+ },
+ {
+  "id": "a2:1241",
+  "infinitive": {
+   "en": "cut",
+   "sr": "seći"
+  },
+  "present": {
+   "en": "I cut · he cuts",
+   "sr": "ja sečem · on seče"
+  },
+  "continuous": {
+   "en": "he is cutting",
+   "sr": "on sada seče"
+  },
+  "past": {
+   "en": "he cut",
+   "sr": "on je sekao"
+  },
+  "perfect": {
+   "en": "he has cut",
+   "sr": "on je sekao"
+  },
+  "future": {
+   "en": "he will cut",
+   "sr": "on će seći"
+  },
+  "participle": {
+   "en": "cut",
+   "sr": "sečen"
+  }
+ },
+ {
+  "id": "a2:600",
+  "infinitive": {
+   "en": "dig",
+   "sr": "kopati"
+  },
+  "present": {
+   "en": "I dig · he digs",
+   "sr": "ja kopam · on kopa"
+  },
+  "continuous": {
+   "en": "he is digging",
+   "sr": "on sada kopa"
+  },
+  "past": {
+   "en": "he dug",
+   "sr": "on je kopao"
+  },
+  "perfect": {
+   "en": "he has dug",
+   "sr": "on je kopao"
+  },
+  "future": {
+   "en": "he will dig",
+   "sr": "on će kopati"
+  },
+  "participle": {
+   "en": "dug",
+   "sr": "kopan"
+  }
+ },
+ {
+  "id": "b1:2857",
+  "infinitive": {
+   "en": "dive",
+   "sr": "roniti"
+  },
+  "present": {
+   "en": "I dive · he dives",
+   "sr": "ja ronim · on roni"
+  },
+  "continuous": {
+   "en": "he is diving",
+   "sr": "on sada roni"
+  },
+  "past": {
+   "en": "he dived",
+   "sr": "on je ronio"
+  },
+  "perfect": {
+   "en": "he has dived",
+   "sr": "on je ronio"
+  },
+  "future": {
+   "en": "he will dive",
+   "sr": "on će roniti"
+  },
+  "participle": {
+   "en": "dived",
+   "sr": "ronio"
+  }
+ },
+ {
+  "id": "a2:1595",
+  "infinitive": {
+   "en": "draw",
+   "sr": "crtati"
+  },
+  "present": {
+   "en": "I draw · he draws",
+   "sr": "ja crtam · on crta"
+  },
+  "continuous": {
+   "en": "he is drawing",
+   "sr": "on sada crta"
+  },
+  "past": {
+   "en": "he drew",
+   "sr": "on je crtao"
+  },
+  "perfect": {
+   "en": "he has drawn",
+   "sr": "on je crtao"
+  },
+  "future": {
+   "en": "he will draw",
+   "sr": "on će crtati"
+  },
+  "participle": {
+   "en": "drawn",
+   "sr": "crtan"
+  }
+ },
+ {
+  "id": "a2:1465",
+  "infinitive": {
+   "en": "dream",
+   "sr": "sanjati"
+  },
+  "present": {
+   "en": "I dream · he dreams",
+   "sr": "ja sanjam · on sanja"
+  },
+  "continuous": {
+   "en": "he is dreaming",
+   "sr": "on sada sanja"
+  },
+  "past": {
+   "en": "he dreamt / dreamed",
+   "sr": "on je sanjao"
+  },
+  "perfect": {
+   "en": "he has dreamt / dreamed",
+   "sr": "on je sanjao"
+  },
+  "future": {
+   "en": "he will dream",
+   "sr": "on će sanjati"
+  },
+  "participle": {
+   "en": "dreamt / dreamed",
+   "sr": "sanjao"
+  }
+ },
+ {
+  "id": "a1:604",
+  "infinitive": {
+   "en": "drink",
+   "sr": "piti"
+  },
+  "present": {
+   "en": "I drink · he drinks",
+   "sr": "ja pijem · on pije"
+  },
+  "continuous": {
+   "en": "he is drinking",
+   "sr": "on sada pije"
+  },
+  "past": {
+   "en": "he drank",
+   "sr": "on je pio"
+  },
+  "perfect": {
+   "en": "he has drunk",
+   "sr": "on je pio"
+  },
+  "future": {
+   "en": "he will drink",
+   "sr": "on će piti"
+  },
+  "participle": {
+   "en": "drunk",
+   "sr": "pijen"
+  }
+ },
+ {
+  "id": "a1:172",
+  "infinitive": {
+   "en": "drive",
+   "sr": "voziti"
+  },
+  "present": {
+   "en": "I drive · he drives",
+   "sr": "ja vozim · on vozi"
+  },
+  "continuous": {
+   "en": "he is driving",
+   "sr": "on sada vozi"
+  },
+  "past": {
+   "en": "he drove",
+   "sr": "on je vozio"
+  },
+  "perfect": {
+   "en": "he has driven",
+   "sr": "on je vozio"
+  },
+  "future": {
+   "en": "he will drive",
+   "sr": "on će voziti"
+  },
+  "participle": {
+   "en": "driven",
+   "sr": "vozio"
+  }
+ },
+ {
+  "id": "a1:690",
+  "infinitive": {
+   "en": "eat",
+   "sr": "jesti"
+  },
+  "present": {
+   "en": "I eat · he eats",
+   "sr": "ja jedem · on jede"
+  },
+  "continuous": {
+   "en": "he is eating",
+   "sr": "on sada jede"
+  },
+  "past": {
+   "en": "he ate",
+   "sr": "on je jeo"
+  },
+  "perfect": {
+   "en": "he has eaten",
+   "sr": "on je jeo"
+  },
+  "future": {
+   "en": "he will eat",
+   "sr": "on će jesti"
+  },
+  "participle": {
+   "en": "eaten",
+   "sr": "jeden"
+  }
+ },
+ {
+  "id": "a2:456",
+  "infinitive": {
+   "en": "fall",
+   "sr": "pasti • padati"
+  },
+  "present": {
+   "en": "I fall · he falls",
+   "sr": "ja padam · on pada"
+  },
+  "continuous": {
+   "en": "he is falling",
+   "sr": "on sada pada"
+  },
+  "past": {
+   "en": "he fell",
+   "sr": "on je pao"
+  },
+  "perfect": {
+   "en": "he has fallen",
+   "sr": "on je pao"
+  },
+  "future": {
+   "en": "he will fall",
+   "sr": "on će pasti"
+  },
+  "participle": {
+   "en": "fallen",
+   "sr": "pao"
+  }
+ },
+ {
+  "id": "a2:549",
+  "infinitive": {
+   "en": "feed",
+   "sr": "hraniti"
+  },
+  "present": {
+   "en": "I feed · he feeds",
+   "sr": "ja hranim · on hrani"
+  },
+  "continuous": {
+   "en": "he is feeding",
+   "sr": "on sada hrani"
+  },
+  "past": {
+   "en": "he fed",
+   "sr": "on je hranio"
+  },
+  "perfect": {
+   "en": "he has fed",
+   "sr": "on je hranio"
+  },
+  "future": {
+   "en": "he will feed",
+   "sr": "on će hraniti"
+  },
+  "participle": {
+   "en": "fed",
+   "sr": "hranjen"
+  }
+ },
+ {
+  "id": "a2:538",
+  "infinitive": {
+   "en": "feel",
+   "sr": "osetiti • osećati"
+  },
+  "present": {
+   "en": "I feel · he feels",
+   "sr": "ja osećam · on oseća"
+  },
+  "continuous": {
+   "en": "he is feeling",
+   "sr": "on sada oseća"
+  },
+  "past": {
+   "en": "he felt",
+   "sr": "on je osetio"
+  },
+  "perfect": {
+   "en": "he has felt",
+   "sr": "on je osetio"
+  },
+  "future": {
+   "en": "he will feel",
+   "sr": "on će osetiti"
+  },
+  "participle": {
+   "en": "felt",
+   "sr": "osećan"
+  }
+ },
+ {
+  "id": "b1:1460",
+  "infinitive": {
+   "en": "fight",
+   "sr": "boriti se"
+  },
+  "present": {
+   "en": "I fight · he fights",
+   "sr": "ja se borim · on se bori"
+  },
+  "continuous": {
+   "en": "he is fighting",
+   "sr": "on se sada bori"
+  },
+  "past": {
+   "en": "he fought",
+   "sr": "on se borio"
+  },
+  "perfect": {
+   "en": "he has fought",
+   "sr": "on se borio"
+  },
+  "future": {
+   "en": "he will fight",
+   "sr": "on će se boriti"
+  },
+  "participle": {
+   "en": "fought",
+   "sr": "borio se"
+  }
+ },
+ {
+  "id": "a1:187",
+  "infinitive": {
+   "en": "find",
+   "sr": "naći • nalaziti"
+  },
+  "present": {
+   "en": "I find · he finds",
+   "sr": "ja nalazim · on nalazi"
+  },
+  "continuous": {
+   "en": "he is finding",
+   "sr": "on sada nalazi"
+  },
+  "past": {
+   "en": "he found",
+   "sr": "on je našao"
+  },
+  "perfect": {
+   "en": "he has found",
+   "sr": "on je našao"
+  },
+  "future": {
+   "en": "he will find",
+   "sr": "on će naći"
+  },
+  "participle": {
+   "en": "found",
+   "sr": "nađen"
+  }
+ },
+ {
+  "id": "a1:471",
+  "infinitive": {
+   "en": "fit",
+   "sr": "pristajati • odgovarati"
+  },
+  "present": {
+   "en": "it fits",
+   "sr": "ono pristaje"
+  },
+  "continuous": {
+   "en": "",
+   "sr": ""
+  },
+  "past": {
+   "en": "it fitted",
+   "sr": "ono je pristajalo"
+  },
+  "perfect": {
+   "en": "it has fitted",
+   "sr": "ono je pristajalo"
+  },
+  "future": {
+   "en": "it will fit",
+   "sr": "ono će pristajati"
+  },
+  "participle": {
+   "en": "fitted",
+   "sr": "pristajao"
+  }
+ },
+ {
+  "id": "b1:910",
+  "infinitive": {
+   "en": "flee",
+   "sr": "pobeći • bežati"
+  },
+  "present": {
+   "en": "I flee · he flees",
+   "sr": "ja bežim · on beži"
+  },
+  "continuous": {
+   "en": "he is fleeing",
+   "sr": "on sada beži"
+  },
+  "past": {
+   "en": "he fled",
+   "sr": "on je pobegao"
+  },
+  "perfect": {
+   "en": "he has fled",
+   "sr": "on je pobegao"
+  },
+  "future": {
+   "en": "he will flee",
+   "sr": "on će pobeći"
+  },
+  "participle": {
+   "en": "fled",
+   "sr": "pobegao"
+  }
+ },
+ {
+  "id": "a1:192",
+  "infinitive": {
+   "en": "fly",
+   "sr": "leteti"
+  },
+  "present": {
+   "en": "I fly · he flies",
+   "sr": "ja letim · on leti"
+  },
+  "continuous": {
+   "en": "he is flying",
+   "sr": "on sada leti"
+  },
+  "past": {
+   "en": "he flew",
+   "sr": "on je leteo"
+  },
+  "perfect": {
+   "en": "he has flown",
+   "sr": "on je leteo"
+  },
+  "future": {
+   "en": "he will fly",
+   "sr": "on će leteti"
+  },
+  "participle": {
+   "en": "flown",
+   "sr": "leteo"
+  }
+ },
+ {
+  "id": "a2:1508",
+  "infinitive": {
+   "en": "forbid",
+   "sr": "zabraniti • zabranjivati"
+  },
+  "present": {
+   "en": "I forbid · he forbids",
+   "sr": "ja zabranjujem · on zabranjuje"
+  },
+  "continuous": {
+   "en": "he is forbidding",
+   "sr": "on sada zabranjuje"
+  },
+  "past": {
+   "en": "he forbade",
+   "sr": "on je zabranio"
+  },
+  "perfect": {
+   "en": "he has forbidden",
+   "sr": "on je zabranio"
+  },
+  "future": {
+   "en": "he will forbid",
+   "sr": "on će zabraniti"
+  },
+  "participle": {
+   "en": "forbidden",
+   "sr": "zabranjen"
+  }
+ },
+ {
+  "id": "b2:1985",
+  "infinitive": {
+   "en": "foresee",
+   "sr": "predvideti • predviđati"
+  },
+  "present": {
+   "en": "I foresee · he foresees",
+   "sr": "ja predviđam · on predviđa"
+  },
+  "continuous": {
+   "en": "he is foreseeing",
+   "sr": "on sada predviđa"
+  },
+  "past": {
+   "en": "he foresaw",
+   "sr": "on je predvideo"
+  },
+  "perfect": {
+   "en": "he has foreseen",
+   "sr": "on je predvideo"
+  },
+  "future": {
+   "en": "he will foresee",
+   "sr": "on će predvideti"
+  },
+  "participle": {
+   "en": "foreseen",
+   "sr": "predviđen"
+  }
+ },
+ {
+  "id": "a2:1513",
+  "infinitive": {
+   "en": "forget",
+   "sr": "zaboraviti • zaboravljati"
+  },
+  "present": {
+   "en": "I forget · he forgets",
+   "sr": "ja zaboravljam · on zaboravlja"
+  },
+  "continuous": {
+   "en": "he is forgetting",
+   "sr": "on sada zaboravlja"
+  },
+  "past": {
+   "en": "he forgot",
+   "sr": "on je zaboravio"
+  },
+  "perfect": {
+   "en": "he has forgotten",
+   "sr": "on je zaboravio"
+  },
+  "future": {
+   "en": "he will forget",
+   "sr": "on će zaboraviti"
+  },
+  "participle": {
+   "en": "forgotten",
+   "sr": "zaboravljen"
+  }
+ },
+ {
+  "id": "b1:3130",
+  "infinitive": {
+   "en": "forgive",
+   "sr": "oprostiti • opraštati"
+  },
+  "present": {
+   "en": "I forgive · he forgives",
+   "sr": "ja opraštam · on oprašta"
+  },
+  "continuous": {
+   "en": "he is forgiving",
+   "sr": "on sada oprašta"
+  },
+  "past": {
+   "en": "he forgave",
+   "sr": "on je oprostio"
+  },
+  "perfect": {
+   "en": "he has forgiven",
+   "sr": "on je oprostio"
+  },
+  "future": {
+   "en": "he will forgive",
+   "sr": "on će oprostiti"
+  },
+  "participle": {
+   "en": "forgiven",
+   "sr": "oprošten"
+  }
+ },
+ {
+  "id": "a2:527",
+  "infinitive": {
+   "en": "freeze",
+   "sr": "smrzavati se"
+  },
+  "present": {
+   "en": "I freeze · he freezes",
+   "sr": "ja se smrzavam · on se smrzava"
+  },
+  "continuous": {
+   "en": "he is freezing",
+   "sr": "on se sada smrzava"
+  },
+  "past": {
+   "en": "he froze",
+   "sr": "on se smrzavao"
+  },
+  "perfect": {
+   "en": "he has frozen",
+   "sr": "on se smrzavao"
+  },
+  "future": {
+   "en": "he will freeze",
+   "sr": "on će se smrzavati"
+  },
+  "participle": {
+   "en": "frozen",
+   "sr": "smrzavao se"
+  }
+ },
+ {
+  "id": "a1:82",
+  "infinitive": {
+   "en": "get",
+   "sr": "dobiti • dobijati"
+  },
+  "present": {
+   "en": "I get · he gets",
+   "sr": "ja dobijam · on dobija"
+  },
+  "continuous": {
+   "en": "he is getting",
+   "sr": "on sada dobija"
+  },
+  "past": {
+   "en": "he got",
+   "sr": "on je dobio"
+  },
+  "perfect": {
+   "en": "he has got",
+   "sr": "on je dobio"
+  },
+  "future": {
+   "en": "he will get",
+   "sr": "on će dobiti"
+  },
+  "participle": {
+   "en": "got",
+   "sr": "dobijen"
+  }
+ },
+ {
+  "id": "a1:223",
+  "infinitive": {
+   "en": "give",
+   "sr": "dati • davati"
+  },
+  "present": {
+   "en": "I give · he gives",
+   "sr": "ja dajem · on daje"
+  },
+  "continuous": {
+   "en": "he is giving",
+   "sr": "on sada daje"
+  },
+  "past": {
+   "en": "he gave",
+   "sr": "on je dao"
+  },
+  "perfect": {
+   "en": "he has given",
+   "sr": "on je dao"
+  },
+  "future": {
+   "en": "he will give",
+   "sr": "on će dati"
+  },
+  "participle": {
+   "en": "given",
+   "sr": "dat"
+  }
+ },
+ {
+  "id": "a1:227",
+  "infinitive": {
+   "en": "go",
+   "sr": "ići"
+  },
+  "present": {
+   "en": "I go · he goes",
+   "sr": "ja idem · on ide"
+  },
+  "continuous": {
+   "en": "he is going",
+   "sr": "on sada ide"
+  },
+  "past": {
+   "en": "he went",
+   "sr": "on je išao"
+  },
+  "perfect": {
+   "en": "he has gone",
+   "sr": "on je išao"
+  },
+  "future": {
+   "en": "he will go",
+   "sr": "on će ići"
+  },
+  "participle": {
+   "en": "gone",
+   "sr": "išao"
+  }
+ },
+ {
+  "id": "b1:1817",
+  "infinitive": {
+   "en": "grind",
+   "sr": "samleti • mleti"
+  },
+  "present": {
+   "en": "I grind · he grinds",
+   "sr": "ja meljem · on melje"
+  },
+  "continuous": {
+   "en": "he is grinding",
+   "sr": "on sada melje"
+  },
+  "past": {
+   "en": "he ground",
+   "sr": "on je samleo"
+  },
+  "perfect": {
+   "en": "he has ground",
+   "sr": "on je samleo"
+  },
+  "future": {
+   "en": "he will grind",
+   "sr": "on će samleti"
+  },
+  "participle": {
+   "en": "ground",
+   "sr": "samleven"
+  }
+ },
+ {
+  "id": "a2:1547",
+  "infinitive": {
+   "en": "grow",
+   "sr": "rasti"
+  },
+  "present": {
+   "en": "I grow · he grows",
+   "sr": "ja rastem · on raste"
+  },
+  "continuous": {
+   "en": "he is growing",
+   "sr": "on sada raste"
+  },
+  "past": {
+   "en": "he grew",
+   "sr": "on je rastao"
+  },
+  "perfect": {
+   "en": "he has grown",
+   "sr": "on je rastao"
+  },
+  "future": {
+   "en": "he will grow",
+   "sr": "on će rasti"
+  },
+  "participle": {
+   "en": "grown",
+   "sr": "rastao"
+  }
+ },
+ {
+  "id": "a2:631",
+  "infinitive": {
+   "en": "hang",
+   "sr": "visiti"
+  },
+  "present": {
+   "en": "I hang · he hangs",
+   "sr": "ja visim · on visi"
+  },
+  "continuous": {
+   "en": "he is hanging",
+   "sr": "on sada visi"
+  },
+  "past": {
+   "en": "he hung",
+   "sr": "on je visio"
+  },
+  "perfect": {
+   "en": "he has hung",
+   "sr": "on je visio"
+  },
+  "future": {
+   "en": "he will hang",
+   "sr": "on će visiti"
+  },
+  "participle": {
+   "en": "hung",
+   "sr": "visio"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "hear",
+   "sr": "čuti"
+  },
+  "present": {
+   "en": "I hear · he hears",
+   "sr": "ja čujem · on čuje"
+  },
+  "continuous": {
+   "en": "",
+   "sr": ""
+  },
+  "past": {
+   "en": "he heard",
+   "sr": "on je čuo"
+  },
+  "perfect": {
+   "en": "he has heard",
+   "sr": "on je čuo"
+  },
+  "future": {
+   "en": "he will hear",
+   "sr": "on će čuti"
+  },
+  "participle": {
+   "en": "heard",
+   "sr": "čuven"
+  }
+ },
+ {
+  "id": "a2:1525",
+  "infinitive": {
+   "en": "hide",
+   "sr": "sakriti • sakrivati"
+  },
+  "present": {
+   "en": "I hide · he hides",
+   "sr": "ja sakrivam · on sakriva"
+  },
+  "continuous": {
+   "en": "he is hiding",
+   "sr": "on sada sakriva"
+  },
+  "past": {
+   "en": "he hid",
+   "sr": "on je sakrio"
+  },
+  "perfect": {
+   "en": "he has hidden",
+   "sr": "on je sakrio"
+  },
+  "future": {
+   "en": "he will hide",
+   "sr": "on će sakriti"
+  },
+  "participle": {
+   "en": "hidden",
+   "sr": "sakriven"
+  }
+ },
+ {
+  "id": "a2:1225",
+  "infinitive": {
+   "en": "hit",
+   "sr": "udariti • udarati"
+  },
+  "present": {
+   "en": "I hit · he hits",
+   "sr": "ja udaram · on udara"
+  },
+  "continuous": {
+   "en": "he is hitting",
+   "sr": "on sada udara"
+  },
+  "past": {
+   "en": "he hit",
+   "sr": "on je udario"
+  },
+  "perfect": {
+   "en": "he has hit",
+   "sr": "on je udario"
+  },
+  "future": {
+   "en": "he will hit",
+   "sr": "on će udariti"
+  },
+  "participle": {
+   "en": "hit",
+   "sr": "udaren"
+  }
+ },
+ {
+  "id": "a1:265",
+  "infinitive": {
+   "en": "hold",
+   "sr": "držati"
+  },
+  "present": {
+   "en": "I hold · he holds",
+   "sr": "ja držim · on drži"
+  },
+  "continuous": {
+   "en": "he is holding",
+   "sr": "on sada drži"
+  },
+  "past": {
+   "en": "he held",
+   "sr": "on je držao"
+  },
+  "perfect": {
+   "en": "he has held",
+   "sr": "on je držao"
+  },
+  "future": {
+   "en": "he will hold",
+   "sr": "on će držati"
+  },
+  "participle": {
+   "en": "held",
+   "sr": "držan"
+  }
+ },
+ {
+  "id": "a2:1569",
+  "infinitive": {
+   "en": "hurt",
+   "sr": "povrediti • povređivati"
+  },
+  "present": {
+   "en": "I hurt · he hurts",
+   "sr": "ja povređujem · on povređuje"
+  },
+  "continuous": {
+   "en": "he is hurting",
+   "sr": "on sada povređuje"
+  },
+  "past": {
+   "en": "he hurt",
+   "sr": "on je povredio"
+  },
+  "perfect": {
+   "en": "he has hurt",
+   "sr": "on je povredio"
+  },
+  "future": {
+   "en": "he will hurt",
+   "sr": "on će povrediti"
+  },
+  "participle": {
+   "en": "hurt",
+   "sr": "povređen"
+  }
+ },
+ {
+  "id": "a2:221",
+  "infinitive": {
+   "en": "keep",
+   "sr": "zadržati • zadržavati"
+  },
+  "present": {
+   "en": "I keep · he keeps",
+   "sr": "ja zadržavam · on zadržava"
+  },
+  "continuous": {
+   "en": "he is keeping",
+   "sr": "on sada zadržava"
+  },
+  "past": {
+   "en": "he kept",
+   "sr": "on je zadržao"
+  },
+  "perfect": {
+   "en": "he has kept",
+   "sr": "on je zadržao"
+  },
+  "future": {
+   "en": "he will keep",
+   "sr": "on će zadržati"
+  },
+  "participle": {
+   "en": "kept",
+   "sr": "zadržan"
+  }
+ },
+ {
+  "id": "a2:822",
+  "infinitive": {
+   "en": "kneel",
+   "sr": "klečati"
+  },
+  "present": {
+   "en": "I kneel · he kneels",
+   "sr": "ja klečim · on kleči"
+  },
+  "continuous": {
+   "en": "he is kneeling",
+   "sr": "on sada kleči"
+  },
+  "past": {
+   "en": "he knelt",
+   "sr": "on je klečao"
+  },
+  "perfect": {
+   "en": "he has knelt",
+   "sr": "on je klečao"
+  },
+  "future": {
+   "en": "he will kneel",
+   "sr": "on će klečati"
+  },
+  "participle": {
+   "en": "knelt",
+   "sr": "klečao"
+  }
+ },
+ {
+  "id": "a1:311",
+  "infinitive": {
+   "en": "know",
+   "sr": "znati"
+  },
+  "present": {
+   "en": "I know · he knows",
+   "sr": "ja znam · on zna"
+  },
+  "continuous": {
+   "en": "",
+   "sr": ""
+  },
+  "past": {
+   "en": "he knew",
+   "sr": "on je znao"
+  },
+  "perfect": {
+   "en": "he has known",
+   "sr": "on je znao"
+  },
+  "future": {
+   "en": "he will know",
+   "sr": "on će znati"
+  },
+  "participle": {
+   "en": "known",
+   "sr": "znan"
+  }
+ },
+ {
+  "id": "a2:889",
+  "infinitive": {
+   "en": "lay",
+   "sr": "položiti • polagati"
+  },
+  "present": {
+   "en": "I lay · he lays",
+   "sr": "ja polažem · on polaže"
+  },
+  "continuous": {
+   "en": "he is laying",
+   "sr": "on sada polaže"
+  },
+  "past": {
+   "en": "he laid",
+   "sr": "on je položio"
+  },
+  "perfect": {
+   "en": "he has laid",
+   "sr": "on je položio"
+  },
+  "future": {
+   "en": "he will lay",
+   "sr": "on će položiti"
+  },
+  "participle": {
+   "en": "laid",
+   "sr": "položen"
+  }
+ },
+ {
+  "id": "a2:539",
+  "infinitive": {
+   "en": "lead",
+   "sr": "voditi"
+  },
+  "present": {
+   "en": "I lead · he leads",
+   "sr": "ja vodim · on vodi"
+  },
+  "continuous": {
+   "en": "he is leading",
+   "sr": "on sada vodi"
+  },
+  "past": {
+   "en": "he led",
+   "sr": "on je vodio"
+  },
+  "perfect": {
+   "en": "he has led",
+   "sr": "on je vodio"
+  },
+  "future": {
+   "en": "he will lead",
+   "sr": "on će voditi"
+  },
+  "participle": {
+   "en": "led",
+   "sr": "vođen"
+  }
+ },
+ {
+  "id": "b1:120",
+  "infinitive": {
+   "en": "lean",
+   "sr": "nasloniti se • naslanjati se"
+  },
+  "present": {
+   "en": "I lean · he leans",
+   "sr": "ja se naslanjam · on se naslanja"
+  },
+  "continuous": {
+   "en": "he is leaning",
+   "sr": "on se sada naslanja"
+  },
+  "past": {
+   "en": "he leaned / leant",
+   "sr": "on se naslonio"
+  },
+  "perfect": {
+   "en": "he has leaned / leant",
+   "sr": "on se naslonio"
+  },
+  "future": {
+   "en": "he will lean",
+   "sr": "on će se nasloniti"
+  },
+  "participle": {
+   "en": "leaned / leant",
+   "sr": "naslonio se"
+  }
+ },
+ {
+  "id": "a1:4",
+  "infinitive": {
+   "en": "learn",
+   "sr": "učiti"
+  },
+  "present": {
+   "en": "I learn · he learns",
+   "sr": "ja učim · on uči"
+  },
+  "continuous": {
+   "en": "he is learning",
+   "sr": "on sada uči"
+  },
+  "past": {
+   "en": "he learnt / learned",
+   "sr": "on je učio"
+  },
+  "perfect": {
+   "en": "he has learnt / learned",
+   "sr": "on je učio"
+  },
+  "future": {
+   "en": "he will learn",
+   "sr": "on će učiti"
+  },
+  "participle": {
+   "en": "learnt / learned",
+   "sr": "učen"
+  }
+ },
+ {
+  "id": "a2:2",
+  "infinitive": {
+   "en": "leave",
+   "sr": "otići • odlaziti"
+  },
+  "present": {
+   "en": "I leave · he leaves",
+   "sr": "ja odlazim · on odlazi"
+  },
+  "continuous": {
+   "en": "he is leaving",
+   "sr": "on sada odlazi"
+  },
+  "past": {
+   "en": "he left",
+   "sr": "on je otišao"
+  },
+  "perfect": {
+   "en": "he has left",
+   "sr": "on je otišao"
+  },
+  "future": {
+   "en": "he will leave",
+   "sr": "on će otići"
+  },
+  "participle": {
+   "en": "left",
+   "sr": "otišao"
+  }
+ },
+ {
+  "id": "a2:877",
+  "infinitive": {
+   "en": "lend",
+   "sr": "pozajmiti • pozajmljivati"
+  },
+  "present": {
+   "en": "I lend · he lends",
+   "sr": "ja pozajmljujem · on pozajmljuje"
+  },
+  "continuous": {
+   "en": "he is lending",
+   "sr": "on sada pozajmljuje"
+  },
+  "past": {
+   "en": "he lent",
+   "sr": "on je pozajmio"
+  },
+  "perfect": {
+   "en": "he has lent",
+   "sr": "on je pozajmio"
+  },
+  "future": {
+   "en": "he will lend",
+   "sr": "on će pozajmiti"
+  },
+  "participle": {
+   "en": "lent",
+   "sr": "pozajmljen"
+  }
+ },
+ {
+  "id": "a1:356",
+  "infinitive": {
+   "en": "let",
+   "sr": "pustiti • puštati"
+  },
+  "present": {
+   "en": "I let · he lets",
+   "sr": "ja puštam · on pušta"
+  },
+  "continuous": {
+   "en": "he is letting",
+   "sr": "on sada pušta"
+  },
+  "past": {
+   "en": "he let",
+   "sr": "on je pustio"
+  },
+  "perfect": {
+   "en": "he has let",
+   "sr": "on je pustio"
+  },
+  "future": {
+   "en": "he will let",
+   "sr": "on će pustiti"
+  },
+  "participle": {
+   "en": "let",
+   "sr": "pušten"
+  }
+ },
+ {
+  "id": "a1:377",
+  "infinitive": {
+   "en": "lie",
+   "sr": "ležati"
+  },
+  "present": {
+   "en": "I lie · he lies",
+   "sr": "ja ležim · on leži"
+  },
+  "continuous": {
+   "en": "he is lying",
+   "sr": "on sada leži"
+  },
+  "past": {
+   "en": "he lay",
+   "sr": "on je ležao"
+  },
+  "perfect": {
+   "en": "he has lain",
+   "sr": "on je ležao"
+  },
+  "future": {
+   "en": "he will lie",
+   "sr": "on će ležati"
+  },
+  "participle": {
+   "en": "lain",
+   "sr": "ležao"
+  }
+ },
+ {
+  "id": "a2:75",
+  "infinitive": {
+   "en": "light",
+   "sr": "zapaliti • paliti"
+  },
+  "present": {
+   "en": "I light · he lights",
+   "sr": "ja palim · on pali"
+  },
+  "continuous": {
+   "en": "he is lighting",
+   "sr": "on sada pali"
+  },
+  "past": {
+   "en": "he lit",
+   "sr": "on je zapalio"
+  },
+  "perfect": {
+   "en": "he has lit",
+   "sr": "on je zapalio"
+  },
+  "future": {
+   "en": "he will light",
+   "sr": "on će zapaliti"
+  },
+  "participle": {
+   "en": "lit",
+   "sr": "zapaljen"
+  }
+ },
+ {
+  "id": "a1:620",
+  "infinitive": {
+   "en": "lose",
+   "sr": "izgubiti • gubiti"
+  },
+  "present": {
+   "en": "I lose · he loses",
+   "sr": "ja gubim · on gubi"
+  },
+  "continuous": {
+   "en": "he is losing",
+   "sr": "on sada gubi"
+  },
+  "past": {
+   "en": "he lost",
+   "sr": "on je izgubio"
+  },
+  "perfect": {
+   "en": "he has lost",
+   "sr": "on je izgubio"
+  },
+  "future": {
+   "en": "he will lose",
+   "sr": "on će izgubiti"
+  },
+  "participle": {
+   "en": "lost",
+   "sr": "izgubljen"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "make",
+   "sr": "napraviti • praviti"
+  },
+  "present": {
+   "en": "I make · he makes",
+   "sr": "ja pravim · on pravi"
+  },
+  "continuous": {
+   "en": "he is making",
+   "sr": "on sada pravi"
+  },
+  "past": {
+   "en": "he made",
+   "sr": "on je napravio"
+  },
+  "perfect": {
+   "en": "he has made",
+   "sr": "on je napravio"
+  },
+  "future": {
+   "en": "he will make",
+   "sr": "on će napraviti"
+  },
+  "participle": {
+   "en": "made",
+   "sr": "napravljen"
+  }
+ },
+ {
+  "id": "a1:75",
+  "infinitive": {
+   "en": "mean",
+   "sr": "misliti (hteti reći) • značiti"
+  },
+  "present": {
+   "en": "I mean · he means",
+   "sr": "ja mislim · on misli"
+  },
+  "continuous": {
+   "en": "",
+   "sr": ""
+  },
+  "past": {
+   "en": "he meant",
+   "sr": "on je mislio"
+  },
+  "perfect": {
+   "en": "he has meant",
+   "sr": "on je mislio"
+  },
+  "future": {
+   "en": "he will mean",
+   "sr": "on će misliti"
+  },
+  "participle": {
+   "en": "meant",
+   "sr": "mislio"
+  }
+ },
+ {
+  "id": "a2:1300",
+  "infinitive": {
+   "en": "meet",
+   "sr": "sastati se • sastajati se"
+  },
+  "present": {
+   "en": "I meet · he meets",
+   "sr": "ja se sastajem · on se sastaje"
+  },
+  "continuous": {
+   "en": "he is meeting",
+   "sr": "on se sada sastaje"
+  },
+  "past": {
+   "en": "he met",
+   "sr": "on se sastao"
+  },
+  "perfect": {
+   "en": "he has met",
+   "sr": "on se sastao"
+  },
+  "future": {
+   "en": "he will meet",
+   "sr": "on će se sastati"
+  },
+  "participle": {
+   "en": "met",
+   "sr": "sastao se"
+  }
+ },
+ {
+  "id": "b1:1396",
+  "infinitive": {
+   "en": "mislead",
+   "sr": "zavarati • zavaravati"
+  },
+  "present": {
+   "en": "I mislead · he misleads",
+   "sr": "ja zavaravam · on zavarava"
+  },
+  "continuous": {
+   "en": "he is misleading",
+   "sr": "on sada zavarava"
+  },
+  "past": {
+   "en": "he misled",
+   "sr": "on je zavarao"
+  },
+  "perfect": {
+   "en": "he has misled",
+   "sr": "on je zavarao"
+  },
+  "future": {
+   "en": "he will mislead",
+   "sr": "on će zavarati"
+  },
+  "participle": {
+   "en": "misled",
+   "sr": "zavaran"
+  }
+ },
+ {
+  "id": "b1:1816",
+  "infinitive": {
+   "en": "mow",
+   "sr": "kositi"
+  },
+  "present": {
+   "en": "I mow · he mows",
+   "sr": "ja kosim · on kosi"
+  },
+  "continuous": {
+   "en": "he is mowing",
+   "sr": "on sada kosi"
+  },
+  "past": {
+   "en": "he mowed",
+   "sr": "on je kosio"
+  },
+  "perfect": {
+   "en": "he has mown / mowed",
+   "sr": "on je kosio"
+  },
+  "future": {
+   "en": "he will mow",
+   "sr": "on će kositi"
+  },
+  "participle": {
+   "en": "mown / mowed",
+   "sr": "košen"
+  }
+ },
+ {
+  "id": "b1:2958",
+  "infinitive": {
+   "en": "overcome",
+   "sr": "savladati • savlađivati"
+  },
+  "present": {
+   "en": "I overcome · he overcomes",
+   "sr": "ja savlađujem · on savlađuje"
+  },
+  "continuous": {
+   "en": "he is overcoming",
+   "sr": "on sada savlađuje"
+  },
+  "past": {
+   "en": "he overcame",
+   "sr": "on je savladao"
+  },
+  "perfect": {
+   "en": "he has overcome",
+   "sr": "on je savladao"
+  },
+  "future": {
+   "en": "he will overcome",
+   "sr": "on će savladati"
+  },
+  "participle": {
+   "en": "overcome",
+   "sr": "savladan"
+  }
+ },
+ {
+  "id": "b1:3101",
+  "infinitive": {
+   "en": "oversleep",
+   "sr": "uspavati se • uspavljivati se"
+  },
+  "present": {
+   "en": "I oversleep · he oversleeps",
+   "sr": "ja se uspavljujem · on se uspavljuje"
+  },
+  "continuous": {
+   "en": "he is oversleeping",
+   "sr": "on se sada uspavljuje"
+  },
+  "past": {
+   "en": "he overslept",
+   "sr": "on se uspavao"
+  },
+  "perfect": {
+   "en": "he has overslept",
+   "sr": "on se uspavao"
+  },
+  "future": {
+   "en": "he will oversleep",
+   "sr": "on će se uspavati"
+  },
+  "participle": {
+   "en": "overslept",
+   "sr": "uspavao se"
+  }
+ },
+ {
+  "id": "b1:2948",
+  "infinitive": {
+   "en": "overtake",
+   "sr": "preteći • preticati"
+  },
+  "present": {
+   "en": "I overtake · he overtakes",
+   "sr": "ja pretičem · on pretiče"
+  },
+  "continuous": {
+   "en": "he is overtaking",
+   "sr": "on sada pretiče"
+  },
+  "past": {
+   "en": "he overtook",
+   "sr": "on je pretekao"
+  },
+  "perfect": {
+   "en": "he has overtaken",
+   "sr": "on je pretekao"
+  },
+  "future": {
+   "en": "he will overtake",
+   "sr": "on će preteći"
+  },
+  "participle": {
+   "en": "overtaken",
+   "sr": "pretečen"
+  }
+ },
+ {
+  "id": "a1:778",
+  "infinitive": {
+   "en": "pay",
+   "sr": "platiti • plaćati"
+  },
+  "present": {
+   "en": "I pay · he pays",
+   "sr": "ja plaćam · on plaća"
+  },
+  "continuous": {
+   "en": "he is paying",
+   "sr": "on sada plaća"
+  },
+  "past": {
+   "en": "he paid",
+   "sr": "on je platio"
+  },
+  "perfect": {
+   "en": "he has paid",
+   "sr": "on je platio"
+  },
+  "future": {
+   "en": "he will pay",
+   "sr": "on će platiti"
+  },
+  "participle": {
+   "en": "paid",
+   "sr": "plaćen"
+  }
+ },
+ {
+  "id": "b1:424",
+  "infinitive": {
+   "en": "prove",
+   "sr": "dokazati • dokazivati"
+  },
+  "present": {
+   "en": "I prove · he proves",
+   "sr": "ja dokazujem · on dokazuje"
+  },
+  "continuous": {
+   "en": "he is proving",
+   "sr": "on sada dokazuje"
+  },
+  "past": {
+   "en": "he proved",
+   "sr": "on je dokazao"
+  },
+  "perfect": {
+   "en": "he has proved / proven",
+   "sr": "on je dokazao"
+  },
+  "future": {
+   "en": "he will prove",
+   "sr": "on će dokazati"
+  },
+  "participle": {
+   "en": "proved / proven",
+   "sr": "dokazan"
+  }
+ },
+ {
+  "id": "a1:363",
+  "infinitive": {
+   "en": "put",
+   "sr": "staviti • stavljati"
+  },
+  "present": {
+   "en": "I put · he puts",
+   "sr": "ja stavljam · on stavlja"
+  },
+  "continuous": {
+   "en": "he is putting",
+   "sr": "on sada stavlja"
+  },
+  "past": {
+   "en": "he put",
+   "sr": "on je stavio"
+  },
+  "perfect": {
+   "en": "he has put",
+   "sr": "on je stavio"
+  },
+  "future": {
+   "en": "he will put",
+   "sr": "on će staviti"
+  },
+  "participle": {
+   "en": "put",
+   "sr": "stavljen"
+  }
+ },
+ {
+  "id": "a1:369",
+  "infinitive": {
+   "en": "read",
+   "sr": "čitati"
+  },
+  "present": {
+   "en": "I read · he reads",
+   "sr": "ja čitam · on čita"
+  },
+  "continuous": {
+   "en": "he is reading",
+   "sr": "on sada čita"
+  },
+  "past": {
+   "en": "he read",
+   "sr": "on je čitao"
+  },
+  "perfect": {
+   "en": "he has read",
+   "sr": "on je čitao"
+  },
+  "future": {
+   "en": "he will read",
+   "sr": "on će čitati"
+  },
+  "participle": {
+   "en": "read",
+   "sr": "čitan"
+  }
+ },
+ {
+  "id": "a2:1150",
+  "infinitive": {
+   "en": "ride",
+   "sr": "jahati"
+  },
+  "present": {
+   "en": "I ride · he rides",
+   "sr": "ja jašem · on jaše"
+  },
+  "continuous": {
+   "en": "he is riding",
+   "sr": "on sada jaše"
+  },
+  "past": {
+   "en": "he rode",
+   "sr": "on je jahao"
+  },
+  "perfect": {
+   "en": "he has ridden",
+   "sr": "on je jahao"
+  },
+  "future": {
+   "en": "he will ride",
+   "sr": "on će jahati"
+  },
+  "participle": {
+   "en": "ridden",
+   "sr": "jahao"
+  }
+ },
+ {
+  "id": "a2:817",
+  "infinitive": {
+   "en": "ring",
+   "sr": "zvoniti"
+  },
+  "present": {
+   "en": "I ring · he rings",
+   "sr": "ja zvonim · on zvoni"
+  },
+  "continuous": {
+   "en": "he is ringing",
+   "sr": "on sada zvoni"
+  },
+  "past": {
+   "en": "he rang",
+   "sr": "on je zvonio"
+  },
+  "perfect": {
+   "en": "he has rung",
+   "sr": "on je zvonio"
+  },
+  "future": {
+   "en": "he will ring",
+   "sr": "on će zvoniti"
+  },
+  "participle": {
+   "en": "rung",
+   "sr": "zvonio"
+  }
+ },
+ {
+  "id": "a2:116",
+  "infinitive": {
+   "en": "rise",
+   "sr": "dići se • dizati se"
+  },
+  "present": {
+   "en": "I rise · he rises",
+   "sr": "ja se dižem · on se diže"
+  },
+  "continuous": {
+   "en": "he is rising",
+   "sr": "on se sada diže"
+  },
+  "past": {
+   "en": "he rose",
+   "sr": "on se digao"
+  },
+  "perfect": {
+   "en": "he has risen",
+   "sr": "on se digao"
+  },
+  "future": {
+   "en": "he will rise",
+   "sr": "on će se dići"
+  },
+  "participle": {
+   "en": "risen",
+   "sr": "digao se"
+  }
+ },
+ {
+  "id": "a1:357",
+  "infinitive": {
+   "en": "run",
+   "sr": "trčati"
+  },
+  "present": {
+   "en": "I run · he runs",
+   "sr": "ja trčim · on trči"
+  },
+  "continuous": {
+   "en": "he is running",
+   "sr": "on sada trči"
+  },
+  "past": {
+   "en": "he ran",
+   "sr": "on je trčao"
+  },
+  "perfect": {
+   "en": "he has run",
+   "sr": "on je trčao"
+  },
+  "future": {
+   "en": "he will run",
+   "sr": "on će trčati"
+  },
+  "participle": {
+   "en": "run",
+   "sr": "trčao"
+  }
+ },
+ {
+  "id": "a1:505",
+  "infinitive": {
+   "en": "say",
+   "sr": "reći • kazati"
+  },
+  "present": {
+   "en": "I say · he says",
+   "sr": "ja kažem · on kaže"
+  },
+  "continuous": {
+   "en": "he is saying",
+   "sr": "on sada kaže"
+  },
+  "past": {
+   "en": "he said",
+   "sr": "on je rekao"
+  },
+  "perfect": {
+   "en": "he has said",
+   "sr": "on je rekao"
+  },
+  "future": {
+   "en": "he will say",
+   "sr": "on će reći"
+  },
+  "participle": {
+   "en": "said",
+   "sr": "rečen"
+  }
+ },
+ {
+  "id": "a1:539",
+  "infinitive": {
+   "en": "see",
+   "sr": "videti"
+  },
+  "present": {
+   "en": "I see · he sees",
+   "sr": "ja vidim · on vidi"
+  },
+  "continuous": {
+   "en": "",
+   "sr": ""
+  },
+  "past": {
+   "en": "he saw",
+   "sr": "on je video"
+  },
+  "perfect": {
+   "en": "he has seen",
+   "sr": "on je video"
+  },
+  "future": {
+   "en": "he will see",
+   "sr": "on će videti"
+  },
+  "participle": {
+   "en": "seen",
+   "sr": "viđen"
+  }
+ },
+ {
+  "id": "a1:619",
+  "infinitive": {
+   "en": "sell",
+   "sr": "prodati • prodavati"
+  },
+  "present": {
+   "en": "I sell · he sells",
+   "sr": "ja prodajem · on prodaje"
+  },
+  "continuous": {
+   "en": "he is selling",
+   "sr": "on sada prodaje"
+  },
+  "past": {
+   "en": "he sold",
+   "sr": "on je prodao"
+  },
+  "perfect": {
+   "en": "he has sold",
+   "sr": "on je prodao"
+  },
+  "future": {
+   "en": "he will sell",
+   "sr": "on će prodati"
+  },
+  "participle": {
+   "en": "sold",
+   "sr": "prodat"
+  }
+ },
+ {
+  "id": "a1:511",
+  "infinitive": {
+   "en": "send",
+   "sr": "poslati • slati"
+  },
+  "present": {
+   "en": "I send · he sends",
+   "sr": "ja šaljem · on šalje"
+  },
+  "continuous": {
+   "en": "he is sending",
+   "sr": "on sada šalje"
+  },
+  "past": {
+   "en": "he sent",
+   "sr": "on je poslao"
+  },
+  "perfect": {
+   "en": "he has sent",
+   "sr": "on je poslao"
+  },
+  "future": {
+   "en": "he will send",
+   "sr": "on će poslati"
+  },
+  "participle": {
+   "en": "sent",
+   "sr": "poslat"
+  }
+ },
+ {
+  "id": "b1:892",
+  "infinitive": {
+   "en": "set",
+   "sr": "odrediti • određivati"
+  },
+  "present": {
+   "en": "I set · he sets",
+   "sr": "ja određujem · on određuje"
+  },
+  "continuous": {
+   "en": "he is setting",
+   "sr": "on sada određuje"
+  },
+  "past": {
+   "en": "he set",
+   "sr": "on je odredio"
+  },
+  "perfect": {
+   "en": "he has set",
+   "sr": "on je odredio"
+  },
+  "future": {
+   "en": "he will set",
+   "sr": "on će odrediti"
+  },
+  "participle": {
+   "en": "set",
+   "sr": "određen"
+  }
+ },
+ {
+  "id": "a2:991",
+  "infinitive": {
+   "en": "sew",
+   "sr": "šiti"
+  },
+  "present": {
+   "en": "I sew · he sews",
+   "sr": "ja šijem · on šije"
+  },
+  "continuous": {
+   "en": "he is sewing",
+   "sr": "on sada šije"
+  },
+  "past": {
+   "en": "he sewed",
+   "sr": "on je šio"
+  },
+  "perfect": {
+   "en": "he has sewn / sewed",
+   "sr": "on je šio"
+  },
+  "future": {
+   "en": "he will sew",
+   "sr": "on će šiti"
+  },
+  "participle": {
+   "en": "sewn / sewed",
+   "sr": "šiven"
+  }
+ },
+ {
+  "id": "b1:2530",
+  "infinitive": {
+   "en": "shake",
+   "sr": "tresti"
+  },
+  "present": {
+   "en": "I shake · he shakes",
+   "sr": "ja tresem · on trese"
+  },
+  "continuous": {
+   "en": "he is shaking",
+   "sr": "on sada trese"
+  },
+  "past": {
+   "en": "he shook",
+   "sr": "on je tresao"
+  },
+  "perfect": {
+   "en": "he has shaken",
+   "sr": "on je tresao"
+  },
+  "future": {
+   "en": "he will shake",
+   "sr": "on će tresti"
+  },
+  "participle": {
+   "en": "shaken",
+   "sr": "tresen"
+  }
+ },
+ {
+  "id": "a2:1214",
+  "infinitive": {
+   "en": "shine",
+   "sr": "sijati"
+  },
+  "present": {
+   "en": "it shines",
+   "sr": "ono sija"
+  },
+  "continuous": {
+   "en": "it is shining",
+   "sr": "ono sada sija"
+  },
+  "past": {
+   "en": "it shone",
+   "sr": "ono je sijalo"
+  },
+  "perfect": {
+   "en": "it has shone",
+   "sr": "ono je sijalo"
+  },
+  "future": {
+   "en": "it will shine",
+   "sr": "ono će sijati"
+  },
+  "participle": {
+   "en": "shone",
+   "sr": "sijao"
+  }
+ },
+ {
+  "id": "a2:1219",
+  "infinitive": {
+   "en": "shoot",
+   "sr": "pucati"
+  },
+  "present": {
+   "en": "I shoot · he shoots",
+   "sr": "ja pucam · on puca"
+  },
+  "continuous": {
+   "en": "he is shooting",
+   "sr": "on sada puca"
+  },
+  "past": {
+   "en": "he shot",
+   "sr": "on je pucao"
+  },
+  "perfect": {
+   "en": "he has shot",
+   "sr": "on je pucao"
+  },
+  "future": {
+   "en": "he will shoot",
+   "sr": "on će pucati"
+  },
+  "participle": {
+   "en": "shot",
+   "sr": "pucao"
+  }
+ },
+ {
+  "id": "a2:1755",
+  "infinitive": {
+   "en": "show",
+   "sr": "pokazati • pokazivati"
+  },
+  "present": {
+   "en": "I show · he shows",
+   "sr": "ja pokazujem · on pokazuje"
+  },
+  "continuous": {
+   "en": "he is showing",
+   "sr": "on sada pokazuje"
+  },
+  "past": {
+   "en": "he showed",
+   "sr": "on je pokazao"
+  },
+  "perfect": {
+   "en": "he has shown / showed",
+   "sr": "on je pokazao"
+  },
+  "future": {
+   "en": "he will show",
+   "sr": "on će pokazati"
+  },
+  "participle": {
+   "en": "shown / showed",
+   "sr": "pokazan"
+  }
+ },
+ {
+  "id": "b2:549",
+  "infinitive": {
+   "en": "shrink",
+   "sr": "skupiti se • skupljati se"
+  },
+  "present": {
+   "en": "it shrinks",
+   "sr": "ono se skuplja"
+  },
+  "continuous": {
+   "en": "it is shrinking",
+   "sr": "ono se sada skuplja"
+  },
+  "past": {
+   "en": "it shrank",
+   "sr": "ono se skupilo"
+  },
+  "perfect": {
+   "en": "it has shrunk",
+   "sr": "ono se skupilo"
+  },
+  "future": {
+   "en": "it will shrink",
+   "sr": "ono će se skupiti"
+  },
+  "participle": {
+   "en": "shrunk",
+   "sr": "skupio se"
+  }
+ },
+ {
+  "id": "a1:673",
+  "infinitive": {
+   "en": "shut",
+   "sr": "zatvoriti • zatvarati"
+  },
+  "present": {
+   "en": "I shut · he shuts",
+   "sr": "ja zatvaram · on zatvara"
+  },
+  "continuous": {
+   "en": "he is shutting",
+   "sr": "on sada zatvara"
+  },
+  "past": {
+   "en": "he shut",
+   "sr": "on je zatvorio"
+  },
+  "perfect": {
+   "en": "he has shut",
+   "sr": "on je zatvorio"
+  },
+  "future": {
+   "en": "he will shut",
+   "sr": "on će zatvoriti"
+  },
+  "participle": {
+   "en": "shut",
+   "sr": "zatvoren"
+  }
+ },
+ {
+  "id": "a1:557",
+  "infinitive": {
+   "en": "sing",
+   "sr": "pevati"
+  },
+  "present": {
+   "en": "I sing · he sings",
+   "sr": "ja pevam · on peva"
+  },
+  "continuous": {
+   "en": "he is singing",
+   "sr": "on sada peva"
+  },
+  "past": {
+   "en": "he sang",
+   "sr": "on je pevao"
+  },
+  "perfect": {
+   "en": "he has sung",
+   "sr": "on je pevao"
+  },
+  "future": {
+   "en": "he will sing",
+   "sr": "on će pevati"
+  },
+  "participle": {
+   "en": "sung",
+   "sr": "pevan"
+  }
+ },
+ {
+  "id": "b1:2626",
+  "infinitive": {
+   "en": "sink",
+   "sr": "potonuti • tonuti"
+  },
+  "present": {
+   "en": "I sink · he sinks",
+   "sr": "ja tonem · on tone"
+  },
+  "continuous": {
+   "en": "he is sinking",
+   "sr": "on sada tone"
+  },
+  "past": {
+   "en": "he sank",
+   "sr": "on je potonuo"
+  },
+  "perfect": {
+   "en": "he has sunk",
+   "sr": "on je potonuo"
+  },
+  "future": {
+   "en": "he will sink",
+   "sr": "on će potonuti"
+  },
+  "participle": {
+   "en": "sunk",
+   "sr": "potonuo"
+  }
+ },
+ {
+  "id": "a1:558",
+  "infinitive": {
+   "en": "sit",
+   "sr": "sedeti"
+  },
+  "present": {
+   "en": "I sit · he sits",
+   "sr": "ja sedim · on sedi"
+  },
+  "continuous": {
+   "en": "he is sitting",
+   "sr": "on sada sedi"
+  },
+  "past": {
+   "en": "he sat",
+   "sr": "on je sedeo"
+  },
+  "perfect": {
+   "en": "he has sat",
+   "sr": "on je sedeo"
+  },
+  "future": {
+   "en": "he will sit",
+   "sr": "on će sedeti"
+  },
+  "participle": {
+   "en": "sat",
+   "sr": "sedeo"
+  }
+ },
+ {
+  "id": "a1:512",
+  "infinitive": {
+   "en": "sleep",
+   "sr": "spavati"
+  },
+  "present": {
+   "en": "I sleep · he sleeps",
+   "sr": "ja spavam · on spava"
+  },
+  "continuous": {
+   "en": "he is sleeping",
+   "sr": "on sada spava"
+  },
+  "past": {
+   "en": "he slept",
+   "sr": "on je spavao"
+  },
+  "perfect": {
+   "en": "he has slept",
+   "sr": "on je spavao"
+  },
+  "future": {
+   "en": "he will sleep",
+   "sr": "on će spavati"
+  },
+  "participle": {
+   "en": "slept",
+   "sr": "spavao"
+  }
+ },
+ {
+  "id": "a2:1181",
+  "infinitive": {
+   "en": "slide",
+   "sr": "kliziti"
+  },
+  "present": {
+   "en": "I slide · he slides",
+   "sr": "ja klizim · on klizi"
+  },
+  "continuous": {
+   "en": "he is sliding",
+   "sr": "on sada klizi"
+  },
+  "past": {
+   "en": "he slid",
+   "sr": "on je klizio"
+  },
+  "perfect": {
+   "en": "he has slid",
+   "sr": "on je klizio"
+  },
+  "future": {
+   "en": "he will slide",
+   "sr": "on će kliziti"
+  },
+  "participle": {
+   "en": "slid",
+   "sr": "klizio"
+  }
+ },
+ {
+  "id": "a2:1163",
+  "infinitive": {
+   "en": "smell",
+   "sr": "mirisati"
+  },
+  "present": {
+   "en": "I smell · he smells",
+   "sr": "ja mirišem · on miriše"
+  },
+  "continuous": {
+   "en": "he is smelling",
+   "sr": "on sada miriše"
+  },
+  "past": {
+   "en": "he smelt / smelled",
+   "sr": "on je mirisao"
+  },
+  "perfect": {
+   "en": "he has smelt / smelled",
+   "sr": "on je mirisao"
+  },
+  "future": {
+   "en": "he will smell",
+   "sr": "on će mirisati"
+  },
+  "participle": {
+   "en": "smelt / smelled",
+   "sr": "mirisao"
+  }
+ },
+ {
+  "id": "b1:2454",
+  "infinitive": {
+   "en": "sneak",
+   "sr": "šunjati se • prikradati se"
+  },
+  "present": {
+   "en": "I sneak · he sneaks",
+   "sr": "ja se šunjam · on se šunja"
+  },
+  "continuous": {
+   "en": "he is sneaking",
+   "sr": "on se sada šunja"
+  },
+  "past": {
+   "en": "he sneaked",
+   "sr": "on se šunjao"
+  },
+  "perfect": {
+   "en": "he has sneaked",
+   "sr": "on se šunjao"
+  },
+  "future": {
+   "en": "he will sneak",
+   "sr": "on će se šunjati"
+  },
+  "participle": {
+   "en": "sneaked",
+   "sr": "šunjao se"
+  }
+ },
+ {
+  "id": "b1:2372",
+  "infinitive": {
+   "en": "sow",
+   "sr": "sejati"
+  },
+  "present": {
+   "en": "I sow · he sows",
+   "sr": "ja sejem · on seje"
+  },
+  "continuous": {
+   "en": "he is sowing",
+   "sr": "on sada seje"
+  },
+  "past": {
+   "en": "he sowed",
+   "sr": "on je sejao"
+  },
+  "perfect": {
+   "en": "he has sown / sowed",
+   "sr": "on je sejao"
+  },
+  "future": {
+   "en": "he will sow",
+   "sr": "on će sejati"
+  },
+  "participle": {
+   "en": "sown / sowed",
+   "sr": "sejan"
+  }
+ },
+ {
+  "id": "a1:5",
+  "infinitive": {
+   "en": "speak",
+   "sr": "govoriti"
+  },
+  "present": {
+   "en": "I speak · he speaks",
+   "sr": "ja govorim · on govori"
+  },
+  "continuous": {
+   "en": "he is speaking",
+   "sr": "on sada govori"
+  },
+  "past": {
+   "en": "he spoke",
+   "sr": "on je govorio"
+  },
+  "perfect": {
+   "en": "he has spoken",
+   "sr": "on je govorio"
+  },
+  "future": {
+   "en": "he will speak",
+   "sr": "on će govoriti"
+  },
+  "participle": {
+   "en": "spoken",
+   "sr": "govoren"
+  }
+ },
+ {
+  "id": "a1:717",
+  "infinitive": {
+   "en": "spell",
+   "sr": "spelovati"
+  },
+  "present": {
+   "en": "I spell · he spells",
+   "sr": "ja spelujem · on speluje"
+  },
+  "continuous": {
+   "en": "he is spelling",
+   "sr": "on sada speluje"
+  },
+  "past": {
+   "en": "he spelt / spelled",
+   "sr": "on je spelovao"
+  },
+  "perfect": {
+   "en": "he has spelt / spelled",
+   "sr": "on je spelovao"
+  },
+  "future": {
+   "en": "he will spell",
+   "sr": "on će spelovati"
+  },
+  "participle": {
+   "en": "spelt / spelled",
+   "sr": "spelovan"
+  }
+ },
+ {
+  "id": "a2:1511",
+  "infinitive": {
+   "en": "spend",
+   "sr": "provesti • provoditi"
+  },
+  "present": {
+   "en": "I spend · he spends",
+   "sr": "ja provodim · on provodi"
+  },
+  "continuous": {
+   "en": "he is spending",
+   "sr": "on sada provodi"
+  },
+  "past": {
+   "en": "he spent",
+   "sr": "on je proveo"
+  },
+  "perfect": {
+   "en": "he has spent",
+   "sr": "on je proveo"
+  },
+  "future": {
+   "en": "he will spend",
+   "sr": "on će provesti"
+  },
+  "participle": {
+   "en": "spent",
+   "sr": "proveden"
+  }
+ },
+ {
+  "id": "b1:2684",
+  "infinitive": {
+   "en": "spin",
+   "sr": "presti"
+  },
+  "present": {
+   "en": "I spin · he spins",
+   "sr": "ja predem · on prede"
+  },
+  "continuous": {
+   "en": "he is spinning",
+   "sr": "on sada prede"
+  },
+  "past": {
+   "en": "he spun",
+   "sr": "on je preo"
+  },
+  "perfect": {
+   "en": "he has spun",
+   "sr": "on je preo"
+  },
+  "future": {
+   "en": "he will spin",
+   "sr": "on će presti"
+  },
+  "participle": {
+   "en": "spun",
+   "sr": "preden"
+  }
+ },
+ {
+  "id": "b1:2707",
+  "infinitive": {
+   "en": "spit",
+   "sr": "pljuvati"
+  },
+  "present": {
+   "en": "I spit · he spits",
+   "sr": "ja pljujem · on pljuje"
+  },
+  "continuous": {
+   "en": "he is spitting",
+   "sr": "on sada pljuje"
+  },
+  "past": {
+   "en": "he spat",
+   "sr": "on je pljuvao"
+  },
+  "perfect": {
+   "en": "he has spat",
+   "sr": "on je pljuvao"
+  },
+  "future": {
+   "en": "he will spit",
+   "sr": "on će pljuvati"
+  },
+  "participle": {
+   "en": "spat",
+   "sr": "pljuvan"
+  }
+ },
+ {
+  "id": "b1:2662",
+  "infinitive": {
+   "en": "split",
+   "sr": "rascepiti • cepati"
+  },
+  "present": {
+   "en": "I split · he splits",
+   "sr": "ja cepam · on cepa"
+  },
+  "continuous": {
+   "en": "he is splitting",
+   "sr": "on sada cepa"
+  },
+  "past": {
+   "en": "he split",
+   "sr": "on je rascepio"
+  },
+  "perfect": {
+   "en": "he has split",
+   "sr": "on je rascepio"
+  },
+  "future": {
+   "en": "he will split",
+   "sr": "on će rascepiti"
+  },
+  "participle": {
+   "en": "split",
+   "sr": "rascepljen"
+  }
+ },
+ {
+  "id": "b1:3055",
+  "infinitive": {
+   "en": "spoil",
+   "sr": "pokvariti • kvariti"
+  },
+  "present": {
+   "en": "I spoil · he spoils",
+   "sr": "ja kvarim · on kvari"
+  },
+  "continuous": {
+   "en": "he is spoiling",
+   "sr": "on sada kvari"
+  },
+  "past": {
+   "en": "he spoilt / spoiled",
+   "sr": "on je pokvario"
+  },
+  "perfect": {
+   "en": "he has spoilt / spoiled",
+   "sr": "on je pokvario"
+  },
+  "future": {
+   "en": "he will spoil",
+   "sr": "on će pokvariti"
+  },
+  "participle": {
+   "en": "spoilt / spoiled",
+   "sr": "pokvaren"
+  }
+ },
+ {
+  "id": "b1:3050",
+  "infinitive": {
+   "en": "spread",
+   "sr": "širiti"
+  },
+  "present": {
+   "en": "I spread · he spreads",
+   "sr": "ja širim · on širi"
+  },
+  "continuous": {
+   "en": "he is spreading",
+   "sr": "on sada širi"
+  },
+  "past": {
+   "en": "he spread",
+   "sr": "on je širio"
+  },
+  "perfect": {
+   "en": "he has spread",
+   "sr": "on je širio"
+  },
+  "future": {
+   "en": "he will spread",
+   "sr": "on će širiti"
+  },
+  "participle": {
+   "en": "spread",
+   "sr": "širen"
+  }
+ },
+ {
+  "id": "a1:576",
+  "infinitive": {
+   "en": "stand",
+   "sr": "stajati"
+  },
+  "present": {
+   "en": "I stand · he stands",
+   "sr": "ja stojim · on stoji"
+  },
+  "continuous": {
+   "en": "he is standing",
+   "sr": "on sada stoji"
+  },
+  "past": {
+   "en": "he stood",
+   "sr": "on je stajao"
+  },
+  "perfect": {
+   "en": "he has stood",
+   "sr": "on je stajao"
+  },
+  "future": {
+   "en": "he will stand",
+   "sr": "on će stajati"
+  },
+  "participle": {
+   "en": "stood",
+   "sr": "stajao"
+  }
+ },
+ {
+  "id": "a2:1375",
+  "infinitive": {
+   "en": "steal",
+   "sr": "ukrasti • krasti"
+  },
+  "present": {
+   "en": "I steal · he steals",
+   "sr": "ja kradem · on krade"
+  },
+  "continuous": {
+   "en": "he is stealing",
+   "sr": "on sada krade"
+  },
+  "past": {
+   "en": "he stole",
+   "sr": "on je ukrao"
+  },
+  "perfect": {
+   "en": "he has stolen",
+   "sr": "on je ukrao"
+  },
+  "future": {
+   "en": "he will steal",
+   "sr": "on će ukrasti"
+  },
+  "participle": {
+   "en": "stolen",
+   "sr": "ukraden"
+  }
+ },
+ {
+  "id": "b1:2731",
+  "infinitive": {
+   "en": "stick",
+   "sr": "zabosti • zabadati"
+  },
+  "present": {
+   "en": "I stick · he sticks",
+   "sr": "ja zabadam · on zabada"
+  },
+  "continuous": {
+   "en": "he is sticking",
+   "sr": "on sada zabada"
+  },
+  "past": {
+   "en": "he stuck",
+   "sr": "on je zabo"
+  },
+  "perfect": {
+   "en": "he has stuck",
+   "sr": "on je zabo"
+  },
+  "future": {
+   "en": "he will stick",
+   "sr": "on će zabosti"
+  },
+  "participle": {
+   "en": "stuck",
+   "sr": "zaboden"
+  }
+ },
+ {
+  "id": "a2:1387",
+  "infinitive": {
+   "en": "stink",
+   "sr": "smrdeti"
+  },
+  "present": {
+   "en": "it stinks",
+   "sr": "ono smrdi"
+  },
+  "continuous": {
+   "en": "",
+   "sr": ""
+  },
+  "past": {
+   "en": "it stank",
+   "sr": "ono je smrdelo"
+  },
+  "perfect": {
+   "en": "it has stunk",
+   "sr": "ono je smrdelo"
+  },
+  "future": {
+   "en": "it will stink",
+   "sr": "ono će smrdeti"
+  },
+  "participle": {
+   "en": "stunk",
+   "sr": "smrdeo"
+  }
+ },
+ {
+  "id": "b1:2791",
+  "infinitive": {
+   "en": "strike",
+   "sr": "štrajkovati"
+  },
+  "present": {
+   "en": "I strike · he strikes",
+   "sr": "ja štrajkujem · on štrajkuje"
+  },
+  "continuous": {
+   "en": "he is striking",
+   "sr": "on sada štrajkuje"
+  },
+  "past": {
+   "en": "he struck",
+   "sr": "on je štrajkovao"
+  },
+  "perfect": {
+   "en": "he has struck",
+   "sr": "on je štrajkovao"
+  },
+  "future": {
+   "en": "he will strike",
+   "sr": "on će štrajkovati"
+  },
+  "participle": {
+   "en": "struck",
+   "sr": "štrajkovao"
+  }
+ },
+ {
+  "id": "b1:919",
+  "infinitive": {
+   "en": "swear",
+   "sr": "psovati"
+  },
+  "present": {
+   "en": "I swear · he swears",
+   "sr": "ja psujem · on psuje"
+  },
+  "continuous": {
+   "en": "he is swearing",
+   "sr": "on sada psuje"
+  },
+  "past": {
+   "en": "he swore",
+   "sr": "on je psovao"
+  },
+  "perfect": {
+   "en": "he has sworn",
+   "sr": "on je psovao"
+  },
+  "future": {
+   "en": "he will swear",
+   "sr": "on će psovati"
+  },
+  "participle": {
+   "en": "sworn",
+   "sr": "psovao"
+  }
+ },
+ {
+  "id": "a2:466",
+  "infinitive": {
+   "en": "sweep",
+   "sr": "pomesti • mesti"
+  },
+  "present": {
+   "en": "I sweep · he sweeps",
+   "sr": "ja metem · on mete"
+  },
+  "continuous": {
+   "en": "he is sweeping",
+   "sr": "on sada mete"
+  },
+  "past": {
+   "en": "he swept",
+   "sr": "on je pomeo"
+  },
+  "perfect": {
+   "en": "he has swept",
+   "sr": "on je pomeo"
+  },
+  "future": {
+   "en": "he will sweep",
+   "sr": "on će pomesti"
+  },
+  "participle": {
+   "en": "swept",
+   "sr": "pometen"
+  }
+ },
+ {
+  "id": "b1:2553",
+  "infinitive": {
+   "en": "swell",
+   "sr": "oteći • oticati"
+  },
+  "present": {
+   "en": "it swells",
+   "sr": "ono otiče"
+  },
+  "continuous": {
+   "en": "it is swelling",
+   "sr": "ono sada otiče"
+  },
+  "past": {
+   "en": "it swelled",
+   "sr": "ono je oteklo"
+  },
+  "perfect": {
+   "en": "it has swollen / swelled",
+   "sr": "ono je oteklo"
+  },
+  "future": {
+   "en": "it will swell",
+   "sr": "ono će oteći"
+  },
+  "participle": {
+   "en": "swollen / swelled",
+   "sr": "otekao"
+  }
+ },
+ {
+  "id": "a1:531",
+  "infinitive": {
+   "en": "swim",
+   "sr": "plivati"
+  },
+  "present": {
+   "en": "I swim · he swims",
+   "sr": "ja plivam · on pliva"
+  },
+  "continuous": {
+   "en": "he is swimming",
+   "sr": "on sada pliva"
+  },
+  "past": {
+   "en": "he swam",
+   "sr": "on je plivao"
+  },
+  "perfect": {
+   "en": "he has swum",
+   "sr": "on je plivao"
+  },
+  "future": {
+   "en": "he will swim",
+   "sr": "on će plivati"
+  },
+  "participle": {
+   "en": "swum",
+   "sr": "plivao"
+  }
+ },
+ {
+  "id": "a2:1211",
+  "infinitive": {
+   "en": "swing",
+   "sr": "ljuljati se"
+  },
+  "present": {
+   "en": "I swing · he swings",
+   "sr": "ja se ljuljam · on se ljulja"
+  },
+  "continuous": {
+   "en": "he is swinging",
+   "sr": "on se sada ljulja"
+  },
+  "past": {
+   "en": "he swung",
+   "sr": "on se ljuljao"
+  },
+  "perfect": {
+   "en": "he has swung",
+   "sr": "on se ljuljao"
+  },
+  "future": {
+   "en": "he will swing",
+   "sr": "on će se ljuljati"
+  },
+  "participle": {
+   "en": "swung",
+   "sr": "ljuljao se"
+  }
+ },
+ {
+  "id": "a1:435",
+  "infinitive": {
+   "en": "take",
+   "sr": "uzeti • uzimati"
+  },
+  "present": {
+   "en": "I take · he takes",
+   "sr": "ja uzimam · on uzima"
+  },
+  "continuous": {
+   "en": "he is taking",
+   "sr": "on sada uzima"
+  },
+  "past": {
+   "en": "he took",
+   "sr": "on je uzeo"
+  },
+  "perfect": {
+   "en": "he has taken",
+   "sr": "on je uzeo"
+  },
+  "future": {
+   "en": "he will take",
+   "sr": "on će uzeti"
+  },
+  "participle": {
+   "en": "taken",
+   "sr": "uzet"
+  }
+ },
+ {
+  "id": "a2:874",
+  "infinitive": {
+   "en": "teach",
+   "sr": "podučavati"
+  },
+  "present": {
+   "en": "I teach · he teaches",
+   "sr": "ja podučavam · on podučava"
+  },
+  "continuous": {
+   "en": "he is teaching",
+   "sr": "on sada podučava"
+  },
+  "past": {
+   "en": "he taught",
+   "sr": "on je podučavao"
+  },
+  "perfect": {
+   "en": "he has taught",
+   "sr": "on je podučavao"
+  },
+  "future": {
+   "en": "he will teach",
+   "sr": "on će podučavati"
+  },
+  "participle": {
+   "en": "taught",
+   "sr": "podučavan"
+  }
+ },
+ {
+  "id": "b1:2275",
+  "infinitive": {
+   "en": "tear",
+   "sr": "pocepati • cepati"
+  },
+  "present": {
+   "en": "I tear · he tears",
+   "sr": "ja cepam · on cepa"
+  },
+  "continuous": {
+   "en": "he is tearing",
+   "sr": "on sada cepa"
+  },
+  "past": {
+   "en": "he tore",
+   "sr": "on je pocepao"
+  },
+  "perfect": {
+   "en": "he has torn",
+   "sr": "on je pocepao"
+  },
+  "future": {
+   "en": "he will tear",
+   "sr": "on će pocepati"
+  },
+  "participle": {
+   "en": "torn",
+   "sr": "pocepan"
+  }
+ },
+ {
+  "id": "a2:433",
+  "infinitive": {
+   "en": "tell",
+   "sr": "ispričati • pričati"
+  },
+  "present": {
+   "en": "I tell · he tells",
+   "sr": "ja pričam · on priča"
+  },
+  "continuous": {
+   "en": "he is telling",
+   "sr": "on sada priča"
+  },
+  "past": {
+   "en": "he told",
+   "sr": "on je ispričao"
+  },
+  "perfect": {
+   "en": "he has told",
+   "sr": "on je ispričao"
+  },
+  "future": {
+   "en": "he will tell",
+   "sr": "on će ispričati"
+  },
+  "participle": {
+   "en": "told",
+   "sr": "ispričan"
+  }
+ },
+ {
+  "id": "a1:133",
+  "infinitive": {
+   "en": "think",
+   "sr": "misliti"
+  },
+  "present": {
+   "en": "I think · he thinks",
+   "sr": "ja mislim · on misli"
+  },
+  "continuous": {
+   "en": "he is thinking",
+   "sr": "on sada misli"
+  },
+  "past": {
+   "en": "he thought",
+   "sr": "on je mislio"
+  },
+  "perfect": {
+   "en": "he has thought",
+   "sr": "on je mislio"
+  },
+  "future": {
+   "en": "he will think",
+   "sr": "on će misliti"
+  },
+  "participle": {
+   "en": "thought",
+   "sr": "mislio"
+  }
+ },
+ {
+  "id": "a2:1578",
+  "infinitive": {
+   "en": "throw",
+   "sr": "baciti • bacati"
+  },
+  "present": {
+   "en": "I throw · he throws",
+   "sr": "ja bacam · on baca"
+  },
+  "continuous": {
+   "en": "he is throwing",
+   "sr": "on sada baca"
+  },
+  "past": {
+   "en": "he threw",
+   "sr": "on je bacio"
+  },
+  "perfect": {
+   "en": "he has thrown",
+   "sr": "on je bacio"
+  },
+  "future": {
+   "en": "he will throw",
+   "sr": "on će baciti"
+  },
+  "participle": {
+   "en": "thrown",
+   "sr": "bačen"
+  }
+ },
+ {
+  "id": "c1:520",
+  "infinitive": {
+   "en": "undertake",
+   "sr": "obavezati se • obavezivati se"
+  },
+  "present": {
+   "en": "I undertake · he undertakes",
+   "sr": "ja se obavezujem · on se obavezuje"
+  },
+  "continuous": {
+   "en": "he is undertaking",
+   "sr": "on se sada obavezuje"
+  },
+  "past": {
+   "en": "he undertook",
+   "sr": "on se obavezao"
+  },
+  "perfect": {
+   "en": "he has undertaken",
+   "sr": "on se obavezao"
+  },
+  "future": {
+   "en": "he will undertake",
+   "sr": "on će se obavezati"
+  },
+  "participle": {
+   "en": "undertaken",
+   "sr": "obavezao se"
+  }
+ },
+ {
+  "id": "a1:621",
+  "infinitive": {
+   "en": "understand",
+   "sr": "razumeti"
+  },
+  "present": {
+   "en": "I understand · he understands",
+   "sr": "ja razumem · on razume"
+  },
+  "continuous": {
+   "en": "",
+   "sr": ""
+  },
+  "past": {
+   "en": "he understood",
+   "sr": "on je razumeo"
+  },
+  "perfect": {
+   "en": "he has understood",
+   "sr": "on je razumeo"
+  },
+  "future": {
+   "en": "he will understand",
+   "sr": "on će razumeti"
+  },
+  "participle": {
+   "en": "understood",
+   "sr": "razumljen"
+  }
+ },
+ {
+  "id": "a2:1563",
+  "infinitive": {
+   "en": "wake",
+   "sr": "probuditi • buditi"
+  },
+  "present": {
+   "en": "I wake · he wakes",
+   "sr": "ja budim · on budi"
+  },
+  "continuous": {
+   "en": "he is waking",
+   "sr": "on sada budi"
+  },
+  "past": {
+   "en": "he woke",
+   "sr": "on je probudio"
+  },
+  "perfect": {
+   "en": "he has woken",
+   "sr": "on je probudio"
+  },
+  "future": {
+   "en": "he will wake",
+   "sr": "on će probuditi"
+  },
+  "participle": {
+   "en": "woken",
+   "sr": "probuđen"
+  }
+ },
+ {
+  "id": "b1:3377",
+  "infinitive": {
+   "en": "wear",
+   "sr": "nositi (odeću) • imati na sebi"
+  },
+  "present": {
+   "en": "I wear · he wears",
+   "sr": "ja nosim · on nosi"
+  },
+  "continuous": {
+   "en": "he is wearing",
+   "sr": "on sada nosi"
+  },
+  "past": {
+   "en": "he wore",
+   "sr": "on je nosio"
+  },
+  "perfect": {
+   "en": "he has worn",
+   "sr": "on je nosio"
+  },
+  "future": {
+   "en": "he will wear",
+   "sr": "on će nositi"
+  },
+  "participle": {
+   "en": "worn",
+   "sr": "nošen"
+  }
+ },
+ {
+  "id": "b2:2035",
+  "infinitive": {
+   "en": "weave",
+   "sr": "tkati"
+  },
+  "present": {
+   "en": "I weave · he weaves",
+   "sr": "ja tkam · on tka"
+  },
+  "continuous": {
+   "en": "he is weaving",
+   "sr": "on sada tka"
+  },
+  "past": {
+   "en": "he wove",
+   "sr": "on je tkao"
+  },
+  "perfect": {
+   "en": "he has woven",
+   "sr": "on je tkao"
+  },
+  "future": {
+   "en": "he will weave",
+   "sr": "on će tkati"
+  },
+  "participle": {
+   "en": "woven",
+   "sr": "tkan"
+  }
+ },
+ {
+  "id": "a2:591",
+  "infinitive": {
+   "en": "win",
+   "sr": "pobediti • pobeđivati"
+  },
+  "present": {
+   "en": "I win · he wins",
+   "sr": "ja pobeđujem · on pobeđuje"
+  },
+  "continuous": {
+   "en": "he is winning",
+   "sr": "on sada pobeđuje"
+  },
+  "past": {
+   "en": "he won",
+   "sr": "on je pobedio"
+  },
+  "perfect": {
+   "en": "he has won",
+   "sr": "on je pobedio"
+  },
+  "future": {
+   "en": "he will win",
+   "sr": "on će pobediti"
+  },
+  "participle": {
+   "en": "won",
+   "sr": "pobedio"
+  }
+ },
+ {
+  "id": "b1:2466",
+  "infinitive": {
+   "en": "wind",
+   "sr": "namotati • motati"
+  },
+  "present": {
+   "en": "I wind · he winds",
+   "sr": "ja motam · on mota"
+  },
+  "continuous": {
+   "en": "he is winding",
+   "sr": "on sada mota"
+  },
+  "past": {
+   "en": "he wound",
+   "sr": "on je namotao"
+  },
+  "perfect": {
+   "en": "he has wound",
+   "sr": "on je namotao"
+  },
+  "future": {
+   "en": "he will wind",
+   "sr": "on će namotati"
+  },
+  "participle": {
+   "en": "wound",
+   "sr": "namotan"
+  }
+ },
+ {
+  "id": "b1:3361",
+  "infinitive": {
+   "en": "withdraw",
+   "sr": "podići (novac) • podizati"
+  },
+  "present": {
+   "en": "I withdraw · he withdraws",
+   "sr": "ja podižem · on podiže"
+  },
+  "continuous": {
+   "en": "he is withdrawing",
+   "sr": "on sada podiže"
+  },
+  "past": {
+   "en": "he withdrew",
+   "sr": "on je podigao"
+  },
+  "perfect": {
+   "en": "he has withdrawn",
+   "sr": "on je podigao"
+  },
+  "future": {
+   "en": "he will withdraw",
+   "sr": "on će podići"
+  },
+  "participle": {
+   "en": "withdrawn",
+   "sr": "podignut"
+  }
+ },
+ {
+  "id": "c1:525",
+  "infinitive": {
+   "en": "withhold",
+   "sr": "prećutati • prećutkivati"
+  },
+  "present": {
+   "en": "I withhold · he withholds",
+   "sr": "ja prećutkujem · on prećutkuje"
+  },
+  "continuous": {
+   "en": "he is withholding",
+   "sr": "on sada prećutkuje"
+  },
+  "past": {
+   "en": "he withheld",
+   "sr": "on je prećutao"
+  },
+  "perfect": {
+   "en": "he has withheld",
+   "sr": "on je prećutao"
+  },
+  "future": {
+   "en": "he will withhold",
+   "sr": "on će prećutati"
+  },
+  "participle": {
+   "en": "withheld",
+   "sr": "prećutan"
+  }
+ },
+ {
+  "id": "b2:2711",
+  "infinitive": {
+   "en": "withstand",
+   "sr": "izdržati • izdržavati"
+  },
+  "present": {
+   "en": "I withstand · he withstands",
+   "sr": "ja izdržavam · on izdržava"
+  },
+  "continuous": {
+   "en": "he is withstanding",
+   "sr": "on sada izdržava"
+  },
+  "past": {
+   "en": "he withstood",
+   "sr": "on je izdržao"
+  },
+  "perfect": {
+   "en": "he has withstood",
+   "sr": "on je izdržao"
+  },
+  "future": {
+   "en": "he will withstand",
+   "sr": "on će izdržati"
+  },
+  "participle": {
+   "en": "withstood",
+   "sr": "izdržan"
+  }
+ },
+ {
+  "id": "a1:524",
+  "infinitive": {
+   "en": "write",
+   "sr": "pisati"
+  },
+  "present": {
+   "en": "I write · he writes",
+   "sr": "ja pišem · on piše"
+  },
+  "continuous": {
+   "en": "he is writing",
+   "sr": "on sada piše"
+  },
+  "past": {
+   "en": "he wrote",
+   "sr": "on je pisao"
+  },
+  "perfect": {
+   "en": "he has written",
+   "sr": "on je pisao"
+  },
+  "future": {
+   "en": "he will write",
+   "sr": "on će pisati"
+  },
+  "participle": {
+   "en": "written",
+   "sr": "pisan"
+  }
+ },
+ {
+  "id": "a1:36",
+  "infinitive": {
+   "en": "answer",
+   "sr": "odgovoriti • odgovarati"
+  },
+  "present": {
+   "en": "I answer · he answers",
+   "sr": "ja odgovaram · on odgovara"
+  },
+  "continuous": {
+   "en": "he is answering",
+   "sr": "on sada odgovara"
+  },
+  "past": {
+   "en": "he answered",
+   "sr": "on je odgovorio"
+  },
+  "perfect": {
+   "en": "he has answered",
+   "sr": "on je odgovorio"
+  },
+  "future": {
+   "en": "he will answer",
+   "sr": "on će odgovoriti"
+  },
+  "participle": {
+   "en": "answered",
+   "sr": "odgovorio"
+  }
+ },
+ {
+  "id": "a1:28",
+  "infinitive": {
+   "en": "arrive",
+   "sr": "stići • stizati"
+  },
+  "present": {
+   "en": "I arrive · he arrives",
+   "sr": "ja stižem · on stiže"
+  },
+  "continuous": {
+   "en": "he is arriving",
+   "sr": "on sada stiže"
+  },
+  "past": {
+   "en": "he arrived",
+   "sr": "on je stigao"
+  },
+  "perfect": {
+   "en": "he has arrived",
+   "sr": "on je stigao"
+  },
+  "future": {
+   "en": "he will arrive",
+   "sr": "on će stići"
+  },
+  "participle": {
+   "en": "arrived",
+   "sr": "stigao"
+  }
+ },
+ {
+  "id": "a1:197",
+  "infinitive": {
+   "en": "ask",
+   "sr": "pitati"
+  },
+  "present": {
+   "en": "I ask · he asks",
+   "sr": "ja pitam · on pita"
+  },
+  "continuous": {
+   "en": "he is asking",
+   "sr": "on sada pita"
+  },
+  "past": {
+   "en": "he asked",
+   "sr": "on je pitao"
+  },
+  "perfect": {
+   "en": "he has asked",
+   "sr": "on je pitao"
+  },
+  "future": {
+   "en": "he will ask",
+   "sr": "on će pitati"
+  },
+  "participle": {
+   "en": "asked",
+   "sr": "pitan"
+  }
+ },
+ {
+  "id": "a1:242",
+  "infinitive": {
+   "en": "believe",
+   "sr": "verovati"
+  },
+  "present": {
+   "en": "I believe · he believes",
+   "sr": "ja verujem · on veruje"
+  },
+  "continuous": {
+   "en": "",
+   "sr": ""
+  },
+  "past": {
+   "en": "he believed",
+   "sr": "on je verovao"
+  },
+  "perfect": {
+   "en": "he has believed",
+   "sr": "on je verovao"
+  },
+  "future": {
+   "en": "he will believe",
+   "sr": "on će verovati"
+  },
+  "participle": {
+   "en": "believed",
+   "sr": "verovao"
+  }
+ },
+ {
+  "id": "a1:47",
+  "infinitive": {
+   "en": "breathe",
+   "sr": "disati"
+  },
+  "present": {
+   "en": "I breathe · he breathes",
+   "sr": "ja dišem · on diše"
+  },
+  "continuous": {
+   "en": "he is breathing",
+   "sr": "on sada diše"
+  },
+  "past": {
+   "en": "he breathed",
+   "sr": "on je disao"
+  },
+  "perfect": {
+   "en": "he has breathed",
+   "sr": "on je disao"
+  },
+  "future": {
+   "en": "he will breathe",
+   "sr": "on će disati"
+  },
+  "participle": {
+   "en": "breathed",
+   "sr": "disao"
+  }
+ },
+ {
+  "id": "a1:16",
+  "infinitive": {
+   "en": "call",
+   "sr": "pozvati • zvati"
+  },
+  "present": {
+   "en": "I call · he calls",
+   "sr": "ja zovem · on zove"
+  },
+  "continuous": {
+   "en": "he is calling",
+   "sr": "on sada zove"
+  },
+  "past": {
+   "en": "he called",
+   "sr": "on je pozvao"
+  },
+  "perfect": {
+   "en": "he has called",
+   "sr": "on je pozvao"
+  },
+  "future": {
+   "en": "he will call",
+   "sr": "on će pozvati"
+  },
+  "participle": {
+   "en": "called",
+   "sr": "pozvan"
+  }
+ },
+ {
+  "id": "a2:11",
+  "infinitive": {
+   "en": "cancel",
+   "sr": "otkazati • otkazivati"
+  },
+  "present": {
+   "en": "I cancel · he cancels",
+   "sr": "ja otkazujem · on otkazuje"
+  },
+  "continuous": {
+   "en": "he is cancelling",
+   "sr": "on sada otkazuje"
+  },
+  "past": {
+   "en": "he cancelled",
+   "sr": "on je otkazao"
+  },
+  "perfect": {
+   "en": "he has cancelled",
+   "sr": "on je otkazao"
+  },
+  "future": {
+   "en": "he will cancel",
+   "sr": "on će otkazati"
+  },
+  "participle": {
+   "en": "cancelled",
+   "sr": "otkazan"
+  }
+ },
+ {
+  "id": "a2:1456",
+  "infinitive": {
+   "en": "carry",
+   "sr": "nositi"
+  },
+  "present": {
+   "en": "I carry · he carries",
+   "sr": "ja nosim · on nosi"
+  },
+  "continuous": {
+   "en": "he is carrying",
+   "sr": "on sada nosi"
+  },
+  "past": {
+   "en": "he carried",
+   "sr": "on je nosio"
+  },
+  "perfect": {
+   "en": "he has carried",
+   "sr": "on je nosio"
+  },
+  "future": {
+   "en": "he will carry",
+   "sr": "on će nositi"
+  },
+  "participle": {
+   "en": "carried",
+   "sr": "nošen"
+  }
+ },
+ {
+  "id": "a1:487",
+  "infinitive": {
+   "en": "clean",
+   "sr": "čistiti"
+  },
+  "present": {
+   "en": "I clean · he cleans",
+   "sr": "ja čistim · on čisti"
+  },
+  "continuous": {
+   "en": "he is cleaning",
+   "sr": "on sada čisti"
+  },
+  "past": {
+   "en": "he cleaned",
+   "sr": "on je čistio"
+  },
+  "perfect": {
+   "en": "he has cleaned",
+   "sr": "on je čistio"
+  },
+  "future": {
+   "en": "he will clean",
+   "sr": "on će čistiti"
+  },
+  "participle": {
+   "en": "cleaned",
+   "sr": "čišćen"
+  }
+ },
+ {
+  "id": "a2:1228",
+  "infinitive": {
+   "en": "close",
+   "sr": "zatvoriti • zatvarati"
+  },
+  "present": {
+   "en": "I close · he closes",
+   "sr": "ja zatvaram · on zatvara"
+  },
+  "continuous": {
+   "en": "he is closing",
+   "sr": "on sada zatvara"
+  },
+  "past": {
+   "en": "he closed",
+   "sr": "on je zatvorio"
+  },
+  "perfect": {
+   "en": "he has closed",
+   "sr": "on je zatvorio"
+  },
+  "future": {
+   "en": "he will close",
+   "sr": "on će zatvoriti"
+  },
+  "participle": {
+   "en": "closed",
+   "sr": "zatvoren"
+  }
+ },
+ {
+  "id": "a1:317",
+  "infinitive": {
+   "en": "cook",
+   "sr": "kuvati"
+  },
+  "present": {
+   "en": "I cook · he cooks",
+   "sr": "ja kuvam · on kuva"
+  },
+  "continuous": {
+   "en": "he is cooking",
+   "sr": "on sada kuva"
+  },
+  "past": {
+   "en": "he cooked",
+   "sr": "on je kuvao"
+  },
+  "perfect": {
+   "en": "he has cooked",
+   "sr": "on je kuvao"
+  },
+  "future": {
+   "en": "he will cook",
+   "sr": "on će kuvati"
+  },
+  "participle": {
+   "en": "cooked",
+   "sr": "kuvan"
+  }
+ },
+ {
+  "id": "a1:650",
+  "infinitive": {
+   "en": "cry",
+   "sr": "plakati"
+  },
+  "present": {
+   "en": "I cry · he cries",
+   "sr": "ja plačem · on plače"
+  },
+  "continuous": {
+   "en": "he is crying",
+   "sr": "on sada plače"
+  },
+  "past": {
+   "en": "he cried",
+   "sr": "on je plakao"
+  },
+  "perfect": {
+   "en": "he has cried",
+   "sr": "on je plakao"
+  },
+  "future": {
+   "en": "he will cry",
+   "sr": "on će plakati"
+  },
+  "participle": {
+   "en": "cried",
+   "sr": "plakao"
+  }
+ },
+ {
+  "id": "a1:588",
+  "infinitive": {
+   "en": "dance",
+   "sr": "plesati • igrati"
+  },
+  "present": {
+   "en": "I dance · he dances",
+   "sr": "ja plešem · on pleše"
+  },
+  "continuous": {
+   "en": "he is dancing",
+   "sr": "on sada pleše"
+  },
+  "past": {
+   "en": "he danced",
+   "sr": "on je plesao"
+  },
+  "perfect": {
+   "en": "he has danced",
+   "sr": "on je plesao"
+  },
+  "future": {
+   "en": "he will dance",
+   "sr": "on će plesati"
+  },
+  "participle": {
+   "en": "danced",
+   "sr": "plesao"
+  }
+ },
+ {
+  "id": "a2:1380",
+  "infinitive": {
+   "en": "die",
+   "sr": "umreti • umirati"
+  },
+  "present": {
+   "en": "I die · he dies",
+   "sr": "ja umirem · on umire"
+  },
+  "continuous": {
+   "en": "he is dying",
+   "sr": "on sada umire"
+  },
+  "past": {
+   "en": "he died",
+   "sr": "on je umro"
+  },
+  "perfect": {
+   "en": "he has died",
+   "sr": "on je umro"
+  },
+  "future": {
+   "en": "he will die",
+   "sr": "on će umreti"
+  },
+  "participle": {
+   "en": "died",
+   "sr": "umro"
+  }
+ },
+ {
+  "id": "a1:257",
+  "infinitive": {
+   "en": "greet",
+   "sr": "pozdraviti • pozdravljati"
+  },
+  "present": {
+   "en": "I greet · he greets",
+   "sr": "ja pozdravljam · on pozdravlja"
+  },
+  "continuous": {
+   "en": "he is greeting",
+   "sr": "on sada pozdravlja"
+  },
+  "past": {
+   "en": "he greeted",
+   "sr": "on je pozdravio"
+  },
+  "perfect": {
+   "en": "he has greeted",
+   "sr": "on je pozdravio"
+  },
+  "future": {
+   "en": "he will greet",
+   "sr": "on će pozdraviti"
+  },
+  "participle": {
+   "en": "greeted",
+   "sr": "pozdravljen"
+  }
+ },
+ {
+  "id": "a1:277",
+  "infinitive": {
+   "en": "help",
+   "sr": "pomoći • pomagati"
+  },
+  "present": {
+   "en": "I help · he helps",
+   "sr": "ja pomažem · on pomaže"
+  },
+  "continuous": {
+   "en": "he is helping",
+   "sr": "on sada pomaže"
+  },
+  "past": {
+   "en": "he helped",
+   "sr": "on je pomogao"
+  },
+  "perfect": {
+   "en": "he has helped",
+   "sr": "on je pomogao"
+  },
+  "future": {
+   "en": "he will help",
+   "sr": "on će pomoći"
+  },
+  "participle": {
+   "en": "helped",
+   "sr": "pomogao"
+  }
+ },
+ {
+  "id": "a1:321",
+  "infinitive": {
+   "en": "kiss",
+   "sr": "ljubiti"
+  },
+  "present": {
+   "en": "I kiss · he kisses",
+   "sr": "ja ljubim · on ljubi"
+  },
+  "continuous": {
+   "en": "he is kissing",
+   "sr": "on sada ljubi"
+  },
+  "past": {
+   "en": "he kissed",
+   "sr": "on je ljubio"
+  },
+  "perfect": {
+   "en": "he has kissed",
+   "sr": "on je ljubio"
+  },
+  "future": {
+   "en": "he will kiss",
+   "sr": "on će ljubiti"
+  },
+  "participle": {
+   "en": "kissed",
+   "sr": "ljubljen"
+  }
+ },
+ {
+  "id": "a1:323",
+  "infinitive": {
+   "en": "laugh",
+   "sr": "smejati se"
+  },
+  "present": {
+   "en": "I laugh · he laughs",
+   "sr": "ja se smejem · on se smeje"
+  },
+  "continuous": {
+   "en": "he is laughing",
+   "sr": "on se sada smeje"
+  },
+  "past": {
+   "en": "he laughed",
+   "sr": "on se smejao"
+  },
+  "perfect": {
+   "en": "he has laughed",
+   "sr": "on se smejao"
+  },
+  "future": {
+   "en": "he will laugh",
+   "sr": "on će se smejati"
+  },
+  "participle": {
+   "en": "laughed",
+   "sr": "smejao se"
+  }
+ },
+ {
+  "id": "a1:225",
+  "infinitive": {
+   "en": "like",
+   "sr": "sviđati se • dopadati se"
+  },
+  "present": {
+   "en": "I like · he likes",
+   "sr": "meni se sviđa · njemu se sviđa"
+  },
+  "continuous": {
+   "en": "",
+   "sr": ""
+  },
+  "past": {
+   "en": "he liked",
+   "sr": "njemu se sviđalo"
+  },
+  "perfect": {
+   "en": "he has liked",
+   "sr": "njemu se sviđalo"
+  },
+  "future": {
+   "en": "he will like",
+   "sr": "njemu će se sviđati"
+  },
+  "participle": {
+   "en": "liked",
+   "sr": "sviđao se"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "listen",
+   "sr": "slušati"
+  },
+  "present": {
+   "en": "I listen · he listens",
+   "sr": "ja slušam · on sluša"
+  },
+  "continuous": {
+   "en": "he is listening",
+   "sr": "on sada sluša"
+  },
+  "past": {
+   "en": "he listened",
+   "sr": "on je slušao"
+  },
+  "perfect": {
+   "en": "he has listened",
+   "sr": "on je slušao"
+  },
+  "future": {
+   "en": "he will listen",
+   "sr": "on će slušati"
+  },
+  "participle": {
+   "en": "listened",
+   "sr": "slušan"
+  }
+ },
+ {
+  "id": "a1:360",
+  "infinitive": {
+   "en": "live",
+   "sr": "živeti"
+  },
+  "present": {
+   "en": "I live · he lives",
+   "sr": "ja živim · on živi"
+  },
+  "continuous": {
+   "en": "he is living",
+   "sr": "on sada živi"
+  },
+  "past": {
+   "en": "he lived",
+   "sr": "on je živeo"
+  },
+  "perfect": {
+   "en": "he has lived",
+   "sr": "on je živeo"
+  },
+  "future": {
+   "en": "he will live",
+   "sr": "on će živeti"
+  },
+  "participle": {
+   "en": "lived",
+   "sr": "živeo"
+  }
+ },
+ {
+  "id": "a1:510",
+  "infinitive": {
+   "en": "look",
+   "sr": "gledati"
+  },
+  "present": {
+   "en": "I look · he looks",
+   "sr": "ja gledam · on gleda"
+  },
+  "continuous": {
+   "en": "he is looking",
+   "sr": "on sada gleda"
+  },
+  "past": {
+   "en": "he looked",
+   "sr": "on je gledao"
+  },
+  "perfect": {
+   "en": "he has looked",
+   "sr": "on je gledao"
+  },
+  "future": {
+   "en": "he will look",
+   "sr": "on će gledati"
+  },
+  "participle": {
+   "en": "looked",
+   "sr": "gledao"
+  }
+ },
+ {
+  "id": "a1:375",
+  "infinitive": {
+   "en": "love",
+   "sr": "voleti"
+  },
+  "present": {
+   "en": "I love · he loves",
+   "sr": "ja volim · on voli"
+  },
+  "continuous": {
+   "en": "",
+   "sr": ""
+  },
+  "past": {
+   "en": "he loved",
+   "sr": "on je voleo"
+  },
+  "perfect": {
+   "en": "he has loved",
+   "sr": "on je voleo"
+  },
+  "future": {
+   "en": "he will love",
+   "sr": "on će voleti"
+  },
+  "participle": {
+   "en": "loved",
+   "sr": "voljen"
+  }
+ },
+ {
+  "id": "a1:106",
+  "infinitive": {
+   "en": "need",
+   "sr": "trebati"
+  },
+  "present": {
+   "en": "I need · he needs",
+   "sr": "meni treba · njemu treba"
+  },
+  "continuous": {
+   "en": "",
+   "sr": ""
+  },
+  "past": {
+   "en": "he needed",
+   "sr": "njemu je trebalo"
+  },
+  "perfect": {
+   "en": "he has needed",
+   "sr": "njemu je trebalo"
+  },
+  "future": {
+   "en": "he will need",
+   "sr": "njemu će trebati"
+  },
+  "participle": {
+   "en": "needed",
+   "sr": "trebao"
+  }
+ },
+ {
+  "id": "a1:460",
+  "infinitive": {
+   "en": "open",
+   "sr": "otvoriti • otvarati"
+  },
+  "present": {
+   "en": "I open · he opens",
+   "sr": "ja otvaram · on otvara"
+  },
+  "continuous": {
+   "en": "he is opening",
+   "sr": "on sada otvara"
+  },
+  "past": {
+   "en": "he opened",
+   "sr": "on je otvorio"
+  },
+  "perfect": {
+   "en": "he has opened",
+   "sr": "on je otvorio"
+  },
+  "future": {
+   "en": "he will open",
+   "sr": "on će otvoriti"
+  },
+  "participle": {
+   "en": "opened",
+   "sr": "otvoren"
+  }
+ },
+ {
+  "id": "a1:391",
+  "infinitive": {
+   "en": "paint",
+   "sr": "slikati • bojiti"
+  },
+  "present": {
+   "en": "I paint · he paints",
+   "sr": "ja slikam · on slika"
+  },
+  "continuous": {
+   "en": "he is painting",
+   "sr": "on sada slika"
+  },
+  "past": {
+   "en": "he painted",
+   "sr": "on je slikao"
+  },
+  "perfect": {
+   "en": "he has painted",
+   "sr": "on je slikao"
+  },
+  "future": {
+   "en": "he will paint",
+   "sr": "on će slikati"
+  },
+  "participle": {
+   "en": "painted",
+   "sr": "slikan"
+  }
+ },
+ {
+  "id": "a2:1700",
+  "infinitive": {
+   "en": "plan",
+   "sr": "planirati"
+  },
+  "present": {
+   "en": "I plan · he plans",
+   "sr": "ja planiram · on planira"
+  },
+  "continuous": {
+   "en": "he is planning",
+   "sr": "on sada planira"
+  },
+  "past": {
+   "en": "he planned",
+   "sr": "on je planirao"
+  },
+  "perfect": {
+   "en": "he has planned",
+   "sr": "on je planirao"
+  },
+  "future": {
+   "en": "he will plan",
+   "sr": "on će planirati"
+  },
+  "participle": {
+   "en": "planned",
+   "sr": "planiran"
+  }
+ },
+ {
+  "id": "a1:572",
+  "infinitive": {
+   "en": "play",
+   "sr": "igrati • svirati"
+  },
+  "present": {
+   "en": "I play · he plays",
+   "sr": "ja igram · on igra"
+  },
+  "continuous": {
+   "en": "he is playing",
+   "sr": "on sada igra"
+  },
+  "past": {
+   "en": "he played",
+   "sr": "on je igrao"
+  },
+  "perfect": {
+   "en": "he has played",
+   "sr": "on je igrao"
+  },
+  "future": {
+   "en": "he will play",
+   "sr": "on će igrati"
+  },
+  "participle": {
+   "en": "played",
+   "sr": "igran"
+  }
+ },
+ {
+  "id": "a2:1481",
+  "infinitive": {
+   "en": "practise",
+   "sr": "vežbati"
+  },
+  "present": {
+   "en": "I practise · he practises",
+   "sr": "ja vežbam · on vežba"
+  },
+  "continuous": {
+   "en": "he is practising",
+   "sr": "on sada vežba"
+  },
+  "past": {
+   "en": "he practised",
+   "sr": "on je vežbao"
+  },
+  "perfect": {
+   "en": "he has practised",
+   "sr": "on je vežbao"
+  },
+  "future": {
+   "en": "he will practise",
+   "sr": "on će vežbati"
+  },
+  "participle": {
+   "en": "practised",
+   "sr": "vežban"
+  }
+ },
+ {
+  "id": "a1:495",
+  "infinitive": {
+   "en": "rain",
+   "sr": "padati (o kiši)"
+  },
+  "present": {
+   "en": "it rains",
+   "sr": "pada kiša"
+  },
+  "continuous": {
+   "en": "it is raining",
+   "sr": "sada pada kiša"
+  },
+  "past": {
+   "en": "it rained",
+   "sr": "padala je kiša"
+  },
+  "perfect": {
+   "en": "it has rained",
+   "sr": "padala je kiša"
+  },
+  "future": {
+   "en": "it will rain",
+   "sr": "padaće kiša"
+  },
+  "participle": {
+   "en": "rained",
+   "sr": "padala (kiša)"
+  }
+ },
+ {
+  "id": "a1:322",
+  "infinitive": {
+   "en": "smile",
+   "sr": "smešiti se • osmehivati se"
+  },
+  "present": {
+   "en": "I smile · he smiles",
+   "sr": "ja se smešim · on se smeši"
+  },
+  "continuous": {
+   "en": "he is smiling",
+   "sr": "on se sada smeši"
+  },
+  "past": {
+   "en": "he smiled",
+   "sr": "on se smešio"
+  },
+  "perfect": {
+   "en": "he has smiled",
+   "sr": "on se smešio"
+  },
+  "future": {
+   "en": "he will smile",
+   "sr": "on će se smešiti"
+  },
+  "participle": {
+   "en": "smiled",
+   "sr": "smešio se"
+  }
+ },
+ {
+  "id": "a1:490",
+  "infinitive": {
+   "en": "smoke",
+   "sr": "pušiti"
+  },
+  "present": {
+   "en": "I smoke · he smokes",
+   "sr": "ja pušim · on puši"
+  },
+  "continuous": {
+   "en": "he is smoking",
+   "sr": "on sada puši"
+  },
+  "past": {
+   "en": "he smoked",
+   "sr": "on je pušio"
+  },
+  "perfect": {
+   "en": "he has smoked",
+   "sr": "on je pušio"
+  },
+  "future": {
+   "en": "he will smoke",
+   "sr": "on će pušiti"
+  },
+  "participle": {
+   "en": "smoked",
+   "sr": "pušen"
+  }
+ },
+ {
+  "id": "a1:518",
+  "infinitive": {
+   "en": "snow",
+   "sr": "padati (o snegu)"
+  },
+  "present": {
+   "en": "it snows",
+   "sr": "pada sneg"
+  },
+  "continuous": {
+   "en": "it is snowing",
+   "sr": "sada pada sneg"
+  },
+  "past": {
+   "en": "it snowed",
+   "sr": "padao je sneg"
+  },
+  "perfect": {
+   "en": "it has snowed",
+   "sr": "padao je sneg"
+  },
+  "future": {
+   "en": "it will snow",
+   "sr": "padaće sneg"
+  },
+  "participle": {
+   "en": "snowed",
+   "sr": "padao (sneg)"
+  }
+ },
+ {
+  "id": "a1:14",
+  "infinitive": {
+   "en": "start",
+   "sr": "početi • počinjati"
+  },
+  "present": {
+   "en": "I start · he starts",
+   "sr": "ja počinjem · on počinje"
+  },
+  "continuous": {
+   "en": "he is starting",
+   "sr": "on sada počinje"
+  },
+  "past": {
+   "en": "he started",
+   "sr": "on je počeo"
+  },
+  "perfect": {
+   "en": "he has started",
+   "sr": "on je počeo"
+  },
+  "future": {
+   "en": "he will start",
+   "sr": "on će početi"
+  },
+  "participle": {
+   "en": "started",
+   "sr": "počet"
+  }
+ },
+ {
+  "id": "a1:101",
+  "infinitive": {
+   "en": "stay",
+   "sr": "ostati • ostajati"
+  },
+  "present": {
+   "en": "I stay · he stays",
+   "sr": "ja ostajem · on ostaje"
+  },
+  "continuous": {
+   "en": "he is staying",
+   "sr": "on sada ostaje"
+  },
+  "past": {
+   "en": "he stayed",
+   "sr": "on je ostao"
+  },
+  "perfect": {
+   "en": "he has stayed",
+   "sr": "on je ostao"
+  },
+  "future": {
+   "en": "he will stay",
+   "sr": "on će ostati"
+  },
+  "participle": {
+   "en": "stayed",
+   "sr": "ostao"
+  }
+ },
+ {
+  "id": "a1:31",
+  "infinitive": {
+   "en": "stop",
+   "sr": "zaustaviti se • zaustavljati se"
+  },
+  "present": {
+   "en": "I stop · he stops",
+   "sr": "ja se zaustavljam · on se zaustavlja"
+  },
+  "continuous": {
+   "en": "he is stopping",
+   "sr": "on se sada zaustavlja"
+  },
+  "past": {
+   "en": "he stopped",
+   "sr": "on se zaustavio"
+  },
+  "perfect": {
+   "en": "he has stopped",
+   "sr": "on se zaustavio"
+  },
+  "future": {
+   "en": "he will stop",
+   "sr": "on će se zaustaviti"
+  },
+  "participle": {
+   "en": "stopped",
+   "sr": "zaustavio se"
+  }
+ },
+ {
+  "id": "a2:1405",
+  "infinitive": {
+   "en": "study",
+   "sr": "studirati • učiti"
+  },
+  "present": {
+   "en": "I study · he studies",
+   "sr": "ja studiram · on studira"
+  },
+  "continuous": {
+   "en": "he is studying",
+   "sr": "on sada studira"
+  },
+  "past": {
+   "en": "he studied",
+   "sr": "on je studirao"
+  },
+  "perfect": {
+   "en": "he has studied",
+   "sr": "on je studirao"
+  },
+  "future": {
+   "en": "he will study",
+   "sr": "on će studirati"
+  },
+  "participle": {
+   "en": "studied",
+   "sr": "studiran"
+  }
+ },
+ {
+  "id": "a1:492",
+  "infinitive": {
+   "en": "talk",
+   "sr": "razgovarati • pričati"
+  },
+  "present": {
+   "en": "I talk · he talks",
+   "sr": "ja razgovaram · on razgovara"
+  },
+  "continuous": {
+   "en": "he is talking",
+   "sr": "on sada razgovara"
+  },
+  "past": {
+   "en": "he talked",
+   "sr": "on je razgovarao"
+  },
+  "perfect": {
+   "en": "he has talked",
+   "sr": "on je razgovarao"
+  },
+  "future": {
+   "en": "he will talk",
+   "sr": "on će razgovarati"
+  },
+  "participle": {
+   "en": "talked",
+   "sr": "razgovarao"
+  }
+ },
+ {
+  "id": "a1:515",
+  "infinitive": {
+   "en": "taste",
+   "sr": "probati (jelo) • imati ukus"
+  },
+  "present": {
+   "en": "I taste · he tastes",
+   "sr": "ja probam · on proba"
+  },
+  "continuous": {
+   "en": "he is tasting",
+   "sr": "on sada proba"
+  },
+  "past": {
+   "en": "he tasted",
+   "sr": "on je probao"
+  },
+  "perfect": {
+   "en": "he has tasted",
+   "sr": "on je probao"
+  },
+  "future": {
+   "en": "he will taste",
+   "sr": "on će probati"
+  },
+  "participle": {
+   "en": "tasted",
+   "sr": "proban"
+  }
+ },
+ {
+  "id": "a1:127",
+  "infinitive": {
+   "en": "thank",
+   "sr": "zahvaliti • zahvaljivati"
+  },
+  "present": {
+   "en": "I thank · he thanks",
+   "sr": "ja zahvaljujem · on zahvaljuje"
+  },
+  "continuous": {
+   "en": "he is thanking",
+   "sr": "on sada zahvaljuje"
+  },
+  "past": {
+   "en": "he thanked",
+   "sr": "on je zahvalio"
+  },
+  "perfect": {
+   "en": "he has thanked",
+   "sr": "on je zahvalio"
+  },
+  "future": {
+   "en": "he will thank",
+   "sr": "on će zahvaliti"
+  },
+  "participle": {
+   "en": "thanked",
+   "sr": "zahvalio"
+  }
+ },
+ {
+  "id": "a2:1148",
+  "infinitive": {
+   "en": "travel",
+   "sr": "putovati"
+  },
+  "present": {
+   "en": "I travel · he travels",
+   "sr": "ja putujem · on putuje"
+  },
+  "continuous": {
+   "en": "he is travelling",
+   "sr": "on sada putuje"
+  },
+  "past": {
+   "en": "he travelled",
+   "sr": "on je putovao"
+  },
+  "perfect": {
+   "en": "he has travelled",
+   "sr": "on je putovao"
+  },
+  "future": {
+   "en": "he will travel",
+   "sr": "on će putovati"
+  },
+  "participle": {
+   "en": "travelled",
+   "sr": "putovao"
+  }
+ },
+ {
+  "id": "a1:622",
+  "infinitive": {
+   "en": "try",
+   "sr": "pokušati • pokušavati"
+  },
+  "present": {
+   "en": "I try · he tries",
+   "sr": "ja pokušavam · on pokušava"
+  },
+  "continuous": {
+   "en": "he is trying",
+   "sr": "on sada pokušava"
+  },
+  "past": {
+   "en": "he tried",
+   "sr": "on je pokušao"
+  },
+  "perfect": {
+   "en": "he has tried",
+   "sr": "on je pokušao"
+  },
+  "future": {
+   "en": "he will try",
+   "sr": "on će pokušati"
+  },
+  "participle": {
+   "en": "tried",
+   "sr": "pokušan"
+  }
+ },
+ {
+  "id": "a1:83",
+  "infinitive": {
+   "en": "use",
+   "sr": "koristiti"
+  },
+  "present": {
+   "en": "I use · he uses",
+   "sr": "ja koristim · on koristi"
+  },
+  "continuous": {
+   "en": "he is using",
+   "sr": "on sada koristi"
+  },
+  "past": {
+   "en": "he used",
+   "sr": "on je koristio"
+  },
+  "perfect": {
+   "en": "he has used",
+   "sr": "on je koristio"
+  },
+  "future": {
+   "en": "he will use",
+   "sr": "on će koristiti"
+  },
+  "participle": {
+   "en": "used",
+   "sr": "korišćen"
+  }
+ },
+ {
+  "id": "a1:89",
+  "infinitive": {
+   "en": "visit",
+   "sr": "posetiti • posećivati"
+  },
+  "present": {
+   "en": "I visit · he visits",
+   "sr": "ja posećujem · on posećuje"
+  },
+  "continuous": {
+   "en": "he is visiting",
+   "sr": "on sada posećuje"
+  },
+  "past": {
+   "en": "he visited",
+   "sr": "on je posetio"
+  },
+  "perfect": {
+   "en": "he has visited",
+   "sr": "on je posetio"
+  },
+  "future": {
+   "en": "he will visit",
+   "sr": "on će posetiti"
+  },
+  "participle": {
+   "en": "visited",
+   "sr": "posećen"
+  }
+ },
+ {
+  "id": "a1:642",
+  "infinitive": {
+   "en": "wait",
+   "sr": "čekati"
+  },
+  "present": {
+   "en": "I wait · he waits",
+   "sr": "ja čekam · on čeka"
+  },
+  "continuous": {
+   "en": "he is waiting",
+   "sr": "on sada čeka"
+  },
+  "past": {
+   "en": "he waited",
+   "sr": "on je čekao"
+  },
+  "perfect": {
+   "en": "he has waited",
+   "sr": "on je čekao"
+  },
+  "future": {
+   "en": "he will wait",
+   "sr": "on će čekati"
+  },
+  "participle": {
+   "en": "waited",
+   "sr": "čekan"
+  }
+ },
+ {
+  "id": "a1:413",
+  "infinitive": {
+   "en": "want",
+   "sr": "želeti • hteti"
+  },
+  "present": {
+   "en": "I want · he wants",
+   "sr": "ja želim · on želi"
+  },
+  "continuous": {
+   "en": "",
+   "sr": ""
+  },
+  "past": {
+   "en": "he wanted",
+   "sr": "on je želeo"
+  },
+  "perfect": {
+   "en": "he has wanted",
+   "sr": "on je želeo"
+  },
+  "future": {
+   "en": "he will want",
+   "sr": "on će želeti"
+  },
+  "participle": {
+   "en": "wanted",
+   "sr": "željen"
+  }
+ },
+ {
+  "id": "a1:645",
+  "infinitive": {
+   "en": "wash",
+   "sr": "prati"
+  },
+  "present": {
+   "en": "I wash · he washes",
+   "sr": "ja perem · on pere"
+  },
+  "continuous": {
+   "en": "he is washing",
+   "sr": "on sada pere"
+  },
+  "past": {
+   "en": "he washed",
+   "sr": "on je prao"
+  },
+  "perfect": {
+   "en": "he has washed",
+   "sr": "on je prao"
+  },
+  "future": {
+   "en": "he will wash",
+   "sr": "on će prati"
+  },
+  "participle": {
+   "en": "washed",
+   "sr": "pran"
+  }
+ },
+ {
+  "id": "a1:43",
+  "infinitive": {
+   "en": "work",
+   "sr": "raditi"
+  },
+  "present": {
+   "en": "I work · he works",
+   "sr": "ja radim · on radi"
+  },
+  "continuous": {
+   "en": "he is working",
+   "sr": "on sada radi"
+  },
+  "past": {
+   "en": "he worked",
+   "sr": "on je radio"
+  },
+  "perfect": {
+   "en": "he has worked",
+   "sr": "on je radio"
+  },
+  "future": {
+   "en": "he will work",
+   "sr": "on će raditi"
+  },
+  "participle": {
+   "en": "worked",
+   "sr": "radio"
+  }
+ }
+]
