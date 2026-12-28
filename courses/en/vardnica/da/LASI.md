@@ -4,4 +4,4 @@ Darba mape `/home/claude/w` (skripti tur, dati `w/da`, `w/dl`, `w/dkavoti`, `w/k
 Secība: `dl_*`, `cor_taisi.py`, `kaik_da.py` → `datok.py` → `stav.py` (kas nav COR) → `lem_da.py` → `gram_da.py`, `pred.py` (likumi PIRMS palīgiem) → `saraksti_da.py`, `lasit1_da.py`, `lasit2_da.py` → abi palīgi → `c*_da.py` + `c_raksti.py`, `pienem_da.py`, `daapply.py` → 2. palīgs izlasa ielikto → `vardi_da.py`, `pab_da.py`, `pielikt_numurus.py DA`.
 Meklēt vārdu: `dav.py [--p] <vārdi>`, `dav.py --en <angļu vārds>`; kur kursā: `kur.py '<regex>'`.
 Komati: kartītes BEZ startkomma, nodarbības AR startkomma (abi pareizi; vienā tekstā vienādi).
-Citi kursi: `citi_priek.py` → `citi-ieteikumi.tsv` (68 vietas). **VĒL NAV IELIKTS: gaida lietotāja „jā”.**
+Citi kursi: `citi_priek.py` → `citi-ieteikumi.tsv` (68 vietas). **IELIKTS 2026-12-28 (`citi_ieliec.py`; otrreiz nelaist).**
