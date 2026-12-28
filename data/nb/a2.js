@@ -485,7 +485,7 @@ const A2_WORDS = [
         "I perfektum sier du hat abgegeben."
       ],
       "important": [
-        "Abgeben betyr ikke bare «gi bort»: oftere betyr det å levere noe til noen eller et sted.",
+        "Abgeben betyr ikke bare «gi bort»: Oftere betyr det å levere noe til noen eller et sted.",
         "Med abgeben kan man også uttrykke å gi fra seg en del: etwas abgeben (gi andre en del av noe)."
       ],
       "sectionAccents": {
@@ -1294,7 +1294,7 @@ const A2_WORDS = [
         "Motstykket er zusagen."
       ],
       "important": [
-        "Absagen er ikke det samme som verschieben: et avlyst arrangement blir ikke noe av, et utsatt arrangement blir holdt senere.",
+        "Absagen er ikke det samme som verschieben: Et avlyst arrangement blir ikke noe av, et utsatt arrangement blir holdt senere.",
         "I perfektum sier du hat abgesagt."
       ],
       "sectionAccents": {
@@ -1495,7 +1495,7 @@ const A2_WORDS = [
         "Kontrakter, forsikringer og abonnementer inngår man med abschließen."
       ],
       "important": [
-        "Abschließen betyr ikke bare «fullføre»: om dører betyr det å låse med nøkkel.",
+        "Abschließen betyr ikke bare «fullføre»: Om dører betyr det å låse med nøkkel.",
         "I perfektum sier du hat abgeschlossen, ikke «hat geschlossen ab»."
       ],
       "sectionAccents": {
@@ -2042,7 +2042,7 @@ const A2_WORDS = [
         "Å endre en plan, en mening eller et tidspunkt – ändern."
       ],
       "important": [
-        "Ändern er ikke det samme som wechseln: når man bytter (penger, klær), bruker man wechseln.",
+        "Ändern er ikke det samme som wechseln: Når man bytter (penger, klær), bruker man wechseln.",
         "I perfektum sier du hat geändert, ikke «hat geänder»."
       ],
       "sectionAccents": {
@@ -2585,7 +2585,7 @@ const A2_WORDS = [
       "translation": "tilhenger • støttespiller • anheng",
       "explanation": [
         "Hovedpoeng: der Anhänger er et hankjønnssubstantiv med tre hovedbetydninger: tilhenger (bak en bil), tilhenger eller støttespiller (for en idrettsklubb, et parti, en idé) og anheng (smykke i et kjede). Norsk tilhenger har de to første betydningene akkurat som tysk.",
-        "Flertall er die Anhänger (uendret). En kvinnelig tilhenger heter die Anhängerin. Betydningen går vanligvis fram av sammenhengen: med bil er det en tilhenger, med klubb eller parti en støttespiller, med kjede et anheng.",
+        "Flertall er die Anhänger (uendret). En kvinnelig tilhenger heter die Anhängerin. Betydningen går vanligvis fram av sammenhengen: Med bil er det en tilhenger, med klubb eller parti en støttespiller, med kjede et anheng.",
         "Ordet Anhänger er avledet av anhängen (henge på, feste til), så i alle betydningene ligger tanken om noe som er festet eller knyttet til noe annet."
       ],
       "examples": [
@@ -3039,7 +3039,7 @@ const A2_WORDS = [
         "For investering av penger bruker man ofte forbindelsen Geld anlegen."
       ],
       "important": [
-        "Anlegen er ikke det samme som anziehen: klær tar man på med anziehen, men bandasje, belte eller smykke legger man på med anlegen.",
+        "Anlegen er ikke det samme som anziehen: Klær tar man på med anziehen, men bandasje, belte eller smykke legger man på med anlegen.",
         "Sich mit jemandem anlegen betyr å krangle, ikke å legge noe inntil."
       ],
       "sectionAccents": {
@@ -3182,7 +3182,7 @@ const A2_WORDS = [
       "explanation": [
         "Hovedpoeng: anmelden betyr å melde på eller registrere noen eller noe (et barn på skolen, et besøk, en bostedsadresse, en bil). Det er et delbart verb, og det følges av akkusativ.",
         "Former: meldet an, meldete an, hat angemeldet. Oftere møter man den refleksive formen sich anmelden: melde seg på eller registrere seg (til et kurs, på en nettside, hos legen).",
-        "I Tyskland bruker man anmelden også om å registrere bostedsadressen (den Wohnsitz anmelden) og om å registrere en bil (ein Auto anmelden). Motstykket er abmelden. Obs: norsk anmelde (til politiet, en bok) betyr noe helt annet."
+        "I Tyskland bruker man anmelden også om å registrere bostedsadressen (den Wohnsitz anmelden) og om å registrere en bil (ein Auto anmelden). Motstykket er abmelden. Obs: Norsk anmelde (til politiet, en bok) betyr noe helt annet."
       ],
       "examples": [
         {
@@ -3412,11 +3412,11 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Velg oversettelse etter gjenstanden: med et smykke, en blomst eller et merke betyr det feste på eller sette på, med sykdom smitte.",
+        "Velg oversettelse etter gjenstanden: Med et smykke, en blomst eller et merke betyr det feste på eller sette på, med sykdom smitte.",
         "Om sykdom legger du til sich: Ich habe mich angesteckt (jeg er blitt smittet)."
       ],
       "important": [
-        "Ikke bland anstecken og anziehen: klær tar man på med anziehen, et smykke eller en ring med anstecken.",
+        "Ikke bland anstecken og anziehen: Klær tar man på med anziehen, et smykke eller en ring med anstecken.",
         "I perfektum er hjelpeverbet haben: Er hat mich angesteckt."
       ],
       "sectionAccents": {
@@ -3752,8 +3752,8 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "anstrengende • slitsom",
       "explanation": [
-        "Hovedpoeng: anstrengend er et adjektiv som betyr slitsom eller anstrengende: det beskriver noe som krever stor innsats: ein anstrengender Tag, eine anstrengende Arbeit. Det er avledet av sich anstrengen (anstrenge seg) – akkurat som på norsk.",
-        "Det beskriver årsaken, ikke tilstanden til personen: en sliten person er müde, men arbeidet eller dagen er anstrengend. Om en person betyr anstrengend at vedkommende sliter ut andre med oppførselen sin.",
+        "Hovedpoeng: anstrengend er et adjektiv som betyr slitsom eller anstrengende: Det beskriver noe som krever stor innsats: ein anstrengender Tag, eine anstrengende Arbeit. Det er avledet av sich anstrengen (anstrenge seg) – akkurat som på norsk.",
+        "Det beskriver årsaken, ikke tilstanden til personen: En sliten person er müde, men arbeidet eller dagen er anstrengend. Om en person betyr anstrengend at vedkommende sliter ut andre med oppførselen sin.",
         "Substantivet er die Anstrengung (anstrengelse), i flertall die Anstrengungen. Adjektivet brukes også uten endelse etter verbet: Das ist anstrengend."
       ],
       "examples": [
@@ -4833,7 +4833,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Se på objektet: med en ting på bakken betyr aufheben å plukke opp, med en lov eller et forbud å oppheve, med et dokument å ta vare på.",
+        "Se på objektet: Med en ting på bakken betyr aufheben å plukke opp, med en lov eller et forbud å oppheve, med et dokument å ta vare på.",
         "Husk formene til det sterke verbet: hob auf, hat aufgehoben."
       ],
       "important": [
@@ -5032,7 +5032,7 @@ const A2_WORDS = [
       "explanation": [
         "Hovedpoeng: die Auflage er et hunkjønnssubstantiv. Om bøker og aviser betyr det opplag (det samlede antallet trykte eksemplarer) og utgave (die zweite Auflage – andre utgave).",
         "Flertall er die Auflagen. Den andre betydningen er et vilkår eller krav som en myndighet stiller: eine Auflage erfüllen (oppfylle et vilkår), strenge Auflagen (strenge vilkår).",
-        "Ordet er avledet av auflegen (gi ut, legge på): når en bok gis ut på nytt, kommer den i en ny Auflage."
+        "Ordet er avledet av auflegen (gi ut, legge på): Når en bok gis ut på nytt, kommer den i en ny Auflage."
       ],
       "examples": [
         {
@@ -5694,7 +5694,7 @@ const A2_WORDS = [
         "Vil du bare si ærlig, bruker du ehrlich; aufrichtig høres mer alvorlig ut."
       ],
       "important": [
-        "Aufrichtig betyr ikke alltid åpen (som forteller alt): det viser først og fremst til inderlighet og ekte følelser.",
+        "Aufrichtig betyr ikke alltid åpen (som forteller alt): Det viser først og fremst til inderlighet og ekte følelser.",
         "Ikke bland med aufrecht: aufrecht betyr rett, oppreist (aufrecht sitzen)."
       ],
       "sectionAccents": {
@@ -7261,7 +7261,7 @@ const A2_WORDS = [
       "translation": "ta av seg • flytte ut",
       "explanation": [
         "Hovedpoeng: ausziehen er et delbart verb med to hovedbetydninger: ta av seg klær eller sko (die Jacke ausziehen) og flytte ut av en leilighet eller et hus (aus der Wohnung ausziehen). Det motsatte av den første betydningen er anziehen, av den andre einziehen.",
-        "Former: zieht aus, zog aus. I perfektum er det en viktig forskjell: om klær brukes haben (Er hat die Jacke ausgezogen), om flytting brukes sein (Sie ist ausgezogen).",
+        "Former: zieht aus, zog aus. I perfektum er det en viktig forskjell: Om klær brukes haben (Er hat die Jacke ausgezogen), om flytting brukes sein (Sie ist ausgezogen).",
         "Den refleksive formen sich ausziehen betyr å kle av seg: Die Kinder ziehen sich aus. Forstavelsen aus- skilles fra i setningen."
       ],
       "examples": [
@@ -8310,7 +8310,7 @@ const A2_WORDS = [
         "Møbler, leker og maskiner lager man vanligvis med bauen eller herstellen."
       ],
       "important": [
-        "Bauen er ikke det samme som bauen lassen: når noen andre bygger for deg, sier du bauen lassen.",
+        "Bauen er ikke det samme som bauen lassen: Når noen andre bygger for deg, sier du bauen lassen.",
         "Substantivet er der Bau (bygning, byggearbeid), i flertall die Bauten."
       ],
       "sectionAccents": {
@@ -8504,7 +8504,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Husk: i alle former unntatt nominativ entall har ordet endelsen -n: den Bauern, dem Bauern.",
+        "Husk: I alle former unntatt nominativ entall har ordet endelsen -n: den Bauern, dem Bauern.",
         "Hunkjønnsformen er die Bäuerin (med omlyd)."
       ],
       "important": [
@@ -8702,7 +8702,7 @@ const A2_WORDS = [
         "Flertall er die Becher (uten endelse)."
       ],
       "important": [
-        "Der Becher er som regel ikke et glass: et drikkeglass er das Glas.",
+        "Der Becher er som regel ikke et glass: Et drikkeglass er das Glas.",
         "Ved mengdeangivelse trenger man ikke von: ein Becher Joghurt."
       ],
       "sectionAccents": {
@@ -9406,7 +9406,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "nesten",
       "explanation": [
-        "Hovedpoeng: beinahe er et adverb som betyr nesten: det viser at noe var svært nær ved å skje, men ikke skjedde, eller at en mengde ligger svært nær et bestemt tall.",
+        "Hovedpoeng: beinahe er et adverb som betyr nesten: Det viser at noe var svært nær ved å skje, men ikke skjedde, eller at en mengde ligger svært nær et bestemt tall.",
         "Med beinahe forteller man om noe som nesten skjedde: Ich hätte beinahe den Bus verpasst (jeg gikk nesten glipp av bussen). På norsk bruker vi her preteritum, mens tysk ofte bruker Konjunktiv II.",
         "Ordet bøyes ikke og står foran verbet, tallet eller adjektivet: beinahe zehn, beinahe fertig. Synonymet fast er vanligere i hverdagen – merk at tysk fast betyr nesten, ikke norsk «fast»."
       ],
@@ -10398,7 +10398,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Legg merke til om det er snakk om mat eller lys: da vet du om det er en pære å spise eller en lyspære.",
+        "Legg merke til om det er snakk om mat eller lys: Da vet du om det er en pære å spise eller en lyspære.",
         "Lær ordet i faste forbindelser: eine Birne essen, die Birne wechseln (skifte lyspære)."
       ],
       "important": [
@@ -11050,7 +11050,7 @@ const A2_WORDS = [
         "Flertall er die Böden, ikke die Boden."
       ],
       "important": [
-        "Der Boden er ikke en etasje: en etasje heter das Stockwerk eller die Etage.",
+        "Der Boden er ikke en etasje: En etasje heter das Stockwerk eller die Etage.",
         "Boden betyr også jordsmonn, og da beskriver man ofte egenskapene: guter Boden, fruchtbarer Boden."
       ],
       "sectionAccents": {
@@ -11272,7 +11272,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Borgen er et muntlig ord; i skrift og formell stil brukes oftere leihen.",
-        "Borgen gjelder bare for en tid: det man låner, gir man tilbake."
+        "Borgen gjelder bare for en tid: Det man låner, gir man tilbake."
       ],
       "sectionAccents": {
         "explanation": {
@@ -11649,7 +11649,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "snill • lydig",
       "explanation": [
-        "Hovedpoenget: brav er et adjektiv som beskriver et lydig, veloppdragent barn eller dyr: ein braves Kind, ein braver Hund. Det uttrykker ros: barnet eller dyret gjør det som forventes.",
+        "Hovedpoenget: brav er et adjektiv som beskriver et lydig, veloppdragent barn eller dyr: ein braves Kind, ein braver Hund. Det uttrykker ros: Barnet eller dyret gjør det som forventes.",
         "Om voksne kan brav også bety rettskaffen, enkel eller til og med litt kjedelig: ein braver Bürger. Derfor kan det i slik bruk høres litt skeptisk ut.",
         "Med brav kan man også beskrive en handling: Brav hat sie ihre Aufgaben gemacht. Gradbøyning: braver, am bravsten."
       ],
@@ -12262,7 +12262,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Dabei skrives sammen i ett ord.",
-        "Ikke bland dabei med dafür (for det) og damit (med det): de har andre preposisjoner."
+        "Ikke bland dabei med dafür (for det) og damit (med det): De har andre preposisjoner."
       ],
       "sectionAccents": {
         "explanation": {
@@ -15943,7 +15943,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Eigentlich antyder ofte et misforhold: planen var én ting, men noe annet skjedde. Norsk egentlig brukes nesten på samme måte."
+        "Eigentlich antyder ofte et misforhold: Planen var én ting, men noe annet skjedde. Norsk egentlig brukes nesten på samme måte."
       ],
       "important": [
         "Ikke bland sammen eigentlich og eigen (egen, særegen)."
@@ -17062,7 +17062,7 @@ const A2_WORDS = [
         "Motsetning: weit (vid, løs) om klær; breit om bredde."
       ],
       "important": [
-        "Om en smal vei eller fil kan man si både schmal og eng, om et trangt rom eller stramme klær eng. Merk: norsk eng (gressmark) er et helt annet ord."
+        "Om en smal vei eller fil kan man si både schmal og eng, om et trangt rom eller stramme klær eng. Merk: Norsk eng (gressmark) er et helt annet ord."
       ],
       "sectionAccents": {
         "explanation": {
@@ -21993,7 +21993,7 @@ const A2_WORDS = [
       "explanation": [
         "Hovedpoeng: hängen er egentlig to ulike verb. Intransitivt hängen betyr å henge (noe er hengt opp, for eksempel et bilde på veggen), mens transitivt hängen betyr å henge opp (noen henger opp noe).",
         "Intransitivt: hängen, hing, hat gehangen (i Sør-Tyskland ofte ist gehangen). Spørsmålet Wo? og dativ: Das Bild hängt an der Wand. Transitivt er verbet regelrett: hängen, hängte, hat gehängt. Spørsmålet Wohin? og akkusativ: Ich hänge das Bild an die Wand.",
-        "I motsetning til paret liegen / legen er det her ikke infinitiven, men bøyningsformene og kasus som skiller tilstand fra handling. Norsk har et lignende skille: bildet hang – jeg hengte det opp."
+        "I motsetning til paret liegen / legen er det her ikke infinitiven, men bøyningsformene og kasus som skiller tilstand fra handling. Norsk har et lignende skille: Bildet hang – jeg hengte det opp."
       ],
       "examples": [
         {
@@ -22988,7 +22988,7 @@ const A2_WORDS = [
       "translation": "ved å • idet",
       "explanation": [
         "Hovedpoeng: indem er en underordnende konjunksjon som viser middel eller måte: hvordan man oppnår noe. På norsk gjengis det oftest med ved å.",
-        "Ordstilling: etter indem står verbet sist i leddsetningen (…, indem du übst). Leddsetningen skilles fra hovedsetningen med komma.",
+        "Ordstilling: Etter indem står verbet sist i leddsetningen (…, indem du übst). Leddsetningen skilles fra hovedsetningen med komma.",
         "Indem svarer på spørsmålet Wie? / Wodurch?, ikke på Warum?; årsak uttrykkes med weil."
       ],
       "examples": [
@@ -23031,7 +23031,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Etter indem står det bøyde verbet sist.",
-        "Indem er ikke en årsakskonjunksjon; årsak uttrykkes med weil (fordi). Obs: norsk idet kan også bety «fordi», men det kan ikke tysk indem."
+        "Indem er ikke en årsakskonjunksjon; årsak uttrykkes med weil (fordi). Obs: Norsk idet kan også bety «fordi», men det kan ikke tysk indem."
       ],
       "sectionAccents": {
         "explanation": {
@@ -24061,7 +24061,7 @@ const A2_WORDS = [
     "de": "Kappe",
     "de_article": "die",
     "de_plural": "die Kappen",
-    "lv": "caps • skyggelue",
+    "lv": "kaps • skyggelue",
     "level": "A2"
   },
   {
@@ -24832,7 +24832,7 @@ const A2_WORDS = [
         "Spør deg selv: kjenner jeg det som en person eller et sted? Da kennen."
       ],
       "important": [
-        "Kennen kan ikke brukes med en dass-setning: man kan ikke si Ich kenne, dass …; det må være Ich weiß, dass …",
+        "Kennen kan ikke brukes med en dass-setning: Man kan ikke si Ich kenne, dass …; det må være Ich weiß, dass …",
         "«Bli kjent med» heter kennenlernen: Ich lerne ihn kennen, og det er et delbart verb."
       ],
       "sectionAccents": {
@@ -26718,7 +26718,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Der Kiosk er hankjønn, flertall er die Kioske.",
-        "En kiosk er ikke en butikk: en større butikk heter der Laden eller das Geschäft."
+        "En kiosk er ikke en butikk: En større butikk heter der Laden eller das Geschäft."
       ],
       "sectionAccents": {
         "explanation": {
@@ -27856,7 +27856,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Sjekk om det er en handling (lime fast) eller en tilstand (sitte fast): på tysk er formen den samme, konteksten viser betydningen.",
+        "Sjekk om det er en handling (lime fast) eller en tilstand (sitte fast): På tysk er formen den samme, konteksten viser betydningen.",
         "Beslektede ord: der Kleber (lim), der Klebstoff (limstoff), das Klebeband (teip)."
       ],
       "important": [
@@ -29695,7 +29695,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Tenk på hvem som har tingen: gir du den, er leihen = låne ut; tar du den, er sich leihen = låne.",
+        "Tenk på hvem som har tingen: Gir du den, er leihen = låne ut; tar du den, er sich leihen = låne.",
         "På biblioteket låner man en bok med ausleihen eller leihen."
       ],
       "important": [
@@ -30844,7 +30844,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Lær Was ist los? som ett helt uttrykk: det betyr alltid Hva skjer? eller Hva har skjedd?",
+        "Lær Was ist los? som ett helt uttrykk: Det betyr alltid Hva skjer? eller Hva har skjedd?",
         "Hier ist viel los betyr Her er det mye som skjer."
       ],
       "important": [
@@ -31050,7 +31050,7 @@ const A2_WORDS = [
     "de": "Make-up",
     "de_article": "das",
     "de_plural": "die Make-ups",
-    "lv": "sminke • make-up",
+    "lv": "sminke • makeup",
     "level": "A2"
   },
   {
@@ -33947,7 +33947,7 @@ const A2_WORDS = [
       "translation": "pasient",
       "explanation": [
         "Hovedtanken: der Patient er en mann som får behandling hos lege eller på sykehus – en pasient. En kvinnelig pasient er die Patientin.",
-        "Flertall: die Patienten. Ordet bøyes etter n-deklinasjonen: i alle kasus unntatt nominativ entall har det endelsen -en: den Patienten, dem Patienten, des Patienten."
+        "Flertall: die Patienten. Ordet bøyes etter n-deklinasjonen: I alle kasus unntatt nominativ entall har det endelsen -en: den Patienten, dem Patienten, des Patienten."
       ],
       "examples": [
         {
@@ -34351,7 +34351,7 @@ const A2_WORDS = [
       "translation": "plaster • brolegging",
       "explanation": [
         "Hovedtanken: das Pflaster er et ord med to betydninger. For det første er det et plaster som man setter på et sår, akkurat som på norsk. For det andre er det brostein – et belegg av stein på en gate eller en plass.",
-        "Ordet er intetkjønn: das Pflaster, flertall die Pflaster (uendret). Sammenhengen viser som regel straks betydningen: med Wunde, kleben, Apotheke handler det om plaster, med Straße, Altstadt, Stein om brostein."
+        "Ordet er intetkjønn: das Pflaster, flertall die Pflaster (uendret). Sammenhengen viser som regel straks betydningen: Med Wunde, kleben, Apotheke handler det om plaster, med Straße, Altstadt, Stein om brostein."
       ],
       "examples": [
         {
@@ -35533,7 +35533,7 @@ const A2_WORDS = [
       "translation": "rekke • være nok",
       "explanation": [
         "Hovedtanken: reichen er et verb med to betydninger. Den første: være nok, holde – Das reicht. Den andre: rekke, gi noe til noen (høflig, litt skriftspråklig): jemandem etwas reichen.",
-        "Former: reicht, reichte, hat gereicht. Være nok: det som er nok, står i nominativ; den det er nok for, står i dativ eller med für: Zehn Minuten reichen mir. Rekke: dativ + akkusativ.",
+        "Former: reicht, reichte, hat gereicht. Være nok: Det som er nok, står i nominativ; den det er nok for, står i dativ eller med für: Zehn Minuten reichen mir. Rekke: dativ + akkusativ.",
         "Uttrykket Jetzt reicht es mir! betyr «Nå har jeg fått nok!». Norsk rekke dekker også begge betydningene: pengene rekker ikke, rekk meg saltet."
       ],
       "examples": [
@@ -35571,7 +35571,7 @@ const A2_WORDS = [
         "Ved bordet: Kannst du mir … reichen? – en høflig måte å be om noe på."
       ],
       "important": [
-        "I betydningen «være nok» brukes reichen ikke med akkusativ: den det er nok for, står i dativ (mir)."
+        "I betydningen «være nok» brukes reichen ikke med akkusativ: Den det er nok for, står i dativ (mir)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -35822,7 +35822,7 @@ const A2_WORDS = [
       "explanation": [
         "Hovedtanken: riechen betyr både å lukte av noe (avgi en lukt) og å kjenne lukt med nesen – akkurat som norsk lukte. Avgi lukt: Es riecht gut / nach Kaffee. Kjenne lukt: Ich rieche Rauch.",
         "Former: riecht, roch, hat gerochen (sterkt verb). Med nach + dativ angir man hva noe lukter av: Es riecht nach Rauch. Den upersonlige konstruksjonen Es riecht … er svært vanlig.",
-        "Ordet riechen er i seg selv nøytralt: det kan gjelde både en behagelig og en ubehagelig lukt."
+        "Ordet riechen er i seg selv nøytralt: Det kan gjelde både en behagelig og en ubehagelig lukt."
       ],
       "examples": [
         {
@@ -36055,7 +36055,7 @@ const A2_WORDS = [
         "Husk uttrykket keine Rolle spielen – ikke være viktig."
       ],
       "important": [
-        "Betydningen avhenger av sammenhengen: med Film, Theater, Team handler det om en rolle, med Papier, Draht om en rull."
+        "Betydningen avhenger av sammenhengen: Med Film, Theater, Team handler det om en rolle, med Papier, Draht om en rull."
       ],
       "sectionAccents": {
         "explanation": {
@@ -37620,7 +37620,7 @@ const A2_WORDS = [
       "translation": "slott • lås",
       "explanation": [
         "Hovedbetydning: das Schloss er et ord med to betydninger. Den første: slott, en praktfull bolig, ofte med hage eller park (Schloss Neuschwanstein). Den andre: lås på en dør, en veske eller en sykkel.",
-        "Flertall: die Schlösser (med omlyd). Ordet henger sammen med schließen: en lås er det som lukker. Sammenhengen skiller betydningene: besichtigen, König, Park – slott; Schlüssel, Tür, Fahrrad – lås."
+        "Flertall: die Schlösser (med omlyd). Ordet henger sammen med schließen: En lås er det som lukker. Sammenhengen skiller betydningene: besichtigen, König, Park – slott; Schlüssel, Tür, Fahrrad – lås."
       ],
       "examples": [
         {
@@ -38147,7 +38147,7 @@ const A2_WORDS = [
         "Når man snakker om vekt, bruker man schwer; om en oppgave som er vanskelig, kan man også bruke schwierig."
       ],
       "important": [
-        "Schwierig gjelder vanskeligheter, ikke vekt: om en tung koffert sier man vanligvis schwer."
+        "Schwierig gjelder vanskeligheter, ikke vekt: Om en tung koffert sier man vanligvis schwer."
       ],
       "sectionAccents": {
         "explanation": {
@@ -38921,7 +38921,7 @@ const A2_WORDS = [
         "Sitzen – wo? (dativ), setzen – wohin? (akkusativ)."
       ],
       "important": [
-        "Ikke bland sitzen (sitte) med sich setzen (sette seg): det første er en tilstand, det andre en bevegelse."
+        "Ikke bland sitzen (sitte) med sich setzen (sette seg): Det første er en tilstand, det andre en bevegelse."
       ],
       "sectionAccents": {
         "explanation": {
@@ -39049,7 +39049,7 @@ const A2_WORDS = [
       "translation": "sette • plassere",
       "explanation": [
         "Hovedbetydning: setzen betyr å sette noen ned eller plassere noe i sittende stilling. Vanligvis med akkusativ: jemanden setzen. Oftest ser man den refleksive formen sich setzen – sette seg.",
-        "Former: setzt, setzte, hat gesetzt. Det svarer på spørsmålet wohin? (hvorhen?), derfor står substantivet etterpå i akkusativ: auf den Stuhl. Tilstanden heter sitzen."
+        "Former: setzt, setzte, hat gesetzt. Det svarer på spørsmålet wohin? (hvor hen?), derfor står substantivet etterpå i akkusativ: auf den Stuhl. Tilstanden heter sitzen."
       ],
       "examples": [
         {
@@ -39264,7 +39264,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Sobald innleder alltid en leddsetning: verbet står sist.",
+        "Sobald innleder alltid en leddsetning: Verbet står sist.",
         "For framtid holder det på tysk ofte med presens i leddsetningen: sobald ich zu Hause bin."
       ],
       "important": [
@@ -39991,7 +39991,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "stille • sette",
       "explanation": [
-        "Hovedbetydning: stellen betyr å stille eller sette noe oppreist på et sted. Det svarer på spørsmålet wohin? (hvorhen?), derfor følger akkusativ: auf den Tisch, ins Regal.",
+        "Hovedbetydning: stellen betyr å stille eller sette noe oppreist på et sted. Det svarer på spørsmålet wohin? (hvor hen?), derfor følger akkusativ: auf den Tisch, ins Regal.",
         "Former: stellt, stellte, hat gestellt. Andre vanlige betydninger: eine Frage stellen (stille et spørsmål – akkurat som på norsk), den Wecker stellen (stille vekkerklokka), sich stellen (melde seg, stille seg opp). Tilstanden heter stehen."
       ],
       "examples": [
@@ -42885,7 +42885,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Sjekk sammenhengen: med bekommen, kriegen betyr det «gratis»; med warten, versuchen betyr det «forgjeves»."
+        "Sjekk sammenhengen: Med bekommen, kriegen betyr det «gratis»; med warten, versuchen betyr det «forgjeves»."
       ],
       "important": [
         "I betydningen «gratis» er umsonst muntlig; mer formelt bruker man kostenlos."
@@ -44551,7 +44551,7 @@ const A2_WORDS = [
         "Barnevogn er der Kinderwagen, handlevogn er der Einkaufswagen."
       ],
       "important": [
-        "der Wagen (vogn, bil) og wagen (å våge) er forskjellige ord: det første er et substantiv med stor forbokstav.",
+        "der Wagen (vogn, bil) og wagen (å våge) er forskjellige ord: Det første er et substantiv med stor forbokstav.",
         "I flertall er det ingen endelse: die Wagen."
       ],
       "sectionAccents": {
@@ -45144,7 +45144,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "sannsynligvis",
       "explanation": [
-        "Hovedpoeng: wahrscheinlich er både adverb og adjektiv. Det betyr sannsynligvis, trolig: noe er svært mulig, men ikke helt sikkert.",
+        "Hovedpoeng: wahrscheinlich er både adverb og adjektiv. Det betyr sannsynligvis, trolig: Noe er svært mulig, men ikke helt sikkert.",
         "Som adverb bøyes det ikke: Er kommt wahrscheinlich. Som adjektiv bøyes det: die wahrscheinlichste Lösung (den mest sannsynlige løsningen). Gradbøyning: wahrscheinlicher, am wahrscheinlichsten.",
         "Substantivet er die Wahrscheinlichkeit (sannsynlighet)."
       ],
@@ -45192,7 +45192,7 @@ const A2_WORDS = [
         "Ordets deler: wahr + scheinlich – «ser sant ut», akkurat som norsk sann + synlig."
       ],
       "important": [
-        "wahrscheinlich er sterkere enn vielleicht: det viser at noe heller vil skje enn ikke.",
+        "wahrscheinlich er sterkere enn vielleicht: Det viser at noe heller vil skje enn ikke.",
         "Ikke forveksle med wahr (sann) og die Wahrheit (sannhet)."
       ],
       "sectionAccents": {
@@ -45963,7 +45963,7 @@ const A2_WORDS = [
         "Laboratorieverdier kalles Werte."
       ],
       "important": [
-        "der Wert er ikke det samme som der Preis: verdi er ikke nødvendigvis pris.",
+        "der Wert er ikke det samme som der Preis: Verdi er ikke nødvendigvis pris.",
         "Adjektivet wert skrives med liten forbokstav og brukes med sein: Das ist viel wert."
       ],
       "sectionAccents": {
@@ -49037,7 +49037,7 @@ const A2_WORDS = [
         "klein er størrelse, wenig er mengde: kleines Auto, men wenig Geld."
       ],
       "important": [
-        "klein uttrykker ikke mengde: lite tid er wenig Zeit, ikke kleine Zeit – selv om norsk bruker «lite» i begge tilfeller.",
+        "klein uttrykker ikke mengde: Lite tid er wenig Zeit, ikke kleine Zeit – selv om norsk bruker «lite» i begge tilfeller.",
         "Norsk «liten» om et barn kan på tysk være klein eller jung, avhengig av sammenhengen."
       ],
       "sectionAccents": {
@@ -49663,7 +49663,7 @@ const A2_WORDS = [
         "noch ein- + substantiv betyr en/ett ... til: noch ein Glas (ett glass til)."
       ],
       "important": [
-        "noch nicht og nicht mehr er motsetninger: det første betyr ikke ennå, det andre ikke lenger.",
+        "noch nicht og nicht mehr er motsetninger: Det første betyr ikke ennå, det andre ikke lenger.",
         "Ikke bland noch sammen med nach (etter)."
       ],
       "sectionAccents": {

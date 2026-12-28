@@ -4070,7 +4070,7 @@ const A1_WORDS = [
       ],
       "important": [
         "Bleiben er et sterkt verb: blieb, ist geblieben.",
-        "Ikke bland det med wohnen: der du bor fast, heter wohnen; der du oppholder deg en stund, heter bleiben."
+        "Ikke bland det med wohnen: Der du bor fast, heter wohnen; der du oppholder deg en stund, heter bleiben."
       ],
       "sectionAccents": {
         "explanation": {
@@ -4814,7 +4814,7 @@ const A1_WORDS = [
       "explanation": [
         "Hovedtanke: das er den bestemte artikkelen for substantiv i intetkjønn i nominativ og akkusativ: das Kind, das Haus, das Auto. Norsk har også tre kjønn, men de stemmer ikke med de tyske (das Haus – huset, men das Auto – bilen), så kjønnet må læres sammen med ordet.",
         "I andre kasus har intetkjønn dem (dativ) og des (genitiv); i flertall har alle kjønn die.",
-        "Das er også et påpekende pronomen (Das ist mein Bruder – det er broren min) og et relativt pronomen. Ikke bland det med dass (at): det skrives med to s og brukes i leddsetninger."
+        "Das er også et påpekende pronomen (Das ist mein Bruder – det er broren min) og et relativt pronomen. Ikke bland det med dass (at): Det skrives med to s og brukes i leddsetninger."
       ],
       "examples": [
         {
@@ -5288,7 +5288,7 @@ const A1_WORDS = [
         "Lær der sammen med substantivet: der Tisch."
       ],
       "important": [
-        "Der er ikke bare en hankjønnsform: et substantiv i hunkjønn har samme form i dativ, der Frau.",
+        "Der er ikke bare en hankjønnsform: Et substantiv i hunkjønn har samme form i dativ, der Frau.",
         "Ikke skriv 'ich sehe der Mann'; i akkusativ må det være den Mann."
       ],
       "sectionAccents": {
@@ -5509,7 +5509,7 @@ const A1_WORDS = [
       ],
       "important": [
         "I dativ har hunkjønn der: mit der Frau, ikke 'mit die Frau'.",
-        "Die viser ikke bare hunkjønn: det kan også være flertall."
+        "Die viser ikke bare hunkjønn: Det kan også være flertall."
       ],
       "sectionAccents": {
         "explanation": {
@@ -6703,7 +6703,7 @@ const A1_WORDS = [
         "Om et substantiv i intetkjønn bruker man es: das Auto → es."
       ],
       "important": [
-        "I upersonlige setninger kan es ikke utelates: man kan ikke si 'Regnet heute' – akkurat som man ikke kan droppe 'det' på norsk.",
+        "I upersonlige setninger kan es ikke utelates: Man kan ikke si 'Regnet heute' – akkurat som man ikke kan droppe 'det' på norsk.",
         "Om personer brukes es bare med intetkjønnsord som das Kind, das Mädchen; ellers bruker man er eller sie."
       ],
       "sectionAccents": {
@@ -7344,7 +7344,7 @@ const A1_WORDS = [
       ],
       "important": [
         "Fahren betyr ikke å gå til fots – da bruker man gehen.",
-        "Fahren er ikke «å fly»: med fly heter det fliegen på tysk."
+        "Fahren er ikke «å fly»: Med fly heter det fliegen på tysk."
       ],
       "sectionAccents": {
         "explanation": {
@@ -7643,7 +7643,7 @@ const A1_WORDS = [
       ],
       "important": [
         "Gefunden er riktig partisipp, ikke «gefindet».",
-        "Finden ≠ suchen: man leter med suchen og finner med finden."
+        "Finden ≠ suchen: Man leter med suchen og finner med finden."
       ],
       "sectionAccents": {
         "explanation": {
@@ -8869,7 +8869,7 @@ const A1_WORDS = [
       ],
       "important": [
         "I tredje person entall heter det er gibt (ikke «er gebt»); gebt er ihr-formen.",
-        "Es gibt betyr ikke «det gir»: det er et fast uttrykk som betyr «det finnes»."
+        "Es gibt betyr ikke «det gir»: Det er et fast uttrykk som betyr «det finnes»."
       ],
       "sectionAccents": {
         "explanation": {
@@ -9032,7 +9032,7 @@ const A1_WORDS = [
       "layout": "standardStudy",
       "translation": "like • falle i smak",
       "explanation": [
-        "Hovedpoeng: gefallen betyr å like, men konstruksjonen er omvendt av norsk «like»: det man liker, er subjekt (nominativ), mens personen som liker, står i dativ: Das Buch gefällt mir (jeg liker boka – ordrett «boka faller meg i smak»).",
+        "Hovedpoeng: gefallen betyr å like, men konstruksjonen er omvendt av norsk «like»: Det man liker, er subjekt (nominativ), mens personen som liker, står i dativ: Das Buch gefällt mir (jeg liker boka – ordrett «boka faller meg i smak»).",
         "Former: es gefällt, gefiel, hat gefallen. Liker man flere ting, står verbet i flertall: Die Schuhe gefallen mir.",
         "Gefallen uttrykker et umiddelbart inntrykk (utseende, opplevelse); om varig sympati (mat, personer) bruker man oftere mögen."
       ],
@@ -10022,7 +10022,7 @@ const A1_WORDS = [
         "Komparativ med omlyd: groß → größer."
       ],
       "important": [
-        "Groß er ikke «høy» om bygninger: en høy bygning er ein hohes Haus.",
+        "Groß er ikke «høy» om bygninger: En høy bygning er ein hohes Haus.",
         "I Sveits bruker man ikke ß og skriver gross; ellers skriver man groß."
       ],
       "sectionAccents": {
@@ -10484,7 +10484,7 @@ const A1_WORDS = [
       ],
       "important": [
         "I komparativ må du ikke si «gutter»; riktig er besser.",
-        "Gut betyr ikke «vakker»: vakker eller fin er schön."
+        "Gut betyr ikke «vakker»: Vakker eller fin er schön."
       ],
       "sectionAccents": {
         "explanation": {
@@ -11613,7 +11613,7 @@ const A1_WORDS = [
       "translation": "høy",
       "explanation": [
         "Hovedpoeng: hoch er adjektivet «høy» – om gjenstander, bygninger og fjell, men også om priser, temperatur og nivå.",
-        "Viktig: når hoch står foran et substantiv og bøyes, faller c bort: ein hoher Berg, ein hohes Haus, die hohen Preise. Komparativ er höher, superlativ am höchsten.",
+        "Viktig: Når hoch står foran et substantiv og bøyes, faller c bort: ein hoher Berg, ein hohes Haus, die hohen Preise. Komparativ er höher, superlativ am höchsten.",
         "Om en persons høyde sier man vanligvis groß, ikke hoch – selv om vi på norsk sier at en person er «høy»."
       ],
       "examples": [
@@ -12925,7 +12925,7 @@ const A1_WORDS = [
         "Ins brukes bare med das-ord – sjekk kjønnet."
       ],
       "important": [
-        "Med hankjønn og hunkjønn finnes ikke ins: man må si in den Garten, in die Schule.",
+        "Med hankjønn og hunkjønn finnes ikke ins: Man må si in den Garten, in die Schule.",
         "Når das skal ha ekstra trykk, kan man bruke den fulle formen: Ich gehe in das Haus, nicht in die Garage."
       ],
       "sectionAccents": {
@@ -18302,7 +18302,7 @@ const A1_WORDS = [
         "Guten Morgen! inneholder substantivet der Morgen; «vi ses i morgen» heter bis morgen."
       ],
       "important": [
-        "Morgen früh ≠ heute Morgen: det første er «i morgen tidlig», det andre «i dag tidlig / i morges».",
+        "Morgen früh ≠ heute Morgen: Det første er «i morgen tidlig», det andre «i dag tidlig / i morges».",
         "Tidspunktet på dagen etter morgen skrives med stor forbokstav: morgen Abend, morgen Nachmittag."
       ],
       "sectionAccents": {
@@ -19416,7 +19416,7 @@ const A1_WORDS = [
         }
       ],
       "tip": [
-        "Nehmen – nahm – genommen: lær hovedformene sammen med nimmt.",
+        "Nehmen – nahm – genommen: Lær hovedformene sammen med nimmt.",
         "Med transport: den Bus/den Zug nehmen – ta bussen/toget, akkurat som på norsk."
       ],
       "important": [
@@ -20301,7 +20301,7 @@ const A1_WORDS = [
       "translation": "om",
       "explanation": [
         "Hovedpoeng: ob er en underordnende konjunksjon som betyr «om», og som innleder et indirekte spørsmål (ja/nei-spørsmål): Ich weiß nicht, ob er kommt – jeg vet ikke om han kommer.",
-        "Ordstilling: i leddsetningen etter ob står verbet sist: Sie fragt, ob du Zeit hast. Foran ob står det alltid komma. Typiske verb: fragen, wissen, nicht wissen, sich fragen, sagen.",
+        "Ordstilling: I leddsetningen etter ob står verbet sist: Sie fragt, ob du Zeit hast. Foran ob står det alltid komma. Typiske verb: fragen, wissen, nicht wissen, sich fragen, sagen.",
         "Ob brukes bare når svaret er «ja» eller «nei». Hvis spørsmålet har et spørreord (wo, wann), trengs ikke ob: Ich weiß, wo er wohnt."
       ],
       "examples": [
@@ -20340,7 +20340,7 @@ const A1_WORDS = [
         }
       ],
       "tip": [
-        "Ob = om (i indirekte spørsmål), wenn = hvis, dass = at: lær dem som en trio.",
+        "Ob = om (i indirekte spørsmål), wenn = hvis, dass = at: Lær dem som en trio.",
         "Etter ob står verbet sist i setningen: …, ob er morgen kommt."
       ],
       "important": [
@@ -22364,7 +22364,7 @@ const A1_WORDS = [
         }
       ],
       "tip": [
-        "Schwimmen – schwamm – geschwommen: lær de tre formene sammen.",
+        "Schwimmen – schwamm – geschwommen: Lær de tre formene sammen.",
         "Svømme = schwimmen, bade og kose seg i vannet = baden."
       ],
       "important": [
@@ -22611,7 +22611,7 @@ const A1_WORDS = [
         "Sehen betyr også «forstå» i uttrykk som Ich sehe, was du meinst."
       ],
       "important": [
-        "I presens heter det ikke du sehst eller er seht: riktig er du siehst, er sieht.",
+        "I presens heter det ikke du sehst eller er seht: Riktig er du siehst, er sieht.",
         "For å si at man ser på noe (en film, et bilde), kan man bruke både sehen og sich (dativ) + ansehen."
       ],
       "sectionAccents": {
@@ -22787,7 +22787,7 @@ const A1_WORDS = [
       "translation": "være",
       "explanation": [
         "Hovedpoeng: sein er det grunnleggende tyske verbet «være». Det er uregelmessig: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind; preteritum war, perfektum ist gewesen.",
-        "Det brukes for å si hva noen er (Er ist Arzt), hvordan noe er (Das Haus ist groß), hvor noen er (Wir sind hier) og hvor gammel noen er (Ich bin 20 Jahre alt). På tysk kan sein aldri utelates: man kan ikke si «Ich Lehrer».",
+        "Det brukes for å si hva noen er (Er ist Arzt), hvordan noe er (Das Haus ist groß), hvor noen er (Wir sind hier) og hvor gammel noen er (Ich bin 20 Jahre alt). På tysk kan sein aldri utelates: Man kan ikke si «Ich Lehrer».",
         "Sein er også hjelpeverb i perfektum med verb for bevegelse og tilstandsendring (ich bin gefahren), og med sein og bleiben (ich bin gewesen)."
       ],
       "examples": [
@@ -23233,7 +23233,7 @@ const A1_WORDS = [
       "layout": "standardStudy",
       "translation": "seg • seg selv",
       "explanation": [
-        "Hovedpoeng: sich er det refleksive pronomenet for 3. person og høflighetsformen Sie: det viser at handlingen gjelder den som handler selv. Formen er den samme i akkusativ og dativ: sich.",
+        "Hovedpoeng: sich er det refleksive pronomenet for 3. person og høflighetsformen Sie: Det viser at handlingen gjelder den som handler selv. Formen er den samme i akkusativ og dativ: sich.",
         "Andre personer har andre former: ich – mich, du – dich, wir – uns, ihr – euch. For eksempel er wäscht sich (han vasker seg), men ich wasche mich.",
         "Mange tyske verb er refleksive (sich freuen, sich setzen, sich vorstellen), og på norsk tilsvarer de ofte verb med «seg»: glede seg, sette seg, presentere seg."
       ],
@@ -25281,7 +25281,7 @@ const A1_WORDS = [
       ],
       "important": [
         "Etter um følger alltid akkusativ: um den Tisch, um die Ecke.",
-        "Man kan ikke si «in 8 Uhr»: riktig er um 8 Uhr."
+        "Man kan ikke si «in 8 Uhr»: Riktig er um 8 Uhr."
       ],
       "sectionAccents": {
         "explanation": {
@@ -27267,7 +27267,7 @@ const A1_WORDS = [
       "explanation": [
         "Hovedpoeng: das Wetter er et intetkjønnssubstantiv som betyr vær — regn, sol, vind, temperatur. Flertallsformen die Wetter brukes praktisk talt ikke; man bruker entall: das Wetter ist schön.",
         "Spørsmålet er Wie ist das Wetter? (Hvordan er været?). Vanlige forbindelser: gutes/schlechtes Wetter (godt/dårlig vær), der Wetterbericht (værmeldingen).",
-        "Ikke bland das Wetter med die Zeit (tid): på tysk, som på norsk, er det to helt forskjellige ord."
+        "Ikke bland das Wetter med die Zeit (tid): På tysk, som på norsk, er det to helt forskjellige ord."
       ],
       "examples": [
         {
@@ -27733,7 +27733,7 @@ const A1_WORDS = [
       "layout": "standardStudy",
       "translation": "til",
       "explanation": [
-        "Hovedpoeng: zu er en preposisjon som alltid krever dativ og angir retning til en person eller et sted: zu meiner Oma, zum Arzt, zur Schule. Hjemme (hvor?) heter zu Hause, hjem (hvorhen?) — nach Hause.",
+        "Hovedpoeng: zu er en preposisjon som alltid krever dativ og angir retning til en person eller et sted: zu meiner Oma, zum Arzt, zur Schule. Hjemme (hvor?) heter zu Hause, hjem (hvor hen?) — nach Hause.",
         "Zu uttrykker også hensikt (zum Essen — til å spise), «for» (zu heiß — for varmt) og er infinitivsmerke, som norsk «å»: Ich habe keine Lust, zu arbeiten.",
         "Sammentrukne former: zu dem = zum, zu der = zur."
       ],
@@ -27777,7 +27777,7 @@ const A1_WORDS = [
         }
       ],
       "tip": [
-        "Husk: zu = hvorhen? (retning), bei = hvor? (være hos).",
+        "Husk: zu = hvor hen? (retning), bei = hvor? (være hos).",
         "Med personer bruker man zu: zu mir, zu dir, zu uns."
       ],
       "important": [
@@ -28491,7 +28491,7 @@ const A1_WORDS = [
         "I perfektum skrives alt i ett ord: ferngesehen."
       ],
       "important": [
-        "Man kan ikke si «Ich fernsehe»: det riktige er Ich sehe fern.",
+        "Man kan ikke si «Ich fernsehe»: Det riktige er Ich sehe fern.",
         "Som substantiv (das Fernsehen) betyr Fernsehen fjernsyn; som verb betyr fernsehen å se på tv."
       ],
       "sectionAccents": {
@@ -28641,7 +28641,7 @@ const A1_WORDS = [
       "layout": "standardStudy",
       "translation": "fjernsyn • tv",
       "explanation": [
-        "Hovedpoeng: das Fernsehen er et intetkjønnssubstantiv som betegner fjernsyn som medium eller det samlede tilbudet av sendinger. Flertall finnes praktisk talt ikke: man bruker entall. Det står ofte med im: im Fernsehen (på tv), beim Fernsehen (når man ser på tv; også om å jobbe i tv).",
+        "Hovedpoeng: das Fernsehen er et intetkjønnssubstantiv som betegner fjernsyn som medium eller det samlede tilbudet av sendinger. Flertall finnes praktisk talt ikke: Man bruker entall. Det står ofte med im: im Fernsehen (på tv), beim Fernsehen (når man ser på tv; også om å jobbe i tv).",
         "Det er dannet av verbet fernsehen (se på tv). Apparatet heter der Fernseher, mens aktiviteten heter fernsehen.",
         "Substantivet skrives med stor forbokstav; som verb er fernsehen delbart."
       ],
@@ -28686,7 +28686,7 @@ const A1_WORDS = [
       ],
       "important": [
         "Das Fernsehen er intetkjønn, derfor das Fernsehen.",
-        "Ikke bland das Fernsehen med der Fernseher: det første er mediet, det andre apparatet."
+        "Ikke bland das Fernsehen med der Fernseher: Det første er mediet, det andre apparatet."
       ],
       "sectionAccents": {
         "explanation": {
@@ -29880,7 +29880,7 @@ const A1_WORDS = [
         "I dativ flertall heter det in den Ferien."
       ],
       "important": [
-        "Ferien har ingen entallsform: man kan ikke si «eine Ferie».",
+        "Ferien har ingen entallsform: Man kan ikke si «eine Ferie».",
         "Ferien betyr ofte skoleferie, ikke ferie fra jobben."
       ],
       "sectionAccents": {
@@ -30293,7 +30293,7 @@ const A1_WORDS = [
       ],
       "important": [
         "Uhr endrer ikke form ved klokkeslett: drei Uhr, ikke «drei Uhren».",
-        "Die Uhr og die Stunde er forskjellige: det første er et apparat eller et tidspunkt, det andre en varighet."
+        "Die Uhr og die Stunde er forskjellige: Det første er et apparat eller et tidspunkt, det andre en varighet."
       ],
       "sectionAccents": {
         "explanation": {
@@ -30496,7 +30496,7 @@ const A1_WORDS = [
         "Zurzeit skrives i ett ord."
       ],
       "important": [
-        "Zeit er ikke det samme som Wetter: vær heter das Wetter.",
+        "Zeit er ikke det samme som Wetter: Vær heter das Wetter.",
         "Antall ganger uttrykkes med Mal, ikke Zeit: zum ersten Mal (for første gang)."
       ],
       "sectionAccents": {

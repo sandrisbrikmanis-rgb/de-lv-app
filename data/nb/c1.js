@@ -410,7 +410,7 @@ const C1_WORDS = [
         "Vanlig forbindelse: ein Einfamilienhaus bauen / kaufen / mieten."
       ],
       "important": [
-        "Einfamilienhaus er ikke det samme som Villa: det kan også være et helt enkelt hus."
+        "Einfamilienhaus er ikke det samme som Villa: Det kan også være et helt enkelt hus."
       ],
       "sectionAccents": {
         "explanation": {
@@ -953,7 +953,7 @@ const C1_WORDS = [
         }
       ],
       "tip": [
-        "Brukes med preposisjoner: in der Öffentlichkeit (hvor?), an die Öffentlichkeit (hvorhen?).",
+        "Brukes med preposisjoner: in der Öffentlichkeit (hvor?), an die Öffentlichkeit (hvor hen?).",
         "Et ord med lignende betydning er die Allgemeinheit (allmennheten, alle mennesker samlet)."
       ],
       "important": [
@@ -1926,7 +1926,7 @@ const C1_WORDS = [
       ],
       "important": [
         "Perfektum partisipp er zusammengefasst (med -ge- mellom zusammen og fasst).",
-        "Ikke bland det sammen med zusammenstellen: det betyr å sette sammen, ikke å gjenfortelle kort."
+        "Ikke bland det sammen med zusammenstellen: Det betyr å sette sammen, ikke å gjenfortelle kort."
       ],
       "sectionAccents": {
         "explanation": {
@@ -3730,7 +3730,7 @@ const C1_WORDS = [
       "layout": "standardStudy",
       "translation": "av og til • leilighetsvis",
       "explanation": [
-        "Hovedidé: gelegentlich er oftest et adverb som betyr av og til, leilighetsvis: noe skjer ikke regelmessig, men nå og da. Som adjektiv betyr det leilighetsvis eller enkelte: gelegentliche Schauer — spredte byger.",
+        "Hovedidé: gelegentlich er oftest et adverb som betyr av og til, leilighetsvis: Noe skjer ikke regelmessig, men nå og da. Som adjektiv betyr det leilighetsvis eller enkelte: gelegentliche Schauer — spredte byger.",
         "Sjeldnere og mer formelt er gelegentlich en preposisjon med genitiv som betyr i anledning av: gelegentlich seines Geburtstags — i anledning av fødselsdagen hans. Denne bruken høres i dag svært offisiell eller gammeldags ut.",
         "Som adverb bøyes gelegentlich ikke; som adjektiv får det endelser."
       ],
@@ -3774,7 +3774,7 @@ const C1_WORDS = [
         "I hverdagen hører du oftere manchmal; gelegentlich er mer formelt og skriftlig."
       ],
       "important": [
-        "Gelegentlich betyr ikke anledning eller mulighet: det heter die Gelegenheit (anledning, leilighet)."
+        "Gelegentlich betyr ikke anledning eller mulighet: Det heter die Gelegenheit (anledning, leilighet)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -5401,7 +5401,7 @@ const C1_WORDS = [
         "I statistikk brukes: die Zahl der Wahlberechtigten — antallet stemmeberettigede."
       ],
       "important": [
-        "Wahlberechtigt betyr ikke at personen faktisk stemmer: det er bare en rettighet, ikke en handling."
+        "Wahlberechtigt betyr ikke at personen faktisk stemmer: Det er bare en rettighet, ikke en handling."
       ],
       "sectionAccents": {
         "explanation": {
