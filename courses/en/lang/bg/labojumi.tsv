@@ -1,0 +1,923 @@
+id	glosa	kods	iemesls
+a1:17	считано от • от (… нататък)	P!	„от” ir tikai from; vajag „sākot no”; BG vārdnīcā tikai считам, нататък, izteiciens nav
+a1:22	уважавам • обръщам внимание на	N!	спазвам = ievērot noteikumus, lieks; trūka „pay attention to”; bibl. teikums „не обърна внимание”
+a1:30	обличам • облека • слагам (шапка, очила)	A	put on ir arī cepure un brilles; Vikivārdnīca обличам, DUBL слагам
+a1:46	лекар • лекарка	A	angļu vārds abiem dzimumiem; BG vardi.tsv лекар = doctor
+a1:57	от (отвътре навън)	P	vienam „от” nav redzama nozīme „ārā no”; Vikivārdnīca out of = от; vārds nemainīts
+a1:64	вана	N	баня = vannas istaba, te vanna; BG vardi.tsv вана = bath
+a1:68	къпя се (във вана)	P	къпя се ir arī peldēties; Vikivārdnīca bath = къпя, вана
+a1:112	сандвич	N	„филия с масло” = maize ar sviestu; BG vardi.tsv сандвич
+a1:124	братовчед • братовчедка	A	angļu vārds abiem dzimumiem; BG vardi.tsv
+a1:132	твой • ваш	A	your ir arī „jūsu”; BG vardi.tsv ваш = your
+a1:134	определителен член	P	angļu artikulam nav dzimtes; BG vardi.tsv определителен
+a1:149	ти • вие	A	you ir arī „jūs”; BG vardi.tsv вие = you
+a1:176	цвят	N	боя = krāsviela, nevis krāsa kā īpašība; tikai izņemts
+a1:203	дружелюбен • любезен	R	trūka „friendly”; BG vardi.tsv дружелюбен = friendly
+a1:217	стъпало (на крака)	P	стъпало ir arī pakāpiens (b1:2807); Vikivārdnīca foot = стъпало
+a1:219	цял • доста • напълно	R	trūka „quite”; BG vardi.tsv доста, напълно = quite
+a1:243	веднага • същият	R	trūka „the same”; BG vardi.tsv същият = the same
+a1:244	щастие • късмет	R	trūka „luck”; BG vardi.tsv късмет = luck
+a1:260	коса	N	косъм = viens mats, hair te ir mati kopā; Vikivārdnīca hair = коса
+a1:267	ръка • длан	P	длан = plauksta (palm), hand galvenais ir ръка; Vikivārdnīca hand = ръка
+a1:274	женя се • омъжвам се	A	женя се galvenokārt par vīrieti, par sievieti омъжвам се; BG vardi.tsv омъжвам се = marry
+a1:276	казвам се • наричам се • означавам	R	trūka „mean”; BG vardi.tsv означавам
+a1:295	в • във	N	на = uz, lieks; във ir в pirms в un ф; tikai rakstības variants
+a1:311	знам • познавам	A	know ir arī „pazīt”; BG vardi.tsv познавам = know
+a1:345	кейк • торта • сладкиш	P	сладкиш ir jebkurš saldumu cepums, trūka торта; BG vardi.tsv торта, кейк = cake
+a1:358	силен (за звук) • шумен	P	силен viens pats = strong; BG vardi.tsv силен = loud
+a1:370	последен • минал	A	last week = миналата седмица; BG vardi.tsv минал = last
+a1:377	лежа • намирам се	P	lie vispirms ir лежа; mainīta tikai secība
+a1:380	вляво • наляво • ляв	A!	trūka atrašanās vietas (kreisajā pusē), наляво ir virziens; BG vardi.tsv вляво tikai teikumā
+a1:385	весел • забавен	R	trūka „fun”; BG vardi.tsv забавен = fun
+a1:390	път (напр. три пъти)	P	път ir arī ceļš (a1:647); Vikivārdnīca time (instance) = път
+a1:394	мъж	N	съпруг = husband; tikai izņemts
+a1:413	искам	P	харесвам = patikt; BG vardi.tsv искам = want
+a1:426	след	N	към = virziens uz; tikai izņemts
+a1:491	вдясно • надясно • десен	A	trūka virziena (turn right); BG vardi.tsv надясно = right
+a1:622	опитвам се • опитам се	P	mēģināt = опитвам се; опитвам bez се ir arī nogaršot (a1:482); BG vardi.tsv опитвам се = try
+a1:702	заминавам • тръгвам • излитам	P	излитам tikai lidmašīnai, depart arī vilcienam; Vikivārdnīca depart = заминавам, тръгвам
+a1:710	информация • справка	A	справка = uzziņa, trūka galvenās nozīmes; BG vardi.tsv информация = information
+a1:711	в чужбина	P	apstākļa vārds, bija lietvārds; Vikivārdnīca abroad = в чужбина
+a1:743	затворен	F	īpašības vārds vārdnīcas formā; BG vardi.tsv затворен
+a1:744	отворен	F	īpašības vārds vārdnīcas formā; BG vardi.tsv отворен = open
+a1:747	домакин (мъж, който върши домакинската работа)	P!	домакин parasti = host; piebilde nepieciešama; BG vardi.tsv домакин = host
+a1:750	човек (в общ смисъл)	P	citādi saprot kā person; vārds nemainīts
+a1:756	бих искал	P!	искам = want (a1:413); would like = бих искал; izteiciens bibl. nav
+a1:775	апартамент • жилище	P	жилище = jebkurš mājoklis; BG vardi.tsv апартамент = flat
+a1:780	превеждам (пари) • преведа (пари)	P	превеждам ir arī tulkot; Vikivārdnīca превеждам = to transfer, to remit
+a2:13	заключвам • заключа	N	сключвам = noslēgt līgumu, завършвам = pabeigt; BG vardi.tsv заключа
+a2:44	ремарке • привърженик	N	медальон = kulons (vācu Anhänger); tikai izņemts
+a2:55	прикрепвам • прикрепя	P	поставям = nolikt; Vikivārdnīca attach = прикрепвам
+a2:57	записвам се • запиша се • регистрирам се	P	sign up = pašam pieteikties, vajag „се”; Vikivārdnīca записвам се = to sign up
+a2:63	забождам • заразявам	R	trūka „infect”; BG vardi.tsv заразявам, Vikivārdnīca infect
+a2:65	включвам • наемам на работа	R	trūka „employ”; BG vardi.tsv наемам = hire, Vikivārdnīca employ
+a2:67	изморителен	N	напрегнат = saspringts; tikai izņemts
+a2:74	обява • реклама	P	съобщение = paziņojums; BG vardi.tsv реклама = advert
+a2:77	устройство • уред • апарат	A	device plašāks par апарат; Vikivārdnīca device = устройство, уред
+a2:82	гняв	N	раздразнение = irritation; tikai izņemts
+a2:111	изпъквам • изпъкна	P!	„правя впечатление” = atstāt iespaidu; bibl. apstiprina tikai rakstību
+a2:112	тълкувам • изтълкувам	P	разбирам = understand; BG vardi.tsv тълкувам
+a2:116	изгрявам (за слънце) • отварям се	R	trūka „rise”; BG vardi.tsv изгрявам, Vikivārdnīca rise
+a2:118	вдигам • запазвам	N	отменям = cancel (vācu aufheben); tikai izņemts
+a2:124	довеждам до кипене	P!	завирам • завря = pašam sākt vārīties; Vikivārdnīca to come to the boil; izteiciens bibl. nav
+a2:132	запис • приемане	N	снимка = fotoattēls, lieks; secība kā angļu ierakstā
+a2:136	разстройвам • разстроя • тревожа	P	вълнувам = saviļņot, trūka galvenā vārda; Vikivārdnīca upset = разстройвам
+a2:139	извиквам • отварям (данни)	N	призовавам = aicināt, mudināt, lieks; tikai izņemts, pielikta piebilde
+a2:145	размразявам (се) • размразя (се)	A	thaw ir arī pašam atkust; Vikivārdnīca thaw = размразявам се
+a2:146	възлагам • нанасям (крем, боя)	R	trūka „apply”; BG vardi.tsv нанасям
+a2:151	отглеждам • отгледам	N	дразня = kaitināt (vācu aufziehen); tikai izņemts
+a2:187	железница • релси	R	trūka „a track”; BG vardi.tsv релси = track
+a2:207	земеделец	N	селянин = ciema iedzīvotājs; bibl. spriedums селянин → земеделец
+a2:211	голяма чаша с дръжка	P	чаша = glāze vai tase; Vikivārdnīca mug = голяма чаша с дръжка
+a2:221	задържам • задържа	N	запомням = iegaumēt (vācu behalten); tikai izņemts
+a2:261	поглед	N	изглед = skats uz ainavu; tikai izņemts
+a2:264	цъфтя	N	процъфтявам = flourish, te tikai ziedēt; tikai izņemts
+a2:272	под • земя	R	trūka „a ground”; Vikivārdnīca ground = земя
+a2:276	вземам назаем • взема назаем	N	давам назаем = lend, pretēja nozīme; tikai izņemts
+a2:288	натискам спирачката • спирам	P!	спирам viens pats = stop; bibl. tikai atsevišķi vārdi, izteiciens nav
+a2:289	горя • изгарям	A	burn ir arī sadedzināt; Vikivārdnīca burn = изгарям
+a2:296	гърди • гърда	P	chest = гърди, breast = гърда; secība kā angļu ierakstā; BG vardi.tsv
+a2:315	налице • освен това	R	наблизо = nearby, trūka „in addition”; Vikivārdnīca moreover = освен това
+a2:318	за това • в замяна	P	затова пък = toties; Vikivārdnīca in return = в замяна
+a2:344	пряк	N	направо = apstākļa vārds straight; tikai izņemts
+a2:363	тъмен	N	неясен = neskaidrs; tikai izņemts
+a2:364	тънък • слаб (за човек)	A	thin arī par cilvēku; BG vardi.tsv слаб = thin
+a2:385	пазаруване	N	„покупка” ir viens pirkums (purchase, a2:778), nevis iepirkšanās; vārds jau ir TAGAD
+a2:389	опаковам • увивам • увия	A	trūka „ietīt”; vardi.tsv (увивам = wrap)
+a2:392	наливам • налея • сипвам • сипя	A	trūka „liet/ieliet” ikdienas vārda; DUBL, bg_BG
+a2:418	научавам • науча • разбирам • разбера	P	„преживявам” = piedzīvot (tikai vācu erfahren); DUBL, vardi.tsv
+a2:428	достигам • достигна • хващам • хвана (автобус, влак)	P	„успявам” = izdoties, nevis paspēt uz (catch); vardi.tsv (хващам = catch, paspēt)
+a2:432	очаквам	N	„чакам” = gaidīt (wait); expect = очаквам; en-Vikivārdnīca
+a2:444	отделение • учебен предмет	R	trūka „a subject” (mācību priekšmets); tulkojumi.zip (area of study = предмет), vardi.tsv
+a2:489	фигура	N	„ръст” = augums kā garums (height), ne ķermeņa forma; en-Vikivārdnīca, vardi.tsv
+a2:509	следният • следващ	A	trūka „tālāk minētais”; en-Vikivārdnīca (following = следен), 00 Par valodu (следният)
+a2:541	автоматична писалка	P	precīzais „fountain pen” nosaukums; „писалка” ir arī jebkura pildspalva; tulkojumi.zip
+a2:548	пътека • пешеходна алея	P!	„пешеходна пътека” = gājēju pāreja, „тротоар” = ietve; en-Vikivārdnīca (пътека, алея)
+a2:551	коридор • ястие	N	„походка” = gaita, angļu vārdam nav; vārds jau ir TAGAD
+a2:553	изобщо (с отрицание) • сготвен	P	trūka „cooked”; „съвсем” = pavisam; en-Vikivārdnīca (изобщо = at all), bg_BG, vardi.tsv (несготвен)
+a2:570	срещу • отсреща	N	„в сравнение с” angļu vārdam nav; prievārds pirmais; vārds jau ir TAGAD
+a2:580	ястие • съд	R	trūka „a court” (tiesa); vardi.tsv (съд = court)
+a2:589	отделен • отделно	P	„разделен” = sadalīts; separate = отделен; en-Vikivārdnīca, vardi.tsv
+a2:594	поливам • полея	N	„наливам” = ieliet, nevis laistīt; vārds jau ir TAGAD
+a2:596	поздравления	P	daudzskaitlis kā angliski; „честитка” = apsveikuma vārdi, kartīte; tulkojumi.zip
+a2:599	бог	F	dievība vispār ar mazo burtu; en-Vikivārdnīca, vardi.tsv
+a2:605	барбекю • грил	R	trūka „a barbecue”; tulkojumi.zip, bg_BG
+a2:620	пилешко месо	N	„пиле” ir arī dzīvs putns, te ēdiens; vardi.tsv
+a2:647	дом • приют	R	trūka „a shelter”; „жилище” = mājoklis; en-Vikivārdnīca, vardi.tsv (приют)
+a2:650	светъл • ярък	R	trūka „bright” (spilgts, spožs); vardi.tsv (ярък = bright)
+a2:653	готварска печка	N	„огнище” = pavards, kamīns; atšķirt no stove (a2:1035); en-Vikivārdnīca
+a2:675	хокей на трева	P	te lauka hokejs; tulkojumi.zip (field hockey)
+a2:682	начална страница	N	„уебсайт” = visa vietne, nevis sākumlapa; vārds jau ir TAGAD
+a2:716	някакъв • какъвто и да е	R	trūka „any” (jebkāds); en-Vikivārdnīca (какъвто)
+a2:725	на • по	N!	„някога” = jebkad (vācu je), per = на/по; „на” kā per vārdnīcā nav apstiprināts
+a2:763	счупвам се • счупя се • счупвам • счупя	A	trūka pārejošās nozīmes „salauzt”; DUBL
+a2:764	карамелен бонбон • карамел	R!	trūka „a toffee” (konfekte); bg_BG, vardi.tsv
+a2:766	картичка • карта	A	trūka „kartīte” (pastkarte u. c.); vardi.tsv (картичка = card)
+a2:790	мъж • тип (разг.)	P	„момък” ir novecojis „jauneklis”; en-Vikivārdnīca (тип = guy, bloke)
+a2:804	щайга • сандък	P	„кашон” = kartona kaste; tulkojumi.zip (crate = щайга)
+a2:805	ясен • прозрачен	A	trūka „caurspīdīgs” (NOZĪME: transparent); vardi.tsv
+a2:812	зеленчукова градинка (под наем)	P!	„градинка” viens pats ir arī skvērs vai jebkurš dārziņš; bg_BG, en-Vikivārdnīca
+a2:848	куршум • кълбо	N	„топка” = bumba (ball); vardi.tsv (кълбо = sphere)
+a2:854	къс • кратък • нисък (на ръст)	A	trūka „maza auguma”; vardi.tsv (нисък = short)
+a2:871	неженен • неомъжена	A	„неженен” saka tikai par vīrieti; tulkojumi.zip, vardi.tsv
+a2:877	давам назаем • дам назаем	N	„вземам назаем” = aizņemties (borrow), pretēja nozīme; „дам” = „давам” pabeigtais veids
+a2:888	намирам се • разположен съм	N	„лежа” = gulēt; en-Vikivārdnīca (разположен = situated)
+a2:898	хлабав • разхлабен	P	TAGAD tulko vācu „los”; en-Vikivārdnīca (хлабав = loose), DUBL
+a2:908	художник • бояджия	A	trūka „krāsotājs”; vardi.tsv (бояджия = painter)
+a2:928	предимно • най-вече	P	„най-често” = visbiežāk; en-Vikivārdnīca (предимно = mainly)
+a2:931	съобщавам • съобщя • докладвам	A	trūka „ziņot”; tulkojumi.zip (report = докладвам)
+a2:953	мебели	P	furniture = kopums; en-Vikivārdnīca
+a2:981	съобщение	N	„новина” = jaunums (news); vārds jau ir TAGAD
+a2:994	хранителен продукт	F	vienskaitlis kā „a foodstuff”; vardi.tsv (продукт)
+a2:1023	мигновено • веднага	P	„за миг” = arī „uz mirkli”; en-Vikivārdnīca (веднага = мигновено), tulkojumi.zip
+a2:1035	печка (за отопление)	P	„фурна” = cepeškrāsns, „пещ” = rūpnieciska krāsns; tulkojumi.zip (stove, heater = печка)
+a2:1064	лош късмет	N	„неуспех” = neveiksme (failure), nevis neveiksmīga nejaušība; vārds jau ir TAGAD
+a2:1080	бера • набера • откъсвам • откъсна	P	galvenais vārds ziediem un augļiem ir „бера”; en-Vikivārdnīca (бера, набера = pick)
+a2:1117	касова бележка • квитанция • разписка	A	trūka „čeks”; DUBL, vardi.tsv (бележка)
+a2:1129	пространство • място	P	„помещение” = telpa (room); vardi.tsv (място = space)
+a2:1137	редовен • редовно	R	trūka īpašības vārda; vardi.tsv (редовен = regulārs)
+a2:1141	империя • кралство	N	„държава” = valsts; kingdom = кралство; tulkojumi.zip
+a2:1147	пътеводител	N	„екскурзовод” ir cilvēks (gids); vārds jau ir TAGAD
+a2:1158	остатък	N	„парче плат” = drānas atgriezums, „излишък” = pārpalikums (surplus); vardi.tsv
+a2:1166	пола	N	„сако” = žakete, rupja kļūda; vārds jau ir TAGAD
+a2:1171	тротинетка • скутер	A!	trūka motorollera (NOZĪME: also motor scooter); „скутер” šajā nozīmē nav apstiprināts (tikai bg_BG)
+a2:1177	спокойствие и тишина	P	trūka „klusums”; tulkojumi.zip, en-Vikivārdnīca (тишина = quiet)
+a2:1254	вина	N	„дълг” = parāds, pienākums (vācu Schuld), „отговорност” = atbildība; vardi.tsv (вина = fault)
+a2:1274	сам • сама	R	trūka sieviešu dzimtes (herself); vardi.tsv (сам = pats)
+a2:1275	рядък • рядко	R	trūka „rarely”; vardi.tsv
+a2:1294	правя си прическа	P	„сресвам се” = tikai saķemmēties; vardi.tsv (прическа)
+a2:1325	подметка • ходило	P	„стелка” = ieliekamā zole; trūka pēdas apakšas; vardi.tsv, en-Vikivārdnīca (ходило = sole)
+a2:1326	докато • стига да	A	trūka „ar nosacījumu, ka”; en-Vikivārdnīca (стига = provided, as long as)
+a2:1343	забавление	N	„шега” = joks; vardi.tsv (забавление = jautrība)
+a2:1345	бекон • сланина	P	bacon = бекон; „сланина” = speķis; en-Vikivārdnīca, tulkojumi.zip
+a2:1362	излитам • излетя	P	te par lidmašīnu, „тръгвам” = doties ceļā; en-Vikivārdnīca (излетя), tulkojumi.zip
+a2:1386	вярно е • съответствам	N	„гласувам” = balsot; svarīgākais pirmais; vārds jau ir TAGAD
+a2:1390	плат • вещество	N	„материал” = material (a2:918); vardi.tsv
+a2:1404	дълъг чорап	P	„чорап” viens pats ir arī īsā zeķe (sock); tulkojumi.zip
+a2:1405	уча • следвам (в университет)	A	trūka „mācīties”; „следвам” viens pats = sekot (a2:508); tulkojumi.zip (уча)
+a2:1419	коледна елха	N	„ела” = egle, baltegle mežā (a2:1418); tulkojumi.zip
+a2:1422	книга с меки корици	P	paperback nav kabatas formāts; tulkojumi.zip
+a2:1426	технология • техника	A	trūka galvenās nozīmes; DUBL, en-Vikivārdnīca
+a2:1429	част • детайл	N	„парче” = gabals (piece); vārds jau ir TAGAD
+a2:1430	споделям • споделя • разделям • разделя	R	trūka „share” (dalīties); en-Vikivārdnīca, tulkojumi.zip
+a2:1441	дълбок	N	„нисък” = zems (low); vārds jau ir TAGAD
+a2:1454	пълен • напълно	R	trūka īpašības vārda; en-Vikivārdnīca (пълен = complete, total)
+a2:1462	чепка грозде • грозд	P	„грозде” = vīnogas, nevis ķekars; en-Vikivārdnīca (чепка, грозд)
+a2:1479	книжна торбичка • хартиен плик	P	„плик” viens pats = aploksne, „торбичка” = jebkurš maisiņš; en-Vikivārdnīca (плик, книжен)
+a2:1487	упражнение • упражняване	R	atkārtota vingrināšanās, nevis „практика” (prakse); tulkojumi.zip, bg_BG
+a2:1490	напразно	N	„безплатно” = bez maksas; en-Vikivārdnīca
+a2:1548	вагон	N	„кола” = automašīna; en-Vikivārdnīca
+a2:1576	по-нататък • по-далече	A	trūka attāluma nozīmes (tālāk telpā); mūsu vārdi „по-далече”, Vikivārdnīca further
+a2:1582	елек • жилетка	P	veste bez piedurknēm = елек; жилетка var saprast arī kā adītu jaku (bibliotēkā šī nozīme nav); Vikivārdnīca waistcoat: елек, жилетка
+a2:1586	среща след раздяла • събиране	P	„повторна среща” = otra tikšanās, nevis atkalredzēšanās; Vikivārdnīca reunion: среща, събиране; mūsu vārdi „раздяла”
+a2:1594	махам • махна (с ръка)	P	махам nozīmē arī „noņemt”; Vikivārdnīca wave: махам
+a2:1604	приготвям храна • приготвя храна	P	trūka „food”; приготвям viens pats = sagatavot
+a2:1610	за последен път	N	„накрая” = beidzot, tas nav last; paliek esošais „за последен път”
+a2:1622	гледам • изгледам	P	разглеждам = aplūkot, ne skatīties filmu; mūsu vārdi „изгледам”, Vikivārdnīca watch: гледам
+a2:1634	над • през	N	„за” ir vācu über (par), angļu vārdiem nav
+a2:1639	като • отколкото	R	trūka than; mūsu vārdi „отколкото” = than
+a2:1683	медицинска сестра • медицински брат	P	nurse parasti ir māsa, abi dzimumi; Vikivārdnīca nurse: медицинска сестра
+a2:1687	връзка (в интернет) • линк	P	връзка viena pati = saikne; Vikivārdnīca link: линк, връзка
+a2:1703	евтин • изгоден	P	galvenā nozīme lēts; mūsu vārdi „евтин”, Vikivārdnīca inexpensive
+a2:1722	звезда (знаменитост)	P	slavenība, citādi sakrīt ar a1:577 звезда debesīs; Vikivārdnīca celebrity: знаменитост, звезда
+a2:1728	карам сърф • сърфирам	A!	сърфирам vārdnīcās tikai internetā; trūka viļņu nozīmes; izteiciens „карам сърф” vārdnīcā nav atrasts
+a2:1730	бонбони • лакомства	P	сладкиши = kūkas, cepumi, ne konfektes; Vikivārdnīca sweets: бонбон, сладкиш = pastry; mūsu vārdi „лакомство”
+a2:1733	екип • отбор	A	trūka sporta komandas; mūsu vārdi „отбор” = team
+a2:1740	преди това • предварително	A	trūka „in advance”; Vikivārdnīca before (in advance): предварително
+a2:1745	шега • виц	A	виц ir tikai stāstīta anekdote; mūsu vārdi „шега” = joke
+b1:7	спомням си • спомня си • помня	A	trūka „paturēt atmiņā”; mūsu vārdi „помня” = remember
+b1:9	специална оферта • промоция	P	bulgāru акция = daļa uzņēmumā (share); mūsu vārdi „промоция”, „оферта”, „акция”
+b1:21	признак • указание	A	trūka pazīmes nozīmes; Vikivārdnīca признак = sign, indication
+b1:65	заместник • смяна	P	domāts aizstājējs; Vikivārdnīca substitute: заместник, replacement: смяна
+b1:67	свалям • сваля • махам • махна	A	свалям = novilkt, nocelt; trūka „noņemt prom”; Vikivārdnīca махам = remove, take off
+b1:75	преписвам • препиша • копирам	P	отписвам = norakstīt (izslēgt), ne copy; mūsu vārdi „копирам”
+b1:83	завършвам • завърша (образование)	P	bez piebildes = jebko pabeigt; vārds tas pats
+b1:88	разбивам се • разбия се (за самолет)	P	падам = vienkārši krist; Vikivārdnīca разбия се = crash
+b1:89	редувам се • сменям се • сменя се	P	jābūt atgriezeniskam (mainīties savā starpā); Vikivārdnīca alternate: редувам се
+b1:96	вена • кръвоносен съд	R	trūka blood vessel; mūsu vārdi „кръвоносен съд”
+b1:106	спешно отделение • амбулатория	R	спешна помощ = ātrā palīdzība; trūka outpatient clinic; Vikivārdnīca emergency department, амбулатория
+b1:138	изглежда • явно	P	apparently = „šķiet”; очевидно ir stiprāks (acīmredzami); PONS (it seems) anscheinend
+b1:151	обиден • неприличен	A	trūka galvenās nozīmes „aizskarošs”; Vikivārdnīca offensive: обиден
+b1:158	задвижване • движеща сила	R	двигател = motors; trūka driving force; DUBL „движеща сила”, Vikivārdnīca propulsion: задвижване
+b1:163	първоначална вноска • капаро	P	вноска viena pati = jebkura iemaksa; mūsu vārdu teikums „първоначална вноска”
+b1:174	лека атлетика	P	атлетика ietver arī smagatlētiku; Vikivārdnīca track and field: лека атлетика
+b1:183	въоръжаване • въоръжение	A	trūka „bruņojums”; Vikivārdnīca armament: въоръжение
+b1:200	разстройвам се • разстроя се • ядосвам се • ядосам се	P	вълнувам се = būt satrauktam arī priecīgi; mūsu vārdi „разстройвам” = upset, „ядосвам”
+b1:207	изказвам се • изкажа се • коментирам	A	trūka tiešā vārda; Vikivārdnīca comment: коментирам
+b1:212	произнасям • произнеса	N	изразявам = izteikt, tas nav pronounce
+b1:213	издавам • издам • излагам • изложа	R	trūka exhibit; Vikivārdnīca exhibit: излагам, изложа
+b1:229	автомобилно състезание	F	a motor race ir vienskaitlī
+b1:259	нужда • изискване	A	trūka „prasība”; Vikivārdnīca requirement: изискване
+b1:275	здравословно състояние	P	самочувствие galvenokārt = pašapziņa (Vikivārdnīca self-confidence); mūsu vārdi „здравословен”
+b1:289	отбелязвам • отбележа (празник, годишнина)	P	citādi saprot kā b1:1833 marķēt; vārds tas pats
+b1:294	съпровод • акомпанимент	N	придружаване = pavadīšana ceļā; Vikivārdnīca accompaniment: съпровод, акомпанимент
+b1:303	лекувам • отнасям се (към)	A	trūka „izturēties pret”; mūsu vārdu teikums „отнасят се добре с животните си”
+b1:314	брадвичка	P	mazs cirvis, citādi sakrīt ar b1:231 брадва; Vikivārdnīca hatchet: брадвичка
+b1:320	разяждащ • язвителен	A	trūka „kodīgs” (viela); Vikivārdnīca caustic: разяждащ, язвителен
+b1:360	планинска железница	P	лифт = pacēlājs, ne dzelzceļš; mūsu vārdi „железница”
+b1:370	знаменитост • известна личност	P	слава, известност = slava, ne cilvēks; Vikivārdnīca celebrity: знаменитост
+b1:415	цицина • подутина	N	вдлъбнатина = iedobe, pretēja nozīme; mūsu vārdi „цицина”, Vikivārdnīca подутина = swelling
+b1:421	движа • раздвижа • движа се	A	trūka „kustēties”; vārds tas pats ar се
+b1:430	съзнателен • в съзнание	A	trūka „pie samaņas”; Vikivārdnīca conscious: в съзнание
+b1:432	термин • наименование	P	term = termins; mūsu vārdi „термин” = term
+b1:433	получавам • получа • нанасям се • нанеса се (в)	R	trūka move into; tas pats vārds rindā b1:724
+b1:452	смущавам • смутя • засрамвам • засрамя	P	посрамвам = darīt kaunu, apkaunot stipri; mūsu vārdi „засрамвам” = embarrass, Vikivārdnīca смущавам
+b1:455	пикочен мехур • мехур (на кожата)	R	jāredz abas nozīmes; Vikivārdnīca urinary: пикочен, blister: мехур
+b1:543	карта с чип	N	„платежна карта” = maksājumu karte, cita nozīme
+b1:546	клип • щипка	P	клипс nav īss video; Vikivārdnīca video: клип, clip: щипка
+b1:561	за това • към това	R	trūka „to it”; mūsu vārdi „към” = to
+b1:570	слагам масата • сложа масата	P	„покривам” viens pats = apklāt; Vikivārdnīca слагам = to set (the table)
+b1:598	преводач (устен)	P	преводач = arī rakstisks tulkotājs; mūsu vārdi „устен”
+b1:603	хвърчило • дракон	R	trūka dragon; Vikivārdnīca dragon: дракон
+b1:625	преминавам • премина (с кола)	P	trūka „drive”; преминавам = arī iziet kājām
+b1:676	свиквам • свикна (на ново място)	P	bez piebildes = pierast pie jebkā; vārds tas pats
+b1:679	единица	N	единство = vienotība (unity), ne unit
+b1:681	еднакъв • еднообразен	P	единен = vienots; mūsu vārdi „еднакъв” = uniform, Vikivārdnīca еднообразен
+b1:682	настигам • настигна	N	събирам = vākt, nav catch up; mūsu vārdi „настигам”
+b1:696	класифицирам	P	подреждам = sakārtot; Vikivārdnīca classify: класифицирам
+b1:701	използване • залог	R	trūka stake; mūsu vārdi „залог” = stake
+b1:708	разполагам • разположа • използвам	P	trūka „izvietot” (karaspēku); Vikivārdnīca разположа = station, deploy
+b1:711	включвам • включа (в контакта)	P	пъхам = iebāzt; mūsu vārdi „контакт” = socket, „включвам” = connect
+b1:717	появявам се • появя се • пристигам • пристигна	A	trūka „parādīties”; Vikivārdnīca turn up: появявам се
+b1:725	ледена пързалка	P	пързалка ir arī bērnu slidkalniņš; Vikivārdnīca пързалка = slide, skating rink
+b1:733	белтъчина • протеин	P	белтък ir arī olas baltums; Vikivārdnīca protein: протеин = белтък, белтъчина
+b1:739	прием • получаване	A	trūka „svinīga pieņemšana”; mūsu vārdi „прием” = reception
+b1:753	към • срещу	A	trūka virziena „uz”; mūsu vārdi, Vikivārdnīca към = towards
+b1:764	развивам • развия • развивам се	A	trūka „attīstīties”; DUBL „развивам се”
+b1:781	умирам от студ • умра от студ	P	замръзвам = arī vienkārši sasalt, nosalt nav pateikts; mūsu vārdi „умирам”, „студ”
+b1:788	сграбчвам • сграбча • завладявам • завладея	A	trūka „sagrābt ar varu”; Vikivārdnīca seize: завладявам
+b1:816	заместител • заместник	A	заместител parasti ir viela vai lieta, cilvēks = заместник; Vikivārdnīca substitute: abi
+b1:824	добив • доходност	P	печалба = peļņa; Vikivārdnīca yield: добив, доходност
+b1:831	разширявам • разширя • разширявам се	A	trūka „izplesties”; DUBL „разширявам се”
+b1:839	доста • немалко	P	няколко, някои = daži, pretēji domātajam; Vikivārdnīca some (considerable number): доста, немалко
+b1:850	допълнително • отделно	N	специален ir īpašības vārds, ne apstākļa
+b1:894	стрелям • уволнявам • уволня	A	trūka „atlaist no darba”; mūsu vārdi „уволнявам” = fire
+b1:914	меден месец • сватбено пътешествие	A	trūka kāzu ceļojuma; DUBL, Vikivārdnīca „пътешествие”
+b1:927	прилив	N	наводнение = plūdi; Vikivārdnīca high tide: прилив
+b1:948	непознат	N	чужденец = ārzemnieks; mūsu vārdi „непознат” = stranger
+b1:951	поглъщам • погълна • ям лакомо	P	„ям (за животни)” ir vācu fressen; Vikivārdnīca devour: поглъщам, ям лакомо
+b1:961	ръководител • водач • пътеводител	A	trūka grāmatas; mūsu vārdi „пътеводител” = guide
+b1:973	подарък • дарба	A	trūka galvenās nozīmes „dāvana”; Vikivārdnīca gift: подарък, дарба
+b1:1002	вързан • обвързан • подвързан (за книга)	A	trūka „iesiets” un „sasiets”; Vikivārdnīca bind (books): подвързвам, bound: обвързан
+b1:1007	тълпа • навалица	P	блъсканица = grūstīšanās; Vikivārdnīca crowd: навалица, тълпа
+b1:1019	камера (в хладилник)	P	фризер = atsevišķa saldētava; Vikivārdnīca freezer (part of a refrigerator): камера
+b1:1039	стиснат • скъпернически	A	par cilvēku saka стиснат; Vikivārdnīca stingy: стиснат, скъпернически
+b1:1048	успявам • успея	P	удава се ir bezpersonas (izdodas), succeed ir personas; mūsu vārdi „успявам” = succeed
+b1:1051	неприятен • гаден • подъл	A	trūka „nejauks”; mūsu vārdi „гаден”, „неприятен”
+b1:1093	проектирам • оформям • оформя	P	design = projektēt un veidot, „създавам” (radīt) par plašu; meklet: design = проектирам
+b1:1146	дървени въглища	P	kokogles vispār, ne tikai grilam; meklet: charcoal = дървени въглища
+b1:1161	едро смляно зърно	N	„каша” ir putra, ne putraimi; vārds no esošās glosas
+b1:1181	обувка за навън	P!	„ниска обувка” nesaka, ka kurpe ir valkāšanai ārā; vārdkopa vārdnīcā nav, rakstība bg_BG
+b1:1182	на непълен работен ден	P!	nepilns darba laiks, ne tieši puse dienas; vārdkopa vārdnīcā nav, rakstība bg_BG
+b1:1213	стълбище	P	kāpņu telpa, ne priekšnams vai gaitenis; mūsu vardi.tsv, Vikivārdnīca (stairway, staircase)
+b1:1253	идвам тук • дойда тук	P	trūka „šurp”; DUBL
+b1:1262	за тази цел	N	„освен това” (turklāt) nav for this purpose; meklet: to this end = за тази цел
+b1:1301	цепеница • дънер	A	log ir arī baļķis; mūsu vardi.tsv: log = дънер
+b1:1305	гей • хомосексуален мъж	X	neitrāls vārds „хомосексуалист” vietā; Vikivārdnīca: гей = gay man
+b1:1339	от нейна страна • от тяхна страна	R!	trūka for their part; vārdkopa pēc esošās glosas parauga
+b1:1346	ваксинирам	N	„присаждам” ir potēt kokus vai pārstādīt audus, ne vaccinate; vārds no esošās glosas
+b1:1349	олицетворение • въплъщение	P	epitome = iemiesojums, ne simbols; meklet: epitome = въплъщение
+b1:1368	родна страна	P!	home country = dzimtā valsts; „вътрешност на страната” ir valsts iekšiene; vārdkopa vārdnīcā nav
+b1:1371	вътре в • в рамките на	P!	prievārds: „вътре” viens pats ir apstākļa vārds; vārdkopa vārdnīcā nav
+b1:1377	дотолкова	N	„доколкото” ir saiklis „cik (tālu)”, ne to that extent; bg_BG
+b1:1379	умолителен	N	„настойчив • упорит” nav pleading; meklet: pleading = умолителен
+b1:1383	интегрирам • включвам • включа	P	trūka galvenās atbilsmes; meklet: integrate = интегрирам
+b1:1398	грешка • заблуда	P	„недоразумение” ir pārpratums; заблуда = maldi, error; Vikivārdnīca
+b1:1436	юрист • адвокат	A	lawyer visbiežāk ir advokāts; DUBL; mūsu vardi.tsv
+b1:1437	жури • съдебни заседатели	A	jury arī tiesā; mūsu vardi.tsv
+b1:1444	състав (на отбор) • кадрово ядро	P!	bez precizējuma nesaprotams; vārdkopas vārdnīcā nav
+b1:1450	безмилостен • хладнокръвен	P	nežēlīgs; „хладнокръвен” viens pats = mierīgs, savaldīgs; Vikivārdnīca: безмилостен = merciless
+b1:1460	боря се • бия се	A	trūka „kauties”; meklet: fight = бия се, боря се
+b1:1466	адвокатска кантора	P!	tieši advokātu birojs; „канцелария” = kanceleja; vārdkopa vārdnīcā nav
+b1:1486	играя боулинг	P	bowling, ne ķegļi; meklet: bowling = боулинг
+b1:1508	преобръщам (се) • преобърна (се)	A	tip over ir arī „apgāzties” pašam; vārds no esošās glosas
+b1:1512	скоба • кламер	R	trūka clip; mūsu vardi.tsv: paper clip = кламер
+b1:1531	стяга • клема	R	trūka clamp (spīles); meklet: clamp = стяга
+b1:1545	оскъден • тесен	R	trūka tight; mūsu vardi.tsv: tight = тесен
+b1:1550	шумоля	N	„пращя” = sprakšķēt (crackle); meklet: rustle = шумоля
+b1:1566	колона (от хора, коли)	P	atšķir no pārējām column rindām (CITUR „колона”); vārds no esošās glosas
+b1:1584	консервирана храна • консерви	P!	tinned food ir pārtika, nevis viena bundža; vārdkopa vārdnīcā nav, rakstība bg_BG
+b1:1619	драскам • дращя • чеша	A	trūka „kasīt”; „стържа” = scrape; meklet: scratch = дращя, драскам; чеша = to scratch
+b1:1660	новини • вести	P	news = ziņas; mūsu vardi.tsv
+b1:1663	митинг • демонстрация	P	rally = mītiņš, tam jābūt pirmajam; mūsu vardi.tsv
+b1:1664	давам предизвестие • дам предизвестие	P!	give notice = uzteikt, ne aiziet no darba; предизвестие ir vardi.tsv (notice), vārdkopa vārdnīcā nav
+b1:1665	предизвестие	N	„напускане” ir pati aiziešana, ne notice; mūsu vardi.tsv: notice = предизвестие
+b1:1675	курс на лечение	P!	kurss, ne ārstēšana vispār; vārdkopa vārdnīcā nav, rakstība bg_BG
+b1:1683	краткосрочен	N	„за кратко” ir apstākļa vārds „uz īsu brīdi”; vārds no esošās glosas
+b1:1718	междуселищен път • селски път	N!	„шосе” ir šoseja, ne country road; vārdkopas vārdnīcā nav, rakstība bg_BG
+b1:1747	учение • чиракуване	R!	trūka apprenticeship; чиракуване: tikai rakstība bg_BG
+b1:1761	постижение	N	„резултат” ir result; vārds no esošās glosas
+b1:1778	спално място (във влак, на кораб)	P	arī kuģī; vārds no esošās glosas
+b1:1797	жребий • участ	P	„лотариен билет” ir lottery ticket; lot = жребий, участ (liktenis); Vikivārdnīca
+b1:1804	лотариен билет	P	„фиш за лото” ir tikai loto; meklet: lottery ticket = лотариен билет
+b1:1828	бадем	N	„сливица” ir tonsil (mandele kaklā), ne almond; Vikivārdnīca
+b1:1851	матов • без блясък	R!	„бледен” ir pale; без блясък: vārdkopa vārdnīcā nav, rakstība bg_BG
+b1:1861	справям се (с) • овладявам • овладея	R	trūka master; mūsu vardi.tsv: master = овладявам
+b1:1867	човечен • хуманен	P	„човешки” = human; meklet: humane = човечен, хуманен
+b1:1870	търговски панаир • изложение	P!	nozares izstāde, ne atrakciju tirgus (b1:1416 панаир); vārdkopa vārdnīcā nav
+b1:1882	вземам със себе си • взема със себе си	P	take along = ņemt līdzi, ne nest pie sevis; Vikivārdnīca: вземам 2
+b1:1886	Средновековие	F!	laikmeta nosaukums ar lielo burtu; Vikivārdnīca: Средновековие; jāpārbauda normā
+b1:1890	тормоз	P	bullying ne tikai darbā; meklet: bullying = тормоз
+b1:1905	клюква	P	„блатна боровинка” vārdnīcā nav apstiprināta; meklet: cranberry = клюква
+b1:1929	бодър • жизнен • оживен	A	trūka „rosīgs”; mūsu vardi.tsv: lively = жизнен; Vikivārdnīca: lively = оживен
+b1:1931	раковина • мида	P	seashell = раковина; „черупка” viena pati = čaumala; Vikivārdnīca
+b1:1935	обезсърчен	N	„малодушен” = gļēvs, mazdūšīgs (faint-hearted, b1:1530); bg_BG, meklet: dejected
+b1:1936	майчин • майчински	R	trūka motherly; meklet: motherly = майчински
+b1:1949	недостатък	N	„загуба” ir loss; vārds no esošās glosas
+b1:1960	упойка • наркоза • анестезия	A	trūka anestēzijas vispār; DUBL
+b1:1966	второстепенен въпрос	P!	side issue = blakus jautājums, ne darbs vai sīkums; vārdkopa vārdnīcā nav, rakstība bg_BG
+b1:1971	склонен съм • клоня (към)	P	„стремя се” = strive; meklet: tend = клоня
+b1:1992	трудности • лишения	P	hardship = grūtības, ne tikai trūkums; meklet: hardship = трудност
+b1:2013	пуст • мрачен	R	trūka dreary; meklet: dreary = мрачен
+b1:2020	безсъзнание	N	„припадък” = ģībonis, lēkme (faint, fit); meklet: unconsciousness = безсъзнание
+b1:2024	икономически • икономичен	R	trūka economical (taupīgs); meklet: economical = икономичен
+b1:2027	олимпийски игри • олимпиада	P	pilnais nosaukums; meklet: Olympic Games = олимпийски игри
+b1:2072	неловък • смущаващ	P	„неприятен” = unpleasant; Vikivārdnīca: неловък = awkward, uncomfortable
+b1:2074	кожух • кожено палто	N	„кожа” ir āda, ne apģērbs; Vikivārdnīca: кожух = fur coat
+b1:2078	с • по • чрез	P	by train = с влак; trūka „с”; meklet
+b1:2089	свирка • лула	R	trūka pipe (pīpe); mūsu vardi.tsv: pipe = лула
+b1:2108	кей • пристан	P	„вълнолом” = breakwater; meklet: pier = пристан, кей
+b1:2109	пикантен • лют	A	spicy visbiežāk = ass; meklet: spicy = лют
+b1:2114	значка	P	badge ne tikai ar uzrakstu; meklet: badge = значка
+b1:2117	по план	N	„планомерен” ir īpašības vārds, te apstākļa vārds; vārds no esošās glosas
+b1:2118	планиран • систематичен	R	planned, systematic; „по разписание” = pēc saraksta; meklet: systematic = систематичен
+b1:2141	тапицерия	P	ne tikai dīvānam; meklet: upholstery = тапицерия
+b1:2146	позиция • положение	A	trūka „stāvoklis”; DUBL, Vikivārdnīca
+b1:2147	паричен превод • пощенски запис	R	naudas pārvedums vispār un postal order; meklet: postal order = пощенски запис
+b1:2164	репетиция	P	„проба • проверка” = pārbaude; meklet: rehearsal = репетиция
+b1:2173	листовка • брошура	P	leaflet = листовка; meklet
+b1:2176	процент	N	„процентна ставка” = procentu likme (rate); meklet: percentage = процент
+b1:2177	изпитателен срок • пробен период	P	„време за проверка” ir kalks; meklet: probationary period = изпитателен срок
+b1:2226	объркан • озадачен	N	„безпомощен” = helpless; meklet: perplexed = озадачен
+b1:2231	ограбвам • ограбя • крада	R	trūka steal; DUBL
+b1:2248	идиом • устойчив израз	P	„поговорка” = saying, proverb; meklet: idiom = идиом
+b1:2250	реферат • доклад	R	trūka presentation (uzstāšanās ar referātu); mūsu vardi.tsv: доклад
+b1:2277	езда • конен спорт	P	horse riding = jāšana, ne tikai sports; Vikivārdnīca: езда = horseback riding
+b1:2286	равенство • реми	P	neizšķirts jebkurā spēlē, ne tikai šahā; mūsu vardi.tsv: draw = равенство
+b1:2289	моторница • скутер	P	speedboat = ātra motorlaiva; meklet: speedboat = скутер, powerboat = моторница
+b1:2312	говеда • едър рогат добитък	F	cattle ir daudzskaitlis; meklet: cattle = едър рогат добитък, говедо
+b1:2316	борба (спортна среща)	P	sporta cīņa, ne cīņa vispār (tāda pati glosa kā b1:2315); meklet борба, среща
+b1:2319	тека на тънка струя • капя	P	тека = vienkārši tecēt; W trickle: капя; струя pārbaudīts
+b1:2328	тръба • фурна	R	trūka otrā vārda (oven); mūsu vārdi фурна
+b1:2330	търкалям се • търкулна се • търкалям	P	trūka pārejošā „velt”; W roll: търкалям
+b1:2331	ролкова кънка	F	vienskaitlis; W skate: кънка, roller skate: ролкови кънки
+b1:2345	назад • заднешком	P	trūka „atmuguriski”; meklet: заднешком (backward)
+b1:2358	торс • туловище	P	тяло = viss ķermenis; W torso: торс, туловище
+b1:2369	сеитба • сеене	N	семе = sēkla, посев = sējums; W sowing: сеитба
+b1:2384	парамедик	P!	санитар = sanitārs (kopējs), nevis ātrās palīdzības mediķis; vārda bibliotēkā nav
+b1:2394	колона (на сграда)	P	jāatšķir no avīzes slejas (b1:2661)
+b1:2395	подгъв	N	кант = apmale, uzšuve; W hem: подгъв
+b1:2406	кънтя • ехтя	P	звуча = vienkārši skanēt; W resound: ехтя
+b1:2409	ято • стадо	P	тълпа = pūlis; flock = putni vai aitas; mūsu vārdi стадо (flock)
+b1:2428	кривоглед съм • присвивам очи	P	trūka „samiegt acis”; W squint: присвивам очи
+b1:2437	карам се (на някого) • мъмря	P	ругая = lamāt rupji; mūsu vārdi мъмря (scold)
+b1:2448	бухалка • хилка (за тенис на маса)	P	стик = hokeja vai golfa nūja; W paddle: хилка
+b1:2459	разхождам се бавно	N	скитам се = klaiņot; W stroll: разхождам се
+b1:2464	шкафче с ключ (напр. на гара)	P	locker nav tikai bagāžai stacijā; W locker: шкафче
+b1:2468	ключар • шлосер	P	шлосер vispirms = metālapstrādes atslēdznieks; W locksmith: ключар, шлосер
+b1:2477	топя се • стопя се • топя	P	trūka pārejošā „kausēt”; W thaw: топя
+b1:2490	шнапс • ракия	P	водка = degvīns; W schnapps: шнапс
+b1:2518	писък • крясък	P	вик = sauciens (shout); W scream: писък
+b1:2519	писменост • почерк	P	шрифт = iespiedburtu fonts; W writing: писменост, почерк
+b1:2525	виновен съм	P	be to blame ir darbības vārds; вина = lietvārds; mūsu vārdi виновен
+b1:2529	тръпки • втрисане	P	trūka drebuļu no aukstuma; W shiver: тръпки
+b1:2545	колебая се • варирам	N	люлея се = šūpoties; W fluctuate: колебая се, варирам
+b1:2560	плуване	P	swimming = peldēšana, precizējums „(спорт)” lieks
+b1:2562	мамя • лъжа • вие ми се свят	R	secība kā angļu ierakstā (cheat • feel dizzy)
+b1:2565	хомосексуален • гей	F	piezīme „(разг.)” glosas vidū lieka
+b1:2586	лифт • въжена линия • фуникуляр	R!	trūka cable railway (pa sliedēm); фуникуляр tikai no DUBL, bibliotēkā nav
+b1:2598	пратка • предаване	R	trūka broadcast; mūsu vārdi предаване
+b1:2626	потъвам • потъна • спадам	R	trūka fall (samazināties); mūsu vārdi спадам
+b1:2627	смисъл • значение	R	trūka meaning; W sense: смисъл, значение
+b1:2661	колона (във вестник или таблица)	P	jāatšķir no celtnes kolonnas (b1:2394)
+b1:2664	опъвам • опъна • разтягам	P	trūka „pagarināt stiepjot”; mūsu vārdi разтягам (stretch)
+b1:2676	храня се • вечерям	P	ям = vienkārši ēst; W dine: вечерям
+b1:2695	лекарски кабинет	N	приемна = uzgaidāmā vai pieņemamā telpa; mūsu vārdi лекарски кабинет
+b1:2702	газирана минерална вода	P	trūka „gāzēts” (citādi kā b1:3567); W carbonated: газиран
+b1:2712	жило	N	бодил = auga dzelksnis; W stinger: жило
+b1:2717	обор • краварник	N	кошара = aitu kūts; W cowshed: краварник
+b1:2723	габаритна светлина (на кола)	F	vienskaitlis kā angļu vārdam; rakstība apstiprināta
+b1:2736	глинени съдове • керамика	P	фаянс = tikai fajanss; W earthenware: глинени изделия; керамика
+b1:2746	стюардеса • стюард	P	vīrietis vai sieviete; W flight attendant: abi
+b1:2747	промушване • удар с нож	P	ужилване = kukaiņa dzēliens; W stab: промушване
+b1:2755	писалка • химикалка	P	молив = zīmulis; mūsu vārdi химикалка (pen)
+b1:2762	атмосфера • настроение	P	vietas gaisotne; W atmosphere (mood): атмосфера
+b1:2770	смущение • безпокойство	P	повреда = bojājums; mūsu vārdi безпокойство (disturbance)
+b1:2780	стегнат • здрав	R	trūka sturdy; W sturdy: здрав
+b1:2788	патрул	P	patrol nav tikai policijas
+b1:2801	електрически ток	N	течение = straume (b1:2803); W electric current: електрически ток
+b1:2813	нападател (в спорта)	F	saīsinājums glosas priekšā
+b1:2818	подпирам • подпра	P	подкрепям = atbalstīt pārnestā nozīmē
+b1:2865	топене на снега • затопляне	P	размразяване = saldētavas vai pārtikas atkausēšana; W thaw: топене
+b1:2888	заглавие • титла	P	trūka personas titula; mūsu vārdi титла
+b1:2893	тон • звук	P	tone = tonis; W tone: тон
+b1:2918	стъпка • ритник	R	trūka kick; W kick: ритник
+b1:2927	непокорен • опърничав	P	упорит = neatlaidīgs; W defiant: непокорен
+b1:2929	отломки • развалини	P	руини = drupas (b1:2357); W rubble: отломки
+b1:2932	трупа • военна част	R	trūka military unit; meklet: част (unit, detachment)
+b1:2955	кратък обзор	P	преглед = overview (b1:2940); meklet: обзор (outline, summary)
+b1:2968	размер • обхват	P	обем = tilpums, apjoms; W extent: обхват, размер
+b1:2985	събарям • съборя • преобръщам	R	trūka overturn; W overturn: преобръщам
+b1:2994	равен • наравно (за резултат)	P	нерешен = neatrisināts; W draw: завършвам наравно; mūsu vārdi равен
+b1:3013	неспокойствие • размирици	R	trūka sabiedrisko nemieru; W unrest: неспокойствие; mūsu vārdi размирици
+b1:3024	разследвам • проучвам	P	oficiāla izmeklēšana, преглеждам = apskatīt; W investigate: разследвам, проучвам
+b1:3025	разследване • проучване	P	преглед = apskate; W investigation: разследване
+b1:3029	недалеч от	P	prievārds (not far from), ne apstākļa vārds
+b1:3042	превръзка • сдружение	R	trūka association; mūsu vārdi сдружение
+b1:3056	доходи (от труд)	P	печалба = peļņa, laimests; W earnings: доходи
+b1:3060	преследвам • гоня	P	следя = sekot, novērot; W pursue, persecute: преследвам
+b1:3062	забравлив • разсеян	P!	разсеян = izklaidīgs; забравлив bibliotēkā nav (W forgetful: разсеян)
+b1:3089	предполагам • подозирам	P	trūka suspect pamatnozīmes; W suspect: подозирам
+b1:3093	предавам • предам • издавам (тайна)	P	trūka „izpaust noslēpumu”; mūsu vārdi издавам (give away)
+b1:3100	отлагам • отложа	N	премествам = pārvietot, ne atlikt
+b1:3101	успивам се • проспивам	R	trūka oversleep; W oversleep: успивам се
+b1:3135	многократен • многократно	P	често = bieži, neatbilst; W multiple: многократен
+b1:3160	възнамерявам • предвиждам	A	DUBL; W intend: възнамерявам
+b1:3165	представление • представа	R	trūka idea (priekšstats); W idea: представа
+b1:3169	показвам • представям (документ)	P	dokumenta uzrādīšana; citādi vienāda glosa ar show (a2:1755)
+b1:3180	товарен вагон	P	kravas vagons; meklet: товарен (freight)
+b1:3192	гледач (на животни) • пазач	P	kas kopj zvērus; meklet: гледач (caretaker)
+b1:3199	водопроводна тръба	P	водопровод = visa ūdensapgādes sistēma; mūsu vārdi водопроводен, тръба
+b1:3200	водни спортове	F	daudzskaitlis kā angļu vārdam; meklet: воден, спорт
+b1:3234	обръщам се • обръщам се към (някого)	R	trūka „vērsties pie kāda”; citādi vienāda glosa ar b1:2967
+b1:3244	западен • на запад от	R	trūka west of; mūsu vārdi запад
+b1:3252	дочуване	P	tieši telefona atvadas; meklet: дочуване (on the telephone)
+b1:3254	колко далече • доколко	P	trūka attāluma nozīmes; mūsu vārdi далече
+b1:3259	пелена • памперс	A	autiņbiksītes; W diaper: пелена, памперс
+b1:3260	намек	N	знак = zīme (vācu Wink); W hint: намек
+b1:3262	бележник • ученическо свидетелство	P	удостоверение = izziņa, apliecība; meklet: бележник (school report)
+b1:3274	митница • мито	P	muita kā iestāde; meklet: митница (customs)
+b1:3298	преди това • по-рано	N	предварително = iepriekš, laikus (in advance)
+b1:3306	клонка • вейка	P	клон = zars (branch); W twig: клонка, вейка
+b1:3353	щета • повреда	N	загуба = zaudējums (loss, b1:3076); mūsu vārdi щета (damage)
+b1:3357	непокорство • инат	P	упорство = neatlaidība; W defiance: непокорство; mūsu vārdi инат
+b1:3361	тегля • изтегля (пари)	P	bez precizējuma тегля = vilkt, svērt
+b1:3370	акумулаторна батерия	P	батерия = jebkura baterija; meklet: акумулаторен
+b1:3374	държавно учреждение	P	служба = arī dienests, darbs; mūsu vārdi учреждение
+b1:3381	придобивам • придобия • купувам	A	DUBL; W acquire: придобивам
+b1:3385	претенция • право	P	trūka „tiesības uz ko”
+b1:3392	събуждам се • събудя се • събуждам	A	trūka „pamodināt”; mūsu vārdi събуждам
+b1:3395	отделно • на разстояние (един от друг)	P	разделени = īpašības vārds daudzskaitlī; W apart: отделно
+b1:3406	единствено • само	P	изключително pirmām kārtām = ārkārtīgi; W solely: единствено
+b1:3431	шведска маса • бюфет	P	trūka zviedru galda; W buffet: шведска маса
+b1:3461	отпускане • почивка	A	DUBL; W relaxation: отпускане
+b1:3462	увеличение • повишение	A	W un mūsu vārdi увеличение (increase)
+b1:3463	настинал съм	F	darbības vārds (have a cold)
+b1:3491	разрешавам • разреша • упълномощавам	A	oficiāla atļauja; W authorize: разрешавам, упълномощавам
+b1:3503	домакин (на сграда) • портиер	P!	домоуправител = iedzīvotāju ievēlēts mājas pārvaldnieks; W janitor: портиер; домакин (manager of an establishment) kā caretaker vēl jāpārbauda
+b1:3515	инсталирам • монтирам	A	arī iekārtas; W install: монтирам
+b1:3519	някога • по някое време	P	някой ден = tikai nākotnē; W sometime: някога
+b1:3527	детска ясла • детска градина	P	dienas aprūpe maziem bērniem; W nursery: детска ясла
+b1:3554	напомняне • напомнително писмо	P	reminder nav tikai vēstule; W reminder: напомняне
+b1:3640	така че • за да	A	trūka mērķa nozīmes (lai); meklet: за да = so that
+b1:3659	фиш за неправилно паркиране	P	фиш = jebkurš soda kvīts, te tikai par stāvēšanu; meklet
+b1:3663	общински • градски	R	municipal = pašvaldības, trūka; meklet: общински
+b1:3711	мероприятие • събитие	P	organizēts pasākums, jāatšķir no b1:774 събитие; meklet: мероприятие = event
+b1:3729	очакван • вероятен	F	вероятно ir apstākļa vārds, vajag īpašības vārdu; meklet: очакван
+b1:3740	започвам да действам • влизам в сила	P	действам = darboties, te sākt iedarboties; vārdi meklet
+b1:3743	икономика • стопанство	P	galvenā nozīme economy = икономика; meklet
+b1:3755	бесен • разярен	P	ядосан = tikai dusmīgs; meklet: бесен = furious
+b1:3768	удостоверение • сертификат	A	trūka plašākās nozīmes „apliecība”; meklet: удостоверение = certificate
+b1:3785	плах • боязлив	P	страхлив = gļēvs, bailīgs; meklet: timid = плах, боязлив
+b2:5	противореча • възразявам	P	trūka „būt pretrunā”; meklet: противореча = contradict
+b2:17	посочвам • цитирам	N	ръководя nav cite; meklet: цитирам = quote
+b2:19	вземам мерки срещу • боря се срещу	N	засягам (attiekties) nav šī nozīme; vārdi meklet
+b2:25	започвам • настъпвам • разбивам	P	разпечатвам = atvērt iepakojumu, te uzlauzt ar spēku; meklet: разбивам
+b2:28	уж • както се твърди	P	привидно = šķietami, ne „kā apgalvo”; meklet: твърдя = allege
+b2:31	нареден • заповядан	P!	определен = noteikts, te pavēlēts; formas no нареждам, заповядвам
+b2:32	вдигнат • повишен	A	trūka tiešās nozīmes „pacelts”; meklet: вдигна
+b2:33	изтощен • нападнат	P	уморен par vāju (very tired); meklet: изтощен = exhausted
+b2:35	отказвам • отхвърлям	P	pretējs virziens: bija „saņemt atteikumu”; meklet: turn down
+b2:36	разубеждавам • разубедя	N	отклонявам = novirzīt, nav dissuade
+b2:41	пренебрежителен • унизителен	P	неодобрителен par vāju, негативен lieks; meklet: унизителен = disparaging
+b2:42	изпращам • изпратя	N	liekas vācu nozīmes (apkalpot, atšūt)
+b2:59	отсичам • отсека	N	отбивам, отказвам nav chop off; meklet: отсичам
+b2:61	възпирам (чрез заплаха) • охлаждам рязко	P	сплашвам = iebiedēt, te atturēt; meklet: възпирам = deter
+b2:62	препис • стенограма	N	копие nav transcript; meklet: препис = transcript, стенограма rakstība
+b2:65	обиколен път • кратка екскурзия	P	отбиване nav apkārtceļš; meklet: обиколен = roundabout
+b2:69	катастрофа • сгромолясване	P	падане par vāju, te avārija; meklet: катастрофа = crash
+b2:71	разчиствам • износвам	P	отнасям, събарям nav clear away; meklet: разчиствам = clear
+b2:72	подавам оставка • отстъпвам (територия)	P	resign = atkāpties no amata, liekais напускам; meklet: оставка = resignation
+b2:76	любовна връзка • афера	P	galvenā nozīme pirmā; афера = skandāls
+b2:80	престорен • превзет	P	показен, надут nav affected; meklet: престорен = affected, превзет = mannered
+b2:85	грация • изящество	P	привлекателност = pievilcība, te kustību grācija; meklet: грация = grace
+b2:86	приблизителен	N	приблизително ir apstākļa vārds; meklet
+b2:100	обяснение • разяснение	N	информация nav explanation; meklet: обяснение
+b2:103	повърхностност	P	външност = izskats, формалност cita nozīme; meklet: повърхностност = superficiality
+b2:105	излагам (на опасност) • прекъсвам временно	N	възразявам nav expose/suspend; meklet: прекъсвам
+b2:107	разпрягам • почивам си	N	отмъквам партньор nav angļu vārdā; meklet: разпрягам = unharness
+b2:108	оборудвам • снабдявам	N	оформям nav equip; meklet: оборудвам
+b2:111	изтичам • изтека	N	излъчвам = izstarot, lieks; meklet: изтичам = flow out
+b2:114	стъпквам (огън) • напускам (организация)	P	утъпквам = nomīdīt (taku), te nodzēst ar kājām; meklet: стъпквам
+b2:121	награда • отличие	N	награждаване ir darbība, ne balva; meklet: награда = award
+b2:125	кръвна банка	P!	parastais termins; „банка за кръв” ir kalks; meklet: tikai atsevišķie vārdi
+b2:148	поразявам • обземам • нападам	A	trūka „piemeklēt” (slimība); meklet: поразявам = afflict
+b2:150	повишение	N	превоз, доставка nav promotion; meklet: повишение = promotion
+b2:152	желая • жадувам	N	изисквам = prasīt, lieks
+b2:153	нетърпелив • жаден (за нещо)	P	ненаситен = negausīgs; meklet: нетърпелив, жаден = eager
+b2:157	оценявам • оценя	N	рецензирам lieks; meklet: оценявам = assess
+b2:161	парична помощ • субсидия	P	надбавка = piemaksa, trūka grant; meklet: субсидия = grant
+b2:162	случаен • второстепенен	N	между другото ir apstākļa vārds; meklet: второстепенен
+b2:167	присъствам • посещавам	A	trūka „apmeklēt”; meklet: посещавам = attend
+b2:168	разяждам (с киселина) • байцвам	R	trūka etch; meklet: разяждам = corrode (ецвам nav rakstības vārdnīcā)
+b2:172	потвърждавам отново • потвърдя отново	P	trūka „vēlreiz”; vārdi meklet
+b2:180	оживявам • оживея	P	оживявам се = kļūt rosīgam, te atdzīvoties; meklet: оживявам
+b2:196	назначавам • назнача	N	призовавам nav appoint
+b2:208	заселвам • населявам	R	trūka populate; meklet: населявам = populate
+b2:211	наличност • инвентар	N	състав nav stock
+b2:216	облъчвам • облъча	N	осветявам = izgaismot, te apstarot; meklet: облъчвам = irradiate
+b2:217	оспорвам • оспоря	N	покривам разходи nav dispute
+b2:219	занимавам се с • участвам в	P	действам nav engage in
+b2:221	твърдя • заявявам	P	уверявам = pārliecināt kādu; meklet: твърдя = assert
+b2:226	пускам в отпуск • временно отстранявам от работа	P	освобождавам от работа = atlaist; meklet: отстранявам = suspend
+b2:227	плячка	N	трофей lieks, плячка sedz abus; meklet: плячка = loot, prey
+b2:233	напояване	N	напоителна система nav irrigation
+b2:234	молба за работа • кандидатура	P	молба vien = lūgums, документи lieks; meklet: application
+b2:239	отношение • връзка	N	калъф (pārvalks) nav relation
+b2:246	преносен • образен	P	живописен = gleznains; meklet: преносен = figurative
+b2:249	връзка • привързаност	N	съединение (savienojums) lieks
+b2:255	изпитващ • проверяващ • одитор	P!	trūka „eksaminētājs”; meklet: одитор = auditor, pārējiem tikai rakstība
+b2:264	заслепявам • заслепя	N	заблуждавам = maldināt, lieks
+b2:271	идиотски • глупав	N	слабоумен = plānprātīgs, aizskarošs un lieks; meklet: глупав
+b2:275	съдържание на алкохол в кръвта	P	trūka „level”; vārdi meklet
+b2:279	кръвоизлив	N	haemorrhage nav obligāti pēkšņa
+b2:282	лъскам с восък	P	trūka vaska; meklet: лъскам, восък
+b2:295	следа от изгаряне • белег от изгаряне	P	burn mark = pēdas, ne pats apdegums; meklet: следа = mark
+b2:297	изгаряне • рана от изгаряне	A	parastais vārds trūka; meklet: изгаряне = burn
+b2:310	гърбица	N	гръб = mugura, lieks; meklet: гърбица = hump
+b2:311	дръжка • закачалка	N	стреме = kāpslis, lieks; meklet: закачалка = coat hanger
+b2:343	изпускам пара	P	димя = dūmot; meklet: пара = steam, изпускам = emit
+b2:344	заглушавам • готвя на пара	P	задушавам = sautēt, ne tvaicēt; meklet: пара = steam
+b2:381	онзи (който) • онази (която)	A	trūka sieviešu dzimtes un „kurš”
+b2:385	валутен пазар • валутна борса	P!	market = пазар, борса ir birža; meklet: tikai rakstība
+b2:393	пиша стихове • съчинявам стихове	N	съчинявам viens = sacerēt, izdomāt; meklet: съчинявам
+b2:398	дъска за под • антре	N	под = visa grīda, te viens dēlis; meklet: дъска, антре = hall
+b2:401	от тази страна на	F	prievārdam vajag „на”
+b2:414	вземам допинг • давам допинг	A	trūka „dot dopingu”; meklet: допинг
+b2:415	употреба на допинг • допинг	P	doping = lietošana, ne viela; meklet: употреба = use
+b2:434	подтиквам • подканям • настоявам	N	блъскам, натискам fiziski, liekas; meklet: urge = подтиквам, настоявам
+b2:435	мръсотия • нечистотия	N	кал, тор liekas; meklet: мръсотия = filth
+b2:446	плодов бонбон • дропс	F	bija daudzskaitlis, „skābas” lieks; meklet: бонбон, дропс (rakstība)
+b2:448	душа • намалявам газта	A!	trūka „samazināt jaudu”; meklet: намалявам, газ = accelerator, izteiciens nav apstiprināts
+b2:454	печатни материали • печатно произведение	P	бандерол = akcīzes marka, aploksne; meklet: печатен, материал
+b2:457	глух (за звук) • спарен • застоял	N	потиснат = nomākts, lieks; meklet: спарен = fusty, застоял = musty
+b2:466	лека мъгла • пара • изпарения	P	haze pirmais; meklet: мъгла = haze, пара = vapour
+b2:467	проучвам подробно • прочитам внимателно	P	разработвам, омесвам nav work through; meklet: проучвам
+b2:468	щателно • напълно • изцяло	P	trūka „pamatīgi”; meklet: щателно (rakstība)
+b2:469	пробивам • пробия	N	пречупвам = pārlauzt, lieks
+b2:470	изгарям • догарям	N	прогарям = izdedzināt caurumu; meklet: догарям = burn out
+b2:488	изсъхнал • увехнал • мършав	P	слаб par vāju, сух neprecīzs; meklet: мършав = gaunt
+b2:507	безвъзмезден • доброволен	F	bija apstākļa vārds, vajag īpašības vārdu; meklet: безвъзмезден = unpaid
+b2:512	достоен • почтен • почетен	P	почетен vien = goda (amats); meklet: почтен = honourable
+b2:516	отдаване на почит • честване	P	tribute = godināšana; meklet: почит = homage
+b2:524	собственоръчно	F	bija īpašības vārds, vajag apstākļa vārdu; meklet
+b2:531	кремирам • изпепелявам	R	trūka „pārvērst pelnos”; meklet: изпепелявам = burn to ashes
+b2:543	замразявам • замразя • прекъсвам временно	P	прекратявам = izbeigt pavisam; meklet: прекъсвам
+b2:549	пристигам • свивам се	N	съгласявам се nav come in/shrink
+b2:550	подробен • обстоен • задълбочен	N	входящ = ienākošs, lieks; meklet: задълбочен
+b2:566	започвам • поставям начало на	P	въвеждам = ieviest; meklet: initiate = започвам, поставям начало
+b2:567	има смисъл • разбираемо е	P	trūka pamatnozīmes „būt jēgai”
+b2:580	запаметявам • запаметя	N	въвеждам данни = ievadīt, lieks; meklet: запаметявам
+b2:589	репетирам • упражнявам	P	разучавам = iemācīties; meklet: репетирам = rehearse
+b2:593	откривам тържествено	N	посвещавам nav inaugurate (ēka)
+b2:605	суетен	N	празен = tukšs, lieks; meklet: суетен = vain
+b2:609	главен администратор (в хотел)	P	trūka „galvenais”
+b2:613	възмущавам се • възмутя се	N	въставам = sacelties, lieks
+b2:614	възмущение • негодувание	N	въстание, бунт nav indignation; meklet: негодувание = indignation
+b2:618	раждане • освобождаване	P	secība kā angļu ierakstā: galvenā nozīme pirmā
+b2:632	отслабвам • омаломощавам	N	опровергавам = atspēkot, lieks; meklet: омаломощавам = weaken
+b2:638	изваждам • правя извод	N	вземам lieks, заключавам arī „aizslēgt”; meklet: извод = inference
+b2:669	естествен спътник	P	trūka „dabiskais”; meklet: спътник = satellite
+b2:674	плодороден • продуктивен • доходоносен	N	богат lieks; meklet: продуктивен = productive
+b2:676	възвишен • релефен • изпъкнал	P	secība kā angļu ierakstā; meklet: възвишен = sublime
+b2:683	указ • декрет	N	опрощаване = atlaišana, lieks; meklet: декрет = decree
+b2:688	угасвам • угасна • изтичам (за срок)	P	прекратявам се neprecīzs; meklet: изтичам = expire
+b2:691	установявам • установя	N	разследвам = izmeklēt, lieks
+b2:695	откриване • отваряне	N	съобщение = paziņojums, lieks
+b2:701	спечелвам • извоювам	A	trūka parastās nozīmes „iegūt”; meklet: спечелвам = acquire, gain
+b2:705	пребивам до смърт • пребия до смърт	P	убивам = nogalināt vispār; meklet: пребивам
+b2:707	разтърсвам • разтърся • подкопавам	R	undermine = iedragāt, trūka; meklet: подкопавам = undermine
+b2:737	ексклузивен • изискан • елитен	A!	trūka ексклузивен, аристократичен lieks; ексклузивен nav rakstības vārdnīcā
+b2:738	екзотично растение • екзотично животно	P	angliski augs vai dzīvnieks, ne cilvēks; meklet: екзотичен
+b2:744	басня	N	фабула = sižets; meklet: басня = fable
+b2:768	рамка • обков • редакция (на текст)	P	формулировка neprecīzs, trūka version; meklet: редакция = edition of a text
+b2:780	окови • вериги	F	daudzskaitlis, pamatvārds pirmais; meklet: окови = shackles
+b2:785	парцал • дрипа	F	дрипи bija daudzskaitlis; meklet: rag
+b2:797	плета • сплитам • сплета	N	вия = vīt, gaudot, lieks; meklet: сплитам = braid
+b2:798	изцапан • петнист	N	пъстър = raibs, lieks; meklet: изцапан = stained
+b2:801	ловна пушка	F	iekavas glosas sākumā
+b2:802	плавник (за гмуркане)	P	перка = propellers, zivs spura; meklet: плавник = flipper (peldpleznas)
+b2:804	мимолетен • повърхностен	N	летлив = gaistošs (viela); meklet: мимолетен = fleeting
+b2:812	заключавам • правя извод	P	заключавам vien arī „aizslēgt”; meklet: извод
+b2:816	формален • официален	P	коректен, учтив nav formal; meklet: formal
+b2:819	размножавам се • размножа се	N	разпространявам се = izplatīties, lieks
+b2:828	фреза	N	фрезист = strādnieks, te rīks; meklet: фреза
+b2:830	разбира се • обаче	P	though = tomēr; meklet: обаче = though
+b2:837	без предизвестие • незабавно	F	незабавен ir īpašības vārds; meklet: предизвестие, незабавно
+b2:843	подчинявам се • съобразявам се	P	приспособявам се = pielāgoties; meklet: съобразявам се = comply
+b2:846	роден лидер	N	лидер vien nesedz „born”
+b2:853	длъжностно лице • функционер	P	активист nav official; meklet: длъжностно лице = official
+b2:855	грижа • социална помощ	R	попечителство = aizbildnība, trūka welfare; meklet: социална помощ = welfare
+b2:873	вид	N	порода = šķirne, lieks; meklet: вид = species
+b2:880	почитам паметта на	N	възнамерявам, спомням си liekas; meklet: почитам, памет
+b2:892	контрааргумент • възражение	P!	възражение = iebildums; meklet: контрааргумент ir mūsu sarakstā, rakstības vārdnīcā nav
+b2:893	контраст • противоположност	N	противоречие = pretruna, lieks; meklet: контраст = contrast
+b2:902	в добро настроение	P	„в настроение” neprecīzs, trūka „labā”
+b2:912	съпруг • съпруга	A	abi dzimumi; meklet: съпруга = spouse
+b2:919	нрав • характер	N	дух = gars, lieks; meklet: disposition
+b2:920	сърдечен • добросърдечен	N	уютен = mājīgs (telpa), lieks; meklet: добросърдечен = kindhearted
+b2:934	попадам • попадна • ставам (накрая)	P	сполучвам = izdoties veiksmīgi, te jebkāds iznākums; meklet: попадам = end up, ставам = become
+b2:938	съсирвам се • пресичам се	P	втвърдявам се = sacietēt; meklet: curdle = пресичам се
+b2:945	разведен • разведена	P	abi dzimumi; meklet: divorcee = разведен, разведена
+b2:954	калфа	N	помощник, момък liekas; meklet: калфа = journeyman
+b2:957	начин на мислене • нагласа	P	убеждения = pārliecība; meklet: mindset = начин на мислене
+b2:976	занаят • професия	N	стопанска дейност = uzņēmējdarbība, lieks; meklet: trade
+b2:999	крайник	N	звено = ķēdes posms, член daudznozīmīgs; meklet: крайник = limb
+b2:1003	тлея • светя • грея	P	пламтя, горя = degt ar liesmu; meklet: glow = грея, светя
+b2:1007	милостив • благосклонен	P	уважаем = cienījamais, lieks; meklet: милостив = gracious
+b2:1024	сериозен • тежък	P	значителен = nozīmīgs; meklet: тежък = grave
+b2:1039	план на етаж	P	viena stāva plāns, ne visa ēka; meklet: етаж
+b2:1048	пратка стоки • изпращане на стоки	P	a shipment = krava, ne tikai sūtīšana; meklet: пратка = shipment
+b2:1084	без гражданство	P	bez pavalstniecības, ne „bez dzimtenes”; mūsu vārdi, Vikivārdnīca
+b2:1093	омаловажавам • омаловажа	N	понижавам = pazemināt (amatā, līmenī); Vikivārdnīca belittle
+b2:1097	появявам се • появя се • оформям се	P	galvenā nozīme ir parādīties; Vikivārdnīca emerge
+b2:1100	изнасям навън • изнеса навън	P	излагам = izstādīt, pakļaut; vajag izlikt ārā; mūsu vārdi
+b2:1102	тръпчив • кисел	N	горчив = rūgts, tart nav rūgts; Vikivārdnīca tart
+b2:1108	слабо сърце • сърдечна слабост	N	сърдечна недостатъчност = heart failure (b2:1109); mūsu vārdi (слаб, сърце)
+b2:1109	сърдечна недостатъчност	N	спиране на сърцето = cardiac arrest, cita nozīme; NOZĪME rindā
+b2:1117	подарявам • подаря • раздавам	P	предавам = nodot; vajag atdāvināt; Vikivārdnīca give away
+b2:1120	отношение (в това отношение) • аспект	P	отношение bez precizējuma = attieksme; Vikivārdnīca (аспект)
+b2:1124	укривам данъци • укрия данъци	N	присвоявам пари = piesavināties; Vikivārdnīca (укривам: to evade taxes)
+b2:1125	преминавам отсреща (с превозно средство) • превозвам отсреща	P	galvenā nozīme ir pašam pārbraukt; mūsu vārdi
+b2:1130	пламенен • избухлив	N	горещ = karsts (temperatūra)
+b2:1136	наздравица • антициклон	R	trūka „anticyclone”; Vikivārdnīca
+b2:1142	най-високо постижение • максимална мощност	N	рекорд = record
+b2:1179	обществена класа	N	клас = skolas klase, категория lieka; Vikivārdnīca (класа: social division)
+b2:1191	последица • последователност	N	извод = secinājums, consequence to nenozīmē; mūsu vārdi, Vikivārdnīca
+b2:1195	конвертирам • преобразувам • превръщам	A	trūka parastās nozīmes „pārvērst”; mūsu vārdi
+b2:1197	корпус (военен, дипломатически)	P	корпус ir arī ķermenis, korpuss
+b2:1202	положение на война • състояние на война	P!	военно положение = martial law (Vikivārdnīca), ne state of war; pati vārdkopa bezsaistē nav apstiprināta
+b2:1204	лаик • неспециалист	P	дилетант ir nievājošs un nav galvenā nozīme; Vikivārdnīca layman
+b2:1207	писта за излитане и кацане	P	runway ir arī pacelšanās, ne tikai nosēšanās; mūsu vārdi
+b2:1211	кацане • слизане на брега • десант	P	galvenā nozīme ir lidmašīnas nosēšanās; mūsu vārdi, Vikivārdnīca
+b2:1212	нос (издаден в морето)	P	коса = smilšu strēle (spit); Vikivārdnīca headland = нос
+b2:1221	дисково устройство	N	задвижващ механизъм = piedziņa vispār; rakstība bg_BG
+b2:1227	професорско място • катедра	P!	катедра vien ir nodaļa; professorship = profesora amats; vārdkopa bezsaistē nav apstiprināta
+b2:1233	безразсъден	P	лекомислен = vieglprātīgs; Vikivārdnīca reckless
+b2:1234	хронична болест • хронично заболяване	P	chronic = hronisks; Vikivārdnīca
+b2:1235	поносим • горе-долу добър	F	поносимо, добре ir apstākļa vārdi, vajag īpašības vārdu
+b2:1258	лозунг	N	парола = parole (password); Vikivārdnīca slogan
+b2:1278	угощение • пиршество	N	ядене = ēdiens, maltīte; Vikivārdnīca feast
+b2:1294	стоки от масово производство	P	„масово потребление” = plaša patēriņa preces; te ražotas masveidā; mūsu vārdi
+b2:1319	по-малък	N	по-малко ir apstākļa vārds (less)
+b2:1332	сътруднича	P	участвам = piedalīties; Vikivārdnīca collaborate
+b2:1340	неспокоен • тревожен	N	несигурен = nedrošs, неуютен = neomulīgs (vieta); Vikivārdnīca uneasy
+b2:1341	вливам се • влея се • излизам (на улица, площад)	R	завършвам = beigties; lead into = iziet uz; mūsu vārdi
+b2:1347	точно копие • реплика	P	подражание, имитация = atdarinājums; mūsu vārdi, Vikivārdnīca replica
+b2:1348	препечатка • преиздание	N	подчертаване, акцент = uzsvars; reprint = pārdruka; rakstība bg_BG, Vikivārdnīca (препечатвам, преиздавам)
+b2:1356	последващ • по-късен	N	впоследствие ir apstākļa vārds, допълнителен = papildu; Vikivārdnīca subsequent
+b2:1360	на име • от името на	R	trūka „in the name of” (kāda vārdā); mūsu vārdi
+b2:1363	регионална упойка • частична упойка	P	regional = reģionālā; rakstība bg_BG
+b2:1372	напоследък	N	отново = atkal
+b2:1378	недействителен • нищожен • незначителен	P	trūka skaidras „trivial” nozīmes; mūsu vārdi, Vikivārdnīca
+b2:1379	упадък • западане	N	залез = saulriets (sunset); rakstība bg_BG
+b2:1381	валежи	N	утайка = nogulsnes; Vikivārdnīca precipitation
+b2:1385	стандартизирам	P	нормирам = noteikt normu; Vikivārdnīca standardise
+b2:1387	извънредно положение	P	бедствено положение = katastrofas stāvoklis; Vikivārdnīca state of emergency
+b2:1388	самоотбрана • неизбежна отбрана	A	trūka parastā vārda; Vikivārdnīca self-defense
+b2:1389	ефективност • коефициент на полезно действие	P	galvenā nozīme ir efektivitāte; Vikivārdnīca efficiency
+b2:1405	нефтен разлив • замърсяване с нефт	P!	spill = noplūde; „нефтен разлив” bezsaistē nav apstiprināts kā vārdkopa
+b2:1417	установявам точно • локализирам	P	засичам = uztvert, noķert; Vikivārdnīca (установявам)
+b2:1434	католически свещеник • отец	R	Father ir uzruna „отец”, ne монах; Vikivārdnīca
+b2:1437	движение на пътуващите до работа и обратно	P	крайградски транспорт = piepilsētas transports, ne satiksme; Vikivārdnīca traffic = движение
+b2:1442	конфискувам • задържам (имущество, кола)	P	описвам имущество = aprakstīt mantu; mūsu vārdi
+b2:1445	работя некадърно • оплесквам	R	trūka „botch” (sabojāt darbu); Vikivārdnīca (оплесквам)
+b2:1457	порнография • порно	P	porn nav viens darbs, bet pornogrāfija; Vikivārdnīca porn
+b2:1459	фарс • комедия	N	груба шега = rupjš joks
+b2:1462	формирам • сека (монети)	R	отпечатвам = iespiest; galvenā nozīme ir veidot; Vikivārdnīca (формирам: to shape)
+b2:1463	сбит • кратък и ясен	P	изразителен = izteiksmīgs; Vikivārdnīca succinct
+b2:1478	квалифицирам се • квалифицирам	A	trūka „iegūt kvalifikāciju” (nepārejošs)
+b2:1481	диагонално отсреща • косо отсреща	P	отсреща = tieši pretī; Vikivārdnīca diagonally
+b2:1488	рафиниран • изискан	N	хитър = viltīgs; Vikivārdnīca refined
+b2:1507	безреден • неподреден	N	неправилен = nepareizs; rakstība bg_BG, Vikivārdnīca
+b2:1511	движение • емоция	R	стремеж = tieksme; trūka „emotion”; mūsu vārdi
+b2:1517	уместен • свързан с въпроса	P	значим, важен = important; Vikivārdnīca relevant
+b2:1528	намаляване • спад	N	упадък = pagrimums, отстъпление = atkāpšanās; mūsu vārdi, Vikivārdnīca (спад)
+b2:1545	всички без изключение	N	в пълен състав = pilnā sastāvā, cita nozīme
+b2:1552	свистя • фуча	N	шумя = trokšņot; Vikivārdnīca
+b2:1556	творчество • творческа работа	N	труд, дейност = darbs, darbība vispār; Vikivārdnīca (творчески)
+b2:1562	проницателен • съобразителен	N	остроумен = asprātīgs (witty); Vikivārdnīca astute
+b2:1567	развеждам се • разведа се • развеждам	N	разделям = sadalīt; Vikivārdnīca divorce
+b2:1573	интересувам се • вълнувам се (от)	P	грижа се = look after, cita nozīme; Vikivārdnīca care
+b2:1599	крача (с големи крачки)	N	вървя = walk
+b2:1600	петиция	P	молба = lūgums, iesniegums (b2:546)
+b2:1602	рязък • груб	N	стръмен = stāvs (steep)
+b2:1604	разписка за дълг • запис на заповед	R	promissory note = запис на заповед; Vikivārdnīca
+b2:1606	защитна боя	N	защитен цвят = aizsargkrāsojums (camouflage)
+b2:1611	възторгвам се • възхищавам се	N	мечтая = sapņot; rakstība bg_BG
+b2:1620	център на тежестта • основен акцент	R	trūka „main focus”; mūsu vārdi
+b2:1629	самоуважение • самочувствие	P	самосъзнание = pašapziņa kā apziņa; Vikivārdnīca self-esteem
+b2:1635	сенат	N	научен съвет = zinātniskā padome
+b2:1641	процеждам се • просмуквам се	N	капя = pilēt; rakstība bg_BG
+b2:1663	разцепление • разкол	N	цепене = malkas skaldīšana; Vikivārdnīca (разкол)
+b2:1668	съоръжение за игра	N	спортен инвентар = sporta inventārs
+b2:1671	подигравка • присмех	N	зла шега = ļauns joks
+b2:1679	поговорка • афоризъм	N	присъда = spriedums; Vikivārdnīca saying
+b2:1690	стоманодобивен завод	P	стоманолеярен = tēraudlietuve; Vikivārdnīca steelworks
+b2:1691	твърд • негъвкав • непреклонен	P	вцепенен = sastindzis; trūka „nelokāms”; Vikivārdnīca rigid
+b2:1702	движение в час пик	P	час пик = pati stunda, ne satiksme; Vikivārdnīca traffic
+b2:1746	точен • сполучлив	N	показателен = raksturīgs, indikatīvs
+b2:1761	прегазвам • прегазя	N	„минавам леко с четка” ir vācu vārda nozīme
+b2:1764	изисквам твърде много • претоварвам • претоваря	P	претоварвам vien = overload; mūsu vārdi
+b2:1765	превозвам • превозя • доказвам вината (на някого)	R	trūka „convict”; mūsu vārdi
+b2:1771	препращам • препратя	P	forward = pārsūtīt tālāk; Vikivārdnīca
+b2:1774	надвишавам • надвиша • превишавам • превиша	P	преминавам = pāriet, нарушавам = pārkāpt; Vikivārdnīca exceed
+b2:1778	пренасям (болест) • предавам (сигнал)	N	превеждам = tulkot
+b2:1781	безапелационен • заповеднически	P	NOZĪME: prasa tūlītēju paklausību; Vikivārdnīca peremptory
+b2:1791	обикалям • кръжа (около)	N	обграждам = ielenkt; Vikivārdnīca
+b2:1796	перифразирам • пренаписвам	P	описвам = aprakstīt; Vikivārdnīca (rephrase), rakstība bg_BG
+b2:1797	преквалифицирам • преквалифицирам се	A	trūka „pašam pārkvalificēties”
+b2:1806	неприличен • непристоен	R	невъзпитан = neaudzināts; Vikivārdnīca
+b2:1819	неосъзнат • несъзнателен • инстинктивен	N	неволен = involuntary (b2:1856); mūsu vārdi
+b2:1822	безвъзмезден • безплатен	F	даром ir apstākļa vārds
+b2:1825	пакост • лудория	N	безобразие, непристойно поведение ir par smagu; Vikivārdnīca mischief
+b2:1827	нечетен	N	прав, крив attiecas uz vācu ungerade; mūsu vārdi
+b2:1832	разногласие • несъответствие	R	trūka „discrepancy”; Vikivārdnīca
+b2:1838	издръжка • прехрана	N	поддръжка = tehniskā apkope (b2:2031)
+b2:1841	подложка • документ	R	опора = balsts; trūka „document”; mūsu vārdi
+b2:1842	въздържам се	N	пропускам = palaist garām; Vikivārdnīca refrain
+b2:1845	инсинуация • намек	P	клевета = apmelojums (slander); Vikivārdnīca insinuation
+b2:1875	досада • раздразнение	N	огорчение = sarūgtinājums, недоволство = neapmierinātība; Vikivārdnīca annoyance
+b2:1876	разреждам • разредя	P	изтънявам = kļūt plānākam, отслабвам = zaudēt svaru; Vikivārdnīca dilute, thin
+b2:1877	почитам • уважавам	N	подарявам = dāvināt
+b2:1882	процедура • метод	N	поведение = uzvedība, производство = tiesvedība; Vikivārdnīca procedure
+b2:1904	наследство • завет	N	завещание = testaments; Vikivārdnīca legacy, завет
+b2:1906	състояние • имущество • способност	R	trūka „ability”; mūsu vārdi, Vikivārdnīca fortune
+b2:1917	увяхвам • увехна • линея	P	западам = pagrimt; Vikivārdnīca wither
+b2:1924	посреднича	N	осигурявам, съдействам = sagādāt, veicināt
+b2:1930	компенсирам • уреждам (сметка)	R	trūka „settle”; приспадам = atskaitīt; mūsu vārdi, Vikivārdnīca offset
+b2:1933	греша • сгреша	P	недоглеждам = nepamanīt; mūsu vārdi
+b2:1940	проигравам • проиграя	N	загубвам = pazaudēt vispār
+b2:1948	отлагам • отложа • прекъсвам (заседание)	P	trūka „pārtraukt sēdi”; Vikivārdnīca adjourn
+b2:1959	объркване • бъркотия	P	смущение = embarrassment; mūsu vārdi, Vikivārdnīca confusion
+b2:1990	предварителни знания	N	подготовка = sagatavošanās
+b2:1993	напредвам • напредна	P	пробивам си път = izlauzties; mūsu vārdi
+b2:1995	предсрочно	F	предсрочен ir īpašības vārds, te apstākļa vārds
+b2:1996	предпазна мярка	F	vajag vienskaitli; Vikivārdnīca precaution
+b2:1999	от самото начало	P	отначало = sākumā (at first)
+b2:2000	прерогатив • привилегия	P	предимство = priekšrocība; Vikivārdnīca prerogative
+b2:2002	прелюдия • увертюра • встъпление	P	предварителни ласки = foreplay; trūka galvenā vārda; Vikivārdnīca prelude
+b2:2004	управителен съвет • ръководство	N	началник = priekšnieks (persona)
+b2:2006	изпълнявам • декламирам	N	изнасям лекция = lasīt lekciju
+b2:2029	място за получаване на стоки	P	издаване = izsniegšana (darbība), te vieta; mūsu vārdi
+b2:2030	предупредителна система	P	сигнализация, алармена система = alarm; rakstība bg_BG
+b2:2032	водна повърхност	N	ниво на водата = ūdens līmenis (b2:1436)
+b2:2039	преспа • навяване	N	дюна = kāpa; pareizā rakstība преспа (mūsu vārdi); Vikivārdnīca drift
+b2:2058	същество • същност	N	характер = raksturs
+b2:2070	възпроизвеждам • възпроизведа • изобразявам	N	връщам = atdot; mūsu vārdi, Vikivārdnīca
+b2:2074	навивам • навия • усуквам	N	плета = adīt, pīt; mūsu vārdi, Vikivārdnīca twist
+b2:2079	развъждане (на животни) • отглеждане	N	възпитание = audzināšana; mūsu vārdi
+b2:2091	изрязвам • изрежа • кроя • скроя	R	trūka „cut out”; mūsu vārdi
+b2:2098	парична помощ • внимание • грижа	R	trūka „attention”; mūsu vārdi
+b2:2099	срещу • противно на	N	противен = pretīgs (īpašības vārds)
+b2:2100	неофициален • непринуден	P	свободен = brīvs; Vikivārdnīca informal
+b2:2101	подходящ • практичен • целесъобразен	R	целесъобразен vien neaptver „suitable” un „practical”; mūsu vārdi
+b2:2102	несъмнено	F	несъмнен ir īpašības vārds, te apstākļa vārds; Vikivārdnīca
+b2:2123	гаден • гнил	P	trūka „sapuvis”; mūsu vārdi
+b2:2130	правя гримаса • изкривявам лицето си	P	изкривявам vien = saliekt; Vikivārdnīca (гримаса)
+b2:2148	паста (макарони)	P	паста ir arī zobu pasta un kūka; mūsu vārdi
+b2:2157	върху това • на ред	R	trūka „on it”
+b2:2174	нещо • каквото и да е	P	trūka „jebkas”; Vikivārdnīca anything
+b2:2195	спиране	P	стоп = izsauciens; te apstāšanās; mūsu vārdi
+b2:2209	затвор	P	пандиз ir žargons, jail neitrāls; Vikivārdnīca (затвор: prison, jail)
+b2:2215	килия • клетка (биологична)	P	trūka organisma šūnas; Vikivārdnīca (клетка: cell)
+b2:2216	някой • който и да е	P	trūka „jebkurš”; mūsu vārdi
+b2:2217	по какво • за какво • от какво	P	„by what” = pēc kā; mūsu vārdi
+b2:2218	ранен	P	разранен = jēls, noberzts; Vikivārdnīca wounded
+b2:2222	фунт (мярка за тегло) • паунд (валута)	P	trūka svara mērvienības; Vikivārdnīca pound, parbauditie.tsv
+b2:2223	рева • изрева • вия	P	trūka vilku gaudošanas; Vikivārdnīca howl
+b2:2256	вървя нататък • продължавам да вървя	P	продължавам = carry on (b2:2213); mūsu vārdi
+b2:2265	след което	P	за какво = for what; mūsu vārdi
+b2:2270	задържам • задържа	P	арестувам = arrest; Vikivārdnīca detain
+b2:2271	ярост • гняв	P	rage = ļoti stipras dusmas; Vikivārdnīca rage
+b2:2299	претърпявам поражение • претърпя поражение	P	загубвам ir arī pazaudēt; mūsu vārdi
+b2:2303	визия • видение	P	trūka „nākotnes redzējums”; mūsu vārdi, Vikivārdnīca vision
+b2:2312	със сигурност • несъмнено	P	сигурно sarunvalodā = droši vien; Vikivārdnīca certainly
+b2:2359	рязък • краен	P	„яко” = stiprs vai forši; stark = krass (kontrasts); vardi.tsv (sharp, extreme)
+b2:2384	хайде • давай	P	come on = aiziet, nevis „hop”; vardi.tsv, Vikivārdnīca
+b2:2400	разчитане (на някого) • зависимост	P	„надеждност” = uzticamība (reliability); Vikivārdnīca reliance, dependence
+b2:2401	зъби (всички заедно) • зъбна протеза	P!	trūka „zobu protēze”; vārdi pārbaudīti, savienojums avotā nav
+b2:2420	през • оттатък	P	over = pāri, pāri kam; „над” = virs; Vikivārdnīca over, across
+b2:2423	избягвам • избягам (от затвора) • избухвам (за война)	P	trūka „izcelties”; bez piebildes „избягвам” = arī izvairīties; vardi.tsv (break out)
+b2:2427	събирам • събера (пари)	P	raise = vākt naudu, nevis iegādāt; Vikivārdnīca raise
+b2:2432	екстрадирам • предавам (престъпник)	P	„предавам” viens pats ir pārāk plašs; Vikivārdnīca extradite
+b2:2440	нежно • внимателно	P	trūka galvenās nozīmes „maigi”; vardi.tsv (gently)
+b2:2441	необвързан човек	F	lietvārds, nevis īpašības vārds; Vikivārdnīca unattached
+b2:2445	встъпвам • встъпя (в длъжност)	P	bez piebildes nav skaidrs, ka runa par amatu; Vikivārdnīca
+b2:2448	избор на подходящ момент • тайминг	P!	„тайминг” nav rakstības vārdnīcā (Vikivārdnīcā ir); pievienots skaidrojums
+b2:2453	напитка • питие	P	„отвара” = novārījums; Vikivārdnīca beverage
+b2:2473	совалка (превоз) • шатъл	P!	bez piebildes „совалка” = arī aužamā atspole; Vikivārdnīca shuttle (transport service); „шатъл” tikai tur
+b2:2477	отивам там с кола • отида там с кола	P	trūka „ar auto”; vārdi pārbaudīti
+b2:2478	държа далеч • стоя настрана	P	trūka nozīmes „turēties pa gabalu”; vārdi pārbaudīti
+b2:2507	измъквам се • измъкна се • махам се	P	get away = izkļūt, izbēgt; Vikivārdnīca (to get away, to escape)
+b2:2526	издърпвам навътре • издърпам навътре	P	„вкарвам” = ievadīt, iebraukt; pull in = ievilkt; bg_BG
+b2:2532	в който • при който	P	attieksmes „in which”, nevis „pie kam”
+b2:2549	античен • старинен	P	trūka „ļoti vecs”; Vikivārdnīca antique
+b2:2553	развален • разглезен	P	trūka „izlutināts”; vardi.tsv
+b2:2568	невъобразим • немислим	P	„невероятен” = neticams; Vikivārdnīca inconceivable
+b2:2580	разхождам се • обикалям	P	„мотая се” = slaistīties (loiter); Vikivārdnīca stroll, perambulate
+b2:2591	божествен • небесен	P	trūka „brīnišķīgs”; Vikivārdnīca divine
+b2:2601	виден • изтъкнат • изискан	P	distinguished = ievērojams; Vikivārdnīca distinguished
+b2:2605	отървавам се леко • отърва се леко	P	trūka „lightly”; bez tā = tikt vaļā
+b2:2612	тиктакам	P	„цъкам” = klakšķināt; pulkstenis „тиктака”; vardi.tsv (tick)
+b2:2638	не улучвам • не улуча	P	netrāpīt mērķī; „пропускам” ir arī pie leave out; Vikivārdnīca miss
+b2:2640	пътувам с нечия кола	P	trūka, ka brauc cita auto; vārdi pārbaudīti
+b2:2663	долавям • доловя • разбирам	P	catch = sadzirdēt, uztvert; „забелязвам” = pamanīt; Vikivārdnīca долавям
+b2:2670	справям се • справя се	P	„върви ми” = man veicas; fare = klāties; Vikivārdnīca get along
+b2:2674	бивам разкрит • излизам наяве	P!	„разкривам се” = pats atklājos; vārdi pārbaudīti, savienojumi avotā nav
+b2:2692	бус • ван • товарен микробус	P	kravas furgons; vardi.tsv (van = бус)
+b2:2701	главен път • шосе	P!	„магистрала” = automaģistrāle (motorway); шосе Vikivārdnīcā, „главен път” avotā nav
+b2:2706	донасям тук • донеса тук • довеждам тук	P	trūka „atvest” (cilvēku); vardi.tsv (bring)
+b2:2743	занасям • занеса • завеждам (там)	P	trūka „aizvest” (cilvēku); Vikivārdnīca завеждам
+b2:2744	лелея • ценя	P	„храня” = ēdināt; Vikivārdnīca cherish
+b2:2747	губя самообладание • изгубя самообладание	P	„побърквам се” = sajukt prātā; Vikivārdnīca self-control
+b2:2748	имам полза • извличам полза • извлека полза	P	„печеля” = pelnīt, uzvarēt; Vikivārdnīca benefit
+b2:2751	наблюдател • наблюдателен пункт	P	lookout te = novērotājs vai vieta, nevis lūkošanās; Vikivārdnīca
+b2:2756	заместник- (пред длъжност)	F!	īpašības vārda lietojums, salikteņa pirmā daļa (заместник-директор); citādi sakrīt ar c1:151; defises rakstība jāpārbauda
+b2:2763	компенсирам • изкупвам • изкупя (вина)	P	„поправям” = salabot; Vikivārdnīca make up, atone
+b2:2770	апартамент (в хотел)	P	bez piebildes = dzīvoklis; vārdi pārbaudīti
+b2:2785	деликатен • крехък	P	trūka „trausls”; vardi.tsv (delicate)
+b2:2793	почивка (в спорта) • прекъсване	P	bez piebildes = atpūta; Vikivārdnīca time-out
+b2:2805	правейки това • по този начин	P!	„при това” = turklāt; avotā izteiciena nav
+b2:2846	личен шофьор	P	chauffeur = privāts šoferis; vārdi pārbaudīti
+b2:2858	химическо вещество • химикал	P	„химикал” sarunvalodā = arī pildspalva; vardi.tsv, Vikivārdnīca
+c1:2	въздействие • влияние	P	„последица” = sekas; vardi.tsv (impact)
+c1:4	официално изявление	N	„становище” = viedoklis; Vikivārdnīca statement
+c1:15	другаде	N	„по друг начин” = citādi; Vikivārdnīca elsewhere
+c1:16	договор за разоръжаване	P	treaty = договор; Vikivārdnīca treaty
+c1:28	борец за женско равноправие • активистка за правата на жените	N	„феминистка” = feminist; vārdi pārbaudīti
+c1:48	мост на магистрала	N	„пътен надлез” = ceļa pārvads (flyover)
+c1:55	среден	N	„средно” = apstākļa vārds
+c1:65	дефектен • неизправен • с грешки	P	trūka „bojāts”; Vikivārdnīca defective, flawed
+c1:70	носач (на багаж)	P	„багажник” = bagāžnieks, te cilvēks; vardi.tsv (porter)
+c1:173	смущение • притеснение	P	„объркване” = apjukums; Vikivārdnīca embarrassment
+c1:194	избори	N	„избор” = izvēle; Vikivārdnīca election
+c1:197	депутат	N	„представител”, „делегат” = cits; Vikivārdnīca deputy
+c1:208	изисквам • претендирам (за)	N	„натоварвам” = noslogot, tikai vācu vārdam
+c1:214	двустранен	N	„взаимен” = savstarpējs (mutual); Vikivārdnīca bilateral
+c1:217	оплаквам • оплача • тъгувам	P	galvenais ir „apraudāt”; „съжалявам” = nožēlot; Vikivārdnīca lament
+c1:220	поставям в неизгодно положение • онеправдавам • онеправдая	P	„ощетявам” = nodarīt zaudējumus; Vikivārdnīca disadvantage (неизгодно положение)
+c1:227	призвание	N	„позоваване”, „обжалване” tikai vācu vārdam; Vikivārdnīca vocation
+c1:232	конфискувам • изземвам	N	„запорирам” = uzlikt arestu (attach); Vikivārdnīca confiscate, bg_BG
+c1:255	траен • дълготраен	N	„издръжлив” = izturīgs; Vikivārdnīca траен
+c1:256	изниквам • изникна (неочаквано)	N	„намесвам се” = iejaukties
+c1:266	услуга	N	„битова услуга” = sadzīves pakalpojums; Vikivārdnīca услуга
+c1:271	дипломатически • дипломатичен	P	trūka „taktisks”; Vikivārdnīca diplomatic
+c1:277	почтен • уважаван	N	„честен” = godīgs; Vikivārdnīca respectable
+c1:279	регистриран • препоръчан (за писмо)	P	„записан” = pierakstīts; ierakstīta vēstule = препоръчано; Vikivārdnīca registered
+c1:315	курс за повишаване на квалификацията	F	vienskaitlis (a course); vārdi pārbaudīti
+c1:330	точка на замръзване	N	„нулева точка” = nullpunkts
+c1:337	с интелектуални затруднения	X!	„слабоумен”, „малоумен” aizskaroši; vārdi pārbaudīti, savienojums avotā nav
+c1:350	обичай • практика • навик	R	trūka otrā vārda „practice”; Vikivārdnīca custom, practice
+c1:353	съд • трибунал	P	„съдебна палата” = tiesas ēka; vardi.tsv, Vikivārdnīca tribunal
+c1:363	беззаконен	P	„незаконен” = nelikumīgs (illegal); Vikivārdnīca lawless
+c1:364	законен	N	„закономерен” = likumsakarīgs; Vikivārdnīca lawful
+c1:369	в известен смисъл • до известна степен	N	„така да се каже” = so to speak
+c1:378	нося отговорност • отговарям	N	„прилепвам”, „залепвам” = lipt, tikai vācu vārdam
+c1:384	обиск на жилище • претърсване на жилище	P!	trūka, ka pārmeklē mājokli; savienojums avotā nav
+c1:390	западам • западна	N	„слизам” = kāpt lejā; Vikivārdnīca западам
+c1:391	рязко падам • рязко падна • сгромолясвам се	P	plummet = strauji krist (arī cenas); Vikivārdnīca plummet
+c1:393	промишлени емисии • промишлени газове	P	emissions = емисии; Vikivārdnīca emission
+c1:395	промишлен комплекс • завод	R	trūka „plant” = rūpnīca; vardi.tsv (factory)
+c1:397	интериорен дизайнер	P!	designer, nevis arhitekts; Vikivārdnīca designer, bet „интериорен” nav bg_BG
+c1:406	с физическо увреждане • с двигателно увреждане	X!	„физически инвалид” nav neitrāls; vārdi pārbaudīti, savienojums avotā nav
+c1:416	състезателен спорт • спорт за високи постижения	P	„професионален спорт” = professional sport; Vikivārdnīca competitive
+c1:430	справочник	N	„речник”, „енциклопедия” ir tikai piemēri; Vikivārdnīca reference book
+c1:442	въпрос от викторина	P	quiz = викторина; vardi.tsv
+c1:446	производствени разходи	P	„себестойност” = pašizmaksa
+c1:469	самоуправление • местно самоуправление	R	trūka „local government”; bg_BG
+c1:479	върхово постижение • рекорд	N	tehniskā nozīme tikai vācu vārdam
+c1:493	излишък	N	„остатък” = atlikums; Vikivārdnīca surplus
+c1:495	неприятност • неудобство	R	trūka „inconvenience”; Vikivārdnīca inconvenience
+c1:500	изпращам • изпратя • приемам (закон)	P	see off = pavadīt, „сбогувам се” = atvadīties; vardi.tsv (see off)
+c1:502	пресмятам приблизително • пресметна приблизително	P	trūka „aptuveni”; Vikivārdnīca estimate
+c1:503	намусен • сърдит	N	„неприятен” = nepatīkams; Vikivārdnīca sullen
+c1:514	транспортна система	P	trūka „system”; bg_BG
+c1:522	заключен • затворен • затворен в себе си	F	izņemts saīsinājums „(прен.)”
+c1:536	референдум • плебисцит	P	galvenais vārds; Vikivārdnīca referendum
+c1:537	обществено допитване • обществено обсъждане	P!	„референдум” = cits (c1:536); savienojumi avotā nav
+c1:561	намеквам • намекна • инсинуирам	P	„упреквам” = pārmest; Vikivārdnīca insinuate
+c1:568	киша	N	„кал” = dubļi; Vikivārdnīca slush
+c2:0	безпристрастност • обективност	P	trūka galvenā vārda; Vikivārdnīca impartiality
+c2:9	кавичка (мн. ч. кавички)	F	vienskaitlis (a quotation mark); Vikivārdnīca quotation mark
+c2:16	процедурен кабинет • манипулационна	P!	„лекарски кабинет” = ārsta kabinets; bg_BG, nozīme avotā nav
+c2:29	идвам насреща • дойда насреща • правя отстъпки	R	trūka „accommodate” = piekāpties; vardi.tsv (отстъпка = concession)
+c2:32	фиш за заплата	P	„изчисляване” = aprēķins; Vikivārdnīca payslip
+c2:42	струнен инструмент	P	„лъков” = tikai lociņinstruments; Vikivārdnīca stringed
+c2:61	очевиден	N	„разбира се” = protams; Vikivārdnīca self-evident
+c2:141	чувство за справедливост	N	„справедливост” = taisnīgums
+c2:173	производителност • мощност	N	„работоспособност” = darbaspējas; Vikivārdnīca capacity
+c2:177	мач от първенство	N	„първенство” = čempionāts
+c2:191	писмена жалба	P	trūka „written”; Vikivārdnīca written
+c2:198	наказателен кодекс	F	izņemts saīsinājums „(юр.)”
+c2:206	като основа	P	„в основата” = pamatos; as a basis; Vikivārdnīca основа

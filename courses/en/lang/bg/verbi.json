@@ -1,0 +1,5985 @@
+[
+ {
+  "id": "a1:542",
+  "infinitive": {
+   "en": "be",
+   "bg": "съм"
+  },
+  "present": {
+   "en": "I am · he is",
+   "bg": "аз съм · той е"
+  },
+  "continuous": {
+   "en": "he is being",
+   "bg": "той сега е"
+  },
+  "past": {
+   "en": "he was",
+   "bg": "той беше"
+  },
+  "perfect": {
+   "en": "he has been",
+   "bg": "той е бил"
+  },
+  "future": {
+   "en": "he will be",
+   "bg": "той ще бъде"
+  },
+  "participle": {
+   "en": "been",
+   "bg": "бил"
+  }
+ },
+ {
+  "id": "a1:261",
+  "infinitive": {
+   "en": "have",
+   "bg": "имам"
+  },
+  "present": {
+   "en": "I have · he has",
+   "bg": "аз имам · той има"
+  },
+  "continuous": {
+   "en": "he is having",
+   "bg": "той сега има"
+  },
+  "past": {
+   "en": "he had",
+   "bg": "той имаше"
+  },
+  "perfect": {
+   "en": "he has had",
+   "bg": "той е имал"
+  },
+  "future": {
+   "en": "he will have",
+   "bg": "той ще има"
+  },
+  "participle": {
+   "en": "had",
+   "bg": "имал"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "do",
+   "bg": "правя • направя"
+  },
+  "present": {
+   "en": "I do · he does",
+   "bg": "аз правя · той прави"
+  },
+  "continuous": {
+   "en": "he is doing",
+   "bg": "той сега прави"
+  },
+  "past": {
+   "en": "he did",
+   "bg": "той направи"
+  },
+  "perfect": {
+   "en": "he has done",
+   "bg": "той е направил"
+  },
+  "future": {
+   "en": "he will do",
+   "bg": "той ще направи"
+  },
+  "participle": {
+   "en": "done",
+   "bg": "направен"
+  }
+ },
+ {
+  "id": "a1:319",
+  "infinitive": {
+   "en": "can",
+   "bg": "мога • умея"
+  },
+  "present": {
+   "en": "I can · he can",
+   "bg": "аз мога · той може"
+  },
+  "continuous": {
+   "en": "",
+   "bg": ""
+  },
+  "past": {
+   "en": "he could",
+   "bg": "той можеше"
+  },
+  "perfect": {
+   "en": "he has been able to",
+   "bg": "той е могъл"
+  },
+  "future": {
+   "en": "he will be able to",
+   "bg": "той ще може"
+  },
+  "participle": {
+   "en": "",
+   "bg": ""
+  }
+ },
+ {
+  "id": "a1:423",
+  "infinitive": {
+   "en": "must",
+   "bg": "трябва да… • длъжен съм"
+  },
+  "present": {
+   "en": "I must · he must",
+   "bg": "аз трябва да… · той трябва да…"
+  },
+  "continuous": {
+   "en": "",
+   "bg": ""
+  },
+  "past": {
+   "en": "he had to",
+   "bg": "той трябваше да…"
+  },
+  "perfect": {
+   "en": "he has had to",
+   "bg": "той е трябвало да…"
+  },
+  "future": {
+   "en": "he will have to",
+   "bg": "той ще трябва да…"
+  },
+  "participle": {
+   "en": "",
+   "bg": ""
+  }
+ },
+ {
+  "id": "a1:564",
+  "infinitive": {
+   "en": "should",
+   "bg": "би трябвало да…"
+  },
+  "present": {
+   "en": "I should · he should",
+   "bg": "аз би трябвало да… · той би трябвало да…"
+  },
+  "continuous": {
+   "en": "",
+   "bg": ""
+  },
+  "past": {
+   "en": "he should have (+ participle)",
+   "bg": "той трябваше да… (+ глагол)"
+  },
+  "perfect": {
+   "en": "",
+   "bg": ""
+  },
+  "future": {
+   "en": "",
+   "bg": ""
+  },
+  "participle": {
+   "en": "",
+   "bg": ""
+  }
+ },
+ {
+  "id": "a2:125",
+  "infinitive": {
+   "en": "arise",
+   "bg": "възниквам • възникна"
+  },
+  "present": {
+   "en": "it arises",
+   "bg": "то възниква"
+  },
+  "continuous": {
+   "en": "it is arising",
+   "bg": "то сега възниква"
+  },
+  "past": {
+   "en": "it arose",
+   "bg": "то възникна"
+  },
+  "perfect": {
+   "en": "it has arisen",
+   "bg": "то е възникнало"
+  },
+  "future": {
+   "en": "it will arise",
+   "bg": "то ще възникне"
+  },
+  "participle": {
+   "en": "arisen",
+   "bg": "възникнал"
+  }
+ },
+ {
+  "id": "b2:717",
+  "infinitive": {
+   "en": "bear",
+   "bg": "понасям • понеса"
+  },
+  "present": {
+   "en": "I bear · he bears",
+   "bg": "аз понасям · той понася"
+  },
+  "continuous": {
+   "en": "he is bearing",
+   "bg": "той сега понася"
+  },
+  "past": {
+   "en": "he bore",
+   "bg": "той понесе"
+  },
+  "perfect": {
+   "en": "he has borne",
+   "bg": "той е понесъл"
+  },
+  "future": {
+   "en": "he will bear",
+   "bg": "той ще понесе"
+  },
+  "participle": {
+   "en": "borne",
+   "bg": "понесен"
+  }
+ },
+ {
+  "id": "b1:2178",
+  "infinitive": {
+   "en": "beat",
+   "bg": "бия • набия"
+  },
+  "present": {
+   "en": "I beat · he beats",
+   "bg": "аз бия · той бие"
+  },
+  "continuous": {
+   "en": "he is beating",
+   "bg": "той сега бие"
+  },
+  "past": {
+   "en": "he beat",
+   "bg": "той наби"
+  },
+  "perfect": {
+   "en": "he has beaten",
+   "bg": "той е набил"
+  },
+  "future": {
+   "en": "he will beat",
+   "bg": "той ще набие"
+  },
+  "participle": {
+   "en": "beaten",
+   "bg": "набит"
+  }
+ },
+ {
+  "id": "a1:657",
+  "infinitive": {
+   "en": "become",
+   "bg": "ставам • стана"
+  },
+  "present": {
+   "en": "I become · he becomes",
+   "bg": "аз ставам · той става"
+  },
+  "continuous": {
+   "en": "he is becoming",
+   "bg": "той сега става"
+  },
+  "past": {
+   "en": "he became",
+   "bg": "той стана"
+  },
+  "perfect": {
+   "en": "he has become",
+   "bg": "той е станал"
+  },
+  "future": {
+   "en": "he will become",
+   "bg": "той ще стане"
+  },
+  "participle": {
+   "en": "become",
+   "bg": "станал"
+  }
+ },
+ {
+  "id": "a1:77",
+  "infinitive": {
+   "en": "begin",
+   "bg": "започвам • започна"
+  },
+  "present": {
+   "en": "I begin · he begins",
+   "bg": "аз започвам · той започва"
+  },
+  "continuous": {
+   "en": "he is beginning",
+   "bg": "той сега започва"
+  },
+  "past": {
+   "en": "he began",
+   "bg": "той започна"
+  },
+  "perfect": {
+   "en": "he has begun",
+   "bg": "той е започнал"
+  },
+  "future": {
+   "en": "he will begin",
+   "bg": "той ще започне"
+  },
+  "participle": {
+   "en": "begun",
+   "bg": "започнат"
+  }
+ },
+ {
+  "id": "b1:440",
+  "infinitive": {
+   "en": "bend",
+   "bg": "огъвам • огъна"
+  },
+  "present": {
+   "en": "I bend · he bends",
+   "bg": "аз огъвам · той огъва"
+  },
+  "continuous": {
+   "en": "he is bending",
+   "bg": "той сега огъва"
+  },
+  "past": {
+   "en": "he bent",
+   "bg": "той огъна"
+  },
+  "perfect": {
+   "en": "he has bent",
+   "bg": "той е огънал"
+  },
+  "future": {
+   "en": "he will bend",
+   "bg": "той ще огъне"
+  },
+  "participle": {
+   "en": "bent",
+   "bg": "огънат"
+  }
+ },
+ {
+  "id": "b1:3246",
+  "infinitive": {
+   "en": "bet",
+   "bg": "обзалагам се • обзаложа се"
+  },
+  "present": {
+   "en": "I bet · he bets",
+   "bg": "аз се обзалагам · той се обзалага"
+  },
+  "continuous": {
+   "en": "he is betting",
+   "bg": "той сега се обзалага"
+  },
+  "past": {
+   "en": "he bet",
+   "bg": "той се обзаложи"
+  },
+  "perfect": {
+   "en": "he has bet",
+   "bg": "той се е обзаложил"
+  },
+  "future": {
+   "en": "he will bet",
+   "bg": "той ще се обзаложи"
+  },
+  "participle": {
+   "en": "bet",
+   "bg": "обзаложил се"
+  }
+ },
+ {
+  "id": "b2:2381",
+  "infinitive": {
+   "en": "bind",
+   "bg": "връзвам • вържа"
+  },
+  "present": {
+   "en": "I bind · he binds",
+   "bg": "аз връзвам · той връзва"
+  },
+  "continuous": {
+   "en": "he is binding",
+   "bg": "той сега връзва"
+  },
+  "past": {
+   "en": "he bound",
+   "bg": "той върза"
+  },
+  "perfect": {
+   "en": "he has bound",
+   "bg": "той е вързал"
+  },
+  "future": {
+   "en": "he will bind",
+   "bg": "той ще върже"
+  },
+  "participle": {
+   "en": "bound",
+   "bg": "вързан"
+  }
+ },
+ {
+  "id": "a2:223",
+  "infinitive": {
+   "en": "bite",
+   "bg": "хапя • ухапя"
+  },
+  "present": {
+   "en": "I bite · he bites",
+   "bg": "аз хапя · той хапе"
+  },
+  "continuous": {
+   "en": "he is biting",
+   "bg": "той сега хапе"
+  },
+  "past": {
+   "en": "he bit",
+   "bg": "той ухапа"
+  },
+  "perfect": {
+   "en": "he has bitten",
+   "bg": "той е ухапал"
+  },
+  "future": {
+   "en": "he will bite",
+   "bg": "той ще ухапе"
+  },
+  "participle": {
+   "en": "bitten",
+   "bg": "ухапан"
+  }
+ },
+ {
+  "id": "a2:271",
+  "infinitive": {
+   "en": "bleed",
+   "bg": "кървя"
+  },
+  "present": {
+   "en": "I bleed · he bleeds",
+   "bg": "аз кървя · той кърви"
+  },
+  "continuous": {
+   "en": "he is bleeding",
+   "bg": "той сега кърви"
+  },
+  "past": {
+   "en": "he bled",
+   "bg": "той кървеше"
+  },
+  "perfect": {
+   "en": "he has bled",
+   "bg": "той е кървял"
+  },
+  "future": {
+   "en": "he will bleed",
+   "bg": "той ще кърви"
+  },
+  "participle": {
+   "en": "bled",
+   "bg": "кървял"
+  }
+ },
+ {
+  "id": "a2:259",
+  "infinitive": {
+   "en": "blow",
+   "bg": "духам"
+  },
+  "present": {
+   "en": "I blow · he blows",
+   "bg": "аз духам · той духа"
+  },
+  "continuous": {
+   "en": "he is blowing",
+   "bg": "той сега духа"
+  },
+  "past": {
+   "en": "he blew",
+   "bg": "той духаше"
+  },
+  "perfect": {
+   "en": "he has blown",
+   "bg": "той е духал"
+  },
+  "future": {
+   "en": "he will blow",
+   "bg": "той ще духа"
+  },
+  "participle": {
+   "en": "blown",
+   "bg": "духан"
+  }
+ },
+ {
+  "id": "a2:763",
+  "infinitive": {
+   "en": "break",
+   "bg": "счупвам • счупя"
+  },
+  "present": {
+   "en": "I break · he breaks",
+   "bg": "аз счупвам · той счупва"
+  },
+  "continuous": {
+   "en": "he is breaking",
+   "bg": "той сега счупва"
+  },
+  "past": {
+   "en": "he broke",
+   "bg": "той счупи"
+  },
+  "perfect": {
+   "en": "he has broken",
+   "bg": "той е счупил"
+  },
+  "future": {
+   "en": "he will break",
+   "bg": "той ще счупи"
+  },
+  "participle": {
+   "en": "broken",
+   "bg": "счупен"
+  }
+ },
+ {
+  "id": "b2:1921",
+  "infinitive": {
+   "en": "breed",
+   "bg": "развъждам • развъдя"
+  },
+  "present": {
+   "en": "I breed · he breeds",
+   "bg": "аз развъждам · той развъжда"
+  },
+  "continuous": {
+   "en": "he is breeding",
+   "bg": "той сега развъжда"
+  },
+  "past": {
+   "en": "he bred",
+   "bg": "той развъди"
+  },
+  "perfect": {
+   "en": "he has bred",
+   "bg": "той е развъдил"
+  },
+  "future": {
+   "en": "he will breed",
+   "bg": "той ще развъди"
+  },
+  "participle": {
+   "en": "bred",
+   "bg": "развъден"
+  }
+ },
+ {
+  "id": "a1:111",
+  "infinitive": {
+   "en": "bring",
+   "bg": "донасям • донеса"
+  },
+  "present": {
+   "en": "I bring · he brings",
+   "bg": "аз донасям · той донася"
+  },
+  "continuous": {
+   "en": "he is bringing",
+   "bg": "той сега донася"
+  },
+  "past": {
+   "en": "he brought",
+   "bg": "той донесе"
+  },
+  "perfect": {
+   "en": "he has brought",
+   "bg": "той е донесъл"
+  },
+  "future": {
+   "en": "he will bring",
+   "bg": "той ще донесе"
+  },
+  "participle": {
+   "en": "brought",
+   "bg": "донесен"
+  }
+ },
+ {
+  "id": "a2:206",
+  "infinitive": {
+   "en": "build",
+   "bg": "строя • построя"
+  },
+  "present": {
+   "en": "I build · he builds",
+   "bg": "аз строя · той строи"
+  },
+  "continuous": {
+   "en": "he is building",
+   "bg": "той сега строи"
+  },
+  "past": {
+   "en": "he built",
+   "bg": "той построи"
+  },
+  "perfect": {
+   "en": "he has built",
+   "bg": "той е построил"
+  },
+  "future": {
+   "en": "he will build",
+   "bg": "той ще построи"
+  },
+  "participle": {
+   "en": "built",
+   "bg": "построен"
+  }
+ },
+ {
+  "id": "a2:289",
+  "infinitive": {
+   "en": "burn",
+   "bg": "горя"
+  },
+  "present": {
+   "en": "I burn · he burns",
+   "bg": "аз горя · той гори"
+  },
+  "continuous": {
+   "en": "he is burning",
+   "bg": "той сега гори"
+  },
+  "past": {
+   "en": "he burnt / burned",
+   "bg": "той гореше"
+  },
+  "perfect": {
+   "en": "he has burnt / burned",
+   "bg": "той е горял"
+  },
+  "future": {
+   "en": "he will burn",
+   "bg": "той ще гори"
+  },
+  "participle": {
+   "en": "burnt / burned",
+   "bg": "горял"
+  }
+ },
+ {
+  "id": "b1:2122",
+  "infinitive": {
+   "en": "burst",
+   "bg": "спуквам се • спукам се"
+  },
+  "present": {
+   "en": "it bursts",
+   "bg": "то се спуква"
+  },
+  "continuous": {
+   "en": "it is bursting",
+   "bg": "то сега се спуква"
+  },
+  "past": {
+   "en": "it burst",
+   "bg": "то се спука"
+  },
+  "perfect": {
+   "en": "it has burst",
+   "bg": "то се е спукало"
+  },
+  "future": {
+   "en": "it will burst",
+   "bg": "то ще се спука"
+  },
+  "participle": {
+   "en": "burst",
+   "bg": "спукал се"
+  }
+ },
+ {
+  "id": "a1:307",
+  "infinitive": {
+   "en": "buy",
+   "bg": "купувам • купя"
+  },
+  "present": {
+   "en": "I buy · he buys",
+   "bg": "аз купувам · той купува"
+  },
+  "continuous": {
+   "en": "he is buying",
+   "bg": "той сега купува"
+  },
+  "past": {
+   "en": "he bought",
+   "bg": "той купи"
+  },
+  "perfect": {
+   "en": "he has bought",
+   "bg": "той е купил"
+  },
+  "future": {
+   "en": "he will buy",
+   "bg": "той ще купи"
+  },
+  "participle": {
+   "en": "bought",
+   "bg": "купен"
+  }
+ },
+ {
+  "id": "a2:460",
+  "infinitive": {
+   "en": "catch",
+   "bg": "хващам • хвана"
+  },
+  "present": {
+   "en": "I catch · he catches",
+   "bg": "аз хващам · той хваща"
+  },
+  "continuous": {
+   "en": "he is catching",
+   "bg": "той сега хваща"
+  },
+  "past": {
+   "en": "he caught",
+   "bg": "той хвана"
+  },
+  "perfect": {
+   "en": "he has caught",
+   "bg": "той е хванал"
+  },
+  "future": {
+   "en": "he will catch",
+   "bg": "той ще хване"
+  },
+  "participle": {
+   "en": "caught",
+   "bg": "хванат"
+  }
+ },
+ {
+  "id": "a2:1549",
+  "infinitive": {
+   "en": "choose",
+   "bg": "избирам • избера"
+  },
+  "present": {
+   "en": "I choose · he chooses",
+   "bg": "аз избирам · той избира"
+  },
+  "continuous": {
+   "en": "he is choosing",
+   "bg": "той сега избира"
+  },
+  "past": {
+   "en": "he chose",
+   "bg": "той избра"
+  },
+  "perfect": {
+   "en": "he has chosen",
+   "bg": "той е избрал"
+  },
+  "future": {
+   "en": "he will choose",
+   "bg": "той ще избере"
+  },
+  "participle": {
+   "en": "chosen",
+   "bg": "избран"
+  }
+ },
+ {
+  "id": "b2:2697",
+  "infinitive": {
+   "en": "cling",
+   "bg": "вкопчвам се • вкопча се"
+  },
+  "present": {
+   "en": "I cling · he clings",
+   "bg": "аз се вкопчвам · той се вкопчва"
+  },
+  "continuous": {
+   "en": "he is clinging",
+   "bg": "той сега се вкопчва"
+  },
+  "past": {
+   "en": "he clung",
+   "bg": "той се вкопчи"
+  },
+  "perfect": {
+   "en": "he has clung",
+   "bg": "той се е вкопчил"
+  },
+  "future": {
+   "en": "he will cling",
+   "bg": "той ще се вкопчи"
+  },
+  "participle": {
+   "en": "clung",
+   "bg": "вкопчил се"
+  }
+ },
+ {
+  "id": "a1:318",
+  "infinitive": {
+   "en": "come",
+   "bg": "идвам • дойда"
+  },
+  "present": {
+   "en": "I come · he comes",
+   "bg": "аз идвам · той идва"
+  },
+  "continuous": {
+   "en": "he is coming",
+   "bg": "той сега идва"
+  },
+  "past": {
+   "en": "he came",
+   "bg": "той дойде"
+  },
+  "perfect": {
+   "en": "he has come",
+   "bg": "той е дошъл"
+  },
+  "future": {
+   "en": "he will come",
+   "bg": "той ще дойде"
+  },
+  "participle": {
+   "en": "come",
+   "bg": "дошъл"
+  }
+ },
+ {
+  "id": "a1:320",
+  "infinitive": {
+   "en": "cost",
+   "bg": "струвам"
+  },
+  "present": {
+   "en": "it costs",
+   "bg": "то струва"
+  },
+  "continuous": {
+   "en": "",
+   "bg": ""
+  },
+  "past": {
+   "en": "it cost",
+   "bg": "то струваше"
+  },
+  "perfect": {
+   "en": "it has cost",
+   "bg": "то е струвало"
+  },
+  "future": {
+   "en": "it will cost",
+   "bg": "то ще струва"
+  },
+  "participle": {
+   "en": "cost",
+   "bg": "струвал"
+  }
+ },
+ {
+  "id": "a2:1241",
+  "infinitive": {
+   "en": "cut",
+   "bg": "режа • отрежа"
+  },
+  "present": {
+   "en": "I cut · he cuts",
+   "bg": "аз режа · той реже"
+  },
+  "continuous": {
+   "en": "he is cutting",
+   "bg": "той сега реже"
+  },
+  "past": {
+   "en": "he cut",
+   "bg": "той отряза"
+  },
+  "perfect": {
+   "en": "he has cut",
+   "bg": "той е отрязал"
+  },
+  "future": {
+   "en": "he will cut",
+   "bg": "той ще отреже"
+  },
+  "participle": {
+   "en": "cut",
+   "bg": "отрязан"
+  }
+ },
+ {
+  "id": "a2:600",
+  "infinitive": {
+   "en": "dig",
+   "bg": "копая • изкопая"
+  },
+  "present": {
+   "en": "I dig · he digs",
+   "bg": "аз копая · той копае"
+  },
+  "continuous": {
+   "en": "he is digging",
+   "bg": "той сега копае"
+  },
+  "past": {
+   "en": "he dug",
+   "bg": "той изкопа"
+  },
+  "perfect": {
+   "en": "he has dug",
+   "bg": "той е изкопал"
+  },
+  "future": {
+   "en": "he will dig",
+   "bg": "той ще изкопае"
+  },
+  "participle": {
+   "en": "dug",
+   "bg": "изкопан"
+  }
+ },
+ {
+  "id": "b1:2857",
+  "infinitive": {
+   "en": "dive",
+   "bg": "гмуркам се • гмурна се"
+  },
+  "present": {
+   "en": "I dive · he dives",
+   "bg": "аз се гмуркам · той се гмурка"
+  },
+  "continuous": {
+   "en": "he is diving",
+   "bg": "той сега се гмурка"
+  },
+  "past": {
+   "en": "he dived",
+   "bg": "той се гмурна"
+  },
+  "perfect": {
+   "en": "he has dived",
+   "bg": "той се е гмурнал"
+  },
+  "future": {
+   "en": "he will dive",
+   "bg": "той ще се гмурне"
+  },
+  "participle": {
+   "en": "dived",
+   "bg": "гмурнал се"
+  }
+ },
+ {
+  "id": "a2:1595",
+  "infinitive": {
+   "en": "draw",
+   "bg": "рисувам • нарисувам"
+  },
+  "present": {
+   "en": "I draw · he draws",
+   "bg": "аз рисувам · той рисува"
+  },
+  "continuous": {
+   "en": "he is drawing",
+   "bg": "той сега рисува"
+  },
+  "past": {
+   "en": "he drew",
+   "bg": "той нарисува"
+  },
+  "perfect": {
+   "en": "he has drawn",
+   "bg": "той е нарисувал"
+  },
+  "future": {
+   "en": "he will draw",
+   "bg": "той ще нарисува"
+  },
+  "participle": {
+   "en": "drawn",
+   "bg": "нарисуван"
+  }
+ },
+ {
+  "id": "a2:1465",
+  "infinitive": {
+   "en": "dream",
+   "bg": "сънувам • мечтая"
+  },
+  "present": {
+   "en": "I dream · he dreams",
+   "bg": "аз сънувам · той сънува"
+  },
+  "continuous": {
+   "en": "he is dreaming",
+   "bg": "той сега сънува"
+  },
+  "past": {
+   "en": "he dreamt / dreamed",
+   "bg": "той сънуваше"
+  },
+  "perfect": {
+   "en": "he has dreamt / dreamed",
+   "bg": "той е сънувал"
+  },
+  "future": {
+   "en": "he will dream",
+   "bg": "той ще сънува"
+  },
+  "participle": {
+   "en": "dreamt / dreamed",
+   "bg": "сънуван"
+  }
+ },
+ {
+  "id": "a1:604",
+  "infinitive": {
+   "en": "drink",
+   "bg": "пия • изпия"
+  },
+  "present": {
+   "en": "I drink · he drinks",
+   "bg": "аз пия · той пие"
+  },
+  "continuous": {
+   "en": "he is drinking",
+   "bg": "той сега пие"
+  },
+  "past": {
+   "en": "he drank",
+   "bg": "той изпи"
+  },
+  "perfect": {
+   "en": "he has drunk",
+   "bg": "той е изпил"
+  },
+  "future": {
+   "en": "he will drink",
+   "bg": "той ще изпие"
+  },
+  "participle": {
+   "en": "drunk",
+   "bg": "изпит"
+  }
+ },
+ {
+  "id": "a1:172",
+  "infinitive": {
+   "en": "drive",
+   "bg": "карам • пътувам"
+  },
+  "present": {
+   "en": "I drive · he drives",
+   "bg": "аз карам · той кара"
+  },
+  "continuous": {
+   "en": "he is driving",
+   "bg": "той сега кара"
+  },
+  "past": {
+   "en": "he drove",
+   "bg": "той караше"
+  },
+  "perfect": {
+   "en": "he has driven",
+   "bg": "той е карал"
+  },
+  "future": {
+   "en": "he will drive",
+   "bg": "той ще кара"
+  },
+  "participle": {
+   "en": "driven",
+   "bg": "каран"
+  }
+ },
+ {
+  "id": "a1:690",
+  "infinitive": {
+   "en": "eat",
+   "bg": "ям • изям"
+  },
+  "present": {
+   "en": "I eat · he eats",
+   "bg": "аз ям · той яде"
+  },
+  "continuous": {
+   "en": "he is eating",
+   "bg": "той сега яде"
+  },
+  "past": {
+   "en": "he ate",
+   "bg": "той изяде"
+  },
+  "perfect": {
+   "en": "he has eaten",
+   "bg": "той е изял"
+  },
+  "future": {
+   "en": "he will eat",
+   "bg": "той ще изяде"
+  },
+  "participle": {
+   "en": "eaten",
+   "bg": "изяден"
+  }
+ },
+ {
+  "id": "a2:456",
+  "infinitive": {
+   "en": "fall",
+   "bg": "падам • падна"
+  },
+  "present": {
+   "en": "I fall · he falls",
+   "bg": "аз падам · той пада"
+  },
+  "continuous": {
+   "en": "he is falling",
+   "bg": "той сега пада"
+  },
+  "past": {
+   "en": "he fell",
+   "bg": "той падна"
+  },
+  "perfect": {
+   "en": "he has fallen",
+   "bg": "той е паднал"
+  },
+  "future": {
+   "en": "he will fall",
+   "bg": "той ще падне"
+  },
+  "participle": {
+   "en": "fallen",
+   "bg": "паднал"
+  }
+ },
+ {
+  "id": "a2:549",
+  "infinitive": {
+   "en": "feed",
+   "bg": "храня • нахраня"
+  },
+  "present": {
+   "en": "I feed · he feeds",
+   "bg": "аз храня · той храни"
+  },
+  "continuous": {
+   "en": "he is feeding",
+   "bg": "той сега храни"
+  },
+  "past": {
+   "en": "he fed",
+   "bg": "той нахрани"
+  },
+  "perfect": {
+   "en": "he has fed",
+   "bg": "той е нахранил"
+  },
+  "future": {
+   "en": "he will feed",
+   "bg": "той ще нахрани"
+  },
+  "participle": {
+   "en": "fed",
+   "bg": "нахранен"
+  }
+ },
+ {
+  "id": "a2:538",
+  "infinitive": {
+   "en": "feel",
+   "bg": "чувствам • почувствам"
+  },
+  "present": {
+   "en": "I feel · he feels",
+   "bg": "аз чувствам · той чувства"
+  },
+  "continuous": {
+   "en": "he is feeling",
+   "bg": "той сега чувства"
+  },
+  "past": {
+   "en": "he felt",
+   "bg": "той почувства"
+  },
+  "perfect": {
+   "en": "he has felt",
+   "bg": "той е почувствал"
+  },
+  "future": {
+   "en": "he will feel",
+   "bg": "той ще почувства"
+  },
+  "participle": {
+   "en": "felt",
+   "bg": "почувстван"
+  }
+ },
+ {
+  "id": "b1:1460",
+  "infinitive": {
+   "en": "fight",
+   "bg": "боря се"
+  },
+  "present": {
+   "en": "I fight · he fights",
+   "bg": "аз се боря · той се бори"
+  },
+  "continuous": {
+   "en": "he is fighting",
+   "bg": "той сега се бори"
+  },
+  "past": {
+   "en": "he fought",
+   "bg": "той се бореше"
+  },
+  "perfect": {
+   "en": "he has fought",
+   "bg": "той се е борил"
+  },
+  "future": {
+   "en": "he will fight",
+   "bg": "той ще се бори"
+  },
+  "participle": {
+   "en": "fought",
+   "bg": "борил се"
+  }
+ },
+ {
+  "id": "a1:187",
+  "infinitive": {
+   "en": "find",
+   "bg": "намирам • намеря"
+  },
+  "present": {
+   "en": "I find · he finds",
+   "bg": "аз намирам · той намира"
+  },
+  "continuous": {
+   "en": "he is finding",
+   "bg": "той сега намира"
+  },
+  "past": {
+   "en": "he found",
+   "bg": "той намери"
+  },
+  "perfect": {
+   "en": "he has found",
+   "bg": "той е намерил"
+  },
+  "future": {
+   "en": "he will find",
+   "bg": "той ще намери"
+  },
+  "participle": {
+   "en": "found",
+   "bg": "намерен"
+  }
+ },
+ {
+  "id": "a1:471",
+  "infinitive": {
+   "en": "fit",
+   "bg": "ставам (по мярка) • подхождам"
+  },
+  "present": {
+   "en": "it fits",
+   "bg": "то става"
+  },
+  "continuous": {
+   "en": "",
+   "bg": ""
+  },
+  "past": {
+   "en": "it fitted",
+   "bg": "то ставаше"
+  },
+  "perfect": {
+   "en": "it has fitted",
+   "bg": "то е ставало"
+  },
+  "future": {
+   "en": "it will fit",
+   "bg": "то ще става"
+  },
+  "participle": {
+   "en": "fitted",
+   "bg": "ставал"
+  }
+ },
+ {
+  "id": "b1:910",
+  "infinitive": {
+   "en": "flee",
+   "bg": "бягам • избягам"
+  },
+  "present": {
+   "en": "I flee · he flees",
+   "bg": "аз бягам · той бяга"
+  },
+  "continuous": {
+   "en": "he is fleeing",
+   "bg": "той сега бяга"
+  },
+  "past": {
+   "en": "he fled",
+   "bg": "той избяга"
+  },
+  "perfect": {
+   "en": "he has fled",
+   "bg": "той е избягал"
+  },
+  "future": {
+   "en": "he will flee",
+   "bg": "той ще избяга"
+  },
+  "participle": {
+   "en": "fled",
+   "bg": "избягал"
+  }
+ },
+ {
+  "id": "a1:192",
+  "infinitive": {
+   "en": "fly",
+   "bg": "летя"
+  },
+  "present": {
+   "en": "I fly · he flies",
+   "bg": "аз летя · той лети"
+  },
+  "continuous": {
+   "en": "he is flying",
+   "bg": "той сега лети"
+  },
+  "past": {
+   "en": "he flew",
+   "bg": "той летеше"
+  },
+  "perfect": {
+   "en": "he has flown",
+   "bg": "той е летял"
+  },
+  "future": {
+   "en": "he will fly",
+   "bg": "той ще лети"
+  },
+  "participle": {
+   "en": "flown",
+   "bg": "летял"
+  }
+ },
+ {
+  "id": "a2:1508",
+  "infinitive": {
+   "en": "forbid",
+   "bg": "забранявам • забраня"
+  },
+  "present": {
+   "en": "I forbid · he forbids",
+   "bg": "аз забранявам · той забранява"
+  },
+  "continuous": {
+   "en": "he is forbidding",
+   "bg": "той сега забранява"
+  },
+  "past": {
+   "en": "he forbade",
+   "bg": "той забрани"
+  },
+  "perfect": {
+   "en": "he has forbidden",
+   "bg": "той е забранил"
+  },
+  "future": {
+   "en": "he will forbid",
+   "bg": "той ще забрани"
+  },
+  "participle": {
+   "en": "forbidden",
+   "bg": "забранен"
+  }
+ },
+ {
+  "id": "b2:1985",
+  "infinitive": {
+   "en": "foresee",
+   "bg": "предвиждам • предвидя"
+  },
+  "present": {
+   "en": "I foresee · he foresees",
+   "bg": "аз предвиждам · той предвижда"
+  },
+  "continuous": {
+   "en": "he is foreseeing",
+   "bg": "той сега предвижда"
+  },
+  "past": {
+   "en": "he foresaw",
+   "bg": "той предвиди"
+  },
+  "perfect": {
+   "en": "he has foreseen",
+   "bg": "той е предвидил"
+  },
+  "future": {
+   "en": "he will foresee",
+   "bg": "той ще предвиди"
+  },
+  "participle": {
+   "en": "foreseen",
+   "bg": "предвиден"
+  }
+ },
+ {
+  "id": "a2:1513",
+  "infinitive": {
+   "en": "forget",
+   "bg": "забравям • забравя"
+  },
+  "present": {
+   "en": "I forget · he forgets",
+   "bg": "аз забравям · той забравя"
+  },
+  "continuous": {
+   "en": "he is forgetting",
+   "bg": "той сега забравя"
+  },
+  "past": {
+   "en": "he forgot",
+   "bg": "той забрави"
+  },
+  "perfect": {
+   "en": "he has forgotten",
+   "bg": "той е забравил"
+  },
+  "future": {
+   "en": "he will forget",
+   "bg": "той ще забрави"
+  },
+  "participle": {
+   "en": "forgotten",
+   "bg": "забравен"
+  }
+ },
+ {
+  "id": "b1:3130",
+  "infinitive": {
+   "en": "forgive",
+   "bg": "прощавам • простя"
+  },
+  "present": {
+   "en": "I forgive · he forgives",
+   "bg": "аз прощавам · той прощава"
+  },
+  "continuous": {
+   "en": "he is forgiving",
+   "bg": "той сега прощава"
+  },
+  "past": {
+   "en": "he forgave",
+   "bg": "той прости"
+  },
+  "perfect": {
+   "en": "he has forgiven",
+   "bg": "той е простил"
+  },
+  "future": {
+   "en": "he will forgive",
+   "bg": "той ще прости"
+  },
+  "participle": {
+   "en": "forgiven",
+   "bg": "простен"
+  }
+ },
+ {
+  "id": "a2:527",
+  "infinitive": {
+   "en": "freeze",
+   "bg": "мръзна • замръзна"
+  },
+  "present": {
+   "en": "I freeze · he freezes",
+   "bg": "аз мръзна · той мръзне"
+  },
+  "continuous": {
+   "en": "he is freezing",
+   "bg": "той сега мръзне"
+  },
+  "past": {
+   "en": "he froze",
+   "bg": "той замръзна"
+  },
+  "perfect": {
+   "en": "he has frozen",
+   "bg": "той е замръзнал"
+  },
+  "future": {
+   "en": "he will freeze",
+   "bg": "той ще замръзне"
+  },
+  "participle": {
+   "en": "frozen",
+   "bg": "замръзнал"
+  }
+ },
+ {
+  "id": "a1:82",
+  "infinitive": {
+   "en": "get",
+   "bg": "получавам • получа"
+  },
+  "present": {
+   "en": "I get · he gets",
+   "bg": "аз получавам · той получава"
+  },
+  "continuous": {
+   "en": "he is getting",
+   "bg": "той сега получава"
+  },
+  "past": {
+   "en": "he got",
+   "bg": "той получи"
+  },
+  "perfect": {
+   "en": "he has got",
+   "bg": "той е получил"
+  },
+  "future": {
+   "en": "he will get",
+   "bg": "той ще получи"
+  },
+  "participle": {
+   "en": "got",
+   "bg": "получен"
+  }
+ },
+ {
+  "id": "a1:223",
+  "infinitive": {
+   "en": "give",
+   "bg": "давам • дам"
+  },
+  "present": {
+   "en": "I give · he gives",
+   "bg": "аз давам · той дава"
+  },
+  "continuous": {
+   "en": "he is giving",
+   "bg": "той сега дава"
+  },
+  "past": {
+   "en": "he gave",
+   "bg": "той даде"
+  },
+  "perfect": {
+   "en": "he has given",
+   "bg": "той е дал"
+  },
+  "future": {
+   "en": "he will give",
+   "bg": "той ще даде"
+  },
+  "participle": {
+   "en": "given",
+   "bg": "даден"
+  }
+ },
+ {
+  "id": "a1:227",
+  "infinitive": {
+   "en": "go",
+   "bg": "отивам • отида"
+  },
+  "present": {
+   "en": "I go · he goes",
+   "bg": "аз отивам · той отива"
+  },
+  "continuous": {
+   "en": "he is going",
+   "bg": "той сега отива"
+  },
+  "past": {
+   "en": "he went",
+   "bg": "той отиде"
+  },
+  "perfect": {
+   "en": "he has gone",
+   "bg": "той е отишъл"
+  },
+  "future": {
+   "en": "he will go",
+   "bg": "той ще отиде"
+  },
+  "participle": {
+   "en": "gone",
+   "bg": "отишъл"
+  }
+ },
+ {
+  "id": "b1:1817",
+  "infinitive": {
+   "en": "grind",
+   "bg": "меля • смеля"
+  },
+  "present": {
+   "en": "I grind · he grinds",
+   "bg": "аз меля · той мели"
+  },
+  "continuous": {
+   "en": "he is grinding",
+   "bg": "той сега мели"
+  },
+  "past": {
+   "en": "he ground",
+   "bg": "той смля"
+  },
+  "perfect": {
+   "en": "he has ground",
+   "bg": "той е смлял"
+  },
+  "future": {
+   "en": "he will grind",
+   "bg": "той ще смели"
+  },
+  "participle": {
+   "en": "ground",
+   "bg": "смлян"
+  }
+ },
+ {
+  "id": "a2:1547",
+  "infinitive": {
+   "en": "grow",
+   "bg": "раста • порасна"
+  },
+  "present": {
+   "en": "I grow · he grows",
+   "bg": "аз раста · той расте"
+  },
+  "continuous": {
+   "en": "he is growing",
+   "bg": "той сега расте"
+  },
+  "past": {
+   "en": "he grew",
+   "bg": "той порасна"
+  },
+  "perfect": {
+   "en": "he has grown",
+   "bg": "той е пораснал"
+  },
+  "future": {
+   "en": "he will grow",
+   "bg": "той ще порасне"
+  },
+  "participle": {
+   "en": "grown",
+   "bg": "пораснал"
+  }
+ },
+ {
+  "id": "a2:631",
+  "infinitive": {
+   "en": "hang",
+   "bg": "вися • закачвам"
+  },
+  "present": {
+   "en": "I hang · he hangs",
+   "bg": "аз вися · той виси"
+  },
+  "continuous": {
+   "en": "he is hanging",
+   "bg": "той сега виси"
+  },
+  "past": {
+   "en": "he hung",
+   "bg": "той висеше"
+  },
+  "perfect": {
+   "en": "he has hung",
+   "bg": "той е висял"
+  },
+  "future": {
+   "en": "he will hang",
+   "bg": "той ще виси"
+  },
+  "participle": {
+   "en": "hung",
+   "bg": "висял"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "hear",
+   "bg": "чувам • чуя"
+  },
+  "present": {
+   "en": "I hear · he hears",
+   "bg": "аз чувам · той чува"
+  },
+  "continuous": {
+   "en": "",
+   "bg": ""
+  },
+  "past": {
+   "en": "he heard",
+   "bg": "той чу"
+  },
+  "perfect": {
+   "en": "he has heard",
+   "bg": "той е чул"
+  },
+  "future": {
+   "en": "he will hear",
+   "bg": "той ще чуе"
+  },
+  "participle": {
+   "en": "heard",
+   "bg": "чут"
+  }
+ },
+ {
+  "id": "a2:1525",
+  "infinitive": {
+   "en": "hide",
+   "bg": "крия • скрия"
+  },
+  "present": {
+   "en": "I hide · he hides",
+   "bg": "аз крия · той крие"
+  },
+  "continuous": {
+   "en": "he is hiding",
+   "bg": "той сега крие"
+  },
+  "past": {
+   "en": "he hid",
+   "bg": "той скри"
+  },
+  "perfect": {
+   "en": "he has hidden",
+   "bg": "той е скрил"
+  },
+  "future": {
+   "en": "he will hide",
+   "bg": "той ще скрие"
+  },
+  "participle": {
+   "en": "hidden",
+   "bg": "скрит"
+  }
+ },
+ {
+  "id": "a2:1225",
+  "infinitive": {
+   "en": "hit",
+   "bg": "удрям • ударя"
+  },
+  "present": {
+   "en": "I hit · he hits",
+   "bg": "аз удрям · той удря"
+  },
+  "continuous": {
+   "en": "he is hitting",
+   "bg": "той сега удря"
+  },
+  "past": {
+   "en": "he hit",
+   "bg": "той удари"
+  },
+  "perfect": {
+   "en": "he has hit",
+   "bg": "той е ударил"
+  },
+  "future": {
+   "en": "he will hit",
+   "bg": "той ще удари"
+  },
+  "participle": {
+   "en": "hit",
+   "bg": "ударен"
+  }
+ },
+ {
+  "id": "a1:265",
+  "infinitive": {
+   "en": "hold",
+   "bg": "държа"
+  },
+  "present": {
+   "en": "I hold · he holds",
+   "bg": "аз държа · той държи"
+  },
+  "continuous": {
+   "en": "he is holding",
+   "bg": "той сега държи"
+  },
+  "past": {
+   "en": "he held",
+   "bg": "той държеше"
+  },
+  "perfect": {
+   "en": "he has held",
+   "bg": "той е държал"
+  },
+  "future": {
+   "en": "he will hold",
+   "bg": "той ще държи"
+  },
+  "participle": {
+   "en": "held",
+   "bg": "държан"
+  }
+ },
+ {
+  "id": "a2:1569",
+  "infinitive": {
+   "en": "hurt",
+   "bg": "наранявам • нараня"
+  },
+  "present": {
+   "en": "I hurt · he hurts",
+   "bg": "аз наранявам · той наранява"
+  },
+  "continuous": {
+   "en": "he is hurting",
+   "bg": "той сега наранява"
+  },
+  "past": {
+   "en": "he hurt",
+   "bg": "той нарани"
+  },
+  "perfect": {
+   "en": "he has hurt",
+   "bg": "той е наранил"
+  },
+  "future": {
+   "en": "he will hurt",
+   "bg": "той ще нарани"
+  },
+  "participle": {
+   "en": "hurt",
+   "bg": "наранен"
+  }
+ },
+ {
+  "id": "a2:221",
+  "infinitive": {
+   "en": "keep",
+   "bg": "задържам • задържа"
+  },
+  "present": {
+   "en": "I keep · he keeps",
+   "bg": "аз задържам · той задържа"
+  },
+  "continuous": {
+   "en": "he is keeping",
+   "bg": "той сега задържа"
+  },
+  "past": {
+   "en": "he kept",
+   "bg": "той задържа"
+  },
+  "perfect": {
+   "en": "he has kept",
+   "bg": "той е задържал"
+  },
+  "future": {
+   "en": "he will keep",
+   "bg": "той ще задържи"
+  },
+  "participle": {
+   "en": "kept",
+   "bg": "задържан"
+  }
+ },
+ {
+  "id": "a2:822",
+  "infinitive": {
+   "en": "kneel",
+   "bg": "стоя на колене • коленича"
+  },
+  "present": {
+   "en": "I kneel · he kneels",
+   "bg": "аз стоя на колене · той стои на колене"
+  },
+  "continuous": {
+   "en": "he is kneeling",
+   "bg": "той сега стои на колене"
+  },
+  "past": {
+   "en": "he knelt",
+   "bg": "той стоеше на колене"
+  },
+  "perfect": {
+   "en": "he has knelt",
+   "bg": "той е стоял на колене"
+  },
+  "future": {
+   "en": "he will kneel",
+   "bg": "той ще стои на колене"
+  },
+  "participle": {
+   "en": "knelt",
+   "bg": "стоял на колене"
+  }
+ },
+ {
+  "id": "a1:311",
+  "infinitive": {
+   "en": "know",
+   "bg": "знам • познавам"
+  },
+  "present": {
+   "en": "I know · he knows",
+   "bg": "аз знам · той знае"
+  },
+  "continuous": {
+   "en": "",
+   "bg": ""
+  },
+  "past": {
+   "en": "he knew",
+   "bg": "той знаеше"
+  },
+  "perfect": {
+   "en": "he has known",
+   "bg": "той е знаел"
+  },
+  "future": {
+   "en": "he will know",
+   "bg": "той ще знае"
+  },
+  "participle": {
+   "en": "known",
+   "bg": "знаен"
+  }
+ },
+ {
+  "id": "a2:889",
+  "infinitive": {
+   "en": "lay",
+   "bg": "слагам • сложа"
+  },
+  "present": {
+   "en": "I lay · he lays",
+   "bg": "аз слагам · той слага"
+  },
+  "continuous": {
+   "en": "he is laying",
+   "bg": "той сега слага"
+  },
+  "past": {
+   "en": "he laid",
+   "bg": "той сложи"
+  },
+  "perfect": {
+   "en": "he has laid",
+   "bg": "той е сложил"
+  },
+  "future": {
+   "en": "he will lay",
+   "bg": "той ще сложи"
+  },
+  "participle": {
+   "en": "laid",
+   "bg": "сложен"
+  }
+ },
+ {
+  "id": "a2:539",
+  "infinitive": {
+   "en": "lead",
+   "bg": "водя • ръководя"
+  },
+  "present": {
+   "en": "I lead · he leads",
+   "bg": "аз водя · той води"
+  },
+  "continuous": {
+   "en": "he is leading",
+   "bg": "той сега води"
+  },
+  "past": {
+   "en": "he led",
+   "bg": "той водеше"
+  },
+  "perfect": {
+   "en": "he has led",
+   "bg": "той е водил"
+  },
+  "future": {
+   "en": "he will lead",
+   "bg": "той ще води"
+  },
+  "participle": {
+   "en": "led",
+   "bg": "воден"
+  }
+ },
+ {
+  "id": "b1:120",
+  "infinitive": {
+   "en": "lean",
+   "bg": "облягам се • облегна се"
+  },
+  "present": {
+   "en": "I lean · he leans",
+   "bg": "аз се облягам · той се обляга"
+  },
+  "continuous": {
+   "en": "he is leaning",
+   "bg": "той сега се обляга"
+  },
+  "past": {
+   "en": "he leaned / leant",
+   "bg": "той се облегна"
+  },
+  "perfect": {
+   "en": "he has leaned / leant",
+   "bg": "той се е облегнал"
+  },
+  "future": {
+   "en": "he will lean",
+   "bg": "той ще се облегне"
+  },
+  "participle": {
+   "en": "leaned / leant",
+   "bg": "облегнал се"
+  }
+ },
+ {
+  "id": "a1:4",
+  "infinitive": {
+   "en": "learn",
+   "bg": "уча • науча"
+  },
+  "present": {
+   "en": "I learn · he learns",
+   "bg": "аз уча · той учи"
+  },
+  "continuous": {
+   "en": "he is learning",
+   "bg": "той сега учи"
+  },
+  "past": {
+   "en": "he learnt / learned",
+   "bg": "той научи"
+  },
+  "perfect": {
+   "en": "he has learnt / learned",
+   "bg": "той е научил"
+  },
+  "future": {
+   "en": "he will learn",
+   "bg": "той ще научи"
+  },
+  "participle": {
+   "en": "learnt / learned",
+   "bg": "научен"
+  }
+ },
+ {
+  "id": "a2:2",
+  "infinitive": {
+   "en": "leave",
+   "bg": "тръгвам • тръгна"
+  },
+  "present": {
+   "en": "I leave · he leaves",
+   "bg": "аз тръгвам · той тръгва"
+  },
+  "continuous": {
+   "en": "he is leaving",
+   "bg": "той сега тръгва"
+  },
+  "past": {
+   "en": "he left",
+   "bg": "той тръгна"
+  },
+  "perfect": {
+   "en": "he has left",
+   "bg": "той е тръгнал"
+  },
+  "future": {
+   "en": "he will leave",
+   "bg": "той ще тръгне"
+  },
+  "participle": {
+   "en": "left",
+   "bg": "тръгнал"
+  }
+ },
+ {
+  "id": "a2:877",
+  "infinitive": {
+   "en": "lend",
+   "bg": "давам назаем • дам назаем"
+  },
+  "present": {
+   "en": "I lend · he lends",
+   "bg": "аз давам назаем · той дава назаем"
+  },
+  "continuous": {
+   "en": "he is lending",
+   "bg": "той сега дава назаем"
+  },
+  "past": {
+   "en": "he lent",
+   "bg": "той даде назаем"
+  },
+  "perfect": {
+   "en": "he has lent",
+   "bg": "той е дал назаем"
+  },
+  "future": {
+   "en": "he will lend",
+   "bg": "той ще даде назаем"
+  },
+  "participle": {
+   "en": "lent",
+   "bg": "даден назаем"
+  }
+ },
+ {
+  "id": "a1:356",
+  "infinitive": {
+   "en": "let",
+   "bg": "позволявам • позволя"
+  },
+  "present": {
+   "en": "I let · he lets",
+   "bg": "аз позволявам · той позволява"
+  },
+  "continuous": {
+   "en": "he is letting",
+   "bg": "той сега позволява"
+  },
+  "past": {
+   "en": "he let",
+   "bg": "той позволи"
+  },
+  "perfect": {
+   "en": "he has let",
+   "bg": "той е позволил"
+  },
+  "future": {
+   "en": "he will let",
+   "bg": "той ще позволи"
+  },
+  "participle": {
+   "en": "let",
+   "bg": "позволен"
+  }
+ },
+ {
+  "id": "a1:377",
+  "infinitive": {
+   "en": "lie",
+   "bg": "лежа • намирам се"
+  },
+  "present": {
+   "en": "I lie · he lies",
+   "bg": "аз лежа · той лежи"
+  },
+  "continuous": {
+   "en": "he is lying",
+   "bg": "той сега лежи"
+  },
+  "past": {
+   "en": "he lay",
+   "bg": "той лежеше"
+  },
+  "perfect": {
+   "en": "he has lain",
+   "bg": "той е лежал"
+  },
+  "future": {
+   "en": "he will lie",
+   "bg": "той ще лежи"
+  },
+  "participle": {
+   "en": "lain",
+   "bg": "лежал"
+  }
+ },
+ {
+  "id": "a2:75",
+  "infinitive": {
+   "en": "light",
+   "bg": "запалвам • запаля"
+  },
+  "present": {
+   "en": "I light · he lights",
+   "bg": "аз запалвам · той запалва"
+  },
+  "continuous": {
+   "en": "he is lighting",
+   "bg": "той сега запалва"
+  },
+  "past": {
+   "en": "he lit",
+   "bg": "той запали"
+  },
+  "perfect": {
+   "en": "he has lit",
+   "bg": "той е запалил"
+  },
+  "future": {
+   "en": "he will light",
+   "bg": "той ще запали"
+  },
+  "participle": {
+   "en": "lit",
+   "bg": "запален"
+  }
+ },
+ {
+  "id": "a1:620",
+  "infinitive": {
+   "en": "lose",
+   "bg": "губя • загубя"
+  },
+  "present": {
+   "en": "I lose · he loses",
+   "bg": "аз губя · той губи"
+  },
+  "continuous": {
+   "en": "he is losing",
+   "bg": "той сега губи"
+  },
+  "past": {
+   "en": "he lost",
+   "bg": "той загуби"
+  },
+  "perfect": {
+   "en": "he has lost",
+   "bg": "той е загубил"
+  },
+  "future": {
+   "en": "he will lose",
+   "bg": "той ще загуби"
+  },
+  "participle": {
+   "en": "lost",
+   "bg": "загубен"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "make",
+   "bg": "правя • направя"
+  },
+  "present": {
+   "en": "I make · he makes",
+   "bg": "аз правя · той прави"
+  },
+  "continuous": {
+   "en": "he is making",
+   "bg": "той сега прави"
+  },
+  "past": {
+   "en": "he made",
+   "bg": "той направи"
+  },
+  "perfect": {
+   "en": "he has made",
+   "bg": "той е направил"
+  },
+  "future": {
+   "en": "he will make",
+   "bg": "той ще направи"
+  },
+  "participle": {
+   "en": "made",
+   "bg": "направен"
+  }
+ },
+ {
+  "id": "a1:75",
+  "infinitive": {
+   "en": "mean",
+   "bg": "имам предвид • означавам"
+  },
+  "present": {
+   "en": "I mean · he means",
+   "bg": "аз имам предвид · той има предвид"
+  },
+  "continuous": {
+   "en": "",
+   "bg": ""
+  },
+  "past": {
+   "en": "he meant",
+   "bg": "той имаше предвид"
+  },
+  "perfect": {
+   "en": "he has meant",
+   "bg": "той е имал предвид"
+  },
+  "future": {
+   "en": "he will mean",
+   "bg": "той ще има предвид"
+  },
+  "participle": {
+   "en": "meant",
+   "bg": "имал предвид"
+  }
+ },
+ {
+  "id": "a2:1300",
+  "infinitive": {
+   "en": "meet",
+   "bg": "срещам • срещна"
+  },
+  "present": {
+   "en": "I meet · he meets",
+   "bg": "аз срещам · той среща"
+  },
+  "continuous": {
+   "en": "he is meeting",
+   "bg": "той сега среща"
+  },
+  "past": {
+   "en": "he met",
+   "bg": "той срещна"
+  },
+  "perfect": {
+   "en": "he has met",
+   "bg": "той е срещнал"
+  },
+  "future": {
+   "en": "he will meet",
+   "bg": "той ще срещне"
+  },
+  "participle": {
+   "en": "met",
+   "bg": "срещнат"
+  }
+ },
+ {
+  "id": "b1:1396",
+  "infinitive": {
+   "en": "mislead",
+   "bg": "заблуждавам • заблудя"
+  },
+  "present": {
+   "en": "I mislead · he misleads",
+   "bg": "аз заблуждавам · той заблуждава"
+  },
+  "continuous": {
+   "en": "he is misleading",
+   "bg": "той сега заблуждава"
+  },
+  "past": {
+   "en": "he misled",
+   "bg": "той заблуди"
+  },
+  "perfect": {
+   "en": "he has misled",
+   "bg": "той е заблудил"
+  },
+  "future": {
+   "en": "he will mislead",
+   "bg": "той ще заблуди"
+  },
+  "participle": {
+   "en": "misled",
+   "bg": "заблуден"
+  }
+ },
+ {
+  "id": "b1:1816",
+  "infinitive": {
+   "en": "mow",
+   "bg": "кося • окося"
+  },
+  "present": {
+   "en": "I mow · he mows",
+   "bg": "аз кося · той коси"
+  },
+  "continuous": {
+   "en": "he is mowing",
+   "bg": "той сега коси"
+  },
+  "past": {
+   "en": "he mowed",
+   "bg": "той окоси"
+  },
+  "perfect": {
+   "en": "he has mown / mowed",
+   "bg": "той е окосил"
+  },
+  "future": {
+   "en": "he will mow",
+   "bg": "той ще окоси"
+  },
+  "participle": {
+   "en": "mown / mowed",
+   "bg": "окосен"
+  }
+ },
+ {
+  "id": "b1:2958",
+  "infinitive": {
+   "en": "overcome",
+   "bg": "преодолявам • преодолея"
+  },
+  "present": {
+   "en": "I overcome · he overcomes",
+   "bg": "аз преодолявам · той преодолява"
+  },
+  "continuous": {
+   "en": "he is overcoming",
+   "bg": "той сега преодолява"
+  },
+  "past": {
+   "en": "he overcame",
+   "bg": "той преодоля"
+  },
+  "perfect": {
+   "en": "he has overcome",
+   "bg": "той е преодолял"
+  },
+  "future": {
+   "en": "he will overcome",
+   "bg": "той ще преодолее"
+  },
+  "participle": {
+   "en": "overcome",
+   "bg": "преодолян"
+  }
+ },
+ {
+  "id": "b1:3101",
+  "infinitive": {
+   "en": "oversleep",
+   "bg": "успивам се • успя се"
+  },
+  "present": {
+   "en": "I oversleep · he oversleeps",
+   "bg": "аз се успивам · той се успива"
+  },
+  "continuous": {
+   "en": "he is oversleeping",
+   "bg": "той сега се успива"
+  },
+  "past": {
+   "en": "he overslept",
+   "bg": "той се успа"
+  },
+  "perfect": {
+   "en": "he has overslept",
+   "bg": "той се е успал"
+  },
+  "future": {
+   "en": "he will oversleep",
+   "bg": "той ще се успи"
+  },
+  "participle": {
+   "en": "overslept",
+   "bg": "успал се"
+  }
+ },
+ {
+  "id": "b1:2948",
+  "infinitive": {
+   "en": "overtake",
+   "bg": "изпреварвам • изпреваря"
+  },
+  "present": {
+   "en": "I overtake · he overtakes",
+   "bg": "аз изпреварвам · той изпреварва"
+  },
+  "continuous": {
+   "en": "he is overtaking",
+   "bg": "той сега изпреварва"
+  },
+  "past": {
+   "en": "he overtook",
+   "bg": "той изпревари"
+  },
+  "perfect": {
+   "en": "he has overtaken",
+   "bg": "той е изпреварил"
+  },
+  "future": {
+   "en": "he will overtake",
+   "bg": "той ще изпревари"
+  },
+  "participle": {
+   "en": "overtaken",
+   "bg": "изпреварен"
+  }
+ },
+ {
+  "id": "a1:778",
+  "infinitive": {
+   "en": "pay",
+   "bg": "плащам • платя"
+  },
+  "present": {
+   "en": "I pay · he pays",
+   "bg": "аз плащам · той плаща"
+  },
+  "continuous": {
+   "en": "he is paying",
+   "bg": "той сега плаща"
+  },
+  "past": {
+   "en": "he paid",
+   "bg": "той плати"
+  },
+  "perfect": {
+   "en": "he has paid",
+   "bg": "той е платил"
+  },
+  "future": {
+   "en": "he will pay",
+   "bg": "той ще плати"
+  },
+  "participle": {
+   "en": "paid",
+   "bg": "платен"
+  }
+ },
+ {
+  "id": "b1:424",
+  "infinitive": {
+   "en": "prove",
+   "bg": "доказвам • докажа"
+  },
+  "present": {
+   "en": "I prove · he proves",
+   "bg": "аз доказвам · той доказва"
+  },
+  "continuous": {
+   "en": "he is proving",
+   "bg": "той сега доказва"
+  },
+  "past": {
+   "en": "he proved",
+   "bg": "той доказа"
+  },
+  "perfect": {
+   "en": "he has proved / proven",
+   "bg": "той е доказал"
+  },
+  "future": {
+   "en": "he will prove",
+   "bg": "той ще докаже"
+  },
+  "participle": {
+   "en": "proved / proven",
+   "bg": "доказан"
+  }
+ },
+ {
+  "id": "a1:363",
+  "infinitive": {
+   "en": "put",
+   "bg": "слагам • сложа"
+  },
+  "present": {
+   "en": "I put · he puts",
+   "bg": "аз слагам · той слага"
+  },
+  "continuous": {
+   "en": "he is putting",
+   "bg": "той сега слага"
+  },
+  "past": {
+   "en": "he put",
+   "bg": "той сложи"
+  },
+  "perfect": {
+   "en": "he has put",
+   "bg": "той е сложил"
+  },
+  "future": {
+   "en": "he will put",
+   "bg": "той ще сложи"
+  },
+  "participle": {
+   "en": "put",
+   "bg": "сложен"
+  }
+ },
+ {
+  "id": "a1:369",
+  "infinitive": {
+   "en": "read",
+   "bg": "чета • прочета"
+  },
+  "present": {
+   "en": "I read · he reads",
+   "bg": "аз чета · той чете"
+  },
+  "continuous": {
+   "en": "he is reading",
+   "bg": "той сега чете"
+  },
+  "past": {
+   "en": "he read",
+   "bg": "той прочете"
+  },
+  "perfect": {
+   "en": "he has read",
+   "bg": "той е прочел"
+  },
+  "future": {
+   "en": "he will read",
+   "bg": "той ще прочете"
+  },
+  "participle": {
+   "en": "read",
+   "bg": "прочетен"
+  }
+ },
+ {
+  "id": "a2:1150",
+  "infinitive": {
+   "en": "ride",
+   "bg": "яздя • карам (велосипед)"
+  },
+  "present": {
+   "en": "I ride · he rides",
+   "bg": "аз яздя · той язди"
+  },
+  "continuous": {
+   "en": "he is riding",
+   "bg": "той сега язди"
+  },
+  "past": {
+   "en": "he rode",
+   "bg": "той яздеше"
+  },
+  "perfect": {
+   "en": "he has ridden",
+   "bg": "той е яздил"
+  },
+  "future": {
+   "en": "he will ride",
+   "bg": "той ще язди"
+  },
+  "participle": {
+   "en": "ridden",
+   "bg": "яздил"
+  }
+ },
+ {
+  "id": "a2:817",
+  "infinitive": {
+   "en": "ring",
+   "bg": "звъня • позвъня"
+  },
+  "present": {
+   "en": "I ring · he rings",
+   "bg": "аз звъня · той звъни"
+  },
+  "continuous": {
+   "en": "he is ringing",
+   "bg": "той сега звъни"
+  },
+  "past": {
+   "en": "he rang",
+   "bg": "той позвъни"
+  },
+  "perfect": {
+   "en": "he has rung",
+   "bg": "той е позвънил"
+  },
+  "future": {
+   "en": "he will ring",
+   "bg": "той ще позвъни"
+  },
+  "participle": {
+   "en": "rung",
+   "bg": "позвънил"
+  }
+ },
+ {
+  "id": "a2:116",
+  "infinitive": {
+   "en": "rise",
+   "bg": "издигам се • издигна се"
+  },
+  "present": {
+   "en": "I rise · he rises",
+   "bg": "аз се издигам · той се издига"
+  },
+  "continuous": {
+   "en": "he is rising",
+   "bg": "той сега се издига"
+  },
+  "past": {
+   "en": "he rose",
+   "bg": "той се издигна"
+  },
+  "perfect": {
+   "en": "he has risen",
+   "bg": "той се е издигнал"
+  },
+  "future": {
+   "en": "he will rise",
+   "bg": "той ще се издигне"
+  },
+  "participle": {
+   "en": "risen",
+   "bg": "издигнал се"
+  }
+ },
+ {
+  "id": "a1:357",
+  "infinitive": {
+   "en": "run",
+   "bg": "тичам • работя (за уред)"
+  },
+  "present": {
+   "en": "I run · he runs",
+   "bg": "аз тичам · той тича"
+  },
+  "continuous": {
+   "en": "he is running",
+   "bg": "той сега тича"
+  },
+  "past": {
+   "en": "he ran",
+   "bg": "той тичаше"
+  },
+  "perfect": {
+   "en": "he has run",
+   "bg": "той е тичал"
+  },
+  "future": {
+   "en": "he will run",
+   "bg": "той ще тича"
+  },
+  "participle": {
+   "en": "run",
+   "bg": "тичал"
+  }
+ },
+ {
+  "id": "a1:505",
+  "infinitive": {
+   "en": "say",
+   "bg": "казвам • кажа"
+  },
+  "present": {
+   "en": "I say · he says",
+   "bg": "аз казвам · той казва"
+  },
+  "continuous": {
+   "en": "he is saying",
+   "bg": "той сега казва"
+  },
+  "past": {
+   "en": "he said",
+   "bg": "той каза"
+  },
+  "perfect": {
+   "en": "he has said",
+   "bg": "той е казал"
+  },
+  "future": {
+   "en": "he will say",
+   "bg": "той ще каже"
+  },
+  "participle": {
+   "en": "said",
+   "bg": "казан"
+  }
+ },
+ {
+  "id": "a1:539",
+  "infinitive": {
+   "en": "see",
+   "bg": "виждам • видя"
+  },
+  "present": {
+   "en": "I see · he sees",
+   "bg": "аз виждам · той вижда"
+  },
+  "continuous": {
+   "en": "",
+   "bg": ""
+  },
+  "past": {
+   "en": "he saw",
+   "bg": "той видя"
+  },
+  "perfect": {
+   "en": "he has seen",
+   "bg": "той е видял"
+  },
+  "future": {
+   "en": "he will see",
+   "bg": "той ще види"
+  },
+  "participle": {
+   "en": "seen",
+   "bg": "видян"
+  }
+ },
+ {
+  "id": "a1:619",
+  "infinitive": {
+   "en": "sell",
+   "bg": "продавам • продам"
+  },
+  "present": {
+   "en": "I sell · he sells",
+   "bg": "аз продавам · той продава"
+  },
+  "continuous": {
+   "en": "he is selling",
+   "bg": "той сега продава"
+  },
+  "past": {
+   "en": "he sold",
+   "bg": "той продаде"
+  },
+  "perfect": {
+   "en": "he has sold",
+   "bg": "той е продал"
+  },
+  "future": {
+   "en": "he will sell",
+   "bg": "той ще продаде"
+  },
+  "participle": {
+   "en": "sold",
+   "bg": "продаден"
+  }
+ },
+ {
+  "id": "a1:511",
+  "infinitive": {
+   "en": "send",
+   "bg": "изпращам • изпратя"
+  },
+  "present": {
+   "en": "I send · he sends",
+   "bg": "аз изпращам · той изпраща"
+  },
+  "continuous": {
+   "en": "he is sending",
+   "bg": "той сега изпраща"
+  },
+  "past": {
+   "en": "he sent",
+   "bg": "той изпрати"
+  },
+  "perfect": {
+   "en": "he has sent",
+   "bg": "той е изпратил"
+  },
+  "future": {
+   "en": "he will send",
+   "bg": "той ще изпрати"
+  },
+  "participle": {
+   "en": "sent",
+   "bg": "изпратен"
+  }
+ },
+ {
+  "id": "b1:892",
+  "infinitive": {
+   "en": "set",
+   "bg": "определям • определя"
+  },
+  "present": {
+   "en": "I set · he sets",
+   "bg": "аз определям · той определя"
+  },
+  "continuous": {
+   "en": "he is setting",
+   "bg": "той сега определя"
+  },
+  "past": {
+   "en": "he set",
+   "bg": "той определи"
+  },
+  "perfect": {
+   "en": "he has set",
+   "bg": "той е определил"
+  },
+  "future": {
+   "en": "he will set",
+   "bg": "той ще определи"
+  },
+  "participle": {
+   "en": "set",
+   "bg": "определен"
+  }
+ },
+ {
+  "id": "a2:991",
+  "infinitive": {
+   "en": "sew",
+   "bg": "шия • ушия"
+  },
+  "present": {
+   "en": "I sew · he sews",
+   "bg": "аз шия · той шие"
+  },
+  "continuous": {
+   "en": "he is sewing",
+   "bg": "той сега шие"
+  },
+  "past": {
+   "en": "he sewed",
+   "bg": "той уши"
+  },
+  "perfect": {
+   "en": "he has sewn / sewed",
+   "bg": "той е ушил"
+  },
+  "future": {
+   "en": "he will sew",
+   "bg": "той ще ушие"
+  },
+  "participle": {
+   "en": "sewn / sewed",
+   "bg": "ушит"
+  }
+ },
+ {
+  "id": "b1:2530",
+  "infinitive": {
+   "en": "shake",
+   "bg": "разклащам • разклатя"
+  },
+  "present": {
+   "en": "I shake · he shakes",
+   "bg": "аз разклащам · той разклаща"
+  },
+  "continuous": {
+   "en": "he is shaking",
+   "bg": "той сега разклаща"
+  },
+  "past": {
+   "en": "he shook",
+   "bg": "той разклати"
+  },
+  "perfect": {
+   "en": "he has shaken",
+   "bg": "той е разклатил"
+  },
+  "future": {
+   "en": "he will shake",
+   "bg": "той ще разклати"
+  },
+  "participle": {
+   "en": "shaken",
+   "bg": "разклатен"
+  }
+ },
+ {
+  "id": "a2:1214",
+  "infinitive": {
+   "en": "shine",
+   "bg": "светя"
+  },
+  "present": {
+   "en": "it shines",
+   "bg": "то свети"
+  },
+  "continuous": {
+   "en": "it is shining",
+   "bg": "то сега свети"
+  },
+  "past": {
+   "en": "it shone",
+   "bg": "то светеше"
+  },
+  "perfect": {
+   "en": "it has shone",
+   "bg": "то е светило"
+  },
+  "future": {
+   "en": "it will shine",
+   "bg": "то ще свети"
+  },
+  "participle": {
+   "en": "shone",
+   "bg": "светил"
+  }
+ },
+ {
+  "id": "a2:1219",
+  "infinitive": {
+   "en": "shoot",
+   "bg": "стрелям"
+  },
+  "present": {
+   "en": "I shoot · he shoots",
+   "bg": "аз стрелям · той стреля"
+  },
+  "continuous": {
+   "en": "he is shooting",
+   "bg": "той сега стреля"
+  },
+  "past": {
+   "en": "he shot",
+   "bg": "той стреляше"
+  },
+  "perfect": {
+   "en": "he has shot",
+   "bg": "той е стрелял"
+  },
+  "future": {
+   "en": "he will shoot",
+   "bg": "той ще стреля"
+  },
+  "participle": {
+   "en": "shot",
+   "bg": "стрелял"
+  }
+ },
+ {
+  "id": "a2:1755",
+  "infinitive": {
+   "en": "show",
+   "bg": "показвам • покажа"
+  },
+  "present": {
+   "en": "I show · he shows",
+   "bg": "аз показвам · той показва"
+  },
+  "continuous": {
+   "en": "he is showing",
+   "bg": "той сега показва"
+  },
+  "past": {
+   "en": "he showed",
+   "bg": "той показа"
+  },
+  "perfect": {
+   "en": "he has shown / showed",
+   "bg": "той е показал"
+  },
+  "future": {
+   "en": "he will show",
+   "bg": "той ще покаже"
+  },
+  "participle": {
+   "en": "shown / showed",
+   "bg": "показан"
+  }
+ },
+ {
+  "id": "b2:549",
+  "infinitive": {
+   "en": "shrink",
+   "bg": "свивам се • свия се"
+  },
+  "present": {
+   "en": "it shrinks",
+   "bg": "то се свива"
+  },
+  "continuous": {
+   "en": "it is shrinking",
+   "bg": "то сега се свива"
+  },
+  "past": {
+   "en": "it shrank",
+   "bg": "то се сви"
+  },
+  "perfect": {
+   "en": "it has shrunk",
+   "bg": "то се е свило"
+  },
+  "future": {
+   "en": "it will shrink",
+   "bg": "то ще се свие"
+  },
+  "participle": {
+   "en": "shrunk",
+   "bg": "свил се"
+  }
+ },
+ {
+  "id": "a1:673",
+  "infinitive": {
+   "en": "shut",
+   "bg": "затварям • затворя"
+  },
+  "present": {
+   "en": "I shut · he shuts",
+   "bg": "аз затварям · той затваря"
+  },
+  "continuous": {
+   "en": "he is shutting",
+   "bg": "той сега затваря"
+  },
+  "past": {
+   "en": "he shut",
+   "bg": "той затвори"
+  },
+  "perfect": {
+   "en": "he has shut",
+   "bg": "той е затворил"
+  },
+  "future": {
+   "en": "he will shut",
+   "bg": "той ще затвори"
+  },
+  "participle": {
+   "en": "shut",
+   "bg": "затворен"
+  }
+ },
+ {
+  "id": "a1:557",
+  "infinitive": {
+   "en": "sing",
+   "bg": "пея • изпея"
+  },
+  "present": {
+   "en": "I sing · he sings",
+   "bg": "аз пея · той пее"
+  },
+  "continuous": {
+   "en": "he is singing",
+   "bg": "той сега пее"
+  },
+  "past": {
+   "en": "he sang",
+   "bg": "той изпя"
+  },
+  "perfect": {
+   "en": "he has sung",
+   "bg": "той е изпял"
+  },
+  "future": {
+   "en": "he will sing",
+   "bg": "той ще изпее"
+  },
+  "participle": {
+   "en": "sung",
+   "bg": "изпят"
+  }
+ },
+ {
+  "id": "b1:2626",
+  "infinitive": {
+   "en": "sink",
+   "bg": "потъвам • потъна"
+  },
+  "present": {
+   "en": "I sink · he sinks",
+   "bg": "аз потъвам · той потъва"
+  },
+  "continuous": {
+   "en": "he is sinking",
+   "bg": "той сега потъва"
+  },
+  "past": {
+   "en": "he sank",
+   "bg": "той потъна"
+  },
+  "perfect": {
+   "en": "he has sunk",
+   "bg": "той е потънал"
+  },
+  "future": {
+   "en": "he will sink",
+   "bg": "той ще потъне"
+  },
+  "participle": {
+   "en": "sunk",
+   "bg": "потънал"
+  }
+ },
+ {
+  "id": "a1:558",
+  "infinitive": {
+   "en": "sit",
+   "bg": "седя"
+  },
+  "present": {
+   "en": "I sit · he sits",
+   "bg": "аз седя · той седи"
+  },
+  "continuous": {
+   "en": "he is sitting",
+   "bg": "той сега седи"
+  },
+  "past": {
+   "en": "he sat",
+   "bg": "той седеше"
+  },
+  "perfect": {
+   "en": "he has sat",
+   "bg": "той е седял"
+  },
+  "future": {
+   "en": "he will sit",
+   "bg": "той ще седи"
+  },
+  "participle": {
+   "en": "sat",
+   "bg": "седял"
+  }
+ },
+ {
+  "id": "a1:512",
+  "infinitive": {
+   "en": "sleep",
+   "bg": "спя"
+  },
+  "present": {
+   "en": "I sleep · he sleeps",
+   "bg": "аз спя · той спи"
+  },
+  "continuous": {
+   "en": "he is sleeping",
+   "bg": "той сега спи"
+  },
+  "past": {
+   "en": "he slept",
+   "bg": "той спеше"
+  },
+  "perfect": {
+   "en": "he has slept",
+   "bg": "той е спал"
+  },
+  "future": {
+   "en": "he will sleep",
+   "bg": "той ще спи"
+  },
+  "participle": {
+   "en": "slept",
+   "bg": "спал"
+  }
+ },
+ {
+  "id": "a2:1181",
+  "infinitive": {
+   "en": "slide",
+   "bg": "плъзгам се • плъзна се"
+  },
+  "present": {
+   "en": "I slide · he slides",
+   "bg": "аз се плъзгам · той се плъзга"
+  },
+  "continuous": {
+   "en": "he is sliding",
+   "bg": "той сега се плъзга"
+  },
+  "past": {
+   "en": "he slid",
+   "bg": "той се плъзна"
+  },
+  "perfect": {
+   "en": "he has slid",
+   "bg": "той се е плъзнал"
+  },
+  "future": {
+   "en": "he will slide",
+   "bg": "той ще се плъзне"
+  },
+  "participle": {
+   "en": "slid",
+   "bg": "плъзнал се"
+  }
+ },
+ {
+  "id": "a2:1163",
+  "infinitive": {
+   "en": "smell",
+   "bg": "помирисвам • помириша"
+  },
+  "present": {
+   "en": "I smell · he smells",
+   "bg": "аз помирисвам · той помирисва"
+  },
+  "continuous": {
+   "en": "he is smelling",
+   "bg": "той сега помирисва"
+  },
+  "past": {
+   "en": "he smelt / smelled",
+   "bg": "той помириса"
+  },
+  "perfect": {
+   "en": "he has smelt / smelled",
+   "bg": "той е помирисал"
+  },
+  "future": {
+   "en": "he will smell",
+   "bg": "той ще помирише"
+  },
+  "participle": {
+   "en": "smelt / smelled",
+   "bg": "помирисан"
+  }
+ },
+ {
+  "id": "b1:2454",
+  "infinitive": {
+   "en": "sneak",
+   "bg": "промъквам се • промъкна се"
+  },
+  "present": {
+   "en": "I sneak · he sneaks",
+   "bg": "аз се промъквам · той се промъква"
+  },
+  "continuous": {
+   "en": "he is sneaking",
+   "bg": "той сега се промъква"
+  },
+  "past": {
+   "en": "he sneaked",
+   "bg": "той се промъкна"
+  },
+  "perfect": {
+   "en": "he has sneaked",
+   "bg": "той се е промъкнал"
+  },
+  "future": {
+   "en": "he will sneak",
+   "bg": "той ще се промъкне"
+  },
+  "participle": {
+   "en": "sneaked",
+   "bg": "промъкнал се"
+  }
+ },
+ {
+  "id": "b1:2372",
+  "infinitive": {
+   "en": "sow",
+   "bg": "сея • посея"
+  },
+  "present": {
+   "en": "I sow · he sows",
+   "bg": "аз сея · той сее"
+  },
+  "continuous": {
+   "en": "he is sowing",
+   "bg": "той сега сее"
+  },
+  "past": {
+   "en": "he sowed",
+   "bg": "той пося"
+  },
+  "perfect": {
+   "en": "he has sown / sowed",
+   "bg": "той е посял"
+  },
+  "future": {
+   "en": "he will sow",
+   "bg": "той ще посее"
+  },
+  "participle": {
+   "en": "sown / sowed",
+   "bg": "посят"
+  }
+ },
+ {
+  "id": "a1:5",
+  "infinitive": {
+   "en": "speak",
+   "bg": "говоря"
+  },
+  "present": {
+   "en": "I speak · he speaks",
+   "bg": "аз говоря · той говори"
+  },
+  "continuous": {
+   "en": "he is speaking",
+   "bg": "той сега говори"
+  },
+  "past": {
+   "en": "he spoke",
+   "bg": "той говореше"
+  },
+  "perfect": {
+   "en": "he has spoken",
+   "bg": "той е говорил"
+  },
+  "future": {
+   "en": "he will speak",
+   "bg": "той ще говори"
+  },
+  "participle": {
+   "en": "spoken",
+   "bg": "говорен"
+  }
+ },
+ {
+  "id": "a1:717",
+  "infinitive": {
+   "en": "spell",
+   "bg": "казвам буква по буква • кажа буква по буква"
+  },
+  "present": {
+   "en": "I spell · he spells",
+   "bg": "аз казвам буква по буква · той казва буква по буква"
+  },
+  "continuous": {
+   "en": "he is spelling",
+   "bg": "той сега казва буква по буква"
+  },
+  "past": {
+   "en": "he spelt / spelled",
+   "bg": "той каза буква по буква"
+  },
+  "perfect": {
+   "en": "he has spelt / spelled",
+   "bg": "той е казал буква по буква"
+  },
+  "future": {
+   "en": "he will spell",
+   "bg": "той ще каже буква по буква"
+  },
+  "participle": {
+   "en": "spelt / spelled",
+   "bg": "казан буква по буква"
+  }
+ },
+ {
+  "id": "a2:1511",
+  "infinitive": {
+   "en": "spend",
+   "bg": "прекарвам • прекарам"
+  },
+  "present": {
+   "en": "I spend · he spends",
+   "bg": "аз прекарвам · той прекарва"
+  },
+  "continuous": {
+   "en": "he is spending",
+   "bg": "той сега прекарва"
+  },
+  "past": {
+   "en": "he spent",
+   "bg": "той прекара"
+  },
+  "perfect": {
+   "en": "he has spent",
+   "bg": "той е прекарал"
+  },
+  "future": {
+   "en": "he will spend",
+   "bg": "той ще прекара"
+  },
+  "participle": {
+   "en": "spent",
+   "bg": "прекаран"
+  }
+ },
+ {
+  "id": "b1:2684",
+  "infinitive": {
+   "en": "spin",
+   "bg": "преда • изпреда"
+  },
+  "present": {
+   "en": "I spin · he spins",
+   "bg": "аз преда · той преде"
+  },
+  "continuous": {
+   "en": "he is spinning",
+   "bg": "той сега преде"
+  },
+  "past": {
+   "en": "he spun",
+   "bg": "той изпреде"
+  },
+  "perfect": {
+   "en": "he has spun",
+   "bg": "той е изпрел"
+  },
+  "future": {
+   "en": "he will spin",
+   "bg": "той ще изпреде"
+  },
+  "participle": {
+   "en": "spun",
+   "bg": "изпреден"
+  }
+ },
+ {
+  "id": "b1:2707",
+  "infinitive": {
+   "en": "spit",
+   "bg": "плюя"
+  },
+  "present": {
+   "en": "I spit · he spits",
+   "bg": "аз плюя · той плюе"
+  },
+  "continuous": {
+   "en": "he is spitting",
+   "bg": "той сега плюе"
+  },
+  "past": {
+   "en": "he spat",
+   "bg": "той плюеше"
+  },
+  "perfect": {
+   "en": "he has spat",
+   "bg": "той е плюл"
+  },
+  "future": {
+   "en": "he will spit",
+   "bg": "той ще плюе"
+  },
+  "participle": {
+   "en": "spat",
+   "bg": "плют"
+  }
+ },
+ {
+  "id": "b1:2662",
+  "infinitive": {
+   "en": "split",
+   "bg": "цепя • разцепя"
+  },
+  "present": {
+   "en": "I split · he splits",
+   "bg": "аз цепя · той цепи"
+  },
+  "continuous": {
+   "en": "he is splitting",
+   "bg": "той сега цепи"
+  },
+  "past": {
+   "en": "he split",
+   "bg": "той разцепи"
+  },
+  "perfect": {
+   "en": "he has split",
+   "bg": "той е разцепил"
+  },
+  "future": {
+   "en": "he will split",
+   "bg": "той ще разцепи"
+  },
+  "participle": {
+   "en": "split",
+   "bg": "разцепен"
+  }
+ },
+ {
+  "id": "b1:3055",
+  "infinitive": {
+   "en": "spoil",
+   "bg": "развалям • разваля"
+  },
+  "present": {
+   "en": "I spoil · he spoils",
+   "bg": "аз развалям · той разваля"
+  },
+  "continuous": {
+   "en": "he is spoiling",
+   "bg": "той сега разваля"
+  },
+  "past": {
+   "en": "he spoilt / spoiled",
+   "bg": "той развали"
+  },
+  "perfect": {
+   "en": "he has spoilt / spoiled",
+   "bg": "той е развалил"
+  },
+  "future": {
+   "en": "he will spoil",
+   "bg": "той ще развали"
+  },
+  "participle": {
+   "en": "spoilt / spoiled",
+   "bg": "развален"
+  }
+ },
+ {
+  "id": "b1:3050",
+  "infinitive": {
+   "en": "spread",
+   "bg": "разпространявам • разпространя"
+  },
+  "present": {
+   "en": "I spread · he spreads",
+   "bg": "аз разпространявам · той разпространява"
+  },
+  "continuous": {
+   "en": "he is spreading",
+   "bg": "той сега разпространява"
+  },
+  "past": {
+   "en": "he spread",
+   "bg": "той разпространи"
+  },
+  "perfect": {
+   "en": "he has spread",
+   "bg": "той е разпространил"
+  },
+  "future": {
+   "en": "he will spread",
+   "bg": "той ще разпространи"
+  },
+  "participle": {
+   "en": "spread",
+   "bg": "разпространен"
+  }
+ },
+ {
+  "id": "a1:576",
+  "infinitive": {
+   "en": "stand",
+   "bg": "стоя (прав)"
+  },
+  "present": {
+   "en": "I stand · he stands",
+   "bg": "аз стоя · той стои"
+  },
+  "continuous": {
+   "en": "he is standing",
+   "bg": "той сега стои"
+  },
+  "past": {
+   "en": "he stood",
+   "bg": "той стоеше"
+  },
+  "perfect": {
+   "en": "he has stood",
+   "bg": "той е стоял"
+  },
+  "future": {
+   "en": "he will stand",
+   "bg": "той ще стои"
+  },
+  "participle": {
+   "en": "stood",
+   "bg": "стоял"
+  }
+ },
+ {
+  "id": "a2:1375",
+  "infinitive": {
+   "en": "steal",
+   "bg": "крада • открадна"
+  },
+  "present": {
+   "en": "I steal · he steals",
+   "bg": "аз крада · той краде"
+  },
+  "continuous": {
+   "en": "he is stealing",
+   "bg": "той сега краде"
+  },
+  "past": {
+   "en": "he stole",
+   "bg": "той открадна"
+  },
+  "perfect": {
+   "en": "he has stolen",
+   "bg": "той е откраднал"
+  },
+  "future": {
+   "en": "he will steal",
+   "bg": "той ще открадне"
+  },
+  "participle": {
+   "en": "stolen",
+   "bg": "откраднат"
+  }
+ },
+ {
+  "id": "b1:2731",
+  "infinitive": {
+   "en": "stick",
+   "bg": "пъхам • пъхна"
+  },
+  "present": {
+   "en": "I stick · he sticks",
+   "bg": "аз пъхам · той пъха"
+  },
+  "continuous": {
+   "en": "he is sticking",
+   "bg": "той сега пъха"
+  },
+  "past": {
+   "en": "he stuck",
+   "bg": "той пъхна"
+  },
+  "perfect": {
+   "en": "he has stuck",
+   "bg": "той е пъхнал"
+  },
+  "future": {
+   "en": "he will stick",
+   "bg": "той ще пъхне"
+  },
+  "participle": {
+   "en": "stuck",
+   "bg": "пъхнат"
+  }
+ },
+ {
+  "id": "a2:1387",
+  "infinitive": {
+   "en": "stink",
+   "bg": "смърдя • воня"
+  },
+  "present": {
+   "en": "it stinks",
+   "bg": "то смърди"
+  },
+  "continuous": {
+   "en": "",
+   "bg": ""
+  },
+  "past": {
+   "en": "it stank",
+   "bg": "то смърдеше"
+  },
+  "perfect": {
+   "en": "it has stunk",
+   "bg": "то е смърдяло"
+  },
+  "future": {
+   "en": "it will stink",
+   "bg": "то ще смърди"
+  },
+  "participle": {
+   "en": "stunk",
+   "bg": "смърдял"
+  }
+ },
+ {
+  "id": "b1:2791",
+  "infinitive": {
+   "en": "strike",
+   "bg": "стачкувам • удрям"
+  },
+  "present": {
+   "en": "I strike · he strikes",
+   "bg": "аз стачкувам · той стачкува"
+  },
+  "continuous": {
+   "en": "he is striking",
+   "bg": "той сега стачкува"
+  },
+  "past": {
+   "en": "he struck",
+   "bg": "той стачкуваше"
+  },
+  "perfect": {
+   "en": "he has struck",
+   "bg": "той е стачкувал"
+  },
+  "future": {
+   "en": "he will strike",
+   "bg": "той ще стачкува"
+  },
+  "participle": {
+   "en": "struck",
+   "bg": "стачкувал"
+  }
+ },
+ {
+  "id": "b1:919",
+  "infinitive": {
+   "en": "swear",
+   "bg": "псувам • кълна се"
+  },
+  "present": {
+   "en": "I swear · he swears",
+   "bg": "аз псувам · той псува"
+  },
+  "continuous": {
+   "en": "he is swearing",
+   "bg": "той сега псува"
+  },
+  "past": {
+   "en": "he swore",
+   "bg": "той псуваше"
+  },
+  "perfect": {
+   "en": "he has sworn",
+   "bg": "той е псувал"
+  },
+  "future": {
+   "en": "he will swear",
+   "bg": "той ще псува"
+  },
+  "participle": {
+   "en": "sworn",
+   "bg": "псувал"
+  }
+ },
+ {
+  "id": "a2:466",
+  "infinitive": {
+   "en": "sweep",
+   "bg": "мета • измета"
+  },
+  "present": {
+   "en": "I sweep · he sweeps",
+   "bg": "аз мета · той мете"
+  },
+  "continuous": {
+   "en": "he is sweeping",
+   "bg": "той сега мете"
+  },
+  "past": {
+   "en": "he swept",
+   "bg": "той измете"
+  },
+  "perfect": {
+   "en": "he has swept",
+   "bg": "той е измел"
+  },
+  "future": {
+   "en": "he will sweep",
+   "bg": "той ще измете"
+  },
+  "participle": {
+   "en": "swept",
+   "bg": "изметен"
+  }
+ },
+ {
+  "id": "b1:2553",
+  "infinitive": {
+   "en": "swell",
+   "bg": "подувам се • подуя се"
+  },
+  "present": {
+   "en": "it swells",
+   "bg": "то се подува"
+  },
+  "continuous": {
+   "en": "it is swelling",
+   "bg": "то сега се подува"
+  },
+  "past": {
+   "en": "it swelled",
+   "bg": "то се поду"
+  },
+  "perfect": {
+   "en": "it has swollen / swelled",
+   "bg": "то се е подуло"
+  },
+  "future": {
+   "en": "it will swell",
+   "bg": "то ще се подуе"
+  },
+  "participle": {
+   "en": "swollen / swelled",
+   "bg": "подул се"
+  }
+ },
+ {
+  "id": "a1:531",
+  "infinitive": {
+   "en": "swim",
+   "bg": "плувам"
+  },
+  "present": {
+   "en": "I swim · he swims",
+   "bg": "аз плувам · той плува"
+  },
+  "continuous": {
+   "en": "he is swimming",
+   "bg": "той сега плува"
+  },
+  "past": {
+   "en": "he swam",
+   "bg": "той плуваше"
+  },
+  "perfect": {
+   "en": "he has swum",
+   "bg": "той е плувал"
+  },
+  "future": {
+   "en": "he will swim",
+   "bg": "той ще плува"
+  },
+  "participle": {
+   "en": "swum",
+   "bg": "плувал"
+  }
+ },
+ {
+  "id": "a2:1211",
+  "infinitive": {
+   "en": "swing",
+   "bg": "люлея се • полюлея се"
+  },
+  "present": {
+   "en": "I swing · he swings",
+   "bg": "аз се люлея · той се люлее"
+  },
+  "continuous": {
+   "en": "he is swinging",
+   "bg": "той сега се люлее"
+  },
+  "past": {
+   "en": "he swung",
+   "bg": "той се полюля"
+  },
+  "perfect": {
+   "en": "he has swung",
+   "bg": "той се е полюлял"
+  },
+  "future": {
+   "en": "he will swing",
+   "bg": "той ще се полюлее"
+  },
+  "participle": {
+   "en": "swung",
+   "bg": "полюлял се"
+  }
+ },
+ {
+  "id": "a1:435",
+  "infinitive": {
+   "en": "take",
+   "bg": "вземам • взема"
+  },
+  "present": {
+   "en": "I take · he takes",
+   "bg": "аз вземам · той взема"
+  },
+  "continuous": {
+   "en": "he is taking",
+   "bg": "той сега взема"
+  },
+  "past": {
+   "en": "he took",
+   "bg": "той взе"
+  },
+  "perfect": {
+   "en": "he has taken",
+   "bg": "той е взел"
+  },
+  "future": {
+   "en": "he will take",
+   "bg": "той ще вземе"
+  },
+  "participle": {
+   "en": "taken",
+   "bg": "взет"
+  }
+ },
+ {
+  "id": "a2:874",
+  "infinitive": {
+   "en": "teach",
+   "bg": "преподавам • уча"
+  },
+  "present": {
+   "en": "I teach · he teaches",
+   "bg": "аз преподавам · той преподава"
+  },
+  "continuous": {
+   "en": "he is teaching",
+   "bg": "той сега преподава"
+  },
+  "past": {
+   "en": "he taught",
+   "bg": "той преподаваше"
+  },
+  "perfect": {
+   "en": "he has taught",
+   "bg": "той е преподавал"
+  },
+  "future": {
+   "en": "he will teach",
+   "bg": "той ще преподава"
+  },
+  "participle": {
+   "en": "taught",
+   "bg": "преподаван"
+  }
+ },
+ {
+  "id": "b1:2275",
+  "infinitive": {
+   "en": "tear",
+   "bg": "късам • скъсам"
+  },
+  "present": {
+   "en": "I tear · he tears",
+   "bg": "аз късам · той къса"
+  },
+  "continuous": {
+   "en": "he is tearing",
+   "bg": "той сега къса"
+  },
+  "past": {
+   "en": "he tore",
+   "bg": "той скъса"
+  },
+  "perfect": {
+   "en": "he has torn",
+   "bg": "той е скъсал"
+  },
+  "future": {
+   "en": "he will tear",
+   "bg": "той ще скъса"
+  },
+  "participle": {
+   "en": "torn",
+   "bg": "скъсан"
+  }
+ },
+ {
+  "id": "a2:433",
+  "infinitive": {
+   "en": "tell",
+   "bg": "разказвам • разкажа"
+  },
+  "present": {
+   "en": "I tell · he tells",
+   "bg": "аз разказвам · той разказва"
+  },
+  "continuous": {
+   "en": "he is telling",
+   "bg": "той сега разказва"
+  },
+  "past": {
+   "en": "he told",
+   "bg": "той разказа"
+  },
+  "perfect": {
+   "en": "he has told",
+   "bg": "той е разказал"
+  },
+  "future": {
+   "en": "he will tell",
+   "bg": "той ще разкаже"
+  },
+  "participle": {
+   "en": "told",
+   "bg": "разказан"
+  }
+ },
+ {
+  "id": "a1:133",
+  "infinitive": {
+   "en": "think",
+   "bg": "мисля"
+  },
+  "present": {
+   "en": "I think · he thinks",
+   "bg": "аз мисля · той мисли"
+  },
+  "continuous": {
+   "en": "he is thinking",
+   "bg": "той сега мисли"
+  },
+  "past": {
+   "en": "he thought",
+   "bg": "той мислеше"
+  },
+  "perfect": {
+   "en": "he has thought",
+   "bg": "той е мислил"
+  },
+  "future": {
+   "en": "he will think",
+   "bg": "той ще мисли"
+  },
+  "participle": {
+   "en": "thought",
+   "bg": "мислил"
+  }
+ },
+ {
+  "id": "a2:1578",
+  "infinitive": {
+   "en": "throw",
+   "bg": "хвърлям • хвърля"
+  },
+  "present": {
+   "en": "I throw · he throws",
+   "bg": "аз хвърлям · той хвърля"
+  },
+  "continuous": {
+   "en": "he is throwing",
+   "bg": "той сега хвърля"
+  },
+  "past": {
+   "en": "he threw",
+   "bg": "той хвърли"
+  },
+  "perfect": {
+   "en": "he has thrown",
+   "bg": "той е хвърлил"
+  },
+  "future": {
+   "en": "he will throw",
+   "bg": "той ще хвърли"
+  },
+  "participle": {
+   "en": "thrown",
+   "bg": "хвърлен"
+  }
+ },
+ {
+  "id": "c1:520",
+  "infinitive": {
+   "en": "undertake",
+   "bg": "поемам • поема"
+  },
+  "present": {
+   "en": "I undertake · he undertakes",
+   "bg": "аз поемам · той поема"
+  },
+  "continuous": {
+   "en": "he is undertaking",
+   "bg": "той сега поема"
+  },
+  "past": {
+   "en": "he undertook",
+   "bg": "той пое"
+  },
+  "perfect": {
+   "en": "he has undertaken",
+   "bg": "той е поел"
+  },
+  "future": {
+   "en": "he will undertake",
+   "bg": "той ще поеме"
+  },
+  "participle": {
+   "en": "undertaken",
+   "bg": "поет"
+  }
+ },
+ {
+  "id": "a1:621",
+  "infinitive": {
+   "en": "understand",
+   "bg": "разбирам • разбера"
+  },
+  "present": {
+   "en": "I understand · he understands",
+   "bg": "аз разбирам · той разбира"
+  },
+  "continuous": {
+   "en": "",
+   "bg": ""
+  },
+  "past": {
+   "en": "he understood",
+   "bg": "той разбра"
+  },
+  "perfect": {
+   "en": "he has understood",
+   "bg": "той е разбрал"
+  },
+  "future": {
+   "en": "he will understand",
+   "bg": "той ще разбере"
+  },
+  "participle": {
+   "en": "understood",
+   "bg": "разбран"
+  }
+ },
+ {
+  "id": "a2:1563",
+  "infinitive": {
+   "en": "wake",
+   "bg": "будя • събудя"
+  },
+  "present": {
+   "en": "I wake · he wakes",
+   "bg": "аз будя · той буди"
+  },
+  "continuous": {
+   "en": "he is waking",
+   "bg": "той сега буди"
+  },
+  "past": {
+   "en": "he woke",
+   "bg": "той събуди"
+  },
+  "perfect": {
+   "en": "he has woken",
+   "bg": "той е събудил"
+  },
+  "future": {
+   "en": "he will wake",
+   "bg": "той ще събуди"
+  },
+  "participle": {
+   "en": "woken",
+   "bg": "събуден"
+  }
+ },
+ {
+  "id": "b1:3377",
+  "infinitive": {
+   "en": "wear",
+   "bg": "нося"
+  },
+  "present": {
+   "en": "I wear · he wears",
+   "bg": "аз нося · той носи"
+  },
+  "continuous": {
+   "en": "he is wearing",
+   "bg": "той сега носи"
+  },
+  "past": {
+   "en": "he wore",
+   "bg": "той носеше"
+  },
+  "perfect": {
+   "en": "he has worn",
+   "bg": "той е носил"
+  },
+  "future": {
+   "en": "he will wear",
+   "bg": "той ще носи"
+  },
+  "participle": {
+   "en": "worn",
+   "bg": "носен"
+  }
+ },
+ {
+  "id": "b2:2035",
+  "infinitive": {
+   "en": "weave",
+   "bg": "тъка • изтъка"
+  },
+  "present": {
+   "en": "I weave · he weaves",
+   "bg": "аз тъка · той тъче"
+  },
+  "continuous": {
+   "en": "he is weaving",
+   "bg": "той сега тъче"
+  },
+  "past": {
+   "en": "he wove",
+   "bg": "той изтъка"
+  },
+  "perfect": {
+   "en": "he has woven",
+   "bg": "той е изтъкал"
+  },
+  "future": {
+   "en": "he will weave",
+   "bg": "той ще изтъче"
+  },
+  "participle": {
+   "en": "woven",
+   "bg": "изтъкан"
+  }
+ },
+ {
+  "id": "a2:591",
+  "infinitive": {
+   "en": "win",
+   "bg": "печеля • спечеля"
+  },
+  "present": {
+   "en": "I win · he wins",
+   "bg": "аз печеля · той печели"
+  },
+  "continuous": {
+   "en": "he is winning",
+   "bg": "той сега печели"
+  },
+  "past": {
+   "en": "he won",
+   "bg": "той спечели"
+  },
+  "perfect": {
+   "en": "he has won",
+   "bg": "той е спечелил"
+  },
+  "future": {
+   "en": "he will win",
+   "bg": "той ще спечели"
+  },
+  "participle": {
+   "en": "won",
+   "bg": "спечелен"
+  }
+ },
+ {
+  "id": "b1:2466",
+  "infinitive": {
+   "en": "wind",
+   "bg": "навивам • навия"
+  },
+  "present": {
+   "en": "I wind · he winds",
+   "bg": "аз навивам · той навива"
+  },
+  "continuous": {
+   "en": "he is winding",
+   "bg": "той сега навива"
+  },
+  "past": {
+   "en": "he wound",
+   "bg": "той нави"
+  },
+  "perfect": {
+   "en": "he has wound",
+   "bg": "той е навил"
+  },
+  "future": {
+   "en": "he will wind",
+   "bg": "той ще навие"
+  },
+  "participle": {
+   "en": "wound",
+   "bg": "навит"
+  }
+ },
+ {
+  "id": "b1:3361",
+  "infinitive": {
+   "en": "withdraw",
+   "bg": "тегля • изтегля"
+  },
+  "present": {
+   "en": "I withdraw · he withdraws",
+   "bg": "аз тегля · той тегли"
+  },
+  "continuous": {
+   "en": "he is withdrawing",
+   "bg": "той сега тегли"
+  },
+  "past": {
+   "en": "he withdrew",
+   "bg": "той изтегли"
+  },
+  "perfect": {
+   "en": "he has withdrawn",
+   "bg": "той е изтеглил"
+  },
+  "future": {
+   "en": "he will withdraw",
+   "bg": "той ще изтегли"
+  },
+  "participle": {
+   "en": "withdrawn",
+   "bg": "изтеглен"
+  }
+ },
+ {
+  "id": "c1:525",
+  "infinitive": {
+   "en": "withhold",
+   "bg": "премълчавам • премълча"
+  },
+  "present": {
+   "en": "I withhold · he withholds",
+   "bg": "аз премълчавам · той премълчава"
+  },
+  "continuous": {
+   "en": "he is withholding",
+   "bg": "той сега премълчава"
+  },
+  "past": {
+   "en": "he withheld",
+   "bg": "той премълча"
+  },
+  "perfect": {
+   "en": "he has withheld",
+   "bg": "той е премълчал"
+  },
+  "future": {
+   "en": "he will withhold",
+   "bg": "той ще премълчи"
+  },
+  "participle": {
+   "en": "withheld",
+   "bg": "премълчан"
+  }
+ },
+ {
+  "id": "b2:2711",
+  "infinitive": {
+   "en": "withstand",
+   "bg": "издържам • издържа"
+  },
+  "present": {
+   "en": "I withstand · he withstands",
+   "bg": "аз издържам · той издържа"
+  },
+  "continuous": {
+   "en": "he is withstanding",
+   "bg": "той сега издържа"
+  },
+  "past": {
+   "en": "he withstood",
+   "bg": "той издържа"
+  },
+  "perfect": {
+   "en": "he has withstood",
+   "bg": "той е издържал"
+  },
+  "future": {
+   "en": "he will withstand",
+   "bg": "той ще издържи"
+  },
+  "participle": {
+   "en": "withstood",
+   "bg": "издържан"
+  }
+ },
+ {
+  "id": "a1:524",
+  "infinitive": {
+   "en": "write",
+   "bg": "пиша • напиша"
+  },
+  "present": {
+   "en": "I write · he writes",
+   "bg": "аз пиша · той пише"
+  },
+  "continuous": {
+   "en": "he is writing",
+   "bg": "той сега пише"
+  },
+  "past": {
+   "en": "he wrote",
+   "bg": "той написа"
+  },
+  "perfect": {
+   "en": "he has written",
+   "bg": "той е написал"
+  },
+  "future": {
+   "en": "he will write",
+   "bg": "той ще напише"
+  },
+  "participle": {
+   "en": "written",
+   "bg": "написан"
+  }
+ },
+ {
+  "id": "a1:36",
+  "infinitive": {
+   "en": "answer",
+   "bg": "отговарям • отговоря"
+  },
+  "present": {
+   "en": "I answer · he answers",
+   "bg": "аз отговарям · той отговаря"
+  },
+  "continuous": {
+   "en": "he is answering",
+   "bg": "той сега отговаря"
+  },
+  "past": {
+   "en": "he answered",
+   "bg": "той отговори"
+  },
+  "perfect": {
+   "en": "he has answered",
+   "bg": "той е отговорил"
+  },
+  "future": {
+   "en": "he will answer",
+   "bg": "той ще отговори"
+  },
+  "participle": {
+   "en": "answered",
+   "bg": "отговорил"
+  }
+ },
+ {
+  "id": "a1:28",
+  "infinitive": {
+   "en": "arrive",
+   "bg": "пристигам • пристигна"
+  },
+  "present": {
+   "en": "I arrive · he arrives",
+   "bg": "аз пристигам · той пристига"
+  },
+  "continuous": {
+   "en": "he is arriving",
+   "bg": "той сега пристига"
+  },
+  "past": {
+   "en": "he arrived",
+   "bg": "той пристигна"
+  },
+  "perfect": {
+   "en": "he has arrived",
+   "bg": "той е пристигнал"
+  },
+  "future": {
+   "en": "he will arrive",
+   "bg": "той ще пристигне"
+  },
+  "participle": {
+   "en": "arrived",
+   "bg": "пристигнал"
+  }
+ },
+ {
+  "id": "a1:197",
+  "infinitive": {
+   "en": "ask",
+   "bg": "питам • попитам"
+  },
+  "present": {
+   "en": "I ask · he asks",
+   "bg": "аз питам · той пита"
+  },
+  "continuous": {
+   "en": "he is asking",
+   "bg": "той сега пита"
+  },
+  "past": {
+   "en": "he asked",
+   "bg": "той попита"
+  },
+  "perfect": {
+   "en": "he has asked",
+   "bg": "той е попитал"
+  },
+  "future": {
+   "en": "he will ask",
+   "bg": "той ще попита"
+  },
+  "participle": {
+   "en": "asked",
+   "bg": "попитан"
+  }
+ },
+ {
+  "id": "a1:242",
+  "infinitive": {
+   "en": "believe",
+   "bg": "вярвам"
+  },
+  "present": {
+   "en": "I believe · he believes",
+   "bg": "аз вярвам · той вярва"
+  },
+  "continuous": {
+   "en": "",
+   "bg": ""
+  },
+  "past": {
+   "en": "he believed",
+   "bg": "той вярваше"
+  },
+  "perfect": {
+   "en": "he has believed",
+   "bg": "той е вярвал"
+  },
+  "future": {
+   "en": "he will believe",
+   "bg": "той ще вярва"
+  },
+  "participle": {
+   "en": "believed",
+   "bg": "вярвал"
+  }
+ },
+ {
+  "id": "a1:47",
+  "infinitive": {
+   "en": "breathe",
+   "bg": "дишам"
+  },
+  "present": {
+   "en": "I breathe · he breathes",
+   "bg": "аз дишам · той диша"
+  },
+  "continuous": {
+   "en": "he is breathing",
+   "bg": "той сега диша"
+  },
+  "past": {
+   "en": "he breathed",
+   "bg": "той дишаше"
+  },
+  "perfect": {
+   "en": "he has breathed",
+   "bg": "той е дишал"
+  },
+  "future": {
+   "en": "he will breathe",
+   "bg": "той ще диша"
+  },
+  "participle": {
+   "en": "breathed",
+   "bg": "дишал"
+  }
+ },
+ {
+  "id": "a1:16",
+  "infinitive": {
+   "en": "call",
+   "bg": "обаждам се • обадя се"
+  },
+  "present": {
+   "en": "I call · he calls",
+   "bg": "аз се обаждам · той се обажда"
+  },
+  "continuous": {
+   "en": "he is calling",
+   "bg": "той сега се обажда"
+  },
+  "past": {
+   "en": "he called",
+   "bg": "той се обади"
+  },
+  "perfect": {
+   "en": "he has called",
+   "bg": "той се е обадил"
+  },
+  "future": {
+   "en": "he will call",
+   "bg": "той ще се обади"
+  },
+  "participle": {
+   "en": "called",
+   "bg": "обадил се"
+  }
+ },
+ {
+  "id": "a2:11",
+  "infinitive": {
+   "en": "cancel",
+   "bg": "отменям • отменя"
+  },
+  "present": {
+   "en": "I cancel · he cancels",
+   "bg": "аз отменям · той отменя"
+  },
+  "continuous": {
+   "en": "he is cancelling",
+   "bg": "той сега отменя"
+  },
+  "past": {
+   "en": "he cancelled",
+   "bg": "той отмени"
+  },
+  "perfect": {
+   "en": "he has cancelled",
+   "bg": "той е отменил"
+  },
+  "future": {
+   "en": "he will cancel",
+   "bg": "той ще отмени"
+  },
+  "participle": {
+   "en": "cancelled",
+   "bg": "отменен"
+  }
+ },
+ {
+  "id": "a2:1456",
+  "infinitive": {
+   "en": "carry",
+   "bg": "нося"
+  },
+  "present": {
+   "en": "I carry · he carries",
+   "bg": "аз нося · той носи"
+  },
+  "continuous": {
+   "en": "he is carrying",
+   "bg": "той сега носи"
+  },
+  "past": {
+   "en": "he carried",
+   "bg": "той носеше"
+  },
+  "perfect": {
+   "en": "he has carried",
+   "bg": "той е носил"
+  },
+  "future": {
+   "en": "he will carry",
+   "bg": "той ще носи"
+  },
+  "participle": {
+   "en": "carried",
+   "bg": "носен"
+  }
+ },
+ {
+  "id": "a1:487",
+  "infinitive": {
+   "en": "clean",
+   "bg": "чистя • почистя"
+  },
+  "present": {
+   "en": "I clean · he cleans",
+   "bg": "аз чистя · той чисти"
+  },
+  "continuous": {
+   "en": "he is cleaning",
+   "bg": "той сега чисти"
+  },
+  "past": {
+   "en": "he cleaned",
+   "bg": "той почисти"
+  },
+  "perfect": {
+   "en": "he has cleaned",
+   "bg": "той е почистил"
+  },
+  "future": {
+   "en": "he will clean",
+   "bg": "той ще почисти"
+  },
+  "participle": {
+   "en": "cleaned",
+   "bg": "почистен"
+  }
+ },
+ {
+  "id": "a2:1228",
+  "infinitive": {
+   "en": "close",
+   "bg": "затварям • затворя"
+  },
+  "present": {
+   "en": "I close · he closes",
+   "bg": "аз затварям · той затваря"
+  },
+  "continuous": {
+   "en": "he is closing",
+   "bg": "той сега затваря"
+  },
+  "past": {
+   "en": "he closed",
+   "bg": "той затвори"
+  },
+  "perfect": {
+   "en": "he has closed",
+   "bg": "той е затворил"
+  },
+  "future": {
+   "en": "he will close",
+   "bg": "той ще затвори"
+  },
+  "participle": {
+   "en": "closed",
+   "bg": "затворен"
+  }
+ },
+ {
+  "id": "a1:317",
+  "infinitive": {
+   "en": "cook",
+   "bg": "готвя • сготвя"
+  },
+  "present": {
+   "en": "I cook · he cooks",
+   "bg": "аз готвя · той готви"
+  },
+  "continuous": {
+   "en": "he is cooking",
+   "bg": "той сега готви"
+  },
+  "past": {
+   "en": "he cooked",
+   "bg": "той сготви"
+  },
+  "perfect": {
+   "en": "he has cooked",
+   "bg": "той е сготвил"
+  },
+  "future": {
+   "en": "he will cook",
+   "bg": "той ще сготви"
+  },
+  "participle": {
+   "en": "cooked",
+   "bg": "сготвен"
+  }
+ },
+ {
+  "id": "a1:650",
+  "infinitive": {
+   "en": "cry",
+   "bg": "плача"
+  },
+  "present": {
+   "en": "I cry · he cries",
+   "bg": "аз плача · той плаче"
+  },
+  "continuous": {
+   "en": "he is crying",
+   "bg": "той сега плаче"
+  },
+  "past": {
+   "en": "he cried",
+   "bg": "той плачеше"
+  },
+  "perfect": {
+   "en": "he has cried",
+   "bg": "той е плакал"
+  },
+  "future": {
+   "en": "he will cry",
+   "bg": "той ще плаче"
+  },
+  "participle": {
+   "en": "cried",
+   "bg": "плакал"
+  }
+ },
+ {
+  "id": "a1:588",
+  "infinitive": {
+   "en": "dance",
+   "bg": "танцувам"
+  },
+  "present": {
+   "en": "I dance · he dances",
+   "bg": "аз танцувам · той танцува"
+  },
+  "continuous": {
+   "en": "he is dancing",
+   "bg": "той сега танцува"
+  },
+  "past": {
+   "en": "he danced",
+   "bg": "той танцуваше"
+  },
+  "perfect": {
+   "en": "he has danced",
+   "bg": "той е танцувал"
+  },
+  "future": {
+   "en": "he will dance",
+   "bg": "той ще танцува"
+  },
+  "participle": {
+   "en": "danced",
+   "bg": "танцувал"
+  }
+ },
+ {
+  "id": "a2:1380",
+  "infinitive": {
+   "en": "die",
+   "bg": "умирам • умра"
+  },
+  "present": {
+   "en": "I die · he dies",
+   "bg": "аз умирам · той умира"
+  },
+  "continuous": {
+   "en": "he is dying",
+   "bg": "той сега умира"
+  },
+  "past": {
+   "en": "he died",
+   "bg": "той умря"
+  },
+  "perfect": {
+   "en": "he has died",
+   "bg": "той е умрял"
+  },
+  "future": {
+   "en": "he will die",
+   "bg": "той ще умре"
+  },
+  "participle": {
+   "en": "died",
+   "bg": "умрял"
+  }
+ },
+ {
+  "id": "a1:257",
+  "infinitive": {
+   "en": "greet",
+   "bg": "поздравявам • поздравя"
+  },
+  "present": {
+   "en": "I greet · he greets",
+   "bg": "аз поздравявам · той поздравява"
+  },
+  "continuous": {
+   "en": "he is greeting",
+   "bg": "той сега поздравява"
+  },
+  "past": {
+   "en": "he greeted",
+   "bg": "той поздрави"
+  },
+  "perfect": {
+   "en": "he has greeted",
+   "bg": "той е поздравил"
+  },
+  "future": {
+   "en": "he will greet",
+   "bg": "той ще поздрави"
+  },
+  "participle": {
+   "en": "greeted",
+   "bg": "поздравен"
+  }
+ },
+ {
+  "id": "a1:277",
+  "infinitive": {
+   "en": "help",
+   "bg": "помагам • помогна"
+  },
+  "present": {
+   "en": "I help · he helps",
+   "bg": "аз помагам · той помага"
+  },
+  "continuous": {
+   "en": "he is helping",
+   "bg": "той сега помага"
+  },
+  "past": {
+   "en": "he helped",
+   "bg": "той помогна"
+  },
+  "perfect": {
+   "en": "he has helped",
+   "bg": "той е помогнал"
+  },
+  "future": {
+   "en": "he will help",
+   "bg": "той ще помогне"
+  },
+  "participle": {
+   "en": "helped",
+   "bg": "помогнал"
+  }
+ },
+ {
+  "id": "a1:321",
+  "infinitive": {
+   "en": "kiss",
+   "bg": "целувам • целуна"
+  },
+  "present": {
+   "en": "I kiss · he kisses",
+   "bg": "аз целувам · той целува"
+  },
+  "continuous": {
+   "en": "he is kissing",
+   "bg": "той сега целува"
+  },
+  "past": {
+   "en": "he kissed",
+   "bg": "той целуна"
+  },
+  "perfect": {
+   "en": "he has kissed",
+   "bg": "той е целунал"
+  },
+  "future": {
+   "en": "he will kiss",
+   "bg": "той ще целуне"
+  },
+  "participle": {
+   "en": "kissed",
+   "bg": "целунат"
+  }
+ },
+ {
+  "id": "a1:323",
+  "infinitive": {
+   "en": "laugh",
+   "bg": "смея се"
+  },
+  "present": {
+   "en": "I laugh · he laughs",
+   "bg": "аз се смея · той се смее"
+  },
+  "continuous": {
+   "en": "he is laughing",
+   "bg": "той сега се смее"
+  },
+  "past": {
+   "en": "he laughed",
+   "bg": "той се смееше"
+  },
+  "perfect": {
+   "en": "he has laughed",
+   "bg": "той се е смял"
+  },
+  "future": {
+   "en": "he will laugh",
+   "bg": "той ще се смее"
+  },
+  "participle": {
+   "en": "laughed",
+   "bg": "смял се"
+  }
+ },
+ {
+  "id": "a1:225",
+  "infinitive": {
+   "en": "like",
+   "bg": "харесвам • харесам"
+  },
+  "present": {
+   "en": "I like · he likes",
+   "bg": "аз харесвам · той харесва"
+  },
+  "continuous": {
+   "en": "",
+   "bg": ""
+  },
+  "past": {
+   "en": "he liked",
+   "bg": "той хареса"
+  },
+  "perfect": {
+   "en": "he has liked",
+   "bg": "той е харесал"
+  },
+  "future": {
+   "en": "he will like",
+   "bg": "той ще хареса"
+  },
+  "participle": {
+   "en": "liked",
+   "bg": "харесан"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "listen",
+   "bg": "слушам"
+  },
+  "present": {
+   "en": "I listen · he listens",
+   "bg": "аз слушам · той слуша"
+  },
+  "continuous": {
+   "en": "he is listening",
+   "bg": "той сега слуша"
+  },
+  "past": {
+   "en": "he listened",
+   "bg": "той слушаше"
+  },
+  "perfect": {
+   "en": "he has listened",
+   "bg": "той е слушал"
+  },
+  "future": {
+   "en": "he will listen",
+   "bg": "той ще слуша"
+  },
+  "participle": {
+   "en": "listened",
+   "bg": "слушан"
+  }
+ },
+ {
+  "id": "a1:360",
+  "infinitive": {
+   "en": "live",
+   "bg": "живея"
+  },
+  "present": {
+   "en": "I live · he lives",
+   "bg": "аз живея · той живее"
+  },
+  "continuous": {
+   "en": "he is living",
+   "bg": "той сега живее"
+  },
+  "past": {
+   "en": "he lived",
+   "bg": "той живееше"
+  },
+  "perfect": {
+   "en": "he has lived",
+   "bg": "той е живял"
+  },
+  "future": {
+   "en": "he will live",
+   "bg": "той ще живее"
+  },
+  "participle": {
+   "en": "lived",
+   "bg": "живял"
+  }
+ },
+ {
+  "id": "a1:510",
+  "infinitive": {
+   "en": "look",
+   "bg": "гледам"
+  },
+  "present": {
+   "en": "I look · he looks",
+   "bg": "аз гледам · той гледа"
+  },
+  "continuous": {
+   "en": "he is looking",
+   "bg": "той сега гледа"
+  },
+  "past": {
+   "en": "he looked",
+   "bg": "той гледаше"
+  },
+  "perfect": {
+   "en": "he has looked",
+   "bg": "той е гледал"
+  },
+  "future": {
+   "en": "he will look",
+   "bg": "той ще гледа"
+  },
+  "participle": {
+   "en": "looked",
+   "bg": "гледал"
+  }
+ },
+ {
+  "id": "a1:375",
+  "infinitive": {
+   "en": "love",
+   "bg": "обичам"
+  },
+  "present": {
+   "en": "I love · he loves",
+   "bg": "аз обичам · той обича"
+  },
+  "continuous": {
+   "en": "",
+   "bg": ""
+  },
+  "past": {
+   "en": "he loved",
+   "bg": "той обичаше"
+  },
+  "perfect": {
+   "en": "he has loved",
+   "bg": "той е обичал"
+  },
+  "future": {
+   "en": "he will love",
+   "bg": "той ще обича"
+  },
+  "participle": {
+   "en": "loved",
+   "bg": "обичан"
+  }
+ },
+ {
+  "id": "a1:106",
+  "infinitive": {
+   "en": "need",
+   "bg": "имам нужда • трябва ми"
+  },
+  "present": {
+   "en": "I need · he needs",
+   "bg": "аз имам нужда · той има нужда"
+  },
+  "continuous": {
+   "en": "",
+   "bg": ""
+  },
+  "past": {
+   "en": "he needed",
+   "bg": "той имаше нужда"
+  },
+  "perfect": {
+   "en": "he has needed",
+   "bg": "той е имал нужда"
+  },
+  "future": {
+   "en": "he will need",
+   "bg": "той ще има нужда"
+  },
+  "participle": {
+   "en": "needed",
+   "bg": "имал нужда"
+  }
+ },
+ {
+  "id": "a1:460",
+  "infinitive": {
+   "en": "open",
+   "bg": "отварям • отворя"
+  },
+  "present": {
+   "en": "I open · he opens",
+   "bg": "аз отварям · той отваря"
+  },
+  "continuous": {
+   "en": "he is opening",
+   "bg": "той сега отваря"
+  },
+  "past": {
+   "en": "he opened",
+   "bg": "той отвори"
+  },
+  "perfect": {
+   "en": "he has opened",
+   "bg": "той е отворил"
+  },
+  "future": {
+   "en": "he will open",
+   "bg": "той ще отвори"
+  },
+  "participle": {
+   "en": "opened",
+   "bg": "отворен"
+  }
+ },
+ {
+  "id": "a1:391",
+  "infinitive": {
+   "en": "paint",
+   "bg": "рисувам • боядисвам"
+  },
+  "present": {
+   "en": "I paint · he paints",
+   "bg": "аз рисувам · той рисува"
+  },
+  "continuous": {
+   "en": "he is painting",
+   "bg": "той сега рисува"
+  },
+  "past": {
+   "en": "he painted",
+   "bg": "той рисуваше"
+  },
+  "perfect": {
+   "en": "he has painted",
+   "bg": "той е рисувал"
+  },
+  "future": {
+   "en": "he will paint",
+   "bg": "той ще рисува"
+  },
+  "participle": {
+   "en": "painted",
+   "bg": "рисуван"
+  }
+ },
+ {
+  "id": "a2:1700",
+  "infinitive": {
+   "en": "plan",
+   "bg": "планирам"
+  },
+  "present": {
+   "en": "I plan · he plans",
+   "bg": "аз планирам · той планира"
+  },
+  "continuous": {
+   "en": "he is planning",
+   "bg": "той сега планира"
+  },
+  "past": {
+   "en": "he planned",
+   "bg": "той планираше"
+  },
+  "perfect": {
+   "en": "he has planned",
+   "bg": "той е планирал"
+  },
+  "future": {
+   "en": "he will plan",
+   "bg": "той ще планира"
+  },
+  "participle": {
+   "en": "planned",
+   "bg": "планиран"
+  }
+ },
+ {
+  "id": "a1:572",
+  "infinitive": {
+   "en": "play",
+   "bg": "играя • свиря"
+  },
+  "present": {
+   "en": "I play · he plays",
+   "bg": "аз играя · той играе"
+  },
+  "continuous": {
+   "en": "he is playing",
+   "bg": "той сега играе"
+  },
+  "past": {
+   "en": "he played",
+   "bg": "той играеше"
+  },
+  "perfect": {
+   "en": "he has played",
+   "bg": "той е играл"
+  },
+  "future": {
+   "en": "he will play",
+   "bg": "той ще играе"
+  },
+  "participle": {
+   "en": "played",
+   "bg": "игран"
+  }
+ },
+ {
+  "id": "a2:1481",
+  "infinitive": {
+   "en": "practise",
+   "bg": "упражнявам се"
+  },
+  "present": {
+   "en": "I practise · he practises",
+   "bg": "аз се упражнявам · той се упражнява"
+  },
+  "continuous": {
+   "en": "he is practising",
+   "bg": "той сега се упражнява"
+  },
+  "past": {
+   "en": "he practised",
+   "bg": "той се упражняваше"
+  },
+  "perfect": {
+   "en": "he has practised",
+   "bg": "той се е упражнявал"
+  },
+  "future": {
+   "en": "he will practise",
+   "bg": "той ще се упражнява"
+  },
+  "participle": {
+   "en": "practised",
+   "bg": "упражнявал се"
+  }
+ },
+ {
+  "id": "a1:495",
+  "infinitive": {
+   "en": "rain",
+   "bg": "вали (дъжд)"
+  },
+  "present": {
+   "en": "it rains",
+   "bg": "вали"
+  },
+  "continuous": {
+   "en": "it is raining",
+   "bg": "сега вали"
+  },
+  "past": {
+   "en": "it rained",
+   "bg": "валеше"
+  },
+  "perfect": {
+   "en": "it has rained",
+   "bg": "валяло е"
+  },
+  "future": {
+   "en": "it will rain",
+   "bg": "ще вали"
+  },
+  "participle": {
+   "en": "rained",
+   "bg": "валяло"
+  }
+ },
+ {
+  "id": "a1:322",
+  "infinitive": {
+   "en": "smile",
+   "bg": "усмихвам се • усмихна се"
+  },
+  "present": {
+   "en": "I smile · he smiles",
+   "bg": "аз се усмихвам · той се усмихва"
+  },
+  "continuous": {
+   "en": "he is smiling",
+   "bg": "той сега се усмихва"
+  },
+  "past": {
+   "en": "he smiled",
+   "bg": "той се усмихна"
+  },
+  "perfect": {
+   "en": "he has smiled",
+   "bg": "той се е усмихнал"
+  },
+  "future": {
+   "en": "he will smile",
+   "bg": "той ще се усмихне"
+  },
+  "participle": {
+   "en": "smiled",
+   "bg": "усмихнал се"
+  }
+ },
+ {
+  "id": "a1:490",
+  "infinitive": {
+   "en": "smoke",
+   "bg": "пуша"
+  },
+  "present": {
+   "en": "I smoke · he smokes",
+   "bg": "аз пуша · той пуши"
+  },
+  "continuous": {
+   "en": "he is smoking",
+   "bg": "той сега пуши"
+  },
+  "past": {
+   "en": "he smoked",
+   "bg": "той пушеше"
+  },
+  "perfect": {
+   "en": "he has smoked",
+   "bg": "той е пушил"
+  },
+  "future": {
+   "en": "he will smoke",
+   "bg": "той ще пуши"
+  },
+  "participle": {
+   "en": "smoked",
+   "bg": "пушен"
+  }
+ },
+ {
+  "id": "a1:518",
+  "infinitive": {
+   "en": "snow",
+   "bg": "вали сняг"
+  },
+  "present": {
+   "en": "it snows",
+   "bg": "вали сняг"
+  },
+  "continuous": {
+   "en": "it is snowing",
+   "bg": "сега вали сняг"
+  },
+  "past": {
+   "en": "it snowed",
+   "bg": "валеше сняг"
+  },
+  "perfect": {
+   "en": "it has snowed",
+   "bg": "валял е сняг"
+  },
+  "future": {
+   "en": "it will snow",
+   "bg": "ще вали сняг"
+  },
+  "participle": {
+   "en": "snowed",
+   "bg": "валял сняг"
+  }
+ },
+ {
+  "id": "a1:14",
+  "infinitive": {
+   "en": "start",
+   "bg": "започвам • започна"
+  },
+  "present": {
+   "en": "I start · he starts",
+   "bg": "аз започвам · той започва"
+  },
+  "continuous": {
+   "en": "he is starting",
+   "bg": "той сега започва"
+  },
+  "past": {
+   "en": "he started",
+   "bg": "той започна"
+  },
+  "perfect": {
+   "en": "he has started",
+   "bg": "той е започнал"
+  },
+  "future": {
+   "en": "he will start",
+   "bg": "той ще започне"
+  },
+  "participle": {
+   "en": "started",
+   "bg": "започнат"
+  }
+ },
+ {
+  "id": "a1:101",
+  "infinitive": {
+   "en": "stay",
+   "bg": "оставам • остана"
+  },
+  "present": {
+   "en": "I stay · he stays",
+   "bg": "аз оставам · той остава"
+  },
+  "continuous": {
+   "en": "he is staying",
+   "bg": "той сега остава"
+  },
+  "past": {
+   "en": "he stayed",
+   "bg": "той остана"
+  },
+  "perfect": {
+   "en": "he has stayed",
+   "bg": "той е останал"
+  },
+  "future": {
+   "en": "he will stay",
+   "bg": "той ще остане"
+  },
+  "participle": {
+   "en": "stayed",
+   "bg": "останал"
+  }
+ },
+ {
+  "id": "a1:31",
+  "infinitive": {
+   "en": "stop",
+   "bg": "спирам • спра"
+  },
+  "present": {
+   "en": "I stop · he stops",
+   "bg": "аз спирам · той спира"
+  },
+  "continuous": {
+   "en": "he is stopping",
+   "bg": "той сега спира"
+  },
+  "past": {
+   "en": "he stopped",
+   "bg": "той спря"
+  },
+  "perfect": {
+   "en": "he has stopped",
+   "bg": "той е спрял"
+  },
+  "future": {
+   "en": "he will stop",
+   "bg": "той ще спре"
+  },
+  "participle": {
+   "en": "stopped",
+   "bg": "спрян"
+  }
+ },
+ {
+  "id": "a2:1405",
+  "infinitive": {
+   "en": "study",
+   "bg": "уча • следвам"
+  },
+  "present": {
+   "en": "I study · he studies",
+   "bg": "аз уча · той учи"
+  },
+  "continuous": {
+   "en": "he is studying",
+   "bg": "той сега учи"
+  },
+  "past": {
+   "en": "he studied",
+   "bg": "той учеше"
+  },
+  "perfect": {
+   "en": "he has studied",
+   "bg": "той е учил"
+  },
+  "future": {
+   "en": "he will study",
+   "bg": "той ще учи"
+  },
+  "participle": {
+   "en": "studied",
+   "bg": "учен"
+  }
+ },
+ {
+  "id": "a1:492",
+  "infinitive": {
+   "en": "talk",
+   "bg": "говоря"
+  },
+  "present": {
+   "en": "I talk · he talks",
+   "bg": "аз говоря · той говори"
+  },
+  "continuous": {
+   "en": "he is talking",
+   "bg": "той сега говори"
+  },
+  "past": {
+   "en": "he talked",
+   "bg": "той говореше"
+  },
+  "perfect": {
+   "en": "he has talked",
+   "bg": "той е говорил"
+  },
+  "future": {
+   "en": "he will talk",
+   "bg": "той ще говори"
+  },
+  "participle": {
+   "en": "talked",
+   "bg": "говорен"
+  }
+ },
+ {
+  "id": "a1:515",
+  "infinitive": {
+   "en": "taste",
+   "bg": "опитвам (на вкус) • опитам (на вкус)"
+  },
+  "present": {
+   "en": "I taste · he tastes",
+   "bg": "аз опитвам · той опитва"
+  },
+  "continuous": {
+   "en": "he is tasting",
+   "bg": "той сега опитва"
+  },
+  "past": {
+   "en": "he tasted",
+   "bg": "той опита"
+  },
+  "perfect": {
+   "en": "he has tasted",
+   "bg": "той е опитал"
+  },
+  "future": {
+   "en": "he will taste",
+   "bg": "той ще опита"
+  },
+  "participle": {
+   "en": "tasted",
+   "bg": "опитан"
+  }
+ },
+ {
+  "id": "a1:127",
+  "infinitive": {
+   "en": "thank",
+   "bg": "благодаря"
+  },
+  "present": {
+   "en": "I thank · he thanks",
+   "bg": "аз благодаря · той благодари"
+  },
+  "continuous": {
+   "en": "he is thanking",
+   "bg": "той сега благодари"
+  },
+  "past": {
+   "en": "he thanked",
+   "bg": "той благодареше"
+  },
+  "perfect": {
+   "en": "he has thanked",
+   "bg": "той е благодарил"
+  },
+  "future": {
+   "en": "he will thank",
+   "bg": "той ще благодари"
+  },
+  "participle": {
+   "en": "thanked",
+   "bg": "благодарил"
+  }
+ },
+ {
+  "id": "a2:1148",
+  "infinitive": {
+   "en": "travel",
+   "bg": "пътувам"
+  },
+  "present": {
+   "en": "I travel · he travels",
+   "bg": "аз пътувам · той пътува"
+  },
+  "continuous": {
+   "en": "he is travelling",
+   "bg": "той сега пътува"
+  },
+  "past": {
+   "en": "he travelled",
+   "bg": "той пътуваше"
+  },
+  "perfect": {
+   "en": "he has travelled",
+   "bg": "той е пътувал"
+  },
+  "future": {
+   "en": "he will travel",
+   "bg": "той ще пътува"
+  },
+  "participle": {
+   "en": "travelled",
+   "bg": "пътувал"
+  }
+ },
+ {
+  "id": "a1:622",
+  "infinitive": {
+   "en": "try",
+   "bg": "опитвам се • опитам се"
+  },
+  "present": {
+   "en": "I try · he tries",
+   "bg": "аз се опитвам · той се опитва"
+  },
+  "continuous": {
+   "en": "he is trying",
+   "bg": "той сега се опитва"
+  },
+  "past": {
+   "en": "he tried",
+   "bg": "той се опита"
+  },
+  "perfect": {
+   "en": "he has tried",
+   "bg": "той се е опитал"
+  },
+  "future": {
+   "en": "he will try",
+   "bg": "той ще се опита"
+  },
+  "participle": {
+   "en": "tried",
+   "bg": "опитал се"
+  }
+ },
+ {
+  "id": "a1:83",
+  "infinitive": {
+   "en": "use",
+   "bg": "използвам"
+  },
+  "present": {
+   "en": "I use · he uses",
+   "bg": "аз използвам · той използва"
+  },
+  "continuous": {
+   "en": "he is using",
+   "bg": "той сега използва"
+  },
+  "past": {
+   "en": "he used",
+   "bg": "той използваше"
+  },
+  "perfect": {
+   "en": "he has used",
+   "bg": "той е използвал"
+  },
+  "future": {
+   "en": "he will use",
+   "bg": "той ще използва"
+  },
+  "participle": {
+   "en": "used",
+   "bg": "използван"
+  }
+ },
+ {
+  "id": "a1:89",
+  "infinitive": {
+   "en": "visit",
+   "bg": "посещавам • посетя"
+  },
+  "present": {
+   "en": "I visit · he visits",
+   "bg": "аз посещавам · той посещава"
+  },
+  "continuous": {
+   "en": "he is visiting",
+   "bg": "той сега посещава"
+  },
+  "past": {
+   "en": "he visited",
+   "bg": "той посети"
+  },
+  "perfect": {
+   "en": "he has visited",
+   "bg": "той е посетил"
+  },
+  "future": {
+   "en": "he will visit",
+   "bg": "той ще посети"
+  },
+  "participle": {
+   "en": "visited",
+   "bg": "посетен"
+  }
+ },
+ {
+  "id": "a1:642",
+  "infinitive": {
+   "en": "wait",
+   "bg": "чакам"
+  },
+  "present": {
+   "en": "I wait · he waits",
+   "bg": "аз чакам · той чака"
+  },
+  "continuous": {
+   "en": "he is waiting",
+   "bg": "той сега чака"
+  },
+  "past": {
+   "en": "he waited",
+   "bg": "той чакаше"
+  },
+  "perfect": {
+   "en": "he has waited",
+   "bg": "той е чакал"
+  },
+  "future": {
+   "en": "he will wait",
+   "bg": "той ще чака"
+  },
+  "participle": {
+   "en": "waited",
+   "bg": "чакан"
+  }
+ },
+ {
+  "id": "a1:413",
+  "infinitive": {
+   "en": "want",
+   "bg": "искам"
+  },
+  "present": {
+   "en": "I want · he wants",
+   "bg": "аз искам · той иска"
+  },
+  "continuous": {
+   "en": "",
+   "bg": ""
+  },
+  "past": {
+   "en": "he wanted",
+   "bg": "той искаше"
+  },
+  "perfect": {
+   "en": "he has wanted",
+   "bg": "той е искал"
+  },
+  "future": {
+   "en": "he will want",
+   "bg": "той ще иска"
+  },
+  "participle": {
+   "en": "wanted",
+   "bg": "искан"
+  }
+ },
+ {
+  "id": "a1:645",
+  "infinitive": {
+   "en": "wash",
+   "bg": "мия • измия"
+  },
+  "present": {
+   "en": "I wash · he washes",
+   "bg": "аз мия · той мие"
+  },
+  "continuous": {
+   "en": "he is washing",
+   "bg": "той сега мие"
+  },
+  "past": {
+   "en": "he washed",
+   "bg": "той изми"
+  },
+  "perfect": {
+   "en": "he has washed",
+   "bg": "той е измил"
+  },
+  "future": {
+   "en": "he will wash",
+   "bg": "той ще измие"
+  },
+  "participle": {
+   "en": "washed",
+   "bg": "измит"
+  }
+ },
+ {
+  "id": "a1:43",
+  "infinitive": {
+   "en": "work",
+   "bg": "работя"
+  },
+  "present": {
+   "en": "I work · he works",
+   "bg": "аз работя · той работи"
+  },
+  "continuous": {
+   "en": "he is working",
+   "bg": "той сега работи"
+  },
+  "past": {
+   "en": "he worked",
+   "bg": "той работеше"
+  },
+  "perfect": {
+   "en": "he has worked",
+   "bg": "той е работил"
+  },
+  "future": {
+   "en": "he will work",
+   "bg": "той ще работи"
+  },
+  "participle": {
+   "en": "worked",
+   "bg": "работил"
+  }
+ }
+]

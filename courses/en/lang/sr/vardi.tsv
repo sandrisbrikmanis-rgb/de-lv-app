@@ -141,7 +141,7 @@ a1:145	A1	dreimal	three times	tri puta	DE
 a1:146	A1	dreißig	thirty	trideset	DE
 a1:147	A1	dreizehn	thirteen	trinaest	DE
 a1:148	A1	dritte	third	treći	DE
-a1:149	A1	du	you	ti • Vi	LAB
+a1:149	A1	du	you	ti • vi	LAB
 a1:150	A1	dürfen	be allowed to • may	smeti	DE
 a1:151	A1	Dusche	a shower	tuš	DE
 a1:152	A1	Ecke	a corner	ugao • ćošak	DE
@@ -208,7 +208,7 @@ a1:215	A1	fünfzigste	fiftieth	pedeseti	DE
 a1:216	A1	für	for	za	DE
 a1:217	A1	Fuß	a foot	stopalo	DE
 a1:218	A1	Fußball	football	fudbal	DE
-a1:219	A1	ganz	whole • quite	ceo • potpuno • sasvim	DE
+a1:219	A1	ganz	whole • quite	ceo • sasvim • prilično	LAB
 a1:220	A1	Garage	a garage	garaža	DE
 a1:221	A1	Garten	a garden	bašta • vrt	DE
 a1:222	A1	Gast	a guest	gost	DE
@@ -644,7 +644,7 @@ a1:664	A1	Zigarette	a cigarette	cigareta	DE
 a1:665	A1	Zimmer	a room	soba	DE
 a1:666	A1	Zitrone	a lemon	limun	DE
 a1:667	A1	Zoo	a zoo	zoološki vrt	DE
-a1:668	A1	zu	to	ka • kod	DE
+a1:668	A1	zu	to	ka • kod • u	LAB
 a1:669	A1	Zucker	sugar	šećer	DE
 a1:670	A1	zuerst	first of all	najpre • prvo	DE
 a1:671	A1	Zug	a train	voz	DE
@@ -1236,7 +1236,7 @@ a2:509	A2	folgend	following	sledeći	DE
 a2:510	A2	Form	a shape • a form	oblik • forma	DE
 a2:511	A2	formen	shape	oblikovati	DE
 a2:512	A2	Formular	a form	formular • obrazac	DE
-a2:513	A2	fort	away	dalje • odsutan	DE
+a2:513	A2	fort	away	daleko • odsutan	LAB
 a2:514	A2	fortgehen	go away	otići	DE
 a2:515	A2	Fotograf	a photographer	fotograf	DE
 a2:516	A2	Fotografie	a photograph	fotografija	DE
@@ -1436,7 +1436,7 @@ a2:728	A2	jemals	ever	ikada	DE
 a2:729	A2	jemanden baden	bath	kupati	DE
 a2:730	A2	jener	that	onaj	DE
 a2:732	A2	Job	a temporary job	privremeni posao	LAB
-a2:733	A2	jobben	do casual work	raditi honorarno	DE
+a2:733	A2	jobben	do casual work	raditi povremene poslove	LAB
 a2:734	A2	joggen	jog	džogirati	DE
 a2:735	A2	Jogging	jogging	džogiranje	DE
 a2:736	A2	Joghurt / Jogurt	yogurt	jogurt	DE
@@ -1695,7 +1695,7 @@ a2:1007	A2	Neujahr	New Year	Nova godina	DE
 a2:1008	A2	Nichte	a niece	bratanica • sestričina	DE
 a2:1009	A2	Nichtraucher	a non-smoker	nepušač	DE
 a2:1010	A2	nicken	nod	klimnuti glavom	DE
-a2:1011	A2	niedlich	cute	sladak • drag	DE
+a2:1011	A2	niedlich	cute	sladak • umiljat	LAB
 a2:1012	A2	niedrig	low	nizak	DE
 a2:1014	A2	niesen	sneeze	kijati	DE
 a2:1015	A2	nirgends	nowhere	nigde	DE
@@ -1824,7 +1824,7 @@ a2:1145	A2	Reise	a journey	putovanje	DE
 a2:1146	A2	Reisebüro	a travel agency	turistička agencija	DE
 a2:1147	A2	Reiseführer	a guidebook	vodič	DE
 a2:1148	A2	reisen	travel	putovati	DE
-a2:1149	A2	Reißverschluss	a zip	rajsferšlus • patent zatvarač	DE
+a2:1149	A2	Reißverschluss	a zip	rajsferšlus • patent-zatvarač	LAB
 a2:1150	A2	reiten	ride	jahati	DE
 a2:1151	A2	Religion	a religion	religija • vera	DE
 a2:1152	A2	Rennen	a race	trka	DE
@@ -2543,7 +2543,7 @@ b1:181	B1	aufrecht	upright	uspravan	DE
 b1:182	B1	aufrüsten	arm	naoružati	DE
 b1:183	B1	Aufrüstung	armament	naoružavanje • naoružanje	LAB
 b1:184	B1	Aufsatz	an essay	sastav	DE
-b1:185	B1	Aufschnitt	cold meats	narezak	DE
+b1:185	B1	Aufschnitt	cold meats	hladni narezak • suhomesnati proizvodi	LAB
 b1:187	B1	Aufschwung	a boom	uspon • procvat	DE
 b1:188	B1	Aufsehen	public attention	pažnja • senzacija	DE
 b1:189	B1	Aufsicht	supervision	nadzor	DE
@@ -2658,7 +2658,7 @@ b1:314	B1	Beil	a hatchet	sekirica	LAB
 b1:315	B1	Beilage	a side dish	prilog	DE
 b1:316	B1	Beileid	condolences	saučešće	DE
 b1:317	B1	Beiname	a nickname	nadimak	DE
-b1:319	B1	beiseite	aside	postrani • u stranu	DE
+b1:319	B1	beiseite	aside	u stranu • po strani	LAB
 b1:320	B1	beißend	caustic	jedak • oštar	DE
 b1:321	B1	Beitrag	a contribution	doprinos • prilog	DE
 b1:322	B1	beitragen	contribute	doprineti • doprinositi	DE
@@ -2756,7 +2756,7 @@ b1:427	B1	bewohnen	inhabit	nastanjivati	DE
 b1:428	B1	Bewohner	a resident	stanovnik	DE
 b1:429	B1	Bewunderung	admiration	divljenje	DE
 b1:430	B1	bewusst	conscious	svestan • nameran	DE
-b1:431	B1	bezeichnen	denote	označiti • nazvati	DE
+b1:431	B1	bezeichnen	denote	označavati • označiti	LAB
 b1:432	B1	Bezeichnung	a term	termin • naziv	LAB
 b1:433	B1	beziehen	receive • move into	primati • useliti se	LAB
 b1:434	B1	Beziehung	a relationship	odnos • veza	DE
@@ -3086,7 +3086,7 @@ b1:807	B1	sich ernähren	live on	hraniti se • prehranjivati se	DE
 b1:808	B1	Ernährung	nutrition	ishrana	DE
 b1:809	B1	erneuern	renew	obnoviti	DE
 b1:810	B1	Ernte	a harvest	žetva • berba	DE
-b1:811	B1	ernten	harvest	brati • ubirati	DE
+b1:811	B1	ernten	harvest	žeti • brati	LAB
 b1:812	B1	erobern	conquer	osvojiti	DE
 b1:815	B1	errichten	construct	podići • sagraditi	DE
 b1:816	B1	Ersatz	a substitute	zamena	DE
@@ -3338,7 +3338,7 @@ b1:1093	B1	gestalten	design	oblikovati • uobličiti	DE
 b1:1094	B1	gestatten	permit	dozvoliti • odobriti	DE
 b1:1095	B1	Geste	a gesture	gest	DE
 b1:1096	B1	gestrig	yesterday's	jučerašnji	DE
-b1:1097	B1	Getreide	a cereal	žito	DE
+b1:1097	B1	Getreide	a cereal	žitarica • žito	LAB
 b1:1098	B1	geübt	practised	uvežban • vešt	DE
 b1:1100	B1	Gewächshaus	a greenhouse	staklenik	DE
 b1:1101	B1	Gewalt	violence	nasilje	LAB
@@ -3411,7 +3411,7 @@ b1:1172	B1	hacken	chop	seckati • cepati	DE
 b1:1173	B1	Hacker	a hacker	haker	DE
 b1:1174	B1	Hafer	oats	ovas	DE
 b1:1175	B1	Hagel	hail	grad	DE
-b1:1176	B1	hageln	hail	padati grad	DE
+b1:1176	B1	hageln	hail	padati (o gradu)	LAB
 b1:1177	B1	häkeln	crochet	heklati	DE
 b1:1178	B1	Haken	a hook	kuka • kukica	DE
 b1:1179	B1	Halbinsel	a peninsula	poluostrvo	DE
@@ -3533,7 +3533,7 @@ b1:1318	B1	Hüfte	a hip	kuk	DE
 b1:1319	B1	Hüftgelenk	a hip joint	zglob kuka	DE
 b1:1320	B1	Hüftumfang	a hip measurement	obim kukova	DE
 b1:1321	B1	Hühnerstall	a chicken coop	kokošinjac	DE
-b1:1322	B1	Hühnerzucht	chicken farming	živinarstvo	DE
+b1:1322	B1	Hühnerzucht	chicken farming	uzgoj kokošaka • živinarstvo	LAB
 b1:1323	B1	Hülle	a cover	omotač • navlaka	DE
 b1:1324	B1	Hülse	a shell	čaura	DE
 b1:1325	B1	Hülsenfrucht	a legume	mahunarka	DE
@@ -4107,7 +4107,7 @@ b1:1950	B1	Nachtigall	a nightingale	slavuj	DE
 b1:1951	B1	Nachtklub	a nightclub	noćni klub	DE
 b1:1952	B1	nächtlich	nocturnal	noćni	DE
 b1:1953	B1	Nachwuchs	a younger generation	podmladak • mlada generacija	DE
-b1:1954	B1	Nacken	a nape	potiljak	DE
+b1:1954	B1	Nacken	a nape	zatiljak • potiljak	LAB
 b1:1955	B1	nagen	gnaw	glodati	DE
 b1:1956	B1	sich nähern	approach	približavati se • približiti se	DE
 b1:1957	B1	nähren	nourish	hraniti	DE
@@ -4331,7 +4331,7 @@ b1:2194	B1	Quelle	a source • a spring	izvor	DE
 b1:2195	B1	quer	crosswise	poprečno • popreko	DE
 b1:2197	B1	Querstraße	a side street	poprečna ulica	DE
 b1:2198	B1	quetschen	squeeze	gnječiti • zgnječiti	DE
-b1:2199	B1	Quirl	a whisk	mutilica	DE
+b1:2199	B1	Quirl	a whisk	žica za mućenje • mutilica	LAB
 b1:2200	B1	Rabe	a raven	gavran	DE
 b1:2201	B1	Rache	revenge	osveta	DE
 b1:2203	B1	rächen	avenge	osvetiti	DE
@@ -5082,7 +5082,7 @@ b1:3024	B1	untersuchen	investigate	ispitati • istražiti	DE
 b1:3025	B1	Untersuchung	an investigation	ispitivanje • istraga	DE
 b1:3027	B1	unvernünftig	unreasonable	nerazuman	DE
 b1:3028	B1	unverschämt	impudent	bezobrazan • drzak	DE
-b1:3029	B1	unweit	not far from	nedaleko	DE
+b1:3029	B1	unweit	not far from	nedaleko od	LAB
 b1:3030	B1	Unwetter	bad weather	nevreme	DE
 b1:3031	B1	unwohl	unwell	koji se loše oseća • bolestan	LAB
 b1:3032	B1	uralt	ancient	drevan • prastar	DE
@@ -5399,7 +5399,7 @@ b1:3419	B1	Berufsschule	a vocational school	stručna škola	DE
 b1:3421	B1	Bestätigung	confirmation	potvrda	DE
 b1:3422	B1	betreuen	look after	brinuti se (o nekome) • negovati	LAB
 b1:3423	B1	Betreuer	a carer	negovatelj	LAB
-b1:3425	B1	Betriebsrätin	a works council member	članica radničkog veća	DE
+b1:3425	B1	Betriebsrätin	a works council member	član radničkog veća • članica radničkog veća	LAB
 b1:3426	B1	betrunken	drunk	pijan	DE
 b1:3427	B1	Bikini	a bikini	bikini	DE
 b1:3428	B1	Biologie	biology	biologija	DE
@@ -5968,7 +5968,7 @@ b2:300	B2	Braunkohle	brown coal	mrki ugalj • lignit	DE
 b2:301	B2	Brettsegeln	windsurfing	jedrenje na dasci	DE
 b2:302	B2	Briefbombe	a letter bomb	pismo-bomba	DE
 b2:303	B2	brillant	brilliant	briljantan • odličan	DE
-b2:304	B2	brüten	brood	ležati na jajima • razmišljati	DE
+b2:304	B2	brüten	brood	ležati na jajima • sumorno razmišljati	LAB
 b2:305	B2	Buche	a beech	bukva	DE
 b2:306	B2	Buchführer	a bookkeeper	knjigovođa	DE
 b2:307	B2	Buchführung	bookkeeping	knjigovodstvo	DE
@@ -6080,7 +6080,7 @@ b2:437	B2	Drehbank	a lathe	strug	DE
 b2:438	B2	Drehbleistift	a propelling pencil	tehnička olovka	DE
 b2:439	B2	Drehung	a rotation	okretanje • obrtaj	DE
 b2:440	B2	Dreisprung	triple jump	troskok	DE
-b2:441	B2	dreschen	thresh	vršiti	DE
+b2:441	B2	dreschen	thresh	vršiti (žito)	LAB
 b2:442	B2	Dressman	a male model	maneken	DE
 b2:443	B2	dringen	penetrate • insist on	prodirati • insistirati	LAB
 b2:444	B2	Drogensucht	drug addiction	narkomanija	DE
@@ -6243,7 +6243,7 @@ b2:618	B2	Entbindung	childbirth • release	porođaj • oslobađanje	LAB
 b2:619	B2	entehren	dishonour	obeščastiti • osramotiti	DE
 b2:620	B2	enteignen	expropriate	eksproprisati • oduzeti imovinu	DE
 b2:621	B2	enterben	disinherit	razbaštiniti	DE
-b2:622	B2	entfallen	be omitted • slip one's mind	otpasti • zaboraviti	DE
+b2:622	B2	entfallen	be omitted • slip one's mind	biti izostavljen • biti zaboravljen	LAB
 b2:623	B2	entfalten	unfold	razmotati • razviti	DE
 b2:624	B2	sich entfalten	open up	razviti se • otvoriti se	DE
 b2:625	B2	entflammen	kindle	zapaliti • oduševiti • planuti	DE
@@ -6337,7 +6337,7 @@ b2:727	B2	erzürnen	infuriate	razgneviti • razljutiti	DE
 b2:728	B2	Esche	an ash	jasen	DE
 b2:729	B2	Espe	an aspen	jasika	DE
 b2:730	B2	Etat	a budget	budžet	DE
-b2:731	B2	europaweit	Europe-wide	širom Evrope	DE
+b2:731	B2	europaweit	Europe-wide	sveevropski • širom Evrope	LAB
 b2:732	B2	Euter	an udder	vime	DE
 b2:734	B2	Exekutive	the executive	izvršna vlast	DE
 b2:735	B2	Exil	exile	izgnanstvo • egzil	DE
@@ -6392,7 +6392,7 @@ b2:791	B2	Firmenkapital	company capital	kapital firme	DE
 b2:792	B2	Handelsfirma	a trading company	trgovinska firma • trgovačko preduzeće	DE
 b2:793	B2	Lieferfirma	a supplier	dobavljač • firma dobavljač	DE
 b2:794	B2	Flachs	flax	lan	DE
-b2:795	B2	Flaum	down	paperje • pahuljice	DE
+b2:795	B2	Flaum	down	paperje	LAB
 b2:796	B2	flauschig	fluffy	paperjast • mekan	DE
 b2:797	B2	flechten	plait	plesti • uplitati	DE
 b2:798	B2	fleckig	stained • blotchy	umrljan • pegav • išaran	DE
@@ -6782,7 +6782,7 @@ b2:1215	B2	lästig	bothersome	dosadan • naporan	DE
 b2:1216	B2	latent	latent	latentan • skriven	DE
 b2:1217	B2	lauern	lie in wait	vrebati	DE
 b2:1218	B2	Staffellauf	a relay race	štafeta	DE
-b2:1219	B2	Laufmasche	a ladder	pobegla očica	DE
+b2:1219	B2	Laufmasche	a ladder	pobegla žica (na čarapama)	LAB
 b2:1220	B2	Laufsteg	a catwalk	modna pista	DE
 b2:1221	B2	Laufwerk	a disk drive	disk jedinica • pogon	DE
 b2:1222	B2	lauschen	listen carefully • eavesdrop	osluškivati • prisluškivati	DE
@@ -6995,7 +6995,7 @@ b2:1438	B2	penibel	fastidious	pedantan • sitničav	DE
 b2:1439	B2	Penis	a penis	penis	DE
 b2:1440	B2	Personalakte	a personnel file	personalni dosije	DE
 b2:1441	B2	Pfahlbau	a stilt house	sojenica	DE
-b2:1442	B2	pfänden	impound	zapleniti • popisati imovinu	DE
+b2:1442	B2	pfänden	impound	zapleniti	LAB
 b2:1443	B2	Pfandschein	a pawn ticket	priznanica zalagaonice	DE
 b2:1444	B2	Pflichtbesuch	a courtesy call	kurtoazna poseta	DE
 b2:1445	B2	pfuschen	do shoddy work • botch	fušariti • šeprtljati	DE
@@ -7442,7 +7442,7 @@ b2:1946	B2	Verstorbene	deceased	pokojnik • preminuli	DE
 b2:1947	B2	Versuchung	a temptation	iskušenje	DE
 b2:1948	B2	vertagen	adjourn	odložiti • prekinuti (sednicu)	LAB
 b2:1949	B2	vertiefen	deepen	produbiti	DE
-b2:1950	B2	Vertretung	substitution • representation	zamena • predstavništvo • zastupanje	DE
+b2:1950	B2	Vertretung	substitution • representation	zamena • zastupanje	LAB
 b2:1951	B2	verwalten	administer	upravljati	DE
 b2:1952	B2	verwandeln	transform	pretvoriti • preobraziti	DE
 b2:1954	B2	verweilen	linger	zadržati se	DE
@@ -7599,7 +7599,7 @@ b2:2141	B2	Perspektive	a perspective	perspektiva	DE
 b2:2143	B2	Trompete	a trumpet	truba	DE
 b2:2144	B2	schwindlig	dizzy	ošamućen	DE
 b2:2145	B2	abwischen	wipe off	obrisati	DE
-b2:2146	B2	Knecht	a farmhand	sluga	DE
+b2:2146	B2	Knecht	a farmhand	sluga (na imanju)	LAB
 b2:2147	B2	Reiz	appeal	draž	DE
 b2:2148	B2	Pasta	pasta	testenina	DE
 b2:2149	B2	Magd	a maid	sluškinja	DE
@@ -7671,7 +7671,7 @@ b2:2236	B2	medizinisch	medical	medicinski	DE
 b2:2241	B2	wegnehmen	take away	oduzeti	DE
 b2:2242	B2	Herrgott	Lord God	Gospod Bog	DE
 b2:2243	B2	segnen	bless	blagosloviti	DE
-b2:2244	B2	ausreden	finish speaking • have your say	završiti govor	DE
+b2:2244	B2	ausreden	finish speaking • have your say	završiti misao • reći svoje	LAB
 b2:2246	B2	Feigling	a coward	kukavica	DE
 b2:2247	B2	sexuell	sexual	seksualan	DE
 b2:2248	B2	vorbeikommen	drop by	navratiti	DE
@@ -7699,7 +7699,7 @@ b2:2275	B2	Experiment	an experiment	eksperiment	DE
 b2:2276	B2	verschaffen	procure	pribaviti	DE
 b2:2277	B2	Fluch	a curse	kletva	DE
 b2:2278	B2	dramatisch	dramatic	dramatičan	DE
-b2:2279	B2	Besitz	a possession	posed	DE
+b2:2279	B2	Besitz	a possession	vlasništvo • posed	LAB
 b2:2280	B2	Spion	a spy	špijun	DE
 b2:2282	B2	Ewigkeit	eternity	večnost	DE
 b2:2283	B2	vorgehen	take action	preduzeti nešto • delovati	LAB
@@ -7927,8 +7927,8 @@ b2:2562	B2	bemerkenswert	remarkable	izvanredan	DE
 b2:2563	B2	Abschaum	scum	ološ	DE
 b2:2564	B2	andermal	another time	drugi put	DE
 b2:2566	B2	hinrichten	execute	pogubiti	DE
-b2:2567	B2	Profil	a profile	nezamisliv	LAB
-b2:2568	B2	unfassbar	inconceivable	neverovatan	DE
+b2:2567	B2	Profil	a profile	profil	DE
+b2:2568	B2	unfassbar	inconceivable	nezamisliv	LAB
 b2:2569	B2	weltweit	worldwide	širom sveta	DE
 b2:2571	B2	zukommen	come towards	približiti se	DE
 b2:2572	B2	Perle	a pearl	biser	DE
@@ -7957,7 +7957,7 @@ b2:2596	B2	programmieren	program	programirati	DE
 b2:2597	B2	futtern	scoff	žderati • klopati	LAB
 b2:2598	B2	Autopsie	an autopsy	obdukcija	DE
 b2:2599	B2	durchgeknallt	bonkers	šašav	DE
-b2:2600	B2	vorwerfen	reproach	predbacivati	DE
+b2:2600	B2	vorwerfen	reproach	prebacivati (nekome) • zamerati	LAB
 b2:2601	B2	vornehm	distinguished	ugledan • otmen	LAB
 b2:2602	B2	ansetzen	schedule	zakazati	LAB
 b2:2603	B2	provozieren	provoke	provocirati	DE
@@ -8123,7 +8123,7 @@ b2:2798	B2	Sultan	a sultan	sultan	DE
 b2:2800	B2	wegschicken	send away	otpraviti	DE
 b2:2801	B2	Anhang	an appendix • an attachment	prilog	DE
 b2:2802	B2	Turnier	a tournament	turnir	DE
-b2:2803	B2	Enge	narrowness	tesnost	DE
+b2:2803	B2	Enge	narrowness	skučenost • tesnoća	LAB
 b2:2804	B2	Nickerchen	a nap	dremež	DE
 b2:2805	B2	hierbei	in doing so	pritom	DE
 b2:2806	B2	rummachen	snog	ljubiti se	DE
@@ -8596,7 +8596,7 @@ c1:472	C1	sesshaft	settled	stalno nastanjen • sedelački	LAB
 c1:473	C1	Sinfonieorchester	a symphony orchestra	simfonijski orkestar	DE
 c1:475	C1	Konfliktsituation	a conflict situation	konfliktna situacija	DE
 c1:476	C1	Krisensituation	a crisis situation	krizna situacija • kriza	DE
-c1:477	C1	Sommersonnenwende	a summer solstice	letnji solsticij	DE
+c1:477	C1	Sommersonnenwende	a summer solstice	letnja dugodnevica • letnji solsticijum	LAB
 c1:478	C1	Sonnenfinsternis	a solar eclipse	pomračenje Sunca	DE
 c1:479	C1	Spitzenleistung	a top performance	vrhunsko dostignuće • rekord	DE
 c1:480	C1	Staatsangehörige	a national	državljanin	DE
@@ -8671,7 +8671,7 @@ c1:555	C1	wiederherstellen	restore	obnoviti • restaurirati	DE
 c1:556	C1	zusammenfallen	collapse • coincide	srušiti se • poklopiti se	DE
 c1:557	C1	zusammenstellen	compile	sastaviti	DE
 c1:558	C1	Zuschlag	a surcharge • a supplement	doplata • dodatak	DE
-c1:559	C1	beziehen auf	relate to	primeniti na • odnositi se na	DE
+c1:559	C1	beziehen auf	relate to	odnositi se na • povezati sa	LAB
 c1:561	C1	unterstellen	insinuate	insinuirati • aludirati	LAB
 c1:564	C1	aufrechterhalten	maintain	održavati • održati	DE
 c1:565	C1	Hektar	a hectare	hektar	DE
