@@ -42,7 +42,7 @@ H+=f'<h1>Tās pašas kļūdas vācu, spāņu un Meksikas kursā: {len(R)} vietas
 for t,q in (('Vācu kurss',[r for r in R if r[0][:4]=='data']),('Spāņu kurss',[r for r in R if r[0][:7]=='courses' and '/mx/' not in r[0]]),('Meksikas kurss',[r for r in R if '/mx/' in r[0]])):
     H+=f'<h2>{t} ({len(q)})</h2>'
     for f,n,a,b,y in q:
-        c+=1;l=lv(f,int(n),a);nl+=not l
+        c+=1;l=lv(f,int(n),b if IELIKTS and not f.endswith('.txt') else a);nl+=not l
         if not l:print('bez LV',f,n,a[:80])
         u,v=cl(a),cl(b);H+=f'<div><p><strong>{c}.</strong> Latviski: {html.escape(re.sub("[*_]","",l) or "—")}</p><p>Bija: {mk(u,v,"v")}</p><p>Ir: {mk(v,u,"j")}</p><p><small>Iemesls: {html.escape(y)}</small></p></div>'
 open('bib/FI/Somu citi kursi - priekšlikumi.html','w').write(H);print(c,'bez LV',nl)
