@@ -10,6 +10,6 @@ Izlasi `/home/claude/de-lv-app/courses/en/cards/tulk/<l>/NOTEIKUMI.md` un `/mnt/
 - Kur angliski kolonna ir tukša/(nav), arī tev tukša; kur ir, tev jābūt. Izmanto VĀCU KURSĀ formas, ja nozīme sakrīt. Katru neregulāru formu pārbaudi vārdnīcā.
 
 
-**Kārtība:** pagaidu failus raksti tikai savā mapē `mktemp -d /home/claude/w/tmp-XXXXXX` (nevis tieši /tmp: tur strādā arī citi). Tīklu nelieto. **Atbildes ziņa: tikai VIENA rinda** (piem. „gatavs: 1109 rindas, D 3, S 7”); viss pārējais ir failos, jautājumus par visu valodu raksti /home/claude/w/<l>/jautajumi.txt (pieliec beigās). Dzēs tikai savu pagaidu mapi, nekad `tmp-*`.
+**Kārtība:** pagaidu failus raksti tikai savā mapē `mktemp -d /home/claude/w/tmp-XXXXXX` (nevis tieši /tmp: tur strādā arī citi). Ko bibliotēka neapstiprina, pārbaudi vārdnīcā internetā (WebFetch, normas vārdnīca; ar pauzēm, bloķētas lapas neapiet). **Atbildes ziņa: tikai VIENA rinda** (piem. „gatavs: 1109 rindas, D 3, S 7”); viss pārējais ir failos, jautājumus par visu valodu raksti /home/claude/w/<l>/jautajumi.txt (pieliec beigās). Dzēs tikai savu pagaidu mapi, nekad `tmp-*`.
 
 Valodām tr, pl, it, es ir arī PONS vārdnīca (tikai pārbaudei, bez tīkla): `python3 /home/claude/w/pons/pons.py <l> vārdi…` (uz vācu val.) un `… <l> --de vācu vārdi…`. Lieto to PIRMO; ja tā nozīmi apstiprina, „!” neliec. Ja nav „00 Par valodu.md”, tas nav jāpiemin.

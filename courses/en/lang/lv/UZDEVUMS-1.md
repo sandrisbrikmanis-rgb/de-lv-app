@@ -1,7 +1,7 @@
 # LV vārdi, 1. palīgs (raksta)
 Izlasi `courses/en/lang/RULES-lang.md`. Tad pilnībā, rindu pa rindai, izlasi savu failu `/home/claude/w/lv/v-NN.txt` (Read, pa daļām līdz beigām; ~740 rindas).
 Rinda: id|angļu vārds (US = ASV vārds)|vārdšķira|vācu vārds|TAGAD: latviešu glosa|P: kursa autora piezīme|CITUR: tas pats angļu vārds citā rindā|DUBL: kursā izlaistie vācu vārdi ar to pašu angļu vārdu un viņu glosas|DE-LV: vārdnīca|W: angļu Vikivārdnīcas latviešu tulkojumi.
-Pārbaudei bez tīkla: `python3 /home/claude/de-lv-app/courses/en/tools/lang_mekle.py en <angļu vārdi>` · `… lv <latviešu vārdi>` (Tēzaurs) · `… de <vācu vārdi>` (DE–LV vārdnīca). Var dot vairākus vārdus uzreiz; savāc sarakstu un meklē partijām. Tīklu nelieto.
+Pārbaudei bez tīkla: `python3 /home/claude/de-lv-app/courses/en/tools/lang_mekle.py en <angļu vārdi>` · `… lv <latviešu vārdi>` (Tēzaurs) · `… de <vācu vārdi>` (DE–LV vārdnīca). Var dot vairākus vārdus uzreiz; savāc sarakstu un meklē partijām. Ko bibliotēka neapstiprina, pārbaudi vārdnīcā internetā (WebFetch, normas vārdnīca; ar pauzēm, bloķētas lapas neapiet).
 **Latviešu tekstus pārbauda lietotājs, dzimtās valodas runātājs. Tāpēc maini tikai to, kas angļu vārdam tiešām neder vai ir nepilnīgs/pārprotams.** Neraksti labojumus gaumes dēļ.
 Izlemts, NEMAINĪT: maldīšanās • pārpratums; daiļrunīgs; laikā (binnen); kult labību; mainīt • pārgrozīt • pārtaisīt; pabeigt runāt; asprātīgs • ar asu prātu • attapīgs; turēt • noturēt • saturēt; nelikumīgs; datubāze; tunelis (Unterführung). Angļu kursam jau izlemts un tiks ielikts: b2:35 noraidīt, b1:2525 būt vainīgam, b1:455 urīnpūslis • tulzna (ar šķidrumu), b1:2558 tulzna (sacietējusi āda).
 Raksti DIVUS failus (Write):

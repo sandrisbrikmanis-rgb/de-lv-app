@@ -7,7 +7,7 @@ Vācu valodai (de) bibliotēkas nav: lieto `python3 /home/claude/de-lv-app/cours
 Raksti `/home/claude/w/<l>/rev/r-NN.txt`: `id|ieteiktā glosa|D/S (droša kļūda / šaubas)|iemesls latviski; avots`. Neko citu nemaini un nelasi citus šīs mapes failus.
 
 
-**Kārtība:** pagaidu failus raksti tikai savā mapē `mktemp -d /home/claude/w/tmp-XXXXXX` (nevis tieši /tmp: tur strādā arī citi). Tīklu nelieto. **Atbildes ziņa: tikai VIENA rinda** (piem. „gatavs: 1109 rindas, D 3, S 7”); viss pārējais ir failos, jautājumus par visu valodu raksti /home/claude/w/<l>/jautajumi.txt (pieliec beigās). Dzēs tikai savu pagaidu mapi, nekad `tmp-*`.
+**Kārtība:** pagaidu failus raksti tikai savā mapē `mktemp -d /home/claude/w/tmp-XXXXXX` (nevis tieši /tmp: tur strādā arī citi). Ko bibliotēka neapstiprina, pārbaudi vārdnīcā internetā (WebFetch, normas vārdnīca; ar pauzēm, bloķētas lapas neapiet). **Atbildes ziņa: tikai VIENA rinda** (piem. „gatavs: 1109 rindas, D 3, S 7”); viss pārējais ir failos, jautājumus par visu valodu raksti /home/claude/w/<l>/jautajumi.txt (pieliec beigās). Dzēs tikai savu pagaidu mapi, nekad `tmp-*`.
 
 Islandiešu valodai (is) BÍN darbojas bez tīkla: `python3 -c "from islenska import Bin; print(Bin().lookup('vārds')[1][:3])"` (tukšs = formas nav). Glosa ar defisi (iðnaðar-) atļauta tikai tad, ja īpašības vārda nav.
 Ja vārds paliek, kā ir, r-failā to neraksti.
