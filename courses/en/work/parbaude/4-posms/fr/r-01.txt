@@ -1,0 +1,10 @@
+a1:94|demande|D|„enfant” = bērns; request = lūgums; samainīts ar a1:314; meklet.py --no en request (demande)
+a1:314|enfant|D|„demande” = lūgums; child = bērns; samainīts ar a1:94; meklet.py --no en child (enfant)
+a1:139|ce • cette|S|vārdšķira: „celui-ci” ir vietniekvārds (this one), te noteicējs pirms lietvārda; tāpat labots a1:300; meklet.py (celui-ci = pron)
+a1:199|libre|S|„gratuit” = bez maksas, bet domātā nozīme ir „nav ierobežots, pieejams” (LV brīvs); meklet.py (gratuit = free of charge)
+a1:205|tôt • précoce|S|early te ir īpašības vārds, „tôt” ir tikai apstākļa vārds; sal. a1:569 „tard • tardif”; meklet.py (précoce = adj, early)
+a1:207|petit déjeuner|S|pamatforma ir bez defises; „petit-déjeuner” ir tikai rakstības variants, un a1:208 ir „petit déjeuner”; meklet.py
+a2:50|cliquer sur|S|click on = cliquer sur; bez „sur” trūkst „on”; meklet.py --no en click („(sur) cliquer”)
+a2:53|occasion • raison|S|occasion = gadījums, notikums; „raison” (iemesls) pirmajā vietā nāk no vācu Anlass; meklet.py --no en occasion (occasion)
+a2:106|structure • création|S|a structure (kā kaut kas uzbūvēts) = structure; „construction” = būvēšana, būve; meklet.py --no en structure
+a2:167|pièce d'identité • carte d'identité|S|„carte” viens pats = jebkura karte; ID card = carte d'identité; meklet.py (carte d'identité = ID card)
