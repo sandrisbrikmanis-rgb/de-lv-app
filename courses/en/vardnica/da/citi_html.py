@@ -45,7 +45,7 @@ for t,q in (('Vācu kurss',[r for r in R if r[0][:4]=='data']),('Spāņu kurss',
     H+=f'<h2>{t} ({len(q)})</h2>'
     for f,n,a,b,y in q:
         c+=1;l=lv(f,int(n),b if IELIKTS and not f.endswith('.txt') else a);nl+=not l
-        if not l and 'blyant der fra' in a+b.replace('dér','der'):l='Viņam nav rakstāmgalda.';nl-=1
+        if not l and 'blyant der fra' in a+b.replace('dér','der'):l='Noliec to zīmuli!';nl-=1
         if not l:print('bez LV',f,n,a[:80])
         u,v=cl(a),cl(b);H+=f'<div><p><strong>{c}.</strong> Latviski: {html.escape(re.sub("[*_]","",l) or "—")}</p><p>Bija: {mk(u,v,"v")}</p><p>Ir: {mk(v,u,"j")}</p><p><small>Iemesls: {html.escape(y)}</small></p></div>'
 open('bib/DA/Dāņu citi kursi - priekšlikumi.html','w').write(H);print(c,'bez LV',nl)
