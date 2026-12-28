@@ -70,6 +70,7 @@ a2:113	призывать • призвать (что-то сделать)	N	п
 a2:115	сдаваться • сдаться • отказываться • отказаться (от чего-то)	A	trūka „stop doing something”; bibl. отказываться
 a2:116	всходить • взойти (о солнце) • открываться • открыться	R	trūka „rise”; bibl. --no rise = всходить, взойти
 a2:118	поднимать • поднять • сохранять • сохранить	N	отменять = cancel; trūka „keep”; bibl. сохранять = keep
+a2:124	доводить до кипения • довести до кипения	2S	bring to the boil = uzvārīt līdz vārīšanās punktam; кипятить = arī vārīt ilgāk; bibl. bring to a boil = довести до кипения
 a2:132	запись • приём	N	снимок = photo, tikai vācu Aufnahme; secība kā angļu ierakstā
 a2:136	расстраивать • расстроить • волновать • взволновать	A	trūka galvenās nozīmes „apbēdināt”; bibl. --no upset
 a2:145	размораживать • разморозить • оттаивать • оттаять	A	trūka nepārejošās nozīmes (atkust); bibl. оттаивать = thaw
@@ -95,8 +96,9 @@ a2:318	за это • взамен	P	„для этого” = for that (a2:330
 a2:321	с этим • с помощью этого	A	NOZĪME: using that; bibl. с помощью
 a2:329	впереди • спереди	P	„перед этим” = pirms tam (laiks); bibl. спереди = at the front
 a2:336	сладкий перец • паприка	F	secība kā angļu ierakstā: pepper, tad paprika
-a2:337	молодой человек	P	юноша tikai vīrietis, подросток = teenager; bibl. --no youth (young person)
+a2:337	молодой человек • девушка	2S	a young person abiem dzimumiem; молодой человек parasti = jauns vīrietis; bibl. молодой человек = young man, lad (bet arī youth (young person))
 a2:344	прямой	N	īpašības vārds; прямо = apstākļa vārds (a1:231)
+a2:359	вон там • на той стороне	2S	trūka „over there” (tur pāri); напротив = pretī, bibl. opposite; bibl. вон там = over there
 a2:363	тёмный	N	неясный = unclear
 a2:364	тонкий • худой	A	also slim of people; bibl. худой = thin
 a2:368	отправлять электронное письмо • отправить электронное письмо	P	send an email = sūtīt vēstuli; „по электронной почте” ir b1:3555; bibl. --no email
@@ -147,6 +149,7 @@ a2:907	косметика • макияж	P	„грим” = skatuves grims; en
 a2:908	художник • маляр	A	trūka „krāsotājs”; „живописец” ir tas pats, kas художник; en-Vikivārdnīca (painter = маляр)
 a2:928	в основном • по большей части	P	„чаще всего” = visbiežāk; en-Vikivārdnīca (mostly)
 a2:994	продукт питания	F	angļu vārds vienskaitlī; vārds jau ir TAGAD
+a2:997	гражданство • национальность	2S	domātā nozīme „citizenship or ethnic group”; „национальность” krieviski parasti ir tikai etniskā piederība (pavalstniecības nozīmē reti), trūka pavalstniecības; en-Vikivārdnīca (гражданство = citizenship, nationality)
 a2:1064	невезение • неудача	P	„неудача” pirmkārt ir neizdošanās (failure); en-Vikivārdnīca (bad luck = невезение)
 a2:1117	чек • квитанция	A	trūka parastā veikala čeka; en-Vikivārdnīca (receipt), DUBL
 a2:1129	пространство • место	P	„помещение” = telpa ēkā (room); space = brīva vieta; en-Vikivārdnīca (space)
@@ -171,6 +174,7 @@ a2:1386	быть верным • соответствовать	N	„голос
 a2:1390	ткань • вещество	N	„материал” = material (a2:918); vārdi jau ir TAGAD
 a2:1404	чулок	N	„носок” = sock (a1:560); vārds jau ir TAGAD
 a2:1414	классная доска • табличка	P	„плитка” = flīze; en-Vikivārdnīca (blackboard = классная доска, plaque = табличка)
+a2:1418	пихта • ель	2S	fir precīzi ir „пихта” (baltegle), „ель” pirmkārt ir spruce (a2:487), tāpēc secība jāmaina; en-Vikivārdnīca (fir = пихта)
 a2:1419	рождественская ёлка	N	„ель” = egle mežā (a2:487); vārds jau ir TAGAD
 a2:1422	книга в мягкой обложке	P	te mīksti vāki, nevis kabatas izmērs; en-Vikivārdnīca (paperback)
 a2:1426	технология • техника	P	galvenā nozīme „технология”; en-Vikivārdnīca (technology), DUBL
@@ -178,8 +182,10 @@ a2:1429	часть • деталь	N	„кусок” = gabals (piece); vārdi 
 a2:1430	делиться • поделиться • делить • разделить	R	trūka share = dalīties; en-Vikivārdnīca (share = делиться)
 a2:1441	глубокий	N	„низкий” = zems (vācu tief); vārds jau ir TAGAD
 a2:1443	плотник • столяр	A	trūka galvenā „namdaris”; en-Vikivārdnīca (carpenter)
+a2:1449	кастрюля • горшок	2S	domātā nozīme vispirms ir katls ēdiena gatavošanai, „горшок” ir māla vai puķu pods, tāpēc secība jāmaina; en-Vikivārdnīca (кастрюля = saucepan, pot)
 a2:1454	полный • полностью	R	trūka īpašības vārda; „полный” jau a1:633
 a2:1462	гроздь винограда	P	„виноград” = vīnogas; en-Vikivārdnīca (гроздь = a cluster of grapes)
+a2:1474	платок (на голову) • косынка	2S	„платок” viens pats ir arī kabatlakats (носовой платок); en-Vikivārdnīca (headscarf = платок, косынка)
 a2:1479	бумажный пакет	P	„пакет” parasti ir plastmasas; en-Vikivārdnīca (paper bag)
 a2:1490	напрасно	N	„бесплатно” = bez maksas (vācu umsonst); vārds jau ir TAGAD
 a2:1500	урок (в школе) • занятие	A	trūka parastā vārda mācību stundai; en-Vikivārdnīca (lesson, period = урок); b2:2315 „урок” ir cita nozīme
@@ -217,6 +223,7 @@ b1:88	разбиваться • разбиться • терпеть круш�
 b1:89	чередоваться • делать по очереди	P	сменить = replace; bibl. en take turns
 b1:96	вена • кровеносный сосуд	R	trūka „blood vessel”; bibl. en blood vessel
 b1:106	отделение неотложной помощи • поликлиника	R	nodaļa slimnīcā un ambulatorā iestāde; bibl. en emergency department, RU поликлиника
+b1:115	положительный отклик	2S	„отклик” = jebkāda reakcija; trūkst „positive”; bibl. RU отклик = response, reaction
 b1:116	связывать • связать • соединять • соединить	P	привязывать = piesiet (tie to); link = savienot; bibl. en link/RU связывать
 b1:130	предлагать • предложить	N	побуждать = prompt, ne propose; bibl. RU
 b1:133	вызывать • вызвать • причинять • причинить	P	cause plašāks; bibl. en cause
@@ -225,9 +232,13 @@ b1:158	привод • движущая сила	P	двигатель = engine;
 b1:174	лёгкая атлетика	P	атлетика par plašu; US track and field; DUBL
 b1:187	бум • экономический подъём	P	подъём viens pats = rise (b1:190); bibl. en boom
 b1:188	внимание общественности	P	внимание = attention; trūka „public”; bibl. RU
+b1:200	расстраиваться • расстроиться • волноваться	2S	get upset parasti = расстраиваться (sarūgtināties); „волноваться” drīzāk = be worried; valodas izjūta, bibl. to tieši nerāda
+b1:206	выражать • выразить • высказывать • высказать	2S	express (jūtas, domas) pamatvārds = выражать; высказывать tikai vārdos; bibl. RU выражать = to express, to convey
 b1:207	высказываться • высказаться • комментировать • прокомментировать	A	comment = arī komentēt; bibl. en comment
 b1:212	произносить • произнести	N	высказывать = express, ne pronounce; bibl. RU
 b1:213	выдавать • выдать • выставлять • выставить	R	trūka „exhibit”; bibl. RU выставлять
+b1:218	выполнять • выполнить • осуществлять • осуществить	2S	perform a duty = выполнять обязанность; „осуществлять” pie pienākuma neder labi; bibl. RU выполнять = to carry out, to perform
+b1:225	отрывок • выписка	2S	extract NOZĪME „passage or excerpt”; „выписка” ir tikai izraksts no dokumenta; bibl. RU отрывок = fragment, extract, passage
 b1:259	потребность • требование	A	requirement = arī prasība; bibl. RU требование
 b1:264	угощаться • угоститься • брать самому	P	„обслуживать себя” ir kalks; bibl. en help oneself
 b1:275	состояние здоровья	P	самочувствие = pašsajūta; bibl. RU состояние
@@ -245,6 +256,7 @@ b1:375	получать • получить • добывать • добыт
 b1:379	постановлять • постановить • решать • решить	P	formāls lēmums, atšķirt no decide (b1:2); bibl. en resolve
 b1:380	решение • резолюция	A	resolution = sapulces rezolūcija; bibl. RU резолюция
 b1:392	улучшаться • улучшиться • поправляться • поправиться	A	get better = arī izveseļoties; bibl. RU поправляться
+b1:410	компания • предприятие	2S	company (firma) parastais vārds = компания; предприятие = enterprise; bibl. RU компания = company, corporation
 b1:421	двигать • двинуть • двигаться • двинуться	A	move ir arī nepārejošs; bibl. RU
 b1:426	принимать гостей • угощать • угостить	P	entertain guests = uzņemt viesus; bibl. RU
 b1:430	в сознании • осознанный	P	conscious = pie samaņas, apzināts; bibl. RU
@@ -282,6 +294,7 @@ b1:739	приём • получение	P	a reception = pieņemšana; bibl. en 
 b1:753	по направлению к • навстречу	A	towards = virzienā uz; bibl. RU
 b1:764	развивать • развить • развиваться • развиться	A	develop ir arī nepārejošs; bibl. RU развиваться
 b1:788	хватать • схватить • захватывать • захватить	A	trūka „sagrābt ar varu”; bibl. RU захватывать
+b1:807	питаться (чем-либо) • жить на (что-либо)	2S	NOZĪME „food or income”: „питаться” sedz tikai pārtiku; PONS live on = von etw leben
 b1:824	урожай • доход	P	прибыль = profit; yield = raža, ienesīgums; bibl. en yield
 b1:831	расширять • расширить • расширяться • расшириться	A	expand ir arī nepārejošs; bibl. RU расширяться
 b1:839	довольно много	P	несколько = some, a few; bibl. en quite a few
@@ -308,11 +321,13 @@ b1:1097	злак • зерновая культура	P	a cereal = graudaugs vi
 b1:1146	древесный уголь	P	charcoal = kokogles, ne tikai grilam; meklet RU: charcoal
 b1:1165	имение • усадьба	P	an estate = lauku īpašums; „имущество” ir manta; meklet RU: estate, manor
 b1:1169	прядь волос	N	„пучок волос” ir matu kušķis vai mezgls, ne lock; vārds jau bija glosā
+b1:1182	на неполный рабочий день	2S	part-time te ir apstākļa vārds, bet glosa ir lietvārda vārdkopa („nepilna darba diena”); vārdkopas vārdnīcā nav
 b1:1196	почерк	N	„рукопись” = manuscript; meklet RU: почерк = handwriting
 b1:1213	лестничная клетка	P	„вестибюль, прихожая” = hall; te kāpņu telpa; meklet RU: staircase (stairway)
 b1:1214	домохозяйство • домашнее хозяйство	P	household = cilvēki, kas dzīvo kopā; meklet RU: домохозяйство = household
 b1:1224	скоба (для степлера) • скрепка (для степлера)	P	скрепка viena pati = paper clip; te skavotāja skava; meklet RU: staple
 b1:1226	целый • неповреждённый • невредимый	P	intact = nebojāts, „здоровый” neder; meklet RU: intact, undamaged
+b1:1250	варочная поверхность	2S	hob = visa plīts virsma, „конфорка” ir viens riņķis (burner); meklet RU: конфорка = ring, burner
 b1:1253	приходить сюда • прийти сюда	P	come here = nākt šurp; DUBL
 b1:1262	для этого • с этой целью	N	„к тому же, кроме того” = besides; meklet RU: to that end
 b1:1290	молодожёны • жених и невеста	P	bride and groom = līgava un līgavainis; „свадебная пара” ir kalks no Brautpaar; meklet RU: rakstība ir
@@ -356,6 +371,7 @@ b1:1806	промежуток • пробел • брешь	A	gap parasti = п�
 b1:1814	худощавый • худой • постный (о мясе)	A	lean par gaļu; meklet RU: lean (of meat)
 b1:1815	магия • волшебство	A	DUBL; meklet RU: magic
 b1:1823	агент по недвижимости • маклер	P!	estate agent, „агент” viens pats pārāk plašs; vārdkopa vārdnīcā nav
+b1:1848	мера • мероприятие	2S	measure = solis mērķa sasniegšanai, vispirms „мера”; „мероприятие” mūsdienās pirmkārt ir pasākums (event); meklet RU: мера = measure, step, action
 b1:1860	что касается меня • ради меня	P!	„из-за меня” = because of me, „пожалуй” = perhaps; vārdkopa vārdnīcā nav
 b1:1861	справляться • справиться • овладевать • овладеть	R	trūka „master”; meklet RU: овладевать = to master
 b1:1867	человечный • гуманный	P	„человеческий” = human; meklet RU: humane
@@ -363,12 +379,14 @@ b1:1870	выставка-ярмарка • отраслевая выставк�
 b1:1882	брать с собой • взять с собой	P!	take along = ņemt līdzi; vārdkopa vārdnīcā nav
 b1:1884	жалость • сострадание	P	pity = жалость, „сочувствие” = sympathy (b1:1883); meklet RU: pity
 b1:1890	травля • запугивание	P	bullying nav „психологический террор”; meklet RU: bullying
+b1:1915	автомобильный и мотоциклетный спорт • автоспорт	2D	„мотоспорт” krievu valodā ir tikai motociklu sports (мотоциклетный спорт), motorsport ietver autosportu; meklet RU: motorsport = автоспорт
 b1:1929	живой • оживлённый • бодрый	P	lively = rosīgs, dzīvs; DUBL; meklet RU: lively
 b1:1935	обескураженный • упавший духом	P	„малодушный” = faint-hearted (b1:1530); meklet RU: обескуражить = to discourage, упасть духом = lose heart
 b1:1949	недостаток	N	„ущерб” = damage; palikušais vārds jau bija glosā
 b1:1960	наркоз • анестезия	A	DUBL; meklet RU: anesthesia
 b1:1971	быть склонным • иметь склонность	P	tend = mēgt, būt tendencei; meklet RU: tend = име́ть скло́нность
 b1:1992	нужда • лишения	A	hardship arī grūti apstākļi; meklet RU: лишения = privations, hardship
+b1:2012	вол	2S	ox = kastrēts vērsis, „бык” ir bull; meklet RU: ox = вол
 b1:2013	пустынный • унылый	R	trūka „dreary”, „пустой” = empty; meklet RU: desolate; bleak
 b1:2027	Олимпийские игры • Олимпиада	P	Olympic Games; „олимпиада” ar mazo burtu ir arī skolēnu sacensības; meklet RU: Olympic Games
 b1:2052	неприятность • неудача	P	„поломка” = breakdown; meklet RU: неудача = mishap
@@ -376,6 +394,7 @@ b1:2072	смущающий • неловкий	P	„неприятный” = u
 b1:2074	шуба	N	„мех” = fur (kažokāda); meklet RU: fur coat
 b1:2078	по (почте) • на (поезде)	P	„через” = through; by post, by train = по почте, на поезде; prievārdi zināmi, lietojums no NOZĪME
 b1:2089	свисток • трубка (курительная)	R	trūka „pipe”; meklet RU: tobacco pipe
+b1:2111	первопроходец • пионер	2S	„пионер” viens pats vispirms saprotams kā pionieru organizācijas biedrs; meklet RU: pioneer = первопроходец
 b1:2114	значок	P	badge = nozīmīte, uzraksts nav obligāts; meklet RU: badge
 b1:2117	по плану • согласно плану	P!	vajag apstākļa vārdu, bija īpašības vārdi; vārdkopas vārdnīcā nav
 b1:2141	обивка (мебели)	P	ne tikai dīvānam; meklet RU: upholstery
@@ -394,6 +413,7 @@ b1:2278	раздражать • раздражить (кожу, глаза)	P	c
 b1:2283	диктофон • магнитофон	R	recorder un tape recorder; meklet RU: dictation machine, tape recorder
 b1:2286	ничья	N	a draw ne tikai šahā; meklet RU: draw, tie
 b1:2289	быстроходный катер • гоночная лодка	P	speedboat = ātra motorlaiva; meklet RU: speedboat
+b1:2304	безрецептурный • отпускаемый без рецепта	2S	over-the-counter te ir īpašības vārds, „без рецепта” ir apstākļa vārdkopa; meklet RU: безрецептурный = over-the-counter
 b1:2313	кора	N	корка = garoza, miziņa (maizei, apelsīnam), ne koka miza; bibl. кора
 b1:2316	борцовский поединок • схватка	P!	viena cīkstēšanās cīņa, ne cīņa vispār (b1:2315); bibl. поединок = combat, „борцовский” tikai rakstība
 b1:2319	сочиться • течь тонкой струйкой	P	течь vienkārši = tecēt; bibl. trickle = сочиться, струйка
@@ -527,12 +547,14 @@ b1:3459	избавляться • избавиться • утилизиров
 b1:3461	расслабление • отдых	A	DUBL; bibl. relaxation = расслабление
 b1:3462	увеличение • повышение	P	arī skaita pieaugums; bibl. увеличение = increase
 b1:3463	быть простуженным	F	darbības vārds, ne īpašības vārds; bibl. простуженный
+b1:3464	переживание • впечатление	2S	„переживание” viens pats var nozīmēt arī raizes (bibl. 3. nozīme = worry, anxiety); „впечатление” (bibl. = impression) parāda, ka domāts piedzīvotais
 b1:3470	воображение • фантазия	A	DUBL, galvenā nozīme; bibl. imagination = воображение
 b1:3491	разрешать • разрешить • уполномочивать	A	DUBL; bibl. уполномочивать = authorize
 b1:3503	завхоз • смотритель здания • дворник	P	управляющий домом = namu pārvaldnieks (administrators); bibl. caretaker = смотритель, janitor = дворник
 b1:3519	когда-нибудь • когда-то	A	trūka pagātnes nozīmes; bibl. sometime = когда-то, когда-нибудь
 b1:3527	ясли • детский сад	P	day care pavisam maziem bērniem; bibl. nursery = ясли
 b1:3554	напоминание	P	ne tikai par maksājumu; bibl. напоминание
+b1:3563	квартиросъёмщик • арендатор	2S	domāts dzīvokļa īrnieks; „арендатор” vairāk nomnieks; bibl. квартиросъёмщик = tenant (of an apartment)
 b1:3570	в полдень	P	в обед = pusdienu pārtraukumā; bibl. полдень
 b1:3601	профессионал	P	a professional ir neitrāls vārds; „профи” = sarunvalodas pro; meklet RU
 b1:3629	элегантный • нарядный	P	smart (apģērbs) = eleganti ģērbies; „шикарный” = grezns, lielisks; meklet RU
@@ -562,6 +584,7 @@ b2:36	отговаривать • отговорить	N	„сбивать с �
 b2:40	отходы (производства)	P	waste product = atkritumi; „побочный продукт” = by-product; meklet RU
 b2:41	уничижительный • пренебрежительный	P	derogatory = noniecinošs; bija par vāju; meklet RU
 b2:42	отправлять • отправить	N	„обслуживать” tikai vācu abfertigen; meklet RU
+b2:58	отталкивать • оттолкнуть • высылать • выслать	2S	push away = atgrūst; „отодвигать” = move aside; meklet RU: отталкивать = to push away
 b2:59	отрубать • отрубить	N	„отказывать” tikai vācu abschlagen; meklet RU
 b2:62	стенограмма • запись (устной речи) • копия	P	transcript = pierakstīta runa vai noraksts; kails „копия” = copy; meklet RU
 b2:65	объезд • короткая поездка	P	detour = apkārtceļš; meklet RU
@@ -595,6 +618,7 @@ b2:166	соглашаться • согласиться	N	„поддержив
 b2:167	посещать • посетить • присутствовать	P	attend = apmeklēt; „участвовать” = participate; meklet RU
 b2:172	вновь подтверждать • вновь подтвердить	P	reaffirm = apstiprināt vēlreiz; meklet RU
 b2:177	беспокоить • побеспокоить • донимать • донять	P	bother = traucēt; „обременять” = burden; meklet RU
+b2:182	экспонировать • засвечивать • засветить	2S	expose te = pakļaut fotofilmu gaismai; „освещать” = illuminate, light; meklet RU: засвечивать = to expose to light
 b2:196	назначать • назначить	N	„призывать” tikai vācu berufen; meklet RU
 b2:203	оскорблять • оскорбить • ругать • обругать	F	secība kā angļu ierakstā: insult • swear at; meklet RU
 b2:208	заселять • заселить • населять • населить	R	populate = населять; meklet RU
@@ -628,6 +652,7 @@ b2:317	союз • альянс	A	DUBL альянс; meklet RU
 b2:343	испускать пар • дымиться	P	steam = garot; „испаряться” = evaporate; meklet RU
 b2:344	приглушать • приглушить • готовить на пару • приготовить на пару	P	steam = tvaicēt; „тушить” = stew; meklet RU
 b2:357	хранилище данных • память (компьютера)	P	data storage = datu krātuve; meklet RU
+b2:360	пух • пушинка	2S	down = dūnas kopumā, „пушинка” ir viena dūniņa (singulatīvs), tāpēc „пух” pirmais; meklet RU
 b2:369	ради тебя	N	„из-за тебя” = tavas vainas dēļ; meklet RU
 b2:381	тот (кто) • та (которая)	A	DUBL та; the one abām dzimtēm; meklet RU
 b2:385	валютный рынок	P	market = рынок; „биржа” = exchange; meklet RU
@@ -661,6 +686,7 @@ b2:566	начинать • начать • инициировать	P	initiate
 b2:567	иметь смысл • быть понятным	P	make sense = иметь смысл; meklet RU
 b2:572	учитывать • учесть	P	factor in = ņemt vērā; meklet RU
 b2:575	надрез • разрез	N	„зарубка” = notch; meklet RU
+b2:576	сокращать расходы • сократить расходы	2S	cut back = samazināt tēriņus vai patēriņu; „ограничиваться” = limit oneself to, content oneself with; meklet RU: сокращать = to reduce, to cut
 b2:580	сохранять (данные) • сохранить (данные)	N	„вводить данные” = enter data; meklet RU
 b2:585	погружать • погрузить • нырять • нырнуть	R	plunge = arī ienirt; meklet RU
 b2:589	репетировать • отрепетировать • разучивать • разучить	F	rehearse vispirms = репетировать; meklet RU
@@ -677,6 +703,7 @@ b2:632	ослаблять • ослабить	N	„опровергать” ti
 b2:644	уродовать • изуродовать • искажать • исказить	F	secība kā angļu ierakstā: disfigure • distort; meklet RU
 b2:657	воспаление • воспламенение	P	secība kā angļu ierakstā; ignition te = aizdegšanās; meklet RU
 b2:669	естественный спутник	P	natural satellite jebkurai planētai, ne tikai Zemei; meklet RU
+b2:671	исследовать	2S	„выяснять” = find out, ascertain, nav explore; meklet RU: исследовать = explore (abas nozīmes)
 b2:674	плодотворный • продуктивный • доходный	P	trūka productive; „обильный” = abundant; meklet RU
 b2:676	возвышенный • рельефный • выпуклый	F	secība kā angļu ierakstā: sublime • raised; meklet RU
 b2:681	понимание • озарение	P	insight; „познание” = cognition; meklet RU
@@ -706,9 +733,12 @@ b2:819	размножаться • размножиться	N	„распрос
 b2:828	фреза	N	te instruments, ne strādnieks; meklet RU
 b2:837	без предупреждения • немедленно	F	angļu apstākļa vārds; meklet RU
 b2:841	тщетный • бесплодный	P	kails „бесплодный” = arī neauglīgs; meklet RU
+b2:842	разочарование • досада • фрустрация	2S	ikdienas frustration = разочарование, досада; „фрустрация” ir psiholoģijas termins; meklet RU: разочарование = frustration (feeling of annoyance)
 b2:843	подчиняться • подчиниться • соблюдать (правила) • соблюсти (правила)	P	comply = ievērot; „приспосабливаться” = adapt; meklet RU
 b2:853	должностное лицо • функционер	P	official = amatpersona; „активист” = activist; meklet RU
+b2:855	забота • социальная помощь	2S	otrais angļu vārds welfare (social support) nav segts: „попечение” = care; meklet RU: социальная помощь = welfare
 b2:862	ходовой • востребованный	P	„распространённый” = widespread; meklet RU
+b2:866	бродить (о вине, тесте)	2S	kails „бродить” vispirms = klaiņot (wander); meklet RU: бродить 1. to wander, 3. to ferment
 b2:873	вид (биологический)	N	„порода” = breed; meklet RU
 b2:875	заповедь • требование	N	„приказ” = order; secība kā angļu ierakstā; meklet RU
 b2:877	приглушённый • приготовленный на пару	P	steamed = tvaicēts; „тушёный” = stewed; meklet RU
@@ -736,6 +766,8 @@ b2:957	образ мыслей • взгляды	P	mindset = domāšanas veids;
 b2:976	ремесло • профессия	N	te trade = amats, arods; uzņēmējdarbība lieka; meklet RU
 b2:977	проницательный • хитрый • ловкий	P	shrewd = gudrs, viltīgs; „искушённый” = experienced; meklet RU
 b2:999	конечность • член	N	„звено” = link; meklet RU
+b2:1000	подразделять • подразделить	2S	subdivide = sadalīt sīkāk; „разделять” = divide; meklet RU: подразделять = to subdivide
+b2:1002	глазеть • таращиться	2S	gape = blenzt ar pavērtu muti; „тупо смотреть” ir apraksts; meklet RU: глазеть, таращиться = gape (to stare in wonderment)
 b2:1003	светиться • тлеть • пылать	P	glow = kvēlot; „гореть” = burn; meklet RU
 b2:1007	милостивый • любезный	P	„уважаемый” tikai vācu gnädige Frau; meklet RU
 b2:1024	серьёзный • тяжёлый	P	grave = nopietns; „значительный” = considerable; meklet RU
@@ -761,6 +793,7 @@ b2:1124	уклоняться от налогов • уклониться от �
 b2:1125	переезжать • переехать • перевозить • перевезти	P	pamatnozīme „pārbraukt pāri” pirmā
 b2:1136	тост (за чьё-то здоровье) • антициклон	R	trūka otrā vārda an anticyclone; тост ir arī grauzdiņš (a2:1445); V тост, антициклон
 b2:1142	высшее достижение • максимальная мощность	N	рекорд = a record
+b2:1166	правительственный кризис	2S	кризис кабинета ir burtisks un pārprotams (кабинет = arī darba istaba); V правительственный = governmental, vārdkopa vārdnīcā nav
 b2:1173	женщина, делающая карьеру	F	„делающая карьеру женщина” ir vācu vārdu kārtas kalks; tie paši vārdi
 b2:1176	похищать • похитить (человека)	N	брать в заложники = take hostage
 b2:1179	общественный класс	N	категория lieka; класс vien = arī skolas klase
@@ -774,6 +807,7 @@ b2:1207	взлётно-посадочная полоса	P	посадочная 
 b2:1210	соотечественник	N	земляк = novadnieks
 b2:1211	посадка • высадка • десант	P	lidmašīnas nosēšanās pirmā
 b2:1212	мыс	P	коса = sēkļa strēle (spit); V headland = мыс
+b2:1219	стрелка (на колготках) • спущенная петля	2S	trūka parastā vārda; V ladder, run (length of unravelled fabric) = стрелка
 b2:1227	должность профессора • кафедра	P	кафедра vien = department; V профессура = mācībspēki, tāpēc nelikts
 b2:1233	безрассудный • неосмотрительный	P	легкомысленный = vieglprātīgs; V reckless = безрассудный
 b2:1234	хроническая болезнь	P	длительная тяжёлая = ilga un smaga; chronic = хронический
@@ -786,6 +820,7 @@ b2:1263	аэрофотоснимок	N	аэрофотосъёмка = process, n
 b2:1278	пир • пиршество	N	трапеза = maltīte; V feast = пиршество
 b2:1292	гримёр • визажист	A	modeļiem un klientiem = визажист; V makeup artist
 b2:1294	товары массового производства	P	широкого потребления = consumer goods
+b2:1302	увеличивать • увеличить • приумножать • приумножить	2S	умножать vispirms = reizināt (V multiply); augment = padarīt lielāku; V augment = увеличивать, увеличить
 b2:1306	нелюдимый • необщительный	N	робкий = bikls (timid); V необщительный = unsociable
 b2:1314	облегчать • облегчить (боль) • смягчать • смягчить	P	„приговор” par šauru; V смягчать = mitigate, alleviate
 b2:1319	меньший	N	меньше = less, apstākļa vārds
@@ -840,6 +875,8 @@ b2:1562	проницательный • сообразительный	P	ост
 b2:1567	разводиться • развестись	N	разделять = atdalīt
 b2:1571	озорной • лукавый	A	trūka galvenās nozīmes; V mischievous = озорной
 b2:1573	беспокоиться (о чём-либо) • интересоваться	P	заботиться = look after; V беспокоиться = to worry (about)
+b2:1574	люк (в крыше автомобиля)	2S	сдвижная крыша = visa atbīdāmā jumta daļa, vārda сдвижной nav ne vārdnīcā, ne ru_RU rakstībā; V sunroof = люк
+b2:1585	катапультируемое кресло	2S	ierastais termins; V ejection seat = катапультируемое кресло
 b2:1591	компенсация (за страдания)	F	angļu vārds ir vispārīgs, precizējums iekavās
 b2:1599	шагать (широким шагом)	P	идти = go; V stride = шагать
 b2:1600	петиция	P	прошение = lūgumraksts; V petition = петиция
@@ -903,6 +940,7 @@ b2:1911	неудачник	N	проигравший = kas zaudējis spēlē; V f
 b2:1912	застёжка • крепление	P	затвор = aizslēgs, aizbīdnis; V fastener = застёжка, крепление = fastening
 b2:1914	деградировать • вырождаться • выродиться	P	опускаться neskaidrs (= nolaisties); V abi = degenerate
 b2:1917	вянуть • завянуть • чахнуть • зачахнуть	P	чахнуть vien = nīkuļot; V wither = вянуть, завянуть
+b2:1922	измерять • измерить (земельный участок)	2S	измерять vien = jebko mērīt (measure); domāta zemes uzmērīšana; V survey = межевать, съёмка
 b2:1924	посредничать	N!	содействовать, обеспечивать = veicināt, nodrošināt; vārds jau bija glosā, tikai rakstībā
 b2:1928	прописывать • прописать (лекарство) • постановлять • постановить	P	secība kā angļu vārdiem, saīsinājums „(мед.)” lieks; V прописывать = prescribe
 b2:1930	компенсировать • рассчитываться • рассчитаться	R	засчитывать = ieskaitīt, trūka „settle”; V offset = компенсировать, рассчитаться = settle accounts
@@ -933,6 +971,7 @@ b2:2049	космические полёты	P	космический полёт 
 b2:2058	существо • сущность	N	характер = character
 b2:2059	соревнования по бегу	N	наперегонки = rotaļā; saīsinājums „(спорт.)” lieks; V соревнование
 b2:2070	воспроизводить • воспроизвести	N	возвращать = atdot; V reproduce
+b2:2073	профитроль • заварное пирожное	2S	заварное пирожное ir plašāks (arī eklērs); V profiterole = профитроль (ru_RU rakstībā nav)
 b2:2079	разведение (животных)	N	воспитание = audzināšana (bērnu)
 b2:2088	согласие • принятие	P	положительный ответ aprakstošs; V acceptance = принятие
 b2:2090	складывать • сложить • объединять • объединить	R	trūka „combine”; V объединять = combine
@@ -944,6 +983,7 @@ b2:2100	неформальный • непринуждённый	P	свобод
 b2:2101	подходящий • практичный • целесообразный	R	trūka „suitable” un „practical”; V практичный
 b2:2123	паршивый • гнилой	A	trūka pamatnozīmes „sapuvis”; V rotten = гнилой
 b2:2130	гримасничать • кривиться • скривиться	F	кривить bez papildinātāja nav „saviebties”; V grimace = гримасничать
+b2:2144	испытывающий головокружение	2S	atbilde uz ŠAUBA: с головокружением nav īpašības vārds; головокружительный = reibinošs (dizzying); vārdkopa vārdnīcā nav, V головокружение = dizziness
 b2:2148	макароны • паста	P	паста vien = arī ziede, zobu pasta (V: šī nozīme colloquial); V pasta = макароны
 b2:2157	на этом • (чья-то) очередь	R	рядом = blakus, trūka „on it”; formātā bija „;”
 b2:2174	что-нибудь • что угодно	P	trūka „jebkas”
@@ -978,6 +1018,7 @@ b2:2445	вступать • вступить (в должность)	P	bez papi
 b2:2447	сезон (сериала)	P	precizēts, lai nejauktu ar gadalaika sezonu
 b2:2454	участвовать • присоединяться • присоединиться	P	«подыгрывать» = piespēlēt, izpatikt; Vikiv. присоединяться = join, участвовать = take part
 b2:2472	чокнутый • сумасброд	P	crackpot = jukušais, savādnieks; Vikiv. crackpot = чокнутый; сумасброд = screwball, nut
+b2:2473	шаттл (маршрутный транспорт)	2S	«шаттл» viens pats vispirms = kosmosa kuģis; nozīme te ir maršruta transports; Vikiv. шаттл = Space Shuttle, shuttle (transport service)
 b2:2478	держать подальше • держаться подальше	A	trūka „turēties pa gabalu”; Vikiv. держаться
 b2:2499	невиновность • невинность	P	„nebūt vainīgam” krieviski = невиновность; Vikiv. innocence = невиновность
 b2:2505	гражданское лицо • мирный житель	P	te lietvārds (persona); viens pats «гражданский» sakrīt ar īpašības vārdu b1:3272
@@ -985,6 +1026,7 @@ b2:2510	серия • эпизод	P	seriāla daļa krieviski parasti ir «се
 b2:2532	в котором	P	«при этом» = pie tam; in which = kurā
 b2:2549	старинный • античный	P	antique = arī ļoti vecs; Vikiv. старинный = antique
 b2:2553	испорченный • избалованный	A	trūka „izlutināts”; Vikiv. избалованный = spoiled (child)
+b2:2555	безумный	2S	«отпадный» ir novecojis slengs („superīgs”), nav ne rakstības sarakstā, ne vārdnīcā kā šķirklis; te traks, neticams; Vikiv. безумный = crazy
 b2:2563	подонки • отбросы (общества)	P	scum par cilvēkiem; «отбросы» vienatnē = atkritumi; Vikiv. подонок = scum
 b2:2568	немыслимый • невероятный	P	inconceivable = neaptverams; «невероятный» = incredible
 b2:2580	прогуливаться • бродить	P	«шататься» = slaistīties, noniecinoši; Vikiv. прогуливаться, бродить = stroll
@@ -1009,13 +1051,16 @@ b2:2744	лелеять • дорожить	P	«питать» vispirms = barot;
 b2:2746	включать в себя • содержать	P	include = ietvert kā daļu; «содержать» = saturēt (contain)
 b2:2747	терять самообладание • потерять самообладание	P	«сходить с ума» = sajukt prātā; Vikiv. самообладание = self-control
 b2:2751	наблюдатель • дозорный • наблюдательный пункт	P	a lookout = cilvēks vai vieta, nevis darbība; Vikiv. lookout = наблюдатель, дозорный, наблюдательный пункт
+b2:2756	заместитель (директора и т. п.)	2S	«замещающий» šādi nelieto; amatu nosaukumos krieviski ir lietvārds (deputy director = заместитель директора); Vikiv. заместитель = deputy, vice-
 b2:2760	взглянуть • осматривать • осмотреть	P	«разглядывать» = ilgi, sīki aplūkot; Vikiv. взглянуть = take a look
 b2:2763	компенсировать • возмещать • возместить	P	«исправлять» = labot; Vikiv. компенсировать = compensate, atone
 b2:2767	внизу • снизу	P	«под этим» ir prievārds ar vietniekvārdu, bet te apstākļa vārds; Vikiv. внизу = below, underneath
 b2:2782	раскрывать • раскрыть (тайну)	P	«открывать» vispirms = atvērt
 b2:2785	щекотливый • деликатный • хрупкий	A	trūka „trausls”; Vikiv. delicate = хрупкий; деликатный
+b2:2793	тайм-аут • перерыв	2S	sporta pārtraukumam ir īpašs vārds, «перерыв» = pārtraukums vispār; Vikiv. тайм-аут = time-out (in sports)
 b2:2795	отнюдь не • ни в коем случае	P	by no means = nepavisam; «ни в коем случае» viens pats ir aizliegums; Vikiv. by no means = отнюдь не
 b2:2801	приложение • вложение (в письме)	R	otrs angļu vārds = e-pasta pielikums; Vikiv. вложение = attachment (file)
+b2:2803	узость • теснота	2S	narrowness = arī šaurums (platuma trūkums), «теснота» sedz tikai vietas trūkumu; Vikiv. узость = narrowness (state of being narrow)
 b2:2806	целоваться взасос • обжиматься	P	snog = kaislīgi skūpstīties; Vikiv. make out = целоваться; взасос = passionately
 b2:2837	заглядывать • заглянуть (в гости)	P	bez precizējuma = ielūkoties
 b2:2846	личный водитель • шофёр	P	chauffeur = privāti algots šoferis; Vikiv. chauffeur = персональный водитель, шофёр

@@ -865,7 +865,7 @@ a2:119	A2	aufheitern	cheer up	поднимать настроение • под
 a2:120	A2	aufholen	catch up	навёрстывать • наверстать • догонять • догнать	DE
 a2:122	A2	aufklären	clarify	выяснять • выяснить • разъяснять • разъяснить	DE
 a2:123	A2	aufknöpfen	unbutton	расстёгивать • расстегнуть	DE
-a2:124	A2	aufkochen	bring to the boil	кипятить • вскипятить	DE
+a2:124	A2	aufkochen	bring to the boil	доводить до кипения • довести до кипения	LAB
 a2:125	A2	aufkommen	arise	возникать • возникнуть	DE
 a2:126	A2	aufladen	charge	заряжать • зарядить	DE
 a2:127	A2	Auflage	circulation	тираж	DE
@@ -1067,7 +1067,7 @@ a2:333	A2	demnächst	shortly	вскоре • в ближайшее время	D
 a2:334	A2	denn	because	потому что • так как	DE
 a2:335	A2	Deo	a deodorant	дезодорант	DE
 a2:336	A2	Paprika	a pepper • a paprika	сладкий перец • паприка	LAB
-a2:337	A2	Jugendliche	a young person	молодой человек	LAB
+a2:337	A2	Jugendliche	a young person	молодой человек • девушка	LAB
 a2:338	A2	deshalb	therefore	поэтому	DE
 a2:339	A2	deswegen	for that reason	поэтому	DE
 a2:341	A2	dick	thick	толстый	DE
@@ -1086,7 +1086,7 @@ a2:355	A2	dreiviertel	three quarters	три четверти	DE
 a2:356	A2	dreizehnte	thirteenth	тринадцатый	DE
 a2:357	A2	drinnen	inside	внутри	DE
 a2:358	A2	Drittel	a third	треть	DE
-a2:359	A2	drüben	over there • on the other side	на той стороне • напротив	DE
+a2:359	A2	drüben	over there • on the other side	вон там • на той стороне	LAB
 a2:360	A2	drücken	press	нажимать • нажать • давить	DE
 a2:361	A2	Drucker	a printer	принтер	DE
 a2:362	A2	dumm	stupid	глупый	DE
@@ -1681,7 +1681,7 @@ a2:992	A2	näher	closer	более близкий	DE
 a2:994	A2	Nahrungsmittel	a foodstuff	продукт питания	LAB
 a2:995	A2	nämlich	namely	а именно	DE
 a2:996	A2	naschen	eat sweets	лакомиться • полакомиться	DE
-a2:997	A2	Nationalität	a nationality	национальность	DE
+a2:997	A2	Nationalität	a nationality	гражданство • национальность	LAB
 a2:998	A2	Nebel	fog	туман	DE
 a2:999	A2	nebeneinander	side by side	рядом друг с другом	DE
 a2:1000	A2	Neffe	a nephew	племянник	DE
@@ -2073,7 +2073,7 @@ a2:1414	A2	Tafel	a blackboard • a plaque	классная доска • та�
 a2:1415	A2	täglich	daily	каждый день	DE
 a2:1416	A2	Tal	a valley	долина	DE
 a2:1417	A2	Tankstelle	a petrol station	заправочная станция	DE
-a2:1418	A2	Tanne	a fir tree	ель • пихта	DE
+a2:1418	A2	Tanne	a fir tree	пихта • ель	LAB
 a2:1419	A2	Tannenbaum	a Christmas tree	рождественская ёлка	LAB
 a2:1420	A2	Tanz	a dance	танец	DE
 a2:1421	A2	Tapete	wallpaper	обои	DE
@@ -2103,7 +2103,7 @@ a2:1445	A2	Toast	toast	тост	DE
 a2:1446	A2	Tod	death	смерть	DE
 a2:1447	A2	toll	great	отличный • великолепный • замечательный	DE
 a2:1448	A2	Top	a top	топ	DE
-a2:1449	A2	Topf	a pot	горшок • кастрюля	DE
+a2:1449	A2	Topf	a pot	кастрюля • горшок	LAB
 a2:1450	A2	Tor	a gate • a goal	ворота	DE
 a2:1451	A2	Torte	a gateau	торт	DE
 a2:1452	A2	Torwart	a goalkeeper	вратарь	DE
@@ -2127,7 +2127,7 @@ a2:1470	A2	trocken	dry	сухой	DE
 a2:1471	A2	trocknen	dry	сушить • высушить	DE
 a2:1472	A2	Trommel	a drum	барабан	DE
 a2:1473	A2	Tropfen	a drop	капля	DE
-a2:1474	A2	Tuch	a headscarf	платок	DE
+a2:1474	A2	Tuch	a headscarf	платок (на голову) • косынка	LAB
 a2:1475	A2	Tulpe	a tulip	тюльпан	DE
 a2:1476	A2	Tunnel	a tunnel	туннель	DE
 a2:1477	A2	Turm	a tower	башня	DE
@@ -2483,7 +2483,7 @@ b1:110	B1	angeregt	animated	оживлённый	DE
 b1:111	B1	angesichts	in view of	ввиду • принимая во внимание	DE
 b1:112	B1	Angler	an angler	рыболов	DE
 b1:114	B1	angrenzen	border	граничить	DE
-b1:115	B1	Anklang	a positive response	отклик	DE
+b1:115	B1	Anklang	a positive response	положительный отклик	LAB
 b1:116	B1	anknüpfen	link	связывать • связать • соединять • соединить	LAB
 b1:117	B1	Anlauf	a run-up	разбег	DE
 b1:118	B1	anlaufen	start up	запускаться • запуститься	DE
@@ -2554,12 +2554,12 @@ b1:195	B1	von klein auf	since childhood	с детства	DE
 b1:196	B1	aufführen	stage	ставить • поставить (на сцене)	DE
 b1:197	B1	aufgeregt	agitated • excited	взволнованный	DE
 b1:199	B1	Nudelauflauf	a pasta bake	макаронная запеканка	DE
-b1:200	B1	sich aufregen	get upset	волноваться	DE
+b1:200	B1	sich aufregen	get upset	расстраиваться • расстроиться • волноваться	LAB
 b1:202	B1	Augenklinik	an eye clinic	глазная клиника	DE
 b1:203	B1	Augenlid	an eyelid	веко	DE
 b1:204	B1	außerhalb	outside	вне	DE
 b1:205	B1	äußerlich	external	внешний	DE
-b1:206	B1	äußern	express	высказывать • высказать	DE
+b1:206	B1	äußern	express	выражать • выразить • высказывать • высказать	LAB
 b1:207	B1	sich äußern	comment	высказываться • высказаться • комментировать • прокомментировать	LAB
 b1:208	B1	äußerst	extremely	чрезвычайно	DE
 b1:209	B1	Aussicht	a view • a prospect	вид • перспектива	DE
@@ -2570,14 +2570,14 @@ b1:213	B1	ausstellen	issue • exhibit	выдавать • выдать • в�
 b1:214	B1	ausstrecken	stretch out	вытягивать • вытянуть	DE
 b1:216	B1	Austausch	an exchange	обмен	DE
 b1:217	B1	austrocknen	dry out	высыхать • высохнуть	DE
-b1:218	B1	ausüben	perform	осуществлять • осуществить	DE
+b1:218	B1	ausüben	perform	выполнять • выполнить • осуществлять • осуществить	LAB
 b1:219	B1	auswandern	emigrate	эмигрировать	DE
 b1:220	B1	Ausweg	a way out	выход (из положения)	DE
 b1:221	B1	ausweichen	dodge	уклоняться • уклониться • избегать • избежать	DE
 b1:222	B1	sich ausweisen	show ID	предъявлять документы • предъявить документы	DE
 b1:223	B1	auszahlen	pay out	выплачивать • выплатить	DE
 b1:224	B1	ausziehbar	extendable	выдвижной	DE
-b1:225	B1	Auszug	an extract	выписка	DE
+b1:225	B1	Auszug	an extract	отрывок • выписка	LAB
 b1:226	B1	Bankauszug	a bank statement	банковская выписка	DE
 b1:227	B1	Autoabgase	exhaust fumes	выхлопные газы	DE
 b1:228	B1	Autogeschäft	a car dealership	автосалон	DE
@@ -2737,7 +2737,7 @@ b1:406	B1	Betrag	an amount	сумма	DE
 b1:407	B1	betragen	amount to	составлять • составить	DE
 b1:408	B1	betreffen	concern	касаться • относиться	DE
 b1:409	B1	betreiben	run	управлять • вести (дело)	DE
-b1:410	B1	Betrieb	a company	предприятие	DE
+b1:410	B1	Betrieb	a company	компания • предприятие	LAB
 b1:411	B1	betrübt	saddened	опечаленный	DE
 b1:412	B1	betrügen	cheat	обманывать • обмануть	DE
 b1:413	B1	Bettzeug	bedding	постельное бельё	DE
@@ -3082,7 +3082,7 @@ b1:799	B1	erledigen	deal with	улаживать • уладить	DE
 b1:800	B1	erleichtern	make easier	облегчать • облегчить	DE
 b1:802	B1	ermöglichen	enable	давать возможность • дать возможность	DE
 b1:803	B1	ermüden	tire	утомлять • утомить	DE
-b1:807	B1	sich ernähren	live on	питаться	DE
+b1:807	B1	sich ernähren	live on	питаться (чем-либо) • жить на (что-либо)	LAB
 b1:808	B1	Ernährung	nutrition	питание	DE
 b1:809	B1	erneuern	renew	обновлять • обновить	DE
 b1:810	B1	Ernte	a harvest	урожай	DE
@@ -3417,7 +3417,7 @@ b1:1178	B1	Haken	a hook	крюк • крючок	DE
 b1:1179	B1	Halbinsel	a peninsula	полуостров	DE
 b1:1180	B1	Halbmond	a half-moon	полумесяц	DE
 b1:1181	B1	Halbschuh	an outdoor shoe	полуботинок	DE
-b1:1182	B1	halbtags	part-time	неполный рабочий день	DE
+b1:1182	B1	halbtags	part-time	на неполный рабочий день	LAB
 b1:1183	B1	Halsband	a collar	ошейник	DE
 b1:1184	B1	Halstuch	a neckerchief	шейный платок	DE
 b1:1186	B1	haltbar	durable	прочный • долговечный	DE
@@ -3473,7 +3473,7 @@ b1:1245	B1	heran	this way	сюда	DE
 b1:1246	B1	herauf	up	наверх • вверх	DE
 b1:1247	B1	herausgeben	publish	издавать • издать	DE
 b1:1248	B1	herauskommen	come out	выходить • выйти	DE
-b1:1250	B1	Herdplatte	a hob	конфорка • варочная поверхность	DE
+b1:1250	B1	Herdplatte	a hob	варочная поверхность	LAB
 b1:1251	B1	Herde	a herd	стадо	DE
 b1:1253	B1	herkommen	come here	приходить сюда • прийти сюда	LAB
 b1:1254	B1	Herkunft	an origin	происхождение	DE
@@ -4005,7 +4005,7 @@ b1:1844	B1	Masse	a mass	масса	DE
 b1:1845	B1	Maßeinheit	a unit of measurement	единица измерения	DE
 b1:1846	B1	Masseur	a masseur	массажист	DE
 b1:1847	B1	mäßig	moderate	умеренный	DE
-b1:1848	B1	Maßnahme	a measure	мероприятие • мера	DE
+b1:1848	B1	Maßnahme	a measure	мера • мероприятие	LAB
 b1:1849	B1	Mast	a mast	мачта	DE
 b1:1850	B1	Matrose	a sailor	матрос	DE
 b1:1851	B1	matt	dull • matt	тусклый • матовый	DE
@@ -4070,7 +4070,7 @@ b1:1910	B1	Morgenrot	a red dawn	утренняя заря	DE
 b1:1911	B1	Moslem	a Muslim	мусульманин	DE
 b1:1913	B1	motivieren	motivate	мотивировать	DE
 b1:1914	B1	Motorboot	a motorboat	моторная лодка	DE
-b1:1915	B1	Motorsport	motorsport	мотоспорт	DE
+b1:1915	B1	Motorsport	motorsport	автомобильный и мотоциклетный спорт • автоспорт	LAB
 b1:1916	B1	Mousepad	a mouse mat	коврик для мыши	DE
 b1:1917	B1	Möwe	a seagull	чайка	DE
 b1:1918	B1	Mühle	a mill	мельница	DE
@@ -4157,7 +4157,7 @@ b1:2005	B1	Oberfläche	a surface	поверхность	DE
 b1:2008	B1	Oberschule	a secondary school	средняя школа	DE
 b1:2010	B1	obligatorisch	compulsory	обязательный	DE
 b1:2011	B1	Obstschale	a fruit bowl	ваза для фруктов	DE
-b1:2012	B1	Ochse	an ox	вол • бык	DE
+b1:2012	B1	Ochse	an ox	вол	LAB
 b1:2013	B1	öde	desolate • dreary	пустынный • унылый	LAB
 b1:2014	B1	ofenfrisch	freshly baked	свежеиспечённый	DE
 b1:2015	B1	offenbar	evident	очевидный • явный	DE
@@ -4251,7 +4251,7 @@ b1:2107	B1	Pickel	a pimple	прыщ	DE
 b1:2108	B1	Pier	a pier	мол • пирс	DE
 b1:2109	B1	pikant	spicy	пикантный • острый	DE
 b1:2110	B1	Pilger	a pilgrim	паломник	DE
-b1:2111	B1	Pionier	a pioneer	пионер	DE
+b1:2111	B1	Pionier	a pioneer	первопроходец • пионер	LAB
 b1:2112	B1	Pistole	a pistol	пистолет	DE
 b1:2113	B1	Plage	torment	мучение • бедствие	DE
 b1:2114	B1	Plakette	a badge	значок	LAB
@@ -4426,7 +4426,7 @@ b1:2299	B1	Rettungsboot	a lifeboat	спасательная шлюпка	DE
 b1:2300	B1	Rettungswagen	an ambulance	машина скорой помощи	DE
 b1:2301	B1	Reue	remorse • regret	раскаяние • сожаление	DE
 b1:2303	B1	Revolution	a revolution	революция	DE
-b1:2304	B1	rezeptfrei	over-the-counter	без рецепта	DE
+b1:2304	B1	rezeptfrei	over-the-counter	безрецептурный • отпускаемый без рецепта	LAB
 b1:2305	B1	Rhythmus	a rhythm	ритм	DE
 b1:2306	B1	richten	direct • aim	направлять • направить	DE
 b1:2307	B1	Richter	a judge	судья	DE
@@ -5433,7 +5433,7 @@ b1:3460	B1	Enttäuschung	a disappointment	разочарование	DE
 b1:3461	B1	Erholung	relaxation	расслабление • отдых	LAB
 b1:3462	B1	Erhöhung	an increase	увеличение • повышение	LAB
 b1:3463	B1	erkältet	have a cold	быть простуженным	LAB
-b1:3464	B1	Erlebnis	an experience	переживание	DE
+b1:3464	B1	Erlebnis	an experience	переживание • впечатление	LAB
 b1:3468	B1	fair	fair	честный	DE
 b1:3469	B1	Faktor	a factor	фактор	DE
 b1:3470	B1	Fantasie	imagination	воображение • фантазия	LAB
@@ -5512,7 +5512,7 @@ b1:3559	B1	Medien	media	СМИ	DE
 b1:3560	B1	Methode	a method	метод	DE
 b1:3561	B1	Metropole	a metropolis	мегаполис	DE
 b1:3562	B1	Metzger	a butcher	мясник	DE
-b1:3563	B1	Mieter	a tenant	арендатор	DE
+b1:3563	B1	Mieter	a tenant	квартиросъёмщик • арендатор	LAB
 b1:3564	B1	Migrant	a migrant	мигрант	DE
 b1:3565	B1	Migration	migration	миграция	DE
 b1:3566	B1	Milliarde	billion	миллиард	DE
@@ -5754,7 +5754,7 @@ b2:54	B2	abrichten	train	дрессировать • выдрессироват
 b2:55	B2	Abrüstung	disarmament	разоружение	DE
 b2:56	B2	Absatzmarkt	a sales market	рынок сбыта	DE
 b2:57	B2	abscheulich	revolting	отвратительный • омерзительный	DE
-b2:58	B2	abschieben	push away • deport	отодвигать • отодвинуть • высылать • выслать	DE
+b2:58	B2	abschieben	push away • deport	отталкивать • оттолкнуть • высылать • выслать	LAB
 b2:59	B2	abschlagen	chop off	отрубать • отрубить	LAB
 b2:60	B2	abschleppen	tow away	буксировать • отбуксировать	DE
 b2:61	B2	abschrecken	deter • cool rapidly	отпугивать • отпугнуть • резко охлаждать • резко охладить	DE
@@ -5864,7 +5864,7 @@ b2:178	B2	belauschen	eavesdrop on	подслушивать • подслуша�
 b2:179	B2	beleben	revive	оживлять • оживить	DE
 b2:180	B2	sich beleben	come to life	оживляться • оживиться	DE
 b2:181	B2	beleibt	stout	тучный • полный • дородный	DE
-b2:182	B2	belichten	expose	освещать • осветить • экспонировать	DE
+b2:182	B2	belichten	expose	экспонировать • засвечивать • засветить	LAB
 b2:186	B2	Benennung	a designation	наименование • название	DE
 b2:187	B2	Steuerberater	a tax consultant	налоговый консультант	DE
 b2:188	B2	berechtigen	entitle	давать право • дать право	DE
@@ -6018,7 +6018,7 @@ b2:356	B2	Datei	a file	файл	DE
 b2:357	B2	Datenspeicher	data storage	хранилище данных • память (компьютера)	LAB
 b2:358	B2	Datenträger	a storage medium	носитель данных	DE
 b2:359	B2	Dattel	a date	финик	DE
-b2:360	B2	Daune	down	пушинка • пух	DE
+b2:360	B2	Daune	down	пух • пушинка	LAB
 b2:361	B2	Dealer	a drug dealer	наркоторговец	DE
 b2:362	B2	Debatte	a debate	дебаты	DE
 b2:363	B2	Deck	a deck	палуба	DE
@@ -6200,7 +6200,7 @@ b2:572	B2	einrechnen	factor in	учитывать • учесть	LAB
 b2:573	B2	einschläfern	put to sleep	усыплять • усыпить	DE
 b2:574	B2	sich einschleichen	sneak in	прокрадываться • прокрасться • вкрадываться • вкрасться	DE
 b2:575	B2	Einschnitt	an incision	надрез • разрез	LAB
-b2:576	B2	sich einschränken	cut back	ограничиваться • ограничиться	DE
+b2:576	B2	sich einschränken	cut back	сокращать расходы • сократить расходы	LAB
 b2:577	B2	Einschreiben	registered post	заказное письмо • заказное отправление	DE
 b2:578	B2	einschulen	enrol at school	записывать в школу • записать в школу	DE
 b2:579	B2	einsichtig	reasonable	благоразумный • рассудительный	DE
@@ -6286,7 +6286,7 @@ b2:666	B2	erdrücken	crush • overwhelm	раздавливать • разда
 b2:667	B2	Erdrutsch	a landslide	оползень • обвал	DE
 b2:668	B2	Erdsatellit	an artificial satellite	искусственный спутник Земли	DE
 b2:669	B2	Erdtrabant	a natural satellite	естественный спутник	LAB
-b2:671	B2	erforschen	explore	исследовать • выяснять • выяснить	DE
+b2:671	B2	erforschen	explore	исследовать	LAB
 b2:672	B2	Erfrierung	frostbite	обморожение	DE
 b2:673	B2	sich ergeben	result • surrender	вытекать (из чего-либо) • сдаваться • сдаться	DE
 b2:674	B2	ergiebig	fruitful • productive	плодотворный • продуктивный • доходный	LAB
@@ -6438,7 +6438,7 @@ b2:838	B2	fromm	devout	набожный	DE
 b2:839	B2	Frosteinbruch	onset of frost	наступление морозов	DE
 b2:840	B2	Frostschaden	frost damage	ущерб от морозов	DE
 b2:841	B2	fruchtlos	fruitless	тщетный • бесплодный	LAB
-b2:842	B2	Frust	frustration	фрустрация	DE
+b2:842	B2	Frust	frustration	разочарование • досада • фрустрация	LAB
 b2:843	B2	sich fügen	comply	подчиняться • подчиниться • соблюдать (правила) • соблюсти (правила)	LAB
 b2:844	B2	Fuhre	a cartload	воз • груз	DE
 b2:845	B2	Führerrolle	a leading role	ведущая роль	DE
@@ -6451,7 +6451,7 @@ b2:851	B2	Funkstörung	radio interference	радиопомехи	DE
 b2:852	B2	Funkverbindung	radio contact	радиосвязь	DE
 b2:853	B2	Funktionär	an official	должностное лицо • функционер	LAB
 b2:854	B2	Furche	a furrow	борозда • морщина	DE
-b2:855	B2	Fürsorge	care • welfare	забота • попечение	DE
+b2:855	B2	Fürsorge	care • welfare	забота • социальная помощь	LAB
 b2:856	B2	Fürsprache	intercession	заступничество • доброе слово	DE
 b2:857	B2	Futtertrog	a feeding trough	кормушка	DE
 b2:858	B2	Futterpflanze	a fodder crop	кормовое растение	DE
@@ -6461,7 +6461,7 @@ b2:862	B2	gängig	in demand	ходовой • востребованный	LAB
 b2:863	B2	Gangster	a gangster	гангстер	DE
 b2:864	B2	Garbe	a sheaf	сноп	DE
 b2:865	B2	Garde	a guard	гвардия	DE
-b2:866	B2	gären	ferment	бродить	DE
+b2:866	B2	gären	ferment	бродить (о вине, тесте)	LAB
 b2:867	B2	Garnknäuel	a ball of yarn	клубок ниток	DE
 b2:868	B2	Garnspule	a bobbin	катушка • шпулька	DE
 b2:869	B2	Gasableser	a gas meter reader	контролёр газовых счётчиков	DE
@@ -6576,8 +6576,8 @@ b2:996	B2	gleichmütig	composed	уравновешенный • хладнок�
 b2:997	B2	Gleichnis	a parable	притча	DE
 b2:998	B2	gleiten	glide	скользить • парить	DE
 b2:999	B2	Glied	a limb	конечность • член	LAB
-b2:1000	B2	gliedern	subdivide	разделять • разделить	DE
-b2:1002	B2	glotzen	gape	тупо смотреть	DE
+b2:1000	B2	gliedern	subdivide	подразделять • подразделить	LAB
+b2:1002	B2	glotzen	gape	глазеть • таращиться	LAB
 b2:1003	B2	glühen	glow	светиться • тлеть • пылать	LAB
 b2:1004	B2	Glut	intense heat	жар • зной	DE
 b2:1005	B2	Gnade	mercy	милость • помилование	DE
@@ -6732,7 +6732,7 @@ b2:1160	B2	innewohnen	be inherent in	быть присущим • быть св
 b2:1163	B2	Investition	an investment	инвестиция • инвестирование • капиталовложение	DE
 b2:1164	B2	irrsinnig	insane	безумный • сумасшедший	DE
 b2:1165	B2	Junkie	a drug addict	наркоман	DE
-b2:1166	B2	Kabinettskrise	a cabinet crisis	кризис кабинета	DE
+b2:1166	B2	Kabinettskrise	a cabinet crisis	правительственный кризис	LAB
 b2:1167	B2	Kapazität	a capacity	производительность • мощность • ёмкость	DE
 b2:1168	B2	Kapitalanlage	a capital investment	капиталовложение	DE
 b2:1169	B2	Kapitalismus	capitalism	капитализм	DE
@@ -6782,7 +6782,7 @@ b2:1215	B2	lästig	bothersome	обременительный	DE
 b2:1216	B2	latent	latent	скрытый • незаметный	DE
 b2:1217	B2	lauern	lie in wait	подстерегать • подстеречь	DE
 b2:1218	B2	Staffellauf	a relay race	эстафетный бег	DE
-b2:1219	B2	Laufmasche	a ladder	спущенная петля (на чулке)	DE
+b2:1219	B2	Laufmasche	a ladder	стрелка (на колготках) • спущенная петля	LAB
 b2:1220	B2	Laufsteg	a catwalk	подиум	DE
 b2:1221	B2	Laufwerk	a disk drive	привод • дисковод	DE
 b2:1222	B2	lauschen	listen carefully • eavesdrop	внимательно слушать • подслушивать • подслушать	DE
@@ -6860,7 +6860,7 @@ b2:1298	B2	mechanisieren	mechanise	механизировать	DE
 b2:1299	B2	Meerbusen	a gulf	морской залив	DE
 b2:1300	B2	Meerenge	a strait	пролив	DE
 b2:1301	B2	Meeresspiegel	sea level	уровень моря	DE
-b2:1302	B2	mehren	augment	умножать • умножить	DE
+b2:1302	B2	mehren	augment	увеличивать • увеличить • приумножать • приумножить	LAB
 b2:1303	B2	meiden	shun	избегать	DE
 b2:1304	B2	Meisterwerk	a masterpiece	шедевр	DE
 b2:1305	B2	Meldefrist	a registration deadline	срок подачи заявки	DE
@@ -7115,7 +7115,7 @@ b2:1570	B2	scheitern	fall through	терпеть неудачу • потерп
 b2:1571	B2	schelmisch	mischievous	озорной • лукавый	LAB
 b2:1572	B2	schelten	scold	ругать • отругать	DE
 b2:1573	B2	sich scheren	care about	беспокоиться (о чём-либо) • интересоваться	LAB
-b2:1574	B2	Schiebedach	a sunroof	сдвижная крыша (автомобиля)	DE
+b2:1574	B2	Schiebedach	a sunroof	люк (в крыше автомобиля)	LAB
 b2:1575	B2	Schieber	a bolt • a black marketeer	задвижка • засов • спекулянт	DE
 b2:1576	B2	Schiffbau	shipbuilding	судостроение	DE
 b2:1577	B2	Schiffbruch	a shipwreck	кораблекрушение	DE
@@ -7124,7 +7124,7 @@ b2:1581	B2	schlafwandeln	sleepwalk	быть лунатиком • ходить 
 b2:1582	B2	Schlaganfall	a stroke	инсульт	DE
 b2:1583	B2	schlagfertig	quick-witted	находчивый • остроумный	DE
 b2:1584	B2	Schlagwort	a catchword	лозунг • меткое слово	DE
-b2:1585	B2	Schleudersitz	an ejector seat	катапультное кресло	DE
+b2:1585	B2	Schleudersitz	an ejector seat	катапультируемое кресло	LAB
 b2:1586	B2	schleunigst	as quickly as possible	немедленно • как можно быстрее	DE
 b2:1587	B2	Schlusswort	a final word	заключительное слово	DE
 b2:1589	B2	Schmarotzer	a parasite	тунеядец • паразит	DE
@@ -7419,7 +7419,7 @@ b2:1918	B2	verkünden	proclaim	объявлять • объявить • пр�
 b2:1919	B2	verleumden	slander	клеветать • оклеветать • очернять • очернить	DE
 b2:1920	B2	vermehren	increase • propagate	умножать • умножить • размножать • размножить	DE
 b2:1921	B2	sich vermehren	multiply • breed	размножаться • размножиться • увеличиваться • увеличиться	DE
-b2:1922	B2	vermessen	survey	измерять • измерить	DE
+b2:1922	B2	vermessen	survey	измерять • измерить (земельный участок)	LAB
 b2:1923	B2	vermindern	lessen	уменьшать • уменьшить	DE
 b2:1924	B2	vermitteln	mediate	посредничать	LAB
 b2:1925	B2	vermögend	wealthy	состоятельный • зажиточный	DE
@@ -7543,7 +7543,7 @@ b2:2069	B2	Wiederaufbau	reconstruction	восстановление • реко
 b2:2070	B2	wiedergeben	reproduce	воспроизводить • воспроизвести	LAB
 b2:2071	B2	wildern	poach	заниматься браконьерством	DE
 b2:2072	B2	Willkür	arbitrariness	произвол	DE
-b2:2073	B2	Windbeutel	a profiterole	заварное пирожное	DE
+b2:2073	B2	Windbeutel	a profiterole	профитроль • заварное пирожное	LAB
 b2:2074	B2	winden	wind • twist	вить • свить • плести • сплести	DE
 b2:2075	B2	zielbewusst	purposeful	целеустремлённый	DE
 b2:2076	B2	Zivildienst	civilian service	альтернативная гражданская служба	DE
@@ -7597,7 +7597,7 @@ b2:2137	B2	erstatten	reimburse	возмещать • возместить	DE
 b2:2140	B2	Ehrlichkeit	honesty	честность	DE
 b2:2141	B2	Perspektive	a perspective	перспектива	DE
 b2:2143	B2	Trompete	a trumpet	труба	DE
-b2:2144	B2	schwindlig	dizzy	с головокружением	DE
+b2:2144	B2	schwindlig	dizzy	испытывающий головокружение	LAB
 b2:2145	B2	abwischen	wipe off	вытирать • вытереть	DE
 b2:2146	B2	Knecht	a farmhand	батрак	DE
 b2:2147	B2	Reiz	appeal	привлекательность	DE
@@ -7857,7 +7857,7 @@ b2:2469	B2	besagen	signify	означать	DE
 b2:2470	B2	letztendlich	ultimately	в конечном счёте	DE
 b2:2471	B2	Whisky	whisky	виски	DE
 b2:2472	B2	Spinner	a crackpot	чокнутый • сумасброд	LAB
-b2:2473	B2	Shuttle	a shuttle	шаттл	DE
+b2:2473	B2	Shuttle	a shuttle	шаттл (маршрутный транспорт)	LAB
 b2:2474	B2	Herzog	a duke	герцог	DE
 b2:2477	B2	hinfahren	drive there	ехать туда • поехать туда	DE
 b2:2478	B2	fernhalten	keep away	держать подальше • держаться подальше	LAB
@@ -7916,7 +7916,7 @@ b2:2551	B2	zart	tender	нежный	DE
 b2:2552	B2	genetisch	genetic	генетический	DE
 b2:2553	B2	verdorben	spoilt	испорченный • избалованный	LAB
 b2:2554	B2	Marsch	a march	марш	DE
-b2:2555	B2	abgefahren	wild	отпадный	DE
+b2:2555	B2	abgefahren	wild	безумный	LAB
 b2:2556	B2	Anfall	a fit	приступ	DE
 b2:2557	B2	Zentimeter	a centimetre	сантиметр	DE
 b2:2558	B2	Kombination	a combination	сочетание	DE
@@ -8083,7 +8083,7 @@ b2:2751	B2	Ausschau	a lookout	наблюдатель • дозорный • н
 b2:2752	B2	Exemplar	a copy	экземпляр	DE
 b2:2754	B2	Heiligkeit	holiness	святость	DE
 b2:2755	B2	anschreien	shout at	кричать на • накричать на	DE
-b2:2756	B2	stellvertretend	deputy	замещающий	DE
+b2:2756	B2	stellvertretend	deputy	заместитель (директора и т. п.)	LAB
 b2:2757	B2	Halluzination	a hallucination	галлюцинация	DE
 b2:2758	B2	wiehern	neigh	ржать • заржать	DE
 b2:2759	B2	pennen	kip	дрыхнуть	DE
@@ -8116,14 +8116,14 @@ b2:2788	B2	Radar	radar	радар	DE
 b2:2790	B2	flippen	flip	подбрасывать монету • подбросить монету	DE
 b2:2791	B2	zerrissen	torn	разорванный	DE
 b2:2792	B2	Karton	a cardboard box	картонная коробка	DE
-b2:2793	B2	Auszeit	a time-out	перерыв	DE
+b2:2793	B2	Auszeit	a time-out	тайм-аут • перерыв	LAB
 b2:2795	B2	keineswegs	by no means	отнюдь не • ни в коем случае	LAB
 b2:2796	B2	Konzentration	concentration	концентрация	DE
 b2:2798	B2	Sultan	a sultan	султан	DE
 b2:2800	B2	wegschicken	send away	отсылать • отослать	DE
 b2:2801	B2	Anhang	an appendix • an attachment	приложение • вложение (в письме)	LAB
 b2:2802	B2	Turnier	a tournament	турнир	DE
-b2:2803	B2	Enge	narrowness	теснота	DE
+b2:2803	B2	Enge	narrowness	узость • теснота	LAB
 b2:2804	B2	Nickerchen	a nap	короткий сон	DE
 b2:2805	B2	hierbei	in doing so	при этом	DE
 b2:2806	B2	rummachen	snog	целоваться взасос • обжиматься	LAB
