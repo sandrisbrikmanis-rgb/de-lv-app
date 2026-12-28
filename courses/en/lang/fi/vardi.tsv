@@ -16,8 +16,8 @@ a1:13	A1	Anfang	a beginning	alku	DE
 a1:14	A1	anfangen	start	aloittaa • alkaa	DE
 a1:15	A1	anders	differently	toisin • eri tavalla	DE
 a1:16	A1	anrufen	call	soittaa	DE
-a1:17	A1	ab	starting from	alkaen • pois	DE
-a1:18	A1	Abend	an evening	alkaen • lähtien	LAB
+a1:17	A1	ab	starting from	alkaen • lähtien	LAB
+a1:18	A1	Abend	an evening	ilta	DE
 a1:19	A1	Abendessen	a dinner	illallinen	DE
 a1:20	A1	abends	in the evening	illalla • iltaisin	DE
 a1:21	A1	aber	but	mutta	DE
@@ -74,7 +74,7 @@ a1:74	A1	Baum	a tree	puu	DE
 a1:75	A1	bedeuten	mean	tarkoittaa • merkitä	DE
 a1:76	A1	Erdbeere	a strawberry	mansikka	DE
 a1:77	A1	beginnen	begin	aloittaa • alkaa	DE
-a1:78	A1	bei	by	luona	DE
+a1:78	A1	bei	by	vieressä • luona	LAB
 a1:79	A1	beide	both	molemmat	DE
 a1:80	A1	Bein	a leg	jalka	DE
 a1:81	A1	Beispiel	an example	esimerkki	DE
@@ -585,7 +585,7 @@ a1:603	A1	Treppe	stairs	portaat	DE
 a1:604	A1	trinken	drink	juoda	DE
 a1:606	A1	Tür	a door	ovi	DE
 a1:607	A1	U-Bahn	underground	metro	DE
-a1:608	A1	über	over • about	yläpuolella • yli • aiheesta	DE
+a1:608	A1	über	over • about	yläpuolella • yli • -sta (-stä)	LAB
 a1:609	A1	überall	everywhere	kaikkialla	DE
 a1:610	A1	übermorgen	the day after tomorrow	ylihuomenna	DE
 a1:611	A1	um	around • at	ympärillä • kello	DE
@@ -623,7 +623,7 @@ a1:643	A1	warum	why	miksi	DE
 a1:644	A1	was	what	mitä • mikä	DE
 a1:645	A1	waschen	wash	pestä	DE
 a1:646	A1	sich waschen	have a wash	peseytyä • pestä itsensä	DE
-a1:647	A1	Weg	a way • a path	tie	DE
+a1:647	A1	Weg	a way • a path	tie • polku	LAB
 a1:648	A1	Weihnachten	Christmas	joulu	DE
 a1:649	A1	Wein	wine	viini	DE
 a1:650	A1	weinen	cry	itkeä	DE
@@ -718,7 +718,7 @@ a1:743	A1	geschlossen	closed	suljettu	DE
 a1:744	A1	geöffnet	open	avoin • auki	LAB
 a1:745	A1	hallo	hello	hei	DE
 a1:746	A1	Hausaufgabe	homework	kotitehtävä	DE
-a1:747	A1	Hausmann	a house husband	kotimies	DE
+a1:747	A1	Hausmann	a house husband	koti-isä • kotimies	LAB
 a1:748	A1	Hobby	a hobby	harrastus	DE
 a1:750	A1	man	one	ihminen (yleensä) • kuka tahansa	LAB
 a1:751	A1	Mexikaner	a Mexican	meksikolainen	DE
@@ -755,7 +755,7 @@ a2:1	A2	Abenteuer	an adventure	seikkailu	LAB
 a2:2	A2	abfahren	leave	lähteä	DE
 a2:3	A2	Abfahrt	a departure	lähtö	DE
 a2:4	A2	Abfall	rubbish	jäte • jätteet	DE
-a2:5	A2	abgeben	hand in • hand over	luovuttaa • antaa pois • jättää	DE
+a2:5	A2	abgeben	hand in • hand over	luovuttaa • jättää	LAB
 a2:6	A2	abgemacht	settled • agreed	sovittu	DE
 a2:7	A2	abholen	pick up	noutaa • hakea	DE
 a2:8	A2	holen	fetch	hakea • tuoda	DE
@@ -788,7 +788,7 @@ a2:37	A2	Angebot	an offer	tarjous	DE
 a2:38	A2	angesehen	respected	arvostettu	DE
 a2:39	A2	angespannt	tense	jännittynyt • kireä	DE
 a2:40	A2	Angestellte	an employee	työntekijä	DE
-a2:41	A2	angewandt	applied	sovellettu • käytännöllinen	DE
+a2:41	A2	angewandt	applied	soveltava • sovellettu	LAB
 a2:42	A2	angreifen	attack	hyökätä	DE
 a2:43	A2	Angriff	an attack	hyökkäys	DE
 a2:44	A2	Anhänger	a trailer • a supporter	perävaunu • kannattaja	LAB
@@ -799,7 +799,7 @@ a2:48	A2	anklagen	accuse	syyttää	DE
 a2:49	A2	ankleiden	dress	pukea • pukeutua	LAB
 a2:50	A2	anklicken	click on	napsauttaa • klikata	DE
 a2:52	A2	Ankunft	an arrival	saapuminen	DE
-a2:53	A2	Anlass	an occasion	syy • tilaisuus	DE
+a2:53	A2	Anlass	an occasion	tilaisuus • syy	LAB
 a2:54	A2	anlässlich	on the occasion of	johdosta • kunniaksi	DE
 a2:55	A2	anlegen	attach	kiinnittää • liittää	LAB
 a2:56	A2	Anleitung	instructions	ohje • käyttöohje	DE
@@ -859,7 +859,7 @@ a2:113	A2	auffordern	call on	kehottaa • pyytää	DE
 a2:114	A2	Aufgabe	a task	tehtävä	DE
 a2:115	A2	aufgeben	give up	luovuttaa • luopua	DE
 a2:116	A2	aufgehen	rise • open	nousta • aueta	LAB
-a2:117	A2	aufhalten	delay	viivyttää • pidättää	DE
+a2:117	A2	aufhalten	delay	viivyttää • viivästyttää	LAB
 a2:118	A2	aufheben	lift • keep	nostaa • säilyttää	LAB
 a2:119	A2	aufheitern	cheer up	piristää • ilahduttaa	DE
 a2:120	A2	aufholen	catch up	saavuttaa • kuroa umpeen	DE
@@ -1147,7 +1147,7 @@ a2:417	A2	Erdgeschoss	a ground floor	ensimmäinen kerros • katutaso	DE
 a2:418	A2	erfahren	find out	saada tietää • selvittää	LAB
 a2:419	A2	Erfolg	success	menestys	DE
 a2:420	A2	erinnern	remind	muistuttaa	DE
-a2:421	A2	Erinnerung	a memory	muisto • muisti	DE
+a2:421	A2	Erinnerung	a memory	muisto	LAB
 a2:422	A2	Erkältung	a cold	vilustuminen	DE
 a2:423	A2	erkennen	recognise • realise	tunnistaa • tajuta	DE
 a2:424	A2	erklären	explain	selittää	DE
@@ -1634,7 +1634,7 @@ a2:940	A2	Mikrowellenherd	a microwave	mikroaaltouuni	DE
 a2:941	A2	mindestens	at least	vähintään • ainakin	LAB
 a2:942	A2	mischen	mix	sekoittaa	DE
 a2:943	A2	Mitarbeiter	a member of staff	työntekijä	LAB
-a2:944	A2	miteinander	with each other	keskenään • yhdessä	DE
+a2:944	A2	miteinander	with each other	keskenään • toistensa kanssa	LAB
 a2:945	A2	mitgehen	go along	lähteä mukaan	DE
 a2:946	A2	Mitglied	a member	jäsen	DE
 a2:947	A2	mitmachen	take part	osallistua	DE
@@ -2021,7 +2021,7 @@ a2:1360	A2	Stadion	a stadium	stadion	DE
 a2:1361	A2	Start	a start	lähtö • alku	DE
 a2:1362	A2	starten	take off	nousta ilmaan • lähteä lentoon	LAB
 a2:1363	A2	Station	a station	asema	DE
-a2:1364	A2	stattfinden	take place	tapahtua • toteutua	DE
+a2:1364	A2	stattfinden	take place	tapahtua	LAB
 a2:1365	A2	Stau	a traffic jam	ruuhka • liikenneruuhka	DE
 a2:1366	A2	Staub	dust	pöly	DE
 a2:1367	A2	staubig	dusty	pölyinen	DE
@@ -2073,7 +2073,7 @@ a2:1414	A2	Tafel	a blackboard • a plaque	liitutaulu • laatta	LAB
 a2:1415	A2	täglich	daily	päivittäin • joka päivä	DE
 a2:1416	A2	Tal	a valley	laakso	DE
 a2:1417	A2	Tankstelle	a petrol station	huoltoasema	DE
-a2:1418	A2	Tanne	a fir tree	jalokuusi • kuusi	DE
+a2:1418	A2	Tanne	a fir tree	jalokuusi • pihta	LAB
 a2:1419	A2	Tannenbaum	a Christmas tree	joulukuusi	LAB
 a2:1420	A2	Tanz	a dance	tanssi	DE
 a2:1421	A2	Tapete	wallpaper	tapetti	DE
@@ -2127,7 +2127,7 @@ a2:1470	A2	trocken	dry	kuiva	DE
 a2:1471	A2	trocknen	dry	kuivata • kuivua	DE
 a2:1472	A2	Trommel	a drum	rumpu	DE
 a2:1473	A2	Tropfen	a drop	pisara • tippa	DE
-a2:1474	A2	Tuch	a headscarf	liina • huivi	DE
+a2:1474	A2	Tuch	a headscarf	huivi • päähuivi	LAB
 a2:1475	A2	Tulpe	a tulip	tulppaani	DE
 a2:1476	A2	Tunnel	a tunnel	tunneli	DE
 a2:1477	A2	Turm	a tower	torni	DE
@@ -2189,7 +2189,7 @@ a2:1535	A2	vorgestern	the day before yesterday	toissa päivänä	DE
 a2:1536	A2	Vorhang	a curtain	verho • esirippu	DE
 a2:1537	A2	vorlesen	read aloud	lukea ääneen	DE
 a2:1538	A2	Vormittag	a late morning	aamupäivä	DE
-a2:1539	A2	vorn[e]	at the front	edessä • edellä	DE
+a2:1539	A2	vorn[e]	at the front	edessä	LAB
 a2:1540	A2	Vorschlag	a suggestion	ehdotus	DE
 a2:1541	A2	vorsichtig	careful	varovainen	DE
 a2:1542	A2	vorstellen	introduce	esitellä	DE
@@ -2215,7 +2215,7 @@ a2:1561	A2	Wassermelone	a watermelon	vesimeloni	DE
 a2:1563	A2	wecken	wake	herättää	DE
 a2:1564	A2	Wecker	an alarm clock	herätyskello	DE
 a2:1566	A2	wegen	because of	takia • vuoksi	DE
-a2:1567	A2	wegfahren	drive away	lähteä • ajaa pois	DE
+a2:1567	A2	wegfahren	drive away	ajaa pois • lähteä (autolla)	LAB
 a2:1568	A2	weh	sore	kipeä	DE
 a2:1569	A2	wehtun	hurt	sattua • tehdä kipeää	DE
 a2:1570	A2	weich	soft	pehmeä	DE
@@ -2465,7 +2465,7 @@ b1:92	B1	Agent	an agent	agentti	DE
 b1:93	B1	Agentur	an agency	agentuuri • toimisto	LAB
 b1:94	B1	Abwesenheit	an absence	poissaolo	DE
 b1:95	B1	abziehen	subtract	vähentää	LAB
-b1:96	B1	Ader	a vein • a blood vessel	suoni • laskimo	DE
+b1:96	B1	Ader	a vein • a blood vessel	laskimo • suoni	LAB
 b1:97	B1	adrett	neat	siisti • huoliteltu	DE
 b1:98	B1	adressieren	address	osoittaa (kirje jollekulle)	LAB
 b1:99	B1	Aggression	aggression	aggressio	DE
@@ -2475,7 +2475,7 @@ b1:102	B1	akut	acute	akuutti	DE
 b1:103	B1	alkoholisch	alcoholic	alkoholipitoinen	DE
 b1:104	B1	als ob	as if	ikään kuin	DE
 b1:105	B1	altmodisch	old-fashioned	vanhanaikainen	DE
-b1:106	B1	Ambulanz	an emergency department • an outpatient clinic	poliklinikka • päivystys	DE
+b1:106	B1	Ambulanz	an emergency department • an outpatient clinic	päivystys • poliklinikka	LAB
 b1:107	B1	amüsieren	amuse	huvittaa • viihdyttää	DE
 b1:108	B1	sich amüsieren	have fun	huvitella • pitää hauskaa	DE
 b1:109	B1	angemessen	appropriate	asianmukainen • sopiva	DE
@@ -2488,8 +2488,8 @@ b1:116	B1	anknüpfen	link	yhdistää • liittää	LAB
 b1:117	B1	Anlauf	a run-up	vauhdinotto	LAB
 b1:118	B1	anlaufen	start up	käynnistyä	DE
 b1:119	B1	Anlage	an installation	laitos • laitteisto	DE
-b1:120	B1	anlehnen	lean	nojata	DE
-b1:122	B1	anliegend	enclosed • attached	oheinen • liitteenä	DE
+b1:120	B1	anlehnen	lean	panna nojaamaan • nojata	LAB
+b1:122	B1	anliegend	enclosed • attached	oheinen • liitteenä oleva	LAB
 b1:125	B1	Annahme	an assumption	oletus	DE
 b1:126	B1	annehmbar	acceptable	hyväksyttävä	DE
 b1:127	B1	anpflanzen	plant	istuttaa	DE
@@ -2537,7 +2537,7 @@ b1:174	B1	Athletik	athletics	yleisurheilu	DE
 b1:176	B1	Attest	a medical certificate	lääkärintodistus	DE
 b1:177	B1	Attribut	an attribute	attribuutti • ominaisuus	DE
 b1:178	B1	Aufforderung	a call	kehotus • kutsu	DE
-b1:179	B1	Auflauf	a bake	laatikko • vuokaruoka	DE
+b1:179	B1	Auflauf	a bake	vuokaruoka • laatikko	LAB
 b1:180	B1	aufleben	come back to life	elpyä • virkistyä	DE
 b1:181	B1	aufrecht	upright	suora • pystysuora	DE
 b1:182	B1	aufrüsten	arm	aseistaa	LAB
@@ -2657,7 +2657,7 @@ b1:313	B1	Beifall	applause	suosionosoitukset • aplodit	DE
 b1:314	B1	Beil	a hatchet	pieni kirves	LAB
 b1:315	B1	Beilage	a side dish	lisäke	DE
 b1:316	B1	Beileid	condolences	osanotto	DE
-b1:317	B1	Beiname	a nickname	lisänimi • liikanimi	DE
+b1:317	B1	Beiname	a nickname	lempinimi • lisänimi	LAB
 b1:319	B1	beiseite	aside	sivuun	DE
 b1:320	B1	beißend	caustic	syövyttävä • pureva	LAB
 b1:321	B1	Beitrag	a contribution	panos • osuus	DE
@@ -2752,7 +2752,7 @@ b1:423	B1	Beweis	proof	todiste	DE
 b1:424	B1	beweisen	prove	todistaa	DE
 b1:425	B1	bewerten	evaluate	arvioida	DE
 b1:426	B1	bewirten	entertain	kestitä (vieraita)	LAB
-b1:427	B1	bewohnen	inhabit	asua	DE
+b1:427	B1	bewohnen	inhabit	asuttaa • asua	LAB
 b1:428	B1	Bewohner	a resident	asukas	DE
 b1:429	B1	Bewunderung	admiration	ihailu	DE
 b1:430	B1	bewusst	conscious	tietoinen • tajuissaan oleva	LAB
@@ -2793,7 +2793,7 @@ b1:469	B1	Blumenzwiebel	a bulb	kukkasipuli	DE
 b1:470	B1	Blutdruck	blood pressure	verenpaine	DE
 b1:471	B1	Blüte	a blossom	kukka • kukinta	DE
 b1:472	B1	blutig	bloody	verinen	DE
-b1:474	B1	Bogen	a bow • an arc	kaari • jousi	DE
+b1:474	B1	Bogen	a bow • an arc	jousi • kaari	LAB
 b1:475	B1	Bohnenkaffee	real coffee	aito kahvi	LAB
 b1:476	B1	bohren	drill	porata	DE
 b1:477	B1	Bohrer	a drill	pora	DE
@@ -3081,7 +3081,7 @@ b1:798	B1	erleben	experience	kokea	DE
 b1:799	B1	erledigen	deal with	hoitaa • järjestää	DE
 b1:800	B1	erleichtern	make easier	helpottaa	DE
 b1:802	B1	ermöglichen	enable	mahdollistaa	DE
-b1:803	B1	ermüden	tire	väsyttää	DE
+b1:803	B1	ermüden	tire	väsyttää • väsyä	LAB
 b1:807	B1	sich ernähren	live on	elää • ravita itsensä	DE
 b1:808	B1	Ernährung	nutrition	ravinto • ruokavalio	DE
 b1:809	B1	erneuern	renew	uudistaa • uusia	DE
@@ -3473,7 +3473,7 @@ b1:1245	B1	heran	this way	tänne • tännepäin	LAB
 b1:1246	B1	herauf	up	ylös	DE
 b1:1247	B1	herausgeben	publish	julkaista	LAB
 b1:1248	B1	herauskommen	come out	tulla ulos • ilmestyä	DE
-b1:1250	B1	Herdplatte	a hob	liesilevy • keittolevy	DE
+b1:1250	B1	Herdplatte	a hob	keittotaso • liesitaso	LAB
 b1:1251	B1	Herde	a herd	lauma	DE
 b1:1253	B1	herkommen	come here	tulla tänne	DE
 b1:1254	B1	Herkunft	an origin	alkuperä • syntyperä	DE
@@ -3735,7 +3735,7 @@ b1:1535	B1	klingen	sound	kuulostaa • soida	DE
 b1:1536	B1	klirren	clink • jangle	kilistä • helistä	DE
 b1:1537	B1	klonen	clone	kloonata	DE
 b1:1538	B1	Kloster	a monastery • a convent	luostari	DE
-b1:1540	B1	Kluft	a rift	rotko • kuilu	DE
+b1:1540	B1	Kluft	a rift	kuilu • repeämä	LAB
 b1:1541	B1	klug	clever	älykäs • viisas	DE
 b1:1542	B1	Klumpen	a lump	möhkäle • kokkare	DE
 b1:1543	B1	knacken	crack	napsahtaa • rasahtaa	DE
@@ -3788,9 +3788,9 @@ b1:1596	B1	Korrespondent	a correspondent	kirjeenvaihtaja	DE
 b1:1597	B1	Kosmetik	cosmetics	kosmetiikka	DE
 b1:1598	B1	kosmetisch	cosmetic	kosmeettinen	DE
 b1:1599	B1	Kosmos	cosmos	kosmos • maailmankaikkeus	DE
-b1:1600	B1	Kost	a diet	ravinto • ruoka	DE
+b1:1600	B1	Kost	a diet	ruokavalio • ravinto	LAB
 b1:1601	B1	Rohkost	raw food	raakaravinto • raakaruoka	DE
-b1:1602	B1	Schonkost	a bland diet	dieettiruoka	DE
+b1:1602	B1	Schonkost	a bland diet	hellävarainen ruokavalio	LAB
 b1:1603	B1	kostbar	precious	kallisarvoinen • arvokas	DE
 b1:1604	B1	Kostensenkung	a cost reduction	kustannusten alentaminen	DE
 b1:1605	B1	köstlich	tasty	herkullinen	DE
@@ -4526,7 +4526,7 @@ b1:2404	B1	Schale	peel	kuori	DE
 b1:2406	B1	schallen	resound	kaikua • raikua	DE
 b1:2407	B1	Scham	shame	häpeä	DE
 b1:2408	B1	Schande	disgrace	häpeä • häväistys	DE
-b1:2409	B1	Schar	a flock	joukko • parvi	DE
+b1:2409	B1	Schar	a flock	parvi • lauma	LAB
 b1:2410	B1	schärfen	sharpen	teroittaa	DE
 b1:2411	B1	schattig	shady	varjoisa	DE
 b1:2412	B1	Schau	a show	näyttely • esitys	DE
@@ -5287,7 +5287,7 @@ b1:3275	B1	Zollamt	a customs office	tullitoimipaikka	DE
 b1:3276	B1	Zone	a zone	vyöhyke	DE
 b1:3278	B1	zornig	angry	vihainen	DE
 b1:3279	B1	Zubehör	accessories	tarvikkeet • lisävarusteet	DE
-b1:3280	B1	zucken	twitch	nykiä • säpsähtää	DE
+b1:3280	B1	zucken	twitch	nykiä • nytkähtää	LAB
 b1:3281	B1	Zufall	a coincidence	sattuma	DE
 b1:3282	B1	zufällig	accidental	sattumanvarainen • satunnainen	DE
 b1:3283	B1	Zugang	access	pääsy	DE
@@ -5405,7 +5405,7 @@ b1:3427	B1	Bikini	a bikini	bikinit	DE
 b1:3428	B1	Biologie	biology	biologia	DE
 b1:3429	B1	bloggen	blog	bloggata	DE
 b1:3430	B1	Broschüre	a brochure	esite	DE
-b1:3431	B1	Buffet	a buffet	noutopöytä	DE
+b1:3431	B1	Buffet	a buffet	noutopöytä • buffetti	LAB
 b1:3432	B1	Bundeskanzler	a Federal Chancellor	liittokansleri	DE
 b1:3433	B1	Bundespräsident	a Federal President	liittopresidentti	DE
 b1:3434	B1	Bundesrat	Bundesrat	liittoneuvosto	DE
@@ -5530,7 +5530,7 @@ b1:3579	B1	Müsli	muesli	mysli	DE
 b1:3580	B1	Nachhilfe	private tuition	yksityisopetus • yksityistunnit	LAB
 b1:3581	B1	national	national	kansallinen	DE
 b1:3582	B1	Nationalfeiertag	a national holiday	kansallinen juhlapäivä	DE
-b1:3583	B1	Netzwerk	a network	verkosto	DE
+b1:3583	B1	Netzwerk	a network	verkko • verkosto	LAB
 b1:3584	B1	neulich	the other day	äskettäin	DE
 b1:3586	B1	normalerweise	normally	tavallisesti	DE
 b1:3587	B1	Notruf	an emergency call	hätäpuhelu	DE
@@ -5884,7 +5884,7 @@ b2:203	B2	beschimpfen	insult • swear at	loukata • haukkua	LAB
 b2:204	B2	sich beschränken	limit oneself to	rajoittua	DE
 b2:205	B2	Beschützer	a protector	suojelija • puolustaja	DE
 b2:206	B2	beschwören	swear • implore	vannoa • anoa hartaasti	LAB
-b2:207	B2	besessen	obsessed • possessed	riivattu • pakkomielteinen	DE
+b2:207	B2	besessen	obsessed • possessed	pakkomielteinen • riivattu	LAB
 b2:208	B2	besiedeln	settle • populate	asuttaa	DE
 b2:211	B2	Bestand	a stock • an inventory	varasto • varastoluettelo	LAB
 b2:214	B2	bestechen	bribe	lahjoa	DE
@@ -5939,7 +5939,7 @@ b2:270	B2	Blockhaus	a log cabin	hirsimökki • hirsitalo	LAB
 b2:271	B2	blödsinnig	idiotic	typerä • järjetön	DE
 b2:272	B2	Blumenkranz	a wreath of flowers	kukkaseppele	DE
 b2:273	B2	Blumenzucht	flower growing	kukkaviljely	DE
-b2:274	B2	Blutkonserve	stored blood	verisäilyke	DE
+b2:274	B2	Blutkonserve	stored blood	säilötty veri	LAB
 b2:275	B2	Blutalkohol	a blood alcohol level	veren alkoholipitoisuus	DE
 b2:276	B2	blutarm	anaemic	vähäverinen • aneeminen	DE
 b2:277	B2	Blutarmut	anaemia	anemia • vähäverisyys	DE
@@ -5958,7 +5958,7 @@ b2:290	B2	Bote	a messenger	lähetti • sanansaattaja	DE
 b2:291	B2	brach	fallow	viljelemätön • kesannolla	DE
 b2:292	B2	Brandschaden	fire damage	palovahinko	DE
 b2:293	B2	Brandstätte	the scene of the fire	palopaikka	DE
-b2:294	B2	Brandanschlag	an arson attack	tuhopolttoisku	DE
+b2:294	B2	Brandanschlag	an arson attack	tuhopoltto	LAB
 b2:295	B2	Brandmal	a burn mark • a burn scar	palojälki • palovamman arpi	LAB
 b2:296	B2	Brandstifter	an arsonist	tuhopolttaja	DE
 b2:297	B2	Brandwunde	a burn	palovamma	DE
@@ -6023,7 +6023,7 @@ b2:361	B2	Dealer	a drug dealer	huumekauppias	DE
 b2:362	B2	Debatte	a debate	väittely • keskustelu	DE
 b2:363	B2	Deck	a deck	kansi	DE
 b2:364	B2	Defekt	a defect	vika • häiriö	DE
-b2:365	B2	Defizit	a deficit • a shortage	vaje • alijäämä	DE
+b2:365	B2	Defizit	a deficit • a shortage	alijäämä • puute • vaje	LAB
 b2:366	B2	dehnbar	elastic • stretchy	venyvä • joustava	DE
 b2:368	B2	deinerseits	on your part	sinun puoleltasi	DE
 b2:369	B2	deinetwegen	for your sake	sinun takiasi • sinun vuoksesi	DE
@@ -6176,7 +6176,7 @@ b2:544	B2	Einfuhr	importation	tuonti	DE
 b2:545	B2	Einfuhrsperre	an import ban	tuontikielto	DE
 b2:546	B2	Eingabe	a petition • an input	anomus • tietojen syöttö	DE
 b2:547	B2	eingebildet	conceited	omahyväinen • ylimielinen	DE
-b2:548	B2	Eingebung	a flash of inspiration	mielijohde • inspiraatio	DE
+b2:548	B2	Eingebung	a flash of inspiration	välähdys • inspiraatio	LAB
 b2:549	B2	eingehen	come in • shrink	saapua • kutistua	LAB
 b2:550	B2	eingehend	in-depth	perusteellinen • yksityiskohtainen	LAB
 b2:551	B2	Eingemachte	preserves	säilykkeet	DE
@@ -6207,7 +6207,7 @@ b2:579	B2	einsichtig	reasonable	järkevä • ymmärtäväinen	DE
 b2:580	B2	einspeichern	store	tallentaa	LAB
 b2:581	B2	Einspruch	an objection	vastalause • vastaväite	LAB
 b2:582	B2	Einstandsgeld	a joining fee	liittymismaksu	DE
-b2:583	B2	einstimmig	unanimous	yksimielinen • yksiääninen	DE
+b2:583	B2	einstimmig	unanimous	yksimielinen	LAB
 b2:584	B2	einströmen	pour in	virrata sisään • tulvia	DE
 b2:585	B2	eintauchen	immerse • plunge	kastaa • upottaa • sukeltaa	DE
 b2:586	B2	eintönig	monotonous	yksitoikkoinen • monotoninen	DE
@@ -6264,7 +6264,7 @@ b2:639	B2	sich entrüsten	be indignant	närkästyä • suuttua	DE
 b2:640	B2	entsagen	renounce	luopua • kieltäytyä	DE
 b2:641	B2	entseuchen	disinfect	desinfioida	DE
 b2:642	B2	sich entsinnen	recollect	muistaa	DE
-b2:644	B2	entstellen	disfigure • distort	vääristää • rumentaa	DE
+b2:644	B2	entstellen	disfigure • distort	rumentaa • vääristää	LAB
 b2:646	B2	entwerfen	draft • sketch	luonnostella • suunnitella	DE
 b2:647	B2	Entwerter	a ticket validator	leimauslaite	DE
 b2:648	B2	Entwertung	a devaluation	arvon aleneminen • devalvaatio	DE
@@ -6421,7 +6421,7 @@ b2:821	B2	fortschreiten	progress	edistyä • edetä	DE
 b2:822	B2	fortwährend	continual	jatkuva • lakkaamaton	DE
 b2:823	B2	Fracht	freight	rahti • lasti	DE
 b2:824	B2	fraglich	questionable	kyseenalainen • epävarma	DE
-b2:825	B2	fraglos	unquestionable	kiistaton • epäilemättä	DE
+b2:825	B2	fraglos	unquestionable	kiistaton • kiistämätön	LAB
 b2:826	B2	Fraktion	a parliamentary group	eduskuntaryhmä • ryhmittymä	DE
 b2:827	B2	fräsen	mill	jyrsiä	DE
 b2:828	B2	Fräser	a milling cutter	jyrsin	LAB
@@ -6475,7 +6475,7 @@ b2:879	B2	gedeihen	thrive	menestyä • kukoistaa	DE
 b2:880	B2	gedenken	commemorate	kunnioittaa muistoa • muistaa	LAB
 b2:881	B2	Gedenktafel	a commemorative plaque	muistolaatta	DE
 b2:882	B2	Gedenktag	a day of remembrance	muistopäivä	DE
-b2:885	B2	gefällig	obliging • pleasant	miellyttävä • avulias	DE
+b2:885	B2	gefällig	obliging • pleasant	avulias • miellyttävä	LAB
 b2:886	B2	Gefäß	a vessel	astia • verisuoni	DE
 b2:887	B2	Gefecht	combat	taistelu • kahakka	DE
 b2:888	B2	Gefolge	an entourage	seurue • saattue	DE
@@ -6551,7 +6551,7 @@ b2:971	B2	gewaltsam	by force	väkisin • väkivalloin	LAB
 b2:972	B2	Gewalttat	an act of violence	väkivallanteko • väkivalta	DE
 b2:973	B2	gewandt	deft	taitava • näppärä	DE
 b2:974	B2	Gewässer	waters	vesistö • vedet	DE
-b2:975	B2	Gewebe	a fabric • a tissue	kudos • kangas	DE
+b2:975	B2	Gewebe	a fabric • a tissue	kangas • kudos	LAB
 b2:976	B2	Gewerbe	a trade	elinkeino • ammatti	DE
 b2:977	B2	gewieft	shrewd	ovela • kokenut	DE
 b2:978	B2	gewissenlos	unscrupulous	häikäilemätön • omatunnoton	DE
@@ -6993,7 +6993,7 @@ b2:1436	B2	Pegel	a water level	vedenkorkeus	LAB
 b2:1437	B2	Pendelverkehr	commuter traffic	työmatkaliikenne	LAB
 b2:1438	B2	penibel	fastidious	pikkutarkka • pedantti	DE
 b2:1439	B2	Penis	a penis	penis • siitin	DE
-b2:1440	B2	Personalakte	a personnel file	henkilöstökansio • henkilöasiakirjat	DE
+b2:1440	B2	Personalakte	a personnel file	henkilökansio • henkilöasiakirjat	LAB
 b2:1441	B2	Pfahlbau	a stilt house	paalurakennus • paaluasumus	DE
 b2:1442	B2	pfänden	impound	takavarikoida	LAB
 b2:1443	B2	Pfandschein	a pawn ticket	panttikuitti	DE
@@ -7133,7 +7133,7 @@ b2:1591	B2	Schmerzensgeld	compensation	korvaus (kivusta ja särystä) • kipura
 b2:1592	B2	schmerzlich	painful • sad	tuskallinen • surullinen	LAB
 b2:1593	B2	schmollen	sulk	murjottaa • mököttää	DE
 b2:1594	B2	Schmuggel	smuggling	salakuljetus	DE
-b2:1595	B2	Schnappschuss	a snapshot	tilannekuva • näppäilykuva	DE
+b2:1595	B2	Schnappschuss	a snapshot	tilannekuva • pikakuva	LAB
 b2:1596	B2	schonungslos	merciless	armoton • säälimätön	DE
 b2:1599	B2	schreiten	stride	harppoa	LAB
 b2:1600	B2	Bittschrift	a petition	anomus • vetoomus	DE
@@ -7142,7 +7142,7 @@ b2:1602	B2	schroff	brusque	tyly • töykeä	LAB
 b2:1603	B2	Schuhfabrik	a shoe factory	kenkätehdas	DE
 b2:1604	B2	Schuldschein	an IOU • a promissory note	velkakirja	DE
 b2:1605	B2	Schusswaffe	a firearm	tuliase • ampuma-ase	DE
-b2:1606	B2	Schutzfarbe	protective paint	suojaväri • suojamaali	DE
+b2:1606	B2	Schutzfarbe	protective paint	suojamaali	LAB
 b2:1607	B2	Schutzimpfung	a vaccination	rokotus • ennaltaehkäisevä rokotus	DE
 b2:1608	B2	schutzlos	defenceless	suojaton	DE
 b2:1609	B2	Schwankung	a fluctuation	vaihtelu • heilahtelu	DE
@@ -7389,7 +7389,7 @@ b2:1881	B2	vererben	bequeath	jättää perinnöksi • testamentata	DE
 b2:1882	B2	Verfahren	a procedure	menettely • menetelmä	LAB
 b2:1883	B2	Verfall	decay	rappio • rappeutuminen • luhistuminen	DE
 b2:1884	B2	verfallen	decay • decline	rapistua • rappeutua • luhistua	DE
-b2:1886	B2	verfügen	decree • have at your disposal	määrätä • säätää • olla käytettävissä	DE
+b2:1886	B2	verfügen	decree • have at your disposal	määrätä • säätää • olla käytettävissään	LAB
 b2:1888	B2	verführen	seduce	vietellä • houkutella	DE
 b2:1891	B2	vergeuden	squander	tuhlata • haaskata	DE
 b2:1892	B2	vergiften	poison	myrkyttää	DE
@@ -7882,7 +7882,7 @@ b2:2500	B2	Sensor	a sensor	anturi	DE
 b2:2502	B2	bewirken	bring about	saada aikaan	DE
 b2:2503	B2	flirten	flirt	flirttailla	DE
 b2:2505	B2	Zivilist	a civilian	siviili	DE
-b2:2506	B2	Zwang	coercion	pakko	DE
+b2:2506	B2	Zwang	coercion	pakottaminen • pakko	LAB
 b2:2507	B2	wegkommen	get away	päästä pois	DE
 b2:2508	B2	Master	a master's degree	maisterintutkinto	DE
 b2:2509	B2	Premierminister	a prime minister	pääministeri	DE
@@ -8056,7 +8056,7 @@ b2:2717	B2	runterkommen	come down	tulla alas	DE
 b2:2719	B2	Revolver	a revolver	revolveri	DE
 b2:2721	B2	aufteilen	share out	jakaa	DE
 b2:2723	B2	massiv	massive • solid	massiivinen	DE
-b2:2724	B2	Look	a look	tyyli	DE
+b2:2724	B2	Look	a look	tyyli • ulkonäkö	LAB
 b2:2725	B2	ausstehen	stand	sietää	DE
 b2:2726	B2	Karre	an old banger	romu	DE
 b2:2729	B2	wiederhaben	get back	saada takaisin	DE
@@ -8176,7 +8176,7 @@ b2:2858	B2	Chemikalie	a chemical	kemikaali	DE
 b2:2859	B2	anfahren	run into	ajaa päälle	DE
 b2:2863	B2	vorsprechen	audition	käydä koe-esiintymisessä	DE
 b2:2864	B2	Jeep	a jeep	jeeppi	DE
-b2:2865	B2	einfangen	capture	vangita	DE
+b2:2865	B2	einfangen	capture	ottaa kiinni • vangita	LAB
 b2:2866	B2	Uhrzeit	time of day	kellonaika	DE
 b2:2867	B2	ausrasten	lose one's temper	raivostua	DE
 b2:2868	B2	Mythos	a myth	myytti	DE
@@ -8217,7 +8217,7 @@ c1:33	C1	Aktie	a share	osake	DE
 c1:36	C1	außergewöhnlich	out of the ordinary	poikkeuksellinen • epätavallinen	DE
 c1:37	C1	außerordentlich	extraordinary	tavaton • poikkeuksellinen	LAB
 c1:38	C1	Autokennzeichen	a registration number	rekisterinumero • rekisteritunnus	LAB
-c1:39	C1	Bäckerhandwerk	baker's trade	leipurinammatti	DE
+c1:39	C1	Bäckerhandwerk	baker's trade	leipurin ammatti	LAB
 c1:41	C1	Bergwanderung	a mountain hike	vuoristovaellus	DE
 c1:42	C1	beschäftigen	employ	työllistää	DE
 c1:43	C1	sich beschäftigen	occupy oneself	askarrella • puuhata	DE
@@ -8292,9 +8292,9 @@ c1:126	C1	Prozess	a process • a trial	prosessi • oikeudenkäynti	DE
 c1:127	C1	Prozessor	a processor	prosessori • suoritin	DE
 c1:128	C1	Radioübertragung	a radio broadcast	radiolähetys	DE
 c1:129	C1	Rechtsanwalt	a solicitor • a barrister	asianajaja	DE
-c1:131	C1	Rennen mit Hindernissen	an obstacle race	estejuoksu	DE
+c1:131	C1	Rennen mit Hindernissen	an obstacle race	esteratajuoksu • estejuoksu	LAB
 c1:132	C1	Reparaturkosten	repair costs	korjauskustannukset	DE
-c1:134	C1	rezeptpflichtig	prescription-only	reseptinvarainen	DE
+c1:134	C1	rezeptpflichtig	prescription-only	vain reseptillä saatava	LAB
 c1:135	C1	Schauspielhaus	a playhouse	teatteri	DE
 c1:136	C1	Scheibenwischer	a windscreen wiper	tuulilasinpyyhin	DE
 c1:137	C1	Schiedsrichter	a referee	erotuomari	DE
@@ -8321,7 +8321,7 @@ c1:158	C1	Thermosflasche	a Thermos flask	termospullo	DE
 c1:159	C1	Tierkreiszeichen	a sign of the zodiac	eläinradan merkki • horoskooppimerkki	DE
 c1:162	C1	Unternehmen	an enterprise • a venture	yritys • hanke	DE
 c1:165	C1	Heiratsurkunde	a marriage certificate	vihkitodistus	DE
-c1:166	C1	Urteil	a judgement • a verdict	tuomio • arvio	DE
+c1:166	C1	Urteil	a judgement • a verdict	tuomio	LAB
 c1:168	C1	verantworten	take responsibility for	ottaa vastuu • vastata (jostakin)	LAB
 c1:171	C1	Vergangenheit	past	menneisyys	DE
 c1:173	C1	Verlegenheit	embarrassment	hämmennys • nolous	DE
@@ -8466,7 +8466,7 @@ c1:331	C1	Gehaltskürzung	a salary cut	palkanalennus	DE
 c1:332	C1	Beichtgeheimnis	seal of confession	rippisalaisuus	DE
 c1:334	C1	Geisterstunde	the witching hour	aaveiden hetki	DE
 c1:335	C1	geistesabwesend	absent-minded	hajamielinen	DE
-c1:336	C1	geisteskrank	mentally ill	mielisairas	DE
+c1:336	C1	geisteskrank	mentally ill	psyykkisesti sairas • mielisairas	LAB
 c1:337	C1	geistesschwach	intellectually disabled	älyllisesti kehitysvammainen • kehitysvammainen	LAB
 c1:338	C1	Geländefahrt	an off-road drive	maastoajo	DE
 c1:341	C1	Gemäldegalerie	a picture gallery	taidegalleria • maalausgalleria	DE
@@ -8711,7 +8711,7 @@ c2:35	C2	Gepäckaufbewahrung	a left-luggage office	matkatavarasäilytys	DE
 c2:36	C2	Geschäftsführer	a managing director	toimitusjohtaja	DE
 c2:37	C2	Geschäftspartner	a business partner	liikekumppani	DE
 c2:38	C2	Geschenkgutschein	a gift voucher • a gift card	lahjakortti	DE
-c2:39	C2	Geschenkpackung	gift wrap	lahjapakkaus	DE
+c2:39	C2	Geschenkpackung	gift wrap	lahjapaperi • lahjapakkaus	LAB
 c2:40	C2	Gleichheitszeichen	an equals sign	yhtäsuuruusmerkki	DE
 c2:41	C2	Inhaltsverzeichnis	a table of contents	sisällysluettelo	DE
 c2:42	C2	Streichinstrument	a string instrument	kielisoitin	LAB
@@ -8778,7 +8778,7 @@ c2:111	C2	Entbindungsanstalt	a maternity hospital	synnytyslaitos	DE
 c2:112	C2	entgegengesetzt	opposite	vastakkainen	DE
 c2:113	C2	Entschlossenheit	determination	päättäväisyys • määrätietoisuus	DE
 c2:114	C2	Entwicklungsland	a developing country	kehitysmaa	DE
-c2:115	C2	Erfrischungsraum	a snack bar	kahvio	DE
+c2:115	C2	Erfrischungsraum	a snack bar	välipalabaari • kahvio	LAB
 c2:116	C2	Regierungserklärung	a government statement	hallituksen tiedonanto	DE
 c2:117	C2	Errungenschaft	an accomplishment	saavutus	LAB
 c2:118	C2	Erwachsenenbildung	adult education	aikuiskoulutus	DE

@@ -1,9 +1,10 @@
 id	glosa	kods	iemesls
-a1:18	alkaen • lähtien	P	„pois” ir „prom”, te vajag „sākot no”; meklet FI: alkaen, lähtien = as of
+a1:17	alkaen • lähtien	2D	„pois” = prom, nav „sākot no”; a1:18 *LABOTS piezīme pieder šai rindai (glosa nonākusi pie a1:18); meklet: alkaen, lähtien = as of
 a1:30	pukea päälle • panna päähän (hattu, silmälasit)	A	trūka „uzlikt cepuri, brilles”; DUBL; vardi.tsv „laittoi silmälasit päähänsä”
 a1:57	ulos jostakin • -sta (-stä)	P	„kotoisin” = cēlies no, nav „out of”; meklet: ulos = out of
 a1:64	kylpyamme	N	kylpyhuone ir vannas istaba (a1:65), te vanna; vardi.tsv: bath
 a1:68	kylpeä (ammeessa)	N	„uida” = peldēt; meklet: kylpeä = take a bath
+a1:78	vieressä • luona	2S	NOZĪME „next to, near”: tas ir vieressä; luona = pie kāda (cilvēka, vietas); meklet: vieressä = by (near, or next to)
 a1:111	tuoda	N	„viedä” = aiznest prom, pretējs virziens; nozīme „bring something here”
 a1:132	sinun • teidän	A	your ir arī „jūsu”; vardi.tsv: teidän = your
 a1:134	määräinen artikkeli	P	angļu artikulam nav dzimtes; meklet: artikkeli
@@ -37,23 +38,29 @@ a1:559	näin • tällä tavalla	P	„niin” = tā (tur minētajā veidā); lik
 a1:564	pitäisi	P	should ir ieteikums; „olla määrä” = be supposed to, „pitää” = must; vardi.tsv: pitäisi = should
 a1:569	myöhäinen • myöhästynyt	P	„myöhään” ir apstākļa vārds; meklet: myöhästynyt = belated, overdue
 a1:572	pelata • leikkiä • soittaa	A	trūka „spēlēt instrumentu”; vardi.tsv: soittaa = play
+a1:608	yläpuolella • yli • -sta (-stä)	2D	„aiheesta” viens pats nav „about”, bet lietvārds „par tematu”; „par ko” somiski ir elatīvs (puhua jostakin), pieraksts kā a1:57
 a1:635	luota • -sta (-stä) • -lta (-ltä)	P	„toimesta” = by (darītājs), „lähtien” = kopš; Vikivārdnīca: from = -sta, -lta
 a1:639	seinä • muuri	A	arī ārējs mūris; DUBL; vardi.tsv: muuri = wall
+a1:647	tie • polku	2S	pārī „a way • a path” vārds path nav īsti segts; meklet: polku = path; vardi.tsv: polku = path (pārbaudīts)
 a1:668	luokse • -lle	P	„luona” = pie (atrašanās), te virziens; Vikivārdnīca: to = luokse, -lle
 a1:691	ruoka • ravinto	N	„ateria” = ēdienreize (a1:388); DUBL; meklet: ravinto = food
 a1:702	lähteä	P	„lentää pois” tikai lidmašīnai, depart arī vilcienam un autobusam; meklet: lähteä
 a1:711	ulkomailla • ulkomaille	P	angļu vārds ir apstākļa vārds; „ulkomaat” ir lietvārds; meklet: abroad
 a1:733	lippu • matkalippu	P	ticket ir arī pasākuma biļete; DUBL; vardi.tsv: lippu = ticket
 a1:744	avoin • auki	P	vajag īpašības vārdu; meklet: avoin, auki = open (not closed)
+a1:747	koti-isä • kotimies	2S	meklet: koti-isä = househusband, stay-at-home dad; kotimies 1. nozīme ir mājas pieskatītājs, 2. = koti-isä. Abi kopā nozīmi padara skaidru
 a1:750	ihminen (yleensä) • kuka tahansa	P!	bez precizējuma „ihminen” = cilvēks (a1:402); te vispārīga persona
 a1:762	lääkärin vastaanotto	P!	„vastaanotto” viens pats ir arī viesnīcas reģistratūra vai pieņemšana
 a1:766	hei hei • moi moi	P	„moi” galvenokārt ir sveiciens satiekoties; Vikivārdnīca: bye = hei hei, moi moi
 a2:1	seikkailu	N	„suhde” = attiecības, mīlas dēka; adventure to nenozīmē
+a2:5	luovuttaa • jättää	2S	„antaa pois” = atdot prom (give away), nav hand in / hand over; pārējie divi sedz abus
 a2:13	lukita	N	„päättää, saattaa loppuun” = pabeigt (tikai vācu abschließen)
 a2:19	seurata tilannetta • odottaa	P	„odottaa” ir wait (a1:642); Vikivārdnīca: wait and see = seurata tilannetta
+a2:41	soveltava • sovellettu	2S	applied (sciences) = soveltava (meklet: soveltava = applied); käytännöllinen = practical, praktisks (cits vārds)
 a2:44	perävaunu • kannattaja	N	„riipus” = kulons (pendant)
 a2:45	sytyttää tuli	P!	„lämmittää” = sildīt, kurināt; te iedegt uguni; vārdi atsevišķi pārbaudīti
 a2:49	pukea • pukeutua	A	dress ir arī „ģērbties”; vardi.tsv: pukeutua = dress
+a2:53	tilaisuus • syy	2S	galvenā nozīme (event, moment) ir tilaisuus, „syy” = iemesls ir retāka; mainīt secību; lang_mekle: occasion
 a2:55	kiinnittää • liittää	P	„asettaa, laittaa” = nolikt; meklet: kiinnittää, liittää = attach
 a2:57	ilmoittautua • rekisteröityä	P	sign up = pieteikties pašam; meklet: ilmoittautua = sign up
 a2:58	hakemus • ilmoittautuminen	R	trūka „application”; vardi.tsv: hakemus = application
@@ -65,6 +72,7 @@ a2:109	päällekkäin	N	„toisiinsa” = viens otrā, nav „on top of each oth
 a2:110	oleskelu	N	„pysähdys” = apstāšanās; te uzturēšanās
 a2:112	tulkita • selittää	P	„käsittää, ymmärtää” = saprast; DUBL; vardi.tsv: tulkita = interpret
 a2:116	nousta • aueta	R	secība kā angļu pārī „rise • open”
+a2:117	viivyttää • viivästyttää	2S	pidättää galvenokārt = arestēt, aizturēt; delay = viivästyttää (vardi.tsv, pārbaudīts; meklet: to delay)
 a2:118	nostaa • säilyttää	N	„kumota” = atcelt likumu (tikai vācu aufheben)
 a2:122	selvittää • selventää	N	„valistaa” = izglītot; meklet: selventää = clarify
 a2:127	levikki	N	„painos” = izdevums (edition); vardi.tsv: levikki = circulation
@@ -103,6 +111,7 @@ a2:397	samaa mieltä • yksimielinen	P	vienisprātis, nevis „suostuvainen” 
 a2:402	jäätelökahvi	P!	jääkahvi = iced coffee, ko NOZĪME izslēdz; saliktenis jäätelö + kahvi vārdnīcā nav atrasts
 a2:411	pojanpoika • tyttärenpoika	P	grandson = mazdēls; lapsenlapsi = mazbērns (bez dzimuma); Vikivārdnīca
 a2:418	saada tietää • selvittää	P	kokea = pieredzēt, nav find out; vardi.tsv, Vikivārdnīca
+a2:421	muisto	2S	NOZĪME: kaut kas no pagātnes atcerēts = muisto; muisti = spēja atcerēties (arī datora atmiņa); angļu Vikivārdnīca, vardi.tsv
 a2:444	lokero • oppiaine	R	trūka otrā vārda (mācību priekšmets); vardi.tsv
 a2:452	matka • ajomatka	P	trip = brauciens, ceļojums; „ajo” = braukšana; Vikivārdnīca
 a2:507	kuivata hiukset hiustenkuivaajalla • föönata	P	trūka „ar fēnu”; Vikivārdnīca (föönata = sarunvaloda, tāpēc otrais)
@@ -146,6 +155,7 @@ a2:928	enimmäkseen • useimmiten	P	mostly = lielākoties, tas pirmais; Vikivā
 a2:931	raportoida • ilmoittaa	A	pievienots „ziņot”; DUBL, Vikivārdnīca
 a2:941	vähintään • ainakin	P	trūka parastā „vismaz” (at least he tried); Vikivārdnīca
 a2:943	työntekijä	N	työtoveri = kolēģis, nav staff member
+a2:944	keskenään • toistensa kanssa	2S	ŠAUBA: yhdessä = kopā (together), nevis „cits ar citu”; keskenään = with each other; angļu Vikivārdnīca, vardi.tsv (yhdessä = together); „toistensa kanssa” vārdnīcā atsevišķi nav meklēts, pietiek arī ar keskenään vienu
 a2:950	keino • väline	N	lääke = zāles (vācu Mittel); vardi.tsv (väline = means)
 a2:952	sähkövatkain • vatkain	P	tehosekoitin = blender; Vikivārdnīca (mixer: vatkain)
 a2:953	huonekalut	F	furniture = mēbeles kopumā, daudzskaitlis
@@ -173,11 +183,13 @@ a2:1325	jalkapohja • kengänpohja	P	pohjallinen = iekšzole, pazole; Vikivārd
 a2:1343	hauskuus • hauskanpito	N	vitsi = joks; vardi.tsv
 a2:1358	huuhdella	N	tiskata = mazgāt traukus
 a2:1362	nousta ilmaan • lähteä lentoon	P	käynnistää = iedarbināt; te lidmašīna paceļas; vardi.tsv, Vikivārdnīca
+a2:1364	tapahtua	2S	ŠAUBA: toteutua = piepildīties, īstenoties (come true); take place = tapahtua; angļu Vikivārdnīca, vardi.tsv
 a2:1386	pitää paikkansa • täsmätä	N	äänestää = balsot (vācu stimmen)
 a2:1390	kangas • aine	N	trešais variants lieks: aine jau sedz substance
 a2:1404	sukka (pitkä)	P	jāatšķir no a1:560 sock = sukka; NOZĪME: gara, sedz kāju
 a2:1413	tabletti (lääke)	P	a2:1731 (planšete) glosa ir tieši tāda pati
 a2:1414	liitutaulu • laatta	P	plaque pie sienas = laatta; levy = plate, loksne; vardi.tsv, Vikivārdnīca
+a2:1418	jalokuusi • pihta	2S	kuusi = egle (spruce, a2:487); fir = jalokuusi, pihta (Abies); angļu Vikivārdnīca
 a2:1419	joulukuusi	N	kuusi viena pati = egle (a2:487)
 a2:1422	pehmeäkantinen kirja • taskukirja	P	paperback = mīkstie vāki; Vikivārdnīca
 a2:1426	teknologia • tekniikka	A	pievienots teknologia; DUBL, vardi.tsv
@@ -186,14 +198,17 @@ a2:1441	syvä	N	matala = zems, sekls, tieši pretējs deep
 a2:1443	puuseppä • kirvesmies	A	pievienots namdaris; Vikivārdnīca
 a2:1454	täydellinen • täysin	R	trūka īpašības vārda; vardi.tsv
 a2:1462	viinirypäleterttu	P	viinirypäle = viena vīnoga; vajag ķekaru; Vikivārdnīca
+a2:1474	huivi • päähuivi	2S	liina = drāna, lupatiņa (vardi.tsv: cloth); nozīmē „lakats” tikai apvidvārds; headscarf = huivi, päähuivi; angļu Vikivārdnīca
 a2:1479	paperipussi	P	pussi = jebkurš maisiņš; Vikivārdnīca
 a2:1490	turhaan	N	ilmaiseksi = bez maksas, NOZĪME to izslēdz
 a2:1491	vaihtaa junaa	P	change trains = pārsēsties citā vilcienā; kulkuneuvo = jebkurš transportlīdzeklis
 a2:1500	oppitunti	N	opetus = mācīšana; te stunda skolā
+a2:1539	edessä	2S	edellä = pa priekšu citiem, apsteidzot (ahead), nevis „priekšējā daļā”; angļu Vikivārdnīca
 a2:1548	junavaunu	N	auto = car (vācu Wagen); Vikivārdnīca
 a2:1551	sillä aikaa kun • samalla kun	F	angļu saiklis; aikana ir postpozīcija; vardi.tsv
 a2:1555	tavarat • tuotteet	F	goods = preces, daudzskaitlis; vardi.tsv
 a2:1559	pyykki	N	alusvaatteet = apakšveļa (vācu Wäsche)
+a2:1567	ajaa pois • lähteä (autolla)	2S	lähteä viens pats = aiziet, doties prom (leave) un nesatur „braukt”; tāpēc ajaa pois pirmais; angļu Vikivārdnīca, vardi.tsv (lähteä = leave)
 a2:1604	valmistaa ruokaa	P	tikai „valmistaa” = izgatavot; angļu izteiciens ir par ēdienu; bibliotēka
 a2:1610	viimeksi	N	lopuksi = beigās, angļu last šeit = pēdējoreiz; Vikivārdnīca
 a2:1612	lihoa	N	kasvaa = augt; Vikivārdnīca
@@ -225,11 +240,16 @@ b1:69	purkaa (rakennus)	N	repiä irti = noplēst (vācu abreißen); Vikivārdnī
 b1:83	valmistua	P	suorittaa = nokārtot, izpildīt (vajag papildinātāju); graduate = valmistua; Vikivārdnīca
 b1:93	agentuuri • toimisto	P	toimisto viens pats = birojs; Vikivārdnīca: agency
 b1:95	vähentää	N	vetää pois = novilkt nost (vācu abziehen), ne matemātikā
+b1:96	laskimo • suoni	2S	secība: vein = laskimo, blood vessel = suoni; tagad otrādi nekā angļu vārdi
 b1:98	osoittaa (kirje jollekulle)	P	kails osoittaa = rādīt, norādīt; precizējums vajadzīgs
+b1:106	päivystys • poliklinikka	2S	secība: emergency department = päivystys, outpatient clinic = poliklinikka; tagad otrādi nekā angļu vārdi; Vikivārdnīca
 b1:116	yhdistää • liittää	P	solmia • jatkaa ir vācu anknüpfen; Vikivārdnīca: link = yhdistää
 b1:117	vauhdinotto	N	yritys (mēģinājums, uzņēmums) run-up nenozīmē
+b1:120	panna nojaamaan • nojata	2S	NOZĪME ir „piesliet pret balstu” (ar papildinātāju); nojata parasti = pašam atspiesties; mūsu vārdi (Älä nojaa…), izteiciens „panna nojaamaan” bibliotēkā nav pārbaudīts
+b1:122	oheinen • liitteenä oleva	2S	liitteenä viens pats ir apstākļa vārds (pielikumā), angļu vārds ir īpašības vārds; vārdšķira, bibliotēkā nav pārbaudīts
 b1:141	kirjoittaa muistiin • merkitä muistiin	N	kirjoittaa kirje = rakstīt vēstuli; Vikivārdnīca, KTS „muistiin”
 b1:158	käyttökoneisto • liikkeellepaneva voima	P	moottori = motors; drive = piedziņa; trūka „virzošais spēks”; Vikivārdnīca
+b1:179	vuokaruoka • laatikko	2S	laatikko vispirms = kaste (mūsu vārdi: box); skaidrāk, ja vuokaruoka ir pirmais; Vikivārdnīca
 b1:182	aseistaa	P	varustautua = pašam gatavoties, apgādāties; arm = apbruņot; mūsu vārdi, Vikivārdnīca
 b1:183	varustelu • aseistus	A	armament = arī bruņojums; Vikivārdnīca
 b1:197	kiihtynyt • innostunut	R	excited = priecīgi satraukts; Vikivārdnīca
@@ -245,6 +265,7 @@ b1:293	seuralainen • kumppani	A	companion arī biedrs; Vikivārdnīca
 b1:294	säestys	N	seura = sabiedrība, kompānija; šeit mūzika; Vikivārdnīca
 b1:303	hoitaa • kohdella	A	trūka „izturēties pret”; mūsu vārdi, Vikivārdnīca
 b1:314	pieni kirves	P	vienāda glosa ar b1:231 axe; Vikivārdnīca: small axe
+b1:317	lempinimi • lisänimi	2S	trūkst parastākā vārda: nickname = lempinimi; mūsu vārdi (EN kartītes), Vikivārdnīca
 b1:320	syövyttävä • pureva	P	pistävä = dzeloša, asa (smaka); caustic = kodīgs; Vikivārdnīca
 b1:322	myötävaikuttaa • antaa osansa	P	edistää = veicināt (promote); Vikivārdnīca
 b1:329	viedä (tilaa, aikaa)	P	varata = rezervēt; mūsu vārdi: take up = viedä
@@ -254,12 +275,14 @@ b1:410	yritys • yhtiö	N	tehdas = rūpnīca (vācu Betrieb); Vikivārdnīca
 b1:419	pitää parempana	P	suosia = atbalstīt, dot priekšroku kādam (favour); Vikivārdnīca: prefer
 b1:421	liikuttaa • siirtää • liikkua	A	move arī kustēties un pārvietot; mūsu vārdi, Vikivārdnīca
 b1:426	kestitä (vieraita)	N	tarjoilla = apkalpot, pasniegt; mūsu vārdi, Vikivārdnīca
+b1:427	asuttaa • asua	2S	inhabit prasa papildinātāju; asua = dzīvot (kaut kur); Vikivārdnīca: asuttaa = inhabit
 b1:430	tietoinen • tajuissaan oleva	A	trūka „pie samaņas”; mūsu vārdi: conscious = tajuissaan
 b1:431	merkitä • tarkoittaa	P	nimittää = nosaukt, iecelt amatā; Vikivārdnīca
 b1:432	termi • nimitys	P	nimi = vārds, nosaukums; term = termi
 b1:433	saada • muuttaa (asuntoon)	R	trūka move into
 b1:455	virtsarakko • rakko (iholla)	R	kupla = burbulis; abas nozīmes jānošķir; mūsu vārdi, Vikivārdnīca
 b1:467	vain • pelkästään	F	pelkkä ir īpašības vārds, vajag apstākļa vārdu; Vikivārdnīca
+b1:474	jousi • kaari	2S	secība: bow = jousi, arc = kaari; tagad otrādi nekā angļu vārdi; mūsu vārdi, Vikivārdnīca
 b1:475	aito kahvi	N	kahvipavut = kafijas pupiņas
 b1:481	veneenvuokraus • venevuokraamo	P!	angļu vārds ir noma, venevuokraamo ir nomas vieta; saliktenis bibliotēkā nav atrasts (paraugs: autonvuokraus)
 b1:490	paistettu kana	N	broileri = broilers (putns vai gaļa), ne cepta vista
@@ -297,6 +320,7 @@ b1:781	paleltua kuoliaaksi	N	paleltua = arī tikai apsaldēties
 b1:788	tarttua • kaapata	A	trūka „sagrābt ar varu”; ottaa kiinni = noķert; Vikivārdnīca
 b1:792	kuumeta • kuumentua	N	kiihtyä = uzbudināties; Vikivārdnīca
 b1:795	julistus • ilmoitus	P	selitys = paskaidrojums (vācu Erklärung); Vikivārdnīca
+b1:803	väsyttää • väsyä	2S	NOZĪME ir „make or become tired”; väsyttää = tikai nogurdināt, väsyä = nogurt; mūsu vārdi, Vikivārdnīca
 b1:831	laajentaa • laajentua	A	expand arī izplesties; mūsu vārdi
 b1:839	melko moni • useat	P	muutamat = daži; quite a few = diezgan daudz; Vikivārdnīca
 b1:840	sinun takiasi • teidän takianne	A	you arī vienskaitlī „tevis dēļ”
@@ -344,6 +368,7 @@ b1:1231	löytöeläinkoti	P	eläinsuoja ir arī jebkura dzīvnieku mītne (kūts
 b1:1233	salavihkainen • salainen	A	furtive = zagšus darīts, salainen tikai „slepens”; en-Vikiv. salavihkainen (furtive)
 b1:1245	tänne • tännepäin	P	lähemmäs = tuvāk; en-Vikiv. tännepäin (this way)
 b1:1247	julkaista	N	luovuttaa = nodot, atdot
+b1:1250	keittotaso • liesitaso	2S	liesilevy un keittolevy = viens plīts riņķis; hob ir visa plīts virsma; en-Vikiv. keittotaso, liesitaso (cooktop), keittolevy (element of a stove); PONS hob = Kochfeld
 b1:1262	tähän tarkoitukseen • tätä varten	N	lisäksi = turklāt; vardi.tsv tarkoitus, en-Vikiv. varten
 b1:1268	vaikeuttaa • haitata	P	estää = nepieļaut pavisam; en-Vikiv. vaikeuttaa (hamper)
 b1:1291	kyykkiä • olla kyykyssä	N	kyyhöttää = nožēlojami tupēt, rauties čokurā; en-Vikiv. kyykky (squat, position)
@@ -373,9 +398,12 @@ b1:1497	ydin	N	siemen = sēkla; en-Vikiv. ydin (core)
 b1:1508	kaataa • kaatua	P	vajag „apgāzt” un „apgāzties”, kallistaa = sasvērt; vardi.tsv kaatua (fall over)
 b1:1512	niitti • paperiliitin	R	staple / paper clip; vardi.tsv niitti (staple), paperiliitin (paper clip)
 b1:1514	soinniton	N	äänetön = bez skaņas, kluss; en-Vikiv. soinniton (toneless)
+b1:1540	kuilu • repeämä	2S	rotko = aiza (gorge), ne plaisa; kuilu der arī starp cilvēkiem; en-Vikiv. kuilu (rift, gap), repeämä (rift)
 b1:1545	niukka • tiukka	R	täpärä = par mata tiesu; trūka tight; W: tiukka
 b1:1557	jymymenestys • hitti	N	jymyuutinen = sensacionāla ziņa; en-Vikiv. jymymenestys (smash hit)
 b1:1581	konkreettinen • täsmällinen	R	trūka specific; en-Vikiv. täsmällinen (exact, explicit)
+b1:1600	ruokavalio • ravinto	2S	diet = tas, ko parasti ēd: trūkst galvenā vārda ruokavalio; ravinto = barība, barības vielas; vardi.tsv un en-Vikiv. ruokavalio (diet)
+b1:1602	hellävarainen ruokavalio	2S	(ŠAUBA) dieettiruoka = diētisks produkts, arī tievēšanai (en-Vikiv. diet food); šeit saudzējošs uzturs jutīgam kuņģim; vārdkopa vārdnīcā nav atrasta, tikai valodas izjūta
 b1:1621	kähärä	N	kihara = curly (b1:1791), frizzy ir sīki sprogains; en-Vikiv. kähärä (frizzy)
 b1:1633	ylittää	N	risteyttää = krustot (šķirnes)
 b1:1635	ryömiä • kontata • madella	A	trūka „rāpot četrrāpus”; en-Vikiv. kontata (crawl on all fours)
@@ -450,6 +478,7 @@ b1:2373	taru • legenda	A	tarina = stāsts vispār; DUBL legenda; en-wikt legen
 b1:2384	ensihoitaja	N	lääkintämies = armijas sanitārs; paramedic = ensihoitaja
 b1:2395	päärme • helma	P	reunus = apmale; en-wikt hem = helma, päärme
 b1:2396	päärmätä	N	reunustaa = apmalot, ne apvīlēt
+b1:2409	parvi • lauma	2S	NOZĪME ir putnu vai aitu bars; joukko = grupa vispār; en-wikt parvi = flock (of birds), lauma = flock (of sheep); vardi.tsv abi = flock
 b1:2428	karsastaa • siristää silmiään	P	vilkuilla = pamest skatienu; en-wikt squint = siristää
 b1:2456	silmukka	N	rusetti = bante (vācu Schleife), nav loop
 b1:2461	paiskata • singota	P	heittää = vienkārši mest; en-wikt hurl = singota
@@ -576,6 +605,7 @@ b1:3235	käännös • käänne	P	sanonta = teiciens (vācu Wendung); vardi.tsv 
 b1:3236	mainostaa	N	värvätä = vervēt (vācu werben)
 b1:3237	teos	N	tehdas = rūpnīca (vācu Werk)
 b1:3244	läntinen • jonkin länsipuolella	R	trūka „west of”; en-wikt länsipuoli
+b1:3280	nykiä • nytkähtää	2S	säpsähtää = satrūkties (en-wikt: flinch, start), te sīkas raustīšanās kustības; en-wikt nytkähtää = twitch
 b1:3306	varpu • pieni oksa	P	oksa = zars vispār; te sīks zariņš; en-wikt varpu = twig
 b1:3385	vaatimus • oikeus (johonkin)	P	oikeus viens pats = tiesības, tiesa; trūka galvenā „prasība”
 b1:3392	herätä • herättää	A	trūka „pamodināt”; vardi.tsv herättää
@@ -584,6 +614,7 @@ b1:3407	ulkopuolella	P	ulkona = ārā, laukā; vardi.tsv ulkopuolella = outside
 b1:3422	huolehtia • hoitaa	A	trūka „aprūpēt, pieskatīt”; hoitaa der abiem
 b1:3423	hoitaja • omaishoitaja	P	ohjaaja = vadītājs, režisors; en-wikt carer = hoitaja, omaishoitaja
 b1:3426	humalassa • humalainen	P	īpašības vārds; humalassa ir tikai izteicējā; en-wikt drunk = humalainen
+b1:3431	noutopöytä • buffetti	2S	izlemta ŠAUBA: noutopöytä der zviedru galdam, bufetei (letei) der buffetti; en-wikt buffet (counter) = buffetti; puhvetti atzīmēts kā sarunvalodas variants
 b1:3461	rentoutuminen • lepo	A	trūka galvenā; DUBL rentoutuminen; en-wikt relaxation = rentoutuminen
 b1:3462	kasvu • lisäys • korotus	A	korotus = tikai paaugstināšana; DUBL kasvu, lisäys; vardi.tsv increase = lisäys
 b1:3463	olla vilustunut • olla nuhassa	F	darbības vārds, bija īpašības vārds; vardi.tsv nuha
@@ -598,6 +629,7 @@ b1:3564	siirtolainen • maahanmuuttaja	P	maahanmuuttaja = tikai iebraucējs; en
 b1:3568	minimaalinen • vähäinen	P	vähäinen = neliels; en-wikt minimal = minimaalinen
 b1:3577	jätteenkeräys	P!	jätehuolto = atkritumu saimniecība; „jätteenkeräys” vārdnīcā nav atrasts
 b1:3580	yksityisopetus • yksityistunnit	P	tukiopetus = skolas papildstundas; en-wikt yksityisopetus = private tuition
+b1:3583	verkko • verkosto	2S	NOZĪME ietver datoru tīklu; en-wikt verkko = network (multiple computers), verkosto = vispārīgs vai cilvēku tīkls; vardi.tsv network = verkko, verkosto
 b1:3604	protesti • mielenosoitus	A	trūka „protests, iebildums”; mielenosoitus = tikai demonstrācija; meklet: protesti
 b1:3637	mielekäs • järkevä	P	järkevä viens pats = saprātīgs; meklet: mielekäs
 b1:3640	niin että • jotta	A	trūka mērķa nozīmes (lai); mūsu vārds jotta
@@ -657,6 +689,7 @@ b2:186	nimitys • nimike	P	nimeäminen = nosaukšana; meklet EN designation: ni
 b2:196	nimittää	N	kutsua = aicināt; meklet EN appoint: nimittää
 b2:203	loukata • haukkua	P	insult = apvainot; mūsu vārdi loukata, haukkua (angļu: insult)
 b2:206	vannoa • anoa hartaasti	N	manata = apvārdot, izsaukt garus; meklet: anoa = implore
+b2:207	pakkomielteinen • riivattu	2S	secība kā angļu ierakstā (obsessed • possessed); meklet: obsessed = pakkomielteinen, possessed = riivattu
 b2:211	varasto • varastoluettelo	P	kanta = sastāvs; inventory = saraksts; meklet EN inventory: varastoluettelo
 b2:216	säteilyttää	N	valaista = apgaismot; W: säteilyttää
 b2:217	kiistää	N	kustantaa = apmaksāt
@@ -670,7 +703,9 @@ b2:257	visuaalinen • sivistävä	P	kuvaava = raksturojošs; meklet: visuaaline
 b2:258	täyttää ilmalla • pullistaa	P	inflate = piepūst; meklet EN inflate: täyttää
 b2:264	häikäistä • sokaista	N	harhauttaa = maldināt; meklet EN dazzle
 b2:270	hirsimökki • hirsitalo	A	cabin = mājiņa; meklet: hirsimökki = log cabin
+b2:274	säilötty veri	2S	verisäilyke nav ne meklet, ne Kotus (kalks no Blutkonserve; säilyke = konservi); säilöä = konservēt (meklet), pati vārdkopa vārdnīcā nav; veripussi = asins maiss (tikai iepakojums)
 b2:279	runsas verenvuoto	P	verensyöksy = asins izplūde pa muti; meklet EN hemorrhage: verenvuoto
+b2:294	tuhopoltto	2S	tuhopolttoisku vārdnīcā nav; meklet EN arson: tuhopoltto (viena ļaunprātīga dedzināšana)
 b2:295	palojälki • palovamman arpi	P	polttomerkki = iededzināta zīme (lopiem); meklet: palovamma, arpi
 b2:310	kyttyrä	N	selkä = mugura
 b2:311	sanka • vaateripustin	N	jalustin = kāpslis; meklet: sanka = handle
@@ -680,6 +715,7 @@ b2:323	vuokrata (lentokone tai laiva)	P	bez precizējuma = jebkura īrēšana
 b2:343	höyrytä	N	haihtua = iztvaikot, pazust
 b2:344	vaimentaa • höyryttää	P	hauduttaa = sautēt; meklet EN steam (cooking): höyryttää
 b2:357	tallennustila • muisti	P	tallennin = ierakstītājs; meklet: tallennustila = storage space
+b2:365	alijäämä • puute • vaje	2S	trūkst skaidra vārda otrajam angļu vārdam „shortage”; meklet EN shortage: puute, pula; deficit: vaje, alijäämä
 b2:377	kuviteltavissa oleva • mahdollinen	P	conceivable = iedomājams, tas pirmais (kā LV)
 b2:381	se (joka)	P	se viens pats = „tas, it”; kā LV
 b2:385	valuuttamarkkinat	P	pörssi = birža, market = tirgus; meklet: valuuttamarkkinat
@@ -702,6 +738,7 @@ b2:536	kärsiä tappioita	P	menettää = pazaudēt; mūsu vārdi kärsiä, tappi
 b2:537	tunkeutua • murtautua sisään	N	imeytyä = iesūkties
 b2:540	ympäröidä • kehystää • istuttaa (jalokivi)	P!	trūka „iedarināt akmeni”; ympäröidä: mūsu vārds; istuttaa šajā nozīmē vārdnīcā neapstiprināts
 b2:543	jäädyttää • pakastaa • keskeyttää	R	trūka „suspend”; mūsu vārds keskeyttää (angļu: suspend)
+b2:548	välähdys • inspiraatio	2S	mielijohde = iegriba, impulss (meklet: impulse), ne iedvesma; meklet: välähdys = pēkšņa doma (brainstorm, flash)
 b2:549	saapua • kutistua	N	suostua = piekrist
 b2:550	perusteellinen • yksityiskohtainen	N	saapuva = ienākošs
 b2:566	aloittaa • panna alulle	P	johdattaa = ievadīt, vest; meklet EN initiate: panna alulle
@@ -710,6 +747,7 @@ b2:568	tuoda • toimittaa	P	viedä = aizvest prom; mūsu vārds tuoda (angļu: 
 b2:575	viilto	N	lovi = robs, käännekohta = pagrieziena punkts; meklet: viilto = incision
 b2:580	tallentaa	N	syöttää tiedot = ievadīt datus
 b2:581	vastalause • vastaväite	P	valitus = sūdzība; meklet EN objection: vastaväite, vastalause
+b2:583	yksimielinen	2S	yksiääninen = vienbalsīgs mūzikā (monophonic, in unison); meklet EN unanimous: tikai yksimielinen
 b2:593	vihkiä käyttöön	N	vihkiä salaisuuteen = uzticēt noslēpumu; mūsu vārds vihkiä … käyttöön
 b2:605	turhamainen	N	tyhjä = tukšs, pinnallinen = paviršs
 b2:613	suuttua • kuohahtaa	N	kapinoida = sacelties; meklet: kuohahtaa = flare up
@@ -718,6 +756,7 @@ b2:616	tulla toimeen ilman • pärjätä ilman	N	kaivata = ilgoties; meklet EN 
 b2:618	synnytys • vapauttaminen	P	secība kā angļu ierakstā (childbirth • release), kā LV
 b2:632	heikentää	N	kumota = atspēkot, atcelt
 b2:638	ottaa pois • päätellä	P	ottaa viens pats = ņemt
+b2:644	rumentaa • vääristää	2S	secība kā angļu ierakstā (disfigure • distort); meklet: rumentaa = uglify, vääristää = distort
 b2:674	hedelmällinen • tuottoisa	P	runsas = bagātīgs, antoisa = saistošs; meklet EN fruitful: hedelmällinen
 b2:681	oivallus • ymmärrys	P	tieto = zināšanas, informācija; mūsu vārds ymmärrys
 b2:683	asetus • määräys	N	vapautus = atbrīvošana; meklet EN decree
@@ -734,6 +773,7 @@ b2:800	välkkyä • lepattaa	P	kimmeltää = mirdzēt; meklet EN flicker: välk
 b2:802	räpylä	N	evä = zivs spura; meklet EN flipper: räpylä
 b2:804	ohimenevä • pinnallinen	N	haihtuva = gaistošs (viela); meklet: ohimenevä = fleeting
 b2:819	lisääntyä	N	levitä = izplatīties; meklet EN reproduce: lisääntyä
+b2:825	kiistaton • kiistämätön	2D	epäilemättä ir apstākļa vārds (bez šaubām), vajag īpašības vārdu; meklet EN unquestionable: kiistämätön
 b2:828	jyrsin	N	jyrsijä = grauzējs; meklet EN milling cutter: jyrsin
 b2:834	vieras maa • vieraat seudut	P	vieraus = svešatnība, svešādība; mūsu vārds seutu
 b2:837	välittömästi • ilman irtisanomisaikaa	F	välitön ir īpašības vārds; mūsu vārds välittömästi
@@ -747,6 +787,7 @@ b2:862	kysytty • haluttu	N	yleinen, tavallinen = parasts; meklet: haluttu, kys
 b2:866	käydä (kuten viini)	P	käydä viens pats = iet, apmeklēt
 b2:873	laji	N	suku = ģints; W: laji
 b2:880	kunnioittaa muistoa • muistaa	N	aikoa = būt nodomājušam; mūsu vārdi kunnioittaa, muisto
+b2:885	avulias • miellyttävä	2S	secība kā angļu ierakstā (obliging • pleasant); meklet: miellyttävä = pleasant
 b2:893	vastakohta • kontrasti	N	ristiriita = pretruna; meklet EN contrast: vastakohta, kontrasti
 b2:902	hyvällä tuulella	P	tuulella viens pats = kādā omā; mūsu vārds tuuli (huonolla tuulella)
 b2:911	merkitys	N	pätevyys = kvalifikācija, spēkā esamība; meklet EN significance: merkitys
@@ -760,6 +801,7 @@ b2:953	haavauma	N	paise = abscess, augonis; meklet EN ulcer: haavauma
 b2:954	kisälli	N	apuri = palīgs; meklet EN journeyman: kisälli
 b2:959	intuitio • vaisto	P	tuntuma = sajūta, tauste; meklet EN intuition: intuitio, vaisto
 b2:971	väkisin • väkivalloin	F	väkivaltainen ir īpašības vārds; meklet: väkisin = by force
+b2:975	kangas • kudos	2S	secība kā angļu ierakstā (a fabric • a tissue); meklet: fabric = kangas, tissue = kudos
 b2:981	ahne • ahnas	P	himokas = miesaskārīgs; meklet EN greedy: ahne, ahnas
 b2:999	raaja • jäsen	N	lenkki = ķēdes posms; meklet EN limb: raaja, jäsen
 b2:1003	hehkua • hohtaa	P	palaa = degt; meklet EN glow: hehkua, hohtaa
@@ -844,6 +886,7 @@ b2:1402	öljylähde	P	öljynporaus = urbšana (process); te urbums; Vikivārdnī
 b2:1434	katolinen pappi • isä (papin puhuttelussa)	R	munkki = mūks; trūka uzrunas; Vikivārdnīca
 b2:1436	vedenkorkeus	N	vesiasteikko = mērlata; te ūdens līmenis
 b2:1437	työmatkaliikenne	N	sukkulaliikenne = maršruta satiksme turp un atpakaļ; LV tāpat
+b2:1440	henkilökansio • henkilöasiakirjat	2S	ŠAUBA izlemta: henkilöstökansio = mape par visu personālu, ne viena darbinieka lieta; viena cilvēka lietai der henkilö-; neviena no formām vārdnīcā nav, tāpēc S
 b2:1442	takavarikoida	P	ulosmitata = piedzīt parādu ar tiesu izpildītāju; Vikivārdnīca
 b2:1454	loppulausunto • loppupuheenvuoro	P	puolustuspuhe = tikai aizstāvības runa; Vikivārdnīca (loppulausunto)
 b2:1455	ylätasanko • ylänkö	N	tasanko = līdzenums; Vikivārdnīca
@@ -867,8 +910,10 @@ b2:1567	erota (puolisosta) • ottaa avioero	P	erottaa = atdalīt, atlaist; te �
 b2:1575	salpa • mustan pörssin kauppias	P!	liukusäädin = bīdāms regulators; keinottelija = spekulants; salikums (musta pörssi + kauppias) jāpārbauda
 b2:1591	korvaus (kivusta ja särystä) • kipuraha	P	compensation = korvaus; Vikivārdnīca
 b2:1592	tuskallinen • surullinen	R	trūka otrā angļu vārda „sad”; Vikivārdnīca
+b2:1595	tilannekuva • pikakuva	2S	ŠAUBA izlemta: tilannekuva der; näppäilykuva vārdnīcā nav, pikakuva = snapshot (Vikivārdnīca)
 b2:1599	harppoa	P	astella = soļot, kulkea = iet; te plašiem soļiem; Vikivārdnīca
 b2:1602	tyly • töykeä	P	jyrkkä vispirms = stāvs; te skarbs, nelaipns; Vikivārdnīca
+b2:1606	suojamaali	2S	suojaväri vispirms = aizsargkrāsojums, maskēšanās krāsa (dzīvniekam); protective paint = suojamaali; Vikivārdnīca
 b2:1611	olla innoissaan • intoilla	N	haaveilla = sapņot, ihailla = apbrīnot; Vikivārdnīca
 b2:1629	itsetunto • omanarvontunto	P	itsevarmuus = pašpārliecība; Vikivārdnīca
 b2:1635	senaatti	N	yliopiston hallitus = universitātes valde; Vikivārdnīca
@@ -907,6 +952,7 @@ b2:1876	laimentaa • ohentaa	N	heikentää = vājināt; LV tāpat
 b2:1877	kunnioittaa • palvoa	N	lahjoittaa = dāvināt; LV tāpat
 b2:1879	yhdistyä • sulautua yhteen	P	liittoutua = noslēgt savienību; Vikivārdnīca
 b2:1882	menettely • menetelmä	N	oikeudenkäynti = tiesas process; Vikivārdnīca
+b2:1886	määrätä • säätää • olla käytettävissään	2S	olla käytettävissä = būt pieejamam (pats), ne „būt kāda rīcībā”; vajag piederības galotni (jollakulla on jotakin käytettävissään); Vikivārdnīca (käytettävissä: available)
 b2:1900	varoa • suojautua	P	ehkäistä, estää = novērst, kavēt; te sargāties no; Vikivārdnīca
 b2:1904	perintö	N	testamentti = pats dokuments; Vikivārdnīca
 b2:1906	omaisuus • kyky	R	trūka otrā angļu vārda „ability”; Vikivārdnīca
@@ -982,6 +1028,7 @@ b2:2432	luovuttaa (rikollinen)	P	luovuttaa ir arī padoties, nodot; vajag preciz
 b2:2478	pitää loitolla • pysyä loitolla	P!	arī pašam turēties pa gabalu; loitolla ir vārdnīcā, savienojums ar pysyä nav atrasts
 b2:2486	monta kertaa • monesti	P	daudzas reizes; paljon = daudz; EN Vikiv. (many times)
 b2:2493	ripittäytyä • tunnustaa (syntinsä)	P	izsūdzēt grēkus priesterim; atšķirt no b2:962; vardi.tsv (confess)
+b2:2506	pakottaminen • pakko	2S	coercion = piespiešana kā darbība; pakko pirmkārt = nepieciešamība, spiesta lieta; Vikiv. pakottaminen = coercion, forcing (pakko arī der, bet otrajā vietā)
 b2:2513	kertaluonteinen • ainutkertainen	P	notiek tikai vienreiz; ainutkertainen = neatkārtojams; EN Vikiv.
 b2:2532	jossa	P	kurā; jolloin = kad, pie kam; EN Vikiv. (joka, vietas locījums)
 b2:2550	arabialainen • arabiankielinen	R	cilvēki un valoda; EN Vikiv.
@@ -1007,6 +1054,7 @@ b2:2693	puuttua asiaan	P	puuttua viens pats = arī trūkt; vardi.tsv (intervene)
 b2:2701	päätie • valtatie	P	galvenais ceļš; moottoritie = automaģistrāle (motorway); EN Vikiv. (main road)
 b2:2708	ryhtyä toimeen • päästä vauhtiin	P!	ķerties klāt ar sparu; aloittaa = sākt; atsevišķie vārdi ir vārdnīcā, izteicieni nav atrasti
 b2:2715	toiminto • tehtävä • funktio	P	arī loma, uzdevums un matemātikas funkcija; vardi.tsv (function)
+b2:2724	tyyli • ulkonäkö	2S	look = arī izskats (NOZĪME: style, appearance); Vikiv. ulkonäkö = look, appearance
 b2:2738	herättää (tunne) • juurruttaa	P	iedvest jūtas; aiheuttaa = izraisīt; EN Vikiv. (instill)
 b2:2743	viedä sinne	P	aizvest turp; trūka „there”; vardi.tsv, EN Vikiv.
 b2:2747	menettää itsehillintänsä	P	zaudēt savaldību; seota = sajukt prātā; EN Vikiv. (itsehillintä; menettää malttinsa)
@@ -1018,17 +1066,22 @@ b2:2793	aikalisä • tauko	P	sporta pārtraukums = aikalisä; EN Vikiv. (time-o
 b2:2805	näin tehden • samalla	P!	to darot; tässä = šeit; samalla ir vārdnīcā, näin tehden nav atrasts
 b2:2809	asentaa kiinteästi	P	iebūvēt kā pastāvīgu daļu; asentaa = uzstādīt; EN Vikiv. (kiinteästi)
 b2:2828	rikostutkija • tutkija	P	noziegumu izmeklētājs; tutkija viens pats = pētnieks; EN Vikiv.
+b2:2865	ottaa kiinni • vangita	2S	domāts noķert izbēgušu dzīvnieku vai cilvēku; vangita = ieslodzīt, arestēt, sagūstīt (Vikiv.), dzīvniekam neder
 c1:9	julkinen osakeyhtiö	P	akcijas publiski tirgo; osakeyhtiö ir arī slēgta sabiedrība; EN Vikiv. (public limited company)
 c1:15	muualla	N	muuten = citādi; EN Vikiv.
 c1:23	sulkea ulkopuolelle • eristää	P	izstumt no kopienas; syrjiä = diskriminēt; EN Vikiv. (ostracize)
 c1:30	pedofiili	P	lasten hyväksikäyttäjä = bērnu izmantotājs (cits jēdziens); EN Vikiv.
 c1:37	tavaton • poikkeuksellinen	N	ylimääräinen = papildu, lieks; EN Vikiv. (extraordinary)
 c1:38	rekisterinumero • rekisteritunnus	P	numurs, ne plāksne (rekisterikilpi); EN Vikiv.
+c1:39	leipurin ammatti	2S	saliktenis leipurinammatti vārdnīcā nav; parasti raksta šķirti ar ģenitīvu; KTS nav skatīts
 c1:46	asuntonäyttö • tutustumiskäynti	P	dzīvokļa apskate; tarkastus = pārbaude; EN Vikiv.
 c1:55	keskimääräinen	N	keskimäärin ir apstākļa vārds; vardi.tsv (average)
 c1:65	viallinen • virheellinen	P	bojāts • kļūdains; EN Vikiv. (faulty)
 c1:70	kantaja	P	cilvēks, bagāžas nesējs; tavarateline = bagāžnieks (vācu Gepäckträger); vardi.tsv (porter)
 c1:71	liike- • liiketoiminnallinen	P!	īpašības vārds pirms lietvārda (liikematka); työasioissa ir apstākļa vārds; liike- šajā nozīmē nav atrasts
+c1:131	esteratajuoksu • estejuoksu	2S	estejuoksu = steeplechase (Vikiv.); obstacle race = skrējiens pa šķēršļu joslu, Vikiv. esterata = obstacle course; saliktenis esteratajuoksu vārdnīcā nav atrasts
+c1:134	vain reseptillä saatava	2S	atbilde uz ŠAUBA: reseptinvarainen vārdnīcā nav; aprakstošais variants ir drošs un der kā īpašības vārds; bibliotēkā ir tikai reseptilääke = prescription drug (lietvārds)
+c1:166	tuomio	2S	atbilde uz ŠAUBA: arvio = vērtējums, aplēse (estimate, assessment); tiesas spriedums un verdict = tuomio; Vikiv.
 c1:168	ottaa vastuu • vastata (jostakin)	P	uzņemties atbildību; vastata viens pats = atbildēt; EN Vikiv. (take responsibility)
 c1:178	tulla ymmärretyksi	P	panākt, ka saprot; ymmärtää toisiaan = saprast vienam otru; EN Vikiv.
 c1:194	vaalit	N	valinta = izvēle; vardi.tsv, EN Vikiv.
@@ -1043,6 +1096,7 @@ c1:283	uskotella • suostutella	P	talk into = pierunāt; taivutella = mēģinā
 c1:315	täydennyskoulutuskurssi	F!	vienskaitlis (angļu a course); saliktenis vārdnīcā nav atrasts
 c1:328	verisuonten supistuminen	P	sašaurināšanās kā process; ahtauma = stenoze; EN Vikiv. (vasoconstriction)
 c1:330	jäätymispiste	N	nollapiste = nullpunkts; EN Vikiv.
+c1:336	psyykkisesti sairas • mielisairas	2S	atbilde uz ŠAUBA: mielisairas = mentally ill (Vikiv.), nozīme pareiza, bet sinonīmu rindā ir hullu, vähämielinen, vārds var skanēt aizskaroši; neitrālāk psyykkisesti sairas (pats izteiciens vārdnīcā nav atrasts; KTS nav skatīts)
 c1:337	älyllisesti kehitysvammainen • kehitysvammainen	X	vähämielinen, heikkolahjainen ir aizskaroši; EN Vikiv.
 c1:364	laillinen	N	säännönmukainen = likumsakarīgs, regulārs; jau esošajā glosā
 c1:369	tavallaan • jossain määrin	N	niin sanoakseni = tā sakot; jau esošajā glosā
@@ -1064,8 +1118,10 @@ c1:537	julkinen kuuleminen • kansalaiskysely	N!	kansanäänestys = referendums
 c1:561	vihjailla • vihjata	P	netieši norādīt; panna syyksi = uzvelt vainu (vācu unterstellen); EN Vikiv. (insinuate)
 c1:568	loska • sohjo	N	muta = dubļi; EN Vikiv. (slush)
 c2:16	hoitohuone	N	procedūru telpa; vastaanottohuone = ārsta pieņemšanas kabinets; jau esošajā glosā
+c2:39	lahjapaperi • lahjapakkaus	2D	gift wrap = dāvanu papīrs, iesaiņojums; lahjapakkaus viens pats = gift box, gift package; Vikiv. lahjapaperi = gift-wrap
 c2:42	kielisoitin	P	jebkurš stīgu instruments; jousisoitin = tikai lociņinstruments; EN Vikiv.
 c2:61	itsestään selvä	N	tietysti ir apstākļa vārds; jau esošajā glosā
 c2:103	yliviivata • tehdä tyhjäksi (suunnitelma)	N	halkoa = skaldīt; vardi.tsv (yliviivata)
+c2:115	välipalabaari • kahvio	2S	Vikiv. välipalabaari = snack bar; kahvio = cafeteria, coffee bar (tuvs, bet ne tas pats)
 c2:117	saavutus	N	hankinta = pirkums, iegāde; EN Vikiv. (accomplishment)
 c2:173	tuottavuus • suorituskyky • teho	P	ražīgums • jauda; työkyky = darbspējas; EN Vikiv. (productivity)

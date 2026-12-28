@@ -8,6 +8,6 @@ Izlasi `/home/claude/de-lv-app/courses/en/cards/tulk/<l>/NOTEIKUMI.md` un `/mnt/
 - present: 1. pers. un 3. pers. vīr. dz. „… · …” (kā angliski; kur angliski tikai it — viena forma). continuous: kā šajā valodā dabiski saka „tieši tagad dara” (īpaša forma vai tagadne ar „tagad/pašlaik” vārdu, visiem vārdiem vienādi); angliski (nav) → tukšs. past, perfect, future 3. pers.; perfect: valodas parastais saliktais laiks (ja tāda nav, parastā pagātne, konsekventi). participle: pagātnes divdabis (pārejošam ciešamās, nepārejošam darāmās kārtas; ja valodā nav — tuvākā forma, konsekventi).
 - Slāvu valodās, kur glosa ir pabeigtā veida vārds: infinitive abi pāra locekļi („kupiti • kupovati”), present un continuous no nepabeigtā, pārējie no pabeigtā veida.
 - Kur angliski kolonna ir tukša/(nav), arī tev tukša; kur ir, tev jābūt. Izmanto VĀCU KURSĀ formas, ja nozīme sakrīt. Katru neregulāru formu pārbaudi vārdnīcā.
-Atbildē: cik izlasīts, cik teikumu mainīts, kādu risinājumu izvēlējies continuous/perfect/participle, svarīgākās šaubas (īsi).
 
-**Kārtība:** pagaidu failus raksti tikai savā mapē `mktemp -d /home/claude/w/tmp-XXXXXX` (nevis tieši /tmp: tur strādā arī citi). Tīklu nelieto. **Atbildes ziņa ne garāka par 4 īsām rindām** (skaitļi un, ja ir, viens jautājums, kas attiecas uz visu valodu); viss pārējais ir failos.
+
+**Kārtība:** pagaidu failus raksti tikai savā mapē `mktemp -d /home/claude/w/tmp-XXXXXX` (nevis tieši /tmp: tur strādā arī citi). Tīklu nelieto. **Atbildes ziņa: tikai VIENA rinda** (piem. „gatavs: 1109 rindas, D 3, S 7”); viss pārējais ir failos, jautājumus par visu valodu raksti /home/claude/w/<l>/jautajumi.txt (pieliec beigās). Dzēs tikai savu pagaidu mapi, nekad `tmp-*`.

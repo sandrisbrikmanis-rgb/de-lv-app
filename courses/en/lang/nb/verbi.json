@@ -1,0 +1,5985 @@
+[
+ {
+  "id": "a1:542",
+  "infinitive": {
+   "en": "be",
+   "nb": "være"
+  },
+  "present": {
+   "en": "I am · he is",
+   "nb": "jeg er · han er"
+  },
+  "continuous": {
+   "en": "he is being",
+   "nb": "han er nå"
+  },
+  "past": {
+   "en": "he was",
+   "nb": "han var"
+  },
+  "perfect": {
+   "en": "he has been",
+   "nb": "han har vært"
+  },
+  "future": {
+   "en": "he will be",
+   "nb": "han kommer til å være"
+  },
+  "participle": {
+   "en": "been",
+   "nb": "vært"
+  }
+ },
+ {
+  "id": "a1:261",
+  "infinitive": {
+   "en": "have",
+   "nb": "ha"
+  },
+  "present": {
+   "en": "I have · he has",
+   "nb": "jeg har · han har"
+  },
+  "continuous": {
+   "en": "he is having",
+   "nb": "han har nå"
+  },
+  "past": {
+   "en": "he had",
+   "nb": "han hadde"
+  },
+  "perfect": {
+   "en": "he has had",
+   "nb": "han har hatt"
+  },
+  "future": {
+   "en": "he will have",
+   "nb": "han kommer til å ha"
+  },
+  "participle": {
+   "en": "had",
+   "nb": "hatt"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "do",
+   "nb": "gjøre"
+  },
+  "present": {
+   "en": "I do · he does",
+   "nb": "jeg gjør · han gjør"
+  },
+  "continuous": {
+   "en": "he is doing",
+   "nb": "han gjør nå"
+  },
+  "past": {
+   "en": "he did",
+   "nb": "han gjorde"
+  },
+  "perfect": {
+   "en": "he has done",
+   "nb": "han har gjort"
+  },
+  "future": {
+   "en": "he will do",
+   "nb": "han kommer til å gjøre"
+  },
+  "participle": {
+   "en": "done",
+   "nb": "gjort"
+  }
+ },
+ {
+  "id": "a1:319",
+  "infinitive": {
+   "en": "can",
+   "nb": "kunne"
+  },
+  "present": {
+   "en": "I can · he can",
+   "nb": "jeg kan · han kan"
+  },
+  "continuous": {
+   "en": "",
+   "nb": ""
+  },
+  "past": {
+   "en": "he could",
+   "nb": "han kunne"
+  },
+  "perfect": {
+   "en": "he has been able to",
+   "nb": "han har kunnet"
+  },
+  "future": {
+   "en": "he will be able to",
+   "nb": "han kommer til å kunne"
+  },
+  "participle": {
+   "en": "",
+   "nb": ""
+  }
+ },
+ {
+  "id": "a1:423",
+  "infinitive": {
+   "en": "must",
+   "nb": "måtte • være nødt til"
+  },
+  "present": {
+   "en": "I must · he must",
+   "nb": "jeg må · han må"
+  },
+  "continuous": {
+   "en": "",
+   "nb": ""
+  },
+  "past": {
+   "en": "he had to",
+   "nb": "han måtte"
+  },
+  "perfect": {
+   "en": "he has had to",
+   "nb": "han har måttet"
+  },
+  "future": {
+   "en": "he will have to",
+   "nb": "han kommer til å måtte"
+  },
+  "participle": {
+   "en": "",
+   "nb": ""
+  }
+ },
+ {
+  "id": "a1:564",
+  "infinitive": {
+   "en": "should",
+   "nb": "burde • skulle"
+  },
+  "present": {
+   "en": "I should · he should",
+   "nb": "jeg bør · han bør"
+  },
+  "continuous": {
+   "en": "",
+   "nb": ""
+  },
+  "past": {
+   "en": "he should have (+ participle)",
+   "nb": "han burde ha (+ perfektum partisipp)"
+  },
+  "perfect": {
+   "en": "",
+   "nb": ""
+  },
+  "future": {
+   "en": "",
+   "nb": ""
+  },
+  "participle": {
+   "en": "",
+   "nb": ""
+  }
+ },
+ {
+  "id": "a2:125",
+  "infinitive": {
+   "en": "arise",
+   "nb": "oppstå"
+  },
+  "present": {
+   "en": "it arises",
+   "nb": "det oppstår"
+  },
+  "continuous": {
+   "en": "it is arising",
+   "nb": "det oppstår nå"
+  },
+  "past": {
+   "en": "it arose",
+   "nb": "det oppsto"
+  },
+  "perfect": {
+   "en": "it has arisen",
+   "nb": "det har oppstått"
+  },
+  "future": {
+   "en": "it will arise",
+   "nb": "det kommer til å oppstå"
+  },
+  "participle": {
+   "en": "arisen",
+   "nb": "oppstått"
+  }
+ },
+ {
+  "id": "b2:717",
+  "infinitive": {
+   "en": "bear",
+   "nb": "tåle • holde ut"
+  },
+  "present": {
+   "en": "I bear · he bears",
+   "nb": "jeg tåler · han tåler"
+  },
+  "continuous": {
+   "en": "he is bearing",
+   "nb": "han tåler nå"
+  },
+  "past": {
+   "en": "he bore",
+   "nb": "han tålte"
+  },
+  "perfect": {
+   "en": "he has borne",
+   "nb": "han har tålt"
+  },
+  "future": {
+   "en": "he will bear",
+   "nb": "han kommer til å tåle"
+  },
+  "participle": {
+   "en": "borne",
+   "nb": "tålt"
+  }
+ },
+ {
+  "id": "b1:2178",
+  "infinitive": {
+   "en": "beat",
+   "nb": "slå • jule opp"
+  },
+  "present": {
+   "en": "I beat · he beats",
+   "nb": "jeg slår · han slår"
+  },
+  "continuous": {
+   "en": "he is beating",
+   "nb": "han slår nå"
+  },
+  "past": {
+   "en": "he beat",
+   "nb": "han slo"
+  },
+  "perfect": {
+   "en": "he has beaten",
+   "nb": "han har slått"
+  },
+  "future": {
+   "en": "he will beat",
+   "nb": "han kommer til å slå"
+  },
+  "participle": {
+   "en": "beaten",
+   "nb": "slått"
+  }
+ },
+ {
+  "id": "a1:657",
+  "infinitive": {
+   "en": "become",
+   "nb": "bli"
+  },
+  "present": {
+   "en": "I become · he becomes",
+   "nb": "jeg blir · han blir"
+  },
+  "continuous": {
+   "en": "he is becoming",
+   "nb": "han blir nå"
+  },
+  "past": {
+   "en": "he became",
+   "nb": "han ble"
+  },
+  "perfect": {
+   "en": "he has become",
+   "nb": "han har blitt"
+  },
+  "future": {
+   "en": "he will become",
+   "nb": "han kommer til å bli"
+  },
+  "participle": {
+   "en": "become",
+   "nb": "blitt"
+  }
+ },
+ {
+  "id": "a1:77",
+  "infinitive": {
+   "en": "begin",
+   "nb": "begynne"
+  },
+  "present": {
+   "en": "I begin · he begins",
+   "nb": "jeg begynner · han begynner"
+  },
+  "continuous": {
+   "en": "he is beginning",
+   "nb": "han begynner nå"
+  },
+  "past": {
+   "en": "he began",
+   "nb": "han begynte"
+  },
+  "perfect": {
+   "en": "he has begun",
+   "nb": "han har begynt"
+  },
+  "future": {
+   "en": "he will begin",
+   "nb": "han kommer til å begynne"
+  },
+  "participle": {
+   "en": "begun",
+   "nb": "begynt"
+  }
+ },
+ {
+  "id": "b1:440",
+  "infinitive": {
+   "en": "bend",
+   "nb": "bøye"
+  },
+  "present": {
+   "en": "I bend · he bends",
+   "nb": "jeg bøyer · han bøyer"
+  },
+  "continuous": {
+   "en": "he is bending",
+   "nb": "han bøyer nå"
+  },
+  "past": {
+   "en": "he bent",
+   "nb": "han bøyde"
+  },
+  "perfect": {
+   "en": "he has bent",
+   "nb": "han har bøyd"
+  },
+  "future": {
+   "en": "he will bend",
+   "nb": "han kommer til å bøye"
+  },
+  "participle": {
+   "en": "bent",
+   "nb": "bøyd"
+  }
+ },
+ {
+  "id": "b1:3246",
+  "infinitive": {
+   "en": "bet",
+   "nb": "vedde"
+  },
+  "present": {
+   "en": "I bet · he bets",
+   "nb": "jeg vedder · han vedder"
+  },
+  "continuous": {
+   "en": "he is betting",
+   "nb": "han vedder nå"
+  },
+  "past": {
+   "en": "he bet",
+   "nb": "han veddet"
+  },
+  "perfect": {
+   "en": "he has bet",
+   "nb": "han har veddet"
+  },
+  "future": {
+   "en": "he will bet",
+   "nb": "han kommer til å vedde"
+  },
+  "participle": {
+   "en": "bet",
+   "nb": "veddet"
+  }
+ },
+ {
+  "id": "b2:2381",
+  "infinitive": {
+   "en": "bind",
+   "nb": "binde"
+  },
+  "present": {
+   "en": "I bind · he binds",
+   "nb": "jeg binder · han binder"
+  },
+  "continuous": {
+   "en": "he is binding",
+   "nb": "han binder nå"
+  },
+  "past": {
+   "en": "he bound",
+   "nb": "han bandt"
+  },
+  "perfect": {
+   "en": "he has bound",
+   "nb": "han har bundet"
+  },
+  "future": {
+   "en": "he will bind",
+   "nb": "han kommer til å binde"
+  },
+  "participle": {
+   "en": "bound",
+   "nb": "bundet"
+  }
+ },
+ {
+  "id": "a2:223",
+  "infinitive": {
+   "en": "bite",
+   "nb": "bite"
+  },
+  "present": {
+   "en": "I bite · he bites",
+   "nb": "jeg biter · han biter"
+  },
+  "continuous": {
+   "en": "he is biting",
+   "nb": "han biter nå"
+  },
+  "past": {
+   "en": "he bit",
+   "nb": "han bet"
+  },
+  "perfect": {
+   "en": "he has bitten",
+   "nb": "han har bitt"
+  },
+  "future": {
+   "en": "he will bite",
+   "nb": "han kommer til å bite"
+  },
+  "participle": {
+   "en": "bitten",
+   "nb": "bitt"
+  }
+ },
+ {
+  "id": "a2:271",
+  "infinitive": {
+   "en": "bleed",
+   "nb": "blø"
+  },
+  "present": {
+   "en": "I bleed · he bleeds",
+   "nb": "jeg blør · han blør"
+  },
+  "continuous": {
+   "en": "he is bleeding",
+   "nb": "han blør nå"
+  },
+  "past": {
+   "en": "he bled",
+   "nb": "han blødde"
+  },
+  "perfect": {
+   "en": "he has bled",
+   "nb": "han har blødd"
+  },
+  "future": {
+   "en": "he will bleed",
+   "nb": "han kommer til å blø"
+  },
+  "participle": {
+   "en": "bled",
+   "nb": "blødd"
+  }
+ },
+ {
+  "id": "a2:259",
+  "infinitive": {
+   "en": "blow",
+   "nb": "blåse"
+  },
+  "present": {
+   "en": "I blow · he blows",
+   "nb": "jeg blåser · han blåser"
+  },
+  "continuous": {
+   "en": "he is blowing",
+   "nb": "han blåser nå"
+  },
+  "past": {
+   "en": "he blew",
+   "nb": "han blåste"
+  },
+  "perfect": {
+   "en": "he has blown",
+   "nb": "han har blåst"
+  },
+  "future": {
+   "en": "he will blow",
+   "nb": "han kommer til å blåse"
+  },
+  "participle": {
+   "en": "blown",
+   "nb": "blåst"
+  }
+ },
+ {
+  "id": "a2:763",
+  "infinitive": {
+   "en": "break",
+   "nb": "brekke • gå i stykker"
+  },
+  "present": {
+   "en": "I break · he breaks",
+   "nb": "jeg brekker · han brekker"
+  },
+  "continuous": {
+   "en": "he is breaking",
+   "nb": "han brekker nå"
+  },
+  "past": {
+   "en": "he broke",
+   "nb": "han brakk"
+  },
+  "perfect": {
+   "en": "he has broken",
+   "nb": "han har brukket"
+  },
+  "future": {
+   "en": "he will break",
+   "nb": "han kommer til å brekke"
+  },
+  "participle": {
+   "en": "broken",
+   "nb": "brukket"
+  }
+ },
+ {
+  "id": "b2:1921",
+  "infinitive": {
+   "en": "breed",
+   "nb": "formere seg • avle"
+  },
+  "present": {
+   "en": "I breed · he breeds",
+   "nb": "jeg formerer meg · han formerer seg"
+  },
+  "continuous": {
+   "en": "he is breeding",
+   "nb": "han formerer seg nå"
+  },
+  "past": {
+   "en": "he bred",
+   "nb": "han formerte seg"
+  },
+  "perfect": {
+   "en": "he has bred",
+   "nb": "han har formert seg"
+  },
+  "future": {
+   "en": "he will breed",
+   "nb": "han kommer til å formere seg"
+  },
+  "participle": {
+   "en": "bred",
+   "nb": "formert seg"
+  }
+ },
+ {
+  "id": "a1:111",
+  "infinitive": {
+   "en": "bring",
+   "nb": "bringe • ta med"
+  },
+  "present": {
+   "en": "I bring · he brings",
+   "nb": "jeg bringer · han bringer"
+  },
+  "continuous": {
+   "en": "he is bringing",
+   "nb": "han bringer nå"
+  },
+  "past": {
+   "en": "he brought",
+   "nb": "han brakte"
+  },
+  "perfect": {
+   "en": "he has brought",
+   "nb": "han har brakt"
+  },
+  "future": {
+   "en": "he will bring",
+   "nb": "han kommer til å bringe"
+  },
+  "participle": {
+   "en": "brought",
+   "nb": "brakt"
+  }
+ },
+ {
+  "id": "a2:206",
+  "infinitive": {
+   "en": "build",
+   "nb": "bygge"
+  },
+  "present": {
+   "en": "I build · he builds",
+   "nb": "jeg bygger · han bygger"
+  },
+  "continuous": {
+   "en": "he is building",
+   "nb": "han bygger nå"
+  },
+  "past": {
+   "en": "he built",
+   "nb": "han bygde"
+  },
+  "perfect": {
+   "en": "he has built",
+   "nb": "han har bygd"
+  },
+  "future": {
+   "en": "he will build",
+   "nb": "han kommer til å bygge"
+  },
+  "participle": {
+   "en": "built",
+   "nb": "bygd"
+  }
+ },
+ {
+  "id": "a2:289",
+  "infinitive": {
+   "en": "burn",
+   "nb": "brenne"
+  },
+  "present": {
+   "en": "I burn · he burns",
+   "nb": "jeg brenner · han brenner"
+  },
+  "continuous": {
+   "en": "he is burning",
+   "nb": "han brenner nå"
+  },
+  "past": {
+   "en": "he burnt / burned",
+   "nb": "han brant"
+  },
+  "perfect": {
+   "en": "he has burnt / burned",
+   "nb": "han har brent"
+  },
+  "future": {
+   "en": "he will burn",
+   "nb": "han kommer til å brenne"
+  },
+  "participle": {
+   "en": "burnt / burned",
+   "nb": "brent"
+  }
+ },
+ {
+  "id": "b1:2122",
+  "infinitive": {
+   "en": "burst",
+   "nb": "sprekke • briste"
+  },
+  "present": {
+   "en": "it bursts",
+   "nb": "det sprekker"
+  },
+  "continuous": {
+   "en": "it is bursting",
+   "nb": "det sprekker nå"
+  },
+  "past": {
+   "en": "it burst",
+   "nb": "det sprakk"
+  },
+  "perfect": {
+   "en": "it has burst",
+   "nb": "det har sprukket"
+  },
+  "future": {
+   "en": "it will burst",
+   "nb": "det kommer til å sprekke"
+  },
+  "participle": {
+   "en": "burst",
+   "nb": "sprukket"
+  }
+ },
+ {
+  "id": "a1:307",
+  "infinitive": {
+   "en": "buy",
+   "nb": "kjøpe"
+  },
+  "present": {
+   "en": "I buy · he buys",
+   "nb": "jeg kjøper · han kjøper"
+  },
+  "continuous": {
+   "en": "he is buying",
+   "nb": "han kjøper nå"
+  },
+  "past": {
+   "en": "he bought",
+   "nb": "han kjøpte"
+  },
+  "perfect": {
+   "en": "he has bought",
+   "nb": "han har kjøpt"
+  },
+  "future": {
+   "en": "he will buy",
+   "nb": "han kommer til å kjøpe"
+  },
+  "participle": {
+   "en": "bought",
+   "nb": "kjøpt"
+  }
+ },
+ {
+  "id": "a2:460",
+  "infinitive": {
+   "en": "catch",
+   "nb": "fange • ta"
+  },
+  "present": {
+   "en": "I catch · he catches",
+   "nb": "jeg fanger · han fanger"
+  },
+  "continuous": {
+   "en": "he is catching",
+   "nb": "han fanger nå"
+  },
+  "past": {
+   "en": "he caught",
+   "nb": "han fanget"
+  },
+  "perfect": {
+   "en": "he has caught",
+   "nb": "han har fanget"
+  },
+  "future": {
+   "en": "he will catch",
+   "nb": "han kommer til å fange"
+  },
+  "participle": {
+   "en": "caught",
+   "nb": "fanget"
+  }
+ },
+ {
+  "id": "a2:1549",
+  "infinitive": {
+   "en": "choose",
+   "nb": "velge"
+  },
+  "present": {
+   "en": "I choose · he chooses",
+   "nb": "jeg velger · han velger"
+  },
+  "continuous": {
+   "en": "he is choosing",
+   "nb": "han velger nå"
+  },
+  "past": {
+   "en": "he chose",
+   "nb": "han valgte"
+  },
+  "perfect": {
+   "en": "he has chosen",
+   "nb": "han har valgt"
+  },
+  "future": {
+   "en": "he will choose",
+   "nb": "han kommer til å velge"
+  },
+  "participle": {
+   "en": "chosen",
+   "nb": "valgt"
+  }
+ },
+ {
+  "id": "b2:2697",
+  "infinitive": {
+   "en": "cling",
+   "nb": "klamre seg"
+  },
+  "present": {
+   "en": "I cling · he clings",
+   "nb": "jeg klamrer meg · han klamrer seg"
+  },
+  "continuous": {
+   "en": "he is clinging",
+   "nb": "han klamrer seg nå"
+  },
+  "past": {
+   "en": "he clung",
+   "nb": "han klamret seg"
+  },
+  "perfect": {
+   "en": "he has clung",
+   "nb": "han har klamret seg"
+  },
+  "future": {
+   "en": "he will cling",
+   "nb": "han kommer til å klamre seg"
+  },
+  "participle": {
+   "en": "clung",
+   "nb": "klamret seg"
+  }
+ },
+ {
+  "id": "a1:318",
+  "infinitive": {
+   "en": "come",
+   "nb": "komme"
+  },
+  "present": {
+   "en": "I come · he comes",
+   "nb": "jeg kommer · han kommer"
+  },
+  "continuous": {
+   "en": "he is coming",
+   "nb": "han kommer nå"
+  },
+  "past": {
+   "en": "he came",
+   "nb": "han kom"
+  },
+  "perfect": {
+   "en": "he has come",
+   "nb": "han har kommet"
+  },
+  "future": {
+   "en": "he will come",
+   "nb": "han kommer til å komme"
+  },
+  "participle": {
+   "en": "come",
+   "nb": "kommet"
+  }
+ },
+ {
+  "id": "a1:320",
+  "infinitive": {
+   "en": "cost",
+   "nb": "koste"
+  },
+  "present": {
+   "en": "it costs",
+   "nb": "det koster"
+  },
+  "continuous": {
+   "en": "",
+   "nb": ""
+  },
+  "past": {
+   "en": "it cost",
+   "nb": "det kostet"
+  },
+  "perfect": {
+   "en": "it has cost",
+   "nb": "det har kostet"
+  },
+  "future": {
+   "en": "it will cost",
+   "nb": "det kommer til å koste"
+  },
+  "participle": {
+   "en": "cost",
+   "nb": "kostet"
+  }
+ },
+ {
+  "id": "a2:1241",
+  "infinitive": {
+   "en": "cut",
+   "nb": "skjære • klippe"
+  },
+  "present": {
+   "en": "I cut · he cuts",
+   "nb": "jeg skjærer · han skjærer"
+  },
+  "continuous": {
+   "en": "he is cutting",
+   "nb": "han skjærer nå"
+  },
+  "past": {
+   "en": "he cut",
+   "nb": "han skar"
+  },
+  "perfect": {
+   "en": "he has cut",
+   "nb": "han har skåret"
+  },
+  "future": {
+   "en": "he will cut",
+   "nb": "han kommer til å skjære"
+  },
+  "participle": {
+   "en": "cut",
+   "nb": "skåret"
+  }
+ },
+ {
+  "id": "a2:600",
+  "infinitive": {
+   "en": "dig",
+   "nb": "grave"
+  },
+  "present": {
+   "en": "I dig · he digs",
+   "nb": "jeg graver · han graver"
+  },
+  "continuous": {
+   "en": "he is digging",
+   "nb": "han graver nå"
+  },
+  "past": {
+   "en": "he dug",
+   "nb": "han gravde"
+  },
+  "perfect": {
+   "en": "he has dug",
+   "nb": "han har gravd"
+  },
+  "future": {
+   "en": "he will dig",
+   "nb": "han kommer til å grave"
+  },
+  "participle": {
+   "en": "dug",
+   "nb": "gravd"
+  }
+ },
+ {
+  "id": "b1:2857",
+  "infinitive": {
+   "en": "dive",
+   "nb": "dykke"
+  },
+  "present": {
+   "en": "I dive · he dives",
+   "nb": "jeg dykker · han dykker"
+  },
+  "continuous": {
+   "en": "he is diving",
+   "nb": "han dykker nå"
+  },
+  "past": {
+   "en": "he dived",
+   "nb": "han dykket"
+  },
+  "perfect": {
+   "en": "he has dived",
+   "nb": "han har dykket"
+  },
+  "future": {
+   "en": "he will dive",
+   "nb": "han kommer til å dykke"
+  },
+  "participle": {
+   "en": "dived",
+   "nb": "dykket"
+  }
+ },
+ {
+  "id": "a2:1595",
+  "infinitive": {
+   "en": "draw",
+   "nb": "tegne"
+  },
+  "present": {
+   "en": "I draw · he draws",
+   "nb": "jeg tegner · han tegner"
+  },
+  "continuous": {
+   "en": "he is drawing",
+   "nb": "han tegner nå"
+  },
+  "past": {
+   "en": "he drew",
+   "nb": "han tegnet"
+  },
+  "perfect": {
+   "en": "he has drawn",
+   "nb": "han har tegnet"
+  },
+  "future": {
+   "en": "he will draw",
+   "nb": "han kommer til å tegne"
+  },
+  "participle": {
+   "en": "drawn",
+   "nb": "tegnet"
+  }
+ },
+ {
+  "id": "a2:1465",
+  "infinitive": {
+   "en": "dream",
+   "nb": "drømme"
+  },
+  "present": {
+   "en": "I dream · he dreams",
+   "nb": "jeg drømmer · han drømmer"
+  },
+  "continuous": {
+   "en": "he is dreaming",
+   "nb": "han drømmer nå"
+  },
+  "past": {
+   "en": "he dreamt / dreamed",
+   "nb": "han drømte"
+  },
+  "perfect": {
+   "en": "he has dreamt / dreamed",
+   "nb": "han har drømt"
+  },
+  "future": {
+   "en": "he will dream",
+   "nb": "han kommer til å drømme"
+  },
+  "participle": {
+   "en": "dreamt / dreamed",
+   "nb": "drømt"
+  }
+ },
+ {
+  "id": "a1:604",
+  "infinitive": {
+   "en": "drink",
+   "nb": "drikke"
+  },
+  "present": {
+   "en": "I drink · he drinks",
+   "nb": "jeg drikker · han drikker"
+  },
+  "continuous": {
+   "en": "he is drinking",
+   "nb": "han drikker nå"
+  },
+  "past": {
+   "en": "he drank",
+   "nb": "han drakk"
+  },
+  "perfect": {
+   "en": "he has drunk",
+   "nb": "han har drukket"
+  },
+  "future": {
+   "en": "he will drink",
+   "nb": "han kommer til å drikke"
+  },
+  "participle": {
+   "en": "drunk",
+   "nb": "drukket"
+  }
+ },
+ {
+  "id": "a1:172",
+  "infinitive": {
+   "en": "drive",
+   "nb": "kjøre"
+  },
+  "present": {
+   "en": "I drive · he drives",
+   "nb": "jeg kjører · han kjører"
+  },
+  "continuous": {
+   "en": "he is driving",
+   "nb": "han kjører nå"
+  },
+  "past": {
+   "en": "he drove",
+   "nb": "han kjørte"
+  },
+  "perfect": {
+   "en": "he has driven",
+   "nb": "han har kjørt"
+  },
+  "future": {
+   "en": "he will drive",
+   "nb": "han kommer til å kjøre"
+  },
+  "participle": {
+   "en": "driven",
+   "nb": "kjørt"
+  }
+ },
+ {
+  "id": "a1:690",
+  "infinitive": {
+   "en": "eat",
+   "nb": "spise"
+  },
+  "present": {
+   "en": "I eat · he eats",
+   "nb": "jeg spiser · han spiser"
+  },
+  "continuous": {
+   "en": "he is eating",
+   "nb": "han spiser nå"
+  },
+  "past": {
+   "en": "he ate",
+   "nb": "han spiste"
+  },
+  "perfect": {
+   "en": "he has eaten",
+   "nb": "han har spist"
+  },
+  "future": {
+   "en": "he will eat",
+   "nb": "han kommer til å spise"
+  },
+  "participle": {
+   "en": "eaten",
+   "nb": "spist"
+  }
+ },
+ {
+  "id": "a2:456",
+  "infinitive": {
+   "en": "fall",
+   "nb": "falle"
+  },
+  "present": {
+   "en": "I fall · he falls",
+   "nb": "jeg faller · han faller"
+  },
+  "continuous": {
+   "en": "he is falling",
+   "nb": "han faller nå"
+  },
+  "past": {
+   "en": "he fell",
+   "nb": "han falt"
+  },
+  "perfect": {
+   "en": "he has fallen",
+   "nb": "han har falt"
+  },
+  "future": {
+   "en": "he will fall",
+   "nb": "han kommer til å falle"
+  },
+  "participle": {
+   "en": "fallen",
+   "nb": "falt"
+  }
+ },
+ {
+  "id": "a2:549",
+  "infinitive": {
+   "en": "feed",
+   "nb": "fôre • mate"
+  },
+  "present": {
+   "en": "I feed · he feeds",
+   "nb": "jeg fôrer · han fôrer"
+  },
+  "continuous": {
+   "en": "he is feeding",
+   "nb": "han fôrer nå"
+  },
+  "past": {
+   "en": "he fed",
+   "nb": "han fôret"
+  },
+  "perfect": {
+   "en": "he has fed",
+   "nb": "han har fôret"
+  },
+  "future": {
+   "en": "he will feed",
+   "nb": "han kommer til å fôre"
+  },
+  "participle": {
+   "en": "fed",
+   "nb": "fôret"
+  }
+ },
+ {
+  "id": "a2:538",
+  "infinitive": {
+   "en": "feel",
+   "nb": "føle • kjenne"
+  },
+  "present": {
+   "en": "I feel · he feels",
+   "nb": "jeg føler · han føler"
+  },
+  "continuous": {
+   "en": "he is feeling",
+   "nb": "han føler nå"
+  },
+  "past": {
+   "en": "he felt",
+   "nb": "han følte"
+  },
+  "perfect": {
+   "en": "he has felt",
+   "nb": "han har følt"
+  },
+  "future": {
+   "en": "he will feel",
+   "nb": "han kommer til å føle"
+  },
+  "participle": {
+   "en": "felt",
+   "nb": "følt"
+  }
+ },
+ {
+  "id": "b1:1460",
+  "infinitive": {
+   "en": "fight",
+   "nb": "kjempe • slåss"
+  },
+  "present": {
+   "en": "I fight · he fights",
+   "nb": "jeg kjemper · han kjemper"
+  },
+  "continuous": {
+   "en": "he is fighting",
+   "nb": "han kjemper nå"
+  },
+  "past": {
+   "en": "he fought",
+   "nb": "han kjempet"
+  },
+  "perfect": {
+   "en": "he has fought",
+   "nb": "han har kjempet"
+  },
+  "future": {
+   "en": "he will fight",
+   "nb": "han kommer til å kjempe"
+  },
+  "participle": {
+   "en": "fought",
+   "nb": "kjempet"
+  }
+ },
+ {
+  "id": "a1:187",
+  "infinitive": {
+   "en": "find",
+   "nb": "finne • synes"
+  },
+  "present": {
+   "en": "I find · he finds",
+   "nb": "jeg finner · han finner"
+  },
+  "continuous": {
+   "en": "he is finding",
+   "nb": "han finner nå"
+  },
+  "past": {
+   "en": "he found",
+   "nb": "han fant"
+  },
+  "perfect": {
+   "en": "he has found",
+   "nb": "han har funnet"
+  },
+  "future": {
+   "en": "he will find",
+   "nb": "han kommer til å finne"
+  },
+  "participle": {
+   "en": "found",
+   "nb": "funnet"
+  }
+ },
+ {
+  "id": "a1:471",
+  "infinitive": {
+   "en": "fit",
+   "nb": "passe"
+  },
+  "present": {
+   "en": "it fits",
+   "nb": "det passer"
+  },
+  "continuous": {
+   "en": "",
+   "nb": ""
+  },
+  "past": {
+   "en": "it fitted",
+   "nb": "det passet"
+  },
+  "perfect": {
+   "en": "it has fitted",
+   "nb": "det har passet"
+  },
+  "future": {
+   "en": "it will fit",
+   "nb": "det kommer til å passe"
+  },
+  "participle": {
+   "en": "fitted",
+   "nb": "passet"
+  }
+ },
+ {
+  "id": "b1:910",
+  "infinitive": {
+   "en": "flee",
+   "nb": "flykte • rømme"
+  },
+  "present": {
+   "en": "I flee · he flees",
+   "nb": "jeg flykter · han flykter"
+  },
+  "continuous": {
+   "en": "he is fleeing",
+   "nb": "han flykter nå"
+  },
+  "past": {
+   "en": "he fled",
+   "nb": "han flyktet"
+  },
+  "perfect": {
+   "en": "he has fled",
+   "nb": "han har flyktet"
+  },
+  "future": {
+   "en": "he will flee",
+   "nb": "han kommer til å flykte"
+  },
+  "participle": {
+   "en": "fled",
+   "nb": "flyktet"
+  }
+ },
+ {
+  "id": "a1:192",
+  "infinitive": {
+   "en": "fly",
+   "nb": "fly"
+  },
+  "present": {
+   "en": "I fly · he flies",
+   "nb": "jeg flyr · han flyr"
+  },
+  "continuous": {
+   "en": "he is flying",
+   "nb": "han flyr nå"
+  },
+  "past": {
+   "en": "he flew",
+   "nb": "han fløy"
+  },
+  "perfect": {
+   "en": "he has flown",
+   "nb": "han har fløyet"
+  },
+  "future": {
+   "en": "he will fly",
+   "nb": "han kommer til å fly"
+  },
+  "participle": {
+   "en": "flown",
+   "nb": "fløyet"
+  }
+ },
+ {
+  "id": "a2:1508",
+  "infinitive": {
+   "en": "forbid",
+   "nb": "forby"
+  },
+  "present": {
+   "en": "I forbid · he forbids",
+   "nb": "jeg forbyr · han forbyr"
+  },
+  "continuous": {
+   "en": "he is forbidding",
+   "nb": "han forbyr nå"
+  },
+  "past": {
+   "en": "he forbade",
+   "nb": "han forbød"
+  },
+  "perfect": {
+   "en": "he has forbidden",
+   "nb": "han har forbudt"
+  },
+  "future": {
+   "en": "he will forbid",
+   "nb": "han kommer til å forby"
+  },
+  "participle": {
+   "en": "forbidden",
+   "nb": "forbudt"
+  }
+ },
+ {
+  "id": "b2:1985",
+  "infinitive": {
+   "en": "foresee",
+   "nb": "forutse"
+  },
+  "present": {
+   "en": "I foresee · he foresees",
+   "nb": "jeg forutser · han forutser"
+  },
+  "continuous": {
+   "en": "he is foreseeing",
+   "nb": "han forutser nå"
+  },
+  "past": {
+   "en": "he foresaw",
+   "nb": "han forutså"
+  },
+  "perfect": {
+   "en": "he has foreseen",
+   "nb": "han har forutsett"
+  },
+  "future": {
+   "en": "he will foresee",
+   "nb": "han kommer til å forutse"
+  },
+  "participle": {
+   "en": "foreseen",
+   "nb": "forutsett"
+  }
+ },
+ {
+  "id": "a2:1513",
+  "infinitive": {
+   "en": "forget",
+   "nb": "glemme"
+  },
+  "present": {
+   "en": "I forget · he forgets",
+   "nb": "jeg glemmer · han glemmer"
+  },
+  "continuous": {
+   "en": "he is forgetting",
+   "nb": "han glemmer nå"
+  },
+  "past": {
+   "en": "he forgot",
+   "nb": "han glemte"
+  },
+  "perfect": {
+   "en": "he has forgotten",
+   "nb": "han har glemt"
+  },
+  "future": {
+   "en": "he will forget",
+   "nb": "han kommer til å glemme"
+  },
+  "participle": {
+   "en": "forgotten",
+   "nb": "glemt"
+  }
+ },
+ {
+  "id": "b1:3130",
+  "infinitive": {
+   "en": "forgive",
+   "nb": "tilgi"
+  },
+  "present": {
+   "en": "I forgive · he forgives",
+   "nb": "jeg tilgir · han tilgir"
+  },
+  "continuous": {
+   "en": "he is forgiving",
+   "nb": "han tilgir nå"
+  },
+  "past": {
+   "en": "he forgave",
+   "nb": "han tilga"
+  },
+  "perfect": {
+   "en": "he has forgiven",
+   "nb": "han har tilgitt"
+  },
+  "future": {
+   "en": "he will forgive",
+   "nb": "han kommer til å tilgi"
+  },
+  "participle": {
+   "en": "forgiven",
+   "nb": "tilgitt"
+  }
+ },
+ {
+  "id": "a2:527",
+  "infinitive": {
+   "en": "freeze",
+   "nb": "fryse"
+  },
+  "present": {
+   "en": "I freeze · he freezes",
+   "nb": "jeg fryser · han fryser"
+  },
+  "continuous": {
+   "en": "he is freezing",
+   "nb": "han fryser nå"
+  },
+  "past": {
+   "en": "he froze",
+   "nb": "han frøs"
+  },
+  "perfect": {
+   "en": "he has frozen",
+   "nb": "han har frosset"
+  },
+  "future": {
+   "en": "he will freeze",
+   "nb": "han kommer til å fryse"
+  },
+  "participle": {
+   "en": "frozen",
+   "nb": "frosset"
+  }
+ },
+ {
+  "id": "a1:82",
+  "infinitive": {
+   "en": "get",
+   "nb": "få"
+  },
+  "present": {
+   "en": "I get · he gets",
+   "nb": "jeg får · han får"
+  },
+  "continuous": {
+   "en": "he is getting",
+   "nb": "han får nå"
+  },
+  "past": {
+   "en": "he got",
+   "nb": "han fikk"
+  },
+  "perfect": {
+   "en": "he has got",
+   "nb": "han har fått"
+  },
+  "future": {
+   "en": "he will get",
+   "nb": "han kommer til å få"
+  },
+  "participle": {
+   "en": "got",
+   "nb": "fått"
+  }
+ },
+ {
+  "id": "a1:223",
+  "infinitive": {
+   "en": "give",
+   "nb": "gi"
+  },
+  "present": {
+   "en": "I give · he gives",
+   "nb": "jeg gir · han gir"
+  },
+  "continuous": {
+   "en": "he is giving",
+   "nb": "han gir nå"
+  },
+  "past": {
+   "en": "he gave",
+   "nb": "han ga"
+  },
+  "perfect": {
+   "en": "he has given",
+   "nb": "han har gitt"
+  },
+  "future": {
+   "en": "he will give",
+   "nb": "han kommer til å gi"
+  },
+  "participle": {
+   "en": "given",
+   "nb": "gitt"
+  }
+ },
+ {
+  "id": "a1:227",
+  "infinitive": {
+   "en": "go",
+   "nb": "gå"
+  },
+  "present": {
+   "en": "I go · he goes",
+   "nb": "jeg går · han går"
+  },
+  "continuous": {
+   "en": "he is going",
+   "nb": "han går nå"
+  },
+  "past": {
+   "en": "he went",
+   "nb": "han gikk"
+  },
+  "perfect": {
+   "en": "he has gone",
+   "nb": "han har gått"
+  },
+  "future": {
+   "en": "he will go",
+   "nb": "han kommer til å gå"
+  },
+  "participle": {
+   "en": "gone",
+   "nb": "gått"
+  }
+ },
+ {
+  "id": "b1:1817",
+  "infinitive": {
+   "en": "grind",
+   "nb": "male"
+  },
+  "present": {
+   "en": "I grind · he grinds",
+   "nb": "jeg maler · han maler"
+  },
+  "continuous": {
+   "en": "he is grinding",
+   "nb": "han maler nå"
+  },
+  "past": {
+   "en": "he ground",
+   "nb": "han malte"
+  },
+  "perfect": {
+   "en": "he has ground",
+   "nb": "han har malt"
+  },
+  "future": {
+   "en": "he will grind",
+   "nb": "han kommer til å male"
+  },
+  "participle": {
+   "en": "ground",
+   "nb": "malt"
+  }
+ },
+ {
+  "id": "a2:1547",
+  "infinitive": {
+   "en": "grow",
+   "nb": "vokse"
+  },
+  "present": {
+   "en": "I grow · he grows",
+   "nb": "jeg vokser · han vokser"
+  },
+  "continuous": {
+   "en": "he is growing",
+   "nb": "han vokser nå"
+  },
+  "past": {
+   "en": "he grew",
+   "nb": "han vokste"
+  },
+  "perfect": {
+   "en": "he has grown",
+   "nb": "han har vokst"
+  },
+  "future": {
+   "en": "he will grow",
+   "nb": "han kommer til å vokse"
+  },
+  "participle": {
+   "en": "grown",
+   "nb": "vokst"
+  }
+ },
+ {
+  "id": "a2:631",
+  "infinitive": {
+   "en": "hang",
+   "nb": "henge"
+  },
+  "present": {
+   "en": "I hang · he hangs",
+   "nb": "jeg henger · han henger"
+  },
+  "continuous": {
+   "en": "he is hanging",
+   "nb": "han henger nå"
+  },
+  "past": {
+   "en": "he hung",
+   "nb": "han hang"
+  },
+  "perfect": {
+   "en": "he has hung",
+   "nb": "han har hengt"
+  },
+  "future": {
+   "en": "he will hang",
+   "nb": "han kommer til å henge"
+  },
+  "participle": {
+   "en": "hung",
+   "nb": "hengt"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "hear",
+   "nb": "høre"
+  },
+  "present": {
+   "en": "I hear · he hears",
+   "nb": "jeg hører · han hører"
+  },
+  "continuous": {
+   "en": "",
+   "nb": ""
+  },
+  "past": {
+   "en": "he heard",
+   "nb": "han hørte"
+  },
+  "perfect": {
+   "en": "he has heard",
+   "nb": "han har hørt"
+  },
+  "future": {
+   "en": "he will hear",
+   "nb": "han kommer til å høre"
+  },
+  "participle": {
+   "en": "heard",
+   "nb": "hørt"
+  }
+ },
+ {
+  "id": "a2:1525",
+  "infinitive": {
+   "en": "hide",
+   "nb": "gjemme"
+  },
+  "present": {
+   "en": "I hide · he hides",
+   "nb": "jeg gjemmer · han gjemmer"
+  },
+  "continuous": {
+   "en": "he is hiding",
+   "nb": "han gjemmer nå"
+  },
+  "past": {
+   "en": "he hid",
+   "nb": "han gjemte"
+  },
+  "perfect": {
+   "en": "he has hidden",
+   "nb": "han har gjemt"
+  },
+  "future": {
+   "en": "he will hide",
+   "nb": "han kommer til å gjemme"
+  },
+  "participle": {
+   "en": "hidden",
+   "nb": "gjemt"
+  }
+ },
+ {
+  "id": "a2:1225",
+  "infinitive": {
+   "en": "hit",
+   "nb": "slå • treffe"
+  },
+  "present": {
+   "en": "I hit · he hits",
+   "nb": "jeg slår · han slår"
+  },
+  "continuous": {
+   "en": "he is hitting",
+   "nb": "han slår nå"
+  },
+  "past": {
+   "en": "he hit",
+   "nb": "han slo"
+  },
+  "perfect": {
+   "en": "he has hit",
+   "nb": "han har slått"
+  },
+  "future": {
+   "en": "he will hit",
+   "nb": "han kommer til å slå"
+  },
+  "participle": {
+   "en": "hit",
+   "nb": "slått"
+  }
+ },
+ {
+  "id": "a1:265",
+  "infinitive": {
+   "en": "hold",
+   "nb": "holde"
+  },
+  "present": {
+   "en": "I hold · he holds",
+   "nb": "jeg holder · han holder"
+  },
+  "continuous": {
+   "en": "he is holding",
+   "nb": "han holder nå"
+  },
+  "past": {
+   "en": "he held",
+   "nb": "han holdt"
+  },
+  "perfect": {
+   "en": "he has held",
+   "nb": "han har holdt"
+  },
+  "future": {
+   "en": "he will hold",
+   "nb": "han kommer til å holde"
+  },
+  "participle": {
+   "en": "held",
+   "nb": "holdt"
+  }
+ },
+ {
+  "id": "a2:1569",
+  "infinitive": {
+   "en": "hurt",
+   "nb": "skade • gjøre vondt"
+  },
+  "present": {
+   "en": "I hurt · he hurts",
+   "nb": "jeg skader · han skader"
+  },
+  "continuous": {
+   "en": "he is hurting",
+   "nb": "han skader nå"
+  },
+  "past": {
+   "en": "he hurt",
+   "nb": "han skadet"
+  },
+  "perfect": {
+   "en": "he has hurt",
+   "nb": "han har skadet"
+  },
+  "future": {
+   "en": "he will hurt",
+   "nb": "han kommer til å skade"
+  },
+  "participle": {
+   "en": "hurt",
+   "nb": "skadet"
+  }
+ },
+ {
+  "id": "a2:221",
+  "infinitive": {
+   "en": "keep",
+   "nb": "beholde • oppbevare"
+  },
+  "present": {
+   "en": "I keep · he keeps",
+   "nb": "jeg beholder · han beholder"
+  },
+  "continuous": {
+   "en": "he is keeping",
+   "nb": "han beholder nå"
+  },
+  "past": {
+   "en": "he kept",
+   "nb": "han beholdt"
+  },
+  "perfect": {
+   "en": "he has kept",
+   "nb": "han har beholdt"
+  },
+  "future": {
+   "en": "he will keep",
+   "nb": "han kommer til å beholde"
+  },
+  "participle": {
+   "en": "kept",
+   "nb": "beholdt"
+  }
+ },
+ {
+  "id": "a2:822",
+  "infinitive": {
+   "en": "kneel",
+   "nb": "knele • ligge på kne"
+  },
+  "present": {
+   "en": "I kneel · he kneels",
+   "nb": "jeg kneler · han kneler"
+  },
+  "continuous": {
+   "en": "he is kneeling",
+   "nb": "han kneler nå"
+  },
+  "past": {
+   "en": "he knelt",
+   "nb": "han knelte"
+  },
+  "perfect": {
+   "en": "he has knelt",
+   "nb": "han har knelt"
+  },
+  "future": {
+   "en": "he will kneel",
+   "nb": "han kommer til å knele"
+  },
+  "participle": {
+   "en": "knelt",
+   "nb": "knelt"
+  }
+ },
+ {
+  "id": "a1:311",
+  "infinitive": {
+   "en": "know",
+   "nb": "vite • kjenne"
+  },
+  "present": {
+   "en": "I know · he knows",
+   "nb": "jeg vet · han vet"
+  },
+  "continuous": {
+   "en": "",
+   "nb": ""
+  },
+  "past": {
+   "en": "he knew",
+   "nb": "han visste"
+  },
+  "perfect": {
+   "en": "he has known",
+   "nb": "han har visst"
+  },
+  "future": {
+   "en": "he will know",
+   "nb": "han kommer til å vite"
+  },
+  "participle": {
+   "en": "known",
+   "nb": "visst"
+  }
+ },
+ {
+  "id": "a2:889",
+  "infinitive": {
+   "en": "lay",
+   "nb": "legge"
+  },
+  "present": {
+   "en": "I lay · he lays",
+   "nb": "jeg legger · han legger"
+  },
+  "continuous": {
+   "en": "he is laying",
+   "nb": "han legger nå"
+  },
+  "past": {
+   "en": "he laid",
+   "nb": "han la"
+  },
+  "perfect": {
+   "en": "he has laid",
+   "nb": "han har lagt"
+  },
+  "future": {
+   "en": "he will lay",
+   "nb": "han kommer til å legge"
+  },
+  "participle": {
+   "en": "laid",
+   "nb": "lagt"
+  }
+ },
+ {
+  "id": "a2:539",
+  "infinitive": {
+   "en": "lead",
+   "nb": "lede • føre"
+  },
+  "present": {
+   "en": "I lead · he leads",
+   "nb": "jeg leder · han leder"
+  },
+  "continuous": {
+   "en": "he is leading",
+   "nb": "han leder nå"
+  },
+  "past": {
+   "en": "he led",
+   "nb": "han ledet"
+  },
+  "perfect": {
+   "en": "he has led",
+   "nb": "han har ledet"
+  },
+  "future": {
+   "en": "he will lead",
+   "nb": "han kommer til å lede"
+  },
+  "participle": {
+   "en": "led",
+   "nb": "ledet"
+  }
+ },
+ {
+  "id": "b1:120",
+  "infinitive": {
+   "en": "lean",
+   "nb": "lene seg • lene"
+  },
+  "present": {
+   "en": "I lean · he leans",
+   "nb": "jeg lener meg · han lener seg"
+  },
+  "continuous": {
+   "en": "he is leaning",
+   "nb": "han lener seg nå"
+  },
+  "past": {
+   "en": "he leaned / leant",
+   "nb": "han lente seg"
+  },
+  "perfect": {
+   "en": "he has leaned / leant",
+   "nb": "han har lent seg"
+  },
+  "future": {
+   "en": "he will lean",
+   "nb": "han kommer til å lene seg"
+  },
+  "participle": {
+   "en": "leaned / leant",
+   "nb": "lent seg"
+  }
+ },
+ {
+  "id": "a1:4",
+  "infinitive": {
+   "en": "learn",
+   "nb": "lære"
+  },
+  "present": {
+   "en": "I learn · he learns",
+   "nb": "jeg lærer · han lærer"
+  },
+  "continuous": {
+   "en": "he is learning",
+   "nb": "han lærer nå"
+  },
+  "past": {
+   "en": "he learnt / learned",
+   "nb": "han lærte"
+  },
+  "perfect": {
+   "en": "he has learnt / learned",
+   "nb": "han har lært"
+  },
+  "future": {
+   "en": "he will learn",
+   "nb": "han kommer til å lære"
+  },
+  "participle": {
+   "en": "learnt / learned",
+   "nb": "lært"
+  }
+ },
+ {
+  "id": "a2:2",
+  "infinitive": {
+   "en": "leave",
+   "nb": "dra • forlate"
+  },
+  "present": {
+   "en": "I leave · he leaves",
+   "nb": "jeg drar · han drar"
+  },
+  "continuous": {
+   "en": "he is leaving",
+   "nb": "han drar nå"
+  },
+  "past": {
+   "en": "he left",
+   "nb": "han dro"
+  },
+  "perfect": {
+   "en": "he has left",
+   "nb": "han har dratt"
+  },
+  "future": {
+   "en": "he will leave",
+   "nb": "han kommer til å dra"
+  },
+  "participle": {
+   "en": "left",
+   "nb": "dratt"
+  }
+ },
+ {
+  "id": "a2:877",
+  "infinitive": {
+   "en": "lend",
+   "nb": "låne ut"
+  },
+  "present": {
+   "en": "I lend · he lends",
+   "nb": "jeg låner ut · han låner ut"
+  },
+  "continuous": {
+   "en": "he is lending",
+   "nb": "han låner ut nå"
+  },
+  "past": {
+   "en": "he lent",
+   "nb": "han lånte ut"
+  },
+  "perfect": {
+   "en": "he has lent",
+   "nb": "han har lånt ut"
+  },
+  "future": {
+   "en": "he will lend",
+   "nb": "han kommer til å låne ut"
+  },
+  "participle": {
+   "en": "lent",
+   "nb": "lånt ut"
+  }
+ },
+ {
+  "id": "a1:356",
+  "infinitive": {
+   "en": "let",
+   "nb": "la • tillate"
+  },
+  "present": {
+   "en": "I let · he lets",
+   "nb": "jeg lar · han lar"
+  },
+  "continuous": {
+   "en": "he is letting",
+   "nb": "han lar nå"
+  },
+  "past": {
+   "en": "he let",
+   "nb": "han lot"
+  },
+  "perfect": {
+   "en": "he has let",
+   "nb": "han har latt"
+  },
+  "future": {
+   "en": "he will let",
+   "nb": "han kommer til å la"
+  },
+  "participle": {
+   "en": "let",
+   "nb": "latt"
+  }
+ },
+ {
+  "id": "a1:377",
+  "infinitive": {
+   "en": "lie",
+   "nb": "ligge"
+  },
+  "present": {
+   "en": "I lie · he lies",
+   "nb": "jeg ligger · han ligger"
+  },
+  "continuous": {
+   "en": "he is lying",
+   "nb": "han ligger nå"
+  },
+  "past": {
+   "en": "he lay",
+   "nb": "han lå"
+  },
+  "perfect": {
+   "en": "he has lain",
+   "nb": "han har ligget"
+  },
+  "future": {
+   "en": "he will lie",
+   "nb": "han kommer til å ligge"
+  },
+  "participle": {
+   "en": "lain",
+   "nb": "ligget"
+  }
+ },
+ {
+  "id": "a2:75",
+  "infinitive": {
+   "en": "light",
+   "nb": "tenne"
+  },
+  "present": {
+   "en": "I light · he lights",
+   "nb": "jeg tenner · han tenner"
+  },
+  "continuous": {
+   "en": "he is lighting",
+   "nb": "han tenner nå"
+  },
+  "past": {
+   "en": "he lit",
+   "nb": "han tente"
+  },
+  "perfect": {
+   "en": "he has lit",
+   "nb": "han har tent"
+  },
+  "future": {
+   "en": "he will light",
+   "nb": "han kommer til å tenne"
+  },
+  "participle": {
+   "en": "lit",
+   "nb": "tent"
+  }
+ },
+ {
+  "id": "a1:620",
+  "infinitive": {
+   "en": "lose",
+   "nb": "miste • tape"
+  },
+  "present": {
+   "en": "I lose · he loses",
+   "nb": "jeg mister · han mister"
+  },
+  "continuous": {
+   "en": "he is losing",
+   "nb": "han mister nå"
+  },
+  "past": {
+   "en": "he lost",
+   "nb": "han mistet"
+  },
+  "perfect": {
+   "en": "he has lost",
+   "nb": "han har mistet"
+  },
+  "future": {
+   "en": "he will lose",
+   "nb": "han kommer til å miste"
+  },
+  "participle": {
+   "en": "lost",
+   "nb": "mistet"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "make",
+   "nb": "lage • gjøre"
+  },
+  "present": {
+   "en": "I make · he makes",
+   "nb": "jeg lager · han lager"
+  },
+  "continuous": {
+   "en": "he is making",
+   "nb": "han lager nå"
+  },
+  "past": {
+   "en": "he made",
+   "nb": "han laget"
+  },
+  "perfect": {
+   "en": "he has made",
+   "nb": "han har laget"
+  },
+  "future": {
+   "en": "he will make",
+   "nb": "han kommer til å lage"
+  },
+  "participle": {
+   "en": "made",
+   "nb": "laget"
+  }
+ },
+ {
+  "id": "a1:75",
+  "infinitive": {
+   "en": "mean",
+   "nb": "mene • bety"
+  },
+  "present": {
+   "en": "I mean · he means",
+   "nb": "jeg mener · han mener"
+  },
+  "continuous": {
+   "en": "",
+   "nb": ""
+  },
+  "past": {
+   "en": "he meant",
+   "nb": "han mente"
+  },
+  "perfect": {
+   "en": "he has meant",
+   "nb": "han har ment"
+  },
+  "future": {
+   "en": "he will mean",
+   "nb": "han kommer til å mene"
+  },
+  "participle": {
+   "en": "meant",
+   "nb": "ment"
+  }
+ },
+ {
+  "id": "a2:1300",
+  "infinitive": {
+   "en": "meet",
+   "nb": "møte • treffe"
+  },
+  "present": {
+   "en": "I meet · he meets",
+   "nb": "jeg møter · han møter"
+  },
+  "continuous": {
+   "en": "he is meeting",
+   "nb": "han møter nå"
+  },
+  "past": {
+   "en": "he met",
+   "nb": "han møtte"
+  },
+  "perfect": {
+   "en": "he has met",
+   "nb": "han har møtt"
+  },
+  "future": {
+   "en": "he will meet",
+   "nb": "han kommer til å møte"
+  },
+  "participle": {
+   "en": "met",
+   "nb": "møtt"
+  }
+ },
+ {
+  "id": "b1:1396",
+  "infinitive": {
+   "en": "mislead",
+   "nb": "villede • føre bak lyset"
+  },
+  "present": {
+   "en": "I mislead · he misleads",
+   "nb": "jeg villeder · han villeder"
+  },
+  "continuous": {
+   "en": "he is misleading",
+   "nb": "han villeder nå"
+  },
+  "past": {
+   "en": "he misled",
+   "nb": "han villedet"
+  },
+  "perfect": {
+   "en": "he has misled",
+   "nb": "han har villedet"
+  },
+  "future": {
+   "en": "he will mislead",
+   "nb": "han kommer til å villede"
+  },
+  "participle": {
+   "en": "misled",
+   "nb": "villedet"
+  }
+ },
+ {
+  "id": "b1:1816",
+  "infinitive": {
+   "en": "mow",
+   "nb": "slå • meie"
+  },
+  "present": {
+   "en": "I mow · he mows",
+   "nb": "jeg slår · han slår"
+  },
+  "continuous": {
+   "en": "he is mowing",
+   "nb": "han slår nå"
+  },
+  "past": {
+   "en": "he mowed",
+   "nb": "han slo"
+  },
+  "perfect": {
+   "en": "he has mown / mowed",
+   "nb": "han har slått"
+  },
+  "future": {
+   "en": "he will mow",
+   "nb": "han kommer til å slå"
+  },
+  "participle": {
+   "en": "mown / mowed",
+   "nb": "slått"
+  }
+ },
+ {
+  "id": "b1:2958",
+  "infinitive": {
+   "en": "overcome",
+   "nb": "overvinne"
+  },
+  "present": {
+   "en": "I overcome · he overcomes",
+   "nb": "jeg overvinner · han overvinner"
+  },
+  "continuous": {
+   "en": "he is overcoming",
+   "nb": "han overvinner nå"
+  },
+  "past": {
+   "en": "he overcame",
+   "nb": "han overvant"
+  },
+  "perfect": {
+   "en": "he has overcome",
+   "nb": "han har overvunnet"
+  },
+  "future": {
+   "en": "he will overcome",
+   "nb": "han kommer til å overvinne"
+  },
+  "participle": {
+   "en": "overcome",
+   "nb": "overvunnet"
+  }
+ },
+ {
+  "id": "b1:3101",
+  "infinitive": {
+   "en": "oversleep",
+   "nb": "forsove seg"
+  },
+  "present": {
+   "en": "I oversleep · he oversleeps",
+   "nb": "jeg forsover meg · han forsover seg"
+  },
+  "continuous": {
+   "en": "he is oversleeping",
+   "nb": "han forsover seg nå"
+  },
+  "past": {
+   "en": "he overslept",
+   "nb": "han forsov seg"
+  },
+  "perfect": {
+   "en": "he has overslept",
+   "nb": "han har forsovet seg"
+  },
+  "future": {
+   "en": "he will oversleep",
+   "nb": "han kommer til å forsove seg"
+  },
+  "participle": {
+   "en": "overslept",
+   "nb": "forsovet seg"
+  }
+ },
+ {
+  "id": "b1:2948",
+  "infinitive": {
+   "en": "overtake",
+   "nb": "kjøre forbi • passere"
+  },
+  "present": {
+   "en": "I overtake · he overtakes",
+   "nb": "jeg kjører forbi · han kjører forbi"
+  },
+  "continuous": {
+   "en": "he is overtaking",
+   "nb": "han kjører forbi nå"
+  },
+  "past": {
+   "en": "he overtook",
+   "nb": "han kjørte forbi"
+  },
+  "perfect": {
+   "en": "he has overtaken",
+   "nb": "han har kjørt forbi"
+  },
+  "future": {
+   "en": "he will overtake",
+   "nb": "han kommer til å kjøre forbi"
+  },
+  "participle": {
+   "en": "overtaken",
+   "nb": "kjørt forbi"
+  }
+ },
+ {
+  "id": "a1:778",
+  "infinitive": {
+   "en": "pay",
+   "nb": "betale"
+  },
+  "present": {
+   "en": "I pay · he pays",
+   "nb": "jeg betaler · han betaler"
+  },
+  "continuous": {
+   "en": "he is paying",
+   "nb": "han betaler nå"
+  },
+  "past": {
+   "en": "he paid",
+   "nb": "han betalte"
+  },
+  "perfect": {
+   "en": "he has paid",
+   "nb": "han har betalt"
+  },
+  "future": {
+   "en": "he will pay",
+   "nb": "han kommer til å betale"
+  },
+  "participle": {
+   "en": "paid",
+   "nb": "betalt"
+  }
+ },
+ {
+  "id": "b1:424",
+  "infinitive": {
+   "en": "prove",
+   "nb": "bevise"
+  },
+  "present": {
+   "en": "I prove · he proves",
+   "nb": "jeg beviser · han beviser"
+  },
+  "continuous": {
+   "en": "he is proving",
+   "nb": "han beviser nå"
+  },
+  "past": {
+   "en": "he proved",
+   "nb": "han beviste"
+  },
+  "perfect": {
+   "en": "he has proved / proven",
+   "nb": "han har bevist"
+  },
+  "future": {
+   "en": "he will prove",
+   "nb": "han kommer til å bevise"
+  },
+  "participle": {
+   "en": "proved / proven",
+   "nb": "bevist"
+  }
+ },
+ {
+  "id": "a1:363",
+  "infinitive": {
+   "en": "put",
+   "nb": "legge • sette"
+  },
+  "present": {
+   "en": "I put · he puts",
+   "nb": "jeg legger · han legger"
+  },
+  "continuous": {
+   "en": "he is putting",
+   "nb": "han legger nå"
+  },
+  "past": {
+   "en": "he put",
+   "nb": "han la"
+  },
+  "perfect": {
+   "en": "he has put",
+   "nb": "han har lagt"
+  },
+  "future": {
+   "en": "he will put",
+   "nb": "han kommer til å legge"
+  },
+  "participle": {
+   "en": "put",
+   "nb": "lagt"
+  }
+ },
+ {
+  "id": "a1:369",
+  "infinitive": {
+   "en": "read",
+   "nb": "lese"
+  },
+  "present": {
+   "en": "I read · he reads",
+   "nb": "jeg leser · han leser"
+  },
+  "continuous": {
+   "en": "he is reading",
+   "nb": "han leser nå"
+  },
+  "past": {
+   "en": "he read",
+   "nb": "han leste"
+  },
+  "perfect": {
+   "en": "he has read",
+   "nb": "han har lest"
+  },
+  "future": {
+   "en": "he will read",
+   "nb": "han kommer til å lese"
+  },
+  "participle": {
+   "en": "read",
+   "nb": "lest"
+  }
+ },
+ {
+  "id": "a2:1150",
+  "infinitive": {
+   "en": "ride",
+   "nb": "ri • sykle"
+  },
+  "present": {
+   "en": "I ride · he rides",
+   "nb": "jeg rir · han rir"
+  },
+  "continuous": {
+   "en": "he is riding",
+   "nb": "han rir nå"
+  },
+  "past": {
+   "en": "he rode",
+   "nb": "han red"
+  },
+  "perfect": {
+   "en": "he has ridden",
+   "nb": "han har ridd"
+  },
+  "future": {
+   "en": "he will ride",
+   "nb": "han kommer til å ri"
+  },
+  "participle": {
+   "en": "ridden",
+   "nb": "ridd"
+  }
+ },
+ {
+  "id": "a2:817",
+  "infinitive": {
+   "en": "ring",
+   "nb": "ringe"
+  },
+  "present": {
+   "en": "I ring · he rings",
+   "nb": "jeg ringer · han ringer"
+  },
+  "continuous": {
+   "en": "he is ringing",
+   "nb": "han ringer nå"
+  },
+  "past": {
+   "en": "he rang",
+   "nb": "han ringte"
+  },
+  "perfect": {
+   "en": "he has rung",
+   "nb": "han har ringt"
+  },
+  "future": {
+   "en": "he will ring",
+   "nb": "han kommer til å ringe"
+  },
+  "participle": {
+   "en": "rung",
+   "nb": "ringt"
+  }
+ },
+ {
+  "id": "a2:116",
+  "infinitive": {
+   "en": "rise",
+   "nb": "stige • gå opp"
+  },
+  "present": {
+   "en": "I rise · he rises",
+   "nb": "jeg stiger · han stiger"
+  },
+  "continuous": {
+   "en": "he is rising",
+   "nb": "han stiger nå"
+  },
+  "past": {
+   "en": "he rose",
+   "nb": "han steg"
+  },
+  "perfect": {
+   "en": "he has risen",
+   "nb": "han har steget"
+  },
+  "future": {
+   "en": "he will rise",
+   "nb": "han kommer til å stige"
+  },
+  "participle": {
+   "en": "risen",
+   "nb": "steget"
+  }
+ },
+ {
+  "id": "a1:357",
+  "infinitive": {
+   "en": "run",
+   "nb": "løpe • fungere"
+  },
+  "present": {
+   "en": "I run · he runs",
+   "nb": "jeg løper · han løper"
+  },
+  "continuous": {
+   "en": "he is running",
+   "nb": "han løper nå"
+  },
+  "past": {
+   "en": "he ran",
+   "nb": "han løp"
+  },
+  "perfect": {
+   "en": "he has run",
+   "nb": "han har løpt"
+  },
+  "future": {
+   "en": "he will run",
+   "nb": "han kommer til å løpe"
+  },
+  "participle": {
+   "en": "run",
+   "nb": "løpt"
+  }
+ },
+ {
+  "id": "a1:505",
+  "infinitive": {
+   "en": "say",
+   "nb": "si"
+  },
+  "present": {
+   "en": "I say · he says",
+   "nb": "jeg sier · han sier"
+  },
+  "continuous": {
+   "en": "he is saying",
+   "nb": "han sier nå"
+  },
+  "past": {
+   "en": "he said",
+   "nb": "han sa"
+  },
+  "perfect": {
+   "en": "he has said",
+   "nb": "han har sagt"
+  },
+  "future": {
+   "en": "he will say",
+   "nb": "han kommer til å si"
+  },
+  "participle": {
+   "en": "said",
+   "nb": "sagt"
+  }
+ },
+ {
+  "id": "a1:539",
+  "infinitive": {
+   "en": "see",
+   "nb": "se"
+  },
+  "present": {
+   "en": "I see · he sees",
+   "nb": "jeg ser · han ser"
+  },
+  "continuous": {
+   "en": "",
+   "nb": ""
+  },
+  "past": {
+   "en": "he saw",
+   "nb": "han så"
+  },
+  "perfect": {
+   "en": "he has seen",
+   "nb": "han har sett"
+  },
+  "future": {
+   "en": "he will see",
+   "nb": "han kommer til å se"
+  },
+  "participle": {
+   "en": "seen",
+   "nb": "sett"
+  }
+ },
+ {
+  "id": "a1:619",
+  "infinitive": {
+   "en": "sell",
+   "nb": "selge"
+  },
+  "present": {
+   "en": "I sell · he sells",
+   "nb": "jeg selger · han selger"
+  },
+  "continuous": {
+   "en": "he is selling",
+   "nb": "han selger nå"
+  },
+  "past": {
+   "en": "he sold",
+   "nb": "han solgte"
+  },
+  "perfect": {
+   "en": "he has sold",
+   "nb": "han har solgt"
+  },
+  "future": {
+   "en": "he will sell",
+   "nb": "han kommer til å selge"
+  },
+  "participle": {
+   "en": "sold",
+   "nb": "solgt"
+  }
+ },
+ {
+  "id": "a1:511",
+  "infinitive": {
+   "en": "send",
+   "nb": "sende"
+  },
+  "present": {
+   "en": "I send · he sends",
+   "nb": "jeg sender · han sender"
+  },
+  "continuous": {
+   "en": "he is sending",
+   "nb": "han sender nå"
+  },
+  "past": {
+   "en": "he sent",
+   "nb": "han sendte"
+  },
+  "perfect": {
+   "en": "he has sent",
+   "nb": "han har sendt"
+  },
+  "future": {
+   "en": "he will send",
+   "nb": "han kommer til å sende"
+  },
+  "participle": {
+   "en": "sent",
+   "nb": "sendt"
+  }
+ },
+ {
+  "id": "b1:892",
+  "infinitive": {
+   "en": "set",
+   "nb": "fastsette • stille inn"
+  },
+  "present": {
+   "en": "I set · he sets",
+   "nb": "jeg fastsetter · han fastsetter"
+  },
+  "continuous": {
+   "en": "he is setting",
+   "nb": "han fastsetter nå"
+  },
+  "past": {
+   "en": "he set",
+   "nb": "han fastsatte"
+  },
+  "perfect": {
+   "en": "he has set",
+   "nb": "han har fastsatt"
+  },
+  "future": {
+   "en": "he will set",
+   "nb": "han kommer til å fastsette"
+  },
+  "participle": {
+   "en": "set",
+   "nb": "fastsatt"
+  }
+ },
+ {
+  "id": "a2:991",
+  "infinitive": {
+   "en": "sew",
+   "nb": "sy"
+  },
+  "present": {
+   "en": "I sew · he sews",
+   "nb": "jeg syr · han syr"
+  },
+  "continuous": {
+   "en": "he is sewing",
+   "nb": "han syr nå"
+  },
+  "past": {
+   "en": "he sewed",
+   "nb": "han sydde"
+  },
+  "perfect": {
+   "en": "he has sewn / sewed",
+   "nb": "han har sydd"
+  },
+  "future": {
+   "en": "he will sew",
+   "nb": "han kommer til å sy"
+  },
+  "participle": {
+   "en": "sewn / sewed",
+   "nb": "sydd"
+  }
+ },
+ {
+  "id": "b1:2530",
+  "infinitive": {
+   "en": "shake",
+   "nb": "riste"
+  },
+  "present": {
+   "en": "I shake · he shakes",
+   "nb": "jeg rister · han rister"
+  },
+  "continuous": {
+   "en": "he is shaking",
+   "nb": "han rister nå"
+  },
+  "past": {
+   "en": "he shook",
+   "nb": "han ristet"
+  },
+  "perfect": {
+   "en": "he has shaken",
+   "nb": "han har ristet"
+  },
+  "future": {
+   "en": "he will shake",
+   "nb": "han kommer til å riste"
+  },
+  "participle": {
+   "en": "shaken",
+   "nb": "ristet"
+  }
+ },
+ {
+  "id": "a2:1214",
+  "infinitive": {
+   "en": "shine",
+   "nb": "skinne"
+  },
+  "present": {
+   "en": "it shines",
+   "nb": "det skinner"
+  },
+  "continuous": {
+   "en": "it is shining",
+   "nb": "det skinner nå"
+  },
+  "past": {
+   "en": "it shone",
+   "nb": "det skinte"
+  },
+  "perfect": {
+   "en": "it has shone",
+   "nb": "det har skint"
+  },
+  "future": {
+   "en": "it will shine",
+   "nb": "det kommer til å skinne"
+  },
+  "participle": {
+   "en": "shone",
+   "nb": "skint"
+  }
+ },
+ {
+  "id": "a2:1219",
+  "infinitive": {
+   "en": "shoot",
+   "nb": "skyte"
+  },
+  "present": {
+   "en": "I shoot · he shoots",
+   "nb": "jeg skyter · han skyter"
+  },
+  "continuous": {
+   "en": "he is shooting",
+   "nb": "han skyter nå"
+  },
+  "past": {
+   "en": "he shot",
+   "nb": "han skjøt"
+  },
+  "perfect": {
+   "en": "he has shot",
+   "nb": "han har skutt"
+  },
+  "future": {
+   "en": "he will shoot",
+   "nb": "han kommer til å skyte"
+  },
+  "participle": {
+   "en": "shot",
+   "nb": "skutt"
+  }
+ },
+ {
+  "id": "a2:1755",
+  "infinitive": {
+   "en": "show",
+   "nb": "vise"
+  },
+  "present": {
+   "en": "I show · he shows",
+   "nb": "jeg viser · han viser"
+  },
+  "continuous": {
+   "en": "he is showing",
+   "nb": "han viser nå"
+  },
+  "past": {
+   "en": "he showed",
+   "nb": "han viste"
+  },
+  "perfect": {
+   "en": "he has shown / showed",
+   "nb": "han har vist"
+  },
+  "future": {
+   "en": "he will show",
+   "nb": "han kommer til å vise"
+  },
+  "participle": {
+   "en": "shown / showed",
+   "nb": "vist"
+  }
+ },
+ {
+  "id": "b2:549",
+  "infinitive": {
+   "en": "shrink",
+   "nb": "krympe"
+  },
+  "present": {
+   "en": "it shrinks",
+   "nb": "det krymper"
+  },
+  "continuous": {
+   "en": "it is shrinking",
+   "nb": "det krymper nå"
+  },
+  "past": {
+   "en": "it shrank",
+   "nb": "det krympet"
+  },
+  "perfect": {
+   "en": "it has shrunk",
+   "nb": "det har krympet"
+  },
+  "future": {
+   "en": "it will shrink",
+   "nb": "det kommer til å krympe"
+  },
+  "participle": {
+   "en": "shrunk",
+   "nb": "krympet"
+  }
+ },
+ {
+  "id": "a1:673",
+  "infinitive": {
+   "en": "shut",
+   "nb": "lukke"
+  },
+  "present": {
+   "en": "I shut · he shuts",
+   "nb": "jeg lukker · han lukker"
+  },
+  "continuous": {
+   "en": "he is shutting",
+   "nb": "han lukker nå"
+  },
+  "past": {
+   "en": "he shut",
+   "nb": "han lukket"
+  },
+  "perfect": {
+   "en": "he has shut",
+   "nb": "han har lukket"
+  },
+  "future": {
+   "en": "he will shut",
+   "nb": "han kommer til å lukke"
+  },
+  "participle": {
+   "en": "shut",
+   "nb": "lukket"
+  }
+ },
+ {
+  "id": "a1:557",
+  "infinitive": {
+   "en": "sing",
+   "nb": "synge"
+  },
+  "present": {
+   "en": "I sing · he sings",
+   "nb": "jeg synger · han synger"
+  },
+  "continuous": {
+   "en": "he is singing",
+   "nb": "han synger nå"
+  },
+  "past": {
+   "en": "he sang",
+   "nb": "han sang"
+  },
+  "perfect": {
+   "en": "he has sung",
+   "nb": "han har sunget"
+  },
+  "future": {
+   "en": "he will sing",
+   "nb": "han kommer til å synge"
+  },
+  "participle": {
+   "en": "sung",
+   "nb": "sunget"
+  }
+ },
+ {
+  "id": "b1:2626",
+  "infinitive": {
+   "en": "sink",
+   "nb": "synke"
+  },
+  "present": {
+   "en": "I sink · he sinks",
+   "nb": "jeg synker · han synker"
+  },
+  "continuous": {
+   "en": "he is sinking",
+   "nb": "han synker nå"
+  },
+  "past": {
+   "en": "he sank",
+   "nb": "han sank"
+  },
+  "perfect": {
+   "en": "he has sunk",
+   "nb": "han har sunket"
+  },
+  "future": {
+   "en": "he will sink",
+   "nb": "han kommer til å synke"
+  },
+  "participle": {
+   "en": "sunk",
+   "nb": "sunket"
+  }
+ },
+ {
+  "id": "a1:558",
+  "infinitive": {
+   "en": "sit",
+   "nb": "sitte"
+  },
+  "present": {
+   "en": "I sit · he sits",
+   "nb": "jeg sitter · han sitter"
+  },
+  "continuous": {
+   "en": "he is sitting",
+   "nb": "han sitter nå"
+  },
+  "past": {
+   "en": "he sat",
+   "nb": "han satt"
+  },
+  "perfect": {
+   "en": "he has sat",
+   "nb": "han har sittet"
+  },
+  "future": {
+   "en": "he will sit",
+   "nb": "han kommer til å sitte"
+  },
+  "participle": {
+   "en": "sat",
+   "nb": "sittet"
+  }
+ },
+ {
+  "id": "a1:512",
+  "infinitive": {
+   "en": "sleep",
+   "nb": "sove"
+  },
+  "present": {
+   "en": "I sleep · he sleeps",
+   "nb": "jeg sover · han sover"
+  },
+  "continuous": {
+   "en": "he is sleeping",
+   "nb": "han sover nå"
+  },
+  "past": {
+   "en": "he slept",
+   "nb": "han sov"
+  },
+  "perfect": {
+   "en": "he has slept",
+   "nb": "han har sovet"
+  },
+  "future": {
+   "en": "he will sleep",
+   "nb": "han kommer til å sove"
+  },
+  "participle": {
+   "en": "slept",
+   "nb": "sovet"
+  }
+ },
+ {
+  "id": "a2:1181",
+  "infinitive": {
+   "en": "slide",
+   "nb": "skli • gli"
+  },
+  "present": {
+   "en": "I slide · he slides",
+   "nb": "jeg sklir · han sklir"
+  },
+  "continuous": {
+   "en": "he is sliding",
+   "nb": "han sklir nå"
+  },
+  "past": {
+   "en": "he slid",
+   "nb": "han skled"
+  },
+  "perfect": {
+   "en": "he has slid",
+   "nb": "han har sklidd"
+  },
+  "future": {
+   "en": "he will slide",
+   "nb": "han kommer til å skli"
+  },
+  "participle": {
+   "en": "slid",
+   "nb": "sklidd"
+  }
+ },
+ {
+  "id": "a2:1163",
+  "infinitive": {
+   "en": "smell",
+   "nb": "lukte"
+  },
+  "present": {
+   "en": "I smell · he smells",
+   "nb": "jeg lukter · han lukter"
+  },
+  "continuous": {
+   "en": "he is smelling",
+   "nb": "han lukter nå"
+  },
+  "past": {
+   "en": "he smelt / smelled",
+   "nb": "han luktet"
+  },
+  "perfect": {
+   "en": "he has smelt / smelled",
+   "nb": "han har luktet"
+  },
+  "future": {
+   "en": "he will smell",
+   "nb": "han kommer til å lukte"
+  },
+  "participle": {
+   "en": "smelt / smelled",
+   "nb": "luktet"
+  }
+ },
+ {
+  "id": "b1:2454",
+  "infinitive": {
+   "en": "sneak",
+   "nb": "snike seg • liste seg"
+  },
+  "present": {
+   "en": "I sneak · he sneaks",
+   "nb": "jeg sniker meg · han sniker seg"
+  },
+  "continuous": {
+   "en": "he is sneaking",
+   "nb": "han sniker seg nå"
+  },
+  "past": {
+   "en": "he sneaked",
+   "nb": "han snek seg"
+  },
+  "perfect": {
+   "en": "he has sneaked",
+   "nb": "han har sneket seg"
+  },
+  "future": {
+   "en": "he will sneak",
+   "nb": "han kommer til å snike seg"
+  },
+  "participle": {
+   "en": "sneaked",
+   "nb": "sneket seg"
+  }
+ },
+ {
+  "id": "b1:2372",
+  "infinitive": {
+   "en": "sow",
+   "nb": "så"
+  },
+  "present": {
+   "en": "I sow · he sows",
+   "nb": "jeg sår · han sår"
+  },
+  "continuous": {
+   "en": "he is sowing",
+   "nb": "han sår nå"
+  },
+  "past": {
+   "en": "he sowed",
+   "nb": "han sådde"
+  },
+  "perfect": {
+   "en": "he has sown / sowed",
+   "nb": "han har sådd"
+  },
+  "future": {
+   "en": "he will sow",
+   "nb": "han kommer til å så"
+  },
+  "participle": {
+   "en": "sown / sowed",
+   "nb": "sådd"
+  }
+ },
+ {
+  "id": "a1:5",
+  "infinitive": {
+   "en": "speak",
+   "nb": "snakke • tale"
+  },
+  "present": {
+   "en": "I speak · he speaks",
+   "nb": "jeg snakker · han snakker"
+  },
+  "continuous": {
+   "en": "he is speaking",
+   "nb": "han snakker nå"
+  },
+  "past": {
+   "en": "he spoke",
+   "nb": "han snakket"
+  },
+  "perfect": {
+   "en": "he has spoken",
+   "nb": "han har snakket"
+  },
+  "future": {
+   "en": "he will speak",
+   "nb": "han kommer til å snakke"
+  },
+  "participle": {
+   "en": "spoken",
+   "nb": "snakket"
+  }
+ },
+ {
+  "id": "a1:717",
+  "infinitive": {
+   "en": "spell",
+   "nb": "stave"
+  },
+  "present": {
+   "en": "I spell · he spells",
+   "nb": "jeg staver · han staver"
+  },
+  "continuous": {
+   "en": "he is spelling",
+   "nb": "han staver nå"
+  },
+  "past": {
+   "en": "he spelt / spelled",
+   "nb": "han stavet"
+  },
+  "perfect": {
+   "en": "he has spelt / spelled",
+   "nb": "han har stavet"
+  },
+  "future": {
+   "en": "he will spell",
+   "nb": "han kommer til å stave"
+  },
+  "participle": {
+   "en": "spelt / spelled",
+   "nb": "stavet"
+  }
+ },
+ {
+  "id": "a2:1511",
+  "infinitive": {
+   "en": "spend",
+   "nb": "tilbringe • bruke"
+  },
+  "present": {
+   "en": "I spend · he spends",
+   "nb": "jeg tilbringer · han tilbringer"
+  },
+  "continuous": {
+   "en": "he is spending",
+   "nb": "han tilbringer nå"
+  },
+  "past": {
+   "en": "he spent",
+   "nb": "han tilbrakte"
+  },
+  "perfect": {
+   "en": "he has spent",
+   "nb": "han har tilbrakt"
+  },
+  "future": {
+   "en": "he will spend",
+   "nb": "han kommer til å tilbringe"
+  },
+  "participle": {
+   "en": "spent",
+   "nb": "tilbrakt"
+  }
+ },
+ {
+  "id": "b1:2684",
+  "infinitive": {
+   "en": "spin",
+   "nb": "spinne • snurre"
+  },
+  "present": {
+   "en": "I spin · he spins",
+   "nb": "jeg spinner · han spinner"
+  },
+  "continuous": {
+   "en": "he is spinning",
+   "nb": "han spinner nå"
+  },
+  "past": {
+   "en": "he spun",
+   "nb": "han spant"
+  },
+  "perfect": {
+   "en": "he has spun",
+   "nb": "han har spunnet"
+  },
+  "future": {
+   "en": "he will spin",
+   "nb": "han kommer til å spinne"
+  },
+  "participle": {
+   "en": "spun",
+   "nb": "spunnet"
+  }
+ },
+ {
+  "id": "b1:2707",
+  "infinitive": {
+   "en": "spit",
+   "nb": "spytte"
+  },
+  "present": {
+   "en": "I spit · he spits",
+   "nb": "jeg spytter · han spytter"
+  },
+  "continuous": {
+   "en": "he is spitting",
+   "nb": "han spytter nå"
+  },
+  "past": {
+   "en": "he spat",
+   "nb": "han spyttet"
+  },
+  "perfect": {
+   "en": "he has spat",
+   "nb": "han har spyttet"
+  },
+  "future": {
+   "en": "he will spit",
+   "nb": "han kommer til å spytte"
+  },
+  "participle": {
+   "en": "spat",
+   "nb": "spyttet"
+  }
+ },
+ {
+  "id": "b1:2662",
+  "infinitive": {
+   "en": "split",
+   "nb": "kløyve • splitte"
+  },
+  "present": {
+   "en": "I split · he splits",
+   "nb": "jeg kløyver · han kløyver"
+  },
+  "continuous": {
+   "en": "he is splitting",
+   "nb": "han kløyver nå"
+  },
+  "past": {
+   "en": "he split",
+   "nb": "han kløyvde"
+  },
+  "perfect": {
+   "en": "he has split",
+   "nb": "han har kløyvd"
+  },
+  "future": {
+   "en": "he will split",
+   "nb": "han kommer til å kløyve"
+  },
+  "participle": {
+   "en": "split",
+   "nb": "kløyvd"
+  }
+ },
+ {
+  "id": "b1:3055",
+  "infinitive": {
+   "en": "spoil",
+   "nb": "ødelegge • skjemme"
+  },
+  "present": {
+   "en": "I spoil · he spoils",
+   "nb": "jeg ødelegger · han ødelegger"
+  },
+  "continuous": {
+   "en": "he is spoiling",
+   "nb": "han ødelegger nå"
+  },
+  "past": {
+   "en": "he spoilt / spoiled",
+   "nb": "han ødela"
+  },
+  "perfect": {
+   "en": "he has spoilt / spoiled",
+   "nb": "han har ødelagt"
+  },
+  "future": {
+   "en": "he will spoil",
+   "nb": "han kommer til å ødelegge"
+  },
+  "participle": {
+   "en": "spoilt / spoiled",
+   "nb": "ødelagt"
+  }
+ },
+ {
+  "id": "b1:3050",
+  "infinitive": {
+   "en": "spread",
+   "nb": "spre • bre ut"
+  },
+  "present": {
+   "en": "I spread · he spreads",
+   "nb": "jeg sprer · han sprer"
+  },
+  "continuous": {
+   "en": "he is spreading",
+   "nb": "han sprer nå"
+  },
+  "past": {
+   "en": "he spread",
+   "nb": "han spredte"
+  },
+  "perfect": {
+   "en": "he has spread",
+   "nb": "han har spredt"
+  },
+  "future": {
+   "en": "he will spread",
+   "nb": "han kommer til å spre"
+  },
+  "participle": {
+   "en": "spread",
+   "nb": "spredt"
+  }
+ },
+ {
+  "id": "a1:576",
+  "infinitive": {
+   "en": "stand",
+   "nb": "stå"
+  },
+  "present": {
+   "en": "I stand · he stands",
+   "nb": "jeg står · han står"
+  },
+  "continuous": {
+   "en": "he is standing",
+   "nb": "han står nå"
+  },
+  "past": {
+   "en": "he stood",
+   "nb": "han sto"
+  },
+  "perfect": {
+   "en": "he has stood",
+   "nb": "han har stått"
+  },
+  "future": {
+   "en": "he will stand",
+   "nb": "han kommer til å stå"
+  },
+  "participle": {
+   "en": "stood",
+   "nb": "stått"
+  }
+ },
+ {
+  "id": "a2:1375",
+  "infinitive": {
+   "en": "steal",
+   "nb": "stjele"
+  },
+  "present": {
+   "en": "I steal · he steals",
+   "nb": "jeg stjeler · han stjeler"
+  },
+  "continuous": {
+   "en": "he is stealing",
+   "nb": "han stjeler nå"
+  },
+  "past": {
+   "en": "he stole",
+   "nb": "han stjal"
+  },
+  "perfect": {
+   "en": "he has stolen",
+   "nb": "han har stjålet"
+  },
+  "future": {
+   "en": "he will steal",
+   "nb": "han kommer til å stjele"
+  },
+  "participle": {
+   "en": "stolen",
+   "nb": "stjålet"
+  }
+ },
+ {
+  "id": "b1:2731",
+  "infinitive": {
+   "en": "stick",
+   "nb": "stikke • klistre"
+  },
+  "present": {
+   "en": "I stick · he sticks",
+   "nb": "jeg stikker · han stikker"
+  },
+  "continuous": {
+   "en": "he is sticking",
+   "nb": "han stikker nå"
+  },
+  "past": {
+   "en": "he stuck",
+   "nb": "han stakk"
+  },
+  "perfect": {
+   "en": "he has stuck",
+   "nb": "han har stukket"
+  },
+  "future": {
+   "en": "he will stick",
+   "nb": "han kommer til å stikke"
+  },
+  "participle": {
+   "en": "stuck",
+   "nb": "stukket"
+  }
+ },
+ {
+  "id": "a2:1387",
+  "infinitive": {
+   "en": "stink",
+   "nb": "stinke • lukte vondt"
+  },
+  "present": {
+   "en": "it stinks",
+   "nb": "det stinker"
+  },
+  "continuous": {
+   "en": "",
+   "nb": ""
+  },
+  "past": {
+   "en": "it stank",
+   "nb": "det stinket"
+  },
+  "perfect": {
+   "en": "it has stunk",
+   "nb": "det har stinket"
+  },
+  "future": {
+   "en": "it will stink",
+   "nb": "det kommer til å stinke"
+  },
+  "participle": {
+   "en": "stunk",
+   "nb": "stinket"
+  }
+ },
+ {
+  "id": "b1:2791",
+  "infinitive": {
+   "en": "strike",
+   "nb": "streike • slå"
+  },
+  "present": {
+   "en": "I strike · he strikes",
+   "nb": "jeg streiker · han streiker"
+  },
+  "continuous": {
+   "en": "he is striking",
+   "nb": "han streiker nå"
+  },
+  "past": {
+   "en": "he struck",
+   "nb": "han streiket"
+  },
+  "perfect": {
+   "en": "he has struck",
+   "nb": "han har streiket"
+  },
+  "future": {
+   "en": "he will strike",
+   "nb": "han kommer til å streike"
+  },
+  "participle": {
+   "en": "struck",
+   "nb": "streiket"
+  }
+ },
+ {
+  "id": "b1:919",
+  "infinitive": {
+   "en": "swear",
+   "nb": "banne • sverge"
+  },
+  "present": {
+   "en": "I swear · he swears",
+   "nb": "jeg banner · han banner"
+  },
+  "continuous": {
+   "en": "he is swearing",
+   "nb": "han banner nå"
+  },
+  "past": {
+   "en": "he swore",
+   "nb": "han bannet"
+  },
+  "perfect": {
+   "en": "he has sworn",
+   "nb": "han har bannet"
+  },
+  "future": {
+   "en": "he will swear",
+   "nb": "han kommer til å banne"
+  },
+  "participle": {
+   "en": "sworn",
+   "nb": "bannet"
+  }
+ },
+ {
+  "id": "a2:466",
+  "infinitive": {
+   "en": "sweep",
+   "nb": "feie"
+  },
+  "present": {
+   "en": "I sweep · he sweeps",
+   "nb": "jeg feier · han feier"
+  },
+  "continuous": {
+   "en": "he is sweeping",
+   "nb": "han feier nå"
+  },
+  "past": {
+   "en": "he swept",
+   "nb": "han feide"
+  },
+  "perfect": {
+   "en": "he has swept",
+   "nb": "han har feid"
+  },
+  "future": {
+   "en": "he will sweep",
+   "nb": "han kommer til å feie"
+  },
+  "participle": {
+   "en": "swept",
+   "nb": "feid"
+  }
+ },
+ {
+  "id": "b1:2553",
+  "infinitive": {
+   "en": "swell",
+   "nb": "hovne opp • svulme"
+  },
+  "present": {
+   "en": "it swells",
+   "nb": "det hovner opp"
+  },
+  "continuous": {
+   "en": "it is swelling",
+   "nb": "det hovner opp nå"
+  },
+  "past": {
+   "en": "it swelled",
+   "nb": "det hovnet opp"
+  },
+  "perfect": {
+   "en": "it has swollen / swelled",
+   "nb": "det har hovnet opp"
+  },
+  "future": {
+   "en": "it will swell",
+   "nb": "det kommer til å hovne opp"
+  },
+  "participle": {
+   "en": "swollen / swelled",
+   "nb": "hovnet opp"
+  }
+ },
+ {
+  "id": "a1:531",
+  "infinitive": {
+   "en": "swim",
+   "nb": "svømme"
+  },
+  "present": {
+   "en": "I swim · he swims",
+   "nb": "jeg svømmer · han svømmer"
+  },
+  "continuous": {
+   "en": "he is swimming",
+   "nb": "han svømmer nå"
+  },
+  "past": {
+   "en": "he swam",
+   "nb": "han svømte"
+  },
+  "perfect": {
+   "en": "he has swum",
+   "nb": "han har svømt"
+  },
+  "future": {
+   "en": "he will swim",
+   "nb": "han kommer til å svømme"
+  },
+  "participle": {
+   "en": "swum",
+   "nb": "svømt"
+  }
+ },
+ {
+  "id": "a2:1211",
+  "infinitive": {
+   "en": "swing",
+   "nb": "huske • gynge"
+  },
+  "present": {
+   "en": "I swing · he swings",
+   "nb": "jeg husker · han husker"
+  },
+  "continuous": {
+   "en": "he is swinging",
+   "nb": "han husker nå"
+  },
+  "past": {
+   "en": "he swung",
+   "nb": "han husket"
+  },
+  "perfect": {
+   "en": "he has swung",
+   "nb": "han har husket"
+  },
+  "future": {
+   "en": "he will swing",
+   "nb": "han kommer til å huske"
+  },
+  "participle": {
+   "en": "swung",
+   "nb": "husket"
+  }
+ },
+ {
+  "id": "a1:435",
+  "infinitive": {
+   "en": "take",
+   "nb": "ta"
+  },
+  "present": {
+   "en": "I take · he takes",
+   "nb": "jeg tar · han tar"
+  },
+  "continuous": {
+   "en": "he is taking",
+   "nb": "han tar nå"
+  },
+  "past": {
+   "en": "he took",
+   "nb": "han tok"
+  },
+  "perfect": {
+   "en": "he has taken",
+   "nb": "han har tatt"
+  },
+  "future": {
+   "en": "he will take",
+   "nb": "han kommer til å ta"
+  },
+  "participle": {
+   "en": "taken",
+   "nb": "tatt"
+  }
+ },
+ {
+  "id": "a2:874",
+  "infinitive": {
+   "en": "teach",
+   "nb": "undervise • lære bort"
+  },
+  "present": {
+   "en": "I teach · he teaches",
+   "nb": "jeg underviser · han underviser"
+  },
+  "continuous": {
+   "en": "he is teaching",
+   "nb": "han underviser nå"
+  },
+  "past": {
+   "en": "he taught",
+   "nb": "han underviste"
+  },
+  "perfect": {
+   "en": "he has taught",
+   "nb": "han har undervist"
+  },
+  "future": {
+   "en": "he will teach",
+   "nb": "han kommer til å undervise"
+  },
+  "participle": {
+   "en": "taught",
+   "nb": "undervist"
+  }
+ },
+ {
+  "id": "b1:2275",
+  "infinitive": {
+   "en": "tear",
+   "nb": "rive • revne"
+  },
+  "present": {
+   "en": "I tear · he tears",
+   "nb": "jeg river · han river"
+  },
+  "continuous": {
+   "en": "he is tearing",
+   "nb": "han river nå"
+  },
+  "past": {
+   "en": "he tore",
+   "nb": "han rev"
+  },
+  "perfect": {
+   "en": "he has torn",
+   "nb": "han har revet"
+  },
+  "future": {
+   "en": "he will tear",
+   "nb": "han kommer til å rive"
+  },
+  "participle": {
+   "en": "torn",
+   "nb": "revet"
+  }
+ },
+ {
+  "id": "a2:433",
+  "infinitive": {
+   "en": "tell",
+   "nb": "fortelle"
+  },
+  "present": {
+   "en": "I tell · he tells",
+   "nb": "jeg forteller · han forteller"
+  },
+  "continuous": {
+   "en": "he is telling",
+   "nb": "han forteller nå"
+  },
+  "past": {
+   "en": "he told",
+   "nb": "han fortalte"
+  },
+  "perfect": {
+   "en": "he has told",
+   "nb": "han har fortalt"
+  },
+  "future": {
+   "en": "he will tell",
+   "nb": "han kommer til å fortelle"
+  },
+  "participle": {
+   "en": "told",
+   "nb": "fortalt"
+  }
+ },
+ {
+  "id": "a1:133",
+  "infinitive": {
+   "en": "think",
+   "nb": "tenke"
+  },
+  "present": {
+   "en": "I think · he thinks",
+   "nb": "jeg tenker · han tenker"
+  },
+  "continuous": {
+   "en": "he is thinking",
+   "nb": "han tenker nå"
+  },
+  "past": {
+   "en": "he thought",
+   "nb": "han tenkte"
+  },
+  "perfect": {
+   "en": "he has thought",
+   "nb": "han har tenkt"
+  },
+  "future": {
+   "en": "he will think",
+   "nb": "han kommer til å tenke"
+  },
+  "participle": {
+   "en": "thought",
+   "nb": "tenkt"
+  }
+ },
+ {
+  "id": "a2:1578",
+  "infinitive": {
+   "en": "throw",
+   "nb": "kaste"
+  },
+  "present": {
+   "en": "I throw · he throws",
+   "nb": "jeg kaster · han kaster"
+  },
+  "continuous": {
+   "en": "he is throwing",
+   "nb": "han kaster nå"
+  },
+  "past": {
+   "en": "he threw",
+   "nb": "han kastet"
+  },
+  "perfect": {
+   "en": "he has thrown",
+   "nb": "han har kastet"
+  },
+  "future": {
+   "en": "he will throw",
+   "nb": "han kommer til å kaste"
+  },
+  "participle": {
+   "en": "thrown",
+   "nb": "kastet"
+  }
+ },
+ {
+  "id": "c1:520",
+  "infinitive": {
+   "en": "undertake",
+   "nb": "påta seg • forplikte seg"
+  },
+  "present": {
+   "en": "I undertake · he undertakes",
+   "nb": "jeg påtar meg · han påtar seg"
+  },
+  "continuous": {
+   "en": "he is undertaking",
+   "nb": "han påtar seg nå"
+  },
+  "past": {
+   "en": "he undertook",
+   "nb": "han påtok seg"
+  },
+  "perfect": {
+   "en": "he has undertaken",
+   "nb": "han har påtatt seg"
+  },
+  "future": {
+   "en": "he will undertake",
+   "nb": "han kommer til å påta seg"
+  },
+  "participle": {
+   "en": "undertaken",
+   "nb": "påtatt seg"
+  }
+ },
+ {
+  "id": "a1:621",
+  "infinitive": {
+   "en": "understand",
+   "nb": "forstå"
+  },
+  "present": {
+   "en": "I understand · he understands",
+   "nb": "jeg forstår · han forstår"
+  },
+  "continuous": {
+   "en": "",
+   "nb": ""
+  },
+  "past": {
+   "en": "he understood",
+   "nb": "han forsto"
+  },
+  "perfect": {
+   "en": "he has understood",
+   "nb": "han har forstått"
+  },
+  "future": {
+   "en": "he will understand",
+   "nb": "han kommer til å forstå"
+  },
+  "participle": {
+   "en": "understood",
+   "nb": "forstått"
+  }
+ },
+ {
+  "id": "a2:1563",
+  "infinitive": {
+   "en": "wake",
+   "nb": "vekke • våkne"
+  },
+  "present": {
+   "en": "I wake · he wakes",
+   "nb": "jeg vekker · han vekker"
+  },
+  "continuous": {
+   "en": "he is waking",
+   "nb": "han vekker nå"
+  },
+  "past": {
+   "en": "he woke",
+   "nb": "han vekket"
+  },
+  "perfect": {
+   "en": "he has woken",
+   "nb": "han har vekket"
+  },
+  "future": {
+   "en": "he will wake",
+   "nb": "han kommer til å vekke"
+  },
+  "participle": {
+   "en": "woken",
+   "nb": "vekket"
+  }
+ },
+ {
+  "id": "b1:3377",
+  "infinitive": {
+   "en": "wear",
+   "nb": "ha på seg"
+  },
+  "present": {
+   "en": "I wear · he wears",
+   "nb": "jeg har på meg · han har på seg"
+  },
+  "continuous": {
+   "en": "he is wearing",
+   "nb": "han har på seg nå"
+  },
+  "past": {
+   "en": "he wore",
+   "nb": "han hadde på seg"
+  },
+  "perfect": {
+   "en": "he has worn",
+   "nb": "han har hatt på seg"
+  },
+  "future": {
+   "en": "he will wear",
+   "nb": "han kommer til å ha på seg"
+  },
+  "participle": {
+   "en": "worn",
+   "nb": "hatt på seg"
+  }
+ },
+ {
+  "id": "b2:2035",
+  "infinitive": {
+   "en": "weave",
+   "nb": "veve"
+  },
+  "present": {
+   "en": "I weave · he weaves",
+   "nb": "jeg vever · han vever"
+  },
+  "continuous": {
+   "en": "he is weaving",
+   "nb": "han vever nå"
+  },
+  "past": {
+   "en": "he wove",
+   "nb": "han vevde"
+  },
+  "perfect": {
+   "en": "he has woven",
+   "nb": "han har vevd"
+  },
+  "future": {
+   "en": "he will weave",
+   "nb": "han kommer til å veve"
+  },
+  "participle": {
+   "en": "woven",
+   "nb": "vevd"
+  }
+ },
+ {
+  "id": "a2:591",
+  "infinitive": {
+   "en": "win",
+   "nb": "vinne"
+  },
+  "present": {
+   "en": "I win · he wins",
+   "nb": "jeg vinner · han vinner"
+  },
+  "continuous": {
+   "en": "he is winning",
+   "nb": "han vinner nå"
+  },
+  "past": {
+   "en": "he won",
+   "nb": "han vant"
+  },
+  "perfect": {
+   "en": "he has won",
+   "nb": "han har vunnet"
+  },
+  "future": {
+   "en": "he will win",
+   "nb": "han kommer til å vinne"
+  },
+  "participle": {
+   "en": "won",
+   "nb": "vunnet"
+  }
+ },
+ {
+  "id": "b1:2466",
+  "infinitive": {
+   "en": "wind",
+   "nb": "vikle • sno"
+  },
+  "present": {
+   "en": "I wind · he winds",
+   "nb": "jeg vikler · han vikler"
+  },
+  "continuous": {
+   "en": "he is winding",
+   "nb": "han vikler nå"
+  },
+  "past": {
+   "en": "he wound",
+   "nb": "han viklet"
+  },
+  "perfect": {
+   "en": "he has wound",
+   "nb": "han har viklet"
+  },
+  "future": {
+   "en": "he will wind",
+   "nb": "han kommer til å vikle"
+  },
+  "participle": {
+   "en": "wound",
+   "nb": "viklet"
+  }
+ },
+ {
+  "id": "b1:3361",
+  "infinitive": {
+   "en": "withdraw",
+   "nb": "ta ut"
+  },
+  "present": {
+   "en": "I withdraw · he withdraws",
+   "nb": "jeg tar ut · han tar ut"
+  },
+  "continuous": {
+   "en": "he is withdrawing",
+   "nb": "han tar ut nå"
+  },
+  "past": {
+   "en": "he withdrew",
+   "nb": "han tok ut"
+  },
+  "perfect": {
+   "en": "he has withdrawn",
+   "nb": "han har tatt ut"
+  },
+  "future": {
+   "en": "he will withdraw",
+   "nb": "han kommer til å ta ut"
+  },
+  "participle": {
+   "en": "withdrawn",
+   "nb": "tatt ut"
+  }
+ },
+ {
+  "id": "c1:525",
+  "infinitive": {
+   "en": "withhold",
+   "nb": "holde tilbake • fortie"
+  },
+  "present": {
+   "en": "I withhold · he withholds",
+   "nb": "jeg holder tilbake · han holder tilbake"
+  },
+  "continuous": {
+   "en": "he is withholding",
+   "nb": "han holder tilbake nå"
+  },
+  "past": {
+   "en": "he withheld",
+   "nb": "han holdt tilbake"
+  },
+  "perfect": {
+   "en": "he has withheld",
+   "nb": "han har holdt tilbake"
+  },
+  "future": {
+   "en": "he will withhold",
+   "nb": "han kommer til å holde tilbake"
+  },
+  "participle": {
+   "en": "withheld",
+   "nb": "holdt tilbake"
+  }
+ },
+ {
+  "id": "b2:2711",
+  "infinitive": {
+   "en": "withstand",
+   "nb": "motstå • tåle"
+  },
+  "present": {
+   "en": "I withstand · he withstands",
+   "nb": "jeg motstår · han motstår"
+  },
+  "continuous": {
+   "en": "he is withstanding",
+   "nb": "han motstår nå"
+  },
+  "past": {
+   "en": "he withstood",
+   "nb": "han motsto"
+  },
+  "perfect": {
+   "en": "he has withstood",
+   "nb": "han har motstått"
+  },
+  "future": {
+   "en": "he will withstand",
+   "nb": "han kommer til å motstå"
+  },
+  "participle": {
+   "en": "withstood",
+   "nb": "motstått"
+  }
+ },
+ {
+  "id": "a1:524",
+  "infinitive": {
+   "en": "write",
+   "nb": "skrive"
+  },
+  "present": {
+   "en": "I write · he writes",
+   "nb": "jeg skriver · han skriver"
+  },
+  "continuous": {
+   "en": "he is writing",
+   "nb": "han skriver nå"
+  },
+  "past": {
+   "en": "he wrote",
+   "nb": "han skrev"
+  },
+  "perfect": {
+   "en": "he has written",
+   "nb": "han har skrevet"
+  },
+  "future": {
+   "en": "he will write",
+   "nb": "han kommer til å skrive"
+  },
+  "participle": {
+   "en": "written",
+   "nb": "skrevet"
+  }
+ },
+ {
+  "id": "a1:36",
+  "infinitive": {
+   "en": "answer",
+   "nb": "svare"
+  },
+  "present": {
+   "en": "I answer · he answers",
+   "nb": "jeg svarer · han svarer"
+  },
+  "continuous": {
+   "en": "he is answering",
+   "nb": "han svarer nå"
+  },
+  "past": {
+   "en": "he answered",
+   "nb": "han svarte"
+  },
+  "perfect": {
+   "en": "he has answered",
+   "nb": "han har svart"
+  },
+  "future": {
+   "en": "he will answer",
+   "nb": "han kommer til å svare"
+  },
+  "participle": {
+   "en": "answered",
+   "nb": "svart"
+  }
+ },
+ {
+  "id": "a1:28",
+  "infinitive": {
+   "en": "arrive",
+   "nb": "komme fram • ankomme"
+  },
+  "present": {
+   "en": "I arrive · he arrives",
+   "nb": "jeg kommer fram · han kommer fram"
+  },
+  "continuous": {
+   "en": "he is arriving",
+   "nb": "han kommer fram nå"
+  },
+  "past": {
+   "en": "he arrived",
+   "nb": "han kom fram"
+  },
+  "perfect": {
+   "en": "he has arrived",
+   "nb": "han har kommet fram"
+  },
+  "future": {
+   "en": "he will arrive",
+   "nb": "han kommer til å komme fram"
+  },
+  "participle": {
+   "en": "arrived",
+   "nb": "kommet fram"
+  }
+ },
+ {
+  "id": "a1:197",
+  "infinitive": {
+   "en": "ask",
+   "nb": "spørre"
+  },
+  "present": {
+   "en": "I ask · he asks",
+   "nb": "jeg spør · han spør"
+  },
+  "continuous": {
+   "en": "he is asking",
+   "nb": "han spør nå"
+  },
+  "past": {
+   "en": "he asked",
+   "nb": "han spurte"
+  },
+  "perfect": {
+   "en": "he has asked",
+   "nb": "han har spurt"
+  },
+  "future": {
+   "en": "he will ask",
+   "nb": "han kommer til å spørre"
+  },
+  "participle": {
+   "en": "asked",
+   "nb": "spurt"
+  }
+ },
+ {
+  "id": "a1:242",
+  "infinitive": {
+   "en": "believe",
+   "nb": "tro"
+  },
+  "present": {
+   "en": "I believe · he believes",
+   "nb": "jeg tror · han tror"
+  },
+  "continuous": {
+   "en": "",
+   "nb": ""
+  },
+  "past": {
+   "en": "he believed",
+   "nb": "han trodde"
+  },
+  "perfect": {
+   "en": "he has believed",
+   "nb": "han har trodd"
+  },
+  "future": {
+   "en": "he will believe",
+   "nb": "han kommer til å tro"
+  },
+  "participle": {
+   "en": "believed",
+   "nb": "trodd"
+  }
+ },
+ {
+  "id": "a1:47",
+  "infinitive": {
+   "en": "breathe",
+   "nb": "puste"
+  },
+  "present": {
+   "en": "I breathe · he breathes",
+   "nb": "jeg puster · han puster"
+  },
+  "continuous": {
+   "en": "he is breathing",
+   "nb": "han puster nå"
+  },
+  "past": {
+   "en": "he breathed",
+   "nb": "han pustet"
+  },
+  "perfect": {
+   "en": "he has breathed",
+   "nb": "han har pustet"
+  },
+  "future": {
+   "en": "he will breathe",
+   "nb": "han kommer til å puste"
+  },
+  "participle": {
+   "en": "breathed",
+   "nb": "pustet"
+  }
+ },
+ {
+  "id": "a1:16",
+  "infinitive": {
+   "en": "call",
+   "nb": "ringe • kalle"
+  },
+  "present": {
+   "en": "I call · he calls",
+   "nb": "jeg ringer · han ringer"
+  },
+  "continuous": {
+   "en": "he is calling",
+   "nb": "han ringer nå"
+  },
+  "past": {
+   "en": "he called",
+   "nb": "han ringte"
+  },
+  "perfect": {
+   "en": "he has called",
+   "nb": "han har ringt"
+  },
+  "future": {
+   "en": "he will call",
+   "nb": "han kommer til å ringe"
+  },
+  "participle": {
+   "en": "called",
+   "nb": "ringt"
+  }
+ },
+ {
+  "id": "a2:11",
+  "infinitive": {
+   "en": "cancel",
+   "nb": "avlyse"
+  },
+  "present": {
+   "en": "I cancel · he cancels",
+   "nb": "jeg avlyser · han avlyser"
+  },
+  "continuous": {
+   "en": "he is cancelling",
+   "nb": "han avlyser nå"
+  },
+  "past": {
+   "en": "he cancelled",
+   "nb": "han avlyste"
+  },
+  "perfect": {
+   "en": "he has cancelled",
+   "nb": "han har avlyst"
+  },
+  "future": {
+   "en": "he will cancel",
+   "nb": "han kommer til å avlyse"
+  },
+  "participle": {
+   "en": "cancelled",
+   "nb": "avlyst"
+  }
+ },
+ {
+  "id": "a2:1456",
+  "infinitive": {
+   "en": "carry",
+   "nb": "bære"
+  },
+  "present": {
+   "en": "I carry · he carries",
+   "nb": "jeg bærer · han bærer"
+  },
+  "continuous": {
+   "en": "he is carrying",
+   "nb": "han bærer nå"
+  },
+  "past": {
+   "en": "he carried",
+   "nb": "han bar"
+  },
+  "perfect": {
+   "en": "he has carried",
+   "nb": "han har båret"
+  },
+  "future": {
+   "en": "he will carry",
+   "nb": "han kommer til å bære"
+  },
+  "participle": {
+   "en": "carried",
+   "nb": "båret"
+  }
+ },
+ {
+  "id": "a1:487",
+  "infinitive": {
+   "en": "clean",
+   "nb": "vaske • gjøre rent"
+  },
+  "present": {
+   "en": "I clean · he cleans",
+   "nb": "jeg vasker · han vasker"
+  },
+  "continuous": {
+   "en": "he is cleaning",
+   "nb": "han vasker nå"
+  },
+  "past": {
+   "en": "he cleaned",
+   "nb": "han vasket"
+  },
+  "perfect": {
+   "en": "he has cleaned",
+   "nb": "han har vasket"
+  },
+  "future": {
+   "en": "he will clean",
+   "nb": "han kommer til å vaske"
+  },
+  "participle": {
+   "en": "cleaned",
+   "nb": "vasket"
+  }
+ },
+ {
+  "id": "a2:1228",
+  "infinitive": {
+   "en": "close",
+   "nb": "lukke"
+  },
+  "present": {
+   "en": "I close · he closes",
+   "nb": "jeg lukker · han lukker"
+  },
+  "continuous": {
+   "en": "he is closing",
+   "nb": "han lukker nå"
+  },
+  "past": {
+   "en": "he closed",
+   "nb": "han lukket"
+  },
+  "perfect": {
+   "en": "he has closed",
+   "nb": "han har lukket"
+  },
+  "future": {
+   "en": "he will close",
+   "nb": "han kommer til å lukke"
+  },
+  "participle": {
+   "en": "closed",
+   "nb": "lukket"
+  }
+ },
+ {
+  "id": "a1:317",
+  "infinitive": {
+   "en": "cook",
+   "nb": "lage mat • koke"
+  },
+  "present": {
+   "en": "I cook · he cooks",
+   "nb": "jeg lager mat · han lager mat"
+  },
+  "continuous": {
+   "en": "he is cooking",
+   "nb": "han lager mat nå"
+  },
+  "past": {
+   "en": "he cooked",
+   "nb": "han laget mat"
+  },
+  "perfect": {
+   "en": "he has cooked",
+   "nb": "han har laget mat"
+  },
+  "future": {
+   "en": "he will cook",
+   "nb": "han kommer til å lage mat"
+  },
+  "participle": {
+   "en": "cooked",
+   "nb": "laget mat"
+  }
+ },
+ {
+  "id": "a1:650",
+  "infinitive": {
+   "en": "cry",
+   "nb": "gråte"
+  },
+  "present": {
+   "en": "I cry · he cries",
+   "nb": "jeg gråter · han gråter"
+  },
+  "continuous": {
+   "en": "he is crying",
+   "nb": "han gråter nå"
+  },
+  "past": {
+   "en": "he cried",
+   "nb": "han gråt"
+  },
+  "perfect": {
+   "en": "he has cried",
+   "nb": "han har grått"
+  },
+  "future": {
+   "en": "he will cry",
+   "nb": "han kommer til å gråte"
+  },
+  "participle": {
+   "en": "cried",
+   "nb": "grått"
+  }
+ },
+ {
+  "id": "a1:588",
+  "infinitive": {
+   "en": "dance",
+   "nb": "danse"
+  },
+  "present": {
+   "en": "I dance · he dances",
+   "nb": "jeg danser · han danser"
+  },
+  "continuous": {
+   "en": "he is dancing",
+   "nb": "han danser nå"
+  },
+  "past": {
+   "en": "he danced",
+   "nb": "han danset"
+  },
+  "perfect": {
+   "en": "he has danced",
+   "nb": "han har danset"
+  },
+  "future": {
+   "en": "he will dance",
+   "nb": "han kommer til å danse"
+  },
+  "participle": {
+   "en": "danced",
+   "nb": "danset"
+  }
+ },
+ {
+  "id": "a2:1380",
+  "infinitive": {
+   "en": "die",
+   "nb": "dø"
+  },
+  "present": {
+   "en": "I die · he dies",
+   "nb": "jeg dør · han dør"
+  },
+  "continuous": {
+   "en": "he is dying",
+   "nb": "han dør nå"
+  },
+  "past": {
+   "en": "he died",
+   "nb": "han døde"
+  },
+  "perfect": {
+   "en": "he has died",
+   "nb": "han har dødd"
+  },
+  "future": {
+   "en": "he will die",
+   "nb": "han kommer til å dø"
+  },
+  "participle": {
+   "en": "died",
+   "nb": "dødd"
+  }
+ },
+ {
+  "id": "a1:257",
+  "infinitive": {
+   "en": "greet",
+   "nb": "hilse"
+  },
+  "present": {
+   "en": "I greet · he greets",
+   "nb": "jeg hilser · han hilser"
+  },
+  "continuous": {
+   "en": "he is greeting",
+   "nb": "han hilser nå"
+  },
+  "past": {
+   "en": "he greeted",
+   "nb": "han hilste"
+  },
+  "perfect": {
+   "en": "he has greeted",
+   "nb": "han har hilst"
+  },
+  "future": {
+   "en": "he will greet",
+   "nb": "han kommer til å hilse"
+  },
+  "participle": {
+   "en": "greeted",
+   "nb": "hilst"
+  }
+ },
+ {
+  "id": "a1:277",
+  "infinitive": {
+   "en": "help",
+   "nb": "hjelpe"
+  },
+  "present": {
+   "en": "I help · he helps",
+   "nb": "jeg hjelper · han hjelper"
+  },
+  "continuous": {
+   "en": "he is helping",
+   "nb": "han hjelper nå"
+  },
+  "past": {
+   "en": "he helped",
+   "nb": "han hjalp"
+  },
+  "perfect": {
+   "en": "he has helped",
+   "nb": "han har hjulpet"
+  },
+  "future": {
+   "en": "he will help",
+   "nb": "han kommer til å hjelpe"
+  },
+  "participle": {
+   "en": "helped",
+   "nb": "hjulpet"
+  }
+ },
+ {
+  "id": "a1:321",
+  "infinitive": {
+   "en": "kiss",
+   "nb": "kysse"
+  },
+  "present": {
+   "en": "I kiss · he kisses",
+   "nb": "jeg kysser · han kysser"
+  },
+  "continuous": {
+   "en": "he is kissing",
+   "nb": "han kysser nå"
+  },
+  "past": {
+   "en": "he kissed",
+   "nb": "han kysset"
+  },
+  "perfect": {
+   "en": "he has kissed",
+   "nb": "han har kysset"
+  },
+  "future": {
+   "en": "he will kiss",
+   "nb": "han kommer til å kysse"
+  },
+  "participle": {
+   "en": "kissed",
+   "nb": "kysset"
+  }
+ },
+ {
+  "id": "a1:323",
+  "infinitive": {
+   "en": "laugh",
+   "nb": "le"
+  },
+  "present": {
+   "en": "I laugh · he laughs",
+   "nb": "jeg ler · han ler"
+  },
+  "continuous": {
+   "en": "he is laughing",
+   "nb": "han ler nå"
+  },
+  "past": {
+   "en": "he laughed",
+   "nb": "han lo"
+  },
+  "perfect": {
+   "en": "he has laughed",
+   "nb": "han har ledd"
+  },
+  "future": {
+   "en": "he will laugh",
+   "nb": "han kommer til å le"
+  },
+  "participle": {
+   "en": "laughed",
+   "nb": "ledd"
+  }
+ },
+ {
+  "id": "a1:225",
+  "infinitive": {
+   "en": "like",
+   "nb": "like"
+  },
+  "present": {
+   "en": "I like · he likes",
+   "nb": "jeg liker · han liker"
+  },
+  "continuous": {
+   "en": "",
+   "nb": ""
+  },
+  "past": {
+   "en": "he liked",
+   "nb": "han likte"
+  },
+  "perfect": {
+   "en": "he has liked",
+   "nb": "han har likt"
+  },
+  "future": {
+   "en": "he will like",
+   "nb": "han kommer til å like"
+  },
+  "participle": {
+   "en": "liked",
+   "nb": "likt"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "listen",
+   "nb": "lytte • høre på"
+  },
+  "present": {
+   "en": "I listen · he listens",
+   "nb": "jeg lytter · han lytter"
+  },
+  "continuous": {
+   "en": "he is listening",
+   "nb": "han lytter nå"
+  },
+  "past": {
+   "en": "he listened",
+   "nb": "han lyttet"
+  },
+  "perfect": {
+   "en": "he has listened",
+   "nb": "han har lyttet"
+  },
+  "future": {
+   "en": "he will listen",
+   "nb": "han kommer til å lytte"
+  },
+  "participle": {
+   "en": "listened",
+   "nb": "lyttet"
+  }
+ },
+ {
+  "id": "a1:360",
+  "infinitive": {
+   "en": "live",
+   "nb": "leve • bo"
+  },
+  "present": {
+   "en": "I live · he lives",
+   "nb": "jeg lever · han lever"
+  },
+  "continuous": {
+   "en": "he is living",
+   "nb": "han lever nå"
+  },
+  "past": {
+   "en": "he lived",
+   "nb": "han levde"
+  },
+  "perfect": {
+   "en": "he has lived",
+   "nb": "han har levd"
+  },
+  "future": {
+   "en": "he will live",
+   "nb": "han kommer til å leve"
+  },
+  "participle": {
+   "en": "lived",
+   "nb": "levd"
+  }
+ },
+ {
+  "id": "a1:510",
+  "infinitive": {
+   "en": "look",
+   "nb": "se • kikke"
+  },
+  "present": {
+   "en": "I look · he looks",
+   "nb": "jeg ser · han ser"
+  },
+  "continuous": {
+   "en": "he is looking",
+   "nb": "han ser nå"
+  },
+  "past": {
+   "en": "he looked",
+   "nb": "han så"
+  },
+  "perfect": {
+   "en": "he has looked",
+   "nb": "han har sett"
+  },
+  "future": {
+   "en": "he will look",
+   "nb": "han kommer til å se"
+  },
+  "participle": {
+   "en": "looked",
+   "nb": "sett"
+  }
+ },
+ {
+  "id": "a1:375",
+  "infinitive": {
+   "en": "love",
+   "nb": "elske"
+  },
+  "present": {
+   "en": "I love · he loves",
+   "nb": "jeg elsker · han elsker"
+  },
+  "continuous": {
+   "en": "",
+   "nb": ""
+  },
+  "past": {
+   "en": "he loved",
+   "nb": "han elsket"
+  },
+  "perfect": {
+   "en": "he has loved",
+   "nb": "han har elsket"
+  },
+  "future": {
+   "en": "he will love",
+   "nb": "han kommer til å elske"
+  },
+  "participle": {
+   "en": "loved",
+   "nb": "elsket"
+  }
+ },
+ {
+  "id": "a1:106",
+  "infinitive": {
+   "en": "need",
+   "nb": "trenge • behøve"
+  },
+  "present": {
+   "en": "I need · he needs",
+   "nb": "jeg trenger · han trenger"
+  },
+  "continuous": {
+   "en": "",
+   "nb": ""
+  },
+  "past": {
+   "en": "he needed",
+   "nb": "han trengte"
+  },
+  "perfect": {
+   "en": "he has needed",
+   "nb": "han har trengt"
+  },
+  "future": {
+   "en": "he will need",
+   "nb": "han kommer til å trenge"
+  },
+  "participle": {
+   "en": "needed",
+   "nb": "trengt"
+  }
+ },
+ {
+  "id": "a1:460",
+  "infinitive": {
+   "en": "open",
+   "nb": "åpne"
+  },
+  "present": {
+   "en": "I open · he opens",
+   "nb": "jeg åpner · han åpner"
+  },
+  "continuous": {
+   "en": "he is opening",
+   "nb": "han åpner nå"
+  },
+  "past": {
+   "en": "he opened",
+   "nb": "han åpnet"
+  },
+  "perfect": {
+   "en": "he has opened",
+   "nb": "han har åpnet"
+  },
+  "future": {
+   "en": "he will open",
+   "nb": "han kommer til å åpne"
+  },
+  "participle": {
+   "en": "opened",
+   "nb": "åpnet"
+  }
+ },
+ {
+  "id": "a1:391",
+  "infinitive": {
+   "en": "paint",
+   "nb": "male"
+  },
+  "present": {
+   "en": "I paint · he paints",
+   "nb": "jeg maler · han maler"
+  },
+  "continuous": {
+   "en": "he is painting",
+   "nb": "han maler nå"
+  },
+  "past": {
+   "en": "he painted",
+   "nb": "han malte"
+  },
+  "perfect": {
+   "en": "he has painted",
+   "nb": "han har malt"
+  },
+  "future": {
+   "en": "he will paint",
+   "nb": "han kommer til å male"
+  },
+  "participle": {
+   "en": "painted",
+   "nb": "malt"
+  }
+ },
+ {
+  "id": "a2:1700",
+  "infinitive": {
+   "en": "plan",
+   "nb": "planlegge"
+  },
+  "present": {
+   "en": "I plan · he plans",
+   "nb": "jeg planlegger · han planlegger"
+  },
+  "continuous": {
+   "en": "he is planning",
+   "nb": "han planlegger nå"
+  },
+  "past": {
+   "en": "he planned",
+   "nb": "han planla"
+  },
+  "perfect": {
+   "en": "he has planned",
+   "nb": "han har planlagt"
+  },
+  "future": {
+   "en": "he will plan",
+   "nb": "han kommer til å planlegge"
+  },
+  "participle": {
+   "en": "planned",
+   "nb": "planlagt"
+  }
+ },
+ {
+  "id": "a1:572",
+  "infinitive": {
+   "en": "play",
+   "nb": "spille • leke"
+  },
+  "present": {
+   "en": "I play · he plays",
+   "nb": "jeg spiller · han spiller"
+  },
+  "continuous": {
+   "en": "he is playing",
+   "nb": "han spiller nå"
+  },
+  "past": {
+   "en": "he played",
+   "nb": "han spilte"
+  },
+  "perfect": {
+   "en": "he has played",
+   "nb": "han har spilt"
+  },
+  "future": {
+   "en": "he will play",
+   "nb": "han kommer til å spille"
+  },
+  "participle": {
+   "en": "played",
+   "nb": "spilt"
+  }
+ },
+ {
+  "id": "a2:1481",
+  "infinitive": {
+   "en": "practise",
+   "nb": "øve"
+  },
+  "present": {
+   "en": "I practise · he practises",
+   "nb": "jeg øver · han øver"
+  },
+  "continuous": {
+   "en": "he is practising",
+   "nb": "han øver nå"
+  },
+  "past": {
+   "en": "he practised",
+   "nb": "han øvde"
+  },
+  "perfect": {
+   "en": "he has practised",
+   "nb": "han har øvd"
+  },
+  "future": {
+   "en": "he will practise",
+   "nb": "han kommer til å øve"
+  },
+  "participle": {
+   "en": "practised",
+   "nb": "øvd"
+  }
+ },
+ {
+  "id": "a1:495",
+  "infinitive": {
+   "en": "rain",
+   "nb": "regne"
+  },
+  "present": {
+   "en": "it rains",
+   "nb": "det regner"
+  },
+  "continuous": {
+   "en": "it is raining",
+   "nb": "det regner nå"
+  },
+  "past": {
+   "en": "it rained",
+   "nb": "det regnet"
+  },
+  "perfect": {
+   "en": "it has rained",
+   "nb": "det har regnet"
+  },
+  "future": {
+   "en": "it will rain",
+   "nb": "det kommer til å regne"
+  },
+  "participle": {
+   "en": "rained",
+   "nb": "regnet"
+  }
+ },
+ {
+  "id": "a1:322",
+  "infinitive": {
+   "en": "smile",
+   "nb": "smile"
+  },
+  "present": {
+   "en": "I smile · he smiles",
+   "nb": "jeg smiler · han smiler"
+  },
+  "continuous": {
+   "en": "he is smiling",
+   "nb": "han smiler nå"
+  },
+  "past": {
+   "en": "he smiled",
+   "nb": "han smilte"
+  },
+  "perfect": {
+   "en": "he has smiled",
+   "nb": "han har smilt"
+  },
+  "future": {
+   "en": "he will smile",
+   "nb": "han kommer til å smile"
+  },
+  "participle": {
+   "en": "smiled",
+   "nb": "smilt"
+  }
+ },
+ {
+  "id": "a1:490",
+  "infinitive": {
+   "en": "smoke",
+   "nb": "røyke"
+  },
+  "present": {
+   "en": "I smoke · he smokes",
+   "nb": "jeg røyker · han røyker"
+  },
+  "continuous": {
+   "en": "he is smoking",
+   "nb": "han røyker nå"
+  },
+  "past": {
+   "en": "he smoked",
+   "nb": "han røykte"
+  },
+  "perfect": {
+   "en": "he has smoked",
+   "nb": "han har røykt"
+  },
+  "future": {
+   "en": "he will smoke",
+   "nb": "han kommer til å røyke"
+  },
+  "participle": {
+   "en": "smoked",
+   "nb": "røykt"
+  }
+ },
+ {
+  "id": "a1:518",
+  "infinitive": {
+   "en": "snow",
+   "nb": "snø"
+  },
+  "present": {
+   "en": "it snows",
+   "nb": "det snør"
+  },
+  "continuous": {
+   "en": "it is snowing",
+   "nb": "det snør nå"
+  },
+  "past": {
+   "en": "it snowed",
+   "nb": "det snødde"
+  },
+  "perfect": {
+   "en": "it has snowed",
+   "nb": "det har snødd"
+  },
+  "future": {
+   "en": "it will snow",
+   "nb": "det kommer til å snø"
+  },
+  "participle": {
+   "en": "snowed",
+   "nb": "snødd"
+  }
+ },
+ {
+  "id": "a1:14",
+  "infinitive": {
+   "en": "start",
+   "nb": "begynne • starte"
+  },
+  "present": {
+   "en": "I start · he starts",
+   "nb": "jeg begynner · han begynner"
+  },
+  "continuous": {
+   "en": "he is starting",
+   "nb": "han begynner nå"
+  },
+  "past": {
+   "en": "he started",
+   "nb": "han begynte"
+  },
+  "perfect": {
+   "en": "he has started",
+   "nb": "han har begynt"
+  },
+  "future": {
+   "en": "he will start",
+   "nb": "han kommer til å begynne"
+  },
+  "participle": {
+   "en": "started",
+   "nb": "begynt"
+  }
+ },
+ {
+  "id": "a1:101",
+  "infinitive": {
+   "en": "stay",
+   "nb": "bli • bli værende"
+  },
+  "present": {
+   "en": "I stay · he stays",
+   "nb": "jeg blir · han blir"
+  },
+  "continuous": {
+   "en": "he is staying",
+   "nb": "han blir nå"
+  },
+  "past": {
+   "en": "he stayed",
+   "nb": "han ble"
+  },
+  "perfect": {
+   "en": "he has stayed",
+   "nb": "han har blitt"
+  },
+  "future": {
+   "en": "he will stay",
+   "nb": "han kommer til å bli"
+  },
+  "participle": {
+   "en": "stayed",
+   "nb": "blitt"
+  }
+ },
+ {
+  "id": "a1:31",
+  "infinitive": {
+   "en": "stop",
+   "nb": "stoppe • stanse"
+  },
+  "present": {
+   "en": "I stop · he stops",
+   "nb": "jeg stopper · han stopper"
+  },
+  "continuous": {
+   "en": "he is stopping",
+   "nb": "han stopper nå"
+  },
+  "past": {
+   "en": "he stopped",
+   "nb": "han stoppet"
+  },
+  "perfect": {
+   "en": "he has stopped",
+   "nb": "han har stoppet"
+  },
+  "future": {
+   "en": "he will stop",
+   "nb": "han kommer til å stoppe"
+  },
+  "participle": {
+   "en": "stopped",
+   "nb": "stoppet"
+  }
+ },
+ {
+  "id": "a2:1405",
+  "infinitive": {
+   "en": "study",
+   "nb": "studere"
+  },
+  "present": {
+   "en": "I study · he studies",
+   "nb": "jeg studerer · han studerer"
+  },
+  "continuous": {
+   "en": "he is studying",
+   "nb": "han studerer nå"
+  },
+  "past": {
+   "en": "he studied",
+   "nb": "han studerte"
+  },
+  "perfect": {
+   "en": "he has studied",
+   "nb": "han har studert"
+  },
+  "future": {
+   "en": "he will study",
+   "nb": "han kommer til å studere"
+  },
+  "participle": {
+   "en": "studied",
+   "nb": "studert"
+  }
+ },
+ {
+  "id": "a1:492",
+  "infinitive": {
+   "en": "talk",
+   "nb": "snakke • prate"
+  },
+  "present": {
+   "en": "I talk · he talks",
+   "nb": "jeg snakker · han snakker"
+  },
+  "continuous": {
+   "en": "he is talking",
+   "nb": "han snakker nå"
+  },
+  "past": {
+   "en": "he talked",
+   "nb": "han snakket"
+  },
+  "perfect": {
+   "en": "he has talked",
+   "nb": "han har snakket"
+  },
+  "future": {
+   "en": "he will talk",
+   "nb": "han kommer til å snakke"
+  },
+  "participle": {
+   "en": "talked",
+   "nb": "snakket"
+  }
+ },
+ {
+  "id": "a1:515",
+  "infinitive": {
+   "en": "taste",
+   "nb": "smake"
+  },
+  "present": {
+   "en": "I taste · he tastes",
+   "nb": "jeg smaker · han smaker"
+  },
+  "continuous": {
+   "en": "he is tasting",
+   "nb": "han smaker nå"
+  },
+  "past": {
+   "en": "he tasted",
+   "nb": "han smakte"
+  },
+  "perfect": {
+   "en": "he has tasted",
+   "nb": "han har smakt"
+  },
+  "future": {
+   "en": "he will taste",
+   "nb": "han kommer til å smake"
+  },
+  "participle": {
+   "en": "tasted",
+   "nb": "smakt"
+  }
+ },
+ {
+  "id": "a1:127",
+  "infinitive": {
+   "en": "thank",
+   "nb": "takke"
+  },
+  "present": {
+   "en": "I thank · he thanks",
+   "nb": "jeg takker · han takker"
+  },
+  "continuous": {
+   "en": "he is thanking",
+   "nb": "han takker nå"
+  },
+  "past": {
+   "en": "he thanked",
+   "nb": "han takket"
+  },
+  "perfect": {
+   "en": "he has thanked",
+   "nb": "han har takket"
+  },
+  "future": {
+   "en": "he will thank",
+   "nb": "han kommer til å takke"
+  },
+  "participle": {
+   "en": "thanked",
+   "nb": "takket"
+  }
+ },
+ {
+  "id": "a2:1148",
+  "infinitive": {
+   "en": "travel",
+   "nb": "reise"
+  },
+  "present": {
+   "en": "I travel · he travels",
+   "nb": "jeg reiser · han reiser"
+  },
+  "continuous": {
+   "en": "he is travelling",
+   "nb": "han reiser nå"
+  },
+  "past": {
+   "en": "he travelled",
+   "nb": "han reiste"
+  },
+  "perfect": {
+   "en": "he has travelled",
+   "nb": "han har reist"
+  },
+  "future": {
+   "en": "he will travel",
+   "nb": "han kommer til å reise"
+  },
+  "participle": {
+   "en": "travelled",
+   "nb": "reist"
+  }
+ },
+ {
+  "id": "a1:622",
+  "infinitive": {
+   "en": "try",
+   "nb": "prøve • forsøke"
+  },
+  "present": {
+   "en": "I try · he tries",
+   "nb": "jeg prøver · han prøver"
+  },
+  "continuous": {
+   "en": "he is trying",
+   "nb": "han prøver nå"
+  },
+  "past": {
+   "en": "he tried",
+   "nb": "han prøvde"
+  },
+  "perfect": {
+   "en": "he has tried",
+   "nb": "han har prøvd"
+  },
+  "future": {
+   "en": "he will try",
+   "nb": "han kommer til å prøve"
+  },
+  "participle": {
+   "en": "tried",
+   "nb": "prøvd"
+  }
+ },
+ {
+  "id": "a1:83",
+  "infinitive": {
+   "en": "use",
+   "nb": "bruke"
+  },
+  "present": {
+   "en": "I use · he uses",
+   "nb": "jeg bruker · han bruker"
+  },
+  "continuous": {
+   "en": "he is using",
+   "nb": "han bruker nå"
+  },
+  "past": {
+   "en": "he used",
+   "nb": "han brukte"
+  },
+  "perfect": {
+   "en": "he has used",
+   "nb": "han har brukt"
+  },
+  "future": {
+   "en": "he will use",
+   "nb": "han kommer til å bruke"
+  },
+  "participle": {
+   "en": "used",
+   "nb": "brukt"
+  }
+ },
+ {
+  "id": "a1:89",
+  "infinitive": {
+   "en": "visit",
+   "nb": "besøke"
+  },
+  "present": {
+   "en": "I visit · he visits",
+   "nb": "jeg besøker · han besøker"
+  },
+  "continuous": {
+   "en": "he is visiting",
+   "nb": "han besøker nå"
+  },
+  "past": {
+   "en": "he visited",
+   "nb": "han besøkte"
+  },
+  "perfect": {
+   "en": "he has visited",
+   "nb": "han har besøkt"
+  },
+  "future": {
+   "en": "he will visit",
+   "nb": "han kommer til å besøke"
+  },
+  "participle": {
+   "en": "visited",
+   "nb": "besøkt"
+  }
+ },
+ {
+  "id": "a1:642",
+  "infinitive": {
+   "en": "wait",
+   "nb": "vente"
+  },
+  "present": {
+   "en": "I wait · he waits",
+   "nb": "jeg venter · han venter"
+  },
+  "continuous": {
+   "en": "he is waiting",
+   "nb": "han venter nå"
+  },
+  "past": {
+   "en": "he waited",
+   "nb": "han ventet"
+  },
+  "perfect": {
+   "en": "he has waited",
+   "nb": "han har ventet"
+  },
+  "future": {
+   "en": "he will wait",
+   "nb": "han kommer til å vente"
+  },
+  "participle": {
+   "en": "waited",
+   "nb": "ventet"
+  }
+ },
+ {
+  "id": "a1:413",
+  "infinitive": {
+   "en": "want",
+   "nb": "ville • ønske"
+  },
+  "present": {
+   "en": "I want · he wants",
+   "nb": "jeg vil · han vil"
+  },
+  "continuous": {
+   "en": "",
+   "nb": ""
+  },
+  "past": {
+   "en": "he wanted",
+   "nb": "han ville"
+  },
+  "perfect": {
+   "en": "he has wanted",
+   "nb": "han har villet"
+  },
+  "future": {
+   "en": "he will want",
+   "nb": "han kommer til å ville"
+  },
+  "participle": {
+   "en": "wanted",
+   "nb": "villet"
+  }
+ },
+ {
+  "id": "a1:645",
+  "infinitive": {
+   "en": "wash",
+   "nb": "vaske"
+  },
+  "present": {
+   "en": "I wash · he washes",
+   "nb": "jeg vasker · han vasker"
+  },
+  "continuous": {
+   "en": "he is washing",
+   "nb": "han vasker nå"
+  },
+  "past": {
+   "en": "he washed",
+   "nb": "han vasket"
+  },
+  "perfect": {
+   "en": "he has washed",
+   "nb": "han har vasket"
+  },
+  "future": {
+   "en": "he will wash",
+   "nb": "han kommer til å vaske"
+  },
+  "participle": {
+   "en": "washed",
+   "nb": "vasket"
+  }
+ },
+ {
+  "id": "a1:43",
+  "infinitive": {
+   "en": "work",
+   "nb": "arbeide • jobbe"
+  },
+  "present": {
+   "en": "I work · he works",
+   "nb": "jeg arbeider · han arbeider"
+  },
+  "continuous": {
+   "en": "he is working",
+   "nb": "han arbeider nå"
+  },
+  "past": {
+   "en": "he worked",
+   "nb": "han arbeidet"
+  },
+  "perfect": {
+   "en": "he has worked",
+   "nb": "han har arbeidet"
+  },
+  "future": {
+   "en": "he will work",
+   "nb": "han kommer til å arbeide"
+  },
+  "participle": {
+   "en": "worked",
+   "nb": "arbeidet"
+  }
+ }
+]
