@@ -333,7 +333,7 @@ c1:330	Gefrierpunkt	freezing point	a	freezing points	c	n
 c1:331	Gehaltskürzung	salary cut	a	salary cuts	c	n			
 c1:332	Beichtgeheimnis	seal of confession			u	n			
 c1:333	Gehirnschlag	stroke	a	strokes	c	n	DUP		b2:1582
-c1:334	Geisterstunde	witching hour	a	witching hours	c	n			
+c1:334	Geisterstunde	the witching hour			np	n			
 c1:335	geistesabwesend	absent-minded				adj			
 c1:336	geisteskrank	mentally ill				adj			
 c1:337	geistesschwach	intellectually disabled				adj			neitrāls vārds; senie apzīmējumi (feeble-minded) ir aizskaroši
@@ -400,7 +400,7 @@ c1:397	Innenarchitekt	interior designer	an	interior designers	c	n
 c1:398	Innenminister	interior minister	an	interior ministers	c	n			Lielbritānijā: Home Secretary
 c1:399	Intensivstation	intensive care unit	an	intensive care units	c	n			saīsināti ICU
 c1:400	interpretieren	interpret				v	DUP		a2:112
-c1:401	Justiz	judiciary	a	judiciaries	c	n			parasti the judiciary
+c1:401	Justiz	the judiciary			np	n			parasti the judiciary
 c1:402	Kabinettsitzung	cabinet meeting	a	cabinet meetings	c	n			
 c1:403	Kapitalverbrechen	serious crime	a	serious crimes	c	n		PAIR	capital crime = noziegums, par ko draud nāvessods
 c1:404	Kaution	security deposit • bail			u	n	R1		par dzīvokli = deposit; tiesā = bail (bez dsk.)

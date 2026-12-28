@@ -1,0 +1,5985 @@
+[
+ {
+  "id": "a1:542",
+  "infinitive": {
+   "en": "be",
+   "de": "sein"
+  },
+  "present": {
+   "en": "I am · he is",
+   "de": "ich bin · er ist"
+  },
+  "continuous": {
+   "en": "he is being",
+   "de": "er ist gerade"
+  },
+  "past": {
+   "en": "he was",
+   "de": "er war"
+  },
+  "perfect": {
+   "en": "he has been",
+   "de": "er ist gewesen"
+  },
+  "future": {
+   "en": "he will be",
+   "de": "er wird sein"
+  },
+  "participle": {
+   "en": "been",
+   "de": "gewesen"
+  }
+ },
+ {
+  "id": "a1:261",
+  "infinitive": {
+   "en": "have",
+   "de": "haben"
+  },
+  "present": {
+   "en": "I have · he has",
+   "de": "ich habe · er hat"
+  },
+  "continuous": {
+   "en": "he is having",
+   "de": "er hat gerade"
+  },
+  "past": {
+   "en": "he had",
+   "de": "er hatte"
+  },
+  "perfect": {
+   "en": "he has had",
+   "de": "er hat gehabt"
+  },
+  "future": {
+   "en": "he will have",
+   "de": "er wird haben"
+  },
+  "participle": {
+   "en": "had",
+   "de": "gehabt"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "do",
+   "de": "machen • tun"
+  },
+  "present": {
+   "en": "I do · he does",
+   "de": "ich mache · er macht"
+  },
+  "continuous": {
+   "en": "he is doing",
+   "de": "er macht gerade"
+  },
+  "past": {
+   "en": "he did",
+   "de": "er machte"
+  },
+  "perfect": {
+   "en": "he has done",
+   "de": "er hat gemacht"
+  },
+  "future": {
+   "en": "he will do",
+   "de": "er wird machen"
+  },
+  "participle": {
+   "en": "done",
+   "de": "gemacht"
+  }
+ },
+ {
+  "id": "a1:319",
+  "infinitive": {
+   "en": "can",
+   "de": "können"
+  },
+  "present": {
+   "en": "I can · he can",
+   "de": "ich kann · er kann"
+  },
+  "continuous": {
+   "en": "",
+   "de": ""
+  },
+  "past": {
+   "en": "he could",
+   "de": "er konnte"
+  },
+  "perfect": {
+   "en": "he has been able to",
+   "de": "er hat gekonnt"
+  },
+  "future": {
+   "en": "he will be able to",
+   "de": "er wird können"
+  },
+  "participle": {
+   "en": "",
+   "de": ""
+  }
+ },
+ {
+  "id": "a1:423",
+  "infinitive": {
+   "en": "must",
+   "de": "müssen"
+  },
+  "present": {
+   "en": "I must · he must",
+   "de": "ich muss · er muss"
+  },
+  "continuous": {
+   "en": "",
+   "de": ""
+  },
+  "past": {
+   "en": "he had to",
+   "de": "er musste"
+  },
+  "perfect": {
+   "en": "he has had to",
+   "de": "er hat gemusst"
+  },
+  "future": {
+   "en": "he will have to",
+   "de": "er wird müssen"
+  },
+  "participle": {
+   "en": "",
+   "de": ""
+  }
+ },
+ {
+  "id": "a1:564",
+  "infinitive": {
+   "en": "should",
+   "de": "sollen"
+  },
+  "present": {
+   "en": "I should · he should",
+   "de": "ich sollte · er sollte"
+  },
+  "continuous": {
+   "en": "",
+   "de": ""
+  },
+  "past": {
+   "en": "he should have (+ participle)",
+   "de": "er hätte … sollen (+ Infinitiv)"
+  },
+  "perfect": {
+   "en": "",
+   "de": ""
+  },
+  "future": {
+   "en": "",
+   "de": ""
+  },
+  "participle": {
+   "en": "",
+   "de": ""
+  }
+ },
+ {
+  "id": "a2:125",
+  "infinitive": {
+   "en": "arise",
+   "de": "entstehen • aufkommen"
+  },
+  "present": {
+   "en": "it arises",
+   "de": "es entsteht"
+  },
+  "continuous": {
+   "en": "it is arising",
+   "de": "es entsteht gerade"
+  },
+  "past": {
+   "en": "it arose",
+   "de": "es entstand"
+  },
+  "perfect": {
+   "en": "it has arisen",
+   "de": "es ist entstanden"
+  },
+  "future": {
+   "en": "it will arise",
+   "de": "es wird entstehen"
+  },
+  "participle": {
+   "en": "arisen",
+   "de": "entstanden"
+  }
+ },
+ {
+  "id": "b2:717",
+  "infinitive": {
+   "en": "bear",
+   "de": "ertragen • tragen"
+  },
+  "present": {
+   "en": "I bear · he bears",
+   "de": "ich ertrage · er erträgt"
+  },
+  "continuous": {
+   "en": "he is bearing",
+   "de": "er erträgt gerade"
+  },
+  "past": {
+   "en": "he bore",
+   "de": "er ertrug"
+  },
+  "perfect": {
+   "en": "he has borne",
+   "de": "er hat ertragen"
+  },
+  "future": {
+   "en": "he will bear",
+   "de": "er wird ertragen"
+  },
+  "participle": {
+   "en": "borne",
+   "de": "ertragen"
+  }
+ },
+ {
+  "id": "b1:2178",
+  "infinitive": {
+   "en": "beat",
+   "de": "schlagen • prügeln"
+  },
+  "present": {
+   "en": "I beat · he beats",
+   "de": "ich schlage · er schlägt"
+  },
+  "continuous": {
+   "en": "he is beating",
+   "de": "er schlägt gerade"
+  },
+  "past": {
+   "en": "he beat",
+   "de": "er schlug"
+  },
+  "perfect": {
+   "en": "he has beaten",
+   "de": "er hat geschlagen"
+  },
+  "future": {
+   "en": "he will beat",
+   "de": "er wird schlagen"
+  },
+  "participle": {
+   "en": "beaten",
+   "de": "geschlagen"
+  }
+ },
+ {
+  "id": "a1:657",
+  "infinitive": {
+   "en": "become",
+   "de": "werden"
+  },
+  "present": {
+   "en": "I become · he becomes",
+   "de": "ich werde · er wird"
+  },
+  "continuous": {
+   "en": "he is becoming",
+   "de": "er wird gerade"
+  },
+  "past": {
+   "en": "he became",
+   "de": "er wurde"
+  },
+  "perfect": {
+   "en": "he has become",
+   "de": "er ist geworden"
+  },
+  "future": {
+   "en": "he will become",
+   "de": "er wird werden"
+  },
+  "participle": {
+   "en": "become",
+   "de": "geworden"
+  }
+ },
+ {
+  "id": "a1:77",
+  "infinitive": {
+   "en": "begin",
+   "de": "beginnen • anfangen"
+  },
+  "present": {
+   "en": "I begin · he begins",
+   "de": "ich beginne · er beginnt"
+  },
+  "continuous": {
+   "en": "he is beginning",
+   "de": "er beginnt gerade"
+  },
+  "past": {
+   "en": "he began",
+   "de": "er begann"
+  },
+  "perfect": {
+   "en": "he has begun",
+   "de": "er hat begonnen"
+  },
+  "future": {
+   "en": "he will begin",
+   "de": "er wird beginnen"
+  },
+  "participle": {
+   "en": "begun",
+   "de": "begonnen"
+  }
+ },
+ {
+  "id": "b1:440",
+  "infinitive": {
+   "en": "bend",
+   "de": "biegen • beugen"
+  },
+  "present": {
+   "en": "I bend · he bends",
+   "de": "ich biege · er biegt"
+  },
+  "continuous": {
+   "en": "he is bending",
+   "de": "er biegt gerade"
+  },
+  "past": {
+   "en": "he bent",
+   "de": "er bog"
+  },
+  "perfect": {
+   "en": "he has bent",
+   "de": "er hat gebogen"
+  },
+  "future": {
+   "en": "he will bend",
+   "de": "er wird biegen"
+  },
+  "participle": {
+   "en": "bent",
+   "de": "gebogen"
+  }
+ },
+ {
+  "id": "b1:3246",
+  "infinitive": {
+   "en": "bet",
+   "de": "wetten"
+  },
+  "present": {
+   "en": "I bet · he bets",
+   "de": "ich wette · er wettet"
+  },
+  "continuous": {
+   "en": "he is betting",
+   "de": "er wettet gerade"
+  },
+  "past": {
+   "en": "he bet",
+   "de": "er wettete"
+  },
+  "perfect": {
+   "en": "he has bet",
+   "de": "er hat gewettet"
+  },
+  "future": {
+   "en": "he will bet",
+   "de": "er wird wetten"
+  },
+  "participle": {
+   "en": "bet",
+   "de": "gewettet"
+  }
+ },
+ {
+  "id": "b2:2381",
+  "infinitive": {
+   "en": "bind",
+   "de": "binden • fesseln"
+  },
+  "present": {
+   "en": "I bind · he binds",
+   "de": "ich binde · er bindet"
+  },
+  "continuous": {
+   "en": "he is binding",
+   "de": "er bindet gerade"
+  },
+  "past": {
+   "en": "he bound",
+   "de": "er band"
+  },
+  "perfect": {
+   "en": "he has bound",
+   "de": "er hat gebunden"
+  },
+  "future": {
+   "en": "he will bind",
+   "de": "er wird binden"
+  },
+  "participle": {
+   "en": "bound",
+   "de": "gebunden"
+  }
+ },
+ {
+  "id": "a2:223",
+  "infinitive": {
+   "en": "bite",
+   "de": "beißen"
+  },
+  "present": {
+   "en": "I bite · he bites",
+   "de": "ich beiße · er beißt"
+  },
+  "continuous": {
+   "en": "he is biting",
+   "de": "er beißt gerade"
+  },
+  "past": {
+   "en": "he bit",
+   "de": "er biss"
+  },
+  "perfect": {
+   "en": "he has bitten",
+   "de": "er hat gebissen"
+  },
+  "future": {
+   "en": "he will bite",
+   "de": "er wird beißen"
+  },
+  "participle": {
+   "en": "bitten",
+   "de": "gebissen"
+  }
+ },
+ {
+  "id": "a2:271",
+  "infinitive": {
+   "en": "bleed",
+   "de": "bluten"
+  },
+  "present": {
+   "en": "I bleed · he bleeds",
+   "de": "ich blute · er blutet"
+  },
+  "continuous": {
+   "en": "he is bleeding",
+   "de": "er blutet gerade"
+  },
+  "past": {
+   "en": "he bled",
+   "de": "er blutete"
+  },
+  "perfect": {
+   "en": "he has bled",
+   "de": "er hat geblutet"
+  },
+  "future": {
+   "en": "he will bleed",
+   "de": "er wird bluten"
+  },
+  "participle": {
+   "en": "bled",
+   "de": "geblutet"
+  }
+ },
+ {
+  "id": "a2:259",
+  "infinitive": {
+   "en": "blow",
+   "de": "blasen • wehen"
+  },
+  "present": {
+   "en": "I blow · he blows",
+   "de": "ich blase · er bläst"
+  },
+  "continuous": {
+   "en": "he is blowing",
+   "de": "er bläst gerade"
+  },
+  "past": {
+   "en": "he blew",
+   "de": "er blies"
+  },
+  "perfect": {
+   "en": "he has blown",
+   "de": "er hat geblasen"
+  },
+  "future": {
+   "en": "he will blow",
+   "de": "er wird blasen"
+  },
+  "participle": {
+   "en": "blown",
+   "de": "geblasen"
+  }
+ },
+ {
+  "id": "a2:763",
+  "infinitive": {
+   "en": "break",
+   "de": "zerbrechen • kaputtgehen"
+  },
+  "present": {
+   "en": "I break · he breaks",
+   "de": "ich zerbreche · er zerbricht"
+  },
+  "continuous": {
+   "en": "he is breaking",
+   "de": "er zerbricht gerade"
+  },
+  "past": {
+   "en": "he broke",
+   "de": "er zerbrach"
+  },
+  "perfect": {
+   "en": "he has broken",
+   "de": "er hat zerbrochen"
+  },
+  "future": {
+   "en": "he will break",
+   "de": "er wird zerbrechen"
+  },
+  "participle": {
+   "en": "broken",
+   "de": "zerbrochen"
+  }
+ },
+ {
+  "id": "b2:1921",
+  "infinitive": {
+   "en": "breed",
+   "de": "züchten • sich vermehren"
+  },
+  "present": {
+   "en": "I breed · he breeds",
+   "de": "ich züchte · er züchtet"
+  },
+  "continuous": {
+   "en": "he is breeding",
+   "de": "er züchtet gerade"
+  },
+  "past": {
+   "en": "he bred",
+   "de": "er züchtete"
+  },
+  "perfect": {
+   "en": "he has bred",
+   "de": "er hat gezüchtet"
+  },
+  "future": {
+   "en": "he will breed",
+   "de": "er wird züchten"
+  },
+  "participle": {
+   "en": "bred",
+   "de": "gezüchtet"
+  }
+ },
+ {
+  "id": "a1:111",
+  "infinitive": {
+   "en": "bring",
+   "de": "bringen"
+  },
+  "present": {
+   "en": "I bring · he brings",
+   "de": "ich bringe · er bringt"
+  },
+  "continuous": {
+   "en": "he is bringing",
+   "de": "er bringt gerade"
+  },
+  "past": {
+   "en": "he brought",
+   "de": "er brachte"
+  },
+  "perfect": {
+   "en": "he has brought",
+   "de": "er hat gebracht"
+  },
+  "future": {
+   "en": "he will bring",
+   "de": "er wird bringen"
+  },
+  "participle": {
+   "en": "brought",
+   "de": "gebracht"
+  }
+ },
+ {
+  "id": "a2:206",
+  "infinitive": {
+   "en": "build",
+   "de": "bauen"
+  },
+  "present": {
+   "en": "I build · he builds",
+   "de": "ich baue · er baut"
+  },
+  "continuous": {
+   "en": "he is building",
+   "de": "er baut gerade"
+  },
+  "past": {
+   "en": "he built",
+   "de": "er baute"
+  },
+  "perfect": {
+   "en": "he has built",
+   "de": "er hat gebaut"
+  },
+  "future": {
+   "en": "he will build",
+   "de": "er wird bauen"
+  },
+  "participle": {
+   "en": "built",
+   "de": "gebaut"
+  }
+ },
+ {
+  "id": "a2:289",
+  "infinitive": {
+   "en": "burn",
+   "de": "brennen • verbrennen"
+  },
+  "present": {
+   "en": "I burn · he burns",
+   "de": "ich brenne · er brennt"
+  },
+  "continuous": {
+   "en": "he is burning",
+   "de": "er brennt gerade"
+  },
+  "past": {
+   "en": "he burnt / burned",
+   "de": "er brannte"
+  },
+  "perfect": {
+   "en": "he has burnt / burned",
+   "de": "er hat gebrannt"
+  },
+  "future": {
+   "en": "he will burn",
+   "de": "er wird brennen"
+  },
+  "participle": {
+   "en": "burnt / burned",
+   "de": "gebrannt"
+  }
+ },
+ {
+  "id": "b1:2122",
+  "infinitive": {
+   "en": "burst",
+   "de": "platzen"
+  },
+  "present": {
+   "en": "it bursts",
+   "de": "es platzt"
+  },
+  "continuous": {
+   "en": "it is bursting",
+   "de": "es platzt gerade"
+  },
+  "past": {
+   "en": "it burst",
+   "de": "es platzte"
+  },
+  "perfect": {
+   "en": "it has burst",
+   "de": "es ist geplatzt"
+  },
+  "future": {
+   "en": "it will burst",
+   "de": "es wird platzen"
+  },
+  "participle": {
+   "en": "burst",
+   "de": "geplatzt"
+  }
+ },
+ {
+  "id": "a1:307",
+  "infinitive": {
+   "en": "buy",
+   "de": "kaufen"
+  },
+  "present": {
+   "en": "I buy · he buys",
+   "de": "ich kaufe · er kauft"
+  },
+  "continuous": {
+   "en": "he is buying",
+   "de": "er kauft gerade"
+  },
+  "past": {
+   "en": "he bought",
+   "de": "er kaufte"
+  },
+  "perfect": {
+   "en": "he has bought",
+   "de": "er hat gekauft"
+  },
+  "future": {
+   "en": "he will buy",
+   "de": "er wird kaufen"
+  },
+  "participle": {
+   "en": "bought",
+   "de": "gekauft"
+  }
+ },
+ {
+  "id": "a2:460",
+  "infinitive": {
+   "en": "catch",
+   "de": "fangen"
+  },
+  "present": {
+   "en": "I catch · he catches",
+   "de": "ich fange · er fängt"
+  },
+  "continuous": {
+   "en": "he is catching",
+   "de": "er fängt gerade"
+  },
+  "past": {
+   "en": "he caught",
+   "de": "er fing"
+  },
+  "perfect": {
+   "en": "he has caught",
+   "de": "er hat gefangen"
+  },
+  "future": {
+   "en": "he will catch",
+   "de": "er wird fangen"
+  },
+  "participle": {
+   "en": "caught",
+   "de": "gefangen"
+  }
+ },
+ {
+  "id": "a2:1549",
+  "infinitive": {
+   "en": "choose",
+   "de": "wählen • aussuchen"
+  },
+  "present": {
+   "en": "I choose · he chooses",
+   "de": "ich wähle · er wählt"
+  },
+  "continuous": {
+   "en": "he is choosing",
+   "de": "er wählt gerade"
+  },
+  "past": {
+   "en": "he chose",
+   "de": "er wählte"
+  },
+  "perfect": {
+   "en": "he has chosen",
+   "de": "er hat gewählt"
+  },
+  "future": {
+   "en": "he will choose",
+   "de": "er wird wählen"
+  },
+  "participle": {
+   "en": "chosen",
+   "de": "gewählt"
+  }
+ },
+ {
+  "id": "b2:2697",
+  "infinitive": {
+   "en": "cling",
+   "de": "sich klammern • sich festhalten"
+  },
+  "present": {
+   "en": "I cling · he clings",
+   "de": "ich klammere mich · er klammert sich"
+  },
+  "continuous": {
+   "en": "he is clinging",
+   "de": "er klammert sich gerade"
+  },
+  "past": {
+   "en": "he clung",
+   "de": "er klammerte sich"
+  },
+  "perfect": {
+   "en": "he has clung",
+   "de": "er hat sich geklammert"
+  },
+  "future": {
+   "en": "he will cling",
+   "de": "er wird sich klammern"
+  },
+  "participle": {
+   "en": "clung",
+   "de": "geklammert"
+  }
+ },
+ {
+  "id": "a1:318",
+  "infinitive": {
+   "en": "come",
+   "de": "kommen"
+  },
+  "present": {
+   "en": "I come · he comes",
+   "de": "ich komme · er kommt"
+  },
+  "continuous": {
+   "en": "he is coming",
+   "de": "er kommt gerade"
+  },
+  "past": {
+   "en": "he came",
+   "de": "er kam"
+  },
+  "perfect": {
+   "en": "he has come",
+   "de": "er ist gekommen"
+  },
+  "future": {
+   "en": "he will come",
+   "de": "er wird kommen"
+  },
+  "participle": {
+   "en": "come",
+   "de": "gekommen"
+  }
+ },
+ {
+  "id": "a1:320",
+  "infinitive": {
+   "en": "cost",
+   "de": "kosten"
+  },
+  "present": {
+   "en": "it costs",
+   "de": "es kostet"
+  },
+  "continuous": {
+   "en": "",
+   "de": ""
+  },
+  "past": {
+   "en": "it cost",
+   "de": "es kostete"
+  },
+  "perfect": {
+   "en": "it has cost",
+   "de": "es hat gekostet"
+  },
+  "future": {
+   "en": "it will cost",
+   "de": "es wird kosten"
+  },
+  "participle": {
+   "en": "cost",
+   "de": "gekostet"
+  }
+ },
+ {
+  "id": "a2:1241",
+  "infinitive": {
+   "en": "cut",
+   "de": "schneiden"
+  },
+  "present": {
+   "en": "I cut · he cuts",
+   "de": "ich schneide · er schneidet"
+  },
+  "continuous": {
+   "en": "he is cutting",
+   "de": "er schneidet gerade"
+  },
+  "past": {
+   "en": "he cut",
+   "de": "er schnitt"
+  },
+  "perfect": {
+   "en": "he has cut",
+   "de": "er hat geschnitten"
+  },
+  "future": {
+   "en": "he will cut",
+   "de": "er wird schneiden"
+  },
+  "participle": {
+   "en": "cut",
+   "de": "geschnitten"
+  }
+ },
+ {
+  "id": "a2:600",
+  "infinitive": {
+   "en": "dig",
+   "de": "graben"
+  },
+  "present": {
+   "en": "I dig · he digs",
+   "de": "ich grabe · er gräbt"
+  },
+  "continuous": {
+   "en": "he is digging",
+   "de": "er gräbt gerade"
+  },
+  "past": {
+   "en": "he dug",
+   "de": "er grub"
+  },
+  "perfect": {
+   "en": "he has dug",
+   "de": "er hat gegraben"
+  },
+  "future": {
+   "en": "he will dig",
+   "de": "er wird graben"
+  },
+  "participle": {
+   "en": "dug",
+   "de": "gegraben"
+  }
+ },
+ {
+  "id": "b1:2857",
+  "infinitive": {
+   "en": "dive",
+   "de": "tauchen"
+  },
+  "present": {
+   "en": "I dive · he dives",
+   "de": "ich tauche · er taucht"
+  },
+  "continuous": {
+   "en": "he is diving",
+   "de": "er taucht gerade"
+  },
+  "past": {
+   "en": "he dived",
+   "de": "er tauchte"
+  },
+  "perfect": {
+   "en": "he has dived",
+   "de": "er ist getaucht"
+  },
+  "future": {
+   "en": "he will dive",
+   "de": "er wird tauchen"
+  },
+  "participle": {
+   "en": "dived",
+   "de": "getaucht"
+  }
+ },
+ {
+  "id": "a2:1595",
+  "infinitive": {
+   "en": "draw",
+   "de": "zeichnen"
+  },
+  "present": {
+   "en": "I draw · he draws",
+   "de": "ich zeichne · er zeichnet"
+  },
+  "continuous": {
+   "en": "he is drawing",
+   "de": "er zeichnet gerade"
+  },
+  "past": {
+   "en": "he drew",
+   "de": "er zeichnete"
+  },
+  "perfect": {
+   "en": "he has drawn",
+   "de": "er hat gezeichnet"
+  },
+  "future": {
+   "en": "he will draw",
+   "de": "er wird zeichnen"
+  },
+  "participle": {
+   "en": "drawn",
+   "de": "gezeichnet"
+  }
+ },
+ {
+  "id": "a2:1465",
+  "infinitive": {
+   "en": "dream",
+   "de": "träumen"
+  },
+  "present": {
+   "en": "I dream · he dreams",
+   "de": "ich träume · er träumt"
+  },
+  "continuous": {
+   "en": "he is dreaming",
+   "de": "er träumt gerade"
+  },
+  "past": {
+   "en": "he dreamt / dreamed",
+   "de": "er träumte"
+  },
+  "perfect": {
+   "en": "he has dreamt / dreamed",
+   "de": "er hat geträumt"
+  },
+  "future": {
+   "en": "he will dream",
+   "de": "er wird träumen"
+  },
+  "participle": {
+   "en": "dreamt / dreamed",
+   "de": "geträumt"
+  }
+ },
+ {
+  "id": "a1:604",
+  "infinitive": {
+   "en": "drink",
+   "de": "trinken"
+  },
+  "present": {
+   "en": "I drink · he drinks",
+   "de": "ich trinke · er trinkt"
+  },
+  "continuous": {
+   "en": "he is drinking",
+   "de": "er trinkt gerade"
+  },
+  "past": {
+   "en": "he drank",
+   "de": "er trank"
+  },
+  "perfect": {
+   "en": "he has drunk",
+   "de": "er hat getrunken"
+  },
+  "future": {
+   "en": "he will drink",
+   "de": "er wird trinken"
+  },
+  "participle": {
+   "en": "drunk",
+   "de": "getrunken"
+  }
+ },
+ {
+  "id": "a1:172",
+  "infinitive": {
+   "en": "drive",
+   "de": "fahren"
+  },
+  "present": {
+   "en": "I drive · he drives",
+   "de": "ich fahre · er fährt"
+  },
+  "continuous": {
+   "en": "he is driving",
+   "de": "er fährt gerade"
+  },
+  "past": {
+   "en": "he drove",
+   "de": "er fuhr"
+  },
+  "perfect": {
+   "en": "he has driven",
+   "de": "er ist gefahren"
+  },
+  "future": {
+   "en": "he will drive",
+   "de": "er wird fahren"
+  },
+  "participle": {
+   "en": "driven",
+   "de": "gefahren"
+  }
+ },
+ {
+  "id": "a1:690",
+  "infinitive": {
+   "en": "eat",
+   "de": "essen"
+  },
+  "present": {
+   "en": "I eat · he eats",
+   "de": "ich esse · er isst"
+  },
+  "continuous": {
+   "en": "he is eating",
+   "de": "er isst gerade"
+  },
+  "past": {
+   "en": "he ate",
+   "de": "er aß"
+  },
+  "perfect": {
+   "en": "he has eaten",
+   "de": "er hat gegessen"
+  },
+  "future": {
+   "en": "he will eat",
+   "de": "er wird essen"
+  },
+  "participle": {
+   "en": "eaten",
+   "de": "gegessen"
+  }
+ },
+ {
+  "id": "a2:456",
+  "infinitive": {
+   "en": "fall",
+   "de": "fallen"
+  },
+  "present": {
+   "en": "I fall · he falls",
+   "de": "ich falle · er fällt"
+  },
+  "continuous": {
+   "en": "he is falling",
+   "de": "er fällt gerade"
+  },
+  "past": {
+   "en": "he fell",
+   "de": "er fiel"
+  },
+  "perfect": {
+   "en": "he has fallen",
+   "de": "er ist gefallen"
+  },
+  "future": {
+   "en": "he will fall",
+   "de": "er wird fallen"
+  },
+  "participle": {
+   "en": "fallen",
+   "de": "gefallen"
+  }
+ },
+ {
+  "id": "a2:549",
+  "infinitive": {
+   "en": "feed",
+   "de": "füttern"
+  },
+  "present": {
+   "en": "I feed · he feeds",
+   "de": "ich füttere · er füttert"
+  },
+  "continuous": {
+   "en": "he is feeding",
+   "de": "er füttert gerade"
+  },
+  "past": {
+   "en": "he fed",
+   "de": "er fütterte"
+  },
+  "perfect": {
+   "en": "he has fed",
+   "de": "er hat gefüttert"
+  },
+  "future": {
+   "en": "he will feed",
+   "de": "er wird füttern"
+  },
+  "participle": {
+   "en": "fed",
+   "de": "gefüttert"
+  }
+ },
+ {
+  "id": "a2:538",
+  "infinitive": {
+   "en": "feel",
+   "de": "fühlen • spüren"
+  },
+  "present": {
+   "en": "I feel · he feels",
+   "de": "ich fühle · er fühlt"
+  },
+  "continuous": {
+   "en": "he is feeling",
+   "de": "er fühlt gerade"
+  },
+  "past": {
+   "en": "he felt",
+   "de": "er fühlte"
+  },
+  "perfect": {
+   "en": "he has felt",
+   "de": "er hat gefühlt"
+  },
+  "future": {
+   "en": "he will feel",
+   "de": "er wird fühlen"
+  },
+  "participle": {
+   "en": "felt",
+   "de": "gefühlt"
+  }
+ },
+ {
+  "id": "b1:1460",
+  "infinitive": {
+   "en": "fight",
+   "de": "kämpfen"
+  },
+  "present": {
+   "en": "I fight · he fights",
+   "de": "ich kämpfe · er kämpft"
+  },
+  "continuous": {
+   "en": "he is fighting",
+   "de": "er kämpft gerade"
+  },
+  "past": {
+   "en": "he fought",
+   "de": "er kämpfte"
+  },
+  "perfect": {
+   "en": "he has fought",
+   "de": "er hat gekämpft"
+  },
+  "future": {
+   "en": "he will fight",
+   "de": "er wird kämpfen"
+  },
+  "participle": {
+   "en": "fought",
+   "de": "gekämpft"
+  }
+ },
+ {
+  "id": "a1:187",
+  "infinitive": {
+   "en": "find",
+   "de": "finden"
+  },
+  "present": {
+   "en": "I find · he finds",
+   "de": "ich finde · er findet"
+  },
+  "continuous": {
+   "en": "he is finding",
+   "de": "er findet gerade"
+  },
+  "past": {
+   "en": "he found",
+   "de": "er fand"
+  },
+  "perfect": {
+   "en": "he has found",
+   "de": "er hat gefunden"
+  },
+  "future": {
+   "en": "he will find",
+   "de": "er wird finden"
+  },
+  "participle": {
+   "en": "found",
+   "de": "gefunden"
+  }
+ },
+ {
+  "id": "a1:471",
+  "infinitive": {
+   "en": "fit",
+   "de": "passen"
+  },
+  "present": {
+   "en": "it fits",
+   "de": "es passt"
+  },
+  "continuous": {
+   "en": "",
+   "de": ""
+  },
+  "past": {
+   "en": "it fitted",
+   "de": "es passte"
+  },
+  "perfect": {
+   "en": "it has fitted",
+   "de": "es hat gepasst"
+  },
+  "future": {
+   "en": "it will fit",
+   "de": "es wird passen"
+  },
+  "participle": {
+   "en": "fitted",
+   "de": "gepasst"
+  }
+ },
+ {
+  "id": "b1:910",
+  "infinitive": {
+   "en": "flee",
+   "de": "fliehen"
+  },
+  "present": {
+   "en": "I flee · he flees",
+   "de": "ich fliehe · er flieht"
+  },
+  "continuous": {
+   "en": "he is fleeing",
+   "de": "er flieht gerade"
+  },
+  "past": {
+   "en": "he fled",
+   "de": "er floh"
+  },
+  "perfect": {
+   "en": "he has fled",
+   "de": "er ist geflohen"
+  },
+  "future": {
+   "en": "he will flee",
+   "de": "er wird fliehen"
+  },
+  "participle": {
+   "en": "fled",
+   "de": "geflohen"
+  }
+ },
+ {
+  "id": "a1:192",
+  "infinitive": {
+   "en": "fly",
+   "de": "fliegen"
+  },
+  "present": {
+   "en": "I fly · he flies",
+   "de": "ich fliege · er fliegt"
+  },
+  "continuous": {
+   "en": "he is flying",
+   "de": "er fliegt gerade"
+  },
+  "past": {
+   "en": "he flew",
+   "de": "er flog"
+  },
+  "perfect": {
+   "en": "he has flown",
+   "de": "er ist geflogen"
+  },
+  "future": {
+   "en": "he will fly",
+   "de": "er wird fliegen"
+  },
+  "participle": {
+   "en": "flown",
+   "de": "geflogen"
+  }
+ },
+ {
+  "id": "a2:1508",
+  "infinitive": {
+   "en": "forbid",
+   "de": "verbieten"
+  },
+  "present": {
+   "en": "I forbid · he forbids",
+   "de": "ich verbiete · er verbietet"
+  },
+  "continuous": {
+   "en": "he is forbidding",
+   "de": "er verbietet gerade"
+  },
+  "past": {
+   "en": "he forbade",
+   "de": "er verbot"
+  },
+  "perfect": {
+   "en": "he has forbidden",
+   "de": "er hat verboten"
+  },
+  "future": {
+   "en": "he will forbid",
+   "de": "er wird verbieten"
+  },
+  "participle": {
+   "en": "forbidden",
+   "de": "verboten"
+  }
+ },
+ {
+  "id": "b2:1985",
+  "infinitive": {
+   "en": "foresee",
+   "de": "voraussehen"
+  },
+  "present": {
+   "en": "I foresee · he foresees",
+   "de": "ich sehe voraus · er sieht voraus"
+  },
+  "continuous": {
+   "en": "he is foreseeing",
+   "de": "er sieht gerade voraus"
+  },
+  "past": {
+   "en": "he foresaw",
+   "de": "er sah voraus"
+  },
+  "perfect": {
+   "en": "he has foreseen",
+   "de": "er hat vorausgesehen"
+  },
+  "future": {
+   "en": "he will foresee",
+   "de": "er wird voraussehen"
+  },
+  "participle": {
+   "en": "foreseen",
+   "de": "vorausgesehen"
+  }
+ },
+ {
+  "id": "a2:1513",
+  "infinitive": {
+   "en": "forget",
+   "de": "vergessen"
+  },
+  "present": {
+   "en": "I forget · he forgets",
+   "de": "ich vergesse · er vergisst"
+  },
+  "continuous": {
+   "en": "he is forgetting",
+   "de": "er vergisst gerade"
+  },
+  "past": {
+   "en": "he forgot",
+   "de": "er vergaß"
+  },
+  "perfect": {
+   "en": "he has forgotten",
+   "de": "er hat vergessen"
+  },
+  "future": {
+   "en": "he will forget",
+   "de": "er wird vergessen"
+  },
+  "participle": {
+   "en": "forgotten",
+   "de": "vergessen"
+  }
+ },
+ {
+  "id": "b1:3130",
+  "infinitive": {
+   "en": "forgive",
+   "de": "verzeihen • vergeben"
+  },
+  "present": {
+   "en": "I forgive · he forgives",
+   "de": "ich verzeihe · er verzeiht"
+  },
+  "continuous": {
+   "en": "he is forgiving",
+   "de": "er verzeiht gerade"
+  },
+  "past": {
+   "en": "he forgave",
+   "de": "er verzieh"
+  },
+  "perfect": {
+   "en": "he has forgiven",
+   "de": "er hat verziehen"
+  },
+  "future": {
+   "en": "he will forgive",
+   "de": "er wird verzeihen"
+  },
+  "participle": {
+   "en": "forgiven",
+   "de": "verziehen"
+  }
+ },
+ {
+  "id": "a2:527",
+  "infinitive": {
+   "en": "freeze",
+   "de": "frieren • gefrieren"
+  },
+  "present": {
+   "en": "I freeze · he freezes",
+   "de": "ich friere · er friert"
+  },
+  "continuous": {
+   "en": "he is freezing",
+   "de": "er friert gerade"
+  },
+  "past": {
+   "en": "he froze",
+   "de": "er fror"
+  },
+  "perfect": {
+   "en": "he has frozen",
+   "de": "er hat gefroren"
+  },
+  "future": {
+   "en": "he will freeze",
+   "de": "er wird frieren"
+  },
+  "participle": {
+   "en": "frozen",
+   "de": "gefroren"
+  }
+ },
+ {
+  "id": "a1:82",
+  "infinitive": {
+   "en": "get",
+   "de": "bekommen"
+  },
+  "present": {
+   "en": "I get · he gets",
+   "de": "ich bekomme · er bekommt"
+  },
+  "continuous": {
+   "en": "he is getting",
+   "de": "er bekommt gerade"
+  },
+  "past": {
+   "en": "he got",
+   "de": "er bekam"
+  },
+  "perfect": {
+   "en": "he has got",
+   "de": "er hat bekommen"
+  },
+  "future": {
+   "en": "he will get",
+   "de": "er wird bekommen"
+  },
+  "participle": {
+   "en": "got",
+   "de": "bekommen"
+  }
+ },
+ {
+  "id": "a1:223",
+  "infinitive": {
+   "en": "give",
+   "de": "geben"
+  },
+  "present": {
+   "en": "I give · he gives",
+   "de": "ich gebe · er gibt"
+  },
+  "continuous": {
+   "en": "he is giving",
+   "de": "er gibt gerade"
+  },
+  "past": {
+   "en": "he gave",
+   "de": "er gab"
+  },
+  "perfect": {
+   "en": "he has given",
+   "de": "er hat gegeben"
+  },
+  "future": {
+   "en": "he will give",
+   "de": "er wird geben"
+  },
+  "participle": {
+   "en": "given",
+   "de": "gegeben"
+  }
+ },
+ {
+  "id": "a1:227",
+  "infinitive": {
+   "en": "go",
+   "de": "gehen • fahren"
+  },
+  "present": {
+   "en": "I go · he goes",
+   "de": "ich gehe · er geht"
+  },
+  "continuous": {
+   "en": "he is going",
+   "de": "er geht gerade"
+  },
+  "past": {
+   "en": "he went",
+   "de": "er ging"
+  },
+  "perfect": {
+   "en": "he has gone",
+   "de": "er ist gegangen"
+  },
+  "future": {
+   "en": "he will go",
+   "de": "er wird gehen"
+  },
+  "participle": {
+   "en": "gone",
+   "de": "gegangen"
+  }
+ },
+ {
+  "id": "b1:1817",
+  "infinitive": {
+   "en": "grind",
+   "de": "mahlen"
+  },
+  "present": {
+   "en": "I grind · he grinds",
+   "de": "ich mahle · er mahlt"
+  },
+  "continuous": {
+   "en": "he is grinding",
+   "de": "er mahlt gerade"
+  },
+  "past": {
+   "en": "he ground",
+   "de": "er mahlte"
+  },
+  "perfect": {
+   "en": "he has ground",
+   "de": "er hat gemahlen"
+  },
+  "future": {
+   "en": "he will grind",
+   "de": "er wird mahlen"
+  },
+  "participle": {
+   "en": "ground",
+   "de": "gemahlen"
+  }
+ },
+ {
+  "id": "a2:1547",
+  "infinitive": {
+   "en": "grow",
+   "de": "wachsen"
+  },
+  "present": {
+   "en": "I grow · he grows",
+   "de": "ich wachse · er wächst"
+  },
+  "continuous": {
+   "en": "he is growing",
+   "de": "er wächst gerade"
+  },
+  "past": {
+   "en": "he grew",
+   "de": "er wuchs"
+  },
+  "perfect": {
+   "en": "he has grown",
+   "de": "er ist gewachsen"
+  },
+  "future": {
+   "en": "he will grow",
+   "de": "er wird wachsen"
+  },
+  "participle": {
+   "en": "grown",
+   "de": "gewachsen"
+  }
+ },
+ {
+  "id": "a2:631",
+  "infinitive": {
+   "en": "hang",
+   "de": "hängen"
+  },
+  "present": {
+   "en": "I hang · he hangs",
+   "de": "ich hänge · er hängt"
+  },
+  "continuous": {
+   "en": "he is hanging",
+   "de": "er hängt gerade"
+  },
+  "past": {
+   "en": "he hung",
+   "de": "er hing"
+  },
+  "perfect": {
+   "en": "he has hung",
+   "de": "er hat gehangen"
+  },
+  "future": {
+   "en": "he will hang",
+   "de": "er wird hängen"
+  },
+  "participle": {
+   "en": "hung",
+   "de": "gehangen"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "hear",
+   "de": "hören"
+  },
+  "present": {
+   "en": "I hear · he hears",
+   "de": "ich höre · er hört"
+  },
+  "continuous": {
+   "en": "",
+   "de": ""
+  },
+  "past": {
+   "en": "he heard",
+   "de": "er hörte"
+  },
+  "perfect": {
+   "en": "he has heard",
+   "de": "er hat gehört"
+  },
+  "future": {
+   "en": "he will hear",
+   "de": "er wird hören"
+  },
+  "participle": {
+   "en": "heard",
+   "de": "gehört"
+  }
+ },
+ {
+  "id": "a2:1525",
+  "infinitive": {
+   "en": "hide",
+   "de": "verstecken • sich verstecken"
+  },
+  "present": {
+   "en": "I hide · he hides",
+   "de": "ich verstecke · er versteckt"
+  },
+  "continuous": {
+   "en": "he is hiding",
+   "de": "er versteckt gerade"
+  },
+  "past": {
+   "en": "he hid",
+   "de": "er versteckte"
+  },
+  "perfect": {
+   "en": "he has hidden",
+   "de": "er hat versteckt"
+  },
+  "future": {
+   "en": "he will hide",
+   "de": "er wird verstecken"
+  },
+  "participle": {
+   "en": "hidden",
+   "de": "versteckt"
+  }
+ },
+ {
+  "id": "a2:1225",
+  "infinitive": {
+   "en": "hit",
+   "de": "schlagen • treffen"
+  },
+  "present": {
+   "en": "I hit · he hits",
+   "de": "ich schlage · er schlägt"
+  },
+  "continuous": {
+   "en": "he is hitting",
+   "de": "er schlägt gerade"
+  },
+  "past": {
+   "en": "he hit",
+   "de": "er schlug"
+  },
+  "perfect": {
+   "en": "he has hit",
+   "de": "er hat geschlagen"
+  },
+  "future": {
+   "en": "he will hit",
+   "de": "er wird schlagen"
+  },
+  "participle": {
+   "en": "hit",
+   "de": "geschlagen"
+  }
+ },
+ {
+  "id": "a1:265",
+  "infinitive": {
+   "en": "hold",
+   "de": "halten"
+  },
+  "present": {
+   "en": "I hold · he holds",
+   "de": "ich halte · er hält"
+  },
+  "continuous": {
+   "en": "he is holding",
+   "de": "er hält gerade"
+  },
+  "past": {
+   "en": "he held",
+   "de": "er hielt"
+  },
+  "perfect": {
+   "en": "he has held",
+   "de": "er hat gehalten"
+  },
+  "future": {
+   "en": "he will hold",
+   "de": "er wird halten"
+  },
+  "participle": {
+   "en": "held",
+   "de": "gehalten"
+  }
+ },
+ {
+  "id": "a2:1569",
+  "infinitive": {
+   "en": "hurt",
+   "de": "verletzen • wehtun"
+  },
+  "present": {
+   "en": "I hurt · he hurts",
+   "de": "ich verletze · er verletzt"
+  },
+  "continuous": {
+   "en": "he is hurting",
+   "de": "er verletzt gerade"
+  },
+  "past": {
+   "en": "he hurt",
+   "de": "er verletzte"
+  },
+  "perfect": {
+   "en": "he has hurt",
+   "de": "er hat verletzt"
+  },
+  "future": {
+   "en": "he will hurt",
+   "de": "er wird verletzen"
+  },
+  "participle": {
+   "en": "hurt",
+   "de": "verletzt"
+  }
+ },
+ {
+  "id": "a2:221",
+  "infinitive": {
+   "en": "keep",
+   "de": "behalten"
+  },
+  "present": {
+   "en": "I keep · he keeps",
+   "de": "ich behalte · er behält"
+  },
+  "continuous": {
+   "en": "he is keeping",
+   "de": "er behält gerade"
+  },
+  "past": {
+   "en": "he kept",
+   "de": "er behielt"
+  },
+  "perfect": {
+   "en": "he has kept",
+   "de": "er hat behalten"
+  },
+  "future": {
+   "en": "he will keep",
+   "de": "er wird behalten"
+  },
+  "participle": {
+   "en": "kept",
+   "de": "behalten"
+  }
+ },
+ {
+  "id": "a2:822",
+  "infinitive": {
+   "en": "kneel",
+   "de": "knien"
+  },
+  "present": {
+   "en": "I kneel · he kneels",
+   "de": "ich knie · er kniet"
+  },
+  "continuous": {
+   "en": "he is kneeling",
+   "de": "er kniet gerade"
+  },
+  "past": {
+   "en": "he knelt",
+   "de": "er kniete"
+  },
+  "perfect": {
+   "en": "he has knelt",
+   "de": "er hat gekniet"
+  },
+  "future": {
+   "en": "he will kneel",
+   "de": "er wird knien"
+  },
+  "participle": {
+   "en": "knelt",
+   "de": "gekniet"
+  }
+ },
+ {
+  "id": "a1:311",
+  "infinitive": {
+   "en": "know",
+   "de": "wissen • kennen"
+  },
+  "present": {
+   "en": "I know · he knows",
+   "de": "ich weiß · er weiß"
+  },
+  "continuous": {
+   "en": "",
+   "de": ""
+  },
+  "past": {
+   "en": "he knew",
+   "de": "er wusste"
+  },
+  "perfect": {
+   "en": "he has known",
+   "de": "er hat gewusst"
+  },
+  "future": {
+   "en": "he will know",
+   "de": "er wird wissen"
+  },
+  "participle": {
+   "en": "known",
+   "de": "gewusst"
+  }
+ },
+ {
+  "id": "a2:889",
+  "infinitive": {
+   "en": "lay",
+   "de": "legen"
+  },
+  "present": {
+   "en": "I lay · he lays",
+   "de": "ich lege · er legt"
+  },
+  "continuous": {
+   "en": "he is laying",
+   "de": "er legt gerade"
+  },
+  "past": {
+   "en": "he laid",
+   "de": "er legte"
+  },
+  "perfect": {
+   "en": "he has laid",
+   "de": "er hat gelegt"
+  },
+  "future": {
+   "en": "he will lay",
+   "de": "er wird legen"
+  },
+  "participle": {
+   "en": "laid",
+   "de": "gelegt"
+  }
+ },
+ {
+  "id": "a2:539",
+  "infinitive": {
+   "en": "lead",
+   "de": "führen • leiten"
+  },
+  "present": {
+   "en": "I lead · he leads",
+   "de": "ich führe · er führt"
+  },
+  "continuous": {
+   "en": "he is leading",
+   "de": "er führt gerade"
+  },
+  "past": {
+   "en": "he led",
+   "de": "er führte"
+  },
+  "perfect": {
+   "en": "he has led",
+   "de": "er hat geführt"
+  },
+  "future": {
+   "en": "he will lead",
+   "de": "er wird führen"
+  },
+  "participle": {
+   "en": "led",
+   "de": "geführt"
+  }
+ },
+ {
+  "id": "b1:120",
+  "infinitive": {
+   "en": "lean",
+   "de": "sich lehnen • anlehnen"
+  },
+  "present": {
+   "en": "I lean · he leans",
+   "de": "ich lehne mich · er lehnt sich"
+  },
+  "continuous": {
+   "en": "he is leaning",
+   "de": "er lehnt sich gerade"
+  },
+  "past": {
+   "en": "he leaned / leant",
+   "de": "er lehnte sich"
+  },
+  "perfect": {
+   "en": "he has leaned / leant",
+   "de": "er hat sich gelehnt"
+  },
+  "future": {
+   "en": "he will lean",
+   "de": "er wird sich lehnen"
+  },
+  "participle": {
+   "en": "leaned / leant",
+   "de": "gelehnt"
+  }
+ },
+ {
+  "id": "a1:4",
+  "infinitive": {
+   "en": "learn",
+   "de": "lernen"
+  },
+  "present": {
+   "en": "I learn · he learns",
+   "de": "ich lerne · er lernt"
+  },
+  "continuous": {
+   "en": "he is learning",
+   "de": "er lernt gerade"
+  },
+  "past": {
+   "en": "he learnt / learned",
+   "de": "er lernte"
+  },
+  "perfect": {
+   "en": "he has learnt / learned",
+   "de": "er hat gelernt"
+  },
+  "future": {
+   "en": "he will learn",
+   "de": "er wird lernen"
+  },
+  "participle": {
+   "en": "learnt / learned",
+   "de": "gelernt"
+  }
+ },
+ {
+  "id": "a2:2",
+  "infinitive": {
+   "en": "leave",
+   "de": "abfahren • verlassen"
+  },
+  "present": {
+   "en": "I leave · he leaves",
+   "de": "ich fahre ab · er fährt ab"
+  },
+  "continuous": {
+   "en": "he is leaving",
+   "de": "er fährt gerade ab"
+  },
+  "past": {
+   "en": "he left",
+   "de": "er fuhr ab"
+  },
+  "perfect": {
+   "en": "he has left",
+   "de": "er ist abgefahren"
+  },
+  "future": {
+   "en": "he will leave",
+   "de": "er wird abfahren"
+  },
+  "participle": {
+   "en": "left",
+   "de": "abgefahren"
+  }
+ },
+ {
+  "id": "a2:877",
+  "infinitive": {
+   "en": "lend",
+   "de": "leihen"
+  },
+  "present": {
+   "en": "I lend · he lends",
+   "de": "ich leihe · er leiht"
+  },
+  "continuous": {
+   "en": "he is lending",
+   "de": "er leiht gerade"
+  },
+  "past": {
+   "en": "he lent",
+   "de": "er lieh"
+  },
+  "perfect": {
+   "en": "he has lent",
+   "de": "er hat geliehen"
+  },
+  "future": {
+   "en": "he will lend",
+   "de": "er wird leihen"
+  },
+  "participle": {
+   "en": "lent",
+   "de": "geliehen"
+  }
+ },
+ {
+  "id": "a1:356",
+  "infinitive": {
+   "en": "let",
+   "de": "lassen • erlauben"
+  },
+  "present": {
+   "en": "I let · he lets",
+   "de": "ich lasse · er lässt"
+  },
+  "continuous": {
+   "en": "he is letting",
+   "de": "er lässt gerade"
+  },
+  "past": {
+   "en": "he let",
+   "de": "er ließ"
+  },
+  "perfect": {
+   "en": "he has let",
+   "de": "er hat gelassen"
+  },
+  "future": {
+   "en": "he will let",
+   "de": "er wird lassen"
+  },
+  "participle": {
+   "en": "let",
+   "de": "gelassen"
+  }
+ },
+ {
+  "id": "a1:377",
+  "infinitive": {
+   "en": "lie",
+   "de": "liegen"
+  },
+  "present": {
+   "en": "I lie · he lies",
+   "de": "ich liege · er liegt"
+  },
+  "continuous": {
+   "en": "he is lying",
+   "de": "er liegt gerade"
+  },
+  "past": {
+   "en": "he lay",
+   "de": "er lag"
+  },
+  "perfect": {
+   "en": "he has lain",
+   "de": "er hat gelegen"
+  },
+  "future": {
+   "en": "he will lie",
+   "de": "er wird liegen"
+  },
+  "participle": {
+   "en": "lain",
+   "de": "gelegen"
+  }
+ },
+ {
+  "id": "a2:75",
+  "infinitive": {
+   "en": "light",
+   "de": "anzünden"
+  },
+  "present": {
+   "en": "I light · he lights",
+   "de": "ich zünde an · er zündet an"
+  },
+  "continuous": {
+   "en": "he is lighting",
+   "de": "er zündet gerade an"
+  },
+  "past": {
+   "en": "he lit",
+   "de": "er zündete an"
+  },
+  "perfect": {
+   "en": "he has lit",
+   "de": "er hat angezündet"
+  },
+  "future": {
+   "en": "he will light",
+   "de": "er wird anzünden"
+  },
+  "participle": {
+   "en": "lit",
+   "de": "angezündet"
+  }
+ },
+ {
+  "id": "a1:620",
+  "infinitive": {
+   "en": "lose",
+   "de": "verlieren"
+  },
+  "present": {
+   "en": "I lose · he loses",
+   "de": "ich verliere · er verliert"
+  },
+  "continuous": {
+   "en": "he is losing",
+   "de": "er verliert gerade"
+  },
+  "past": {
+   "en": "he lost",
+   "de": "er verlor"
+  },
+  "perfect": {
+   "en": "he has lost",
+   "de": "er hat verloren"
+  },
+  "future": {
+   "en": "he will lose",
+   "de": "er wird verlieren"
+  },
+  "participle": {
+   "en": "lost",
+   "de": "verloren"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "make",
+   "de": "machen • herstellen"
+  },
+  "present": {
+   "en": "I make · he makes",
+   "de": "ich mache · er macht"
+  },
+  "continuous": {
+   "en": "he is making",
+   "de": "er macht gerade"
+  },
+  "past": {
+   "en": "he made",
+   "de": "er machte"
+  },
+  "perfect": {
+   "en": "he has made",
+   "de": "er hat gemacht"
+  },
+  "future": {
+   "en": "he will make",
+   "de": "er wird machen"
+  },
+  "participle": {
+   "en": "made",
+   "de": "gemacht"
+  }
+ },
+ {
+  "id": "a1:75",
+  "infinitive": {
+   "en": "mean",
+   "de": "meinen • bedeuten"
+  },
+  "present": {
+   "en": "I mean · he means",
+   "de": "ich meine · er meint"
+  },
+  "continuous": {
+   "en": "",
+   "de": ""
+  },
+  "past": {
+   "en": "he meant",
+   "de": "er meinte"
+  },
+  "perfect": {
+   "en": "he has meant",
+   "de": "er hat gemeint"
+  },
+  "future": {
+   "en": "he will mean",
+   "de": "er wird meinen"
+  },
+  "participle": {
+   "en": "meant",
+   "de": "gemeint"
+  }
+ },
+ {
+  "id": "a2:1300",
+  "infinitive": {
+   "en": "meet",
+   "de": "treffen • sich treffen"
+  },
+  "present": {
+   "en": "I meet · he meets",
+   "de": "ich treffe · er trifft"
+  },
+  "continuous": {
+   "en": "he is meeting",
+   "de": "er trifft gerade"
+  },
+  "past": {
+   "en": "he met",
+   "de": "er traf"
+  },
+  "perfect": {
+   "en": "he has met",
+   "de": "er hat getroffen"
+  },
+  "future": {
+   "en": "he will meet",
+   "de": "er wird treffen"
+  },
+  "participle": {
+   "en": "met",
+   "de": "getroffen"
+  }
+ },
+ {
+  "id": "b1:1396",
+  "infinitive": {
+   "en": "mislead",
+   "de": "irreführen"
+  },
+  "present": {
+   "en": "I mislead · he misleads",
+   "de": "ich führe irre · er führt irre"
+  },
+  "continuous": {
+   "en": "he is misleading",
+   "de": "er führt gerade irre"
+  },
+  "past": {
+   "en": "he misled",
+   "de": "er führte irre"
+  },
+  "perfect": {
+   "en": "he has misled",
+   "de": "er hat irregeführt"
+  },
+  "future": {
+   "en": "he will mislead",
+   "de": "er wird irreführen"
+  },
+  "participle": {
+   "en": "misled",
+   "de": "irregeführt"
+  }
+ },
+ {
+  "id": "b1:1816",
+  "infinitive": {
+   "en": "mow",
+   "de": "mähen"
+  },
+  "present": {
+   "en": "I mow · he mows",
+   "de": "ich mähe · er mäht"
+  },
+  "continuous": {
+   "en": "he is mowing",
+   "de": "er mäht gerade"
+  },
+  "past": {
+   "en": "he mowed",
+   "de": "er mähte"
+  },
+  "perfect": {
+   "en": "he has mown / mowed",
+   "de": "er hat gemäht"
+  },
+  "future": {
+   "en": "he will mow",
+   "de": "er wird mähen"
+  },
+  "participle": {
+   "en": "mown / mowed",
+   "de": "gemäht"
+  }
+ },
+ {
+  "id": "b1:2958",
+  "infinitive": {
+   "en": "overcome",
+   "de": "überwinden"
+  },
+  "present": {
+   "en": "I overcome · he overcomes",
+   "de": "ich überwinde · er überwindet"
+  },
+  "continuous": {
+   "en": "he is overcoming",
+   "de": "er überwindet gerade"
+  },
+  "past": {
+   "en": "he overcame",
+   "de": "er überwand"
+  },
+  "perfect": {
+   "en": "he has overcome",
+   "de": "er hat überwunden"
+  },
+  "future": {
+   "en": "he will overcome",
+   "de": "er wird überwinden"
+  },
+  "participle": {
+   "en": "overcome",
+   "de": "überwunden"
+  }
+ },
+ {
+  "id": "b1:3101",
+  "infinitive": {
+   "en": "oversleep",
+   "de": "verschlafen"
+  },
+  "present": {
+   "en": "I oversleep · he oversleeps",
+   "de": "ich verschlafe · er verschläft"
+  },
+  "continuous": {
+   "en": "he is oversleeping",
+   "de": "er verschläft gerade"
+  },
+  "past": {
+   "en": "he overslept",
+   "de": "er verschlief"
+  },
+  "perfect": {
+   "en": "he has overslept",
+   "de": "er hat verschlafen"
+  },
+  "future": {
+   "en": "he will oversleep",
+   "de": "er wird verschlafen"
+  },
+  "participle": {
+   "en": "overslept",
+   "de": "verschlafen"
+  }
+ },
+ {
+  "id": "b1:2948",
+  "infinitive": {
+   "en": "overtake",
+   "de": "überholen"
+  },
+  "present": {
+   "en": "I overtake · he overtakes",
+   "de": "ich überhole · er überholt"
+  },
+  "continuous": {
+   "en": "he is overtaking",
+   "de": "er überholt gerade"
+  },
+  "past": {
+   "en": "he overtook",
+   "de": "er überholte"
+  },
+  "perfect": {
+   "en": "he has overtaken",
+   "de": "er hat überholt"
+  },
+  "future": {
+   "en": "he will overtake",
+   "de": "er wird überholen"
+  },
+  "participle": {
+   "en": "overtaken",
+   "de": "überholt"
+  }
+ },
+ {
+  "id": "a1:778",
+  "infinitive": {
+   "en": "pay",
+   "de": "zahlen • bezahlen"
+  },
+  "present": {
+   "en": "I pay · he pays",
+   "de": "ich zahle · er zahlt"
+  },
+  "continuous": {
+   "en": "he is paying",
+   "de": "er zahlt gerade"
+  },
+  "past": {
+   "en": "he paid",
+   "de": "er zahlte"
+  },
+  "perfect": {
+   "en": "he has paid",
+   "de": "er hat gezahlt"
+  },
+  "future": {
+   "en": "he will pay",
+   "de": "er wird zahlen"
+  },
+  "participle": {
+   "en": "paid",
+   "de": "gezahlt"
+  }
+ },
+ {
+  "id": "b1:424",
+  "infinitive": {
+   "en": "prove",
+   "de": "beweisen"
+  },
+  "present": {
+   "en": "I prove · he proves",
+   "de": "ich beweise · er beweist"
+  },
+  "continuous": {
+   "en": "he is proving",
+   "de": "er beweist gerade"
+  },
+  "past": {
+   "en": "he proved",
+   "de": "er bewies"
+  },
+  "perfect": {
+   "en": "he has proved / proven",
+   "de": "er hat bewiesen"
+  },
+  "future": {
+   "en": "he will prove",
+   "de": "er wird beweisen"
+  },
+  "participle": {
+   "en": "proved / proven",
+   "de": "bewiesen"
+  }
+ },
+ {
+  "id": "a1:363",
+  "infinitive": {
+   "en": "put",
+   "de": "legen • stellen"
+  },
+  "present": {
+   "en": "I put · he puts",
+   "de": "ich lege · er legt"
+  },
+  "continuous": {
+   "en": "he is putting",
+   "de": "er legt gerade"
+  },
+  "past": {
+   "en": "he put",
+   "de": "er legte"
+  },
+  "perfect": {
+   "en": "he has put",
+   "de": "er hat gelegt"
+  },
+  "future": {
+   "en": "he will put",
+   "de": "er wird legen"
+  },
+  "participle": {
+   "en": "put",
+   "de": "gelegt"
+  }
+ },
+ {
+  "id": "a1:369",
+  "infinitive": {
+   "en": "read",
+   "de": "lesen"
+  },
+  "present": {
+   "en": "I read · he reads",
+   "de": "ich lese · er liest"
+  },
+  "continuous": {
+   "en": "he is reading",
+   "de": "er liest gerade"
+  },
+  "past": {
+   "en": "he read",
+   "de": "er las"
+  },
+  "perfect": {
+   "en": "he has read",
+   "de": "er hat gelesen"
+  },
+  "future": {
+   "en": "he will read",
+   "de": "er wird lesen"
+  },
+  "participle": {
+   "en": "read",
+   "de": "gelesen"
+  }
+ },
+ {
+  "id": "a2:1150",
+  "infinitive": {
+   "en": "ride",
+   "de": "reiten • fahren (Rad)"
+  },
+  "present": {
+   "en": "I ride · he rides",
+   "de": "ich reite · er reitet"
+  },
+  "continuous": {
+   "en": "he is riding",
+   "de": "er reitet gerade"
+  },
+  "past": {
+   "en": "he rode",
+   "de": "er ritt"
+  },
+  "perfect": {
+   "en": "he has ridden",
+   "de": "er ist geritten"
+  },
+  "future": {
+   "en": "he will ride",
+   "de": "er wird reiten"
+  },
+  "participle": {
+   "en": "ridden",
+   "de": "geritten"
+  }
+ },
+ {
+  "id": "a2:817",
+  "infinitive": {
+   "en": "ring",
+   "de": "klingeln • läuten"
+  },
+  "present": {
+   "en": "I ring · he rings",
+   "de": "ich klingele · er klingelt"
+  },
+  "continuous": {
+   "en": "he is ringing",
+   "de": "er klingelt gerade"
+  },
+  "past": {
+   "en": "he rang",
+   "de": "er klingelte"
+  },
+  "perfect": {
+   "en": "he has rung",
+   "de": "er hat geklingelt"
+  },
+  "future": {
+   "en": "he will ring",
+   "de": "er wird klingeln"
+  },
+  "participle": {
+   "en": "rung",
+   "de": "geklingelt"
+  }
+ },
+ {
+  "id": "a2:116",
+  "infinitive": {
+   "en": "rise",
+   "de": "aufstehen • aufgehen (Sonne)"
+  },
+  "present": {
+   "en": "I rise · he rises",
+   "de": "ich stehe auf · er steht auf"
+  },
+  "continuous": {
+   "en": "he is rising",
+   "de": "er steht gerade auf"
+  },
+  "past": {
+   "en": "he rose",
+   "de": "er stand auf"
+  },
+  "perfect": {
+   "en": "he has risen",
+   "de": "er ist aufgestanden"
+  },
+  "future": {
+   "en": "he will rise",
+   "de": "er wird aufstehen"
+  },
+  "participle": {
+   "en": "risen",
+   "de": "aufgestanden"
+  }
+ },
+ {
+  "id": "a1:357",
+  "infinitive": {
+   "en": "run",
+   "de": "laufen • rennen"
+  },
+  "present": {
+   "en": "I run · he runs",
+   "de": "ich laufe · er läuft"
+  },
+  "continuous": {
+   "en": "he is running",
+   "de": "er läuft gerade"
+  },
+  "past": {
+   "en": "he ran",
+   "de": "er lief"
+  },
+  "perfect": {
+   "en": "he has run",
+   "de": "er ist gelaufen"
+  },
+  "future": {
+   "en": "he will run",
+   "de": "er wird laufen"
+  },
+  "participle": {
+   "en": "run",
+   "de": "gelaufen"
+  }
+ },
+ {
+  "id": "a1:505",
+  "infinitive": {
+   "en": "say",
+   "de": "sagen"
+  },
+  "present": {
+   "en": "I say · he says",
+   "de": "ich sage · er sagt"
+  },
+  "continuous": {
+   "en": "he is saying",
+   "de": "er sagt gerade"
+  },
+  "past": {
+   "en": "he said",
+   "de": "er sagte"
+  },
+  "perfect": {
+   "en": "he has said",
+   "de": "er hat gesagt"
+  },
+  "future": {
+   "en": "he will say",
+   "de": "er wird sagen"
+  },
+  "participle": {
+   "en": "said",
+   "de": "gesagt"
+  }
+ },
+ {
+  "id": "a1:539",
+  "infinitive": {
+   "en": "see",
+   "de": "sehen"
+  },
+  "present": {
+   "en": "I see · he sees",
+   "de": "ich sehe · er sieht"
+  },
+  "continuous": {
+   "en": "",
+   "de": ""
+  },
+  "past": {
+   "en": "he saw",
+   "de": "er sah"
+  },
+  "perfect": {
+   "en": "he has seen",
+   "de": "er hat gesehen"
+  },
+  "future": {
+   "en": "he will see",
+   "de": "er wird sehen"
+  },
+  "participle": {
+   "en": "seen",
+   "de": "gesehen"
+  }
+ },
+ {
+  "id": "a1:619",
+  "infinitive": {
+   "en": "sell",
+   "de": "verkaufen"
+  },
+  "present": {
+   "en": "I sell · he sells",
+   "de": "ich verkaufe · er verkauft"
+  },
+  "continuous": {
+   "en": "he is selling",
+   "de": "er verkauft gerade"
+  },
+  "past": {
+   "en": "he sold",
+   "de": "er verkaufte"
+  },
+  "perfect": {
+   "en": "he has sold",
+   "de": "er hat verkauft"
+  },
+  "future": {
+   "en": "he will sell",
+   "de": "er wird verkaufen"
+  },
+  "participle": {
+   "en": "sold",
+   "de": "verkauft"
+  }
+ },
+ {
+  "id": "a1:511",
+  "infinitive": {
+   "en": "send",
+   "de": "schicken • senden"
+  },
+  "present": {
+   "en": "I send · he sends",
+   "de": "ich schicke · er schickt"
+  },
+  "continuous": {
+   "en": "he is sending",
+   "de": "er schickt gerade"
+  },
+  "past": {
+   "en": "he sent",
+   "de": "er schickte"
+  },
+  "perfect": {
+   "en": "he has sent",
+   "de": "er hat geschickt"
+  },
+  "future": {
+   "en": "he will send",
+   "de": "er wird schicken"
+  },
+  "participle": {
+   "en": "sent",
+   "de": "geschickt"
+  }
+ },
+ {
+  "id": "b1:892",
+  "infinitive": {
+   "en": "set",
+   "de": "festsetzen • einstellen"
+  },
+  "present": {
+   "en": "I set · he sets",
+   "de": "ich setze fest · er setzt fest"
+  },
+  "continuous": {
+   "en": "he is setting",
+   "de": "er setzt gerade fest"
+  },
+  "past": {
+   "en": "he set",
+   "de": "er setzte fest"
+  },
+  "perfect": {
+   "en": "he has set",
+   "de": "er hat festgesetzt"
+  },
+  "future": {
+   "en": "he will set",
+   "de": "er wird festsetzen"
+  },
+  "participle": {
+   "en": "set",
+   "de": "festgesetzt"
+  }
+ },
+ {
+  "id": "a2:991",
+  "infinitive": {
+   "en": "sew",
+   "de": "nähen"
+  },
+  "present": {
+   "en": "I sew · he sews",
+   "de": "ich nähe · er näht"
+  },
+  "continuous": {
+   "en": "he is sewing",
+   "de": "er näht gerade"
+  },
+  "past": {
+   "en": "he sewed",
+   "de": "er nähte"
+  },
+  "perfect": {
+   "en": "he has sewn / sewed",
+   "de": "er hat genäht"
+  },
+  "future": {
+   "en": "he will sew",
+   "de": "er wird nähen"
+  },
+  "participle": {
+   "en": "sewn / sewed",
+   "de": "genäht"
+  }
+ },
+ {
+  "id": "b1:2530",
+  "infinitive": {
+   "en": "shake",
+   "de": "schütteln"
+  },
+  "present": {
+   "en": "I shake · he shakes",
+   "de": "ich schüttele · er schüttelt"
+  },
+  "continuous": {
+   "en": "he is shaking",
+   "de": "er schüttelt gerade"
+  },
+  "past": {
+   "en": "he shook",
+   "de": "er schüttelte"
+  },
+  "perfect": {
+   "en": "he has shaken",
+   "de": "er hat geschüttelt"
+  },
+  "future": {
+   "en": "he will shake",
+   "de": "er wird schütteln"
+  },
+  "participle": {
+   "en": "shaken",
+   "de": "geschüttelt"
+  }
+ },
+ {
+  "id": "a2:1214",
+  "infinitive": {
+   "en": "shine",
+   "de": "scheinen"
+  },
+  "present": {
+   "en": "it shines",
+   "de": "es scheint"
+  },
+  "continuous": {
+   "en": "it is shining",
+   "de": "es scheint gerade"
+  },
+  "past": {
+   "en": "it shone",
+   "de": "es schien"
+  },
+  "perfect": {
+   "en": "it has shone",
+   "de": "es hat geschienen"
+  },
+  "future": {
+   "en": "it will shine",
+   "de": "es wird scheinen"
+  },
+  "participle": {
+   "en": "shone",
+   "de": "geschienen"
+  }
+ },
+ {
+  "id": "a2:1219",
+  "infinitive": {
+   "en": "shoot",
+   "de": "schießen"
+  },
+  "present": {
+   "en": "I shoot · he shoots",
+   "de": "ich schieße · er schießt"
+  },
+  "continuous": {
+   "en": "he is shooting",
+   "de": "er schießt gerade"
+  },
+  "past": {
+   "en": "he shot",
+   "de": "er schoss"
+  },
+  "perfect": {
+   "en": "he has shot",
+   "de": "er hat geschossen"
+  },
+  "future": {
+   "en": "he will shoot",
+   "de": "er wird schießen"
+  },
+  "participle": {
+   "en": "shot",
+   "de": "geschossen"
+  }
+ },
+ {
+  "id": "a2:1755",
+  "infinitive": {
+   "en": "show",
+   "de": "zeigen"
+  },
+  "present": {
+   "en": "I show · he shows",
+   "de": "ich zeige · er zeigt"
+  },
+  "continuous": {
+   "en": "he is showing",
+   "de": "er zeigt gerade"
+  },
+  "past": {
+   "en": "he showed",
+   "de": "er zeigte"
+  },
+  "perfect": {
+   "en": "he has shown / showed",
+   "de": "er hat gezeigt"
+  },
+  "future": {
+   "en": "he will show",
+   "de": "er wird zeigen"
+  },
+  "participle": {
+   "en": "shown / showed",
+   "de": "gezeigt"
+  }
+ },
+ {
+  "id": "b2:549",
+  "infinitive": {
+   "en": "shrink",
+   "de": "schrumpfen • eingehen (Kleidung)"
+  },
+  "present": {
+   "en": "it shrinks",
+   "de": "es schrumpft"
+  },
+  "continuous": {
+   "en": "it is shrinking",
+   "de": "es schrumpft gerade"
+  },
+  "past": {
+   "en": "it shrank",
+   "de": "es schrumpfte"
+  },
+  "perfect": {
+   "en": "it has shrunk",
+   "de": "es ist geschrumpft"
+  },
+  "future": {
+   "en": "it will shrink",
+   "de": "es wird schrumpfen"
+  },
+  "participle": {
+   "en": "shrunk",
+   "de": "geschrumpft"
+  }
+ },
+ {
+  "id": "a1:673",
+  "infinitive": {
+   "en": "shut",
+   "de": "zumachen • schließen"
+  },
+  "present": {
+   "en": "I shut · he shuts",
+   "de": "ich mache zu · er macht zu"
+  },
+  "continuous": {
+   "en": "he is shutting",
+   "de": "er macht gerade zu"
+  },
+  "past": {
+   "en": "he shut",
+   "de": "er machte zu"
+  },
+  "perfect": {
+   "en": "he has shut",
+   "de": "er hat zugemacht"
+  },
+  "future": {
+   "en": "he will shut",
+   "de": "er wird zumachen"
+  },
+  "participle": {
+   "en": "shut",
+   "de": "zugemacht"
+  }
+ },
+ {
+  "id": "a1:557",
+  "infinitive": {
+   "en": "sing",
+   "de": "singen"
+  },
+  "present": {
+   "en": "I sing · he sings",
+   "de": "ich singe · er singt"
+  },
+  "continuous": {
+   "en": "he is singing",
+   "de": "er singt gerade"
+  },
+  "past": {
+   "en": "he sang",
+   "de": "er sang"
+  },
+  "perfect": {
+   "en": "he has sung",
+   "de": "er hat gesungen"
+  },
+  "future": {
+   "en": "he will sing",
+   "de": "er wird singen"
+  },
+  "participle": {
+   "en": "sung",
+   "de": "gesungen"
+  }
+ },
+ {
+  "id": "b1:2626",
+  "infinitive": {
+   "en": "sink",
+   "de": "sinken"
+  },
+  "present": {
+   "en": "I sink · he sinks",
+   "de": "ich sinke · er sinkt"
+  },
+  "continuous": {
+   "en": "he is sinking",
+   "de": "er sinkt gerade"
+  },
+  "past": {
+   "en": "he sank",
+   "de": "er sank"
+  },
+  "perfect": {
+   "en": "he has sunk",
+   "de": "er ist gesunken"
+  },
+  "future": {
+   "en": "he will sink",
+   "de": "er wird sinken"
+  },
+  "participle": {
+   "en": "sunk",
+   "de": "gesunken"
+  }
+ },
+ {
+  "id": "a1:558",
+  "infinitive": {
+   "en": "sit",
+   "de": "sitzen"
+  },
+  "present": {
+   "en": "I sit · he sits",
+   "de": "ich sitze · er sitzt"
+  },
+  "continuous": {
+   "en": "he is sitting",
+   "de": "er sitzt gerade"
+  },
+  "past": {
+   "en": "he sat",
+   "de": "er saß"
+  },
+  "perfect": {
+   "en": "he has sat",
+   "de": "er hat gesessen"
+  },
+  "future": {
+   "en": "he will sit",
+   "de": "er wird sitzen"
+  },
+  "participle": {
+   "en": "sat",
+   "de": "gesessen"
+  }
+ },
+ {
+  "id": "a1:512",
+  "infinitive": {
+   "en": "sleep",
+   "de": "schlafen"
+  },
+  "present": {
+   "en": "I sleep · he sleeps",
+   "de": "ich schlafe · er schläft"
+  },
+  "continuous": {
+   "en": "he is sleeping",
+   "de": "er schläft gerade"
+  },
+  "past": {
+   "en": "he slept",
+   "de": "er schlief"
+  },
+  "perfect": {
+   "en": "he has slept",
+   "de": "er hat geschlafen"
+  },
+  "future": {
+   "en": "he will sleep",
+   "de": "er wird schlafen"
+  },
+  "participle": {
+   "en": "slept",
+   "de": "geschlafen"
+  }
+ },
+ {
+  "id": "a2:1181",
+  "infinitive": {
+   "en": "slide",
+   "de": "rutschen"
+  },
+  "present": {
+   "en": "I slide · he slides",
+   "de": "ich rutsche · er rutscht"
+  },
+  "continuous": {
+   "en": "he is sliding",
+   "de": "er rutscht gerade"
+  },
+  "past": {
+   "en": "he slid",
+   "de": "er rutschte"
+  },
+  "perfect": {
+   "en": "he has slid",
+   "de": "er ist gerutscht"
+  },
+  "future": {
+   "en": "he will slide",
+   "de": "er wird rutschen"
+  },
+  "participle": {
+   "en": "slid",
+   "de": "gerutscht"
+  }
+ },
+ {
+  "id": "a2:1163",
+  "infinitive": {
+   "en": "smell",
+   "de": "riechen"
+  },
+  "present": {
+   "en": "I smell · he smells",
+   "de": "ich rieche · er riecht"
+  },
+  "continuous": {
+   "en": "he is smelling",
+   "de": "er riecht gerade"
+  },
+  "past": {
+   "en": "he smelt / smelled",
+   "de": "er roch"
+  },
+  "perfect": {
+   "en": "he has smelt / smelled",
+   "de": "er hat gerochen"
+  },
+  "future": {
+   "en": "he will smell",
+   "de": "er wird riechen"
+  },
+  "participle": {
+   "en": "smelt / smelled",
+   "de": "gerochen"
+  }
+ },
+ {
+  "id": "b1:2454",
+  "infinitive": {
+   "en": "sneak",
+   "de": "schleichen"
+  },
+  "present": {
+   "en": "I sneak · he sneaks",
+   "de": "ich schleiche · er schleicht"
+  },
+  "continuous": {
+   "en": "he is sneaking",
+   "de": "er schleicht gerade"
+  },
+  "past": {
+   "en": "he sneaked",
+   "de": "er schlich"
+  },
+  "perfect": {
+   "en": "he has sneaked",
+   "de": "er ist geschlichen"
+  },
+  "future": {
+   "en": "he will sneak",
+   "de": "er wird schleichen"
+  },
+  "participle": {
+   "en": "sneaked",
+   "de": "geschlichen"
+  }
+ },
+ {
+  "id": "b1:2372",
+  "infinitive": {
+   "en": "sow",
+   "de": "säen"
+  },
+  "present": {
+   "en": "I sow · he sows",
+   "de": "ich säe · er sät"
+  },
+  "continuous": {
+   "en": "he is sowing",
+   "de": "er sät gerade"
+  },
+  "past": {
+   "en": "he sowed",
+   "de": "er säte"
+  },
+  "perfect": {
+   "en": "he has sown / sowed",
+   "de": "er hat gesät"
+  },
+  "future": {
+   "en": "he will sow",
+   "de": "er wird säen"
+  },
+  "participle": {
+   "en": "sown / sowed",
+   "de": "gesät"
+  }
+ },
+ {
+  "id": "a1:5",
+  "infinitive": {
+   "en": "speak",
+   "de": "sprechen"
+  },
+  "present": {
+   "en": "I speak · he speaks",
+   "de": "ich spreche · er spricht"
+  },
+  "continuous": {
+   "en": "he is speaking",
+   "de": "er spricht gerade"
+  },
+  "past": {
+   "en": "he spoke",
+   "de": "er sprach"
+  },
+  "perfect": {
+   "en": "he has spoken",
+   "de": "er hat gesprochen"
+  },
+  "future": {
+   "en": "he will speak",
+   "de": "er wird sprechen"
+  },
+  "participle": {
+   "en": "spoken",
+   "de": "gesprochen"
+  }
+ },
+ {
+  "id": "a1:717",
+  "infinitive": {
+   "en": "spell",
+   "de": "buchstabieren"
+  },
+  "present": {
+   "en": "I spell · he spells",
+   "de": "ich buchstabiere · er buchstabiert"
+  },
+  "continuous": {
+   "en": "he is spelling",
+   "de": "er buchstabiert gerade"
+  },
+  "past": {
+   "en": "he spelt / spelled",
+   "de": "er buchstabierte"
+  },
+  "perfect": {
+   "en": "he has spelt / spelled",
+   "de": "er hat buchstabiert"
+  },
+  "future": {
+   "en": "he will spell",
+   "de": "er wird buchstabieren"
+  },
+  "participle": {
+   "en": "spelt / spelled",
+   "de": "buchstabiert"
+  }
+ },
+ {
+  "id": "a2:1511",
+  "infinitive": {
+   "en": "spend",
+   "de": "verbringen (Zeit) • ausgeben (Geld)"
+  },
+  "present": {
+   "en": "I spend · he spends",
+   "de": "ich verbringe · er verbringt"
+  },
+  "continuous": {
+   "en": "he is spending",
+   "de": "er verbringt gerade"
+  },
+  "past": {
+   "en": "he spent",
+   "de": "er verbrachte"
+  },
+  "perfect": {
+   "en": "he has spent",
+   "de": "er hat verbracht"
+  },
+  "future": {
+   "en": "he will spend",
+   "de": "er wird verbringen"
+  },
+  "participle": {
+   "en": "spent",
+   "de": "verbracht"
+  }
+ },
+ {
+  "id": "b1:2684",
+  "infinitive": {
+   "en": "spin",
+   "de": "spinnen (Garn) • sich drehen"
+  },
+  "present": {
+   "en": "I spin · he spins",
+   "de": "ich spinne · er spinnt"
+  },
+  "continuous": {
+   "en": "he is spinning",
+   "de": "er spinnt gerade"
+  },
+  "past": {
+   "en": "he spun",
+   "de": "er spann"
+  },
+  "perfect": {
+   "en": "he has spun",
+   "de": "er hat gesponnen"
+  },
+  "future": {
+   "en": "he will spin",
+   "de": "er wird spinnen"
+  },
+  "participle": {
+   "en": "spun",
+   "de": "gesponnen"
+  }
+ },
+ {
+  "id": "b1:2707",
+  "infinitive": {
+   "en": "spit",
+   "de": "spucken"
+  },
+  "present": {
+   "en": "I spit · he spits",
+   "de": "ich spucke · er spuckt"
+  },
+  "continuous": {
+   "en": "he is spitting",
+   "de": "er spuckt gerade"
+  },
+  "past": {
+   "en": "he spat",
+   "de": "er spuckte"
+  },
+  "perfect": {
+   "en": "he has spat",
+   "de": "er hat gespuckt"
+  },
+  "future": {
+   "en": "he will spit",
+   "de": "er wird spucken"
+  },
+  "participle": {
+   "en": "spat",
+   "de": "gespuckt"
+  }
+ },
+ {
+  "id": "b1:2662",
+  "infinitive": {
+   "en": "split",
+   "de": "spalten"
+  },
+  "present": {
+   "en": "I split · he splits",
+   "de": "ich spalte · er spaltet"
+  },
+  "continuous": {
+   "en": "he is splitting",
+   "de": "er spaltet gerade"
+  },
+  "past": {
+   "en": "he split",
+   "de": "er spaltete"
+  },
+  "perfect": {
+   "en": "he has split",
+   "de": "er hat gespalten"
+  },
+  "future": {
+   "en": "he will split",
+   "de": "er wird spalten"
+  },
+  "participle": {
+   "en": "split",
+   "de": "gespalten"
+  }
+ },
+ {
+  "id": "b1:3055",
+  "infinitive": {
+   "en": "spoil",
+   "de": "verderben"
+  },
+  "present": {
+   "en": "I spoil · he spoils",
+   "de": "ich verderbe · er verdirbt"
+  },
+  "continuous": {
+   "en": "he is spoiling",
+   "de": "er verdirbt gerade"
+  },
+  "past": {
+   "en": "he spoilt / spoiled",
+   "de": "er verdarb"
+  },
+  "perfect": {
+   "en": "he has spoilt / spoiled",
+   "de": "er hat verdorben"
+  },
+  "future": {
+   "en": "he will spoil",
+   "de": "er wird verderben"
+  },
+  "participle": {
+   "en": "spoilt / spoiled",
+   "de": "verdorben"
+  }
+ },
+ {
+  "id": "b1:3050",
+  "infinitive": {
+   "en": "spread",
+   "de": "verbreiten • sich ausbreiten"
+  },
+  "present": {
+   "en": "I spread · he spreads",
+   "de": "ich verbreite · er verbreitet"
+  },
+  "continuous": {
+   "en": "he is spreading",
+   "de": "er verbreitet gerade"
+  },
+  "past": {
+   "en": "he spread",
+   "de": "er verbreitete"
+  },
+  "perfect": {
+   "en": "he has spread",
+   "de": "er hat verbreitet"
+  },
+  "future": {
+   "en": "he will spread",
+   "de": "er wird verbreiten"
+  },
+  "participle": {
+   "en": "spread",
+   "de": "verbreitet"
+  }
+ },
+ {
+  "id": "a1:576",
+  "infinitive": {
+   "en": "stand",
+   "de": "stehen"
+  },
+  "present": {
+   "en": "I stand · he stands",
+   "de": "ich stehe · er steht"
+  },
+  "continuous": {
+   "en": "he is standing",
+   "de": "er steht gerade"
+  },
+  "past": {
+   "en": "he stood",
+   "de": "er stand"
+  },
+  "perfect": {
+   "en": "he has stood",
+   "de": "er hat gestanden"
+  },
+  "future": {
+   "en": "he will stand",
+   "de": "er wird stehen"
+  },
+  "participle": {
+   "en": "stood",
+   "de": "gestanden"
+  }
+ },
+ {
+  "id": "a2:1375",
+  "infinitive": {
+   "en": "steal",
+   "de": "stehlen"
+  },
+  "present": {
+   "en": "I steal · he steals",
+   "de": "ich stehle · er stiehlt"
+  },
+  "continuous": {
+   "en": "he is stealing",
+   "de": "er stiehlt gerade"
+  },
+  "past": {
+   "en": "he stole",
+   "de": "er stahl"
+  },
+  "perfect": {
+   "en": "he has stolen",
+   "de": "er hat gestohlen"
+  },
+  "future": {
+   "en": "he will steal",
+   "de": "er wird stehlen"
+  },
+  "participle": {
+   "en": "stolen",
+   "de": "gestohlen"
+  }
+ },
+ {
+  "id": "b1:2731",
+  "infinitive": {
+   "en": "stick",
+   "de": "stecken • kleben"
+  },
+  "present": {
+   "en": "I stick · he sticks",
+   "de": "ich stecke · er steckt"
+  },
+  "continuous": {
+   "en": "he is sticking",
+   "de": "er steckt gerade"
+  },
+  "past": {
+   "en": "he stuck",
+   "de": "er steckte"
+  },
+  "perfect": {
+   "en": "he has stuck",
+   "de": "er hat gesteckt"
+  },
+  "future": {
+   "en": "he will stick",
+   "de": "er wird stecken"
+  },
+  "participle": {
+   "en": "stuck",
+   "de": "gesteckt"
+  }
+ },
+ {
+  "id": "a2:1387",
+  "infinitive": {
+   "en": "stink",
+   "de": "stinken"
+  },
+  "present": {
+   "en": "it stinks",
+   "de": "es stinkt"
+  },
+  "continuous": {
+   "en": "",
+   "de": ""
+  },
+  "past": {
+   "en": "it stank",
+   "de": "es stank"
+  },
+  "perfect": {
+   "en": "it has stunk",
+   "de": "es hat gestunken"
+  },
+  "future": {
+   "en": "it will stink",
+   "de": "es wird stinken"
+  },
+  "participle": {
+   "en": "stunk",
+   "de": "gestunken"
+  }
+ },
+ {
+  "id": "b1:2791",
+  "infinitive": {
+   "en": "strike",
+   "de": "streiken • schlagen"
+  },
+  "present": {
+   "en": "I strike · he strikes",
+   "de": "ich streike · er streikt"
+  },
+  "continuous": {
+   "en": "he is striking",
+   "de": "er streikt gerade"
+  },
+  "past": {
+   "en": "he struck",
+   "de": "er streikte"
+  },
+  "perfect": {
+   "en": "he has struck",
+   "de": "er hat gestreikt"
+  },
+  "future": {
+   "en": "he will strike",
+   "de": "er wird streiken"
+  },
+  "participle": {
+   "en": "struck",
+   "de": "gestreikt"
+  }
+ },
+ {
+  "id": "b1:919",
+  "infinitive": {
+   "en": "swear",
+   "de": "fluchen • schwören"
+  },
+  "present": {
+   "en": "I swear · he swears",
+   "de": "ich fluche · er flucht"
+  },
+  "continuous": {
+   "en": "he is swearing",
+   "de": "er flucht gerade"
+  },
+  "past": {
+   "en": "he swore",
+   "de": "er fluchte"
+  },
+  "perfect": {
+   "en": "he has sworn",
+   "de": "er hat geflucht"
+  },
+  "future": {
+   "en": "he will swear",
+   "de": "er wird fluchen"
+  },
+  "participle": {
+   "en": "sworn",
+   "de": "geflucht"
+  }
+ },
+ {
+  "id": "a2:466",
+  "infinitive": {
+   "en": "sweep",
+   "de": "fegen • kehren"
+  },
+  "present": {
+   "en": "I sweep · he sweeps",
+   "de": "ich fege · er fegt"
+  },
+  "continuous": {
+   "en": "he is sweeping",
+   "de": "er fegt gerade"
+  },
+  "past": {
+   "en": "he swept",
+   "de": "er fegte"
+  },
+  "perfect": {
+   "en": "he has swept",
+   "de": "er hat gefegt"
+  },
+  "future": {
+   "en": "he will sweep",
+   "de": "er wird fegen"
+  },
+  "participle": {
+   "en": "swept",
+   "de": "gefegt"
+  }
+ },
+ {
+  "id": "b1:2553",
+  "infinitive": {
+   "en": "swell",
+   "de": "schwellen"
+  },
+  "present": {
+   "en": "it swells",
+   "de": "es schwillt"
+  },
+  "continuous": {
+   "en": "it is swelling",
+   "de": "es schwillt gerade"
+  },
+  "past": {
+   "en": "it swelled",
+   "de": "es schwoll"
+  },
+  "perfect": {
+   "en": "it has swollen / swelled",
+   "de": "es ist geschwollen"
+  },
+  "future": {
+   "en": "it will swell",
+   "de": "es wird schwellen"
+  },
+  "participle": {
+   "en": "swollen / swelled",
+   "de": "geschwollen"
+  }
+ },
+ {
+  "id": "a1:531",
+  "infinitive": {
+   "en": "swim",
+   "de": "schwimmen"
+  },
+  "present": {
+   "en": "I swim · he swims",
+   "de": "ich schwimme · er schwimmt"
+  },
+  "continuous": {
+   "en": "he is swimming",
+   "de": "er schwimmt gerade"
+  },
+  "past": {
+   "en": "he swam",
+   "de": "er schwamm"
+  },
+  "perfect": {
+   "en": "he has swum",
+   "de": "er ist geschwommen"
+  },
+  "future": {
+   "en": "he will swim",
+   "de": "er wird schwimmen"
+  },
+  "participle": {
+   "en": "swum",
+   "de": "geschwommen"
+  }
+ },
+ {
+  "id": "a2:1211",
+  "infinitive": {
+   "en": "swing",
+   "de": "schaukeln • schwingen"
+  },
+  "present": {
+   "en": "I swing · he swings",
+   "de": "ich schaukele · er schaukelt"
+  },
+  "continuous": {
+   "en": "he is swinging",
+   "de": "er schaukelt gerade"
+  },
+  "past": {
+   "en": "he swung",
+   "de": "er schaukelte"
+  },
+  "perfect": {
+   "en": "he has swung",
+   "de": "er hat geschaukelt"
+  },
+  "future": {
+   "en": "he will swing",
+   "de": "er wird schaukeln"
+  },
+  "participle": {
+   "en": "swung",
+   "de": "geschaukelt"
+  }
+ },
+ {
+  "id": "a1:435",
+  "infinitive": {
+   "en": "take",
+   "de": "nehmen"
+  },
+  "present": {
+   "en": "I take · he takes",
+   "de": "ich nehme · er nimmt"
+  },
+  "continuous": {
+   "en": "he is taking",
+   "de": "er nimmt gerade"
+  },
+  "past": {
+   "en": "he took",
+   "de": "er nahm"
+  },
+  "perfect": {
+   "en": "he has taken",
+   "de": "er hat genommen"
+  },
+  "future": {
+   "en": "he will take",
+   "de": "er wird nehmen"
+  },
+  "participle": {
+   "en": "taken",
+   "de": "genommen"
+  }
+ },
+ {
+  "id": "a2:874",
+  "infinitive": {
+   "en": "teach",
+   "de": "lehren • unterrichten"
+  },
+  "present": {
+   "en": "I teach · he teaches",
+   "de": "ich lehre · er lehrt"
+  },
+  "continuous": {
+   "en": "he is teaching",
+   "de": "er lehrt gerade"
+  },
+  "past": {
+   "en": "he taught",
+   "de": "er lehrte"
+  },
+  "perfect": {
+   "en": "he has taught",
+   "de": "er hat gelehrt"
+  },
+  "future": {
+   "en": "he will teach",
+   "de": "er wird lehren"
+  },
+  "participle": {
+   "en": "taught",
+   "de": "gelehrt"
+  }
+ },
+ {
+  "id": "b1:2275",
+  "infinitive": {
+   "en": "tear",
+   "de": "reißen • zerreißen"
+  },
+  "present": {
+   "en": "I tear · he tears",
+   "de": "ich reiße · er reißt"
+  },
+  "continuous": {
+   "en": "he is tearing",
+   "de": "er reißt gerade"
+  },
+  "past": {
+   "en": "he tore",
+   "de": "er riss"
+  },
+  "perfect": {
+   "en": "he has torn",
+   "de": "er hat gerissen"
+  },
+  "future": {
+   "en": "he will tear",
+   "de": "er wird reißen"
+  },
+  "participle": {
+   "en": "torn",
+   "de": "gerissen"
+  }
+ },
+ {
+  "id": "a2:433",
+  "infinitive": {
+   "en": "tell",
+   "de": "erzählen • sagen"
+  },
+  "present": {
+   "en": "I tell · he tells",
+   "de": "ich erzähle · er erzählt"
+  },
+  "continuous": {
+   "en": "he is telling",
+   "de": "er erzählt gerade"
+  },
+  "past": {
+   "en": "he told",
+   "de": "er erzählte"
+  },
+  "perfect": {
+   "en": "he has told",
+   "de": "er hat erzählt"
+  },
+  "future": {
+   "en": "he will tell",
+   "de": "er wird erzählen"
+  },
+  "participle": {
+   "en": "told",
+   "de": "erzählt"
+  }
+ },
+ {
+  "id": "a1:133",
+  "infinitive": {
+   "en": "think",
+   "de": "denken"
+  },
+  "present": {
+   "en": "I think · he thinks",
+   "de": "ich denke · er denkt"
+  },
+  "continuous": {
+   "en": "he is thinking",
+   "de": "er denkt gerade"
+  },
+  "past": {
+   "en": "he thought",
+   "de": "er dachte"
+  },
+  "perfect": {
+   "en": "he has thought",
+   "de": "er hat gedacht"
+  },
+  "future": {
+   "en": "he will think",
+   "de": "er wird denken"
+  },
+  "participle": {
+   "en": "thought",
+   "de": "gedacht"
+  }
+ },
+ {
+  "id": "a2:1578",
+  "infinitive": {
+   "en": "throw",
+   "de": "werfen"
+  },
+  "present": {
+   "en": "I throw · he throws",
+   "de": "ich werfe · er wirft"
+  },
+  "continuous": {
+   "en": "he is throwing",
+   "de": "er wirft gerade"
+  },
+  "past": {
+   "en": "he threw",
+   "de": "er warf"
+  },
+  "perfect": {
+   "en": "he has thrown",
+   "de": "er hat geworfen"
+  },
+  "future": {
+   "en": "he will throw",
+   "de": "er wird werfen"
+  },
+  "participle": {
+   "en": "thrown",
+   "de": "geworfen"
+  }
+ },
+ {
+  "id": "c1:520",
+  "infinitive": {
+   "en": "undertake",
+   "de": "sich verpflichten • unternehmen"
+  },
+  "present": {
+   "en": "I undertake · he undertakes",
+   "de": "ich verpflichte mich · er verpflichtet sich"
+  },
+  "continuous": {
+   "en": "he is undertaking",
+   "de": "er verpflichtet sich gerade"
+  },
+  "past": {
+   "en": "he undertook",
+   "de": "er verpflichtete sich"
+  },
+  "perfect": {
+   "en": "he has undertaken",
+   "de": "er hat sich verpflichtet"
+  },
+  "future": {
+   "en": "he will undertake",
+   "de": "er wird sich verpflichten"
+  },
+  "participle": {
+   "en": "undertaken",
+   "de": "verpflichtet"
+  }
+ },
+ {
+  "id": "a1:621",
+  "infinitive": {
+   "en": "understand",
+   "de": "verstehen"
+  },
+  "present": {
+   "en": "I understand · he understands",
+   "de": "ich verstehe · er versteht"
+  },
+  "continuous": {
+   "en": "",
+   "de": ""
+  },
+  "past": {
+   "en": "he understood",
+   "de": "er verstand"
+  },
+  "perfect": {
+   "en": "he has understood",
+   "de": "er hat verstanden"
+  },
+  "future": {
+   "en": "he will understand",
+   "de": "er wird verstehen"
+  },
+  "participle": {
+   "en": "understood",
+   "de": "verstanden"
+  }
+ },
+ {
+  "id": "a2:1563",
+  "infinitive": {
+   "en": "wake",
+   "de": "wecken • aufwachen"
+  },
+  "present": {
+   "en": "I wake · he wakes",
+   "de": "ich wecke · er weckt"
+  },
+  "continuous": {
+   "en": "he is waking",
+   "de": "er weckt gerade"
+  },
+  "past": {
+   "en": "he woke",
+   "de": "er weckte"
+  },
+  "perfect": {
+   "en": "he has woken",
+   "de": "er hat geweckt"
+  },
+  "future": {
+   "en": "he will wake",
+   "de": "er wird wecken"
+  },
+  "participle": {
+   "en": "woken",
+   "de": "geweckt"
+  }
+ },
+ {
+  "id": "b1:3377",
+  "infinitive": {
+   "en": "wear",
+   "de": "tragen • anhaben"
+  },
+  "present": {
+   "en": "I wear · he wears",
+   "de": "ich trage · er trägt"
+  },
+  "continuous": {
+   "en": "he is wearing",
+   "de": "er trägt gerade"
+  },
+  "past": {
+   "en": "he wore",
+   "de": "er trug"
+  },
+  "perfect": {
+   "en": "he has worn",
+   "de": "er hat getragen"
+  },
+  "future": {
+   "en": "he will wear",
+   "de": "er wird tragen"
+  },
+  "participle": {
+   "en": "worn",
+   "de": "getragen"
+  }
+ },
+ {
+  "id": "b2:2035",
+  "infinitive": {
+   "en": "weave",
+   "de": "weben"
+  },
+  "present": {
+   "en": "I weave · he weaves",
+   "de": "ich webe · er webt"
+  },
+  "continuous": {
+   "en": "he is weaving",
+   "de": "er webt gerade"
+  },
+  "past": {
+   "en": "he wove",
+   "de": "er webte"
+  },
+  "perfect": {
+   "en": "he has woven",
+   "de": "er hat gewebt"
+  },
+  "future": {
+   "en": "he will weave",
+   "de": "er wird weben"
+  },
+  "participle": {
+   "en": "woven",
+   "de": "gewebt"
+  }
+ },
+ {
+  "id": "a2:591",
+  "infinitive": {
+   "en": "win",
+   "de": "gewinnen"
+  },
+  "present": {
+   "en": "I win · he wins",
+   "de": "ich gewinne · er gewinnt"
+  },
+  "continuous": {
+   "en": "he is winning",
+   "de": "er gewinnt gerade"
+  },
+  "past": {
+   "en": "he won",
+   "de": "er gewann"
+  },
+  "perfect": {
+   "en": "he has won",
+   "de": "er hat gewonnen"
+  },
+  "future": {
+   "en": "he will win",
+   "de": "er wird gewinnen"
+  },
+  "participle": {
+   "en": "won",
+   "de": "gewonnen"
+  }
+ },
+ {
+  "id": "b1:2466",
+  "infinitive": {
+   "en": "wind",
+   "de": "wickeln • schlingen"
+  },
+  "present": {
+   "en": "I wind · he winds",
+   "de": "ich wickele · er wickelt"
+  },
+  "continuous": {
+   "en": "he is winding",
+   "de": "er wickelt gerade"
+  },
+  "past": {
+   "en": "he wound",
+   "de": "er wickelte"
+  },
+  "perfect": {
+   "en": "he has wound",
+   "de": "er hat gewickelt"
+  },
+  "future": {
+   "en": "he will wind",
+   "de": "er wird wickeln"
+  },
+  "participle": {
+   "en": "wound",
+   "de": "gewickelt"
+  }
+ },
+ {
+  "id": "b1:3361",
+  "infinitive": {
+   "en": "withdraw",
+   "de": "abheben (Geld)"
+  },
+  "present": {
+   "en": "I withdraw · he withdraws",
+   "de": "ich hebe ab · er hebt ab"
+  },
+  "continuous": {
+   "en": "he is withdrawing",
+   "de": "er hebt gerade ab"
+  },
+  "past": {
+   "en": "he withdrew",
+   "de": "er hob ab"
+  },
+  "perfect": {
+   "en": "he has withdrawn",
+   "de": "er hat abgehoben"
+  },
+  "future": {
+   "en": "he will withdraw",
+   "de": "er wird abheben"
+  },
+  "participle": {
+   "en": "withdrawn",
+   "de": "abgehoben"
+  }
+ },
+ {
+  "id": "c1:525",
+  "infinitive": {
+   "en": "withhold",
+   "de": "verschweigen • zurückhalten"
+  },
+  "present": {
+   "en": "I withhold · he withholds",
+   "de": "ich verschweige · er verschweigt"
+  },
+  "continuous": {
+   "en": "he is withholding",
+   "de": "er verschweigt gerade"
+  },
+  "past": {
+   "en": "he withheld",
+   "de": "er verschwieg"
+  },
+  "perfect": {
+   "en": "he has withheld",
+   "de": "er hat verschwiegen"
+  },
+  "future": {
+   "en": "he will withhold",
+   "de": "er wird verschweigen"
+  },
+  "participle": {
+   "en": "withheld",
+   "de": "verschwiegen"
+  }
+ },
+ {
+  "id": "b2:2711",
+  "infinitive": {
+   "en": "withstand",
+   "de": "standhalten • aushalten"
+  },
+  "present": {
+   "en": "I withstand · he withstands",
+   "de": "ich halte stand · er hält stand"
+  },
+  "continuous": {
+   "en": "he is withstanding",
+   "de": "er hält gerade stand"
+  },
+  "past": {
+   "en": "he withstood",
+   "de": "er hielt stand"
+  },
+  "perfect": {
+   "en": "he has withstood",
+   "de": "er hat standgehalten"
+  },
+  "future": {
+   "en": "he will withstand",
+   "de": "er wird standhalten"
+  },
+  "participle": {
+   "en": "withstood",
+   "de": "standgehalten"
+  }
+ },
+ {
+  "id": "a1:524",
+  "infinitive": {
+   "en": "write",
+   "de": "schreiben"
+  },
+  "present": {
+   "en": "I write · he writes",
+   "de": "ich schreibe · er schreibt"
+  },
+  "continuous": {
+   "en": "he is writing",
+   "de": "er schreibt gerade"
+  },
+  "past": {
+   "en": "he wrote",
+   "de": "er schrieb"
+  },
+  "perfect": {
+   "en": "he has written",
+   "de": "er hat geschrieben"
+  },
+  "future": {
+   "en": "he will write",
+   "de": "er wird schreiben"
+  },
+  "participle": {
+   "en": "written",
+   "de": "geschrieben"
+  }
+ },
+ {
+  "id": "a1:36",
+  "infinitive": {
+   "en": "answer",
+   "de": "antworten"
+  },
+  "present": {
+   "en": "I answer · he answers",
+   "de": "ich antworte · er antwortet"
+  },
+  "continuous": {
+   "en": "he is answering",
+   "de": "er antwortet gerade"
+  },
+  "past": {
+   "en": "he answered",
+   "de": "er antwortete"
+  },
+  "perfect": {
+   "en": "he has answered",
+   "de": "er hat geantwortet"
+  },
+  "future": {
+   "en": "he will answer",
+   "de": "er wird antworten"
+  },
+  "participle": {
+   "en": "answered",
+   "de": "geantwortet"
+  }
+ },
+ {
+  "id": "a1:28",
+  "infinitive": {
+   "en": "arrive",
+   "de": "ankommen"
+  },
+  "present": {
+   "en": "I arrive · he arrives",
+   "de": "ich komme an · er kommt an"
+  },
+  "continuous": {
+   "en": "he is arriving",
+   "de": "er kommt gerade an"
+  },
+  "past": {
+   "en": "he arrived",
+   "de": "er kam an"
+  },
+  "perfect": {
+   "en": "he has arrived",
+   "de": "er ist angekommen"
+  },
+  "future": {
+   "en": "he will arrive",
+   "de": "er wird ankommen"
+  },
+  "participle": {
+   "en": "arrived",
+   "de": "angekommen"
+  }
+ },
+ {
+  "id": "a1:197",
+  "infinitive": {
+   "en": "ask",
+   "de": "fragen"
+  },
+  "present": {
+   "en": "I ask · he asks",
+   "de": "ich frage · er fragt"
+  },
+  "continuous": {
+   "en": "he is asking",
+   "de": "er fragt gerade"
+  },
+  "past": {
+   "en": "he asked",
+   "de": "er fragte"
+  },
+  "perfect": {
+   "en": "he has asked",
+   "de": "er hat gefragt"
+  },
+  "future": {
+   "en": "he will ask",
+   "de": "er wird fragen"
+  },
+  "participle": {
+   "en": "asked",
+   "de": "gefragt"
+  }
+ },
+ {
+  "id": "a1:242",
+  "infinitive": {
+   "en": "believe",
+   "de": "glauben"
+  },
+  "present": {
+   "en": "I believe · he believes",
+   "de": "ich glaube · er glaubt"
+  },
+  "continuous": {
+   "en": "",
+   "de": ""
+  },
+  "past": {
+   "en": "he believed",
+   "de": "er glaubte"
+  },
+  "perfect": {
+   "en": "he has believed",
+   "de": "er hat geglaubt"
+  },
+  "future": {
+   "en": "he will believe",
+   "de": "er wird glauben"
+  },
+  "participle": {
+   "en": "believed",
+   "de": "geglaubt"
+  }
+ },
+ {
+  "id": "a1:47",
+  "infinitive": {
+   "en": "breathe",
+   "de": "atmen"
+  },
+  "present": {
+   "en": "I breathe · he breathes",
+   "de": "ich atme · er atmet"
+  },
+  "continuous": {
+   "en": "he is breathing",
+   "de": "er atmet gerade"
+  },
+  "past": {
+   "en": "he breathed",
+   "de": "er atmete"
+  },
+  "perfect": {
+   "en": "he has breathed",
+   "de": "er hat geatmet"
+  },
+  "future": {
+   "en": "he will breathe",
+   "de": "er wird atmen"
+  },
+  "participle": {
+   "en": "breathed",
+   "de": "geatmet"
+  }
+ },
+ {
+  "id": "a1:16",
+  "infinitive": {
+   "en": "call",
+   "de": "anrufen • rufen"
+  },
+  "present": {
+   "en": "I call · he calls",
+   "de": "ich rufe an · er ruft an"
+  },
+  "continuous": {
+   "en": "he is calling",
+   "de": "er ruft gerade an"
+  },
+  "past": {
+   "en": "he called",
+   "de": "er rief an"
+  },
+  "perfect": {
+   "en": "he has called",
+   "de": "er hat angerufen"
+  },
+  "future": {
+   "en": "he will call",
+   "de": "er wird anrufen"
+  },
+  "participle": {
+   "en": "called",
+   "de": "angerufen"
+  }
+ },
+ {
+  "id": "a2:11",
+  "infinitive": {
+   "en": "cancel",
+   "de": "absagen"
+  },
+  "present": {
+   "en": "I cancel · he cancels",
+   "de": "ich sage ab · er sagt ab"
+  },
+  "continuous": {
+   "en": "he is cancelling",
+   "de": "er sagt gerade ab"
+  },
+  "past": {
+   "en": "he cancelled",
+   "de": "er sagte ab"
+  },
+  "perfect": {
+   "en": "he has cancelled",
+   "de": "er hat abgesagt"
+  },
+  "future": {
+   "en": "he will cancel",
+   "de": "er wird absagen"
+  },
+  "participle": {
+   "en": "cancelled",
+   "de": "abgesagt"
+  }
+ },
+ {
+  "id": "a2:1456",
+  "infinitive": {
+   "en": "carry",
+   "de": "tragen"
+  },
+  "present": {
+   "en": "I carry · he carries",
+   "de": "ich trage · er trägt"
+  },
+  "continuous": {
+   "en": "he is carrying",
+   "de": "er trägt gerade"
+  },
+  "past": {
+   "en": "he carried",
+   "de": "er trug"
+  },
+  "perfect": {
+   "en": "he has carried",
+   "de": "er hat getragen"
+  },
+  "future": {
+   "en": "he will carry",
+   "de": "er wird tragen"
+  },
+  "participle": {
+   "en": "carried",
+   "de": "getragen"
+  }
+ },
+ {
+  "id": "a1:487",
+  "infinitive": {
+   "en": "clean",
+   "de": "putzen • reinigen"
+  },
+  "present": {
+   "en": "I clean · he cleans",
+   "de": "ich putze · er putzt"
+  },
+  "continuous": {
+   "en": "he is cleaning",
+   "de": "er putzt gerade"
+  },
+  "past": {
+   "en": "he cleaned",
+   "de": "er putzte"
+  },
+  "perfect": {
+   "en": "he has cleaned",
+   "de": "er hat geputzt"
+  },
+  "future": {
+   "en": "he will clean",
+   "de": "er wird putzen"
+  },
+  "participle": {
+   "en": "cleaned",
+   "de": "geputzt"
+  }
+ },
+ {
+  "id": "a2:1228",
+  "infinitive": {
+   "en": "close",
+   "de": "schließen"
+  },
+  "present": {
+   "en": "I close · he closes",
+   "de": "ich schließe · er schließt"
+  },
+  "continuous": {
+   "en": "he is closing",
+   "de": "er schließt gerade"
+  },
+  "past": {
+   "en": "he closed",
+   "de": "er schloss"
+  },
+  "perfect": {
+   "en": "he has closed",
+   "de": "er hat geschlossen"
+  },
+  "future": {
+   "en": "he will close",
+   "de": "er wird schließen"
+  },
+  "participle": {
+   "en": "closed",
+   "de": "geschlossen"
+  }
+ },
+ {
+  "id": "a1:317",
+  "infinitive": {
+   "en": "cook",
+   "de": "kochen"
+  },
+  "present": {
+   "en": "I cook · he cooks",
+   "de": "ich koche · er kocht"
+  },
+  "continuous": {
+   "en": "he is cooking",
+   "de": "er kocht gerade"
+  },
+  "past": {
+   "en": "he cooked",
+   "de": "er kochte"
+  },
+  "perfect": {
+   "en": "he has cooked",
+   "de": "er hat gekocht"
+  },
+  "future": {
+   "en": "he will cook",
+   "de": "er wird kochen"
+  },
+  "participle": {
+   "en": "cooked",
+   "de": "gekocht"
+  }
+ },
+ {
+  "id": "a1:650",
+  "infinitive": {
+   "en": "cry",
+   "de": "weinen"
+  },
+  "present": {
+   "en": "I cry · he cries",
+   "de": "ich weine · er weint"
+  },
+  "continuous": {
+   "en": "he is crying",
+   "de": "er weint gerade"
+  },
+  "past": {
+   "en": "he cried",
+   "de": "er weinte"
+  },
+  "perfect": {
+   "en": "he has cried",
+   "de": "er hat geweint"
+  },
+  "future": {
+   "en": "he will cry",
+   "de": "er wird weinen"
+  },
+  "participle": {
+   "en": "cried",
+   "de": "geweint"
+  }
+ },
+ {
+  "id": "a1:588",
+  "infinitive": {
+   "en": "dance",
+   "de": "tanzen"
+  },
+  "present": {
+   "en": "I dance · he dances",
+   "de": "ich tanze · er tanzt"
+  },
+  "continuous": {
+   "en": "he is dancing",
+   "de": "er tanzt gerade"
+  },
+  "past": {
+   "en": "he danced",
+   "de": "er tanzte"
+  },
+  "perfect": {
+   "en": "he has danced",
+   "de": "er hat getanzt"
+  },
+  "future": {
+   "en": "he will dance",
+   "de": "er wird tanzen"
+  },
+  "participle": {
+   "en": "danced",
+   "de": "getanzt"
+  }
+ },
+ {
+  "id": "a2:1380",
+  "infinitive": {
+   "en": "die",
+   "de": "sterben"
+  },
+  "present": {
+   "en": "I die · he dies",
+   "de": "ich sterbe · er stirbt"
+  },
+  "continuous": {
+   "en": "he is dying",
+   "de": "er stirbt gerade"
+  },
+  "past": {
+   "en": "he died",
+   "de": "er starb"
+  },
+  "perfect": {
+   "en": "he has died",
+   "de": "er ist gestorben"
+  },
+  "future": {
+   "en": "he will die",
+   "de": "er wird sterben"
+  },
+  "participle": {
+   "en": "died",
+   "de": "gestorben"
+  }
+ },
+ {
+  "id": "a1:257",
+  "infinitive": {
+   "en": "greet",
+   "de": "grüßen • begrüßen"
+  },
+  "present": {
+   "en": "I greet · he greets",
+   "de": "ich grüße · er grüßt"
+  },
+  "continuous": {
+   "en": "he is greeting",
+   "de": "er grüßt gerade"
+  },
+  "past": {
+   "en": "he greeted",
+   "de": "er grüßte"
+  },
+  "perfect": {
+   "en": "he has greeted",
+   "de": "er hat gegrüßt"
+  },
+  "future": {
+   "en": "he will greet",
+   "de": "er wird grüßen"
+  },
+  "participle": {
+   "en": "greeted",
+   "de": "gegrüßt"
+  }
+ },
+ {
+  "id": "a1:277",
+  "infinitive": {
+   "en": "help",
+   "de": "helfen"
+  },
+  "present": {
+   "en": "I help · he helps",
+   "de": "ich helfe · er hilft"
+  },
+  "continuous": {
+   "en": "he is helping",
+   "de": "er hilft gerade"
+  },
+  "past": {
+   "en": "he helped",
+   "de": "er half"
+  },
+  "perfect": {
+   "en": "he has helped",
+   "de": "er hat geholfen"
+  },
+  "future": {
+   "en": "he will help",
+   "de": "er wird helfen"
+  },
+  "participle": {
+   "en": "helped",
+   "de": "geholfen"
+  }
+ },
+ {
+  "id": "a1:321",
+  "infinitive": {
+   "en": "kiss",
+   "de": "küssen"
+  },
+  "present": {
+   "en": "I kiss · he kisses",
+   "de": "ich küsse · er küsst"
+  },
+  "continuous": {
+   "en": "he is kissing",
+   "de": "er küsst gerade"
+  },
+  "past": {
+   "en": "he kissed",
+   "de": "er küsste"
+  },
+  "perfect": {
+   "en": "he has kissed",
+   "de": "er hat geküsst"
+  },
+  "future": {
+   "en": "he will kiss",
+   "de": "er wird küssen"
+  },
+  "participle": {
+   "en": "kissed",
+   "de": "geküsst"
+  }
+ },
+ {
+  "id": "a1:323",
+  "infinitive": {
+   "en": "laugh",
+   "de": "lachen"
+  },
+  "present": {
+   "en": "I laugh · he laughs",
+   "de": "ich lache · er lacht"
+  },
+  "continuous": {
+   "en": "he is laughing",
+   "de": "er lacht gerade"
+  },
+  "past": {
+   "en": "he laughed",
+   "de": "er lachte"
+  },
+  "perfect": {
+   "en": "he has laughed",
+   "de": "er hat gelacht"
+  },
+  "future": {
+   "en": "he will laugh",
+   "de": "er wird lachen"
+  },
+  "participle": {
+   "en": "laughed",
+   "de": "gelacht"
+  }
+ },
+ {
+  "id": "a1:225",
+  "infinitive": {
+   "en": "like",
+   "de": "mögen • gefallen"
+  },
+  "present": {
+   "en": "I like · he likes",
+   "de": "ich mag · er mag"
+  },
+  "continuous": {
+   "en": "",
+   "de": ""
+  },
+  "past": {
+   "en": "he liked",
+   "de": "er mochte"
+  },
+  "perfect": {
+   "en": "he has liked",
+   "de": "er hat gemocht"
+  },
+  "future": {
+   "en": "he will like",
+   "de": "er wird mögen"
+  },
+  "participle": {
+   "en": "liked",
+   "de": "gemocht"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "listen",
+   "de": "zuhören • hören"
+  },
+  "present": {
+   "en": "I listen · he listens",
+   "de": "ich höre zu · er hört zu"
+  },
+  "continuous": {
+   "en": "he is listening",
+   "de": "er hört gerade zu"
+  },
+  "past": {
+   "en": "he listened",
+   "de": "er hörte zu"
+  },
+  "perfect": {
+   "en": "he has listened",
+   "de": "er hat zugehört"
+  },
+  "future": {
+   "en": "he will listen",
+   "de": "er wird zuhören"
+  },
+  "participle": {
+   "en": "listened",
+   "de": "zugehört"
+  }
+ },
+ {
+  "id": "a1:360",
+  "infinitive": {
+   "en": "live",
+   "de": "leben • wohnen"
+  },
+  "present": {
+   "en": "I live · he lives",
+   "de": "ich lebe · er lebt"
+  },
+  "continuous": {
+   "en": "he is living",
+   "de": "er lebt gerade"
+  },
+  "past": {
+   "en": "he lived",
+   "de": "er lebte"
+  },
+  "perfect": {
+   "en": "he has lived",
+   "de": "er hat gelebt"
+  },
+  "future": {
+   "en": "he will live",
+   "de": "er wird leben"
+  },
+  "participle": {
+   "en": "lived",
+   "de": "gelebt"
+  }
+ },
+ {
+  "id": "a1:510",
+  "infinitive": {
+   "en": "look",
+   "de": "schauen • sehen"
+  },
+  "present": {
+   "en": "I look · he looks",
+   "de": "ich schaue · er schaut"
+  },
+  "continuous": {
+   "en": "he is looking",
+   "de": "er schaut gerade"
+  },
+  "past": {
+   "en": "he looked",
+   "de": "er schaute"
+  },
+  "perfect": {
+   "en": "he has looked",
+   "de": "er hat geschaut"
+  },
+  "future": {
+   "en": "he will look",
+   "de": "er wird schauen"
+  },
+  "participle": {
+   "en": "looked",
+   "de": "geschaut"
+  }
+ },
+ {
+  "id": "a1:375",
+  "infinitive": {
+   "en": "love",
+   "de": "lieben"
+  },
+  "present": {
+   "en": "I love · he loves",
+   "de": "ich liebe · er liebt"
+  },
+  "continuous": {
+   "en": "",
+   "de": ""
+  },
+  "past": {
+   "en": "he loved",
+   "de": "er liebte"
+  },
+  "perfect": {
+   "en": "he has loved",
+   "de": "er hat geliebt"
+  },
+  "future": {
+   "en": "he will love",
+   "de": "er wird lieben"
+  },
+  "participle": {
+   "en": "loved",
+   "de": "geliebt"
+  }
+ },
+ {
+  "id": "a1:106",
+  "infinitive": {
+   "en": "need",
+   "de": "brauchen"
+  },
+  "present": {
+   "en": "I need · he needs",
+   "de": "ich brauche · er braucht"
+  },
+  "continuous": {
+   "en": "",
+   "de": ""
+  },
+  "past": {
+   "en": "he needed",
+   "de": "er brauchte"
+  },
+  "perfect": {
+   "en": "he has needed",
+   "de": "er hat gebraucht"
+  },
+  "future": {
+   "en": "he will need",
+   "de": "er wird brauchen"
+  },
+  "participle": {
+   "en": "needed",
+   "de": "gebraucht"
+  }
+ },
+ {
+  "id": "a1:460",
+  "infinitive": {
+   "en": "open",
+   "de": "öffnen • aufmachen"
+  },
+  "present": {
+   "en": "I open · he opens",
+   "de": "ich öffne · er öffnet"
+  },
+  "continuous": {
+   "en": "he is opening",
+   "de": "er öffnet gerade"
+  },
+  "past": {
+   "en": "he opened",
+   "de": "er öffnete"
+  },
+  "perfect": {
+   "en": "he has opened",
+   "de": "er hat geöffnet"
+  },
+  "future": {
+   "en": "he will open",
+   "de": "er wird öffnen"
+  },
+  "participle": {
+   "en": "opened",
+   "de": "geöffnet"
+  }
+ },
+ {
+  "id": "a1:391",
+  "infinitive": {
+   "en": "paint",
+   "de": "malen • streichen"
+  },
+  "present": {
+   "en": "I paint · he paints",
+   "de": "ich male · er malt"
+  },
+  "continuous": {
+   "en": "he is painting",
+   "de": "er malt gerade"
+  },
+  "past": {
+   "en": "he painted",
+   "de": "er malte"
+  },
+  "perfect": {
+   "en": "he has painted",
+   "de": "er hat gemalt"
+  },
+  "future": {
+   "en": "he will paint",
+   "de": "er wird malen"
+  },
+  "participle": {
+   "en": "painted",
+   "de": "gemalt"
+  }
+ },
+ {
+  "id": "a2:1700",
+  "infinitive": {
+   "en": "plan",
+   "de": "planen"
+  },
+  "present": {
+   "en": "I plan · he plans",
+   "de": "ich plane · er plant"
+  },
+  "continuous": {
+   "en": "he is planning",
+   "de": "er plant gerade"
+  },
+  "past": {
+   "en": "he planned",
+   "de": "er plante"
+  },
+  "perfect": {
+   "en": "he has planned",
+   "de": "er hat geplant"
+  },
+  "future": {
+   "en": "he will plan",
+   "de": "er wird planen"
+  },
+  "participle": {
+   "en": "planned",
+   "de": "geplant"
+  }
+ },
+ {
+  "id": "a1:572",
+  "infinitive": {
+   "en": "play",
+   "de": "spielen"
+  },
+  "present": {
+   "en": "I play · he plays",
+   "de": "ich spiele · er spielt"
+  },
+  "continuous": {
+   "en": "he is playing",
+   "de": "er spielt gerade"
+  },
+  "past": {
+   "en": "he played",
+   "de": "er spielte"
+  },
+  "perfect": {
+   "en": "he has played",
+   "de": "er hat gespielt"
+  },
+  "future": {
+   "en": "he will play",
+   "de": "er wird spielen"
+  },
+  "participle": {
+   "en": "played",
+   "de": "gespielt"
+  }
+ },
+ {
+  "id": "a2:1481",
+  "infinitive": {
+   "en": "practise",
+   "de": "üben"
+  },
+  "present": {
+   "en": "I practise · he practises",
+   "de": "ich übe · er übt"
+  },
+  "continuous": {
+   "en": "he is practising",
+   "de": "er übt gerade"
+  },
+  "past": {
+   "en": "he practised",
+   "de": "er übte"
+  },
+  "perfect": {
+   "en": "he has practised",
+   "de": "er hat geübt"
+  },
+  "future": {
+   "en": "he will practise",
+   "de": "er wird üben"
+  },
+  "participle": {
+   "en": "practised",
+   "de": "geübt"
+  }
+ },
+ {
+  "id": "a1:495",
+  "infinitive": {
+   "en": "rain",
+   "de": "regnen"
+  },
+  "present": {
+   "en": "it rains",
+   "de": "es regnet"
+  },
+  "continuous": {
+   "en": "it is raining",
+   "de": "es regnet gerade"
+  },
+  "past": {
+   "en": "it rained",
+   "de": "es regnete"
+  },
+  "perfect": {
+   "en": "it has rained",
+   "de": "es hat geregnet"
+  },
+  "future": {
+   "en": "it will rain",
+   "de": "es wird regnen"
+  },
+  "participle": {
+   "en": "rained",
+   "de": "geregnet"
+  }
+ },
+ {
+  "id": "a1:322",
+  "infinitive": {
+   "en": "smile",
+   "de": "lächeln"
+  },
+  "present": {
+   "en": "I smile · he smiles",
+   "de": "ich lächele · er lächelt"
+  },
+  "continuous": {
+   "en": "he is smiling",
+   "de": "er lächelt gerade"
+  },
+  "past": {
+   "en": "he smiled",
+   "de": "er lächelte"
+  },
+  "perfect": {
+   "en": "he has smiled",
+   "de": "er hat gelächelt"
+  },
+  "future": {
+   "en": "he will smile",
+   "de": "er wird lächeln"
+  },
+  "participle": {
+   "en": "smiled",
+   "de": "gelächelt"
+  }
+ },
+ {
+  "id": "a1:490",
+  "infinitive": {
+   "en": "smoke",
+   "de": "rauchen"
+  },
+  "present": {
+   "en": "I smoke · he smokes",
+   "de": "ich rauche · er raucht"
+  },
+  "continuous": {
+   "en": "he is smoking",
+   "de": "er raucht gerade"
+  },
+  "past": {
+   "en": "he smoked",
+   "de": "er rauchte"
+  },
+  "perfect": {
+   "en": "he has smoked",
+   "de": "er hat geraucht"
+  },
+  "future": {
+   "en": "he will smoke",
+   "de": "er wird rauchen"
+  },
+  "participle": {
+   "en": "smoked",
+   "de": "geraucht"
+  }
+ },
+ {
+  "id": "a1:518",
+  "infinitive": {
+   "en": "snow",
+   "de": "schneien"
+  },
+  "present": {
+   "en": "it snows",
+   "de": "es schneit"
+  },
+  "continuous": {
+   "en": "it is snowing",
+   "de": "es schneit gerade"
+  },
+  "past": {
+   "en": "it snowed",
+   "de": "es schneite"
+  },
+  "perfect": {
+   "en": "it has snowed",
+   "de": "es hat geschneit"
+  },
+  "future": {
+   "en": "it will snow",
+   "de": "es wird schneien"
+  },
+  "participle": {
+   "en": "snowed",
+   "de": "geschneit"
+  }
+ },
+ {
+  "id": "a1:14",
+  "infinitive": {
+   "en": "start",
+   "de": "anfangen • beginnen"
+  },
+  "present": {
+   "en": "I start · he starts",
+   "de": "ich fange an · er fängt an"
+  },
+  "continuous": {
+   "en": "he is starting",
+   "de": "er fängt gerade an"
+  },
+  "past": {
+   "en": "he started",
+   "de": "er fing an"
+  },
+  "perfect": {
+   "en": "he has started",
+   "de": "er hat angefangen"
+  },
+  "future": {
+   "en": "he will start",
+   "de": "er wird anfangen"
+  },
+  "participle": {
+   "en": "started",
+   "de": "angefangen"
+  }
+ },
+ {
+  "id": "a1:101",
+  "infinitive": {
+   "en": "stay",
+   "de": "bleiben"
+  },
+  "present": {
+   "en": "I stay · he stays",
+   "de": "ich bleibe · er bleibt"
+  },
+  "continuous": {
+   "en": "he is staying",
+   "de": "er bleibt gerade"
+  },
+  "past": {
+   "en": "he stayed",
+   "de": "er blieb"
+  },
+  "perfect": {
+   "en": "he has stayed",
+   "de": "er ist geblieben"
+  },
+  "future": {
+   "en": "he will stay",
+   "de": "er wird bleiben"
+  },
+  "participle": {
+   "en": "stayed",
+   "de": "geblieben"
+  }
+ },
+ {
+  "id": "a1:31",
+  "infinitive": {
+   "en": "stop",
+   "de": "anhalten • aufhören"
+  },
+  "present": {
+   "en": "I stop · he stops",
+   "de": "ich halte an · er hält an"
+  },
+  "continuous": {
+   "en": "he is stopping",
+   "de": "er hält gerade an"
+  },
+  "past": {
+   "en": "he stopped",
+   "de": "er hielt an"
+  },
+  "perfect": {
+   "en": "he has stopped",
+   "de": "er hat angehalten"
+  },
+  "future": {
+   "en": "he will stop",
+   "de": "er wird anhalten"
+  },
+  "participle": {
+   "en": "stopped",
+   "de": "angehalten"
+  }
+ },
+ {
+  "id": "a2:1405",
+  "infinitive": {
+   "en": "study",
+   "de": "studieren • lernen"
+  },
+  "present": {
+   "en": "I study · he studies",
+   "de": "ich studiere · er studiert"
+  },
+  "continuous": {
+   "en": "he is studying",
+   "de": "er studiert gerade"
+  },
+  "past": {
+   "en": "he studied",
+   "de": "er studierte"
+  },
+  "perfect": {
+   "en": "he has studied",
+   "de": "er hat studiert"
+  },
+  "future": {
+   "en": "he will study",
+   "de": "er wird studieren"
+  },
+  "participle": {
+   "en": "studied",
+   "de": "studiert"
+  }
+ },
+ {
+  "id": "a1:492",
+  "infinitive": {
+   "en": "talk",
+   "de": "reden • sprechen"
+  },
+  "present": {
+   "en": "I talk · he talks",
+   "de": "ich rede · er redet"
+  },
+  "continuous": {
+   "en": "he is talking",
+   "de": "er redet gerade"
+  },
+  "past": {
+   "en": "he talked",
+   "de": "er redete"
+  },
+  "perfect": {
+   "en": "he has talked",
+   "de": "er hat geredet"
+  },
+  "future": {
+   "en": "he will talk",
+   "de": "er wird reden"
+  },
+  "participle": {
+   "en": "talked",
+   "de": "geredet"
+  }
+ },
+ {
+  "id": "a1:515",
+  "infinitive": {
+   "en": "taste",
+   "de": "probieren • schmecken"
+  },
+  "present": {
+   "en": "I taste · he tastes",
+   "de": "ich probiere · er probiert"
+  },
+  "continuous": {
+   "en": "he is tasting",
+   "de": "er probiert gerade"
+  },
+  "past": {
+   "en": "he tasted",
+   "de": "er probierte"
+  },
+  "perfect": {
+   "en": "he has tasted",
+   "de": "er hat probiert"
+  },
+  "future": {
+   "en": "he will taste",
+   "de": "er wird probieren"
+  },
+  "participle": {
+   "en": "tasted",
+   "de": "probiert"
+  }
+ },
+ {
+  "id": "a1:127",
+  "infinitive": {
+   "en": "thank",
+   "de": "danken"
+  },
+  "present": {
+   "en": "I thank · he thanks",
+   "de": "ich danke · er dankt"
+  },
+  "continuous": {
+   "en": "he is thanking",
+   "de": "er dankt gerade"
+  },
+  "past": {
+   "en": "he thanked",
+   "de": "er dankte"
+  },
+  "perfect": {
+   "en": "he has thanked",
+   "de": "er hat gedankt"
+  },
+  "future": {
+   "en": "he will thank",
+   "de": "er wird danken"
+  },
+  "participle": {
+   "en": "thanked",
+   "de": "gedankt"
+  }
+ },
+ {
+  "id": "a2:1148",
+  "infinitive": {
+   "en": "travel",
+   "de": "reisen"
+  },
+  "present": {
+   "en": "I travel · he travels",
+   "de": "ich reise · er reist"
+  },
+  "continuous": {
+   "en": "he is travelling",
+   "de": "er reist gerade"
+  },
+  "past": {
+   "en": "he travelled",
+   "de": "er reiste"
+  },
+  "perfect": {
+   "en": "he has travelled",
+   "de": "er ist gereist"
+  },
+  "future": {
+   "en": "he will travel",
+   "de": "er wird reisen"
+  },
+  "participle": {
+   "en": "travelled",
+   "de": "gereist"
+  }
+ },
+ {
+  "id": "a1:622",
+  "infinitive": {
+   "en": "try",
+   "de": "versuchen • probieren"
+  },
+  "present": {
+   "en": "I try · he tries",
+   "de": "ich versuche · er versucht"
+  },
+  "continuous": {
+   "en": "he is trying",
+   "de": "er versucht gerade"
+  },
+  "past": {
+   "en": "he tried",
+   "de": "er versuchte"
+  },
+  "perfect": {
+   "en": "he has tried",
+   "de": "er hat versucht"
+  },
+  "future": {
+   "en": "he will try",
+   "de": "er wird versuchen"
+  },
+  "participle": {
+   "en": "tried",
+   "de": "versucht"
+  }
+ },
+ {
+  "id": "a1:83",
+  "infinitive": {
+   "en": "use",
+   "de": "benutzen"
+  },
+  "present": {
+   "en": "I use · he uses",
+   "de": "ich benutze · er benutzt"
+  },
+  "continuous": {
+   "en": "he is using",
+   "de": "er benutzt gerade"
+  },
+  "past": {
+   "en": "he used",
+   "de": "er benutzte"
+  },
+  "perfect": {
+   "en": "he has used",
+   "de": "er hat benutzt"
+  },
+  "future": {
+   "en": "he will use",
+   "de": "er wird benutzen"
+  },
+  "participle": {
+   "en": "used",
+   "de": "benutzt"
+  }
+ },
+ {
+  "id": "a1:89",
+  "infinitive": {
+   "en": "visit",
+   "de": "besuchen"
+  },
+  "present": {
+   "en": "I visit · he visits",
+   "de": "ich besuche · er besucht"
+  },
+  "continuous": {
+   "en": "he is visiting",
+   "de": "er besucht gerade"
+  },
+  "past": {
+   "en": "he visited",
+   "de": "er besuchte"
+  },
+  "perfect": {
+   "en": "he has visited",
+   "de": "er hat besucht"
+  },
+  "future": {
+   "en": "he will visit",
+   "de": "er wird besuchen"
+  },
+  "participle": {
+   "en": "visited",
+   "de": "besucht"
+  }
+ },
+ {
+  "id": "a1:642",
+  "infinitive": {
+   "en": "wait",
+   "de": "warten"
+  },
+  "present": {
+   "en": "I wait · he waits",
+   "de": "ich warte · er wartet"
+  },
+  "continuous": {
+   "en": "he is waiting",
+   "de": "er wartet gerade"
+  },
+  "past": {
+   "en": "he waited",
+   "de": "er wartete"
+  },
+  "perfect": {
+   "en": "he has waited",
+   "de": "er hat gewartet"
+  },
+  "future": {
+   "en": "he will wait",
+   "de": "er wird warten"
+  },
+  "participle": {
+   "en": "waited",
+   "de": "gewartet"
+  }
+ },
+ {
+  "id": "a1:413",
+  "infinitive": {
+   "en": "want",
+   "de": "wollen • mögen (möchte)"
+  },
+  "present": {
+   "en": "I want · he wants",
+   "de": "ich will · er will"
+  },
+  "continuous": {
+   "en": "",
+   "de": ""
+  },
+  "past": {
+   "en": "he wanted",
+   "de": "er wollte"
+  },
+  "perfect": {
+   "en": "he has wanted",
+   "de": "er hat gewollt"
+  },
+  "future": {
+   "en": "he will want",
+   "de": "er wird wollen"
+  },
+  "participle": {
+   "en": "wanted",
+   "de": "gewollt"
+  }
+ },
+ {
+  "id": "a1:645",
+  "infinitive": {
+   "en": "wash",
+   "de": "waschen"
+  },
+  "present": {
+   "en": "I wash · he washes",
+   "de": "ich wasche · er wäscht"
+  },
+  "continuous": {
+   "en": "he is washing",
+   "de": "er wäscht gerade"
+  },
+  "past": {
+   "en": "he washed",
+   "de": "er wusch"
+  },
+  "perfect": {
+   "en": "he has washed",
+   "de": "er hat gewaschen"
+  },
+  "future": {
+   "en": "he will wash",
+   "de": "er wird waschen"
+  },
+  "participle": {
+   "en": "washed",
+   "de": "gewaschen"
+  }
+ },
+ {
+  "id": "a1:43",
+  "infinitive": {
+   "en": "work",
+   "de": "arbeiten"
+  },
+  "present": {
+   "en": "I work · he works",
+   "de": "ich arbeite · er arbeitet"
+  },
+  "continuous": {
+   "en": "he is working",
+   "de": "er arbeitet gerade"
+  },
+  "past": {
+   "en": "he worked",
+   "de": "er arbeitete"
+  },
+  "perfect": {
+   "en": "he has worked",
+   "de": "er hat gearbeitet"
+  },
+  "future": {
+   "en": "he will work",
+   "de": "er wird arbeiten"
+  },
+  "participle": {
+   "en": "worked",
+   "de": "gearbeitet"
+  }
+ }
+]

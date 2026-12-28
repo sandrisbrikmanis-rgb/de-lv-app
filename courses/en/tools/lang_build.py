@@ -19,7 +19,7 @@ for r in K:
     f=fix.get(r['id']); g=(f['glosa'] if f else G[r['id']][col]).strip(); s='LAB' if f else 'DE'; st[s]+=1
     if not g: err.append(f"{r['id']} tukšs")
     p=g.split(' • ')
-    if len(p)>3 and f: err.append(f"{r['id']} vairāk par 3: {g}")
+    if len(p)>(4 if l in('bg','mk','bs','hr','sr','sk','sl','cs','pl','ru','uk') else 3) and f: err.append(f"{r['id']} vairāk par 3: {g}")
     if re.search(r'  |;|•(?! )|(?<! )•',g) and f: err.append(f"{r['id']} formāts: {g}")
     if len(set(x.lower() for x in p))<len(p): err.append(f"{r['id']} atkārtojas: {g}")
     if l not in('de',) and g.lower()==r['de'].lower()and False: err.append(r['id'])

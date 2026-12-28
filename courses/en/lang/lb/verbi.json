@@ -1,0 +1,5985 @@
+[
+ {
+  "id": "a1:542",
+  "infinitive": {
+   "en": "be",
+   "lb": "sinn"
+  },
+  "present": {
+   "en": "I am · he is",
+   "lb": "ech sinn · hien ass"
+  },
+  "continuous": {
+   "en": "he is being",
+   "lb": "hien ass grad"
+  },
+  "past": {
+   "en": "he was",
+   "lb": "hie war"
+  },
+  "perfect": {
+   "en": "he has been",
+   "lb": "hien ass gewiescht"
+  },
+  "future": {
+   "en": "he will be",
+   "lb": "hie wäert sinn"
+  },
+  "participle": {
+   "en": "been",
+   "lb": "gewiescht"
+  }
+ },
+ {
+  "id": "a1:261",
+  "infinitive": {
+   "en": "have",
+   "lb": "hunn"
+  },
+  "present": {
+   "en": "I have · he has",
+   "lb": "ech hunn · hien huet"
+  },
+  "continuous": {
+   "en": "he is having",
+   "lb": "hien huet grad"
+  },
+  "past": {
+   "en": "he had",
+   "lb": "hien hat"
+  },
+  "perfect": {
+   "en": "he has had",
+   "lb": "hien huet gehat"
+  },
+  "future": {
+   "en": "he will have",
+   "lb": "hie wäert hunn"
+  },
+  "participle": {
+   "en": "had",
+   "lb": "gehat"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "do",
+   "lb": "maachen • doen"
+  },
+  "present": {
+   "en": "I do · he does",
+   "lb": "ech maachen · hie mécht"
+  },
+  "continuous": {
+   "en": "he is doing",
+   "lb": "hie mécht grad"
+  },
+  "past": {
+   "en": "he did",
+   "lb": "hien huet gemaach"
+  },
+  "perfect": {
+   "en": "he has done",
+   "lb": "hien huet gemaach"
+  },
+  "future": {
+   "en": "he will do",
+   "lb": "hie wäert maachen"
+  },
+  "participle": {
+   "en": "done",
+   "lb": "gemaach"
+  }
+ },
+ {
+  "id": "a1:319",
+  "infinitive": {
+   "en": "can",
+   "lb": "kënnen"
+  },
+  "present": {
+   "en": "I can · he can",
+   "lb": "ech kann · hie kann"
+  },
+  "continuous": {
+   "en": "",
+   "lb": ""
+  },
+  "past": {
+   "en": "he could",
+   "lb": "hie konnt"
+  },
+  "perfect": {
+   "en": "he has been able to",
+   "lb": "hien huet kënnen"
+  },
+  "future": {
+   "en": "he will be able to",
+   "lb": "hie wäert kënnen"
+  },
+  "participle": {
+   "en": "",
+   "lb": ""
+  }
+ },
+ {
+  "id": "a1:423",
+  "infinitive": {
+   "en": "must",
+   "lb": "mussen"
+  },
+  "present": {
+   "en": "I must · he must",
+   "lb": "ech muss · hie muss"
+  },
+  "continuous": {
+   "en": "",
+   "lb": ""
+  },
+  "past": {
+   "en": "he had to",
+   "lb": "hie musst"
+  },
+  "perfect": {
+   "en": "he has had to",
+   "lb": "hien huet missen"
+  },
+  "future": {
+   "en": "he will have to",
+   "lb": "hie wäert mussen"
+  },
+  "participle": {
+   "en": "",
+   "lb": ""
+  }
+ },
+ {
+  "id": "a1:564",
+  "infinitive": {
+   "en": "should",
+   "lb": "sollen"
+  },
+  "present": {
+   "en": "I should · he should",
+   "lb": "ech sollt · hie sollt"
+  },
+  "continuous": {
+   "en": "",
+   "lb": ""
+  },
+  "past": {
+   "en": "he should have (+ participle)",
+   "lb": "hien hätt sollen (+ Infinitiv)"
+  },
+  "perfect": {
+   "en": "",
+   "lb": ""
+  },
+  "future": {
+   "en": "",
+   "lb": ""
+  },
+  "participle": {
+   "en": "",
+   "lb": ""
+  }
+ },
+ {
+  "id": "a2:125",
+  "infinitive": {
+   "en": "arise",
+   "lb": "entstoen"
+  },
+  "present": {
+   "en": "it arises",
+   "lb": "et entsteet"
+  },
+  "continuous": {
+   "en": "it is arising",
+   "lb": "et entsteet grad"
+  },
+  "past": {
+   "en": "it arose",
+   "lb": "et entstoung"
+  },
+  "perfect": {
+   "en": "it has arisen",
+   "lb": "et ass entstanen"
+  },
+  "future": {
+   "en": "it will arise",
+   "lb": "et wäert entstoen"
+  },
+  "participle": {
+   "en": "arisen",
+   "lb": "entstanen"
+  }
+ },
+ {
+  "id": "b2:717",
+  "infinitive": {
+   "en": "bear",
+   "lb": "erdroen • droen"
+  },
+  "present": {
+   "en": "I bear · he bears",
+   "lb": "ech erdroen · hien erdréit"
+  },
+  "continuous": {
+   "en": "he is bearing",
+   "lb": "hien erdréit grad"
+  },
+  "past": {
+   "en": "he bore",
+   "lb": "hien huet erdroen"
+  },
+  "perfect": {
+   "en": "he has borne",
+   "lb": "hien huet erdroen"
+  },
+  "future": {
+   "en": "he will bear",
+   "lb": "hie wäert erdroen"
+  },
+  "participle": {
+   "en": "borne",
+   "lb": "erdroen"
+  }
+ },
+ {
+  "id": "b1:2178",
+  "infinitive": {
+   "en": "beat",
+   "lb": "schloen"
+  },
+  "present": {
+   "en": "I beat · he beats",
+   "lb": "ech schloen · hie schléit"
+  },
+  "continuous": {
+   "en": "he is beating",
+   "lb": "hie schléit grad"
+  },
+  "past": {
+   "en": "he beat",
+   "lb": "hien huet geschloen"
+  },
+  "perfect": {
+   "en": "he has beaten",
+   "lb": "hien huet geschloen"
+  },
+  "future": {
+   "en": "he will beat",
+   "lb": "hie wäert schloen"
+  },
+  "participle": {
+   "en": "beaten",
+   "lb": "geschloen"
+  }
+ },
+ {
+  "id": "a1:657",
+  "infinitive": {
+   "en": "become",
+   "lb": "ginn"
+  },
+  "present": {
+   "en": "I become · he becomes",
+   "lb": "ech ginn · hie gëtt"
+  },
+  "continuous": {
+   "en": "he is becoming",
+   "lb": "hie gëtt grad"
+  },
+  "past": {
+   "en": "he became",
+   "lb": "hie gouf"
+  },
+  "perfect": {
+   "en": "he has become",
+   "lb": "hien ass ginn"
+  },
+  "future": {
+   "en": "he will become",
+   "lb": "hie wäert ginn"
+  },
+  "participle": {
+   "en": "become",
+   "lb": "ginn"
+  }
+ },
+ {
+  "id": "a1:77",
+  "infinitive": {
+   "en": "begin",
+   "lb": "ufänken"
+  },
+  "present": {
+   "en": "I begin · he begins",
+   "lb": "ech fänken un · hie fänkt un"
+  },
+  "continuous": {
+   "en": "he is beginning",
+   "lb": "hie fänkt grad un"
+  },
+  "past": {
+   "en": "he began",
+   "lb": "hien huet ugefaangen"
+  },
+  "perfect": {
+   "en": "he has begun",
+   "lb": "hien huet ugefaangen"
+  },
+  "future": {
+   "en": "he will begin",
+   "lb": "hie wäert ufänken"
+  },
+  "participle": {
+   "en": "begun",
+   "lb": "ugefaangen"
+  }
+ },
+ {
+  "id": "b1:440",
+  "infinitive": {
+   "en": "bend",
+   "lb": "béien"
+  },
+  "present": {
+   "en": "I bend · he bends",
+   "lb": "ech béien · hie béit"
+  },
+  "continuous": {
+   "en": "he is bending",
+   "lb": "hie béit grad"
+  },
+  "past": {
+   "en": "he bent",
+   "lb": "hien huet gebéit"
+  },
+  "perfect": {
+   "en": "he has bent",
+   "lb": "hien huet gebéit"
+  },
+  "future": {
+   "en": "he will bend",
+   "lb": "hie wäert béien"
+  },
+  "participle": {
+   "en": "bent",
+   "lb": "gebéit"
+  }
+ },
+ {
+  "id": "b1:3246",
+  "infinitive": {
+   "en": "bet",
+   "lb": "wetten"
+  },
+  "present": {
+   "en": "I bet · he bets",
+   "lb": "ech wetten · hie wett"
+  },
+  "continuous": {
+   "en": "he is betting",
+   "lb": "hie wett grad"
+  },
+  "past": {
+   "en": "he bet",
+   "lb": "hien huet gewett"
+  },
+  "perfect": {
+   "en": "he has bet",
+   "lb": "hien huet gewett"
+  },
+  "future": {
+   "en": "he will bet",
+   "lb": "hie wäert wetten"
+  },
+  "participle": {
+   "en": "bet",
+   "lb": "gewett"
+  }
+ },
+ {
+  "id": "b2:2381",
+  "infinitive": {
+   "en": "bind",
+   "lb": "bannen"
+  },
+  "present": {
+   "en": "I bind · he binds",
+   "lb": "ech bannen · hie bënnt"
+  },
+  "continuous": {
+   "en": "he is binding",
+   "lb": "hie bënnt grad"
+  },
+  "past": {
+   "en": "he bound",
+   "lb": "hien huet gebonnen"
+  },
+  "perfect": {
+   "en": "he has bound",
+   "lb": "hien huet gebonnen"
+  },
+  "future": {
+   "en": "he will bind",
+   "lb": "hie wäert bannen"
+  },
+  "participle": {
+   "en": "bound",
+   "lb": "gebonnen"
+  }
+ },
+ {
+  "id": "a2:223",
+  "infinitive": {
+   "en": "bite",
+   "lb": "bäissen"
+  },
+  "present": {
+   "en": "I bite · he bites",
+   "lb": "ech bäissen · hie bäisst"
+  },
+  "continuous": {
+   "en": "he is biting",
+   "lb": "hie bäisst grad"
+  },
+  "past": {
+   "en": "he bit",
+   "lb": "hien huet gebass"
+  },
+  "perfect": {
+   "en": "he has bitten",
+   "lb": "hien huet gebass"
+  },
+  "future": {
+   "en": "he will bite",
+   "lb": "hie wäert bäissen"
+  },
+  "participle": {
+   "en": "bitten",
+   "lb": "gebass"
+  }
+ },
+ {
+  "id": "a2:271",
+  "infinitive": {
+   "en": "bleed",
+   "lb": "bludden"
+  },
+  "present": {
+   "en": "I bleed · he bleeds",
+   "lb": "ech bludden · hie blutt"
+  },
+  "continuous": {
+   "en": "he is bleeding",
+   "lb": "hie blutt grad"
+  },
+  "past": {
+   "en": "he bled",
+   "lb": "hien huet geblutt"
+  },
+  "perfect": {
+   "en": "he has bled",
+   "lb": "hien huet geblutt"
+  },
+  "future": {
+   "en": "he will bleed",
+   "lb": "hie wäert bludden"
+  },
+  "participle": {
+   "en": "bled",
+   "lb": "geblutt"
+  }
+ },
+ {
+  "id": "a2:259",
+  "infinitive": {
+   "en": "blow",
+   "lb": "blosen"
+  },
+  "present": {
+   "en": "I blow · he blows",
+   "lb": "ech blosen · hie bléist"
+  },
+  "continuous": {
+   "en": "he is blowing",
+   "lb": "hie bléist grad"
+  },
+  "past": {
+   "en": "he blew",
+   "lb": "hien huet geblosen"
+  },
+  "perfect": {
+   "en": "he has blown",
+   "lb": "hien huet geblosen"
+  },
+  "future": {
+   "en": "he will blow",
+   "lb": "hie wäert blosen"
+  },
+  "participle": {
+   "en": "blown",
+   "lb": "geblosen"
+  }
+ },
+ {
+  "id": "a2:763",
+  "infinitive": {
+   "en": "break",
+   "lb": "futti maachen • futti goen"
+  },
+  "present": {
+   "en": "I break · he breaks",
+   "lb": "ech maache futti · hie mécht futti"
+  },
+  "continuous": {
+   "en": "he is breaking",
+   "lb": "hie mécht grad futti"
+  },
+  "past": {
+   "en": "he broke",
+   "lb": "hien huet futti gemaach"
+  },
+  "perfect": {
+   "en": "he has broken",
+   "lb": "hien huet futti gemaach"
+  },
+  "future": {
+   "en": "he will break",
+   "lb": "hie wäert futti maachen"
+  },
+  "participle": {
+   "en": "broken",
+   "lb": "futti gemaach"
+  }
+ },
+ {
+  "id": "b2:1921",
+  "infinitive": {
+   "en": "breed",
+   "lb": "ziichten • sech vermeeren"
+  },
+  "present": {
+   "en": "I breed · he breeds",
+   "lb": "ech ziichten · hien ziicht"
+  },
+  "continuous": {
+   "en": "he is breeding",
+   "lb": "hien ziicht grad"
+  },
+  "past": {
+   "en": "he bred",
+   "lb": "hien huet geziicht"
+  },
+  "perfect": {
+   "en": "he has bred",
+   "lb": "hien huet geziicht"
+  },
+  "future": {
+   "en": "he will breed",
+   "lb": "hie wäert ziichten"
+  },
+  "participle": {
+   "en": "bred",
+   "lb": "geziicht"
+  }
+ },
+ {
+  "id": "a1:111",
+  "infinitive": {
+   "en": "bring",
+   "lb": "bréngen"
+  },
+  "present": {
+   "en": "I bring · he brings",
+   "lb": "ech bréngen · hie bréngt"
+  },
+  "continuous": {
+   "en": "he is bringing",
+   "lb": "hie bréngt grad"
+  },
+  "past": {
+   "en": "he brought",
+   "lb": "hien huet bruecht"
+  },
+  "perfect": {
+   "en": "he has brought",
+   "lb": "hien huet bruecht"
+  },
+  "future": {
+   "en": "he will bring",
+   "lb": "hie wäert bréngen"
+  },
+  "participle": {
+   "en": "brought",
+   "lb": "bruecht"
+  }
+ },
+ {
+  "id": "a2:206",
+  "infinitive": {
+   "en": "build",
+   "lb": "bauen"
+  },
+  "present": {
+   "en": "I build · he builds",
+   "lb": "ech bauen · hie baut"
+  },
+  "continuous": {
+   "en": "he is building",
+   "lb": "hie baut grad"
+  },
+  "past": {
+   "en": "he built",
+   "lb": "hien huet gebaut"
+  },
+  "perfect": {
+   "en": "he has built",
+   "lb": "hien huet gebaut"
+  },
+  "future": {
+   "en": "he will build",
+   "lb": "hie wäert bauen"
+  },
+  "participle": {
+   "en": "built",
+   "lb": "gebaut"
+  }
+ },
+ {
+  "id": "a2:289",
+  "infinitive": {
+   "en": "burn",
+   "lb": "brennen"
+  },
+  "present": {
+   "en": "I burn · he burns",
+   "lb": "ech brennen · hie brennt"
+  },
+  "continuous": {
+   "en": "he is burning",
+   "lb": "hie brennt grad"
+  },
+  "past": {
+   "en": "he burnt / burned",
+   "lb": "hien huet gebrannt"
+  },
+  "perfect": {
+   "en": "he has burnt / burned",
+   "lb": "hien huet gebrannt"
+  },
+  "future": {
+   "en": "he will burn",
+   "lb": "hie wäert brennen"
+  },
+  "participle": {
+   "en": "burnt / burned",
+   "lb": "gebrannt"
+  }
+ },
+ {
+  "id": "b1:2122",
+  "infinitive": {
+   "en": "burst",
+   "lb": "platzen"
+  },
+  "present": {
+   "en": "it bursts",
+   "lb": "et platzt"
+  },
+  "continuous": {
+   "en": "it is bursting",
+   "lb": "et platzt grad"
+  },
+  "past": {
+   "en": "it burst",
+   "lb": "et ass geplatzt"
+  },
+  "perfect": {
+   "en": "it has burst",
+   "lb": "et ass geplatzt"
+  },
+  "future": {
+   "en": "it will burst",
+   "lb": "et wäert platzen"
+  },
+  "participle": {
+   "en": "burst",
+   "lb": "geplatzt"
+  }
+ },
+ {
+  "id": "a1:307",
+  "infinitive": {
+   "en": "buy",
+   "lb": "kafen"
+  },
+  "present": {
+   "en": "I buy · he buys",
+   "lb": "ech kafen · hie keeft"
+  },
+  "continuous": {
+   "en": "he is buying",
+   "lb": "hie keeft grad"
+  },
+  "past": {
+   "en": "he bought",
+   "lb": "hien huet kaaft"
+  },
+  "perfect": {
+   "en": "he has bought",
+   "lb": "hien huet kaaft"
+  },
+  "future": {
+   "en": "he will buy",
+   "lb": "hie wäert kafen"
+  },
+  "participle": {
+   "en": "bought",
+   "lb": "kaaft"
+  }
+ },
+ {
+  "id": "a2:460",
+  "infinitive": {
+   "en": "catch",
+   "lb": "fänken"
+  },
+  "present": {
+   "en": "I catch · he catches",
+   "lb": "ech fänken · hie fänkt"
+  },
+  "continuous": {
+   "en": "he is catching",
+   "lb": "hie fänkt grad"
+  },
+  "past": {
+   "en": "he caught",
+   "lb": "hien huet gefaangen"
+  },
+  "perfect": {
+   "en": "he has caught",
+   "lb": "hien huet gefaangen"
+  },
+  "future": {
+   "en": "he will catch",
+   "lb": "hie wäert fänken"
+  },
+  "participle": {
+   "en": "caught",
+   "lb": "gefaangen"
+  }
+ },
+ {
+  "id": "a2:1549",
+  "infinitive": {
+   "en": "choose",
+   "lb": "wielen • auswielen"
+  },
+  "present": {
+   "en": "I choose · he chooses",
+   "lb": "ech wielen · hie wielt"
+  },
+  "continuous": {
+   "en": "he is choosing",
+   "lb": "hie wielt grad"
+  },
+  "past": {
+   "en": "he chose",
+   "lb": "hien huet gewielt"
+  },
+  "perfect": {
+   "en": "he has chosen",
+   "lb": "hien huet gewielt"
+  },
+  "future": {
+   "en": "he will choose",
+   "lb": "hie wäert wielen"
+  },
+  "participle": {
+   "en": "chosen",
+   "lb": "gewielt"
+  }
+ },
+ {
+  "id": "b2:2697",
+  "infinitive": {
+   "en": "cling",
+   "lb": "sech klameren"
+  },
+  "present": {
+   "en": "I cling · he clings",
+   "lb": "ech klamere mech · hie klamert sech"
+  },
+  "continuous": {
+   "en": "he is clinging",
+   "lb": "hie klamert sech grad"
+  },
+  "past": {
+   "en": "he clung",
+   "lb": "hien huet sech geklamert"
+  },
+  "perfect": {
+   "en": "he has clung",
+   "lb": "hien huet sech geklamert"
+  },
+  "future": {
+   "en": "he will cling",
+   "lb": "hie wäert sech klameren"
+  },
+  "participle": {
+   "en": "clung",
+   "lb": "geklamert"
+  }
+ },
+ {
+  "id": "a1:318",
+  "infinitive": {
+   "en": "come",
+   "lb": "kommen"
+  },
+  "present": {
+   "en": "I come · he comes",
+   "lb": "ech kommen · hie kënnt"
+  },
+  "continuous": {
+   "en": "he is coming",
+   "lb": "hie kënnt grad"
+  },
+  "past": {
+   "en": "he came",
+   "lb": "hie koum"
+  },
+  "perfect": {
+   "en": "he has come",
+   "lb": "hien ass komm"
+  },
+  "future": {
+   "en": "he will come",
+   "lb": "hie wäert kommen"
+  },
+  "participle": {
+   "en": "come",
+   "lb": "komm"
+  }
+ },
+ {
+  "id": "a1:320",
+  "infinitive": {
+   "en": "cost",
+   "lb": "kaschten"
+  },
+  "present": {
+   "en": "it costs",
+   "lb": "et kascht"
+  },
+  "continuous": {
+   "en": "",
+   "lb": ""
+  },
+  "past": {
+   "en": "it cost",
+   "lb": "et huet kascht"
+  },
+  "perfect": {
+   "en": "it has cost",
+   "lb": "et huet kascht"
+  },
+  "future": {
+   "en": "it will cost",
+   "lb": "et wäert kaschten"
+  },
+  "participle": {
+   "en": "cost",
+   "lb": "kascht"
+  }
+ },
+ {
+  "id": "a2:1241",
+  "infinitive": {
+   "en": "cut",
+   "lb": "schneiden"
+  },
+  "present": {
+   "en": "I cut · he cuts",
+   "lb": "ech schneiden · hie schneit"
+  },
+  "continuous": {
+   "en": "he is cutting",
+   "lb": "hie schneit grad"
+  },
+  "past": {
+   "en": "he cut",
+   "lb": "hien huet geschnidden"
+  },
+  "perfect": {
+   "en": "he has cut",
+   "lb": "hien huet geschnidden"
+  },
+  "future": {
+   "en": "he will cut",
+   "lb": "hie wäert schneiden"
+  },
+  "participle": {
+   "en": "cut",
+   "lb": "geschnidden"
+  }
+ },
+ {
+  "id": "a2:600",
+  "infinitive": {
+   "en": "dig",
+   "lb": "gruewen"
+  },
+  "present": {
+   "en": "I dig · he digs",
+   "lb": "ech gruewen · hie grueft"
+  },
+  "continuous": {
+   "en": "he is digging",
+   "lb": "hie grueft grad"
+  },
+  "past": {
+   "en": "he dug",
+   "lb": "hien huet gegruewen"
+  },
+  "perfect": {
+   "en": "he has dug",
+   "lb": "hien huet gegruewen"
+  },
+  "future": {
+   "en": "he will dig",
+   "lb": "hie wäert gruewen"
+  },
+  "participle": {
+   "en": "dug",
+   "lb": "gegruewen"
+  }
+ },
+ {
+  "id": "b1:2857",
+  "infinitive": {
+   "en": "dive",
+   "lb": "dauchen"
+  },
+  "present": {
+   "en": "I dive · he dives",
+   "lb": "ech dauchen · hien daucht"
+  },
+  "continuous": {
+   "en": "he is diving",
+   "lb": "hien daucht grad"
+  },
+  "past": {
+   "en": "he dived",
+   "lb": "hien ass gedaucht"
+  },
+  "perfect": {
+   "en": "he has dived",
+   "lb": "hien ass gedaucht"
+  },
+  "future": {
+   "en": "he will dive",
+   "lb": "hie wäert dauchen"
+  },
+  "participle": {
+   "en": "dived",
+   "lb": "gedaucht"
+  }
+ },
+ {
+  "id": "a2:1595",
+  "infinitive": {
+   "en": "draw",
+   "lb": "zeechnen"
+  },
+  "present": {
+   "en": "I draw · he draws",
+   "lb": "ech zeechnen · hien zeechent"
+  },
+  "continuous": {
+   "en": "he is drawing",
+   "lb": "hien zeechent grad"
+  },
+  "past": {
+   "en": "he drew",
+   "lb": "hien huet gezeechent"
+  },
+  "perfect": {
+   "en": "he has drawn",
+   "lb": "hien huet gezeechent"
+  },
+  "future": {
+   "en": "he will draw",
+   "lb": "hie wäert zeechnen"
+  },
+  "participle": {
+   "en": "drawn",
+   "lb": "gezeechent"
+  }
+ },
+ {
+  "id": "a2:1465",
+  "infinitive": {
+   "en": "dream",
+   "lb": "dreemen"
+  },
+  "present": {
+   "en": "I dream · he dreams",
+   "lb": "ech dreemen · hien dreemt"
+  },
+  "continuous": {
+   "en": "he is dreaming",
+   "lb": "hien dreemt grad"
+  },
+  "past": {
+   "en": "he dreamt / dreamed",
+   "lb": "hien huet gedreemt"
+  },
+  "perfect": {
+   "en": "he has dreamt / dreamed",
+   "lb": "hien huet gedreemt"
+  },
+  "future": {
+   "en": "he will dream",
+   "lb": "hie wäert dreemen"
+  },
+  "participle": {
+   "en": "dreamt / dreamed",
+   "lb": "gedreemt"
+  }
+ },
+ {
+  "id": "a1:604",
+  "infinitive": {
+   "en": "drink",
+   "lb": "drénken"
+  },
+  "present": {
+   "en": "I drink · he drinks",
+   "lb": "ech drénken · hien drénkt"
+  },
+  "continuous": {
+   "en": "he is drinking",
+   "lb": "hien drénkt grad"
+  },
+  "past": {
+   "en": "he drank",
+   "lb": "hien huet gedronk"
+  },
+  "perfect": {
+   "en": "he has drunk",
+   "lb": "hien huet gedronk"
+  },
+  "future": {
+   "en": "he will drink",
+   "lb": "hie wäert drénken"
+  },
+  "participle": {
+   "en": "drunk",
+   "lb": "gedronk"
+  }
+ },
+ {
+  "id": "a1:172",
+  "infinitive": {
+   "en": "drive",
+   "lb": "fueren"
+  },
+  "present": {
+   "en": "I drive · he drives",
+   "lb": "ech fueren · hie fiert"
+  },
+  "continuous": {
+   "en": "he is driving",
+   "lb": "hie fiert grad"
+  },
+  "past": {
+   "en": "he drove",
+   "lb": "hien ass gefuer"
+  },
+  "perfect": {
+   "en": "he has driven",
+   "lb": "hien ass gefuer"
+  },
+  "future": {
+   "en": "he will drive",
+   "lb": "hie wäert fueren"
+  },
+  "participle": {
+   "en": "driven",
+   "lb": "gefuer"
+  }
+ },
+ {
+  "id": "a1:690",
+  "infinitive": {
+   "en": "eat",
+   "lb": "iessen"
+  },
+  "present": {
+   "en": "I eat · he eats",
+   "lb": "ech iessen · hien ësst"
+  },
+  "continuous": {
+   "en": "he is eating",
+   "lb": "hien ësst grad"
+  },
+  "past": {
+   "en": "he ate",
+   "lb": "hien huet giess"
+  },
+  "perfect": {
+   "en": "he has eaten",
+   "lb": "hien huet giess"
+  },
+  "future": {
+   "en": "he will eat",
+   "lb": "hie wäert iessen"
+  },
+  "participle": {
+   "en": "eaten",
+   "lb": "giess"
+  }
+ },
+ {
+  "id": "a2:456",
+  "infinitive": {
+   "en": "fall",
+   "lb": "falen"
+  },
+  "present": {
+   "en": "I fall · he falls",
+   "lb": "ech falen · hie fält"
+  },
+  "continuous": {
+   "en": "he is falling",
+   "lb": "hie fält grad"
+  },
+  "past": {
+   "en": "he fell",
+   "lb": "hie foul"
+  },
+  "perfect": {
+   "en": "he has fallen",
+   "lb": "hien ass gefall"
+  },
+  "future": {
+   "en": "he will fall",
+   "lb": "hie wäert falen"
+  },
+  "participle": {
+   "en": "fallen",
+   "lb": "gefall"
+  }
+ },
+ {
+  "id": "a2:549",
+  "infinitive": {
+   "en": "feed",
+   "lb": "fidderen"
+  },
+  "present": {
+   "en": "I feed · he feeds",
+   "lb": "ech fidderen · hie fiddert"
+  },
+  "continuous": {
+   "en": "he is feeding",
+   "lb": "hie fiddert grad"
+  },
+  "past": {
+   "en": "he fed",
+   "lb": "hien huet gefiddert"
+  },
+  "perfect": {
+   "en": "he has fed",
+   "lb": "hien huet gefiddert"
+  },
+  "future": {
+   "en": "he will feed",
+   "lb": "hie wäert fidderen"
+  },
+  "participle": {
+   "en": "fed",
+   "lb": "gefiddert"
+  }
+ },
+ {
+  "id": "a2:538",
+  "infinitive": {
+   "en": "feel",
+   "lb": "spieren • fillen"
+  },
+  "present": {
+   "en": "I feel · he feels",
+   "lb": "ech spieren · hie spiert"
+  },
+  "continuous": {
+   "en": "he is feeling",
+   "lb": "hie spiert grad"
+  },
+  "past": {
+   "en": "he felt",
+   "lb": "hien huet gespiert"
+  },
+  "perfect": {
+   "en": "he has felt",
+   "lb": "hien huet gespiert"
+  },
+  "future": {
+   "en": "he will feel",
+   "lb": "hie wäert spieren"
+  },
+  "participle": {
+   "en": "felt",
+   "lb": "gespiert"
+  }
+ },
+ {
+  "id": "b1:1460",
+  "infinitive": {
+   "en": "fight",
+   "lb": "kämpfen"
+  },
+  "present": {
+   "en": "I fight · he fights",
+   "lb": "ech kämpfen · hie kämpft"
+  },
+  "continuous": {
+   "en": "he is fighting",
+   "lb": "hie kämpft grad"
+  },
+  "past": {
+   "en": "he fought",
+   "lb": "hien huet gekämpft"
+  },
+  "perfect": {
+   "en": "he has fought",
+   "lb": "hien huet gekämpft"
+  },
+  "future": {
+   "en": "he will fight",
+   "lb": "hie wäert kämpfen"
+  },
+  "participle": {
+   "en": "fought",
+   "lb": "gekämpft"
+  }
+ },
+ {
+  "id": "a1:187",
+  "infinitive": {
+   "en": "find",
+   "lb": "fannen"
+  },
+  "present": {
+   "en": "I find · he finds",
+   "lb": "ech fannen · hie fënnt"
+  },
+  "continuous": {
+   "en": "he is finding",
+   "lb": "hie fënnt grad"
+  },
+  "past": {
+   "en": "he found",
+   "lb": "hien huet fonnt"
+  },
+  "perfect": {
+   "en": "he has found",
+   "lb": "hien huet fonnt"
+  },
+  "future": {
+   "en": "he will find",
+   "lb": "hie wäert fannen"
+  },
+  "participle": {
+   "en": "found",
+   "lb": "fonnt"
+  }
+ },
+ {
+  "id": "a1:471",
+  "infinitive": {
+   "en": "fit",
+   "lb": "passen"
+  },
+  "present": {
+   "en": "it fits",
+   "lb": "et passt"
+  },
+  "continuous": {
+   "en": "",
+   "lb": ""
+  },
+  "past": {
+   "en": "it fitted",
+   "lb": "et huet gepasst"
+  },
+  "perfect": {
+   "en": "it has fitted",
+   "lb": "et huet gepasst"
+  },
+  "future": {
+   "en": "it will fit",
+   "lb": "et wäert passen"
+  },
+  "participle": {
+   "en": "fitted",
+   "lb": "gepasst"
+  }
+ },
+ {
+  "id": "b1:910",
+  "infinitive": {
+   "en": "flee",
+   "lb": "flüchten • fortlafen"
+  },
+  "present": {
+   "en": "I flee · he flees",
+   "lb": "ech flüchten · hie flücht"
+  },
+  "continuous": {
+   "en": "he is fleeing",
+   "lb": "hie flücht grad"
+  },
+  "past": {
+   "en": "he fled",
+   "lb": "hien ass geflücht"
+  },
+  "perfect": {
+   "en": "he has fled",
+   "lb": "hien ass geflücht"
+  },
+  "future": {
+   "en": "he will flee",
+   "lb": "hie wäert flüchten"
+  },
+  "participle": {
+   "en": "fled",
+   "lb": "geflücht"
+  }
+ },
+ {
+  "id": "a1:192",
+  "infinitive": {
+   "en": "fly",
+   "lb": "fléien"
+  },
+  "present": {
+   "en": "I fly · he flies",
+   "lb": "ech fléien · hie flitt"
+  },
+  "continuous": {
+   "en": "he is flying",
+   "lb": "hie flitt grad"
+  },
+  "past": {
+   "en": "he flew",
+   "lb": "hien ass geflunn"
+  },
+  "perfect": {
+   "en": "he has flown",
+   "lb": "hien ass geflunn"
+  },
+  "future": {
+   "en": "he will fly",
+   "lb": "hie wäert fléien"
+  },
+  "participle": {
+   "en": "flown",
+   "lb": "geflunn"
+  }
+ },
+ {
+  "id": "a2:1508",
+  "infinitive": {
+   "en": "forbid",
+   "lb": "verbidden"
+  },
+  "present": {
+   "en": "I forbid · he forbids",
+   "lb": "ech verbidden · hie verbitt"
+  },
+  "continuous": {
+   "en": "he is forbidding",
+   "lb": "hie verbitt grad"
+  },
+  "past": {
+   "en": "he forbade",
+   "lb": "hien huet verbueden"
+  },
+  "perfect": {
+   "en": "he has forbidden",
+   "lb": "hien huet verbueden"
+  },
+  "future": {
+   "en": "he will forbid",
+   "lb": "hie wäert verbidden"
+  },
+  "participle": {
+   "en": "forbidden",
+   "lb": "verbueden"
+  }
+ },
+ {
+  "id": "b2:1985",
+  "infinitive": {
+   "en": "foresee",
+   "lb": "virausgesinn"
+  },
+  "present": {
+   "en": "I foresee · he foresees",
+   "lb": "ech gesi viraus · hie gesäit viraus"
+  },
+  "continuous": {
+   "en": "he is foreseeing",
+   "lb": "hie gesäit grad viraus"
+  },
+  "past": {
+   "en": "he foresaw",
+   "lb": "hie gesouch viraus"
+  },
+  "perfect": {
+   "en": "he has foreseen",
+   "lb": "hien huet virausgesinn"
+  },
+  "future": {
+   "en": "he will foresee",
+   "lb": "hie wäert virausgesinn"
+  },
+  "participle": {
+   "en": "foreseen",
+   "lb": "virausgesinn"
+  }
+ },
+ {
+  "id": "a2:1513",
+  "infinitive": {
+   "en": "forget",
+   "lb": "vergiessen"
+  },
+  "present": {
+   "en": "I forget · he forgets",
+   "lb": "ech vergiessen · hie vergësst"
+  },
+  "continuous": {
+   "en": "he is forgetting",
+   "lb": "hie vergësst grad"
+  },
+  "past": {
+   "en": "he forgot",
+   "lb": "hien huet vergiess"
+  },
+  "perfect": {
+   "en": "he has forgotten",
+   "lb": "hien huet vergiess"
+  },
+  "future": {
+   "en": "he will forget",
+   "lb": "hie wäert vergiessen"
+  },
+  "participle": {
+   "en": "forgotten",
+   "lb": "vergiess"
+  }
+ },
+ {
+  "id": "b1:3130",
+  "infinitive": {
+   "en": "forgive",
+   "lb": "verzeien • entschëllegen"
+  },
+  "present": {
+   "en": "I forgive · he forgives",
+   "lb": "ech verzeien · hie verzeit"
+  },
+  "continuous": {
+   "en": "he is forgiving",
+   "lb": "hie verzeit grad"
+  },
+  "past": {
+   "en": "he forgave",
+   "lb": "hien huet verzien"
+  },
+  "perfect": {
+   "en": "he has forgiven",
+   "lb": "hien huet verzien"
+  },
+  "future": {
+   "en": "he will forgive",
+   "lb": "hie wäert verzeien"
+  },
+  "participle": {
+   "en": "forgiven",
+   "lb": "verzien"
+  }
+ },
+ {
+  "id": "a2:527",
+  "infinitive": {
+   "en": "freeze",
+   "lb": "fréieren"
+  },
+  "present": {
+   "en": "I freeze · he freezes",
+   "lb": "ech fréieren · hie fréiert"
+  },
+  "continuous": {
+   "en": "he is freezing",
+   "lb": "hie fréiert grad"
+  },
+  "past": {
+   "en": "he froze",
+   "lb": "hien huet gefruer"
+  },
+  "perfect": {
+   "en": "he has frozen",
+   "lb": "hien huet gefruer"
+  },
+  "future": {
+   "en": "he will freeze",
+   "lb": "hie wäert fréieren"
+  },
+  "participle": {
+   "en": "frozen",
+   "lb": "gefruer"
+  }
+ },
+ {
+  "id": "a1:82",
+  "infinitive": {
+   "en": "get",
+   "lb": "kréien"
+  },
+  "present": {
+   "en": "I get · he gets",
+   "lb": "ech kréien · hie kritt"
+  },
+  "continuous": {
+   "en": "he is getting",
+   "lb": "hie kritt grad"
+  },
+  "past": {
+   "en": "he got",
+   "lb": "hie krut"
+  },
+  "perfect": {
+   "en": "he has got",
+   "lb": "hien huet kritt"
+  },
+  "future": {
+   "en": "he will get",
+   "lb": "hie wäert kréien"
+  },
+  "participle": {
+   "en": "got",
+   "lb": "kritt"
+  }
+ },
+ {
+  "id": "a1:223",
+  "infinitive": {
+   "en": "give",
+   "lb": "ginn"
+  },
+  "present": {
+   "en": "I give · he gives",
+   "lb": "ech ginn · hie gëtt"
+  },
+  "continuous": {
+   "en": "he is giving",
+   "lb": "hie gëtt grad"
+  },
+  "past": {
+   "en": "he gave",
+   "lb": "hie gouf"
+  },
+  "perfect": {
+   "en": "he has given",
+   "lb": "hien huet ginn"
+  },
+  "future": {
+   "en": "he will give",
+   "lb": "hie wäert ginn"
+  },
+  "participle": {
+   "en": "given",
+   "lb": "ginn"
+  }
+ },
+ {
+  "id": "a1:227",
+  "infinitive": {
+   "en": "go",
+   "lb": "goen"
+  },
+  "present": {
+   "en": "I go · he goes",
+   "lb": "ech ginn · hie geet"
+  },
+  "continuous": {
+   "en": "he is going",
+   "lb": "hie geet grad"
+  },
+  "past": {
+   "en": "he went",
+   "lb": "hie goung"
+  },
+  "perfect": {
+   "en": "he has gone",
+   "lb": "hien ass gaangen"
+  },
+  "future": {
+   "en": "he will go",
+   "lb": "hie wäert goen"
+  },
+  "participle": {
+   "en": "gone",
+   "lb": "gaangen"
+  }
+ },
+ {
+  "id": "b1:1817",
+  "infinitive": {
+   "en": "grind",
+   "lb": "muelen"
+  },
+  "present": {
+   "en": "I grind · he grinds",
+   "lb": "ech muelen · hie muelt"
+  },
+  "continuous": {
+   "en": "he is grinding",
+   "lb": "hie muelt grad"
+  },
+  "past": {
+   "en": "he ground",
+   "lb": "hien huet gemuel"
+  },
+  "perfect": {
+   "en": "he has ground",
+   "lb": "hien huet gemuel"
+  },
+  "future": {
+   "en": "he will grind",
+   "lb": "hie wäert muelen"
+  },
+  "participle": {
+   "en": "ground",
+   "lb": "gemuel"
+  }
+ },
+ {
+  "id": "a2:1547",
+  "infinitive": {
+   "en": "grow",
+   "lb": "wuessen"
+  },
+  "present": {
+   "en": "I grow · he grows",
+   "lb": "ech wuessen · hie wiisst"
+  },
+  "continuous": {
+   "en": "he is growing",
+   "lb": "hie wiisst grad"
+  },
+  "past": {
+   "en": "he grew",
+   "lb": "hien ass gewuess"
+  },
+  "perfect": {
+   "en": "he has grown",
+   "lb": "hien ass gewuess"
+  },
+  "future": {
+   "en": "he will grow",
+   "lb": "hie wäert wuessen"
+  },
+  "participle": {
+   "en": "grown",
+   "lb": "gewuess"
+  }
+ },
+ {
+  "id": "a2:631",
+  "infinitive": {
+   "en": "hang",
+   "lb": "hänken"
+  },
+  "present": {
+   "en": "I hang · he hangs",
+   "lb": "ech hänken · hien hänkt"
+  },
+  "continuous": {
+   "en": "he is hanging",
+   "lb": "hien hänkt grad"
+  },
+  "past": {
+   "en": "he hung",
+   "lb": "hien houng"
+  },
+  "perfect": {
+   "en": "he has hung",
+   "lb": "hien huet gehaangen"
+  },
+  "future": {
+   "en": "he will hang",
+   "lb": "hie wäert hänken"
+  },
+  "participle": {
+   "en": "hung",
+   "lb": "gehaangen"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "hear",
+   "lb": "héieren"
+  },
+  "present": {
+   "en": "I hear · he hears",
+   "lb": "ech héieren · hien héiert"
+  },
+  "continuous": {
+   "en": "",
+   "lb": ""
+  },
+  "past": {
+   "en": "he heard",
+   "lb": "hien huet héieren"
+  },
+  "perfect": {
+   "en": "he has heard",
+   "lb": "hien huet héieren"
+  },
+  "future": {
+   "en": "he will hear",
+   "lb": "hie wäert héieren"
+  },
+  "participle": {
+   "en": "heard",
+   "lb": "héieren"
+  }
+ },
+ {
+  "id": "a2:1525",
+  "infinitive": {
+   "en": "hide",
+   "lb": "verstoppen"
+  },
+  "present": {
+   "en": "I hide · he hides",
+   "lb": "ech verstoppen · hie verstoppt"
+  },
+  "continuous": {
+   "en": "he is hiding",
+   "lb": "hie verstoppt grad"
+  },
+  "past": {
+   "en": "he hid",
+   "lb": "hien huet verstoppt"
+  },
+  "perfect": {
+   "en": "he has hidden",
+   "lb": "hien huet verstoppt"
+  },
+  "future": {
+   "en": "he will hide",
+   "lb": "hie wäert verstoppen"
+  },
+  "participle": {
+   "en": "hidden",
+   "lb": "verstoppt"
+  }
+ },
+ {
+  "id": "a2:1225",
+  "infinitive": {
+   "en": "hit",
+   "lb": "schloen • treffen"
+  },
+  "present": {
+   "en": "I hit · he hits",
+   "lb": "ech schloen · hie schléit"
+  },
+  "continuous": {
+   "en": "he is hitting",
+   "lb": "hie schléit grad"
+  },
+  "past": {
+   "en": "he hit",
+   "lb": "hien huet geschloen"
+  },
+  "perfect": {
+   "en": "he has hit",
+   "lb": "hien huet geschloen"
+  },
+  "future": {
+   "en": "he will hit",
+   "lb": "hie wäert schloen"
+  },
+  "participle": {
+   "en": "hit",
+   "lb": "geschloen"
+  }
+ },
+ {
+  "id": "a1:265",
+  "infinitive": {
+   "en": "hold",
+   "lb": "halen"
+  },
+  "present": {
+   "en": "I hold · he holds",
+   "lb": "ech halen · hien hält"
+  },
+  "continuous": {
+   "en": "he is holding",
+   "lb": "hien hält grad"
+  },
+  "past": {
+   "en": "he held",
+   "lb": "hien houl"
+  },
+  "perfect": {
+   "en": "he has held",
+   "lb": "hien huet gehalen"
+  },
+  "future": {
+   "en": "he will hold",
+   "lb": "hie wäert halen"
+  },
+  "participle": {
+   "en": "held",
+   "lb": "gehalen"
+  }
+ },
+ {
+  "id": "a2:1569",
+  "infinitive": {
+   "en": "hurt",
+   "lb": "verletzen • wéidoen"
+  },
+  "present": {
+   "en": "I hurt · he hurts",
+   "lb": "ech verletzen · hie verletzt"
+  },
+  "continuous": {
+   "en": "he is hurting",
+   "lb": "hie verletzt grad"
+  },
+  "past": {
+   "en": "he hurt",
+   "lb": "hien huet verletzt"
+  },
+  "perfect": {
+   "en": "he has hurt",
+   "lb": "hien huet verletzt"
+  },
+  "future": {
+   "en": "he will hurt",
+   "lb": "hie wäert verletzen"
+  },
+  "participle": {
+   "en": "hurt",
+   "lb": "verletzt"
+  }
+ },
+ {
+  "id": "a2:221",
+  "infinitive": {
+   "en": "keep",
+   "lb": "behalen"
+  },
+  "present": {
+   "en": "I keep · he keeps",
+   "lb": "ech behalen · hie behält"
+  },
+  "continuous": {
+   "en": "he is keeping",
+   "lb": "hie behält grad"
+  },
+  "past": {
+   "en": "he kept",
+   "lb": "hien huet behalen"
+  },
+  "perfect": {
+   "en": "he has kept",
+   "lb": "hien huet behalen"
+  },
+  "future": {
+   "en": "he will keep",
+   "lb": "hie wäert behalen"
+  },
+  "participle": {
+   "en": "kept",
+   "lb": "behalen"
+  }
+ },
+ {
+  "id": "a2:822",
+  "infinitive": {
+   "en": "kneel",
+   "lb": "knéien"
+  },
+  "present": {
+   "en": "I kneel · he kneels",
+   "lb": "ech knéien · hie knéit"
+  },
+  "continuous": {
+   "en": "he is kneeling",
+   "lb": "hie knéit grad"
+  },
+  "past": {
+   "en": "he knelt",
+   "lb": "hien huet geknéit"
+  },
+  "perfect": {
+   "en": "he has knelt",
+   "lb": "hien huet geknéit"
+  },
+  "future": {
+   "en": "he will kneel",
+   "lb": "hie wäert knéien"
+  },
+  "participle": {
+   "en": "knelt",
+   "lb": "geknéit"
+  }
+ },
+ {
+  "id": "a1:311",
+  "infinitive": {
+   "en": "know",
+   "lb": "wëssen • kennen"
+  },
+  "present": {
+   "en": "I know · he knows",
+   "lb": "ech weess · hie weess"
+  },
+  "continuous": {
+   "en": "",
+   "lb": ""
+  },
+  "past": {
+   "en": "he knew",
+   "lb": "hie wousst"
+  },
+  "perfect": {
+   "en": "he has known",
+   "lb": "hien huet gewosst"
+  },
+  "future": {
+   "en": "he will know",
+   "lb": "hie wäert wëssen"
+  },
+  "participle": {
+   "en": "known",
+   "lb": "gewosst"
+  }
+ },
+ {
+  "id": "a2:889",
+  "infinitive": {
+   "en": "lay",
+   "lb": "leeën"
+  },
+  "present": {
+   "en": "I lay · he lays",
+   "lb": "ech leeën · hie leet"
+  },
+  "continuous": {
+   "en": "he is laying",
+   "lb": "hie leet grad"
+  },
+  "past": {
+   "en": "he laid",
+   "lb": "hien huet geluecht"
+  },
+  "perfect": {
+   "en": "he has laid",
+   "lb": "hien huet geluecht"
+  },
+  "future": {
+   "en": "he will lay",
+   "lb": "hie wäert leeën"
+  },
+  "participle": {
+   "en": "laid",
+   "lb": "geluecht"
+  }
+ },
+ {
+  "id": "a2:539",
+  "infinitive": {
+   "en": "lead",
+   "lb": "féieren"
+  },
+  "present": {
+   "en": "I lead · he leads",
+   "lb": "ech féieren · hie féiert"
+  },
+  "continuous": {
+   "en": "he is leading",
+   "lb": "hie féiert grad"
+  },
+  "past": {
+   "en": "he led",
+   "lb": "hien huet geféiert"
+  },
+  "perfect": {
+   "en": "he has led",
+   "lb": "hien huet geféiert"
+  },
+  "future": {
+   "en": "he will lead",
+   "lb": "hie wäert féieren"
+  },
+  "participle": {
+   "en": "led",
+   "lb": "geféiert"
+  }
+ },
+ {
+  "id": "b1:120",
+  "infinitive": {
+   "en": "lean",
+   "lb": "sech stäipen • sech leeën"
+  },
+  "present": {
+   "en": "I lean · he leans",
+   "lb": "ech stäipe mech · hie stäipt sech"
+  },
+  "continuous": {
+   "en": "he is leaning",
+   "lb": "hie stäipt sech grad"
+  },
+  "past": {
+   "en": "he leaned / leant",
+   "lb": "hien huet sech gestäipt"
+  },
+  "perfect": {
+   "en": "he has leaned / leant",
+   "lb": "hien huet sech gestäipt"
+  },
+  "future": {
+   "en": "he will lean",
+   "lb": "hie wäert sech stäipen"
+  },
+  "participle": {
+   "en": "leaned / leant",
+   "lb": "gestäipt"
+  }
+ },
+ {
+  "id": "a1:4",
+  "infinitive": {
+   "en": "learn",
+   "lb": "léieren"
+  },
+  "present": {
+   "en": "I learn · he learns",
+   "lb": "ech léieren · hie léiert"
+  },
+  "continuous": {
+   "en": "he is learning",
+   "lb": "hie léiert grad"
+  },
+  "past": {
+   "en": "he learnt / learned",
+   "lb": "hien huet geléiert"
+  },
+  "perfect": {
+   "en": "he has learnt / learned",
+   "lb": "hien huet geléiert"
+  },
+  "future": {
+   "en": "he will learn",
+   "lb": "hie wäert léieren"
+  },
+  "participle": {
+   "en": "learnt / learned",
+   "lb": "geléiert"
+  }
+ },
+ {
+  "id": "a2:2",
+  "infinitive": {
+   "en": "leave",
+   "lb": "fortfueren • verloossen"
+  },
+  "present": {
+   "en": "I leave · he leaves",
+   "lb": "ech fuere fort · hie fiert fort"
+  },
+  "continuous": {
+   "en": "he is leaving",
+   "lb": "hie fiert grad fort"
+  },
+  "past": {
+   "en": "he left",
+   "lb": "hien ass fortgefuer"
+  },
+  "perfect": {
+   "en": "he has left",
+   "lb": "hien ass fortgefuer"
+  },
+  "future": {
+   "en": "he will leave",
+   "lb": "hie wäert fortfueren"
+  },
+  "participle": {
+   "en": "left",
+   "lb": "fortgefuer"
+  }
+ },
+ {
+  "id": "a2:877",
+  "infinitive": {
+   "en": "lend",
+   "lb": "léinen"
+  },
+  "present": {
+   "en": "I lend · he lends",
+   "lb": "ech léinen · hie léint"
+  },
+  "continuous": {
+   "en": "he is lending",
+   "lb": "hie léint grad"
+  },
+  "past": {
+   "en": "he lent",
+   "lb": "hien huet geléint"
+  },
+  "perfect": {
+   "en": "he has lent",
+   "lb": "hien huet geléint"
+  },
+  "future": {
+   "en": "he will lend",
+   "lb": "hie wäert léinen"
+  },
+  "participle": {
+   "en": "lent",
+   "lb": "geléint"
+  }
+ },
+ {
+  "id": "a1:356",
+  "infinitive": {
+   "en": "let",
+   "lb": "loossen"
+  },
+  "present": {
+   "en": "I let · he lets",
+   "lb": "ech loossen · hie léisst"
+  },
+  "continuous": {
+   "en": "he is letting",
+   "lb": "hie léisst grad"
+  },
+  "past": {
+   "en": "he let",
+   "lb": "hien huet gelooss"
+  },
+  "perfect": {
+   "en": "he has let",
+   "lb": "hien huet gelooss"
+  },
+  "future": {
+   "en": "he will let",
+   "lb": "hie wäert loossen"
+  },
+  "participle": {
+   "en": "let",
+   "lb": "gelooss"
+  }
+ },
+ {
+  "id": "a1:377",
+  "infinitive": {
+   "en": "lie",
+   "lb": "leien"
+  },
+  "present": {
+   "en": "I lie · he lies",
+   "lb": "ech leien · hie läit"
+  },
+  "continuous": {
+   "en": "he is lying",
+   "lb": "hie läit grad"
+  },
+  "past": {
+   "en": "he lay",
+   "lb": "hie louch"
+  },
+  "perfect": {
+   "en": "he has lain",
+   "lb": "hien huet geleeën"
+  },
+  "future": {
+   "en": "he will lie",
+   "lb": "hie wäert leien"
+  },
+  "participle": {
+   "en": "lain",
+   "lb": "geleeën"
+  }
+ },
+ {
+  "id": "a2:75",
+  "infinitive": {
+   "en": "light",
+   "lb": "ustiechen • umaachen"
+  },
+  "present": {
+   "en": "I light · he lights",
+   "lb": "ech stiechen un · hie stécht un"
+  },
+  "continuous": {
+   "en": "he is lighting",
+   "lb": "hie stécht grad un"
+  },
+  "past": {
+   "en": "he lit",
+   "lb": "hie stouch un"
+  },
+  "perfect": {
+   "en": "he has lit",
+   "lb": "hien huet ugestach"
+  },
+  "future": {
+   "en": "he will light",
+   "lb": "hie wäert ustiechen"
+  },
+  "participle": {
+   "en": "lit",
+   "lb": "ugestach"
+  }
+ },
+ {
+  "id": "a1:620",
+  "infinitive": {
+   "en": "lose",
+   "lb": "verléieren"
+  },
+  "present": {
+   "en": "I lose · he loses",
+   "lb": "ech verléieren · hie verléiert"
+  },
+  "continuous": {
+   "en": "he is losing",
+   "lb": "hie verléiert grad"
+  },
+  "past": {
+   "en": "he lost",
+   "lb": "hien huet verluer"
+  },
+  "perfect": {
+   "en": "he has lost",
+   "lb": "hien huet verluer"
+  },
+  "future": {
+   "en": "he will lose",
+   "lb": "hie wäert verléieren"
+  },
+  "participle": {
+   "en": "lost",
+   "lb": "verluer"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "make",
+   "lb": "maachen • hierstellen"
+  },
+  "present": {
+   "en": "I make · he makes",
+   "lb": "ech maachen · hie mécht"
+  },
+  "continuous": {
+   "en": "he is making",
+   "lb": "hie mécht grad"
+  },
+  "past": {
+   "en": "he made",
+   "lb": "hien huet gemaach"
+  },
+  "perfect": {
+   "en": "he has made",
+   "lb": "hien huet gemaach"
+  },
+  "future": {
+   "en": "he will make",
+   "lb": "hie wäert maachen"
+  },
+  "participle": {
+   "en": "made",
+   "lb": "gemaach"
+  }
+ },
+ {
+  "id": "a1:75",
+  "infinitive": {
+   "en": "mean",
+   "lb": "mengen • bedeiten"
+  },
+  "present": {
+   "en": "I mean · he means",
+   "lb": "ech mengen · hie mengt"
+  },
+  "continuous": {
+   "en": "",
+   "lb": ""
+  },
+  "past": {
+   "en": "he meant",
+   "lb": "hien huet gemengt"
+  },
+  "perfect": {
+   "en": "he has meant",
+   "lb": "hien huet gemengt"
+  },
+  "future": {
+   "en": "he will mean",
+   "lb": "hie wäert mengen"
+  },
+  "participle": {
+   "en": "meant",
+   "lb": "gemengt"
+  }
+ },
+ {
+  "id": "a2:1300",
+  "infinitive": {
+   "en": "meet",
+   "lb": "treffen • begéinen"
+  },
+  "present": {
+   "en": "I meet · he meets",
+   "lb": "ech treffen · hien trëfft"
+  },
+  "continuous": {
+   "en": "he is meeting",
+   "lb": "hien trëfft grad"
+  },
+  "past": {
+   "en": "he met",
+   "lb": "hien huet getraff"
+  },
+  "perfect": {
+   "en": "he has met",
+   "lb": "hien huet getraff"
+  },
+  "future": {
+   "en": "he will meet",
+   "lb": "hie wäert treffen"
+  },
+  "participle": {
+   "en": "met",
+   "lb": "getraff"
+  }
+ },
+ {
+  "id": "b1:1396",
+  "infinitive": {
+   "en": "mislead",
+   "lb": "täuschen"
+  },
+  "present": {
+   "en": "I mislead · he misleads",
+   "lb": "ech täuschen · hien täuscht"
+  },
+  "continuous": {
+   "en": "he is misleading",
+   "lb": "hien täuscht grad"
+  },
+  "past": {
+   "en": "he misled",
+   "lb": "hien huet getäuscht"
+  },
+  "perfect": {
+   "en": "he has misled",
+   "lb": "hien huet getäuscht"
+  },
+  "future": {
+   "en": "he will mislead",
+   "lb": "hie wäert täuschen"
+  },
+  "participle": {
+   "en": "misled",
+   "lb": "getäuscht"
+  }
+ },
+ {
+  "id": "b1:1816",
+  "infinitive": {
+   "en": "mow",
+   "lb": "méien"
+  },
+  "present": {
+   "en": "I mow · he mows",
+   "lb": "ech méien · hie méit"
+  },
+  "continuous": {
+   "en": "he is mowing",
+   "lb": "hie méit grad"
+  },
+  "past": {
+   "en": "he mowed",
+   "lb": "hien huet geméit"
+  },
+  "perfect": {
+   "en": "he has mown / mowed",
+   "lb": "hien huet geméit"
+  },
+  "future": {
+   "en": "he will mow",
+   "lb": "hie wäert méien"
+  },
+  "participle": {
+   "en": "mown / mowed",
+   "lb": "geméit"
+  }
+ },
+ {
+  "id": "b1:2958",
+  "infinitive": {
+   "en": "overcome",
+   "lb": "iwwerwannen"
+  },
+  "present": {
+   "en": "I overcome · he overcomes",
+   "lb": "ech iwwerwannen · hien iwwerwënnt"
+  },
+  "continuous": {
+   "en": "he is overcoming",
+   "lb": "hien iwwerwënnt grad"
+  },
+  "past": {
+   "en": "he overcame",
+   "lb": "hien huet iwwerwonnen"
+  },
+  "perfect": {
+   "en": "he has overcome",
+   "lb": "hien huet iwwerwonnen"
+  },
+  "future": {
+   "en": "he will overcome",
+   "lb": "hie wäert iwwerwannen"
+  },
+  "participle": {
+   "en": "overcome",
+   "lb": "iwwerwonnen"
+  }
+ },
+ {
+  "id": "b1:3101",
+  "infinitive": {
+   "en": "oversleep",
+   "lb": "verschlofen"
+  },
+  "present": {
+   "en": "I oversleep · he oversleeps",
+   "lb": "ech verschlofen · hie verschléift"
+  },
+  "continuous": {
+   "en": "he is oversleeping",
+   "lb": "hie verschléift grad"
+  },
+  "past": {
+   "en": "he overslept",
+   "lb": "hien huet verschlof"
+  },
+  "perfect": {
+   "en": "he has overslept",
+   "lb": "hien huet verschlof"
+  },
+  "future": {
+   "en": "he will oversleep",
+   "lb": "hie wäert verschlofen"
+  },
+  "participle": {
+   "en": "overslept",
+   "lb": "verschlof"
+  }
+ },
+ {
+  "id": "b1:2948",
+  "infinitive": {
+   "en": "overtake",
+   "lb": "iwwerhuelen"
+  },
+  "present": {
+   "en": "I overtake · he overtakes",
+   "lb": "ech iwwerhuelen · hien iwwerhëlt"
+  },
+  "continuous": {
+   "en": "he is overtaking",
+   "lb": "hien iwwerhëlt grad"
+  },
+  "past": {
+   "en": "he overtook",
+   "lb": "hien huet iwwerholl"
+  },
+  "perfect": {
+   "en": "he has overtaken",
+   "lb": "hien huet iwwerholl"
+  },
+  "future": {
+   "en": "he will overtake",
+   "lb": "hie wäert iwwerhuelen"
+  },
+  "participle": {
+   "en": "overtaken",
+   "lb": "iwwerholl"
+  }
+ },
+ {
+  "id": "a1:778",
+  "infinitive": {
+   "en": "pay",
+   "lb": "bezuelen"
+  },
+  "present": {
+   "en": "I pay · he pays",
+   "lb": "ech bezuelen · hie bezilt"
+  },
+  "continuous": {
+   "en": "he is paying",
+   "lb": "hie bezilt grad"
+  },
+  "past": {
+   "en": "he paid",
+   "lb": "hien huet bezuelt"
+  },
+  "perfect": {
+   "en": "he has paid",
+   "lb": "hien huet bezuelt"
+  },
+  "future": {
+   "en": "he will pay",
+   "lb": "hie wäert bezuelen"
+  },
+  "participle": {
+   "en": "paid",
+   "lb": "bezuelt"
+  }
+ },
+ {
+  "id": "b1:424",
+  "infinitive": {
+   "en": "prove",
+   "lb": "beweisen"
+  },
+  "present": {
+   "en": "I prove · he proves",
+   "lb": "ech beweisen · hie beweist"
+  },
+  "continuous": {
+   "en": "he is proving",
+   "lb": "hie beweist grad"
+  },
+  "past": {
+   "en": "he proved",
+   "lb": "hien huet bewisen"
+  },
+  "perfect": {
+   "en": "he has proved / proven",
+   "lb": "hien huet bewisen"
+  },
+  "future": {
+   "en": "he will prove",
+   "lb": "hie wäert beweisen"
+  },
+  "participle": {
+   "en": "proved / proven",
+   "lb": "bewisen"
+  }
+ },
+ {
+  "id": "a1:363",
+  "infinitive": {
+   "en": "put",
+   "lb": "leeën • stellen"
+  },
+  "present": {
+   "en": "I put · he puts",
+   "lb": "ech leeën · hie leet"
+  },
+  "continuous": {
+   "en": "he is putting",
+   "lb": "hie leet grad"
+  },
+  "past": {
+   "en": "he put",
+   "lb": "hien huet geluecht"
+  },
+  "perfect": {
+   "en": "he has put",
+   "lb": "hien huet geluecht"
+  },
+  "future": {
+   "en": "he will put",
+   "lb": "hie wäert leeën"
+  },
+  "participle": {
+   "en": "put",
+   "lb": "geluecht"
+  }
+ },
+ {
+  "id": "a1:369",
+  "infinitive": {
+   "en": "read",
+   "lb": "liesen"
+  },
+  "present": {
+   "en": "I read · he reads",
+   "lb": "ech liesen · hie liest"
+  },
+  "continuous": {
+   "en": "he is reading",
+   "lb": "hie liest grad"
+  },
+  "past": {
+   "en": "he read",
+   "lb": "hien huet gelies"
+  },
+  "perfect": {
+   "en": "he has read",
+   "lb": "hien huet gelies"
+  },
+  "future": {
+   "en": "he will read",
+   "lb": "hie wäert liesen"
+  },
+  "participle": {
+   "en": "read",
+   "lb": "gelies"
+  }
+ },
+ {
+  "id": "a2:1150",
+  "infinitive": {
+   "en": "ride",
+   "lb": "reiden • fueren"
+  },
+  "present": {
+   "en": "I ride · he rides",
+   "lb": "ech reiden · hie reit"
+  },
+  "continuous": {
+   "en": "he is riding",
+   "lb": "hie reit grad"
+  },
+  "past": {
+   "en": "he rode",
+   "lb": "hien ass geridden"
+  },
+  "perfect": {
+   "en": "he has ridden",
+   "lb": "hien ass geridden"
+  },
+  "future": {
+   "en": "he will ride",
+   "lb": "hie wäert reiden"
+  },
+  "participle": {
+   "en": "ridden",
+   "lb": "geridden"
+  }
+ },
+ {
+  "id": "a2:817",
+  "infinitive": {
+   "en": "ring",
+   "lb": "schellen"
+  },
+  "present": {
+   "en": "I ring · he rings",
+   "lb": "ech schellen · hie schellt"
+  },
+  "continuous": {
+   "en": "he is ringing",
+   "lb": "hie schellt grad"
+  },
+  "past": {
+   "en": "he rang",
+   "lb": "hien huet geschellt"
+  },
+  "perfect": {
+   "en": "he has rung",
+   "lb": "hien huet geschellt"
+  },
+  "future": {
+   "en": "he will ring",
+   "lb": "hie wäert schellen"
+  },
+  "participle": {
+   "en": "rung",
+   "lb": "geschellt"
+  }
+ },
+ {
+  "id": "a2:116",
+  "infinitive": {
+   "en": "rise",
+   "lb": "opstoen • opgoen"
+  },
+  "present": {
+   "en": "I rise · he rises",
+   "lb": "ech stinn op · hie steet op"
+  },
+  "continuous": {
+   "en": "he is rising",
+   "lb": "hie steet grad op"
+  },
+  "past": {
+   "en": "he rose",
+   "lb": "hie stoung op"
+  },
+  "perfect": {
+   "en": "he has risen",
+   "lb": "hien ass opgestanen"
+  },
+  "future": {
+   "en": "he will rise",
+   "lb": "hie wäert opstoen"
+  },
+  "participle": {
+   "en": "risen",
+   "lb": "opgestanen"
+  }
+ },
+ {
+  "id": "a1:357",
+  "infinitive": {
+   "en": "run",
+   "lb": "lafen"
+  },
+  "present": {
+   "en": "I run · he runs",
+   "lb": "ech lafen · hie leeft"
+  },
+  "continuous": {
+   "en": "he is running",
+   "lb": "hie leeft grad"
+  },
+  "past": {
+   "en": "he ran",
+   "lb": "hien ass gelaf"
+  },
+  "perfect": {
+   "en": "he has run",
+   "lb": "hien ass gelaf"
+  },
+  "future": {
+   "en": "he will run",
+   "lb": "hie wäert lafen"
+  },
+  "participle": {
+   "en": "run",
+   "lb": "gelaf"
+  }
+ },
+ {
+  "id": "a1:505",
+  "infinitive": {
+   "en": "say",
+   "lb": "soen"
+  },
+  "present": {
+   "en": "I say · he says",
+   "lb": "ech soen · hie seet"
+  },
+  "continuous": {
+   "en": "he is saying",
+   "lb": "hie seet grad"
+  },
+  "past": {
+   "en": "he said",
+   "lb": "hie sot"
+  },
+  "perfect": {
+   "en": "he has said",
+   "lb": "hien huet gesot"
+  },
+  "future": {
+   "en": "he will say",
+   "lb": "hie wäert soen"
+  },
+  "participle": {
+   "en": "said",
+   "lb": "gesot"
+  }
+ },
+ {
+  "id": "a1:539",
+  "infinitive": {
+   "en": "see",
+   "lb": "gesinn"
+  },
+  "present": {
+   "en": "I see · he sees",
+   "lb": "ech gesinn · hie gesäit"
+  },
+  "continuous": {
+   "en": "",
+   "lb": ""
+  },
+  "past": {
+   "en": "he saw",
+   "lb": "hie gesouch"
+  },
+  "perfect": {
+   "en": "he has seen",
+   "lb": "hien huet gesinn"
+  },
+  "future": {
+   "en": "he will see",
+   "lb": "hie wäert gesinn"
+  },
+  "participle": {
+   "en": "seen",
+   "lb": "gesinn"
+  }
+ },
+ {
+  "id": "a1:619",
+  "infinitive": {
+   "en": "sell",
+   "lb": "verkafen"
+  },
+  "present": {
+   "en": "I sell · he sells",
+   "lb": "ech verkafen · hie verkeeft"
+  },
+  "continuous": {
+   "en": "he is selling",
+   "lb": "hie verkeeft grad"
+  },
+  "past": {
+   "en": "he sold",
+   "lb": "hien huet verkaaft"
+  },
+  "perfect": {
+   "en": "he has sold",
+   "lb": "hien huet verkaaft"
+  },
+  "future": {
+   "en": "he will sell",
+   "lb": "hie wäert verkafen"
+  },
+  "participle": {
+   "en": "sold",
+   "lb": "verkaaft"
+  }
+ },
+ {
+  "id": "a1:511",
+  "infinitive": {
+   "en": "send",
+   "lb": "schécken"
+  },
+  "present": {
+   "en": "I send · he sends",
+   "lb": "ech schécken · hie schéckt"
+  },
+  "continuous": {
+   "en": "he is sending",
+   "lb": "hie schéckt grad"
+  },
+  "past": {
+   "en": "he sent",
+   "lb": "hien huet geschéckt"
+  },
+  "perfect": {
+   "en": "he has sent",
+   "lb": "hien huet geschéckt"
+  },
+  "future": {
+   "en": "he will send",
+   "lb": "hie wäert schécken"
+  },
+  "participle": {
+   "en": "sent",
+   "lb": "geschéckt"
+  }
+ },
+ {
+  "id": "b1:892",
+  "infinitive": {
+   "en": "set",
+   "lb": "festleeën • astellen"
+  },
+  "present": {
+   "en": "I set · he sets",
+   "lb": "ech leeë fest · hie leet fest"
+  },
+  "continuous": {
+   "en": "he is setting",
+   "lb": "hie leet grad fest"
+  },
+  "past": {
+   "en": "he set",
+   "lb": "hien huet festgeluecht"
+  },
+  "perfect": {
+   "en": "he has set",
+   "lb": "hien huet festgeluecht"
+  },
+  "future": {
+   "en": "he will set",
+   "lb": "hie wäert festleeën"
+  },
+  "participle": {
+   "en": "set",
+   "lb": "festgeluecht"
+  }
+ },
+ {
+  "id": "a2:991",
+  "infinitive": {
+   "en": "sew",
+   "lb": "néien"
+  },
+  "present": {
+   "en": "I sew · he sews",
+   "lb": "ech néien · hien néit"
+  },
+  "continuous": {
+   "en": "he is sewing",
+   "lb": "hien néit grad"
+  },
+  "past": {
+   "en": "he sewed",
+   "lb": "hien huet genéit"
+  },
+  "perfect": {
+   "en": "he has sewn / sewed",
+   "lb": "hien huet genéit"
+  },
+  "future": {
+   "en": "he will sew",
+   "lb": "hie wäert néien"
+  },
+  "participle": {
+   "en": "sewn / sewed",
+   "lb": "genéit"
+  }
+ },
+ {
+  "id": "b1:2530",
+  "infinitive": {
+   "en": "shake",
+   "lb": "rëselen"
+  },
+  "present": {
+   "en": "I shake · he shakes",
+   "lb": "ech rëselen · hie rëselt"
+  },
+  "continuous": {
+   "en": "he is shaking",
+   "lb": "hie rëselt grad"
+  },
+  "past": {
+   "en": "he shook",
+   "lb": "hien huet gerëselt"
+  },
+  "perfect": {
+   "en": "he has shaken",
+   "lb": "hien huet gerëselt"
+  },
+  "future": {
+   "en": "he will shake",
+   "lb": "hie wäert rëselen"
+  },
+  "participle": {
+   "en": "shaken",
+   "lb": "gerëselt"
+  }
+ },
+ {
+  "id": "a2:1214",
+  "infinitive": {
+   "en": "shine",
+   "lb": "schéngen"
+  },
+  "present": {
+   "en": "it shines",
+   "lb": "et schéngt"
+  },
+  "continuous": {
+   "en": "it is shining",
+   "lb": "et schéngt grad"
+  },
+  "past": {
+   "en": "it shone",
+   "lb": "et huet geschéngt"
+  },
+  "perfect": {
+   "en": "it has shone",
+   "lb": "et huet geschéngt"
+  },
+  "future": {
+   "en": "it will shine",
+   "lb": "et wäert schéngen"
+  },
+  "participle": {
+   "en": "shone",
+   "lb": "geschéngt"
+  }
+ },
+ {
+  "id": "a2:1219",
+  "infinitive": {
+   "en": "shoot",
+   "lb": "schéissen"
+  },
+  "present": {
+   "en": "I shoot · he shoots",
+   "lb": "ech schéissen · hie schéisst"
+  },
+  "continuous": {
+   "en": "he is shooting",
+   "lb": "hie schéisst grad"
+  },
+  "past": {
+   "en": "he shot",
+   "lb": "hien huet geschoss"
+  },
+  "perfect": {
+   "en": "he has shot",
+   "lb": "hien huet geschoss"
+  },
+  "future": {
+   "en": "he will shoot",
+   "lb": "hie wäert schéissen"
+  },
+  "participle": {
+   "en": "shot",
+   "lb": "geschoss"
+  }
+ },
+ {
+  "id": "a2:1755",
+  "infinitive": {
+   "en": "show",
+   "lb": "weisen"
+  },
+  "present": {
+   "en": "I show · he shows",
+   "lb": "ech weisen · hie weist"
+  },
+  "continuous": {
+   "en": "he is showing",
+   "lb": "hie weist grad"
+  },
+  "past": {
+   "en": "he showed",
+   "lb": "hien huet gewisen"
+  },
+  "perfect": {
+   "en": "he has shown / showed",
+   "lb": "hien huet gewisen"
+  },
+  "future": {
+   "en": "he will show",
+   "lb": "hie wäert weisen"
+  },
+  "participle": {
+   "en": "shown / showed",
+   "lb": "gewisen"
+  }
+ },
+ {
+  "id": "b2:549",
+  "infinitive": {
+   "en": "shrink",
+   "lb": "agoen"
+  },
+  "present": {
+   "en": "it shrinks",
+   "lb": "et geet an"
+  },
+  "continuous": {
+   "en": "it is shrinking",
+   "lb": "et geet grad an"
+  },
+  "past": {
+   "en": "it shrank",
+   "lb": "et goung an"
+  },
+  "perfect": {
+   "en": "it has shrunk",
+   "lb": "et ass agaangen"
+  },
+  "future": {
+   "en": "it will shrink",
+   "lb": "et wäert agoen"
+  },
+  "participle": {
+   "en": "shrunk",
+   "lb": "agaangen"
+  }
+ },
+ {
+  "id": "a1:673",
+  "infinitive": {
+   "en": "shut",
+   "lb": "zoumaachen"
+  },
+  "present": {
+   "en": "I shut · he shuts",
+   "lb": "ech maachen zou · hie mécht zou"
+  },
+  "continuous": {
+   "en": "he is shutting",
+   "lb": "hie mécht grad zou"
+  },
+  "past": {
+   "en": "he shut",
+   "lb": "hien huet zougemaach"
+  },
+  "perfect": {
+   "en": "he has shut",
+   "lb": "hien huet zougemaach"
+  },
+  "future": {
+   "en": "he will shut",
+   "lb": "hie wäert zoumaachen"
+  },
+  "participle": {
+   "en": "shut",
+   "lb": "zougemaach"
+  }
+ },
+ {
+  "id": "a1:557",
+  "infinitive": {
+   "en": "sing",
+   "lb": "sangen"
+  },
+  "present": {
+   "en": "I sing · he sings",
+   "lb": "ech sangen · hie séngt"
+  },
+  "continuous": {
+   "en": "he is singing",
+   "lb": "hie séngt grad"
+  },
+  "past": {
+   "en": "he sang",
+   "lb": "hien huet gesongen"
+  },
+  "perfect": {
+   "en": "he has sung",
+   "lb": "hien huet gesongen"
+  },
+  "future": {
+   "en": "he will sing",
+   "lb": "hie wäert sangen"
+  },
+  "participle": {
+   "en": "sung",
+   "lb": "gesongen"
+  }
+ },
+ {
+  "id": "b1:2626",
+  "infinitive": {
+   "en": "sink",
+   "lb": "ënnergoen"
+  },
+  "present": {
+   "en": "I sink · he sinks",
+   "lb": "ech ginn ënner · hie geet ënner"
+  },
+  "continuous": {
+   "en": "he is sinking",
+   "lb": "hie geet grad ënner"
+  },
+  "past": {
+   "en": "he sank",
+   "lb": "hie goung ënner"
+  },
+  "perfect": {
+   "en": "he has sunk",
+   "lb": "hien ass ënnergaangen"
+  },
+  "future": {
+   "en": "he will sink",
+   "lb": "hie wäert ënnergoen"
+  },
+  "participle": {
+   "en": "sunk",
+   "lb": "ënnergaangen"
+  }
+ },
+ {
+  "id": "a1:558",
+  "infinitive": {
+   "en": "sit",
+   "lb": "sëtzen"
+  },
+  "present": {
+   "en": "I sit · he sits",
+   "lb": "ech sëtzen · hie sëtzt"
+  },
+  "continuous": {
+   "en": "he is sitting",
+   "lb": "hie sëtzt grad"
+  },
+  "past": {
+   "en": "he sat",
+   "lb": "hie souz"
+  },
+  "perfect": {
+   "en": "he has sat",
+   "lb": "hien huet gesiess"
+  },
+  "future": {
+   "en": "he will sit",
+   "lb": "hie wäert sëtzen"
+  },
+  "participle": {
+   "en": "sat",
+   "lb": "gesiess"
+  }
+ },
+ {
+  "id": "a1:512",
+  "infinitive": {
+   "en": "sleep",
+   "lb": "schlofen"
+  },
+  "present": {
+   "en": "I sleep · he sleeps",
+   "lb": "ech schlofen · hie schléift"
+  },
+  "continuous": {
+   "en": "he is sleeping",
+   "lb": "hie schléift grad"
+  },
+  "past": {
+   "en": "he slept",
+   "lb": "hien huet geschlof"
+  },
+  "perfect": {
+   "en": "he has slept",
+   "lb": "hien huet geschlof"
+  },
+  "future": {
+   "en": "he will sleep",
+   "lb": "hie wäert schlofen"
+  },
+  "participle": {
+   "en": "slept",
+   "lb": "geschlof"
+  }
+ },
+ {
+  "id": "a2:1181",
+  "infinitive": {
+   "en": "slide",
+   "lb": "rutschen"
+  },
+  "present": {
+   "en": "I slide · he slides",
+   "lb": "ech rutschen · hie rutscht"
+  },
+  "continuous": {
+   "en": "he is sliding",
+   "lb": "hie rutscht grad"
+  },
+  "past": {
+   "en": "he slid",
+   "lb": "hien ass gerutscht"
+  },
+  "perfect": {
+   "en": "he has slid",
+   "lb": "hien ass gerutscht"
+  },
+  "future": {
+   "en": "he will slide",
+   "lb": "hie wäert rutschen"
+  },
+  "participle": {
+   "en": "slid",
+   "lb": "gerutscht"
+  }
+ },
+ {
+  "id": "a2:1163",
+  "infinitive": {
+   "en": "smell",
+   "lb": "richen"
+  },
+  "present": {
+   "en": "I smell · he smells",
+   "lb": "ech richen · hie richt"
+  },
+  "continuous": {
+   "en": "he is smelling",
+   "lb": "hie richt grad"
+  },
+  "past": {
+   "en": "he smelt / smelled",
+   "lb": "hien huet gericht"
+  },
+  "perfect": {
+   "en": "he has smelt / smelled",
+   "lb": "hien huet gericht"
+  },
+  "future": {
+   "en": "he will smell",
+   "lb": "hie wäert richen"
+  },
+  "participle": {
+   "en": "smelt / smelled",
+   "lb": "gericht"
+  }
+ },
+ {
+  "id": "b1:2454",
+  "infinitive": {
+   "en": "sneak",
+   "lb": "sech schläichen"
+  },
+  "present": {
+   "en": "I sneak · he sneaks",
+   "lb": "ech schläiche mech · hie schläicht sech"
+  },
+  "continuous": {
+   "en": "he is sneaking",
+   "lb": "hie schläicht sech grad"
+  },
+  "past": {
+   "en": "he sneaked",
+   "lb": "hien huet sech geschlach"
+  },
+  "perfect": {
+   "en": "he has sneaked",
+   "lb": "hien huet sech geschlach"
+  },
+  "future": {
+   "en": "he will sneak",
+   "lb": "hie wäert sech schläichen"
+  },
+  "participle": {
+   "en": "sneaked",
+   "lb": "geschlach"
+  }
+ },
+ {
+  "id": "b1:2372",
+  "infinitive": {
+   "en": "sow",
+   "lb": "séien"
+  },
+  "present": {
+   "en": "I sow · he sows",
+   "lb": "ech séien · hie séit"
+  },
+  "continuous": {
+   "en": "he is sowing",
+   "lb": "hie séit grad"
+  },
+  "past": {
+   "en": "he sowed",
+   "lb": "hien huet geséit"
+  },
+  "perfect": {
+   "en": "he has sown / sowed",
+   "lb": "hien huet geséit"
+  },
+  "future": {
+   "en": "he will sow",
+   "lb": "hie wäert séien"
+  },
+  "participle": {
+   "en": "sown / sowed",
+   "lb": "geséit"
+  }
+ },
+ {
+  "id": "a1:5",
+  "infinitive": {
+   "en": "speak",
+   "lb": "schwätzen"
+  },
+  "present": {
+   "en": "I speak · he speaks",
+   "lb": "ech schwätzen · hie schwätzt"
+  },
+  "continuous": {
+   "en": "he is speaking",
+   "lb": "hie schwätzt grad"
+  },
+  "past": {
+   "en": "he spoke",
+   "lb": "hien huet geschwat"
+  },
+  "perfect": {
+   "en": "he has spoken",
+   "lb": "hien huet geschwat"
+  },
+  "future": {
+   "en": "he will speak",
+   "lb": "hie wäert schwätzen"
+  },
+  "participle": {
+   "en": "spoken",
+   "lb": "geschwat"
+  }
+ },
+ {
+  "id": "a1:717",
+  "infinitive": {
+   "en": "spell",
+   "lb": "buschtawéieren"
+  },
+  "present": {
+   "en": "I spell · he spells",
+   "lb": "ech buschtawéieren · hie buschtawéiert"
+  },
+  "continuous": {
+   "en": "he is spelling",
+   "lb": "hie buschtawéiert grad"
+  },
+  "past": {
+   "en": "he spelt / spelled",
+   "lb": "hien huet buschtawéiert"
+  },
+  "perfect": {
+   "en": "he has spelt / spelled",
+   "lb": "hien huet buschtawéiert"
+  },
+  "future": {
+   "en": "he will spell",
+   "lb": "hie wäert buschtawéieren"
+  },
+  "participle": {
+   "en": "spelt / spelled",
+   "lb": "buschtawéiert"
+  }
+ },
+ {
+  "id": "a2:1511",
+  "infinitive": {
+   "en": "spend",
+   "lb": "verbréngen • ausginn"
+  },
+  "present": {
+   "en": "I spend · he spends",
+   "lb": "ech verbréngen · hie verbréngt"
+  },
+  "continuous": {
+   "en": "he is spending",
+   "lb": "hie verbréngt grad"
+  },
+  "past": {
+   "en": "he spent",
+   "lb": "hien huet verbruecht"
+  },
+  "perfect": {
+   "en": "he has spent",
+   "lb": "hien huet verbruecht"
+  },
+  "future": {
+   "en": "he will spend",
+   "lb": "hie wäert verbréngen"
+  },
+  "participle": {
+   "en": "spent",
+   "lb": "verbruecht"
+  }
+ },
+ {
+  "id": "b1:2684",
+  "infinitive": {
+   "en": "spin",
+   "lb": "spannen • sech dréinen"
+  },
+  "present": {
+   "en": "I spin · he spins",
+   "lb": "ech spannen · hie spënnt"
+  },
+  "continuous": {
+   "en": "he is spinning",
+   "lb": "hie spënnt grad"
+  },
+  "past": {
+   "en": "he spun",
+   "lb": "hien huet gesponnen"
+  },
+  "perfect": {
+   "en": "he has spun",
+   "lb": "hien huet gesponnen"
+  },
+  "future": {
+   "en": "he will spin",
+   "lb": "hie wäert spannen"
+  },
+  "participle": {
+   "en": "spun",
+   "lb": "gesponnen"
+  }
+ },
+ {
+  "id": "b1:2707",
+  "infinitive": {
+   "en": "spit",
+   "lb": "späizen"
+  },
+  "present": {
+   "en": "I spit · he spits",
+   "lb": "ech späizen · hie späizt"
+  },
+  "continuous": {
+   "en": "he is spitting",
+   "lb": "hie späizt grad"
+  },
+  "past": {
+   "en": "he spat",
+   "lb": "hien huet gespaut"
+  },
+  "perfect": {
+   "en": "he has spat",
+   "lb": "hien huet gespaut"
+  },
+  "future": {
+   "en": "he will spit",
+   "lb": "hie wäert späizen"
+  },
+  "participle": {
+   "en": "spat",
+   "lb": "gespaut"
+  }
+ },
+ {
+  "id": "b1:2662",
+  "infinitive": {
+   "en": "split",
+   "lb": "splécken"
+  },
+  "present": {
+   "en": "I split · he splits",
+   "lb": "ech splécken · hie spléckt"
+  },
+  "continuous": {
+   "en": "he is splitting",
+   "lb": "hie spléckt grad"
+  },
+  "past": {
+   "en": "he split",
+   "lb": "hien huet gespléckt"
+  },
+  "perfect": {
+   "en": "he has split",
+   "lb": "hien huet gespléckt"
+  },
+  "future": {
+   "en": "he will split",
+   "lb": "hie wäert splécken"
+  },
+  "participle": {
+   "en": "split",
+   "lb": "gespléckt"
+  }
+ },
+ {
+  "id": "b1:3055",
+  "infinitive": {
+   "en": "spoil",
+   "lb": "verdierwen"
+  },
+  "present": {
+   "en": "I spoil · he spoils",
+   "lb": "ech verdierwen · hie verdierft"
+  },
+  "continuous": {
+   "en": "he is spoiling",
+   "lb": "hie verdierft grad"
+  },
+  "past": {
+   "en": "he spoilt / spoiled",
+   "lb": "hien huet verduerwen"
+  },
+  "perfect": {
+   "en": "he has spoilt / spoiled",
+   "lb": "hien huet verduerwen"
+  },
+  "future": {
+   "en": "he will spoil",
+   "lb": "hie wäert verdierwen"
+  },
+  "participle": {
+   "en": "spoilt / spoiled",
+   "lb": "verduerwen"
+  }
+ },
+ {
+  "id": "b1:3050",
+  "infinitive": {
+   "en": "spread",
+   "lb": "verbreeden"
+  },
+  "present": {
+   "en": "I spread · he spreads",
+   "lb": "ech verbreeden · hie verbreet"
+  },
+  "continuous": {
+   "en": "he is spreading",
+   "lb": "hie verbreet grad"
+  },
+  "past": {
+   "en": "he spread",
+   "lb": "hien huet verbreet"
+  },
+  "perfect": {
+   "en": "he has spread",
+   "lb": "hien huet verbreet"
+  },
+  "future": {
+   "en": "he will spread",
+   "lb": "hie wäert verbreeden"
+  },
+  "participle": {
+   "en": "spread",
+   "lb": "verbreet"
+  }
+ },
+ {
+  "id": "a1:576",
+  "infinitive": {
+   "en": "stand",
+   "lb": "stoen"
+  },
+  "present": {
+   "en": "I stand · he stands",
+   "lb": "ech stinn · hie steet"
+  },
+  "continuous": {
+   "en": "he is standing",
+   "lb": "hie steet grad"
+  },
+  "past": {
+   "en": "he stood",
+   "lb": "hie stoung"
+  },
+  "perfect": {
+   "en": "he has stood",
+   "lb": "hien huet gestanen"
+  },
+  "future": {
+   "en": "he will stand",
+   "lb": "hie wäert stoen"
+  },
+  "participle": {
+   "en": "stood",
+   "lb": "gestanen"
+  }
+ },
+ {
+  "id": "a2:1375",
+  "infinitive": {
+   "en": "steal",
+   "lb": "stielen • klauen"
+  },
+  "present": {
+   "en": "I steal · he steals",
+   "lb": "ech stielen · hie stielt"
+  },
+  "continuous": {
+   "en": "he is stealing",
+   "lb": "hie stielt grad"
+  },
+  "past": {
+   "en": "he stole",
+   "lb": "hien huet gestuel"
+  },
+  "perfect": {
+   "en": "he has stolen",
+   "lb": "hien huet gestuel"
+  },
+  "future": {
+   "en": "he will steal",
+   "lb": "hie wäert stielen"
+  },
+  "participle": {
+   "en": "stolen",
+   "lb": "gestuel"
+  }
+ },
+ {
+  "id": "b1:2731",
+  "infinitive": {
+   "en": "stick",
+   "lb": "stiechen • pechen"
+  },
+  "present": {
+   "en": "I stick · he sticks",
+   "lb": "ech stiechen · hie stécht"
+  },
+  "continuous": {
+   "en": "he is sticking",
+   "lb": "hie stécht grad"
+  },
+  "past": {
+   "en": "he stuck",
+   "lb": "hie stouch"
+  },
+  "perfect": {
+   "en": "he has stuck",
+   "lb": "hien huet gestach"
+  },
+  "future": {
+   "en": "he will stick",
+   "lb": "hie wäert stiechen"
+  },
+  "participle": {
+   "en": "stuck",
+   "lb": "gestach"
+  }
+ },
+ {
+  "id": "a2:1387",
+  "infinitive": {
+   "en": "stink",
+   "lb": "sténken"
+  },
+  "present": {
+   "en": "it stinks",
+   "lb": "et sténkt"
+  },
+  "continuous": {
+   "en": "",
+   "lb": ""
+  },
+  "past": {
+   "en": "it stank",
+   "lb": "et huet gestonk"
+  },
+  "perfect": {
+   "en": "it has stunk",
+   "lb": "et huet gestonk"
+  },
+  "future": {
+   "en": "it will stink",
+   "lb": "et wäert sténken"
+  },
+  "participle": {
+   "en": "stunk",
+   "lb": "gestonk"
+  }
+ },
+ {
+  "id": "b1:2791",
+  "infinitive": {
+   "en": "strike",
+   "lb": "streiken • schloen"
+  },
+  "present": {
+   "en": "I strike · he strikes",
+   "lb": "ech streiken · hie streikt"
+  },
+  "continuous": {
+   "en": "he is striking",
+   "lb": "hie streikt grad"
+  },
+  "past": {
+   "en": "he struck",
+   "lb": "hien huet gestreikt"
+  },
+  "perfect": {
+   "en": "he has struck",
+   "lb": "hien huet gestreikt"
+  },
+  "future": {
+   "en": "he will strike",
+   "lb": "hie wäert streiken"
+  },
+  "participle": {
+   "en": "struck",
+   "lb": "gestreikt"
+  }
+ },
+ {
+  "id": "b1:919",
+  "infinitive": {
+   "en": "swear",
+   "lb": "fluchen • schwieren"
+  },
+  "present": {
+   "en": "I swear · he swears",
+   "lb": "ech fluchen · hie flucht"
+  },
+  "continuous": {
+   "en": "he is swearing",
+   "lb": "hie flucht grad"
+  },
+  "past": {
+   "en": "he swore",
+   "lb": "hien huet geflucht"
+  },
+  "perfect": {
+   "en": "he has sworn",
+   "lb": "hien huet geflucht"
+  },
+  "future": {
+   "en": "he will swear",
+   "lb": "hie wäert fluchen"
+  },
+  "participle": {
+   "en": "sworn",
+   "lb": "geflucht"
+  }
+ },
+ {
+  "id": "a2:466",
+  "infinitive": {
+   "en": "sweep",
+   "lb": "kieren"
+  },
+  "present": {
+   "en": "I sweep · he sweeps",
+   "lb": "ech kieren · hie kiert"
+  },
+  "continuous": {
+   "en": "he is sweeping",
+   "lb": "hie kiert grad"
+  },
+  "past": {
+   "en": "he swept",
+   "lb": "hien huet gekiert"
+  },
+  "perfect": {
+   "en": "he has swept",
+   "lb": "hien huet gekiert"
+  },
+  "future": {
+   "en": "he will sweep",
+   "lb": "hie wäert kieren"
+  },
+  "participle": {
+   "en": "swept",
+   "lb": "gekiert"
+  }
+ },
+ {
+  "id": "b1:2553",
+  "infinitive": {
+   "en": "swell",
+   "lb": "schwëllen"
+  },
+  "present": {
+   "en": "it swells",
+   "lb": "et schwëllt"
+  },
+  "continuous": {
+   "en": "it is swelling",
+   "lb": "et schwëllt grad"
+  },
+  "past": {
+   "en": "it swelled",
+   "lb": "et ass geschwollen"
+  },
+  "perfect": {
+   "en": "it has swollen / swelled",
+   "lb": "et ass geschwollen"
+  },
+  "future": {
+   "en": "it will swell",
+   "lb": "et wäert schwëllen"
+  },
+  "participle": {
+   "en": "swollen / swelled",
+   "lb": "geschwollen"
+  }
+ },
+ {
+  "id": "a1:531",
+  "infinitive": {
+   "en": "swim",
+   "lb": "schwammen"
+  },
+  "present": {
+   "en": "I swim · he swims",
+   "lb": "ech schwammen · hie schwëmmt"
+  },
+  "continuous": {
+   "en": "he is swimming",
+   "lb": "hie schwëmmt grad"
+  },
+  "past": {
+   "en": "he swam",
+   "lb": "hien ass geschwommen"
+  },
+  "perfect": {
+   "en": "he has swum",
+   "lb": "hien ass geschwommen"
+  },
+  "future": {
+   "en": "he will swim",
+   "lb": "hie wäert schwammen"
+  },
+  "participle": {
+   "en": "swum",
+   "lb": "geschwommen"
+  }
+ },
+ {
+  "id": "a2:1211",
+  "infinitive": {
+   "en": "swing",
+   "lb": "schaukelen"
+  },
+  "present": {
+   "en": "I swing · he swings",
+   "lb": "ech schaukelen · hie schaukelt"
+  },
+  "continuous": {
+   "en": "he is swinging",
+   "lb": "hie schaukelt grad"
+  },
+  "past": {
+   "en": "he swung",
+   "lb": "hien huet geschaukelt"
+  },
+  "perfect": {
+   "en": "he has swung",
+   "lb": "hien huet geschaukelt"
+  },
+  "future": {
+   "en": "he will swing",
+   "lb": "hie wäert schaukelen"
+  },
+  "participle": {
+   "en": "swung",
+   "lb": "geschaukelt"
+  }
+ },
+ {
+  "id": "a1:435",
+  "infinitive": {
+   "en": "take",
+   "lb": "huelen"
+  },
+  "present": {
+   "en": "I take · he takes",
+   "lb": "ech huelen · hien hëlt"
+  },
+  "continuous": {
+   "en": "he is taking",
+   "lb": "hien hëlt grad"
+  },
+  "past": {
+   "en": "he took",
+   "lb": "hien huet geholl"
+  },
+  "perfect": {
+   "en": "he has taken",
+   "lb": "hien huet geholl"
+  },
+  "future": {
+   "en": "he will take",
+   "lb": "hie wäert huelen"
+  },
+  "participle": {
+   "en": "taken",
+   "lb": "geholl"
+  }
+ },
+ {
+  "id": "a2:874",
+  "infinitive": {
+   "en": "teach",
+   "lb": "léieren • ënnerriichten"
+  },
+  "present": {
+   "en": "I teach · he teaches",
+   "lb": "ech léieren · hie léiert"
+  },
+  "continuous": {
+   "en": "he is teaching",
+   "lb": "hie léiert grad"
+  },
+  "past": {
+   "en": "he taught",
+   "lb": "hien huet geléiert"
+  },
+  "perfect": {
+   "en": "he has taught",
+   "lb": "hien huet geléiert"
+  },
+  "future": {
+   "en": "he will teach",
+   "lb": "hie wäert léieren"
+  },
+  "participle": {
+   "en": "taught",
+   "lb": "geléiert"
+  }
+ },
+ {
+  "id": "b1:2275",
+  "infinitive": {
+   "en": "tear",
+   "lb": "räissen"
+  },
+  "present": {
+   "en": "I tear · he tears",
+   "lb": "ech räissen · hie räisst"
+  },
+  "continuous": {
+   "en": "he is tearing",
+   "lb": "hie räisst grad"
+  },
+  "past": {
+   "en": "he tore",
+   "lb": "hien huet gerass"
+  },
+  "perfect": {
+   "en": "he has torn",
+   "lb": "hien huet gerass"
+  },
+  "future": {
+   "en": "he will tear",
+   "lb": "hie wäert räissen"
+  },
+  "participle": {
+   "en": "torn",
+   "lb": "gerass"
+  }
+ },
+ {
+  "id": "a2:433",
+  "infinitive": {
+   "en": "tell",
+   "lb": "erzielen • soen"
+  },
+  "present": {
+   "en": "I tell · he tells",
+   "lb": "ech erzielen · hien erzielt"
+  },
+  "continuous": {
+   "en": "he is telling",
+   "lb": "hien erzielt grad"
+  },
+  "past": {
+   "en": "he told",
+   "lb": "hien huet erzielt"
+  },
+  "perfect": {
+   "en": "he has told",
+   "lb": "hien huet erzielt"
+  },
+  "future": {
+   "en": "he will tell",
+   "lb": "hie wäert erzielen"
+  },
+  "participle": {
+   "en": "told",
+   "lb": "erzielt"
+  }
+ },
+ {
+  "id": "a1:133",
+  "infinitive": {
+   "en": "think",
+   "lb": "denken • mengen"
+  },
+  "present": {
+   "en": "I think · he thinks",
+   "lb": "ech denken · hien denkt"
+  },
+  "continuous": {
+   "en": "he is thinking",
+   "lb": "hien denkt grad"
+  },
+  "past": {
+   "en": "he thought",
+   "lb": "hien duecht"
+  },
+  "perfect": {
+   "en": "he has thought",
+   "lb": "hien huet geduecht"
+  },
+  "future": {
+   "en": "he will think",
+   "lb": "hie wäert denken"
+  },
+  "participle": {
+   "en": "thought",
+   "lb": "geduecht"
+  }
+ },
+ {
+  "id": "a2:1578",
+  "infinitive": {
+   "en": "throw",
+   "lb": "geheien"
+  },
+  "present": {
+   "en": "I throw · he throws",
+   "lb": "ech geheien · hie gehäit"
+  },
+  "continuous": {
+   "en": "he is throwing",
+   "lb": "hie gehäit grad"
+  },
+  "past": {
+   "en": "he threw",
+   "lb": "hien huet gehäit"
+  },
+  "perfect": {
+   "en": "he has thrown",
+   "lb": "hien huet gehäit"
+  },
+  "future": {
+   "en": "he will throw",
+   "lb": "hie wäert geheien"
+  },
+  "participle": {
+   "en": "thrown",
+   "lb": "gehäit"
+  }
+ },
+ {
+  "id": "c1:520",
+  "infinitive": {
+   "en": "undertake",
+   "lb": "sech verflichten • ënnerhuelen"
+  },
+  "present": {
+   "en": "I undertake · he undertakes",
+   "lb": "ech verflichte mech · hie verflicht sech"
+  },
+  "continuous": {
+   "en": "he is undertaking",
+   "lb": "hie verflicht sech grad"
+  },
+  "past": {
+   "en": "he undertook",
+   "lb": "hien huet sech verflicht"
+  },
+  "perfect": {
+   "en": "he has undertaken",
+   "lb": "hien huet sech verflicht"
+  },
+  "future": {
+   "en": "he will undertake",
+   "lb": "hie wäert sech verflichten"
+  },
+  "participle": {
+   "en": "undertaken",
+   "lb": "verflicht"
+  }
+ },
+ {
+  "id": "a1:621",
+  "infinitive": {
+   "en": "understand",
+   "lb": "verstoen"
+  },
+  "present": {
+   "en": "I understand · he understands",
+   "lb": "ech verstinn · hie versteet"
+  },
+  "continuous": {
+   "en": "",
+   "lb": ""
+  },
+  "past": {
+   "en": "he understood",
+   "lb": "hie verstoung"
+  },
+  "perfect": {
+   "en": "he has understood",
+   "lb": "hien huet verstanen"
+  },
+  "future": {
+   "en": "he will understand",
+   "lb": "hie wäert verstoen"
+  },
+  "participle": {
+   "en": "understood",
+   "lb": "verstanen"
+  }
+ },
+ {
+  "id": "a2:1563",
+  "infinitive": {
+   "en": "wake",
+   "lb": "erwächen"
+  },
+  "present": {
+   "en": "I wake · he wakes",
+   "lb": "ech erwächen · hien erwächt"
+  },
+  "continuous": {
+   "en": "he is waking",
+   "lb": "hien erwächt grad"
+  },
+  "past": {
+   "en": "he woke",
+   "lb": "hien huet erwächt"
+  },
+  "perfect": {
+   "en": "he has woken",
+   "lb": "hien huet erwächt"
+  },
+  "future": {
+   "en": "he will wake",
+   "lb": "hie wäert erwächen"
+  },
+  "participle": {
+   "en": "woken",
+   "lb": "erwächt"
+  }
+ },
+ {
+  "id": "b1:3377",
+  "infinitive": {
+   "en": "wear",
+   "lb": "unhunn • droen"
+  },
+  "present": {
+   "en": "I wear · he wears",
+   "lb": "ech hunn un · hien huet un"
+  },
+  "continuous": {
+   "en": "he is wearing",
+   "lb": "hien huet grad un"
+  },
+  "past": {
+   "en": "he wore",
+   "lb": "hien hat un"
+  },
+  "perfect": {
+   "en": "he has worn",
+   "lb": "hien huet ugehat"
+  },
+  "future": {
+   "en": "he will wear",
+   "lb": "hie wäert unhunn"
+  },
+  "participle": {
+   "en": "worn",
+   "lb": "ugehat"
+  }
+ },
+ {
+  "id": "b2:2035",
+  "infinitive": {
+   "en": "weave",
+   "lb": "wiewen"
+  },
+  "present": {
+   "en": "I weave · he weaves",
+   "lb": "ech wiewen · hie wieft"
+  },
+  "continuous": {
+   "en": "he is weaving",
+   "lb": "hie wieft grad"
+  },
+  "past": {
+   "en": "he wove",
+   "lb": "hien huet gewieft"
+  },
+  "perfect": {
+   "en": "he has woven",
+   "lb": "hien huet gewieft"
+  },
+  "future": {
+   "en": "he will weave",
+   "lb": "hie wäert wiewen"
+  },
+  "participle": {
+   "en": "woven",
+   "lb": "gewieft"
+  }
+ },
+ {
+  "id": "a2:591",
+  "infinitive": {
+   "en": "win",
+   "lb": "gewannen"
+  },
+  "present": {
+   "en": "I win · he wins",
+   "lb": "ech gewannen · hie gewënnt"
+  },
+  "continuous": {
+   "en": "he is winning",
+   "lb": "hie gewënnt grad"
+  },
+  "past": {
+   "en": "he won",
+   "lb": "hien huet gewonnen"
+  },
+  "perfect": {
+   "en": "he has won",
+   "lb": "hien huet gewonnen"
+  },
+  "future": {
+   "en": "he will win",
+   "lb": "hie wäert gewannen"
+  },
+  "participle": {
+   "en": "won",
+   "lb": "gewonnen"
+  }
+ },
+ {
+  "id": "b1:2466",
+  "infinitive": {
+   "en": "wind",
+   "lb": "wéckelen"
+  },
+  "present": {
+   "en": "I wind · he winds",
+   "lb": "ech wéckelen · hie wéckelt"
+  },
+  "continuous": {
+   "en": "he is winding",
+   "lb": "hie wéckelt grad"
+  },
+  "past": {
+   "en": "he wound",
+   "lb": "hien huet gewéckelt"
+  },
+  "perfect": {
+   "en": "he has wound",
+   "lb": "hien huet gewéckelt"
+  },
+  "future": {
+   "en": "he will wind",
+   "lb": "hie wäert wéckelen"
+  },
+  "participle": {
+   "en": "wound",
+   "lb": "gewéckelt"
+  }
+ },
+ {
+  "id": "b1:3361",
+  "infinitive": {
+   "en": "withdraw",
+   "lb": "ophiewen"
+  },
+  "present": {
+   "en": "I withdraw · he withdraws",
+   "lb": "ech hiewen op · hien hieft op"
+  },
+  "continuous": {
+   "en": "he is withdrawing",
+   "lb": "hien hieft grad op"
+  },
+  "past": {
+   "en": "he withdrew",
+   "lb": "hien huet opgehuewen"
+  },
+  "perfect": {
+   "en": "he has withdrawn",
+   "lb": "hien huet opgehuewen"
+  },
+  "future": {
+   "en": "he will withdraw",
+   "lb": "hie wäert ophiewen"
+  },
+  "participle": {
+   "en": "withdrawn",
+   "lb": "opgehuewen"
+  }
+ },
+ {
+  "id": "c1:525",
+  "infinitive": {
+   "en": "withhold",
+   "lb": "verschweigen • verheemlechen"
+  },
+  "present": {
+   "en": "I withhold · he withholds",
+   "lb": "ech verschweigen · hie verschweigt"
+  },
+  "continuous": {
+   "en": "he is withholding",
+   "lb": "hie verschweigt grad"
+  },
+  "past": {
+   "en": "he withheld",
+   "lb": "hien huet verschwigen"
+  },
+  "perfect": {
+   "en": "he has withheld",
+   "lb": "hien huet verschwigen"
+  },
+  "future": {
+   "en": "he will withhold",
+   "lb": "hie wäert verschweigen"
+  },
+  "participle": {
+   "en": "withheld",
+   "lb": "verschwigen"
+  }
+ },
+ {
+  "id": "b2:2711",
+  "infinitive": {
+   "en": "withstand",
+   "lb": "aushalen • widderstoen"
+  },
+  "present": {
+   "en": "I withstand · he withstands",
+   "lb": "ech halen aus · hien hält aus"
+  },
+  "continuous": {
+   "en": "he is withstanding",
+   "lb": "hien hält grad aus"
+  },
+  "past": {
+   "en": "he withstood",
+   "lb": "hien houl aus"
+  },
+  "perfect": {
+   "en": "he has withstood",
+   "lb": "hien huet ausgehalen"
+  },
+  "future": {
+   "en": "he will withstand",
+   "lb": "hie wäert aushalen"
+  },
+  "participle": {
+   "en": "withstood",
+   "lb": "ausgehalen"
+  }
+ },
+ {
+  "id": "a1:524",
+  "infinitive": {
+   "en": "write",
+   "lb": "schreiwen"
+  },
+  "present": {
+   "en": "I write · he writes",
+   "lb": "ech schreiwen · hie schreift"
+  },
+  "continuous": {
+   "en": "he is writing",
+   "lb": "hie schreift grad"
+  },
+  "past": {
+   "en": "he wrote",
+   "lb": "hien huet geschriwwen"
+  },
+  "perfect": {
+   "en": "he has written",
+   "lb": "hien huet geschriwwen"
+  },
+  "future": {
+   "en": "he will write",
+   "lb": "hie wäert schreiwen"
+  },
+  "participle": {
+   "en": "written",
+   "lb": "geschriwwen"
+  }
+ },
+ {
+  "id": "a1:36",
+  "infinitive": {
+   "en": "answer",
+   "lb": "äntweren"
+  },
+  "present": {
+   "en": "I answer · he answers",
+   "lb": "ech äntweren · hien äntwert"
+  },
+  "continuous": {
+   "en": "he is answering",
+   "lb": "hien äntwert grad"
+  },
+  "past": {
+   "en": "he answered",
+   "lb": "hien huet geäntwert"
+  },
+  "perfect": {
+   "en": "he has answered",
+   "lb": "hien huet geäntwert"
+  },
+  "future": {
+   "en": "he will answer",
+   "lb": "hie wäert äntweren"
+  },
+  "participle": {
+   "en": "answered",
+   "lb": "geäntwert"
+  }
+ },
+ {
+  "id": "a1:28",
+  "infinitive": {
+   "en": "arrive",
+   "lb": "ukommen"
+  },
+  "present": {
+   "en": "I arrive · he arrives",
+   "lb": "ech kommen un · hie kënnt un"
+  },
+  "continuous": {
+   "en": "he is arriving",
+   "lb": "hie kënnt grad un"
+  },
+  "past": {
+   "en": "he arrived",
+   "lb": "hie koum un"
+  },
+  "perfect": {
+   "en": "he has arrived",
+   "lb": "hien ass ukomm"
+  },
+  "future": {
+   "en": "he will arrive",
+   "lb": "hie wäert ukommen"
+  },
+  "participle": {
+   "en": "arrived",
+   "lb": "ukomm"
+  }
+ },
+ {
+  "id": "a1:197",
+  "infinitive": {
+   "en": "ask",
+   "lb": "froen"
+  },
+  "present": {
+   "en": "I ask · he asks",
+   "lb": "ech froen · hie freet"
+  },
+  "continuous": {
+   "en": "he is asking",
+   "lb": "hie freet grad"
+  },
+  "past": {
+   "en": "he asked",
+   "lb": "hien huet gefrot"
+  },
+  "perfect": {
+   "en": "he has asked",
+   "lb": "hien huet gefrot"
+  },
+  "future": {
+   "en": "he will ask",
+   "lb": "hie wäert froen"
+  },
+  "participle": {
+   "en": "asked",
+   "lb": "gefrot"
+  }
+ },
+ {
+  "id": "a1:242",
+  "infinitive": {
+   "en": "believe",
+   "lb": "gleewen"
+  },
+  "present": {
+   "en": "I believe · he believes",
+   "lb": "ech gleewen · hie gleeft"
+  },
+  "continuous": {
+   "en": "",
+   "lb": ""
+  },
+  "past": {
+   "en": "he believed",
+   "lb": "hien huet gegleeft"
+  },
+  "perfect": {
+   "en": "he has believed",
+   "lb": "hien huet gegleeft"
+  },
+  "future": {
+   "en": "he will believe",
+   "lb": "hie wäert gleewen"
+  },
+  "participle": {
+   "en": "believed",
+   "lb": "gegleeft"
+  }
+ },
+ {
+  "id": "a1:47",
+  "infinitive": {
+   "en": "breathe",
+   "lb": "ootmen"
+  },
+  "present": {
+   "en": "I breathe · he breathes",
+   "lb": "ech ootmen · hien otemt"
+  },
+  "continuous": {
+   "en": "he is breathing",
+   "lb": "hien otemt grad"
+  },
+  "past": {
+   "en": "he breathed",
+   "lb": "hien huet geotemt"
+  },
+  "perfect": {
+   "en": "he has breathed",
+   "lb": "hien huet geotemt"
+  },
+  "future": {
+   "en": "he will breathe",
+   "lb": "hie wäert ootmen"
+  },
+  "participle": {
+   "en": "breathed",
+   "lb": "geotemt"
+  }
+ },
+ {
+  "id": "a1:16",
+  "infinitive": {
+   "en": "call",
+   "lb": "uruffen • ruffen"
+  },
+  "present": {
+   "en": "I call · he calls",
+   "lb": "ech ruffen un · hie rifft un"
+  },
+  "continuous": {
+   "en": "he is calling",
+   "lb": "hie rifft grad un"
+  },
+  "past": {
+   "en": "he called",
+   "lb": "hien huet ugeruff"
+  },
+  "perfect": {
+   "en": "he has called",
+   "lb": "hien huet ugeruff"
+  },
+  "future": {
+   "en": "he will call",
+   "lb": "hie wäert uruffen"
+  },
+  "participle": {
+   "en": "called",
+   "lb": "ugeruff"
+  }
+ },
+ {
+  "id": "a2:11",
+  "infinitive": {
+   "en": "cancel",
+   "lb": "ofsoen • annuléieren"
+  },
+  "present": {
+   "en": "I cancel · he cancels",
+   "lb": "ech soen of · hie seet of"
+  },
+  "continuous": {
+   "en": "he is cancelling",
+   "lb": "hie seet grad of"
+  },
+  "past": {
+   "en": "he cancelled",
+   "lb": "hie sot of"
+  },
+  "perfect": {
+   "en": "he has cancelled",
+   "lb": "hien huet ofgesot"
+  },
+  "future": {
+   "en": "he will cancel",
+   "lb": "hie wäert ofsoen"
+  },
+  "participle": {
+   "en": "cancelled",
+   "lb": "ofgesot"
+  }
+ },
+ {
+  "id": "a2:1456",
+  "infinitive": {
+   "en": "carry",
+   "lb": "droen"
+  },
+  "present": {
+   "en": "I carry · he carries",
+   "lb": "ech droen · hien dréit"
+  },
+  "continuous": {
+   "en": "he is carrying",
+   "lb": "hien dréit grad"
+  },
+  "past": {
+   "en": "he carried",
+   "lb": "hien huet gedroen"
+  },
+  "perfect": {
+   "en": "he has carried",
+   "lb": "hien huet gedroen"
+  },
+  "future": {
+   "en": "he will carry",
+   "lb": "hie wäert droen"
+  },
+  "participle": {
+   "en": "carried",
+   "lb": "gedroen"
+  }
+ },
+ {
+  "id": "a1:487",
+  "infinitive": {
+   "en": "clean",
+   "lb": "botzen"
+  },
+  "present": {
+   "en": "I clean · he cleans",
+   "lb": "ech botzen · hie botzt"
+  },
+  "continuous": {
+   "en": "he is cleaning",
+   "lb": "hie botzt grad"
+  },
+  "past": {
+   "en": "he cleaned",
+   "lb": "hien huet gebotzt"
+  },
+  "perfect": {
+   "en": "he has cleaned",
+   "lb": "hien huet gebotzt"
+  },
+  "future": {
+   "en": "he will clean",
+   "lb": "hie wäert botzen"
+  },
+  "participle": {
+   "en": "cleaned",
+   "lb": "gebotzt"
+  }
+ },
+ {
+  "id": "a2:1228",
+  "infinitive": {
+   "en": "close",
+   "lb": "zoumaachen • schléissen"
+  },
+  "present": {
+   "en": "I close · he closes",
+   "lb": "ech maachen zou · hie mécht zou"
+  },
+  "continuous": {
+   "en": "he is closing",
+   "lb": "hie mécht grad zou"
+  },
+  "past": {
+   "en": "he closed",
+   "lb": "hien huet zougemaach"
+  },
+  "perfect": {
+   "en": "he has closed",
+   "lb": "hien huet zougemaach"
+  },
+  "future": {
+   "en": "he will close",
+   "lb": "hie wäert zoumaachen"
+  },
+  "participle": {
+   "en": "closed",
+   "lb": "zougemaach"
+  }
+ },
+ {
+  "id": "a1:317",
+  "infinitive": {
+   "en": "cook",
+   "lb": "kachen"
+  },
+  "present": {
+   "en": "I cook · he cooks",
+   "lb": "ech kachen · hie kacht"
+  },
+  "continuous": {
+   "en": "he is cooking",
+   "lb": "hie kacht grad"
+  },
+  "past": {
+   "en": "he cooked",
+   "lb": "hien huet gekacht"
+  },
+  "perfect": {
+   "en": "he has cooked",
+   "lb": "hien huet gekacht"
+  },
+  "future": {
+   "en": "he will cook",
+   "lb": "hie wäert kachen"
+  },
+  "participle": {
+   "en": "cooked",
+   "lb": "gekacht"
+  }
+ },
+ {
+  "id": "a1:650",
+  "infinitive": {
+   "en": "cry",
+   "lb": "kräischen"
+  },
+  "present": {
+   "en": "I cry · he cries",
+   "lb": "ech kräischen · hie kräischt"
+  },
+  "continuous": {
+   "en": "he is crying",
+   "lb": "hie kräischt grad"
+  },
+  "past": {
+   "en": "he cried",
+   "lb": "hien huet gekrasch"
+  },
+  "perfect": {
+   "en": "he has cried",
+   "lb": "hien huet gekrasch"
+  },
+  "future": {
+   "en": "he will cry",
+   "lb": "hie wäert kräischen"
+  },
+  "participle": {
+   "en": "cried",
+   "lb": "gekrasch"
+  }
+ },
+ {
+  "id": "a1:588",
+  "infinitive": {
+   "en": "dance",
+   "lb": "danzen"
+  },
+  "present": {
+   "en": "I dance · he dances",
+   "lb": "ech danzen · hien danzt"
+  },
+  "continuous": {
+   "en": "he is dancing",
+   "lb": "hien danzt grad"
+  },
+  "past": {
+   "en": "he danced",
+   "lb": "hien huet gedanzt"
+  },
+  "perfect": {
+   "en": "he has danced",
+   "lb": "hien huet gedanzt"
+  },
+  "future": {
+   "en": "he will dance",
+   "lb": "hie wäert danzen"
+  },
+  "participle": {
+   "en": "danced",
+   "lb": "gedanzt"
+  }
+ },
+ {
+  "id": "a2:1380",
+  "infinitive": {
+   "en": "die",
+   "lb": "stierwen"
+  },
+  "present": {
+   "en": "I die · he dies",
+   "lb": "ech stierwen · hie stierft"
+  },
+  "continuous": {
+   "en": "he is dying",
+   "lb": "hie stierft grad"
+  },
+  "past": {
+   "en": "he died",
+   "lb": "hien ass gestuerwen"
+  },
+  "perfect": {
+   "en": "he has died",
+   "lb": "hien ass gestuerwen"
+  },
+  "future": {
+   "en": "he will die",
+   "lb": "hie wäert stierwen"
+  },
+  "participle": {
+   "en": "died",
+   "lb": "gestuerwen"
+  }
+ },
+ {
+  "id": "a1:257",
+  "infinitive": {
+   "en": "greet",
+   "lb": "gréissen"
+  },
+  "present": {
+   "en": "I greet · he greets",
+   "lb": "ech gréissen · hie gréisst"
+  },
+  "continuous": {
+   "en": "he is greeting",
+   "lb": "hie gréisst grad"
+  },
+  "past": {
+   "en": "he greeted",
+   "lb": "hien huet gegréisst"
+  },
+  "perfect": {
+   "en": "he has greeted",
+   "lb": "hien huet gegréisst"
+  },
+  "future": {
+   "en": "he will greet",
+   "lb": "hie wäert gréissen"
+  },
+  "participle": {
+   "en": "greeted",
+   "lb": "gegréisst"
+  }
+ },
+ {
+  "id": "a1:277",
+  "infinitive": {
+   "en": "help",
+   "lb": "hëllefen"
+  },
+  "present": {
+   "en": "I help · he helps",
+   "lb": "ech hëllefen · hien hëlleft"
+  },
+  "continuous": {
+   "en": "he is helping",
+   "lb": "hien hëlleft grad"
+  },
+  "past": {
+   "en": "he helped",
+   "lb": "hien huet gehollef"
+  },
+  "perfect": {
+   "en": "he has helped",
+   "lb": "hien huet gehollef"
+  },
+  "future": {
+   "en": "he will help",
+   "lb": "hie wäert hëllefen"
+  },
+  "participle": {
+   "en": "helped",
+   "lb": "gehollef"
+  }
+ },
+ {
+  "id": "a1:321",
+  "infinitive": {
+   "en": "kiss",
+   "lb": "këssen"
+  },
+  "present": {
+   "en": "I kiss · he kisses",
+   "lb": "ech këssen · hie kësst"
+  },
+  "continuous": {
+   "en": "he is kissing",
+   "lb": "hie kësst grad"
+  },
+  "past": {
+   "en": "he kissed",
+   "lb": "hien huet gekësst"
+  },
+  "perfect": {
+   "en": "he has kissed",
+   "lb": "hien huet gekësst"
+  },
+  "future": {
+   "en": "he will kiss",
+   "lb": "hie wäert këssen"
+  },
+  "participle": {
+   "en": "kissed",
+   "lb": "gekësst"
+  }
+ },
+ {
+  "id": "a1:323",
+  "infinitive": {
+   "en": "laugh",
+   "lb": "laachen"
+  },
+  "present": {
+   "en": "I laugh · he laughs",
+   "lb": "ech laachen · hie laacht"
+  },
+  "continuous": {
+   "en": "he is laughing",
+   "lb": "hie laacht grad"
+  },
+  "past": {
+   "en": "he laughed",
+   "lb": "hien huet gelaacht"
+  },
+  "perfect": {
+   "en": "he has laughed",
+   "lb": "hien huet gelaacht"
+  },
+  "future": {
+   "en": "he will laugh",
+   "lb": "hie wäert laachen"
+  },
+  "participle": {
+   "en": "laughed",
+   "lb": "gelaacht"
+  }
+ },
+ {
+  "id": "a1:225",
+  "infinitive": {
+   "en": "like",
+   "lb": "gefalen • gär hunn"
+  },
+  "present": {
+   "en": "I like · he likes",
+   "lb": "et gefält mir · et gefält him"
+  },
+  "continuous": {
+   "en": "",
+   "lb": ""
+  },
+  "past": {
+   "en": "he liked",
+   "lb": "et gefoul him"
+  },
+  "perfect": {
+   "en": "he has liked",
+   "lb": "et huet him gefall"
+  },
+  "future": {
+   "en": "he will like",
+   "lb": "et wäert him gefalen"
+  },
+  "participle": {
+   "en": "liked",
+   "lb": "gefall"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "listen",
+   "lb": "lauschteren • nolauschteren"
+  },
+  "present": {
+   "en": "I listen · he listens",
+   "lb": "ech lauschteren · hie lauschtert"
+  },
+  "continuous": {
+   "en": "he is listening",
+   "lb": "hie lauschtert grad"
+  },
+  "past": {
+   "en": "he listened",
+   "lb": "hien huet gelauschtert"
+  },
+  "perfect": {
+   "en": "he has listened",
+   "lb": "hien huet gelauschtert"
+  },
+  "future": {
+   "en": "he will listen",
+   "lb": "hie wäert lauschteren"
+  },
+  "participle": {
+   "en": "listened",
+   "lb": "gelauschtert"
+  }
+ },
+ {
+  "id": "a1:360",
+  "infinitive": {
+   "en": "live",
+   "lb": "liewen • wunnen"
+  },
+  "present": {
+   "en": "I live · he lives",
+   "lb": "ech liewen · hie lieft"
+  },
+  "continuous": {
+   "en": "he is living",
+   "lb": "hie lieft grad"
+  },
+  "past": {
+   "en": "he lived",
+   "lb": "hien huet gelieft"
+  },
+  "perfect": {
+   "en": "he has lived",
+   "lb": "hien huet gelieft"
+  },
+  "future": {
+   "en": "he will live",
+   "lb": "hie wäert liewen"
+  },
+  "participle": {
+   "en": "lived",
+   "lb": "gelieft"
+  }
+ },
+ {
+  "id": "a1:510",
+  "infinitive": {
+   "en": "look",
+   "lb": "kucken"
+  },
+  "present": {
+   "en": "I look · he looks",
+   "lb": "ech kucken · hie kuckt"
+  },
+  "continuous": {
+   "en": "he is looking",
+   "lb": "hie kuckt grad"
+  },
+  "past": {
+   "en": "he looked",
+   "lb": "hien huet gekuckt"
+  },
+  "perfect": {
+   "en": "he has looked",
+   "lb": "hien huet gekuckt"
+  },
+  "future": {
+   "en": "he will look",
+   "lb": "hie wäert kucken"
+  },
+  "participle": {
+   "en": "looked",
+   "lb": "gekuckt"
+  }
+ },
+ {
+  "id": "a1:375",
+  "infinitive": {
+   "en": "love",
+   "lb": "gär hunn • liben"
+  },
+  "present": {
+   "en": "I love · he loves",
+   "lb": "ech hu gär · hien huet gär"
+  },
+  "continuous": {
+   "en": "",
+   "lb": ""
+  },
+  "past": {
+   "en": "he loved",
+   "lb": "hien hat gär"
+  },
+  "perfect": {
+   "en": "he has loved",
+   "lb": "hien huet gär gehat"
+  },
+  "future": {
+   "en": "he will love",
+   "lb": "hie wäert gär hunn"
+  },
+  "participle": {
+   "en": "loved",
+   "lb": "gär gehat"
+  }
+ },
+ {
+  "id": "a1:106",
+  "infinitive": {
+   "en": "need",
+   "lb": "brauchen"
+  },
+  "present": {
+   "en": "I need · he needs",
+   "lb": "ech brauch · hie brauch"
+  },
+  "continuous": {
+   "en": "",
+   "lb": ""
+  },
+  "past": {
+   "en": "he needed",
+   "lb": "hien huet gebraucht"
+  },
+  "perfect": {
+   "en": "he has needed",
+   "lb": "hien huet gebraucht"
+  },
+  "future": {
+   "en": "he will need",
+   "lb": "hie wäert brauchen"
+  },
+  "participle": {
+   "en": "needed",
+   "lb": "gebraucht"
+  }
+ },
+ {
+  "id": "a1:460",
+  "infinitive": {
+   "en": "open",
+   "lb": "opmaachen"
+  },
+  "present": {
+   "en": "I open · he opens",
+   "lb": "ech maachen op · hie mécht op"
+  },
+  "continuous": {
+   "en": "he is opening",
+   "lb": "hie mécht grad op"
+  },
+  "past": {
+   "en": "he opened",
+   "lb": "hien huet opgemaach"
+  },
+  "perfect": {
+   "en": "he has opened",
+   "lb": "hien huet opgemaach"
+  },
+  "future": {
+   "en": "he will open",
+   "lb": "hie wäert opmaachen"
+  },
+  "participle": {
+   "en": "opened",
+   "lb": "opgemaach"
+  }
+ },
+ {
+  "id": "a1:391",
+  "infinitive": {
+   "en": "paint",
+   "lb": "molen"
+  },
+  "present": {
+   "en": "I paint · he paints",
+   "lb": "ech molen · hie moolt"
+  },
+  "continuous": {
+   "en": "he is painting",
+   "lb": "hie moolt grad"
+  },
+  "past": {
+   "en": "he painted",
+   "lb": "hien huet gemoolt"
+  },
+  "perfect": {
+   "en": "he has painted",
+   "lb": "hien huet gemoolt"
+  },
+  "future": {
+   "en": "he will paint",
+   "lb": "hie wäert molen"
+  },
+  "participle": {
+   "en": "painted",
+   "lb": "gemoolt"
+  }
+ },
+ {
+  "id": "a2:1700",
+  "infinitive": {
+   "en": "plan",
+   "lb": "plangen"
+  },
+  "present": {
+   "en": "I plan · he plans",
+   "lb": "ech plangen · hie plangt"
+  },
+  "continuous": {
+   "en": "he is planning",
+   "lb": "hie plangt grad"
+  },
+  "past": {
+   "en": "he planned",
+   "lb": "hien huet geplangt"
+  },
+  "perfect": {
+   "en": "he has planned",
+   "lb": "hien huet geplangt"
+  },
+  "future": {
+   "en": "he will plan",
+   "lb": "hie wäert plangen"
+  },
+  "participle": {
+   "en": "planned",
+   "lb": "geplangt"
+  }
+ },
+ {
+  "id": "a1:572",
+  "infinitive": {
+   "en": "play",
+   "lb": "spillen"
+  },
+  "present": {
+   "en": "I play · he plays",
+   "lb": "ech spillen · hie spillt"
+  },
+  "continuous": {
+   "en": "he is playing",
+   "lb": "hie spillt grad"
+  },
+  "past": {
+   "en": "he played",
+   "lb": "hien huet gespillt"
+  },
+  "perfect": {
+   "en": "he has played",
+   "lb": "hien huet gespillt"
+  },
+  "future": {
+   "en": "he will play",
+   "lb": "hie wäert spillen"
+  },
+  "participle": {
+   "en": "played",
+   "lb": "gespillt"
+  }
+ },
+ {
+  "id": "a2:1481",
+  "infinitive": {
+   "en": "practise",
+   "lb": "üben"
+  },
+  "present": {
+   "en": "I practise · he practises",
+   "lb": "ech üben · hien üübt"
+  },
+  "continuous": {
+   "en": "he is practising",
+   "lb": "hien üübt grad"
+  },
+  "past": {
+   "en": "he practised",
+   "lb": "hien huet geüübt"
+  },
+  "perfect": {
+   "en": "he has practised",
+   "lb": "hien huet geüübt"
+  },
+  "future": {
+   "en": "he will practise",
+   "lb": "hie wäert üben"
+  },
+  "participle": {
+   "en": "practised",
+   "lb": "geüübt"
+  }
+ },
+ {
+  "id": "a1:495",
+  "infinitive": {
+   "en": "rain",
+   "lb": "reenen"
+  },
+  "present": {
+   "en": "it rains",
+   "lb": "et reent"
+  },
+  "continuous": {
+   "en": "it is raining",
+   "lb": "et reent grad"
+  },
+  "past": {
+   "en": "it rained",
+   "lb": "et huet gereent"
+  },
+  "perfect": {
+   "en": "it has rained",
+   "lb": "et huet gereent"
+  },
+  "future": {
+   "en": "it will rain",
+   "lb": "et wäert reenen"
+  },
+  "participle": {
+   "en": "rained",
+   "lb": "gereent"
+  }
+ },
+ {
+  "id": "a1:322",
+  "infinitive": {
+   "en": "smile",
+   "lb": "schmunzelen"
+  },
+  "present": {
+   "en": "I smile · he smiles",
+   "lb": "ech schmunzelen · hie schmunzelt"
+  },
+  "continuous": {
+   "en": "he is smiling",
+   "lb": "hie schmunzelt grad"
+  },
+  "past": {
+   "en": "he smiled",
+   "lb": "hien huet geschmunzelt"
+  },
+  "perfect": {
+   "en": "he has smiled",
+   "lb": "hien huet geschmunzelt"
+  },
+  "future": {
+   "en": "he will smile",
+   "lb": "hie wäert schmunzelen"
+  },
+  "participle": {
+   "en": "smiled",
+   "lb": "geschmunzelt"
+  }
+ },
+ {
+  "id": "a1:490",
+  "infinitive": {
+   "en": "smoke",
+   "lb": "fëmmen"
+  },
+  "present": {
+   "en": "I smoke · he smokes",
+   "lb": "ech fëmmen · hie fëmmt"
+  },
+  "continuous": {
+   "en": "he is smoking",
+   "lb": "hie fëmmt grad"
+  },
+  "past": {
+   "en": "he smoked",
+   "lb": "hien huet gefëmmt"
+  },
+  "perfect": {
+   "en": "he has smoked",
+   "lb": "hien huet gefëmmt"
+  },
+  "future": {
+   "en": "he will smoke",
+   "lb": "hie wäert fëmmen"
+  },
+  "participle": {
+   "en": "smoked",
+   "lb": "gefëmmt"
+  }
+ },
+ {
+  "id": "a1:518",
+  "infinitive": {
+   "en": "snow",
+   "lb": "schneien"
+  },
+  "present": {
+   "en": "it snows",
+   "lb": "et schneit"
+  },
+  "continuous": {
+   "en": "it is snowing",
+   "lb": "et schneit grad"
+  },
+  "past": {
+   "en": "it snowed",
+   "lb": "et huet geschneit"
+  },
+  "perfect": {
+   "en": "it has snowed",
+   "lb": "et huet geschneit"
+  },
+  "future": {
+   "en": "it will snow",
+   "lb": "et wäert schneien"
+  },
+  "participle": {
+   "en": "snowed",
+   "lb": "geschneit"
+  }
+ },
+ {
+  "id": "a1:14",
+  "infinitive": {
+   "en": "start",
+   "lb": "ufänken"
+  },
+  "present": {
+   "en": "I start · he starts",
+   "lb": "ech fänken un · hie fänkt un"
+  },
+  "continuous": {
+   "en": "he is starting",
+   "lb": "hie fänkt grad un"
+  },
+  "past": {
+   "en": "he started",
+   "lb": "hien huet ugefaangen"
+  },
+  "perfect": {
+   "en": "he has started",
+   "lb": "hien huet ugefaangen"
+  },
+  "future": {
+   "en": "he will start",
+   "lb": "hie wäert ufänken"
+  },
+  "participle": {
+   "en": "started",
+   "lb": "ugefaangen"
+  }
+ },
+ {
+  "id": "a1:101",
+  "infinitive": {
+   "en": "stay",
+   "lb": "bleiwen"
+  },
+  "present": {
+   "en": "I stay · he stays",
+   "lb": "ech bleiwen · hie bleift"
+  },
+  "continuous": {
+   "en": "he is staying",
+   "lb": "hie bleift grad"
+  },
+  "past": {
+   "en": "he stayed",
+   "lb": "hie blouf"
+  },
+  "perfect": {
+   "en": "he has stayed",
+   "lb": "hien ass bliwwen"
+  },
+  "future": {
+   "en": "he will stay",
+   "lb": "hie wäert bleiwen"
+  },
+  "participle": {
+   "en": "stayed",
+   "lb": "bliwwen"
+  }
+ },
+ {
+  "id": "a1:31",
+  "infinitive": {
+   "en": "stop",
+   "lb": "unhalen • ophalen"
+  },
+  "present": {
+   "en": "I stop · he stops",
+   "lb": "ech halen un · hien hält un"
+  },
+  "continuous": {
+   "en": "he is stopping",
+   "lb": "hien hält grad un"
+  },
+  "past": {
+   "en": "he stopped",
+   "lb": "hien houl un"
+  },
+  "perfect": {
+   "en": "he has stopped",
+   "lb": "hien huet ugehalen"
+  },
+  "future": {
+   "en": "he will stop",
+   "lb": "hie wäert unhalen"
+  },
+  "participle": {
+   "en": "stopped",
+   "lb": "ugehalen"
+  }
+ },
+ {
+  "id": "a2:1405",
+  "infinitive": {
+   "en": "study",
+   "lb": "studéieren • léieren"
+  },
+  "present": {
+   "en": "I study · he studies",
+   "lb": "ech studéieren · hie studéiert"
+  },
+  "continuous": {
+   "en": "he is studying",
+   "lb": "hie studéiert grad"
+  },
+  "past": {
+   "en": "he studied",
+   "lb": "hien huet studéiert"
+  },
+  "perfect": {
+   "en": "he has studied",
+   "lb": "hien huet studéiert"
+  },
+  "future": {
+   "en": "he will study",
+   "lb": "hie wäert studéieren"
+  },
+  "participle": {
+   "en": "studied",
+   "lb": "studéiert"
+  }
+ },
+ {
+  "id": "a1:492",
+  "infinitive": {
+   "en": "talk",
+   "lb": "schwätzen"
+  },
+  "present": {
+   "en": "I talk · he talks",
+   "lb": "ech schwätzen · hie schwätzt"
+  },
+  "continuous": {
+   "en": "he is talking",
+   "lb": "hie schwätzt grad"
+  },
+  "past": {
+   "en": "he talked",
+   "lb": "hien huet geschwat"
+  },
+  "perfect": {
+   "en": "he has talked",
+   "lb": "hien huet geschwat"
+  },
+  "future": {
+   "en": "he will talk",
+   "lb": "hie wäert schwätzen"
+  },
+  "participle": {
+   "en": "talked",
+   "lb": "geschwat"
+  }
+ },
+ {
+  "id": "a1:515",
+  "infinitive": {
+   "en": "taste",
+   "lb": "schmaachen"
+  },
+  "present": {
+   "en": "I taste · he tastes",
+   "lb": "ech schmaachen · hie schmaacht"
+  },
+  "continuous": {
+   "en": "he is tasting",
+   "lb": "hie schmaacht grad"
+  },
+  "past": {
+   "en": "he tasted",
+   "lb": "hien huet geschmaacht"
+  },
+  "perfect": {
+   "en": "he has tasted",
+   "lb": "hien huet geschmaacht"
+  },
+  "future": {
+   "en": "he will taste",
+   "lb": "hie wäert schmaachen"
+  },
+  "participle": {
+   "en": "tasted",
+   "lb": "geschmaacht"
+  }
+ },
+ {
+  "id": "a1:127",
+  "infinitive": {
+   "en": "thank",
+   "lb": "sech bedanken • Merci soen"
+  },
+  "present": {
+   "en": "I thank · he thanks",
+   "lb": "ech bedanke mech · hie bedankt sech"
+  },
+  "continuous": {
+   "en": "he is thanking",
+   "lb": "hie bedankt sech grad"
+  },
+  "past": {
+   "en": "he thanked",
+   "lb": "hien huet sech bedankt"
+  },
+  "perfect": {
+   "en": "he has thanked",
+   "lb": "hien huet sech bedankt"
+  },
+  "future": {
+   "en": "he will thank",
+   "lb": "hie wäert sech bedanken"
+  },
+  "participle": {
+   "en": "thanked",
+   "lb": "bedankt"
+  }
+ },
+ {
+  "id": "a2:1148",
+  "infinitive": {
+   "en": "travel",
+   "lb": "reesen"
+  },
+  "present": {
+   "en": "I travel · he travels",
+   "lb": "ech reesen · hie reest"
+  },
+  "continuous": {
+   "en": "he is travelling",
+   "lb": "hie reest grad"
+  },
+  "past": {
+   "en": "he travelled",
+   "lb": "hien ass gereest"
+  },
+  "perfect": {
+   "en": "he has travelled",
+   "lb": "hien ass gereest"
+  },
+  "future": {
+   "en": "he will travel",
+   "lb": "hie wäert reesen"
+  },
+  "participle": {
+   "en": "travelled",
+   "lb": "gereest"
+  }
+ },
+ {
+  "id": "a1:622",
+  "infinitive": {
+   "en": "try",
+   "lb": "probéieren • versichen"
+  },
+  "present": {
+   "en": "I try · he tries",
+   "lb": "ech probéieren · hie probéiert"
+  },
+  "continuous": {
+   "en": "he is trying",
+   "lb": "hie probéiert grad"
+  },
+  "past": {
+   "en": "he tried",
+   "lb": "hien huet probéiert"
+  },
+  "perfect": {
+   "en": "he has tried",
+   "lb": "hien huet probéiert"
+  },
+  "future": {
+   "en": "he will try",
+   "lb": "hie wäert probéieren"
+  },
+  "participle": {
+   "en": "tried",
+   "lb": "probéiert"
+  }
+ },
+ {
+  "id": "a1:83",
+  "infinitive": {
+   "en": "use",
+   "lb": "benotzen"
+  },
+  "present": {
+   "en": "I use · he uses",
+   "lb": "ech benotzen · hie benotzt"
+  },
+  "continuous": {
+   "en": "he is using",
+   "lb": "hie benotzt grad"
+  },
+  "past": {
+   "en": "he used",
+   "lb": "hien huet benotzt"
+  },
+  "perfect": {
+   "en": "he has used",
+   "lb": "hien huet benotzt"
+  },
+  "future": {
+   "en": "he will use",
+   "lb": "hie wäert benotzen"
+  },
+  "participle": {
+   "en": "used",
+   "lb": "benotzt"
+  }
+ },
+ {
+  "id": "a1:89",
+  "infinitive": {
+   "en": "visit",
+   "lb": "besichen"
+  },
+  "present": {
+   "en": "I visit · he visits",
+   "lb": "ech besichen · hie besicht"
+  },
+  "continuous": {
+   "en": "he is visiting",
+   "lb": "hie besicht grad"
+  },
+  "past": {
+   "en": "he visited",
+   "lb": "hien huet besicht"
+  },
+  "perfect": {
+   "en": "he has visited",
+   "lb": "hien huet besicht"
+  },
+  "future": {
+   "en": "he will visit",
+   "lb": "hie wäert besichen"
+  },
+  "participle": {
+   "en": "visited",
+   "lb": "besicht"
+  }
+ },
+ {
+  "id": "a1:642",
+  "infinitive": {
+   "en": "wait",
+   "lb": "waarden"
+  },
+  "present": {
+   "en": "I wait · he waits",
+   "lb": "ech waarden · hie waart"
+  },
+  "continuous": {
+   "en": "he is waiting",
+   "lb": "hie waart grad"
+  },
+  "past": {
+   "en": "he waited",
+   "lb": "hien huet gewaart"
+  },
+  "perfect": {
+   "en": "he has waited",
+   "lb": "hien huet gewaart"
+  },
+  "future": {
+   "en": "he will wait",
+   "lb": "hie wäert waarden"
+  },
+  "participle": {
+   "en": "waited",
+   "lb": "gewaart"
+  }
+ },
+ {
+  "id": "a1:413",
+  "infinitive": {
+   "en": "want",
+   "lb": "wëllen • gär hunn"
+  },
+  "present": {
+   "en": "I want · he wants",
+   "lb": "ech wëll · hie wëllt"
+  },
+  "continuous": {
+   "en": "",
+   "lb": ""
+  },
+  "past": {
+   "en": "he wanted",
+   "lb": "hie wollt"
+  },
+  "perfect": {
+   "en": "he has wanted",
+   "lb": "hien huet wëllen"
+  },
+  "future": {
+   "en": "he will want",
+   "lb": "hie wäert wëllen"
+  },
+  "participle": {
+   "en": "wanted",
+   "lb": "gewollt"
+  }
+ },
+ {
+  "id": "a1:645",
+  "infinitive": {
+   "en": "wash",
+   "lb": "wäschen"
+  },
+  "present": {
+   "en": "I wash · he washes",
+   "lb": "ech wäschen · hie wäscht"
+  },
+  "continuous": {
+   "en": "he is washing",
+   "lb": "hie wäscht grad"
+  },
+  "past": {
+   "en": "he washed",
+   "lb": "hien huet gewäsch"
+  },
+  "perfect": {
+   "en": "he has washed",
+   "lb": "hien huet gewäsch"
+  },
+  "future": {
+   "en": "he will wash",
+   "lb": "hie wäert wäschen"
+  },
+  "participle": {
+   "en": "washed",
+   "lb": "gewäsch"
+  }
+ },
+ {
+  "id": "a1:43",
+  "infinitive": {
+   "en": "work",
+   "lb": "schaffen"
+  },
+  "present": {
+   "en": "I work · he works",
+   "lb": "ech schaffen · hie schafft"
+  },
+  "continuous": {
+   "en": "he is working",
+   "lb": "hie schafft grad"
+  },
+  "past": {
+   "en": "he worked",
+   "lb": "hien huet geschafft"
+  },
+  "perfect": {
+   "en": "he has worked",
+   "lb": "hien huet geschafft"
+  },
+  "future": {
+   "en": "he will work",
+   "lb": "hie wäert schaffen"
+  },
+  "participle": {
+   "en": "worked",
+   "lb": "geschafft"
+  }
+ }
+]

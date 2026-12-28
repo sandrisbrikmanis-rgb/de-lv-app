@@ -10,6 +10,12 @@ def sen(l,w,k):
     for v,p,nr,sk,z,s in R[:k]: print(f'  {v} {p} {nr}. {sk[:150]}'+(f' ({z})' if z else '')+(f' = {s[:60]}' if s else ''))
     return R
 k,ws=sys.argv[1],sys.argv[2:]
+if k=='pde':
+    P=json.load(open(f'{W}/pons-en.json'))['de']
+    for w in ws:
+        print('==',w)
+        for x in [x for x in P if x[1].lower().strip('*').replace('·','')==w.lower()][:3]: print('  PONS DE–EN:',x[2][:60],x[3][:450])
+    sys.exit()
 for w in ws:
     print('==',w)
     if k=='en':

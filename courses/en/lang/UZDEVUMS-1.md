@@ -6,6 +6,8 @@ id|angļu vārds (US …)|vārdšķira|vācu vārds (tikai, ja vajag)|TAGAD: glo
 Tas pats angļu vārds divās rindās nedrīkst palikt ar pilnīgi vienādu glosu, ja nozīmes atšķiras (CITUR).
 **Vārdnīca** (bez tīkla; savāc vārdus un meklē partijām pa 20–60, viens izsaukums, `2>/dev/null`):
 `cd "/mnt/user-data/uploads/X - Orbiglot/Biblioteka"; python3 _riki/meklet.py <L> vārds1 vārds2 …` (mūsu pārbaudītie vārdi, rakstība, nozīmes) · `python3 _riki/meklet.py <L> --no en "angļu vārds" …` (tulkojumi) · angļu nozīmes: `python3 /home/claude/de-lv-app/courses/en/tools/lang_mekle.py en vārds …`.
-KATRU jaunu vārdu, ko ieliec, sameklē. Ko nevar apstiprināt, atzīmē ar `!` aiz koda (P!, A! …): to pēc tam pārbauda normas vārdnīcā internetā. Tīklu nelieto.
+KATRU jaunu vārdu, ko ieliec, sameklē. Ko nevar apstiprināt, atzīmē ar `!` aiz koda (P!, A! …): to pēc tam pārbauda normas vārdnīcā internetā. Tīklu nelieto; citus bibliotēkas skriptus (onto.py, drmj.py, lod.py, hjp.py …) nelaid, procesus neapturi.
 Raksti `/home/claude/w/<l>/out/f-NN.txt`: `id|jaunā glosa|kods|īss iemesls latviski; avots`. Šaubas: `id|esošā glosa|?|kas šaubīgs`. Atdalītājs glosā tikai „ • ”, ne vairāk kā 3 varianti, bez „;” un „/”. Citus failus nemaini.
 Atbildē tikai: cik izlasīts, cik f, cik !, cik ?.
+
+**Kārtība:** pagaidu failus raksti tikai savā mapē `mktemp -d /home/claude/w/tmp-XXXXXX` (nevis tieši /tmp: tur strādā arī citi). Tīklu nelieto. **Atbildes ziņa ne garāka par 4 īsām rindām** (skaitļi un, ja ir, viens jautājums, kas attiecas uz visu valodu); viss pārējais ir failos.

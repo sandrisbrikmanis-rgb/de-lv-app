@@ -1,0 +1,5985 @@
+[
+ {
+  "id": "a1:542",
+  "infinitive": {
+   "en": "be",
+   "mk": "е • биде"
+  },
+  "present": {
+   "en": "I am · he is",
+   "mk": "јас сум · тој е"
+  },
+  "continuous": {
+   "en": "he is being",
+   "mk": "тој сега е"
+  },
+  "past": {
+   "en": "he was",
+   "mk": "тој беше"
+  },
+  "perfect": {
+   "en": "he has been",
+   "mk": "тој бил"
+  },
+  "future": {
+   "en": "he will be",
+   "mk": "тој ќе биде"
+  },
+  "participle": {
+   "en": "been",
+   "mk": "бил"
+  }
+ },
+ {
+  "id": "a1:261",
+  "infinitive": {
+   "en": "have",
+   "mk": "има"
+  },
+  "present": {
+   "en": "I have · he has",
+   "mk": "јас имам · тој има"
+  },
+  "continuous": {
+   "en": "he is having",
+   "mk": "тој сега има"
+  },
+  "past": {
+   "en": "he had",
+   "mk": "тој имаше"
+  },
+  "perfect": {
+   "en": "he has had",
+   "mk": "тој имал"
+  },
+  "future": {
+   "en": "he will have",
+   "mk": "тој ќе има"
+  },
+  "participle": {
+   "en": "had",
+   "mk": "имал"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "do",
+   "mk": "прави • направи"
+  },
+  "present": {
+   "en": "I do · he does",
+   "mk": "јас правам · тој прави"
+  },
+  "continuous": {
+   "en": "he is doing",
+   "mk": "тој сега прави"
+  },
+  "past": {
+   "en": "he did",
+   "mk": "тој направи"
+  },
+  "perfect": {
+   "en": "he has done",
+   "mk": "тој има направено"
+  },
+  "future": {
+   "en": "he will do",
+   "mk": "тој ќе направи"
+  },
+  "participle": {
+   "en": "done",
+   "mk": "направен"
+  }
+ },
+ {
+  "id": "a1:319",
+  "infinitive": {
+   "en": "can",
+   "mk": "може • знае"
+  },
+  "present": {
+   "en": "I can · he can",
+   "mk": "јас можам · тој може"
+  },
+  "continuous": {
+   "en": "",
+   "mk": ""
+  },
+  "past": {
+   "en": "he could",
+   "mk": "тој можеше"
+  },
+  "perfect": {
+   "en": "he has been able to",
+   "mk": "тој можел"
+  },
+  "future": {
+   "en": "he will be able to",
+   "mk": "тој ќе може"
+  },
+  "participle": {
+   "en": "",
+   "mk": ""
+  }
+ },
+ {
+  "id": "a1:423",
+  "infinitive": {
+   "en": "must",
+   "mk": "мора • треба"
+  },
+  "present": {
+   "en": "I must · he must",
+   "mk": "јас морам · тој мора"
+  },
+  "continuous": {
+   "en": "",
+   "mk": ""
+  },
+  "past": {
+   "en": "he had to",
+   "mk": "тој мораше"
+  },
+  "perfect": {
+   "en": "he has had to",
+   "mk": "тој морал"
+  },
+  "future": {
+   "en": "he will have to",
+   "mk": "тој ќе мора"
+  },
+  "participle": {
+   "en": "",
+   "mk": ""
+  }
+ },
+ {
+  "id": "a1:564",
+  "infinitive": {
+   "en": "should",
+   "mk": "треба"
+  },
+  "present": {
+   "en": "I should · he should",
+   "mk": "јас треба · тој треба"
+  },
+  "continuous": {
+   "en": "",
+   "mk": ""
+  },
+  "past": {
+   "en": "he should have (+ participle)",
+   "mk": "тој требаше да (+ глагол)"
+  },
+  "perfect": {
+   "en": "",
+   "mk": ""
+  },
+  "future": {
+   "en": "",
+   "mk": ""
+  },
+  "participle": {
+   "en": "",
+   "mk": ""
+  }
+ },
+ {
+  "id": "a2:125",
+  "infinitive": {
+   "en": "arise",
+   "mk": "настанува • настане"
+  },
+  "present": {
+   "en": "it arises",
+   "mk": "тоа настанува"
+  },
+  "continuous": {
+   "en": "it is arising",
+   "mk": "тоа сега настанува"
+  },
+  "past": {
+   "en": "it arose",
+   "mk": "тоа настана"
+  },
+  "perfect": {
+   "en": "it has arisen",
+   "mk": "тоа има настанато"
+  },
+  "future": {
+   "en": "it will arise",
+   "mk": "тоа ќе настане"
+  },
+  "participle": {
+   "en": "arisen",
+   "mk": "настанал"
+  }
+ },
+ {
+  "id": "b2:717",
+  "infinitive": {
+   "en": "bear",
+   "mk": "трпи • поднесува"
+  },
+  "present": {
+   "en": "I bear · he bears",
+   "mk": "јас трпам · тој трпи"
+  },
+  "continuous": {
+   "en": "he is bearing",
+   "mk": "тој сега трпи"
+  },
+  "past": {
+   "en": "he bore",
+   "mk": "тој трпеше"
+  },
+  "perfect": {
+   "en": "he has borne",
+   "mk": "тој има трпено"
+  },
+  "future": {
+   "en": "he will bear",
+   "mk": "тој ќе трпи"
+  },
+  "participle": {
+   "en": "borne",
+   "mk": "трпен"
+  }
+ },
+ {
+  "id": "b1:2178",
+  "infinitive": {
+   "en": "beat",
+   "mk": "тепа • удира"
+  },
+  "present": {
+   "en": "I beat · he beats",
+   "mk": "јас тепам · тој тепа"
+  },
+  "continuous": {
+   "en": "he is beating",
+   "mk": "тој сега тепа"
+  },
+  "past": {
+   "en": "he beat",
+   "mk": "тој тепаше"
+  },
+  "perfect": {
+   "en": "he has beaten",
+   "mk": "тој има тепано"
+  },
+  "future": {
+   "en": "he will beat",
+   "mk": "тој ќе тепа"
+  },
+  "participle": {
+   "en": "beaten",
+   "mk": "тепан"
+  }
+ },
+ {
+  "id": "a1:657",
+  "infinitive": {
+   "en": "become",
+   "mk": "станува • стане"
+  },
+  "present": {
+   "en": "I become · he becomes",
+   "mk": "јас станувам · тој станува"
+  },
+  "continuous": {
+   "en": "he is becoming",
+   "mk": "тој сега станува"
+  },
+  "past": {
+   "en": "he became",
+   "mk": "тој стана"
+  },
+  "perfect": {
+   "en": "he has become",
+   "mk": "тој има станато"
+  },
+  "future": {
+   "en": "he will become",
+   "mk": "тој ќе стане"
+  },
+  "participle": {
+   "en": "become",
+   "mk": "станал"
+  }
+ },
+ {
+  "id": "a1:77",
+  "infinitive": {
+   "en": "begin",
+   "mk": "почнува • почне"
+  },
+  "present": {
+   "en": "I begin · he begins",
+   "mk": "јас почнувам · тој почнува"
+  },
+  "continuous": {
+   "en": "he is beginning",
+   "mk": "тој сега почнува"
+  },
+  "past": {
+   "en": "he began",
+   "mk": "тој почна"
+  },
+  "perfect": {
+   "en": "he has begun",
+   "mk": "тој има почнато"
+  },
+  "future": {
+   "en": "he will begin",
+   "mk": "тој ќе почне"
+  },
+  "participle": {
+   "en": "begun",
+   "mk": "почнат"
+  }
+ },
+ {
+  "id": "b1:440",
+  "infinitive": {
+   "en": "bend",
+   "mk": "свиткува • свитка"
+  },
+  "present": {
+   "en": "I bend · he bends",
+   "mk": "јас свиткувам · тој свиткува"
+  },
+  "continuous": {
+   "en": "he is bending",
+   "mk": "тој сега свиткува"
+  },
+  "past": {
+   "en": "he bent",
+   "mk": "тој свитка"
+  },
+  "perfect": {
+   "en": "he has bent",
+   "mk": "тој има свиткано"
+  },
+  "future": {
+   "en": "he will bend",
+   "mk": "тој ќе свитка"
+  },
+  "participle": {
+   "en": "bent",
+   "mk": "свиткан"
+  }
+ },
+ {
+  "id": "b1:3246",
+  "infinitive": {
+   "en": "bet",
+   "mk": "се обложува • се обложи"
+  },
+  "present": {
+   "en": "I bet · he bets",
+   "mk": "јас се обложувам · тој се обложува"
+  },
+  "continuous": {
+   "en": "he is betting",
+   "mk": "тој сега се обложува"
+  },
+  "past": {
+   "en": "he bet",
+   "mk": "тој се обложи"
+  },
+  "perfect": {
+   "en": "he has bet",
+   "mk": "тој се има обложено"
+  },
+  "future": {
+   "en": "he will bet",
+   "mk": "тој ќе се обложи"
+  },
+  "participle": {
+   "en": "bet",
+   "mk": "се обложил"
+  }
+ },
+ {
+  "id": "b2:2381",
+  "infinitive": {
+   "en": "bind",
+   "mk": "врзува • врзе"
+  },
+  "present": {
+   "en": "I bind · he binds",
+   "mk": "јас врзувам · тој врзува"
+  },
+  "continuous": {
+   "en": "he is binding",
+   "mk": "тој сега врзува"
+  },
+  "past": {
+   "en": "he bound",
+   "mk": "тој врза"
+  },
+  "perfect": {
+   "en": "he has bound",
+   "mk": "тој има врзано"
+  },
+  "future": {
+   "en": "he will bind",
+   "mk": "тој ќе врзе"
+  },
+  "participle": {
+   "en": "bound",
+   "mk": "врзан"
+  }
+ },
+ {
+  "id": "a2:223",
+  "infinitive": {
+   "en": "bite",
+   "mk": "гризе • гризне"
+  },
+  "present": {
+   "en": "I bite · he bites",
+   "mk": "јас гризам · тој гризе"
+  },
+  "continuous": {
+   "en": "he is biting",
+   "mk": "тој сега гризе"
+  },
+  "past": {
+   "en": "he bit",
+   "mk": "тој гризна"
+  },
+  "perfect": {
+   "en": "he has bitten",
+   "mk": "тој има гризнато"
+  },
+  "future": {
+   "en": "he will bite",
+   "mk": "тој ќе гризне"
+  },
+  "participle": {
+   "en": "bitten",
+   "mk": "гризнат"
+  }
+ },
+ {
+  "id": "a2:271",
+  "infinitive": {
+   "en": "bleed",
+   "mk": "крвари"
+  },
+  "present": {
+   "en": "I bleed · he bleeds",
+   "mk": "јас крварам · тој крвари"
+  },
+  "continuous": {
+   "en": "he is bleeding",
+   "mk": "тој сега крвари"
+  },
+  "past": {
+   "en": "he bled",
+   "mk": "тој крвареше"
+  },
+  "perfect": {
+   "en": "he has bled",
+   "mk": "тој има крварено"
+  },
+  "future": {
+   "en": "he will bleed",
+   "mk": "тој ќе крвари"
+  },
+  "participle": {
+   "en": "bled",
+   "mk": "крварел"
+  }
+ },
+ {
+  "id": "a2:259",
+  "infinitive": {
+   "en": "blow",
+   "mk": "дува"
+  },
+  "present": {
+   "en": "I blow · he blows",
+   "mk": "јас дувам · тој дува"
+  },
+  "continuous": {
+   "en": "he is blowing",
+   "mk": "тој сега дува"
+  },
+  "past": {
+   "en": "he blew",
+   "mk": "тој дуваше"
+  },
+  "perfect": {
+   "en": "he has blown",
+   "mk": "тој има дувано"
+  },
+  "future": {
+   "en": "he will blow",
+   "mk": "тој ќе дува"
+  },
+  "participle": {
+   "en": "blown",
+   "mk": "дуван"
+  }
+ },
+ {
+  "id": "a2:763",
+  "infinitive": {
+   "en": "break",
+   "mk": "крши • скрши"
+  },
+  "present": {
+   "en": "I break · he breaks",
+   "mk": "јас кршам · тој крши"
+  },
+  "continuous": {
+   "en": "he is breaking",
+   "mk": "тој сега крши"
+  },
+  "past": {
+   "en": "he broke",
+   "mk": "тој скрши"
+  },
+  "perfect": {
+   "en": "he has broken",
+   "mk": "тој има скршено"
+  },
+  "future": {
+   "en": "he will break",
+   "mk": "тој ќе скрши"
+  },
+  "participle": {
+   "en": "broken",
+   "mk": "скршен"
+  }
+ },
+ {
+  "id": "b2:1921",
+  "infinitive": {
+   "en": "breed",
+   "mk": "одгледува • одгледа • се размножува"
+  },
+  "present": {
+   "en": "I breed · he breeds",
+   "mk": "јас одгледувам · тој одгледува"
+  },
+  "continuous": {
+   "en": "he is breeding",
+   "mk": "тој сега одгледува"
+  },
+  "past": {
+   "en": "he bred",
+   "mk": "тој одгледа"
+  },
+  "perfect": {
+   "en": "he has bred",
+   "mk": "тој има одгледано"
+  },
+  "future": {
+   "en": "he will breed",
+   "mk": "тој ќе одгледа"
+  },
+  "participle": {
+   "en": "bred",
+   "mk": "одгледан"
+  }
+ },
+ {
+  "id": "a1:111",
+  "infinitive": {
+   "en": "bring",
+   "mk": "донесува • донесе"
+  },
+  "present": {
+   "en": "I bring · he brings",
+   "mk": "јас донесувам · тој донесува"
+  },
+  "continuous": {
+   "en": "he is bringing",
+   "mk": "тој сега донесува"
+  },
+  "past": {
+   "en": "he brought",
+   "mk": "тој донесе"
+  },
+  "perfect": {
+   "en": "he has brought",
+   "mk": "тој има донесено"
+  },
+  "future": {
+   "en": "he will bring",
+   "mk": "тој ќе донесе"
+  },
+  "participle": {
+   "en": "brought",
+   "mk": "донесен"
+  }
+ },
+ {
+  "id": "a2:206",
+  "infinitive": {
+   "en": "build",
+   "mk": "гради • изгради"
+  },
+  "present": {
+   "en": "I build · he builds",
+   "mk": "јас градам · тој гради"
+  },
+  "continuous": {
+   "en": "he is building",
+   "mk": "тој сега гради"
+  },
+  "past": {
+   "en": "he built",
+   "mk": "тој изгради"
+  },
+  "perfect": {
+   "en": "he has built",
+   "mk": "тој има изградено"
+  },
+  "future": {
+   "en": "he will build",
+   "mk": "тој ќе изгради"
+  },
+  "participle": {
+   "en": "built",
+   "mk": "изграден"
+  }
+ },
+ {
+  "id": "a2:289",
+  "infinitive": {
+   "en": "burn",
+   "mk": "гори"
+  },
+  "present": {
+   "en": "I burn · he burns",
+   "mk": "јас горам · тој гори"
+  },
+  "continuous": {
+   "en": "he is burning",
+   "mk": "тој сега гори"
+  },
+  "past": {
+   "en": "he burnt / burned",
+   "mk": "тој гореше"
+  },
+  "perfect": {
+   "en": "he has burnt / burned",
+   "mk": "тој има горено"
+  },
+  "future": {
+   "en": "he will burn",
+   "mk": "тој ќе гори"
+  },
+  "participle": {
+   "en": "burnt / burned",
+   "mk": "горел"
+  }
+ },
+ {
+  "id": "b1:2122",
+  "infinitive": {
+   "en": "burst",
+   "mk": "пука • пукне"
+  },
+  "present": {
+   "en": "it bursts",
+   "mk": "тоа пука"
+  },
+  "continuous": {
+   "en": "it is bursting",
+   "mk": "тоа сега пука"
+  },
+  "past": {
+   "en": "it burst",
+   "mk": "тоа пукна"
+  },
+  "perfect": {
+   "en": "it has burst",
+   "mk": "тоа има пукнато"
+  },
+  "future": {
+   "en": "it will burst",
+   "mk": "тоа ќе пукне"
+  },
+  "participle": {
+   "en": "burst",
+   "mk": "пукнал"
+  }
+ },
+ {
+  "id": "a1:307",
+  "infinitive": {
+   "en": "buy",
+   "mk": "купува • купи"
+  },
+  "present": {
+   "en": "I buy · he buys",
+   "mk": "јас купувам · тој купува"
+  },
+  "continuous": {
+   "en": "he is buying",
+   "mk": "тој сега купува"
+  },
+  "past": {
+   "en": "he bought",
+   "mk": "тој купи"
+  },
+  "perfect": {
+   "en": "he has bought",
+   "mk": "тој има купено"
+  },
+  "future": {
+   "en": "he will buy",
+   "mk": "тој ќе купи"
+  },
+  "participle": {
+   "en": "bought",
+   "mk": "купен"
+  }
+ },
+ {
+  "id": "a2:460",
+  "infinitive": {
+   "en": "catch",
+   "mk": "фаќа • фати"
+  },
+  "present": {
+   "en": "I catch · he catches",
+   "mk": "јас фаќам · тој фаќа"
+  },
+  "continuous": {
+   "en": "he is catching",
+   "mk": "тој сега фаќа"
+  },
+  "past": {
+   "en": "he caught",
+   "mk": "тој фати"
+  },
+  "perfect": {
+   "en": "he has caught",
+   "mk": "тој има фатено"
+  },
+  "future": {
+   "en": "he will catch",
+   "mk": "тој ќе фати"
+  },
+  "participle": {
+   "en": "caught",
+   "mk": "фатен"
+  }
+ },
+ {
+  "id": "a2:1549",
+  "infinitive": {
+   "en": "choose",
+   "mk": "избира • избере"
+  },
+  "present": {
+   "en": "I choose · he chooses",
+   "mk": "јас избирам · тој избира"
+  },
+  "continuous": {
+   "en": "he is choosing",
+   "mk": "тој сега избира"
+  },
+  "past": {
+   "en": "he chose",
+   "mk": "тој избра"
+  },
+  "perfect": {
+   "en": "he has chosen",
+   "mk": "тој има избрано"
+  },
+  "future": {
+   "en": "he will choose",
+   "mk": "тој ќе избере"
+  },
+  "participle": {
+   "en": "chosen",
+   "mk": "избран"
+  }
+ },
+ {
+  "id": "b2:2697",
+  "infinitive": {
+   "en": "cling",
+   "mk": "се фаќа • се фати"
+  },
+  "present": {
+   "en": "I cling · he clings",
+   "mk": "јас се фаќам · тој се фаќа"
+  },
+  "continuous": {
+   "en": "he is clinging",
+   "mk": "тој сега се фаќа"
+  },
+  "past": {
+   "en": "he clung",
+   "mk": "тој се фати"
+  },
+  "perfect": {
+   "en": "he has clung",
+   "mk": "тој се има фатено"
+  },
+  "future": {
+   "en": "he will cling",
+   "mk": "тој ќе се фати"
+  },
+  "participle": {
+   "en": "clung",
+   "mk": "се фатил"
+  }
+ },
+ {
+  "id": "a1:318",
+  "infinitive": {
+   "en": "come",
+   "mk": "доаѓа • дојде"
+  },
+  "present": {
+   "en": "I come · he comes",
+   "mk": "јас доаѓам · тој доаѓа"
+  },
+  "continuous": {
+   "en": "he is coming",
+   "mk": "тој сега доаѓа"
+  },
+  "past": {
+   "en": "he came",
+   "mk": "тој дојде"
+  },
+  "perfect": {
+   "en": "he has come",
+   "mk": "тој има дојдено"
+  },
+  "future": {
+   "en": "he will come",
+   "mk": "тој ќе дојде"
+  },
+  "participle": {
+   "en": "come",
+   "mk": "дошол"
+  }
+ },
+ {
+  "id": "a1:320",
+  "infinitive": {
+   "en": "cost",
+   "mk": "чини"
+  },
+  "present": {
+   "en": "it costs",
+   "mk": "тоа чини"
+  },
+  "continuous": {
+   "en": "",
+   "mk": ""
+  },
+  "past": {
+   "en": "it cost",
+   "mk": "тоа чинеше"
+  },
+  "perfect": {
+   "en": "it has cost",
+   "mk": "тоа чинело"
+  },
+  "future": {
+   "en": "it will cost",
+   "mk": "тоа ќе чини"
+  },
+  "participle": {
+   "en": "cost",
+   "mk": "чинел"
+  }
+ },
+ {
+  "id": "a2:1241",
+  "infinitive": {
+   "en": "cut",
+   "mk": "сече • исече"
+  },
+  "present": {
+   "en": "I cut · he cuts",
+   "mk": "јас сечам · тој сече"
+  },
+  "continuous": {
+   "en": "he is cutting",
+   "mk": "тој сега сече"
+  },
+  "past": {
+   "en": "he cut",
+   "mk": "тој исече"
+  },
+  "perfect": {
+   "en": "he has cut",
+   "mk": "тој има исечено"
+  },
+  "future": {
+   "en": "he will cut",
+   "mk": "тој ќе исече"
+  },
+  "participle": {
+   "en": "cut",
+   "mk": "исечен"
+  }
+ },
+ {
+  "id": "a2:600",
+  "infinitive": {
+   "en": "dig",
+   "mk": "копа • ископа"
+  },
+  "present": {
+   "en": "I dig · he digs",
+   "mk": "јас копам · тој копа"
+  },
+  "continuous": {
+   "en": "he is digging",
+   "mk": "тој сега копа"
+  },
+  "past": {
+   "en": "he dug",
+   "mk": "тој ископа"
+  },
+  "perfect": {
+   "en": "he has dug",
+   "mk": "тој има ископано"
+  },
+  "future": {
+   "en": "he will dig",
+   "mk": "тој ќе ископа"
+  },
+  "participle": {
+   "en": "dug",
+   "mk": "ископан"
+  }
+ },
+ {
+  "id": "b1:2857",
+  "infinitive": {
+   "en": "dive",
+   "mk": "нурка • нурне"
+  },
+  "present": {
+   "en": "I dive · he dives",
+   "mk": "јас нуркам · тој нурка"
+  },
+  "continuous": {
+   "en": "he is diving",
+   "mk": "тој сега нурка"
+  },
+  "past": {
+   "en": "he dived",
+   "mk": "тој нурна"
+  },
+  "perfect": {
+   "en": "he has dived",
+   "mk": "тој има нурнато"
+  },
+  "future": {
+   "en": "he will dive",
+   "mk": "тој ќе нурне"
+  },
+  "participle": {
+   "en": "dived",
+   "mk": "нурнал"
+  }
+ },
+ {
+  "id": "a2:1595",
+  "infinitive": {
+   "en": "draw",
+   "mk": "црта • нацрта"
+  },
+  "present": {
+   "en": "I draw · he draws",
+   "mk": "јас цртам · тој црта"
+  },
+  "continuous": {
+   "en": "he is drawing",
+   "mk": "тој сега црта"
+  },
+  "past": {
+   "en": "he drew",
+   "mk": "тој нацрта"
+  },
+  "perfect": {
+   "en": "he has drawn",
+   "mk": "тој има нацртано"
+  },
+  "future": {
+   "en": "he will draw",
+   "mk": "тој ќе нацрта"
+  },
+  "participle": {
+   "en": "drawn",
+   "mk": "нацртан"
+  }
+ },
+ {
+  "id": "a2:1465",
+  "infinitive": {
+   "en": "dream",
+   "mk": "сонува"
+  },
+  "present": {
+   "en": "I dream · he dreams",
+   "mk": "јас сонувам · тој сонува"
+  },
+  "continuous": {
+   "en": "he is dreaming",
+   "mk": "тој сега сонува"
+  },
+  "past": {
+   "en": "he dreamt / dreamed",
+   "mk": "тој сонуваше"
+  },
+  "perfect": {
+   "en": "he has dreamt / dreamed",
+   "mk": "тој има сонувано"
+  },
+  "future": {
+   "en": "he will dream",
+   "mk": "тој ќе сонува"
+  },
+  "participle": {
+   "en": "dreamt / dreamed",
+   "mk": "сонувал"
+  }
+ },
+ {
+  "id": "a1:604",
+  "infinitive": {
+   "en": "drink",
+   "mk": "пие • испие"
+  },
+  "present": {
+   "en": "I drink · he drinks",
+   "mk": "јас пијам · тој пие"
+  },
+  "continuous": {
+   "en": "he is drinking",
+   "mk": "тој сега пие"
+  },
+  "past": {
+   "en": "he drank",
+   "mk": "тој испи"
+  },
+  "perfect": {
+   "en": "he has drunk",
+   "mk": "тој има испиено"
+  },
+  "future": {
+   "en": "he will drink",
+   "mk": "тој ќе испие"
+  },
+  "participle": {
+   "en": "drunk",
+   "mk": "испиен"
+  }
+ },
+ {
+  "id": "a1:172",
+  "infinitive": {
+   "en": "drive",
+   "mk": "вози • патува"
+  },
+  "present": {
+   "en": "I drive · he drives",
+   "mk": "јас возам · тој вози"
+  },
+  "continuous": {
+   "en": "he is driving",
+   "mk": "тој сега вози"
+  },
+  "past": {
+   "en": "he drove",
+   "mk": "тој возеше"
+  },
+  "perfect": {
+   "en": "he has driven",
+   "mk": "тој има возено"
+  },
+  "future": {
+   "en": "he will drive",
+   "mk": "тој ќе вози"
+  },
+  "participle": {
+   "en": "driven",
+   "mk": "возен"
+  }
+ },
+ {
+  "id": "a1:690",
+  "infinitive": {
+   "en": "eat",
+   "mk": "јаде • изеде"
+  },
+  "present": {
+   "en": "I eat · he eats",
+   "mk": "јас јадам · тој јаде"
+  },
+  "continuous": {
+   "en": "he is eating",
+   "mk": "тој сега јаде"
+  },
+  "past": {
+   "en": "he ate",
+   "mk": "тој изеде"
+  },
+  "perfect": {
+   "en": "he has eaten",
+   "mk": "тој има изедено"
+  },
+  "future": {
+   "en": "he will eat",
+   "mk": "тој ќе изеде"
+  },
+  "participle": {
+   "en": "eaten",
+   "mk": "изеден"
+  }
+ },
+ {
+  "id": "a2:456",
+  "infinitive": {
+   "en": "fall",
+   "mk": "паѓа • падне"
+  },
+  "present": {
+   "en": "I fall · he falls",
+   "mk": "јас паѓам · тој паѓа"
+  },
+  "continuous": {
+   "en": "he is falling",
+   "mk": "тој сега паѓа"
+  },
+  "past": {
+   "en": "he fell",
+   "mk": "тој падна"
+  },
+  "perfect": {
+   "en": "he has fallen",
+   "mk": "тој има паднато"
+  },
+  "future": {
+   "en": "he will fall",
+   "mk": "тој ќе падне"
+  },
+  "participle": {
+   "en": "fallen",
+   "mk": "паднал"
+  }
+ },
+ {
+  "id": "a2:549",
+  "infinitive": {
+   "en": "feed",
+   "mk": "храни • нахрани"
+  },
+  "present": {
+   "en": "I feed · he feeds",
+   "mk": "јас хранам · тој храни"
+  },
+  "continuous": {
+   "en": "he is feeding",
+   "mk": "тој сега храни"
+  },
+  "past": {
+   "en": "he fed",
+   "mk": "тој нахрани"
+  },
+  "perfect": {
+   "en": "he has fed",
+   "mk": "тој има нахрането"
+  },
+  "future": {
+   "en": "he will feed",
+   "mk": "тој ќе нахрани"
+  },
+  "participle": {
+   "en": "fed",
+   "mk": "нахранет"
+  }
+ },
+ {
+  "id": "a2:538",
+  "infinitive": {
+   "en": "feel",
+   "mk": "чувствува • почувствува"
+  },
+  "present": {
+   "en": "I feel · he feels",
+   "mk": "јас чувствувам · тој чувствува"
+  },
+  "continuous": {
+   "en": "he is feeling",
+   "mk": "тој сега чувствува"
+  },
+  "past": {
+   "en": "he felt",
+   "mk": "тој почувствува"
+  },
+  "perfect": {
+   "en": "he has felt",
+   "mk": "тој има почувствувано"
+  },
+  "future": {
+   "en": "he will feel",
+   "mk": "тој ќе почувствува"
+  },
+  "participle": {
+   "en": "felt",
+   "mk": "почувствуван"
+  }
+ },
+ {
+  "id": "b1:1460",
+  "infinitive": {
+   "en": "fight",
+   "mk": "се бори"
+  },
+  "present": {
+   "en": "I fight · he fights",
+   "mk": "јас се борам · тој се бори"
+  },
+  "continuous": {
+   "en": "he is fighting",
+   "mk": "тој сега се бори"
+  },
+  "past": {
+   "en": "he fought",
+   "mk": "тој се бореше"
+  },
+  "perfect": {
+   "en": "he has fought",
+   "mk": "тој се има борено"
+  },
+  "future": {
+   "en": "he will fight",
+   "mk": "тој ќе се бори"
+  },
+  "participle": {
+   "en": "fought",
+   "mk": "се борел"
+  }
+ },
+ {
+  "id": "a1:187",
+  "infinitive": {
+   "en": "find",
+   "mk": "наоѓа • најде • смета"
+  },
+  "present": {
+   "en": "I find · he finds",
+   "mk": "јас наоѓам · тој наоѓа"
+  },
+  "continuous": {
+   "en": "he is finding",
+   "mk": "тој сега наоѓа"
+  },
+  "past": {
+   "en": "he found",
+   "mk": "тој најде"
+  },
+  "perfect": {
+   "en": "he has found",
+   "mk": "тој има најдено"
+  },
+  "future": {
+   "en": "he will find",
+   "mk": "тој ќе најде"
+  },
+  "participle": {
+   "en": "found",
+   "mk": "најден"
+  }
+ },
+ {
+  "id": "a1:471",
+  "infinitive": {
+   "en": "fit",
+   "mk": "одговара • прилега"
+  },
+  "present": {
+   "en": "it fits",
+   "mk": "тоа одговара"
+  },
+  "continuous": {
+   "en": "",
+   "mk": ""
+  },
+  "past": {
+   "en": "it fitted",
+   "mk": "тоа одговараше"
+  },
+  "perfect": {
+   "en": "it has fitted",
+   "mk": "тоа одговарало"
+  },
+  "future": {
+   "en": "it will fit",
+   "mk": "тоа ќе одговара"
+  },
+  "participle": {
+   "en": "fitted",
+   "mk": "одговарал"
+  }
+ },
+ {
+  "id": "b1:910",
+  "infinitive": {
+   "en": "flee",
+   "mk": "бега • побегне"
+  },
+  "present": {
+   "en": "I flee · he flees",
+   "mk": "јас бегам · тој бега"
+  },
+  "continuous": {
+   "en": "he is fleeing",
+   "mk": "тој сега бега"
+  },
+  "past": {
+   "en": "he fled",
+   "mk": "тој побегна"
+  },
+  "perfect": {
+   "en": "he has fled",
+   "mk": "тој има побегнато"
+  },
+  "future": {
+   "en": "he will flee",
+   "mk": "тој ќе побегне"
+  },
+  "participle": {
+   "en": "fled",
+   "mk": "побегнал"
+  }
+ },
+ {
+  "id": "a1:192",
+  "infinitive": {
+   "en": "fly",
+   "mk": "лета"
+  },
+  "present": {
+   "en": "I fly · he flies",
+   "mk": "јас летам · тој лета"
+  },
+  "continuous": {
+   "en": "he is flying",
+   "mk": "тој сега лета"
+  },
+  "past": {
+   "en": "he flew",
+   "mk": "тој леташе"
+  },
+  "perfect": {
+   "en": "he has flown",
+   "mk": "тој има летано"
+  },
+  "future": {
+   "en": "he will fly",
+   "mk": "тој ќе лета"
+  },
+  "participle": {
+   "en": "flown",
+   "mk": "летал"
+  }
+ },
+ {
+  "id": "a2:1508",
+  "infinitive": {
+   "en": "forbid",
+   "mk": "забранува • забрани"
+  },
+  "present": {
+   "en": "I forbid · he forbids",
+   "mk": "јас забранувам · тој забранува"
+  },
+  "continuous": {
+   "en": "he is forbidding",
+   "mk": "тој сега забранува"
+  },
+  "past": {
+   "en": "he forbade",
+   "mk": "тој забрани"
+  },
+  "perfect": {
+   "en": "he has forbidden",
+   "mk": "тој има забрането"
+  },
+  "future": {
+   "en": "he will forbid",
+   "mk": "тој ќе забрани"
+  },
+  "participle": {
+   "en": "forbidden",
+   "mk": "забранет"
+  }
+ },
+ {
+  "id": "b2:1985",
+  "infinitive": {
+   "en": "foresee",
+   "mk": "предвидува • предвиди"
+  },
+  "present": {
+   "en": "I foresee · he foresees",
+   "mk": "јас предвидувам · тој предвидува"
+  },
+  "continuous": {
+   "en": "he is foreseeing",
+   "mk": "тој сега предвидува"
+  },
+  "past": {
+   "en": "he foresaw",
+   "mk": "тој предвиде"
+  },
+  "perfect": {
+   "en": "he has foreseen",
+   "mk": "тој има предвидено"
+  },
+  "future": {
+   "en": "he will foresee",
+   "mk": "тој ќе предвиди"
+  },
+  "participle": {
+   "en": "foreseen",
+   "mk": "предвиден"
+  }
+ },
+ {
+  "id": "a2:1513",
+  "infinitive": {
+   "en": "forget",
+   "mk": "заборава • заборави"
+  },
+  "present": {
+   "en": "I forget · he forgets",
+   "mk": "јас заборавам · тој заборава"
+  },
+  "continuous": {
+   "en": "he is forgetting",
+   "mk": "тој сега заборава"
+  },
+  "past": {
+   "en": "he forgot",
+   "mk": "тој заборави"
+  },
+  "perfect": {
+   "en": "he has forgotten",
+   "mk": "тој има заборавено"
+  },
+  "future": {
+   "en": "he will forget",
+   "mk": "тој ќе заборави"
+  },
+  "participle": {
+   "en": "forgotten",
+   "mk": "заборавен"
+  }
+ },
+ {
+  "id": "b1:3130",
+  "infinitive": {
+   "en": "forgive",
+   "mk": "простува • прости"
+  },
+  "present": {
+   "en": "I forgive · he forgives",
+   "mk": "јас простувам · тој простува"
+  },
+  "continuous": {
+   "en": "he is forgiving",
+   "mk": "тој сега простува"
+  },
+  "past": {
+   "en": "he forgave",
+   "mk": "тој прости"
+  },
+  "perfect": {
+   "en": "he has forgiven",
+   "mk": "тој има простено"
+  },
+  "future": {
+   "en": "he will forgive",
+   "mk": "тој ќе прости"
+  },
+  "participle": {
+   "en": "forgiven",
+   "mk": "простен"
+  }
+ },
+ {
+  "id": "a2:527",
+  "infinitive": {
+   "en": "freeze",
+   "mk": "мрзне • измрзне"
+  },
+  "present": {
+   "en": "I freeze · he freezes",
+   "mk": "јас мрзнам · тој мрзне"
+  },
+  "continuous": {
+   "en": "he is freezing",
+   "mk": "тој сега мрзне"
+  },
+  "past": {
+   "en": "he froze",
+   "mk": "тој измрзна"
+  },
+  "perfect": {
+   "en": "he has frozen",
+   "mk": "тој има измрзнато"
+  },
+  "future": {
+   "en": "he will freeze",
+   "mk": "тој ќе измрзне"
+  },
+  "participle": {
+   "en": "frozen",
+   "mk": "измрзнал"
+  }
+ },
+ {
+  "id": "a1:82",
+  "infinitive": {
+   "en": "get",
+   "mk": "добива • добие"
+  },
+  "present": {
+   "en": "I get · he gets",
+   "mk": "јас добивам · тој добива"
+  },
+  "continuous": {
+   "en": "he is getting",
+   "mk": "тој сега добива"
+  },
+  "past": {
+   "en": "he got",
+   "mk": "тој доби"
+  },
+  "perfect": {
+   "en": "he has got",
+   "mk": "тој има добиено"
+  },
+  "future": {
+   "en": "he will get",
+   "mk": "тој ќе добие"
+  },
+  "participle": {
+   "en": "got",
+   "mk": "добиен"
+  }
+ },
+ {
+  "id": "a1:223",
+  "infinitive": {
+   "en": "give",
+   "mk": "дава • даде"
+  },
+  "present": {
+   "en": "I give · he gives",
+   "mk": "јас давам · тој дава"
+  },
+  "continuous": {
+   "en": "he is giving",
+   "mk": "тој сега дава"
+  },
+  "past": {
+   "en": "he gave",
+   "mk": "тој даде"
+  },
+  "perfect": {
+   "en": "he has given",
+   "mk": "тој има дадено"
+  },
+  "future": {
+   "en": "he will give",
+   "mk": "тој ќе даде"
+  },
+  "participle": {
+   "en": "given",
+   "mk": "даден"
+  }
+ },
+ {
+  "id": "a1:227",
+  "infinitive": {
+   "en": "go",
+   "mk": "оди • отиде"
+  },
+  "present": {
+   "en": "I go · he goes",
+   "mk": "јас одам · тој оди"
+  },
+  "continuous": {
+   "en": "he is going",
+   "mk": "тој сега оди"
+  },
+  "past": {
+   "en": "he went",
+   "mk": "тој отиде"
+  },
+  "perfect": {
+   "en": "he has gone",
+   "mk": "тој има отидено"
+  },
+  "future": {
+   "en": "he will go",
+   "mk": "тој ќе отиде"
+  },
+  "participle": {
+   "en": "gone",
+   "mk": "отишол"
+  }
+ },
+ {
+  "id": "b1:1817",
+  "infinitive": {
+   "en": "grind",
+   "mk": "меле • измеле"
+  },
+  "present": {
+   "en": "I grind · he grinds",
+   "mk": "јас мелам · тој меле"
+  },
+  "continuous": {
+   "en": "he is grinding",
+   "mk": "тој сега меле"
+  },
+  "past": {
+   "en": "he ground",
+   "mk": "тој измле"
+  },
+  "perfect": {
+   "en": "he has ground",
+   "mk": "тој има измелено"
+  },
+  "future": {
+   "en": "he will grind",
+   "mk": "тој ќе измеле"
+  },
+  "participle": {
+   "en": "ground",
+   "mk": "измелен"
+  }
+ },
+ {
+  "id": "a2:1547",
+  "infinitive": {
+   "en": "grow",
+   "mk": "расте • порасне"
+  },
+  "present": {
+   "en": "I grow · he grows",
+   "mk": "јас растам · тој расте"
+  },
+  "continuous": {
+   "en": "he is growing",
+   "mk": "тој сега расте"
+  },
+  "past": {
+   "en": "he grew",
+   "mk": "тој порасна"
+  },
+  "perfect": {
+   "en": "he has grown",
+   "mk": "тој има пораснато"
+  },
+  "future": {
+   "en": "he will grow",
+   "mk": "тој ќе порасне"
+  },
+  "participle": {
+   "en": "grown",
+   "mk": "пораснал"
+  }
+ },
+ {
+  "id": "a2:631",
+  "infinitive": {
+   "en": "hang",
+   "mk": "виси • закачува"
+  },
+  "present": {
+   "en": "I hang · he hangs",
+   "mk": "јас висам · тој виси"
+  },
+  "continuous": {
+   "en": "he is hanging",
+   "mk": "тој сега виси"
+  },
+  "past": {
+   "en": "he hung",
+   "mk": "тој висеше"
+  },
+  "perfect": {
+   "en": "he has hung",
+   "mk": "тој има висено"
+  },
+  "future": {
+   "en": "he will hang",
+   "mk": "тој ќе виси"
+  },
+  "participle": {
+   "en": "hung",
+   "mk": "висел"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "hear",
+   "mk": "слуша • слушне"
+  },
+  "present": {
+   "en": "I hear · he hears",
+   "mk": "јас слушам · тој слуша"
+  },
+  "continuous": {
+   "en": "",
+   "mk": ""
+  },
+  "past": {
+   "en": "he heard",
+   "mk": "тој слушна"
+  },
+  "perfect": {
+   "en": "he has heard",
+   "mk": "тој има слушнато"
+  },
+  "future": {
+   "en": "he will hear",
+   "mk": "тој ќе слушне"
+  },
+  "participle": {
+   "en": "heard",
+   "mk": "слушнат"
+  }
+ },
+ {
+  "id": "a2:1525",
+  "infinitive": {
+   "en": "hide",
+   "mk": "крие • скрие"
+  },
+  "present": {
+   "en": "I hide · he hides",
+   "mk": "јас кријам · тој крие"
+  },
+  "continuous": {
+   "en": "he is hiding",
+   "mk": "тој сега крие"
+  },
+  "past": {
+   "en": "he hid",
+   "mk": "тој скри"
+  },
+  "perfect": {
+   "en": "he has hidden",
+   "mk": "тој има скриено"
+  },
+  "future": {
+   "en": "he will hide",
+   "mk": "тој ќе скрие"
+  },
+  "participle": {
+   "en": "hidden",
+   "mk": "скриен"
+  }
+ },
+ {
+  "id": "a2:1225",
+  "infinitive": {
+   "en": "hit",
+   "mk": "удира • удри"
+  },
+  "present": {
+   "en": "I hit · he hits",
+   "mk": "јас удирам · тој удира"
+  },
+  "continuous": {
+   "en": "he is hitting",
+   "mk": "тој сега удира"
+  },
+  "past": {
+   "en": "he hit",
+   "mk": "тој удри"
+  },
+  "perfect": {
+   "en": "he has hit",
+   "mk": "тој има удрено"
+  },
+  "future": {
+   "en": "he will hit",
+   "mk": "тој ќе удри"
+  },
+  "participle": {
+   "en": "hit",
+   "mk": "удрен"
+  }
+ },
+ {
+  "id": "a1:265",
+  "infinitive": {
+   "en": "hold",
+   "mk": "држи"
+  },
+  "present": {
+   "en": "I hold · he holds",
+   "mk": "јас држам · тој држи"
+  },
+  "continuous": {
+   "en": "he is holding",
+   "mk": "тој сега држи"
+  },
+  "past": {
+   "en": "he held",
+   "mk": "тој држеше"
+  },
+  "perfect": {
+   "en": "he has held",
+   "mk": "тој има држено"
+  },
+  "future": {
+   "en": "he will hold",
+   "mk": "тој ќе држи"
+  },
+  "participle": {
+   "en": "held",
+   "mk": "држен"
+  }
+ },
+ {
+  "id": "a2:1569",
+  "infinitive": {
+   "en": "hurt",
+   "mk": "повредува • повреди • боли"
+  },
+  "present": {
+   "en": "I hurt · he hurts",
+   "mk": "јас повредувам · тој повредува"
+  },
+  "continuous": {
+   "en": "he is hurting",
+   "mk": "тој сега повредува"
+  },
+  "past": {
+   "en": "he hurt",
+   "mk": "тој повреди"
+  },
+  "perfect": {
+   "en": "he has hurt",
+   "mk": "тој има повредено"
+  },
+  "future": {
+   "en": "he will hurt",
+   "mk": "тој ќе повреди"
+  },
+  "participle": {
+   "en": "hurt",
+   "mk": "повреден"
+  }
+ },
+ {
+  "id": "a2:221",
+  "infinitive": {
+   "en": "keep",
+   "mk": "задржува • задржи • чува"
+  },
+  "present": {
+   "en": "I keep · he keeps",
+   "mk": "јас задржувам · тој задржува"
+  },
+  "continuous": {
+   "en": "he is keeping",
+   "mk": "тој сега задржува"
+  },
+  "past": {
+   "en": "he kept",
+   "mk": "тој задржа"
+  },
+  "perfect": {
+   "en": "he has kept",
+   "mk": "тој има задржано"
+  },
+  "future": {
+   "en": "he will keep",
+   "mk": "тој ќе задржи"
+  },
+  "participle": {
+   "en": "kept",
+   "mk": "задржан"
+  }
+ },
+ {
+  "id": "a2:822",
+  "infinitive": {
+   "en": "kneel",
+   "mk": "клечи"
+  },
+  "present": {
+   "en": "I kneel · he kneels",
+   "mk": "јас клечам · тој клечи"
+  },
+  "continuous": {
+   "en": "he is kneeling",
+   "mk": "тој сега клечи"
+  },
+  "past": {
+   "en": "he knelt",
+   "mk": "тој клечеше"
+  },
+  "perfect": {
+   "en": "he has knelt",
+   "mk": "тој има клечено"
+  },
+  "future": {
+   "en": "he will kneel",
+   "mk": "тој ќе клечи"
+  },
+  "participle": {
+   "en": "knelt",
+   "mk": "клечел"
+  }
+ },
+ {
+  "id": "a1:311",
+  "infinitive": {
+   "en": "know",
+   "mk": "знае"
+  },
+  "present": {
+   "en": "I know · he knows",
+   "mk": "јас знам · тој знае"
+  },
+  "continuous": {
+   "en": "",
+   "mk": ""
+  },
+  "past": {
+   "en": "he knew",
+   "mk": "тој знаеше"
+  },
+  "perfect": {
+   "en": "he has known",
+   "mk": "тој има знаено"
+  },
+  "future": {
+   "en": "he will know",
+   "mk": "тој ќе знае"
+  },
+  "participle": {
+   "en": "known",
+   "mk": "знаен"
+  }
+ },
+ {
+  "id": "a2:889",
+  "infinitive": {
+   "en": "lay",
+   "mk": "положува • положи"
+  },
+  "present": {
+   "en": "I lay · he lays",
+   "mk": "јас положувам · тој положува"
+  },
+  "continuous": {
+   "en": "he is laying",
+   "mk": "тој сега положува"
+  },
+  "past": {
+   "en": "he laid",
+   "mk": "тој положи"
+  },
+  "perfect": {
+   "en": "he has laid",
+   "mk": "тој има положено"
+  },
+  "future": {
+   "en": "he will lay",
+   "mk": "тој ќе положи"
+  },
+  "participle": {
+   "en": "laid",
+   "mk": "положен"
+  }
+ },
+ {
+  "id": "a2:539",
+  "infinitive": {
+   "en": "lead",
+   "mk": "води • раководи"
+  },
+  "present": {
+   "en": "I lead · he leads",
+   "mk": "јас водам · тој води"
+  },
+  "continuous": {
+   "en": "he is leading",
+   "mk": "тој сега води"
+  },
+  "past": {
+   "en": "he led",
+   "mk": "тој водеше"
+  },
+  "perfect": {
+   "en": "he has led",
+   "mk": "тој има водено"
+  },
+  "future": {
+   "en": "he will lead",
+   "mk": "тој ќе води"
+  },
+  "participle": {
+   "en": "led",
+   "mk": "воден"
+  }
+ },
+ {
+  "id": "b1:120",
+  "infinitive": {
+   "en": "lean",
+   "mk": "се потпира • се потпре"
+  },
+  "present": {
+   "en": "I lean · he leans",
+   "mk": "јас се потпирам · тој се потпира"
+  },
+  "continuous": {
+   "en": "he is leaning",
+   "mk": "тој сега се потпира"
+  },
+  "past": {
+   "en": "he leaned / leant",
+   "mk": "тој се потпре"
+  },
+  "perfect": {
+   "en": "he has leaned / leant",
+   "mk": "тој се има потпрено"
+  },
+  "future": {
+   "en": "he will lean",
+   "mk": "тој ќе се потпре"
+  },
+  "participle": {
+   "en": "leaned / leant",
+   "mk": "се потпрел"
+  }
+ },
+ {
+  "id": "a1:4",
+  "infinitive": {
+   "en": "learn",
+   "mk": "учи • научи"
+  },
+  "present": {
+   "en": "I learn · he learns",
+   "mk": "јас учам · тој учи"
+  },
+  "continuous": {
+   "en": "he is learning",
+   "mk": "тој сега учи"
+  },
+  "past": {
+   "en": "he learnt / learned",
+   "mk": "тој научи"
+  },
+  "perfect": {
+   "en": "he has learnt / learned",
+   "mk": "тој има научено"
+  },
+  "future": {
+   "en": "he will learn",
+   "mk": "тој ќе научи"
+  },
+  "participle": {
+   "en": "learnt / learned",
+   "mk": "научен"
+  }
+ },
+ {
+  "id": "a2:2",
+  "infinitive": {
+   "en": "leave",
+   "mk": "заминува • замине • остава"
+  },
+  "present": {
+   "en": "I leave · he leaves",
+   "mk": "јас заминувам · тој заминува"
+  },
+  "continuous": {
+   "en": "he is leaving",
+   "mk": "тој сега заминува"
+  },
+  "past": {
+   "en": "he left",
+   "mk": "тој замина"
+  },
+  "perfect": {
+   "en": "he has left",
+   "mk": "тој има заминато"
+  },
+  "future": {
+   "en": "he will leave",
+   "mk": "тој ќе замине"
+  },
+  "participle": {
+   "en": "left",
+   "mk": "заминал"
+  }
+ },
+ {
+  "id": "a2:877",
+  "infinitive": {
+   "en": "lend",
+   "mk": "позајмува • позајми"
+  },
+  "present": {
+   "en": "I lend · he lends",
+   "mk": "јас позајмувам · тој позајмува"
+  },
+  "continuous": {
+   "en": "he is lending",
+   "mk": "тој сега позајмува"
+  },
+  "past": {
+   "en": "he lent",
+   "mk": "тој позајми"
+  },
+  "perfect": {
+   "en": "he has lent",
+   "mk": "тој има позајмено"
+  },
+  "future": {
+   "en": "he will lend",
+   "mk": "тој ќе позајми"
+  },
+  "participle": {
+   "en": "lent",
+   "mk": "позајмен"
+  }
+ },
+ {
+  "id": "a1:356",
+  "infinitive": {
+   "en": "let",
+   "mk": "дозволува • дозволи • остава"
+  },
+  "present": {
+   "en": "I let · he lets",
+   "mk": "јас дозволувам · тој дозволува"
+  },
+  "continuous": {
+   "en": "he is letting",
+   "mk": "тој сега дозволува"
+  },
+  "past": {
+   "en": "he let",
+   "mk": "тој дозволи"
+  },
+  "perfect": {
+   "en": "he has let",
+   "mk": "тој има дозволено"
+  },
+  "future": {
+   "en": "he will let",
+   "mk": "тој ќе дозволи"
+  },
+  "participle": {
+   "en": "let",
+   "mk": "дозволен"
+  }
+ },
+ {
+  "id": "a1:377",
+  "infinitive": {
+   "en": "lie",
+   "mk": "лежи • се наоѓа"
+  },
+  "present": {
+   "en": "I lie · he lies",
+   "mk": "јас лежам · тој лежи"
+  },
+  "continuous": {
+   "en": "he is lying",
+   "mk": "тој сега лежи"
+  },
+  "past": {
+   "en": "he lay",
+   "mk": "тој лежеше"
+  },
+  "perfect": {
+   "en": "he has lain",
+   "mk": "тој има лежено"
+  },
+  "future": {
+   "en": "he will lie",
+   "mk": "тој ќе лежи"
+  },
+  "participle": {
+   "en": "lain",
+   "mk": "лежел"
+  }
+ },
+ {
+  "id": "a2:75",
+  "infinitive": {
+   "en": "light",
+   "mk": "запалува • запали"
+  },
+  "present": {
+   "en": "I light · he lights",
+   "mk": "јас запалувам · тој запалува"
+  },
+  "continuous": {
+   "en": "he is lighting",
+   "mk": "тој сега запалува"
+  },
+  "past": {
+   "en": "he lit",
+   "mk": "тој запали"
+  },
+  "perfect": {
+   "en": "he has lit",
+   "mk": "тој има запалено"
+  },
+  "future": {
+   "en": "he will light",
+   "mk": "тој ќе запали"
+  },
+  "participle": {
+   "en": "lit",
+   "mk": "запален"
+  }
+ },
+ {
+  "id": "a1:620",
+  "infinitive": {
+   "en": "lose",
+   "mk": "губи • изгуби"
+  },
+  "present": {
+   "en": "I lose · he loses",
+   "mk": "јас губам · тој губи"
+  },
+  "continuous": {
+   "en": "he is losing",
+   "mk": "тој сега губи"
+  },
+  "past": {
+   "en": "he lost",
+   "mk": "тој изгуби"
+  },
+  "perfect": {
+   "en": "he has lost",
+   "mk": "тој има изгубено"
+  },
+  "future": {
+   "en": "he will lose",
+   "mk": "тој ќе изгуби"
+  },
+  "participle": {
+   "en": "lost",
+   "mk": "изгубен"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "make",
+   "mk": "прави • направи"
+  },
+  "present": {
+   "en": "I make · he makes",
+   "mk": "јас правам · тој прави"
+  },
+  "continuous": {
+   "en": "he is making",
+   "mk": "тој сега прави"
+  },
+  "past": {
+   "en": "he made",
+   "mk": "тој направи"
+  },
+  "perfect": {
+   "en": "he has made",
+   "mk": "тој има направено"
+  },
+  "future": {
+   "en": "he will make",
+   "mk": "тој ќе направи"
+  },
+  "participle": {
+   "en": "made",
+   "mk": "направен"
+  }
+ },
+ {
+  "id": "a1:75",
+  "infinitive": {
+   "en": "mean",
+   "mk": "мисли • значи"
+  },
+  "present": {
+   "en": "I mean · he means",
+   "mk": "јас мислам · тој мисли"
+  },
+  "continuous": {
+   "en": "",
+   "mk": ""
+  },
+  "past": {
+   "en": "he meant",
+   "mk": "тој мислеше"
+  },
+  "perfect": {
+   "en": "he has meant",
+   "mk": "тој има мислено"
+  },
+  "future": {
+   "en": "he will mean",
+   "mk": "тој ќе мисли"
+  },
+  "participle": {
+   "en": "meant",
+   "mk": "мислел"
+  }
+ },
+ {
+  "id": "a2:1300",
+  "infinitive": {
+   "en": "meet",
+   "mk": "среќава • сретне • се среќава"
+  },
+  "present": {
+   "en": "I meet · he meets",
+   "mk": "јас среќавам · тој среќава"
+  },
+  "continuous": {
+   "en": "he is meeting",
+   "mk": "тој сега среќава"
+  },
+  "past": {
+   "en": "he met",
+   "mk": "тој сретна"
+  },
+  "perfect": {
+   "en": "he has met",
+   "mk": "тој има сретнато"
+  },
+  "future": {
+   "en": "he will meet",
+   "mk": "тој ќе сретне"
+  },
+  "participle": {
+   "en": "met",
+   "mk": "сретнат"
+  }
+ },
+ {
+  "id": "b1:1396",
+  "infinitive": {
+   "en": "mislead",
+   "mk": "доведува во заблуда • доведе во заблуда"
+  },
+  "present": {
+   "en": "I mislead · he misleads",
+   "mk": "јас доведувам во заблуда · тој доведува во заблуда"
+  },
+  "continuous": {
+   "en": "he is misleading",
+   "mk": "тој сега доведува во заблуда"
+  },
+  "past": {
+   "en": "he misled",
+   "mk": "тој доведе во заблуда"
+  },
+  "perfect": {
+   "en": "he has misled",
+   "mk": "тој има доведено во заблуда"
+  },
+  "future": {
+   "en": "he will mislead",
+   "mk": "тој ќе доведе во заблуда"
+  },
+  "participle": {
+   "en": "misled",
+   "mk": "доведен во заблуда"
+  }
+ },
+ {
+  "id": "b1:1816",
+  "infinitive": {
+   "en": "mow",
+   "mk": "коси • искоси"
+  },
+  "present": {
+   "en": "I mow · he mows",
+   "mk": "јас косам · тој коси"
+  },
+  "continuous": {
+   "en": "he is mowing",
+   "mk": "тој сега коси"
+  },
+  "past": {
+   "en": "he mowed",
+   "mk": "тој искоси"
+  },
+  "perfect": {
+   "en": "he has mown / mowed",
+   "mk": "тој има искосено"
+  },
+  "future": {
+   "en": "he will mow",
+   "mk": "тој ќе искоси"
+  },
+  "participle": {
+   "en": "mown / mowed",
+   "mk": "искосен"
+  }
+ },
+ {
+  "id": "b1:2958",
+  "infinitive": {
+   "en": "overcome",
+   "mk": "совладува • совлада"
+  },
+  "present": {
+   "en": "I overcome · he overcomes",
+   "mk": "јас совладувам · тој совладува"
+  },
+  "continuous": {
+   "en": "he is overcoming",
+   "mk": "тој сега совладува"
+  },
+  "past": {
+   "en": "he overcame",
+   "mk": "тој совлада"
+  },
+  "perfect": {
+   "en": "he has overcome",
+   "mk": "тој има совладано"
+  },
+  "future": {
+   "en": "he will overcome",
+   "mk": "тој ќе совлада"
+  },
+  "participle": {
+   "en": "overcome",
+   "mk": "совладан"
+  }
+ },
+ {
+  "id": "b1:3101",
+  "infinitive": {
+   "en": "oversleep",
+   "mk": "се успива • се успие"
+  },
+  "present": {
+   "en": "I oversleep · he oversleeps",
+   "mk": "јас се успивам · тој се успива"
+  },
+  "continuous": {
+   "en": "he is oversleeping",
+   "mk": "тој сега се успива"
+  },
+  "past": {
+   "en": "he overslept",
+   "mk": "тој се успа"
+  },
+  "perfect": {
+   "en": "he has overslept",
+   "mk": "тој се има успано"
+  },
+  "future": {
+   "en": "he will oversleep",
+   "mk": "тој ќе се успие"
+  },
+  "participle": {
+   "en": "overslept",
+   "mk": "се успал"
+  }
+ },
+ {
+  "id": "b1:2948",
+  "infinitive": {
+   "en": "overtake",
+   "mk": "престигнува • престигне"
+  },
+  "present": {
+   "en": "I overtake · he overtakes",
+   "mk": "јас престигнувам · тој престигнува"
+  },
+  "continuous": {
+   "en": "he is overtaking",
+   "mk": "тој сега престигнува"
+  },
+  "past": {
+   "en": "he overtook",
+   "mk": "тој престигна"
+  },
+  "perfect": {
+   "en": "he has overtaken",
+   "mk": "тој има престигнато"
+  },
+  "future": {
+   "en": "he will overtake",
+   "mk": "тој ќе престигне"
+  },
+  "participle": {
+   "en": "overtaken",
+   "mk": "престигнат"
+  }
+ },
+ {
+  "id": "a1:778",
+  "infinitive": {
+   "en": "pay",
+   "mk": "плаќа • плати"
+  },
+  "present": {
+   "en": "I pay · he pays",
+   "mk": "јас плаќам · тој плаќа"
+  },
+  "continuous": {
+   "en": "he is paying",
+   "mk": "тој сега плаќа"
+  },
+  "past": {
+   "en": "he paid",
+   "mk": "тој плати"
+  },
+  "perfect": {
+   "en": "he has paid",
+   "mk": "тој има платено"
+  },
+  "future": {
+   "en": "he will pay",
+   "mk": "тој ќе плати"
+  },
+  "participle": {
+   "en": "paid",
+   "mk": "платен"
+  }
+ },
+ {
+  "id": "b1:424",
+  "infinitive": {
+   "en": "prove",
+   "mk": "докажува • докаже"
+  },
+  "present": {
+   "en": "I prove · he proves",
+   "mk": "јас докажувам · тој докажува"
+  },
+  "continuous": {
+   "en": "he is proving",
+   "mk": "тој сега докажува"
+  },
+  "past": {
+   "en": "he proved",
+   "mk": "тој докажа"
+  },
+  "perfect": {
+   "en": "he has proved / proven",
+   "mk": "тој има докажано"
+  },
+  "future": {
+   "en": "he will prove",
+   "mk": "тој ќе докаже"
+  },
+  "participle": {
+   "en": "proved / proven",
+   "mk": "докажан"
+  }
+ },
+ {
+  "id": "a1:363",
+  "infinitive": {
+   "en": "put",
+   "mk": "става • стави"
+  },
+  "present": {
+   "en": "I put · he puts",
+   "mk": "јас ставам · тој става"
+  },
+  "continuous": {
+   "en": "he is putting",
+   "mk": "тој сега става"
+  },
+  "past": {
+   "en": "he put",
+   "mk": "тој стави"
+  },
+  "perfect": {
+   "en": "he has put",
+   "mk": "тој има ставено"
+  },
+  "future": {
+   "en": "he will put",
+   "mk": "тој ќе стави"
+  },
+  "participle": {
+   "en": "put",
+   "mk": "ставен"
+  }
+ },
+ {
+  "id": "a1:369",
+  "infinitive": {
+   "en": "read",
+   "mk": "чита • прочита"
+  },
+  "present": {
+   "en": "I read · he reads",
+   "mk": "јас читам · тој чита"
+  },
+  "continuous": {
+   "en": "he is reading",
+   "mk": "тој сега чита"
+  },
+  "past": {
+   "en": "he read",
+   "mk": "тој прочита"
+  },
+  "perfect": {
+   "en": "he has read",
+   "mk": "тој има прочитано"
+  },
+  "future": {
+   "en": "he will read",
+   "mk": "тој ќе прочита"
+  },
+  "participle": {
+   "en": "read",
+   "mk": "прочитан"
+  }
+ },
+ {
+  "id": "a2:1150",
+  "infinitive": {
+   "en": "ride",
+   "mk": "јава"
+  },
+  "present": {
+   "en": "I ride · he rides",
+   "mk": "јас јавам · тој јава"
+  },
+  "continuous": {
+   "en": "he is riding",
+   "mk": "тој сега јава"
+  },
+  "past": {
+   "en": "he rode",
+   "mk": "тој јаваше"
+  },
+  "perfect": {
+   "en": "he has ridden",
+   "mk": "тој има јавано"
+  },
+  "future": {
+   "en": "he will ride",
+   "mk": "тој ќе јава"
+  },
+  "participle": {
+   "en": "ridden",
+   "mk": "јавал"
+  }
+ },
+ {
+  "id": "a2:817",
+  "infinitive": {
+   "en": "ring",
+   "mk": "ѕвони • заѕвони"
+  },
+  "present": {
+   "en": "I ring · he rings",
+   "mk": "јас ѕвонам · тој ѕвони"
+  },
+  "continuous": {
+   "en": "he is ringing",
+   "mk": "тој сега ѕвони"
+  },
+  "past": {
+   "en": "he rang",
+   "mk": "тој заѕвони"
+  },
+  "perfect": {
+   "en": "he has rung",
+   "mk": "тој има заѕвонето"
+  },
+  "future": {
+   "en": "he will ring",
+   "mk": "тој ќе заѕвони"
+  },
+  "participle": {
+   "en": "rung",
+   "mk": "заѕвонил"
+  }
+ },
+ {
+  "id": "a2:116",
+  "infinitive": {
+   "en": "rise",
+   "mk": "се крева • се крене • изгрева"
+  },
+  "present": {
+   "en": "I rise · he rises",
+   "mk": "јас се кревам · тој се крева"
+  },
+  "continuous": {
+   "en": "he is rising",
+   "mk": "тој сега се крева"
+  },
+  "past": {
+   "en": "he rose",
+   "mk": "тој се крена"
+  },
+  "perfect": {
+   "en": "he has risen",
+   "mk": "тој се има кренато"
+  },
+  "future": {
+   "en": "he will rise",
+   "mk": "тој ќе се крене"
+  },
+  "participle": {
+   "en": "risen",
+   "mk": "се кренал"
+  }
+ },
+ {
+  "id": "a1:357",
+  "infinitive": {
+   "en": "run",
+   "mk": "трча • работи (функционира)"
+  },
+  "present": {
+   "en": "I run · he runs",
+   "mk": "јас трчам · тој трча"
+  },
+  "continuous": {
+   "en": "he is running",
+   "mk": "тој сега трча"
+  },
+  "past": {
+   "en": "he ran",
+   "mk": "тој трчаше"
+  },
+  "perfect": {
+   "en": "he has run",
+   "mk": "тој има трчано"
+  },
+  "future": {
+   "en": "he will run",
+   "mk": "тој ќе трча"
+  },
+  "participle": {
+   "en": "run",
+   "mk": "трчал"
+  }
+ },
+ {
+  "id": "a1:505",
+  "infinitive": {
+   "en": "say",
+   "mk": "кажува • каже"
+  },
+  "present": {
+   "en": "I say · he says",
+   "mk": "јас кажувам · тој кажува"
+  },
+  "continuous": {
+   "en": "he is saying",
+   "mk": "тој сега кажува"
+  },
+  "past": {
+   "en": "he said",
+   "mk": "тој кажа"
+  },
+  "perfect": {
+   "en": "he has said",
+   "mk": "тој има кажано"
+  },
+  "future": {
+   "en": "he will say",
+   "mk": "тој ќе каже"
+  },
+  "participle": {
+   "en": "said",
+   "mk": "кажан"
+  }
+ },
+ {
+  "id": "a1:539",
+  "infinitive": {
+   "en": "see",
+   "mk": "гледа • види"
+  },
+  "present": {
+   "en": "I see · he sees",
+   "mk": "јас гледам · тој гледа"
+  },
+  "continuous": {
+   "en": "",
+   "mk": ""
+  },
+  "past": {
+   "en": "he saw",
+   "mk": "тој виде"
+  },
+  "perfect": {
+   "en": "he has seen",
+   "mk": "тој има видено"
+  },
+  "future": {
+   "en": "he will see",
+   "mk": "тој ќе види"
+  },
+  "participle": {
+   "en": "seen",
+   "mk": "виден"
+  }
+ },
+ {
+  "id": "a1:619",
+  "infinitive": {
+   "en": "sell",
+   "mk": "продава • продаде"
+  },
+  "present": {
+   "en": "I sell · he sells",
+   "mk": "јас продавам · тој продава"
+  },
+  "continuous": {
+   "en": "he is selling",
+   "mk": "тој сега продава"
+  },
+  "past": {
+   "en": "he sold",
+   "mk": "тој продаде"
+  },
+  "perfect": {
+   "en": "he has sold",
+   "mk": "тој има продадено"
+  },
+  "future": {
+   "en": "he will sell",
+   "mk": "тој ќе продаде"
+  },
+  "participle": {
+   "en": "sold",
+   "mk": "продаден"
+  }
+ },
+ {
+  "id": "a1:511",
+  "infinitive": {
+   "en": "send",
+   "mk": "испраќа • испрати"
+  },
+  "present": {
+   "en": "I send · he sends",
+   "mk": "јас испраќам · тој испраќа"
+  },
+  "continuous": {
+   "en": "he is sending",
+   "mk": "тој сега испраќа"
+  },
+  "past": {
+   "en": "he sent",
+   "mk": "тој испрати"
+  },
+  "perfect": {
+   "en": "he has sent",
+   "mk": "тој има испратено"
+  },
+  "future": {
+   "en": "he will send",
+   "mk": "тој ќе испрати"
+  },
+  "participle": {
+   "en": "sent",
+   "mk": "испратен"
+  }
+ },
+ {
+  "id": "b1:892",
+  "infinitive": {
+   "en": "set",
+   "mk": "одредува • одреди • поставува"
+  },
+  "present": {
+   "en": "I set · he sets",
+   "mk": "јас одредувам · тој одредува"
+  },
+  "continuous": {
+   "en": "he is setting",
+   "mk": "тој сега одредува"
+  },
+  "past": {
+   "en": "he set",
+   "mk": "тој одреди"
+  },
+  "perfect": {
+   "en": "he has set",
+   "mk": "тој има одредено"
+  },
+  "future": {
+   "en": "he will set",
+   "mk": "тој ќе одреди"
+  },
+  "participle": {
+   "en": "set",
+   "mk": "одреден"
+  }
+ },
+ {
+  "id": "a2:991",
+  "infinitive": {
+   "en": "sew",
+   "mk": "шие • сошие"
+  },
+  "present": {
+   "en": "I sew · he sews",
+   "mk": "јас шијам · тој шие"
+  },
+  "continuous": {
+   "en": "he is sewing",
+   "mk": "тој сега шие"
+  },
+  "past": {
+   "en": "he sewed",
+   "mk": "тој соши"
+  },
+  "perfect": {
+   "en": "he has sewn / sewed",
+   "mk": "тој има сошиено"
+  },
+  "future": {
+   "en": "he will sew",
+   "mk": "тој ќе сошие"
+  },
+  "participle": {
+   "en": "sewn / sewed",
+   "mk": "сошиен"
+  }
+ },
+ {
+  "id": "b1:2530",
+  "infinitive": {
+   "en": "shake",
+   "mk": "тресе • стресе"
+  },
+  "present": {
+   "en": "I shake · he shakes",
+   "mk": "јас тресам · тој тресе"
+  },
+  "continuous": {
+   "en": "he is shaking",
+   "mk": "тој сега тресе"
+  },
+  "past": {
+   "en": "he shook",
+   "mk": "тој стресе"
+  },
+  "perfect": {
+   "en": "he has shaken",
+   "mk": "тој има стресено"
+  },
+  "future": {
+   "en": "he will shake",
+   "mk": "тој ќе стресе"
+  },
+  "participle": {
+   "en": "shaken",
+   "mk": "стресен"
+  }
+ },
+ {
+  "id": "a2:1214",
+  "infinitive": {
+   "en": "shine",
+   "mk": "сјае"
+  },
+  "present": {
+   "en": "it shines",
+   "mk": "тоа сјае"
+  },
+  "continuous": {
+   "en": "it is shining",
+   "mk": "тоа сега сјае"
+  },
+  "past": {
+   "en": "it shone",
+   "mk": "тоа сјаеше"
+  },
+  "perfect": {
+   "en": "it has shone",
+   "mk": "тоа има сјаено"
+  },
+  "future": {
+   "en": "it will shine",
+   "mk": "тоа ќе сјае"
+  },
+  "participle": {
+   "en": "shone",
+   "mk": "сјаел"
+  }
+ },
+ {
+  "id": "a2:1219",
+  "infinitive": {
+   "en": "shoot",
+   "mk": "стрела • пука"
+  },
+  "present": {
+   "en": "I shoot · he shoots",
+   "mk": "јас стрелам · тој стрела"
+  },
+  "continuous": {
+   "en": "he is shooting",
+   "mk": "тој сега стрела"
+  },
+  "past": {
+   "en": "he shot",
+   "mk": "тој стрелаше"
+  },
+  "perfect": {
+   "en": "he has shot",
+   "mk": "тој има стрелано"
+  },
+  "future": {
+   "en": "he will shoot",
+   "mk": "тој ќе стрела"
+  },
+  "participle": {
+   "en": "shot",
+   "mk": "стрелал"
+  }
+ },
+ {
+  "id": "a2:1755",
+  "infinitive": {
+   "en": "show",
+   "mk": "покажува • покаже"
+  },
+  "present": {
+   "en": "I show · he shows",
+   "mk": "јас покажувам · тој покажува"
+  },
+  "continuous": {
+   "en": "he is showing",
+   "mk": "тој сега покажува"
+  },
+  "past": {
+   "en": "he showed",
+   "mk": "тој покажа"
+  },
+  "perfect": {
+   "en": "he has shown / showed",
+   "mk": "тој има покажано"
+  },
+  "future": {
+   "en": "he will show",
+   "mk": "тој ќе покаже"
+  },
+  "participle": {
+   "en": "shown / showed",
+   "mk": "покажан"
+  }
+ },
+ {
+  "id": "b2:549",
+  "infinitive": {
+   "en": "shrink",
+   "mk": "се собира • се собере"
+  },
+  "present": {
+   "en": "it shrinks",
+   "mk": "тоа се собира"
+  },
+  "continuous": {
+   "en": "it is shrinking",
+   "mk": "тоа сега се собира"
+  },
+  "past": {
+   "en": "it shrank",
+   "mk": "тоа се собра"
+  },
+  "perfect": {
+   "en": "it has shrunk",
+   "mk": "тоа се има собрано"
+  },
+  "future": {
+   "en": "it will shrink",
+   "mk": "тоа ќе се собере"
+  },
+  "participle": {
+   "en": "shrunk",
+   "mk": "се собрал"
+  }
+ },
+ {
+  "id": "a1:673",
+  "infinitive": {
+   "en": "shut",
+   "mk": "затвора • затвори"
+  },
+  "present": {
+   "en": "I shut · he shuts",
+   "mk": "јас затворам · тој затвора"
+  },
+  "continuous": {
+   "en": "he is shutting",
+   "mk": "тој сега затвора"
+  },
+  "past": {
+   "en": "he shut",
+   "mk": "тој затвори"
+  },
+  "perfect": {
+   "en": "he has shut",
+   "mk": "тој има затворено"
+  },
+  "future": {
+   "en": "he will shut",
+   "mk": "тој ќе затвори"
+  },
+  "participle": {
+   "en": "shut",
+   "mk": "затворен"
+  }
+ },
+ {
+  "id": "a1:557",
+  "infinitive": {
+   "en": "sing",
+   "mk": "пее • испее"
+  },
+  "present": {
+   "en": "I sing · he sings",
+   "mk": "јас пеам · тој пее"
+  },
+  "continuous": {
+   "en": "he is singing",
+   "mk": "тој сега пее"
+  },
+  "past": {
+   "en": "he sang",
+   "mk": "тој испеа"
+  },
+  "perfect": {
+   "en": "he has sung",
+   "mk": "тој има испеано"
+  },
+  "future": {
+   "en": "he will sing",
+   "mk": "тој ќе испее"
+  },
+  "participle": {
+   "en": "sung",
+   "mk": "испеан"
+  }
+ },
+ {
+  "id": "b1:2626",
+  "infinitive": {
+   "en": "sink",
+   "mk": "тоне • потоне"
+  },
+  "present": {
+   "en": "I sink · he sinks",
+   "mk": "јас тонам · тој тоне"
+  },
+  "continuous": {
+   "en": "he is sinking",
+   "mk": "тој сега тоне"
+  },
+  "past": {
+   "en": "he sank",
+   "mk": "тој потона"
+  },
+  "perfect": {
+   "en": "he has sunk",
+   "mk": "тој има потонато"
+  },
+  "future": {
+   "en": "he will sink",
+   "mk": "тој ќе потоне"
+  },
+  "participle": {
+   "en": "sunk",
+   "mk": "потонал"
+  }
+ },
+ {
+  "id": "a1:558",
+  "infinitive": {
+   "en": "sit",
+   "mk": "седи"
+  },
+  "present": {
+   "en": "I sit · he sits",
+   "mk": "јас седам · тој седи"
+  },
+  "continuous": {
+   "en": "he is sitting",
+   "mk": "тој сега седи"
+  },
+  "past": {
+   "en": "he sat",
+   "mk": "тој седеше"
+  },
+  "perfect": {
+   "en": "he has sat",
+   "mk": "тој има седено"
+  },
+  "future": {
+   "en": "he will sit",
+   "mk": "тој ќе седи"
+  },
+  "participle": {
+   "en": "sat",
+   "mk": "седел"
+  }
+ },
+ {
+  "id": "a1:512",
+  "infinitive": {
+   "en": "sleep",
+   "mk": "спие"
+  },
+  "present": {
+   "en": "I sleep · he sleeps",
+   "mk": "јас спијам · тој спие"
+  },
+  "continuous": {
+   "en": "he is sleeping",
+   "mk": "тој сега спие"
+  },
+  "past": {
+   "en": "he slept",
+   "mk": "тој спиеше"
+  },
+  "perfect": {
+   "en": "he has slept",
+   "mk": "тој има спиено"
+  },
+  "future": {
+   "en": "he will sleep",
+   "mk": "тој ќе спие"
+  },
+  "participle": {
+   "en": "slept",
+   "mk": "спиел"
+  }
+ },
+ {
+  "id": "a2:1181",
+  "infinitive": {
+   "en": "slide",
+   "mk": "се лизга • се лизне"
+  },
+  "present": {
+   "en": "I slide · he slides",
+   "mk": "јас се лизгам · тој се лизга"
+  },
+  "continuous": {
+   "en": "he is sliding",
+   "mk": "тој сега се лизга"
+  },
+  "past": {
+   "en": "he slid",
+   "mk": "тој се лизна"
+  },
+  "perfect": {
+   "en": "he has slid",
+   "mk": "тој се има лизнато"
+  },
+  "future": {
+   "en": "he will slide",
+   "mk": "тој ќе се лизне"
+  },
+  "participle": {
+   "en": "slid",
+   "mk": "се лизнал"
+  }
+ },
+ {
+  "id": "a2:1163",
+  "infinitive": {
+   "en": "smell",
+   "mk": "мириса • помириса"
+  },
+  "present": {
+   "en": "I smell · he smells",
+   "mk": "јас мирисам · тој мириса"
+  },
+  "continuous": {
+   "en": "he is smelling",
+   "mk": "тој сега мириса"
+  },
+  "past": {
+   "en": "he smelt / smelled",
+   "mk": "тој помириса"
+  },
+  "perfect": {
+   "en": "he has smelt / smelled",
+   "mk": "тој има помирисано"
+  },
+  "future": {
+   "en": "he will smell",
+   "mk": "тој ќе помириса"
+  },
+  "participle": {
+   "en": "smelt / smelled",
+   "mk": "помирисан"
+  }
+ },
+ {
+  "id": "b1:2454",
+  "infinitive": {
+   "en": "sneak",
+   "mk": "се прикрадува • се прикраде"
+  },
+  "present": {
+   "en": "I sneak · he sneaks",
+   "mk": "јас се прикрадувам · тој се прикрадува"
+  },
+  "continuous": {
+   "en": "he is sneaking",
+   "mk": "тој сега се прикрадува"
+  },
+  "past": {
+   "en": "he sneaked",
+   "mk": "тој се прикраде"
+  },
+  "perfect": {
+   "en": "he has sneaked",
+   "mk": "тој се има прикрадено"
+  },
+  "future": {
+   "en": "he will sneak",
+   "mk": "тој ќе се прикраде"
+  },
+  "participle": {
+   "en": "sneaked",
+   "mk": "се прикрал"
+  }
+ },
+ {
+  "id": "b1:2372",
+  "infinitive": {
+   "en": "sow",
+   "mk": "сее • посее"
+  },
+  "present": {
+   "en": "I sow · he sows",
+   "mk": "јас сеам · тој сее"
+  },
+  "continuous": {
+   "en": "he is sowing",
+   "mk": "тој сега сее"
+  },
+  "past": {
+   "en": "he sowed",
+   "mk": "тој посеа"
+  },
+  "perfect": {
+   "en": "he has sown / sowed",
+   "mk": "тој има посеано"
+  },
+  "future": {
+   "en": "he will sow",
+   "mk": "тој ќе посее"
+  },
+  "participle": {
+   "en": "sown / sowed",
+   "mk": "посеан"
+  }
+ },
+ {
+  "id": "a1:5",
+  "infinitive": {
+   "en": "speak",
+   "mk": "зборува"
+  },
+  "present": {
+   "en": "I speak · he speaks",
+   "mk": "јас зборувам · тој зборува"
+  },
+  "continuous": {
+   "en": "he is speaking",
+   "mk": "тој сега зборува"
+  },
+  "past": {
+   "en": "he spoke",
+   "mk": "тој зборуваше"
+  },
+  "perfect": {
+   "en": "he has spoken",
+   "mk": "тој има зборувано"
+  },
+  "future": {
+   "en": "he will speak",
+   "mk": "тој ќе зборува"
+  },
+  "participle": {
+   "en": "spoken",
+   "mk": "зборуван"
+  }
+ },
+ {
+  "id": "a1:717",
+  "infinitive": {
+   "en": "spell",
+   "mk": "спелува"
+  },
+  "present": {
+   "en": "I spell · he spells",
+   "mk": "јас спелувам · тој спелува"
+  },
+  "continuous": {
+   "en": "he is spelling",
+   "mk": "тој сега спелува"
+  },
+  "past": {
+   "en": "he spelt / spelled",
+   "mk": "тој спелуваше"
+  },
+  "perfect": {
+   "en": "he has spelt / spelled",
+   "mk": "тој има спелувано"
+  },
+  "future": {
+   "en": "he will spell",
+   "mk": "тој ќе спелува"
+  },
+  "participle": {
+   "en": "spelt / spelled",
+   "mk": "спелуван"
+  }
+ },
+ {
+  "id": "a2:1511",
+  "infinitive": {
+   "en": "spend",
+   "mk": "поминува • помине • троши"
+  },
+  "present": {
+   "en": "I spend · he spends",
+   "mk": "јас поминувам · тој поминува"
+  },
+  "continuous": {
+   "en": "he is spending",
+   "mk": "тој сега поминува"
+  },
+  "past": {
+   "en": "he spent",
+   "mk": "тој помина"
+  },
+  "perfect": {
+   "en": "he has spent",
+   "mk": "тој има поминато"
+  },
+  "future": {
+   "en": "he will spend",
+   "mk": "тој ќе помине"
+  },
+  "participle": {
+   "en": "spent",
+   "mk": "поминат"
+  }
+ },
+ {
+  "id": "b1:2684",
+  "infinitive": {
+   "en": "spin",
+   "mk": "преде • испреде • се врти"
+  },
+  "present": {
+   "en": "I spin · he spins",
+   "mk": "јас предам · тој преде"
+  },
+  "continuous": {
+   "en": "he is spinning",
+   "mk": "тој сега преде"
+  },
+  "past": {
+   "en": "he spun",
+   "mk": "тој испреде"
+  },
+  "perfect": {
+   "en": "he has spun",
+   "mk": "тој има испредено"
+  },
+  "future": {
+   "en": "he will spin",
+   "mk": "тој ќе испреде"
+  },
+  "participle": {
+   "en": "spun",
+   "mk": "испреден"
+  }
+ },
+ {
+  "id": "b1:2707",
+  "infinitive": {
+   "en": "spit",
+   "mk": "плука • плукне"
+  },
+  "present": {
+   "en": "I spit · he spits",
+   "mk": "јас плукам · тој плука"
+  },
+  "continuous": {
+   "en": "he is spitting",
+   "mk": "тој сега плука"
+  },
+  "past": {
+   "en": "he spat",
+   "mk": "тој плукна"
+  },
+  "perfect": {
+   "en": "he has spat",
+   "mk": "тој има плукнато"
+  },
+  "future": {
+   "en": "he will spit",
+   "mk": "тој ќе плукне"
+  },
+  "participle": {
+   "en": "spat",
+   "mk": "плукнат"
+  }
+ },
+ {
+  "id": "b1:2662",
+  "infinitive": {
+   "en": "split",
+   "mk": "расцепува • расцепи"
+  },
+  "present": {
+   "en": "I split · he splits",
+   "mk": "јас расцепувам · тој расцепува"
+  },
+  "continuous": {
+   "en": "he is splitting",
+   "mk": "тој сега расцепува"
+  },
+  "past": {
+   "en": "he split",
+   "mk": "тој расцепи"
+  },
+  "perfect": {
+   "en": "he has split",
+   "mk": "тој има расцепено"
+  },
+  "future": {
+   "en": "he will split",
+   "mk": "тој ќе расцепи"
+  },
+  "participle": {
+   "en": "split",
+   "mk": "расцепен"
+  }
+ },
+ {
+  "id": "b1:3055",
+  "infinitive": {
+   "en": "spoil",
+   "mk": "расипува • расипе"
+  },
+  "present": {
+   "en": "I spoil · he spoils",
+   "mk": "јас расипувам · тој расипува"
+  },
+  "continuous": {
+   "en": "he is spoiling",
+   "mk": "тој сега расипува"
+  },
+  "past": {
+   "en": "he spoilt / spoiled",
+   "mk": "тој расипа"
+  },
+  "perfect": {
+   "en": "he has spoilt / spoiled",
+   "mk": "тој има расипано"
+  },
+  "future": {
+   "en": "he will spoil",
+   "mk": "тој ќе расипе"
+  },
+  "participle": {
+   "en": "spoilt / spoiled",
+   "mk": "расипан"
+  }
+ },
+ {
+  "id": "b1:3050",
+  "infinitive": {
+   "en": "spread",
+   "mk": "шири • рашири"
+  },
+  "present": {
+   "en": "I spread · he spreads",
+   "mk": "јас ширам · тој шири"
+  },
+  "continuous": {
+   "en": "he is spreading",
+   "mk": "тој сега шири"
+  },
+  "past": {
+   "en": "he spread",
+   "mk": "тој рашири"
+  },
+  "perfect": {
+   "en": "he has spread",
+   "mk": "тој има раширено"
+  },
+  "future": {
+   "en": "he will spread",
+   "mk": "тој ќе рашири"
+  },
+  "participle": {
+   "en": "spread",
+   "mk": "раширен"
+  }
+ },
+ {
+  "id": "a1:576",
+  "infinitive": {
+   "en": "stand",
+   "mk": "стои"
+  },
+  "present": {
+   "en": "I stand · he stands",
+   "mk": "јас стојам · тој стои"
+  },
+  "continuous": {
+   "en": "he is standing",
+   "mk": "тој сега стои"
+  },
+  "past": {
+   "en": "he stood",
+   "mk": "тој стоеше"
+  },
+  "perfect": {
+   "en": "he has stood",
+   "mk": "тој има стоено"
+  },
+  "future": {
+   "en": "he will stand",
+   "mk": "тој ќе стои"
+  },
+  "participle": {
+   "en": "stood",
+   "mk": "стоел"
+  }
+ },
+ {
+  "id": "a2:1375",
+  "infinitive": {
+   "en": "steal",
+   "mk": "краде • украде"
+  },
+  "present": {
+   "en": "I steal · he steals",
+   "mk": "јас крадам · тој краде"
+  },
+  "continuous": {
+   "en": "he is stealing",
+   "mk": "тој сега краде"
+  },
+  "past": {
+   "en": "he stole",
+   "mk": "тој украде"
+  },
+  "perfect": {
+   "en": "he has stolen",
+   "mk": "тој има украдено"
+  },
+  "future": {
+   "en": "he will steal",
+   "mk": "тој ќе украде"
+  },
+  "participle": {
+   "en": "stolen",
+   "mk": "украден"
+  }
+ },
+ {
+  "id": "b1:2731",
+  "infinitive": {
+   "en": "stick",
+   "mk": "забодува • забоде • лепи"
+  },
+  "present": {
+   "en": "I stick · he sticks",
+   "mk": "јас забодувам · тој забодува"
+  },
+  "continuous": {
+   "en": "he is sticking",
+   "mk": "тој сега забодува"
+  },
+  "past": {
+   "en": "he stuck",
+   "mk": "тој забоде"
+  },
+  "perfect": {
+   "en": "he has stuck",
+   "mk": "тој има забодено"
+  },
+  "future": {
+   "en": "he will stick",
+   "mk": "тој ќе забоде"
+  },
+  "participle": {
+   "en": "stuck",
+   "mk": "забоден"
+  }
+ },
+ {
+  "id": "a2:1387",
+  "infinitive": {
+   "en": "stink",
+   "mk": "смрди"
+  },
+  "present": {
+   "en": "it stinks",
+   "mk": "тоа смрди"
+  },
+  "continuous": {
+   "en": "",
+   "mk": ""
+  },
+  "past": {
+   "en": "it stank",
+   "mk": "тоа смрдеше"
+  },
+  "perfect": {
+   "en": "it has stunk",
+   "mk": "тоа има смрдено"
+  },
+  "future": {
+   "en": "it will stink",
+   "mk": "тоа ќе смрди"
+  },
+  "participle": {
+   "en": "stunk",
+   "mk": "смрдел"
+  }
+ },
+ {
+  "id": "b1:2791",
+  "infinitive": {
+   "en": "strike",
+   "mk": "штрајкува • удира"
+  },
+  "present": {
+   "en": "I strike · he strikes",
+   "mk": "јас штрајкувам · тој штрајкува"
+  },
+  "continuous": {
+   "en": "he is striking",
+   "mk": "тој сега штрајкува"
+  },
+  "past": {
+   "en": "he struck",
+   "mk": "тој штрајкуваше"
+  },
+  "perfect": {
+   "en": "he has struck",
+   "mk": "тој има штрајкувано"
+  },
+  "future": {
+   "en": "he will strike",
+   "mk": "тој ќе штрајкува"
+  },
+  "participle": {
+   "en": "struck",
+   "mk": "штрајкувал"
+  }
+ },
+ {
+  "id": "b1:919",
+  "infinitive": {
+   "en": "swear",
+   "mk": "пцуе • се колне"
+  },
+  "present": {
+   "en": "I swear · he swears",
+   "mk": "јас пцујам · тој пцуе"
+  },
+  "continuous": {
+   "en": "he is swearing",
+   "mk": "тој сега пцуе"
+  },
+  "past": {
+   "en": "he swore",
+   "mk": "тој пцуеше"
+  },
+  "perfect": {
+   "en": "he has sworn",
+   "mk": "тој има пцуено"
+  },
+  "future": {
+   "en": "he will swear",
+   "mk": "тој ќе пцуе"
+  },
+  "participle": {
+   "en": "sworn",
+   "mk": "пцуел"
+  }
+ },
+ {
+  "id": "a2:466",
+  "infinitive": {
+   "en": "sweep",
+   "mk": "мете • измете"
+  },
+  "present": {
+   "en": "I sweep · he sweeps",
+   "mk": "јас метам · тој мете"
+  },
+  "continuous": {
+   "en": "he is sweeping",
+   "mk": "тој сега мете"
+  },
+  "past": {
+   "en": "he swept",
+   "mk": "тој измете"
+  },
+  "perfect": {
+   "en": "he has swept",
+   "mk": "тој има изметено"
+  },
+  "future": {
+   "en": "he will sweep",
+   "mk": "тој ќе измете"
+  },
+  "participle": {
+   "en": "swept",
+   "mk": "изметен"
+  }
+ },
+ {
+  "id": "b1:2553",
+  "infinitive": {
+   "en": "swell",
+   "mk": "отекува • отече"
+  },
+  "present": {
+   "en": "it swells",
+   "mk": "тоа отекува"
+  },
+  "continuous": {
+   "en": "it is swelling",
+   "mk": "тоа сега отекува"
+  },
+  "past": {
+   "en": "it swelled",
+   "mk": "тоа отече"
+  },
+  "perfect": {
+   "en": "it has swollen / swelled",
+   "mk": "тоа има отечено"
+  },
+  "future": {
+   "en": "it will swell",
+   "mk": "тоа ќе отече"
+  },
+  "participle": {
+   "en": "swollen / swelled",
+   "mk": "отекол"
+  }
+ },
+ {
+  "id": "a1:531",
+  "infinitive": {
+   "en": "swim",
+   "mk": "плива"
+  },
+  "present": {
+   "en": "I swim · he swims",
+   "mk": "јас пливам · тој плива"
+  },
+  "continuous": {
+   "en": "he is swimming",
+   "mk": "тој сега плива"
+  },
+  "past": {
+   "en": "he swam",
+   "mk": "тој пливаше"
+  },
+  "perfect": {
+   "en": "he has swum",
+   "mk": "тој има пливано"
+  },
+  "future": {
+   "en": "he will swim",
+   "mk": "тој ќе плива"
+  },
+  "participle": {
+   "en": "swum",
+   "mk": "пливал"
+  }
+ },
+ {
+  "id": "a2:1211",
+  "infinitive": {
+   "en": "swing",
+   "mk": "се лула • се ниша"
+  },
+  "present": {
+   "en": "I swing · he swings",
+   "mk": "јас се лулам · тој се лула"
+  },
+  "continuous": {
+   "en": "he is swinging",
+   "mk": "тој сега се лула"
+  },
+  "past": {
+   "en": "he swung",
+   "mk": "тој се лулаше"
+  },
+  "perfect": {
+   "en": "he has swung",
+   "mk": "тој се има лулано"
+  },
+  "future": {
+   "en": "he will swing",
+   "mk": "тој ќе се лула"
+  },
+  "participle": {
+   "en": "swung",
+   "mk": "се лулал"
+  }
+ },
+ {
+  "id": "a1:435",
+  "infinitive": {
+   "en": "take",
+   "mk": "зема • земе"
+  },
+  "present": {
+   "en": "I take · he takes",
+   "mk": "јас земам · тој зема"
+  },
+  "continuous": {
+   "en": "he is taking",
+   "mk": "тој сега зема"
+  },
+  "past": {
+   "en": "he took",
+   "mk": "тој зеде"
+  },
+  "perfect": {
+   "en": "he has taken",
+   "mk": "тој има земено"
+  },
+  "future": {
+   "en": "he will take",
+   "mk": "тој ќе земе"
+  },
+  "participle": {
+   "en": "taken",
+   "mk": "земен"
+  }
+ },
+ {
+  "id": "a2:874",
+  "infinitive": {
+   "en": "teach",
+   "mk": "подучува • учи • предава"
+  },
+  "present": {
+   "en": "I teach · he teaches",
+   "mk": "јас подучувам · тој подучува"
+  },
+  "continuous": {
+   "en": "he is teaching",
+   "mk": "тој сега подучува"
+  },
+  "past": {
+   "en": "he taught",
+   "mk": "тој подучуваше"
+  },
+  "perfect": {
+   "en": "he has taught",
+   "mk": "тој има подучувано"
+  },
+  "future": {
+   "en": "he will teach",
+   "mk": "тој ќе подучува"
+  },
+  "participle": {
+   "en": "taught",
+   "mk": "подучуван"
+  }
+ },
+ {
+  "id": "b1:2275",
+  "infinitive": {
+   "en": "tear",
+   "mk": "кине • скине"
+  },
+  "present": {
+   "en": "I tear · he tears",
+   "mk": "јас кинам · тој кине"
+  },
+  "continuous": {
+   "en": "he is tearing",
+   "mk": "тој сега кине"
+  },
+  "past": {
+   "en": "he tore",
+   "mk": "тој скина"
+  },
+  "perfect": {
+   "en": "he has torn",
+   "mk": "тој има скинато"
+  },
+  "future": {
+   "en": "he will tear",
+   "mk": "тој ќе скине"
+  },
+  "participle": {
+   "en": "torn",
+   "mk": "скинат"
+  }
+ },
+ {
+  "id": "a2:433",
+  "infinitive": {
+   "en": "tell",
+   "mk": "раскажува • раскаже • каже"
+  },
+  "present": {
+   "en": "I tell · he tells",
+   "mk": "јас раскажувам · тој раскажува"
+  },
+  "continuous": {
+   "en": "he is telling",
+   "mk": "тој сега раскажува"
+  },
+  "past": {
+   "en": "he told",
+   "mk": "тој раскажа"
+  },
+  "perfect": {
+   "en": "he has told",
+   "mk": "тој има раскажано"
+  },
+  "future": {
+   "en": "he will tell",
+   "mk": "тој ќе раскаже"
+  },
+  "participle": {
+   "en": "told",
+   "mk": "раскажан"
+  }
+ },
+ {
+  "id": "a1:133",
+  "infinitive": {
+   "en": "think",
+   "mk": "мисли"
+  },
+  "present": {
+   "en": "I think · he thinks",
+   "mk": "јас мислам · тој мисли"
+  },
+  "continuous": {
+   "en": "he is thinking",
+   "mk": "тој сега мисли"
+  },
+  "past": {
+   "en": "he thought",
+   "mk": "тој мислеше"
+  },
+  "perfect": {
+   "en": "he has thought",
+   "mk": "тој има мислено"
+  },
+  "future": {
+   "en": "he will think",
+   "mk": "тој ќе мисли"
+  },
+  "participle": {
+   "en": "thought",
+   "mk": "мислел"
+  }
+ },
+ {
+  "id": "a2:1578",
+  "infinitive": {
+   "en": "throw",
+   "mk": "фрла • фрли"
+  },
+  "present": {
+   "en": "I throw · he throws",
+   "mk": "јас фрлам · тој фрла"
+  },
+  "continuous": {
+   "en": "he is throwing",
+   "mk": "тој сега фрла"
+  },
+  "past": {
+   "en": "he threw",
+   "mk": "тој фрли"
+  },
+  "perfect": {
+   "en": "he has thrown",
+   "mk": "тој има фрлено"
+  },
+  "future": {
+   "en": "he will throw",
+   "mk": "тој ќе фрли"
+  },
+  "participle": {
+   "en": "thrown",
+   "mk": "фрлен"
+  }
+ },
+ {
+  "id": "c1:520",
+  "infinitive": {
+   "en": "undertake",
+   "mk": "се обврзува • се обврзе"
+  },
+  "present": {
+   "en": "I undertake · he undertakes",
+   "mk": "јас се обврзувам · тој се обврзува"
+  },
+  "continuous": {
+   "en": "he is undertaking",
+   "mk": "тој сега се обврзува"
+  },
+  "past": {
+   "en": "he undertook",
+   "mk": "тој се обврза"
+  },
+  "perfect": {
+   "en": "he has undertaken",
+   "mk": "тој се има обврзано"
+  },
+  "future": {
+   "en": "he will undertake",
+   "mk": "тој ќе се обврзе"
+  },
+  "participle": {
+   "en": "undertaken",
+   "mk": "се обврзал"
+  }
+ },
+ {
+  "id": "a1:621",
+  "infinitive": {
+   "en": "understand",
+   "mk": "разбира • разбере"
+  },
+  "present": {
+   "en": "I understand · he understands",
+   "mk": "јас разбирам · тој разбира"
+  },
+  "continuous": {
+   "en": "",
+   "mk": ""
+  },
+  "past": {
+   "en": "he understood",
+   "mk": "тој разбра"
+  },
+  "perfect": {
+   "en": "he has understood",
+   "mk": "тој има разбрано"
+  },
+  "future": {
+   "en": "he will understand",
+   "mk": "тој ќе разбере"
+  },
+  "participle": {
+   "en": "understood",
+   "mk": "разбран"
+  }
+ },
+ {
+  "id": "a2:1563",
+  "infinitive": {
+   "en": "wake",
+   "mk": "буди • разбуди"
+  },
+  "present": {
+   "en": "I wake · he wakes",
+   "mk": "јас будам · тој буди"
+  },
+  "continuous": {
+   "en": "he is waking",
+   "mk": "тој сега буди"
+  },
+  "past": {
+   "en": "he woke",
+   "mk": "тој разбуди"
+  },
+  "perfect": {
+   "en": "he has woken",
+   "mk": "тој има разбудено"
+  },
+  "future": {
+   "en": "he will wake",
+   "mk": "тој ќе разбуди"
+  },
+  "participle": {
+   "en": "woken",
+   "mk": "разбуден"
+  }
+ },
+ {
+  "id": "b1:3377",
+  "infinitive": {
+   "en": "wear",
+   "mk": "носи"
+  },
+  "present": {
+   "en": "I wear · he wears",
+   "mk": "јас носам · тој носи"
+  },
+  "continuous": {
+   "en": "he is wearing",
+   "mk": "тој сега носи"
+  },
+  "past": {
+   "en": "he wore",
+   "mk": "тој носеше"
+  },
+  "perfect": {
+   "en": "he has worn",
+   "mk": "тој има носено"
+  },
+  "future": {
+   "en": "he will wear",
+   "mk": "тој ќе носи"
+  },
+  "participle": {
+   "en": "worn",
+   "mk": "носен"
+  }
+ },
+ {
+  "id": "b2:2035",
+  "infinitive": {
+   "en": "weave",
+   "mk": "ткае • исткае"
+  },
+  "present": {
+   "en": "I weave · he weaves",
+   "mk": "јас ткаам · тој ткае"
+  },
+  "continuous": {
+   "en": "he is weaving",
+   "mk": "тој сега ткае"
+  },
+  "past": {
+   "en": "he wove",
+   "mk": "тој истка"
+  },
+  "perfect": {
+   "en": "he has woven",
+   "mk": "тој има исткано"
+  },
+  "future": {
+   "en": "he will weave",
+   "mk": "тој ќе исткае"
+  },
+  "participle": {
+   "en": "woven",
+   "mk": "исткан"
+  }
+ },
+ {
+  "id": "a2:591",
+  "infinitive": {
+   "en": "win",
+   "mk": "победува • победи • добива"
+  },
+  "present": {
+   "en": "I win · he wins",
+   "mk": "јас победувам · тој победува"
+  },
+  "continuous": {
+   "en": "he is winning",
+   "mk": "тој сега победува"
+  },
+  "past": {
+   "en": "he won",
+   "mk": "тој победи"
+  },
+  "perfect": {
+   "en": "he has won",
+   "mk": "тој има победено"
+  },
+  "future": {
+   "en": "he will win",
+   "mk": "тој ќе победи"
+  },
+  "participle": {
+   "en": "won",
+   "mk": "победил"
+  }
+ },
+ {
+  "id": "b1:2466",
+  "infinitive": {
+   "en": "wind",
+   "mk": "намотува • намота • вие"
+  },
+  "present": {
+   "en": "I wind · he winds",
+   "mk": "јас намотувам · тој намотува"
+  },
+  "continuous": {
+   "en": "he is winding",
+   "mk": "тој сега намотува"
+  },
+  "past": {
+   "en": "he wound",
+   "mk": "тој намота"
+  },
+  "perfect": {
+   "en": "he has wound",
+   "mk": "тој има намотано"
+  },
+  "future": {
+   "en": "he will wind",
+   "mk": "тој ќе намота"
+  },
+  "participle": {
+   "en": "wound",
+   "mk": "намотан"
+  }
+ },
+ {
+  "id": "b1:3361",
+  "infinitive": {
+   "en": "withdraw",
+   "mk": "подига • подигне"
+  },
+  "present": {
+   "en": "I withdraw · he withdraws",
+   "mk": "јас подигам · тој подига"
+  },
+  "continuous": {
+   "en": "he is withdrawing",
+   "mk": "тој сега подига"
+  },
+  "past": {
+   "en": "he withdrew",
+   "mk": "тој подигна"
+  },
+  "perfect": {
+   "en": "he has withdrawn",
+   "mk": "тој има подигнато"
+  },
+  "future": {
+   "en": "he will withdraw",
+   "mk": "тој ќе подигне"
+  },
+  "participle": {
+   "en": "withdrawn",
+   "mk": "подигнат"
+  }
+ },
+ {
+  "id": "c1:525",
+  "infinitive": {
+   "en": "withhold",
+   "mk": "премолчува • премолчи"
+  },
+  "present": {
+   "en": "I withhold · he withholds",
+   "mk": "јас премолчувам · тој премолчува"
+  },
+  "continuous": {
+   "en": "he is withholding",
+   "mk": "тој сега премолчува"
+  },
+  "past": {
+   "en": "he withheld",
+   "mk": "тој премолчи"
+  },
+  "perfect": {
+   "en": "he has withheld",
+   "mk": "тој има премолчено"
+  },
+  "future": {
+   "en": "he will withhold",
+   "mk": "тој ќе премолчи"
+  },
+  "participle": {
+   "en": "withheld",
+   "mk": "премолчен"
+  }
+ },
+ {
+  "id": "b2:2711",
+  "infinitive": {
+   "en": "withstand",
+   "mk": "издржува • издржи"
+  },
+  "present": {
+   "en": "I withstand · he withstands",
+   "mk": "јас издржувам · тој издржува"
+  },
+  "continuous": {
+   "en": "he is withstanding",
+   "mk": "тој сега издржува"
+  },
+  "past": {
+   "en": "he withstood",
+   "mk": "тој издржа"
+  },
+  "perfect": {
+   "en": "he has withstood",
+   "mk": "тој има издржано"
+  },
+  "future": {
+   "en": "he will withstand",
+   "mk": "тој ќе издржи"
+  },
+  "participle": {
+   "en": "withstood",
+   "mk": "издржан"
+  }
+ },
+ {
+  "id": "a1:524",
+  "infinitive": {
+   "en": "write",
+   "mk": "пишува • напише"
+  },
+  "present": {
+   "en": "I write · he writes",
+   "mk": "јас пишувам · тој пишува"
+  },
+  "continuous": {
+   "en": "he is writing",
+   "mk": "тој сега пишува"
+  },
+  "past": {
+   "en": "he wrote",
+   "mk": "тој напиша"
+  },
+  "perfect": {
+   "en": "he has written",
+   "mk": "тој има напишано"
+  },
+  "future": {
+   "en": "he will write",
+   "mk": "тој ќе напише"
+  },
+  "participle": {
+   "en": "written",
+   "mk": "напишан"
+  }
+ },
+ {
+  "id": "a1:36",
+  "infinitive": {
+   "en": "answer",
+   "mk": "одговара • одговори"
+  },
+  "present": {
+   "en": "I answer · he answers",
+   "mk": "јас одговарам · тој одговара"
+  },
+  "continuous": {
+   "en": "he is answering",
+   "mk": "тој сега одговара"
+  },
+  "past": {
+   "en": "he answered",
+   "mk": "тој одговори"
+  },
+  "perfect": {
+   "en": "he has answered",
+   "mk": "тој има одговорено"
+  },
+  "future": {
+   "en": "he will answer",
+   "mk": "тој ќе одговори"
+  },
+  "participle": {
+   "en": "answered",
+   "mk": "одговорил"
+  }
+ },
+ {
+  "id": "a1:28",
+  "infinitive": {
+   "en": "arrive",
+   "mk": "пристигнува • пристигне"
+  },
+  "present": {
+   "en": "I arrive · he arrives",
+   "mk": "јас пристигнувам · тој пристигнува"
+  },
+  "continuous": {
+   "en": "he is arriving",
+   "mk": "тој сега пристигнува"
+  },
+  "past": {
+   "en": "he arrived",
+   "mk": "тој пристигна"
+  },
+  "perfect": {
+   "en": "he has arrived",
+   "mk": "тој има пристигнато"
+  },
+  "future": {
+   "en": "he will arrive",
+   "mk": "тој ќе пристигне"
+  },
+  "participle": {
+   "en": "arrived",
+   "mk": "пристигнал"
+  }
+ },
+ {
+  "id": "a1:197",
+  "infinitive": {
+   "en": "ask",
+   "mk": "прашува • праша"
+  },
+  "present": {
+   "en": "I ask · he asks",
+   "mk": "јас прашувам · тој прашува"
+  },
+  "continuous": {
+   "en": "he is asking",
+   "mk": "тој сега прашува"
+  },
+  "past": {
+   "en": "he asked",
+   "mk": "тој праша"
+  },
+  "perfect": {
+   "en": "he has asked",
+   "mk": "тој има прашано"
+  },
+  "future": {
+   "en": "he will ask",
+   "mk": "тој ќе праша"
+  },
+  "participle": {
+   "en": "asked",
+   "mk": "прашан"
+  }
+ },
+ {
+  "id": "a1:242",
+  "infinitive": {
+   "en": "believe",
+   "mk": "верува"
+  },
+  "present": {
+   "en": "I believe · he believes",
+   "mk": "јас верувам · тој верува"
+  },
+  "continuous": {
+   "en": "",
+   "mk": ""
+  },
+  "past": {
+   "en": "he believed",
+   "mk": "тој веруваше"
+  },
+  "perfect": {
+   "en": "he has believed",
+   "mk": "тој има верувано"
+  },
+  "future": {
+   "en": "he will believe",
+   "mk": "тој ќе верува"
+  },
+  "participle": {
+   "en": "believed",
+   "mk": "верувал"
+  }
+ },
+ {
+  "id": "a1:47",
+  "infinitive": {
+   "en": "breathe",
+   "mk": "дише"
+  },
+  "present": {
+   "en": "I breathe · he breathes",
+   "mk": "јас дишам · тој дише"
+  },
+  "continuous": {
+   "en": "he is breathing",
+   "mk": "тој сега дише"
+  },
+  "past": {
+   "en": "he breathed",
+   "mk": "тој дишеше"
+  },
+  "perfect": {
+   "en": "he has breathed",
+   "mk": "тој има дишено"
+  },
+  "future": {
+   "en": "he will breathe",
+   "mk": "тој ќе дише"
+  },
+  "participle": {
+   "en": "breathed",
+   "mk": "дишел"
+  }
+ },
+ {
+  "id": "a1:16",
+  "infinitive": {
+   "en": "call",
+   "mk": "се јавува • се јави • вика"
+  },
+  "present": {
+   "en": "I call · he calls",
+   "mk": "јас се јавувам · тој се јавува"
+  },
+  "continuous": {
+   "en": "he is calling",
+   "mk": "тој сега се јавува"
+  },
+  "past": {
+   "en": "he called",
+   "mk": "тој се јави"
+  },
+  "perfect": {
+   "en": "he has called",
+   "mk": "тој се има јавено"
+  },
+  "future": {
+   "en": "he will call",
+   "mk": "тој ќе се јави"
+  },
+  "participle": {
+   "en": "called",
+   "mk": "се јавил"
+  }
+ },
+ {
+  "id": "a2:11",
+  "infinitive": {
+   "en": "cancel",
+   "mk": "откажува • откаже"
+  },
+  "present": {
+   "en": "I cancel · he cancels",
+   "mk": "јас откажувам · тој откажува"
+  },
+  "continuous": {
+   "en": "he is cancelling",
+   "mk": "тој сега откажува"
+  },
+  "past": {
+   "en": "he cancelled",
+   "mk": "тој откажа"
+  },
+  "perfect": {
+   "en": "he has cancelled",
+   "mk": "тој има откажано"
+  },
+  "future": {
+   "en": "he will cancel",
+   "mk": "тој ќе откаже"
+  },
+  "participle": {
+   "en": "cancelled",
+   "mk": "откажан"
+  }
+ },
+ {
+  "id": "a2:1456",
+  "infinitive": {
+   "en": "carry",
+   "mk": "носи"
+  },
+  "present": {
+   "en": "I carry · he carries",
+   "mk": "јас носам · тој носи"
+  },
+  "continuous": {
+   "en": "he is carrying",
+   "mk": "тој сега носи"
+  },
+  "past": {
+   "en": "he carried",
+   "mk": "тој носеше"
+  },
+  "perfect": {
+   "en": "he has carried",
+   "mk": "тој има носено"
+  },
+  "future": {
+   "en": "he will carry",
+   "mk": "тој ќе носи"
+  },
+  "participle": {
+   "en": "carried",
+   "mk": "носен"
+  }
+ },
+ {
+  "id": "a1:487",
+  "infinitive": {
+   "en": "clean",
+   "mk": "чисти • исчисти"
+  },
+  "present": {
+   "en": "I clean · he cleans",
+   "mk": "јас чистам · тој чисти"
+  },
+  "continuous": {
+   "en": "he is cleaning",
+   "mk": "тој сега чисти"
+  },
+  "past": {
+   "en": "he cleaned",
+   "mk": "тој исчисти"
+  },
+  "perfect": {
+   "en": "he has cleaned",
+   "mk": "тој има исчистено"
+  },
+  "future": {
+   "en": "he will clean",
+   "mk": "тој ќе исчисти"
+  },
+  "participle": {
+   "en": "cleaned",
+   "mk": "исчистен"
+  }
+ },
+ {
+  "id": "a2:1228",
+  "infinitive": {
+   "en": "close",
+   "mk": "затвора • затвори"
+  },
+  "present": {
+   "en": "I close · he closes",
+   "mk": "јас затворам · тој затвора"
+  },
+  "continuous": {
+   "en": "he is closing",
+   "mk": "тој сега затвора"
+  },
+  "past": {
+   "en": "he closed",
+   "mk": "тој затвори"
+  },
+  "perfect": {
+   "en": "he has closed",
+   "mk": "тој има затворено"
+  },
+  "future": {
+   "en": "he will close",
+   "mk": "тој ќе затвори"
+  },
+  "participle": {
+   "en": "closed",
+   "mk": "затворен"
+  }
+ },
+ {
+  "id": "a1:317",
+  "infinitive": {
+   "en": "cook",
+   "mk": "готви • зготви"
+  },
+  "present": {
+   "en": "I cook · he cooks",
+   "mk": "јас готвам · тој готви"
+  },
+  "continuous": {
+   "en": "he is cooking",
+   "mk": "тој сега готви"
+  },
+  "past": {
+   "en": "he cooked",
+   "mk": "тој зготви"
+  },
+  "perfect": {
+   "en": "he has cooked",
+   "mk": "тој има зготвено"
+  },
+  "future": {
+   "en": "he will cook",
+   "mk": "тој ќе зготви"
+  },
+  "participle": {
+   "en": "cooked",
+   "mk": "зготвен"
+  }
+ },
+ {
+  "id": "a1:650",
+  "infinitive": {
+   "en": "cry",
+   "mk": "плаче"
+  },
+  "present": {
+   "en": "I cry · he cries",
+   "mk": "јас плачам · тој плаче"
+  },
+  "continuous": {
+   "en": "he is crying",
+   "mk": "тој сега плаче"
+  },
+  "past": {
+   "en": "he cried",
+   "mk": "тој плачеше"
+  },
+  "perfect": {
+   "en": "he has cried",
+   "mk": "тој има плачено"
+  },
+  "future": {
+   "en": "he will cry",
+   "mk": "тој ќе плаче"
+  },
+  "participle": {
+   "en": "cried",
+   "mk": "плачел"
+  }
+ },
+ {
+  "id": "a1:588",
+  "infinitive": {
+   "en": "dance",
+   "mk": "танцува"
+  },
+  "present": {
+   "en": "I dance · he dances",
+   "mk": "јас танцувам · тој танцува"
+  },
+  "continuous": {
+   "en": "he is dancing",
+   "mk": "тој сега танцува"
+  },
+  "past": {
+   "en": "he danced",
+   "mk": "тој танцуваше"
+  },
+  "perfect": {
+   "en": "he has danced",
+   "mk": "тој има танцувано"
+  },
+  "future": {
+   "en": "he will dance",
+   "mk": "тој ќе танцува"
+  },
+  "participle": {
+   "en": "danced",
+   "mk": "танцувал"
+  }
+ },
+ {
+  "id": "a2:1380",
+  "infinitive": {
+   "en": "die",
+   "mk": "умира • умре"
+  },
+  "present": {
+   "en": "I die · he dies",
+   "mk": "јас умирам · тој умира"
+  },
+  "continuous": {
+   "en": "he is dying",
+   "mk": "тој сега умира"
+  },
+  "past": {
+   "en": "he died",
+   "mk": "тој умре"
+  },
+  "perfect": {
+   "en": "he has died",
+   "mk": "тој има умрено"
+  },
+  "future": {
+   "en": "he will die",
+   "mk": "тој ќе умре"
+  },
+  "participle": {
+   "en": "died",
+   "mk": "умрел"
+  }
+ },
+ {
+  "id": "a1:257",
+  "infinitive": {
+   "en": "greet",
+   "mk": "поздравува • поздрави"
+  },
+  "present": {
+   "en": "I greet · he greets",
+   "mk": "јас поздравувам · тој поздравува"
+  },
+  "continuous": {
+   "en": "he is greeting",
+   "mk": "тој сега поздравува"
+  },
+  "past": {
+   "en": "he greeted",
+   "mk": "тој поздрави"
+  },
+  "perfect": {
+   "en": "he has greeted",
+   "mk": "тој има поздравено"
+  },
+  "future": {
+   "en": "he will greet",
+   "mk": "тој ќе поздрави"
+  },
+  "participle": {
+   "en": "greeted",
+   "mk": "поздравен"
+  }
+ },
+ {
+  "id": "a1:277",
+  "infinitive": {
+   "en": "help",
+   "mk": "помага • помогне"
+  },
+  "present": {
+   "en": "I help · he helps",
+   "mk": "јас помагам · тој помага"
+  },
+  "continuous": {
+   "en": "he is helping",
+   "mk": "тој сега помага"
+  },
+  "past": {
+   "en": "he helped",
+   "mk": "тој помогна"
+  },
+  "perfect": {
+   "en": "he has helped",
+   "mk": "тој има помогнато"
+  },
+  "future": {
+   "en": "he will help",
+   "mk": "тој ќе помогне"
+  },
+  "participle": {
+   "en": "helped",
+   "mk": "помогнал"
+  }
+ },
+ {
+  "id": "a1:321",
+  "infinitive": {
+   "en": "kiss",
+   "mk": "бакнува • бакне"
+  },
+  "present": {
+   "en": "I kiss · he kisses",
+   "mk": "јас бакнувам · тој бакнува"
+  },
+  "continuous": {
+   "en": "he is kissing",
+   "mk": "тој сега бакнува"
+  },
+  "past": {
+   "en": "he kissed",
+   "mk": "тој бакна"
+  },
+  "perfect": {
+   "en": "he has kissed",
+   "mk": "тој има бакнато"
+  },
+  "future": {
+   "en": "he will kiss",
+   "mk": "тој ќе бакне"
+  },
+  "participle": {
+   "en": "kissed",
+   "mk": "бакнат"
+  }
+ },
+ {
+  "id": "a1:323",
+  "infinitive": {
+   "en": "laugh",
+   "mk": "се смее"
+  },
+  "present": {
+   "en": "I laugh · he laughs",
+   "mk": "јас се смеам · тој се смее"
+  },
+  "continuous": {
+   "en": "he is laughing",
+   "mk": "тој сега се смее"
+  },
+  "past": {
+   "en": "he laughed",
+   "mk": "тој се смееше"
+  },
+  "perfect": {
+   "en": "he has laughed",
+   "mk": "тој се има смеано"
+  },
+  "future": {
+   "en": "he will laugh",
+   "mk": "тој ќе се смее"
+  },
+  "participle": {
+   "en": "laughed",
+   "mk": "се смеел"
+  }
+ },
+ {
+  "id": "a1:225",
+  "infinitive": {
+   "en": "like",
+   "mk": "се допаѓа • се допадне"
+  },
+  "present": {
+   "en": "I like · he likes",
+   "mk": "ми се допаѓа · му се допаѓа"
+  },
+  "continuous": {
+   "en": "",
+   "mk": ""
+  },
+  "past": {
+   "en": "he liked",
+   "mk": "му се допадна"
+  },
+  "perfect": {
+   "en": "he has liked",
+   "mk": "му се има допаднато"
+  },
+  "future": {
+   "en": "he will like",
+   "mk": "ќе му се допадне"
+  },
+  "participle": {
+   "en": "liked",
+   "mk": "се допаднал"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "listen",
+   "mk": "слуша"
+  },
+  "present": {
+   "en": "I listen · he listens",
+   "mk": "јас слушам · тој слуша"
+  },
+  "continuous": {
+   "en": "he is listening",
+   "mk": "тој сега слуша"
+  },
+  "past": {
+   "en": "he listened",
+   "mk": "тој слушаше"
+  },
+  "perfect": {
+   "en": "he has listened",
+   "mk": "тој има слушано"
+  },
+  "future": {
+   "en": "he will listen",
+   "mk": "тој ќе слуша"
+  },
+  "participle": {
+   "en": "listened",
+   "mk": "слушал"
+  }
+ },
+ {
+  "id": "a1:360",
+  "infinitive": {
+   "en": "live",
+   "mk": "живее"
+  },
+  "present": {
+   "en": "I live · he lives",
+   "mk": "јас живеам · тој живее"
+  },
+  "continuous": {
+   "en": "he is living",
+   "mk": "тој сега живее"
+  },
+  "past": {
+   "en": "he lived",
+   "mk": "тој живееше"
+  },
+  "perfect": {
+   "en": "he has lived",
+   "mk": "тој има живеано"
+  },
+  "future": {
+   "en": "he will live",
+   "mk": "тој ќе живее"
+  },
+  "participle": {
+   "en": "lived",
+   "mk": "живеел"
+  }
+ },
+ {
+  "id": "a1:510",
+  "infinitive": {
+   "en": "look",
+   "mk": "гледа • погледне"
+  },
+  "present": {
+   "en": "I look · he looks",
+   "mk": "јас гледам · тој гледа"
+  },
+  "continuous": {
+   "en": "he is looking",
+   "mk": "тој сега гледа"
+  },
+  "past": {
+   "en": "he looked",
+   "mk": "тој погледна"
+  },
+  "perfect": {
+   "en": "he has looked",
+   "mk": "тој има погледнато"
+  },
+  "future": {
+   "en": "he will look",
+   "mk": "тој ќе погледне"
+  },
+  "participle": {
+   "en": "looked",
+   "mk": "погледнал"
+  }
+ },
+ {
+  "id": "a1:375",
+  "infinitive": {
+   "en": "love",
+   "mk": "сака • љуби"
+  },
+  "present": {
+   "en": "I love · he loves",
+   "mk": "јас сакам · тој сака"
+  },
+  "continuous": {
+   "en": "",
+   "mk": ""
+  },
+  "past": {
+   "en": "he loved",
+   "mk": "тој сакаше"
+  },
+  "perfect": {
+   "en": "he has loved",
+   "mk": "тој има сакано"
+  },
+  "future": {
+   "en": "he will love",
+   "mk": "тој ќе сака"
+  },
+  "participle": {
+   "en": "loved",
+   "mk": "сакан"
+  }
+ },
+ {
+  "id": "a1:106",
+  "infinitive": {
+   "en": "need",
+   "mk": "треба • има потреба"
+  },
+  "present": {
+   "en": "I need · he needs",
+   "mk": "ми треба · му треба"
+  },
+  "continuous": {
+   "en": "",
+   "mk": ""
+  },
+  "past": {
+   "en": "he needed",
+   "mk": "му требаше"
+  },
+  "perfect": {
+   "en": "he has needed",
+   "mk": "му требало"
+  },
+  "future": {
+   "en": "he will need",
+   "mk": "ќе му треба"
+  },
+  "participle": {
+   "en": "needed",
+   "mk": "требал"
+  }
+ },
+ {
+  "id": "a1:460",
+  "infinitive": {
+   "en": "open",
+   "mk": "отвора • отвори"
+  },
+  "present": {
+   "en": "I open · he opens",
+   "mk": "јас отворам · тој отвора"
+  },
+  "continuous": {
+   "en": "he is opening",
+   "mk": "тој сега отвора"
+  },
+  "past": {
+   "en": "he opened",
+   "mk": "тој отвори"
+  },
+  "perfect": {
+   "en": "he has opened",
+   "mk": "тој има отворено"
+  },
+  "future": {
+   "en": "he will open",
+   "mk": "тој ќе отвори"
+  },
+  "participle": {
+   "en": "opened",
+   "mk": "отворен"
+  }
+ },
+ {
+  "id": "a1:391",
+  "infinitive": {
+   "en": "paint",
+   "mk": "слика • наслика • бои"
+  },
+  "present": {
+   "en": "I paint · he paints",
+   "mk": "јас сликам · тој слика"
+  },
+  "continuous": {
+   "en": "he is painting",
+   "mk": "тој сега слика"
+  },
+  "past": {
+   "en": "he painted",
+   "mk": "тој наслика"
+  },
+  "perfect": {
+   "en": "he has painted",
+   "mk": "тој има насликано"
+  },
+  "future": {
+   "en": "he will paint",
+   "mk": "тој ќе наслика"
+  },
+  "participle": {
+   "en": "painted",
+   "mk": "насликан"
+  }
+ },
+ {
+  "id": "a2:1700",
+  "infinitive": {
+   "en": "plan",
+   "mk": "планира"
+  },
+  "present": {
+   "en": "I plan · he plans",
+   "mk": "јас планирам · тој планира"
+  },
+  "continuous": {
+   "en": "he is planning",
+   "mk": "тој сега планира"
+  },
+  "past": {
+   "en": "he planned",
+   "mk": "тој планираше"
+  },
+  "perfect": {
+   "en": "he has planned",
+   "mk": "тој има планирано"
+  },
+  "future": {
+   "en": "he will plan",
+   "mk": "тој ќе планира"
+  },
+  "participle": {
+   "en": "planned",
+   "mk": "планиран"
+  }
+ },
+ {
+  "id": "a1:572",
+  "infinitive": {
+   "en": "play",
+   "mk": "игра • свири"
+  },
+  "present": {
+   "en": "I play · he plays",
+   "mk": "јас играм · тој игра"
+  },
+  "continuous": {
+   "en": "he is playing",
+   "mk": "тој сега игра"
+  },
+  "past": {
+   "en": "he played",
+   "mk": "тој играше"
+  },
+  "perfect": {
+   "en": "he has played",
+   "mk": "тој има играно"
+  },
+  "future": {
+   "en": "he will play",
+   "mk": "тој ќе игра"
+  },
+  "participle": {
+   "en": "played",
+   "mk": "игран"
+  }
+ },
+ {
+  "id": "a2:1481",
+  "infinitive": {
+   "en": "practise",
+   "mk": "вежба"
+  },
+  "present": {
+   "en": "I practise · he practises",
+   "mk": "јас вежбам · тој вежба"
+  },
+  "continuous": {
+   "en": "he is practising",
+   "mk": "тој сега вежба"
+  },
+  "past": {
+   "en": "he practised",
+   "mk": "тој вежбаше"
+  },
+  "perfect": {
+   "en": "he has practised",
+   "mk": "тој има вежбано"
+  },
+  "future": {
+   "en": "he will practise",
+   "mk": "тој ќе вежба"
+  },
+  "participle": {
+   "en": "practised",
+   "mk": "вежбал"
+  }
+ },
+ {
+  "id": "a1:495",
+  "infinitive": {
+   "en": "rain",
+   "mk": "врне (дожд)"
+  },
+  "present": {
+   "en": "it rains",
+   "mk": "врне"
+  },
+  "continuous": {
+   "en": "it is raining",
+   "mk": "сега врне"
+  },
+  "past": {
+   "en": "it rained",
+   "mk": "врнеше"
+  },
+  "perfect": {
+   "en": "it has rained",
+   "mk": "има врнато"
+  },
+  "future": {
+   "en": "it will rain",
+   "mk": "ќе врне"
+  },
+  "participle": {
+   "en": "rained",
+   "mk": "врнел"
+  }
+ },
+ {
+  "id": "a1:322",
+  "infinitive": {
+   "en": "smile",
+   "mk": "се насмевнува • се насмевне"
+  },
+  "present": {
+   "en": "I smile · he smiles",
+   "mk": "јас се насмевнувам · тој се насмевнува"
+  },
+  "continuous": {
+   "en": "he is smiling",
+   "mk": "тој сега се насмевнува"
+  },
+  "past": {
+   "en": "he smiled",
+   "mk": "тој се насмевна"
+  },
+  "perfect": {
+   "en": "he has smiled",
+   "mk": "тој се има насмевнато"
+  },
+  "future": {
+   "en": "he will smile",
+   "mk": "тој ќе се насмевне"
+  },
+  "participle": {
+   "en": "smiled",
+   "mk": "се насмевнал"
+  }
+ },
+ {
+  "id": "a1:490",
+  "infinitive": {
+   "en": "smoke",
+   "mk": "пуши"
+  },
+  "present": {
+   "en": "I smoke · he smokes",
+   "mk": "јас пушам · тој пуши"
+  },
+  "continuous": {
+   "en": "he is smoking",
+   "mk": "тој сега пуши"
+  },
+  "past": {
+   "en": "he smoked",
+   "mk": "тој пушеше"
+  },
+  "perfect": {
+   "en": "he has smoked",
+   "mk": "тој има пушено"
+  },
+  "future": {
+   "en": "he will smoke",
+   "mk": "тој ќе пуши"
+  },
+  "participle": {
+   "en": "smoked",
+   "mk": "пушен"
+  }
+ },
+ {
+  "id": "a1:518",
+  "infinitive": {
+   "en": "snow",
+   "mk": "врне снег"
+  },
+  "present": {
+   "en": "it snows",
+   "mk": "врне снег"
+  },
+  "continuous": {
+   "en": "it is snowing",
+   "mk": "сега врне снег"
+  },
+  "past": {
+   "en": "it snowed",
+   "mk": "врнеше снег"
+  },
+  "perfect": {
+   "en": "it has snowed",
+   "mk": "има врнато снег"
+  },
+  "future": {
+   "en": "it will snow",
+   "mk": "ќе врне снег"
+  },
+  "participle": {
+   "en": "snowed",
+   "mk": "врнел снег"
+  }
+ },
+ {
+  "id": "a1:14",
+  "infinitive": {
+   "en": "start",
+   "mk": "почнува • почне"
+  },
+  "present": {
+   "en": "I start · he starts",
+   "mk": "јас почнувам · тој почнува"
+  },
+  "continuous": {
+   "en": "he is starting",
+   "mk": "тој сега почнува"
+  },
+  "past": {
+   "en": "he started",
+   "mk": "тој почна"
+  },
+  "perfect": {
+   "en": "he has started",
+   "mk": "тој има почнато"
+  },
+  "future": {
+   "en": "he will start",
+   "mk": "тој ќе почне"
+  },
+  "participle": {
+   "en": "started",
+   "mk": "почнат"
+  }
+ },
+ {
+  "id": "a1:101",
+  "infinitive": {
+   "en": "stay",
+   "mk": "останува • остане"
+  },
+  "present": {
+   "en": "I stay · he stays",
+   "mk": "јас останувам · тој останува"
+  },
+  "continuous": {
+   "en": "he is staying",
+   "mk": "тој сега останува"
+  },
+  "past": {
+   "en": "he stayed",
+   "mk": "тој остана"
+  },
+  "perfect": {
+   "en": "he has stayed",
+   "mk": "тој има останато"
+  },
+  "future": {
+   "en": "he will stay",
+   "mk": "тој ќе остане"
+  },
+  "participle": {
+   "en": "stayed",
+   "mk": "останал"
+  }
+ },
+ {
+  "id": "a1:31",
+  "infinitive": {
+   "en": "stop",
+   "mk": "запира • запре"
+  },
+  "present": {
+   "en": "I stop · he stops",
+   "mk": "јас запирам · тој запира"
+  },
+  "continuous": {
+   "en": "he is stopping",
+   "mk": "тој сега запира"
+  },
+  "past": {
+   "en": "he stopped",
+   "mk": "тој запре"
+  },
+  "perfect": {
+   "en": "he has stopped",
+   "mk": "тој има запрено"
+  },
+  "future": {
+   "en": "he will stop",
+   "mk": "тој ќе запре"
+  },
+  "participle": {
+   "en": "stopped",
+   "mk": "запрен"
+  }
+ },
+ {
+  "id": "a2:1405",
+  "infinitive": {
+   "en": "study",
+   "mk": "студира • учи"
+  },
+  "present": {
+   "en": "I study · he studies",
+   "mk": "јас студирам · тој студира"
+  },
+  "continuous": {
+   "en": "he is studying",
+   "mk": "тој сега студира"
+  },
+  "past": {
+   "en": "he studied",
+   "mk": "тој студираше"
+  },
+  "perfect": {
+   "en": "he has studied",
+   "mk": "тој има студирано"
+  },
+  "future": {
+   "en": "he will study",
+   "mk": "тој ќе студира"
+  },
+  "participle": {
+   "en": "studied",
+   "mk": "студиран"
+  }
+ },
+ {
+  "id": "a1:492",
+  "infinitive": {
+   "en": "talk",
+   "mk": "зборува"
+  },
+  "present": {
+   "en": "I talk · he talks",
+   "mk": "јас зборувам · тој зборува"
+  },
+  "continuous": {
+   "en": "he is talking",
+   "mk": "тој сега зборува"
+  },
+  "past": {
+   "en": "he talked",
+   "mk": "тој зборуваше"
+  },
+  "perfect": {
+   "en": "he has talked",
+   "mk": "тој има зборувано"
+  },
+  "future": {
+   "en": "he will talk",
+   "mk": "тој ќе зборува"
+  },
+  "participle": {
+   "en": "talked",
+   "mk": "зборуван"
+  }
+ },
+ {
+  "id": "a1:515",
+  "infinitive": {
+   "en": "taste",
+   "mk": "пробува • проба • има вкус"
+  },
+  "present": {
+   "en": "I taste · he tastes",
+   "mk": "јас пробувам · тој пробува"
+  },
+  "continuous": {
+   "en": "he is tasting",
+   "mk": "тој сега пробува"
+  },
+  "past": {
+   "en": "he tasted",
+   "mk": "тој проба"
+  },
+  "perfect": {
+   "en": "he has tasted",
+   "mk": "тој има пробано"
+  },
+  "future": {
+   "en": "he will taste",
+   "mk": "тој ќе проба"
+  },
+  "participle": {
+   "en": "tasted",
+   "mk": "пробан"
+  }
+ },
+ {
+  "id": "a1:127",
+  "infinitive": {
+   "en": "thank",
+   "mk": "благодари • се заблагодари"
+  },
+  "present": {
+   "en": "I thank · he thanks",
+   "mk": "јас благодарам · тој благодари"
+  },
+  "continuous": {
+   "en": "he is thanking",
+   "mk": "тој сега благодари"
+  },
+  "past": {
+   "en": "he thanked",
+   "mk": "тој се заблагодари"
+  },
+  "perfect": {
+   "en": "he has thanked",
+   "mk": "тој се има заблагодарено"
+  },
+  "future": {
+   "en": "he will thank",
+   "mk": "тој ќе се заблагодари"
+  },
+  "participle": {
+   "en": "thanked",
+   "mk": "се заблагодарил"
+  }
+ },
+ {
+  "id": "a2:1148",
+  "infinitive": {
+   "en": "travel",
+   "mk": "патува"
+  },
+  "present": {
+   "en": "I travel · he travels",
+   "mk": "јас патувам · тој патува"
+  },
+  "continuous": {
+   "en": "he is travelling",
+   "mk": "тој сега патува"
+  },
+  "past": {
+   "en": "he travelled",
+   "mk": "тој патуваше"
+  },
+  "perfect": {
+   "en": "he has travelled",
+   "mk": "тој има патувано"
+  },
+  "future": {
+   "en": "he will travel",
+   "mk": "тој ќе патува"
+  },
+  "participle": {
+   "en": "travelled",
+   "mk": "патувал"
+  }
+ },
+ {
+  "id": "a1:622",
+  "infinitive": {
+   "en": "try",
+   "mk": "се обидува • се обиде"
+  },
+  "present": {
+   "en": "I try · he tries",
+   "mk": "јас се обидувам · тој се обидува"
+  },
+  "continuous": {
+   "en": "he is trying",
+   "mk": "тој сега се обидува"
+  },
+  "past": {
+   "en": "he tried",
+   "mk": "тој се обиде"
+  },
+  "perfect": {
+   "en": "he has tried",
+   "mk": "тој се има обидено"
+  },
+  "future": {
+   "en": "he will try",
+   "mk": "тој ќе се обиде"
+  },
+  "participle": {
+   "en": "tried",
+   "mk": "се обидел"
+  }
+ },
+ {
+  "id": "a1:83",
+  "infinitive": {
+   "en": "use",
+   "mk": "користи • употребува"
+  },
+  "present": {
+   "en": "I use · he uses",
+   "mk": "јас користам · тој користи"
+  },
+  "continuous": {
+   "en": "he is using",
+   "mk": "тој сега користи"
+  },
+  "past": {
+   "en": "he used",
+   "mk": "тој користеше"
+  },
+  "perfect": {
+   "en": "he has used",
+   "mk": "тој има користено"
+  },
+  "future": {
+   "en": "he will use",
+   "mk": "тој ќе користи"
+  },
+  "participle": {
+   "en": "used",
+   "mk": "користен"
+  }
+ },
+ {
+  "id": "a1:89",
+  "infinitive": {
+   "en": "visit",
+   "mk": "посетува • посети"
+  },
+  "present": {
+   "en": "I visit · he visits",
+   "mk": "јас посетувам · тој посетува"
+  },
+  "continuous": {
+   "en": "he is visiting",
+   "mk": "тој сега посетува"
+  },
+  "past": {
+   "en": "he visited",
+   "mk": "тој посети"
+  },
+  "perfect": {
+   "en": "he has visited",
+   "mk": "тој има посетено"
+  },
+  "future": {
+   "en": "he will visit",
+   "mk": "тој ќе посети"
+  },
+  "participle": {
+   "en": "visited",
+   "mk": "посетен"
+  }
+ },
+ {
+  "id": "a1:642",
+  "infinitive": {
+   "en": "wait",
+   "mk": "чека"
+  },
+  "present": {
+   "en": "I wait · he waits",
+   "mk": "јас чекам · тој чека"
+  },
+  "continuous": {
+   "en": "he is waiting",
+   "mk": "тој сега чека"
+  },
+  "past": {
+   "en": "he waited",
+   "mk": "тој чекаше"
+  },
+  "perfect": {
+   "en": "he has waited",
+   "mk": "тој има чекано"
+  },
+  "future": {
+   "en": "he will wait",
+   "mk": "тој ќе чека"
+  },
+  "participle": {
+   "en": "waited",
+   "mk": "чекан"
+  }
+ },
+ {
+  "id": "a1:413",
+  "infinitive": {
+   "en": "want",
+   "mk": "сака"
+  },
+  "present": {
+   "en": "I want · he wants",
+   "mk": "јас сакам · тој сака"
+  },
+  "continuous": {
+   "en": "",
+   "mk": ""
+  },
+  "past": {
+   "en": "he wanted",
+   "mk": "тој сакаше"
+  },
+  "perfect": {
+   "en": "he has wanted",
+   "mk": "тој има сакано"
+  },
+  "future": {
+   "en": "he will want",
+   "mk": "тој ќе сака"
+  },
+  "participle": {
+   "en": "wanted",
+   "mk": "сакал"
+  }
+ },
+ {
+  "id": "a1:645",
+  "infinitive": {
+   "en": "wash",
+   "mk": "мие • измие"
+  },
+  "present": {
+   "en": "I wash · he washes",
+   "mk": "јас мијам · тој мие"
+  },
+  "continuous": {
+   "en": "he is washing",
+   "mk": "тој сега мие"
+  },
+  "past": {
+   "en": "he washed",
+   "mk": "тој изми"
+  },
+  "perfect": {
+   "en": "he has washed",
+   "mk": "тој има измиено"
+  },
+  "future": {
+   "en": "he will wash",
+   "mk": "тој ќе измие"
+  },
+  "participle": {
+   "en": "washed",
+   "mk": "измиен"
+  }
+ },
+ {
+  "id": "a1:43",
+  "infinitive": {
+   "en": "work",
+   "mk": "работи"
+  },
+  "present": {
+   "en": "I work · he works",
+   "mk": "јас работам · тој работи"
+  },
+  "continuous": {
+   "en": "he is working",
+   "mk": "тој сега работи"
+  },
+  "past": {
+   "en": "he worked",
+   "mk": "тој работеше"
+  },
+  "perfect": {
+   "en": "he has worked",
+   "mk": "тој има работено"
+  },
+  "future": {
+   "en": "he will work",
+   "mk": "тој ќе работи"
+  },
+  "participle": {
+   "en": "worked",
+   "mk": "работел"
+  }
+ }
+]
