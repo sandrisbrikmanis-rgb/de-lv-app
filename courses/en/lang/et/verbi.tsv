@@ -32,7 +32,7 @@ a2:1241	lõikama	ma lõikan · ta lõikab	ta lõikab praegu	ta lõikas	ta on lõ
 a2:600	kaevama	ma kaevan · ta kaevab	ta kaevab praegu	ta kaevas	ta on kaevanud	ta kaevab hiljem	kaevatud
 b1:2857	sukelduma	ma sukeldun · ta sukeldub	ta sukeldub praegu	ta sukeldus	ta on sukeldunud	ta sukeldub hiljem	sukeldunud
 a2:1595	joonistama	ma joonistan · ta joonistab	ta joonistab praegu	ta joonistas	ta on joonistanud	ta joonistab hiljem	joonistatud
-a2:1465	unistama	ma unistan · ta unistab	ta unistab praegu	ta unistas	ta on unistanud	ta unistab hiljem	unistanud
+a2:1465	und nägema • unistama	ma näen und · ta näeb und	ta näeb praegu und	ta nägi und	ta on und näinud	ta näeb hiljem und	und nähtud
 a1:604	jooma	ma joon · ta joob	ta joob praegu	ta jõi	ta on joonud	ta joob hiljem	joodud
 a1:172	sõitma • juhtima	ma sõidan · ta sõidab	ta sõidab praegu	ta sõitis	ta on sõitnud	ta sõidab hiljem	sõitnud
 a1:690	sööma	ma söön · ta sööb	ta sööb praegu	ta sõi	ta on söönud	ta sööb hiljem	söödud
@@ -173,10 +173,10 @@ a1:391	maalima • värvima	ma maalin · ta maalib	ta maalib praegu	ta maalis	ta
 a2:1700	plaanima	ma plaanin · ta plaanib	ta plaanib praegu	ta plaanis	ta on plaaninud	ta plaanib hiljem	plaanitud
 a1:572	mängima	ma mängin · ta mängib	ta mängib praegu	ta mängis	ta on mänginud	ta mängib hiljem	mängitud
 a2:1481	harjutama	ma harjutan · ta harjutab	ta harjutab praegu	ta harjutas	ta on harjutanud	ta harjutab hiljem	harjutatud
-a1:495	vihma sadama	sajab vihma	praegu sajab vihma	sadas vihma	on sadanud vihma	hiljem sajab vihma	sadanud
+a1:495	vihma sadama	sajab vihma	praegu sajab vihma	sadas vihma	on vihma sadanud	hiljem sajab vihma	vihma sadanud
 a1:322	naeratama	ma naeratan · ta naeratab	ta naeratab praegu	ta naeratas	ta on naeratanud	ta naeratab hiljem	naeratanud
 a1:490	suitsetama	ma suitsetan · ta suitsetab	ta suitsetab praegu	ta suitsetas	ta on suitsetanud	ta suitsetab hiljem	suitsetatud
-a1:518	lund sadama	sajab lund	praegu sajab lund	sadas lund	on sadanud lund	hiljem sajab lund	sadanud
+a1:518	lund sadama	sajab lund	praegu sajab lund	sadas lund	on lund sadanud	hiljem sajab lund	lund sadanud
 a1:14	alustama	ma alustan · ta alustab	ta alustab praegu	ta alustas	ta on alustanud	ta alustab hiljem	alustatud
 a1:101	jääma	ma jään · ta jääb	ta jääb praegu	ta jäi	ta on jäänud	ta jääb hiljem	jäänud
 a1:31	peatama • peatuma	ma peatan · ta peatab	ta peatab praegu	ta peatas	ta on peatanud	ta peatab hiljem	peatatud

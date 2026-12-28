@@ -1,0 +1,872 @@
+id	glosa	kods	iemesls
+a1:16	poklicati • klicati (po telefonu)	P	te zvanīt, ne saukt (a1:500 klicati); vārdi tie paši, tikai precizējums
+a1:17	od (tega trenutka naprej)	P	„od” ir tikai from, vajag „sākot no”; vārds tas pats, tikai precizējums
+a1:22	spoštovati • upoštevati • paziti na	P	trūka „cienīt”; SL vardi.tsv (SSKJ²): spoštovati = respect
+a1:30	obleči • natakniti (kapo, očala)	A	put on arī cepure un brilles; DUBL natakniti, SL vardi.tsv rakstība
+a1:31	ustaviti se • ustaviti	A	trūka „apturēt”; SL vardi.tsv (SSKJ²): ustaviti = stop
+a1:37	obleka (komplet s suknjičem)	P!	obleka ir arī kleita (a1:337); precizējums iekavās nav pārbaudīts
+a1:46	zdravnik • zdravnica	A	angļu vārds abiem dzimumiem; DUBL, Vikivārdnīca SL
+a1:64	kopalna kad • kad	N	kopalnica = vannas istaba; SL vardi.tsv (SSKJ²): kad = bath
+a1:66	bazen • kopališče	P	galvenais ir baseins, kopališče = peldvieta; SL vardi.tsv (SSKJ²): bazen = pool
+a1:68	kopati se (v kadi)	N	kopati se ir arī peldēties; vārds tas pats
+a1:111	prinesti	N	odnesti = aiznest prom; tikai izņemts
+a1:112	sendvič	N	kruh z maslom = maize ar sviestu; Vikivārdnīca SL: sendvič = sandwich
+a1:124	bratranec • sestrična	A	angļu vārds abiem dzimumiem; Vikivārdnīca SL
+a1:126	tam	N	tu = šeit; tikai izņemts
+a1:132	tvoj • vajin • vaš	A	your arī divskaitlis un daudzskaitlis; SL vardi.tsv: vaš, Vikivārdnīca SL: vajin
+a1:134	določni člen	P	angļu artikulam nav dzimtes; tikai izņemts
+a1:149	ti • vidva • vi	A!	you arī divskaitlis un daudzskaitlis; vidva apstiprināta tikai rakstība (sl_SI)
+a1:154	nedoločni člen	N	en = viens (skaitlis); tikai izņemts
+a1:159	e-pošta • elektronsko sporočilo	A	an email ir arī viena vēstule; SL vardi.tsv: sporočilo = message; a2:368 poslati elektronsko sporočilo
+a1:169	nekaj	N	malo = mazliet; tikai izņemts
+a1:198	ženska	N	žena te būtu sieva (a1:727); tikai izņemts
+a1:205	zgodnji • zgoden	P	zgodaj ir apstākļa vārds; SL vardi.tsv (SSKJ²): zgodnji = early
+a1:219	cel • povsem • precej	A	trūka „diezgan”; SL vardi.tsv (SSKJ²): precej = quite
+a1:232	z veseljem • rad	A!	gladly = z veseljem; vārdkopa bibliotēkā nav atrasta
+a1:233	zgodba	N	zgodovina = history; tikai izņemts
+a1:234	bratje in sestre • sorojenci	R	trūka siblings; Vikivārdnīca SL: sorojenec = sibling
+a1:243	takoj • isti • enak	A	the same = isti; SL vardi.tsv (SSKJ²): isti = same
+a1:260	lasje	P	las = viens mats; Vikivārdnīca SL: lasje = hair
+a1:265	držati	N	ustaviti se = apstāties; tikai izņemts
+a1:311	vedeti • poznati	A	know arī pazīt; SL vardi.tsv (SSKJ²): poznati = know
+a1:320	stati (o ceni)	P	sakrīt ar stati = stāvēt (a1:576); vārds tas pats, tikai precizējums
+a1:337	obleka (ženska)	P	obleka ir arī uzvalks (a1:37); vārds tas pats, tikai precizējums
+a1:359	zvok	P	glas = balss (a2:1385); SL vardi.tsv (SSKJ²): zvok = sound
+a1:370	zadnji • prejšnji	A	last week = prejšnji; SL vardi.tsv (SSKJ²): prejšnji = last
+a1:394	moški	N	mož te būtu vīrs (a1:728); tikai izņemts
+a1:410	poldne	N	opoldne = pusdienlaikā (apstākļa vārds); tikai izņemts
+a1:413	hoteti • želeti	P	marati, imeti rad = patikt; SL vardi.tsv (SSKJ²): hoteti = want
+a1:426	po	N	v = virziens; tikai izņemts
+a1:471	biti prav • pristajati • ustrezati	A!	trūka „derēt pēc izmēra” (čevlji so mi prav); izteiciens bibliotēkā nav atrasts
+a1:478	kraj • prostor • mesto	A	trūka place = kraj; SL vardi.tsv (SSKJ²): kraj = place
+a1:492	govoriti • pogovarjati se	A	talk = sarunāties; Vikivārdnīca SL: pogovarjati se = to talk, to converse
+a1:549	ona • oni • one	F	secība kā angļu ierakstā (she • they); vārdi tie paši
+a1:557	peti (pesem)	P	sakrīt ar peti = piektais (a1:211); vārds tas pats, tikai precizējums
+a1:564	moral bi • naj	P!	biti dolžan = būt pienākumam, arī parādā; should = moral bi, naj; atbilsme bibliotēkā nav atrasta
+a1:583	ura (60 minut)	P	sakrīt ar ura = pulkstenis (a1:698); vārds tas pats, tikai precizējums
+a1:639	stena • zid	A	trūka „mūris”; SL vardi.tsv (SSKJ²): zid = wall
+a1:668	k • v • na (smer)	A	to school, to the station = v, na; „k” galvenokārt pie personas; vārdi no a1:49, a1:295
+a1:691	hrana	N	obrok = maltīte (a1:388); tikai izņemts
+a1:698	ura (naprava)	P	sakrīt ar ura = stunda (a1:583); tikai precizējums
+a1:702	odleteti • odpeljati	A	depart arī vilciens un autobuss; SL vardi.tsv (SSKJ²): odpeljati = leave (Avtobus odpelje)
+a1:705	stanovanje • apartma	P	an apartment = dzīvoklis; SL vardi.tsv, Vikivārdnīca SL: stanovanje = apartment
+a1:711	v tujini • v tujino	P	angļu vārds ir apstākļa vārds; SL vardi.tsv: „živi v tujini”
+a1:715	biti videti (npr. dobro, utrujen)	P	videti viens pats = redzēt (a1:539); SL vardi.tsv (SSKJ²): biti videti = look
+a1:733	vozovnica • vstopnica	A	ticket arī uz pasākumu; SL vardi.tsv (SSKJ²): vstopnica = ticket
+a1:743	zaprt	F	īpašības vārds pamatformā; SL vardi.tsv, Vikivārdnīca SL: zaprt = closed
+a1:744	odprt	F	īpašības vārds pamatformā; SL vardi.tsv (SSKJ²): odprt = open
+a1:754	prinesti s seboj	P	trūka „līdzi”, sakrita ar bring (a1:111); s seboj kā a1:409
+a2:13	zakleniti	N	skleniti, zaključiti = noslēgt, pabeigt; tikai izņemts
+a2:16	odložiti • izklopiti	N	parkirati = novietot auto; tikai izņemts
+a2:44	prikolica • privrženec	N	obesek = kulons; tikai izņemts
+a2:55	pritrditi • pripeti	P	položiti, prisloniti = nolikt, piesliet; SL vardi.tsv: pritrditi = fix, pripeti = attach
+a2:57	prijaviti se	P!	sign up = pieteikties pašam; atgriezeniskā forma bibliotēkā nav atrasta
+a2:73	število (količina)	P	citādi vienāds ar a2:1753 (skaitlis); vārds tas pats, tikai precizējums
+a2:74	oglas • reklama	P	obvestilo = paziņojums; SL vardi.tsv (SSKJ²): reklama = advert
+a2:82	jeza	N	nejevolja = īgnums; tikai izņemts
+a2:88	vrsta • način	F	secība kā angļu ierakstā (kind • way); vārdi tie paši
+a2:108	vsiliti • vsiljevati	P!	vsiljevati se = pašam uzbāzties; vsiljevati apstiprināta tikai rakstība (sl_SI)
+a2:112	razlagati • interpretirati	P	razumeti, dojeti = saprast; DUBL, SL vardi.tsv (SSKJ²): interpretirati = interpret
+a2:116	vziti • odpreti se	P	secība kā angļu ierakstā (rise • open); SL vardi.tsv (SSKJ²): vziti = rise
+a2:118	dvigniti • pobrati • shraniti	P	razveljaviti = atcelt; trūka dvigniti; SL vardi.tsv (SSKJ²): dvigniti = lift
+a2:120	dohiteti • nadoknaditi	P	trūka galvenā „panākt”; SL vardi.tsv (SSKJ²): dohiteti = catch up
+a2:126	napolniti (baterijo)	N	naložiti = iekraut; vārds tas pats
+a2:131	spodbuditi • opogumiti	P!	razvedriti = uzjautrināt (a2:119); opogumiti apstiprināta tikai rakstība (sl_SI)
+a2:132	posnetek • sprejem	N	fotografija lieka, secība kā angļu ierakstā; SL vardi.tsv (SSKJ²): posnetek = recording
+a2:139	poklicati • odpreti (podatke)	N	pozvati = aicināt (a2:113); tikai izņemts un precizēts
+a2:145	odtajati • odtajati se	A!	thaw arī pašam atkust; atgriezeniskā forma bibliotēkā nav atrasta
+a2:147	pojaviti se • prikazati se	P!	nastopiti = uzstāties; te „parādīties”; prikazati se bibliotēkā nav atrasts
+a2:151	vzgojiti	N	dražiti = kaitināt; tikai izņemts
+a2:187	železnica • tir	R	trūka track; tir kā a2:188
+a2:193	trak • vrvica	P	vez = saite, saikne; SL vardi.tsv (SSKJ²): vrvica = string
+a2:211	lonček	N	kozarec = glāze (a1:241); SL vardi.tsv (SSKJ²): lonček = mug
+a2:215	jagoda (drobni sad)	P	sakrīt ar jagoda = zemene (a1:76); Vikivārdnīca SL: jagoda = berry
+a2:221	obdržati	N	zapomniti si = iegaumēt; tikai izņemts
+a2:238	imeti v lasti • posedovati	P!	imeti viens pats = have (a1:261); vārdkopa bibliotēkā nav atrasta
+a2:261	pogled	N	razgled = skats no kādas vietas; tikai izņemts
+a2:276	izposoditi si	N	posoditi = aizdot; tikai izņemts
+a2:289	goreti • sežgati	A	burn arī dedzināt; DUBL, Vikivārdnīca SL: sežgati = destroy by burning
+a2:323	hvaležnost	N	zahvala = pateikšanās; Vikivārdnīca SL: hvaležnost = gratitude
+a2:337	mlad človek • mladostnik	P	mladenič = tikai jauns vīrietis; SL vardi.tsv: mlad = young, človek kā a1:402
+a2:344	neposreden • direkten	N	neposredno ir apstākļa vārds; SL vardi.tsv (SSKJ²): direkten = direct
+a2:349	dvojen	N	dvojno ir apstākļa vārds; tikai izņemts
+a2:363	temen	N	nejasen = neskaidrs; tikai izņemts
+a2:364	tanek • suh (o človeku)	A	thin arī par cilvēku; SL vardi.tsv (SSKJ²): suh = thin
+a2:375	zakonska zveza • zakon	P	zakon ir arī likums; Vikivārdnīca SL: zakonska zveza = marriage (state of being married)
+a2:385	nakupovanje	N	nakup = pirkums (a2:778 purchase), te darbība; W shopping
+a2:392	natočiti • liti	A	trūka vispārīgā „liet”; W liti = pour
+a2:397	soglasen	N	dogovorjeno = „norunāts!” (izsauciens), nav īpašības vārds
+a2:418	izvedeti • ugotoviti	P	izkusiti = pieredzēt (vācu erfahren), nevis uzzināt; DUBL, mūsu vārdi ugotoviti
+a2:432	pričakovati	N	čakati = wait; mūsu vārdi, W pričakovati = expect
+a2:444	predelek • učni predmet	R!	trūka mācību priekšmeta (a subject); predal = atvilktne; W subject = predmet
+a2:446	nit • sukanec	A	šujamais diegs; mūsu vārdi sukanec = thread
+a2:507	sušiti lase s fenom	P	bez fēna tas ir tikai „žāvēt matus”; mūsu vārdi, W fen
+a2:548	pešpot	N	pločnik = ietve (a2:302 pavement)
+a2:551	hodnik • hod (del obeda)	N!	hoja = iešana (vācu Gang), angļu course = ēdiena kārta; hod šajā nozīmē jāpārbauda SSKJ²
+a2:553	sploh (ne) • kuhan	P	čisto = pavisam (vācu gar); trūka „cooked”; W at all = sploh, mūsu vārdi kuhan
+a2:559	piškoti • pecivo	R	trūka „biscuits”; mūsu vārdi piškot = biscuit
+a2:570	nasproti	N	v primerjavi z = salīdzinot ar (vācu gegenüber); mūsu vārdi nasproti = opposite
+a2:580	jed • sodišče	R	trūka „a court”; mūsu vārdi sodišče = court
+a2:594	zalivati	N	liti = pour; W water = zalivati
+a2:622	odmor med polčasoma	P!	polčas = spēles puse, te pārtraukums starp puslaikiem; odmor mūsu vārdos, salikums jāpārbauda
+a2:646	ozdraviti • zaceliti	P!	zdraviti = ārstēt; cure = izārstēt, heal arī par brūci; ozdraviti mūsu vārdos, zaceliti jāpārbauda
+a2:647	dom • zavetišče	P	bivališče = mājoklis, trūka patversmes; mūsu vārdi zavetišče
+a2:653	štedilnik	N	ognjišče = pavards (vācu Herd); W stove = štedilnik
+a2:661	prisrčen	N	iskren = vaļsirdīgs, atklāts; mūsu vārdi prisrčen = cordial
+a2:675	hokej na travi	P	te lauka hokejs, nevis hokejs vispār; W field hockey
+a2:702	s tem da • medtem ko	R	trūka „while”; tako da nozīmē arī „tā ka”; medtem ko jau a2:1551
+a2:725	na • po	P	kdaj = kādreiz (vācu je); per person = na osebo; mūsu vārdi na, po
+a2:732	priložnostno delo	N	služba = pastāvīgs darbs, te īslaicīgs
+a2:737	rdeči ribez	P!	ribez = jāņogas un upenes kopā (W currant), angļu vārds ir tikai sarkanā
+a2:761	kapa s ščitkom	P	kapa un čepica ir cepure bez naga (a1:425 cap); mūsu vārdi, spriedums šiltom → ščitkom
+a2:763	zlomiti se • pokvariti se • zlomiti	A	trūka pārejošās nozīmes (salauzt); DUBL, W zlomiti
+a2:795	otroška oddaja	N	nav tikai radio; mūsu vārdi oddaja = raidījums
+a2:820	grizljati	N	glodati = grauzt (W gnaw), nibble = pagrauzt pa druskai
+a2:837	brezplačno • zastonj	F	vajag apstākļa vārdu, brezplačen ir īpašības vārds; W for free = brezplačno
+a2:854	kratek • majhen (po postavi)	A	trūka „maza auguma”; mūsu vārdi, W majhen = short
+a2:877	posoditi	N	izposoditi si = borrow; W posoditi = lend
+a2:898	ohlapen • zrahljan	P	prost • odvezan = brīvs, atsiets (vācu los); mūsu vārdi ohlapen = loose, zrahljan (matica)
+a2:904	želja	N	veselje = prieks (a2:522 joy); W želja = desire
+a2:908	slikar • pleskar	A	trūka krāsotāja; mūsu vārdi pleskar = painter
+a2:928	večinoma • predvsem	P	največkrat = visbiežāk; W mostly = predvsem
+a2:929	navadno • običajno	P	večinoma = lielākoties (a2:928); mūsu vārdi običajno = usually
+a2:931	sporočiti • javiti • poročati	A!	trūka „ziņot”; DUBL poročati, bibliotēkā tikai rakstība
+a2:933	količina	N	množica = pūlis, te daudzums; W quantity = količina
+a2:943	zaposleni • uslužbenec	P	sodelavec = kolēģis (vācu Mitarbeiter), te darbinieks; mūsu vārdi zaposleni = employee, staff
+a2:947	udeležiti se • sodelovati	P	pridružiti se = pievienoties; W take part = udeležiti se
+a2:950	sredstvo	N	zdravilo = zāles (vācu Mittel); mūsu vārdi sredstvo = means
+a2:974	no, dobro	F!	aiz „no” komats; jāpārbauda Pravopisā
+a2:984	naslednji	N	najbližji = tuvākais (vācu nächst); W next = naslednji
+a2:994	živilo	F!	angļu vārds vienskaitlī; bibliotēkā tikai rakstība
+a2:1005	mreža	N	omrežje = datoru vai ceļu tīkls, te zvejas vai sporta; W net = mreža
+a2:1035	peč	N	pečica = cepeškrāsns, te apkures krāsns; W stove (heater) = peč
+a2:1132	pravica	N	pravo = tieslietas, te tiesības; mūsu vārdi pravica = right
+a2:1137	reden • redno	R	trūka īpašības vārda; mūsu vārdi reden = regular
+a2:1141	cesarstvo • kraljestvo	N	država = valsts (vācu Reich); W empire, kingdom
+a2:1166	krilo	N	suknjič = žakete (a2:722); W skirt = krilo
+a2:1171	skiro • skuter	A	trūka motorollera; W scooter = skuter
+a2:1177	mir in tišina	P	mir viens pats ir arī „miers bez kara” (a2:525); mūsu vārdi tišina
+a2:1254	krivda • odgovornost	N	dolg = parāds; mūsu vārdi krivda = fault
+a2:1274	sam • sama	R	trūka „herself”; mūsu vārdi sam, sama
+a2:1275	redek • redko	R	trūka „rarely”; W rarely = redko
+a2:1322	toliko • toliko kot	R	trūka „as much as”; mūsu vārdi toliko
+a2:1343	zabava	N	šala = joks (a2:1745); mūsu vārdi, W zabava = fun
+a2:1362	vzleteti	P	te lidmašīnas pacelšanās, nevis sākt; mūsu vārdi vzleteti = take off
+a2:1386	držati • ujemati se	N	glasovati = balsot (vācu stimmen); W držati = to be true
+a2:1390	blago • snov	N	material dublē; blago = audums, snov = viela; W fabric, substance
+a2:1404	dolga nogavica	P	nogavica = sock (a1:560), te garā zeķe; mūsu vārdi dolg, nogavica
+a2:1405	študirati • učiti se	A	trūka „mācīties”; W učiti (reflexive) = to learn
+a2:1419	božično drevo • božična jelka	P!	jelka = baltegle (a2:1418), novoletna = Jaungada; W Christmas tree = božično drevo
+a2:1422	knjiga z mehkimi platnicami	P!	žepna = kabatas formāta; te mīksti vāki; mūsu vārdi platnica, mehek, salikums jāpārbauda
+a2:1426	tehnologija • tehnika	P	galvenā nozīme trūka; W technology = tehnologija
+a2:1429	del • sestavni del	N	kos = piece (gabals)
+a2:1441	globok	N	nizek = low; W deep = globok
+a2:1443	mizar • tesar	A	trūka namdara; W carpenter = tesar
+a2:1454	popoln • popolnoma	R	trūka īpašības vārda „total”; W popoln = complete
+a2:1462	grozd	P	grozdje = vīnogas (kopā), te viens ķekars
+a2:1474	ruta	N	krpa = lupata (b1:1723); W headscarf = ruta
+a2:1479	papirnata vrečka	P	vrečka = jebkāds maisiņš, te papīra
+a2:1490	zaman	N	zastonj galvenokārt = bez maksas (a2:601); W in vain = zaman
+a2:1500	učna ura • pouk	P!	pouk = mācības kopumā, a lesson = viena stunda; učna ura jāpārbauda SSKJ²
+a2:1548	vagon	N	avtomobil = automašīna (vācu Wagen); mūsu vārdi vagon = carriage
+a2:1551	medtem ko	N	med ir prievārds, te saiklis
+a2:1622	gledati • ogledati si	P	watch = skatīties kādu laiku; „pogledati” ir uzmest skatienu; Vikivārdnīca watch → gledati, vardi.tsv
+a2:1634	nad • čez	N	„o” (par tēmu) ir tikai vācu über; Vikivārdnīca nad, čez
+a2:1681	pregledati • preverjati	P	inspect = apskatīt un pārbaudīt (biļetes, somas); vardi.tsv pregledati (screen)
+a2:1683	medicinska sestra • medicinski brat	P	nurse nav tikai vīrietis; vardi.tsv medicinska sestra = nurse
+a2:1728	deskati (na valovih) • brskati (po spletu)	P!	trūka galvenās nozīmes (vizināties pa viļņiem); deskati: tikai rakstība sl_SI
+a2:1753	število (v matematiki)	P	a2:73 number arī ir „število” (daudzums); precizējums nozīmju nošķiršanai
+b1:21	znak • namig	P	indication = pazīme, kas uz ko norāda; vardi.tsv znak = sign, namig = hint
+b1:22	pokazati • navesti	P	indicate = norādīt, parādīt; „navesti” viens pats ir tikai minēt; vardi.tsv pokazati
+b1:23	družinski član • svojec	P!	family member burtiski = ģimenes loceklis; „svojec” ir tuvinieks; vārdkopa šķirklī nav atrasta
+b1:67	odstraniti • sneti	P	remove galvenā nozīme; Vikivārdnīca remove → odstraniti
+b1:74	odsek • etapa • del	R!	trūka „stage” (posms ceļā, laikā); etapa: tikai rakstība sl_SI
+b1:75	prepisati • kopirati	P	„odpisati” = norakstīt parādu, atrakstīt; trūka kopēt; vardi.tsv, Vikivārdnīca copy → kopirati
+b1:87	obiskati	N	„opraviti” (veikt) viens pats nav pay a visit
+b1:89	menjavati se • izmenjevati se	F!	„izmenjevati” bez „se” = apmainīt; vajadzīgs atgriezeniskais; šķirklis ar „se” nav atrasts
+b1:96	vena • krvna žila	R	jāsedz abi angļu vārdi; Vikivārdnīca vein → vena, blood vessel → krvna žila
+b1:106	urgentni oddelek • ambulanta	P!	emergency department ir nodaļa, nevis palīdzība; vārdkopa šķirklī nav atrasta (sinonīms urgenca)
+b1:116	povezati • navezati	P	link = savienot; „navezati” tikai piesiet, nodibināt; Vikivārdnīca link → povezati
+b1:117	zalet	N	„poskus” (mēģinājums) ir tikai vācu Anlauf; vardi.tsv zalet = run-up
+b1:130	predlagati	N	„spodbuditi” = pamudināt, nav propose; vardi.tsv predlagati = propose
+b1:138	očitno • kot kaže	P!	apparently = kā šķiet; „očitno” ir tuvāk „acīmredzami”; frāze šķirklī nav atrasta
+b1:141	zapisati • zabeležiti	P	„pisati” = rakstīt vispār; vardi.tsv zapisati = write down, zabeležiti = log
+b1:158	pogon • gonilna sila	R!	trūka „driving force”; vārdkopa šķirklī nav atrasta
+b1:207	komentirati • izraziti se	P!	comment = komentēt; „izjaviti” = paziņot; komentirati: tikai rakstība sl_SI
+b1:209	razgled • možnost	R	secība pēc angļu ieraksta: vispirms skats, tad izredzes; vardi.tsv razgled = view
+b1:212	izgovoriti • izgovarjati	N	„izreči” = izteikt; Vikivārdnīca pronounce → izgovarjati, izgovoriti
+b1:213	izdati • razstaviti	R!	trūka „exhibit”; razstaviti vardi.tsv ir tikai „izjaukt”, izstādīšanas nozīme jāapstiprina
+b1:222	pokazati osebni dokument • izkazati se (z dokumentom)	P!	„izkazati se” vienam pašam = sevi parādīt; vārdkopa šķirklī nav atrasta
+b1:229	avtomobilska dirka	F	angliski vienskaitlis (a motor race); vardi.tsv dirka = race
+b1:236	tram • nosilec	P	„bruno” = apaļkoks; Vikivārdnīca beam → tram, girder → nosilec
+b1:259	potreba • zahteva	A	Vikivārdnīca requirement → zahteva, potreba
+b1:267	potreti • tlačiti	P	depress = nomākt garīgi; vardi.tsv potreti = get down (nomākt); „obremenjevati” = apgrūtināt
+b1:275	zdravstveno stanje • počutje	P!	state of health = veselības stāvoklis; „počutje” ir pašsajūta; vārdkopa šķirklī nav atrasta
+b1:293	spremljevalec • tovariš	A	companion arī biedrs; Vikivārdnīca companion → tovariš, spremljevalec
+b1:294	spremljava	N	„spremstvo” ir pavadoņi, svīta; te tikai mūzikas pavadījums
+b1:314	sekirica	P!	hatchet = mazs cirvis; „sekira” ir cirvis (axe); sekirica: tikai rakstība sl_SI
+b1:323	pristopiti • včlaniti se • pridružiti se	A	join; vardi.tsv pridružiti se = join
+b1:335	katerikoli • poljuben	A	any = jebkurš; vardi.tsv katerikoli
+b1:360	gorska železnica	N	„žičnica” = trošu ceļš, nav railway
+b1:370	slavna osebnost • zvezdnik	P!	„slava” = slava, nevis cilvēks; vārdkopa šķirklī nav atrasta
+b1:375	dobiti • priskrbeti	A	obtain = iegūt; Vikivārdnīca obtain → dobiti
+b1:389	dobiti • priskrbeti	P	„oskrbeti” = apgādāt; get hold of = dabūt; vardi.tsv dobiti
+b1:415	bula	N	„udrtina” = iespiedums; te uztūkums; vardi.tsv bula = bump
+b1:430	zavesten • pri zavesti • nameren	A	trūka „pie samaņas”; vardi.tsv pri zavesti = conscious
+b1:431	označevati • pomeniti	P!	denote ir ilgstošs (apzīmē); „označiti” = atzīmēt; pomeniti ir vardi.tsv, označevati nozīme nav salīdzināta
+b1:432	izraz • ime	P	„oznaka” = apzīmējums, marķējums; vardi.tsv izraz = term
+b1:433	prejemati • vseliti se	R!	trūka „move into”; vseliti se: tikai rakstība, tāpat b1:724
+b1:452	spraviti v zadrego • osramotiti	P	embarrass = samulsināt; vardi.tsv spraviti v zadrego = embarrass
+b1:455	sečni mehur • žulj • mehur (na koži)	R	jāsedz abi; Vikivārdnīca urinary bladder → sečni mehur, blister → žulj
+b1:477	vrtalnik • sveder	A	drill = arī urbjmašīna; vardi.tsv, Vikivārdnīca vrtalnik = drill
+b1:524	mesna kroglica • polpeta	P!	meatball = gaļas bumbiņa; „polpeta” ir plakana kotlete; vārdkopa šķirklī nav atrasta
+b1:546	kratek videoposnetek • sponka	A	trūka īsā video nozīmes; vardi.tsv videoposnetek
+b1:564	vključno z • med drugim	P!	vajadzīgs prievārds (including); „med njimi” = starp tiem; vključno z: tikai rakstība sl_SI
+b1:570	pogrniti mizo	P	„pokriti” = apsegt; vardi.tsv „pogrniti mizo”, Vikivārdnīca set → pogrniti
+b1:610	po trije • v troje	P!	in threes = pa trim, trijatā; „vsi trije” = visi trīs; frāzes šķirklī nav atrastas
+b1:627	pasti (na izpitu)	P	bez precizējuma „pasti” = krist (sk. b1:88)
+b1:679	enota	N	„enotnost” = vienotība (unity); Vikivārdnīca unit → enota
+b1:682	dohiteti	N	„pridobiti” = iegūt; vardi.tsv dohiteti = catch up
+b1:686	bolj ali manj • kolikor toliko	P!	„precej” = diezgan; frāze šķirklī nav atrasta
+b1:694	prihodek • dohodek	F	skaitlis nesaskanēja (vienskaitlis • daudzskaitlis); Vikivārdnīca dohodek
+b1:700	oprema	N	„ustanova” = iestāde, ir tikai vācu Einrichtung
+b1:701	uporaba • vložek (pri igri)	R	trūka „stake”; „zavzetost” = dedzība; vardi.tsv vložek = stake
+b1:702	zabiti	N	„razbiti” = sasist
+b1:708	razporediti • uporabiti	P!	deploy (karaspēku, darbiniekus); „vstaviti” = ievietot; vardi.tsv razporediti = arrange, karaspēka lietojums jāapstiprina
+b1:711	vtakniti (v vtičnico) • priključiti	P	„spraviti” = nolikt; vardi.tsv priključiti = connect
+b1:717	pojaviti se • prispeti	A	vardi.tsv pojaviti se = turn up
+b1:733	beljakovina	N	„beljak” = olas baltums; Vikivārdnīca protein → beljakovina
+b1:753	proti	N	towards = virzienā uz; „nasproti” = pretī; Vikivārdnīca to (in the direction of) → proti
+b1:764	razvijati • razvijati se	A	develop arī attīstīties; vardi.tsv razvijati se = develop
+b1:788	zgrabiti • prijeti • polastiti se	A!	trūka „sagrābt varā”; polastiti se: tikai rakstība sl_SI
+b1:795	izjava	N	„razlaga” = skaidrojums; Vikivārdnīca declaration → izjava
+b1:824	pridelek • donos	P	„dobiček” = peļņa; vardi.tsv pridelek, donos = yield
+b1:831	razširiti • razširiti se	A	expand arī izplesties; vardi.tsv razširiti se
+b1:839	precej • kar nekaj	P!	quite a few = diezgan daudz; „nekateri” = daži; „kar nekaj” šķirklī nav atrasts
+b1:850	dodatno • posebej	F	vajadzīgs apstākļa vārds, nevis īpašības vārds; vardi.tsv dodatno, posebej
+b1:853	zdravnik specialist	P	„specialist” viens pats ir jebkurš speciālists; vardi.tsv zdravnik specialist
+b1:855	brez okusa • dolgočasen	R	bland (ēdiens) trūka; „pust” = liess, tukšs; vardi.tsv brez okusa = tasteless
+b1:922	krilo	N	„klavir” ir tikai vācu Flügel; Vikivārdnīca wing → krilo
+b1:927	plima	N	„poplava” = plūdi; Vikivārdnīca high tide → plima
+b1:937	nadaljevati	N	„odpeljati se” = aizbraukt, tikai vācu fortfahren
+b1:948	neznanec • tujec	P	nepazīstams cilvēks; „tujec” galvenokārt ārzemnieks; vardi.tsv neznanec = stranger
+b1:956	fronta	N	„pročelje” = fasāde; vardi.tsv fronta = front
+b1:957	mraz • zmrzal	P	„pozeba” = sala bojājums augiem; Vikivārdnīca frost → mraz, zmrzal
+b1:1007	množica • gneča	P	crowd = pūlis; vardi.tsv, Vikivārdnīca množica = crowd
+b1:1019	zamrzovalnik (v hladilniku)	P	nodalījums ledusskapī, nevis atsevišķa saldētava; Vikivārdnīca freezer (part of a refrigerator) → zamrzovalnik
+b1:1025	trenutno • zdaj	F	„sedanji” ir īpašības vārds; vardi.tsv trenutno, zdaj
+b1:1037	duhoven • duševen • umski	R	trūka „spiritual”; Vikivārdnīca spiritual → duhoven, mental → duševen
+b1:1093	oblikovati • načrtovati	A	design ir arī projektēt, izplānot; vardi.tsv načrtovati
+b1:1101	nasilje	N	oblast = vara, ne vardarbība; LV vardarbība
+b1:1105	dobiček	N	dobitek = laimests; domāta peļņa
+b1:1106	prepričan • gotov	P	certain = pārliecināts; vardi.tsv prepričan = certain
+b1:1137	grafiti	P!	grafit vienskaitlī ir arī grafīts; graffiti = grafiti; rakstība sl_SI, nozīme vārdnīcā nav
+b1:1144	ročaj • držaj	N	prijem = tvēriens, ne rokturis; vardi.tsv držaj
+b1:1146	oglje	P	charcoal ir kokogles vispār, ne tikai grilam; Vikivārdnīca SL oglje
+b1:1165	posestvo	N	dobrina = labums, prece; domāts lauku īpašums; DUBL posestvo
+b1:1169	pramen las	P	šop = kušķis; vardi.tsv pramen las = lock
+b1:1176	padati (o toči)	F	„padati toča” nav gramatiski; toča pada; vardi.tsv padati
+b1:1182	s krajšim delovnim časom	P	polovični = tieši pusslodze; part-time ir jebkurš nepilns laiks; vardi.tsv krajši
+b1:1189	oven	P	ram = nekastrēts auns; koštrun = kastrēts; vardi.tsv oven = ram
+b1:1194	prijem • tehnika	P	gib = kustība, ne paņēmiens; Vikivārdnīca: technique = tehnika
+b1:1195	dejanje	N	dogajanje = norise, sižets; domāta rīcība
+b1:1213	stopnišče	P	veža un hodnik = priekštelpa, gaitenis; vardi.tsv un Vikivārdnīca SL stopnišče = staircase
+b1:1224	sponka (za spenjač)	P	citādi sajaucas ar papīra saspraudi (b1:1512); vardi.tsv spenjač = stapler
+b1:1226	nepoškodovan • cel	P!	zdrav = vesels (par veselību); domāts nebojāts; rakstība sl_SI
+b1:1237	vesel	N	jasen = skaidrs, gaišs; merry = jautrs
+b1:1245	sem	N	bliže = tuvāk; domāts šurp
+b1:1253	priti sem	P	come here, ne tikai come; DUBL priti sem
+b1:1262	v ta namen	N	k temu, poleg tega = pie tā, turklāt; vardi.tsv namen = purpose
+b1:1268	ovirati	N	preprečiti = novērst pilnībā; hamper = traucēt
+b1:1288	najvišji	N	skrajno ir apstākļa vārds „ārkārtīgi”
+b1:1301	poleno • hlod	A	log ir arī baļķis; vardi.tsv hlod = log
+b1:1305	gej • homoseksualni moški	X	neitrāls mūsdienu vārds; vardi.tsv gej, Vikivārdnīca SL
+b1:1324	lupina • tulec	P	strok = pāksts, ne čaula; vardi.tsv lupina = shell
+b1:1339	z njene strani • z njihove strani	R	trūka „for their part”
+b1:1349	utelešenje	N	simbol nav epitome; Vikivārdnīca: embodiment = utelešenje
+b1:1368	domača država • domovina	P	notranjost države = valsts iekšiene (vācu Inland); vardi.tsv domač
+b1:1371	znotraj • v roku	A	trūka laika nozīmes; DUBL v roku; vardi.tsv rok
+b1:1379	proseč • moledujoč	P!	vztrajen, goreč = neatlaidīgs, dedzīgs; rakstība sl_SI, nozīme vārdnīcā nav
+b1:1382	brezhiben • delujoč	P!	nepoškodovan = nebojāts; domāts darba kārtībā; Vikivārdnīca brezhiben = bez defektiem, delujoč sl_SI
+b1:1427	vzklikanje • vriskanje	N	veselje = prieks, ne gaviļu saucieni; vardi.tsv vzklikati = cheer
+b1:1428	vzklikati • vriskati	N	radovati se = priecāties; vardi.tsv vzklikati = cheer
+b1:1436	odvetnik • pravnik	A	lawyer parasti = advokāts; vardi.tsv odvetnik = lawyer
+b1:1437	žirija • porota	A	trūka zvērināto tiesā; vardi.tsv porota = jury
+b1:1444	ekipa • kader	P	squad = komandas sastāvs, jedro = kodols vispār; vardi.tsv ekipa
+b1:1455	sobica	N	shramba = pieliekamais; rakstība sl_SI
+b1:1466	odvetniška pisarna	P	pisarna = jebkurš birojs; vardi.tsv odvetniški
+b1:1481	pacient z javnim zdravstvenim zavarovanjem	P	trūka „valsts veselības apdrošināšana”; vardi.tsv zavarovanje
+b1:1485	stožec	N	kegelj = ķeglis; domāta ģeometriska figūra
+b1:1486	igrati bowling	P!	kegljati = devītnieku ķegļi; rakstība bowling/bowling jāpārbauda (a2:278 ir „bowling”)
+b1:1497	jedro	N	koščica = augļa kauliņš; domāta centrālā daļa
+b1:1508	prevrniti • prevrniti se	A	trūka „apgāzties”
+b1:1510	zvezek za osnutke	P	osnutek = pats uzmetums, ne klade; vardi.tsv zvezek, osnutek
+b1:1522	krempelj	N	parkelj = pārnadža nags; domāts zvēra vai putna nags
+b1:1531	spona • priključna sponka	P!	objemka = apskava; clamp = spīle; spona sl_SI, nozīme vārdnīcā nav
+b1:1550	šelesteti • šumeti	N!	prasketati = sprakšķēt; domāta lapu, papīra čaukstēšana; rakstība sl_SI
+b1:1584	konzervirana hrana • konzerve	P	konzerva = viena bundža; vardi.tsv konzerva = tin, konzerviran
+b1:1589	plutovinast zamašek	P	domāts tieši korķa aizbāznis, citādi sakrīt ar stopper (b1:2105); Vikivārdnīca plutovina = cork
+b1:1608	motorni promet	P!	cestni promet = ceļu satiksme vispār; rakstība sl_SI, savienojums jāpārbauda
+b1:1612	peti (o petelinu) • kikirikati	P!	peti viens pats = dziedāt; kikirikati sl_SI, nozīme vārdnīcā nav
+b1:1621	močno kodrast • skodran	P!	sakrita ar curly (b1:1791); frizzy = ļoti sīki sprogains; skodran sl_SI, nozīme vārdnīcā nav
+b1:1633	prečkati • križati	P	galvenā nozīme „šķērsot” pirmā; vardi.tsv prečkati = cross
+b1:1637	kriminalen • zločinski	A!	criminal = noziedzīgs; rakstība sl_SI
+b1:1680	ovinek • zavoj	N	krivulja = līkne; domāts ceļa līkums; Vikivārdnīca bend = zavoj
+b1:1683	kratkoročen	N	„za kratek čas” nav īpašības vārds un ir lieks
+b1:1688	udoben • prijeten	P	mehak = mīksts; vardi.tsv udoben = snug
+b1:1698	odstranjevalec laka za nohte	P	trūka „nagu”; vardi.tsv noht
+b1:1718	podeželska cesta	P	regionalna = ceļa kategorija; Vikivārdnīca country = podeželski
+b1:1730	uta • senčnica	P	lopa = nojume, šķūnis; Vikivārdnīca gazebo = senčnica, uta
+b1:1745	glina • ilovica	P	clay = glina, ilovica = smilšmāls; Vikivārdnīca SL glina = clay
+b1:1758	laneno platno	P!	platno viens pats sakrīt ar canvas (b1:1759); rakstība sl_SI lanen
+b1:1782	leva roka • levica	P	levica ir arī politiskie kreisie; vardi.tsv roka = hand
+b1:1797	žreb • usoda	P	srečka = loterijas biļete; vardi.tsv žreb = lot
+b1:1804	srečka • loto listek	P!	loto listek = tikai skaitļu loto; srečka vardi.tsv (nozīme nav salīdzināta, sk. loterijas biļete)
+b1:1811	pljučno krilo • pljuča	P!	pljuča = abas plaušas; a lung = viena; savienojums jāpārbauda
+b1:1814	suh • vitek • pust (o mesu)	A	trūka liesas gaļas; mršav = izkāmējis; vardi.tsv pust = lean
+b1:1818	prvi maj • praznik dela	P	May Day ir svētki, ne svinēšana; vardi.tsv praznik
+b1:1834	pokrita tržnica	P	tržnica var būt arī zem klajas debess; vardi.tsv tržnica, pokrit
+b1:1851	medel • mat	R	moten = duļķains; trūka matt; Vikivārdnīca matte = mat, vardi.tsv medel = dull
+b1:1882	vzeti s seboj	P	imeti s seboj = būt līdzi; vardi.tsv vzeti = take
+b1:1884	usmiljenje • pomilovanje	P!	sakrita ar sympathy (b1:1883); vardi.tsv usmiljenje = pity
+b1:1888	na sredini	P	sredi prasa ģenitīvu un sakrīt ar in the middle of (b1:1369); vardi.tsv sredina
+b1:1890	ustrahovanje • trpinčenje • mobing	P	bullying nav tikai darbā; Vikivārdnīca bullying = ustrahovanje
+b1:1892	mobilno omrežje	P	telefonija = nozare, ne tīkls; vardi.tsv omrežje = network
+b1:1909	jutranja halja • kopalni plašč	A!	bathrobe = peldmētelis; kopalni, plašč sl_SI, savienojums jāpārbauda
+b1:1942	povpraševanje	N	poizvedba = uzziņas pieprasījums; vardi.tsv povpraševanje = demand
+b1:1960	narkoza • anestezija	A	trūka tiešā atbilstme; DUBL anestezija; rakstība sl_SI
+b1:1998	trezen	N	tešč = tukšā dūšā; Vikivārdnīca sober = trezen
+b1:2014	sveže pečen	P	īsāks, īpašības vārds; svež iz pečice nav lietojams kā īpašības vārds; vardi.tsv sveže
+b1:2015	očiten	N	očitno ir apstākļa vārds; Vikivārdnīca SL očiten = evident
+b1:2027	olimpijske igre • olimpijada	P	Olympic Games tiešā atbilstme; vardi.tsv (teikums) olimpijske igre
+b1:2052	nezgoda • nevšečnost	N!	okvara = tehnisks bojājums; vardi.tsv nezgoda
+b1:2055	tank	N	oklep = bruņas; vardi.tsv tank = tank
+b1:2074	krznen plašč	P	krzno = kažokāda; vardi.tsv krznen, plašč
+b1:2076	avtobus na krajši redni progi	P!	avtobusni prevoz = pārvadājumi, krožni = pa apli; vajag autobusu starp divām vietām
+b1:2098	negovati • skrbeti za	F	skrbeti bez „za” = uztraukties; vardi.tsv skrbeti = worry
+b1:2105	čep • zamašek	P	stopper ir jebkurš aizbāznis; vardi.tsv čep = plug
+b1:2107	mozolj	N	ogrc = melnais punkts (blackhead); Vikivārdnīca pimple = mozolj
+b1:2109	pikanten • pekoč	A	spicy parasti = ass; vardi.tsv pekoč = spicy
+b1:2117	po načrtu	N	načrten ir īpašības vārds
+b1:2118	načrtovan • načrten • sistematičen	R!	trūka planned un systematic; reden = regulārs; vardi.tsv načrtovan
+b1:2142	bobneti • ropotati	P	rumble = dobja dunoņa; ropotati viens = grabēt (rattle b1:1546); vardi.tsv bobneti
+b1:2147	denarno nakazilo • poštna nakaznica	R	trūka money transfer; vardi.tsv nakazilo
+b1:2151	sijajen • veličasten • razkošen	A!	splendid ir arī lielisks; rakstība sl_SI
+b1:2159	tisk	N	stiskalnica = spiede (ierīce); domāta prese
+b1:2164	vaja (pred nastopom)	N	preizkus, vzorec = pārbaude, paraugs; Vikivārdnīca rehearsal = vaja
+b1:2173	letak • prospekt	P	leaflet = lapiņa; Vikivārdnīca flyer = letak
+b1:2176	odstotni delež • odstotek	N	odstotna stopnja = likme; vardi.tsv odstoten, delež
+b1:2177	poskusna doba • poskusno obdobje	P!	čas preizkusa ir kalks; savienojums jāpārbauda
+b1:2214	hiter	N	hitro ir apstākļa vārds
+b1:2250	referat • predstavitev	R	trūka presentation; vardi.tsv predstavitev
+b1:2277	jahanje • konjeništvo	P!	horse riding = jāšana; jahanje sl_SI, no jahati
+b1:2278	dražiti (kožo, oči)	N	mikati = vilināt; vardi.tsv dražiti = irritate (ādu)
+b1:2281	vložiti reklamacijo • pritožiti se	P!	reklamirati vispirms = reklamēt; reklamacija sl_SI, savienojums jāpārbauda
+b1:2283	snemalnik • magnetofon	R	predvajalnik = atskaņotājs; Vikivārdnīca tape recorder = magnetofon
+b1:2284	rektor	N	ravnatelj = skolas direktors; domāta augstskola
+b1:2285	relativen	N	razmeroma ir apstākļa vārds; vardi.tsv relativen
+b1:2289	hiter motorni čoln • gliser	P!	dirkalni = tikai sacīkšu; gliser sl_SI, nozīme vārdnīcā nav
+b1:2315	boj • borba	P	rokoborba ir sporta cīņa, šeit cīņa/pūles; vardi.tsv, en struggle
+b1:2319	curljati • počasi teči	P	teči vien = tecēt, trūka „lēni”; curljati jau bija, počasi vardi.tsv
+b1:2323	razpoka	N	raztrganina = plīsums audumā, brūcē
+b1:2328	cev • pečica	R	trūka oven; vardi.tsv
+b1:2335	pražiti	N	opeči = apcept, apdedzināt; pražiti = roast, vārdnīca
+b1:2340	sunek • trzaj	R!	jerk • jolt; trzaj tikai rakstība
+b1:2352	vzklik • klic	R	shout • call; vardi.tsv
+b1:2357	ruševine • razvaline	F	angļu vārds daudzskaitlī; ruševine = ruins vardi.tsv
+b1:2360	ogled mesta • ogled znamenitosti	P	krožna vožnja = brauciens pa apli, ne apskate; ogled, znamenitost vardi.tsv
+b1:2369	setev	N	seme = sēkla
+b1:2373	legenda • pripovedka	A	legend; en legend: legenda; bajka = mīts, pasaka
+b1:2384	reševalec	N	bolničar = sanitārs slimnīcā/armijā
+b1:2395	rob • zarob	P!	obšiv = apšuvums, apmale; hem = atlocīta un piešūta mala; zarob nav sl_SI
+b1:2396	zarobiti • obrobiti	P!	hem = atlocīt un piešūt malu; obšiti = apšūt; zarobiti tikai rakstība
+b1:2428	škiliti • pripreti oči	A!	trūka „samiegt acis”; pripreti tikai rakstība
+b1:2437	ošteti • oštevati	P	zmerjati = lamāt, apsaukāt; en scold: ošteti, oštevati
+b1:2452	gibka cev	P!	cev = jebkura caurule (b1:2327 pipe); vajag lokano; gibek tikai rakstība
+b1:2454	prikrasti se • tihotapiti se	P!	plaziti se = rāpot (crawl); tihotapiti se tikai rakstība
+b1:2459	sprehajati se	N	postopati = slaistīties; en stroll: sprehajati se
+b1:2461	zalučati • zagnati	P!	metati = vienkārši mest; „ar spēku” nozīmi pārbaudīt
+b1:2462	splavnica	P	zapornica = barjera, aizvars; slūžas kuģiem = splavnica, vardi.tsv (lock)
+b1:2464	garderobna omarica • omarica za prtljago	P!	trūka vispārīgās nozīmes (locker skolā, zālē); omarica vardi.tsv
+b1:2467	reža • zareza	R!	slot • slit; zareza = iegriezums, nozīmi pārbaudīt
+b1:2474	izmuzniti se • smukniti ven	P!	zdrsniti = paslīdēt; izmuzniti se tikai rakstība
+b1:2525	biti kriv	P	angļu darbības vārds; kriv = vainīgs, vārdnīca (guilty)
+b1:2558	žulj (otrdela koža)	P	žulj vien ir arī blister (vardi.tsv); vajag sacietējušo ādu
+b1:2562	goljufati • vrteti se v glavi	N	lagati = melot, ne cheat
+b1:2586	žičnica • vzpenjača	R!	trūka cable railway (DUBL vzpenjača); nozīmi pārbaudīt
+b1:2626	toniti • upadati	R	sink • fall; trūka „kristies”; upadati vardi.tsv (decline)
+b1:2632	sestanek • seja	R	trūka meeting; vardi.tsv
+b1:2659	tako ... kot tudi	F	divdaļīgs saiklis both ... and, bez daudzpunktes nesaprotams
+b1:2661	stolpec	N	razpoka = plaisa, nav column
+b1:2664	raztegniti • napeti	P	trūka „pagarināt”; raztegniti = stretch vardi.tsv
+b1:2668	smešen • zabaven	P	funny = smešen, vardi.tsv; šaljiv = jokains, jokdarīgs
+b1:2676	obedovati • jesti	P!	dine = ieturēt maltīti, ne vienkārši ēst; obedovati jau bija, nozīmi pārbaudīt
+b1:2683	repertoar	N	spored = programma
+b1:2694	ordinacijski čas	N	uradne ure = iestādes darba laiks, ne ārsta
+b1:2702	gazirana mineralna voda	P!	trūka „gāzēts” (b1:3567 mineralna voda); gaziran tikai rakstība
+b1:2712	želo	N	bodica = dzelksnis, ērkšķis; želo = stinger, vārdnīca
+b1:2718	deblo	N	rod = cilts, ģints; en trunk: deblo
+b1:2720	stanje	N	stojnica = tirgus stends; en state: stanje
+b1:2730	bosti • zabosti	P!	stab = iedurt; zbosti = sadurt, saspraust; zabosti tikai rakstība
+b1:2736	lončenina • keramika	P!	fajansa = tikai fajanss; lončenina = māla trauki, tikai rakstība
+b1:2746	stevardesa • stevard	P	abi dzimumi; en flight attendant: stevard
+b1:2755	kemični svinčnik • pisalo	P	svinčnik = zīmulis; vardi.tsv (pen)
+b1:2756	ustanoviti	N	podariti = uzdāvināt
+b1:2762	vzdušje • razpoloženje	P!	vietas noskaņa = vzdušje, razpoloženje ir vairāk cilvēka garastāvoklis; vzdušje tikai rakstība
+b1:2777	žarek	N	curek = šķidruma strūkla; en ray, beam: žarek
+b1:2780	napet • čvrst	N	strog = stingrs (strict)
+b1:2888	naslov • naziv	P	trūka personas tituls; en title: naziv
+b1:2893	ton	P	zvok = skaņa (sound); ton vardi.tsv
+b1:2932	gledališka skupina • vojaška enota	R	trūka military unit; vojaški, enota vārdnīcā
+b1:2942	prečkanje (morja, reke)	P!	prevoz = pārvadāšana; prečkanje jau bija, nozīmi pārbaudīt
+b1:2955	oris • kratek pregled	P	pregled vien = overview (b1:2940); oris = outline vardi.tsv
+b1:2969	ravnanje	N	druženje = biedrošanās; ravnanje vardi.tsv
+b1:2971	ravnati	N	obiti = apiet apkārt
+b1:3016	nastaniti	N	spraviti = nolikt, dabūt iekšā
+b1:3019	zabavati	N	vzdrževati = uzturēt; vardi.tsv (entertain)
+b1:3029	nedaleč od	F	angļu prievārds; vajag od
+b1:3030	slabo vreme	P	neurje = negaiss, vētra; vreme vardi.tsv
+b1:3031	ki se slabo počuti • bolan	F	bija apstākļa vārdi, vajag īpašības vārdu; bolan vardi.tsv (sick)
+b1:3042	obveza • združenje	R	trūka association; abi vardi.tsv
+b1:3058	društvo • klub	R	trūka club; klub vardi.tsv
+b1:3060	zasledovati • preganjati	R	trūka persecute; en persecute: preganjati
+b1:3073	voziti (po voznem redu)	N	občevati = sazināties, uzturēt sakarus; voziti = run (autobusi) vardi.tsv
+b1:3100	odložiti • preložiti	P	premakniti = pārbīdīt; odložiti = put off vardi.tsv
+b1:3103	prepričati se • zavarovati se	R	trūka make certain; prepričati se arī b1:2960
+b1:3135	večkraten • večkrat	F!	multiple = īpašības vārds, pogosto = bieži; večkraten tikai rakstība
+b1:3180	tovorni vagon	P	preču vagons; tovoren, vagon vardi.tsv
+b1:3199	vodovodna cev	P	vodovod = visa ūdensapgādes sistēma; vodovodne cevi vardi.tsv teikumā
+b1:3217	zavrniti • odkloniti	P	upirati se = pretoties; abi vardi.tsv (refuse)
+b1:3219	brendi • vinjak	P!	konjak = tikai konjaks; brendi nav sl_SI, pārbaudīt rakstību (brandy/brendi)
+b1:3221	kazati • pokazati	P	napotiti = nosūtīt; en point: kazati
+b1:3223	širjava • prostranstvo	P!	širina = platums, daljava = tāle; jaunie tikai rakstība
+b1:3234	obrniti se • obrniti se na (koga)	R	trūka turn to; atšķirt no b1:2967
+b1:3237	delo (umetniško, književno)	N	tovarna = rūpnīca; precizējums pret a1:42 delo
+b1:3244	zahodni • zahodno od	R	trūka west of; vardi.tsv
+b1:3254	kako daleč • v kolikšni meri	P	koliko = cik daudz; daleč vardi.tsv
+b1:3279	dodatna oprema • dodatki	P!	pribor = piederumu komplekts; trūka modes aksesuāri; dodatki šajā nozīmē jāpārbauda
+b1:3291	povezava • zveza	N	sobesedilo = konteksts; zveza = link vardi.tsv
+b1:3361	dvigniti (denar)	P	dvigniti vien = pacelt; denar vardi.tsv
+b1:3370	polnilna baterija • akumulator	P!	baterija vien = jebkura baterija; polnilen tikai rakstība
+b1:3377	nositi • imeti na sebi	A	wear = nositi, vardi.tsv
+b1:3381	pridobiti • nabaviti	A	acquire = pridobiti, vārdnīca
+b1:3385	zahtevek • pravica	A	claim = arī tiesības uz ko; vardi.tsv
+b1:3392	zbuditi se • zbuditi	A	wake up arī pārejošs; DUBL
+b1:3399	začasni delavec	P	pomožni delavec = palīgstrādnieks; en temporary: začasen
+b1:3421	potrditev • potrdilo	P	potrdilo = izziņa, kvīts; potrditev = confirmation vardi.tsv
+b1:3423	oskrbovalec • negovalec	P!	skrbnik = arī aizbildnis, pārvaldnieks; jaunie tikai rakstība
+b1:3431	samopostrežni bife • bife	P!	trūka bufete stacijā; miza = tikai galds; nozīmi pārbaudīt
+b1:3434	Bundesrat (nemški zvezni svet)	P!	jāpatur nosaukums (NOZĪME)
+b1:3435	Bundestag (nemški parlament)	P!	jāpatur nosaukums (NOZĪME)
+b1:3461	sprostitev • oddih	A	en relaxation: sprostitev; DUBL
+b1:3462	povečanje • povišanje	A	increase = povečanje, vardi.tsv
+b1:3463	biti prehlajen	F	angļu darbības vārds
+b1:3472	biti določen	P	be fixed = būt noteiktam; biti gotovo = būt droši zināmam; določen DUBL/nedoločen b1:2990
+b1:3491	odobriti • pooblastiti	A	en authorize: pooblastiti; DUBL
+b1:3514	vključno z	F	angļu prievārds; vajag z
+b1:3519	enkrat • nekoč	P!	nekoč galvenokārt = reiz (once); sometime = kaut kad, arī nākotnē; pārbaudīt enkrat
+b1:3531	pivnica • pub	P	gostilna = restorāns, viesu nams (b1:990); en pub: pivnica
+b1:3536	porabiti • zaužiti	P!	uživati = baudīt; porabiti vardi.tsv, zaužiti tikai rakstība
+b1:3550	enciklopedija	P	leksikon = šaurāks; en encyclopedia: enciklopedija
+b1:3554	opomnik • opomin	P	opomin = tikai brīdinājums par parādu; en reminder: opomnik
+b1:3593	na splošno • v celoti	F!	pavšalen ir īpašības vārds un cita nozīme; izteicienus pārbaudīt
+b1:3631	nenaden strah	P	„strah” = bailes vispār, te pēkšņs izbīlis; nenaden = sudden mūsu vārdos
+b1:3640	tako da • da bi	A	trūkst nolūka nozīmes (so that = lai); rakstība sl_SI
+b1:3659	plačilni nalog (za nepravilno parkiranje)	P	plačilni nalog ir jebkurš soda rīkojums; precizēts; parkiranje: mūsu vārdos
+b1:3674	delo s krajšim delovnim časom	P	work = darbs, ne tikai darba laiks; tie paši vārdi
+b1:3706	dokumenti • dokumentacija	P	documents = dokumenti; dokumentacija ir kopums; a2:348 dokument
+b1:3727	delo s polnim delovnim časom	P	work = darbs, ne tikai darba laiks; tie paši vārdi
+b1:3729	pričakovan • predviden	F	„predvidoma” ir apstākļa vārds, vajag īpašības vārdu; abi mūsu vārdos
+b1:3740	začeti delovati • učinkovati	P	take effect = sākt iedarboties; delovati = darboties; učinkovati mūsu vārdos
+b1:3750	o čem • za kaj	P	about what = par ko (runā); „za kaj” der tikai pie „gre”
+b1:3755	besen	P!	furious stiprāks par jezen (angry); rakstība sl_SI, nozīmi (nikns) pārbaudīt
+b1:3768	potrdilo • certifikat	A	apliecība = potrdilo (DUBL); potrdilo mūsu vārdos
+b1:3775	dodeliti • razvrstiti	P	prirediti = sarīkot, pielāgot; assign = piešķirt, iedalīt; abi mūsu vārdos
+b1:3780	odgovoren • pristojen	P	responsible galvenā nozīme odgovoren; Vikivārdnīca responsible → odgovoren
+b1:3788	pregledati • preveriti	A	examine = apskatīt, izskatīt; pregledati mūsu vārdos
+b2:5	ugovarjati • biti v nasprotju z	P	otra nozīme: būt pretrunā; nasprotje mūsu vārdos
+b2:9	akt • spis • dokument	P	act • document: dejanje = rīcība (b1:2845); dokument a2:348
+b2:17	navesti • citirati	N	voditi = vadīt, angļu cite tā nav; citirati mūsu vārdos
+b2:19	ukrepati proti	P	tikati se, napasti ir vācu angehen; ukrepati = act mūsu vārdos
+b2:22	vsakovrsten • vsakršen	F!	„marsikaj” ir vietniekvārds, vajag īpašības vārdu; rakstība sl_SI, vsakovrsten nozīmi pārbaudīt
+b2:25	začeti se • na silo odpreti	P	break open = uzlauzt ar spēku; načeti = iesākt (klaipu)
+b2:32	dvignjen • zvišan	P	raised = arī fiziski pacelts; dvignjen mūsu vārdos
+b2:35	zavrniti	P	darāmā kārta: turn down = noraidīt; mūsu vārdos turn down → zavrniti
+b2:41	slabšalen • omalovažujoč	P	odklonilen = noraidošs; derogatory = nievājošs; slabšalen mūsu vārdos
+b2:42	odposlati • odpraviti	N	postreči (apkalpot), odsloviti (atlaist) nav dispatch; odposlati mūsu vārdos
+b2:44	razen	N	„ne glede na” = neatkarīgi no, nevis izņemot
+b2:49	prisluškovati (po telefonu) • namestiti prisluškovalno napravo	R!	bug = noslēpt mikrofonu; rakstība sl_SI, vārdkopu prisluškovalna naprava pārbaudīt
+b2:50	preusmeriti • izpeljati	P	divert = novirzīt citur; odvajati = novadīt (ūdeni); preusmeriti mūsu vārdos
+b2:59	odsekati	N	odbiti, zavrniti ir vācu abschlagen
+b2:62	prepis	N	kopija nav transcript
+b2:69	nesreča • strmoglavljenje	P	arī auto avārija; nesreča = crash mūsu vārdos
+b2:71	odstraniti • ponositi	P	odnesti, podreti (nojaukt) lieki; odstraniti = clear, ponositi = wear out mūsu vārdos
+b2:72	odstopiti • prepustiti	N	oditi (aiziet) lieka
+b2:76	ljubezensko razmerje • afera	P	galvenā nozīme mīlas dēka; razmerje mūsu vārdos
+b2:80	afektiran • izumetničen	N	domišljav = iedomīgs, nav affected; izumetničen jau b2:898
+b2:86	približen	F	približno ir apstākļa vārds; Vikivārdnīca approximate → približen
+b2:100	pojasnilo • razlaga	N	informacija nav explanation; Vikivārdnīca explanation → razlaga
+b2:102	občutek za razdaljo	P	„oko” viens pats maldina; te attāluma novērtēšana; razdalja = distance
+b2:103	površnost • plitkost	P!	zunanjost = ārpuse; superficiality = paviršība; površnost mūsu vārdos, plitkost pārnestā nozīme jāpārbauda
+b2:105	izpostaviti • prekiniti	N	oporekati = iebilst, vācu aussetzen
+b2:107	izpreči • spočiti se	N	speljati = atņemt partneri; spočiti se paliek
+b2:111	iztekati • uhajati	N	izžarevati = izstarot, nav flow out
+b2:114	poteptati (ogenj) • izstopiti	P!	shoditi = iemīt (taku) vai sākt staigāt; poteptati rakstība sl_SI, lietojumu par uguni pārbaudīt
+b2:148	prizadeti • napasti	P	afflict = piemeklēt, skart; prizadeti mūsu vārdos
+b2:150	napredovanje	N	prevoz = pārvadāšana, vācu Beförderung
+b2:152	želeti si • poželeti	N	zahtevati = pieprasīt, nav desire
+b2:153	željan • vnet	N	radoveden = ziņkārīgs; vnet (dedzīgs) mūsu vārdos
+b2:161	denarni dodatek • subvencija	P	pomoč = palīdzība; allowance → dodatek, grant → subvencija mūsu vārdos
+b2:162	naključen • postranski	P!	incidental = nejaušs, mazsvarīgs; mimogrede ir apstākļa vārds; naključen apstiprināts, postranski nozīmi pārbaudīt
+b2:167	udeležiti se • prisostvovati	A!	trūkst attend = apmeklēt, piedalīties; rakstība sl_SI, nozīmi pārbaudīt
+b2:172	znova potrditi	P	re- = vēlreiz; potrditi jau b2:169
+b2:174	površina ceste • cestna prevleka	P	vozišče = brauktuve (b2:752); površina = surface Vikivārdnīcā
+b2:186	poimenovanje • oznaka	P	imenovanje = iecelšana amatā; oznaka mūsu vārdos
+b2:196	imenovati	N	poklicati = pasaukt, vācu berufen
+b2:203	žaliti • zmerjati • psovati	P	trūka insult = apvainot; Vikivārdnīca insult → žaliti
+b2:211	zaloga • inventar	N	obstoj = pastāvēšana, vācu Bestand
+b2:217	izpodbijati • zanikati	N	kriti = segt (izdevumus)
+b2:233	namakanje	N	namakalni sistem = irrigation system
+b2:234	prošnja za zaposlitev • prijava na delovno mesto	P	prijava, vloga vienas pašas nav par darbu
+b2:239	odnos • zveza	N	prevleka = pārvalks, vācu Bezug
+b2:246	prenesen • figurativen	N	slikovit = gleznains; te pārnesta nozīme
+b2:249	vez • povezanost	N	vezava = iesējums, vācu Bindung
+b2:255	izpraševalec • revizor	P!	preizkuševalec = testētājs; eksaminētājs = izpraševalec; rakstība sl_SI, nozīmi pārbaudīt
+b2:263	beliti • obledeti	N	pobledeti = nobālēt (par seju)
+b2:264	slepiti • zaslepiti	N	zavajati = maldināt
+b2:271	idiotski • neumen • bedast	P!	slaboumen = garīgi atpalicis, aizskarošs; bedast mūsu vārdos, idiotski rakstība sl_SI
+b2:279	močna krvavitev	N	bruhanje krvi = asins vemšana
+b2:295	ožganina • brazgotina od opekline	P!	burn mark = apdeguma pēda, ne tikai ādas apdegums; žig = iededzināta zīme; ožganina rakstība sl_SI, nozīmi pārbaudīt
+b2:309	dobeseden	F	dobesedno ir apstākļa vārds
+b2:310	grba	N	hrbet = mugura
+b2:311	ročaj • obešalnik	N	streme = kāpslis
+b2:381	tisti • tista	A	NOZĪME: vīriešu vai sieviešu dzimte; DUBL tista
+b2:384	tuja valuta • devize	P	foreign currency = ārvalstu valūta; Vikivārdnīca currency → valuta
+b2:385	devizni trg	P!	market = tirgus, ne birža (borza); trg = market, vārdkopu pārbaudīt
+b2:398	talna deska • predsoba	P	pod = grīda; floorboard = grīdas dēlis; predsoba = hall mūsu vārdos
+b2:434	siliti • priganjati	N	riniti = grūst, vācu drängen
+b2:435	umazanija • nesnaga	N!	gnoj = kūtsmēsli, blato = dubļi; nesnaga rakstība sl_SI, nozīmi pārbaudīt
+b2:443	prodreti • vztrajati pri	P	insist on = uzstāt uz; prodreti DUBL, vztrajati mūsu vārdos
+b2:457	zamolkel • zatohel	N	moreč = nomācošs
+b2:467	predelati • preštudirati	N	pregnesti = izmīcīt
+b2:468	temeljito • povsem	P	thoroughly = pamatīgi; vsekakor = katrā ziņā; temeljito mūsu vārdos
+b2:470	pregoreti • dogoreti	N!	prežgati = izdedzināt (pārejošs); dogoreti rakstība sl_SI, nozīmi (izdegt līdz galam) pārbaudīt
+b2:491	reaktivni motor	P!	pogon = piedziņa; engine → motor Vikivārdnīcā, vārdkopu pārbaudīt
+b2:493	enakovreden • enakopraven	A	līdztiesīgs (DUBL enakopraven)
+b2:507	neplačan • prostovoljen	P	brezplačen = bezmaksas (pircējam); neplačan mūsu vārdos
+b2:524	lastnoročno	F	vajag apstākļa vārdu; rakstība sl_SI
+b2:527	značilen • svojevrsten	P	nenavaden = neparasts (b1:3702); svojevrsten jau b2:528
+b2:536	utrpeti izgube	P	izgubiti = pazaudēt; utrpeti = sustain mūsu vārdos
+b2:537	vdreti • prodreti	N	poglobiti se = iedziļināties
+b2:549	prispeti • skrčiti se	P	come in par pastu = pienākt; pristati = piekrist lieka; prispeti mūsu vārdos
+b2:550	temeljit • podroben	N	dohodni = ienākošs
+b2:567	biti razumljiv • imeti smisel	P	make sense = būt jēgai; smisel mūsu vārdos
+b2:575	zareza • rez	N	prelomnica = pagrieziena punkts
+b2:577	priporočena pošta • priporočeno pismo	P	post = pasts, ne tikai vēstule
+b2:580	shraniti	N	vnesti podatke = ievadīt datus
+b2:589	vaditi	N	naučiti se = iemācīties, nav rehearse
+b2:605	nečimrn • domišljav	N	prazen = tukšs
+b2:613	biti ogorčen • ogorčiti se	N	upreti se = sacelties; otrādi nekā b2:639
+b2:614	ogorčenje	N	upor = dumpis
+b2:616	shajati brez • odreči se	P!	pogrešati = ilgoties, just trūkumu (b1:3718); shajati rakstība sl_SI, nozīmi pārbaudīt
+b2:618	porod • razrešitev	P	secība pēc angļu childbirth • release; Vikivārdnīca childbirth → porod
+b2:632	oslabiti	N	ovreči = atspēkot
+b2:638	vzeti ven • sklepati	N	odvzeti = atņemt
+b2:657	vnetje • vžig	P	secība pēc angļu inflammation • ignition
+b2:666	zdrobiti • potreti	P	zatreti = apspiest, izskaust; potreti = nomākt mūsu vārdos
+b2:669	naravni satelit	P	natural satellite = jebkuras planētas dabiskais pavadonis; naraven = natural
+b2:676	vzvišen • veličasten • izbočen	P	secība pēc angļu sublime • raised
+b2:683	odlok • uredba	N	odpust = atlaišana
+b2:688	ugasniti • prenehati veljati	P	expire = beigties (termiņam); zastarati = iestāties noilgumam; „prenehati” viens pats = beigt
+b2:691	ugotoviti • dognati	N!	preiskovati = izmeklēt (process), ascertain = noskaidrot; dognati Vikivārdnīcā fathom, nozīmi pārbaudīt
+b2:695	odprtje • otvoritev	N	razodetje = atklāsme
+b2:703	pojav • videz	N	prikazen = spoks, rēgs
+b2:705	do smrti pretepsti	P	ubiti = nogalināt vispār; pretepsti rakstība sl_SI
+b2:768	okvir • različica	P	version = različica mūsu vārdos un Vikivārdnīcā; ohišje = korpuss
+b2:780	okovi • verige	F	shackles daudzskaitlī, veriga vienskaitlī = viena ķēde
+b2:804	bežen • površen	N	hlapen = gaistošs (ķīmijā)
+b2:819	razmnoževati se	N	širiti se = izplatīties
+b2:828	rezkalo	N	te darbarīks; rezkar ir arī strādnieks
+b2:830	seveda • vendar	P	though = tomēr; vendar Vikivārdnīcā yet, though
+b2:837	brez odpovednega roka • takoj	F	takojšen ir īpašības vārds, vajag apstākļa vārdu
+b2:841	brezuspešen • jalov	P!	neploden vispirms = neauglīgs; te veltīgs; brezuspešen rakstība sl_SI, nozīmi pārbaudīt
+b2:843	podrediti se • upoštevati (pravila)	P	prilagoditi se = pielāgoties; upoštevati = observe mūsu vārdos
+b2:846	rojen vodja	N	vodja viens pats = leader
+b2:861	prehoden	N	izvedljiv = izpildāms
+b2:862	iskan	P	običajen = parasts; in demand = pieprasīts; iskan rakstība Pravopisā
+b2:873	vrsta	N	rod = ģints, zvrst = žanrs; Vikivārdnīca species → vrsta
+b2:880	spominjati se • počastiti spomin	N	nameravati = būt nodomājušam; počastiti mūsu vārdos
+b2:892	protiargument • ugovor	P	counterargument = protiargument; mūsu vārdos
+b2:895	primeren • dostojen • pripadajoč	P	secība pēc angļu proper • belonging to
+b2:902	dobre volje • dobro razpoložen	P	razpoložen viens pats var būt arī „slabo razpoložen”; volja = mood mūsu vārdos
+b2:912	zakonec • soprog • soproga	A	abi dzimumi (DUBL zakonec; soproga)
+b2:919	značaj • narava	N	duša = dvēsele
+b2:931	zadovoljstvo • zadoščenje	A	trūka galvenās nozīmes; Vikivārdnīca satisfaction → zadovoljstvo
+b2:934	znajti se • izteči se	P!	turn out = beigties kaut kā, ne tikai izdoties (posrečiti se); izteči se šajā nozīmē jāpārbauda
+b2:936	tiho • neslišno	F	neslišen ir īpašības vārds; tiho = quietly mūsu vārdos
+b2:945	ločenec • ločenka	A!	abi dzimumi; ločenka rakstība sl_SI, pārbaudīt
+b2:954	obrtniški pomočnik	P!	pomočnik = palīgs vispār, tovariš = biedrs; vārdkopu pārbaudīt
+b2:965	podrast • grmovje	P!	undergrowth = pamežs; podrast rakstība sl_SI, nozīmi pārbaudīt
+b2:971	s silo • nasilno	F	nasilen ir īpašības vārds
+b2:990	steklen • steklast	R!	glassy = stiklains; steklast rakstība sl_SI, nozīmi pārbaudīt
+b2:1024	resen • hud	P	pomemben = svarīgs; grave = smags; hud = serious mūsu vārdos
+b2:1030	čezmejni promet	P!	obmejni = pierobežas; cross-border = pāri robežai; čezmejen rakstība sl_SI, pārbaudīt
+b2:1039	tloris	N	oris = kontūra; Vikivārdnīca plan → tloris
+b2:1047	dobrota • prijaznost • kakovost	A	laipnība (DUBL); prijaznost = kindness mūsu vārdos
+b2:1068	vztrajen • trdovraten	N	trmast = stūrgalvīgs
+b2:1069	čepica • pokrov motorja	P	„pokrov” viens pats = vāks; te motora pārsegs; motor = engine
+b2:1084	brez državljanstva	P	nav pavalstniecības, nevis dzimtenes; meklet.py SL
+b2:1087	termoelektrarna	N	toplarna = siltumcentrāle; bez jauna vārda
+b2:1093	omalovaževati	N	znižati = pazemināt (cenu, līmeni); bez jauna vārda
+b2:1094	lotiti se (naloge, problema) • spoprijeti se	P!	pristopiti = pieiet klāt; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1095	pristopiti • stopiti do	N	obrniti se = vērsties pie, pagriezties; meklet.py SL
+b2:1097	pojaviti se • izoblikovati se	P!	trūka galvenās nozīmes „parādīties”; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1100	postaviti ven • dati ven	N	izpostaviti = pakļaut, izcelt; meklet.py SL
+b2:1102	kisel • trpek	N	grenek = rūgts; tart ir skābs; meklet.py SL
+b2:1103	vladati	N	prevladovati = dominēt; bez jauna vārda
+b2:1105	vzbuditi (čustva, spomine) • obuditi	N!	povzročiti = izraisīt vispār; te jūtas un atmiņas; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1108	šibko srce • srčna slabost	N	srčno popuščanje ir sirds mazspēja (heart failure, b2:1109); meklet.py SL
+b2:1110	hujskanje • ščuvanje	N	naglica = steiga; meklet.py SL
+b2:1117	podariti • oddati	N	žrtvovati, izročiti neder; atdot par velti; meklet.py SL
+b2:1124	utajiti davek • izogniti se plačilu davka	P	poneveriti = piesavināties; trūka „nodoklis”; meklet.py SL
+b2:1130	ognjevit • vnet • vzkipljiv	N!	vroč = karsts (temperatūra); bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1136	zdravica • anticiklon	R!	trūka otrā vārda; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1142	najvišji dosežek • največja zmogljivost	N	rekord = record; bez jauna vārda
+b2:1179	družbeni razred	P	razred viens pats = skolas klase; kategorija lieka; meklet.py SL
+b2:1207	vzletno-pristajalna steza	P!	runway ir pacelšanās un nolaišanās; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1230	mrtvašnica • mrliška vežica	P	mrliška vežica ir atvadu telpa; mortuary/morgue = mrtvašnica; meklet.py SL
+b2:1234	kronična bolezen	P!	trpljenje = ciešanas; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1238	priročnik	N	vodilo = vadlīnija, princips; bez jauna vārda
+b2:1239	predavatelj	P	viltus draugs: lektor = valodas pasniedzējs vai redaktors; meklet.py SL
+b2:1241	zaščiten z geslom	P	bija „aizsargāts pret lasīšanu”; meklet.py SL
+b2:1271	vzpon na oblast	P	prevzem oblasti = varas pārņemšana; meklet.py SL
+b2:1278	pojedina • gostija	N!	obed = parasta maltīte; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1319	manjši	N	manj ir apstākļa vārds; bez jauna vārda
+b2:1333	kdor ve za skrivnost • zaupnik	P!	sokrivec = līdzvainīgais; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1340	tesnoben • nemiren	P	neprijeten = nepatīkams; meklet.py SL
+b2:1347	replika • kopija	P!	ponaredek = viltojums; posnetek arī ieraksts; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1348	ponatis	N	poudarek = uzsvars; bez jauna vārda
+b2:1349	odločen • poudarjen	N	odločno ir apstākļa vārds; meklet.py SL
+b2:1356	poznejši • naknaden	N	naknadno ir apstākļa vārds; meklet.py SL
+b2:1357	dokaz • dokazno gradivo	N!	potrdilo = izziņa, apliecinājums; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1363	področna anestezija • regionalna anestezija	P!	medicīnas termins regional; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1371	nova izdaja • predelana izdaja	P	ponatis = pārspiedums bez izmaiņām (b2:1348); meklet.py SL
+b2:1372	v zadnjem času	N	nedavno = nesen (viens brīdis); bez jauna vārda
+b2:1381	padavine	N	usedlina = nogulsnes; bez jauna vārda
+b2:1387	izredno stanje	N	stiska = grūtības, posts; bez jauna vārda
+b2:1388	samoobramba • silobran	A	galvenā nozīme no DUBL; meklet.py SL
+b2:1389	učinkovitost • izkoristek	P	izkoristek ir tikai tehniskais koeficients; meklet.py SL
+b2:1402	naftna vrtina	N	vrtanje = urbšana (process); bez jauna vārda
+b2:1405	razlitje nafte • naftni madež	P!	oil spill = noplūde; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1417	natančno določiti (mesto, vzrok)	P	arī cēlonis, ne tikai vieta; meklet.py SL
+b2:1434	katoliški duhovnik • pater	R	redovnik = mūks; bija bez „priesteris”; meklet.py SL
+b2:1437	primestni promet (na delo in domov)	P	braucieni uz darbu; meklet.py SL
+b2:1442	zaseči	P	zarubiti = aprakstīt mantu par parādu; meklet.py SL
+b2:1454	sklepna beseda (na sodišču)	N	zagovor = aizstāvība; b2:1587 ir tā pati glosa ar citu nozīmi; meklet.py SL
+b2:1461	poštno ležeče • poste restante	P!	slovēņu pasta termins; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1462	oblikovati • kovati (denar)	R	abi vārdi pareizā secībā; vtisniti = iespiest; meklet.py SL
+b2:1463	jedrnat	N	izrazit = izteikts; bez jauna vārda
+b2:1478	usposobiti se • kvalificirati se • usposobiti	A	trūka atgriezeniskās nozīmes; meklet.py SL
+b2:1480	izliti se • nabrekniti	P!	izvirati = iztecēt (avots), rasties; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1481	diagonalno nasproti	P!	trūka „slīpi”; čez = pāri; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1488	rafiniran • prefinjen	N	zvit = viltīgs; trūka „attīrīts”; meklet.py SL
+b2:1517	relevanten • bistven (za zadevo)	P	pomemben = svarīgs vispār; meklet.py SL
+b2:1528	upad • zmanjšanje	N	nazadovanje = regress; bez jauna vārda
+b2:1530	brezobziren • neusmiljen	R	sedz ruthless; meklet.py SL
+b2:1542	srednjega spola	P	srednji viens pats = vidējais; meklet.py SL
+b2:1543	žaga (obrat)	P	žaga ir arī zāģis; meklet.py SL
+b2:1545	vsi brez izjeme	N	ves = viss; bez jauna vārda
+b2:1552	žvižgati • drveti	N	šumeti = šalkt; bez jauna vārda
+b2:1556	ustvarjalno delo • ustvarjanje	N!	delo = darbs vispār, ustvarjalnost = radošums; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1562	bistroumen • ostroumen	N!	oster = ass; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1567	ločiti se (od zakonca) • razvezati zakonsko zvezo	N!	razločiti = atšķirt; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1599	korakati z dolgimi koraki	P	stopati = iet vispār; meklet.py SL
+b2:1602	osoren • oster	N	strm = stāvs (krauja); bez jauna vārda
+b2:1611	navduševati se	N	sanjariti = sapņot; bez jauna vārda
+b2:1613	temnopolta oseba • temnopolti	X!	črnec mūsdienās bieži uztver kā aizskarošu; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1622	stiska na morju	P	nesreča = negadījums; te kuģis briesmās; meklet.py SL
+b2:1629	samospoštovanje • samozavest	P!	samozavest vispirms = pašpārliecība; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1635	senat	N	znanstveni svet = zinātniskā padome; bez jauna vārda
+b2:1641	pronicati • mezeti	N!	kapljati = pilēt; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1650	pod pogojem, da • če	P	kolikor = ciktāl; meklet.py SL
+b2:1663	razkol • razcep	N	cepljenje = malkas skaldīšana, potēšana; bez jauna vārda
+b2:1668	igralo • oprema za igrišče	N	športni rekvizit = sporta rīks; meklet.py SL
+b2:1679	izrek • rek	N	razsodba = spriedums; bez jauna vārda
+b2:1691	tog • nepopustljiv	P!	negiben = nekustīgs; trūka „stingrs”; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1699	davčni prihodki	N	denar davkoplačevalcev = nodokļu maksātāju nauda; bez jauna vārda
+b2:1746	posrečen • ustrezen	P	zadeven = attiecīgais; pomenljiv = zīmīgs; meklet.py SL
+b2:1759	sporočiti • prenesti (sporočilo, pozdrave)	N	prinesti = atnest; meklet.py SL
+b2:1761	povoziti	N	potegniti čez = pārvilkt pāri; bez jauna vārda
+b2:1765	prepeljati • dokazati krivdo	R	trūka „convict”; meklet.py SL
+b2:1766	prezreti • izpustiti	N	spregledati = nepamanīt; bez jauna vārda
+b2:1771	posredovati • poslati naprej	P	poslati = nosūtīt; te pārsūtīt; meklet.py SL
+b2:1774	preseči • prekoračiti	P!	trūka „pārsniegt”; kršiti = pārkāpt (likumu); bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1778	prenesti • prenašati • oddajati (signal)	N	prevesti = tulkot; meklet.py SL
+b2:1781	ukazovalen • zapovedovalen	P!	ultimativen = ultimatīvs; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1785	ponovno premisliti • spremeniti mnenje	P	trūka „pārdomāt no jauna”; meklet.py SL
+b2:1796	parafrazirati • na novo napisati	R	opisati = aprakstīt; trūka rewrite; meklet.py SL
+b2:1797	prekvalificirati • prekvalificirati se	A	arī pašam mācīties; meklet.py SL
+b2:1801	okoren • zapleten • dolgovezen	P!	zamuden = laikietilpīgs; obširen = plašs; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1819	nezaveden	N	nehoten = netīšs (b2:1856); bez jauna vārda
+b2:1825	nagajanje • vragolije	N!	izgred = nekārtības; neumnost = muļķība; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1827	lih (o številu)	N	neraven, kriv = nelīdzens, greizs; meklet.py SL
+b2:1836	sončni zahod • propad • zaton	P	zahod viens pats = rietumi, tualete; meklet.py SL
+b2:1841	podloga • dokument	R!	podlaga = pamats; dokumentacija = dokumentu kopums; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1842	vzdržati se • opustiti	P!	refrain = atturēties; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1870	spodbuditi • povzročiti	N	odrediti = pavēlēt; bez jauna vārda
+b2:1875	nejevolja • jeza	N	zamera = aizvainojums, ļauns prāts; bez jauna vārda
+b2:1876	razredčiti	N	stanjšati = padarīt plānāku (cietu); bez jauna vārda
+b2:1877	častiti • spoštovati	N	podariti = dāvināt; bez jauna vārda
+b2:1881	zapustiti v dediščino • zapustiti z oporoko	N	prenesti na potomce = iedzimtība; meklet.py SL
+b2:1900	varovati se • preprečiti	P	guard against = sargāties no; meklet.py SL
+b2:1904	zapuščina • dediščina	N	oporoka = testaments (dokuments); meklet.py SL
+b2:1906	premoženje • sposobnost	R	trūka otrā vārda; meklet.py SL
+b2:1910	kitica • verz	P	NOZĪME ir pants; verz = rinda, tāpēc otrais; bez jauna vārda
+b2:1914	izroditi se • degenerirati • propasti	P!	pokvariti se = sabojāties; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1917	oveneti • usahniti • hirati	P!	trūka „novīst” (augi); bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1924	posredovati	N	priskrbeti = sagādāt; bez jauna vārda
+b2:1930	pobotati • obračunati • poravnati	R!	trūka „kompensēt”; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1943	zviniti	N!	izviniti = izmežģīt (b2:1931); bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1948	preložiti • prekiniti (sejo)	P	trūka „pārtraukt”; meklet.py SL
+b2:1958	zmesti • zbegati	P!	zmešati, zaplesti = sajaukt, sapīt; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1964	imenik • seznam	P!	kazalo = satura rādītājs; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:1990	predznanje	N	predizobrazba = iepriekšējā izglītība; bez jauna vārda
+b2:1993	napredovati • prodirati	P	prodreti = izlauzties cauri; meklet.py SL
+b2:1995	pred rokom • predčasno	F	predčasen ir īpašības vārds; meklet.py SL
+b2:1999	že od začetka	N	vnaprej = iepriekš; bez jauna vārda
+b2:2002	predigra • preludij • uvod	P!	prolog, uvertura = citi žanri; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:2004	uprava • upravni odbor	N	predstojnik = priekšnieks (persona); bez jauna vārda
+b2:2006	izvajati • recitirati	N	predavati = lasīt lekciju; bez jauna vārda
+b2:2028	majati se • zibati se • omahovati	P	opotekati se = streipuļot; meklet.py SL
+b2:2029	prevzemno mesto	P!	vieta, kur preci saņem, nevis izsniegšana; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:2030	opozorilni sistem • opozorilna naprava	P!	alarmna naprava = signalizācija; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:2032	vodna gladina • gladina vode	N	vodostaj = ūdens līmenis (b2:1436); meklet.py SL
+b2:2037	odsek ceste • odsek poti	N	razdalja = attālums; meklet.py SL
+b2:2049	vesoljska potovanja • vesoljski poleti	P	b2:1493 (viens lidojums) bija vienāda glosa; meklet.py SL
+b2:2058	bitje • bistvo	N	narava = daba, raksturs; bez jauna vārda
+b2:2059	tekaška tekma	N	tekma = sacensības vispār; bez jauna vārda
+b2:2070	reproducirati • poustvariti	N!	vrniti = atdot; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:2079	reja • vzreja	N	vzgoja = audzināšana; meklet.py SL
+b2:2088	privolitev • sprejem (ponudbe)	P	obljuba = solījums; meklet.py SL
+b2:2098	podpora • dodatek • pozornost	R	trūka „attention”; meklet.py SL
+b2:2099	v nasprotju z • proti	N	zoprn = pretīgs; trūka prievārda; meklet.py SL
+b2:2100	neformalen • sproščen	P	trūka tiešās nozīmes; meklet.py SL
+b2:2101	primeren • praktičen • smotrn	R	trūka „practical”; meklet.py SL
+b2:2102	nedvomno • brez dvoma	N	nedvomen ir īpašības vārds; meklet.py SL
+b2:2123	zanič • gnil	A	arī „sapuvis”; meklet.py SL
+b2:2130	spačiti se • skremžiti obraz	F!	skremžiti vajag papildinātāju; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:2157	na tem • na vrsti	R	trūka „on it”; meklet.py SL
+b2:2161	na vrhu • zgoraj	P	na tem = on it; meklet.py SL
+b2:2162	očka	P	sarunvalodas dad; oče = father; meklet.py SL
+b2:2172	prizadejati • povzročiti	P!	storiti = darīt vispār; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:2174	kaj • karkoli	P	nekaj = something; meklet.py SL
+b2:2183	pobrati se • popihati jo	P!	pobegniti = izbēgt; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:2195	ustavitev • postanek	P	stop = zīme, komanda; te apstāšanās; meklet.py SL
+b2:2212	napovedati • predvideti	P	pateikt iepriekš; predvideti viens pats = foresee (b2:1985); meklet.py SL
+b2:2216	kdo • kdorkoli	P	nekdo = somebody (b2:2319); meklet.py SL
+b2:2217	po čem • na kaj • od česa	R	trūka „by what”, „of what”; meklet.py SL
+b2:2223	tuliti • zavijati • glasno jokati	P!	jokati = raudāt; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:2235	vendarle • navsezadnje	R!	trūka „after all”; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:2241	odvzeti • vzeti	P	vzeti = ņemt; meklet.py SL
+b2:2259	pretentati • prevarati	P!	nalagati = melot, arī kraut; bibliotēkā tikai rakstība (sl_SI), nozīme jāpārbauda SSKJ²
+b2:2270	pridržati	P	aretirati = arrest; meklet.py SL
+b2:2283	ukrepati	P	ravnati = izturēties, rīkoties vispār; meklet.py SL
+b2:2359	oster (kontrast) • izrazit	P!	hud = smags, nikns; stark ir ass, krass kontrasts; bibl.: oster = sharp, izrazit tikai rakstība
+b2:2384	dajmo! • daj no!	P	hop ir lēciena sauciens; bibl. vardi.tsv: dajmo = come on
+b2:2393	škripati • cviliti	P!	durvis škripajo, bremzes cvilijo; cviliti = squeak Vikivārdnīcā; škripati tikai rakstība
+b2:2400	zanašanje (na koga, kaj) • odvisnost	P!	zanesljivost = uzticamība (reliability), nevis paļaušanās; odvisnost = dependence Vikivārdnīcā; zanašanje tikai rakstība
+b2:2401	zobovje • zobna proteza	A	trūka zobu protēzes; proteza = prosthesis Vikivārdnīcā
+b2:2423	pobegniti • izbruhniti (o vojni, požaru)	A	trūka „izcelties”; bibl. vardi.tsv: izbruhniti = break out
+b2:2427	zbrati (denar)	P	precizēts: tikai par naudu; vārds tas pats
+b2:2432	izročiti (storilca drugi državi)	P	precizēts; izročiti = extradite Vikivārdnīcā
+b2:2445	nastopiti (službo)	P	nastopiti viens pats = uzstāties (bibl.: perform)
+b2:2448	izbira pravega trenutka	P	časovna uskladitev = sinhronizācija; bibl.: izbira = choice, trenutek = moment
+b2:2473	avtobus (ki redno vozi sem in tja)	P	„prevozni avtobus” ir kalks, ko nelieto; bibl.: avtobus = bus
+b2:2478	držati stran • držati se stran	A	trūka „turēties pa gabalu”; tie paši vārdi
+b2:2522	sestaviti • izdelati	P	līgumu, sarakstu sestavi; bibl. vardi.tsv: sestaviti = draw up
+b2:2530	po (mnenju, navedbah koga)	P!	po viens pats galvenokārt = pēc, pa; bibl.: mnenje = opinion; navedba tikai rakstība
+b2:2532	v katerem	P	pri čemer = vācu wobei; bibl.: kateri = which
+b2:2533	slovesnost • obred	A	obred ir rituāls, trūka svinīga pasākuma; ceremony = obred, slovesnost Vikivārdnīcā
+b2:2549	antičen • starinski	A!	trūka „ļoti vecs” (mēbeles); starinski = ancient Vikivārdnīcā
+b2:2553	pokvarjen • razvajen	A	trūka „izlutināts”; bibl.: razvajen otrok
+b2:2554	marš • koračnica	P!	pohod = pārgājiens, gājiens (jau a2:129); marš = march Vikivārdnīcā; koračnica tikai rakstība
+b2:2568	nepredstavljiv	P!	neverjeten = neticams (incredible)
+b2:2580	hoditi naokoli	P	tavati = maldīties, klīst; bibl.: hoditi = walk, naokoli = around
+b2:2602	določiti (čas)	P	precizēts: citādi sakrīt ar set, define; bibl.: določiti = set
+b2:2605	poceni jo odnesti	P!	izmuzniti se = izslīdēt, izvairīties; te: tikt cauri ar mazu sodu
+b2:2631	stopiti nazaj	P	stopiti stran = paiet malā; bibl.: stopiti = step, nazaj = back
+b2:2643	biti dober za • biti primeren za	P	„biti za kaj” ir nepilnīgs un neskaidrs; bibl.: dober = good, primeren = fitting
+b2:2644	zlikovec • negativec	P!	lopov = zaglis, blēdis; negativec = villain Vikivārdnīcā; zlikovec tikai rakstība
+b2:2654	priti pozneje • priti za kom	P	„priti za” ir nepilnīgs; bibl.: pozno = late
+b2:2663	dojeti • slišati	P	opaziti = pamanīt; bibl.: slišati = catch, dojeti = grasp
+b2:2665	tiho stokati • cviliti	P	cviliti viens pats = squeak (b2:2393); bibl.: stokati = moan
+b2:2701	glavna cesta • magistralna cesta	P!	avtocesta = autobānis (motorway); bibl.: glavni = main, cesta = road; magistralen tikai rakstība
+b2:2706	prinesti sem • pripeljati sem	A	trūka „atvest”; bibl.: pripeljati = bring
+b2:2738	vcepiti • vzbuditi (občutek)	P!	nagnati viens pats = aizdzīt; vzbuditi Vikivārdnīcā; vcepiti tikai rakstība
+b2:2743	odnesti tja • odpeljati tja	A	trūka „turp” un „aizvest”; bibl.: odnesti = take, odpeljati = leave
+b2:2744	negovati • gojiti (upanje)	P	gojiti viens pats = audzēt; bibl.: negovati = tend
+b2:2747	izgubiti nadzor nad sabo	P	znoreti = sajukt prātā; bibl.: izgubiti = lose, nadzor = control
+b2:2751	opazovalec • opazovalnica	P!	ogledovanje = aplūkošana; te cilvēks vai vieta; opazovalec = observer Vikivārdnīcā; opazovalnica tikai rakstība
+b2:2763	nadoknaditi • popraviti (krivico)	P!	popraviti viens pats = salabot; bibl.: popraviti, krivica; nadoknaditi tikai rakstība
+b2:2785	kočljiv • občutljiv • krhek	A	trūka „trausls”; bibl.: krhek = delicate, občutljiv = sensitive
+b2:2796	zbranost • koncentracija	A	trūka vielas koncentrācijas; bibl.: koncentracija = concentration
+b2:2801	priloga • priponka	R	trūka e-pasta pielikuma; bibl.: priponka = attachment
+b2:2803	ozkost • utesnjenost	P!	utesnjenost = saspiestība, iespiestības sajūta; ozkost = šaurums, tikai rakstība
+b2:2806	strastno se poljubljati	P!	ljubkovati se = glāstīties; poljubljati = kiss Vikivārdnīcā
+b2:2824	vzgib • impulz	P!	spodbuda = pamudinājums no ārpuses; te pēkšņa vēlme; vzgib Vikivārdnīcā; impulz tikai rakstība
+b2:2829	pogostiti • plačati (komu jed, pijačo)	P	„plačati za” = samaksāt par; bibl.: pogostiti = treat
+b2:2846	osebni šofer	P	šofer = jebkurš vadītājs; šofer = chauffeur Vikivārdnīcā
+b2:2859	zaleteti se v • zbiti (z vozilom)	P!	povoziti = sabraukt; te ietriekties, notriekt; zaleteti se v jau b2:2713; zbiti tikai rakstība
+b2:2867	izgubiti živce	P	ponoreti = freak out (b2:2854); bibl.: izgubiti = lose, živec = nerve
+c1:4	uradna izjava	N	stališče = viedoklis; bibl.: uraden = official, izjava = statement
+c1:15	drugje	N	drugače = citādi, vācu nozīme; bibl.: drugje
+c1:19	odstopanje • odklon	N	različica = variants, versija; odstopanje = deviation Vikivārdnīcā
+c1:20	otopiti • narediti neobčutljivo	R!	otopeti ir nepārejošs (kļūt trulam); te „padarīt”; neobčutljiv tikai rakstība
+c1:38	registrska številka • registrska oznaka	P	tablica = pati plāksne; bibl.: številka = number
+c1:41	gorski pohod	N	planinarjenje = kalnu tūrisms kā nodarbe, nevis viens pārgājiens
+c1:55	povprečen	N	povprečno ir apstākļa vārds; bibl.: povprečen = average
+c1:65	okvarjen • z napako	P!	napačen = nepareizs; te bojāts; bibl.: napaka = defect; okvarjen tikai rakstība
+c1:70	nosač	P	prtljažnik = bagāžnieks (bibl.: boot); bibl.: nosač = porter
+c1:71	poslovni	N	poslovno ir apstākļa vārds
+c1:75	okusen (izbran, prefinjen)	P	okusen pirmkārt = garšīgs; bibl.: prefinjen = refined
+c1:117	javnost • publiciteta	R!	trūka publicity; publiciteta tikai rakstība
+c1:166	sodba • razsodba	P	presoja = izvērtējums, nevis tiesas lēmums; bibl.: razsodba = verdict
+c1:194	volitve	N	izbira = izvēle (choice), vācu Wahl nozīme
+c1:197	poslanec	N	predstavnik, delegat ir vispārīgāki vācu vārda varianti
+c1:203	očitno	N	očiten ir īpašības vārds
+c1:208	zahtevati • uveljavljati (pravico)	N	obremenjevati = noslogot, vācu nozīme; bibl.: uveljavljati = exercise, pravica = right
+c1:214	dvostranski • obojestranski	P!	bilateral = divpusējs; vzajemen = savstarpējs; dvostranski tikai rakstība
+c1:227	poslanstvo • poklicanost	N!	imenovanje, pritožba = iecelšana, apelācija, vācu nozīmes; poklicanost tikai rakstība
+c1:250	nemški državljan	P	vienkāršots; bibl.: nemški = German, državljan = citizen
+c1:255	trajen • dolgotrajen	N	obstojen = noturīgs (krāsa, materiāls)
+c1:256	priti vmes • nepričakovano se pojaviti	N!	vmešati se = iejaukties, vācu nozīme; pojaviti se rakstība ir
+c1:277	spoštovanja vreden • spodoben	P	časten, pošten = godājams, godīgs; bibl.: spoštovanje = respect; spodoben = decent Vikivārdnīcā
+c1:279	registriran • priporočen (o pismu)	P!	vpisan neder vēstulei; priporočen tikai rakstība
+c1:283	prepričati (v kaj neresničnega) • pregovoriti	P!	dopovedati = ieskaidrot patiesību; prepričati = convince Vikivārdnīcā; pregovoriti tikai rakstība
+c1:315	izpopolnjevalni tečaj	F	angļu vārds ir vienskaitlī; bibl.: tečaj = course
+c1:337	z motnjo v duševnem razvoju	X!	slaboumen ir aizskarošs; bibl.: motnja, razvoj; jāapstiprina termins
+c1:363	brez zakonov • nezakonit	P	brezpraven = beztiesisks (bez tiesībām); bibl.: nezakonit = illegal
+c1:364	zakonit	N	skladen z zakonitostmi = likumsakarīgs, vācu nozīme
+c1:365	protizakonit • nezakonit	A	no DUBL; bibl.: nezakonit = illegal
+c1:369	v nekem smislu • nekako	N	tako rekoč = as it were (b2:2561)
+c1:378	biti odgovoren • jamčiti	N	lepiti se, oprijemati se = lipt, vācu nozīme; odgovoren = responsible Vikivārdnīcā
+c1:390	propadati • propasti	N	priti dol = nokāpt (b2:2717)
+c1:406	gibalno oviran	X	telesno prizadet mūsdienās aizskarošs; paliek esošais neitrālais
+c1:416	tekmovalni šport	P!	vrhunski šport = augstāko sasniegumu sports; tekmovalen tikai rakstība
+c1:442	vprašanje v kvizu • nagradno vprašanje	P	trūka viktorīnas; bibl.: kviz = quiz
+c1:461	odobriti • sankcionirati • uvesti sankcije	A	trūka „noteikt sankcijas”; bibl.: uvesti = introduce, sankcija = sanction
+c1:479	vrhunski dosežek • rekord	N	največja zmogljivost = maksimālā jauda, vācu nozīme
+c1:502	oceniti • približno izračunati	P	preračunati = pārrēķināt, predvideti = paredzēt; bibl.: približno, izračunati = calculate
+c1:503	čemeren • slabe volje	N	neprijeten = nepatīkams; bibl.: volja = mood
+c1:514	prometni sistem	P!	promet = satiksme; te visa sistēma; bibl.: sistem
+c1:536	referendum • ljudsko glasovanje	P	galvenais vārds trūka; referendum = referendum Vikivārdnīcā
+c1:537	javno posvetovanje • javna razprava	P	referendum ir balsojums (c1:536); bibl.: posvetovanje, razprava = discussion
+c1:561	namigovati • podtikati	P	pripisovati = piedēvēt; namigovati = imply, allude Vikivārdnīcā
+c1:568	brozga	N	blato = dubļi
+c2:9	narekovaj	F	angļu vārds ir vienskaitlī; narekovaj = quotation mark Vikivārdnīcā
+c2:42	strunsko glasbilo	P!	godalo = tikai lociņinstruments; glasbilo = instrument Vikivārdnīcā; strunski tikai rakstība
+c2:61	samoumeven	N	seveda ir apstākļa vārds „protams”
+c2:67	podhod	N	podvoz = brauktuve zem ceļa, ne gājējiem
+c2:137	raziskovalna skupina	N	skupnost = kopiena; bibl.: skupina = group
+c2:173	storilnost • zmogljivost	N	delovna sposobnost = darbspējas, vācu nozīme
+c2:191	pisna pritožba	P	trūka „rakstiska”; bibl.: pisen

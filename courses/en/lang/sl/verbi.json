@@ -1,0 +1,5985 @@
+[
+ {
+  "id": "a1:542",
+  "infinitive": {
+   "en": "be",
+   "sl": "biti"
+  },
+  "present": {
+   "en": "I am · he is",
+   "sl": "jaz sem · on je"
+  },
+  "continuous": {
+   "en": "he is being",
+   "sl": "on je zdaj"
+  },
+  "past": {
+   "en": "he was",
+   "sl": "on je bil"
+  },
+  "perfect": {
+   "en": "he has been",
+   "sl": "on je bil"
+  },
+  "future": {
+   "en": "he will be",
+   "sl": "on bo"
+  },
+  "participle": {
+   "en": "been",
+   "sl": "bil"
+  }
+ },
+ {
+  "id": "a1:261",
+  "infinitive": {
+   "en": "have",
+   "sl": "imeti"
+  },
+  "present": {
+   "en": "I have · he has",
+   "sl": "jaz imam · on ima"
+  },
+  "continuous": {
+   "en": "he is having",
+   "sl": "on zdaj ima"
+  },
+  "past": {
+   "en": "he had",
+   "sl": "on je imel"
+  },
+  "perfect": {
+   "en": "he has had",
+   "sl": "on je imel"
+  },
+  "future": {
+   "en": "he will have",
+   "sl": "on bo imel"
+  },
+  "participle": {
+   "en": "had",
+   "sl": "imel"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "do",
+   "sl": "narediti • delati"
+  },
+  "present": {
+   "en": "I do · he does",
+   "sl": "jaz delam · on dela"
+  },
+  "continuous": {
+   "en": "he is doing",
+   "sl": "on zdaj dela"
+  },
+  "past": {
+   "en": "he did",
+   "sl": "on je naredil"
+  },
+  "perfect": {
+   "en": "he has done",
+   "sl": "on je naredil"
+  },
+  "future": {
+   "en": "he will do",
+   "sl": "on bo naredil"
+  },
+  "participle": {
+   "en": "done",
+   "sl": "narejen"
+  }
+ },
+ {
+  "id": "a1:319",
+  "infinitive": {
+   "en": "can",
+   "sl": "moči • lahko"
+  },
+  "present": {
+   "en": "I can · he can",
+   "sl": "jaz morem · on more"
+  },
+  "continuous": {
+   "en": "",
+   "sl": ""
+  },
+  "past": {
+   "en": "he could",
+   "sl": "on je mogel"
+  },
+  "perfect": {
+   "en": "he has been able to",
+   "sl": "on je mogel"
+  },
+  "future": {
+   "en": "he will be able to",
+   "sl": "on bo mogel"
+  },
+  "participle": {
+   "en": "",
+   "sl": ""
+  }
+ },
+ {
+  "id": "a1:423",
+  "infinitive": {
+   "en": "must",
+   "sl": "morati"
+  },
+  "present": {
+   "en": "I must · he must",
+   "sl": "jaz moram · on mora"
+  },
+  "continuous": {
+   "en": "",
+   "sl": ""
+  },
+  "past": {
+   "en": "he had to",
+   "sl": "on je moral"
+  },
+  "perfect": {
+   "en": "he has had to",
+   "sl": "on je moral"
+  },
+  "future": {
+   "en": "he will have to",
+   "sl": "on bo moral"
+  },
+  "participle": {
+   "en": "",
+   "sl": ""
+  }
+ },
+ {
+  "id": "a1:564",
+  "infinitive": {
+   "en": "should",
+   "sl": "morati (pogojnik)"
+  },
+  "present": {
+   "en": "I should · he should",
+   "sl": "jaz bi moral · on bi moral"
+  },
+  "continuous": {
+   "en": "",
+   "sl": ""
+  },
+  "past": {
+   "en": "he should have (+ participle)",
+   "sl": "on bi bil moral (+ nedoločnik)"
+  },
+  "perfect": {
+   "en": "",
+   "sl": ""
+  },
+  "future": {
+   "en": "",
+   "sl": ""
+  },
+  "participle": {
+   "en": "",
+   "sl": ""
+  }
+ },
+ {
+  "id": "a2:125",
+  "infinitive": {
+   "en": "arise",
+   "sl": "nastati • nastajati"
+  },
+  "present": {
+   "en": "it arises",
+   "sl": "to nastaja"
+  },
+  "continuous": {
+   "en": "it is arising",
+   "sl": "to zdaj nastaja"
+  },
+  "past": {
+   "en": "it arose",
+   "sl": "to je nastalo"
+  },
+  "perfect": {
+   "en": "it has arisen",
+   "sl": "to je nastalo"
+  },
+  "future": {
+   "en": "it will arise",
+   "sl": "to bo nastalo"
+  },
+  "participle": {
+   "en": "arisen",
+   "sl": "nastal"
+  }
+ },
+ {
+  "id": "b2:717",
+  "infinitive": {
+   "en": "bear",
+   "sl": "prenesti • prenašati"
+  },
+  "present": {
+   "en": "I bear · he bears",
+   "sl": "jaz prenašam · on prenaša"
+  },
+  "continuous": {
+   "en": "he is bearing",
+   "sl": "on zdaj prenaša"
+  },
+  "past": {
+   "en": "he bore",
+   "sl": "on je prenesel"
+  },
+  "perfect": {
+   "en": "he has borne",
+   "sl": "on je prenesel"
+  },
+  "future": {
+   "en": "he will bear",
+   "sl": "on bo prenesel"
+  },
+  "participle": {
+   "en": "borne",
+   "sl": "prenesen"
+  }
+ },
+ {
+  "id": "b1:2178",
+  "infinitive": {
+   "en": "beat",
+   "sl": "tepsti • pretepati"
+  },
+  "present": {
+   "en": "I beat · he beats",
+   "sl": "jaz tepem · on tepe"
+  },
+  "continuous": {
+   "en": "he is beating",
+   "sl": "on zdaj tepe"
+  },
+  "past": {
+   "en": "he beat",
+   "sl": "on je tepel"
+  },
+  "perfect": {
+   "en": "he has beaten",
+   "sl": "on je tepel"
+  },
+  "future": {
+   "en": "he will beat",
+   "sl": "on bo tepel"
+  },
+  "participle": {
+   "en": "beaten",
+   "sl": "tepen"
+  }
+ },
+ {
+  "id": "a1:657",
+  "infinitive": {
+   "en": "become",
+   "sl": "postati • postajati"
+  },
+  "present": {
+   "en": "I become · he becomes",
+   "sl": "jaz postajam · on postaja"
+  },
+  "continuous": {
+   "en": "he is becoming",
+   "sl": "on zdaj postaja"
+  },
+  "past": {
+   "en": "he became",
+   "sl": "on je postal"
+  },
+  "perfect": {
+   "en": "he has become",
+   "sl": "on je postal"
+  },
+  "future": {
+   "en": "he will become",
+   "sl": "on bo postal"
+  },
+  "participle": {
+   "en": "become",
+   "sl": "postal"
+  }
+ },
+ {
+  "id": "a1:77",
+  "infinitive": {
+   "en": "begin",
+   "sl": "začeti • začenjati"
+  },
+  "present": {
+   "en": "I begin · he begins",
+   "sl": "jaz začenjam · on začenja"
+  },
+  "continuous": {
+   "en": "he is beginning",
+   "sl": "on zdaj začenja"
+  },
+  "past": {
+   "en": "he began",
+   "sl": "on je začel"
+  },
+  "perfect": {
+   "en": "he has begun",
+   "sl": "on je začel"
+  },
+  "future": {
+   "en": "he will begin",
+   "sl": "on bo začel"
+  },
+  "participle": {
+   "en": "begun",
+   "sl": "začet"
+  }
+ },
+ {
+  "id": "b1:440",
+  "infinitive": {
+   "en": "bend",
+   "sl": "upogniti • upogibati"
+  },
+  "present": {
+   "en": "I bend · he bends",
+   "sl": "jaz upogibam · on upogiba"
+  },
+  "continuous": {
+   "en": "he is bending",
+   "sl": "on zdaj upogiba"
+  },
+  "past": {
+   "en": "he bent",
+   "sl": "on je upognil"
+  },
+  "perfect": {
+   "en": "he has bent",
+   "sl": "on je upognil"
+  },
+  "future": {
+   "en": "he will bend",
+   "sl": "on bo upognil"
+  },
+  "participle": {
+   "en": "bent",
+   "sl": "upognjen"
+  }
+ },
+ {
+  "id": "b1:3246",
+  "infinitive": {
+   "en": "bet",
+   "sl": "staviti"
+  },
+  "present": {
+   "en": "I bet · he bets",
+   "sl": "jaz stavim · on stavi"
+  },
+  "continuous": {
+   "en": "he is betting",
+   "sl": "on zdaj stavi"
+  },
+  "past": {
+   "en": "he bet",
+   "sl": "on je stavil"
+  },
+  "perfect": {
+   "en": "he has bet",
+   "sl": "on je stavil"
+  },
+  "future": {
+   "en": "he will bet",
+   "sl": "on bo stavil"
+  },
+  "participle": {
+   "en": "bet",
+   "sl": "stavljen"
+  }
+ },
+ {
+  "id": "b2:2381",
+  "infinitive": {
+   "en": "bind",
+   "sl": "zvezati • vezati"
+  },
+  "present": {
+   "en": "I bind · he binds",
+   "sl": "jaz vežem · on veže"
+  },
+  "continuous": {
+   "en": "he is binding",
+   "sl": "on zdaj veže"
+  },
+  "past": {
+   "en": "he bound",
+   "sl": "on je zvezal"
+  },
+  "perfect": {
+   "en": "he has bound",
+   "sl": "on je zvezal"
+  },
+  "future": {
+   "en": "he will bind",
+   "sl": "on bo zvezal"
+  },
+  "participle": {
+   "en": "bound",
+   "sl": "zvezan"
+  }
+ },
+ {
+  "id": "a2:223",
+  "infinitive": {
+   "en": "bite",
+   "sl": "ugrizniti • gristi"
+  },
+  "present": {
+   "en": "I bite · he bites",
+   "sl": "jaz grizem · on grize"
+  },
+  "continuous": {
+   "en": "he is biting",
+   "sl": "on zdaj grize"
+  },
+  "past": {
+   "en": "he bit",
+   "sl": "on je ugriznil"
+  },
+  "perfect": {
+   "en": "he has bitten",
+   "sl": "on je ugriznil"
+  },
+  "future": {
+   "en": "he will bite",
+   "sl": "on bo ugriznil"
+  },
+  "participle": {
+   "en": "bitten",
+   "sl": "ugriznjen"
+  }
+ },
+ {
+  "id": "a2:271",
+  "infinitive": {
+   "en": "bleed",
+   "sl": "krvaveti"
+  },
+  "present": {
+   "en": "I bleed · he bleeds",
+   "sl": "jaz krvavim · on krvavi"
+  },
+  "continuous": {
+   "en": "he is bleeding",
+   "sl": "on zdaj krvavi"
+  },
+  "past": {
+   "en": "he bled",
+   "sl": "on je krvavel"
+  },
+  "perfect": {
+   "en": "he has bled",
+   "sl": "on je krvavel"
+  },
+  "future": {
+   "en": "he will bleed",
+   "sl": "on bo krvavel"
+  },
+  "participle": {
+   "en": "bled",
+   "sl": "krvavel"
+  }
+ },
+ {
+  "id": "a2:259",
+  "infinitive": {
+   "en": "blow",
+   "sl": "pihati"
+  },
+  "present": {
+   "en": "I blow · he blows",
+   "sl": "jaz piham · on piha"
+  },
+  "continuous": {
+   "en": "he is blowing",
+   "sl": "on zdaj piha"
+  },
+  "past": {
+   "en": "he blew",
+   "sl": "on je pihal"
+  },
+  "perfect": {
+   "en": "he has blown",
+   "sl": "on je pihal"
+  },
+  "future": {
+   "en": "he will blow",
+   "sl": "on bo pihal"
+  },
+  "participle": {
+   "en": "blown",
+   "sl": "pihan"
+  }
+ },
+ {
+  "id": "a2:763",
+  "infinitive": {
+   "en": "break",
+   "sl": "zlomiti • lomiti"
+  },
+  "present": {
+   "en": "I break · he breaks",
+   "sl": "jaz lomim · on lomi"
+  },
+  "continuous": {
+   "en": "he is breaking",
+   "sl": "on zdaj lomi"
+  },
+  "past": {
+   "en": "he broke",
+   "sl": "on je zlomil"
+  },
+  "perfect": {
+   "en": "he has broken",
+   "sl": "on je zlomil"
+  },
+  "future": {
+   "en": "he will break",
+   "sl": "on bo zlomil"
+  },
+  "participle": {
+   "en": "broken",
+   "sl": "zlomljen"
+  }
+ },
+ {
+  "id": "b2:1921",
+  "infinitive": {
+   "en": "breed",
+   "sl": "razmnoževati se • množiti se"
+  },
+  "present": {
+   "en": "I breed · he breeds",
+   "sl": "jaz se razmnožujem · on se razmnožuje"
+  },
+  "continuous": {
+   "en": "he is breeding",
+   "sl": "on se zdaj razmnožuje"
+  },
+  "past": {
+   "en": "he bred",
+   "sl": "on se je razmnoževal"
+  },
+  "perfect": {
+   "en": "he has bred",
+   "sl": "on se je razmnoževal"
+  },
+  "future": {
+   "en": "he will breed",
+   "sl": "on se bo razmnoževal"
+  },
+  "participle": {
+   "en": "bred",
+   "sl": "razmnoževal se"
+  }
+ },
+ {
+  "id": "a1:111",
+  "infinitive": {
+   "en": "bring",
+   "sl": "prinesti • prinašati"
+  },
+  "present": {
+   "en": "I bring · he brings",
+   "sl": "jaz prinašam · on prinaša"
+  },
+  "continuous": {
+   "en": "he is bringing",
+   "sl": "on zdaj prinaša"
+  },
+  "past": {
+   "en": "he brought",
+   "sl": "on je prinesel"
+  },
+  "perfect": {
+   "en": "he has brought",
+   "sl": "on je prinesel"
+  },
+  "future": {
+   "en": "he will bring",
+   "sl": "on bo prinesel"
+  },
+  "participle": {
+   "en": "brought",
+   "sl": "prinesen"
+  }
+ },
+ {
+  "id": "a2:206",
+  "infinitive": {
+   "en": "build",
+   "sl": "graditi"
+  },
+  "present": {
+   "en": "I build · he builds",
+   "sl": "jaz gradim · on gradi"
+  },
+  "continuous": {
+   "en": "he is building",
+   "sl": "on zdaj gradi"
+  },
+  "past": {
+   "en": "he built",
+   "sl": "on je gradil"
+  },
+  "perfect": {
+   "en": "he has built",
+   "sl": "on je gradil"
+  },
+  "future": {
+   "en": "he will build",
+   "sl": "on bo gradil"
+  },
+  "participle": {
+   "en": "built",
+   "sl": "grajen"
+  }
+ },
+ {
+  "id": "a2:289",
+  "infinitive": {
+   "en": "burn",
+   "sl": "goreti"
+  },
+  "present": {
+   "en": "I burn · he burns",
+   "sl": "jaz gorim · on gori"
+  },
+  "continuous": {
+   "en": "he is burning",
+   "sl": "on zdaj gori"
+  },
+  "past": {
+   "en": "he burnt / burned",
+   "sl": "on je gorel"
+  },
+  "perfect": {
+   "en": "he has burnt / burned",
+   "sl": "on je gorel"
+  },
+  "future": {
+   "en": "he will burn",
+   "sl": "on bo gorel"
+  },
+  "participle": {
+   "en": "burnt / burned",
+   "sl": "gorel"
+  }
+ },
+ {
+  "id": "b1:2122",
+  "infinitive": {
+   "en": "burst",
+   "sl": "počiti • pokati"
+  },
+  "present": {
+   "en": "it bursts",
+   "sl": "to poka"
+  },
+  "continuous": {
+   "en": "it is bursting",
+   "sl": "to zdaj poka"
+  },
+  "past": {
+   "en": "it burst",
+   "sl": "to je počilo"
+  },
+  "perfect": {
+   "en": "it has burst",
+   "sl": "to je počilo"
+  },
+  "future": {
+   "en": "it will burst",
+   "sl": "to bo počilo"
+  },
+  "participle": {
+   "en": "burst",
+   "sl": "počil"
+  }
+ },
+ {
+  "id": "a1:307",
+  "infinitive": {
+   "en": "buy",
+   "sl": "kupiti • kupovati"
+  },
+  "present": {
+   "en": "I buy · he buys",
+   "sl": "jaz kupujem · on kupuje"
+  },
+  "continuous": {
+   "en": "he is buying",
+   "sl": "on zdaj kupuje"
+  },
+  "past": {
+   "en": "he bought",
+   "sl": "on je kupil"
+  },
+  "perfect": {
+   "en": "he has bought",
+   "sl": "on je kupil"
+  },
+  "future": {
+   "en": "he will buy",
+   "sl": "on bo kupil"
+  },
+  "participle": {
+   "en": "bought",
+   "sl": "kupljen"
+  }
+ },
+ {
+  "id": "a2:460",
+  "infinitive": {
+   "en": "catch",
+   "sl": "ujeti • loviti"
+  },
+  "present": {
+   "en": "I catch · he catches",
+   "sl": "jaz lovim · on lovi"
+  },
+  "continuous": {
+   "en": "he is catching",
+   "sl": "on zdaj lovi"
+  },
+  "past": {
+   "en": "he caught",
+   "sl": "on je ujel"
+  },
+  "perfect": {
+   "en": "he has caught",
+   "sl": "on je ujel"
+  },
+  "future": {
+   "en": "he will catch",
+   "sl": "on bo ujel"
+  },
+  "participle": {
+   "en": "caught",
+   "sl": "ujet"
+  }
+ },
+ {
+  "id": "a2:1549",
+  "infinitive": {
+   "en": "choose",
+   "sl": "izbrati • izbirati"
+  },
+  "present": {
+   "en": "I choose · he chooses",
+   "sl": "jaz izbiram · on izbira"
+  },
+  "continuous": {
+   "en": "he is choosing",
+   "sl": "on zdaj izbira"
+  },
+  "past": {
+   "en": "he chose",
+   "sl": "on je izbral"
+  },
+  "perfect": {
+   "en": "he has chosen",
+   "sl": "on je izbral"
+  },
+  "future": {
+   "en": "he will choose",
+   "sl": "on bo izbral"
+  },
+  "participle": {
+   "en": "chosen",
+   "sl": "izbran"
+  }
+ },
+ {
+  "id": "b2:2697",
+  "infinitive": {
+   "en": "cling",
+   "sl": "oklepati se"
+  },
+  "present": {
+   "en": "I cling · he clings",
+   "sl": "jaz se oklepam · on se oklepa"
+  },
+  "continuous": {
+   "en": "he is clinging",
+   "sl": "on se zdaj oklepa"
+  },
+  "past": {
+   "en": "he clung",
+   "sl": "on se je oklepal"
+  },
+  "perfect": {
+   "en": "he has clung",
+   "sl": "on se je oklepal"
+  },
+  "future": {
+   "en": "he will cling",
+   "sl": "on se bo oklepal"
+  },
+  "participle": {
+   "en": "clung",
+   "sl": "oklepal se"
+  }
+ },
+ {
+  "id": "a1:318",
+  "infinitive": {
+   "en": "come",
+   "sl": "priti • prihajati"
+  },
+  "present": {
+   "en": "I come · he comes",
+   "sl": "jaz prihajam · on prihaja"
+  },
+  "continuous": {
+   "en": "he is coming",
+   "sl": "on zdaj prihaja"
+  },
+  "past": {
+   "en": "he came",
+   "sl": "on je prišel"
+  },
+  "perfect": {
+   "en": "he has come",
+   "sl": "on je prišel"
+  },
+  "future": {
+   "en": "he will come",
+   "sl": "on bo prišel"
+  },
+  "participle": {
+   "en": "come",
+   "sl": "prišel"
+  }
+ },
+ {
+  "id": "a1:320",
+  "infinitive": {
+   "en": "cost",
+   "sl": "stati"
+  },
+  "present": {
+   "en": "it costs",
+   "sl": "to stane"
+  },
+  "continuous": {
+   "en": "",
+   "sl": ""
+  },
+  "past": {
+   "en": "it cost",
+   "sl": "to je stalo"
+  },
+  "perfect": {
+   "en": "it has cost",
+   "sl": "to je stalo"
+  },
+  "future": {
+   "en": "it will cost",
+   "sl": "to bo stalo"
+  },
+  "participle": {
+   "en": "cost",
+   "sl": "stal"
+  }
+ },
+ {
+  "id": "a2:1241",
+  "infinitive": {
+   "en": "cut",
+   "sl": "rezati"
+  },
+  "present": {
+   "en": "I cut · he cuts",
+   "sl": "jaz režem · on reže"
+  },
+  "continuous": {
+   "en": "he is cutting",
+   "sl": "on zdaj reže"
+  },
+  "past": {
+   "en": "he cut",
+   "sl": "on je rezal"
+  },
+  "perfect": {
+   "en": "he has cut",
+   "sl": "on je rezal"
+  },
+  "future": {
+   "en": "he will cut",
+   "sl": "on bo rezal"
+  },
+  "participle": {
+   "en": "cut",
+   "sl": "rezan"
+  }
+ },
+ {
+  "id": "a2:600",
+  "infinitive": {
+   "en": "dig",
+   "sl": "kopati"
+  },
+  "present": {
+   "en": "I dig · he digs",
+   "sl": "jaz kopljem · on koplje"
+  },
+  "continuous": {
+   "en": "he is digging",
+   "sl": "on zdaj koplje"
+  },
+  "past": {
+   "en": "he dug",
+   "sl": "on je kopal"
+  },
+  "perfect": {
+   "en": "he has dug",
+   "sl": "on je kopal"
+  },
+  "future": {
+   "en": "he will dig",
+   "sl": "on bo kopal"
+  },
+  "participle": {
+   "en": "dug",
+   "sl": "kopan"
+  }
+ },
+ {
+  "id": "b1:2857",
+  "infinitive": {
+   "en": "dive",
+   "sl": "potapljati se"
+  },
+  "present": {
+   "en": "I dive · he dives",
+   "sl": "jaz se potapljam · on se potaplja"
+  },
+  "continuous": {
+   "en": "he is diving",
+   "sl": "on se zdaj potaplja"
+  },
+  "past": {
+   "en": "he dived",
+   "sl": "on se je potapljal"
+  },
+  "perfect": {
+   "en": "he has dived",
+   "sl": "on se je potapljal"
+  },
+  "future": {
+   "en": "he will dive",
+   "sl": "on se bo potapljal"
+  },
+  "participle": {
+   "en": "dived",
+   "sl": "potapljal se"
+  }
+ },
+ {
+  "id": "a2:1595",
+  "infinitive": {
+   "en": "draw",
+   "sl": "risati"
+  },
+  "present": {
+   "en": "I draw · he draws",
+   "sl": "jaz rišem · on riše"
+  },
+  "continuous": {
+   "en": "he is drawing",
+   "sl": "on zdaj riše"
+  },
+  "past": {
+   "en": "he drew",
+   "sl": "on je risal"
+  },
+  "perfect": {
+   "en": "he has drawn",
+   "sl": "on je risal"
+  },
+  "future": {
+   "en": "he will draw",
+   "sl": "on bo risal"
+  },
+  "participle": {
+   "en": "drawn",
+   "sl": "risan"
+  }
+ },
+ {
+  "id": "a2:1465",
+  "infinitive": {
+   "en": "dream",
+   "sl": "sanjati"
+  },
+  "present": {
+   "en": "I dream · he dreams",
+   "sl": "jaz sanjam · on sanja"
+  },
+  "continuous": {
+   "en": "he is dreaming",
+   "sl": "on zdaj sanja"
+  },
+  "past": {
+   "en": "he dreamt / dreamed",
+   "sl": "on je sanjal"
+  },
+  "perfect": {
+   "en": "he has dreamt / dreamed",
+   "sl": "on je sanjal"
+  },
+  "future": {
+   "en": "he will dream",
+   "sl": "on bo sanjal"
+  },
+  "participle": {
+   "en": "dreamt / dreamed",
+   "sl": "sanjal"
+  }
+ },
+ {
+  "id": "a1:604",
+  "infinitive": {
+   "en": "drink",
+   "sl": "piti"
+  },
+  "present": {
+   "en": "I drink · he drinks",
+   "sl": "jaz pijem · on pije"
+  },
+  "continuous": {
+   "en": "he is drinking",
+   "sl": "on zdaj pije"
+  },
+  "past": {
+   "en": "he drank",
+   "sl": "on je pil"
+  },
+  "perfect": {
+   "en": "he has drunk",
+   "sl": "on je pil"
+  },
+  "future": {
+   "en": "he will drink",
+   "sl": "on bo pil"
+  },
+  "participle": {
+   "en": "drunk",
+   "sl": "pit"
+  }
+ },
+ {
+  "id": "a1:172",
+  "infinitive": {
+   "en": "drive",
+   "sl": "voziti • peljati se"
+  },
+  "present": {
+   "en": "I drive · he drives",
+   "sl": "jaz vozim · on vozi"
+  },
+  "continuous": {
+   "en": "he is driving",
+   "sl": "on zdaj vozi"
+  },
+  "past": {
+   "en": "he drove",
+   "sl": "on je vozil"
+  },
+  "perfect": {
+   "en": "he has driven",
+   "sl": "on je vozil"
+  },
+  "future": {
+   "en": "he will drive",
+   "sl": "on bo vozil"
+  },
+  "participle": {
+   "en": "driven",
+   "sl": "vozil"
+  }
+ },
+ {
+  "id": "a1:690",
+  "infinitive": {
+   "en": "eat",
+   "sl": "jesti"
+  },
+  "present": {
+   "en": "I eat · he eats",
+   "sl": "jaz jem · on je"
+  },
+  "continuous": {
+   "en": "he is eating",
+   "sl": "on zdaj je"
+  },
+  "past": {
+   "en": "he ate",
+   "sl": "on je jedel"
+  },
+  "perfect": {
+   "en": "he has eaten",
+   "sl": "on je jedel"
+  },
+  "future": {
+   "en": "he will eat",
+   "sl": "on bo jedel"
+  },
+  "participle": {
+   "en": "eaten",
+   "sl": "jedel"
+  }
+ },
+ {
+  "id": "a2:456",
+  "infinitive": {
+   "en": "fall",
+   "sl": "pasti • padati"
+  },
+  "present": {
+   "en": "I fall · he falls",
+   "sl": "jaz padam · on pada"
+  },
+  "continuous": {
+   "en": "he is falling",
+   "sl": "on zdaj pada"
+  },
+  "past": {
+   "en": "he fell",
+   "sl": "on je padel"
+  },
+  "perfect": {
+   "en": "he has fallen",
+   "sl": "on je padel"
+  },
+  "future": {
+   "en": "he will fall",
+   "sl": "on bo padel"
+  },
+  "participle": {
+   "en": "fallen",
+   "sl": "padel"
+  }
+ },
+ {
+  "id": "a2:549",
+  "infinitive": {
+   "en": "feed",
+   "sl": "hraniti • krmiti"
+  },
+  "present": {
+   "en": "I feed · he feeds",
+   "sl": "jaz hranim · on hrani"
+  },
+  "continuous": {
+   "en": "he is feeding",
+   "sl": "on zdaj hrani"
+  },
+  "past": {
+   "en": "he fed",
+   "sl": "on je hranil"
+  },
+  "perfect": {
+   "en": "he has fed",
+   "sl": "on je hranil"
+  },
+  "future": {
+   "en": "he will feed",
+   "sl": "on bo hranil"
+  },
+  "participle": {
+   "en": "fed",
+   "sl": "hranjen"
+  }
+ },
+ {
+  "id": "a2:538",
+  "infinitive": {
+   "en": "feel",
+   "sl": "čutiti"
+  },
+  "present": {
+   "en": "I feel · he feels",
+   "sl": "jaz čutim · on čuti"
+  },
+  "continuous": {
+   "en": "he is feeling",
+   "sl": "on zdaj čuti"
+  },
+  "past": {
+   "en": "he felt",
+   "sl": "on je čutil"
+  },
+  "perfect": {
+   "en": "he has felt",
+   "sl": "on je čutil"
+  },
+  "future": {
+   "en": "he will feel",
+   "sl": "on bo čutil"
+  },
+  "participle": {
+   "en": "felt",
+   "sl": "čuten"
+  }
+ },
+ {
+  "id": "b1:1460",
+  "infinitive": {
+   "en": "fight",
+   "sl": "boriti se"
+  },
+  "present": {
+   "en": "I fight · he fights",
+   "sl": "jaz se borim · on se bori"
+  },
+  "continuous": {
+   "en": "he is fighting",
+   "sl": "on se zdaj bori"
+  },
+  "past": {
+   "en": "he fought",
+   "sl": "on se je boril"
+  },
+  "perfect": {
+   "en": "he has fought",
+   "sl": "on se je boril"
+  },
+  "future": {
+   "en": "he will fight",
+   "sl": "on se bo boril"
+  },
+  "participle": {
+   "en": "fought",
+   "sl": "boril se"
+  }
+ },
+ {
+  "id": "a1:187",
+  "infinitive": {
+   "en": "find",
+   "sl": "najti • najdevati"
+  },
+  "present": {
+   "en": "I find · he finds",
+   "sl": "jaz najdem · on najde"
+  },
+  "continuous": {
+   "en": "he is finding",
+   "sl": "on zdaj najdeva"
+  },
+  "past": {
+   "en": "he found",
+   "sl": "on je našel"
+  },
+  "perfect": {
+   "en": "he has found",
+   "sl": "on je našel"
+  },
+  "future": {
+   "en": "he will find",
+   "sl": "on bo našel"
+  },
+  "participle": {
+   "en": "found",
+   "sl": "najden"
+  }
+ },
+ {
+  "id": "a1:471",
+  "infinitive": {
+   "en": "fit",
+   "sl": "prilegati se • biti prav"
+  },
+  "present": {
+   "en": "it fits",
+   "sl": "to se prilega"
+  },
+  "continuous": {
+   "en": "",
+   "sl": ""
+  },
+  "past": {
+   "en": "it fitted",
+   "sl": "to se je prilegalo"
+  },
+  "perfect": {
+   "en": "it has fitted",
+   "sl": "to se je prilegalo"
+  },
+  "future": {
+   "en": "it will fit",
+   "sl": "to se bo prilegalo"
+  },
+  "participle": {
+   "en": "fitted",
+   "sl": "prilegal se"
+  }
+ },
+ {
+  "id": "b1:910",
+  "infinitive": {
+   "en": "flee",
+   "sl": "bežati"
+  },
+  "present": {
+   "en": "I flee · he flees",
+   "sl": "jaz bežim · on beži"
+  },
+  "continuous": {
+   "en": "he is fleeing",
+   "sl": "on zdaj beži"
+  },
+  "past": {
+   "en": "he fled",
+   "sl": "on je bežal"
+  },
+  "perfect": {
+   "en": "he has fled",
+   "sl": "on je bežal"
+  },
+  "future": {
+   "en": "he will flee",
+   "sl": "on bo bežal"
+  },
+  "participle": {
+   "en": "fled",
+   "sl": "bežal"
+  }
+ },
+ {
+  "id": "a1:192",
+  "infinitive": {
+   "en": "fly",
+   "sl": "leteti"
+  },
+  "present": {
+   "en": "I fly · he flies",
+   "sl": "jaz letim · on leti"
+  },
+  "continuous": {
+   "en": "he is flying",
+   "sl": "on zdaj leti"
+  },
+  "past": {
+   "en": "he flew",
+   "sl": "on je letel"
+  },
+  "perfect": {
+   "en": "he has flown",
+   "sl": "on je letel"
+  },
+  "future": {
+   "en": "he will fly",
+   "sl": "on bo letel"
+  },
+  "participle": {
+   "en": "flown",
+   "sl": "letel"
+  }
+ },
+ {
+  "id": "a2:1508",
+  "infinitive": {
+   "en": "forbid",
+   "sl": "prepovedati • prepovedovati"
+  },
+  "present": {
+   "en": "I forbid · he forbids",
+   "sl": "jaz prepovedujem · on prepoveduje"
+  },
+  "continuous": {
+   "en": "he is forbidding",
+   "sl": "on zdaj prepoveduje"
+  },
+  "past": {
+   "en": "he forbade",
+   "sl": "on je prepovedal"
+  },
+  "perfect": {
+   "en": "he has forbidden",
+   "sl": "on je prepovedal"
+  },
+  "future": {
+   "en": "he will forbid",
+   "sl": "on bo prepovedal"
+  },
+  "participle": {
+   "en": "forbidden",
+   "sl": "prepovedan"
+  }
+ },
+ {
+  "id": "b2:1985",
+  "infinitive": {
+   "en": "foresee",
+   "sl": "predvideti • predvidevati"
+  },
+  "present": {
+   "en": "I foresee · he foresees",
+   "sl": "jaz predvidevam · on predvideva"
+  },
+  "continuous": {
+   "en": "he is foreseeing",
+   "sl": "on zdaj predvideva"
+  },
+  "past": {
+   "en": "he foresaw",
+   "sl": "on je predvidel"
+  },
+  "perfect": {
+   "en": "he has foreseen",
+   "sl": "on je predvidel"
+  },
+  "future": {
+   "en": "he will foresee",
+   "sl": "on bo predvidel"
+  },
+  "participle": {
+   "en": "foreseen",
+   "sl": "predviden"
+  }
+ },
+ {
+  "id": "a2:1513",
+  "infinitive": {
+   "en": "forget",
+   "sl": "pozabiti • pozabljati"
+  },
+  "present": {
+   "en": "I forget · he forgets",
+   "sl": "jaz pozabljam · on pozablja"
+  },
+  "continuous": {
+   "en": "he is forgetting",
+   "sl": "on zdaj pozablja"
+  },
+  "past": {
+   "en": "he forgot",
+   "sl": "on je pozabil"
+  },
+  "perfect": {
+   "en": "he has forgotten",
+   "sl": "on je pozabil"
+  },
+  "future": {
+   "en": "he will forget",
+   "sl": "on bo pozabil"
+  },
+  "participle": {
+   "en": "forgotten",
+   "sl": "pozabljen"
+  }
+ },
+ {
+  "id": "b1:3130",
+  "infinitive": {
+   "en": "forgive",
+   "sl": "odpustiti • odpuščati"
+  },
+  "present": {
+   "en": "I forgive · he forgives",
+   "sl": "jaz odpuščam · on odpušča"
+  },
+  "continuous": {
+   "en": "he is forgiving",
+   "sl": "on zdaj odpušča"
+  },
+  "past": {
+   "en": "he forgave",
+   "sl": "on je odpustil"
+  },
+  "perfect": {
+   "en": "he has forgiven",
+   "sl": "on je odpustil"
+  },
+  "future": {
+   "en": "he will forgive",
+   "sl": "on bo odpustil"
+  },
+  "participle": {
+   "en": "forgiven",
+   "sl": "odpuščen"
+  }
+ },
+ {
+  "id": "a2:527",
+  "infinitive": {
+   "en": "freeze",
+   "sl": "zmrzniti • zmrzovati"
+  },
+  "present": {
+   "en": "I freeze · he freezes",
+   "sl": "jaz zmrzujem · on zmrzuje"
+  },
+  "continuous": {
+   "en": "he is freezing",
+   "sl": "on zdaj zmrzuje"
+  },
+  "past": {
+   "en": "he froze",
+   "sl": "on je zmrznil"
+  },
+  "perfect": {
+   "en": "he has frozen",
+   "sl": "on je zmrznil"
+  },
+  "future": {
+   "en": "he will freeze",
+   "sl": "on bo zmrznil"
+  },
+  "participle": {
+   "en": "frozen",
+   "sl": "zmrznil"
+  }
+ },
+ {
+  "id": "a1:82",
+  "infinitive": {
+   "en": "get",
+   "sl": "dobiti • dobivati"
+  },
+  "present": {
+   "en": "I get · he gets",
+   "sl": "jaz dobivam · on dobiva"
+  },
+  "continuous": {
+   "en": "he is getting",
+   "sl": "on zdaj dobiva"
+  },
+  "past": {
+   "en": "he got",
+   "sl": "on je dobil"
+  },
+  "perfect": {
+   "en": "he has got",
+   "sl": "on je dobil"
+  },
+  "future": {
+   "en": "he will get",
+   "sl": "on bo dobil"
+  },
+  "participle": {
+   "en": "got",
+   "sl": "dobljen"
+  }
+ },
+ {
+  "id": "a1:223",
+  "infinitive": {
+   "en": "give",
+   "sl": "dati • dajati"
+  },
+  "present": {
+   "en": "I give · he gives",
+   "sl": "jaz dajem · on daje"
+  },
+  "continuous": {
+   "en": "he is giving",
+   "sl": "on zdaj daje"
+  },
+  "past": {
+   "en": "he gave",
+   "sl": "on je dal"
+  },
+  "perfect": {
+   "en": "he has given",
+   "sl": "on je dal"
+  },
+  "future": {
+   "en": "he will give",
+   "sl": "on bo dal"
+  },
+  "participle": {
+   "en": "given",
+   "sl": "dan"
+  }
+ },
+ {
+  "id": "a1:227",
+  "infinitive": {
+   "en": "go",
+   "sl": "iti"
+  },
+  "present": {
+   "en": "I go · he goes",
+   "sl": "jaz grem · on gre"
+  },
+  "continuous": {
+   "en": "he is going",
+   "sl": "on zdaj gre"
+  },
+  "past": {
+   "en": "he went",
+   "sl": "on je šel"
+  },
+  "perfect": {
+   "en": "he has gone",
+   "sl": "on je šel"
+  },
+  "future": {
+   "en": "he will go",
+   "sl": "on bo šel"
+  },
+  "participle": {
+   "en": "gone",
+   "sl": "šel"
+  }
+ },
+ {
+  "id": "b1:1817",
+  "infinitive": {
+   "en": "grind",
+   "sl": "mleti"
+  },
+  "present": {
+   "en": "I grind · he grinds",
+   "sl": "jaz meljem · on melje"
+  },
+  "continuous": {
+   "en": "he is grinding",
+   "sl": "on zdaj melje"
+  },
+  "past": {
+   "en": "he ground",
+   "sl": "on je mlel"
+  },
+  "perfect": {
+   "en": "he has ground",
+   "sl": "on je mlel"
+  },
+  "future": {
+   "en": "he will grind",
+   "sl": "on bo mlel"
+  },
+  "participle": {
+   "en": "ground",
+   "sl": "mlet"
+  }
+ },
+ {
+  "id": "a2:1547",
+  "infinitive": {
+   "en": "grow",
+   "sl": "rasti"
+  },
+  "present": {
+   "en": "I grow · he grows",
+   "sl": "jaz rastem · on raste"
+  },
+  "continuous": {
+   "en": "he is growing",
+   "sl": "on zdaj raste"
+  },
+  "past": {
+   "en": "he grew",
+   "sl": "on je rastel"
+  },
+  "perfect": {
+   "en": "he has grown",
+   "sl": "on je rastel"
+  },
+  "future": {
+   "en": "he will grow",
+   "sl": "on bo rastel"
+  },
+  "participle": {
+   "en": "grown",
+   "sl": "rastel"
+  }
+ },
+ {
+  "id": "a2:631",
+  "infinitive": {
+   "en": "hang",
+   "sl": "viseti"
+  },
+  "present": {
+   "en": "I hang · he hangs",
+   "sl": "jaz visim · on visi"
+  },
+  "continuous": {
+   "en": "he is hanging",
+   "sl": "on zdaj visi"
+  },
+  "past": {
+   "en": "he hung",
+   "sl": "on je visel"
+  },
+  "perfect": {
+   "en": "he has hung",
+   "sl": "on je visel"
+  },
+  "future": {
+   "en": "he will hang",
+   "sl": "on bo visel"
+  },
+  "participle": {
+   "en": "hung",
+   "sl": "visel"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "hear",
+   "sl": "slišati"
+  },
+  "present": {
+   "en": "I hear · he hears",
+   "sl": "jaz slišim · on sliši"
+  },
+  "continuous": {
+   "en": "",
+   "sl": ""
+  },
+  "past": {
+   "en": "he heard",
+   "sl": "on je slišal"
+  },
+  "perfect": {
+   "en": "he has heard",
+   "sl": "on je slišal"
+  },
+  "future": {
+   "en": "he will hear",
+   "sl": "on bo slišal"
+  },
+  "participle": {
+   "en": "heard",
+   "sl": "slišan"
+  }
+ },
+ {
+  "id": "a2:1525",
+  "infinitive": {
+   "en": "hide",
+   "sl": "skriti • skrivati"
+  },
+  "present": {
+   "en": "I hide · he hides",
+   "sl": "jaz skrivam · on skriva"
+  },
+  "continuous": {
+   "en": "he is hiding",
+   "sl": "on zdaj skriva"
+  },
+  "past": {
+   "en": "he hid",
+   "sl": "on je skril"
+  },
+  "perfect": {
+   "en": "he has hidden",
+   "sl": "on je skril"
+  },
+  "future": {
+   "en": "he will hide",
+   "sl": "on bo skril"
+  },
+  "participle": {
+   "en": "hidden",
+   "sl": "skrit"
+  }
+ },
+ {
+  "id": "a2:1225",
+  "infinitive": {
+   "en": "hit",
+   "sl": "udariti • udarjati"
+  },
+  "present": {
+   "en": "I hit · he hits",
+   "sl": "jaz udarjam · on udarja"
+  },
+  "continuous": {
+   "en": "he is hitting",
+   "sl": "on zdaj udarja"
+  },
+  "past": {
+   "en": "he hit",
+   "sl": "on je udaril"
+  },
+  "perfect": {
+   "en": "he has hit",
+   "sl": "on je udaril"
+  },
+  "future": {
+   "en": "he will hit",
+   "sl": "on bo udaril"
+  },
+  "participle": {
+   "en": "hit",
+   "sl": "udarjen"
+  }
+ },
+ {
+  "id": "a1:265",
+  "infinitive": {
+   "en": "hold",
+   "sl": "držati"
+  },
+  "present": {
+   "en": "I hold · he holds",
+   "sl": "jaz držim · on drži"
+  },
+  "continuous": {
+   "en": "he is holding",
+   "sl": "on zdaj drži"
+  },
+  "past": {
+   "en": "he held",
+   "sl": "on je držal"
+  },
+  "perfect": {
+   "en": "he has held",
+   "sl": "on je držal"
+  },
+  "future": {
+   "en": "he will hold",
+   "sl": "on bo držal"
+  },
+  "participle": {
+   "en": "held",
+   "sl": "držan"
+  }
+ },
+ {
+  "id": "a2:1569",
+  "infinitive": {
+   "en": "hurt",
+   "sl": "raniti"
+  },
+  "present": {
+   "en": "I hurt · he hurts",
+   "sl": "jaz ranim · on rani"
+  },
+  "continuous": {
+   "en": "he is hurting",
+   "sl": "on zdaj rani"
+  },
+  "past": {
+   "en": "he hurt",
+   "sl": "on je ranil"
+  },
+  "perfect": {
+   "en": "he has hurt",
+   "sl": "on je ranil"
+  },
+  "future": {
+   "en": "he will hurt",
+   "sl": "on bo ranil"
+  },
+  "participle": {
+   "en": "hurt",
+   "sl": "ranjen"
+  }
+ },
+ {
+  "id": "a2:221",
+  "infinitive": {
+   "en": "keep",
+   "sl": "ohraniti • ohranjati"
+  },
+  "present": {
+   "en": "I keep · he keeps",
+   "sl": "jaz ohranjam · on ohranja"
+  },
+  "continuous": {
+   "en": "he is keeping",
+   "sl": "on zdaj ohranja"
+  },
+  "past": {
+   "en": "he kept",
+   "sl": "on je ohranil"
+  },
+  "perfect": {
+   "en": "he has kept",
+   "sl": "on je ohranil"
+  },
+  "future": {
+   "en": "he will keep",
+   "sl": "on bo ohranil"
+  },
+  "participle": {
+   "en": "kept",
+   "sl": "ohranjen"
+  }
+ },
+ {
+  "id": "a2:822",
+  "infinitive": {
+   "en": "kneel",
+   "sl": "klečati"
+  },
+  "present": {
+   "en": "I kneel · he kneels",
+   "sl": "jaz klečim · on kleči"
+  },
+  "continuous": {
+   "en": "he is kneeling",
+   "sl": "on zdaj kleči"
+  },
+  "past": {
+   "en": "he knelt",
+   "sl": "on je klečal"
+  },
+  "perfect": {
+   "en": "he has knelt",
+   "sl": "on je klečal"
+  },
+  "future": {
+   "en": "he will kneel",
+   "sl": "on bo klečal"
+  },
+  "participle": {
+   "en": "knelt",
+   "sl": "klečal"
+  }
+ },
+ {
+  "id": "a1:311",
+  "infinitive": {
+   "en": "know",
+   "sl": "vedeti"
+  },
+  "present": {
+   "en": "I know · he knows",
+   "sl": "jaz vem · on ve"
+  },
+  "continuous": {
+   "en": "",
+   "sl": ""
+  },
+  "past": {
+   "en": "he knew",
+   "sl": "on je vedel"
+  },
+  "perfect": {
+   "en": "he has known",
+   "sl": "on je vedel"
+  },
+  "future": {
+   "en": "he will know",
+   "sl": "on bo vedel"
+  },
+  "participle": {
+   "en": "known",
+   "sl": "vedel"
+  }
+ },
+ {
+  "id": "a2:889",
+  "infinitive": {
+   "en": "lay",
+   "sl": "položiti • polagati"
+  },
+  "present": {
+   "en": "I lay · he lays",
+   "sl": "jaz polagam · on polaga"
+  },
+  "continuous": {
+   "en": "he is laying",
+   "sl": "on zdaj polaga"
+  },
+  "past": {
+   "en": "he laid",
+   "sl": "on je položil"
+  },
+  "perfect": {
+   "en": "he has laid",
+   "sl": "on je položil"
+  },
+  "future": {
+   "en": "he will lay",
+   "sl": "on bo položil"
+  },
+  "participle": {
+   "en": "laid",
+   "sl": "položen"
+  }
+ },
+ {
+  "id": "a2:539",
+  "infinitive": {
+   "en": "lead",
+   "sl": "voditi"
+  },
+  "present": {
+   "en": "I lead · he leads",
+   "sl": "jaz vodim · on vodi"
+  },
+  "continuous": {
+   "en": "he is leading",
+   "sl": "on zdaj vodi"
+  },
+  "past": {
+   "en": "he led",
+   "sl": "on je vodil"
+  },
+  "perfect": {
+   "en": "he has led",
+   "sl": "on je vodil"
+  },
+  "future": {
+   "en": "he will lead",
+   "sl": "on bo vodil"
+  },
+  "participle": {
+   "en": "led",
+   "sl": "voden"
+  }
+ },
+ {
+  "id": "b1:120",
+  "infinitive": {
+   "en": "lean",
+   "sl": "nasloniti se • naslanjati se"
+  },
+  "present": {
+   "en": "I lean · he leans",
+   "sl": "jaz se naslanjam · on se naslanja"
+  },
+  "continuous": {
+   "en": "he is leaning",
+   "sl": "on se zdaj naslanja"
+  },
+  "past": {
+   "en": "he leaned / leant",
+   "sl": "on se je naslonil"
+  },
+  "perfect": {
+   "en": "he has leaned / leant",
+   "sl": "on se je naslonil"
+  },
+  "future": {
+   "en": "he will lean",
+   "sl": "on se bo naslonil"
+  },
+  "participle": {
+   "en": "leaned / leant",
+   "sl": "naslonil se"
+  }
+ },
+ {
+  "id": "a1:4",
+  "infinitive": {
+   "en": "learn",
+   "sl": "učiti se"
+  },
+  "present": {
+   "en": "I learn · he learns",
+   "sl": "jaz se učim · on se uči"
+  },
+  "continuous": {
+   "en": "he is learning",
+   "sl": "on se zdaj uči"
+  },
+  "past": {
+   "en": "he learnt / learned",
+   "sl": "on se je učil"
+  },
+  "perfect": {
+   "en": "he has learnt / learned",
+   "sl": "on se je učil"
+  },
+  "future": {
+   "en": "he will learn",
+   "sl": "on se bo učil"
+  },
+  "participle": {
+   "en": "learnt / learned",
+   "sl": "učil se"
+  }
+ },
+ {
+  "id": "a2:2",
+  "infinitive": {
+   "en": "leave",
+   "sl": "oditi • odhajati"
+  },
+  "present": {
+   "en": "I leave · he leaves",
+   "sl": "jaz odhajam · on odhaja"
+  },
+  "continuous": {
+   "en": "he is leaving",
+   "sl": "on zdaj odhaja"
+  },
+  "past": {
+   "en": "he left",
+   "sl": "on je odšel"
+  },
+  "perfect": {
+   "en": "he has left",
+   "sl": "on je odšel"
+  },
+  "future": {
+   "en": "he will leave",
+   "sl": "on bo odšel"
+  },
+  "participle": {
+   "en": "left",
+   "sl": "odšel"
+  }
+ },
+ {
+  "id": "a2:877",
+  "infinitive": {
+   "en": "lend",
+   "sl": "posoditi • posojati"
+  },
+  "present": {
+   "en": "I lend · he lends",
+   "sl": "jaz posojam · on posoja"
+  },
+  "continuous": {
+   "en": "he is lending",
+   "sl": "on zdaj posoja"
+  },
+  "past": {
+   "en": "he lent",
+   "sl": "on je posodil"
+  },
+  "perfect": {
+   "en": "he has lent",
+   "sl": "on je posodil"
+  },
+  "future": {
+   "en": "he will lend",
+   "sl": "on bo posodil"
+  },
+  "participle": {
+   "en": "lent",
+   "sl": "posojen"
+  }
+ },
+ {
+  "id": "a1:356",
+  "infinitive": {
+   "en": "let",
+   "sl": "pustiti • puščati"
+  },
+  "present": {
+   "en": "I let · he lets",
+   "sl": "jaz puščam · on pušča"
+  },
+  "continuous": {
+   "en": "he is letting",
+   "sl": "on zdaj pušča"
+  },
+  "past": {
+   "en": "he let",
+   "sl": "on je pustil"
+  },
+  "perfect": {
+   "en": "he has let",
+   "sl": "on je pustil"
+  },
+  "future": {
+   "en": "he will let",
+   "sl": "on bo pustil"
+  },
+  "participle": {
+   "en": "let",
+   "sl": "puščen"
+  }
+ },
+ {
+  "id": "a1:377",
+  "infinitive": {
+   "en": "lie",
+   "sl": "ležati"
+  },
+  "present": {
+   "en": "I lie · he lies",
+   "sl": "jaz ležim · on leži"
+  },
+  "continuous": {
+   "en": "he is lying",
+   "sl": "on zdaj leži"
+  },
+  "past": {
+   "en": "he lay",
+   "sl": "on je ležal"
+  },
+  "perfect": {
+   "en": "he has lain",
+   "sl": "on je ležal"
+  },
+  "future": {
+   "en": "he will lie",
+   "sl": "on bo ležal"
+  },
+  "participle": {
+   "en": "lain",
+   "sl": "ležal"
+  }
+ },
+ {
+  "id": "a2:75",
+  "infinitive": {
+   "en": "light",
+   "sl": "prižgati • prižigati"
+  },
+  "present": {
+   "en": "I light · he lights",
+   "sl": "jaz prižigam · on prižiga"
+  },
+  "continuous": {
+   "en": "he is lighting",
+   "sl": "on zdaj prižiga"
+  },
+  "past": {
+   "en": "he lit",
+   "sl": "on je prižgal"
+  },
+  "perfect": {
+   "en": "he has lit",
+   "sl": "on je prižgal"
+  },
+  "future": {
+   "en": "he will light",
+   "sl": "on bo prižgal"
+  },
+  "participle": {
+   "en": "lit",
+   "sl": "prižgan"
+  }
+ },
+ {
+  "id": "a1:620",
+  "infinitive": {
+   "en": "lose",
+   "sl": "izgubiti • izgubljati"
+  },
+  "present": {
+   "en": "I lose · he loses",
+   "sl": "jaz izgubljam · on izgublja"
+  },
+  "continuous": {
+   "en": "he is losing",
+   "sl": "on zdaj izgublja"
+  },
+  "past": {
+   "en": "he lost",
+   "sl": "on je izgubil"
+  },
+  "perfect": {
+   "en": "he has lost",
+   "sl": "on je izgubil"
+  },
+  "future": {
+   "en": "he will lose",
+   "sl": "on bo izgubil"
+  },
+  "participle": {
+   "en": "lost",
+   "sl": "izgubljen"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "make",
+   "sl": "narediti • delati"
+  },
+  "present": {
+   "en": "I make · he makes",
+   "sl": "jaz delam · on dela"
+  },
+  "continuous": {
+   "en": "he is making",
+   "sl": "on zdaj dela"
+  },
+  "past": {
+   "en": "he made",
+   "sl": "on je naredil"
+  },
+  "perfect": {
+   "en": "he has made",
+   "sl": "on je naredil"
+  },
+  "future": {
+   "en": "he will make",
+   "sl": "on bo naredil"
+  },
+  "participle": {
+   "en": "made",
+   "sl": "narejen"
+  }
+ },
+ {
+  "id": "a1:75",
+  "infinitive": {
+   "en": "mean",
+   "sl": "misliti • pomeniti"
+  },
+  "present": {
+   "en": "I mean · he means",
+   "sl": "jaz mislim · on misli"
+  },
+  "continuous": {
+   "en": "",
+   "sl": ""
+  },
+  "past": {
+   "en": "he meant",
+   "sl": "on je mislil"
+  },
+  "perfect": {
+   "en": "he has meant",
+   "sl": "on je mislil"
+  },
+  "future": {
+   "en": "he will mean",
+   "sl": "on bo mislil"
+  },
+  "participle": {
+   "en": "meant",
+   "sl": "mišljen"
+  }
+ },
+ {
+  "id": "a2:1300",
+  "infinitive": {
+   "en": "meet",
+   "sl": "srečati • srečevati"
+  },
+  "present": {
+   "en": "I meet · he meets",
+   "sl": "jaz srečujem · on srečuje"
+  },
+  "continuous": {
+   "en": "he is meeting",
+   "sl": "on zdaj srečuje"
+  },
+  "past": {
+   "en": "he met",
+   "sl": "on je srečal"
+  },
+  "perfect": {
+   "en": "he has met",
+   "sl": "on je srečal"
+  },
+  "future": {
+   "en": "he will meet",
+   "sl": "on bo srečal"
+  },
+  "participle": {
+   "en": "met",
+   "sl": "srečan"
+  }
+ },
+ {
+  "id": "b1:1396",
+  "infinitive": {
+   "en": "mislead",
+   "sl": "zavesti • zavajati"
+  },
+  "present": {
+   "en": "I mislead · he misleads",
+   "sl": "jaz zavajam · on zavaja"
+  },
+  "continuous": {
+   "en": "he is misleading",
+   "sl": "on zdaj zavaja"
+  },
+  "past": {
+   "en": "he misled",
+   "sl": "on je zavedel"
+  },
+  "perfect": {
+   "en": "he has misled",
+   "sl": "on je zavedel"
+  },
+  "future": {
+   "en": "he will mislead",
+   "sl": "on bo zavedel"
+  },
+  "participle": {
+   "en": "misled",
+   "sl": "zaveden"
+  }
+ },
+ {
+  "id": "b1:1816",
+  "infinitive": {
+   "en": "mow",
+   "sl": "kositi"
+  },
+  "present": {
+   "en": "I mow · he mows",
+   "sl": "jaz kosim · on kosi"
+  },
+  "continuous": {
+   "en": "he is mowing",
+   "sl": "on zdaj kosi"
+  },
+  "past": {
+   "en": "he mowed",
+   "sl": "on je kosil"
+  },
+  "perfect": {
+   "en": "he has mown / mowed",
+   "sl": "on je kosil"
+  },
+  "future": {
+   "en": "he will mow",
+   "sl": "on bo kosil"
+  },
+  "participle": {
+   "en": "mown / mowed",
+   "sl": "košen"
+  }
+ },
+ {
+  "id": "b1:2958",
+  "infinitive": {
+   "en": "overcome",
+   "sl": "premagati • premagovati"
+  },
+  "present": {
+   "en": "I overcome · he overcomes",
+   "sl": "jaz premagujem · on premaguje"
+  },
+  "continuous": {
+   "en": "he is overcoming",
+   "sl": "on zdaj premaguje"
+  },
+  "past": {
+   "en": "he overcame",
+   "sl": "on je premagal"
+  },
+  "perfect": {
+   "en": "he has overcome",
+   "sl": "on je premagal"
+  },
+  "future": {
+   "en": "he will overcome",
+   "sl": "on bo premagal"
+  },
+  "participle": {
+   "en": "overcome",
+   "sl": "premagan"
+  }
+ },
+ {
+  "id": "b1:3101",
+  "infinitive": {
+   "en": "oversleep",
+   "sl": "predolgo spati"
+  },
+  "present": {
+   "en": "I oversleep · he oversleeps",
+   "sl": "jaz predolgo spim · on predolgo spi"
+  },
+  "continuous": {
+   "en": "he is oversleeping",
+   "sl": "on zdaj predolgo spi"
+  },
+  "past": {
+   "en": "he overslept",
+   "sl": "on je predolgo spal"
+  },
+  "perfect": {
+   "en": "he has overslept",
+   "sl": "on je predolgo spal"
+  },
+  "future": {
+   "en": "he will oversleep",
+   "sl": "on bo predolgo spal"
+  },
+  "participle": {
+   "en": "overslept",
+   "sl": "predolgo spal"
+  }
+ },
+ {
+  "id": "b1:2948",
+  "infinitive": {
+   "en": "overtake",
+   "sl": "prehiteti • prehitevati"
+  },
+  "present": {
+   "en": "I overtake · he overtakes",
+   "sl": "jaz prehitevam · on prehiteva"
+  },
+  "continuous": {
+   "en": "he is overtaking",
+   "sl": "on zdaj prehiteva"
+  },
+  "past": {
+   "en": "he overtook",
+   "sl": "on je prehitel"
+  },
+  "perfect": {
+   "en": "he has overtaken",
+   "sl": "on je prehitel"
+  },
+  "future": {
+   "en": "he will overtake",
+   "sl": "on bo prehitel"
+  },
+  "participle": {
+   "en": "overtaken",
+   "sl": "prehiten"
+  }
+ },
+ {
+  "id": "a1:778",
+  "infinitive": {
+   "en": "pay",
+   "sl": "plačati • plačevati"
+  },
+  "present": {
+   "en": "I pay · he pays",
+   "sl": "jaz plačujem · on plačuje"
+  },
+  "continuous": {
+   "en": "he is paying",
+   "sl": "on zdaj plačuje"
+  },
+  "past": {
+   "en": "he paid",
+   "sl": "on je plačal"
+  },
+  "perfect": {
+   "en": "he has paid",
+   "sl": "on je plačal"
+  },
+  "future": {
+   "en": "he will pay",
+   "sl": "on bo plačal"
+  },
+  "participle": {
+   "en": "paid",
+   "sl": "plačan"
+  }
+ },
+ {
+  "id": "b1:424",
+  "infinitive": {
+   "en": "prove",
+   "sl": "dokazati • dokazovati"
+  },
+  "present": {
+   "en": "I prove · he proves",
+   "sl": "jaz dokazujem · on dokazuje"
+  },
+  "continuous": {
+   "en": "he is proving",
+   "sl": "on zdaj dokazuje"
+  },
+  "past": {
+   "en": "he proved",
+   "sl": "on je dokazal"
+  },
+  "perfect": {
+   "en": "he has proved / proven",
+   "sl": "on je dokazal"
+  },
+  "future": {
+   "en": "he will prove",
+   "sl": "on bo dokazal"
+  },
+  "participle": {
+   "en": "proved / proven",
+   "sl": "dokazan"
+  }
+ },
+ {
+  "id": "a1:363",
+  "infinitive": {
+   "en": "put",
+   "sl": "položiti • polagati"
+  },
+  "present": {
+   "en": "I put · he puts",
+   "sl": "jaz polagam · on polaga"
+  },
+  "continuous": {
+   "en": "he is putting",
+   "sl": "on zdaj polaga"
+  },
+  "past": {
+   "en": "he put",
+   "sl": "on je položil"
+  },
+  "perfect": {
+   "en": "he has put",
+   "sl": "on je položil"
+  },
+  "future": {
+   "en": "he will put",
+   "sl": "on bo položil"
+  },
+  "participle": {
+   "en": "put",
+   "sl": "položen"
+  }
+ },
+ {
+  "id": "a1:369",
+  "infinitive": {
+   "en": "read",
+   "sl": "brati"
+  },
+  "present": {
+   "en": "I read · he reads",
+   "sl": "jaz berem · on bere"
+  },
+  "continuous": {
+   "en": "he is reading",
+   "sl": "on zdaj bere"
+  },
+  "past": {
+   "en": "he read",
+   "sl": "on je bral"
+  },
+  "perfect": {
+   "en": "he has read",
+   "sl": "on je bral"
+  },
+  "future": {
+   "en": "he will read",
+   "sl": "on bo bral"
+  },
+  "participle": {
+   "en": "read",
+   "sl": "bran"
+  }
+ },
+ {
+  "id": "a2:1150",
+  "infinitive": {
+   "en": "ride",
+   "sl": "jahati"
+  },
+  "present": {
+   "en": "I ride · he rides",
+   "sl": "jaz jaham · on jaha"
+  },
+  "continuous": {
+   "en": "he is riding",
+   "sl": "on zdaj jaha"
+  },
+  "past": {
+   "en": "he rode",
+   "sl": "on je jahal"
+  },
+  "perfect": {
+   "en": "he has ridden",
+   "sl": "on je jahal"
+  },
+  "future": {
+   "en": "he will ride",
+   "sl": "on bo jahal"
+  },
+  "participle": {
+   "en": "ridden",
+   "sl": "jahal"
+  }
+ },
+ {
+  "id": "a2:817",
+  "infinitive": {
+   "en": "ring",
+   "sl": "zvoniti"
+  },
+  "present": {
+   "en": "I ring · he rings",
+   "sl": "jaz zvonim · on zvoni"
+  },
+  "continuous": {
+   "en": "he is ringing",
+   "sl": "on zdaj zvoni"
+  },
+  "past": {
+   "en": "he rang",
+   "sl": "on je zvonil"
+  },
+  "perfect": {
+   "en": "he has rung",
+   "sl": "on je zvonil"
+  },
+  "future": {
+   "en": "he will ring",
+   "sl": "on bo zvonil"
+  },
+  "participle": {
+   "en": "rung",
+   "sl": "zvonil"
+  }
+ },
+ {
+  "id": "a2:116",
+  "infinitive": {
+   "en": "rise",
+   "sl": "dvigniti se • dvigovati se"
+  },
+  "present": {
+   "en": "I rise · he rises",
+   "sl": "jaz se dvigujem · on se dviguje"
+  },
+  "continuous": {
+   "en": "he is rising",
+   "sl": "on se zdaj dviguje"
+  },
+  "past": {
+   "en": "he rose",
+   "sl": "on se je dvignil"
+  },
+  "perfect": {
+   "en": "he has risen",
+   "sl": "on se je dvignil"
+  },
+  "future": {
+   "en": "he will rise",
+   "sl": "on se bo dvignil"
+  },
+  "participle": {
+   "en": "risen",
+   "sl": "dvignil se"
+  }
+ },
+ {
+  "id": "a1:357",
+  "infinitive": {
+   "en": "run",
+   "sl": "teči"
+  },
+  "present": {
+   "en": "I run · he runs",
+   "sl": "jaz tečem · on teče"
+  },
+  "continuous": {
+   "en": "he is running",
+   "sl": "on zdaj teče"
+  },
+  "past": {
+   "en": "he ran",
+   "sl": "on je tekel"
+  },
+  "perfect": {
+   "en": "he has run",
+   "sl": "on je tekel"
+  },
+  "future": {
+   "en": "he will run",
+   "sl": "on bo tekel"
+  },
+  "participle": {
+   "en": "run",
+   "sl": "tekel"
+  }
+ },
+ {
+  "id": "a1:505",
+  "infinitive": {
+   "en": "say",
+   "sl": "reči • praviti"
+  },
+  "present": {
+   "en": "I say · he says",
+   "sl": "jaz pravim · on pravi"
+  },
+  "continuous": {
+   "en": "he is saying",
+   "sl": "on zdaj pravi"
+  },
+  "past": {
+   "en": "he said",
+   "sl": "on je rekel"
+  },
+  "perfect": {
+   "en": "he has said",
+   "sl": "on je rekel"
+  },
+  "future": {
+   "en": "he will say",
+   "sl": "on bo rekel"
+  },
+  "participle": {
+   "en": "said",
+   "sl": "rečen"
+  }
+ },
+ {
+  "id": "a1:539",
+  "infinitive": {
+   "en": "see",
+   "sl": "videti"
+  },
+  "present": {
+   "en": "I see · he sees",
+   "sl": "jaz vidim · on vidi"
+  },
+  "continuous": {
+   "en": "",
+   "sl": ""
+  },
+  "past": {
+   "en": "he saw",
+   "sl": "on je videl"
+  },
+  "perfect": {
+   "en": "he has seen",
+   "sl": "on je videl"
+  },
+  "future": {
+   "en": "he will see",
+   "sl": "on bo videl"
+  },
+  "participle": {
+   "en": "seen",
+   "sl": "viden"
+  }
+ },
+ {
+  "id": "a1:619",
+  "infinitive": {
+   "en": "sell",
+   "sl": "prodati • prodajati"
+  },
+  "present": {
+   "en": "I sell · he sells",
+   "sl": "jaz prodajam · on prodaja"
+  },
+  "continuous": {
+   "en": "he is selling",
+   "sl": "on zdaj prodaja"
+  },
+  "past": {
+   "en": "he sold",
+   "sl": "on je prodal"
+  },
+  "perfect": {
+   "en": "he has sold",
+   "sl": "on je prodal"
+  },
+  "future": {
+   "en": "he will sell",
+   "sl": "on bo prodal"
+  },
+  "participle": {
+   "en": "sold",
+   "sl": "prodan"
+  }
+ },
+ {
+  "id": "a1:511",
+  "infinitive": {
+   "en": "send",
+   "sl": "poslati • pošiljati"
+  },
+  "present": {
+   "en": "I send · he sends",
+   "sl": "jaz pošiljam · on pošilja"
+  },
+  "continuous": {
+   "en": "he is sending",
+   "sl": "on zdaj pošilja"
+  },
+  "past": {
+   "en": "he sent",
+   "sl": "on je poslal"
+  },
+  "perfect": {
+   "en": "he has sent",
+   "sl": "on je poslal"
+  },
+  "future": {
+   "en": "he will send",
+   "sl": "on bo poslal"
+  },
+  "participle": {
+   "en": "sent",
+   "sl": "poslan"
+  }
+ },
+ {
+  "id": "b1:892",
+  "infinitive": {
+   "en": "set",
+   "sl": "določiti • določati"
+  },
+  "present": {
+   "en": "I set · he sets",
+   "sl": "jaz določam · on določa"
+  },
+  "continuous": {
+   "en": "he is setting",
+   "sl": "on zdaj določa"
+  },
+  "past": {
+   "en": "he set",
+   "sl": "on je določil"
+  },
+  "perfect": {
+   "en": "he has set",
+   "sl": "on je določil"
+  },
+  "future": {
+   "en": "he will set",
+   "sl": "on bo določil"
+  },
+  "participle": {
+   "en": "set",
+   "sl": "določen"
+  }
+ },
+ {
+  "id": "a2:991",
+  "infinitive": {
+   "en": "sew",
+   "sl": "šivati"
+  },
+  "present": {
+   "en": "I sew · he sews",
+   "sl": "jaz šivam · on šiva"
+  },
+  "continuous": {
+   "en": "he is sewing",
+   "sl": "on zdaj šiva"
+  },
+  "past": {
+   "en": "he sewed",
+   "sl": "on je šival"
+  },
+  "perfect": {
+   "en": "he has sewn / sewed",
+   "sl": "on je šival"
+  },
+  "future": {
+   "en": "he will sew",
+   "sl": "on bo šival"
+  },
+  "participle": {
+   "en": "sewn / sewed",
+   "sl": "šivan"
+  }
+ },
+ {
+  "id": "b1:2530",
+  "infinitive": {
+   "en": "shake",
+   "sl": "tresti • stresati"
+  },
+  "present": {
+   "en": "I shake · he shakes",
+   "sl": "jaz tresem · on trese"
+  },
+  "continuous": {
+   "en": "he is shaking",
+   "sl": "on zdaj trese"
+  },
+  "past": {
+   "en": "he shook",
+   "sl": "on je tresel"
+  },
+  "perfect": {
+   "en": "he has shaken",
+   "sl": "on je tresel"
+  },
+  "future": {
+   "en": "he will shake",
+   "sl": "on bo tresel"
+  },
+  "participle": {
+   "en": "shaken",
+   "sl": "tresen"
+  }
+ },
+ {
+  "id": "a2:1214",
+  "infinitive": {
+   "en": "shine",
+   "sl": "sijati"
+  },
+  "present": {
+   "en": "it shines",
+   "sl": "to sije"
+  },
+  "continuous": {
+   "en": "it is shining",
+   "sl": "to zdaj sije"
+  },
+  "past": {
+   "en": "it shone",
+   "sl": "to je sijalo"
+  },
+  "perfect": {
+   "en": "it has shone",
+   "sl": "to je sijalo"
+  },
+  "future": {
+   "en": "it will shine",
+   "sl": "to bo sijalo"
+  },
+  "participle": {
+   "en": "shone",
+   "sl": "sijal"
+  }
+ },
+ {
+  "id": "a2:1219",
+  "infinitive": {
+   "en": "shoot",
+   "sl": "streljati"
+  },
+  "present": {
+   "en": "I shoot · he shoots",
+   "sl": "jaz streljam · on strelja"
+  },
+  "continuous": {
+   "en": "he is shooting",
+   "sl": "on zdaj strelja"
+  },
+  "past": {
+   "en": "he shot",
+   "sl": "on je streljal"
+  },
+  "perfect": {
+   "en": "he has shot",
+   "sl": "on je streljal"
+  },
+  "future": {
+   "en": "he will shoot",
+   "sl": "on bo streljal"
+  },
+  "participle": {
+   "en": "shot",
+   "sl": "streljan"
+  }
+ },
+ {
+  "id": "a2:1755",
+  "infinitive": {
+   "en": "show",
+   "sl": "pokazati • kazati"
+  },
+  "present": {
+   "en": "I show · he shows",
+   "sl": "jaz kažem · on kaže"
+  },
+  "continuous": {
+   "en": "he is showing",
+   "sl": "on zdaj kaže"
+  },
+  "past": {
+   "en": "he showed",
+   "sl": "on je pokazal"
+  },
+  "perfect": {
+   "en": "he has shown / showed",
+   "sl": "on je pokazal"
+  },
+  "future": {
+   "en": "he will show",
+   "sl": "on bo pokazal"
+  },
+  "participle": {
+   "en": "shown / showed",
+   "sl": "pokazan"
+  }
+ },
+ {
+  "id": "b2:549",
+  "infinitive": {
+   "en": "shrink",
+   "sl": "skrčiti se • krčiti se"
+  },
+  "present": {
+   "en": "it shrinks",
+   "sl": "to se krči"
+  },
+  "continuous": {
+   "en": "it is shrinking",
+   "sl": "to se zdaj krči"
+  },
+  "past": {
+   "en": "it shrank",
+   "sl": "to se je skrčilo"
+  },
+  "perfect": {
+   "en": "it has shrunk",
+   "sl": "to se je skrčilo"
+  },
+  "future": {
+   "en": "it will shrink",
+   "sl": "to se bo skrčilo"
+  },
+  "participle": {
+   "en": "shrunk",
+   "sl": "skrčil se"
+  }
+ },
+ {
+  "id": "a1:673",
+  "infinitive": {
+   "en": "shut",
+   "sl": "zapreti • zapirati"
+  },
+  "present": {
+   "en": "I shut · he shuts",
+   "sl": "jaz zapiram · on zapira"
+  },
+  "continuous": {
+   "en": "he is shutting",
+   "sl": "on zdaj zapira"
+  },
+  "past": {
+   "en": "he shut",
+   "sl": "on je zaprl"
+  },
+  "perfect": {
+   "en": "he has shut",
+   "sl": "on je zaprl"
+  },
+  "future": {
+   "en": "he will shut",
+   "sl": "on bo zaprl"
+  },
+  "participle": {
+   "en": "shut",
+   "sl": "zaprt"
+  }
+ },
+ {
+  "id": "a1:557",
+  "infinitive": {
+   "en": "sing",
+   "sl": "peti"
+  },
+  "present": {
+   "en": "I sing · he sings",
+   "sl": "jaz pojem · on poje"
+  },
+  "continuous": {
+   "en": "he is singing",
+   "sl": "on zdaj poje"
+  },
+  "past": {
+   "en": "he sang",
+   "sl": "on je pel"
+  },
+  "perfect": {
+   "en": "he has sung",
+   "sl": "on je pel"
+  },
+  "future": {
+   "en": "he will sing",
+   "sl": "on bo pel"
+  },
+  "participle": {
+   "en": "sung",
+   "sl": "pet"
+  }
+ },
+ {
+  "id": "b1:2626",
+  "infinitive": {
+   "en": "sink",
+   "sl": "potoniti • toniti"
+  },
+  "present": {
+   "en": "I sink · he sinks",
+   "sl": "jaz tonem · on tone"
+  },
+  "continuous": {
+   "en": "he is sinking",
+   "sl": "on zdaj tone"
+  },
+  "past": {
+   "en": "he sank",
+   "sl": "on je potonil"
+  },
+  "perfect": {
+   "en": "he has sunk",
+   "sl": "on je potonil"
+  },
+  "future": {
+   "en": "he will sink",
+   "sl": "on bo potonil"
+  },
+  "participle": {
+   "en": "sunk",
+   "sl": "potonil"
+  }
+ },
+ {
+  "id": "a1:558",
+  "infinitive": {
+   "en": "sit",
+   "sl": "sedeti"
+  },
+  "present": {
+   "en": "I sit · he sits",
+   "sl": "jaz sedim · on sedi"
+  },
+  "continuous": {
+   "en": "he is sitting",
+   "sl": "on zdaj sedi"
+  },
+  "past": {
+   "en": "he sat",
+   "sl": "on je sedel"
+  },
+  "perfect": {
+   "en": "he has sat",
+   "sl": "on je sedel"
+  },
+  "future": {
+   "en": "he will sit",
+   "sl": "on bo sedel"
+  },
+  "participle": {
+   "en": "sat",
+   "sl": "sedel"
+  }
+ },
+ {
+  "id": "a1:512",
+  "infinitive": {
+   "en": "sleep",
+   "sl": "spati"
+  },
+  "present": {
+   "en": "I sleep · he sleeps",
+   "sl": "jaz spim · on spi"
+  },
+  "continuous": {
+   "en": "he is sleeping",
+   "sl": "on zdaj spi"
+  },
+  "past": {
+   "en": "he slept",
+   "sl": "on je spal"
+  },
+  "perfect": {
+   "en": "he has slept",
+   "sl": "on je spal"
+  },
+  "future": {
+   "en": "he will sleep",
+   "sl": "on bo spal"
+  },
+  "participle": {
+   "en": "slept",
+   "sl": "spal"
+  }
+ },
+ {
+  "id": "a2:1181",
+  "infinitive": {
+   "en": "slide",
+   "sl": "drseti"
+  },
+  "present": {
+   "en": "I slide · he slides",
+   "sl": "jaz drsim · on drsi"
+  },
+  "continuous": {
+   "en": "he is sliding",
+   "sl": "on zdaj drsi"
+  },
+  "past": {
+   "en": "he slid",
+   "sl": "on je drsel"
+  },
+  "perfect": {
+   "en": "he has slid",
+   "sl": "on je drsel"
+  },
+  "future": {
+   "en": "he will slide",
+   "sl": "on bo drsel"
+  },
+  "participle": {
+   "en": "slid",
+   "sl": "drsel"
+  }
+ },
+ {
+  "id": "a2:1163",
+  "infinitive": {
+   "en": "smell",
+   "sl": "vohati • dišati"
+  },
+  "present": {
+   "en": "I smell · he smells",
+   "sl": "jaz voham · on voha"
+  },
+  "continuous": {
+   "en": "he is smelling",
+   "sl": "on zdaj voha"
+  },
+  "past": {
+   "en": "he smelt / smelled",
+   "sl": "on je vohal"
+  },
+  "perfect": {
+   "en": "he has smelt / smelled",
+   "sl": "on je vohal"
+  },
+  "future": {
+   "en": "he will smell",
+   "sl": "on bo vohal"
+  },
+  "participle": {
+   "en": "smelt / smelled",
+   "sl": "vohan"
+  }
+ },
+ {
+  "id": "b1:2454",
+  "infinitive": {
+   "en": "sneak",
+   "sl": "plaziti se"
+  },
+  "present": {
+   "en": "I sneak · he sneaks",
+   "sl": "jaz se plazim · on se plazi"
+  },
+  "continuous": {
+   "en": "he is sneaking",
+   "sl": "on se zdaj plazi"
+  },
+  "past": {
+   "en": "he sneaked",
+   "sl": "on se je plazil"
+  },
+  "perfect": {
+   "en": "he has sneaked",
+   "sl": "on se je plazil"
+  },
+  "future": {
+   "en": "he will sneak",
+   "sl": "on se bo plazil"
+  },
+  "participle": {
+   "en": "sneaked",
+   "sl": "plazil se"
+  }
+ },
+ {
+  "id": "b1:2372",
+  "infinitive": {
+   "en": "sow",
+   "sl": "sejati"
+  },
+  "present": {
+   "en": "I sow · he sows",
+   "sl": "jaz sejem · on seje"
+  },
+  "continuous": {
+   "en": "he is sowing",
+   "sl": "on zdaj seje"
+  },
+  "past": {
+   "en": "he sowed",
+   "sl": "on je sejal"
+  },
+  "perfect": {
+   "en": "he has sown / sowed",
+   "sl": "on je sejal"
+  },
+  "future": {
+   "en": "he will sow",
+   "sl": "on bo sejal"
+  },
+  "participle": {
+   "en": "sown / sowed",
+   "sl": "sejan"
+  }
+ },
+ {
+  "id": "a1:5",
+  "infinitive": {
+   "en": "speak",
+   "sl": "govoriti"
+  },
+  "present": {
+   "en": "I speak · he speaks",
+   "sl": "jaz govorim · on govori"
+  },
+  "continuous": {
+   "en": "he is speaking",
+   "sl": "on zdaj govori"
+  },
+  "past": {
+   "en": "he spoke",
+   "sl": "on je govoril"
+  },
+  "perfect": {
+   "en": "he has spoken",
+   "sl": "on je govoril"
+  },
+  "future": {
+   "en": "he will speak",
+   "sl": "on bo govoril"
+  },
+  "participle": {
+   "en": "spoken",
+   "sl": "govorjen"
+  }
+ },
+ {
+  "id": "a1:717",
+  "infinitive": {
+   "en": "spell",
+   "sl": "črkovati"
+  },
+  "present": {
+   "en": "I spell · he spells",
+   "sl": "jaz črkujem · on črkuje"
+  },
+  "continuous": {
+   "en": "he is spelling",
+   "sl": "on zdaj črkuje"
+  },
+  "past": {
+   "en": "he spelt / spelled",
+   "sl": "on je črkoval"
+  },
+  "perfect": {
+   "en": "he has spelt / spelled",
+   "sl": "on je črkoval"
+  },
+  "future": {
+   "en": "he will spell",
+   "sl": "on bo črkoval"
+  },
+  "participle": {
+   "en": "spelt / spelled",
+   "sl": "črkovan"
+  }
+ },
+ {
+  "id": "a2:1511",
+  "infinitive": {
+   "en": "spend",
+   "sl": "preživeti • preživljati"
+  },
+  "present": {
+   "en": "I spend · he spends",
+   "sl": "jaz preživljam · on preživlja"
+  },
+  "continuous": {
+   "en": "he is spending",
+   "sl": "on zdaj preživlja"
+  },
+  "past": {
+   "en": "he spent",
+   "sl": "on je preživel"
+  },
+  "perfect": {
+   "en": "he has spent",
+   "sl": "on je preživel"
+  },
+  "future": {
+   "en": "he will spend",
+   "sl": "on bo preživel"
+  },
+  "participle": {
+   "en": "spent",
+   "sl": "preživet"
+  }
+ },
+ {
+  "id": "b1:2684",
+  "infinitive": {
+   "en": "spin",
+   "sl": "presti"
+  },
+  "present": {
+   "en": "I spin · he spins",
+   "sl": "jaz predem · on prede"
+  },
+  "continuous": {
+   "en": "he is spinning",
+   "sl": "on zdaj prede"
+  },
+  "past": {
+   "en": "he spun",
+   "sl": "on je predel"
+  },
+  "perfect": {
+   "en": "he has spun",
+   "sl": "on je predel"
+  },
+  "future": {
+   "en": "he will spin",
+   "sl": "on bo predel"
+  },
+  "participle": {
+   "en": "spun",
+   "sl": "preden"
+  }
+ },
+ {
+  "id": "b1:2707",
+  "infinitive": {
+   "en": "spit",
+   "sl": "pljuvati"
+  },
+  "present": {
+   "en": "I spit · he spits",
+   "sl": "jaz pljuvam · on pljuva"
+  },
+  "continuous": {
+   "en": "he is spitting",
+   "sl": "on zdaj pljuva"
+  },
+  "past": {
+   "en": "he spat",
+   "sl": "on je pljuval"
+  },
+  "perfect": {
+   "en": "he has spat",
+   "sl": "on je pljuval"
+  },
+  "future": {
+   "en": "he will spit",
+   "sl": "on bo pljuval"
+  },
+  "participle": {
+   "en": "spat",
+   "sl": "pljuvan"
+  }
+ },
+ {
+  "id": "b1:2662",
+  "infinitive": {
+   "en": "split",
+   "sl": "cepiti"
+  },
+  "present": {
+   "en": "I split · he splits",
+   "sl": "jaz cepim · on cepi"
+  },
+  "continuous": {
+   "en": "he is splitting",
+   "sl": "on zdaj cepi"
+  },
+  "past": {
+   "en": "he split",
+   "sl": "on je cepil"
+  },
+  "perfect": {
+   "en": "he has split",
+   "sl": "on je cepil"
+  },
+  "future": {
+   "en": "he will split",
+   "sl": "on bo cepil"
+  },
+  "participle": {
+   "en": "split",
+   "sl": "cepljen"
+  }
+ },
+ {
+  "id": "b1:3055",
+  "infinitive": {
+   "en": "spoil",
+   "sl": "pokvariti • kvariti"
+  },
+  "present": {
+   "en": "I spoil · he spoils",
+   "sl": "jaz kvarim · on kvari"
+  },
+  "continuous": {
+   "en": "he is spoiling",
+   "sl": "on zdaj kvari"
+  },
+  "past": {
+   "en": "he spoilt / spoiled",
+   "sl": "on je pokvaril"
+  },
+  "perfect": {
+   "en": "he has spoilt / spoiled",
+   "sl": "on je pokvaril"
+  },
+  "future": {
+   "en": "he will spoil",
+   "sl": "on bo pokvaril"
+  },
+  "participle": {
+   "en": "spoilt / spoiled",
+   "sl": "pokvarjen"
+  }
+ },
+ {
+  "id": "b1:3050",
+  "infinitive": {
+   "en": "spread",
+   "sl": "širiti"
+  },
+  "present": {
+   "en": "I spread · he spreads",
+   "sl": "jaz širim · on širi"
+  },
+  "continuous": {
+   "en": "he is spreading",
+   "sl": "on zdaj širi"
+  },
+  "past": {
+   "en": "he spread",
+   "sl": "on je širil"
+  },
+  "perfect": {
+   "en": "he has spread",
+   "sl": "on je širil"
+  },
+  "future": {
+   "en": "he will spread",
+   "sl": "on bo širil"
+  },
+  "participle": {
+   "en": "spread",
+   "sl": "širjen"
+  }
+ },
+ {
+  "id": "a1:576",
+  "infinitive": {
+   "en": "stand",
+   "sl": "stati"
+  },
+  "present": {
+   "en": "I stand · he stands",
+   "sl": "jaz stojim · on stoji"
+  },
+  "continuous": {
+   "en": "he is standing",
+   "sl": "on zdaj stoji"
+  },
+  "past": {
+   "en": "he stood",
+   "sl": "on je stal"
+  },
+  "perfect": {
+   "en": "he has stood",
+   "sl": "on je stal"
+  },
+  "future": {
+   "en": "he will stand",
+   "sl": "on bo stal"
+  },
+  "participle": {
+   "en": "stood",
+   "sl": "stal"
+  }
+ },
+ {
+  "id": "a2:1375",
+  "infinitive": {
+   "en": "steal",
+   "sl": "ukrasti • krasti"
+  },
+  "present": {
+   "en": "I steal · he steals",
+   "sl": "jaz kradem · on krade"
+  },
+  "continuous": {
+   "en": "he is stealing",
+   "sl": "on zdaj krade"
+  },
+  "past": {
+   "en": "he stole",
+   "sl": "on je ukradel"
+  },
+  "perfect": {
+   "en": "he has stolen",
+   "sl": "on je ukradel"
+  },
+  "future": {
+   "en": "he will steal",
+   "sl": "on bo ukradel"
+  },
+  "participle": {
+   "en": "stolen",
+   "sl": "ukraden"
+  }
+ },
+ {
+  "id": "b1:2731",
+  "infinitive": {
+   "en": "stick",
+   "sl": "vtakniti • vtikati"
+  },
+  "present": {
+   "en": "I stick · he sticks",
+   "sl": "jaz vtikam · on vtika"
+  },
+  "continuous": {
+   "en": "he is sticking",
+   "sl": "on zdaj vtika"
+  },
+  "past": {
+   "en": "he stuck",
+   "sl": "on je vtaknil"
+  },
+  "perfect": {
+   "en": "he has stuck",
+   "sl": "on je vtaknil"
+  },
+  "future": {
+   "en": "he will stick",
+   "sl": "on bo vtaknil"
+  },
+  "participle": {
+   "en": "stuck",
+   "sl": "vtaknjen"
+  }
+ },
+ {
+  "id": "a2:1387",
+  "infinitive": {
+   "en": "stink",
+   "sl": "smrdeti"
+  },
+  "present": {
+   "en": "it stinks",
+   "sl": "to smrdi"
+  },
+  "continuous": {
+   "en": "",
+   "sl": ""
+  },
+  "past": {
+   "en": "it stank",
+   "sl": "to je smrdelo"
+  },
+  "perfect": {
+   "en": "it has stunk",
+   "sl": "to je smrdelo"
+  },
+  "future": {
+   "en": "it will stink",
+   "sl": "to bo smrdelo"
+  },
+  "participle": {
+   "en": "stunk",
+   "sl": "smrdel"
+  }
+ },
+ {
+  "id": "b1:2791",
+  "infinitive": {
+   "en": "strike",
+   "sl": "stavkati"
+  },
+  "present": {
+   "en": "I strike · he strikes",
+   "sl": "jaz stavkam · on stavka"
+  },
+  "continuous": {
+   "en": "he is striking",
+   "sl": "on zdaj stavka"
+  },
+  "past": {
+   "en": "he struck",
+   "sl": "on je stavkal"
+  },
+  "perfect": {
+   "en": "he has struck",
+   "sl": "on je stavkal"
+  },
+  "future": {
+   "en": "he will strike",
+   "sl": "on bo stavkal"
+  },
+  "participle": {
+   "en": "struck",
+   "sl": "stavkal"
+  }
+ },
+ {
+  "id": "b1:919",
+  "infinitive": {
+   "en": "swear",
+   "sl": "preklinjati"
+  },
+  "present": {
+   "en": "I swear · he swears",
+   "sl": "jaz preklinjam · on preklinja"
+  },
+  "continuous": {
+   "en": "he is swearing",
+   "sl": "on zdaj preklinja"
+  },
+  "past": {
+   "en": "he swore",
+   "sl": "on je preklinjal"
+  },
+  "perfect": {
+   "en": "he has sworn",
+   "sl": "on je preklinjal"
+  },
+  "future": {
+   "en": "he will swear",
+   "sl": "on bo preklinjal"
+  },
+  "participle": {
+   "en": "sworn",
+   "sl": "preklinjal"
+  }
+ },
+ {
+  "id": "a2:466",
+  "infinitive": {
+   "en": "sweep",
+   "sl": "pometati"
+  },
+  "present": {
+   "en": "I sweep · he sweeps",
+   "sl": "jaz pometam · on pometa"
+  },
+  "continuous": {
+   "en": "he is sweeping",
+   "sl": "on zdaj pometa"
+  },
+  "past": {
+   "en": "he swept",
+   "sl": "on je pometal"
+  },
+  "perfect": {
+   "en": "he has swept",
+   "sl": "on je pometal"
+  },
+  "future": {
+   "en": "he will sweep",
+   "sl": "on bo pometal"
+  },
+  "participle": {
+   "en": "swept",
+   "sl": "pometan"
+  }
+ },
+ {
+  "id": "b1:2553",
+  "infinitive": {
+   "en": "swell",
+   "sl": "oteči • otekati"
+  },
+  "present": {
+   "en": "it swells",
+   "sl": "to oteka"
+  },
+  "continuous": {
+   "en": "it is swelling",
+   "sl": "to zdaj oteka"
+  },
+  "past": {
+   "en": "it swelled",
+   "sl": "to je oteklo"
+  },
+  "perfect": {
+   "en": "it has swollen / swelled",
+   "sl": "to je oteklo"
+  },
+  "future": {
+   "en": "it will swell",
+   "sl": "to bo oteklo"
+  },
+  "participle": {
+   "en": "swollen / swelled",
+   "sl": "otekel"
+  }
+ },
+ {
+  "id": "a1:531",
+  "infinitive": {
+   "en": "swim",
+   "sl": "plavati"
+  },
+  "present": {
+   "en": "I swim · he swims",
+   "sl": "jaz plavam · on plava"
+  },
+  "continuous": {
+   "en": "he is swimming",
+   "sl": "on zdaj plava"
+  },
+  "past": {
+   "en": "he swam",
+   "sl": "on je plaval"
+  },
+  "perfect": {
+   "en": "he has swum",
+   "sl": "on je plaval"
+  },
+  "future": {
+   "en": "he will swim",
+   "sl": "on bo plaval"
+  },
+  "participle": {
+   "en": "swum",
+   "sl": "plaval"
+  }
+ },
+ {
+  "id": "a2:1211",
+  "infinitive": {
+   "en": "swing",
+   "sl": "gugati se"
+  },
+  "present": {
+   "en": "I swing · he swings",
+   "sl": "jaz se gugam · on se guga"
+  },
+  "continuous": {
+   "en": "he is swinging",
+   "sl": "on se zdaj guga"
+  },
+  "past": {
+   "en": "he swung",
+   "sl": "on se je gugal"
+  },
+  "perfect": {
+   "en": "he has swung",
+   "sl": "on se je gugal"
+  },
+  "future": {
+   "en": "he will swing",
+   "sl": "on se bo gugal"
+  },
+  "participle": {
+   "en": "swung",
+   "sl": "gugal se"
+  }
+ },
+ {
+  "id": "a1:435",
+  "infinitive": {
+   "en": "take",
+   "sl": "vzeti • jemati"
+  },
+  "present": {
+   "en": "I take · he takes",
+   "sl": "jaz jemljem · on jemlje"
+  },
+  "continuous": {
+   "en": "he is taking",
+   "sl": "on zdaj jemlje"
+  },
+  "past": {
+   "en": "he took",
+   "sl": "on je vzel"
+  },
+  "perfect": {
+   "en": "he has taken",
+   "sl": "on je vzel"
+  },
+  "future": {
+   "en": "he will take",
+   "sl": "on bo vzel"
+  },
+  "participle": {
+   "en": "taken",
+   "sl": "vzet"
+  }
+ },
+ {
+  "id": "a2:874",
+  "infinitive": {
+   "en": "teach",
+   "sl": "učiti • poučevati"
+  },
+  "present": {
+   "en": "I teach · he teaches",
+   "sl": "jaz učim · on uči"
+  },
+  "continuous": {
+   "en": "he is teaching",
+   "sl": "on zdaj uči"
+  },
+  "past": {
+   "en": "he taught",
+   "sl": "on je učil"
+  },
+  "perfect": {
+   "en": "he has taught",
+   "sl": "on je učil"
+  },
+  "future": {
+   "en": "he will teach",
+   "sl": "on bo učil"
+  },
+  "participle": {
+   "en": "taught",
+   "sl": "učen"
+  }
+ },
+ {
+  "id": "b1:2275",
+  "infinitive": {
+   "en": "tear",
+   "sl": "trgati"
+  },
+  "present": {
+   "en": "I tear · he tears",
+   "sl": "jaz trgam · on trga"
+  },
+  "continuous": {
+   "en": "he is tearing",
+   "sl": "on zdaj trga"
+  },
+  "past": {
+   "en": "he tore",
+   "sl": "on je trgal"
+  },
+  "perfect": {
+   "en": "he has torn",
+   "sl": "on je trgal"
+  },
+  "future": {
+   "en": "he will tear",
+   "sl": "on bo trgal"
+  },
+  "participle": {
+   "en": "torn",
+   "sl": "trgan"
+  }
+ },
+ {
+  "id": "a2:433",
+  "infinitive": {
+   "en": "tell",
+   "sl": "povedati • pripovedovati"
+  },
+  "present": {
+   "en": "I tell · he tells",
+   "sl": "jaz pripovedujem · on pripoveduje"
+  },
+  "continuous": {
+   "en": "he is telling",
+   "sl": "on zdaj pripoveduje"
+  },
+  "past": {
+   "en": "he told",
+   "sl": "on je povedal"
+  },
+  "perfect": {
+   "en": "he has told",
+   "sl": "on je povedal"
+  },
+  "future": {
+   "en": "he will tell",
+   "sl": "on bo povedal"
+  },
+  "participle": {
+   "en": "told",
+   "sl": "povedan"
+  }
+ },
+ {
+  "id": "a1:133",
+  "infinitive": {
+   "en": "think",
+   "sl": "misliti"
+  },
+  "present": {
+   "en": "I think · he thinks",
+   "sl": "jaz mislim · on misli"
+  },
+  "continuous": {
+   "en": "he is thinking",
+   "sl": "on zdaj misli"
+  },
+  "past": {
+   "en": "he thought",
+   "sl": "on je mislil"
+  },
+  "perfect": {
+   "en": "he has thought",
+   "sl": "on je mislil"
+  },
+  "future": {
+   "en": "he will think",
+   "sl": "on bo mislil"
+  },
+  "participle": {
+   "en": "thought",
+   "sl": "mišljen"
+  }
+ },
+ {
+  "id": "a2:1578",
+  "infinitive": {
+   "en": "throw",
+   "sl": "vreči • metati"
+  },
+  "present": {
+   "en": "I throw · he throws",
+   "sl": "jaz mečem · on meče"
+  },
+  "continuous": {
+   "en": "he is throwing",
+   "sl": "on zdaj meče"
+  },
+  "past": {
+   "en": "he threw",
+   "sl": "on je vrgel"
+  },
+  "perfect": {
+   "en": "he has thrown",
+   "sl": "on je vrgel"
+  },
+  "future": {
+   "en": "he will throw",
+   "sl": "on bo vrgel"
+  },
+  "participle": {
+   "en": "thrown",
+   "sl": "vržen"
+  }
+ },
+ {
+  "id": "c1:520",
+  "infinitive": {
+   "en": "undertake",
+   "sl": "prevzeti • prevzemati"
+  },
+  "present": {
+   "en": "I undertake · he undertakes",
+   "sl": "jaz prevzemam · on prevzema"
+  },
+  "continuous": {
+   "en": "he is undertaking",
+   "sl": "on zdaj prevzema"
+  },
+  "past": {
+   "en": "he undertook",
+   "sl": "on je prevzel"
+  },
+  "perfect": {
+   "en": "he has undertaken",
+   "sl": "on je prevzel"
+  },
+  "future": {
+   "en": "he will undertake",
+   "sl": "on bo prevzel"
+  },
+  "participle": {
+   "en": "undertaken",
+   "sl": "prevzet"
+  }
+ },
+ {
+  "id": "a1:621",
+  "infinitive": {
+   "en": "understand",
+   "sl": "razumeti"
+  },
+  "present": {
+   "en": "I understand · he understands",
+   "sl": "jaz razumem · on razume"
+  },
+  "continuous": {
+   "en": "",
+   "sl": ""
+  },
+  "past": {
+   "en": "he understood",
+   "sl": "on je razumel"
+  },
+  "perfect": {
+   "en": "he has understood",
+   "sl": "on je razumel"
+  },
+  "future": {
+   "en": "he will understand",
+   "sl": "on bo razumel"
+  },
+  "participle": {
+   "en": "understood",
+   "sl": "razumljen"
+  }
+ },
+ {
+  "id": "a2:1563",
+  "infinitive": {
+   "en": "wake",
+   "sl": "zbuditi • buditi"
+  },
+  "present": {
+   "en": "I wake · he wakes",
+   "sl": "jaz budim · on budi"
+  },
+  "continuous": {
+   "en": "he is waking",
+   "sl": "on zdaj budi"
+  },
+  "past": {
+   "en": "he woke",
+   "sl": "on je zbudil"
+  },
+  "perfect": {
+   "en": "he has woken",
+   "sl": "on je zbudil"
+  },
+  "future": {
+   "en": "he will wake",
+   "sl": "on bo zbudil"
+  },
+  "participle": {
+   "en": "woken",
+   "sl": "zbujen"
+  }
+ },
+ {
+  "id": "b1:3377",
+  "infinitive": {
+   "en": "wear",
+   "sl": "nositi • imeti na sebi"
+  },
+  "present": {
+   "en": "I wear · he wears",
+   "sl": "jaz nosim · on nosi"
+  },
+  "continuous": {
+   "en": "he is wearing",
+   "sl": "on zdaj nosi"
+  },
+  "past": {
+   "en": "he wore",
+   "sl": "on je nosil"
+  },
+  "perfect": {
+   "en": "he has worn",
+   "sl": "on je nosil"
+  },
+  "future": {
+   "en": "he will wear",
+   "sl": "on bo nosil"
+  },
+  "participle": {
+   "en": "worn",
+   "sl": "nošen"
+  }
+ },
+ {
+  "id": "b2:2035",
+  "infinitive": {
+   "en": "weave",
+   "sl": "tkati"
+  },
+  "present": {
+   "en": "I weave · he weaves",
+   "sl": "jaz tkem · on tke"
+  },
+  "continuous": {
+   "en": "he is weaving",
+   "sl": "on zdaj tke"
+  },
+  "past": {
+   "en": "he wove",
+   "sl": "on je tkal"
+  },
+  "perfect": {
+   "en": "he has woven",
+   "sl": "on je tkal"
+  },
+  "future": {
+   "en": "he will weave",
+   "sl": "on bo tkal"
+  },
+  "participle": {
+   "en": "woven",
+   "sl": "tkan"
+  }
+ },
+ {
+  "id": "a2:591",
+  "infinitive": {
+   "en": "win",
+   "sl": "zmagati • zmagovati"
+  },
+  "present": {
+   "en": "I win · he wins",
+   "sl": "jaz zmagujem · on zmaguje"
+  },
+  "continuous": {
+   "en": "he is winning",
+   "sl": "on zdaj zmaguje"
+  },
+  "past": {
+   "en": "he won",
+   "sl": "on je zmagal"
+  },
+  "perfect": {
+   "en": "he has won",
+   "sl": "on je zmagal"
+  },
+  "future": {
+   "en": "he will win",
+   "sl": "on bo zmagal"
+  },
+  "participle": {
+   "en": "won",
+   "sl": "zmagal"
+  }
+ },
+ {
+  "id": "b1:2466",
+  "infinitive": {
+   "en": "wind",
+   "sl": "oviti • ovijati"
+  },
+  "present": {
+   "en": "I wind · he winds",
+   "sl": "jaz ovijam · on ovija"
+  },
+  "continuous": {
+   "en": "he is winding",
+   "sl": "on zdaj ovija"
+  },
+  "past": {
+   "en": "he wound",
+   "sl": "on je ovil"
+  },
+  "perfect": {
+   "en": "he has wound",
+   "sl": "on je ovil"
+  },
+  "future": {
+   "en": "he will wind",
+   "sl": "on bo ovil"
+  },
+  "participle": {
+   "en": "wound",
+   "sl": "ovit"
+  }
+ },
+ {
+  "id": "b1:3361",
+  "infinitive": {
+   "en": "withdraw",
+   "sl": "dvigniti • dvigovati"
+  },
+  "present": {
+   "en": "I withdraw · he withdraws",
+   "sl": "jaz dvigujem · on dviguje"
+  },
+  "continuous": {
+   "en": "he is withdrawing",
+   "sl": "on zdaj dviguje"
+  },
+  "past": {
+   "en": "he withdrew",
+   "sl": "on je dvignil"
+  },
+  "perfect": {
+   "en": "he has withdrawn",
+   "sl": "on je dvignil"
+  },
+  "future": {
+   "en": "he will withdraw",
+   "sl": "on bo dvignil"
+  },
+  "participle": {
+   "en": "withdrawn",
+   "sl": "dvignjen"
+  }
+ },
+ {
+  "id": "c1:525",
+  "infinitive": {
+   "en": "withhold",
+   "sl": "zamolčati • zamolčevati"
+  },
+  "present": {
+   "en": "I withhold · he withholds",
+   "sl": "jaz zamolčujem · on zamolčuje"
+  },
+  "continuous": {
+   "en": "he is withholding",
+   "sl": "on zdaj zamolčuje"
+  },
+  "past": {
+   "en": "he withheld",
+   "sl": "on je zamolčal"
+  },
+  "perfect": {
+   "en": "he has withheld",
+   "sl": "on je zamolčal"
+  },
+  "future": {
+   "en": "he will withhold",
+   "sl": "on bo zamolčal"
+  },
+  "participle": {
+   "en": "withheld",
+   "sl": "zamolčan"
+  }
+ },
+ {
+  "id": "b2:2711",
+  "infinitive": {
+   "en": "withstand",
+   "sl": "prestati • prestajati"
+  },
+  "present": {
+   "en": "I withstand · he withstands",
+   "sl": "jaz prestajam · on prestaja"
+  },
+  "continuous": {
+   "en": "he is withstanding",
+   "sl": "on zdaj prestaja"
+  },
+  "past": {
+   "en": "he withstood",
+   "sl": "on je prestal"
+  },
+  "perfect": {
+   "en": "he has withstood",
+   "sl": "on je prestal"
+  },
+  "future": {
+   "en": "he will withstand",
+   "sl": "on bo prestal"
+  },
+  "participle": {
+   "en": "withstood",
+   "sl": "prestan"
+  }
+ },
+ {
+  "id": "a1:524",
+  "infinitive": {
+   "en": "write",
+   "sl": "pisati"
+  },
+  "present": {
+   "en": "I write · he writes",
+   "sl": "jaz pišem · on piše"
+  },
+  "continuous": {
+   "en": "he is writing",
+   "sl": "on zdaj piše"
+  },
+  "past": {
+   "en": "he wrote",
+   "sl": "on je pisal"
+  },
+  "perfect": {
+   "en": "he has written",
+   "sl": "on je pisal"
+  },
+  "future": {
+   "en": "he will write",
+   "sl": "on bo pisal"
+  },
+  "participle": {
+   "en": "written",
+   "sl": "pisan"
+  }
+ },
+ {
+  "id": "a1:36",
+  "infinitive": {
+   "en": "answer",
+   "sl": "odgovoriti • odgovarjati"
+  },
+  "present": {
+   "en": "I answer · he answers",
+   "sl": "jaz odgovarjam · on odgovarja"
+  },
+  "continuous": {
+   "en": "he is answering",
+   "sl": "on zdaj odgovarja"
+  },
+  "past": {
+   "en": "he answered",
+   "sl": "on je odgovoril"
+  },
+  "perfect": {
+   "en": "he has answered",
+   "sl": "on je odgovoril"
+  },
+  "future": {
+   "en": "he will answer",
+   "sl": "on bo odgovoril"
+  },
+  "participle": {
+   "en": "answered",
+   "sl": "odgovoril"
+  }
+ },
+ {
+  "id": "a1:28",
+  "infinitive": {
+   "en": "arrive",
+   "sl": "prispeti • prihajati"
+  },
+  "present": {
+   "en": "I arrive · he arrives",
+   "sl": "jaz prihajam · on prihaja"
+  },
+  "continuous": {
+   "en": "he is arriving",
+   "sl": "on zdaj prihaja"
+  },
+  "past": {
+   "en": "he arrived",
+   "sl": "on je prispel"
+  },
+  "perfect": {
+   "en": "he has arrived",
+   "sl": "on je prispel"
+  },
+  "future": {
+   "en": "he will arrive",
+   "sl": "on bo prispel"
+  },
+  "participle": {
+   "en": "arrived",
+   "sl": "prispel"
+  }
+ },
+ {
+  "id": "a1:197",
+  "infinitive": {
+   "en": "ask",
+   "sl": "vprašati • spraševati"
+  },
+  "present": {
+   "en": "I ask · he asks",
+   "sl": "jaz sprašujem · on sprašuje"
+  },
+  "continuous": {
+   "en": "he is asking",
+   "sl": "on zdaj sprašuje"
+  },
+  "past": {
+   "en": "he asked",
+   "sl": "on je vprašal"
+  },
+  "perfect": {
+   "en": "he has asked",
+   "sl": "on je vprašal"
+  },
+  "future": {
+   "en": "he will ask",
+   "sl": "on bo vprašal"
+  },
+  "participle": {
+   "en": "asked",
+   "sl": "vprašan"
+  }
+ },
+ {
+  "id": "a1:242",
+  "infinitive": {
+   "en": "believe",
+   "sl": "verjeti"
+  },
+  "present": {
+   "en": "I believe · he believes",
+   "sl": "jaz verjamem · on verjame"
+  },
+  "continuous": {
+   "en": "",
+   "sl": ""
+  },
+  "past": {
+   "en": "he believed",
+   "sl": "on je verjel"
+  },
+  "perfect": {
+   "en": "he has believed",
+   "sl": "on je verjel"
+  },
+  "future": {
+   "en": "he will believe",
+   "sl": "on bo verjel"
+  },
+  "participle": {
+   "en": "believed",
+   "sl": "verjel"
+  }
+ },
+ {
+  "id": "a1:47",
+  "infinitive": {
+   "en": "breathe",
+   "sl": "dihati"
+  },
+  "present": {
+   "en": "I breathe · he breathes",
+   "sl": "jaz diham · on diha"
+  },
+  "continuous": {
+   "en": "he is breathing",
+   "sl": "on zdaj diha"
+  },
+  "past": {
+   "en": "he breathed",
+   "sl": "on je dihal"
+  },
+  "perfect": {
+   "en": "he has breathed",
+   "sl": "on je dihal"
+  },
+  "future": {
+   "en": "he will breathe",
+   "sl": "on bo dihal"
+  },
+  "participle": {
+   "en": "breathed",
+   "sl": "dihal"
+  }
+ },
+ {
+  "id": "a1:16",
+  "infinitive": {
+   "en": "call",
+   "sl": "poklicati • klicati"
+  },
+  "present": {
+   "en": "I call · he calls",
+   "sl": "jaz kličem · on kliče"
+  },
+  "continuous": {
+   "en": "he is calling",
+   "sl": "on zdaj kliče"
+  },
+  "past": {
+   "en": "he called",
+   "sl": "on je poklical"
+  },
+  "perfect": {
+   "en": "he has called",
+   "sl": "on je poklical"
+  },
+  "future": {
+   "en": "he will call",
+   "sl": "on bo poklical"
+  },
+  "participle": {
+   "en": "called",
+   "sl": "poklican"
+  }
+ },
+ {
+  "id": "a2:11",
+  "infinitive": {
+   "en": "cancel",
+   "sl": "odpovedati • odpovedovati"
+  },
+  "present": {
+   "en": "I cancel · he cancels",
+   "sl": "jaz odpovedujem · on odpoveduje"
+  },
+  "continuous": {
+   "en": "he is cancelling",
+   "sl": "on zdaj odpoveduje"
+  },
+  "past": {
+   "en": "he cancelled",
+   "sl": "on je odpovedal"
+  },
+  "perfect": {
+   "en": "he has cancelled",
+   "sl": "on je odpovedal"
+  },
+  "future": {
+   "en": "he will cancel",
+   "sl": "on bo odpovedal"
+  },
+  "participle": {
+   "en": "cancelled",
+   "sl": "odpovedan"
+  }
+ },
+ {
+  "id": "a2:1456",
+  "infinitive": {
+   "en": "carry",
+   "sl": "nesti • nositi"
+  },
+  "present": {
+   "en": "I carry · he carries",
+   "sl": "jaz nesem · on nese"
+  },
+  "continuous": {
+   "en": "he is carrying",
+   "sl": "on zdaj nese"
+  },
+  "past": {
+   "en": "he carried",
+   "sl": "on je nesel"
+  },
+  "perfect": {
+   "en": "he has carried",
+   "sl": "on je nesel"
+  },
+  "future": {
+   "en": "he will carry",
+   "sl": "on bo nesel"
+  },
+  "participle": {
+   "en": "carried",
+   "sl": "nesen"
+  }
+ },
+ {
+  "id": "a1:487",
+  "infinitive": {
+   "en": "clean",
+   "sl": "čistiti"
+  },
+  "present": {
+   "en": "I clean · he cleans",
+   "sl": "jaz čistim · on čisti"
+  },
+  "continuous": {
+   "en": "he is cleaning",
+   "sl": "on zdaj čisti"
+  },
+  "past": {
+   "en": "he cleaned",
+   "sl": "on je čistil"
+  },
+  "perfect": {
+   "en": "he has cleaned",
+   "sl": "on je čistil"
+  },
+  "future": {
+   "en": "he will clean",
+   "sl": "on bo čistil"
+  },
+  "participle": {
+   "en": "cleaned",
+   "sl": "čiščen"
+  }
+ },
+ {
+  "id": "a2:1228",
+  "infinitive": {
+   "en": "close",
+   "sl": "zapreti • zapirati"
+  },
+  "present": {
+   "en": "I close · he closes",
+   "sl": "jaz zapiram · on zapira"
+  },
+  "continuous": {
+   "en": "he is closing",
+   "sl": "on zdaj zapira"
+  },
+  "past": {
+   "en": "he closed",
+   "sl": "on je zaprl"
+  },
+  "perfect": {
+   "en": "he has closed",
+   "sl": "on je zaprl"
+  },
+  "future": {
+   "en": "he will close",
+   "sl": "on bo zaprl"
+  },
+  "participle": {
+   "en": "closed",
+   "sl": "zaprt"
+  }
+ },
+ {
+  "id": "a1:317",
+  "infinitive": {
+   "en": "cook",
+   "sl": "kuhati"
+  },
+  "present": {
+   "en": "I cook · he cooks",
+   "sl": "jaz kuham · on kuha"
+  },
+  "continuous": {
+   "en": "he is cooking",
+   "sl": "on zdaj kuha"
+  },
+  "past": {
+   "en": "he cooked",
+   "sl": "on je kuhal"
+  },
+  "perfect": {
+   "en": "he has cooked",
+   "sl": "on je kuhal"
+  },
+  "future": {
+   "en": "he will cook",
+   "sl": "on bo kuhal"
+  },
+  "participle": {
+   "en": "cooked",
+   "sl": "kuhan"
+  }
+ },
+ {
+  "id": "a1:650",
+  "infinitive": {
+   "en": "cry",
+   "sl": "jokati"
+  },
+  "present": {
+   "en": "I cry · he cries",
+   "sl": "jaz jokam · on joka"
+  },
+  "continuous": {
+   "en": "he is crying",
+   "sl": "on zdaj joka"
+  },
+  "past": {
+   "en": "he cried",
+   "sl": "on je jokal"
+  },
+  "perfect": {
+   "en": "he has cried",
+   "sl": "on je jokal"
+  },
+  "future": {
+   "en": "he will cry",
+   "sl": "on bo jokal"
+  },
+  "participle": {
+   "en": "cried",
+   "sl": "jokal"
+  }
+ },
+ {
+  "id": "a1:588",
+  "infinitive": {
+   "en": "dance",
+   "sl": "plesati"
+  },
+  "present": {
+   "en": "I dance · he dances",
+   "sl": "jaz plešem · on pleše"
+  },
+  "continuous": {
+   "en": "he is dancing",
+   "sl": "on zdaj pleše"
+  },
+  "past": {
+   "en": "he danced",
+   "sl": "on je plesal"
+  },
+  "perfect": {
+   "en": "he has danced",
+   "sl": "on je plesal"
+  },
+  "future": {
+   "en": "he will dance",
+   "sl": "on bo plesal"
+  },
+  "participle": {
+   "en": "danced",
+   "sl": "plesal"
+  }
+ },
+ {
+  "id": "a2:1380",
+  "infinitive": {
+   "en": "die",
+   "sl": "umreti • umirati"
+  },
+  "present": {
+   "en": "I die · he dies",
+   "sl": "jaz umiram · on umira"
+  },
+  "continuous": {
+   "en": "he is dying",
+   "sl": "on zdaj umira"
+  },
+  "past": {
+   "en": "he died",
+   "sl": "on je umrl"
+  },
+  "perfect": {
+   "en": "he has died",
+   "sl": "on je umrl"
+  },
+  "future": {
+   "en": "he will die",
+   "sl": "on bo umrl"
+  },
+  "participle": {
+   "en": "died",
+   "sl": "umrl"
+  }
+ },
+ {
+  "id": "a1:257",
+  "infinitive": {
+   "en": "greet",
+   "sl": "pozdraviti • pozdravljati"
+  },
+  "present": {
+   "en": "I greet · he greets",
+   "sl": "jaz pozdravljam · on pozdravlja"
+  },
+  "continuous": {
+   "en": "he is greeting",
+   "sl": "on zdaj pozdravlja"
+  },
+  "past": {
+   "en": "he greeted",
+   "sl": "on je pozdravil"
+  },
+  "perfect": {
+   "en": "he has greeted",
+   "sl": "on je pozdravil"
+  },
+  "future": {
+   "en": "he will greet",
+   "sl": "on bo pozdravil"
+  },
+  "participle": {
+   "en": "greeted",
+   "sl": "pozdravljen"
+  }
+ },
+ {
+  "id": "a1:277",
+  "infinitive": {
+   "en": "help",
+   "sl": "pomagati"
+  },
+  "present": {
+   "en": "I help · he helps",
+   "sl": "jaz pomagam · on pomaga"
+  },
+  "continuous": {
+   "en": "he is helping",
+   "sl": "on zdaj pomaga"
+  },
+  "past": {
+   "en": "he helped",
+   "sl": "on je pomagal"
+  },
+  "perfect": {
+   "en": "he has helped",
+   "sl": "on je pomagal"
+  },
+  "future": {
+   "en": "he will help",
+   "sl": "on bo pomagal"
+  },
+  "participle": {
+   "en": "helped",
+   "sl": "pomagal"
+  }
+ },
+ {
+  "id": "a1:321",
+  "infinitive": {
+   "en": "kiss",
+   "sl": "poljubiti • poljubljati"
+  },
+  "present": {
+   "en": "I kiss · he kisses",
+   "sl": "jaz poljubljam · on poljublja"
+  },
+  "continuous": {
+   "en": "he is kissing",
+   "sl": "on zdaj poljublja"
+  },
+  "past": {
+   "en": "he kissed",
+   "sl": "on je poljubil"
+  },
+  "perfect": {
+   "en": "he has kissed",
+   "sl": "on je poljubil"
+  },
+  "future": {
+   "en": "he will kiss",
+   "sl": "on bo poljubil"
+  },
+  "participle": {
+   "en": "kissed",
+   "sl": "poljubljen"
+  }
+ },
+ {
+  "id": "a1:323",
+  "infinitive": {
+   "en": "laugh",
+   "sl": "smejati se"
+  },
+  "present": {
+   "en": "I laugh · he laughs",
+   "sl": "jaz se smejem · on se smeje"
+  },
+  "continuous": {
+   "en": "he is laughing",
+   "sl": "on se zdaj smeje"
+  },
+  "past": {
+   "en": "he laughed",
+   "sl": "on se je smejal"
+  },
+  "perfect": {
+   "en": "he has laughed",
+   "sl": "on se je smejal"
+  },
+  "future": {
+   "en": "he will laugh",
+   "sl": "on se bo smejal"
+  },
+  "participle": {
+   "en": "laughed",
+   "sl": "smejal se"
+  }
+ },
+ {
+  "id": "a1:225",
+  "infinitive": {
+   "en": "like",
+   "sl": "imeti rad • biti všeč"
+  },
+  "present": {
+   "en": "I like · he likes",
+   "sl": "jaz imam rad · on ima rad"
+  },
+  "continuous": {
+   "en": "",
+   "sl": ""
+  },
+  "past": {
+   "en": "he liked",
+   "sl": "on je imel rad"
+  },
+  "perfect": {
+   "en": "he has liked",
+   "sl": "on je imel rad"
+  },
+  "future": {
+   "en": "he will like",
+   "sl": "on bo imel rad"
+  },
+  "participle": {
+   "en": "liked",
+   "sl": "imel rad"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "listen",
+   "sl": "poslušati"
+  },
+  "present": {
+   "en": "I listen · he listens",
+   "sl": "jaz poslušam · on posluša"
+  },
+  "continuous": {
+   "en": "he is listening",
+   "sl": "on zdaj posluša"
+  },
+  "past": {
+   "en": "he listened",
+   "sl": "on je poslušal"
+  },
+  "perfect": {
+   "en": "he has listened",
+   "sl": "on je poslušal"
+  },
+  "future": {
+   "en": "he will listen",
+   "sl": "on bo poslušal"
+  },
+  "participle": {
+   "en": "listened",
+   "sl": "poslušan"
+  }
+ },
+ {
+  "id": "a1:360",
+  "infinitive": {
+   "en": "live",
+   "sl": "živeti"
+  },
+  "present": {
+   "en": "I live · he lives",
+   "sl": "jaz živim · on živi"
+  },
+  "continuous": {
+   "en": "he is living",
+   "sl": "on zdaj živi"
+  },
+  "past": {
+   "en": "he lived",
+   "sl": "on je živel"
+  },
+  "perfect": {
+   "en": "he has lived",
+   "sl": "on je živel"
+  },
+  "future": {
+   "en": "he will live",
+   "sl": "on bo živel"
+  },
+  "participle": {
+   "en": "lived",
+   "sl": "živel"
+  }
+ },
+ {
+  "id": "a1:510",
+  "infinitive": {
+   "en": "look",
+   "sl": "gledati"
+  },
+  "present": {
+   "en": "I look · he looks",
+   "sl": "jaz gledam · on gleda"
+  },
+  "continuous": {
+   "en": "he is looking",
+   "sl": "on zdaj gleda"
+  },
+  "past": {
+   "en": "he looked",
+   "sl": "on je gledal"
+  },
+  "perfect": {
+   "en": "he has looked",
+   "sl": "on je gledal"
+  },
+  "future": {
+   "en": "he will look",
+   "sl": "on bo gledal"
+  },
+  "participle": {
+   "en": "looked",
+   "sl": "gledan"
+  }
+ },
+ {
+  "id": "a1:375",
+  "infinitive": {
+   "en": "love",
+   "sl": "ljubiti"
+  },
+  "present": {
+   "en": "I love · he loves",
+   "sl": "jaz ljubim · on ljubi"
+  },
+  "continuous": {
+   "en": "",
+   "sl": ""
+  },
+  "past": {
+   "en": "he loved",
+   "sl": "on je ljubil"
+  },
+  "perfect": {
+   "en": "he has loved",
+   "sl": "on je ljubil"
+  },
+  "future": {
+   "en": "he will love",
+   "sl": "on bo ljubil"
+  },
+  "participle": {
+   "en": "loved",
+   "sl": "ljubljen"
+  }
+ },
+ {
+  "id": "a1:106",
+  "infinitive": {
+   "en": "need",
+   "sl": "potrebovati"
+  },
+  "present": {
+   "en": "I need · he needs",
+   "sl": "jaz potrebujem · on potrebuje"
+  },
+  "continuous": {
+   "en": "",
+   "sl": ""
+  },
+  "past": {
+   "en": "he needed",
+   "sl": "on je potreboval"
+  },
+  "perfect": {
+   "en": "he has needed",
+   "sl": "on je potreboval"
+  },
+  "future": {
+   "en": "he will need",
+   "sl": "on bo potreboval"
+  },
+  "participle": {
+   "en": "needed",
+   "sl": "potrebovan"
+  }
+ },
+ {
+  "id": "a1:460",
+  "infinitive": {
+   "en": "open",
+   "sl": "odpreti • odpirati"
+  },
+  "present": {
+   "en": "I open · he opens",
+   "sl": "jaz odpiram · on odpira"
+  },
+  "continuous": {
+   "en": "he is opening",
+   "sl": "on zdaj odpira"
+  },
+  "past": {
+   "en": "he opened",
+   "sl": "on je odprl"
+  },
+  "perfect": {
+   "en": "he has opened",
+   "sl": "on je odprl"
+  },
+  "future": {
+   "en": "he will open",
+   "sl": "on bo odprl"
+  },
+  "participle": {
+   "en": "opened",
+   "sl": "odprt"
+  }
+ },
+ {
+  "id": "a1:391",
+  "infinitive": {
+   "en": "paint",
+   "sl": "slikati • barvati"
+  },
+  "present": {
+   "en": "I paint · he paints",
+   "sl": "jaz slikam · on slika"
+  },
+  "continuous": {
+   "en": "he is painting",
+   "sl": "on zdaj slika"
+  },
+  "past": {
+   "en": "he painted",
+   "sl": "on je slikal"
+  },
+  "perfect": {
+   "en": "he has painted",
+   "sl": "on je slikal"
+  },
+  "future": {
+   "en": "he will paint",
+   "sl": "on bo slikal"
+  },
+  "participle": {
+   "en": "painted",
+   "sl": "slikan"
+  }
+ },
+ {
+  "id": "a2:1700",
+  "infinitive": {
+   "en": "plan",
+   "sl": "načrtovati"
+  },
+  "present": {
+   "en": "I plan · he plans",
+   "sl": "jaz načrtujem · on načrtuje"
+  },
+  "continuous": {
+   "en": "he is planning",
+   "sl": "on zdaj načrtuje"
+  },
+  "past": {
+   "en": "he planned",
+   "sl": "on je načrtoval"
+  },
+  "perfect": {
+   "en": "he has planned",
+   "sl": "on je načrtoval"
+  },
+  "future": {
+   "en": "he will plan",
+   "sl": "on bo načrtoval"
+  },
+  "participle": {
+   "en": "planned",
+   "sl": "načrtovan"
+  }
+ },
+ {
+  "id": "a1:572",
+  "infinitive": {
+   "en": "play",
+   "sl": "igrati • igrati se"
+  },
+  "present": {
+   "en": "I play · he plays",
+   "sl": "jaz igram · on igra"
+  },
+  "continuous": {
+   "en": "he is playing",
+   "sl": "on zdaj igra"
+  },
+  "past": {
+   "en": "he played",
+   "sl": "on je igral"
+  },
+  "perfect": {
+   "en": "he has played",
+   "sl": "on je igral"
+  },
+  "future": {
+   "en": "he will play",
+   "sl": "on bo igral"
+  },
+  "participle": {
+   "en": "played",
+   "sl": "igran"
+  }
+ },
+ {
+  "id": "a2:1481",
+  "infinitive": {
+   "en": "practise",
+   "sl": "vaditi"
+  },
+  "present": {
+   "en": "I practise · he practises",
+   "sl": "jaz vadim · on vadi"
+  },
+  "continuous": {
+   "en": "he is practising",
+   "sl": "on zdaj vadi"
+  },
+  "past": {
+   "en": "he practised",
+   "sl": "on je vadil"
+  },
+  "perfect": {
+   "en": "he has practised",
+   "sl": "on je vadil"
+  },
+  "future": {
+   "en": "he will practise",
+   "sl": "on bo vadil"
+  },
+  "participle": {
+   "en": "practised",
+   "sl": "vadil"
+  }
+ },
+ {
+  "id": "a1:495",
+  "infinitive": {
+   "en": "rain",
+   "sl": "deževati"
+  },
+  "present": {
+   "en": "it rains",
+   "sl": "dežuje"
+  },
+  "continuous": {
+   "en": "it is raining",
+   "sl": "zdaj dežuje"
+  },
+  "past": {
+   "en": "it rained",
+   "sl": "deževalo je"
+  },
+  "perfect": {
+   "en": "it has rained",
+   "sl": "deževalo je"
+  },
+  "future": {
+   "en": "it will rain",
+   "sl": "deževalo bo"
+  },
+  "participle": {
+   "en": "rained",
+   "sl": "deževalo"
+  }
+ },
+ {
+  "id": "a1:322",
+  "infinitive": {
+   "en": "smile",
+   "sl": "smehljati se"
+  },
+  "present": {
+   "en": "I smile · he smiles",
+   "sl": "jaz se smehljam · on se smehlja"
+  },
+  "continuous": {
+   "en": "he is smiling",
+   "sl": "on se zdaj smehlja"
+  },
+  "past": {
+   "en": "he smiled",
+   "sl": "on se je smehljal"
+  },
+  "perfect": {
+   "en": "he has smiled",
+   "sl": "on se je smehljal"
+  },
+  "future": {
+   "en": "he will smile",
+   "sl": "on se bo smehljal"
+  },
+  "participle": {
+   "en": "smiled",
+   "sl": "smehljal se"
+  }
+ },
+ {
+  "id": "a1:490",
+  "infinitive": {
+   "en": "smoke",
+   "sl": "kaditi"
+  },
+  "present": {
+   "en": "I smoke · he smokes",
+   "sl": "jaz kadim · on kadi"
+  },
+  "continuous": {
+   "en": "he is smoking",
+   "sl": "on zdaj kadi"
+  },
+  "past": {
+   "en": "he smoked",
+   "sl": "on je kadil"
+  },
+  "perfect": {
+   "en": "he has smoked",
+   "sl": "on je kadil"
+  },
+  "future": {
+   "en": "he will smoke",
+   "sl": "on bo kadil"
+  },
+  "participle": {
+   "en": "smoked",
+   "sl": "kajen"
+  }
+ },
+ {
+  "id": "a1:518",
+  "infinitive": {
+   "en": "snow",
+   "sl": "snežiti"
+  },
+  "present": {
+   "en": "it snows",
+   "sl": "sneži"
+  },
+  "continuous": {
+   "en": "it is snowing",
+   "sl": "zdaj sneži"
+  },
+  "past": {
+   "en": "it snowed",
+   "sl": "snežilo je"
+  },
+  "perfect": {
+   "en": "it has snowed",
+   "sl": "snežilo je"
+  },
+  "future": {
+   "en": "it will snow",
+   "sl": "snežilo bo"
+  },
+  "participle": {
+   "en": "snowed",
+   "sl": "snežilo"
+  }
+ },
+ {
+  "id": "a1:14",
+  "infinitive": {
+   "en": "start",
+   "sl": "začeti • začenjati"
+  },
+  "present": {
+   "en": "I start · he starts",
+   "sl": "jaz začenjam · on začenja"
+  },
+  "continuous": {
+   "en": "he is starting",
+   "sl": "on zdaj začenja"
+  },
+  "past": {
+   "en": "he started",
+   "sl": "on je začel"
+  },
+  "perfect": {
+   "en": "he has started",
+   "sl": "on je začel"
+  },
+  "future": {
+   "en": "he will start",
+   "sl": "on bo začel"
+  },
+  "participle": {
+   "en": "started",
+   "sl": "začet"
+  }
+ },
+ {
+  "id": "a1:101",
+  "infinitive": {
+   "en": "stay",
+   "sl": "ostati • ostajati"
+  },
+  "present": {
+   "en": "I stay · he stays",
+   "sl": "jaz ostajam · on ostaja"
+  },
+  "continuous": {
+   "en": "he is staying",
+   "sl": "on zdaj ostaja"
+  },
+  "past": {
+   "en": "he stayed",
+   "sl": "on je ostal"
+  },
+  "perfect": {
+   "en": "he has stayed",
+   "sl": "on je ostal"
+  },
+  "future": {
+   "en": "he will stay",
+   "sl": "on bo ostal"
+  },
+  "participle": {
+   "en": "stayed",
+   "sl": "ostal"
+  }
+ },
+ {
+  "id": "a1:31",
+  "infinitive": {
+   "en": "stop",
+   "sl": "ustaviti se • ustavljati se"
+  },
+  "present": {
+   "en": "I stop · he stops",
+   "sl": "jaz se ustavljam · on se ustavlja"
+  },
+  "continuous": {
+   "en": "he is stopping",
+   "sl": "on se zdaj ustavlja"
+  },
+  "past": {
+   "en": "he stopped",
+   "sl": "on se je ustavil"
+  },
+  "perfect": {
+   "en": "he has stopped",
+   "sl": "on se je ustavil"
+  },
+  "future": {
+   "en": "he will stop",
+   "sl": "on se bo ustavil"
+  },
+  "participle": {
+   "en": "stopped",
+   "sl": "ustavil se"
+  }
+ },
+ {
+  "id": "a2:1405",
+  "infinitive": {
+   "en": "study",
+   "sl": "študirati"
+  },
+  "present": {
+   "en": "I study · he studies",
+   "sl": "jaz študiram · on študira"
+  },
+  "continuous": {
+   "en": "he is studying",
+   "sl": "on zdaj študira"
+  },
+  "past": {
+   "en": "he studied",
+   "sl": "on je študiral"
+  },
+  "perfect": {
+   "en": "he has studied",
+   "sl": "on je študiral"
+  },
+  "future": {
+   "en": "he will study",
+   "sl": "on bo študiral"
+  },
+  "participle": {
+   "en": "studied",
+   "sl": "študiran"
+  }
+ },
+ {
+  "id": "a1:492",
+  "infinitive": {
+   "en": "talk",
+   "sl": "govoriti"
+  },
+  "present": {
+   "en": "I talk · he talks",
+   "sl": "jaz govorim · on govori"
+  },
+  "continuous": {
+   "en": "he is talking",
+   "sl": "on zdaj govori"
+  },
+  "past": {
+   "en": "he talked",
+   "sl": "on je govoril"
+  },
+  "perfect": {
+   "en": "he has talked",
+   "sl": "on je govoril"
+  },
+  "future": {
+   "en": "he will talk",
+   "sl": "on bo govoril"
+  },
+  "participle": {
+   "en": "talked",
+   "sl": "govoril"
+  }
+ },
+ {
+  "id": "a1:515",
+  "infinitive": {
+   "en": "taste",
+   "sl": "pokusiti • pokušati"
+  },
+  "present": {
+   "en": "I taste · he tastes",
+   "sl": "jaz pokušam · on pokuša"
+  },
+  "continuous": {
+   "en": "he is tasting",
+   "sl": "on zdaj pokuša"
+  },
+  "past": {
+   "en": "he tasted",
+   "sl": "on je pokusil"
+  },
+  "perfect": {
+   "en": "he has tasted",
+   "sl": "on je pokusil"
+  },
+  "future": {
+   "en": "he will taste",
+   "sl": "on bo pokusil"
+  },
+  "participle": {
+   "en": "tasted",
+   "sl": "pokušen"
+  }
+ },
+ {
+  "id": "a1:127",
+  "infinitive": {
+   "en": "thank",
+   "sl": "zahvaliti se • zahvaljevati se"
+  },
+  "present": {
+   "en": "I thank · he thanks",
+   "sl": "jaz se zahvaljujem · on se zahvaljuje"
+  },
+  "continuous": {
+   "en": "he is thanking",
+   "sl": "on se zdaj zahvaljuje"
+  },
+  "past": {
+   "en": "he thanked",
+   "sl": "on se je zahvalil"
+  },
+  "perfect": {
+   "en": "he has thanked",
+   "sl": "on se je zahvalil"
+  },
+  "future": {
+   "en": "he will thank",
+   "sl": "on se bo zahvalil"
+  },
+  "participle": {
+   "en": "thanked",
+   "sl": "zahvalil se"
+  }
+ },
+ {
+  "id": "a2:1148",
+  "infinitive": {
+   "en": "travel",
+   "sl": "potovati"
+  },
+  "present": {
+   "en": "I travel · he travels",
+   "sl": "jaz potujem · on potuje"
+  },
+  "continuous": {
+   "en": "he is travelling",
+   "sl": "on zdaj potuje"
+  },
+  "past": {
+   "en": "he travelled",
+   "sl": "on je potoval"
+  },
+  "perfect": {
+   "en": "he has travelled",
+   "sl": "on je potoval"
+  },
+  "future": {
+   "en": "he will travel",
+   "sl": "on bo potoval"
+  },
+  "participle": {
+   "en": "travelled",
+   "sl": "potoval"
+  }
+ },
+ {
+  "id": "a1:622",
+  "infinitive": {
+   "en": "try",
+   "sl": "poskusiti • poskušati"
+  },
+  "present": {
+   "en": "I try · he tries",
+   "sl": "jaz poskušam · on poskuša"
+  },
+  "continuous": {
+   "en": "he is trying",
+   "sl": "on zdaj poskuša"
+  },
+  "past": {
+   "en": "he tried",
+   "sl": "on je poskusil"
+  },
+  "perfect": {
+   "en": "he has tried",
+   "sl": "on je poskusil"
+  },
+  "future": {
+   "en": "he will try",
+   "sl": "on bo poskusil"
+  },
+  "participle": {
+   "en": "tried",
+   "sl": "poskušen"
+  }
+ },
+ {
+  "id": "a1:83",
+  "infinitive": {
+   "en": "use",
+   "sl": "uporabiti • uporabljati"
+  },
+  "present": {
+   "en": "I use · he uses",
+   "sl": "jaz uporabljam · on uporablja"
+  },
+  "continuous": {
+   "en": "he is using",
+   "sl": "on zdaj uporablja"
+  },
+  "past": {
+   "en": "he used",
+   "sl": "on je uporabil"
+  },
+  "perfect": {
+   "en": "he has used",
+   "sl": "on je uporabil"
+  },
+  "future": {
+   "en": "he will use",
+   "sl": "on bo uporabil"
+  },
+  "participle": {
+   "en": "used",
+   "sl": "uporabljen"
+  }
+ },
+ {
+  "id": "a1:89",
+  "infinitive": {
+   "en": "visit",
+   "sl": "obiskati • obiskovati"
+  },
+  "present": {
+   "en": "I visit · he visits",
+   "sl": "jaz obiskujem · on obiskuje"
+  },
+  "continuous": {
+   "en": "he is visiting",
+   "sl": "on zdaj obiskuje"
+  },
+  "past": {
+   "en": "he visited",
+   "sl": "on je obiskal"
+  },
+  "perfect": {
+   "en": "he has visited",
+   "sl": "on je obiskal"
+  },
+  "future": {
+   "en": "he will visit",
+   "sl": "on bo obiskal"
+  },
+  "participle": {
+   "en": "visited",
+   "sl": "obiskan"
+  }
+ },
+ {
+  "id": "a1:642",
+  "infinitive": {
+   "en": "wait",
+   "sl": "čakati"
+  },
+  "present": {
+   "en": "I wait · he waits",
+   "sl": "jaz čakam · on čaka"
+  },
+  "continuous": {
+   "en": "he is waiting",
+   "sl": "on zdaj čaka"
+  },
+  "past": {
+   "en": "he waited",
+   "sl": "on je čakal"
+  },
+  "perfect": {
+   "en": "he has waited",
+   "sl": "on je čakal"
+  },
+  "future": {
+   "en": "he will wait",
+   "sl": "on bo čakal"
+  },
+  "participle": {
+   "en": "waited",
+   "sl": "čakal"
+  }
+ },
+ {
+  "id": "a1:413",
+  "infinitive": {
+   "en": "want",
+   "sl": "hoteti • želeti"
+  },
+  "present": {
+   "en": "I want · he wants",
+   "sl": "jaz hočem · on hoče"
+  },
+  "continuous": {
+   "en": "",
+   "sl": ""
+  },
+  "past": {
+   "en": "he wanted",
+   "sl": "on je hotel"
+  },
+  "perfect": {
+   "en": "he has wanted",
+   "sl": "on je hotel"
+  },
+  "future": {
+   "en": "he will want",
+   "sl": "on bo hotel"
+  },
+  "participle": {
+   "en": "wanted",
+   "sl": "hotel"
+  }
+ },
+ {
+  "id": "a1:645",
+  "infinitive": {
+   "en": "wash",
+   "sl": "prati • umivati"
+  },
+  "present": {
+   "en": "I wash · he washes",
+   "sl": "jaz perem · on pere"
+  },
+  "continuous": {
+   "en": "he is washing",
+   "sl": "on zdaj pere"
+  },
+  "past": {
+   "en": "he washed",
+   "sl": "on je pral"
+  },
+  "perfect": {
+   "en": "he has washed",
+   "sl": "on je pral"
+  },
+  "future": {
+   "en": "he will wash",
+   "sl": "on bo pral"
+  },
+  "participle": {
+   "en": "washed",
+   "sl": "pran"
+  }
+ },
+ {
+  "id": "a1:43",
+  "infinitive": {
+   "en": "work",
+   "sl": "delati"
+  },
+  "present": {
+   "en": "I work · he works",
+   "sl": "jaz delam · on dela"
+  },
+  "continuous": {
+   "en": "he is working",
+   "sl": "on zdaj dela"
+  },
+  "past": {
+   "en": "he worked",
+   "sl": "on je delal"
+  },
+  "perfect": {
+   "en": "he has worked",
+   "sl": "on je delal"
+  },
+  "future": {
+   "en": "he will work",
+   "sl": "on bo delal"
+  },
+  "participle": {
+   "en": "worked",
+   "sl": "delal"
+  }
+ }
+]

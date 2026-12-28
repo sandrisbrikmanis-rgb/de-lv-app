@@ -669,7 +669,7 @@ a1:690	A1	essen	eat	sööma	DE
 a1:691	A1	Essen	food	toit	DE
 a1:692	A1	Gemüse	vegetables	köögiviljad	DE
 a1:693	A1	Obst	fruit	puuviljad	DE
-a1:694	A1	Ferien	school holidays	vaheaeg (kool)	DE
+a1:694	A1	Ferien	school holidays	koolivaheaeg	LAB
 a1:695	A1	Urlaub	a holiday	puhkus	DE
 a1:696	A1	Stadt	a city • a town	linn	DE
 a1:697	A1	Staat	a state	riik	DE
@@ -796,7 +796,7 @@ a2:45	A2	anheizen	light a fire	tuld süütama • tuld tegema	LAB
 a2:46	A2	Anker	an anchor	ankur	DE
 a2:47	A2	Anklage	an accusation	süüdistus	DE
 a2:48	A2	anklagen	accuse	süüdistama	DE
-a2:49	A2	ankleiden	dress	riietama	DE
+a2:49	A2	ankleiden	dress	riietuma • riietama	LAB
 a2:50	A2	anklicken	click on	klõpsama	DE
 a2:52	A2	Ankunft	an arrival	saabumine	DE
 a2:53	A2	Anlass	an occasion	sündmus • puhk • põhjus	LAB
@@ -817,7 +817,7 @@ a2:68	A2	Antibiotikum	an antibiotic	antibiootikum	DE
 a2:70	A2	Anwendung	a use • an application	kasutamine • rakendamine	LAB
 a2:71	A2	anwesend	present	kohalolev	DE
 a2:72	A2	Anwesenheit	presence	kohalolek	DE
-a2:73	A2	Anzahl	a number	arv	DE
+a2:73	A2	Anzahl	a number	hulk • arv	LAB
 a2:74	A2	Anzeige	an advertisement	kuulutus • reklaam	LAB
 a2:75	A2	anzünden	light	süütama	DE
 a2:76	A2	Apotheke	a pharmacy	apteek	DE
@@ -863,7 +863,7 @@ a2:117	A2	aufhalten	delay	kinni pidama • viivitama	LAB
 a2:118	A2	aufheben	lift • keep	üles tõstma • alles hoidma	LAB
 a2:119	A2	aufheitern	cheer up	tuju parandama	DE
 a2:120	A2	aufholen	catch up	järele jõudma	DE
-a2:122	A2	aufklären	clarify	välja selgitama	DE
+a2:122	A2	aufklären	clarify	selgitama • välja selgitama	LAB
 a2:123	A2	aufknöpfen	unbutton	lahti nööpima	DE
 a2:124	A2	aufkochen	bring to the boil	keema ajama	DE
 a2:125	A2	aufkommen	arise	tekkima	DE
@@ -1167,7 +1167,7 @@ a2:438	A2	Etikett	a label	etikett • silt	DE
 a2:439	A2	etwa	roughly	umbes	DE
 a2:440	A2	Eule	an owl	öökull	DE
 a2:441	A2	Europäer	a European	eurooplane	DE
-a2:442	A2	europäisch	European	euroopa • euroopalik	DE
+a2:442	A2	europäisch	European	Euroopa • euroopalik	LAB
 a2:443	A2	Fabrik	a factory	tehas	DE
 a2:444	A2	Fach	a compartment • a subject	lahter • õppeaine	LAB
 a2:445	A2	Fächer	a fan	lehvik	DE
@@ -1580,7 +1580,7 @@ a2:879	A2	Leiter	a manager	juht	DE
 a2:880	A2	Leitung	management	juhtimine • juhtkond	LAB
 a2:881	A2	Lenkrad	a steering wheel	rool	DE
 a2:882	A2	Leser	a reader	lugeja	DE
-a2:884	A2	lieber	rather	meelsamini	DE
+a2:884	A2	lieber	rather	pigem • meelsamini	LAB
 a2:885	A2	Liebling	a darling • a favourite	kallis • lemmik	LAB
 a2:886	A2	liefern	deliver	kohale toimetama	DE
 a2:887	A2	Lieferung	a delivery	tarne	DE
@@ -1678,7 +1678,7 @@ a2:989	A2	nah	near	lähedane	DE
 a2:990	A2	Nähe	proximity	lähedus	DE
 a2:991	A2	nähen	sew	õmblema	DE
 a2:992	A2	näher	closer	lähem	DE
-a2:994	A2	Nahrungsmittel	a foodstuff	toiduained	DE
+a2:994	A2	Nahrungsmittel	a foodstuff	toiduaine	LAB
 a2:995	A2	nämlich	namely	nimelt	DE
 a2:996	A2	naschen	eat sweets	maiustama	DE
 a2:997	A2	Nationalität	a nationality	rahvus • kodakondsus	LAB
@@ -1704,7 +1704,7 @@ a2:1017	A2	Norden	north	põhi	DE
 a2:1018	A2	Note	a mark	hinne	DE
 a2:1019	A2	notieren	write down	üles kirjutama	DE
 a2:1020	A2	nötig	necessary	vajalik	DE
-a2:1021	A2	Notiz	a note	märkus	DE
+a2:1021	A2	Notiz	a note	märge	LAB
 a2:1022	A2	Notizbuch	a notebook	märkmik	DE
 a2:1023	A2	im Nu	instantly	silmapilkselt • otsekohe	LAB
 a2:1024	A2	Nudeln	noodles	nuudlid	DE
@@ -1970,7 +1970,7 @@ a2:1304	A2	sich verabreden	arrange to meet	kohtumist kokku leppima	DE
 a2:1305	A2	sich verabschieden	say goodbye	hüvasti jätma	DE
 a2:1306	A2	sich verheiraten	marry	abielluma	DE
 a2:1307	A2	sich verlieben	fall in love	armuma	DE
-a2:1310	A2	Sicherheit	safety • security	turvalisus	DE
+a2:1310	A2	Sicherheit	safety • security	ohutus • turvalisus	LAB
 a2:1311	A2	Sicherheitsgurt	a seat belt	turvavöö	DE
 a2:1312	A2	Sieg	a victory	võit	DE
 a2:1313	A2	Sieger	a winner	võitja	DE
@@ -2069,7 +2069,7 @@ a2:1410	A2	Tabak	tobacco	tubakas	DE
 a2:1411	A2	Tabelle	a table	tabel	DE
 a2:1412	A2	Tablett	a tray	kandik	DE
 a2:1413	A2	Tablette	a tablet	tablett	DE
-a2:1414	A2	Tafel	a blackboard • a plaque	tahvel • plaat	DE
+a2:1414	A2	Tafel	a blackboard • a plaque	tahvel • mälestustahvel	LAB
 a2:1415	A2	täglich	daily	iga päev	DE
 a2:1416	A2	Tal	a valley	org	DE
 a2:1417	A2	Tankstelle	a petrol station	tankla	DE
@@ -2169,7 +2169,7 @@ a2:1515	A2	Verkehr	traffic	liiklus	DE
 a2:1516	A2	Verkehrsampel	traffic lights	valgusfoor	DE
 a2:1517	A2	Verkehrsmittel	a means of transport	transpordivahend	DE
 a2:1518	A2	verlangen	demand	nõudma • taotlema	DE
-a2:1519	A2	verlassen	leave	maha jätma	DE
+a2:1519	A2	verlassen	leave	lahkuma • maha jätma	LAB
 a2:1520	A2	verpassen	miss	maha jääma	DE
 a2:1521	A2	verrückt	crazy	hull	DE
 a2:1522	A2	verschieden	various	erinev	DE
@@ -2269,7 +2269,7 @@ a2:1618	A2	zweitens	secondly	teiseks	DE
 a2:1619	A2	Zwilling	a twin	kaksik	DE
 a2:1622	A2	ansehen	watch	vaatama • ära vaatama	DE
 a2:1632	A2	erst	not until	alles • mitte varem kui	DE
-a2:1634	A2	über	above • across	kohal • üle • kohta	DE
+a2:1634	A2	über	above • across	kohal • üle	LAB
 a2:1638	A2	Ahnung	a hunch	aimdus	DE
 a2:1639	A2	als	as • than	nagu • kui	LAB
 a2:1641	A2	Arbeitstag	a working day	tööpäev	DE
@@ -2425,7 +2425,7 @@ b1:47	B1	Abgang	leaving	lahkumine	DE
 b1:48	B1	Abgas	an exhaust gas	heitgaas	DE
 b1:49	B1	abgehen	leave	lahkuma	DE
 b1:50	B1	abgekürzt	abbreviated	lühendatud	DE
-b1:51	B1	abhalten	deter	eemal hoidma	DE
+b1:51	B1	abhalten	deter	heidutama • eemal hoidma	LAB
 b1:52	B1	Abhang	a slope	nõlv	DE
 b1:53	B1	abhängen	depend	sõltuma	DE
 b1:54	B1	abhängig	dependent	sõltuv	DE
@@ -2444,7 +2444,7 @@ b1:69	B1	abreißen	demolish	lammutama	DE
 b1:70	B1	Absatz	a paragraph	lõik	DE
 b1:71	B1	abschaffen	abolish	tühistama • kaotama (seadust, tava)	LAB
 b1:72	B1	Abschied	a farewell	hüvastijätt	DE
-b1:73	B1	Abschluss	a conclusion	lõpetamine	DE
+b1:73	B1	Abschluss	a conclusion	lõpp • lõpetamine	LAB
 b1:74	B1	Abschnitt	a section • a stage	lõik • etapp	LAB
 b1:75	B1	abschreiben	copy	maha kirjutama • kopeerima	LAB
 b1:76	B1	abseits	out of the way	eemal • kõrval	DE
@@ -2455,7 +2455,7 @@ b1:81	B1	Absicht	an intention	kavatsus	DE
 b1:82	B1	absichtlich	deliberately	tahtlikult	DE
 b1:83	B1	absolvieren	graduate	õpinguid lõpetama	DE
 b1:84	B1	absperren	cordon off	tõkestama	DE
-b1:85	B1	abspielen	play back	esitama	DE
+b1:85	B1	abspielen	play back	taasesitama • mängima	LAB
 b1:86	B1	absprechen	agree on	kokku leppima	DE
 b1:87	B1	abstatten	pay a visit	külastama	DE
 b1:88	B1	abstürzen	crash	alla kukkuma	DE
@@ -2465,7 +2465,7 @@ b1:92	B1	Agent	an agent	agent	DE
 b1:93	B1	Agentur	an agency	agentuur	DE
 b1:94	B1	Abwesenheit	an absence	äraolek	DE
 b1:95	B1	abziehen	subtract	lahutama (arvu)	LAB
-b1:96	B1	Ader	a vein • a blood vessel	soon • veen	DE
+b1:96	B1	Ader	a vein • a blood vessel	veen • veresoon	LAB
 b1:97	B1	adrett	neat	korralik	DE
 b1:98	B1	adressieren	address	adresseerima	DE
 b1:99	B1	Aggression	aggression	agressioon	DE
@@ -2659,7 +2659,7 @@ b1:315	B1	Beilage	a side dish	lisand	DE
 b1:316	B1	Beileid	condolences	kaastunne	DE
 b1:317	B1	Beiname	a nickname	hüüdnimi	DE
 b1:319	B1	beiseite	aside	kõrvale	DE
-b1:320	B1	beißend	caustic	salvav	DE
+b1:320	B1	beißend	caustic	söövitav • salvav	LAB
 b1:321	B1	Beitrag	a contribution	panus	DE
 b1:322	B1	beitragen	contribute	panustama • kaasa aitama	LAB
 b1:323	B1	beitreten	join	liituma	DE
@@ -3139,13 +3139,13 @@ b1:872	B1	faul	lazy	laisk	DE
 b1:873	B1	faulenzen	laze about	logelema	DE
 b1:874	B1	Faulheit	laziness	laiskus	DE
 b1:875	B1	Fax	a fax	faks	DE
-b1:876	B1	faxen	fax	faksima	DE
+b1:876	B1	faxen	fax	faksi saatma	LAB
 b1:877	B1	Feder	a feather	sulg	DE
 b1:878	B1	feierlich	solemn	pidulik	DE
 b1:879	B1	Feige	a fig	viigimari	DE
 b1:880	B1	feige	cowardly	arg	DE
 b1:881	B1	feindlich	hostile	vaenulik	DE
-b1:882	B1	Feinwäsche	delicates	õrnpesu	DE
+b1:882	B1	Feinwäsche	delicates	õrn pesu	LAB
 b1:883	B1	Felsen	a cliff	kalju	DE
 b1:884	B1	Ferienkurs	a vacation course	vaheajakursus	DE
 b1:885	B1	fernbleiben	stay away	puuduma	DE
@@ -3249,7 +3249,7 @@ b1:992	B1	gebären	give birth	sünnitama	DE
 b1:993	B1	Gebet	a prayer	palve	DE
 b1:995	B1	gebildet	educated	haritud	DE
 b1:996	B1	Gebirge	a mountain range	mäestik	DE
-b1:997	B1	gebogen	curved	kõverdatud	DE
+b1:997	B1	gebogen	curved	kumer • kaarjas	LAB
 b1:998	B1	Gebrauch	usage	kasutamine	DE
 b1:1000	B1	Gebrauchsanweisung	operating instructions	kasutusjuhend	DE
 b1:1001	B1	Gebühr	a fee	tasu • lõiv	LAB
@@ -3519,7 +3519,7 @@ b1:1303	B1	Holzhauer	a lumberjack	metsaraidur • puuraiuja	DE
 b1:1304	B1	hölzern	wooden	puidust • puust	LAB
 b1:1305	B1	Homosexuelle	a gay man	gei • homoseksuaalne mees	LAB
 b1:1306	B1	Hopfen	hops	humal	DE
-b1:1307	B1	Hopfenstange	a hop pole	humalavarras	DE
+b1:1307	B1	Hopfenstange	a hop pole	humalaritv	LAB
 b1:1308	B1	hörbar	audible	kuuldav	DE
 b1:1310	B1	Horizont	a horizon	horisont	DE
 b1:1311	B1	Horn	a horn	sarv	DE
@@ -3873,7 +3873,7 @@ b1:1694	B1	lächerlich	ridiculous	naeruväärne	DE
 b1:1695	B1	Lachs	a salmon	lõhe	DE
 b1:1696	B1	Räucherlachs	smoked salmon	suitsulõhe	DE
 b1:1697	B1	Lack	varnish	lakk	DE
-b1:1698	B1	Lackentferner	nail varnish remover	lakieemaldaja	DE
+b1:1698	B1	Lackentferner	nail varnish remover	küünelakieemaldaja	LAB
 b1:1699	B1	laden	load	laadima	DE
 b1:1700	B1	Ladendieb	a shoplifter	poevaras	DE
 b1:1701	B1	Laderaum	a cargo hold	lastiruum	DE
@@ -5000,7 +5000,7 @@ b1:2929	B1	Trümmer	rubble	rusud	LAB
 b1:2930	B1	Trumpf	a trump card	trump	DE
 b1:2932	B1	Truppe	a troupe • a military unit	trupp • väeüksus	LAB
 b1:2933	B1	Truthahn	a turkey	kalkun	DE
-b1:2934	B1	Truthenne	a turkey hen	emaskalkun	DE
+b1:2934	B1	Truthenne	a turkey hen	emakalkun	LAB
 b1:2936	B1	Turner	a gymnast	võimleja	DE
 b1:2937	B1	Turnhalle	a gym	spordisaal • võimla	LAB
 b1:2938	B1	Turnübung	a gymnastic exercise	võimlemisharjutus	DE
@@ -5050,7 +5050,7 @@ b1:2990	B1	unbestimmt	indefinite	määramatu • ebamäärane	DE
 b1:2991	B1	unbrauchbar	unusable	kasutuskõlbmatu	DE
 b1:2992	B1	undankbar	ungrateful	tänamatu	DE
 b1:2993	B1	unendlich	infinite	lõputu	DE
-b1:2994	B1	unentschieden	drawn	viigis	DE
+b1:2994	B1	unentschieden	drawn	viigiline	LAB
 b1:2995	B1	unerwartet	unexpected	ootamatu	DE
 b1:2996	B1	Ungeduld	impatience	kannatamatus	DE
 b1:2997	B1	ungeheuer	tremendous	hiiglaslik	DE
@@ -5207,7 +5207,7 @@ b1:3183	B1	Waise	an orphan	orb	DE
 b1:3184	B1	Walzer	a waltz	valss	DE
 b1:3186	B1	Wappen	a coat of arms	vapp	DE
 b1:3188	B1	wärmen	warm	soojendama	DE
-b1:3190	B1	Wärmflasche	a hot-water bottle	soojenduspudel	DE
+b1:3190	B1	Wärmflasche	a hot-water bottle	kuumaveekott	LAB
 b1:3191	B1	Warnung	a warning	hoiatus	DE
 b1:3192	B1	Wärter	a keeper	loomatalitaja	LAB
 b1:3193	B1	Warteraum	a waiting room	ooteruum	DE
@@ -5215,7 +5215,7 @@ b1:3195	B1	Waschanlage	a car wash	autopesula	DE
 b1:3196	B1	Wäscherei	a laundry	pesumaja	DE
 b1:3197	B1	wasserdicht	waterproof	veekindel	DE
 b1:3198	B1	Wasserfall	a waterfall	juga	DE
-b1:3199	B1	Wasserleitung	a water pipe	veetorustik	DE
+b1:3199	B1	Wasserleitung	a water pipe	veetoru	LAB
 b1:3200	B1	Wassersport	water sports	veesport	DE
 b1:3201	B1	Wasserski	a water ski	veesuusk	DE
 b1:3202	B1	Watte	cotton wool	vatt	DE
@@ -5930,7 +5930,7 @@ b2:261	B2	Bleigehalt	lead content	pliisisaldus	DE
 b2:262	B2	bleihaltig	containing lead	pliid sisaldav	DE
 b2:263	B2	bleichen	bleach	pleegitama • pleekima	DE
 b2:264	B2	blenden	dazzle	pimestama	LAB
-b2:265	B2	Blindgänger	an unexploded bomb • a dud	lõhkemata mürsk	DE
+b2:265	B2	Blindgänger	an unexploded bomb • a dud	lõhkemata pomm • lõhkemata mürsk	LAB
 b2:266	B2	Blitzableiter	a lightning conductor	piksevarras	DE
 b2:267	B2	Blitzlicht	a flash	välklamp • välklambi valgus	LAB
 b2:268	B2	Militärblock	a military bloc	sõjaline blokk	DE
@@ -6265,7 +6265,7 @@ b2:640	B2	entsagen	renounce	loobuma • lahti ütlema	DE
 b2:641	B2	entseuchen	disinfect	desinfitseerima	DE
 b2:642	B2	sich entsinnen	recollect	mäletama • meenutama	DE
 b2:644	B2	entstellen	disfigure • distort	moonutama • inetuks tegema	DE
-b2:646	B2	entwerfen	draft • sketch	visandama	DE
+b2:646	B2	entwerfen	draft • sketch	kavandama • visandama	LAB
 b2:647	B2	Entwerter	a ticket validator	piletikomposter	DE
 b2:648	B2	Entwertung	a devaluation	väärtuse langus • devalveerimine	DE
 b2:649	B2	Entwurf	a draft • a sketch	kavand • visand • eelnõu	DE
@@ -6317,7 +6317,7 @@ b2:705	B2	erschlagen	beat to death	maha lööma	DE
 b2:706	B2	erschöpfen	exhaust	ammendama • kurnama	DE
 b2:707	B2	erschüttern	shake • undermine	raputama • vapustama • kõigutama	DE
 b2:708	B2	erschweren	make more difficult	raskendama	DE
-b2:709	B2	ersehen	discern	nägema • järeldama	DE
+b2:709	B2	ersehen	discern	märkama • eristama	LAB
 b2:711	B2	Ersparnis	a saving	sääst • kokkuhoid	DE
 b2:712	B2	erstarren	stiffen	tarduma	DE
 b2:713	B2	ersticken	suffocate • stifle	lämmatama • lämbuma • summutama	DE
@@ -6452,7 +6452,7 @@ b2:852	B2	Funkverbindung	radio contact	raadioside	DE
 b2:853	B2	Funktionär	an official	ametnik • funktsionäär	LAB
 b2:854	B2	Furche	a furrow	vagu • korts	DE
 b2:855	B2	Fürsorge	care • welfare	hoolitsus • hoolekanne	DE
-b2:856	B2	Fürsprache	intercession	eestkõnelemine • soovitus	DE
+b2:856	B2	Fürsprache	intercession	eestkostmine • soovitus	LAB
 b2:857	B2	Futtertrog	a feeding trough	söödasõim	DE
 b2:858	B2	Futterpflanze	a fodder crop	söödataim	DE
 b2:860	B2	Galle	bile	sapp	DE
@@ -6511,9 +6511,9 @@ b2:923	B2	Genmutation	a gene mutation	geenimutatsioon	DE
 b2:924	B2	genesen	recuperate	paranema • tervenema	DE
 b2:925	B2	Genesung	recovery	paranemine • tervenemine	DE
 b2:927	B2	sich genieren	feel embarrassed	häbenema	DE
-b2:930	B2	genügsam	undemanding	tagasihoidlik	DE
+b2:930	B2	genügsam	undemanding	vähenõudlik • tagasihoidlik	LAB
 b2:931	B2	Genugtuung	satisfaction	rahulolu	DE
-b2:932	B2	Gepäcknetz	a luggage rack	pagasivõrk	DE
+b2:932	B2	Gepäcknetz	a luggage rack	pagasiriiul • pagasivõrk	LAB
 b2:933	B2	Gepäckwagen	a luggage van	pagasivagun	DE
 b2:934	B2	geraten	end up • turn out	sattuma • välja kukkuma (tulemuse kohta)	LAB
 b2:935	B2	aufs Geratewohl	at random	huupi • õnne peale	DE
@@ -6536,7 +6536,7 @@ b2:953	B2	Geschwür	an ulcer	haavand • paise	DE
 b2:954	B2	Geselle	a journeyman	sell (käsitööline)	LAB
 b2:956	B2	Gesichtszug	a facial feature	näojoon	DE
 b2:957	B2	Gesinnung	a mindset	meelsus • hoiak • veendumused	DE
-b2:958	B2	Gespött	mockery	narrimine	DE
+b2:958	B2	Gespött	mockery	pilkamine • mõnitamine	LAB
 b2:959	B2	Gespür	intuition	intuitsioon	DE
 b2:960	B2	sich gestalten	take shape	kujunema	LAB
 b2:961	B2	Geständnis	a confession	ülestunnistus	DE
@@ -6640,7 +6640,7 @@ b2:1065	B2	Harn	urine	uriin	DE
 b2:1066	B2	Harsch	a snow crust	lumekoorik	DE
 b2:1067	B2	härten	harden	karastama	DE
 b2:1068	B2	hartnäckig	persistent	visa • järjekindel	LAB
-b2:1069	B2	Haube	a bonnet	müts • kapott	DE
+b2:1069	B2	Haube	a bonnet	tanu • kapott	LAB
 b2:1070	B2	Haushaltung	housekeeping	majapidamine	DE
 b2:1071	B2	Hausherr	a head of the household	peremees (majas)	DE
 b2:1072	B2	Hausrat	household goods	kodukraam • majapidamistarbed	DE
@@ -6790,7 +6790,7 @@ b2:1223	B2	Lawinengefahr	risk of avalanches	laviinioht	DE
 b2:1224	B2	Lawinenopfer	an avalanche victim	laviiniohver	DE
 b2:1226	B2	legalisieren	legalise	legaliseerima	DE
 b2:1227	B2	Lehrstuhl	a professorship	professuur • õppetool	LAB
-b2:1228	B2	leiblich	bodily • biological	lihane • kehaline	DE
+b2:1228	B2	leiblich	bodily • biological	kehaline • lihane	LAB
 b2:1229	B2	Leibwächter	a bodyguard	ihukaitsja	DE
 b2:1230	B2	Leichenhalle	a mortuary	surnukuur	DE
 b2:1231	B2	Leichtgewicht	a lightweight	kergekaal	DE
@@ -6867,7 +6867,7 @@ b2:1305	B2	Meldefrist	a registration deadline	registreerimistähtaeg	DE
 b2:1306	B2	menschenscheu	unsociable	ebaseltskondlik • inimpelglik	LAB
 b2:1307	B2	merklich	noticeable	märgatav	DE
 b2:1308	B2	meutern	mutiny	mässama	DE
-b2:1309	B2	Mieder	a girdle • a bodice	pihik • korsett	DE
+b2:1309	B2	Mieder	a girdle • a bodice	korsett • pihik	LAB
 b2:1310	B2	Miederwaren	corsetry	korsetitooted	DE
 b2:1311	B2	Mikrofilm	microfilm	mikrofilm	DE
 b2:1312	B2	Milbe	a mite	lest (ämblikulaadne)	LAB
@@ -6886,7 +6886,7 @@ b2:1325	B2	missfallen	displease	mitte meeldima	DE
 b2:1326	B2	missglücken	go wrong	ebaõnnestuma	DE
 b2:1327	B2	missgönnen	begrudge	kadestama	DE
 b2:1328	B2	misstrauen	distrust	umbusaldama	DE
-b2:1329	B2	mitschuldig	complicit	kaassüüdne	DE
+b2:1329	B2	mitschuldig	complicit	kaassüüdi	LAB
 b2:1330	B2	mittels	by means of	millegi abil	DE
 b2:1331	B2	Mittelsmann	an intermediary	vahendaja	DE
 b2:1332	B2	mitwirken	collaborate	koostööd tegema	LAB
@@ -6979,7 +6979,7 @@ b2:1420	B2	Pacht	a lease	rent	DE
 b2:1421	B2	Pachtvertrag	a lease agreement	rendileping	DE
 b2:1422	B2	pachten	lease	rentima	DE
 b2:1423	B2	Palmsonntag	Palm Sunday	palmipuudepüha	DE
-b2:1424	B2	Panzerglas	bulletproof glass	soomusklaas	DE
+b2:1424	B2	Panzerglas	bulletproof glass	kuulikindel klaas • soomusklaas	LAB
 b2:1427	B2	Parteibuch	a party membership card	parteipilet	DE
 b2:1428	B2	parteiisch	biased	erapoolik	DE
 b2:1429	B2	parteilich	partisan	erapoolik • parteiline	DE
@@ -7260,7 +7260,7 @@ b2:1731	B2	Tiefsinn	profundity	sügavamõttelisus	DE
 b2:1732	B2	Tollwut	rabies	marutõbi	DE
 b2:1733	B2	tönen	sound • tint	kõlama • toonima	DE
 b2:1734	B2	Töpferscheibe	a potter's wheel	pottsepaketas	DE
-b2:1736	B2	Totalschaden	a write-off	totaalkahju	DE
+b2:1736	B2	Totalschaden	a write-off	mahakandmisele kuuluv auto	LAB
 b2:1737	B2	Totenschein	a death certificate	surmatunnistus	DE
 b2:1741	B2	Tragbahre	a stretcher	kanderaam	DE
 b2:1742	B2	Trägerrakete	a launch vehicle	kanderakett	DE
@@ -7320,7 +7320,7 @@ b2:1805	B2	unangebracht	inappropriate	kohatu • sobimatu	DE
 b2:1806	B2	unanständig	indecent • improper	sündsusetu • ebaviisakas	DE
 b2:1807	B2	unaufhörlich	incessant	lakkamatu • pidev	DE
 b2:1808	B2	unbarmherzig	pitiless	halastamatu • südametu	DE
-b2:1809	B2	unbebaut	uncultivated • undeveloped	hoonestamata • harimata	DE
+b2:1809	B2	unbebaut	uncultivated • undeveloped	harimata • hoonestamata	LAB
 b2:1811	B2	unbegreiflich	incomprehensible	arusaamatu • mõistetamatu	DE
 b2:1812	B2	unbegründet	unfounded	põhjendamatu • alusetu	DE
 b2:1815	B2	unbemerkbar	imperceptible	märkamatu	DE
@@ -7371,7 +7371,7 @@ b2:1862	B2	Urkunde	an official document	dokument • ürik • tunnistus	DE
 b2:1864	B2	ursprünglich	original	algne	DE
 b2:1865	B2	vage	vague	ebamäärane • ähmane	DE
 b2:1866	B2	väterlich	paternal • fatherly	isapoolne • isalik	LAB
-b2:1867	B2	verachten	despise	põlgama • halvustama	DE
+b2:1867	B2	verachten	despise	põlgama	LAB
 b2:1868	B2	veraltet	outdated • obsolete	vananenud	DE
 b2:1869	B2	Veranlagung	an aptitude	anne • eeldus • kalduvus	DE
 b2:1870	B2	veranlassen	prompt	ajendama • põhjustama	LAB
@@ -7395,7 +7395,7 @@ b2:1891	B2	vergeuden	squander	raiskama	DE
 b2:1892	B2	vergiften	poison	mürgitama	DE
 b2:1893	B2	verhandeln	negotiate	läbi rääkima • arutama	DE
 b2:1894	B2	verhasst	hated	vihatud	DE
-b2:1895	B2	verheeren	devastate	hävitama	DE
+b2:1895	B2	verheeren	devastate	laastama • hävitama	LAB
 b2:1896	B2	verhöhnen	ridicule	naeruvääristama	DE
 b2:1897	B2	Verhör	an interrogation	ülekuulamine	DE
 b2:1898	B2	verhören	interrogate	üle kuulama	DE
@@ -7409,7 +7409,7 @@ b2:1907	B2	Vermutung	a supposition	oletus • hüpotees	DE
 b2:1908	B2	Vernehmung	police questioning	ülekuulamine	DE
 b2:1909	B2	Verrat	betrayal • treason	reetmine	DE
 b2:1910	B2	Vers	a verse	salm	DE
-b2:1911	B2	Versager	a failure	äpardaja • luuser	DE
+b2:1911	B2	Versager	a failure	äpardunu • luuser	LAB
 b2:1912	B2	Verschluss	a fastener	kinnis • sulgur	LAB
 b2:1913	B2	Versehen	an oversight	eksitus • apsakas • möödalaskmine	DE
 b2:1914	B2	verkommen	degenerate	degenereeruma • alla käima • laostuma	LAB
@@ -7520,7 +7520,7 @@ b2:2039	B2	Wehe	a drift	hang (lumest või liivast) • lumehang	LAB
 b2:2041	B2	Wehrpflicht	conscription	ajateenistuskohustus	DE
 b2:2043	B2	Weinbau	wine-growing	viinamarjakasvatus • veinindus	DE
 b2:2044	B2	Weise	a wise man • a sage	tark	DE
-b2:2045	B2	weitsichtig	long-sighted • far-sighted	kaugelenägev	DE
+b2:2045	B2	weitsichtig	long-sighted • far-sighted	kaugnägelik • kaugelenägev	LAB
 b2:2046	B2	Welpe	a puppy	kutsikas	DE
 b2:2047	B2	Weltlage	an international situation	rahvusvaheline olukord	DE
 b2:2048	B2	Weltmacht	a world power	suurriik	DE
@@ -7611,9 +7611,9 @@ b2:2155	B2	Pudel	a poodle	puudel	DE
 b2:2157	B2	dran	on it • one's turn	selle peal • (kellegi) kord	LAB
 b2:2158	B2	verloren	lost	kadunud	DE
 b2:2159	B2	Teufel	a devil	kurat	DE
-b2:2160	B2	Mama	a mum	ema	DE
+b2:2160	B2	Mama	a mum	emme • ema	LAB
 b2:2161	B2	drauf	on top	peal	DE
-b2:2162	B2	Papa	a dad	isa	DE
+b2:2162	B2	Papa	a dad	issi • isa	LAB
 b2:2163	B2	Dollar	a dollar	dollar	DE
 b2:2165	B2	Kumpel	a mate	sõber	DE
 b2:2168	B2	Zeug	stuff	kraam	DE
@@ -7719,7 +7719,7 @@ b2:2296	B2	heutzutage	nowadays	tänapäeval	DE
 b2:2297	B2	Gouverneur	a governor	kuberner	DE
 b2:2298	B2	Rakete	a rocket	rakett	DE
 b2:2299	B2	unterliegen	be defeated	alla jääma	DE
-b2:2301	B2	beeindruckt	impressed	vaimustunud	DE
+b2:2301	B2	beeindruckt	impressed	sügava mulje saanud • vaimustunud	LAB
 b2:2302	B2	aufgrund	due to	tõttu	DE
 b2:2303	B2	Vision	a vision	visioon	DE
 b2:2304	B2	stattdessen	instead	selle asemel	DE
@@ -7924,7 +7924,7 @@ b2:2559	B2	erstechen	stab to death	surnuks pussitama	DE
 b2:2560	B2	Halloween	Halloween	halloween	DE
 b2:2561	B2	quasi	as it were	nii-öelda • justkui	LAB
 b2:2562	B2	bemerkenswert	remarkable	tähelepanuväärne	DE
-b2:2563	B2	Abschaum	scum	põhjasaast	DE
+b2:2563	B2	Abschaum	scum	saast	LAB
 b2:2564	B2	andermal	another time	teine kord	DE
 b2:2566	B2	hinrichten	execute	hukkama	DE
 b2:2567	B2	Profil	a profile	profiil	DE
@@ -8126,7 +8126,7 @@ b2:2802	B2	Turnier	a tournament	turniir	DE
 b2:2803	B2	Enge	narrowness	kitsus	LAB
 b2:2804	B2	Nickerchen	a nap	uinak	DE
 b2:2805	B2	hierbei	in doing so	seda tehes	LAB
-b2:2806	B2	rummachen	snog	musitama	DE
+b2:2806	B2	rummachen	snog	amelema • musitama	LAB
 b2:2807	B2	bluffen	bluff	bluffima	DE
 b2:2808	B2	hiervon	of this	sellest	DE
 b2:2809	B2	einbauen	build in	sisse ehitama	DE
@@ -8467,7 +8467,7 @@ c1:332	C1	Beichtgeheimnis	seal of confession	pihisaladus	DE
 c1:334	C1	Geisterstunde	the witching hour	kummituste tund	DE
 c1:335	C1	geistesabwesend	absent-minded	hajameelne • hajevil	DE
 c1:336	C1	geisteskrank	mentally ill	vaimuhaige	DE
-c1:337	C1	geistesschwach	intellectually disabled	vaimupuudega	DE
+c1:337	C1	geistesschwach	intellectually disabled	intellektipuudega	LAB
 c1:338	C1	Geländefahrt	an off-road drive	maastikusõit	DE
 c1:341	C1	Gemäldegalerie	a picture gallery	maaligalerii	DE
 c1:342	C1	Gemäldesammlung	a collection of paintings	maalikogu	DE
@@ -8838,7 +8838,7 @@ c2:175	C2	Marktwirtschaft	a market economy	turumajandus	DE
 c2:176	C2	Meinungsverschiedenheiten	differences of opinion	arvamuserinevused	DE
 c2:177	C2	Meisterschaftsspiel	a championship match	meistrivõistluste mäng	DE
 c2:179	C2	Minderheitsregierung	a minority government	vähemusvalitsus	DE
-c2:180	C2	Mutterschaftsurlaub	maternity leave	rasedus- ja sünnituspuhkus	DE
+c2:180	C2	Mutterschaftsurlaub	maternity leave	emapuhkus	LAB
 c2:181	C2	Nebenbeschäftigung	a second job • a sideline	kõrvaltöö	DE
 c2:182	C2	Nervenzusammenbruch	a nervous breakdown	närvivapustus	DE
 c2:183	C2	Parlamentarier	a parliamentarian	parlamendiliige	DE
