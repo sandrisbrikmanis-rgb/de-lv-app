@@ -36,4 +36,4 @@ for (y,w),q in SE.items():
     for v in W.get(w,[]):
         if v not in have:c.execute('insert into sem values(?,?,?,?,?,?,?,?,?,?,?,?,?,?)',('','',v,'DanNet','','','','','','','','',SY.get(y,''),(EX.get(q[0]) or [''])[0]));k+=1
 print('tikai DanNet',k)
-c.execute('create index a on f(lf)');c.execute('create index a2 on f(lemma)');c.execute('create index b on sem(lemma)');c.commit()
+c.execute('create index a on f(lf)');c.execute('create index a2 on f(lemma)');c.execute('create index a3 on f(id)');c.execute('create index b on sem(lemma)');c.commit()
