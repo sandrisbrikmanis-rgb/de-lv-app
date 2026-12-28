@@ -19553,7 +19553,7 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "Efterfølgende • Senere",
       "explanation": [
-        "Hovedbetydning: nachträglich betyder efterfølgende, bagefter — efter selve handlingen eller fristen, noget der tilføjes eller gøres senere. Det er både tillægsord (eine nachträgliche Änderung) og biord (nachträglich ändern).",
+        "Hovedbetydning: nachträglich betyder efterfølgende, bagefter — efter selve handlingen eller fristen, noget, der tilføjes eller gøres senere. Det er både tillægsord (eine nachträgliche Änderung) og biord (nachträglich ändern).",
         "En hyppig betydning er forsinkelse: nachträglich gratulieren — ønske tillykke efter begivenheden. Tillægsordet betegner også noget, der sker senere, efter det fastsatte tidspunkt: eine nachträgliche Zahlung (en senere betaling)."
       ],
       "examples": [
