@@ -26,11 +26,18 @@ en=lambda s:re.sub(r'^(to be|to|be|a|an|the) ','',bare(s).lower())
 seen={}
 for r in R: seen.setdefault((r[0].lower(),r[4]),r)
 c={'jau':0,'jauni':0}; st={}
+VS={a for (a,) in X.V.execute('select distinct v from nozimes')} if X and X.V else set()
+FS={a for (a,) in X.F.execute('select distinct f from formas')} if X and X.F else set()
+SK={}
+if X and X.V:
+    for n,sk in X.V.execute("select n,sk from nozimes where a='en'"): SK.setdefault(n,[]).append(sk.lower())
+ES={}
+if X and X.T:
+    for e,t in X.T.execute('select en,es from no_en'): ES.setdefault(e.lower(),set()).add(m.n(re.sub(r"\([^)]*\)",'',t)))
 def rakst(w):
     if not X: return False
     for t in re.findall(r"[^\W\d_]+(?:[’'][^\W\d_]+)*",w):
-        if X.V and X.V.execute('select 1 from nozimes where v=? or v=? limit 1',(t,t.lower())).fetchone(): continue
-        if X.F and X.F.execute('select 1 from formas where f=? or f=? limit 1',(t,t.lower())).fetchone(): continue
+        if t in VS or t.lower() in VS or t in FS or t.lower() in FS: continue
         if any(h.lookup(t) or h.lookup(t.lower()) for h in X.H.values()): continue
         return False
     return True
@@ -38,9 +45,9 @@ def noz(w,ens):
     if not X or not X.V: return False
     n=m.n(w); n2=m.n(AR.sub('',w)); 
     for e in ens:
-        if X.T and any(m.n(re.sub(r"\([^)]*\)",'',s)) in (n,n2) for (s,) in X.T.execute('select es from no_en where en=? collate nocase',(e,))): return True
-        for (s,) in X.V.execute("select sk from nozimes where n in (?,?) and a='en'",(n,n2)):
-            if re.search(r'(^|[;,(:] ?|to |an? |the )'+re.escape(e)+r'($|[;,.:)( ])',s.lower()): return True
+        if ES.get(e,set())&{n,n2}: return True
+        for sk in SK.get(n,[])+(SK.get(n2,[]) if n2!=n else []):
+            if re.search(r'(^|[;,(:] ?|to |an? |the )'+re.escape(e)+r'($|[;,.:)( ])',sk): return True
     return False
 gloss={}
 for r in V:
