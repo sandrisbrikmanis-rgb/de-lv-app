@@ -1,0 +1,8 @@
+# NB vārdnīcas pārbaude (2026-12-28): angļu kurss
+Darba mape `/home/claude/w` (skripti tur; dati `w/nb`, `w/dl`, `w/kt/nb`, `w/bib/NB`). Vārdnīcu datus repo NELIKT.
+**Avoti:** Norsk ordbank bokmål 2022-02-01 (Språkrådet/UiB, CC BY 4.0: norma, dzimte, visas formas, salikteņu dalījums) un Bokmålsordboka API (`nbf.py`, pa vienam ar pauzi, kešs `nb/art.jsonl`): lietotāja datorā `Biblioteka/NB/avoti/`, otrreiz nav jālejupielādē. Papildus: kaikki.org Norwegian Bokmål, norvēģu WordNet (OMW), sešas Vikivārdnīcas (kodi nb un no), PONS EN–DE (`../hr/pons.js`).
+Secība: `nor_taisi.py` (vajag arī `Biblioteka/DA/avoti/cor1.5.1.0.zip` dānismu testam) → `nbtok.py` → `lem_nb.py` → `nbf.py`, `nbext.py` (jaunie Bokmålsordboka vārdi) → `kaik_nb.py`, `dl_*.py` → `gram_nb.py`, `kolon.py` (likumi PIRMS palīgiem) → `saraksti_nb.py`, `lasit1_nb.py`, `lasit2_nb.py` → abi palīgi → `c?_nb.py` + `c_raksti.py`, `nbapply.py`, `nbnod.py` → `vardi_nb.py`, `pab_nb.py`, `pielikt_numurus.py NB`.
+Meklēt vārdu: `nbv.py [--p] <vārdi>`, `nbv.py --en <angļu vārds>`; kur kursā: `kur.py '<regex>'`; rinda ar avotu: `sk.py k-05:117`.
+Citi kursi: `citi_priek.py` + `citi_apv.py` → `citi-ieteikumi.tsv` (644 vietas; `⇥` = tabulators). **VĒL NAV IELIKTS: gaida lietotāja „jā”.** `data/nb` rindas atšķiras zarā `papildinajums-vardi`: likt pēc teksta, ne pēc rindas numura.
+**Uzmanību:** `build_us_cards.py` 28.12. izmet kartīti *executive* (cita saruna mainīja vārdu uz „the executive”: `work/out/en-b2-02.tsv` b2:734). Pirms `cards_i18n.py build` atjaunot `variants/us/cards/build/` no git.
+2. palīgs pirmajā reizē lasa par ātri (8 no 13 tīšām kļūdām); prasīt vienu failu vienā ziņā (11 no 14).

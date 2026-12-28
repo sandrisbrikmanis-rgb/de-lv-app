@@ -1,0 +1,36 @@
+# NB (norvēģu bokmål) tulkojumu pārbaude pēc vārdnīcas — 1. palīgs (tikai ieteikumi)
+Angļu kursa kartītes un nodarbības norvēģu bokmål. Pārbaudi, vai katrs vārds eksistē un ir pareizi uzrakstīts, vai dzimte, locījumi un galotnes ir pareizas un vai NOZĪME atbilst angļu vārdam. Repo failus NELABO, raksti tikai ieteikumus. Citus palīgus nesauc, git nelieto. Raksti latviski.
+**WebFetch DRĪKST lietot** (lietotājs atļāvis; ja parādās atļaujas prasījums, gaidi atbildi). Lapas, kas atsaka, ir slēgtas vai prasa cilvēka/pārlūka pārbaudi, NEAPIET: ņem citu avotu un pieraksti atskaitē, kura lapa. **ord.uib.no / ordbokene.no NEJAUTĀT** (to pašlaik lieto Claude fona darbs; viss jau nāk kešā, ko rāda `nbv.py`). No čaulas slēgtas: sprakradet.no, naob.no, snl.no (WebFetch tās var mēģināt pa vienai, pauze ≥5 s; tās ir tikai tavas, 2. palīgs lapas nelieto). WebSearch ≤20 kopā.
+## Kur kas ir (palaid no `/home/claude/w`)
+- Kartītes `/home/claude/de-lv-app/courses/en/cards/tulk/nb/<fails>.txt` (`@` virsraksts, X skaidrojums, E piemērs, C nozīme = piemērs, T, I); angļu+latviešu avots `…/cards/tulk/src/<fails>.txt`. **Angļu teikums ir noteicošais.** Vispirms izlasi `…/cards/RULES-tulkosana.md` un `…/cards/tulk/nb/NOTEIKUMI.md`. Agrāk izlemtais: žurnāli `…/cards/tulk/parbaude/nb/*.tsv`, nodarbībām `…/lessons/i18n/parbaude/nb.tsv` (ar grep paskaties, vai par rindu jau lemts; bez jauna avota nemaini).
+- Izlemts, NEAIZTIKT: treske (b2:441). Stāvi kā latviešiem: GB ground floor = første etasje, GB first floor = andre etasje.
+- **`python3 nbv.py [--p] <vārdi>`** (daudz vārdu uzreiz): Norsk ordbank bokmål (Språkrådet/UiB: NORMA rakstībai, dzimtei, formām), Bokmålsordboka skaidrojumi, sešas Vikivārdnīcas; „ir DA vārdnīcā”/„Nynorskordboka” pie vārda, kura bokmål sarakstā nav = iespējams dānisms vai nynorsk. `--p` visas formas. **`nbv.py --en <angļu vārds>`**: PONS EN–DE (ko nozīmē angļu vārds) un norvēģu tulkojumi avotos. **`python3 kur.py '<regex>'`**: kur vārds ir kursā. **`python3 sk.py k-05:117`**: rinda ar kartīti un avotu. „Ordbank: NAV” vēl nav kļūda (saliktenis, jauns vārds).
+- Nozīmei vajag DIVUS avotus, kas saskan. Kas nav divos avotos: neapstiprināts, NEMAINĪT.
+- Saraksti `/home/claude/w/nb/lasit1/` (faili ≤22 KB; lasi pa VIENAM ar `cat`, neapvieno, grep lasīšanas vietā nelieto). Kolonnas: ID, vieta, angļu, norvēģu, LV, avoti, skaidrojumi, PONS.
+  - `L1a-*`: neviens avots automātiski neapstiprināja. SVARĪGĀKIE. `L1b-*`: apstiprina viens avots. Izlasi visas rindas.
+  - **Katrai L1a un L1b rindai spriedums** failā `/home/claude/w/kt/nb/vard1-spriedumi/<saraksta fails>.tsv` (piem. `L1a-virsraksti-01.txt.tsv`): `ID<TAB>H|P|N|?` pa rindai katram ID:
+    `H` = izlasīji norvēģu vārda skaidrojumu (Bokmålsordboka [BOB] vai Vikivārdnīca), un tas TIEŠI satur šo nozīmi (ko nozīmē angļu vārds šajā kartītē; skat. PONS un LV); `P` = nozīme skaidri izriet no daļām vai atvasinājuma, bet nav tieša (izteiciens, saliktenis); `N` = nozīme neatbilst vai ir cita (tad ieteikums vai vard1-nav.tsv); `?` = skaidrojuma nav vai nepietiek. Ja norvēģu pusē ir vairāki vārdi ar komatu, `H` tikai tad, ja tas ir VISIEM. Ja sarakstā skaidrojums nogriezts, skaties `nbv.py`. Neliec `H` no galvas un neģenerē spriedumus ar skriptu pēc pazīmēm: tikai pēc izlasīta skaidrojuma. Šie spriedumi nonāks lietotāja bibliotēkā.
+  - `L6-stils-reti-*`: vārdi, kuru nav Norsk ordbank, stila atzīmes, salikteņi (daudz pareizu). Izlasi visus: vai saliktenis tiešām rakstāms kopā un ar pareizo savienotāju (-s-, -e-, nekā), vai vārds nav sarunvaloda, neesošs, dānisms, nynorsk vai zviedru/vācu/angļu kalks. Īpaši: hvorhen, kurér, partisjon, sigarettaske, skattekiste, smøreost, småregner, synstest, klesmerke, laptop, tweet, capser, basismat, embetsperiode, dataminne, håndkrem, hverdagssko, yndlingsprosjekt, matlagingskurs, luftslag, livsområde.
+  - `/home/claude/w/nb/L0-virsraksti.txt`, `L0-nozimes.txt`, `L0-nodarbibas.txt`: apstiprina 2+ avoti; izlasi ātri (pa ~200 rindām).
+  - Nodarbības `/home/claude/w/tr/nb/skats-1.txt … skats-5.txt` (`nr | angļu | latviešu | norvēģu`): izlasi VISAS rindas (pa ~200).
+- 2. palīgs vienlaikus lasa pilnos teikumus.
+## Ko meklēt
+1. Vārdi, kuru bokmål nav; dāņu, nynorsk, zviedru, vācu, angļu, latviešu kalki; kopā/šķirti (særskriving)/ar defisi; savienotājs saliktenī.
+2. Nozīmes kļūdas: vārds IR vārdnīcā, bet ar CITU nozīmi; viltus draugi (saraksts NOTEIKUMI.md); homonīmi; tulkots latviešu, nevis angļu vārds; stils.
+3. Gramatika: dzimte (en/ei/et) pret artikulu un īpašības vārdu; dubultā noteiktība (den store bilen, denne boka); -t un -e galotnes; å / og; nutids -r pret nenoteiksmi; sin / hans / hennes; ligge/legge, sitte/sette; da / når; prievārds.
+4. Viens jēdziens — viens vārds kartītē un us-kartītē.
+5. Kad atrodi kļūdu, ar `kur.py` sameklē to pašu VISOS nb failos (arī locījumus) un iesaki labojumu visur.
+Divas atļautas formas (boka/boken, brua/broen, kasta/kastet, fram/frem) NAV kļūda. Mērķis kursā: mērens bokmål. Komati: pirms „mens” ar pretstatu komats ir PAREIZS; pirms at/fordi/når teikuma beigās parasti nav, bet iespraudumam vai liekam papildinājumam drīkst būt.
+Kursā pieņemts (nav kļūda): aiz „betyr”/„er det” violets darbības vārds ar vai bez „å”; latīņu termini (verb, substantiv, adjektiv).
+Vietas, kur citās valodās bija kļūdas (pārbaudi): k-02:441, k-05:117, k-21:593, k-04:309, k-13:359, k-14:597, k-19:744, k-21:201, k-15:104, k-20:220; nodarbības 1365, 1407–1409, 1459, 1476 (*the farmer* = bonde pie „zemnieks”), 1497, 1498, 1700 (*the caretaker* = vaktmester), 1698, 1841–1896 un 2496 (stāvi), 1947 (*the watch* = rokas pulkstenis).
+Nemaini gaumes dēļ. Vārdu bez avota NEMAINI pēc minējuma — pieraksti neskaidrajos. Jaunajam vārdam jābūt vārdnīcā ar pareizo nozīmi un vēl vienā avotā. Nemaini `*zilo*`, `{izrunu}`, angļu vārdus un latviešu tekstu. Kļūdas latviešu/angļu avotā: `/home/claude/w/kt/nb/avota-kludas.txt`.
+Tulkojums kopumā ir ļoti labs; ja kļūdu ir maz, tā arī raksti. Neizdomā ieteikumus skaita dēļ.
+## Izvade
+- Pēc KATRA izlasītā faila rinda žurnālā `/home/claude/w/kt/nb/vard1-zurnals.txt`: fails, rindu skaits, apšaubītais vai „nekas”.
+- `/home/claude/w/kt/nb/vard1/<fails>.tsv` (piem. k-01.tsv), 5 lauki ar TAB: angļu vārds, A (droša kļūda)|B (uzlabojums), ESOŠĀ rinda pilnībā burtiski (ar sākuma burtu), JAUNĀ rinda pilnībā, iemesls latviski + avots (ko tieši avoti saka).
+- Nodarbībām `/home/claude/w/kt/nb/vard1-nod.tsv`, 4 lauki: nr, esošais teksts burtiski, labotais, iemesls + avots.
+- `/home/claude/w/kt/nb/vard1-nav.tsv`: vārds, vieta, kāpēc neskaidrs (TAB).
+- Raksti pa daļām darba gaitā. Beigās ar skriptu pārbaudi, ka esošās rindas failos ir burtiski, `_`/`*`/«» ir pāros un spriedumi ir visiem L1 ID.
+Atbildē īsi: cik failu un rindu no KATRA saraksta un nodarbībām izlasīts (godīgi, ja ko neizlasīji, kurš), spriedumu skaits H/P/N/?, katrs ieteikums vienā rindā, kas jāizlemj, kuras lapas atteica.
+## Secība (28.12.)
+L1 saraksti vēl top (fonā lejupielādē skaidrojumus). Sāc ar nodarbībām (skats-1…5), tad L6, tad L0. L1 faili ir gatavi, kad mapē `nb/lasit1/` parādās fails `GATAVS`; līdz tam tos nelasi. Ja viss pārējais izlasīts, bet `GATAVS` vēl nav, gaidi ar `sleep 240` atkārtoti. L6 lasot, šaubīgiem vārdiem lieto `nbv.py` (daļa skaidrojumu var vēl trūkt; tad atgriezies pēc `GATAVS`).
