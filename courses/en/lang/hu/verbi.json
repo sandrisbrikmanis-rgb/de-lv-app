@@ -1,0 +1,5985 @@
+[
+ {
+  "id": "a1:542",
+  "infinitive": {
+   "en": "be",
+   "hu": "lenni"
+  },
+  "present": {
+   "en": "I am · he is",
+   "hu": "én vagyok · ő van"
+  },
+  "continuous": {
+   "en": "he is being",
+   "hu": "ő éppen van"
+  },
+  "past": {
+   "en": "he was",
+   "hu": "ő volt"
+  },
+  "perfect": {
+   "en": "he has been",
+   "hu": "ő volt"
+  },
+  "future": {
+   "en": "he will be",
+   "hu": "ő lesz"
+  },
+  "participle": {
+   "en": "been",
+   "hu": "volt"
+  }
+ },
+ {
+  "id": "a1:261",
+  "infinitive": {
+   "en": "have",
+   "hu": "lenni (valakinek) • birtokolni"
+  },
+  "present": {
+   "en": "I have · he has",
+   "hu": "nekem van · neki van"
+  },
+  "continuous": {
+   "en": "he is having",
+   "hu": "neki éppen van"
+  },
+  "past": {
+   "en": "he had",
+   "hu": "neki volt"
+  },
+  "perfect": {
+   "en": "he has had",
+   "hu": "neki volt"
+  },
+  "future": {
+   "en": "he will have",
+   "hu": "neki lesz"
+  },
+  "participle": {
+   "en": "had",
+   "hu": "volt"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "do",
+   "hu": "csinálni • tenni"
+  },
+  "present": {
+   "en": "I do · he does",
+   "hu": "én csinálok · ő csinál"
+  },
+  "continuous": {
+   "en": "he is doing",
+   "hu": "ő éppen csinál"
+  },
+  "past": {
+   "en": "he did",
+   "hu": "ő csinált"
+  },
+  "perfect": {
+   "en": "he has done",
+   "hu": "ő csinált"
+  },
+  "future": {
+   "en": "he will do",
+   "hu": "ő csinálni fog"
+  },
+  "participle": {
+   "en": "done",
+   "hu": "csinált"
+  }
+ },
+ {
+  "id": "a1:319",
+  "infinitive": {
+   "en": "can",
+   "hu": "tudni"
+  },
+  "present": {
+   "en": "I can · he can",
+   "hu": "én tudok · ő tud"
+  },
+  "continuous": {
+   "en": "",
+   "hu": ""
+  },
+  "past": {
+   "en": "he could",
+   "hu": "ő tudott"
+  },
+  "perfect": {
+   "en": "he has been able to",
+   "hu": "ő tudott"
+  },
+  "future": {
+   "en": "he will be able to",
+   "hu": "ő tudni fog"
+  },
+  "participle": {
+   "en": "",
+   "hu": ""
+  }
+ },
+ {
+  "id": "a1:423",
+  "infinitive": {
+   "en": "must",
+   "hu": "kelleni"
+  },
+  "present": {
+   "en": "I must · he must",
+   "hu": "nekem kell · neki kell"
+  },
+  "continuous": {
+   "en": "",
+   "hu": ""
+  },
+  "past": {
+   "en": "he had to",
+   "hu": "neki kellett"
+  },
+  "perfect": {
+   "en": "he has had to",
+   "hu": "neki kellett"
+  },
+  "future": {
+   "en": "he will have to",
+   "hu": "neki kelleni fog"
+  },
+  "participle": {
+   "en": "",
+   "hu": ""
+  }
+ },
+ {
+  "id": "a1:564",
+  "infinitive": {
+   "en": "should",
+   "hu": "kellene"
+  },
+  "present": {
+   "en": "I should · he should",
+   "hu": "nekem kellene · neki kellene"
+  },
+  "continuous": {
+   "en": "",
+   "hu": ""
+  },
+  "past": {
+   "en": "he should have (+ participle)",
+   "hu": "neki kellett volna"
+  },
+  "perfect": {
+   "en": "",
+   "hu": ""
+  },
+  "future": {
+   "en": "",
+   "hu": ""
+  },
+  "participle": {
+   "en": "",
+   "hu": ""
+  }
+ },
+ {
+  "id": "a2:125",
+  "infinitive": {
+   "en": "arise",
+   "hu": "keletkezni • felmerülni"
+  },
+  "present": {
+   "en": "it arises",
+   "hu": "keletkezik"
+  },
+  "continuous": {
+   "en": "it is arising",
+   "hu": "éppen keletkezik"
+  },
+  "past": {
+   "en": "it arose",
+   "hu": "keletkezett"
+  },
+  "perfect": {
+   "en": "it has arisen",
+   "hu": "keletkezett"
+  },
+  "future": {
+   "en": "it will arise",
+   "hu": "keletkezni fog"
+  },
+  "participle": {
+   "en": "arisen",
+   "hu": "keletkezett"
+  }
+ },
+ {
+  "id": "b2:717",
+  "infinitive": {
+   "en": "bear",
+   "hu": "tűrni • elviselni"
+  },
+  "present": {
+   "en": "I bear · he bears",
+   "hu": "én tűrök · ő tűr"
+  },
+  "continuous": {
+   "en": "he is bearing",
+   "hu": "ő éppen tűr"
+  },
+  "past": {
+   "en": "he bore",
+   "hu": "ő tűrt"
+  },
+  "perfect": {
+   "en": "he has borne",
+   "hu": "ő tűrt"
+  },
+  "future": {
+   "en": "he will bear",
+   "hu": "ő tűrni fog"
+  },
+  "participle": {
+   "en": "borne",
+   "hu": "tűrt"
+  }
+ },
+ {
+  "id": "b1:2178",
+  "infinitive": {
+   "en": "beat",
+   "hu": "verni • megverni"
+  },
+  "present": {
+   "en": "I beat · he beats",
+   "hu": "én verek · ő ver"
+  },
+  "continuous": {
+   "en": "he is beating",
+   "hu": "ő éppen ver"
+  },
+  "past": {
+   "en": "he beat",
+   "hu": "ő vert"
+  },
+  "perfect": {
+   "en": "he has beaten",
+   "hu": "ő vert"
+  },
+  "future": {
+   "en": "he will beat",
+   "hu": "ő verni fog"
+  },
+  "participle": {
+   "en": "beaten",
+   "hu": "vert"
+  }
+ },
+ {
+  "id": "a1:657",
+  "infinitive": {
+   "en": "become",
+   "hu": "válni • lenni"
+  },
+  "present": {
+   "en": "I become · he becomes",
+   "hu": "én válok · ő válik"
+  },
+  "continuous": {
+   "en": "he is becoming",
+   "hu": "ő éppen válik"
+  },
+  "past": {
+   "en": "he became",
+   "hu": "ő vált"
+  },
+  "perfect": {
+   "en": "he has become",
+   "hu": "ő vált"
+  },
+  "future": {
+   "en": "he will become",
+   "hu": "ő válni fog"
+  },
+  "participle": {
+   "en": "become",
+   "hu": "vált"
+  }
+ },
+ {
+  "id": "a1:77",
+  "infinitive": {
+   "en": "begin",
+   "hu": "kezdeni • kezdődni"
+  },
+  "present": {
+   "en": "I begin · he begins",
+   "hu": "én kezdek · ő kezd"
+  },
+  "continuous": {
+   "en": "he is beginning",
+   "hu": "ő éppen kezd"
+  },
+  "past": {
+   "en": "he began",
+   "hu": "ő kezdett"
+  },
+  "perfect": {
+   "en": "he has begun",
+   "hu": "ő kezdett"
+  },
+  "future": {
+   "en": "he will begin",
+   "hu": "ő kezdeni fog"
+  },
+  "participle": {
+   "en": "begun",
+   "hu": "kezdett"
+  }
+ },
+ {
+  "id": "b1:440",
+  "infinitive": {
+   "en": "bend",
+   "hu": "hajlítani • hajolni"
+  },
+  "present": {
+   "en": "I bend · he bends",
+   "hu": "én hajlítok · ő hajlít"
+  },
+  "continuous": {
+   "en": "he is bending",
+   "hu": "ő éppen hajlít"
+  },
+  "past": {
+   "en": "he bent",
+   "hu": "ő hajlított"
+  },
+  "perfect": {
+   "en": "he has bent",
+   "hu": "ő hajlított"
+  },
+  "future": {
+   "en": "he will bend",
+   "hu": "ő hajlítani fog"
+  },
+  "participle": {
+   "en": "bent",
+   "hu": "hajlított"
+  }
+ },
+ {
+  "id": "b1:3246",
+  "infinitive": {
+   "en": "bet",
+   "hu": "fogadni"
+  },
+  "present": {
+   "en": "I bet · he bets",
+   "hu": "én fogadok · ő fogad"
+  },
+  "continuous": {
+   "en": "he is betting",
+   "hu": "ő éppen fogad"
+  },
+  "past": {
+   "en": "he bet",
+   "hu": "ő fogadott"
+  },
+  "perfect": {
+   "en": "he has bet",
+   "hu": "ő fogadott"
+  },
+  "future": {
+   "en": "he will bet",
+   "hu": "ő fogadni fog"
+  },
+  "participle": {
+   "en": "bet",
+   "hu": "fogadott"
+  }
+ },
+ {
+  "id": "b2:2381",
+  "infinitive": {
+   "en": "bind",
+   "hu": "kötözni • megkötözni"
+  },
+  "present": {
+   "en": "I bind · he binds",
+   "hu": "én kötözök · ő kötöz"
+  },
+  "continuous": {
+   "en": "he is binding",
+   "hu": "ő éppen kötöz"
+  },
+  "past": {
+   "en": "he bound",
+   "hu": "ő kötözött"
+  },
+  "perfect": {
+   "en": "he has bound",
+   "hu": "ő kötözött"
+  },
+  "future": {
+   "en": "he will bind",
+   "hu": "ő kötözni fog"
+  },
+  "participle": {
+   "en": "bound",
+   "hu": "kötözött"
+  }
+ },
+ {
+  "id": "a2:223",
+  "infinitive": {
+   "en": "bite",
+   "hu": "harapni • megharapni"
+  },
+  "present": {
+   "en": "I bite · he bites",
+   "hu": "én harapok · ő harap"
+  },
+  "continuous": {
+   "en": "he is biting",
+   "hu": "ő éppen harap"
+  },
+  "past": {
+   "en": "he bit",
+   "hu": "ő harapott"
+  },
+  "perfect": {
+   "en": "he has bitten",
+   "hu": "ő harapott"
+  },
+  "future": {
+   "en": "he will bite",
+   "hu": "ő harapni fog"
+  },
+  "participle": {
+   "en": "bitten",
+   "hu": "harapott"
+  }
+ },
+ {
+  "id": "a2:271",
+  "infinitive": {
+   "en": "bleed",
+   "hu": "vérezni"
+  },
+  "present": {
+   "en": "I bleed · he bleeds",
+   "hu": "én vérzem · ő vérzik"
+  },
+  "continuous": {
+   "en": "he is bleeding",
+   "hu": "ő éppen vérzik"
+  },
+  "past": {
+   "en": "he bled",
+   "hu": "ő vérzett"
+  },
+  "perfect": {
+   "en": "he has bled",
+   "hu": "ő vérzett"
+  },
+  "future": {
+   "en": "he will bleed",
+   "hu": "ő vérezni fog"
+  },
+  "participle": {
+   "en": "bled",
+   "hu": "vérzett"
+  }
+ },
+ {
+  "id": "a2:259",
+  "infinitive": {
+   "en": "blow",
+   "hu": "fújni"
+  },
+  "present": {
+   "en": "I blow · he blows",
+   "hu": "én fújok · ő fúj"
+  },
+  "continuous": {
+   "en": "he is blowing",
+   "hu": "ő éppen fúj"
+  },
+  "past": {
+   "en": "he blew",
+   "hu": "ő fújt"
+  },
+  "perfect": {
+   "en": "he has blown",
+   "hu": "ő fújt"
+  },
+  "future": {
+   "en": "he will blow",
+   "hu": "ő fújni fog"
+  },
+  "participle": {
+   "en": "blown",
+   "hu": "fújt"
+  }
+ },
+ {
+  "id": "a2:763",
+  "infinitive": {
+   "en": "break",
+   "hu": "törni • eltörni"
+  },
+  "present": {
+   "en": "I break · he breaks",
+   "hu": "én török · ő tör"
+  },
+  "continuous": {
+   "en": "he is breaking",
+   "hu": "ő éppen tör"
+  },
+  "past": {
+   "en": "he broke",
+   "hu": "ő tört"
+  },
+  "perfect": {
+   "en": "he has broken",
+   "hu": "ő tört"
+  },
+  "future": {
+   "en": "he will break",
+   "hu": "ő törni fog"
+  },
+  "participle": {
+   "en": "broken",
+   "hu": "tört"
+  }
+ },
+ {
+  "id": "b2:1921",
+  "infinitive": {
+   "en": "breed",
+   "hu": "szaporodni • tenyészteni"
+  },
+  "present": {
+   "en": "I breed · he breeds",
+   "hu": "én szaporodom · ő szaporodik"
+  },
+  "continuous": {
+   "en": "he is breeding",
+   "hu": "ő éppen szaporodik"
+  },
+  "past": {
+   "en": "he bred",
+   "hu": "ő szaporodott"
+  },
+  "perfect": {
+   "en": "he has bred",
+   "hu": "ő szaporodott"
+  },
+  "future": {
+   "en": "he will breed",
+   "hu": "ő szaporodni fog"
+  },
+  "participle": {
+   "en": "bred",
+   "hu": "szaporodott"
+  }
+ },
+ {
+  "id": "a1:111",
+  "infinitive": {
+   "en": "bring",
+   "hu": "hozni • elhozni"
+  },
+  "present": {
+   "en": "I bring · he brings",
+   "hu": "én hozok · ő hoz"
+  },
+  "continuous": {
+   "en": "he is bringing",
+   "hu": "ő éppen hoz"
+  },
+  "past": {
+   "en": "he brought",
+   "hu": "ő hozott"
+  },
+  "perfect": {
+   "en": "he has brought",
+   "hu": "ő hozott"
+  },
+  "future": {
+   "en": "he will bring",
+   "hu": "ő hozni fog"
+  },
+  "participle": {
+   "en": "brought",
+   "hu": "hozott"
+  }
+ },
+ {
+  "id": "a2:206",
+  "infinitive": {
+   "en": "build",
+   "hu": "építeni"
+  },
+  "present": {
+   "en": "I build · he builds",
+   "hu": "én építek · ő épít"
+  },
+  "continuous": {
+   "en": "he is building",
+   "hu": "ő éppen épít"
+  },
+  "past": {
+   "en": "he built",
+   "hu": "ő épített"
+  },
+  "perfect": {
+   "en": "he has built",
+   "hu": "ő épített"
+  },
+  "future": {
+   "en": "he will build",
+   "hu": "ő építeni fog"
+  },
+  "participle": {
+   "en": "built",
+   "hu": "épített"
+  }
+ },
+ {
+  "id": "a2:289",
+  "infinitive": {
+   "en": "burn",
+   "hu": "égni • égetni"
+  },
+  "present": {
+   "en": "I burn · he burns",
+   "hu": "én égek · ő ég"
+  },
+  "continuous": {
+   "en": "he is burning",
+   "hu": "ő éppen ég"
+  },
+  "past": {
+   "en": "he burnt / burned",
+   "hu": "ő égett"
+  },
+  "perfect": {
+   "en": "he has burnt / burned",
+   "hu": "ő égett"
+  },
+  "future": {
+   "en": "he will burn",
+   "hu": "ő égni fog"
+  },
+  "participle": {
+   "en": "burnt / burned",
+   "hu": "égett"
+  }
+ },
+ {
+  "id": "b1:2122",
+  "infinitive": {
+   "en": "burst",
+   "hu": "szétrepedni • kipukkadni"
+  },
+  "present": {
+   "en": "it bursts",
+   "hu": "szétreped"
+  },
+  "continuous": {
+   "en": "it is bursting",
+   "hu": "éppen reped szét"
+  },
+  "past": {
+   "en": "it burst",
+   "hu": "szétrepedt"
+  },
+  "perfect": {
+   "en": "it has burst",
+   "hu": "szétrepedt"
+  },
+  "future": {
+   "en": "it will burst",
+   "hu": "szét fog repedni"
+  },
+  "participle": {
+   "en": "burst",
+   "hu": "szétrepedt"
+  }
+ },
+ {
+  "id": "a1:307",
+  "infinitive": {
+   "en": "buy",
+   "hu": "vásárolni • venni"
+  },
+  "present": {
+   "en": "I buy · he buys",
+   "hu": "én vásárolok · ő vásárol"
+  },
+  "continuous": {
+   "en": "he is buying",
+   "hu": "ő éppen vásárol"
+  },
+  "past": {
+   "en": "he bought",
+   "hu": "ő vásárolt"
+  },
+  "perfect": {
+   "en": "he has bought",
+   "hu": "ő vásárolt"
+  },
+  "future": {
+   "en": "he will buy",
+   "hu": "ő vásárolni fog"
+  },
+  "participle": {
+   "en": "bought",
+   "hu": "vásárolt"
+  }
+ },
+ {
+  "id": "a2:460",
+  "infinitive": {
+   "en": "catch",
+   "hu": "elkapni • fogni"
+  },
+  "present": {
+   "en": "I catch · he catches",
+   "hu": "én elkapok · ő elkap"
+  },
+  "continuous": {
+   "en": "he is catching",
+   "hu": "ő éppen kap el"
+  },
+  "past": {
+   "en": "he caught",
+   "hu": "ő elkapott"
+  },
+  "perfect": {
+   "en": "he has caught",
+   "hu": "ő elkapott"
+  },
+  "future": {
+   "en": "he will catch",
+   "hu": "ő el fog kapni"
+  },
+  "participle": {
+   "en": "caught",
+   "hu": "elkapott"
+  }
+ },
+ {
+  "id": "a2:1549",
+  "infinitive": {
+   "en": "choose",
+   "hu": "választani • kiválasztani"
+  },
+  "present": {
+   "en": "I choose · he chooses",
+   "hu": "én választok · ő választ"
+  },
+  "continuous": {
+   "en": "he is choosing",
+   "hu": "ő éppen választ"
+  },
+  "past": {
+   "en": "he chose",
+   "hu": "ő választott"
+  },
+  "perfect": {
+   "en": "he has chosen",
+   "hu": "ő választott"
+  },
+  "future": {
+   "en": "he will choose",
+   "hu": "ő választani fog"
+  },
+  "participle": {
+   "en": "chosen",
+   "hu": "választott"
+  }
+ },
+ {
+  "id": "b2:2697",
+  "infinitive": {
+   "en": "cling",
+   "hu": "kapaszkodni"
+  },
+  "present": {
+   "en": "I cling · he clings",
+   "hu": "én kapaszkodom · ő kapaszkodik"
+  },
+  "continuous": {
+   "en": "he is clinging",
+   "hu": "ő éppen kapaszkodik"
+  },
+  "past": {
+   "en": "he clung",
+   "hu": "ő kapaszkodott"
+  },
+  "perfect": {
+   "en": "he has clung",
+   "hu": "ő kapaszkodott"
+  },
+  "future": {
+   "en": "he will cling",
+   "hu": "ő kapaszkodni fog"
+  },
+  "participle": {
+   "en": "clung",
+   "hu": "kapaszkodott"
+  }
+ },
+ {
+  "id": "a1:318",
+  "infinitive": {
+   "en": "come",
+   "hu": "jönni"
+  },
+  "present": {
+   "en": "I come · he comes",
+   "hu": "én jövök · ő jön"
+  },
+  "continuous": {
+   "en": "he is coming",
+   "hu": "ő éppen jön"
+  },
+  "past": {
+   "en": "he came",
+   "hu": "ő jött"
+  },
+  "perfect": {
+   "en": "he has come",
+   "hu": "ő jött"
+  },
+  "future": {
+   "en": "he will come",
+   "hu": "ő jönni fog"
+  },
+  "participle": {
+   "en": "come",
+   "hu": "jött"
+  }
+ },
+ {
+  "id": "a1:320",
+  "infinitive": {
+   "en": "cost",
+   "hu": "kerülni"
+  },
+  "present": {
+   "en": "it costs",
+   "hu": "kerül"
+  },
+  "continuous": {
+   "en": "",
+   "hu": ""
+  },
+  "past": {
+   "en": "it cost",
+   "hu": "került"
+  },
+  "perfect": {
+   "en": "it has cost",
+   "hu": "került"
+  },
+  "future": {
+   "en": "it will cost",
+   "hu": "kerülni fog"
+  },
+  "participle": {
+   "en": "cost",
+   "hu": "került"
+  }
+ },
+ {
+  "id": "a2:1241",
+  "infinitive": {
+   "en": "cut",
+   "hu": "vágni"
+  },
+  "present": {
+   "en": "I cut · he cuts",
+   "hu": "én vágok · ő vág"
+  },
+  "continuous": {
+   "en": "he is cutting",
+   "hu": "ő éppen vág"
+  },
+  "past": {
+   "en": "he cut",
+   "hu": "ő vágott"
+  },
+  "perfect": {
+   "en": "he has cut",
+   "hu": "ő vágott"
+  },
+  "future": {
+   "en": "he will cut",
+   "hu": "ő vágni fog"
+  },
+  "participle": {
+   "en": "cut",
+   "hu": "vágott"
+  }
+ },
+ {
+  "id": "a2:600",
+  "infinitive": {
+   "en": "dig",
+   "hu": "ásni"
+  },
+  "present": {
+   "en": "I dig · he digs",
+   "hu": "én ások · ő ás"
+  },
+  "continuous": {
+   "en": "he is digging",
+   "hu": "ő éppen ás"
+  },
+  "past": {
+   "en": "he dug",
+   "hu": "ő ásott"
+  },
+  "perfect": {
+   "en": "he has dug",
+   "hu": "ő ásott"
+  },
+  "future": {
+   "en": "he will dig",
+   "hu": "ő ásni fog"
+  },
+  "participle": {
+   "en": "dug",
+   "hu": "ásott"
+  }
+ },
+ {
+  "id": "b1:2857",
+  "infinitive": {
+   "en": "dive",
+   "hu": "merülni • búvárkodni"
+  },
+  "present": {
+   "en": "I dive · he dives",
+   "hu": "én merülök · ő merül"
+  },
+  "continuous": {
+   "en": "he is diving",
+   "hu": "ő éppen merül"
+  },
+  "past": {
+   "en": "he dived",
+   "hu": "ő merült"
+  },
+  "perfect": {
+   "en": "he has dived",
+   "hu": "ő merült"
+  },
+  "future": {
+   "en": "he will dive",
+   "hu": "ő merülni fog"
+  },
+  "participle": {
+   "en": "dived",
+   "hu": "merült"
+  }
+ },
+ {
+  "id": "a2:1595",
+  "infinitive": {
+   "en": "draw",
+   "hu": "rajzolni"
+  },
+  "present": {
+   "en": "I draw · he draws",
+   "hu": "én rajzolok · ő rajzol"
+  },
+  "continuous": {
+   "en": "he is drawing",
+   "hu": "ő éppen rajzol"
+  },
+  "past": {
+   "en": "he drew",
+   "hu": "ő rajzolt"
+  },
+  "perfect": {
+   "en": "he has drawn",
+   "hu": "ő rajzolt"
+  },
+  "future": {
+   "en": "he will draw",
+   "hu": "ő rajzolni fog"
+  },
+  "participle": {
+   "en": "drawn",
+   "hu": "rajzolt"
+  }
+ },
+ {
+  "id": "a2:1465",
+  "infinitive": {
+   "en": "dream",
+   "hu": "álmodni"
+  },
+  "present": {
+   "en": "I dream · he dreams",
+   "hu": "én álmodom · ő álmodik"
+  },
+  "continuous": {
+   "en": "he is dreaming",
+   "hu": "ő éppen álmodik"
+  },
+  "past": {
+   "en": "he dreamt / dreamed",
+   "hu": "ő álmodott"
+  },
+  "perfect": {
+   "en": "he has dreamt / dreamed",
+   "hu": "ő álmodott"
+  },
+  "future": {
+   "en": "he will dream",
+   "hu": "ő álmodni fog"
+  },
+  "participle": {
+   "en": "dreamt / dreamed",
+   "hu": "álmodott"
+  }
+ },
+ {
+  "id": "a1:604",
+  "infinitive": {
+   "en": "drink",
+   "hu": "inni"
+  },
+  "present": {
+   "en": "I drink · he drinks",
+   "hu": "én iszom · ő iszik"
+  },
+  "continuous": {
+   "en": "he is drinking",
+   "hu": "ő éppen iszik"
+  },
+  "past": {
+   "en": "he drank",
+   "hu": "ő ivott"
+  },
+  "perfect": {
+   "en": "he has drunk",
+   "hu": "ő ivott"
+  },
+  "future": {
+   "en": "he will drink",
+   "hu": "ő inni fog"
+  },
+  "participle": {
+   "en": "drunk",
+   "hu": "ivott"
+  }
+ },
+ {
+  "id": "a1:172",
+  "infinitive": {
+   "en": "drive",
+   "hu": "vezetni • autózni"
+  },
+  "present": {
+   "en": "I drive · he drives",
+   "hu": "én vezetek · ő vezet"
+  },
+  "continuous": {
+   "en": "he is driving",
+   "hu": "ő éppen vezet"
+  },
+  "past": {
+   "en": "he drove",
+   "hu": "ő vezetett"
+  },
+  "perfect": {
+   "en": "he has driven",
+   "hu": "ő vezetett"
+  },
+  "future": {
+   "en": "he will drive",
+   "hu": "ő vezetni fog"
+  },
+  "participle": {
+   "en": "driven",
+   "hu": "vezetett"
+  }
+ },
+ {
+  "id": "a1:690",
+  "infinitive": {
+   "en": "eat",
+   "hu": "enni"
+  },
+  "present": {
+   "en": "I eat · he eats",
+   "hu": "én eszem · ő eszik"
+  },
+  "continuous": {
+   "en": "he is eating",
+   "hu": "ő éppen eszik"
+  },
+  "past": {
+   "en": "he ate",
+   "hu": "ő evett"
+  },
+  "perfect": {
+   "en": "he has eaten",
+   "hu": "ő evett"
+  },
+  "future": {
+   "en": "he will eat",
+   "hu": "ő enni fog"
+  },
+  "participle": {
+   "en": "eaten",
+   "hu": "evett"
+  }
+ },
+ {
+  "id": "a2:456",
+  "infinitive": {
+   "en": "fall",
+   "hu": "esni • leesni"
+  },
+  "present": {
+   "en": "I fall · he falls",
+   "hu": "én esek · ő esik"
+  },
+  "continuous": {
+   "en": "he is falling",
+   "hu": "ő éppen esik"
+  },
+  "past": {
+   "en": "he fell",
+   "hu": "ő esett"
+  },
+  "perfect": {
+   "en": "he has fallen",
+   "hu": "ő esett"
+  },
+  "future": {
+   "en": "he will fall",
+   "hu": "ő esni fog"
+  },
+  "participle": {
+   "en": "fallen",
+   "hu": "esett"
+  }
+ },
+ {
+  "id": "a2:549",
+  "infinitive": {
+   "en": "feed",
+   "hu": "etetni"
+  },
+  "present": {
+   "en": "I feed · he feeds",
+   "hu": "én etetek · ő etet"
+  },
+  "continuous": {
+   "en": "he is feeding",
+   "hu": "ő éppen etet"
+  },
+  "past": {
+   "en": "he fed",
+   "hu": "ő etetett"
+  },
+  "perfect": {
+   "en": "he has fed",
+   "hu": "ő etetett"
+  },
+  "future": {
+   "en": "he will feed",
+   "hu": "ő etetni fog"
+  },
+  "participle": {
+   "en": "fed",
+   "hu": "etetett"
+  }
+ },
+ {
+  "id": "a2:538",
+  "infinitive": {
+   "en": "feel",
+   "hu": "érezni"
+  },
+  "present": {
+   "en": "I feel · he feels",
+   "hu": "én érzek · ő érez"
+  },
+  "continuous": {
+   "en": "he is feeling",
+   "hu": "ő éppen érez"
+  },
+  "past": {
+   "en": "he felt",
+   "hu": "ő érzett"
+  },
+  "perfect": {
+   "en": "he has felt",
+   "hu": "ő érzett"
+  },
+  "future": {
+   "en": "he will feel",
+   "hu": "ő érezni fog"
+  },
+  "participle": {
+   "en": "felt",
+   "hu": "érzett"
+  }
+ },
+ {
+  "id": "b1:1460",
+  "infinitive": {
+   "en": "fight",
+   "hu": "harcolni • küzdeni"
+  },
+  "present": {
+   "en": "I fight · he fights",
+   "hu": "én harcolok · ő harcol"
+  },
+  "continuous": {
+   "en": "he is fighting",
+   "hu": "ő éppen harcol"
+  },
+  "past": {
+   "en": "he fought",
+   "hu": "ő harcolt"
+  },
+  "perfect": {
+   "en": "he has fought",
+   "hu": "ő harcolt"
+  },
+  "future": {
+   "en": "he will fight",
+   "hu": "ő harcolni fog"
+  },
+  "participle": {
+   "en": "fought",
+   "hu": "harcolt"
+  }
+ },
+ {
+  "id": "a1:187",
+  "infinitive": {
+   "en": "find",
+   "hu": "találni • megtalálni"
+  },
+  "present": {
+   "en": "I find · he finds",
+   "hu": "én találok · ő talál"
+  },
+  "continuous": {
+   "en": "he is finding",
+   "hu": "ő éppen talál"
+  },
+  "past": {
+   "en": "he found",
+   "hu": "ő talált"
+  },
+  "perfect": {
+   "en": "he has found",
+   "hu": "ő talált"
+  },
+  "future": {
+   "en": "he will find",
+   "hu": "ő találni fog"
+  },
+  "participle": {
+   "en": "found",
+   "hu": "talált"
+  }
+ },
+ {
+  "id": "a1:471",
+  "infinitive": {
+   "en": "fit",
+   "hu": "illeni • megfelelni"
+  },
+  "present": {
+   "en": "it fits",
+   "hu": "illik"
+  },
+  "continuous": {
+   "en": "",
+   "hu": ""
+  },
+  "past": {
+   "en": "it fitted",
+   "hu": "illett"
+  },
+  "perfect": {
+   "en": "it has fitted",
+   "hu": "illett"
+  },
+  "future": {
+   "en": "it will fit",
+   "hu": "illeni fog"
+  },
+  "participle": {
+   "en": "fitted",
+   "hu": "illett"
+  }
+ },
+ {
+  "id": "b1:910",
+  "infinitive": {
+   "en": "flee",
+   "hu": "menekülni • elmenekülni"
+  },
+  "present": {
+   "en": "I flee · he flees",
+   "hu": "én menekülök · ő menekül"
+  },
+  "continuous": {
+   "en": "he is fleeing",
+   "hu": "ő éppen menekül"
+  },
+  "past": {
+   "en": "he fled",
+   "hu": "ő menekült"
+  },
+  "perfect": {
+   "en": "he has fled",
+   "hu": "ő menekült"
+  },
+  "future": {
+   "en": "he will flee",
+   "hu": "ő menekülni fog"
+  },
+  "participle": {
+   "en": "fled",
+   "hu": "menekült"
+  }
+ },
+ {
+  "id": "a1:192",
+  "infinitive": {
+   "en": "fly",
+   "hu": "repülni"
+  },
+  "present": {
+   "en": "I fly · he flies",
+   "hu": "én repülök · ő repül"
+  },
+  "continuous": {
+   "en": "he is flying",
+   "hu": "ő éppen repül"
+  },
+  "past": {
+   "en": "he flew",
+   "hu": "ő repült"
+  },
+  "perfect": {
+   "en": "he has flown",
+   "hu": "ő repült"
+  },
+  "future": {
+   "en": "he will fly",
+   "hu": "ő repülni fog"
+  },
+  "participle": {
+   "en": "flown",
+   "hu": "repült"
+  }
+ },
+ {
+  "id": "a2:1508",
+  "infinitive": {
+   "en": "forbid",
+   "hu": "tiltani • megtiltani"
+  },
+  "present": {
+   "en": "I forbid · he forbids",
+   "hu": "én tiltok · ő tilt"
+  },
+  "continuous": {
+   "en": "he is forbidding",
+   "hu": "ő éppen tilt"
+  },
+  "past": {
+   "en": "he forbade",
+   "hu": "ő tiltott"
+  },
+  "perfect": {
+   "en": "he has forbidden",
+   "hu": "ő tiltott"
+  },
+  "future": {
+   "en": "he will forbid",
+   "hu": "ő tiltani fog"
+  },
+  "participle": {
+   "en": "forbidden",
+   "hu": "tiltott"
+  }
+ },
+ {
+  "id": "b2:1985",
+  "infinitive": {
+   "en": "foresee",
+   "hu": "előrelátni"
+  },
+  "present": {
+   "en": "I foresee · he foresees",
+   "hu": "én előrelátok · ő előrelát"
+  },
+  "continuous": {
+   "en": "he is foreseeing",
+   "hu": "ő éppen lát előre"
+  },
+  "past": {
+   "en": "he foresaw",
+   "hu": "ő előrelátott"
+  },
+  "perfect": {
+   "en": "he has foreseen",
+   "hu": "ő előrelátott"
+  },
+  "future": {
+   "en": "he will foresee",
+   "hu": "ő előre fog látni"
+  },
+  "participle": {
+   "en": "foreseen",
+   "hu": "előrelátott"
+  }
+ },
+ {
+  "id": "a2:1513",
+  "infinitive": {
+   "en": "forget",
+   "hu": "elfelejteni"
+  },
+  "present": {
+   "en": "I forget · he forgets",
+   "hu": "én elfelejtek · ő elfelejt"
+  },
+  "continuous": {
+   "en": "he is forgetting",
+   "hu": "ő éppen felejt el"
+  },
+  "past": {
+   "en": "he forgot",
+   "hu": "ő elfelejtett"
+  },
+  "perfect": {
+   "en": "he has forgotten",
+   "hu": "ő elfelejtett"
+  },
+  "future": {
+   "en": "he will forget",
+   "hu": "ő el fog felejteni"
+  },
+  "participle": {
+   "en": "forgotten",
+   "hu": "elfelejtett"
+  }
+ },
+ {
+  "id": "b1:3130",
+  "infinitive": {
+   "en": "forgive",
+   "hu": "megbocsátani"
+  },
+  "present": {
+   "en": "I forgive · he forgives",
+   "hu": "én megbocsátok · ő megbocsát"
+  },
+  "continuous": {
+   "en": "he is forgiving",
+   "hu": "ő éppen bocsát meg"
+  },
+  "past": {
+   "en": "he forgave",
+   "hu": "ő megbocsátott"
+  },
+  "perfect": {
+   "en": "he has forgiven",
+   "hu": "ő megbocsátott"
+  },
+  "future": {
+   "en": "he will forgive",
+   "hu": "ő meg fog bocsátani"
+  },
+  "participle": {
+   "en": "forgiven",
+   "hu": "megbocsátott"
+  }
+ },
+ {
+  "id": "a2:527",
+  "infinitive": {
+   "en": "freeze",
+   "hu": "fázni • megfagyni"
+  },
+  "present": {
+   "en": "I freeze · he freezes",
+   "hu": "én fázom · ő fázik"
+  },
+  "continuous": {
+   "en": "he is freezing",
+   "hu": "ő éppen fázik"
+  },
+  "past": {
+   "en": "he froze",
+   "hu": "ő fázott"
+  },
+  "perfect": {
+   "en": "he has frozen",
+   "hu": "ő fázott"
+  },
+  "future": {
+   "en": "he will freeze",
+   "hu": "ő fázni fog"
+  },
+  "participle": {
+   "en": "frozen",
+   "hu": "fázott"
+  }
+ },
+ {
+  "id": "a1:82",
+  "infinitive": {
+   "en": "get",
+   "hu": "kapni"
+  },
+  "present": {
+   "en": "I get · he gets",
+   "hu": "én kapok · ő kap"
+  },
+  "continuous": {
+   "en": "he is getting",
+   "hu": "ő éppen kap"
+  },
+  "past": {
+   "en": "he got",
+   "hu": "ő kapott"
+  },
+  "perfect": {
+   "en": "he has got",
+   "hu": "ő kapott"
+  },
+  "future": {
+   "en": "he will get",
+   "hu": "ő kapni fog"
+  },
+  "participle": {
+   "en": "got",
+   "hu": "kapott"
+  }
+ },
+ {
+  "id": "a1:223",
+  "infinitive": {
+   "en": "give",
+   "hu": "adni"
+  },
+  "present": {
+   "en": "I give · he gives",
+   "hu": "én adok · ő ad"
+  },
+  "continuous": {
+   "en": "he is giving",
+   "hu": "ő éppen ad"
+  },
+  "past": {
+   "en": "he gave",
+   "hu": "ő adott"
+  },
+  "perfect": {
+   "en": "he has given",
+   "hu": "ő adott"
+  },
+  "future": {
+   "en": "he will give",
+   "hu": "ő adni fog"
+  },
+  "participle": {
+   "en": "given",
+   "hu": "adott"
+  }
+ },
+ {
+  "id": "a1:227",
+  "infinitive": {
+   "en": "go",
+   "hu": "menni • járni"
+  },
+  "present": {
+   "en": "I go · he goes",
+   "hu": "én megyek · ő megy"
+  },
+  "continuous": {
+   "en": "he is going",
+   "hu": "ő éppen megy"
+  },
+  "past": {
+   "en": "he went",
+   "hu": "ő ment"
+  },
+  "perfect": {
+   "en": "he has gone",
+   "hu": "ő ment"
+  },
+  "future": {
+   "en": "he will go",
+   "hu": "ő menni fog"
+  },
+  "participle": {
+   "en": "gone",
+   "hu": "ment"
+  }
+ },
+ {
+  "id": "b1:1817",
+  "infinitive": {
+   "en": "grind",
+   "hu": "őrölni • darálni"
+  },
+  "present": {
+   "en": "I grind · he grinds",
+   "hu": "én őrlök · ő őröl"
+  },
+  "continuous": {
+   "en": "he is grinding",
+   "hu": "ő éppen őröl"
+  },
+  "past": {
+   "en": "he ground",
+   "hu": "ő őrölt"
+  },
+  "perfect": {
+   "en": "he has ground",
+   "hu": "ő őrölt"
+  },
+  "future": {
+   "en": "he will grind",
+   "hu": "ő őrölni fog"
+  },
+  "participle": {
+   "en": "ground",
+   "hu": "őrölt"
+  }
+ },
+ {
+  "id": "a2:1547",
+  "infinitive": {
+   "en": "grow",
+   "hu": "nőni • növekedni"
+  },
+  "present": {
+   "en": "I grow · he grows",
+   "hu": "én növök · ő nő"
+  },
+  "continuous": {
+   "en": "he is growing",
+   "hu": "ő éppen nő"
+  },
+  "past": {
+   "en": "he grew",
+   "hu": "ő nőtt"
+  },
+  "perfect": {
+   "en": "he has grown",
+   "hu": "ő nőtt"
+  },
+  "future": {
+   "en": "he will grow",
+   "hu": "ő nőni fog"
+  },
+  "participle": {
+   "en": "grown",
+   "hu": "nőtt"
+  }
+ },
+ {
+  "id": "a2:631",
+  "infinitive": {
+   "en": "hang",
+   "hu": "lógni • felakasztani"
+  },
+  "present": {
+   "en": "I hang · he hangs",
+   "hu": "én lógok · ő lóg"
+  },
+  "continuous": {
+   "en": "he is hanging",
+   "hu": "ő éppen lóg"
+  },
+  "past": {
+   "en": "he hung",
+   "hu": "ő lógott"
+  },
+  "perfect": {
+   "en": "he has hung",
+   "hu": "ő lógott"
+  },
+  "future": {
+   "en": "he will hang",
+   "hu": "ő lógni fog"
+  },
+  "participle": {
+   "en": "hung",
+   "hu": "lógott"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "hear",
+   "hu": "hallani"
+  },
+  "present": {
+   "en": "I hear · he hears",
+   "hu": "én hallok · ő hall"
+  },
+  "continuous": {
+   "en": "",
+   "hu": ""
+  },
+  "past": {
+   "en": "he heard",
+   "hu": "ő hallott"
+  },
+  "perfect": {
+   "en": "he has heard",
+   "hu": "ő hallott"
+  },
+  "future": {
+   "en": "he will hear",
+   "hu": "ő hallani fog"
+  },
+  "participle": {
+   "en": "heard",
+   "hu": "hallott"
+  }
+ },
+ {
+  "id": "a2:1525",
+  "infinitive": {
+   "en": "hide",
+   "hu": "elrejteni • eldugni"
+  },
+  "present": {
+   "en": "I hide · he hides",
+   "hu": "én elrejtek · ő elrejt"
+  },
+  "continuous": {
+   "en": "he is hiding",
+   "hu": "ő éppen rejt el"
+  },
+  "past": {
+   "en": "he hid",
+   "hu": "ő elrejtett"
+  },
+  "perfect": {
+   "en": "he has hidden",
+   "hu": "ő elrejtett"
+  },
+  "future": {
+   "en": "he will hide",
+   "hu": "ő el fog rejteni"
+  },
+  "participle": {
+   "en": "hidden",
+   "hu": "elrejtett"
+  }
+ },
+ {
+  "id": "a2:1225",
+  "infinitive": {
+   "en": "hit",
+   "hu": "ütni • megütni"
+  },
+  "present": {
+   "en": "I hit · he hits",
+   "hu": "én ütök · ő üt"
+  },
+  "continuous": {
+   "en": "he is hitting",
+   "hu": "ő éppen üt"
+  },
+  "past": {
+   "en": "he hit",
+   "hu": "ő ütött"
+  },
+  "perfect": {
+   "en": "he has hit",
+   "hu": "ő ütött"
+  },
+  "future": {
+   "en": "he will hit",
+   "hu": "ő ütni fog"
+  },
+  "participle": {
+   "en": "hit",
+   "hu": "ütött"
+  }
+ },
+ {
+  "id": "a1:265",
+  "infinitive": {
+   "en": "hold",
+   "hu": "tartani"
+  },
+  "present": {
+   "en": "I hold · he holds",
+   "hu": "én tartok · ő tart"
+  },
+  "continuous": {
+   "en": "he is holding",
+   "hu": "ő éppen tart"
+  },
+  "past": {
+   "en": "he held",
+   "hu": "ő tartott"
+  },
+  "perfect": {
+   "en": "he has held",
+   "hu": "ő tartott"
+  },
+  "future": {
+   "en": "he will hold",
+   "hu": "ő tartani fog"
+  },
+  "participle": {
+   "en": "held",
+   "hu": "tartott"
+  }
+ },
+ {
+  "id": "a2:1569",
+  "infinitive": {
+   "en": "hurt",
+   "hu": "bántani • fájni"
+  },
+  "present": {
+   "en": "I hurt · he hurts",
+   "hu": "én bántok · ő bánt"
+  },
+  "continuous": {
+   "en": "he is hurting",
+   "hu": "ő éppen bánt"
+  },
+  "past": {
+   "en": "he hurt",
+   "hu": "ő bántott"
+  },
+  "perfect": {
+   "en": "he has hurt",
+   "hu": "ő bántott"
+  },
+  "future": {
+   "en": "he will hurt",
+   "hu": "ő bántani fog"
+  },
+  "participle": {
+   "en": "hurt",
+   "hu": "bántott"
+  }
+ },
+ {
+  "id": "a2:221",
+  "infinitive": {
+   "en": "keep",
+   "hu": "megtartani • megőrizni"
+  },
+  "present": {
+   "en": "I keep · he keeps",
+   "hu": "én megtartok · ő megtart"
+  },
+  "continuous": {
+   "en": "he is keeping",
+   "hu": "ő éppen tart meg"
+  },
+  "past": {
+   "en": "he kept",
+   "hu": "ő megtartott"
+  },
+  "perfect": {
+   "en": "he has kept",
+   "hu": "ő megtartott"
+  },
+  "future": {
+   "en": "he will keep",
+   "hu": "ő meg fog tartani"
+  },
+  "participle": {
+   "en": "kept",
+   "hu": "megtartott"
+  }
+ },
+ {
+  "id": "a2:822",
+  "infinitive": {
+   "en": "kneel",
+   "hu": "térdelni • letérdelni"
+  },
+  "present": {
+   "en": "I kneel · he kneels",
+   "hu": "én térdelek · ő térdel"
+  },
+  "continuous": {
+   "en": "he is kneeling",
+   "hu": "ő éppen térdel"
+  },
+  "past": {
+   "en": "he knelt",
+   "hu": "ő térdelt"
+  },
+  "perfect": {
+   "en": "he has knelt",
+   "hu": "ő térdelt"
+  },
+  "future": {
+   "en": "he will kneel",
+   "hu": "ő térdelni fog"
+  },
+  "participle": {
+   "en": "knelt",
+   "hu": "térdelt"
+  }
+ },
+ {
+  "id": "a1:311",
+  "infinitive": {
+   "en": "know",
+   "hu": "tudni • ismerni"
+  },
+  "present": {
+   "en": "I know · he knows",
+   "hu": "én tudok · ő tud"
+  },
+  "continuous": {
+   "en": "",
+   "hu": ""
+  },
+  "past": {
+   "en": "he knew",
+   "hu": "ő tudott"
+  },
+  "perfect": {
+   "en": "he has known",
+   "hu": "ő tudott"
+  },
+  "future": {
+   "en": "he will know",
+   "hu": "ő tudni fog"
+  },
+  "participle": {
+   "en": "known",
+   "hu": "tudott"
+  }
+ },
+ {
+  "id": "a2:889",
+  "infinitive": {
+   "en": "lay",
+   "hu": "fektetni • lefektetni"
+  },
+  "present": {
+   "en": "I lay · he lays",
+   "hu": "én fektetek · ő fektet"
+  },
+  "continuous": {
+   "en": "he is laying",
+   "hu": "ő éppen fektet"
+  },
+  "past": {
+   "en": "he laid",
+   "hu": "ő fektetett"
+  },
+  "perfect": {
+   "en": "he has laid",
+   "hu": "ő fektetett"
+  },
+  "future": {
+   "en": "he will lay",
+   "hu": "ő fektetni fog"
+  },
+  "participle": {
+   "en": "laid",
+   "hu": "fektetett"
+  }
+ },
+ {
+  "id": "a2:539",
+  "infinitive": {
+   "en": "lead",
+   "hu": "vezetni • irányítani"
+  },
+  "present": {
+   "en": "I lead · he leads",
+   "hu": "én vezetek · ő vezet"
+  },
+  "continuous": {
+   "en": "he is leading",
+   "hu": "ő éppen vezet"
+  },
+  "past": {
+   "en": "he led",
+   "hu": "ő vezetett"
+  },
+  "perfect": {
+   "en": "he has led",
+   "hu": "ő vezetett"
+  },
+  "future": {
+   "en": "he will lead",
+   "hu": "ő vezetni fog"
+  },
+  "participle": {
+   "en": "led",
+   "hu": "vezetett"
+  }
+ },
+ {
+  "id": "b1:120",
+  "infinitive": {
+   "en": "lean",
+   "hu": "támaszkodni • nekitámasztani"
+  },
+  "present": {
+   "en": "I lean · he leans",
+   "hu": "én támaszkodom · ő támaszkodik"
+  },
+  "continuous": {
+   "en": "he is leaning",
+   "hu": "ő éppen támaszkodik"
+  },
+  "past": {
+   "en": "he leaned / leant",
+   "hu": "ő támaszkodott"
+  },
+  "perfect": {
+   "en": "he has leaned / leant",
+   "hu": "ő támaszkodott"
+  },
+  "future": {
+   "en": "he will lean",
+   "hu": "ő támaszkodni fog"
+  },
+  "participle": {
+   "en": "leaned / leant",
+   "hu": "támaszkodott"
+  }
+ },
+ {
+  "id": "a1:4",
+  "infinitive": {
+   "en": "learn",
+   "hu": "tanulni • megtanulni"
+  },
+  "present": {
+   "en": "I learn · he learns",
+   "hu": "én tanulok · ő tanul"
+  },
+  "continuous": {
+   "en": "he is learning",
+   "hu": "ő éppen tanul"
+  },
+  "past": {
+   "en": "he learnt / learned",
+   "hu": "ő tanult"
+  },
+  "perfect": {
+   "en": "he has learnt / learned",
+   "hu": "ő tanult"
+  },
+  "future": {
+   "en": "he will learn",
+   "hu": "ő tanulni fog"
+  },
+  "participle": {
+   "en": "learnt / learned",
+   "hu": "tanult"
+  }
+ },
+ {
+  "id": "a2:2",
+  "infinitive": {
+   "en": "leave",
+   "hu": "elindulni • elhagyni"
+  },
+  "present": {
+   "en": "I leave · he leaves",
+   "hu": "én elindulok · ő elindul"
+  },
+  "continuous": {
+   "en": "he is leaving",
+   "hu": "ő éppen indul el"
+  },
+  "past": {
+   "en": "he left",
+   "hu": "ő elindult"
+  },
+  "perfect": {
+   "en": "he has left",
+   "hu": "ő elindult"
+  },
+  "future": {
+   "en": "he will leave",
+   "hu": "ő el fog indulni"
+  },
+  "participle": {
+   "en": "left",
+   "hu": "elindult"
+  }
+ },
+ {
+  "id": "a2:877",
+  "infinitive": {
+   "en": "lend",
+   "hu": "kölcsönadni"
+  },
+  "present": {
+   "en": "I lend · he lends",
+   "hu": "én kölcsönadok · ő kölcsönad"
+  },
+  "continuous": {
+   "en": "he is lending",
+   "hu": "ő éppen ad kölcsön"
+  },
+  "past": {
+   "en": "he lent",
+   "hu": "ő kölcsönadott"
+  },
+  "perfect": {
+   "en": "he has lent",
+   "hu": "ő kölcsönadott"
+  },
+  "future": {
+   "en": "he will lend",
+   "hu": "ő kölcsön fog adni"
+  },
+  "participle": {
+   "en": "lent",
+   "hu": "kölcsönadott"
+  }
+ },
+ {
+  "id": "a1:356",
+  "infinitive": {
+   "en": "let",
+   "hu": "hagyni • engedni"
+  },
+  "present": {
+   "en": "I let · he lets",
+   "hu": "én hagyok · ő hagy"
+  },
+  "continuous": {
+   "en": "he is letting",
+   "hu": "ő éppen hagy"
+  },
+  "past": {
+   "en": "he let",
+   "hu": "ő hagyott"
+  },
+  "perfect": {
+   "en": "he has let",
+   "hu": "ő hagyott"
+  },
+  "future": {
+   "en": "he will let",
+   "hu": "ő hagyni fog"
+  },
+  "participle": {
+   "en": "let",
+   "hu": "hagyott"
+  }
+ },
+ {
+  "id": "a1:377",
+  "infinitive": {
+   "en": "lie",
+   "hu": "feküdni"
+  },
+  "present": {
+   "en": "I lie · he lies",
+   "hu": "én fekszem · ő fekszik"
+  },
+  "continuous": {
+   "en": "he is lying",
+   "hu": "ő éppen fekszik"
+  },
+  "past": {
+   "en": "he lay",
+   "hu": "ő feküdt"
+  },
+  "perfect": {
+   "en": "he has lain",
+   "hu": "ő feküdt"
+  },
+  "future": {
+   "en": "he will lie",
+   "hu": "ő feküdni fog"
+  },
+  "participle": {
+   "en": "lain",
+   "hu": "feküdt"
+  }
+ },
+ {
+  "id": "a2:75",
+  "infinitive": {
+   "en": "light",
+   "hu": "meggyújtani"
+  },
+  "present": {
+   "en": "I light · he lights",
+   "hu": "én meggyújtok · ő meggyújt"
+  },
+  "continuous": {
+   "en": "he is lighting",
+   "hu": "ő éppen gyújt meg"
+  },
+  "past": {
+   "en": "he lit",
+   "hu": "ő meggyújtott"
+  },
+  "perfect": {
+   "en": "he has lit",
+   "hu": "ő meggyújtott"
+  },
+  "future": {
+   "en": "he will light",
+   "hu": "ő meg fog gyújtani"
+  },
+  "participle": {
+   "en": "lit",
+   "hu": "meggyújtott"
+  }
+ },
+ {
+  "id": "a1:620",
+  "infinitive": {
+   "en": "lose",
+   "hu": "elveszíteni • veszíteni"
+  },
+  "present": {
+   "en": "I lose · he loses",
+   "hu": "én elveszítek · ő elveszít"
+  },
+  "continuous": {
+   "en": "he is losing",
+   "hu": "ő éppen veszít el"
+  },
+  "past": {
+   "en": "he lost",
+   "hu": "ő elveszített"
+  },
+  "perfect": {
+   "en": "he has lost",
+   "hu": "ő elveszített"
+  },
+  "future": {
+   "en": "he will lose",
+   "hu": "ő el fog veszíteni"
+  },
+  "participle": {
+   "en": "lost",
+   "hu": "elveszített"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "make",
+   "hu": "csinálni • készíteni"
+  },
+  "present": {
+   "en": "I make · he makes",
+   "hu": "én csinálok · ő csinál"
+  },
+  "continuous": {
+   "en": "he is making",
+   "hu": "ő éppen csinál"
+  },
+  "past": {
+   "en": "he made",
+   "hu": "ő csinált"
+  },
+  "perfect": {
+   "en": "he has made",
+   "hu": "ő csinált"
+  },
+  "future": {
+   "en": "he will make",
+   "hu": "ő csinálni fog"
+  },
+  "participle": {
+   "en": "made",
+   "hu": "csinált"
+  }
+ },
+ {
+  "id": "a1:75",
+  "infinitive": {
+   "en": "mean",
+   "hu": "gondolni • jelenteni"
+  },
+  "present": {
+   "en": "I mean · he means",
+   "hu": "én gondolok · ő gondol"
+  },
+  "continuous": {
+   "en": "",
+   "hu": ""
+  },
+  "past": {
+   "en": "he meant",
+   "hu": "ő gondolt"
+  },
+  "perfect": {
+   "en": "he has meant",
+   "hu": "ő gondolt"
+  },
+  "future": {
+   "en": "he will mean",
+   "hu": "ő gondolni fog"
+  },
+  "participle": {
+   "en": "meant",
+   "hu": "gondolt"
+  }
+ },
+ {
+  "id": "a2:1300",
+  "infinitive": {
+   "en": "meet",
+   "hu": "találkozni"
+  },
+  "present": {
+   "en": "I meet · he meets",
+   "hu": "én találkozom · ő találkozik"
+  },
+  "continuous": {
+   "en": "he is meeting",
+   "hu": "ő éppen találkozik"
+  },
+  "past": {
+   "en": "he met",
+   "hu": "ő találkozott"
+  },
+  "perfect": {
+   "en": "he has met",
+   "hu": "ő találkozott"
+  },
+  "future": {
+   "en": "he will meet",
+   "hu": "ő találkozni fog"
+  },
+  "participle": {
+   "en": "met",
+   "hu": "találkozott"
+  }
+ },
+ {
+  "id": "b1:1396",
+  "infinitive": {
+   "en": "mislead",
+   "hu": "félrevezetni • megtéveszteni"
+  },
+  "present": {
+   "en": "I mislead · he misleads",
+   "hu": "én félrevezetek · ő félrevezet"
+  },
+  "continuous": {
+   "en": "he is misleading",
+   "hu": "ő éppen vezet félre"
+  },
+  "past": {
+   "en": "he misled",
+   "hu": "ő félrevezetett"
+  },
+  "perfect": {
+   "en": "he has misled",
+   "hu": "ő félrevezetett"
+  },
+  "future": {
+   "en": "he will mislead",
+   "hu": "ő félre fog vezetni"
+  },
+  "participle": {
+   "en": "misled",
+   "hu": "félrevezetett"
+  }
+ },
+ {
+  "id": "b1:1816",
+  "infinitive": {
+   "en": "mow",
+   "hu": "kaszálni • nyírni"
+  },
+  "present": {
+   "en": "I mow · he mows",
+   "hu": "én kaszálok · ő kaszál"
+  },
+  "continuous": {
+   "en": "he is mowing",
+   "hu": "ő éppen kaszál"
+  },
+  "past": {
+   "en": "he mowed",
+   "hu": "ő kaszált"
+  },
+  "perfect": {
+   "en": "he has mown / mowed",
+   "hu": "ő kaszált"
+  },
+  "future": {
+   "en": "he will mow",
+   "hu": "ő kaszálni fog"
+  },
+  "participle": {
+   "en": "mown / mowed",
+   "hu": "kaszált"
+  }
+ },
+ {
+  "id": "b1:2958",
+  "infinitive": {
+   "en": "overcome",
+   "hu": "legyőzni • leküzdeni"
+  },
+  "present": {
+   "en": "I overcome · he overcomes",
+   "hu": "én legyőzök · ő legyőz"
+  },
+  "continuous": {
+   "en": "he is overcoming",
+   "hu": "ő éppen győz le"
+  },
+  "past": {
+   "en": "he overcame",
+   "hu": "ő legyőzött"
+  },
+  "perfect": {
+   "en": "he has overcome",
+   "hu": "ő legyőzött"
+  },
+  "future": {
+   "en": "he will overcome",
+   "hu": "ő le fog győzni"
+  },
+  "participle": {
+   "en": "overcome",
+   "hu": "legyőzött"
+  }
+ },
+ {
+  "id": "b1:3101",
+  "infinitive": {
+   "en": "oversleep",
+   "hu": "elaludni"
+  },
+  "present": {
+   "en": "I oversleep · he oversleeps",
+   "hu": "én elalszom · ő elalszik"
+  },
+  "continuous": {
+   "en": "he is oversleeping",
+   "hu": "ő éppen alszik el"
+  },
+  "past": {
+   "en": "he overslept",
+   "hu": "ő elaludt"
+  },
+  "perfect": {
+   "en": "he has overslept",
+   "hu": "ő elaludt"
+  },
+  "future": {
+   "en": "he will oversleep",
+   "hu": "ő el fog aludni"
+  },
+  "participle": {
+   "en": "overslept",
+   "hu": "elaludt"
+  }
+ },
+ {
+  "id": "b1:2948",
+  "infinitive": {
+   "en": "overtake",
+   "hu": "előzni • megelőzni"
+  },
+  "present": {
+   "en": "I overtake · he overtakes",
+   "hu": "én előzök · ő előz"
+  },
+  "continuous": {
+   "en": "he is overtaking",
+   "hu": "ő éppen előz"
+  },
+  "past": {
+   "en": "he overtook",
+   "hu": "ő előzött"
+  },
+  "perfect": {
+   "en": "he has overtaken",
+   "hu": "ő előzött"
+  },
+  "future": {
+   "en": "he will overtake",
+   "hu": "ő előzni fog"
+  },
+  "participle": {
+   "en": "overtaken",
+   "hu": "előzött"
+  }
+ },
+ {
+  "id": "a1:778",
+  "infinitive": {
+   "en": "pay",
+   "hu": "fizetni • kifizetni"
+  },
+  "present": {
+   "en": "I pay · he pays",
+   "hu": "én fizetek · ő fizet"
+  },
+  "continuous": {
+   "en": "he is paying",
+   "hu": "ő éppen fizet"
+  },
+  "past": {
+   "en": "he paid",
+   "hu": "ő fizetett"
+  },
+  "perfect": {
+   "en": "he has paid",
+   "hu": "ő fizetett"
+  },
+  "future": {
+   "en": "he will pay",
+   "hu": "ő fizetni fog"
+  },
+  "participle": {
+   "en": "paid",
+   "hu": "fizetett"
+  }
+ },
+ {
+  "id": "b1:424",
+  "infinitive": {
+   "en": "prove",
+   "hu": "bizonyítani • bebizonyítani"
+  },
+  "present": {
+   "en": "I prove · he proves",
+   "hu": "én bizonyítok · ő bizonyít"
+  },
+  "continuous": {
+   "en": "he is proving",
+   "hu": "ő éppen bizonyít"
+  },
+  "past": {
+   "en": "he proved",
+   "hu": "ő bizonyított"
+  },
+  "perfect": {
+   "en": "he has proved / proven",
+   "hu": "ő bizonyított"
+  },
+  "future": {
+   "en": "he will prove",
+   "hu": "ő bizonyítani fog"
+  },
+  "participle": {
+   "en": "proved / proven",
+   "hu": "bizonyított"
+  }
+ },
+ {
+  "id": "a1:363",
+  "infinitive": {
+   "en": "put",
+   "hu": "tenni • letenni"
+  },
+  "present": {
+   "en": "I put · he puts",
+   "hu": "én teszek · ő tesz"
+  },
+  "continuous": {
+   "en": "he is putting",
+   "hu": "ő éppen tesz"
+  },
+  "past": {
+   "en": "he put",
+   "hu": "ő tett"
+  },
+  "perfect": {
+   "en": "he has put",
+   "hu": "ő tett"
+  },
+  "future": {
+   "en": "he will put",
+   "hu": "ő tenni fog"
+  },
+  "participle": {
+   "en": "put",
+   "hu": "tett"
+  }
+ },
+ {
+  "id": "a1:369",
+  "infinitive": {
+   "en": "read",
+   "hu": "olvasni"
+  },
+  "present": {
+   "en": "I read · he reads",
+   "hu": "én olvasok · ő olvas"
+  },
+  "continuous": {
+   "en": "he is reading",
+   "hu": "ő éppen olvas"
+  },
+  "past": {
+   "en": "he read",
+   "hu": "ő olvasott"
+  },
+  "perfect": {
+   "en": "he has read",
+   "hu": "ő olvasott"
+  },
+  "future": {
+   "en": "he will read",
+   "hu": "ő olvasni fog"
+  },
+  "participle": {
+   "en": "read",
+   "hu": "olvasott"
+  }
+ },
+ {
+  "id": "a2:1150",
+  "infinitive": {
+   "en": "ride",
+   "hu": "lovagolni • kerékpározni"
+  },
+  "present": {
+   "en": "I ride · he rides",
+   "hu": "én lovagolok · ő lovagol"
+  },
+  "continuous": {
+   "en": "he is riding",
+   "hu": "ő éppen lovagol"
+  },
+  "past": {
+   "en": "he rode",
+   "hu": "ő lovagolt"
+  },
+  "perfect": {
+   "en": "he has ridden",
+   "hu": "ő lovagolt"
+  },
+  "future": {
+   "en": "he will ride",
+   "hu": "ő lovagolni fog"
+  },
+  "participle": {
+   "en": "ridden",
+   "hu": "lovagolt"
+  }
+ },
+ {
+  "id": "a2:817",
+  "infinitive": {
+   "en": "ring",
+   "hu": "csengetni • csengeni"
+  },
+  "present": {
+   "en": "I ring · he rings",
+   "hu": "én csengetek · ő csenget"
+  },
+  "continuous": {
+   "en": "he is ringing",
+   "hu": "ő éppen csenget"
+  },
+  "past": {
+   "en": "he rang",
+   "hu": "ő csengetett"
+  },
+  "perfect": {
+   "en": "he has rung",
+   "hu": "ő csengetett"
+  },
+  "future": {
+   "en": "he will ring",
+   "hu": "ő csengetni fog"
+  },
+  "participle": {
+   "en": "rung",
+   "hu": "csengetett"
+  }
+ },
+ {
+  "id": "a2:116",
+  "infinitive": {
+   "en": "rise",
+   "hu": "felkelni • emelkedni"
+  },
+  "present": {
+   "en": "I rise · he rises",
+   "hu": "én felkelek · ő felkel"
+  },
+  "continuous": {
+   "en": "he is rising",
+   "hu": "ő éppen kel fel"
+  },
+  "past": {
+   "en": "he rose",
+   "hu": "ő felkelt"
+  },
+  "perfect": {
+   "en": "he has risen",
+   "hu": "ő felkelt"
+  },
+  "future": {
+   "en": "he will rise",
+   "hu": "ő fel fog kelni"
+  },
+  "participle": {
+   "en": "risen",
+   "hu": "felkelt"
+  }
+ },
+ {
+  "id": "a1:357",
+  "infinitive": {
+   "en": "run",
+   "hu": "futni • működni"
+  },
+  "present": {
+   "en": "I run · he runs",
+   "hu": "én futok · ő fut"
+  },
+  "continuous": {
+   "en": "he is running",
+   "hu": "ő éppen fut"
+  },
+  "past": {
+   "en": "he ran",
+   "hu": "ő futott"
+  },
+  "perfect": {
+   "en": "he has run",
+   "hu": "ő futott"
+  },
+  "future": {
+   "en": "he will run",
+   "hu": "ő futni fog"
+  },
+  "participle": {
+   "en": "run",
+   "hu": "futott"
+  }
+ },
+ {
+  "id": "a1:505",
+  "infinitive": {
+   "en": "say",
+   "hu": "mondani"
+  },
+  "present": {
+   "en": "I say · he says",
+   "hu": "én mondok · ő mond"
+  },
+  "continuous": {
+   "en": "he is saying",
+   "hu": "ő éppen mond"
+  },
+  "past": {
+   "en": "he said",
+   "hu": "ő mondott"
+  },
+  "perfect": {
+   "en": "he has said",
+   "hu": "ő mondott"
+  },
+  "future": {
+   "en": "he will say",
+   "hu": "ő mondani fog"
+  },
+  "participle": {
+   "en": "said",
+   "hu": "mondott"
+  }
+ },
+ {
+  "id": "a1:539",
+  "infinitive": {
+   "en": "see",
+   "hu": "látni"
+  },
+  "present": {
+   "en": "I see · he sees",
+   "hu": "én látok · ő lát"
+  },
+  "continuous": {
+   "en": "",
+   "hu": ""
+  },
+  "past": {
+   "en": "he saw",
+   "hu": "ő látott"
+  },
+  "perfect": {
+   "en": "he has seen",
+   "hu": "ő látott"
+  },
+  "future": {
+   "en": "he will see",
+   "hu": "ő látni fog"
+  },
+  "participle": {
+   "en": "seen",
+   "hu": "látott"
+  }
+ },
+ {
+  "id": "a1:619",
+  "infinitive": {
+   "en": "sell",
+   "hu": "eladni"
+  },
+  "present": {
+   "en": "I sell · he sells",
+   "hu": "én eladok · ő elad"
+  },
+  "continuous": {
+   "en": "he is selling",
+   "hu": "ő éppen ad el"
+  },
+  "past": {
+   "en": "he sold",
+   "hu": "ő eladott"
+  },
+  "perfect": {
+   "en": "he has sold",
+   "hu": "ő eladott"
+  },
+  "future": {
+   "en": "he will sell",
+   "hu": "ő el fog adni"
+  },
+  "participle": {
+   "en": "sold",
+   "hu": "eladott"
+  }
+ },
+ {
+  "id": "a1:511",
+  "infinitive": {
+   "en": "send",
+   "hu": "küldeni • elküldeni"
+  },
+  "present": {
+   "en": "I send · he sends",
+   "hu": "én küldök · ő küld"
+  },
+  "continuous": {
+   "en": "he is sending",
+   "hu": "ő éppen küld"
+  },
+  "past": {
+   "en": "he sent",
+   "hu": "ő küldött"
+  },
+  "perfect": {
+   "en": "he has sent",
+   "hu": "ő küldött"
+  },
+  "future": {
+   "en": "he will send",
+   "hu": "ő küldeni fog"
+  },
+  "participle": {
+   "en": "sent",
+   "hu": "küldött"
+  }
+ },
+ {
+  "id": "b1:892",
+  "infinitive": {
+   "en": "set",
+   "hu": "meghatározni • beállítani"
+  },
+  "present": {
+   "en": "I set · he sets",
+   "hu": "én meghatározok · ő meghatároz"
+  },
+  "continuous": {
+   "en": "he is setting",
+   "hu": "ő éppen határoz meg"
+  },
+  "past": {
+   "en": "he set",
+   "hu": "ő meghatározott"
+  },
+  "perfect": {
+   "en": "he has set",
+   "hu": "ő meghatározott"
+  },
+  "future": {
+   "en": "he will set",
+   "hu": "ő meg fog határozni"
+  },
+  "participle": {
+   "en": "set",
+   "hu": "meghatározott"
+  }
+ },
+ {
+  "id": "a2:991",
+  "infinitive": {
+   "en": "sew",
+   "hu": "varrni"
+  },
+  "present": {
+   "en": "I sew · he sews",
+   "hu": "én varrok · ő varr"
+  },
+  "continuous": {
+   "en": "he is sewing",
+   "hu": "ő éppen varr"
+  },
+  "past": {
+   "en": "he sewed",
+   "hu": "ő varrt"
+  },
+  "perfect": {
+   "en": "he has sewn / sewed",
+   "hu": "ő varrt"
+  },
+  "future": {
+   "en": "he will sew",
+   "hu": "ő varrni fog"
+  },
+  "participle": {
+   "en": "sewn / sewed",
+   "hu": "varrt"
+  }
+ },
+ {
+  "id": "b1:2530",
+  "infinitive": {
+   "en": "shake",
+   "hu": "rázni"
+  },
+  "present": {
+   "en": "I shake · he shakes",
+   "hu": "én rázok · ő ráz"
+  },
+  "continuous": {
+   "en": "he is shaking",
+   "hu": "ő éppen ráz"
+  },
+  "past": {
+   "en": "he shook",
+   "hu": "ő rázott"
+  },
+  "perfect": {
+   "en": "he has shaken",
+   "hu": "ő rázott"
+  },
+  "future": {
+   "en": "he will shake",
+   "hu": "ő rázni fog"
+  },
+  "participle": {
+   "en": "shaken",
+   "hu": "rázott"
+  }
+ },
+ {
+  "id": "a2:1214",
+  "infinitive": {
+   "en": "shine",
+   "hu": "ragyogni • sütni"
+  },
+  "present": {
+   "en": "it shines",
+   "hu": "ragyog"
+  },
+  "continuous": {
+   "en": "it is shining",
+   "hu": "éppen ragyog"
+  },
+  "past": {
+   "en": "it shone",
+   "hu": "ragyogott"
+  },
+  "perfect": {
+   "en": "it has shone",
+   "hu": "ragyogott"
+  },
+  "future": {
+   "en": "it will shine",
+   "hu": "ragyogni fog"
+  },
+  "participle": {
+   "en": "shone",
+   "hu": "ragyogott"
+  }
+ },
+ {
+  "id": "a2:1219",
+  "infinitive": {
+   "en": "shoot",
+   "hu": "lőni"
+  },
+  "present": {
+   "en": "I shoot · he shoots",
+   "hu": "én lövök · ő lő"
+  },
+  "continuous": {
+   "en": "he is shooting",
+   "hu": "ő éppen lő"
+  },
+  "past": {
+   "en": "he shot",
+   "hu": "ő lőtt"
+  },
+  "perfect": {
+   "en": "he has shot",
+   "hu": "ő lőtt"
+  },
+  "future": {
+   "en": "he will shoot",
+   "hu": "ő lőni fog"
+  },
+  "participle": {
+   "en": "shot",
+   "hu": "lőtt"
+  }
+ },
+ {
+  "id": "a2:1755",
+  "infinitive": {
+   "en": "show",
+   "hu": "mutatni • megmutatni"
+  },
+  "present": {
+   "en": "I show · he shows",
+   "hu": "én mutatok · ő mutat"
+  },
+  "continuous": {
+   "en": "he is showing",
+   "hu": "ő éppen mutat"
+  },
+  "past": {
+   "en": "he showed",
+   "hu": "ő mutatott"
+  },
+  "perfect": {
+   "en": "he has shown / showed",
+   "hu": "ő mutatott"
+  },
+  "future": {
+   "en": "he will show",
+   "hu": "ő mutatni fog"
+  },
+  "participle": {
+   "en": "shown / showed",
+   "hu": "mutatott"
+  }
+ },
+ {
+  "id": "b2:549",
+  "infinitive": {
+   "en": "shrink",
+   "hu": "zsugorodni • összemenni"
+  },
+  "present": {
+   "en": "it shrinks",
+   "hu": "zsugorodik"
+  },
+  "continuous": {
+   "en": "it is shrinking",
+   "hu": "éppen zsugorodik"
+  },
+  "past": {
+   "en": "it shrank",
+   "hu": "zsugorodott"
+  },
+  "perfect": {
+   "en": "it has shrunk",
+   "hu": "zsugorodott"
+  },
+  "future": {
+   "en": "it will shrink",
+   "hu": "zsugorodni fog"
+  },
+  "participle": {
+   "en": "shrunk",
+   "hu": "zsugorodott"
+  }
+ },
+ {
+  "id": "a1:673",
+  "infinitive": {
+   "en": "shut",
+   "hu": "becsukni • bezárni"
+  },
+  "present": {
+   "en": "I shut · he shuts",
+   "hu": "én becsukok · ő becsuk"
+  },
+  "continuous": {
+   "en": "he is shutting",
+   "hu": "ő éppen csuk be"
+  },
+  "past": {
+   "en": "he shut",
+   "hu": "ő becsukott"
+  },
+  "perfect": {
+   "en": "he has shut",
+   "hu": "ő becsukott"
+  },
+  "future": {
+   "en": "he will shut",
+   "hu": "ő be fog csukni"
+  },
+  "participle": {
+   "en": "shut",
+   "hu": "becsukott"
+  }
+ },
+ {
+  "id": "a1:557",
+  "infinitive": {
+   "en": "sing",
+   "hu": "énekelni"
+  },
+  "present": {
+   "en": "I sing · he sings",
+   "hu": "én énekelek · ő énekel"
+  },
+  "continuous": {
+   "en": "he is singing",
+   "hu": "ő éppen énekel"
+  },
+  "past": {
+   "en": "he sang",
+   "hu": "ő énekelt"
+  },
+  "perfect": {
+   "en": "he has sung",
+   "hu": "ő énekelt"
+  },
+  "future": {
+   "en": "he will sing",
+   "hu": "ő énekelni fog"
+  },
+  "participle": {
+   "en": "sung",
+   "hu": "énekelt"
+  }
+ },
+ {
+  "id": "b1:2626",
+  "infinitive": {
+   "en": "sink",
+   "hu": "süllyedni • elsüllyedni"
+  },
+  "present": {
+   "en": "I sink · he sinks",
+   "hu": "én süllyedek · ő süllyed"
+  },
+  "continuous": {
+   "en": "he is sinking",
+   "hu": "ő éppen süllyed"
+  },
+  "past": {
+   "en": "he sank",
+   "hu": "ő süllyedt"
+  },
+  "perfect": {
+   "en": "he has sunk",
+   "hu": "ő süllyedt"
+  },
+  "future": {
+   "en": "he will sink",
+   "hu": "ő süllyedni fog"
+  },
+  "participle": {
+   "en": "sunk",
+   "hu": "süllyedt"
+  }
+ },
+ {
+  "id": "a1:558",
+  "infinitive": {
+   "en": "sit",
+   "hu": "ülni"
+  },
+  "present": {
+   "en": "I sit · he sits",
+   "hu": "én ülök · ő ül"
+  },
+  "continuous": {
+   "en": "he is sitting",
+   "hu": "ő éppen ül"
+  },
+  "past": {
+   "en": "he sat",
+   "hu": "ő ült"
+  },
+  "perfect": {
+   "en": "he has sat",
+   "hu": "ő ült"
+  },
+  "future": {
+   "en": "he will sit",
+   "hu": "ő ülni fog"
+  },
+  "participle": {
+   "en": "sat",
+   "hu": "ült"
+  }
+ },
+ {
+  "id": "a1:512",
+  "infinitive": {
+   "en": "sleep",
+   "hu": "aludni"
+  },
+  "present": {
+   "en": "I sleep · he sleeps",
+   "hu": "én alszom · ő alszik"
+  },
+  "continuous": {
+   "en": "he is sleeping",
+   "hu": "ő éppen alszik"
+  },
+  "past": {
+   "en": "he slept",
+   "hu": "ő aludt"
+  },
+  "perfect": {
+   "en": "he has slept",
+   "hu": "ő aludt"
+  },
+  "future": {
+   "en": "he will sleep",
+   "hu": "ő aludni fog"
+  },
+  "participle": {
+   "en": "slept",
+   "hu": "aludt"
+  }
+ },
+ {
+  "id": "a2:1181",
+  "infinitive": {
+   "en": "slide",
+   "hu": "csúszni"
+  },
+  "present": {
+   "en": "I slide · he slides",
+   "hu": "én csúszom · ő csúszik"
+  },
+  "continuous": {
+   "en": "he is sliding",
+   "hu": "ő éppen csúszik"
+  },
+  "past": {
+   "en": "he slid",
+   "hu": "ő csúszott"
+  },
+  "perfect": {
+   "en": "he has slid",
+   "hu": "ő csúszott"
+  },
+  "future": {
+   "en": "he will slide",
+   "hu": "ő csúszni fog"
+  },
+  "participle": {
+   "en": "slid",
+   "hu": "csúszott"
+  }
+ },
+ {
+  "id": "a2:1163",
+  "infinitive": {
+   "en": "smell",
+   "hu": "szagolni • illatozni"
+  },
+  "present": {
+   "en": "I smell · he smells",
+   "hu": "én szagolok · ő szagol"
+  },
+  "continuous": {
+   "en": "he is smelling",
+   "hu": "ő éppen szagol"
+  },
+  "past": {
+   "en": "he smelt / smelled",
+   "hu": "ő szagolt"
+  },
+  "perfect": {
+   "en": "he has smelt / smelled",
+   "hu": "ő szagolt"
+  },
+  "future": {
+   "en": "he will smell",
+   "hu": "ő szagolni fog"
+  },
+  "participle": {
+   "en": "smelt / smelled",
+   "hu": "szagolt"
+  }
+ },
+ {
+  "id": "b1:2454",
+  "infinitive": {
+   "en": "sneak",
+   "hu": "lopakodni • osonni"
+  },
+  "present": {
+   "en": "I sneak · he sneaks",
+   "hu": "én lopakodom · ő lopakodik"
+  },
+  "continuous": {
+   "en": "he is sneaking",
+   "hu": "ő éppen lopakodik"
+  },
+  "past": {
+   "en": "he sneaked",
+   "hu": "ő lopakodott"
+  },
+  "perfect": {
+   "en": "he has sneaked",
+   "hu": "ő lopakodott"
+  },
+  "future": {
+   "en": "he will sneak",
+   "hu": "ő lopakodni fog"
+  },
+  "participle": {
+   "en": "sneaked",
+   "hu": "lopakodott"
+  }
+ },
+ {
+  "id": "b1:2372",
+  "infinitive": {
+   "en": "sow",
+   "hu": "vetni"
+  },
+  "present": {
+   "en": "I sow · he sows",
+   "hu": "én vetek · ő vet"
+  },
+  "continuous": {
+   "en": "he is sowing",
+   "hu": "ő éppen vet"
+  },
+  "past": {
+   "en": "he sowed",
+   "hu": "ő vetett"
+  },
+  "perfect": {
+   "en": "he has sown / sowed",
+   "hu": "ő vetett"
+  },
+  "future": {
+   "en": "he will sow",
+   "hu": "ő vetni fog"
+  },
+  "participle": {
+   "en": "sown / sowed",
+   "hu": "vetett"
+  }
+ },
+ {
+  "id": "a1:5",
+  "infinitive": {
+   "en": "speak",
+   "hu": "beszélni"
+  },
+  "present": {
+   "en": "I speak · he speaks",
+   "hu": "én beszélek · ő beszél"
+  },
+  "continuous": {
+   "en": "he is speaking",
+   "hu": "ő éppen beszél"
+  },
+  "past": {
+   "en": "he spoke",
+   "hu": "ő beszélt"
+  },
+  "perfect": {
+   "en": "he has spoken",
+   "hu": "ő beszélt"
+  },
+  "future": {
+   "en": "he will speak",
+   "hu": "ő beszélni fog"
+  },
+  "participle": {
+   "en": "spoken",
+   "hu": "beszélt"
+  }
+ },
+ {
+  "id": "a1:717",
+  "infinitive": {
+   "en": "spell",
+   "hu": "betűzni"
+  },
+  "present": {
+   "en": "I spell · he spells",
+   "hu": "én betűzök · ő betűz"
+  },
+  "continuous": {
+   "en": "he is spelling",
+   "hu": "ő éppen betűz"
+  },
+  "past": {
+   "en": "he spelt / spelled",
+   "hu": "ő betűzött"
+  },
+  "perfect": {
+   "en": "he has spelt / spelled",
+   "hu": "ő betűzött"
+  },
+  "future": {
+   "en": "he will spell",
+   "hu": "ő betűzni fog"
+  },
+  "participle": {
+   "en": "spelt / spelled",
+   "hu": "betűzött"
+  }
+ },
+ {
+  "id": "a2:1511",
+  "infinitive": {
+   "en": "spend",
+   "hu": "tölteni • költeni"
+  },
+  "present": {
+   "en": "I spend · he spends",
+   "hu": "én töltök · ő tölt"
+  },
+  "continuous": {
+   "en": "he is spending",
+   "hu": "ő éppen tölt"
+  },
+  "past": {
+   "en": "he spent",
+   "hu": "ő töltött"
+  },
+  "perfect": {
+   "en": "he has spent",
+   "hu": "ő töltött"
+  },
+  "future": {
+   "en": "he will spend",
+   "hu": "ő tölteni fog"
+  },
+  "participle": {
+   "en": "spent",
+   "hu": "töltött"
+  }
+ },
+ {
+  "id": "b1:2684",
+  "infinitive": {
+   "en": "spin",
+   "hu": "fonni • forogni"
+  },
+  "present": {
+   "en": "I spin · he spins",
+   "hu": "én fonok · ő fon"
+  },
+  "continuous": {
+   "en": "he is spinning",
+   "hu": "ő éppen fon"
+  },
+  "past": {
+   "en": "he spun",
+   "hu": "ő font"
+  },
+  "perfect": {
+   "en": "he has spun",
+   "hu": "ő font"
+  },
+  "future": {
+   "en": "he will spin",
+   "hu": "ő fonni fog"
+  },
+  "participle": {
+   "en": "spun",
+   "hu": "font"
+  }
+ },
+ {
+  "id": "b1:2707",
+  "infinitive": {
+   "en": "spit",
+   "hu": "köpni"
+  },
+  "present": {
+   "en": "I spit · he spits",
+   "hu": "én köpök · ő köp"
+  },
+  "continuous": {
+   "en": "he is spitting",
+   "hu": "ő éppen köp"
+  },
+  "past": {
+   "en": "he spat",
+   "hu": "ő köpött"
+  },
+  "perfect": {
+   "en": "he has spat",
+   "hu": "ő köpött"
+  },
+  "future": {
+   "en": "he will spit",
+   "hu": "ő köpni fog"
+  },
+  "participle": {
+   "en": "spat",
+   "hu": "köpött"
+  }
+ },
+ {
+  "id": "b1:2662",
+  "infinitive": {
+   "en": "split",
+   "hu": "hasítani • felosztani"
+  },
+  "present": {
+   "en": "I split · he splits",
+   "hu": "én hasítok · ő hasít"
+  },
+  "continuous": {
+   "en": "he is splitting",
+   "hu": "ő éppen hasít"
+  },
+  "past": {
+   "en": "he split",
+   "hu": "ő hasított"
+  },
+  "perfect": {
+   "en": "he has split",
+   "hu": "ő hasított"
+  },
+  "future": {
+   "en": "he will split",
+   "hu": "ő hasítani fog"
+  },
+  "participle": {
+   "en": "split",
+   "hu": "hasított"
+  }
+ },
+ {
+  "id": "b1:3055",
+  "infinitive": {
+   "en": "spoil",
+   "hu": "elrontani"
+  },
+  "present": {
+   "en": "I spoil · he spoils",
+   "hu": "én elrontok · ő elront"
+  },
+  "continuous": {
+   "en": "he is spoiling",
+   "hu": "ő éppen ront el"
+  },
+  "past": {
+   "en": "he spoilt / spoiled",
+   "hu": "ő elrontott"
+  },
+  "perfect": {
+   "en": "he has spoilt / spoiled",
+   "hu": "ő elrontott"
+  },
+  "future": {
+   "en": "he will spoil",
+   "hu": "ő el fog rontani"
+  },
+  "participle": {
+   "en": "spoilt / spoiled",
+   "hu": "elrontott"
+  }
+ },
+ {
+  "id": "b1:3050",
+  "infinitive": {
+   "en": "spread",
+   "hu": "terjeszteni • terjedni"
+  },
+  "present": {
+   "en": "I spread · he spreads",
+   "hu": "én terjesztek · ő terjeszt"
+  },
+  "continuous": {
+   "en": "he is spreading",
+   "hu": "ő éppen terjeszt"
+  },
+  "past": {
+   "en": "he spread",
+   "hu": "ő terjesztett"
+  },
+  "perfect": {
+   "en": "he has spread",
+   "hu": "ő terjesztett"
+  },
+  "future": {
+   "en": "he will spread",
+   "hu": "ő terjeszteni fog"
+  },
+  "participle": {
+   "en": "spread",
+   "hu": "terjesztett"
+  }
+ },
+ {
+  "id": "a1:576",
+  "infinitive": {
+   "en": "stand",
+   "hu": "állni"
+  },
+  "present": {
+   "en": "I stand · he stands",
+   "hu": "én állok · ő áll"
+  },
+  "continuous": {
+   "en": "he is standing",
+   "hu": "ő éppen áll"
+  },
+  "past": {
+   "en": "he stood",
+   "hu": "ő állt"
+  },
+  "perfect": {
+   "en": "he has stood",
+   "hu": "ő állt"
+  },
+  "future": {
+   "en": "he will stand",
+   "hu": "ő állni fog"
+  },
+  "participle": {
+   "en": "stood",
+   "hu": "állt"
+  }
+ },
+ {
+  "id": "a2:1375",
+  "infinitive": {
+   "en": "steal",
+   "hu": "lopni • ellopni"
+  },
+  "present": {
+   "en": "I steal · he steals",
+   "hu": "én lopok · ő lop"
+  },
+  "continuous": {
+   "en": "he is stealing",
+   "hu": "ő éppen lop"
+  },
+  "past": {
+   "en": "he stole",
+   "hu": "ő lopott"
+  },
+  "perfect": {
+   "en": "he has stolen",
+   "hu": "ő lopott"
+  },
+  "future": {
+   "en": "he will steal",
+   "hu": "ő lopni fog"
+  },
+  "participle": {
+   "en": "stolen",
+   "hu": "lopott"
+  }
+ },
+ {
+  "id": "b1:2731",
+  "infinitive": {
+   "en": "stick",
+   "hu": "ragasztani • bedugni"
+  },
+  "present": {
+   "en": "I stick · he sticks",
+   "hu": "én ragasztok · ő ragaszt"
+  },
+  "continuous": {
+   "en": "he is sticking",
+   "hu": "ő éppen ragaszt"
+  },
+  "past": {
+   "en": "he stuck",
+   "hu": "ő ragasztott"
+  },
+  "perfect": {
+   "en": "he has stuck",
+   "hu": "ő ragasztott"
+  },
+  "future": {
+   "en": "he will stick",
+   "hu": "ő ragasztani fog"
+  },
+  "participle": {
+   "en": "stuck",
+   "hu": "ragasztott"
+  }
+ },
+ {
+  "id": "a2:1387",
+  "infinitive": {
+   "en": "stink",
+   "hu": "bűzleni"
+  },
+  "present": {
+   "en": "it stinks",
+   "hu": "bűzlik"
+  },
+  "continuous": {
+   "en": "",
+   "hu": ""
+  },
+  "past": {
+   "en": "it stank",
+   "hu": "bűzlött"
+  },
+  "perfect": {
+   "en": "it has stunk",
+   "hu": "bűzlött"
+  },
+  "future": {
+   "en": "it will stink",
+   "hu": "bűzleni fog"
+  },
+  "participle": {
+   "en": "stunk",
+   "hu": "bűzlött"
+  }
+ },
+ {
+  "id": "b1:2791",
+  "infinitive": {
+   "en": "strike",
+   "hu": "sztrájkolni • ütni"
+  },
+  "present": {
+   "en": "I strike · he strikes",
+   "hu": "én sztrájkolok · ő sztrájkol"
+  },
+  "continuous": {
+   "en": "he is striking",
+   "hu": "ő éppen sztrájkol"
+  },
+  "past": {
+   "en": "he struck",
+   "hu": "ő sztrájkolt"
+  },
+  "perfect": {
+   "en": "he has struck",
+   "hu": "ő sztrájkolt"
+  },
+  "future": {
+   "en": "he will strike",
+   "hu": "ő sztrájkolni fog"
+  },
+  "participle": {
+   "en": "struck",
+   "hu": "sztrájkolt"
+  }
+ },
+ {
+  "id": "b1:919",
+  "infinitive": {
+   "en": "swear",
+   "hu": "káromkodni • megesküdni"
+  },
+  "present": {
+   "en": "I swear · he swears",
+   "hu": "én káromkodom · ő káromkodik"
+  },
+  "continuous": {
+   "en": "he is swearing",
+   "hu": "ő éppen káromkodik"
+  },
+  "past": {
+   "en": "he swore",
+   "hu": "ő káromkodott"
+  },
+  "perfect": {
+   "en": "he has sworn",
+   "hu": "ő káromkodott"
+  },
+  "future": {
+   "en": "he will swear",
+   "hu": "ő káromkodni fog"
+  },
+  "participle": {
+   "en": "sworn",
+   "hu": "káromkodott"
+  }
+ },
+ {
+  "id": "a2:466",
+  "infinitive": {
+   "en": "sweep",
+   "hu": "söpörni"
+  },
+  "present": {
+   "en": "I sweep · he sweeps",
+   "hu": "én söprök · ő söpör"
+  },
+  "continuous": {
+   "en": "he is sweeping",
+   "hu": "ő éppen söpör"
+  },
+  "past": {
+   "en": "he swept",
+   "hu": "ő söpört"
+  },
+  "perfect": {
+   "en": "he has swept",
+   "hu": "ő söpört"
+  },
+  "future": {
+   "en": "he will sweep",
+   "hu": "ő söpörni fog"
+  },
+  "participle": {
+   "en": "swept",
+   "hu": "söpört"
+  }
+ },
+ {
+  "id": "b1:2553",
+  "infinitive": {
+   "en": "swell",
+   "hu": "dagadni • duzzadni"
+  },
+  "present": {
+   "en": "it swells",
+   "hu": "dagad"
+  },
+  "continuous": {
+   "en": "it is swelling",
+   "hu": "éppen dagad"
+  },
+  "past": {
+   "en": "it swelled",
+   "hu": "dagadt"
+  },
+  "perfect": {
+   "en": "it has swollen / swelled",
+   "hu": "dagadt"
+  },
+  "future": {
+   "en": "it will swell",
+   "hu": "dagadni fog"
+  },
+  "participle": {
+   "en": "swollen / swelled",
+   "hu": "dagadt"
+  }
+ },
+ {
+  "id": "a1:531",
+  "infinitive": {
+   "en": "swim",
+   "hu": "úszni"
+  },
+  "present": {
+   "en": "I swim · he swims",
+   "hu": "én úszom · ő úszik"
+  },
+  "continuous": {
+   "en": "he is swimming",
+   "hu": "ő éppen úszik"
+  },
+  "past": {
+   "en": "he swam",
+   "hu": "ő úszott"
+  },
+  "perfect": {
+   "en": "he has swum",
+   "hu": "ő úszott"
+  },
+  "future": {
+   "en": "he will swim",
+   "hu": "ő úszni fog"
+  },
+  "participle": {
+   "en": "swum",
+   "hu": "úszott"
+  }
+ },
+ {
+  "id": "a2:1211",
+  "infinitive": {
+   "en": "swing",
+   "hu": "hintázni • lengeni"
+  },
+  "present": {
+   "en": "I swing · he swings",
+   "hu": "én hintázom · ő hintázik"
+  },
+  "continuous": {
+   "en": "he is swinging",
+   "hu": "ő éppen hintázik"
+  },
+  "past": {
+   "en": "he swung",
+   "hu": "ő hintázott"
+  },
+  "perfect": {
+   "en": "he has swung",
+   "hu": "ő hintázott"
+  },
+  "future": {
+   "en": "he will swing",
+   "hu": "ő hintázni fog"
+  },
+  "participle": {
+   "en": "swung",
+   "hu": "hintázott"
+  }
+ },
+ {
+  "id": "a1:435",
+  "infinitive": {
+   "en": "take",
+   "hu": "venni • elvenni"
+  },
+  "present": {
+   "en": "I take · he takes",
+   "hu": "én veszek · ő vesz"
+  },
+  "continuous": {
+   "en": "he is taking",
+   "hu": "ő éppen vesz"
+  },
+  "past": {
+   "en": "he took",
+   "hu": "ő vett"
+  },
+  "perfect": {
+   "en": "he has taken",
+   "hu": "ő vett"
+  },
+  "future": {
+   "en": "he will take",
+   "hu": "ő venni fog"
+  },
+  "participle": {
+   "en": "taken",
+   "hu": "vett"
+  }
+ },
+ {
+  "id": "a2:874",
+  "infinitive": {
+   "en": "teach",
+   "hu": "tanítani"
+  },
+  "present": {
+   "en": "I teach · he teaches",
+   "hu": "én tanítok · ő tanít"
+  },
+  "continuous": {
+   "en": "he is teaching",
+   "hu": "ő éppen tanít"
+  },
+  "past": {
+   "en": "he taught",
+   "hu": "ő tanított"
+  },
+  "perfect": {
+   "en": "he has taught",
+   "hu": "ő tanított"
+  },
+  "future": {
+   "en": "he will teach",
+   "hu": "ő tanítani fog"
+  },
+  "participle": {
+   "en": "taught",
+   "hu": "tanított"
+  }
+ },
+ {
+  "id": "b1:2275",
+  "infinitive": {
+   "en": "tear",
+   "hu": "tépni • eltépni"
+  },
+  "present": {
+   "en": "I tear · he tears",
+   "hu": "én tépek · ő tép"
+  },
+  "continuous": {
+   "en": "he is tearing",
+   "hu": "ő éppen tép"
+  },
+  "past": {
+   "en": "he tore",
+   "hu": "ő tépett"
+  },
+  "perfect": {
+   "en": "he has torn",
+   "hu": "ő tépett"
+  },
+  "future": {
+   "en": "he will tear",
+   "hu": "ő tépni fog"
+  },
+  "participle": {
+   "en": "torn",
+   "hu": "tépett"
+  }
+ },
+ {
+  "id": "a2:433",
+  "infinitive": {
+   "en": "tell",
+   "hu": "mesélni • elmondani"
+  },
+  "present": {
+   "en": "I tell · he tells",
+   "hu": "én mesélek · ő mesél"
+  },
+  "continuous": {
+   "en": "he is telling",
+   "hu": "ő éppen mesél"
+  },
+  "past": {
+   "en": "he told",
+   "hu": "ő mesélt"
+  },
+  "perfect": {
+   "en": "he has told",
+   "hu": "ő mesélt"
+  },
+  "future": {
+   "en": "he will tell",
+   "hu": "ő mesélni fog"
+  },
+  "participle": {
+   "en": "told",
+   "hu": "mesélt"
+  }
+ },
+ {
+  "id": "a1:133",
+  "infinitive": {
+   "en": "think",
+   "hu": "gondolkodni • gondolni"
+  },
+  "present": {
+   "en": "I think · he thinks",
+   "hu": "én gondolkodom · ő gondolkodik"
+  },
+  "continuous": {
+   "en": "he is thinking",
+   "hu": "ő éppen gondolkodik"
+  },
+  "past": {
+   "en": "he thought",
+   "hu": "ő gondolkodott"
+  },
+  "perfect": {
+   "en": "he has thought",
+   "hu": "ő gondolkodott"
+  },
+  "future": {
+   "en": "he will think",
+   "hu": "ő gondolkodni fog"
+  },
+  "participle": {
+   "en": "thought",
+   "hu": "gondolkodott"
+  }
+ },
+ {
+  "id": "a2:1578",
+  "infinitive": {
+   "en": "throw",
+   "hu": "dobni"
+  },
+  "present": {
+   "en": "I throw · he throws",
+   "hu": "én dobok · ő dob"
+  },
+  "continuous": {
+   "en": "he is throwing",
+   "hu": "ő éppen dob"
+  },
+  "past": {
+   "en": "he threw",
+   "hu": "ő dobott"
+  },
+  "perfect": {
+   "en": "he has thrown",
+   "hu": "ő dobott"
+  },
+  "future": {
+   "en": "he will throw",
+   "hu": "ő dobni fog"
+  },
+  "participle": {
+   "en": "thrown",
+   "hu": "dobott"
+  }
+ },
+ {
+  "id": "c1:520",
+  "infinitive": {
+   "en": "undertake",
+   "hu": "vállalni"
+  },
+  "present": {
+   "en": "I undertake · he undertakes",
+   "hu": "én vállalok · ő vállal"
+  },
+  "continuous": {
+   "en": "he is undertaking",
+   "hu": "ő éppen vállal"
+  },
+  "past": {
+   "en": "he undertook",
+   "hu": "ő vállalt"
+  },
+  "perfect": {
+   "en": "he has undertaken",
+   "hu": "ő vállalt"
+  },
+  "future": {
+   "en": "he will undertake",
+   "hu": "ő vállalni fog"
+  },
+  "participle": {
+   "en": "undertaken",
+   "hu": "vállalt"
+  }
+ },
+ {
+  "id": "a1:621",
+  "infinitive": {
+   "en": "understand",
+   "hu": "érteni • megérteni"
+  },
+  "present": {
+   "en": "I understand · he understands",
+   "hu": "én értek · ő ért"
+  },
+  "continuous": {
+   "en": "",
+   "hu": ""
+  },
+  "past": {
+   "en": "he understood",
+   "hu": "ő értett"
+  },
+  "perfect": {
+   "en": "he has understood",
+   "hu": "ő értett"
+  },
+  "future": {
+   "en": "he will understand",
+   "hu": "ő érteni fog"
+  },
+  "participle": {
+   "en": "understood",
+   "hu": "értett"
+  }
+ },
+ {
+  "id": "a2:1563",
+  "infinitive": {
+   "en": "wake",
+   "hu": "felébreszteni • felébredni"
+  },
+  "present": {
+   "en": "I wake · he wakes",
+   "hu": "én felébresztek · ő felébreszt"
+  },
+  "continuous": {
+   "en": "he is waking",
+   "hu": "ő éppen ébreszt fel"
+  },
+  "past": {
+   "en": "he woke",
+   "hu": "ő felébresztett"
+  },
+  "perfect": {
+   "en": "he has woken",
+   "hu": "ő felébresztett"
+  },
+  "future": {
+   "en": "he will wake",
+   "hu": "ő fel fog ébreszteni"
+  },
+  "participle": {
+   "en": "woken",
+   "hu": "felébresztett"
+  }
+ },
+ {
+  "id": "b1:3377",
+  "infinitive": {
+   "en": "wear",
+   "hu": "viselni"
+  },
+  "present": {
+   "en": "I wear · he wears",
+   "hu": "én viselek · ő visel"
+  },
+  "continuous": {
+   "en": "he is wearing",
+   "hu": "ő éppen visel"
+  },
+  "past": {
+   "en": "he wore",
+   "hu": "ő viselt"
+  },
+  "perfect": {
+   "en": "he has worn",
+   "hu": "ő viselt"
+  },
+  "future": {
+   "en": "he will wear",
+   "hu": "ő viselni fog"
+  },
+  "participle": {
+   "en": "worn",
+   "hu": "viselt"
+  }
+ },
+ {
+  "id": "b2:2035",
+  "infinitive": {
+   "en": "weave",
+   "hu": "szőni"
+  },
+  "present": {
+   "en": "I weave · he weaves",
+   "hu": "én szövök · ő sző"
+  },
+  "continuous": {
+   "en": "he is weaving",
+   "hu": "ő éppen sző"
+  },
+  "past": {
+   "en": "he wove",
+   "hu": "ő szőtt"
+  },
+  "perfect": {
+   "en": "he has woven",
+   "hu": "ő szőtt"
+  },
+  "future": {
+   "en": "he will weave",
+   "hu": "ő szőni fog"
+  },
+  "participle": {
+   "en": "woven",
+   "hu": "szőtt"
+  }
+ },
+ {
+  "id": "a2:591",
+  "infinitive": {
+   "en": "win",
+   "hu": "nyerni • győzni"
+  },
+  "present": {
+   "en": "I win · he wins",
+   "hu": "én nyerek · ő nyer"
+  },
+  "continuous": {
+   "en": "he is winning",
+   "hu": "ő éppen nyer"
+  },
+  "past": {
+   "en": "he won",
+   "hu": "ő nyert"
+  },
+  "perfect": {
+   "en": "he has won",
+   "hu": "ő nyert"
+  },
+  "future": {
+   "en": "he will win",
+   "hu": "ő nyerni fog"
+  },
+  "participle": {
+   "en": "won",
+   "hu": "nyert"
+  }
+ },
+ {
+  "id": "b1:2466",
+  "infinitive": {
+   "en": "wind",
+   "hu": "tekerni • csavarni"
+  },
+  "present": {
+   "en": "I wind · he winds",
+   "hu": "én tekerek · ő teker"
+  },
+  "continuous": {
+   "en": "he is winding",
+   "hu": "ő éppen teker"
+  },
+  "past": {
+   "en": "he wound",
+   "hu": "ő tekert"
+  },
+  "perfect": {
+   "en": "he has wound",
+   "hu": "ő tekert"
+  },
+  "future": {
+   "en": "he will wind",
+   "hu": "ő tekerni fog"
+  },
+  "participle": {
+   "en": "wound",
+   "hu": "tekert"
+  }
+ },
+ {
+  "id": "b1:3361",
+  "infinitive": {
+   "en": "withdraw",
+   "hu": "felvenni (pénzt)"
+  },
+  "present": {
+   "en": "I withdraw · he withdraws",
+   "hu": "én felveszek · ő felvesz"
+  },
+  "continuous": {
+   "en": "he is withdrawing",
+   "hu": "ő éppen vesz fel"
+  },
+  "past": {
+   "en": "he withdrew",
+   "hu": "ő felvett"
+  },
+  "perfect": {
+   "en": "he has withdrawn",
+   "hu": "ő felvett"
+  },
+  "future": {
+   "en": "he will withdraw",
+   "hu": "ő fel fog venni"
+  },
+  "participle": {
+   "en": "withdrawn",
+   "hu": "felvett"
+  }
+ },
+ {
+  "id": "c1:525",
+  "infinitive": {
+   "en": "withhold",
+   "hu": "visszatartani • elhallgatni"
+  },
+  "present": {
+   "en": "I withhold · he withholds",
+   "hu": "én visszatartok · ő visszatart"
+  },
+  "continuous": {
+   "en": "he is withholding",
+   "hu": "ő éppen tart vissza"
+  },
+  "past": {
+   "en": "he withheld",
+   "hu": "ő visszatartott"
+  },
+  "perfect": {
+   "en": "he has withheld",
+   "hu": "ő visszatartott"
+  },
+  "future": {
+   "en": "he will withhold",
+   "hu": "ő vissza fog tartani"
+  },
+  "participle": {
+   "en": "withheld",
+   "hu": "visszatartott"
+  }
+ },
+ {
+  "id": "b2:2711",
+  "infinitive": {
+   "en": "withstand",
+   "hu": "kibírni • ellenállni"
+  },
+  "present": {
+   "en": "I withstand · he withstands",
+   "hu": "én kibírok · ő kibír"
+  },
+  "continuous": {
+   "en": "he is withstanding",
+   "hu": "ő éppen bír ki"
+  },
+  "past": {
+   "en": "he withstood",
+   "hu": "ő kibírt"
+  },
+  "perfect": {
+   "en": "he has withstood",
+   "hu": "ő kibírt"
+  },
+  "future": {
+   "en": "he will withstand",
+   "hu": "ő ki fog bírni"
+  },
+  "participle": {
+   "en": "withstood",
+   "hu": "kibírt"
+  }
+ },
+ {
+  "id": "a1:524",
+  "infinitive": {
+   "en": "write",
+   "hu": "írni"
+  },
+  "present": {
+   "en": "I write · he writes",
+   "hu": "én írok · ő ír"
+  },
+  "continuous": {
+   "en": "he is writing",
+   "hu": "ő éppen ír"
+  },
+  "past": {
+   "en": "he wrote",
+   "hu": "ő írt"
+  },
+  "perfect": {
+   "en": "he has written",
+   "hu": "ő írt"
+  },
+  "future": {
+   "en": "he will write",
+   "hu": "ő írni fog"
+  },
+  "participle": {
+   "en": "written",
+   "hu": "írt"
+  }
+ },
+ {
+  "id": "a1:36",
+  "infinitive": {
+   "en": "answer",
+   "hu": "válaszolni • felelni"
+  },
+  "present": {
+   "en": "I answer · he answers",
+   "hu": "én válaszolok · ő válaszol"
+  },
+  "continuous": {
+   "en": "he is answering",
+   "hu": "ő éppen válaszol"
+  },
+  "past": {
+   "en": "he answered",
+   "hu": "ő válaszolt"
+  },
+  "perfect": {
+   "en": "he has answered",
+   "hu": "ő válaszolt"
+  },
+  "future": {
+   "en": "he will answer",
+   "hu": "ő válaszolni fog"
+  },
+  "participle": {
+   "en": "answered",
+   "hu": "válaszolt"
+  }
+ },
+ {
+  "id": "a1:28",
+  "infinitive": {
+   "en": "arrive",
+   "hu": "megérkezni"
+  },
+  "present": {
+   "en": "I arrive · he arrives",
+   "hu": "én megérkezem · ő megérkezik"
+  },
+  "continuous": {
+   "en": "he is arriving",
+   "hu": "ő éppen érkezik meg"
+  },
+  "past": {
+   "en": "he arrived",
+   "hu": "ő megérkezett"
+  },
+  "perfect": {
+   "en": "he has arrived",
+   "hu": "ő megérkezett"
+  },
+  "future": {
+   "en": "he will arrive",
+   "hu": "ő meg fog érkezni"
+  },
+  "participle": {
+   "en": "arrived",
+   "hu": "megérkezett"
+  }
+ },
+ {
+  "id": "a1:197",
+  "infinitive": {
+   "en": "ask",
+   "hu": "kérdezni • megkérdezni"
+  },
+  "present": {
+   "en": "I ask · he asks",
+   "hu": "én kérdezek · ő kérdez"
+  },
+  "continuous": {
+   "en": "he is asking",
+   "hu": "ő éppen kérdez"
+  },
+  "past": {
+   "en": "he asked",
+   "hu": "ő kérdezett"
+  },
+  "perfect": {
+   "en": "he has asked",
+   "hu": "ő kérdezett"
+  },
+  "future": {
+   "en": "he will ask",
+   "hu": "ő kérdezni fog"
+  },
+  "participle": {
+   "en": "asked",
+   "hu": "kérdezett"
+  }
+ },
+ {
+  "id": "a1:242",
+  "infinitive": {
+   "en": "believe",
+   "hu": "hinni"
+  },
+  "present": {
+   "en": "I believe · he believes",
+   "hu": "én hiszek · ő hisz"
+  },
+  "continuous": {
+   "en": "",
+   "hu": ""
+  },
+  "past": {
+   "en": "he believed",
+   "hu": "ő hitt"
+  },
+  "perfect": {
+   "en": "he has believed",
+   "hu": "ő hitt"
+  },
+  "future": {
+   "en": "he will believe",
+   "hu": "ő hinni fog"
+  },
+  "participle": {
+   "en": "believed",
+   "hu": "hitt"
+  }
+ },
+ {
+  "id": "a1:47",
+  "infinitive": {
+   "en": "breathe",
+   "hu": "lélegezni"
+  },
+  "present": {
+   "en": "I breathe · he breathes",
+   "hu": "én lélegzem · ő lélegzik"
+  },
+  "continuous": {
+   "en": "he is breathing",
+   "hu": "ő éppen lélegzik"
+  },
+  "past": {
+   "en": "he breathed",
+   "hu": "ő lélegzett"
+  },
+  "perfect": {
+   "en": "he has breathed",
+   "hu": "ő lélegzett"
+  },
+  "future": {
+   "en": "he will breathe",
+   "hu": "ő lélegezni fog"
+  },
+  "participle": {
+   "en": "breathed",
+   "hu": "lélegzett"
+  }
+ },
+ {
+  "id": "a1:16",
+  "infinitive": {
+   "en": "call",
+   "hu": "hívni • felhívni"
+  },
+  "present": {
+   "en": "I call · he calls",
+   "hu": "én hívok · ő hív"
+  },
+  "continuous": {
+   "en": "he is calling",
+   "hu": "ő éppen hív"
+  },
+  "past": {
+   "en": "he called",
+   "hu": "ő hívott"
+  },
+  "perfect": {
+   "en": "he has called",
+   "hu": "ő hívott"
+  },
+  "future": {
+   "en": "he will call",
+   "hu": "ő hívni fog"
+  },
+  "participle": {
+   "en": "called",
+   "hu": "hívott"
+  }
+ },
+ {
+  "id": "a2:11",
+  "infinitive": {
+   "en": "cancel",
+   "hu": "lemondani • törölni"
+  },
+  "present": {
+   "en": "I cancel · he cancels",
+   "hu": "én lemondok · ő lemond"
+  },
+  "continuous": {
+   "en": "he is cancelling",
+   "hu": "ő éppen mond le"
+  },
+  "past": {
+   "en": "he cancelled",
+   "hu": "ő lemondott"
+  },
+  "perfect": {
+   "en": "he has cancelled",
+   "hu": "ő lemondott"
+  },
+  "future": {
+   "en": "he will cancel",
+   "hu": "ő le fog mondani"
+  },
+  "participle": {
+   "en": "cancelled",
+   "hu": "lemondott"
+  }
+ },
+ {
+  "id": "a2:1456",
+  "infinitive": {
+   "en": "carry",
+   "hu": "vinni • hordani"
+  },
+  "present": {
+   "en": "I carry · he carries",
+   "hu": "én viszek · ő visz"
+  },
+  "continuous": {
+   "en": "he is carrying",
+   "hu": "ő éppen visz"
+  },
+  "past": {
+   "en": "he carried",
+   "hu": "ő vitt"
+  },
+  "perfect": {
+   "en": "he has carried",
+   "hu": "ő vitt"
+  },
+  "future": {
+   "en": "he will carry",
+   "hu": "ő vinni fog"
+  },
+  "participle": {
+   "en": "carried",
+   "hu": "vitt"
+  }
+ },
+ {
+  "id": "a1:487",
+  "infinitive": {
+   "en": "clean",
+   "hu": "takarítani • tisztítani"
+  },
+  "present": {
+   "en": "I clean · he cleans",
+   "hu": "én takarítok · ő takarít"
+  },
+  "continuous": {
+   "en": "he is cleaning",
+   "hu": "ő éppen takarít"
+  },
+  "past": {
+   "en": "he cleaned",
+   "hu": "ő takarított"
+  },
+  "perfect": {
+   "en": "he has cleaned",
+   "hu": "ő takarított"
+  },
+  "future": {
+   "en": "he will clean",
+   "hu": "ő takarítani fog"
+  },
+  "participle": {
+   "en": "cleaned",
+   "hu": "takarított"
+  }
+ },
+ {
+  "id": "a2:1228",
+  "infinitive": {
+   "en": "close",
+   "hu": "bezárni • becsukni"
+  },
+  "present": {
+   "en": "I close · he closes",
+   "hu": "én bezárok · ő bezár"
+  },
+  "continuous": {
+   "en": "he is closing",
+   "hu": "ő éppen zár be"
+  },
+  "past": {
+   "en": "he closed",
+   "hu": "ő bezárt"
+  },
+  "perfect": {
+   "en": "he has closed",
+   "hu": "ő bezárt"
+  },
+  "future": {
+   "en": "he will close",
+   "hu": "ő be fog zárni"
+  },
+  "participle": {
+   "en": "closed",
+   "hu": "bezárt"
+  }
+ },
+ {
+  "id": "a1:317",
+  "infinitive": {
+   "en": "cook",
+   "hu": "főzni"
+  },
+  "present": {
+   "en": "I cook · he cooks",
+   "hu": "én főzök · ő főz"
+  },
+  "continuous": {
+   "en": "he is cooking",
+   "hu": "ő éppen főz"
+  },
+  "past": {
+   "en": "he cooked",
+   "hu": "ő főzött"
+  },
+  "perfect": {
+   "en": "he has cooked",
+   "hu": "ő főzött"
+  },
+  "future": {
+   "en": "he will cook",
+   "hu": "ő főzni fog"
+  },
+  "participle": {
+   "en": "cooked",
+   "hu": "főzött"
+  }
+ },
+ {
+  "id": "a1:650",
+  "infinitive": {
+   "en": "cry",
+   "hu": "sírni"
+  },
+  "present": {
+   "en": "I cry · he cries",
+   "hu": "én sírok · ő sír"
+  },
+  "continuous": {
+   "en": "he is crying",
+   "hu": "ő éppen sír"
+  },
+  "past": {
+   "en": "he cried",
+   "hu": "ő sírt"
+  },
+  "perfect": {
+   "en": "he has cried",
+   "hu": "ő sírt"
+  },
+  "future": {
+   "en": "he will cry",
+   "hu": "ő sírni fog"
+  },
+  "participle": {
+   "en": "cried",
+   "hu": "sírt"
+  }
+ },
+ {
+  "id": "a1:588",
+  "infinitive": {
+   "en": "dance",
+   "hu": "táncolni"
+  },
+  "present": {
+   "en": "I dance · he dances",
+   "hu": "én táncolok · ő táncol"
+  },
+  "continuous": {
+   "en": "he is dancing",
+   "hu": "ő éppen táncol"
+  },
+  "past": {
+   "en": "he danced",
+   "hu": "ő táncolt"
+  },
+  "perfect": {
+   "en": "he has danced",
+   "hu": "ő táncolt"
+  },
+  "future": {
+   "en": "he will dance",
+   "hu": "ő táncolni fog"
+  },
+  "participle": {
+   "en": "danced",
+   "hu": "táncolt"
+  }
+ },
+ {
+  "id": "a2:1380",
+  "infinitive": {
+   "en": "die",
+   "hu": "meghalni"
+  },
+  "present": {
+   "en": "I die · he dies",
+   "hu": "én meghalok · ő meghal"
+  },
+  "continuous": {
+   "en": "he is dying",
+   "hu": "ő éppen hal meg"
+  },
+  "past": {
+   "en": "he died",
+   "hu": "ő meghalt"
+  },
+  "perfect": {
+   "en": "he has died",
+   "hu": "ő meghalt"
+  },
+  "future": {
+   "en": "he will die",
+   "hu": "ő meg fog halni"
+  },
+  "participle": {
+   "en": "died",
+   "hu": "meghalt"
+  }
+ },
+ {
+  "id": "a1:257",
+  "infinitive": {
+   "en": "greet",
+   "hu": "üdvözölni • köszönni"
+  },
+  "present": {
+   "en": "I greet · he greets",
+   "hu": "én üdvözlök · ő üdvözöl"
+  },
+  "continuous": {
+   "en": "he is greeting",
+   "hu": "ő éppen üdvözöl"
+  },
+  "past": {
+   "en": "he greeted",
+   "hu": "ő üdvözölt"
+  },
+  "perfect": {
+   "en": "he has greeted",
+   "hu": "ő üdvözölt"
+  },
+  "future": {
+   "en": "he will greet",
+   "hu": "ő üdvözölni fog"
+  },
+  "participle": {
+   "en": "greeted",
+   "hu": "üdvözölt"
+  }
+ },
+ {
+  "id": "a1:277",
+  "infinitive": {
+   "en": "help",
+   "hu": "segíteni"
+  },
+  "present": {
+   "en": "I help · he helps",
+   "hu": "én segítek · ő segít"
+  },
+  "continuous": {
+   "en": "he is helping",
+   "hu": "ő éppen segít"
+  },
+  "past": {
+   "en": "he helped",
+   "hu": "ő segített"
+  },
+  "perfect": {
+   "en": "he has helped",
+   "hu": "ő segített"
+  },
+  "future": {
+   "en": "he will help",
+   "hu": "ő segíteni fog"
+  },
+  "participle": {
+   "en": "helped",
+   "hu": "segített"
+  }
+ },
+ {
+  "id": "a1:321",
+  "infinitive": {
+   "en": "kiss",
+   "hu": "csókolni • megcsókolni"
+  },
+  "present": {
+   "en": "I kiss · he kisses",
+   "hu": "én csókolok · ő csókol"
+  },
+  "continuous": {
+   "en": "he is kissing",
+   "hu": "ő éppen csókol"
+  },
+  "past": {
+   "en": "he kissed",
+   "hu": "ő csókolt"
+  },
+  "perfect": {
+   "en": "he has kissed",
+   "hu": "ő csókolt"
+  },
+  "future": {
+   "en": "he will kiss",
+   "hu": "ő csókolni fog"
+  },
+  "participle": {
+   "en": "kissed",
+   "hu": "csókolt"
+  }
+ },
+ {
+  "id": "a1:323",
+  "infinitive": {
+   "en": "laugh",
+   "hu": "nevetni"
+  },
+  "present": {
+   "en": "I laugh · he laughs",
+   "hu": "én nevetek · ő nevet"
+  },
+  "continuous": {
+   "en": "he is laughing",
+   "hu": "ő éppen nevet"
+  },
+  "past": {
+   "en": "he laughed",
+   "hu": "ő nevetett"
+  },
+  "perfect": {
+   "en": "he has laughed",
+   "hu": "ő nevetett"
+  },
+  "future": {
+   "en": "he will laugh",
+   "hu": "ő nevetni fog"
+  },
+  "participle": {
+   "en": "laughed",
+   "hu": "nevetett"
+  }
+ },
+ {
+  "id": "a1:225",
+  "infinitive": {
+   "en": "like",
+   "hu": "tetszeni • szeretni"
+  },
+  "present": {
+   "en": "I like · he likes",
+   "hu": "nekem tetszik · neki tetszik"
+  },
+  "continuous": {
+   "en": "",
+   "hu": ""
+  },
+  "past": {
+   "en": "he liked",
+   "hu": "neki tetszett"
+  },
+  "perfect": {
+   "en": "he has liked",
+   "hu": "neki tetszett"
+  },
+  "future": {
+   "en": "he will like",
+   "hu": "neki tetszeni fog"
+  },
+  "participle": {
+   "en": "liked",
+   "hu": "tetszett"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "listen",
+   "hu": "hallgatni"
+  },
+  "present": {
+   "en": "I listen · he listens",
+   "hu": "én hallgatok · ő hallgat"
+  },
+  "continuous": {
+   "en": "he is listening",
+   "hu": "ő éppen hallgat"
+  },
+  "past": {
+   "en": "he listened",
+   "hu": "ő hallgatott"
+  },
+  "perfect": {
+   "en": "he has listened",
+   "hu": "ő hallgatott"
+  },
+  "future": {
+   "en": "he will listen",
+   "hu": "ő hallgatni fog"
+  },
+  "participle": {
+   "en": "listened",
+   "hu": "hallgatott"
+  }
+ },
+ {
+  "id": "a1:360",
+  "infinitive": {
+   "en": "live",
+   "hu": "élni • lakni"
+  },
+  "present": {
+   "en": "I live · he lives",
+   "hu": "én élek · ő él"
+  },
+  "continuous": {
+   "en": "he is living",
+   "hu": "ő éppen él"
+  },
+  "past": {
+   "en": "he lived",
+   "hu": "ő élt"
+  },
+  "perfect": {
+   "en": "he has lived",
+   "hu": "ő élt"
+  },
+  "future": {
+   "en": "he will live",
+   "hu": "ő élni fog"
+  },
+  "participle": {
+   "en": "lived",
+   "hu": "élt"
+  }
+ },
+ {
+  "id": "a1:510",
+  "infinitive": {
+   "en": "look",
+   "hu": "nézni"
+  },
+  "present": {
+   "en": "I look · he looks",
+   "hu": "én nézek · ő néz"
+  },
+  "continuous": {
+   "en": "he is looking",
+   "hu": "ő éppen néz"
+  },
+  "past": {
+   "en": "he looked",
+   "hu": "ő nézett"
+  },
+  "perfect": {
+   "en": "he has looked",
+   "hu": "ő nézett"
+  },
+  "future": {
+   "en": "he will look",
+   "hu": "ő nézni fog"
+  },
+  "participle": {
+   "en": "looked",
+   "hu": "nézett"
+  }
+ },
+ {
+  "id": "a1:375",
+  "infinitive": {
+   "en": "love",
+   "hu": "szeretni"
+  },
+  "present": {
+   "en": "I love · he loves",
+   "hu": "én szeretek · ő szeret"
+  },
+  "continuous": {
+   "en": "",
+   "hu": ""
+  },
+  "past": {
+   "en": "he loved",
+   "hu": "ő szeretett"
+  },
+  "perfect": {
+   "en": "he has loved",
+   "hu": "ő szeretett"
+  },
+  "future": {
+   "en": "he will love",
+   "hu": "ő szeretni fog"
+  },
+  "participle": {
+   "en": "loved",
+   "hu": "szeretett"
+  }
+ },
+ {
+  "id": "a1:106",
+  "infinitive": {
+   "en": "need",
+   "hu": "kelleni • szüksége van"
+  },
+  "present": {
+   "en": "I need · he needs",
+   "hu": "nekem kell · neki kell"
+  },
+  "continuous": {
+   "en": "",
+   "hu": ""
+  },
+  "past": {
+   "en": "he needed",
+   "hu": "neki kellett"
+  },
+  "perfect": {
+   "en": "he has needed",
+   "hu": "neki kellett"
+  },
+  "future": {
+   "en": "he will need",
+   "hu": "neki kelleni fog"
+  },
+  "participle": {
+   "en": "needed",
+   "hu": "kellett"
+  }
+ },
+ {
+  "id": "a1:460",
+  "infinitive": {
+   "en": "open",
+   "hu": "kinyitni"
+  },
+  "present": {
+   "en": "I open · he opens",
+   "hu": "én kinyitok · ő kinyit"
+  },
+  "continuous": {
+   "en": "he is opening",
+   "hu": "ő éppen nyit ki"
+  },
+  "past": {
+   "en": "he opened",
+   "hu": "ő kinyitott"
+  },
+  "perfect": {
+   "en": "he has opened",
+   "hu": "ő kinyitott"
+  },
+  "future": {
+   "en": "he will open",
+   "hu": "ő ki fog nyitni"
+  },
+  "participle": {
+   "en": "opened",
+   "hu": "kinyitott"
+  }
+ },
+ {
+  "id": "a1:391",
+  "infinitive": {
+   "en": "paint",
+   "hu": "festeni"
+  },
+  "present": {
+   "en": "I paint · he paints",
+   "hu": "én festek · ő fest"
+  },
+  "continuous": {
+   "en": "he is painting",
+   "hu": "ő éppen fest"
+  },
+  "past": {
+   "en": "he painted",
+   "hu": "ő festett"
+  },
+  "perfect": {
+   "en": "he has painted",
+   "hu": "ő festett"
+  },
+  "future": {
+   "en": "he will paint",
+   "hu": "ő festeni fog"
+  },
+  "participle": {
+   "en": "painted",
+   "hu": "festett"
+  }
+ },
+ {
+  "id": "a2:1700",
+  "infinitive": {
+   "en": "plan",
+   "hu": "tervezni"
+  },
+  "present": {
+   "en": "I plan · he plans",
+   "hu": "én tervezek · ő tervez"
+  },
+  "continuous": {
+   "en": "he is planning",
+   "hu": "ő éppen tervez"
+  },
+  "past": {
+   "en": "he planned",
+   "hu": "ő tervezett"
+  },
+  "perfect": {
+   "en": "he has planned",
+   "hu": "ő tervezett"
+  },
+  "future": {
+   "en": "he will plan",
+   "hu": "ő tervezni fog"
+  },
+  "participle": {
+   "en": "planned",
+   "hu": "tervezett"
+  }
+ },
+ {
+  "id": "a1:572",
+  "infinitive": {
+   "en": "play",
+   "hu": "játszani"
+  },
+  "present": {
+   "en": "I play · he plays",
+   "hu": "én játszom · ő játszik"
+  },
+  "continuous": {
+   "en": "he is playing",
+   "hu": "ő éppen játszik"
+  },
+  "past": {
+   "en": "he played",
+   "hu": "ő játszott"
+  },
+  "perfect": {
+   "en": "he has played",
+   "hu": "ő játszott"
+  },
+  "future": {
+   "en": "he will play",
+   "hu": "ő játszani fog"
+  },
+  "participle": {
+   "en": "played",
+   "hu": "játszott"
+  }
+ },
+ {
+  "id": "a2:1481",
+  "infinitive": {
+   "en": "practise",
+   "hu": "gyakorolni"
+  },
+  "present": {
+   "en": "I practise · he practises",
+   "hu": "én gyakorlok · ő gyakorol"
+  },
+  "continuous": {
+   "en": "he is practising",
+   "hu": "ő éppen gyakorol"
+  },
+  "past": {
+   "en": "he practised",
+   "hu": "ő gyakorolt"
+  },
+  "perfect": {
+   "en": "he has practised",
+   "hu": "ő gyakorolt"
+  },
+  "future": {
+   "en": "he will practise",
+   "hu": "ő gyakorolni fog"
+  },
+  "participle": {
+   "en": "practised",
+   "hu": "gyakorolt"
+  }
+ },
+ {
+  "id": "a1:495",
+  "infinitive": {
+   "en": "rain",
+   "hu": "esni (az eső)"
+  },
+  "present": {
+   "en": "it rains",
+   "hu": "esik az eső"
+  },
+  "continuous": {
+   "en": "it is raining",
+   "hu": "éppen esik az eső"
+  },
+  "past": {
+   "en": "it rained",
+   "hu": "esett az eső"
+  },
+  "perfect": {
+   "en": "it has rained",
+   "hu": "esett az eső"
+  },
+  "future": {
+   "en": "it will rain",
+   "hu": "esni fog az eső"
+  },
+  "participle": {
+   "en": "rained",
+   "hu": "esett"
+  }
+ },
+ {
+  "id": "a1:322",
+  "infinitive": {
+   "en": "smile",
+   "hu": "mosolyogni"
+  },
+  "present": {
+   "en": "I smile · he smiles",
+   "hu": "én mosolygok · ő mosolyog"
+  },
+  "continuous": {
+   "en": "he is smiling",
+   "hu": "ő éppen mosolyog"
+  },
+  "past": {
+   "en": "he smiled",
+   "hu": "ő mosolygott"
+  },
+  "perfect": {
+   "en": "he has smiled",
+   "hu": "ő mosolygott"
+  },
+  "future": {
+   "en": "he will smile",
+   "hu": "ő mosolyogni fog"
+  },
+  "participle": {
+   "en": "smiled",
+   "hu": "mosolygott"
+  }
+ },
+ {
+  "id": "a1:490",
+  "infinitive": {
+   "en": "smoke",
+   "hu": "dohányozni"
+  },
+  "present": {
+   "en": "I smoke · he smokes",
+   "hu": "én dohányzom · ő dohányzik"
+  },
+  "continuous": {
+   "en": "he is smoking",
+   "hu": "ő éppen dohányzik"
+  },
+  "past": {
+   "en": "he smoked",
+   "hu": "ő dohányzott"
+  },
+  "perfect": {
+   "en": "he has smoked",
+   "hu": "ő dohányzott"
+  },
+  "future": {
+   "en": "he will smoke",
+   "hu": "ő dohányozni fog"
+  },
+  "participle": {
+   "en": "smoked",
+   "hu": "dohányzott"
+  }
+ },
+ {
+  "id": "a1:518",
+  "infinitive": {
+   "en": "snow",
+   "hu": "havazni"
+  },
+  "present": {
+   "en": "it snows",
+   "hu": "havazik"
+  },
+  "continuous": {
+   "en": "it is snowing",
+   "hu": "éppen havazik"
+  },
+  "past": {
+   "en": "it snowed",
+   "hu": "havazott"
+  },
+  "perfect": {
+   "en": "it has snowed",
+   "hu": "havazott"
+  },
+  "future": {
+   "en": "it will snow",
+   "hu": "havazni fog"
+  },
+  "participle": {
+   "en": "snowed",
+   "hu": "havazott"
+  }
+ },
+ {
+  "id": "a1:14",
+  "infinitive": {
+   "en": "start",
+   "hu": "kezdeni • elkezdeni"
+  },
+  "present": {
+   "en": "I start · he starts",
+   "hu": "én kezdek · ő kezd"
+  },
+  "continuous": {
+   "en": "he is starting",
+   "hu": "ő éppen kezd"
+  },
+  "past": {
+   "en": "he started",
+   "hu": "ő kezdett"
+  },
+  "perfect": {
+   "en": "he has started",
+   "hu": "ő kezdett"
+  },
+  "future": {
+   "en": "he will start",
+   "hu": "ő kezdeni fog"
+  },
+  "participle": {
+   "en": "started",
+   "hu": "kezdett"
+  }
+ },
+ {
+  "id": "a1:101",
+  "infinitive": {
+   "en": "stay",
+   "hu": "maradni"
+  },
+  "present": {
+   "en": "I stay · he stays",
+   "hu": "én maradok · ő marad"
+  },
+  "continuous": {
+   "en": "he is staying",
+   "hu": "ő éppen marad"
+  },
+  "past": {
+   "en": "he stayed",
+   "hu": "ő maradt"
+  },
+  "perfect": {
+   "en": "he has stayed",
+   "hu": "ő maradt"
+  },
+  "future": {
+   "en": "he will stay",
+   "hu": "ő maradni fog"
+  },
+  "participle": {
+   "en": "stayed",
+   "hu": "maradt"
+  }
+ },
+ {
+  "id": "a1:31",
+  "infinitive": {
+   "en": "stop",
+   "hu": "megállni • megállítani"
+  },
+  "present": {
+   "en": "I stop · he stops",
+   "hu": "én megállok · ő megáll"
+  },
+  "continuous": {
+   "en": "he is stopping",
+   "hu": "ő éppen áll meg"
+  },
+  "past": {
+   "en": "he stopped",
+   "hu": "ő megállt"
+  },
+  "perfect": {
+   "en": "he has stopped",
+   "hu": "ő megállt"
+  },
+  "future": {
+   "en": "he will stop",
+   "hu": "ő meg fog állni"
+  },
+  "participle": {
+   "en": "stopped",
+   "hu": "megállt"
+  }
+ },
+ {
+  "id": "a2:1405",
+  "infinitive": {
+   "en": "study",
+   "hu": "tanulni • tanulmányozni"
+  },
+  "present": {
+   "en": "I study · he studies",
+   "hu": "én tanulok · ő tanul"
+  },
+  "continuous": {
+   "en": "he is studying",
+   "hu": "ő éppen tanul"
+  },
+  "past": {
+   "en": "he studied",
+   "hu": "ő tanult"
+  },
+  "perfect": {
+   "en": "he has studied",
+   "hu": "ő tanult"
+  },
+  "future": {
+   "en": "he will study",
+   "hu": "ő tanulni fog"
+  },
+  "participle": {
+   "en": "studied",
+   "hu": "tanult"
+  }
+ },
+ {
+  "id": "a1:492",
+  "infinitive": {
+   "en": "talk",
+   "hu": "beszélni • beszélgetni"
+  },
+  "present": {
+   "en": "I talk · he talks",
+   "hu": "én beszélek · ő beszél"
+  },
+  "continuous": {
+   "en": "he is talking",
+   "hu": "ő éppen beszél"
+  },
+  "past": {
+   "en": "he talked",
+   "hu": "ő beszélt"
+  },
+  "perfect": {
+   "en": "he has talked",
+   "hu": "ő beszélt"
+  },
+  "future": {
+   "en": "he will talk",
+   "hu": "ő beszélni fog"
+  },
+  "participle": {
+   "en": "talked",
+   "hu": "beszélt"
+  }
+ },
+ {
+  "id": "a1:515",
+  "infinitive": {
+   "en": "taste",
+   "hu": "kóstolni • ízleni"
+  },
+  "present": {
+   "en": "I taste · he tastes",
+   "hu": "én kóstolok · ő kóstol"
+  },
+  "continuous": {
+   "en": "he is tasting",
+   "hu": "ő éppen kóstol"
+  },
+  "past": {
+   "en": "he tasted",
+   "hu": "ő kóstolt"
+  },
+  "perfect": {
+   "en": "he has tasted",
+   "hu": "ő kóstolt"
+  },
+  "future": {
+   "en": "he will taste",
+   "hu": "ő kóstolni fog"
+  },
+  "participle": {
+   "en": "tasted",
+   "hu": "kóstolt"
+  }
+ },
+ {
+  "id": "a1:127",
+  "infinitive": {
+   "en": "thank",
+   "hu": "megköszönni"
+  },
+  "present": {
+   "en": "I thank · he thanks",
+   "hu": "én megköszönök · ő megköszön"
+  },
+  "continuous": {
+   "en": "he is thanking",
+   "hu": "ő éppen köszön meg"
+  },
+  "past": {
+   "en": "he thanked",
+   "hu": "ő megköszönt"
+  },
+  "perfect": {
+   "en": "he has thanked",
+   "hu": "ő megköszönt"
+  },
+  "future": {
+   "en": "he will thank",
+   "hu": "ő meg fog köszönni"
+  },
+  "participle": {
+   "en": "thanked",
+   "hu": "megköszönt"
+  }
+ },
+ {
+  "id": "a2:1148",
+  "infinitive": {
+   "en": "travel",
+   "hu": "utazni"
+  },
+  "present": {
+   "en": "I travel · he travels",
+   "hu": "én utazom · ő utazik"
+  },
+  "continuous": {
+   "en": "he is travelling",
+   "hu": "ő éppen utazik"
+  },
+  "past": {
+   "en": "he travelled",
+   "hu": "ő utazott"
+  },
+  "perfect": {
+   "en": "he has travelled",
+   "hu": "ő utazott"
+  },
+  "future": {
+   "en": "he will travel",
+   "hu": "ő utazni fog"
+  },
+  "participle": {
+   "en": "travelled",
+   "hu": "utazott"
+  }
+ },
+ {
+  "id": "a1:622",
+  "infinitive": {
+   "en": "try",
+   "hu": "próbálni • megpróbálni"
+  },
+  "present": {
+   "en": "I try · he tries",
+   "hu": "én próbálok · ő próbál"
+  },
+  "continuous": {
+   "en": "he is trying",
+   "hu": "ő éppen próbál"
+  },
+  "past": {
+   "en": "he tried",
+   "hu": "ő próbált"
+  },
+  "perfect": {
+   "en": "he has tried",
+   "hu": "ő próbált"
+  },
+  "future": {
+   "en": "he will try",
+   "hu": "ő próbálni fog"
+  },
+  "participle": {
+   "en": "tried",
+   "hu": "próbált"
+  }
+ },
+ {
+  "id": "a1:83",
+  "infinitive": {
+   "en": "use",
+   "hu": "használni"
+  },
+  "present": {
+   "en": "I use · he uses",
+   "hu": "én használok · ő használ"
+  },
+  "continuous": {
+   "en": "he is using",
+   "hu": "ő éppen használ"
+  },
+  "past": {
+   "en": "he used",
+   "hu": "ő használt"
+  },
+  "perfect": {
+   "en": "he has used",
+   "hu": "ő használt"
+  },
+  "future": {
+   "en": "he will use",
+   "hu": "ő használni fog"
+  },
+  "participle": {
+   "en": "used",
+   "hu": "használt"
+  }
+ },
+ {
+  "id": "a1:89",
+  "infinitive": {
+   "en": "visit",
+   "hu": "meglátogatni"
+  },
+  "present": {
+   "en": "I visit · he visits",
+   "hu": "én meglátogatok · ő meglátogat"
+  },
+  "continuous": {
+   "en": "he is visiting",
+   "hu": "ő éppen látogat meg"
+  },
+  "past": {
+   "en": "he visited",
+   "hu": "ő meglátogatott"
+  },
+  "perfect": {
+   "en": "he has visited",
+   "hu": "ő meglátogatott"
+  },
+  "future": {
+   "en": "he will visit",
+   "hu": "ő meg fog látogatni"
+  },
+  "participle": {
+   "en": "visited",
+   "hu": "meglátogatott"
+  }
+ },
+ {
+  "id": "a1:642",
+  "infinitive": {
+   "en": "wait",
+   "hu": "várni"
+  },
+  "present": {
+   "en": "I wait · he waits",
+   "hu": "én várok · ő vár"
+  },
+  "continuous": {
+   "en": "he is waiting",
+   "hu": "ő éppen vár"
+  },
+  "past": {
+   "en": "he waited",
+   "hu": "ő várt"
+  },
+  "perfect": {
+   "en": "he has waited",
+   "hu": "ő várt"
+  },
+  "future": {
+   "en": "he will wait",
+   "hu": "ő várni fog"
+  },
+  "participle": {
+   "en": "waited",
+   "hu": "várt"
+  }
+ },
+ {
+  "id": "a1:413",
+  "infinitive": {
+   "en": "want",
+   "hu": "akarni"
+  },
+  "present": {
+   "en": "I want · he wants",
+   "hu": "én akarok · ő akar"
+  },
+  "continuous": {
+   "en": "",
+   "hu": ""
+  },
+  "past": {
+   "en": "he wanted",
+   "hu": "ő akart"
+  },
+  "perfect": {
+   "en": "he has wanted",
+   "hu": "ő akart"
+  },
+  "future": {
+   "en": "he will want",
+   "hu": "ő akarni fog"
+  },
+  "participle": {
+   "en": "wanted",
+   "hu": "akart"
+  }
+ },
+ {
+  "id": "a1:645",
+  "infinitive": {
+   "en": "wash",
+   "hu": "mosni • mosakodni"
+  },
+  "present": {
+   "en": "I wash · he washes",
+   "hu": "én mosok · ő mos"
+  },
+  "continuous": {
+   "en": "he is washing",
+   "hu": "ő éppen mos"
+  },
+  "past": {
+   "en": "he washed",
+   "hu": "ő mosott"
+  },
+  "perfect": {
+   "en": "he has washed",
+   "hu": "ő mosott"
+  },
+  "future": {
+   "en": "he will wash",
+   "hu": "ő mosni fog"
+  },
+  "participle": {
+   "en": "washed",
+   "hu": "mosott"
+  }
+ },
+ {
+  "id": "a1:43",
+  "infinitive": {
+   "en": "work",
+   "hu": "dolgozni"
+  },
+  "present": {
+   "en": "I work · he works",
+   "hu": "én dolgozom · ő dolgozik"
+  },
+  "continuous": {
+   "en": "he is working",
+   "hu": "ő éppen dolgozik"
+  },
+  "past": {
+   "en": "he worked",
+   "hu": "ő dolgozott"
+  },
+  "perfect": {
+   "en": "he has worked",
+   "hu": "ő dolgozott"
+  },
+  "future": {
+   "en": "he will work",
+   "hu": "ő dolgozni fog"
+  },
+  "participle": {
+   "en": "worked",
+   "hu": "dolgozott"
+  }
+ }
+]

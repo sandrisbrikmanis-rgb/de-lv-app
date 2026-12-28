@@ -1147,7 +1147,7 @@ a2:417	A2	Erdgeschoss	a ground floor	партер • приземен етаж	
 a2:418	A2	erfahren	find out	научавам • науча • разбирам • разбера	LAB
 a2:419	A2	Erfolg	success	успех	DE
 a2:420	A2	erinnern	remind	напомням • напомня	DE
-a2:421	A2	Erinnerung	a memory	спомен • памет	DE
+a2:421	A2	Erinnerung	a memory	спомен	LAB
 a2:422	A2	Erkältung	a cold	настинка • простуда	DE
 a2:423	A2	erkennen	recognise • realise	разпознавам • разпозная • разбирам • разбера	DE
 a2:424	A2	erklären	explain	обяснявам • обясня	DE
@@ -1279,7 +1279,7 @@ a2:554	A2	Garderobe	a cloakroom • a dressing room	гардероб • съб�
 a2:556	A2	Gärtner	a gardener	градинар	DE
 a2:557	A2	Gas	gas	газ	DE
 a2:558	A2	Gasse	an alley	уличка	DE
-a2:559	A2	Gebäck	biscuits • pastries	сладки • сладкиши	DE
+a2:559	A2	Gebäck	biscuits • pastries	бисквити • сладкиши	LAB
 a2:560	A2	Gebäude	a building	сграда	DE
 a2:561	A2	Geburtstag	a birthday	рожден ден	DE
 a2:562	A2	Gedanke	a thought	мисъл • идея	DE
@@ -1290,7 +1290,7 @@ a2:566	A2	Gefängnis	a prison	затвор	DE
 a2:567	A2	Gefühl	a feeling	усещане • чувство	DE
 a2:568	A2	Gegend	an area • a neighbourhood	местност • околност • район	DE
 a2:569	A2	Gegenstand	an object • a subject	предмет • вещ • тема	DE
-a2:570	A2	gegenüber	opposite	срещу • отсреща	LAB
+a2:570	A2	gegenüber	opposite	срещу	LAB
 a2:571	A2	Geheimnis	a secret	тайна	DE
 a2:572	A2	gehören	belong	принадлежа	DE
 a2:573	A2	Geige	a violin	цигулка	DE
@@ -2185,7 +2185,7 @@ a2:1531	A2	Volleyball	volleyball	волейбол	DE
 a2:1532	A2	Vollkornbrot	wholemeal bread	пълнозърнест хляб	DE
 a2:1533	A2	vorbei	past	покрай	DE
 a2:1534	A2	vorbereiten	prepare	подготвям • подготвя	DE
-a2:1535	A2	vorgestern	the day before yesterday	онзи ден	DE
+a2:1535	A2	vorgestern	the day before yesterday	завчера • онзи ден	LAB
 a2:1536	A2	Vorhang	a curtain	перде • завеса	DE
 a2:1537	A2	vorlesen	read aloud	чета на глас	DE
 a2:1538	A2	Vormittag	a late morning	предобед	DE
@@ -2220,7 +2220,7 @@ a2:1568	A2	weh	sore	болезнен	DE
 a2:1569	A2	wehtun	hurt	боли	DE
 a2:1570	A2	weich	soft	мек	DE
 a2:1571	A2	weich gekocht	soft-boiled	рохко сварен	DE
-a2:1572	A2	Weintraube	a grape	грозде	DE
+a2:1572	A2	Weintraube	a grape	гроздово зърно • грозде	LAB
 a2:1573	A2	Weise	a manner	начин	DE
 a2:1574	A2	Weißbrot	white bread	бял хляб	DE
 a2:1575	A2	weit	far • wide	далечен • широк	DE
@@ -2613,7 +2613,7 @@ b1:259	B1	Bedarf	a requirement	нужда • изискване	LAB
 b1:260	B1	bedauern	regret	съжалявам	DE
 b1:262	B1	bedenken	consider	обмислям • обмисля	DE
 b1:263	B1	bedeutend	significant	значителен • важен	DE
-b1:264	B1	sich bedienen	help yourself	обслужвам се • обслужа се	DE
+b1:264	B1	sich bedienen	help yourself	вземам си (сам) • обслужвам се	LAB
 b1:265	B1	Bedingung	a condition	условие	DE
 b1:267	B1	bedrücken	depress	потискам • потисна	DE
 b1:268	B1	Bedürfnis	a need	потребност • нужда	DE
@@ -2958,7 +2958,7 @@ b1:658	B1	eilen	hurry	бързам	DE
 b1:659	B1	eilig	pressing	спешен • бърз	DE
 b1:660	B1	einatmen	breathe in	вдишвам • вдишам	DE
 b1:661	B1	Einbahnstraße	a one-way street	еднопосочна улица	DE
-b1:662	B1	einbegriffen	included	включително • включен	DE
+b1:662	B1	einbegriffen	included	включен	LAB
 b1:663	B1	sich einbilden	imagine	въобразявам си • въобразя си	DE
 b1:664	B1	einbrechen	break in	влизам с взлом • нахлувам	DE
 b1:665	B1	eindeutig	unambiguous	недвусмислен • еднозначен	DE
@@ -3201,7 +3201,7 @@ b1:940	B1	fortsetzen	continue	продължавам • продължа	DE
 b1:941	B1	Frauenarzt	a gynaecologist	гинеколог	DE
 b1:942	B1	Frauenmannschaft	a women's team	женски отбор	DE
 b1:943	B1	frech	cheeky • insolent	нахален • безсрамен	DE
-b1:944	B1	Freie	open air	на открито • природа	DE
+b1:944	B1	Freie	open air	природа • открито пространство	LAB
 b1:945	B1	Freikarte	a free ticket	безплатен билет	DE
 b1:946	B1	freilassen	release	освобождавам • освободя	DE
 b1:947	B1	freiwillig	voluntary	доброволен	DE
@@ -3637,7 +3637,7 @@ b1:1430	B1	jucken	itch	сърби	DE
 b1:1431	B1	Judo	judo	джудо	DE
 b1:1432	B1	jugendlich	youthful	младежки	DE
 b1:1433	B1	Jünger	a disciple • a follower	ученик • последовател	DE
-b1:1434	B1	Junggeselle	a bachelor	неженен мъж	DE
+b1:1434	B1	Junggeselle	a bachelor	ерген • неженен мъж	LAB
 b1:1435	B1	jüngst	recently	наскоро	DE
 b1:1436	B1	Jurist	a lawyer	юрист • адвокат	LAB
 b1:1437	B1	Jury	a jury	жури • съдебни заседатели	LAB
@@ -3936,7 +3936,7 @@ b1:1770	B1	Lichtung	a clearing	поляна • сечище	DE
 b1:1772	B1	Lidschatten	eye shadow	сенки за очи	DE
 b1:1773	B1	Liederbuch	a songbook	сборник с песни	DE
 b1:1774	B1	Lieferschein	a delivery note	стокова разписка	DE
-b1:1775	B1	Liefertermin	a delivery date	срок за доставка	DE
+b1:1775	B1	Liefertermin	a delivery date	дата на доставка • срок за доставка	LAB
 b1:1776	B1	Lieferwagen	a delivery van	лекотоварен автомобил за доставки	DE
 b1:1777	B1	liegen lassen	leave behind	оставям • оставя	DE
 b1:1778	B1	Liegeplatz	a berth	спално място (във влак, на кораб)	LAB
@@ -3988,7 +3988,7 @@ b1:1825	B1	Mal	a mark	белег • петно	DE
 b1:1826	B1	Malerei	painting	живопис	DE
 b1:1828	B1	Mandel	an almond	бадем	LAB
 b1:1829	B1	Mangel	lack	недостиг • липса	DE
-b1:1830	B1	mangeln	lack	липсвам • не достигам	DE
+b1:1830	B1	mangeln	lack	нямам • липсва ми	LAB
 b1:1831	B1	Marathonlauf	a marathon	маратон	DE
 b1:1832	B1	Marinade	a marinade	марината	DE
 b1:1833	B1	markieren	mark	маркирам • отбелязвам	DE
@@ -4049,7 +4049,7 @@ b1:1889	B1	mittlere	middle	среден	DE
 b1:1890	B1	Mobbing	bullying	тормоз	LAB
 b1:1891	B1	mobil	mobile	мобилен	DE
 b1:1892	B1	Mobilfunk	a mobile phone network	мобилна мрежа	DE
-b1:1893	B1	Model	a model	модел • манекенка	DE
+b1:1893	B1	Model	a model	модел • манекен	LAB
 b1:1894	B1	Modem	a modem	модем	DE
 b1:1895	B1	Modenschau	a fashion show	модно ревю	DE
 b1:1896	B1	Mohn	a poppy	мак	DE
@@ -4440,7 +4440,7 @@ b1:2314	B1	ringen	struggle • wrestle	боря се	DE
 b1:2315	B1	Ringen	a struggle	борба	DE
 b1:2316	B1	Ringkampf	a wrestling match	борба (спортна среща)	LAB
 b1:2317	B1	ringsum	all around	наоколо	DE
-b1:2318	B1	Rinne	a gutter	улей • канал	DE
+b1:2318	B1	Rinne	a gutter	улук • канавка	LAB
 b1:2319	B1	rinnen	trickle	тека на тънка струя • капя	LAB
 b1:2320	B1	Rippe	a rib	ребро	DE
 b1:2321	B1	Risiko	a risk	риск	DE
@@ -5388,7 +5388,7 @@ b1:3404	B1	ausrichten	pass on	предавам • предам	DE
 b1:3405	B1	ausschließen	exclude	изключвам • изключа	DE
 b1:3406	B1	ausschließlich	exclusively	единствено • само	LAB
 b1:3407	B1	außen	on the outside	отвън	DE
-b1:3408	B1	Azubi	a trainee	чирак	DE
+b1:3408	B1	Azubi	a trainee	стажант • чирак	LAB
 b1:3411	B1	beantragen	apply for	подавам заявление за • подам заявление за	DE
 b1:3413	B1	befriedigend	satisfactory	задоволителен	DE
 b1:3414	B1	begeistert	enthusiastic	въодушевен	DE
@@ -5398,8 +5398,8 @@ b1:3418	B1	beruflich	professional	професионален	DE
 b1:3419	B1	Berufsschule	a vocational school	професионално училище	DE
 b1:3421	B1	Bestätigung	confirmation	потвърждение	DE
 b1:3422	B1	betreuen	look after	грижа се за • погрижа се за	DE
-b1:3423	B1	Betreuer	a carer	лице, полагащо грижи	DE
-b1:3425	B1	Betriebsrätin	a works council member	членка на работническия съвет	DE
+b1:3423	B1	Betreuer	a carer	болногледач	LAB
+b1:3425	B1	Betriebsrätin	a works council member	член на работническия съвет	LAB
 b1:3426	B1	betrunken	drunk	пиян	DE
 b1:3427	B1	Bikini	a bikini	бикини	DE
 b1:3428	B1	Biologie	biology	биология	DE
@@ -5453,7 +5453,7 @@ b1:3484	B1	Fußgängerzone	a pedestrian precinct	пешеходна зона	DE
 b1:3485	B1	fällig	due	дължим	DE
 b1:3487	B1	garantieren	guarantee	гарантирам	DE
 b1:3489	B1	Geldautomat	a cashpoint	банкомат	DE
-b1:3490	B1	genauso	just the same	точно така	DE
+b1:3490	B1	genauso	just the same	по същия начин • точно така	LAB
 b1:3491	B1	genehmigen	authorise	разрешавам • разреша • упълномощавам	LAB
 b1:3492	B1	geschieden	divorced	разведен	DE
 b1:3493	B1	gewöhnt	used to	свикнал	DE
@@ -5680,7 +5680,7 @@ b1:3761	B1	Zeichen	a sign	знак	DE
 b1:3762	B1	Zeichnung	a drawing	рисунка	DE
 b1:3763	B1	Zeile	a line	ред	DE
 b1:3764	B1	Zeitpunkt	a point in time	момент	DE
-b1:3765	B1	zelten	camp	къмпингувам	DE
+b1:3765	B1	zelten	camp	лагерувам • къмпингувам	LAB
 b1:3766	B1	zentral	central	централен	DE
 b1:3767	B1	zerstören	destroy	унищожавам • унищожа	DE
 b1:3768	B1	Zertifikat	a certificate	удостоверение • сертификат	LAB
@@ -5745,7 +5745,7 @@ b2:44	B2	abgesehen	apart from	освен • с изключение на	DE
 b2:45	B2	abgespannt	weary	уморен • изтощен	DE
 b2:47	B2	abgrenzen	demarcate • distance oneself	разграничавам • разгранича • дистанцирам се	DE
 b2:48	B2	Abgrund	an abyss	пропаст • бездна	DE
-b2:49	B2	abhören	tap • bug	подслушвам • подслушам	DE
+b2:49	B2	abhören	tap • bug	подслушвам • слагам подслушвателно устройство	LAB
 b2:50	B2	ableiten	divert • derive	отвеждам • отклонявам • извеждам	DE
 b2:51	B2	Abneigung	a dislike • an antipathy	неприязън • антипатия	DE
 b2:52	B2	Abnutzung	wear and tear	износване • изхабяване	DE
@@ -5928,9 +5928,9 @@ b2:259	B2	sich blähen	swell up • billow	надувам се • надуя с
 b2:260	B2	Blasorchester	a wind orchestra	духов оркестър	DE
 b2:261	B2	Bleigehalt	lead content	съдържание на олово	DE
 b2:262	B2	bleihaltig	containing lead	съдържащ олово	DE
-b2:263	B2	bleichen	bleach	избелявам • избелвам	DE
+b2:263	B2	bleichen	bleach	избелвам • избелявам	LAB
 b2:264	B2	blenden	dazzle	заслепявам • заслепя	LAB
-b2:265	B2	Blindgänger	an unexploded bomb • a dud	невзривен снаряд	DE
+b2:265	B2	Blindgänger	an unexploded bomb • a dud	невзривена бомба • невзривен снаряд	LAB
 b2:266	B2	Blitzableiter	a lightning conductor	гръмоотвод	DE
 b2:267	B2	Blitzlicht	a flash	светкавица	DE
 b2:268	B2	Militärblock	a military bloc	военен блок	DE
@@ -6109,7 +6109,7 @@ b2:468	B2	durchaus	thoroughly	щателно • напълно • изцяло
 b2:469	B2	durchbrechen	break through	пробивам • пробия	LAB
 b2:470	B2	durchbrennen	burn out	изгарям • догарям	LAB
 b2:472	B2	Durchbruch	a breakthrough • a breach	пробив	DE
-b2:474	B2	Durchfahrt	a thoroughfare	преминаване • проход	DE
+b2:474	B2	Durchfahrt	a thoroughfare	проход • пътна артерия	LAB
 b2:476	B2	Durchführung	implementation	изпълнение • провеждане • осъществяване	DE
 b2:477	B2	durchgreifend	drastic	радикален	DE
 b2:478	B2	durchlaufen	run through	пробягвам • пробягам • протичам	DE
@@ -6275,7 +6275,7 @@ b2:652	B2	entziffern	decipher	дешифрирам • разчитам • ра
 b2:653	B2	entzückend	delightful	прекрасен • очарователен • чаровен	DE
 b2:654	B2	entzückt	delighted	възхитен • очарован	DE
 b2:656	B2	sich entzünden	catch fire • become inflamed	запалвам се • запаля се • възпалявам се • възпаля се	DE
-b2:657	B2	Entzündung	inflammation • ignition	запалване • възпаление	DE
+b2:657	B2	Entzündung	inflammation • ignition	възпаление • запалване	LAB
 b2:658	B2	Epidemie	an epidemic	епидемия	DE
 b2:659	B2	Epoche	an epoch	епоха	DE
 b2:660	B2	Erachten	estimation	мнение • становище	DE
@@ -6457,7 +6457,7 @@ b2:857	B2	Futtertrog	a feeding trough	ясла • корито за фураж	
 b2:858	B2	Futterpflanze	a fodder crop	фуражно растение	DE
 b2:860	B2	Galle	bile	жлъчка	DE
 b2:861	B2	gangbar	passable	проходим	DE
-b2:862	B2	gängig	in demand	ходов • разпространен	DE
+b2:862	B2	gängig	in demand	търсен • ходов	LAB
 b2:863	B2	Gangster	a gangster	гангстер	DE
 b2:864	B2	Garbe	a sheaf	сноп	DE
 b2:865	B2	Garde	a guard	гвардия	DE
@@ -6469,13 +6469,13 @@ b2:870	B2	Gastarbeiter	a guest worker	гастарбайтер	DE
 b2:873	B2	Gattung	a species	вид	LAB
 b2:875	B2	Gebot	a commandment • a requirement	повеля • изискване • заповед	DE
 b2:876	B2	gebrechlich	frail	немощен • слаб	DE
-b2:877	B2	gedämpft	muffled • steamed	задушен • приглушен • заглушен	DE
+b2:877	B2	gedämpft	muffled • steamed	приглушен • сготвен на пара	LAB
 b2:878	B2	Gedeck	a place setting	куверт • прибори за един човек	DE
 b2:879	B2	gedeihen	thrive	вирея • успявам • процъфтявам • процъфтя	DE
 b2:880	B2	gedenken	commemorate	почитам паметта на	LAB
 b2:881	B2	Gedenktafel	a commemorative plaque	паметна плоча	DE
 b2:882	B2	Gedenktag	a day of remembrance	ден на паметта	DE
-b2:885	B2	gefällig	obliging • pleasant	приятен • услужлив • угодлив	DE
+b2:885	B2	gefällig	obliging • pleasant	услужлив • приятен	LAB
 b2:886	B2	Gefäß	a vessel	съд • кръвоносен съд	DE
 b2:887	B2	Gefecht	combat	бой • сражение	DE
 b2:888	B2	Gefolge	an entourage	свита • придружители	DE
@@ -6483,7 +6483,7 @@ b2:890	B2	Gegengift	an antidote	противоотрова	DE
 b2:892	B2	Gegenrede	a counterargument	контрааргумент • възражение	LAB
 b2:893	B2	Gegensatz	a contrast	контраст • противоположност	LAB
 b2:894	B2	Amtsgeheimnis	an official secret	служебна тайна	DE
-b2:895	B2	gehörig	proper • belonging to	принадлежащ • подобаващ • надлежен	DE
+b2:895	B2	gehörig	proper • belonging to	подобаващ • надлежен • принадлежащ	LAB
 b2:896	B2	Geiselnahme	hostage-taking	вземане на заложници	DE
 b2:897	B2	Geistliche	a cleric	духовник • свещеник	DE
 b2:898	B2	gekünstelt	unnatural	изкуствен • неестествен	DE
@@ -6570,8 +6570,8 @@ b2:990	B2	gläsern	glass • glassy	стъклен	DE
 b2:991	B2	Glasfiber	glass fibre	стъклено влакно	DE
 b2:992	B2	Glashütte	a glassworks	стъкларска фабрика	DE
 b2:993	B2	Glasur	a glaze	глазура	DE
-b2:994	B2	Glatze	a bald head	плешивина	DE
-b2:995	B2	Stirnglatze	a receding hairline	оплешивяло чело	DE
+b2:994	B2	Glatze	a bald head	плешива глава • плешивина	LAB
+b2:995	B2	Stirnglatze	a receding hairline	оплешивяване над челото	LAB
 b2:996	B2	gleichmütig	composed	уравновесен • хладнокръвен	DE
 b2:997	B2	Gleichnis	a parable	притча	DE
 b2:998	B2	gleiten	glide	плъзгам се • плъзна се • рея се	DE
@@ -6625,7 +6625,7 @@ b2:1047	B2	Güte	kindness • quality	доброта • качество	DE
 b2:1048	B2	Güterversand	a shipment of goods	пратка стоки • изпращане на стоки	LAB
 b2:1049	B2	Gütezeichen	a mark of quality	знак за качество	DE
 b2:1051	B2	gutmütig	good-natured	добродушен	DE
-b2:1052	B2	haaren	moult	линея	DE
+b2:1052	B2	haaren	moult	сменям козината си • линея	LAB
 b2:1053	B2	habsüchtig	covetous	алчен • користолюбив	DE
 b2:1054	B2	Hafenbecken	a harbour basin	пристанищен басейн	DE
 b2:1055	B2	Hafengebühr	port dues	пристанищна такса	DE
@@ -6801,7 +6801,7 @@ b2:1235	B2	leidlich	tolerable	поносим • горе-долу добър	LA
 b2:1236	B2	Leistungslohn	a piece rate	заплащане според изработеното	DE
 b2:1237	B2	Leitartikel	an editorial	уводна статия	DE
 b2:1238	B2	Leitfaden	a handbook	ръководство • наръчник	DE
-b2:1239	B2	Lektor	a lecturer	университетски лектор	DE
+b2:1239	B2	Lektor	a lecturer	университетски преподавател	LAB
 b2:1240	B2	Lesbe	a lesbian	лесбийка	DE
 b2:1241	B2	lesegeschützt	password-protected	защитен с парола	DE
 b2:1242	B2	Leuchtreklame	a neon sign	светлинна реклама	DE
@@ -6886,7 +6886,7 @@ b2:1325	B2	missfallen	displease	не допадам	DE
 b2:1326	B2	missglücken	go wrong	не успявам • не сполучвам	DE
 b2:1327	B2	missgönnen	begrudge	завиждам	DE
 b2:1328	B2	misstrauen	distrust	не вярвам • нямам доверие	DE
-b2:1329	B2	mitschuldig	complicit	също виновен	DE
+b2:1329	B2	mitschuldig	complicit	съпричастен (към престъпление) • също виновен	LAB
 b2:1330	B2	mittels	by means of	посредством • чрез	DE
 b2:1331	B2	Mittelsmann	an intermediary	посредник	DE
 b2:1332	B2	mitwirken	collaborate	сътруднича	LAB
@@ -7005,7 +7005,7 @@ b2:1448	B2	Pieper	a pager	пейджър	DE
 b2:1449	B2	pikiert	offended • indignant	обиден • засегнат • възмутен	DE
 b2:1450	B2	Pilotfilm	a pilot film	пилотен епизод	DE
 b2:1451	B2	Pilotprojekt	a pilot project	пилотен проект	DE
-b2:1452	B2	Pilotsendung	a pilot episode	пилотно предаване	DE
+b2:1452	B2	Pilotsendung	a pilot episode	пилотен епизод	LAB
 b2:1453	B2	Pilotstudie	a pilot study	пилотно проучване	DE
 b2:1454	B2	Plädoyer	a closing speech	пледоария	DE
 b2:1455	B2	Plateau	a plateau	плато	DE
@@ -7232,7 +7232,7 @@ b2:1700	B2	Steuererhöhung	a tax increase	увеличение на данъци
 b2:1701	B2	Steuersenkung	a tax cut	намаление на данъците	DE
 b2:1702	B2	Stoßverkehr	rush-hour traffic	движение в час пик	LAB
 b2:1703	B2	Strafanzeige	a criminal complaint	сигнал за престъпление	DE
-b2:1704	B2	stranden	run aground	засядам на плитчина • претърпявам авария	DE
+b2:1704	B2	stranden	run aground	засядам на плитчина • заседна на плитчина	LAB
 b2:1705	B2	streben	strive	стремя се	DE
 b2:1706	B2	streitbar	combative	свадлив • войнствен	DE
 b2:1707	B2	Streitkräfte	armed forces	въоръжени сили	DE
@@ -7324,7 +7324,7 @@ b2:1809	B2	unbebaut	uncultivated • undeveloped	необработен (за з
 b2:1811	B2	unbegreiflich	incomprehensible	необясним • непонятен • неразбираем	DE
 b2:1812	B2	unbegründet	unfounded	неоснователен • необоснован	DE
 b2:1815	B2	unbemerkbar	imperceptible	незабележим	DE
-b2:1816	B2	unberechenbar	unpredictable	неизчислим • непредсказуем	DE
+b2:1816	B2	unberechenbar	unpredictable	непредсказуем	LAB
 b2:1817	B2	unbeschränkt	unlimited	неограничен	DE
 b2:1818	B2	unbestechlich	incorruptible	неподкупен	DE
 b2:1819	B2	unbewusst	unconscious	неосъзнат • несъзнателен • инстинктивен	LAB
@@ -7362,7 +7362,7 @@ b2:1853	B2	unvermeidlich	inevitable	неизбежен • неотвратим	
 b2:1854	B2	unverzeihlich	unforgivable	непростим	DE
 b2:1855	B2	unwiderlegbar	irrefutable	неопровержим • безспорен	DE
 b2:1856	B2	unwillkürlich	involuntary	неволен • неосъзнат	DE
-b2:1857	B2	unzählig	countless	безброй • неизброим	DE
+b2:1857	B2	unzählig	countless	безброен • неизброим	LAB
 b2:1858	B2	unzulässig	inadmissible	недопустим	DE
 b2:1859	B2	üppig	lush	изобилен • пищен • буен	DE
 b2:1860	B2	Urheber	an originator	инициатор • автор • създател	DE
@@ -7408,9 +7408,9 @@ b2:1906	B2	Vermögen	a fortune • an ability	състояние • имуще�
 b2:1907	B2	Vermutung	a supposition	предположение • хипотеза	DE
 b2:1908	B2	Vernehmung	police questioning	разпит	DE
 b2:1909	B2	Verrat	betrayal • treason	предателство	DE
-b2:1910	B2	Vers	a verse	стих	DE
+b2:1910	B2	Vers	a verse	строфа • куплет	LAB
 b2:1911	B2	Versager	a failure	неудачник • губещ	DE
-b2:1912	B2	Verschluss	a fastener	закопчалка • ключалка	DE
+b2:1912	B2	Verschluss	a fastener	закопчалка	LAB
 b2:1913	B2	Versehen	an oversight	грешка • недоглеждане	DE
 b2:1914	B2	verkommen	degenerate	западам • западна • пропадам • пропадна	DE
 b2:1915	B2	verkörpern	embody	въплъщавам • въплътя	DE
@@ -7524,7 +7524,7 @@ b2:2045	B2	weitsichtig	long-sighted • far-sighted	далновиден • д�
 b2:2046	B2	Welpe	a puppy	кутре	DE
 b2:2047	B2	Weltlage	an international situation	международно положение	DE
 b2:2048	B2	Weltmacht	a world power	велика сила • световна сила	DE
-b2:2049	B2	Weltraumfahrt	space travel	космически полет	DE
+b2:2049	B2	Weltraumfahrt	space travel	космически пътувания	LAB
 b2:2050	B2	Wendepunkt	a turning point	повратна точка	DE
 b2:2051	B2	Werft	a shipyard	корабостроителница	DE
 b2:2052	B2	Werkbank	a workbench	работна маса • тезгях	DE
@@ -7554,7 +7554,7 @@ b2:2080	B2	Zuckerrübe	sugar beet	захарно цвекло	DE
 b2:2081	B2	zuerkennen	award	присъждам • присъдя • предоставям • предоставя	DE
 b2:2082	B2	Zuflucht	a refuge	убежище • подслон	DE
 b2:2083	B2	Zufluss	a tributary	приток	DE
-b2:2084	B2	zureden	coax	убеждавам • убедя	DE
+b2:2084	B2	zureden	coax	придумвам • придумам	LAB
 b2:2085	B2	zürnen	be angry	сърдя се • гневя се	DE
 b2:2086	B2	zurückprallen	rebound • bounce back	отскачам • отскоча	DE
 b2:2088	B2	Zusage	acceptance	положителен отговор • съгласие	DE
@@ -7949,7 +7949,7 @@ b2:2586	B2	Division	a division	дивизия	DE
 b2:2587	B2	hochgehen	blow up	експлодирам	DE
 b2:2588	B2	Mutti	a mummy	мамичка	DE
 b2:2589	B2	Wal	a whale	кит	DE
-b2:2590	B2	anstarren	stare at	зяпам • зяпна	DE
+b2:2590	B2	anstarren	stare at	зяпам • втренчвам се в	LAB
 b2:2591	B2	himmlisch	heavenly	божествен • небесен	LAB
 b2:2593	B2	Ranch	a ranch	ранчо	DE
 b2:2595	B2	Abzug	a deduction	удръжка	DE

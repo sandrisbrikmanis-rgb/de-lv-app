@@ -32,9 +32,9 @@ a2:1241	rezati	ja režem · on reže	on sada reže	on je rezao	on je rezao	on ć
 a2:600	kopati	ja kopam · on kopa	on sada kopa	on je kopao	on je kopao	on će kopati	kopan
 b1:2857	roniti	ja ronim · on roni	on sada roni	on je ronio	on je ronio	on će roniti	ronio
 a2:1595	crtati • nacrtati	ja crtam · on crta	on sada crta	on je crtao	on je crtao	on će crtati	crtan
-a2:1465	sanjati	ja sanjam · on sanja	on sada sanja	on je sanjao	on je sanjao	on će sanjati	sanjao
+a2:1465	sanjati	ja sanjam · on sanja	on sada sanja	on je sanjao	on je sanjao	on će sanjati	sanjan
 a1:604	piti	ja pijem · on pije	on sada pije	on je pio	on je pio	on će piti	pijen
-a1:172	voziti	ja vozim · on vozi	on sada vozi	on je vozio	on je vozio	on će voziti	vozio
+a1:172	voziti	ja vozim · on vozi	on sada vozi	on je vozio	on je vozio	on će voziti	vožen
 a1:690	jesti	ja jedem · on jede	on sada jede	on je jeo	on je jeo	on će jesti	jeden
 a2:456	pasti • padati	ja padam · on pada	on sada pada	on je pao	on je pao	on će pasti	pao
 a2:549	hraniti	ja hranim · on hrani	on sada hrani	on je hranio	on je hranio	on će hraniti	hranjen
@@ -59,7 +59,7 @@ a1:287	čuti	ja čujem · on čuje		on je čuo	on je čuo	on će čuti	čuven
 a2:1525	sakriti • sakrivati	ja sakrivam · on sakriva	on sada sakriva	on je sakrio	on je sakrio	on će sakriti	sakriven
 a2:1225	udariti • udarati	ja udaram · on udara	on sada udara	on je udario	on je udario	on će udariti	udaren
 a1:265	držati	ja držim · on drži	on sada drži	on je držao	on je držao	on će držati	držan
-a2:1569	ozlijediti • ozljeđivati	ja ozljeđujem · on ozljeđuje	on sada ozljeđuje	on je ozlijedio	on je ozlijedio	on će ozlijediti	ozlijeđen
+a2:1569	ozlijediti • boljeti	ja ozljeđujem · on ozljeđuje	on sada ozljeđuje	on je ozlijedio	on je ozlijedio	on će ozlijediti	ozlijeđen
 a2:221	zadržati • zadržavati	ja zadržavam · on zadržava	on sada zadržava	on je zadržao	on je zadržao	on će zadržati	zadržan
 a2:822	klečati	ja klečim · on kleči	on sada kleči	on je klečao	on je klečao	on će klečati	klečao
 a1:311	znati • poznavati	ja znam · on zna		on je znao	on je znao	on će znati	znan
@@ -85,7 +85,7 @@ a1:778	platiti • plaćati	ja plaćam · on plaća	on sada plaća	on je platio	
 b1:424	dokazati • dokazivati	ja dokazujem · on dokazuje	on sada dokazuje	on je dokazao	on je dokazao	on će dokazati	dokazan
 a1:363	staviti • stavljati	ja stavljam · on stavlja	on sada stavlja	on je stavio	on je stavio	on će staviti	stavljen
 a1:369	čitati • pročitati	ja čitam · on čita	on sada čita	on je čitao	on je čitao	on će čitati	čitan
-a2:1150	jahati • voziti (bicikl)	ja jašem · on jaše	on sada jaše	on je jahao	on je jahao	on će jahati	jahao
+a2:1150	jahati • voziti (bicikl)	ja jašem · on jaše	on sada jaše	on je jahao	on je jahao	on će jahati	jahan
 a2:817	zvoniti	ja zvonim · on zvoni	on sada zvoni	on je zvonio	on je zvonio	on će zvoniti	zvonio
 a2:116	dignuti se • dizati se	ja se dižem · on se diže	on se sada diže	on se dignuo	on se dignuo	on će se dignuti	dignuo se
 a1:357	trčati	ja trčim · on trči	on sada trči	on je trčao	on je trčao	on će trčati	trčao
@@ -122,7 +122,7 @@ a2:1375	krasti • ukrasti	ja kradem · on krade	on sada krade	on je krao	on je 
 b1:2731	zabiti • zabijati	ja zabijam · on zabija	on sada zabija	on je zabio	on je zabio	on će zabiti	zabijen
 a2:1387	smrdjeti	ono smrdi		ono je smrdjelo	ono je smrdjelo	ono će smrdjeti	smrdio
 b1:2791	štrajkati	ja štrajkam · on štrajka	on sada štrajka	on je štrajkao	on je štrajkao	on će štrajkati	štrajkao
-b1:919	psovati	ja psujem · on psuje	on sada psuje	on je psovao	on je psovao	on će psovati	psovao
+b1:919	psovati	ja psujem · on psuje	on sada psuje	on je psovao	on je psovao	on će psovati	psovan
 a2:466	mesti • pomesti	ja metem · on mete	on sada mete	on je meo	on je meo	on će mesti	meten
 b1:2553	oteći • oticati	ono otiče	ono sada otiče	ono je oteklo	ono je oteklo	ono će oteći	otekao
 a1:531	plivati	ja plivam · on pliva	on sada pliva	on je plivao	on je plivao	on će plivati	plivao
@@ -138,7 +138,7 @@ a1:621	razumjeti	ja razumijem · on razumije		on je razumio	on je razumio	on će
 a2:1563	probuditi • buditi	ja budim · on budi	on sada budi	on je probudio	on je probudio	on će probuditi	probuđen
 b1:3377	nositi	ja nosim · on nosi	on sada nosi	on je nosio	on je nosio	on će nositi	nošen
 b2:2035	tkati	ja tkam · on tka	on sada tka	on je tkao	on je tkao	on će tkati	tkan
-a2:591	pobijediti • pobjeđivati	ja pobjeđujem · on pobjeđuje	on sada pobjeđuje	on je pobijedio	on je pobijedio	on će pobijediti	pobijedio
+a2:591	pobijediti • pobjeđivati	ja pobjeđujem · on pobjeđuje	on sada pobjeđuje	on je pobijedio	on je pobijedio	on će pobijediti	pobijeđen
 b1:2466	omotati • omatati	ja omatam · on omata	on sada omata	on je omotao	on je omotao	on će omotati	omotan
 b1:3361	podići • podizati	ja podižem · on podiže	on sada podiže	on je podigao	on je podigao	on će podići	podignut
 c1:525	prešutjeti • prešućivati	ja prešućujem · on prešućuje	on sada prešućuje	on je prešutio	on je prešutio	on će prešutjeti	prešućen
@@ -163,9 +163,9 @@ a1:277	pomoći • pomagati	ja pomažem · on pomaže	on sada pomaže	on je pomo
 a1:321	ljubiti • poljubiti	ja ljubim · on ljubi	on sada ljubi	on je ljubio	on je ljubio	on će ljubiti	ljubljen
 a1:323	smijati se	ja se smijem · on se smije	on se sada smije	on se smijao	on se smijao	on će se smijati	smijao se
 a1:225	sviđati se	sviđa mi se · sviđa mu se		sviđalo mu se	sviđalo mu se	sviđat će mu se	sviđao se
-a1:287	slušati	ja slušam · on sluša	on sada sluša	on je slušao	on je slušao	on će slušati	slušao
+a1:287	slušati	ja slušam · on sluša	on sada sluša	on je slušao	on je slušao	on će slušati	slušan
 a1:360	živjeti	ja živim · on živi	on sada živi	on je živio	on je živio	on će živjeti	živio
-a1:510	gledati • pogledati	ja gledam · on gleda	on sada gleda	on je gledao	on je gledao	on će gledati	gledao
+a1:510	gledati • pogledati	ja gledam · on gleda	on sada gleda	on je gledao	on je gledao	on će gledati	gledan
 a1:375	voljeti	ja volim · on voli		on je volio	on je volio	on će voljeti	voljen
 a1:106	trebati	ja trebam · on treba		on je trebao	on je trebao	on će trebati	trebao
 a1:460	otvoriti • otvarati	ja otvaram · on otvara	on sada otvara	on je otvorio	on je otvorio	on će otvoriti	otvoren
