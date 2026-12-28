@@ -372,7 +372,7 @@ a1:386	A1	machen	do • make	Dělat • Vyrábět	DE
 a1:387	A1	Mädchen	a girl	Dívka	DE
 a1:388	A1	Mahlzeit	a meal	Jídlo	DE
 a1:389	A1	Mai	May	Květen	DE
-a1:390	A1	Mal	a time	Krát	DE
+a1:390	A1	Mal	a time	Krát (např. třikrát)	LAB
 a1:391	A1	malen	paint	Malovat • Natírat	LAB
 a1:392	A1	manchmal	sometimes	Někdy	DE
 a1:393	A1	Mandarine	a mandarin	Mandarinka	DE
@@ -678,7 +678,7 @@ a1:699	A1	Zeit	time	Čas (okamžik nebo časový úsek)	LAB
 a1:700	A1	einmal	once	Jednou • Kdysi	DE
 a1:701	A1	noch mal	once more	Ještě jednou • Znovu	LAB
 a1:702	A1	abfliegen	depart	Odletět • Odjet	LAB
-a1:703	A1	ankreuzen	mark with a cross	Zaškrtnout	DE
+a1:703	A1	ankreuzen	mark with a cross	Označit křížkem	LAB
 a1:704	A1	Ansage	an announcement	Hlášení	DE
 a1:705	A1	Apartment	an apartment	Byt • Apartmán	LAB
 a1:706	A1	Arbeitsplatz	a workplace	Pracoviště	DE
@@ -756,7 +756,7 @@ a2:2	A2	abfahren	leave	Odjet	DE
 a2:3	A2	Abfahrt	a departure	Odjezd	DE
 a2:4	A2	Abfall	rubbish	Odpadky	DE
 a2:5	A2	abgeben	hand in • hand over	Odevzdat • Předat	LAB
-a2:6	A2	abgemacht	settled • agreed	Domluveno	DE
+a2:6	A2	abgemacht	settled • agreed	Domluvený • Domluveno	LAB
 a2:7	A2	abholen	pick up	Vyzvednout	DE
 a2:8	A2	holen	fetch	Dojít pro	DE
 a2:10	A2	abreisen	go away	Odjet	DE
@@ -864,7 +864,7 @@ a2:118	A2	aufheben	lift • keep	Zvednout • Uschovat	LAB
 a2:119	A2	aufheitern	cheer up	Zlepšit náladu	DE
 a2:120	A2	aufholen	catch up	Dohnat	DE
 a2:122	A2	aufklären	clarify	Objasnit	DE
-a2:123	A2	aufknöpfen	unbutton	Odepnout	DE
+a2:123	A2	aufknöpfen	unbutton	Rozepnout	LAB
 a2:124	A2	aufkochen	bring to the boil	Přivést k varu	DE
 a2:125	A2	aufkommen	arise	Vzniknout	DE
 a2:126	A2	aufladen	charge	Nabít	DE
@@ -886,7 +886,7 @@ a2:141	A2	Aufschub	a postponement	Odložení	DE
 a2:142	A2	aufspringen	jump up • burst open	Vyskočit • Rozletět se	LAB
 a2:143	A2	aufstellen	set up	Postavit	DE
 a2:144	A2	Aufstrich	a spread	Pomazánka	DE
-a2:145	A2	auftauen	thaw	Rozmrazit	DE
+a2:145	A2	auftauen	thaw	Rozmrazit • Rozmrznout	LAB
 a2:146	A2	auftragen	assign • apply	Zadat • Nanést	LAB
 a2:147	A2	auftreten	appear	Objevit se	LAB
 a2:148	A2	aufwärmen	warm up	Ohřát	DE
@@ -1163,7 +1163,7 @@ a2:433	A2	erzählen	tell	Vyprávět	DE
 a2:434	A2	Esel	a donkey	Osel	DE
 a2:436	A2	Essig	vinegar	Ocet	DE
 a2:437	A2	Etage	a floor	Patro	DE
-a2:438	A2	Etikett	a label	Štítek produktu	DE
+a2:438	A2	Etikett	a label	Štítek • Etiketa	LAB
 a2:439	A2	etwa	roughly	Přibližně	DE
 a2:440	A2	Eule	an owl	Sova	DE
 a2:441	A2	Europäer	a European	Evropan	DE
@@ -1177,7 +1177,7 @@ a2:448	A2	Fähre	a ferry	Trajekt	DE
 a2:449	A2	Fahrer	a driver	Řidič	DE
 a2:450	A2	Fahrgast	a passenger	Cestující	DE
 a2:451	A2	Fahrkartenautomat	a ticket machine	Automat na jízdenky	DE
-a2:452	A2	Fahrt	a trip	Jízda	DE
+a2:452	A2	Fahrt	a trip	Cesta • Jízda	LAB
 a2:453	A2	Fahrtreppe	an escalator	Eskalátor	DE
 a2:454	A2	Fahrzeug	a vehicle	Vozidlo	DE
 a2:455	A2	Fall	a case	Případ	DE
@@ -1382,7 +1382,7 @@ a2:664	A2	Himbeere	a raspberry	Malina	DE
 a2:665	A2	Himmel	a sky	Nebe	DE
 a2:669	A2	hineingehen	go in	Jít dovnitř	DE
 a2:670	A2	hinfallen	fall over	Upadnout	LAB
-a2:671	A2	hinten	at the back	V zadní části	DE
+a2:671	A2	hinten	at the back	Vzadu	LAB
 a2:673	A2	hinuntergehen	go down	Jít dolů	DE
 a2:674	A2	Hochzeit	a wedding	Svatba	DE
 a2:675	A2	Hockey	hockey	Pozemní hokej	LAB
@@ -1710,7 +1710,7 @@ a2:1023	A2	im Nu	instantly	Okamžitě • Ihned	LAB
 a2:1024	A2	Nudeln	noodles	Nudle	DE
 a2:1025	A2	Nummernschild	a number plate	Poznávací značka vozu	DE
 a2:1027	A2	Nuss	a nut	Ořech	DE
-a2:1028	A2	nutzen	make use of	Používat	DE
+a2:1028	A2	nutzen	make use of	Využít • Využívat	LAB
 a2:1029	A2	nützlich	useful	Užitečný	DE
 a2:1031	A2	obere	upper	Horní	LAB
 a2:1032	A2	Obstbaum	a fruit tree	Ovocný strom	DE
@@ -1731,7 +1731,7 @@ a2:1049	A2	Päckchen	a packet	Balíček	DE
 a2:1050	A2	packen	pack	Balit	DE
 a2:1051	A2	Packung	packaging	Balení	DE
 a2:1052	A2	Paket	a parcel	Balík	DE
-a2:1053	A2	Pappbecher	a paper cup	Kartonový kelímek	DE
+a2:1053	A2	Pappbecher	a paper cup	Papírový kelímek	LAB
 a2:1054	A2	Parfüm	a perfume	Parfém	DE
 a2:1055	A2	parken	park	Parkovat	DE
 a2:1056	A2	Parkplatz	a parking space • a car park	Parkovací místo • Parkoviště	LAB
@@ -2489,7 +2489,7 @@ b1:117	B1	Anlauf	a run-up	Rozběh	DE
 b1:118	B1	anlaufen	start up	Rozběhnout se	DE
 b1:119	B1	Anlage	an installation	Zařízení	DE
 b1:120	B1	anlehnen	lean	Opřít	DE
-b1:122	B1	anliegend	enclosed • attached	V příloze	DE
+b1:122	B1	anliegend	enclosed • attached	Přiložený • V příloze	LAB
 b1:125	B1	Annahme	an assumption	Předpoklad	DE
 b1:126	B1	annehmbar	acceptable	Přijatelný	DE
 b1:127	B1	anpflanzen	plant	Zasadit	DE
@@ -2692,7 +2692,7 @@ b1:352	B1	bereden	talk over	Probrat • Prodiskutovat	LAB
 b1:353	B1	Bereich	a field	Obor • Oblast	LAB
 b1:355	B1	Bereitschaft	readiness	Připravenost	DE
 b1:357	B1	Bergführer	a mountain guide	Horský průvodce	DE
-b1:358	B1	bergab	downhill	Dolů	DE
+b1:358	B1	bergab	downhill	Z kopce • Dolů	LAB
 b1:359	B1	bergauf	uphill	Do kopce	DE
 b1:360	B1	Bergbahn	a mountain railway	Horská železnice	LAB
 b1:361	B1	bergig	mountainous	Hornatý	DE
@@ -2952,7 +2952,7 @@ b1:650	B1	Eichhörnchen	a squirrel	Veverka	DE
 b1:652	B1	Eifersucht	jealousy	Žárlivost	DE
 b1:653	B1	eigen	own	Vlastní	DE
 b1:654	B1	Eigenschaft	a characteristic	Vlastnost	DE
-b1:655	B1	Eigentum	property	Vlastnictví	DE
+b1:655	B1	Eigentum	property	Majetek • Vlastnictví	LAB
 b1:657	B1	sich eignen	be suitable	Hodit se	DE
 b1:658	B1	eilen	hurry	Spěchat	DE
 b1:659	B1	eilig	pressing	Naléhavý	DE
@@ -3087,7 +3087,7 @@ b1:808	B1	Ernährung	nutrition	Výživa	DE
 b1:809	B1	erneuern	renew	Obnovit	DE
 b1:810	B1	Ernte	a harvest	Sklizeň	DE
 b1:811	B1	ernten	harvest	Sklízet	DE
-b1:812	B1	erobern	conquer	Dobývat	DE
+b1:812	B1	erobern	conquer	Dobýt	LAB
 b1:815	B1	errichten	construct	Postavit	DE
 b1:816	B1	Ersatz	a substitute	Náhrada	DE
 b1:817	B1	Ersatzteil	a spare part	Náhradní díl	DE
@@ -3210,7 +3210,7 @@ b1:949	B1	Fremdenführer	a tour guide	Průvodce	DE
 b1:950	B1	Fremdwort	a foreign word	Cizí slovo	DE
 b1:951	B1	fressen	devour	Hltat • Žrát	LAB
 b1:952	B1	freundschaftlich	amicable	Přátelský	DE
-b1:953	B1	friedlich	peaceful	Mírumilovný	DE
+b1:953	B1	friedlich	peaceful	Pokojný • Klidný	LAB
 b1:954	B1	Frische	freshness	Svěžest	DE
 b1:956	B1	Front	a front	Fronta	DE
 b1:957	B1	Frost	frost	Mráz	DE
@@ -3256,7 +3256,7 @@ b1:1001	B1	Gebühr	a fee	Poplatek	DE
 b1:1002	B1	gebunden	bound	Svázaný • Vázaný (o knize)	LAB
 b1:1003	B1	Geburt	a birth	Narození	DE
 b1:1004	B1	Gebüsch	bushes	Křoví	DE
-b1:1006	B1	gedankenlos	thoughtless	Bezmyšlenkovitý	DE
+b1:1006	B1	gedankenlos	thoughtless	Bezohledný • Bezmyšlenkovitý	LAB
 b1:1007	B1	Gedränge	a crowd	Dav	DE
 b1:1008	B1	gedruckt	printed	Vytištěný	DE
 b1:1009	B1	Geduld	patience	Trpělivost	DE
@@ -3396,7 +3396,7 @@ b1:1157	B1	Grundkenntnis	basic knowledge	Základní znalosti	DE
 b1:1158	B1	gründlich	thorough	Důkladný	DE
 b1:1159	B1	Grundsatz	a principle	Princip	DE
 b1:1160	B1	Grundstück	a plot of land	Pozemek	DE
-b1:1161	B1	Grütze	groats	Kroupy	DE
+b1:1161	B1	Grütze	groats	Kroupy (obilné)	LAB
 b1:1162	B1	gültig	valid	Platný	DE
 b1:1163	B1	Gummischuh	a galosh	Galoše	DE
 b1:1164	B1	günstig	favourable	Příznivý	DE
@@ -3566,7 +3566,7 @@ b1:1355	B1	Industrie	an industry	Průmysl	DE
 b1:1356	B1	industriell	industrial	Průmyslový	DE
 b1:1357	B1	ineinander	in each other	V sobě navzájem	DE
 b1:1358	B1	Inflation	inflation	Inflace	DE
-b1:1359	B1	infolge	as a result of	Kvůli	DE
+b1:1359	B1	infolge	as a result of	V důsledku	LAB
 b1:1360	B1	infolgedessen	consequently	Proto	DE
 b1:1361	B1	Informatik	computer science	Informatika	DE
 b1:1362	B1	Infrastruktur	an infrastructure	Infrastruktura	DE
@@ -3609,7 +3609,7 @@ b1:1400	B1	isolieren	isolate • insulate	Izolovat	DE
 b1:1401	B1	Jacht	a yacht	Jachta	DE
 b1:1402	B1	Jagd	hunting	Lov	DE
 b1:1404	B1	Jagderlaubnis	a hunting licence	Povolení k lovu	DE
-b1:1405	B1	Jagdrevier	a hunting ground	Lovecký areál	DE
+b1:1405	B1	Jagdrevier	a hunting ground	Loviště	LAB
 b1:1406	B1	jagen	hunt	Lovit	DE
 b1:1407	B1	Jäger	a hunter	Lovec	DE
 b1:1408	B1	jäh	abrupt	Náhlý	DE
@@ -3672,7 +3672,7 @@ b1:1467	B1	Kapelle	a chapel	Kaple	DE
 b1:1468	B1	Kapital	capital	Kapitál	DE
 b1:1469	B1	Kapitän	a captain	Kapitán	DE
 b1:1470	B1	Karaffe	a carafe	Karafa	DE
-b1:1471	B1	karg	meagre	Nuzný	DE
+b1:1471	B1	karg	meagre	Skrovný	LAB
 b1:1472	B1	Karies	tooth decay	Zubní kaz	DE
 b1:1473	B1	karitativ	charitable	Charitativní	DE
 b1:1475	B1	Karpfen	a carp	Kapr	DE
@@ -3740,7 +3740,7 @@ b1:1541	B1	klug	clever	Chytrý	DE
 b1:1542	B1	Klumpen	a lump	Hrouda • Hrudka	DE
 b1:1543	B1	knacken	crack	Praskat	DE
 b1:1544	B1	knallen	bang	Bouchnout	DE
-b1:1545	B1	knapp	scarce • tight	Těsný • Nedostatečný	DE
+b1:1545	B1	knapp	scarce • tight	Nedostatkový • Těsný	LAB
 b1:1546	B1	knattern	rattle	Chrastit	DE
 b1:1547	B1	kneifen	pinch	Štípnout	DE
 b1:1548	B1	kneten	knead	Hníst	DE
@@ -3909,7 +3909,7 @@ b1:1736	B1	Lautsprecher	a loudspeaker	Reproduktor	DE
 b1:1737	B1	Lawine	an avalanche	Lavina	DE
 b1:1738	B1	Lebenslauf	a CV	Životopis (CV)	DE
 b1:1739	B1	Leber	a liver	Játra	DE
-b1:1740	B1	Leberwurst	liver sausage	Játrová klobása	DE
+b1:1740	B1	Leberwurst	liver sausage	Jitrnice • Játrový salám	LAB
 b1:1741	B1	Leckerbissen	a delicacy	Pochoutka	DE
 b1:1742	B1	lediglich	merely	Pouze	DE
 b1:1743	B1	Leertaste	a space bar	Mezerník	DE
@@ -3937,7 +3937,7 @@ b1:1772	B1	Lidschatten	eye shadow	Oční stíny	DE
 b1:1773	B1	Liederbuch	a songbook	Zpěvník	LAB
 b1:1774	B1	Lieferschein	a delivery note	Dodací list	DE
 b1:1775	B1	Liefertermin	a delivery date	Termín dodání	DE
-b1:1776	B1	Lieferwagen	a delivery van	Malý nákladní vůz pro odvoz zboží	DE
+b1:1776	B1	Lieferwagen	a delivery van	Dodávka	LAB
 b1:1777	B1	liegen lassen	leave behind	Nechat (někde) • Zapomenout	LAB
 b1:1778	B1	Liegeplatz	a berth	Lůžko (ve vlaku nebo na lodi)	LAB
 b1:1779	B1	Liegestuhl	a deckchair	Lehátko	LAB
@@ -3983,7 +3983,7 @@ b1:1820	B1	Mailbox	a mailbox	E-mailová schránka	DE
 b1:1821	B1	Mais	maize	Kukuřice	DE
 b1:1822	B1	Maiskolben	a corncob	Kukuřičný klas	DE
 b1:1823	B1	Makler	an estate agent • a broker	Realitní makléř • Makléř	LAB
-b1:1824	B1	Makulatur	waste paper	Odpadový papír	DE
+b1:1824	B1	Makulatur	waste paper	Starý papír • Sběrový papír	LAB
 b1:1825	B1	Mal	a mark	Značka • Skvrna	LAB
 b1:1826	B1	Malerei	painting	Malířství	LAB
 b1:1828	B1	Mandel	an almond	Mandle	DE
@@ -4037,7 +4037,7 @@ b1:1876	B1	minderjährig	underage	Nezletilý	DE
 b1:1877	B1	Mine	a mine	Důl	DE
 b1:1878	B1	Mischung	a mixture	Směs	DE
 b1:1879	B1	miserabel	pitiful	Ubohý	DE
-b1:1880	B1	Misserfolg	a failure	Selhání	DE
+b1:1880	B1	Misserfolg	a failure	Neúspěch	LAB
 b1:1882	B1	mitführen	take along	Vzít s sebou	LAB
 b1:1883	B1	Mitgefühl	sympathy	Soucit	DE
 b1:1884	B1	Mitleid	pity	Lítost • Soucit	LAB
@@ -4114,7 +4114,7 @@ b1:1957	B1	nähren	nourish	Vyživovat • Živit	LAB
 b1:1958	B1	Naht	a seam	Šev	DE
 b1:1959	B1	Narbe	a scar	Jizva	DE
 b1:1960	B1	Narkose	anaesthesia	Narkóza • Anestezie	LAB
-b1:1962	B1	Naschwerk	confectionery	Cukroví	DE
+b1:1962	B1	Naschwerk	confectionery	Cukrovinky • Sladkosti	LAB
 b1:1963	B1	Nation	a nation	Národ	DE
 b1:1964	B1	nebenbei	incidentally	Mimochodem	DE
 b1:1965	B1	Nebenkosten	additional costs	Dodatečné náklady	DE
@@ -4395,7 +4395,7 @@ b1:2264	B1	reif	ripe • mature	Zralý	DE
 b1:2265	B1	reifen	ripen	Dozrávat	DE
 b1:2266	B1	Reihenfolge	a sequence	Pořadí	DE
 b1:2267	B1	Reim	a rhyme	Rým	DE
-b1:2268	B1	Reinemachen	cleaning	Čištění	DE
+b1:2268	B1	Reinemachen	cleaning	Úklid • Čištění	LAB
 b1:2270	B1	Reisegefährte	a travelling companion	Společník na cesty	DE
 b1:2271	B1	Reiseroute	an itinerary	Cestovní trasa	DE
 b1:2272	B1	Reisescheck	a traveller's cheque	Cestovní šek	DE
@@ -4514,7 +4514,7 @@ b1:2392	B1	Sauger	a teat	Savička (na kojeneckou láhev)	LAB
 b1:2393	B1	Säugling	an infant	Nemluvně	DE
 b1:2394	B1	Säule	a column	Sloup	DE
 b1:2395	B1	Saum	a hem	Lem	DE
-b1:2396	B1	säumen	hem	Lemovat	DE
+b1:2396	B1	säumen	hem	Obroubit • Lemovat	LAB
 b1:2397	B1	Säure	an acid	Kyselina	DE
 b1:2398	B1	Schachbrett	a chessboard	Šachovnice	DE
 b1:2399	B1	Schachspieler	a chess player	Šachista	DE
@@ -5829,7 +5829,7 @@ b2:140	B2	Bauchhöhle	an abdominal cavity	Břišní dutina	DE
 b2:141	B2	Baugelände	a building plot	Stavební pozemek	DE
 b2:142	B2	Baugrube	an excavation pit	Stavební jáma	DE
 b2:143	B2	Bauleiter	a site manager	Stavbyvedoucí	DE
-b2:144	B2	Baumschule	a tree nursery	Stromová školka	DE
+b2:144	B2	Baumschule	a tree nursery	Školka dřevin	LAB
 b2:145	B2	Bauwesen	construction	Stavebnictví	DE
 b2:146	B2	bebauen	cultivate • build on	Obdělávat • Zastavět	DE
 b2:148	B2	befallen	afflict • attack	Postihnout • Napadnout	LAB
@@ -5870,7 +5870,7 @@ b2:187	B2	Steuerberater	a tax consultant	Daňový poradce	DE
 b2:188	B2	berechtigen	entitle	Oprávnit	DE
 b2:189	B2	beredt	eloquent	Výmluvný	DE
 b2:190	B2	bereichern	enrich	Obohatit	DE
-b2:191	B2	Bergbau	mining	Těžební průmysl	DE
+b2:191	B2	Bergbau	mining	Hornictví • Těžba	LAB
 b2:193	B2	Bergmann	a miner	Horník • Uhelný horník	DE
 b2:195	B2	bersten	crack • burst	Popraskat • Roztrhnout se • Puknout	LAB
 b2:196	B2	berufen	appoint	Jmenovat	LAB
@@ -5899,7 +5899,7 @@ b2:226	B2	beurlauben	grant leave • suspend	Poskytnout dovolenou • Postavit m
 b2:227	B2	Beute	loot • prey	Lup • Kořist	LAB
 b2:229	B2	sich bewähren	prove oneself	Osvědčit se	DE
 b2:230	B2	bewährt	tried and tested	Osvědčený • Spolehlivý	LAB
-b2:232	B2	bewandert	well-versed	Zdatný • Kompetentní	DE
+b2:232	B2	bewandert	well-versed	Zběhlý • Znalý	LAB
 b2:233	B2	Bewässerung	irrigation	Zavlažování	LAB
 b2:234	B2	Bewerbung	a job application	Žádost o zaměstnání	LAB
 b2:235	B2	bewilligen	grant	Povolit • Přidělit • Udělit	DE
@@ -5962,7 +5962,7 @@ b2:294	B2	Brandanschlag	an arson attack	Žhářství	DE
 b2:295	B2	Brandmal	a burn mark • a burn scar	Vypálená značka • Jizva po popálení	DE
 b2:296	B2	Brandstifter	an arsonist	Žhář	DE
 b2:297	B2	Brandwunde	a burn	Popálenina	DE
-b2:298	B2	brauen	brew	Vařit pivo • Pivovarsky vařit	DE
+b2:298	B2	brauen	brew	Vařit pivo	LAB
 b2:299	B2	Brauerei	a brewery	Pivovar	DE
 b2:300	B2	Braunkohle	brown coal	Hnědé uhlí	DE
 b2:301	B2	Brettsegeln	windsurfing	Windsurfing	DE
@@ -6009,7 +6009,7 @@ b2:343	B2	dampfen	steam	Kouřit se • Pařit se	DE
 b2:344	B2	dämpfen	muffle • steam	Tlumit • Potlačit • Vařit v páře	LAB
 b2:345	B2	Dämpfer	a damper	Tlumič • Dusítko	DE
 b2:346	B2	Dampfheizung	steam heating	Parní vytápění	DE
-b2:349	B2	darlegen	set out • explain	Nastínit • Vysvětlit	DE
+b2:349	B2	darlegen	set out • explain	Vyložit • Vysvětlit	LAB
 b2:350	B2	Darlehen	a loan	Úvěr • Půjčka	DE
 b2:351	B2	Darm	an intestine	Střevo	DE
 b2:352	B2	Darminfektion	an intestinal infection	Střevní infekce	DE
@@ -6025,7 +6025,7 @@ b2:363	B2	Deck	a deck	Paluba lodi	DE
 b2:364	B2	Defekt	a defect	Technický nedostatek • Porucha	DE
 b2:365	B2	Defizit	a deficit • a shortage	Nedostatek • Schodek • Deficit	DE
 b2:366	B2	dehnbar	elastic • stretchy	Roztažitelný • Natahovací • Pružný	DE
-b2:368	B2	deinerseits	on your part	Z vaší strany	DE
+b2:368	B2	deinerseits	on your part	Z tvé strany • Z vaší strany	LAB
 b2:369	B2	deinetwegen	for your sake	Kvůli tobě	DE
 b2:371	B2	Delegierte	a delegate	Delegát	DE
 b2:376	B2	demütigen	humiliate	Ponížit	DE
@@ -6193,7 +6193,7 @@ b2:563	B2	Einklang	harmony	Soulad	DE
 b2:564	B2	einkleiden	clothe	Obléci • Odít	DE
 b2:565	B2	sich einlassen	get involved	Pouštět se do	DE
 b2:566	B2	einleiten	initiate	Uvést • Zahájit	DE
-b2:567	B2	einleuchten	make sense	Být srozumitelný • Být jasný	DE
+b2:567	B2	einleuchten	make sense	Dávat smysl • Být srozumitelný	LAB
 b2:568	B2	einliefern	bring in	Dopravit • Přivézt	DE
 b2:569	B2	einmachen	preserve • pickle	Konzervovat • Nakládat • Zavařovat	DE
 b2:572	B2	einrechnen	factor in	Započítat • Zahrnout	DE
@@ -6247,7 +6247,7 @@ b2:622	B2	entfallen	be omitted • slip one's mind	Být vynechán • Vypadnout 
 b2:623	B2	entfalten	unfold	Rozložit • Rozvinout • Rozvíjet	LAB
 b2:624	B2	sich entfalten	open up	Otevřít se • Rozvinout se • Uvolnit se	LAB
 b2:625	B2	entflammen	kindle	Zapálit • Zažehnout • Roznítit	LAB
-b2:626	B2	entführen	abduct	Odvést • Unést	DE
+b2:626	B2	entführen	abduct	Unést	LAB
 b2:627	B2	entgegnen	respond	Odpovědět	DE
 b2:628	B2	entgleisen	derail	Vykolejit	DE
 b2:629	B2	sich enthalten	abstain from	Zdržet se	DE
@@ -6286,7 +6286,7 @@ b2:666	B2	erdrücken	crush • overwhelm	Rozdrtit • Přemoci	LAB
 b2:667	B2	Erdrutsch	a landslide	Sesuv půdy	DE
 b2:668	B2	Erdsatellit	an artificial satellite	Umělá družice Země	DE
 b2:669	B2	Erdtrabant	a natural satellite	Přirozená družice	LAB
-b2:671	B2	erforschen	explore	Prozkoumat • Zjistit	DE
+b2:671	B2	erforschen	explore	Prozkoumat	LAB
 b2:672	B2	Erfrierung	frostbite	Omrzlina	DE
 b2:673	B2	sich ergeben	result • surrender	Vyústit • Vzdát se	DE
 b2:674	B2	ergiebig	fruitful • productive	Plodný • Výnosný • Vydatný	LAB
@@ -6488,7 +6488,7 @@ b2:896	B2	Geiselnahme	hostage-taking	Braní rukojmí	DE
 b2:897	B2	Geistliche	a cleric	Duchovní	DE
 b2:898	B2	gekünstelt	unnatural	Umělý • Nepřirozený	DE
 b2:899	B2	Geländelauf	a cross-country run	Přespolní běh	DE
-b2:900	B2	gelassen	calm • self-controlled	Klidný • Zdrženlivý	DE
+b2:900	B2	gelassen	calm • self-controlled	Klidný • Vyrovnaný	LAB
 b2:901	B2	geläufig	familiar • fluent	Známý • Běžný • Plynulý	DE
 b2:902	B2	gelaunt	in a good mood	Dobře naladěný	LAB
 b2:903	B2	Geldbuße	a fine	Pokuta	DE
@@ -6515,7 +6515,7 @@ b2:930	B2	genügsam	undemanding	Skromný	DE
 b2:931	B2	Genugtuung	satisfaction	Spokojenost	DE
 b2:932	B2	Gepäcknetz	a luggage rack	Síť na zavazadla	DE
 b2:933	B2	Gepäckwagen	a luggage van	Zavazadlový vůz	DE
-b2:934	B2	geraten	end up • turn out	Dostat se • Ocitnout se • Podařit se	DE
+b2:934	B2	geraten	end up • turn out	Dostat se • Ocitnout se • Dopadnout	LAB
 b2:935	B2	aufs Geratewohl	at random	Naslepo • Nazdařbůh	DE
 b2:936	B2	geräuschlos	silently	Tiše • Neslyšně • Bez hluku	DE
 b2:938	B2	gerinnen	clot • curdle	Srazit se • Zhrudkovatět	LAB
@@ -6523,7 +6523,7 @@ b2:939	B2	Gerippe	a skeleton	Kostra • Kostlivec • Kostra konstrukce	DE
 b2:940	B2	Gerüst	scaffolding	Lešení	DE
 b2:941	B2	Gesamtzahl	a total number	Celkový počet	DE
 b2:942	B2	Gesandte	an envoy	Vyslanec	LAB
-b2:943	B2	geschäftig	bustling	Aktivní • Čilý	DE
+b2:943	B2	geschäftig	bustling	Rušný • Čilý	LAB
 b2:944	B2	Geschehnis	an occurrence	Událost • Případ • Incident	DE
 b2:945	B2	Geschiedene	a divorcee	Rozvedený muž • Rozvedená žena	LAB
 b2:946	B2	Geschöpf	a creature	Tvor • Stvoření • Bytost	DE
@@ -6555,7 +6555,7 @@ b2:975	B2	Gewebe	a fabric • a tissue	Tkanina • Tkáň	DE
 b2:976	B2	Gewerbe	a trade	Řemeslo • Živnost	LAB
 b2:977	B2	gewieft	shrewd	Chytrý • Mazaný • Ostřílený	LAB
 b2:978	B2	gewissenlos	unscrupulous	Bez svědomí • Nečestný	DE
-b2:979	B2	Gewissheit	certainty	Jasnost • Jistota • Určitost	DE
+b2:979	B2	Gewissheit	certainty	Jistota • Určitost	LAB
 b2:980	B2	Gezeiten	tides	Příliv a odliv	DE
 b2:981	B2	gierig	greedy	Chamtivý • Nenasytný	LAB
 b2:982	B2	geldgierig	avaricious	Chtivý peněz	DE
@@ -6601,7 +6601,7 @@ b2:1023	B2	grausam	cruel	Krutý • Drsný	DE
 b2:1024	B2	gravierend	grave	Závažný • Vážný	LAB
 b2:1025	B2	Greis	an old man	Stařec	DE
 b2:1026	B2	grell	dazzling • glaring	Křiklavý • Oslnivý	DE
-b2:1027	B2	Grenzbeamte	a border guard	Důstojník pohraniční stráže	DE
+b2:1027	B2	Grenzbeamte	a border guard	Příslušník pohraniční stráže • Pohraničník	LAB
 b2:1028	B2	Grenzbezirk	a border district	Pohraniční oblast	DE
 b2:1029	B2	Grenzkonflikt	a border conflict	Hraniční konflikt	DE
 b2:1030	B2	Grenzverkehr	cross-border traffic	Přeshraniční doprava	LAB
@@ -6614,7 +6614,7 @@ b2:1036	B2	großmütig	magnanimous	Velkorysý • Ušlechtilý	DE
 b2:1037	B2	Gründonnerstag	Maundy Thursday	Zelený čtvrtek před Velikonocemi	DE
 b2:1038	B2	Grundrecht	a basic right	Základní právo	DE
 b2:1039	B2	Grundriss	a floor plan	Půdorys	LAB
-b2:1040	B2	Grußwort	a welcoming speech	Krátký formální projev	DE
+b2:1040	B2	Grußwort	a welcoming speech	Uvítací projev	LAB
 b2:1041	B2	Gummizug	elastic	Elastický pásek	DE
 b2:1042	B2	Gunst	goodwill	Přízeň • Náklonnost	DE
 b2:1043	B2	Günstling	a protégé	Oblíbenec • Chráněnec	DE
@@ -6627,7 +6627,7 @@ b2:1049	B2	Gütezeichen	a mark of quality	Značka kvality	DE
 b2:1051	B2	gutmütig	good-natured	Dobrosrdečný	DE
 b2:1052	B2	haaren	moult	Línat	DE
 b2:1053	B2	habsüchtig	covetous	Chamtivý • Hrabivý	LAB
-b2:1054	B2	Hafenbecken	a harbour basin	Přístavní vodní plocha	DE
+b2:1054	B2	Hafenbecken	a harbour basin	Přístavní bazén	LAB
 b2:1055	B2	Hafengebühr	port dues	Přístavní poplatek	DE
 b2:1056	B2	Hafengelände	a port area	Přístavní oblast	DE
 b2:1057	B2	Hahnenkamm	a cockscomb	Kohoutí hřebínek	DE
@@ -6684,7 +6684,7 @@ b2:1110	B2	Hetze	incitement	Podněcování • Štvaní	LAB
 b2:1111	B2	hetzen	incite • hound	Podněcovat • Štvát • Pronásledovat	LAB
 b2:1112	B2	heucheln	feign	Předstírat	LAB
 b2:1113	B2	Heuschnupfen	hay fever	Senná rýma	LAB
-b2:1115	B2	Hilfsaktion	an aid operation	Pomocná akce	DE
+b2:1115	B2	Hilfsaktion	an aid operation	Humanitární akce • Pomocná akce	LAB
 b2:1116	B2	Hilfsdienst	a relief service	Humanitární služba	LAB
 b2:1117	B2	hingeben	give away	Rozdat • Darovat	LAB
 b2:1118	B2	sich hingeben	abandon oneself to	Oddat se	LAB
@@ -6714,7 +6714,7 @@ b2:1142	B2	Höchstleistung	maximum performance	Nejvyšší výkon • Maximáln�
 b2:1143	B2	Hochverrat	high treason	Velezrada	DE
 b2:1144	B2	Hochwasser	a flood • a high water	Povodeň • Vysoká hladina vody	DE
 b2:1145	B2	hochwertig	high-quality	Vysoce kvalitní • Hodnotný	DE
-b2:1146	B2	Hohlmaß	a measure of capacity	Míra objemu	DE
+b2:1146	B2	Hohlmaß	a measure of capacity	Dutá míra • Jednotka objemu	LAB
 b2:1147	B2	Hohn	ridicule	Výsměch • Posměch	DE
 b2:1148	B2	Hölle	hell	Peklo	DE
 b2:1149	B2	holpern	jolt	Kodrcat se • Třást se • Trhnout sebou	LAB
@@ -6842,7 +6842,7 @@ b2:1280	B2	Mahnschreiben	a reminder letter	Upomínka • Upomínací dopis	DE
 b2:1281	B2	Manifest	a manifesto	Manifest	DE
 b2:1282	B2	manipulieren	manipulate	Manipulovat	DE
 b2:1283	B2	Manuskript	a manuscript	Rukopis	DE
-b2:1284	B2	Marine	a navy • a seascape	Válečné námořnictvo • Přímořská krajina	DE
+b2:1284	B2	Marine	a navy • a seascape	Válečné námořnictvo • Obraz mořské krajiny	LAB
 b2:1285	B2	Mark	marrow	Kostní dřeň	DE
 b2:1286	B2	Marketing	marketing	Marketing • Tržní činnost	DE
 b2:1287	B2	Marktlücke	a gap in the market	Mezera na trhu • Tržní nika	DE
@@ -6851,7 +6851,7 @@ b2:1289	B2	Marschall	a marshal	Maršál	DE
 b2:1290	B2	Marxismus	Marxism	Marxismus	DE
 b2:1291	B2	Maschinenbau	mechanical engineering	Strojírenství	DE
 b2:1292	B2	Maskenbildner	a make-up artist	Maskér • Vizážista	LAB
-b2:1293	B2	Massaker	a massacre	Krveprolití	DE
+b2:1293	B2	Massaker	a massacre	Masakr • Krveprolití	LAB
 b2:1294	B2	Massenware	mass-produced goods	Hromadně vyráběné zboží	LAB
 b2:1295	B2	maßlos	boundless	Nezměrný • Nekonečný	DE
 b2:1296	B2	Materialismus	materialism	Materialismus	DE
@@ -6956,7 +6956,7 @@ b2:1396	B2	observieren	keep under surveillance	Sledovat • Mít pod dohledem	LA
 b2:1397	B2	Obstbau	fruit growing	Ovocnářství	DE
 b2:1398	B2	Offenbarung	a revelation	Odhalení • Zjevení	LAB
 b2:1399	B2	offenherzig	frank	Upřímný	DE
-b2:1400	B2	Ökobauer	an organic farmer	Farmář, který vyrábí ekologicky čisté zemědělské produkty	DE
+b2:1400	B2	Ökobauer	an organic farmer	Ekologický zemědělec	LAB
 b2:1401	B2	Ökosystem	an ecosystem	Ekosystém	DE
 b2:1402	B2	Ölbohrung	an oil well	Ropný vrt	DE
 b2:1403	B2	Ölgewinnung	oil extraction	Těžba ropy	DE
@@ -6964,7 +6964,7 @@ b2:1404	B2	Ölraffinerie	an oil refinery	Ropná rafinérie	DE
 b2:1405	B2	Ölpest	an oil spill	Únik ropy • Znečištění ropou	LAB
 b2:1406	B2	Ölpflanze	an oil crop	Olejnina • Olejnatá rostlina	LAB
 b2:1407	B2	Olympiasieger	an Olympic champion	Vítěz olympijských her	DE
-b2:1408	B2	Operator	a computer operator	Specialista obsluhy velkých počítačů	DE
+b2:1408	B2	Operator	a computer operator	Operátor počítače	LAB
 b2:1409	B2	Opposition	opposition	Opozice	DE
 b2:1411	B2	Organempfänger	an organ recipient	Příjemce transplantovaného orgánu	DE
 b2:1412	B2	Organentnahme	organ retrieval	Odebrání orgánu	DE
@@ -6979,7 +6979,7 @@ b2:1420	B2	Pacht	a lease	Pronájem	DE
 b2:1421	B2	Pachtvertrag	a lease agreement	Nájemní smlouva	DE
 b2:1422	B2	pachten	lease	Pronajmout si	LAB
 b2:1423	B2	Palmsonntag	Palm Sunday	Květná neděle	LAB
-b2:1424	B2	Panzerglas	bulletproof glass	Pancéřové sklo	DE
+b2:1424	B2	Panzerglas	bulletproof glass	Neprůstřelné sklo	LAB
 b2:1427	B2	Parteibuch	a party membership card	Stranická legitimace	LAB
 b2:1428	B2	parteiisch	biased	Zaujatý	DE
 b2:1429	B2	parteilich	partisan	Stranický	LAB
@@ -7003,9 +7003,9 @@ b2:1446	B2	Philologie	philology	Filologie	DE
 b2:1447	B2	Philosophie	philosophy	Filozofie	DE
 b2:1448	B2	Pieper	a pager	Pager • Pípák	DE
 b2:1449	B2	pikiert	offended • indignant	Uražený • Dotčený • Pobouřený	DE
-b2:1450	B2	Pilotfilm	a pilot film	Úvodní film série	DE
+b2:1450	B2	Pilotfilm	a pilot film	Pilotní film	LAB
 b2:1451	B2	Pilotprojekt	a pilot project	Pilotní projekt	DE
-b2:1452	B2	Pilotsendung	a pilot episode	Úvodní pořad série	DE
+b2:1452	B2	Pilotsendung	a pilot episode	Pilotní díl	LAB
 b2:1453	B2	Pilotstudie	a pilot study	Pilotní studie	LAB
 b2:1454	B2	Plädoyer	a closing speech	Závěrečná řeč (u soudu)	LAB
 b2:1455	B2	Plateau	a plateau	Náhorní plošina	DE
@@ -7024,7 +7024,7 @@ b2:1468	B2	Preisträger	a prizewinner • a laureate	Držitel ceny • Laureát	
 b2:1469	B2	Presseagentur	a press agency	Tisková agentura	DE
 b2:1470	B2	Pressesprecher	a press officer • a press secretary	Tiskový tajemník	DE
 b2:1471	B2	Propaganda	propaganda	Propaganda	DE
-b2:1472	B2	propagieren	propagate	Propagovat	DE
+b2:1472	B2	propagieren	propagate	Šířit (myšlenky) • Propagovat	LAB
 b2:1473	B2	Prostitution	prostitution	Prostituce	DE
 b2:1474	B2	provisorisch	temporary	Provizorní • Dočasný • Na čas	DE
 b2:1475	B2	PS	horsepower	Koňská síla	DE
@@ -7059,7 +7059,7 @@ b2:1508	B2	Regelverstoß	a breach of the rules	Porušení pravidel	DE
 b2:1510	B2	Regenfront	a band of rain	Dešťové pásmo • Dešťová fronta	DE
 b2:1511	B2	Regung	a movement • an emotion	Pohyb • Emoce	LAB
 b2:1512	B2	regungslos	motionless	Bez hnutí	DE
-b2:1514	B2	Reifeprüfung	a school-leaving examination	Zkouška zralosti • Maturitní zkouška	DE
+b2:1514	B2	Reifeprüfung	a school-leaving examination	Maturitní zkouška • Maturita	LAB
 b2:1515	B2	Reifezeugnis	a school-leaving certificate	Maturitní vysvědčení	DE
 b2:1516	B2	reizbar	irritable	Snadno podrážděný	DE
 b2:1517	B2	relevant	relevant	Relevantní • Podstatný	LAB
@@ -7148,7 +7148,7 @@ b2:1608	B2	schutzlos	defenceless	Bezbranný	LAB
 b2:1609	B2	Schwankung	a fluctuation	Kolísání	DE
 b2:1610	B2	Schwarm	a swarm • a shoal	Roj • Hejno (ryb)	LAB
 b2:1611	B2	schwärmen	enthuse • rave	Nadchnout se • Horovat	LAB
-b2:1612	B2	Schwarzarbeit	undeclared work	Nelegální práce, za kterou se neplatí žádné daně	DE
+b2:1612	B2	Schwarzarbeit	undeclared work	Práce načerno • Nelegální práce	LAB
 b2:1613	B2	Schwarze	a Black person	Člověk s černou barvou pleti	DE
 b2:1614	B2	Schwarzmarkt	a black market	Černý trh	DE
 b2:1615	B2	Schwebebahn	a suspension railway	Závěsná dráha	DE
@@ -7270,7 +7270,7 @@ b2:1745	B2	Trauma	trauma	Trauma	DE
 b2:1746	B2	treffend	apt	Výstižný • Trefný	LAB
 b2:1747	B2	Tretmine	an anti-personnel mine	Protipěchotní mina	DE
 b2:1748	B2	treuherzig	open-hearted	Upřímný • Srdečný	DE
-b2:1749	B2	treulos	disloyal • unfaithful	Nevěrný • Nespolehlivý	DE
+b2:1749	B2	treulos	disloyal • unfaithful	Neloajální • Nevěrný	LAB
 b2:1751	B2	Triumphbogen	a triumphal arch	Vítězný oblouk	DE
 b2:1752	B2	Triumphzug	a triumphal procession	Triumfální průvod	DE
 b2:1753	B2	Trockenlegung	drainage	Odvodnění	DE
@@ -7289,7 +7289,7 @@ b2:1768	B2	überlassen	leave to	Přenechat • Ponechat (na někom)	LAB
 b2:1769	B2	Überlastung	overload	Přetížení	DE
 b2:1770	B2	Überlegung	a reflection	Přemýšlení • Zvažování • Rozvaha	DE
 b2:1771	B2	übermitteln	forward	Přeposlat • Předat dál	LAB
-b2:1772	B2	Übermüdung	overtiredness	Vyčerpání	DE
+b2:1772	B2	Übermüdung	overtiredness	Nadměrná únava	LAB
 b2:1773	B2	überschätzen	overestimate	Přeceňovat	DE
 b2:1774	B2	überschreiten	exceed	Překročit • Přesáhnout	LAB
 b2:1775	B2	übersichtlich	clearly laid out	Přehledný	DE
@@ -7321,7 +7321,7 @@ b2:1806	B2	unanständig	indecent • improper	Neslušný • Nepatřičný	LAB
 b2:1807	B2	unaufhörlich	incessant	Nepřetržitý • Neustálý	DE
 b2:1808	B2	unbarmherzig	pitiless	Krutý • Bezcitný	DE
 b2:1809	B2	unbebaut	uncultivated • undeveloped	Neobdělaný (o půdě) • Nezastavěný	LAB
-b2:1811	B2	unbegreiflich	incomprehensible	Nevyzpytatelný • Nepochopitelný	DE
+b2:1811	B2	unbegreiflich	incomprehensible	Nepochopitelný • Nesrozumitelný	LAB
 b2:1812	B2	unbegründet	unfounded	Bezdůvodný • Neopodstatněný	DE
 b2:1815	B2	unbemerkbar	imperceptible	Neznatelný	DE
 b2:1816	B2	unberechenbar	unpredictable	Nepředvídatelný • Nevypočitatelný	LAB
@@ -7330,7 +7330,7 @@ b2:1818	B2	unbestechlich	incorruptible	Neúplatný	DE
 b2:1819	B2	unbewusst	unconscious	Nevědomý • Bezděčný	LAB
 b2:1820	B2	undenkbar	unthinkable	Nepředstavitelný	DE
 b2:1821	B2	unentbehrlich	indispensable	Nezbytný • Nepostradatelný	DE
-b2:1822	B2	unentgeltlich	free of charge	Bez náhrady • Zdarma • Za nic	DE
+b2:1822	B2	unentgeltlich	free of charge	Bezplatný • Zdarma	LAB
 b2:1823	B2	unerhört	unheard-of	Neslýchaný	DE
 b2:1824	B2	unerträglich	unbearable	Nesnesitelný • Neúnosný	DE
 b2:1825	B2	Unfug	mischief	Neplecha • Lumpárna	LAB
@@ -7450,7 +7450,7 @@ b2:1957	B2	verwickeln	entangle • involve	Zamotat • Zaplést • Zatáhnout	L
 b2:1958	B2	verwirren	confuse • bewilder	Zmást • Poplést	LAB
 b2:1959	B2	Verwirrung	confusion	Zmatek • Zmatenost	LAB
 b2:1960	B2	verwöhnen	spoil • pamper	Rozmazlovat • Hýčkat	DE
-b2:1961	B2	verwundern	astonish	Způsobit údiv	DE
+b2:1961	B2	verwundern	astonish	Udivit	LAB
 b2:1962	B2	sich verwundern	be astonished	Divit se něčemu • Podivovat se	DE
 b2:1963	B2	Verwüstung	devastation	Devastace	DE
 b2:1964	B2	Verzeichnis	a directory	Adresář • Seznam	LAB
@@ -7458,7 +7458,7 @@ b2:1966	B2	sich verzögern	be delayed	Zpozdit se • Protahovat se	DE
 b2:1967	B2	verzollen	pay duty on	Proclít	DE
 b2:1968	B2	verzweifeln	despair	Zoufat si • Propadat zoufalství	DE
 b2:1969	B2	verzweifelt	desperate	Zoufalý • Beznadějný • Plný zoufalství	DE
-b2:1971	B2	Viehzucht	livestock farming	Chov zvířat	DE
+b2:1971	B2	Viehzucht	livestock farming	Chov dobytka	LAB
 b2:1972	B2	Vielfalt	diversity	Rozmanitost	DE
 b2:1973	B2	vielseitig	versatile	Všestranný	LAB
 b2:1974	B2	visuell	visual	Vizuální	DE
@@ -7518,7 +7518,7 @@ b2:2037	B2	Wegstrecke	a stretch of road	Úsek cesty • Úsek	DE
 b2:2038	B2	Wegwerfware	a disposable item	Jednorázový předmět	DE
 b2:2039	B2	Wehe	a drift	Závěj	LAB
 b2:2041	B2	Wehrpflicht	conscription	Branná povinnost • Povinná vojenská služba	DE
-b2:2043	B2	Weinbau	wine-growing	Vinařství	DE
+b2:2043	B2	Weinbau	wine-growing	Vinohradnictví	LAB
 b2:2044	B2	Weise	a wise man • a sage	Mudrc	DE
 b2:2045	B2	weitsichtig	long-sighted • far-sighted	Dalekozraký • Prozíravý	LAB
 b2:2046	B2	Welpe	a puppy	Štěně	DE
@@ -7633,7 +7633,7 @@ b2:2188	B2	Mission	a mission	Mise	DE
 b2:2189	B2	Deal	a deal	Dohoda	DE
 b2:2190	B2	worauf	on what	Na co	DE
 b2:2192	B2	hingehen	go there	Jít tam	DE
-b2:2194	B2	entschieden	determined	Rozhodný	DE
+b2:2194	B2	entschieden	determined	Odhodlaný • Rozhodný	LAB
 b2:2195	B2	Stopp	a stop	Zastavení	LAB
 b2:2196	B2	Prinz	a prince	Princ	DE
 b2:2197	B2	Prinzessin	a princess	Princezna	DE
@@ -7646,7 +7646,7 @@ b2:2205	B2	Wahnsinn	madness	Šílenství	DE
 b2:2206	B2	verflucht	cursed	Prokletý	DE
 b2:2207	B2	nee	nope	Ne	DE
 b2:2208	B2	Hintern	a bottom	Zadek	DE
-b2:2209	B2	Knast	a jail	Basa	DE
+b2:2209	B2	Knast	a jail	Vězení • Basa (hovorově)	LAB
 b2:2210	B2	Amerikaner	an American	Američan	DE
 b2:2211	B2	Meile	a mile	Míle	DE
 b2:2212	B2	absehen	predict	Předpovědět • Předvídat	LAB
@@ -7798,7 +7798,7 @@ b2:2397	B2	Cowboy	a cowboy	Kovboj	DE
 b2:2398	B2	Freak	an oddball	Podivín	DE
 b2:2399	B2	eigenartig	peculiar	Zvláštní	DE
 b2:2400	B2	Verlass	reliance	Spolehnutí	DE
-b2:2401	B2	Gebiss	a set of teeth	Chrup	DE
+b2:2401	B2	Gebiss	a set of teeth	Chrup • Zubní protéza	LAB
 b2:2404	B2	Bande	a gang	Banda	DE
 b2:2405	B2	Witwe	a widow	Vdova	DE
 b2:2407	B2	kichern	giggle	Chichotat se	DE
@@ -8083,7 +8083,7 @@ b2:2751	B2	Ausschau	a lookout	Hlídka • Pozorovatelna	LAB
 b2:2752	B2	Exemplar	a copy	Exemplář	DE
 b2:2754	B2	Heiligkeit	holiness	Svatost	DE
 b2:2755	B2	anschreien	shout at	Křičet na	DE
-b2:2756	B2	stellvertretend	deputy	Zástupný	DE
+b2:2756	B2	stellvertretend	deputy	Zastupující	LAB
 b2:2757	B2	Halluzination	a hallucination	Halucinace	DE
 b2:2758	B2	wiehern	neigh	Řehtat	DE
 b2:2759	B2	pennen	kip	Spát	DE
@@ -8762,7 +8762,7 @@ c2:93	C2	Wirtschaftsblockade	an economic blockade	Ekonomická blokáda	DE
 c2:94	C2	Bluttransfusion	a blood transfusion	Krevní transfuze	DE
 c2:95	C2	Computersimulation	a computer simulation	Počítačová simulace	DE
 c2:97	C2	Informationsdefizit	an information deficit	Informační deficit	DE
-c2:98	C2	Sittlichkeitsdelikt	an offence against public morals	Porušení morálních norem	DE
+c2:98	C2	Sittlichkeitsdelikt	an offence against public morals	Mravnostní delikt	LAB
 c2:99	C2	Rauschgiftdezernat	a drug squad	Oddělení pro boj s narkotiky	DE
 c2:100	C2	Dialektik	dialectics	Dialektika	DE
 c2:101	C2	Bereitschaftsdienst	an on-call service	Pohotovostní služba	DE

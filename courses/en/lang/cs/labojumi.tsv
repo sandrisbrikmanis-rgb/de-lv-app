@@ -39,6 +39,7 @@ a1:368	Tichý	F	potichu ir apstākļa vārds, te īpašības vārds
 a1:370	Poslední • Minulý	A	last week = minulý týden; vārdnīcā minulý = last (most recent)
 a1:377	Ležet • Nacházet se	P	„být položený” neveikls; vārdnīcā nacházet se = to be located
 a1:385	Veselý • Zábavný	R	trūka cheerful; vārdnīcā veselý = merry, jolly
+a1:390	Krát (např. třikrát)	2S	1. palīga šauba: „krát” viens pats izskatās pēc reizinājuma zīmes; piemērs iekavās parāda nozīmi „reize”; vārdnīcā time (instance or occurrence) = krát
 a1:391	Malovat • Natírat	P	vybarvovat = izkrāsot (zīmējumu); sienu krāsot = natírat, vārdnīcā natřít = to paint
 a1:394	Muž	N	man nav vīrs (manžel ir a1:728)
 a1:408	S	F	lielais sākumburts
@@ -63,6 +64,7 @@ a1:698	Hodiny • Hodinky	R	trūka watch; vārdnīcā hodinky = watch
 a1:699	Čas (okamžik nebo časový úsek)	F	slīpsvītra glosā
 a1:701	Ještě jednou • Znovu	P	once more = vēlreiz, atšķirt no again (a1:661 Znovu); ještě vārdnīcā ir, jednou ir a1:700
 a1:702	Odletět • Odjet	A	depart arī ar vilcienu, autobusu; vārdnīcā odjet = to depart
+a1:703	Označit křížkem	2S	zaškrtnout = atzīmēt ar ķeksīti (check), bet angļu vārds prasa krustiņu; vārdnīcā zaškrtnout = mark with a checkmark, křížek kā atzīme = check (mark); pats izteiciens vārdnīcā nav atrasts
 a1:705	Byt • Apartmán	P	apartment ir parasts dzīvoklis; vārdnīcā byt = apartment, flat
 a1:711	V zahraničí • Do zahraničí	P	angļu vārds ir apstākļa vārds; zahraničí vārdnīcā ir
 a1:733	Jízdenka • Lístek • Vstupenka	A	ticket arī pasākumiem; vārdnīcā lístek, vstupenka = ticket
@@ -70,6 +72,7 @@ a1:743	Zavřený • Zavřeno	F	te īpašības vārds; vārdnīcā zavřený = c
 a1:744	Otevřený • Otevřeno	F	te īpašības vārds; vārdnīcā otevřený = open
 a1:750	Člověk (obecně)	P	citādi izskatās kā person (a1:402 Člověk); obecný ir a2:33
 a2:5	Odevzdat • Předat	R	trūka hand over; vārdnīcā předat = to hand over
+a2:6	Domluvený • Domluveno	2S	te īpašības vārds, „domluveno” ir tikai izsauciens/īsā forma (sal. a1:743, a1:744); vārdnīcā domluvený = arranged
 a2:13	Zamknout	P	lock = aizslēgt ar atslēgu, uzavřít = noslēgt; vārdnīcā zamknout = to lock
 a2:15	Sestoupit • Ubytovat se v hotelu	R	trūka stay in a hotel; vārdnīcā ubytovat se = find lodging
 a2:16	Položit • Odpojit	R	trūka put down; vārdnīcā položit = put, odpojit = disconnect
@@ -100,9 +103,11 @@ a2:109	Jeden na druhém	P!	„na sebe navzájem” = viens uz otru (savstarpēji
 a2:112	Vyložit • Interpretovat	P	interpret = izskaidrot, ne saprast; vārdnīcā abi = interpret
 a2:116	Vyjít (o slunci) • Otevřít se	R	trūka rise; vārdnīcā vyjít = to rise (of celestial body)
 a2:118	Zvednout • Uschovat	R!	trūka keep; DUBL Uschovat; vārdnīcā tikai kā „deposit for safekeeping”
+a2:123	Rozepnout	2S	atpogāt = rozepnout, odepnout drīzāk atsprādzēt, noņemt; vārdnīcā rozepnout = to unbutton, odepnout nav
 a2:132	Záznam • Přijetí	R	trūka admission; vārdnīcā přijetí = acceptance, reception, sal. a2:133 admit = Přijmout
 a2:136	Rozrušit • Rozčílit	P!	upset arī apbēdināt, ne tikai dusmot; vārdnīcā rozrušený = upset, rozčílit = to anger
 a2:142	Vyskočit • Rozletět se	R!	trūka burst open; rozletět se (o dveřích) vārdnīcā nav
+a2:145	Rozmrazit • Rozmrznout	2S	NOZĪME: become or make unfrozen; rozmrazit ir tikai pārejošs (atkausēt), trūkst „atkust”; vārdnīcā rozmrznout = to unfreeze
 a2:146	Zadat • Nanést	R	trūka assign; vārdnīcā zadat = to assign, nanést = to apply
 a2:147	Objevit se	P	vystupovat = uzstāties; vārdnīcā objevit se = to appear
 a2:167	Průkaz totožnosti	P	průkaz viens pats ir jebkura apliecība; vārdnīcā totožnost = identity
@@ -147,8 +152,10 @@ a2:421	Vzpomínka	N	paměť = atmiņas spēja, te kaut kas atcerēts; NOZĪME
 a2:423	Rozpoznat • Uvědomit si	R	trūka realise; Bibl.
 a2:428	Dosáhnout • Stihnout	R	trūka catch = paspēt; Bibl. stihnout
 a2:432	Očekávat	N	čekat pirmkārt ir gaidīt (wait); NOZĪME „not wait”
+a2:438	Štítek • Etiketa	2S	„Štítek produktu” ir burtisks salikums, tā nesaka; Bibl. label = štítek, etiketa
 a2:444	Přihrádka • Školní předmět	R	trūka mācību priekšmets; Bibl. předmět 3
 a2:446	Nit • Vlákno	A	šujamais diegs = nit; Bibl. thread
+a2:452	Cesta • Jízda	2S	trip vispirms = ceļojums, brauciens (cesta), „jízda” ir tikai pats brauciens (ride); Bibl. cesta = journey (trip)
 a2:457	Skládat • Přehýbat	P!	ohýbat = liekt; fold = locīt (přeložit, přehýbat); Bibl. fold = přeložit, přehýbat tikai rakstība
 a2:463	Farma • Statek	A	arī lauku saimniecība; Bibl. farm = statek
 a2:474	Pole (zemědělské)	P	b1:353 tā pati glosa „Pole” ar citu nozīmi (joma); Bibl. zemědělský
@@ -183,6 +190,7 @@ a2:647	Domov • Útulek	R!	trūka shelter; Bibl. útulek (dzīvnieku patversme)
 a2:650	Jasný • Světlý	R	trūka light = gaišs (krāsa); Bibl. světlý
 a2:656	Nádherný • Báječný	P	vynikající = izcils; marvellous = brīnišķīgs; Bibl. wonderful = báječný
 a2:670	Upadnout	P!	par cilvēku, kas pakrīt; Bibl. dod tikai „pagrimt”
+a2:671	Vzadu	2S	parastais apstākļa vārds „aizmugurē” (pāris ar a2:1539 Vpředu); „v zadní části” saprotams, bet smags; Bibl. vzadu = at the back part
 a2:675	Pozemní hokej	P	hokej vien = hokejs uz ledus; Bibl. field hockey
 a2:700	Svačina • Občerstvení	P!	„snack” čehu rakstībā nav; Bibl. snack = svačina, „občerstvení” tikai rakstība
 a2:701	Obrovský • Nesmírný	P	„velmi velký” par vāju; Bibl. nesmírný = immense
@@ -228,10 +236,12 @@ a2:984	Další • Příští	A	laikā nākamais = příští; Bibl. next
 a2:988	Nehet • Hřebík	R	trūka nagla; Bibl.
 a2:994	Potravina	F	vienskaitlis; Bibl. foodstuff
 a2:1023	Okamžitě • Ihned	P	teď = tagad; Bibl. instantly
+a2:1028	Využít • Využívat	2S	NOZĪME „izmantot savā labā” = využít; „používat” = lietot vispār; Bibl. využít = make use of, take advantage of
 a2:1031	Horní	F	„Ten” lieks; Bibl. upper = horní
 a2:1035	Kamna • Pec	P	trouba = cepeškrāsns; te apkures krāsns; Bibl. stove
 a2:1038	Olej • Ropa	A	arī nafta; Bibl. oil = ropa
 a2:1043	Uklizený • Pořádný	A	tidy = uklizený; Bibl.
+a2:1053	Papírový kelímek	2S	ierastais nosaukums ir „papírový kelímek”; „kartonový” saprotams, bet retāks; Bibl. papírový = made of paper, kelímek = disposable cup
 a2:1056	Parkovací místo • Parkoviště	R	trūka car park; Bibl.
 a2:1077	Náplast • Dlažba	R	trūka paving; Bibl. dlažba
 a2:1124	Radit • Hádat	R	trūka guess; Bibl.
@@ -321,6 +331,7 @@ b1:96	Žíla • Céva	R	trūka „blood vessel”; vārdnīca: céva = blood ve
 b1:98	Adresovat • Napsat adresu	P	„oslovit” = uzrunāt (tas ir b1:3384); vārdnīca: adresovat = to address
 b1:106	Pohotovost • Ambulance	R	trūka „emergency department”; vārdnīca: pohotovost = emergency department
 b1:116	Spojit • Propojit	P	„navázat” = piesiet, uzsākt; vārdnīca: propojit = to connect, link
+b1:122	Přiložený • V příloze	2S	angļu vārds ir īpašības vārds, „v příloze” = pielikumā (apstākļa vārds); vārdnīca: enclosed = přiložený
 b1:144	Značný	P	„pozoruhodný” = ievērības cienīgs; vārdnīca: značný = considerable
 b1:148	Naznačit	P	„dát nápovědu” = palīdzēt uzminēt; vārdnīca: naznačit = to hint at something
 b1:151	Urážlivý • Neslušný	P	trūka galvenās nozīmes „aizskarošs”; vārdnīca: urážlivý = offensive
@@ -353,6 +364,7 @@ b1:326	Krytina • Povlak	P!	„pokrytí” = pārklājums (tīkla, tēmas); te 
 b1:329	Zabírat (místo, čas)	P	aizņemt vietu, laiku; „obsadit” = ieņemt; vārdnīca: zabrat = to take
 b1:352	Probrat • Prodiskutovat	P	pārejošs, kā talk over; vārdnīca: probrat = to talk sth over
 b1:353	Obor • Oblast	P	„pole” = tīrums (a2:474); te joma; vārdnīca: obor, oblast
+b1:358	Z kopce • Dolů	2S	„dolů” vien = lejup, uz leju (down); pāris ar b1:359 „Do kopce”; vārdnīca: dolů = down, kopec = hill (savienojums nav pārbaudīts)
 b1:360	Horská železnice	N	„lanovka” = trošu ceļš; vārdnīca: železnice = railway
 b1:370	Celebrita • Slavná osobnost	P	„sláva” = slava; te cilvēks; vārdnīca: celebrita = celebrity
 b1:375	Získat • Obstarat	P	vārdnīca: získat = to obtain
@@ -387,6 +399,7 @@ b1:570	Prostřít stůl	P	„krýt” = segt; vārdnīca: prostřít = to set (d
 b1:576	Pomník • Památník	P	vārdnīca: monument = pomník, památník; „památka” = kultūras piemineklis, piemiņa
 b1:612	Droga	F	vienskaitlis; vārdnīca: droga = drug
 b1:624	Nepořádek • Zmatek	P	vārdnīca: nepořádek = mess
+b1:655	Majetek • Vlastnictví	2S	te lieta, kas pieder (something owned); „vlastnictví” vispirms = īpašumtiesības (ownership); vārdnīca: majetek = possession, property
 b1:660	Nadechnout se • Vdechnout	P	„inhalovat” = medicīniski inhalēt; vārdnīca: nadechnout se = to inhale
 b1:661	Jednosměrná ulice • Jednosměrka	P!	street = iela; vārdnīca: jednosměrný, one-way street = jednosměrka
 b1:662	Zahrnutý • Započítaný	P	īpašības vārds, ne prievārds „včetně”; DUBL Započítaný, Zahrnutý
@@ -416,6 +429,7 @@ b1:767	Spatřit • Zahlédnout	P	„vidět” = redzēt; vārdnīca: spatřit, 
 b1:775	Vynalézt	P	„vymyslet” = izdomāt; vārdnīca: vynalézt = to invent
 b1:788	Uchopit • Zmocnit se	A	DUBL Zmocnit se; vārdnīca: zmocnit se = to seize
 b1:795	Prohlášení	P	„vysvětlení” = paskaidrojums; vārdnīca: prohlášení = declaration
+b1:812	Dobýt	2S	„dobývat” (nepabeigtais veids) var saprast kā „mēģināt iekarot”; vārdnīca: dobýt = to conquer (perfective)
 b1:824	Výnos	N	„zisk” = peļņa (profit); vārdnīca: výnos = yield
 b1:831	Rozšířit • Rozšířit se	A	angļu vārds ir arī nepārejošs; vārdnīca: rozšířit se = to expand
 b1:835	Vytvářet • Vyrábět	P	vārdnīca: vytvářet = to generate
@@ -434,11 +448,13 @@ b1:923	Cestující v letadle	F	kvadrātiekavas liekas
 b1:929	Následek	F	vienskaitlis; vārdnīca: následek = consequence
 b1:948	Neznámý člověk • Cizí člověk	P	„cizinec” = ārzemnieks; vārdnīca: neznámý = stranger, cizí = unfamiliar
 b1:951	Hltat • Žrát	P	vārdnīca: hltat = to devour; „žrát” vien ir rupjš
+b1:953	Pokojný • Klidný	2S	„mírumilovný” = miermīlīgs (inclined to peace); te mierīgs, bez vardarbības; vārdnīca: pokojný = peaceful (not disturbed by strife), klidný = peaceful (calm)
 b1:961	Vedoucí • Průvodce	R	trūka „guide”; vārdnīca: průvodce = guide (cilvēks un grāmata)
 b1:962	Vedení	P	„řízení” = stūrēšana, vadība (management); vārdnīca: vedení = leadership
 b1:973	Dar • Nadání	A	trūka „dāvana”; vārdnīca: dar = gift, nadání = talent
 b1:981	Kreveta	F	vienskaitlis; vārdnīca: kreveta = shrimp
 b1:1002	Svázaný • Vázaný (o knize)	A	trūka „iesiets”; vārdnīca: vázaný = bound
+b1:1006	Bezohledný • Bezmyšlenkovitý	2S	trūka nozīmes „nedomā par citiem”; „bezmyšlenkovitý” vairāk = mehānisks, bez domāšanas; vārdnīca: bezohledný = thoughtless, inconsiderate
 b1:1021	Naplněný • Plněný	R	trūka „stuffed” (ēdiens); vārdnīca: plněný = filled
 b1:1037	Duchovní • Duševní	R	trūka „spiritual”; vārdnīca: duchovní = spiritual, duševní = mental
 b1:1051	Protivný • Zlý	P	„nečestný” = negodīgs; vārdnīca: nasty = protivný; DUBL Zlý
@@ -452,6 +468,7 @@ b1:1109	Navyknout (někoho na něco)	P!	accustom = pieradināt kādu; zvyknout s
 b1:1117	Lesknout se	P	zářit = spoži starot; te maigs spīdums no pulētas virsmas; meklet: lesknout se = to gleam
 b1:1143	Krupice	P	manna = Bībeles manna, čehiski putraimi tā nav (latviešu/vācu kalks); meklet: semolina → krupice
 b1:1146	Dřevěné uhlí	P	LV MAINĪTS; meklet: charcoal → dřevěné uhlí
+b1:1161	Kroupy (obilné)	2S	ŠAUBA: vārds der (kroupy = arī graudu putraimi), bet bez precizējuma sakrīt ar b1:1175 Kroupy = krusa; krupice = semolina (b1:1143), tāpēc neder; meklet: kroupy → tikai hail, graudu nozīme vārdnīcā nav apstiprināta
 b1:1165	Panství • Velkostatek	P	vlastnictví = īpašumtiesības; te liels lauku īpašums; meklet: panství = manor (landed estate), velkostatek = large estate
 b1:1169	Pramen vlasů	P	chomáč = kušķis, pika (tuft); meklet: pramen = strand
 b1:1170	Sekaná	P	cepetis (pečeně) nav precīzi, parastais vārds ir sekaná; meklet: meatloaf → sekaná
@@ -476,15 +493,18 @@ b1:1330	Překážka	P	bariéra = norobežojums; sacensību barjera = překážka
 b1:1333	Hlídat • Střežit	P	chránit = aizsargāt (protect); meklet: hlídat = to watch, to guard, střežit = to guard
 b1:1339	Z její strany • Z jejich strany	R	trūka „for their part“; LV tāpat
 b1:1340	Ilegální • Nezákonný	A	otra parastā nozīme; meklet: illegal → nezákonný
+b1:1359	V důsledku	2S	as a result of = kaut kā rezultātā; kvůli = dēļ (because of); meklet: důsledek = consequence, result
 b1:1368	Vlast • Domovská země	P	vnitrozemí = iekšzeme tālu no jūras (inland); meklet: vlast = homeland, domovský = home
 b1:1371	Uvnitř • Během	A	trūka laika nozīmes; DUBL: Během; meklet: within → během
 b1:1379	Prosebný • Úpěnlivý	N!	naléhavý = steidzams (urgent); meklet: prosebný = pleading, úpěnlivý tikai rakstība
 b1:1382	Funkční • V provozuschopném stavu	P	nepoškozený = nebojāts; te darba kārtībā; DUBL; meklet: funkční = in good working order
+b1:1405	Loviště	2D	lovecký areál ir vārdkopa no areál (= teritorija ar ēkām, campus); parastais vārds; meklet: loviště = hunting ground
 b1:1436	Právník • Advokát	A	lawyer = arī advokāts; DUBL; meklet: lawyer → advokát
 b1:1444	Kádr • Sestava (týmu)	P!	složení = sastāvs (no kā sastāv), nevis komanda; meklet: cadre → kádr, sestava = line-up, team; kádr sporta nozīmē nav apstiprināts
 b1:1446	Holý • Plešatý	R	trūka bald (bez matiem); meklet: bald → plešatý
 b1:1455	Pokojík • Komora	P	pokoj = istaba vispār (room); te maza istabiņa; meklet: pokojík (no pokoj), komora = chamber, boxroom
 b1:1466	Advokátní kancelář	P!	kancelář ir jebkurš birojs; te advokātu birojs; meklet: advokátní tikai rakstība
+b1:1471	Skrovný	2S	meagre = trūcīgs, neliels daudzumā; nuzný vairāk par nabadzīgiem apstākļiem; meklet: skrovný = scanty, sparse, meagre
 b1:1478	Kartotéční lístek	P!	indexová karta = kalks; meklet: kartotéční, lístek; vārdkopa nav apstiprināta
 b1:1486	Hrát bowling	P!	kuželky = ķegļi (9), bowling = boulings (tenpin); meklet: bowling tikai rakstība
 b1:1492	Zárodek • Klíček	R	trūka sprout; meklet: klíček = embryo, germ
@@ -498,6 +518,7 @@ b1:1516	Podařit se • Vyjít	P!	uspět saka par cilvēku; te lieta izdodas; me
 b1:1517	Vyjasnit • Objasnit	P	zjistit = uzzināt (find out); meklet: clarify → vyjasnit, objasnit
 b1:1531	Svěrka • Svorka	R	trūka terminal (elektrības spaile); meklet: svorka = clamp, terminal
 b1:1540	Trhlina • Rozkol	P	mezera = atstarpe (b1:1806 gap); te plaisa, arī starp cilvēkiem; meklet: rift → trhlina, rozkol = schism, split
+b1:1545	Nedostatkový • Těsný	2S	pirmais angļu vārds ir scarce; nedostatečný = nepietiekams (insufficient); meklet: scarce → nedostatkový, vzácný
 b1:1550	Šustit • Šelestit	P!	praskat = sprakšķēt (vācu knistern); meklet: rustle → šustit, šelestit tikai rakstība
 b1:1566	Kolona	P	sloupec = tabulas aile (b1:2661); te transporta vai gājēju kolonna; meklet: kolona = queue, traffic jam
 b1:1602	Šetřicí dieta	F!	mērķa īpašības vārds uz -icí; šetřící = „kas pašlaik taupa“; jāpārbauda normā (arī vai ir nosaukums „šetřící dieta“)
@@ -515,9 +536,11 @@ b1:1689	Přitulit se	P	mazlit se = mīļoties, glāstīties; snuggle up = piekļ
 b1:1704	Skladovat	P	uložit = nolikt, saglabāt (b2:580 dati); te glabāt noliktavā; meklet: skladovat = to store
 b1:1718	Venkovská silnice	P	silnice = ceļš vispār; te lauku ceļš; meklet: venkovský = rural
 b1:1726	Nenucený	F	īpašības vārds jādod vīriešu dzimtē; meklet: nenucený = casual
+b1:1740	Jitrnice • Játrový salám	2S	ŠAUBA: játrová klobása ir burtisks salikums; meklet: liverwurst → jitrnice, játrový = liver-made; ziežamā desa = játrový salám (vārdkopa vārdnīcā nav)
 b1:1747	Učení • Učňovská příprava	R!	výuka = mācīšana skolā; trūka doctrine un apprenticeship; meklet: učení = teaching, učňovský tikai rakstība
 b1:1764	Čitelný	F	īpašības vārds jādod vīriešu dzimtē; meklet: legible → čitelný
 b1:1773	Zpěvník	P	parastais vārds; meklet: songbook → zpěvník
+b1:1776	Dodávka	2D	bija skaidrojums (malý nákladní vůz pro odvoz zboží), ne vārds; meklet: dodávka = van (vehicle used for carrying goods)
 b1:1777	Nechat (někde) • Zapomenout	P	nechat ležet = kalks no vācu liegen lassen; leave behind = atstāt, aizmirst; meklet: zapomenout
 b1:1778	Lůžko (ve vlaku nebo na lodi)	P	místo k ležení = vieta, kur gulēt (kalks no Liegeplatz); meklet: berth → lůžko
 b1:1779	Lehátko	P	lenoška = dīvāns, atpūtas krēsls istabā; meklet: deck chair → lehátko
@@ -527,10 +550,12 @@ b1:1814	Hubený • Libový	A	NOZĪME min arī gaļu; hubený par gaļu nesaka; 
 b1:1815	Magie • Kouzlo	A	DUBL: Kouzlo; W: kouzla
 b1:1818	První máj • Svátek práce	P!	oslava = svinības; May Day = svētku diena; lielie burti jāpārbauda normā
 b1:1823	Realitní makléř • Makléř	R!	estate agent = nekustamo īpašumu mākleris; meklet: broker → makléř, realitní tikai rakstība
+b1:1824	Starý papír • Sběrový papír	2S	ŠAUBA: odpadový papír čehiski nav parasts (slovakisms, čehu īpašības vārds ir odpadní); meklet: odpadní = waste, wastepaper → makulatura; vārdkopas vārdnīcā nav
 b1:1825	Značka • Skvrna	P	znamení = zīme, signāls, zīme no debesīm; te uzlikta zīme vai plankums; meklet: skvrna = spot; W: mark → značka
 b1:1826	Malířství	P	malování = krāsošana, zīmēšana kā process; te glezniecība; meklet: painting → malířství
 b1:1858	Opakovaný	P	několikanásobný = daudzkārtējs (multiple); meklet: opakovaný = repeated
 b1:1860	Pokud jde o mě • Kvůli mně	R!	trūka „as far as I'm concerned“; vārdkopa vārdnīcā nav
+b1:1880	Neúspěch	2S	NOZĪME: lack of success; selhání = atteice, nespēja izdarīt; meklet: neúspěch = failure (state opposite of success)
 b1:1882	Vzít s sebou	P	mít s sebou = būt līdzi (stāvoklis); take along = paņemt līdzi; meklet: vzít = to take
 b1:1884	Lítost • Soucit	P	pity = žēlums; soucit viens pats ir b1:1883 sympathy; meklet: pity → lítost
 b1:1890	Šikana	P	psychoteror = tikai psihisks terors; meklet: bullying → šikana
@@ -540,6 +565,7 @@ b1:1934	Důkladně si prohlížet	P	trūka „ļoti rūpīgi“; meklet: důklad
 b1:1947	Ověřit	P	zkontrolovat = pārbaudīt (check); meklet: verify → ověřit
 b1:1957	Vyživovat • Živit	P	krmit = barot (feed); meklet: nourish → živit, vyživovat
 b1:1960	Narkóza • Anestezie	A	DUBL: Anestezie; meklet: anestezie = anesthesia
+b1:1962	Cukrovinky • Sladkosti	2S	cukroví mūsdienās galvenokārt = (Ziemassvētku) cepumi; saldumi kā grupa = cukrovinky, sladkosti; meklet: sladkost = candy, sweet (= cukrovinka)
 b1:1978	Novina • Zpráva	P	novinka = jaunums, jauns izstrādājums (b1:1977 novelty); meklet: novina = piece of news
 b1:1992	Nouze • Těžkosti	P	nedostatek = lack (b1:1829); te grūti apstākļi; meklet: hardship → těžkost, nouze = necessity
 b1:2001	Zbytečný • Neužitečný • Marný	A	marný = tikai veltīgs; DUBL: Zbytečný; meklet: useless → zbytečný, neužitečný
@@ -576,6 +602,7 @@ b1:2231	Oloupit • Ukrást	R	trūka steal; DUBL: Ukrást; meklet: steal → ukr
 b1:2234	Vyklidit • Uvolnit	R	trūka „iztukšot, novākt“; meklet: vyklidit = to clear out
 b1:2246	Redaktor • Editor	P	editor vispirms = teksta programma; cilvēks avīzē = redaktor; meklet: editor (person) → redaktor
 b1:2253	Liják • Průtrž mračen	P	přeháňka = īslaicīgs lietus (shower); meklet: downpour → liják; průtrž tikai rakstība
+b1:2268	Úklid • Čištění	2S	domāta uzkopšana (LV, vācu Reinemachen); čištění = tīrīšana; meklet: úklid = cleaning, cleanup
 b1:2275	Trhat • Roztrhnout se	P	prasknout = pārsprāgt, ieplīst (burst b1:2122); meklet: tear, rip → roztrhnout
 b1:2277	Jízda na koni • Jezdectví	P	jezdecké sporty = sporta veidu grupa; te jāšana; meklet: jízda = ride, jezdectví = equestrianism
 b1:2283	Rekordér • Magnetofon	R	trūka a tape recorder; meklet: tape recorder → magnetofon
@@ -600,6 +627,7 @@ b1:2370	Objektivní • Věcný	R	trūka objective; Vikivārdnīca: objektivní
 b1:2372	Sít	F	mūsdienu nenoteiksme; Vikivārdnīca: sow = sít
 b1:2384	Záchranář	P	zdravotník ir jebkurš mediķis; Vikivārdnīca: záchranář = paramedic
 b1:2392	Savička (na kojeneckou láhev)	P!	dudlík = māneklis; savička: tikai rakstība
+b1:2396	Obroubit • Lemovat	2S	apvīlēt drēbes malu ir „obroubit”; „lemovat” Vikivārdnīcā pie hem ir nozīmē „ieskaut, apņemt”; „obroubit” vārdnīcā tikai rakstība (cs_CZ ir)
 b1:2404	Slupka • Kůra	P	kůra = miza vai citrusa miza; Vikivārdnīca: peel = slupka, kůra
 b1:2409	Hejno • Stádo	P	zástup = cilvēku pūlis; Vikivārdnīca: flock = hejno, stádo
 b1:2416	Divadelní hra	P	luga, ne izrāde; Vikivārdnīca: play = hra
@@ -796,6 +824,7 @@ b2:120	Ocenit • Vyznamenat • Vynikat	F	lielais burts; esošie vārdi
 b2:121	Ocenění • Vyznamenání	F	lielais burts, secība pēc angļu vārdiem award, decoration; esošie vārdi
 b2:124	Zkrotit • Ovládnout	F	lielais burts; esošie vārdi
 b2:139	Stavební úvěr	P	construction loan = būvniecības kredīts, ne tikai būvdarbu sākšanai; Biblioteka CS
+b2:144	Školka dřevin	2S	ŠAUBA: „stromová školka” ir saprotams, bet nav ierastais termins; „lesní školka” mūsdienās parasti ir bērnudārzs mežā, tāpēc neder; vārdnīcā salikteņa nav, pēc valodas izjūtas
 b2:148	Postihnout • Napadnout	P	afflict = piemeklēt, přijít = atnākt; Biblioteka CS
 b2:149	Zabývat se • Řešit	P	domāts nodarboties ar tematu; Biblioteka CS
 b2:150	Povýšení	N	doručení, přeprava = piegāde, pārvadāšana; esošie vārdi
@@ -811,6 +840,7 @@ b2:170	Starší • Pokročilého věku	P	elderly ir pieklājīgs vārds; Biblio
 b2:172	Znovu potvrdit	P	trūka „vēlreiz”; Biblioteka CS
 b2:181	Zavalitý • Obtloustlý	P	statný = stalts, spēcīgs, nav stout (resns); Biblioteka CS
 b2:182	Exponovat • Osvítit	P	filmu eksponē; vystavit = izstādīt; Biblioteka CS
+b2:191	Hornictví • Těžba	2S	mining kā nozare un darbība; „těžební průmysl” = ieguves rūpniecība, šaurāk; Biblioteka CS (hornictví, těžba = mining)
 b2:195	Popraskat • Roztrhnout se • Puknout	F	bija 4 varianti; esošie vārdi
 b2:196	Jmenovat	N	pozvat = uzaicināt, angļu vārdam nav; esošie vārdi
 b2:198	Spočívat na • Zakládat se na	F	pirmajam vārdam trūka prievārda; esošie vārdi
@@ -827,6 +857,7 @@ b2:225	Podvod • Klamání	F	bija 4 varianti; esošie vārdi
 b2:226	Poskytnout dovolenou • Postavit mimo službu	P!	suspend = atstādināt, uvolnit = atbrīvot; tikai rakstība cs_CZ: postavit mimo službu (izteiciens)
 b2:227	Lup • Kořist	N	zisk = peļņa, trofej neder; Biblioteka CS
 b2:230	Osvědčený • Spolehlivý	N	bezpečný = drošs (nav bīstams), nav tried and tested; esošie vārdi
+b2:232	Zběhlý • Znalý	2S	well-versed = labi pārzinošs; zdatný = spējīgs; Biblioteka CS (zběhlý = versed, zdatný = able, capable)
 b2:233	Zavlažování	N	sistēma nav irrigation; esošie vārdi
 b2:234	Žádost o zaměstnání	P	domāts darba pieteikums; Biblioteka CS
 b2:239	Vztah • Spojitost	N	kryt = pārsegs, angļu vārdam nav; poměr = attiecība skaitļos, romāns; Biblioteka CS
@@ -841,6 +872,7 @@ b2:271	Hloupý • Pitomý • Idiotský	N	šílený, slabomyslný neder; Biblio
 b2:279	Silné krvácení	P	ne tikai no mutes vai deguna; Biblioteka CS
 b2:280	Usazenina • Sediment	N	spodina, kvasnice (raugs) neder; Biblioteka CS
 b2:292	Škoda způsobená požárem	P	damage = škoda, ztráta = zudums; Biblioteka CS
+b2:298	Vařit pivo	2D	„pivovarsky vařit” ir kalks, čehiski tā nesaka; Biblioteka CS (vařit = to brew about beer)
 b2:311	Držadlo • Ramínko na šaty	N	obruč, třmen angļu vārdam nav; esošie vārdi
 b2:320	Ručit za • Zaručit se za	P	vouch for = galvot par kādu, zaručit = garantēt; Biblioteka CS
 b2:321	Občanský • Měšťanský • Buržoazní	F	viens vārds bija divreiz; esošie vārdi
@@ -848,8 +880,10 @@ b2:322	Chaotický člověk	P	nepořádný = nekārtīgs; Biblioteka CS
 b2:341	Stmívat se • Šeřit se • Svítat	F	bija 4 varianti; esošie vārdi
 b2:342	Soumrak • Šero • Svítání	F	bija 4 varianti; esošie vārdi
 b2:344	Tlumit • Potlačit • Vařit v páře	F	bija 5 varianti; dusit = sautēt; esošie vārdi
+b2:349	Vyložit • Vysvětlit	2S	set out = izklāstīt; nastínit = ieskicēt īsumā; Biblioteka CS (nastínit = to sketch briefly)
 b2:356	Soubor	P	domāts datora fails; kartotéka = kartīšu kartotēka; Biblioteka CS
 b2:360	Prachové peří	P	domātas mīkstās spalvas; chmýří = pūkas; Biblioteka CS
+b2:368	Z tvé strany • Z vaší strany	2D	LV „no tavas puses”, b2:369 ir „tobě”; NOTEIKUMI: you = ty; „z vaší” ir tikai daudzskaitlis vai pieklājības forma
 b2:377	Představitelný • Myslitelný • Možný	P	domnělý = šķietams; Biblioteka CS
 b2:381	Ten (který) • Ta (která)	A	abas dzimtes; DUBL; Biblioteka CS
 b2:383	Výklad • Interpretace • Vysvětlení	F	viens vārds bija divreiz; esošie vārdi
@@ -893,6 +927,7 @@ b2:544	Dovoz • Import • Dovážení	F	bija 4 varianti; esošie vārdi
 b2:545	Zákaz dovozu	P	ban = aizliegums, ne blokāde; Biblioteka CS
 b2:549	Dorazit • Přijít • Srazit se	N	souhlasit, vsadit se neder; esošie vārdi
 b2:550	Důkladný • Podrobný	N	příchozí = ienākošs; esošie vārdi
+b2:567	Dávat smysl • Být srozumitelný	2S	trūkst parastākā make sense atbilstuma „dávat smysl”; Biblioteka CS (smysl = sense)
 b2:575	Řez • Zářez	N	zlom, vryp nav incision; esošie vārdi
 b2:580	Uložit (data)	N	zadat data = ievadīt datus; esošie vārdi
 b2:585	Namočit • Ponořit • Ponořit se	F	bija 4 varianti; esošie vārdi
@@ -910,12 +945,14 @@ b2:622	Být vynechán • Vypadnout z paměti	P	be omitted = tikt izlaistam; Bib
 b2:623	Rozložit • Rozvinout • Rozvíjet	F	viens vārds bija divreiz; esošie vārdi
 b2:624	Otevřít se • Rozvinout se • Uvolnit se	P	trūka open up; viens vārds bija divreiz; Biblioteka CS
 b2:625	Zapálit • Zažehnout • Roznítit	F	bija 4 varianti; Biblioteka CS
+b2:626	Unést	2S	abduct = nolaupīt; odvést = aizvest vai iesaukt armijā, pirmajā vietā maldina; Biblioteka CS (unést = to kidnap, to abduct)
 b2:632	Oslabit • Zbavit síly	N	vyvrátit, zpochybnit = atspēkot; esošie vārdi
 b2:638	Vyjmout • Usoudit	N	vzít, odebrat = ņemt, atņemt; esošie vārdi
 b2:647	Označovač jízdenek	P!	kompostér čehiski nav parastais vārds; tikai rakstība cs_CZ: označovač
 b2:651	Odejmout • Vyhnout se • Uniknout	F	bija 5 varianti; esošie vārdi
 b2:666	Rozdrtit • Přemoci	P	trūka overwhelm; Biblioteka CS
 b2:669	Přirozená družice	P	natural satellite, ne tikai Zemes; Biblioteka CS
+b2:671	Prozkoumat	2S	zjistit = uzzināt, noskaidrot, nav explore; Biblioteka CS (zjistit = to find out, to ascertain)
 b2:674	Plodný • Výnosný • Vydatný	F	bija 5 varianti; esošie vārdi
 b2:676	Vznešený • Majestátní • Reliéfní	F	bija 7 varianti; esošie vārdi
 b2:682	Dosáhnout • Získat • Nabýt	F	bija 4 varianti; esošie vārdi
@@ -971,6 +1008,7 @@ b2:885	Úslužný • Ochotný • Příjemný	F	bija 4 varianti; esošie vārdi
 b2:892	Protiargument • Námitka	P	oponování = oponēšana, process; Biblioteka CS
 b2:893	Protiklad • Kontrast	N	rozpor = pretruna; esošie vārdi
 b2:895	Náležitý • Patřičný • Patřící k	P	bija 4 varianti; trūka belonging to; Biblioteka CS
+b2:900	Klidný • Vyrovnaný	2S	self-controlled = savaldīgs; zdrženlivý = atturīgs; Biblioteka CS (zdrženlivý = restrained, reserved; vyrovnaný = calm, well-balanced)
 b2:902	Dobře naladěný	P	naladěný viens pats ir neitrāls; Biblioteka CS
 b2:908	Učenec • Vědec	A	scholar = mācīts cilvēks; Biblioteka CS
 b2:909	Milenec • Milovaný • Miláček	F	galvenā nozīme pirmā; DUBL; esošie vārdi
@@ -981,8 +1019,10 @@ b2:918	Pěstování zeleniny • Zelinářství	P	okopaniny = sakņaugi laukā (
 b2:919	Povaha • Přirozenost	N	myšlenky, mysl = domas, prāts; esošie vārdi
 b2:920	Srdečný • Vřelý	P	útulný = mājīgs (par telpu); Biblioteka CS
 b2:921	Genetik	P	parastais vārds; Biblioteka CS
+b2:934	Dostat se • Ocitnout se • Dopadnout	2S	turn out = izvērsties (ar kādu iznākumu); podařit se = tikai izdoties; Biblioteka CS (dopadnout = to come out, to turn out)
 b2:938	Srazit se • Zhrudkovatět	N	ztuhnout, zmrznout = sastingt, sasalt; esošie vārdi
 b2:942	Vyslanec	P	posel = ziņnesis, envoy = diplomāts; Biblioteka CS
+b2:943	Rušný • Čilý	2S	bustling = rosīgs, dzīvs; aktivní = aktīvs; Biblioteka CS (rušný = busy, bustling)
 b2:945	Rozvedený muž • Rozvedená žena	P	divorcee ir abas dzimtes; Biblioteka CS
 b2:950	Natož • Ani nemluvě o	P	let alone = natož; otrajam trūka prievārda; Biblioteka CS
 b2:951	Rychlý • Hbitý	F	viens vārds bija divreiz; esošie vārdi
@@ -993,6 +1033,7 @@ b2:963	Hornina	P	domāts materiāls, skála = klints; Biblioteka CS
 b2:964	Stojan • Podvozek	P	nosič = nesējs, vzpěra = balsts; Biblioteka CS
 b2:976	Řemeslo • Živnost	N	garais skaidrojums lieks; esošie vārdi
 b2:977	Chytrý • Mazaný • Ostřílený	A	trūka gudrs; DUBL; Biblioteka CS
+b2:979	Jistota • Určitost	2D	jasnost = skaidrība (clarity), nav certainty; Biblioteka CS (jistota = certainty, jasnost = clarity)
 b2:981	Chamtivý • Nenasytný	P	lakomý = skops, dychtivý = kārs (uz ko); Biblioteka CS
 b2:993	Glazura • Poleva	F	viens vārds bija divreiz; poleva arī kūkai; Biblioteka CS
 b2:995	Ustupující vlasy • Kouty (ve vlasech)	P!	odkryté čelo = atsegta piere, domāta atkāpjusies matu līnija; tikai rakstība cs_CZ: ustupující, kouty
@@ -1001,13 +1042,16 @@ b2:1003	Žhnout • Zářit	F	viens vārds bija trīsreiz; hořet = degt; Biblio
 b2:1007	Milostivý • Laskavý	P	vážený = cienījams; Biblioteka CS
 b2:1020	Hrozný • Ohavný • Ošklivý	F	viens vārds bija divreiz; esošie vārdi
 b2:1024	Závažný • Vážný	P	významný = nozīmīgs, grave = smags, nopietns; Biblioteka CS
+b2:1027	Příslušník pohraniční stráže • Pohraničník	2S	border guard ir jebkurš robežsargs; důstojník = virsnieks; Biblioteka CS (pohraničník = border guard)
 b2:1030	Přeshraniční doprava	P	styk = sakari, traffic = satiksme; Biblioteka CS
 b2:1033	Šklebit se • Zubit se	P!	cenit zuby = rādīt zobus (draudot); tikai rakstība cs_CZ: zubit se
 b2:1039	Půdorys	P	stāva plāns; Biblioteka CS
+b2:1040	Uvítací projev	2S	trūkst „welcoming” (apsveikuma); „krátký formální projev” = īsa oficiāla runa; vārdnīcā salikteņa nav, pēc valodas izjūtas
 b2:1045	Odlitek • Lití • Liják	F	viens vārds bija divreiz; a casting = lējums; Biblioteka CS
 b2:1047	Laskavost • Dobrota • Kvalita	A	trūka kindness; DUBL, W; Biblioteka CS
 b2:1048	Zásilka zboží	P	odeslání = nosūtīšanas process; Biblioteka CS
 b2:1053	Chamtivý • Hrabivý	P	lakomý = skops, viens vārds bija divreiz; Biblioteka CS
+b2:1054	Přístavní bazén	2S	ŠAUBA: harbour basin = „přístavní bazén” (ostas baseins), „vodní plocha” ir tikai apraksts; vārdnīcā salikteņa nav, pēc valodas izjūtas
 b2:1061	Visutý most	P	lanový most = trošu tilts; Biblioteka CS
 b2:1062	Poutko (na pověšení)	P	ramínko = drēbju pakaramais (hanger), domāta cilpa; Biblioteka CS
 b2:1067	Kalit (kov)	P	ztvrdnout = sacietēt (pašam); Biblioteka CS
@@ -1034,6 +1078,7 @@ b2:1110	Podněcování • Štvaní	F	dubults variants; avots: CS bibliotēka
 b2:1111	Podněcovat • Štvát • Pronásledovat	F	četri varianti; Honit un Hnát neprecīzi; avots: CS bibliotēka
 b2:1112	Předstírat	F	dubults variants; esošie varianti
 b2:1113	Senná rýma	P	parastais slimības nosaukums; avots: CS bibliotēka
+b2:1115	Humanitární akce • Pomocná akce	2S	ŠAUBA: par palīdzību cilvēkiem trūkumā dabiskāk humanitární akce; humanitární apstiprināts CS bibliotēkā, saistījums pēc valodas izjūtas
 b2:1116	Humanitární služba	P!	Pomocná služba = palīgdienests (auxiliary); rakstība der, nozīme bibliotēkā nav apstiprināta: humanitární služba
 b2:1117	Rozdat • Darovat	N	Půjčovat = aizdot, nepareizi; avots: CS bibliotēka
 b2:1118	Oddat se	P	par jūtām un nodošanos saka oddat se; avots: CS bibliotēka
@@ -1049,6 +1094,7 @@ b2:1138	Arogance • Povýšenost • Nadutost	P	Pýcha = lepnums (pride); avots
 b2:1139	Arogantní • Povýšený • Nadutý	P	Pyšný = lepns (proud); avots: CS bibliotēka
 b2:1141	Skok do výšky	P	sporta disciplīnas nosaukums; avots: CS bibliotēka
 b2:1142	Nejvyšší výkon • Maximální výkon	N!	Rekord un Největší síla lieki; rakstība der, nozīme bibliotēkā nav apstiprināta: maximální výkon
+b2:1146	Dutá míra • Jednotka objemu	2S	ŠAUBA: mācību termins (litrs utt.) ir dutá míra; bibliotēkā nav pārbaudīts
 b2:1149	Kodrcat se • Třást se • Trhnout sebou	P	Cukat neder par braukšanu; avots: CS bibliotēka
 b2:1159	Vnitřní politika • Domácí politika	F!	bija akuzatīvs; rakstība der, nozīme bibliotēkā nav apstiprināta: vnitřní politika, domácí politika
 b2:1163	Investice • Investování	F	dubults variants; esošie varianti
@@ -1082,7 +1128,9 @@ b2:1245	Milostný poměr • Milostná aféra	P!	Intimní spojení neparasts; ra
 b2:1258	Heslo • Slogan	P	DUBL; Parola = pazīšanās vārds; avots: CS bibliotēka
 b2:1269	Únosce letadla	P!	parastais nosaukums; Vzdušný pirát ir kalks; rakstība der, nozīme bibliotēkā nav apstiprināta: únosce letadla
 b2:1278	Hostina	N	Jídlo = ēdiens; esošie varianti
+b2:1284	Válečné námořnictvo • Obraz mořské krajiny	2D	seascape šeit ir jūras glezna; Přímořská krajina = piejūras apvidus; avots: CS bibliotēka (přímořský = coastal, seaside)
 b2:1292	Maskér • Vizážista	P!	frizieris lieks; rakstība der, nozīme bibliotēkā nav apstiprināta: maskér
+b2:1293	Masakr • Krveprolití	2S	trūkst tiešā vārda; avots: CS bibliotēka (masakr = massacre)
 b2:1294	Hromadně vyráběné zboží	P!	Konzumní zboží = patēriņa preces; rakstība der, nozīme bibliotēkā nav apstiprināta: hromadně vyráběné zboží
 b2:1302	Zvyšovat • Zvětšovat	P	Rozmnožovat = vairot (dzīvas būtnes), pavairot tekstu; avots: CS bibliotēka
 b2:1303	Vyhýbat se	P	ilgstoša izvairīšanās, vajag nepabeigto veidu; avots: CS bibliotēka
@@ -1119,12 +1167,15 @@ b2:1388	Sebeobrana • Nutná obrana	A	DUBL: Sebeobrana; avots: CS bibliotēka
 b2:1389	Účinnost • Efektivita	P	trūka galvenās nozīmes; avots: CS bibliotēka
 b2:1396	Sledovat • Mít pod dohledem	P!	Stopovat = dzīt pēdas, stopēt; rakstība der, nozīme bibliotēkā nav apstiprināta: mít pod dohledem
 b2:1398	Odhalení • Zjevení	P	trūka parastās nozīmes (negaidīts atklājums); avots: CS bibliotēka
+b2:1400	Ekologický zemědělec	2S	ŠAUBA: garš skaidrojums; parastais nosaukums; bibliotēkā nav pārbaudīts
 b2:1405	Únik ropy • Znečištění ropou	P!	oil spill = naftas noplūde; rakstība der, nozīme bibliotēkā nav apstiprināta: únik ropy, znečištění ropou
 b2:1406	Olejnina • Olejnatá rostlina	P!	lauksaimniecības termins; rakstība der, nozīme bibliotēkā nav apstiprināta: olejnina
+b2:1408	Operátor počítače	2S	ŠAUBA: garš skaidrojums; rakstība CS bibliotēkā ir, nozīme par cilvēku tur nav apstiprināta
 b2:1417	Přesně určit (místo, příčinu)	P!	„ar instrumentiem“ angļu vārdā nav; rakstība der, nozīme bibliotēkā nav apstiprināta: přesně určit
 b2:1419	Pářit se	F	lieks prievārds; avots: CS bibliotēka
 b2:1422	Pronajmout si	P!	bez „si“ = izīrēt citam; rakstība der, nozīme bibliotēkā nav apstiprināta: pronajmout si
 b2:1423	Květná neděle	P	svētku nosaukums; apraksts lieks; esošie varianti
+b2:1424	Neprůstřelné sklo	2S	parastais nosaukums; Pancéřové sklo ir tuvāk vācu Panzerglas; avots: CS bibliotēka (neprůstřelný = bulletproof)
 b2:1427	Stranická legitimace	P!	parastais nosaukums; bija kalks; rakstība der, nozīme bibliotēkā nav apstiprināta: stranická legitimace
 b2:1429	Stranický	N	„Strany“ ir ģenitīvs, nav īpašības vārds; esošie varianti
 b2:1434	Katolický kněz • Otec (oslovení kněze)	R	trūka otrā vārda (a Father); avots: CS bibliotēka
@@ -1133,6 +1184,8 @@ b2:1437	Příměstská doprava (dojíždění do práce)	P!	trūka braukšanas u
 b2:1441	Dům na kůlech • Kůlová stavba	P!	house; Pilotová konstrukce = būvkonstrukcija; rakstība der, nozīme bibliotēkā nav apstiprināta: dům na kůlech, kůlová stavba
 b2:1442	Zabavit (majetek, auto)	P	Sepsat majetek = aprakstīt mantu; esošie varianti
 b2:1445	Odbýt práci • Zfušovat • Zpackat	F!	bija darbības vārds ar atrautiem apstākļa vārdiem; rakstība der, nozīme bibliotēkā nav apstiprināta: odbýt práci
+b2:1450	Pilotní film	2S	ŠAUBA: parastais nosaukums, Úvodní film neizsaka izmēģinājumu; avots: CS bibliotēka (pilotní = pilot)
+b2:1452	Pilotní díl	2S	ŠAUBA: parastais nosaukums; pořad = raidījums, ne sērija; avots: CS bibliotēka (pilotní = pilot)
 b2:1453	Pilotní studie	P!	izmēģinājuma pētījums, ne ievads sērijai; rakstība der, nozīme bibliotēkā nav apstiprināta: pilotní studie
 b2:1454	Závěrečná řeč (u soudu)	P!	trūka „noslēguma“; rakstība der, nozīme bibliotēkā nav apstiprināta: závěrečná řeč
 b2:1457	Porno • Pornografie	P	žanrs, ne atsevišķs darbs; avots: CS bibliotēka
@@ -1140,6 +1193,7 @@ b2:1459	Fraška	N	Hrubý žert = rupjš joks; esošie varianti
 b2:1462	Formovat • Razit (mince)	F	pieci varianti, secība kā angļu vārdiem; avots: CS bibliotēka
 b2:1463	Stručný • Výstižný	P	trūka „īss“; Pregnantní ir grāmatisks; avots: CS bibliotēka
 b2:1466	Předsednictvo • Prezidium	R	trūka otrā vārda; avots: CS bibliotēka
+b2:1472	Šířit (myšlenky) • Propagovat	2S	Propagovat galvenokārt = reklamēt, popularizēt (promote); propagate = izplatīt; avots: CS bibliotēka
 b2:1478	Kvalifikovat se • Kvalifikovat	A	arī pārejoša nozīme; avots: CS bibliotēka
 b2:1480	Vytékat • Prýštit • Nabobtnat	N	Nasáknout, Promoknout = izmirkt; esošie varianti
 b2:1481	Šikmo naproti	P!	trūka „slīpi“; rakstība der, nozīme bibliotēkā nav apstiprināta: šikmo naproti
@@ -1148,6 +1202,7 @@ b2:1490	Žluklý	F	trīs reizes viens vārds; esošie varianti
 b2:1491	Drsný • Nerovný • Chraplavý	F	septiņi varianti; esošie varianti
 b2:1493	Kosmický let	N	starpplanētu lidojums ir šaurāks; esošie varianti
 b2:1511	Pohyb • Emoce	R	Sklon = tieksme, lieks; avots: CS bibliotēka
+b2:1514	Maturitní zkouška • Maturita	2S	ŠAUBA: Zkouška zralosti ir novecojis nosaukums; avots: CS bibliotēka (maturita = maturitní zkouška)
 b2:1517	Relevantní • Podstatný	P	trūka saistības ar jautājumu; avots: CS bibliotēka
 b2:1526	Soutěžit • Konkurovat	A	arī konkurēt; avots: CS bibliotēka
 b2:1528	Snížení • Pokles	N	Úpadek • Regrese liekas; avots: CS bibliotēka
@@ -1174,6 +1229,7 @@ b2:1604	Dlužní úpis • Směnka	R	trūka IOU; avots: CS bibliotēka
 b2:1608	Bezbranný	P	Nechráněný = unprotected; avots: CS bibliotēka
 b2:1610	Roj • Hejno (ryb)	P	secība kā angļu vārdiem; esošie varianti
 b2:1611	Nadchnout se • Horovat	N	Snít = sapņot; esošie varianti
+b2:1612	Práce načerno • Nelegální práce	2S	ŠAUBA: garš skaidrojums; parastais nosaukums; rakstība CS bibliotēkā ir, nozīme tur nav apstiprināta
 b2:1619	Těžkopádný • Neohrabaný	R	DUBL: Neohrabaný; Objemný = apjomīgs; avots: CS bibliotēka
 b2:1621	Zmenšovat se • Ubývat • Mizet	F	kvadrātiekavas; avots: CS bibliotēka
 b2:1623	Námořní velmoc	F!	kvadrātiekavas; rakstība der, nozīme bibliotēkā nav apstiprināta: námořní velmoc
@@ -1201,12 +1257,14 @@ b2:1730	Teze	P	Práce = darbs; avots: CS bibliotēka
 b2:1731	Hloubka (myšlenek)	P	Hloubavost = tieksme prātot; avots: CS bibliotēka
 b2:1736	Totální škoda (na vozidle)	F!	bija garš skaidrojums; rakstība der, nozīme bibliotēkā nav apstiprināta: totální škoda
 b2:1746	Výstižný • Trefný	N	Významný = nozīmīgs; avots: CS bibliotēka
+b2:1749	Neloajální • Nevěrný	2S	disloyal = neloajální, Nespolehlivý = neuzticams (unreliable); rakstība CS bibliotēkā ir, nozīme tur nav apstiprināta
 b2:1759	Předat • Vyřídit (zprávu, pozdrav)	F	lietvārdi kā atsevišķi varianti; avots: CS bibliotēka
 b2:1761	Přejet (člověka, zvíře)	N	otas nozīmes nav; atšķirt no b2:1125; esošie varianti
 b2:1765	Převézt • Usvědčit	R	trūka otrā vārda (convict); avots: CS bibliotēka
 b2:1766	Ignorovat • Vynechat	N	Přehlédnout = nepamanīt; esošie varianti
 b2:1768	Přenechat • Ponechat (na někom)	F	„K dispozici“ nav patstāvīgs variants; avots: CS bibliotēka
 b2:1771	Přeposlat • Předat dál	P!	forward = pārsūtīt; rakstība der, nozīme bibliotēkā nav apstiprināta: předat dál
+b2:1772	Nadměrná únava	2S	Vyčerpání = spēku izsīkums (exhaustion); bibliotēkā nav pārbaudīts
 b2:1774	Překročit • Přesáhnout	P	Přejít = pāriet; avots: CS bibliotēka
 b2:1777	Přestát • Překonat	P	Snášet = paciest; avots: CS bibliotēka
 b2:1778	Přenášet (nemoc) • Vysílat (signál)	N	Překládat = tulkot; avots: CS bibliotēka
@@ -1220,8 +1278,10 @@ b2:1798	Obrat • Zvrat • Náhlá změna	F	pieci varianti; esošie varianti
 b2:1801	Složitý • Těžkopádný • Rozvláčný	N	Velmi podrobný • Příliš široký neprecīzi; avots: CS bibliotēka
 b2:1806	Neslušný • Nepatřičný	R	improper = nepiedienīgs; avots: CS bibliotēka
 b2:1809	Neobdělaný (o půdě) • Nezastavěný	F!	precizējums jāliek iekavās; rakstība der, nozīme bibliotēkā nav apstiprināta: neobdělaný
+b2:1811	Nepochopitelný • Nesrozumitelný	2D	Nevyzpytatelný = neparedzams (unpredictable); avots: CS bibliotēka
 b2:1816	Nepředvídatelný • Nevypočitatelný	P	trūka galvenā vārda; avots: CS bibliotēka
 b2:1819	Nevědomý • Bezděčný	N	četri varianti; esošie varianti
+b2:1822	Bezplatný • Zdarma	2S	vajag īpašības vārdu; Bez náhrady arī = bez aizvietojuma, Za nic lieks; avots: CS bibliotēka (bezplatný = free of charge)
 b2:1825	Neplecha • Lumpárna	N	Nesmysl = muļķības; Pohoršlivé jednání par stipru; avots: CS bibliotēka
 b2:1827	Lichý (o čísle)	N	Křivý = līks; esošie varianti
 b2:1832	Neshoda • Nesrovnalost	R	trūka discrepancy; vienskaitlis; avots: CS bibliotēka
@@ -1272,7 +1332,9 @@ b2:1950	Nahrazení • Zastupování	F!	dubulti; Substituce ir zinātnes termins
 b2:1957	Zamotat • Zaplést • Zatáhnout	F	„Přen.“; avots: CS bibliotēka
 b2:1958	Zmást • Poplést	N	Pomíchat, Zamotat nav par cilvēku; avots: CS bibliotēka
 b2:1959	Zmatek • Zmatenost	N!	Rozpaky = apmulsums (embarrassment); rakstība der, nozīme bibliotēkā nav apstiprināta: zmatenost
+b2:1961	Udivit	2S	Způsobit údiv ir apraksts, ir parasts darbības vārds; avots: CS bibliotēka (udivit = to astonish)
 b2:1964	Adresář • Seznam	P	trūka galvenā vārda; avots: CS bibliotēka
+b2:1971	Chov dobytka	2D	Chov zvířat = jebkuru dzīvnieku audzēšana; livestock = dobytek; avots: CS bibliotēka
 b2:1973	Všestranný	P	par cilvēku un lietu; Univerzální par šauru; avots: CS bibliotēka
 b2:1985	Předvídat	P	Předpovídat = predict; avots: CS bibliotēka
 b2:1986	Předpokládat • Vyžadovat	P	trūka „pieņemt“; avots: CS bibliotēka
@@ -1294,6 +1356,7 @@ b2:2029	Výdejní místo	P!	preču saņemšanas vieta; rakstība der, nozīme bi
 b2:2030	Výstražný systém	P!	Signalizační zařízení neprecīzi; rakstība der, nozīme bibliotēkā nav apstiprināta: výstražný systém
 b2:2034	Vodní dělo	F	automašīna lieka; avots: CS bibliotēka
 b2:2039	Závěj	N	Duna = kāpa; esošie varianti
+b2:2043	Vinohradnictví	2D	wine-growing = vīnogu audzēšana; Vinařství = vīna darīšana, vīna darītava; avots: CS bibliotēka (vinařství = viniculture, winery; viticulture → vinohradnictví)
 b2:2045	Dalekozraký • Prozíravý	R	trūka redzes nozīmes; avots: CS bibliotēka
 b2:2048	Světová velmoc	P!	Velmoc = great power; rakstība der, nozīme bibliotēkā nav apstiprināta: světová velmoc
 b2:2049	Kosmické lety • Kosmonautika	P	vispārīgi, ne viens lidojums; avots: CS bibliotēka
@@ -1318,7 +1381,9 @@ b2:2130	Šklebit se • Udělat grimasu	P!	Zkřivit bez objekta nav saprotams; r
 b2:2157	Na tom • Na řadě	R!	trūka on it; rakstība der, nozīme bibliotēkā nav apstiprināta: na tom
 b2:2172	Způsobit	P	nodarīt (ļaunumu); Udělat par plašu; avots: CS bibliotēka
 b2:2174	Něco • Cokoli	P	trūka „jebkas“; avots: CS bibliotēka
+b2:2194	Odhodlaný • Rozhodný	2S	determined = apņēmīgs, tiešais vārds ir odhodlaný; avots: CS bibliotēka
 b2:2195	Zastavení	P	apstāšanās; Stop = stopsignāls; avots: CS bibliotēka
+b2:2209	Vězení • Basa (hovorově)	2S	jail ir neitrāls vārds, Basa ir tikai sarunvalodā un arī = kontrabass, kaste; avots: CS bibliotēka
 b2:2212	Předpovědět • Předvídat	P	predict = pateikt iepriekš; avots: CS bibliotēka
 b2:2215	Cela • Buňka	P	arī organisma šūna; avots: CS bibliotēka
 b2:2216	Někdo • Kdokoli	P	trūka „jebkurš“; avots: CS bibliotēka
@@ -1339,6 +1404,7 @@ b2:2359	Ostrý • Příkrý (o kontrastu)	P	drsný = raupjš/skarbs; šeit kras
 b2:2373	Vůbec žádný	P	absolutely no = pilnīgi nekāds, „žádný” ir tikai „no”; žádný bija
 b2:2384	Do toho • No tak	P	„hop” ir lēciena sauciens; bibl. do toho (expression of encouragement)
 b2:2393	Skřípat • Vrzat	A	bremzes skřípou, durvis vržou; bibl. skřípat = to squeak
+b2:2401	Chrup • Zubní protéza	2S	„chrup” ir tikai visi zobi kopā; NOZĪME un LV prasa arī zobu protēzi; bibl. protéza = prosthesis, savienojums nav pārbaudīts
 b2:2419	Šíp • Šipka (symbol)	A	arī bultiņa kā zīme; bibl. šipka = arrow (sign)
 b2:2423	Uprchnout • Vypuknout (válka, požár)	A	trūka „pēkšņi izcelties”; bibl. vypuknout = break out
 b2:2427	Sehnat (peníze) • Shromáždit (peníze)	P	jāprecizē, ka par naudu; bibl. shromáždit = collect
@@ -1375,6 +1441,7 @@ b2:2743	Odnést tam • Odvézt tam	P	donést = atnest; trūka „turp”; bibl.
 b2:2744	Hýčkat • Opatrovat • Chovat (naději)	P!	chovat vien = audzēt lopus; bibl. hýčkat ir, opatrovat tikai rakstībā
 b2:2747	Ztratit sebeovládání	P	zbláznit se = sajukt prātā; bibl. sebeovládání = self-control
 b2:2751	Hlídka • Pozorovatelna	P	persona vai vieta, ne darbība; bibl. lookout = hlídka, pozorovatelna
+b2:2756	Zastupující	2S	„zástupný” = aizstājošs, simbolisks (bibl. substitutive, vicarious), ne „vietnieka”; par amatu saka zastupující; bibl. šis vārds tikai rakstībā
 b2:2763	Odčinit • Vynahradit	P	napravit = salabot; bibl. odčinit = make up for; vynahradit tikai rakstībā
 b2:2767	Vespod • Pod tím	P	dole = lejā (down); bibl. vespod = underneath
 b2:2775	Mířidlo • Hledí (zbraně)	P	hledí vien = arī ķiveres sejsegs; bibl. mířidlo = sights
@@ -1517,6 +1584,7 @@ c2:67	Podchod (pro chodce)	P	podjezd ir auto; bibl. podchod = pedestrian underpa
 c2:80	Výměna myšlenek • Výměna názorů	P	nápad = iedoma
 c2:82	Bytové družstvo	P!	housing; stavební = celtniecības; bibl. družstvo, savienojuma nav
 c2:87	Název funkce • Název pracovní pozice	P	job title = amata nosaukums; bibl. funkce
+c2:98	Mravnostní delikt	2S	„porušení morálních norem” ir vispārīgs morāles pārkāpums, bet domāts juridisks termins (Sittlichkeitsdelikt); bibl. mravnostní tikai rakstībā
 c2:103	Škrtnout • Překazit (plán)	N	bija 4 varianti; bibl. škrtnout = cross out, překazit = thwart
 c2:106	Průměrný výkon	F	bija dubults
 c2:130	Rozšíření krevních cév • Dilatace krevních cév	F	bija akuzatīvs; bibl. rozšíření, dilatace
