@@ -1,0 +1,5985 @@
+[
+ {
+  "id": "a1:542",
+  "infinitive": {
+   "en": "be",
+   "ro": "a fi"
+  },
+  "present": {
+   "en": "I am · he is",
+   "ro": "eu sunt · el este"
+  },
+  "continuous": {
+   "en": "he is being",
+   "ro": "el este acum"
+  },
+  "past": {
+   "en": "he was",
+   "ro": "el fu"
+  },
+  "perfect": {
+   "en": "he has been",
+   "ro": "el a fost"
+  },
+  "future": {
+   "en": "he will be",
+   "ro": "el va fi"
+  },
+  "participle": {
+   "en": "been",
+   "ro": "fost"
+  }
+ },
+ {
+  "id": "a1:261",
+  "infinitive": {
+   "en": "have",
+   "ro": "a avea"
+  },
+  "present": {
+   "en": "I have · he has",
+   "ro": "eu am · el are"
+  },
+  "continuous": {
+   "en": "he is having",
+   "ro": "el are acum"
+  },
+  "past": {
+   "en": "he had",
+   "ro": "el avu"
+  },
+  "perfect": {
+   "en": "he has had",
+   "ro": "el a avut"
+  },
+  "future": {
+   "en": "he will have",
+   "ro": "el va avea"
+  },
+  "participle": {
+   "en": "had",
+   "ro": "avut"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "do",
+   "ro": "a face"
+  },
+  "present": {
+   "en": "I do · he does",
+   "ro": "eu fac · el face"
+  },
+  "continuous": {
+   "en": "he is doing",
+   "ro": "el face acum"
+  },
+  "past": {
+   "en": "he did",
+   "ro": "el făcu"
+  },
+  "perfect": {
+   "en": "he has done",
+   "ro": "el a făcut"
+  },
+  "future": {
+   "en": "he will do",
+   "ro": "el va face"
+  },
+  "participle": {
+   "en": "done",
+   "ro": "făcut"
+  }
+ },
+ {
+  "id": "a1:319",
+  "infinitive": {
+   "en": "can",
+   "ro": "a putea • a ști"
+  },
+  "present": {
+   "en": "I can · he can",
+   "ro": "eu pot · el poate"
+  },
+  "continuous": {
+   "en": "",
+   "ro": ""
+  },
+  "past": {
+   "en": "he could",
+   "ro": "el putu"
+  },
+  "perfect": {
+   "en": "he has been able to",
+   "ro": "el a putut"
+  },
+  "future": {
+   "en": "he will be able to",
+   "ro": "el va putea"
+  },
+  "participle": {
+   "en": "",
+   "ro": ""
+  }
+ },
+ {
+  "id": "a1:423",
+  "infinitive": {
+   "en": "must",
+   "ro": "a trebui"
+  },
+  "present": {
+   "en": "I must · he must",
+   "ro": "eu trebuie să… · el trebuie să…"
+  },
+  "continuous": {
+   "en": "",
+   "ro": ""
+  },
+  "past": {
+   "en": "he had to",
+   "ro": "el trebui să…"
+  },
+  "perfect": {
+   "en": "he has had to",
+   "ro": "el a trebuit să…"
+  },
+  "future": {
+   "en": "he will have to",
+   "ro": "el va trebui să…"
+  },
+  "participle": {
+   "en": "",
+   "ro": ""
+  }
+ },
+ {
+  "id": "a1:564",
+  "infinitive": {
+   "en": "should",
+   "ro": "a trebui"
+  },
+  "present": {
+   "en": "I should · he should",
+   "ro": "eu ar trebui să… · el ar trebui să…"
+  },
+  "continuous": {
+   "en": "",
+   "ro": ""
+  },
+  "past": {
+   "en": "he should have (+ participle)",
+   "ro": "el ar fi trebuit să (+ conjunctiv)"
+  },
+  "perfect": {
+   "en": "",
+   "ro": ""
+  },
+  "future": {
+   "en": "",
+   "ro": ""
+  },
+  "participle": {
+   "en": "",
+   "ro": ""
+  }
+ },
+ {
+  "id": "a2:125",
+  "infinitive": {
+   "en": "arise",
+   "ro": "a apărea • a se ivi"
+  },
+  "present": {
+   "en": "it arises",
+   "ro": "apare"
+  },
+  "continuous": {
+   "en": "it is arising",
+   "ro": "apare acum"
+  },
+  "past": {
+   "en": "it arose",
+   "ro": "apăru"
+  },
+  "perfect": {
+   "en": "it has arisen",
+   "ro": "a apărut"
+  },
+  "future": {
+   "en": "it will arise",
+   "ro": "va apărea"
+  },
+  "participle": {
+   "en": "arisen",
+   "ro": "apărut"
+  }
+ },
+ {
+  "id": "b2:717",
+  "infinitive": {
+   "en": "bear",
+   "ro": "a suporta • a îndura"
+  },
+  "present": {
+   "en": "I bear · he bears",
+   "ro": "eu suport · el suportă"
+  },
+  "continuous": {
+   "en": "he is bearing",
+   "ro": "el suportă acum"
+  },
+  "past": {
+   "en": "he bore",
+   "ro": "el suportă"
+  },
+  "perfect": {
+   "en": "he has borne",
+   "ro": "el a suportat"
+  },
+  "future": {
+   "en": "he will bear",
+   "ro": "el va suporta"
+  },
+  "participle": {
+   "en": "borne",
+   "ro": "suportat"
+  }
+ },
+ {
+  "id": "b1:2178",
+  "infinitive": {
+   "en": "beat",
+   "ro": "a bate"
+  },
+  "present": {
+   "en": "I beat · he beats",
+   "ro": "eu bat · el bate"
+  },
+  "continuous": {
+   "en": "he is beating",
+   "ro": "el bate acum"
+  },
+  "past": {
+   "en": "he beat",
+   "ro": "el bătu"
+  },
+  "perfect": {
+   "en": "he has beaten",
+   "ro": "el a bătut"
+  },
+  "future": {
+   "en": "he will beat",
+   "ro": "el va bate"
+  },
+  "participle": {
+   "en": "beaten",
+   "ro": "bătut"
+  }
+ },
+ {
+  "id": "a1:657",
+  "infinitive": {
+   "en": "become",
+   "ro": "a deveni"
+  },
+  "present": {
+   "en": "I become · he becomes",
+   "ro": "eu devin · el devine"
+  },
+  "continuous": {
+   "en": "he is becoming",
+   "ro": "el devine acum"
+  },
+  "past": {
+   "en": "he became",
+   "ro": "el deveni"
+  },
+  "perfect": {
+   "en": "he has become",
+   "ro": "el a devenit"
+  },
+  "future": {
+   "en": "he will become",
+   "ro": "el va deveni"
+  },
+  "participle": {
+   "en": "become",
+   "ro": "devenit"
+  }
+ },
+ {
+  "id": "a1:77",
+  "infinitive": {
+   "en": "begin",
+   "ro": "a începe"
+  },
+  "present": {
+   "en": "I begin · he begins",
+   "ro": "eu încep · el începe"
+  },
+  "continuous": {
+   "en": "he is beginning",
+   "ro": "el începe acum"
+  },
+  "past": {
+   "en": "he began",
+   "ro": "el începu"
+  },
+  "perfect": {
+   "en": "he has begun",
+   "ro": "el a început"
+  },
+  "future": {
+   "en": "he will begin",
+   "ro": "el va începe"
+  },
+  "participle": {
+   "en": "begun",
+   "ro": "început"
+  }
+ },
+ {
+  "id": "b1:440",
+  "infinitive": {
+   "en": "bend",
+   "ro": "a îndoi • a se apleca"
+  },
+  "present": {
+   "en": "I bend · he bends",
+   "ro": "eu îndoi · el îndoaie"
+  },
+  "continuous": {
+   "en": "he is bending",
+   "ro": "el îndoaie acum"
+  },
+  "past": {
+   "en": "he bent",
+   "ro": "el îndoi"
+  },
+  "perfect": {
+   "en": "he has bent",
+   "ro": "el a îndoit"
+  },
+  "future": {
+   "en": "he will bend",
+   "ro": "el va îndoi"
+  },
+  "participle": {
+   "en": "bent",
+   "ro": "îndoit"
+  }
+ },
+ {
+  "id": "b1:3246",
+  "infinitive": {
+   "en": "bet",
+   "ro": "a paria"
+  },
+  "present": {
+   "en": "I bet · he bets",
+   "ro": "eu pariez · el pariază"
+  },
+  "continuous": {
+   "en": "he is betting",
+   "ro": "el pariază acum"
+  },
+  "past": {
+   "en": "he bet",
+   "ro": "el parie"
+  },
+  "perfect": {
+   "en": "he has bet",
+   "ro": "el a pariat"
+  },
+  "future": {
+   "en": "he will bet",
+   "ro": "el va paria"
+  },
+  "participle": {
+   "en": "bet",
+   "ro": "pariat"
+  }
+ },
+ {
+  "id": "b2:2381",
+  "infinitive": {
+   "en": "bind",
+   "ro": "a lega"
+  },
+  "present": {
+   "en": "I bind · he binds",
+   "ro": "eu leg · el leagă"
+  },
+  "continuous": {
+   "en": "he is binding",
+   "ro": "el leagă acum"
+  },
+  "past": {
+   "en": "he bound",
+   "ro": "el legă"
+  },
+  "perfect": {
+   "en": "he has bound",
+   "ro": "el a legat"
+  },
+  "future": {
+   "en": "he will bind",
+   "ro": "el va lega"
+  },
+  "participle": {
+   "en": "bound",
+   "ro": "legat"
+  }
+ },
+ {
+  "id": "a2:223",
+  "infinitive": {
+   "en": "bite",
+   "ro": "a mușca"
+  },
+  "present": {
+   "en": "I bite · he bites",
+   "ro": "eu mușc · el mușcă"
+  },
+  "continuous": {
+   "en": "he is biting",
+   "ro": "el mușcă acum"
+  },
+  "past": {
+   "en": "he bit",
+   "ro": "el mușcă"
+  },
+  "perfect": {
+   "en": "he has bitten",
+   "ro": "el a mușcat"
+  },
+  "future": {
+   "en": "he will bite",
+   "ro": "el va mușca"
+  },
+  "participle": {
+   "en": "bitten",
+   "ro": "mușcat"
+  }
+ },
+ {
+  "id": "a2:271",
+  "infinitive": {
+   "en": "bleed",
+   "ro": "a sângera"
+  },
+  "present": {
+   "en": "I bleed · he bleeds",
+   "ro": "eu sângerez · el sângerează"
+  },
+  "continuous": {
+   "en": "he is bleeding",
+   "ro": "el sângerează acum"
+  },
+  "past": {
+   "en": "he bled",
+   "ro": "el sângeră"
+  },
+  "perfect": {
+   "en": "he has bled",
+   "ro": "el a sângerat"
+  },
+  "future": {
+   "en": "he will bleed",
+   "ro": "el va sângera"
+  },
+  "participle": {
+   "en": "bled",
+   "ro": "sângerat"
+  }
+ },
+ {
+  "id": "a2:259",
+  "infinitive": {
+   "en": "blow",
+   "ro": "a sufla"
+  },
+  "present": {
+   "en": "I blow · he blows",
+   "ro": "eu suflu · el suflă"
+  },
+  "continuous": {
+   "en": "he is blowing",
+   "ro": "el suflă acum"
+  },
+  "past": {
+   "en": "he blew",
+   "ro": "el suflă"
+  },
+  "perfect": {
+   "en": "he has blown",
+   "ro": "el a suflat"
+  },
+  "future": {
+   "en": "he will blow",
+   "ro": "el va sufla"
+  },
+  "participle": {
+   "en": "blown",
+   "ro": "suflat"
+  }
+ },
+ {
+  "id": "a2:763",
+  "infinitive": {
+   "en": "break",
+   "ro": "a sparge • a strica"
+  },
+  "present": {
+   "en": "I break · he breaks",
+   "ro": "eu sparg · el sparge"
+  },
+  "continuous": {
+   "en": "he is breaking",
+   "ro": "el sparge acum"
+  },
+  "past": {
+   "en": "he broke",
+   "ro": "el sparse"
+  },
+  "perfect": {
+   "en": "he has broken",
+   "ro": "el a spart"
+  },
+  "future": {
+   "en": "he will break",
+   "ro": "el va sparge"
+  },
+  "participle": {
+   "en": "broken",
+   "ro": "spart"
+  }
+ },
+ {
+  "id": "b2:1921",
+  "infinitive": {
+   "en": "breed",
+   "ro": "a se înmulți • a crește (animale)"
+  },
+  "present": {
+   "en": "I breed · he breeds",
+   "ro": "eu mă înmulțesc · el se înmulțește"
+  },
+  "continuous": {
+   "en": "he is breeding",
+   "ro": "el se înmulțește acum"
+  },
+  "past": {
+   "en": "he bred",
+   "ro": "el se înmulți"
+  },
+  "perfect": {
+   "en": "he has bred",
+   "ro": "el s-a înmulțit"
+  },
+  "future": {
+   "en": "he will breed",
+   "ro": "el se va înmulți"
+  },
+  "participle": {
+   "en": "bred",
+   "ro": "înmulțit"
+  }
+ },
+ {
+  "id": "a1:111",
+  "infinitive": {
+   "en": "bring",
+   "ro": "a aduce"
+  },
+  "present": {
+   "en": "I bring · he brings",
+   "ro": "eu aduc · el aduce"
+  },
+  "continuous": {
+   "en": "he is bringing",
+   "ro": "el aduce acum"
+  },
+  "past": {
+   "en": "he brought",
+   "ro": "el aduse"
+  },
+  "perfect": {
+   "en": "he has brought",
+   "ro": "el a adus"
+  },
+  "future": {
+   "en": "he will bring",
+   "ro": "el va aduce"
+  },
+  "participle": {
+   "en": "brought",
+   "ro": "adus"
+  }
+ },
+ {
+  "id": "a2:206",
+  "infinitive": {
+   "en": "build",
+   "ro": "a construi • a clădi"
+  },
+  "present": {
+   "en": "I build · he builds",
+   "ro": "eu construiesc · el construiește"
+  },
+  "continuous": {
+   "en": "he is building",
+   "ro": "el construiește acum"
+  },
+  "past": {
+   "en": "he built",
+   "ro": "el construi"
+  },
+  "perfect": {
+   "en": "he has built",
+   "ro": "el a construit"
+  },
+  "future": {
+   "en": "he will build",
+   "ro": "el va construi"
+  },
+  "participle": {
+   "en": "built",
+   "ro": "construit"
+  }
+ },
+ {
+  "id": "a2:289",
+  "infinitive": {
+   "en": "burn",
+   "ro": "a arde"
+  },
+  "present": {
+   "en": "I burn · he burns",
+   "ro": "eu ard · el arde"
+  },
+  "continuous": {
+   "en": "he is burning",
+   "ro": "el arde acum"
+  },
+  "past": {
+   "en": "he burnt / burned",
+   "ro": "el arse"
+  },
+  "perfect": {
+   "en": "he has burnt / burned",
+   "ro": "el a ars"
+  },
+  "future": {
+   "en": "he will burn",
+   "ro": "el va arde"
+  },
+  "participle": {
+   "en": "burnt / burned",
+   "ro": "ars"
+  }
+ },
+ {
+  "id": "b1:2122",
+  "infinitive": {
+   "en": "burst",
+   "ro": "a plesni • a exploda"
+  },
+  "present": {
+   "en": "it bursts",
+   "ro": "plesnește"
+  },
+  "continuous": {
+   "en": "it is bursting",
+   "ro": "plesnește acum"
+  },
+  "past": {
+   "en": "it burst",
+   "ro": "plesni"
+  },
+  "perfect": {
+   "en": "it has burst",
+   "ro": "a plesnit"
+  },
+  "future": {
+   "en": "it will burst",
+   "ro": "va plesni"
+  },
+  "participle": {
+   "en": "burst",
+   "ro": "plesnit"
+  }
+ },
+ {
+  "id": "a1:307",
+  "infinitive": {
+   "en": "buy",
+   "ro": "a cumpăra"
+  },
+  "present": {
+   "en": "I buy · he buys",
+   "ro": "eu cumpăr · el cumpără"
+  },
+  "continuous": {
+   "en": "he is buying",
+   "ro": "el cumpără acum"
+  },
+  "past": {
+   "en": "he bought",
+   "ro": "el cumpără"
+  },
+  "perfect": {
+   "en": "he has bought",
+   "ro": "el a cumpărat"
+  },
+  "future": {
+   "en": "he will buy",
+   "ro": "el va cumpăra"
+  },
+  "participle": {
+   "en": "bought",
+   "ro": "cumpărat"
+  }
+ },
+ {
+  "id": "a2:460",
+  "infinitive": {
+   "en": "catch",
+   "ro": "a prinde"
+  },
+  "present": {
+   "en": "I catch · he catches",
+   "ro": "eu prind · el prinde"
+  },
+  "continuous": {
+   "en": "he is catching",
+   "ro": "el prinde acum"
+  },
+  "past": {
+   "en": "he caught",
+   "ro": "el prinse"
+  },
+  "perfect": {
+   "en": "he has caught",
+   "ro": "el a prins"
+  },
+  "future": {
+   "en": "he will catch",
+   "ro": "el va prinde"
+  },
+  "participle": {
+   "en": "caught",
+   "ro": "prins"
+  }
+ },
+ {
+  "id": "a2:1549",
+  "infinitive": {
+   "en": "choose",
+   "ro": "a alege"
+  },
+  "present": {
+   "en": "I choose · he chooses",
+   "ro": "eu aleg · el alege"
+  },
+  "continuous": {
+   "en": "he is choosing",
+   "ro": "el alege acum"
+  },
+  "past": {
+   "en": "he chose",
+   "ro": "el alese"
+  },
+  "perfect": {
+   "en": "he has chosen",
+   "ro": "el a ales"
+  },
+  "future": {
+   "en": "he will choose",
+   "ro": "el va alege"
+  },
+  "participle": {
+   "en": "chosen",
+   "ro": "ales"
+  }
+ },
+ {
+  "id": "b2:2697",
+  "infinitive": {
+   "en": "cling",
+   "ro": "a se agăța"
+  },
+  "present": {
+   "en": "I cling · he clings",
+   "ro": "eu mă agăț · el se agață"
+  },
+  "continuous": {
+   "en": "he is clinging",
+   "ro": "el se agață acum"
+  },
+  "past": {
+   "en": "he clung",
+   "ro": "el se agăță"
+  },
+  "perfect": {
+   "en": "he has clung",
+   "ro": "el s-a agățat"
+  },
+  "future": {
+   "en": "he will cling",
+   "ro": "el se va agăța"
+  },
+  "participle": {
+   "en": "clung",
+   "ro": "agățat"
+  }
+ },
+ {
+  "id": "a1:318",
+  "infinitive": {
+   "en": "come",
+   "ro": "a veni"
+  },
+  "present": {
+   "en": "I come · he comes",
+   "ro": "eu vin · el vine"
+  },
+  "continuous": {
+   "en": "he is coming",
+   "ro": "el vine acum"
+  },
+  "past": {
+   "en": "he came",
+   "ro": "el veni"
+  },
+  "perfect": {
+   "en": "he has come",
+   "ro": "el a venit"
+  },
+  "future": {
+   "en": "he will come",
+   "ro": "el va veni"
+  },
+  "participle": {
+   "en": "come",
+   "ro": "venit"
+  }
+ },
+ {
+  "id": "a1:320",
+  "infinitive": {
+   "en": "cost",
+   "ro": "a costa"
+  },
+  "present": {
+   "en": "it costs",
+   "ro": "costă"
+  },
+  "continuous": {
+   "en": "",
+   "ro": ""
+  },
+  "past": {
+   "en": "it cost",
+   "ro": "costă"
+  },
+  "perfect": {
+   "en": "it has cost",
+   "ro": "a costat"
+  },
+  "future": {
+   "en": "it will cost",
+   "ro": "va costa"
+  },
+  "participle": {
+   "en": "cost",
+   "ro": "costat"
+  }
+ },
+ {
+  "id": "a2:1241",
+  "infinitive": {
+   "en": "cut",
+   "ro": "a tăia"
+  },
+  "present": {
+   "en": "I cut · he cuts",
+   "ro": "eu tai · el taie"
+  },
+  "continuous": {
+   "en": "he is cutting",
+   "ro": "el taie acum"
+  },
+  "past": {
+   "en": "he cut",
+   "ro": "el tăie"
+  },
+  "perfect": {
+   "en": "he has cut",
+   "ro": "el a tăiat"
+  },
+  "future": {
+   "en": "he will cut",
+   "ro": "el va tăia"
+  },
+  "participle": {
+   "en": "cut",
+   "ro": "tăiat"
+  }
+ },
+ {
+  "id": "a2:600",
+  "infinitive": {
+   "en": "dig",
+   "ro": "a săpa"
+  },
+  "present": {
+   "en": "I dig · he digs",
+   "ro": "eu sap · el sapă"
+  },
+  "continuous": {
+   "en": "he is digging",
+   "ro": "el sapă acum"
+  },
+  "past": {
+   "en": "he dug",
+   "ro": "el săpă"
+  },
+  "perfect": {
+   "en": "he has dug",
+   "ro": "el a săpat"
+  },
+  "future": {
+   "en": "he will dig",
+   "ro": "el va săpa"
+  },
+  "participle": {
+   "en": "dug",
+   "ro": "săpat"
+  }
+ },
+ {
+  "id": "b1:2857",
+  "infinitive": {
+   "en": "dive",
+   "ro": "a se scufunda • a plonja"
+  },
+  "present": {
+   "en": "I dive · he dives",
+   "ro": "eu mă scufund · el se scufundă"
+  },
+  "continuous": {
+   "en": "he is diving",
+   "ro": "el se scufundă acum"
+  },
+  "past": {
+   "en": "he dived",
+   "ro": "el se scufundă"
+  },
+  "perfect": {
+   "en": "he has dived",
+   "ro": "el s-a scufundat"
+  },
+  "future": {
+   "en": "he will dive",
+   "ro": "el se va scufunda"
+  },
+  "participle": {
+   "en": "dived",
+   "ro": "scufundat"
+  }
+ },
+ {
+  "id": "a2:1595",
+  "infinitive": {
+   "en": "draw",
+   "ro": "a desena"
+  },
+  "present": {
+   "en": "I draw · he draws",
+   "ro": "eu desenez · el desenează"
+  },
+  "continuous": {
+   "en": "he is drawing",
+   "ro": "el desenează acum"
+  },
+  "past": {
+   "en": "he drew",
+   "ro": "el desenă"
+  },
+  "perfect": {
+   "en": "he has drawn",
+   "ro": "el a desenat"
+  },
+  "future": {
+   "en": "he will draw",
+   "ro": "el va desena"
+  },
+  "participle": {
+   "en": "drawn",
+   "ro": "desenat"
+  }
+ },
+ {
+  "id": "a2:1465",
+  "infinitive": {
+   "en": "dream",
+   "ro": "a visa"
+  },
+  "present": {
+   "en": "I dream · he dreams",
+   "ro": "eu visez · el visează"
+  },
+  "continuous": {
+   "en": "he is dreaming",
+   "ro": "el visează acum"
+  },
+  "past": {
+   "en": "he dreamt / dreamed",
+   "ro": "el visă"
+  },
+  "perfect": {
+   "en": "he has dreamt / dreamed",
+   "ro": "el a visat"
+  },
+  "future": {
+   "en": "he will dream",
+   "ro": "el va visa"
+  },
+  "participle": {
+   "en": "dreamt / dreamed",
+   "ro": "visat"
+  }
+ },
+ {
+  "id": "a1:604",
+  "infinitive": {
+   "en": "drink",
+   "ro": "a bea"
+  },
+  "present": {
+   "en": "I drink · he drinks",
+   "ro": "eu beau · el bea"
+  },
+  "continuous": {
+   "en": "he is drinking",
+   "ro": "el bea acum"
+  },
+  "past": {
+   "en": "he drank",
+   "ro": "el bău"
+  },
+  "perfect": {
+   "en": "he has drunk",
+   "ro": "el a băut"
+  },
+  "future": {
+   "en": "he will drink",
+   "ro": "el va bea"
+  },
+  "participle": {
+   "en": "drunk",
+   "ro": "băut"
+  }
+ },
+ {
+  "id": "a1:172",
+  "infinitive": {
+   "en": "drive",
+   "ro": "a conduce • a merge (cu mașina)"
+  },
+  "present": {
+   "en": "I drive · he drives",
+   "ro": "eu conduc · el conduce"
+  },
+  "continuous": {
+   "en": "he is driving",
+   "ro": "el conduce acum"
+  },
+  "past": {
+   "en": "he drove",
+   "ro": "el conduse"
+  },
+  "perfect": {
+   "en": "he has driven",
+   "ro": "el a condus"
+  },
+  "future": {
+   "en": "he will drive",
+   "ro": "el va conduce"
+  },
+  "participle": {
+   "en": "driven",
+   "ro": "condus"
+  }
+ },
+ {
+  "id": "a1:690",
+  "infinitive": {
+   "en": "eat",
+   "ro": "a mânca"
+  },
+  "present": {
+   "en": "I eat · he eats",
+   "ro": "eu mănânc · el mănâncă"
+  },
+  "continuous": {
+   "en": "he is eating",
+   "ro": "el mănâncă acum"
+  },
+  "past": {
+   "en": "he ate",
+   "ro": "el mâncă"
+  },
+  "perfect": {
+   "en": "he has eaten",
+   "ro": "el a mâncat"
+  },
+  "future": {
+   "en": "he will eat",
+   "ro": "el va mânca"
+  },
+  "participle": {
+   "en": "eaten",
+   "ro": "mâncat"
+  }
+ },
+ {
+  "id": "a2:456",
+  "infinitive": {
+   "en": "fall",
+   "ro": "a cădea"
+  },
+  "present": {
+   "en": "I fall · he falls",
+   "ro": "eu cad · el cade"
+  },
+  "continuous": {
+   "en": "he is falling",
+   "ro": "el cade acum"
+  },
+  "past": {
+   "en": "he fell",
+   "ro": "el căzu"
+  },
+  "perfect": {
+   "en": "he has fallen",
+   "ro": "el a căzut"
+  },
+  "future": {
+   "en": "he will fall",
+   "ro": "el va cădea"
+  },
+  "participle": {
+   "en": "fallen",
+   "ro": "căzut"
+  }
+ },
+ {
+  "id": "a2:549",
+  "infinitive": {
+   "en": "feed",
+   "ro": "a hrăni"
+  },
+  "present": {
+   "en": "I feed · he feeds",
+   "ro": "eu hrănesc · el hrănește"
+  },
+  "continuous": {
+   "en": "he is feeding",
+   "ro": "el hrănește acum"
+  },
+  "past": {
+   "en": "he fed",
+   "ro": "el hrăni"
+  },
+  "perfect": {
+   "en": "he has fed",
+   "ro": "el a hrănit"
+  },
+  "future": {
+   "en": "he will feed",
+   "ro": "el va hrăni"
+  },
+  "participle": {
+   "en": "fed",
+   "ro": "hrănit"
+  }
+ },
+ {
+  "id": "a2:538",
+  "infinitive": {
+   "en": "feel",
+   "ro": "a simți • a se simți"
+  },
+  "present": {
+   "en": "I feel · he feels",
+   "ro": "eu simt · el simte"
+  },
+  "continuous": {
+   "en": "he is feeling",
+   "ro": "el simte acum"
+  },
+  "past": {
+   "en": "he felt",
+   "ro": "el simți"
+  },
+  "perfect": {
+   "en": "he has felt",
+   "ro": "el a simțit"
+  },
+  "future": {
+   "en": "he will feel",
+   "ro": "el va simți"
+  },
+  "participle": {
+   "en": "felt",
+   "ro": "simțit"
+  }
+ },
+ {
+  "id": "b1:1460",
+  "infinitive": {
+   "en": "fight",
+   "ro": "a lupta • a se lupta"
+  },
+  "present": {
+   "en": "I fight · he fights",
+   "ro": "eu lupt · el luptă"
+  },
+  "continuous": {
+   "en": "he is fighting",
+   "ro": "el luptă acum"
+  },
+  "past": {
+   "en": "he fought",
+   "ro": "el luptă"
+  },
+  "perfect": {
+   "en": "he has fought",
+   "ro": "el a luptat"
+  },
+  "future": {
+   "en": "he will fight",
+   "ro": "el va lupta"
+  },
+  "participle": {
+   "en": "fought",
+   "ro": "luptat"
+  }
+ },
+ {
+  "id": "a1:187",
+  "infinitive": {
+   "en": "find",
+   "ro": "a găsi • a considera"
+  },
+  "present": {
+   "en": "I find · he finds",
+   "ro": "eu găsesc · el găsește"
+  },
+  "continuous": {
+   "en": "he is finding",
+   "ro": "el găsește acum"
+  },
+  "past": {
+   "en": "he found",
+   "ro": "el găsi"
+  },
+  "perfect": {
+   "en": "he has found",
+   "ro": "el a găsit"
+  },
+  "future": {
+   "en": "he will find",
+   "ro": "el va găsi"
+  },
+  "participle": {
+   "en": "found",
+   "ro": "găsit"
+  }
+ },
+ {
+  "id": "a1:471",
+  "infinitive": {
+   "en": "fit",
+   "ro": "a se potrivi"
+  },
+  "present": {
+   "en": "it fits",
+   "ro": "se potrivește"
+  },
+  "continuous": {
+   "en": "",
+   "ro": ""
+  },
+  "past": {
+   "en": "it fitted",
+   "ro": "se potrivi"
+  },
+  "perfect": {
+   "en": "it has fitted",
+   "ro": "s-a potrivit"
+  },
+  "future": {
+   "en": "it will fit",
+   "ro": "se va potrivi"
+  },
+  "participle": {
+   "en": "fitted",
+   "ro": "potrivit"
+  }
+ },
+ {
+  "id": "b1:910",
+  "infinitive": {
+   "en": "flee",
+   "ro": "a fugi"
+  },
+  "present": {
+   "en": "I flee · he flees",
+   "ro": "eu fug · el fuge"
+  },
+  "continuous": {
+   "en": "he is fleeing",
+   "ro": "el fuge acum"
+  },
+  "past": {
+   "en": "he fled",
+   "ro": "el fugi"
+  },
+  "perfect": {
+   "en": "he has fled",
+   "ro": "el a fugit"
+  },
+  "future": {
+   "en": "he will flee",
+   "ro": "el va fugi"
+  },
+  "participle": {
+   "en": "fled",
+   "ro": "fugit"
+  }
+ },
+ {
+  "id": "a1:192",
+  "infinitive": {
+   "en": "fly",
+   "ro": "a zbura"
+  },
+  "present": {
+   "en": "I fly · he flies",
+   "ro": "eu zbor · el zboară"
+  },
+  "continuous": {
+   "en": "he is flying",
+   "ro": "el zboară acum"
+  },
+  "past": {
+   "en": "he flew",
+   "ro": "el zbură"
+  },
+  "perfect": {
+   "en": "he has flown",
+   "ro": "el a zburat"
+  },
+  "future": {
+   "en": "he will fly",
+   "ro": "el va zbura"
+  },
+  "participle": {
+   "en": "flown",
+   "ro": "zburat"
+  }
+ },
+ {
+  "id": "a2:1508",
+  "infinitive": {
+   "en": "forbid",
+   "ro": "a interzice"
+  },
+  "present": {
+   "en": "I forbid · he forbids",
+   "ro": "eu interzic · el interzice"
+  },
+  "continuous": {
+   "en": "he is forbidding",
+   "ro": "el interzice acum"
+  },
+  "past": {
+   "en": "he forbade",
+   "ro": "el interzise"
+  },
+  "perfect": {
+   "en": "he has forbidden",
+   "ro": "el a interzis"
+  },
+  "future": {
+   "en": "he will forbid",
+   "ro": "el va interzice"
+  },
+  "participle": {
+   "en": "forbidden",
+   "ro": "interzis"
+  }
+ },
+ {
+  "id": "b2:1985",
+  "infinitive": {
+   "en": "foresee",
+   "ro": "a prevedea"
+  },
+  "present": {
+   "en": "I foresee · he foresees",
+   "ro": "eu prevăd · el prevede"
+  },
+  "continuous": {
+   "en": "he is foreseeing",
+   "ro": "el prevede acum"
+  },
+  "past": {
+   "en": "he foresaw",
+   "ro": "el prevăzu"
+  },
+  "perfect": {
+   "en": "he has foreseen",
+   "ro": "el a prevăzut"
+  },
+  "future": {
+   "en": "he will foresee",
+   "ro": "el va prevedea"
+  },
+  "participle": {
+   "en": "foreseen",
+   "ro": "prevăzut"
+  }
+ },
+ {
+  "id": "a2:1513",
+  "infinitive": {
+   "en": "forget",
+   "ro": "a uita"
+  },
+  "present": {
+   "en": "I forget · he forgets",
+   "ro": "eu uit · el uită"
+  },
+  "continuous": {
+   "en": "he is forgetting",
+   "ro": "el uită acum"
+  },
+  "past": {
+   "en": "he forgot",
+   "ro": "el uită"
+  },
+  "perfect": {
+   "en": "he has forgotten",
+   "ro": "el a uitat"
+  },
+  "future": {
+   "en": "he will forget",
+   "ro": "el va uita"
+  },
+  "participle": {
+   "en": "forgotten",
+   "ro": "uitat"
+  }
+ },
+ {
+  "id": "b1:3130",
+  "infinitive": {
+   "en": "forgive",
+   "ro": "a ierta"
+  },
+  "present": {
+   "en": "I forgive · he forgives",
+   "ro": "eu iert · el iartă"
+  },
+  "continuous": {
+   "en": "he is forgiving",
+   "ro": "el iartă acum"
+  },
+  "past": {
+   "en": "he forgave",
+   "ro": "el iertă"
+  },
+  "perfect": {
+   "en": "he has forgiven",
+   "ro": "el a iertat"
+  },
+  "future": {
+   "en": "he will forgive",
+   "ro": "el va ierta"
+  },
+  "participle": {
+   "en": "forgiven",
+   "ro": "iertat"
+  }
+ },
+ {
+  "id": "a2:527",
+  "infinitive": {
+   "en": "freeze",
+   "ro": "a îngheța • a-i fi frig"
+  },
+  "present": {
+   "en": "I freeze · he freezes",
+   "ro": "eu îngheț · el îngheață"
+  },
+  "continuous": {
+   "en": "he is freezing",
+   "ro": "el îngheață acum"
+  },
+  "past": {
+   "en": "he froze",
+   "ro": "el îngheță"
+  },
+  "perfect": {
+   "en": "he has frozen",
+   "ro": "el a înghețat"
+  },
+  "future": {
+   "en": "he will freeze",
+   "ro": "el va îngheța"
+  },
+  "participle": {
+   "en": "frozen",
+   "ro": "înghețat"
+  }
+ },
+ {
+  "id": "a1:82",
+  "infinitive": {
+   "en": "get",
+   "ro": "a primi • a obține"
+  },
+  "present": {
+   "en": "I get · he gets",
+   "ro": "eu primesc · el primește"
+  },
+  "continuous": {
+   "en": "he is getting",
+   "ro": "el primește acum"
+  },
+  "past": {
+   "en": "he got",
+   "ro": "el primi"
+  },
+  "perfect": {
+   "en": "he has got",
+   "ro": "el a primit"
+  },
+  "future": {
+   "en": "he will get",
+   "ro": "el va primi"
+  },
+  "participle": {
+   "en": "got",
+   "ro": "primit"
+  }
+ },
+ {
+  "id": "a1:223",
+  "infinitive": {
+   "en": "give",
+   "ro": "a da"
+  },
+  "present": {
+   "en": "I give · he gives",
+   "ro": "eu dau · el dă"
+  },
+  "continuous": {
+   "en": "he is giving",
+   "ro": "el dă acum"
+  },
+  "past": {
+   "en": "he gave",
+   "ro": "el dădu"
+  },
+  "perfect": {
+   "en": "he has given",
+   "ro": "el a dat"
+  },
+  "future": {
+   "en": "he will give",
+   "ro": "el va da"
+  },
+  "participle": {
+   "en": "given",
+   "ro": "dat"
+  }
+ },
+ {
+  "id": "a1:227",
+  "infinitive": {
+   "en": "go",
+   "ro": "a merge"
+  },
+  "present": {
+   "en": "I go · he goes",
+   "ro": "eu merg · el merge"
+  },
+  "continuous": {
+   "en": "he is going",
+   "ro": "el merge acum"
+  },
+  "past": {
+   "en": "he went",
+   "ro": "el merse"
+  },
+  "perfect": {
+   "en": "he has gone",
+   "ro": "el a mers"
+  },
+  "future": {
+   "en": "he will go",
+   "ro": "el va merge"
+  },
+  "participle": {
+   "en": "gone",
+   "ro": "mers"
+  }
+ },
+ {
+  "id": "b1:1817",
+  "infinitive": {
+   "en": "grind",
+   "ro": "a măcina"
+  },
+  "present": {
+   "en": "I grind · he grinds",
+   "ro": "eu macin · el macină"
+  },
+  "continuous": {
+   "en": "he is grinding",
+   "ro": "el macină acum"
+  },
+  "past": {
+   "en": "he ground",
+   "ro": "el măcină"
+  },
+  "perfect": {
+   "en": "he has ground",
+   "ro": "el a măcinat"
+  },
+  "future": {
+   "en": "he will grind",
+   "ro": "el va măcina"
+  },
+  "participle": {
+   "en": "ground",
+   "ro": "măcinat"
+  }
+ },
+ {
+  "id": "a2:1547",
+  "infinitive": {
+   "en": "grow",
+   "ro": "a crește"
+  },
+  "present": {
+   "en": "I grow · he grows",
+   "ro": "eu cresc · el crește"
+  },
+  "continuous": {
+   "en": "he is growing",
+   "ro": "el crește acum"
+  },
+  "past": {
+   "en": "he grew",
+   "ro": "el crescu"
+  },
+  "perfect": {
+   "en": "he has grown",
+   "ro": "el a crescut"
+  },
+  "future": {
+   "en": "he will grow",
+   "ro": "el va crește"
+  },
+  "participle": {
+   "en": "grown",
+   "ro": "crescut"
+  }
+ },
+ {
+  "id": "a2:631",
+  "infinitive": {
+   "en": "hang",
+   "ro": "a atârna • a agăța"
+  },
+  "present": {
+   "en": "I hang · he hangs",
+   "ro": "eu atârn · el atârnă"
+  },
+  "continuous": {
+   "en": "he is hanging",
+   "ro": "el atârnă acum"
+  },
+  "past": {
+   "en": "he hung",
+   "ro": "el atârnă"
+  },
+  "perfect": {
+   "en": "he has hung",
+   "ro": "el a atârnat"
+  },
+  "future": {
+   "en": "he will hang",
+   "ro": "el va atârna"
+  },
+  "participle": {
+   "en": "hung",
+   "ro": "atârnat"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "hear",
+   "ro": "a auzi"
+  },
+  "present": {
+   "en": "I hear · he hears",
+   "ro": "eu aud · el aude"
+  },
+  "continuous": {
+   "en": "",
+   "ro": ""
+  },
+  "past": {
+   "en": "he heard",
+   "ro": "el auzi"
+  },
+  "perfect": {
+   "en": "he has heard",
+   "ro": "el a auzit"
+  },
+  "future": {
+   "en": "he will hear",
+   "ro": "el va auzi"
+  },
+  "participle": {
+   "en": "heard",
+   "ro": "auzit"
+  }
+ },
+ {
+  "id": "a2:1525",
+  "infinitive": {
+   "en": "hide",
+   "ro": "a ascunde • a se ascunde"
+  },
+  "present": {
+   "en": "I hide · he hides",
+   "ro": "eu ascund · el ascunde"
+  },
+  "continuous": {
+   "en": "he is hiding",
+   "ro": "el ascunde acum"
+  },
+  "past": {
+   "en": "he hid",
+   "ro": "el ascunse"
+  },
+  "perfect": {
+   "en": "he has hidden",
+   "ro": "el a ascuns"
+  },
+  "future": {
+   "en": "he will hide",
+   "ro": "el va ascunde"
+  },
+  "participle": {
+   "en": "hidden",
+   "ro": "ascuns"
+  }
+ },
+ {
+  "id": "a2:1225",
+  "infinitive": {
+   "en": "hit",
+   "ro": "a lovi • a nimeri"
+  },
+  "present": {
+   "en": "I hit · he hits",
+   "ro": "eu lovesc · el lovește"
+  },
+  "continuous": {
+   "en": "he is hitting",
+   "ro": "el lovește acum"
+  },
+  "past": {
+   "en": "he hit",
+   "ro": "el lovi"
+  },
+  "perfect": {
+   "en": "he has hit",
+   "ro": "el a lovit"
+  },
+  "future": {
+   "en": "he will hit",
+   "ro": "el va lovi"
+  },
+  "participle": {
+   "en": "hit",
+   "ro": "lovit"
+  }
+ },
+ {
+  "id": "a1:265",
+  "infinitive": {
+   "en": "hold",
+   "ro": "a ține"
+  },
+  "present": {
+   "en": "I hold · he holds",
+   "ro": "eu țin · el ține"
+  },
+  "continuous": {
+   "en": "he is holding",
+   "ro": "el ține acum"
+  },
+  "past": {
+   "en": "he held",
+   "ro": "el ținu"
+  },
+  "perfect": {
+   "en": "he has held",
+   "ro": "el a ținut"
+  },
+  "future": {
+   "en": "he will hold",
+   "ro": "el va ține"
+  },
+  "participle": {
+   "en": "held",
+   "ro": "ținut"
+  }
+ },
+ {
+  "id": "a2:1569",
+  "infinitive": {
+   "en": "hurt",
+   "ro": "a răni • a durea"
+  },
+  "present": {
+   "en": "I hurt · he hurts",
+   "ro": "eu rănesc · el rănește"
+  },
+  "continuous": {
+   "en": "he is hurting",
+   "ro": "el rănește acum"
+  },
+  "past": {
+   "en": "he hurt",
+   "ro": "el răni"
+  },
+  "perfect": {
+   "en": "he has hurt",
+   "ro": "el a rănit"
+  },
+  "future": {
+   "en": "he will hurt",
+   "ro": "el va răni"
+  },
+  "participle": {
+   "en": "hurt",
+   "ro": "rănit"
+  }
+ },
+ {
+  "id": "a2:221",
+  "infinitive": {
+   "en": "keep",
+   "ro": "a păstra • a ține"
+  },
+  "present": {
+   "en": "I keep · he keeps",
+   "ro": "eu păstrez · el păstrează"
+  },
+  "continuous": {
+   "en": "he is keeping",
+   "ro": "el păstrează acum"
+  },
+  "past": {
+   "en": "he kept",
+   "ro": "el păstră"
+  },
+  "perfect": {
+   "en": "he has kept",
+   "ro": "el a păstrat"
+  },
+  "future": {
+   "en": "he will keep",
+   "ro": "el va păstra"
+  },
+  "participle": {
+   "en": "kept",
+   "ro": "păstrat"
+  }
+ },
+ {
+  "id": "a2:822",
+  "infinitive": {
+   "en": "kneel",
+   "ro": "a sta în genunchi • a îngenunchea"
+  },
+  "present": {
+   "en": "I kneel · he kneels",
+   "ro": "eu stau în genunchi · el stă în genunchi"
+  },
+  "continuous": {
+   "en": "he is kneeling",
+   "ro": "el stă în genunchi acum"
+  },
+  "past": {
+   "en": "he knelt",
+   "ro": "el stătu în genunchi"
+  },
+  "perfect": {
+   "en": "he has knelt",
+   "ro": "el a stat în genunchi"
+  },
+  "future": {
+   "en": "he will kneel",
+   "ro": "el va sta în genunchi"
+  },
+  "participle": {
+   "en": "knelt",
+   "ro": "stat în genunchi"
+  }
+ },
+ {
+  "id": "a1:311",
+  "infinitive": {
+   "en": "know",
+   "ro": "a ști • a cunoaște"
+  },
+  "present": {
+   "en": "I know · he knows",
+   "ro": "eu știu · el știe"
+  },
+  "continuous": {
+   "en": "",
+   "ro": ""
+  },
+  "past": {
+   "en": "he knew",
+   "ro": "el știu"
+  },
+  "perfect": {
+   "en": "he has known",
+   "ro": "el a știut"
+  },
+  "future": {
+   "en": "he will know",
+   "ro": "el va ști"
+  },
+  "participle": {
+   "en": "known",
+   "ro": "știut"
+  }
+ },
+ {
+  "id": "a2:889",
+  "infinitive": {
+   "en": "lay",
+   "ro": "a așeza • a pune"
+  },
+  "present": {
+   "en": "I lay · he lays",
+   "ro": "eu așez · el așază"
+  },
+  "continuous": {
+   "en": "he is laying",
+   "ro": "el așază acum"
+  },
+  "past": {
+   "en": "he laid",
+   "ro": "el așeză"
+  },
+  "perfect": {
+   "en": "he has laid",
+   "ro": "el a așezat"
+  },
+  "future": {
+   "en": "he will lay",
+   "ro": "el va așeza"
+  },
+  "participle": {
+   "en": "laid",
+   "ro": "așezat"
+  }
+ },
+ {
+  "id": "a2:539",
+  "infinitive": {
+   "en": "lead",
+   "ro": "a conduce • a duce"
+  },
+  "present": {
+   "en": "I lead · he leads",
+   "ro": "eu conduc · el conduce"
+  },
+  "continuous": {
+   "en": "he is leading",
+   "ro": "el conduce acum"
+  },
+  "past": {
+   "en": "he led",
+   "ro": "el conduse"
+  },
+  "perfect": {
+   "en": "he has led",
+   "ro": "el a condus"
+  },
+  "future": {
+   "en": "he will lead",
+   "ro": "el va conduce"
+  },
+  "participle": {
+   "en": "led",
+   "ro": "condus"
+  }
+ },
+ {
+  "id": "b1:120",
+  "infinitive": {
+   "en": "lean",
+   "ro": "a se sprijini • a se rezema"
+  },
+  "present": {
+   "en": "I lean · he leans",
+   "ro": "eu mă sprijin · el se sprijină"
+  },
+  "continuous": {
+   "en": "he is leaning",
+   "ro": "el se sprijină acum"
+  },
+  "past": {
+   "en": "he leaned / leant",
+   "ro": "el se sprijini"
+  },
+  "perfect": {
+   "en": "he has leaned / leant",
+   "ro": "el s-a sprijinit"
+  },
+  "future": {
+   "en": "he will lean",
+   "ro": "el se va sprijini"
+  },
+  "participle": {
+   "en": "leaned / leant",
+   "ro": "sprijinit"
+  }
+ },
+ {
+  "id": "a1:4",
+  "infinitive": {
+   "en": "learn",
+   "ro": "a învăța"
+  },
+  "present": {
+   "en": "I learn · he learns",
+   "ro": "eu învăț · el învață"
+  },
+  "continuous": {
+   "en": "he is learning",
+   "ro": "el învață acum"
+  },
+  "past": {
+   "en": "he learnt / learned",
+   "ro": "el învăță"
+  },
+  "perfect": {
+   "en": "he has learnt / learned",
+   "ro": "el a învățat"
+  },
+  "future": {
+   "en": "he will learn",
+   "ro": "el va învăța"
+  },
+  "participle": {
+   "en": "learnt / learned",
+   "ro": "învățat"
+  }
+ },
+ {
+  "id": "a2:2",
+  "infinitive": {
+   "en": "leave",
+   "ro": "a pleca • a părăsi"
+  },
+  "present": {
+   "en": "I leave · he leaves",
+   "ro": "eu plec · el pleacă"
+  },
+  "continuous": {
+   "en": "he is leaving",
+   "ro": "el pleacă acum"
+  },
+  "past": {
+   "en": "he left",
+   "ro": "el plecă"
+  },
+  "perfect": {
+   "en": "he has left",
+   "ro": "el a plecat"
+  },
+  "future": {
+   "en": "he will leave",
+   "ro": "el va pleca"
+  },
+  "participle": {
+   "en": "left",
+   "ro": "plecat"
+  }
+ },
+ {
+  "id": "a2:877",
+  "infinitive": {
+   "en": "lend",
+   "ro": "a da cu împrumut • a împrumuta"
+  },
+  "present": {
+   "en": "I lend · he lends",
+   "ro": "eu dau cu împrumut · el dă cu împrumut"
+  },
+  "continuous": {
+   "en": "he is lending",
+   "ro": "el dă cu împrumut acum"
+  },
+  "past": {
+   "en": "he lent",
+   "ro": "el dădu cu împrumut"
+  },
+  "perfect": {
+   "en": "he has lent",
+   "ro": "el a dat cu împrumut"
+  },
+  "future": {
+   "en": "he will lend",
+   "ro": "el va da cu împrumut"
+  },
+  "participle": {
+   "en": "lent",
+   "ro": "dat cu împrumut"
+  }
+ },
+ {
+  "id": "a1:356",
+  "infinitive": {
+   "en": "let",
+   "ro": "a lăsa • a permite"
+  },
+  "present": {
+   "en": "I let · he lets",
+   "ro": "eu las · el lasă"
+  },
+  "continuous": {
+   "en": "he is letting",
+   "ro": "el lasă acum"
+  },
+  "past": {
+   "en": "he let",
+   "ro": "el lăsă"
+  },
+  "perfect": {
+   "en": "he has let",
+   "ro": "el a lăsat"
+  },
+  "future": {
+   "en": "he will let",
+   "ro": "el va lăsa"
+  },
+  "participle": {
+   "en": "let",
+   "ro": "lăsat"
+  }
+ },
+ {
+  "id": "a1:377",
+  "infinitive": {
+   "en": "lie",
+   "ro": "a sta întins • a se afla"
+  },
+  "present": {
+   "en": "I lie · he lies",
+   "ro": "eu stau întins · el stă întins"
+  },
+  "continuous": {
+   "en": "he is lying",
+   "ro": "el stă întins acum"
+  },
+  "past": {
+   "en": "he lay",
+   "ro": "el stătu întins"
+  },
+  "perfect": {
+   "en": "he has lain",
+   "ro": "el a stat întins"
+  },
+  "future": {
+   "en": "he will lie",
+   "ro": "el va sta întins"
+  },
+  "participle": {
+   "en": "lain",
+   "ro": "stat întins"
+  }
+ },
+ {
+  "id": "a2:75",
+  "infinitive": {
+   "en": "light",
+   "ro": "a aprinde"
+  },
+  "present": {
+   "en": "I light · he lights",
+   "ro": "eu aprind · el aprinde"
+  },
+  "continuous": {
+   "en": "he is lighting",
+   "ro": "el aprinde acum"
+  },
+  "past": {
+   "en": "he lit",
+   "ro": "el aprinse"
+  },
+  "perfect": {
+   "en": "he has lit",
+   "ro": "el a aprins"
+  },
+  "future": {
+   "en": "he will light",
+   "ro": "el va aprinde"
+  },
+  "participle": {
+   "en": "lit",
+   "ro": "aprins"
+  }
+ },
+ {
+  "id": "a1:620",
+  "infinitive": {
+   "en": "lose",
+   "ro": "a pierde"
+  },
+  "present": {
+   "en": "I lose · he loses",
+   "ro": "eu pierd · el pierde"
+  },
+  "continuous": {
+   "en": "he is losing",
+   "ro": "el pierde acum"
+  },
+  "past": {
+   "en": "he lost",
+   "ro": "el pierdu"
+  },
+  "perfect": {
+   "en": "he has lost",
+   "ro": "el a pierdut"
+  },
+  "future": {
+   "en": "he will lose",
+   "ro": "el va pierde"
+  },
+  "participle": {
+   "en": "lost",
+   "ro": "pierdut"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "make",
+   "ro": "a face"
+  },
+  "present": {
+   "en": "I make · he makes",
+   "ro": "eu fac · el face"
+  },
+  "continuous": {
+   "en": "he is making",
+   "ro": "el face acum"
+  },
+  "past": {
+   "en": "he made",
+   "ro": "el făcu"
+  },
+  "perfect": {
+   "en": "he has made",
+   "ro": "el a făcut"
+  },
+  "future": {
+   "en": "he will make",
+   "ro": "el va face"
+  },
+  "participle": {
+   "en": "made",
+   "ro": "făcut"
+  }
+ },
+ {
+  "id": "a1:75",
+  "infinitive": {
+   "en": "mean",
+   "ro": "a însemna • a vrea să spună"
+  },
+  "present": {
+   "en": "I mean · he means",
+   "ro": "eu însemn · el înseamnă"
+  },
+  "continuous": {
+   "en": "",
+   "ro": ""
+  },
+  "past": {
+   "en": "he meant",
+   "ro": "el însemnă"
+  },
+  "perfect": {
+   "en": "he has meant",
+   "ro": "el a însemnat"
+  },
+  "future": {
+   "en": "he will mean",
+   "ro": "el va însemna"
+  },
+  "participle": {
+   "en": "meant",
+   "ro": "însemnat"
+  }
+ },
+ {
+  "id": "a2:1300",
+  "infinitive": {
+   "en": "meet",
+   "ro": "a întâlni • a se întâlni"
+  },
+  "present": {
+   "en": "I meet · he meets",
+   "ro": "eu întâlnesc · el întâlnește"
+  },
+  "continuous": {
+   "en": "he is meeting",
+   "ro": "el întâlnește acum"
+  },
+  "past": {
+   "en": "he met",
+   "ro": "el întâlni"
+  },
+  "perfect": {
+   "en": "he has met",
+   "ro": "el a întâlnit"
+  },
+  "future": {
+   "en": "he will meet",
+   "ro": "el va întâlni"
+  },
+  "participle": {
+   "en": "met",
+   "ro": "întâlnit"
+  }
+ },
+ {
+  "id": "b1:1396",
+  "infinitive": {
+   "en": "mislead",
+   "ro": "a induce în eroare"
+  },
+  "present": {
+   "en": "I mislead · he misleads",
+   "ro": "eu induc în eroare · el induce în eroare"
+  },
+  "continuous": {
+   "en": "he is misleading",
+   "ro": "el induce în eroare acum"
+  },
+  "past": {
+   "en": "he misled",
+   "ro": "el induse în eroare"
+  },
+  "perfect": {
+   "en": "he has misled",
+   "ro": "el a indus în eroare"
+  },
+  "future": {
+   "en": "he will mislead",
+   "ro": "el va induce în eroare"
+  },
+  "participle": {
+   "en": "misled",
+   "ro": "indus în eroare"
+  }
+ },
+ {
+  "id": "b1:1816",
+  "infinitive": {
+   "en": "mow",
+   "ro": "a cosi • a tunde (iarba)"
+  },
+  "present": {
+   "en": "I mow · he mows",
+   "ro": "eu cosesc · el cosește"
+  },
+  "continuous": {
+   "en": "he is mowing",
+   "ro": "el cosește acum"
+  },
+  "past": {
+   "en": "he mowed",
+   "ro": "el cosi"
+  },
+  "perfect": {
+   "en": "he has mown / mowed",
+   "ro": "el a cosit"
+  },
+  "future": {
+   "en": "he will mow",
+   "ro": "el va cosi"
+  },
+  "participle": {
+   "en": "mown / mowed",
+   "ro": "cosit"
+  }
+ },
+ {
+  "id": "b1:2958",
+  "infinitive": {
+   "en": "overcome",
+   "ro": "a depăși • a învinge"
+  },
+  "present": {
+   "en": "I overcome · he overcomes",
+   "ro": "eu depășesc · el depășește"
+  },
+  "continuous": {
+   "en": "he is overcoming",
+   "ro": "el depășește acum"
+  },
+  "past": {
+   "en": "he overcame",
+   "ro": "el depăși"
+  },
+  "perfect": {
+   "en": "he has overcome",
+   "ro": "el a depășit"
+  },
+  "future": {
+   "en": "he will overcome",
+   "ro": "el va depăși"
+  },
+  "participle": {
+   "en": "overcome",
+   "ro": "depășit"
+  }
+ },
+ {
+  "id": "b1:3101",
+  "infinitive": {
+   "en": "oversleep",
+   "ro": "a dormi prea mult • a nu se trezi la timp"
+  },
+  "present": {
+   "en": "I oversleep · he oversleeps",
+   "ro": "eu dorm prea mult · el doarme prea mult"
+  },
+  "continuous": {
+   "en": "he is oversleeping",
+   "ro": "el doarme prea mult acum"
+  },
+  "past": {
+   "en": "he overslept",
+   "ro": "el dormi prea mult"
+  },
+  "perfect": {
+   "en": "he has overslept",
+   "ro": "el a dormit prea mult"
+  },
+  "future": {
+   "en": "he will oversleep",
+   "ro": "el va dormi prea mult"
+  },
+  "participle": {
+   "en": "overslept",
+   "ro": "dormit prea mult"
+  }
+ },
+ {
+  "id": "b1:2948",
+  "infinitive": {
+   "en": "overtake",
+   "ro": "a depăși"
+  },
+  "present": {
+   "en": "I overtake · he overtakes",
+   "ro": "eu depășesc · el depășește"
+  },
+  "continuous": {
+   "en": "he is overtaking",
+   "ro": "el depășește acum"
+  },
+  "past": {
+   "en": "he overtook",
+   "ro": "el depăși"
+  },
+  "perfect": {
+   "en": "he has overtaken",
+   "ro": "el a depășit"
+  },
+  "future": {
+   "en": "he will overtake",
+   "ro": "el va depăși"
+  },
+  "participle": {
+   "en": "overtaken",
+   "ro": "depășit"
+  }
+ },
+ {
+  "id": "a1:778",
+  "infinitive": {
+   "en": "pay",
+   "ro": "a plăti"
+  },
+  "present": {
+   "en": "I pay · he pays",
+   "ro": "eu plătesc · el plătește"
+  },
+  "continuous": {
+   "en": "he is paying",
+   "ro": "el plătește acum"
+  },
+  "past": {
+   "en": "he paid",
+   "ro": "el plăti"
+  },
+  "perfect": {
+   "en": "he has paid",
+   "ro": "el a plătit"
+  },
+  "future": {
+   "en": "he will pay",
+   "ro": "el va plăti"
+  },
+  "participle": {
+   "en": "paid",
+   "ro": "plătit"
+  }
+ },
+ {
+  "id": "b1:424",
+  "infinitive": {
+   "en": "prove",
+   "ro": "a dovedi"
+  },
+  "present": {
+   "en": "I prove · he proves",
+   "ro": "eu dovedesc · el dovedește"
+  },
+  "continuous": {
+   "en": "he is proving",
+   "ro": "el dovedește acum"
+  },
+  "past": {
+   "en": "he proved",
+   "ro": "el dovedi"
+  },
+  "perfect": {
+   "en": "he has proved / proven",
+   "ro": "el a dovedit"
+  },
+  "future": {
+   "en": "he will prove",
+   "ro": "el va dovedi"
+  },
+  "participle": {
+   "en": "proved / proven",
+   "ro": "dovedit"
+  }
+ },
+ {
+  "id": "a1:363",
+  "infinitive": {
+   "en": "put",
+   "ro": "a pune"
+  },
+  "present": {
+   "en": "I put · he puts",
+   "ro": "eu pun · el pune"
+  },
+  "continuous": {
+   "en": "he is putting",
+   "ro": "el pune acum"
+  },
+  "past": {
+   "en": "he put",
+   "ro": "el puse"
+  },
+  "perfect": {
+   "en": "he has put",
+   "ro": "el a pus"
+  },
+  "future": {
+   "en": "he will put",
+   "ro": "el va pune"
+  },
+  "participle": {
+   "en": "put",
+   "ro": "pus"
+  }
+ },
+ {
+  "id": "a1:369",
+  "infinitive": {
+   "en": "read",
+   "ro": "a citi"
+  },
+  "present": {
+   "en": "I read · he reads",
+   "ro": "eu citesc · el citește"
+  },
+  "continuous": {
+   "en": "he is reading",
+   "ro": "el citește acum"
+  },
+  "past": {
+   "en": "he read",
+   "ro": "el citi"
+  },
+  "perfect": {
+   "en": "he has read",
+   "ro": "el a citit"
+  },
+  "future": {
+   "en": "he will read",
+   "ro": "el va citi"
+  },
+  "participle": {
+   "en": "read",
+   "ro": "citit"
+  }
+ },
+ {
+  "id": "a2:1150",
+  "infinitive": {
+   "en": "ride",
+   "ro": "a călări • a merge (cu bicicleta)"
+  },
+  "present": {
+   "en": "I ride · he rides",
+   "ro": "eu călăresc · el călărește"
+  },
+  "continuous": {
+   "en": "he is riding",
+   "ro": "el călărește acum"
+  },
+  "past": {
+   "en": "he rode",
+   "ro": "el călări"
+  },
+  "perfect": {
+   "en": "he has ridden",
+   "ro": "el a călărit"
+  },
+  "future": {
+   "en": "he will ride",
+   "ro": "el va călări"
+  },
+  "participle": {
+   "en": "ridden",
+   "ro": "călărit"
+  }
+ },
+ {
+  "id": "a2:817",
+  "infinitive": {
+   "en": "ring",
+   "ro": "a suna"
+  },
+  "present": {
+   "en": "I ring · he rings",
+   "ro": "eu sun · el sună"
+  },
+  "continuous": {
+   "en": "he is ringing",
+   "ro": "el sună acum"
+  },
+  "past": {
+   "en": "he rang",
+   "ro": "el sună"
+  },
+  "perfect": {
+   "en": "he has rung",
+   "ro": "el a sunat"
+  },
+  "future": {
+   "en": "he will ring",
+   "ro": "el va suna"
+  },
+  "participle": {
+   "en": "rung",
+   "ro": "sunat"
+  }
+ },
+ {
+  "id": "a2:116",
+  "infinitive": {
+   "en": "rise",
+   "ro": "a se ridica • a răsări"
+  },
+  "present": {
+   "en": "I rise · he rises",
+   "ro": "eu mă ridic · el se ridică"
+  },
+  "continuous": {
+   "en": "he is rising",
+   "ro": "el se ridică acum"
+  },
+  "past": {
+   "en": "he rose",
+   "ro": "el se ridică"
+  },
+  "perfect": {
+   "en": "he has risen",
+   "ro": "el s-a ridicat"
+  },
+  "future": {
+   "en": "he will rise",
+   "ro": "el se va ridica"
+  },
+  "participle": {
+   "en": "risen",
+   "ro": "ridicat"
+  }
+ },
+ {
+  "id": "a1:357",
+  "infinitive": {
+   "en": "run",
+   "ro": "a alerga • a funcționa"
+  },
+  "present": {
+   "en": "I run · he runs",
+   "ro": "eu alerg · el aleargă"
+  },
+  "continuous": {
+   "en": "he is running",
+   "ro": "el aleargă acum"
+  },
+  "past": {
+   "en": "he ran",
+   "ro": "el alergă"
+  },
+  "perfect": {
+   "en": "he has run",
+   "ro": "el a alergat"
+  },
+  "future": {
+   "en": "he will run",
+   "ro": "el va alerga"
+  },
+  "participle": {
+   "en": "run",
+   "ro": "alergat"
+  }
+ },
+ {
+  "id": "a1:505",
+  "infinitive": {
+   "en": "say",
+   "ro": "a spune • a zice"
+  },
+  "present": {
+   "en": "I say · he says",
+   "ro": "eu spun · el spune"
+  },
+  "continuous": {
+   "en": "he is saying",
+   "ro": "el spune acum"
+  },
+  "past": {
+   "en": "he said",
+   "ro": "el spuse"
+  },
+  "perfect": {
+   "en": "he has said",
+   "ro": "el a spus"
+  },
+  "future": {
+   "en": "he will say",
+   "ro": "el va spune"
+  },
+  "participle": {
+   "en": "said",
+   "ro": "spus"
+  }
+ },
+ {
+  "id": "a1:539",
+  "infinitive": {
+   "en": "see",
+   "ro": "a vedea"
+  },
+  "present": {
+   "en": "I see · he sees",
+   "ro": "eu văd · el vede"
+  },
+  "continuous": {
+   "en": "",
+   "ro": ""
+  },
+  "past": {
+   "en": "he saw",
+   "ro": "el văzu"
+  },
+  "perfect": {
+   "en": "he has seen",
+   "ro": "el a văzut"
+  },
+  "future": {
+   "en": "he will see",
+   "ro": "el va vedea"
+  },
+  "participle": {
+   "en": "seen",
+   "ro": "văzut"
+  }
+ },
+ {
+  "id": "a1:619",
+  "infinitive": {
+   "en": "sell",
+   "ro": "a vinde"
+  },
+  "present": {
+   "en": "I sell · he sells",
+   "ro": "eu vând · el vinde"
+  },
+  "continuous": {
+   "en": "he is selling",
+   "ro": "el vinde acum"
+  },
+  "past": {
+   "en": "he sold",
+   "ro": "el vându"
+  },
+  "perfect": {
+   "en": "he has sold",
+   "ro": "el a vândut"
+  },
+  "future": {
+   "en": "he will sell",
+   "ro": "el va vinde"
+  },
+  "participle": {
+   "en": "sold",
+   "ro": "vândut"
+  }
+ },
+ {
+  "id": "a1:511",
+  "infinitive": {
+   "en": "send",
+   "ro": "a trimite"
+  },
+  "present": {
+   "en": "I send · he sends",
+   "ro": "eu trimit · el trimite"
+  },
+  "continuous": {
+   "en": "he is sending",
+   "ro": "el trimite acum"
+  },
+  "past": {
+   "en": "he sent",
+   "ro": "el trimise"
+  },
+  "perfect": {
+   "en": "he has sent",
+   "ro": "el a trimis"
+  },
+  "future": {
+   "en": "he will send",
+   "ro": "el va trimite"
+  },
+  "participle": {
+   "en": "sent",
+   "ro": "trimis"
+  }
+ },
+ {
+  "id": "b1:892",
+  "infinitive": {
+   "en": "set",
+   "ro": "a stabili • a fixa"
+  },
+  "present": {
+   "en": "I set · he sets",
+   "ro": "eu stabilesc · el stabilește"
+  },
+  "continuous": {
+   "en": "he is setting",
+   "ro": "el stabilește acum"
+  },
+  "past": {
+   "en": "he set",
+   "ro": "el stabili"
+  },
+  "perfect": {
+   "en": "he has set",
+   "ro": "el a stabilit"
+  },
+  "future": {
+   "en": "he will set",
+   "ro": "el va stabili"
+  },
+  "participle": {
+   "en": "set",
+   "ro": "stabilit"
+  }
+ },
+ {
+  "id": "a2:991",
+  "infinitive": {
+   "en": "sew",
+   "ro": "a coase"
+  },
+  "present": {
+   "en": "I sew · he sews",
+   "ro": "eu cos · el coase"
+  },
+  "continuous": {
+   "en": "he is sewing",
+   "ro": "el coase acum"
+  },
+  "past": {
+   "en": "he sewed",
+   "ro": "el cusu"
+  },
+  "perfect": {
+   "en": "he has sewn / sewed",
+   "ro": "el a cusut"
+  },
+  "future": {
+   "en": "he will sew",
+   "ro": "el va coase"
+  },
+  "participle": {
+   "en": "sewn / sewed",
+   "ro": "cusut"
+  }
+ },
+ {
+  "id": "b1:2530",
+  "infinitive": {
+   "en": "shake",
+   "ro": "a scutura • a agita"
+  },
+  "present": {
+   "en": "I shake · he shakes",
+   "ro": "eu scutur · el scutură"
+  },
+  "continuous": {
+   "en": "he is shaking",
+   "ro": "el scutură acum"
+  },
+  "past": {
+   "en": "he shook",
+   "ro": "el scutură"
+  },
+  "perfect": {
+   "en": "he has shaken",
+   "ro": "el a scuturat"
+  },
+  "future": {
+   "en": "he will shake",
+   "ro": "el va scutura"
+  },
+  "participle": {
+   "en": "shaken",
+   "ro": "scuturat"
+  }
+ },
+ {
+  "id": "a2:1214",
+  "infinitive": {
+   "en": "shine",
+   "ro": "a străluci"
+  },
+  "present": {
+   "en": "it shines",
+   "ro": "strălucește"
+  },
+  "continuous": {
+   "en": "it is shining",
+   "ro": "strălucește acum"
+  },
+  "past": {
+   "en": "it shone",
+   "ro": "străluci"
+  },
+  "perfect": {
+   "en": "it has shone",
+   "ro": "a strălucit"
+  },
+  "future": {
+   "en": "it will shine",
+   "ro": "va străluci"
+  },
+  "participle": {
+   "en": "shone",
+   "ro": "strălucit"
+  }
+ },
+ {
+  "id": "a2:1219",
+  "infinitive": {
+   "en": "shoot",
+   "ro": "a trage • a împușca"
+  },
+  "present": {
+   "en": "I shoot · he shoots",
+   "ro": "eu trag · el trage"
+  },
+  "continuous": {
+   "en": "he is shooting",
+   "ro": "el trage acum"
+  },
+  "past": {
+   "en": "he shot",
+   "ro": "el trase"
+  },
+  "perfect": {
+   "en": "he has shot",
+   "ro": "el a tras"
+  },
+  "future": {
+   "en": "he will shoot",
+   "ro": "el va trage"
+  },
+  "participle": {
+   "en": "shot",
+   "ro": "tras"
+  }
+ },
+ {
+  "id": "a2:1755",
+  "infinitive": {
+   "en": "show",
+   "ro": "a arăta"
+  },
+  "present": {
+   "en": "I show · he shows",
+   "ro": "eu arăt · el arată"
+  },
+  "continuous": {
+   "en": "he is showing",
+   "ro": "el arată acum"
+  },
+  "past": {
+   "en": "he showed",
+   "ro": "el arătă"
+  },
+  "perfect": {
+   "en": "he has shown / showed",
+   "ro": "el a arătat"
+  },
+  "future": {
+   "en": "he will show",
+   "ro": "el va arăta"
+  },
+  "participle": {
+   "en": "shown / showed",
+   "ro": "arătat"
+  }
+ },
+ {
+  "id": "b2:549",
+  "infinitive": {
+   "en": "shrink",
+   "ro": "a se micșora • a intra la apă"
+  },
+  "present": {
+   "en": "it shrinks",
+   "ro": "se micșorează"
+  },
+  "continuous": {
+   "en": "it is shrinking",
+   "ro": "se micșorează acum"
+  },
+  "past": {
+   "en": "it shrank",
+   "ro": "se micșoră"
+  },
+  "perfect": {
+   "en": "it has shrunk",
+   "ro": "s-a micșorat"
+  },
+  "future": {
+   "en": "it will shrink",
+   "ro": "se va micșora"
+  },
+  "participle": {
+   "en": "shrunk",
+   "ro": "micșorat"
+  }
+ },
+ {
+  "id": "a1:673",
+  "infinitive": {
+   "en": "shut",
+   "ro": "a închide"
+  },
+  "present": {
+   "en": "I shut · he shuts",
+   "ro": "eu închid · el închide"
+  },
+  "continuous": {
+   "en": "he is shutting",
+   "ro": "el închide acum"
+  },
+  "past": {
+   "en": "he shut",
+   "ro": "el închise"
+  },
+  "perfect": {
+   "en": "he has shut",
+   "ro": "el a închis"
+  },
+  "future": {
+   "en": "he will shut",
+   "ro": "el va închide"
+  },
+  "participle": {
+   "en": "shut",
+   "ro": "închis"
+  }
+ },
+ {
+  "id": "a1:557",
+  "infinitive": {
+   "en": "sing",
+   "ro": "a cânta"
+  },
+  "present": {
+   "en": "I sing · he sings",
+   "ro": "eu cânt · el cântă"
+  },
+  "continuous": {
+   "en": "he is singing",
+   "ro": "el cântă acum"
+  },
+  "past": {
+   "en": "he sang",
+   "ro": "el cântă"
+  },
+  "perfect": {
+   "en": "he has sung",
+   "ro": "el a cântat"
+  },
+  "future": {
+   "en": "he will sing",
+   "ro": "el va cânta"
+  },
+  "participle": {
+   "en": "sung",
+   "ro": "cântat"
+  }
+ },
+ {
+  "id": "b1:2626",
+  "infinitive": {
+   "en": "sink",
+   "ro": "a se scufunda"
+  },
+  "present": {
+   "en": "I sink · he sinks",
+   "ro": "eu mă scufund · el se scufundă"
+  },
+  "continuous": {
+   "en": "he is sinking",
+   "ro": "el se scufundă acum"
+  },
+  "past": {
+   "en": "he sank",
+   "ro": "el se scufundă"
+  },
+  "perfect": {
+   "en": "he has sunk",
+   "ro": "el s-a scufundat"
+  },
+  "future": {
+   "en": "he will sink",
+   "ro": "el se va scufunda"
+  },
+  "participle": {
+   "en": "sunk",
+   "ro": "scufundat"
+  }
+ },
+ {
+  "id": "a1:558",
+  "infinitive": {
+   "en": "sit",
+   "ro": "a ședea • a sta jos"
+  },
+  "present": {
+   "en": "I sit · he sits",
+   "ro": "eu șed · el șade"
+  },
+  "continuous": {
+   "en": "he is sitting",
+   "ro": "el șade acum"
+  },
+  "past": {
+   "en": "he sat",
+   "ro": "el șezu"
+  },
+  "perfect": {
+   "en": "he has sat",
+   "ro": "el a șezut"
+  },
+  "future": {
+   "en": "he will sit",
+   "ro": "el va ședea"
+  },
+  "participle": {
+   "en": "sat",
+   "ro": "șezut"
+  }
+ },
+ {
+  "id": "a1:512",
+  "infinitive": {
+   "en": "sleep",
+   "ro": "a dormi"
+  },
+  "present": {
+   "en": "I sleep · he sleeps",
+   "ro": "eu dorm · el doarme"
+  },
+  "continuous": {
+   "en": "he is sleeping",
+   "ro": "el doarme acum"
+  },
+  "past": {
+   "en": "he slept",
+   "ro": "el dormi"
+  },
+  "perfect": {
+   "en": "he has slept",
+   "ro": "el a dormit"
+  },
+  "future": {
+   "en": "he will sleep",
+   "ro": "el va dormi"
+  },
+  "participle": {
+   "en": "slept",
+   "ro": "dormit"
+  }
+ },
+ {
+  "id": "a2:1181",
+  "infinitive": {
+   "en": "slide",
+   "ro": "a aluneca"
+  },
+  "present": {
+   "en": "I slide · he slides",
+   "ro": "eu alunec · el alunecă"
+  },
+  "continuous": {
+   "en": "he is sliding",
+   "ro": "el alunecă acum"
+  },
+  "past": {
+   "en": "he slid",
+   "ro": "el alunecă"
+  },
+  "perfect": {
+   "en": "he has slid",
+   "ro": "el a alunecat"
+  },
+  "future": {
+   "en": "he will slide",
+   "ro": "el va aluneca"
+  },
+  "participle": {
+   "en": "slid",
+   "ro": "alunecat"
+  }
+ },
+ {
+  "id": "a2:1163",
+  "infinitive": {
+   "en": "smell",
+   "ro": "a mirosi"
+  },
+  "present": {
+   "en": "I smell · he smells",
+   "ro": "eu miros · el miroase"
+  },
+  "continuous": {
+   "en": "he is smelling",
+   "ro": "el miroase acum"
+  },
+  "past": {
+   "en": "he smelt / smelled",
+   "ro": "el mirosi"
+  },
+  "perfect": {
+   "en": "he has smelt / smelled",
+   "ro": "el a mirosit"
+  },
+  "future": {
+   "en": "he will smell",
+   "ro": "el va mirosi"
+  },
+  "participle": {
+   "en": "smelt / smelled",
+   "ro": "mirosit"
+  }
+ },
+ {
+  "id": "b1:2454",
+  "infinitive": {
+   "en": "sneak",
+   "ro": "a se furișa"
+  },
+  "present": {
+   "en": "I sneak · he sneaks",
+   "ro": "eu mă furișez · el se furișează"
+  },
+  "continuous": {
+   "en": "he is sneaking",
+   "ro": "el se furișează acum"
+  },
+  "past": {
+   "en": "he sneaked",
+   "ro": "el se furișă"
+  },
+  "perfect": {
+   "en": "he has sneaked",
+   "ro": "el s-a furișat"
+  },
+  "future": {
+   "en": "he will sneak",
+   "ro": "el se va furișa"
+  },
+  "participle": {
+   "en": "sneaked",
+   "ro": "furișat"
+  }
+ },
+ {
+  "id": "b1:2372",
+  "infinitive": {
+   "en": "sow",
+   "ro": "a semăna"
+  },
+  "present": {
+   "en": "I sow · he sows",
+   "ro": "eu semăn · el seamănă"
+  },
+  "continuous": {
+   "en": "he is sowing",
+   "ro": "el seamănă acum"
+  },
+  "past": {
+   "en": "he sowed",
+   "ro": "el semănă"
+  },
+  "perfect": {
+   "en": "he has sown / sowed",
+   "ro": "el a semănat"
+  },
+  "future": {
+   "en": "he will sow",
+   "ro": "el va semăna"
+  },
+  "participle": {
+   "en": "sown / sowed",
+   "ro": "semănat"
+  }
+ },
+ {
+  "id": "a1:5",
+  "infinitive": {
+   "en": "speak",
+   "ro": "a vorbi"
+  },
+  "present": {
+   "en": "I speak · he speaks",
+   "ro": "eu vorbesc · el vorbește"
+  },
+  "continuous": {
+   "en": "he is speaking",
+   "ro": "el vorbește acum"
+  },
+  "past": {
+   "en": "he spoke",
+   "ro": "el vorbi"
+  },
+  "perfect": {
+   "en": "he has spoken",
+   "ro": "el a vorbit"
+  },
+  "future": {
+   "en": "he will speak",
+   "ro": "el va vorbi"
+  },
+  "participle": {
+   "en": "spoken",
+   "ro": "vorbit"
+  }
+ },
+ {
+  "id": "a1:717",
+  "infinitive": {
+   "en": "spell",
+   "ro": "a spune pe litere"
+  },
+  "present": {
+   "en": "I spell · he spells",
+   "ro": "eu spun pe litere · el spune pe litere"
+  },
+  "continuous": {
+   "en": "he is spelling",
+   "ro": "el spune pe litere acum"
+  },
+  "past": {
+   "en": "he spelt / spelled",
+   "ro": "el spuse pe litere"
+  },
+  "perfect": {
+   "en": "he has spelt / spelled",
+   "ro": "el a spus pe litere"
+  },
+  "future": {
+   "en": "he will spell",
+   "ro": "el va spune pe litere"
+  },
+  "participle": {
+   "en": "spelt / spelled",
+   "ro": "spus pe litere"
+  }
+ },
+ {
+  "id": "a2:1511",
+  "infinitive": {
+   "en": "spend",
+   "ro": "a petrece • a cheltui"
+  },
+  "present": {
+   "en": "I spend · he spends",
+   "ro": "eu petrec · el petrece"
+  },
+  "continuous": {
+   "en": "he is spending",
+   "ro": "el petrece acum"
+  },
+  "past": {
+   "en": "he spent",
+   "ro": "el petrecu"
+  },
+  "perfect": {
+   "en": "he has spent",
+   "ro": "el a petrecut"
+  },
+  "future": {
+   "en": "he will spend",
+   "ro": "el va petrece"
+  },
+  "participle": {
+   "en": "spent",
+   "ro": "petrecut"
+  }
+ },
+ {
+  "id": "b1:2684",
+  "infinitive": {
+   "en": "spin",
+   "ro": "a toarce • a se învârti"
+  },
+  "present": {
+   "en": "I spin · he spins",
+   "ro": "eu torc · el toarce"
+  },
+  "continuous": {
+   "en": "he is spinning",
+   "ro": "el toarce acum"
+  },
+  "past": {
+   "en": "he spun",
+   "ro": "el toarse"
+  },
+  "perfect": {
+   "en": "he has spun",
+   "ro": "el a tors"
+  },
+  "future": {
+   "en": "he will spin",
+   "ro": "el va toarce"
+  },
+  "participle": {
+   "en": "spun",
+   "ro": "tors"
+  }
+ },
+ {
+  "id": "b1:2707",
+  "infinitive": {
+   "en": "spit",
+   "ro": "a scuipa"
+  },
+  "present": {
+   "en": "I spit · he spits",
+   "ro": "eu scuip · el scuipă"
+  },
+  "continuous": {
+   "en": "he is spitting",
+   "ro": "el scuipă acum"
+  },
+  "past": {
+   "en": "he spat",
+   "ro": "el scuipă"
+  },
+  "perfect": {
+   "en": "he has spat",
+   "ro": "el a scuipat"
+  },
+  "future": {
+   "en": "he will spit",
+   "ro": "el va scuipa"
+  },
+  "participle": {
+   "en": "spat",
+   "ro": "scuipat"
+  }
+ },
+ {
+  "id": "b1:2662",
+  "infinitive": {
+   "en": "split",
+   "ro": "a despica • a împărți"
+  },
+  "present": {
+   "en": "I split · he splits",
+   "ro": "eu despic · el despică"
+  },
+  "continuous": {
+   "en": "he is splitting",
+   "ro": "el despică acum"
+  },
+  "past": {
+   "en": "he split",
+   "ro": "el despică"
+  },
+  "perfect": {
+   "en": "he has split",
+   "ro": "el a despicat"
+  },
+  "future": {
+   "en": "he will split",
+   "ro": "el va despica"
+  },
+  "participle": {
+   "en": "split",
+   "ro": "despicat"
+  }
+ },
+ {
+  "id": "b1:3055",
+  "infinitive": {
+   "en": "spoil",
+   "ro": "a strica"
+  },
+  "present": {
+   "en": "I spoil · he spoils",
+   "ro": "eu stric · el strică"
+  },
+  "continuous": {
+   "en": "he is spoiling",
+   "ro": "el strică acum"
+  },
+  "past": {
+   "en": "he spoilt / spoiled",
+   "ro": "el strică"
+  },
+  "perfect": {
+   "en": "he has spoilt / spoiled",
+   "ro": "el a stricat"
+  },
+  "future": {
+   "en": "he will spoil",
+   "ro": "el va strica"
+  },
+  "participle": {
+   "en": "spoilt / spoiled",
+   "ro": "stricat"
+  }
+ },
+ {
+  "id": "b1:3050",
+  "infinitive": {
+   "en": "spread",
+   "ro": "a răspândi • a se răspândi"
+  },
+  "present": {
+   "en": "I spread · he spreads",
+   "ro": "eu răspândesc · el răspândește"
+  },
+  "continuous": {
+   "en": "he is spreading",
+   "ro": "el răspândește acum"
+  },
+  "past": {
+   "en": "he spread",
+   "ro": "el răspândi"
+  },
+  "perfect": {
+   "en": "he has spread",
+   "ro": "el a răspândit"
+  },
+  "future": {
+   "en": "he will spread",
+   "ro": "el va răspândi"
+  },
+  "participle": {
+   "en": "spread",
+   "ro": "răspândit"
+  }
+ },
+ {
+  "id": "a1:576",
+  "infinitive": {
+   "en": "stand",
+   "ro": "a sta în picioare"
+  },
+  "present": {
+   "en": "I stand · he stands",
+   "ro": "eu stau în picioare · el stă în picioare"
+  },
+  "continuous": {
+   "en": "he is standing",
+   "ro": "el stă în picioare acum"
+  },
+  "past": {
+   "en": "he stood",
+   "ro": "el stătu în picioare"
+  },
+  "perfect": {
+   "en": "he has stood",
+   "ro": "el a stat în picioare"
+  },
+  "future": {
+   "en": "he will stand",
+   "ro": "el va sta în picioare"
+  },
+  "participle": {
+   "en": "stood",
+   "ro": "stat în picioare"
+  }
+ },
+ {
+  "id": "a2:1375",
+  "infinitive": {
+   "en": "steal",
+   "ro": "a fura"
+  },
+  "present": {
+   "en": "I steal · he steals",
+   "ro": "eu fur · el fură"
+  },
+  "continuous": {
+   "en": "he is stealing",
+   "ro": "el fură acum"
+  },
+  "past": {
+   "en": "he stole",
+   "ro": "el fură"
+  },
+  "perfect": {
+   "en": "he has stolen",
+   "ro": "el a furat"
+  },
+  "future": {
+   "en": "he will steal",
+   "ro": "el va fura"
+  },
+  "participle": {
+   "en": "stolen",
+   "ro": "furat"
+  }
+ },
+ {
+  "id": "b1:2731",
+  "infinitive": {
+   "en": "stick",
+   "ro": "a înfige • a lipi"
+  },
+  "present": {
+   "en": "I stick · he sticks",
+   "ro": "eu înfig · el înfige"
+  },
+  "continuous": {
+   "en": "he is sticking",
+   "ro": "el înfige acum"
+  },
+  "past": {
+   "en": "he stuck",
+   "ro": "el înfipse"
+  },
+  "perfect": {
+   "en": "he has stuck",
+   "ro": "el a înfipt"
+  },
+  "future": {
+   "en": "he will stick",
+   "ro": "el va înfige"
+  },
+  "participle": {
+   "en": "stuck",
+   "ro": "înfipt"
+  }
+ },
+ {
+  "id": "a2:1387",
+  "infinitive": {
+   "en": "stink",
+   "ro": "a puți • a mirosi urât"
+  },
+  "present": {
+   "en": "it stinks",
+   "ro": "pute"
+  },
+  "continuous": {
+   "en": "",
+   "ro": ""
+  },
+  "past": {
+   "en": "it stank",
+   "ro": "puți"
+  },
+  "perfect": {
+   "en": "it has stunk",
+   "ro": "a puțit"
+  },
+  "future": {
+   "en": "it will stink",
+   "ro": "va puți"
+  },
+  "participle": {
+   "en": "stunk",
+   "ro": "puțit"
+  }
+ },
+ {
+  "id": "b1:2791",
+  "infinitive": {
+   "en": "strike",
+   "ro": "a face grevă • a lovi"
+  },
+  "present": {
+   "en": "I strike · he strikes",
+   "ro": "eu fac grevă · el face grevă"
+  },
+  "continuous": {
+   "en": "he is striking",
+   "ro": "el face grevă acum"
+  },
+  "past": {
+   "en": "he struck",
+   "ro": "el făcu grevă"
+  },
+  "perfect": {
+   "en": "he has struck",
+   "ro": "el a făcut grevă"
+  },
+  "future": {
+   "en": "he will strike",
+   "ro": "el va face grevă"
+  },
+  "participle": {
+   "en": "struck",
+   "ro": "făcut grevă"
+  }
+ },
+ {
+  "id": "b1:919",
+  "infinitive": {
+   "en": "swear",
+   "ro": "a înjura • a jura"
+  },
+  "present": {
+   "en": "I swear · he swears",
+   "ro": "eu înjur · el înjură"
+  },
+  "continuous": {
+   "en": "he is swearing",
+   "ro": "el înjură acum"
+  },
+  "past": {
+   "en": "he swore",
+   "ro": "el înjură"
+  },
+  "perfect": {
+   "en": "he has sworn",
+   "ro": "el a înjurat"
+  },
+  "future": {
+   "en": "he will swear",
+   "ro": "el va înjura"
+  },
+  "participle": {
+   "en": "sworn",
+   "ro": "înjurat"
+  }
+ },
+ {
+  "id": "a2:466",
+  "infinitive": {
+   "en": "sweep",
+   "ro": "a mătura"
+  },
+  "present": {
+   "en": "I sweep · he sweeps",
+   "ro": "eu mătur · el mătură"
+  },
+  "continuous": {
+   "en": "he is sweeping",
+   "ro": "el mătură acum"
+  },
+  "past": {
+   "en": "he swept",
+   "ro": "el mătură"
+  },
+  "perfect": {
+   "en": "he has swept",
+   "ro": "el a măturat"
+  },
+  "future": {
+   "en": "he will sweep",
+   "ro": "el va mătura"
+  },
+  "participle": {
+   "en": "swept",
+   "ro": "măturat"
+  }
+ },
+ {
+  "id": "b1:2553",
+  "infinitive": {
+   "en": "swell",
+   "ro": "a se umfla"
+  },
+  "present": {
+   "en": "it swells",
+   "ro": "se umflă"
+  },
+  "continuous": {
+   "en": "it is swelling",
+   "ro": "se umflă acum"
+  },
+  "past": {
+   "en": "it swelled",
+   "ro": "se umflă"
+  },
+  "perfect": {
+   "en": "it has swollen / swelled",
+   "ro": "s-a umflat"
+  },
+  "future": {
+   "en": "it will swell",
+   "ro": "se va umfla"
+  },
+  "participle": {
+   "en": "swollen / swelled",
+   "ro": "umflat"
+  }
+ },
+ {
+  "id": "a1:531",
+  "infinitive": {
+   "en": "swim",
+   "ro": "a înota"
+  },
+  "present": {
+   "en": "I swim · he swims",
+   "ro": "eu înot · el înoată"
+  },
+  "continuous": {
+   "en": "he is swimming",
+   "ro": "el înoată acum"
+  },
+  "past": {
+   "en": "he swam",
+   "ro": "el înotă"
+  },
+  "perfect": {
+   "en": "he has swum",
+   "ro": "el a înotat"
+  },
+  "future": {
+   "en": "he will swim",
+   "ro": "el va înota"
+  },
+  "participle": {
+   "en": "swum",
+   "ro": "înotat"
+  }
+ },
+ {
+  "id": "a2:1211",
+  "infinitive": {
+   "en": "swing",
+   "ro": "a se legăna"
+  },
+  "present": {
+   "en": "I swing · he swings",
+   "ro": "eu mă legăn · el se leagănă"
+  },
+  "continuous": {
+   "en": "he is swinging",
+   "ro": "el se leagănă acum"
+  },
+  "past": {
+   "en": "he swung",
+   "ro": "el se legănă"
+  },
+  "perfect": {
+   "en": "he has swung",
+   "ro": "el s-a legănat"
+  },
+  "future": {
+   "en": "he will swing",
+   "ro": "el se va legăna"
+  },
+  "participle": {
+   "en": "swung",
+   "ro": "legănat"
+  }
+ },
+ {
+  "id": "a1:435",
+  "infinitive": {
+   "en": "take",
+   "ro": "a lua"
+  },
+  "present": {
+   "en": "I take · he takes",
+   "ro": "eu iau · el ia"
+  },
+  "continuous": {
+   "en": "he is taking",
+   "ro": "el ia acum"
+  },
+  "past": {
+   "en": "he took",
+   "ro": "el luă"
+  },
+  "perfect": {
+   "en": "he has taken",
+   "ro": "el a luat"
+  },
+  "future": {
+   "en": "he will take",
+   "ro": "el va lua"
+  },
+  "participle": {
+   "en": "taken",
+   "ro": "luat"
+  }
+ },
+ {
+  "id": "a2:874",
+  "infinitive": {
+   "en": "teach",
+   "ro": "a preda • a învăța"
+  },
+  "present": {
+   "en": "I teach · he teaches",
+   "ro": "eu predau · el predă"
+  },
+  "continuous": {
+   "en": "he is teaching",
+   "ro": "el predă acum"
+  },
+  "past": {
+   "en": "he taught",
+   "ro": "el predă"
+  },
+  "perfect": {
+   "en": "he has taught",
+   "ro": "el a predat"
+  },
+  "future": {
+   "en": "he will teach",
+   "ro": "el va preda"
+  },
+  "participle": {
+   "en": "taught",
+   "ro": "predat"
+  }
+ },
+ {
+  "id": "b1:2275",
+  "infinitive": {
+   "en": "tear",
+   "ro": "a rupe • a sfâșia"
+  },
+  "present": {
+   "en": "I tear · he tears",
+   "ro": "eu rup · el rupe"
+  },
+  "continuous": {
+   "en": "he is tearing",
+   "ro": "el rupe acum"
+  },
+  "past": {
+   "en": "he tore",
+   "ro": "el rupse"
+  },
+  "perfect": {
+   "en": "he has torn",
+   "ro": "el a rupt"
+  },
+  "future": {
+   "en": "he will tear",
+   "ro": "el va rupe"
+  },
+  "participle": {
+   "en": "torn",
+   "ro": "rupt"
+  }
+ },
+ {
+  "id": "a2:433",
+  "infinitive": {
+   "en": "tell",
+   "ro": "a povesti • a spune"
+  },
+  "present": {
+   "en": "I tell · he tells",
+   "ro": "eu povestesc · el povestește"
+  },
+  "continuous": {
+   "en": "he is telling",
+   "ro": "el povestește acum"
+  },
+  "past": {
+   "en": "he told",
+   "ro": "el povesti"
+  },
+  "perfect": {
+   "en": "he has told",
+   "ro": "el a povestit"
+  },
+  "future": {
+   "en": "he will tell",
+   "ro": "el va povesti"
+  },
+  "participle": {
+   "en": "told",
+   "ro": "povestit"
+  }
+ },
+ {
+  "id": "a1:133",
+  "infinitive": {
+   "en": "think",
+   "ro": "a gândi • a se gândi"
+  },
+  "present": {
+   "en": "I think · he thinks",
+   "ro": "eu gândesc · el gândește"
+  },
+  "continuous": {
+   "en": "he is thinking",
+   "ro": "el gândește acum"
+  },
+  "past": {
+   "en": "he thought",
+   "ro": "el gândi"
+  },
+  "perfect": {
+   "en": "he has thought",
+   "ro": "el a gândit"
+  },
+  "future": {
+   "en": "he will think",
+   "ro": "el va gândi"
+  },
+  "participle": {
+   "en": "thought",
+   "ro": "gândit"
+  }
+ },
+ {
+  "id": "a2:1578",
+  "infinitive": {
+   "en": "throw",
+   "ro": "a arunca"
+  },
+  "present": {
+   "en": "I throw · he throws",
+   "ro": "eu arunc · el aruncă"
+  },
+  "continuous": {
+   "en": "he is throwing",
+   "ro": "el aruncă acum"
+  },
+  "past": {
+   "en": "he threw",
+   "ro": "el aruncă"
+  },
+  "perfect": {
+   "en": "he has thrown",
+   "ro": "el a aruncat"
+  },
+  "future": {
+   "en": "he will throw",
+   "ro": "el va arunca"
+  },
+  "participle": {
+   "en": "thrown",
+   "ro": "aruncat"
+  }
+ },
+ {
+  "id": "c1:520",
+  "infinitive": {
+   "en": "undertake",
+   "ro": "a-și asuma • a se angaja"
+  },
+  "present": {
+   "en": "I undertake · he undertakes",
+   "ro": "eu îmi asum · el își asumă"
+  },
+  "continuous": {
+   "en": "he is undertaking",
+   "ro": "el își asumă acum"
+  },
+  "past": {
+   "en": "he undertook",
+   "ro": "el își asumă"
+  },
+  "perfect": {
+   "en": "he has undertaken",
+   "ro": "el și-a asumat"
+  },
+  "future": {
+   "en": "he will undertake",
+   "ro": "el își va asuma"
+  },
+  "participle": {
+   "en": "undertaken",
+   "ro": "asumat"
+  }
+ },
+ {
+  "id": "a1:621",
+  "infinitive": {
+   "en": "understand",
+   "ro": "a înțelege"
+  },
+  "present": {
+   "en": "I understand · he understands",
+   "ro": "eu înțeleg · el înțelege"
+  },
+  "continuous": {
+   "en": "",
+   "ro": ""
+  },
+  "past": {
+   "en": "he understood",
+   "ro": "el înțelese"
+  },
+  "perfect": {
+   "en": "he has understood",
+   "ro": "el a înțeles"
+  },
+  "future": {
+   "en": "he will understand",
+   "ro": "el va înțelege"
+  },
+  "participle": {
+   "en": "understood",
+   "ro": "înțeles"
+  }
+ },
+ {
+  "id": "a2:1563",
+  "infinitive": {
+   "en": "wake",
+   "ro": "a trezi • a se trezi"
+  },
+  "present": {
+   "en": "I wake · he wakes",
+   "ro": "eu trezesc · el trezește"
+  },
+  "continuous": {
+   "en": "he is waking",
+   "ro": "el trezește acum"
+  },
+  "past": {
+   "en": "he woke",
+   "ro": "el trezi"
+  },
+  "perfect": {
+   "en": "he has woken",
+   "ro": "el a trezit"
+  },
+  "future": {
+   "en": "he will wake",
+   "ro": "el va trezi"
+  },
+  "participle": {
+   "en": "woken",
+   "ro": "trezit"
+  }
+ },
+ {
+  "id": "b1:3377",
+  "infinitive": {
+   "en": "wear",
+   "ro": "a purta"
+  },
+  "present": {
+   "en": "I wear · he wears",
+   "ro": "eu port · el poartă"
+  },
+  "continuous": {
+   "en": "he is wearing",
+   "ro": "el poartă acum"
+  },
+  "past": {
+   "en": "he wore",
+   "ro": "el purtă"
+  },
+  "perfect": {
+   "en": "he has worn",
+   "ro": "el a purtat"
+  },
+  "future": {
+   "en": "he will wear",
+   "ro": "el va purta"
+  },
+  "participle": {
+   "en": "worn",
+   "ro": "purtat"
+  }
+ },
+ {
+  "id": "b2:2035",
+  "infinitive": {
+   "en": "weave",
+   "ro": "a țese"
+  },
+  "present": {
+   "en": "I weave · he weaves",
+   "ro": "eu țes · el țese"
+  },
+  "continuous": {
+   "en": "he is weaving",
+   "ro": "el țese acum"
+  },
+  "past": {
+   "en": "he wove",
+   "ro": "el țesu"
+  },
+  "perfect": {
+   "en": "he has woven",
+   "ro": "el a țesut"
+  },
+  "future": {
+   "en": "he will weave",
+   "ro": "el va țese"
+  },
+  "participle": {
+   "en": "woven",
+   "ro": "țesut"
+  }
+ },
+ {
+  "id": "a2:591",
+  "infinitive": {
+   "en": "win",
+   "ro": "a câștiga • a învinge"
+  },
+  "present": {
+   "en": "I win · he wins",
+   "ro": "eu câștig · el câștigă"
+  },
+  "continuous": {
+   "en": "he is winning",
+   "ro": "el câștigă acum"
+  },
+  "past": {
+   "en": "he won",
+   "ro": "el câștigă"
+  },
+  "perfect": {
+   "en": "he has won",
+   "ro": "el a câștigat"
+  },
+  "future": {
+   "en": "he will win",
+   "ro": "el va câștiga"
+  },
+  "participle": {
+   "en": "won",
+   "ro": "câștigat"
+  }
+ },
+ {
+  "id": "b1:2466",
+  "infinitive": {
+   "en": "wind",
+   "ro": "a înfășura • a răsuci"
+  },
+  "present": {
+   "en": "I wind · he winds",
+   "ro": "eu înfășor · el înfășoară"
+  },
+  "continuous": {
+   "en": "he is winding",
+   "ro": "el înfășoară acum"
+  },
+  "past": {
+   "en": "he wound",
+   "ro": "el înfășură"
+  },
+  "perfect": {
+   "en": "he has wound",
+   "ro": "el a înfășurat"
+  },
+  "future": {
+   "en": "he will wind",
+   "ro": "el va înfășura"
+  },
+  "participle": {
+   "en": "wound",
+   "ro": "înfășurat"
+  }
+ },
+ {
+  "id": "b1:3361",
+  "infinitive": {
+   "en": "withdraw",
+   "ro": "a retrage"
+  },
+  "present": {
+   "en": "I withdraw · he withdraws",
+   "ro": "eu retrag · el retrage"
+  },
+  "continuous": {
+   "en": "he is withdrawing",
+   "ro": "el retrage acum"
+  },
+  "past": {
+   "en": "he withdrew",
+   "ro": "el retrase"
+  },
+  "perfect": {
+   "en": "he has withdrawn",
+   "ro": "el a retras"
+  },
+  "future": {
+   "en": "he will withdraw",
+   "ro": "el va retrage"
+  },
+  "participle": {
+   "en": "withdrawn",
+   "ro": "retras"
+  }
+ },
+ {
+  "id": "c1:525",
+  "infinitive": {
+   "en": "withhold",
+   "ro": "a trece sub tăcere • a reține"
+  },
+  "present": {
+   "en": "I withhold · he withholds",
+   "ro": "eu trec sub tăcere · el trece sub tăcere"
+  },
+  "continuous": {
+   "en": "he is withholding",
+   "ro": "el trece sub tăcere acum"
+  },
+  "past": {
+   "en": "he withheld",
+   "ro": "el trecu sub tăcere"
+  },
+  "perfect": {
+   "en": "he has withheld",
+   "ro": "el a trecut sub tăcere"
+  },
+  "future": {
+   "en": "he will withhold",
+   "ro": "el va trece sub tăcere"
+  },
+  "participle": {
+   "en": "withheld",
+   "ro": "trecut sub tăcere"
+  }
+ },
+ {
+  "id": "b2:2711",
+  "infinitive": {
+   "en": "withstand",
+   "ro": "a rezista • a face față"
+  },
+  "present": {
+   "en": "I withstand · he withstands",
+   "ro": "eu rezist · el rezistă"
+  },
+  "continuous": {
+   "en": "he is withstanding",
+   "ro": "el rezistă acum"
+  },
+  "past": {
+   "en": "he withstood",
+   "ro": "el rezistă"
+  },
+  "perfect": {
+   "en": "he has withstood",
+   "ro": "el a rezistat"
+  },
+  "future": {
+   "en": "he will withstand",
+   "ro": "el va rezista"
+  },
+  "participle": {
+   "en": "withstood",
+   "ro": "rezistat"
+  }
+ },
+ {
+  "id": "a1:524",
+  "infinitive": {
+   "en": "write",
+   "ro": "a scrie"
+  },
+  "present": {
+   "en": "I write · he writes",
+   "ro": "eu scriu · el scrie"
+  },
+  "continuous": {
+   "en": "he is writing",
+   "ro": "el scrie acum"
+  },
+  "past": {
+   "en": "he wrote",
+   "ro": "el scrise"
+  },
+  "perfect": {
+   "en": "he has written",
+   "ro": "el a scris"
+  },
+  "future": {
+   "en": "he will write",
+   "ro": "el va scrie"
+  },
+  "participle": {
+   "en": "written",
+   "ro": "scris"
+  }
+ },
+ {
+  "id": "a1:36",
+  "infinitive": {
+   "en": "answer",
+   "ro": "a răspunde"
+  },
+  "present": {
+   "en": "I answer · he answers",
+   "ro": "eu răspund · el răspunde"
+  },
+  "continuous": {
+   "en": "he is answering",
+   "ro": "el răspunde acum"
+  },
+  "past": {
+   "en": "he answered",
+   "ro": "el răspunse"
+  },
+  "perfect": {
+   "en": "he has answered",
+   "ro": "el a răspuns"
+  },
+  "future": {
+   "en": "he will answer",
+   "ro": "el va răspunde"
+  },
+  "participle": {
+   "en": "answered",
+   "ro": "răspuns"
+  }
+ },
+ {
+  "id": "a1:28",
+  "infinitive": {
+   "en": "arrive",
+   "ro": "a sosi • a ajunge"
+  },
+  "present": {
+   "en": "I arrive · he arrives",
+   "ro": "eu sosesc · el sosește"
+  },
+  "continuous": {
+   "en": "he is arriving",
+   "ro": "el sosește acum"
+  },
+  "past": {
+   "en": "he arrived",
+   "ro": "el sosi"
+  },
+  "perfect": {
+   "en": "he has arrived",
+   "ro": "el a sosit"
+  },
+  "future": {
+   "en": "he will arrive",
+   "ro": "el va sosi"
+  },
+  "participle": {
+   "en": "arrived",
+   "ro": "sosit"
+  }
+ },
+ {
+  "id": "a1:197",
+  "infinitive": {
+   "en": "ask",
+   "ro": "a întreba"
+  },
+  "present": {
+   "en": "I ask · he asks",
+   "ro": "eu întreb · el întreabă"
+  },
+  "continuous": {
+   "en": "he is asking",
+   "ro": "el întreabă acum"
+  },
+  "past": {
+   "en": "he asked",
+   "ro": "el întrebă"
+  },
+  "perfect": {
+   "en": "he has asked",
+   "ro": "el a întrebat"
+  },
+  "future": {
+   "en": "he will ask",
+   "ro": "el va întreba"
+  },
+  "participle": {
+   "en": "asked",
+   "ro": "întrebat"
+  }
+ },
+ {
+  "id": "a1:242",
+  "infinitive": {
+   "en": "believe",
+   "ro": "a crede"
+  },
+  "present": {
+   "en": "I believe · he believes",
+   "ro": "eu cred · el crede"
+  },
+  "continuous": {
+   "en": "",
+   "ro": ""
+  },
+  "past": {
+   "en": "he believed",
+   "ro": "el crezu"
+  },
+  "perfect": {
+   "en": "he has believed",
+   "ro": "el a crezut"
+  },
+  "future": {
+   "en": "he will believe",
+   "ro": "el va crede"
+  },
+  "participle": {
+   "en": "believed",
+   "ro": "crezut"
+  }
+ },
+ {
+  "id": "a1:47",
+  "infinitive": {
+   "en": "breathe",
+   "ro": "a respira"
+  },
+  "present": {
+   "en": "I breathe · he breathes",
+   "ro": "eu respir · el respiră"
+  },
+  "continuous": {
+   "en": "he is breathing",
+   "ro": "el respiră acum"
+  },
+  "past": {
+   "en": "he breathed",
+   "ro": "el respiră"
+  },
+  "perfect": {
+   "en": "he has breathed",
+   "ro": "el a respirat"
+  },
+  "future": {
+   "en": "he will breathe",
+   "ro": "el va respira"
+  },
+  "participle": {
+   "en": "breathed",
+   "ro": "respirat"
+  }
+ },
+ {
+  "id": "a1:16",
+  "infinitive": {
+   "en": "call",
+   "ro": "a suna • a chema"
+  },
+  "present": {
+   "en": "I call · he calls",
+   "ro": "eu sun · el sună"
+  },
+  "continuous": {
+   "en": "he is calling",
+   "ro": "el sună acum"
+  },
+  "past": {
+   "en": "he called",
+   "ro": "el sună"
+  },
+  "perfect": {
+   "en": "he has called",
+   "ro": "el a sunat"
+  },
+  "future": {
+   "en": "he will call",
+   "ro": "el va suna"
+  },
+  "participle": {
+   "en": "called",
+   "ro": "sunat"
+  }
+ },
+ {
+  "id": "a2:11",
+  "infinitive": {
+   "en": "cancel",
+   "ro": "a anula"
+  },
+  "present": {
+   "en": "I cancel · he cancels",
+   "ro": "eu anulez · el anulează"
+  },
+  "continuous": {
+   "en": "he is cancelling",
+   "ro": "el anulează acum"
+  },
+  "past": {
+   "en": "he cancelled",
+   "ro": "el anulă"
+  },
+  "perfect": {
+   "en": "he has cancelled",
+   "ro": "el a anulat"
+  },
+  "future": {
+   "en": "he will cancel",
+   "ro": "el va anula"
+  },
+  "participle": {
+   "en": "cancelled",
+   "ro": "anulat"
+  }
+ },
+ {
+  "id": "a2:1456",
+  "infinitive": {
+   "en": "carry",
+   "ro": "a duce • a căra"
+  },
+  "present": {
+   "en": "I carry · he carries",
+   "ro": "eu duc · el duce"
+  },
+  "continuous": {
+   "en": "he is carrying",
+   "ro": "el duce acum"
+  },
+  "past": {
+   "en": "he carried",
+   "ro": "el duse"
+  },
+  "perfect": {
+   "en": "he has carried",
+   "ro": "el a dus"
+  },
+  "future": {
+   "en": "he will carry",
+   "ro": "el va duce"
+  },
+  "participle": {
+   "en": "carried",
+   "ro": "dus"
+  }
+ },
+ {
+  "id": "a1:487",
+  "infinitive": {
+   "en": "clean",
+   "ro": "a curăța"
+  },
+  "present": {
+   "en": "I clean · he cleans",
+   "ro": "eu curăț · el curăță"
+  },
+  "continuous": {
+   "en": "he is cleaning",
+   "ro": "el curăță acum"
+  },
+  "past": {
+   "en": "he cleaned",
+   "ro": "el curăță"
+  },
+  "perfect": {
+   "en": "he has cleaned",
+   "ro": "el a curățat"
+  },
+  "future": {
+   "en": "he will clean",
+   "ro": "el va curăța"
+  },
+  "participle": {
+   "en": "cleaned",
+   "ro": "curățat"
+  }
+ },
+ {
+  "id": "a2:1228",
+  "infinitive": {
+   "en": "close",
+   "ro": "a închide"
+  },
+  "present": {
+   "en": "I close · he closes",
+   "ro": "eu închid · el închide"
+  },
+  "continuous": {
+   "en": "he is closing",
+   "ro": "el închide acum"
+  },
+  "past": {
+   "en": "he closed",
+   "ro": "el închise"
+  },
+  "perfect": {
+   "en": "he has closed",
+   "ro": "el a închis"
+  },
+  "future": {
+   "en": "he will close",
+   "ro": "el va închide"
+  },
+  "participle": {
+   "en": "closed",
+   "ro": "închis"
+  }
+ },
+ {
+  "id": "a1:317",
+  "infinitive": {
+   "en": "cook",
+   "ro": "a găti"
+  },
+  "present": {
+   "en": "I cook · he cooks",
+   "ro": "eu gătesc · el gătește"
+  },
+  "continuous": {
+   "en": "he is cooking",
+   "ro": "el gătește acum"
+  },
+  "past": {
+   "en": "he cooked",
+   "ro": "el găti"
+  },
+  "perfect": {
+   "en": "he has cooked",
+   "ro": "el a gătit"
+  },
+  "future": {
+   "en": "he will cook",
+   "ro": "el va găti"
+  },
+  "participle": {
+   "en": "cooked",
+   "ro": "gătit"
+  }
+ },
+ {
+  "id": "a1:650",
+  "infinitive": {
+   "en": "cry",
+   "ro": "a plânge"
+  },
+  "present": {
+   "en": "I cry · he cries",
+   "ro": "eu plâng · el plânge"
+  },
+  "continuous": {
+   "en": "he is crying",
+   "ro": "el plânge acum"
+  },
+  "past": {
+   "en": "he cried",
+   "ro": "el plânse"
+  },
+  "perfect": {
+   "en": "he has cried",
+   "ro": "el a plâns"
+  },
+  "future": {
+   "en": "he will cry",
+   "ro": "el va plânge"
+  },
+  "participle": {
+   "en": "cried",
+   "ro": "plâns"
+  }
+ },
+ {
+  "id": "a1:588",
+  "infinitive": {
+   "en": "dance",
+   "ro": "a dansa"
+  },
+  "present": {
+   "en": "I dance · he dances",
+   "ro": "eu dansez · el dansează"
+  },
+  "continuous": {
+   "en": "he is dancing",
+   "ro": "el dansează acum"
+  },
+  "past": {
+   "en": "he danced",
+   "ro": "el dansă"
+  },
+  "perfect": {
+   "en": "he has danced",
+   "ro": "el a dansat"
+  },
+  "future": {
+   "en": "he will dance",
+   "ro": "el va dansa"
+  },
+  "participle": {
+   "en": "danced",
+   "ro": "dansat"
+  }
+ },
+ {
+  "id": "a2:1380",
+  "infinitive": {
+   "en": "die",
+   "ro": "a muri"
+  },
+  "present": {
+   "en": "I die · he dies",
+   "ro": "eu mor · el moare"
+  },
+  "continuous": {
+   "en": "he is dying",
+   "ro": "el moare acum"
+  },
+  "past": {
+   "en": "he died",
+   "ro": "el muri"
+  },
+  "perfect": {
+   "en": "he has died",
+   "ro": "el a murit"
+  },
+  "future": {
+   "en": "he will die",
+   "ro": "el va muri"
+  },
+  "participle": {
+   "en": "died",
+   "ro": "murit"
+  }
+ },
+ {
+  "id": "a1:257",
+  "infinitive": {
+   "en": "greet",
+   "ro": "a saluta"
+  },
+  "present": {
+   "en": "I greet · he greets",
+   "ro": "eu salut · el salută"
+  },
+  "continuous": {
+   "en": "he is greeting",
+   "ro": "el salută acum"
+  },
+  "past": {
+   "en": "he greeted",
+   "ro": "el salută"
+  },
+  "perfect": {
+   "en": "he has greeted",
+   "ro": "el a salutat"
+  },
+  "future": {
+   "en": "he will greet",
+   "ro": "el va saluta"
+  },
+  "participle": {
+   "en": "greeted",
+   "ro": "salutat"
+  }
+ },
+ {
+  "id": "a1:277",
+  "infinitive": {
+   "en": "help",
+   "ro": "a ajuta"
+  },
+  "present": {
+   "en": "I help · he helps",
+   "ro": "eu ajut · el ajută"
+  },
+  "continuous": {
+   "en": "he is helping",
+   "ro": "el ajută acum"
+  },
+  "past": {
+   "en": "he helped",
+   "ro": "el ajută"
+  },
+  "perfect": {
+   "en": "he has helped",
+   "ro": "el a ajutat"
+  },
+  "future": {
+   "en": "he will help",
+   "ro": "el va ajuta"
+  },
+  "participle": {
+   "en": "helped",
+   "ro": "ajutat"
+  }
+ },
+ {
+  "id": "a1:321",
+  "infinitive": {
+   "en": "kiss",
+   "ro": "a săruta"
+  },
+  "present": {
+   "en": "I kiss · he kisses",
+   "ro": "eu sărut · el sărută"
+  },
+  "continuous": {
+   "en": "he is kissing",
+   "ro": "el sărută acum"
+  },
+  "past": {
+   "en": "he kissed",
+   "ro": "el sărută"
+  },
+  "perfect": {
+   "en": "he has kissed",
+   "ro": "el a sărutat"
+  },
+  "future": {
+   "en": "he will kiss",
+   "ro": "el va săruta"
+  },
+  "participle": {
+   "en": "kissed",
+   "ro": "sărutat"
+  }
+ },
+ {
+  "id": "a1:323",
+  "infinitive": {
+   "en": "laugh",
+   "ro": "a râde"
+  },
+  "present": {
+   "en": "I laugh · he laughs",
+   "ro": "eu râd · el râde"
+  },
+  "continuous": {
+   "en": "he is laughing",
+   "ro": "el râde acum"
+  },
+  "past": {
+   "en": "he laughed",
+   "ro": "el râse"
+  },
+  "perfect": {
+   "en": "he has laughed",
+   "ro": "el a râs"
+  },
+  "future": {
+   "en": "he will laugh",
+   "ro": "el va râde"
+  },
+  "participle": {
+   "en": "laughed",
+   "ro": "râs"
+  }
+ },
+ {
+  "id": "a1:225",
+  "infinitive": {
+   "en": "like",
+   "ro": "a plăcea"
+  },
+  "present": {
+   "en": "I like · he likes",
+   "ro": "îmi place · îi place"
+  },
+  "continuous": {
+   "en": "",
+   "ro": ""
+  },
+  "past": {
+   "en": "he liked",
+   "ro": "îi plăcu"
+  },
+  "perfect": {
+   "en": "he has liked",
+   "ro": "i-a plăcut"
+  },
+  "future": {
+   "en": "he will like",
+   "ro": "îi va plăcea"
+  },
+  "participle": {
+   "en": "liked",
+   "ro": "plăcut"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "listen",
+   "ro": "a asculta"
+  },
+  "present": {
+   "en": "I listen · he listens",
+   "ro": "eu ascult · el ascultă"
+  },
+  "continuous": {
+   "en": "he is listening",
+   "ro": "el ascultă acum"
+  },
+  "past": {
+   "en": "he listened",
+   "ro": "el ascultă"
+  },
+  "perfect": {
+   "en": "he has listened",
+   "ro": "el a ascultat"
+  },
+  "future": {
+   "en": "he will listen",
+   "ro": "el va asculta"
+  },
+  "participle": {
+   "en": "listened",
+   "ro": "ascultat"
+  }
+ },
+ {
+  "id": "a1:360",
+  "infinitive": {
+   "en": "live",
+   "ro": "a trăi • a locui"
+  },
+  "present": {
+   "en": "I live · he lives",
+   "ro": "eu trăiesc · el trăiește"
+  },
+  "continuous": {
+   "en": "he is living",
+   "ro": "el trăiește acum"
+  },
+  "past": {
+   "en": "he lived",
+   "ro": "el trăi"
+  },
+  "perfect": {
+   "en": "he has lived",
+   "ro": "el a trăit"
+  },
+  "future": {
+   "en": "he will live",
+   "ro": "el va trăi"
+  },
+  "participle": {
+   "en": "lived",
+   "ro": "trăit"
+  }
+ },
+ {
+  "id": "a1:510",
+  "infinitive": {
+   "en": "look",
+   "ro": "a privi • a se uita"
+  },
+  "present": {
+   "en": "I look · he looks",
+   "ro": "eu privesc · el privește"
+  },
+  "continuous": {
+   "en": "he is looking",
+   "ro": "el privește acum"
+  },
+  "past": {
+   "en": "he looked",
+   "ro": "el privi"
+  },
+  "perfect": {
+   "en": "he has looked",
+   "ro": "el a privit"
+  },
+  "future": {
+   "en": "he will look",
+   "ro": "el va privi"
+  },
+  "participle": {
+   "en": "looked",
+   "ro": "privit"
+  }
+ },
+ {
+  "id": "a1:375",
+  "infinitive": {
+   "en": "love",
+   "ro": "a iubi"
+  },
+  "present": {
+   "en": "I love · he loves",
+   "ro": "eu iubesc · el iubește"
+  },
+  "continuous": {
+   "en": "",
+   "ro": ""
+  },
+  "past": {
+   "en": "he loved",
+   "ro": "el iubi"
+  },
+  "perfect": {
+   "en": "he has loved",
+   "ro": "el a iubit"
+  },
+  "future": {
+   "en": "he will love",
+   "ro": "el va iubi"
+  },
+  "participle": {
+   "en": "loved",
+   "ro": "iubit"
+  }
+ },
+ {
+  "id": "a1:106",
+  "infinitive": {
+   "en": "need",
+   "ro": "a avea nevoie de"
+  },
+  "present": {
+   "en": "I need · he needs",
+   "ro": "eu am nevoie de · el are nevoie de"
+  },
+  "continuous": {
+   "en": "",
+   "ro": ""
+  },
+  "past": {
+   "en": "he needed",
+   "ro": "el avu nevoie de"
+  },
+  "perfect": {
+   "en": "he has needed",
+   "ro": "el a avut nevoie de"
+  },
+  "future": {
+   "en": "he will need",
+   "ro": "el va avea nevoie de"
+  },
+  "participle": {
+   "en": "needed",
+   "ro": "avut nevoie de"
+  }
+ },
+ {
+  "id": "a1:460",
+  "infinitive": {
+   "en": "open",
+   "ro": "a deschide"
+  },
+  "present": {
+   "en": "I open · he opens",
+   "ro": "eu deschid · el deschide"
+  },
+  "continuous": {
+   "en": "he is opening",
+   "ro": "el deschide acum"
+  },
+  "past": {
+   "en": "he opened",
+   "ro": "el deschise"
+  },
+  "perfect": {
+   "en": "he has opened",
+   "ro": "el a deschis"
+  },
+  "future": {
+   "en": "he will open",
+   "ro": "el va deschide"
+  },
+  "participle": {
+   "en": "opened",
+   "ro": "deschis"
+  }
+ },
+ {
+  "id": "a1:391",
+  "infinitive": {
+   "en": "paint",
+   "ro": "a picta • a vopsi"
+  },
+  "present": {
+   "en": "I paint · he paints",
+   "ro": "eu pictez · el pictează"
+  },
+  "continuous": {
+   "en": "he is painting",
+   "ro": "el pictează acum"
+  },
+  "past": {
+   "en": "he painted",
+   "ro": "el pictă"
+  },
+  "perfect": {
+   "en": "he has painted",
+   "ro": "el a pictat"
+  },
+  "future": {
+   "en": "he will paint",
+   "ro": "el va picta"
+  },
+  "participle": {
+   "en": "painted",
+   "ro": "pictat"
+  }
+ },
+ {
+  "id": "a2:1700",
+  "infinitive": {
+   "en": "plan",
+   "ro": "a planifica"
+  },
+  "present": {
+   "en": "I plan · he plans",
+   "ro": "eu planific · el planifică"
+  },
+  "continuous": {
+   "en": "he is planning",
+   "ro": "el planifică acum"
+  },
+  "past": {
+   "en": "he planned",
+   "ro": "el planifică"
+  },
+  "perfect": {
+   "en": "he has planned",
+   "ro": "el a planificat"
+  },
+  "future": {
+   "en": "he will plan",
+   "ro": "el va planifica"
+  },
+  "participle": {
+   "en": "planned",
+   "ro": "planificat"
+  }
+ },
+ {
+  "id": "a1:572",
+  "infinitive": {
+   "en": "play",
+   "ro": "a se juca • a juca"
+  },
+  "present": {
+   "en": "I play · he plays",
+   "ro": "eu mă joc · el se joacă"
+  },
+  "continuous": {
+   "en": "he is playing",
+   "ro": "el se joacă acum"
+  },
+  "past": {
+   "en": "he played",
+   "ro": "el se jucă"
+  },
+  "perfect": {
+   "en": "he has played",
+   "ro": "el s-a jucat"
+  },
+  "future": {
+   "en": "he will play",
+   "ro": "el se va juca"
+  },
+  "participle": {
+   "en": "played",
+   "ro": "jucat"
+  }
+ },
+ {
+  "id": "a2:1481",
+  "infinitive": {
+   "en": "practise",
+   "ro": "a exersa"
+  },
+  "present": {
+   "en": "I practise · he practises",
+   "ro": "eu exersez · el exersează"
+  },
+  "continuous": {
+   "en": "he is practising",
+   "ro": "el exersează acum"
+  },
+  "past": {
+   "en": "he practised",
+   "ro": "el exersă"
+  },
+  "perfect": {
+   "en": "he has practised",
+   "ro": "el a exersat"
+  },
+  "future": {
+   "en": "he will practise",
+   "ro": "el va exersa"
+  },
+  "participle": {
+   "en": "practised",
+   "ro": "exersat"
+  }
+ },
+ {
+  "id": "a1:495",
+  "infinitive": {
+   "en": "rain",
+   "ro": "a ploua"
+  },
+  "present": {
+   "en": "it rains",
+   "ro": "plouă"
+  },
+  "continuous": {
+   "en": "it is raining",
+   "ro": "plouă acum"
+  },
+  "past": {
+   "en": "it rained",
+   "ro": "plouă"
+  },
+  "perfect": {
+   "en": "it has rained",
+   "ro": "a plouat"
+  },
+  "future": {
+   "en": "it will rain",
+   "ro": "va ploua"
+  },
+  "participle": {
+   "en": "rained",
+   "ro": "plouat"
+  }
+ },
+ {
+  "id": "a1:322",
+  "infinitive": {
+   "en": "smile",
+   "ro": "a zâmbi"
+  },
+  "present": {
+   "en": "I smile · he smiles",
+   "ro": "eu zâmbesc · el zâmbește"
+  },
+  "continuous": {
+   "en": "he is smiling",
+   "ro": "el zâmbește acum"
+  },
+  "past": {
+   "en": "he smiled",
+   "ro": "el zâmbi"
+  },
+  "perfect": {
+   "en": "he has smiled",
+   "ro": "el a zâmbit"
+  },
+  "future": {
+   "en": "he will smile",
+   "ro": "el va zâmbi"
+  },
+  "participle": {
+   "en": "smiled",
+   "ro": "zâmbit"
+  }
+ },
+ {
+  "id": "a1:490",
+  "infinitive": {
+   "en": "smoke",
+   "ro": "a fuma"
+  },
+  "present": {
+   "en": "I smoke · he smokes",
+   "ro": "eu fumez · el fumează"
+  },
+  "continuous": {
+   "en": "he is smoking",
+   "ro": "el fumează acum"
+  },
+  "past": {
+   "en": "he smoked",
+   "ro": "el fumă"
+  },
+  "perfect": {
+   "en": "he has smoked",
+   "ro": "el a fumat"
+  },
+  "future": {
+   "en": "he will smoke",
+   "ro": "el va fuma"
+  },
+  "participle": {
+   "en": "smoked",
+   "ro": "fumat"
+  }
+ },
+ {
+  "id": "a1:518",
+  "infinitive": {
+   "en": "snow",
+   "ro": "a ninge"
+  },
+  "present": {
+   "en": "it snows",
+   "ro": "ninge"
+  },
+  "continuous": {
+   "en": "it is snowing",
+   "ro": "ninge acum"
+  },
+  "past": {
+   "en": "it snowed",
+   "ro": "ninse"
+  },
+  "perfect": {
+   "en": "it has snowed",
+   "ro": "a nins"
+  },
+  "future": {
+   "en": "it will snow",
+   "ro": "va ninge"
+  },
+  "participle": {
+   "en": "snowed",
+   "ro": "nins"
+  }
+ },
+ {
+  "id": "a1:14",
+  "infinitive": {
+   "en": "start",
+   "ro": "a începe"
+  },
+  "present": {
+   "en": "I start · he starts",
+   "ro": "eu încep · el începe"
+  },
+  "continuous": {
+   "en": "he is starting",
+   "ro": "el începe acum"
+  },
+  "past": {
+   "en": "he started",
+   "ro": "el începu"
+  },
+  "perfect": {
+   "en": "he has started",
+   "ro": "el a început"
+  },
+  "future": {
+   "en": "he will start",
+   "ro": "el va începe"
+  },
+  "participle": {
+   "en": "started",
+   "ro": "început"
+  }
+ },
+ {
+  "id": "a1:101",
+  "infinitive": {
+   "en": "stay",
+   "ro": "a rămâne"
+  },
+  "present": {
+   "en": "I stay · he stays",
+   "ro": "eu rămân · el rămâne"
+  },
+  "continuous": {
+   "en": "he is staying",
+   "ro": "el rămâne acum"
+  },
+  "past": {
+   "en": "he stayed",
+   "ro": "el rămase"
+  },
+  "perfect": {
+   "en": "he has stayed",
+   "ro": "el a rămas"
+  },
+  "future": {
+   "en": "he will stay",
+   "ro": "el va rămâne"
+  },
+  "participle": {
+   "en": "stayed",
+   "ro": "rămas"
+  }
+ },
+ {
+  "id": "a1:31",
+  "infinitive": {
+   "en": "stop",
+   "ro": "a opri • a se opri"
+  },
+  "present": {
+   "en": "I stop · he stops",
+   "ro": "eu opresc · el oprește"
+  },
+  "continuous": {
+   "en": "he is stopping",
+   "ro": "el oprește acum"
+  },
+  "past": {
+   "en": "he stopped",
+   "ro": "el opri"
+  },
+  "perfect": {
+   "en": "he has stopped",
+   "ro": "el a oprit"
+  },
+  "future": {
+   "en": "he will stop",
+   "ro": "el va opri"
+  },
+  "participle": {
+   "en": "stopped",
+   "ro": "oprit"
+  }
+ },
+ {
+  "id": "a2:1405",
+  "infinitive": {
+   "en": "study",
+   "ro": "a studia • a învăța"
+  },
+  "present": {
+   "en": "I study · he studies",
+   "ro": "eu studiez · el studiază"
+  },
+  "continuous": {
+   "en": "he is studying",
+   "ro": "el studiază acum"
+  },
+  "past": {
+   "en": "he studied",
+   "ro": "el studie"
+  },
+  "perfect": {
+   "en": "he has studied",
+   "ro": "el a studiat"
+  },
+  "future": {
+   "en": "he will study",
+   "ro": "el va studia"
+  },
+  "participle": {
+   "en": "studied",
+   "ro": "studiat"
+  }
+ },
+ {
+  "id": "a1:492",
+  "infinitive": {
+   "en": "talk",
+   "ro": "a vorbi"
+  },
+  "present": {
+   "en": "I talk · he talks",
+   "ro": "eu vorbesc · el vorbește"
+  },
+  "continuous": {
+   "en": "he is talking",
+   "ro": "el vorbește acum"
+  },
+  "past": {
+   "en": "he talked",
+   "ro": "el vorbi"
+  },
+  "perfect": {
+   "en": "he has talked",
+   "ro": "el a vorbit"
+  },
+  "future": {
+   "en": "he will talk",
+   "ro": "el va vorbi"
+  },
+  "participle": {
+   "en": "talked",
+   "ro": "vorbit"
+  }
+ },
+ {
+  "id": "a1:515",
+  "infinitive": {
+   "en": "taste",
+   "ro": "a gusta • a avea gust"
+  },
+  "present": {
+   "en": "I taste · he tastes",
+   "ro": "eu gust · el gustă"
+  },
+  "continuous": {
+   "en": "he is tasting",
+   "ro": "el gustă acum"
+  },
+  "past": {
+   "en": "he tasted",
+   "ro": "el gustă"
+  },
+  "perfect": {
+   "en": "he has tasted",
+   "ro": "el a gustat"
+  },
+  "future": {
+   "en": "he will taste",
+   "ro": "el va gusta"
+  },
+  "participle": {
+   "en": "tasted",
+   "ro": "gustat"
+  }
+ },
+ {
+  "id": "a1:127",
+  "infinitive": {
+   "en": "thank",
+   "ro": "a mulțumi"
+  },
+  "present": {
+   "en": "I thank · he thanks",
+   "ro": "eu mulțumesc · el mulțumește"
+  },
+  "continuous": {
+   "en": "he is thanking",
+   "ro": "el mulțumește acum"
+  },
+  "past": {
+   "en": "he thanked",
+   "ro": "el mulțumi"
+  },
+  "perfect": {
+   "en": "he has thanked",
+   "ro": "el a mulțumit"
+  },
+  "future": {
+   "en": "he will thank",
+   "ro": "el va mulțumi"
+  },
+  "participle": {
+   "en": "thanked",
+   "ro": "mulțumit"
+  }
+ },
+ {
+  "id": "a2:1148",
+  "infinitive": {
+   "en": "travel",
+   "ro": "a călători"
+  },
+  "present": {
+   "en": "I travel · he travels",
+   "ro": "eu călătoresc · el călătorește"
+  },
+  "continuous": {
+   "en": "he is travelling",
+   "ro": "el călătorește acum"
+  },
+  "past": {
+   "en": "he travelled",
+   "ro": "el călători"
+  },
+  "perfect": {
+   "en": "he has travelled",
+   "ro": "el a călătorit"
+  },
+  "future": {
+   "en": "he will travel",
+   "ro": "el va călători"
+  },
+  "participle": {
+   "en": "travelled",
+   "ro": "călătorit"
+  }
+ },
+ {
+  "id": "a1:622",
+  "infinitive": {
+   "en": "try",
+   "ro": "a încerca"
+  },
+  "present": {
+   "en": "I try · he tries",
+   "ro": "eu încerc · el încearcă"
+  },
+  "continuous": {
+   "en": "he is trying",
+   "ro": "el încearcă acum"
+  },
+  "past": {
+   "en": "he tried",
+   "ro": "el încercă"
+  },
+  "perfect": {
+   "en": "he has tried",
+   "ro": "el a încercat"
+  },
+  "future": {
+   "en": "he will try",
+   "ro": "el va încerca"
+  },
+  "participle": {
+   "en": "tried",
+   "ro": "încercat"
+  }
+ },
+ {
+  "id": "a1:83",
+  "infinitive": {
+   "en": "use",
+   "ro": "a folosi • a utiliza"
+  },
+  "present": {
+   "en": "I use · he uses",
+   "ro": "eu folosesc · el folosește"
+  },
+  "continuous": {
+   "en": "he is using",
+   "ro": "el folosește acum"
+  },
+  "past": {
+   "en": "he used",
+   "ro": "el folosi"
+  },
+  "perfect": {
+   "en": "he has used",
+   "ro": "el a folosit"
+  },
+  "future": {
+   "en": "he will use",
+   "ro": "el va folosi"
+  },
+  "participle": {
+   "en": "used",
+   "ro": "folosit"
+  }
+ },
+ {
+  "id": "a1:89",
+  "infinitive": {
+   "en": "visit",
+   "ro": "a vizita"
+  },
+  "present": {
+   "en": "I visit · he visits",
+   "ro": "eu vizitez · el vizitează"
+  },
+  "continuous": {
+   "en": "he is visiting",
+   "ro": "el vizitează acum"
+  },
+  "past": {
+   "en": "he visited",
+   "ro": "el vizită"
+  },
+  "perfect": {
+   "en": "he has visited",
+   "ro": "el a vizitat"
+  },
+  "future": {
+   "en": "he will visit",
+   "ro": "el va vizita"
+  },
+  "participle": {
+   "en": "visited",
+   "ro": "vizitat"
+  }
+ },
+ {
+  "id": "a1:642",
+  "infinitive": {
+   "en": "wait",
+   "ro": "a aștepta"
+  },
+  "present": {
+   "en": "I wait · he waits",
+   "ro": "eu aștept · el așteaptă"
+  },
+  "continuous": {
+   "en": "he is waiting",
+   "ro": "el așteaptă acum"
+  },
+  "past": {
+   "en": "he waited",
+   "ro": "el așteptă"
+  },
+  "perfect": {
+   "en": "he has waited",
+   "ro": "el a așteptat"
+  },
+  "future": {
+   "en": "he will wait",
+   "ro": "el va aștepta"
+  },
+  "participle": {
+   "en": "waited",
+   "ro": "așteptat"
+  }
+ },
+ {
+  "id": "a1:413",
+  "infinitive": {
+   "en": "want",
+   "ro": "a vrea • a dori"
+  },
+  "present": {
+   "en": "I want · he wants",
+   "ro": "eu vreau · el vrea"
+  },
+  "continuous": {
+   "en": "",
+   "ro": ""
+  },
+  "past": {
+   "en": "he wanted",
+   "ro": "el vru"
+  },
+  "perfect": {
+   "en": "he has wanted",
+   "ro": "el a vrut"
+  },
+  "future": {
+   "en": "he will want",
+   "ro": "el va vrea"
+  },
+  "participle": {
+   "en": "wanted",
+   "ro": "vrut"
+  }
+ },
+ {
+  "id": "a1:645",
+  "infinitive": {
+   "en": "wash",
+   "ro": "a spăla"
+  },
+  "present": {
+   "en": "I wash · he washes",
+   "ro": "eu spăl · el spală"
+  },
+  "continuous": {
+   "en": "he is washing",
+   "ro": "el spală acum"
+  },
+  "past": {
+   "en": "he washed",
+   "ro": "el spălă"
+  },
+  "perfect": {
+   "en": "he has washed",
+   "ro": "el a spălat"
+  },
+  "future": {
+   "en": "he will wash",
+   "ro": "el va spăla"
+  },
+  "participle": {
+   "en": "washed",
+   "ro": "spălat"
+  }
+ },
+ {
+  "id": "a1:43",
+  "infinitive": {
+   "en": "work",
+   "ro": "a lucra • a munci"
+  },
+  "present": {
+   "en": "I work · he works",
+   "ro": "eu lucrez · el lucrează"
+  },
+  "continuous": {
+   "en": "he is working",
+   "ro": "el lucrează acum"
+  },
+  "past": {
+   "en": "he worked",
+   "ro": "el lucră"
+  },
+  "perfect": {
+   "en": "he has worked",
+   "ro": "el a lucrat"
+  },
+  "future": {
+   "en": "he will work",
+   "ro": "el va lucra"
+  },
+  "participle": {
+   "en": "worked",
+   "ro": "lucrat"
+  }
+ }
+]

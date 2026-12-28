@@ -502,7 +502,7 @@ a1:519	A1	schnell	fast	snabb	DE
 a1:520	A1	Schokolade	chocolate	choklad	DE
 a1:521	A1	schon	already	redan	DE
 a1:522	A1	schön	beautiful	vacker • fin	DE
-a1:523	A1	Schrank	a wardrobe • a cupboard	skåp • garderob	DE
+a1:523	A1	Schrank	a wardrobe • a cupboard	garderob • skåp	LAB
 a1:524	A1	schreiben	write	skriva	DE
 a1:525	A1	Schuh	a shoe	sko	DE
 a1:526	A1	Schule	a school	skola	DE
@@ -831,7 +831,7 @@ a2:83	A2	ärgerlich	annoying • annoyed	irriterande • irriterad	LAB
 a2:84	A2	ärgern	annoy	reta • förarga	DE
 a2:86	A2	Armband	a bracelet	armband	DE
 a2:87	A2	Ärmel	a sleeve	ärm	DE
-a2:88	A2	Art	a kind • a way	sätt • slag	DE
+a2:88	A2	Art	a kind • a way	slag • sätt	LAB
 a2:89	A2	artig	well-behaved	väluppfostrad • snäll	LAB
 a2:90	A2	Artikel	an article	artikel	DE
 a2:92	A2	Asche	ash	aska	DE
@@ -885,7 +885,7 @@ a2:140	A2	aufschieben	postpone	skjuta upp	DE
 a2:141	A2	Aufschub	a postponement	uppskov	DE
 a2:142	A2	aufspringen	jump up • burst open	hoppa upp • flyga upp	DE
 a2:143	A2	aufstellen	set up	ställa upp • installera	DE
-a2:144	A2	Aufstrich	a spread	pålägg	DE
+a2:144	A2	Aufstrich	a spread	bredbart pålägg	LAB
 a2:145	A2	auftauen	thaw	tina • tina upp	DE
 a2:146	A2	auftragen	assign • apply	ge i uppdrag • stryka på	DE
 a2:147	A2	auftreten	appear	visa sig • dyka upp	LAB
@@ -1874,7 +1874,7 @@ a2:1198	A2	schade	what a pity	synd	DE
 a2:1199	A2	schaffen	accomplish	klara • åstadkomma	DE
 a2:1200	A2	Schal	a scarf	halsduk • sjal	DE
 a2:1201	A2	schälen	peel	skala	DE
-a2:1202	A2	schalten	switch	koppla • växla	DE
+a2:1202	A2	schalten	switch	växla • byta	LAB
 a2:1203	A2	Schalter	a switch	strömbrytare	DE
 a2:1204	A2	scharf	sharp	skarp • stark	DE
 a2:1205	A2	Schatten	a shadow	skugga	DE
@@ -2255,7 +2255,7 @@ a2:1604	A2	zubereiten	prepare food	tillaga • laga	DE
 a2:1605	A2	zudecken	cover up	täcka över	DE
 a2:1606	A2	zufrieden	satisfied	nöjd	DE
 a2:1607	A2	Zuhause	home	hem	DE
-a2:1608	A2	zuhören	listen to	lyssna	DE
+a2:1608	A2	zuhören	listen to	lyssna på	LAB
 a2:1609	A2	Zukunft	a future	framtid	DE
 a2:1610	A2	zuletzt	last	senast • sist	LAB
 a2:1611	A2	zunächst	to begin with	först • till att börja med	DE
@@ -3003,7 +3003,7 @@ b1:709	B1	einsperren	lock up	spärra in • låsa in	DE
 b1:710	B1	einst	once	en gång • förr	DE
 b1:711	B1	einstecken	plug in	koppla in • sätta i kontakten	LAB
 b1:712	B1	einstellen	adjust	ställa in • justera	DE
-b1:713	B1	einstöckig	single-storey	enplans	DE
+b1:713	B1	einstöckig	single-storey	enplans- • envånings-	LAB
 b1:714	B1	einstürzen	collapse	störta in • rasa	DE
 b1:715	B1	einteilen	divide up	dela in • fördela	DE
 b1:716	B1	eintragen	enter	föra in • registrera	DE
@@ -3017,7 +3017,7 @@ b1:725	B1	Eisbahn	an ice rink	skridskobana • isbana	DE
 b1:726	B1	Eisberg	an iceberg	isberg	DE
 b1:727	B1	Eisdiele	an ice cream parlour	glassbar	DE
 b1:728	B1	Eisen	iron	järn	DE
-b1:729	B1	eisern	iron	av järn • järnhård	DE
+b1:729	B1	eisern	iron	av järn • järn-	LAB
 b1:730	B1	eisig	icy	isig • iskall	DE
 b1:731	B1	Eiskunstlauf	figure skating	konståkning	DE
 b1:732	B1	Eiszapfen	an icicle	istapp	DE
@@ -3107,7 +3107,7 @@ b1:834	B1	Erzählung	a tale	berättelse	DE
 b1:835	B1	erzeugen	generate	generera • alstra • producera	LAB
 b1:838	B1	Erziehung	upbringing	uppfostran	DE
 b1:839	B1	etliche	quite a few	åtskilliga • flera	DE
-b1:840	B1	euretwegen	because of you	för er skull	DE
+b1:840	B1	euretwegen	because of you	på grund av er • för er skull	LAB
 b1:841	B1	eventuell	possibly	möjligen • eventuellt	LAB
 b1:842	B1	ewig	eternal	evig	DE
 b1:845	B1	existieren	exist	existera	DE
@@ -3988,7 +3988,7 @@ b1:1825	B1	Mal	a mark	märke • fläck	DE
 b1:1826	B1	Malerei	painting	måleri • målarkonst	LAB
 b1:1828	B1	Mandel	an almond	mandel	DE
 b1:1829	B1	Mangel	lack	brist	DE
-b1:1830	B1	mangeln	lack	saknas • fattas	DE
+b1:1830	B1	mangeln	lack	sakna	LAB
 b1:1831	B1	Marathonlauf	a marathon	maratonlopp	DE
 b1:1832	B1	Marinade	a marinade	marinad	DE
 b1:1833	B1	markieren	mark	markera • märka	DE
@@ -4271,7 +4271,7 @@ b1:2131	B1	pokern	play poker	spela poker	DE
 b1:2132	B1	Pol	a pole	pol	DE
 b1:2133	B1	Polarfuchs	an Arctic fox	fjällräv	DE
 b1:2134	B1	Polarkreis	a polar circle	polcirkel	DE
-b1:2135	B1	Polarlicht	aurora borealis	polarsken • norrsken	DE
+b1:2135	B1	Polarlicht	aurora borealis	norrsken	LAB
 b1:2136	B1	Police	a policy	försäkringsbrev	DE
 b1:2137	B1	Versicherungspolice	an insurance policy	försäkringsbrev	DE
 b1:2138	B1	Poliklinik	a polyclinic	poliklinik • vårdcentral	DE
@@ -4677,7 +4677,7 @@ b1:2565	B1	schwul	gay	gay • homosexuell	DE
 b1:2567	B1	schwül	muggy • sultry	kvav • tryckande	DE
 b1:2568	B1	Schwung	verve • vigour	schvung • energi • kläm	LAB
 b1:2569	B1	Schwur	an oath	ed	DE
-b1:2571	B1	Seegang	swell	sjögång	DE
+b1:2571	B1	Seegang	swell	dyning • sjögång	LAB
 b1:2572	B1	Seefahrt	seafaring	sjöfart	DE
 b1:2573	B1	seekrank	seasick	sjösjuk	DE
 b1:2574	B1	Seele	a soul	själ	DE
@@ -4809,7 +4809,7 @@ b1:2717	B1	Stall	a cowshed	ladugård	LAB
 b1:2718	B1	Stamm	a trunk	stam	DE
 b1:2719	B1	stammen	come from	härstamma • komma från	DE
 b1:2720	B1	Stand	a state	tillstånd • skick	LAB
-b1:2721	B1	Standesamt	a registry office	folkbokföringskontor • borgerlig vigselmyndighet	DE
+b1:2721	B1	Standesamt	a registry office	folkbokföringskontor	LAB
 b1:2722	B1	ständig	constant	ständig • konstant	DE
 b1:2723	B1	Standlicht	a sidelight	parkeringsljus	DE
 b1:2724	B1	Standpunkt	a point of view	ståndpunkt • åsikt	DE
@@ -4845,7 +4845,7 @@ b1:2755	B1	Stift	a pen	penna	LAB
 b1:2756	B1	stiften	establish	stifta • grunda	DE
 b1:2757	B1	Stiftung	a foundation	stiftelse	DE
 b1:2758	B1	Stille	silence	tystnad • stillhet	DE
-b1:2759	B1	stillen	breastfeed	amma • stilla	DE
+b1:2759	B1	stillen	breastfeed	amma	LAB
 b1:2760	B1	Stimmabgabe	voting	röstning	DE
 b1:2761	B1	Stimmrecht	voting rights	rösträtt	DE
 b1:2762	B1	Stimmung	an atmosphere	stämning	LAB
@@ -5170,7 +5170,7 @@ b1:3139	B1	Volk	a people	folk	DE
 b1:3140	B1	Volkslied	a folk song	folkvisa	DE
 b1:3141	B1	völlig	completely	helt • fullständigt	DE
 b1:3143	B1	Vollmond	a full moon	fullmåne	DE
-b1:3145	B1	voraus	in advance	i förväg • före	DE
+b1:3145	B1	voraus	in advance	i förväg	LAB
 b1:3146	B1	Vorbereitung	a preparation	förberedelse	DE
 b1:3147	B1	Vorbild	a role model	förebild	DE
 b1:3149	B1	Vorgang	a process	förlopp • process	DE
@@ -5246,7 +5246,7 @@ b1:3229	B1	Weltkrieg	a world war	världskrig	DE
 b1:3230	B1	Weltmeister	a world champion	världsmästare	DE
 b1:3231	B1	Weltraum	space	rymd • världsrymd	DE
 b1:3232	B1	Weltteil	a part of the world	världsdel	DE
-b1:3234	B1	sich wenden	turn round • turn to	vända sig	DE
+b1:3234	B1	sich wenden	turn round • turn to	vända sig om • vända sig till	LAB
 b1:3235	B1	Wendung	a turn	vändning	DE
 b1:3236	B1	werben	advertise	göra reklam • annonsera	LAB
 b1:3237	B1	Werk	a work	verk • arbete	DE
@@ -5408,16 +5408,16 @@ b1:3430	B1	Broschüre	a brochure	broschyr	DE
 b1:3431	B1	Buffet	a buffet	buffé	DE
 b1:3432	B1	Bundeskanzler	a Federal Chancellor	förbundskansler	DE
 b1:3433	B1	Bundespräsident	a Federal President	förbundspresident	DE
-b1:3434	B1	Bundesrat	Bundesrat	förbundsråd	DE
-b1:3435	B1	Bundestag	Bundestag	förbundsdag	DE
+b1:3434	B1	Bundesrat	Bundesrat	förbundsrådet (Bundesrat)	LAB
+b1:3435	B1	Bundestag	Bundestag	förbundsdagen (Bundestag)	LAB
 b1:3436	B1	Bürgermeister	a mayor	borgmästare	DE
 b1:3437	B1	chic	chic	elegant	DE
-b1:3438	B1	City	a city centre	city	DE
+b1:3438	B1	City	a city centre	stadskärna • centrum	LAB
 b1:3439	B1	Cola	cola	cola	DE
 b1:3440	B1	cool	cool	cool	DE
 b1:3441	B1	Couch	a couch	soffa	DE
 b1:3442	B1	Daten	data	data	DE
-b1:3443	B1	dauernd	continuously	ständigt	DE
+b1:3443	B1	dauernd	continuously	oavbrutet • ständigt	LAB
 b1:3444	B1	dekorieren	decorate	dekorera	DE
 b1:3446	B1	digital	digital	digital	DE
 b1:3449	B1	DVD	a DVD	dvd	DE
@@ -5461,7 +5461,7 @@ b1:3494	B1	Girokonto	a current account	betalkonto	DE
 b1:3495	B1	Gitarre	a guitar	gitarr	DE
 b1:3496	B1	gleichfalls	the same to you	detsamma	DE
 b1:3497	B1	Golf	golf	golf	DE
-b1:3498	B1	Golfspiel	a game of golf	golfspel	DE
+b1:3498	B1	Golfspiel	a game of golf	golfrunda	LAB
 b1:3499	B1	googeln	google	googla	DE
 b1:3500	B1	Grafik	graphics	grafik	DE
 b1:3502	B1	Halbpension	half board	halvpension	DE
@@ -5643,7 +5643,7 @@ b1:3718	B1	vermissen	miss	sakna	DE
 b1:3719	B1	Vermittlung	mediation	medling	LAB
 b1:3720	B1	verpflegen	cater for	förpläga	DE
 b1:3721	B1	verschmutzen	pollute	förorena	DE
-b1:3722	B1	Versichertenkarte	a health insurance card	försäkringskort	DE
+b1:3722	B1	Versichertenkarte	a health insurance card	sjukförsäkringskort	LAB
 b1:3723	B1	Verständnis	understanding	förståelse	DE
 b1:3724	B1	viertens	fourthly	för det fjärde	DE
 b1:3725	B1	violett	violet	violett	DE
@@ -5950,7 +5950,7 @@ b2:281	B2	Bodenschätze	mineral resources	mineraltillgångar	LAB
 b2:282	B2	bohnern	wax	bona	DE
 b2:283	B2	Bootsmann	a boatswain	båtsman	DE
 b2:284	B2	Bootssteg	a landing stage	båtbrygga	DE
-b2:285	B2	Bord	board	reling • fartygssida	DE
+b2:285	B2	Bord	board	fartygssida • bord	LAB
 b2:286	B2	Bordbuch	a logbook	loggbok	DE
 b2:287	B2	Börse	a stock exchange	börs	DE
 b2:288	B2	Borte	a trim	bård • kant	DE
@@ -6158,7 +6158,7 @@ b2:523	B2	Eigenart	a peculiarity	egenart • egenhet	DE
 b2:524	B2	eigenhändig	with one's own hands	egenhändigt	LAB
 b2:525	B2	Eigenliebe	self-love	egenkärlek • själviskhet	DE
 b2:526	B2	eigensinnig	obstinate	envis • egensinnig	DE
-b2:527	B2	eigentümlich	distinctive	egendomlig • säregen • karakteristisk	DE
+b2:527	B2	eigentümlich	distinctive	karakteristisk • säregen	LAB
 b2:528	B2	eigenwillig	headstrong	egensinnig • envis • självrådig	DE
 b2:530	B2	Eilbrief	an express letter	expressbrev	DE
 b2:531	B2	einäschern	cremate • reduce to ashes	kremera • bränna ner	DE
@@ -6275,7 +6275,7 @@ b2:652	B2	entziffern	decipher	dechiffrera • tyda	DE
 b2:653	B2	entzückend	delightful	förtjusande • charmig	DE
 b2:654	B2	entzückt	delighted	förtjust • hänförd	DE
 b2:656	B2	sich entzünden	catch fire • become inflamed	fatta eld • ta eld • bli inflammerad	DE
-b2:657	B2	Entzündung	inflammation • ignition	antändning • inflammation	DE
+b2:657	B2	Entzündung	inflammation • ignition	inflammation • antändning	LAB
 b2:658	B2	Epidemie	an epidemic	epidemi	DE
 b2:659	B2	Epoche	an epoch	epok • tidevarv	DE
 b2:660	B2	Erachten	estimation	uppfattning • mening • omdöme	DE
@@ -6300,7 +6300,7 @@ b2:686	B2	Erle	an alder	al	DE
 b2:687	B2	erleiden	sustain	lida • utstå	DE
 b2:688	B2	erlöschen	go out • expire	slockna • upphöra • förfalla	DE
 b2:691	B2	ermitteln	ascertain	utreda • ta reda på • fastställa	DE
-b2:692	B2	erniedrigen	degrade	sänka • förnedra	DE
+b2:692	B2	erniedrigen	degrade	degradera • förnedra	LAB
 b2:693	B2	sich erniedrigen	lower oneself	förnedra sig • förödmjuka sig	DE
 b2:694	B2	Ernteertrag	a crop yield	skörd • skördeutbyte	DE
 b2:695	B2	Eröffnung	an opening	öppnande • invigning	LAB
@@ -6317,7 +6317,7 @@ b2:705	B2	erschlagen	beat to death	slå ihjäl	DE
 b2:706	B2	erschöpfen	exhaust	uttömma • utmatta	DE
 b2:707	B2	erschüttern	shake • undermine	skaka • chocka • undergräva	DE
 b2:708	B2	erschweren	make more difficult	försvåra	DE
-b2:709	B2	ersehen	discern	se • utläsa	DE
+b2:709	B2	ersehen	discern	urskilja • utläsa	LAB
 b2:711	B2	Ersparnis	a saving	besparing • sparpengar	DE
 b2:712	B2	erstarren	stiffen	stelna	DE
 b2:713	B2	ersticken	suffocate • stifle	kväva • kvävas • undertrycka	DE
@@ -6426,7 +6426,7 @@ b2:826	B2	Fraktion	a parliamentary group	partigrupp • riksdagsgrupp	LAB
 b2:827	B2	fräsen	mill	fräsa	DE
 b2:828	B2	Fräser	a milling cutter	fräs	LAB
 b2:829	B2	Freiheitskampf	a struggle for freedom	frihetskamp	DE
-b2:830	B2	freilich	of course • though	förstås • visserligen	DE
+b2:830	B2	freilich	of course • though	förstås • dock	LAB
 b2:831	B2	Freilichtbühne	an open-air theatre	friluftsteater • utomhusscen	DE
 b2:832	B2	freimütig	candid	frimodig • öppenhjärtig	DE
 b2:833	B2	freisprechen	acquit	frikänna	DE
@@ -6504,7 +6504,7 @@ b2:915	B2	gemessen	measured	avmätt • sansad	DE
 b2:916	B2	Gemetzel	a bloodbath	blodbad • massaker	DE
 b2:918	B2	Gemüsebau	vegetable growing	grönsaksodling	DE
 b2:919	B2	Gemüt	a disposition	sinnelag • lynne • sinne	DE
-b2:920	B2	gemütvoll	warm-hearted	varmhjärtad • gemytlig	DE
+b2:920	B2	gemütvoll	warm-hearted	varmhjärtad	LAB
 b2:921	B2	Genforscher	a geneticist	genforskare	DE
 b2:922	B2	Genmaterial	genetic material	arvsmassa • genetiskt material	DE
 b2:923	B2	Genmutation	a gene mutation	genmutation	DE
@@ -6863,7 +6863,7 @@ b2:1301	B2	Meeresspiegel	sea level	havsnivå	DE
 b2:1302	B2	mehren	augment	öka • utöka	LAB
 b2:1303	B2	meiden	shun	undvika	DE
 b2:1304	B2	Meisterwerk	a masterpiece	mästerverk	DE
-b2:1305	B2	Meldefrist	a registration deadline	anmälningstid • sista anmälningsdag	DE
+b2:1305	B2	Meldefrist	a registration deadline	sista anmälningsdag • anmälningsfrist	LAB
 b2:1306	B2	menschenscheu	unsociable	människoskygg	DE
 b2:1307	B2	merklich	noticeable	märkbar	DE
 b2:1308	B2	meutern	mutiny	göra myteri • revoltera	DE
@@ -6916,7 +6916,7 @@ b2:1355	B2	nachsitzen	have detention	sitta kvar efter skolan	DE
 b2:1356	B2	nachträglich	subsequent	efterföljande • senare	LAB
 b2:1357	B2	Nachweis	evidence	bevis • belägg	DE
 b2:1358	B2	Nachwort	an afterword • an epilogue	efterord • epilog	DE
-b2:1359	B2	Nährboden	a culture medium	grogrund • näringssubstrat	DE
+b2:1359	B2	Nährboden	a culture medium	odlingsmedium • näringssubstrat	LAB
 b2:1360	B2	namens	by the name of • in the name of	vid namn • i (någons) namn • på uppdrag av	LAB
 b2:1361	B2	Namensvetter	a namesake	namne	DE
 b2:1362	B2	Narkosearzt	an anaesthetist	narkosläkare • anestesiolog	DE
@@ -7244,7 +7244,7 @@ b2:1714	B2	Studiengebühr	tuition fees	studieavgift	DE
 b2:1715	B2	stur	stubborn	envis • tjurskallig	DE
 b2:1717	B2	Suchaktion	a search operation	skallgång • eftersökning	DE
 b2:1718	B2	Täfelung	panelling	panel • boasering	DE
-b2:1719	B2	Tagebau	opencast mining	dagbrott	DE
+b2:1719	B2	Tagebau	opencast mining	dagbrottsbrytning • dagbrott	LAB
 b2:1720	B2	Tagegeld	a daily allowance	traktamente	DE
 b2:1721	B2	Tagelohn	a daily wage	daglön	DE
 b2:1722	B2	Tagelöhner	a day labourer	daglönare	DE
@@ -7442,7 +7442,7 @@ b2:1946	B2	Verstorbene	deceased	den avlidne • den avlidna	LAB
 b2:1947	B2	Versuchung	a temptation	frestelse	DE
 b2:1948	B2	vertagen	adjourn	skjuta upp • ajournera	DE
 b2:1949	B2	vertiefen	deepen	fördjupa	DE
-b2:1950	B2	Vertretung	substitution • representation	vikariat • representation	DE
+b2:1950	B2	Vertretung	substitution • representation	ersättande • vikariat • representation	LAB
 b2:1951	B2	verwalten	administer	förvalta • administrera	DE
 b2:1952	B2	verwandeln	transform	förvandla	DE
 b2:1954	B2	verweilen	linger	dröja • uppehålla sig	DE
@@ -7630,7 +7630,7 @@ b2:2185	B2	soweit	insofar as	såvitt	DE
 b2:2186	B2	Monster	a monster	monster	DE
 b2:2187	B2	entspannen	relax	koppla av	DE
 b2:2188	B2	Mission	a mission	uppdrag	DE
-b2:2189	B2	Deal	a deal	deal	DE
+b2:2189	B2	Deal	a deal	affär • uppgörelse • deal	LAB
 b2:2190	B2	worauf	on what	varpå	DE
 b2:2192	B2	hingehen	go there	gå dit	DE
 b2:2194	B2	entschieden	determined	beslutsam • bestämd	LAB
@@ -7672,7 +7672,7 @@ b2:2241	B2	wegnehmen	take away	ta ifrån • ta bort	LAB
 b2:2242	B2	Herrgott	Lord God	Herre Gud	DE
 b2:2243	B2	segnen	bless	välsigna	DE
 b2:2244	B2	ausreden	finish speaking • have your say	tala till punkt	DE
-b2:2246	B2	Feigling	a coward	feg stackare	DE
+b2:2246	B2	Feigling	a coward	fegis • ynkrygg	LAB
 b2:2247	B2	sexuell	sexual	sexuell	DE
 b2:2248	B2	vorbeikommen	drop by	titta förbi	DE
 b2:2249	B2	aktivieren	activate	aktivera	DE
@@ -7740,7 +7740,7 @@ b2:2319	B2	irgendwer	somebody	någon	DE
 b2:2322	B2	Motiv	a motive	motiv	DE
 b2:2323	B2	pinkeln	pee	kissa	DE
 b2:2324	B2	rausgehen	go outside	gå ut	DE
-b2:2327	B2	winzig	tiny	mycket liten	DE
+b2:2327	B2	winzig	tiny	pytteliten • jätteliten	LAB
 b2:2328	B2	Schwachsinn	rubbish	strunt	DE
 b2:2329	B2	italienisch	Italian	italiensk	DE
 b2:2330	B2	zusammenarbeiten	work together	samarbeta	DE
@@ -8123,7 +8123,7 @@ b2:2798	B2	Sultan	a sultan	sultan	DE
 b2:2800	B2	wegschicken	send away	skicka iväg	DE
 b2:2801	B2	Anhang	an appendix • an attachment	bilaga	DE
 b2:2802	B2	Turnier	a tournament	turnering	DE
-b2:2803	B2	Enge	narrowness	trångt utrymme	DE
+b2:2803	B2	Enge	narrowness	trånghet • trångt utrymme	LAB
 b2:2804	B2	Nickerchen	a nap	tupplur	DE
 b2:2805	B2	hierbei	in doing so	härvid	DE
 b2:2806	B2	rummachen	snog	hångla	DE
@@ -8190,7 +8190,7 @@ c1:5	C1	nachvollziehen	comprehend • follow	förstå • hänga med (i ett reso
 c1:6	C1	ausschlaggebend	crucial	avgörande • utslagsgivande	DE
 c1:7	C1	Belastbarkeit	resilience • load-bearing capacity	stresstålighet • bärförmåga	DE
 c1:8	C1	akkreditieren	accredit	ackreditera	DE
-c1:9	C1	Aktiengesellschaft	a public limited company	aktiebolag	DE
+c1:9	C1	Aktiengesellschaft	a public limited company	publikt aktiebolag	LAB
 c1:10	C1	Aktionsprogramm	an action programme	åtgärdsprogram • handlingsprogram	DE
 c1:11	C1	Alarmbereitschaft	a state of alert	larmberedskap	DE
 c1:12	C1	Altweibersommer	an Indian summer	brittsommar	DE
@@ -8292,7 +8292,7 @@ c1:126	C1	Prozess	a process • a trial	process • rättegång	DE
 c1:127	C1	Prozessor	a processor	processor	DE
 c1:128	C1	Radioübertragung	a radio broadcast	radiosändning	DE
 c1:129	C1	Rechtsanwalt	a solicitor • a barrister	advokat	DE
-c1:131	C1	Rennen mit Hindernissen	an obstacle race	hinderlöpning	DE
+c1:131	C1	Rennen mit Hindernissen	an obstacle race	hinderbanelopp	LAB
 c1:132	C1	Reparaturkosten	repair costs	reparationskostnader	DE
 c1:134	C1	rezeptpflichtig	prescription-only	receptbelagd	DE
 c1:135	C1	Schauspielhaus	a playhouse	teater	DE

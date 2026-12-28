@@ -1,0 +1,5985 @@
+[
+ {
+  "id": "a1:542",
+  "infinitive": {
+   "en": "be",
+   "gr": "είμαι • υπάρχω"
+  },
+  "present": {
+   "en": "I am · he is",
+   "gr": "εγώ είμαι · αυτός είναι"
+  },
+  "continuous": {
+   "en": "he is being",
+   "gr": "αυτός τώρα είναι"
+  },
+  "past": {
+   "en": "he was",
+   "gr": "αυτός ήταν"
+  },
+  "perfect": {
+   "en": "he has been",
+   "gr": "αυτός έχει υπάρξει"
+  },
+  "future": {
+   "en": "he will be",
+   "gr": "αυτός θα είναι"
+  },
+  "participle": {
+   "en": "been",
+   "gr": "έχει υπάρξει"
+  }
+ },
+ {
+  "id": "a1:261",
+  "infinitive": {
+   "en": "have",
+   "gr": "έχω"
+  },
+  "present": {
+   "en": "I have · he has",
+   "gr": "εγώ έχω · αυτός έχει"
+  },
+  "continuous": {
+   "en": "he is having",
+   "gr": "αυτός τώρα έχει"
+  },
+  "past": {
+   "en": "he had",
+   "gr": "αυτός είχε"
+  },
+  "perfect": {
+   "en": "he has had",
+   "gr": "αυτός είχε"
+  },
+  "future": {
+   "en": "he will have",
+   "gr": "αυτός θα έχει"
+  },
+  "participle": {
+   "en": "had",
+   "gr": "έχοντας"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "do",
+   "gr": "κάνω"
+  },
+  "present": {
+   "en": "I do · he does",
+   "gr": "εγώ κάνω · αυτός κάνει"
+  },
+  "continuous": {
+   "en": "he is doing",
+   "gr": "αυτός τώρα κάνει"
+  },
+  "past": {
+   "en": "he did",
+   "gr": "αυτός έκανε"
+  },
+  "perfect": {
+   "en": "he has done",
+   "gr": "αυτός έχει κάνει"
+  },
+  "future": {
+   "en": "he will do",
+   "gr": "αυτός θα κάνει"
+  },
+  "participle": {
+   "en": "done",
+   "gr": "καμωμένος"
+  }
+ },
+ {
+  "id": "a1:319",
+  "infinitive": {
+   "en": "can",
+   "gr": "μπορώ • ξέρω"
+  },
+  "present": {
+   "en": "I can · he can",
+   "gr": "εγώ μπορώ · αυτός μπορεί"
+  },
+  "continuous": {
+   "en": "",
+   "gr": ""
+  },
+  "past": {
+   "en": "he could",
+   "gr": "αυτός μπορούσε"
+  },
+  "perfect": {
+   "en": "he has been able to",
+   "gr": "αυτός έχει μπορέσει"
+  },
+  "future": {
+   "en": "he will be able to",
+   "gr": "αυτός θα μπορέσει"
+  },
+  "participle": {
+   "en": "",
+   "gr": ""
+  }
+ },
+ {
+  "id": "a1:423",
+  "infinitive": {
+   "en": "must",
+   "gr": "πρέπει"
+  },
+  "present": {
+   "en": "I must · he must",
+   "gr": "εγώ πρέπει να… · αυτός πρέπει να…"
+  },
+  "continuous": {
+   "en": "",
+   "gr": ""
+  },
+  "past": {
+   "en": "he had to",
+   "gr": "αυτός έπρεπε να…"
+  },
+  "perfect": {
+   "en": "he has had to",
+   "gr": "αυτός έχει χρειαστεί να…"
+  },
+  "future": {
+   "en": "he will have to",
+   "gr": "αυτός θα πρέπει να…"
+  },
+  "participle": {
+   "en": "",
+   "gr": ""
+  }
+ },
+ {
+  "id": "a1:564",
+  "infinitive": {
+   "en": "should",
+   "gr": "θα έπρεπε • οφείλω"
+  },
+  "present": {
+   "en": "I should · he should",
+   "gr": "εγώ θα έπρεπε να… · αυτός θα έπρεπε να…"
+  },
+  "continuous": {
+   "en": "",
+   "gr": ""
+  },
+  "past": {
+   "en": "he should have (+ participle)",
+   "gr": "αυτός θα έπρεπε να είχε (+ απαρέμφατο)"
+  },
+  "perfect": {
+   "en": "",
+   "gr": ""
+  },
+  "future": {
+   "en": "",
+   "gr": ""
+  },
+  "participle": {
+   "en": "",
+   "gr": ""
+  }
+ },
+ {
+  "id": "a2:125",
+  "infinitive": {
+   "en": "arise",
+   "gr": "προκύπτω • εμφανίζομαι"
+  },
+  "present": {
+   "en": "it arises",
+   "gr": "αυτό προκύπτει"
+  },
+  "continuous": {
+   "en": "it is arising",
+   "gr": "αυτό τώρα προκύπτει"
+  },
+  "past": {
+   "en": "it arose",
+   "gr": "αυτό προέκυψε"
+  },
+  "perfect": {
+   "en": "it has arisen",
+   "gr": "αυτό έχει προκύψει"
+  },
+  "future": {
+   "en": "it will arise",
+   "gr": "αυτό θα προκύψει"
+  },
+  "participle": {
+   "en": "arisen",
+   "gr": "έχει προκύψει"
+  }
+ },
+ {
+  "id": "b2:717",
+  "infinitive": {
+   "en": "bear",
+   "gr": "ανέχομαι • υπομένω"
+  },
+  "present": {
+   "en": "I bear · he bears",
+   "gr": "εγώ ανέχομαι · αυτός ανέχεται"
+  },
+  "continuous": {
+   "en": "he is bearing",
+   "gr": "αυτός τώρα ανέχεται"
+  },
+  "past": {
+   "en": "he bore",
+   "gr": "αυτός ανέχτηκε"
+  },
+  "perfect": {
+   "en": "he has borne",
+   "gr": "αυτός έχει ανεχτεί"
+  },
+  "future": {
+   "en": "he will bear",
+   "gr": "αυτός θα ανεχτεί"
+  },
+  "participle": {
+   "en": "borne",
+   "gr": "έχει ανεχτεί"
+  }
+ },
+ {
+  "id": "b1:2178",
+  "infinitive": {
+   "en": "beat",
+   "gr": "δέρνω"
+  },
+  "present": {
+   "en": "I beat · he beats",
+   "gr": "εγώ δέρνω · αυτός δέρνει"
+  },
+  "continuous": {
+   "en": "he is beating",
+   "gr": "αυτός τώρα δέρνει"
+  },
+  "past": {
+   "en": "he beat",
+   "gr": "αυτός έδειρε"
+  },
+  "perfect": {
+   "en": "he has beaten",
+   "gr": "αυτός έχει δείρει"
+  },
+  "future": {
+   "en": "he will beat",
+   "gr": "αυτός θα δείρει"
+  },
+  "participle": {
+   "en": "beaten",
+   "gr": "δαρμένος"
+  }
+ },
+ {
+  "id": "a1:657",
+  "infinitive": {
+   "en": "become",
+   "gr": "γίνομαι"
+  },
+  "present": {
+   "en": "I become · he becomes",
+   "gr": "εγώ γίνομαι · αυτός γίνεται"
+  },
+  "continuous": {
+   "en": "he is becoming",
+   "gr": "αυτός τώρα γίνεται"
+  },
+  "past": {
+   "en": "he became",
+   "gr": "αυτός έγινε"
+  },
+  "perfect": {
+   "en": "he has become",
+   "gr": "αυτός έχει γίνει"
+  },
+  "future": {
+   "en": "he will become",
+   "gr": "αυτός θα γίνει"
+  },
+  "participle": {
+   "en": "become",
+   "gr": "έχει γίνει"
+  }
+ },
+ {
+  "id": "a1:77",
+  "infinitive": {
+   "en": "begin",
+   "gr": "αρχίζω"
+  },
+  "present": {
+   "en": "I begin · he begins",
+   "gr": "εγώ αρχίζω · αυτός αρχίζει"
+  },
+  "continuous": {
+   "en": "he is beginning",
+   "gr": "αυτός τώρα αρχίζει"
+  },
+  "past": {
+   "en": "he began",
+   "gr": "αυτός άρχισε"
+  },
+  "perfect": {
+   "en": "he has begun",
+   "gr": "αυτός έχει αρχίσει"
+  },
+  "future": {
+   "en": "he will begin",
+   "gr": "αυτός θα αρχίσει"
+  },
+  "participle": {
+   "en": "begun",
+   "gr": "έχει αρχίσει"
+  }
+ },
+ {
+  "id": "b1:440",
+  "infinitive": {
+   "en": "bend",
+   "gr": "λυγίζω • κάμπτω"
+  },
+  "present": {
+   "en": "I bend · he bends",
+   "gr": "εγώ λυγίζω · αυτός λυγίζει"
+  },
+  "continuous": {
+   "en": "he is bending",
+   "gr": "αυτός τώρα λυγίζει"
+  },
+  "past": {
+   "en": "he bent",
+   "gr": "αυτός λύγισε"
+  },
+  "perfect": {
+   "en": "he has bent",
+   "gr": "αυτός έχει λυγίσει"
+  },
+  "future": {
+   "en": "he will bend",
+   "gr": "αυτός θα λυγίσει"
+  },
+  "participle": {
+   "en": "bent",
+   "gr": "λυγισμένος"
+  }
+ },
+ {
+  "id": "b1:3246",
+  "infinitive": {
+   "en": "bet",
+   "gr": "στοιχηματίζω • βάζω στοίχημα"
+  },
+  "present": {
+   "en": "I bet · he bets",
+   "gr": "εγώ στοιχηματίζω · αυτός στοιχηματίζει"
+  },
+  "continuous": {
+   "en": "he is betting",
+   "gr": "αυτός τώρα στοιχηματίζει"
+  },
+  "past": {
+   "en": "he bet",
+   "gr": "αυτός στοιχημάτισε"
+  },
+  "perfect": {
+   "en": "he has bet",
+   "gr": "αυτός έχει στοιχηματίσει"
+  },
+  "future": {
+   "en": "he will bet",
+   "gr": "αυτός θα στοιχηματίσει"
+  },
+  "participle": {
+   "en": "bet",
+   "gr": "έχει στοιχηματίσει"
+  }
+ },
+ {
+  "id": "b2:2381",
+  "infinitive": {
+   "en": "bind",
+   "gr": "δένω"
+  },
+  "present": {
+   "en": "I bind · he binds",
+   "gr": "εγώ δένω · αυτός δένει"
+  },
+  "continuous": {
+   "en": "he is binding",
+   "gr": "αυτός τώρα δένει"
+  },
+  "past": {
+   "en": "he bound",
+   "gr": "αυτός έδεσε"
+  },
+  "perfect": {
+   "en": "he has bound",
+   "gr": "αυτός έχει δέσει"
+  },
+  "future": {
+   "en": "he will bind",
+   "gr": "αυτός θα δέσει"
+  },
+  "participle": {
+   "en": "bound",
+   "gr": "δεμένος"
+  }
+ },
+ {
+  "id": "a2:223",
+  "infinitive": {
+   "en": "bite",
+   "gr": "δαγκώνω"
+  },
+  "present": {
+   "en": "I bite · he bites",
+   "gr": "εγώ δαγκώνω · αυτός δαγκώνει"
+  },
+  "continuous": {
+   "en": "he is biting",
+   "gr": "αυτός τώρα δαγκώνει"
+  },
+  "past": {
+   "en": "he bit",
+   "gr": "αυτός δάγκωσε"
+  },
+  "perfect": {
+   "en": "he has bitten",
+   "gr": "αυτός έχει δαγκώσει"
+  },
+  "future": {
+   "en": "he will bite",
+   "gr": "αυτός θα δαγκώσει"
+  },
+  "participle": {
+   "en": "bitten",
+   "gr": "δαγκωμένος"
+  }
+ },
+ {
+  "id": "a2:271",
+  "infinitive": {
+   "en": "bleed",
+   "gr": "αιμορραγώ • ματώνω"
+  },
+  "present": {
+   "en": "I bleed · he bleeds",
+   "gr": "εγώ αιμορραγώ · αυτός αιμορραγεί"
+  },
+  "continuous": {
+   "en": "he is bleeding",
+   "gr": "αυτός τώρα αιμορραγεί"
+  },
+  "past": {
+   "en": "he bled",
+   "gr": "αυτός αιμορράγησε"
+  },
+  "perfect": {
+   "en": "he has bled",
+   "gr": "αυτός έχει αιμορραγήσει"
+  },
+  "future": {
+   "en": "he will bleed",
+   "gr": "αυτός θα αιμορραγήσει"
+  },
+  "participle": {
+   "en": "bled",
+   "gr": "έχει αιμορραγήσει"
+  }
+ },
+ {
+  "id": "a2:259",
+  "infinitive": {
+   "en": "blow",
+   "gr": "φυσάω"
+  },
+  "present": {
+   "en": "I blow · he blows",
+   "gr": "εγώ φυσάω · αυτός φυσάει"
+  },
+  "continuous": {
+   "en": "he is blowing",
+   "gr": "αυτός τώρα φυσάει"
+  },
+  "past": {
+   "en": "he blew",
+   "gr": "αυτός φύσηξε"
+  },
+  "perfect": {
+   "en": "he has blown",
+   "gr": "αυτός έχει φυσήξει"
+  },
+  "future": {
+   "en": "he will blow",
+   "gr": "αυτός θα φυσήξει"
+  },
+  "participle": {
+   "en": "blown",
+   "gr": "έχει φυσήξει"
+  }
+ },
+ {
+  "id": "a2:763",
+  "infinitive": {
+   "en": "break",
+   "gr": "σπάω • χαλάω"
+  },
+  "present": {
+   "en": "I break · he breaks",
+   "gr": "εγώ σπάω · αυτός σπάει"
+  },
+  "continuous": {
+   "en": "he is breaking",
+   "gr": "αυτός τώρα σπάει"
+  },
+  "past": {
+   "en": "he broke",
+   "gr": "αυτός έσπασε"
+  },
+  "perfect": {
+   "en": "he has broken",
+   "gr": "αυτός έχει σπάσει"
+  },
+  "future": {
+   "en": "he will break",
+   "gr": "αυτός θα σπάσει"
+  },
+  "participle": {
+   "en": "broken",
+   "gr": "σπασμένος"
+  }
+ },
+ {
+  "id": "b2:1921",
+  "infinitive": {
+   "en": "breed",
+   "gr": "αναπαράγομαι • εκτρέφω"
+  },
+  "present": {
+   "en": "I breed · he breeds",
+   "gr": "εγώ αναπαράγομαι · αυτός αναπαράγεται"
+  },
+  "continuous": {
+   "en": "he is breeding",
+   "gr": "αυτός τώρα αναπαράγεται"
+  },
+  "past": {
+   "en": "he bred",
+   "gr": "αυτός αναπαράχθηκε"
+  },
+  "perfect": {
+   "en": "he has bred",
+   "gr": "αυτός έχει αναπαραχθεί"
+  },
+  "future": {
+   "en": "he will breed",
+   "gr": "αυτός θα αναπαραχθεί"
+  },
+  "participle": {
+   "en": "bred",
+   "gr": "έχει αναπαραχθεί"
+  }
+ },
+ {
+  "id": "a1:111",
+  "infinitive": {
+   "en": "bring",
+   "gr": "φέρνω"
+  },
+  "present": {
+   "en": "I bring · he brings",
+   "gr": "εγώ φέρνω · αυτός φέρνει"
+  },
+  "continuous": {
+   "en": "he is bringing",
+   "gr": "αυτός τώρα φέρνει"
+  },
+  "past": {
+   "en": "he brought",
+   "gr": "αυτός έφερε"
+  },
+  "perfect": {
+   "en": "he has brought",
+   "gr": "αυτός έχει φέρει"
+  },
+  "future": {
+   "en": "he will bring",
+   "gr": "αυτός θα φέρει"
+  },
+  "participle": {
+   "en": "brought",
+   "gr": "φερμένος"
+  }
+ },
+ {
+  "id": "a2:206",
+  "infinitive": {
+   "en": "build",
+   "gr": "χτίζω • κατασκευάζω"
+  },
+  "present": {
+   "en": "I build · he builds",
+   "gr": "εγώ χτίζω · αυτός χτίζει"
+  },
+  "continuous": {
+   "en": "he is building",
+   "gr": "αυτός τώρα χτίζει"
+  },
+  "past": {
+   "en": "he built",
+   "gr": "αυτός έχτισε"
+  },
+  "perfect": {
+   "en": "he has built",
+   "gr": "αυτός έχει χτίσει"
+  },
+  "future": {
+   "en": "he will build",
+   "gr": "αυτός θα χτίσει"
+  },
+  "participle": {
+   "en": "built",
+   "gr": "χτισμένος"
+  }
+ },
+ {
+  "id": "a2:289",
+  "infinitive": {
+   "en": "burn",
+   "gr": "καίγομαι • καίω"
+  },
+  "present": {
+   "en": "I burn · he burns",
+   "gr": "εγώ καίγομαι · αυτός καίγεται"
+  },
+  "continuous": {
+   "en": "he is burning",
+   "gr": "αυτός τώρα καίγεται"
+  },
+  "past": {
+   "en": "he burnt / burned",
+   "gr": "αυτός κάηκε"
+  },
+  "perfect": {
+   "en": "he has burnt / burned",
+   "gr": "αυτός έχει καεί"
+  },
+  "future": {
+   "en": "he will burn",
+   "gr": "αυτός θα καεί"
+  },
+  "participle": {
+   "en": "burnt / burned",
+   "gr": "καμένος"
+  }
+ },
+ {
+  "id": "b1:2122",
+  "infinitive": {
+   "en": "burst",
+   "gr": "σκάω"
+  },
+  "present": {
+   "en": "it bursts",
+   "gr": "αυτό σκάει"
+  },
+  "continuous": {
+   "en": "it is bursting",
+   "gr": "αυτό τώρα σκάει"
+  },
+  "past": {
+   "en": "it burst",
+   "gr": "αυτό έσκασε"
+  },
+  "perfect": {
+   "en": "it has burst",
+   "gr": "αυτό έχει σκάσει"
+  },
+  "future": {
+   "en": "it will burst",
+   "gr": "αυτό θα σκάσει"
+  },
+  "participle": {
+   "en": "burst",
+   "gr": "σκασμένο"
+  }
+ },
+ {
+  "id": "a1:307",
+  "infinitive": {
+   "en": "buy",
+   "gr": "αγοράζω"
+  },
+  "present": {
+   "en": "I buy · he buys",
+   "gr": "εγώ αγοράζω · αυτός αγοράζει"
+  },
+  "continuous": {
+   "en": "he is buying",
+   "gr": "αυτός τώρα αγοράζει"
+  },
+  "past": {
+   "en": "he bought",
+   "gr": "αυτός αγόρασε"
+  },
+  "perfect": {
+   "en": "he has bought",
+   "gr": "αυτός έχει αγοράσει"
+  },
+  "future": {
+   "en": "he will buy",
+   "gr": "αυτός θα αγοράσει"
+  },
+  "participle": {
+   "en": "bought",
+   "gr": "αγορασμένος"
+  }
+ },
+ {
+  "id": "a2:460",
+  "infinitive": {
+   "en": "catch",
+   "gr": "πιάνω"
+  },
+  "present": {
+   "en": "I catch · he catches",
+   "gr": "εγώ πιάνω · αυτός πιάνει"
+  },
+  "continuous": {
+   "en": "he is catching",
+   "gr": "αυτός τώρα πιάνει"
+  },
+  "past": {
+   "en": "he caught",
+   "gr": "αυτός έπιασε"
+  },
+  "perfect": {
+   "en": "he has caught",
+   "gr": "αυτός έχει πιάσει"
+  },
+  "future": {
+   "en": "he will catch",
+   "gr": "αυτός θα πιάσει"
+  },
+  "participle": {
+   "en": "caught",
+   "gr": "πιασμένος"
+  }
+ },
+ {
+  "id": "a2:1549",
+  "infinitive": {
+   "en": "choose",
+   "gr": "επιλέγω • διαλέγω"
+  },
+  "present": {
+   "en": "I choose · he chooses",
+   "gr": "εγώ επιλέγω · αυτός επιλέγει"
+  },
+  "continuous": {
+   "en": "he is choosing",
+   "gr": "αυτός τώρα επιλέγει"
+  },
+  "past": {
+   "en": "he chose",
+   "gr": "αυτός επέλεξε"
+  },
+  "perfect": {
+   "en": "he has chosen",
+   "gr": "αυτός έχει επιλέξει"
+  },
+  "future": {
+   "en": "he will choose",
+   "gr": "αυτός θα επιλέξει"
+  },
+  "participle": {
+   "en": "chosen",
+   "gr": "επιλεγμένος"
+  }
+ },
+ {
+  "id": "b2:2697",
+  "infinitive": {
+   "en": "cling",
+   "gr": "γαντζώνομαι • κρατιέμαι σφιχτά"
+  },
+  "present": {
+   "en": "I cling · he clings",
+   "gr": "εγώ γαντζώνομαι · αυτός γαντζώνεται"
+  },
+  "continuous": {
+   "en": "he is clinging",
+   "gr": "αυτός τώρα γαντζώνεται"
+  },
+  "past": {
+   "en": "he clung",
+   "gr": "αυτός γαντζώθηκε"
+  },
+  "perfect": {
+   "en": "he has clung",
+   "gr": "αυτός έχει γαντζωθεί"
+  },
+  "future": {
+   "en": "he will cling",
+   "gr": "αυτός θα γαντζωθεί"
+  },
+  "participle": {
+   "en": "clung",
+   "gr": "γαντζωμένος"
+  }
+ },
+ {
+  "id": "a1:318",
+  "infinitive": {
+   "en": "come",
+   "gr": "έρχομαι"
+  },
+  "present": {
+   "en": "I come · he comes",
+   "gr": "εγώ έρχομαι · αυτός έρχεται"
+  },
+  "continuous": {
+   "en": "he is coming",
+   "gr": "αυτός τώρα έρχεται"
+  },
+  "past": {
+   "en": "he came",
+   "gr": "αυτός ήρθε"
+  },
+  "perfect": {
+   "en": "he has come",
+   "gr": "αυτός έχει έρθει"
+  },
+  "future": {
+   "en": "he will come",
+   "gr": "αυτός θα έρθει"
+  },
+  "participle": {
+   "en": "come",
+   "gr": "έχει έρθει"
+  }
+ },
+ {
+  "id": "a1:320",
+  "infinitive": {
+   "en": "cost",
+   "gr": "κοστίζω"
+  },
+  "present": {
+   "en": "it costs",
+   "gr": "αυτό κοστίζει"
+  },
+  "continuous": {
+   "en": "",
+   "gr": ""
+  },
+  "past": {
+   "en": "it cost",
+   "gr": "αυτό κόστισε"
+  },
+  "perfect": {
+   "en": "it has cost",
+   "gr": "αυτό έχει κοστίσει"
+  },
+  "future": {
+   "en": "it will cost",
+   "gr": "αυτό θα κοστίσει"
+  },
+  "participle": {
+   "en": "cost",
+   "gr": "έχει κοστίσει"
+  }
+ },
+ {
+  "id": "a2:1241",
+  "infinitive": {
+   "en": "cut",
+   "gr": "κόβω"
+  },
+  "present": {
+   "en": "I cut · he cuts",
+   "gr": "εγώ κόβω · αυτός κόβει"
+  },
+  "continuous": {
+   "en": "he is cutting",
+   "gr": "αυτός τώρα κόβει"
+  },
+  "past": {
+   "en": "he cut",
+   "gr": "αυτός έκοψε"
+  },
+  "perfect": {
+   "en": "he has cut",
+   "gr": "αυτός έχει κόψει"
+  },
+  "future": {
+   "en": "he will cut",
+   "gr": "αυτός θα κόψει"
+  },
+  "participle": {
+   "en": "cut",
+   "gr": "κομμένος"
+  }
+ },
+ {
+  "id": "a2:600",
+  "infinitive": {
+   "en": "dig",
+   "gr": "σκάβω"
+  },
+  "present": {
+   "en": "I dig · he digs",
+   "gr": "εγώ σκάβω · αυτός σκάβει"
+  },
+  "continuous": {
+   "en": "he is digging",
+   "gr": "αυτός τώρα σκάβει"
+  },
+  "past": {
+   "en": "he dug",
+   "gr": "αυτός έσκαψε"
+  },
+  "perfect": {
+   "en": "he has dug",
+   "gr": "αυτός έχει σκάψει"
+  },
+  "future": {
+   "en": "he will dig",
+   "gr": "αυτός θα σκάψει"
+  },
+  "participle": {
+   "en": "dug",
+   "gr": "σκαμμένος"
+  }
+ },
+ {
+  "id": "b1:2857",
+  "infinitive": {
+   "en": "dive",
+   "gr": "βουτώ • καταδύομαι"
+  },
+  "present": {
+   "en": "I dive · he dives",
+   "gr": "εγώ βουτώ · αυτός βουτά"
+  },
+  "continuous": {
+   "en": "he is diving",
+   "gr": "αυτός τώρα βουτά"
+  },
+  "past": {
+   "en": "he dived",
+   "gr": "αυτός βούτηξε"
+  },
+  "perfect": {
+   "en": "he has dived",
+   "gr": "αυτός έχει βουτήξει"
+  },
+  "future": {
+   "en": "he will dive",
+   "gr": "αυτός θα βουτήξει"
+  },
+  "participle": {
+   "en": "dived",
+   "gr": "έχει βουτήξει"
+  }
+ },
+ {
+  "id": "a2:1595",
+  "infinitive": {
+   "en": "draw",
+   "gr": "ζωγραφίζω • σχεδιάζω"
+  },
+  "present": {
+   "en": "I draw · he draws",
+   "gr": "εγώ ζωγραφίζω · αυτός ζωγραφίζει"
+  },
+  "continuous": {
+   "en": "he is drawing",
+   "gr": "αυτός τώρα ζωγραφίζει"
+  },
+  "past": {
+   "en": "he drew",
+   "gr": "αυτός ζωγράφισε"
+  },
+  "perfect": {
+   "en": "he has drawn",
+   "gr": "αυτός έχει ζωγραφίσει"
+  },
+  "future": {
+   "en": "he will draw",
+   "gr": "αυτός θα ζωγραφίσει"
+  },
+  "participle": {
+   "en": "drawn",
+   "gr": "ζωγραφισμένος"
+  }
+ },
+ {
+  "id": "a2:1465",
+  "infinitive": {
+   "en": "dream",
+   "gr": "ονειρεύομαι"
+  },
+  "present": {
+   "en": "I dream · he dreams",
+   "gr": "εγώ ονειρεύομαι · αυτός ονειρεύεται"
+  },
+  "continuous": {
+   "en": "he is dreaming",
+   "gr": "αυτός τώρα ονειρεύεται"
+  },
+  "past": {
+   "en": "he dreamt / dreamed",
+   "gr": "αυτός ονειρεύτηκε"
+  },
+  "perfect": {
+   "en": "he has dreamt / dreamed",
+   "gr": "αυτός έχει ονειρευτεί"
+  },
+  "future": {
+   "en": "he will dream",
+   "gr": "αυτός θα ονειρευτεί"
+  },
+  "participle": {
+   "en": "dreamt / dreamed",
+   "gr": "έχει ονειρευτεί"
+  }
+ },
+ {
+  "id": "a1:604",
+  "infinitive": {
+   "en": "drink",
+   "gr": "πίνω"
+  },
+  "present": {
+   "en": "I drink · he drinks",
+   "gr": "εγώ πίνω · αυτός πίνει"
+  },
+  "continuous": {
+   "en": "he is drinking",
+   "gr": "αυτός τώρα πίνει"
+  },
+  "past": {
+   "en": "he drank",
+   "gr": "αυτός ήπιε"
+  },
+  "perfect": {
+   "en": "he has drunk",
+   "gr": "αυτός έχει πιει"
+  },
+  "future": {
+   "en": "he will drink",
+   "gr": "αυτός θα πιει"
+  },
+  "participle": {
+   "en": "drunk",
+   "gr": "έχει πιει"
+  }
+ },
+ {
+  "id": "a1:172",
+  "infinitive": {
+   "en": "drive",
+   "gr": "οδηγώ • πηγαίνω (με όχημα)"
+  },
+  "present": {
+   "en": "I drive · he drives",
+   "gr": "εγώ οδηγώ · αυτός οδηγεί"
+  },
+  "continuous": {
+   "en": "he is driving",
+   "gr": "αυτός τώρα οδηγεί"
+  },
+  "past": {
+   "en": "he drove",
+   "gr": "αυτός οδήγησε"
+  },
+  "perfect": {
+   "en": "he has driven",
+   "gr": "αυτός έχει οδηγήσει"
+  },
+  "future": {
+   "en": "he will drive",
+   "gr": "αυτός θα οδηγήσει"
+  },
+  "participle": {
+   "en": "driven",
+   "gr": "έχει οδηγήσει"
+  }
+ },
+ {
+  "id": "a1:690",
+  "infinitive": {
+   "en": "eat",
+   "gr": "τρώω"
+  },
+  "present": {
+   "en": "I eat · he eats",
+   "gr": "εγώ τρώω · αυτός τρώει"
+  },
+  "continuous": {
+   "en": "he is eating",
+   "gr": "αυτός τώρα τρώει"
+  },
+  "past": {
+   "en": "he ate",
+   "gr": "αυτός έφαγε"
+  },
+  "perfect": {
+   "en": "he has eaten",
+   "gr": "αυτός έχει φάει"
+  },
+  "future": {
+   "en": "he will eat",
+   "gr": "αυτός θα φάει"
+  },
+  "participle": {
+   "en": "eaten",
+   "gr": "φαγωμένος"
+  }
+ },
+ {
+  "id": "a2:456",
+  "infinitive": {
+   "en": "fall",
+   "gr": "πέφτω"
+  },
+  "present": {
+   "en": "I fall · he falls",
+   "gr": "εγώ πέφτω · αυτός πέφτει"
+  },
+  "continuous": {
+   "en": "he is falling",
+   "gr": "αυτός τώρα πέφτει"
+  },
+  "past": {
+   "en": "he fell",
+   "gr": "αυτός έπεσε"
+  },
+  "perfect": {
+   "en": "he has fallen",
+   "gr": "αυτός έχει πέσει"
+  },
+  "future": {
+   "en": "he will fall",
+   "gr": "αυτός θα πέσει"
+  },
+  "participle": {
+   "en": "fallen",
+   "gr": "πεσμένος"
+  }
+ },
+ {
+  "id": "a2:549",
+  "infinitive": {
+   "en": "feed",
+   "gr": "ταΐζω"
+  },
+  "present": {
+   "en": "I feed · he feeds",
+   "gr": "εγώ ταΐζω · αυτός ταΐζει"
+  },
+  "continuous": {
+   "en": "he is feeding",
+   "gr": "αυτός τώρα ταΐζει"
+  },
+  "past": {
+   "en": "he fed",
+   "gr": "αυτός τάισε"
+  },
+  "perfect": {
+   "en": "he has fed",
+   "gr": "αυτός έχει ταΐσει"
+  },
+  "future": {
+   "en": "he will feed",
+   "gr": "αυτός θα ταΐσει"
+  },
+  "participle": {
+   "en": "fed",
+   "gr": "ταϊσμένος"
+  }
+ },
+ {
+  "id": "a2:538",
+  "infinitive": {
+   "en": "feel",
+   "gr": "νιώθω • αισθάνομαι"
+  },
+  "present": {
+   "en": "I feel · he feels",
+   "gr": "εγώ νιώθω · αυτός νιώθει"
+  },
+  "continuous": {
+   "en": "he is feeling",
+   "gr": "αυτός τώρα νιώθει"
+  },
+  "past": {
+   "en": "he felt",
+   "gr": "αυτός ένιωσε"
+  },
+  "perfect": {
+   "en": "he has felt",
+   "gr": "αυτός έχει νιώσει"
+  },
+  "future": {
+   "en": "he will feel",
+   "gr": "αυτός θα νιώσει"
+  },
+  "participle": {
+   "en": "felt",
+   "gr": "έχει νιώσει"
+  }
+ },
+ {
+  "id": "b1:1460",
+  "infinitive": {
+   "en": "fight",
+   "gr": "αγωνίζομαι • μάχομαι"
+  },
+  "present": {
+   "en": "I fight · he fights",
+   "gr": "εγώ αγωνίζομαι · αυτός αγωνίζεται"
+  },
+  "continuous": {
+   "en": "he is fighting",
+   "gr": "αυτός τώρα αγωνίζεται"
+  },
+  "past": {
+   "en": "he fought",
+   "gr": "αυτός αγωνίστηκε"
+  },
+  "perfect": {
+   "en": "he has fought",
+   "gr": "αυτός έχει αγωνιστεί"
+  },
+  "future": {
+   "en": "he will fight",
+   "gr": "αυτός θα αγωνιστεί"
+  },
+  "participle": {
+   "en": "fought",
+   "gr": "έχει αγωνιστεί"
+  }
+ },
+ {
+  "id": "a1:187",
+  "infinitive": {
+   "en": "find",
+   "gr": "βρίσκω • θεωρώ"
+  },
+  "present": {
+   "en": "I find · he finds",
+   "gr": "εγώ βρίσκω · αυτός βρίσκει"
+  },
+  "continuous": {
+   "en": "he is finding",
+   "gr": "αυτός τώρα βρίσκει"
+  },
+  "past": {
+   "en": "he found",
+   "gr": "αυτός βρήκε"
+  },
+  "perfect": {
+   "en": "he has found",
+   "gr": "αυτός έχει βρει"
+  },
+  "future": {
+   "en": "he will find",
+   "gr": "αυτός θα βρει"
+  },
+  "participle": {
+   "en": "found",
+   "gr": "έχει βρει"
+  }
+ },
+ {
+  "id": "a1:471",
+  "infinitive": {
+   "en": "fit",
+   "gr": "ταιριάζω • κάνω (για ρούχα)"
+  },
+  "present": {
+   "en": "it fits",
+   "gr": "αυτό ταιριάζει"
+  },
+  "continuous": {
+   "en": "",
+   "gr": ""
+  },
+  "past": {
+   "en": "it fitted",
+   "gr": "αυτό ταίριαξε"
+  },
+  "perfect": {
+   "en": "it has fitted",
+   "gr": "αυτό έχει ταιριάξει"
+  },
+  "future": {
+   "en": "it will fit",
+   "gr": "αυτό θα ταιριάξει"
+  },
+  "participle": {
+   "en": "fitted",
+   "gr": "έχει ταιριάξει"
+  }
+ },
+ {
+  "id": "b1:910",
+  "infinitive": {
+   "en": "flee",
+   "gr": "δραπετεύω • φεύγω"
+  },
+  "present": {
+   "en": "I flee · he flees",
+   "gr": "εγώ δραπετεύω · αυτός δραπετεύει"
+  },
+  "continuous": {
+   "en": "he is fleeing",
+   "gr": "αυτός τώρα δραπετεύει"
+  },
+  "past": {
+   "en": "he fled",
+   "gr": "αυτός δραπέτευσε"
+  },
+  "perfect": {
+   "en": "he has fled",
+   "gr": "αυτός έχει δραπετεύσει"
+  },
+  "future": {
+   "en": "he will flee",
+   "gr": "αυτός θα δραπετεύσει"
+  },
+  "participle": {
+   "en": "fled",
+   "gr": "έχει δραπετεύσει"
+  }
+ },
+ {
+  "id": "a1:192",
+  "infinitive": {
+   "en": "fly",
+   "gr": "πετώ"
+  },
+  "present": {
+   "en": "I fly · he flies",
+   "gr": "εγώ πετώ · αυτός πετά"
+  },
+  "continuous": {
+   "en": "he is flying",
+   "gr": "αυτός τώρα πετά"
+  },
+  "past": {
+   "en": "he flew",
+   "gr": "αυτός πέταξε"
+  },
+  "perfect": {
+   "en": "he has flown",
+   "gr": "αυτός έχει πετάξει"
+  },
+  "future": {
+   "en": "he will fly",
+   "gr": "αυτός θα πετάξει"
+  },
+  "participle": {
+   "en": "flown",
+   "gr": "έχει πετάξει"
+  }
+ },
+ {
+  "id": "a2:1508",
+  "infinitive": {
+   "en": "forbid",
+   "gr": "απαγορεύω"
+  },
+  "present": {
+   "en": "I forbid · he forbids",
+   "gr": "εγώ απαγορεύω · αυτός απαγορεύει"
+  },
+  "continuous": {
+   "en": "he is forbidding",
+   "gr": "αυτός τώρα απαγορεύει"
+  },
+  "past": {
+   "en": "he forbade",
+   "gr": "αυτός απαγόρευσε"
+  },
+  "perfect": {
+   "en": "he has forbidden",
+   "gr": "αυτός έχει απαγορεύσει"
+  },
+  "future": {
+   "en": "he will forbid",
+   "gr": "αυτός θα απαγορεύσει"
+  },
+  "participle": {
+   "en": "forbidden",
+   "gr": "απαγορευμένος"
+  }
+ },
+ {
+  "id": "b2:1985",
+  "infinitive": {
+   "en": "foresee",
+   "gr": "προβλέπω"
+  },
+  "present": {
+   "en": "I foresee · he foresees",
+   "gr": "εγώ προβλέπω · αυτός προβλέπει"
+  },
+  "continuous": {
+   "en": "he is foreseeing",
+   "gr": "αυτός τώρα προβλέπει"
+  },
+  "past": {
+   "en": "he foresaw",
+   "gr": "αυτός προέβλεψε"
+  },
+  "perfect": {
+   "en": "he has foreseen",
+   "gr": "αυτός έχει προβλέψει"
+  },
+  "future": {
+   "en": "he will foresee",
+   "gr": "αυτός θα προβλέψει"
+  },
+  "participle": {
+   "en": "foreseen",
+   "gr": "έχει προβλέψει"
+  }
+ },
+ {
+  "id": "a2:1513",
+  "infinitive": {
+   "en": "forget",
+   "gr": "ξεχνώ"
+  },
+  "present": {
+   "en": "I forget · he forgets",
+   "gr": "εγώ ξεχνώ · αυτός ξεχνά"
+  },
+  "continuous": {
+   "en": "he is forgetting",
+   "gr": "αυτός τώρα ξεχνά"
+  },
+  "past": {
+   "en": "he forgot",
+   "gr": "αυτός ξέχασε"
+  },
+  "perfect": {
+   "en": "he has forgotten",
+   "gr": "αυτός έχει ξεχάσει"
+  },
+  "future": {
+   "en": "he will forget",
+   "gr": "αυτός θα ξεχάσει"
+  },
+  "participle": {
+   "en": "forgotten",
+   "gr": "ξεχασμένος"
+  }
+ },
+ {
+  "id": "b1:3130",
+  "infinitive": {
+   "en": "forgive",
+   "gr": "συγχωρώ"
+  },
+  "present": {
+   "en": "I forgive · he forgives",
+   "gr": "εγώ συγχωρώ · αυτός συγχωρεί"
+  },
+  "continuous": {
+   "en": "he is forgiving",
+   "gr": "αυτός τώρα συγχωρεί"
+  },
+  "past": {
+   "en": "he forgave",
+   "gr": "αυτός συγχώρησε"
+  },
+  "perfect": {
+   "en": "he has forgiven",
+   "gr": "αυτός έχει συγχωρήσει"
+  },
+  "future": {
+   "en": "he will forgive",
+   "gr": "αυτός θα συγχωρήσει"
+  },
+  "participle": {
+   "en": "forgiven",
+   "gr": "συγχωρημένος"
+  }
+ },
+ {
+  "id": "a2:527",
+  "infinitive": {
+   "en": "freeze",
+   "gr": "παγώνω • κρυώνω"
+  },
+  "present": {
+   "en": "I freeze · he freezes",
+   "gr": "εγώ παγώνω · αυτός παγώνει"
+  },
+  "continuous": {
+   "en": "he is freezing",
+   "gr": "αυτός τώρα παγώνει"
+  },
+  "past": {
+   "en": "he froze",
+   "gr": "αυτός πάγωσε"
+  },
+  "perfect": {
+   "en": "he has frozen",
+   "gr": "αυτός έχει παγώσει"
+  },
+  "future": {
+   "en": "he will freeze",
+   "gr": "αυτός θα παγώσει"
+  },
+  "participle": {
+   "en": "frozen",
+   "gr": "παγωμένος"
+  }
+ },
+ {
+  "id": "a1:82",
+  "infinitive": {
+   "en": "get",
+   "gr": "παίρνω • λαμβάνω"
+  },
+  "present": {
+   "en": "I get · he gets",
+   "gr": "εγώ παίρνω · αυτός παίρνει"
+  },
+  "continuous": {
+   "en": "he is getting",
+   "gr": "αυτός τώρα παίρνει"
+  },
+  "past": {
+   "en": "he got",
+   "gr": "αυτός πήρε"
+  },
+  "perfect": {
+   "en": "he has got",
+   "gr": "αυτός έχει πάρει"
+  },
+  "future": {
+   "en": "he will get",
+   "gr": "αυτός θα πάρει"
+  },
+  "participle": {
+   "en": "got",
+   "gr": "παρμένος"
+  }
+ },
+ {
+  "id": "a1:223",
+  "infinitive": {
+   "en": "give",
+   "gr": "δίνω"
+  },
+  "present": {
+   "en": "I give · he gives",
+   "gr": "εγώ δίνω · αυτός δίνει"
+  },
+  "continuous": {
+   "en": "he is giving",
+   "gr": "αυτός τώρα δίνει"
+  },
+  "past": {
+   "en": "he gave",
+   "gr": "αυτός έδωσε"
+  },
+  "perfect": {
+   "en": "he has given",
+   "gr": "αυτός έχει δώσει"
+  },
+  "future": {
+   "en": "he will give",
+   "gr": "αυτός θα δώσει"
+  },
+  "participle": {
+   "en": "given",
+   "gr": "δοσμένος"
+  }
+ },
+ {
+  "id": "a1:227",
+  "infinitive": {
+   "en": "go",
+   "gr": "πηγαίνω"
+  },
+  "present": {
+   "en": "I go · he goes",
+   "gr": "εγώ πηγαίνω · αυτός πηγαίνει"
+  },
+  "continuous": {
+   "en": "he is going",
+   "gr": "αυτός τώρα πηγαίνει"
+  },
+  "past": {
+   "en": "he went",
+   "gr": "αυτός πήγε"
+  },
+  "perfect": {
+   "en": "he has gone",
+   "gr": "αυτός έχει πάει"
+  },
+  "future": {
+   "en": "he will go",
+   "gr": "αυτός θα πάει"
+  },
+  "participle": {
+   "en": "gone",
+   "gr": "έχει πάει"
+  }
+ },
+ {
+  "id": "b1:1817",
+  "infinitive": {
+   "en": "grind",
+   "gr": "αλέθω"
+  },
+  "present": {
+   "en": "I grind · he grinds",
+   "gr": "εγώ αλέθω · αυτός αλέθει"
+  },
+  "continuous": {
+   "en": "he is grinding",
+   "gr": "αυτός τώρα αλέθει"
+  },
+  "past": {
+   "en": "he ground",
+   "gr": "αυτός άλεσε"
+  },
+  "perfect": {
+   "en": "he has ground",
+   "gr": "αυτός έχει αλέσει"
+  },
+  "future": {
+   "en": "he will grind",
+   "gr": "αυτός θα αλέσει"
+  },
+  "participle": {
+   "en": "ground",
+   "gr": "αλεσμένος"
+  }
+ },
+ {
+  "id": "a2:1547",
+  "infinitive": {
+   "en": "grow",
+   "gr": "μεγαλώνω • φυτρώνω"
+  },
+  "present": {
+   "en": "I grow · he grows",
+   "gr": "εγώ μεγαλώνω · αυτός μεγαλώνει"
+  },
+  "continuous": {
+   "en": "he is growing",
+   "gr": "αυτός τώρα μεγαλώνει"
+  },
+  "past": {
+   "en": "he grew",
+   "gr": "αυτός μεγάλωσε"
+  },
+  "perfect": {
+   "en": "he has grown",
+   "gr": "αυτός έχει μεγαλώσει"
+  },
+  "future": {
+   "en": "he will grow",
+   "gr": "αυτός θα μεγαλώσει"
+  },
+  "participle": {
+   "en": "grown",
+   "gr": "έχει μεγαλώσει"
+  }
+ },
+ {
+  "id": "a2:631",
+  "infinitive": {
+   "en": "hang",
+   "gr": "κρεμώ • κρέμομαι"
+  },
+  "present": {
+   "en": "I hang · he hangs",
+   "gr": "εγώ κρεμώ · αυτός κρεμά"
+  },
+  "continuous": {
+   "en": "he is hanging",
+   "gr": "αυτός τώρα κρεμά"
+  },
+  "past": {
+   "en": "he hung",
+   "gr": "αυτός κρέμασε"
+  },
+  "perfect": {
+   "en": "he has hung",
+   "gr": "αυτός έχει κρεμάσει"
+  },
+  "future": {
+   "en": "he will hang",
+   "gr": "αυτός θα κρεμάσει"
+  },
+  "participle": {
+   "en": "hung",
+   "gr": "κρεμασμένος"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "hear",
+   "gr": "ακούω"
+  },
+  "present": {
+   "en": "I hear · he hears",
+   "gr": "εγώ ακούω · αυτός ακούει"
+  },
+  "continuous": {
+   "en": "",
+   "gr": ""
+  },
+  "past": {
+   "en": "he heard",
+   "gr": "αυτός άκουσε"
+  },
+  "perfect": {
+   "en": "he has heard",
+   "gr": "αυτός έχει ακούσει"
+  },
+  "future": {
+   "en": "he will hear",
+   "gr": "αυτός θα ακούσει"
+  },
+  "participle": {
+   "en": "heard",
+   "gr": "έχει ακούσει"
+  }
+ },
+ {
+  "id": "a2:1525",
+  "infinitive": {
+   "en": "hide",
+   "gr": "κρύβω • κρύβομαι"
+  },
+  "present": {
+   "en": "I hide · he hides",
+   "gr": "εγώ κρύβω · αυτός κρύβει"
+  },
+  "continuous": {
+   "en": "he is hiding",
+   "gr": "αυτός τώρα κρύβει"
+  },
+  "past": {
+   "en": "he hid",
+   "gr": "αυτός έκρυψε"
+  },
+  "perfect": {
+   "en": "he has hidden",
+   "gr": "αυτός έχει κρύψει"
+  },
+  "future": {
+   "en": "he will hide",
+   "gr": "αυτός θα κρύψει"
+  },
+  "participle": {
+   "en": "hidden",
+   "gr": "κρυμμένος"
+  }
+ },
+ {
+  "id": "a2:1225",
+  "infinitive": {
+   "en": "hit",
+   "gr": "χτυπώ"
+  },
+  "present": {
+   "en": "I hit · he hits",
+   "gr": "εγώ χτυπώ · αυτός χτυπά"
+  },
+  "continuous": {
+   "en": "he is hitting",
+   "gr": "αυτός τώρα χτυπά"
+  },
+  "past": {
+   "en": "he hit",
+   "gr": "αυτός χτύπησε"
+  },
+  "perfect": {
+   "en": "he has hit",
+   "gr": "αυτός έχει χτυπήσει"
+  },
+  "future": {
+   "en": "he will hit",
+   "gr": "αυτός θα χτυπήσει"
+  },
+  "participle": {
+   "en": "hit",
+   "gr": "χτυπημένος"
+  }
+ },
+ {
+  "id": "a1:265",
+  "infinitive": {
+   "en": "hold",
+   "gr": "κρατώ"
+  },
+  "present": {
+   "en": "I hold · he holds",
+   "gr": "εγώ κρατώ · αυτός κρατά"
+  },
+  "continuous": {
+   "en": "he is holding",
+   "gr": "αυτός τώρα κρατά"
+  },
+  "past": {
+   "en": "he held",
+   "gr": "αυτός κράτησε"
+  },
+  "perfect": {
+   "en": "he has held",
+   "gr": "αυτός έχει κρατήσει"
+  },
+  "future": {
+   "en": "he will hold",
+   "gr": "αυτός θα κρατήσει"
+  },
+  "participle": {
+   "en": "held",
+   "gr": "κρατημένος"
+  }
+ },
+ {
+  "id": "a2:1569",
+  "infinitive": {
+   "en": "hurt",
+   "gr": "πονάω • τραυματίζω"
+  },
+  "present": {
+   "en": "I hurt · he hurts",
+   "gr": "εγώ πονάω · αυτός πονάει"
+  },
+  "continuous": {
+   "en": "he is hurting",
+   "gr": "αυτός τώρα πονάει"
+  },
+  "past": {
+   "en": "he hurt",
+   "gr": "αυτός πόνεσε"
+  },
+  "perfect": {
+   "en": "he has hurt",
+   "gr": "αυτός έχει πονέσει"
+  },
+  "future": {
+   "en": "he will hurt",
+   "gr": "αυτός θα πονέσει"
+  },
+  "participle": {
+   "en": "hurt",
+   "gr": "πονεμένος"
+  }
+ },
+ {
+  "id": "a2:221",
+  "infinitive": {
+   "en": "keep",
+   "gr": "κρατώ • φυλάω"
+  },
+  "present": {
+   "en": "I keep · he keeps",
+   "gr": "εγώ κρατώ · αυτός κρατά"
+  },
+  "continuous": {
+   "en": "he is keeping",
+   "gr": "αυτός τώρα κρατά"
+  },
+  "past": {
+   "en": "he kept",
+   "gr": "αυτός κράτησε"
+  },
+  "perfect": {
+   "en": "he has kept",
+   "gr": "αυτός έχει κρατήσει"
+  },
+  "future": {
+   "en": "he will keep",
+   "gr": "αυτός θα κρατήσει"
+  },
+  "participle": {
+   "en": "kept",
+   "gr": "κρατημένος"
+  }
+ },
+ {
+  "id": "a2:822",
+  "infinitive": {
+   "en": "kneel",
+   "gr": "γονατίζω • είμαι γονατιστός"
+  },
+  "present": {
+   "en": "I kneel · he kneels",
+   "gr": "εγώ γονατίζω · αυτός γονατίζει"
+  },
+  "continuous": {
+   "en": "he is kneeling",
+   "gr": "αυτός τώρα γονατίζει"
+  },
+  "past": {
+   "en": "he knelt",
+   "gr": "αυτός γονάτισε"
+  },
+  "perfect": {
+   "en": "he has knelt",
+   "gr": "αυτός έχει γονατίσει"
+  },
+  "future": {
+   "en": "he will kneel",
+   "gr": "αυτός θα γονατίσει"
+  },
+  "participle": {
+   "en": "knelt",
+   "gr": "γονατισμένος"
+  }
+ },
+ {
+  "id": "a1:311",
+  "infinitive": {
+   "en": "know",
+   "gr": "ξέρω • γνωρίζω"
+  },
+  "present": {
+   "en": "I know · he knows",
+   "gr": "εγώ ξέρω · αυτός ξέρει"
+  },
+  "continuous": {
+   "en": "",
+   "gr": ""
+  },
+  "past": {
+   "en": "he knew",
+   "gr": "αυτός ήξερε"
+  },
+  "perfect": {
+   "en": "he has known",
+   "gr": "αυτός ήξερε"
+  },
+  "future": {
+   "en": "he will know",
+   "gr": "αυτός θα ξέρει"
+  },
+  "participle": {
+   "en": "known",
+   "gr": "ξέροντας"
+  }
+ },
+ {
+  "id": "a2:889",
+  "infinitive": {
+   "en": "lay",
+   "gr": "τοποθετώ • ξαπλώνω"
+  },
+  "present": {
+   "en": "I lay · he lays",
+   "gr": "εγώ τοποθετώ · αυτός τοποθετεί"
+  },
+  "continuous": {
+   "en": "he is laying",
+   "gr": "αυτός τώρα τοποθετεί"
+  },
+  "past": {
+   "en": "he laid",
+   "gr": "αυτός τοποθέτησε"
+  },
+  "perfect": {
+   "en": "he has laid",
+   "gr": "αυτός έχει τοποθετήσει"
+  },
+  "future": {
+   "en": "he will lay",
+   "gr": "αυτός θα τοποθετήσει"
+  },
+  "participle": {
+   "en": "laid",
+   "gr": "τοποθετημένος"
+  }
+ },
+ {
+  "id": "a2:539",
+  "infinitive": {
+   "en": "lead",
+   "gr": "οδηγώ • διευθύνω"
+  },
+  "present": {
+   "en": "I lead · he leads",
+   "gr": "εγώ οδηγώ · αυτός οδηγεί"
+  },
+  "continuous": {
+   "en": "he is leading",
+   "gr": "αυτός τώρα οδηγεί"
+  },
+  "past": {
+   "en": "he led",
+   "gr": "αυτός οδήγησε"
+  },
+  "perfect": {
+   "en": "he has led",
+   "gr": "αυτός έχει οδηγήσει"
+  },
+  "future": {
+   "en": "he will lead",
+   "gr": "αυτός θα οδηγήσει"
+  },
+  "participle": {
+   "en": "led",
+   "gr": "έχει οδηγήσει"
+  }
+ },
+ {
+  "id": "b1:120",
+  "infinitive": {
+   "en": "lean",
+   "gr": "ακουμπώ • στηρίζομαι"
+  },
+  "present": {
+   "en": "I lean · he leans",
+   "gr": "εγώ ακουμπώ · αυτός ακουμπά"
+  },
+  "continuous": {
+   "en": "he is leaning",
+   "gr": "αυτός τώρα ακουμπά"
+  },
+  "past": {
+   "en": "he leaned / leant",
+   "gr": "αυτός ακούμπησε"
+  },
+  "perfect": {
+   "en": "he has leaned / leant",
+   "gr": "αυτός έχει ακουμπήσει"
+  },
+  "future": {
+   "en": "he will lean",
+   "gr": "αυτός θα ακουμπήσει"
+  },
+  "participle": {
+   "en": "leaned / leant",
+   "gr": "ακουμπισμένος"
+  }
+ },
+ {
+  "id": "a1:4",
+  "infinitive": {
+   "en": "learn",
+   "gr": "μαθαίνω"
+  },
+  "present": {
+   "en": "I learn · he learns",
+   "gr": "εγώ μαθαίνω · αυτός μαθαίνει"
+  },
+  "continuous": {
+   "en": "he is learning",
+   "gr": "αυτός τώρα μαθαίνει"
+  },
+  "past": {
+   "en": "he learnt / learned",
+   "gr": "αυτός έμαθε"
+  },
+  "perfect": {
+   "en": "he has learnt / learned",
+   "gr": "αυτός έχει μάθει"
+  },
+  "future": {
+   "en": "he will learn",
+   "gr": "αυτός θα μάθει"
+  },
+  "participle": {
+   "en": "learnt / learned",
+   "gr": "έχει μάθει"
+  }
+ },
+ {
+  "id": "a2:2",
+  "infinitive": {
+   "en": "leave",
+   "gr": "φεύγω • αφήνω"
+  },
+  "present": {
+   "en": "I leave · he leaves",
+   "gr": "εγώ φεύγω · αυτός φεύγει"
+  },
+  "continuous": {
+   "en": "he is leaving",
+   "gr": "αυτός τώρα φεύγει"
+  },
+  "past": {
+   "en": "he left",
+   "gr": "αυτός έφυγε"
+  },
+  "perfect": {
+   "en": "he has left",
+   "gr": "αυτός έχει φύγει"
+  },
+  "future": {
+   "en": "he will leave",
+   "gr": "αυτός θα φύγει"
+  },
+  "participle": {
+   "en": "left",
+   "gr": "έχει φύγει"
+  }
+ },
+ {
+  "id": "a2:877",
+  "infinitive": {
+   "en": "lend",
+   "gr": "δανείζω"
+  },
+  "present": {
+   "en": "I lend · he lends",
+   "gr": "εγώ δανείζω · αυτός δανείζει"
+  },
+  "continuous": {
+   "en": "he is lending",
+   "gr": "αυτός τώρα δανείζει"
+  },
+  "past": {
+   "en": "he lent",
+   "gr": "αυτός δάνεισε"
+  },
+  "perfect": {
+   "en": "he has lent",
+   "gr": "αυτός έχει δανείσει"
+  },
+  "future": {
+   "en": "he will lend",
+   "gr": "αυτός θα δανείσει"
+  },
+  "participle": {
+   "en": "lent",
+   "gr": "δανεισμένος"
+  }
+ },
+ {
+  "id": "a1:356",
+  "infinitive": {
+   "en": "let",
+   "gr": "αφήνω • επιτρέπω"
+  },
+  "present": {
+   "en": "I let · he lets",
+   "gr": "εγώ αφήνω · αυτός αφήνει"
+  },
+  "continuous": {
+   "en": "he is letting",
+   "gr": "αυτός τώρα αφήνει"
+  },
+  "past": {
+   "en": "he let",
+   "gr": "αυτός άφησε"
+  },
+  "perfect": {
+   "en": "he has let",
+   "gr": "αυτός έχει αφήσει"
+  },
+  "future": {
+   "en": "he will let",
+   "gr": "αυτός θα αφήσει"
+  },
+  "participle": {
+   "en": "let",
+   "gr": "έχει αφήσει"
+  }
+ },
+ {
+  "id": "a1:377",
+  "infinitive": {
+   "en": "lie",
+   "gr": "ξαπλώνω • βρίσκομαι"
+  },
+  "present": {
+   "en": "I lie · he lies",
+   "gr": "εγώ ξαπλώνω · αυτός ξαπλώνει"
+  },
+  "continuous": {
+   "en": "he is lying",
+   "gr": "αυτός τώρα ξαπλώνει"
+  },
+  "past": {
+   "en": "he lay",
+   "gr": "αυτός ξάπλωσε"
+  },
+  "perfect": {
+   "en": "he has lain",
+   "gr": "αυτός έχει ξαπλώσει"
+  },
+  "future": {
+   "en": "he will lie",
+   "gr": "αυτός θα ξαπλώσει"
+  },
+  "participle": {
+   "en": "lain",
+   "gr": "ξαπλωμένος"
+  }
+ },
+ {
+  "id": "a2:75",
+  "infinitive": {
+   "en": "light",
+   "gr": "ανάβω"
+  },
+  "present": {
+   "en": "I light · he lights",
+   "gr": "εγώ ανάβω · αυτός ανάβει"
+  },
+  "continuous": {
+   "en": "he is lighting",
+   "gr": "αυτός τώρα ανάβει"
+  },
+  "past": {
+   "en": "he lit",
+   "gr": "αυτός άναψε"
+  },
+  "perfect": {
+   "en": "he has lit",
+   "gr": "αυτός έχει ανάψει"
+  },
+  "future": {
+   "en": "he will light",
+   "gr": "αυτός θα ανάψει"
+  },
+  "participle": {
+   "en": "lit",
+   "gr": "αναμμένος"
+  }
+ },
+ {
+  "id": "a1:620",
+  "infinitive": {
+   "en": "lose",
+   "gr": "χάνω"
+  },
+  "present": {
+   "en": "I lose · he loses",
+   "gr": "εγώ χάνω · αυτός χάνει"
+  },
+  "continuous": {
+   "en": "he is losing",
+   "gr": "αυτός τώρα χάνει"
+  },
+  "past": {
+   "en": "he lost",
+   "gr": "αυτός έχασε"
+  },
+  "perfect": {
+   "en": "he has lost",
+   "gr": "αυτός έχει χάσει"
+  },
+  "future": {
+   "en": "he will lose",
+   "gr": "αυτός θα χάσει"
+  },
+  "participle": {
+   "en": "lost",
+   "gr": "χαμένος"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "make",
+   "gr": "φτιάχνω • κάνω"
+  },
+  "present": {
+   "en": "I make · he makes",
+   "gr": "εγώ φτιάχνω · αυτός φτιάχνει"
+  },
+  "continuous": {
+   "en": "he is making",
+   "gr": "αυτός τώρα φτιάχνει"
+  },
+  "past": {
+   "en": "he made",
+   "gr": "αυτός έφτιαξε"
+  },
+  "perfect": {
+   "en": "he has made",
+   "gr": "αυτός έχει φτιάξει"
+  },
+  "future": {
+   "en": "he will make",
+   "gr": "αυτός θα φτιάξει"
+  },
+  "participle": {
+   "en": "made",
+   "gr": "φτιαγμένος"
+  }
+ },
+ {
+  "id": "a1:75",
+  "infinitive": {
+   "en": "mean",
+   "gr": "εννοώ • σημαίνω"
+  },
+  "present": {
+   "en": "I mean · he means",
+   "gr": "εγώ εννοώ · αυτός εννοεί"
+  },
+  "continuous": {
+   "en": "",
+   "gr": ""
+  },
+  "past": {
+   "en": "he meant",
+   "gr": "αυτός εννοούσε"
+  },
+  "perfect": {
+   "en": "he has meant",
+   "gr": "αυτός έχει εννοήσει"
+  },
+  "future": {
+   "en": "he will mean",
+   "gr": "αυτός θα εννοήσει"
+  },
+  "participle": {
+   "en": "meant",
+   "gr": "έχει εννοήσει"
+  }
+ },
+ {
+  "id": "a2:1300",
+  "infinitive": {
+   "en": "meet",
+   "gr": "συναντώ • συναντιέμαι"
+  },
+  "present": {
+   "en": "I meet · he meets",
+   "gr": "εγώ συναντώ · αυτός συναντά"
+  },
+  "continuous": {
+   "en": "he is meeting",
+   "gr": "αυτός τώρα συναντά"
+  },
+  "past": {
+   "en": "he met",
+   "gr": "αυτός συνάντησε"
+  },
+  "perfect": {
+   "en": "he has met",
+   "gr": "αυτός έχει συναντήσει"
+  },
+  "future": {
+   "en": "he will meet",
+   "gr": "αυτός θα συναντήσει"
+  },
+  "participle": {
+   "en": "met",
+   "gr": "έχει συναντήσει"
+  }
+ },
+ {
+  "id": "b1:1396",
+  "infinitive": {
+   "en": "mislead",
+   "gr": "παραπλανώ"
+  },
+  "present": {
+   "en": "I mislead · he misleads",
+   "gr": "εγώ παραπλανώ · αυτός παραπλανά"
+  },
+  "continuous": {
+   "en": "he is misleading",
+   "gr": "αυτός τώρα παραπλανά"
+  },
+  "past": {
+   "en": "he misled",
+   "gr": "αυτός παραπλάνησε"
+  },
+  "perfect": {
+   "en": "he has misled",
+   "gr": "αυτός έχει παραπλανήσει"
+  },
+  "future": {
+   "en": "he will mislead",
+   "gr": "αυτός θα παραπλανήσει"
+  },
+  "participle": {
+   "en": "misled",
+   "gr": "παραπλανημένος"
+  }
+ },
+ {
+  "id": "b1:1816",
+  "infinitive": {
+   "en": "mow",
+   "gr": "θερίζω • κουρεύω (το γρασίδι)"
+  },
+  "present": {
+   "en": "I mow · he mows",
+   "gr": "εγώ θερίζω · αυτός θερίζει"
+  },
+  "continuous": {
+   "en": "he is mowing",
+   "gr": "αυτός τώρα θερίζει"
+  },
+  "past": {
+   "en": "he mowed",
+   "gr": "αυτός θέρισε"
+  },
+  "perfect": {
+   "en": "he has mown / mowed",
+   "gr": "αυτός έχει θερίσει"
+  },
+  "future": {
+   "en": "he will mow",
+   "gr": "αυτός θα θερίσει"
+  },
+  "participle": {
+   "en": "mown / mowed",
+   "gr": "θερισμένος"
+  }
+ },
+ {
+  "id": "b1:2958",
+  "infinitive": {
+   "en": "overcome",
+   "gr": "ξεπερνώ • υπερνικώ"
+  },
+  "present": {
+   "en": "I overcome · he overcomes",
+   "gr": "εγώ ξεπερνώ · αυτός ξεπερνά"
+  },
+  "continuous": {
+   "en": "he is overcoming",
+   "gr": "αυτός τώρα ξεπερνά"
+  },
+  "past": {
+   "en": "he overcame",
+   "gr": "αυτός ξεπέρασε"
+  },
+  "perfect": {
+   "en": "he has overcome",
+   "gr": "αυτός έχει ξεπεράσει"
+  },
+  "future": {
+   "en": "he will overcome",
+   "gr": "αυτός θα ξεπεράσει"
+  },
+  "participle": {
+   "en": "overcome",
+   "gr": "ξεπερασμένος"
+  }
+ },
+ {
+  "id": "b1:3101",
+  "infinitive": {
+   "en": "oversleep",
+   "gr": "παρακοιμάμαι"
+  },
+  "present": {
+   "en": "I oversleep · he oversleeps",
+   "gr": "εγώ παρακοιμάμαι · αυτός παρακοιμάται"
+  },
+  "continuous": {
+   "en": "he is oversleeping",
+   "gr": "αυτός τώρα παρακοιμάται"
+  },
+  "past": {
+   "en": "he overslept",
+   "gr": "αυτός παρακοιμήθηκε"
+  },
+  "perfect": {
+   "en": "he has overslept",
+   "gr": "αυτός έχει παρακοιμηθεί"
+  },
+  "future": {
+   "en": "he will oversleep",
+   "gr": "αυτός θα παρακοιμηθεί"
+  },
+  "participle": {
+   "en": "overslept",
+   "gr": "έχει παρακοιμηθεί"
+  }
+ },
+ {
+  "id": "b1:2948",
+  "infinitive": {
+   "en": "overtake",
+   "gr": "προσπερνώ"
+  },
+  "present": {
+   "en": "I overtake · he overtakes",
+   "gr": "εγώ προσπερνώ · αυτός προσπερνά"
+  },
+  "continuous": {
+   "en": "he is overtaking",
+   "gr": "αυτός τώρα προσπερνά"
+  },
+  "past": {
+   "en": "he overtook",
+   "gr": "αυτός προσπέρασε"
+  },
+  "perfect": {
+   "en": "he has overtaken",
+   "gr": "αυτός έχει προσπεράσει"
+  },
+  "future": {
+   "en": "he will overtake",
+   "gr": "αυτός θα προσπεράσει"
+  },
+  "participle": {
+   "en": "overtaken",
+   "gr": "έχει προσπεράσει"
+  }
+ },
+ {
+  "id": "a1:778",
+  "infinitive": {
+   "en": "pay",
+   "gr": "πληρώνω"
+  },
+  "present": {
+   "en": "I pay · he pays",
+   "gr": "εγώ πληρώνω · αυτός πληρώνει"
+  },
+  "continuous": {
+   "en": "he is paying",
+   "gr": "αυτός τώρα πληρώνει"
+  },
+  "past": {
+   "en": "he paid",
+   "gr": "αυτός πλήρωσε"
+  },
+  "perfect": {
+   "en": "he has paid",
+   "gr": "αυτός έχει πληρώσει"
+  },
+  "future": {
+   "en": "he will pay",
+   "gr": "αυτός θα πληρώσει"
+  },
+  "participle": {
+   "en": "paid",
+   "gr": "πληρωμένος"
+  }
+ },
+ {
+  "id": "b1:424",
+  "infinitive": {
+   "en": "prove",
+   "gr": "αποδεικνύω"
+  },
+  "present": {
+   "en": "I prove · he proves",
+   "gr": "εγώ αποδεικνύω · αυτός αποδεικνύει"
+  },
+  "continuous": {
+   "en": "he is proving",
+   "gr": "αυτός τώρα αποδεικνύει"
+  },
+  "past": {
+   "en": "he proved",
+   "gr": "αυτός απέδειξε"
+  },
+  "perfect": {
+   "en": "he has proved / proven",
+   "gr": "αυτός έχει αποδείξει"
+  },
+  "future": {
+   "en": "he will prove",
+   "gr": "αυτός θα αποδείξει"
+  },
+  "participle": {
+   "en": "proved / proven",
+   "gr": "αποδεδειγμένος"
+  }
+ },
+ {
+  "id": "a1:363",
+  "infinitive": {
+   "en": "put",
+   "gr": "βάζω • ακουμπώ"
+  },
+  "present": {
+   "en": "I put · he puts",
+   "gr": "εγώ βάζω · αυτός βάζει"
+  },
+  "continuous": {
+   "en": "he is putting",
+   "gr": "αυτός τώρα βάζει"
+  },
+  "past": {
+   "en": "he put",
+   "gr": "αυτός έβαλε"
+  },
+  "perfect": {
+   "en": "he has put",
+   "gr": "αυτός έχει βάλει"
+  },
+  "future": {
+   "en": "he will put",
+   "gr": "αυτός θα βάλει"
+  },
+  "participle": {
+   "en": "put",
+   "gr": "βαλμένος"
+  }
+ },
+ {
+  "id": "a1:369",
+  "infinitive": {
+   "en": "read",
+   "gr": "διαβάζω"
+  },
+  "present": {
+   "en": "I read · he reads",
+   "gr": "εγώ διαβάζω · αυτός διαβάζει"
+  },
+  "continuous": {
+   "en": "he is reading",
+   "gr": "αυτός τώρα διαβάζει"
+  },
+  "past": {
+   "en": "he read",
+   "gr": "αυτός διάβασε"
+  },
+  "perfect": {
+   "en": "he has read",
+   "gr": "αυτός έχει διαβάσει"
+  },
+  "future": {
+   "en": "he will read",
+   "gr": "αυτός θα διαβάσει"
+  },
+  "participle": {
+   "en": "read",
+   "gr": "έχει διαβάσει"
+  }
+ },
+ {
+  "id": "a2:1150",
+  "infinitive": {
+   "en": "ride",
+   "gr": "ιππεύω • κάνω ιππασία"
+  },
+  "present": {
+   "en": "I ride · he rides",
+   "gr": "εγώ ιππεύω · αυτός ιππεύει"
+  },
+  "continuous": {
+   "en": "he is riding",
+   "gr": "αυτός τώρα ιππεύει"
+  },
+  "past": {
+   "en": "he rode",
+   "gr": "αυτός ίππευσε"
+  },
+  "perfect": {
+   "en": "he has ridden",
+   "gr": "αυτός έχει ιππεύσει"
+  },
+  "future": {
+   "en": "he will ride",
+   "gr": "αυτός θα ιππεύσει"
+  },
+  "participle": {
+   "en": "ridden",
+   "gr": "έχει ιππεύσει"
+  }
+ },
+ {
+  "id": "a2:817",
+  "infinitive": {
+   "en": "ring",
+   "gr": "χτυπώ (το κουδούνι) • κουδουνίζω"
+  },
+  "present": {
+   "en": "I ring · he rings",
+   "gr": "εγώ χτυπώ · αυτός χτυπά"
+  },
+  "continuous": {
+   "en": "he is ringing",
+   "gr": "αυτός τώρα χτυπά"
+  },
+  "past": {
+   "en": "he rang",
+   "gr": "αυτός χτύπησε"
+  },
+  "perfect": {
+   "en": "he has rung",
+   "gr": "αυτός έχει χτυπήσει"
+  },
+  "future": {
+   "en": "he will ring",
+   "gr": "αυτός θα χτυπήσει"
+  },
+  "participle": {
+   "en": "rung",
+   "gr": "έχει χτυπήσει"
+  }
+ },
+ {
+  "id": "a2:116",
+  "infinitive": {
+   "en": "rise",
+   "gr": "ανεβαίνω • ανατέλλω"
+  },
+  "present": {
+   "en": "I rise · he rises",
+   "gr": "εγώ ανεβαίνω · αυτός ανεβαίνει"
+  },
+  "continuous": {
+   "en": "he is rising",
+   "gr": "αυτός τώρα ανεβαίνει"
+  },
+  "past": {
+   "en": "he rose",
+   "gr": "αυτός ανέβηκε"
+  },
+  "perfect": {
+   "en": "he has risen",
+   "gr": "αυτός έχει ανέβει"
+  },
+  "future": {
+   "en": "he will rise",
+   "gr": "αυτός θα ανέβει"
+  },
+  "participle": {
+   "en": "risen",
+   "gr": "ανεβασμένος"
+  }
+ },
+ {
+  "id": "a1:357",
+  "infinitive": {
+   "en": "run",
+   "gr": "τρέχω • λειτουργώ"
+  },
+  "present": {
+   "en": "I run · he runs",
+   "gr": "εγώ τρέχω · αυτός τρέχει"
+  },
+  "continuous": {
+   "en": "he is running",
+   "gr": "αυτός τώρα τρέχει"
+  },
+  "past": {
+   "en": "he ran",
+   "gr": "αυτός έτρεξε"
+  },
+  "perfect": {
+   "en": "he has run",
+   "gr": "αυτός έχει τρέξει"
+  },
+  "future": {
+   "en": "he will run",
+   "gr": "αυτός θα τρέξει"
+  },
+  "participle": {
+   "en": "run",
+   "gr": "έχει τρέξει"
+  }
+ },
+ {
+  "id": "a1:505",
+  "infinitive": {
+   "en": "say",
+   "gr": "λέω"
+  },
+  "present": {
+   "en": "I say · he says",
+   "gr": "εγώ λέω · αυτός λέει"
+  },
+  "continuous": {
+   "en": "he is saying",
+   "gr": "αυτός τώρα λέει"
+  },
+  "past": {
+   "en": "he said",
+   "gr": "αυτός είπε"
+  },
+  "perfect": {
+   "en": "he has said",
+   "gr": "αυτός έχει πει"
+  },
+  "future": {
+   "en": "he will say",
+   "gr": "αυτός θα πει"
+  },
+  "participle": {
+   "en": "said",
+   "gr": "ειπωμένος"
+  }
+ },
+ {
+  "id": "a1:539",
+  "infinitive": {
+   "en": "see",
+   "gr": "βλέπω"
+  },
+  "present": {
+   "en": "I see · he sees",
+   "gr": "εγώ βλέπω · αυτός βλέπει"
+  },
+  "continuous": {
+   "en": "",
+   "gr": ""
+  },
+  "past": {
+   "en": "he saw",
+   "gr": "αυτός είδε"
+  },
+  "perfect": {
+   "en": "he has seen",
+   "gr": "αυτός έχει δει"
+  },
+  "future": {
+   "en": "he will see",
+   "gr": "αυτός θα δει"
+  },
+  "participle": {
+   "en": "seen",
+   "gr": "ιδωμένος"
+  }
+ },
+ {
+  "id": "a1:619",
+  "infinitive": {
+   "en": "sell",
+   "gr": "πουλάω"
+  },
+  "present": {
+   "en": "I sell · he sells",
+   "gr": "εγώ πουλάω · αυτός πουλάει"
+  },
+  "continuous": {
+   "en": "he is selling",
+   "gr": "αυτός τώρα πουλάει"
+  },
+  "past": {
+   "en": "he sold",
+   "gr": "αυτός πούλησε"
+  },
+  "perfect": {
+   "en": "he has sold",
+   "gr": "αυτός έχει πουλήσει"
+  },
+  "future": {
+   "en": "he will sell",
+   "gr": "αυτός θα πουλήσει"
+  },
+  "participle": {
+   "en": "sold",
+   "gr": "πουλημένος"
+  }
+ },
+ {
+  "id": "a1:511",
+  "infinitive": {
+   "en": "send",
+   "gr": "στέλνω"
+  },
+  "present": {
+   "en": "I send · he sends",
+   "gr": "εγώ στέλνω · αυτός στέλνει"
+  },
+  "continuous": {
+   "en": "he is sending",
+   "gr": "αυτός τώρα στέλνει"
+  },
+  "past": {
+   "en": "he sent",
+   "gr": "αυτός έστειλε"
+  },
+  "perfect": {
+   "en": "he has sent",
+   "gr": "αυτός έχει στείλει"
+  },
+  "future": {
+   "en": "he will send",
+   "gr": "αυτός θα στείλει"
+  },
+  "participle": {
+   "en": "sent",
+   "gr": "σταλμένος"
+  }
+ },
+ {
+  "id": "b1:892",
+  "infinitive": {
+   "en": "set",
+   "gr": "καθορίζω • ρυθμίζω"
+  },
+  "present": {
+   "en": "I set · he sets",
+   "gr": "εγώ καθορίζω · αυτός καθορίζει"
+  },
+  "continuous": {
+   "en": "he is setting",
+   "gr": "αυτός τώρα καθορίζει"
+  },
+  "past": {
+   "en": "he set",
+   "gr": "αυτός καθόρισε"
+  },
+  "perfect": {
+   "en": "he has set",
+   "gr": "αυτός έχει καθορίσει"
+  },
+  "future": {
+   "en": "he will set",
+   "gr": "αυτός θα καθορίσει"
+  },
+  "participle": {
+   "en": "set",
+   "gr": "καθορισμένος"
+  }
+ },
+ {
+  "id": "a2:991",
+  "infinitive": {
+   "en": "sew",
+   "gr": "ράβω"
+  },
+  "present": {
+   "en": "I sew · he sews",
+   "gr": "εγώ ράβω · αυτός ράβει"
+  },
+  "continuous": {
+   "en": "he is sewing",
+   "gr": "αυτός τώρα ράβει"
+  },
+  "past": {
+   "en": "he sewed",
+   "gr": "αυτός έραψε"
+  },
+  "perfect": {
+   "en": "he has sewn / sewed",
+   "gr": "αυτός έχει ράψει"
+  },
+  "future": {
+   "en": "he will sew",
+   "gr": "αυτός θα ράψει"
+  },
+  "participle": {
+   "en": "sewn / sewed",
+   "gr": "ραμμένος"
+  }
+ },
+ {
+  "id": "b1:2530",
+  "infinitive": {
+   "en": "shake",
+   "gr": "κουνώ • τινάζω"
+  },
+  "present": {
+   "en": "I shake · he shakes",
+   "gr": "εγώ κουνώ · αυτός κουνά"
+  },
+  "continuous": {
+   "en": "he is shaking",
+   "gr": "αυτός τώρα κουνά"
+  },
+  "past": {
+   "en": "he shook",
+   "gr": "αυτός κούνησε"
+  },
+  "perfect": {
+   "en": "he has shaken",
+   "gr": "αυτός έχει κουνήσει"
+  },
+  "future": {
+   "en": "he will shake",
+   "gr": "αυτός θα κουνήσει"
+  },
+  "participle": {
+   "en": "shaken",
+   "gr": "κουνημένος"
+  }
+ },
+ {
+  "id": "a2:1214",
+  "infinitive": {
+   "en": "shine",
+   "gr": "λάμπω"
+  },
+  "present": {
+   "en": "it shines",
+   "gr": "αυτό λάμπει"
+  },
+  "continuous": {
+   "en": "it is shining",
+   "gr": "αυτό τώρα λάμπει"
+  },
+  "past": {
+   "en": "it shone",
+   "gr": "αυτό έλαμψε"
+  },
+  "perfect": {
+   "en": "it has shone",
+   "gr": "αυτό έχει λάμψει"
+  },
+  "future": {
+   "en": "it will shine",
+   "gr": "αυτό θα λάμψει"
+  },
+  "participle": {
+   "en": "shone",
+   "gr": "έχει λάμψει"
+  }
+ },
+ {
+  "id": "a2:1219",
+  "infinitive": {
+   "en": "shoot",
+   "gr": "πυροβολώ"
+  },
+  "present": {
+   "en": "I shoot · he shoots",
+   "gr": "εγώ πυροβολώ · αυτός πυροβολεί"
+  },
+  "continuous": {
+   "en": "he is shooting",
+   "gr": "αυτός τώρα πυροβολεί"
+  },
+  "past": {
+   "en": "he shot",
+   "gr": "αυτός πυροβόλησε"
+  },
+  "perfect": {
+   "en": "he has shot",
+   "gr": "αυτός έχει πυροβολήσει"
+  },
+  "future": {
+   "en": "he will shoot",
+   "gr": "αυτός θα πυροβολήσει"
+  },
+  "participle": {
+   "en": "shot",
+   "gr": "πυροβολημένος"
+  }
+ },
+ {
+  "id": "a2:1755",
+  "infinitive": {
+   "en": "show",
+   "gr": "δείχνω"
+  },
+  "present": {
+   "en": "I show · he shows",
+   "gr": "εγώ δείχνω · αυτός δείχνει"
+  },
+  "continuous": {
+   "en": "he is showing",
+   "gr": "αυτός τώρα δείχνει"
+  },
+  "past": {
+   "en": "he showed",
+   "gr": "αυτός έδειξε"
+  },
+  "perfect": {
+   "en": "he has shown / showed",
+   "gr": "αυτός έχει δείξει"
+  },
+  "future": {
+   "en": "he will show",
+   "gr": "αυτός θα δείξει"
+  },
+  "participle": {
+   "en": "shown / showed",
+   "gr": "έχει δείξει"
+  }
+ },
+ {
+  "id": "b2:549",
+  "infinitive": {
+   "en": "shrink",
+   "gr": "μαζεύω (για ρούχα) • συρρικνώνομαι"
+  },
+  "present": {
+   "en": "it shrinks",
+   "gr": "αυτό μαζεύει"
+  },
+  "continuous": {
+   "en": "it is shrinking",
+   "gr": "αυτό τώρα μαζεύει"
+  },
+  "past": {
+   "en": "it shrank",
+   "gr": "αυτό μάζεψε"
+  },
+  "perfect": {
+   "en": "it has shrunk",
+   "gr": "αυτό έχει μαζέψει"
+  },
+  "future": {
+   "en": "it will shrink",
+   "gr": "αυτό θα μαζέψει"
+  },
+  "participle": {
+   "en": "shrunk",
+   "gr": "μαζεμένο"
+  }
+ },
+ {
+  "id": "a1:673",
+  "infinitive": {
+   "en": "shut",
+   "gr": "κλείνω"
+  },
+  "present": {
+   "en": "I shut · he shuts",
+   "gr": "εγώ κλείνω · αυτός κλείνει"
+  },
+  "continuous": {
+   "en": "he is shutting",
+   "gr": "αυτός τώρα κλείνει"
+  },
+  "past": {
+   "en": "he shut",
+   "gr": "αυτός έκλεισε"
+  },
+  "perfect": {
+   "en": "he has shut",
+   "gr": "αυτός έχει κλείσει"
+  },
+  "future": {
+   "en": "he will shut",
+   "gr": "αυτός θα κλείσει"
+  },
+  "participle": {
+   "en": "shut",
+   "gr": "κλεισμένος"
+  }
+ },
+ {
+  "id": "a1:557",
+  "infinitive": {
+   "en": "sing",
+   "gr": "τραγουδώ"
+  },
+  "present": {
+   "en": "I sing · he sings",
+   "gr": "εγώ τραγουδώ · αυτός τραγουδά"
+  },
+  "continuous": {
+   "en": "he is singing",
+   "gr": "αυτός τώρα τραγουδά"
+  },
+  "past": {
+   "en": "he sang",
+   "gr": "αυτός τραγούδησε"
+  },
+  "perfect": {
+   "en": "he has sung",
+   "gr": "αυτός έχει τραγουδήσει"
+  },
+  "future": {
+   "en": "he will sing",
+   "gr": "αυτός θα τραγουδήσει"
+  },
+  "participle": {
+   "en": "sung",
+   "gr": "τραγουδισμένος"
+  }
+ },
+ {
+  "id": "b1:2626",
+  "infinitive": {
+   "en": "sink",
+   "gr": "βουλιάζω • βυθίζομαι"
+  },
+  "present": {
+   "en": "I sink · he sinks",
+   "gr": "εγώ βουλιάζω · αυτός βουλιάζει"
+  },
+  "continuous": {
+   "en": "he is sinking",
+   "gr": "αυτός τώρα βουλιάζει"
+  },
+  "past": {
+   "en": "he sank",
+   "gr": "αυτός βούλιαξε"
+  },
+  "perfect": {
+   "en": "he has sunk",
+   "gr": "αυτός έχει βουλιάξει"
+  },
+  "future": {
+   "en": "he will sink",
+   "gr": "αυτός θα βουλιάξει"
+  },
+  "participle": {
+   "en": "sunk",
+   "gr": "βουλιαγμένος"
+  }
+ },
+ {
+  "id": "a1:558",
+  "infinitive": {
+   "en": "sit",
+   "gr": "κάθομαι"
+  },
+  "present": {
+   "en": "I sit · he sits",
+   "gr": "εγώ κάθομαι · αυτός κάθεται"
+  },
+  "continuous": {
+   "en": "he is sitting",
+   "gr": "αυτός τώρα κάθεται"
+  },
+  "past": {
+   "en": "he sat",
+   "gr": "αυτός κάθισε"
+  },
+  "perfect": {
+   "en": "he has sat",
+   "gr": "αυτός έχει καθίσει"
+  },
+  "future": {
+   "en": "he will sit",
+   "gr": "αυτός θα καθίσει"
+  },
+  "participle": {
+   "en": "sat",
+   "gr": "καθισμένος"
+  }
+ },
+ {
+  "id": "a1:512",
+  "infinitive": {
+   "en": "sleep",
+   "gr": "κοιμάμαι"
+  },
+  "present": {
+   "en": "I sleep · he sleeps",
+   "gr": "εγώ κοιμάμαι · αυτός κοιμάται"
+  },
+  "continuous": {
+   "en": "he is sleeping",
+   "gr": "αυτός τώρα κοιμάται"
+  },
+  "past": {
+   "en": "he slept",
+   "gr": "αυτός κοιμήθηκε"
+  },
+  "perfect": {
+   "en": "he has slept",
+   "gr": "αυτός έχει κοιμηθεί"
+  },
+  "future": {
+   "en": "he will sleep",
+   "gr": "αυτός θα κοιμηθεί"
+  },
+  "participle": {
+   "en": "slept",
+   "gr": "κοιμισμένος"
+  }
+ },
+ {
+  "id": "a2:1181",
+  "infinitive": {
+   "en": "slide",
+   "gr": "γλιστρώ"
+  },
+  "present": {
+   "en": "I slide · he slides",
+   "gr": "εγώ γλιστρώ · αυτός γλιστρά"
+  },
+  "continuous": {
+   "en": "he is sliding",
+   "gr": "αυτός τώρα γλιστρά"
+  },
+  "past": {
+   "en": "he slid",
+   "gr": "αυτός γλίστρησε"
+  },
+  "perfect": {
+   "en": "he has slid",
+   "gr": "αυτός έχει γλιστρήσει"
+  },
+  "future": {
+   "en": "he will slide",
+   "gr": "αυτός θα γλιστρήσει"
+  },
+  "participle": {
+   "en": "slid",
+   "gr": "έχει γλιστρήσει"
+  }
+ },
+ {
+  "id": "a2:1163",
+  "infinitive": {
+   "en": "smell",
+   "gr": "μυρίζω"
+  },
+  "present": {
+   "en": "I smell · he smells",
+   "gr": "εγώ μυρίζω · αυτός μυρίζει"
+  },
+  "continuous": {
+   "en": "he is smelling",
+   "gr": "αυτός τώρα μυρίζει"
+  },
+  "past": {
+   "en": "he smelt / smelled",
+   "gr": "αυτός μύρισε"
+  },
+  "perfect": {
+   "en": "he has smelt / smelled",
+   "gr": "αυτός έχει μυρίσει"
+  },
+  "future": {
+   "en": "he will smell",
+   "gr": "αυτός θα μυρίσει"
+  },
+  "participle": {
+   "en": "smelt / smelled",
+   "gr": "έχει μυρίσει"
+  }
+ },
+ {
+  "id": "b1:2454",
+  "infinitive": {
+   "en": "sneak",
+   "gr": "γλιστρώ (κρυφά) • κινούμαι κρυφά"
+  },
+  "present": {
+   "en": "I sneak · he sneaks",
+   "gr": "εγώ γλιστρώ · αυτός γλιστρά"
+  },
+  "continuous": {
+   "en": "he is sneaking",
+   "gr": "αυτός τώρα γλιστρά"
+  },
+  "past": {
+   "en": "he sneaked",
+   "gr": "αυτός γλίστρησε"
+  },
+  "perfect": {
+   "en": "he has sneaked",
+   "gr": "αυτός έχει γλιστρήσει"
+  },
+  "future": {
+   "en": "he will sneak",
+   "gr": "αυτός θα γλιστρήσει"
+  },
+  "participle": {
+   "en": "sneaked",
+   "gr": "έχει γλιστρήσει"
+  }
+ },
+ {
+  "id": "b1:2372",
+  "infinitive": {
+   "en": "sow",
+   "gr": "σπέρνω"
+  },
+  "present": {
+   "en": "I sow · he sows",
+   "gr": "εγώ σπέρνω · αυτός σπέρνει"
+  },
+  "continuous": {
+   "en": "he is sowing",
+   "gr": "αυτός τώρα σπέρνει"
+  },
+  "past": {
+   "en": "he sowed",
+   "gr": "αυτός έσπειρε"
+  },
+  "perfect": {
+   "en": "he has sown / sowed",
+   "gr": "αυτός έχει σπείρει"
+  },
+  "future": {
+   "en": "he will sow",
+   "gr": "αυτός θα σπείρει"
+  },
+  "participle": {
+   "en": "sown / sowed",
+   "gr": "σπαρμένος"
+  }
+ },
+ {
+  "id": "a1:5",
+  "infinitive": {
+   "en": "speak",
+   "gr": "μιλώ"
+  },
+  "present": {
+   "en": "I speak · he speaks",
+   "gr": "εγώ μιλώ · αυτός μιλά"
+  },
+  "continuous": {
+   "en": "he is speaking",
+   "gr": "αυτός τώρα μιλά"
+  },
+  "past": {
+   "en": "he spoke",
+   "gr": "αυτός μίλησε"
+  },
+  "perfect": {
+   "en": "he has spoken",
+   "gr": "αυτός έχει μιλήσει"
+  },
+  "future": {
+   "en": "he will speak",
+   "gr": "αυτός θα μιλήσει"
+  },
+  "participle": {
+   "en": "spoken",
+   "gr": "έχει μιλήσει"
+  }
+ },
+ {
+  "id": "a1:717",
+  "infinitive": {
+   "en": "spell",
+   "gr": "λέω γράμμα γράμμα • συλλαβίζω"
+  },
+  "present": {
+   "en": "I spell · he spells",
+   "gr": "εγώ λέω γράμμα γράμμα · αυτός λέει γράμμα γράμμα"
+  },
+  "continuous": {
+   "en": "he is spelling",
+   "gr": "αυτός τώρα λέει γράμμα γράμμα"
+  },
+  "past": {
+   "en": "he spelt / spelled",
+   "gr": "αυτός είπε γράμμα γράμμα"
+  },
+  "perfect": {
+   "en": "he has spelt / spelled",
+   "gr": "αυτός έχει πει γράμμα γράμμα"
+  },
+  "future": {
+   "en": "he will spell",
+   "gr": "αυτός θα πει γράμμα γράμμα"
+  },
+  "participle": {
+   "en": "spelt / spelled",
+   "gr": "ειπωμένος γράμμα γράμμα"
+  }
+ },
+ {
+  "id": "a2:1511",
+  "infinitive": {
+   "en": "spend",
+   "gr": "περνώ (τον χρόνο) • ξοδεύω (χρήματα)"
+  },
+  "present": {
+   "en": "I spend · he spends",
+   "gr": "εγώ περνώ · αυτός περνά"
+  },
+  "continuous": {
+   "en": "he is spending",
+   "gr": "αυτός τώρα περνά"
+  },
+  "past": {
+   "en": "he spent",
+   "gr": "αυτός πέρασε"
+  },
+  "perfect": {
+   "en": "he has spent",
+   "gr": "αυτός έχει περάσει"
+  },
+  "future": {
+   "en": "he will spend",
+   "gr": "αυτός θα περάσει"
+  },
+  "participle": {
+   "en": "spent",
+   "gr": "περασμένος"
+  }
+ },
+ {
+  "id": "b1:2684",
+  "infinitive": {
+   "en": "spin",
+   "gr": "γνέθω • περιστρέφομαι"
+  },
+  "present": {
+   "en": "I spin · he spins",
+   "gr": "εγώ γνέθω · αυτός γνέθει"
+  },
+  "continuous": {
+   "en": "he is spinning",
+   "gr": "αυτός τώρα γνέθει"
+  },
+  "past": {
+   "en": "he spun",
+   "gr": "αυτός έγνεσε"
+  },
+  "perfect": {
+   "en": "he has spun",
+   "gr": "αυτός έχει γνέσει"
+  },
+  "future": {
+   "en": "he will spin",
+   "gr": "αυτός θα γνέσει"
+  },
+  "participle": {
+   "en": "spun",
+   "gr": "έχει γνέσει"
+  }
+ },
+ {
+  "id": "b1:2707",
+  "infinitive": {
+   "en": "spit",
+   "gr": "φτύνω"
+  },
+  "present": {
+   "en": "I spit · he spits",
+   "gr": "εγώ φτύνω · αυτός φτύνει"
+  },
+  "continuous": {
+   "en": "he is spitting",
+   "gr": "αυτός τώρα φτύνει"
+  },
+  "past": {
+   "en": "he spat",
+   "gr": "αυτός έφτυσε"
+  },
+  "perfect": {
+   "en": "he has spat",
+   "gr": "αυτός έχει φτύσει"
+  },
+  "future": {
+   "en": "he will spit",
+   "gr": "αυτός θα φτύσει"
+  },
+  "participle": {
+   "en": "spat",
+   "gr": "φτυσμένος"
+  }
+ },
+ {
+  "id": "b1:2662",
+  "infinitive": {
+   "en": "split",
+   "gr": "σχίζω • διασπώ"
+  },
+  "present": {
+   "en": "I split · he splits",
+   "gr": "εγώ σχίζω · αυτός σχίζει"
+  },
+  "continuous": {
+   "en": "he is splitting",
+   "gr": "αυτός τώρα σχίζει"
+  },
+  "past": {
+   "en": "he split",
+   "gr": "αυτός έσχισε"
+  },
+  "perfect": {
+   "en": "he has split",
+   "gr": "αυτός έχει σχίσει"
+  },
+  "future": {
+   "en": "he will split",
+   "gr": "αυτός θα σχίσει"
+  },
+  "participle": {
+   "en": "split",
+   "gr": "σχισμένος"
+  }
+ },
+ {
+  "id": "b1:3055",
+  "infinitive": {
+   "en": "spoil",
+   "gr": "χαλάω • καταστρέφω"
+  },
+  "present": {
+   "en": "I spoil · he spoils",
+   "gr": "εγώ χαλάω · αυτός χαλάει"
+  },
+  "continuous": {
+   "en": "he is spoiling",
+   "gr": "αυτός τώρα χαλάει"
+  },
+  "past": {
+   "en": "he spoilt / spoiled",
+   "gr": "αυτός χάλασε"
+  },
+  "perfect": {
+   "en": "he has spoilt / spoiled",
+   "gr": "αυτός έχει χαλάσει"
+  },
+  "future": {
+   "en": "he will spoil",
+   "gr": "αυτός θα χαλάσει"
+  },
+  "participle": {
+   "en": "spoilt / spoiled",
+   "gr": "χαλασμένος"
+  }
+ },
+ {
+  "id": "b1:3050",
+  "infinitive": {
+   "en": "spread",
+   "gr": "διαδίδω • εξαπλώνομαι"
+  },
+  "present": {
+   "en": "I spread · he spreads",
+   "gr": "εγώ διαδίδω · αυτός διαδίδει"
+  },
+  "continuous": {
+   "en": "he is spreading",
+   "gr": "αυτός τώρα διαδίδει"
+  },
+  "past": {
+   "en": "he spread",
+   "gr": "αυτός διέδωσε"
+  },
+  "perfect": {
+   "en": "he has spread",
+   "gr": "αυτός έχει διαδώσει"
+  },
+  "future": {
+   "en": "he will spread",
+   "gr": "αυτός θα διαδώσει"
+  },
+  "participle": {
+   "en": "spread",
+   "gr": "διαδεδομένος"
+  }
+ },
+ {
+  "id": "a1:576",
+  "infinitive": {
+   "en": "stand",
+   "gr": "στέκομαι"
+  },
+  "present": {
+   "en": "I stand · he stands",
+   "gr": "εγώ στέκομαι · αυτός στέκεται"
+  },
+  "continuous": {
+   "en": "he is standing",
+   "gr": "αυτός τώρα στέκεται"
+  },
+  "past": {
+   "en": "he stood",
+   "gr": "αυτός στάθηκε"
+  },
+  "perfect": {
+   "en": "he has stood",
+   "gr": "αυτός έχει σταθεί"
+  },
+  "future": {
+   "en": "he will stand",
+   "gr": "αυτός θα σταθεί"
+  },
+  "participle": {
+   "en": "stood",
+   "gr": "έχει σταθεί"
+  }
+ },
+ {
+  "id": "a2:1375",
+  "infinitive": {
+   "en": "steal",
+   "gr": "κλέβω"
+  },
+  "present": {
+   "en": "I steal · he steals",
+   "gr": "εγώ κλέβω · αυτός κλέβει"
+  },
+  "continuous": {
+   "en": "he is stealing",
+   "gr": "αυτός τώρα κλέβει"
+  },
+  "past": {
+   "en": "he stole",
+   "gr": "αυτός έκλεψε"
+  },
+  "perfect": {
+   "en": "he has stolen",
+   "gr": "αυτός έχει κλέψει"
+  },
+  "future": {
+   "en": "he will steal",
+   "gr": "αυτός θα κλέψει"
+  },
+  "participle": {
+   "en": "stolen",
+   "gr": "κλεμμένος"
+  }
+ },
+ {
+  "id": "b1:2731",
+  "infinitive": {
+   "en": "stick",
+   "gr": "χώνω • κολλάω"
+  },
+  "present": {
+   "en": "I stick · he sticks",
+   "gr": "εγώ χώνω · αυτός χώνει"
+  },
+  "continuous": {
+   "en": "he is sticking",
+   "gr": "αυτός τώρα χώνει"
+  },
+  "past": {
+   "en": "he stuck",
+   "gr": "αυτός έχωσε"
+  },
+  "perfect": {
+   "en": "he has stuck",
+   "gr": "αυτός έχει χώσει"
+  },
+  "future": {
+   "en": "he will stick",
+   "gr": "αυτός θα χώσει"
+  },
+  "participle": {
+   "en": "stuck",
+   "gr": "χωμένος"
+  }
+ },
+ {
+  "id": "a2:1387",
+  "infinitive": {
+   "en": "stink",
+   "gr": "βρομάω"
+  },
+  "present": {
+   "en": "it stinks",
+   "gr": "αυτό βρομάει"
+  },
+  "continuous": {
+   "en": "",
+   "gr": ""
+  },
+  "past": {
+   "en": "it stank",
+   "gr": "αυτό βρόμησε"
+  },
+  "perfect": {
+   "en": "it has stunk",
+   "gr": "αυτό έχει βρομήσει"
+  },
+  "future": {
+   "en": "it will stink",
+   "gr": "αυτό θα βρομήσει"
+  },
+  "participle": {
+   "en": "stunk",
+   "gr": "έχει βρομήσει"
+  }
+ },
+ {
+  "id": "b1:2791",
+  "infinitive": {
+   "en": "strike",
+   "gr": "απεργώ • χτυπώ"
+  },
+  "present": {
+   "en": "I strike · he strikes",
+   "gr": "εγώ απεργώ · αυτός απεργεί"
+  },
+  "continuous": {
+   "en": "he is striking",
+   "gr": "αυτός τώρα απεργεί"
+  },
+  "past": {
+   "en": "he struck",
+   "gr": "αυτός απέργησε"
+  },
+  "perfect": {
+   "en": "he has struck",
+   "gr": "αυτός έχει απεργήσει"
+  },
+  "future": {
+   "en": "he will strike",
+   "gr": "αυτός θα απεργήσει"
+  },
+  "participle": {
+   "en": "struck",
+   "gr": "έχει απεργήσει"
+  }
+ },
+ {
+  "id": "b1:919",
+  "infinitive": {
+   "en": "swear",
+   "gr": "βρίζω • ορκίζομαι"
+  },
+  "present": {
+   "en": "I swear · he swears",
+   "gr": "εγώ βρίζω · αυτός βρίζει"
+  },
+  "continuous": {
+   "en": "he is swearing",
+   "gr": "αυτός τώρα βρίζει"
+  },
+  "past": {
+   "en": "he swore",
+   "gr": "αυτός έβρισε"
+  },
+  "perfect": {
+   "en": "he has sworn",
+   "gr": "αυτός έχει βρίσει"
+  },
+  "future": {
+   "en": "he will swear",
+   "gr": "αυτός θα βρίσει"
+  },
+  "participle": {
+   "en": "sworn",
+   "gr": "έχει βρίσει"
+  }
+ },
+ {
+  "id": "a2:466",
+  "infinitive": {
+   "en": "sweep",
+   "gr": "σκουπίζω"
+  },
+  "present": {
+   "en": "I sweep · he sweeps",
+   "gr": "εγώ σκουπίζω · αυτός σκουπίζει"
+  },
+  "continuous": {
+   "en": "he is sweeping",
+   "gr": "αυτός τώρα σκουπίζει"
+  },
+  "past": {
+   "en": "he swept",
+   "gr": "αυτός σκούπισε"
+  },
+  "perfect": {
+   "en": "he has swept",
+   "gr": "αυτός έχει σκουπίσει"
+  },
+  "future": {
+   "en": "he will sweep",
+   "gr": "αυτός θα σκουπίσει"
+  },
+  "participle": {
+   "en": "swept",
+   "gr": "σκουπισμένος"
+  }
+ },
+ {
+  "id": "b1:2553",
+  "infinitive": {
+   "en": "swell",
+   "gr": "πρήζομαι • φουσκώνω"
+  },
+  "present": {
+   "en": "it swells",
+   "gr": "αυτό πρήζεται"
+  },
+  "continuous": {
+   "en": "it is swelling",
+   "gr": "αυτό τώρα πρήζεται"
+  },
+  "past": {
+   "en": "it swelled",
+   "gr": "αυτό πρήστηκε"
+  },
+  "perfect": {
+   "en": "it has swollen / swelled",
+   "gr": "αυτό έχει πρηστεί"
+  },
+  "future": {
+   "en": "it will swell",
+   "gr": "αυτό θα πρηστεί"
+  },
+  "participle": {
+   "en": "swollen / swelled",
+   "gr": "πρησμένο"
+  }
+ },
+ {
+  "id": "a1:531",
+  "infinitive": {
+   "en": "swim",
+   "gr": "κολυμπώ"
+  },
+  "present": {
+   "en": "I swim · he swims",
+   "gr": "εγώ κολυμπώ · αυτός κολυμπά"
+  },
+  "continuous": {
+   "en": "he is swimming",
+   "gr": "αυτός τώρα κολυμπά"
+  },
+  "past": {
+   "en": "he swam",
+   "gr": "αυτός κολύμπησε"
+  },
+  "perfect": {
+   "en": "he has swum",
+   "gr": "αυτός έχει κολυμπήσει"
+  },
+  "future": {
+   "en": "he will swim",
+   "gr": "αυτός θα κολυμπήσει"
+  },
+  "participle": {
+   "en": "swum",
+   "gr": "έχει κολυμπήσει"
+  }
+ },
+ {
+  "id": "a2:1211",
+  "infinitive": {
+   "en": "swing",
+   "gr": "κουνιέμαι • αιωρούμαι"
+  },
+  "present": {
+   "en": "I swing · he swings",
+   "gr": "εγώ κουνιέμαι · αυτός κουνιέται"
+  },
+  "continuous": {
+   "en": "he is swinging",
+   "gr": "αυτός τώρα κουνιέται"
+  },
+  "past": {
+   "en": "he swung",
+   "gr": "αυτός κουνήθηκε"
+  },
+  "perfect": {
+   "en": "he has swung",
+   "gr": "αυτός έχει κουνηθεί"
+  },
+  "future": {
+   "en": "he will swing",
+   "gr": "αυτός θα κουνηθεί"
+  },
+  "participle": {
+   "en": "swung",
+   "gr": "έχει κουνηθεί"
+  }
+ },
+ {
+  "id": "a1:435",
+  "infinitive": {
+   "en": "take",
+   "gr": "παίρνω"
+  },
+  "present": {
+   "en": "I take · he takes",
+   "gr": "εγώ παίρνω · αυτός παίρνει"
+  },
+  "continuous": {
+   "en": "he is taking",
+   "gr": "αυτός τώρα παίρνει"
+  },
+  "past": {
+   "en": "he took",
+   "gr": "αυτός πήρε"
+  },
+  "perfect": {
+   "en": "he has taken",
+   "gr": "αυτός έχει πάρει"
+  },
+  "future": {
+   "en": "he will take",
+   "gr": "αυτός θα πάρει"
+  },
+  "participle": {
+   "en": "taken",
+   "gr": "παρμένος"
+  }
+ },
+ {
+  "id": "a2:874",
+  "infinitive": {
+   "en": "teach",
+   "gr": "διδάσκω"
+  },
+  "present": {
+   "en": "I teach · he teaches",
+   "gr": "εγώ διδάσκω · αυτός διδάσκει"
+  },
+  "continuous": {
+   "en": "he is teaching",
+   "gr": "αυτός τώρα διδάσκει"
+  },
+  "past": {
+   "en": "he taught",
+   "gr": "αυτός δίδαξε"
+  },
+  "perfect": {
+   "en": "he has taught",
+   "gr": "αυτός έχει διδάξει"
+  },
+  "future": {
+   "en": "he will teach",
+   "gr": "αυτός θα διδάξει"
+  },
+  "participle": {
+   "en": "taught",
+   "gr": "έχει διδάξει"
+  }
+ },
+ {
+  "id": "b1:2275",
+  "infinitive": {
+   "en": "tear",
+   "gr": "σκίζω"
+  },
+  "present": {
+   "en": "I tear · he tears",
+   "gr": "εγώ σκίζω · αυτός σκίζει"
+  },
+  "continuous": {
+   "en": "he is tearing",
+   "gr": "αυτός τώρα σκίζει"
+  },
+  "past": {
+   "en": "he tore",
+   "gr": "αυτός έσκισε"
+  },
+  "perfect": {
+   "en": "he has torn",
+   "gr": "αυτός έχει σκίσει"
+  },
+  "future": {
+   "en": "he will tear",
+   "gr": "αυτός θα σκίσει"
+  },
+  "participle": {
+   "en": "torn",
+   "gr": "σκισμένος"
+  }
+ },
+ {
+  "id": "a2:433",
+  "infinitive": {
+   "en": "tell",
+   "gr": "λέω • διηγούμαι"
+  },
+  "present": {
+   "en": "I tell · he tells",
+   "gr": "εγώ λέω · αυτός λέει"
+  },
+  "continuous": {
+   "en": "he is telling",
+   "gr": "αυτός τώρα λέει"
+  },
+  "past": {
+   "en": "he told",
+   "gr": "αυτός είπε"
+  },
+  "perfect": {
+   "en": "he has told",
+   "gr": "αυτός έχει πει"
+  },
+  "future": {
+   "en": "he will tell",
+   "gr": "αυτός θα πει"
+  },
+  "participle": {
+   "en": "told",
+   "gr": "ειπωμένος"
+  }
+ },
+ {
+  "id": "a1:133",
+  "infinitive": {
+   "en": "think",
+   "gr": "σκέφτομαι"
+  },
+  "present": {
+   "en": "I think · he thinks",
+   "gr": "εγώ σκέφτομαι · αυτός σκέφτεται"
+  },
+  "continuous": {
+   "en": "he is thinking",
+   "gr": "αυτός τώρα σκέφτεται"
+  },
+  "past": {
+   "en": "he thought",
+   "gr": "αυτός σκέφτηκε"
+  },
+  "perfect": {
+   "en": "he has thought",
+   "gr": "αυτός έχει σκεφτεί"
+  },
+  "future": {
+   "en": "he will think",
+   "gr": "αυτός θα σκεφτεί"
+  },
+  "participle": {
+   "en": "thought",
+   "gr": "έχει σκεφτεί"
+  }
+ },
+ {
+  "id": "a2:1578",
+  "infinitive": {
+   "en": "throw",
+   "gr": "ρίχνω • πετώ"
+  },
+  "present": {
+   "en": "I throw · he throws",
+   "gr": "εγώ ρίχνω · αυτός ρίχνει"
+  },
+  "continuous": {
+   "en": "he is throwing",
+   "gr": "αυτός τώρα ρίχνει"
+  },
+  "past": {
+   "en": "he threw",
+   "gr": "αυτός έριξε"
+  },
+  "perfect": {
+   "en": "he has thrown",
+   "gr": "αυτός έχει ρίξει"
+  },
+  "future": {
+   "en": "he will throw",
+   "gr": "αυτός θα ρίξει"
+  },
+  "participle": {
+   "en": "thrown",
+   "gr": "ριγμένος"
+  }
+ },
+ {
+  "id": "c1:520",
+  "infinitive": {
+   "en": "undertake",
+   "gr": "αναλαμβάνω • δεσμεύομαι"
+  },
+  "present": {
+   "en": "I undertake · he undertakes",
+   "gr": "εγώ αναλαμβάνω · αυτός αναλαμβάνει"
+  },
+  "continuous": {
+   "en": "he is undertaking",
+   "gr": "αυτός τώρα αναλαμβάνει"
+  },
+  "past": {
+   "en": "he undertook",
+   "gr": "αυτός ανέλαβε"
+  },
+  "perfect": {
+   "en": "he has undertaken",
+   "gr": "αυτός έχει αναλάβει"
+  },
+  "future": {
+   "en": "he will undertake",
+   "gr": "αυτός θα αναλάβει"
+  },
+  "participle": {
+   "en": "undertaken",
+   "gr": "έχει αναλάβει"
+  }
+ },
+ {
+  "id": "a1:621",
+  "infinitive": {
+   "en": "understand",
+   "gr": "καταλαβαίνω"
+  },
+  "present": {
+   "en": "I understand · he understands",
+   "gr": "εγώ καταλαβαίνω · αυτός καταλαβαίνει"
+  },
+  "continuous": {
+   "en": "",
+   "gr": ""
+  },
+  "past": {
+   "en": "he understood",
+   "gr": "αυτός κατάλαβε"
+  },
+  "perfect": {
+   "en": "he has understood",
+   "gr": "αυτός έχει καταλάβει"
+  },
+  "future": {
+   "en": "he will understand",
+   "gr": "αυτός θα καταλάβει"
+  },
+  "participle": {
+   "en": "understood",
+   "gr": "έχει καταλάβει"
+  }
+ },
+ {
+  "id": "a2:1563",
+  "infinitive": {
+   "en": "wake",
+   "gr": "ξυπνώ"
+  },
+  "present": {
+   "en": "I wake · he wakes",
+   "gr": "εγώ ξυπνώ · αυτός ξυπνά"
+  },
+  "continuous": {
+   "en": "he is waking",
+   "gr": "αυτός τώρα ξυπνά"
+  },
+  "past": {
+   "en": "he woke",
+   "gr": "αυτός ξύπνησε"
+  },
+  "perfect": {
+   "en": "he has woken",
+   "gr": "αυτός έχει ξυπνήσει"
+  },
+  "future": {
+   "en": "he will wake",
+   "gr": "αυτός θα ξυπνήσει"
+  },
+  "participle": {
+   "en": "woken",
+   "gr": "έχει ξυπνήσει"
+  }
+ },
+ {
+  "id": "b1:3377",
+  "infinitive": {
+   "en": "wear",
+   "gr": "φοράω"
+  },
+  "present": {
+   "en": "I wear · he wears",
+   "gr": "εγώ φοράω · αυτός φοράει"
+  },
+  "continuous": {
+   "en": "he is wearing",
+   "gr": "αυτός τώρα φοράει"
+  },
+  "past": {
+   "en": "he wore",
+   "gr": "αυτός φόρεσε"
+  },
+  "perfect": {
+   "en": "he has worn",
+   "gr": "αυτός έχει φορέσει"
+  },
+  "future": {
+   "en": "he will wear",
+   "gr": "αυτός θα φορέσει"
+  },
+  "participle": {
+   "en": "worn",
+   "gr": "φορεμένος"
+  }
+ },
+ {
+  "id": "b2:2035",
+  "infinitive": {
+   "en": "weave",
+   "gr": "υφαίνω"
+  },
+  "present": {
+   "en": "I weave · he weaves",
+   "gr": "εγώ υφαίνω · αυτός υφαίνει"
+  },
+  "continuous": {
+   "en": "he is weaving",
+   "gr": "αυτός τώρα υφαίνει"
+  },
+  "past": {
+   "en": "he wove",
+   "gr": "αυτός ύφανε"
+  },
+  "perfect": {
+   "en": "he has woven",
+   "gr": "αυτός έχει υφάνει"
+  },
+  "future": {
+   "en": "he will weave",
+   "gr": "αυτός θα υφάνει"
+  },
+  "participle": {
+   "en": "woven",
+   "gr": "υφασμένος"
+  }
+ },
+ {
+  "id": "a2:591",
+  "infinitive": {
+   "en": "win",
+   "gr": "κερδίζω • νικώ"
+  },
+  "present": {
+   "en": "I win · he wins",
+   "gr": "εγώ κερδίζω · αυτός κερδίζει"
+  },
+  "continuous": {
+   "en": "he is winning",
+   "gr": "αυτός τώρα κερδίζει"
+  },
+  "past": {
+   "en": "he won",
+   "gr": "αυτός κέρδισε"
+  },
+  "perfect": {
+   "en": "he has won",
+   "gr": "αυτός έχει κερδίσει"
+  },
+  "future": {
+   "en": "he will win",
+   "gr": "αυτός θα κερδίσει"
+  },
+  "participle": {
+   "en": "won",
+   "gr": "κερδισμένος"
+  }
+ },
+ {
+  "id": "b1:2466",
+  "infinitive": {
+   "en": "wind",
+   "gr": "τυλίγω"
+  },
+  "present": {
+   "en": "I wind · he winds",
+   "gr": "εγώ τυλίγω · αυτός τυλίγει"
+  },
+  "continuous": {
+   "en": "he is winding",
+   "gr": "αυτός τώρα τυλίγει"
+  },
+  "past": {
+   "en": "he wound",
+   "gr": "αυτός τύλιξε"
+  },
+  "perfect": {
+   "en": "he has wound",
+   "gr": "αυτός έχει τυλίξει"
+  },
+  "future": {
+   "en": "he will wind",
+   "gr": "αυτός θα τυλίξει"
+  },
+  "participle": {
+   "en": "wound",
+   "gr": "τυλιγμένος"
+  }
+ },
+ {
+  "id": "b1:3361",
+  "infinitive": {
+   "en": "withdraw",
+   "gr": "κάνω ανάληψη • αποσύρω"
+  },
+  "present": {
+   "en": "I withdraw · he withdraws",
+   "gr": "εγώ κάνω ανάληψη · αυτός κάνει ανάληψη"
+  },
+  "continuous": {
+   "en": "he is withdrawing",
+   "gr": "αυτός τώρα κάνει ανάληψη"
+  },
+  "past": {
+   "en": "he withdrew",
+   "gr": "αυτός έκανε ανάληψη"
+  },
+  "perfect": {
+   "en": "he has withdrawn",
+   "gr": "αυτός έχει κάνει ανάληψη"
+  },
+  "future": {
+   "en": "he will withdraw",
+   "gr": "αυτός θα κάνει ανάληψη"
+  },
+  "participle": {
+   "en": "withdrawn",
+   "gr": "έχει κάνει ανάληψη"
+  }
+ },
+ {
+  "id": "c1:525",
+  "infinitive": {
+   "en": "withhold",
+   "gr": "αποσιωπώ • παρακρατώ"
+  },
+  "present": {
+   "en": "I withhold · he withholds",
+   "gr": "εγώ αποσιωπώ · αυτός αποσιωπά"
+  },
+  "continuous": {
+   "en": "he is withholding",
+   "gr": "αυτός τώρα αποσιωπά"
+  },
+  "past": {
+   "en": "he withheld",
+   "gr": "αυτός αποσιώπησε"
+  },
+  "perfect": {
+   "en": "he has withheld",
+   "gr": "αυτός έχει αποσιωπήσει"
+  },
+  "future": {
+   "en": "he will withhold",
+   "gr": "αυτός θα αποσιωπήσει"
+  },
+  "participle": {
+   "en": "withheld",
+   "gr": "αποσιωπημένος"
+  }
+ },
+ {
+  "id": "b2:2711",
+  "infinitive": {
+   "en": "withstand",
+   "gr": "αντέχω"
+  },
+  "present": {
+   "en": "I withstand · he withstands",
+   "gr": "εγώ αντέχω · αυτός αντέχει"
+  },
+  "continuous": {
+   "en": "he is withstanding",
+   "gr": "αυτός τώρα αντέχει"
+  },
+  "past": {
+   "en": "he withstood",
+   "gr": "αυτός άντεξε"
+  },
+  "perfect": {
+   "en": "he has withstood",
+   "gr": "αυτός έχει αντέξει"
+  },
+  "future": {
+   "en": "he will withstand",
+   "gr": "αυτός θα αντέξει"
+  },
+  "participle": {
+   "en": "withstood",
+   "gr": "έχει αντέξει"
+  }
+ },
+ {
+  "id": "a1:524",
+  "infinitive": {
+   "en": "write",
+   "gr": "γράφω"
+  },
+  "present": {
+   "en": "I write · he writes",
+   "gr": "εγώ γράφω · αυτός γράφει"
+  },
+  "continuous": {
+   "en": "he is writing",
+   "gr": "αυτός τώρα γράφει"
+  },
+  "past": {
+   "en": "he wrote",
+   "gr": "αυτός έγραψε"
+  },
+  "perfect": {
+   "en": "he has written",
+   "gr": "αυτός έχει γράψει"
+  },
+  "future": {
+   "en": "he will write",
+   "gr": "αυτός θα γράψει"
+  },
+  "participle": {
+   "en": "written",
+   "gr": "γραμμένος"
+  }
+ },
+ {
+  "id": "a1:36",
+  "infinitive": {
+   "en": "answer",
+   "gr": "απαντώ"
+  },
+  "present": {
+   "en": "I answer · he answers",
+   "gr": "εγώ απαντώ · αυτός απαντά"
+  },
+  "continuous": {
+   "en": "he is answering",
+   "gr": "αυτός τώρα απαντά"
+  },
+  "past": {
+   "en": "he answered",
+   "gr": "αυτός απάντησε"
+  },
+  "perfect": {
+   "en": "he has answered",
+   "gr": "αυτός έχει απαντήσει"
+  },
+  "future": {
+   "en": "he will answer",
+   "gr": "αυτός θα απαντήσει"
+  },
+  "participle": {
+   "en": "answered",
+   "gr": "έχει απαντήσει"
+  }
+ },
+ {
+  "id": "a1:28",
+  "infinitive": {
+   "en": "arrive",
+   "gr": "φτάνω"
+  },
+  "present": {
+   "en": "I arrive · he arrives",
+   "gr": "εγώ φτάνω · αυτός φτάνει"
+  },
+  "continuous": {
+   "en": "he is arriving",
+   "gr": "αυτός τώρα φτάνει"
+  },
+  "past": {
+   "en": "he arrived",
+   "gr": "αυτός έφτασε"
+  },
+  "perfect": {
+   "en": "he has arrived",
+   "gr": "αυτός έχει φτάσει"
+  },
+  "future": {
+   "en": "he will arrive",
+   "gr": "αυτός θα φτάσει"
+  },
+  "participle": {
+   "en": "arrived",
+   "gr": "έχει φτάσει"
+  }
+ },
+ {
+  "id": "a1:197",
+  "infinitive": {
+   "en": "ask",
+   "gr": "ρωτώ"
+  },
+  "present": {
+   "en": "I ask · he asks",
+   "gr": "εγώ ρωτώ · αυτός ρωτά"
+  },
+  "continuous": {
+   "en": "he is asking",
+   "gr": "αυτός τώρα ρωτά"
+  },
+  "past": {
+   "en": "he asked",
+   "gr": "αυτός ρώτησε"
+  },
+  "perfect": {
+   "en": "he has asked",
+   "gr": "αυτός έχει ρωτήσει"
+  },
+  "future": {
+   "en": "he will ask",
+   "gr": "αυτός θα ρωτήσει"
+  },
+  "participle": {
+   "en": "asked",
+   "gr": "έχει ρωτήσει"
+  }
+ },
+ {
+  "id": "a1:242",
+  "infinitive": {
+   "en": "believe",
+   "gr": "πιστεύω"
+  },
+  "present": {
+   "en": "I believe · he believes",
+   "gr": "εγώ πιστεύω · αυτός πιστεύει"
+  },
+  "continuous": {
+   "en": "",
+   "gr": ""
+  },
+  "past": {
+   "en": "he believed",
+   "gr": "αυτός πίστεψε"
+  },
+  "perfect": {
+   "en": "he has believed",
+   "gr": "αυτός έχει πιστέψει"
+  },
+  "future": {
+   "en": "he will believe",
+   "gr": "αυτός θα πιστέψει"
+  },
+  "participle": {
+   "en": "believed",
+   "gr": "έχει πιστέψει"
+  }
+ },
+ {
+  "id": "a1:47",
+  "infinitive": {
+   "en": "breathe",
+   "gr": "αναπνέω"
+  },
+  "present": {
+   "en": "I breathe · he breathes",
+   "gr": "εγώ αναπνέω · αυτός αναπνέει"
+  },
+  "continuous": {
+   "en": "he is breathing",
+   "gr": "αυτός τώρα αναπνέει"
+  },
+  "past": {
+   "en": "he breathed",
+   "gr": "αυτός ανέπνευσε"
+  },
+  "perfect": {
+   "en": "he has breathed",
+   "gr": "αυτός έχει αναπνεύσει"
+  },
+  "future": {
+   "en": "he will breathe",
+   "gr": "αυτός θα αναπνεύσει"
+  },
+  "participle": {
+   "en": "breathed",
+   "gr": "έχει αναπνεύσει"
+  }
+ },
+ {
+  "id": "a1:16",
+  "infinitive": {
+   "en": "call",
+   "gr": "τηλεφωνώ • φωνάζω"
+  },
+  "present": {
+   "en": "I call · he calls",
+   "gr": "εγώ τηλεφωνώ · αυτός τηλεφωνεί"
+  },
+  "continuous": {
+   "en": "he is calling",
+   "gr": "αυτός τώρα τηλεφωνεί"
+  },
+  "past": {
+   "en": "he called",
+   "gr": "αυτός τηλεφώνησε"
+  },
+  "perfect": {
+   "en": "he has called",
+   "gr": "αυτός έχει τηλεφωνήσει"
+  },
+  "future": {
+   "en": "he will call",
+   "gr": "αυτός θα τηλεφωνήσει"
+  },
+  "participle": {
+   "en": "called",
+   "gr": "έχει τηλεφωνήσει"
+  }
+ },
+ {
+  "id": "a2:11",
+  "infinitive": {
+   "en": "cancel",
+   "gr": "ακυρώνω"
+  },
+  "present": {
+   "en": "I cancel · he cancels",
+   "gr": "εγώ ακυρώνω · αυτός ακυρώνει"
+  },
+  "continuous": {
+   "en": "he is cancelling",
+   "gr": "αυτός τώρα ακυρώνει"
+  },
+  "past": {
+   "en": "he cancelled",
+   "gr": "αυτός ακύρωσε"
+  },
+  "perfect": {
+   "en": "he has cancelled",
+   "gr": "αυτός έχει ακυρώσει"
+  },
+  "future": {
+   "en": "he will cancel",
+   "gr": "αυτός θα ακυρώσει"
+  },
+  "participle": {
+   "en": "cancelled",
+   "gr": "ακυρωμένος"
+  }
+ },
+ {
+  "id": "a2:1456",
+  "infinitive": {
+   "en": "carry",
+   "gr": "κουβαλώ • μεταφέρω"
+  },
+  "present": {
+   "en": "I carry · he carries",
+   "gr": "εγώ κουβαλώ · αυτός κουβαλά"
+  },
+  "continuous": {
+   "en": "he is carrying",
+   "gr": "αυτός τώρα κουβαλά"
+  },
+  "past": {
+   "en": "he carried",
+   "gr": "αυτός κουβάλησε"
+  },
+  "perfect": {
+   "en": "he has carried",
+   "gr": "αυτός έχει κουβαλήσει"
+  },
+  "future": {
+   "en": "he will carry",
+   "gr": "αυτός θα κουβαλήσει"
+  },
+  "participle": {
+   "en": "carried",
+   "gr": "κουβαλημένος"
+  }
+ },
+ {
+  "id": "a1:487",
+  "infinitive": {
+   "en": "clean",
+   "gr": "καθαρίζω"
+  },
+  "present": {
+   "en": "I clean · he cleans",
+   "gr": "εγώ καθαρίζω · αυτός καθαρίζει"
+  },
+  "continuous": {
+   "en": "he is cleaning",
+   "gr": "αυτός τώρα καθαρίζει"
+  },
+  "past": {
+   "en": "he cleaned",
+   "gr": "αυτός καθάρισε"
+  },
+  "perfect": {
+   "en": "he has cleaned",
+   "gr": "αυτός έχει καθαρίσει"
+  },
+  "future": {
+   "en": "he will clean",
+   "gr": "αυτός θα καθαρίσει"
+  },
+  "participle": {
+   "en": "cleaned",
+   "gr": "καθαρισμένος"
+  }
+ },
+ {
+  "id": "a2:1228",
+  "infinitive": {
+   "en": "close",
+   "gr": "κλείνω"
+  },
+  "present": {
+   "en": "I close · he closes",
+   "gr": "εγώ κλείνω · αυτός κλείνει"
+  },
+  "continuous": {
+   "en": "he is closing",
+   "gr": "αυτός τώρα κλείνει"
+  },
+  "past": {
+   "en": "he closed",
+   "gr": "αυτός έκλεισε"
+  },
+  "perfect": {
+   "en": "he has closed",
+   "gr": "αυτός έχει κλείσει"
+  },
+  "future": {
+   "en": "he will close",
+   "gr": "αυτός θα κλείσει"
+  },
+  "participle": {
+   "en": "closed",
+   "gr": "κλεισμένος"
+  }
+ },
+ {
+  "id": "a1:317",
+  "infinitive": {
+   "en": "cook",
+   "gr": "μαγειρεύω"
+  },
+  "present": {
+   "en": "I cook · he cooks",
+   "gr": "εγώ μαγειρεύω · αυτός μαγειρεύει"
+  },
+  "continuous": {
+   "en": "he is cooking",
+   "gr": "αυτός τώρα μαγειρεύει"
+  },
+  "past": {
+   "en": "he cooked",
+   "gr": "αυτός μαγείρεψε"
+  },
+  "perfect": {
+   "en": "he has cooked",
+   "gr": "αυτός έχει μαγειρέψει"
+  },
+  "future": {
+   "en": "he will cook",
+   "gr": "αυτός θα μαγειρέψει"
+  },
+  "participle": {
+   "en": "cooked",
+   "gr": "μαγειρεμένος"
+  }
+ },
+ {
+  "id": "a1:650",
+  "infinitive": {
+   "en": "cry",
+   "gr": "κλαίω"
+  },
+  "present": {
+   "en": "I cry · he cries",
+   "gr": "εγώ κλαίω · αυτός κλαίει"
+  },
+  "continuous": {
+   "en": "he is crying",
+   "gr": "αυτός τώρα κλαίει"
+  },
+  "past": {
+   "en": "he cried",
+   "gr": "αυτός έκλαψε"
+  },
+  "perfect": {
+   "en": "he has cried",
+   "gr": "αυτός έχει κλάψει"
+  },
+  "future": {
+   "en": "he will cry",
+   "gr": "αυτός θα κλάψει"
+  },
+  "participle": {
+   "en": "cried",
+   "gr": "έχει κλάψει"
+  }
+ },
+ {
+  "id": "a1:588",
+  "infinitive": {
+   "en": "dance",
+   "gr": "χορεύω"
+  },
+  "present": {
+   "en": "I dance · he dances",
+   "gr": "εγώ χορεύω · αυτός χορεύει"
+  },
+  "continuous": {
+   "en": "he is dancing",
+   "gr": "αυτός τώρα χορεύει"
+  },
+  "past": {
+   "en": "he danced",
+   "gr": "αυτός χόρεψε"
+  },
+  "perfect": {
+   "en": "he has danced",
+   "gr": "αυτός έχει χορέψει"
+  },
+  "future": {
+   "en": "he will dance",
+   "gr": "αυτός θα χορέψει"
+  },
+  "participle": {
+   "en": "danced",
+   "gr": "έχει χορέψει"
+  }
+ },
+ {
+  "id": "a2:1380",
+  "infinitive": {
+   "en": "die",
+   "gr": "πεθαίνω"
+  },
+  "present": {
+   "en": "I die · he dies",
+   "gr": "εγώ πεθαίνω · αυτός πεθαίνει"
+  },
+  "continuous": {
+   "en": "he is dying",
+   "gr": "αυτός τώρα πεθαίνει"
+  },
+  "past": {
+   "en": "he died",
+   "gr": "αυτός πέθανε"
+  },
+  "perfect": {
+   "en": "he has died",
+   "gr": "αυτός έχει πεθάνει"
+  },
+  "future": {
+   "en": "he will die",
+   "gr": "αυτός θα πεθάνει"
+  },
+  "participle": {
+   "en": "died",
+   "gr": "πεθαμένος"
+  }
+ },
+ {
+  "id": "a1:257",
+  "infinitive": {
+   "en": "greet",
+   "gr": "χαιρετώ"
+  },
+  "present": {
+   "en": "I greet · he greets",
+   "gr": "εγώ χαιρετώ · αυτός χαιρετά"
+  },
+  "continuous": {
+   "en": "he is greeting",
+   "gr": "αυτός τώρα χαιρετά"
+  },
+  "past": {
+   "en": "he greeted",
+   "gr": "αυτός χαιρέτησε"
+  },
+  "perfect": {
+   "en": "he has greeted",
+   "gr": "αυτός έχει χαιρετήσει"
+  },
+  "future": {
+   "en": "he will greet",
+   "gr": "αυτός θα χαιρετήσει"
+  },
+  "participle": {
+   "en": "greeted",
+   "gr": "έχει χαιρετήσει"
+  }
+ },
+ {
+  "id": "a1:277",
+  "infinitive": {
+   "en": "help",
+   "gr": "βοηθώ"
+  },
+  "present": {
+   "en": "I help · he helps",
+   "gr": "εγώ βοηθώ · αυτός βοηθά"
+  },
+  "continuous": {
+   "en": "he is helping",
+   "gr": "αυτός τώρα βοηθά"
+  },
+  "past": {
+   "en": "he helped",
+   "gr": "αυτός βοήθησε"
+  },
+  "perfect": {
+   "en": "he has helped",
+   "gr": "αυτός έχει βοηθήσει"
+  },
+  "future": {
+   "en": "he will help",
+   "gr": "αυτός θα βοηθήσει"
+  },
+  "participle": {
+   "en": "helped",
+   "gr": "έχει βοηθήσει"
+  }
+ },
+ {
+  "id": "a1:321",
+  "infinitive": {
+   "en": "kiss",
+   "gr": "φιλώ"
+  },
+  "present": {
+   "en": "I kiss · he kisses",
+   "gr": "εγώ φιλώ · αυτός φιλά"
+  },
+  "continuous": {
+   "en": "he is kissing",
+   "gr": "αυτός τώρα φιλά"
+  },
+  "past": {
+   "en": "he kissed",
+   "gr": "αυτός φίλησε"
+  },
+  "perfect": {
+   "en": "he has kissed",
+   "gr": "αυτός έχει φιλήσει"
+  },
+  "future": {
+   "en": "he will kiss",
+   "gr": "αυτός θα φιλήσει"
+  },
+  "participle": {
+   "en": "kissed",
+   "gr": "φιλημένος"
+  }
+ },
+ {
+  "id": "a1:323",
+  "infinitive": {
+   "en": "laugh",
+   "gr": "γελώ"
+  },
+  "present": {
+   "en": "I laugh · he laughs",
+   "gr": "εγώ γελώ · αυτός γελά"
+  },
+  "continuous": {
+   "en": "he is laughing",
+   "gr": "αυτός τώρα γελά"
+  },
+  "past": {
+   "en": "he laughed",
+   "gr": "αυτός γέλασε"
+  },
+  "perfect": {
+   "en": "he has laughed",
+   "gr": "αυτός έχει γελάσει"
+  },
+  "future": {
+   "en": "he will laugh",
+   "gr": "αυτός θα γελάσει"
+  },
+  "participle": {
+   "en": "laughed",
+   "gr": "έχει γελάσει"
+  }
+ },
+ {
+  "id": "a1:225",
+  "infinitive": {
+   "en": "like",
+   "gr": "μου αρέσει • συμπαθώ"
+  },
+  "present": {
+   "en": "I like · he likes",
+   "gr": "μου αρέσει · του αρέσει"
+  },
+  "continuous": {
+   "en": "",
+   "gr": ""
+  },
+  "past": {
+   "en": "he liked",
+   "gr": "του άρεσε"
+  },
+  "perfect": {
+   "en": "he has liked",
+   "gr": "του έχει αρέσει"
+  },
+  "future": {
+   "en": "he will like",
+   "gr": "θα του αρέσει"
+  },
+  "participle": {
+   "en": "liked",
+   "gr": "έχει αρέσει"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "listen",
+   "gr": "ακούω"
+  },
+  "present": {
+   "en": "I listen · he listens",
+   "gr": "εγώ ακούω · αυτός ακούει"
+  },
+  "continuous": {
+   "en": "he is listening",
+   "gr": "αυτός τώρα ακούει"
+  },
+  "past": {
+   "en": "he listened",
+   "gr": "αυτός άκουσε"
+  },
+  "perfect": {
+   "en": "he has listened",
+   "gr": "αυτός έχει ακούσει"
+  },
+  "future": {
+   "en": "he will listen",
+   "gr": "αυτός θα ακούσει"
+  },
+  "participle": {
+   "en": "listened",
+   "gr": "έχει ακούσει"
+  }
+ },
+ {
+  "id": "a1:360",
+  "infinitive": {
+   "en": "live",
+   "gr": "ζω • μένω"
+  },
+  "present": {
+   "en": "I live · he lives",
+   "gr": "εγώ ζω · αυτός ζει"
+  },
+  "continuous": {
+   "en": "he is living",
+   "gr": "αυτός τώρα ζει"
+  },
+  "past": {
+   "en": "he lived",
+   "gr": "αυτός έζησε"
+  },
+  "perfect": {
+   "en": "he has lived",
+   "gr": "αυτός έχει ζήσει"
+  },
+  "future": {
+   "en": "he will live",
+   "gr": "αυτός θα ζήσει"
+  },
+  "participle": {
+   "en": "lived",
+   "gr": "έχει ζήσει"
+  }
+ },
+ {
+  "id": "a1:510",
+  "infinitive": {
+   "en": "look",
+   "gr": "κοιτάζω • βλέπω"
+  },
+  "present": {
+   "en": "I look · he looks",
+   "gr": "εγώ κοιτάζω · αυτός κοιτάζει"
+  },
+  "continuous": {
+   "en": "he is looking",
+   "gr": "αυτός τώρα κοιτάζει"
+  },
+  "past": {
+   "en": "he looked",
+   "gr": "αυτός κοίταξε"
+  },
+  "perfect": {
+   "en": "he has looked",
+   "gr": "αυτός έχει κοιτάξει"
+  },
+  "future": {
+   "en": "he will look",
+   "gr": "αυτός θα κοιτάξει"
+  },
+  "participle": {
+   "en": "looked",
+   "gr": "έχει κοιτάξει"
+  }
+ },
+ {
+  "id": "a1:375",
+  "infinitive": {
+   "en": "love",
+   "gr": "αγαπώ"
+  },
+  "present": {
+   "en": "I love · he loves",
+   "gr": "εγώ αγαπώ · αυτός αγαπά"
+  },
+  "continuous": {
+   "en": "",
+   "gr": ""
+  },
+  "past": {
+   "en": "he loved",
+   "gr": "αυτός αγάπησε"
+  },
+  "perfect": {
+   "en": "he has loved",
+   "gr": "αυτός έχει αγαπήσει"
+  },
+  "future": {
+   "en": "he will love",
+   "gr": "αυτός θα αγαπήσει"
+  },
+  "participle": {
+   "en": "loved",
+   "gr": "αγαπημένος"
+  }
+ },
+ {
+  "id": "a1:106",
+  "infinitive": {
+   "en": "need",
+   "gr": "χρειάζομαι"
+  },
+  "present": {
+   "en": "I need · he needs",
+   "gr": "εγώ χρειάζομαι · αυτός χρειάζεται"
+  },
+  "continuous": {
+   "en": "",
+   "gr": ""
+  },
+  "past": {
+   "en": "he needed",
+   "gr": "αυτός χρειάστηκε"
+  },
+  "perfect": {
+   "en": "he has needed",
+   "gr": "αυτός έχει χρειαστεί"
+  },
+  "future": {
+   "en": "he will need",
+   "gr": "αυτός θα χρειαστεί"
+  },
+  "participle": {
+   "en": "needed",
+   "gr": "έχει χρειαστεί"
+  }
+ },
+ {
+  "id": "a1:460",
+  "infinitive": {
+   "en": "open",
+   "gr": "ανοίγω"
+  },
+  "present": {
+   "en": "I open · he opens",
+   "gr": "εγώ ανοίγω · αυτός ανοίγει"
+  },
+  "continuous": {
+   "en": "he is opening",
+   "gr": "αυτός τώρα ανοίγει"
+  },
+  "past": {
+   "en": "he opened",
+   "gr": "αυτός άνοιξε"
+  },
+  "perfect": {
+   "en": "he has opened",
+   "gr": "αυτός έχει ανοίξει"
+  },
+  "future": {
+   "en": "he will open",
+   "gr": "αυτός θα ανοίξει"
+  },
+  "participle": {
+   "en": "opened",
+   "gr": "ανοιγμένος"
+  }
+ },
+ {
+  "id": "a1:391",
+  "infinitive": {
+   "en": "paint",
+   "gr": "ζωγραφίζω • βάφω"
+  },
+  "present": {
+   "en": "I paint · he paints",
+   "gr": "εγώ ζωγραφίζω · αυτός ζωγραφίζει"
+  },
+  "continuous": {
+   "en": "he is painting",
+   "gr": "αυτός τώρα ζωγραφίζει"
+  },
+  "past": {
+   "en": "he painted",
+   "gr": "αυτός ζωγράφισε"
+  },
+  "perfect": {
+   "en": "he has painted",
+   "gr": "αυτός έχει ζωγραφίσει"
+  },
+  "future": {
+   "en": "he will paint",
+   "gr": "αυτός θα ζωγραφίσει"
+  },
+  "participle": {
+   "en": "painted",
+   "gr": "ζωγραφισμένος"
+  }
+ },
+ {
+  "id": "a2:1700",
+  "infinitive": {
+   "en": "plan",
+   "gr": "σχεδιάζω"
+  },
+  "present": {
+   "en": "I plan · he plans",
+   "gr": "εγώ σχεδιάζω · αυτός σχεδιάζει"
+  },
+  "continuous": {
+   "en": "he is planning",
+   "gr": "αυτός τώρα σχεδιάζει"
+  },
+  "past": {
+   "en": "he planned",
+   "gr": "αυτός σχεδίασε"
+  },
+  "perfect": {
+   "en": "he has planned",
+   "gr": "αυτός έχει σχεδιάσει"
+  },
+  "future": {
+   "en": "he will plan",
+   "gr": "αυτός θα σχεδιάσει"
+  },
+  "participle": {
+   "en": "planned",
+   "gr": "σχεδιασμένος"
+  }
+ },
+ {
+  "id": "a1:572",
+  "infinitive": {
+   "en": "play",
+   "gr": "παίζω"
+  },
+  "present": {
+   "en": "I play · he plays",
+   "gr": "εγώ παίζω · αυτός παίζει"
+  },
+  "continuous": {
+   "en": "he is playing",
+   "gr": "αυτός τώρα παίζει"
+  },
+  "past": {
+   "en": "he played",
+   "gr": "αυτός έπαιξε"
+  },
+  "perfect": {
+   "en": "he has played",
+   "gr": "αυτός έχει παίξει"
+  },
+  "future": {
+   "en": "he will play",
+   "gr": "αυτός θα παίξει"
+  },
+  "participle": {
+   "en": "played",
+   "gr": "παιγμένος"
+  }
+ },
+ {
+  "id": "a2:1481",
+  "infinitive": {
+   "en": "practise",
+   "gr": "εξασκούμαι"
+  },
+  "present": {
+   "en": "I practise · he practises",
+   "gr": "εγώ εξασκούμαι · αυτός εξασκείται"
+  },
+  "continuous": {
+   "en": "he is practising",
+   "gr": "αυτός τώρα εξασκείται"
+  },
+  "past": {
+   "en": "he practised",
+   "gr": "αυτός εξασκήθηκε"
+  },
+  "perfect": {
+   "en": "he has practised",
+   "gr": "αυτός έχει εξασκηθεί"
+  },
+  "future": {
+   "en": "he will practise",
+   "gr": "αυτός θα εξασκηθεί"
+  },
+  "participle": {
+   "en": "practised",
+   "gr": "εξασκημένος"
+  }
+ },
+ {
+  "id": "a1:495",
+  "infinitive": {
+   "en": "rain",
+   "gr": "βρέχει"
+  },
+  "present": {
+   "en": "it rains",
+   "gr": "βρέχει"
+  },
+  "continuous": {
+   "en": "it is raining",
+   "gr": "τώρα βρέχει"
+  },
+  "past": {
+   "en": "it rained",
+   "gr": "έβρεξε"
+  },
+  "perfect": {
+   "en": "it has rained",
+   "gr": "έχει βρέξει"
+  },
+  "future": {
+   "en": "it will rain",
+   "gr": "θα βρέξει"
+  },
+  "participle": {
+   "en": "rained",
+   "gr": "έχει βρέξει"
+  }
+ },
+ {
+  "id": "a1:322",
+  "infinitive": {
+   "en": "smile",
+   "gr": "χαμογελώ"
+  },
+  "present": {
+   "en": "I smile · he smiles",
+   "gr": "εγώ χαμογελώ · αυτός χαμογελά"
+  },
+  "continuous": {
+   "en": "he is smiling",
+   "gr": "αυτός τώρα χαμογελά"
+  },
+  "past": {
+   "en": "he smiled",
+   "gr": "αυτός χαμογέλασε"
+  },
+  "perfect": {
+   "en": "he has smiled",
+   "gr": "αυτός έχει χαμογελάσει"
+  },
+  "future": {
+   "en": "he will smile",
+   "gr": "αυτός θα χαμογελάσει"
+  },
+  "participle": {
+   "en": "smiled",
+   "gr": "έχει χαμογελάσει"
+  }
+ },
+ {
+  "id": "a1:490",
+  "infinitive": {
+   "en": "smoke",
+   "gr": "καπνίζω"
+  },
+  "present": {
+   "en": "I smoke · he smokes",
+   "gr": "εγώ καπνίζω · αυτός καπνίζει"
+  },
+  "continuous": {
+   "en": "he is smoking",
+   "gr": "αυτός τώρα καπνίζει"
+  },
+  "past": {
+   "en": "he smoked",
+   "gr": "αυτός κάπνισε"
+  },
+  "perfect": {
+   "en": "he has smoked",
+   "gr": "αυτός έχει καπνίσει"
+  },
+  "future": {
+   "en": "he will smoke",
+   "gr": "αυτός θα καπνίσει"
+  },
+  "participle": {
+   "en": "smoked",
+   "gr": "καπνισμένος"
+  }
+ },
+ {
+  "id": "a1:518",
+  "infinitive": {
+   "en": "snow",
+   "gr": "χιονίζει"
+  },
+  "present": {
+   "en": "it snows",
+   "gr": "χιονίζει"
+  },
+  "continuous": {
+   "en": "it is snowing",
+   "gr": "τώρα χιονίζει"
+  },
+  "past": {
+   "en": "it snowed",
+   "gr": "χιόνισε"
+  },
+  "perfect": {
+   "en": "it has snowed",
+   "gr": "έχει χιονίσει"
+  },
+  "future": {
+   "en": "it will snow",
+   "gr": "θα χιονίσει"
+  },
+  "participle": {
+   "en": "snowed",
+   "gr": "έχει χιονίσει"
+  }
+ },
+ {
+  "id": "a1:14",
+  "infinitive": {
+   "en": "start",
+   "gr": "αρχίζω • ξεκινώ"
+  },
+  "present": {
+   "en": "I start · he starts",
+   "gr": "εγώ αρχίζω · αυτός αρχίζει"
+  },
+  "continuous": {
+   "en": "he is starting",
+   "gr": "αυτός τώρα αρχίζει"
+  },
+  "past": {
+   "en": "he started",
+   "gr": "αυτός άρχισε"
+  },
+  "perfect": {
+   "en": "he has started",
+   "gr": "αυτός έχει αρχίσει"
+  },
+  "future": {
+   "en": "he will start",
+   "gr": "αυτός θα αρχίσει"
+  },
+  "participle": {
+   "en": "started",
+   "gr": "έχει αρχίσει"
+  }
+ },
+ {
+  "id": "a1:101",
+  "infinitive": {
+   "en": "stay",
+   "gr": "μένω"
+  },
+  "present": {
+   "en": "I stay · he stays",
+   "gr": "εγώ μένω · αυτός μένει"
+  },
+  "continuous": {
+   "en": "he is staying",
+   "gr": "αυτός τώρα μένει"
+  },
+  "past": {
+   "en": "he stayed",
+   "gr": "αυτός έμεινε"
+  },
+  "perfect": {
+   "en": "he has stayed",
+   "gr": "αυτός έχει μείνει"
+  },
+  "future": {
+   "en": "he will stay",
+   "gr": "αυτός θα μείνει"
+  },
+  "participle": {
+   "en": "stayed",
+   "gr": "έχει μείνει"
+  }
+ },
+ {
+  "id": "a1:31",
+  "infinitive": {
+   "en": "stop",
+   "gr": "σταματώ"
+  },
+  "present": {
+   "en": "I stop · he stops",
+   "gr": "εγώ σταματώ · αυτός σταματά"
+  },
+  "continuous": {
+   "en": "he is stopping",
+   "gr": "αυτός τώρα σταματά"
+  },
+  "past": {
+   "en": "he stopped",
+   "gr": "αυτός σταμάτησε"
+  },
+  "perfect": {
+   "en": "he has stopped",
+   "gr": "αυτός έχει σταματήσει"
+  },
+  "future": {
+   "en": "he will stop",
+   "gr": "αυτός θα σταματήσει"
+  },
+  "participle": {
+   "en": "stopped",
+   "gr": "σταματημένος"
+  }
+ },
+ {
+  "id": "a2:1405",
+  "infinitive": {
+   "en": "study",
+   "gr": "σπουδάζω • μελετώ"
+  },
+  "present": {
+   "en": "I study · he studies",
+   "gr": "εγώ σπουδάζω · αυτός σπουδάζει"
+  },
+  "continuous": {
+   "en": "he is studying",
+   "gr": "αυτός τώρα σπουδάζει"
+  },
+  "past": {
+   "en": "he studied",
+   "gr": "αυτός σπούδασε"
+  },
+  "perfect": {
+   "en": "he has studied",
+   "gr": "αυτός έχει σπουδάσει"
+  },
+  "future": {
+   "en": "he will study",
+   "gr": "αυτός θα σπουδάσει"
+  },
+  "participle": {
+   "en": "studied",
+   "gr": "έχει σπουδάσει"
+  }
+ },
+ {
+  "id": "a1:492",
+  "infinitive": {
+   "en": "talk",
+   "gr": "μιλώ"
+  },
+  "present": {
+   "en": "I talk · he talks",
+   "gr": "εγώ μιλώ · αυτός μιλά"
+  },
+  "continuous": {
+   "en": "he is talking",
+   "gr": "αυτός τώρα μιλά"
+  },
+  "past": {
+   "en": "he talked",
+   "gr": "αυτός μίλησε"
+  },
+  "perfect": {
+   "en": "he has talked",
+   "gr": "αυτός έχει μιλήσει"
+  },
+  "future": {
+   "en": "he will talk",
+   "gr": "αυτός θα μιλήσει"
+  },
+  "participle": {
+   "en": "talked",
+   "gr": "έχει μιλήσει"
+  }
+ },
+ {
+  "id": "a1:515",
+  "infinitive": {
+   "en": "taste",
+   "gr": "δοκιμάζω • έχω γεύση"
+  },
+  "present": {
+   "en": "I taste · he tastes",
+   "gr": "εγώ δοκιμάζω · αυτός δοκιμάζει"
+  },
+  "continuous": {
+   "en": "he is tasting",
+   "gr": "αυτός τώρα δοκιμάζει"
+  },
+  "past": {
+   "en": "he tasted",
+   "gr": "αυτός δοκίμασε"
+  },
+  "perfect": {
+   "en": "he has tasted",
+   "gr": "αυτός έχει δοκιμάσει"
+  },
+  "future": {
+   "en": "he will taste",
+   "gr": "αυτός θα δοκιμάσει"
+  },
+  "participle": {
+   "en": "tasted",
+   "gr": "δοκιμασμένος"
+  }
+ },
+ {
+  "id": "a1:127",
+  "infinitive": {
+   "en": "thank",
+   "gr": "ευχαριστώ"
+  },
+  "present": {
+   "en": "I thank · he thanks",
+   "gr": "εγώ ευχαριστώ · αυτός ευχαριστεί"
+  },
+  "continuous": {
+   "en": "he is thanking",
+   "gr": "αυτός τώρα ευχαριστεί"
+  },
+  "past": {
+   "en": "he thanked",
+   "gr": "αυτός ευχαρίστησε"
+  },
+  "perfect": {
+   "en": "he has thanked",
+   "gr": "αυτός έχει ευχαριστήσει"
+  },
+  "future": {
+   "en": "he will thank",
+   "gr": "αυτός θα ευχαριστήσει"
+  },
+  "participle": {
+   "en": "thanked",
+   "gr": "έχει ευχαριστήσει"
+  }
+ },
+ {
+  "id": "a2:1148",
+  "infinitive": {
+   "en": "travel",
+   "gr": "ταξιδεύω"
+  },
+  "present": {
+   "en": "I travel · he travels",
+   "gr": "εγώ ταξιδεύω · αυτός ταξιδεύει"
+  },
+  "continuous": {
+   "en": "he is travelling",
+   "gr": "αυτός τώρα ταξιδεύει"
+  },
+  "past": {
+   "en": "he travelled",
+   "gr": "αυτός ταξίδεψε"
+  },
+  "perfect": {
+   "en": "he has travelled",
+   "gr": "αυτός έχει ταξιδέψει"
+  },
+  "future": {
+   "en": "he will travel",
+   "gr": "αυτός θα ταξιδέψει"
+  },
+  "participle": {
+   "en": "travelled",
+   "gr": "έχει ταξιδέψει"
+  }
+ },
+ {
+  "id": "a1:622",
+  "infinitive": {
+   "en": "try",
+   "gr": "προσπαθώ"
+  },
+  "present": {
+   "en": "I try · he tries",
+   "gr": "εγώ προσπαθώ · αυτός προσπαθεί"
+  },
+  "continuous": {
+   "en": "he is trying",
+   "gr": "αυτός τώρα προσπαθεί"
+  },
+  "past": {
+   "en": "he tried",
+   "gr": "αυτός προσπάθησε"
+  },
+  "perfect": {
+   "en": "he has tried",
+   "gr": "αυτός έχει προσπαθήσει"
+  },
+  "future": {
+   "en": "he will try",
+   "gr": "αυτός θα προσπαθήσει"
+  },
+  "participle": {
+   "en": "tried",
+   "gr": "έχει προσπαθήσει"
+  }
+ },
+ {
+  "id": "a1:83",
+  "infinitive": {
+   "en": "use",
+   "gr": "χρησιμοποιώ"
+  },
+  "present": {
+   "en": "I use · he uses",
+   "gr": "εγώ χρησιμοποιώ · αυτός χρησιμοποιεί"
+  },
+  "continuous": {
+   "en": "he is using",
+   "gr": "αυτός τώρα χρησιμοποιεί"
+  },
+  "past": {
+   "en": "he used",
+   "gr": "αυτός χρησιμοποίησε"
+  },
+  "perfect": {
+   "en": "he has used",
+   "gr": "αυτός έχει χρησιμοποιήσει"
+  },
+  "future": {
+   "en": "he will use",
+   "gr": "αυτός θα χρησιμοποιήσει"
+  },
+  "participle": {
+   "en": "used",
+   "gr": "χρησιμοποιημένος"
+  }
+ },
+ {
+  "id": "a1:89",
+  "infinitive": {
+   "en": "visit",
+   "gr": "επισκέπτομαι"
+  },
+  "present": {
+   "en": "I visit · he visits",
+   "gr": "εγώ επισκέπτομαι · αυτός επισκέπτεται"
+  },
+  "continuous": {
+   "en": "he is visiting",
+   "gr": "αυτός τώρα επισκέπτεται"
+  },
+  "past": {
+   "en": "he visited",
+   "gr": "αυτός επισκέφτηκε"
+  },
+  "perfect": {
+   "en": "he has visited",
+   "gr": "αυτός έχει επισκεφτεί"
+  },
+  "future": {
+   "en": "he will visit",
+   "gr": "αυτός θα επισκεφτεί"
+  },
+  "participle": {
+   "en": "visited",
+   "gr": "έχει επισκεφτεί"
+  }
+ },
+ {
+  "id": "a1:642",
+  "infinitive": {
+   "en": "wait",
+   "gr": "περιμένω"
+  },
+  "present": {
+   "en": "I wait · he waits",
+   "gr": "εγώ περιμένω · αυτός περιμένει"
+  },
+  "continuous": {
+   "en": "he is waiting",
+   "gr": "αυτός τώρα περιμένει"
+  },
+  "past": {
+   "en": "he waited",
+   "gr": "αυτός περίμενε"
+  },
+  "perfect": {
+   "en": "he has waited",
+   "gr": "αυτός έχει περιμένει"
+  },
+  "future": {
+   "en": "he will wait",
+   "gr": "αυτός θα περιμένει"
+  },
+  "participle": {
+   "en": "waited",
+   "gr": "έχει περιμένει"
+  }
+ },
+ {
+  "id": "a1:413",
+  "infinitive": {
+   "en": "want",
+   "gr": "θέλω"
+  },
+  "present": {
+   "en": "I want · he wants",
+   "gr": "εγώ θέλω · αυτός θέλει"
+  },
+  "continuous": {
+   "en": "",
+   "gr": ""
+  },
+  "past": {
+   "en": "he wanted",
+   "gr": "αυτός ήθελε"
+  },
+  "perfect": {
+   "en": "he has wanted",
+   "gr": "αυτός έχει θελήσει"
+  },
+  "future": {
+   "en": "he will want",
+   "gr": "αυτός θα θέλει"
+  },
+  "participle": {
+   "en": "wanted",
+   "gr": "έχει θελήσει"
+  }
+ },
+ {
+  "id": "a1:645",
+  "infinitive": {
+   "en": "wash",
+   "gr": "πλένω"
+  },
+  "present": {
+   "en": "I wash · he washes",
+   "gr": "εγώ πλένω · αυτός πλένει"
+  },
+  "continuous": {
+   "en": "he is washing",
+   "gr": "αυτός τώρα πλένει"
+  },
+  "past": {
+   "en": "he washed",
+   "gr": "αυτός έπλυνε"
+  },
+  "perfect": {
+   "en": "he has washed",
+   "gr": "αυτός έχει πλύνει"
+  },
+  "future": {
+   "en": "he will wash",
+   "gr": "αυτός θα πλύνει"
+  },
+  "participle": {
+   "en": "washed",
+   "gr": "πλυμένος"
+  }
+ },
+ {
+  "id": "a1:43",
+  "infinitive": {
+   "en": "work",
+   "gr": "δουλεύω • εργάζομαι"
+  },
+  "present": {
+   "en": "I work · he works",
+   "gr": "εγώ δουλεύω · αυτός δουλεύει"
+  },
+  "continuous": {
+   "en": "he is working",
+   "gr": "αυτός τώρα δουλεύει"
+  },
+  "past": {
+   "en": "he worked",
+   "gr": "αυτός δούλεψε"
+  },
+  "perfect": {
+   "en": "he has worked",
+   "gr": "αυτός έχει δουλέψει"
+  },
+  "future": {
+   "en": "he will work",
+   "gr": "αυτός θα δουλέψει"
+  },
+  "participle": {
+   "en": "worked",
+   "gr": "έχει δουλέψει"
+  }
+ }
+]
