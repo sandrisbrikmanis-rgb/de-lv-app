@@ -11,10 +11,10 @@ open(f'{o}/teikumi.txt','w').write(''.join(f"{i}|{r['en']}|TAGAD: {S[i][col]}|LV
 js=f"const fs=require('fs'),vm=require('vm');const c=vm.createContext({{window:{{}}}});vm.runInContext(fs.readFileSync('{W}/pap/data/{'' if l=='de' else l+'/'}verbs.js','utf8').replace(/\\bconst /g,'var '),c);console.log(JSON.stringify(c.VERB_ENTRIES))"
 V={v['infinitiv']['de']:v for v in json.loads(subprocess.run(['node','-e',js],capture_output=True,text=True).stdout)}
 k0='de' if l=='de' else None
-G={r['id']:r['glosa'] for r in rd(f'{E}/lang/lv/vardi.tsv')}; T={r['id']:r for r in rd(f'{W}/glosses.tsv')}; L={r['id']:r for r in rd(f'{E}/lang/lv/verbi.tsv')}; F=['present','continuous','past','perfect','future','participle']; m=0
+G={r['id']:r['glosa'] for r in rd(f'{E}/lang/lv/vardi.tsv')}; T={r['id']:r for r in rd(f'{W}/glosses.tsv')}; L=rd(f'{E}/lang/lv/verbi.tsv'); F=['present','continuous','past','perfect','future','participle']; m=0
 with open(f'{o}/verbi.txt','w') as f:
-    for r in rd(f'{E}/verbs/verbs-en.tsv'):
+    for r,lv in zip(rd(f'{E}/verbs/verbs-en.tsv'),L):
         v=V.get(r['de']); m+=bool(v)
         g=[(x.get(l) or x.get('lv') or '') if l!='de' else x['de'] for x in v.values()] if v else []
-        f.write('|'.join([r['id'],r['infinitive']]+[r[k] or '(nav)' for k in F]+['TAGAD: '+T[r['id']]['de_gl' if l=='de' else l],'LV: '+' ; '.join([L[r['id']]['infinitive']]+[L[r['id']][k] for k in F])]+(['VĀCU KURSĀ: '+' ; '.join(g)] if g else []))+'\n')
+        f.write('|'.join([r['id'],r['infinitive']]+[r[k] or '(nav)' for k in F]+['TAGAD: '+T[r['id']]['de_gl' if l=='de' else l],'LV: '+' ; '.join([lv['infinitive']]+[lv[k] for k in F])]+(['VĀCU KURSĀ: '+' ; '.join(g)] if g else []))+'\n')
 print(l,'verbi ar gatavām formām',m)
