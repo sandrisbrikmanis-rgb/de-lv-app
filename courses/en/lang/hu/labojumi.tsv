@@ -13,6 +13,7 @@ a1:134	a • az (határozott névelő)	P	angļu valodā nav dzimtes; bibl. en th
 a1:149	te • ti • ön	A	you = arī daudzskaitlis un pieklājības forma; bibl. te, ti, ön
 a1:167	az	N	ő = viņš/viņa, it par lietu = az; bibl. en it = az, ez
 a1:169	valami	N	egy kicsit = mazliet, something to nenozīmē; bibl. valami = something
+a1:172	megy (járművel) • vezet	2S	go = pārvietoties ar transportu, pamatvārds megy (vardi.tsv: megy = braukt, go by); utazik vairāk = ceļot (travel); bibl. megy = to go, travel (on foot or by any vehicle)
 a1:184	zsíros	N	kövér = resns, šeit par taukainu ēdienu; bibl. zsíros = fatty
 a1:187	talál • megtalál • tart (valamilyennek)	P	gondol = domāt; „uzskatīt par” = tart; bibl. „Unalmasnak tartom” = find
 a1:198	nő	N	feleség = wife (a1:727); bibl. W: nő
@@ -48,6 +49,7 @@ a1:711	külföldön • külföldre	P	abroad ir apstākļa vārds, külföld = �
 a1:716	kisbaba • csecsemő	A	baby ikdienā = kisbaba; bibl. kisbaba = baby
 a1:733	jegy	P	menetjegy = tikai braukšanas biļete; bibl. en ticket = jegy
 a1:736	finn	P	Finn nešķiro dzimti, „finn férfi” = soms vīrietis; bibl. finn = Finn (person)
+a1:755	vele megy • velünk jön	2S	velünk jön = tikai „nāk mums līdzi”; come along = arī iet līdzi kādam citam; bibl. frāzes nav, pēc valodas izjūtas
 a2:13	bezár (kulccsal) • lezár	N	megköt un befejez = noslēgt līgumu, pabeigt; bibl. en lock = bezár, lezár = secure
 a2:16	letesz • elzár • kikapcsol	P	gāzi, ūdeni noslēdz = elzár, leállít = apturēt; bibl. elzár = cut off
 a2:17	leolvaszt • kiolvaszt	A	ēdienu atkausē = kiolvaszt; bibl. kiolvaszt = thaw, defrost
@@ -73,12 +75,14 @@ a2:132	felvétel	N	fénykép = foto; felvétel sedz abus angļu vārdus; bibl. f
 a2:139	szólít • megnyit (adatokat)	N	felhív = zvanīt vai aicināt, šeit izsaukt vārdā un atvērt datus
 a2:147	megjelenik	N	fellép = uzstāties uz skatuves; bibl. en appear = megjelenik
 a2:151	felnevel	N	ugrat = ķircināt, bring up to nenozīmē
+a2:171	autózás • autós utazás	2S	autóút vispirms = ātrgaitas ceļš (expressway), var sajaukt ar a2:170 autópálya; bibl. autóút 1. expressway, 3. driving (journey by car); „autós utazás” bibliotēkā nav pārbaudīts
 a2:193	szalag • zsinór	P	kötelék = saite (pārnestā nozīmē); bibl. en string = zsinór
 a2:211	bögre	N	pohár = glass (a1:241)
 a2:221	megtart	N	megjegyez = iegaumēt
 a2:261	pillantás • tekintet	P	kilátás = skats (ainava); bibl. en look = pillantás, tekintet
 a2:276	kölcsönkér	N	kölcsönad = lend; bibl. kölcsönkér = borrow
 a2:285	szófogadó • engedelmes	P	jó = labs; bibl. en obedient = engedelmes, szófogadó
+a2:294	cipó • vekni	2S	kenyércipó vārdnīcā nav, cipó = tikai apaļš kukulis, garenais = vekni; bibl. cipó = small round loaf, vekni = loaf (elongated)
 a2:304	büfé • önkiszolgáló étterem	P	kávézó = café (a1:121); bibl. en cafeteria = önkiszolgáló étterem, büfé
 a2:315	jelen • emellett	R	trūka „in addition”; bibl. emellett = in addition
 a2:318	érte • cserébe	P	viszont = turpretim, azért = tāpēc; bibl. en in return = cserébe
@@ -91,7 +95,7 @@ a2:363	sötét	N	homályos = neskaidrs; W: sötét
 a2:389	becsomagol • beburkol	A	trūka „ietīt” (put round); HU meklet: beburkol = envelop, cover, DUBL
 a2:394	felszáll • beszáll	R	get on (autobusā, vilcienā) = felszáll, get in (auto) = beszáll; HU vardi.tsv
 a2:397	egyetértő	P	bija darbības vārds „egyetért” un „rendben” (labi); vajag īpašības vārdu; HU meklet, DUBL
-a2:402	fagylaltos jegeskávé	P!	„jegeskávé” vārdnīcā = iced coffee; te kafija ar saldējumu
+a2:402	jegeskávé fagylalttal	2S	vārds „fagylaltos” nav ne Hunspell, ne vārdnīcā; nozīme tā pati
 a2:416	vagy (… vagy …)	P	pirmā daļa no pāra either … or, citādi sakrīt ar „or”; HU meklet: vagy...vagy...
 a2:418	megtud • kiderít	P	„tapasztal” = pieredzēt; HU vardi.tsv, DUBL
 a2:423	felismer • rájön	R	„megért” = understand; realise = rájön; HU vardi.tsv
@@ -101,6 +105,7 @@ a2:523	örömet szerez	N	„örül” = pats priecājas; HU vardi.tsv
 a2:548	gyalogút	N	„járda” = ietve (pavement)
 a2:551	folyosó • fogás (étkezésnél)	N	„járás” = gaita; fogás precizēts, jo nozīmē arī tvērienu
 a2:553	egyáltalán • főtt (étel)	P	trūka „cooked”; „egészen” = pavisam; HU meklet: főtt = cooked
+a2:559	keksz • aprósütemény	2S	biscuits = keksz, tagad šī vārda trūkst; HU vardi.tsv: keksz = biscuit
 a2:570	szemben	N	„iránt”, „képest” ir vācu gegenüber nozīmes
 a2:580	étel • bíróság	R	trūka „tiesa”; HU meklet: bíróság = court
 a2:589	különálló • külön	P	īpašības vārds + apstākļa vārds; HU meklet: különálló = separate
@@ -123,6 +128,7 @@ a2:758	kancsó • korsó	P	„kanna” galvenokārt kanna, jug = kancsó; HU me
 a2:761	baseballsapka • siltes sapka	P	„sapka” = jebkura cepure; HU meklet: baseball cap
 a2:762	törött • elromlott	A	trūka „salauzts, saplēsts”; HU vardi.tsv
 a2:763	eltörik • eltör • elromlik	A	trūka galvenās nozīmes salūzt, salauzt; HU vardi.tsv
+a2:764	karamella • karamell	2S	ŠAUBA: toffee (košļājama konfekte) = karamella, dedzināta cukura caramel = karamell; HU meklet: karamell = caramel; „karamella” un „tejkaramella” ir tikai Hunspell
 a2:766	kártya	N	„térkép” = karte (map)
 a2:770	sajttorta • túrótorta	P	cheesecake = sajttorta; HU meklet
 a2:795	gyerekműsor	N	„gyermekrádió” = bērnu radio
@@ -132,9 +138,11 @@ a2:854	rövid • alacsony	A	trūka „maza auguma”; HU meklet: alacsony = sho
 a2:877	kölcsönad	N	„kölcsönkér” = aizņemties (borrow)
 a2:898	laza	N	„szabad”, „mi történik” ir vācu los nozīmes
 a2:899	elindul (autóval)	P	„elindul” viens pats = doties ceļā jebkā
+a2:904	vágy	2S	desire = vágy; „kedv” galvenokārt garastāvoklis, patika (vācu Lust); HU meklet: vágy = desire, longing
 a2:924	orvostudomány	N	te zinātne, „orvosság” = zāles
 a2:928	többnyire • főként	P	„leggyakrabban” = visbiežāk; HU vārdi jau failā
 a2:943	alkalmazott • munkatárs	P	darbinieks; „munkatárs” ir arī kolēģis; HU meklet: alkalmazott = employee
+a2:950	eszköz • mód	2S	„szer” mūsdienās = viela, zāles; te paņēmiens, veids, kā ko izdarīt; HU meklet: mód = way, means; szer = agent, remedy
 a2:959	havi	N	„havonta” ir apstākļa vārds
 a2:977	átgondol • végiggondol	P	„gondolkodik” = domāt; HU meklet: think over
 a2:995	nevezetesen • mégpedig	P	„ugyanis” = jo; HU meklet: namely
@@ -142,8 +150,10 @@ a2:1005	háló	N	„hálózat” = datortīkls, te nav
 a2:1023	azonnal • egy pillanat alatt	A	trūka galvenā vārda; HU meklet: instantly = azonnal
 a2:1035	kályha	N	„sütő” = cepeškrāsns, te apkures krāsns
 a2:1051	csomagolás	N	„csomag” = paka
+a2:1105	privát • személyes	2S	„magán” kā patstāvīgs īpašības vārds novecojis, mūsdienās tikai salikteņos (magán-); HU meklet: magán [adj] archaic, privát = private, personal
 a2:1113	takarító • takarítónő	P	angļu vārds nav tikai par sievieti; HU vardi.tsv
 a2:1117	nyugta • blokk	A	trūka „kases čeks”; HU vardi.tsv: blokk = receipt
+a2:1126	rejtvény • találós kérdés	2S	„talány” grāmatisks, drīzāk noslēpums; mīkla, ko uzdod = találós kérdés; HU meklet: talány = mystery (literary), találós kérdés = conundrum (riddle)
 a2:1129	hely • tér	P	„helyiség” = istaba, telpa mājā; space = hely, tér
 a2:1141	birodalom • királyság	N	„ország” = valsts
 a2:1142	elég • odaad	P	„nyújt” = stiept, sniegt; pass = odaad; HU vardi.tsv
@@ -158,6 +168,7 @@ a2:1324	még … is	P!	„sőt” = turklāt; even he = még ő is
 a2:1343	móka • szórakozás	N	„tréfa” = joks; HU meklet: szórakozás = fun
 a2:1358	öblít	N	„mosogat” = mazgāt traukus
 a2:1362	felszáll (repülőgép)	P	lidmašīna paceļas; HU vardi.tsv: felszáll = take off
+a2:1378	hely	2D	„állás” = amats, darbvieta (vācu Stelle nozīme); spot te tikai konkrēta vieta; HU meklet: állás = job, position
 a2:1381	kormányoz • irányít	P	stūrēt = kormányoz; HU meklet, DUBL
 a2:1386	stimmel • egyezik	N	„szavaz” = balsot
 a2:1404	harisnya	N	„zokni” = īsā zeķe (sock)
@@ -176,6 +187,7 @@ a2:1474	fejkendő	P	„kendő” = jebkurš lakats; HU meklet
 a2:1479	papírzacskó	P	„zacskó” = jebkurš maisiņš; HU meklet
 a2:1490	hiába	N	„ingyen” = bez maksas
 a2:1512	keres (pénzt)	N	„megérdemel” = pelnīt (deserve); keres precizēts, jo nozīmē arī meklēt
+a2:1518	követel	2D	„kér” = lūgt (ask); demand = stingri prasīt; HU vardi.tsv: követel = demand, kér = ask
 a2:1533	el (valami mellett) • elmúlt	P!	trūka „garām” (moving by)
 a2:1548	vasúti kocsi • vagon	N	„autó” = automašīna; te vagons
 a2:1551	miközben • míg	P	„alatt” ir postpozīcija, ne saiklis; HU vardi.tsv: miközben = while
@@ -231,12 +243,17 @@ b1:375	megszerez • beszerez	A	galvenais vārds; Vikiv. obtain
 b1:387	körülnéz • megtekint	A	trūka tiešās nozīmes; Vikiv. look around (inspect a building)
 b1:389	megszerez • beszerez	N	„elintéz” = nokārtot (vācu besorgen); Vikiv.
 b1:410	vállalat • cég	P	„üzem” = rūpnīca, cehs; Vikiv. company
+b1:415	dudor • púp	2D	„horpadás” = iespiedums (dent), pretējs izciļņam, te puns; vardi.tsv púp = bump; Vikiv. dent = horpadás
 b1:421	mozgat • mozog	P	„megindít” = iedarbināt/aizkustināt; arī kustēties; Vikiv. move
 b1:431	jelöl • jelent	P	„nevez” = saukt; Vikiv. denote
 b1:432	szakkifejezés • kifejezés	P	„elnevezés” = nosaukums; Vikiv. term
 b1:433	kap • beköltözik	R	trūka „move into”; „beszerez” = sagādāt; Vikiv.
+b1:438	Biblia	2D	Bībele kā Svētie Raksti ar lielo burtu; mazais „biblia” = rokasgrāmata vai svētā grāmata vispār; Vikiv. Biblia = the Bible
 b1:440	hajlít • görbít	N	„befordul” = iegriezties (ielā); Vikiv. bend
 b1:452	zavarba hoz • megszégyenít	P	galvenā nozīme samulsināt; bibl. vardi, Vikiv. embarrass
+b1:455	hólyag • vízhólyag	2D	„buborék” = burbulis (vācu Blase), nav tulzna; vardi.tsv vízhólyag = blister; Vikiv. blister
+b1:474	íj • ív	2S	secība kā angļu ierakstā (a bow • an arc); Vikiv. íj = bow (weapon), ív = arc
+b1:481	csónakkölcsönzés • csónakkölcsönző	2S	boat hire = noma (darbība), ne tikai firma; saskaņot ar b1:230 autókölcsönzés • autókölcsönző; rakstība Hunspell, vārdnīcā nav
 b1:488	ágazat • szektor	P	„szakma” = profesija; Vikiv. sector
 b1:514	kút	N	„szökőkút” = strūklaka
 b1:524	húsgombóc • fasírt	P	meatball = húsgombóc, „fasírt” = kotlete; Vikiv. meatball
@@ -252,6 +269,7 @@ b1:640	síkság	N	„szint” = līmenis (vācu Ebene)
 b1:647	inkább • helyesebben	N	„korábban” = agrāk (vācu eher); atšķiras no a2:884; Vikiv. rather (more precisely)
 b1:662	beleszámítva • beleértve	A!	cenā ieskaitīts; DUBL
 b1:667	mindegy	N	„egyforma” = vienāds; Vikiv. all the same
+b1:669	kocsifelhajtó • behajtó	2D	„bejárat” = ieeja (entrance), nav piebraucamais ceļš; vardi.tsv un Vikiv. kocsifelhajtó = drive (driveway)
 b1:682	utolér	N	„beszerez” = sagādāt (vācu einholen); Vikiv. catch up
 b1:688	egyéves • egynyári	R	trūka „annual” par augu; Vikiv. annual (of a plant)
 b1:700	berendezés • bútorzat	N	„intézmény” = iestāde; Vikiv. furniture
@@ -290,6 +308,7 @@ b1:951	felfal • zabál	P	„eszik” = ēst; Vikiv.
 b1:959	időben történő • időszerű	P!	„korai” = agrs; időszerű Vikiv. timely
 b1:973	ajándék • tehetség	P	„adomány” = ziedojums; Vikiv. gift
 b1:990	fogadó • vendéglő	P	„vendéglő” pirmkārt restorāns; Vikiv. inn = fogadó
+b1:1004	bokrok • bozót	2S	angļu vārds ir daudzskaitlī (krūmi), „bokor” = viens krūms, „bozót” = biezoknis; Vikiv. bokor = bush, bozót = thicket
 b1:1007	tömeg • tolongás	P	„tolongás” = drūzmēšanās; Vikiv. crowd = tömeg
 b1:1019	fagyasztórekesz	N	„mélyhűtő” = atsevišķa saldētava
 b1:1025	jelenleg • most	F	„jelenlegi” ir īpašības vārds
@@ -366,15 +385,19 @@ b1:1745	agyag	N	„vályog” = kleķis (māli ar salmiem)
 b1:1747	tanítás • tanoncidő	R!	trūka „apprenticeship”; „tanulság” = mācība no stāsta
 b1:1757	póráz	N	„kötél” = virve
 b1:1759	vászon • vitorlavászon	P	„vetítővászon” = kino ekrāns; enWikt canvas
+b1:1797	sors	2S	„sorsjegy” ir loterijas biļete, nevis loze; „sors” sedz abas nozīmes (sorsot húz = vilkt lozes; liktenis); vardi.tsv (lot = sors), enWikt
 b1:1823	ingatlanügynök • bróker	R	„ügynök” viens pats = jebkurš aģents; enWikt
+b1:1830	nélkülöz • híján van	2S	lack (v) = kādam kaut kā nav; „hiányzik” = trūkt, nebūt klāt (teikuma priekšmets ir trūkstošā lieta, arī „ilgoties”); enWikt nélkülöz = to lack
 b1:1858	ismételt • többszöri	P	„többszörös” = daudzkārtējs, „többször” ir apstākļa vārds; enWikt
 b1:1867	emberséges • humánus	P	„emberi” = tikai „cilvēka”; enWikt humane
 b1:1870	szakkiállítás • vásár	N	„mise” = dievkalpojums; enWikt trade fair
 b1:1877	bánya	N	„akna” = sprāgstviela, NOZĪME to izslēdz
+b1:1879	szánalmas • nyomorúságos	2S	pitiful = žēlumu vai nicinājumu izraisošs → szánalmas; „pocsék” = draņķīgs (rotten); enWikt, vardi.tsv
 b1:1890	zaklatás • megfélemlítés • lelki terror	P	bullying ne tikai darbā; enWikt
 b1:1931	kagylóhéj • kagyló	P	tukšs gliemežvāks = kagylóhéj; enWikt seashell
 b1:1960	altatás • érzéstelenítés • narkózis	A	anaesthesia parastā nozīme; enWikt
 b1:1965	többletköltségek • járulékos költségek	P!	„rezsi” = komunālie maksājumi
+b1:1971	hajlik (valamire)	2S	1. palīga šauba: „hajlik” der (enWikt: to tend, incline, -ra/-re), bet viens pats vispirms = liekties; „hajlamos” ir īpašības vārds, tāpēc labāk precizējums iekavās
 b1:1992	nehézség • nélkülözés	P	„szükség” = vajadzība; enWikt
 b1:2001	haszontalan • hiábavaló	A	arī „in vain”; enWikt
 b1:2015	nyilvánvaló	F	bija apstākļa vārdi, vajag īpašības vārdu; enWikt evident
@@ -400,6 +423,7 @@ b1:2261	dörzsöl • dörgöl	N	„reszel” = rīvēt, vīlēt; enWikt rub
 b1:2277	lovaglás	P	„lovassport” = jāšanas sports; enWikt horseriding
 b1:2284	rektor	N	„igazgató” = skolas direktors, angļu rector te nav
 b1:2289	gyors motorcsónak	P!	„versenycsónak” = sacīkšu (airu) laiva; vienvārda atbilstība nav atrasta
+b1:2306	irányít • céloz	2S	„direct • aim”: „igazít” = pielāgot, sakārtot; aim = céloz; vardi.tsv, enWikt
 b1:2315	küzdelem • harc	P	birkózás (cīkstēšanās) nav galvenā nozīme; no angļu struggle/fight, HU vardi
 b1:2316	birkózómérkőzés	P!	birkózás = cīņas sports, te viena sacensība; Hunspell ir, birkózás un mérkőzés vārdnīcā
 b1:2318	ereszcsatorna • csatorna	P	vályú = sile, ne notekrene; no_en gutter: ereszcsatorna
@@ -452,6 +476,7 @@ b1:2664	nyújt • feszít	P	trūka galvenās nozīmes „padarīt garāku”; n
 b1:2683	repertoár	N	műsorterv = programmas plāns; no_en repertoire: repertoár
 b1:2688	szálka • szilánk	A	koka skabarga = szálka; no_en splinter: szálka, szilánk
 b1:2691	sportközvetítések • sportműsorok	F!	angļu daudzskaitlis; broadcast = közvetítés; Hunspell ir
+b1:2694	rendelési idő • fogadóóra	2S	domāts ārsta pieņemšanas laiks, tāpēc rendelési idő pirmais (fogadóóra vairāk skolotājam, iestādei); vārdnīca rendelés = consulting hours, no_en office hours: fogadóóra
 b1:2695	rendelő	N	fogadószoba = pieņemamā istaba; vārdnīca rendelő = consulting room
 b1:2699	huszár (sakkfigura)	P	huszár vispirms = huzārs; no_en knight (chess piece): huszár
 b1:2700	fecskendő	N	injekció = injekcija, ne šļirce; no_en syringe: fecskendő
@@ -494,7 +519,9 @@ b1:3013	nyugtalanság • zavargás	R	unrest = nemieri; no_en disorder, riot: za
 b1:3030	rossz idő • ítéletidő	P	vihar = vētra; no_en bad weather: rossz idő
 b1:3031	gyengélkedő • nincs jól	F	rosszul ir apstākļa vārds; no_en indisposed: gyengélkedő
 b1:3042	kötés • egyesület	R	trūka „association”; vārdnīca szövetség = egyesület (association)
+b1:3048	elhasznál • elfogyaszt	2S	„līdz nekas nepaliek” = elhasznál (vārdnīca: use up, exhaust); fogyaszt = consume, tas jau b1:3536; vārdnīca elfogyaszt = consume, use up
 b1:3084	áthelyez • átütemez	R	elhalaszt = tikai atlikt; no_en reschedule: átütemez
+b1:3101	elalszik (későn ébred) • átalszik	2S	pirmais angļu vārds oversleep = elalszik (vārdnīca 2. nozīme), bet bez precizējuma elalszik = iemigt; átalszik = sleep through (ir tikai Hunspell)
 b1:3105	bespájzol • felhalmoz	P	ellátja magát bez papildinājuma = nodrošina sevi; no_en hoard: bespájzol, felhalmoz
 b1:3107	megbotlik a nyelve	P!	elszólja magát = izpļāpāties; no_en slip of the tongue: nyelvbotlás, izteiciens nav vārdnīcā
 b1:3121	képvisel	N	helyettesít = aizvietot; no_en represent: képvisel
@@ -511,6 +538,7 @@ b1:3200	vízi sportok	F!	Hunspell „vízisport” NAV, „vízi sport” ir (no
 b1:3214	visszavonul • hátrál	P	enged = piekāpties, atļaut; HU vardi visszavonul = retreat
 b1:3217	megtagad • nem hajlandó	P	vonakodik = nelabprāt, vilcinās; no_en refuse: megtagad, nem hajlandó
 b1:3219	brandy • borpárlat	P!	konyak = konjaks; no_en brandy: borpárlat, brandy Hunspell ir
+b1:3223	térség • messzeség	2S	tágasság = plašums kā īpašība (vārdnīca: spaciousness, roominess), te plaša atklāta vieta; vārdnīca térség = open flat space, area
 b1:3228	világegyetem • univerzum	P	világűr = kosmoss (b1:3231); no_en universe: univerzum
 b1:3235	kanyar • fordulás	P	fordulat = pavērsiens; no_en turn (change of direction): kanyar
 b1:3237	mű • alkotás	P	gyár = rūpnīca (no vācu Werk); no_en work (artistic): alkotás
@@ -530,9 +558,14 @@ b1:3361	felvesz (pénzt)	P	felvesz bez precizējuma = uzvilkt, pacelt; LV tāpat
 b1:3362	megállapodik • megbeszél	P	megbeszél = pārrunāt; HU vardi megállapodik = agree
 b1:3389	állás • munkahely	A	job = állás; HU vardi állás = job
 b1:3392	felébred • felébreszt	A	arī pamodināt; no_en wake up: felébred, felébreszt
+b1:3395	külön • szét	2S	domāts „šķirti, attālumā”: HU vardi külön = apart; szét = uz dažādām pusēm (asunder)
+b1:3399	ideiglenes munkaerő • kisegítő	2S	1. palīga ŠAUBA: kisegítő = palīgdarbinieks (vārdnīca: auxiliary, temporary), pagaidu darbu skaidri pasaka ideiglenes; saliktais izteiciens vārdnīcā nav, Hunspell ir
+b1:3402	elegendő • elég (valamire)	2S	elég kā darbības vārds = sadegt (vārdnīca: burn up); te „pietiek”; elegendő = sufficient (vārdnīcā elég sinonīms)
 b1:3422	gondoskodik • vigyáz • gondoz	A	no_en look after: gondoskodik, vigyáz; LV tāpat
 b1:3425	üzemi tanács tagja	F!	saliktenis kopā ar „tag” pēc AkH būtu üzemitanács-tag; drošāk ar piederības formu; jāpārbauda helyesiras.mta.hu
 b1:3431	svédasztal • büfé	A	trūka pašapkalpošanās maltītes; vārdnīca svédasztal = Swedish-style buffet
+b1:3434	Bundesrat (Szövetségi Tanács)	2S	NOZĪME prasa paturēt nosaukumu; mainīt tikai kopā ar b1:3435; bibliotēkā nav
+b1:3435	Bundestag (német parlament)	2S	1. palīga ŠAUBA: NOZĪME prasa paturēt nosaukumu, Szövetségi Gyűlés der arī Bundesversammlung; bibliotēkā nav, apstiprinājuma nav
 b1:3459	megszabadul (valamitől) • ártalmatlanít	P	ártalmatlanít tikai bīstamiem atkritumiem; no_en dispose: megszabadul
 b1:3461	pihenés • kikapcsolódás • ellazulás	A!	trūka atslābināšanās; no_en ease (relaxation): kikapcsolódás; ellazulás DUBL un Hunspell
 b1:3462	növekedés • emelés	P	emelés = tikai apzināta celšana; no_en increase: növekedés
@@ -562,6 +595,7 @@ b1:3740	hatni kezd • hatályba lép	P!	sākt iedarboties, stāties spēkā; �
 b1:3755	nagyon dühös • őrjöngő	P	dühös jau ir „angry” (b1:3278); furious stiprāks; Vikiv. furious: őrjöngő
 b1:3768	igazolás • tanúsítvány • bizonyítvány	A	DUBL un LV; Vikiv. certificate: visi trīs
 b1:3780	felelős • illetékes	A	galvenā nozīme trūka; Vikiv. responsible: felelős
+b1:3787	éjszakázás	2S	(ŠAUBA) éjszakai szállás = naktsmītne (vieta), stay = nakšņošana; Vikiv. éjszakázik 2 = to overnight
 b2:9	aktus • irat	R	a document = irat; felvonás (lugas cēliens) šeit nav domāts; Vikiv. irat
 b2:17	megemlít • idéz	N	vezet (vadīt) ir tikai vācu anführen; Vikiv. idéz = to quote, to cite
 b2:19	fellép (valami ellen)	P	érint = attiecas, nekitámad = metas virsū; Vikiv. fellép … ellen = take steps against
@@ -572,6 +606,7 @@ b2:31	elrendelt	N	elrendezett = sakārtots; domāts pavēlēts
 b2:35	visszautasít • elutasít	P	kosarat kap = saņemt kurvīti (pretējā puse); Vikiv. turn down
 b2:36	lebeszél	N	eltérít = novirzīt, nolaupīt; Vikiv. dissuade: lebeszél
 b2:42	elküld • felad (küldeményt)	N	kiszolgál, lekezel ir tikai vācu abfertigen; Vikiv. dispatch: elküld, feladás
+b2:49	lehallgat • poloskát helyez el	2S	otrais vārds „bug” (paslēpt mikrofonu) nav segts, lehallgat = tikai noklausīties; Vikiv. bug: poloska (3. nozīme); frāze bibliotēkā nav atrasta
 b2:59	levág	N	visszaver, elutasít ir tikai vācu abschlagen; Vikiv. levág = lop, cut off
 b2:62	átirat • leirat	N	másolat = kopija; Vikiv. transcript: átirat, leirat
 b2:69	lezuhanás • karambol	A	arī auto avārija; Vikiv. crash: karambol
@@ -669,6 +704,7 @@ b2:828	marószerszám • maró	N	marós = frēzētājs (cilvēks); Vikiv. milli
 b2:830	persze • azonban	R	though trūka; Vikiv. azonban = however
 b2:834	idegen föld • külföld	P	idegenség = svešatnība (īpašība); Vikiv. külföld
 b2:837	azonnali hatállyal • felmondási idő nélkül	F!	apstākļa vārds, ne īpašības vārds; „azonnali hatállyal” kā frāze nav atrasta bibliotēkā
+b2:839	a fagy beállta	2S	(ŠAUBA) hidegbetörés = aukstuma iebrukums (cold snap), vārda „fagy” trūkst; Vikiv. frost: fagy; pati frāze bibliotēkā nav atrasta
 b2:841	eredménytelen • hiábavaló	P	terméketlen = neauglīgs; Vikiv. hiábavaló = vain, futile
 b2:843	eleget tesz (valaminek) • engedelmeskedik	P	alkalmazkodik = pielāgoties, enged = piekāpties, atļaut; Vikiv. eleget tesz = to comply with
 b2:862	kelendő • keresett	P	szokásos = parasts; Vikiv. keresett = in demand
@@ -687,7 +723,9 @@ b2:959	intuíció • megérzés	P	érzék = maņa, izjūta; Vikiv. intuition: i
 b2:971	erőszakkal	F	apstākļa vārds; erőszakos = varmācīgs; mūsu vārdi: erőszakkal
 b2:976	mesterség • szakma	N	vállalkozás = uzņēmums, ipar = rūpniecība; Vikiv. trade: mesterség, szakma
 b2:999	végtag	N	láncszem = ķēdes posms; Vikiv. limb: végtag
+b2:1004	hőség • izzás	2D	parázs = kvēlojošas ogles (ember), tikai vācu Glut, ne „intense heat”; Vikiv. parázs = ember, heat: hőség; izzik = to glow
 b2:1039	alaprajz	N	vázlat = skice; Vikiv. floor plan: alaprajz
+b2:1043	pártfogolt • kegyenc	2S	kegyenc = minion, favourite (nievājošs), kedvenc = mīlulis; Vikiv. protégé: pártfogolt, védenc
 b2:1047	kedvesség • jóság • minőség	A	DUBL; Vikiv. kindness: kedvesség
 b2:1067	edz (fémet) • keményít	P	bez precizējuma edz = trenē (a2:1458); Vikiv. edz 3 = to temper metal
 b2:1069	főkötő • motorháztető	P	burkolat = segums, apdare; Vikiv. bonnet: abi
@@ -730,9 +768,11 @@ b2:1239	egyetemi oktató • előadó	N	lektor ungāriski = redaktors, recenzent
 b2:1246	simogat • cirógat	N	becéz = saukt mīļvārdiņā; Vikivārdnīca caress
 b2:1258	jelmondat • szlogen	P	jelszó = arī datora parole; Vikivārdnīca slogan
 b2:1278	lakoma	N	étkezés = parasta maltīte; Vikivārdnīca feast
+b2:1291	gépészet • gépgyártás	2S	mechanical engineering pirmkārt = nozare gépészet; gépgyártás = mašīnu ražošana, tāpēc otrais; Vikivārdnīca mechanical engineering = gépészet
 b2:1292	sminkes • maszkmester	A!	sminkes = vizāžists (modeļiem); tikai rakstība (Hunspell)
 b2:1319	kisebb • csekélyebb	N	kevésbé ir apstākļa vārds „mazāk”; Vikivārdnīca csekély
 b2:1333	beavatott	N	cinkos = līdzdalībnieks noziegumā; Vikivārdnīca in the know = beavatott
+b2:1336	döntő tényező	2S	trūkst „decisive” (izšķirošais); kails tényező = tikai „faktors”; bez avota (vārdu savienojums)
 b2:1340	nyugtalan • szorongó	P	nyugtalanító = satraucošs (lieta), te cilvēka sajūta; Vikivārdnīca
 b2:1343	tétlen	N	hiábavaló = veltīgs; Vikivārdnīca idle = tétlen
 b2:1348	utánnyomás	N	nyomaték = uzsvars; Hunspell
@@ -747,12 +787,15 @@ b2:1388	önvédelem • jogos önvédelem	A	vispārīgais vārds trūka; Vikivā
 b2:1389	hatékonyság • hatásfok	P	efficiency parasti = efektivitāte, hatásfok ir tehnisks; Vikivārdnīca efficiency
 b2:1398	reveláció • kinyilatkoztatás	A	kinyilatkoztatás ir tikai reliģisks; Vikivārdnīca epiphany = reveláció
 b2:1409	ellenzék • ellenállás	A	trūka „pretestība”; Vikivārdnīca resistance, mūsu vārds opposition = ellenállás
+b2:1411	szervátültetett beteg	2S	ŠAUBA: szervrecipiens nav nevienā avotā un ir šaurs termins; szervátültetett rakstība apstiprināta (Hunspell), nozīme vārdnīcā nav apstiprināta
 b2:1417	pontosan meghatároz • bemér	P	arī cēloni, ne tikai ar instrumentu; Vikivārdnīca identify = meghatároz
 b2:1434	katolikus pap • atya	R	szerzetes pap = mūks; trūka uzruna; Vikivārdnīca Father = atya
 b2:1437	ingázó forgalom	N	ingajárat = maršruta autobuss turp un atpakaļ; Vikivārdnīca ingázó = commuter
+b2:1452	próbaepizód • kísérleti adás	2S	episode = epizód; próbaadás = izmēģinājuma pārraide; Vikivārdnīca pilot (sample TV series episode) = próbaepizód
 b2:1459	bohózat	N	tréfa, durva tréfa = joks, ne luga; Hunspell
 b2:1462	formál • alakít • pénzt ver	P	kails „ver” = sist; galvenā nozīme pirmā; Vikivārdnīca formál
 b2:1463	tömör • velős	P	találó = trāpīgs; Vikivārdnīca succinct = velős, concise = tömör
+b2:1466	végrehajtó bizottság • elnökség	2S	jāsedz abi angļu vārdi: executive committee = végrehajtó bizottság (bez avota), presidium = elnökség (Vikivārdnīca)
 b2:1478	képesítést szerez • képesít	A	trūka „iegūt kvalifikāciju”, minősít = novērtēt; Vikivārdnīca qualify
 b2:1481	átlósan szemben • átellenben	P!	szemben = tieši pretī, trūka „slīpi”; átlósan: tikai rakstība (Hunspell)
 b2:1488	finomított • kifinomult	N	rafinált, ravasz = viltīgs; Vikivārdnīca refined
@@ -765,6 +808,7 @@ b2:1528	csökkenés • visszaesés	N	galvenais vārds pirmais, hanyatlás = pag
 b2:1547	felújít • nyereségessé tesz	P!	szanál ungāriski arī = nojaukt, likvidēt; nyereségessé tesz: tikai rakstība (Hunspell)
 b2:1562	éles eszű • éles elméjű	N	szellemes = asprātīgs jokos; Vikivārdnīca sharp-witted, shrewd = éles elméjű
 b2:1567	elválik (házastársától)	N	elválaszt = atdalīt; Vikivārdnīca divorce = elválik
+b2:1581	alva jár	2S	ŠAUBA: darbības vārdu raksta šķirti (alva + jár), kopā tikai alvajáró; Hunspell alvajár nav, alva ir; helyesiras.mta.hu nav pārbaudīts (bez tīkla)
 b2:1586	a lehető leggyorsabban • minél gyorsabban	P	haladéktalanul, sürgősen = nekavējoties, steidzami; Vikivārdnīca as quickly as possible
 b2:1591	kártérítés (fájdalomért) • fájdalomdíj	P	compensation ir plašāks vārds; Vikivārdnīca kártérítés = compensation
 b2:1599	nagyokat lép • lépdel	P!	trūka „plašiem soļiem”, halad = virzīties; nagyokat lép: tikai rakstība (Hunspell)
@@ -803,6 +847,7 @@ b2:1838	tartásdíj • eltartás	N	fenntartás = uzturēšana kārtībā, iebil
 b2:1841	alátét • irat	F	vienskaitlis: „a document”; Vikivārdnīca irat = document
 b2:1842	tartózkodik (valamitől)	P	elmulaszt = palaist garām, abbahagy = pārtraukt; Vikivārdnīca refrain from = tartózkodik
 b2:1845	rosszindulatú célzás • gyanúsítás	P	rágalom = apmelojums, te netiešs mājiens; Vikivārdnīca innuendo = célzás
+b2:1859	dús • buja	2S	lush par augiem = dús, buja; bőséges = bagātīgs, pietiekams (abundant); Vikivārdnīca buja = lush
 b2:1876	hígít • hígabbá tesz	N	vékonyít = padarīt plānāku (priekšmetu), gyengít = vājināt; Vikivārdnīca dilute, thin = hígít
 b2:1877	mélyen tisztel • nagyra becsül	N	megajándékoz = apdāvināt; Vikivārdnīca honor = tisztel
 b2:1881	örökül hagy • ráhagy	N	átörökít = nodot ģenētiski, iedzimtībā; Vikivārdnīca bequeath
@@ -890,7 +935,9 @@ b2:2532	amelyben • amiben	P	miközben = kamēr; in which = kurā; meklet: amel
 b2:2553	romlott • elkényeztetett (gyerek)	A	trūka „izlutināts”; meklet en spoilt: romlott, elkényeztetett
 b2:2554	menetelés • induló (zene)	A	trūka marša kā mūzikas; meklet en march: menetelés, induló
 b2:2568	elképzelhetetlen • felfoghatatlan	P	hihetetlen = neticams; meklet en inconceivable: abi
+b2:2575	erdőőr • vadőr	2S	vadőr = medību/dzīvnieku uzraugs (meklet: gamekeeper); domātā nozīme „forest or park guard” = erdőőr (meklet: erdőőr = forest ranger)
 b2:2584	bakkecske • kecskebak	P	bak = jebkura dzīvnieka tēviņš, arī steķi; meklet en billy goat: bakkecske
+b2:2593	ranch • farm	2S	kails farm = jebkura saimniecība (meklet: farm = tanya, gazdaság); ranch ungāriski ir pieņemts vārds tieši šai nozīmei; meklet: Hunspell „ranch” ir, nozīmes šķirkļa nav; W pie ranch dod farm
 b2:2597	fal • zabál	P	falatozik = našķoties, uzkost (pretējs); meklet en scoff: fal; zabál = gobble
 b2:2601	kiváló • előkelő	P	distinguished = ievērojams; meklet: kiváló = eminent
 b2:2602	kitűz (időpontot) • beütemez	P	precizēts; meklet en schedule: beütemez
@@ -898,8 +945,10 @@ b2:2631	hátralép • hátrál	P!	step back = paspert soli atpakaļ; hátralép
 b2:2640	elviszik (autóval) • együtt utazik (valakivel)	P	vele utazik = „ceļo ar viņu”; get a lift = kāds aizved; formas no elvisz, utazik
 b2:2647	kocsma • csárda	P	csárda ir tikai ungāru lauku krogs; meklet en tavern: kocsma, csárda
 b2:2663	meghall • megért	P	észrevesz = pamanīt; te sadzirdēt vai saprast; meklet: megért; meghall (mūsu vārds)
+b2:2667	jaj, istenem	2S	izsauksmes vārdu no uzrunas ungāru pieturzīmju normā atdala ar komatu; bibliotēkā savienojuma nav
 b2:2670	boldogul • megy a sora	P	kails megy = iet; meklet en fare: boldogul
 b2:2683	megért • kapcsol (beszélt nyelvben)	P	kails kapcsol = slēgt; meklet: megért = to understand
+b2:2687	lehajol • lebukik	2S	lebukik der (meklet: 2. to duck), bet sarunvalodā biežāk = iekrist, tikt pieķertam (3. to get busted), un tā pati glosa ir b2:2674; lehajol = pieliekties (mūsu vārdos pārbaudīts). b2:2674 atstāt lebukik
 b2:2701	főút • országút	P	autópálya = automaģistrāle (motorway); meklet en main road: főút, highway: országút
 b2:2723	masszív • tömör	R	otrais vārds solid = viengabala, ne dobs; meklet: tömör = solid
 b2:2725	elvisel • eltűr	P	kiáll = arī izvirzīties, iestāties; meklet: elvisel = to stand, tolerate
@@ -915,6 +964,7 @@ b2:2793	időkérés • szünet	P!	szünet = jebkurš pārtraukums; sporta time-
 b2:2801	függelék • melléklet	R	appendix = grāmatas pielikums; meklet en appendix: függelék
 b2:2803	szűkösség • keskenység	P!	trūka platuma nozīmes; keskenység: rakstība ir, sk. keskeny = narrow
 b2:2829	meghív (valamire, és fizet) • megvendégel	P	kails meghív = ielūgt; meklet en treat: megvendégel, meghív
+b2:2845	evakuál • kiürít	2S	kiürít vispirms = iztukšot (telpu, ēku), cilvēkus evakuál; meklet: evakuál = to evacuate (abas nozīmes), kiürít arī pie evacuate
 b2:2855	világossá tesz • megmagyaráz	P	tisztáz = noskaidrot, attaisnot; meklet: megmagyaráz, világos
 c1:13	megtámad (döntést, végrendeletet) • kétségbe von	P	kails megtámad = uzbrukt
 c1:14	mindenfelől • minden oldalról	N	mindenkinek = visiem (vācu allerseits)

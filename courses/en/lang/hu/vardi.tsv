@@ -161,7 +161,7 @@ a1:166	A1	erste	first	első	DE
 a1:167	A1	es	it	az	LAB
 a1:168	A1	Esslöffel	a tablespoon	evőkanál	DE
 a1:169	A1	etwas	something	valami	LAB
-a1:172	A1	fahren	go • drive	utazik • vezet	DE
+a1:172	A1	fahren	go • drive	megy (járművel) • vezet	LAB
 a1:173	A1	falsch	wrong	hibás • helytelen	DE
 a1:174	A1	Familie	a family	család	DE
 a1:175	A1	Nachname	a surname	vezetéknév	DE
@@ -725,7 +725,7 @@ a1:751	A1	Mexikaner	a Mexican	mexikói	DE
 a1:752	A1	Mexiko	Mexico	Mexikó	DE
 a1:753	A1	minus	minus	mínusz	DE
 a1:754	A1	mitbringen	bring along	magával hoz	DE
-a1:755	A1	mitkommen	come along	velünk jön	DE
+a1:755	A1	mitkommen	come along	vele megy • velünk jön	LAB
 a1:756	A1	möchten	would like	szeretne	DE
 a1:757	A1	Oma	a grandma	nagymama	DE
 a1:758	A1	Opa	a grandpa	nagypapa	DE
@@ -911,7 +911,7 @@ a2:167	A2	Ausweis	an ID card	igazolvány	DE
 a2:168	A2	auswendig	by heart	fejből • kívülről	DE
 a2:169	A2	ausziehen	take off • move out	levet • kiköltözik	DE
 a2:170	A2	Autobahn	a motorway	autópálya	DE
-a2:171	A2	Autofahrt	a car journey	autózás • autóút	DE
+a2:171	A2	Autofahrt	a car journey	autózás • autós utazás	LAB
 a2:172	A2	Automarke	a car make	autómárka	DE
 a2:173	A2	Automat	a vending machine	automata	DE
 a2:174	A2	automatisch	automatic	automatikus	DE
@@ -1024,7 +1024,7 @@ a2:290	A2	Briefkasten	a postbox • a letterbox	postaláda	DE
 a2:291	A2	Briefmarke	a stamp	bélyeg	DE
 a2:292	A2	Briefträger	a postman	postás	DE
 a2:293	A2	Briefumschlag	an envelope	boríték	DE
-a2:294	A2	Brotlaib	a loaf	kenyércipó	DE
+a2:294	A2	Brotlaib	a loaf	cipó • vekni	LAB
 a2:295	A2	Brotschnitte	a slice of bread	kenyérszelet	DE
 a2:296	A2	Brust	a chest • a breast	mell • mellkas	DE
 a2:297	A2	Buchladen	a bookshop	könyvesbolt	DE
@@ -1128,7 +1128,7 @@ a2:397	A2	einverstanden	in agreement	egyetértő	LAB
 a2:398	A2	Einwohner	an inhabitant	lakos	DE
 a2:399	A2	einzig	only	egyetlen	DE
 a2:401	A2	Eishockey	ice hockey	jégkorong	DE
-a2:402	A2	Eiskaffee	coffee with ice cream	fagylaltos jegeskávé	LAB
+a2:402	A2	Eiskaffee	coffee with ice cream	jegeskávé fagylalttal	LAB
 a2:403	A2	Eislauf	ice skating	korcsolyázás	DE
 a2:404	A2	elegant	elegant	elegáns	DE
 a2:405	A2	elektrisch	electric	elektromos	DE
@@ -1279,7 +1279,7 @@ a2:554	A2	Garderobe	a cloakroom • a dressing room	ruhatár • öltöző	DE
 a2:556	A2	Gärtner	a gardener	kertész	DE
 a2:557	A2	Gas	gas	gáz	DE
 a2:558	A2	Gasse	an alley	sikátor • szűk utca	DE
-a2:559	A2	Gebäck	biscuits • pastries	sütemény • aprósütemény	DE
+a2:559	A2	Gebäck	biscuits • pastries	keksz • aprósütemény	LAB
 a2:560	A2	Gebäude	a building	épület	DE
 a2:561	A2	Geburtstag	a birthday	születésnap	DE
 a2:562	A2	Gedanke	a thought	gondolat • ötlet	DE
@@ -1467,7 +1467,7 @@ a2:760	A2	Kapitel	a chapter	fejezet	DE
 a2:761	A2	Kappe	a baseball cap	baseballsapka • siltes sapka	LAB
 a2:762	A2	kaputt	broken	törött • elromlott	LAB
 a2:763	A2	kaputtgehen	break	eltörik • eltör • elromlik	LAB
-a2:764	A2	Karamelle	a toffee • a caramel	karamella	DE
+a2:764	A2	Karamelle	a toffee • a caramel	karamella • karamell	LAB
 a2:765	A2	Karate	karate	karate	DE
 a2:766	A2	Karte	a card	kártya	LAB
 a2:767	A2	Kartoffelbrei	mashed potatoes	burgonyapüré • krumplipüré	DE
@@ -1599,7 +1599,7 @@ a2:900	A2	Löwe	a lion	oroszlán	DE
 a2:901	A2	lüften	air	szellőztet	DE
 a2:902	A2	Lüge	a lie	hazugság	DE
 a2:903	A2	lügen	lie	hazudik	DE
-a2:904	A2	Lust	a desire	kedv • vágy	DE
+a2:904	A2	Lust	a desire	vágy	LAB
 a2:906	A2	Magen	a stomach	gyomor	DE
 a2:907	A2	Make-up	make-up	smink	DE
 a2:908	A2	Maler	a painter	festő	DE
@@ -1639,7 +1639,7 @@ a2:945	A2	mitgehen	go along	elkísér • vele megy	DE
 a2:946	A2	Mitglied	a member	tag	DE
 a2:947	A2	mitmachen	take part	részt vesz	DE
 a2:948	A2	Mitte	a middle	közép	DE
-a2:950	A2	Mittel	a means	eszköz • szer	DE
+a2:950	A2	Mittel	a means	eszköz • mód	LAB
 a2:951	A2	Mitternacht	midnight	éjfél	DE
 a2:952	A2	Mixer	a mixer	turmixgép	DE
 a2:953	A2	Möbel	furniture	bútor	DE
@@ -1780,7 +1780,7 @@ a2:1101	A2	Postamt	a post office	posta • postahivatal	DE
 a2:1102	A2	Postkarte	a postcard	képeslap • levelezőlap	DE
 a2:1103	A2	Postleitzahl	a postcode	irányítószám	DE
 a2:1104	A2	praktisch	practical	gyakorlati • praktikus	DE
-a2:1105	A2	privat	private	magán • privát	DE
+a2:1105	A2	privat	private	privát • személyes	LAB
 a2:1106	A2	Professor	a professor	professzor	DE
 a2:1107	A2	Prozent	per cent	százalék	DE
 a2:1108	A2	prüfen	check	ellenőriz • megvizsgál	DE
@@ -1801,7 +1801,7 @@ a2:1122	A2	Rasen	a lawn	gyep • pázsit	DE
 a2:1123	A2	sich rasieren	shave	borotválkozik	DE
 a2:1124	A2	raten	advise • guess	tanácsol • kitalál	DE
 a2:1125	A2	Rathaus	a town hall	városháza	DE
-a2:1126	A2	Rätsel	a riddle	rejtvény • talány	DE
+a2:1126	A2	Rätsel	a riddle	rejtvény • találós kérdés	LAB
 a2:1127	A2	Rauch	smoke	füst	DE
 a2:1128	A2	Raucher	a smoker	dohányos	DE
 a2:1129	A2	Raum	space	hely • tér	LAB
@@ -2034,7 +2034,7 @@ a2:1374	A2	Stehlampe	a standard lamp	állólámpa	DE
 a2:1375	A2	stehlen	steal	lop	DE
 a2:1376	A2	steigen	climb • rise	felmegy • emelkedik	DE
 a2:1377	A2	Stein	a stone	kő	DE
-a2:1378	A2	Stelle	a spot	hely • állás	DE
+a2:1378	A2	Stelle	a spot	hely	LAB
 a2:1379	A2	Stempel	a stamp	bélyegző • pecsét	DE
 a2:1380	A2	sterben	die	meghal	DE
 a2:1381	A2	steuern	steer	kormányoz • irányít	LAB
@@ -2168,7 +2168,7 @@ a2:1514	A2	Verkauf	a sale	eladás	DE
 a2:1515	A2	Verkehr	traffic	forgalom • közlekedés	DE
 a2:1516	A2	Verkehrsampel	traffic lights	közlekedési lámpa	DE
 a2:1517	A2	Verkehrsmittel	a means of transport	közlekedési eszköz	DE
-a2:1518	A2	verlangen	demand	kér • követel	DE
+a2:1518	A2	verlangen	demand	követel	LAB
 a2:1519	A2	verlassen	leave	elhagy	DE
 a2:1520	A2	verpassen	miss	lekésik • elszalaszt	DE
 a2:1521	A2	verrückt	crazy	őrült	DE
@@ -2741,7 +2741,7 @@ b1:410	B1	Betrieb	a company	vállalat • cég	LAB
 b1:411	B1	betrübt	saddened	szomorú • elszomorodott	DE
 b1:412	B1	betrügen	cheat	becsap • megcsal	DE
 b1:413	B1	Bettzeug	bedding	ágynemű	DE
-b1:415	B1	Beule	a bump	dudor • horpadás	DE
+b1:415	B1	Beule	a bump	dudor • púp	LAB
 b1:417	B1	Beutel	a bag	zacskó • tasak	DE
 b1:418	B1	Bevölkerung	a population	lakosság • népesség	DE
 b1:419	B1	bevorzugen	prefer	előnyben részesít	DE
@@ -2762,7 +2762,7 @@ b1:433	B1	beziehen	receive • move into	kap • beköltözik	LAB
 b1:434	B1	Beziehung	a relationship	kapcsolat • viszony	DE
 b1:435	B1	Bezirk	a district	kerület	DE
 b1:437	B1	Biathlon	a biathlon	sílövészet • biatlon	DE
-b1:438	B1	Bibel	Bible	biblia	DE
+b1:438	B1	Bibel	Bible	Biblia	LAB
 b1:439	B1	Biber	a beaver	hód	DE
 b1:440	B1	biegen	bend	hajlít • görbít	LAB
 b1:441	B1	Biskuit	a sponge cake	piskóta	DE
@@ -2777,7 +2777,7 @@ b1:451	B1	bilden	form	alkot • képez	DE
 b1:452	B1	blamieren	embarrass	zavarba hoz • megszégyenít	LAB
 b1:453	B1	sich blamieren	make a fool of oneself	felsül • leégeti magát	DE
 b1:454	B1	blank	shiny	fényes • csillogó	DE
-b1:455	B1	Blase	a bladder • a blister	hólyag • buborék	DE
+b1:455	B1	Blase	a bladder • a blister	hólyag • vízhólyag	LAB
 b1:456	B1	blättern	leaf through	lapoz • lapozgat	DE
 b1:457	B1	Blech	sheet metal	bádog • lemez	DE
 b1:458	B1	Blei	lead	ólom	DE
@@ -2793,14 +2793,14 @@ b1:469	B1	Blumenzwiebel	a bulb	virághagyma	DE
 b1:470	B1	Blutdruck	blood pressure	vérnyomás	DE
 b1:471	B1	Blüte	a blossom	virág • virágzás	DE
 b1:472	B1	blutig	bloody	véres	DE
-b1:474	B1	Bogen	a bow • an arc	ív • íj	DE
+b1:474	B1	Bogen	a bow • an arc	íj • ív	LAB
 b1:475	B1	Bohnenkaffee	real coffee	babkávé	DE
 b1:476	B1	bohren	drill	fúr	DE
 b1:477	B1	Bohrer	a drill	fúró	DE
 b1:478	B1	Bombe	a bomb	bomba	DE
 b1:479	B1	Bon	a sales receipt	blokk • nyugta	DE
 b1:480	B1	Bootspartie	a boat trip	csónakázás • hajókirándulás	DE
-b1:481	B1	Bootsverleih	boat hire	csónakkölcsönző	DE
+b1:481	B1	Bootsverleih	boat hire	csónakkölcsönzés • csónakkölcsönző	LAB
 b1:482	B1	Botschaft	an embassy	nagykövetség	DE
 b1:483	B1	Boutique	a boutique	butik	DE
 b1:485	B1	Amateurboxer	an amateur boxer	amatőr ökölvívó	DE
@@ -2965,7 +2965,7 @@ b1:665	B1	eindeutig	unambiguous	egyértelmű	DE
 b1:666	B1	Eindruck	an impression	benyomás	DE
 b1:667	B1	einerlei	all the same	mindegy	LAB
 b1:668	B1	einerseits	on the one hand	egyrészt	DE
-b1:669	B1	Einfahrt	a driveway	behajtó • bejárat	DE
+b1:669	B1	Einfahrt	a driveway	kocsifelhajtó • behajtó	LAB
 b1:670	B1	einfallen	occur to	eszébe jut	DE
 b1:671	B1	einfarbig	plain	egyszínű	DE
 b1:672	B1	Einfluss	an influence	befolyás • hatás	DE
@@ -3255,7 +3255,7 @@ b1:1000	B1	Gebrauchsanweisung	operating instructions	használati utasítás	DE
 b1:1001	B1	Gebühr	a fee	díj	DE
 b1:1002	B1	gebunden	bound	kötött	DE
 b1:1003	B1	Geburt	a birth	születés	DE
-b1:1004	B1	Gebüsch	bushes	bozót • bokor	DE
+b1:1004	B1	Gebüsch	bushes	bokrok • bozót	LAB
 b1:1006	B1	gedankenlos	thoughtless	meggondolatlan	DE
 b1:1007	B1	Gedränge	a crowd	tömeg • tolongás	LAB
 b1:1008	B1	gedruckt	printed	nyomtatott	DE
@@ -3957,7 +3957,7 @@ b1:1793	B1	Loggia	a loggia	loggia	DE
 b1:1794	B1	sich lohnen	be worth it	megéri • kifizetődik	DE
 b1:1795	B1	Lohnsteuer	a wage tax	béradó	DE
 b1:1796	B1	Lorbeer	a laurel	babér	DE
-b1:1797	B1	Los	a lot	sorsjegy • sors	DE
+b1:1797	B1	Los	a lot	sors	LAB
 b1:1799	B1	löschen	delete • extinguish	elolt • töröl	DE
 b1:1800	B1	lösen	solve	megold	DE
 b1:1801	B1	loslassen	let go	elenged	DE
@@ -3988,7 +3988,7 @@ b1:1825	B1	Mal	a mark	jel • folt	DE
 b1:1826	B1	Malerei	painting	festészet	DE
 b1:1828	B1	Mandel	an almond	mandula	DE
 b1:1829	B1	Mangel	lack	hiány • hiányosság	DE
-b1:1830	B1	mangeln	lack	hiányzik	DE
+b1:1830	B1	mangeln	lack	nélkülöz • híján van	LAB
 b1:1831	B1	Marathonlauf	a marathon	maratoni futás	DE
 b1:1832	B1	Marinade	a marinade	pác	DE
 b1:1833	B1	markieren	mark	megjelöl • jelöl	DE
@@ -4036,7 +4036,7 @@ b1:1875	B1	Minderheit	a minority	kisebbség	DE
 b1:1876	B1	minderjährig	underage	kiskorú	DE
 b1:1877	B1	Mine	a mine	bánya	LAB
 b1:1878	B1	Mischung	a mixture	keverék	DE
-b1:1879	B1	miserabel	pitiful	nyomorúságos • pocsék	DE
+b1:1879	B1	miserabel	pitiful	szánalmas • nyomorúságos	LAB
 b1:1880	B1	Misserfolg	a failure	kudarc • sikertelenség	DE
 b1:1882	B1	mitführen	take along	magával visz	DE
 b1:1883	B1	Mitgefühl	sympathy	együttérzés	DE
@@ -4123,7 +4123,7 @@ b1:1967	B1	Nebenwirkung	a side effect	mellékhatás	DE
 b1:1968	B1	neblig	foggy	ködös	DE
 b1:1969	B1	necken	tease	ugrat • cukkol	DE
 b1:1970	B1	Neid	envy	irigység	DE
-b1:1971	B1	neigen	tend	hajlik	DE
+b1:1971	B1	neigen	tend	hajlik (valamire)	LAB
 b1:1972	B1	Neigung	an inclination	hajlam • vonzalom	DE
 b1:1973	B1	Gewürznelke	a clove	szegfűszeg	DE
 b1:1974	B1	Nerv	a nerve	ideg	DE
@@ -4428,7 +4428,7 @@ b1:2301	B1	Reue	remorse • regret	megbánás • bűnbánat	DE
 b1:2303	B1	Revolution	a revolution	forradalom	DE
 b1:2304	B1	rezeptfrei	over-the-counter	vény nélkül kapható	DE
 b1:2305	B1	Rhythmus	a rhythm	ritmus	DE
-b1:2306	B1	richten	direct • aim	irányít • igazít	DE
+b1:2306	B1	richten	direct • aim	irányít • céloz	LAB
 b1:2307	B1	Richter	a judge	bíró	DE
 b1:2308	B1	Riegel	a bolt	retesz • tolózár	DE
 b1:2309	B1	Riemen	a strap	szíj	DE
@@ -4783,7 +4783,7 @@ b1:2689	B1	sponsern	sponsor	szponzorál • támogat	DE
 b1:2690	B1	spontan	spontaneous	spontán	DE
 b1:2691	B1	Sportfunk	sports broadcasts	sportközvetítések • sportműsorok	LAB
 b1:2692	B1	Sprachführer	a phrase book	társalgási zsebkönyv	DE
-b1:2694	B1	Sprechstunde	surgery hours	fogadóóra • rendelési idő	DE
+b1:2694	B1	Sprechstunde	surgery hours	rendelési idő • fogadóóra	LAB
 b1:2695	B1	Sprechzimmer	a consulting room	rendelő	LAB
 b1:2696	B1	Sprichwort	a proverb	közmondás	DE
 b1:2697	B1	sprießen	sprout	kihajt • csírázik	DE
@@ -5096,7 +5096,7 @@ b1:3043	B1	verbergen	conceal	elrejt	DE
 b1:3045	B1	verblühen	finish flowering	elvirágzik • elhervad	DE
 b1:3046	B1	Verbot	a ban	tilalom	DE
 b1:3047	B1	Verbrauch	consumption	fogyasztás	DE
-b1:3048	B1	verbrauchen	use up	fogyaszt • elhasznál	DE
+b1:3048	B1	verbrauchen	use up	elhasznál • elfogyaszt	LAB
 b1:3049	B1	Verbrechen	a crime	bűncselekmény • bűntett	DE
 b1:3050	B1	verbreiten	spread	terjeszt	DE
 b1:3053	B1	Verdacht	a suspicion	gyanú	DE
@@ -5135,7 +5135,7 @@ b1:3094	B1	sich verrechnen	miscalculate	elszámolja magát	DE
 b1:3096	B1	versammeln	assemble	összegyűjt	DE
 b1:3097	B1	sich versammeln	gather	összegyűlik	DE
 b1:3100	B1	verschieben	put off	elhalaszt • eltol	DE
-b1:3101	B1	verschlafen	oversleep • sleep through	átalszik • elalszik	DE
+b1:3101	B1	verschlafen	oversleep • sleep through	elalszik (későn ébred) • átalszik	LAB
 b1:3102	B1	versichern	insure	biztosít	DE
 b1:3103	B1	sich versichern	make certain • take out insurance	meggyőződik • biztosítást köt	DE
 b1:3104	B1	versorgen	supply	ellát	DE
@@ -5236,7 +5236,7 @@ b1:3219	B1	Weinbrand	brandy	brandy • borpárlat	LAB
 b1:3220	B1	weise	wise	bölcs	DE
 b1:3221	B1	weisen	point	mutat	DE
 b1:3222	B1	Weisheit	wisdom	bölcsesség	DE
-b1:3223	B1	Weite	an expanse	tágasság • messzeség	DE
+b1:3223	B1	Weite	an expanse	térség • messzeség	LAB
 b1:3224	B1	Weitsprung	long jump	távolugrás	DE
 b1:3225	B1	Weizen	wheat	búza	DE
 b1:3226	B1	welken	wilt	hervad • elhervad	DE
@@ -5376,13 +5376,13 @@ b1:3390	B1	Architekt	an architect	építész	DE
 b1:3392	B1	aufwachen	wake up	felébred • felébreszt	LAB
 b1:3393	B1	Ausdruck	an expression	kifejezés	DE
 b1:3394	B1	ausdrucken	print out	kinyomtat	DE
-b1:3395	B1	auseinander	apart	szét	DE
+b1:3395	B1	auseinander	apart	külön • szét	LAB
 b1:3397	B1	ausfallen	be cancelled	elmarad	DE
 b1:3398	B1	Ausgabe	an edition	kiadás	DE
-b1:3399	B1	Aushilfe	a temporary worker	kisegítő	DE
+b1:3399	B1	Aushilfe	a temporary worker	ideiglenes munkaerő • kisegítő	LAB
 b1:3400	B1	ausländisch	foreign	külföldi	DE
 b1:3401	B1	Ausnahme	an exception	kivétel	DE
-b1:3402	B1	ausreichen	be sufficient	elég	DE
+b1:3402	B1	ausreichen	be sufficient	elegendő • elég (valamire)	LAB
 b1:3403	B1	ausreichend	adequate	elegendő	DE
 b1:3404	B1	ausrichten	pass on	átad	DE
 b1:3405	B1	ausschließen	exclude	kizár	DE
@@ -5408,8 +5408,8 @@ b1:3430	B1	Broschüre	a brochure	brosúra	DE
 b1:3431	B1	Buffet	a buffet	svédasztal • büfé	LAB
 b1:3432	B1	Bundeskanzler	a Federal Chancellor	szövetségi kancellár	DE
 b1:3433	B1	Bundespräsident	a Federal President	szövetségi elnök	DE
-b1:3434	B1	Bundesrat	Bundesrat	Szövetségi Tanács	DE
-b1:3435	B1	Bundestag	Bundestag	Szövetségi Gyűlés	DE
+b1:3434	B1	Bundesrat	Bundesrat	Bundesrat (Szövetségi Tanács)	LAB
+b1:3435	B1	Bundestag	Bundestag	Bundestag (német parlament)	LAB
 b1:3436	B1	Bürgermeister	a mayor	polgármester	DE
 b1:3437	B1	chic	chic	sikkes	DE
 b1:3438	B1	City	a city centre	belváros	DE
@@ -5695,7 +5695,7 @@ b1:3783	B1	Zweitsprache	a second language	második nyelv	DE
 b1:3784	B1	zählen	count	számol	DE
 b1:3785	B1	ängstlich	timid	félénk	DE
 b1:3786	B1	öfter	more often	gyakrabban	DE
-b1:3787	B1	Übernachtung	an overnight stay	éjszakai szállás	DE
+b1:3787	B1	Übernachtung	an overnight stay	éjszakázás	LAB
 b1:3788	B1	überprüfen	examine	ellenőriz	DE
 b1:3789	B1	Überraschung	a surprise	meglepetés	DE
 b1:3790	B1	Übersetzer	a translator	fordító	DE
@@ -5745,7 +5745,7 @@ b2:44	B2	abgesehen	apart from	eltekintve • kivéve	DE
 b2:45	B2	abgespannt	weary	fáradt • kimerült	DE
 b2:47	B2	abgrenzen	demarcate • distance oneself	elhatárol • elhatárolódik	DE
 b2:48	B2	Abgrund	an abyss	szakadék	DE
-b2:49	B2	abhören	tap • bug	lehallgat	DE
+b2:49	B2	abhören	tap • bug	lehallgat • poloskát helyez el	LAB
 b2:50	B2	ableiten	divert • derive	elvezet • eltérít • levezet	DE
 b2:51	B2	Abneigung	a dislike • an antipathy	ellenszenv • idegenkedés	DE
 b2:52	B2	Abnutzung	wear and tear	kopás • elhasználódás	DE
@@ -6435,7 +6435,7 @@ b2:835	B2	fremdgehen	be unfaithful	félrelép • megcsal	DE
 b2:836	B2	friedfertig	peaceable	békés • békeszerető	DE
 b2:837	B2	fristlos	without notice	azonnali hatállyal • felmondási idő nélkül	LAB
 b2:838	B2	fromm	devout	jámbor • vallásos	DE
-b2:839	B2	Frosteinbruch	onset of frost	hidegbetörés	DE
+b2:839	B2	Frosteinbruch	onset of frost	a fagy beállta	LAB
 b2:840	B2	Frostschaden	frost damage	fagykár	DE
 b2:841	B2	fruchtlos	fruitless	eredménytelen • hiábavaló	LAB
 b2:842	B2	Frust	frustration	frusztráció • csalódottság	DE
@@ -6579,7 +6579,7 @@ b2:999	B2	Glied	a limb	végtag	LAB
 b2:1000	B2	gliedern	subdivide	tagol • feloszt	DE
 b2:1002	B2	glotzen	gape	bámul • mereszti a szemét	DE
 b2:1003	B2	glühen	glow	izzik • ég	DE
-b2:1004	B2	Glut	intense heat	parázs • izzás • hőség	DE
+b2:1004	B2	Glut	intense heat	hőség • izzás	LAB
 b2:1005	B2	Gnade	mercy	kegyelem	DE
 b2:1006	B2	Gnadenbrot	bread of charity	kegyelemkenyér	DE
 b2:1007	B2	gnädig	gracious	kegyes • kegyelmes	DE
@@ -6617,7 +6617,7 @@ b2:1039	B2	Grundriss	a floor plan	alaprajz	LAB
 b2:1040	B2	Grußwort	a welcoming speech	köszöntő • üdvözlő beszéd	DE
 b2:1041	B2	Gummizug	elastic	gumibetét • gumiszalag	DE
 b2:1042	B2	Gunst	goodwill	kegy • jóindulat	DE
-b2:1043	B2	Günstling	a protégé	kegyenc • kedvenc	DE
+b2:1043	B2	Günstling	a protégé	pártfogolt • kegyenc	LAB
 b2:1044	B2	gurgeln	gargle	gargarizál • torkot öblít	DE
 b2:1045	B2	Guss	a casting • a downpour	öntés • zápor	DE
 b2:1046	B2	Gutachten	an expert report	szakvélemény	DE
@@ -6849,7 +6849,7 @@ b2:1287	B2	Marktlücke	a gap in the market	piaci rés	DE
 b2:1288	B2	Marssonde	a Mars probe	Mars-szonda	DE
 b2:1289	B2	Marschall	a marshal	marsall	DE
 b2:1290	B2	Marxismus	Marxism	marxizmus	DE
-b2:1291	B2	Maschinenbau	mechanical engineering	gépgyártás • gépészet	DE
+b2:1291	B2	Maschinenbau	mechanical engineering	gépészet • gépgyártás	LAB
 b2:1292	B2	Maskenbildner	a make-up artist	sminkes • maszkmester	LAB
 b2:1293	B2	Massaker	a massacre	mészárlás • vérfürdő	DE
 b2:1294	B2	Massenware	mass-produced goods	tömegcikk	DE
@@ -6893,7 +6893,7 @@ b2:1332	B2	mitwirken	collaborate	közreműködik • részt vesz	DE
 b2:1333	B2	Mitwisser	a person in the know	beavatott	LAB
 b2:1334	B2	mobilisieren	mobilise	mozgósít	DE
 b2:1335	B2	moderieren	present • moderate	moderál • műsort vezet	DE
-b2:1336	B2	Moment	a decisive factor	tényező • mozzanat	DE
+b2:1336	B2	Moment	a decisive factor	döntő tényező	LAB
 b2:1337	B2	Monatsschrift	a monthly magazine	havi folyóirat • havilap	DE
 b2:1338	B2	Müllentsorgung	waste disposal	hulladékkezelés	DE
 b2:1339	B2	Atommüll	radioactive waste	radioaktív hulladék • atomhulladék	DE
@@ -6966,7 +6966,7 @@ b2:1406	B2	Ölpflanze	an oil crop	olajnövény	DE
 b2:1407	B2	Olympiasieger	an Olympic champion	olimpiai bajnok	DE
 b2:1408	B2	Operator	a computer operator	számítógép-kezelő • operátor	DE
 b2:1409	B2	Opposition	opposition	ellenzék • ellenállás	LAB
-b2:1411	B2	Organempfänger	an organ recipient	szervrecipiens	DE
+b2:1411	B2	Organempfänger	an organ recipient	szervátültetett beteg	LAB
 b2:1412	B2	Organentnahme	organ retrieval	szervkivétel	DE
 b2:1413	B2	Organspende	organ donation	szervadományozás	DE
 b2:1414	B2	Organist	an organist	orgonista	DE
@@ -7005,7 +7005,7 @@ b2:1448	B2	Pieper	a pager	személyhívó • csipogó	DE
 b2:1449	B2	pikiert	offended • indignant	sértődött • felháborodott	DE
 b2:1450	B2	Pilotfilm	a pilot film	próbaepizód • nyitóepizód	DE
 b2:1451	B2	Pilotprojekt	a pilot project	kísérleti projekt	DE
-b2:1452	B2	Pilotsendung	a pilot episode	próbaadás • kísérleti adás	DE
+b2:1452	B2	Pilotsendung	a pilot episode	próbaepizód • kísérleti adás	LAB
 b2:1453	B2	Pilotstudie	a pilot study	előtanulmány • kísérleti tanulmány	DE
 b2:1454	B2	Plädoyer	a closing speech	perbeszéd	DE
 b2:1455	B2	Plateau	a plateau	fennsík	DE
@@ -7018,7 +7018,7 @@ b2:1462	B2	prägen	shape • mint	formál • alakít • pénzt ver	LAB
 b2:1463	B2	prägnant	succinct	tömör • velős	LAB
 b2:1464	B2	prahlen	boast	dicsekszik • henceg	DE
 b2:1465	B2	prämieren	award a prize	díjaz • jutalmaz	DE
-b2:1466	B2	Präsidium	an executive committee • a presidium	elnökség	DE
+b2:1466	B2	Präsidium	an executive committee • a presidium	végrehajtó bizottság • elnökség	LAB
 b2:1467	B2	predigen	preach	prédikál	DE
 b2:1468	B2	Preisträger	a prizewinner • a laureate	díjazott • díjnyertes	DE
 b2:1469	B2	Presseagentur	a press agency	sajtóügynökség • hírügynökség	DE
@@ -7120,7 +7120,7 @@ b2:1575	B2	Schieber	a bolt • a black marketeer	tolózár • retesz • üzér
 b2:1576	B2	Schiffbau	shipbuilding	hajóépítés	DE
 b2:1577	B2	Schiffbruch	a shipwreck	hajótörés	DE
 b2:1580	B2	Schlachtfeld	a battlefield	csatatér	DE
-b2:1581	B2	schlafwandeln	sleepwalk	alvajár	DE
+b2:1581	B2	schlafwandeln	sleepwalk	alva jár	LAB
 b2:1582	B2	Schlaganfall	a stroke	szélütés • agyvérzés	DE
 b2:1583	B2	schlagfertig	quick-witted	talpraesett • szellemes	DE
 b2:1584	B2	Schlagwort	a catchword	jelszó • szlogen	DE
@@ -7364,7 +7364,7 @@ b2:1855	B2	unwiderlegbar	irrefutable	cáfolhatatlan • vitathatatlan	DE
 b2:1856	B2	unwillkürlich	involuntary	önkéntelen • akaratlan	DE
 b2:1857	B2	unzählig	countless	számtalan	DE
 b2:1858	B2	unzulässig	inadmissible	megengedhetetlen	DE
-b2:1859	B2	üppig	lush	bőséges • dús	DE
+b2:1859	B2	üppig	lush	dús • buja	LAB
 b2:1860	B2	Urheber	an originator	kezdeményező • szerző	DE
 b2:1861	B2	Urheberrecht	copyright	szerzői jog	DE
 b2:1862	B2	Urkunde	an official document	okirat • oklevél	DE
@@ -7934,7 +7934,7 @@ b2:2571	B2	zukommen	come towards	közeledik	DE
 b2:2572	B2	Perle	a pearl	gyöngy	DE
 b2:2573	B2	biologisch	biological	biológiai	DE
 b2:2574	B2	Komplize	an accomplice	bűntárs	DE
-b2:2575	B2	Ranger	a ranger	vadőr	DE
+b2:2575	B2	Ranger	a ranger	erdőőr • vadőr	LAB
 b2:2576	B2	Wurzel	a root	gyökér	DE
 b2:2577	B2	Produzent	a producer	producer	DE
 b2:2578	B2	komplex	complex	összetett	DE
@@ -7951,7 +7951,7 @@ b2:2588	B2	Mutti	a mummy	anyu	DE
 b2:2589	B2	Wal	a whale	bálna	DE
 b2:2590	B2	anstarren	stare at	bámul	DE
 b2:2591	B2	himmlisch	heavenly	mennyei	DE
-b2:2593	B2	Ranch	a ranch	farm	DE
+b2:2593	B2	Ranch	a ranch	ranch • farm	LAB
 b2:2595	B2	Abzug	a deduction	levonás	DE
 b2:2596	B2	programmieren	program	programoz	DE
 b2:2597	B2	futtern	scoff	fal • zabál	LAB
@@ -8013,7 +8013,7 @@ b2:2663	B2	mitbekommen	catch	meghall • megért	LAB
 b2:2664	B2	Echo	an echo	visszhang	DE
 b2:2665	B2	wimmern	whimper	nyöszörög	DE
 b2:2666	B2	talentiert	talented	tehetséges	DE
-b2:2667	B2	herrje	oh dear	jaj istenem	DE
+b2:2667	B2	herrje	oh dear	jaj, istenem	LAB
 b2:2669	B2	Henker	an executioner	hóhér	DE
 b2:2670	B2	ergehen	fare	boldogul • megy a sora	LAB
 b2:2672	B2	heimkommen	come home	hazajön	DE
@@ -8029,7 +8029,7 @@ b2:2683	B2	schnallen	catch on	megért • kapcsol (beszélt nyelvben)	LAB
 b2:2684	B2	Eindringling	an intruder	betolakodó	DE
 b2:2685	B2	psychologisch	psychological	pszichológiai	DE
 b2:2686	B2	lesbisch	lesbian	leszbikus	DE
-b2:2687	B2	ducken	duck	lebukik	DE
+b2:2687	B2	ducken	duck	lehajol • lebukik	LAB
 b2:2688	B2	elektronisch	electronic	elektronikus	DE
 b2:2689	B2	zueinander	to each other	egymáshoz	DE
 b2:2692	B2	Transporter	a van	kisteherautó	DE
@@ -8160,7 +8160,7 @@ b2:2841	B2	Parade	a parade	felvonulás	DE
 b2:2842	B2	Altar	an altar	oltár	DE
 b2:2843	B2	Alkoholiker	an alcoholic	alkoholista	DE
 b2:2844	B2	Kurier	a courier	futár	DE
-b2:2845	B2	evakuieren	evacuate	kiürít	DE
+b2:2845	B2	evakuieren	evacuate	evakuál • kiürít	LAB
 b2:2846	B2	Chauffeur	a chauffeur	sofőr	DE
 b2:2848	B2	ihretwegen	because of her	miatta	DE
 b2:2849	B2	ausfindig machen	track down	felkutat	DE

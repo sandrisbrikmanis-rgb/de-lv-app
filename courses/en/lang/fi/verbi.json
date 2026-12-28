@@ -1,0 +1,5985 @@
+[
+ {
+  "id": "a1:542",
+  "infinitive": {
+   "en": "be",
+   "fi": "olla"
+  },
+  "present": {
+   "en": "I am · he is",
+   "fi": "minä olen · hän on"
+  },
+  "continuous": {
+   "en": "he is being",
+   "fi": "hän on juuri nyt"
+  },
+  "past": {
+   "en": "he was",
+   "fi": "hän oli"
+  },
+  "perfect": {
+   "en": "he has been",
+   "fi": "hän on ollut"
+  },
+  "future": {
+   "en": "he will be",
+   "fi": "hän on myöhemmin"
+  },
+  "participle": {
+   "en": "been",
+   "fi": "ollut"
+  }
+ },
+ {
+  "id": "a1:261",
+  "infinitive": {
+   "en": "have",
+   "fi": "olla (minulla on) • omistaa"
+  },
+  "present": {
+   "en": "I have · he has",
+   "fi": "minulla on · hänellä on"
+  },
+  "continuous": {
+   "en": "he is having",
+   "fi": "hänellä on juuri nyt"
+  },
+  "past": {
+   "en": "he had",
+   "fi": "hänellä oli"
+  },
+  "perfect": {
+   "en": "he has had",
+   "fi": "hänellä on ollut"
+  },
+  "future": {
+   "en": "he will have",
+   "fi": "hänellä on myöhemmin"
+  },
+  "participle": {
+   "en": "had",
+   "fi": "ollut"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "do",
+   "fi": "tehdä"
+  },
+  "present": {
+   "en": "I do · he does",
+   "fi": "minä teen · hän tekee"
+  },
+  "continuous": {
+   "en": "he is doing",
+   "fi": "hän tekee juuri nyt"
+  },
+  "past": {
+   "en": "he did",
+   "fi": "hän teki"
+  },
+  "perfect": {
+   "en": "he has done",
+   "fi": "hän on tehnyt"
+  },
+  "future": {
+   "en": "he will do",
+   "fi": "hän tekee myöhemmin"
+  },
+  "participle": {
+   "en": "done",
+   "fi": "tehty"
+  }
+ },
+ {
+  "id": "a1:319",
+  "infinitive": {
+   "en": "can",
+   "fi": "voida • osata"
+  },
+  "present": {
+   "en": "I can · he can",
+   "fi": "minä voin · hän voi"
+  },
+  "continuous": {
+   "en": "",
+   "fi": ""
+  },
+  "past": {
+   "en": "he could",
+   "fi": "hän voi"
+  },
+  "perfect": {
+   "en": "he has been able to",
+   "fi": "hän on voinut"
+  },
+  "future": {
+   "en": "he will be able to",
+   "fi": "hän voi myöhemmin"
+  },
+  "participle": {
+   "en": "",
+   "fi": ""
+  }
+ },
+ {
+  "id": "a1:423",
+  "infinitive": {
+   "en": "must",
+   "fi": "täytyä • joutua"
+  },
+  "present": {
+   "en": "I must · he must",
+   "fi": "minun täytyy · hänen täytyy"
+  },
+  "continuous": {
+   "en": "",
+   "fi": ""
+  },
+  "past": {
+   "en": "he had to",
+   "fi": "hänen täytyi"
+  },
+  "perfect": {
+   "en": "he has had to",
+   "fi": "hänen on täytynyt"
+  },
+  "future": {
+   "en": "he will have to",
+   "fi": "hänen täytyy myöhemmin"
+  },
+  "participle": {
+   "en": "",
+   "fi": ""
+  }
+ },
+ {
+  "id": "a1:564",
+  "infinitive": {
+   "en": "should",
+   "fi": "pitää (pitäisi)"
+  },
+  "present": {
+   "en": "I should · he should",
+   "fi": "minun pitäisi · hänen pitäisi"
+  },
+  "continuous": {
+   "en": "",
+   "fi": ""
+  },
+  "past": {
+   "en": "he should have (+ participle)",
+   "fi": "hänen olisi pitänyt (+ infinitiivi)"
+  },
+  "perfect": {
+   "en": "",
+   "fi": ""
+  },
+  "future": {
+   "en": "",
+   "fi": ""
+  },
+  "participle": {
+   "en": "",
+   "fi": ""
+  }
+ },
+ {
+  "id": "a2:125",
+  "infinitive": {
+   "en": "arise",
+   "fi": "syntyä"
+  },
+  "present": {
+   "en": "it arises",
+   "fi": "se syntyy"
+  },
+  "continuous": {
+   "en": "it is arising",
+   "fi": "se syntyy juuri nyt"
+  },
+  "past": {
+   "en": "it arose",
+   "fi": "se syntyi"
+  },
+  "perfect": {
+   "en": "it has arisen",
+   "fi": "se on syntynyt"
+  },
+  "future": {
+   "en": "it will arise",
+   "fi": "se syntyy myöhemmin"
+  },
+  "participle": {
+   "en": "arisen",
+   "fi": "syntynyt"
+  }
+ },
+ {
+  "id": "b2:717",
+  "infinitive": {
+   "en": "bear",
+   "fi": "kestää • sietää"
+  },
+  "present": {
+   "en": "I bear · he bears",
+   "fi": "minä kestän · hän kestää"
+  },
+  "continuous": {
+   "en": "he is bearing",
+   "fi": "hän kestää juuri nyt"
+  },
+  "past": {
+   "en": "he bore",
+   "fi": "hän kesti"
+  },
+  "perfect": {
+   "en": "he has borne",
+   "fi": "hän on kestänyt"
+  },
+  "future": {
+   "en": "he will bear",
+   "fi": "hän kestää myöhemmin"
+  },
+  "participle": {
+   "en": "borne",
+   "fi": "kestetty"
+  }
+ },
+ {
+  "id": "b1:2178",
+  "infinitive": {
+   "en": "beat",
+   "fi": "hakata • lyödä"
+  },
+  "present": {
+   "en": "I beat · he beats",
+   "fi": "minä hakkaan · hän hakkaa"
+  },
+  "continuous": {
+   "en": "he is beating",
+   "fi": "hän hakkaa juuri nyt"
+  },
+  "past": {
+   "en": "he beat",
+   "fi": "hän hakkasi"
+  },
+  "perfect": {
+   "en": "he has beaten",
+   "fi": "hän on hakannut"
+  },
+  "future": {
+   "en": "he will beat",
+   "fi": "hän hakkaa myöhemmin"
+  },
+  "participle": {
+   "en": "beaten",
+   "fi": "hakattu"
+  }
+ },
+ {
+  "id": "a1:657",
+  "infinitive": {
+   "en": "become",
+   "fi": "tulla (joksikin) • muuttua"
+  },
+  "present": {
+   "en": "I become · he becomes",
+   "fi": "minä tulen · hän tulee"
+  },
+  "continuous": {
+   "en": "he is becoming",
+   "fi": "hän tulee juuri nyt"
+  },
+  "past": {
+   "en": "he became",
+   "fi": "hän tuli"
+  },
+  "perfect": {
+   "en": "he has become",
+   "fi": "hän on tullut"
+  },
+  "future": {
+   "en": "he will become",
+   "fi": "hän tulee myöhemmin"
+  },
+  "participle": {
+   "en": "become",
+   "fi": "tullut"
+  }
+ },
+ {
+  "id": "a1:77",
+  "infinitive": {
+   "en": "begin",
+   "fi": "aloittaa • alkaa"
+  },
+  "present": {
+   "en": "I begin · he begins",
+   "fi": "minä aloitan · hän aloittaa"
+  },
+  "continuous": {
+   "en": "he is beginning",
+   "fi": "hän aloittaa juuri nyt"
+  },
+  "past": {
+   "en": "he began",
+   "fi": "hän aloitti"
+  },
+  "perfect": {
+   "en": "he has begun",
+   "fi": "hän on aloittanut"
+  },
+  "future": {
+   "en": "he will begin",
+   "fi": "hän aloittaa myöhemmin"
+  },
+  "participle": {
+   "en": "begun",
+   "fi": "aloitettu"
+  }
+ },
+ {
+  "id": "b1:440",
+  "infinitive": {
+   "en": "bend",
+   "fi": "taivuttaa"
+  },
+  "present": {
+   "en": "I bend · he bends",
+   "fi": "minä taivutan · hän taivuttaa"
+  },
+  "continuous": {
+   "en": "he is bending",
+   "fi": "hän taivuttaa juuri nyt"
+  },
+  "past": {
+   "en": "he bent",
+   "fi": "hän taivutti"
+  },
+  "perfect": {
+   "en": "he has bent",
+   "fi": "hän on taivuttanut"
+  },
+  "future": {
+   "en": "he will bend",
+   "fi": "hän taivuttaa myöhemmin"
+  },
+  "participle": {
+   "en": "bent",
+   "fi": "taivutettu"
+  }
+ },
+ {
+  "id": "b1:3246",
+  "infinitive": {
+   "en": "bet",
+   "fi": "lyödä vetoa"
+  },
+  "present": {
+   "en": "I bet · he bets",
+   "fi": "minä lyön vetoa · hän lyö vetoa"
+  },
+  "continuous": {
+   "en": "he is betting",
+   "fi": "hän lyö juuri nyt vetoa"
+  },
+  "past": {
+   "en": "he bet",
+   "fi": "hän löi vetoa"
+  },
+  "perfect": {
+   "en": "he has bet",
+   "fi": "hän on lyönyt vetoa"
+  },
+  "future": {
+   "en": "he will bet",
+   "fi": "hän lyö myöhemmin vetoa"
+  },
+  "participle": {
+   "en": "bet",
+   "fi": "lyönyt vetoa"
+  }
+ },
+ {
+  "id": "b2:2381",
+  "infinitive": {
+   "en": "bind",
+   "fi": "sitoa"
+  },
+  "present": {
+   "en": "I bind · he binds",
+   "fi": "minä sidon · hän sitoo"
+  },
+  "continuous": {
+   "en": "he is binding",
+   "fi": "hän sitoo juuri nyt"
+  },
+  "past": {
+   "en": "he bound",
+   "fi": "hän sitoi"
+  },
+  "perfect": {
+   "en": "he has bound",
+   "fi": "hän on sitonut"
+  },
+  "future": {
+   "en": "he will bind",
+   "fi": "hän sitoo myöhemmin"
+  },
+  "participle": {
+   "en": "bound",
+   "fi": "sidottu"
+  }
+ },
+ {
+  "id": "a2:223",
+  "infinitive": {
+   "en": "bite",
+   "fi": "purra"
+  },
+  "present": {
+   "en": "I bite · he bites",
+   "fi": "minä puren · hän puree"
+  },
+  "continuous": {
+   "en": "he is biting",
+   "fi": "hän puree juuri nyt"
+  },
+  "past": {
+   "en": "he bit",
+   "fi": "hän puri"
+  },
+  "perfect": {
+   "en": "he has bitten",
+   "fi": "hän on purrut"
+  },
+  "future": {
+   "en": "he will bite",
+   "fi": "hän puree myöhemmin"
+  },
+  "participle": {
+   "en": "bitten",
+   "fi": "purtu"
+  }
+ },
+ {
+  "id": "a2:271",
+  "infinitive": {
+   "en": "bleed",
+   "fi": "vuotaa verta"
+  },
+  "present": {
+   "en": "I bleed · he bleeds",
+   "fi": "minä vuodan verta · hän vuotaa verta"
+  },
+  "continuous": {
+   "en": "he is bleeding",
+   "fi": "hän vuotaa juuri nyt verta"
+  },
+  "past": {
+   "en": "he bled",
+   "fi": "hän vuoti verta"
+  },
+  "perfect": {
+   "en": "he has bled",
+   "fi": "hän on vuotanut verta"
+  },
+  "future": {
+   "en": "he will bleed",
+   "fi": "hän vuotaa myöhemmin verta"
+  },
+  "participle": {
+   "en": "bled",
+   "fi": "vuotanut verta"
+  }
+ },
+ {
+  "id": "a2:259",
+  "infinitive": {
+   "en": "blow",
+   "fi": "puhaltaa"
+  },
+  "present": {
+   "en": "I blow · he blows",
+   "fi": "minä puhallan · hän puhaltaa"
+  },
+  "continuous": {
+   "en": "he is blowing",
+   "fi": "hän puhaltaa juuri nyt"
+  },
+  "past": {
+   "en": "he blew",
+   "fi": "hän puhalsi"
+  },
+  "perfect": {
+   "en": "he has blown",
+   "fi": "hän on puhaltanut"
+  },
+  "future": {
+   "en": "he will blow",
+   "fi": "hän puhaltaa myöhemmin"
+  },
+  "participle": {
+   "en": "blown",
+   "fi": "puhallettu"
+  }
+ },
+ {
+  "id": "a2:763",
+  "infinitive": {
+   "en": "break",
+   "fi": "rikkoa • mennä rikki"
+  },
+  "present": {
+   "en": "I break · he breaks",
+   "fi": "minä rikon · hän rikkoo"
+  },
+  "continuous": {
+   "en": "he is breaking",
+   "fi": "hän rikkoo juuri nyt"
+  },
+  "past": {
+   "en": "he broke",
+   "fi": "hän rikkoi"
+  },
+  "perfect": {
+   "en": "he has broken",
+   "fi": "hän on rikkonut"
+  },
+  "future": {
+   "en": "he will break",
+   "fi": "hän rikkoo myöhemmin"
+  },
+  "participle": {
+   "en": "broken",
+   "fi": "rikottu"
+  }
+ },
+ {
+  "id": "b2:1921",
+  "infinitive": {
+   "en": "breed",
+   "fi": "lisääntyä • kasvattaa"
+  },
+  "present": {
+   "en": "I breed · he breeds",
+   "fi": "minä lisäännyn · hän lisääntyy"
+  },
+  "continuous": {
+   "en": "he is breeding",
+   "fi": "hän lisääntyy juuri nyt"
+  },
+  "past": {
+   "en": "he bred",
+   "fi": "hän lisääntyi"
+  },
+  "perfect": {
+   "en": "he has bred",
+   "fi": "hän on lisääntynyt"
+  },
+  "future": {
+   "en": "he will breed",
+   "fi": "hän lisääntyy myöhemmin"
+  },
+  "participle": {
+   "en": "bred",
+   "fi": "lisääntynyt"
+  }
+ },
+ {
+  "id": "a1:111",
+  "infinitive": {
+   "en": "bring",
+   "fi": "tuoda"
+  },
+  "present": {
+   "en": "I bring · he brings",
+   "fi": "minä tuon · hän tuo"
+  },
+  "continuous": {
+   "en": "he is bringing",
+   "fi": "hän tuo juuri nyt"
+  },
+  "past": {
+   "en": "he brought",
+   "fi": "hän toi"
+  },
+  "perfect": {
+   "en": "he has brought",
+   "fi": "hän on tuonut"
+  },
+  "future": {
+   "en": "he will bring",
+   "fi": "hän tuo myöhemmin"
+  },
+  "participle": {
+   "en": "brought",
+   "fi": "tuotu"
+  }
+ },
+ {
+  "id": "a2:206",
+  "infinitive": {
+   "en": "build",
+   "fi": "rakentaa"
+  },
+  "present": {
+   "en": "I build · he builds",
+   "fi": "minä rakennan · hän rakentaa"
+  },
+  "continuous": {
+   "en": "he is building",
+   "fi": "hän rakentaa juuri nyt"
+  },
+  "past": {
+   "en": "he built",
+   "fi": "hän rakensi"
+  },
+  "perfect": {
+   "en": "he has built",
+   "fi": "hän on rakentanut"
+  },
+  "future": {
+   "en": "he will build",
+   "fi": "hän rakentaa myöhemmin"
+  },
+  "participle": {
+   "en": "built",
+   "fi": "rakennettu"
+  }
+ },
+ {
+  "id": "a2:289",
+  "infinitive": {
+   "en": "burn",
+   "fi": "palaa • polttaa"
+  },
+  "present": {
+   "en": "I burn · he burns",
+   "fi": "minä palan · hän palaa"
+  },
+  "continuous": {
+   "en": "he is burning",
+   "fi": "hän palaa juuri nyt"
+  },
+  "past": {
+   "en": "he burnt / burned",
+   "fi": "hän paloi"
+  },
+  "perfect": {
+   "en": "he has burnt / burned",
+   "fi": "hän on palanut"
+  },
+  "future": {
+   "en": "he will burn",
+   "fi": "hän palaa myöhemmin"
+  },
+  "participle": {
+   "en": "burnt / burned",
+   "fi": "palanut"
+  }
+ },
+ {
+  "id": "b1:2122",
+  "infinitive": {
+   "en": "burst",
+   "fi": "haljeta • puhjeta"
+  },
+  "present": {
+   "en": "it bursts",
+   "fi": "se halkeaa"
+  },
+  "continuous": {
+   "en": "it is bursting",
+   "fi": "se halkeaa juuri nyt"
+  },
+  "past": {
+   "en": "it burst",
+   "fi": "se halkesi"
+  },
+  "perfect": {
+   "en": "it has burst",
+   "fi": "se on haljennut"
+  },
+  "future": {
+   "en": "it will burst",
+   "fi": "se halkeaa myöhemmin"
+  },
+  "participle": {
+   "en": "burst",
+   "fi": "haljennut"
+  }
+ },
+ {
+  "id": "a1:307",
+  "infinitive": {
+   "en": "buy",
+   "fi": "ostaa"
+  },
+  "present": {
+   "en": "I buy · he buys",
+   "fi": "minä ostan · hän ostaa"
+  },
+  "continuous": {
+   "en": "he is buying",
+   "fi": "hän ostaa juuri nyt"
+  },
+  "past": {
+   "en": "he bought",
+   "fi": "hän osti"
+  },
+  "perfect": {
+   "en": "he has bought",
+   "fi": "hän on ostanut"
+  },
+  "future": {
+   "en": "he will buy",
+   "fi": "hän ostaa myöhemmin"
+  },
+  "participle": {
+   "en": "bought",
+   "fi": "ostettu"
+  }
+ },
+ {
+  "id": "a2:460",
+  "infinitive": {
+   "en": "catch",
+   "fi": "ottaa kiinni • pyydystää"
+  },
+  "present": {
+   "en": "I catch · he catches",
+   "fi": "minä otan kiinni · hän ottaa kiinni"
+  },
+  "continuous": {
+   "en": "he is catching",
+   "fi": "hän ottaa juuri nyt kiinni"
+  },
+  "past": {
+   "en": "he caught",
+   "fi": "hän otti kiinni"
+  },
+  "perfect": {
+   "en": "he has caught",
+   "fi": "hän on ottanut kiinni"
+  },
+  "future": {
+   "en": "he will catch",
+   "fi": "hän ottaa myöhemmin kiinni"
+  },
+  "participle": {
+   "en": "caught",
+   "fi": "otettu kiinni"
+  }
+ },
+ {
+  "id": "a2:1549",
+  "infinitive": {
+   "en": "choose",
+   "fi": "valita"
+  },
+  "present": {
+   "en": "I choose · he chooses",
+   "fi": "minä valitsen · hän valitsee"
+  },
+  "continuous": {
+   "en": "he is choosing",
+   "fi": "hän valitsee juuri nyt"
+  },
+  "past": {
+   "en": "he chose",
+   "fi": "hän valitsi"
+  },
+  "perfect": {
+   "en": "he has chosen",
+   "fi": "hän on valinnut"
+  },
+  "future": {
+   "en": "he will choose",
+   "fi": "hän valitsee myöhemmin"
+  },
+  "participle": {
+   "en": "chosen",
+   "fi": "valittu"
+  }
+ },
+ {
+  "id": "b2:2697",
+  "infinitive": {
+   "en": "cling",
+   "fi": "takertua"
+  },
+  "present": {
+   "en": "I cling · he clings",
+   "fi": "minä takerrun · hän takertuu"
+  },
+  "continuous": {
+   "en": "he is clinging",
+   "fi": "hän takertuu juuri nyt"
+  },
+  "past": {
+   "en": "he clung",
+   "fi": "hän takertui"
+  },
+  "perfect": {
+   "en": "he has clung",
+   "fi": "hän on takertunut"
+  },
+  "future": {
+   "en": "he will cling",
+   "fi": "hän takertuu myöhemmin"
+  },
+  "participle": {
+   "en": "clung",
+   "fi": "takertunut"
+  }
+ },
+ {
+  "id": "a1:318",
+  "infinitive": {
+   "en": "come",
+   "fi": "tulla"
+  },
+  "present": {
+   "en": "I come · he comes",
+   "fi": "minä tulen · hän tulee"
+  },
+  "continuous": {
+   "en": "he is coming",
+   "fi": "hän tulee juuri nyt"
+  },
+  "past": {
+   "en": "he came",
+   "fi": "hän tuli"
+  },
+  "perfect": {
+   "en": "he has come",
+   "fi": "hän on tullut"
+  },
+  "future": {
+   "en": "he will come",
+   "fi": "hän tulee myöhemmin"
+  },
+  "participle": {
+   "en": "come",
+   "fi": "tullut"
+  }
+ },
+ {
+  "id": "a1:320",
+  "infinitive": {
+   "en": "cost",
+   "fi": "maksaa"
+  },
+  "present": {
+   "en": "it costs",
+   "fi": "se maksaa"
+  },
+  "continuous": {
+   "en": "",
+   "fi": ""
+  },
+  "past": {
+   "en": "it cost",
+   "fi": "se maksoi"
+  },
+  "perfect": {
+   "en": "it has cost",
+   "fi": "se on maksanut"
+  },
+  "future": {
+   "en": "it will cost",
+   "fi": "se maksaa myöhemmin"
+  },
+  "participle": {
+   "en": "cost",
+   "fi": "maksanut"
+  }
+ },
+ {
+  "id": "a2:1241",
+  "infinitive": {
+   "en": "cut",
+   "fi": "leikata"
+  },
+  "present": {
+   "en": "I cut · he cuts",
+   "fi": "minä leikkaan · hän leikkaa"
+  },
+  "continuous": {
+   "en": "he is cutting",
+   "fi": "hän leikkaa juuri nyt"
+  },
+  "past": {
+   "en": "he cut",
+   "fi": "hän leikkasi"
+  },
+  "perfect": {
+   "en": "he has cut",
+   "fi": "hän on leikannut"
+  },
+  "future": {
+   "en": "he will cut",
+   "fi": "hän leikkaa myöhemmin"
+  },
+  "participle": {
+   "en": "cut",
+   "fi": "leikattu"
+  }
+ },
+ {
+  "id": "a2:600",
+  "infinitive": {
+   "en": "dig",
+   "fi": "kaivaa"
+  },
+  "present": {
+   "en": "I dig · he digs",
+   "fi": "minä kaivan · hän kaivaa"
+  },
+  "continuous": {
+   "en": "he is digging",
+   "fi": "hän kaivaa juuri nyt"
+  },
+  "past": {
+   "en": "he dug",
+   "fi": "hän kaivoi"
+  },
+  "perfect": {
+   "en": "he has dug",
+   "fi": "hän on kaivanut"
+  },
+  "future": {
+   "en": "he will dig",
+   "fi": "hän kaivaa myöhemmin"
+  },
+  "participle": {
+   "en": "dug",
+   "fi": "kaivettu"
+  }
+ },
+ {
+  "id": "b1:2857",
+  "infinitive": {
+   "en": "dive",
+   "fi": "sukeltaa"
+  },
+  "present": {
+   "en": "I dive · he dives",
+   "fi": "minä sukellan · hän sukeltaa"
+  },
+  "continuous": {
+   "en": "he is diving",
+   "fi": "hän sukeltaa juuri nyt"
+  },
+  "past": {
+   "en": "he dived",
+   "fi": "hän sukelsi"
+  },
+  "perfect": {
+   "en": "he has dived",
+   "fi": "hän on sukeltanut"
+  },
+  "future": {
+   "en": "he will dive",
+   "fi": "hän sukeltaa myöhemmin"
+  },
+  "participle": {
+   "en": "dived",
+   "fi": "sukeltanut"
+  }
+ },
+ {
+  "id": "a2:1595",
+  "infinitive": {
+   "en": "draw",
+   "fi": "piirtää"
+  },
+  "present": {
+   "en": "I draw · he draws",
+   "fi": "minä piirrän · hän piirtää"
+  },
+  "continuous": {
+   "en": "he is drawing",
+   "fi": "hän piirtää juuri nyt"
+  },
+  "past": {
+   "en": "he drew",
+   "fi": "hän piirsi"
+  },
+  "perfect": {
+   "en": "he has drawn",
+   "fi": "hän on piirtänyt"
+  },
+  "future": {
+   "en": "he will draw",
+   "fi": "hän piirtää myöhemmin"
+  },
+  "participle": {
+   "en": "drawn",
+   "fi": "piirretty"
+  }
+ },
+ {
+  "id": "a2:1465",
+  "infinitive": {
+   "en": "dream",
+   "fi": "uneksia • nähdä unta"
+  },
+  "present": {
+   "en": "I dream · he dreams",
+   "fi": "minä uneksin · hän uneksii"
+  },
+  "continuous": {
+   "en": "he is dreaming",
+   "fi": "hän uneksii juuri nyt"
+  },
+  "past": {
+   "en": "he dreamt / dreamed",
+   "fi": "hän uneksi"
+  },
+  "perfect": {
+   "en": "he has dreamt / dreamed",
+   "fi": "hän on uneksinut"
+  },
+  "future": {
+   "en": "he will dream",
+   "fi": "hän uneksii myöhemmin"
+  },
+  "participle": {
+   "en": "dreamt / dreamed",
+   "fi": "uneksinut"
+  }
+ },
+ {
+  "id": "a1:604",
+  "infinitive": {
+   "en": "drink",
+   "fi": "juoda"
+  },
+  "present": {
+   "en": "I drink · he drinks",
+   "fi": "minä juon · hän juo"
+  },
+  "continuous": {
+   "en": "he is drinking",
+   "fi": "hän juo juuri nyt"
+  },
+  "past": {
+   "en": "he drank",
+   "fi": "hän joi"
+  },
+  "perfect": {
+   "en": "he has drunk",
+   "fi": "hän on juonut"
+  },
+  "future": {
+   "en": "he will drink",
+   "fi": "hän juo myöhemmin"
+  },
+  "participle": {
+   "en": "drunk",
+   "fi": "juotu"
+  }
+ },
+ {
+  "id": "a1:172",
+  "infinitive": {
+   "en": "drive",
+   "fi": "ajaa"
+  },
+  "present": {
+   "en": "I drive · he drives",
+   "fi": "minä ajan · hän ajaa"
+  },
+  "continuous": {
+   "en": "he is driving",
+   "fi": "hän ajaa juuri nyt"
+  },
+  "past": {
+   "en": "he drove",
+   "fi": "hän ajoi"
+  },
+  "perfect": {
+   "en": "he has driven",
+   "fi": "hän on ajanut"
+  },
+  "future": {
+   "en": "he will drive",
+   "fi": "hän ajaa myöhemmin"
+  },
+  "participle": {
+   "en": "driven",
+   "fi": "ajanut"
+  }
+ },
+ {
+  "id": "a1:690",
+  "infinitive": {
+   "en": "eat",
+   "fi": "syödä"
+  },
+  "present": {
+   "en": "I eat · he eats",
+   "fi": "minä syön · hän syö"
+  },
+  "continuous": {
+   "en": "he is eating",
+   "fi": "hän syö juuri nyt"
+  },
+  "past": {
+   "en": "he ate",
+   "fi": "hän söi"
+  },
+  "perfect": {
+   "en": "he has eaten",
+   "fi": "hän on syönyt"
+  },
+  "future": {
+   "en": "he will eat",
+   "fi": "hän syö myöhemmin"
+  },
+  "participle": {
+   "en": "eaten",
+   "fi": "syöty"
+  }
+ },
+ {
+  "id": "a2:456",
+  "infinitive": {
+   "en": "fall",
+   "fi": "pudota • kaatua"
+  },
+  "present": {
+   "en": "I fall · he falls",
+   "fi": "minä putoan · hän putoaa"
+  },
+  "continuous": {
+   "en": "he is falling",
+   "fi": "hän putoaa juuri nyt"
+  },
+  "past": {
+   "en": "he fell",
+   "fi": "hän putosi"
+  },
+  "perfect": {
+   "en": "he has fallen",
+   "fi": "hän on pudonnut"
+  },
+  "future": {
+   "en": "he will fall",
+   "fi": "hän putoaa myöhemmin"
+  },
+  "participle": {
+   "en": "fallen",
+   "fi": "pudonnut"
+  }
+ },
+ {
+  "id": "a2:549",
+  "infinitive": {
+   "en": "feed",
+   "fi": "ruokkia"
+  },
+  "present": {
+   "en": "I feed · he feeds",
+   "fi": "minä ruokin · hän ruokkii"
+  },
+  "continuous": {
+   "en": "he is feeding",
+   "fi": "hän ruokkii juuri nyt"
+  },
+  "past": {
+   "en": "he fed",
+   "fi": "hän ruokki"
+  },
+  "perfect": {
+   "en": "he has fed",
+   "fi": "hän on ruokkinut"
+  },
+  "future": {
+   "en": "he will feed",
+   "fi": "hän ruokkii myöhemmin"
+  },
+  "participle": {
+   "en": "fed",
+   "fi": "ruokittu"
+  }
+ },
+ {
+  "id": "a2:538",
+  "infinitive": {
+   "en": "feel",
+   "fi": "tuntea"
+  },
+  "present": {
+   "en": "I feel · he feels",
+   "fi": "minä tunnen · hän tuntee"
+  },
+  "continuous": {
+   "en": "he is feeling",
+   "fi": "hän tuntee juuri nyt"
+  },
+  "past": {
+   "en": "he felt",
+   "fi": "hän tunsi"
+  },
+  "perfect": {
+   "en": "he has felt",
+   "fi": "hän on tuntenut"
+  },
+  "future": {
+   "en": "he will feel",
+   "fi": "hän tuntee myöhemmin"
+  },
+  "participle": {
+   "en": "felt",
+   "fi": "tunnettu"
+  }
+ },
+ {
+  "id": "b1:1460",
+  "infinitive": {
+   "en": "fight",
+   "fi": "taistella"
+  },
+  "present": {
+   "en": "I fight · he fights",
+   "fi": "minä taistelen · hän taistelee"
+  },
+  "continuous": {
+   "en": "he is fighting",
+   "fi": "hän taistelee juuri nyt"
+  },
+  "past": {
+   "en": "he fought",
+   "fi": "hän taisteli"
+  },
+  "perfect": {
+   "en": "he has fought",
+   "fi": "hän on taistellut"
+  },
+  "future": {
+   "en": "he will fight",
+   "fi": "hän taistelee myöhemmin"
+  },
+  "participle": {
+   "en": "fought",
+   "fi": "taistellut"
+  }
+ },
+ {
+  "id": "a1:187",
+  "infinitive": {
+   "en": "find",
+   "fi": "löytää • pitää (jonakin)"
+  },
+  "present": {
+   "en": "I find · he finds",
+   "fi": "minä löydän · hän löytää"
+  },
+  "continuous": {
+   "en": "he is finding",
+   "fi": "hän löytää juuri nyt"
+  },
+  "past": {
+   "en": "he found",
+   "fi": "hän löysi"
+  },
+  "perfect": {
+   "en": "he has found",
+   "fi": "hän on löytänyt"
+  },
+  "future": {
+   "en": "he will find",
+   "fi": "hän löytää myöhemmin"
+  },
+  "participle": {
+   "en": "found",
+   "fi": "löydetty"
+  }
+ },
+ {
+  "id": "a1:471",
+  "infinitive": {
+   "en": "fit",
+   "fi": "sopia"
+  },
+  "present": {
+   "en": "it fits",
+   "fi": "se sopii"
+  },
+  "continuous": {
+   "en": "",
+   "fi": ""
+  },
+  "past": {
+   "en": "it fitted",
+   "fi": "se sopi"
+  },
+  "perfect": {
+   "en": "it has fitted",
+   "fi": "se on sopinut"
+  },
+  "future": {
+   "en": "it will fit",
+   "fi": "se sopii myöhemmin"
+  },
+  "participle": {
+   "en": "fitted",
+   "fi": "sopinut"
+  }
+ },
+ {
+  "id": "b1:910",
+  "infinitive": {
+   "en": "flee",
+   "fi": "paeta"
+  },
+  "present": {
+   "en": "I flee · he flees",
+   "fi": "minä pakenen · hän pakenee"
+  },
+  "continuous": {
+   "en": "he is fleeing",
+   "fi": "hän pakenee juuri nyt"
+  },
+  "past": {
+   "en": "he fled",
+   "fi": "hän pakeni"
+  },
+  "perfect": {
+   "en": "he has fled",
+   "fi": "hän on paennut"
+  },
+  "future": {
+   "en": "he will flee",
+   "fi": "hän pakenee myöhemmin"
+  },
+  "participle": {
+   "en": "fled",
+   "fi": "paennut"
+  }
+ },
+ {
+  "id": "a1:192",
+  "infinitive": {
+   "en": "fly",
+   "fi": "lentää"
+  },
+  "present": {
+   "en": "I fly · he flies",
+   "fi": "minä lennän · hän lentää"
+  },
+  "continuous": {
+   "en": "he is flying",
+   "fi": "hän lentää juuri nyt"
+  },
+  "past": {
+   "en": "he flew",
+   "fi": "hän lensi"
+  },
+  "perfect": {
+   "en": "he has flown",
+   "fi": "hän on lentänyt"
+  },
+  "future": {
+   "en": "he will fly",
+   "fi": "hän lentää myöhemmin"
+  },
+  "participle": {
+   "en": "flown",
+   "fi": "lentänyt"
+  }
+ },
+ {
+  "id": "a2:1508",
+  "infinitive": {
+   "en": "forbid",
+   "fi": "kieltää"
+  },
+  "present": {
+   "en": "I forbid · he forbids",
+   "fi": "minä kiellän · hän kieltää"
+  },
+  "continuous": {
+   "en": "he is forbidding",
+   "fi": "hän kieltää juuri nyt"
+  },
+  "past": {
+   "en": "he forbade",
+   "fi": "hän kielsi"
+  },
+  "perfect": {
+   "en": "he has forbidden",
+   "fi": "hän on kieltänyt"
+  },
+  "future": {
+   "en": "he will forbid",
+   "fi": "hän kieltää myöhemmin"
+  },
+  "participle": {
+   "en": "forbidden",
+   "fi": "kielletty"
+  }
+ },
+ {
+  "id": "b2:1985",
+  "infinitive": {
+   "en": "foresee",
+   "fi": "ennakoida • nähdä ennalta"
+  },
+  "present": {
+   "en": "I foresee · he foresees",
+   "fi": "minä ennakoin · hän ennakoi"
+  },
+  "continuous": {
+   "en": "he is foreseeing",
+   "fi": "hän ennakoi juuri nyt"
+  },
+  "past": {
+   "en": "he foresaw",
+   "fi": "hän ennakoi"
+  },
+  "perfect": {
+   "en": "he has foreseen",
+   "fi": "hän on ennakoinut"
+  },
+  "future": {
+   "en": "he will foresee",
+   "fi": "hän ennakoi myöhemmin"
+  },
+  "participle": {
+   "en": "foreseen",
+   "fi": "ennakoitu"
+  }
+ },
+ {
+  "id": "a2:1513",
+  "infinitive": {
+   "en": "forget",
+   "fi": "unohtaa"
+  },
+  "present": {
+   "en": "I forget · he forgets",
+   "fi": "minä unohdan · hän unohtaa"
+  },
+  "continuous": {
+   "en": "he is forgetting",
+   "fi": "hän unohtaa juuri nyt"
+  },
+  "past": {
+   "en": "he forgot",
+   "fi": "hän unohti"
+  },
+  "perfect": {
+   "en": "he has forgotten",
+   "fi": "hän on unohtanut"
+  },
+  "future": {
+   "en": "he will forget",
+   "fi": "hän unohtaa myöhemmin"
+  },
+  "participle": {
+   "en": "forgotten",
+   "fi": "unohdettu"
+  }
+ },
+ {
+  "id": "b1:3130",
+  "infinitive": {
+   "en": "forgive",
+   "fi": "antaa anteeksi"
+  },
+  "present": {
+   "en": "I forgive · he forgives",
+   "fi": "minä annan anteeksi · hän antaa anteeksi"
+  },
+  "continuous": {
+   "en": "he is forgiving",
+   "fi": "hän antaa juuri nyt anteeksi"
+  },
+  "past": {
+   "en": "he forgave",
+   "fi": "hän antoi anteeksi"
+  },
+  "perfect": {
+   "en": "he has forgiven",
+   "fi": "hän on antanut anteeksi"
+  },
+  "future": {
+   "en": "he will forgive",
+   "fi": "hän antaa myöhemmin anteeksi"
+  },
+  "participle": {
+   "en": "forgiven",
+   "fi": "annettu anteeksi"
+  }
+ },
+ {
+  "id": "a2:527",
+  "infinitive": {
+   "en": "freeze",
+   "fi": "palella • jäätyä"
+  },
+  "present": {
+   "en": "I freeze · he freezes",
+   "fi": "minä palelen · hän palelee"
+  },
+  "continuous": {
+   "en": "he is freezing",
+   "fi": "hän palelee juuri nyt"
+  },
+  "past": {
+   "en": "he froze",
+   "fi": "hän paleli"
+  },
+  "perfect": {
+   "en": "he has frozen",
+   "fi": "hän on palellut"
+  },
+  "future": {
+   "en": "he will freeze",
+   "fi": "hän palelee myöhemmin"
+  },
+  "participle": {
+   "en": "frozen",
+   "fi": "palellut"
+  }
+ },
+ {
+  "id": "a1:82",
+  "infinitive": {
+   "en": "get",
+   "fi": "saada"
+  },
+  "present": {
+   "en": "I get · he gets",
+   "fi": "minä saan · hän saa"
+  },
+  "continuous": {
+   "en": "he is getting",
+   "fi": "hän saa juuri nyt"
+  },
+  "past": {
+   "en": "he got",
+   "fi": "hän sai"
+  },
+  "perfect": {
+   "en": "he has got",
+   "fi": "hän on saanut"
+  },
+  "future": {
+   "en": "he will get",
+   "fi": "hän saa myöhemmin"
+  },
+  "participle": {
+   "en": "got",
+   "fi": "saatu"
+  }
+ },
+ {
+  "id": "a1:223",
+  "infinitive": {
+   "en": "give",
+   "fi": "antaa"
+  },
+  "present": {
+   "en": "I give · he gives",
+   "fi": "minä annan · hän antaa"
+  },
+  "continuous": {
+   "en": "he is giving",
+   "fi": "hän antaa juuri nyt"
+  },
+  "past": {
+   "en": "he gave",
+   "fi": "hän antoi"
+  },
+  "perfect": {
+   "en": "he has given",
+   "fi": "hän on antanut"
+  },
+  "future": {
+   "en": "he will give",
+   "fi": "hän antaa myöhemmin"
+  },
+  "participle": {
+   "en": "given",
+   "fi": "annettu"
+  }
+ },
+ {
+  "id": "a1:227",
+  "infinitive": {
+   "en": "go",
+   "fi": "mennä • lähteä"
+  },
+  "present": {
+   "en": "I go · he goes",
+   "fi": "minä menen · hän menee"
+  },
+  "continuous": {
+   "en": "he is going",
+   "fi": "hän menee juuri nyt"
+  },
+  "past": {
+   "en": "he went",
+   "fi": "hän meni"
+  },
+  "perfect": {
+   "en": "he has gone",
+   "fi": "hän on mennyt"
+  },
+  "future": {
+   "en": "he will go",
+   "fi": "hän menee myöhemmin"
+  },
+  "participle": {
+   "en": "gone",
+   "fi": "mennyt"
+  }
+ },
+ {
+  "id": "b1:1817",
+  "infinitive": {
+   "en": "grind",
+   "fi": "jauhaa"
+  },
+  "present": {
+   "en": "I grind · he grinds",
+   "fi": "minä jauhan · hän jauhaa"
+  },
+  "continuous": {
+   "en": "he is grinding",
+   "fi": "hän jauhaa juuri nyt"
+  },
+  "past": {
+   "en": "he ground",
+   "fi": "hän jauhoi"
+  },
+  "perfect": {
+   "en": "he has ground",
+   "fi": "hän on jauhanut"
+  },
+  "future": {
+   "en": "he will grind",
+   "fi": "hän jauhaa myöhemmin"
+  },
+  "participle": {
+   "en": "ground",
+   "fi": "jauhettu"
+  }
+ },
+ {
+  "id": "a2:1547",
+  "infinitive": {
+   "en": "grow",
+   "fi": "kasvaa"
+  },
+  "present": {
+   "en": "I grow · he grows",
+   "fi": "minä kasvan · hän kasvaa"
+  },
+  "continuous": {
+   "en": "he is growing",
+   "fi": "hän kasvaa juuri nyt"
+  },
+  "past": {
+   "en": "he grew",
+   "fi": "hän kasvoi"
+  },
+  "perfect": {
+   "en": "he has grown",
+   "fi": "hän on kasvanut"
+  },
+  "future": {
+   "en": "he will grow",
+   "fi": "hän kasvaa myöhemmin"
+  },
+  "participle": {
+   "en": "grown",
+   "fi": "kasvanut"
+  }
+ },
+ {
+  "id": "a2:631",
+  "infinitive": {
+   "en": "hang",
+   "fi": "riippua • ripustaa"
+  },
+  "present": {
+   "en": "I hang · he hangs",
+   "fi": "minä riipun · hän riippuu"
+  },
+  "continuous": {
+   "en": "he is hanging",
+   "fi": "hän riippuu juuri nyt"
+  },
+  "past": {
+   "en": "he hung",
+   "fi": "hän riippui"
+  },
+  "perfect": {
+   "en": "he has hung",
+   "fi": "hän on riippunut"
+  },
+  "future": {
+   "en": "he will hang",
+   "fi": "hän riippuu myöhemmin"
+  },
+  "participle": {
+   "en": "hung",
+   "fi": "riippunut"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "hear",
+   "fi": "kuulla"
+  },
+  "present": {
+   "en": "I hear · he hears",
+   "fi": "minä kuulen · hän kuulee"
+  },
+  "continuous": {
+   "en": "",
+   "fi": ""
+  },
+  "past": {
+   "en": "he heard",
+   "fi": "hän kuuli"
+  },
+  "perfect": {
+   "en": "he has heard",
+   "fi": "hän on kuullut"
+  },
+  "future": {
+   "en": "he will hear",
+   "fi": "hän kuulee myöhemmin"
+  },
+  "participle": {
+   "en": "heard",
+   "fi": "kuultu"
+  }
+ },
+ {
+  "id": "a2:1525",
+  "infinitive": {
+   "en": "hide",
+   "fi": "piilottaa • piiloutua"
+  },
+  "present": {
+   "en": "I hide · he hides",
+   "fi": "minä piilotan · hän piilottaa"
+  },
+  "continuous": {
+   "en": "he is hiding",
+   "fi": "hän piilottaa juuri nyt"
+  },
+  "past": {
+   "en": "he hid",
+   "fi": "hän piilotti"
+  },
+  "perfect": {
+   "en": "he has hidden",
+   "fi": "hän on piilottanut"
+  },
+  "future": {
+   "en": "he will hide",
+   "fi": "hän piilottaa myöhemmin"
+  },
+  "participle": {
+   "en": "hidden",
+   "fi": "piilotettu"
+  }
+ },
+ {
+  "id": "a2:1225",
+  "infinitive": {
+   "en": "hit",
+   "fi": "lyödä • osua"
+  },
+  "present": {
+   "en": "I hit · he hits",
+   "fi": "minä lyön · hän lyö"
+  },
+  "continuous": {
+   "en": "he is hitting",
+   "fi": "hän lyö juuri nyt"
+  },
+  "past": {
+   "en": "he hit",
+   "fi": "hän löi"
+  },
+  "perfect": {
+   "en": "he has hit",
+   "fi": "hän on lyönyt"
+  },
+  "future": {
+   "en": "he will hit",
+   "fi": "hän lyö myöhemmin"
+  },
+  "participle": {
+   "en": "hit",
+   "fi": "lyöty"
+  }
+ },
+ {
+  "id": "a1:265",
+  "infinitive": {
+   "en": "hold",
+   "fi": "pidellä • pitää (kiinni)"
+  },
+  "present": {
+   "en": "I hold · he holds",
+   "fi": "minä pitelen · hän pitelee"
+  },
+  "continuous": {
+   "en": "he is holding",
+   "fi": "hän pitelee juuri nyt"
+  },
+  "past": {
+   "en": "he held",
+   "fi": "hän piteli"
+  },
+  "perfect": {
+   "en": "he has held",
+   "fi": "hän on pidellyt"
+  },
+  "future": {
+   "en": "he will hold",
+   "fi": "hän pitelee myöhemmin"
+  },
+  "participle": {
+   "en": "held",
+   "fi": "pidelty"
+  }
+ },
+ {
+  "id": "a2:1569",
+  "infinitive": {
+   "en": "hurt",
+   "fi": "satuttaa • sattua"
+  },
+  "present": {
+   "en": "I hurt · he hurts",
+   "fi": "minä satutan · hän satuttaa"
+  },
+  "continuous": {
+   "en": "he is hurting",
+   "fi": "hän satuttaa juuri nyt"
+  },
+  "past": {
+   "en": "he hurt",
+   "fi": "hän satutti"
+  },
+  "perfect": {
+   "en": "he has hurt",
+   "fi": "hän on satuttanut"
+  },
+  "future": {
+   "en": "he will hurt",
+   "fi": "hän satuttaa myöhemmin"
+  },
+  "participle": {
+   "en": "hurt",
+   "fi": "satutettu"
+  }
+ },
+ {
+  "id": "a2:221",
+  "infinitive": {
+   "en": "keep",
+   "fi": "pitää • säilyttää"
+  },
+  "present": {
+   "en": "I keep · he keeps",
+   "fi": "minä pidän · hän pitää"
+  },
+  "continuous": {
+   "en": "he is keeping",
+   "fi": "hän pitää juuri nyt"
+  },
+  "past": {
+   "en": "he kept",
+   "fi": "hän piti"
+  },
+  "perfect": {
+   "en": "he has kept",
+   "fi": "hän on pitänyt"
+  },
+  "future": {
+   "en": "he will keep",
+   "fi": "hän pitää myöhemmin"
+  },
+  "participle": {
+   "en": "kept",
+   "fi": "pidetty"
+  }
+ },
+ {
+  "id": "a2:822",
+  "infinitive": {
+   "en": "kneel",
+   "fi": "olla polvillaan • polvistua"
+  },
+  "present": {
+   "en": "I kneel · he kneels",
+   "fi": "minä olen polvillani · hän on polvillaan"
+  },
+  "continuous": {
+   "en": "he is kneeling",
+   "fi": "hän on juuri nyt polvillaan"
+  },
+  "past": {
+   "en": "he knelt",
+   "fi": "hän oli polvillaan"
+  },
+  "perfect": {
+   "en": "he has knelt",
+   "fi": "hän on ollut polvillaan"
+  },
+  "future": {
+   "en": "he will kneel",
+   "fi": "hän on myöhemmin polvillaan"
+  },
+  "participle": {
+   "en": "knelt",
+   "fi": "ollut polvillaan"
+  }
+ },
+ {
+  "id": "a1:311",
+  "infinitive": {
+   "en": "know",
+   "fi": "tietää • tuntea"
+  },
+  "present": {
+   "en": "I know · he knows",
+   "fi": "minä tiedän · hän tietää"
+  },
+  "continuous": {
+   "en": "",
+   "fi": ""
+  },
+  "past": {
+   "en": "he knew",
+   "fi": "hän tiesi"
+  },
+  "perfect": {
+   "en": "he has known",
+   "fi": "hän on tiennyt"
+  },
+  "future": {
+   "en": "he will know",
+   "fi": "hän tietää myöhemmin"
+  },
+  "participle": {
+   "en": "known",
+   "fi": "tiedetty"
+  }
+ },
+ {
+  "id": "a2:889",
+  "infinitive": {
+   "en": "lay",
+   "fi": "panna • laskea"
+  },
+  "present": {
+   "en": "I lay · he lays",
+   "fi": "minä panen · hän panee"
+  },
+  "continuous": {
+   "en": "he is laying",
+   "fi": "hän panee juuri nyt"
+  },
+  "past": {
+   "en": "he laid",
+   "fi": "hän pani"
+  },
+  "perfect": {
+   "en": "he has laid",
+   "fi": "hän on pannut"
+  },
+  "future": {
+   "en": "he will lay",
+   "fi": "hän panee myöhemmin"
+  },
+  "participle": {
+   "en": "laid",
+   "fi": "pantu"
+  }
+ },
+ {
+  "id": "a2:539",
+  "infinitive": {
+   "en": "lead",
+   "fi": "johtaa • viedä"
+  },
+  "present": {
+   "en": "I lead · he leads",
+   "fi": "minä johdan · hän johtaa"
+  },
+  "continuous": {
+   "en": "he is leading",
+   "fi": "hän johtaa juuri nyt"
+  },
+  "past": {
+   "en": "he led",
+   "fi": "hän johti"
+  },
+  "perfect": {
+   "en": "he has led",
+   "fi": "hän on johtanut"
+  },
+  "future": {
+   "en": "he will lead",
+   "fi": "hän johtaa myöhemmin"
+  },
+  "participle": {
+   "en": "led",
+   "fi": "johdettu"
+  }
+ },
+ {
+  "id": "b1:120",
+  "infinitive": {
+   "en": "lean",
+   "fi": "nojata"
+  },
+  "present": {
+   "en": "I lean · he leans",
+   "fi": "minä nojaan · hän nojaa"
+  },
+  "continuous": {
+   "en": "he is leaning",
+   "fi": "hän nojaa juuri nyt"
+  },
+  "past": {
+   "en": "he leaned / leant",
+   "fi": "hän nojasi"
+  },
+  "perfect": {
+   "en": "he has leaned / leant",
+   "fi": "hän on nojannut"
+  },
+  "future": {
+   "en": "he will lean",
+   "fi": "hän nojaa myöhemmin"
+  },
+  "participle": {
+   "en": "leaned / leant",
+   "fi": "nojannut"
+  }
+ },
+ {
+  "id": "a1:4",
+  "infinitive": {
+   "en": "learn",
+   "fi": "oppia • opiskella"
+  },
+  "present": {
+   "en": "I learn · he learns",
+   "fi": "minä opin · hän oppii"
+  },
+  "continuous": {
+   "en": "he is learning",
+   "fi": "hän oppii juuri nyt"
+  },
+  "past": {
+   "en": "he learnt / learned",
+   "fi": "hän oppi"
+  },
+  "perfect": {
+   "en": "he has learnt / learned",
+   "fi": "hän on oppinut"
+  },
+  "future": {
+   "en": "he will learn",
+   "fi": "hän oppii myöhemmin"
+  },
+  "participle": {
+   "en": "learnt / learned",
+   "fi": "opittu"
+  }
+ },
+ {
+  "id": "a2:2",
+  "infinitive": {
+   "en": "leave",
+   "fi": "lähteä • jättää"
+  },
+  "present": {
+   "en": "I leave · he leaves",
+   "fi": "minä lähden · hän lähtee"
+  },
+  "continuous": {
+   "en": "he is leaving",
+   "fi": "hän lähtee juuri nyt"
+  },
+  "past": {
+   "en": "he left",
+   "fi": "hän lähti"
+  },
+  "perfect": {
+   "en": "he has left",
+   "fi": "hän on lähtenyt"
+  },
+  "future": {
+   "en": "he will leave",
+   "fi": "hän lähtee myöhemmin"
+  },
+  "participle": {
+   "en": "left",
+   "fi": "lähtenyt"
+  }
+ },
+ {
+  "id": "a2:877",
+  "infinitive": {
+   "en": "lend",
+   "fi": "lainata (jollekulle)"
+  },
+  "present": {
+   "en": "I lend · he lends",
+   "fi": "minä lainaan · hän lainaa"
+  },
+  "continuous": {
+   "en": "he is lending",
+   "fi": "hän lainaa juuri nyt"
+  },
+  "past": {
+   "en": "he lent",
+   "fi": "hän lainasi"
+  },
+  "perfect": {
+   "en": "he has lent",
+   "fi": "hän on lainannut"
+  },
+  "future": {
+   "en": "he will lend",
+   "fi": "hän lainaa myöhemmin"
+  },
+  "participle": {
+   "en": "lent",
+   "fi": "lainattu"
+  }
+ },
+ {
+  "id": "a1:356",
+  "infinitive": {
+   "en": "let",
+   "fi": "antaa (tehdä) • sallia"
+  },
+  "present": {
+   "en": "I let · he lets",
+   "fi": "minä annan · hän antaa"
+  },
+  "continuous": {
+   "en": "he is letting",
+   "fi": "hän antaa juuri nyt"
+  },
+  "past": {
+   "en": "he let",
+   "fi": "hän antoi"
+  },
+  "perfect": {
+   "en": "he has let",
+   "fi": "hän on antanut"
+  },
+  "future": {
+   "en": "he will let",
+   "fi": "hän antaa myöhemmin"
+  },
+  "participle": {
+   "en": "let",
+   "fi": "annettu"
+  }
+ },
+ {
+  "id": "a1:377",
+  "infinitive": {
+   "en": "lie",
+   "fi": "maata • sijaita"
+  },
+  "present": {
+   "en": "I lie · he lies",
+   "fi": "minä makaan · hän makaa"
+  },
+  "continuous": {
+   "en": "he is lying",
+   "fi": "hän makaa juuri nyt"
+  },
+  "past": {
+   "en": "he lay",
+   "fi": "hän makasi"
+  },
+  "perfect": {
+   "en": "he has lain",
+   "fi": "hän on maannut"
+  },
+  "future": {
+   "en": "he will lie",
+   "fi": "hän makaa myöhemmin"
+  },
+  "participle": {
+   "en": "lain",
+   "fi": "maannut"
+  }
+ },
+ {
+  "id": "a2:75",
+  "infinitive": {
+   "en": "light",
+   "fi": "sytyttää"
+  },
+  "present": {
+   "en": "I light · he lights",
+   "fi": "minä sytytän · hän sytyttää"
+  },
+  "continuous": {
+   "en": "he is lighting",
+   "fi": "hän sytyttää juuri nyt"
+  },
+  "past": {
+   "en": "he lit",
+   "fi": "hän sytytti"
+  },
+  "perfect": {
+   "en": "he has lit",
+   "fi": "hän on sytyttänyt"
+  },
+  "future": {
+   "en": "he will light",
+   "fi": "hän sytyttää myöhemmin"
+  },
+  "participle": {
+   "en": "lit",
+   "fi": "sytytetty"
+  }
+ },
+ {
+  "id": "a1:620",
+  "infinitive": {
+   "en": "lose",
+   "fi": "kadottaa • hävitä"
+  },
+  "present": {
+   "en": "I lose · he loses",
+   "fi": "minä kadotan · hän kadottaa"
+  },
+  "continuous": {
+   "en": "he is losing",
+   "fi": "hän kadottaa juuri nyt"
+  },
+  "past": {
+   "en": "he lost",
+   "fi": "hän kadotti"
+  },
+  "perfect": {
+   "en": "he has lost",
+   "fi": "hän on kadottanut"
+  },
+  "future": {
+   "en": "he will lose",
+   "fi": "hän kadottaa myöhemmin"
+  },
+  "participle": {
+   "en": "lost",
+   "fi": "kadotettu"
+  }
+ },
+ {
+  "id": "a1:386",
+  "infinitive": {
+   "en": "make",
+   "fi": "tehdä • valmistaa"
+  },
+  "present": {
+   "en": "I make · he makes",
+   "fi": "minä teen · hän tekee"
+  },
+  "continuous": {
+   "en": "he is making",
+   "fi": "hän tekee juuri nyt"
+  },
+  "past": {
+   "en": "he made",
+   "fi": "hän teki"
+  },
+  "perfect": {
+   "en": "he has made",
+   "fi": "hän on tehnyt"
+  },
+  "future": {
+   "en": "he will make",
+   "fi": "hän tekee myöhemmin"
+  },
+  "participle": {
+   "en": "made",
+   "fi": "tehty"
+  }
+ },
+ {
+  "id": "a1:75",
+  "infinitive": {
+   "en": "mean",
+   "fi": "tarkoittaa • merkitä"
+  },
+  "present": {
+   "en": "I mean · he means",
+   "fi": "minä tarkoitan · hän tarkoittaa"
+  },
+  "continuous": {
+   "en": "",
+   "fi": ""
+  },
+  "past": {
+   "en": "he meant",
+   "fi": "hän tarkoitti"
+  },
+  "perfect": {
+   "en": "he has meant",
+   "fi": "hän on tarkoittanut"
+  },
+  "future": {
+   "en": "he will mean",
+   "fi": "hän tarkoittaa myöhemmin"
+  },
+  "participle": {
+   "en": "meant",
+   "fi": "tarkoitettu"
+  }
+ },
+ {
+  "id": "a2:1300",
+  "infinitive": {
+   "en": "meet",
+   "fi": "tavata"
+  },
+  "present": {
+   "en": "I meet · he meets",
+   "fi": "minä tapaan · hän tapaa"
+  },
+  "continuous": {
+   "en": "he is meeting",
+   "fi": "hän tapaa juuri nyt"
+  },
+  "past": {
+   "en": "he met",
+   "fi": "hän tapasi"
+  },
+  "perfect": {
+   "en": "he has met",
+   "fi": "hän on tavannut"
+  },
+  "future": {
+   "en": "he will meet",
+   "fi": "hän tapaa myöhemmin"
+  },
+  "participle": {
+   "en": "met",
+   "fi": "tavattu"
+  }
+ },
+ {
+  "id": "b1:1396",
+  "infinitive": {
+   "en": "mislead",
+   "fi": "johtaa harhaan"
+  },
+  "present": {
+   "en": "I mislead · he misleads",
+   "fi": "minä johdan harhaan · hän johtaa harhaan"
+  },
+  "continuous": {
+   "en": "he is misleading",
+   "fi": "hän johtaa juuri nyt harhaan"
+  },
+  "past": {
+   "en": "he misled",
+   "fi": "hän johti harhaan"
+  },
+  "perfect": {
+   "en": "he has misled",
+   "fi": "hän on johtanut harhaan"
+  },
+  "future": {
+   "en": "he will mislead",
+   "fi": "hän johtaa myöhemmin harhaan"
+  },
+  "participle": {
+   "en": "misled",
+   "fi": "johdettu harhaan"
+  }
+ },
+ {
+  "id": "b1:1816",
+  "infinitive": {
+   "en": "mow",
+   "fi": "niittää • leikata"
+  },
+  "present": {
+   "en": "I mow · he mows",
+   "fi": "minä niitän · hän niittää"
+  },
+  "continuous": {
+   "en": "he is mowing",
+   "fi": "hän niittää juuri nyt"
+  },
+  "past": {
+   "en": "he mowed",
+   "fi": "hän niitti"
+  },
+  "perfect": {
+   "en": "he has mown / mowed",
+   "fi": "hän on niittänyt"
+  },
+  "future": {
+   "en": "he will mow",
+   "fi": "hän niittää myöhemmin"
+  },
+  "participle": {
+   "en": "mown / mowed",
+   "fi": "niitetty"
+  }
+ },
+ {
+  "id": "b1:2958",
+  "infinitive": {
+   "en": "overcome",
+   "fi": "voittaa • päästä yli"
+  },
+  "present": {
+   "en": "I overcome · he overcomes",
+   "fi": "minä voitan · hän voittaa"
+  },
+  "continuous": {
+   "en": "he is overcoming",
+   "fi": "hän voittaa juuri nyt"
+  },
+  "past": {
+   "en": "he overcame",
+   "fi": "hän voitti"
+  },
+  "perfect": {
+   "en": "he has overcome",
+   "fi": "hän on voittanut"
+  },
+  "future": {
+   "en": "he will overcome",
+   "fi": "hän voittaa myöhemmin"
+  },
+  "participle": {
+   "en": "overcome",
+   "fi": "voitettu"
+  }
+ },
+ {
+  "id": "b1:3101",
+  "infinitive": {
+   "en": "oversleep",
+   "fi": "nukkua liian pitkään"
+  },
+  "present": {
+   "en": "I oversleep · he oversleeps",
+   "fi": "minä nukun liian pitkään · hän nukkuu liian pitkään"
+  },
+  "continuous": {
+   "en": "he is oversleeping",
+   "fi": "hän nukkuu juuri nyt liian pitkään"
+  },
+  "past": {
+   "en": "he overslept",
+   "fi": "hän nukkui liian pitkään"
+  },
+  "perfect": {
+   "en": "he has overslept",
+   "fi": "hän on nukkunut liian pitkään"
+  },
+  "future": {
+   "en": "he will oversleep",
+   "fi": "hän nukkuu myöhemmin liian pitkään"
+  },
+  "participle": {
+   "en": "overslept",
+   "fi": "nukkunut liian pitkään"
+  }
+ },
+ {
+  "id": "b1:2948",
+  "infinitive": {
+   "en": "overtake",
+   "fi": "ohittaa"
+  },
+  "present": {
+   "en": "I overtake · he overtakes",
+   "fi": "minä ohitan · hän ohittaa"
+  },
+  "continuous": {
+   "en": "he is overtaking",
+   "fi": "hän ohittaa juuri nyt"
+  },
+  "past": {
+   "en": "he overtook",
+   "fi": "hän ohitti"
+  },
+  "perfect": {
+   "en": "he has overtaken",
+   "fi": "hän on ohittanut"
+  },
+  "future": {
+   "en": "he will overtake",
+   "fi": "hän ohittaa myöhemmin"
+  },
+  "participle": {
+   "en": "overtaken",
+   "fi": "ohitettu"
+  }
+ },
+ {
+  "id": "a1:778",
+  "infinitive": {
+   "en": "pay",
+   "fi": "maksaa"
+  },
+  "present": {
+   "en": "I pay · he pays",
+   "fi": "minä maksan · hän maksaa"
+  },
+  "continuous": {
+   "en": "he is paying",
+   "fi": "hän maksaa juuri nyt"
+  },
+  "past": {
+   "en": "he paid",
+   "fi": "hän maksoi"
+  },
+  "perfect": {
+   "en": "he has paid",
+   "fi": "hän on maksanut"
+  },
+  "future": {
+   "en": "he will pay",
+   "fi": "hän maksaa myöhemmin"
+  },
+  "participle": {
+   "en": "paid",
+   "fi": "maksettu"
+  }
+ },
+ {
+  "id": "b1:424",
+  "infinitive": {
+   "en": "prove",
+   "fi": "todistaa"
+  },
+  "present": {
+   "en": "I prove · he proves",
+   "fi": "minä todistan · hän todistaa"
+  },
+  "continuous": {
+   "en": "he is proving",
+   "fi": "hän todistaa juuri nyt"
+  },
+  "past": {
+   "en": "he proved",
+   "fi": "hän todisti"
+  },
+  "perfect": {
+   "en": "he has proved / proven",
+   "fi": "hän on todistanut"
+  },
+  "future": {
+   "en": "he will prove",
+   "fi": "hän todistaa myöhemmin"
+  },
+  "participle": {
+   "en": "proved / proven",
+   "fi": "todistettu"
+  }
+ },
+ {
+  "id": "a1:363",
+  "infinitive": {
+   "en": "put",
+   "fi": "panna • laittaa"
+  },
+  "present": {
+   "en": "I put · he puts",
+   "fi": "minä panen · hän panee"
+  },
+  "continuous": {
+   "en": "he is putting",
+   "fi": "hän panee juuri nyt"
+  },
+  "past": {
+   "en": "he put",
+   "fi": "hän pani"
+  },
+  "perfect": {
+   "en": "he has put",
+   "fi": "hän on pannut"
+  },
+  "future": {
+   "en": "he will put",
+   "fi": "hän panee myöhemmin"
+  },
+  "participle": {
+   "en": "put",
+   "fi": "pantu"
+  }
+ },
+ {
+  "id": "a1:369",
+  "infinitive": {
+   "en": "read",
+   "fi": "lukea"
+  },
+  "present": {
+   "en": "I read · he reads",
+   "fi": "minä luen · hän lukee"
+  },
+  "continuous": {
+   "en": "he is reading",
+   "fi": "hän lukee juuri nyt"
+  },
+  "past": {
+   "en": "he read",
+   "fi": "hän luki"
+  },
+  "perfect": {
+   "en": "he has read",
+   "fi": "hän on lukenut"
+  },
+  "future": {
+   "en": "he will read",
+   "fi": "hän lukee myöhemmin"
+  },
+  "participle": {
+   "en": "read",
+   "fi": "luettu"
+  }
+ },
+ {
+  "id": "a2:1150",
+  "infinitive": {
+   "en": "ride",
+   "fi": "ratsastaa • ajaa (pyörällä)"
+  },
+  "present": {
+   "en": "I ride · he rides",
+   "fi": "minä ratsastan · hän ratsastaa"
+  },
+  "continuous": {
+   "en": "he is riding",
+   "fi": "hän ratsastaa juuri nyt"
+  },
+  "past": {
+   "en": "he rode",
+   "fi": "hän ratsasti"
+  },
+  "perfect": {
+   "en": "he has ridden",
+   "fi": "hän on ratsastanut"
+  },
+  "future": {
+   "en": "he will ride",
+   "fi": "hän ratsastaa myöhemmin"
+  },
+  "participle": {
+   "en": "ridden",
+   "fi": "ratsastanut"
+  }
+ },
+ {
+  "id": "a2:817",
+  "infinitive": {
+   "en": "ring",
+   "fi": "soittaa • soida"
+  },
+  "present": {
+   "en": "I ring · he rings",
+   "fi": "minä soitan · hän soittaa"
+  },
+  "continuous": {
+   "en": "he is ringing",
+   "fi": "hän soittaa juuri nyt"
+  },
+  "past": {
+   "en": "he rang",
+   "fi": "hän soitti"
+  },
+  "perfect": {
+   "en": "he has rung",
+   "fi": "hän on soittanut"
+  },
+  "future": {
+   "en": "he will ring",
+   "fi": "hän soittaa myöhemmin"
+  },
+  "participle": {
+   "en": "rung",
+   "fi": "soittanut"
+  }
+ },
+ {
+  "id": "a2:116",
+  "infinitive": {
+   "en": "rise",
+   "fi": "nousta"
+  },
+  "present": {
+   "en": "I rise · he rises",
+   "fi": "minä nousen · hän nousee"
+  },
+  "continuous": {
+   "en": "he is rising",
+   "fi": "hän nousee juuri nyt"
+  },
+  "past": {
+   "en": "he rose",
+   "fi": "hän nousi"
+  },
+  "perfect": {
+   "en": "he has risen",
+   "fi": "hän on noussut"
+  },
+  "future": {
+   "en": "he will rise",
+   "fi": "hän nousee myöhemmin"
+  },
+  "participle": {
+   "en": "risen",
+   "fi": "noussut"
+  }
+ },
+ {
+  "id": "a1:357",
+  "infinitive": {
+   "en": "run",
+   "fi": "juosta • toimia"
+  },
+  "present": {
+   "en": "I run · he runs",
+   "fi": "minä juoksen · hän juoksee"
+  },
+  "continuous": {
+   "en": "he is running",
+   "fi": "hän juoksee juuri nyt"
+  },
+  "past": {
+   "en": "he ran",
+   "fi": "hän juoksi"
+  },
+  "perfect": {
+   "en": "he has run",
+   "fi": "hän on juossut"
+  },
+  "future": {
+   "en": "he will run",
+   "fi": "hän juoksee myöhemmin"
+  },
+  "participle": {
+   "en": "run",
+   "fi": "juossut"
+  }
+ },
+ {
+  "id": "a1:505",
+  "infinitive": {
+   "en": "say",
+   "fi": "sanoa"
+  },
+  "present": {
+   "en": "I say · he says",
+   "fi": "minä sanon · hän sanoo"
+  },
+  "continuous": {
+   "en": "he is saying",
+   "fi": "hän sanoo juuri nyt"
+  },
+  "past": {
+   "en": "he said",
+   "fi": "hän sanoi"
+  },
+  "perfect": {
+   "en": "he has said",
+   "fi": "hän on sanonut"
+  },
+  "future": {
+   "en": "he will say",
+   "fi": "hän sanoo myöhemmin"
+  },
+  "participle": {
+   "en": "said",
+   "fi": "sanottu"
+  }
+ },
+ {
+  "id": "a1:539",
+  "infinitive": {
+   "en": "see",
+   "fi": "nähdä"
+  },
+  "present": {
+   "en": "I see · he sees",
+   "fi": "minä näen · hän näkee"
+  },
+  "continuous": {
+   "en": "",
+   "fi": ""
+  },
+  "past": {
+   "en": "he saw",
+   "fi": "hän näki"
+  },
+  "perfect": {
+   "en": "he has seen",
+   "fi": "hän on nähnyt"
+  },
+  "future": {
+   "en": "he will see",
+   "fi": "hän näkee myöhemmin"
+  },
+  "participle": {
+   "en": "seen",
+   "fi": "nähty"
+  }
+ },
+ {
+  "id": "a1:619",
+  "infinitive": {
+   "en": "sell",
+   "fi": "myydä"
+  },
+  "present": {
+   "en": "I sell · he sells",
+   "fi": "minä myyn · hän myy"
+  },
+  "continuous": {
+   "en": "he is selling",
+   "fi": "hän myy juuri nyt"
+  },
+  "past": {
+   "en": "he sold",
+   "fi": "hän myi"
+  },
+  "perfect": {
+   "en": "he has sold",
+   "fi": "hän on myynyt"
+  },
+  "future": {
+   "en": "he will sell",
+   "fi": "hän myy myöhemmin"
+  },
+  "participle": {
+   "en": "sold",
+   "fi": "myyty"
+  }
+ },
+ {
+  "id": "a1:511",
+  "infinitive": {
+   "en": "send",
+   "fi": "lähettää"
+  },
+  "present": {
+   "en": "I send · he sends",
+   "fi": "minä lähetän · hän lähettää"
+  },
+  "continuous": {
+   "en": "he is sending",
+   "fi": "hän lähettää juuri nyt"
+  },
+  "past": {
+   "en": "he sent",
+   "fi": "hän lähetti"
+  },
+  "perfect": {
+   "en": "he has sent",
+   "fi": "hän on lähettänyt"
+  },
+  "future": {
+   "en": "he will send",
+   "fi": "hän lähettää myöhemmin"
+  },
+  "participle": {
+   "en": "sent",
+   "fi": "lähetetty"
+  }
+ },
+ {
+  "id": "b1:892",
+  "infinitive": {
+   "en": "set",
+   "fi": "asettaa • määrätä"
+  },
+  "present": {
+   "en": "I set · he sets",
+   "fi": "minä asetan · hän asettaa"
+  },
+  "continuous": {
+   "en": "he is setting",
+   "fi": "hän asettaa juuri nyt"
+  },
+  "past": {
+   "en": "he set",
+   "fi": "hän asetti"
+  },
+  "perfect": {
+   "en": "he has set",
+   "fi": "hän on asettanut"
+  },
+  "future": {
+   "en": "he will set",
+   "fi": "hän asettaa myöhemmin"
+  },
+  "participle": {
+   "en": "set",
+   "fi": "asetettu"
+  }
+ },
+ {
+  "id": "a2:991",
+  "infinitive": {
+   "en": "sew",
+   "fi": "ommella"
+  },
+  "present": {
+   "en": "I sew · he sews",
+   "fi": "minä ompelen · hän ompelee"
+  },
+  "continuous": {
+   "en": "he is sewing",
+   "fi": "hän ompelee juuri nyt"
+  },
+  "past": {
+   "en": "he sewed",
+   "fi": "hän ompeli"
+  },
+  "perfect": {
+   "en": "he has sewn / sewed",
+   "fi": "hän on ommellut"
+  },
+  "future": {
+   "en": "he will sew",
+   "fi": "hän ompelee myöhemmin"
+  },
+  "participle": {
+   "en": "sewn / sewed",
+   "fi": "ommeltu"
+  }
+ },
+ {
+  "id": "b1:2530",
+  "infinitive": {
+   "en": "shake",
+   "fi": "ravistaa • pudistaa"
+  },
+  "present": {
+   "en": "I shake · he shakes",
+   "fi": "minä ravistan · hän ravistaa"
+  },
+  "continuous": {
+   "en": "he is shaking",
+   "fi": "hän ravistaa juuri nyt"
+  },
+  "past": {
+   "en": "he shook",
+   "fi": "hän ravisti"
+  },
+  "perfect": {
+   "en": "he has shaken",
+   "fi": "hän on ravistanut"
+  },
+  "future": {
+   "en": "he will shake",
+   "fi": "hän ravistaa myöhemmin"
+  },
+  "participle": {
+   "en": "shaken",
+   "fi": "ravistettu"
+  }
+ },
+ {
+  "id": "a2:1214",
+  "infinitive": {
+   "en": "shine",
+   "fi": "paistaa • loistaa"
+  },
+  "present": {
+   "en": "it shines",
+   "fi": "se paistaa"
+  },
+  "continuous": {
+   "en": "it is shining",
+   "fi": "se paistaa juuri nyt"
+  },
+  "past": {
+   "en": "it shone",
+   "fi": "se paistoi"
+  },
+  "perfect": {
+   "en": "it has shone",
+   "fi": "se on paistanut"
+  },
+  "future": {
+   "en": "it will shine",
+   "fi": "se paistaa myöhemmin"
+  },
+  "participle": {
+   "en": "shone",
+   "fi": "paistanut"
+  }
+ },
+ {
+  "id": "a2:1219",
+  "infinitive": {
+   "en": "shoot",
+   "fi": "ampua"
+  },
+  "present": {
+   "en": "I shoot · he shoots",
+   "fi": "minä ammun · hän ampuu"
+  },
+  "continuous": {
+   "en": "he is shooting",
+   "fi": "hän ampuu juuri nyt"
+  },
+  "past": {
+   "en": "he shot",
+   "fi": "hän ampui"
+  },
+  "perfect": {
+   "en": "he has shot",
+   "fi": "hän on ampunut"
+  },
+  "future": {
+   "en": "he will shoot",
+   "fi": "hän ampuu myöhemmin"
+  },
+  "participle": {
+   "en": "shot",
+   "fi": "ammuttu"
+  }
+ },
+ {
+  "id": "a2:1755",
+  "infinitive": {
+   "en": "show",
+   "fi": "näyttää"
+  },
+  "present": {
+   "en": "I show · he shows",
+   "fi": "minä näytän · hän näyttää"
+  },
+  "continuous": {
+   "en": "he is showing",
+   "fi": "hän näyttää juuri nyt"
+  },
+  "past": {
+   "en": "he showed",
+   "fi": "hän näytti"
+  },
+  "perfect": {
+   "en": "he has shown / showed",
+   "fi": "hän on näyttänyt"
+  },
+  "future": {
+   "en": "he will show",
+   "fi": "hän näyttää myöhemmin"
+  },
+  "participle": {
+   "en": "shown / showed",
+   "fi": "näytetty"
+  }
+ },
+ {
+  "id": "b2:549",
+  "infinitive": {
+   "en": "shrink",
+   "fi": "kutistua"
+  },
+  "present": {
+   "en": "it shrinks",
+   "fi": "se kutistuu"
+  },
+  "continuous": {
+   "en": "it is shrinking",
+   "fi": "se kutistuu juuri nyt"
+  },
+  "past": {
+   "en": "it shrank",
+   "fi": "se kutistui"
+  },
+  "perfect": {
+   "en": "it has shrunk",
+   "fi": "se on kutistunut"
+  },
+  "future": {
+   "en": "it will shrink",
+   "fi": "se kutistuu myöhemmin"
+  },
+  "participle": {
+   "en": "shrunk",
+   "fi": "kutistunut"
+  }
+ },
+ {
+  "id": "a1:673",
+  "infinitive": {
+   "en": "shut",
+   "fi": "sulkea"
+  },
+  "present": {
+   "en": "I shut · he shuts",
+   "fi": "minä suljen · hän sulkee"
+  },
+  "continuous": {
+   "en": "he is shutting",
+   "fi": "hän sulkee juuri nyt"
+  },
+  "past": {
+   "en": "he shut",
+   "fi": "hän sulki"
+  },
+  "perfect": {
+   "en": "he has shut",
+   "fi": "hän on sulkenut"
+  },
+  "future": {
+   "en": "he will shut",
+   "fi": "hän sulkee myöhemmin"
+  },
+  "participle": {
+   "en": "shut",
+   "fi": "suljettu"
+  }
+ },
+ {
+  "id": "a1:557",
+  "infinitive": {
+   "en": "sing",
+   "fi": "laulaa"
+  },
+  "present": {
+   "en": "I sing · he sings",
+   "fi": "minä laulan · hän laulaa"
+  },
+  "continuous": {
+   "en": "he is singing",
+   "fi": "hän laulaa juuri nyt"
+  },
+  "past": {
+   "en": "he sang",
+   "fi": "hän lauloi"
+  },
+  "perfect": {
+   "en": "he has sung",
+   "fi": "hän on laulanut"
+  },
+  "future": {
+   "en": "he will sing",
+   "fi": "hän laulaa myöhemmin"
+  },
+  "participle": {
+   "en": "sung",
+   "fi": "laulettu"
+  }
+ },
+ {
+  "id": "b1:2626",
+  "infinitive": {
+   "en": "sink",
+   "fi": "upota • vajota"
+  },
+  "present": {
+   "en": "I sink · he sinks",
+   "fi": "minä uppoan · hän uppoaa"
+  },
+  "continuous": {
+   "en": "he is sinking",
+   "fi": "hän uppoaa juuri nyt"
+  },
+  "past": {
+   "en": "he sank",
+   "fi": "hän upposi"
+  },
+  "perfect": {
+   "en": "he has sunk",
+   "fi": "hän on uponnut"
+  },
+  "future": {
+   "en": "he will sink",
+   "fi": "hän uppoaa myöhemmin"
+  },
+  "participle": {
+   "en": "sunk",
+   "fi": "uponnut"
+  }
+ },
+ {
+  "id": "a1:558",
+  "infinitive": {
+   "en": "sit",
+   "fi": "istua"
+  },
+  "present": {
+   "en": "I sit · he sits",
+   "fi": "minä istun · hän istuu"
+  },
+  "continuous": {
+   "en": "he is sitting",
+   "fi": "hän istuu juuri nyt"
+  },
+  "past": {
+   "en": "he sat",
+   "fi": "hän istui"
+  },
+  "perfect": {
+   "en": "he has sat",
+   "fi": "hän on istunut"
+  },
+  "future": {
+   "en": "he will sit",
+   "fi": "hän istuu myöhemmin"
+  },
+  "participle": {
+   "en": "sat",
+   "fi": "istunut"
+  }
+ },
+ {
+  "id": "a1:512",
+  "infinitive": {
+   "en": "sleep",
+   "fi": "nukkua"
+  },
+  "present": {
+   "en": "I sleep · he sleeps",
+   "fi": "minä nukun · hän nukkuu"
+  },
+  "continuous": {
+   "en": "he is sleeping",
+   "fi": "hän nukkuu juuri nyt"
+  },
+  "past": {
+   "en": "he slept",
+   "fi": "hän nukkui"
+  },
+  "perfect": {
+   "en": "he has slept",
+   "fi": "hän on nukkunut"
+  },
+  "future": {
+   "en": "he will sleep",
+   "fi": "hän nukkuu myöhemmin"
+  },
+  "participle": {
+   "en": "slept",
+   "fi": "nukkunut"
+  }
+ },
+ {
+  "id": "a2:1181",
+  "infinitive": {
+   "en": "slide",
+   "fi": "liukua"
+  },
+  "present": {
+   "en": "I slide · he slides",
+   "fi": "minä liu’un · hän liukuu"
+  },
+  "continuous": {
+   "en": "he is sliding",
+   "fi": "hän liukuu juuri nyt"
+  },
+  "past": {
+   "en": "he slid",
+   "fi": "hän liukui"
+  },
+  "perfect": {
+   "en": "he has slid",
+   "fi": "hän on liukunut"
+  },
+  "future": {
+   "en": "he will slide",
+   "fi": "hän liukuu myöhemmin"
+  },
+  "participle": {
+   "en": "slid",
+   "fi": "liukunut"
+  }
+ },
+ {
+  "id": "a2:1163",
+  "infinitive": {
+   "en": "smell",
+   "fi": "haistaa • tuoksua"
+  },
+  "present": {
+   "en": "I smell · he smells",
+   "fi": "minä haistan · hän haistaa"
+  },
+  "continuous": {
+   "en": "he is smelling",
+   "fi": "hän haistaa juuri nyt"
+  },
+  "past": {
+   "en": "he smelt / smelled",
+   "fi": "hän haistoi"
+  },
+  "perfect": {
+   "en": "he has smelt / smelled",
+   "fi": "hän on haistanut"
+  },
+  "future": {
+   "en": "he will smell",
+   "fi": "hän haistaa myöhemmin"
+  },
+  "participle": {
+   "en": "smelt / smelled",
+   "fi": "haistettu"
+  }
+ },
+ {
+  "id": "b1:2454",
+  "infinitive": {
+   "en": "sneak",
+   "fi": "hiipiä"
+  },
+  "present": {
+   "en": "I sneak · he sneaks",
+   "fi": "minä hiivin · hän hiipii"
+  },
+  "continuous": {
+   "en": "he is sneaking",
+   "fi": "hän hiipii juuri nyt"
+  },
+  "past": {
+   "en": "he sneaked",
+   "fi": "hän hiipi"
+  },
+  "perfect": {
+   "en": "he has sneaked",
+   "fi": "hän on hiipinyt"
+  },
+  "future": {
+   "en": "he will sneak",
+   "fi": "hän hiipii myöhemmin"
+  },
+  "participle": {
+   "en": "sneaked",
+   "fi": "hiipinyt"
+  }
+ },
+ {
+  "id": "b1:2372",
+  "infinitive": {
+   "en": "sow",
+   "fi": "kylvää"
+  },
+  "present": {
+   "en": "I sow · he sows",
+   "fi": "minä kylvän · hän kylvää"
+  },
+  "continuous": {
+   "en": "he is sowing",
+   "fi": "hän kylvää juuri nyt"
+  },
+  "past": {
+   "en": "he sowed",
+   "fi": "hän kylvi"
+  },
+  "perfect": {
+   "en": "he has sown / sowed",
+   "fi": "hän on kylvänyt"
+  },
+  "future": {
+   "en": "he will sow",
+   "fi": "hän kylvää myöhemmin"
+  },
+  "participle": {
+   "en": "sown / sowed",
+   "fi": "kylvetty"
+  }
+ },
+ {
+  "id": "a1:5",
+  "infinitive": {
+   "en": "speak",
+   "fi": "puhua"
+  },
+  "present": {
+   "en": "I speak · he speaks",
+   "fi": "minä puhun · hän puhuu"
+  },
+  "continuous": {
+   "en": "he is speaking",
+   "fi": "hän puhuu juuri nyt"
+  },
+  "past": {
+   "en": "he spoke",
+   "fi": "hän puhui"
+  },
+  "perfect": {
+   "en": "he has spoken",
+   "fi": "hän on puhunut"
+  },
+  "future": {
+   "en": "he will speak",
+   "fi": "hän puhuu myöhemmin"
+  },
+  "participle": {
+   "en": "spoken",
+   "fi": "puhuttu"
+  }
+ },
+ {
+  "id": "a1:717",
+  "infinitive": {
+   "en": "spell",
+   "fi": "tavata (kirjain kirjaimelta)"
+  },
+  "present": {
+   "en": "I spell · he spells",
+   "fi": "minä tavaan · hän tavaa"
+  },
+  "continuous": {
+   "en": "he is spelling",
+   "fi": "hän tavaa juuri nyt"
+  },
+  "past": {
+   "en": "he spelt / spelled",
+   "fi": "hän tavasi"
+  },
+  "perfect": {
+   "en": "he has spelt / spelled",
+   "fi": "hän on tavannut"
+  },
+  "future": {
+   "en": "he will spell",
+   "fi": "hän tavaa myöhemmin"
+  },
+  "participle": {
+   "en": "spelt / spelled",
+   "fi": "tavattu"
+  }
+ },
+ {
+  "id": "a2:1511",
+  "infinitive": {
+   "en": "spend",
+   "fi": "viettää • kuluttaa"
+  },
+  "present": {
+   "en": "I spend · he spends",
+   "fi": "minä vietän · hän viettää"
+  },
+  "continuous": {
+   "en": "he is spending",
+   "fi": "hän viettää juuri nyt"
+  },
+  "past": {
+   "en": "he spent",
+   "fi": "hän vietti"
+  },
+  "perfect": {
+   "en": "he has spent",
+   "fi": "hän on viettänyt"
+  },
+  "future": {
+   "en": "he will spend",
+   "fi": "hän viettää myöhemmin"
+  },
+  "participle": {
+   "en": "spent",
+   "fi": "vietetty"
+  }
+ },
+ {
+  "id": "b1:2684",
+  "infinitive": {
+   "en": "spin",
+   "fi": "kehrätä • pyöriä"
+  },
+  "present": {
+   "en": "I spin · he spins",
+   "fi": "minä kehrään · hän kehrää"
+  },
+  "continuous": {
+   "en": "he is spinning",
+   "fi": "hän kehrää juuri nyt"
+  },
+  "past": {
+   "en": "he spun",
+   "fi": "hän kehräsi"
+  },
+  "perfect": {
+   "en": "he has spun",
+   "fi": "hän on kehrännyt"
+  },
+  "future": {
+   "en": "he will spin",
+   "fi": "hän kehrää myöhemmin"
+  },
+  "participle": {
+   "en": "spun",
+   "fi": "kehrätty"
+  }
+ },
+ {
+  "id": "b1:2707",
+  "infinitive": {
+   "en": "spit",
+   "fi": "sylkeä"
+  },
+  "present": {
+   "en": "I spit · he spits",
+   "fi": "minä syljen · hän sylkee"
+  },
+  "continuous": {
+   "en": "he is spitting",
+   "fi": "hän sylkee juuri nyt"
+  },
+  "past": {
+   "en": "he spat",
+   "fi": "hän sylki"
+  },
+  "perfect": {
+   "en": "he has spat",
+   "fi": "hän on sylkenyt"
+  },
+  "future": {
+   "en": "he will spit",
+   "fi": "hän sylkee myöhemmin"
+  },
+  "participle": {
+   "en": "spat",
+   "fi": "syljetty"
+  }
+ },
+ {
+  "id": "b1:2662",
+  "infinitive": {
+   "en": "split",
+   "fi": "halkaista"
+  },
+  "present": {
+   "en": "I split · he splits",
+   "fi": "minä halkaisen · hän halkaisee"
+  },
+  "continuous": {
+   "en": "he is splitting",
+   "fi": "hän halkaisee juuri nyt"
+  },
+  "past": {
+   "en": "he split",
+   "fi": "hän halkaisi"
+  },
+  "perfect": {
+   "en": "he has split",
+   "fi": "hän on halkaissut"
+  },
+  "future": {
+   "en": "he will split",
+   "fi": "hän halkaisee myöhemmin"
+  },
+  "participle": {
+   "en": "split",
+   "fi": "halkaistu"
+  }
+ },
+ {
+  "id": "b1:3055",
+  "infinitive": {
+   "en": "spoil",
+   "fi": "pilata"
+  },
+  "present": {
+   "en": "I spoil · he spoils",
+   "fi": "minä pilaan · hän pilaa"
+  },
+  "continuous": {
+   "en": "he is spoiling",
+   "fi": "hän pilaa juuri nyt"
+  },
+  "past": {
+   "en": "he spoilt / spoiled",
+   "fi": "hän pilasi"
+  },
+  "perfect": {
+   "en": "he has spoilt / spoiled",
+   "fi": "hän on pilannut"
+  },
+  "future": {
+   "en": "he will spoil",
+   "fi": "hän pilaa myöhemmin"
+  },
+  "participle": {
+   "en": "spoilt / spoiled",
+   "fi": "pilattu"
+  }
+ },
+ {
+  "id": "b1:3050",
+  "infinitive": {
+   "en": "spread",
+   "fi": "levittää • levitä"
+  },
+  "present": {
+   "en": "I spread · he spreads",
+   "fi": "minä levitän · hän levittää"
+  },
+  "continuous": {
+   "en": "he is spreading",
+   "fi": "hän levittää juuri nyt"
+  },
+  "past": {
+   "en": "he spread",
+   "fi": "hän levitti"
+  },
+  "perfect": {
+   "en": "he has spread",
+   "fi": "hän on levittänyt"
+  },
+  "future": {
+   "en": "he will spread",
+   "fi": "hän levittää myöhemmin"
+  },
+  "participle": {
+   "en": "spread",
+   "fi": "levitetty"
+  }
+ },
+ {
+  "id": "a1:576",
+  "infinitive": {
+   "en": "stand",
+   "fi": "seisoa"
+  },
+  "present": {
+   "en": "I stand · he stands",
+   "fi": "minä seison · hän seisoo"
+  },
+  "continuous": {
+   "en": "he is standing",
+   "fi": "hän seisoo juuri nyt"
+  },
+  "past": {
+   "en": "he stood",
+   "fi": "hän seisoi"
+  },
+  "perfect": {
+   "en": "he has stood",
+   "fi": "hän on seisonut"
+  },
+  "future": {
+   "en": "he will stand",
+   "fi": "hän seisoo myöhemmin"
+  },
+  "participle": {
+   "en": "stood",
+   "fi": "seisonut"
+  }
+ },
+ {
+  "id": "a2:1375",
+  "infinitive": {
+   "en": "steal",
+   "fi": "varastaa"
+  },
+  "present": {
+   "en": "I steal · he steals",
+   "fi": "minä varastan · hän varastaa"
+  },
+  "continuous": {
+   "en": "he is stealing",
+   "fi": "hän varastaa juuri nyt"
+  },
+  "past": {
+   "en": "he stole",
+   "fi": "hän varasti"
+  },
+  "perfect": {
+   "en": "he has stolen",
+   "fi": "hän on varastanut"
+  },
+  "future": {
+   "en": "he will steal",
+   "fi": "hän varastaa myöhemmin"
+  },
+  "participle": {
+   "en": "stolen",
+   "fi": "varastettu"
+  }
+ },
+ {
+  "id": "b1:2731",
+  "infinitive": {
+   "en": "stick",
+   "fi": "pistää • kiinnittää"
+  },
+  "present": {
+   "en": "I stick · he sticks",
+   "fi": "minä pistän · hän pistää"
+  },
+  "continuous": {
+   "en": "he is sticking",
+   "fi": "hän pistää juuri nyt"
+  },
+  "past": {
+   "en": "he stuck",
+   "fi": "hän pisti"
+  },
+  "perfect": {
+   "en": "he has stuck",
+   "fi": "hän on pistänyt"
+  },
+  "future": {
+   "en": "he will stick",
+   "fi": "hän pistää myöhemmin"
+  },
+  "participle": {
+   "en": "stuck",
+   "fi": "pistetty"
+  }
+ },
+ {
+  "id": "a2:1387",
+  "infinitive": {
+   "en": "stink",
+   "fi": "haista"
+  },
+  "present": {
+   "en": "it stinks",
+   "fi": "se haisee"
+  },
+  "continuous": {
+   "en": "",
+   "fi": ""
+  },
+  "past": {
+   "en": "it stank",
+   "fi": "se haisi"
+  },
+  "perfect": {
+   "en": "it has stunk",
+   "fi": "se on haissut"
+  },
+  "future": {
+   "en": "it will stink",
+   "fi": "se haisee myöhemmin"
+  },
+  "participle": {
+   "en": "stunk",
+   "fi": "haissut"
+  }
+ },
+ {
+  "id": "b1:2791",
+  "infinitive": {
+   "en": "strike",
+   "fi": "lakkoilla • lyödä"
+  },
+  "present": {
+   "en": "I strike · he strikes",
+   "fi": "minä lakkoilen · hän lakkoilee"
+  },
+  "continuous": {
+   "en": "he is striking",
+   "fi": "hän lakkoilee juuri nyt"
+  },
+  "past": {
+   "en": "he struck",
+   "fi": "hän lakkoili"
+  },
+  "perfect": {
+   "en": "he has struck",
+   "fi": "hän on lakkoillut"
+  },
+  "future": {
+   "en": "he will strike",
+   "fi": "hän lakkoilee myöhemmin"
+  },
+  "participle": {
+   "en": "struck",
+   "fi": "lakkoillut"
+  }
+ },
+ {
+  "id": "b1:919",
+  "infinitive": {
+   "en": "swear",
+   "fi": "kiroilla • vannoa"
+  },
+  "present": {
+   "en": "I swear · he swears",
+   "fi": "minä kiroilen · hän kiroilee"
+  },
+  "continuous": {
+   "en": "he is swearing",
+   "fi": "hän kiroilee juuri nyt"
+  },
+  "past": {
+   "en": "he swore",
+   "fi": "hän kiroili"
+  },
+  "perfect": {
+   "en": "he has sworn",
+   "fi": "hän on kiroillut"
+  },
+  "future": {
+   "en": "he will swear",
+   "fi": "hän kiroilee myöhemmin"
+  },
+  "participle": {
+   "en": "sworn",
+   "fi": "kiroillut"
+  }
+ },
+ {
+  "id": "a2:466",
+  "infinitive": {
+   "en": "sweep",
+   "fi": "lakaista"
+  },
+  "present": {
+   "en": "I sweep · he sweeps",
+   "fi": "minä lakaisen · hän lakaisee"
+  },
+  "continuous": {
+   "en": "he is sweeping",
+   "fi": "hän lakaisee juuri nyt"
+  },
+  "past": {
+   "en": "he swept",
+   "fi": "hän lakaisi"
+  },
+  "perfect": {
+   "en": "he has swept",
+   "fi": "hän on lakaissut"
+  },
+  "future": {
+   "en": "he will sweep",
+   "fi": "hän lakaisee myöhemmin"
+  },
+  "participle": {
+   "en": "swept",
+   "fi": "lakaistu"
+  }
+ },
+ {
+  "id": "b1:2553",
+  "infinitive": {
+   "en": "swell",
+   "fi": "turvota • paisua"
+  },
+  "present": {
+   "en": "it swells",
+   "fi": "se turpoaa"
+  },
+  "continuous": {
+   "en": "it is swelling",
+   "fi": "se turpoaa juuri nyt"
+  },
+  "past": {
+   "en": "it swelled",
+   "fi": "se turposi"
+  },
+  "perfect": {
+   "en": "it has swollen / swelled",
+   "fi": "se on turvonnut"
+  },
+  "future": {
+   "en": "it will swell",
+   "fi": "se turpoaa myöhemmin"
+  },
+  "participle": {
+   "en": "swollen / swelled",
+   "fi": "turvonnut"
+  }
+ },
+ {
+  "id": "a1:531",
+  "infinitive": {
+   "en": "swim",
+   "fi": "uida"
+  },
+  "present": {
+   "en": "I swim · he swims",
+   "fi": "minä uin · hän ui"
+  },
+  "continuous": {
+   "en": "he is swimming",
+   "fi": "hän ui juuri nyt"
+  },
+  "past": {
+   "en": "he swam",
+   "fi": "hän ui"
+  },
+  "perfect": {
+   "en": "he has swum",
+   "fi": "hän on uinut"
+  },
+  "future": {
+   "en": "he will swim",
+   "fi": "hän ui myöhemmin"
+  },
+  "participle": {
+   "en": "swum",
+   "fi": "uinut"
+  }
+ },
+ {
+  "id": "a2:1211",
+  "infinitive": {
+   "en": "swing",
+   "fi": "keinua"
+  },
+  "present": {
+   "en": "I swing · he swings",
+   "fi": "minä keinun · hän keinuu"
+  },
+  "continuous": {
+   "en": "he is swinging",
+   "fi": "hän keinuu juuri nyt"
+  },
+  "past": {
+   "en": "he swung",
+   "fi": "hän keinui"
+  },
+  "perfect": {
+   "en": "he has swung",
+   "fi": "hän on keinunut"
+  },
+  "future": {
+   "en": "he will swing",
+   "fi": "hän keinuu myöhemmin"
+  },
+  "participle": {
+   "en": "swung",
+   "fi": "keinunut"
+  }
+ },
+ {
+  "id": "a1:435",
+  "infinitive": {
+   "en": "take",
+   "fi": "ottaa"
+  },
+  "present": {
+   "en": "I take · he takes",
+   "fi": "minä otan · hän ottaa"
+  },
+  "continuous": {
+   "en": "he is taking",
+   "fi": "hän ottaa juuri nyt"
+  },
+  "past": {
+   "en": "he took",
+   "fi": "hän otti"
+  },
+  "perfect": {
+   "en": "he has taken",
+   "fi": "hän on ottanut"
+  },
+  "future": {
+   "en": "he will take",
+   "fi": "hän ottaa myöhemmin"
+  },
+  "participle": {
+   "en": "taken",
+   "fi": "otettu"
+  }
+ },
+ {
+  "id": "a2:874",
+  "infinitive": {
+   "en": "teach",
+   "fi": "opettaa"
+  },
+  "present": {
+   "en": "I teach · he teaches",
+   "fi": "minä opetan · hän opettaa"
+  },
+  "continuous": {
+   "en": "he is teaching",
+   "fi": "hän opettaa juuri nyt"
+  },
+  "past": {
+   "en": "he taught",
+   "fi": "hän opetti"
+  },
+  "perfect": {
+   "en": "he has taught",
+   "fi": "hän on opettanut"
+  },
+  "future": {
+   "en": "he will teach",
+   "fi": "hän opettaa myöhemmin"
+  },
+  "participle": {
+   "en": "taught",
+   "fi": "opetettu"
+  }
+ },
+ {
+  "id": "b1:2275",
+  "infinitive": {
+   "en": "tear",
+   "fi": "repiä • revetä"
+  },
+  "present": {
+   "en": "I tear · he tears",
+   "fi": "minä revin · hän repii"
+  },
+  "continuous": {
+   "en": "he is tearing",
+   "fi": "hän repii juuri nyt"
+  },
+  "past": {
+   "en": "he tore",
+   "fi": "hän repi"
+  },
+  "perfect": {
+   "en": "he has torn",
+   "fi": "hän on repinyt"
+  },
+  "future": {
+   "en": "he will tear",
+   "fi": "hän repii myöhemmin"
+  },
+  "participle": {
+   "en": "torn",
+   "fi": "revitty"
+  }
+ },
+ {
+  "id": "a2:433",
+  "infinitive": {
+   "en": "tell",
+   "fi": "kertoa"
+  },
+  "present": {
+   "en": "I tell · he tells",
+   "fi": "minä kerron · hän kertoo"
+  },
+  "continuous": {
+   "en": "he is telling",
+   "fi": "hän kertoo juuri nyt"
+  },
+  "past": {
+   "en": "he told",
+   "fi": "hän kertoi"
+  },
+  "perfect": {
+   "en": "he has told",
+   "fi": "hän on kertonut"
+  },
+  "future": {
+   "en": "he will tell",
+   "fi": "hän kertoo myöhemmin"
+  },
+  "participle": {
+   "en": "told",
+   "fi": "kerrottu"
+  }
+ },
+ {
+  "id": "a1:133",
+  "infinitive": {
+   "en": "think",
+   "fi": "ajatella"
+  },
+  "present": {
+   "en": "I think · he thinks",
+   "fi": "minä ajattelen · hän ajattelee"
+  },
+  "continuous": {
+   "en": "he is thinking",
+   "fi": "hän ajattelee juuri nyt"
+  },
+  "past": {
+   "en": "he thought",
+   "fi": "hän ajatteli"
+  },
+  "perfect": {
+   "en": "he has thought",
+   "fi": "hän on ajatellut"
+  },
+  "future": {
+   "en": "he will think",
+   "fi": "hän ajattelee myöhemmin"
+  },
+  "participle": {
+   "en": "thought",
+   "fi": "ajateltu"
+  }
+ },
+ {
+  "id": "a2:1578",
+  "infinitive": {
+   "en": "throw",
+   "fi": "heittää"
+  },
+  "present": {
+   "en": "I throw · he throws",
+   "fi": "minä heitän · hän heittää"
+  },
+  "continuous": {
+   "en": "he is throwing",
+   "fi": "hän heittää juuri nyt"
+  },
+  "past": {
+   "en": "he threw",
+   "fi": "hän heitti"
+  },
+  "perfect": {
+   "en": "he has thrown",
+   "fi": "hän on heittänyt"
+  },
+  "future": {
+   "en": "he will throw",
+   "fi": "hän heittää myöhemmin"
+  },
+  "participle": {
+   "en": "thrown",
+   "fi": "heitetty"
+  }
+ },
+ {
+  "id": "c1:520",
+  "infinitive": {
+   "en": "undertake",
+   "fi": "sitoutua • ottaa tehtäväkseen"
+  },
+  "present": {
+   "en": "I undertake · he undertakes",
+   "fi": "minä sitoudun · hän sitoutuu"
+  },
+  "continuous": {
+   "en": "he is undertaking",
+   "fi": "hän sitoutuu juuri nyt"
+  },
+  "past": {
+   "en": "he undertook",
+   "fi": "hän sitoutui"
+  },
+  "perfect": {
+   "en": "he has undertaken",
+   "fi": "hän on sitoutunut"
+  },
+  "future": {
+   "en": "he will undertake",
+   "fi": "hän sitoutuu myöhemmin"
+  },
+  "participle": {
+   "en": "undertaken",
+   "fi": "sitoutunut"
+  }
+ },
+ {
+  "id": "a1:621",
+  "infinitive": {
+   "en": "understand",
+   "fi": "ymmärtää"
+  },
+  "present": {
+   "en": "I understand · he understands",
+   "fi": "minä ymmärrän · hän ymmärtää"
+  },
+  "continuous": {
+   "en": "",
+   "fi": ""
+  },
+  "past": {
+   "en": "he understood",
+   "fi": "hän ymmärsi"
+  },
+  "perfect": {
+   "en": "he has understood",
+   "fi": "hän on ymmärtänyt"
+  },
+  "future": {
+   "en": "he will understand",
+   "fi": "hän ymmärtää myöhemmin"
+  },
+  "participle": {
+   "en": "understood",
+   "fi": "ymmärretty"
+  }
+ },
+ {
+  "id": "a2:1563",
+  "infinitive": {
+   "en": "wake",
+   "fi": "herättää • herätä"
+  },
+  "present": {
+   "en": "I wake · he wakes",
+   "fi": "minä herätän · hän herättää"
+  },
+  "continuous": {
+   "en": "he is waking",
+   "fi": "hän herättää juuri nyt"
+  },
+  "past": {
+   "en": "he woke",
+   "fi": "hän herätti"
+  },
+  "perfect": {
+   "en": "he has woken",
+   "fi": "hän on herättänyt"
+  },
+  "future": {
+   "en": "he will wake",
+   "fi": "hän herättää myöhemmin"
+  },
+  "participle": {
+   "en": "woken",
+   "fi": "herätetty"
+  }
+ },
+ {
+  "id": "b1:3377",
+  "infinitive": {
+   "en": "wear",
+   "fi": "olla yllä • pitää (yllään)"
+  },
+  "present": {
+   "en": "I wear · he wears",
+   "fi": "minulla on ylläni · hänellä on yllään"
+  },
+  "continuous": {
+   "en": "he is wearing",
+   "fi": "hänellä on juuri nyt yllään"
+  },
+  "past": {
+   "en": "he wore",
+   "fi": "hänellä oli yllään"
+  },
+  "perfect": {
+   "en": "he has worn",
+   "fi": "hänellä on ollut yllään"
+  },
+  "future": {
+   "en": "he will wear",
+   "fi": "hänellä on myöhemmin yllään"
+  },
+  "participle": {
+   "en": "worn",
+   "fi": "ollut yllä"
+  }
+ },
+ {
+  "id": "b2:2035",
+  "infinitive": {
+   "en": "weave",
+   "fi": "kutoa"
+  },
+  "present": {
+   "en": "I weave · he weaves",
+   "fi": "minä kudon · hän kutoo"
+  },
+  "continuous": {
+   "en": "he is weaving",
+   "fi": "hän kutoo juuri nyt"
+  },
+  "past": {
+   "en": "he wove",
+   "fi": "hän kutoi"
+  },
+  "perfect": {
+   "en": "he has woven",
+   "fi": "hän on kutonut"
+  },
+  "future": {
+   "en": "he will weave",
+   "fi": "hän kutoo myöhemmin"
+  },
+  "participle": {
+   "en": "woven",
+   "fi": "kudottu"
+  }
+ },
+ {
+  "id": "a2:591",
+  "infinitive": {
+   "en": "win",
+   "fi": "voittaa"
+  },
+  "present": {
+   "en": "I win · he wins",
+   "fi": "minä voitan · hän voittaa"
+  },
+  "continuous": {
+   "en": "he is winning",
+   "fi": "hän voittaa juuri nyt"
+  },
+  "past": {
+   "en": "he won",
+   "fi": "hän voitti"
+  },
+  "perfect": {
+   "en": "he has won",
+   "fi": "hän on voittanut"
+  },
+  "future": {
+   "en": "he will win",
+   "fi": "hän voittaa myöhemmin"
+  },
+  "participle": {
+   "en": "won",
+   "fi": "voitettu"
+  }
+ },
+ {
+  "id": "b1:2466",
+  "infinitive": {
+   "en": "wind",
+   "fi": "kietoa • kääriä"
+  },
+  "present": {
+   "en": "I wind · he winds",
+   "fi": "minä kiedon · hän kietoo"
+  },
+  "continuous": {
+   "en": "he is winding",
+   "fi": "hän kietoo juuri nyt"
+  },
+  "past": {
+   "en": "he wound",
+   "fi": "hän kietoi"
+  },
+  "perfect": {
+   "en": "he has wound",
+   "fi": "hän on kietonut"
+  },
+  "future": {
+   "en": "he will wind",
+   "fi": "hän kietoo myöhemmin"
+  },
+  "participle": {
+   "en": "wound",
+   "fi": "kiedottu"
+  }
+ },
+ {
+  "id": "b1:3361",
+  "infinitive": {
+   "en": "withdraw",
+   "fi": "nostaa (rahaa)"
+  },
+  "present": {
+   "en": "I withdraw · he withdraws",
+   "fi": "minä nostan · hän nostaa"
+  },
+  "continuous": {
+   "en": "he is withdrawing",
+   "fi": "hän nostaa juuri nyt"
+  },
+  "past": {
+   "en": "he withdrew",
+   "fi": "hän nosti"
+  },
+  "perfect": {
+   "en": "he has withdrawn",
+   "fi": "hän on nostanut"
+  },
+  "future": {
+   "en": "he will withdraw",
+   "fi": "hän nostaa myöhemmin"
+  },
+  "participle": {
+   "en": "withdrawn",
+   "fi": "nostettu"
+  }
+ },
+ {
+  "id": "c1:525",
+  "infinitive": {
+   "en": "withhold",
+   "fi": "salata • pidättää"
+  },
+  "present": {
+   "en": "I withhold · he withholds",
+   "fi": "minä salaan · hän salaa"
+  },
+  "continuous": {
+   "en": "he is withholding",
+   "fi": "hän salaa juuri nyt"
+  },
+  "past": {
+   "en": "he withheld",
+   "fi": "hän salasi"
+  },
+  "perfect": {
+   "en": "he has withheld",
+   "fi": "hän on salannut"
+  },
+  "future": {
+   "en": "he will withhold",
+   "fi": "hän salaa myöhemmin"
+  },
+  "participle": {
+   "en": "withheld",
+   "fi": "salattu"
+  }
+ },
+ {
+  "id": "b2:2711",
+  "infinitive": {
+   "en": "withstand",
+   "fi": "kestää"
+  },
+  "present": {
+   "en": "I withstand · he withstands",
+   "fi": "minä kestän · hän kestää"
+  },
+  "continuous": {
+   "en": "he is withstanding",
+   "fi": "hän kestää juuri nyt"
+  },
+  "past": {
+   "en": "he withstood",
+   "fi": "hän kesti"
+  },
+  "perfect": {
+   "en": "he has withstood",
+   "fi": "hän on kestänyt"
+  },
+  "future": {
+   "en": "he will withstand",
+   "fi": "hän kestää myöhemmin"
+  },
+  "participle": {
+   "en": "withstood",
+   "fi": "kestetty"
+  }
+ },
+ {
+  "id": "a1:524",
+  "infinitive": {
+   "en": "write",
+   "fi": "kirjoittaa"
+  },
+  "present": {
+   "en": "I write · he writes",
+   "fi": "minä kirjoitan · hän kirjoittaa"
+  },
+  "continuous": {
+   "en": "he is writing",
+   "fi": "hän kirjoittaa juuri nyt"
+  },
+  "past": {
+   "en": "he wrote",
+   "fi": "hän kirjoitti"
+  },
+  "perfect": {
+   "en": "he has written",
+   "fi": "hän on kirjoittanut"
+  },
+  "future": {
+   "en": "he will write",
+   "fi": "hän kirjoittaa myöhemmin"
+  },
+  "participle": {
+   "en": "written",
+   "fi": "kirjoitettu"
+  }
+ },
+ {
+  "id": "a1:36",
+  "infinitive": {
+   "en": "answer",
+   "fi": "vastata"
+  },
+  "present": {
+   "en": "I answer · he answers",
+   "fi": "minä vastaan · hän vastaa"
+  },
+  "continuous": {
+   "en": "he is answering",
+   "fi": "hän vastaa juuri nyt"
+  },
+  "past": {
+   "en": "he answered",
+   "fi": "hän vastasi"
+  },
+  "perfect": {
+   "en": "he has answered",
+   "fi": "hän on vastannut"
+  },
+  "future": {
+   "en": "he will answer",
+   "fi": "hän vastaa myöhemmin"
+  },
+  "participle": {
+   "en": "answered",
+   "fi": "vastattu"
+  }
+ },
+ {
+  "id": "a1:28",
+  "infinitive": {
+   "en": "arrive",
+   "fi": "saapua"
+  },
+  "present": {
+   "en": "I arrive · he arrives",
+   "fi": "minä saavun · hän saapuu"
+  },
+  "continuous": {
+   "en": "he is arriving",
+   "fi": "hän saapuu juuri nyt"
+  },
+  "past": {
+   "en": "he arrived",
+   "fi": "hän saapui"
+  },
+  "perfect": {
+   "en": "he has arrived",
+   "fi": "hän on saapunut"
+  },
+  "future": {
+   "en": "he will arrive",
+   "fi": "hän saapuu myöhemmin"
+  },
+  "participle": {
+   "en": "arrived",
+   "fi": "saapunut"
+  }
+ },
+ {
+  "id": "a1:197",
+  "infinitive": {
+   "en": "ask",
+   "fi": "kysyä"
+  },
+  "present": {
+   "en": "I ask · he asks",
+   "fi": "minä kysyn · hän kysyy"
+  },
+  "continuous": {
+   "en": "he is asking",
+   "fi": "hän kysyy juuri nyt"
+  },
+  "past": {
+   "en": "he asked",
+   "fi": "hän kysyi"
+  },
+  "perfect": {
+   "en": "he has asked",
+   "fi": "hän on kysynyt"
+  },
+  "future": {
+   "en": "he will ask",
+   "fi": "hän kysyy myöhemmin"
+  },
+  "participle": {
+   "en": "asked",
+   "fi": "kysytty"
+  }
+ },
+ {
+  "id": "a1:242",
+  "infinitive": {
+   "en": "believe",
+   "fi": "uskoa"
+  },
+  "present": {
+   "en": "I believe · he believes",
+   "fi": "minä uskon · hän uskoo"
+  },
+  "continuous": {
+   "en": "",
+   "fi": ""
+  },
+  "past": {
+   "en": "he believed",
+   "fi": "hän uskoi"
+  },
+  "perfect": {
+   "en": "he has believed",
+   "fi": "hän on uskonut"
+  },
+  "future": {
+   "en": "he will believe",
+   "fi": "hän uskoo myöhemmin"
+  },
+  "participle": {
+   "en": "believed",
+   "fi": "uskonut"
+  }
+ },
+ {
+  "id": "a1:47",
+  "infinitive": {
+   "en": "breathe",
+   "fi": "hengittää"
+  },
+  "present": {
+   "en": "I breathe · he breathes",
+   "fi": "minä hengitän · hän hengittää"
+  },
+  "continuous": {
+   "en": "he is breathing",
+   "fi": "hän hengittää juuri nyt"
+  },
+  "past": {
+   "en": "he breathed",
+   "fi": "hän hengitti"
+  },
+  "perfect": {
+   "en": "he has breathed",
+   "fi": "hän on hengittänyt"
+  },
+  "future": {
+   "en": "he will breathe",
+   "fi": "hän hengittää myöhemmin"
+  },
+  "participle": {
+   "en": "breathed",
+   "fi": "hengittänyt"
+  }
+ },
+ {
+  "id": "a1:16",
+  "infinitive": {
+   "en": "call",
+   "fi": "soittaa • kutsua"
+  },
+  "present": {
+   "en": "I call · he calls",
+   "fi": "minä soitan · hän soittaa"
+  },
+  "continuous": {
+   "en": "he is calling",
+   "fi": "hän soittaa juuri nyt"
+  },
+  "past": {
+   "en": "he called",
+   "fi": "hän soitti"
+  },
+  "perfect": {
+   "en": "he has called",
+   "fi": "hän on soittanut"
+  },
+  "future": {
+   "en": "he will call",
+   "fi": "hän soittaa myöhemmin"
+  },
+  "participle": {
+   "en": "called",
+   "fi": "soittanut"
+  }
+ },
+ {
+  "id": "a2:11",
+  "infinitive": {
+   "en": "cancel",
+   "fi": "perua • peruuttaa"
+  },
+  "present": {
+   "en": "I cancel · he cancels",
+   "fi": "minä perun · hän peruu"
+  },
+  "continuous": {
+   "en": "he is cancelling",
+   "fi": "hän peruu juuri nyt"
+  },
+  "past": {
+   "en": "he cancelled",
+   "fi": "hän perui"
+  },
+  "perfect": {
+   "en": "he has cancelled",
+   "fi": "hän on perunut"
+  },
+  "future": {
+   "en": "he will cancel",
+   "fi": "hän peruu myöhemmin"
+  },
+  "participle": {
+   "en": "cancelled",
+   "fi": "peruttu"
+  }
+ },
+ {
+  "id": "a2:1456",
+  "infinitive": {
+   "en": "carry",
+   "fi": "kantaa"
+  },
+  "present": {
+   "en": "I carry · he carries",
+   "fi": "minä kannan · hän kantaa"
+  },
+  "continuous": {
+   "en": "he is carrying",
+   "fi": "hän kantaa juuri nyt"
+  },
+  "past": {
+   "en": "he carried",
+   "fi": "hän kantoi"
+  },
+  "perfect": {
+   "en": "he has carried",
+   "fi": "hän on kantanut"
+  },
+  "future": {
+   "en": "he will carry",
+   "fi": "hän kantaa myöhemmin"
+  },
+  "participle": {
+   "en": "carried",
+   "fi": "kannettu"
+  }
+ },
+ {
+  "id": "a1:487",
+  "infinitive": {
+   "en": "clean",
+   "fi": "siivota • puhdistaa"
+  },
+  "present": {
+   "en": "I clean · he cleans",
+   "fi": "minä siivoan · hän siivoaa"
+  },
+  "continuous": {
+   "en": "he is cleaning",
+   "fi": "hän siivoaa juuri nyt"
+  },
+  "past": {
+   "en": "he cleaned",
+   "fi": "hän siivosi"
+  },
+  "perfect": {
+   "en": "he has cleaned",
+   "fi": "hän on siivonnut"
+  },
+  "future": {
+   "en": "he will clean",
+   "fi": "hän siivoaa myöhemmin"
+  },
+  "participle": {
+   "en": "cleaned",
+   "fi": "siivottu"
+  }
+ },
+ {
+  "id": "a2:1228",
+  "infinitive": {
+   "en": "close",
+   "fi": "sulkea"
+  },
+  "present": {
+   "en": "I close · he closes",
+   "fi": "minä suljen · hän sulkee"
+  },
+  "continuous": {
+   "en": "he is closing",
+   "fi": "hän sulkee juuri nyt"
+  },
+  "past": {
+   "en": "he closed",
+   "fi": "hän sulki"
+  },
+  "perfect": {
+   "en": "he has closed",
+   "fi": "hän on sulkenut"
+  },
+  "future": {
+   "en": "he will close",
+   "fi": "hän sulkee myöhemmin"
+  },
+  "participle": {
+   "en": "closed",
+   "fi": "suljettu"
+  }
+ },
+ {
+  "id": "a1:317",
+  "infinitive": {
+   "en": "cook",
+   "fi": "laittaa ruokaa • keittää"
+  },
+  "present": {
+   "en": "I cook · he cooks",
+   "fi": "minä laitan ruokaa · hän laittaa ruokaa"
+  },
+  "continuous": {
+   "en": "he is cooking",
+   "fi": "hän laittaa juuri nyt ruokaa"
+  },
+  "past": {
+   "en": "he cooked",
+   "fi": "hän laittoi ruokaa"
+  },
+  "perfect": {
+   "en": "he has cooked",
+   "fi": "hän on laittanut ruokaa"
+  },
+  "future": {
+   "en": "he will cook",
+   "fi": "hän laittaa myöhemmin ruokaa"
+  },
+  "participle": {
+   "en": "cooked",
+   "fi": "laittanut ruokaa"
+  }
+ },
+ {
+  "id": "a1:650",
+  "infinitive": {
+   "en": "cry",
+   "fi": "itkeä"
+  },
+  "present": {
+   "en": "I cry · he cries",
+   "fi": "minä itken · hän itkee"
+  },
+  "continuous": {
+   "en": "he is crying",
+   "fi": "hän itkee juuri nyt"
+  },
+  "past": {
+   "en": "he cried",
+   "fi": "hän itki"
+  },
+  "perfect": {
+   "en": "he has cried",
+   "fi": "hän on itkenyt"
+  },
+  "future": {
+   "en": "he will cry",
+   "fi": "hän itkee myöhemmin"
+  },
+  "participle": {
+   "en": "cried",
+   "fi": "itkenyt"
+  }
+ },
+ {
+  "id": "a1:588",
+  "infinitive": {
+   "en": "dance",
+   "fi": "tanssia"
+  },
+  "present": {
+   "en": "I dance · he dances",
+   "fi": "minä tanssin · hän tanssii"
+  },
+  "continuous": {
+   "en": "he is dancing",
+   "fi": "hän tanssii juuri nyt"
+  },
+  "past": {
+   "en": "he danced",
+   "fi": "hän tanssi"
+  },
+  "perfect": {
+   "en": "he has danced",
+   "fi": "hän on tanssinut"
+  },
+  "future": {
+   "en": "he will dance",
+   "fi": "hän tanssii myöhemmin"
+  },
+  "participle": {
+   "en": "danced",
+   "fi": "tanssinut"
+  }
+ },
+ {
+  "id": "a2:1380",
+  "infinitive": {
+   "en": "die",
+   "fi": "kuolla"
+  },
+  "present": {
+   "en": "I die · he dies",
+   "fi": "minä kuolen · hän kuolee"
+  },
+  "continuous": {
+   "en": "he is dying",
+   "fi": "hän kuolee juuri nyt"
+  },
+  "past": {
+   "en": "he died",
+   "fi": "hän kuoli"
+  },
+  "perfect": {
+   "en": "he has died",
+   "fi": "hän on kuollut"
+  },
+  "future": {
+   "en": "he will die",
+   "fi": "hän kuolee myöhemmin"
+  },
+  "participle": {
+   "en": "died",
+   "fi": "kuollut"
+  }
+ },
+ {
+  "id": "a1:257",
+  "infinitive": {
+   "en": "greet",
+   "fi": "tervehtiä"
+  },
+  "present": {
+   "en": "I greet · he greets",
+   "fi": "minä tervehdin · hän tervehtii"
+  },
+  "continuous": {
+   "en": "he is greeting",
+   "fi": "hän tervehtii juuri nyt"
+  },
+  "past": {
+   "en": "he greeted",
+   "fi": "hän tervehti"
+  },
+  "perfect": {
+   "en": "he has greeted",
+   "fi": "hän on tervehtinyt"
+  },
+  "future": {
+   "en": "he will greet",
+   "fi": "hän tervehtii myöhemmin"
+  },
+  "participle": {
+   "en": "greeted",
+   "fi": "tervehditty"
+  }
+ },
+ {
+  "id": "a1:277",
+  "infinitive": {
+   "en": "help",
+   "fi": "auttaa"
+  },
+  "present": {
+   "en": "I help · he helps",
+   "fi": "minä autan · hän auttaa"
+  },
+  "continuous": {
+   "en": "he is helping",
+   "fi": "hän auttaa juuri nyt"
+  },
+  "past": {
+   "en": "he helped",
+   "fi": "hän auttoi"
+  },
+  "perfect": {
+   "en": "he has helped",
+   "fi": "hän on auttanut"
+  },
+  "future": {
+   "en": "he will help",
+   "fi": "hän auttaa myöhemmin"
+  },
+  "participle": {
+   "en": "helped",
+   "fi": "autettu"
+  }
+ },
+ {
+  "id": "a1:321",
+  "infinitive": {
+   "en": "kiss",
+   "fi": "suudella"
+  },
+  "present": {
+   "en": "I kiss · he kisses",
+   "fi": "minä suutelen · hän suutelee"
+  },
+  "continuous": {
+   "en": "he is kissing",
+   "fi": "hän suutelee juuri nyt"
+  },
+  "past": {
+   "en": "he kissed",
+   "fi": "hän suuteli"
+  },
+  "perfect": {
+   "en": "he has kissed",
+   "fi": "hän on suudellut"
+  },
+  "future": {
+   "en": "he will kiss",
+   "fi": "hän suutelee myöhemmin"
+  },
+  "participle": {
+   "en": "kissed",
+   "fi": "suudeltu"
+  }
+ },
+ {
+  "id": "a1:323",
+  "infinitive": {
+   "en": "laugh",
+   "fi": "nauraa"
+  },
+  "present": {
+   "en": "I laugh · he laughs",
+   "fi": "minä nauran · hän nauraa"
+  },
+  "continuous": {
+   "en": "he is laughing",
+   "fi": "hän nauraa juuri nyt"
+  },
+  "past": {
+   "en": "he laughed",
+   "fi": "hän nauroi"
+  },
+  "perfect": {
+   "en": "he has laughed",
+   "fi": "hän on nauranut"
+  },
+  "future": {
+   "en": "he will laugh",
+   "fi": "hän nauraa myöhemmin"
+  },
+  "participle": {
+   "en": "laughed",
+   "fi": "nauranut"
+  }
+ },
+ {
+  "id": "a1:225",
+  "infinitive": {
+   "en": "like",
+   "fi": "pitää (jostakin)"
+  },
+  "present": {
+   "en": "I like · he likes",
+   "fi": "minä pidän · hän pitää"
+  },
+  "continuous": {
+   "en": "",
+   "fi": ""
+  },
+  "past": {
+   "en": "he liked",
+   "fi": "hän piti"
+  },
+  "perfect": {
+   "en": "he has liked",
+   "fi": "hän on pitänyt"
+  },
+  "future": {
+   "en": "he will like",
+   "fi": "hän pitää myöhemmin"
+  },
+  "participle": {
+   "en": "liked",
+   "fi": "pidetty"
+  }
+ },
+ {
+  "id": "a1:287",
+  "infinitive": {
+   "en": "listen",
+   "fi": "kuunnella"
+  },
+  "present": {
+   "en": "I listen · he listens",
+   "fi": "minä kuuntelen · hän kuuntelee"
+  },
+  "continuous": {
+   "en": "he is listening",
+   "fi": "hän kuuntelee juuri nyt"
+  },
+  "past": {
+   "en": "he listened",
+   "fi": "hän kuunteli"
+  },
+  "perfect": {
+   "en": "he has listened",
+   "fi": "hän on kuunnellut"
+  },
+  "future": {
+   "en": "he will listen",
+   "fi": "hän kuuntelee myöhemmin"
+  },
+  "participle": {
+   "en": "listened",
+   "fi": "kuunneltu"
+  }
+ },
+ {
+  "id": "a1:360",
+  "infinitive": {
+   "en": "live",
+   "fi": "asua • elää"
+  },
+  "present": {
+   "en": "I live · he lives",
+   "fi": "minä asun · hän asuu"
+  },
+  "continuous": {
+   "en": "he is living",
+   "fi": "hän asuu juuri nyt"
+  },
+  "past": {
+   "en": "he lived",
+   "fi": "hän asui"
+  },
+  "perfect": {
+   "en": "he has lived",
+   "fi": "hän on asunut"
+  },
+  "future": {
+   "en": "he will live",
+   "fi": "hän asuu myöhemmin"
+  },
+  "participle": {
+   "en": "lived",
+   "fi": "asunut"
+  }
+ },
+ {
+  "id": "a1:510",
+  "infinitive": {
+   "en": "look",
+   "fi": "katsoa"
+  },
+  "present": {
+   "en": "I look · he looks",
+   "fi": "minä katson · hän katsoo"
+  },
+  "continuous": {
+   "en": "he is looking",
+   "fi": "hän katsoo juuri nyt"
+  },
+  "past": {
+   "en": "he looked",
+   "fi": "hän katsoi"
+  },
+  "perfect": {
+   "en": "he has looked",
+   "fi": "hän on katsonut"
+  },
+  "future": {
+   "en": "he will look",
+   "fi": "hän katsoo myöhemmin"
+  },
+  "participle": {
+   "en": "looked",
+   "fi": "katsottu"
+  }
+ },
+ {
+  "id": "a1:375",
+  "infinitive": {
+   "en": "love",
+   "fi": "rakastaa"
+  },
+  "present": {
+   "en": "I love · he loves",
+   "fi": "minä rakastan · hän rakastaa"
+  },
+  "continuous": {
+   "en": "",
+   "fi": ""
+  },
+  "past": {
+   "en": "he loved",
+   "fi": "hän rakasti"
+  },
+  "perfect": {
+   "en": "he has loved",
+   "fi": "hän on rakastanut"
+  },
+  "future": {
+   "en": "he will love",
+   "fi": "hän rakastaa myöhemmin"
+  },
+  "participle": {
+   "en": "loved",
+   "fi": "rakastettu"
+  }
+ },
+ {
+  "id": "a1:106",
+  "infinitive": {
+   "en": "need",
+   "fi": "tarvita"
+  },
+  "present": {
+   "en": "I need · he needs",
+   "fi": "minä tarvitsen · hän tarvitsee"
+  },
+  "continuous": {
+   "en": "",
+   "fi": ""
+  },
+  "past": {
+   "en": "he needed",
+   "fi": "hän tarvitsi"
+  },
+  "perfect": {
+   "en": "he has needed",
+   "fi": "hän on tarvinnut"
+  },
+  "future": {
+   "en": "he will need",
+   "fi": "hän tarvitsee myöhemmin"
+  },
+  "participle": {
+   "en": "needed",
+   "fi": "tarvittu"
+  }
+ },
+ {
+  "id": "a1:460",
+  "infinitive": {
+   "en": "open",
+   "fi": "avata"
+  },
+  "present": {
+   "en": "I open · he opens",
+   "fi": "minä avaan · hän avaa"
+  },
+  "continuous": {
+   "en": "he is opening",
+   "fi": "hän avaa juuri nyt"
+  },
+  "past": {
+   "en": "he opened",
+   "fi": "hän avasi"
+  },
+  "perfect": {
+   "en": "he has opened",
+   "fi": "hän on avannut"
+  },
+  "future": {
+   "en": "he will open",
+   "fi": "hän avaa myöhemmin"
+  },
+  "participle": {
+   "en": "opened",
+   "fi": "avattu"
+  }
+ },
+ {
+  "id": "a1:391",
+  "infinitive": {
+   "en": "paint",
+   "fi": "maalata"
+  },
+  "present": {
+   "en": "I paint · he paints",
+   "fi": "minä maalaan · hän maalaa"
+  },
+  "continuous": {
+   "en": "he is painting",
+   "fi": "hän maalaa juuri nyt"
+  },
+  "past": {
+   "en": "he painted",
+   "fi": "hän maalasi"
+  },
+  "perfect": {
+   "en": "he has painted",
+   "fi": "hän on maalannut"
+  },
+  "future": {
+   "en": "he will paint",
+   "fi": "hän maalaa myöhemmin"
+  },
+  "participle": {
+   "en": "painted",
+   "fi": "maalattu"
+  }
+ },
+ {
+  "id": "a2:1700",
+  "infinitive": {
+   "en": "plan",
+   "fi": "suunnitella"
+  },
+  "present": {
+   "en": "I plan · he plans",
+   "fi": "minä suunnittelen · hän suunnittelee"
+  },
+  "continuous": {
+   "en": "he is planning",
+   "fi": "hän suunnittelee juuri nyt"
+  },
+  "past": {
+   "en": "he planned",
+   "fi": "hän suunnitteli"
+  },
+  "perfect": {
+   "en": "he has planned",
+   "fi": "hän on suunnitellut"
+  },
+  "future": {
+   "en": "he will plan",
+   "fi": "hän suunnittelee myöhemmin"
+  },
+  "participle": {
+   "en": "planned",
+   "fi": "suunniteltu"
+  }
+ },
+ {
+  "id": "a1:572",
+  "infinitive": {
+   "en": "play",
+   "fi": "pelata • leikkiä"
+  },
+  "present": {
+   "en": "I play · he plays",
+   "fi": "minä pelaan · hän pelaa"
+  },
+  "continuous": {
+   "en": "he is playing",
+   "fi": "hän pelaa juuri nyt"
+  },
+  "past": {
+   "en": "he played",
+   "fi": "hän pelasi"
+  },
+  "perfect": {
+   "en": "he has played",
+   "fi": "hän on pelannut"
+  },
+  "future": {
+   "en": "he will play",
+   "fi": "hän pelaa myöhemmin"
+  },
+  "participle": {
+   "en": "played",
+   "fi": "pelattu"
+  }
+ },
+ {
+  "id": "a2:1481",
+  "infinitive": {
+   "en": "practise",
+   "fi": "harjoitella"
+  },
+  "present": {
+   "en": "I practise · he practises",
+   "fi": "minä harjoittelen · hän harjoittelee"
+  },
+  "continuous": {
+   "en": "he is practising",
+   "fi": "hän harjoittelee juuri nyt"
+  },
+  "past": {
+   "en": "he practised",
+   "fi": "hän harjoitteli"
+  },
+  "perfect": {
+   "en": "he has practised",
+   "fi": "hän on harjoitellut"
+  },
+  "future": {
+   "en": "he will practise",
+   "fi": "hän harjoittelee myöhemmin"
+  },
+  "participle": {
+   "en": "practised",
+   "fi": "harjoiteltu"
+  }
+ },
+ {
+  "id": "a1:495",
+  "infinitive": {
+   "en": "rain",
+   "fi": "sataa"
+  },
+  "present": {
+   "en": "it rains",
+   "fi": "sataa"
+  },
+  "continuous": {
+   "en": "it is raining",
+   "fi": "sataa juuri nyt"
+  },
+  "past": {
+   "en": "it rained",
+   "fi": "satoi"
+  },
+  "perfect": {
+   "en": "it has rained",
+   "fi": "on satanut"
+  },
+  "future": {
+   "en": "it will rain",
+   "fi": "sataa myöhemmin"
+  },
+  "participle": {
+   "en": "rained",
+   "fi": "satanut"
+  }
+ },
+ {
+  "id": "a1:322",
+  "infinitive": {
+   "en": "smile",
+   "fi": "hymyillä"
+  },
+  "present": {
+   "en": "I smile · he smiles",
+   "fi": "minä hymyilen · hän hymyilee"
+  },
+  "continuous": {
+   "en": "he is smiling",
+   "fi": "hän hymyilee juuri nyt"
+  },
+  "past": {
+   "en": "he smiled",
+   "fi": "hän hymyili"
+  },
+  "perfect": {
+   "en": "he has smiled",
+   "fi": "hän on hymyillyt"
+  },
+  "future": {
+   "en": "he will smile",
+   "fi": "hän hymyilee myöhemmin"
+  },
+  "participle": {
+   "en": "smiled",
+   "fi": "hymyillyt"
+  }
+ },
+ {
+  "id": "a1:490",
+  "infinitive": {
+   "en": "smoke",
+   "fi": "tupakoida"
+  },
+  "present": {
+   "en": "I smoke · he smokes",
+   "fi": "minä tupakoin · hän tupakoi"
+  },
+  "continuous": {
+   "en": "he is smoking",
+   "fi": "hän tupakoi juuri nyt"
+  },
+  "past": {
+   "en": "he smoked",
+   "fi": "hän tupakoi"
+  },
+  "perfect": {
+   "en": "he has smoked",
+   "fi": "hän on tupakoinut"
+  },
+  "future": {
+   "en": "he will smoke",
+   "fi": "hän tupakoi myöhemmin"
+  },
+  "participle": {
+   "en": "smoked",
+   "fi": "tupakoinut"
+  }
+ },
+ {
+  "id": "a1:518",
+  "infinitive": {
+   "en": "snow",
+   "fi": "sataa lunta"
+  },
+  "present": {
+   "en": "it snows",
+   "fi": "sataa lunta"
+  },
+  "continuous": {
+   "en": "it is snowing",
+   "fi": "sataa juuri nyt lunta"
+  },
+  "past": {
+   "en": "it snowed",
+   "fi": "satoi lunta"
+  },
+  "perfect": {
+   "en": "it has snowed",
+   "fi": "on satanut lunta"
+  },
+  "future": {
+   "en": "it will snow",
+   "fi": "sataa myöhemmin lunta"
+  },
+  "participle": {
+   "en": "snowed",
+   "fi": "satanut lunta"
+  }
+ },
+ {
+  "id": "a1:14",
+  "infinitive": {
+   "en": "start",
+   "fi": "aloittaa • alkaa"
+  },
+  "present": {
+   "en": "I start · he starts",
+   "fi": "minä aloitan · hän aloittaa"
+  },
+  "continuous": {
+   "en": "he is starting",
+   "fi": "hän aloittaa juuri nyt"
+  },
+  "past": {
+   "en": "he started",
+   "fi": "hän aloitti"
+  },
+  "perfect": {
+   "en": "he has started",
+   "fi": "hän on aloittanut"
+  },
+  "future": {
+   "en": "he will start",
+   "fi": "hän aloittaa myöhemmin"
+  },
+  "participle": {
+   "en": "started",
+   "fi": "aloitettu"
+  }
+ },
+ {
+  "id": "a1:101",
+  "infinitive": {
+   "en": "stay",
+   "fi": "jäädä • pysyä"
+  },
+  "present": {
+   "en": "I stay · he stays",
+   "fi": "minä jään · hän jää"
+  },
+  "continuous": {
+   "en": "he is staying",
+   "fi": "hän jää juuri nyt"
+  },
+  "past": {
+   "en": "he stayed",
+   "fi": "hän jäi"
+  },
+  "perfect": {
+   "en": "he has stayed",
+   "fi": "hän on jäänyt"
+  },
+  "future": {
+   "en": "he will stay",
+   "fi": "hän jää myöhemmin"
+  },
+  "participle": {
+   "en": "stayed",
+   "fi": "jäänyt"
+  }
+ },
+ {
+  "id": "a1:31",
+  "infinitive": {
+   "en": "stop",
+   "fi": "pysähtyä • pysäyttää"
+  },
+  "present": {
+   "en": "I stop · he stops",
+   "fi": "minä pysähdyn · hän pysähtyy"
+  },
+  "continuous": {
+   "en": "he is stopping",
+   "fi": "hän pysähtyy juuri nyt"
+  },
+  "past": {
+   "en": "he stopped",
+   "fi": "hän pysähtyi"
+  },
+  "perfect": {
+   "en": "he has stopped",
+   "fi": "hän on pysähtynyt"
+  },
+  "future": {
+   "en": "he will stop",
+   "fi": "hän pysähtyy myöhemmin"
+  },
+  "participle": {
+   "en": "stopped",
+   "fi": "pysähtynyt"
+  }
+ },
+ {
+  "id": "a2:1405",
+  "infinitive": {
+   "en": "study",
+   "fi": "opiskella"
+  },
+  "present": {
+   "en": "I study · he studies",
+   "fi": "minä opiskelen · hän opiskelee"
+  },
+  "continuous": {
+   "en": "he is studying",
+   "fi": "hän opiskelee juuri nyt"
+  },
+  "past": {
+   "en": "he studied",
+   "fi": "hän opiskeli"
+  },
+  "perfect": {
+   "en": "he has studied",
+   "fi": "hän on opiskellut"
+  },
+  "future": {
+   "en": "he will study",
+   "fi": "hän opiskelee myöhemmin"
+  },
+  "participle": {
+   "en": "studied",
+   "fi": "opiskeltu"
+  }
+ },
+ {
+  "id": "a1:492",
+  "infinitive": {
+   "en": "talk",
+   "fi": "puhua"
+  },
+  "present": {
+   "en": "I talk · he talks",
+   "fi": "minä puhun · hän puhuu"
+  },
+  "continuous": {
+   "en": "he is talking",
+   "fi": "hän puhuu juuri nyt"
+  },
+  "past": {
+   "en": "he talked",
+   "fi": "hän puhui"
+  },
+  "perfect": {
+   "en": "he has talked",
+   "fi": "hän on puhunut"
+  },
+  "future": {
+   "en": "he will talk",
+   "fi": "hän puhuu myöhemmin"
+  },
+  "participle": {
+   "en": "talked",
+   "fi": "puhuttu"
+  }
+ },
+ {
+  "id": "a1:515",
+  "infinitive": {
+   "en": "taste",
+   "fi": "maistaa • maistua"
+  },
+  "present": {
+   "en": "I taste · he tastes",
+   "fi": "minä maistan · hän maistaa"
+  },
+  "continuous": {
+   "en": "he is tasting",
+   "fi": "hän maistaa juuri nyt"
+  },
+  "past": {
+   "en": "he tasted",
+   "fi": "hän maistoi"
+  },
+  "perfect": {
+   "en": "he has tasted",
+   "fi": "hän on maistanut"
+  },
+  "future": {
+   "en": "he will taste",
+   "fi": "hän maistaa myöhemmin"
+  },
+  "participle": {
+   "en": "tasted",
+   "fi": "maistettu"
+  }
+ },
+ {
+  "id": "a1:127",
+  "infinitive": {
+   "en": "thank",
+   "fi": "kiittää"
+  },
+  "present": {
+   "en": "I thank · he thanks",
+   "fi": "minä kiitän · hän kiittää"
+  },
+  "continuous": {
+   "en": "he is thanking",
+   "fi": "hän kiittää juuri nyt"
+  },
+  "past": {
+   "en": "he thanked",
+   "fi": "hän kiitti"
+  },
+  "perfect": {
+   "en": "he has thanked",
+   "fi": "hän on kiittänyt"
+  },
+  "future": {
+   "en": "he will thank",
+   "fi": "hän kiittää myöhemmin"
+  },
+  "participle": {
+   "en": "thanked",
+   "fi": "kiitetty"
+  }
+ },
+ {
+  "id": "a2:1148",
+  "infinitive": {
+   "en": "travel",
+   "fi": "matkustaa"
+  },
+  "present": {
+   "en": "I travel · he travels",
+   "fi": "minä matkustan · hän matkustaa"
+  },
+  "continuous": {
+   "en": "he is travelling",
+   "fi": "hän matkustaa juuri nyt"
+  },
+  "past": {
+   "en": "he travelled",
+   "fi": "hän matkusti"
+  },
+  "perfect": {
+   "en": "he has travelled",
+   "fi": "hän on matkustanut"
+  },
+  "future": {
+   "en": "he will travel",
+   "fi": "hän matkustaa myöhemmin"
+  },
+  "participle": {
+   "en": "travelled",
+   "fi": "matkustanut"
+  }
+ },
+ {
+  "id": "a1:622",
+  "infinitive": {
+   "en": "try",
+   "fi": "yrittää"
+  },
+  "present": {
+   "en": "I try · he tries",
+   "fi": "minä yritän · hän yrittää"
+  },
+  "continuous": {
+   "en": "he is trying",
+   "fi": "hän yrittää juuri nyt"
+  },
+  "past": {
+   "en": "he tried",
+   "fi": "hän yritti"
+  },
+  "perfect": {
+   "en": "he has tried",
+   "fi": "hän on yrittänyt"
+  },
+  "future": {
+   "en": "he will try",
+   "fi": "hän yrittää myöhemmin"
+  },
+  "participle": {
+   "en": "tried",
+   "fi": "yritetty"
+  }
+ },
+ {
+  "id": "a1:83",
+  "infinitive": {
+   "en": "use",
+   "fi": "käyttää"
+  },
+  "present": {
+   "en": "I use · he uses",
+   "fi": "minä käytän · hän käyttää"
+  },
+  "continuous": {
+   "en": "he is using",
+   "fi": "hän käyttää juuri nyt"
+  },
+  "past": {
+   "en": "he used",
+   "fi": "hän käytti"
+  },
+  "perfect": {
+   "en": "he has used",
+   "fi": "hän on käyttänyt"
+  },
+  "future": {
+   "en": "he will use",
+   "fi": "hän käyttää myöhemmin"
+  },
+  "participle": {
+   "en": "used",
+   "fi": "käytetty"
+  }
+ },
+ {
+  "id": "a1:89",
+  "infinitive": {
+   "en": "visit",
+   "fi": "vierailla • käydä"
+  },
+  "present": {
+   "en": "I visit · he visits",
+   "fi": "minä vierailen · hän vierailee"
+  },
+  "continuous": {
+   "en": "he is visiting",
+   "fi": "hän vierailee juuri nyt"
+  },
+  "past": {
+   "en": "he visited",
+   "fi": "hän vieraili"
+  },
+  "perfect": {
+   "en": "he has visited",
+   "fi": "hän on vieraillut"
+  },
+  "future": {
+   "en": "he will visit",
+   "fi": "hän vierailee myöhemmin"
+  },
+  "participle": {
+   "en": "visited",
+   "fi": "vieraillut"
+  }
+ },
+ {
+  "id": "a1:642",
+  "infinitive": {
+   "en": "wait",
+   "fi": "odottaa"
+  },
+  "present": {
+   "en": "I wait · he waits",
+   "fi": "minä odotan · hän odottaa"
+  },
+  "continuous": {
+   "en": "he is waiting",
+   "fi": "hän odottaa juuri nyt"
+  },
+  "past": {
+   "en": "he waited",
+   "fi": "hän odotti"
+  },
+  "perfect": {
+   "en": "he has waited",
+   "fi": "hän on odottanut"
+  },
+  "future": {
+   "en": "he will wait",
+   "fi": "hän odottaa myöhemmin"
+  },
+  "participle": {
+   "en": "waited",
+   "fi": "odotettu"
+  }
+ },
+ {
+  "id": "a1:413",
+  "infinitive": {
+   "en": "want",
+   "fi": "haluta"
+  },
+  "present": {
+   "en": "I want · he wants",
+   "fi": "minä haluan · hän haluaa"
+  },
+  "continuous": {
+   "en": "",
+   "fi": ""
+  },
+  "past": {
+   "en": "he wanted",
+   "fi": "hän halusi"
+  },
+  "perfect": {
+   "en": "he has wanted",
+   "fi": "hän on halunnut"
+  },
+  "future": {
+   "en": "he will want",
+   "fi": "hän haluaa myöhemmin"
+  },
+  "participle": {
+   "en": "wanted",
+   "fi": "haluttu"
+  }
+ },
+ {
+  "id": "a1:645",
+  "infinitive": {
+   "en": "wash",
+   "fi": "pestä"
+  },
+  "present": {
+   "en": "I wash · he washes",
+   "fi": "minä pesen · hän pesee"
+  },
+  "continuous": {
+   "en": "he is washing",
+   "fi": "hän pesee juuri nyt"
+  },
+  "past": {
+   "en": "he washed",
+   "fi": "hän pesi"
+  },
+  "perfect": {
+   "en": "he has washed",
+   "fi": "hän on pessyt"
+  },
+  "future": {
+   "en": "he will wash",
+   "fi": "hän pesee myöhemmin"
+  },
+  "participle": {
+   "en": "washed",
+   "fi": "pesty"
+  }
+ },
+ {
+  "id": "a1:43",
+  "infinitive": {
+   "en": "work",
+   "fi": "työskennellä • tehdä työtä"
+  },
+  "present": {
+   "en": "I work · he works",
+   "fi": "minä työskentelen · hän työskentelee"
+  },
+  "continuous": {
+   "en": "he is working",
+   "fi": "hän työskentelee juuri nyt"
+  },
+  "past": {
+   "en": "he worked",
+   "fi": "hän työskenteli"
+  },
+  "perfect": {
+   "en": "he has worked",
+   "fi": "hän on työskennellyt"
+  },
+  "future": {
+   "en": "he will work",
+   "fi": "hän työskentelee myöhemmin"
+  },
+  "participle": {
+   "en": "worked",
+   "fi": "työskennellyt"
+  }
+ }
+]

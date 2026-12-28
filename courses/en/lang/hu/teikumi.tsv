@@ -1,12 +1,12 @@
 idx	en	teikums	avots
 0	Watch out for that!	Óvakodj tőle!	DE
 1	If nothing comes up. • If all goes to plan.	Ha semmi sem jön közbe. • Ha minden a terv szerint alakul.	DE
-2	I can well imagine!	El tudom képzelni!	DE
-3	Is he ill, then?	Csak nem beteg?	DE
+2	I can well imagine!	Jól el tudom képzelni!	LAB
+3	Is he ill, then?	Akkor hát beteg?	LAB
 4	What is it?	Mi az?	DE
 5	All the more.	Annál inkább.	DE
 6	The more, the better.	Minél több, annál jobb.	DE
-7	It looks like rain.	Minden jel esőre mutat.	DE
+7	It looks like rain.	Esőre áll az idő.	LAB
 8	That's not much use to me.	Ezzel nem sokra megyek.	DE
 9	He can't make it because of work commitments.	Munkája miatt nem tud eljönni.	DE
 10	Do say something!	Mondjon már valamit!	LAB
@@ -222,7 +222,7 @@ idx	en	teikums	avots
 220	With the naked eye.	Szabad szemmel.	DE
 221	Thanks for the compliment!	Köszönöm a bókot!	DE
 222	Everything's fine.	Minden a legnagyobb rendben.	DE
-223	Please check.	Kérem ellenőrizni.	DE
+223	Please check.	Kérem, ellenőrizze!	LAB
 224	There he is!	Ott van!	DE
 225	Everything points to it.	Minden emellett szól.	DE
 226	It's not my fault.	Nem tehetek róla.	DE
@@ -470,7 +470,7 @@ idx	en	teikums	avots
 468	To be connected with something.	Összefüggni valamivel.	DE
 469	The door's shut.	Az ajtó csukva van.	DE
 470	I wouldn't have thought him capable of that.	Ezt nem gondoltam volna róla.	DE
-471	Free admission.	Szabad belépés.	DE
+471	Free admission.	A belépés díjtalan.	LAB
 472	No entry!	Belépni tilos!	DE
 473	That's too much!	Ez túl sok!	DE
 474	To become repugnant.	Visszataszítóvá válni.	LAB
