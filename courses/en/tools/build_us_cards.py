@@ -63,6 +63,11 @@ for f in sorted(glob.glob('work/out/en-*.tsv')):
         for w in US.get(x[0],x[2]).split(' • '):place['us'][w].append(x[0])
 for v in('gb','us'):
     C=[c for f in sorted(glob.glob(f'variants/us/cards/build/{v}/*.json')) if os.path.basename(f)[0] in'kp' for c in json.load(open(f))]
+    # vārdu saraksta „the executive” (b2:734) = kartīte „executive”: ja vārds atšķiras tikai ar artikulu, saskaņo pēc kartītes id
+    for c in C:
+        if c['en'] not in place[v]:
+            t=[w for a in('the ','a ','an ') for w in [a+c['en']] if c['id'] in place[v].get(w,[])]
+            if t:place[v][c['en']]=list(place[v][t[0]])
     ok=[c for c in C if c['en'] in place[v]];no=[c['en'] for c in C if c['en'] not in place[v]]
     for c in ok:c['ids']=[c['id']] if sum(x['en']==c['en'] for x in ok)>1 else place[v][c['en']]
     json.dump(ok,open(f'variants/us/cards/build/kartites-{v}.json','w'),ensure_ascii=False,indent=0)

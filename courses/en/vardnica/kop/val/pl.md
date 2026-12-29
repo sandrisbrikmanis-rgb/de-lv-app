@@ -1,0 +1,4 @@
+# Poļu (pl)
+- **Norma:** morfoloģijas vārdnīca Morfeusz/SGJP (PAN; „M” `v.py` izvadē), lietotāja poļu–vācu vārdnīca (`python3 vd/vd.py pl <vārds>`; var būt skenēšanas kļūdas), poļu Vikivārdnīca. sjp.pwn.pl robots.txt aizliedz: NELASĪT; wsjp.pl deva 403. WebSearch drīkst (Rada Języka Polskiego, prese).
+- Pareizrakstība: no 2026-01-01 jaunie RJP likumi (iedzīvotāju nosaukumi ar lielo: Warszawianin; „nie” ar īpašības vārdiem visās pakāpēs kopā; -by): abas formas pagaidām neskaitīt par kļūdu.
+- Skatīt: ó/u, ż/rz, h/ch, ą/ę; męskoosobowe (dwaj/dwóch, byli/były); ģenitīvs pēc nolieguma (nie mam czasu); pēc pięć+ ģenitīvs; -a/-u ģenitīvā; dzīvie/nedzīvie; swój; dokonany/niedokonany; się vieta; komats pirms że, który, żeby, gdy, bo, ale; „znaczy/oznacza” + akuzatīvs vai citāts; krievu, vācu, angļu un latviešu kalki.

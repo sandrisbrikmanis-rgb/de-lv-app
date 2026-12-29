@@ -1,0 +1,3 @@
+# Nīderlandiešu (nl)
+- **Norma:** Woordenlijst Nederlandse Taal („Groene Boekje”, woordenlijst.org) — kešā, `v.py`: rakstība, dzimte (o = het; m, v, m/v = de). Nozīmi nedod: nīderlandiešu Vikivārdnīca, WordNet, PONS. onzetaal.nl, taaladvies.net ar WebFetch drīkst atsevišķi.
+- Skatīt: de/het ↔ dit/dat/deze/die ↔ -e galotne (een groot huis, het grote huis); d/t/dt; salikteņi kopā un starpburti -n-/-s- (pannenkoek, zonneschijn); trema/defise (zee-eend, ideeën); hen/hun; als/dan; zijn/hebben perfektā; vārdu kārta palīgteikumā; er; u/je saskaņa; Belģijas vārdi; vācu, angļu un latviešu kalki; komats starp diviem darbības vārdiem.

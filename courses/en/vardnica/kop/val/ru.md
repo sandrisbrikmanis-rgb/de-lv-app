@@ -1,0 +1,3 @@
+# Krievu (ru)
+- **Norma:** gramota.ru: robots.txt liedz meklēšanas adreses; atsevišķām šķirkļu lapām vari mēģināt WebFetch, ja atsaka, neapiet. Ir: OpenCorpora morfoloģijas vārdnīca („M” `v.py` izvadē), krievu Vikivārdnīca (liela, ar stila atzīmēm), Hunspell, PONS EN–DE.
+- Skatīt: locījumi un rekcija; veids (делать/сделать); dzīvie/nedzīvie; pēc 2–4 ģenitīvs vsk., pēc 5 ģenitīvs dsk.; одеть/надеть; ё (kursā kā pieņemts, vienādi); н/нн; не/ни kopā vai šķirti; тся/ться; свой; komats pirms что, который, когда, если, чтобы, но, а un ap divdabja teicieniem; „означает”/„значит” + akuzatīvs vai citāts; ukrainismi, latviešu un angļu kalki; sarunvaloda.

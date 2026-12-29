@@ -1,0 +1,3 @@
+# Itāļu (it)
+- **Norma:** lietotāja itāļu–vācu vārdnīca (`python3 vd/vd.py it <vārds>`, vārdkopas `python3 vd/vd.py it -t "<teksts>"`) + itāļu Vikivārdnīca. treccani.it no čaulas NELIETOT; ar WebFetch mēģini tikai atsevišķi, ja atsaka, neapiet. accademiadellacrusca.it ar WebFetch drīkst.
+- Skatīt: artikuls lo/gli/uno pirms z, s+līdzsk., gn, ps, x, y; elīzija (l’amica, un’amica, un amico, qual è, po’); akcenti (perché, né, sé, dà, è); divdabja saskaņa (è andata, le ho viste); congiuntivo; ci/ne; essere/avere palīgdarbības vārds; bello/quello/buono formas; prievārdi un to savienojumi; dopo che, prima che; spāņu, franču un angļu kalki.

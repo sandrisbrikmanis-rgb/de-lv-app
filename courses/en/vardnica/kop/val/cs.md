@@ -1,0 +1,3 @@
+# Čehu (cs)
+- **Norma:** SSJČ (ssjc.ujc.cas.cz, 1960–71) — kešā, `v.py`; jauni vārdi tur var nebūt. Internetová jazyková příručka robotiem aizliegta: NELASĪT. Citi avoti: čehu Vikivārdnīca, WebSearch (valsts lapas, prese).
+- Skatīt: slovakismi; y/i, ů/ú, ě, mě/mně, s/z- priekšdēkļi; dzīvie/nedzīvie vīriešu dzimtes vārdi (vidím psa / dům; dva muži / dva stoly); dvě/obě; pēc pět+ ģenitīvs; vocativs uzrunā; enklītikas 2. vietā (jsem se, by se); svůj; dokonavý/nedokonavý; „znamená” + akuzatīvs vai citāts; komats pirms že, aby, který, když, protože, ale; spisovná forma (ne hovorová: dobrej, bysme); s/se, z/ze, v/ve, k/ke; latviešu, vācu, angļu kalki.

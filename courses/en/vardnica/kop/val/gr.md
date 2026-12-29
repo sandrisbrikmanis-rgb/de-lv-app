@@ -1,0 +1,3 @@
+# Grieķu (gr)
+- **Norma:** Triantafyllidis vārdnīca (greek-language.gr) — kešā, `v.py`; lietotāja grieķu–vācu vārdnīca `python3 vd/vd.py gr <vārds>` (tajā var būt skenēšanas kļūdas).
+- Skatīt: dzimte ↔ artikuls ↔ īpašības vārds; akuzatīvs (τον/την, beigu -ν pirms patskaņa un κ π τ ξ ψ γκ μπ ντ; vīriešu un nedzīvajiem τον vienmēr drīkst); ģenitīvs; uzsvara zīmes (viens uzsvars, enklītikas: το αυτοκίνητό μου; vienzilbīgiem nav, izņemot πού, πώς, ή); ό,τι pret ότι; γιατί; νa + aorists vai tagadne; μη(ν)/δε(ν); „;” kā jautājuma zīme; «…»; komats pirms ότι, αν, όταν kā normā; dimotiki, ne katarevusa; ELOT rakstība (αβγό/αυγό abas).

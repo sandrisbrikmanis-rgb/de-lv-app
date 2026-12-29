@@ -1,0 +1,3 @@
+# Ukraiņu (uk)
+- **Norma:** СУМ (goroh.pp.ua) — kešā, `v.py`; goroh pats nelasi. r2u.org.ua aizliegts. Pareizrakstība 2019 (проєкт, пів яблука, священник); feminitīvi atļauti.
+- Skatīt: **rusismi** (слідуючий, приймати участь, на протязі laika nozīmē, самий кращий, співпадати, міроприємство, получати, любий ‘jebkurš’ nozīmē, вірний ‘pareizs’); і/ї/и/є, ь, апостроф ’; у/в, і/й mija; vocatīvs; -у/-ю pret -а ģenitīvā; dzīvie/nedzīvie; pēc 2–4 daudzskaitlis (два столи), pēc 5 ģenitīvs; рідше „по” + dat.; рахувати/вважати; відміна; komats pirms що, який, коли, якщо, бо, але; „означає” + akuzatīvs vai citāts; активні дієприкметники на -чий kā kalks.
