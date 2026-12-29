@@ -10,7 +10,9 @@ for p in glob.glob(f'{l}/lasit1/L1*.txt'):
     if not q:print('NAV spriedumu',b);continue
     J=dict(x.rstrip('\n').split('\t')[:2] for x in open(q[0]) if '\t' in x)
     for x in open(p):
-        a=x.rstrip('\n').split('\t');SPR[norm(a[2]),V.key(a[3])]=J.get(a[0],'')
+        a=x.rstrip('\n').split('\t')
+        if len(a)<4:continue
+        SPR[norm(a[2]),V.key(a[3])]=J.get(a[0],'')
 def rs(w):
     """rakstības avots"""
     w=low(w);q=V.web(w) or next((V.web(x) for x in V.lem(w) if V.web(x)),None);r=set(V.rakst(w));o=[]
