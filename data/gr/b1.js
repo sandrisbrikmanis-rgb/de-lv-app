@@ -8427,7 +8427,7 @@ const B1_WORDS = [
         {
           "word": "auffallen",
           "meaning": "τραβάει την προσοχή",
-          "example": "Der Fehler fällt mir auf. – Το λάθος μου τραβάει την προσοχή."
+          "example": "Der Fehler fällt mir auf. – Το λάθος μού τραβάει την προσοχή."
         }
       ],
       "tip": [
@@ -20106,7 +20106,7 @@ const B1_WORDS = [
         },
         {
           "de": "Ein Einheimischer zeigte uns den Weg.",
-          "lv": "Ένας ντόπιος μας έδειξε τον δρόμο."
+          "lv": "Ένας ντόπιος μάς έδειξε τον δρόμο."
         },
         {
           "de": "In diesem Park wachsen viele einheimische Pflanzen.",
@@ -32995,7 +32995,7 @@ const B1_WORDS = [
         },
         {
           "de": "Die Verkäuferin gibt mir das Wechselgeld heraus.",
-          "lv": "Η πωλήτρια μου δίνει τα ρέστα."
+          "lv": "Η πωλήτρια μού δίνει τα ρέστα."
         },
         {
           "de": "Er hat die Zeitschrift lange herausgegeben.",
@@ -34281,7 +34281,7 @@ const B1_WORDS = [
         "Σε επίσημο λόγο: homosexuell· στην καθημερινή γλώσσα: schwul / lesbisch."
       ],
       "important": [
-        "Πρόκειται για ευαίσθητη λέξη — χρησιμοποίησέ τη ουδέτερα και με σεβασμό.",
+        "Πρόκειται για ευαίσθητη λέξη — χρησιμοποίησέ την ουδέτερα και με σεβασμό.",
         "Για γυναίκα χρησιμοποιείται το die Homosexuelle ή lesbisch, όχι ο αρσενικός τύπος."
       ],
       "sectionAccents": {
@@ -45593,7 +45593,7 @@ const B1_WORDS = [
       "translation": "εξουσία • δύναμη",
       "explanation": [
         "Βασική ιδέα: die Macht είναι η εξουσία — η δυνατότητα να επηρεάζεις άλλους ή να παίρνεις αποφάσεις (an der Macht sein — είμαι στην εξουσία, die Macht übernehmen — αναλαμβάνω την εξουσία). Ο πληθυντικός die Mächte δηλώνει κράτη ως ισχυρούς παίκτες, για παράδειγμα die Großmächte (μεγάλες δυνάμεις).",
-        "Η λέξη είναι θηλυκού γένους. Μην τη μπερδεύεις με το machen (κάνω): die Macht είναι ουσιαστικό, ενώ er macht — τύπος του ρήματος.",
+        "Η λέξη είναι θηλυκού γένους. Μην την μπερδεύεις με το machen (κάνω): die Macht είναι ουσιαστικό, ενώ er macht — τύπος του ρήματος.",
         "Συχνές φράσεις: die Macht haben (έχω την εξουσία), Das liegt nicht in meiner Macht (αυτό δεν είναι στο χέρι μου), alles in seiner Macht Stehende tun (κάνω ό,τι περνάει από το χέρι μου)."
       ],
       "examples": [
@@ -65474,7 +65474,7 @@ const B1_WORDS = [
         },
         {
           "de": "Sie tauchte den Pinsel in die Farbe.",
-          "lv": "Βούτηξε το πινέλο στη μπογιά."
+          "lv": "Βούτηξε το πινέλο στην μπογιά."
         },
         {
           "de": "Das U-Boot taucht langsam tiefer.",

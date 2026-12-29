@@ -4085,7 +4085,7 @@ const COURSE_LESSON_DATA = {
             "de": "Wieviel Stockwerke hat das Haus?"
           },
           {
-            "lv": "Dove sono finestre e porte?",
+            "lv": "Dove sono le finestre e le porte?",
             "de": "Wo sind Fenster und Türen?"
           },
           {

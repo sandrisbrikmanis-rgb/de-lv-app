@@ -4071,7 +4071,7 @@ const A1_WORDS = [
       ],
       "important": [
         "Bleiben je silné sloveso: blieb, ist geblieben.",
-        "Nezaměňuj s wohnen: kde bydlíš, je wohnen; kde jsi dočasně, je bleiben."
+        "Nezaměňuj ho s wohnen: kde bydlíš, je wohnen; kde jsi dočasně, je bleiben."
       ],
       "sectionAccents": {
         "explanation": {
@@ -4816,7 +4816,7 @@ const A1_WORDS = [
       "explanation": [
         "Hlavní myšlenka: das je určitý člen středního rodu v nominativu a akuzativu: das Kind, das Haus, das Auto. Čeština členy nemá, proto se rod musí učit spolu se slovem.",
         "V dalších pádech má střední rod dem (dativ) a des (genitiv); v množném čísle mají všechny rody die.",
-        "Das je také ukazovací zájmeno (Das ist mein Bruder – To je můj bratr) a vztažné zájmeno. Nezaměňuj s dass („že“): píše se se dvěma s a používá se ve vedlejších větách."
+        "Das je také ukazovací zájmeno (Das ist mein Bruder – To je můj bratr) a vztažné zájmeno. Nezaměňuj ho s dass („že“): píše se se dvěma s a používá se ve vedlejších větách."
       ],
       "examples": [
         {
@@ -6440,7 +6440,7 @@ const A1_WORDS = [
       "explanation": [
         "Hlavní myšlenka: erst je příslovce se dvěma hlavními významy: „teprve“ v časovém smyslu (ne dříve, zatím ne víc než): Es ist erst 8 Uhr (je teprve 8 hodin), a „nejprve“: Erst essen wir, dann gehen wir.",
         "Er kommt erst morgen znamená „přijde teprve zítra“. Na rozdíl od nur (prosté omezení) erst zdůrazňuje, že se něco ještě nestalo nebo nedosáhlo určitého času.",
-        "Nezaměňuj s erste (první), což je řadová číslovka."
+        "Nezaměňuj ho s erste (první), což je řadová číslovka."
       ],
       "examples": [
         {

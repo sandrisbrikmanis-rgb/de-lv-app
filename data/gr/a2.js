@@ -7620,7 +7620,7 @@ const A2_WORDS = [
         "Μάθε τα σύνθετα με Bahn: Straßenbahn, U-Bahn, S-Bahn."
       ],
       "important": [
-        "Η λέξη die Bahn είναι θηλυκού γένους· μην τη μπερδεύεις με το der Bahnhof (σταθμός, αρσενικό).",
+        "Η λέξη die Bahn είναι θηλυκού γένους· μην την μπερδεύεις με το der Bahnhof (σταθμός, αρσενικό).",
         "Η λέξη Bahn μπορεί να σημαίνει και την εταιρεία Deutsche Bahn (Die Bahn hat Verspätung)· ένα συγκεκριμένο τρένο λέγεται der Zug."
       ],
       "sectionAccents": {
@@ -47558,7 +47558,7 @@ const A2_WORDS = [
         },
         {
           "de": "Ich schaue abends gern einen Film.",
-          "lv": "Τα βράδια μου αρέσει να βλέπω μια ταινία."
+          "lv": "Τα βράδια μού αρέσει να βλέπω μια ταινία."
         },
         {
           "de": "Schauen wir mal, ob er da ist.",

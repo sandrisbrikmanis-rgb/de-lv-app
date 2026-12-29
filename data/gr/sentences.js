@@ -1706,7 +1706,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Dieser Hut steht ihr gut.",
-    "lv": "Αυτό το καπέλο της πάει.",
+    "lv": "Αυτό το καπέλο τής πάει.",
     "level": "Sätze"
   },
   {

@@ -28,7 +28,7 @@ C yara = Yara ciddi değil.
 C ara, mola = On dakika ara veriyoruz.
 C saray (bina) = Sarayın yüz odası var.
 T *Dedo* veya *pelo* ile _kesik_ ya da _kesim_, *luz* veya *agua* ile _kesinti_, *rey* ve *la* artikeliyle _saray_ demektir.
-T Eril anlamların ortak düşüncesi: bir şey kesilir — deri, saç veya elektrik.
+T Eril anlamların ortak düşüncesi: Bir şey kesilir — deri, saç veya elektrik.
 I Artikel anlamı değiştirir: *el corte* — _kesik_, *la corte* — _saray_.
 I Okuldaki teneffüs *el recreo*, işteki mola *la pausa* demektir, *el corte* değil.
 
@@ -181,12 +181,12 @@ C ertelemek; geri kalmak = Saatim biraz geri kalıyor.
 C geçmek; geçirmek = Otobüs durmadan geçti.
 C acele etmek (insan) = Acele et, geç oldu.
 T *Coche*, *camión* veya *carretera* ile _sollamak_, *reunión*, *viaje* veya *cita* ile _öne almak_, *reloj* ile _ileri gitmek_ demektir.
-T *Adelante* (ileri) sözcüğünü hatırla: araba, tarih veya saat ileriye gider.
+T *Adelante* (ileri) sözcüğünü hatırla: Araba, tarih veya saat ileriye gider.
 I İnsanın acele etmesi *darse prisa* veya *tener prisa* ile söylenir, *adelantar* ile değil.
 I Zamanla ilgili bütün anlamların karşıtı *atrasar* fiilidir.
 
 @ tratar | Davranmak • Tedavi etmek • Çalışmak (denemek) • Anlatmak, konusu olmak
-X Temel anlam: bir insan söz konusuysa *tratar* ona belli bir biçimde _davranmak_, doktorda ise _tedavi etmek_ demektir.
+X Temel anlam: Bir insan söz konusuysa *tratar* ona belli bir biçimde _davranmak_, doktorda ise _tedavi etmek_ demektir.
 X *Tratar de* ve bir fiil, bir şeyi yapmaya _çalışmak_ demektir: *trato de dormir* — uyumaya _çalışıyorum_.
 X Kitap veya film için *trata de* „_konusu_ …” demektir: *¿De qué trata el libro?* — Kitabın _konusu_ ne?
 E Müdürüm herkese iyi _davranır_.
@@ -254,7 +254,7 @@ I Alışveriş _listesi_ için *la lista* denir, *la relación* değil; „_list
 I Çoğulda vurgu işareti düşer: *la relación*, *las relaciones*.
 
 @ el/la editorial | Yayınevi • Başyazı
-X Temel anlam: dişil olan *la editorial* _yayınevi_, eril olan *el editorial* ise gazetedeki _başyazı_ demektir.
+X Temel anlam: Dişil olan *la editorial* _yayınevi_, eril olan *el editorial* ise gazetedeki _başyazı_ demektir.
 X _Başyazıda_ gazetenin yönetimi günün konusu hakkındaki görüşünü açıklar.
 X Çoğulda anlamı artikel gösterir: *las editoriales* — _yayınevleri_, *los editoriales* — _başyazılar_.
 E Çocuk kitapları basan bir _yayınevinde_ çalışıyorum.
@@ -266,7 +266,7 @@ C yayıncı; editör = Editör metni okudu.
 C kitapçı = Kitabı kitapçıdan aldım.
 C yazı, makale; artikel = Bu çok ilginç bir yazı.
 T Gizli sözcüğü düşünmek yardımcı olur: *la (casa) editorial* — yayın evi, *el (artículo) editorial* — yazı işlerinin yazısı.
-T Yanında *periódico* varsa artikele bak: büyük olasılıkla *el editorial* sözcüğüdür.
+T Yanında *periódico* varsa artikele bak: Büyük olasılıkla *el editorial* sözcüğüdür.
 I Cinsiyet başka sözcüklerde de anlamı değiştirir: *la capital* — başkent, *el capital* — sermaye.
 I Kitapçı *la librería*, kütüphane *la biblioteca* demektir; hiçbiri *la editorial* değildir.
 
@@ -284,8 +284,8 @@ C evlenmek = Mayısta evleniyorlar.
 C erkek arkadaş; damat = Erkek arkadaşım Sevillalı.
 T Fiilden sonra *a* ve bir eylem geliyorsa _söz vermek_, *con* ve bir ad geliyorsa ya da yalnızca iki kişi varsa _nişanlanmak_ demektir.
 T _Nişan_ yüzüğü için *el anillo de compromiso* denir.
-I _Nişanlanmak_ henüz evlenmek değildir: evlenmek *casarse* fiilidir.
-I *El compromiso* genellikle uzlaşma demek değildir: uzlaşmaya varmak *llegar a un acuerdo* ile söylenir.
+I _Nişanlanmak_ henüz evlenmek değildir: Evlenmek *casarse* fiilidir.
+I *El compromiso* genellikle uzlaşma demek değildir: Uzlaşmaya varmak *llegar a un acuerdo* ile söylenir.
 
 @ representar | Temsil etmek • Göstermek, simgelemek • Sahnelemek
 X Temel anlam: *representar* birini, örneğin bir ülkeyi veya müşteriyi, _temsil etmek_ demektir.
@@ -380,7 +380,7 @@ E Köprüden sonra sağa _dön_.
 E Rüzgâr trafik levhasını _büktü_.
 E Futbol oynarken ayak bileğimi _burktum_.
 E Dar bir sokağa _saptık_.
-E Çok güçlü: bir kaşığı _bükebilir_.
+E Çok güçlü: Bir kaşığı _bükebilir_.
 C dönmek = Sola dön.
 C katlamak; bükmek = Gömleği katla.
 C (bir yerini) kırmak = Kolunu kırdı.
@@ -452,13 +452,13 @@ E Üzgünüm, o model _tükendi_.
 C yorgun = Biraz yorgunum.
 C yorucu = Yorucu bir gündü.
 C satılmış = Ev çoktan satıldı.
-T İnsan için _bitkin_, nesne için _tükenmiş_: iki durumda da geriye bir şey kalmamıştır.
+T İnsan için _bitkin_, nesne için _tükenmiş_: İki durumda da geriye bir şey kalmamıştır.
 T Biletler ve kitaplar için sık sık *Se han agotado.* cümlesini de duyarsın — _tükendi_.
 I *Agotado* ile *agotador* sözcüklerini karıştırma: *estoy agotado* — _bitkinim_, *es agotador* — bu yorucu.
 I *Agotado* sözcüğü *cansado* sözcüğünden daha güçlüdür; bu yüzden *un poco* ile „biraz _bitkin_” demek uygun olmaz.
 
 @ el/la cólera | Kolera • Öfke
-X Temel anlam: eril olan *el cólera* _kolera_ hastalığı, dişil olan *la cólera* ise _öfke_, hiddet demektir.
+X Temel anlam: Eril olan *el cólera* _kolera_ hastalığı, dişil olan *la cólera* ise _öfke_, hiddet demektir.
 X „_Öfke_” anlamında sözcük edebî ve güçlüdür: *un ataque de cólera* — _öfke_ nöbeti.
 X İki anlamda da genellikle tekil kullanılır.
 E _Kolera_ çok ağır bir hastalıktır.
@@ -487,7 +487,7 @@ C dam, çatı = Damda bir kedi var.
 C kapak (tencere, kavanoz); küçük meze = Tencerenin kapağını kapat.
 C ön kapak; birinci sayfa = Fotoğrafı birinci sayfada.
 T *Barco* veya *pasajeros* ile _güverte_, *libro* ile _kapak_, bina veya havuzla _örtü_ ya da _çatı_ demektir.
-T Her zaman şunu sor: ne, neyi örtüyor?
+T Her zaman şunu sor: Ne, neyi örtüyor?
 I Tencerenin veya kavanozun kapağı için *la tapa* denir, *la cubierta* değil.
 I Çatal, bıçak ve kaşığa *los cubiertos* denir — benzer bir sözcük, ama eril.
 
@@ -504,8 +504,8 @@ C büyüleyici, çok hoş = Büyüleyici bir köy.
 C memnun; mutlu = İşimden memnunum.
 C -e bayılmak = Çikolataya bayılırım.
 T *Estar* ve *con* ya da *de* ile _çok memnun_, *castillo*, *bosque* veya *príncipe* gibi bir isimden sonra _büyülü_ demektir.
-T Bağlantı basittir: bir şey seni çok mutlu ediyorsa _büyülenmiş_ gibi olursun.
-I Tanışırken kendi cinsiyetine bak: kadın, karşısındaki erkek olsa da her zaman *Encantada* der.
+T Bağlantı basittir: Bir şey seni çok mutlu ediyorsa _büyülenmiş_ gibi olursun.
+I Tanışırken kendi cinsiyetine bak: Kadın, karşısındaki erkek olsa da her zaman *Encantada* der.
 I *Encantador* ile karıştırma: *está encantado* — _çok memnun_, *es encantador* — çok hoş biri.
 
 @ provocar | Yol açmak, neden olmak • Kışkırtmak
@@ -522,7 +522,7 @@ C rahatsız etmek = Müzik seni rahatsız ediyor mu?
 C önlemek; kaçınmak = Sorunlardan kaçınmak istiyoruz.
 T *Accidente*, *incendio* veya *dolor* ile _yol açmak_, *me*, *te* veya *a* ve bir insanla çoğu zaman _kışkırtmak_ demektir.
 T İsmi *la provocación* biçimindedir — _kışkırtma_, provokasyon.
-I *Me provoca dolor* „beni _kışkırtıyor_” demek değildir: buradaki *me* „bende” anlamındadır ve fiil _yol açmak_ demektir.
+I *Me provoca dolor* „beni _kışkırtıyor_” demek değildir: Buradaki *me* „bende” anlamındadır ve fiil _yol açmak_ demektir.
 I *Provoqué* yaz, „provocé” değil.
 
 @ corresponder | Uymak, karşılık gelmek • Hakkı olmak, düşmek • Karşılık vermek
@@ -538,7 +538,7 @@ C cevap vermek = Telefona cevap vermiyor.
 C ait olmak = Bu kitap kütüphaneye ait.
 C dokunmak; sırası gelmek = Sıra sende.
 T İki tarafta da nesneler varsa _uymak_, *me*, *te*, *le* ve bir pay ya da hak varsa _düşmek_, duygular veya yardım varsa _karşılık vermek_ demektir.
-T Sözcüğün içinde *responder* (cevap vermek) gizlidir: bir şey sanki ötekine cevap verir.
+T Sözcüğün içinde *responder* (cevap vermek) gizlidir: Bir şey sanki ötekine cevap verir.
 I Bir soruya cevap vermek *responder* veya *contestar* fiilidir, *corresponder* değil.
 I „Payıma _düşüyor_, _hakkım_” için *me corresponde* denir, „yo correspondo” değil.
 
@@ -550,17 +550,17 @@ E Adam yerde _baygın_ yatıyordu.
 E _İstemsiz_ bir hareketti.
 E _Düşüncesiz_ olma, kaskını tak.
 E Beş dakika _baygın_ kaldı.
-E Çok _düşüncesizler_: fırtınada yüzüyorlar.
+E Çok _düşüncesizler_: Fırtınada yüzüyorlar.
 C bayılmak = Sıcaktan bayıldı.
 C sorumsuz = Sorumsuz bir sürücü.
 C bilinci açık; bilinçli = Hastanın bilinci artık açık.
 T *Estar* ile _baygın_, *ser* ve bir insanla _düşüncesiz_, *gesto*, *movimiento* veya *deseo* ile _bilinçsiz_ demektir.
 T Sözcük *in-* ve *consciente* parçalarından oluşur: bilinçten yoksun — tamamen, bir anlığına veya sorumluluk bakımından.
-I *Está inconsciente* ile *es inconsciente* çok farklı cümlelerdir: biri hastayı, öteki _düşüncesiz_ birini anlatır.
+I *Está inconsciente* ile *es inconsciente* çok farklı cümlelerdir: Biri hastayı, öteki _düşüncesiz_ birini anlatır.
 I Bilincini kaybetmek *perder el conocimiento* veya *desmayarse* ile söylenir.
 
 @ disponer | Dizmek, düzenlemek • Elinde olmak, sahip olmak • Öngörmek, buyurmak
-X Temel anlam: edatsız *disponer* eşyaları _dizmek_ veya resmî olarak nasıl olması gerektiğini _buyurmak_ demektir.
+X Temel anlam: Edatsız *disponer* eşyaları _dizmek_ veya resmî olarak nasıl olması gerektiğini _buyurmak_ demektir.
 X *De* ile bir şeyin senin _elinde_ olduğunu anlatır: *dispongo de una hora* — _elimde_ bir saat var.
 X Fiil *poner* gibi çekilir: *dispongo*, *dispones*, *dispone*; geçmiş zamanda *dispuso*; ortacı *dispuesto*.
 E Sandalyeleri daire şeklinde _dizdi_.
@@ -657,7 +657,7 @@ C oyun = Bu çok eğlenceli bir masa oyunu.
 C parti, el (satranç, kâğıt) = Bir parti satranç oynadık.
 C takım = Takımım kendi sahasında oynuyor.
 T *Fútbol*, *tenis*, *ganar* veya *jugar* ile _maç_, *político*, *votar* veya *ley* ile _parti_ demektir.
-T Sözcük *partir* (bölmek) fiilinden gelir: sahayı takımlar, toplumu _partiler_ böler.
+T Sözcük *partir* (bölmek) fiilinden gelir: Sahayı takımlar, toplumu _partiler_ böler.
 I Bir parti satranç veya kâğıt oyunu *la partida*, siyasi _parti_ ise *el partido* demektir.
 I Çocuk oyunu veya masa oyunu için *el juego* denir, *el partido* değil.
 

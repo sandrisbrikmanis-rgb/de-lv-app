@@ -44979,7 +44979,7 @@ const A2_WORDS = [
         {
           "word": "bis",
           "meaning": "finché, fino a quando",
-          "example": "Warte, bis ich komme. – Aspetta finché arrivo."
+          "example": "Warte, bis ich komme. – Aspetta finché non arrivo."
         }
       ],
       "tip": [

@@ -366,7 +366,7 @@ const C1_WORDS = [
       "layout": "standardStudy",
       "translation": "müstakil ev",
       "explanation": [
-        "das Einfamilienhaus tek bir aile için yapılmış bir ev demektir: ister tek başına dursun ister komşu evlere bitişik olsun, içinde tek bir konut vardır ve genellikle kendi bahçesi olur.",
+        "das Einfamilienhaus tek bir aile için yapılmış bir ev demektir: İster tek başına dursun ister komşu evlere bitişik olsun, içinde tek bir konut vardır ve genellikle kendi bahçesi olur.",
         "Nötr isim: das Einfamilienhaus, çoğulu die Einfamilienhäuser. Ein- + Familien- (Familie sözcüğünün birleşik sözcüklerdeki biçimi) + Haus parçalarından oluşur.",
         "Karşıtı das Mehrfamilienhaus (çok daireli bina)."
       ],
@@ -410,7 +410,7 @@ const C1_WORDS = [
         "Sık kullanılan kalıp: ein Einfamilienhaus bauen / kaufen / mieten."
       ],
       "important": [
-        "Einfamilienhaus bir Villa ile aynı şey değildir: çok sade bir ev de olabilir."
+        "Einfamilienhaus bir Villa ile aynı şey değildir: Çok sade bir ev de olabilir."
       ],
       "sectionAccents": {
         "explanation": {
@@ -1926,7 +1926,7 @@ const C1_WORDS = [
       ],
       "important": [
         "Ortacı zusammengefasst biçimindedir: -ge- eki zusammen ile fasst arasına girer.",
-        "zusammenstellen ile karıştırma: o, kısaca anlatmak değil, derlemek demektir."
+        "zusammenstellen ile karıştırma: O, kısaca anlatmak değil, derlemek demektir."
       ],
       "sectionAccents": {
         "explanation": {
@@ -2148,7 +2148,7 @@ const C1_WORDS = [
         }
       ],
       "tip": [
-        "Bağlama bak: çoğulsuz Wahl çoğu zaman tercih, die Wahlen ise seçimler demektir.",
+        "Bağlama bak: Çoğulsuz Wahl çoğu zaman tercih, die Wahlen ise seçimler demektir.",
         "Seçimle ilgili fiil wählen (seçmek, oy vermek)."
       ],
       "important": [
@@ -3730,7 +3730,7 @@ const C1_WORDS = [
       "layout": "standardStudy",
       "translation": "ara sıra • zaman zaman • dolayısıyla",
       "explanation": [
-        "gelegentlich çoğunlukla ara sıra, zaman zaman anlamında bir zarftır: bir şey düzenli olarak değil, arada bir olur. Sıfat olarak ara sıra olan, tek tük demektir: gelegentliche Schauer — yer yer sağanak.",
+        "gelegentlich çoğunlukla ara sıra, zaman zaman anlamında bir zarftır: Bir şey düzenli olarak değil, arada bir olur. Sıfat olarak ara sıra olan, tek tük demektir: gelegentliche Schauer — yer yer sağanak.",
         "Daha seyrek ve daha resmî olarak gelegentlich, Genitiv ile kullanılan ve … dolayısıyla demek olan bir edattır: gelegentlich seines Geburtstags — doğum günü dolayısıyla. Bu kullanım bugün çok resmî ya da eskimiş duyulur.",
         "Gelegentlich zarf olarak çekimlenmez; sıfat olarak çekim eki alır."
       ],
@@ -3774,7 +3774,7 @@ const C1_WORDS = [
         "Günlük dilde daha çok manchmal duyarsın; gelegentlich daha özenli ve yazı diline daha yakındır."
       ],
       "important": [
-        "Gelegentlich fırsat ya da tesadüf demek değildir: bunun için die Gelegenheit (fırsat) kullanılır."
+        "Gelegentlich fırsat ya da tesadüf demek değildir: Bunun için die Gelegenheit (fırsat) kullanılır."
       ],
       "sectionAccents": {
         "explanation": {
@@ -5402,7 +5402,7 @@ const C1_WORDS = [
         "Sayılarda şöyle kullanılır: die Zahl der Wahlberechtigten — seçmen sayısı."
       ],
       "important": [
-        "Wahlberechtigt, kişinin oy kullandığı anlamına gelmez: bu yalnızca bir haktır, bir eylem değil."
+        "Wahlberechtigt, kişinin oy kullandığı anlamına gelmez: Bu yalnızca bir haktır, bir eylem değil."
       ],
       "sectionAccents": {
         "explanation": {
@@ -5844,7 +5844,7 @@ const C1_WORDS = [
         "Üstüne alınmak demek istiyorsan: etwas auf sich beziehen."
       ],
       "important": [
-        "Beziehen çok anlamlı bir sözcüktür: ilişkilendirmeden mi, yataktan mı yoksa maaştan mı söz edildiğini bağlam belirler.",
+        "Beziehen çok anlamlı bir sözcüktür: İlişkilendirmeden mi, yataktan mı yoksa maaştan mı söz edildiğini bağlam belirler.",
         "Betreffen ise geçişli bir fiildir, edatsız kullanılır: Das betrifft mich."
       ],
       "sectionAccents": {

@@ -2981,7 +2981,7 @@
   "level": "B2",
   "es": "arrendar",
   "type": "POLY",
-  "translation": "A da în arendă, în chirie • A lua în arendă, în chirie",
+  "translation": "A da în arendă, cu chirie • A lua în arendă, cu chirie",
   "forms": [
    "arrendar",
    "arrienda",
@@ -3001,11 +3001,11 @@
    },
    {
     "es": "Arrendamos un local para abrir una panadería.",
-    "lv": "Luăm în chirie un spațiu ca să deschidem o brutărie."
+    "lv": "Luăm cu chirie un spațiu ca să deschidem o brutărie."
    },
    {
     "es": "El ayuntamiento arrendó el quiosco a mi primo.",
-    "lv": "Primăria i-a dat în chirie chioșcul vărului meu."
+    "lv": "Primăria i-a dat cu chirie chioșcul vărului meu."
    },
    {
     "es": "No tienen dinero para comprar la granja, la arriendan.",
@@ -3013,7 +3013,7 @@
    },
    {
     "es": "Quiere arrendar el restaurante por cinco años.",
-    "lv": "Vrea să ia în chirie restaurantul pe cinci ani."
+    "lv": "Vrea să ia cu chirie restaurantul pe cinci ani."
    }
   ],
   "comparison": [
@@ -3093,7 +3093,7 @@
      },
      "lv": {
       "purple": [
-       "Luăm în chirie"
+       "Luăm cu chirie"
       ]
      }
     },
@@ -3105,7 +3105,7 @@
      },
      "lv": {
       "purple": [
-       "a dat în chirie"
+       "a dat cu chirie"
       ]
      }
     },
@@ -3129,7 +3129,7 @@
      },
      "lv": {
       "purple": [
-       "ia în chirie"
+       "ia cu chirie"
       ]
      }
     }
