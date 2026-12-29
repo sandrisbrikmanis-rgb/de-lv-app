@@ -1,0 +1,271 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Darbības vārds ar prievārdu",
+ "subtitle": "wait for, listen to, afraid of",
+ "intro": "Daudziem vārdiem ir savs prievārds, un tas bieži nesakrīt ar latviešu valodu. Mācies tos kopā kā vienu izteicienu.",
+ "sections": [
+  {
+   "title": "Biežākie darbības vārdi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*wait for*",
+       "gaidīt (ko)"
+      ],
+      [
+       "*listen to*",
+       "klausīties (ko)"
+      ],
+      [
+       "*look at*",
+       "skatīties (uz)"
+      ],
+      [
+       "*look for*",
+       "meklēt (ko)"
+      ],
+      [
+       "*look after*",
+       "pieskatīt (ko)"
+      ],
+      [
+       "*ask for*",
+       "lūgt, prasīt (ko)"
+      ],
+      [
+       "*talk to, talk about*",
+       "runāt (ar), runāt (par)"
+      ],
+      [
+       "*think about*",
+       "domāt (par)"
+      ],
+      [
+       "*laugh at*",
+       "smieties (par)"
+      ],
+      [
+       "*pay for*",
+       "samaksāt (par)"
+      ],
+      [
+       "*depend on*",
+       "būt atkarīgam (no)"
+      ],
+      [
+       "*belong to*",
+       "piederēt (kam)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We are waiting for the bus.",
+       "Mēs gaidām autobusu."
+      ],
+      [
+       "Listen to me!",
+       "Klausies manī!"
+      ],
+      [
+       "I am looking for my key.",
+       "Es meklēju savu atslēgu."
+      ],
+      [
+       "Can you look after the children?",
+       "Vai tu vari pieskatīt bērnus?"
+      ],
+      [
+       "It depends on the weather.",
+       "Tas ir atkarīgs no laikapstākļiem."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "bus",
+       "autobuss"
+      ],
+      [
+       "weather",
+       "laikapstākļi, laiks"
+      ],
+      [
+       "music",
+       "mūzika"
+      ],
+      [
+       "radio",
+       "radio"
+      ],
+      [
+       "marry → *married*",
+       "apprecēties (ar)"
+      ],
+      [
+       "doctor",
+       "ārsts"
+      ],
+      [
+       "phone",
+       "telefons"
+      ],
+      [
+       "pay → *paid*",
+       "maksāt"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Īpašības vārdi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*afraid of*",
+       "kam ir bail (no)"
+      ],
+      [
+       "*interested in*",
+       "kuru interesē (kas)"
+      ],
+      [
+       "*good at*",
+       "kam labi padodas (kas)"
+      ],
+      [
+       "*proud of*",
+       "lepns (par)"
+      ],
+      [
+       "*angry with*",
+       "dusmīgs (uz)"
+      ],
+      [
+       "*married to*",
+       "precējies (ar)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am afraid of wolves.",
+       "Man ir bail no vilkiem."
+      ],
+      [
+       "Are you interested in music?",
+       "Vai tevi interesē mūzika?"
+      ],
+      [
+       "She is angry with me.",
+       "Viņa ir dusmīga uz mani."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jautājumā prievārds paliek beigās",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What are you waiting for?",
+       "Ko tu gaidi?"
+      ],
+      [
+       "Who are you talking to?",
+       "Ar ko tu runā?"
+      ],
+      [
+       "What does it depend on?",
+       "No kā tas ir atkarīgs?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies: šeit prievārda nav",
+   "b": [
+    {
+     "t": "text",
+     "s": "Angliski prievārda nav arī šeit: *answer* (atbildēt uz), *marry* (apprecēties ar), *phone* (piezvanīt kādam), *enter* (ieiet kaut kur)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Answer the question!",
+       "Atbildi uz jautājumu!"
+      ],
+      [
+       "She married a doctor.",
+       "Viņa apprecējās ar ārstu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Par ierašanos saka *arrive at the station, arrive in London*, nevis *arrive to*. Bet *go* un *come* ir ar *to*; izņēmums ir *go home, come home*."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Es gaidu Annu.",
+       "I am waiting for Anna."
+      ],
+      [
+       "Ko tu meklē?",
+       "What are you looking for?"
+      ],
+      [
+       "Paskaties uz mani!",
+       "Look at me!"
+      ],
+      [
+       "Viņš klausās radio. (tagad)",
+       "He is listening to the radio."
+      ],
+      [
+       "Viņai ir bail no suņiem.",
+       "She is afraid of dogs."
+      ],
+      [
+       "Šī māja pieder Polam.",
+       "This house belongs to Paul."
+      ],
+      [
+       "Viņi smejas par mums. (tagad)",
+       "They are laughing at us."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 21. nodarbības"
+}

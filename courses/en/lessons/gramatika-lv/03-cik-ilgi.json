@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "Cik ilgi jau?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "Latviski saka tagadnē: „es šeit dzīvoju jau desmit gadus”. Angliski te vajag *have*, jo runa ir par laiku no pagātnes līdz šim brīdim.",
+ "sections": [
+  {
+   "title": "No agrāka laika līdz tagad",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja kaut kas sākās agrāk un turpinās vēl tagad, saki *have* vai *has* un trešo formu."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "Mēs šajā mājā dzīvojam jau piecus gadus."
+      ],
+      [
+       "I have known Paul since January.",
+       "Es pazīstu Polu kopš janvāra."
+      ],
+      [
+       "She has been ill since Monday.",
+       "Viņa slimo kopš pirmdienas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Šajā nozīmē nevar teikt *I live here for five years*."
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "cik ilgi"
+      ],
+      [
+       "for",
+       "jau (tik ilgi)"
+      ],
+      [
+       "since",
+       "kopš"
+      ],
+      [
+       "week",
+       "nedēļa"
+      ],
+      [
+       "May",
+       "maijs"
+      ],
+      [
+       "wait",
+       "gaidīt"
+      ],
+      [
+       "know → *knew* → *known*",
+       "zināt, pazīt"
+      ],
+      [
+       "all day",
+       "visu dienu"
+      ],
+      [
+       "hour",
+       "stunda"
+      ],
+      [
+       "shop",
+       "veikals"
+      ],
+      [
+       "learn English",
+       "mācīties angļu valodu"
+      ],
+      [
+       "for a long time",
+       "ilgi, jau sen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* vai *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + cik ilgi",
+       "*for two hours* — (jau) divas stundas",
+       "stundas, dienas, gadi"
+      ],
+      [
+       "*since* + no kura brīža",
+       "*since Monday* — kopš pirmdienas",
+       "diena, mēnesis, gads, notikums"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop has been closed for a week.",
+       "Veikals ir slēgts jau nedēļu."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Man šī soma ir kopš pagājušā gada."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "Viņam mūzika patīk kopš bērnības."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — darbība, kas turpinās",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja gribi uzsvērt, ka darbība visu laiku turpinās vai ir tikko beigusies, saki *have been* vai *has been* un darbības vārdu ar *-ing*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "Cik ilgi tu jau gaidi?"
+      ],
+      [
+       "It has been raining all day.",
+       "Visu dienu līst."
+      ],
+      [
+       "We have been learning English since January.",
+       "Mēs mācāmies angļu valodu kopš janvāra."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "Tev ir netīras rokas. Vai tu raki zemi?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ar *be, know, like* un ar *have*, ja tas nozīmē „man ir”, šo formu parasti nelieto: *I have known him for years.* Ar *live* un *work* der abas formas."
+    }
+   ]
+  },
+  {
+   "title": "Vai tas vēl turpinās?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*for* lieto arī parastajā pagātnē. Tad viss jau ir beidzies:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Es divus gadus dzīvoju Londonā. (tagad vairs ne)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "Es Londonā dzīvoju jau divus gadus. (vēl tagad)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* un *this week* vēl nav beigušies, tāpēc ar tiem bieži lieto *have*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "Šodien es esmu uzrakstījis trīs vēstules."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Cik ilgi tu šeit jau dzīvo? (bez *-ing*)",
+       "How long have you lived here?"
+      ],
+      [
+       "Pols slimo kopš otrdienas.",
+       "Paul has been ill since Tuesday."
+      ],
+      [
+       "Es viņu pazīstu jau piecus gadus. (vīrieti)",
+       "I have known him for five years."
+      ],
+      [
+       "Es gaidu jau divas stundas. (ar *-ing*)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Līst jau trīs stundas.",
+       "It has been raining for three hours."
+      ],
+      [
+       "Mums šis suns ir kopš maija.",
+       "We have had this dog since May."
+      ],
+      [
+       "Viņa divus gadus strādāja Londonā. (tagad vairs ne)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc lapas „Pagātne”"
+}

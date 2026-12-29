@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Daudz, maz, kāds, neviens",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Vispirms jāzina, vai lietu var skaitīt: *one apple, two apples*. Ūdeni un naudu angliski tā neskaita, tāpēc vārdi ir citi.",
+ "sections": [
+  {
+   "title": "Ko nevar skaitīt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dažiem vārdiem angliski nav daudzskaitļa, un *a* tiem priekšā neliek: *water, bread, money, time*, arī *information, advice, news, furniture, homework*. Latviski daži no tiem ir daudzskaitlī."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "Šī informācija ir svarīga."
+      ],
+      [
+       "The news is good.",
+       "Ziņas ir labas."
+      ],
+      [
+       "I need some advice.",
+       "Man vajag padomu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja vajag vienu, saki *a piece of advice* — viens padoms."
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "nauda"
+      ],
+      [
+       "advice",
+       "padoms, padomi"
+      ],
+      [
+       "news",
+       "ziņa, ziņas"
+      ],
+      [
+       "furniture",
+       "mēbeles"
+      ],
+      [
+       "important",
+       "svarīgs"
+      ],
+      [
+       "need",
+       "vajadzēt"
+      ],
+      [
+       "cost",
+       "maksāt"
+      ],
+      [
+       "know → *knew*",
+       "zināt, pazīt"
+      ],
+      [
+       "buy → *bought*",
+       "pirkt"
+      ],
+      [
+       "at the door",
+       "pie durvīm"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Daudz un maz",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "cik?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "daudz",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "daži, mazliet",
+       "a few",
+       "a little"
+      ],
+      [
+       "(par) maz",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Cik grāmatu tev ir?"
+      ],
+      [
+       "How much does it cost?",
+       "Cik tas maksā?"
+      ],
+      [
+       "We have a lot of time.",
+       "Mums ir daudz laika."
+      ],
+      [
+       "I don't have much money.",
+       "Man nav daudz naudas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Parastā teikumā sarunā saka *a lot of*; *much* un *many* biežāk ir jautājumā un noliegumā."
+    },
+    {
+     "t": "text",
+     "s": "Mazais *a* maina nozīmi: ar *a* kaut kas ir, bez *a* ir par maz."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "Man ir mazliet laika."
+      ],
+      [
+       "I have little time.",
+       "Man ir maz laika."
+      ],
+      [
+       "A few people came.",
+       "Atnāca daži cilvēki."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sarunā „maz” biežāk ir *very little* vai *not much*: *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "To zina maz cilvēku."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kāds, kaut kas, neviens",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "kāds, kaut kas, kaut kur"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "kāds, kaut kas; neviens, nekas",
+       "jautājumā un aiz *not*"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "neviens, nekas, nekur"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "visi, viss, visur"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "Kāds ir pie durvīm."
+      ],
+      [
+       "Everybody knows him.",
+       "Viņu pazīst visi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*everybody* ir „visi”, bet darbības vārds ir kā aiz *he*: *everybody knows*. *-body* vietā der arī *-one*: *someone, everyone*; tikai *no one* raksta atsevišķi."
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies: viens noliegums",
+   "b": [
+    {
+     "t": "text",
+     "s": "Latviski ir divi noliegumi: neviena nav. Angliski pietiek ar vienu: vai nu *not*, vai *nobody*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Šeit neviena nav."
+      ],
+      [
+       "I don't know anybody here.",
+       "Es šeit nevienu nepazīstu."
+      ],
+      [
+       "I saw nothing.",
+       "Es neko neredzēju."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Cik ābolu tev ir?",
+       "How many apples do you have?"
+      ],
+      [
+       "Cik naudas tev ir?",
+       "How much money do you have?"
+      ],
+      [
+       "Es nopirku dažas grāmatas. (ar *few*)",
+       "I bought a few books."
+      ],
+      [
+       "Šeit ir maz ūdens. (ar *little*)",
+       "There is little water here."
+      ],
+      [
+       "Viņš neko neteica. (ar *did not*)",
+       "He did not say anything."
+      ],
+      [
+       "Vai kāds ir mājās?",
+       "Is anybody at home?"
+      ],
+      [
+       "Visi strādā. (tagad)",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 21. nodarbības"
+}

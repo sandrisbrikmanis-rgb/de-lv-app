@@ -1,0 +1,358 @@
+{
+ "id": "pagePastMore",
+ "title": "Kas tobrīd notika un kā bija agrāk",
+ "subtitle": "I was reading, I used to live, he had gone",
+ "intro": "Stāstam ar *I went* vien nepietiek. Šeit iemācīsies pateikt, kas tobrīd notika, kā bija agrāk un kas bija noticis jau pirms tam.",
+ "sections": [
+  {
+   "title": "Trīs jaunas formas",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I was reading*",
+       "es (tobrīd) lasīju",
+       "darbība tajā brīdī vēl turpinājās"
+      ],
+      [
+       "*I used to live*",
+       "es agrāk dzīvoju",
+       "tā bija agrāk, tagad vairs nav"
+      ],
+      [
+       "*he had gone*",
+       "viņš bija aizgājis",
+       "tas notika vēl pirms cita notikuma"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when he came.",
+       "Es lasīju, kad viņš atnāca."
+      ],
+      [
+       "I used to live in London.",
+       "Agrāk es dzīvoju Londonā."
+      ],
+      [
+       "When I came home, he had already gone.",
+       "Kad es atnācu mājās, viņš jau bija aizgājis."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "when",
+       "kad"
+      ],
+      [
+       "while",
+       "kamēr, pa to laiku, kad"
+      ],
+      [
+       "before",
+       "agrāk, pirms tam"
+      ],
+      [
+       "yesterday evening",
+       "vakar vakarā"
+      ],
+      [
+       "ring → *rang* → *rung*",
+       "zvanīt"
+      ],
+      [
+       "fall → *fell* → *fallen*",
+       "krist"
+      ],
+      [
+       "leave → *left* → *left*",
+       "aiziet, aizbraukt, atiet"
+      ],
+      [
+       "know → *knew* → *known*",
+       "zināt, pazīt"
+      ],
+      [
+       "hungry",
+       "izsalcis"
+      ],
+      [
+       "tired",
+       "noguris"
+      ],
+      [
+       "sleep → *slept* → *slept*",
+       "gulēt"
+      ],
+      [
+       "train",
+       "vilciens"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I was reading* — darbība turpinājās",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ņem *was* vai *were* un darbības vārdu ar *-ing*. Tā ir tā pati forma, kas *I am reading*, tikai pagātnē."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*be*",
+      "*read*",
+      "*play*"
+     ],
+     "rows": [
+      [
+       "I",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "he / she / it",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "we",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "they",
+       "were",
+       "reading",
+       "playing"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What were you doing yesterday evening?",
+       "Ko tu darīji vakar vakarā?"
+      ],
+      [
+       "It was raining and we were sitting at home.",
+       "Lija, un mēs sēdējām mājās."
+      ],
+      [
+       "The children were not sleeping.",
+       "Bērni negulēja."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vienā teikumā bieži ir divas formas: *I was reading* rāda, kas turpinājās, bet *he came* — kas pa to laiku notika."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The phone rang while we were eating.",
+       "Kamēr mēs ēdām, iezvanījās telefons."
+      ],
+      [
+       "Paul was climbing a tree when he fell.",
+       "Pols kāpa kokā, kad nokrita."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ar *know, like, want* un ar *have*, ja tas nozīmē „man ir”, formu ar *-ing* parasti nelieto:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I knew him well.",
+       "Es viņu labi pazinu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I used to live* — agrāk, tagad vairs ne",
+   "b": [
+    {
+     "t": "text",
+     "s": "Saki *used to* (jūst tu) un pamatformu. Tā stāsta, kā kādreiz bija vai kas mēdza notikt."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Grandmother used to sing in the evening.",
+       "Vecmāmiņa agrāk vakaros dziedāja."
+      ],
+      [
+       "There used to be a mill here.",
+       "Agrāk šeit bija dzirnavas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Aiz *did* raksta *use to*, bez *-d*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you use to play here?",
+       "Vai tu agrāk šeit spēlējies?"
+      ],
+      [
+       "I didn't use to like soup.",
+       "Agrāk man zupa negaršoja."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tagadnei šādas formas nav. Par to, ko parasti dari tagad, saki *I usually read*."
+    }
+   ]
+  },
+  {
+   "title": "*he had gone* — vēl agrāk",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ņem *had* un trešo formu; tā ir vienāda visām personām. Šo formu vajag, ja stāsti par pagātni un gribi parādīt, ka kaut kas bija noticis vēl pirms tam. Īsi saka *I'd, he'd*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The train had already left when we came to the station.",
+       "Kad mēs atnācām uz staciju, vilciens jau bija atgājis."
+      ],
+      [
+       "I was hungry because I had not eaten.",
+       "Es biju izsalcis, jo nebiju ēdis."
+      ],
+      [
+       "She had never seen a wolf before.",
+       "Viņa agrāk nekad nebija redzējusi vilku."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja notikumus stāsti pēc kārtas, pietiek ar parasto pagātni:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He opened the door, went in and sat down.",
+       "Viņš atvēra durvis, iegāja iekšā un apsēdās."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Latviski „lasīju” var nozīmēt gan „tobrīd”, gan „vakar, un tas beidzās”. Angliski jāizvēlas:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when you called.",
+       "Es lasīju, kad tu piezvanīji."
+      ],
+      [
+       "I read that book last year.",
+       "Pagājušajā gadā es izlasīju to grāmatu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pagātnes formu *read* raksta tāpat kā pamatformu, bet izrunā (red)."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ko tu darīji, kad es atnācu? (tobrīd)",
+       "What were you doing when I came?"
+      ],
+      [
+       "Mēs ēdām, kad atnāca Anna. (tobrīd)",
+       "We were eating when Anna came."
+      ],
+      [
+       "Mērija negulēja, viņa lasīja. (tobrīd)",
+       "Mary was not sleeping; she was reading."
+      ],
+      [
+       "Agrāk man bija suns. (ar *used to*)",
+       "I used to have a dog."
+      ],
+      [
+       "Agrāk Pols dzīvoja šeit. (ar *used to*)",
+       "Paul used to live here."
+      ],
+      [
+       "Es biju noguris, jo nebiju gulējis.",
+       "I was tired because I had not slept."
+      ],
+      [
+       "Viņi jau bija aizgājuši. (ar *go*)",
+       "They had already gone."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc lapas „Pagātne”"
+}

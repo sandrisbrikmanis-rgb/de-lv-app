@@ -1,0 +1,267 @@
+{
+ "id": "pageConnectors",
+ "title": "Saikļi",
+ "subtitle": "so, although, while, until, so that",
+ "intro": "*and, or, but* un *because* tu jau zini. Šeit ir vēl daži vārdi, ar kuriem savieno teikumus.",
+ "sections": [
+  {
+   "title": "Kāpēc un par spīti",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*so*",
+       "tāpēc"
+      ],
+      [
+       "*because of* + lietvārds",
+       "dēļ"
+      ],
+      [
+       "*although*",
+       "lai gan, kaut arī"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It was raining, so we stayed at home.",
+       "Lija, tāpēc mēs palikām mājās."
+      ],
+      [
+       "We stayed at home because of the rain.",
+       "Mēs palikām mājās lietus dēļ."
+      ],
+      [
+       "Although it was raining, we went out.",
+       "Lai gan lija, mēs izgājām ārā."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "stay",
+       "palikt"
+      ],
+      [
+       "wait",
+       "gaidīt"
+      ],
+      [
+       "buy",
+       "pirkt"
+      ],
+      [
+       "wash",
+       "mazgāt"
+      ],
+      [
+       "understand",
+       "saprast"
+      ],
+      [
+       "tired",
+       "noguris"
+      ],
+      [
+       "sleep",
+       "gulēt"
+      ],
+      [
+       "tomorrow",
+       "rīt"
+      ],
+      [
+       "coffee",
+       "kafija"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kad?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*while*",
+       "kamēr",
+       "pa to laiku"
+      ],
+      [
+       "*until*",
+       "kamēr, līdz",
+       "līdz tam brīdim"
+      ],
+      [
+       "*as soon as*",
+       "tiklīdz"
+      ],
+      [
+       "*before*",
+       "pirms"
+      ],
+      [
+       "*after*",
+       "pēc tam, kad"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Latviski „kamēr” var nozīmēt gan *while*, gan *until*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait here while I buy the bread!",
+       "Pagaidi šeit, kamēr es pērku maizi!"
+      ],
+      [
+       "Wait here until I come back!",
+       "Pagaidi šeit, līdz es atnākšu atpakaļ!"
+      ],
+      [
+       "Call me as soon as you get home!",
+       "Piezvani man, tiklīdz būsi mājās!"
+      ],
+      [
+       "Wash your hands before you eat!",
+       "Nomazgā rokas, pirms ēd!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Aiz šiem vārdiem par nākotni runā tagadnē, bez *will*."
+    }
+   ]
+  },
+  {
+   "title": "Lai",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja darītājs ir cits, saki *so that*; aiz tā bieži ir *can* vai *could*. Ja darītājs ir tas pats, bieži pietiek ar *to*: *I came to help you.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Speak slowly so that I can understand you!",
+       "Runā lēni, lai es tevi varu saprast!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gan… gan, vai nu… vai, ne… ne",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*both … and*",
+       "gan … gan"
+      ],
+      [
+       "*either … or*",
+       "vai nu … vai"
+      ],
+      [
+       "*neither … nor*",
+       "ne … ne"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Both Paul and Mary are coming.",
+       "Nāks gan Pols, gan Mērija."
+      ],
+      [
+       "You can have either tea or coffee.",
+       "Tu vari dabūt vai nu tēju, vai kafiju."
+      ],
+      [
+       "Neither Paul nor Mary came.",
+       "Neatnāca ne Pols, ne Mērija."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ar *neither … nor* noliegums jau ir pateikts, tāpēc *not* vairs nevajag."
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Angliski vienā teikumā nelieto *although* un *but* kopā. Tāpat nelieto kopā *because* un *so*. Pietiek ar vienu."
+    },
+    {
+     "t": "text",
+     "s": "Ja teikumu sāk ar *although, when, while* vai *because*, daļas atdala ar komatu. Ja šis vārds ir vidū, komatu parasti neliek."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Es neatnācu, jo biju slims.",
+       "I did not come because I was ill."
+      ],
+      [
+       "Viņš bija slims, tāpēc neatnāca.",
+       "He was ill, so he did not come."
+      ],
+      [
+       "Lai gan viņa bija nogurusi, viņa strādāja.",
+       "Although she was tired, she worked."
+      ],
+      [
+       "Kamēr es lasīju, bērni gulēja. (abās daļās *-ing*)",
+       "While I was reading, the children were sleeping."
+      ],
+      [
+       "Pagaidi, līdz es atnākšu!",
+       "Wait until I come!"
+      ],
+      [
+       "Aizver durvis, pirms ej ārā!",
+       "Close the door before you go out!"
+      ],
+      [
+       "Nāc vai nu šodien, vai rīt!",
+       "Come either today or tomorrow!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc lapas „Kas tobrīd notika un kā bija agrāk”"
+}

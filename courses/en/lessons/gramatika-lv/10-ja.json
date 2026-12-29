@@ -1,0 +1,281 @@
+{
+ "id": "pageIf",
+ "title": "Ja",
+ "subtitle": "if it rains, if I had time, if I had known",
+ "intro": "Ar *if* pasaka nosacījumu. Forma ir atkarīga no tā, vai tas var notikt, tagad nav tā vai toreiz nebija tā.",
+ "sections": [
+  {
+   "title": "Trīs veidi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*If it rains, I will stay.*",
+       "Ja līs, es palikšu.",
+       "tas tiešām var notikt"
+      ],
+      [
+       "*If I had time, I would come.*",
+       "Ja man būtu laiks, es nāktu.",
+       "tagad tā nav"
+      ],
+      [
+       "*If I had known, I would have come.*",
+       "Ja es būtu zinājis, es būtu atnācis.",
+       "toreiz tā nebija"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Daļa ar *if* var būt teikuma sākumā vai beigās. Komatu liek tikai tad, ja *if* ir sākumā."
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "if",
+       "ja"
+      ],
+      [
+       "unless",
+       "ja ne"
+      ],
+      [
+       "hurry",
+       "pasteigties"
+      ],
+      [
+       "catch the bus",
+       "paspēt uz autobusu"
+      ],
+      [
+       "late",
+       "vēls; *be late* — nokavēt"
+      ],
+      [
+       "key",
+       "atslēga"
+      ],
+      [
+       "find",
+       "atrast"
+      ],
+      [
+       "win → *won* → *won*",
+       "uzvarēt"
+      ],
+      [
+       "know → *knew* → *known*",
+       "zināt"
+      ],
+      [
+       "tell → *told* → *told*",
+       "teikt, pastāstīt"
+      ],
+      [
+       "tired",
+       "noguris"
+      ],
+      [
+       "sleep",
+       "gulēt"
+      ],
+      [
+       "happy",
+       "priecīgs, laimīgs"
+      ],
+      [
+       "drive",
+       "braukt (ar automašīnu)"
+      ],
+      [
+       "wait",
+       "gaidīt"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tas var notikt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Daļā ar *if* ir tagadne, otrā — *will*, *can* vai pavēle. Latviski abās daļās bieži ir nākotne."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you hurry, you will catch the bus.",
+       "Ja pasteigsies, paspēsi uz autobusu."
+      ],
+      [
+       "I will call you if I find the key.",
+       "Es tev piezvanīšu, ja atradīšu atslēgu."
+      ],
+      [
+       "If you are tired, go to bed!",
+       "Ja esi noguris, ej gulēt!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*unless* jau nozīmē „ja ne”, tāpēc *not* vairs nevajag:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We will be late unless we hurry.",
+       "Mēs nokavēsim, ja nepasteigsimies."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ja būtu…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Runa ir par tagadni vai nākotni, bet daļā ar *if* ir pagātnes forma. Otrā daļā ir *would* un pamatforma."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I had a car, I would drive to work.",
+       "Ja man būtu automašīna, es ar to brauktu uz darbu."
+      ],
+      [
+       "If I knew, I would tell you.",
+       "Ja es zinātu, es tev pateiktu."
+      ],
+      [
+       "What would you do if you won?",
+       "Ko tu darītu, ja uzvarētu?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vārdam *be* šeit visām personām der *were*: *if I were, if he were*. Sarunā dzirdēsi arī *if I was*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I were you, I would wait.",
+       "Es tavā vietā pagaidītu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ja būtu bijis…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tas ir jau garām, un neko vairs nevar mainīt. Daļā ar *if* ir *had* un trešā forma, otrā — *would have* un trešā forma."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you had asked me, I would have helped you.",
+       "Ja tu būtu man palūdzis, es tev būtu palīdzējis."
+      ],
+      [
+       "We would have come if it had not rained.",
+       "Mēs būtu atnākuši, ja nebūtu lijis."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kaut…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ar *I wish* pasaka „kaut būtu citādi”. Par tagadni aiz tā ir pagātnes forma, par to, kas jau bijis, — *had* un trešā forma:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I wish I had a brother.",
+       "Kaut man būtu brālis!"
+      ],
+      [
+       "I wish I had stayed at home.",
+       "Kaut es būtu palicis mājās!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Latviski abās daļās ir „-tu”: ja es zinātu, es pateiktu. Angliski *would* ir tikai vienā daļā, un tā nav daļa ar *if*."
+    },
+    {
+     "t": "text",
+     "s": "*if* ir „ja”, *when* ir „kad”: *when he comes* — viņš noteikti nāks, *if he comes* — varbūt."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ja viņa atnāks, es būšu priecīgs.",
+       "If she comes, I will be happy."
+      ],
+      [
+       "Ja tu esi noguris, guli!",
+       "If you are tired, sleep!"
+      ],
+      [
+       "Ja man būtu laiks, es lasītu.",
+       "If I had time, I would read."
+      ],
+      [
+       "Ko tu teiktu?",
+       "What would you say?"
+      ],
+      [
+       "Es tavā vietā neietu.",
+       "If I were you, I would not go."
+      ],
+      [
+       "Ja es būtu zinājis, es būtu atnācis.",
+       "If I had known, I would have come."
+      ],
+      [
+       "Kaut man būtu suns!",
+       "I wish I had a dog."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc lapām „Pagātne” un „Es varētu, es gribētu”"
+}

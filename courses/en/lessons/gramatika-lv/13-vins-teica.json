@@ -1,0 +1,240 @@
+{
+ "id": "pageReported",
+ "title": "Viņš teica, ka…",
+ "subtitle": "he said he was ill, she asked where I lived",
+ "intro": "Kad pārstāsti cita vārdus, latviski laiks nemainās: viņš teica, ka ir slims. Angliski aiz *said* laiks parasti paiet soli atpakaļ: *he said he was ill*.",
+ "sections": [
+  {
+   "title": "Soli atpakaļ",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*am, is* → *was*, *are* → *were*",
+       "ir"
+      ],
+      [
+       "*live* → *lived*",
+       "dzīvo"
+      ],
+      [
+       "*went, have gone* → *had gone*",
+       "aizgāja, ir aizgājis"
+      ],
+      [
+       "*will* → *would*",
+       "(nākotne)"
+      ],
+      [
+       "*can* → *could*",
+       "var, prot"
+      ],
+      [
+       "*must, have to* → *had to*",
+       "vajag"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He said that he was ill.",
+       "Viņš teica, ka ir slims."
+      ],
+      [
+       "She said she would come.",
+       "Viņa teica, ka atnāks."
+      ],
+      [
+       "Paul said he couldn't swim.",
+       "Pols teica, ka neprot peldēt."
+      ],
+      [
+       "They said they had seen a wolf.",
+       "Viņi teica, ka ir redzējuši vilku."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vārdu *that* (ka) var izlaist. Komatu pirms tā neliek."
+    },
+    {
+     "t": "text",
+     "s": "Mainās arī persona un laika vārdi: *I* → *he* vai *she*, *tomorrow* → *the next day*, *yesterday* → *the day before*."
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "teikt (kādam)"
+      ],
+      [
+       "swim",
+       "peldēt"
+      ],
+      [
+       "tired",
+       "noguris"
+      ],
+      [
+       "hungry",
+       "izsalcis"
+      ],
+      [
+       "know",
+       "zināt"
+      ],
+      [
+       "station",
+       "stacija"
+      ],
+      [
+       "happy",
+       "priecīgs, laimīgs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kad laiku nemaina",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja sākumā ir tagadne, viss paliek, kā bija. Arī aiz *said* laiku drīkst nemainīt, ja tas joprojām ir tā:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He says he is ill.",
+       "Viņš saka, ka ir slims."
+      ],
+      [
+       "She said she lives in London.",
+       "Viņa teica, ka dzīvo Londonā. (vēl tagad)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*say* vai *tell*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Aiz *tell* uzreiz pasaka, kam. Aiz *say* cilvēku nesaka vai pieliek ar *to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me that he was tired.",
+       "Viņš man teica, ka ir noguris."
+      ],
+      [
+       "What did she say to you?",
+       "Ko viņa tev teica?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Viņa jautāja, kur…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pārstāstītā jautājumā vārdu kārtība ir kā parastā teikumā: *do, does, did* nevajag. „Vai” ir *if*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She asked where I lived.",
+       "Viņa jautāja, kur es dzīvoju."
+      ],
+      [
+       "He asked if I was hungry.",
+       "Viņš jautāja, vai es esmu izsalcis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tāpat ir pieklājīgā jautājumā un aiz *I don't know*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Do you know where the station is?",
+       "Vai jūs zināt, kur ir stacija?"
+      ],
+      [
+       "I don't know what he wants.",
+       "Es nezinu, ko viņš grib."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja pārstāsti lūgumu vai pavēli, saki *ask* vai *tell* un *to*: *He told me to wait.* — Viņš teica, lai es pagaidu."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Viņa teica, ka ir priecīga.",
+       "She said that she was happy."
+      ],
+      [
+       "Viņš teica, ka palīdzēs.",
+       "He said that he would help."
+      ],
+      [
+       "Es viņam teicu, ka man nav laika. (ar *tell* un *no*)",
+       "I told him that I had no time."
+      ],
+      [
+       "Mērija saka, ka ir slima.",
+       "Mary says that she is ill."
+      ],
+      [
+       "Viņa jautāja, kur ir Pols.",
+       "She asked where Paul was."
+      ],
+      [
+       "Viņš jautāja, vai es protu dziedāt.",
+       "He asked if I could sing."
+      ],
+      [
+       "Vai tu zini, kur viņš dzīvo?",
+       "Do you know where he lives?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc lapām „Pagātne” un „Kas tobrīd notika un kā bija agrāk”"
+}

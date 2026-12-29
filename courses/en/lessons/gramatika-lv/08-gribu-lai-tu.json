@@ -1,0 +1,223 @@
+{
+ "id": "pageWantYouTo",
+ "title": "Es gribu, lai tu…",
+ "subtitle": "I want you to come, let me go",
+ "intro": "Latviski saka „es gribu, lai tu atnāc”. Angliski vārda „lai” šeit nav: *I want you to come* — burtiski „es gribu tevi nākt”.",
+ "sections": [
+  {
+   "title": "Galvenā doma",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kārtība ir šāda: *want* + kurš (*me, you, him, her, us, them* vai vārds, piemēram, *Paul*) + *to* + pamatforma."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want you to come.",
+       "Es gribu, lai tu atnāc."
+      ],
+      [
+       "She wants me to help her.",
+       "Viņa grib, lai es viņai palīdzu."
+      ],
+      [
+       "We don't want him to know.",
+       "Mēs negribam, lai viņš to zina."
+      ],
+      [
+       "Do you want me to wait?",
+       "Vai tu gribi, lai es pagaidu?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pieklājīgāk ir *I'd like you to…*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I'd like you to read this.",
+       "Es gribētu, lai tu šo izlasītu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "teikt, likt"
+      ],
+      [
+       "ask",
+       "jautāt; lūgt"
+      ],
+      [
+       "let → *let* → *let*",
+       "ļaut"
+      ],
+      [
+       "make → *made* → *made*",
+       "likt, piespiest; taisīt"
+      ],
+      [
+       "know",
+       "zināt"
+      ],
+      [
+       "wait",
+       "gaidīt"
+      ],
+      [
+       "stay",
+       "palikt"
+      ],
+      [
+       "shop",
+       "veikals"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lūgt un likt: *ask*, *tell*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tāpat saka arī ar *ask* (palūgt) un *tell* (likt, teikt, lai):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I asked him to close the door.",
+       "Es palūdzu viņam aizvērt durvis."
+      ],
+      [
+       "Mother told us to clean the room.",
+       "Māte lika mums sakopt istabu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Noliegumā *not* stāv pirms *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me not to wait.",
+       "Viņš teica, lai es negaidu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bez *to*: *let* un *make*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Aiz *let* (ļaut) un *make* (likt, piespiest) ir pamatforma bez *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Let me go!",
+       "Ļauj man iet!"
+      ],
+      [
+       "My parents let me stay.",
+       "Vecāki man ļāva palikt."
+      ],
+      [
+       "The teacher made us write it again.",
+       "Skolotājs lika mums to uzrakstīt vēlreiz."
+      ],
+      [
+       "Don't make me laugh!",
+       "Nesmīdini mani!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Let's go!* nozīmē „Ejam!”. Aiz *help* var likt *to*, var arī nelikt: *He helped me carry the bag.*"
+    }
+   ]
+  },
+  {
+   "title": "„Lai” kā mērķis",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja pasaki, kāpēc kaut ko dari pats, pietiek ar *to* un pamatformu:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I came to help you.",
+       "Es atnācu, lai tev palīdzētu."
+      ],
+      [
+       "He went to the shop to buy milk.",
+       "Viņš aizgāja uz veikalu, lai nopirktu pienu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Es gribu, lai tu strādā.",
+       "I want you to work."
+      ],
+      [
+       "Viņš grib, lai mēs pagaidām.",
+       "He wants us to wait."
+      ],
+      [
+       "Es negribu, lai viņi to redz.",
+       "I do not want them to see it."
+      ],
+      [
+       "Palūdz viņai atnākt!",
+       "Ask her to come!"
+      ],
+      [
+       "Viņa teica, lai es neeju. (ar *tell*)",
+       "She told me not to go."
+      ],
+      [
+       "Ļauj viņam runāt!",
+       "Let him speak!"
+      ],
+      [
+       "Es atnācu, lai paēstu.",
+       "I came to eat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc lapas „Pagātne”"
+}

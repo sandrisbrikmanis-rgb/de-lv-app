@@ -1,0 +1,258 @@
+{
+ "id": "pagePassive",
+ "title": "Kas ir uzcelts, kas tiek darīts",
+ "subtitle": "it is made, it was built, I was told",
+ "intro": "Dažreiz nav svarīgi vai nav zināms, kurš kaut ko dara: māja tika uzcelta, durvis ir jāaizver. Angliski tad vajag *be* un trešo formu.",
+ "sections": [
+  {
+   "title": "Kā to veido",
+   "b": [
+    {
+     "t": "text",
+     "s": "Laiku parāda *be*, bet trešā forma nemainās."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is made*",
+       "tiek taisīts, taisa",
+       "parasti"
+      ],
+      [
+       "*is being repaired*",
+       "(pašlaik) tiek labots",
+       "tieši tagad"
+      ],
+      [
+       "*was built*",
+       "tika uzcelts",
+       "pagātnē"
+      ],
+      [
+       "*has been sold*",
+       "ir pārdots",
+       "ir jau izdarīts"
+      ],
+      [
+       "*will be opened*",
+       "tiks atvērts",
+       "nākotnē"
+      ],
+      [
+       "*must be closed*",
+       "ir jāaizver",
+       "vajag"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paper is made from wood.",
+       "Papīru taisa no koka."
+      ],
+      [
+       "This house was built in 1920.",
+       "Šī māja tika uzcelta 1920. gadā."
+      ],
+      [
+       "The car has been sold.",
+       "Automašīna ir pārdota."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "build → *built* → *built*",
+       "celt, būvēt"
+      ],
+      [
+       "sell → *sold* → *sold*",
+       "pārdot"
+      ],
+      [
+       "make → *made* → *made*",
+       "taisīt"
+      ],
+      [
+       "tell → *told* → *told*",
+       "teikt"
+      ],
+      [
+       "steal → *stole* → *stolen*",
+       "nozagt"
+      ],
+      [
+       "repair",
+       "labot"
+      ],
+      [
+       "wait",
+       "gaidīt"
+      ],
+      [
+       "phone",
+       "telefons"
+      ],
+      [
+       "hair",
+       "mati"
+      ],
+      [
+       "English",
+       "angļu valoda; angliski"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vēl daži laiki",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The bridge is being repaired.",
+       "Tilts pašlaik tiek labots."
+      ],
+      [
+       "A new school will be opened here.",
+       "Šeit tiks atvērta jauna skola."
+      ],
+      [
+       "The door must be closed.",
+       "Durvis ir jāaizver."
+      ],
+      [
+       "When was this bridge built?",
+       "Kad tika uzcelts šis tilts?"
+      ],
+      [
+       "English is not spoken here.",
+       "Šeit nerunā angliski."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja tomēr pasaka, kurš to izdarīja, lieto *by*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book was written by a teacher.",
+       "Grāmatu uzrakstīja skolotājs."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Man teica, man iedeva",
+   "b": [
+    {
+     "t": "text",
+     "s": "Latviski saka „man teica”, un nav pateikts, kurš. Angliski teikumu sāk ar cilvēku, kam teica vai iedeva:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was told to wait.",
+       "Man teica, lai es pagaidu."
+      ],
+      [
+       "We were given two keys.",
+       "Mums iedeva divas atslēgas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja kaut ko nozaga, teikumu sāk ar lietu:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "His phone was stolen.",
+       "Viņam nozaga telefonu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "To man izdara cits",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja darbu tavā labā izdara meistars, saki *have* + lieta + trešā forma:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had my hair cut.",
+       "Man apgrieza matus. (es biju pie friziera)"
+      ],
+      [
+       "We are having the roof repaired.",
+       "Mums labo jumtu. (to dara meistars)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*I cut my hair* nozīmētu, ka matus apgriezi pats."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Māja ir pārdota. (ar *have*)",
+       "The house has been sold."
+      ],
+      [
+       "Šī grāmata tika uzrakstīta Londonā.",
+       "This book was written in London."
+      ],
+      [
+       "Kad tika uzcelta šī māja?",
+       "When was this house built?"
+      ],
+      [
+       "Šeit runā angliski.",
+       "English is spoken here."
+      ],
+      [
+       "Man teica, lai es nāku.",
+       "I was told to come."
+      ],
+      [
+       "Vēstuli uzrakstīja Anna. (ar *by*)",
+       "The letter was written by Anna."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc lapas „Pagātne”"
+}
