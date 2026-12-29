@@ -23,15 +23,19 @@ def rd(kar):
                 o.append([x[0].strip().replace(' E','').replace(' C',''),x[1],x[2],x[3],x[4],p.split('/')[-2]+'/'+os.path.basename(p)[:-4].split('-')[-1]])
     return o
 if c=='rada':
-    kar=sys.argv[3] if len(sys.argv)>3 else '1';M=rowmap();S={x[1]:x for x in json.load(open(f'.t/{l}.json'))} if kar=='1' else {};fnd=set();O=collections.OrderedDict()
+    kar=sys.argv[3] if len(sys.argv)>3 else '1';M=rowmap();S={x[1]:x for x in json.load(open(f'.t/{l}.json'))} if kar in('1','3') else {};fnd=set();O=collections.OrderedDict()
+    NO={tuple(x.rstrip('\n').split('\t')[:3]) for x in open(K+'noraiditie.tsv')} if os.path.exists(K+'noraiditie.tsv') else set();DN={(x.split('\t')[0]) for x in open(K+'ieliktie.tsv')} if os.path.exists(K+'ieliktie.tsv') else set()
+    for p in glob.glob(f'.t/{l}-*.json'):
+        if kar=='1':S.update({x[1]:x for x in json.load(open(p))})
     for v,ab,a,b,w,src in rd(kar):
         if '/' in v:continue
         if v not in M:print('?? vietas nav',v,a,b);continue
         k,en,t,s=M[v];note=''
+        if (v,a,b) in NO or (v in DN and b.strip('_ ') in t and a not in t):continue
         for p in('E ','C ','X ','T ','I ','@ '):
             if a.startswith(p) and a not in t:a=a[2:];b=b[2:] if b.startswith(p) else b
-        if v in S and src[0]=='2' and a not in t and a in S[v][3]:fnd.add(v);continue
-        if v in S and src[0]=='2' and a in S[v][3] and S[v][3].replace(a,b,1)==S[v][2]:fnd.add(v);continue
+        if v in S and src[0] in '23' and a not in t and a in S[v][3]:fnd.add(v);continue
+        if v in S and src[0] in '23' and a in S[v][3] and S[v][3].replace(a,b,1)==S[v][2]:fnd.add(v);continue
         if a not in t:note=' !!NAV RINDĀ'
         elif t.count(a)>1:note=' !!VAIRĀKAS'
         key=(v,t.replace(a,b,1) if not note else a+b)

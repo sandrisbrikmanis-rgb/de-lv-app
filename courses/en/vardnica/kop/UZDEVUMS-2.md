@@ -17,3 +17,11 @@ Vietas, kur citās valodās bija kļūdas: k-02:441, k-04:309, k-05:117, k-13:35
 `python3 kop/v.py <l> <vārdi>` (rakstība, normas vārdnīca, skaidrojumi), `--en <angļu vārds>`, `--kur '<regex>'`, `--sk k-05:117` (visa kartīte ar avotu). WebSearch un WebFetch drīkst (WebSearch ≤10); lapu, kas atsaka vai prasa cilvēka pārbaudi, neapiet. Nozīmes maiņai vajag divus avotus; vārdu bez avota nemaini, raksti jautājumos.
 ## Izvade
 `/home/claude/w/kt/<l>/2/atzimes-<daļa>.tsv`, 5 lauki ar TAB: vieta, A (droša) | B (uzlabojums), aizstājamais teksts BURTISKI kā lasāmajā failā (pietiekami garš, lai rindā ir vienreiz; ar `_`, ja tur ir), labotais teksts, iemesls latviski + likums vai avots. Šaubas bez avota: `jautajumi-<daļa>.tsv`. Atbildē ĪSI: izlasītie faili (godīgi, kuri ne), A/B skaits. Atzīmes atbildē neatkārto.
+## Tīmekļa atļaujas (lietotājs 29.12. 10:35; attiecas TIKAI uz tulkošanu un tulkojumu pārbaudi)
+1. Visus tulkošanai un pārbaudei vajadzīgos avotus (vārdnīcas, valsts valodas iestādes, prese) atvērt un lasīt uzreiz, sarunā par to nejautājot. Vajadzīgu avotu NEIZLAIST tikai tāpēc, ka varētu parādīties atļaujas logs.
+2. Vispirms bezlīmita avoti un WebSearch; ar WebFetch pēc iespējas ņemt adreses no meklēšanas rezultātiem. Vārdnīcas vārda lapas adresi pēc zināma parauga drīkst veidot; citas adreses neminēt.
+3. Ja lietotne logu tomēr parāda, to izlemj lietotājs. Kamēr gaida, darīt pārējo. Ja viņš atsaka, ņemt citu avotu.
+4. Lapas, kas automātiskiem rīkiem aizliegtas, bloķē vai prasa cilvēka pārbaudi, neapiet. Ja cita avota nav, vārds paliek „neapstiprināts” un netiek mainīts.
+5. Citiem darbiem (kods, publicēšana, e-pasts, maksājumi, dzēšana) šis noteikums neder.
+
+**Gala atbilde: ne garāka par 6 rindām. Tīmekļa atļaujas logu negaidi: ja lapa uzreiz neatveras, ņem citu avotu.**
