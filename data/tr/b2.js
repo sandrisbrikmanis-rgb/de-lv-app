@@ -24631,7 +24631,7 @@ const B2_WORDS = [
         "Er verfügt über … ifadesi „onun … var” demektir ve ilk anlamdan daha sık kullanılır."
       ],
       "important": [
-        "verfügen (belirlemek) ile verfügen über (elinde bulundurmak, sahip olmak) karıştırma: Edat anlamı değiştirir.",
+        "verfügen (belirlemek) ile verfügen über (elinde bulundurmak, sahip olmak) fiillerini karıştırma: Edat anlamı değiştirir.",
         "verfügen belirlemek anlamına geldiğinde über edatı gerekmez."
       ],
       "sectionAccents": {
@@ -25080,7 +25080,7 @@ const B2_WORDS = [
       ],
       "important": [
         "sich versehen bir göz kusuru anlamına gelmez; yanlış görmeyi ya da hatayı anlatır.",
-        "sich versehen (yanılmak) ile versehen mit (… ile donatmak) karıştırma: İkincisinde sich yoktur."
+        "sich versehen (yanılmak) ile versehen mit (… ile donatmak) fiillerini karıştırma: İkincisinde sich yoktur."
       ],
       "sectionAccents": {
         "explanation": {
