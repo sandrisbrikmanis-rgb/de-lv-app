@@ -26,6 +26,10 @@ def gr(w):
     t=txt(get('https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq='+q(w)));m=re.search(r'(\d+) εγγραφ(?:ή|ές)(?:\s*\[[^]]*\])?(.*?)(?:Μετάβαση στη σελίδα|© 2006|$)',t)
     return (bool(m and m[1]!='0'),re.sub(r'(<< Πρώτο|< Προηγούμενο|Επόμενο >|Τελευταίο >>|\[\d+\])','',m[2]).strip()[:900] if m else '')
 def cs(w):
+    r=cs_(w)
+    if not r[0] and w.endswith('t'):time.sleep(1.5);r=cs_(w+'i')
+    return r
+def cs_(w):
     t=txt(get(f'https://ssjc.ujc.cas.cz/search.php?hledej=Hledat&heslo={q(w)}&sti=EMPTY&where=hesla&hsubstr=no'));t=t.split('Celá\xa0slova')[-1].split('Celá slova')[-1].strip(' \xa0')
     return 'Nenalezeno' not in t and len(t)>3,'' if 'Nenalezeno' in t else t[:900]
 def uk(w):
@@ -68,7 +72,10 @@ def order():
         else:D_.append(V.lem(w)[0])
     return [w for w in dict.fromkeys(A+B+C+D_) if len(w)>1]
 if __name__=='__main__':
-    O=order();done={x[0] for x in V.K.execute('select w from web')};T=[w for w in O if w not in done];print('kopā',len(O),'vēl',len(T),flush=True);t0=time.time();n=k0=0
+    O=order()
+    if os.path.exists(f'kt/{l}/pirms.txt'):O=open(f'kt/{l}/pirms.txt').read().split('\n')+O   # vispirms šie
+    if l=='cs':V.K.execute("delete from web where ok=0 and w like '%t'");V.K.commit()
+    done={x[0] for x in V.K.execute('select w from web')};T=[w for w in O if w not in done];print('kopā',len(O),'vēl',len(T),flush=True);t0=time.time();n=k0=0
     try:
         for w in T:
             try:ok,t=F(w);k0=0

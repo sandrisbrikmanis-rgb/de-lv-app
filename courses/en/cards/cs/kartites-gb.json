@@ -214805,16 +214805,16 @@
 "level": "B1",
 "en": "drawn",
 "type": "POLY",
-"translation": "Nakreslený • Nerozhodný • Strhaný",
+"translation": "Nakreslený • Nerozhodný • Ztrhaný",
 "forms": [
 "drawn",
 "draw",
 "drew"
 ],
 "explanation": [
-"Hlavní myšlenka: drawn je třetí tvar slovesa draw – nakreslený. Ve sportu znamená nerozhodný, a pokud jde o obličej, strhaný.",
+"Hlavní myšlenka: drawn je třetí tvar slovesa draw – nakreslený. Ve sportu znamená nerozhodný, a pokud jde o obličej, ztrhaný.",
 "Tvary: draw, drew, drawn.",
-"Ve významu strhaný obvykle stojí se slovy look nebo face: look drawn – vypadat strhaně."
+"Ve významu ztrhaný obvykle stojí se slovy look nebo face: look drawn – vypadat ztrhaně."
 ],
 "examples": [
 {
@@ -214827,7 +214827,7 @@
 },
 {
 "en": "Her face was pale and drawn.",
-"lv": "Její obličej byl bledý a strhaný."
+"lv": "Její obličej byl bledý a ztrhaný."
 },
 {
 "en": "I have drawn a map for you.",
@@ -214856,7 +214856,7 @@
 }
 ],
 "tip": [
-"Tužka a obrázek ukazují na význam nakreslený, zápas na význam nerozhodný, obličej na význam strhaný.",
+"Tužka a obrázek ukazují na význam nakreslený, zápas na význam nerozhodný, obličej na význam ztrhaný.",
 "Ve spojení a horse-drawn carriage znamená drawn tažený: kočár tažený koňmi."
 ],
 "important": [
@@ -214873,7 +214873,7 @@
 "purple": [
 "nakreslený",
 "nerozhodný",
-"strhaný"
+"ztrhaný"
 ]
 },
 {
@@ -214890,8 +214890,8 @@
 "look drawn"
 ],
 "purple": [
-"strhaný",
-"strhaně"
+"ztrhaný",
+"ztrhaně"
 ]
 }
 ],
@@ -214928,7 +214928,7 @@
 },
 "lv": {
 "purple": [
-"strhaný"
+"ztrhaný"
 ]
 }
 },
@@ -215001,7 +215001,7 @@
 "purple": [
 "nakreslený",
 "nerozhodný",
-"strhaný"
+"ztrhaný"
 ]
 },
 {

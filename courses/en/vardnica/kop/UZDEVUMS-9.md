@@ -1,0 +1,5 @@
+# „?” vārdi: nozīmes pārbaude, kad vārdnīcas teksts jau ir
+`/home/claude/w/kt/<l>/jaut2.tsv`: fails, ID, vieta(s), angļu vārds, tulkojums, normas vārdnīcas teksts („-” = nav). Šie vārdi iepriekš palika neizlemti. Izlasi KATRU rindu; šaubu gadījumā kartīti rāda `python3 kop/v.py <l> --sk k-05:117`, vārdu – `python3 kop/v.py <l> <vārds>` (no /home/claude/w).
+Spriedums: H = vārdnīcas skaidrojums apstiprina tieši šo nozīmi; P = nozīme skaidri izriet no daļām (vārdkopa) vai cita avota; N = nepareizi; ? = joprojām nav apstiprinājuma. Nevis minēt: ja teksts nozīmi nerāda, paliek ?.
+WebSearch un WebFetch drīkst (vārdnīcas, valodas iestādes, prese); lapu, kas atsaka vai prasa cilvēka pārbaudi, neapiet; atļaujas logu negaidi, ņem citu avotu.
+Izvade mapē `/home/claude/w/kt/<l>/9/`: `spriedumi.tsv` (fails, ID, spriedums; ar TAB; visām rindām) un `ieteikumi.tsv` tikai N gadījumiem (vieta, A|B, aizstājamais teksts burtiski, jaunais teksts, iemesls + avots). Repo nelabo, git nelieto, palīgus nesauc. Gala atbilde līdz 6 rindām latviski: skaits H/P/N/?, ieteikumi, atteikušās lapas.
