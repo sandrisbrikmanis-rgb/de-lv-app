@@ -57233,8 +57233,210 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "a înfășura • a împleti",
-    "level": "B1"
+    "lv": "a înfuleca • a înfășura",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "a înfuleca • a înfășura",
+      "explanation": [
+        "Ideea principală: schlingen reprezintă două verbe diferite care se scriu la fel. Despre mâncare înseamnă a înfuleca, adică a mânca repede și lacom. Despre un fular, o frânghie sau o plantă înseamnă a înfășura ceva în jurul altui lucru.",
+        "Formele sunt aceleași pentru ambele sensuri: schlingt, schlang, hat geschlungen.",
+        "Cu sensul de a înfășura, este urmat de obicei de um + acuzativ: etwas um den Hals schlingen – a înfășura ceva în jurul gâtului. Despre plante se spune sich schlingen – a se înfășura."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Nu înfuleca așa!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "Câinele își înfulecă mâncarea."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Ea și-a înfășurat un fular în jurul gâtului."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "Iedera se înfășoară în jurul copacului."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "El a înfășurat frânghia în jurul stâlpului."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "a înghiți",
+          "example": "Ich kann die Tablette nicht schlucken. – Nu pot să înghit pastila."
+        },
+        {
+          "word": "fressen",
+          "meaning": "a mânca (despre animale)",
+          "example": "Die Kuh frisst Gras. – Vaca mănâncă iarbă."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "a înveli",
+          "example": "Sie wickelt das Geschenk in Papier. – Ea învelește cadoul în hârtie."
+        }
+      ],
+      "tip": [
+        "Uită-te la cuvintele din jur: cu mâncare înseamnă a înfuleca, iar cu un fular, o frânghie sau o plantă înseamnă a înfășura."
+      ],
+      "important": [
+        "Să spui despre cineva er schlingt nu este un compliment: mănâncă prea repede.",
+        "A înghiți o pastilă se spune schlucken, nu schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "înfuleca",
+            "înfășura"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "înfuleca"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "înfulecă"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "înfășurat"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "înfășoară"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "înfășurat"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "înghiți"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "mânca"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "înveli"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "înfuleca",
+              "înfășura"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "mănâncă prea repede"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "înghiți"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

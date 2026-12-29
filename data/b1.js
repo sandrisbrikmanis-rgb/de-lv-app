@@ -57229,8 +57229,213 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "vīt",
-    "level": "B1"
+    "lv": "rīt • vīt • tīt",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "rīt • vīt • tīt",
+      "explanation": [
+        "Galvenā doma: schlingen ir divi vārdi, ko raksta vienādi. Par ēšanu tas nozīmē rīt – ātri un alkatīgi ēst. Par šalli, virvi vai augu tas nozīmē vīt vai tīt kaut kam apkārt.",
+        "Formas abām nozīmēm ir vienādas: schlingt, schlang, hat geschlungen.",
+        "Nozīmē vīt vai tīt parasti seko um + akuzatīvs: etwas um den Hals schlingen – aptīt ap kaklu. Par augu saka sich schlingen."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Nerij tā!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "Suns rij barību."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Viņa aptina šalli ap kaklu."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "Efeja vijas ap koku."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Viņš aptina virvi ap stabu."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "norīt",
+          "example": "Ich kann die Tablette nicht schlucken. – Es nevaru norīt tableti."
+        },
+        {
+          "word": "fressen",
+          "meaning": "ēst (par dzīvniekiem)",
+          "example": "Die Kuh frisst Gras. – Govs ēd zāli."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "ietīt",
+          "example": "Sie wickelt das Geschenk in Papier. – Viņa ietin dāvanu papīrā."
+        }
+      ],
+      "tip": [
+        "Skaties, kas ir blakus: ēdiens nozīmē rīt, bet šalle, virve vai augs nozīmē vīt vai tīt."
+      ],
+      "important": [
+        "Teikt par cilvēku er schlingt nav glaimojoši: viņš ēd pārāk ātri.",
+        "Norīt tableti ir schlucken, nevis schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "rīt",
+            "vīt",
+            "tīt",
+            "aptīt"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "Nerij"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "rij"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "aptina"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "vijas"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "aptina"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "norīt"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "ēst"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "ietīt"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "rīt",
+              "vīt",
+              "tīt"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "ēd pārāk ātri"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "Norīt"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

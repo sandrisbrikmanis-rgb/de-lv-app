@@ -57271,8 +57271,213 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "põimima • mähkima",
-    "level": "B1"
+    "lv": "kugistama • mähkima • põimima",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "kugistama • mähkima • põimima",
+      "explanation": [
+        "Põhimõte: schlingen on tegelikult kaks sõna, mida kirjutatakse ühtemoodi. Söömise kohta tähendab see kugistama – kiiresti ja ahnelt sööma. Salli, köie või taime kohta tähendab see midagi millegi ümber mähkima või põimima.",
+        "Vormid on mõlemas tähenduses samad: schlingt, schlang, hat geschlungen.",
+        "Tähenduses mähkima või põimima järgneb tavaliselt um + akusatiiv: etwas um den Hals schlingen – midagi ümber kaela mähkima. Taimede kohta öeldakse sich schlingen."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Ära kugista nii!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "Koer kugistab oma toitu."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Ta mähkis salli ümber kaela."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "Luuderohi põimib end ümber puu."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Ta keris köie ümber posti."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "alla neelama",
+          "example": "Ich kann die Tablette nicht schlucken. – Ma ei suuda tabletti alla neelata."
+        },
+        {
+          "word": "fressen",
+          "meaning": "sööma (loomade kohta)",
+          "example": "Die Kuh frisst Gras. – Lehm sööb rohtu."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "sisse mähkima, pakkima",
+          "example": "Sie wickelt das Geschenk in Papier. – Ta mähib kingituse paberisse."
+        }
+      ],
+      "tip": [
+        "Vaata, mis on kõrval: toidu puhul on tähendus kugistama, aga salli, köie või taime puhul mähkima või põimima."
+      ],
+      "important": [
+        "Inimese kohta öelda er schlingt ei ole meelitav: ta sööb liiga kiiresti.",
+        "Tabletti alla neelama on schlucken, mitte schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "kugistama",
+            "mähkima",
+            "põimima"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "kugista"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "kugistab"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "mähkis"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "põimib"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "keris"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "alla neelama"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "sööma"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "sisse mähkima",
+                "pakkima"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "kugistama",
+              "mähkima",
+              "põimima"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "sööb liiga kiiresti"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "alla neelama"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

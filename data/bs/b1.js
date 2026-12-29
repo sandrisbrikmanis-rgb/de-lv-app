@@ -57242,8 +57242,212 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "viti / uvijati",
-    "level": "B1"
+    "lv": "halapljivo jesti • obavijati • omotati",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "halapljivo jesti • obavijati • omotati",
+      "explanation": [
+        "Glavna ideja: schlingen su dva glagola koja se pišu isto. Kad je riječ o hrani, znači halapljivo jesti – jesti brzo i pohlepno. Kad je riječ o šalu, užetu ili biljci, znači obavijati ili omotati oko nečega.",
+        "Oblici su za oba značenja isti: schlingt, schlang, hat geschlungen.",
+        "U značenju obavijati ili omotati obično slijedi um + akuzativ: etwas um den Hals schlingen – omotati nešto oko vrata. Za biljku se kaže sich schlingen (obavijati se)."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Ne jedi tako halapljivo!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "Pas halapljivo jede svoju hranu."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Omotala je šal oko vrata."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "Bršljan se obavija oko drveta."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Omotao je uže oko stuba."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "progutati",
+          "example": "Ich kann die Tablette nicht schlucken. – Ne mogu progutati tabletu."
+        },
+        {
+          "word": "fressen",
+          "meaning": "jesti (o životinjama)",
+          "example": "Die Kuh frisst Gras. – Krava jede travu."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "zamotati",
+          "example": "Sie wickelt das Geschenk in Papier. – Ona zamotava poklon u papir."
+        }
+      ],
+      "tip": [
+        "Pogledaj šta stoji uz glagol: uz hranu znači halapljivo jesti, a uz šal, uže ili biljku obavijati ili omotati."
+      ],
+      "important": [
+        "Kad se za nekoga kaže er schlingt, to nije kompliment: ta osoba jede prebrzo.",
+        "Progutati tabletu je schlucken, a ne schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "halapljivo jesti",
+            "obavijati",
+            "omotati"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "halapljivo"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "halapljivo jede"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "Omotala"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "obavija"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "Omotao"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "progutati"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "jesti"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "zamotati"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "halapljivo jesti",
+              "obavijati",
+              "omotati"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "jede prebrzo"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "Progutati"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

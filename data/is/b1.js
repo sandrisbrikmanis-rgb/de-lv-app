@@ -57221,8 +57221,210 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "vefja • flétta",
-    "level": "B1"
+    "lv": "háma í sig • vefja",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "háma í sig • vefja",
+      "explanation": [
+        "Kjarni: schlingen er í raun tvö orð sem eru skrifuð eins. Um mat merkir það að háma í sig – borða hratt og græðgislega. Um trefil, reipi eða plöntu merkir það að vefja einhverju utan um eitthvað.",
+        "Myndirnar eru eins í báðum merkingum: schlingt, schlang, hat geschlungen.",
+        "Í merkingunni vefja kemur yfirleitt um + þolfall á eftir: etwas um den Hals schlingen – vefja einhverju um hálsinn. Um plöntur er notað sich schlingen."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Ekki háma svona í þig!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "Hundurinn hámar í sig fóðrið."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Hún vafði trefli um hálsinn."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "Bergfléttan vefur sig utan um tréð."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Hann vafði reipinu utan um staurinn."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "kyngja",
+          "example": "Ich kann die Tablette nicht schlucken. – Ég get ekki kyngt töflunni."
+        },
+        {
+          "word": "fressen",
+          "meaning": "éta (um dýr)",
+          "example": "Die Kuh frisst Gras. – Kýrin étur gras."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "pakka inn",
+          "example": "Sie wickelt das Geschenk in Papier. – Hún pakkar gjöfinni inn í pappír."
+        }
+      ],
+      "tip": [
+        "Skoðaðu hvað stendur með orðinu: matur þýðir háma í sig, en trefill, reipi eða planta þýðir vefja."
+      ],
+      "important": [
+        "Það er ekki hrós að segja er schlingt um manneskju: hún borðar of hratt.",
+        "Að kyngja töflu er schlucken, ekki schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "háma í sig",
+            "vefja"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "háma"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "hámar í sig"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "vafði"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "vefur"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "vafði"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "kyngja"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "éta"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "pakka inn"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "háma í sig",
+              "vefja"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "borðar of hratt"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "kyngja"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

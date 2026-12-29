@@ -57233,8 +57233,212 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "dolamak • sarmak",
-    "level": "B1"
+    "lv": "tıkınmak • dolamak",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "tıkınmak • dolamak",
+      "explanation": [
+        "Ana fikir: schlingen, aynı şekilde yazılan iki farklı fiildir. Yemekle ilgili olarak tıkınmak, yani hızlı ve oburca yemek demektir. Atkı, ip ya da bitkiyle ilgili olarak bir şeyi başka bir şeyin etrafına dolamak demektir.",
+        "Her iki anlamda da çekimler aynıdır: schlingt, schlang, hat geschlungen.",
+        "dolamak anlamında genellikle um + Akkusativ ile kullanılır: etwas um den Hals schlingen – boynuna bir şey dolamak. Bitkiler için sich schlingen denir – dolanmak."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Öyle tıkınma!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "Köpek mamasını oburca yiyor."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Boynuna bir atkı doladı."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "Sarmaşık ağaca dolanıyor."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "İpi direğe doladı."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "yutmak",
+          "example": "Ich kann die Tablette nicht schlucken. – Tableti yutamıyorum."
+        },
+        {
+          "word": "fressen",
+          "meaning": "yemek (hayvanlar için)",
+          "example": "Die Kuh frisst Gras. – İnek ot yiyor."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "sarmak",
+          "example": "Sie wickelt das Geschenk in Papier. – Hediyeyi kâğıda sarıyor."
+        }
+      ],
+      "tip": [
+        "Yanındaki kelimelere bak: yemekle birlikte tıkınmak; atkı, ip ya da bitkiyle birlikte dolamak demektir."
+      ],
+      "important": [
+        "Biri için er schlingt demek hoş bir söz değildir: çok hızlı yiyor demektir.",
+        "Tablet yutmak schlucken ile söylenir, schlingen ile değil."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "tıkınmak",
+            "oburca yemek",
+            "dolamak",
+            "dolanmak"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "tıkınma"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "oburca yiyor"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "doladı"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "dolanıyor"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "doladı"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "yutmak"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "yemek"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "sarmak"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "tıkınmak",
+              "dolamak"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "çok hızlı yiyor"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "yutmak"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

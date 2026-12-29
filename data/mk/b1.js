@@ -57232,8 +57232,212 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "вие • обвива",
-    "level": "B1"
+    "lv": "лапа • вие • обвива",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "лапа • вие • обвива",
+      "explanation": [
+        "Главна идеја: schlingen се два глагола што се пишуваат исто. За јадење значи лапа – јаде брзо и лакомо. За шал, јаже или растение значи вие или обвива околу нешто.",
+        "Формите се исти за двете значења: schlingt, schlang, hat geschlungen.",
+        "Во значењето вие или обвива обично следува um + акузатив: etwas um den Hals schlingen – обвива нешто околу вратот. За растение се вели sich schlingen (се вие)."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Не лапај така!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "Кучето ја лапа храната."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Таа обви шал околу вратот."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "Бршленот се вие околу дрвото."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Тој го обви јажето околу столбот."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "голтне",
+          "example": "Ich kann die Tablette nicht schlucken. – Не можам да ја голтнам таблетата."
+        },
+        {
+          "word": "fressen",
+          "meaning": "јаде (за животни)",
+          "example": "Die Kuh frisst Gras. – Кравата јаде трева."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "завиткува",
+          "example": "Sie wickelt das Geschenk in Papier. – Таа го завиткува подарокот во хартија."
+        }
+      ],
+      "tip": [
+        "Гледај што стои до глаголот: со храна значи лапа, а со шал, јаже или растение значи вие или обвива."
+      ],
+      "important": [
+        "Да се рече за човек er schlingt не е комплимент: тој јаде пребрзо.",
+        "Да се голтне таблета е schlucken, а не schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "лапа",
+            "вие",
+            "обвива"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "лапај"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "лапа"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "обви"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "вие"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "обви"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "голтне"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "јаде"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "завиткува"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "лапа",
+              "вие",
+              "обвива"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "јаде пребрзо"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "голтне"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

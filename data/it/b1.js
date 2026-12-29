@@ -57223,8 +57223,211 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "avvolgere • intrecciare",
-    "level": "B1"
+    "lv": "trangugiare • avvolgere",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "trangugiare • avvolgere",
+      "explanation": [
+        "Idea principale: schlingen sono due verbi diversi che si scrivono allo stesso modo. Riferito al cibo significa trangugiare, cioè mangiare in fretta e con avidità. Riferito a una sciarpa, a una corda o a una pianta significa avvolgere qualcosa intorno a qualcos'altro.",
+        "Le forme sono le stesse per entrambi i significati: schlingt, schlang, hat geschlungen.",
+        "Nel significato di avvolgere di solito è seguito da um + accusativo: etwas um den Hals schlingen – avvolgere qualcosa intorno al collo. Per le piante si dice sich schlingen – avvolgersi."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Non ingozzarti così!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "Il cane trangugia il suo cibo."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Si è avvolta una sciarpa intorno al collo."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "L'edera si avvolge intorno all'albero."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Ha avvolto la corda intorno al palo."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "inghiottire",
+          "example": "Ich kann die Tablette nicht schlucken. – Non riesco a inghiottire la compressa."
+        },
+        {
+          "word": "fressen",
+          "meaning": "mangiare (animali)",
+          "example": "Die Kuh frisst Gras. – La mucca mangia l'erba."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "avvolgere, incartare",
+          "example": "Sie wickelt das Geschenk in Papier. – Avvolge il regalo nella carta."
+        }
+      ],
+      "tip": [
+        "Guarda le parole vicine: con il cibo significa trangugiare; con una sciarpa, una corda o una pianta significa avvolgere."
+      ],
+      "important": [
+        "Dire di una persona er schlingt non è un complimento: mangia troppo in fretta.",
+        "Inghiottire una compressa si dice schlucken, non schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "trangugiare",
+            "avvolgere",
+            "avvolgersi"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "ingozzarti"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "trangugia"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "avvolta"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "avvolge"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "avvolto"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "inghiottire"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "mangiare"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "avvolgere"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "trangugiare",
+              "avvolgere"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "mangia troppo in fretta"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "Inghiottire"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

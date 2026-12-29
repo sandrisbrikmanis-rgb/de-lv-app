@@ -57122,8 +57122,212 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "Twist",
-    "level": "B1"
+    "lv": "Gulp down • Wrap • Wind",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "Gulp down • Wrap • Wind",
+      "explanation": [
+        "Main idea: schlingen is really two words that are spelt the same. With food, it means to gulp down, that is, to eat quickly and greedily. With a scarf, a rope or a plant, it means to wrap or wind around something.",
+        "The forms are the same for both meanings: schlingt, schlang, hat geschlungen.",
+        "When it means to wrap or wind, it is usually followed by um + accusative: etwas um den Hals schlingen – to wrap something around one's neck. For plants, use sich schlingen."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Don't gulp down your food like that!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "The dog is gulping down its food."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "She wrapped a scarf around her neck."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "The ivy winds around the tree."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "He wrapped the rope around the post."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "to swallow",
+          "example": "Ich kann die Tablette nicht schlucken. – I can't swallow the tablet."
+        },
+        {
+          "word": "fressen",
+          "meaning": "to eat (of animals)",
+          "example": "Die Kuh frisst Gras. – The cow is eating grass."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "to wrap up",
+          "example": "Sie wickelt das Geschenk in Papier. – She is wrapping the present in paper."
+        }
+      ],
+      "tip": [
+        "Look at the words around it: with food it means to gulp down, but with a scarf, a rope or a plant it means to wrap or wind."
+      ],
+      "important": [
+        "Saying er schlingt about a person is not flattering: it means he eats too fast.",
+        "To swallow a tablet is schlucken, not schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "gulp down",
+            "wrap",
+            "wind"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "gulp down"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "gulping down"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "wrapped"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "winds"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "wrapped"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "swallow"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "eat"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "wrap up"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "gulp down",
+              "wrap",
+              "wind"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "eats too fast"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "swallow"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

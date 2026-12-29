@@ -57226,8 +57226,213 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "winden • strengelen",
-    "level": "B1"
+    "lv": "schrokken • winden",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "schrokken • winden",
+      "explanation": [
+        "Kernidee: schlingen zijn eigenlijk twee woorden die je hetzelfde schrijft. Bij eten betekent het schrokken: snel en gulzig eten. Bij een sjaal, een touw of een plant betekent het winden, dus iets ergens omheen draaien.",
+        "De vormen zijn voor beide betekenissen gelijk: schlingt, schlang, hat geschlungen.",
+        "In de betekenis winden volgt meestal um + accusatief: etwas um den Hals schlingen – iets om de hals winden. Bij planten zeg je sich schlingen."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Schrok niet zo!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "De hond schrokt zijn voer naar binnen."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Ze wond een sjaal om haar hals."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "De klimop slingert zich om de boom."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Hij wond het touw om de paal."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "slikken, doorslikken",
+          "example": "Ich kann die Tablette nicht schlucken. – Ik kan de tablet niet doorslikken."
+        },
+        {
+          "word": "fressen",
+          "meaning": "vreten, eten (van dieren)",
+          "example": "Die Kuh frisst Gras. – De koe vreet gras."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "wikkelen, inpakken",
+          "example": "Sie wickelt das Geschenk in Papier. – Ze wikkelt het cadeau in papier."
+        }
+      ],
+      "tip": [
+        "Kijk wat erbij staat: bij eten betekent het schrokken, maar bij een sjaal, een touw of een plant betekent het winden."
+      ],
+      "important": [
+        "Over iemand zeggen er schlingt is niet vleiend: hij eet te snel.",
+        "Een tablet doorslikken is schlucken, niet schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "schrokken",
+            "winden"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "Schrok"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "schrokt"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "wond"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "slingert"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "wond"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "slikken",
+                "doorslikken"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "vreten",
+                "eten"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "wikkelen",
+                "inpakken"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "schrokken",
+              "winden"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "eet te snel"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "doorslikken"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",
