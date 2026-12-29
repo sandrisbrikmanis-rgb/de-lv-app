@@ -1269,7 +1269,7 @@ const COURSE_LESSON_DATA = {
           },
           {
             "heading": "Türkçede iyelik ve Almancada nominatif/akuzatif",
-            "text": "Türkçede sahip olan kişi tamlayan hâlindedir — benim, sahip olunan nesne ise iyelik eki alır: Benim kitabım var. Almancada ise kişi nominatif hâlindedir, sahip olunan nesne ise — akuzatif hâlinde."
+            "text": "Türkçede sahip olan kişi tamlayan hâlindedir — benim, sahip olunan nesne ise iyelik eki alır: Benim kitabım var. Almancada ise kişi nominatif hâlindedir, sahip olunan nesne ise akuzatif hâlindedir."
           },
           {
             "heading": "Örnekler",

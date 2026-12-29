@@ -3418,7 +3418,7 @@ const A2_WORDS = [
         "Hastalık için sich ekle: Ich habe mich angesteckt (hastalık bana bulaştı)."
       ],
       "important": [
-        "anstecken ile anziehen fiilini karıştırma: Giysi anziehen ile giyilir, takı ya da yüzük ise anstecken ile takılır.",
+        "anstecken ile anziehen fiillerini karıştırma: Giysi anziehen ile giyilir, takı ya da yüzük ise anstecken ile takılır.",
         "Perfekt'te yardımcı fiil haben olur: Er hat mich angesteckt."
       ],
       "sectionAccents": {
