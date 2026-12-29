@@ -78,6 +78,9 @@ const panel = kurssHtml.match(/<section class="kurss-overlay" id="kurssPanel"[\s
 const names = Object.fromEntries(codes.map(l => { const r = new Intl.DisplayNames([{ gr: 'el', sr: 'sr-Latn' }[l] || l], { type: 'region' }); return [l, [r.of('ES'), r.of('MX')]]; }));
 const L = kurssHtml.match(/window\.LANGS=(\[\[.*?\]\]);/)[1];
 h = sub(h, '<script src="./storage.js"></script>', panel + `\n  <script>window.LANGS=${L};window.ES_APP=true;window.ES_NAMES=${JSON.stringify(names)};</script>\n  <script src="./es-ielade.js"></script>\n  <script src="./kurss.js"></script>\n  <script src="./storage.js"></script>`);
+// sākuma ekrāna foto: Spānija — vērsis, Meksika — ērglis (maina esRenderVariantSwitch)
+h = sub(h, 'class="mh-eagle" src="./assets/home-eagle.webp"', 'class="mh-eagle" src="./assets/home-toro.webp"');
+put('assets/home-toro.webp', fs.readFileSync(path.join(__dirname, 'home-toro.webp')));
 put('index.html', h);
 put('es.css', me('es.css'));
 cp.execFileSync('python3', [path.join(__dirname, 'dati.py'), out], { stdio: 'inherit' });

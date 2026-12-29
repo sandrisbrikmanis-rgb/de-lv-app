@@ -58,6 +58,9 @@ function closeKurss() { window.EsKurss.close(); setKurssOpenState(false); }
 
 // izvēle Spānija / Meksika sākuma ekrānā
 function esRenderVariantSwitch() {
+  const v = window.EsVariant.get(), foto = document.querySelector("img.mh-eagle"), src = v === "mx" ? "./assets/home-eagle.webp" : "./assets/home-toro.webp";
+  document.documentElement.dataset.esVariant = v;
+  if (foto && foto.getAttribute("src") !== src) foto.setAttribute("src", src);
   const header = document.querySelector(".home-menu-header"); if (!header) return;
   let box = document.getElementById("esVariant");
   if (!box) { box = document.createElement("div"); box.id = "esVariant"; box.className = "es-var es-var-home"; box.setAttribute("role", "group"); header.append(box); box.addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (b) window.EsVariant.set(b.dataset.v); }); }
