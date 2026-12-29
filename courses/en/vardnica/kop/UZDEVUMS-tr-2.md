@@ -1,0 +1,3 @@
+# Turku: lielais burts aiz kola, 2. lasīšana (neesi autors)
+TDK: aiz kola pilns teikums sākas ar lielo burtu; uzskaitījums, vārds vai vārdkopa bez izteicēja paliek ar mazo. Failos `/home/claude/w/tr/ck/2/<daļa>/NN.txt` (ID, TAB, rinda) zīme `¦` stāv tieši pirms burta, kas NUPAT padarīts lielais. Lasi katru failu ar vienu `cat`, KATRU rindu, un izlem: vai aiz `¦` tiešām ir pilns turku teikums (vai skaidrs nominālteikums ar priekšmetu un izteicēju), vai lielais burts ir pareizais (i→İ, ı→I), vai tas nav angļu/spāņu/vācu vārds. Failos ir arī tīšas kļūdas. Citas kļūdas rindā arī pieraksti.
+Izvade `/home/claude/w/tr/ck/2/out-<daļa>.tsv` (TAB): ID, iemesls latviski (tikai nepareizās). Repo nelabo, git un palīgus nelieto. Gala atbilde līdz 4 rindām.

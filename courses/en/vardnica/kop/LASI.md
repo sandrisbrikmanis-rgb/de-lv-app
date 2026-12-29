@@ -10,3 +10,4 @@ Meklēt: `v.py <l> <vārdi>` | `--en` | `--kur` | `--sk`.
 
 ## Pabeigts 29.12.2026: visas 14 valodas
 Katrai valodai `vardnica/<l>/`: `ieliktie.tsv` (bija, ir, iemesls), `noraiditie.tsv`, `neapstiprinatie.tsv`, `citi-ieteikumi.tsv` (tās pašas kļūdas vācu, spāņu, Meksikas kursā, NAV ielikts). SSJČ (cs) darbības vārdi šķirklī ir ar -ti (`net.py` to tagad mēģina).
+**IELIKTS 29.12.2026 (lietotāja „jā” 12:39), otrreiz nelaist:** visi `citi-ieteikumi.tsv` + turku lielais burts aiz kola (845) + islandiešu hálf- (10): `spanu-valoda` 3f8264edf, `papildinajums-vardi` fcb643ca7. Rīki: `citi_ieliec.py`, `citi_mx.py`, `citi_parb.py`, `tr_citi_kols*.py`. `languages/tr/ui.js` (4 rindas, dilbilgisi → dil bilgisi) NAV likts: lietotnes teksts.

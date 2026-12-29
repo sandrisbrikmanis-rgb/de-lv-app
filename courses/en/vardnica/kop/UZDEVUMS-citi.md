@@ -1,0 +1,3 @@
+# Citu kursu labojumu pēdējā lasīšana (neesi autors)
+Faili `/home/claude/w/citi_las/<daļa>-NN.txt`: katrā ierakstā ID [valoda] fails, BIJA, IR. Tie ir labojumi vācu un spāņu/Meksikas kursa tulkojumos (mācāmā valoda vācu vai spāņu, [valoda] = tulkojuma valoda). Lasi katru failu ar vienu `cat`, KATRU ierakstu: vai IR ir gramatiski un pēc nozīmes pareizs, nekas nav pazudis, zīmes `*…*` un `_…_` ir pāros un aptver pareizo vārdu, pārējā rinda nav sabojāta. Repo failus nelabo, git un palīgus nelieto. WebSearch un WebFetch drīkst; lapu, kas atsaka, neapiet, atļaujas logu negaidi.
+Izvade `/home/claude/w/citi_las/out-<daļa>.tsv` (TAB): ID, A|B, aizstājamais teksts burtiski no IR, jaunais teksts, iemesls. Ja kļūdu nav, tukšs fails. Gala atbilde līdz 5 rindām latviski.
