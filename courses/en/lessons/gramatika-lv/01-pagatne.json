@@ -1,0 +1,557 @@
+{
+ "id": "pagePast",
+ "title": "Pagātne",
+ "subtitle": "I went, I have gone",
+ "intro": "Angļu valodā par pagātni visbiežāk runā divās formās: *I went* un *I have gone*. Latviski bieži pietiek ar vienu: „es aizgāju”.",
+ "sections": [
+  {
+   "title": "Divas pagātnes formas",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I ate*",
+       "ēdu, apēdu",
+       "notika un beidzās: vakar, pirmdien, pagājušajā gadā"
+      ],
+      [
+       "*I have eaten*",
+       "esmu ēdis, esmu apēdis",
+       "svarīgs ir rezultāts tagad vai tas, vai kaut kas dzīvē ir bijis; kad tas notika, nesaka"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I ate two apples yesterday.",
+       "Vakar es apēdu divus ābolus."
+      ],
+      [
+       "I have eaten your apple.",
+       "Es esmu apēdis tavu ābolu. (tā vairs nav)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "yesterday",
+       "vakar"
+      ],
+      [
+       "on Monday",
+       "pirmdien"
+      ],
+      [
+       "last year",
+       "pagājušajā gadā"
+      ],
+      [
+       "ago",
+       "pirms (*two days ago* — pirms divām dienām)"
+      ],
+      [
+       "already",
+       "jau"
+      ],
+      [
+       "yet",
+       "jau (jautājumā), vēl (noliegumā)"
+      ],
+      [
+       "just",
+       "tikko"
+      ],
+      [
+       "ever",
+       "kādreiz"
+      ],
+      [
+       "never",
+       "nekad"
+      ],
+      [
+       "lose",
+       "pazaudēt"
+      ],
+      [
+       "homework",
+       "mājasdarbs"
+      ],
+      [
+       "for ten years",
+       "desmit gadus (tik ilgi)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I worked* — pieliek *-ed*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lielākajai daļai darbības vārdu pagātnē pieliek *-ed*. Forma ir viena visām personām."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "work → *worked*",
+       "strādāt"
+      ],
+      [
+       "dance → *danced*",
+       "dejot; *-e* beigās jau ir, pieliek tikai *-d*"
+      ],
+      [
+       "study → *studied*",
+       "mācīties; līdzskanis + *-y* kļūst par *-ied*"
+      ],
+      [
+       "play → *played*",
+       "spēlēt; pirms *-y* ir patskanis, tāpēc nekas nemainās"
+      ],
+      [
+       "chop → *chopped*",
+       "skaldīt, cirst; īsam vārdam beigu līdzskani bieži raksta divreiz"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Izrunā: *worked* (wēkt), *played* (pleid). Tikai aiz *t* un *d* dzird vēl vienu zilbi: *wanted* (WONtid)."
+    }
+   ]
+  },
+  {
+   "title": "*I went* — neregulārie",
+   "b": [
+    {
+     "t": "text",
+     "s": "Daudziem bieži lietotiem vārdiem ir sava pagātnes forma. Mācies uzreiz trīs formas: pamatformu, pagātni un trešo formu, ko lieto kopā ar *have*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "be → *was / were* → *been*",
+       "būt"
+      ],
+      [
+       "go → *went* → *gone*",
+       "iet, braukt"
+      ],
+      [
+       "come → *came* → *come*",
+       "nākt"
+      ],
+      [
+       "see → *saw* → *seen*",
+       "redzēt"
+      ],
+      [
+       "eat → *ate* → *eaten*",
+       "ēst"
+      ],
+      [
+       "take → *took* → *taken*",
+       "ņemt"
+      ],
+      [
+       "give → *gave* → *given*",
+       "dot"
+      ],
+      [
+       "write → *wrote* → *written*",
+       "rakstīt"
+      ],
+      [
+       "do → *did* → *done*",
+       "darīt"
+      ],
+      [
+       "have → *had* → *had*",
+       "būt (man ir)"
+      ],
+      [
+       "say → *said* → *said*",
+       "teikt"
+      ],
+      [
+       "buy → *bought* → *bought*",
+       "pirkt"
+      ],
+      [
+       "lose → *lost* → *lost*",
+       "pazaudēt"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Izrunā citādi, nekā raksta: *said* (sed), *ate* (et), *saw* (sō), *bought* (bōt), *done* (dan), *gone* (gon), *was* (woz), *were* (wē)."
+    },
+    {
+     "t": "text",
+     "s": "Arī šeit pagātnes forma ir viena visām personām. Izņēmums ir tikai *be* (būt): tam ir divas, *was* un *were*. Trešā forma ir *been*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*work*",
+      "*go*",
+      "*be*"
+     ],
+     "rows": [
+      [
+       "I",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "he / she / it",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "we",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "they",
+       "worked",
+       "went",
+       "were"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Anna bought bread and milk on Monday.",
+       "Pirmdien Anna nopirka maizi un pienu."
+      ],
+      [
+       "The boy opened the door and went out.",
+       "Zēns atvēra durvis un izgāja ārā."
+      ],
+      [
+       "Grandfather had a dog.",
+       "Vectēvam bija suns."
+      ],
+      [
+       "We were at school yesterday.",
+       "Vakar mēs bijām skolā."
+      ],
+      [
+       "There was a wolf in the forest.",
+       "Mežā bija vilks."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jautājums un noliegums ar *did*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tagadnē jautā ar *do* vai *does*, pagātnē visām personām ar *did*. *did* jau parāda pagātni, tāpēc darbības vārds paliek pamatformā: *Did you go?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you see my brother?",
+       "Vai tu redzēji manu brāli?"
+      ],
+      [
+       "What did he do yesterday?",
+       "Ko viņš vakar darīja?"
+      ],
+      [
+       "I did not go to school on Monday.",
+       "Pirmdien es negāju uz skolu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sarunā *did not* saka īsi: *didn't*. Tāpat *was not* — *wasn't*, *were not* — *weren't*. Ja *who* nozīmē „kas?”, *did* nevajag: *Who opened the window?* — Kas atvēra logu?"
+    },
+    {
+     "t": "text",
+     "s": "Arī ar *was* un *were* nevajag *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Was Mary at home?",
+       "Vai Mērija bija mājās?"
+      ],
+      [
+       "The children were not in the garden.",
+       "Bērni nebija dārzā."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have eaten* — esmu apēdis",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ņem *have* (pēc *he, she, it* — *has*) un trešo formu. Regulārajiem vārdiem trešā forma ir tāda pati kā pagātne: *worked*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*have*",
+      "*work*",
+      "*eat*"
+     ],
+     "rows": [
+      [
+       "I",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "he / she / it",
+       "has",
+       "worked",
+       "eaten"
+      ],
+      [
+       "we",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "they",
+       "have",
+       "worked",
+       "eaten"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jautājumā *have* nostājas priekšā, noliegumā pieliek *not*. Sarunā saka īsi: *I've, he's, haven't, hasn't*."
+    },
+    {
+     "t": "text",
+     "s": "*already, just, never* un *ever* parasti stāv pirms trešās formas, bet *yet* — teikuma beigās."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you written the letter?",
+       "Vai tu esi uzrakstījis vēstuli?"
+      ],
+      [
+       "He has already gone home.",
+       "Viņš jau ir aizgājis mājās."
+      ],
+      [
+       "The children have not done their homework yet.",
+       "Bērni vēl nav izpildījuši mājasdarbus."
+      ],
+      [
+       "I have never seen a wolf.",
+       "Es nekad neesmu redzējis vilku."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Uzmanies ar diviem līdzīgiem teikumiem:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paul has gone to London.",
+       "Pols ir aizbraucis uz Londonu. (viņa šeit nav)"
+      ],
+      [
+       "Paul has been to London.",
+       "Pols ir bijis Londonā. (un ir atgriezies)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kuru formu izvēlēties?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja pasaki vai jautā, kad tas notika (*yesterday, on Monday, last year, two days ago, when?*), saki *I went*. Ar šiem vārdiem *I have gone* nelieto."
+    },
+    {
+     "t": "text",
+     "s": "*I went* saki arī tad, ja stāsti, kas toreiz notika vai kā bija, un laiks ir skaidrs no stāsta: *The boy opened the door and went out.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lost my key yesterday.",
+       "Vakar es pazaudēju atslēgu."
+      ],
+      [
+       "I have lost my key.",
+       "Es esmu pazaudējis atslēgu. (tās joprojām nav)"
+      ],
+      [
+       "When did you see him?",
+       "Kad tu viņu redzēji?"
+      ],
+      [
+       "Have you ever seen him?",
+       "Vai tu viņu kādreiz esi redzējis?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ar *just, already* un *yet* britu angļu valodā parasti lieto *have*, Amerikā bieži saka arī bez tā:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have just seen Paul.",
+       "Es tikko redzēju Polu. (tā parasti saka Lielbritānijā)"
+      ],
+      [
+       "I just saw Paul.",
+       "Es tikko redzēju Polu. (tā bieži saka Amerikā)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Latviski var teikt „pagājušajā gadā esmu bijis Londonā”. Angliski gads jau pasaka, kad, tāpēc *have* nelieto:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was in London last year.",
+       "Pagājušajā gadā es biju Londonā."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja kaut kas sākās agrāk un turpinās vēl tagad, latviski ir tagadne, bet angliski *have* un trešā forma. Par to būs atsevišķa lapa."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have lived here for ten years.",
+       "Es šeit dzīvoju jau desmit gadus."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vakar es nopirku grāmatu.",
+       "I bought a book yesterday."
+      ],
+      [
+       "Vai tu vakar strādāji?",
+       "Did you work yesterday?"
+      ],
+      [
+       "Pirmdien viņa nenāca uz skolu.",
+       "She did not come to school on Monday."
+      ],
+      [
+       "Kur tu biji vakar?",
+       "Where were you yesterday?"
+      ],
+      [
+       "Mēs redzējām vilku pirms divām dienām.",
+       "We saw a wolf two days ago."
+      ],
+      [
+       "Es nekad neesmu bijis Londonā.",
+       "I have never been to London."
+      ],
+      [
+       "Pols jau ir uzrakstījis šo vēstuli.",
+       "Paul has already written this letter."
+      ],
+      [
+       "Vai bērni jau ir paēduši? (ar *yet*)",
+       "Have the children eaten yet?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 21. nodarbības"
+}
