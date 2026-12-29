@@ -69,7 +69,7 @@ if __name__=='__main__':
     if c=='view':  # view <l> [tisas]: ar 'tisas' samaina vietām 3 piemēru pārus (palīga uzmanības pārbaude); atbildes .t/<l>.json
         T=dict(T)
         if 'tisas' in sys.argv:
-            import random; R=random.Random(l); C=[i for i,k in enumerate(K,1) if U[k][1]=='piemērs' and i in T]; z=R.sample(C,6); os.makedirs(W+'/.t',exist_ok=True)
+            import random; R=random.Random(l+'2'); C=[i for i,k in enumerate(K,1) if U[k][1]=='piemērs' and i in T]; z=R.sample(C,6); os.makedirs(W+'/.t',exist_ok=True)
             for a,b in zip(z[:3],z[3:]): T[a],T[b]=T[b],T[a]
             json.dump(sorted(z),open(f'{W}/.t/{l}.json','w'))
         o=[];last=None

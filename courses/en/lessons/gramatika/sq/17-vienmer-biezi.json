@@ -1,6 +1,6 @@
 {
  "id": "pageAdverbs",
- "title": "Gjithmonë, shpesh, tepër, mjaft",
+ "title": "Gjithmonë, shpesh, tepër, mjaftueshëm",
  "subtitle": "always, often, well, too, enough",
  "intro": "Në shqip mund të thuash “ai gjithmonë vjen vonë” dhe “ai vjen gjithmonë vonë”. Në anglisht fjalë të tilla kanë vendin e tyre.",
  "sections": [
@@ -218,11 +218,11 @@
    ]
   },
   {
-   "title": "Tepër dhe mjaft",
+   "title": "Tepër dhe mjaftueshëm",
    "b": [
     {
      "t": "text",
-     "s": "*too* (tepër) qëndron përpara. *enough* (mjaft) qëndron pas mbiemrit, por para emrit."
+     "s": "*too* (tepër) qëndron përpara. *enough* (mjaft, mjaftueshëm) qëndron pas mbiemrit, por para emrit."
     },
     {
      "t": "ex",
@@ -233,7 +233,7 @@
       ],
       [
        "The tea isn't warm enough.",
-       "Çaji nuk është mjaft i ngrohtë."
+       "Çaji nuk është mjaftueshëm i ngrohtë."
       ],
       [
        "We have enough bread.",

@@ -5,3 +5,6 @@ Meklē: nepareiza nozīme, laiks, persona pret angļu teikumu (failā var būt a
 Šaubīgu vārdu sameklē vārdnīcā (internets atļauts; lapas, kas bloķē rīkus vai prasa cilvēka pārbaudi, neapiet).
 Raksti `/home/claude/w/egt/<l>-rev.txt`: katrā rindā `nr|pilns ieteiktais tulkojums|īss iemesls (latviski)|D vai S` (D = droša kļūda, S = šaubas/ieteikums). `|` tekstā nelieto; `*…*` un `{…}` burtiski kā LV. Gaumes jautājumus neraksti. Git nelieto, palīgus nelaid, citus failus nemaini.
 Atbildi ļoti īsi latviski: izlasītas rindas, D un S skaits, 5 nopietnākie.
+
+## Otrā lasīšana (29.12., pēc labojumu ielikšanas)
+Teksts vienreiz jau pārbaudīts un labots. Izlasi VISU no jauna, ne tikai mainītās rindas. Rindas, kuras mainīja pēc pirmās pārbaudes: `/home/claude/w/egt/<l>-mainitas.txt` (numuri). Tās pārbaudi īpaši: vai labojums pats ir pareizs, vai saskan ar kaimiņu rindām un tiem pašiem vārdiem citur lapās, vai nav pazudusi doma no LV. Mapi `k1` un `riki/parbaude-lemumi.tsv` neatver. Ziņo galvenokārt drošas kļūdas; S tikai tad, ja lasītājs tiešām pārprastu vai teikums ir skaidri nedabisks.
