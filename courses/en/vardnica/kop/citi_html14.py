@@ -10,6 +10,7 @@ for l in L:
 K={(a[0],a[3]) for a in (x.rstrip('\n').split('\t') for x in open('tr/ck/ielikti.tsv'))}
 d=subprocess.run(['git','-C',M,'diff','-U0','30b9ded6e~1','30b9ded6e'],capture_output=True,text=True).stdout.split('\n');f='';O=[];old=[];new=0;kr=0
 n=lambda s:s.strip().replace('\t','⇥')
+B=False
 for x in d+['diff']:
     if x.startswith(('@@','diff')):old=[];new=0
     elif x.startswith('+++ '):f=x[6:];B=bool(re.search(r'cards/nozimes/[a-z]{2}/|mx/nozimes/|/lessons/[a-z]{2}/',f))
