@@ -59,6 +59,9 @@ function closeKurss() { window.EnKurss.close(); setKurssOpenState(false); }
 
 // izvēle Lielbritānija / ASV sākuma ekrānā
 function enRenderVariantSwitch() {
+  const v = window.EnVariant.get(), foto = document.querySelector("img.mh-eagle"), src = v === "us" ? "./assets/home-bald-eagle.webp" : "./assets/home-lion.webp";
+  document.documentElement.dataset.enVariant = v;
+  if (foto && foto.getAttribute("src") !== src) foto.setAttribute("src", src);
   const header = document.querySelector(".home-menu-header"); if (!header) return;
   let box = document.getElementById("enVariant");
   if (!box) { box = document.createElement("div"); box.id = "enVariant"; box.className = "es-var es-var-home"; box.setAttribute("role", "group"); header.append(box); box.addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (b) window.EnVariant.set(b.dataset.v); }); }

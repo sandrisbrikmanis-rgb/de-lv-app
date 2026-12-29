@@ -29,7 +29,7 @@ for (const f of ['groups.js', 'storage.js', 'confetti.browser.js', 'premium.js',
 put('wordRain.js', rd('wordRain.js').split('der|die|das').join(ART));
 put('languages/language-context.js', sub(rd('languages/language-context.js'), 'const TARGET_LANGUAGE = "de";', 'const TARGET_LANGUAGE = "en";'));
 for (const f of ['en-dati.js', 'en-ielade.js', 'en.css', 'kurss.js', 'kurss.css']) put(f, me(f));
-for (const f of ['assets/home-eagle.webp', 'assets/icon-only.png', 'assets/splash/base.webp', 'assets/splash/bub_A.webp', 'assets/splash/bub_ahi.webp', 'assets/splash/bub_ain.webp', 'assets/splash/bub_ajp.webp', 'assets/splash/bub_wen.webp', 'assets/splash/globe.webp', 'assets/splash/splash.mp3']) put(f, cp.execFileSync('git', ['show', 'HEAD:' + f], { cwd: R, maxBuffer: 1e8 }));
+for (const f of ['assets/icon-only.png', 'assets/splash/base.webp', 'assets/splash/bub_A.webp', 'assets/splash/bub_ahi.webp', 'assets/splash/bub_ain.webp', 'assets/splash/bub_ajp.webp', 'assets/splash/bub_wen.webp', 'assets/splash/globe.webp', 'assets/splash/splash.mp3']) put(f, cp.execFileSync('git', ['show', 'HEAD:' + f], { cwd: R, maxBuffer: 1e8 }));
 
 // valodas: visas izejas valodas + vācu, bez angļu
 let reg = rd('languages/registry.js');
@@ -72,6 +72,9 @@ h = sub(h, './languages/data-loader.js', './en-dati.js');
 const panel = kurssHtml.match(/<section class="kurss-overlay" id="kurssPanel"[\s\S]*?<\/section>/)[0].replace('id="kurssPanel"', 'id="enKurss" hidden');
 const names = Object.fromEntries(codes.map(l => [l, [TX[l].gb, TX[l].us]])), nn = Object.fromEntries([...reg.matchAll(/code: "(\w+)",\s*nativeName: "([^"]+)"/g)].map(m => [m[1], m[2]]));
 h = sub(h, '<script src="./storage.js"></script>', panel + `\n  <script>window.LANGS=${JSON.stringify(codes.map(l => [l, nn[l]]))};window.EN_APP=true;window.EN_NAMES=${JSON.stringify(names)};</script>\n  <script src="./en-ielade.js"></script>\n  <script src="./kurss.js"></script>\n  <script src="./storage.js"></script>`);
+// sākuma ekrāna foto: Lielbritānija — lauva, ASV — baltgalvas ērglis (maina enRenderVariantSwitch)
+h = sub(h, 'class="mh-eagle" src="./assets/home-eagle.webp"', 'class="mh-eagle" src="./assets/home-lion.webp"');
+for (const f of ['home-lion.webp', 'home-bald-eagle.webp']) put('assets/' + f, fs.readFileSync(path.join(__dirname, f)));
 put('index.html', h);
 cp.execFileSync('python3', [path.join(__dirname, 'dati.py'), out], { stdio: 'inherit' });
 
