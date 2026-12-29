@@ -448,7 +448,7 @@
       {
        "id": "g3.2",
        "en": "The outside walls are made of stone.",
-       "lv": "Les murs sont en pierre."
+       "lv": "Les murs extérieurs sont en pierre."
       },
       {
        "id": "g3.3",
@@ -800,7 +800,7 @@
       {
        "id": "t.3",
        "type": "translate",
-       "lv": "Où y a-t-il des fenêtres et des portes ?",
+       "lv": "Où sont les fenêtres et les portes ?",
        "en": "Where are the windows and doors?",
        "also": [
         "Where are the windows and the doors?"
@@ -809,7 +809,7 @@
       {
        "id": "t.4",
        "type": "translate",
-       "lv": "En quoi sont les murs ?",
+       "lv": "En quoi sont les murs extérieurs ?",
        "en": "What are the outside walls made of?",
        "also": [
         "What are the walls made of?",
