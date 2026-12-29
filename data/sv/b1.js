@@ -1063,7 +1063,7 @@ const B1_WORDS = [
       "translation": "avbryta",
       "explanation": [
         "Grundidé: abbrechen är ett partikelverb: bricht ab, brach ab, hat abgebrochen. Det betyder att avbryta en påbörjad handling helt: das Gespräch, das Studium, die Reise abbrechen.",
-        "Om föremål betyder abbrechen att bryta av. Om något går av eller brister av sig självt används hjälpverbet sein: Der Ast ist abgebrochen. Die Verbindung ist abgebrochen.",
+        "När det gäller föremål betyder abbrechen att bryta av. Om något går av eller brister av sig självt används hjälpverbet sein: Der Ast ist abgebrochen. Die Verbindung ist abgebrochen.",
         "Ett avbrott med planerad fortsättning uttrycks med unterbrechen."
       ],
       "examples": [
@@ -1996,7 +1996,7 @@ const B1_WORDS = [
       "translation": "lägga ifrån sig • avlägga",
       "explanation": [
         "Grundidé: ablegen är ett partikelverb: legt ab, legte ab, hat abgelegt. Det betyder att lägga ifrån sig något man bär på eller att ta av sig något man har på sig: Mantel, Tasche ablegen.",
-        "Om dokument betyder ablegen att arkivera dem i en pärm eller ett arkiv. Om ett prov betyder ablegen att avlägga eller göra provet. Om ett fartyg betyder ablegen att lägga ut från land.",
+        "När det gäller dokument betyder ablegen att arkivera dem i en pärm eller ett arkiv. När det gäller ett prov betyder ablegen att avlägga eller göra provet. När det gäller ett fartyg betyder ablegen att lägga ut från land.",
         "I överförd betydelse kan ablegen betyda att lägga bort: eine Gewohnheit ablegen (lägga bort en vana)."
       ],
       "examples": [
@@ -3770,7 +3770,7 @@ const B1_WORDS = [
       "translation": "sätta på • tända",
       "explanation": [
         "Grundidé: anmachen är ett partikelverb: macht an, machte an, hat angemacht. I vardagsspråk betyder det att sätta på ljuset, en apparat, radion eller teven.",
-        "Om eld betyder anmachen att tända: ein Feuer anmachen. Om mat – att blanda salladen med dressing: Salat anmachen.",
+        "När det gäller eld betyder anmachen att tända: ein Feuer anmachen. När det gäller mat betyder det att blanda salladen med dressing: Salat anmachen.",
         "Motsatsen är ausmachen (stänga av). En mer neutral synonym är einschalten."
       ],
       "examples": [
@@ -38676,8 +38676,8 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "knapp • snål",
       "explanation": [
-        "Grundidé: knapp är både adjektiv och adverb. Om tid, pengar eller förråd betyder det att det finns för lite, att det är ont om: Die Zeit ist knapp.",
-        "Som adverb betyder knapp med nöd och näppe, med liten marginal (knapp gewinnen) eller inte fullt (knapp zwei Stunden). Om kläder betyder det för trång, för liten.",
+        "Grundidé: knapp är både adjektiv och adverb. När det gäller tid, pengar eller förråd betyder det att det finns för lite, att det är ont om: Die Zeit ist knapp.",
+        "Som adverb betyder knapp med nöd och näppe, med liten marginal (knapp gewinnen) eller inte fullt (knapp zwei Stunden). När det gäller kläder betyder det för trång, för liten.",
         "Komparation: knapp, knapper, am knappsten. Före ett substantiv böjs det: ein knapper Sieg, knappe Kassen."
       ],
       "examples": [
@@ -44490,7 +44490,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "lös • avslappnad",
       "explanation": [
-        "Huvudidé: locker är ett adjektiv med flera närliggande betydelser. Om föremål betyder det lös, inte åtdragen (eine lockere Schraube). Om jord eller deg betyder det luckrad, porös. Om människor eller stämning betyder det ledig, otvungen, avslappnad.",
+        "Huvudidé: locker är ett adjektiv med flera närliggande betydelser. När det gäller föremål betyder det lös, inte åtdragen (eine lockere Schraube). När det gäller jord eller deg betyder det luckrad, porös. När det gäller människor eller stämning betyder det ledig, otvungen, avslappnad.",
         "I vardagsspråk uttrycker locker också lätt, utan ansträngning: Das schaffst du locker. Uppmaningen Bleib locker! betyder Ta det lugnt! eller Slappna av!",
         "Komparationen är locker, lockerer, am lockersten. Före ett substantiv böjs ordet: eine lockere Jacke."
       ],
@@ -44535,7 +44535,7 @@ const B1_WORDS = [
       ],
       "tip": [
         "Sei doch locker! uppmanar någon att slappna av och inte oroa sig.",
-        "Om kläder betyder locker ledig, löst sittande."
+        "När det gäller kläder betyder locker ledig, löst sittande."
       ],
       "important": [
         "Locker är något som inte är hårt åtdraget; lose är vanligen något som inte är fastsatt.",
@@ -47340,7 +47340,7 @@ const B1_WORDS = [
       "explanation": [
         "Huvudidé: nachgeben betyder att ge efter, ge med sig för påtryckningar eller en begäran. Partikeln nach- är skiljbar: er gibt nach. Former: gibt nach, gab nach, hat nachgegeben.",
         "Verbet följs av dativ: jemandem nachgeben (ge efter för någon), dem Druck nachgeben (ge efter för trycket), einem Wunsch nachgeben (ge efter för en önskan).",
-        "Om föremål och material betyder nachgeben att ge vika eller sjunka ihop under en belastning: Der Boden gibt unter dem Gewicht nach."
+        "När det gäller föremål och material betyder nachgeben att ge vika eller sjunka ihop under en belastning: Der Boden gibt unter dem Gewicht nach."
       ],
       "examples": [
         {
@@ -48809,7 +48809,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "nykter",
       "explanation": [
-        "Huvudidé: nüchtern är ett adjektiv med flera betydelser. Om en person betyder det nykter, som inte har druckit: Der Fahrer muss nüchtern sein. Inom medicinen betyder det fastande, på fastande mage: nüchtern zur Blutabnahme kommen.",
+        "Huvudidé: nüchtern är ett adjektiv med flera betydelser. När det gäller en person betyder det nykter, som inte har druckit: Der Fahrer muss nüchtern sein. Inom medicinen betyder det fastande, på fastande mage: nüchtern zur Blutabnahme kommen.",
         "I överförd betydelse betyder nüchtern sansad, känslolös, realistisk (eine nüchterne Analyse). Om ett rum eller en stil kan det betyda enkel, utan prakt.",
         "Komparationen är nüchtern, nüchterner, am nüchternsten."
       ],

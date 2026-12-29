@@ -22913,7 +22913,7 @@ const B1_WORDS = [
         {
           "word": "einschließen",
           "meaning": "inclure",
-          "example": "Der Preis schließt Frühstück ein. – Le petit-déjeuner est inclus dans le prix."
+          "example": "Der Preis schließt Frühstück ein. – Le petit déjeuner est inclus dans le prix."
         }
       ],
       "tip": [
@@ -54706,7 +54706,7 @@ const B1_WORDS = [
         },
         {
           "de": "Zum Frühstück gibt es geröstetes Brot.",
-          "lv": "Au petit-déjeuner, il y a du pain grillé."
+          "lv": "Au petit déjeuner, il y a du pain grillé."
         }
       ],
       "comparison": [

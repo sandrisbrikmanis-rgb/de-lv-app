@@ -1327,7 +1327,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "Anlam nesneye bağlıdır: yiyeceklerin ve bitkilerin üstü örtülür; sofra ise toplanır, çatının da kaplaması sökülür.",
+        "Anlam nesneye bağlıdır: Yiyeceklerin ve bitkilerin üstü örtülür; sofra ise toplanır, çatının da kaplaması sökülür.",
         "zudecken, birinin (yatakta) üstünü örttüğünde kullanılır."
       ],
       "important": [
@@ -2718,7 +2718,7 @@ const B1_WORDS = [
         "Zum Abschluss sunumlarda sık kullanılan bir ifadedir: son olarak."
       ],
       "important": [
-        "der Abschluss bir sözleşmeyle ya da eğitimle ilgili olabilir: anlamı bağlam belirler.",
+        "der Abschluss bir sözleşmeyle ya da eğitimle ilgili olabilir: Anlamı bağlam belirler.",
         "der Abschluss bir şeyin tamamlanmasını ya da sonuçlandırılmasını vurgular; düz anlamda son ise das Ende sözcüğüdür."
       ],
       "sectionAccents": {
@@ -2926,7 +2926,7 @@ const B1_WORDS = [
       ],
       "tip": [
         "Yolda ya da zamanda bir kesit: Streckenabschnitt, Lebensabschnitt.",
-        "Abschnitt, Absatz sözcüğünden daha geniştir: birkaç paragraf içerebilir."
+        "Abschnitt, Absatz sözcüğünden daha geniştir: Birkaç paragraf içerebilir."
       ],
       "important": [
         "der Abschnitt ile der Absatz aynı şey değildir: Abschnitt – bölüm, Absatz – paragraf.",
@@ -3163,7 +3163,7 @@ const B1_WORDS = [
         "Takside: Setzen Sie mich am Bahnhof ab – beni istasyonda indirin."
       ],
       "important": [
-        "absetzen çok anlamlı bir sözcüktür: anlamı nesne belirler (Rucksack, Minister, Medikament, Kosten).",
+        "absetzen çok anlamlı bir sözcüktür: Anlamı nesne belirler (Rucksack, Minister, Medikament, Kosten).",
         "ab- ön eki cümlede ayrılır: Ich setze dich vor der Schule ab."
       ],
       "sectionAccents": {
@@ -6217,7 +6217,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Ausstellen ayrılabilen bir fiildir: Das Amt stellt den Pass aus.",
-        "ausgeben (harcamak ya da yemek dağıtmak) ile karıştırma: o başka bir fiildir."
+        "ausgeben (harcamak ya da yemek dağıtmak) ile karıştırma: O başka bir fiildir."
       ],
       "sectionAccents": {
         "explanation": {
@@ -8435,7 +8435,7 @@ const B1_WORDS = [
         "Günlük dilde fark etmek için merken de kullanılabilir; merken ayrıca akılda tutmak demektir (sich merken)."
       ],
       "important": [
-        "Bemerken ayrılmayan bir fiildir: ortaç hat bemerkt olur, hat gebemerkt değil.",
+        "Bemerken ayrılmayan bir fiildir: Ortaç hat bemerkt olur, hat gebemerkt değil.",
         "merken (fark etmek; akılda tutmak) ile karıştırma — bemerken bir şeyin dikkat alanına girdiğini vurgular."
       ],
       "sectionAccents": {
@@ -8606,7 +8606,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Sich bemühen dönüşlüdür: ich bemühe mich.",
-        "Bemühen, versuchen fiilinden daha güçlüdür: emeği vurgular."
+        "Bemühen, versuchen fiilinden daha güçlüdür: Emeği vurgular."
       ],
       "sectionAccents": {
         "explanation": {
@@ -9428,7 +9428,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Sich beruhigen dönüşlüdür: ich beruhige mich.",
-        "Beruhigen ile sich beruhigen aynı şey değildir: fark, kimin sakinleştirildiğindedir."
+        "Beruhigen ile sich beruhigen aynı şey değildir: Fark, kimin sakinleştirildiğindedir."
       ],
       "sectionAccents": {
         "explanation": {
@@ -9823,7 +9823,7 @@ const B1_WORDS = [
         "beschließen'den sonra mastar zu ile kullanılır."
       ],
       "important": [
-        "beschließen'i schließen ile karıştırma: ikincisi kapatmak demektir.",
+        "beschließen'i schließen ile karıştırma: İkincisi kapatmak demektir.",
         "Toplu kararlar anlamında beschließen çoğu zaman kurumlar için kullanılır."
       ],
       "sectionAccents": {
@@ -10213,7 +10213,7 @@ const B1_WORDS = [
         "Besorgen çoğu zaman bir şeyi yalnızca kendin için değil, başka biri için satın aldığında ya da temin ettiğinde kullanılır."
       ],
       "important": [
-        "Besorgen, besorgt sein (endişeli olmak) ile aynı şey değildir: sıfat olan besorgt başka bir sözcüktür.",
+        "Besorgen, besorgt sein (endişeli olmak) ile aynı şey değildir: Sıfat olan besorgt başka bir sözcüktür.",
         "Besorgen ayrılamayan bir fiildir, Perfekt'te ge- almaz: hat besorgt (gesorgt başka bir fiilden — sorgen — gelir)."
       ],
       "sectionAccents": {
@@ -10813,7 +10813,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "Der Betrieb, das Unternehmen'den daha somuttur: bir fabrika ya da atölye de olabilir.",
+        "Der Betrieb, das Unternehmen'den daha somuttur: Bir fabrika ya da atölye de olabilir.",
         "außer Betrieb ifadesini asansörlerde ya da otomatlarda görürsün."
       ],
       "important": [
@@ -12141,7 +12141,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Çoğulu die Blöcke'dir, umlaut ile.",
-        "der Blog (internet günlüğü) ile karıştırma: yazılışları benzer, anlamları farklıdır."
+        "der Blog (internet günlüğü) ile karıştırma: Yazılışları benzer, anlamları farklıdır."
       ],
       "sectionAccents": {
         "explanation": {
@@ -12263,7 +12263,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "sadece • yalnızca",
       "explanation": [
-        "bloß sadece, yalnızca demektir: miktarın, değerin ya da nedenin küçük veya sınırlı olduğunu belirtir. Konuşma dilinde nur sözcüğüne yakındır.",
+        "bloß sadece, yalnızca demektir: Miktarın, değerin ya da nedenin küçük veya sınırlı olduğunu belirtir. Konuşma dilinde nur sözcüğüne yakındır.",
         "bloß ayrıca soruları ve uyarıları güçlendirir: Wie konnte das bloß passieren? (Bu nasıl olabildi ki?), Lass das bloß! (Sakın yapma!). Bu şekilde endişe ya da uyarı ifade eder.",
         "Sıfat olarak bloß çıplak demektir: mit bloßen Händen (çıplak ellerle). O zaman normal bir sıfat gibi çekimlenir."
       ],
@@ -12735,7 +12735,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Die Botschaft dişil bir isimdir.",
-        "das Konsulat (konsolosluk) ile karıştırma: o, belirli bir konsolosluk bölgesindeki vatandaşlara hizmet verir."
+        "das Konsulat (konsolosluk) ile karıştırma: O, belirli bir konsolosluk bölgesindeki vatandaşlara hizmet verir."
       ],
       "sectionAccents": {
         "explanation": {
@@ -13857,7 +13857,7 @@ const B1_WORDS = [
         "dagegen başta durursa şöyle denir: Dagegen ist…"
       ],
       "important": [
-        "Dagegen bağlaç değil, zarftır: cümlenin başındaysa fiil ikinci sıradadır.",
+        "Dagegen bağlaç değil, zarftır: Cümlenin başındaysa fiil ikinci sıradadır.",
         "Neye karşı olduğu sorulurken: Wogegen? Cevap: Dagegen."
       ],
       "sectionAccents": {
@@ -14027,7 +14027,7 @@ const B1_WORDS = [
         "daher'den sonra fiil ikinci sıradadır."
       ],
       "important": [
-        "Daher bağlaç değildir: ondan sonra fiil sona gitmez.",
+        "Daher bağlaç değildir: Ondan sonra fiil sona gitmez.",
         "daher daha seyrek olarak “oradan” anlamında da kullanılır."
       ],
       "sectionAccents": {
@@ -14159,7 +14159,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "oraya",
       "explanation": [
-        "dahin oraya, o yere demektir: daha önce sözü edilen bir yere doğru yönü gösterir. wohin? (nereye?) sorusuna cevap verir: Gehst du dahin? (Oraya mı gidiyorsun?)",
+        "dahin oraya, o yere demektir: Daha önce sözü edilen bir yere doğru yönü gösterir. wohin? (nereye?) sorusuna cevap verir: Gehst du dahin? (Oraya mı gidiyorsun?)",
         "Zaman anlamında da kullanılır: bis dahin (o zamana kadar): Bis dahin habe ich alles erledigt. Mecazi anlamda dahin sein, mahvolmuş, yok olmuş demektir: Das Geld ist dahin.",
         "dort'tan (orada; nerede?) farklı olarak dahin bir hareketi gösterir."
       ],
@@ -14944,7 +14944,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "aralarında • altında",
       "explanation": [
-        "darunter, da + unter birleşiminden oluşur ve “onun altında”, “onların arasında, bunlar arasında” ya da “bununla” anlamına gelebilir. B1 düzeyinde en sık “aralarında” anlamında kullanılır: bir bütün sayıldıktan sonra onun bir kısmı gelir – Es sind viele Gäste gekommen, darunter auch Kinder.",
+        "darunter, da + unter birleşiminden oluşur ve “onun altında”, “onların arasında, bunlar arasında” ya da “bununla” anlamına gelebilir. B1 düzeyinde en sık “aralarında” anlamında kullanılır: Bir bütün sayıldıktan sonra onun bir kısmı gelir – Es sind viele Gäste gekommen, darunter auch Kinder.",
         "Mekân anlamında darunter “onun altında” demektir: Im ersten Stock wohnt Frau Berg, darunter ist ein Laden. Was verstehst du darunter? ifadesinde “bundan ne anlıyorsun?” anlamına gelir. Sözcük çekimlenmeyen bir zarftır."
       ],
       "examples": [
@@ -17921,7 +17921,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "fark etmez • önemsiz",
       "explanation": [
-        "einerlei fark etmez, önemli değil demektir: hiçbir şeyi değiştirmez. Sözcük çekimlenmeyen bir sıfattır: Das ist mir einerlei. – Benim için fark etmez.",
+        "einerlei fark etmez, önemli değil demektir: Hiçbir şeyi değiştirmez. Sözcük çekimlenmeyen bir sıfattır: Das ist mir einerlei. – Benim için fark etmez.",
         "Sık yapılar: Es ist mir einerlei, ob/was/wie … ve einerlei, wo/was/wer … (nerede/ne/kim … olursa olsun). Konuşma dilinde daha çok egal kullanılır; einerlei ise kulağa biraz daha yazı diline özgü gelir."
       ],
       "examples": [
@@ -18504,7 +18504,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "akla gelmek • hatırlamak",
       "explanation": [
-        "einfallen akla gelmek demektir: aniden beliren bir düşünce, fikir ya da isim için kullanılır. Kişi Dativ ile belirtilir: Mir fällt der Name nicht ein. – İsim aklıma gelmiyor.",
+        "einfallen akla gelmek demektir: Aniden beliren bir düşünce, fikir ya da isim için kullanılır. Kişi Dativ ile belirtilir: Mir fällt der Name nicht ein. – İsim aklıma gelmiyor.",
         "Biçimleri: fällt ein, fiel ein, ist eingefallen (yardımcı fiil sein). Sık kullanılan ifadeler: Was fällt dir ein? (Ne cüretle?!), sich etwas einfallen lassen (bir şey düşünüp bulmak). Daha seyrek olarak einfallen “istila etmek” ya da “(ışık) içeri düşmek” anlamına da gelir."
       ],
       "examples": [
@@ -21465,7 +21465,7 @@ const B1_WORDS = [
         "Bir şeyi savunmak: sich für etwas einsetzen."
       ],
       "important": [
-        "Einsetzen, sich olmadan “savunmak” demek değildir: dönüşlü zamir olmadan kullanmak, yerleştirmek ya da atamak anlamına gelir.",
+        "Einsetzen, sich olmadan “savunmak” demek değildir: Dönüşlü zamir olmadan kullanmak, yerleştirmek ya da atamak anlamına gelir.",
         "einstellen (ayarlamak, işe almak) ile karıştırma."
       ],
       "sectionAccents": {
@@ -29374,7 +29374,7 @@ const B1_WORDS = [
       "translation": "alet • cihaz",
       "explanation": [
         "das Gerät, nötr bir isimdir; belirli bir iş için kullanılan cihaz, aygıt ya da alet demektir. Çoğulu: die Geräte.",
-        "Ev aletleri (Haushaltsgerät), elektronik eşyalar (ein elektrisches Gerät), spor aletleri (Turngerät) ve iş aletleri için kullanılır. Sözcük geneldir: cihazın belirli bir adı varsa (Waschmaschine, Handy), genellikle o ad kullanılır."
+        "Ev aletleri (Haushaltsgerät), elektronik eşyalar (ein elektrisches Gerät), spor aletleri (Turngerät) ve iş aletleri için kullanılır. Sözcük geneldir: Cihazın belirli bir adı varsa (Waschmaschine, Handy), genellikle o ad kullanılır."
       ],
       "examples": [
         {
@@ -29871,7 +29871,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Çoğul die Gesellschaften daha çok şirketler ve birlikler için kullanılır.",
-        "die Gemeinschaft ile karıştırma: o daha yakın bir gruptur (topluluk), Gesellschaft ise daha geniş bir kavramdır."
+        "die Gemeinschaft ile karıştırma: O daha yakın bir gruptur (topluluk), Gesellschaft ise daha geniş bir kavramdır."
       ],
       "sectionAccents": {
         "explanation": {
@@ -30157,7 +30157,7 @@ const B1_WORDS = [
         "gewinnen fiili (kazanmak, galip gelmek) der Gewinn ile akrabadır."
       ],
       "important": [
-        "der Gewinn (kâr) ile der Umsatz (ciro) sözcüklerini karıştırma: kâr, giderlerden sonra geriye kalandır.",
+        "der Gewinn (kâr) ile der Umsatz (ciro) sözcüklerini karıştırma: Kâr, giderlerden sonra geriye kalandır.",
         "Çoğulda -e eki vardır: die Gewinne."
       ],
       "sectionAccents": {
@@ -36726,7 +36726,7 @@ const B1_WORDS = [
         "Mecazi anlamda: Jünger der Kunst (sanat tutkunu)."
       ],
       "important": [
-        "der Jünger (mürit) ile jünger (daha genç) sözcüklerini karıştırma: büyük/küçük harf ve anlam farklıdır.",
+        "der Jünger (mürit) ile jünger (daha genç) sözcüklerini karıştırma: Büyük/küçük harf ve anlam farklıdır.",
         "Günümüz dilinde bir öğretmenin izleyicisi anlamında bu sözcük seyrek kullanılır; gündelik dilde daha çok der Schüler ya da der Anhänger tercih edilir."
       ],
       "sectionAccents": {
@@ -38724,7 +38724,7 @@ const B1_WORDS = [
         "Bir sayıdan önce knapp, o değere yakın ama ondan az demektir: knapp zehn Euro, on avrodan biraz az demektir."
       ],
       "important": [
-        "Knapp sadece 'az' demek değildir: neredeyse yetmediği sınırı gösterir.",
+        "Knapp sadece 'az' demek değildir: Neredeyse yetmediği sınırı gösterir.",
         "knapp ile çoğu zaman çok küçük bir fark anlatılır: knapp verloren – az farkla kaybedilmiş."
       ],
       "sectionAccents": {
@@ -40054,7 +40054,7 @@ const B1_WORDS = [
         "sich kreuzen (kesişmek) ile ankreuzen (çarpı ile işaretlemek) fiillerini karıştırma."
       ],
       "important": [
-        "Kreuzen ve ankreuzen farklı sözcüklerdir: ikincisinde ayrılabilen an ön eki vardır.",
+        "Kreuzen ve ankreuzen farklı sözcüklerdir: İkincisinde ayrılabilen an ön eki vardır.",
         "Perfekt zamanında genellikle hat gekreuzt kullanılır."
       ],
       "sectionAccents": {
@@ -40830,7 +40830,7 @@ const B1_WORDS = [
       ],
       "important": [
         "İşine son verilen kişi için Dativ (jemandem kündigen), şey için Akkusativ (etwas kündigen) kullanılır.",
-        "Kündigen sadece ayrılmak demek değildir: sözleşmeyi sona erdiren hukuki bir adımdır."
+        "Kündigen sadece ayrılmak demek değildir: Sözleşmeyi sona erdiren hukuki bir adımdır."
       ],
       "sectionAccents": {
         "explanation": {
@@ -43747,7 +43747,7 @@ const B1_WORDS = [
     "de": "Lebenslauf",
     "de_article": "der",
     "de_plural": "die Lebensläufe",
-    "lv": "özgeçmiş",
+    "lv": "öz geçmiş",
     "level": "B1"
   },
   {
@@ -44155,7 +44155,7 @@ const B1_WORDS = [
         "Sınavlarda Leistung çoğu zaman değerlendirilen performans demektir: Leistungskontrolle (bilgi yoklaması)."
       ],
       "important": [
-        "Die Leistung, das Ergebnis ile aynı şey değildir: ilki yapılan iş, ikincisi ortaya çıkan sonuçtur.",
+        "Die Leistung, das Ergebnis ile aynı şey değildir: İlki yapılan iş, ikincisi ortaya çıkan sonuçtur.",
         "Makinelerde Leistung güçtür (kW ya da PS), insanlarda ise performans ya da başarı."
       ],
       "sectionAccents": {
@@ -46944,7 +46944,7 @@ const B1_WORDS = [
       "translation": "sonra",
       "explanation": [
         "Temel anlam: nachdem, …dikten sonra anlamına gelen bir yan cümle bağlacıdır. Eylemi ana cümledeki eylemden önce gerçekleşmiş bir yan cümleyi başlatır. Yan cümlede fiil cümlenin sonunda yer alır.",
-        "Zamanların sırası: ana cümlede Präteritum varsa yan cümlede Plusquamperfekt kullanılır (Nachdem ich gegessen hatte, ging ich schlafen). Ana cümlede Präsens varsa yan cümlede Perfekt kullanılır (Nachdem sie angekommen ist, ruft sie an).",
+        "Zamanların sırası: Ana cümlede Präteritum varsa yan cümlede Plusquamperfekt kullanılır (Nachdem ich gegessen hatte, ging ich schlafen). Ana cümlede Präsens varsa yan cümlede Perfekt kullanılır (Nachdem sie angekommen ist, ruft sie an).",
         "je nachdem + soru sözcüğü kalıbı …e bağlı olarak, duruma göre demektir: Je nachdem, wie das Wetter ist, fahren wir los."
       ],
       "examples": [
@@ -46983,11 +46983,11 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "Sırayı aklında tut: önce nachdem ile verilen eylem olur, sonra diğer eylem.",
+        "Sırayı aklında tut: Önce nachdem ile verilen eylem olur, sonra diğer eylem.",
         "Cümle nachdem ile başlıyorsa, ana cümlede fiil virgülden hemen sonra gelir: Nachdem ich gegessen hatte, ging ich ..."
       ],
       "important": [
-        "Nachdem bir bağlaçtır, edat değildir: ardından fiili sonda olan tam bir yan cümle gelir.",
+        "Nachdem bir bağlaçtır, edat değildir: Ardından fiili sonda olan tam bir yan cümle gelir.",
         "Nachdem, seitdem (o zamandan beri) ya da nach (isimle birlikte: sonra) ile aynı değildir."
       ],
       "sectionAccents": {
@@ -47740,7 +47740,7 @@ const B1_WORDS = [
         "Ich neige dazu, ... ifadesi …me eğilimim var demektir: Ich neige dazu, zu viel zu reden."
       ],
       "important": [
-        "Neigen yalnızca eğilimli olmak demek değildir: doğrudan anlamda bir şeyi eğmektir.",
+        "Neigen yalnızca eğilimli olmak demek değildir: Doğrudan anlamda bir şeyi eğmektir.",
         "Doğru edat zu: neigen zu etwas."
       ],
       "sectionAccents": {
@@ -47921,7 +47921,7 @@ const B1_WORDS = [
         "Meslek seçiminde sık sık Neigung ve Begabung sözcükleri geçer: eğilim ve yetenek."
       ],
       "important": [
-        "Die Neigung yalnızca eğilim demek değildir: teknik anlamda eğimdir.",
+        "Die Neigung yalnızca eğilim demek değildir: Teknik anlamda eğimdir.",
         "Die Neigung dişildir."
       ],
       "sectionAccents": {
@@ -51753,7 +51753,7 @@ const B1_WORDS = [
       ],
       "important": [
         "die Probe ve die Prüfung sözcüklerini karıştırma: Prüfung resmî bir sınavdır, Probe ise sınama ya da prova.",
-        "Probe her zaman sınama diye çevrilemez: müzikte ve tiyatroda genellikle provadır."
+        "Probe her zaman sınama diye çevrilemez: Müzikte ve tiyatroda genellikle provadır."
       ],
       "sectionAccents": {
         "explanation": {
@@ -52227,7 +52227,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Çoğulu ä ile die Ränge olur, die Range değil.",
-        "Der Rang, der Rand (kenar) değildir: bunlar farklı sözcüklerdir."
+        "Der Rang, der Rand (kenar) değildir: Bunlar farklı sözcüklerdir."
       ],
       "sectionAccents": {
         "explanation": {
@@ -53811,7 +53811,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "tahriş etmek • kışkırtmak",
       "explanation": [
-        "reizen tahriş etmek demektir: bir şey cilde, gözlere, mukozaya ya da sinirlere etki eder ve rahatsızlık yaratır. Mecaz anlamda reizen cezbetmek, çekmek (Das Angebot reizt mich) ya da sinirlendirmek (Seine Worte reizen mich) anlamında da kullanılır.",
+        "reizen tahriş etmek demektir: Bir şey cilde, gözlere, mukozaya ya da sinirlere etki eder ve rahatsızlık yaratır. Mecaz anlamda reizen cezbetmek, çekmek (Das Angebot reizt mich) ya da sinirlendirmek (Seine Worte reizen mich) anlamında da kullanılır.",
         "Biçimleri: er reizt, reizte, hat gereizt. Fiil geçişlidir ve Akkusativ ister: jemanden oder etwas reizen.",
         "Ortaç gereizt sıfat olarak sinirli, gergin demektir: Er ist gereizt."
       ],
@@ -53854,7 +53854,7 @@ const B1_WORDS = [
         "Ayırt etmeyi öğren: gereizt bir ruh hâlidir, reizen ise bir eylem."
       ],
       "important": [
-        "reizen, reisen ya da reißen değildir: her birinin kendi anlamı vardır.",
+        "reizen, reisen ya da reißen değildir: Her birinin kendi anlamı vardır.",
         "jemanden reizen yapısında Akkusativ gelir: Das reizt mich, mir değil."
       ],
       "sectionAccents": {
@@ -55189,7 +55189,7 @@ const B1_WORDS = [
         "Bir şey bir şeye dayanıyorsa ruhen auf + Dat kullan."
       ],
       "important": [
-        "ruhen yalnızca uyumak demek değildir: durmak anlamı da vardır.",
+        "ruhen yalnızca uyumak demek değildir: Durmak anlamı da vardır.",
         "ruhen ile rufen (seslenmek) fiillerini karıştırma."
       ],
       "sectionAccents": {
@@ -55449,7 +55449,7 @@ const B1_WORDS = [
         "Gut gerüstet sein işe yarar bir ifadedir."
       ],
       "important": [
-        "rüsten, rüstig (yaşlı biri için: dinç, zinde) değildir: bunlar farklı sözcüklerdir.",
+        "rüsten, rüstig (yaşlı biri için: dinç, zinde) değildir: Bunlar farklı sözcüklerdir.",
         "Devlet bağlamında aufrüsten silahlanmak, abrüsten ise silahsızlanmak demektir."
       ],
       "sectionAccents": {
@@ -55642,7 +55642,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Die Saat dişil, der Samen ise erildir.",
-        "Die Saat, die Saite (tel) değildir: sözcükler birbirine benzer ama anlamları farklıdır."
+        "Die Saat, die Saite (tel) değildir: Sözcükler birbirine benzer ama anlamları farklıdır."
       ],
       "sectionAccents": {
         "explanation": {
@@ -58556,7 +58556,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "Borç için jemandem etwas schuldig sein kullanılır: kişi Dativ, tutar Akkusativ hâlinde.",
+        "Borç için jemandem etwas schuldig sein kullanılır: Kişi Dativ, tutar Akkusativ hâlinde.",
         "Günlük dilde suç sık sık schuld sein an etwas ile ifade edilir."
       ],
       "important": [
@@ -59033,7 +59033,7 @@ const B1_WORDS = [
         "Kararsızlık için schwanken zwischen + Dat kullanılır."
       ],
       "important": [
-        "schwanken düşmek (fallen) demek değildir: sallanmak ya da değişmek demektir.",
+        "schwanken düşmek (fallen) demek değildir: Sallanmak ya da değişmek demektir.",
         "schwanken ile schwenken (sallamak, döndürmek) fiillerini karıştırma."
       ],
       "sectionAccents": {
@@ -59262,7 +59262,7 @@ const B1_WORDS = [
       "explanation": [
         "schwindeln iki anlamı olan bir fiildir. mir ya da mich ile: Mir schwindelt – başım dönüyor. Eylemi yapan bir insansa: Er schwindelt – hile yapıyor, dolandırıcılık yapıyor ya da biraz yalan söylüyor.",
         "Biçimleri: er schwindelt, schwindelte, hat geschwindelt. Baş dönmesi anlamında fiil öznesizdir: Mir schwindelt ya da Mich schwindelt, daha seyrek Es schwindelt mir.",
-        "Hile anlamında konuşma diline ait bir sözcüktür: küçük bir hile ya da masum bir yalandır (bei der Steuererklärung schwindeln), ciddi bir suç değil."
+        "Hile anlamında konuşma diline ait bir sözcüktür: Küçük bir hile ya da masum bir yalandır (bei der Steuererklärung schwindeln), ciddi bir suç değil."
       ],
       "examples": [
         {
@@ -59305,7 +59305,7 @@ const B1_WORDS = [
       ],
       "tip": [
         "Anlam baş dönmesiyse Mir schwindelt (başım dönüyor) de, Ich schwindele değil.",
-        "Hile anlamında schwindeln, betrügen fiilinden daha hafiftir: küçük bir aldatmacadır, ciddi bir dolandırıcılık değil."
+        "Hile anlamında schwindeln, betrügen fiilinden daha hafiftir: Küçük bir aldatmacadır, ciddi bir dolandırıcılık değil."
       ],
       "important": [
         "mir/mich ile Schwindeln öznesiz bir yapıdır, Er schwindelt ise kişilidir.",
@@ -60922,7 +60922,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "ayrıca • ve de",
       "explanation": [
-        "sowie bir bağlaçtır. Ana anlamı ayrıca, ve de demektir: bir sözcük ya da ifade daha ekler, sık sık resmî metinlerde (Studenten sowie Lehrer). Sözcükleri bağlarken söz dizimini etkilemez.",
+        "sowie bir bağlaçtır. Ana anlamı ayrıca, ve de demektir: Bir sözcük ya da ifade daha ekler, sık sık resmî metinlerde (Studenten sowie Lehrer). Sözcükleri bağlarken söz dizimini etkilemez.",
         "İkinci anlamı, zaman bildiren yan cümlede olur olmaz, hemen ardından demektir: Sowie ich Zeit habe, rufe ich dich an. Bu durumda yan cümle bağlacıdır, fiil cümlenin sonuna gider ve yan cümle virgülle ayrılır.",
         "so wie (iki sözcük: gibi, … olduğu gibi) yapısından farklı olarak sowie bitişik yazılır; anlamı ekleme ya da zaman bildirir."
       ],
@@ -61195,7 +61195,7 @@ const B1_WORDS = [
       ],
       "important": [
         "die Spannung dişildir, das Spannung değil.",
-        "Spannung yalnızca olumsuz değildir: hoş bir heyecan da olabilir."
+        "Spannung yalnızca olumsuz değildir: Hoş bir heyecan da olabilir."
       ],
       "sectionAccents": {
         "explanation": {
@@ -62126,7 +62126,7 @@ const B1_WORDS = [
       ],
       "tip": [
         "Tıpta eine Spritze geben (iğne yapmak) ya da spritzen dersin.",
-        "Dikkat: tavada yağ sıçradığında Das Fett spritzt dersin."
+        "Dikkat: Tavada yağ sıçradığında Das Fett spritzt dersin."
       ],
       "important": [
         "spritzen bir sıvıyı bir şeyin üzerine püskürtmek anlamında belirtme hâli (Akkusativ) alır: Er spritzt die Pflanzen.",
@@ -62899,7 +62899,7 @@ const B1_WORDS = [
       ],
       "important": [
         "die Stellung ile die Stelle aynı şey değildir: Stelle iş ya da yer, Stellung ise pozisyon ya da görevdir.",
-        "Stellung çok anlamlı bir kelimedir: duruştan mı, pozisyondan mı, görevden mi yoksa tutumdan mı söz edildiğine dikkat et."
+        "Stellung çok anlamlı bir kelimedir: Duruştan mı, pozisyondan mı, görevden mi yoksa tutumdan mı söz edildiğine dikkat et."
       ],
       "sectionAccents": {
         "explanation": {
@@ -63329,7 +63329,7 @@ const B1_WORDS = [
       "explanation": [
         "stillen en sık bebeği emzirmek demektir: Die Mutter stillt ihr Baby. İkinci anlamı bir ihtiyacı gidermek ya da karşılamaktır: den Durst stillen (susuzluğu gidermek), den Hunger stillen (açlığı gidermek), die Neugier stillen (merakı gidermek), die Blutung stillen (kanamayı durdurmak).",
         "Çekimi: sie stillt, stillte, hat gestillt. Fiil geçişlidir ve belirtme hâli (Akkusativ) ister (neyi?): ein Baby stillen, den Durst stillen.",
-        "Fiil still (sessiz) sıfatından gelir: ilk anlamı “susturmak, yatıştırmak”."
+        "Fiil still (sessiz) sıfatından gelir: İlk anlamı “susturmak, yatıştırmak”."
       ],
       "examples": [
         {
@@ -63640,7 +63640,7 @@ const B1_WORDS = [
         "Auf etwas stoßen (bir şeyle karşılaşmak) sık kullanılan bir kalıptır; bir sorun ya da bilgi bulduğunda kullanılır."
       ],
       "important": [
-        "stoßen, schieben fiilinden daha güçlüdür: sürerek itmek sürekli bir harekettir, darbe ise kısadır.",
+        "stoßen, schieben fiilinden daha güçlüdür: Sürerek itmek sürekli bir harekettir, darbe ise kısadır.",
         "Geçmiş zaman biçimi stieß olur, stoßte değil."
       ],
       "sectionAccents": {
@@ -65705,7 +65705,7 @@ const B1_WORDS = [
       ],
       "tip": [
         "Tüple dalmak = mit dem Gerät tauchen; bunu yapan kişiye der Taucher denir.",
-        "Tauchen ile schwimmen eş anlamlı değildir: ilki suyun altında, ikincisi suyun yüzeyinde olur."
+        "Tauchen ile schwimmen eş anlamlı değildir: İlki suyun altında, ikincisi suyun yüzeyinde olur."
       ],
       "important": [
         "Perfekt'te sık sık hat getaucht kullanılır; hareket yönü belirtilince (ins Wasser) ist getaucht da mümkündür.",
@@ -66480,8 +66480,8 @@ const B1_WORDS = [
         },
         {
           "word": "der Untertitel",
-          "meaning": "alt başlık, altyazı",
-          "example": "Der Film hat deutsche Untertitel. – Filmin Almanca altyazısı var."
+          "meaning": "alt başlık, alt yazı",
+          "example": "Der Film hat deutsche Untertitel. – Filmin Almanca alt yazısı var."
         }
       ],
       "tip": [
@@ -68470,7 +68470,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "Übernehmen, übergeben kelimesinin karşıtıdır: biri devralır, öteki devreder.",
+        "Übernehmen, übergeben kelimesinin karşıtıdır: Biri devralır, öteki devreder.",
         "die Verantwortung übernehmen – sorumluluk üstlenmek denir."
       ],
       "important": [
@@ -68944,7 +68944,7 @@ const B1_WORDS = [
       "translation": "davranmak • etrafından dolaşmak",
       "explanation": [
         "umgehen mit, birine ya da bir şeye nasıl davranıldığını anlatır – bir insana davranmak ya da bir eşyayı, durumu, parayı kullanmak, idare etmek. Ayrılabilen fiildir: geht um, ging um, ist umgegangen. mit + Dativ ile: Er geht gut mit Kindern um.",
-        "Bir de ayrılmayan umgehen vardır (umgeht, umging, hat umgangen): etrafından dolaşmak, kaçınmak anlamındadır: Er umgeht das Problem. Bu fiilde vurgu -gehen üzerindedir ve fiil geçişlidir. der Umgang ismi ilişki, davranış biçimi demektir."
+        "Bir de ayrılmayan umgehen vardır (umgeht, umging, hat umgangen): Etrafından dolaşmak, kaçınmak anlamındadır: Er umgeht das Problem. Bu fiilde vurgu -gehen üzerindedir ve fiil geçişlidir. der Umgang ismi ilişki, davranış biçimi demektir."
       ],
       "examples": [
         {
@@ -70769,7 +70769,7 @@ const B1_WORDS = [
       ],
       "tip": [
         "Verbrennen (yakmak, yanıp kül olmak) brennen fiilinden (yanmak) daha güçlüdür.",
-        "Hat mı ist mi: biri bir şeyi yakıyorsa hat, bir şey kendiliğinden yanıyorsa ist kullan."
+        "Hat mı ist mi: Biri bir şeyi yakıyorsa hat, bir şey kendiliğinden yanıyorsa ist kullan."
       ],
       "important": [
         "Sich verbrennen sıcaktan ya da ateşten oluşan yanık için kullanılır; kaynar bir sıvıyla haşlanınca sich verbrühen denir.",
@@ -70945,7 +70945,7 @@ const B1_WORDS = [
       "translation": "bozmak • mahvetmek",
       "explanation": [
         "verderben bozmak ya da bozulmak demektir. Çekimi: verdirbt, verdarb, hat verdorben / ist verdorben. Biri bir şeyi bozuyorsa fiil geçişlidir ve hat kullanılır: Der Regen hat uns den Urlaub verdorben. Bir şey kendiliğinden bozuluyorsa (örneğin yiyecek) ist kullanılır: Die Milch ist verdorben.",
-        "Sık kullanılanlar: jemandem die Laune/den Spaß verderben (birinin keyfini/neşesini kaçırmak), sich den Magen verderben (midesini bozmak), verdorbenes Essen (bozulmuş yemek). Anlamı bağlam belirler: hem bir eşya hem de bir ruh hâli bozulabilir."
+        "Sık kullanılanlar: jemandem die Laune/den Spaß verderben (birinin keyfini/neşesini kaçırmak), sich den Magen verderben (midesini bozmak), verdorbenes Essen (bozulmuş yemek). Anlamı bağlam belirler: Hem bir eşya hem de bir ruh hâli bozulabilir."
       ],
       "examples": [
         {
@@ -70991,7 +70991,7 @@ const B1_WORDS = [
         "Bu fiilin Perfekt'te iki biçimi vardır: hat verdorben (biri bozdu) ve ist verdorben (kendiliğinden bozuldu)."
       ],
       "important": [
-        "Verderben, verändern demek değildir: ilkinin anlamı olumsuzdur (bozmak), ikincisi tarafsızdır (değiştirmek).",
+        "Verderben, verändern demek değildir: İlkinin anlamı olumsuzdur (bozmak), ikincisi tarafsızdır (değiştirmek).",
         "Verderben kuvvetli (düzensiz) bir fiildir: verdirbt, verdarb, verdorben."
       ],
       "sectionAccents": {
@@ -71222,7 +71222,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Verfolgen ayrılmaz: Er verfolgt den Dieb.",
-        "Verfolgt werden çoğu zaman zulme ya da kovuşturmaya uğramak demektir: bu, takip etmekle aynı şey değildir."
+        "Verfolgt werden çoğu zaman zulme ya da kovuşturmaya uğramak demektir: Bu, takip etmekle aynı şey değildir."
       ],
       "sectionAccents": {
         "explanation": {
@@ -71718,7 +71718,7 @@ const B1_WORDS = [
       "translation": "nakletmek • ertelemek",
       "explanation": [
         "verlegen (fiil) bir şeyi başka bir yere ya da zamana taşımak, nakletmek demektir: einen Termin verlegen. Çekimi: verlegt, verlegte, hat verlegt. Fiilden sonra Akkusativ gelir.",
-        "Diğer anlamları: döşemek (Kabel, Fliesen verlegen – kablo çekmek, fayans döşemek) ve bir şeyi bir yere koyup nereye koyduğunu unutmak (Ich habe die Brille verlegt). Dikkat: sıfat olan verlegen mahcup, utangaç demektir – aynı yazılan başka bir kelimedir."
+        "Diğer anlamları: döşemek (Kabel, Fliesen verlegen – kablo çekmek, fayans döşemek) ve bir şeyi bir yere koyup nereye koyduğunu unutmak (Ich habe die Brille verlegt). Dikkat: Sıfat olan verlegen mahcup, utangaç demektir – aynı yazılan başka bir kelimedir."
       ],
       "examples": [
         {
@@ -71765,7 +71765,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Fiil olan verlegen ile sıfat olan verlegen (mahcup) ayrı kelimelerdir.",
-        "Verlegen ile verlieren aynı şey değildir: ilkinde eşya bir yerdedir, ikincisinde kaybolmuştur."
+        "Verlegen ile verlieren aynı şey değildir: İlkinde eşya bir yerdedir, ikincisinde kaybolmuştur."
       ],
       "sectionAccents": {
         "explanation": {
@@ -71965,7 +71965,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "Verletzen, verwunden fiilinden daha geniştir: yalnızca savaştaki yaralanmayı değil, her türlü yaralanmayı anlatır.",
+        "Verletzen, verwunden fiilinden daha geniştir: Yalnızca savaştaki yaralanmayı değil, her türlü yaralanmayı anlatır.",
         "İsmi die Verletzung (yara, yaralanma; ihlal)."
       ],
       "important": [
@@ -73795,7 +73795,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "Vorziehen + Dativ bir karşılaştırmadır: seçilen şey Akkusativ'de, geride bırakılan şey Dativ'de durur.",
+        "Vorziehen + Dativ bir karşılaştırmadır: Seçilen şey Akkusativ'de, geride bırakılan şey Dativ'de durur.",
         "Kibar bir ricada: Ich würde es vorziehen, wenn … – … olursa tercih ederim."
       ],
       "important": [
@@ -74009,7 +74009,7 @@ const B1_WORDS = [
         "Karakola genellikle die Polizeiwache denir."
       ],
       "important": [
-        "Die Wache ve wachen birbiriyle ilişkilidir, ama farklı sözcüklerdir: biri isim, öteki fiil.",
+        "Die Wache ve wachen birbiriyle ilişkilidir, ama farklı sözcüklerdir: Biri isim, öteki fiil.",
         "Wache hem nöbetçinin kendisini hem de nöbet yerini anlatabilir."
       ],
       "sectionAccents": {
@@ -74835,7 +74835,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Çoğulda biçim değişmez: die Wechsel.",
-        "Der Wechsel ile der Wechselkurs aynı şey değildir: ilki değişim, ikincisi döviz kurudur."
+        "Der Wechsel ile der Wechselkurs aynı şey değildir: İlki değişim, ikincisi döviz kurudur."
       ],
       "sectionAccents": {
         "explanation": {
@@ -74999,7 +74999,7 @@ const B1_WORDS = [
       "translation": "ne",
       "explanation": [
         "weder … noch … iki parçalı bir bağlaçtır ve 'ne … ne …' demektir. İki ögeyi aynı anda olumsuzlar: Er hat weder Zeit noch Geld (ne zamanı ne parası var).",
-        "Cümlede olumsuzluk zaten vardır, bu yüzden kein ya da nicht kullanılmaz: Er hat weder keine Zeit noch ... yanlıştır. Sözcük dizimi normaldir: fiil ikinci sıradadır. weder … noch ile iki özne bağlanırsa fiil genellikle tekil olur: Weder er noch sie kommt."
+        "Cümlede olumsuzluk zaten vardır, bu yüzden kein ya da nicht kullanılmaz: Er hat weder keine Zeit noch ... yanlıştır. Sözcük dizimi normaldir: Fiil ikinci sıradadır. weder … noch ile iki özne bağlanırsa fiil genellikle tekil olur: Weder er noch sie kommt."
       ],
       "examples": [
         {
@@ -75046,7 +75046,7 @@ const B1_WORDS = [
       ],
       "important": [
         "weder … noch ile kein ya da nicht kullanılmaz – olumsuzluk zaten vardır.",
-        "Cümledeki sözcük dizimi değişmez: fiil normal yerinde kalır, örneğin ana cümlede ikinci sırada."
+        "Cümledeki sözcük dizimi değişmez: Fiil normal yerinde kalır, örneğin ana cümlede ikinci sırada."
       ],
       "sectionAccents": {
         "explanation": {
@@ -76370,7 +76370,7 @@ const B1_WORDS = [
         "İş ararken Zeugnis çoğu zaman işverenin senin çalışman hakkında verdiği referans belgesi demektir."
       ],
       "important": [
-        "Zeugnis ile diploma aynı şey değildir: diploma (das Diplom) bir yükseköğretim derecesidir, Zeugnis ise karne ya da referans belgesidir.",
+        "Zeugnis ile diploma aynı şey değildir: Diploma (das Diplom) bir yükseköğretim derecesidir, Zeugnis ise karne ya da referans belgesidir.",
         "Sözcük nötrdür: das Zeugnis, die Zeugnis değil."
       ],
       "sectionAccents": {
@@ -76884,7 +76884,7 @@ const B1_WORDS = [
         "Mum, sigara ya da kamp ateşi söz konusuysa anzünden fiilini seç, çünkü zünden daha çok teknik ve patlayıcı maddelerle ilgilidir."
       ],
       "important": [
-        "entzünden ile karıştırma: bu fiil tutuşmak (Heu entzündete sich) ya da iltihaplanmak (Die Wunde ist entzündet) demektir.",
+        "entzünden ile karıştırma: Bu fiil tutuşmak (Heu entzündete sich) ya da iltihaplanmak (Die Wunde ist entzündet) demektir.",
         "Zünden ile brennen (yanmak) aynı şey değildir: zünden yanmayı başlatmaktır."
       ],
       "sectionAccents": {
@@ -77411,7 +77411,7 @@ const B1_WORDS = [
         "Meslek sorusunda sık sık von Beruf kullanılır: Was bist du von Beruf?"
       ],
       "important": [
-        "Ich bin Lehrer, Ich bin ein Lehrer değil: meslek adları (Lehrer, Arzt) genellikle artikelsiz kullanılır.",
+        "Ich bin Lehrer, Ich bin ein Lehrer değil: Meslek adları (Lehrer, Arzt) genellikle artikelsiz kullanılır.",
         "Beruf ile Arbeit ya da Job aynı şey değildir: Beruf meslektir, somut bir iş değil."
       ],
       "sectionAccents": {
@@ -77637,7 +77637,7 @@ const B1_WORDS = [
       "explanation": [
         "die Steuer dişil bir isimdir; vatandaşların ve şirketlerin devlete ödediği vergi demektir. Çoğunlukla çoğul kullanılır: die Steuern.",
         "Sık kullanılan ifadeler: Steuern zahlen (vergileri ödemek), Steuern sparen, Steuern hinterziehen (vergi kaçırmak), die Steuererklärung (vergi beyannamesi), die Einkommensteuer (gelir vergisi).",
-        "Dikkat: aynı yazılışlı das Steuer, arabanın direksiyonu ya da geminin dümeni demektir; burada söz konusu olan, die artikelini alan vergidir."
+        "Dikkat: Aynı yazılışlı das Steuer, arabanın direksiyonu ya da geminin dümeni demektir; burada söz konusu olan, die artikelini alan vergidir."
       ],
       "examples": [
         {
@@ -77679,7 +77679,7 @@ const B1_WORDS = [
         "Almanya'da vergi iadesi almadan önce çoğu zaman Steuererklärung doldurmak gerekir."
       ],
       "important": [
-        "Die Steuer (vergi) ile das Steuer (direksiyon) farklı sözcüklerdir: artikelleri de anlamları da farklıdır.",
+        "Die Steuer (vergi) ile das Steuer (direksiyon) farklı sözcüklerdir: Artikelleri de anlamları da farklıdır.",
         "Vergi zahlen ya da entrichten ile ödenir; Steuern bezahlen de doğrudur."
       ],
       "sectionAccents": {
@@ -78256,7 +78256,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Bağlaç olarak da, Warum? sorusuna cevap vermez; kısa bir cevapta Weil … denir, Da … değil.",
-        "Burada da, 'orada' anlamındaki zarf değildir: bağlaç olduğu için fiil cümlenin sonuna gider."
+        "Burada da, 'orada' anlamındaki zarf değildir: Bağlaç olduğu için fiil cümlenin sonuna gider."
       ],
       "sectionAccents": {
         "explanation": {
@@ -78392,7 +78392,7 @@ const B1_WORDS = [
       "translation": "her ne kadar • gerçi",
       "explanation": [
         "obwohl karşıtlık bildiren bir yan cümle bağlacıdır ve 'rağmen', 'her ne kadar … de' anlamı taşır. Beklenmedik ama yine de gerçekleşen bir şeyi gösterir.",
-        "Sözcük dizimi: fiil yan cümlenin sonundadır: Obwohl es regnet, gehen wir spazieren. Obwohl'lu cümle önce gelirse ana cümlede fiil virgülden hemen sonra gelir.",
+        "Sözcük dizimi: Fiil yan cümlenin sonundadır: Obwohl es regnet, gehen wir spazieren. Obwohl'lu cümle önce gelirse ana cümlede fiil virgülden hemen sonra gelir.",
         "obwohl bağlacından sonra haber kipi kullanılır (obwohl er müde ist). Benzer şekilde obgleich ve obschon da kullanılır, ama bunlar daha resmî duyulur."
       ],
       "examples": [
@@ -78581,7 +78581,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "yine de • buna rağmen",
       "explanation": [
-        "trotzdem bir zarftır ve 'yine de', 'buna rağmen' demektir: bir şey, daha önce söylenene rağmen gerçekleşir.",
+        "trotzdem bir zarftır ve 'yine de', 'buna rağmen' demektir: Bir şey, daha önce söylenene rağmen gerçekleşir.",
         "Sözcük dizimi: trotzdem cümlenin ilk sırasında ya da ortasında durur, fiil ikinci sıradadır: Es regnet. Trotzdem gehen wir spazieren. Trotzdem başta ise fiil hemen ardından gelir.",
         "Trotzdem bir yan cümle bağlacı değildir, bu yüzden fiil cümlenin sonuna gitmez."
       ],
@@ -78768,7 +78768,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "yerine",
       "explanation": [
-        "anstatt … zu (ya da statt … zu) bir mastar grubu başlatır ve '… yerine' demektir: beklenebilecek başka bir eylem yerine bu eylem gerçekleşir.",
+        "anstatt … zu (ya da statt … zu) bir mastar grubu başlatır ve '… yerine' demektir: Beklenebilecek başka bir eylem yerine bu eylem gerçekleşir.",
         "Yapısı: anstatt + (tümleçler) + zu + mastar: Er spielt, anstatt zu lernen. Ayrılabilen ön ekli fiillerde zu fiilin içine girer: anstatt aufzuräumen. Mastar grubu virgülle ayrılır.",
         "İki cümlede de eylemi yapan aynı kişiyse anstatt … zu kullanılır. Eylemi yapanlar farklıysa anstatt dass + tam cümle kullanılmalıdır."
       ],
@@ -78812,7 +78812,7 @@ const B1_WORDS = [
         "Statt … zu aynı anlamdadır ve biraz daha sade duyulur; iki biçim de doğrudur."
       ],
       "important": [
-        "Dikkat: eylemi yapan kişi değişiyorsa anstatt dass kullanılır: Anstatt dass er hilft, schaut sie zu.",
+        "Dikkat: Eylemi yapan kişi değişiyorsa anstatt dass kullanılır: Anstatt dass er hilft, schaut sie zu.",
         "Genitiv alan anstatt/statt edatıyla (statt des Buches) karıştırma; bu edat '… yerine' demektir."
       ],
       "sectionAccents": {
@@ -78966,7 +78966,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "olmadan",
       "explanation": [
-        "ohne … zu bir mastar grubu başlatır ve bir eylemin başka bir eylem olmadan gerçekleştiğini gösterir: hiçbir şey söylemeden çekip gider. Türkçeye çoğu zaman -meden/-madan ekiyle çevrilir: söylemeden, ödemeden.",
+        "ohne … zu bir mastar grubu başlatır ve bir eylemin başka bir eylem olmadan gerçekleştiğini gösterir: Hiçbir şey söylemeden çekip gider. Türkçeye çoğu zaman -meden/-madan ekiyle çevrilir: söylemeden, ödemeden.",
         "Yapısı: ohne + (tümleçler) + zu + mastar: Er ging, ohne zu grüßen. Ayrılabilen ön ekli fiillerde zu fiilin içine girer: ohne aufzuschauen. Mastar grubu virgülle ayrılır.",
         "İki cümlede de eylemi yapan aynı olmalıdır. Eylemi yapanlar farklıysa ohne dass + tam cümle kullanılır."
       ],
@@ -79006,7 +79006,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "Eylemi yapanı kontrol et: değişiyorsa ohne dass kullan: Ohne dass sie es merkt, nimmt er das Buch.",
+        "Eylemi yapanı kontrol et: Değişiyorsa ohne dass kullan: Ohne dass sie es merkt, nimmt er das Buch.",
         "Fiil yoksa basit edatı kullanabilirsin: ohne Mantel (paltosuz)."
       ],
       "important": [
@@ -79514,11 +79514,11 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "n-çekimini unutma: yalın hâl dışındaki bütün hâllerde sözcüğe -n eklenir: Ich sehe den Erben.",
+        "n-çekimini unutma: Yalın hâl dışındaki bütün hâllerde sözcüğe -n eklenir: Ich sehe den Erben.",
         "Dişil biçim: die Erbin, çoğulu die Erbinnen."
       ],
       "important": [
-        "Der Erbe (mirasçı) ile das Erbe (miras) artikelle ayrılır: bunları karıştırma.",
+        "Der Erbe (mirasçı) ile das Erbe (miras) artikelle ayrılır: Bunları karıştırma.",
         "Akkusativ, Dativ ve Genitiv'de her zaman -n vardır: den Erben, dem Erben (den Erbe değil)."
       ],
       "sectionAccents": {
@@ -80614,7 +80614,7 @@ const B1_WORDS = [
       "explanation": [
         "der Trotz eril bir isimdir; inat ya da inatçılık demektir: insanın, çoğu zaman bir çocuğun, boyun eğmek istemeyerek gösterdiği içsel direnç.",
         "Sözcük genellikle yalnızca tekil kullanılır: der Trotz, des Trotzes. Sık kullanılan ifadeler: aus Trotz (inadına), jemandem zum Trotz (birine inat), die Trotzphase (çocuk gelişiminde inat dönemi).",
-        "Dikkat: artikelsiz ve küçük harfle yazılan trotz, '-e rağmen' anlamında bir edattır. İsim der Trotz büyük harfle ve artikelle yazılır."
+        "Dikkat: Artikelsiz ve küçük harfle yazılan trotz, '-e rağmen' anlamında bir edattır. İsim der Trotz büyük harfle ve artikelle yazılır."
       ],
       "examples": [
         {
@@ -80802,7 +80802,7 @@ const B1_WORDS = [
       "explanation": [
         "trotz bir edattır; '-e rağmen' demektir ve eylemi durduramayan bir engeli gösterir. Ardından Genitiv gelir: trotz des Regens.",
         "Günlük dilde sık sık Dativ de duyulur (trotz dem Regen), ama yazı dilinde doğru olan Genitiv'dir. Çoğulda: trotz aller Warnungen.",
-        "Dikkat: isim der Trotz inat demektir ve büyük harfle yazılır; edat trotz küçük harfle yazılır (cümle başında büyük harfle)."
+        "Dikkat: İsim der Trotz inat demektir ve büyük harfle yazılır; edat trotz küçük harfle yazılır (cümle başında büyük harfle)."
       ],
       "examples": [
         {
@@ -80844,7 +80844,7 @@ const B1_WORDS = [
         "Ardından tam bir cümle geliyorsa obwohl ya da trotzdem kullan."
       ],
       "important": [
-        "Trotz bir edattır, bağlaç değildir: ardından bir cümle değil, bir isim gelir (trotz des Regens).",
+        "Trotz bir edattır, bağlaç değildir: Ardından bir cümle değil, bir isim gelir (trotz des Regens).",
         "Trotz ile trotzdem aynı şey değildir: trotzdem cümlede tek başına, bir zarf olarak durur."
       ],
       "sectionAccents": {

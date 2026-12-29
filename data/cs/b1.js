@@ -14761,7 +14761,7 @@ const B1_WORDS = [
       "translation": "Reprezentovat",
       "explanation": [
         "Hlavní myšlenka: darstellen znamená znázornit, zobrazit nebo ztvárnit; ve širším smyslu také reprezentovat, tedy představovat. Něco (graf, obraz, text) znázorňuje věc, nebo herec ztvárňuje roli. Přeneseně etwas stellt ein Problem dar – něco představuje problém, je problémem.",
-        "Sloveso s odlučitelnou předponou: er stellt … dar, stellte … dar, hat … dargestellt. Následuje akuzativ: Die Grafik stellt die Zahlen dar. Nezaměňuj se sich vorstellen (představit si; představit se)."
+        "Sloveso s odlučitelnou předponou: er stellt … dar, stellte … dar, hat … dargestellt. Následuje akuzativ: Die Grafik stellt die Zahlen dar. Nezaměňuj darstellen se sich vorstellen (představit si; představit se)."
       ],
       "examples": [
         {
@@ -15016,7 +15016,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Darunter se vztahuje na již zmíněný celek (osoby nebo věci); chceš-li zdůraznit konkrétní osoby, můžeš použít i unter ihnen.",
-        "Nezaměňuj s darum (proto) a darin (v tom)."
+        "Nezaměňuj ho s darum (proto) a darin (v tom)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -15239,7 +15239,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Sich decken mit znamená „shodovat se s“: Das deckt sich mit meiner Erfahrung.",
-        "Nezaměňuj s Decke (deka; strop) – to je podstatné jméno."
+        "Nezaměňuj ho s Decke (deka; strop) – to je podstatné jméno."
       ],
       "sectionAccents": {
         "explanation": {
@@ -15549,7 +15549,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Dienen vyžaduje dativ, ne akuzativ: Das dient dem Zweck.",
-        "Nezaměňuj s bedienen (obsluhovat) – to vyžaduje akuzativ."
+        "Nezaměňuj ho s bedienen (obsluhovat) – to vyžaduje akuzativ."
       ],
       "sectionAccents": {
         "explanation": {
@@ -16116,7 +16116,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Druck ve významu tlak a Druck ve významu tisk tvoří různá množná čísla: Drücke a Drucke.",
-        "Der Druck je rodu mužského; nezaměňuj se slovesem drücken."
+        "Der Druck je rodu mužského; nezaměňuj ho se slovesem drücken."
       ],
       "sectionAccents": {
         "explanation": {
@@ -16574,7 +16574,7 @@ const B1_WORDS = [
         "V češtině mu odpovídají slovesa provést, uskutečnit, zorganizovat."
       ],
       "important": [
-        "Nezaměňuj s durch… führen (vést skrz): Er führt uns durch die Stadt – to je jiné sloveso.",
+        "Nezaměňuj ho s durch… führen (vést skrz): Er führt uns durch die Stadt – to je jiné sloveso.",
         "V pasivu zůstává předpona pohromadě: wird durchgeführt."
       ],
       "sectionAccents": {
@@ -17115,7 +17115,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Eigen stojí obvykle před podstatným jménem; příslovce „sám“ je selbst nebo selber.",
-        "Nezaměňuj s eigentlich (vlastně) a eigenartig (zvláštní)."
+        "Nezaměňuj ho s eigentlich (vlastně) a eigenartig (zvláštní)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -19139,7 +19139,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Einfügen vyžaduje akuzativ: etwas einfügen.",
-        "Nezaměňuj s einführen (zavést) – jsou to různá slovesa."
+        "Nezaměňuj ho s einführen (zavést) – jsou to různá slovesa."
       ],
       "sectionAccents": {
         "explanation": {
@@ -19547,7 +19547,7 @@ const B1_WORDS = [
       ],
       "important": [
         "S genitivem znamená „zavedení“, s in + akuzativ „úvod do tématu“.",
-        "Nezaměňuj s Einfuhr – dovoz."
+        "Nezaměňuj ho s Einfuhr – dovoz."
       ],
       "sectionAccents": {
         "explanation": {
@@ -19696,7 +19696,7 @@ const B1_WORDS = [
       "translation": "Zvyknout si",
       "explanation": [
         "Hlavní myšlenka: sich eingewöhnen znamená zvyknout si na nové místo, prostředí nebo situaci – například v novém městě, v práci nebo ve škole. Je to proces, při kterém se cítíš stále pohodlněji.",
-        "Zvratné sloveso s odlučitelnou předponou: ich gewöhne mich ein, gewöhnte mich ein, habe mich eingewöhnt. Místo se obvykle uvádí předložkou in + dativ: sich in der Stadt eingewöhnen. Nezaměňuj se sich gewöhnen an + akuzativ (zvyknout si na něco)."
+        "Zvratné sloveso s odlučitelnou předponou: ich gewöhne mich ein, gewöhnte mich ein, habe mich eingewöhnt. Místo se obvykle uvádí předložkou in + dativ: sich in der Stadt eingewöhnen. Nezaměňuj toto sloveso se sich gewöhnen an + akuzativ (zvyknout si na něco)."
       ],
       "examples": [
         {
@@ -19961,7 +19961,7 @@ const B1_WORDS = [
         "S nicht: nicht einhalten – nedodržet."
       ],
       "important": [
-        "Nezaměňuj s enthalten (obsahovat) – slova znějí podobně.",
+        "Nezaměňuj ho s enthalten (obsahovat) – slova znějí podobně.",
         "Předpona ein se v přítomném čase odlučuje: Er hält die Regeln ein."
       ],
       "sectionAccents": {
@@ -20945,7 +20945,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Einholen regionálně v hovorové řeči znamená také einkaufen (nakupovat).",
-        "Nezaměňuj s überholen (předjet): einholen – dohnat, überholen – předjet."
+        "Nezaměňuj ho s überholen (předjet): einholen – dohnat, überholen – předjet."
       ],
       "sectionAccents": {
         "explanation": {
@@ -21483,7 +21483,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Bez zvratného zájmena einsetzen neznamená „zasadit se“, ale používat, nasadit, vložit nebo jmenovat.",
-        "Nezaměňuj s einstellen (nastavit, přijmout do práce)."
+        "Nezaměňuj ho s einstellen (nastavit, přijmout do práce)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -23542,7 +23542,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Entsprechen vyžaduje dativ, ne akuzativ.",
-        "Nezaměňuj s antworten (odpovědět) – entsprechen neznamená „odpovědět“."
+        "Nezaměňuj ho s antworten (odpovědět) – entsprechen neznamená „odpovědět“."
       ],
       "sectionAccents": {
         "explanation": {
@@ -26202,7 +26202,7 @@ const B1_WORDS = [
         "Používá se, když jde o závěr nebo fakt, který někdo pozoroval nebo ověřil."
       ],
       "important": [
-        "Nezaměňuj s festlegen (určit): feststellen neznamená něco sám rozhodnout, ale konstatovat již existující fakt.",
+        "Nezaměňuj ho s festlegen (určit): feststellen neznamená něco sám rozhodnout, ale konstatovat již existující fakt.",
         "Ve vedlejší větě po dass je sloveso na konci: …, dass der Schlüssel fehlt."
       ],
       "sectionAccents": {
@@ -27013,7 +27013,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "Předpona fort- se odlučuje: Er fährt fort. Nezaměňuj s fortsetzen — to vyžaduje akuzativ: das Gespräch fortsetzen.",
+        "Předpona fort- se odlučuje: Er fährt fort. Nezaměňuj fortfahren s fortsetzen — to vyžaduje akuzativ: das Gespräch fortsetzen.",
         "Chceš-li to říct jednoduše, použij weitermachen."
       ],
       "important": [
@@ -28078,7 +28078,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Das Gebiet je středního rodu, ačkoli české „oblast“ je ženského rodu — pozor na rod.",
-        "Nezaměňuj s das Gebäude (budova): Gebiet a Gebäude vypadají podobně."
+        "Nezaměňuj ho s das Gebäude (budova): Gebiet a Gebäude vypadají podobně."
       ],
       "sectionAccents": {
         "explanation": {
@@ -29428,7 +29428,7 @@ const B1_WORDS = [
         "Das Gerät je obecné slovo — používá se, když přesný název zařízení neznáš nebo ho nepotřebuješ."
       ],
       "important": [
-        "Nezaměňuj s das Gebäude (budova) a das Gebiet (obor, oblast).",
+        "Nezaměňuj ho s das Gebäude (budova) a das Gebiet (obor, oblast).",
         "V množném čísle se přidává koncovka -e: das Gerät – die Geräte."
       ],
       "sectionAccents": {
@@ -29881,7 +29881,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Množné číslo die Gesellschaften se týká hlavně podniků a sdružení.",
-        "Nezaměňuj s die Gemeinschaft: to je užší skupina (společenství), Gesellschaft je širší pojem."
+        "Nezaměňuj ho s die Gemeinschaft: to je užší skupina (společenství), Gesellschaft je širší pojem."
       ],
       "sectionAccents": {
         "explanation": {
@@ -30774,7 +30774,7 @@ const B1_WORDS = [
         "V množném čísle se nemění: das Gitter – die Gitter."
       ],
       "important": [
-        "Nezaměňuj s das Gatter (plotová branka, vrátka) — to je něco jiného.",
+        "Nezaměňuj ho s das Gatter (plotová branka, vrátka) — to je něco jiného.",
         "Po hinter se zde v množném čísle používá dativ: hinter Gittern."
       ],
       "sectionAccents": {
@@ -31286,7 +31286,7 @@ const B1_WORDS = [
       ],
       "important": [
         "V množném čísle má koncovku -e: die Griffe.",
-        "Nezaměňuj s der Handgriff (hmat, pohyb rukou)."
+        "Nezaměňuj ho s der Handgriff (hmat, pohyb rukou)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -32149,7 +32149,7 @@ const B1_WORDS = [
         "V záporu a ironicky: keinen Handgriff tun (nehnout ani prstem)."
       ],
       "important": [
-        "Nezaměňuj s der Griff (rukojeť, stisk) — Handgriff zdůrazňuje pohyb ruky nebo postup.",
+        "Nezaměňuj ho s der Griff (rukojeť, stisk) — Handgriff zdůrazňuje pohyb ruky nebo postup.",
         "Častěji se používá v množném čísle."
       ],
       "sectionAccents": {
@@ -33513,7 +33513,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Pomocné sloveso v perfektu je sein: ist hinausgegangen.",
-        "Nezaměňuj s ausgehen (jít se bavit) — to má jiný význam."
+        "Nezaměňuj ho s ausgehen (jít se bavit) — to má jiný význam."
       ],
       "sectionAccents": {
         "explanation": {
@@ -35964,7 +35964,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Zvratné sich irren znamená hlavně „mýlit se v úsudku, splést se“; pro „udělat chybu“ (např. v úkolu) se obvykle říká Fehler machen.",
-        "Nezaměňuj s der Irrtum (omyl, mylná představa) — to je podstatné jméno."
+        "Nezaměňuj ho s der Irrtum (omyl, mylná představa) — to je podstatné jméno."
       ],
       "sectionAccents": {
         "explanation": {
@@ -36998,7 +36998,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Slovo der Kader nemá zvláštní koncovku množného čísla: die Kader.",
-        "Nezaměňuj s der Kadett (kadet) — to je jiné slovo."
+        "Nezaměňuj ho s der Kadett (kadet) — to je jiné slovo."
       ],
       "sectionAccents": {
         "explanation": {
@@ -53025,7 +53025,7 @@ const B1_WORDS = [
       "explanation": [
         "Hlavní myšlenka: der Rausch je podstatné jméno mužského rodu a označuje opojení, tedy stav, kdy je člověk pod vlivem alkoholu nebo drog. V přeneseném smyslu je to i silná euforie nebo nadšení.",
         "Množné číslo je die Räusche, ale používá se zřídka. Časté: im Rausch (v opojení), seinen Rausch ausschlafen (vyspat opici), der Rausch der Geschwindigkeit (opojení rychlostí).",
-        "Nezaměňuj s der Rauch (kouř): Rausch se píše se -sch, Rauch bez s."
+        "Nezaměňuj ho s der Rauch (kouř): Rausch se píše se -sch, Rauch bez s."
       ],
       "examples": [
         {
@@ -57784,7 +57784,7 @@ const B1_WORDS = [
         }
       ],
       "tip": [
-        "Chleba se maže: schmieren nebo streichen; techniku – schmieren (mazivem).",
+        "Chléb se maže: schmieren nebo streichen; techniku – schmieren (mazivem).",
         "Frázi wie geschmiert se nauč jako idiom."
       ],
       "important": [
@@ -60742,7 +60742,7 @@ const B1_WORDS = [
       "explanation": [
         "Hlavní myšlenka: sich sorgen znamená dělat si starosti, obávat se o někoho nebo o něco, co považujeme za ohrožené nebo problematické. Je to zvratné sloveso.",
         "Tvary: er sorgt sich, sorgte sich, hat sich gesorgt. Obvykle s um + akuzativ: sich um jemanden/etwas sorgen. V běžné řeči se často říká sich Sorgen machen – také dělat si starosti.",
-        "Nezaměňuj se sorgen für (starat se, postarat se): Sie sorgt für ihre Eltern znamená, že se stará o své rodiče."
+        "Nezaměňuj ho se sorgen für (starat se, postarat se): Sie sorgt für ihre Eltern znamená, že se stará o své rodiče."
       ],
       "examples": [
         {
@@ -61677,7 +61677,7 @@ const B1_WORDS = [
       ],
       "important": [
         "sperren je pravidelné sloveso: sperrte, gesperrt.",
-        "Nezaměňuj se slovem der Sperrmüll (objemný odpad)."
+        "Nezaměňuj ho se slovem der Sperrmüll (objemný odpad)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -64731,7 +64731,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "Scéna",
       "explanation": [
-        "Hlavní myšlenka: die Szene je podstatné jméno ženského rodu a znamená scéna – krátký úsek filmu, divadelní hry nebo knihy, ale také místo, kde se něco odehrává. Množné číslo: die Szenen.",
+        "Hlavní myšlenka: die Szene je podstatné jméno ženského rodu a znamená scénu – krátký úsek filmu, divadelní hry nebo knihy, ale také místo, kde se něco odehrává. Množné číslo: die Szenen.",
         "V přeneseném významu eine Szene machen znamená udělat scénu, tedy vyvolat skandál nebo hysterický výstup: Sie machte ihm eine Szene. Slovo se používá i pro určité společenské prostředí (například die Musikszene – hudební scéna)."
       ],
       "examples": [

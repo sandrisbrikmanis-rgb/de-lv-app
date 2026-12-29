@@ -2424,7 +2424,7 @@ const A1_WORDS = [
         },
         {
           "de": "Abends bade ich gern in der Wanne.",
-          "lv": "Τα βράδια μου αρέσει να κάνω μπάνιο στην μπανιέρα."
+          "lv": "Τα βράδια μού αρέσει να κάνω μπάνιο στην μπανιέρα."
         },
         {
           "de": "Sie badet das Baby.",

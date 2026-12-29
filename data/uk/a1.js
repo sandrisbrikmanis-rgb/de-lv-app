@@ -10198,7 +10198,7 @@ const A1_WORDS = [
         },
         {
           "de": "Wir besuchen am Sonntag unsere Großeltern.",
-          "lv": "У неділю ми відвідуємо наших дідуся й бабусю."
+          "lv": "У неділю ми відвідуємо своїх дідуся й бабусю."
         },
         {
           "de": "Hast du noch Großeltern?",

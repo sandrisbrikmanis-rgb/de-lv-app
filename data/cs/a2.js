@@ -14912,7 +14912,7 @@ const A2_WORDS = [
         "Zvratně: sich drehen = točit se; sich umdrehen = otočit se."
       ],
       "important": [
-        "Nezaměňuj s wenden (obrátit, převrátit)."
+        "Nezaměňuj ho s wenden (obrátit, převrátit)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -15104,7 +15104,7 @@ const A2_WORDS = [
         "Na dveřích: Drücken = tlačit (od sebe), Ziehen = táhnout (k sobě)."
       ],
       "important": [
-        "Nezaměňuj s schieben (posouvat, tlačit před sebou) a ziehen (táhnout)."
+        "Nezaměňuj ho s schieben (posouvat, tlačit před sebou) a ziehen (táhnout)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -17293,7 +17293,7 @@ const A2_WORDS = [
         "Pochází-li zpráva od někoho, řekni etwas von jemandem erfahren: Ich habe es von Anna erfahren."
       ],
       "important": [
-        "Nezaměňuj s fahren (jet); erfahren v tomto významu neznamená pohyb."
+        "Nezaměňuj ho s fahren (jet); erfahren v tomto významu neznamená pohyb."
       ],
       "sectionAccents": {
         "explanation": {
@@ -18566,7 +18566,7 @@ const A2_WORDS = [
         {
           "word": "hart",
           "meaning": "tvrdý, těžký",
-          "example": "Das Brot ist hart. – Chleba je tvrdý."
+          "example": "Das Brot ist hart. – Chléb je tvrdý."
         },
         {
           "word": "flüssig",
@@ -24292,7 +24292,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Kaum už nese zápor, proto se s nicht obvykle nepoužívá: Ich habe kaum Zeit, ne kaum nicht.",
-        "Nezaměňuj s kein (žádný): Ich habe keine Zeit znamená, že čas není vůbec."
+        "Nezaměňuj ho s kein (žádný): Ich habe keine Zeit znamená, že čas není vůbec."
       ],
       "sectionAccents": {
         "explanation": {
@@ -27681,7 +27681,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Klar jako odpověď patří do hovorové řeči; ve formálním stylu je lepší natürlich nebo selbstverständlich.",
-        "Nezaměňuj s klären (objasnit, vyjasnit), což je sloveso."
+        "Nezaměňuj ho s klären (objasnit, vyjasnit), což je sloveso."
       ],
       "sectionAccents": {
         "explanation": {
@@ -29734,7 +29734,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Při vypůjčování použij sich leihen nebo von jemandem leihen: Ich leihe mir ein Buch.",
-        "Nezaměňuj s lehren (učit) a lernen (učit se)."
+        "Nezaměňuj ho s lehren (učit) a lernen (učit se)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -30883,7 +30883,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Los se používá hlavně se sein; před podstatným jménem se používá příbuzné slovo lose: ein loser Knopf.",
-        "Nezaměňuj s das Los (los, osud) ani s locker (uvolněný, volný)."
+        "Nezaměňuj ho s das Los (los, osud) ani s locker (uvolněný, volný)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -32155,7 +32155,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Na gut není oficiální fráze; cizímu člověku nebo nadřízenému raději řekni Einverstanden nebo In Ordnung.",
-        "Nezaměňuj s Na ja, které vyjadřuje pochybnost nebo malé zklamání."
+        "Nezaměňuj ho s Na ja, které vyjadřuje pochybnost nebo malé zklamání."
       ],
       "sectionAccents": {
         "explanation": {
@@ -33029,7 +33029,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Das Nummernschild je střední rod: das Nummernschild, die Nummernschilder.",
-        "Nezaměňuj s das Schild (cedule, štít) ani s die Nummer (číslo)."
+        "Nezaměňuj ho s das Schild (cedule, štít) ani s die Nummer (číslo)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -34196,7 +34196,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Nepleť si s die Person: Personal je souhrn zaměstnanců, Person je jeden člověk."
+        "Nepleť si ho s die Person: Personal je souhrn zaměstnanců, Person je jeden člověk."
       ],
       "important": [
         "Personal není množné číslo od Person; množné číslo od Person je Personen."

@@ -1261,7 +1261,7 @@ const DIALOGUE_ID_MAP = {
   },
   "diag_316": {
     "de": "Dieser Ring passt mir.",
-    "lv": "Αυτό το δαχτυλίδι μου ταιριάζει."
+    "lv": "Αυτό το δαχτυλίδι μού ταιριάζει."
   },
   "diag_317": {
     "de": "Zeigen Sie mir schöne Geschenkideen.",

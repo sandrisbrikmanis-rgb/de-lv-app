@@ -668,7 +668,7 @@ const B2_WORDS = [
         {
           "word": "einschließlich",
           "meaning": "y compris",
-          "example": "Der Preis gilt einschließlich Frühstück. – Le prix inclut le petit-déjeuner."
+          "example": "Der Preis gilt einschließlich Frühstück. – Le prix inclut le petit déjeuner."
         }
       ],
       "tip": [

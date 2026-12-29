@@ -8227,7 +8227,7 @@ const B2_WORDS = [
         "Pamatuj na oddělení předpony: Er schleicht sich ein, ale Er hat sich eingeschlichen."
       ],
       "important": [
-        "Nezaměňuj se schleichen (plížit se, jít tiše): sich einschleichen vždy znamená dostat se někam.",
+        "Nezaměňuj ho se schleichen (plížit se, jít tiše): sich einschleichen vždy znamená dostat se někam.",
         "Po in je místo v akuzativu, pokud vyjadřuje směr: sich in den Raum einschleichen."
       ],
       "sectionAccents": {
@@ -8790,7 +8790,7 @@ const B2_WORDS = [
       ],
       "important": [
         "V tomto významu se používá téměř vždy ve 3. osobě (empfiehlt sich); tvary s ich nebo du se sem nehodí.",
-        "Nezaměňuj s empfehlen (někomu něco doporučit): Ich empfehle dir das Buch."
+        "Nezaměňuj ho s empfehlen (někomu něco doporučit): Ich empfehle dir das Buch."
       ],
       "sectionAccents": {
         "explanation": {
@@ -9259,7 +9259,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Po sich enthalten následuje genitiv, nikoli předložka: sich des Alkohols enthalten.",
-        "Nezaměňuj s enthalten bez sich – to znamená obsahovat."
+        "Nezaměňuj ho s enthalten bez sich – to znamená obsahovat."
       ],
       "sectionAccents": {
         "explanation": {
@@ -10175,7 +10175,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Slovo je stylově vznešené; v běžné řeči se říká Mitleid haben nebo helfen.",
-        "Nezaměňuj s begnadigen (právně omilostnit, například odsouzeného)."
+        "Nezaměňuj ho s begnadigen (právně omilostnit, například odsouzeného)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -10427,7 +10427,7 @@ const B2_WORDS = [
         "Jde-li o podrobení se, často následuje dativ: sich dem Willen ergeben."
       ],
       "important": [
-        "Nezaměňuj s ergeben bez sich: to znamená dávat výsledek (Das ergibt Sinn).",
+        "Nezaměňuj ho s ergeben bez sich: to znamená dávat výsledek (Das ergibt Sinn).",
         "Význam obvykle určuje podmět: věc – vyplývá, člověk – vzdává se."
       ],
       "sectionAccents": {
@@ -10930,7 +10930,7 @@ const B2_WORDS = [
         "Příčinu obvykle uvádíš předložkou über + akuzativ."
       ],
       "important": [
-        "Nezaměňuj s erregen (vzbuzovat, vzrušovat) bez sich.",
+        "Nezaměňuj ho s erregen (vzbuzovat, vzrušovat) bez sich.",
         "Po über následuje akuzativ: über die Nachricht."
       ],
       "sectionAccents": {
@@ -11230,7 +11230,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Podstatné jméno po als stojí obvykle ve stejném pádě jako podmět: Er erwies sich als guter Freund.",
-        "Nezaměňuj s erweisen bez sich (prokázat, projevit): einen Dienst erweisen."
+        "Nezaměňuj ho s erweisen bez sich (prokázat, projevit): einen Dienst erweisen."
       ],
       "sectionAccents": {
         "explanation": {
@@ -12724,7 +12724,7 @@ const B2_WORDS = [
         "Znej také rčení: sich in sein Schicksal fügen."
       ],
       "important": [
-        "Nezaměňuj s fügen bez sich (připojit, spojit).",
+        "Nezaměňuj ho s fügen bez sich (připojit, spojit).",
         "Přímou poslušnost vůči rozkazu nebo rodičům obvykle vyjadřuje gehorchen, ne sich fügen."
       ],
       "sectionAccents": {
@@ -14865,7 +14865,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Gnade se vztahuje na přízeň vyšší osoby nebo Boha; prosté politování druhého vyjadřuje Mitleid.",
-        "Nezaměňuj s Gunst (přízeň, příznivý postoj)."
+        "Nezaměňuj ho s Gunst (přízeň, příznivý postoj)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -15994,7 +15994,7 @@ const B2_WORDS = [
       ],
       "important": [
         "sich herausbilden vyjadřuje postupný proces, ne jednorázovou událost.",
-        "Nezaměňuj s bilden (tvořit, vytvořit): je to přechodné sloveso."
+        "Nezaměňuj ho s bilden (tvořit, vytvořit): je to přechodné sloveso."
       ],
       "sectionAccents": {
         "explanation": {
@@ -16377,7 +16377,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Předpona heraus- se odděluje: Es stellt sich heraus, nikoli es herausstellt sich.",
-        "Nezaměňuj s herausstellen bez sich (vyzdvihnout, vystavit): etwas herausstellen."
+        "Nezaměňuj ho s herausstellen bez sich (vyzdvihnout, vystavit): etwas herausstellen."
       ],
       "sectionAccents": {
         "explanation": {
@@ -16585,7 +16585,7 @@ const B2_WORDS = [
       ],
       "important": [
         "sich hervortun je odlučitelné: Er tut sich hervor, ale Er hat sich hervorgetan.",
-        "Nezaměňuj s hervorheben (zdůraznit, vyzdvihnout něco): je přechodné a nezvratné."
+        "Nezaměňuj ho s hervorheben (zdůraznit, vyzdvihnout něco): je přechodné a nezvratné."
       ],
       "sectionAccents": {
         "explanation": {
@@ -17039,7 +17039,7 @@ const B2_WORDS = [
       ],
       "important": [
         "sich hingeben často vyjadřuje úplné pohroužení a zní vznešeně.",
-        "Nezaměňuj se sich ergeben (vzdát se, vyplynout): je to jiné sloveso."
+        "Nezaměňuj ho se sich ergeben (vzdát se, vyplynout): je to jiné sloveso."
       ],
       "sectionAccents": {
         "explanation": {
@@ -19382,7 +19382,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Nachdruck se v tomto významu používá v jednotném čísle; množné číslo die Nachdrucke se vztahuje na dotisky.",
-        "Nezaměňuj s Druck (tlak, tisk): to je jiný význam."
+        "Nezaměňuj ho s Druck (tlak, tisk): to je jiný význam."
       ],
       "sectionAccents": {
         "explanation": {
@@ -24001,7 +24001,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Unterlagen není jeden dokument, ale soubor dokumentů; jeden dokument je das Dokument.",
-        "Nezaměňuj s Grundlage (základ, podklad): je to širší, abstraktnější slovo."
+        "Nezaměňuj ho s Grundlage (základ, podklad): je to širší, abstraktnější slovo."
       ],
       "sectionAccents": {
         "explanation": {
@@ -25493,7 +25493,7 @@ const B2_WORDS = [
         "Užitečná fráze: Du brauchst dich nicht zu verstellen – nemusíš se přetvařovat."
       ],
       "important": [
-        "Nezaměňuj s verstellen bez sich: Er verstellt den Weg znamená, že zatarasí cestu."
+        "Nezaměňuj ho s verstellen bez sich: Er verstellt den Weg znamená, že zatarasí cestu."
       ],
       "sectionAccents": {
         "explanation": {
@@ -25762,7 +25762,7 @@ const B2_WORDS = [
         "V běžné řeči řekni jednodušeji sich wundern; sich verwundern je jeho formálnější podoba."
       ],
       "important": [
-        "Nezaměňuj s verwunden (zranit) – je to jiné slovo s jiným významem."
+        "Nezaměňuj ho s verwunden (zranit) – je to jiné slovo s jiným významem."
       ],
       "sectionAccents": {
         "explanation": {
@@ -26539,7 +26539,7 @@ const B2_WORDS = [
         "Význam určuje kontext: s přídavným jménem freundlich nebo ruhig jde obvykle o povahu."
       ],
       "important": [
-        "Nezaměňuj s das Wesentliche (to hlavní, podstatné) – je to jiné podstatné jméno."
+        "Nezaměňuj ho s das Wesentliche (to hlavní, podstatné) – je to jiné podstatné jméno."
       ],
       "sectionAccents": {
         "explanation": {
@@ -27518,7 +27518,7 @@ const B2_WORDS = [
         "Když něco vyměníš za nové, je to wechseln: den Reifen, die Wohnung, den Beruf."
       ],
       "important": [
-        "Nezaměňuj s ändern: wechseln znamená nahradit jiným, ändern – udělat jiným."
+        "Nezaměňuj ho s ändern: wechseln znamená nahradit jiným, ändern – udělat jiným."
       ],
       "sectionAccents": {
         "explanation": {
@@ -28441,7 +28441,7 @@ const B2_WORDS = [
         "Když zabloudíš, můžeš říct: Ich habe mich verlaufen. Können Sie mir helfen?"
       ],
       "important": [
-        "Nezaměňuj s verlaufen bez sich: Die Grenze verläuft entlang des Flusses má úplně jiný význam."
+        "Nezaměňuj ho s verlaufen bez sich: Die Grenze verläuft entlang des Flusses má úplně jiný význam."
       ],
       "sectionAccents": {
         "explanation": {

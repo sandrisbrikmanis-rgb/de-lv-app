@@ -485,7 +485,7 @@ const A2_WORDS = [
         "Perfekt'te hat abgegeben de."
       ],
       "important": [
-        "Abgeben yalnızca \"vermek\" değildir: daha çok bir şeyi birine ya da bir yere teslim etmek anlamına gelir.",
+        "Abgeben yalnızca \"vermek\" değildir: Daha çok bir şeyi birine ya da bir yere teslim etmek anlamına gelir.",
         "Abgeben ile bir şeyin bir kısmını başkasına vermek de anlatılabilir: etwas abgeben (başkasına bir pay vermek)."
       ],
       "sectionAccents": {
@@ -1296,7 +1296,7 @@ const A2_WORDS = [
         "Karşıtı zusagen fiilidir."
       ],
       "important": [
-        "Absagen, verschieben ile aynı şey değildir: iptal edilen etkinlik gerçekleşmez, ertelenen ise daha sonra gerçekleşir.",
+        "Absagen, verschieben ile aynı şey değildir: İptal edilen etkinlik gerçekleşmez, ertelenen ise daha sonra gerçekleşir.",
         "Perfekt'te hat abgesagt de."
       ],
       "sectionAccents": {
@@ -1497,7 +1497,7 @@ const A2_WORDS = [
         "Sözleşme, sigorta ve abonelik abschließen ile yapılır."
       ],
       "important": [
-        "Abschließen yalnızca \"bitirmek\" değildir: kapı için anahtarla kilitlemek demektir.",
+        "Abschließen yalnızca \"bitirmek\" değildir: Kapı için anahtarla kilitlemek demektir.",
         "Perfekt'te hat abgeschlossen de, \"hat geschlossen ab\" değil."
       ],
       "sectionAccents": {
@@ -2044,7 +2044,7 @@ const A2_WORDS = [
         "Planı, görüşü ve zamanı değiştirmek — ändern."
       ],
       "important": [
-        "Ändern, wechseln ile aynı şey değildir: (parayı, kıyafeti) değiştirirken wechseln kullanılır.",
+        "Ändern, wechseln ile aynı şey değildir: (Parayı, kıyafeti) değiştirirken wechseln kullanılır.",
         "Perfekt'te hat geändert de, \"hat geänder\" değil."
       ],
       "sectionAccents": {
@@ -3041,7 +3041,7 @@ const A2_WORDS = [
         "Para yatırmak için çoğu zaman Geld anlegen kalıbı kullanılır."
       ],
       "important": [
-        "Anlegen, anziehen ile aynı şey değildir: giysi anziehen ile giyilir, sargı, kemer ya da takı ise anlegen ile takılır.",
+        "Anlegen, anziehen ile aynı şey değildir: Giysi anziehen ile giyilir, sargı, kemer ya da takı ise anlegen ile takılır.",
         "Sich mit jemandem anlegen tartışmak demektir, takmak değil."
       ],
       "sectionAccents": {
@@ -3418,7 +3418,7 @@ const A2_WORDS = [
         "Hastalık için sich ekle: Ich habe mich angesteckt (hastalık bana bulaştı)."
       ],
       "important": [
-        "anstecken ile anziehen fiilini karıştırma: giysi anziehen ile giyilir, takı ya da yüzük ise anstecken ile takılır.",
+        "anstecken ile anziehen fiilini karıştırma: Giysi anziehen ile giyilir, takı ya da yüzük ise anstecken ile takılır.",
         "Perfekt'te yardımcı fiil haben olur: Er hat mich angesteckt."
       ],
       "sectionAccents": {
@@ -3754,8 +3754,8 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "yorucu",
       "explanation": [
-        "Kısaca: anstrengend yorucu anlamında bir sıfattır: büyük çaba gerektiren şeyi niteler: ein anstrengender Tag, eine anstrengende Arbeit. sich anstrengen (çaba göstermek) fiilinden türemiştir.",
-        "Bir insanın durumunu değil, nedeni niteler: yorgun insan müde olarak nitelenir, iş ya da gün ise anstrengend olur. Bir insan için anstrengend, onun davranışlarıyla başkalarını yorduğu anlamına gelir.",
+        "Kısaca: anstrengend yorucu anlamında bir sıfattır: Büyük çaba gerektiren şeyi niteler: ein anstrengender Tag, eine anstrengende Arbeit. sich anstrengen (çaba göstermek) fiilinden türemiştir.",
+        "Bir insanın durumunu değil, nedeni niteler: Yorgun insan müde olarak nitelenir, iş ya da gün ise anstrengend olur. Bir insan için anstrengend, onun davranışlarıyla başkalarını yorduğu anlamına gelir.",
         "İsim biçimi die Anstrengung (çaba), çoğulu die Anstrengungen. Sıfat fiilden sonra çekim eki almadan da kullanılır: Das ist anstrengend."
       ],
       "examples": [
@@ -4835,7 +4835,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Nesneye bak: yerdeki bir eşyayla aufheben yerden almak, bir yasa ya da yasakla kaldırmak, bir belgeyle saklamak demektir.",
+        "Nesneye bak: Yerdeki bir eşyayla aufheben yerden almak, bir yasa ya da yasakla kaldırmak, bir belgeyle saklamak demektir.",
         "Güçlü fiilin biçimlerini ezberle: hob auf, hat aufgehoben."
       ],
       "important": [
@@ -5034,7 +5034,7 @@ const A2_WORDS = [
       "explanation": [
         "Kısaca: die Auflage dişil bir isimdir. Kitap ve gazete alanında tirajı (basılan toplam nüsha sayısı) ve baskıyı (die zweite Auflage – ikinci baskı) ifade eder.",
         "Çoğulu die Auflagen. İkinci anlamı bir kurumun koyduğu şart ya da koşuldur: eine Auflage erfüllen (bir şartı yerine getirmek), strenge Auflagen (sıkı şartlar).",
-        "auflegen (basmak, koymak) fiilinden türemiştir: bir kitap yeniden basıldığında yeni bir Auflage olarak çıkar."
+        "auflegen (basmak, koymak) fiilinden türemiştir: Bir kitap yeniden basıldığında yeni bir Auflage olarak çıkar."
       ],
       "examples": [
         {
@@ -5696,7 +5696,7 @@ const A2_WORDS = [
         "Yalnızca dürüst demek istiyorsan ehrlich kullan; aufrichtig daha ciddi bir izlenim verir."
       ],
       "important": [
-        "Aufrichtig her zaman açık sözlü (her şeyi anlatan) anlamına gelmez: öncelikle içtenliği ve gerçek duyguları bildirir.",
+        "Aufrichtig her zaman açık sözlü (her şeyi anlatan) anlamına gelmez: Öncelikle içtenliği ve gerçek duyguları bildirir.",
         "aufrecht ile karıştırma: aufrecht dik, dimdik demektir (aufrecht sitzen)."
       ],
       "sectionAccents": {
@@ -7264,7 +7264,7 @@ const A2_WORDS = [
       "translation": "çıkarmak • taşınmak",
       "explanation": [
         "ausziehen, iki temel anlamı olan ayrılabilen bir fiildir: giysiyi ya da ayakkabıyı çıkarmak (die Jacke ausziehen) ve bir daireden ya da evden taşınmak (aus der Wohnung ausziehen). Birinci anlamın karşıtı anziehen, ikincisininki einziehen'dir.",
-        "Biçimleri: zieht aus, zog aus. Perfekt'te önemli bir fark vardır: giysiyle haben kullanılır (Er hat die Jacke ausgezogen), taşınmayla sein kullanılır (Sie ist ausgezogen).",
+        "Biçimleri: zieht aus, zog aus. Perfekt'te önemli bir fark vardır: Giysiyle haben kullanılır (Er hat die Jacke ausgezogen), taşınmayla sein kullanılır (Sie ist ausgezogen).",
         "Dönüşlü biçim sich ausziehen soyunmak demektir: Die Kinder ziehen sich aus. aus- ön eki cümlede ayrılır."
       ],
       "examples": [
@@ -8313,7 +8313,7 @@ const A2_WORDS = [
         "Mobilya, oyuncak ve makineler için genellikle bauen ya da herstellen kullanılır."
       ],
       "important": [
-        "Bauen, bauen lassen ile aynı şey değildir: senin yerine başkası inşa ediyorsa bauen lassen de.",
+        "Bauen, bauen lassen ile aynı şey değildir: Senin yerine başkası inşa ediyorsa bauen lassen de.",
         "İsmi der Bau'dur (yapı, inşaat), çoğulu die Bauten."
       ],
       "sectionAccents": {
@@ -8507,7 +8507,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Unutma: tekil yalın hâl dışındaki bütün biçimlerde sözcük -n ekini alır: den Bauern, dem Bauern.",
+        "Unutma: Tekil yalın hâl dışındaki bütün biçimlerde sözcük -n ekini alır: den Bauern, dem Bauern.",
         "Dişil biçimi die Bäuerin'dir (umlautlu)."
       ],
       "important": [
@@ -8705,7 +8705,7 @@ const A2_WORDS = [
         "Çoğulu die Becher'dir (sonu değişmez)."
       ],
       "important": [
-        "Der Becher genellikle cam bardak değildir: cam bardak das Glas'tır.",
+        "Der Becher genellikle cam bardak değildir: Cam bardak das Glas'tır.",
         "Miktar belirtirken von gerekmez: ein Becher Joghurt."
       ],
       "sectionAccents": {
@@ -9410,7 +9410,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "neredeyse • az kalsın",
       "explanation": [
-        "beinahe, neredeyse anlamına gelen bir zarftır: bir şeyin olmaya çok yakın olduğunu ama olmadığını ya da bir miktarın belirli bir sayıya çok yakın olduğunu gösterir.",
+        "beinahe, neredeyse anlamına gelen bir zarftır: Bir şeyin olmaya çok yakın olduğunu ama olmadığını ya da bir miktarın belirli bir sayıya çok yakın olduğunu gösterir.",
         "beinahe ile neredeyse olmuş bir şey anlatılır: Ich hätte beinahe den Bus verpasst (otobüsü neredeyse kaçırıyordum). Almancada burada sık sık Konjunktiv II kullanılır.",
         "Sözcük çekilmez ve fiilden, sayıdan ya da sıfattan önce gelir: beinahe zehn, beinahe fertig. Eş anlamlısı fast'tır; günlük dilde o daha sık kullanılır."
       ],
@@ -10404,11 +10404,11 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Beslenmeden mi yoksa ışıktan mı söz edildiğine bak: o zaman armut mu yoksa ampul mü olduğunu anlarsın.",
+        "Beslenmeden mi yoksa ışıktan mı söz edildiğine bak: O zaman armut mu yoksa ampul mü olduğunu anlarsın.",
         "Uygun sözcüklerle birlikte öğren: eine Birne essen, die Birne wechseln (ampulü değiştirmek)."
       ],
       "important": [
-        "Armut ve ampul aynı sözcüktür: anlamı bağlam belirler.",
+        "Armut ve ampul aynı sözcüktür: Anlamı bağlam belirler.",
         "Konuşma dilinde Birne kafa anlamına da gelebilir, ama bu gayriresmî bir anlamdır."
       ],
       "sectionAccents": {
@@ -11057,7 +11057,7 @@ const A2_WORDS = [
         "Çoğulu die Böden'dir, die Boden değil."
       ],
       "important": [
-        "Der Boden kat değildir: kat das Stockwerk ya da die Etage'dır.",
+        "Der Boden kat değildir: Kat das Stockwerk ya da die Etage'dır.",
         "Boden toprak anlamına da gelir; toprağın özellikleri şöyle anlatılır: guter Boden, fruchtbarer Boden."
       ],
       "sectionAccents": {
@@ -11279,7 +11279,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Borgen konuşma diline ait bir sözcüktür; yazıda ve resmî üslupta daha sık leihen kullanılır.",
-        "Borgen yalnızca geçici bir süre içindir: ödünç alınan şey geri verilir."
+        "Borgen yalnızca geçici bir süre içindir: Ödünç alınan şey geri verilir."
       ],
       "sectionAccents": {
         "explanation": {
@@ -11656,7 +11656,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "uslu • söz dinleyen",
       "explanation": [
-        "brav, söz dinleyen, uslu bir çocuğu ya da hayvanı nitelendiren bir sıfattır: ein braves Kind, ein braver Hund. Takdir ifade eder: o, kendisinden bekleneni yapar.",
+        "brav, söz dinleyen, uslu bir çocuğu ya da hayvanı nitelendiren bir sıfattır: ein braves Kind, ein braver Hund. Takdir ifade eder: O, kendisinden bekleneni yapar.",
         "Yetişkinler için brav dürüst, sıradan, hatta biraz sıkıcı anlamına da gelebilir: ein braver Bürger. Bu yüzden bu kullanımda biraz kuşkucu bir tonla duyulabilir.",
         "brav ile bir davranış da anlatılabilir: Brav hat sie ihre Aufgaben gemacht. Karşılaştırma dereceleri: braver, am bravsten."
       ],
@@ -11854,8 +11854,8 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "yanmak",
       "explanation": [
-        "brennen, yanmak anlamına gelen düzensiz bir fiildir: ateş, odun, ışık, hatta gözler ya da cilt yanabilir. Temel anlamında doğrudan nesnesi yoktur.",
-        "Biçimleri: brennt, brannte, hat gebrannt. Karışık bir fiildir: kökündeki ünlü değişir (brennen – brannte), ama ekler düzenli fiillerdeki gibidir (ich brannte, wir brannten).",
+        "brennen, yanmak anlamına gelen düzensiz bir fiildir: Ateş, odun, ışık, hatta gözler ya da cilt yanabilir. Temel anlamında doğrudan nesnesi yoktur.",
+        "Biçimleri: brennt, brannte, hat gebrannt. Karışık bir fiildir: Kökündeki ünlü değişir (brennen – brannte), ama ekler düzenli fiillerdeki gibidir (ich brannte, wir brannten).",
         "Mecazi anlamda brennen yakmak (acı ya da güneş için: Die Sonne brennt) ve bir şey için yanıp tutuşmak (für etwas brennen) anlamına da gelir. Nesneyle birlikte brennen kaydetmek (eine CD brennen) ya da damıtmak (Schnaps brennen) demektir."
       ],
       "examples": [
@@ -12269,7 +12269,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Dabei bitişik, tek sözcük olarak yazılır.",
-        "dabei'yi dafür (bunun için) ve damit (onunla) ile karıştırma: onlarda başka edatlar vardır."
+        "dabei'yi dafür (bunun için) ve damit (onunla) ile karıştırma: Onlarda başka edatlar vardır."
       ],
       "sectionAccents": {
         "explanation": {
@@ -15953,7 +15953,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Eigentlich sık sık bir uyumsuzluğa işaret eder: bir şey planlanmıştı, ama başka bir şey oldu."
+        "Eigentlich sık sık bir uyumsuzluğa işaret eder: Bir şey planlanmıştı, ama başka bir şey oldu."
       ],
       "important": [
         "eigentlich ile eigen (kendi, özel) sözcüğünü karıştırma."
@@ -26728,7 +26728,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Der Kiosk erildir, çoğulu die Kioske.",
-        "Kiosk bir mağaza değildir: daha büyük dükkâna der Laden ya da das Geschäft denir."
+        "Kiosk bir mağaza değildir: Daha büyük dükkâna der Laden ya da das Geschäft denir."
       ],
       "sectionAccents": {
         "explanation": {
@@ -33416,7 +33416,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "açık",
       "explanation": [
-        "offen bir sıfattır ve „açık” demektir: kapı, dükkân ya da pencere kapalı değildir (Die Tür ist offen). Mecaz anlamda içten, açık sözlü (ein offener Mensch, offen sprechen) ya da henüz karara bağlanmamış (die Frage bleibt offen) anlamlarına da gelir.",
+        "offen bir sıfattır ve „açık” demektir: Kapı, dükkân ya da pencere kapalı değildir (Die Tür ist offen). Mecaz anlamda içten, açık sözlü (ein offener Mensch, offen sprechen) ya da henüz karara bağlanmamış (die Frage bleibt offen) anlamlarına da gelir.",
         "Derecelendirme: offen, offener, am offensten. İsimden önce çekim ekiyle: eine offene Tür, ein offenes Fenster. Zıt anlamlısı geschlossen (kapalı) ya da zu (kapalı).",
         "Çalışan, açık olan bir dükkân için genellikle geöffnet ya da offen denir: Der Laden ist noch offen. Açık duran bir kapı için offen ya da auf denir: Die Tür ist auf."
       ],
@@ -33962,7 +33962,7 @@ const A2_WORDS = [
       "translation": "hasta",
       "explanation": [
         "der Patient, doktora giden ya da hastanede tedavi gören erkektir; yani hasta. Kadın hasta için die Patientin kullanılır.",
-        "Çoğulu: die Patienten. Kelime n-çekimine giren bir isimdir: tekil yalın hâl dışındaki bütün hâllerde -en eki alır: den Patienten, dem Patienten, des Patienten."
+        "Çoğulu: die Patienten. Kelime n-çekimine giren bir isimdir: Tekil yalın hâl dışındaki bütün hâllerde -en eki alır: den Patienten, dem Patienten, des Patienten."
       ],
       "examples": [
         {
@@ -35586,7 +35586,7 @@ const A2_WORDS = [
         "Sofrada bir şey uzatmak: Kannst du mir … reichen? — kibar bir rica biçimi."
       ],
       "important": [
-        "„Yetmek” anlamında reichen Akkusativ ile kullanılmaz: kime yettiği Dativ'dedir (mir)."
+        "„Yetmek” anlamında reichen Akkusativ ile kullanılmaz: Kime yettiği Dativ'dedir (mir)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -35837,7 +35837,7 @@ const A2_WORDS = [
       "explanation": [
         "riechen hem kokmak (bir koku yayılır) hem de koku almak (burunla bir kokuyu fark etmek) demektir. Kokmak: Es riecht gut / nach Kaffee. Koku almak: Ich rieche Rauch.",
         "Çekimi: riecht, roch, hat gerochen (güçlü fiil). nach + Dativ neyin koktuğunu gösterir: Es riecht nach Rauch. Kişisiz yapı Es riecht … çok sık kullanılır.",
-        "riechen kelimesi kendi başına nötrdür: hem hoş hem de kötü bir koku için kullanılabilir."
+        "riechen kelimesi kendi başına nötrdür: Hem hoş hem de kötü bir koku için kullanılabilir."
       ],
       "examples": [
         {
@@ -37635,7 +37635,7 @@ const A2_WORDS = [
       "translation": "şato • kilit",
       "explanation": [
         "das Schloss iki anlamlı bir kelimedir. Birincisi: şato, genellikle bahçeli, görkemli bir konut (Schloss Neuschwanstein). İkincisi: kilit — kapı, çanta ya da bisiklet için.",
-        "Çoğulu: die Schlösser (umlaut ile). Kelime schließen ile ilişkilidir: kilit, kapatan şeydir. Bağlam anlamları ayırır: besichtigen, König, Park — şato; Schlüssel, Tür, Fahrrad — kilit."
+        "Çoğulu: die Schlösser (umlaut ile). Kelime schließen ile ilişkilidir: Kilit, kapatan şeydir. Bağlam anlamları ayırır: besichtigen, König, Park — şato; Schlüssel, Tür, Fahrrad — kilit."
       ],
       "examples": [
         {
@@ -38162,7 +38162,7 @@ const A2_WORDS = [
         "Ağırlıktan söz ederken schwer kullanılır; zor bir görev için schwierig de kullanılabilir."
       ],
       "important": [
-        "Schwierig zorluklarla ilgilidir, ağırlıkla değil: ağır bir bavul için genellikle schwer denir."
+        "Schwierig zorluklarla ilgilidir, ağırlıkla değil: Ağır bir bavul için genellikle schwer denir."
       ],
       "sectionAccents": {
         "explanation": {
@@ -38936,7 +38936,7 @@ const A2_WORDS = [
         "Sitzen — wo? (Dativ), setzen — wohin? (Akkusativ)."
       ],
       "important": [
-        "sitzen (oturur durumda olmak) ile sich setzen (yerine oturmak) fiillerini karıştırma: birincisi durum, ikincisi harekettir."
+        "sitzen (oturur durumda olmak) ile sich setzen (yerine oturmak) fiillerini karıştırma: Birincisi durum, ikincisi harekettir."
       ],
       "sectionAccents": {
         "explanation": {
@@ -39279,7 +39279,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Sobald her zaman bir yan cümle başlatır: fiil sondadır.",
+        "Sobald her zaman bir yan cümle başlatır: Fiil sondadır.",
         "Gelecek anlamı için Almancada yan cümlede sık sık şimdiki zaman yeterlidir: sobald ich zu Hause bin."
       ],
       "important": [
@@ -44056,7 +44056,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "önde • ön tarafta",
       "explanation": [
-        "vorn (diğer biçimi vorne) yer bildiren bir zarftır: önde, ön kısımda demektir — bir odanın, bir sıranın, bir aracın ya da bir kuyruğun ön tarafında.",
+        "vorn (diğer biçimi vorne) yer bildiren bir zarftır: Önde, ön kısımda demektir — bir odanın, bir sıranın, bir aracın ya da bir kuyruğun ön tarafında.",
         "Sözcük wo? (nerede?) sorusuna cevap verir. Yön belirtmek gerekiyorsa nach vorn (öne doğru) kullanılır. Karşıtı hinten (arkada) sözcüğüdür. Sözcük çekimlenmez.",
         "vor edatıyla (önünde, önce) karıştırma; bu edattan sonra bir isim ya da zamir gelir: vor dem Haus. vorn ise tek başına durur."
       ],
@@ -44114,7 +44114,7 @@ const A2_WORDS = [
             "vorne"
           ],
           "purple": [
-            "önde",
+            "Önde",
             "ön"
           ],
           "green": [
@@ -44566,7 +44566,7 @@ const A2_WORDS = [
         "Bebek arabasına der Kinderwagen, alışveriş arabasına der Einkaufswagen denir."
       ],
       "important": [
-        "der Wagen (vagon, araba) ve wagen (cesaret etmek) farklı sözcüklerdir: birincisi büyük harfle yazılan bir isimdir.",
+        "der Wagen (vagon, araba) ve wagen (cesaret etmek) farklı sözcüklerdir: Birincisi büyük harfle yazılan bir isimdir.",
         "Çoğulda ek yoktur: die Wagen."
       ],
       "sectionAccents": {
@@ -45159,7 +45159,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "muhtemelen • büyük olasılıkla",
       "explanation": [
-        "wahrscheinlich hem zarf hem sıfattır. Muhtemelen, büyük olasılıkla demektir: bir şey çok olası, ama tamamen kesin değil.",
+        "wahrscheinlich hem zarf hem sıfattır. Muhtemelen, büyük olasılıkla demektir: Bir şey çok olası, ama tamamen kesin değil.",
         "Zarf olarak çekimlenmez: Er kommt wahrscheinlich. Sıfat olarak çekimlenir: die wahrscheinlichste Lösung (en olası çözüm). Derece biçimleri: wahrscheinlicher, am wahrscheinlichsten.",
         "İlgili isim: die Wahrscheinlichkeit (olasılık)."
       ],
@@ -45207,7 +45207,7 @@ const A2_WORDS = [
         "Sözcüğün parçaları: wahr + scheinlich – doğru görünen."
       ],
       "important": [
-        "wahrscheinlich, vielleicht sözcüğünden daha güçlüdür: bir şeyin olma ihtimalinin olmama ihtimalinden yüksek olduğunu gösterir.",
+        "wahrscheinlich, vielleicht sözcüğünden daha güçlüdür: Bir şeyin olma ihtimalinin olmama ihtimalinden yüksek olduğunu gösterir.",
         "wahr (doğru) ve die Wahrheit (gerçek) ile karıştırma."
       ],
       "sectionAccents": {
@@ -45978,7 +45978,7 @@ const A2_WORDS = [
         "Laboratuvarda ölçülen sonuçlara Werte denir."
       ],
       "important": [
-        "der Wert, der Preis ile aynı şey değildir: değer her zaman fiyat demek değildir.",
+        "der Wert, der Preis ile aynı şey değildir: Değer her zaman fiyat demek değildir.",
         "wert sıfatı küçük harfle yazılır ve sein ile kullanılır: Das ist viel wert."
       ],
       "sectionAccents": {
@@ -46956,7 +46956,7 @@ const A2_WORDS = [
       "explanation": [
         "zurzeit „şu anda, şimdilik” anlamında bir zarftır. Şimdiki dönemdeki, ileride değişebilecek bir durumu anlatır.",
         "Kısaltması zz. ya da zzt. olarak yazılır. Sözcük çekimlenmez. Eş anlamlıları: derzeit ve im Moment.",
-        "Yazım: bitişik yazılan zurzeit „şu anda” demektir. Ayrı yazılan zur Zeit + Genitiv ise birinin zamanında demektir: zur Zeit Goethes (Goethe'nin zamanında)."
+        "Yazım: Bitişik yazılan zurzeit „şu anda” demektir. Ayrı yazılan zur Zeit + Genitiv ise birinin zamanında demektir: zur Zeit Goethes (Goethe'nin zamanında)."
       ],
       "examples": [
         {
@@ -48628,7 +48628,7 @@ const A2_WORDS = [
         "ß harfini hatırla: groß, größer, am größten."
       ],
       "important": [
-        "groß insan için uzun boylu, eşya için büyük demektir: anlamı isim belirler.",
+        "groß insan için uzun boylu, eşya için büyük demektir: Anlamı isim belirler.",
         "İsimden önce groß çekimlenir: ein großer Mann, eine große Stadt, ein großes Haus."
       ],
       "sectionAccents": {
@@ -49834,7 +49834,7 @@ const A2_WORDS = [
       "translation": "ancak • henüz",
       "explanation": [
         "erst bir zarftır. Bir zamanın, bir sayının ya da bir aşamanın beklenenden küçük ya da geç olduğunu gösterir: daha, ancak, ancak şimdi, ancak … sonra.",
-        "Örnekler: Es ist erst acht Uhr (saat daha sekiz). Der Zug kommt erst um zehn (tren ancak onda geliyor). Erst jetzt (ancak şimdi). Er kommt erst morgen: o yarından önce değil, ancak yarın gelecek.",
+        "Örnekler: Es ist erst acht Uhr (saat daha sekiz). Der Zug kommt erst um zehn (tren ancak onda geliyor). Erst jetzt (ancak şimdi). Er kommt erst morgen: O yarından önce değil, ancak yarın gelecek.",
         "erst çekimlenmez. nur ile aynı şey değildir: nur miktarı sınırlar, erst ise zamanı ve olayların sırasını gösterir."
       ],
       "examples": [

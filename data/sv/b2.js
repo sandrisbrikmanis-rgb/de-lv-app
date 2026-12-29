@@ -7419,7 +7419,7 @@ const B2_WORDS = [
       "translation": "egensinnig • envis • självrådig",
       "explanation": [
         "Grundidé: eigenwillig är ett adjektiv som beskriver en person eller en sak med egen vilja och stil: envis, egensinnig, men ofta också egenartad, originell, något som inte följer andra.",
-        "Om en person betyder det oftast envis, självrådig: ein eigenwilliges Kind. Om stil, tolkning eller smak — egenartad: ein eigenwilliger Stil, eine eigenwillige Interpretation.",
+        "När det gäller en person betyder det oftast envis, självrådig: ein eigenwilliges Kind. När det gäller stil, tolkning eller smak betyder det egenartad: ein eigenwilliger Stil, eine eigenwillige Interpretation.",
         "Ordet är sammansatt av eigen (egen) och Wille (vilja), därför kan det förstås som ”med egen vilja”."
       ],
       "examples": [

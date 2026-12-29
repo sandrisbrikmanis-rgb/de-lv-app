@@ -9736,7 +9736,7 @@ const A1_WORDS = [
       "explanation": [
         "Grundtanke: som adverb betyder gleich ’genast, strax’: Ich komme gleich, Der Film beginnt gleich. Det syftar på en nära framtid, ofta utan exakt tidpunkt.",
         "Som adjektiv betyder gleich ’lika, likadan’: Die Kinder sind gleich alt. Uttrycket Das ist mir gleich betyder ’det kvittar för mig’.",
-        "Om platser betyder gleich ’precis, alldeles’: gleich nebenan (precis bredvid), gleich hier (precis här)."
+        "När det gäller platser betyder gleich ’precis, alldeles’: gleich nebenan (precis bredvid), gleich hier (precis här)."
       ],
       "examples": [
         {
@@ -9979,7 +9979,7 @@ const A1_WORDS = [
       "explanation": [
         "Grundtanke: groß betyder stor – det beskriver storlek, en persons längd, lång tid eller betydelse: ein großes Haus, ein großer Mann (en lång man), eine große Stadt, ein großer Fehler.",
         "Komparation: groß, größer, am größten. Framför ett substantiv böjs det: ein großer Tisch, eine große Stadt, ein großes Zimmer.",
-        "Om en persons längd betyder groß ’lång’: Er ist 1,90 Meter groß."
+        "När det gäller en persons längd betyder groß ’lång’: Er ist 1,90 Meter groß."
       ],
       "examples": [
         {
@@ -12680,7 +12680,7 @@ const A1_WORDS = [
       "explanation": [
         "Grundtanke: in är en preposition som anger plats ”inuti” (var?) eller riktning ”in i, till” (vart?). Till exempel: in Riga – i Riga; ins Kino – på bio.",
         "Med dativ – var? (wo?): Ich bin in der Schule. Med ackusativ – vart? (wohin?): Ich gehe in die Schule.",
-        "Med städer och länder utan artikel används vanligen in (om plats) och nach (om riktning): Ich wohne in Berlin, ich fahre nach Berlin. Om tid betyder in också ”om”: in einer Stunde (om en timme)."
+        "Med städer och länder utan artikel används vanligen in (om plats) och nach (om riktning): Ich wohne in Berlin, ich fahre nach Berlin. När det gäller tid betyder in också ”om”: in einer Stunde (om en timme)."
       ],
       "examples": [
         {
@@ -19602,7 +19602,7 @@ const A1_WORDS = [
       "explanation": [
         "Grundidé: neu betyder ”ny” om saker och företeelser som nyligen har uppstått eller köpts: ein neues Handy, eine neue Wohnung, neue Schuhe. Om en människas ålder används jung.",
         "Framför ett substantiv böjs neu: ein neuer Tisch, eine neue Jacke, ein neues Auto, neue Freunde. Komparativ: neuer, superlativ: am neuesten. Efter sein står det utan ändelse: Mein Handy ist neu.",
-        "Om en person betyder neu ”nyanländ, ny på jobbet eller i klassen”: ein neuer Kollege, eine neue Lehrerin."
+        "När det gäller en person betyder neu ”nyanländ, ny på jobbet eller i klassen”: ein neuer Kollege, eine neue Lehrerin."
       ],
       "examples": [
         {
@@ -26149,7 +26149,7 @@ const A1_WORDS = [
       "translation": "före • framför",
       "explanation": [
         "Grundidé: vor är en preposition med betydelserna framför och före. Rumsligt följer dativ vid frågan Wo? (Das Auto steht vor dem Haus) och ackusativ vid Wohin? (Stell den Stuhl vor das Fenster).",
-        "I tidsbetydelse betyder vor med dativ före eller för … sedan: vor dem Essen (före maten), vor einer Woche (för en vecka sedan). Även om rädsla: Angst vor Hunden — rädsla för hundar.",
+        "I tidsbetydelse betyder vor med dativ före eller för … sedan: vor dem Essen (före maten), vor einer Woche (för en vecka sedan). Också när det gäller rädsla: Angst vor Hunden — rädsla för hundar.",
         "Motsatsen är nach (efter) i tid och hinter (bakom) i rum."
       ],
       "examples": [

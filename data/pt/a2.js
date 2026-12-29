@@ -41266,7 +41266,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "parte • peça • pedaço",
       "explanation": [
-        "Ideia principal: das Teil é uma peça ou um pedaço concreto de um todo — uma parte que se pode pegar com as mãos ou que pertence a um aparelho (Ersatzteil – peça sobressalente). Na linguagem coloquial, das Teil pode significar também simplesmente «esta coisa, este objeto».",
+        "Ideia principal: das Teil é uma peça ou um pedaço concreto de um todo — uma parte em que se pode pegar com as mãos ou que pertence a um aparelho (Ersatzteil – peça sobressalente). Na linguagem coloquial, das Teil pode significar também simplesmente «esta coisa, este objeto».",
         "Plural: die Teile. Atenção: der Teil (masculino) significa parte como proporção de um todo: ein Teil der Gäste. No neutro, das Teil é uma peça ou um pedaço concreto."
       ],
       "examples": [
