@@ -1,0 +1,6 @@
+# Tulkojuma pārbaude (<l>). Tu tulkojumu neesi rakstījis; tikai ziņo, `<l>.txt` nelabo un neatver.
+Izlasi VISU `/home/claude/w/egt/<l>-view.txt` (nr | EN | LV | TULK), 1174 rindas, kā dzimtais <l> redaktors, kas prot angliski. Noteikumi tulkotājam: `/home/claude/de-lv-app/courses/en/lessons/gramatika-lv/riki/TULK-NOTEIKUMI.md`; termini: `/home/claude/w/egt/<l>-tm.txt` (jau tulkotās nodarbības).
+Meklē: nepareiza nozīme, laiks, persona pret angļu teikumu (failā var būt arī rupjas kļūdas, neizlaid nevienu rindu); gramatikas un pareizrakstības kļūdas; kalki no latviešu vai angļu valodas, nedabiski teikumi; **skaidrojumi, kas par <l> vai par angļu valodu NAV patiesi**; salīdzinājumi, kas <l> lasītājam nav loģiski (īpaši 5., 15., 18., 22. lapa); nevienādi termini vai lapu nosaukumi; termini, kas atšķiras no nodarbībām; kartītes, kam pareizā atbilde nav skaidra; nepareiza uzruna.
+Šaubīgu vārdu sameklē vārdnīcā (internets atļauts; lapas, kas bloķē rīkus vai prasa cilvēka pārbaudi, neapiet).
+Raksti `/home/claude/w/egt/<l>-rev.txt`: katrā rindā `nr|pilns ieteiktais tulkojums|īss iemesls (latviski)|D vai S` (D = droša kļūda, S = šaubas/ieteikums). `|` tekstā nelieto; `*…*` un `{…}` burtiski kā LV. Gaumes jautājumus neraksti. Git nelieto, palīgus nelaid, citus failus nemaini.
+Atbildi ļoti īsi latviski: izlasītas rindas, D un S skaits, 5 nopietnākie.
