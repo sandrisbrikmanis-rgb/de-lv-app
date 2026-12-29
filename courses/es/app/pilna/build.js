@@ -83,6 +83,9 @@ const names = Object.fromEntries(codes.map(l => { const r = new Intl.DisplayName
 const L = sub(kurssHtml.match(/window\.LANGS=(\[\[.*?\]\]);/)[1], '["pt","Português"],', '["pt","Português"],["br","Português (Brasil)"],');
 names.br = names.pt;
 h = sub(h, '<script src="./storage.js"></script>', panel + `\n  <script>window.LANGS=${L};window.ES_APP=true;window.ES_NAMES=${JSON.stringify(names)};</script>\n  <script src="./es-ielade.js"></script>\n  <script src="./kurss.js"></script>\n  <script src="./storage.js"></script>`);
+// sākuma ekrāna foto: Spānija — vērsis, Meksika — ērglis (maina esRenderVariantSwitch)
+h = sub(h, 'class="mh-eagle" src="./assets/home-eagle.webp"', 'class="mh-eagle" src="./assets/home-toro.webp"');
+put('assets/home-toro.webp', fs.readFileSync(path.join(__dirname, 'home-toro.webp')));
 put('index.html', h);
 put('es.css', me('es.css'));
 cp.execFileSync('python3', [path.join(__dirname, 'dati.py'), out], { stdio: 'inherit' });

@@ -4,3 +4,13 @@
 #sourcesLicensesBtn{display:none}
 #esKurss[hidden]{display:none!important}
 @media(max-width:700px){.verb-headings span{flex-basis:calc(33% - 6px)!important;overflow-wrap:normal!important;word-break:normal!important}}
+/* Spānijas variants: vērsis aiz pogām un pogas karoga krāsās (sarkans, dzeltens, sarkans); Meksikai paliek ērglis.
+   Attēls: iStock 884263134 (alberto clemares expósito), standarta licence, pasūtījums 2502440444. Repo tikai apstrādāta versija. Nelietot kā logo/ikonu. */
+html:not([data-es-variant="mx"]) #homeMenuScreen.mobile-home-v2 .mh-bg .mh-eagle{width:min(116vw,70vh);top:57%;left:50%}
+@media(max-width:700px){html:not([data-es-variant="mx"]) #homeMenuScreen.mobile-home-v2 .mh-bg .mh-eagle{left:44%}}
+html.is-home-screen:not([data-es-variant="mx"]) body #homeMenuScreen.mobile-home-v2 .menu-button-container button.menu-black,html.is-home-screen:not([data-es-variant="mx"]) body #homeMenuScreen.mobile-home-v2 .menu-button-container button.menu-black:hover{background-color:rgba(198,11,30,.42)!important}
+html.is-home-screen:not([data-es-variant="mx"]) body #homeMenuScreen.mobile-home-v2 .menu-button-container button.menu-black:active{background-color:rgba(140,14,20,.5)!important}
+html.is-home-screen:not([data-es-variant="mx"]) body #homeMenuScreen.mobile-home-v2 .menu-button-container button.menu-red,html.is-home-screen:not([data-es-variant="mx"]) body #homeMenuScreen.mobile-home-v2 .menu-button-container button.menu-red:hover{background-color:rgba(255,196,0,.5)!important}
+html.is-home-screen:not([data-es-variant="mx"]) body #homeMenuScreen.mobile-home-v2 .menu-button-container button.menu-red:active{background-color:rgba(225,170,0,.6)!important}
+html.is-home-screen:not([data-es-variant="mx"]) body #homeMenuScreen.mobile-home-v2 .menu-button-container button.menu-gold,html.is-home-screen:not([data-es-variant="mx"]) body #homeMenuScreen.mobile-home-v2 .menu-button-container button.menu-gold:hover{background-color:rgba(198,11,30,.42)!important}
+html.is-home-screen:not([data-es-variant="mx"]) body #homeMenuScreen.mobile-home-v2 .menu-button-container button.menu-gold:active{background-color:rgba(140,14,20,.5)!important}
