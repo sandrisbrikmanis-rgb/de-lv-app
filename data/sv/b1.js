@@ -57232,8 +57232,212 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "slingra • linda",
-    "level": "B1"
+    "lv": "sluka • linda • slingra",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "sluka • linda • slingra",
+      "explanation": [
+        "Grundidé: schlingen är egentligen två ord som stavas likadant. Om mat betyder det att sluka – att äta snabbt och glupskt. Om en halsduk, ett rep eller en växt betyder det att linda eller slingra något runt något annat.",
+        "Formerna är desamma i båda betydelserna: schlingt, schlang, hat geschlungen.",
+        "I betydelsen linda eller slingra följer oftast um + ackusativ: etwas um den Hals schlingen – linda något om halsen. Om växter säger man sich schlingen."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Sluka inte maten så där!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "Hunden slukar sin mat."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Hon lindade en halsduk om halsen."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "Murgrönan slingrar sig runt trädet."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Han lindade repet runt stolpen."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "svälja",
+          "example": "Ich kann die Tablette nicht schlucken. – Jag kan inte svälja tabletten."
+        },
+        {
+          "word": "fressen",
+          "meaning": "äta (om djur)",
+          "example": "Die Kuh frisst Gras. – Kon äter gräs."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "slå in",
+          "example": "Sie wickelt das Geschenk in Papier. – Hon slår in presenten i papper."
+        }
+      ],
+      "tip": [
+        "Titta på vad som står bredvid: mat betyder sluka, men en halsduk, ett rep eller en växt betyder linda eller slingra."
+      ],
+      "important": [
+        "Att säga er schlingt om en människa är inte smickrande: det betyder att han äter för fort.",
+        "Att svälja en tablett heter schlucken, inte schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "sluka",
+            "linda",
+            "slingra"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "Sluka"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "slukar"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "lindade"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "slingrar"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "lindade"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "svälja"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "äta"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "slå in"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "sluka",
+              "linda",
+              "slingra"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "äter för fort"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "svälja"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

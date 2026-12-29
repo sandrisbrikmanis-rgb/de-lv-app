@@ -57206,8 +57206,212 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "wéckelen",
-    "level": "B1"
+    "lv": "eraschloen • wéckelen",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "eraschloen • wéckelen",
+      "explanation": [
+        "Haaptiddi: schlingen sinn zwee Wierder, déi d'selwecht geschriwwe ginn. Beim Iesse heescht et eraschloen – séier a giereg iessen. Bei engem Schal, engem Seel oder enger Planz heescht et wéckelen, also eppes ëm eppes aneres wéckelen.",
+        "D'Forme si fir béid Bedeitungen d'selwecht: schlingt, schlang, hat geschlungen.",
+        "An der Bedeitung wéckelen kënnt meeschtens um + Akkusativ: etwas um den Hals schlingen – eppes ëm den Hals wéckelen. Bei Planze seet een sich schlingen."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Schlo d'Iessen net esou eran!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "Den Hond schléit säi Fudder eran."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Si huet sech e Schal ëm den Hals gewéckelt."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "Den Eefeu wéckelt sech ëm de Bam."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Hien huet d'Seel ëm de Potto gewéckelt."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "schlécken",
+          "example": "Ich kann die Tablette nicht schlucken. – Ech kann d'Tablett net schlécken."
+        },
+        {
+          "word": "fressen",
+          "meaning": "friessen (bei Déieren)",
+          "example": "Die Kuh frisst Gras. – D'Kou frësst Gras."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "awéckelen",
+          "example": "Sie wickelt das Geschenk in Papier. – Si wéckelt de Kaddo a Pabeier an."
+        }
+      ],
+      "tip": [
+        "Kuck, wat derbäi steet: Iesse bedeit eraschloen, mee e Schal, e Seel oder eng Planz bedeit wéckelen."
+      ],
+      "important": [
+        "Wann een iwwer e Mënsch seet er schlingt, ass dat kee Kompliment: hien ësst ze séier.",
+        "Eng Tablett schlécken heescht schlucken, net schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "eraschloen",
+            "wéckelen"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "Schlo",
+                "eran"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "schléit",
+                "eran"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "gewéckelt"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "wéckelt"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "gewéckelt"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "schlécken"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "friessen"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "awéckelen"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "eraschloen",
+              "wéckelen"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "ësst ze séier"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "schlécken"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

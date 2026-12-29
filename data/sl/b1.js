@@ -57233,8 +57233,212 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "oviti • ovijati",
-    "level": "B1"
+    "lv": "goltati • ovijati • oviti",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "goltati • ovijati • oviti",
+      "explanation": [
+        "Glavna misel: schlingen sta dva glagola, ki se pišeta enako. Pri hrani pomeni goltati – jesti hitro in hlastno. Pri šalu, vrvi ali rastlini pomeni ovijati ali oviti okoli nečesa.",
+        "Oblike so pri obeh pomenih enake: schlingt, schlang, hat geschlungen.",
+        "V pomenu ovijati ali oviti navadno sledi um + akuzativ: etwas um den Hals schlingen – oviti nekaj okoli vratu. Za rastlino se reče sich schlingen (ovijati se)."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Ne goltaj tako!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "Pes golta hrano."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Ovila si je šal okoli vratu."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "Bršljan se ovija okoli drevesa."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Ovil je vrv okoli stebra."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "pogoltniti",
+          "example": "Ich kann die Tablette nicht schlucken. – Tablete ne morem pogoltniti."
+        },
+        {
+          "word": "fressen",
+          "meaning": "žreti",
+          "example": "Die Kuh frisst Gras. – Krava žre travo."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "zaviti",
+          "example": "Sie wickelt das Geschenk in Papier. – Darilo zavija v papir."
+        }
+      ],
+      "tip": [
+        "Poglej, kaj stoji ob glagolu: pri hrani pomeni goltati, pri šalu, vrvi ali rastlini pa ovijati ali oviti."
+      ],
+      "important": [
+        "Če za človeka rečeš er schlingt, to ni laskavo: pomeni, da človek jé prehitro.",
+        "Pogoltniti tableto je schlucken, ne schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "goltati",
+            "ovijati",
+            "oviti"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "goltaj"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "golta"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "Ovila"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "ovija"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "Ovil"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "pogoltniti"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "žreti"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "zaviti"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "goltati",
+              "ovijati",
+              "oviti"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "jé prehitro"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "Pogoltniti"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

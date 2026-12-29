@@ -57233,8 +57233,212 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "вити • звити",
-    "level": "B1"
+    "lv": "жадібно ковтати • обвивати • обвити • обмотувати • обмотати",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "жадібно ковтати • обвивати • обвити • обмотувати • обмотати",
+      "explanation": [
+        "Головна думка: schlingen — це два дієслова, які пишуться однаково. Про їжу schlingen означає жадібно ковтати, тобто їсти швидко й похапцем. Про шарф, мотузку або рослину schlingen означає обвивати або обмотувати навколо чогось.",
+        "Форми в обох значеннях однакові: schlingt, schlang, hat geschlungen.",
+        "У значенні обвивати або обмотувати зазвичай іде um + знахідний відмінок: etwas um den Hals schlingen — обмотати щось навколо шиї. Про рослину кажуть sich schlingen (обвиватися)."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Не ковтай так жадібно!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "Собака жадібно ковтає корм."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Вона обмотала шарф навколо шиї."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "Плющ обвивається навколо дерева."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Він обмотав мотузку навколо стовпа."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "проковтнути",
+          "example": "Ich kann die Tablette nicht schlucken. – Я не можу проковтнути таблетку."
+        },
+        {
+          "word": "fressen",
+          "meaning": "їсти (про тварин)",
+          "example": "Die Kuh frisst Gras. – Корова їсть траву."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "загортати",
+          "example": "Sie wickelt das Geschenk in Papier. – Вона загортає подарунок у папір."
+        }
+      ],
+      "tip": [
+        "Дивись, що стоїть поруч: з їжею дієслово означає жадібно ковтати, а з шарфом, мотузкою або рослиною — обвивати або обмотувати."
+      ],
+      "important": [
+        "Сказати про людину er schlingt — не комплімент: вона їсть занадто швидко.",
+        "Проковтнути таблетку — це schlucken, а не schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "жадібно ковтати",
+            "обвивати",
+            "обмотувати"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "ковтай"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "жадібно ковтає"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "обмотала"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "обвивається"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "обмотав"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "проковтнути"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "їсти"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "загортати"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "жадібно ковтати",
+              "обвивати",
+              "обмотувати"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "їсть занадто швидко"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "Проковтнути"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

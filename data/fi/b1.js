@@ -57231,8 +57231,211 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "kietoa • punoa",
-    "level": "B1"
+    "lv": "ahmia • kietoa",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "ahmia • kietoa",
+      "explanation": [
+        "Perusajatus: schlingen on oikeastaan kaksi sanaa, jotka kirjoitetaan samalla tavalla. Ruoasta puhuttaessa se tarkoittaa ahmia eli syödä nopeasti ja ahneesti. Huivista, köydestä tai kasvista puhuttaessa se tarkoittaa kietoa jotakin jonkin ympärille.",
+        "Muodot ovat molemmissa merkityksissä samat: schlingt, schlang, hat geschlungen.",
+        "Merkityksessä kietoa verbin kanssa käytetään yleensä rakennetta um + akkusatiivi: etwas um den Hals schlingen – kietoa jotakin kaulan ympärille. Kasveista sanotaan sich schlingen eli kietoutua."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Älä ahmi noin!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "Koira ahmii ruokaansa."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Hän kietoi huivin kaulaansa."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "Muratti kietoutuu puun ympärille."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Hän kietoi köyden tolpan ympärille."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "niellä",
+          "example": "Ich kann die Tablette nicht schlucken. – En pysty nielemään tablettia."
+        },
+        {
+          "word": "fressen",
+          "meaning": "syödä (eläimistä)",
+          "example": "Die Kuh frisst Gras. – Lehmä syö ruohoa."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "kääriä",
+          "example": "Sie wickelt das Geschenk in Papier. – Hän käärii lahjan paperiin."
+        }
+      ],
+      "tip": [
+        "Katso, mitä sanan lähellä on: jos siinä on ruokaa, merkitys on ahmia, mutta jos siinä on huivi, köysi tai kasvi, merkitys on kietoa."
+      ],
+      "important": [
+        "Ihmisestä sanottuna er schlingt ei ole imartelevaa: hän syö liian nopeasti.",
+        "Kun pitää niellä tabletti, verbi on schlucken eikä schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "ahmia",
+            "kietoa",
+            "kietoutua"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "ahmi"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "ahmii"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "kietoi"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "kietoutuu"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "kietoi"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "niellä"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "syödä"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "kääriä"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "ahmia",
+              "kietoa"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "syö liian nopeasti"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "niellä"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

@@ -57262,8 +57262,213 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "At vikle • At slynge",
-    "level": "B1"
+    "lv": "At sluge grådigt • At vikle • At slynge",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "At sluge grådigt • At vikle • At slynge",
+      "explanation": [
+        "Hovedtanke: schlingen er to ord, der staves ens. Om mad betyder det at sluge – at spise hurtigt og grådigt. Om et halstørklæde, et reb eller en plante betyder det at vikle eller slynge noget om noget andet.",
+        "Formerne er ens i begge betydninger: schlingt, schlang, hat geschlungen.",
+        "I betydningen vikle eller slynge følger som regel um + akkusativ: etwas um den Hals schlingen – vikle noget om halsen. Om planter siger man sich schlingen."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Slug ikke maden på den måde!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "Hunden sluger sit foder."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Hun viklede et halstørklæde om halsen."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "Vedbenden slynger sig om træet."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Han viklede rebet om stolpen."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "sluge, synke",
+          "example": "Ich kann die Tablette nicht schlucken. – Jeg kan ikke sluge tabletten."
+        },
+        {
+          "word": "fressen",
+          "meaning": "æde (om dyr)",
+          "example": "Die Kuh frisst Gras. – Koen æder græs."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "pakke ind",
+          "example": "Sie wickelt das Geschenk in Papier. – Hun pakker gaven ind i papir."
+        }
+      ],
+      "tip": [
+        "Se på, hvad der står ved siden af: Mad betyder sluge, men et halstørklæde, et reb eller en plante betyder vikle eller slynge."
+      ],
+      "important": [
+        "At sige er schlingt om et menneske er ikke smigrende: Vedkommende spiser for hurtigt.",
+        "At sluge en tablet hedder schlucken, ikke schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "sluge",
+            "vikle",
+            "slynge"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "Slug"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "sluger"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "viklede"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "slynger"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "viklede"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "sluge",
+                "synke"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "æde"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "pakke ind"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "sluge",
+              "vikle",
+              "slynge"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "spiser for hurtigt"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "sluge"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

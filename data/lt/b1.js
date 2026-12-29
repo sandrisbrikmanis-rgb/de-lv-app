@@ -57229,8 +57229,214 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "vyti",
-    "level": "B1"
+    "lv": "ryti • vyti • vynioti",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "ryti • vyti • vynioti",
+      "explanation": [
+        "Pagrindinė mintis: schlingen – du skirtingi veiksmažodžiai, kurie rašomi vienodai. Kalbant apie valgymą, jis reiškia ryti – greitai ir godžiai valgyti. Kalbant apie šaliką, virvę ar augalą, jis reiškia vyti arba vynioti ką nors aplink ką nors.",
+        "Abiejų reikšmių formos vienodos: schlingt, schlang, hat geschlungen.",
+        "Kai reikšmė yra vyti arba vynioti, paprastai eina um + Akkusativ: etwas um den Hals schlingen – apsivynioti ką nors aplink kaklą. Apie augalus sakoma sich schlingen – vytis."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Neryk taip!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "Šuo ryja savo ėdalą."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Ji apsivyniojo šaliką aplink kaklą."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "Gebenė vejasi aplink medį."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Jis apvyniojo virvę aplink stulpą."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "nuryti",
+          "example": "Ich kann die Tablette nicht schlucken. – Aš negaliu nuryti tabletės."
+        },
+        {
+          "word": "fressen",
+          "meaning": "ėsti",
+          "example": "Die Kuh frisst Gras. – Karvė ėda žolę."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "įvynioti",
+          "example": "Sie wickelt das Geschenk in Papier. – Ji įvynioja dovaną į popierių."
+        }
+      ],
+      "tip": [
+        "Žiūrėk, kas yra šalia: su maistu reiškia ryti, o su šaliku, virve ar augalu – vyti arba vynioti."
+      ],
+      "important": [
+        "Pasakyti apie žmogų er schlingt nėra komplimentas: jis valgo per greitai.",
+        "Nuryti tabletę yra schlucken, o ne schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "ryti",
+            "vyti",
+            "vynioti",
+            "apsivynioti",
+            "vytis"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "Neryk"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "ryja"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "apsivyniojo"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "vejasi"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "apvyniojo"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "nuryti"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "ėsti"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "įvynioti"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "ryti",
+              "vyti",
+              "vynioti"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "valgo per greitai"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "Nuryti"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

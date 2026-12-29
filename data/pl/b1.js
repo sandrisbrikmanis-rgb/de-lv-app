@@ -57233,8 +57233,212 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "owijać • splatać",
-    "level": "B1"
+    "lv": "jeść łapczywie • owijać • oplatać",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "jeść łapczywie • owijać • oplatać",
+      "explanation": [
+        "Główna myśl: schlingen to dwa czasowniki, które pisze się tak samo. O jedzeniu znaczy jeść łapczywie – szybko i zachłannie. O szaliku, linie lub roślinie znaczy owijać coś wokół czegoś lub oplatać.",
+        "Formy są w obu znaczeniach takie same: schlingt, schlang, hat geschlungen.",
+        "W znaczeniu owijać lub oplatać zwykle występuje um + biernik: etwas um den Hals schlingen – owinąć coś wokół szyi. O roślinie mówi się sich schlingen (oplatać, owijać się)."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Nie jedz tak łapczywie!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "Pies łapczywie je karmę."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Owinęła sobie szalik wokół szyi."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "Bluszcz oplata drzewo."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Owinął linę wokół słupka."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "przełknąć",
+          "example": "Ich kann die Tablette nicht schlucken. – Nie mogę przełknąć tabletki."
+        },
+        {
+          "word": "fressen",
+          "meaning": "jeść (o zwierzętach)",
+          "example": "Die Kuh frisst Gras. – Krowa je trawę."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "zawijać",
+          "example": "Sie wickelt das Geschenk in Papier. – Ona zawija prezent w papier."
+        }
+      ],
+      "tip": [
+        "Zobacz, co stoi obok: przy jedzeniu schlingen znaczy jeść łapczywie, a przy szaliku, linie lub roślinie – owijać lub oplatać."
+      ],
+      "important": [
+        "Powiedzieć o kimś er schlingt to nie komplement: ta osoba je za szybko.",
+        "Przełknąć tabletkę to schlucken, a nie schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "jeść łapczywie",
+            "owijać",
+            "oplatać"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "łapczywie"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "łapczywie je"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "Owinęła"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "oplata"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "Owinął"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "przełknąć"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "jeść"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "zawijać"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "jeść łapczywie",
+              "owijać",
+              "oplatać"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "je za szybko"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "Przełknąć"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

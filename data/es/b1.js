@@ -57237,8 +57237,212 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "entrelazar • enrollar",
-    "level": "B1"
+    "lv": "engullir • enrollar",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "engullir • enrollar",
+      "explanation": [
+        "Idea principal: schlingen son dos verbos distintos que se escriben igual. Referido a la comida, significa engullir, es decir, comer deprisa y con avidez. Referido a una bufanda, una cuerda o una planta, significa enrollar algo alrededor de otra cosa.",
+        "Las formas son las mismas en los dos significados: schlingt, schlang, hat geschlungen.",
+        "Con el significado de enrollar suele llevar um + acusativo: etwas um den Hals schlingen – enrollarse algo al cuello. De las plantas se dice sich schlingen – enroscarse."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "¡No engullas así!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "El perro engulle la comida."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Ella se enrolló una bufanda al cuello."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "La hiedra se enrosca alrededor del árbol."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Él enrolló la cuerda alrededor del poste."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "tragar",
+          "example": "Ich kann die Tablette nicht schlucken. – No puedo tragar la pastilla."
+        },
+        {
+          "word": "fressen",
+          "meaning": "comer (animales)",
+          "example": "Die Kuh frisst Gras. – La vaca come hierba."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "envolver",
+          "example": "Sie wickelt das Geschenk in Papier. – Ella envuelve el regalo en papel."
+        }
+      ],
+      "tip": [
+        "Fíjate en las palabras de alrededor: con comida significa engullir; con una bufanda, una cuerda o una planta, enrollar."
+      ],
+      "important": [
+        "Decir de una persona er schlingt no es un cumplido: come demasiado deprisa.",
+        "Tragar una pastilla es schlucken, no schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "engullir",
+            "enrollar",
+            "enrollarse",
+            "enroscarse"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "engullas"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "engulle"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "enrolló"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "enrosca"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "enrolló"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "tragar"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "comer"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "envolver"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "engullir",
+              "enrollar"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "come demasiado deprisa"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "Tragar"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

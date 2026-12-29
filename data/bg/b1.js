@@ -57233,8 +57233,210 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "увивам • увия",
-    "level": "B1"
+    "lv": "лапам • увивам • увия",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "лапам • увивам • увия",
+      "explanation": [
+        "Накратко: schlingen са два глагола, които се пишат еднакво. За храна означава лапам – ям бързо и лакомо. За шал, въже или растение означава увивам нещо около нещо друго.",
+        "Формите и при двете значения са еднакви: schlingt, schlang, hat geschlungen.",
+        "В значението увивам обикновено следва um + винителен падеж: etwas um den Hals schlingen – увивам нещо около врата си. За растение се казва sich schlingen (увивам се)."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Не лапай така!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "Кучето лапа храната си."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Тя уви шал около врата си."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "Бръшлянът се увива около дървото."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Той уви въжето около стълба."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "глътна",
+          "example": "Ich kann die Tablette nicht schlucken. – Не мога да глътна таблетката."
+        },
+        {
+          "word": "fressen",
+          "meaning": "ям (за животни)",
+          "example": "Die Kuh frisst Gras. – Кравата яде трева."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "увивам",
+          "example": "Sie wickelt das Geschenk in Papier. – Тя увива подаръка в хартия."
+        }
+      ],
+      "tip": [
+        "Виж какво стои до глагола: при храна той означава лапам, а при шал, въже или растение – увивам."
+      ],
+      "important": [
+        "Да кажеш за човек er schlingt, не е комплимент: той яде твърде бързо.",
+        "Да глътнеш таблетка е schlucken, а не schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "лапам",
+            "увивам"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "лапай"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "лапа"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "уви"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "увива"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "уви"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "глътна"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "ям"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "увивам"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "лапам",
+              "увивам"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "яде твърде бързо"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "глътнеш"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

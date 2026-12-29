@@ -57248,8 +57248,212 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "Ovíjet",
-    "level": "B1"
+    "lv": "Hltat • Ovíjet • Omotat",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "Hltat • Ovíjet • Omotat",
+      "explanation": [
+        "Hlavní myšlenka: schlingen jsou dvě slovesa, která se píšou stejně. O jídle znamená hltat – jíst rychle a lačně. O šále, laně nebo rostlině znamená ovíjet nebo omotat kolem něčeho.",
+        "Tvary jsou pro oba významy stejné: schlingt, schlang, hat geschlungen.",
+        "Ve významu ovíjet nebo omotat obvykle následuje um + akuzativ: etwas um den Hals schlingen – omotat něco kolem krku. O rostlině se říká sich schlingen (ovíjet se)."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Nehltej tak!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "Pes hltá žrádlo."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Omotala si šálu kolem krku."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "Břečťan se ovíjí kolem stromu."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Omotal lano kolem sloupku."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "spolknout",
+          "example": "Ich kann die Tablette nicht schlucken. – Nemůžu tu tabletu spolknout."
+        },
+        {
+          "word": "fressen",
+          "meaning": "žrát",
+          "example": "Die Kuh frisst Gras. – Kráva žere trávu."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "zabalit",
+          "example": "Sie wickelt das Geschenk in Papier. – Balí dárek do papíru."
+        }
+      ],
+      "tip": [
+        "Podívejte se, co stojí vedle slovesa: u jídla znamená hltat, u šály, lana nebo rostliny ovíjet nebo omotat."
+      ],
+      "important": [
+        "Říct o člověku er schlingt není lichotivé: znamená to, že jí příliš rychle.",
+        "Spolknout tabletu je schlucken, ne schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "hltat",
+            "ovíjet",
+            "omotat"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "Nehltej"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "hltá"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "Omotala"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "ovíjí"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "Omotal"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "spolknout"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "žrát"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "zabalit"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "hltat",
+              "ovíjet",
+              "omotat"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "jí příliš rychle"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "Spolknout"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

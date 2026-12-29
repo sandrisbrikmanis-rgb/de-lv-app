@@ -57218,8 +57218,211 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "fon • teker",
-    "level": "B1"
+    "lv": "habzsol • teker",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "habzsol • teker",
+      "explanation": [
+        "Fő gondolat: a schlingen két különböző ige, amelyet ugyanúgy írunk. Ételről szólva azt jelenti: habzsol, vagyis gyorsan és mohón eszik. Sálról, kötélről vagy növényről szólva azt jelenti: teker valamit valami köré.",
+        "Az alakok mindkét jelentésben azonosak: schlingt, schlang, hat geschlungen.",
+        "A teker jelentésben általában um + tárgyeset (Akkusativ) követi: etwas um den Hals schlingen – a nyaka köré teker valamit. Növényről azt mondjuk: sich schlingen – valami köré fonódik."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Ne habzsolj ennyire!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "A kutya habzsolja az eledelét."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Sálat tekert a nyaka köré."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "A borostyán a fa köré fonódik."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Az oszlop köré tekerte a kötelet."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "lenyel",
+          "example": "Ich kann die Tablette nicht schlucken. – Nem tudom lenyelni a tablettát."
+        },
+        {
+          "word": "fressen",
+          "meaning": "eszik (állat)",
+          "example": "Die Kuh frisst Gras. – A tehén füvet eszik."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "becsomagol, becsavar",
+          "example": "Sie wickelt das Geschenk in Papier. – Papírba csomagolja az ajándékot."
+        }
+      ],
+      "tip": [
+        "Nézd meg, mi áll mellette: étellel azt jelenti: habzsol, sállal, kötéllel vagy növénnyel pedig azt: teker."
+      ],
+      "important": [
+        "Ha valakiről azt mondjuk: er schlingt, az nem hízelgő: túl gyorsan eszik.",
+        "A tablettát lenyelni németül schlucken, nem schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "habzsol",
+            "teker",
+            "fonódik"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "habzsolj"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "habzsolja"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "tekert"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "fonódik"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "tekerte"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "lenyel"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "eszik"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "becsomagol"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "habzsol",
+              "teker"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "túl gyorsan eszik"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "lenyelni"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

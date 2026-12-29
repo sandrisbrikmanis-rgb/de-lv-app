@@ -57222,8 +57222,210 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "enrouler • nouer",
-    "level": "B1"
+    "lv": "engloutir • enrouler",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "engloutir • enrouler",
+      "explanation": [
+        "Idée principale : schlingen, ce sont deux verbes différents qui s'écrivent de la même façon. Pour la nourriture, il signifie engloutir, c'est-à-dire manger vite et avec avidité. Pour une écharpe, une corde ou une plante, il signifie enrouler quelque chose autour de quelque chose.",
+        "Les formes sont les mêmes pour les deux sens : schlingt, schlang, hat geschlungen.",
+        "Au sens d'enrouler, il est généralement suivi de um + accusatif : etwas um den Hals schlingen – enrouler quelque chose autour du cou. Pour les plantes, on dit sich schlingen – s'enrouler."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "N'engloutis pas tout comme ça !"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "Le chien engloutit sa pâtée."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Elle s'est enroulé une écharpe autour du cou."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "Le lierre s'enroule autour de l'arbre."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Il a enroulé la corde autour du poteau."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "avaler",
+          "example": "Ich kann die Tablette nicht schlucken. – Je n'arrive pas à avaler le comprimé."
+        },
+        {
+          "word": "fressen",
+          "meaning": "manger (animaux)",
+          "example": "Die Kuh frisst Gras. – La vache mange de l'herbe."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "envelopper",
+          "example": "Sie wickelt das Geschenk in Papier. – Elle enveloppe le cadeau dans du papier."
+        }
+      ],
+      "tip": [
+        "Regarde les mots voisins : avec de la nourriture, c'est engloutir ; avec une écharpe, une corde ou une plante, c'est enrouler."
+      ],
+      "important": [
+        "Dire de quelqu'un er schlingt n'est pas flatteur : il mange trop vite.",
+        "Avaler un comprimé se dit schlucken, et non schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "engloutir",
+            "enrouler"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "engloutis"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "engloutit"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "enroulé"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "enroule"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "enroulé"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "avaler"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "manger"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "envelopper"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "engloutir",
+              "enrouler"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "mange trop vite"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "Avaler"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

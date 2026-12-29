@@ -57232,8 +57232,211 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "mbështjell • thur",
-    "level": "B1"
+    "lv": "përpij • mbështjell",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "përpij • mbështjell",
+      "explanation": [
+        "Ideja kryesore: schlingen janë dy folje të ndryshme që shkruhen njësoj. Për ushqimin do të thotë përpij, domethënë ha shpejt e me lakmi. Për një shall, një litar ose një bimë do të thotë mbështjell diçka rreth diçkaje tjetër.",
+        "Format janë të njëjta për të dyja kuptimet: schlingt, schlang, hat geschlungen.",
+        "Në kuptimin mbështjell zakonisht pasohet nga um + rasa kallëzore (Akkusativ): etwas um den Hals schlingen – mbështjell diçka rreth qafës. Për bimët thuhet sich schlingen – mbështillem."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Mos e përpi ushqimin kështu!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "Qeni e përpin ushqimin e vet."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Ajo mbështolli një shall rreth qafës."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "Urthi mbështillet rreth pemës."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Ai mbështolli litarin rreth shtyllës."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "gëlltis",
+          "example": "Ich kann die Tablette nicht schlucken. – Nuk mund ta gëlltis tabletën."
+        },
+        {
+          "word": "fressen",
+          "meaning": "ha (për kafshët)",
+          "example": "Die Kuh frisst Gras. – Lopa ha bar."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "mbështjell (me diçka)",
+          "example": "Sie wickelt das Geschenk in Papier. – Ajo e mbështjell dhuratën me letër."
+        }
+      ],
+      "tip": [
+        "Shiko fjalët përreth: me ushqim do të thotë përpij, kurse me shall, litar ose bimë do të thotë mbështjell."
+      ],
+      "important": [
+        "Të thuash për dikë er schlingt nuk është kompliment: ai ha tepër shpejt.",
+        "Për „gëlltis një tabletë” thuhet schlucken, jo schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "përpij",
+            "mbështjell",
+            "mbështillem"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "përpi"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "përpin"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "mbështolli"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "mbështillet"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "mbështolli"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "gëlltis"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "ha"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "mbështjell"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "përpij",
+              "mbështjell"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "ha tepër shpejt"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "gëlltis"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

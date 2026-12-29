@@ -57232,8 +57232,212 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "вить • свить • обвивать • обвить",
-    "level": "B1"
+    "lv": "жадно глотать • обвивать • обвить • обматывать • обмотать",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "жадно глотать • обвивать • обвить • обматывать • обмотать",
+      "explanation": [
+        "Главное: schlingen — это два глагола, которые пишутся одинаково. О еде schlingen значит жадно глотать, то есть быстро и торопливо есть. О шарфе, верёвке или растении schlingen значит обвивать или обматывать вокруг чего-либо.",
+        "Формы у обоих значений одинаковые: schlingt, schlang, hat geschlungen.",
+        "В значении обвивать или обматывать обычно следует um + Akkusativ: etwas um den Hals schlingen — обмотать что-либо вокруг шеи. О растении говорят sich schlingen (обвиваться)."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Не глотай так жадно!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "Собака жадно глотает корм."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Она обмотала шарф вокруг шеи."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "Плющ обвивается вокруг дерева."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Он обмотал верёвку вокруг столба."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "проглотить",
+          "example": "Ich kann die Tablette nicht schlucken. – Я не могу проглотить таблетку."
+        },
+        {
+          "word": "fressen",
+          "meaning": "есть (о животных)",
+          "example": "Die Kuh frisst Gras. – Корова ест траву."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "заворачивать",
+          "example": "Sie wickelt das Geschenk in Papier. – Она заворачивает подарок в бумагу."
+        }
+      ],
+      "tip": [
+        "Смотри, что стоит рядом: с едой глагол значит жадно глотать, а с шарфом, верёвкой или растением — обвивать или обматывать."
+      ],
+      "important": [
+        "Сказать о человеке er schlingt — не комплимент: он ест слишком быстро.",
+        "Проглотить таблетку — это schlucken, а не schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "жадно глотать",
+            "обвивать",
+            "обматывать"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "глотай"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "жадно глотает"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "обмотала"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "обвивается"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "обмотал"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "проглотить"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "есть"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "заворачивать"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "жадно глотать",
+              "обвивать",
+              "обматывать"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "ест слишком быстро"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "Проглотить"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",

@@ -57232,8 +57232,211 @@ const B1_WORDS = [
   },
   {
     "de": "schlingen",
-    "lv": "τυλίγω • πλέκω",
-    "level": "B1"
+    "lv": "καταβροχθίζω • τυλίγω",
+    "level": "B1",
+    "study": {
+      "id": "b1-schlingen",
+      "layout": "standardStudy",
+      "translation": "καταβροχθίζω • τυλίγω",
+      "explanation": [
+        "Βασική ιδέα: το schlingen είναι δύο διαφορετικά ρήματα που γράφονται με τον ίδιο τρόπο. Για φαγητό σημαίνει καταβροχθίζω, δηλαδή τρώω γρήγορα και λαίμαργα. Για κασκόλ, σχοινί ή φυτό σημαίνει τυλίγω κάτι γύρω από κάτι άλλο.",
+        "Οι τύποι είναι ίδιοι και για τις δύο σημασίες: schlingt, schlang, hat geschlungen.",
+        "Με τη σημασία τυλίγω ακολουθεί συνήθως um + αιτιατική: etwas um den Hals schlingen – τυλίγω κάτι γύρω από τον λαιμό. Για τα φυτά λέμε sich schlingen – τυλίγομαι."
+      ],
+      "examples": [
+        {
+          "de": "Schling nicht so!",
+          "lv": "Μην καταβροχθίζεις έτσι το φαγητό!"
+        },
+        {
+          "de": "Der Hund schlingt sein Futter.",
+          "lv": "Ο σκύλος καταβροχθίζει την τροφή του."
+        },
+        {
+          "de": "Sie schlang sich einen Schal um den Hals.",
+          "lv": "Τύλιξε ένα κασκόλ γύρω από τον λαιμό της."
+        },
+        {
+          "de": "Der Efeu schlingt sich um den Baum.",
+          "lv": "Ο κισσός τυλίγεται γύρω από το δέντρο."
+        },
+        {
+          "de": "Er schlang das Seil um den Pfosten.",
+          "lv": "Τύλιξε το σχοινί γύρω από τον στύλο."
+        }
+      ],
+      "comparison": [
+        {
+          "word": "schlucken",
+          "meaning": "καταπίνω",
+          "example": "Ich kann die Tablette nicht schlucken. – Δεν μπορώ να καταπιώ το χάπι."
+        },
+        {
+          "word": "fressen",
+          "meaning": "τρώω (για ζώα)",
+          "example": "Die Kuh frisst Gras. – Η αγελάδα τρώει χορτάρι."
+        },
+        {
+          "word": "wickeln",
+          "meaning": "τυλίγω (σε κάτι)",
+          "example": "Sie wickelt das Geschenk in Papier. – Τυλίγει το δώρο σε χαρτί."
+        }
+      ],
+      "tip": [
+        "Κοίτα τις διπλανές λέξεις: με φαγητό σημαίνει καταβροχθίζω, με κασκόλ, σχοινί ή φυτό σημαίνει τυλίγω."
+      ],
+      "important": [
+        "Το να πεις για κάποιον er schlingt δεν είναι κολακευτικό: τρώει υπερβολικά γρήγορα.",
+        "Το «καταπίνω ένα χάπι» λέγεται schlucken, όχι schlingen."
+      ],
+      "sectionAccents": {
+        "explanation": {
+          "blue": [
+            "sich schlingen",
+            "schlingen",
+            "schlingt",
+            "schlang",
+            "hat geschlungen",
+            "etwas um den Hals schlingen"
+          ],
+          "purple": [
+            "καταβροχθίζω",
+            "τυλίγω",
+            "τυλίγομαι"
+          ]
+        },
+        "examples": [
+          {
+            "de": {
+              "blue": [
+                "Schling"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "καταβροχθίζεις"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "καταβροχθίζει"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "Τύλιξε"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlingt",
+                "sich"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "τυλίγεται"
+              ]
+            }
+          },
+          {
+            "de": {
+              "blue": [
+                "schlang"
+              ]
+            },
+            "lv": {
+              "purple": [
+                "Τύλιξε"
+              ]
+            }
+          }
+        ],
+        "comparison": [
+          {
+            "word": {
+              "green": [
+                "schlucken"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "καταπίνω"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "fressen"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "τρώω"
+              ]
+            }
+          },
+          {
+            "word": {
+              "green": [
+                "wickeln"
+              ]
+            },
+            "meaning": {
+              "purple": [
+                "τυλίγω"
+              ]
+            }
+          }
+        ],
+        "tip": [
+          {
+            "purple": [
+              "καταβροχθίζω",
+              "τυλίγω"
+            ]
+          }
+        ],
+        "important": [
+          {
+            "blue": [
+              "schlingt"
+            ],
+            "purple": [
+              "τρώει υπερβολικά γρήγορα"
+            ]
+          },
+          {
+            "blue": [
+              "schlingen"
+            ],
+            "green": [
+              "schlucken"
+            ],
+            "purple": [
+              "καταπίνω"
+            ]
+          }
+        ]
+      }
+    }
   },
   {
     "de": "Schlitz",
