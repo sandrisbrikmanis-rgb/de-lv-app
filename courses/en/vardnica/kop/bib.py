@@ -96,7 +96,7 @@ for v,s,a,b,w in I:
 CR={f'{x[0]}:{x[1]}':x[4] for x in list(cards(l))+list(lessons(l))}
 G+=f'<h1>{VL} labojumi angļu kursā: {len(M)} rindas</h1>'
 for i,(v,(s,a,b,w)) in enumerate(M.items(),1):
-    s=re.sub('[*_]','',re.sub(r'^[@XECTI] ','',s));en,_,lv=s.partition(' = ') if ' = ' in s else ('(skaidrojums)','',s);a,b=(re.sub('[*_]','',t) for t in(a,CR[v]))
+    s=re.sub('[*_]','',re.sub(r'^[@XECTI] ','',s));en,_,lv=s.partition(' = ') if ' = ' in s else ('(skaidrojums)','',s);a,b=(re.sub('[*_]','',t) for t in(a,CR.get(v,b)))
     G+=f'<div><p><strong>{i}. {html.escape(v)}</strong> — {html.escape(en)}</p><p>Latviski: {html.escape(lv)}</p><p>Bija: {mk(a,b,"v")}</p><p>Ir: {mk(b,a,"j")}</p><p><small>Iemesls: {html.escape(" + ".join(w))}</small></p></div>'
 open(OUT+f'{VL} labojumi.html','w').write(G);print('labojumi',len(M),'parbauditie +',len(o),'nav',len(nv))
 
