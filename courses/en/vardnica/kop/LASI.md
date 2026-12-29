@@ -7,3 +7,6 @@ Darba mape `/home/claude/w`, `kop` = saite uz šo mapi. Valodas kods visur pirma
 5. `izvert.py <l> rada|liec`: Claude lēmums par KATRU atzīmi; žurnāls `cards/tulk/parbaude/<l>-vardnica/`.
 6. `bib.py <l> <commit>`: papildina bibliotēku; `citi.py <l>`: tās pašas kļūdas vācu, spāņu, Meksikas kursā.
 Meklēt: `v.py <l> <vārdi>` | `--en` | `--kur` | `--sk`.
+
+## Pabeigts 29.12.2026: visas 14 valodas
+Katrai valodai `vardnica/<l>/`: `ieliktie.tsv` (bija, ir, iemesls), `noraiditie.tsv`, `neapstiprinatie.tsv`, `citi-ieteikumi.tsv` (tās pašas kļūdas vācu, spāņu, Meksikas kursā, NAV ielikts). SSJČ (cs) darbības vārdi šķirklī ir ar -ti (`net.py` to tagad mēģina).
