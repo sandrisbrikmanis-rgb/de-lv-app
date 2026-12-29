@@ -1,0 +1,39 @@
+"""Saskarnes teksti angļu kursam 32 valodās -> ui-teksti.json. Lauki: nosaukums | mācies | apakšvirsraksts | kartītes | raksti angliski | redzēt angļu vārdu | Kursa apakšvirsraksts | Lielbritānija | ASV"""
+import json,os
+T='''lv|Angļu valoda|Mācies angļu valodu|Tavs viedais ceļvedis angļu valodā pa līmeņiem|Angļu–latviešu kartītes|Uzraksti angliski|Pieskaries kartītei, lai redzētu angļu vārdu.|Angļu valodas pamati soli pa solim|Lielbritānija|ASV
+bg|Английски език|Учете английски|Вашият интелигентен наръчник за английски език по нива|Английско-български карти|Напишете на английски|Докоснете картата, за да видите английската дума.|Основи на английския език стъпка по стъпка|Великобритания|САЩ
+bs|Engleski|Učite engleski|Vaš inteligentni vodič za engleski po nivoima|Englesko-bosanske kartice|Pišite na engleskom|Dodirnite karticu da biste vidjeli englesku riječ.|Osnove engleskog jezika korak po korak|Velika Britanija|SAD
+cs|Angličtina|Učte se anglicky|Váš inteligentní průvodce angličtinou podle úrovní|Anglicko-české kartičky|Pište anglicky|Klepnutím na kartičku zobrazíte anglické slovo.|Základy angličtiny krok za krokem|Velká Británie|USA
+da|Engelsk|Lær engelsk|Din smarte guide til engelsk, niveau for niveau|Engelsk-danske kort|Skriv på engelsk|Tryk på kortet for at se det engelske ord.|Grundlæggende engelsk trin for trin|Storbritannien|USA
+de|Englisch|Englisch lernen|Dein smarter Englisch-Begleiter nach Niveaustufen|Karteikarten Englisch–Deutsch|Schreibe auf Englisch|Tippe auf die Karte, um das englische Wort zu sehen.|Englisch-Grundlagen Schritt für Schritt|Großbritannien|USA
+es|Inglés|Aprender inglés|Tu guía inteligente de inglés por niveles|Tarjetas inglés–español|Escribe en inglés|Toca la tarjeta para ver la palabra inglesa.|Las bases del inglés paso a paso|Gran Bretaña|EE. UU.
+et|Inglise keel|Õpi inglise keelt|Sinu nutikas juhend inglise keele õppimiseks tasemete kaupa|Inglise-eesti kaardid|Kirjuta inglise keeles|Puuduta kaarti, et näha ingliskeelset sõna.|Inglise keele alused samm-sammult|Suurbritannia|USA
+fi|Englannin kieli|Opi englantia|Älykäs englannin kielen oppaasi tasoittain|Englanti–suomi-kortit|Kirjoita englanniksi|Napauta korttia nähdäksesi englanninkielisen sanan.|Englannin kielen perusteet askel askeleelta|Iso-Britannia|Yhdysvallat
+fr|Anglais|Apprendre l’anglais|Votre guide intelligent d’apprentissage de l’anglais par niveau|Cartes anglais–français|Écrivez en anglais|Touchez la carte pour voir le mot anglais.|Les bases de l’anglais étape par étape|Grande-Bretagne|États-Unis
+gr|Αγγλικά|Μάθετε αγγλικά|Ο έξυπνος οδηγός σας για την αγγλική γλώσσα ανά επίπεδο|Αγγλοελληνικές κάρτες|Γράψτε στα αγγλικά|Πατήστε την κάρτα για να δείτε την αγγλική λέξη.|Βασικά αγγλικά βήμα προς βήμα|Μεγάλη Βρετανία|ΗΠΑ
+hr|Engleski|Učite engleski|Vaš inteligentni vodič za engleski po razinama|Englesko-hrvatske kartice|Pišite na engleskom|Dodirnite karticu da biste vidjeli englesku riječ.|Osnove engleskog jezika korak po korak|Velika Britanija|SAD
+hu|Angol|Angol nyelv tanulása|Az intelligens angol nyelvtanulási útmutatód szintenként|Angol–magyar kártyák|Írj angolul|Koppints a kártyára az angol szó megtekintéséhez.|Az angol nyelv alapjai lépésről lépésre|Nagy-Britannia|USA
+is|Enska|Lærðu ensku|Snjalli leiðarvísirinn þinn í ensku eftir getustigum|Ensk-íslensk spjöld|Skrifaðu á ensku|Ýttu á spjaldið til að sjá enska orðið.|Undirstöðuatriði ensku skref fyrir skref|Bretland|Bandaríkin
+it|Inglese|Impara l’inglese|La tua guida intelligente per imparare l’inglese livello per livello|Schede inglese–italiano|Scrivi in inglese|Tocca la scheda per vedere la parola inglese.|Le basi dell’inglese passo dopo passo|Gran Bretagna|Stati Uniti
+lb|Englesch|Léier Englesch|Däin intelligente Guide fir Englesch no Niveau|Englesch-lëtzebuergesch Kaarten|Schreif op Englesch|Tipp op d’Kaart, fir dat englescht Wuert ze gesinn.|D’Basis vum Englesche Schrëtt fir Schrëtt|Groussbritannien|USA
+lt|Anglų kalba|Mokykitės anglų kalbos|Jūsų išmanus anglų kalbos vadovas pagal lygius|Anglų–lietuvių kortelės|Rašykite angliškai|Bakstelėkite kortelę, kad pamatytumėte anglišką žodį.|Anglų kalbos pagrindai žingsnis po žingsnio|Didžioji Britanija|JAV
+mk|Англиски јазик|Учете англиски|Вашиот интелигентен водич за англиски јазик по нивоа|Англиско-македонски картички|Напишете на англиски|Допрете ја картичката за да го видите англискиот збор.|Основи на англискиот јазик чекор по чекор|Велика Британија|САД
+nb|Engelsk|Lær engelsk|Din smarte guide til engelsk, nivå for nivå|Engelsk-norske kort|Skriv på engelsk|Trykk på kortet for å se det engelske ordet.|Grunnleggende engelsk trinn for trinn|Storbritannia|USA
+nl|Engels|Leer Engels|Jouw slimme gids voor Engels per niveau|Engels-Nederlandse kaarten|Schrijf in het Engels|Tik op de kaart om het Engelse woord te zien.|De basis van het Engels, stap voor stap|Groot-Brittannië|VS
+nn|Engelsk|Lær engelsk|Den smarte guiden din til engelsk, nivå for nivå|Engelsk-nynorske kort|Skriv på engelsk|Trykk på kortet for å sjå det engelske ordet.|Grunnleggjande engelsk steg for steg|Storbritannia|USA
+pl|Język angielski|Ucz się angielskiego|Twój inteligentny przewodnik po angielskim według poziomów|Fiszki angielsko-polskie|Napisz po angielsku|Dotknij fiszki, aby zobaczyć angielskie słowo.|Podstawy języka angielskiego krok po kroku|Wielka Brytania|USA
+pt|Inglês|Aprender inglês|O seu guia inteligente para aprender inglês por nível|Cartões inglês–português|Escreva em inglês|Toque no cartão para ver a palavra em inglês.|Bases do inglês passo a passo|Grã-Bretanha|EUA
+ro|Limba engleză|Învață engleza|Ghidul tău inteligent pentru limba engleză pe niveluri|Carduri englez-române|Scrie în engleză|Atinge cardul pentru a vedea cuvântul în engleză.|Bazele limbii engleze pas cu pas|Marea Britanie|SUA
+ru|Английский язык|Учите английский|Ваш умный гид по английскому языку по уровням|Англо-русские карточки|Напишите по-английски|Нажмите на карточку, чтобы увидеть английское слово.|Основы английского языка шаг за шагом|Великобритания|США
+sk|Angličtina|Učte sa po anglicky|Váš inteligentný sprievodca angličtinou podľa úrovní|Anglicko-slovenské kartičky|Napíšte po anglicky|Ťuknite na kartičku a uvidíte anglické slovo.|Základy angličtiny krok za krokom|Veľká Británia|USA
+sl|Angleščina|Učite se angleščino|Vaš inteligentni vodnik za angleščino po ravneh|Angleško-slovenske kartice|Napišite v angleščini|Tapnite kartico, da vidite angleško besedo.|Osnove angleščine korak za korakom|Velika Britanija|ZDA
+sq|Anglisht|Mëso anglisht|Udhëzuesi yt inteligjent i anglishtes sipas niveleve|Karta anglisht-shqip|Shkruaj në anglisht|Prek kartën për të parë fjalën angleze.|Bazat e anglishtes hap pas hapi|Britania e Madhe|SHBA
+sr|Engleski|Učite engleski|Vaš pametni vodič kroz engleski po nivoima|Englesko-srpske kartice|Pišite na engleskom|Dodirnite karticu da vidite englesku reč.|Osnove engleskog jezika korak po korak|Velika Britanija|SAD
+sv|Engelska|Lär dig engelska|Din smarta guide till engelska, nivå för nivå|Engelsk-svenska kort|Skriv på engelska|Tryck på kortet för att se det engelska ordet.|Grunderna i engelska steg för steg|Storbritannien|USA
+tr|İngilizce|İngilizce öğrenin|Seviyelere göre akıllı İngilizce rehberiniz|İngilizce-Türkçe kartlar|İngilizce yazın|İngilizce kelimeyi görmek için karta dokunun.|Adım adım İngilizce temelleri|Büyük Britanya|ABD
+uk|Англійська мова|Вивчайте англійську|Ваш розумний путівник з англійської мови за рівнями|Англійсько-українські картки|Напишіть англійською|Натисніть на картку, щоб побачити англійське слово.|Основи англійської мови крок за кроком|Велика Британія|США'''
+K=['title','learn','subtitle','shell','write','tap','kurss','gb','us'];o={}
+for x in T.split('\n'):
+    c=x.split('|');assert len(c)==10,x;o[c[0]]=dict(zip(K,c[1:]))
+assert len(o)==32
+json.dump(o,open(os.path.dirname(os.path.abspath(__file__))+'/ui-teksti.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
