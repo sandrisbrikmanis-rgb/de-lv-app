@@ -1497,7 +1497,7 @@ const A2_WORDS = [
         "Avtal, försäkringar och abonnemang ingår eller tecknar man med abschließen."
       ],
       "important": [
-        "Abschließen betyder inte bara ”avsluta”: om dörrar betyder det låsa med nyckel.",
+        "Abschließen betyder inte bara ”avsluta”: när det gäller dörrar betyder det låsa med nyckel.",
         "I perfekt säger du hat abgeschlossen, inte ”hat geschlossen ab”."
       ],
       "sectionAccents": {
@@ -3755,7 +3755,7 @@ const A2_WORDS = [
       "translation": "ansträngande • tröttsam",
       "explanation": [
         "Grundtanke: anstrengend är ett adjektiv som betyder ansträngande, tröttande: det beskriver något som kräver stor ansträngning: ein anstrengender Tag, eine anstrengende Arbeit. Det är bildat av sich anstrengen (anstränga sig).",
-        "Det beskriver orsaken, inte en människas tillstånd: en trött människa är müde, men ett arbete eller en dag är anstrengend. Om en person betyder anstrengend att han eller hon tröttar ut andra med sitt beteende.",
+        "Det beskriver orsaken, inte en människas tillstånd: en trött människa är müde, men ett arbete eller en dag är anstrengend. När det gäller en person betyder anstrengend att han eller hon tröttar ut andra med sitt beteende.",
         "Substantivet är die Anstrengung (ansträngning), i plural die Anstrengungen. Adjektivet används också utan ändelse efter ett verb: Das ist anstrengend."
       ],
       "examples": [
@@ -8886,7 +8886,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Om människor betyder bedienen betjäna, om apparater kunna använda; i båda fallen står objektet i ackusativ.",
+        "När det gäller människor betyder bedienen betjäna, när det gäller apparater betyder det kunna använda; i båda fallen står objektet i ackusativ.",
         "Uttrycket Bedienen Sie sich! är en artig uppmaning att ta så mycket man vill."
       ],
       "important": [
@@ -16458,7 +16458,7 @@ const A2_WORDS = [
       "translation": "somna • domna",
       "explanation": [
         "Grundidé: einschlafen är ett starkt partikelverb: er schläft ein, schlief ein, ist eingeschlafen. Hjälpverbet är sein. Det betyder somna, somna in.",
-        "I överförd betydelse, om en kroppsdel, betyder det domna: Mein Fuß ist eingeschlafen (foten har domnat)."
+        "I överförd betydelse, när det gäller en kroppsdel, betyder det domna: Mein Fuß ist eingeschlafen (foten har domnat)."
       ],
       "examples": [
         {
@@ -17035,7 +17035,7 @@ const A2_WORDS = [
       "translation": "trång • smal",
       "explanation": [
         "Grundidé: eng är ett adjektiv som betyder smal, trång (gata, rum), åtsittande (kläder), nära (vänskap) och trång när det finns för lite plats. Komparation: eng, enger, am engsten.",
-        "Om kläder betyder eng för trång, tätt intill kroppen: Die Hose ist zu eng. Om relationer: eng befreundet (nära vänner)."
+        "När det gäller kläder betyder eng för trång, tätt intill kroppen: Die Hose ist zu eng. När det gäller relationer: eng befreundet (nära vänner)."
       ],
       "examples": [
         {
@@ -36836,7 +36836,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "skarp • stark",
       "explanation": [
-        "Huvudidé: scharf är ett adjektiv med flera betydelser. Om ett föremål betyder det vass (scharfes Messer – en vass kniv), om mat betyder det stark, kryddstark smak (scharfes Essen). I överförd betydelse kan det också betyda tvär eller kraftig: eine scharfe Kurve (en skarp kurva), scharf bremsen (tvärbromsa).",
+        "Huvudidé: scharf är ett adjektiv med flera betydelser. När det gäller ett föremål betyder det vass (scharfes Messer – en vass kniv), när det gäller mat betyder det stark, kryddstark smak (scharfes Essen). I överförd betydelse kan det också betyda tvär eller kraftig: eine scharfe Kurve (en skarp kurva), scharf bremsen (tvärbromsa).",
         "Komparativ är schärfer (med omljud), superlativ am schärfsten. Framför ett substantiv: ein scharfes Messer, scharfe Soße.",
         "Bra att komma ihåg: scharf gäller stark smak (chili, pepparrot), inte salt smak — salt heter salzig."
       ],
@@ -40181,7 +40181,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "stiga • klättra",
       "explanation": [
-        "Huvudidé: steigen betyder stiga och klättra, alltså röra sig uppåt eller in i ett fordon. Om priser, temperatur och nivå betyder det öka, stiga.",
+        "Huvudidé: steigen betyder stiga och klättra, alltså röra sig uppåt eller in i ett fordon. När det gäller priser, temperatur och nivå betyder det öka, stiga.",
         "Former: steigt, stieg, ist gestiegen (hjälpverbet sein). Vanliga konstruktioner: auf einen Berg steigen (klättra upp på ett berg), in den Bus steigen (stiga på bussen), Die Preise steigen (priserna stiger).",
         "Med prefix: einsteigen (stiga på), aussteigen (stiga av), umsteigen (byta tåg eller buss)."
       ],
@@ -45694,7 +45694,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "långt • vid",
       "explanation": [
-        "Grundidé: weit är både adjektiv och adverb. Om avstånd betyder det avlägsen, långt: Die Schule ist weit. Om kläder, rum och fält betyder det vid, rymlig, öppen.",
+        "Grundidé: weit är både adjektiv och adverb. När det gäller avstånd betyder det avlägsen, långt: Die Schule ist weit. När det gäller kläder, rum och fält betyder det vid, rymlig, öppen.",
         "Komparation: weit, weiter, am weitesten. Framför ett adjektiv i komparativ betyder weit mycket: weit besser (mycket bättre).",
         "Vanliga fraser: wie weit? (hur långt?), weit weg (långt borta), von weitem (på långt håll)."
       ],
@@ -46731,7 +46731,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "gå upp i vikt • öka",
       "explanation": [
-        "Grundidé: zunehmen är ett partikelverb: nimmt zu, nahm zu, hat zugenommen. Om en person betyder det att gå upp i vikt: Ich habe zugenommen.",
+        "Grundidé: zunehmen är ett partikelverb: nimmt zu, nahm zu, hat zugenommen. När det gäller en person betyder det att gå upp i vikt: Ich habe zugenommen.",
         "I överförd betydelse betyder det att öka eller tillta: Der Verkehr nimmt zu, der Wind nimmt zu. Med an anger man vad som ökar: an Gewicht zunehmen.",
         "Motsatsen är abnehmen (gå ner i vikt, minska). Förledet zu- skiljs av i satsen: Er nimmt zu."
       ],
@@ -46780,7 +46780,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Förledet zu- är skiljbart: Ich nehme zu, men ..., dass ich zunehme.",
-        "Om månen betyder zunehmender Mond tilltagande måne."
+        "När det gäller månen betyder zunehmender Mond tilltagande måne."
       ],
       "sectionAccents": {
         "explanation": {
@@ -48579,7 +48579,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "stor",
       "explanation": [
-        "Grundidé: groß är ett adjektiv som betyder stor till storlek, omfång eller betydelse. Om en person betyder groß lång: Er ist 1,90 m groß.",
+        "Grundidé: groß är ett adjektiv som betyder stor till storlek, omfång eller betydelse. När det gäller en person betyder groß lång: Er ist 1,90 m groß.",
         "Komparation: groß, größer, am größten (ß). Substantivet är die Größe (storlek, längd).",
         "I överförd betydelse: ein großes Problem (ett stort problem), ein großer Tag (en stor dag). Motsatsen är klein."
       ],
@@ -48627,7 +48627,7 @@ const A2_WORDS = [
         "Kom ihåg ß: groß, größer, am größten."
       ],
       "important": [
-        "groß om en person betyder lång, men om ett föremål betyder det stor: substantivet avgör betydelsen.",
+        "groß om en person betyder lång, men när det gäller ett föremål betyder det stor: substantivet avgör betydelsen.",
         "Framför ett substantiv böjs groß: ein großer Mann, eine große Stadt, ein großes Haus."
       ],
       "sectionAccents": {
@@ -49004,7 +49004,7 @@ const A2_WORDS = [
       "translation": "liten",
       "explanation": [
         "Grundidé: klein är ett adjektiv som betyder liten: om storlek, omfång, ålder eller betydelse. Das Zimmer ist klein, ein kleines Problem.",
-        "Komparation: klein, kleiner, am kleinsten. Om ett barn betyder klein liten till åldern: Als ich klein war ...",
+        "Komparation: klein, kleiner, am kleinsten. När det gäller ett barn betyder klein liten till åldern: Als ich klein war ...",
         "Motsatsen är groß. Substantiverat betyder die Kleinen de små, barnen."
       ],
       "examples": [
@@ -50644,7 +50644,7 @@ const A2_WORDS = [
       "explanation": [
         "Grundidé: gleich är ett ord med två huvudbetydelser. Som adjektiv betyder det lika, likadan: Die beiden Taschen sind gleich. Som adverb betyder det genast, snart: Ich komme gleich.",
         "Adjektiv: das gleiche Problem (samma problem). Frasen Das ist mir gleich betyder det spelar ingen roll för mig. Adverbet (genast) anger nära framtid eller en handling direkt efter något: gleich nach dem Essen.",
-        "Sammanhanget avgör betydelsen: vid jämförelse betyder det lika, om tid betyder det genast."
+        "Sammanhanget avgör betydelsen: vid jämförelse betyder det lika, när det gäller tid betyder det genast."
       ],
       "examples": [
         {

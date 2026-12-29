@@ -492,7 +492,7 @@ const B2_WORDS = [
         "Boyun eğmeyeceğini söylemek istiyorsan Ich finde mich nicht damit ab de."
       ],
       "important": [
-        "sich olmadan kullanılan abfinden ile karıştırma: o, tazminat ödemek ya da parayla tatmin etmek demektir.",
+        "sich olmadan kullanılan abfinden ile karıştırma: O, tazminat ödemek ya da parayla tatmin etmek demektir.",
         "Perfekt biçimi hat sich abgefunden olur (-ge- ab- ile kök arasında), geabfunden değil."
       ],
       "sectionAccents": {
@@ -1008,7 +1008,7 @@ const B2_WORDS = [
         }
       ],
       "tip": [
-        "Anlamı bağlam belirler: giysilerle abtragen eskitmek, duvarla yıkmak, yemekle kaldırıp götürmek demektir.",
+        "Anlamı bağlam belirler: Giysilerle abtragen eskitmek, duvarla yıkmak, yemekle kaldırıp götürmek demektir.",
         "Restoranda yemek sırasında masa toplanırken sık sık abtragen sözcüğünü duyarsın."
       ],
       "important": [
@@ -1235,7 +1235,7 @@ const B2_WORDS = [
         "Karşıtını hatırla: sich abwenden (yüz çevirmek) ve sich zuwenden (yönelmek)."
       ],
       "important": [
-        "sich abwenden ile abwenden farklı anlamlara sahiptir: dönüşlü fiil yüz çevirmeyi anlatır, abwenden + Akkusativ ise tehlikeyi önlemeyi.",
+        "sich abwenden ile abwenden farklı anlamlara sahiptir: Dönüşlü fiil yüz çevirmeyi anlatır, abwenden + Akkusativ ise tehlikeyi önlemeyi.",
         "Perfekt'te sich abwenden fiilinde abgewandt biçimi abgewendet biçiminden daha sık kullanılır."
       ],
       "sectionAccents": {
@@ -1582,11 +1582,11 @@ const B2_WORDS = [
       ],
       "tip": [
         "Genellikle auf ile (auf Äußerlichkeiten achten) ya da nur ile kullanılır: nur eine Äußerlichkeit.",
-        "Sözcük çoğu zaman eleştirel bir tını taşır: bir şeyin yalnızca yüzeysel olduğunu gösterir."
+        "Sözcük çoğu zaman eleştirel bir tını taşır: Bir şeyin yalnızca yüzeysel olduğunu gösterir."
       ],
       "important": [
         "Çoğul Äußerlichkeiten, tekilden çok daha sık kullanılır.",
-        "Äußerlichkeit tarafsız bir görünüş anlamı taşımaz: bir insanın görünüşüne das Äußere denir."
+        "Äußerlichkeit tarafsız bir görünüş anlamı taşımaz: Bir insanın görünüşüne das Äußere denir."
       ],
       "sectionAccents": {
         "explanation": {
@@ -2002,7 +2002,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Bir şey dışarı akıyorsa Perfekt'te yardımcı fiil sein (ist ausgeströmt), nesne varsa haben olur (hat Ruhe ausgeströmt).",
-        "Ausströmen ile ausschütten (dökmek) aynı şey değildir: dökme işini bir insan yapar."
+        "Ausströmen ile ausschütten (dökmek) aynı şey değildir: Dökme işini bir insan yapar."
       ],
       "sectionAccents": {
         "explanation": {
@@ -3001,7 +3001,7 @@ const B2_WORDS = [
         "Sık kullanılan karşıt: sich nicht begnügen — biri daha fazlasını istediğinde."
       ],
       "important": [
-        "Sich begnügen, zufrieden sein ile aynı şey değildir: kişinin isteklerini azalttığını anlatır.",
+        "Sich begnügen, zufrieden sein ile aynı şey değildir: Kişinin isteklerini azalttığını anlatır.",
         "Perfekt hat sich begnügt biçimindedir (ge- olmadan)."
       ],
       "sectionAccents": {
@@ -3335,7 +3335,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Sich bemächtigen Akkusativ değil, Genitiv ister.",
-        "ermächtigen (yetki vermek) ile karıştırma: o başka bir sözcüktür."
+        "ermächtigen (yetki vermek) ile karıştırma: O başka bir sözcüktür."
       ],
       "sectionAccents": {
         "explanation": {
@@ -3993,7 +3993,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Bu fiille mit değil, auf kullanılır.",
-        "Sich beschränken, sich begnügen ile aynı şey değildir: birincisi kişinin kendini sınırlamasını, ikincisi yetinmeyi anlatır."
+        "Sich beschränken, sich begnügen ile aynı şey değildir: Birincisi kişinin kendini sınırlamasını, ikincisi yetinmeyi anlatır."
       ],
       "sectionAccents": {
         "explanation": {
@@ -4433,8 +4433,8 @@ const B2_WORDS = [
         "Bir şey olarak faaliyet göstermek anlamında als kullanılır: sich als Künstler betätigen."
       ],
       "important": [
-        "sich sözcüğünü unutma: o olmadan betätigen faaliyet göstermek değil, çalıştırmak demektir.",
-        "Sich betätigen, arbeiten ile aynı şey değildir: yalnızca ücretli işi değil, etkin bir katılımı anlatır."
+        "sich sözcüğünü unutma: O olmadan betätigen faaliyet göstermek değil, çalıştırmak demektir.",
+        "Sich betätigen, arbeiten ile aynı şey değildir: Yalnızca ücretli işi değil, etkin bir katılımı anlatır."
       ],
       "sectionAccents": {
         "explanation": {
@@ -6381,7 +6381,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Gök gürültüsü: es donnert, hat gedonnert ile; ist ile değil.",
-        "Donnern yalnızca gök gürültüsü için kullanılmaz: ağır taşıtlar ya da öfkeli bir ses için de kullanılabilir."
+        "Donnern yalnızca gök gürültüsü için kullanılmaz: Ağır taşıtlar ya da öfkeli bir ses için de kullanılabilir."
       ],
       "sectionAccents": {
         "explanation": {
@@ -7462,7 +7462,7 @@ const B2_WORDS = [
         "Sözcük bütün sıfatlar gibi çekim ekleri alır: ein eigenwilliger Mensch."
       ],
       "important": [
-        "eigenwillig, willkürlich (keyfî, kurala bağlı olmayan) ile aynı şey değildir: kişinin kendi iradesini ve tarzını anlatır.",
+        "eigenwillig, willkürlich (keyfî, kurala bağlı olmayan) ile aynı şey değildir: Kişinin kendi iradesini ve tarzını anlatır.",
         "Sözcük hem eleştirel hem takdir edici olabilir; bu, cümleye bağlıdır."
       ],
       "sectionAccents": {
@@ -7846,7 +7846,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Sich einlassen mit jemandem çoğu zaman eleştirel duyulur, sanki ilişki istenmeyen bir şeymiş gibi.",
-        "sich olmadan einlassen ile karıştırma: o içeri almak demektir."
+        "sich olmadan einlassen ile karıştırma: O içeri almak demektir."
       ],
       "sectionAccents": {
         "explanation": {
@@ -9004,7 +9004,7 @@ const B2_WORDS = [
       ],
       "tip": [
         "sich über etwas empören (+ Akkusativ) kalıbını ezberle.",
-        "sich empören, sich ärgern fiilinden daha güçlüdür: ahlaki bir öfkeyi anlatır."
+        "sich empören, sich ärgern fiilinden daha güçlüdür: Ahlaki bir öfkeyi anlatır."
       ],
       "important": [
         "über edatından sonra Akkusativ gelir: über die Lüge, über der Lüge değil.",
@@ -10431,8 +10431,8 @@ const B2_WORDS = [
         "Boyun eğme söz konusuysa sık sık Dativ gelir: sich dem Willen ergeben."
       ],
       "important": [
-        "sich olmadan ergeben ile karıştırma: o bir sonuç vermek demektir (Das ergibt Sinn).",
-        "Anlamı genellikle özne belirler: bir şey — ortaya çıkar, bir insan — teslim olur."
+        "sich olmadan ergeben ile karıştırma: O bir sonuç vermek demektir (Das ergibt Sinn).",
+        "Anlamı genellikle özne belirler: Bir şey — ortaya çıkar, bir insan — teslim olur."
       ],
       "sectionAccents": {
         "explanation": {
@@ -12673,7 +12673,7 @@ const B2_WORDS = [
       "explanation": [
         "sich fügen bir kurala, karara ya da koşullara boyun eğmek (sich dem Beschluss fügen) veya bir bütüne katılmak, uyum sağlamak (sich in die Gruppe fügen) demektir.",
         "Biçimleri: fügt sich, fügte sich, hat sich gefügt. Boyun eğme anlamında sık sık Dativ gelir (sich dem Willen fügen), uyum ya da razı olma anlamında — in + Akkusativ (sich in sein Schicksal fügen).",
-        "Alles fügt sich ifadesi şu demektir: her şey yavaş yavaş yerine oturuyor, her şey yoluna giriyor. sich olmadan fügen geçişlidir: Teile zusammenfügen — parçaları birleştirmek."
+        "Alles fügt sich ifadesi şu demektir: Her şey yavaş yavaş yerine oturuyor, her şey yoluna giriyor. sich olmadan fügen geçişlidir: Teile zusammenfügen — parçaları birleştirmek."
       ],
       "examples": [
         {
@@ -14165,7 +14165,7 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "biçimlenmek • şekillenmek",
       "explanation": [
-        "sich gestalten şekillenmek, gelişmek demektir — bir olay, görüşmeler ya da gelecek için: nasıl bir hâl alacağını anlatır. Ardından genellikle bir sıfat (schwierig, positiv) ya da zu + Dativ (zu einem Erfolg) gelir.",
+        "sich gestalten şekillenmek, gelişmek demektir — bir olay, görüşmeler ya da gelecek için: Nasıl bir hâl alacağını anlatır. Ardından genellikle bir sıfat (schwierig, positiv) ya da zu + Dativ (zu einem Erfolg) gelir.",
         "Biçimleri: gestaltet sich, gestaltete sich, hat sich gestaltet. Özne genellikle soyut bir isimdir: Verhandlungen, Zukunft, Abend, Zusammenarbeit.",
         "sich olmadan gestalten şekillendirmek, düzenlemek demektir (den Garten gestalten)."
       ],
@@ -15991,7 +15991,7 @@ const B2_WORDS = [
       ],
       "important": [
         "sich herausbilden tek seferlik bir olayı değil, adım adım ilerleyen bir süreci anlatır.",
-        "bilden (oluşturmak, kurmak) ile karıştırma: o geçişli bir fiildir."
+        "bilden (oluşturmak, kurmak) ile karıştırma: O geçişli bir fiildir."
       ],
       "sectionAccents": {
         "explanation": {
@@ -16582,7 +16582,7 @@ const B2_WORDS = [
       ],
       "important": [
         "sich hervortun ayrılabilen bir fiildir: Er tut sich hervor, ama Er hat sich hervorgetan.",
-        "hervorheben (vurgulamak, bir şeyi öne çıkarmak) ile karıştırma: o geçişlidir ve dönüşlü değildir."
+        "hervorheben (vurgulamak, bir şeyi öne çıkarmak) ile karıştırma: O geçişlidir ve dönüşlü değildir."
       ],
       "sectionAccents": {
         "explanation": {
@@ -17035,7 +17035,7 @@ const B2_WORDS = [
       ],
       "important": [
         "sich hingeben çoğu zaman bir şeye tamamen dalmayı anlatır ve kulağa yüksek üsluplu gelir.",
-        "sich ergeben (teslim olmak, sonuç olarak çıkmak) ile karıştırma: o başka bir fiildir."
+        "sich ergeben (teslim olmak, sonuç olarak çıkmak) ile karıştırma: O başka bir fiildir."
       ],
       "sectionAccents": {
         "explanation": {
@@ -19379,7 +19379,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Nachdruck bu anlamda tekildir; çoğul die Nachdrucke baskılar için kullanılır.",
-        "Druck (basınç, baskı) ile karıştırma: o başka bir anlamdır."
+        "Druck (basınç, baskı) ile karıştırma: O başka bir anlamdır."
       ],
       "sectionAccents": {
         "explanation": {
@@ -20980,7 +20980,7 @@ const B2_WORDS = [
       ],
       "tip": [
         "Nazik bir davetten sonra şöyle diyebilirsin: Beim nächsten Mal revanchiere ich mich!",
-        "Anlamı bağlam belirler: teşekkür durumunda sözcük olumludur, spor ve kavga durumlarında öç anlamı taşır."
+        "Anlamı bağlam belirler: Teşekkür durumunda sözcük olumludur, spor ve kavga durumlarında öç anlamı taşır."
       ],
       "important": [
         "revanchieren her zaman kötü bir öç almak demek değildir; günlük dilde çoğu zaman iyilikle karşılık verilir.",
@@ -24002,7 +24002,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Unterlagen tek bir belge değil, bir belgeler bütünüdür; tek bir belgeye das Dokument denir.",
-        "Grundlage (temel, esas) ile karıştırma: o daha geniş, daha soyut bir sözcüktür."
+        "Grundlage (temel, esas) ile karıştırma: O daha geniş, daha soyut bir sözcüktür."
       ],
       "sectionAccents": {
         "explanation": {
@@ -24631,7 +24631,7 @@ const B2_WORDS = [
         "Er verfügt über … ifadesi „onun … var” demektir ve ilk anlamdan daha sık kullanılır."
       ],
       "important": [
-        "verfügen (belirlemek) ile verfügen über (elinde bulundurmak, sahip olmak) karıştırma: edat anlamı değiştirir.",
+        "verfügen (belirlemek) ile verfügen über (elinde bulundurmak, sahip olmak) karıştırma: Edat anlamı değiştirir.",
         "verfügen belirlemek anlamına geldiğinde über edatı gerekmez."
       ],
       "sectionAccents": {
@@ -25080,7 +25080,7 @@ const B2_WORDS = [
       ],
       "important": [
         "sich versehen bir göz kusuru anlamına gelmez; yanlış görmeyi ya da hatayı anlatır.",
-        "sich versehen (yanılmak) ile versehen mit (… ile donatmak) karıştırma: ikincisinde sich yoktur."
+        "sich versehen (yanılmak) ile versehen mit (… ile donatmak) karıştırma: İkincisinde sich yoktur."
       ],
       "sectionAccents": {
         "explanation": {
@@ -28065,7 +28065,7 @@ const B2_WORDS = [
       ],
       "tip": [
         "Birinden bir şey istiyorsan: etwas von jemandem fordern (von + Dativ).",
-        "fordern — fördern ikilisini ayırt et: umlaut olmadan o istemek, ö ise desteklemek demektir."
+        "fordern — fördern ikilisini ayırt et: Umlaut olmadan o istemek, ö ise desteklemek demektir."
       ],
       "important": [
         "Kendisinden bir şey istenen kişi genellikle von ile belirtilir: etwas von jemandem fordern."

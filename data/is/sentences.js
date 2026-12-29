@@ -2501,7 +2501,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Es ist halb acht.",
-    "lv": "Klukkan er hálf átta.",
+    "lv": "Klukkan er hálfátta.",
     "level": "Sätze"
   },
   {
@@ -2846,7 +2846,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Es ist halb sieben.",
-    "lv": "Klukkan er hálf sjö.",
+    "lv": "Klukkan er hálfsjö.",
     "level": "Sätze"
   },
   {
@@ -2996,7 +2996,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Der Zug fährt um halb sieben ab.",
-    "lv": "Lestin fer klukkan hálf sjö.",
+    "lv": "Lestin fer klukkan hálfsjö.",
     "level": "Sätze"
   },
   {
@@ -3296,7 +3296,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Es fängt um halb acht an.",
-    "lv": "Hún byrjar klukkan hálf átta.",
+    "lv": "Hún byrjar klukkan hálfátta.",
     "level": "Sätze"
   },
   {

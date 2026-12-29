@@ -4813,7 +4813,7 @@ const A1_WORDS = [
       "explanation": [
         "Kern: das is het bepaald lidwoord van onzijdige zelfstandige naamwoorden in de nominatief en accusatief: das Kind, das Haus, das Auto. Het Duits heeft drie geslachten die niet altijd met het Nederlands overeenkomen (das Auto, maar de auto), dus leer je het lidwoord altijd samen met het woord.",
         "In de andere naamvallen heeft het onzijdige lidwoord dem (datief) en des (genitief); in het meervoud is het voor alle geslachten die.",
-        "Das is ook een aanwijzend voornaamwoord (Das ist mein Bruder — dat is mijn broer) en een betrekkelijk voornaamwoord. Verwar het niet met dass (dat, voegwoord): dat schrijf je met dubbel s en gebruik je in bijzinnen."
+        "Das is ook een aanwijzend voornaamwoord (Das ist mein Bruder — dat is mijn broer) en een betrekkelijk voornaamwoord. Verwar het niet met dass (dat, voegwoord): dat schrijf je met dubbele s en gebruik je in bijzinnen."
       ],
       "examples": [
         {
@@ -5025,7 +5025,7 @@ const A1_WORDS = [
       "explanation": [
         "Kern: dass is het onderschikkende voegwoord 'dat', dat een bijzin inleidt na woorden als sagen, wissen, denken, hoffen en uitdrukkingen als Es ist schön …: Ich weiß, dass du müde bist.",
         "Vóór dass midden in de zin staat altijd een komma (in het Nederlands meestal niet). In de bijzin staat de persoonsvorm aan het eind: …, dass er keine Zeit hat.",
-        "Dass schrijf je met dubbel s. Het onzijdige lidwoord en aanwijzend voornaamwoord das is een ander woord."
+        "Dass schrijf je met dubbele s. Het onzijdige lidwoord en aanwijzend voornaamwoord das is een ander woord."
       ],
       "examples": [
         {
@@ -25273,7 +25273,7 @@ const A1_WORDS = [
         }
       ],
       "tip": [
-        "Een precieze tijd zeg je met um: um 7 Uhr, um halb acht (half acht).",
+        "Een precieze tijd zeg je met um: um 7 Uhr, um halb acht (halfacht).",
         "Een ongeveer-tijd zeg je met gegen: gegen 7 Uhr."
       ],
       "important": [

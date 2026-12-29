@@ -5653,7 +5653,7 @@ const B2_WORDS = [
         {
           "word": "dieses",
           "meaning": "αυτό (εδώ)",
-          "example": "Dieses Buch gefällt mir. – Αυτό το βιβλίο μου αρέσει."
+          "example": "Dieses Buch gefällt mir. – Αυτό το βιβλίο μού αρέσει."
         }
       ],
       "tip": [
@@ -10178,7 +10178,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Η λέξη είναι υφολογικά υψηλή· στην καθημερινή γλώσσα λες Mitleid haben ή helfen.",
-        "Μην τη μπερδεύεις με το begnadigen (δίνω χάρη νομικά, π.χ. σε κατάδικο)."
+        "Μην την μπερδεύεις με το begnadigen (δίνω χάρη νομικά, π.χ. σε κατάδικο)."
       ],
       "sectionAccents": {
         "explanation": {

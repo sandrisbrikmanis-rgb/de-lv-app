@@ -8115,7 +8115,7 @@ const A1_WORDS = [
   {
     "de": "Frühstück",
     "de_article": "das",
-    "lv": "petit-déjeuner",
+    "lv": "petit déjeuner",
     "level": "A1",
     "de_plural": "die Frühstücke"
   },
@@ -28161,7 +28161,7 @@ const A1_WORDS = [
       "explanation": [
         "Idée principale : zum est la contraction de zu + dem, donc zu avec le datif devant un nom masculin ou neutre. Il signifie au ou chez le (direction) : zum Bahnhof, zum Bäcker ; il exprime aussi un but : zum Frühstück, zum Geburtstag.",
         "Au féminin, on emploie zur (zu der), au pluriel zu den. Avec un infinitif substantivé, zum exprime le but : zum Lesen (pour lire).",
-        "Zum Frühstück signifie « au petit-déjeuner » ou « pour le petit-déjeuner », selon le contexte."
+        "Zum Frühstück signifie « au petit déjeuner » ou « pour le petit déjeuner », selon le contexte."
       ],
       "examples": [
         {
@@ -28174,7 +28174,7 @@ const A1_WORDS = [
         },
         {
           "de": "Was möchtest du zum Frühstück?",
-          "lv": "Que veux-tu au petit-déjeuner ?"
+          "lv": "Que veux-tu au petit déjeuner ?"
         },
         {
           "de": "Zum Geburtstag wünsche ich dir alles Gute.",
@@ -28258,7 +28258,7 @@ const A1_WORDS = [
             },
             "lv": {
               "purple": [
-                "au petit-déjeuner"
+                "au petit déjeuner"
               ]
             }
           },
@@ -29045,7 +29045,7 @@ const A1_WORDS = [
         },
         {
           "de": "Was isst du zum Frühstück?",
-          "lv": "Qu'est-ce que tu manges au petit-déjeuner ?"
+          "lv": "Qu'est-ce que tu manges au petit déjeuner ?"
         },
         {
           "de": "Er hat noch nichts gegessen.",

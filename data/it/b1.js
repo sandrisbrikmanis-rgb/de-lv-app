@@ -54688,7 +54688,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "tostare • abbrustolire",
       "explanation": [
-        "Idea principale: rösten significa tostare, abbrustolire o far dorare un alimento (pane, noci, chicchi di caffè) a secco o con poco olio, finché diventa bruno e croccante.",
+        "Idea principale: rösten significa tostare, abbrustolire o far dorare un alimento (pane, noci, chicchi di caffè) a secco o con poco olio, finché non diventa bruno e croccante.",
         "Forme: er röstet, röstete, hat geröstet. Il verbo è transitivo e regge l'accusativo: das Brot rösten, Kaffee rösten.",
         "Il participio geröstet si usa come aggettivo: geröstete Mandeln (mandorle tostate), gerösteter Kaffee."
       ],

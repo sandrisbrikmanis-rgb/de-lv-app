@@ -522,7 +522,7 @@ const A1_WORDS = [
         "Haftanın günleri ve günün bölümleriyle am kullanılır: am Dienstag, am Morgen."
       ],
       "important": [
-        "Her 'yanında' an değildir: birinin yanında (ziyarette, evinde) kalmak bei ile söylenir.",
+        "Her 'yanında' an değildir: Birinin yanında (ziyarette, evinde) kalmak bei ile söylenir.",
         "an + Akkusativ çoğu zaman 'yanında' anlamına gelmez; denken an, glauben an gibi fiillerde düşünülen ya da inanılan şeyi bağlar."
       ],
       "sectionAccents": {
@@ -4071,7 +4071,7 @@ const A1_WORDS = [
       ],
       "important": [
         "Bleiben güçlü bir fiildir: blieb, ist geblieben.",
-        "wohnen ile karıştırma: sürekli yaşadığın yer wohnen, geçici olarak bulunduğun yer bleiben ile söylenir."
+        "wohnen ile karıştırma: Sürekli yaşadığın yer wohnen, geçici olarak bulunduğun yer bleiben ile söylenir."
       ],
       "sectionAccents": {
         "explanation": {
@@ -4815,7 +4815,7 @@ const A1_WORDS = [
       "explanation": [
         "das, Nominativ ve Akkusativ'de nötr isimlerin belirli artikelidir: das Kind, das Haus, das Auto. Türkçede artikel yoktur, bu yüzden cinsiyeti sözcükle birlikte öğrenmek gerekir.",
         "Diğer hâllerde nötr isimlerde dem (Dativ) ve des (Genitiv) kullanılır; çoğulda bütün cinsiyetler için die gelir.",
-        "Das aynı zamanda işaret zamiri (Das ist mein Bruder — bu benim erkek kardeşim) ve ilgi zamiridir. dass (ki) ile karıştırma: o iki s ile yazılır ve yan cümlelerde kullanılır."
+        "Das aynı zamanda işaret zamiri (Das ist mein Bruder — bu benim erkek kardeşim) ve ilgi zamiridir. dass (ki) ile karıştırma: O iki s ile yazılır ve yan cümlelerde kullanılır."
       ],
       "examples": [
         {
@@ -5289,7 +5289,7 @@ const A1_WORDS = [
         "der artikelini isimle birlikte öğren: der Tisch."
       ],
       "important": [
-        "Der yalnızca eril biçim değildir: dişil bir isim Dativ'de de aynı biçimi alır: der Frau.",
+        "Der yalnızca eril biçim değildir: Dişil bir isim Dativ'de de aynı biçimi alır: der Frau.",
         "'ich sehe der Mann' yazma; Akkusativ'de den Mann olmalı."
       ],
       "sectionAccents": {
@@ -5510,7 +5510,7 @@ const A1_WORDS = [
       ],
       "important": [
         "Dativ'de dişil isimler der alır: mit der Frau, 'mit die Frau' değil.",
-        "Die yalnızca dişil cinsiyeti göstermez: çoğul da olabilir."
+        "Die yalnızca dişil cinsiyeti göstermez: Çoğul da olabilir."
       ],
       "sectionAccents": {
         "explanation": {
@@ -7347,7 +7347,7 @@ const A1_WORDS = [
       ],
       "important": [
         "Fahren yürüyerek gitmeyi anlatmaz — bunun için gehen vardır.",
-        "Fahren 'uçmak' değildir: uçakla gitmek Almancada fliegen olur."
+        "Fahren 'uçmak' değildir: Uçakla gitmek Almancada fliegen olur."
       ],
       "sectionAccents": {
         "explanation": {
@@ -8176,7 +8176,7 @@ const A1_WORDS = [
       "explanation": [
         "für alıcıyı, amacı ya da bir zaman dilimini gösteren bir edattır: Das Geschenk ist für dich (hediye senin için), für zwei Wochen (iki haftalığına), Danke für die Hilfe (yardım için teşekkürler).",
         "Für her zaman Akkusativ ister: für mich, für den Plan, für die Kinder. ich bin für … ifadesinde '… taraftarıyım, … lehindeyim' demektir. Was für ein …? sorusunda 'nasıl bir' demektir.",
-        "Für çoğu zaman 'için' ile karşılanır, ama her zaman değil: süre bildirirken (für zwei Wochen) ya da taraf tutarken (ich bin für …) başka ifadeler kullanılır."
+        "Für çoğu zaman 'için' ile karşılanır, ama her zaman değil: Süre bildirirken (für zwei Wochen) ya da taraf tutarken (ich bin für …) başka ifadeler kullanılır."
       ],
       "examples": [
         {
@@ -8872,7 +8872,7 @@ const A1_WORDS = [
       ],
       "important": [
         "Üçüncü tekil kişide er gibt olur ('er gebt' değil); gebt, ihr biçimidir.",
-        "Es gibt 'o veriyor' demek değildir: 'var' anlamında kalıplaşmış bir ifadedir."
+        "Es gibt 'o veriyor' demek değildir: 'Var' anlamında kalıplaşmış bir ifadedir."
       ],
       "sectionAccents": {
         "explanation": {
@@ -9035,7 +9035,7 @@ const A1_WORDS = [
       "layout": "standardStudy",
       "translation": "hoşa gitmek • beğenilmek",
       "explanation": [
-        "gefallen 'hoşa gitmek' demektir: beğenilen şey cümlenin öznesidir (Nominativ), beğenen kişi ise Dativ'dedir: Das Buch gefällt mir (kitap hoşuma gidiyor).",
+        "gefallen 'hoşa gitmek' demektir: Beğenilen şey cümlenin öznesidir (Nominativ), beğenen kişi ise Dativ'dedir: Das Buch gefällt mir (kitap hoşuma gidiyor).",
         "Biçimler: es gefällt, gefiel, hat gefallen. Birkaç şey beğeniliyorsa fiil çoğul olur: Die Schuhe gefallen mir.",
         "Gefallen anlık bir izlenimi (görünüş, deneyim) anlatır; uzun süreli bir sevgi için (yemek, insan) daha çok mögen kullanılır."
       ],
@@ -10025,7 +10025,7 @@ const A1_WORDS = [
         "Karşılaştırma derecesi umlaut alır: groß → größer."
       ],
       "important": [
-        "Groß bir binanın „yüksek” olduğunu söylemez: yüksek bir bina ein hohes Haus olur.",
+        "Groß bir binanın „yüksek” olduğunu söylemez: Yüksek bir bina ein hohes Haus olur.",
         "İsviçre'de ß kullanılmaz ve gross yazılır; başka yerlerde groß yazılır."
       ],
       "sectionAccents": {
@@ -10235,8 +10235,8 @@ const A1_WORDS = [
         "Großeltern çoğuldur, bu yüzden fiil de çoğul olur: Die Großeltern kommen."
       ],
       "important": [
-        "Großeltern ile Eltern aynı şey değildir: anne baba Eltern demektir.",
-        "Tek bir büyükanne ya da büyükbaba için Großeltern kullanılmaz: o Großmutter ya da Großvater olur."
+        "Großeltern ile Eltern aynı şey değildir: Anne baba Eltern demektir.",
+        "Tek bir büyükanne ya da büyükbaba için Großeltern kullanılmaz: O Großmutter ya da Großvater olur."
       ],
       "sectionAccents": {
         "explanation": {
@@ -10487,7 +10487,7 @@ const A1_WORDS = [
       ],
       "important": [
         "Karşılaştırmada „gutter” deme; doğrusu besser.",
-        "Gut „güzel” demek değildir: güzel ya da hoş için schön kullanılır."
+        "Gut „güzel” demek değildir: Güzel ya da hoş için schön kullanılır."
       ],
       "sectionAccents": {
         "explanation": {
@@ -18307,7 +18307,7 @@ const A1_WORDS = [
         "Guten Morgen! ifadesinde der Morgen ismi vardır; „yarına kadar, yarın görüşürüz” için bis morgen de."
       ],
       "important": [
-        "Morgen früh ≠ heute Morgen: ilki „yarın sabah”, ikincisi „bu sabah”.",
+        "Morgen früh ≠ heute Morgen: İlki „yarın sabah”, ikincisi „bu sabah”.",
         "morgen kelimesinden sonra günün bölümü büyük harfle yazılır: morgen Abend, morgen Nachmittag."
       ],
       "sectionAccents": {
@@ -19228,7 +19228,7 @@ const A1_WORDS = [
       ],
       "important": [
         "Natürlich ve künstlich birbirinin karşıtıdır.",
-        "Dikkat et: “doğal” anlamındaki natürlich, isimden önce çekim eki alır."
+        "Dikkat et: “Doğal” anlamındaki natürlich, isimden önce çekim eki alır."
       ],
       "sectionAccents": {
         "explanation": {
@@ -19421,7 +19421,7 @@ const A1_WORDS = [
         }
       ],
       "tip": [
-        "Nehmen – nahm – genommen: temel biçimleri nimmt ile birlikte öğren.",
+        "Nehmen – nahm – genommen: Temel biçimleri nimmt ile birlikte öğren.",
         "Ulaşım araçlarıyla: den Bus/den Zug nehmen — otobüsle/trenle gitmek."
       ],
       "important": [
@@ -20345,7 +20345,7 @@ const A1_WORDS = [
         }
       ],
       "tip": [
-        "Ob = acaba (dolaylı soruda), wenn = eğer, dass = ki: üçünü birlikte öğren.",
+        "Ob = acaba (dolaylı soruda), wenn = eğer, dass = ki: Üçünü birlikte öğren.",
         "Ob bağlacından sonra fiil cümlenin sonuna gider: …, ob er morgen kommt."
       ],
       "important": [
@@ -22370,7 +22370,7 @@ const A1_WORDS = [
         }
       ],
       "tip": [
-        "Schwimmen – schwamm – geschwommen: üç biçimi birlikte öğren.",
+        "Schwimmen – schwamm – geschwommen: Üç biçimi birlikte öğren.",
         "Yüzmek = schwimmen; suya girip serinlemek = baden."
       ],
       "important": [
@@ -23239,7 +23239,7 @@ const A1_WORDS = [
       "layout": "standardStudy",
       "translation": "kendini • kendine",
       "explanation": [
-        "sich, 3. kişi ve kibar hitap biçimi Sie için kullanılan dönüşlü zamirdir: eylemin, onu yapanın kendisine yöneldiğini gösterir. Akkusativ ve Dativ biçimi aynıdır: sich.",
+        "sich, 3. kişi ve kibar hitap biçimi Sie için kullanılan dönüşlü zamirdir: Eylemin, onu yapanın kendisine yöneldiğini gösterir. Akkusativ ve Dativ biçimi aynıdır: sich.",
         "Diğer kişiler için başka biçimler kullanılır: ich – mich, du – dich, wir – uns, ihr – euch. Örneğin er wäscht sich (yıkanıyor), ama ich wasche mich.",
         "Pek çok Almanca fiil dönüşlüdür (sich freuen, sich setzen, sich vorstellen); bu fiiller sich ile birlikte öğrenilmelidir."
       ],
@@ -23302,7 +23302,7 @@ const A1_WORDS = [
           ],
           "purple": [
             "dönüşlü",
-            "eylemin",
+            "Eylemin",
             "yapanın kendisine"
           ]
         },
@@ -28646,7 +28646,7 @@ const A1_WORDS = [
       "layout": "standardStudy",
       "translation": "televizyon",
       "explanation": [
-        "das Fernsehen nötr bir isimdir ve bir medya ya da programların bütünü olarak televizyonu anlatır. Çoğulu pratikte yoktur: tekil kullanılır. Genellikle im ile kullanılır: im Fernsehen (televizyonda), beim Fernsehen (televizyon izlerken; televizyonda çalışırken de).",
+        "das Fernsehen nötr bir isimdir ve bir medya ya da programların bütünü olarak televizyonu anlatır. Çoğulu pratikte yoktur: Tekil kullanılır. Genellikle im ile kullanılır: im Fernsehen (televizyonda), beim Fernsehen (televizyon izlerken; televizyonda çalışırken de).",
         "fernsehen (televizyon izlemek) fiilinden türemiş bir isimdir. Cihaza der Fernseher, etkinliğe ise fernsehen denir.",
         "İsim büyük harfle yazılır; fiil olarak fernsehen ayrılabilen bir fiildir."
       ],
@@ -28691,7 +28691,7 @@ const A1_WORDS = [
       ],
       "important": [
         "Das Fernsehen nötrdür, bu yüzden das Fernsehen denir.",
-        "das Fernsehen ile der Fernseher sözcüklerini karıştırma: birincisi medya, ikincisi cihazdır."
+        "das Fernsehen ile der Fernseher sözcüklerini karıştırma: Birincisi medya, ikincisi cihazdır."
       ],
       "sectionAccents": {
         "explanation": {
@@ -30298,7 +30298,7 @@ const A1_WORDS = [
       ],
       "important": [
         "Zaman bildirirken Uhr biçim değiştirmez: drei Uhr denir, \"drei Uhren\" değil.",
-        "Die Uhr ve die Stunde farklıdır: ilki bir alet ya da zaman noktası, ikincisi ise süredir."
+        "Die Uhr ve die Stunde farklıdır: İlki bir alet ya da zaman noktası, ikincisi ise süredir."
       ],
       "sectionAccents": {
         "explanation": {
@@ -30501,7 +30501,7 @@ const A1_WORDS = [
         "Zurzeit bitişik yazılır."
       ],
       "important": [
-        "Zeit, Wetter ile aynı şey değildir: hava durumu için das Wetter kullanılır.",
+        "Zeit, Wetter ile aynı şey değildir: Hava durumu için das Wetter kullanılır.",
         "Kaçıncı kez olduğunu Zeit değil, Mal bildirir: zum ersten Mal."
       ],
       "sectionAccents": {

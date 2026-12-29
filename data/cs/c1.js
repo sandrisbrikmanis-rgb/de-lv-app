@@ -1924,7 +1924,7 @@ const C1_WORDS = [
       ],
       "important": [
         "Příčestí minulé je zusammengefasst (s -ge- mezi zusammen a fasst).",
-        "Nezaměňuj se zusammenstellen: to znamená sestavit, nikoli stručně převyprávět."
+        "Nezaměňuj ho se zusammenstellen: to znamená sestavit, nikoli stručně převyprávět."
       ],
       "sectionAccents": {
         "explanation": {

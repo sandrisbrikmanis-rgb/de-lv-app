@@ -217,7 +217,7 @@ const DIALOGUE_ID_MAP = {
   },
   "diag_055": {
     "de": "Vergiss dein Frühstück nicht!",
-    "lv": "N'oubliez pas le petit-déjeuner !"
+    "lv": "N'oubliez pas le petit déjeuner !"
   },
   "diag_056": {
     "de": "Klara, deck bitte den Tisch!",

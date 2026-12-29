@@ -1214,7 +1214,7 @@ const COURSE_LESSON_DATA = {
           "der Schrank — de kast",
           "der Stuhl (deer sjtoel) — de stoel",
           "die Stühle — de stoelen",
-          "die Tischlampe — de bureaulamp",
+          "die Tischlampe — de tafellamp",
           "das Bücherbrett — de boekenplank",
           "die Landkarte (die lantkarte) — de landkaart",
           "glücklich — gelukkig",
@@ -1402,7 +1402,7 @@ const COURSE_LESSON_DATA = {
             "de": "Hast du einen Schreibtisch?"
           },
           {
-            "lv": "Ja, ik heb een bureau en een bureaulamp.",
+            "lv": "Ja, ik heb een bureau en een tafellamp.",
             "de": "Ja, ich habe einen Schreibtisch und eine Tischlampe."
           },
           {

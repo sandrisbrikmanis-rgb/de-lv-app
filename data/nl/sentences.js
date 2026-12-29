@@ -2501,7 +2501,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Es ist halb acht.",
-    "lv": "Het is half acht.",
+    "lv": "Het is halfacht.",
     "level": "Sätze"
   },
   {
@@ -2846,7 +2846,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Es ist halb sieben.",
-    "lv": "Het is half zeven.",
+    "lv": "Het is halfzeven.",
     "level": "Sätze"
   },
   {
@@ -2996,7 +2996,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Der Zug fährt um halb sieben ab.",
-    "lv": "De trein vertrekt om half zeven.",
+    "lv": "De trein vertrekt om halfzeven.",
     "level": "Sätze"
   },
   {
@@ -3296,7 +3296,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Es fängt um halb acht an.",
-    "lv": "Het begint om half acht.",
+    "lv": "Het begint om halfacht.",
     "level": "Sätze"
   },
   {
