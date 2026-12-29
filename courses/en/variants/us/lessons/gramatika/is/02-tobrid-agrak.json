@@ -1,0 +1,358 @@
+{
+ "id": "pagePastMore",
+ "title": "Hvað stóð yfir og hvernig var það áður",
+ "subtitle": "I was reading, I used to live, he had gone",
+ "intro": "*I went* nægir ekki til að segja sögu. Hér lærir þú að segja hvað stóð yfir á þeirri stundu, hvernig eitthvað var áður fyrr og hvað hafði þá þegar gerst.",
+ "sections": [
+  {
+   "title": "Þrjár nýjar myndir",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I was reading*",
+       "ég var að lesa",
+       "þetta stóð enn yfir á þeirri stundu"
+      ],
+      [
+       "*I used to live*",
+       "ég bjó áður fyrr",
+       "þannig var það áður en ekki lengur"
+      ],
+      [
+       "*he had gone*",
+       "hann var farinn",
+       "það gerðist á undan öðrum atburði"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when he came.",
+       "Ég var að lesa þegar hann kom."
+      ],
+      [
+       "I used to live in London.",
+       "Áður fyrr bjó ég í London."
+      ],
+      [
+       "When I came home, he had already gone.",
+       "Þegar ég kom heim var hann þegar farinn."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "when",
+       "þegar"
+      ],
+      [
+       "while",
+       "á meðan"
+      ],
+      [
+       "before",
+       "áður, áður fyrr"
+      ],
+      [
+       "yesterday evening",
+       "í gærkvöldi"
+      ],
+      [
+       "ring → *rang* → *rung*",
+       "hringja"
+      ],
+      [
+       "fall → *fell* → *fallen*",
+       "detta, falla"
+      ],
+      [
+       "leave → *left* → *left*",
+       "fara, fara burt"
+      ],
+      [
+       "know → *knew* → *known*",
+       "vita, þekkja"
+      ],
+      [
+       "hungry",
+       "svangur"
+      ],
+      [
+       "tired",
+       "þreyttur"
+      ],
+      [
+       "sleep → *slept* → *slept*",
+       "sofa"
+      ],
+      [
+       "train",
+       "lest"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I was reading* — eitthvað stóð yfir",
+   "b": [
+    {
+     "t": "text",
+     "s": "Taktu *was* eða *were* og sögn með *-ing*. Þetta er sama mynd og *I am reading*, aðeins í þátíð."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*be*",
+      "*read*",
+      "*play*"
+     ],
+     "rows": [
+      [
+       "I",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "he / she / it",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "we",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "they",
+       "were",
+       "reading",
+       "playing"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What were you doing yesterday evening?",
+       "Hvað varst þú að gera í gærkvöldi?"
+      ],
+      [
+       "It was raining and we were sitting at home.",
+       "Það rigndi og við sátum heima."
+      ],
+      [
+       "The children were not sleeping.",
+       "Börnin voru ekki sofandi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Oft eru tvær myndir í einni setningu: *I was reading* sýnir hvað stóð yfir en *he came* hvað gerðist á meðan."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The phone rang while we were eating.",
+       "Síminn hringdi á meðan við vorum að borða."
+      ],
+      [
+       "Paul was climbing a tree when he fell.",
+       "Paul var að klifra upp í tré þegar hann datt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Með *know, like, want* og með *have* í merkingunni „eiga“ er myndin með *-ing* yfirleitt ekki notuð:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I knew him well.",
+       "Ég þekkti hann vel."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I used to live* — áður fyrr, ekki lengur",
+   "b": [
+    {
+     "t": "text",
+     "s": "Segðu *used to* (jú:st tú) og grunnmyndina. Þannig er sagt frá því hvernig eitthvað var einu sinni eða hvað gerðist oft áður fyrr."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Grandmother used to sing in the evening.",
+       "Áður fyrr söng amma á kvöldin."
+      ],
+      [
+       "There used to be a mill here.",
+       "Áður fyrr var mylla hér."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Á eftir *did* er skrifað *use to*, án *-d*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you use to play here?",
+       "Lékst þú þér hér áður fyrr?"
+      ],
+      [
+       "I didn't use to like soup.",
+       "Áður fyrr þótti mér súpa ekki góð."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Engin slík mynd er til í nútíð. Um það sem þú gerir yfirleitt núna er sagt *I usually read*."
+    }
+   ]
+  },
+  {
+   "title": "*he had gone* — enn fyrr",
+   "b": [
+    {
+     "t": "text",
+     "s": "Taktu *had* og þriðju myndina; það er eins í öllum persónum. Þessi mynd er notuð þegar sagt er frá liðnum tíma og sýna á að eitthvað hafði gerst enn fyrr. Stutt er sagt *I'd, he'd*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The train had already left when we came to the station.",
+       "Þegar við komum á lestarstöðina var lestin þegar farin."
+      ],
+      [
+       "I was hungry because I had not eaten.",
+       "Ég var svangur, því að ég hafði ekki borðað."
+      ],
+      [
+       "She had never seen a wolf before.",
+       "Hún hafði aldrei séð úlf áður."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ef sagt er frá atburðum í réttri röð nægir venjuleg þátíð:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He opened the door, went in and sat down.",
+       "Hann opnaði dyrnar, fór inn og settist."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Íslenska gerir oft sama mun: „ég var að lesa“ og „ég las“. En um að sitja, standa og sofa er sagt „ég sat, stóð, svaf“ þótt enska noti myndina með *-ing*. Veldu því eftir merkingunni:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when you called.",
+       "Ég var að lesa þegar þú hringdir."
+      ],
+      [
+       "I read that book last year.",
+       "Ég las þessa bók í fyrra."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Þátíðarmyndin *read* er skrifuð eins og grunnmyndin en borin fram (red)."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hvað varst þú að gera þegar ég kom?",
+       "What were you doing when I came?"
+      ],
+      [
+       "Við vorum að borða þegar Anna kom.",
+       "We were eating when Anna came."
+      ],
+      [
+       "Mary var ekki sofandi, hún var að lesa. (með *-ing*)",
+       "Mary was not sleeping; she was reading."
+      ],
+      [
+       "Áður fyrr átti ég hund. (með *used to*)",
+       "I used to have a dog."
+      ],
+      [
+       "Áður fyrr bjó Paul hér. (með *used to*)",
+       "Paul used to live here."
+      ],
+      [
+       "Ég var þreyttur, því að ég hafði ekki sofið.",
+       "I was tired because I had not slept."
+      ],
+      [
+       "Þau voru þegar farin. (með *go*)",
+       "They had already gone."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir síðunni „Þátíð“"
+}

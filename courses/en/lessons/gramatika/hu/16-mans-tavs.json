@@ -1,0 +1,237 @@
+{
+ "id": "pagePossessive",
+ "title": "Enyém, tiéd, kié?",
+ "subtitle": "mine, yours, whose",
+ "intro": "A *my, your, his* már ismerős: ezek a főnév előtt állnak. Itt azokat az alakokat találod, amelyek önállóan állnak: ez a könyv az enyém — *mine*.",
+ "sections": [
+  {
+   "title": "*my* vagy *mine*?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "főnévvel",
+      "főnév nélkül"
+     ],
+     "rows": [
+      [
+       "*my* book",
+       "*mine*"
+      ],
+      [
+       "*your* book",
+       "*yours*"
+      ],
+      [
+       "*his* book",
+       "*his*"
+      ],
+      [
+       "*her* book",
+       "*hers*"
+      ],
+      [
+       "*our* book",
+       "*ours*"
+      ],
+      [
+       "*their* book",
+       "*theirs*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This book is mine.",
+       "Ez a könyv az enyém."
+      ],
+      [
+       "Is this key yours?",
+       "Ez a kulcs a tiéd?"
+      ],
+      [
+       "Our house is old, but theirs is new.",
+       "A mi házunk régi, de az övék új."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Az „egy barátom” angolul *a friend of mine*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A friend of mine lives here.",
+       "Itt lakik egy barátom."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "own",
+       "saját"
+      ],
+      [
+       "end",
+       "valaminek a vége"
+      ],
+      [
+       "wash",
+       "mosni, megmosni"
+      ],
+      [
+       "sell → *sold*",
+       "eladni"
+      ],
+      [
+       "food",
+       "étel, eledel"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kinek a …? Kié?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Whose bag is this?",
+       "Kinek a táskája ez?"
+      ],
+      [
+       "Whose are these shoes?",
+       "Kié ez a cipő?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ne keverd össze: a *whose* jelentése „kinek a …, kié”, a *who's* viszont a *who is* vagy a *who has* rövid alakja. Mindkettőt egyformán ejtjük: (húz)."
+    }
+   ]
+  },
+  {
+   "title": "Birtokos személyjel helyett külön szó",
+   "b": [
+    {
+     "t": "text",
+     "s": "A magyarban a birtokos személyjel mutatja, kié valami: „a fia, a kezem”. Az angolban külön szó kell: *my, his, her* … — aszerint, kihez tartozik. Testrészek és ruhadarabok mellett sem szoktuk elhagyni."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He loves his son.",
+       "Szereti a fiát."
+      ],
+      [
+       "I am washing my hands.",
+       "Mosom a kezemet."
+      ],
+      [
+       "I have my own room.",
+       "Van saját szobám."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*Paul's* vagy *of*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Emberek és állatok neve után *'s* áll. Ha a többes szám már *-s* végű, csak aposztrófot teszünk: *my brother's car* — egy fivéré, *my brothers' car* — több fivéré. De: *the children's room* — a gyermekek szobája."
+    },
+    {
+     "t": "text",
+     "s": "Dolgok és helyek esetében gyakran *of* áll:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We live at the end of the street.",
+       "Az utca végén lakunk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz: *its* és *it's*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az *its* aposztróf nélkül azt jelenti: „annak a …”, az *it's* viszont az *it is* vagy az *it has* rövid alakja:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The dog is eating its food.",
+       "A kutya az eledelét eszi."
+      ],
+      [
+       "It's a big dog.",
+       "Ez egy nagy kutya."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ez a táska az enyém.",
+       "This bag is mine."
+      ],
+      [
+       "Kinek a kulcsa ez?",
+       "Whose key is this?"
+      ],
+      [
+       "Ez a kutya a tiéd?",
+       "Is this dog yours?"
+      ],
+      [
+       "Ez nem az ő (nő) könyve, hanem az enyém.",
+       "It is not her book; it is mine."
+      ],
+      [
+       "Eladták a házukat.",
+       "They sold their house."
+      ],
+      [
+       "Paul az egyik barátom.",
+       "Paul is a friend of mine."
+      ],
+      [
+       "Saját autója van. (nő)",
+       "She has her own car."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 21. lecke után ajánlott"
+}

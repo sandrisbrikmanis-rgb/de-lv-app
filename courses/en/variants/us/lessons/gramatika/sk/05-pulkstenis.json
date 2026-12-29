@@ -1,0 +1,316 @@
+{
+ "id": "pageTime",
+ "title": "Hodiny, dni a dátumy",
+ "subtitle": "at six, on Monday, in May, half past six",
+ "intro": "Tu sa naučíš povedať, koľko je hodín a kedy sa niečo deje: *at*, *on* alebo *in*.",
+ "sections": [
+  {
+   "title": "Koľko je hodín?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What time is it?",
+       "Koľko je hodín?"
+      ],
+      [
+       "It is six o'clock.",
+       "Je šesť hodín."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ten past six",
+       "šesť hodín desať minút"
+      ],
+      [
+       "a quarter past six",
+       "štvrť na sedem"
+      ],
+      [
+       "half past six",
+       "pol siedmej",
+       "doslova: polovica po šiestej"
+      ],
+      [
+       "twenty to seven",
+       "o dvadsať minút sedem"
+      ],
+      [
+       "a quarter to seven",
+       "trištvrte na sedem"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pozor na polovicu a štvrť: slovenské „pol siedmej“ a „štvrť na sedem“ sa pozerajú na siedmu, ale angličtina na šiestu: *half past six*, *a quarter past six*. V britskej hovorovej reči sa povie aj krátko *half six* a znamená to isté, teda pol siedmej, nie pol šiestej. V Amerike sa namiesto *past* často hovorí *after*: *ten after six*."
+    },
+    {
+     "t": "text",
+     "s": "*o'clock* sa hovorí iba pri celej hodine. *am* je od polnoci do poludnia, *pm* od poludnia do polnoci: *7 am*, *7 pm*."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "Monday, Tuesday",
+       "pondelok, utorok"
+      ],
+      [
+       "Wednesday, Thursday",
+       "streda, štvrtok"
+      ],
+      [
+       "Friday, Saturday, Sunday",
+       "piatok, sobota, nedeľa"
+      ],
+      [
+       "January, February, March",
+       "január, február, marec"
+      ],
+      [
+       "April, May, June",
+       "apríl, máj, jún"
+      ],
+      [
+       "July, August, September",
+       "júl, august, september"
+      ],
+      [
+       "October, November, December",
+       "október, november, december"
+      ],
+      [
+       "leave",
+       "odchádzať, odísť"
+      ],
+      [
+       "get up",
+       "vstávať"
+      ],
+      [
+       "I was born",
+       "narodil som sa"
+      ],
+      [
+       "birthday",
+       "narodeniny"
+      ],
+      [
+       "date",
+       "dátum"
+      ],
+      [
+       "train",
+       "vlak"
+      ],
+      [
+       "store",
+       "obchod"
+      ],
+      [
+       "wait",
+       "čakať"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*at*, *on* alebo *in*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*at* + hodina",
+       "*at six, at night, at the weekend*",
+       "o šiestej, v noci, cez víkend (v Amerike: *on the weekend*)"
+      ],
+      [
+       "*on* + deň alebo dátum",
+       "*on Monday, on May 3, on my birthday*",
+       "v pondelok, 3. mája, na moje narodeniny"
+      ],
+      [
+       "*in* + mesiac, ročné obdobie, rok",
+       "*in May, in summer, in 2026*",
+       "v máji, v lete, v roku 2026"
+      ],
+      [
+       "*in* + časť dňa",
+       "*in the morning, in the evening*",
+       "ráno, večer"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store opens at nine.",
+       "Obchod sa otvára o deviatej."
+      ],
+      [
+       "We don't work on Sundays.",
+       "V nedele nepracujeme."
+      ],
+      [
+       "I was born in May.",
+       "Narodil som sa v máji."
+      ],
+      [
+       "I drink tea in the morning.",
+       "Ráno pijem čaj."
+      ],
+      [
+       "He works at night.",
+       "Pracuje v noci."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pred *this, next, last* a *every* netreba ani jedno z týchto slovíčok:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am working this evening.",
+       "Dnes večer pracujem."
+      ],
+      [
+       "She comes every Monday.",
+       "Prichádza každý pondelok."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dátum",
+   "b": [
+    {
+     "t": "text",
+     "s": "Píše sa *3 May*, ale hovorí sa *the third of May*. V Amerike sa píše *May 3*. Rok sa zvyčajne delí na dve časti: *1998* — *nineteen ninety-eight*, *2026* — *twenty twenty-six*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What's the date today?",
+       "Koľkého je dnes?"
+      ],
+      [
+       "It is the third of May.",
+       "Je tretieho mája."
+      ],
+      [
+       "My birthday is on the tenth of June.",
+       "Narodeniny mám desiateho júna."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pozor na číslice: *03/04/2026* je v Británii 3. apríl, ale v Amerike 4. marec."
+    }
+   ]
+  },
+  {
+   "title": "Od koľkej do koľkej?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "from nine to five",
+       "od deviatej do piatej"
+      ],
+      [
+       "until six",
+       "do šiestej",
+       "celý čas až do tej chvíle"
+      ],
+      [
+       "by six",
+       "do šiestej",
+       "najneskôr o šiestej"
+      ],
+      [
+       "in ten minutes",
+       "o desať minút"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store is open until six.",
+       "Obchod je otvorený do šiestej."
+      ],
+      [
+       "Come back by six!",
+       "Vráť sa do šiestej! (najneskôr)"
+      ],
+      [
+       "The bus leaves in ten minutes.",
+       "Autobus odchádza o desať minút."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vlak odchádza o pol ôsmej.",
+       "The train leaves at half past seven."
+      ],
+      [
+       "Je o desať minút päť.",
+       "It is ten to five."
+      ],
+      [
+       "O koľkej vstávaš?",
+       "What time do you get up?"
+      ],
+      [
+       "Prišiel v pondelok.",
+       "He came on Monday."
+      ],
+      [
+       "V lete je teplo.",
+       "It is warm in summer."
+      ],
+      [
+       "Mary sa narodila v apríli.",
+       "Mary was born in April."
+      ],
+      [
+       "Počkaj do ôsmej!",
+       "Wait until eight!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po 21. lekcii"
+}

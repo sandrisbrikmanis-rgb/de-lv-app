@@ -1,0 +1,285 @@
+{
+ "id": "pageArticles2",
+ "title": "Artikel: déi schwéierst Fäll",
+ "subtitle": "go to school, play the piano, in Latvia",
+ "intro": "D’Grondlage kenns du vun der Säit „Artikelen“. Hei si Fäll, bei deenen ee séier e Feeler mécht.",
+ "sections": [
+  {
+   "title": "Een, dësen oder allgemeng?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Fir d’éischte Kéier nennt een eppes mat *a*, duerno mat *the*, well et da scho kloer ass, wéi eent gemengt ass:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is a dog in the garden. The dog is black.",
+       "Am Gaart ass en Hond. Den Hond ass schwaarz."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Schwätzt ee vun allen am Allgemengen, da seet een de Plural ouni Artikel:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like dogs.",
+       "Ech hunn Hënn gär. (all, allgemeng)"
+      ],
+      [
+       "I like the dogs in this picture.",
+       "Ech hunn d’Hënn op dësem Bild gär. (genee dës)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Genee esou ass et mat Wierder ouni Plural: *I like music. I like the music in this film.*"
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hospital",
+       "d’Spidol"
+      ],
+      [
+       "piano",
+       "de Piano"
+      ],
+      [
+       "film",
+       "de Film"
+      ],
+      [
+       "same",
+       "dee selwechten, déi selwecht, dat selwecht"
+      ],
+      [
+       "sea",
+       "d’Mier"
+      ],
+      [
+       "the USA",
+       "d’USA"
+      ],
+      [
+       "bus",
+       "de Bus"
+      ],
+      [
+       "football",
+       "de Futtball"
+      ],
+      [
+       "I am from",
+       "ech kommen aus"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Schoul, Aarbecht, Bett",
+   "b": [
+    {
+     "t": "text",
+     "s": "An dësen Ausdréck steet op Englesch keen Artikel, anescht wéi dacks op Lëtzebuergesch:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*go to school, be at school*",
+       "an d’Schoul goen, an der Schoul sinn"
+      ],
+      [
+       "*go to work, be at work*",
+       "op d’Aarbecht goen, op der Aarbecht sinn"
+      ],
+      [
+       "*go to bed, be in bed*",
+       "an d’Bett goen, am Bett sinn"
+      ],
+      [
+       "*at home, by bus, by car*",
+       "doheem, mam Bus, mam Auto"
+      ],
+      [
+       "*have breakfast, at night*",
+       "Kaffi drénken (moies iessen), an der Nuecht"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The children are at school.",
+       "D’Kanner sinn an der Schoul. (si léieren)"
+      ],
+      [
+       "I am waiting in front of the school.",
+       "Ech waarde virun der Schoul. (et geet ëm d’Gebai)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Am britteschen Englesch ass e Kranken *in hospital*, an Amerika — *in the hospital*."
+    }
+   ]
+  },
+  {
+   "title": "Mat *the*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*play the piano*",
+       "Piano spillen",
+       "awer: *play football*"
+      ],
+      [
+       "*the sun, the moon*",
+       "d’Sonn, de Mound",
+       "et gëtt nëmmen een dovun"
+      ],
+      [
+       "*the first, the best, the same*",
+       "deen éischten, dee beschten, dee selwechten"
+      ],
+      [
+       "*in the morning, in the evening*",
+       "moies, owes",
+       "awer: *at night*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mary plays the piano very well.",
+       "D’Mary spillt ganz gutt Piano."
+      ],
+      [
+       "We go to the same school.",
+       "Mir ginn an déi selwecht Schoul."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Länner, Flëss, Bierger",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ouni Artikel",
+       "*Latvia, London, Lake Geneva, Mount Everest*",
+       "Länner, Stied, Séien, eenzel Bierger; och Virnimm: *Paul*, net *the Paul*"
+      ],
+      [
+       "mat *the*",
+       "*the USA, the UK, the Netherlands*",
+       "Länner mat „Staaten“, „Kinnekräich“ oder engem Plural am Numm"
+      ],
+      [
+       "mat *the*",
+       "*the Thames, the Baltic Sea, the Alps*",
+       "Flëss, Mierer, Biergketten"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in the USA.",
+       "Si schafft an den USA."
+      ],
+      [
+       "The Thames is a long river.",
+       "D’Themse ass e laange Floss."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ausriff",
+   "b": [
+    {
+     "t": "text",
+     "s": "No *what* oder *such* brauch een *a* oder *an* bei engem Substantiv am Singular, dat een ziele kann:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What a beautiful day!",
+       "Wat e schéinen Dag!"
+      ],
+      [
+       "It was such a long film!",
+       "Et war esou e laange Film!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kanner hu Kaze gär. (allgemeng)",
+       "Children like cats."
+      ],
+      [
+       "Den Hond ass am Gaart. (eisen Hond)",
+       "The dog is in the garden."
+      ],
+      [
+       "D’Anna ass an der Schoul. (hatt léiert)",
+       "Anna is at school."
+      ],
+      [
+       "Hie spillt Piano. (hie kann dat)",
+       "He plays the piano."
+      ],
+      [
+       "Ech kommen aus Lettland.",
+       "I am from Latvia."
+      ],
+      [
+       "Mir wunnen am selwechten Haus.",
+       "We live in the same house."
+      ],
+      [
+       "Wat e groussen Hond!",
+       "What a big dog!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 21"
+}

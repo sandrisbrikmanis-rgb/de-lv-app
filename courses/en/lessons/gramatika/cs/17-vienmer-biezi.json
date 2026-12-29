@@ -1,0 +1,294 @@
+{
+ "id": "pageAdverbs",
+ "title": "Vždy, často, příliš, dost",
+ "subtitle": "always, often, well, too, enough",
+ "intro": "Česky může slovo „vždy“ stát na různých místech věty. V angličtině mají taková slova své pevné místo.",
+ "sections": [
+  {
+   "title": "Jak často?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*always*",
+       "vždy"
+      ],
+      [
+       "*usually*",
+       "obvykle"
+      ],
+      [
+       "*often*",
+       "často"
+      ],
+      [
+       "*sometimes*",
+       "někdy"
+      ],
+      [
+       "*rarely*",
+       "zřídka, málokdy"
+      ],
+      [
+       "*never*",
+       "nikdy"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Stojí před slovesem, ale za *am, is, are, was, were*. Je-li ve větě pomocné slovo (*can, have, will* …), stojí za ním."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He always comes late.",
+       "Vždy přichází pozdě."
+      ],
+      [
+       "She is often tired.",
+       "Je často unavená."
+      ],
+      [
+       "I can never find my key.",
+       "Nikdy nemohu najít svůj klíč."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U *never* je sloveso na rozdíl od češtiny bez *not*. *sometimes* a *usually* mohou stát i na začátku věty:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sometimes I walk to school.",
+       "Někdy chodím do školy pěšky."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Delší výrazy bývají na konci věty:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We eat together twice a week.",
+       "Dvakrát týdně jíme společně."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "late",
+       "pozdě"
+      ],
+      [
+       "tired",
+       "unavený"
+      ],
+      [
+       "find",
+       "najít"
+      ],
+      [
+       "walk",
+       "jít pěšky"
+      ],
+      [
+       "twice a week",
+       "dvakrát týdně"
+      ],
+      [
+       "music",
+       "hudba"
+      ],
+      [
+       "sound",
+       "znít"
+      ],
+      [
+       "wait",
+       "čekat"
+      ],
+      [
+       "happy",
+       "šťastný, rád"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jak to dělá?",
+   "b": [
+    {
+     "t": "text",
+     "s": "K většině slov se přidává *-ly*: *slow* → *slowly*, *quick* → *quickly*, *happy* → *happily*. Některá je třeba se naučit:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "good → *well*",
+       "dobrý → dobře"
+      ],
+      [
+       "fast → *fast*",
+       "rychlý → rychle"
+      ],
+      [
+       "hard → *hard*",
+       "tvrdý, těžký → pilně, silně"
+      ],
+      [
+       "late → *late*",
+       "pozdní → pozdě"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works hard.",
+       "Pilně pracuje."
+      ],
+      [
+       "She hardly works.",
+       "Téměř nepracuje."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jak vidíš, *hardly* není „pilně“, ale „téměř ne“."
+    },
+    {
+     "t": "text",
+     "s": "Po *be, look* (vypadat), *taste, sound* a *feel* (cítit se) je potřeba slovo bez *-ly*, i když česky říkáme „chutná dobře“:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The soup tastes good.",
+       "Polévka chutná dobře."
+      ],
+      [
+       "You look tired.",
+       "Vypadáš unaveně."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Neodděluj sloveso od předmětu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mezi sloveso a předmět se nic nevkládá; *very much* a *well* stojí až za ním:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like music very much.",
+       "Mám velmi rád hudbu."
+      ],
+      [
+       "She speaks English well.",
+       "Mluví dobře anglicky."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Příliš a dost",
+   "b": [
+    {
+     "t": "text",
+     "s": "*too* (příliš) stojí vpředu. *enough* (dost) stojí za přídavným jménem, ale před podstatným jménem."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The table is too big.",
+       "Stůl je příliš velký."
+      ],
+      [
+       "The tea isn't warm enough.",
+       "Čaj není dost teplý."
+      ],
+      [
+       "We have enough bread.",
+       "Máme dost chleba."
+      ],
+      [
+       "He is too young to drive.",
+       "Je příliš mladý na to, aby řídil auto."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nepleť si: *very big* je „velmi velký“, *too big* — „příliš velký“."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ona je vždy šťastná.",
+       "She is always happy."
+      ],
+      [
+       "Večer často čtu.",
+       "I often read in the evenings."
+      ],
+      [
+       "On v pondělí nikdy nepracuje.",
+       "He never works on Mondays."
+      ],
+      [
+       "Ona zpívá velmi dobře.",
+       "She sings very well."
+      ],
+      [
+       "Tato taška je příliš těžká.",
+       "This bag is too heavy."
+      ],
+      [
+       "Je ta voda dost teplá?",
+       "Is the water warm enough?"
+      ],
+      [
+       "Nemáme dost času. (s *not*)",
+       "We do not have enough time."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 21. lekci"
+}

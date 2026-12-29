@@ -1,0 +1,223 @@
+{
+ "id": "pageWantYouTo",
+ "title": "Ég vil að þú …",
+ "subtitle": "I want you to come, let me go",
+ "intro": "Í íslensku er sagt „ég vil að þú komir“. Í ensku er engin samtenging eins og „að“ hér: *I want you to come* — orðrétt „ég vil þig að koma“.",
+ "sections": [
+  {
+   "title": "Aðalatriðið",
+   "b": [
+    {
+     "t": "text",
+     "s": "Röðin er þessi: *want* + hver (*me, you, him, her, us, them* eða orð, til dæmis *Paul*) + *to* + grunnmynd."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want you to come.",
+       "Ég vil að þú komir."
+      ],
+      [
+       "She wants me to help her.",
+       "Hún vill að ég hjálpi sér."
+      ],
+      [
+       "We don't want him to know.",
+       "Við viljum ekki að hann viti það."
+      ],
+      [
+       "Do you want me to wait?",
+       "Vilt þú að ég bíði?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kurteislegra er *I'd like you to…*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I'd like you to read this.",
+       "Ég vildi gjarnan að þú læsir þetta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "segja (einhverjum að gera eitthvað)"
+      ],
+      [
+       "ask",
+       "spyrja; biðja"
+      ],
+      [
+       "let → *let* → *let*",
+       "leyfa"
+      ],
+      [
+       "make → *made* → *made*",
+       "láta, neyða til; búa til"
+      ],
+      [
+       "know",
+       "vita"
+      ],
+      [
+       "wait",
+       "bíða"
+      ],
+      [
+       "stay",
+       "vera kyrr, vera áfram"
+      ],
+      [
+       "store",
+       "búð"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Að biðja og skipa: *ask*, *tell*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Þannig er líka farið með *ask* (biðja) og *tell* (segja einhverjum að gera eitthvað):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I asked him to close the door.",
+       "Ég bað hann að loka hurðinni."
+      ],
+      [
+       "Mother told us to clean the room.",
+       "Mamma sagði okkur að taka til í herberginu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í neitun stendur *not* á undan *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me not to wait.",
+       "Hann sagði mér að bíða ekki."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Án *to*: *let* og *make*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á eftir *let* (leyfa) og *make* (láta, neyða til) er grunnmynd án *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Let me go!",
+       "Leyfðu mér að fara!"
+      ],
+      [
+       "My parents let me stay.",
+       "Foreldrar mínir leyfðu mér að vera áfram."
+      ],
+      [
+       "The teacher made us write it again.",
+       "Kennarinn lét okkur skrifa þetta aftur."
+      ],
+      [
+       "Don't make me laugh!",
+       "Ekki láta mig hlæja!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Let's go!* merkir „Förum!“. Á eftir *help* má hafa *to* eða sleppa því: *He helped me carry the bag.*"
+    }
+   ]
+  },
+  {
+   "title": "„Til að“ um tilgang",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef þú segir hvers vegna þú gerir eitthvað sjálfur nægir *to* og grunnmyndin:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I came to help you.",
+       "Ég kom til að hjálpa þér."
+      ],
+      [
+       "He went to the store to buy milk.",
+       "Hann fór í búðina til að kaupa mjólk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ég vil að þú vinnir.",
+       "I want you to work."
+      ],
+      [
+       "Hann vill að við bíðum.",
+       "He wants us to wait."
+      ],
+      [
+       "Ég vil ekki að þau sjái það.",
+       "I do not want them to see it."
+      ],
+      [
+       "Biddu hana að koma!",
+       "Ask her to come!"
+      ],
+      [
+       "Hún sagði mér að fara ekki. (með *tell*)",
+       "She told me not to go."
+      ],
+      [
+       "Leyfðu honum að tala!",
+       "Let him speak!"
+      ],
+      [
+       "Ég kom til að borða.",
+       "I came to eat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir síðunni „Þátíð“"
+}

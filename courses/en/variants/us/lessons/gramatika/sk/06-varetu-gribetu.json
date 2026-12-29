@@ -1,0 +1,266 @@
+{
+ "id": "pageCouldWould",
+ "title": "Mohol by som, chcel by som",
+ "subtitle": "could, would, might",
+ "intro": "Tri malé slová ti pomôžu hovoriť zdvorilo a opatrne: *could* (mohol by), *would* (chcel by, robil by) a *might* (možno).",
+ "sections": [
+  {
+   "title": "Tri slová, jeden tvar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*could* (kud)",
+       "mohol som, vedel som; mohol by som"
+      ],
+      [
+       "*would* (wud)",
+       "by: prišiel by, robil by"
+      ],
+      [
+       "*might* (majt)",
+       "možno"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po nich je základný tvar bez *to* a tvar je rovnaký pre všetky osoby. V otázke sa dávajú dopredu, v zápore sa pridáva *not*; *do* netreba."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could you help me, please?",
+       "Mohli by ste mi pomôcť?"
+      ],
+      [
+       "What would you do?",
+       "Čo by si robil?"
+      ],
+      [
+       "It might rain.",
+       "Možno bude pršať."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "would like",
+       "chcel by (som, si…)"
+      ],
+      [
+       "a cup of tea",
+       "šálka čaju"
+      ],
+      [
+       "coffee",
+       "káva"
+      ],
+      [
+       "the movies",
+       "kino"
+      ],
+      [
+       "be able to",
+       "môcť, byť schopný"
+      ],
+      [
+       "use",
+       "používať, použiť"
+      ],
+      [
+       "maybe",
+       "možno"
+      ],
+      [
+       "swim",
+       "plávať"
+      ],
+      [
+       "find",
+       "nájsť"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*could* — mohol som a mohol by som",
+   "b": [
+    {
+     "t": "text",
+     "s": "V minulosti *could* znamená „vedel“ alebo „mohol“:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I could swim when I was five.",
+       "Vedel som plávať, keď som mal päť rokov."
+      ],
+      [
+       "She couldn't open the door.",
+       "Nemohla otvoriť dvere."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ak sa niečo podarilo raz, zvyčajne sa hovorí *was able to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We were able to open the window.",
+       "Podarilo sa nám otvoriť okno."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V prosbe a návrhu *could* znamená „mohol by“. Znie to zdvorilejšie než *can*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could I use your phone?",
+       "Mohol by som použiť váš telefón?"
+      ],
+      [
+       "We could go to the movies.",
+       "Mohli by sme ísť do kina."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*would* — chcel by, robil by",
+   "b": [
+    {
+     "t": "text",
+     "s": "*I would like* je zdvorilé „chcel by som“. V rozhovore sa hovorí *I'd like*. *I want* znie oveľa priamejšie."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I would like a cup of tea.",
+       "Chcel by som šálku čaju."
+      ],
+      [
+       "I would like to go home.",
+       "Chcel by som ísť domov."
+      ],
+      [
+       "Would you like some soup?",
+       "Chceli by ste polievku?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nezamieňaj si: *I like* hovorí, čo sa ti páči alebo chutí všeobecne, *I'd like* — čo chceš teraz."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like tea.",
+       "Chutí mi čaj."
+      ],
+      [
+       "I'd like tea, please.",
+       "Chcel by som čaj, prosím."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*might* a *may* — možno",
+   "b": [
+    {
+     "t": "text",
+     "s": "Obe slová tu znamenajú takmer to isté: je to možné, ale nie isté."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He might not come.",
+       "Možno nepríde."
+      ],
+      [
+       "She may be at home.",
+       "Možno je doma."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*may be* sa píše ako dve slová, ak ide o sloveso. *maybe* ako jedno slovo je „možno“ a najčastejšie stojí na začiatku vety:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Maybe she is at home.",
+       "Možno je doma."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Chcel by som šálku kávy.",
+       "I would like a cup of coffee."
+      ],
+      [
+       "Chcel by si chlieb?",
+       "Would you like some bread?"
+      ],
+      [
+       "Mohli by ste zatvoriť okno?",
+       "Could you close the window?"
+      ],
+      [
+       "Mohli by sme zostať doma.",
+       "We could stay at home."
+      ],
+      [
+       "Vedel som čítať, keď som mal päť rokov.",
+       "I could read when I was five."
+      ],
+      [
+       "Nemohol som nájsť kľúč.",
+       "I could not find the key."
+      ],
+      [
+       "Možno je chorá. (s *might*)",
+       "She might be sick."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po 21. lekcii"
+}

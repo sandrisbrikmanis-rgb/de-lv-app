@@ -1,0 +1,242 @@
+{
+ "id": "pageMustHaveTo",
+ "title": "Mussen, net brauchen, net dierfen",
+ "subtitle": "must, mustn't, don't have to, should",
+ "intro": "*must*, *have to* a *should* kenns du schonn. Hei geet et ëm d’Negatioun, bei där ee séier e Feeler mécht, an dorëm, wéi een dat an der Vergaangenheet an an der Zukunft seet.",
+ "sections": [
+  {
+   "title": "Kuerzen Iwwerbléck",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I must*",
+       "ech muss",
+       "ech mengen dat selwer, oder et ass eng Reegel"
+      ],
+      [
+       "*I have to*",
+       "ech muss",
+       "anerer oder d’Ëmstänn verlaangen et; am Gespréich méi dacks"
+      ],
+      [
+       "*I should*",
+       "ech sollt",
+       "e Rot"
+      ],
+      [
+       "*you mustn't*",
+       "du däerfs net",
+       "e Verbuet"
+      ],
+      [
+       "*you don't have to*",
+       "du brauchs net ze …",
+       "et ass net néideg, mee et däerf een"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Am Wuert *mustn't* schwätzt een den éischten *t* net aus: (MAssnt)."
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pay → *paid*",
+       "bezuelen"
+      ],
+      [
+       "wait",
+       "waarden"
+      ],
+      [
+       "sleep",
+       "schlofen"
+      ],
+      [
+       "swim",
+       "schwammen"
+      ],
+      [
+       "true",
+       "wouer"
+      ],
+      [
+       "something",
+       "eppes"
+      ],
+      [
+       "so much",
+       "esou vill"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Net dierfen oder net brauchen?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* an *have to* bedeite bal d’selwecht, mee mat der Negatioun heesche se eppes ganz aneres:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You mustn't open this door.",
+       "Du däerfs dës Dier net opmaachen."
+      ],
+      [
+       "You don't have to open the door.",
+       "Du brauchs d’Dier net opzemaachen. (mee du kanns)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Fir e Verbuet seet een am Gespréich dacks och *can't*. Am britteschen Englesch kann ee fir „net brauchen“ och *needn't* soen: *You needn't wait.* — Du brauchs net ze waarden."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You can't swim here.",
+       "Hei däerf een net schwammen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gëschter a muer",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* huet keng Vergaangenheet. An der Vergaangenheet seet een *had to*, an der Zukunft *will have to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had to work yesterday.",
+       "Gëschter hunn ech misse schaffen."
+      ],
+      [
+       "Did you have to pay?",
+       "Hues du misse bezuelen?"
+      ],
+      [
+       "You will have to wait.",
+       "Du wäerts musse waarden."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "An enger Fro an enger Negatioun brauch *have to* en Hëllefsverb: *do, does* oder *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Does he have to go?",
+       "Muss hie goen?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*should* — e Rot",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You should sleep more.",
+       "Du sollts méi schlofen."
+      ],
+      [
+       "You shouldn't eat so much sugar.",
+       "Du sollts net esou vill Zocker iessen."
+      ],
+      [
+       "Should I call him?",
+       "Soll ech hien uruffen?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bestëmmt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mat *must* kann een och soen, wat ganz warscheinlech ass: „bestëmmt“. De Contraire ass dann net *mustn't*, mee *can't*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He must be sick.",
+       "Hien ass bestëmmt krank."
+      ],
+      [
+       "That can't be true.",
+       "Dat kann net wouer sinn."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ech muss heemgoen. (mat *have to*)",
+       "I have to go home."
+      ],
+      [
+       "Du däerfs hei net spillen. (mat *must*)",
+       "You must not play here."
+      ],
+      [
+       "Si brauch net ze schaffen. (mat *have to*)",
+       "She does not have to work."
+      ],
+      [
+       "Gëschter hu mir misse waarden.",
+       "We had to wait yesterday."
+      ],
+      [
+       "Du sollts eppes iessen.",
+       "You should eat something."
+      ],
+      [
+       "Si si bestëmmt doheem. (mat *must*)",
+       "They must be at home."
+      ],
+      [
+       "Muss ech kommen? (mat *have to*)",
+       "Do I have to come?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Säit „Vergaangenheet“"
+}

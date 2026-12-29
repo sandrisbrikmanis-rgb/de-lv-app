@@ -1,0 +1,240 @@
+{
+ "id": "pageReported",
+ "title": "Řekl, že…",
+ "subtitle": "he said he was sick, she asked where I lived",
+ "intro": "Když vyprávíš, co řekl někdo jiný, v češtině se čas nemění: řekl, že je nemocný. V angličtině se po *said* čas obvykle posune o krok zpět: *he said he was sick*.",
+ "sections": [
+  {
+   "title": "O krok zpět",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*am, is* → *was*, *are* → *were*",
+       "je, jsou"
+      ],
+      [
+       "*live* → *lived*",
+       "žije, bydlí"
+      ],
+      [
+       "*went, have gone* → *had gone*",
+       "odešel"
+      ],
+      [
+       "*will* → *would*",
+       "(budoucí čas)"
+      ],
+      [
+       "*can* → *could*",
+       "může, umí"
+      ],
+      [
+       "*must, have to* → *had to*",
+       "musí"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He said that he was sick.",
+       "Řekl, že je nemocný."
+      ],
+      [
+       "She said she would come.",
+       "Řekla, že přijde."
+      ],
+      [
+       "Paul said he couldn't swim.",
+       "Paul řekl, že neumí plavat."
+      ],
+      [
+       "They said they had seen a wolf.",
+       "Řekli, že viděli vlka."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Slovo *that* (že) se dá vynechat. Čárka se před ním nepíše."
+    },
+    {
+     "t": "text",
+     "s": "Mění se i osoba a slova označující čas: *I* → *he* nebo *she*, *tomorrow* → *the next day*, *yesterday* → *the day before*."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "říct (někomu)"
+      ],
+      [
+       "swim",
+       "plavat"
+      ],
+      [
+       "tired",
+       "unavený"
+      ],
+      [
+       "hungry",
+       "hladový"
+      ],
+      [
+       "know",
+       "vědět"
+      ],
+      [
+       "station",
+       "nádraží, stanice"
+      ],
+      [
+       "happy",
+       "šťastný, rád"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kdy se čas nemění",
+   "b": [
+    {
+     "t": "text",
+     "s": "Je-li na začátku přítomný čas, všechno zůstává, jak bylo. Ani po *said* se čas měnit nemusí, pokud to stále platí:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He says he is sick.",
+       "Říká, že je nemocný."
+      ],
+      [
+       "She said she lives in London.",
+       "Řekla, že žije v Londýně. (ještě teď)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*say*, nebo *tell*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *tell* se hned uvádí, komu. Po *say* se osoba neuvádí, nebo se připojuje pomocí *to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me that he was tired.",
+       "Řekl mi, že je unavený."
+      ],
+      [
+       "What did she say to you?",
+       "Co ti řekla?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Zeptala se, kde…",
+   "b": [
+    {
+     "t": "text",
+     "s": "V nepřímé otázce je slovosled jako v obyčejné větě: *do, does, did* nejsou potřeba. „Jestli, zda“ je *if*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She asked where I lived.",
+       "Zeptala se, kde bydlím."
+      ],
+      [
+       "He asked if I was hungry.",
+       "Zeptal se, jestli mám hlad."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Stejné je to ve zdvořilé otázce a po *I don't know*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Do you know where the station is?",
+       "Víte, kde je nádraží?"
+      ],
+      [
+       "I don't know what he wants.",
+       "Nevím, co chce."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vyřizuješ-li prosbu nebo příkaz, řekni *ask* nebo *tell* a *to*: *He told me to wait.* — Řekl mi, abych počkal."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Řekla, že je šťastná.",
+       "She said that she was happy."
+      ],
+      [
+       "Řekl, že pomůže.",
+       "He said that he would help."
+      ],
+      [
+       "Řekl jsem mu, že nemám čas. (s *tell* a *no*)",
+       "I told him that I had no time."
+      ],
+      [
+       "Mary říká, že je nemocná.",
+       "Mary says that she is sick."
+      ],
+      [
+       "Zeptala se, kde je Paul.",
+       "She asked where Paul was."
+      ],
+      [
+       "Zeptal se, jestli umím zpívat.",
+       "He asked if I could sing."
+      ],
+      [
+       "Víš, kde bydlí? (on)",
+       "Do you know where he lives?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po stránkách „Minulý čas“ a „Co se právě dělo a jak to bylo dřív“"
+}

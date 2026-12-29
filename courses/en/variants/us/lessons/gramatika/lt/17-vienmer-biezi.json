@@ -1,0 +1,294 @@
+{
+ "id": "pageAdverbs",
+ "title": "Visada, dažnai, per daug, pakankamai",
+ "subtitle": "always, often, well, too, enough",
+ "intro": "Lietuviškai žodį „visada“ galima dėti beveik bet kur. Angliškai tokie žodžiai turi savo vietą.",
+ "sections": [
+  {
+   "title": "Kaip dažnai?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*always*",
+       "visada"
+      ],
+      [
+       "*usually*",
+       "paprastai"
+      ],
+      [
+       "*often*",
+       "dažnai"
+      ],
+      [
+       "*sometimes*",
+       "kartais"
+      ],
+      [
+       "*rarely*",
+       "retai"
+      ],
+      [
+       "*never*",
+       "niekada"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jie stovi prieš veiksmažodį, bet po *am, is, are, was, were*. Jei yra pagalbinis žodis (*can, have, will* …), jie stovi po jo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He always comes late.",
+       "Jis visada ateina vėlai."
+      ],
+      [
+       "She is often tired.",
+       "Ji dažnai būna pavargusi."
+      ],
+      [
+       "I can never find my key.",
+       "Aš niekada negaliu rasti savo rakto."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po *never* veiksmažodis yra be *not*. *sometimes* ir *usually* gali stovėti ir sakinio pradžioje:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sometimes I walk to school.",
+       "Kartais į mokyklą einu pėsčiomis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ilgesni pasakymai paprastai yra sakinio gale:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We eat together twice a week.",
+       "Mes valgome kartu du kartus per savaitę."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "late",
+       "vėlai"
+      ],
+      [
+       "tired",
+       "pavargęs"
+      ],
+      [
+       "find",
+       "rasti"
+      ],
+      [
+       "walk",
+       "eiti pėsčiomis"
+      ],
+      [
+       "twice a week",
+       "du kartus per savaitę"
+      ],
+      [
+       "music",
+       "muzika"
+      ],
+      [
+       "sound",
+       "skambėti"
+      ],
+      [
+       "wait",
+       "laukti"
+      ],
+      [
+       "happy",
+       "laimingas, patenkintas"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kaip jis tai daro?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Daugumai žodžių pridedama *-ly*: *slow* → *slowly*, *quick* → *quickly*, *happy* → *happily*. Kai kuriuos reikia išmokti:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "good → *well*",
+       "geras → gerai"
+      ],
+      [
+       "fast → *fast*",
+       "greitas → greitai"
+      ],
+      [
+       "hard → *hard*",
+       "kietas, sunkus → stropiai, smarkiai"
+      ],
+      [
+       "late → *late*",
+       "vėlus → vėlai"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works hard.",
+       "Ji stropiai dirba."
+      ],
+      [
+       "She hardly works.",
+       "Ji beveik nedirba."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kaip matai, *hardly* yra ne „stropiai“, o „beveik ne“."
+    },
+    {
+     "t": "text",
+     "s": "Po *be, look* (atrodyti), *taste, sound* ir *feel* (jaustis) reikia žodžio be *-ly*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The soup tastes good.",
+       "Sriuba skani."
+      ],
+      [
+       "You look tired.",
+       "Tu atrodai pavargęs."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Neatskirk veiksmažodžio nuo papildinio",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tarp veiksmažodžio ir papildinio nieko nededama; *very much* ir *well* eina po papildinio:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like music very much.",
+       "Man labai patinka muzika."
+      ],
+      [
+       "She speaks English well.",
+       "Ji gerai kalba angliškai."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Per daug ir pakankamai",
+   "b": [
+    {
+     "t": "text",
+     "s": "*too* (per) stovi priekyje. *enough* (pakankamai) stovi po būdvardžio, bet prieš daiktavardį."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The table is too big.",
+       "Stalas per didelis."
+      ],
+      [
+       "The tea isn't warm enough.",
+       "Arbata nepakankamai šilta."
+      ],
+      [
+       "We have enough bread.",
+       "Mums užtenka duonos."
+      ],
+      [
+       "He is too young to drive.",
+       "Jis per jaunas vairuoti."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nesupainiok: *very big* yra „labai didelis“, *too big* — „per didelis“."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ji visada laiminga.",
+       "She is always happy."
+      ],
+      [
+       "Vakarais aš dažnai skaitau.",
+       "I often read in the evenings."
+      ],
+      [
+       "Jis niekada nedirba pirmadieniais.",
+       "He never works on Mondays."
+      ],
+      [
+       "Ji labai gerai dainuoja.",
+       "She sings very well."
+      ],
+      [
+       "Šis krepšys per sunkus.",
+       "This bag is too heavy."
+      ],
+      [
+       "Ar vanduo pakankamai šiltas?",
+       "Is the water warm enough?"
+      ],
+      [
+       "Mums neužtenka laiko. (su *not*)",
+       "We do not have enough time."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 21 pamokos"
+}

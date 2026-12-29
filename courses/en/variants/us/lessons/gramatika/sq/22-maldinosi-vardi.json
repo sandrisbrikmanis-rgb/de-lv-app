@@ -1,0 +1,298 @@
+{
+ "id": "pageFalseFriends",
+ "title": "Fjalë mashtruese",
+ "subtitle": "actually, sympathetic, magazine",
+ "intro": "Disa fjalë angleze duken të njohura, por kanë kuptim tjetër. Këtu janë ato me të cilat gabohet lehtë.",
+ "sections": [
+  {
+   "title": "Duken të njohura",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*actually*",
+       "në të vërtetë, në fakt",
+       "jo “aktualisht”"
+      ],
+      [
+       "*eventually*",
+       "më në fund, në fund të fundit",
+       "jo “eventualisht”"
+      ],
+      [
+       "*sympathetic*",
+       "i dhembshur, mirëkuptues",
+       "jo “simpatik”"
+      ],
+      [
+       "*magazine*",
+       "revistë",
+       "jo “magazinë” (depo)"
+      ],
+      [
+       "*fabric*",
+       "stof, pëlhurë",
+       "jo “fabrikë”"
+      ],
+      [
+       "*novel*",
+       "roman",
+       "jo “novelë”"
+      ],
+      [
+       "*chef*",
+       "kuzhinier, kryekuzhinier",
+       "jo “shef”"
+      ],
+      [
+       "*gymnasium, gym*",
+       "palestër",
+       "jo “gjimnaz”"
+      ],
+      [
+       "*physician*",
+       "mjek (kryesisht në Amerikë)",
+       "jo “fizikan”"
+      ],
+      [
+       "*artist*",
+       "artist, piktor",
+       "si “artist” në shqip, por shpesh pikërisht piktor"
+      ],
+      [
+       "*accurate*",
+       "i saktë, i përpiktë",
+       "për shembull, për një matje, një përshkrim ose një përkthim"
+      ],
+      [
+       "*pathetic*",
+       "për të ardhur keq, i mjerë",
+       "jo “patetik” (plot patos)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Actually, I don't like tea.",
+       "Në të vërtetë, mua nuk më pëlqen çaji."
+      ],
+      [
+       "We eventually found the house.",
+       "Më në fund e gjetëm shtëpinë."
+      ],
+      [
+       "She was very sympathetic when I was sick.",
+       "Kur isha i sëmurë, ajo ishte shumë mirëkuptuese."
+      ],
+      [
+       "I read it in a magazine.",
+       "E lexova në një revistë."
+      ],
+      [
+       "This fabric is very soft.",
+       "Ky stof është shumë i butë."
+      ],
+      [
+       "The chef is making soup.",
+       "Kuzhinieri po gatuan supë."
+      ],
+      [
+       "He is an artist; he paints pictures.",
+       "Ai është piktor, ai pikturon."
+      ],
+      [
+       "She has lived here for a decade.",
+       "Ajo jeton këtu prej dhjetë vjetësh."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "find → *found*",
+       "gjej"
+      ],
+      [
+       "soft",
+       "i butë"
+      ],
+      [
+       "paint",
+       "pikturoj, lyej"
+      ],
+      [
+       "tired",
+       "i lodhur"
+      ],
+      [
+       "need",
+       "kam nevojë, më duhet"
+      ],
+      [
+       "cake",
+       "tortë, kek"
+      ],
+      [
+       "nice",
+       "i këndshëm, simpatik"
+      ],
+      [
+       "decade",
+       "dhjetëvjeçar (dhjetë vjet)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Po si thuhet atëherë?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "aktual",
+       "*current, topical*"
+      ],
+      [
+       "eventualisht, ndoshta",
+       "*possibly*"
+      ],
+      [
+       "simpatik",
+       "*nice, likeable*"
+      ],
+      [
+       "dyqan",
+       "*shop* (në Amerikë edhe *store*)"
+      ],
+      [
+       "fabrikë",
+       "*factory*"
+      ],
+      [
+       "tregim, novelë e shkurtër",
+       "*short story*"
+      ],
+      [
+       "shef",
+       "*boss*"
+      ],
+      [
+       "gjimnaz",
+       "*grammar school, secondary school*"
+      ],
+      [
+       "fizikan",
+       "*physicist*"
+      ],
+      [
+       "kostum (xhaketë me pantallona ose me fund)",
+       "*suit*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in a factory.",
+       "Ajo punon në një fabrikë."
+      ],
+      [
+       "My boss is very nice.",
+       "Shefi im është shumë simpatik."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Receta, fatura, miliardi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Për “recetë” anglishtja ka dy fjalë të ndryshme, dhe *receipt* (riSI:T) nuk është asnjëra prej tyre:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*recipe*",
+       "recetë gatimi"
+      ],
+      [
+       "*prescription*",
+       "recetë mjeku (për ilaçe)"
+      ],
+      [
+       "*receipt*",
+       "faturë, kupon (për një pagesë)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I need a recipe for this cake.",
+       "Më duhet një recetë për këtë tortë."
+      ],
+      [
+       "Can I have the receipt, please?",
+       "A mund ta marr faturën, ju lutem?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Edhe numrat mashtrojnë: *billion* është miliard, jo bilion."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Në të vërtetë, jam i lodhur.",
+       "Actually, I am tired."
+      ],
+      [
+       "Shefi im është i sëmurë.",
+       "My boss is sick."
+      ],
+      [
+       "Ai punon në një fabrikë.",
+       "He works in a factory."
+      ],
+      [
+       "Po lexoj një roman. (tani)",
+       "I am reading a novel."
+      ],
+      [
+       "Ajo është shumë simpatike. (me *nice*)",
+       "She is very nice."
+      ],
+      [
+       "Ku është fatura?",
+       "Where is the receipt?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 21"
+}

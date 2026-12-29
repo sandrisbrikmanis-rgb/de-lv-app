@@ -1,0 +1,285 @@
+{
+ "id": "pageArticles2",
+ "title": "Člen: najťažšie prípady",
+ "subtitle": "go to school, play the piano, in Latvia",
+ "intro": "Základy poznáš zo strany „Členy“. Tu sú prípady, v ktorých sa ľahko pomýliť.",
+ "sections": [
+  {
+   "title": "Jeden, tento alebo všeobecne?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Prvý raz sa vec spomenie s *a*, ďalej s *the*, lebo už je jasné, ktorá to je:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is a dog in the garden. The dog is black.",
+       "V záhrade je pes. Ten pes je čierny."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ak hovoríš o všetkých všeobecne, použi množné číslo bez člena:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like dogs.",
+       "Mám rád psy. (všetky, všeobecne)"
+      ],
+      [
+       "I like the dogs in this picture.",
+       "Páčia sa mi psy na tomto obrázku. (práve tieto)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Rovnako je to pri slovách bez množného čísla: *I like music. I like the music in this film.*"
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hospital",
+       "nemocnica"
+      ],
+      [
+       "piano",
+       "klavír"
+      ],
+      [
+       "film",
+       "film"
+      ],
+      [
+       "same",
+       "ten istý"
+      ],
+      [
+       "sea",
+       "more"
+      ],
+      [
+       "the USA",
+       "USA"
+      ],
+      [
+       "bus",
+       "autobus"
+      ],
+      [
+       "football",
+       "futbal"
+      ],
+      [
+       "I am from",
+       "som z"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Škola, práca, posteľ",
+   "b": [
+    {
+     "t": "text",
+     "s": "V týchto spojeniach člen nie je:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*go to school, be at school*",
+       "ísť do školy, byť v škole"
+      ],
+      [
+       "*go to work, be at work*",
+       "ísť do práce, byť v práci"
+      ],
+      [
+       "*go to bed, be in bed*",
+       "ísť spať, byť v posteli"
+      ],
+      [
+       "*at home, by bus, by car*",
+       "doma, autobusom, autom"
+      ],
+      [
+       "*have breakfast, at night*",
+       "raňajkovať, v noci"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The children are at school.",
+       "Deti sú v škole. (učia sa)"
+      ],
+      [
+       "I am waiting in front of the school.",
+       "Čakám pred školou. (reč je o budove)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V britskej angličtine je pacient *in hospital*, v Amerike *in the hospital*."
+    }
+   ]
+  },
+  {
+   "title": "S *the*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*play the piano*",
+       "hrať na klavíri",
+       "ale: *play football*"
+      ],
+      [
+       "*the sun, the moon*",
+       "slnko, mesiac",
+       "každé z nich je len jedno"
+      ],
+      [
+       "*the first, the best, the same*",
+       "prvý, najlepší, ten istý"
+      ],
+      [
+       "*in the morning, in the evening*",
+       "ráno, večer",
+       "ale: *at night*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mary plays the piano very well.",
+       "Mary hrá na klavíri veľmi dobre."
+      ],
+      [
+       "We go to the same school.",
+       "Chodíme do tej istej školy."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Krajiny, rieky, hory",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "bez člena",
+       "*Latvia, London, Lake Geneva, Mount Everest*",
+       "krajiny, mestá, jazerá, jednotlivé vrchy"
+      ],
+      [
+       "s *the*",
+       "*the USA, the UK, the Netherlands*",
+       "krajiny, ktoré majú v názve „štáty“, „kráľovstvo“ alebo množné číslo"
+      ],
+      [
+       "s *the*",
+       "*the Thames, the Baltic Sea, the Alps*",
+       "rieky, moria, pohoria"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in the USA.",
+       "Pracuje v USA."
+      ],
+      [
+       "The Thames is a long river.",
+       "Temža je dlhá rieka."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Zvolania",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *what* alebo *such* treba pri jednej počítateľnej veci *a* alebo *an*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What a beautiful day!",
+       "Aký krásny deň!"
+      ],
+      [
+       "It was such a long film!",
+       "Bol to taký dlhý film!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Deti majú rady mačky. (všeobecne)",
+       "Children like cats."
+      ],
+      [
+       "Pes je v záhrade. (náš pes)",
+       "The dog is in the garden."
+      ],
+      [
+       "Anna je v škole. (učí sa)",
+       "Anna is at school."
+      ],
+      [
+       "On hrá na klavíri. (vie to)",
+       "He plays the piano."
+      ],
+      [
+       "Som z Lotyšska.",
+       "I am from Latvia."
+      ],
+      [
+       "Bývame v tom istom dome.",
+       "We live in the same house."
+      ],
+      [
+       "Aký veľký pes!",
+       "What a big dog!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po 21. lekcii"
+}

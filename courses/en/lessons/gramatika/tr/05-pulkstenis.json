@@ -1,0 +1,316 @@
+{
+ "id": "pageTime",
+ "title": "Saat, günler ve tarihler",
+ "subtitle": "at six, on Monday, in May, half past six",
+ "intro": "Burada saatin kaç olduğunu ve bir şeyin ne zaman olduğunu söylemeyi öğreneceksin: *at*, *on* veya *in*.",
+ "sections": [
+  {
+   "title": "Saat kaç?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What time is it?",
+       "Saat kaç?"
+      ],
+      [
+       "It is six o'clock.",
+       "Saat altı."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ten past six",
+       "altıyı on geçiyor"
+      ],
+      [
+       "a quarter past six",
+       "altıyı çeyrek geçiyor"
+      ],
+      [
+       "half past six",
+       "altı buçuk",
+       "kelime kelime: altıyı yarım geçiyor"
+      ],
+      [
+       "twenty to seven",
+       "yediye yirmi var"
+      ],
+      [
+       "a quarter to seven",
+       "yediye çeyrek var"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Buçuk, Türkçedeki gibi geçmiş olan saatle söylenir: altı buçuk — *half past six*. Büyük Britanya'da konuşma dilinde kısaca *half six* de denir; bu da altı buçuk demektir, beş buçuk değil. 12.30 için Türkçede “yarım” denir, İngilizcede ise *half past twelve*. ABD'de *past* yerine çoğu zaman *after* denir: *ten after six*."
+    },
+    {
+     "t": "text",
+     "s": "*o'clock* yalnızca tam saatlerde söylenir. *am* gece yarısından öğlene kadar, *pm* öğlenden gece yarısına kadardır: *7 am*, *7 pm*."
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "Monday, Tuesday",
+       "pazartesi, salı"
+      ],
+      [
+       "Wednesday, Thursday",
+       "çarşamba, perşembe"
+      ],
+      [
+       "Friday, Saturday, Sunday",
+       "cuma, cumartesi, pazar"
+      ],
+      [
+       "January, February, March",
+       "ocak, şubat, mart"
+      ],
+      [
+       "April, May, June",
+       "nisan, mayıs, haziran"
+      ],
+      [
+       "July, August, September",
+       "temmuz, ağustos, eylül"
+      ],
+      [
+       "October, November, December",
+       "ekim, kasım, aralık"
+      ],
+      [
+       "leave",
+       "kalkmak, ayrılmak, gitmek"
+      ],
+      [
+       "get up",
+       "(yataktan) kalkmak"
+      ],
+      [
+       "I was born",
+       "doğdum"
+      ],
+      [
+       "birthday",
+       "doğum günü"
+      ],
+      [
+       "date",
+       "tarih"
+      ],
+      [
+       "train",
+       "tren"
+      ],
+      [
+       "shop",
+       "mağaza, dükkân"
+      ],
+      [
+       "wait",
+       "beklemek"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*at* mi, *on* mu, *in* mi?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*at* + saat",
+       "*at six, at night, at the weekend*",
+       "saat altıda, geceleyin, hafta sonu (ABD'de: *on the weekend*)"
+      ],
+      [
+       "*on* + gün veya tarih",
+       "*on Monday, on 3 May, on my birthday*",
+       "pazartesi günü, 3 Mayıs'ta, doğum günümde"
+      ],
+      [
+       "*in* + ay, mevsim, yıl",
+       "*in May, in summer, in 2026*",
+       "mayısta, yazın, 2026'da"
+      ],
+      [
+       "*in* + günün bölümü",
+       "*in the morning, in the evening*",
+       "sabahleyin, akşamleyin"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop opens at nine.",
+       "Mağaza dokuzda açılıyor."
+      ],
+      [
+       "We don't work on Sundays.",
+       "Pazar günleri çalışmayız."
+      ],
+      [
+       "I was born in May.",
+       "Mayısta doğdum."
+      ],
+      [
+       "I drink tea in the morning.",
+       "Sabahları çay içerim."
+      ],
+      [
+       "He works at night.",
+       "O geceleri çalışır."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*this, next, last* ve *every* kelimelerinden önce bu küçük kelimelerin hiçbiri gerekmez:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am working this evening.",
+       "Bu akşam çalışıyorum."
+      ],
+      [
+       "She comes every Monday.",
+       "O her pazartesi gelir."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tarih",
+   "b": [
+    {
+     "t": "text",
+     "s": "*3 May* yazılır, ama *the third of May* denir: Türkçedeki “üç Mayıs”tan farklı olarak sıra sayısı kullanılır. ABD'de *May 3* yazılır. Yıl genellikle ikiye bölünerek okunur: *1998* — *nineteen ninety-eight*, *2026* — *twenty twenty-six*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What's the date today?",
+       "Bugün ayın kaçı?"
+      ],
+      [
+       "It is the third of May.",
+       "Bugün 3 Mayıs."
+      ],
+      [
+       "My birthday is on the tenth of June.",
+       "Doğum günüm 10 Haziran'da."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Rakamlara dikkat et: *03/04/2026* Büyük Britanya'da, Türkiye'deki gibi, 3 Nisan, ABD'de ise 4 Mart demektir."
+    }
+   ]
+  },
+  {
+   "title": "Saat kaçtan kaça kadar?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "from nine to five",
+       "dokuzdan beşe kadar"
+      ],
+      [
+       "until six",
+       "altıya kadar",
+       "o ana kadar sürekli"
+      ],
+      [
+       "by six",
+       "altıya kadar",
+       "en geç altıda"
+      ],
+      [
+       "in ten minutes",
+       "on dakika sonra"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop is open until six.",
+       "Mağaza altıya kadar açık."
+      ],
+      [
+       "Come back by six!",
+       "Altıya kadar geri gel! (en geç)"
+      ],
+      [
+       "The bus leaves in ten minutes.",
+       "Otobüs on dakika sonra kalkıyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Tren yedi buçukta kalkıyor.",
+       "The train leaves at half past seven."
+      ],
+      [
+       "Saat beşe on var.",
+       "It is ten to five."
+      ],
+      [
+       "Saat kaçta kalkıyorsun? (her gün)",
+       "What time do you get up?"
+      ],
+      [
+       "O (erkek) pazartesi günü geldi.",
+       "He came on Monday."
+      ],
+      [
+       "Yazın hava sıcaktır. (*warm* ile)",
+       "It is warm in summer."
+      ],
+      [
+       "Mary nisanda doğdu.",
+       "Mary was born in April."
+      ],
+      [
+       "Sekize kadar bekle!",
+       "Wait until eight!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "21. dersten sonra önerilir"
+}

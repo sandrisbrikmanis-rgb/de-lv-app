@@ -1,0 +1,237 @@
+{
+ "id": "pagePossessive",
+ "title": "Al meu, al tău, al cui?",
+ "subtitle": "mine, yours, whose",
+ "intro": "*my, your, his* le știi deja: ele stau înaintea substantivului. Aici sunt formele care stau singure: această carte este a mea — *mine*.",
+ "sections": [
+  {
+   "title": "*my* sau *mine*?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "cu substantiv",
+      "fără substantiv"
+     ],
+     "rows": [
+      [
+       "*my* book",
+       "*mine*"
+      ],
+      [
+       "*your* book",
+       "*yours*"
+      ],
+      [
+       "*his* book",
+       "*his*"
+      ],
+      [
+       "*her* book",
+       "*hers*"
+      ],
+      [
+       "*our* book",
+       "*ours*"
+      ],
+      [
+       "*their* book",
+       "*theirs*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This book is mine.",
+       "Această carte este a mea."
+      ],
+      [
+       "Is this key yours?",
+       "Cheia aceasta este a ta?"
+      ],
+      [
+       "Our house is old, but theirs is new.",
+       "Casa noastră este veche, dar a lor este nouă."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Un prieten de-al meu” este în engleză *a friend of mine*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A friend of mine lives here.",
+       "Aici locuiește un prieten de-al meu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "own",
+       "propriu"
+      ],
+      [
+       "end",
+       "sfârșit, capăt"
+      ],
+      [
+       "wash",
+       "a spăla"
+      ],
+      [
+       "sell → *sold*",
+       "a vinde"
+      ],
+      [
+       "food",
+       "mâncare, hrană"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Al cui? Cui aparține?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Whose bag is this?",
+       "A cui este această geantă?"
+      ],
+      [
+       "Whose are these shoes?",
+       "Ai cui sunt acești pantofi?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nu confunda: *whose* înseamnă „al cui”, iar *who's* este forma scurtă pentru *who is* sau *who has*. Amândouă se pronunță la fel (hu:z)."
+    }
+   ]
+  },
+  {
+   "title": "„Al său” în engleză",
+   "b": [
+    {
+     "t": "text",
+     "s": "În română spunem adesea „își iubește fiul” sau „mă spăl pe mâini”, fără posesiv. În engleză se spune *my, his, her* …, după cine face acțiunea. Nici la părțile corpului și la haine posesivul de obicei nu se omite."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He loves his son.",
+       "El își iubește fiul."
+      ],
+      [
+       "I am washing my hands.",
+       "Mă spăl pe mâini."
+      ],
+      [
+       "I have my own room.",
+       "Am propria mea cameră."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*Paul's* sau *of*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "La oameni și animale se adaugă *'s*. La un plural care se termină deja în *-s* se adaugă numai apostroful: *my brother's car* — a unui singur frate, *my brothers' car* — a mai multor frați. Dar: *the children's room* — camera copiilor."
+    },
+    {
+     "t": "text",
+     "s": "La lucruri și locuri se spune adesea *of*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We live at the end of the street.",
+       "Locuim la capătul străzii."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atenție: *its* și *it's*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*its* fără apostrof înseamnă „lui, ei, său”, iar *it's* este forma scurtă pentru *it is* sau *it has*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The dog is eating its food.",
+       "Câinele își mănâncă hrana."
+      ],
+      [
+       "It's a big dog.",
+       "Este un câine mare."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Geanta aceasta este a mea.",
+       "This bag is mine."
+      ],
+      [
+       "A cui este cheia aceasta?",
+       "Whose key is this?"
+      ],
+      [
+       "Câinele acesta este al tău?",
+       "Is this dog yours?"
+      ],
+      [
+       "Nu este cartea ei, este a mea.",
+       "It is not her book; it is mine."
+      ],
+      [
+       "Ei și-au vândut casa.",
+       "They sold their house."
+      ],
+      [
+       "Paul este un prieten de-al meu.",
+       "Paul is a friend of mine."
+      ],
+      [
+       "Ea are propria ei mașină.",
+       "She has her own car."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după lecția 21"
+}

@@ -1,0 +1,557 @@
+{
+ "id": "pagePast",
+ "title": "Minevik",
+ "subtitle": "I went, I have gone",
+ "intro": "Inglise keeles räägitakse minevikust kõige sagedamini kahes vormis: *I went* ja *I have gone*. Ülesehituselt sarnanevad need eesti vormidega „ma läksin” ja „ma olen läinud”, aga neid ei kasutata alati samamoodi.",
+ "sections": [
+  {
+   "title": "Kaks mineviku vormi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I ate*",
+       "ma sõin, ma sõin ära",
+       "toimus ja lõppes: eile, esmaspäeval, eelmisel aastal"
+      ],
+      [
+       "*I have eaten*",
+       "ma olen söönud, ma olen ära söönud",
+       "tähtis on tulemus praegu või see, kas midagi on elus ette tulnud; millal see toimus, ei öelda"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I ate two apples yesterday.",
+       "Eile sõin ma kaks õuna."
+      ],
+      [
+       "I have eaten your apple.",
+       "Ma olen su õuna ära söönud. (seda ei ole enam)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "yesterday",
+       "eile"
+      ],
+      [
+       "on Monday",
+       "esmaspäeval"
+      ],
+      [
+       "last year",
+       "eelmisel aastal"
+      ],
+      [
+       "ago",
+       "tagasi (*two days ago* — kaks päeva tagasi)"
+      ],
+      [
+       "already",
+       "juba"
+      ],
+      [
+       "yet",
+       "juba (küsimuses), veel (eituses)"
+      ],
+      [
+       "just",
+       "äsja, just"
+      ],
+      [
+       "ever",
+       "kunagi (küsimuses)"
+      ],
+      [
+       "never",
+       "mitte kunagi"
+      ],
+      [
+       "lose",
+       "kaotama"
+      ],
+      [
+       "homework",
+       "kodutöö"
+      ],
+      [
+       "for ten years",
+       "kümme aastat (nii kaua)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I worked* — lisa *-ed*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Enamikule tegusõnadele lisatakse minevikus *-ed*. Vorm on kõigil isikutel ühesugune."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "work → *worked*",
+       "töötama"
+      ],
+      [
+       "dance → *danced*",
+       "tantsima; *-e* on lõpus juba olemas, lisa ainult *-d*"
+      ],
+      [
+       "study → *studied*",
+       "õppima; kaashääliku järel muutub *-y* → *-ied*"
+      ],
+      [
+       "play → *played*",
+       "mängima; *-y* ees on täishäälik, seepärast midagi ei muutu"
+      ],
+      [
+       "chop → *chopped*",
+       "lõhkuma, raiuma (puid); lühikese sõna lõpus olev kaashäälik kirjutatakse sageli kahekordselt"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Hääldus: *worked* (wöökt), *played* (pleid). Ainult *t* ja *d* järel on kuulda veel üht silpi: *wanted* (WONtid)."
+    }
+   ]
+  },
+  {
+   "title": "*I went* — ebareeglipärased",
+   "b": [
+    {
+     "t": "text",
+     "s": "Paljudel sageli kasutatavatel sõnadel on oma mineviku vorm. Õpi kohe ära kolm vormi: põhivorm, minevik ja kolmas vorm, mida kasutatakse koos sõnaga *have*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "be → *was / were* → *been*",
+       "olema"
+      ],
+      [
+       "go → *went* → *gone*",
+       "minema, sõitma"
+      ],
+      [
+       "come → *came* → *come*",
+       "tulema"
+      ],
+      [
+       "see → *saw* → *seen*",
+       "nägema"
+      ],
+      [
+       "eat → *ate* → *eaten*",
+       "sööma"
+      ],
+      [
+       "take → *took* → *taken*",
+       "võtma"
+      ],
+      [
+       "give → *gave* → *given*",
+       "andma"
+      ],
+      [
+       "write → *wrote* → *written*",
+       "kirjutama"
+      ],
+      [
+       "do → *did* → *done*",
+       "tegema"
+      ],
+      [
+       "have → *had* → *had*",
+       "olema (mul on)"
+      ],
+      [
+       "say → *said* → *said*",
+       "ütlema"
+      ],
+      [
+       "buy → *bought* → *bought*",
+       "ostma"
+      ],
+      [
+       "lose → *lost* → *lost*",
+       "kaotama"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Hääldus erineb kirjapildist: *said* (sed), *ate* (et), *saw* (soo), *bought* (boot), *done* (dan), *gone* (gon), *was* (woz), *were* (wöö)."
+    },
+    {
+     "t": "text",
+     "s": "Ka siin on mineviku vorm kõigil isikutel ühesugune. Ainus erand on *be* (olema): sellel on kaks vormi, *was* ja *were*. Kolmas vorm on *been*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*work*",
+      "*go*",
+      "*be*"
+     ],
+     "rows": [
+      [
+       "I",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "he / she / it",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "we",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "they",
+       "worked",
+       "went",
+       "were"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Anna bought bread and milk on Monday.",
+       "Esmaspäeval ostis Anna leiba ja piima."
+      ],
+      [
+       "The boy opened the door and went out.",
+       "Poiss avas ukse ja läks välja."
+      ],
+      [
+       "Grandfather had a dog.",
+       "Vanaisal oli koer."
+      ],
+      [
+       "We were at school yesterday.",
+       "Eile olime me koolis."
+      ],
+      [
+       "There was a wolf in the forest.",
+       "Metsas oli hunt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Küsimus ja eitus sõnaga *did*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Olevikus küsitakse sõnaga *do* või *does*, minevikus kõigi isikute puhul sõnaga *did*. *did* juba näitab minevikku, seepärast jääb tegusõna põhivormi: *Did you go?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you see my brother?",
+       "Kas sa nägid mu venda?"
+      ],
+      [
+       "What did he do yesterday?",
+       "Mida ta eile tegi?"
+      ],
+      [
+       "I did not go to school on Monday.",
+       "Esmaspäeval ma kooli ei läinud."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vestluses öeldakse *did not* asemel lühidalt *didn't*. Samamoodi *was not* — *wasn't*, *were not* — *weren't*. Kui *who* tähendab „kes?”, ei ole sõna *did* vaja: *Who opened the window?* — Kes avas akna?"
+    },
+    {
+     "t": "text",
+     "s": "Ka sõnadega *was* ja *were* ei ole vaja sõna *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Was Mary at home?",
+       "Kas Mary oli kodus?"
+      ],
+      [
+       "The children were not in the garden.",
+       "Lapsed ei olnud aias."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have eaten* — ma olen söönud",
+   "b": [
+    {
+     "t": "text",
+     "s": "Võta *have* (sõnade *he, she, it* järel *has*) ja kolmas vorm. Reeglipärastel sõnadel on kolmas vorm sama mis minevik: *worked*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*have*",
+      "*work*",
+      "*eat*"
+     ],
+     "rows": [
+      [
+       "I",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "he / she / it",
+       "has",
+       "worked",
+       "eaten"
+      ],
+      [
+       "we",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "they",
+       "have",
+       "worked",
+       "eaten"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Küsimuses läheb *have* ettepoole, eituses lisatakse *not*. Vestluses öeldakse lühidalt: *I've, he's, haven't, hasn't*."
+    },
+    {
+     "t": "text",
+     "s": "*already, just, never* ja *ever* seisavad tavaliselt kolmanda vormi ees, aga *yet* seisab lause lõpus."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you written the letter?",
+       "Kas sa oled kirja ära kirjutanud?"
+      ],
+      [
+       "He has already gone home.",
+       "Ta on juba koju läinud."
+      ],
+      [
+       "The children have not done their homework yet.",
+       "Lapsed ei ole veel kodutöid ära teinud."
+      ],
+      [
+       "I have never seen a wolf.",
+       "Ma ei ole kunagi hunti näinud."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ole kahe sarnase lausega ettevaatlik:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paul has gone to London.",
+       "Paul on Londonisse sõitnud. (teda ei ole siin)"
+      ],
+      [
+       "Paul has been to London.",
+       "Paul on Londonis käinud. (ja on tagasi tulnud)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kumb vorm valida?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui ütled või küsid, millal see toimus (*yesterday, on Monday, last year, two days ago, when?*), ütle *I went*. Nende sõnadega vormi *I have gone* ei kasutata."
+    },
+    {
+     "t": "text",
+     "s": "*I went* öeldakse ka siis, kui jutustad, mis tol korral toimus või kuidas oli, ja aeg on jutust selge: *The boy opened the door and went out.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lost my key yesterday.",
+       "Eile kaotasin ma võtme ära."
+      ],
+      [
+       "I have lost my key.",
+       "Ma olen võtme ära kaotanud. (seda ei ole ikka veel)"
+      ],
+      [
+       "When did you see him?",
+       "Millal sa teda nägid?"
+      ],
+      [
+       "Have you ever seen him?",
+       "Kas sa oled teda kunagi näinud?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sõnadega *just, already* ja *yet* kasutatakse briti inglise keeles tavaliselt sõna *have*, Ameerikas öeldakse sageli ka ilma selleta:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have just seen Paul.",
+       "Ma nägin just Pauli. (nii öeldakse tavaliselt Suurbritannias)"
+      ],
+      [
+       "I just saw Paul.",
+       "Ma nägin just Pauli. (nii öeldakse sageli Ameerikas)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eesti keeles võib öelda „ma olen eelmisel aastal Londonis käinud”. Inglise keeles ütleb aasta juba, millal see oli, seepärast sõna *have* ei kasutata:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was in London last year.",
+       "Eelmisel aastal olin ma Londonis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kui miski algas varem ja kestab ikka veel, kasutatakse eesti keeles sageli olevikku, inglise keeles aga sõna *have* ja kolmandat vormi. Selle kohta on eraldi leht."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have lived here for ten years.",
+       "Ma elan siin juba kümme aastat."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Eile ostsin ma raamatu.",
+       "I bought a book yesterday."
+      ],
+      [
+       "Kas sa eile töötasid?",
+       "Did you work yesterday?"
+      ],
+      [
+       "Esmaspäeval ta kooli ei tulnud. (naine)",
+       "She did not come to school on Monday."
+      ],
+      [
+       "Kus sa eile olid?",
+       "Where were you yesterday?"
+      ],
+      [
+       "Me nägime kaks päeva tagasi hunti.",
+       "We saw a wolf two days ago."
+      ],
+      [
+       "Ma ei ole kunagi Londonis käinud.",
+       "I have never been to London."
+      ],
+      [
+       "Paul on selle kirja juba kirjutanud.",
+       "Paul has already written this letter."
+      ],
+      [
+       "Kas lapsed on juba söönud? (sõnaga *yet*)",
+       "Have the children eaten yet?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 21. õppetundi"
+}

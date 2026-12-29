@@ -1,0 +1,240 @@
+{
+ "id": "pageReported",
+ "title": "Han sa att …",
+ "subtitle": "he said he was ill, she asked where I lived",
+ "intro": "När man återger någons ord går tiden efter *said* oftast ett steg bakåt: *he said he was ill*. På svenska gör man ofta likadant: ”han sa att han var sjuk”.",
+ "sections": [
+  {
+   "title": "Ett steg bakåt",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*am, is* → *was*, *are* → *were*",
+       "är"
+      ],
+      [
+       "*live* → *lived*",
+       "bor"
+      ],
+      [
+       "*went, have gone* → *had gone*",
+       "gick, har gått"
+      ],
+      [
+       "*will* → *would*",
+       "ska, kommer att"
+      ],
+      [
+       "*can* → *could*",
+       "kan"
+      ],
+      [
+       "*must, have to* → *had to*",
+       "måste"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He said that he was ill.",
+       "Han sa att han var sjuk."
+      ],
+      [
+       "She said she would come.",
+       "Hon sa att hon skulle komma."
+      ],
+      [
+       "Paul said he couldn't swim.",
+       "Paul sa att han inte kunde simma."
+      ],
+      [
+       "They said they had seen a wolf.",
+       "De sa att de hade sett en varg."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ordet *that* (att) kan utelämnas. Man sätter inget komma före det."
+    },
+    {
+     "t": "text",
+     "s": "Även personen och tidsorden ändras: *I* → *he* eller *she*, *tomorrow* → *the next day*, *yesterday* → *the day before*."
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "säga (till någon), berätta"
+      ],
+      [
+       "swim",
+       "simma"
+      ],
+      [
+       "tired",
+       "trött"
+      ],
+      [
+       "hungry",
+       "hungrig"
+      ],
+      [
+       "know",
+       "veta"
+      ],
+      [
+       "station",
+       "station"
+      ],
+      [
+       "happy",
+       "glad, lycklig"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "När tiden inte ändras",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om det står presens i början förblir allt som det var. Även efter *said* får man behålla tiden om det fortfarande är så:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He says he is ill.",
+       "Han säger att han är sjuk."
+      ],
+      [
+       "She said she lives in London.",
+       "Hon sa att hon bor i London. (bor kvar)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*say* eller *tell*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Efter *tell* säger man direkt vem man talar till. Efter *say* nämner man inte personen, eller så lägger man till *to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me that he was tired.",
+       "Han sa till mig att han var trött."
+      ],
+      [
+       "What did she say to you?",
+       "Vad sa hon till dig?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hon frågade var …",
+   "b": [
+    {
+     "t": "text",
+     "s": "I en återgiven fråga är ordföljden som i en vanlig sats: *do, does, did* behövs inte. ”Om” heter *if*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She asked where I lived.",
+       "Hon frågade var jag bodde."
+      ],
+      [
+       "He asked if I was hungry.",
+       "Han frågade om jag var hungrig."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Likadant är det i artiga frågor och efter *I don't know*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Do you know where the station is?",
+       "Vet du var stationen ligger?"
+      ],
+      [
+       "I don't know what he wants.",
+       "Jag vet inte vad han vill."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om man återger en begäran eller en uppmaning säger man *ask* eller *tell* och *to*: *He told me to wait.* — Han sa åt mig att vänta."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hon sa att hon var glad.",
+       "She said that she was happy."
+      ],
+      [
+       "Han sa att han skulle hjälpa till.",
+       "He said that he would help."
+      ],
+      [
+       "Jag sa till honom att jag inte hade tid. (med *tell* och *no*)",
+       "I told him that I had no time."
+      ],
+      [
+       "Mary säger att hon är sjuk.",
+       "Mary says that she is ill."
+      ],
+      [
+       "Hon frågade var Paul var.",
+       "She asked where Paul was."
+      ],
+      [
+       "Han frågade om jag kunde sjunga.",
+       "He asked if I could sing."
+      ],
+      [
+       "Vet du var han bor?",
+       "Do you know where he lives?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter sidorna ”Dåtid” och ”Vad som pågick och hur det var förr”"
+}

@@ -1,0 +1,258 @@
+{
+ "id": "pagePassive",
+ "title": "Co zostało zbudowane, co się robi",
+ "subtitle": "it is made, it was built, I was told",
+ "intro": "Czasem nie jest ważne albo nie wiadomo, kto coś robi: dom został zbudowany, drzwi trzeba zamknąć. Po angielsku potrzebne jest wtedy *be* i trzecia forma.",
+ "sections": [
+  {
+   "title": "Jak to się tworzy",
+   "b": [
+    {
+     "t": "text",
+     "s": "Czas pokazuje *be*, a trzecia forma się nie zmienia."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is made*",
+       "robi się, jest robiony",
+       "zwykle"
+      ],
+      [
+       "*is being repaired*",
+       "jest (właśnie) naprawiany",
+       "w tej chwili"
+      ],
+      [
+       "*was built*",
+       "został zbudowany",
+       "w przeszłości"
+      ],
+      [
+       "*has been sold*",
+       "został sprzedany, jest sprzedany",
+       "już zrobione"
+      ],
+      [
+       "*will be opened*",
+       "zostanie otwarty",
+       "w przyszłości"
+      ],
+      [
+       "*must be closed*",
+       "trzeba zamknąć, musi zostać zamknięty",
+       "konieczność"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paper is made from wood.",
+       "Papier robi się z drewna."
+      ],
+      [
+       "This house was built in 1920.",
+       "Ten dom został zbudowany w 1920 roku."
+      ],
+      [
+       "The car has been sold.",
+       "Samochód został sprzedany."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "build → *built* → *built*",
+       "budować"
+      ],
+      [
+       "sell → *sold* → *sold*",
+       "sprzedawać"
+      ],
+      [
+       "make → *made* → *made*",
+       "robić"
+      ],
+      [
+       "tell → *told* → *told*",
+       "mówić, powiedzieć (komuś)"
+      ],
+      [
+       "steal → *stole* → *stolen*",
+       "kraść"
+      ],
+      [
+       "repair",
+       "naprawiać"
+      ],
+      [
+       "wait",
+       "czekać"
+      ],
+      [
+       "phone",
+       "telefon"
+      ],
+      [
+       "hair",
+       "włosy"
+      ],
+      [
+       "English",
+       "język angielski; po angielsku"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jeszcze kilka czasów",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The bridge is being repaired.",
+       "Most jest właśnie naprawiany."
+      ],
+      [
+       "A new school will be opened here.",
+       "Zostanie tu otwarta nowa szkoła."
+      ],
+      [
+       "The door must be closed.",
+       "Drzwi muszą być zamknięte. (trzeba je zamknąć)"
+      ],
+      [
+       "When was this bridge built?",
+       "Kiedy zbudowano ten most?"
+      ],
+      [
+       "English is not spoken here.",
+       "Tu nie mówi się po angielsku."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jeśli jednak mówi się, kto to zrobił, używa się *by* (przez):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book was written by a teacher.",
+       "Książka została napisana przez nauczyciela."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Powiedziano mi, dano mi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po polsku mówi się „powiedziano mi” i nie wiadomo, kto powiedział. Po angielsku zdanie zaczyna się od osoby, której coś powiedziano lub dano:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was told to wait.",
+       "Powiedziano mi, żebym poczekał."
+      ],
+      [
+       "We were given two keys.",
+       "Dano nam dwa klucze."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jeśli coś ukradziono, zdanie zaczyna się od rzeczy:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "His phone was stolen.",
+       "Ukradziono mu telefon."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Robi to dla mnie ktoś inny",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jeśli pracę wykonuje dla ciebie fachowiec, powiedz *have* + rzecz + trzecia forma:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had my hair cut.",
+       "Obciąłem włosy. (byłem u fryzjera)"
+      ],
+      [
+       "We are having the roof repaired.",
+       "Naprawiają nam dach. (robi to fachowiec)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*I cut my hair* znaczyłoby, że obciąłeś włosy sam. Po polsku „obciąłem włosy” mówimy w obu przypadkach."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dom został sprzedany. (z *have*)",
+       "The house has been sold."
+      ],
+      [
+       "Ta książka została napisana w Londynie.",
+       "This book was written in London."
+      ],
+      [
+       "Kiedy zbudowano ten dom?",
+       "When was this house built?"
+      ],
+      [
+       "Tu mówi się po angielsku.",
+       "English is spoken here."
+      ],
+      [
+       "Powiedziano mi, żebym przyszedł.",
+       "I was told to come."
+      ],
+      [
+       "List został napisany przez Annę.",
+       "The letter was written by Anna."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po stronie „Przeszłość”"
+}

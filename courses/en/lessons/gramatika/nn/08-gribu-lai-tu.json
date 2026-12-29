@@ -1,0 +1,223 @@
+{
+ "id": "pageWantYouTo",
+ "title": "Eg vil at du skal …",
+ "subtitle": "I want you to come, let me go",
+ "intro": "På norsk seier vi «eg vil at du skal kome». På engelsk er det ikkje noko «at» her: *I want you to come* — ordrett «eg vil deg å kome».",
+ "sections": [
+  {
+   "title": "Hovudtanken",
+   "b": [
+    {
+     "t": "text",
+     "s": "Rekkjefølgja er slik: *want* + kven (*me, you, him, her, us, them* eller eit ord, til dømes *Paul*) + *to* + grunnforma."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want you to come.",
+       "Eg vil at du skal kome."
+      ],
+      [
+       "She wants me to help her.",
+       "Ho vil at eg skal hjelpe henne."
+      ],
+      [
+       "We don't want him to know.",
+       "Vi vil ikkje at han skal vite det."
+      ],
+      [
+       "Do you want me to wait?",
+       "Vil du at eg skal vente?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Høflegare er *I'd like you to…*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I'd like you to read this.",
+       "Eg vil gjerne at du les dette."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "seie, be (nokon gjere noko)"
+      ],
+      [
+       "ask",
+       "spørje; be (om)"
+      ],
+      [
+       "let → *let* → *let*",
+       "late, la"
+      ],
+      [
+       "make → *made* → *made*",
+       "få til å, tvinge; lage"
+      ],
+      [
+       "know",
+       "vite"
+      ],
+      [
+       "wait",
+       "vente"
+      ],
+      [
+       "stay",
+       "bli (verande)"
+      ],
+      [
+       "shop",
+       "butikk"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Å be nokon om noko: *ask*, *tell*",
+   "b": [
+    {
+     "t": "text",
+     "s": "På same måten brukar ein *ask* (be høfleg) og *tell* (seie at nokon skal gjere noko):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I asked him to close the door.",
+       "Eg bad han late att døra."
+      ],
+      [
+       "Mother told us to clean the room.",
+       "Mor sa at vi skulle rydde rommet."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I nekting står *not* framfor *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me not to wait.",
+       "Han sa at eg ikkje skulle vente."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Utan *to*: *let* og *make*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Etter *let* (late) og *make* (få til å, tvinge) kjem grunnforma utan *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Let me go!",
+       "Lat meg gå!"
+      ],
+      [
+       "My parents let me stay.",
+       "Foreldra mine lét meg bli."
+      ],
+      [
+       "The teacher made us write it again.",
+       "Læraren fekk oss til å skrive det ein gong til."
+      ],
+      [
+       "Don't make me laugh!",
+       "Ikkje få meg til å le!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Let's go!* tyder «Kom, så går vi!». Etter *help* kan ein ta med *to* eller sløyfe det: *He helped me carry the bag.*"
+    }
+   ]
+  },
+  {
+   "title": "«For å» — føremål",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når du seier kvifor du sjølv gjer noko, held det med *to* og grunnforma. Norsk «for å» er berre *to*, aldri *for to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I came to help you.",
+       "Eg kom for å hjelpe deg."
+      ],
+      [
+       "He went to the shop to buy milk.",
+       "Han gjekk til butikken for å kjøpe mjølk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Eg vil at du skal arbeide.",
+       "I want you to work."
+      ],
+      [
+       "Han vil at vi skal vente.",
+       "He wants us to wait."
+      ],
+      [
+       "Eg vil ikkje at dei skal sjå det.",
+       "I do not want them to see it."
+      ],
+      [
+       "Be henne kome!",
+       "Ask her to come!"
+      ],
+      [
+       "Ho sa at eg ikkje skulle gå. (med *tell*)",
+       "She told me not to go."
+      ],
+      [
+       "Lat han snakke!",
+       "Let him speak!"
+      ],
+      [
+       "Eg kom for å ete.",
+       "I came to eat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter sida «Fortid»"
+}

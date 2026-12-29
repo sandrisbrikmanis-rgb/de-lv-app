@@ -1,0 +1,266 @@
+{
+ "id": "pageCouldWould",
+ "title": "Aš galėčiau, aš norėčiau",
+ "subtitle": "could, would, might",
+ "intro": "Trys maži žodžiai leidžia kalbėti mandagiai ir atsargiai: *could* (galėčiau), *would* (norėčiau, daryčiau) ir *might* (galbūt).",
+ "sections": [
+  {
+   "title": "Trys žodžiai, viena forma",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*could* (kud)",
+       "galėjau, mokėjau; galėčiau"
+      ],
+      [
+       "*would* (wud)",
+       "tariamoji nuosaka: ateičiau, daryčiau"
+      ],
+      [
+       "*might* (mait)",
+       "galbūt"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po jų eina pagrindinė forma be *to*, ir forma viena visiems asmenims. Klausime jie atsistoja į priekį, neigiant pridedama *not*; *do* nereikia."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could you help me, please?",
+       "Ar galėtumėte man padėti?"
+      ],
+      [
+       "What would you do?",
+       "Ką tu darytum?"
+      ],
+      [
+       "It might rain.",
+       "Galbūt lis."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "would like",
+       "norėčiau"
+      ],
+      [
+       "a cup of tea",
+       "puodelis arbatos"
+      ],
+      [
+       "coffee",
+       "kava"
+      ],
+      [
+       "cinema",
+       "kinas"
+      ],
+      [
+       "be able to",
+       "sugebėti, galėti"
+      ],
+      [
+       "use",
+       "naudoti, naudotis"
+      ],
+      [
+       "maybe",
+       "galbūt"
+      ],
+      [
+       "swim",
+       "plaukti, maudytis"
+      ],
+      [
+       "find",
+       "rasti"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*could* — galėjau ir galėčiau",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kalbant apie praeitį, *could* reiškia „mokėjau“ arba „galėjau“:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I could swim when I was five.",
+       "Aš mokėjau plaukti, kai man buvo penkeri."
+      ],
+      [
+       "She couldn't open the door.",
+       "Ji negalėjo atidaryti durų."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jei kas nors vieną kartą pavyko, paprastai sakoma *was able to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We were able to open the window.",
+       "Mums pavyko atidaryti langą."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Prašant ir siūlant *could* reiškia „galėčiau, galėtume“. Tai skamba mandagiau nei *can*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could I use your phone?",
+       "Ar galėčiau pasinaudoti jūsų telefonu?"
+      ],
+      [
+       "We could go to the cinema.",
+       "Mes galėtume nueiti į kiną."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*would* — norėčiau, daryčiau",
+   "b": [
+    {
+     "t": "text",
+     "s": "*I would like* yra mandagus „aš norėčiau“. Pokalbyje sakoma *I'd like*. *I want* skamba daug tiesmukiau."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I would like a cup of tea.",
+       "Aš norėčiau puodelio arbatos."
+      ],
+      [
+       "I would like to go home.",
+       "Aš norėčiau eiti namo."
+      ],
+      [
+       "Would you like some soup?",
+       "Ar norėtumėte sriubos?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nesupainiok: *I like* pasako, kas apskritai patinka, *I'd like* — ko nori dabar."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like tea.",
+       "Man patinka arbata."
+      ],
+      [
+       "I'd like tea, please.",
+       "Norėčiau arbatos, prašau."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*might* ir *may* — galbūt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Abu čia reiškia beveik tą patį: tai įmanoma, bet neaišku, ar tikrai."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He might not come.",
+       "Jis galbūt neateis."
+      ],
+      [
+       "She may be at home.",
+       "Ji galbūt yra namie."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*may be* rašoma dviem žodžiais, kai tai veiksmažodis. *maybe* vienu žodžiu yra „galbūt“ ir dažniausiai stovi sakinio pradžioje:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Maybe she is at home.",
+       "Galbūt ji yra namie."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Aš norėčiau puodelio kavos.",
+       "I would like a cup of coffee."
+      ],
+      [
+       "Ar tu norėtum duonos?",
+       "Would you like some bread?"
+      ],
+      [
+       "Ar galėtumėte uždaryti langą?",
+       "Could you close the window?"
+      ],
+      [
+       "Mes galėtume likti namie.",
+       "We could stay at home."
+      ],
+      [
+       "Aš mokėjau skaityti, kai man buvo penkeri.",
+       "I could read when I was five."
+      ],
+      [
+       "Aš negalėjau rasti rakto.",
+       "I could not find the key."
+      ],
+      [
+       "Galbūt ji serga. (su *might*)",
+       "She might be ill."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 21 pamokos"
+}

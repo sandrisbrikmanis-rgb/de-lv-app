@@ -1,0 +1,237 @@
+{
+ "id": "pagePossessive",
+ "title": "Mans, tavs, kura?",
+ "subtitle": "mine, yours, whose",
+ "intro": "*my, your, his* tu jau zini: tie stāv pirms lietvārda. Šeit ir formas, kas stāv vienas pašas: šī grāmata ir mana — *mine*.",
+ "sections": [
+  {
+   "title": "*my* vai *mine*?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "ar lietvārdu",
+      "bez lietvārda"
+     ],
+     "rows": [
+      [
+       "*my* book",
+       "*mine*"
+      ],
+      [
+       "*your* book",
+       "*yours*"
+      ],
+      [
+       "*his* book",
+       "*his*"
+      ],
+      [
+       "*her* book",
+       "*hers*"
+      ],
+      [
+       "*our* book",
+       "*ours*"
+      ],
+      [
+       "*their* book",
+       "*theirs*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This book is mine.",
+       "Šī grāmata ir mana."
+      ],
+      [
+       "Is this key yours?",
+       "Vai šī atslēga ir tava?"
+      ],
+      [
+       "Our house is old, but theirs is new.",
+       "Mūsu māja ir veca, bet viņu māja ir jauna."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Viens mans draugs” angliski ir *a friend of mine*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A friend of mine lives here.",
+       "Šeit dzīvo viens mans draugs."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "own",
+       "pašam savs"
+      ],
+      [
+       "end",
+       "beigas, gals"
+      ],
+      [
+       "wash",
+       "mazgāt"
+      ],
+      [
+       "sell → *sold*",
+       "pārdot"
+      ],
+      [
+       "food",
+       "ēdiens, barība"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kura? Kam pieder?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Whose bag is this?",
+       "Kura šī ir soma?"
+      ],
+      [
+       "Whose are these shoes?",
+       "Kam pieder šīs kurpes?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nejauc: *whose* ir „kura”, bet *who's* ir īsais *who is* vai *who has*. Izrunā abus vienādi (hūz)."
+    }
+   ]
+  },
+  {
+   "title": "„Savs” angliski",
+   "b": [
+    {
+     "t": "text",
+     "s": "Atsevišķa vārda „savs” nav. Saka *my, his, her* … — pēc tā, kurš dara. Pie ķermeņa daļām un drēbēm to parasti neizlaiž."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He loves his son.",
+       "Viņš mīl savu dēlu."
+      ],
+      [
+       "I am washing my hands.",
+       "Es mazgāju rokas."
+      ],
+      [
+       "I have my own room.",
+       "Man ir pašam sava istaba."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*Paul's* vai *of*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Cilvēkiem un dzīvniekiem pieliek *'s*. Daudzskaitlim, kas jau beidzas ar *-s*, pieliek tikai apostrofu: *my brother's car* — viena brāļa, *my brothers' car* — vairāku brāļu. Bet: *the children's room* — bērnu istaba."
+    },
+    {
+     "t": "text",
+     "s": "Lietām un vietām bieži saka *of*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We live at the end of the street.",
+       "Mēs dzīvojam ielas galā."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies: *its* un *it's*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*its* bez apostrofa ir „tā, tās, savs”, bet *it's* ir īsais *it is* vai *it has*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The dog is eating its food.",
+       "Suns ēd savu barību."
+      ],
+      [
+       "It's a big dog.",
+       "Tas ir liels suns."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Šī soma ir mana.",
+       "This bag is mine."
+      ],
+      [
+       "Kura šī ir atslēga?",
+       "Whose key is this?"
+      ],
+      [
+       "Vai šis suns ir tavs?",
+       "Is this dog yours?"
+      ],
+      [
+       "Tā nav viņas grāmata, tā ir mana.",
+       "It is not her book; it is mine."
+      ],
+      [
+       "Viņi pārdeva savu māju.",
+       "They sold their house."
+      ],
+      [
+       "Pols ir viens mans draugs.",
+       "Paul is a friend of mine."
+      ],
+      [
+       "Viņai ir pašai sava automašīna.",
+       "She has her own car."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 21. nodarbības"
+}

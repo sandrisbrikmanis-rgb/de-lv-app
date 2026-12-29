@@ -1,0 +1,285 @@
+{
+ "id": "pageArticles2",
+ "title": "Artikeln: svårare fall",
+ "subtitle": "go to school, play the piano, in Latvia",
+ "intro": "Grunderna kan du från sidan ”Artiklar”. Här kommer fall där det är lätt att göra fel.",
+ "sections": [
+  {
+   "title": "En, just den eller i allmänhet?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Första gången nämner man något med *a*, sedan med *the*, för då är det redan klart vilken det gäller:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is a dog in the garden. The dog is black.",
+       "Det är en hund i trädgården. Hunden är svart."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om man talar om alla i allmänhet använder man plural utan artikel:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like dogs.",
+       "Jag tycker om hundar. (alla, i allmänhet)"
+      ],
+      [
+       "I like the dogs in this picture.",
+       "Jag tycker om hundarna på den här bilden. (just de här)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Detsamma gäller ord utan plural: *I like music. I like the music in this movie.* Engelskan har ingen artikel i allmän betydelse, inte ens där svenskan har bestämd form, som i ”livet är kort”."
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hospital",
+       "sjukhus"
+      ],
+      [
+       "piano",
+       "piano"
+      ],
+      [
+       "movie",
+       "film"
+      ],
+      [
+       "same",
+       "samma"
+      ],
+      [
+       "sea",
+       "hav"
+      ],
+      [
+       "the USA",
+       "USA"
+      ],
+      [
+       "bus",
+       "buss"
+      ],
+      [
+       "soccer",
+       "fotboll"
+      ],
+      [
+       "I am from",
+       "jag är från"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Skolan, arbetet, sängen",
+   "b": [
+    {
+     "t": "text",
+     "s": "I de här uttrycken finns ingen artikel, även om svenskan ofta har bestämd form:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*go to school, be at school*",
+       "gå till skolan, vara i skolan"
+      ],
+      [
+       "*go to work, be at work*",
+       "gå till arbetet, vara på arbetet"
+      ],
+      [
+       "*go to bed, be in bed*",
+       "gå och lägga sig, ligga i sängen"
+      ],
+      [
+       "*at home, by bus, by car*",
+       "hemma, med buss, med bil"
+      ],
+      [
+       "*have breakfast, at night*",
+       "äta frukost, på natten"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The children are at school.",
+       "Barnen är i skolan. (de har lektioner)"
+      ],
+      [
+       "I am waiting in front of the school.",
+       "Jag väntar framför skolan. (det gäller byggnaden)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I brittisk engelska är en patient *in hospital*, i USA *in the hospital*."
+    }
+   ]
+  },
+  {
+   "title": "Med *the*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*play the piano*",
+       "spela piano",
+       "men: *play soccer*"
+      ],
+      [
+       "*the sun, the moon*",
+       "solen, månen",
+       "det finns bara en av varje"
+      ],
+      [
+       "*the first, the best, the same*",
+       "den första, den bästa, samma"
+      ],
+      [
+       "*in the morning, in the evening*",
+       "på morgonen, på kvällen",
+       "men: *at night*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mary plays the piano very well.",
+       "Mary spelar piano mycket bra."
+      ],
+      [
+       "We go to the same school.",
+       "Vi går i samma skola."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Länder, floder, berg",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "utan artikel",
+       "*Latvia, London, Lake Geneva, Mount Everest*",
+       "länder, städer, sjöar, enskilda berg"
+      ],
+      [
+       "med *the*",
+       "*the USA, the UK, the Netherlands*",
+       "länder vars namn innehåller ”stater” eller ”kungarike” eller står i plural"
+      ],
+      [
+       "med *the*",
+       "*the Thames, the Baltic Sea, the Alps*",
+       "floder, hav, bergskedjor"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in the USA.",
+       "Hon arbetar i USA."
+      ],
+      [
+       "The Thames is a long river.",
+       "Themsen är en lång flod."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Utrop",
+   "b": [
+    {
+     "t": "text",
+     "s": "Efter *what* eller *such* behöver ett räknebart substantiv i singular *a* eller *an*, även om det på svenska bara heter ”vilken dag”:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What a beautiful day!",
+       "Vilken vacker dag!"
+      ],
+      [
+       "It was such a long movie!",
+       "Det var en så lång film!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Barn tycker om katter. (i allmänhet)",
+       "Children like cats."
+      ],
+      [
+       "Hunden är i trädgården. (vår hund)",
+       "The dog is in the garden."
+      ],
+      [
+       "Anna är i skolan. (hon har lektioner)",
+       "Anna is at school."
+      ],
+      [
+       "Han spelar piano. (han kan spela)",
+       "He plays the piano."
+      ],
+      [
+       "Jag är från Lettland.",
+       "I am from Latvia."
+      ],
+      [
+       "Vi bor i samma hus.",
+       "We live in the same house."
+      ],
+      [
+       "Vilken stor hund!",
+       "What a big dog!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 21"
+}

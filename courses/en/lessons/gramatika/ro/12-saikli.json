@@ -1,0 +1,267 @@
+{
+ "id": "pageConnectors",
+ "title": "Conjuncțiile",
+ "subtitle": "so, although, while, until, so that",
+ "intro": "*and, or, but* și *because* le știi deja. Aici sunt alte câteva cuvinte cu care se leagă propozițiile.",
+ "sections": [
+  {
+   "title": "Din ce cauză și în ciuda cărui lucru",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*so*",
+       "așa că, de aceea"
+      ],
+      [
+       "*because of* + substantiv",
+       "din cauza"
+      ],
+      [
+       "*although*",
+       "deși, cu toate că"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It was raining, so we stayed at home.",
+       "Ploua, așa că am rămas acasă."
+      ],
+      [
+       "We stayed at home because of the rain.",
+       "Am rămas acasă din cauza ploii."
+      ],
+      [
+       "Although it was raining, we went out.",
+       "Deși ploua, am ieșit."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "stay",
+       "a rămâne"
+      ],
+      [
+       "wait",
+       "a aștepta"
+      ],
+      [
+       "buy",
+       "a cumpăra"
+      ],
+      [
+       "wash",
+       "a spăla"
+      ],
+      [
+       "understand",
+       "a înțelege"
+      ],
+      [
+       "tired",
+       "obosit"
+      ],
+      [
+       "sleep",
+       "a dormi"
+      ],
+      [
+       "tomorrow",
+       "mâine"
+      ],
+      [
+       "coffee",
+       "cafea"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Când?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*while*",
+       "în timp ce, cât timp",
+       "în același timp"
+      ],
+      [
+       "*until*",
+       "până, până când",
+       "până în acel moment"
+      ],
+      [
+       "*as soon as*",
+       "imediat ce"
+      ],
+      [
+       "*before*",
+       "înainte să, înainte de"
+      ],
+      [
+       "*after*",
+       "după ce"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "În limbajul colocvial, „până” poate însemna uneori și „cât timp”: „stai aici până cumpăr pâine”. În engleză, *while* și *until* nu se confundă:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait here while I buy the bread!",
+       "Așteaptă aici cât timp cumpăr eu pâinea!"
+      ],
+      [
+       "Wait here until I come back!",
+       "Așteaptă aici până mă întorc!"
+      ],
+      [
+       "Call me as soon as you get home!",
+       "Sună-mă imediat ce ajungi acasă!"
+      ],
+      [
+       "Wash your hands before you eat!",
+       "Spală-te pe mâini înainte să mănânci!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "După aceste cuvinte, viitorul se exprimă prin prezent, fără *will*."
+    }
+   ]
+  },
+  {
+   "title": "Ca să",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dacă acțiunea a doua o face altcineva, spune *so that*; după el urmează adesea *can* sau *could*. Dacă ambele acțiuni le face aceeași persoană, ajunge adesea *to*: *I came to help you.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Speak slowly so that I can understand you!",
+       "Vorbește rar, ca să te pot înțelege!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atât… cât și, fie… fie, nici… nici",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*both … and*",
+       "atât … cât și"
+      ],
+      [
+       "*either … or*",
+       "fie … fie, sau … sau"
+      ],
+      [
+       "*neither … nor*",
+       "nici … nici"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Both Paul and Mary are coming.",
+       "Vin atât Paul, cât și Mary."
+      ],
+      [
+       "You can have either tea or coffee.",
+       "Poți să iei fie ceai, fie cafea."
+      ],
+      [
+       "Neither Paul nor Mary came.",
+       "Nu au venit nici Paul, nici Mary."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "În română spunem „nu … nici … nici”. În *neither … nor* negația este deja exprimată, de aceea *not* nu mai este necesar."
+    }
+   ]
+  },
+  {
+   "title": "Atenție",
+   "b": [
+    {
+     "t": "text",
+     "s": "În engleză, *although* și *but* nu se folosesc împreună în aceeași propoziție. Nici *because* și *so* nu se folosesc împreună. Ajunge unul singur."
+    },
+    {
+     "t": "text",
+     "s": "Dacă fraza începe cu *although, when, while* sau *because*, părțile se despart prin virgulă. Dacă acest cuvânt este la mijloc, virgula de obicei nu se pune."
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nu am venit pentru că eram bolnav.",
+       "I did not come because I was ill."
+      ],
+      [
+       "El era bolnav, așa că nu a venit.",
+       "He was ill, so he did not come."
+      ],
+      [
+       "Deși era obosită, ea a lucrat.",
+       "Although she was tired, she worked."
+      ],
+      [
+       "În timp ce eu citeam, copiii dormeau. (în ambele părți *-ing*)",
+       "While I was reading, the children were sleeping."
+      ],
+      [
+       "Așteaptă până vin eu!",
+       "Wait until I come!"
+      ],
+      [
+       "Închide ușa înainte să ieși!",
+       "Close the door before you go out!"
+      ],
+      [
+       "Vino fie azi, fie mâine!",
+       "Come either today or tomorrow!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după pagina „Ce se întâmpla atunci și cum era înainte”"
+}

@@ -1,0 +1,358 @@
+{
+ "id": "pagePastMore",
+ "title": "Šta se tada dešavalo i kako je bilo ranije",
+ "subtitle": "I was reading, I used to live, he had gone",
+ "intro": "Za priču nije dovoljno samo *I went*. Ovde ćeš naučiti da kažeš šta se u tom trenutku dešavalo, kako je bilo ranije i šta se dogodilo još pre toga.",
+ "sections": [
+  {
+   "title": "Tri nova oblika",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I was reading*",
+       "čitao sam (u tom trenutku)",
+       "radnja je u tom trenutku još trajala"
+      ],
+      [
+       "*I used to live*",
+       "ranije sam živeo",
+       "tako je bilo ranije, sada više nije"
+      ],
+      [
+       "*he had gone*",
+       "on je bio otišao",
+       "to se dogodilo još pre nekog drugog događaja"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when he came.",
+       "Čitao sam kad je on došao."
+      ],
+      [
+       "I used to live in London.",
+       "Ranije sam živeo u Londonu."
+      ],
+      [
+       "When I came home, he had already gone.",
+       "Kad sam došao kući, on je već bio otišao."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Reči",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "when",
+       "kad"
+      ],
+      [
+       "while",
+       "dok, za vreme dok"
+      ],
+      [
+       "before",
+       "ranije, pre toga"
+      ],
+      [
+       "yesterday evening",
+       "sinoć"
+      ],
+      [
+       "ring → *rang* → *rung*",
+       "zvoniti"
+      ],
+      [
+       "fall → *fell* → *fallen*",
+       "pasti"
+      ],
+      [
+       "leave → *left* → *left*",
+       "otići, otputovati, poći"
+      ],
+      [
+       "know → *knew* → *known*",
+       "znati, poznavati"
+      ],
+      [
+       "hungry",
+       "gladan"
+      ],
+      [
+       "tired",
+       "umoran"
+      ],
+      [
+       "sleep → *slept* → *slept*",
+       "spavati"
+      ],
+      [
+       "train",
+       "voz"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I was reading* — radnja je trajala",
+   "b": [
+    {
+     "t": "text",
+     "s": "Uzmi *was* ili *were* i glagol sa *-ing*. To je isti oblik kao *I am reading*, samo u prošlosti."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*be*",
+      "*read*",
+      "*play*"
+     ],
+     "rows": [
+      [
+       "I",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "he / she / it",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "we",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "they",
+       "were",
+       "reading",
+       "playing"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What were you doing yesterday evening?",
+       "Šta si radio sinoć?"
+      ],
+      [
+       "It was raining and we were sitting at home.",
+       "Padala je kiša i mi smo sedeli kod kuće."
+      ],
+      [
+       "The children were not sleeping.",
+       "Deca nisu spavala."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U jednoj rečenici često su dva oblika: *I was reading* pokazuje šta je trajalo, a *he came* — šta se za to vreme dogodilo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The phone rang while we were eating.",
+       "Dok smo jeli, zazvonio je telefon."
+      ],
+      [
+       "Paul was climbing a tree when he fell.",
+       "Paul se penjao na drvo kad je pao."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Uz *know, like, want* i uz *have* kad znači „imati, posedovati“, oblik sa *-ing* se obično ne koristi:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I knew him well.",
+       "Dobro sam ga poznavao."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I used to live* — ranije, sada više ne",
+   "b": [
+    {
+     "t": "text",
+     "s": "Reci *used to* (ju:st tu) i osnovni oblik. Tako se priča kako je nekad bilo ili šta se obično dešavalo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Grandmother used to sing in the evening.",
+       "Baka je ranije uveče pevala."
+      ],
+      [
+       "There used to be a mill here.",
+       "Ranije je ovde bio mlin."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Iza *did* se piše *use to*, bez *-d*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you use to play here?",
+       "Da li si se ranije igrao ovde?"
+      ],
+      [
+       "I didn't use to like soup.",
+       "Ranije nisam voleo supu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Za sadašnjost takav oblik ne postoji. Za ono što obično radiš sada reci *I usually read*."
+    }
+   ]
+  },
+  {
+   "title": "*he had gone* — još ranije",
+   "b": [
+    {
+     "t": "text",
+     "s": "Uzmi *had* i treći oblik; isti je za sva lica. Taj oblik je potreban kad pričaš o prošlosti i hoćeš da pokažeš da se nešto dogodilo još pre toga. Na srpskom se tada često kaže samo „otišao je“. Na engleskom se kratko kaže *I'd, he'd*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The train had already left when we came to the station.",
+       "Kad smo došli na stanicu, voz je već bio otišao."
+      ],
+      [
+       "I was hungry because I had not eaten.",
+       "Bio sam gladan, jer nisam jeo."
+      ],
+      [
+       "She had never seen a wolf before.",
+       "Ona ranije nikad nije videla vuka."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ako događaje pričaš redom, dovoljno je obično prošlo vreme:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He opened the door, went in and sat down.",
+       "Otvorio je vrata, ušao i seo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Srpsko „čitao sam“ može da znači i „u tom trenutku“ i „juče, i to se završilo“. Na engleskom moraš da izabereš: *I was reading* je samo ono što je trajalo, a „pročitao sam“ je *I read*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when you called.",
+       "Čitao sam kad si pozvao."
+      ],
+      [
+       "I read that book last year.",
+       "Prošle godine sam pročitao tu knjigu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Prošlo vreme *read* piše se isto kao osnovni oblik, ali se izgovara (red)."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Šta si radio kad sam došao? (u tom trenutku)",
+       "What were you doing when I came?"
+      ],
+      [
+       "Jeli smo kad je došla Anna. (u tom trenutku)",
+       "We were eating when Anna came."
+      ],
+      [
+       "Mary nije spavala, čitala je. (u tom trenutku)",
+       "Mary was not sleeping; she was reading."
+      ],
+      [
+       "Ranije sam imao psa. (sa *used to*)",
+       "I used to have a dog."
+      ],
+      [
+       "Paul je ranije živeo ovde. (sa *used to*)",
+       "Paul used to live here."
+      ],
+      [
+       "Bio sam umoran, jer nisam spavao. (sa *had*)",
+       "I was tired because I had not slept."
+      ],
+      [
+       "Oni su već bili otišli. (sa *go*)",
+       "They had already gone."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se posle stranice „Prošlost“"
+}

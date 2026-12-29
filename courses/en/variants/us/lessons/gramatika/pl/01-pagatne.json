@@ -1,0 +1,557 @@
+{
+ "id": "pagePast",
+ "title": "Przeszłość",
+ "subtitle": "I went, I have gone",
+ "intro": "Po angielsku o przeszłości mówi się najczęściej za pomocą dwóch form: *I went* i *I have gone*. Po polsku jest jeden czas przeszły: „poszedłem”.",
+ "sections": [
+  {
+   "title": "Dwie formy przeszłe",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I ate*",
+       "jadłem, zjadłem",
+       "wydarzyło się i skończyło: wczoraj, w poniedziałek, w zeszłym roku"
+      ],
+      [
+       "*I have eaten*",
+       "(już) zjadłem, (kiedyś) jadłem",
+       "ważny jest skutek widoczny teraz albo to, czy coś się w życiu zdarzyło; nie mówi się, kiedy to było"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I ate two apples yesterday.",
+       "Wczoraj zjadłem dwa jabłka."
+      ],
+      [
+       "I have eaten your apple.",
+       "Zjadłem twoje jabłko. (już go nie ma)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "yesterday",
+       "wczoraj"
+      ],
+      [
+       "on Monday",
+       "w poniedziałek"
+      ],
+      [
+       "last year",
+       "w zeszłym roku"
+      ],
+      [
+       "ago",
+       "temu (*two days ago* — dwa dni temu)"
+      ],
+      [
+       "already",
+       "już"
+      ],
+      [
+       "yet",
+       "już (w pytaniu), jeszcze (w przeczeniu)"
+      ],
+      [
+       "just",
+       "właśnie, dopiero co"
+      ],
+      [
+       "ever",
+       "kiedykolwiek, kiedyś"
+      ],
+      [
+       "never",
+       "nigdy"
+      ],
+      [
+       "lose",
+       "gubić, zgubić"
+      ],
+      [
+       "homework",
+       "praca domowa"
+      ],
+      [
+       "for ten years",
+       "od dziesięciu lat, przez dziesięć lat"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I worked* — dodaj *-ed*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Do większości czasowników w czasie przeszłym dodaje się *-ed*. Forma jest jedna dla wszystkich osób."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "work → *worked*",
+       "pracować"
+      ],
+      [
+       "dance → *danced*",
+       "tańczyć; *-e* na końcu już jest, dodaje się tylko *-d*"
+      ],
+      [
+       "study → *studied*",
+       "uczyć się; po spółgłosce *-y* zmienia się w *-ied*"
+      ],
+      [
+       "play → *played*",
+       "grać, bawić się; przed *-y* stoi samogłoska, dlatego nic się nie zmienia"
+      ],
+      [
+       "chop → *chopped*",
+       "rąbać, siekać; w krótkim słowie końcową spółgłoskę często pisze się podwójnie"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Wymowa: *worked* (łe:rkt), *played* (plejd). Tylko po *t* i *d* słychać dodatkową sylabę: *wanted* (ŁA:Ntyd)."
+    }
+   ]
+  },
+  {
+   "title": "*I went* — nieregularne",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wiele często używanych czasowników ma własną formę przeszłą. Ucz się od razu trzech form: formy podstawowej, przeszłej i trzeciej formy, której używa się razem z *have*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "be → *was / were* → *been*",
+       "być"
+      ],
+      [
+       "go → *went* → *gone*",
+       "iść, jechać"
+      ],
+      [
+       "come → *came* → *come*",
+       "przychodzić"
+      ],
+      [
+       "see → *saw* → *seen*",
+       "widzieć"
+      ],
+      [
+       "eat → *ate* → *eaten*",
+       "jeść"
+      ],
+      [
+       "take → *took* → *taken*",
+       "brać"
+      ],
+      [
+       "give → *gave* → *given*",
+       "dawać"
+      ],
+      [
+       "write → *wrote* → *written*",
+       "pisać"
+      ],
+      [
+       "do → *did* → *done*",
+       "robić"
+      ],
+      [
+       "have → *had* → *had*",
+       "mieć"
+      ],
+      [
+       "say → *said* → *said*",
+       "mówić, powiedzieć"
+      ],
+      [
+       "buy → *bought* → *bought*",
+       "kupować"
+      ],
+      [
+       "lose → *lost* → *lost*",
+       "gubić"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Wymawia się inaczej, niż się pisze: *said* (sed), *ate* (ejt), *saw* (so:), *bought* (bo:t), *done* (dan), *gone* (go:n), *was* (łaz), *were* (łe:r)."
+    },
+    {
+     "t": "text",
+     "s": "Tutaj także forma przeszła jest jedna dla wszystkich osób. Wyjątkiem jest tylko *be* (być): ma dwie, *was* i *were*. Trzecia forma to *been*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*work*",
+      "*go*",
+      "*be*"
+     ],
+     "rows": [
+      [
+       "I",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "he / she / it",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "we",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "they",
+       "worked",
+       "went",
+       "were"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Anna bought bread and milk on Monday.",
+       "W poniedziałek Anna kupiła chleb i mleko."
+      ],
+      [
+       "The boy opened the door and went out.",
+       "Chłopiec otworzył drzwi i wyszedł."
+      ],
+      [
+       "Grandfather had a dog.",
+       "Dziadek miał psa."
+      ],
+      [
+       "We were at school yesterday.",
+       "Wczoraj byliśmy w szkole."
+      ],
+      [
+       "There was a wolf in the forest.",
+       "W lesie był wilk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pytanie i przeczenie z *did*",
+   "b": [
+    {
+     "t": "text",
+     "s": "W czasie teraźniejszym pyta się za pomocą *do* lub *does*, a w przeszłym — dla wszystkich osób — za pomocą *did*. *did* pokazuje już przeszłość, dlatego czasownik zostaje w formie podstawowej: *Did you go?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you see my brother?",
+       "Czy widziałeś mojego brata?"
+      ],
+      [
+       "What did he do yesterday?",
+       "Co on wczoraj robił?"
+      ],
+      [
+       "I did not go to school on Monday.",
+       "W poniedziałek nie poszedłem do szkoły."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "W rozmowie zamiast *did not* mówi się krótko *didn't*. Tak samo *was not* — *wasn't*, *were not* — *weren't*. Jeśli *who* znaczy „kto?”, *did* nie jest potrzebne: *Who opened the window?* — Kto otworzył okno?"
+    },
+    {
+     "t": "text",
+     "s": "Także przy *was* i *were* nie potrzeba *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Was Mary at home?",
+       "Czy Mary była w domu?"
+      ],
+      [
+       "The children were not in the garden.",
+       "Dzieci nie było w ogrodzie."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have eaten* — (już) zjadłem",
+   "b": [
+    {
+     "t": "text",
+     "s": "Weź *have* (po *he, she, it* — *has*) i trzecią formę. W czasownikach regularnych trzecia forma jest taka sama jak przeszła: *worked*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*have*",
+      "*work*",
+      "*eat*"
+     ],
+     "rows": [
+      [
+       "I",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "he / she / it",
+       "has",
+       "worked",
+       "eaten"
+      ],
+      [
+       "we",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "they",
+       "have",
+       "worked",
+       "eaten"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "W pytaniu *have* staje na początku, w przeczeniu dodaje się *not*. W rozmowie mówi się krótko: *I've, he's, haven't, hasn't*."
+    },
+    {
+     "t": "text",
+     "s": "*already, just, never* i *ever* stoją zwykle przed trzecią formą, a *yet* — na końcu zdania."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you written the letter?",
+       "Czy napisałeś list?"
+      ],
+      [
+       "He has already gone home.",
+       "On już poszedł do domu."
+      ],
+      [
+       "The children have not done their homework yet.",
+       "Dzieci jeszcze nie odrobiły pracy domowej."
+      ],
+      [
+       "I have never seen a wolf.",
+       "Nigdy nie widziałem wilka."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Uważaj na dwa podobne zdania:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paul has gone to London.",
+       "Paul pojechał do Londynu. (nie ma go tutaj)"
+      ],
+      [
+       "Paul has been to London.",
+       "Paul był w Londynie. (i wrócił)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Którą formę wybrać?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jeśli mówisz albo pytasz, kiedy to się wydarzyło (*yesterday, on Monday, last year, two days ago, when?*), powiedz *I went*. Z tymi słowami nie używa się *I have gone*."
+    },
+    {
+     "t": "text",
+     "s": "*I went* mówi się także wtedy, gdy opowiadasz, co się wtedy wydarzyło albo jak było, a czas wynika z opowiadania: *The boy opened the door and went out.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lost my key yesterday.",
+       "Wczoraj zgubiłem klucz."
+      ],
+      [
+       "I have lost my key.",
+       "Zgubiłem klucz. (nadal go nie ma)"
+      ],
+      [
+       "When did you see him?",
+       "Kiedy go widziałeś?"
+      ],
+      [
+       "Have you ever seen him?",
+       "Czy widziałeś go kiedykolwiek?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Z *just, already* i *yet* w Wielkiej Brytanii używa się zwykle *have*, a w Ameryce często mówi się też bez niego:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have just seen Paul.",
+       "Właśnie widziałem Paula. (tak mówi się zwykle w Wielkiej Brytanii)"
+      ],
+      [
+       "I just saw Paul.",
+       "Właśnie widziałem Paula. (tak często mówi się w Ameryce)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po polsku mówimy „byłem w Londynie” bez względu na to, czy podajemy, kiedy to było. Po angielsku określenie „w zeszłym roku” mówi już, kiedy, dlatego nie używa się *have*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was in London last year.",
+       "W zeszłym roku byłem w Londynie."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jeśli coś zaczęło się wcześniej i trwa do teraz, po polsku jest czas teraźniejszy, a po angielsku *have* i trzecia forma. Będzie o tym osobna strona."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have lived here for ten years.",
+       "Mieszkam tu od dziesięciu lat."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Wczoraj kupiłem książkę.",
+       "I bought a book yesterday."
+      ],
+      [
+       "Czy wczoraj pracowałeś?",
+       "Did you work yesterday?"
+      ],
+      [
+       "W poniedziałek ona nie przyszła do szkoły.",
+       "She did not come to school on Monday."
+      ],
+      [
+       "Gdzie byłeś wczoraj?",
+       "Where were you yesterday?"
+      ],
+      [
+       "Dwa dni temu widzieliśmy wilka.",
+       "We saw a wolf two days ago."
+      ],
+      [
+       "Nigdy nie byłem w Londynie.",
+       "I have never been to London."
+      ],
+      [
+       "Paul już napisał ten list.",
+       "Paul has already written this letter."
+      ],
+      [
+       "Czy dzieci już jadły? (z *yet*)",
+       "Have the children eaten yet?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po lekcji 21"
+}

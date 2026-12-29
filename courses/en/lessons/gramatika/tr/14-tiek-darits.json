@@ -1,0 +1,258 @@
+{
+ "id": "pagePassive",
+ "title": "Ne inşa edildi, ne yapılıyor",
+ "subtitle": "it is made, it was built, I was told",
+ "intro": "Bazen bir şeyi kimin yaptığı önemli değildir ya da bilinmez: ev inşa edildi, kapı kapatılmalı. Türkçede fiil -il veya -in gibi bir ek alır, İngilizcede ise *be* ve üçüncü biçim gerekir.",
+ "sections": [
+  {
+   "title": "Nasıl kurulur?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Zamanı *be* gösterir, üçüncü biçim ise değişmez."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is made*",
+       "yapılır",
+       "genellikle"
+      ],
+      [
+       "*is being repaired*",
+       "(şu anda) tamir ediliyor",
+       "tam şu anda"
+      ],
+      [
+       "*was built*",
+       "inşa edildi",
+       "geçmişte"
+      ],
+      [
+       "*has been sold*",
+       "satıldı",
+       "çoktan yapıldı, sonucu şimdi önemli"
+      ],
+      [
+       "*will be opened*",
+       "açılacak",
+       "gelecekte"
+      ],
+      [
+       "*must be closed*",
+       "kapatılmalı",
+       "gerek"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paper is made from wood.",
+       "Kâğıt odundan yapılır."
+      ],
+      [
+       "This house was built in 1920.",
+       "Bu ev 1920'de inşa edildi."
+      ],
+      [
+       "The car has been sold.",
+       "Araba satıldı."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "build → *built* → *built*",
+       "inşa etmek, yapmak"
+      ],
+      [
+       "sell → *sold* → *sold*",
+       "satmak"
+      ],
+      [
+       "make → *made* → *made*",
+       "yapmak"
+      ],
+      [
+       "tell → *told* → *told*",
+       "söylemek"
+      ],
+      [
+       "steal → *stole* → *stolen*",
+       "çalmak (hırsızlık)"
+      ],
+      [
+       "repair",
+       "tamir etmek"
+      ],
+      [
+       "wait",
+       "beklemek"
+      ],
+      [
+       "phone",
+       "telefon"
+      ],
+      [
+       "hair",
+       "saç"
+      ],
+      [
+       "English",
+       "İngilizce"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Birkaç zaman daha",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The bridge is being repaired.",
+       "Köprü şu anda tamir ediliyor."
+      ],
+      [
+       "A new school will be opened here.",
+       "Burada yeni bir okul açılacak."
+      ],
+      [
+       "The door must be closed.",
+       "Kapı kapatılmalı."
+      ],
+      [
+       "When was this bridge built?",
+       "Bu köprü ne zaman inşa edildi?"
+      ],
+      [
+       "English is not spoken here.",
+       "Burada İngilizce konuşulmaz."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Yine de bunu kimin yaptığı söylenirse *by* kullanılır:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book was written by a teacher.",
+       "Kitap bir öğretmen tarafından yazıldı."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bana söylendi, bana verildi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Türkçede “bana söylendi” denir ve kişi -e/-a ekini alır. İngilizcede kendisine bir şey söylenen veya verilen kişi öznedir ve cümle onunla başlar:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was told to wait.",
+       "Bana beklemem söylendi."
+      ],
+      [
+       "We were given two keys.",
+       "Bize iki anahtar verildi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bir şey çalındıysa cümle, Türkçedeki gibi, çalınan şeyle başlar:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "His phone was stolen.",
+       "Onun telefonu çalındı."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "İşi başkasına yaptırmak",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bir işi senin için bir usta yapıyorsa Türkçede “kestirdim”, “yaptırdım” denir. İngilizcede *have* + eşya + üçüncü biçim kullanılır:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had my hair cut.",
+       "Saçımı kestirdim. (kuafördeydim)"
+      ],
+      [
+       "We are having the roof repaired.",
+       "Çatıyı tamir ettiriyoruz. (işi bir usta yapıyor)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*I cut my hair* saçını kendin kestiğin anlamına gelirdi."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ev satıldı. (*have* ile)",
+       "The house has been sold."
+      ],
+      [
+       "Bu kitap Londra'da yazıldı.",
+       "This book was written in London."
+      ],
+      [
+       "Bu ev ne zaman inşa edildi?",
+       "When was this house built?"
+      ],
+      [
+       "Burada İngilizce konuşulur.",
+       "English is spoken here."
+      ],
+      [
+       "Bana gelmem söylendi. (*tell* ile)",
+       "I was told to come."
+      ],
+      [
+       "Mektup Anna tarafından yazıldı. (*by* ile)",
+       "The letter was written by Anna."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "“Geçmiş zaman” sayfasından sonra önerilir"
+}

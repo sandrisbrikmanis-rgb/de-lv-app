@@ -1,0 +1,237 @@
+{
+ "id": "pagePossessive",
+ "title": "Minun, sinun, kenen?",
+ "subtitle": "mine, yours, whose",
+ "intro": "*my, your, his* ovat sinulle jo tuttuja: ne ovat substantiivin edessä. Tässä ovat muodot, jotka ovat yksin: tämä kirja on minun — *mine*.",
+ "sections": [
+  {
+   "title": "*my* vai *mine*?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "substantiivin kanssa",
+      "ilman substantiivia"
+     ],
+     "rows": [
+      [
+       "*my* book",
+       "*mine*"
+      ],
+      [
+       "*your* book",
+       "*yours*"
+      ],
+      [
+       "*his* book",
+       "*his*"
+      ],
+      [
+       "*her* book",
+       "*hers*"
+      ],
+      [
+       "*our* book",
+       "*ours*"
+      ],
+      [
+       "*their* book",
+       "*theirs*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This book is mine.",
+       "Tämä kirja on minun."
+      ],
+      [
+       "Is this key yours?",
+       "Onko tämä avain sinun?"
+      ],
+      [
+       "Our house is old, but theirs is new.",
+       "Meidän talomme on vanha, mutta heidän on uusi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "”Eräs ystäväni” on englanniksi *a friend of mine*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A friend of mine lives here.",
+       "Täällä asuu eräs ystäväni."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "own",
+       "oma"
+      ],
+      [
+       "end",
+       "loppu, pää"
+      ],
+      [
+       "wash",
+       "pestä"
+      ],
+      [
+       "sell → *sold*",
+       "myydä"
+      ],
+      [
+       "food",
+       "ruoka"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kenen? Kenelle kuuluu?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Whose bag is this?",
+       "Kenen laukku tämä on?"
+      ],
+      [
+       "Whose are these shoes?",
+       "Kenen nämä kengät ovat?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Älä sekoita: *whose* on ”kenen”, mutta *who's* on lyhenne sanoista *who is* tai *who has*. Molemmat äännetään samalla tavalla (huuz)."
+    }
+   ]
+  },
+  {
+   "title": "Suomen ”poikansa” englanniksi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Omistusliitettä (poikani, poikansa) ei englannissa ole. Sanotaan *my, his, her* … sen mukaan, kuka tekee. Ruumiinosien ja vaatteiden edestä sanaa ei tavallisesti jätetä pois, vaikka suomessa riittää ”pesen kädet”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He loves his son.",
+       "Hän rakastaa poikaansa."
+      ],
+      [
+       "I am washing my hands.",
+       "Pesen käsiäni."
+      ],
+      [
+       "I have my own room.",
+       "Minulla on oma huone."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*Paul's* vai *of*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ihmisiin ja eläimiin lisätään *'s*. Monikkoon, jonka lopussa on jo *-s*, lisätään vain heittomerkki: *my brother's car* — yhden veljen, *my brothers' car* — usean veljen. Mutta: *the children's room* — lasten huone."
+    },
+    {
+     "t": "text",
+     "s": "Esineistä ja paikoista käytetään usein sanaa *of*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We live at the end of the street.",
+       "Asumme kadun päässä."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana: *its* ja *it's*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*its* ilman heittomerkkiä on ”sen”, mutta *it's* on lyhenne sanoista *it is* tai *it has*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The dog is eating its food.",
+       "Koira syö ruokaansa."
+      ],
+      [
+       "It's a big dog.",
+       "Se on iso koira."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Tämä laukku on minun.",
+       "This bag is mine."
+      ],
+      [
+       "Kenen avain tämä on?",
+       "Whose key is this?"
+      ],
+      [
+       "Onko tämä koira sinun?",
+       "Is this dog yours?"
+      ],
+      [
+       "Se ei ole hänen (naisen) kirjansa, se on minun.",
+       "It is not her book; it is mine."
+      ],
+      [
+       "He myivät talonsa.",
+       "They sold their house."
+      ],
+      [
+       "Paul on eräs ystäväni. (sanalla *mine*)",
+       "Paul is a friend of mine."
+      ],
+      [
+       "Hänellä (naisella) on oma auto.",
+       "She has her own car."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 21 jälkeen"
+}

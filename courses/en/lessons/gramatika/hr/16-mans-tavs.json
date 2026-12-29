@@ -1,0 +1,237 @@
+{
+ "id": "pagePossessive",
+ "title": "Moj, tvoj, čiji?",
+ "subtitle": "mine, yours, whose",
+ "intro": "*my, your, his* već znaš: stoje ispred imenice. Ovdje su oblici koji stoje sami: ova je knjiga moja — *mine*.",
+ "sections": [
+  {
+   "title": "*my* ili *mine*?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "uz imenicu",
+      "bez imenice"
+     ],
+     "rows": [
+      [
+       "*my* book",
+       "*mine*"
+      ],
+      [
+       "*your* book",
+       "*yours*"
+      ],
+      [
+       "*his* book",
+       "*his*"
+      ],
+      [
+       "*her* book",
+       "*hers*"
+      ],
+      [
+       "*our* book",
+       "*ours*"
+      ],
+      [
+       "*their* book",
+       "*theirs*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This book is mine.",
+       "Ova je knjiga moja."
+      ],
+      [
+       "Is this key yours?",
+       "Je li ovaj ključ tvoj?"
+      ],
+      [
+       "Our house is old, but theirs is new.",
+       "Naša je kuća stara, a njihova je nova."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Jedan moj prijatelj” u engleskom je *a friend of mine*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A friend of mine lives here.",
+       "Ovdje živi jedan moj prijatelj."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "own",
+       "vlastiti"
+      ],
+      [
+       "end",
+       "kraj"
+      ],
+      [
+       "wash",
+       "prati"
+      ],
+      [
+       "sell → *sold*",
+       "prodati"
+      ],
+      [
+       "food",
+       "hrana"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Čiji? Kome pripada?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Whose bag is this?",
+       "Čija je ovo torba?"
+      ],
+      [
+       "Whose are these shoes?",
+       "Čije su ove cipele?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ne miješaj: *whose* je „čiji”, a *who's* je kratko *who is* ili *who has*. Oba se izgovaraju jednako (hu:z)."
+    }
+   ]
+  },
+  {
+   "title": "„Svoj” u engleskom",
+   "b": [
+    {
+     "t": "text",
+     "s": "Posebne riječi za „svoj” nema. Kaže se *my, his, her* … — prema tome tko vrši radnju. Uz dijelove tijela i odjeću ta se riječ obično ne izostavlja, iako je u hrvatskom najčešće nema."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He loves his son.",
+       "On voli svog sina."
+      ],
+      [
+       "I am washing my hands.",
+       "Perem ruke."
+      ],
+      [
+       "I have my own room.",
+       "Imam vlastitu sobu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*Paul's* ili *of*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Uz ljude i životinje dodaje se *'s*. Množini koja već završava na *-s* dodaje se samo apostrof: *my brother's car* — jednog brata, *my brothers' car* — više braće. Ali: *the children's room* — dječja soba."
+    },
+    {
+     "t": "text",
+     "s": "Uz stvari i mjesta često se kaže *of*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We live at the end of the street.",
+       "Živimo na kraju ulice."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi: *its* i *it's*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*its* bez apostrofa znači „njegov, njezin, svoj”, a *it's* je kratko *it is* ili *it has*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The dog is eating its food.",
+       "Pas jede svoju hranu."
+      ],
+      [
+       "It's a big dog.",
+       "To je velik pas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ova je torba moja.",
+       "This bag is mine."
+      ],
+      [
+       "Čiji je ovo ključ?",
+       "Whose key is this?"
+      ],
+      [
+       "Je li ovaj pas tvoj?",
+       "Is this dog yours?"
+      ],
+      [
+       "To nije njezina knjiga, nego moja.",
+       "It is not her book; it is mine."
+      ],
+      [
+       "Prodali su svoju kuću.",
+       "They sold their house."
+      ],
+      [
+       "Paul je jedan moj prijatelj.",
+       "Paul is a friend of mine."
+      ],
+      [
+       "Ona ima vlastiti automobil.",
+       "She has her own car."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon 21. lekcije"
+}

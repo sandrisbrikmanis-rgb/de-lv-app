@@ -1,0 +1,316 @@
+{
+ "id": "pageTime",
+ "title": "Ura, dnevi in datumi",
+ "subtitle": "at six, on Monday, in May, half past six",
+ "intro": "Tukaj se boš naučil povedati, koliko je ura in kdaj se kaj zgodi: *at*, *on* ali *in*.",
+ "sections": [
+  {
+   "title": "Koliko je ura?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What time is it?",
+       "Koliko je ura?"
+      ],
+      [
+       "It is six o'clock.",
+       "Ura je šest."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ten past six",
+       "deset čez šest"
+      ],
+      [
+       "a quarter past six",
+       "četrt čez šest, četrt na sedem"
+      ],
+      [
+       "half past six",
+       "pol sedmih",
+       "dobesedno: pol (ure) čez šest"
+      ],
+      [
+       "twenty to seven",
+       "dvajset do sedmih"
+      ],
+      [
+       "a quarter to seven",
+       "četrt do sedmih, tri četrt na sedem"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pazi pri polovici: slovenski „pol sedmih“ gleda na sedmo uro, angleščina pa šteje od šeste: *half past six*. V britanskem pogovornem jeziku rečejo tudi na kratko *half six* in to pomeni isto: pol sedmih, ne pol šestih. V Ameriki namesto *past* pogosto rečejo *after*: *ten after six*."
+    },
+    {
+     "t": "text",
+     "s": "*o'clock* rečemo samo ob polni uri. *am* je od polnoči do poldneva, *pm* pa od poldneva do polnoči: *7 am*, *7 pm*."
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "Monday, Tuesday",
+       "ponedeljek, torek"
+      ],
+      [
+       "Wednesday, Thursday",
+       "sreda, četrtek"
+      ],
+      [
+       "Friday, Saturday, Sunday",
+       "petek, sobota, nedelja"
+      ],
+      [
+       "January, February, March",
+       "januar, februar, marec"
+      ],
+      [
+       "April, May, June",
+       "april, maj, junij"
+      ],
+      [
+       "July, August, September",
+       "julij, avgust, september"
+      ],
+      [
+       "October, November, December",
+       "oktober, november, december"
+      ],
+      [
+       "leave",
+       "odpeljati, oditi"
+      ],
+      [
+       "get up",
+       "vstati, vstajati"
+      ],
+      [
+       "I was born",
+       "rojen sem, rodil sem se"
+      ],
+      [
+       "birthday",
+       "rojstni dan"
+      ],
+      [
+       "date",
+       "datum"
+      ],
+      [
+       "train",
+       "vlak"
+      ],
+      [
+       "shop",
+       "trgovina"
+      ],
+      [
+       "wait",
+       "čakati"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*at*, *on* ali *in*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*at* + ura",
+       "*at six, at night, at the weekend*",
+       "ob šestih, ponoči, konec tedna (v Ameriki: *on the weekend*)"
+      ],
+      [
+       "*on* + dan ali datum",
+       "*on Monday, on 3 May, on my birthday*",
+       "v ponedeljek, 3. maja, na moj rojstni dan"
+      ],
+      [
+       "*in* + mesec, letni čas, leto",
+       "*in May, in summer, in 2026*",
+       "maja, poleti, leta 2026"
+      ],
+      [
+       "*in* + del dneva",
+       "*in the morning, in the evening*",
+       "zjutraj, zvečer"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop opens at nine.",
+       "Trgovina se odpre ob devetih."
+      ],
+      [
+       "We don't work on Sundays.",
+       "Ob nedeljah ne delamo."
+      ],
+      [
+       "I was born in May.",
+       "Rodil sem se maja."
+      ],
+      [
+       "I drink tea in the morning.",
+       "Zjutraj pijem čaj."
+      ],
+      [
+       "He works at night.",
+       "On dela ponoči."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pred *this, next, last* in *every* ni potrebna nobena od teh besedic:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am working this evening.",
+       "Danes zvečer delam."
+      ],
+      [
+       "She comes every Monday.",
+       "Ona pride vsak ponedeljek."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Datum",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pišemo *3 May*, rečemo pa *the third of May*. V Ameriki pišejo *May 3*. Letnico običajno razdelimo na dva dela: *1998* — *nineteen ninety-eight*, *2026* — *twenty twenty-six*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What's the date today?",
+       "Kateri datum je danes?"
+      ],
+      [
+       "It is the third of May.",
+       "Danes je tretji maj."
+      ],
+      [
+       "My birthday is on the tenth of June.",
+       "Rojstni dan imam desetega junija."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pazi pri številkah: *03/04/2026* je v Veliki Britaniji 3. april, v Ameriki pa 4. marec."
+    }
+   ]
+  },
+  {
+   "title": "Od kdaj do kdaj?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "from nine to five",
+       "od devetih do petih"
+      ],
+      [
+       "until six",
+       "do šestih",
+       "ves čas do tistega trenutka"
+      ],
+      [
+       "by six",
+       "do šestih",
+       "najpozneje ob šestih"
+      ],
+      [
+       "in ten minutes",
+       "čez deset minut"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop is open until six.",
+       "Trgovina je odprta do šestih."
+      ],
+      [
+       "Come back by six!",
+       "Vrni se do šestih! (ne pozneje)"
+      ],
+      [
+       "The bus leaves in ten minutes.",
+       "Avtobus odpelje čez deset minut."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vlak odpelje ob pol osmih.",
+       "The train leaves at half past seven."
+      ],
+      [
+       "Ura je deset do petih.",
+       "It is ten to five."
+      ],
+      [
+       "Ob kateri uri vstajaš?",
+       "What time do you get up?"
+      ],
+      [
+       "Prišel je v ponedeljek.",
+       "He came on Monday."
+      ],
+      [
+       "Poleti je toplo.",
+       "It is warm in summer."
+      ],
+      [
+       "Mary se je rodila aprila.",
+       "Mary was born in April."
+      ],
+      [
+       "Počakaj do osmih!",
+       "Wait until eight!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po 21. lekciji"
+}

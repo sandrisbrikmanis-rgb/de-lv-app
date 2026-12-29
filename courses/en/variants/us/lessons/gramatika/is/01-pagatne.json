@@ -1,0 +1,557 @@
+{
+ "id": "pagePast",
+ "title": "Þátíð",
+ "subtitle": "I went, I have gone",
+ "intro": "Um liðinn tíma eru oftast notaðar tvær myndir í ensku: *I went* og *I have gone*. Íslenska á líka tvær, „ég fór“ og „ég hef farið“, en þær eru ekki alltaf notaðar eins og þær ensku.",
+ "sections": [
+  {
+   "title": "Tvær myndir um liðinn tíma",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I ate*",
+       "ég borðaði",
+       "gerðist og því lauk: í gær, á mánudaginn, í fyrra"
+      ],
+      [
+       "*I have eaten*",
+       "ég hef borðað, ég er búinn að borða",
+       "mestu skiptir útkoman núna eða hvort eitthvað hefur einhvern tíma gerst; ekki er sagt hvenær það var"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I ate two apples yesterday.",
+       "Í gær borðaði ég tvö epli."
+      ],
+      [
+       "I have eaten your apple.",
+       "Ég er búinn að borða eplið þitt. (það er ekki lengur til)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "yesterday",
+       "í gær"
+      ],
+      [
+       "on Monday",
+       "á mánudaginn"
+      ],
+      [
+       "last year",
+       "í fyrra"
+      ],
+      [
+       "ago",
+       "fyrir … síðan (*two days ago* — fyrir tveimur dögum)"
+      ],
+      [
+       "already",
+       "þegar, nú þegar"
+      ],
+      [
+       "yet",
+       "nú þegar (í spurningu), enn (í neitun)"
+      ],
+      [
+       "just",
+       "rétt í þessu, nýlega"
+      ],
+      [
+       "ever",
+       "einhvern tíma"
+      ],
+      [
+       "never",
+       "aldrei"
+      ],
+      [
+       "lose",
+       "týna"
+      ],
+      [
+       "homework",
+       "heimavinna"
+      ],
+      [
+       "for ten years",
+       "í tíu ár (svona lengi)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I worked* — *-ed* er bætt við",
+   "b": [
+    {
+     "t": "text",
+     "s": "Flestar sagnir fá *-ed* í þátíð. Myndin er eins í öllum persónum."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "work → *worked*",
+       "vinna"
+      ],
+      [
+       "dance → *danced*",
+       "dansa; orðið endar þegar á *-e* og því er aðeins *-d* bætt við"
+      ],
+      [
+       "study → *studied*",
+       "læra; samhljóði + *-y* verður að *-ied*"
+      ],
+      [
+       "play → *played*",
+       "leika sér, spila; á undan *-y* er sérhljóði og því breytist ekkert"
+      ],
+      [
+       "chop → *chopped*",
+       "höggva; í stuttum orðum er síðasti samhljóðinn oft tvöfaldaður"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Framburður: *worked* (wö:rkt), *played* (pleid). Aðeins á eftir *t* og *d* bætist við eitt atkvæði: *wanted* (WA:Ntid)."
+    }
+   ]
+  },
+  {
+   "title": "*I went* — óreglulegar sagnir",
+   "b": [
+    {
+     "t": "text",
+     "s": "Margar algengar sagnir hafa sína eigin þátíðarmynd. Lærðu strax þrjár myndir: grunnmyndina, þátíðina og þriðju myndina, sem er notuð með *have*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "be → *was / were* → *been*",
+       "vera"
+      ],
+      [
+       "go → *went* → *gone*",
+       "fara, ganga"
+      ],
+      [
+       "come → *came* → *come*",
+       "koma"
+      ],
+      [
+       "see → *saw* → *seen*",
+       "sjá"
+      ],
+      [
+       "eat → *ate* → *eaten*",
+       "borða"
+      ],
+      [
+       "take → *took* → *taken*",
+       "taka"
+      ],
+      [
+       "give → *gave* → *given*",
+       "gefa"
+      ],
+      [
+       "write → *wrote* → *written*",
+       "skrifa"
+      ],
+      [
+       "do → *did* → *done*",
+       "gera"
+      ],
+      [
+       "have → *had* → *had*",
+       "eiga, hafa"
+      ],
+      [
+       "say → *said* → *said*",
+       "segja"
+      ],
+      [
+       "buy → *bought* → *bought*",
+       "kaupa"
+      ],
+      [
+       "lose → *lost* → *lost*",
+       "týna"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Framburðurinn er annar en stafsetningin gefur til kynna: *said* (sed), *ate* (eit), *saw* (so:), *bought* (bo:t), *done* (dan), *gone* (go:n), *was* (waz), *were* (wö:r)."
+    },
+    {
+     "t": "text",
+     "s": "Hér er þátíðarmyndin líka eins í öllum persónum. Eina undantekningin er *be* (vera): sú sögn hefur tvær myndir, *was* og *were*. Þriðja myndin er *been*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*work*",
+      "*go*",
+      "*be*"
+     ],
+     "rows": [
+      [
+       "I",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "he / she / it",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "we",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "they",
+       "worked",
+       "went",
+       "were"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Anna bought bread and milk on Monday.",
+       "Á mánudaginn keypti Anna brauð og mjólk."
+      ],
+      [
+       "The boy opened the door and went out.",
+       "Drengurinn opnaði dyrnar og fór út."
+      ],
+      [
+       "Grandfather had a dog.",
+       "Afi átti hund."
+      ],
+      [
+       "We were at school yesterday.",
+       "Í gær vorum við í skólanum."
+      ],
+      [
+       "There was a wolf in the forest.",
+       "Það var úlfur í skóginum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spurning og neitun með *did*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Í nútíð er spurt með *do* eða *does*, í þátíð með *did* í öllum persónum. *did* sýnir þegar þátíðina og því helst sögnin í grunnmynd: *Did you go?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you see my brother?",
+       "Sást þú bróður minn?"
+      ],
+      [
+       "What did he do yesterday?",
+       "Hvað gerði hann í gær?"
+      ],
+      [
+       "I did not go to school on Monday.",
+       "Á mánudaginn fór ég ekki í skólann."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í samtali er *did not* stytt: *didn't*. Eins er *was not* — *wasn't*, *were not* — *weren't*. Ef *who* merkir „hver?“ þarf ekki *did*: *Who opened the window?* — Hver opnaði gluggann?"
+    },
+    {
+     "t": "text",
+     "s": "Með *was* og *were* þarf ekki heldur *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Was Mary at home?",
+       "Var Mary heima?"
+      ],
+      [
+       "The children were not in the garden.",
+       "Börnin voru ekki í garðinum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have eaten* — ég hef borðað, ég er búinn að borða",
+   "b": [
+    {
+     "t": "text",
+     "s": "Taktu *have* (á eftir *he, she, it* — *has*) og þriðju myndina. Hjá reglulegum sögnum er þriðja myndin eins og þátíðin: *worked*. Í íslensku er oft sagt „hann er farinn“ en í ensku þarf líka *has* þar."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*have*",
+      "*work*",
+      "*eat*"
+     ],
+     "rows": [
+      [
+       "I",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "he / she / it",
+       "has",
+       "worked",
+       "eaten"
+      ],
+      [
+       "we",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "they",
+       "have",
+       "worked",
+       "eaten"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í spurningu er *have* sett fremst, í neitun er *not* bætt við. Í samtali er sagt stutt: *I've, he's, haven't, hasn't*."
+    },
+    {
+     "t": "text",
+     "s": "*already, just, never* og *ever* standa yfirleitt á undan þriðju myndinni en *yet* aftast í setningunni."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you written the letter?",
+       "Ert þú búinn að skrifa bréfið?"
+      ],
+      [
+       "He has already gone home.",
+       "Hann er þegar farinn heim."
+      ],
+      [
+       "The children have not done their homework yet.",
+       "Börnin eru ekki enn búin að gera heimavinnuna."
+      ],
+      [
+       "I have never seen a wolf.",
+       "Ég hef aldrei séð úlf."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Gættu að tveimur líkum setningum:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paul has gone to London.",
+       "Paul er farinn til London. (hann er ekki hér)"
+      ],
+      [
+       "Paul has been to London.",
+       "Paul hefur komið til London. (og er kominn aftur)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvora myndina á að velja?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef þú segir eða spyrð hvenær eitthvað gerðist (*yesterday, on Monday, last year, two days ago, when?*) skaltu segja *I went*. Með þessum orðum er *I have gone* ekki notað."
+    },
+    {
+     "t": "text",
+     "s": "*I went* er líka sagt þegar þú segir frá því sem gerðist eða hvernig eitthvað var og tíminn er ljós af frásögninni: *The boy opened the door and went out.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lost my key yesterday.",
+       "Í gær týndi ég lyklinum mínum."
+      ],
+      [
+       "I have lost my key.",
+       "Ég er búinn að týna lyklinum mínum. (hann er enn týndur)"
+      ],
+      [
+       "When did you see him?",
+       "Hvenær sást þú hann?"
+      ],
+      [
+       "Have you ever seen him?",
+       "Hefur þú einhvern tíma séð hann?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Með *just, already* og *yet* er yfirleitt notað *have* í breskri ensku en í Bandaríkjunum er því oft sleppt:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have just seen Paul.",
+       "Ég sá Paul rétt í þessu. (svona er yfirleitt sagt í Bretlandi)"
+      ],
+      [
+       "I just saw Paul.",
+       "Ég sá Paul rétt í þessu. (svona er oft sagt í Bandaríkjunum)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Orðin „í fyrra“ segja hvenær þetta var og því er *have* ekki notað. Það er eins í íslensku: „ég var í London í fyrra“, ekki „ég hef verið“:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was in London last year.",
+       "Í fyrra var ég í London."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ef eitthvað hófst fyrr og stendur enn yfir er líka notað *have* og þriðja myndin, eins og „ég hef búið“ í íslensku. Um það er sérstök síða."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have lived here for ten years.",
+       "Ég hef búið hér í tíu ár."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Í gær keypti ég bók.",
+       "I bought a book yesterday."
+      ],
+      [
+       "Vannst þú í gær?",
+       "Did you work yesterday?"
+      ],
+      [
+       "Á mánudaginn kom hún ekki í skólann.",
+       "She did not come to school on Monday."
+      ],
+      [
+       "Hvar varst þú í gær?",
+       "Where were you yesterday?"
+      ],
+      [
+       "Við sáum úlf fyrir tveimur dögum.",
+       "We saw a wolf two days ago."
+      ],
+      [
+       "Ég hef aldrei komið til London.",
+       "I have never been to London."
+      ],
+      [
+       "Paul er þegar búinn að skrifa þetta bréf.",
+       "Paul has already written this letter."
+      ],
+      [
+       "Eru börnin búin að borða? (með *yet*)",
+       "Have the children eaten yet?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 21. kennslustund"
+}

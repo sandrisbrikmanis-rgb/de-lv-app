@@ -1,0 +1,271 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Sloveso s predložkou",
+ "subtitle": "wait for, listen to, afraid of",
+ "intro": "Mnohé slovesá majú svoju predložku a tá sa často nezhoduje so slovenskou. Uč sa ich spolu ako jedno spojenie.",
+ "sections": [
+  {
+   "title": "Najčastejšie slovesá",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*wait for*",
+       "čakať (na)"
+      ],
+      [
+       "*listen to*",
+       "počúvať (koho, čo)"
+      ],
+      [
+       "*look at*",
+       "pozerať sa (na)"
+      ],
+      [
+       "*look for*",
+       "hľadať (koho, čo)"
+      ],
+      [
+       "*look after*",
+       "starať sa (o), dať pozor (na)"
+      ],
+      [
+       "*ask for*",
+       "prosiť, požiadať (o)"
+      ],
+      [
+       "*talk to, talk about*",
+       "rozprávať sa (s), rozprávať sa (o)"
+      ],
+      [
+       "*think about*",
+       "premýšľať (o), myslieť (na)"
+      ],
+      [
+       "*laugh at*",
+       "smiať sa (z, na)"
+      ],
+      [
+       "*pay for*",
+       "zaplatiť (za)"
+      ],
+      [
+       "*depend on*",
+       "závisieť (od)"
+      ],
+      [
+       "*belong to*",
+       "patriť (komu)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We are waiting for the bus.",
+       "Čakáme na autobus."
+      ],
+      [
+       "Listen to me!",
+       "Počúvaj ma!"
+      ],
+      [
+       "I am looking for my key.",
+       "Hľadám svoj kľúč."
+      ],
+      [
+       "Can you look after the children?",
+       "Môžeš dať pozor na deti?"
+      ],
+      [
+       "It depends on the weather.",
+       "Závisí to od počasia."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "bus",
+       "autobus"
+      ],
+      [
+       "weather",
+       "počasie"
+      ],
+      [
+       "music",
+       "hudba"
+      ],
+      [
+       "radio",
+       "rádio"
+      ],
+      [
+       "marry → *married*",
+       "oženiť sa (s), vydať sa (za)"
+      ],
+      [
+       "doctor",
+       "lekár, lekárka"
+      ],
+      [
+       "phone",
+       "telefón"
+      ],
+      [
+       "pay → *paid*",
+       "platiť"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prídavné mená",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*afraid of*",
+       "kto sa bojí (koho, čoho)"
+      ],
+      [
+       "*interested in*",
+       "kto sa zaujíma (o)"
+      ],
+      [
+       "*good at*",
+       "komu ide (čo), dobrý (v)"
+      ],
+      [
+       "*proud of*",
+       "hrdý (na)"
+      ],
+      [
+       "*angry with*",
+       "nahnevaný (na)"
+      ],
+      [
+       "*married to*",
+       "ženatý (s), vydatá (za)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am afraid of wolves.",
+       "Bojím sa vlkov."
+      ],
+      [
+       "Are you interested in music?",
+       "Zaujímaš sa o hudbu?"
+      ],
+      [
+       "She is angry with me.",
+       "Hnevá sa na mňa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "V otázke zostáva predložka na konci",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What are you waiting for?",
+       "Na čo čakáš?"
+      ],
+      [
+       "Who are you talking to?",
+       "S kým sa rozprávaš?"
+      ],
+      [
+       "What does it depend on?",
+       "Od čoho to závisí?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor: tu predložka nie je",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po slovensky tu často predložka je, ale po anglicky nie: *answer* (odpovedať na), *marry* (oženiť sa s, vydať sa za), *enter* (vojsť do). Bez predložky je aj *phone* (zavolať niekomu)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Answer the question!",
+       "Odpovedz na otázku!"
+      ],
+      [
+       "She married a doctor.",
+       "Vydala sa za lekára."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "O príchode sa hovorí *arrive at the station, arrive in London*, nie *arrive to*. *go* a *come* však majú *to*; výnimkou je *go home, come home*."
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Čakám na Annu.",
+       "I am waiting for Anna."
+      ],
+      [
+       "Čo hľadáš?",
+       "What are you looking for?"
+      ],
+      [
+       "Pozri sa na mňa!",
+       "Look at me!"
+      ],
+      [
+       "On počúva rádio. (teraz)",
+       "He is listening to the radio."
+      ],
+      [
+       "Ona sa bojí psov.",
+       "She is afraid of dogs."
+      ],
+      [
+       "Tento dom patrí Paulovi.",
+       "This house belongs to Paul."
+      ],
+      [
+       "Smejú sa z nás. (teraz)",
+       "They are laughing at us."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po 21. lekcii"
+}

@@ -1,0 +1,557 @@
+{
+ "id": "pagePast",
+ "title": "Vergaangenheet",
+ "subtitle": "I went, I have gone",
+ "intro": "Fir d’Vergaangenheet benotzt een op Englesch am heefegsten zwou Formen: *I went* an *I have gone*. Op Lëtzebuergesch geet meeschtens eng duer: „ech si gaangen“.",
+ "sections": [
+  {
+   "title": "Zwou Forme fir d’Vergaangenheet",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I ate*",
+       "ech hu giess (deemools)",
+       "et ass geschitt an eriwwer: gëschter, e Méindeg, d’lescht Joer"
+      ],
+      [
+       "*I have eaten*",
+       "ech hu giess (an elo ass et fäerdeg)",
+       "wichteg ass d’Resultat elo oder datt een eppes schonn erlieft huet; wéini et geschitt ass, seet een net"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I ate two apples yesterday.",
+       "Gëschter hunn ech zwee Äppel giess."
+      ],
+      [
+       "I have eaten your apple.",
+       "Ech hunn däin Apel giess. (en ass ewech)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "yesterday",
+       "gëschter"
+      ],
+      [
+       "on Monday",
+       "e Méindeg"
+      ],
+      [
+       "last year",
+       "d’lescht Joer"
+      ],
+      [
+       "ago",
+       "virun (*two days ago* — virun zwee Deeg)"
+      ],
+      [
+       "already",
+       "schonn"
+      ],
+      [
+       "yet",
+       "schonn (an der Fro), nach (bei der Negatioun)"
+      ],
+      [
+       "just",
+       "grad, eréischt"
+      ],
+      [
+       "ever",
+       "schonn eemol"
+      ],
+      [
+       "never",
+       "ni"
+      ],
+      [
+       "lose",
+       "verléieren"
+      ],
+      [
+       "homework",
+       "d’Hausaufgaben"
+      ],
+      [
+       "for ten years",
+       "zéng Joer (esou laang)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I worked* — mat *-ed*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Déi meescht Verbe kréien an der Vergaangenheet *-ed*. Et ass eng eenzeg Form fir all d’Persounen."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "work → *worked*",
+       "schaffen"
+      ],
+      [
+       "dance → *danced*",
+       "danzen; d’Wuert hält schonn op *-e* op, dofir kënnt nëmmen *-d* drun"
+      ],
+      [
+       "study → *studied*",
+       "léieren; Konsonant + *-y* gëtt zu *-ied*"
+      ],
+      [
+       "play → *played*",
+       "spillen; virun *-y* steet e Vokal, dofir ännert sech näischt"
+      ],
+      [
+       "chop → *chopped*",
+       "hacken, splécken; bei engem kuerze Wuert schreift een de leschte Konsonant dacks zweemol"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Aussprooch: *worked* (uöörkt), *played* (pléid). Nëmmen no *t* an *d* héiert een nach eng Silb: *wanted* (UAANtid)."
+    }
+   ]
+  },
+  {
+   "title": "*I went* — onreegelméisseg Verben",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vill heefeg Verben hunn an der Vergaangenheet eng eege Form. Léier direkt dräi Formen: d’Grondform, d’Vergaangenheetsform an déi drëtt Form, déi een zesumme mat *have* benotzt."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "be → *was / were* → *been*",
+       "sinn"
+      ],
+      [
+       "go → *went* → *gone*",
+       "goen, fueren"
+      ],
+      [
+       "come → *came* → *come*",
+       "kommen"
+      ],
+      [
+       "see → *saw* → *seen*",
+       "gesinn"
+      ],
+      [
+       "eat → *ate* → *eaten*",
+       "iessen"
+      ],
+      [
+       "take → *took* → *taken*",
+       "huelen"
+      ],
+      [
+       "give → *gave* → *given*",
+       "ginn"
+      ],
+      [
+       "write → *wrote* → *written*",
+       "schreiwen"
+      ],
+      [
+       "do → *did* → *done*",
+       "maachen"
+      ],
+      [
+       "have → *had* → *had*",
+       "hunn"
+      ],
+      [
+       "say → *said* → *said*",
+       "soen"
+      ],
+      [
+       "buy → *bought* → *bought*",
+       "kafen"
+      ],
+      [
+       "lose → *lost* → *lost*",
+       "verléieren"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dës Forme schwätzt een anescht aus, wéi ee se schreift: *said* (sséd), *ate* (éit), *saw* (ssoo), *bought* (boot), *done* (dan), *gone* (goon), *was* (uas), *were* (uöör)."
+    },
+    {
+     "t": "text",
+     "s": "Och hei ass d’Vergaangenheetsform fir all d’Persounen d’selwecht. Eng Ausnam ass nëmme *be* (sinn): Et huet zwou Formen, *was* a *were*. Déi drëtt Form ass *been*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*work*",
+      "*go*",
+      "*be*"
+     ],
+     "rows": [
+      [
+       "I",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "he / she / it",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "we",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "they",
+       "worked",
+       "went",
+       "were"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Anna bought bread and milk on Monday.",
+       "D’Anna huet e Méindeg Brout a Mëllech kaaft."
+      ],
+      [
+       "The boy opened the door and went out.",
+       "De Jong huet d’Dier opgemaach an ass erausgaangen."
+      ],
+      [
+       "Grandfather had a dog.",
+       "De Bopa hat en Hond."
+      ],
+      [
+       "We were at school yesterday.",
+       "Mir ware gëschter an der Schoul."
+      ],
+      [
+       "There was a wolf in the forest.",
+       "Am Bësch war e Wollef."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fro an Negatioun mat *did*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Am Present freet ee mat *do* oder *does*, an der Vergaangenheet fir all d’Persoune mat *did*. *did* weist schonn d’Vergaangenheet, dofir bleift d’Verb an der Grondform: *Did you go?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you see my brother?",
+       "Hues du mäi Brudder gesinn?"
+      ],
+      [
+       "What did he do yesterday?",
+       "Wat huet hie gëschter gemaach?"
+      ],
+      [
+       "I did not go to school on Monday.",
+       "E Méindeg sinn ech net an d’Schoul gaangen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Am Gespréich seet een amplaz *did not* kuerz *didn't*. Genee esou: *was not* — *wasn't*, *were not* — *weren't*. Ass *who* de Sujet, brauch een *did* net: *Who opened the window?* — Wien huet d’Fënster opgemaach?"
+    },
+    {
+     "t": "text",
+     "s": "Och mat *was* a *were* brauch ee keen *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Was Mary at home?",
+       "War d’Mary doheem?"
+      ],
+      [
+       "The children were not in the garden.",
+       "D’Kanner waren net am Gaart."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have eaten* — ech hu giess",
+   "b": [
+    {
+     "t": "text",
+     "s": "Huel *have* (no *he, she, it* — *has*) an déi drëtt Form. Bei reegelméissege Verben ass déi drëtt Form d’selwecht wéi d’Vergaangenheetsform: *worked*. Anescht wéi op Lëtzebuergesch hëlt een och mat *go* a *come* ëmmer *have*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*have*",
+      "*work*",
+      "*eat*"
+     ],
+     "rows": [
+      [
+       "I",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "he / she / it",
+       "has",
+       "worked",
+       "eaten"
+      ],
+      [
+       "we",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "they",
+       "have",
+       "worked",
+       "eaten"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "An der Fro steet *have* vir, bei der Negatioun kënnt *not* derbäi. Am Gespréich seet een et kuerz: *I've, he's, haven't, hasn't*."
+    },
+    {
+     "t": "text",
+     "s": "*already, just, never* an *ever* stinn normalerweis virun der drëtter Form, awer *yet* steet um Enn vum Saz."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you written the letter?",
+       "Hues du de Bréif geschriwwen?"
+      ],
+      [
+       "He has already gone home.",
+       "Hien ass schonn heemgaangen."
+      ],
+      [
+       "The children have not done their homework yet.",
+       "D’Kanner hunn hir Hausaufgaben nach net gemaach."
+      ],
+      [
+       "I have never seen a wolf.",
+       "Ech hunn nach ni e Wollef gesinn."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pass op bei dësen zwee änleche Sätz:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paul has gone to London.",
+       "De Paul ass op London gefuer. (hien ass net hei)"
+      ],
+      [
+       "Paul has been to London.",
+       "De Paul war schonn zu London. (an ass nees zeréck)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wéi eng Form hëlt een?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wann s du sees oder frees, wéini eppes geschitt ass (*yesterday, on Monday, last year, two days ago, when?*), da so *I went*. Mat dëse Wierder benotzt een *I have gone* net."
+    },
+    {
+     "t": "text",
+     "s": "*I went* seet een och, wann een erzielt, wat deemools geschitt ass oder wéi et war, an d’Zäit aus der Geschicht kloer ass: *The boy opened the door and went out.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lost my key yesterday.",
+       "Gëschter hunn ech mäi Schlëssel verluer."
+      ],
+      [
+       "I have lost my key.",
+       "Ech hu mäi Schlëssel verluer. (en ass nach ëmmer ewech)"
+      ],
+      [
+       "When did you see him?",
+       "Wéini hues du hie gesinn?"
+      ],
+      [
+       "Have you ever seen him?",
+       "Hues du hie schonn eemol gesinn?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mat *just, already* a *yet* benotzt een am britteschen Englesch meeschtens *have*, an Amerika seet een et dacks och ouni *have*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have just seen Paul.",
+       "Ech hunn de Paul grad gesinn. (esou seet ee meeschtens a Groussbritannien)"
+      ],
+      [
+       "I just saw Paul.",
+       "Ech hunn de Paul grad gesinn. (esou seet een dacks an Amerika)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "Op Lëtzebuergesch passt „ech hu gesinn“ och mat „gëschter“ oder „d’lescht Joer“. Op Englesch seet d’Joer scho, wéini et war, dofir benotzt een *have* net, an och de Saz *I have seen him yesterday* ass falsch:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was in London last year.",
+       "D’lescht Joer war ech zu London."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Huet eppes fréier ugefaangen an dauert nach ëmmer, da steet op Lëtzebuergesch de Present, awer op Englesch *have* mat der drëtter Form. Dorëm geet et op enger anerer Säit."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have lived here for ten years.",
+       "Ech wunnen zënter zéng Joer hei."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Gëschter hunn ech e Buch kaaft.",
+       "I bought a book yesterday."
+      ],
+      [
+       "Hues du gëschter geschafft?",
+       "Did you work yesterday?"
+      ],
+      [
+       "E Méindeg ass si net an d’Schoul komm.",
+       "She did not come to school on Monday."
+      ],
+      [
+       "Wou waars du gëschter?",
+       "Where were you yesterday?"
+      ],
+      [
+       "Mir hu virun zwee Deeg e Wollef gesinn.",
+       "We saw a wolf two days ago."
+      ],
+      [
+       "Ech war nach ni zu London.",
+       "I have never been to London."
+      ],
+      [
+       "De Paul huet dëse Bréif scho geschriwwen.",
+       "Paul has already written this letter."
+      ],
+      [
+       "Hunn d’Kanner scho giess? (mat *yet*)",
+       "Have the children eaten yet?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 21"
+}

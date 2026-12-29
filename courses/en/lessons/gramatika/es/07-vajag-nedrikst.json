@@ -1,0 +1,242 @@
+{
+ "id": "pageMustHaveTo",
+ "title": "Hay que, no hace falta, está prohibido",
+ "subtitle": "must, mustn't, don't have to, should",
+ "intro": "Ya conoces *must*, *have to* y *should*. Aquí verás la negación, donde es fácil equivocarse, y cómo se habla de la obligación en pasado y en futuro.",
+ "sections": [
+  {
+   "title": "Breve resumen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I must*",
+       "debo, tengo que",
+       "lo considero necesario yo mismo o es una norma"
+      ],
+      [
+       "*I have to*",
+       "tengo que",
+       "lo exigen otros o las circunstancias; más frecuente al hablar"
+      ],
+      [
+       "*I should*",
+       "debería",
+       "consejo"
+      ],
+      [
+       "*you mustn't*",
+       "no debes, no puedes",
+       "prohibición"
+      ],
+      [
+       "*you don't have to*",
+       "no tienes que, no hace falta que",
+       "no es necesario, pero puedes hacerlo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "En *mustn't* no se pronuncia la primera *t*: (MAsnt)."
+    }
+   ]
+  },
+  {
+   "title": "Palabras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pay → *paid*",
+       "pagar"
+      ],
+      [
+       "wait",
+       "esperar"
+      ],
+      [
+       "sleep",
+       "dormir"
+      ],
+      [
+       "swim",
+       "nadar"
+      ],
+      [
+       "true",
+       "cierto, verdadero"
+      ],
+      [
+       "something",
+       "algo"
+      ],
+      [
+       "so much",
+       "tanto"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "¿Está prohibido o no hace falta?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* y *have to* tienen un significado parecido, pero en la negación significan cosas muy distintas. En español «no tienes que abrir» puede sonar a prohibición; *don't have to* nunca prohíbe:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You mustn't open this door.",
+       "No debes abrir esta puerta. (está prohibido)"
+      ],
+      [
+       "You don't have to open the door.",
+       "No tienes que abrir la puerta. (pero puedes)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Para una prohibición, al hablar se dice a menudo también *can't*. En inglés británico, «no hace falta» se puede decir también con *needn't*: *You needn't wait.* — No hace falta que esperes."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You can't swim here.",
+       "Aquí no se puede nadar."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ayer y mañana",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* no tiene pasado. En pasado se dice *had to*, y en futuro, *will have to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had to work yesterday.",
+       "Ayer tuve que trabajar."
+      ],
+      [
+       "Did you have to pay?",
+       "¿Tuviste que pagar?"
+      ],
+      [
+       "You will have to wait.",
+       "Tendrás que esperar."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "En la pregunta y la negación, *have to* necesita *do, does* o *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Does he have to go?",
+       "¿Tiene que irse él?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*should* — un consejo",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You should sleep more.",
+       "Deberías dormir más."
+      ],
+      [
+       "You shouldn't eat so much sugar.",
+       "No deberías comer tanto azúcar."
+      ],
+      [
+       "Should I call him?",
+       "¿Debería llamarlo? (a él)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Seguramente",
+   "b": [
+    {
+     "t": "text",
+     "s": "Con *must* también se puede sacar una conclusión, como con «deber de» en español. Lo contrario es entonces *can't*, y no *mustn't*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He must be ill.",
+       "Él debe de estar enfermo."
+      ],
+      [
+       "That can't be true.",
+       "Eso no puede ser verdad."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduce",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Tengo que irme a casa. (con *have to* y *go*)",
+       "I have to go home."
+      ],
+      [
+       "No debes jugar aquí. (con *must*)",
+       "You must not play here."
+      ],
+      [
+       "Ella no tiene que trabajar. (con *have to*)",
+       "She does not have to work."
+      ],
+      [
+       "Ayer tuvimos que esperar.",
+       "We had to wait yesterday."
+      ],
+      [
+       "Deberías comer algo.",
+       "You should eat something."
+      ],
+      [
+       "Ellos deben de estar en casa. (con *must*)",
+       "They must be at home."
+      ],
+      [
+       "¿Tengo que venir? (con *have to*)",
+       "Do I have to come?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado después de la página «El pasado»"
+}

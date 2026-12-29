@@ -1,0 +1,223 @@
+{
+ "id": "pageWantYouTo",
+ "title": "Jag vill att du …",
+ "subtitle": "I want you to come, let me go",
+ "intro": "På svenska säger man ”jag vill att du kommer”. På engelska finns ingen sådan bisats här: *I want you to come* — ordagrant ”jag vill dig att komma”.",
+ "sections": [
+  {
+   "title": "Huvudtanken",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ordningen är så här: *want* + vem (*me, you, him, her, us, them* eller ett namn, till exempel *Paul*) + *to* + grundform."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want you to come.",
+       "Jag vill att du kommer."
+      ],
+      [
+       "She wants me to help her.",
+       "Hon vill att jag hjälper henne."
+      ],
+      [
+       "We don't want him to know.",
+       "Vi vill inte att han får veta det."
+      ],
+      [
+       "Do you want me to wait?",
+       "Vill du att jag väntar?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Artigare är *I'd like you to…*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I'd like you to read this.",
+       "Jag skulle vilja att du läste det här."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "säga; säga åt"
+      ],
+      [
+       "ask",
+       "fråga; be"
+      ],
+      [
+       "let → *let* → *let*",
+       "låta, tillåta"
+      ],
+      [
+       "make → *made* → *made*",
+       "få (någon att), tvinga; göra"
+      ],
+      [
+       "know",
+       "veta"
+      ],
+      [
+       "wait",
+       "vänta"
+      ],
+      [
+       "stay",
+       "stanna (kvar)"
+      ],
+      [
+       "store",
+       "affär, butik"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Be och säga åt: *ask*, *tell*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Så säger man också med *ask* (be) och *tell* (säga åt någon att göra något):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I asked him to close the door.",
+       "Jag bad honom stänga dörren."
+      ],
+      [
+       "Mother told us to clean the room.",
+       "Mamma sa åt oss att städa rummet."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I nekande satser står *not* före *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me not to wait.",
+       "Han sa åt mig att inte vänta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Utan *to*: *let* och *make*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Efter *let* (låta) och *make* (få någon att, tvinga) står grundformen utan *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Let me go!",
+       "Låt mig gå!"
+      ],
+      [
+       "My parents let me stay.",
+       "Mina föräldrar lät mig stanna."
+      ],
+      [
+       "The teacher made us write it again.",
+       "Läraren tvingade oss att skriva det en gång till."
+      ],
+      [
+       "Don't make me laugh!",
+       "Få mig inte att skratta!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Let's go!* betyder ”Nu går vi!”. Efter *help* kan man ha med *to* eller låta bli: *He helped me carry the bag.*"
+    }
+   ]
+  },
+  {
+   "title": "”För att” — syfte",
+   "b": [
+    {
+     "t": "text",
+     "s": "När man säger varför man själv gör något räcker det med *to* och grundformen. Svenskans ”för” har ingen motsvarighet här:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I came to help you.",
+       "Jag kom för att hjälpa dig."
+      ],
+      [
+       "He went to the store to buy milk.",
+       "Han gick till affären för att köpa mjölk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jag vill att du arbetar.",
+       "I want you to work."
+      ],
+      [
+       "Han vill att vi väntar.",
+       "He wants us to wait."
+      ],
+      [
+       "Jag vill inte att de ser det.",
+       "I do not want them to see it."
+      ],
+      [
+       "Be henne komma!",
+       "Ask her to come!"
+      ],
+      [
+       "Hon sa åt mig att inte gå. (med *tell*)",
+       "She told me not to go."
+      ],
+      [
+       "Låt honom tala!",
+       "Let him speak!"
+      ],
+      [
+       "Jag kom för att äta.",
+       "I came to eat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter sidan ”Dåtid”"
+}

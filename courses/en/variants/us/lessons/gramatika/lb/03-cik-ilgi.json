@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "Wéi laang schonn?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "Op Lëtzebuergesch steet de Present: „ech wunnen zënter zéng Joer hei“. Op Englesch brauch een hei *have*, well et ëm d’Zäit vu fréier bis elo geet.",
+ "sections": [
+  {
+   "title": "Vu fréier bis elo",
+   "b": [
+    {
+     "t": "text",
+     "s": "Huet eppes fréier ugefaangen an dauert nach ëmmer, da so *have* oder *has* an déi drëtt Form."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "Mir wunnen zënter fënnef Joer an dësem Haus."
+      ],
+      [
+       "I have known Paul since January.",
+       "Ech kennen de Paul zënter Januar."
+      ],
+      [
+       "She has been sick since Monday.",
+       "Si ass zënter Méindeg krank."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "An dëser Bedeitung kann een net *I live here for five years* soen."
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "wéi laang"
+      ],
+      [
+       "for",
+       "zënter, schonn (esou laang)"
+      ],
+      [
+       "since",
+       "zënter (vun deem Moment un)"
+      ],
+      [
+       "week",
+       "d’Woch"
+      ],
+      [
+       "May",
+       "de Mee"
+      ],
+      [
+       "wait",
+       "waarden"
+      ],
+      [
+       "know → *knew* → *known*",
+       "wëssen, kennen"
+      ],
+      [
+       "all day",
+       "de ganzen Dag"
+      ],
+      [
+       "hour",
+       "d’Stonn"
+      ],
+      [
+       "store",
+       "de Buttek"
+      ],
+      [
+       "learn English",
+       "Englesch léieren"
+      ],
+      [
+       "for a long time",
+       "scho laang"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* oder *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + wéi laang",
+       "*for two hours* — (zënter) zwou Stonnen",
+       "Stonnen, Deeg, Joren"
+      ],
+      [
+       "*since* + vu wéini un",
+       "*since Monday* — zënter Méindeg",
+       "Dag, Mount, Joer, Evenement"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store has been closed for a week.",
+       "De Buttek ass zënter enger Woch zou."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Ech hunn dës Posch zënter dem leschte Joer."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "Hien huet Musek gär, zënter hien e Kand war."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — eppes geet nach weider",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wëlls du ënnersträichen, datt eppes déi ganzen Zäit weidergeet oder grad eréischt opgehalen huet, da so *have been* oder *has been* an d’Verb mat *-ing*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "Wéi laang waarts du schonn?"
+      ],
+      [
+       "It has been raining all day.",
+       "Et reent de ganzen Dag."
+      ],
+      [
+       "We have been learning English since January.",
+       "Mir léieren zënter Januar Englesch."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "Deng Hänn si knaschteg. Hues du am Buedem gegruewen?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mat *be, know, like* a mat *have* am Sënn vun „eppes besëtzen“ benotzt een dës Form normalerweis net: *I have known him for years.* Mat *live* a *work* si béid Forme méiglech."
+    }
+   ]
+  },
+  {
+   "title": "Geet et nach weider?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*for* benotzt een och an der einfacher Vergaangenheet. Dann ass alles schonn eriwwer:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Ech hunn zwee Joer zu London gewunnt. (elo net méi)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "Ech wunnen zënter zwee Joer zu London. (nach ëmmer)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* an *this week* sinn nach net eriwwer, dofir benotzt een domat dacks *have*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "Haut hunn ech dräi Bréiwer geschriwwen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Wéi laang wunns du schonn hei? (ouni *-ing*)",
+       "How long have you lived here?"
+      ],
+      [
+       "De Paul ass zënter Dënschdeg krank.",
+       "Paul has been sick since Tuesday."
+      ],
+      [
+       "Ech kennen hien zënter fënnef Joer. (e Mann)",
+       "I have known him for five years."
+      ],
+      [
+       "Ech waarden zënter zwou Stonnen. (mat *-ing*)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Et reent zënter dräi Stonnen.",
+       "It has been raining for three hours."
+      ],
+      [
+       "Mir hunn dësen Hond zënter Mee.",
+       "We have had this dog since May."
+      ],
+      [
+       "Si huet zwee Joer zu London geschafft. (elo net méi)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Säit „Vergaangenheet“"
+}

@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "Vero? Anch’io!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "In italiano bastano «vero?» e «anch’io». In inglese in tutti e due i casi si ripete l’ausiliare della prima frase.",
+ "sections": [
+  {
+   "title": "Quale parola si ripete?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "la stessa parola"
+      ],
+      [
+       "*have* con il participio passato: *you have eaten*",
+       "*have* o *has*"
+      ],
+      [
+       "presente semplice: *you live, you have a car*",
+       "*do* o *does*"
+      ],
+      [
+       "passato semplice: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Oggi fa freddo, vero?"
+      ],
+      [
+       "You live here, don't you?",
+       "Vivi qui, vero?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "Paul è andato a casa, vero?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocaboli",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "stanco"
+      ],
+      [
+       "hungry",
+       "affamato, che ha fame"
+      ],
+      [
+       "tomorrow",
+       "domani"
+      ],
+      [
+       "know",
+       "sapere"
+      ],
+      [
+       "think",
+       "pensare"
+      ],
+      [
+       "hope",
+       "sperare"
+      ],
+      [
+       "swim",
+       "nuotare"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vero?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se la frase è affermativa, alla fine c’è la negazione. Se la frase è negativa, alla fine la negazione non c’è."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Lei sa nuotare, vero?"
+      ],
+      [
+       "You aren't sick, are you?",
+       "Non sei malato, vero?"
+      ],
+      [
+       "They haven't come, have they?",
+       "Non sono venuti, vero?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Alla fine c’è sempre un pronome (*he, she, it* …), non il nome *Paul*. Dopo *I am* si dice *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Se alla fine la voce scende, aspetti solo una conferma; se sale, stai davvero chiedendo."
+    }
+   ]
+  },
+  {
+   "title": "Anch’io, neanch’io",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Anch’io.",
+       "risposta a una frase affermativa"
+      ],
+      [
+       "*Neither … I.*",
+       "Neanch’io.",
+       "risposta a una frase negativa"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Sono stanco. – Anch’io."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Mi piace il tè. – Anche a me."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "Non mi piace la minestra. – Neanche a me."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "Mary è andata a casa, e anche Paul."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nella conversazione si può dire più semplicemente *Me too* (anch’io) e *Me neither* (neanch’io)."
+    }
+   ]
+  },
+  {
+   "title": "Risposte brevi",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "Hai mangiato? – Sì."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "Verrà? – No."
+      ],
+      [
+       "Is he sick? – I think so.",
+       "È malato? – Penso di sì."
+      ],
+      [
+       "Is he sick? – I don't think so.",
+       "È malato? – Penso di no."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "Piove? – Spero di no."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduci",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Sei stanco, vero?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Lei lavora qui, vero?",
+       "She works here, doesn't she?"
+      ],
+      [
+       "Loro sono venuti, vero?",
+       "They came, didn't they?"
+      ],
+      [
+       "Non puoi venire, vero?",
+       "You can't come, can you?"
+      ],
+      [
+       "Ho fame. – Anch’io. (con *so*)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "Non lo so. – Neanch’io. (con *neither*)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "Lui verrà? – Penso di sì.",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Consigliata dopo le pagine «Il passato» e «Il futuro»"
+}

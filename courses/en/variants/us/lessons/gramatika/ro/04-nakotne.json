@@ -1,0 +1,285 @@
+{
+ "id": "pageFuture",
+ "title": "Viitorul",
+ "subtitle": "I will, I am going to, I am meeting",
+ "intro": "Pentru viitor, engleza nu are o singură formă. Cel mai des se folosesc trei: *will*, *going to* și prezentul cu *-ing*.",
+ "sections": [
+  {
+   "title": "Trei forme pentru viitor",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I will help*",
+       "voi ajuta, o să ajut",
+       "hotărăști chiar acum, promiți sau crezi că așa va fi"
+      ],
+      [
+       "*I am going to buy*",
+       "o să cumpăr, am de gând să cumpăr",
+       "intenția există deja"
+      ],
+      [
+       "*I am meeting Anna*",
+       "mă întâlnesc cu Anna",
+       "este deja stabilit"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait, I will help you.",
+       "Așteaptă, te ajut eu."
+      ],
+      [
+       "I am going to buy a new bag.",
+       "O să cumpăr o geantă nouă. (am hotărât)"
+      ],
+      [
+       "I am meeting Anna tomorrow.",
+       "Mâine mă întâlnesc cu Anna. (ne-am înțeles)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tomorrow",
+       "mâine"
+      ],
+      [
+       "next week",
+       "săptămâna viitoare"
+      ],
+      [
+       "this evening",
+       "diseară, în seara aceasta"
+      ],
+      [
+       "wait",
+       "a aștepta"
+      ],
+      [
+       "meet",
+       "a întâlni, a se întâlni"
+      ],
+      [
+       "buy",
+       "a cumpăra"
+      ],
+      [
+       "sell",
+       "a vinde"
+      ],
+      [
+       "think",
+       "a crede, a se gândi"
+      ],
+      [
+       "leave",
+       "a pleca"
+      ],
+      [
+       "look",
+       "a se uita"
+      ],
+      [
+       "cloud",
+       "nor"
+      ],
+      [
+       "train",
+       "tren"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*will* — promit, hotărăsc, cred",
+   "b": [
+    {
+     "t": "text",
+     "s": "Spune *will* și forma de bază; forma este aceeași la toate persoanele. În conversație se spune pe scurt: *I'll, he'll*. La negație, *will not* se scurtează în *won't* (uount)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It will rain tomorrow.",
+       "Mâine va ploua."
+      ],
+      [
+       "I think Paul will come.",
+       "Cred că Paul va veni."
+      ],
+      [
+       "We won't tell him.",
+       "Nu îi vom spune."
+      ],
+      [
+       "Will you help me?",
+       "O să mă ajuți?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "În engleza britanică o să auzi și *shall*, cel mai des când propui ceva: *Shall we go?* — Mergem?"
+    }
+   ]
+  },
+  {
+   "title": "*going to* — am de gând",
+   "b": [
+    {
+     "t": "text",
+     "s": "Spune *am, is* sau *are* + *going to* și forma de bază."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What are you going to do tomorrow?",
+       "Ce o să faci mâine?"
+      ],
+      [
+       "She is going to study in London.",
+       "Ea o să studieze la Londra. (așa a hotărât)"
+      ],
+      [
+       "He isn't going to sell the house.",
+       "El nu are de gând să vândă casa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Așa se spune și când se vede deja ce urmează să se întâmple:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Look at the clouds! It is going to rain.",
+       "Uită-te la nori! Imediat începe să plouă."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "În conversație, *going to* sună adesea ca *gonna* (GONa), dar de obicei nu se scrie așa."
+    }
+   ]
+  },
+  {
+   "title": "Ce este deja stabilit",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pentru o întâlnire sau o călătorie stabilită se folosește adesea prezentul cu *-ing*, împreună cu momentul:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Are you coming on Monday?",
+       "Vii luni?"
+      ],
+      [
+       "We are going to London next week.",
+       "Săptămâna viitoare mergem la Londra."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pentru trenuri, ore de curs și alte lucruri care au loc după un orar se folosește prezentul simplu:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The train leaves at six.",
+       "Trenul pleacă la șase."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atenție",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dacă o parte a propoziției începe cu *when* (când) sau *if* (dacă), viitorul se exprimă în ea prin prezent, fără *will*. În română putem pune viitorul în ambele părți:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I will call you when I come home.",
+       "Te voi suna când voi ajunge acasă."
+      ],
+      [
+       "If it rains, we will stay at home.",
+       "Dacă va ploua, vom rămâne acasă."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Într-o întrebare, *will* rămâne: *When will you come?* — Când vei veni?"
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Voi deschide fereastra. (hotărăști acum)",
+       "I will open the window."
+      ],
+      [
+       "Mâine va fi cald. (cu *will*)",
+       "It will be warm tomorrow."
+      ],
+      [
+       "Ei nu vor veni. (cu *will*)",
+       "They will not come."
+      ],
+      [
+       "Ce ai de gând să cumperi?",
+       "What are you going to buy?"
+      ],
+      [
+       "Diseară mă întâlnesc cu Paul. (este stabilit)",
+       "I am meeting Paul this evening."
+      ],
+      [
+       "Când voi veni, vom mânca.",
+       "When I come, we will eat."
+      ],
+      [
+       "Trenul pleacă la opt.",
+       "The train leaves at eight."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după lecția 21"
+}

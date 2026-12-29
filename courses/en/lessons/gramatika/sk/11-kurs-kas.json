@@ -1,0 +1,254 @@
+{
+ "id": "pageRelative",
+ "title": "Kniha, ktorú čítam",
+ "subtitle": "who, which, that, whose, where",
+ "intro": "Týmito slovami sa k podstatnému menu pridáva vysvetlenie: muž, ktorý tu býva; kniha, ktorú čítam.",
+ "sections": [
+  {
+   "title": "Hlavné slová",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*who*",
+       "ktorý, čo",
+       "o ľuďoch"
+      ],
+      [
+       "*which*",
+       "ktorý, čo",
+       "o veciach a zvieratách"
+      ],
+      [
+       "*that*",
+       "ktorý, čo",
+       "o všetkých; v rozhovore veľmi často"
+      ],
+      [
+       "*whose*",
+       "ktorého, ktorej, ktorých",
+       "komu niečo patrí"
+      ],
+      [
+       "*where*",
+       "kde, v ktorom",
+       "o mieste"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po slovensky sa koncovka mení: ktorý, ktorého, ktorému. Po anglicky sa *who, which* a *that* nemenia."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The man who lives here is a teacher.",
+       "Muž, ktorý tu býva, je učiteľ."
+      ],
+      [
+       "The book which is on the table is new.",
+       "Kniha, ktorá je na stole, je nová."
+      ],
+      [
+       "I know a girl that sings very well.",
+       "Poznám dievča, ktoré veľmi dobre spieva."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "film",
+       "film"
+      ],
+      [
+       "town",
+       "mesto"
+      ],
+      [
+       "true",
+       "pravdivý"
+      ],
+      [
+       "lose → *lost*",
+       "stratiť"
+      ],
+      [
+       "buy → *bought*",
+       "kúpiť"
+      ],
+      [
+       "wait for",
+       "čakať na"
+      ],
+      [
+       "mine",
+       "môj, moja (samostatne, bez podstatného mena)"
+      ],
+      [
+       "talk to",
+       "rozprávať sa s"
+      ],
+      [
+       "I was born",
+       "narodil som sa"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kedy sa slovo môže vynechať",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ak po *who, which* alebo *that* nasleduje nový podmet (*I, you, Paul* …), v rozhovore sa toto slovo zvyčajne vynecháva:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book I am reading is good.",
+       "Kniha, ktorú čítam, je dobrá."
+      ],
+      [
+       "Is this the key you lost?",
+       "Je toto kľúč, ktorý si stratil?"
+      ],
+      [
+       "The film we saw yesterday was long.",
+       "Film, ktorý sme včera videli, bol dlhý."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ak hneď za ním nasleduje sloveso, vynechať sa nesmie: *the man who lives here*."
+    },
+    {
+     "t": "text",
+     "s": "Slovo *it* alebo *him* sa už druhý raz nepridáva: *the book I bought*, bez *it* na konci."
+    }
+   ]
+  },
+  {
+   "title": "Predložka zostáva na konci",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This is the house we live in.",
+       "Toto je dom, v ktorom bývame."
+      ],
+      [
+       "The boy I was talking to is my cousin.",
+       "Chlapec, s ktorým som sa rozprával, je môj bratranec."
+      ],
+      [
+       "The friend we are waiting for is called Jack.",
+       "Priateľ, na ktorého čakáme, sa volá Jack."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*whose*, *where* a *what*",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "That is the woman whose son is ill.",
+       "To je žena, ktorej syn je chorý."
+      ],
+      [
+       "The town where I was born is small.",
+       "Mesto, kde som sa narodil, je malé."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„To, čo“ je po anglicky jedno slovo *what*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I know what you want.",
+       "Viem, čo chceš."
+      ],
+      [
+       "What he said is true.",
+       "To, čo povedal, je pravda."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor: čiarky",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po slovensky sa čiarka píše vždy. Po anglicky sa čiarky píšu iba vtedy, keď sa vysvetlenie dá vynechať a aj tak je jasné, o kom alebo o čom je reč. Vtedy sa *that* nepoužíva a slovo sa nevynecháva."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "My father, who lives in London, is a baker.",
+       "Môj otec, ktorý býva v Londýne, je pekár."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Toto je kniha, ktorú som kúpil.",
+       "This is the book I bought."
+      ],
+      [
+       "Kde je muž, ktorý tu pracuje?",
+       "Where is the man who works here?"
+      ],
+      [
+       "Viem, čo si videl.",
+       "I know what you saw."
+      ],
+      [
+       "To je dievča, ktorého pes je čierny.",
+       "That is the girl whose dog is black."
+      ],
+      [
+       "Škola, kde pracujem, je veľká. (s *where*)",
+       "The school where I work is big."
+      ],
+      [
+       "Jablko, ktoré si zjedol, bolo moje.",
+       "The apple you ate was mine."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po strane „Minulý čas“"
+}

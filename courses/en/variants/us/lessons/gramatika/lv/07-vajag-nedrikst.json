@@ -1,0 +1,242 @@
+{
+ "id": "pageMustHaveTo",
+ "title": "Vajag, nevajag, nedrīkst",
+ "subtitle": "must, mustn't, don't have to, should",
+ "intro": "*must*, *have to* un *should* tu jau zini. Šeit ir noliegums, kur viegli kļūdīties, un tas, kā par vajadzību runāt pagātnē un nākotnē.",
+ "sections": [
+  {
+   "title": "Īss pārskats",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I must*",
+       "man vajag, man jādara",
+       "uzskatu pats vai tāds ir noteikums"
+      ],
+      [
+       "*I have to*",
+       "man vajag, man jādara",
+       "tā prasa citi vai apstākļi; sarunā biežāk"
+      ],
+      [
+       "*I should*",
+       "man vajadzētu",
+       "padoms"
+      ],
+      [
+       "*you mustn't*",
+       "tu nedrīksti",
+       "aizliegums"
+      ],
+      [
+       "*you don't have to*",
+       "tev nav jādara",
+       "nevajag, bet drīkst"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vārdā *mustn't* pirmo *t* neizrunā: (MAsnt)."
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pay → *paid*",
+       "maksāt"
+      ],
+      [
+       "wait",
+       "gaidīt"
+      ],
+      [
+       "sleep",
+       "gulēt"
+      ],
+      [
+       "swim",
+       "peldēt"
+      ],
+      [
+       "true",
+       "patiess"
+      ],
+      [
+       "something",
+       "kaut kas"
+      ],
+      [
+       "so much",
+       "tik daudz"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nedrīkst vai nevajag?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pēc nozīmes *must* un *have to* ir līdzīgi, bet noliegumā tie nozīmē pavisam ko citu:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You mustn't open this door.",
+       "Tu nedrīksti atvērt šīs durvis."
+      ],
+      [
+       "You don't have to open the door.",
+       "Tev nav jāatver durvis. (bet vari)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Par aizliegumu sarunā bieži saka arī *can't*. Britu valodā „nav jā-” var pateikt arī ar *needn't*: *You needn't wait.* — Tev nav jāgaida."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You can't swim here.",
+       "Šeit nedrīkst peldēties."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vakar un rīt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vārdam *must* pagātnes nav. Pagātnē saka *had to*, nākotnē *will have to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had to work yesterday.",
+       "Vakar man bija jāstrādā."
+      ],
+      [
+       "Did you have to pay?",
+       "Vai tev bija jāmaksā?"
+      ],
+      [
+       "You will have to wait.",
+       "Tev būs jāpagaida."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jautājumā un noliegumā *have to* vajag *do, does* vai *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Does he have to go?",
+       "Vai viņam ir jāiet?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*should* — padoms",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You should sleep more.",
+       "Tev vajadzētu vairāk gulēt."
+      ],
+      [
+       "You shouldn't eat so much sugar.",
+       "Tev nevajadzētu ēst tik daudz cukura."
+      ],
+      [
+       "Should I call him?",
+       "Vai man viņam piezvanīt?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Droši vien",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ar *must* var arī secināt: „droši vien”. Pretējais tad ir *can't*, nevis *mustn't*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He must be sick.",
+       "Viņš droši vien ir slims."
+      ],
+      [
+       "That can't be true.",
+       "Tā nevar būt taisnība."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Man jāiet mājās. (ar *have to*)",
+       "I have to go home."
+      ],
+      [
+       "Tu nedrīksti šeit spēlēties. (ar *must*)",
+       "You must not play here."
+      ],
+      [
+       "Viņai nav jāstrādā. (ar *have to*)",
+       "She does not have to work."
+      ],
+      [
+       "Vakar mums bija jāgaida.",
+       "We had to wait yesterday."
+      ],
+      [
+       "Tev vajadzētu kaut ko apēst.",
+       "You should eat something."
+      ],
+      [
+       "Viņi droši vien ir mājās. (ar *must*)",
+       "They must be at home."
+      ],
+      [
+       "Vai man ir jānāk? (ar *have to*)",
+       "Do I have to come?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc lapas „Pagātne”"
+}

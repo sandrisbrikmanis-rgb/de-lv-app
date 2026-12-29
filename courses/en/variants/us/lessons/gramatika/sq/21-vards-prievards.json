@@ -1,0 +1,271 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Folja me parafjalë",
+ "subtitle": "wait for, listen to, afraid of",
+ "intro": "Shumë folje kanë parafjalën e tyre, dhe ajo shpesh nuk përputhet me shqipen. Mësoji bashkë si një shprehje të vetme.",
+ "sections": [
+  {
+   "title": "Foljet më të shpeshta",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*wait for*",
+       "pres (dikë, diçka)"
+      ],
+      [
+       "*listen to*",
+       "dëgjoj (dikë, diçka)"
+      ],
+      [
+       "*look at*",
+       "shikoj (dikë, diçka)"
+      ],
+      [
+       "*look for*",
+       "kërkoj (diçka të humbur)"
+      ],
+      [
+       "*look after*",
+       "kujdesem (për)"
+      ],
+      [
+       "*ask for*",
+       "kërkoj (të më japin diçka)"
+      ],
+      [
+       "*talk to, talk about*",
+       "flas (me), flas (për)"
+      ],
+      [
+       "*think about*",
+       "mendoj (për)"
+      ],
+      [
+       "*laugh at*",
+       "qesh (me)"
+      ],
+      [
+       "*pay for*",
+       "paguaj (për)"
+      ],
+      [
+       "*depend on*",
+       "varem (nga)"
+      ],
+      [
+       "*belong to*",
+       "i përkas (dikujt)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We are waiting for the bus.",
+       "Po presim autobusin."
+      ],
+      [
+       "Listen to me!",
+       "Më dëgjo!"
+      ],
+      [
+       "I am looking for my key.",
+       "Po kërkoj çelësin tim."
+      ],
+      [
+       "Can you look after the children?",
+       "A mund të kujdesesh për fëmijët?"
+      ],
+      [
+       "It depends on the weather.",
+       "Kjo varet nga moti."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "bus",
+       "autobus"
+      ],
+      [
+       "weather",
+       "mot, kohë"
+      ],
+      [
+       "music",
+       "muzikë"
+      ],
+      [
+       "radio",
+       "radio"
+      ],
+      [
+       "marry → *married*",
+       "martohem (me)"
+      ],
+      [
+       "doctor",
+       "mjek"
+      ],
+      [
+       "phone",
+       "telefon"
+      ],
+      [
+       "pay → *paid*",
+       "paguaj"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mbiemrat",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*afraid of*",
+       "që ka frikë (nga)"
+      ],
+      [
+       "*interested in*",
+       "që interesohet (për)"
+      ],
+      [
+       "*good at*",
+       "i zoti (në)"
+      ],
+      [
+       "*proud of*",
+       "krenar (për)"
+      ],
+      [
+       "*angry with*",
+       "i zemëruar (me)"
+      ],
+      [
+       "*married to*",
+       "i martuar (me)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am afraid of wolves.",
+       "Kam frikë nga ujqërit."
+      ],
+      [
+       "Are you interested in music?",
+       "A të intereson muzika?"
+      ],
+      [
+       "She is angry with me.",
+       "Ajo është e zemëruar me mua."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Në pyetje parafjala mbetet në fund",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What are you waiting for?",
+       "Çfarë po pret?"
+      ],
+      [
+       "Who are you talking to?",
+       "Me kë po flet?"
+      ],
+      [
+       "What does it depend on?",
+       "Nga se varet kjo?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes: këtu nuk ka parafjalë",
+   "b": [
+    {
+     "t": "text",
+     "s": "Në anglisht nuk ka parafjalë as këtu: *answer* (i përgjigjem), *marry* (martohem me), *phone* (i telefonoj dikujt), *enter* (hyj në)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Answer the question!",
+       "Përgjigju pyetjes!"
+      ],
+      [
+       "She married a doctor.",
+       "Ajo u martua me një mjek."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Për mbërritjen thuhet *arrive at the station, arrive in London*, jo *arrive to*. Kurse *go* dhe *come* janë me *to*; përjashtim bëjnë *go home, come home*."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Po pres Annën.",
+       "I am waiting for Anna."
+      ],
+      [
+       "Çfarë po kërkon?",
+       "What are you looking for?"
+      ],
+      [
+       "Më shiko!",
+       "Look at me!"
+      ],
+      [
+       "Ai po dëgjon radio. (tani)",
+       "He is listening to the radio."
+      ],
+      [
+       "Ajo ka frikë nga qentë.",
+       "She is afraid of dogs."
+      ],
+      [
+       "Kjo shtëpi i përket Paulit.",
+       "This house belongs to Paul."
+      ],
+      [
+       "Ata po qeshin me ne. (tani)",
+       "They are laughing at us."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 21"
+}

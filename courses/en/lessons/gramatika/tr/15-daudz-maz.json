@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Çok, az, biri, hiç kimse",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Önce bir şeyin sayılıp sayılamadığını bilmek gerekir: *one apple, two apples*. Su ve para İngilizcede böyle sayılmaz, bu yüzden kelimeler de farklıdır.",
+ "sections": [
+  {
+   "title": "Sayılamayanlar",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bazı kelimelerin İngilizcede çoğulu yoktur ve önlerine *a* konmaz: *water, bread, money, time*, ayrıca *information, advice, news, furniture, homework*. Türkçede bunların bir kısmı çoğul olabilir: bilgiler, haberler, mobilyalar."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "Bu bilgi önemli."
+      ],
+      [
+       "The news is good.",
+       "Haberler iyi."
+      ],
+      [
+       "I need some advice.",
+       "Bir tavsiyeye ihtiyacım var."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tek bir tane gerekiyorsa *a piece of advice* de — bir tavsiye."
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "para"
+      ],
+      [
+       "advice",
+       "tavsiye, tavsiyeler"
+      ],
+      [
+       "news",
+       "haber, haberler"
+      ],
+      [
+       "furniture",
+       "mobilya, mobilyalar"
+      ],
+      [
+       "important",
+       "önemli"
+      ],
+      [
+       "need",
+       "ihtiyacı olmak, gerekmek"
+      ],
+      [
+       "cost",
+       "(belli bir para) tutmak, mal olmak"
+      ],
+      [
+       "know → *knew*",
+       "bilmek, tanımak"
+      ],
+      [
+       "buy → *bought*",
+       "satın almak"
+      ],
+      [
+       "at the door",
+       "kapıda"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Çok ve az",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "kaç? ne kadar?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "çok",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "birkaç, biraz",
+       "a few",
+       "a little"
+      ],
+      [
+       "az, pek az",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Kaç kitabın var?"
+      ],
+      [
+       "How much does it cost?",
+       "Bu ne kadar?"
+      ],
+      [
+       "We have a lot of time.",
+       "Çok vaktimiz var."
+      ],
+      [
+       "I don't have much money.",
+       "Çok param yok."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Olumlu cümlede konuşurken *a lot of* denir; *much* ve *many* daha çok soruda ve olumsuzda bulunur."
+    },
+    {
+     "t": "text",
+     "s": "Küçük *a* kelimesi anlamı değiştirir: *a* varsa bir miktar vardır, *a* yoksa azdır, yetmez. Türkçedeki “biraz” ile “az” farkı gibidir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "Biraz vaktim var."
+      ],
+      [
+       "I have little time.",
+       "Az vaktim var."
+      ],
+      [
+       "A few people came.",
+       "Birkaç kişi geldi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Konuşmada “az” için daha çok *very little* veya *not much* denir: *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "Bunu az kişi biliyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Biri, bir şey, hiç kimse",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "biri, bir şey, bir yerde"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "biri, bir şey, bir yerde; hiç kimse, hiçbir şey, hiçbir yerde",
+       "soruda ve *not* kelimesinden sonra"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "hiç kimse, hiçbir şey, hiçbir yerde"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "herkes, her şey, her yerde"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "Kapıda biri var."
+      ],
+      [
+       "Everybody knows him.",
+       "Onu herkes tanıyor."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*everybody* “herkes” demektir ve fiil, *he* kelimesinden sonraki gibi tekildir: *everybody knows*. *-body* yerine *-one* da olur: *someone, everyone*; yalnızca *no one* ayrı yazılır."
+    }
+   ]
+  },
+  {
+   "title": "Dikkat: tek olumsuzluk",
+   "b": [
+    {
+     "t": "text",
+     "s": "Türkçede “hiç kimse yok” derken hem “hiç kimse” hem olumsuz yüklem gerekir. İngilizcede tek olumsuzluk yeter: ya *not* ya *nobody*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Burada hiç kimse yok."
+      ],
+      [
+       "I don't know anybody here.",
+       "Burada hiç kimseyi tanımıyorum."
+      ],
+      [
+       "I saw nothing.",
+       "Hiçbir şey görmedim."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kaç elman var?",
+       "How many apples do you have?"
+      ],
+      [
+       "Ne kadar paran var?",
+       "How much money do you have?"
+      ],
+      [
+       "Birkaç kitap aldım. (*few* ile)",
+       "I bought a few books."
+      ],
+      [
+       "Burada az su var. (*little* ile)",
+       "There is little water here."
+      ],
+      [
+       "O (erkek) hiçbir şey söylemedi. (*did not* ile)",
+       "He did not say anything."
+      ],
+      [
+       "Evde kimse var mı?",
+       "Is anybody at home?"
+      ],
+      [
+       "Herkes çalışıyor. (şimdi)",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "21. dersten sonra önerilir"
+}

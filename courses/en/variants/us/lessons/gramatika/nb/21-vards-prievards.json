@@ -1,0 +1,271 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Verb med preposisjon",
+ "subtitle": "wait for, listen to, afraid of",
+ "intro": "Mange verb har sin egen preposisjon, og ofte er den en annen enn på norsk: Man venter «på» noen, men *wait for*. Lær dem sammen som ett uttrykk.",
+ "sections": [
+  {
+   "title": "De vanligste verbene",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*wait for*",
+       "å vente (på)"
+      ],
+      [
+       "*listen to*",
+       "å høre (på)"
+      ],
+      [
+       "*look at*",
+       "å se (på)"
+      ],
+      [
+       "*look for*",
+       "å lete (etter)"
+      ],
+      [
+       "*look after*",
+       "å passe (på)"
+      ],
+      [
+       "*ask for*",
+       "å be (om)"
+      ],
+      [
+       "*talk to, talk about*",
+       "å snakke (med), å snakke (om)"
+      ],
+      [
+       "*think about*",
+       "å tenke (på)"
+      ],
+      [
+       "*laugh at*",
+       "å le (av)"
+      ],
+      [
+       "*pay for*",
+       "å betale (for)"
+      ],
+      [
+       "*depend on*",
+       "å avhenge (av), å komme an (på)"
+      ],
+      [
+       "*belong to*",
+       "å tilhøre (noen)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We are waiting for the bus.",
+       "Vi venter på bussen."
+      ],
+      [
+       "Listen to me!",
+       "Hør på meg!"
+      ],
+      [
+       "I am looking for my key.",
+       "Jeg leter etter nøkkelen min."
+      ],
+      [
+       "Can you look after the children?",
+       "Kan du passe på barna?"
+      ],
+      [
+       "It depends on the weather.",
+       "Det kommer an på været."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "bus",
+       "buss"
+      ],
+      [
+       "weather",
+       "vær"
+      ],
+      [
+       "music",
+       "musikk"
+      ],
+      [
+       "radio",
+       "radio"
+      ],
+      [
+       "marry → *married*",
+       "å gifte seg (med)"
+      ],
+      [
+       "doctor",
+       "lege"
+      ],
+      [
+       "phone",
+       "telefon"
+      ],
+      [
+       "pay → *paid*",
+       "å betale"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Adjektiver",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*afraid of*",
+       "redd (for)"
+      ],
+      [
+       "*interested in*",
+       "interessert (i)"
+      ],
+      [
+       "*good at*",
+       "flink (til), god (i)"
+      ],
+      [
+       "*proud of*",
+       "stolt (av)"
+      ],
+      [
+       "*angry with*",
+       "sint (på)"
+      ],
+      [
+       "*married to*",
+       "gift (med)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am afraid of wolves.",
+       "Jeg er redd for ulver."
+      ],
+      [
+       "Are you interested in music?",
+       "Er du interessert i musikk?"
+      ],
+      [
+       "She is angry with me.",
+       "Hun er sint på meg."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "I spørsmål står preposisjonen til slutt",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What are you waiting for?",
+       "Hva venter du på?"
+      ],
+      [
+       "Who are you talking to?",
+       "Hvem snakker du med?"
+      ],
+      [
+       "What does it depend on?",
+       "Hva kommer det an på?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på: Her er det ingen preposisjon",
+   "b": [
+    {
+     "t": "text",
+     "s": "Noen engelske verb har ingen preposisjon der norsk har eller kan ha det: *answer* (å svare på), *marry* (å gifte seg med), *phone* (å ringe (til) noen), *enter* (å gå inn i)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Answer the question!",
+       "Svar på spørsmålet!"
+      ],
+      [
+       "She married a doctor.",
+       "Hun giftet seg med en lege."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om å komme fram sier man *arrive at the station, arrive in London*, ikke *arrive to*. Men *go* og *come* har *to*; unntaket er *go home, come home*."
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jeg venter på Anna.",
+       "I am waiting for Anna."
+      ],
+      [
+       "Hva leter du etter?",
+       "What are you looking for?"
+      ],
+      [
+       "Se på meg!",
+       "Look at me!"
+      ],
+      [
+       "Han hører på radio. (nå)",
+       "He is listening to the radio."
+      ],
+      [
+       "Hun er redd for hunder.",
+       "She is afraid of dogs."
+      ],
+      [
+       "Dette huset tilhører Paul.",
+       "This house belongs to Paul."
+      ],
+      [
+       "De ler av oss. (nå)",
+       "They are laughing at us."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter leksjon 21"
+}

@@ -1,0 +1,223 @@
+{
+ "id": "pageWantYouTo",
+ "title": "Hoću da dođeš",
+ "subtitle": "I want you to come, let me go",
+ "intro": "Na srpskom se kaže „hoću da dođeš“. Na engleskom reči „da“ ovde nema: *I want you to come* — doslovno „hoću tebe doći“.",
+ "sections": [
+  {
+   "title": "Glavna ideja",
+   "b": [
+    {
+     "t": "text",
+     "s": "Red je ovakav: *want* + ko (*me, you, him, her, us, them* ili ime, na primer *Paul*) + *to* + osnovni oblik."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want you to come.",
+       "Hoću da dođeš."
+      ],
+      [
+       "She wants me to help her.",
+       "Ona hoće da joj pomognem."
+      ],
+      [
+       "We don't want him to know.",
+       "Nećemo da on to zna."
+      ],
+      [
+       "Do you want me to wait?",
+       "Da li hoćeš da sačekam?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Učtivije je *I'd like you to…*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I'd like you to read this.",
+       "Želeo bih da ovo pročitaš."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Reči",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "reći; reći da neko nešto uradi"
+      ],
+      [
+       "ask",
+       "pitati; zamoliti"
+      ],
+      [
+       "let → *let* → *let*",
+       "dozvoliti, pustiti"
+      ],
+      [
+       "make → *made* → *made*",
+       "naterati; praviti"
+      ],
+      [
+       "know",
+       "znati"
+      ],
+      [
+       "wait",
+       "čekati"
+      ],
+      [
+       "stay",
+       "ostati"
+      ],
+      [
+       "store",
+       "prodavnica"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Zamoliti i narediti: *ask*, *tell*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Isto se kaže i sa *ask* (zamoliti) i *tell* (narediti, reći da neko nešto uradi):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I asked him to close the door.",
+       "Zamolio sam ga da zatvori vrata."
+      ],
+      [
+       "Mother told us to clean the room.",
+       "Majka nam je rekla da pospremimo sobu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U odricanju *not* stoji ispred *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me not to wait.",
+       "Rekao mi je da ne čekam."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bez *to*: *let* i *make*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Iza *let* (dozvoliti) i *make* (naterati) stoji osnovni oblik bez *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Let me go!",
+       "Pusti me da idem!"
+      ],
+      [
+       "My parents let me stay.",
+       "Roditelji su mi dozvolili da ostanem."
+      ],
+      [
+       "The teacher made us write it again.",
+       "Učitelj nas je naterao da to ponovo napišemo."
+      ],
+      [
+       "Don't make me laugh!",
+       "Ne zasmejavaj me!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Let's go!* znači „Hajdemo!“. Iza *help* može, ali ne mora da stoji *to*: *He helped me carry the bag.*"
+    }
+   ]
+  },
+  {
+   "title": "„Da“ za cilj",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ako kažeš zašto sam nešto radiš, dovoljni su *to* i osnovni oblik:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I came to help you.",
+       "Došao sam da ti pomognem."
+      ],
+      [
+       "He went to the store to buy milk.",
+       "Otišao je u prodavnicu da kupi mleko."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hoću da radiš.",
+       "I want you to work."
+      ],
+      [
+       "On hoće da sačekamo.",
+       "He wants us to wait."
+      ],
+      [
+       "Neću da oni to vide.",
+       "I do not want them to see it."
+      ],
+      [
+       "Zamoli je da dođe!",
+       "Ask her to come!"
+      ],
+      [
+       "Rekla mi je da ne idem. (sa *tell*)",
+       "She told me not to go."
+      ],
+      [
+       "Pusti ga da govori!",
+       "Let him speak!"
+      ],
+      [
+       "Došao sam da jedem.",
+       "I came to eat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se posle stranice „Prošlost“"
+}

@@ -1,0 +1,273 @@
+{
+ "id": "pageIngOrTo",
+ "title": "-ing mi, to mu?",
+ "subtitle": "I enjoy reading, I want to read",
+ "intro": "Türkçede “okumak istiyorum”, ama “okumayı seviyorum” denir: İkinci fiilin biçimi birinciye bağlıdır. İngilizcede de öyledir: İkinci fiil ya *to* ile ya da *-ing* ekiyle gelir. Hangisi olacağını birinci fiil belirler.",
+ "sections": [
+  {
+   "title": "İki olasılık",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want to read.",
+       "Okumak istiyorum."
+      ],
+      [
+       "I enjoy reading.",
+       "Okumaktan hoşlanırım."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Hangi fiilin ne istediğini öğrenmek gerekir. *can, must, should, will, would* kelimelerinden sonra ne *to* ne *-ing* gelir: *I can swim.*"
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decide",
+       "karar vermek"
+      ],
+      [
+       "hope",
+       "ummak"
+      ],
+      [
+       "promise",
+       "söz vermek"
+      ],
+      [
+       "need",
+       "ihtiyacı olmak, gerekmek"
+      ],
+      [
+       "enjoy",
+       "hoşlanmak, zevk almak"
+      ],
+      [
+       "finish",
+       "bitirmek"
+      ],
+      [
+       "stop",
+       "bırakmak, kesmek; durmak"
+      ],
+      [
+       "mind",
+       "itirazı olmak, sakıncası olmak"
+      ],
+      [
+       "remember",
+       "hatırlamak"
+      ],
+      [
+       "forget",
+       "unutmak"
+      ],
+      [
+       "without",
+       "-siz, -meden, olmadan"
+      ],
+      [
+       "swim",
+       "yüzmek"
+      ],
+      [
+       "wait",
+       "beklemek"
+      ],
+      [
+       "soon",
+       "yakında"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*to* ile",
+   "b": [
+    {
+     "t": "text",
+     "s": "*to* ile kullanılan fiiller örneğin şunlardır: *want, would like, need, decide, hope, promise, learn*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We decided to stay at home.",
+       "Evde kalmaya karar verdik."
+      ],
+      [
+       "She promised to write.",
+       "O yazmaya söz verdi."
+      ],
+      [
+       "I hope to see you soon.",
+       "Yakında seni görmeyi umuyorum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*-ing* ile",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-ing* ile kullanılan fiiller örneğin şunlardır: *enjoy, finish, stop* (bırakmak), *mind, keep* (sürdürmek)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you finished eating?",
+       "Yemeğini bitirdin mi?"
+      ],
+      [
+       "Stop laughing!",
+       "Gülmeyi bırak!"
+      ],
+      [
+       "Would you mind waiting?",
+       "Bekler misiniz lütfen? (kelime kelime: beklemeye itirazınız olur mu)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*like, love, start* ve *begin* fiillerinden sonra iki biçim de olur ve anlam neredeyse aynıdır: *I like reading, I like to read.*"
+    }
+   ]
+  },
+  {
+   "title": "Edattan sonra — *-ing*",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Thank you for helping me.",
+       "Bana yardım ettiğin için teşekkür ederim."
+      ],
+      [
+       "She is good at singing.",
+       "O şarkı söylemede iyidir."
+      ],
+      [
+       "He left without saying a word.",
+       "Tek kelime etmeden gitti."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*look forward to* (sevinçle beklemek) ifadesinde *to* bir edattır, bu yüzden burada da *-ing* gerekir:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am looking forward to seeing you.",
+       "Seni görmeyi sevinçle bekliyorum."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Cümle *-ing* ekli bir fiille de başlayabilir. *go* ile birlikte ise bu biçim yüzme, alışveriş ve boş zamanda yapılan başka şeyleri anlatır:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Swimming is healthy.",
+       "Yüzmek sağlıklıdır."
+      ],
+      [
+       "We went swimming yesterday.",
+       "Dün yüzmeye gittik."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikkat: anlam değişir",
+   "b": [
+    {
+     "t": "text",
+     "s": "*stop, remember* ve *forget* ile iki biçim de olur, ama anlam farklıdır. *to* ile kurulan biçim henüz yapılacak olana, *-ing* ise çoktan olmuş olana bakar."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I stopped to read the letter.",
+       "Mektubu okumak için durdum."
+      ],
+      [
+       "I stopped reading the letter.",
+       "Mektubu okumayı bıraktım."
+      ],
+      [
+       "Remember to close the window!",
+       "Pencereyi kapatmayı unutma! (kelime kelime: kapatmayı hatırla)"
+      ],
+      [
+       "I remember closing the window.",
+       "Pencereyi kapattığımı hatırlıyorum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Uyumak istiyorum.",
+       "I want to sleep."
+      ],
+      [
+       "Şarkı söylemekten hoşlanırım. (*enjoy* ile)",
+       "I enjoy singing."
+      ],
+      [
+       "O (kadın) gelmeye karar verdi.",
+       "She decided to come."
+      ],
+      [
+       "O (erkek) çalışmayı bıraktı. (*stop* ile)",
+       "He stopped working."
+      ],
+      [
+       "Geldiğin için teşekkür ederim!",
+       "Thank you for coming!"
+      ],
+      [
+       "Yazmayı unutma!",
+       "Do not forget to write!"
+      ],
+      [
+       "Yüzmeye gidiyoruz. (şimdi)",
+       "We are going swimming."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "21. dersten sonra önerilir"
+}

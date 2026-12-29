@@ -1,0 +1,285 @@
+{
+ "id": "pageFuture",
+ "title": "Būsimasis laikas",
+ "subtitle": "I will, I am going to, I am meeting",
+ "intro": "Ateičiai angliškai nėra vienos formos. Dažniausiai vartojamos trys: *will*, *going to* ir esamasis laikas su *-ing*.",
+ "sections": [
+  {
+   "title": "Trys būsimojo laiko formos",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I will help*",
+       "aš padėsiu",
+       "nusprendi kaip tik dabar, pažadi arba manai, kaip bus"
+      ],
+      [
+       "*I am going to buy*",
+       "aš pirksiu, ketinu pirkti",
+       "ketinimas jau yra"
+      ],
+      [
+       "*I am meeting Anna*",
+       "aš susitinku su Anna",
+       "tai jau sutarta"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait, I will help you.",
+       "Palauk, aš tau padėsiu."
+      ],
+      [
+       "I am going to buy a new bag.",
+       "Aš pirksiu naują krepšį. (jau nusprendžiau)"
+      ],
+      [
+       "I am meeting Anna tomorrow.",
+       "Rytoj aš susitinku su Anna. (jau sutarėme)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tomorrow",
+       "rytoj"
+      ],
+      [
+       "next week",
+       "kitą savaitę"
+      ],
+      [
+       "this evening",
+       "šįvakar"
+      ],
+      [
+       "wait",
+       "laukti, palaukti"
+      ],
+      [
+       "meet",
+       "sutikti, susitikti"
+      ],
+      [
+       "buy",
+       "pirkti"
+      ],
+      [
+       "sell",
+       "parduoti"
+      ],
+      [
+       "think",
+       "galvoti, manyti"
+      ],
+      [
+       "leave",
+       "išeiti, išvykti, išvažiuoti"
+      ],
+      [
+       "look",
+       "žiūrėti"
+      ],
+      [
+       "cloud",
+       "debesis"
+      ],
+      [
+       "train",
+       "traukinys"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*will* — pažadu, nusprendžiu, manau",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sakyk *will* ir pagrindinę formą; forma viena visiems asmenims. Pokalbyje sakoma trumpai: *I'll, he'll*. Neigiant *will not* trumpinama į *won't* (wount)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It will rain tomorrow.",
+       "Rytoj lis."
+      ],
+      [
+       "I think Paul will come.",
+       "Aš manau, kad Paulas ateis."
+      ],
+      [
+       "We won't tell him.",
+       "Mes jam nesakysime."
+      ],
+      [
+       "Will you help me?",
+       "Ar tu man padėsi?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Britų anglų kalboje išgirsi ir *shall*, dažniausiai siūlant: *Shall we go?* — Gal einam?"
+    }
+   ]
+  },
+  {
+   "title": "*going to* — ketinu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sakyk *am, is* arba *are* + *going to* ir pagrindinę formą."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What are you going to do tomorrow?",
+       "Ką tu rytoj veiksi?"
+      ],
+      [
+       "She is going to study in London.",
+       "Ji studijuos Londone. (taip nusprendė)"
+      ],
+      [
+       "He isn't going to sell the house.",
+       "Jis neketina parduoti namo."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Taip sakoma ir tada, kai jau matyti, kas tuoj įvyks:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Look at the clouds! It is going to rain.",
+       "Pažiūrėk į debesis! Tuoj lis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pokalbyje *going to* dažnai skamba kaip *gonna* (GONa), bet taip paprastai nerašoma."
+    }
+   ]
+  },
+  {
+   "title": "Kas jau sutarta",
+   "b": [
+    {
+     "t": "text",
+     "s": "Apie sutartą susitikimą ar kelionę dažnai sakoma esamuoju laiku su *-ing* ir nurodomas laikas:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Are you coming on Monday?",
+       "Ar tu pirmadienį ateini?"
+      ],
+      [
+       "We are going to London next week.",
+       "Kitą savaitę mes važiuojame į Londoną."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Apie traukinius, pamokas ir kita, kas vyksta pagal tvarkaraštį, sakoma paprastuoju esamuoju laiku:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The train leaves at six.",
+       "Traukinys išvyksta šeštą."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei sakinio dalis prasideda žodžiu *when* (kai) arba *if* (jei), apie ateitį joje kalbama esamuoju laiku, be *will*. Lietuviškai abiejose dalyse yra būsimasis laikas:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I will call you when I come home.",
+       "Aš tau paskambinsiu, kai grįšiu namo."
+      ],
+      [
+       "If it rains, we will stay at home.",
+       "Jei lis, mes liksime namie."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Klausime *will* lieka: *When will you come?* — Kada tu ateisi?"
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Aš atidarysiu langą. (nusprendi dabar)",
+       "I will open the window."
+      ],
+      [
+       "Rytoj bus šilta. (su *will*)",
+       "It will be warm tomorrow."
+      ],
+      [
+       "Jie neateis. (su *will*)",
+       "They will not come."
+      ],
+      [
+       "Ką tu pirksi? (ką ketini)",
+       "What are you going to buy?"
+      ],
+      [
+       "Šįvakar aš susitinku su Paulu. (sutarta)",
+       "I am meeting Paul this evening."
+      ],
+      [
+       "Kai aš ateisiu, mes valgysime.",
+       "When I come, we will eat."
+      ],
+      [
+       "Traukinys išvyksta aštuntą.",
+       "The train leaves at eight."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 21 pamokos"
+}

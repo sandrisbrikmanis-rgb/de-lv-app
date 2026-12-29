@@ -1,0 +1,258 @@
+{
+ "id": "pagePassive",
+ "title": "Mitä on rakennettu, mitä tehdään",
+ "subtitle": "it is made, it was built, I was told",
+ "intro": "Joskus ei ole tärkeää tai ei tiedetä, kuka jotakin tekee: talo rakennettiin, ovi on suljettava. Englannissa tarvitaan silloin *be* ja kolmas muoto.",
+ "sections": [
+  {
+   "title": "Miten se muodostetaan",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ajan näyttää *be*, mutta kolmas muoto ei muutu."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is made*",
+       "tehdään, valmistetaan",
+       "tavallisesti"
+      ],
+      [
+       "*is being repaired*",
+       "korjataan (parhaillaan)",
+       "juuri nyt"
+      ],
+      [
+       "*was built*",
+       "rakennettiin",
+       "menneessä ajassa"
+      ],
+      [
+       "*has been sold*",
+       "on myyty",
+       "on jo tehty"
+      ],
+      [
+       "*will be opened*",
+       "avataan (myöhemmin)",
+       "tulevassa ajassa"
+      ],
+      [
+       "*must be closed*",
+       "on suljettava, täytyy sulkea",
+       "täytyy"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paper is made from wood.",
+       "Paperi valmistetaan puusta."
+      ],
+      [
+       "This house was built in 1920.",
+       "Tämä talo rakennettiin vuonna 1920."
+      ],
+      [
+       "The car has been sold.",
+       "Auto on myyty."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "build → *built* → *built*",
+       "rakentaa"
+      ],
+      [
+       "sell → *sold* → *sold*",
+       "myydä"
+      ],
+      [
+       "make → *made* → *made*",
+       "tehdä, valmistaa"
+      ],
+      [
+       "tell → *told* → *told*",
+       "sanoa, kertoa"
+      ],
+      [
+       "steal → *stole* → *stolen*",
+       "varastaa"
+      ],
+      [
+       "repair",
+       "korjata"
+      ],
+      [
+       "wait",
+       "odottaa"
+      ],
+      [
+       "phone",
+       "puhelin"
+      ],
+      [
+       "hair",
+       "hiukset"
+      ],
+      [
+       "English",
+       "englannin kieli; englantia, englanniksi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vielä muutama aikamuoto",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The bridge is being repaired.",
+       "Siltaa korjataan parhaillaan."
+      ],
+      [
+       "A new school will be opened here.",
+       "Tänne avataan uusi koulu."
+      ],
+      [
+       "The door must be closed.",
+       "Ovi on suljettava."
+      ],
+      [
+       "When was this bridge built?",
+       "Milloin tämä silta rakennettiin?"
+      ],
+      [
+       "English is not spoken here.",
+       "Täällä ei puhuta englantia."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jos kuitenkin sanotaan, kuka sen teki, käytetään sanaa *by*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book was written by a teacher.",
+       "Kirjan kirjoitti opettaja."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Minulle sanottiin, minulle annettiin",
+   "b": [
+    {
+     "t": "text",
+     "s": "Suomessa sanotaan ”minulle sanottiin”, eikä kerrota, kuka sanoi. Englannissa ihminen, jolle sanottiin tai annettiin, on subjekti ja aloittaa lauseen:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was told to wait.",
+       "Minun käskettiin odottaa."
+      ],
+      [
+       "We were given two keys.",
+       "Meille annettiin kaksi avainta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jos jotakin varastettiin, lause alkaa esineestä:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "His phone was stolen.",
+       "Häneltä varastettiin puhelin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Joku muu tekee sen minulle",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos ammattilainen tekee työn puolestasi, sano *have* + asia + kolmas muoto:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had my hair cut.",
+       "Leikkautin hiukseni. (kävin kampaajalla)"
+      ],
+      [
+       "We are having the roof repaired.",
+       "Meillä korjataan kattoa. (sen tekee ammattilainen)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*I cut my hair* tarkoittaisi, että leikkasit hiukset itse."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Talo on myyty. (sanalla *have*)",
+       "The house has been sold."
+      ],
+      [
+       "Tämä kirja kirjoitettiin Lontoossa.",
+       "This book was written in London."
+      ],
+      [
+       "Milloin tämä talo rakennettiin?",
+       "When was this house built?"
+      ],
+      [
+       "Täällä puhutaan englantia.",
+       "English is spoken here."
+      ],
+      [
+       "Minun käskettiin tulla.",
+       "I was told to come."
+      ],
+      [
+       "Kirjeen kirjoitti Anna. (sanalla *by*)",
+       "The letter was written by Anna."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan sivun ”Mennyt aika” jälkeen"
+}

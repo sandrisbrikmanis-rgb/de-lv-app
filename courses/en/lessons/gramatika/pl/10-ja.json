@@ -1,0 +1,281 @@
+{
+ "id": "pageIf",
+ "title": "Jeśli i gdyby",
+ "subtitle": "if it rains, if I had time, if I had known",
+ "intro": "Za pomocą *if* podaje się warunek. Forma zależy od tego, czy to może się wydarzyć, czy teraz tak nie jest, czy wtedy tak nie było.",
+ "sections": [
+  {
+   "title": "Trzy rodzaje",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*If it rains, I will stay.*",
+       "Jeśli będzie padać, zostanę.",
+       "to naprawdę może się wydarzyć"
+      ],
+      [
+       "*If I had time, I would come.*",
+       "Gdybym miał czas, przyszedłbym.",
+       "teraz tak nie jest"
+      ],
+      [
+       "*If I had known, I would have come.*",
+       "Gdybym wtedy wiedział, przyszedłbym.",
+       "wtedy tak nie było"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Część z *if* może stać na początku albo na końcu zdania. Przecinek stawia się tylko wtedy, gdy *if* jest na początku."
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "if",
+       "jeśli, gdyby"
+      ],
+      [
+       "unless",
+       "jeśli nie, chyba że"
+      ],
+      [
+       "hurry",
+       "spieszyć się"
+      ],
+      [
+       "catch the bus",
+       "zdążyć na autobus"
+      ],
+      [
+       "late",
+       "późny, późno; *be late* — spóźnić się"
+      ],
+      [
+       "key",
+       "klucz"
+      ],
+      [
+       "find",
+       "znajdować"
+      ],
+      [
+       "win → *won* → *won*",
+       "wygrywać"
+      ],
+      [
+       "know → *knew* → *known*",
+       "wiedzieć, znać"
+      ],
+      [
+       "tell → *told* → *told*",
+       "mówić, powiedzieć (komuś)"
+      ],
+      [
+       "tired",
+       "zmęczony"
+      ],
+      [
+       "sleep",
+       "spać"
+      ],
+      [
+       "happy",
+       "szczęśliwy"
+      ],
+      [
+       "drive",
+       "jechać, prowadzić (samochód)"
+      ],
+      [
+       "wait",
+       "czekać"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "To może się wydarzyć",
+   "b": [
+    {
+     "t": "text",
+     "s": "W części z *if* jest czas teraźniejszy, w drugiej — *will*, *can* lub tryb rozkazujący. Po polsku w obu częściach często jest czas przyszły."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you hurry, you will catch the bus.",
+       "Jeśli się pospieszysz, zdążysz na autobus."
+      ],
+      [
+       "I will call you if I find the key.",
+       "Zadzwonię do ciebie, jeśli znajdę klucz."
+      ],
+      [
+       "If you are tired, go to bed!",
+       "Jeśli jesteś zmęczony, idź spać!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*unless* znaczy już „jeśli nie”, dlatego *not* nie jest potrzebne:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We will be late unless we hurry.",
+       "Spóźnimy się, jeśli się nie pospieszymy."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gdyby…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mowa o teraźniejszości lub przyszłości, ale w części z *if* jest forma przeszła. W drugiej części jest *would* i forma podstawowa."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I had a car, I would drive to work.",
+       "Gdybym miał samochód, jeździłbym nim do pracy."
+      ],
+      [
+       "If I knew, I would tell you.",
+       "Gdybym wiedział, powiedziałbym ci."
+      ],
+      [
+       "What would you do if you won?",
+       "Co byś zrobił, gdybyś wygrał?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Czasownik *be* może mieć tu we wszystkich osobach formę *were*: *if I were, if he were*. W rozmowie usłyszysz też *if I was*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I were you, I would wait.",
+       "Na twoim miejscu bym poczekał."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gdyby wtedy…",
+   "b": [
+    {
+     "t": "text",
+     "s": "To już minęło i nic nie da się zmienić. W części z *if* jest *had* i trzecia forma, w drugiej — *would have* i trzecia forma. Po polsku forma jest zwykle taka sama jak przy teraźniejszości, a czas wynika z sytuacji."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you had asked me, I would have helped you.",
+       "Gdybyś mnie wtedy poprosił, pomógłbym ci."
+      ],
+      [
+       "We would have come if it had not rained.",
+       "Przyszlibyśmy wtedy, gdyby nie padało."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szkoda, że nie…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Za pomocą *I wish* mówi się, że chciałoby się, żeby było inaczej. Po polsku często mówimy wtedy „szkoda, że nie…”. Gdy mowa o teraźniejszości, po tym wyrażeniu stoi forma przeszła, a gdy o tym, co już było, — *had* i trzecia forma:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I wish I had a brother.",
+       "Szkoda, że nie mam brata."
+      ],
+      [
+       "I wish I had stayed at home.",
+       "Szkoda, że nie zostałem w domu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po polsku „by” jest w obu częściach: gdybym wiedział, powiedziałbym. Po angielsku *would* jest tylko w jednej części, i nie jest to część z *if*."
+    },
+    {
+     "t": "text",
+     "s": "*if* to „jeśli”, *when* to „kiedy”: *when he comes* — on na pewno przyjdzie, *if he comes* — może przyjdzie."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jeśli ona przyjdzie, będę szczęśliwy.",
+       "If she comes, I will be happy."
+      ],
+      [
+       "Jeśli jesteś zmęczony, śpij!",
+       "If you are tired, sleep!"
+      ],
+      [
+       "Gdybym miał czas, czytałbym. (teraz)",
+       "If I had time, I would read."
+      ],
+      [
+       "Co byś powiedział?",
+       "What would you say?"
+      ],
+      [
+       "Na twoim miejscu bym nie szedł. (z *if*)",
+       "If I were you, I would not go."
+      ],
+      [
+       "Gdybym wtedy wiedział, przyszedłbym.",
+       "If I had known, I would have come."
+      ],
+      [
+       "Szkoda, że nie mam psa. (z *wish*)",
+       "I wish I had a dog."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po stronach „Przeszłość” i „Mógłbym, chciałbym”"
+}

@@ -1,0 +1,557 @@
+{
+ "id": "pagePast",
+ "title": "Le passé",
+ "subtitle": "I went, I have gone",
+ "intro": "En anglais, on parle du passé surtout avec deux formes : *I went* et *I have gone*. En français, une seule suffit souvent : « je suis parti ».",
+ "sections": [
+  {
+   "title": "Deux formes du passé",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I ate*",
+       "j’ai mangé, je mangeai",
+       "cela a eu lieu et c’est fini : hier, lundi, l’année dernière"
+      ],
+      [
+       "*I have eaten*",
+       "j’ai mangé",
+       "ce qui compte, c’est le résultat actuel ou le fait que cela soit déjà arrivé dans la vie ; on ne dit pas quand"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I ate two apples yesterday.",
+       "Hier, j’ai mangé deux pommes."
+      ],
+      [
+       "I have eaten your apple.",
+       "J’ai mangé ta pomme. (il n’y en a plus)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "yesterday",
+       "hier"
+      ],
+      [
+       "on Monday",
+       "lundi"
+      ],
+      [
+       "last year",
+       "l’année dernière"
+      ],
+      [
+       "ago",
+       "il y a (*two days ago* — il y a deux jours)"
+      ],
+      [
+       "already",
+       "déjà"
+      ],
+      [
+       "yet",
+       "déjà (dans une question), encore (dans une négation)"
+      ],
+      [
+       "just",
+       "à l’instant ; venir de"
+      ],
+      [
+       "ever",
+       "déjà, un jour"
+      ],
+      [
+       "never",
+       "jamais"
+      ],
+      [
+       "lose",
+       "perdre"
+      ],
+      [
+       "homework",
+       "les devoirs"
+      ],
+      [
+       "for ten years",
+       "pendant dix ans, depuis dix ans (cette durée)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I worked* — on ajoute *-ed*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Au passé, on ajoute *-ed* à la plupart des verbes. La forme est la même à toutes les personnes."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "work → *worked*",
+       "travailler"
+      ],
+      [
+       "dance → *danced*",
+       "danser ; il y a déjà un *-e* à la fin, on ajoute seulement *-d*"
+      ],
+      [
+       "study → *studied*",
+       "étudier ; consonne + *-y* devient *-ied*"
+      ],
+      [
+       "play → *played*",
+       "jouer ; il y a une voyelle devant *-y*, donc rien ne change"
+      ],
+      [
+       "chop → *chopped*",
+       "fendre, couper ; dans un mot court, on double souvent la consonne finale"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Prononciation : *worked* (weu:kt), *played* (plèïd). C’est seulement après *t* et *d* qu’on entend une syllabe de plus : *wanted* (WONNtid)."
+    }
+   ]
+  },
+  {
+   "title": "*I went* — les irréguliers",
+   "b": [
+    {
+     "t": "text",
+     "s": "Beaucoup de verbes fréquents ont leur propre forme du passé. Apprends tout de suite les trois formes : la base verbale, le prétérit et le participe passé, qui s’emploie avec *have*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "be → *was / were* → *been*",
+       "être"
+      ],
+      [
+       "go → *went* → *gone*",
+       "aller"
+      ],
+      [
+       "come → *came* → *come*",
+       "venir"
+      ],
+      [
+       "see → *saw* → *seen*",
+       "voir"
+      ],
+      [
+       "eat → *ate* → *eaten*",
+       "manger"
+      ],
+      [
+       "take → *took* → *taken*",
+       "prendre"
+      ],
+      [
+       "give → *gave* → *given*",
+       "donner"
+      ],
+      [
+       "write → *wrote* → *written*",
+       "écrire"
+      ],
+      [
+       "do → *did* → *done*",
+       "faire"
+      ],
+      [
+       "have → *had* → *had*",
+       "avoir"
+      ],
+      [
+       "say → *said* → *said*",
+       "dire"
+      ],
+      [
+       "buy → *bought* → *bought*",
+       "acheter"
+      ],
+      [
+       "lose → *lost* → *lost*",
+       "perdre"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "La prononciation ne suit pas l’orthographe : *said* (sèd), *ate* (èt), *saw* (so:), *bought* (bo:t), *done* (dann), *gone* (gonn), *was* (woz), *were* (weu:)."
+    },
+    {
+     "t": "text",
+     "s": "Ici aussi, le prétérit est le même à toutes les personnes. La seule exception est *be* (être), qui a deux formes, *was* et *were*. Le participe passé est *been*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*work*",
+      "*go*",
+      "*be*"
+     ],
+     "rows": [
+      [
+       "I",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "he / she / it",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "we",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "they",
+       "worked",
+       "went",
+       "were"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Anna bought bread and milk on Monday.",
+       "Lundi, Anna a acheté du pain et du lait."
+      ],
+      [
+       "The boy opened the door and went out.",
+       "Le garçon a ouvert la porte et il est sorti."
+      ],
+      [
+       "Grandfather had a dog.",
+       "Le grand-père avait un chien."
+      ],
+      [
+       "We were at school yesterday.",
+       "Hier, nous étions à l’école."
+      ],
+      [
+       "There was a wolf in the forest.",
+       "Il y avait un loup dans la forêt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "La question et la négation avec *did*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Au présent, on pose la question avec *do* ou *does* ; au passé, avec *did* à toutes les personnes. *did* indique déjà le passé, le verbe reste donc à la base verbale : *Did you go?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you see my brother?",
+       "As-tu vu mon frère ?"
+      ],
+      [
+       "What did he do yesterday?",
+       "Qu’a-t-il fait hier ?"
+      ],
+      [
+       "I did not go to school on Monday.",
+       "Lundi, je ne suis pas allé à l’école."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dans la conversation, *did not* s’abrège en *didn't*. De même, *was not* — *wasn't*, *were not* — *weren't*. Si *who* est le sujet, *did* n’est pas nécessaire : *Who opened the window?* — Qui a ouvert la fenêtre ?"
+    },
+    {
+     "t": "text",
+     "s": "Avec *was* et *were* non plus, on n’emploie pas *did* :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Was Mary at home?",
+       "Mary était-elle à la maison ?"
+      ],
+      [
+       "The children were not in the garden.",
+       "Les enfants n’étaient pas dans le jardin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have eaten* — j’ai mangé",
+   "b": [
+    {
+     "t": "text",
+     "s": "Prends *have* (après *he, she, it* — *has*) et le participe passé. Il n’y a pas de choix entre « avoir » et « être » : c’est toujours *have*. Pour les verbes réguliers, le participe passé est identique au prétérit : *worked*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*have*",
+      "*work*",
+      "*eat*"
+     ],
+     "rows": [
+      [
+       "I",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "he / she / it",
+       "has",
+       "worked",
+       "eaten"
+      ],
+      [
+       "we",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "they",
+       "have",
+       "worked",
+       "eaten"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dans la question, *have* passe devant ; dans la négation, on ajoute *not*. Dans la conversation, on emploie les formes courtes : *I've, he's, haven't, hasn't*."
+    },
+    {
+     "t": "text",
+     "s": "*already, just, never* et *ever* se placent en général devant le participe passé, mais *yet* se met à la fin de la phrase."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you written the letter?",
+       "As-tu écrit la lettre ?"
+      ],
+      [
+       "He has already gone home.",
+       "Il est déjà rentré à la maison."
+      ],
+      [
+       "The children have not done their homework yet.",
+       "Les enfants n’ont pas encore fait leurs devoirs."
+      ],
+      [
+       "I have never seen a wolf.",
+       "Je n’ai jamais vu de loup."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Attention à ces deux phrases qui se ressemblent :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paul has gone to London.",
+       "Paul est parti pour Londres. (il n’est pas ici)"
+      ],
+      [
+       "Paul has been to London.",
+       "Paul est déjà allé à Londres. (et il en est revenu)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Quelle forme choisir ?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Si tu dis ou demandes quand cela a eu lieu (*yesterday, on Monday, last year, two days ago, when?*), dis *I went*. Avec ces mots, on n’emploie pas *I have gone*."
+    },
+    {
+     "t": "text",
+     "s": "On dit aussi *I went* quand on raconte ce qui s’est passé ou comment c’était, et que le récit montre déjà à quel moment : *The boy opened the door and went out.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lost my key yesterday.",
+       "Hier, j’ai perdu ma clé."
+      ],
+      [
+       "I have lost my key.",
+       "J’ai perdu ma clé. (je ne l’ai toujours pas)"
+      ],
+      [
+       "When did you see him?",
+       "Quand l’as-tu vu ?"
+      ],
+      [
+       "Have you ever seen him?",
+       "L’as-tu déjà vu ? (un jour, dans ta vie)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Avec *just, already* et *yet*, l’anglais britannique emploie généralement *have* ; aux États-Unis, on s’en passe souvent :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have just seen Paul.",
+       "Je viens de voir Paul. (forme habituelle en Grande-Bretagne)"
+      ],
+      [
+       "I just saw Paul.",
+       "Je viens de voir Paul. (forme fréquente aux États-Unis)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Attention",
+   "b": [
+    {
+     "t": "text",
+     "s": "*I have seen* ressemble à « j’ai vu », mais ne s’emploie pas de la même façon. En français, on peut dire « je l’ai vu hier » ; en anglais, dès qu’on précise quand, on n’emploie pas *have* :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was in London last year.",
+       "L’année dernière, j’étais à Londres."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Si quelque chose a commencé plus tôt et dure encore, le français emploie le présent, mais l’anglais emploie *have* et le participe passé. Une page à part y est consacrée."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have lived here for ten years.",
+       "J’habite ici depuis dix ans."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduis",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hier, j’ai acheté un livre.",
+       "I bought a book yesterday."
+      ],
+      [
+       "As-tu travaillé hier ?",
+       "Did you work yesterday?"
+      ],
+      [
+       "Lundi, elle n’est pas venue à l’école.",
+       "She did not come to school on Monday."
+      ],
+      [
+       "Où étais-tu hier ?",
+       "Where were you yesterday?"
+      ],
+      [
+       "Nous avons vu un loup il y a deux jours.",
+       "We saw a wolf two days ago."
+      ],
+      [
+       "Je ne suis jamais allé à Londres.",
+       "I have never been to London."
+      ],
+      [
+       "Paul a déjà écrit cette lettre.",
+       "Paul has already written this letter."
+      ],
+      [
+       "Les enfants ont-ils déjà mangé ? (avec *yet*)",
+       "Have the children eaten yet?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Conseillé après la leçon 21"
+}

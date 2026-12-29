@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "De cât timp?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "În română se folosește prezentul: „locuiesc aici de zece ani”. În engleză este nevoie de *have*, pentru că este vorba despre timpul din trecut până în acest moment.",
+ "sections": [
+  {
+   "title": "Din trecut până acum",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dacă ceva a început mai demult și continuă și acum, spune *have* sau *has* și forma a treia."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "Locuim în această casă de cinci ani."
+      ],
+      [
+       "I have known Paul since January.",
+       "Îl cunosc pe Paul din ianuarie."
+      ],
+      [
+       "She has been ill since Monday.",
+       "Ea este bolnavă de luni. (din ziua de luni)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Cu acest sens nu se poate spune *I live here for five years*."
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "cât timp, de cât timp"
+      ],
+      [
+       "for",
+       "de, timp de (o durată)"
+      ],
+      [
+       "since",
+       "de, din, de când (un moment)"
+      ],
+      [
+       "week",
+       "săptămână"
+      ],
+      [
+       "May",
+       "mai"
+      ],
+      [
+       "wait",
+       "a aștepta"
+      ],
+      [
+       "know → *knew* → *known*",
+       "a ști, a cunoaște"
+      ],
+      [
+       "all day",
+       "toată ziua"
+      ],
+      [
+       "hour",
+       "oră"
+      ],
+      [
+       "shop",
+       "magazin"
+      ],
+      [
+       "learn English",
+       "a învăța engleza"
+      ],
+      [
+       "for a long time",
+       "de mult timp, mult timp"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* sau *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + cât timp",
+       "*for two hours* — de două ore, timp de două ore",
+       "ore, zile, ani"
+      ],
+      [
+       "*since* + din ce moment",
+       "*since Monday* — de luni, din ziua de luni",
+       "zi, lună, an, eveniment"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop has been closed for a week.",
+       "Magazinul este închis de o săptămână."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Am această geantă de anul trecut."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "Lui îi place muzica de când era copil."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — o acțiune care continuă",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dacă vrei să subliniezi că acțiunea continuă tot timpul sau tocmai s-a încheiat, spune *have been* sau *has been* și verbul cu *-ing*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "De cât timp aștepți?"
+      ],
+      [
+       "It has been raining all day.",
+       "A plouat toată ziua. (și încă plouă)"
+      ],
+      [
+       "We have been learning English since January.",
+       "Învățăm engleza din ianuarie."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "Ai mâinile murdare. Ai săpat?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Cu *be, know, like* și cu *have* în sensul de „a avea”, această formă de obicei nu se folosește: *I have known him for years.* Cu *live* și *work* sunt bune ambele forme."
+    }
+   ]
+  },
+  {
+   "title": "Mai continuă?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*for* se folosește și la trecutul simplu. Atunci totul s-a terminat deja:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Am locuit doi ani la Londra. (acum nu mai locuiesc acolo)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "Locuiesc la Londra de doi ani. (și acum)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* și *this week* încă nu s-au terminat, de aceea cu ele se folosește adesea *have*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "Azi am scris trei scrisori."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "De cât timp locuiești aici? (fără *-ing*)",
+       "How long have you lived here?"
+      ],
+      [
+       "Paul este bolnav de marți.",
+       "Paul has been ill since Tuesday."
+      ],
+      [
+       "Îl cunosc de cinci ani.",
+       "I have known him for five years."
+      ],
+      [
+       "Aștept de două ore. (cu *-ing*)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Plouă de trei ore.",
+       "It has been raining for three hours."
+      ],
+      [
+       "Avem acest câine din mai.",
+       "We have had this dog since May."
+      ],
+      [
+       "Ea a lucrat doi ani la Londra. (acum nu mai lucrează acolo)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după pagina „Trecutul”"
+}

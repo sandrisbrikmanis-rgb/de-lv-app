@@ -1,0 +1,271 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Verb mit Präposition",
+ "subtitle": "wait for, listen to, afraid of",
+ "intro": "Viele Verben haben eine feste Präposition, und die ist oft eine andere als im Deutschen. Lerne sie zusammen als einen Ausdruck.",
+ "sections": [
+  {
+   "title": "Die häufigsten Verben",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*wait for*",
+       "warten auf"
+      ],
+      [
+       "*listen to*",
+       "hören, zuhören"
+      ],
+      [
+       "*look at*",
+       "ansehen, schauen auf"
+      ],
+      [
+       "*look for*",
+       "suchen"
+      ],
+      [
+       "*look after*",
+       "aufpassen auf"
+      ],
+      [
+       "*ask for*",
+       "bitten um"
+      ],
+      [
+       "*talk to, talk about*",
+       "sprechen mit, sprechen über"
+      ],
+      [
+       "*think about*",
+       "denken an, nachdenken über"
+      ],
+      [
+       "*laugh at*",
+       "lachen über"
+      ],
+      [
+       "*pay for*",
+       "bezahlen (eine Sache)"
+      ],
+      [
+       "*depend on*",
+       "abhängen von"
+      ],
+      [
+       "*belong to*",
+       "gehören (wem?)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We are waiting for the bus.",
+       "Wir warten auf den Bus."
+      ],
+      [
+       "Listen to me!",
+       "Hör mir zu!"
+      ],
+      [
+       "I am looking for my key.",
+       "Ich suche meinen Schlüssel."
+      ],
+      [
+       "Can you look after the children?",
+       "Kannst du auf die Kinder aufpassen?"
+      ],
+      [
+       "It depends on the weather.",
+       "Das hängt vom Wetter ab."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "bus",
+       "der Bus"
+      ],
+      [
+       "weather",
+       "das Wetter"
+      ],
+      [
+       "music",
+       "die Musik"
+      ],
+      [
+       "radio",
+       "das Radio"
+      ],
+      [
+       "marry → *married*",
+       "heiraten"
+      ],
+      [
+       "doctor",
+       "der Arzt"
+      ],
+      [
+       "phone",
+       "das Telefon"
+      ],
+      [
+       "pay → *paid*",
+       "bezahlen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Adjektive",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*afraid of*",
+       "Angst haben vor"
+      ],
+      [
+       "*interested in*",
+       "interessiert an"
+      ],
+      [
+       "*good at*",
+       "gut in"
+      ],
+      [
+       "*proud of*",
+       "stolz auf"
+      ],
+      [
+       "*angry with*",
+       "böse auf"
+      ],
+      [
+       "*married to*",
+       "verheiratet mit"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am afraid of wolves.",
+       "Ich habe Angst vor Wölfen."
+      ],
+      [
+       "Are you interested in music?",
+       "Interessierst du dich für Musik?"
+      ],
+      [
+       "She is angry with me.",
+       "Sie ist böse auf mich."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "In der Frage bleibt die Präposition am Ende",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What are you waiting for?",
+       "Worauf wartest du?"
+      ],
+      [
+       "Who are you talking to?",
+       "Mit wem sprichst du?"
+      ],
+      [
+       "What does it depend on?",
+       "Wovon hängt es ab?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Achtung: Hier steht keine Präposition",
+   "b": [
+    {
+     "t": "text",
+     "s": "Auch nach diesen Verben steht im Englischen keine Präposition: *answer* (antworten auf), *marry* (heiraten), *phone* (anrufen), *enter* (hineingehen in)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Answer the question!",
+       "Beantworte die Frage!"
+      ],
+      [
+       "She married a doctor.",
+       "Sie hat einen Arzt geheiratet."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Für die Ankunft sagt man *arrive at the station, arrive in London*, nicht *arrive to*. *go* und *come* stehen aber mit *to*; Ausnahmen sind *go home, come home*."
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ich warte auf Anna.",
+       "I am waiting for Anna."
+      ],
+      [
+       "Was suchst du?",
+       "What are you looking for?"
+      ],
+      [
+       "Sieh mich an!",
+       "Look at me!"
+      ],
+      [
+       "Er hört Radio. (gerade)",
+       "He is listening to the radio."
+      ],
+      [
+       "Sie hat Angst vor Hunden.",
+       "She is afraid of dogs."
+      ],
+      [
+       "Dieses Haus gehört Paul.",
+       "This house belongs to Paul."
+      ],
+      [
+       "Sie lachen über uns. (mehrere; gerade)",
+       "They are laughing at us."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach Lektion 21"
+}

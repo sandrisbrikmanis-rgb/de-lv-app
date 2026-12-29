@@ -1,0 +1,240 @@
+{
+ "id": "pageReported",
+ "title": "Hasta olduğunu söyledi",
+ "subtitle": "he said he was ill, she asked where I lived",
+ "intro": "Birinin sözünü aktarırken Türkçede “hasta olduğunu söyledi” denir. İngilizcede *said* kelimesinden sonra zaman genellikle bir adım geriye gider: *he said he was ill*.",
+ "sections": [
+  {
+   "title": "Bir adım geriye",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*am, is* → *was*, *are* → *were*",
+       "-dir (olmak)"
+      ],
+      [
+       "*live* → *lived*",
+       "yaşıyor"
+      ],
+      [
+       "*went, have gone* → *had gone*",
+       "gitti"
+      ],
+      [
+       "*will* → *would*",
+       "(gelecek zaman)"
+      ],
+      [
+       "*can* → *could*",
+       "-ebilir, -ebiliyor"
+      ],
+      [
+       "*must, have to* → *had to*",
+       "gerek, zorunda"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He said that he was ill.",
+       "Hasta olduğunu söyledi."
+      ],
+      [
+       "She said she would come.",
+       "Geleceğini söyledi."
+      ],
+      [
+       "Paul said he couldn't swim.",
+       "Paul yüzemediğini söyledi."
+      ],
+      [
+       "They said they had seen a wolf.",
+       "Bir kurt gördüklerini söylediler."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*that* kelimesi (ki) atlanabilir. Ondan önce virgül konmaz."
+    },
+    {
+     "t": "text",
+     "s": "Kişi ve zaman bildiren kelimeler de değişir: *I* → *he* veya *she*, *tomorrow* → *the next day*, *yesterday* → *the day before*."
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "(birine) söylemek"
+      ],
+      [
+       "swim",
+       "yüzmek"
+      ],
+      [
+       "tired",
+       "yorgun"
+      ],
+      [
+       "hungry",
+       "aç"
+      ],
+      [
+       "know",
+       "bilmek"
+      ],
+      [
+       "station",
+       "istasyon"
+      ],
+      [
+       "happy",
+       "mutlu, sevinçli"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Zaman ne zaman değişmez?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Başta şimdiki veya geniş zaman varsa her şey olduğu gibi kalır. Durum hâlâ aynıysa *said* kelimesinden sonra da zaman değişmeyebilir:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He says he is ill.",
+       "Hasta olduğunu söylüyor."
+      ],
+      [
+       "She said she lives in London.",
+       "Londra'da yaşadığını söyledi. (hâlâ yaşıyor)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*say* mi, *tell* mi?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*tell* fiilinden hemen sonra kime söylendiği belirtilir. *say* fiilinden sonra kişi söylenmez ya da *to* ile eklenir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me that he was tired.",
+       "Bana yorgun olduğunu söyledi."
+      ],
+      [
+       "What did she say to you?",
+       "Sana ne söyledi?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nerede … diye sordu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Aktarılan soruda kelime sırası normal cümledeki gibidir: *do, does, did* gerekmez. “-ip -mediği” anlamı *if* ile söylenir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She asked where I lived.",
+       "Nerede yaşadığımı sordu."
+      ],
+      [
+       "He asked if I was hungry.",
+       "Aç olup olmadığımı sordu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kibar sorularda ve *I don't know* ifadesinden sonra da böyledir:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Do you know where the station is?",
+       "İstasyonun nerede olduğunu biliyor musunuz?"
+      ],
+      [
+       "I don't know what he wants.",
+       "Ne istediğini bilmiyorum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bir rica ya da emri aktarıyorsan *ask* veya *tell* ve *to* kullan: *He told me to wait.* — Bana beklememi söyledi."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "O (kadın) mutlu olduğunu söyledi. (*say* ile)",
+       "She said that she was happy."
+      ],
+      [
+       "O (erkek) yardım edeceğini söyledi. (*say* ile)",
+       "He said that he would help."
+      ],
+      [
+       "Ona (erkeğe) vaktim olmadığını söyledim. (*tell* ve *no* ile)",
+       "I told him that I had no time."
+      ],
+      [
+       "Mary hasta olduğunu söylüyor. (*say* ile)",
+       "Mary says that she is ill."
+      ],
+      [
+       "O (kadın) Paul'ün nerede olduğunu sordu.",
+       "She asked where Paul was."
+      ],
+      [
+       "O (erkek) şarkı söyleyip söyleyemediğimi sordu.",
+       "He asked if I could sing."
+      ],
+      [
+       "Onun (erkeğin) nerede yaşadığını biliyor musun?",
+       "Do you know where he lives?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "“Geçmiş zaman” ve “O anda ne oluyordu, eskiden nasıldı” sayfalarından sonra önerilir"
+}

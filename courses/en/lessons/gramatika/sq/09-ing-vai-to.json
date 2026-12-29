@@ -1,0 +1,273 @@
+{
+ "id": "pageIngOrTo",
+ "title": "-ing apo to?",
+ "subtitle": "I enjoy reading, I want to read",
+ "intro": "Në shqip themi “më pëlqen të lexoj” dhe “dua të lexoj”: në të dyja rastet është “të lexoj”. Në anglisht folja e dytë është ose me *to*, ose me *-ing*. Këtë e vendos folja e parë.",
+ "sections": [
+  {
+   "title": "Dy mundësi",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want to read.",
+       "Dua të lexoj."
+      ],
+      [
+       "I enjoy reading.",
+       "Më pëlqen të lexoj."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Cila folje kërkon *to* dhe cila *-ing*, duhet mësuar. Pas *can, must, should, will, would* nuk ka as *to*, as *-ing*: *I can swim.*"
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decide",
+       "vendos (marr vendim)"
+      ],
+      [
+       "hope",
+       "shpresoj"
+      ],
+      [
+       "promise",
+       "premtoj"
+      ],
+      [
+       "need",
+       "kam nevojë, më duhet"
+      ],
+      [
+       "enjoy",
+       "më pëlqen, kënaqem me"
+      ],
+      [
+       "finish",
+       "mbaroj, përfundoj"
+      ],
+      [
+       "stop",
+       "ndërpres, pushoj; ndalem"
+      ],
+      [
+       "mind",
+       "kam kundër, më shqetëson"
+      ],
+      [
+       "remember",
+       "mbaj mend, kujtohem"
+      ],
+      [
+       "forget",
+       "harroj"
+      ],
+      [
+       "without",
+       "pa"
+      ],
+      [
+       "swim",
+       "notoj"
+      ],
+      [
+       "wait",
+       "pres"
+      ],
+      [
+       "soon",
+       "së shpejti"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Me *to*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Me *to* përdoren, për shembull, *want, would like, need, decide, hope, promise, learn*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We decided to stay at home.",
+       "Vendosëm të rrinim në shtëpi."
+      ],
+      [
+       "She promised to write.",
+       "Ajo premtoi të shkruante."
+      ],
+      [
+       "I hope to see you soon.",
+       "Shpresoj të të shoh së shpejti."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Me *-ing*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Me *-ing* përdoren, për shembull, *enjoy, finish, stop* (ndërpres), *mind, keep* (vazhdoj)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you finished eating?",
+       "A ke mbaruar së ngrëni?"
+      ],
+      [
+       "Stop laughing!",
+       "Mos qesh më!"
+      ],
+      [
+       "Would you mind waiting?",
+       "A mund të prisni pak, ju lutem? (fjalë për fjalë: a do të kishit diçka kundër që të prisnit)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pas *like, love, start* dhe *begin* shkojnë të dyja trajtat, dhe kuptimi është pothuajse i njëjtë: *I like reading, I like to read.*"
+    }
+   ]
+  },
+  {
+   "title": "Pas parafjalës — *-ing*",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Thank you for helping me.",
+       "Faleminderit që më ndihmove."
+      ],
+      [
+       "She is good at singing.",
+       "Ajo këndon mirë."
+      ],
+      [
+       "He left without saying a word.",
+       "Ai iku pa thënë asnjë fjalë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Te shprehja *look forward to* (pres me padurim) *to* është parafjalë, prandaj edhe këtu duhet *-ing*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am looking forward to seeing you.",
+       "Mezi pres të të takoj."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Me *-ing* mund edhe të fillosh një fjali, dhe bashkë me *go* kjo trajtë përdoret për notin, blerjet dhe gjëra të tjera që bëhen në kohën e lirë:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Swimming is healthy.",
+       "Noti është i shëndetshëm."
+      ],
+      [
+       "We went swimming yesterday.",
+       "Dje shkuam për not."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes: ndryshon kuptimi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Me *stop, remember* dhe *forget* shkojnë të dyja trajtat, por kuptimi është i ndryshëm. Trajta me *to* lidhet me atë që ende duhet bërë, *-ing* — me atë që ka ndodhur tashmë."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I stopped to read the letter.",
+       "U ndala që të lexoja letrën."
+      ],
+      [
+       "I stopped reading the letter.",
+       "Pushova së lexuari letrën."
+      ],
+      [
+       "Remember to close the window!",
+       "Kujtohu ta mbyllësh dritaren!"
+      ],
+      [
+       "I remember closing the window.",
+       "E mbaj mend që e mbylla dritaren."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dua të fle.",
+       "I want to sleep."
+      ],
+      [
+       "Më pëlqen të këndoj. (me *enjoy*)",
+       "I enjoy singing."
+      ],
+      [
+       "Ajo vendosi të vinte.",
+       "She decided to come."
+      ],
+      [
+       "Ai pushoi së punuari. (me *stop*)",
+       "He stopped working."
+      ],
+      [
+       "Faleminderit që erdhe!",
+       "Thank you for coming!"
+      ],
+      [
+       "Mos harro të shkruash!",
+       "Do not forget to write!"
+      ],
+      [
+       "Po shkojmë për not. (tani)",
+       "We are going swimming."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 21"
+}

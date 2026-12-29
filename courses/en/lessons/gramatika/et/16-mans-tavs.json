@@ -1,0 +1,237 @@
+{
+ "id": "pagePossessive",
+ "title": "Minu, sinu, kelle?",
+ "subtitle": "mine, yours, whose",
+ "intro": "Sõnu *my, your, his* sa juba tunned: need seisavad nimisõna ees. Siin on vormid, mis seisavad üksi: see raamat on minu oma — *mine*.",
+ "sections": [
+  {
+   "title": "*my* või *mine*?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "nimisõnaga",
+      "ilma nimisõnata"
+     ],
+     "rows": [
+      [
+       "*my* book",
+       "*mine*"
+      ],
+      [
+       "*your* book",
+       "*yours*"
+      ],
+      [
+       "*his* book",
+       "*his*"
+      ],
+      [
+       "*her* book",
+       "*hers*"
+      ],
+      [
+       "*our* book",
+       "*ours*"
+      ],
+      [
+       "*their* book",
+       "*theirs*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This book is mine.",
+       "See raamat on minu oma."
+      ],
+      [
+       "Is this key yours?",
+       "Kas see võti on sinu oma?"
+      ],
+      [
+       "Our house is old, but theirs is new.",
+       "Meie maja on vana, aga nende oma on uus."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Üks minu sõber” on inglise keeles *a friend of mine*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A friend of mine lives here.",
+       "Siin elab üks minu sõber."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "own",
+       "enda, päris oma"
+      ],
+      [
+       "end",
+       "lõpp, ots"
+      ],
+      [
+       "wash",
+       "pesema"
+      ],
+      [
+       "sell → *sold*",
+       "müüma"
+      ],
+      [
+       "food",
+       "toit, söök"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelle? Kellele kuulub?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Whose bag is this?",
+       "Kelle kott see on?"
+      ],
+      [
+       "Whose are these shoes?",
+       "Kelle omad need kingad on?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ära aja segi: *whose* on „kelle”, aga *who's* on lühend väljendist *who is* või *who has*. Mõlemat hääldatakse ühtemoodi (huuz)."
+    }
+   ]
+  },
+  {
+   "title": "„Oma” inglise keeles",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eraldi vastet sõnale „oma” ei ole. Öeldakse *my, his, her* … — selle järgi, kes teeb. Kehaosade ja riiete puhul seda sõna tavaliselt ära ei jäeta."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He loves his son.",
+       "Ta armastab oma poega."
+      ],
+      [
+       "I am washing my hands.",
+       "Ma pesen käsi."
+      ],
+      [
+       "I have my own room.",
+       "Mul on päris oma tuba."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*Paul's* või *of*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Inimeste ja loomade puhul lisatakse *'s*. Mitmusele, mille lõpus on juba *-s*, lisatakse ainult ülakoma: *my brother's car* — ühe venna auto, *my brothers' car* — mitme venna auto. Aga: *the children's room* — laste tuba."
+    },
+    {
+     "t": "text",
+     "s": "Asjade ja kohtade puhul öeldakse sageli *of*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We live at the end of the street.",
+       "Me elame tänava lõpus."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu: *its* ja *it's*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*its* ilma ülakomata on „selle, tema, oma”, aga *it's* on lühend väljendist *it is* või *it has*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The dog is eating its food.",
+       "Koer sööb oma toitu."
+      ],
+      [
+       "It's a big dog.",
+       "See on suur koer."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "See kott on minu oma.",
+       "This bag is mine."
+      ],
+      [
+       "Kelle võti see on?",
+       "Whose key is this?"
+      ],
+      [
+       "Kas see koer on sinu oma?",
+       "Is this dog yours?"
+      ],
+      [
+       "See ei ole tema raamat, see on minu oma. (tema = naine)",
+       "It is not her book; it is mine."
+      ],
+      [
+       "Nad müüsid oma maja ära.",
+       "They sold their house."
+      ],
+      [
+       "Paul on üks minu sõber. (sõnaga *mine*)",
+       "Paul is a friend of mine."
+      ],
+      [
+       "Tal on päris oma auto. (naine)",
+       "She has her own car."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 21. õppetundi"
+}

@@ -1,0 +1,285 @@
+{
+ "id": "pageArticles2",
+ "title": "Artikelis: sunkesni atvejai",
+ "subtitle": "go to school, play the piano, in Latvia",
+ "intro": "Pagrindus žinai iš puslapio „Artikeliai“. Čia yra atvejai, kai lengva suklysti.",
+ "sections": [
+  {
+   "title": "Vienas, šis ar apskritai?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pirmą kartą minima su *a*, toliau su *the*, nes tada jau aišku, kuris:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is a dog in the garden. The dog is black.",
+       "Sode yra šuo. Šuo juodas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jei kalbi apie visus apskritai, vartok daugiskaitą be artikelio:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like dogs.",
+       "Man patinka šunys. (visi, apskritai)"
+      ],
+      [
+       "I like the dogs in this picture.",
+       "Man patinka šunys šiame paveikslėlyje. (būtent šie)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Taip pat yra su žodžiais, kurie neturi daugiskaitos: *I like music. I like the music in this film.*"
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hospital",
+       "ligoninė"
+      ],
+      [
+       "piano",
+       "pianinas"
+      ],
+      [
+       "film",
+       "filmas"
+      ],
+      [
+       "same",
+       "tas pats"
+      ],
+      [
+       "sea",
+       "jūra"
+      ],
+      [
+       "the USA",
+       "JAV"
+      ],
+      [
+       "bus",
+       "autobusas"
+      ],
+      [
+       "football",
+       "futbolas"
+      ],
+      [
+       "I am from",
+       "aš esu iš"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mokykla, darbas, lova",
+   "b": [
+    {
+     "t": "text",
+     "s": "Šiuose pasakymuose artikelio nėra:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*go to school, be at school*",
+       "eiti į mokyklą, būti mokykloje"
+      ],
+      [
+       "*go to work, be at work*",
+       "eiti į darbą, būti darbe"
+      ],
+      [
+       "*go to bed, be in bed*",
+       "eiti miegoti, būti lovoje"
+      ],
+      [
+       "*at home, by bus, by car*",
+       "namie, autobusu, automobiliu"
+      ],
+      [
+       "*have breakfast, at night*",
+       "pusryčiauti, naktį"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The children are at school.",
+       "Vaikai yra mokykloje. (mokosi)"
+      ],
+      [
+       "I am waiting in front of the school.",
+       "Aš laukiu priešais mokyklą. (kalbama apie pastatą)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Britų anglų kalboje ligonis yra *in hospital*, Amerikoje — *in the hospital*."
+    }
+   ]
+  },
+  {
+   "title": "Su *the*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*play the piano*",
+       "skambinti pianinu",
+       "bet: *play football*"
+      ],
+      [
+       "*the sun, the moon*",
+       "saulė, mėnulis",
+       "toks yra tik vienas"
+      ],
+      [
+       "*the first, the best, the same*",
+       "pirmas, geriausias, tas pats"
+      ],
+      [
+       "*in the morning, in the evening*",
+       "rytą, vakare",
+       "bet: *at night*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mary plays the piano very well.",
+       "Mary labai gerai skambina pianinu."
+      ],
+      [
+       "We go to the same school.",
+       "Mes einame į tą pačią mokyklą."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Šalys, upės, kalnai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "be artikelio",
+       "*Latvia, London, Lake Geneva, Mount Everest*",
+       "šalys, miestai, ežerai, atskiri kalnai"
+      ],
+      [
+       "su *the*",
+       "*the USA, the UK, the Netherlands*",
+       "šalys, kurių pavadinime yra „valstijos“, „karalystė“ arba daugiskaita"
+      ],
+      [
+       "su *the*",
+       "*the Thames, the Baltic Sea, the Alps*",
+       "upės, jūros, kalnynai"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in the USA.",
+       "Ji dirba JAV."
+      ],
+      [
+       "The Thames is a long river.",
+       "Temzė yra ilga upė."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sušukimai",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *what* arba *such* prieš vieną skaičiuojamąjį daiktavardį reikia *a* arba *an*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What a beautiful day!",
+       "Kokia graži diena!"
+      ],
+      [
+       "It was such a long film!",
+       "Tai buvo toks ilgas filmas!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vaikams patinka katės. (apskritai)",
+       "Children like cats."
+      ],
+      [
+       "Šuo yra sode. (mūsų šuo)",
+       "The dog is in the garden."
+      ],
+      [
+       "Anna yra mokykloje. (mokosi)",
+       "Anna is at school."
+      ],
+      [
+       "Jis skambina pianinu. (moka)",
+       "He plays the piano."
+      ],
+      [
+       "Aš esu iš Latvijos.",
+       "I am from Latvia."
+      ],
+      [
+       "Mes gyvename tame pačiame name.",
+       "We live in the same house."
+      ],
+      [
+       "Koks didelis šuo!",
+       "What a big dog!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 21 pamokos"
+}

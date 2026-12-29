@@ -1,0 +1,267 @@
+{
+ "id": "pageConnectors",
+ "title": "Konjunktiot",
+ "subtitle": "so, although, while, until, so that",
+ "intro": "*and, or, but* ja *because* ovat sinulle jo tuttuja. Tässä on vielä muutama sana, joilla lauseita yhdistetään.",
+ "sections": [
+  {
+   "title": "Miksi ja jostakin huolimatta",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*so*",
+       "joten, siksi"
+      ],
+      [
+       "*because of* + substantiivi",
+       "jonkin takia"
+      ],
+      [
+       "*although*",
+       "vaikka"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It was raining, so we stayed at home.",
+       "Satoi, joten jäimme kotiin."
+      ],
+      [
+       "We stayed at home because of the rain.",
+       "Jäimme kotiin sateen takia."
+      ],
+      [
+       "Although it was raining, we went out.",
+       "Vaikka satoi, menimme ulos."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "stay",
+       "jäädä"
+      ],
+      [
+       "wait",
+       "odottaa"
+      ],
+      [
+       "buy",
+       "ostaa"
+      ],
+      [
+       "wash",
+       "pestä"
+      ],
+      [
+       "understand",
+       "ymmärtää"
+      ],
+      [
+       "tired",
+       "väsynyt"
+      ],
+      [
+       "sleep",
+       "nukkua"
+      ],
+      [
+       "tomorrow",
+       "huomenna"
+      ],
+      [
+       "coffee",
+       "kahvi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Milloin?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*while*",
+       "kun, sillä aikaa kun",
+       "samaan aikaan"
+      ],
+      [
+       "*until*",
+       "kunnes, siihen asti kun",
+       "siihen hetkeen asti"
+      ],
+      [
+       "*as soon as*",
+       "heti kun"
+      ],
+      [
+       "*before*",
+       "ennen kuin"
+      ],
+      [
+       "*after*",
+       "sen jälkeen kun"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Englannissa nämä ovat eri sanoja kuten suomessakin: *while* on ”sillä aikaa kun” ja *until* on ”kunnes”:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait here while I buy the bread!",
+       "Odota täällä, sillä aikaa kun ostan leivän!"
+      ],
+      [
+       "Wait here until I come back!",
+       "Odota täällä, kunnes tulen takaisin!"
+      ],
+      [
+       "Call me as soon as you get home!",
+       "Soita minulle, heti kun olet kotona!"
+      ],
+      [
+       "Wash your hands before you eat!",
+       "Pese kädet, ennen kuin syöt!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Näiden sanojen jälkeen tulevasta ajasta puhutaan preesensissä, ilman sanaa *will*."
+    }
+   ]
+  },
+  {
+   "title": "Jotta",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos tekijä on eri, sano *so that*; sen jälkeen tulee usein *can* tai *could*. Jos tekijä on sama, riittää usein *to*: *I came to help you.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Speak slowly so that I can understand you!",
+       "Puhu hitaasti, jotta ymmärrän sinua!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sekä… että, joko… tai, ei… eikä",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*both … and*",
+       "sekä … että"
+      ],
+      [
+       "*either … or*",
+       "joko … tai"
+      ],
+      [
+       "*neither … nor*",
+       "ei … eikä"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Both Paul and Mary are coming.",
+       "Sekä Paul että Mary tulevat."
+      ],
+      [
+       "You can have either tea or coffee.",
+       "Saat joko teetä tai kahvia."
+      ],
+      [
+       "Neither Paul nor Mary came.",
+       "Ei Paul eikä Mary tullut."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sanoissa *neither … nor* on jo kielto, joten sanaa *not* ei enää tarvita."
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Englannissa ei käytetä samassa lauseessa sanoja *although* ja *but* yhdessä. Myöskään sanoja *because* ja *so* ei käytetä yhdessä. Yksi riittää."
+    },
+    {
+     "t": "text",
+     "s": "Jos lause alkaa sanalla *although, when, while* tai *because*, osat erotetaan pilkulla. Jos tämä sana on keskellä, pilkkua ei tavallisesti panna, vaikka suomessa se tarvitaan."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "En tullut, koska olin sairas.",
+       "I did not come because I was sick."
+      ],
+      [
+       "Hän (mies) oli sairas, joten hän ei tullut.",
+       "He was sick, so he did not come."
+      ],
+      [
+       "Vaikka hän (nainen) oli väsynyt, hän teki työtä.",
+       "Although she was tired, she worked."
+      ],
+      [
+       "Kun minä luin, lapset nukkuivat. (sanalla *while*, molemmissa osissa *-ing*)",
+       "While I was reading, the children were sleeping."
+      ],
+      [
+       "Odota, kunnes tulen!",
+       "Wait until I come!"
+      ],
+      [
+       "Sulje ovi, ennen kuin menet ulos!",
+       "Close the door before you go out!"
+      ],
+      [
+       "Tule joko tänään tai huomenna!",
+       "Come either today or tomorrow!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan sivun ”Mitä silloin tapahtui ja miten oli ennen” jälkeen"
+}

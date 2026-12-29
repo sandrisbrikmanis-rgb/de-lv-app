@@ -1,0 +1,242 @@
+{
+ "id": "pageMustHaveTo",
+ "title": "Þarf, þarf ekki, má ekki",
+ "subtitle": "must, mustn't, don't have to, should",
+ "intro": "*must*, *have to* og *should* þekkir þú nú þegar. Hér er neitunin, þar sem auðvelt er að gera villu, og hvernig talað er um nauðsyn í þátíð og framtíð.",
+ "sections": [
+  {
+   "title": "Stutt yfirlit",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I must*",
+       "ég verð að",
+       "það er eigin skoðun eða regla"
+      ],
+      [
+       "*I have to*",
+       "ég þarf að, ég verð að",
+       "aðrir eða aðstæður krefjast þess; algengara í samtali"
+      ],
+      [
+       "*I should*",
+       "ég ætti að",
+       "ráð"
+      ],
+      [
+       "*you mustn't*",
+       "þú mátt ekki",
+       "bann"
+      ],
+      [
+       "*you don't have to*",
+       "þú þarft ekki að",
+       "óþarfi en leyfilegt"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í *mustn't* er fyrra *t* ekki borið fram: (MAsnt)."
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pay → *paid*",
+       "borga"
+      ],
+      [
+       "wait",
+       "bíða"
+      ],
+      [
+       "sleep",
+       "sofa"
+      ],
+      [
+       "swim",
+       "synda"
+      ],
+      [
+       "true",
+       "sannur"
+      ],
+      [
+       "something",
+       "eitthvað"
+      ],
+      [
+       "so much",
+       "svona mikið"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Má ekki eða þarf ekki?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* og *have to* merkja svipað en í neitun merkja þau alls ekki það sama:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You mustn't open this door.",
+       "Þú mátt ekki opna þessar dyr."
+      ],
+      [
+       "You don't have to open the door.",
+       "Þú þarft ekki að opna dyrnar. (en þú mátt það)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Um bann er líka oft sagt *can't* í samtali. Í breskri ensku má líka segja „þarf ekki“ með *needn't*: *You needn't wait.* — Þú þarft ekki að bíða."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You can't swim here.",
+       "Hér má ekki synda."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Í gær og á morgun",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* hefur enga þátíð. Í þátíð er sagt *had to*, um framtíð *will have to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had to work yesterday.",
+       "Í gær þurfti ég að vinna."
+      ],
+      [
+       "Did you have to pay?",
+       "Þurftir þú að borga?"
+      ],
+      [
+       "You will have to wait.",
+       "Þú munt þurfa að bíða."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í spurningu og neitun þarf *have to* hjálparsögnina *do, does* eða *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Does he have to go?",
+       "Þarf hann að fara?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*should* — ráð",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You should sleep more.",
+       "Þú ættir að sofa meira."
+      ],
+      [
+       "You shouldn't eat so much sugar.",
+       "Þú ættir ekki að borða svona mikinn sykur."
+      ],
+      [
+       "Should I call him?",
+       "Ætti ég að hringja í hann?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hlýtur að vera",
+   "b": [
+    {
+     "t": "text",
+     "s": "Með *must* má líka draga ályktun: „hlýtur að“. Andstæðan er þá *can't*, ekki *mustn't*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He must be ill.",
+       "Hann hlýtur að vera veikur."
+      ],
+      [
+       "That can't be true.",
+       "Þetta getur ekki verið satt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ég þarf að fara heim. (með *have to*)",
+       "I have to go home."
+      ],
+      [
+       "Þú mátt ekki leika þér hér. (með *must*)",
+       "You must not play here."
+      ],
+      [
+       "Hún þarf ekki að vinna. (með *have to*)",
+       "She does not have to work."
+      ],
+      [
+       "Í gær þurftum við að bíða.",
+       "We had to wait yesterday."
+      ],
+      [
+       "Þú ættir að borða eitthvað.",
+       "You should eat something."
+      ],
+      [
+       "Þau hljóta að vera heima. (með *must*)",
+       "They must be at home."
+      ],
+      [
+       "Þarf ég að koma? (með *have to*)",
+       "Do I have to come?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir síðunni „Þátíð“"
+}

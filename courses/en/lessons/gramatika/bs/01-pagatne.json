@@ -1,0 +1,557 @@
+{
+ "id": "pagePast",
+ "title": "Prošlost",
+ "subtitle": "I went, I have gone",
+ "intro": "U engleskom se o prošlosti najčešće govori u dva oblika: *I went* i *I have gone*. U bosanskom je obično dovoljan jedan: „otišao sam“.",
+ "sections": [
+  {
+   "title": "Dva oblika za prošlost",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I ate*",
+       "jeo sam, pojeo sam",
+       "dogodilo se i završilo: jučer, u ponedjeljak, prošle godine"
+      ],
+      [
+       "*I have eaten*",
+       "već sam pojeo; jeo sam (nekad u životu)",
+       "važan je rezultat sada ili to da li se nešto u životu uopće dogodilo; kada se dogodilo, ne kaže se"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I ate two apples yesterday.",
+       "Jučer sam pojeo dvije jabuke."
+      ],
+      [
+       "I have eaten your apple.",
+       "Pojeo sam tvoju jabuku. (više je nema)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "yesterday",
+       "jučer"
+      ],
+      [
+       "on Monday",
+       "u ponedjeljak"
+      ],
+      [
+       "last year",
+       "prošle godine"
+      ],
+      [
+       "ago",
+       "prije (*two days ago* — prije dva dana)"
+      ],
+      [
+       "already",
+       "već"
+      ],
+      [
+       "yet",
+       "već (u pitanju), još (u negaciji)"
+      ],
+      [
+       "just",
+       "upravo, tek što"
+      ],
+      [
+       "ever",
+       "ikad, nekad"
+      ],
+      [
+       "never",
+       "nikad"
+      ],
+      [
+       "lose",
+       "izgubiti"
+      ],
+      [
+       "homework",
+       "domaća zadaća"
+      ],
+      [
+       "for ten years",
+       "deset godina (toliko dugo)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I worked* — dodaje se *-ed*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Većini glagola se u prošlosti dodaje *-ed*. Oblik je isti za sva lica."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "work → *worked*",
+       "raditi"
+      ],
+      [
+       "dance → *danced*",
+       "plesati; *-e* na kraju već postoji, dodaje se samo *-d*"
+      ],
+      [
+       "study → *studied*",
+       "učiti; suglasnik + *-y* prelazi u *-ied*"
+      ],
+      [
+       "play → *played*",
+       "igrati (se); ispred *-y* je samoglasnik, zato se ništa ne mijenja"
+      ],
+      [
+       "chop → *chopped*",
+       "cijepati, sjeći; u kratkoj riječi krajnji suglasnik se često piše dvaput"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Izgovor: *worked* (we:kt), *played* (plejd). Samo iza *t* i *d* čuje se još jedan slog: *wanted* (WONtid)."
+    }
+   ]
+  },
+  {
+   "title": "*I went* — nepravilni glagoli",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mnogi česti glagoli imaju poseban oblik za prošlost. Uči odmah tri oblika: osnovni oblik, oblik za prošlost i treći oblik, koji se koristi uz *have*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "be → *was / were* → *been*",
+       "biti"
+      ],
+      [
+       "go → *went* → *gone*",
+       "ići, voziti se"
+      ],
+      [
+       "come → *came* → *come*",
+       "doći, dolaziti"
+      ],
+      [
+       "see → *saw* → *seen*",
+       "vidjeti"
+      ],
+      [
+       "eat → *ate* → *eaten*",
+       "jesti"
+      ],
+      [
+       "take → *took* → *taken*",
+       "uzeti"
+      ],
+      [
+       "give → *gave* → *given*",
+       "dati"
+      ],
+      [
+       "write → *wrote* → *written*",
+       "pisati"
+      ],
+      [
+       "do → *did* → *done*",
+       "raditi, činiti"
+      ],
+      [
+       "have → *had* → *had*",
+       "imati"
+      ],
+      [
+       "say → *said* → *said*",
+       "reći"
+      ],
+      [
+       "buy → *bought* → *bought*",
+       "kupiti"
+      ],
+      [
+       "lose → *lost* → *lost*",
+       "izgubiti"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Izgovaraju se drugačije nego što se pišu: *said* (sed), *ate* (et), *saw* (so:), *bought* (bo:t), *done* (dan), *gone* (gon), *was* (woz), *were* (we:)."
+    },
+    {
+     "t": "text",
+     "s": "I ovdje je oblik za prošlost isti za sva lica. Izuzetak je samo *be* (biti): ima dva oblika, *was* i *were*. Treći oblik je *been*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*work*",
+      "*go*",
+      "*be*"
+     ],
+     "rows": [
+      [
+       "I",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "he / she / it",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "we",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "they",
+       "worked",
+       "went",
+       "were"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Anna bought bread and milk on Monday.",
+       "Anna je u ponedjeljak kupila hljeb i mlijeko."
+      ],
+      [
+       "The boy opened the door and went out.",
+       "Dječak je otvorio vrata i izašao."
+      ],
+      [
+       "Grandfather had a dog.",
+       "Djed je imao psa."
+      ],
+      [
+       "We were at school yesterday.",
+       "Jučer smo bili u školi."
+      ],
+      [
+       "There was a wolf in the forest.",
+       "U šumi je bio vuk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pitanje i negacija sa *did*",
+   "b": [
+    {
+     "t": "text",
+     "s": "U prezentu se pita sa *do* ili *does*, a u prošlosti za sva lica sa *did*. *did* već pokazuje prošlost, zato glagol ostaje u osnovnom obliku: *Did you go?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you see my brother?",
+       "Jesi li vidio mog brata?"
+      ],
+      [
+       "What did he do yesterday?",
+       "Šta je on radio jučer?"
+      ],
+      [
+       "I did not go to school on Monday.",
+       "U ponedjeljak nisam išao u školu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U razgovoru se *did not* kaže kratko: *didn't*. Isto tako *was not* — *wasn't*, *were not* — *weren't*. Ako *who* znači „ko?“, *did* nije potrebno: *Who opened the window?* — Ko je otvorio prozor?"
+    },
+    {
+     "t": "text",
+     "s": "Ni uz *was* i *were* nije potrebno *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Was Mary at home?",
+       "Je li Mary bila kod kuće?"
+      ],
+      [
+       "The children were not in the garden.",
+       "Djeca nisu bila u bašti."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have eaten* — već sam pojeo",
+   "b": [
+    {
+     "t": "text",
+     "s": "Uzmi *have* (iza *he, she, it* — *has*) i treći oblik. Kod pravilnih glagola treći oblik je isti kao oblik za prošlost: *worked*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*have*",
+      "*work*",
+      "*eat*"
+     ],
+     "rows": [
+      [
+       "I",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "he / she / it",
+       "has",
+       "worked",
+       "eaten"
+      ],
+      [
+       "we",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "they",
+       "have",
+       "worked",
+       "eaten"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U pitanju *have* dolazi na početak, a u negaciji se dodaje *not*. U razgovoru se kaže kratko: *I've, he's, haven't, hasn't*."
+    },
+    {
+     "t": "text",
+     "s": "*already, just, never* i *ever* obično stoje ispred trećeg oblika, a *yet* na kraju rečenice."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you written the letter?",
+       "Jesi li napisao pismo?"
+      ],
+      [
+       "He has already gone home.",
+       "On je već otišao kući."
+      ],
+      [
+       "The children have not done their homework yet.",
+       "Djeca još nisu uradila domaću zadaću."
+      ],
+      [
+       "I have never seen a wolf.",
+       "Nikad nisam vidio vuka."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pazi na dvije slične rečenice:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paul has gone to London.",
+       "Paul je otišao u London. (nije ovdje)"
+      ],
+      [
+       "Paul has been to London.",
+       "Paul je bio u Londonu. (i vratio se)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Koji oblik odabrati?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ako kažeš ili pitaš kada se to dogodilo (*yesterday, on Monday, last year, two days ago, when?*), reci *I went*. Uz ove riječi se *I have gone* ne koristi."
+    },
+    {
+     "t": "text",
+     "s": "*I went* se kaže i kad pričaš šta se tada dogodilo ili kako je bilo, a vrijeme je jasno iz priče: *The boy opened the door and went out.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lost my key yesterday.",
+       "Jučer sam izgubio ključ."
+      ],
+      [
+       "I have lost my key.",
+       "Izgubio sam ključ. (još ga nema)"
+      ],
+      [
+       "When did you see him?",
+       "Kad si ga vidio?"
+      ],
+      [
+       "Have you ever seen him?",
+       "Jesi li ga ikad vidio?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Uz *just, already* i *yet* u britanskom engleskom obično se koristi *have*, a u Americi se često kaže i bez njega:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have just seen Paul.",
+       "Upravo sam vidio Paula. (tako se obično kaže u Velikoj Britaniji)"
+      ],
+      [
+       "I just saw Paul.",
+       "Upravo sam vidio Paula. (tako se često kaže u Americi)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "U bosanskom je oblik isti u „bio sam u Londonu“ i „prošle godine sam bio u Londonu“. U engleskom godina već kaže kada, zato se *have* ne koristi:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was in London last year.",
+       "Prošle godine sam bio u Londonu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ako je nešto počelo ranije i još traje, u bosanskom je prezent, a u engleskom *have* i treći oblik. O tome govori posebna stranica."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have lived here for ten years.",
+       "Živim ovdje već deset godina."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jučer sam kupio knjigu.",
+       "I bought a book yesterday."
+      ],
+      [
+       "Jesi li jučer radio?",
+       "Did you work yesterday?"
+      ],
+      [
+       "Ona u ponedjeljak nije došla u školu.",
+       "She did not come to school on Monday."
+      ],
+      [
+       "Gdje si bio jučer?",
+       "Where were you yesterday?"
+      ],
+      [
+       "Vidjeli smo vuka prije dva dana.",
+       "We saw a wolf two days ago."
+      ],
+      [
+       "Nikad nisam bio u Londonu.",
+       "I have never been to London."
+      ],
+      [
+       "Paul je već napisao ovo pismo.",
+       "Paul has already written this letter."
+      ],
+      [
+       "Jesu li djeca već jela? (sa *yet*)",
+       "Have the children eaten yet?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon 21. lekcije"
+}

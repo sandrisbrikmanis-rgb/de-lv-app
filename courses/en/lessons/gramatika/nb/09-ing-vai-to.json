@@ -1,0 +1,273 @@
+{
+ "id": "pageIngOrTo",
+ "title": "-ing eller to?",
+ "subtitle": "I enjoy reading, I want to read",
+ "intro": "På norsk sier man «jeg liker å lese» og «jeg vil lese»: Begge steder står det «lese». På engelsk får det andre verbet enten *to* eller *-ing*. Det er det første verbet som bestemmer.",
+ "sections": [
+  {
+   "title": "To muligheter",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want to read.",
+       "Jeg vil lese."
+      ],
+      [
+       "I enjoy reading.",
+       "Jeg liker å lese."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Hvilket verb som krever hva, må man lære. Etter *can, must, should, will, would* står det verken *to* eller *-ing*: *I can swim.*"
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decide",
+       "å bestemme seg for"
+      ],
+      [
+       "hope",
+       "å håpe"
+      ],
+      [
+       "promise",
+       "å love"
+      ],
+      [
+       "need",
+       "å trenge, å måtte"
+      ],
+      [
+       "enjoy",
+       "å like, å nyte"
+      ],
+      [
+       "finish",
+       "å bli ferdig med, å avslutte"
+      ],
+      [
+       "stop",
+       "å slutte; å stoppe"
+      ],
+      [
+       "mind",
+       "å ha noe imot"
+      ],
+      [
+       "remember",
+       "å huske"
+      ],
+      [
+       "forget",
+       "å glemme"
+      ],
+      [
+       "without",
+       "uten"
+      ],
+      [
+       "swim",
+       "å svømme"
+      ],
+      [
+       "wait",
+       "å vente"
+      ],
+      [
+       "soon",
+       "snart"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Med *to*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*to* bruker man for eksempel etter *want, would like, need, decide, hope, promise, learn*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We decided to stay at home.",
+       "Vi bestemte oss for å bli hjemme."
+      ],
+      [
+       "She promised to write.",
+       "Hun lovet å skrive."
+      ],
+      [
+       "I hope to see you soon.",
+       "Jeg håper å se deg snart."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Med *-ing*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-ing* bruker man for eksempel etter *enjoy, finish, stop* (å slutte), *mind, keep* (å fortsette)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you finished eating?",
+       "Er du ferdig med å spise?"
+      ],
+      [
+       "Stop laughing!",
+       "Slutt å le!"
+      ],
+      [
+       "Would you mind waiting?",
+       "Kunne du være så snill å vente? (ordrett: Ville du ha noe imot å vente?)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Etter *like, love, start* og *begin* passer begge formene, og betydningen er nesten den samme: *I like reading, I like to read.*"
+    }
+   ]
+  },
+  {
+   "title": "Etter preposisjon — *-ing*",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Thank you for helping me.",
+       "Takk for at du hjalp meg."
+      ],
+      [
+       "She is good at singing.",
+       "Hun er flink til å synge."
+      ],
+      [
+       "He left without saying a word.",
+       "Han gikk uten å si et ord."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I uttrykket *look forward to* (å glede seg til) er *to* en preposisjon, derfor må man ha *-ing* også her:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am looking forward to seeing you.",
+       "Jeg gleder meg til å se deg."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Man kan også begynne en setning med *-ing*, og med *go* forteller man på denne måten om svømming, shopping og annet man gjør i fritiden:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Swimming is healthy.",
+       "Det er sunt å svømme."
+      ],
+      [
+       "We went swimming yesterday.",
+       "I går dro vi og svømte."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på: Betydningen endres",
+   "b": [
+    {
+     "t": "text",
+     "s": "Med *stop, remember* og *forget* passer begge formene, men betydningen er en annen. Formen med *to* gjelder det som ennå skal gjøres, *-ing* det som allerede har skjedd."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I stopped to read the letter.",
+       "Jeg stoppet for å lese brevet."
+      ],
+      [
+       "I stopped reading the letter.",
+       "Jeg sluttet å lese brevet."
+      ],
+      [
+       "Remember to close the window!",
+       "Husk å lukke vinduet!"
+      ],
+      [
+       "I remember closing the window.",
+       "Jeg husker at jeg lukket vinduet."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jeg vil sove.",
+       "I want to sleep."
+      ],
+      [
+       "Jeg liker å synge. (med *enjoy*)",
+       "I enjoy singing."
+      ],
+      [
+       "Hun bestemte seg for å komme.",
+       "She decided to come."
+      ],
+      [
+       "Han sluttet å arbeide. (med *stop*)",
+       "He stopped working."
+      ],
+      [
+       "Takk for at du kom!",
+       "Thank you for coming!"
+      ],
+      [
+       "Ikke glem å skrive!",
+       "Do not forget to write!"
+      ],
+      [
+       "Vi drar og svømmer. (nå, med *go*)",
+       "We are going swimming."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter leksjon 21"
+}

@@ -1,0 +1,237 @@
+{
+ "id": "pagePossessive",
+ "title": "Minn, þinn, hver á?",
+ "subtitle": "mine, yours, whose",
+ "intro": "*my, your, his* þekkir þú nú þegar: þau standa á undan nafnorði. Hér eru myndirnar sem standa einar: þessi bók er mín — *mine*.",
+ "sections": [
+  {
+   "title": "*my* eða *mine*?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "með nafnorði",
+      "án nafnorðs"
+     ],
+     "rows": [
+      [
+       "*my* book",
+       "*mine*"
+      ],
+      [
+       "*your* book",
+       "*yours*"
+      ],
+      [
+       "*his* book",
+       "*his*"
+      ],
+      [
+       "*her* book",
+       "*hers*"
+      ],
+      [
+       "*our* book",
+       "*ours*"
+      ],
+      [
+       "*their* book",
+       "*theirs*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This book is mine.",
+       "Þessi bók er mín."
+      ],
+      [
+       "Is this key yours?",
+       "Er þessi lykill þinn?"
+      ],
+      [
+       "Our house is old, but theirs is new.",
+       "Húsið okkar er gamalt en þeirra er nýtt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Vinur minn“ (einn af fleiri) er *a friend of mine* á ensku:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A friend of mine lives here.",
+       "Vinur minn býr hér."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "own",
+       "eigin"
+      ],
+      [
+       "end",
+       "endi, lok"
+      ],
+      [
+       "wash",
+       "þvo"
+      ],
+      [
+       "sell → *sold*",
+       "selja"
+      ],
+      [
+       "food",
+       "matur, fóður"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hver á þetta?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Whose bag is this?",
+       "Hver á þessa tösku?"
+      ],
+      [
+       "Whose are these shoes?",
+       "Hver á þessa skó?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ekki rugla saman: *whose* spyr um eiganda en *who's* er stutt mynd af *who is* eða *who has*. Bæði eru borin fram eins (hú:z)."
+    }
+   ]
+  },
+  {
+   "title": "„Sinn“ á ensku",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sérstakt orð fyrir „sinn“ er ekki til. Sagt er *my, his, her* … eftir því hver gerandinn er. Þess vegna getur *his son* bæði verið „sonur sinn“ og „sonur hans“. Með líkamshlutum og fötum er þessu orði yfirleitt ekki sleppt."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He loves his son.",
+       "Hann elskar son sinn."
+      ],
+      [
+       "I am washing my hands.",
+       "Ég er að þvo mér um hendurnar."
+      ],
+      [
+       "I have my own room.",
+       "Ég er með mitt eigið herbergi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*Paul's* eða *of*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Með fólki og dýrum er *'s* bætt við. Ef fleirtalan endar þegar á *-s* er aðeins bætt við úrfellingarmerki: *my brother's car* — einn bróðir, *my brothers' car* — fleiri bræður. En: *the children's room* — herbergi barnanna."
+    },
+    {
+     "t": "text",
+     "s": "Um hluti og staði er oft sagt *of*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We live at the end of the street.",
+       "Við búum við enda götunnar."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu: *its* og *it's*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*its* án úrfellingarmerkis er „þess, hans, hennar, sinn“ en *it's* er stutt mynd af *it is* eða *it has*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The dog is eating its food.",
+       "Hundurinn er að éta matinn sinn."
+      ],
+      [
+       "It's a big dog.",
+       "Þetta er stór hundur."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Þessi taska er mín.",
+       "This bag is mine."
+      ],
+      [
+       "Hver á þennan lykil? (*whose* + nafnorð)",
+       "Whose key is this?"
+      ],
+      [
+       "Er þessi hundur þinn?",
+       "Is this dog yours?"
+      ],
+      [
+       "Þetta er ekki bókin hennar, hún er mín.",
+       "It is not her book; it is mine."
+      ],
+      [
+       "Þau seldu húsið sitt.",
+       "They sold their house."
+      ],
+      [
+       "Paul er vinur minn. (einn af fleiri, með *of*)",
+       "Paul is a friend of mine."
+      ],
+      [
+       "Hún á sinn eigin bíl.",
+       "She has her own car."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 21. kennslustund"
+}

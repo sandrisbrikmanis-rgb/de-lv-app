@@ -1,0 +1,358 @@
+{
+ "id": "pagePastMore",
+ "title": "Mis parajasti toimus ja kuidas oli varem",
+ "subtitle": "I was reading, I used to live, he had gone",
+ "intro": "Jutustamiseks ainult vormist *I went* ei piisa. Siin õpid ütlema, mis parajasti toimus, kuidas oli varem ja mis oli juba enne seda juhtunud.",
+ "sections": [
+  {
+   "title": "Kolm uut vormi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I was reading*",
+       "ma lugesin (parajasti)",
+       "tegevus oli sel hetkel veel pooleli"
+      ],
+      [
+       "*I used to live*",
+       "ma elasin varem",
+       "nii oli varem, nüüd enam ei ole"
+      ],
+      [
+       "*he had gone*",
+       "ta oli läinud",
+       "see toimus veel enne teist sündmust"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when he came.",
+       "Ma lugesin, kui ta tuli."
+      ],
+      [
+       "I used to live in London.",
+       "Varem elasin ma Londonis."
+      ],
+      [
+       "When I came home, he had already gone.",
+       "Kui ma koju tulin, oli ta juba läinud."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "when",
+       "kui, siis kui"
+      ],
+      [
+       "while",
+       "samal ajal kui, sel ajal kui"
+      ],
+      [
+       "before",
+       "varem, enne seda"
+      ],
+      [
+       "yesterday evening",
+       "eile õhtul"
+      ],
+      [
+       "ring → *rang* → *rung*",
+       "helisema, helistama"
+      ],
+      [
+       "fall → *fell* → *fallen*",
+       "kukkuma"
+      ],
+      [
+       "leave → *left* → *left*",
+       "ära minema, ära sõitma, väljuma"
+      ],
+      [
+       "know → *knew* → *known*",
+       "teadma, tundma"
+      ],
+      [
+       "hungry",
+       "näljane"
+      ],
+      [
+       "tired",
+       "väsinud"
+      ],
+      [
+       "sleep → *slept* → *slept*",
+       "magama"
+      ],
+      [
+       "train",
+       "rong"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I was reading* — tegevus oli pooleli",
+   "b": [
+    {
+     "t": "text",
+     "s": "Võta *was* või *were* ja tegusõna lõpuga *-ing*. See on seesama vorm mis *I am reading*, ainult minevikus."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*be*",
+      "*read*",
+      "*play*"
+     ],
+     "rows": [
+      [
+       "I",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "he / she / it",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "we",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "they",
+       "were",
+       "reading",
+       "playing"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What were you doing yesterday evening?",
+       "Mida sa eile õhtul tegid?"
+      ],
+      [
+       "It was raining and we were sitting at home.",
+       "Sadas vihma ja me istusime kodus."
+      ],
+      [
+       "The children were not sleeping.",
+       "Lapsed ei maganud."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ühes lauses on sageli kaks vormi: *I was reading* näitab, mis oli pooleli, aga *he came* seda, mis samal ajal juhtus."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The phone rang while we were eating.",
+       "Sel ajal kui me sõime, helises telefon."
+      ],
+      [
+       "Paul was climbing a tree when he fell.",
+       "Paul ronis puu otsa, kui ta alla kukkus."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sõnadega *know, like, want* ja sõnaga *have*, kui see tähendab „mul on”, vormi lõpuga *-ing* tavaliselt ei kasutata:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I knew him well.",
+       "Ma tundsin teda hästi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I used to live* — varem, nüüd enam mitte",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ütle *used to* (juust tu) ja põhivorm. See vorm räägib, kuidas kunagi oli või mida oli kombeks teha."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Grandmother used to sing in the evening.",
+       "Varem laulis vanaema õhtuti."
+      ],
+      [
+       "There used to be a mill here.",
+       "Varem oli siin veski."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sõna *did* järel kirjutatakse *use to*, ilma lõputa *-d*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you use to play here?",
+       "Kas sa varem mängisid siin?"
+      ],
+      [
+       "I didn't use to like soup.",
+       "Varem supp mulle ei maitsenud."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Oleviku jaoks sellist vormi ei ole. Selle kohta, mida sa praegu tavaliselt teed, ütle *I usually read*."
+    }
+   ]
+  },
+  {
+   "title": "*he had gone* — veel varem",
+   "b": [
+    {
+     "t": "text",
+     "s": "Võta *had* ja kolmas vorm; see on kõigil isikutel ühesugune. Seda vormi on vaja siis, kui räägid minevikust ja tahad näidata, et miski oli juhtunud veel enne seda. Nagu eesti keeles: „ta oli läinud”. Lühidalt öeldakse *I'd, he'd*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The train had already left when we came to the station.",
+       "Kui me jaama jõudsime, oli rong juba läinud."
+      ],
+      [
+       "I was hungry because I had not eaten.",
+       "Mul oli kõht tühi, sest ma ei olnud söönud."
+      ],
+      [
+       "She had never seen a wolf before.",
+       "Ta ei olnud varem kunagi hunti näinud."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kui jutustad sündmustest järjekorras, piisab lihtminevikust:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He opened the door, went in and sat down.",
+       "Ta avas ukse, läks sisse ja istus maha."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eesti „ma lugesin” võib tähendada nii „lugesin parajasti” kui ka „lugesin eile, ja see lõppes”. Inglise keeles tuleb valida:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when you called.",
+       "Ma lugesin, kui sa helistasid."
+      ],
+      [
+       "I read that book last year.",
+       "Eelmisel aastal lugesin ma selle raamatu läbi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mineviku vorm *read* kirjutatakse samamoodi nagu põhivorm, aga hääldatakse (red)."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mida sa tegid, kui ma tulin? (parajasti)",
+       "What were you doing when I came?"
+      ],
+      [
+       "Me sõime, kui Anna tuli. (parajasti)",
+       "We were eating when Anna came."
+      ],
+      [
+       "Mary ei maganud, ta luges. (parajasti)",
+       "Mary was not sleeping; she was reading."
+      ],
+      [
+       "Varem oli mul koer. (sõnadega *used to*)",
+       "I used to have a dog."
+      ],
+      [
+       "Varem elas Paul siin. (sõnadega *used to*)",
+       "Paul used to live here."
+      ],
+      [
+       "Ma olin väsinud, sest ma ei olnud maganud.",
+       "I was tired because I had not slept."
+      ],
+      [
+       "Nad olid juba läinud. (sõnaga *go*)",
+       "They had already gone."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast lehte „Minevik”"
+}

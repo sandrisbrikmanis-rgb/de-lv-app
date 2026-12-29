@@ -1,0 +1,242 @@
+{
+ "id": "pageMustHaveTo",
+ "title": "Mora, ne mora, ne smije",
+ "subtitle": "must, mustn't, don't have to, should",
+ "intro": "*must*, *have to* i *should* već znaš. Ovdje je negacija, u kojoj je lako pogriješiti, i to kako o obvezi govoriti u prošlosti i budućnosti.",
+ "sections": [
+  {
+   "title": "Kratak pregled",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I must*",
+       "moram",
+       "sam tako smatram ili je takvo pravilo"
+      ],
+      [
+       "*I have to*",
+       "moram",
+       "to traže drugi ili okolnosti; češće u razgovoru"
+      ],
+      [
+       "*I should*",
+       "trebao bih",
+       "savjet"
+      ],
+      [
+       "*you mustn't*",
+       "ne smiješ",
+       "zabrana"
+      ],
+      [
+       "*you don't have to*",
+       "ne moraš",
+       "nije potrebno, ali je dopušteno"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U riječi *mustn't* prvo se *t* ne izgovara: (MAsnt)."
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pay → *paid*",
+       "platiti"
+      ],
+      [
+       "wait",
+       "čekati"
+      ],
+      [
+       "sleep",
+       "spavati"
+      ],
+      [
+       "swim",
+       "plivati"
+      ],
+      [
+       "true",
+       "istinit"
+      ],
+      [
+       "something",
+       "nešto"
+      ],
+      [
+       "so much",
+       "toliko (mnogo)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ne smijem ili ne moram?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po značenju su *must* i *have to* slični, ali u negaciji znače nešto sasvim različito:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You mustn't open this door.",
+       "Ne smiješ otvoriti ova vrata."
+      ],
+      [
+       "You don't have to open the door.",
+       "Ne moraš otvoriti vrata. (ali možeš)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Za zabranu se u razgovoru često kaže i *can't*. U britanskom se engleskom „ne moraš” može reći i s *needn't*: *You needn't wait.* — Ne moraš čekati."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You can't swim here.",
+       "Ovdje se ne smije plivati."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jučer i sutra",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* nema oblik za prošlost. U prošlosti se kaže *had to*, a u budućnosti *will have to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had to work yesterday.",
+       "Jučer sam morao raditi."
+      ],
+      [
+       "Did you have to pay?",
+       "Jesi li morao platiti?"
+      ],
+      [
+       "You will have to wait.",
+       "Morat ćeš pričekati."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U pitanju i negaciji uz *have to* treba *do, does* ili *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Does he have to go?",
+       "Mora li on ići?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*should* — savjet",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You should sleep more.",
+       "Trebao bi više spavati."
+      ],
+      [
+       "You shouldn't eat so much sugar.",
+       "Ne bi trebao jesti toliko šećera."
+      ],
+      [
+       "Should I call him?",
+       "Trebam li ga nazvati?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sigurno, vjerojatno",
+   "b": [
+    {
+     "t": "text",
+     "s": "S *must* se može i zaključivati: „sigurno, bit će da”. Suprotno je tada *can't*, a ne *mustn't*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He must be ill.",
+       "Sigurno je bolestan."
+      ],
+      [
+       "That can't be true.",
+       "To ne može biti istina."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Moram ići kući. (s *have to*)",
+       "I have to go home."
+      ],
+      [
+       "Ne smiješ se ovdje igrati. (s *must*)",
+       "You must not play here."
+      ],
+      [
+       "Ona ne mora raditi. (s *have to*)",
+       "She does not have to work."
+      ],
+      [
+       "Jučer smo morali čekati.",
+       "We had to wait yesterday."
+      ],
+      [
+       "Trebao bi nešto pojesti.",
+       "You should eat something."
+      ],
+      [
+       "Sigurno su kod kuće. (s *must*)",
+       "They must be at home."
+      ],
+      [
+       "Moram li doći? (s *have to*)",
+       "Do I have to come?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon stranice „Prošlost”"
+}

@@ -1,0 +1,240 @@
+{
+ "id": "pageReported",
+ "title": "Powiedział, że…",
+ "subtitle": "he said he was sick, she asked where I lived",
+ "intro": "Kiedy powtarzasz czyjeś słowa, po polsku czas się nie zmienia: powiedział, że jest chory. Po angielsku po *said* czas zwykle cofa się o krok: *he said he was sick*.",
+ "sections": [
+  {
+   "title": "Krok wstecz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*am, is* → *was*, *are* → *were*",
+       "jest, są"
+      ],
+      [
+       "*live* → *lived*",
+       "mieszka"
+      ],
+      [
+       "*went, have gone* → *had gone*",
+       "poszedł"
+      ],
+      [
+       "*will* → *would*",
+       "(przyszłość)"
+      ],
+      [
+       "*can* → *could*",
+       "może, umie"
+      ],
+      [
+       "*must, have to* → *had to*",
+       "musi"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He said that he was sick.",
+       "Powiedział, że jest chory."
+      ],
+      [
+       "She said she would come.",
+       "Powiedziała, że przyjdzie."
+      ],
+      [
+       "Paul said he couldn't swim.",
+       "Paul powiedział, że nie umie pływać."
+      ],
+      [
+       "They said they had seen a wolf.",
+       "Powiedzieli, że widzieli wilka."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Słowo *that* (że) można opuścić. Przecinka się przed nim nie stawia."
+    },
+    {
+     "t": "text",
+     "s": "Zmienia się też osoba i określenia czasu: *I* → *he* lub *she*, *tomorrow* → *the next day*, *yesterday* → *the day before*."
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "mówić, powiedzieć (komuś)"
+      ],
+      [
+       "swim",
+       "pływać"
+      ],
+      [
+       "tired",
+       "zmęczony"
+      ],
+      [
+       "hungry",
+       "głodny"
+      ],
+      [
+       "know",
+       "wiedzieć, znać"
+      ],
+      [
+       "station",
+       "stacja"
+      ],
+      [
+       "happy",
+       "szczęśliwy"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kiedy czasu się nie zmienia",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jeśli na początku jest czas teraźniejszy, wszystko zostaje bez zmian. Także po *said* czasu można nie zmieniać, jeśli nadal tak jest:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He says he is sick.",
+       "On mówi, że jest chory."
+      ],
+      [
+       "She said she lives in London.",
+       "Powiedziała, że mieszka w Londynie. (nadal)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*say* czy *tell*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *tell* od razu mówi się, komu. Po *say* osoby się nie podaje albo dodaje się ją z *to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me that he was tired.",
+       "Powiedział mi, że jest zmęczony."
+      ],
+      [
+       "What did she say to you?",
+       "Co ona ci powiedziała?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Zapytała, gdzie…",
+   "b": [
+    {
+     "t": "text",
+     "s": "W pytaniu zależnym (gdy powtarzasz czyjeś pytanie) szyk wyrazów jest taki jak w zwykłym zdaniu: *do, does, did* nie są potrzebne. „Czy” to *if*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She asked where I lived.",
+       "Zapytała, gdzie mieszkam."
+      ],
+      [
+       "He asked if I was hungry.",
+       "Zapytał, czy jestem głodny."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tak samo jest w grzecznym pytaniu i po *I don't know*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Do you know where the station is?",
+       "Czy wie pan, gdzie jest stacja?"
+      ],
+      [
+       "I don't know what he wants.",
+       "Nie wiem, czego on chce."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jeśli powtarzasz prośbę lub polecenie, powiedz *ask* lub *tell* i *to*: *He told me to wait.* — Powiedział, żebym poczekał."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Powiedziała, że jest szczęśliwa.",
+       "She said that she was happy."
+      ],
+      [
+       "Powiedział, że pomoże.",
+       "He said that he would help."
+      ],
+      [
+       "Powiedziałem mu, że nie mam czasu. (z *tell* i *no*)",
+       "I told him that I had no time."
+      ],
+      [
+       "Mary mówi, że jest chora.",
+       "Mary says that she is sick."
+      ],
+      [
+       "Zapytała, gdzie jest Paul.",
+       "She asked where Paul was."
+      ],
+      [
+       "Zapytał, czy umiem śpiewać.",
+       "He asked if I could sing."
+      ],
+      [
+       "Czy wiesz, gdzie on mieszka?",
+       "Do you know where he lives?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po stronach „Przeszłość” i „Co się właśnie działo i jak było dawniej”"
+}

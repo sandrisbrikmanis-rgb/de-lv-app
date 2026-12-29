@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "Er það ekki? Ég líka!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "Í íslensku nægir „er það ekki?“ og „ég líka“, sama hver sögnin er. Í ensku er hjálparsögnin úr fyrri setningunni endurtekin í báðum tilvikum.",
+ "sections": [
+  {
+   "title": "Hvaða orð þarf að endurtaka?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "sama orðið"
+      ],
+      [
+       "*have* með þriðju myndinni: *you have eaten*",
+       "*have* eða *has*"
+      ],
+      [
+       "venjuleg nútíð: *you live, you have a car*",
+       "*do* eða *does*"
+      ],
+      [
+       "venjuleg þátíð: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Það er kalt í dag, er það ekki?"
+      ],
+      [
+       "You live here, don't you?",
+       "Þú býrð hér, er það ekki?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "Paul fór heim, er það ekki?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "þreyttur"
+      ],
+      [
+       "hungry",
+       "svangur"
+      ],
+      [
+       "tomorrow",
+       "á morgun"
+      ],
+      [
+       "know",
+       "vita"
+      ],
+      [
+       "think",
+       "halda, hugsa"
+      ],
+      [
+       "hope",
+       "vona"
+      ],
+      [
+       "swim",
+       "synda"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Er það ekki?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef engin neitun er í setningunni er neitun í lokin. Ef neitun er í setningunni er engin neitun í lokin. Þetta er líkt og „er það ekki?“ og „er það?“ í íslensku."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Hún kann að synda, er það ekki?"
+      ],
+      [
+       "You aren't sick, are you?",
+       "Þú ert ekki veikur, er það?"
+      ],
+      [
+       "They haven't come, have they?",
+       "Þau eru ekki komin, er það?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í lokin er alltaf fornafn (*he, she, it* …), ekki nafnið *Paul*. Á eftir *I am* er sagt *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Ef röddin lækkar í lokin býst þú aðeins við samþykki; ef hún hækkar ert þú í raun að spyrja."
+    }
+   ]
+  },
+  {
+   "title": "Ég líka, ekki ég heldur",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Ég líka.",
+       "svar við setningu án neitunar"
+      ],
+      [
+       "*Neither … I.*",
+       "Ekki ég heldur.",
+       "svar við neitun"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Ég er þreyttur. – Ég líka."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Mér þykir te gott. – Mér líka."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "Mér þykir súpa ekki góð. – Ekki mér heldur."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "Mary fór heim og Paul líka."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í samtali má segja á einfaldari hátt *Me too* (ég líka) og *Me neither* (ekki ég heldur)."
+    }
+   ]
+  },
+  {
+   "title": "Stutt svör",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "Ert þú búinn að borða? – Já."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "Kemur hann? – Nei."
+      ],
+      [
+       "Is he sick? – I think so.",
+       "Er hann veikur? – Ég held það."
+      ],
+      [
+       "Is he sick? – I don't think so.",
+       "Er hann veikur? – Ég held ekki."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "Er rigning? – Ég vona ekki."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Þú ert þreyttur, er það ekki?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Hún vinnur hér, er það ekki?",
+       "She works here, doesn't she?"
+      ],
+      [
+       "Þau komu, er það ekki?",
+       "They came, didn't they?"
+      ],
+      [
+       "Þú getur ekki komið, er það?",
+       "You can't come, can you?"
+      ],
+      [
+       "Ég er svangur. – Ég líka. (með *so*)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "Ég veit það ekki. – Ekki ég heldur. (með *neither*)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "Kemur hann? – Ég held það.",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir síðunum „Þátíð“ og „Framtíð“"
+}

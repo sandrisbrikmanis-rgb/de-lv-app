@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "Kor lenge?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "På norsk seier vi «eg har budd her i ti år». Engelsk brukar også *have* her, for det gjeld tida frå fortida og fram til no. Men i tillegg har engelsk ei eiga form for det som er i gang heile tida.",
+ "sections": [
+  {
+   "title": "Frå før og fram til no",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når noko byrja før og held fram enno, seier du *have* eller *has* og den tredje forma."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "Vi har budd i dette huset i fem år."
+      ],
+      [
+       "I have known Paul since January.",
+       "Eg har kjent Paul sidan januar."
+      ],
+      [
+       "She has been ill since Monday.",
+       "Ho har vore sjuk sidan måndag."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I denne tydinga kan ein ikkje seie *I live here for five years*."
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "kor lenge"
+      ],
+      [
+       "for",
+       "i (så lenge)"
+      ],
+      [
+       "since",
+       "sidan"
+      ],
+      [
+       "week",
+       "veke"
+      ],
+      [
+       "May",
+       "mai"
+      ],
+      [
+       "wait",
+       "vente"
+      ],
+      [
+       "know → *knew* → *known*",
+       "vite, kjenne"
+      ],
+      [
+       "all day",
+       "heile dagen"
+      ],
+      [
+       "hour",
+       "time"
+      ],
+      [
+       "shop",
+       "butikk"
+      ],
+      [
+       "learn English",
+       "lære engelsk"
+      ],
+      [
+       "for a long time",
+       "lenge, i lang tid"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* eller *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + kor lenge",
+       "*for two hours* — i to timar",
+       "timar, dagar, år"
+      ],
+      [
+       "*since* + frå kva tidspunkt",
+       "*since Monday* — sidan måndag",
+       "dag, månad, år, hending"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop has been closed for a week.",
+       "Butikken har vore stengd i ei veke."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Eg har hatt denne veska sidan i fjor."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "Han har likt musikk sidan han var barn."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — ei handling som held fram",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når du vil streke under at handlinga held fram heile tida eller nettopp er slutt, seier du *have been* eller *has been* og verbet med *-ing*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "Kor lenge har du venta?"
+      ],
+      [
+       "It has been raining all day.",
+       "Det har regna i heile dag."
+      ],
+      [
+       "We have been learning English since January.",
+       "Vi har halde på med å lære engelsk sidan januar."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "Du er skiten på hendene. Har du grave i jorda?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *be, know, like* og med *have* når det tyder «eige», brukar ein vanlegvis ikkje denne forma: *I have known him for years.* Med *live* og *work* passar begge formene."
+    }
+   ]
+  },
+  {
+   "title": "Held det fram enno?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*for* brukar ein også i vanleg fortid. Då er alt slutt:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Eg budde i London i to år. (ikkje no lenger)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "Eg har budd i London i to år. (eg bur der enno)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* og *this week* er ikkje slutt enno, difor brukar ein ofte *have* med dei:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "I dag har eg skrive tre brev."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kor lenge har du budd her? (utan *-ing*)",
+       "How long have you lived here?"
+      ],
+      [
+       "Paul har vore sjuk sidan tysdag.",
+       "Paul has been ill since Tuesday."
+      ],
+      [
+       "Eg har kjent han i fem år.",
+       "I have known him for five years."
+      ],
+      [
+       "Eg har venta i to timar. (med *-ing*)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Det har regna i tre timar. (og det regnar enno)",
+       "It has been raining for three hours."
+      ],
+      [
+       "Vi har hatt denne hunden sidan mai.",
+       "We have had this dog since May."
+      ],
+      [
+       "Ho arbeidde i London i to år. (ikkje no lenger)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter sida «Fortid»"
+}

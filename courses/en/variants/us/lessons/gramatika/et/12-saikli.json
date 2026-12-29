@@ -1,0 +1,267 @@
+{
+ "id": "pageConnectors",
+ "title": "Sidesõnad",
+ "subtitle": "so, although, while, until, so that",
+ "intro": "Sõnu *and, or, but* ja *because* sa juba tunned. Siin on veel mõned sõnad, millega lauseid ühendatakse.",
+ "sections": [
+  {
+   "title": "Miks ja millest hoolimata",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*so*",
+       "seepärast"
+      ],
+      [
+       "*because of* + nimisõna",
+       "pärast, tõttu"
+      ],
+      [
+       "*although*",
+       "kuigi, ehkki"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It was raining, so we stayed at home.",
+       "Sadas vihma, seepärast jäime me koju."
+      ],
+      [
+       "We stayed at home because of the rain.",
+       "Me jäime vihma pärast koju."
+      ],
+      [
+       "Although it was raining, we went out.",
+       "Kuigi sadas vihma, läksime me välja."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "stay",
+       "jääma"
+      ],
+      [
+       "wait",
+       "ootama"
+      ],
+      [
+       "buy",
+       "ostma"
+      ],
+      [
+       "wash",
+       "pesema"
+      ],
+      [
+       "understand",
+       "mõistma, aru saama"
+      ],
+      [
+       "tired",
+       "väsinud"
+      ],
+      [
+       "sleep",
+       "magama"
+      ],
+      [
+       "tomorrow",
+       "homme"
+      ],
+      [
+       "coffee",
+       "kohv"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Millal?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*while*",
+       "kuni, sel ajal kui",
+       "samal ajal"
+      ],
+      [
+       "*until*",
+       "kuni",
+       "selle hetkeni"
+      ],
+      [
+       "*as soon as*",
+       "niipea kui"
+      ],
+      [
+       "*before*",
+       "enne kui"
+      ],
+      [
+       "*after*",
+       "pärast seda, kui"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Eesti „kuni” võib tähendada nii *while* kui ka *until*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait here while I buy the bread!",
+       "Oota siin, kuni ma leiba ostan!"
+      ],
+      [
+       "Wait here until I come back!",
+       "Oota siin, kuni ma tagasi tulen!"
+      ],
+      [
+       "Call me as soon as you get home!",
+       "Helista mulle, niipea kui sa koju jõuad!"
+      ],
+      [
+       "Wash your hands before you eat!",
+       "Pese käed puhtaks, enne kui sööd!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nende sõnade järel räägitakse tulevikust olevikuvormis, ilma sõnata *will*."
+    }
+   ]
+  },
+  {
+   "title": "Et",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui tegija on keegi teine, ütle *so that*; selle järel on sageli *can* või *could*. Kui tegija on sama, piisab sageli sõnast *to*: *I came to help you.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Speak slowly so that I can understand you!",
+       "Räägi aeglaselt, et ma sinust aru saaksin!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nii … kui ka, kas … või, ei … ega",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*both … and*",
+       "nii … kui ka"
+      ],
+      [
+       "*either … or*",
+       "kas … või"
+      ],
+      [
+       "*neither … nor*",
+       "ei … ega"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Both Paul and Mary are coming.",
+       "Tulevad nii Paul kui ka Mary."
+      ],
+      [
+       "You can have either tea or coffee.",
+       "Sa võid saada kas teed või kohvi."
+      ],
+      [
+       "Neither Paul nor Mary came.",
+       "Ei tulnud ei Paul ega Mary."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sõnadega *neither … nor* on eitus juba väljendatud, seepärast ei ole sõna *not* enam vaja."
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Inglise keeles ei kasutata ühes lauses koos sõnu *although* ja *but*. Samuti ei kasutata koos sõnu *because* ja *so*. Piisab ühest."
+    },
+    {
+     "t": "text",
+     "s": "Kui lause algab sõnaga *although, when, while* või *because*, eraldatakse osad komaga. Kui see sõna on lause keskel, siis koma tavaliselt ei panda."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ma ei tulnud, sest ma olin haige.",
+       "I did not come because I was sick."
+      ],
+      [
+       "Ta oli haige, seepärast ta ei tulnud. (mees)",
+       "He was sick, so he did not come."
+      ],
+      [
+       "Kuigi ta oli väsinud, töötas ta. (naine)",
+       "Although she was tired, she worked."
+      ],
+      [
+       "Sel ajal kui ma lugesin, magasid lapsed. (mõlemas osas *-ing*)",
+       "While I was reading, the children were sleeping."
+      ],
+      [
+       "Oota, kuni ma tulen!",
+       "Wait until I come!"
+      ],
+      [
+       "Pane uks kinni, enne kui sa välja lähed!",
+       "Close the door before you go out!"
+      ],
+      [
+       "Tule kas täna või homme!",
+       "Come either today or tomorrow!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast lehte „Mis parajasti toimus ja kuidas oli varem”"
+}

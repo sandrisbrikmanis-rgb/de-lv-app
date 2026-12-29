@@ -1,0 +1,223 @@
+{
+ "id": "pageWantYouTo",
+ "title": "Je veux que tu…",
+ "subtitle": "I want you to come, let me go",
+ "intro": "En français, on dit « je veux que tu viennes ». En anglais, il n’y a ici ni « que » ni subjonctif : *I want you to come* — mot à mot « je veux toi venir ».",
+ "sections": [
+  {
+   "title": "L’idée principale",
+   "b": [
+    {
+     "t": "text",
+     "s": "L’ordre est le suivant : *want* + la personne (*me, you, him, her, us, them* ou un nom, par exemple *Paul*) + *to* + la base verbale."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want you to come.",
+       "Je veux que tu viennes."
+      ],
+      [
+       "She wants me to help her.",
+       "Elle veut que je l’aide."
+      ],
+      [
+       "We don't want him to know.",
+       "Nous ne voulons pas qu’il le sache."
+      ],
+      [
+       "Do you want me to wait?",
+       "Veux-tu que j’attende ?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*I'd like you to…* est plus poli :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I'd like you to read this.",
+       "Je voudrais que tu lises ceci."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "dire, dire de (faire)"
+      ],
+      [
+       "ask",
+       "demander"
+      ],
+      [
+       "let → *let* → *let*",
+       "laisser, permettre"
+      ],
+      [
+       "make → *made* → *made*",
+       "obliger à, faire (faire) ; fabriquer"
+      ],
+      [
+       "know",
+       "savoir"
+      ],
+      [
+       "wait",
+       "attendre"
+      ],
+      [
+       "stay",
+       "rester"
+      ],
+      [
+       "store",
+       "le magasin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Demander et ordonner : *ask*, *tell*",
+   "b": [
+    {
+     "t": "text",
+     "s": "La construction est la même avec *ask* (demander de) et *tell* (dire de) :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I asked him to close the door.",
+       "Je lui ai demandé de fermer la porte."
+      ],
+      [
+       "Mother told us to clean the room.",
+       "Notre mère nous a dit de nettoyer la chambre."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dans la négation, *not* se place devant *to* :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me not to wait.",
+       "Il m’a dit de ne pas attendre."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sans *to* : *let* et *make*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Après *let* (laisser) et *make* (obliger à, faire), on met la base verbale sans *to* :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Let me go!",
+       "Laisse-moi partir !"
+      ],
+      [
+       "My parents let me stay.",
+       "Mes parents m’ont laissé rester."
+      ],
+      [
+       "The teacher made us write it again.",
+       "Le professeur nous l’a fait écrire encore une fois."
+      ],
+      [
+       "Don't make me laugh!",
+       "Ne me fais pas rire !"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Let's go!* signifie « Allons-y ! ». Après *help*, on peut mettre *to* ou non : *He helped me carry the bag.*"
+    }
+   ]
+  },
+  {
+   "title": "« Pour » : le but",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pour dire dans quel but on fait soi-même quelque chose, *to* et la base verbale suffisent. On ne traduit pas « pour » par *for* :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I came to help you.",
+       "Je suis venu pour t’aider."
+      ],
+      [
+       "He went to the store to buy milk.",
+       "Il est allé au magasin pour acheter du lait."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduis",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Je veux que tu travailles.",
+       "I want you to work."
+      ],
+      [
+       "Il veut que nous attendions.",
+       "He wants us to wait."
+      ],
+      [
+       "Je ne veux pas qu’ils le voient. (avec *it*)",
+       "I do not want them to see it."
+      ],
+      [
+       "Demande-lui de venir ! (à elle)",
+       "Ask her to come!"
+      ],
+      [
+       "Elle m’a dit de ne pas y aller. (avec *tell* au prétérit)",
+       "She told me not to go."
+      ],
+      [
+       "Laisse-le parler !",
+       "Let him speak!"
+      ],
+      [
+       "Je suis venu pour manger. (au prétérit)",
+       "I came to eat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Conseillé après la page « Le passé »"
+}

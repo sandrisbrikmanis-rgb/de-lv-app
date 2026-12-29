@@ -1,0 +1,281 @@
+{
+ "id": "pageIf",
+ "title": "Wenn",
+ "subtitle": "if it rains, if I had time, if I had known",
+ "intro": "Mit *if* nennt man eine Bedingung. Die Form hängt davon ab, ob es passieren kann, ob es jetzt nicht so ist oder ob es damals nicht so war.",
+ "sections": [
+  {
+   "title": "Drei Arten",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*If it rains, I will stay.*",
+       "Wenn es regnet, bleibe ich.",
+       "das kann wirklich passieren"
+      ],
+      [
+       "*If I had time, I would come.*",
+       "Wenn ich Zeit hätte, würde ich kommen.",
+       "jetzt ist es nicht so"
+      ],
+      [
+       "*If I had known, I would have come.*",
+       "Wenn ich es gewusst hätte, wäre ich gekommen.",
+       "damals war es nicht so"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Der Teil mit *if* kann am Anfang oder am Ende des Satzes stehen. Anders als im Deutschen setzt man das Komma nur, wenn *if* am Anfang steht."
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "if",
+       "wenn, falls"
+      ],
+      [
+       "unless",
+       "wenn … nicht, es sei denn"
+      ],
+      [
+       "hurry",
+       "sich beeilen"
+      ],
+      [
+       "catch the bus",
+       "den Bus noch bekommen"
+      ],
+      [
+       "late",
+       "spät; *be late* — zu spät kommen"
+      ],
+      [
+       "key",
+       "der Schlüssel"
+      ],
+      [
+       "find",
+       "finden"
+      ],
+      [
+       "win → *won* → *won*",
+       "gewinnen"
+      ],
+      [
+       "know → *knew* → *known*",
+       "wissen, kennen"
+      ],
+      [
+       "tell → *told* → *told*",
+       "sagen, erzählen"
+      ],
+      [
+       "tired",
+       "müde"
+      ],
+      [
+       "sleep",
+       "schlafen"
+      ],
+      [
+       "happy",
+       "glücklich, froh"
+      ],
+      [
+       "drive",
+       "fahren (mit dem Auto)"
+      ],
+      [
+       "wait",
+       "warten"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Das kann passieren",
+   "b": [
+    {
+     "t": "text",
+     "s": "Im Teil mit *if* steht das Präsens, im anderen *will*, *can* oder ein Imperativ. Im Deutschen steht oft in beiden Teilen das Präsens."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you hurry, you will catch the bus.",
+       "Wenn du dich beeilst, bekommst du den Bus noch."
+      ],
+      [
+       "I will call you if I find the key.",
+       "Ich rufe dich an, wenn ich den Schlüssel finde."
+      ],
+      [
+       "If you are tired, go to bed!",
+       "Wenn du müde bist, geh ins Bett!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*unless* bedeutet schon „wenn nicht“, deshalb braucht man kein *not* mehr:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We will be late unless we hurry.",
+       "Wir kommen zu spät, wenn wir uns nicht beeilen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wenn es so wäre …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Es geht um die Gegenwart oder die Zukunft, aber im Teil mit *if* steht die Vergangenheitsform. Im anderen Teil stehen *would* und die Grundform."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I had a car, I would drive to work.",
+       "Wenn ich ein Auto hätte, würde ich damit zur Arbeit fahren."
+      ],
+      [
+       "If I knew, I would tell you.",
+       "Wenn ich es wüsste, würde ich es dir sagen."
+      ],
+      [
+       "What would you do if you won?",
+       "Was würdest du tun, wenn du gewinnen würdest?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bei *be* passt hier für alle Personen *were*: *if I were, if he were*. Im Gespräch hörst du auch *if I was*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I were you, I would wait.",
+       "An deiner Stelle würde ich warten."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wenn es so gewesen wäre …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Das ist schon vorbei, und man kann nichts mehr ändern. Im Teil mit *if* stehen *had* und die dritte Form, im anderen *would have* und die dritte Form."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you had asked me, I would have helped you.",
+       "Wenn du mich gebeten hättest, hätte ich dir geholfen."
+      ],
+      [
+       "We would have come if it had not rained.",
+       "Wir wären gekommen, wenn es nicht geregnet hätte."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wenn doch …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mit *I wish* sagt man „wenn es doch anders wäre“. Für die Gegenwart steht danach die Vergangenheitsform, für das, was schon vorbei ist, *had* und die dritte Form:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I wish I had a brother.",
+       "Wenn ich doch einen Bruder hätte!"
+      ],
+      [
+       "I wish I had stayed at home.",
+       "Wäre ich doch zu Hause geblieben!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Achtung",
+   "b": [
+    {
+     "t": "text",
+     "s": "Im Deutschen kann „würde“ in beiden Teilen stehen: „Wenn ich gewinnen würde, würde ich feiern.“ Im Englischen steht *would* nur in einem Teil, und das ist nicht der Teil mit *if*."
+    },
+    {
+     "t": "text",
+     "s": "Im Deutschen heißt beides oft „wenn“, im Englischen muss man *if* und *when* unterscheiden: *when he comes* — er kommt sicher, *if he comes* — vielleicht kommt er."
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Wenn sie kommt, werde ich glücklich sein. (mit *if*)",
+       "If she comes, I will be happy."
+      ],
+      [
+       "Wenn du müde bist, schlaf! (mit *if*)",
+       "If you are tired, sleep!"
+      ],
+      [
+       "Wenn ich Zeit hätte, würde ich lesen.",
+       "If I had time, I would read."
+      ],
+      [
+       "Was würdest du sagen?",
+       "What would you say?"
+      ],
+      [
+       "An deiner Stelle würde ich nicht gehen.",
+       "If I were you, I would not go."
+      ],
+      [
+       "Wenn ich es gewusst hätte, wäre ich gekommen.",
+       "If I had known, I would have come."
+      ],
+      [
+       "Wenn ich doch einen Hund hätte!",
+       "I wish I had a dog."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach den Seiten „Vergangenheit“ und „Ich könnte, ich würde gern“"
+}

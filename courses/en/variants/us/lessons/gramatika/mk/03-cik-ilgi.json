@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "Колку долго веќе?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "На македонски се користи сегашно време: „живеам тука веќе десет години“. На англиски тука е потребно *have*, бидејќи станува збор за времето од минатото до овој момент.",
+ "sections": [
+  {
+   "title": "Од порано до сега",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ако нешто почнало порано и сѐ уште трае, кажи *have* или *has* и третата форма."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "Живееме во оваа куќа веќе пет години."
+      ],
+      [
+       "I have known Paul since January.",
+       "Го познавам Пол од јануари."
+      ],
+      [
+       "She has been sick since Monday.",
+       "Таа е болна од понеделник."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Во ова значење не може да се каже *I live here for five years*."
+    }
+   ]
+  },
+  {
+   "title": "Зборови",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "колку долго"
+      ],
+      [
+       "for",
+       "веќе (толку долго)"
+      ],
+      [
+       "since",
+       "од (некое време наваму)"
+      ],
+      [
+       "week",
+       "недела, седмица"
+      ],
+      [
+       "May",
+       "мај"
+      ],
+      [
+       "wait",
+       "чека"
+      ],
+      [
+       "know → *knew* → *known*",
+       "знае, познава"
+      ],
+      [
+       "all day",
+       "цел ден"
+      ],
+      [
+       "hour",
+       "час"
+      ],
+      [
+       "store",
+       "продавница"
+      ],
+      [
+       "learn English",
+       "учи англиски"
+      ],
+      [
+       "for a long time",
+       "долго, веќе одамна"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* или *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + колку долго",
+       "*for two hours* — (веќе) два часа",
+       "часови, денови, години"
+      ],
+      [
+       "*since* + од кој момент",
+       "*since Monday* — од понеделник",
+       "ден, месец, година, настан"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store has been closed for a week.",
+       "Продавницата е затворена веќе една недела."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Ја имам оваа чанта од минатата година."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "Тој сака музика уште од детството."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — дејство што трае",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ако сакаш да нагласиш дека дејството цело време трае или дека штотуку завршило, кажи *have been* или *has been* и глагол со *-ing*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "Колку долго веќе чекаш?"
+      ],
+      [
+       "It has been raining all day.",
+       "Цел ден врне."
+      ],
+      [
+       "We have been learning English since January.",
+       "Учиме англиски од јануари."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "Рацете ти се валкани. Дали копаше?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Со *be, know, like* и со *have* кога значи „имам“ оваа форма обично не се користи: *I have known him for years.* Со *live* и *work* одговараат двете форми."
+    }
+   ]
+  },
+  {
+   "title": "Дали тоа сѐ уште трае?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*for* се користи и во обичното минато време. Тогаш сѐ е веќе завршено:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Две години живеев во Лондон. (сега веќе не)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "Живеам во Лондон веќе две години. (и сега)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* и *this week* сѐ уште не се завршени, затоа со нив често се користи *have*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "Денес имам напишано три писма."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Преведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Колку долго живееш тука? (без *-ing*)",
+       "How long have you lived here?"
+      ],
+      [
+       "Пол е болен од вторник.",
+       "Paul has been sick since Tuesday."
+      ],
+      [
+       "Го познавам веќе пет години.",
+       "I have known him for five years."
+      ],
+      [
+       "Чекам веќе два часа. (со *-ing*)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Врне веќе три часа.",
+       "It has been raining for three hours."
+      ],
+      [
+       "Го имаме ова куче од мај.",
+       "We have had this dog since May."
+      ],
+      [
+       "Таа две години работеше во Лондон. (сега веќе не)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Се препорачува по страницата „Минато“"
+}

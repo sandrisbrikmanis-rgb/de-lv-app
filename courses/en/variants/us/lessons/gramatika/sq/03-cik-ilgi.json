@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "Prej sa kohësh?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "Në shqip përdoret e tashmja: “jetoj këtu prej dhjetë vjetësh”. Në anglisht këtu duhet *have*, sepse flitet për kohën nga e shkuara deri në këtë çast.",
+ "sections": [
+  {
+   "title": "Nga e shkuara deri tani",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kur diçka filloi më parë dhe vazhdon ende, thuaj *have* ose *has* dhe trajtën e tretë."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "Jetojmë në këtë shtëpi prej pesë vjetësh."
+      ],
+      [
+       "I have known Paul since January.",
+       "E njoh Paulin që nga janari."
+      ],
+      [
+       "She has been sick since Monday.",
+       "Ajo është e sëmurë që nga e hëna."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në këtë kuptim nuk mund të thuhet *I live here for five years*."
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "sa kohë, sa gjatë"
+      ],
+      [
+       "for",
+       "prej (kaq kohësh)"
+      ],
+      [
+       "since",
+       "që nga, që prej"
+      ],
+      [
+       "week",
+       "javë"
+      ],
+      [
+       "May",
+       "maj"
+      ],
+      [
+       "wait",
+       "pres"
+      ],
+      [
+       "know → *knew* → *known*",
+       "di, njoh"
+      ],
+      [
+       "all day",
+       "gjithë ditën"
+      ],
+      [
+       "hour",
+       "orë (60 minuta)"
+      ],
+      [
+       "store",
+       "dyqan"
+      ],
+      [
+       "learn English",
+       "mësoj anglisht"
+      ],
+      [
+       "for a long time",
+       "prej kohësh, gjatë"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* apo *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + sa kohë",
+       "*for two hours* — (prej) dy orësh",
+       "orë, ditë, vite"
+      ],
+      [
+       "*since* + nga cili çast",
+       "*since Monday* — që nga e hëna",
+       "një ditë, një muaj, një vit, një ngjarje"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store has been closed for a week.",
+       "Dyqani është i mbyllur prej një jave."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Këtë çantë e kam që nga viti i kaluar."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "Atij i pëlqen muzika që nga fëmijëria."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — veprim që vazhdon",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kur do të theksosh se veprimi vazhdon gjatë gjithë kohës ose sapo ka mbaruar, thuaj *have been* ose *has been* dhe foljen me *-ing*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "Sa kohë ke që pret?"
+      ],
+      [
+       "It has been raining all day.",
+       "Ka gjithë ditën që bie shi."
+      ],
+      [
+       "We have been learning English since January.",
+       "Mësojmë anglisht që nga janari."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "I ke duart të pista. A ke gërmuar në tokë?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Me *be, know, like* dhe me *have*, kur do të thotë “kam”, kjo trajtë zakonisht nuk përdoret: *I have known him for years.* Me *live* dhe *work* shkojnë të dyja trajtat."
+    }
+   ]
+  },
+  {
+   "title": "A vazhdon ende?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*for* përdoret edhe në të shkuarën e thjeshtë. Atëherë gjithçka ka mbaruar tashmë:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Jetova dy vjet në Londër. (tani jo më)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "Jetoj në Londër prej dy vjetësh. (edhe tani)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* dhe *this week* ende nuk kanë mbaruar, prandaj me to shpesh përdoret *have*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "Sot kam shkruar tri letra."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Sa kohë ke që jeton këtu? (pa *-ing*)",
+       "How long have you lived here?"
+      ],
+      [
+       "Pauli është i sëmurë që nga e marta.",
+       "Paul has been sick since Tuesday."
+      ],
+      [
+       "E njoh atë prej pesë vjetësh. (një burrë)",
+       "I have known him for five years."
+      ],
+      [
+       "Kam dy orë që pres. (me *-ing*)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Ka tri orë që bie shi.",
+       "It has been raining for three hours."
+      ],
+      [
+       "E kemi këtë qen që nga maji.",
+       "We have had this dog since May."
+      ],
+      [
+       "Ajo punoi në Londër dy vjet. (tani jo më)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas faqes “E shkuara”"
+}

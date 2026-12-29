@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "Však? Aj ja!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "Po slovensky stačí „však?“ a „aj ja“. Po anglicky sa v oboch prípadoch opakuje pomocné sloveso z prvej vety.",
+ "sections": [
+  {
+   "title": "Ktoré slovo sa opakuje?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "to isté slovo"
+      ],
+      [
+       "*have* s tretím tvarom: *you have eaten*",
+       "*have* alebo *has*"
+      ],
+      [
+       "jednoduchý prítomný čas: *you live, you have a car*",
+       "*do* alebo *does*"
+      ],
+      [
+       "jednoduchý minulý čas: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Dnes je zima, však?"
+      ],
+      [
+       "You live here, don't you?",
+       "Bývaš tu, však?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "Paul išiel domov, však?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "unavený"
+      ],
+      [
+       "hungry",
+       "hladný"
+      ],
+      [
+       "tomorrow",
+       "zajtra"
+      ],
+      [
+       "know",
+       "vedieť"
+      ],
+      [
+       "think",
+       "myslieť si"
+      ],
+      [
+       "hope",
+       "dúfať"
+      ],
+      [
+       "swim",
+       "plávať"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Však?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ak je veta kladná, na konci je zápor. Ak je zápor vo vete, na konci nie je."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Vie plávať, však?"
+      ],
+      [
+       "You aren't ill, are you?",
+       "Nie si chorý, však?"
+      ],
+      [
+       "They haven't come, have they?",
+       "Neprišli, však?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na konci je vždy zámeno (*he, she, it* …), nie meno *Paul*. Po *I am* sa hovorí *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Ak hlas na konci klesá, čakáš iba súhlas; ak stúpa, naozaj sa pýtaš."
+    }
+   ]
+  },
+  {
+   "title": "Aj ja, ani ja",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Aj ja.",
+       "odpoveď na kladnú vetu"
+      ],
+      [
+       "*Neither … I.*",
+       "Ani ja.",
+       "odpoveď na zápor"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Som unavený. – Aj ja."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Chutí mi čaj. – Aj mne."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "Nechutí mi polievka. – Ani mne."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "Mary išla domov a Paul tiež."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V rozhovore sa dá jednoduchšie povedať *Me too* (aj ja) a *Me neither* (ani ja)."
+    }
+   ]
+  },
+  {
+   "title": "Krátke odpovede",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "Už si jedol? – Áno."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "Príde? – Nie."
+      ],
+      [
+       "Is he ill? – I think so.",
+       "Je chorý? – Myslím, že áno."
+      ],
+      [
+       "Is he ill? – I don't think so.",
+       "Je chorý? – Myslím, že nie."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "Prší? – Dúfam, že nie."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Si unavený, však?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Ona tu pracuje, však?",
+       "She works here, doesn't she?"
+      ],
+      [
+       "Oni prišli, však?",
+       "They came, didn't they?"
+      ],
+      [
+       "Nemôžeš prísť, však?",
+       "You can't come, can you?"
+      ],
+      [
+       "Som hladný. – Aj ja. (so *so*)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "Neviem. – Ani ja. (s *neither*)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "Príde on? – Myslím, že áno.",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po stranách „Minulý čas“ a „Budúci čas“"
+}

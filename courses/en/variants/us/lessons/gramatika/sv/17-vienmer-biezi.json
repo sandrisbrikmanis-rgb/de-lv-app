@@ -1,0 +1,294 @@
+{
+ "id": "pageAdverbs",
+ "title": "Alltid, ofta, för, tillräckligt",
+ "subtitle": "always, often, well, too, enough",
+ "intro": "På svenska står ”alltid” oftast efter verbet: ”han kommer alltid”. På engelska har sådana ord en annan plats.",
+ "sections": [
+  {
+   "title": "Hur ofta?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*always*",
+       "alltid"
+      ],
+      [
+       "*usually*",
+       "vanligtvis, oftast"
+      ],
+      [
+       "*often*",
+       "ofta"
+      ],
+      [
+       "*sometimes*",
+       "ibland"
+      ],
+      [
+       "*rarely*",
+       "sällan"
+      ],
+      [
+       "*never*",
+       "aldrig"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "De står före verbet men efter *am, is, are, was, were*. Om det finns ett hjälpverb (*can, have, will* …) står de efter det."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He always comes late.",
+       "Han kommer alltid sent."
+      ],
+      [
+       "She is often tired.",
+       "Hon är ofta trött."
+      ],
+      [
+       "I can never find my key.",
+       "Jag kan aldrig hitta min nyckel."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Efter *never* står verbet utan *not*. *sometimes* och *usually* kan också stå först i meningen, och då kommer subjektet ändå före verbet:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sometimes I walk to school.",
+       "Ibland går jag till skolan."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Längre uttryck står oftast i slutet av meningen:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We eat together twice a week.",
+       "Vi äter tillsammans två gånger i veckan."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "late",
+       "sent"
+      ],
+      [
+       "tired",
+       "trött"
+      ],
+      [
+       "find",
+       "hitta"
+      ],
+      [
+       "walk",
+       "gå, promenera"
+      ],
+      [
+       "twice a week",
+       "två gånger i veckan"
+      ],
+      [
+       "music",
+       "musik"
+      ],
+      [
+       "sound",
+       "låta"
+      ],
+      [
+       "wait",
+       "vänta"
+      ],
+      [
+       "happy",
+       "glad, lycklig"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hur gör han det?",
+   "b": [
+    {
+     "t": "text",
+     "s": "De flesta ord får *-ly*, ungefär som svenskans ”-t” i ”långsamt”: *slow* → *slowly*, *quick* → *quickly*, *happy* → *happily*. Några måste man lära sig:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "good → *well*",
+       "bra, god → bra, väl"
+      ],
+      [
+       "fast → *fast*",
+       "snabb → snabbt"
+      ],
+      [
+       "hard → *hard*",
+       "hård, svår → hårt, flitigt"
+      ],
+      [
+       "late → *late*",
+       "sen → sent"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works hard.",
+       "Hon arbetar hårt."
+      ],
+      [
+       "She hardly works.",
+       "Hon arbetar knappt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Som du ser betyder *hardly* inte ”hårt” utan ”knappt”."
+    },
+    {
+     "t": "text",
+     "s": "Efter *be, look* (se ut), *taste, sound* och *feel* (känna sig) behövs ordet utan *-ly*, även om det på svenska heter ”smakar gott”:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The soup tastes good.",
+       "Soppan smakar gott."
+      ],
+      [
+       "You look tired.",
+       "Du ser trött ut."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Skilj inte verbet från objektet",
+   "b": [
+    {
+     "t": "text",
+     "s": "Man sätter ingenting mellan verbet och objektet; *very much* och *well* står efter objektet:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like music very much.",
+       "Jag tycker mycket om musik."
+      ],
+      [
+       "She speaks English well.",
+       "Hon talar bra engelska."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "För och tillräckligt",
+   "b": [
+    {
+     "t": "text",
+     "s": "*too* (för) står före. *enough* (tillräckligt) står efter ett adjektiv men före ett substantiv. På svenska står ”tillräckligt” före i båda fallen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The table is too big.",
+       "Bordet är för stort."
+      ],
+      [
+       "The tea isn't warm enough.",
+       "Teet är inte tillräckligt varmt."
+      ],
+      [
+       "We have enough bread.",
+       "Vi har tillräckligt med bröd."
+      ],
+      [
+       "He is too young to drive.",
+       "Han är för ung för att köra bil."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Blanda inte ihop dem: *very big* är ”mycket stor”, *too big* är ”för stor”."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hon är alltid glad.",
+       "She is always happy."
+      ],
+      [
+       "På kvällarna läser jag ofta.",
+       "I often read in the evenings."
+      ],
+      [
+       "Han arbetar aldrig på måndagar.",
+       "He never works on Mondays."
+      ],
+      [
+       "Hon sjunger mycket bra.",
+       "She sings very well."
+      ],
+      [
+       "Den här väskan är för tung.",
+       "This bag is too heavy."
+      ],
+      [
+       "Är vattnet tillräckligt varmt?",
+       "Is the water warm enough?"
+      ],
+      [
+       "Vi har inte tillräckligt med tid.",
+       "We do not have enough time."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 21"
+}

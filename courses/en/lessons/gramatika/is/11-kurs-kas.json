@@ -1,0 +1,254 @@
+{
+ "id": "pageRelative",
+ "title": "Bókin sem ég er að lesa",
+ "subtitle": "who, which, that, whose, where",
+ "intro": "Með þessum orðum er skýringu bætt við nafnorð: maðurinn sem býr hér; bókin sem ég er að lesa.",
+ "sections": [
+  {
+   "title": "Helstu orðin",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*who*",
+       "sem",
+       "um fólk"
+      ],
+      [
+       "*which*",
+       "sem",
+       "um hluti og dýr"
+      ],
+      [
+       "*that*",
+       "sem",
+       "um allt; mjög algengt í samtali"
+      ],
+      [
+       "*whose*",
+       "sem … hans, hennar, þeirra",
+       "um eign"
+      ],
+      [
+       "*where*",
+       "þar sem, sem … í",
+       "um stað"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Íslenska á eitt orð, „sem“, sem breytist aldrei. *who, which* og *that* breytast ekki heldur, en í ensku þarf að velja: *who* er ekki sagt um hluti og *which* ekki um fólk."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The man who lives here is a teacher.",
+       "Maðurinn sem býr hér er kennari."
+      ],
+      [
+       "The book which is on the table is new.",
+       "Bókin sem er á borðinu er ný."
+      ],
+      [
+       "I know a girl that sings very well.",
+       "Ég þekki stúlku sem syngur mjög vel."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "film",
+       "kvikmynd"
+      ],
+      [
+       "town",
+       "bær, borg"
+      ],
+      [
+       "true",
+       "sannur"
+      ],
+      [
+       "lose → *lost*",
+       "týna"
+      ],
+      [
+       "buy → *bought*",
+       "kaupa"
+      ],
+      [
+       "wait for",
+       "bíða eftir"
+      ],
+      [
+       "mine",
+       "minn, mín, mitt (eitt sér, án nafnorðs)"
+      ],
+      [
+       "talk to",
+       "tala við"
+      ],
+      [
+       "I was born",
+       "ég fæddist"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvenær má sleppa orðinu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef nýr gerandi (*I, you, Paul* …) kemur á eftir *who, which* eða *that* er orðinu yfirleitt sleppt í samtali. Í íslensku má ekki sleppa „sem“:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book I am reading is good.",
+       "Bókin sem ég er að lesa er góð."
+      ],
+      [
+       "Is this the key you lost?",
+       "Er þetta lykillinn sem þú týndir?"
+      ],
+      [
+       "The film we saw yesterday was long.",
+       "Kvikmyndin sem við sáum í gær var löng."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ef sögnin kemur strax á eftir má ekki sleppa orðinu: *the man who lives here*."
+    },
+    {
+     "t": "text",
+     "s": "Orðinu *it* eða *him* er ekki bætt við aftur: *the book I bought*, án *it* í lokin."
+    }
+   ]
+  },
+  {
+   "title": "Forsetningin er aftast",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This is the house we live in.",
+       "Þetta er húsið sem við búum í."
+      ],
+      [
+       "The boy I was talking to is my cousin.",
+       "Drengurinn sem ég var að tala við er frændi minn."
+      ],
+      [
+       "The friend we are waiting for is called Jack.",
+       "Vinurinn sem við erum að bíða eftir heitir Jack."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*whose*, *where* og *what*",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "That is the woman whose son is ill.",
+       "Þetta er konan sem á son sem er veikur."
+      ],
+      [
+       "The town where I was born is small.",
+       "Bærinn þar sem ég fæddist er lítill."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Það sem“ er eitt orð, *what*, og líka „hvað“ inni í setningu:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I know what you want.",
+       "Ég veit hvað þú vilt."
+      ],
+      [
+       "What he said is true.",
+       "Það sem hann sagði er satt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu: kommur",
+   "b": [
+    {
+     "t": "text",
+     "s": "Í ensku eru kommur aðeins settar ef sleppa má skýringunni og samt er ljóst um hvern eða hvað er talað. Þá er *that* ekki notað og orðinu er ekki sleppt."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "My father, who lives in London, is a baker.",
+       "Faðir minn, sem býr í London, er bakari."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Þetta er bókin sem ég keypti.",
+       "This is the book I bought."
+      ],
+      [
+       "Hvar er maðurinn sem vinnur hér?",
+       "Where is the man who works here?"
+      ],
+      [
+       "Ég veit hvað þú sást.",
+       "I know what you saw."
+      ],
+      [
+       "Þetta er stúlkan sem á hund sem er svartur. (með *whose*)",
+       "That is the girl whose dog is black."
+      ],
+      [
+       "Skólinn þar sem ég vinn er stór. (með *where*)",
+       "The school where I work is big."
+      ],
+      [
+       "Eplið sem þú borðaðir var mitt.",
+       "The apple you ate was mine."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir síðunni „Þátíð“"
+}

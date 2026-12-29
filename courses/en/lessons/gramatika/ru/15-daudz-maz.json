@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Много, мало, кто-то, никто",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Сначала нужно знать, можно ли предмет посчитать: *one apple, two apples*. Воду и деньги по-английски так не считают, поэтому слова другие.",
+ "sections": [
+  {
+   "title": "Что нельзя посчитать",
+   "b": [
+    {
+     "t": "text",
+     "s": "У некоторых слов в английском нет множественного числа, и *a* перед ними не ставят: *water, bread, money, time*, а также *information, advice, news, furniture, homework*. По-русски некоторые из них стоят во множественном числе: деньги, новости."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "Эта информация важна."
+      ],
+      [
+       "The news is good.",
+       "Новости хорошие."
+      ],
+      [
+       "I need some advice.",
+       "Мне нужен совет."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Если нужен один, говори *a piece of advice* — один совет."
+    }
+   ]
+  },
+  {
+   "title": "Слова",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "деньги"
+      ],
+      [
+       "advice",
+       "совет, советы"
+      ],
+      [
+       "news",
+       "новость, новости"
+      ],
+      [
+       "furniture",
+       "мебель"
+      ],
+      [
+       "important",
+       "важный"
+      ],
+      [
+       "need",
+       "нуждаться; нужно"
+      ],
+      [
+       "cost",
+       "стоить"
+      ],
+      [
+       "know → *knew*",
+       "знать"
+      ],
+      [
+       "buy → *bought*",
+       "покупать"
+      ],
+      [
+       "at the door",
+       "у двери"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Много и мало",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "сколько?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "много",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "несколько, немного",
+       "a few",
+       "a little"
+      ],
+      [
+       "(слишком) мало",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Сколько у тебя книг?"
+      ],
+      [
+       "How much does it cost?",
+       "Сколько это стоит?"
+      ],
+      [
+       "We have a lot of time.",
+       "У нас много времени."
+      ],
+      [
+       "I don't have much money.",
+       "У меня не так много денег."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "В обычном предложении в разговоре говорят *a lot of*; *much* и *many* чаще бывают в вопросе и отрицании."
+    },
+    {
+     "t": "text",
+     "s": "Маленькое *a* меняет значение: с *a* что-то есть, без *a* этого слишком мало."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "У меня есть немного времени."
+      ],
+      [
+       "I have little time.",
+       "У меня мало времени."
+      ],
+      [
+       "A few people came.",
+       "Пришло несколько человек."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "В разговоре «мало» — это чаще *very little* или *not much*: *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "Это знают немногие."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Кто-то, что-то, никто",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "кто-то, что-то, где-то"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "кто-нибудь, что-нибудь, где-нибудь; никто, ничто, нигде",
+       "в вопросе и после *not*"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "никто, ничто, нигде"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "все, всё, везде"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "Кто-то стоит у двери."
+      ],
+      [
+       "Everybody knows him.",
+       "Его знают все."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*everybody* — это «все», но глагол стоит как после *he*: *everybody knows*. Вместо *-body* подходит и *-one*: *someone, everyone*; только *no one* пишут раздельно."
+    }
+   ]
+  },
+  {
+   "title": "Обрати внимание: одно отрицание",
+   "b": [
+    {
+     "t": "text",
+     "s": "По-русски отрицаний два: я никого не знаю. По-английски достаточно одного: либо *not*, либо *nobody*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Здесь никого нет."
+      ],
+      [
+       "I don't know anybody here.",
+       "Я здесь никого не знаю."
+      ],
+      [
+       "I saw nothing.",
+       "Я ничего не видел."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Переведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Сколько у тебя яблок?",
+       "How many apples do you have?"
+      ],
+      [
+       "Сколько у тебя денег?",
+       "How much money do you have?"
+      ],
+      [
+       "Я купил несколько книг. (с *few*)",
+       "I bought a few books."
+      ],
+      [
+       "Здесь мало воды. (с *little*)",
+       "There is little water here."
+      ],
+      [
+       "Он ничего не сказал. (с *did not*)",
+       "He did not say anything."
+      ],
+      [
+       "Кто-нибудь дома?",
+       "Is anybody at home?"
+      ],
+      [
+       "Все работают. (сейчас)",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Рекомендуется после урока 21"
+}

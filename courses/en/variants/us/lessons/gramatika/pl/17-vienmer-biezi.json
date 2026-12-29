@@ -1,0 +1,294 @@
+{
+ "id": "pageAdverbs",
+ "title": "Zawsze, często, za, dość",
+ "subtitle": "always, often, well, too, enough",
+ "intro": "Po polsku słowo „zawsze” może stać w różnych miejscach zdania. Po angielsku takie słowa mają swoje miejsce.",
+ "sections": [
+  {
+   "title": "Jak często?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*always*",
+       "zawsze"
+      ],
+      [
+       "*usually*",
+       "zwykle"
+      ],
+      [
+       "*often*",
+       "często"
+      ],
+      [
+       "*sometimes*",
+       "czasami"
+      ],
+      [
+       "*rarely*",
+       "rzadko"
+      ],
+      [
+       "*never*",
+       "nigdy"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Stoją przed czasownikiem, ale po *am, is, are, was, were*. Jeśli jest słowo pomocnicze (*can, have, will* …), stoją po nim."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He always comes late.",
+       "On zawsze przychodzi późno."
+      ],
+      [
+       "She is often tired.",
+       "Ona często jest zmęczona."
+      ],
+      [
+       "I can never find my key.",
+       "Nigdy nie mogę znaleźć swojego klucza."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po *never* czasownik jest bez *not*, inaczej niż w polskim „nigdy nie”. *sometimes* i *usually* można też postawić na początku zdania:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sometimes I walk to school.",
+       "Czasami chodzę do szkoły pieszo."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dłuższe wyrażenia stoją zwykle na końcu zdania:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We eat together twice a week.",
+       "Jemy razem dwa razy w tygodniu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "late",
+       "późno"
+      ],
+      [
+       "tired",
+       "zmęczony"
+      ],
+      [
+       "find",
+       "znajdować"
+      ],
+      [
+       "walk",
+       "iść pieszo"
+      ],
+      [
+       "twice a week",
+       "dwa razy w tygodniu"
+      ],
+      [
+       "music",
+       "muzyka"
+      ],
+      [
+       "sound",
+       "brzmieć"
+      ],
+      [
+       "wait",
+       "czekać"
+      ],
+      [
+       "happy",
+       "szczęśliwy"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jak on to robi?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Do większości słów dodaje się *-ly*: *slow* → *slowly*, *quick* → *quickly*, *happy* → *happily*. Kilku trzeba się nauczyć:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "good → *well*",
+       "dobry → dobrze"
+      ],
+      [
+       "fast → *fast*",
+       "szybki → szybko"
+      ],
+      [
+       "hard → *hard*",
+       "ciężki, trudny → ciężko, pilnie"
+      ],
+      [
+       "late → *late*",
+       "późny → późno"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works hard.",
+       "Ona ciężko pracuje."
+      ],
+      [
+       "She hardly works.",
+       "Ona prawie nie pracuje."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jak widzisz, *hardly* to nie „ciężko”, lecz „prawie nie”."
+    },
+    {
+     "t": "text",
+     "s": "Po *be, look* (wyglądać), *taste, sound* i *feel* (czuć się) potrzebne jest słowo bez *-ly*, choć po polsku mówimy „smakuje dobrze”:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The soup tastes good.",
+       "Zupa smakuje dobrze."
+      ],
+      [
+       "You look tired.",
+       "Wyglądasz na zmęczonego."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nie oddzielaj czasownika od dopełnienia",
+   "b": [
+    {
+     "t": "text",
+     "s": "Między czasownikiem a dopełnieniem niczego się nie wstawia; *very much* i *well* stoją po nim:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like music very much.",
+       "Bardzo lubię muzykę."
+      ],
+      [
+       "She speaks English well.",
+       "Ona dobrze mówi po angielsku."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Za i dość",
+   "b": [
+    {
+     "t": "text",
+     "s": "*too* (za, zbyt) stoi przed przymiotnikiem lub przysłówkiem. *enough* (dość, wystarczająco) stoi po przymiotniku, ale przed rzeczownikiem."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The table is too big.",
+       "Stół jest za duży."
+      ],
+      [
+       "The tea isn't warm enough.",
+       "Herbata nie jest dość ciepła."
+      ],
+      [
+       "We have enough bread.",
+       "Mamy dość chleba."
+      ],
+      [
+       "He is too young to drive.",
+       "On jest za młody, żeby prowadzić samochód."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nie myl: *very big* to „bardzo duży”, *too big* — „za duży”."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ona zawsze jest szczęśliwa.",
+       "She is always happy."
+      ],
+      [
+       "Wieczorami często czytam.",
+       "I often read in the evenings."
+      ],
+      [
+       "On nigdy nie pracuje w poniedziałki.",
+       "He never works on Mondays."
+      ],
+      [
+       "Ona bardzo dobrze śpiewa.",
+       "She sings very well."
+      ],
+      [
+       "Ta torba jest za ciężka.",
+       "This bag is too heavy."
+      ],
+      [
+       "Czy woda jest dość ciepła?",
+       "Is the water warm enough?"
+      ],
+      [
+       "Nie mamy dość czasu. (z *not*)",
+       "We do not have enough time."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po lekcji 21"
+}

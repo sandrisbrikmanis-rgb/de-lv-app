@@ -1,0 +1,237 @@
+{
+ "id": "pagePossessive",
+ "title": "Min, din, kven sin?",
+ "subtitle": "mine, yours, whose",
+ "intro": "*my, your, his* kan du alt: Dei står framfor substantivet. Her er formene som står åleine: Denne boka er mi — *mine*.",
+ "sections": [
+  {
+   "title": "*my* eller *mine*?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "med substantiv",
+      "utan substantiv"
+     ],
+     "rows": [
+      [
+       "*my* book",
+       "*mine*"
+      ],
+      [
+       "*your* book",
+       "*yours*"
+      ],
+      [
+       "*his* book",
+       "*his*"
+      ],
+      [
+       "*her* book",
+       "*hers*"
+      ],
+      [
+       "*our* book",
+       "*ours*"
+      ],
+      [
+       "*their* book",
+       "*theirs*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This book is mine.",
+       "Denne boka er mi."
+      ],
+      [
+       "Is this key yours?",
+       "Er denne nøkkelen din?"
+      ],
+      [
+       "Our house is old, but theirs is new.",
+       "Huset vårt er gammalt, men deira er nytt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "«Ein ven av meg» heiter på engelsk *a friend of mine*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A friend of mine lives here.",
+       "Ein ven av meg bur her."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "own",
+       "eigen"
+      ],
+      [
+       "end",
+       "ende, slutt"
+      ],
+      [
+       "wash",
+       "vaske"
+      ],
+      [
+       "sell → *sold*",
+       "selje"
+      ],
+      [
+       "food",
+       "mat"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kven sin? Kven eig det?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Whose bag is this?",
+       "Kven si veske er dette?"
+      ],
+      [
+       "Whose are these shoes?",
+       "Kven eig desse skoa?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ikkje bland saman: *whose* er «kven sin», men *who's* er kortforma av *who is* eller *who has*. Begge uttalar ein likt (ho:z)."
+    }
+   ]
+  },
+  {
+   "title": "«Sin» på engelsk",
+   "b": [
+    {
+     "t": "text",
+     "s": "Det finst ikkje noko eige ord for «sin». Ein seier *my, his, her* … etter kven som gjer noko. Framfor kroppsdelar og klede utelèt ein det vanlegvis ikkje."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He loves his son.",
+       "Han elskar sonen sin."
+      ],
+      [
+       "I am washing my hands.",
+       "Eg vaskar hendene."
+      ],
+      [
+       "I have my own room.",
+       "Eg har mitt eige rom."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*Paul's* eller *of*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Til ord for menneske og dyr legg ein til *'s*. I fleirtal som alt sluttar på *-s*, legg ein berre til ein apostrof: *my brother's car* — éin bror, *my brothers' car* — fleire brør. Men: *the children's room* — rommet til borna."
+    },
+    {
+     "t": "text",
+     "s": "Om ting og stader seier ein ofte *of*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We live at the end of the street.",
+       "Vi bur i enden av gata."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på: *its* og *it's*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*its* utan apostrof er «sin» eller «hans, hennar» om ting og dyr, men *it's* er kortforma av *it is* eller *it has*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The dog is eating its food.",
+       "Hunden et maten sin."
+      ],
+      [
+       "It's a big dog.",
+       "Det er ein stor hund."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Denne veska er mi.",
+       "This bag is mine."
+      ],
+      [
+       "Kven sin nøkkel er dette?",
+       "Whose key is this?"
+      ],
+      [
+       "Er denne hunden din?",
+       "Is this dog yours?"
+      ],
+      [
+       "Det er ikkje boka hennar, det er mi.",
+       "It is not her book; it is mine."
+      ],
+      [
+       "Dei selde huset sitt.",
+       "They sold their house."
+      ],
+      [
+       "Paul er ein ven av meg.",
+       "Paul is a friend of mine."
+      ],
+      [
+       "Ho har sin eigen bil.",
+       "She has her own car."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter leksjon 21"
+}

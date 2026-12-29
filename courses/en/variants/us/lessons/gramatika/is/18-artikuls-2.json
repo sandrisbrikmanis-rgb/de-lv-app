@@ -1,0 +1,285 @@
+{
+ "id": "pageArticles2",
+ "title": "Greinir: erfiðustu tilvikin",
+ "subtitle": "go to school, play the piano, in Latvia",
+ "intro": "Undirstöðuatriðin þekkir þú af síðunni „Greinir“. Hér eru tilvik þar sem auðvelt er að gera villu.",
+ "sections": [
+  {
+   "title": "Einn, þessi eða almennt?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Í fyrsta sinn er sagt *a*, síðan *the*, því að þá er þegar ljóst um hvern er talað. Í íslensku er enginn greinir í fyrra skiptið en „-inn, -in, -ið“ í því seinna:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is a dog in the garden. The dog is black.",
+       "Það er hundur í garðinum. Hundurinn er svartur."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ef talað er um alla almennt er notuð fleirtala án greinis, eins og í íslensku:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like dogs.",
+       "Mér líkar vel við hunda. (alla, almennt)"
+      ],
+      [
+       "I like the dogs in this picture.",
+       "Mér líkar vel við hundana á þessari mynd. (einmitt þessa)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Eins er um orð án fleirtölu: *I like music. I like the music in this movie.*"
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hospital",
+       "sjúkrahús"
+      ],
+      [
+       "piano",
+       "píanó"
+      ],
+      [
+       "movie",
+       "kvikmynd"
+      ],
+      [
+       "same",
+       "sami"
+      ],
+      [
+       "sea",
+       "sjór, haf"
+      ],
+      [
+       "the USA",
+       "Bandaríkin"
+      ],
+      [
+       "bus",
+       "strætó"
+      ],
+      [
+       "soccer",
+       "fótbolti"
+      ],
+      [
+       "I am from",
+       "ég er frá"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Skóli, vinna, rúm",
+   "b": [
+    {
+     "t": "text",
+     "s": "Í þessum orðasamböndum er enginn greinir, þó að hann sé í íslensku í „skólann“ og „vinnuna“:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*go to school, be at school*",
+       "fara í skólann, vera í skólanum"
+      ],
+      [
+       "*go to work, be at work*",
+       "fara í vinnuna, vera í vinnunni"
+      ],
+      [
+       "*go to bed, be in bed*",
+       "fara að sofa, vera í rúminu"
+      ],
+      [
+       "*at home, by bus, by car*",
+       "heima, með strætó, á bíl"
+      ],
+      [
+       "*have breakfast, at night*",
+       "borða morgunmat, á nóttunni"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The children are at school.",
+       "Börnin eru í skólanum. (að læra)"
+      ],
+      [
+       "I am waiting in front of the school.",
+       "Ég bíð fyrir framan skólann. (átt er við bygginguna)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í breskri ensku er sjúklingur *in hospital*, í Bandaríkjunum *in the hospital*."
+    }
+   ]
+  },
+  {
+   "title": "Með *the*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*play the piano*",
+       "spila á píanó",
+       "en: *play soccer*"
+      ],
+      [
+       "*the sun, the moon*",
+       "sólin, tunglið",
+       "aðeins eitt er til af hvoru"
+      ],
+      [
+       "*the first, the best, the same*",
+       "sá fyrsti, sá besti, sá sami"
+      ],
+      [
+       "*in the morning, in the evening*",
+       "á morgnana, á kvöldin",
+       "en: *at night*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mary plays the piano very well.",
+       "Mary spilar mjög vel á píanó."
+      ],
+      [
+       "We go to the same school.",
+       "Við göngum í sama skóla. (með *go*)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lönd, ár, fjöll",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "án greinis",
+       "*Latvia, London, Lake Geneva, Mount Everest*",
+       "lönd, borgir, stöðuvötn, einstök fjöll"
+      ],
+      [
+       "með *the*",
+       "*the USA, the UK, the Netherlands*",
+       "lönd með „ríki“ eða „konungsríki“ í enska heitinu eða með heiti í fleirtölu"
+      ],
+      [
+       "með *the*",
+       "*the Thames, the Baltic Sea, the Alps*",
+       "ár, höf, fjallgarðar"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in the USA.",
+       "Hún vinnur í Bandaríkjunum."
+      ],
+      [
+       "The Thames is a long river.",
+       "Thames er löng á."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Upphrópanir",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á eftir *what* eða *such* þarf *a* eða *an* með einu teljanlegu nafnorði:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What a beautiful day!",
+       "En hvað þetta er fallegur dagur!"
+      ],
+      [
+       "It was such a long movie!",
+       "Þetta var svo löng kvikmynd!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Börnum líkar vel við ketti. (almennt)",
+       "Children like cats."
+      ],
+      [
+       "Hundurinn er í garðinum. (hundurinn okkar)",
+       "The dog is in the garden."
+      ],
+      [
+       "Anna er í skólanum. (að læra)",
+       "Anna is at school."
+      ],
+      [
+       "Hann spilar á píanó. (kann það)",
+       "He plays the piano."
+      ],
+      [
+       "Ég er frá Lettlandi.",
+       "I am from Latvia."
+      ],
+      [
+       "Við búum í sama húsi.",
+       "We live in the same house."
+      ],
+      [
+       "En hvað þetta er stór hundur! (með *what*)",
+       "What a big dog!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 21. kennslustund"
+}

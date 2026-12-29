@@ -1,0 +1,223 @@
+{
+ "id": "pageWantYouTo",
+ "title": "Hočem, da …",
+ "subtitle": "I want you to come, let me go",
+ "intro": "V slovenščini rečemo „hočem, da prideš“. V angleščini besede „da“ tukaj ni: *I want you to come* — dobesedno „hočem te priti“.",
+ "sections": [
+  {
+   "title": "Glavna misel",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vrstni red je tak: *want* + kdo (*me, you, him, her, us, them* ali ime, na primer *Paul*) + *to* + osnovna oblika."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want you to come.",
+       "Hočem, da prideš."
+      ],
+      [
+       "She wants me to help her.",
+       "Ona hoče, da ji pomagam."
+      ],
+      [
+       "We don't want him to know.",
+       "Nočemo, da bi on to vedel."
+      ],
+      [
+       "Do you want me to wait?",
+       "Ali hočeš, da počakam?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vljudneje je *I'd like you to…*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I'd like you to read this.",
+       "Rad bi, da to prebereš."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "reči, povedati, naročiti"
+      ],
+      [
+       "ask",
+       "vprašati; prositi"
+      ],
+      [
+       "let → *let* → *let*",
+       "pustiti, dovoliti"
+      ],
+      [
+       "make → *made* → *made*",
+       "prisiliti, pripraviti (do česa); narediti"
+      ],
+      [
+       "know",
+       "vedeti"
+      ],
+      [
+       "wait",
+       "čakati"
+      ],
+      [
+       "stay",
+       "ostati"
+      ],
+      [
+       "store",
+       "trgovina"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prositi in naročiti: *ask*, *tell*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Enako rečemo tudi z *ask* (prositi) in *tell* (naročiti, reči, naj):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I asked him to close the door.",
+       "Prosil sem ga, naj zapre vrata."
+      ],
+      [
+       "Mother told us to clean the room.",
+       "Mati nam je rekla, naj pospravimo sobo."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pri zanikanju *not* stoji pred *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me not to wait.",
+       "Rekel mi je, naj ne čakam."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Brez *to*: *let* in *make*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Za *let* (pustiti) in *make* (prisiliti, pripraviti do česa) je osnovna oblika brez *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Let me go!",
+       "Pusti me, da grem!"
+      ],
+      [
+       "My parents let me stay.",
+       "Starši so mi dovolili ostati."
+      ],
+      [
+       "The teacher made us write it again.",
+       "Učitelj nas je prisilil, da smo to napisali še enkrat."
+      ],
+      [
+       "Don't make me laugh!",
+       "Ne spravljaj me v smeh!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Let's go!* pomeni „Pojdimo!“. Za *help* lahko *to* uporabimo ali izpustimo: *He helped me carry the bag.*"
+    }
+   ]
+  },
+  {
+   "title": "„Da bi“ — namen",
+   "b": [
+    {
+     "t": "text",
+     "s": "Če poveš, zakaj nekaj delaš sam, zadostuje *to* z osnovno obliko. V slovenščini je tu pogosto namenilnik („prišel sem pomagat“) ali „da bi“:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I came to help you.",
+       "Prišel sem ti pomagat."
+      ],
+      [
+       "He went to the store to buy milk.",
+       "Šel je v trgovino kupit mleko."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hočem, da delaš.",
+       "I want you to work."
+      ],
+      [
+       "On hoče, da počakamo.",
+       "He wants us to wait."
+      ],
+      [
+       "Nočem, da bi oni to videli.",
+       "I do not want them to see it."
+      ],
+      [
+       "Prosi jo, naj pride!",
+       "Ask her to come!"
+      ],
+      [
+       "Rekla mi je, naj ne grem. (s *tell*)",
+       "She told me not to go."
+      ],
+      [
+       "Pusti ga govoriti!",
+       "Let him speak!"
+      ],
+      [
+       "Prišel sem jest.",
+       "I came to eat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po strani „Preteklost“"
+}

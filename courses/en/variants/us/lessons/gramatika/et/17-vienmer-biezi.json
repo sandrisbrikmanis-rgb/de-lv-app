@@ -1,0 +1,294 @@
+{
+ "id": "pageAdverbs",
+ "title": "Alati, sageli, liiga, piisavalt",
+ "subtitle": "always, often, well, too, enough",
+ "intro": "Eesti keeles võib sõna „alati” seista lauses mitmes kohas. Inglise keeles on sellistel sõnadel oma kindel koht.",
+ "sections": [
+  {
+   "title": "Kui sageli?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*always*",
+       "alati"
+      ],
+      [
+       "*usually*",
+       "tavaliselt"
+      ],
+      [
+       "*often*",
+       "sageli"
+      ],
+      [
+       "*sometimes*",
+       "mõnikord"
+      ],
+      [
+       "*rarely*",
+       "harva"
+      ],
+      [
+       "*never*",
+       "mitte kunagi"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Need seisavad tegusõna ees, aga sõnade *am, is, are, was, were* järel. Kui on abitegusõna (*can, have, will* …), seisavad need selle järel."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He always comes late.",
+       "Ta tuleb alati hilja."
+      ],
+      [
+       "She is often tired.",
+       "Ta on sageli väsinud."
+      ],
+      [
+       "I can never find my key.",
+       "Ma ei leia kunagi oma võtit üles."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sõna *never* puhul on tegusõna ilma sõnata *not*. *sometimes* ja *usually* võib panna ka lause algusse:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sometimes I walk to school.",
+       "Mõnikord lähen ma kooli jalgsi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pikemad väljendid on tavaliselt lause lõpus:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We eat together twice a week.",
+       "Me sööme kaks korda nädalas koos."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "late",
+       "hilja"
+      ],
+      [
+       "tired",
+       "väsinud"
+      ],
+      [
+       "find",
+       "leidma"
+      ],
+      [
+       "walk",
+       "jalgsi minema, kõndima"
+      ],
+      [
+       "twice a week",
+       "kaks korda nädalas"
+      ],
+      [
+       "music",
+       "muusika"
+      ],
+      [
+       "sound",
+       "kõlama"
+      ],
+      [
+       "wait",
+       "ootama"
+      ],
+      [
+       "happy",
+       "rõõmus, õnnelik"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kuidas ta seda teeb?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Enamikule sõnadele lisatakse *-ly*: *slow* → *slowly*, *quick* → *quickly*, *happy* → *happily*. Mõned tuleb pähe õppida:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "good → *well*",
+       "hea → hästi"
+      ],
+      [
+       "fast → *fast*",
+       "kiire → kiiresti"
+      ],
+      [
+       "hard → *hard*",
+       "raske, kõva → usinalt, kõvasti"
+      ],
+      [
+       "late → *late*",
+       "hiline → hilja"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works hard.",
+       "Ta töötab usinalt."
+      ],
+      [
+       "She hardly works.",
+       "Ta peaaegu ei töötagi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nagu näed, ei ole *hardly* „usinalt”, vaid „vaevalt, peaaegu mitte”."
+    },
+    {
+     "t": "text",
+     "s": "Sõnade *be, look* (välja nägema), *taste, sound* ja *feel* (end tundma) järel on vaja sõna ilma lõputa *-ly*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The soup tastes good.",
+       "Supp maitseb hästi."
+      ],
+      [
+       "You look tired.",
+       "Sa näed väsinud välja."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ära lahuta tegusõna sellest, mida tehakse",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tegusõna ja sihitise vahele ei panda midagi; *very much* ja *well* on sihitise järel:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like music very much.",
+       "Mulle meeldib muusika väga."
+      ],
+      [
+       "She speaks English well.",
+       "Ta räägib hästi inglise keelt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Liiga ja piisavalt",
+   "b": [
+    {
+     "t": "text",
+     "s": "*too* (liiga) seisab ees. *enough* (piisavalt) seisab omadussõna järel, aga nimisõna ees."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The table is too big.",
+       "Laud on liiga suur."
+      ],
+      [
+       "The tea isn't warm enough.",
+       "Tee ei ole piisavalt soe."
+      ],
+      [
+       "We have enough bread.",
+       "Meil on piisavalt leiba."
+      ],
+      [
+       "He is too young to drive.",
+       "Ta on autojuhtimiseks liiga noor."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ära aja segi: *very big* on „väga suur”, *too big* — „liiga suur”."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ta on alati rõõmus. (naine)",
+       "She is always happy."
+      ],
+      [
+       "Õhtuti loen ma sageli.",
+       "I often read in the evenings."
+      ],
+      [
+       "Ta ei tööta kunagi esmaspäeviti. (mees)",
+       "He never works on Mondays."
+      ],
+      [
+       "Ta laulab väga hästi. (naine)",
+       "She sings very well."
+      ],
+      [
+       "See kott on liiga raske.",
+       "This bag is too heavy."
+      ],
+      [
+       "Kas vesi on piisavalt soe?",
+       "Is the water warm enough?"
+      ],
+      [
+       "Meil ei ole piisavalt aega. (sõnaga *not*)",
+       "We do not have enough time."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 21. õppetundi"
+}

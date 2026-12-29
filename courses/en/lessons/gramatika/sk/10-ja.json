@@ -1,0 +1,281 @@
+{
+ "id": "pageIf",
+ "title": "Ak a keby",
+ "subtitle": "if it rains, if I had time, if I had known",
+ "intro": "Slovom *if* sa vyjadruje podmienka. Tvar závisí od toho, či sa to môže stať, či to tak teraz nie je alebo či to tak vtedy nebolo.",
+ "sections": [
+  {
+   "title": "Tri typy",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*If it rains, I will stay.*",
+       "Ak bude pršať, zostanem.",
+       "naozaj sa to môže stať"
+      ],
+      [
+       "*If I had time, I would come.*",
+       "Keby som mal čas, prišiel by som.",
+       "teraz to tak nie je"
+      ],
+      [
+       "*If I had known, I would have come.*",
+       "Keby som to bol vedel, bol by som prišiel.",
+       "vtedy to tak nebolo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Časť s *if* môže byť na začiatku alebo na konci vety. Čiarka sa píše iba vtedy, keď je *if* na začiatku."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "if",
+       "ak, keby"
+      ],
+      [
+       "unless",
+       "ak nie"
+      ],
+      [
+       "hurry",
+       "ponáhľať sa"
+      ],
+      [
+       "catch the bus",
+       "stihnúť autobus"
+      ],
+      [
+       "late",
+       "neskorý, neskoro; *be late* — meškať"
+      ],
+      [
+       "key",
+       "kľúč"
+      ],
+      [
+       "find",
+       "nájsť"
+      ],
+      [
+       "win → *won* → *won*",
+       "vyhrať"
+      ],
+      [
+       "know → *knew* → *known*",
+       "vedieť"
+      ],
+      [
+       "tell → *told* → *told*",
+       "povedať"
+      ],
+      [
+       "tired",
+       "unavený"
+      ],
+      [
+       "sleep",
+       "spať"
+      ],
+      [
+       "happy",
+       "šťastný, rád"
+      ],
+      [
+       "drive",
+       "šoférovať, jazdiť (autom)"
+      ],
+      [
+       "wait",
+       "čakať"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Môže sa to stať",
+   "b": [
+    {
+     "t": "text",
+     "s": "V časti s *if* je prítomný čas, v druhej časti *will*, *can* alebo rozkaz. Po slovensky je často budúcnosť v oboch častiach."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you hurry, you will catch the bus.",
+       "Ak sa poponáhľaš, stihneš autobus."
+      ],
+      [
+       "I will call you if I find the key.",
+       "Zavolám ti, ak nájdem kľúč."
+      ],
+      [
+       "If you are tired, go to bed!",
+       "Ak si unavený, choď spať!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*unless* už znamená „ak nie“, preto *not* netreba:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We will be late unless we hurry.",
+       "Prídeme neskoro, ak sa nepoponáhľame."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keby…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Reč je o prítomnosti alebo budúcnosti, ale v časti s *if* je minulý tvar. V druhej časti je *would* a základný tvar."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I had a car, I would drive to work.",
+       "Keby som mal auto, jazdil by som ním do práce."
+      ],
+      [
+       "If I knew, I would tell you.",
+       "Keby som to vedel, povedal by som ti to."
+      ],
+      [
+       "What would you do if you won?",
+       "Čo by si robil, keby si vyhral?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pri slovese *be* sa tu pre všetky osoby hodí *were*: *if I were, if he were*. V rozhovore budeš počuť aj *if I was*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I were you, I would wait.",
+       "Na tvojom mieste by som počkal."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keby bolo bývalo…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Je to už preč a nič sa nedá zmeniť. V časti s *if* je *had* a tretí tvar, v druhej *would have* a tretí tvar."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you had asked me, I would have helped you.",
+       "Keby si ma bol požiadal, bol by som ti pomohol."
+      ],
+      [
+       "We would have come if it had not rained.",
+       "Boli by sme prišli, keby nebolo pršalo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kiež by…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pomocou *I wish* sa hovorí „kiež by to bolo inak“. Ak ide o prítomnosť, nasleduje minulý tvar, ak o to, čo už bolo, *had* a tretí tvar:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I wish I had a brother.",
+       "Kiež by som mal brata!"
+      ],
+      [
+       "I wish I had stayed at home.",
+       "Kiež by som bol zostal doma!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po slovensky je „by“ v oboch častiach: keby som vedel, povedal by som. Po anglicky je *would* iba v jednej časti a nie je to časť s *if*."
+    },
+    {
+     "t": "text",
+     "s": "*if* je „ak“, *when* je „keď“: *when he comes* — určite príde, *if he comes* — možno príde."
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ak príde ona, budem šťastný.",
+       "If she comes, I will be happy."
+      ],
+      [
+       "Ak si unavený, spi!",
+       "If you are tired, sleep!"
+      ],
+      [
+       "Keby som mal čas, čítal by som.",
+       "If I had time, I would read."
+      ],
+      [
+       "Čo by si povedal?",
+       "What would you say?"
+      ],
+      [
+       "Na tvojom mieste by som nešiel.",
+       "If I were you, I would not go."
+      ],
+      [
+       "Keby som to bol vedel, bol by som prišiel.",
+       "If I had known, I would have come."
+      ],
+      [
+       "Kiež by som mal psa!",
+       "I wish I had a dog."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po stranách „Minulý čas“ a „Mohol by som, chcel by som“"
+}

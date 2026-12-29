@@ -1,0 +1,557 @@
+{
+ "id": "pagePast",
+ "title": "De verleden tijd",
+ "subtitle": "I went, I have gone",
+ "intro": "In het Engels praat je over het verleden meestal in twee vormen: *I went* en *I have gone*. Het Nederlands heeft er ook twee, ‘ik ging’ en ‘ik ben gegaan’, maar het verdeelt ze anders.",
+ "sections": [
+  {
+   "title": "Twee vormen van de verleden tijd",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I ate*",
+       "ik at, ik heb gegeten",
+       "het gebeurde en was voorbij: gisteren, maandag, vorig jaar"
+      ],
+      [
+       "*I have eaten*",
+       "ik heb gegeten, ik heb opgegeten",
+       "het gaat om het resultaat nu, of om de vraag of je iets ooit hebt meegemaakt; wanneer het gebeurde, zeg je niet"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I ate two apples yesterday.",
+       "Gisteren heb ik twee appels gegeten."
+      ],
+      [
+       "I have eaten your apple.",
+       "Ik heb je appel opgegeten. (hij is er niet meer)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "yesterday",
+       "gisteren"
+      ],
+      [
+       "on Monday",
+       "maandag, op maandag"
+      ],
+      [
+       "last year",
+       "vorig jaar"
+      ],
+      [
+       "ago",
+       "geleden (*two days ago* — twee dagen geleden)"
+      ],
+      [
+       "already",
+       "al"
+      ],
+      [
+       "yet",
+       "al (in een vraag), nog (bij een ontkenning)"
+      ],
+      [
+       "just",
+       "net, zojuist"
+      ],
+      [
+       "ever",
+       "ooit"
+      ],
+      [
+       "never",
+       "nooit"
+      ],
+      [
+       "lose",
+       "verliezen, kwijtraken"
+      ],
+      [
+       "homework",
+       "huiswerk"
+      ],
+      [
+       "for ten years",
+       "tien jaar (zo lang)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I worked* — je voegt *-ed* toe",
+   "b": [
+    {
+     "t": "text",
+     "s": "De meeste werkwoorden krijgen in de verleden tijd *-ed*. De vorm is voor alle personen gelijk."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "work → *worked*",
+       "werken"
+      ],
+      [
+       "dance → *danced*",
+       "dansen; er staat al een *-e* aan het eind, dus je voegt alleen *-d* toe"
+      ],
+      [
+       "study → *studied*",
+       "leren, studeren; een medeklinker + *-y* wordt *-ied*"
+      ],
+      [
+       "play → *played*",
+       "spelen; voor de *-y* staat een klinker, daarom verandert er niets"
+      ],
+      [
+       "chop → *chopped*",
+       "hakken; bij een kort woord schrijf je de laatste medeklinker vaak dubbel"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Uitspraak: *worked* (weurkt), *played* (pleejd). Alleen na *t* en *d* hoor je nog een extra lettergreep: *wanted* (WAANtid)."
+    }
+   ]
+  },
+  {
+   "title": "*I went* — onregelmatige werkwoorden",
+   "b": [
+    {
+     "t": "text",
+     "s": "Veel werkwoorden die je vaak gebruikt, hebben een eigen vorm voor de verleden tijd. Leer meteen drie vormen: de basisvorm, de verleden tijd en het voltooid deelwoord, dat je samen met *have* gebruikt."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "be → *was / were* → *been*",
+       "zijn"
+      ],
+      [
+       "go → *went* → *gone*",
+       "gaan"
+      ],
+      [
+       "come → *came* → *come*",
+       "komen"
+      ],
+      [
+       "see → *saw* → *seen*",
+       "zien"
+      ],
+      [
+       "eat → *ate* → *eaten*",
+       "eten"
+      ],
+      [
+       "take → *took* → *taken*",
+       "nemen"
+      ],
+      [
+       "give → *gave* → *given*",
+       "geven"
+      ],
+      [
+       "write → *wrote* → *written*",
+       "schrijven"
+      ],
+      [
+       "do → *did* → *done*",
+       "doen"
+      ],
+      [
+       "have → *had* → *had*",
+       "hebben"
+      ],
+      [
+       "say → *said* → *said*",
+       "zeggen"
+      ],
+      [
+       "buy → *bought* → *bought*",
+       "kopen"
+      ],
+      [
+       "lose → *lost* → *lost*",
+       "verliezen, kwijtraken"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Je spreekt ze anders uit dan je ze schrijft: *said* (sed), *ate* (eejt), *saw* (soo), *bought* (boot), *done* (dan), *gone* (ghoon), *was* (waz), *were* (weur)."
+    },
+    {
+     "t": "text",
+     "s": "Ook hier is de verleden tijd voor alle personen gelijk. De enige uitzondering is *be* (zijn): dat heeft twee vormen, *was* en *were*. Het voltooid deelwoord is *been*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*work*",
+      "*go*",
+      "*be*"
+     ],
+     "rows": [
+      [
+       "I",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "he / she / it",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "we",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "they",
+       "worked",
+       "went",
+       "were"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Anna bought bread and milk on Monday.",
+       "Maandag heeft Anna brood en melk gekocht."
+      ],
+      [
+       "The boy opened the door and went out.",
+       "De jongen deed de deur open en ging naar buiten."
+      ],
+      [
+       "Grandfather had a dog.",
+       "Grootvader had een hond."
+      ],
+      [
+       "We were at school yesterday.",
+       "Gisteren waren we op school."
+      ],
+      [
+       "There was a wolf in the forest.",
+       "Er was een wolf in het bos."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vraag en ontkenning met *did*",
+   "b": [
+    {
+     "t": "text",
+     "s": "In de tegenwoordige tijd vraag je met *do* of *does*, in de verleden tijd voor alle personen met *did*. *did* laat de verleden tijd al zien, daarom blijft het werkwoord in de basisvorm: *Did you go?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you see my brother?",
+       "Heb je mijn broer gezien?"
+      ],
+      [
+       "What did he do yesterday?",
+       "Wat heeft hij gisteren gedaan?"
+      ],
+      [
+       "I did not go to school on Monday.",
+       "Maandag ben ik niet naar school gegaan."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In een gesprek maak je *did not* korter: *didn't*. Zo ook *was not* — *wasn't*, *were not* — *weren't*. Vraagt *who* naar het onderwerp, dan heb je *did* niet nodig: *Who opened the window?* — Wie heeft het raam opengedaan?"
+    },
+    {
+     "t": "text",
+     "s": "Ook bij *was* en *were* heb je *did* niet nodig:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Was Mary at home?",
+       "Was Mary thuis?"
+      ],
+      [
+       "The children were not in the garden.",
+       "De kinderen waren niet in de tuin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have eaten* — ik heb gegeten",
+   "b": [
+    {
+     "t": "text",
+     "s": "Neem *have* (na *he, she, it* — *has*) en het voltooid deelwoord. Dat doe je ook waar het Nederlands ‘zijn’ gebruikt, zoals in ‘ik ben gegaan’. Bij regelmatige werkwoorden is het voltooid deelwoord gelijk aan de verleden tijd: *worked*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*have*",
+      "*work*",
+      "*eat*"
+     ],
+     "rows": [
+      [
+       "I",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "he / she / it",
+       "has",
+       "worked",
+       "eaten"
+      ],
+      [
+       "we",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "they",
+       "have",
+       "worked",
+       "eaten"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In een vraag komt *have* vooraan, bij een ontkenning voeg je *not* toe. In een gesprek gebruik je de korte vormen: *I've, he's, haven't, hasn't*."
+    },
+    {
+     "t": "text",
+     "s": "*already, just, never* en *ever* staan meestal voor het voltooid deelwoord, maar *yet* staat aan het eind van de zin."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you written the letter?",
+       "Heb je de brief geschreven?"
+      ],
+      [
+       "He has already gone home.",
+       "Hij is al naar huis gegaan."
+      ],
+      [
+       "The children have not done their homework yet.",
+       "De kinderen hebben hun huiswerk nog niet gemaakt."
+      ],
+      [
+       "I have never seen a wolf.",
+       "Ik heb nog nooit een wolf gezien."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Let op het verschil tussen deze twee zinnen:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paul has gone to London.",
+       "Paul is naar Londen gegaan. (hij is niet hier)"
+      ],
+      [
+       "Paul has been to London.",
+       "Paul is in Londen geweest. (en hij is weer terug)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Welke vorm kies je?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Zeg of vraag je wanneer het gebeurde (*yesterday, on Monday, last year, two days ago, when?*), dan gebruik je *I went*. Bij deze woorden kan *I have gone* niet, ook al zeg je in het Nederlands ‘ik ben gisteren gegaan’."
+    },
+    {
+     "t": "text",
+     "s": "*I went* zeg je ook als je vertelt wat er toen gebeurde of hoe het toen was, en de tijd uit het verhaal duidelijk is: *The boy opened the door and went out.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lost my key yesterday.",
+       "Gisteren heb ik mijn sleutel verloren."
+      ],
+      [
+       "I have lost my key.",
+       "Ik heb mijn sleutel verloren. (ik heb hem nog steeds niet)"
+      ],
+      [
+       "When did you see him?",
+       "Wanneer heb je hem gezien?"
+      ],
+      [
+       "Have you ever seen him?",
+       "Heb je hem ooit gezien?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bij *just, already* en *yet* gebruik je in het Brits-Engels meestal *have*. In Amerika laat men het ook vaak weg:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have just seen Paul.",
+       "Ik heb Paul net gezien. (zo zeg je het meestal in Groot-Brittannië)"
+      ],
+      [
+       "I just saw Paul.",
+       "Ik heb Paul net gezien. (zo zeg je het vaak in Amerika)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas op",
+   "b": [
+    {
+     "t": "text",
+     "s": "In het Nederlands kun je zeggen ‘ik ben vorig jaar in Londen geweest’ en ‘ik heb hem gisteren gezien’. In het Engels zeggen ‘vorig jaar’ en ‘gisteren’ al wanneer, dus daar gebruik je geen *have*. *I have seen him yesterday* is fout. Zo is het goed:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was in London last year.",
+       "Vorig jaar was ik in Londen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Als iets vroeger begon en nu nog doorgaat, gebruikt het Nederlands de tegenwoordige tijd, maar het Engels *have* en het voltooid deelwoord. Daarover gaat een aparte pagina."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have lived here for ten years.",
+       "Ik woon hier al tien jaar."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Gisteren heb ik een boek gekocht.",
+       "I bought a book yesterday."
+      ],
+      [
+       "Heb je gisteren gewerkt?",
+       "Did you work yesterday?"
+      ],
+      [
+       "Maandag kwam ze niet naar school.",
+       "She did not come to school on Monday."
+      ],
+      [
+       "Waar was je gisteren?",
+       "Where were you yesterday?"
+      ],
+      [
+       "We hebben twee dagen geleden een wolf gezien.",
+       "We saw a wolf two days ago."
+      ],
+      [
+       "Ik ben nog nooit in Londen geweest.",
+       "I have never been to London."
+      ],
+      [
+       "Paul heeft deze brief al geschreven.",
+       "Paul has already written this letter."
+      ],
+      [
+       "Hebben de kinderen al gegeten? (met *yet*)",
+       "Have the children eaten yet?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na les 21"
+}

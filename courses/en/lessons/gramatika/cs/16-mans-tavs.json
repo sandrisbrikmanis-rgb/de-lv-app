@@ -1,0 +1,237 @@
+{
+ "id": "pagePossessive",
+ "title": "Můj, tvůj, čí?",
+ "subtitle": "mine, yours, whose",
+ "intro": "*my, your, his* už znáš: stojí před podstatným jménem. Tady jsou tvary, které stojí samostatně: tato kniha je moje — *mine*.",
+ "sections": [
+  {
+   "title": "*my*, nebo *mine*?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "s podstatným jménem",
+      "bez podstatného jména"
+     ],
+     "rows": [
+      [
+       "*my* book",
+       "*mine*"
+      ],
+      [
+       "*your* book",
+       "*yours*"
+      ],
+      [
+       "*his* book",
+       "*his*"
+      ],
+      [
+       "*her* book",
+       "*hers*"
+      ],
+      [
+       "*our* book",
+       "*ours*"
+      ],
+      [
+       "*their* book",
+       "*theirs*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This book is mine.",
+       "Tato kniha je moje."
+      ],
+      [
+       "Is this key yours?",
+       "Je tento klíč tvůj?"
+      ],
+      [
+       "Our house is old, but theirs is new.",
+       "Náš dům je starý, ale jejich je nový."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Jeden můj přítel“ je anglicky *a friend of mine*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A friend of mine lives here.",
+       "Bydlí tady jeden můj přítel."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "own",
+       "vlastní"
+      ],
+      [
+       "end",
+       "konec"
+      ],
+      [
+       "wash",
+       "mýt, umýt"
+      ],
+      [
+       "sell → *sold*",
+       "prodat"
+      ],
+      [
+       "food",
+       "jídlo, krmivo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Čí? Komu to patří?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Whose bag is this?",
+       "Čí je to taška?"
+      ],
+      [
+       "Whose are these shoes?",
+       "Čí jsou tyto boty?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nepleť si: *whose* je „čí“, ale *who's* je zkrácené *who is* nebo *who has*. Obojí se vyslovuje stejně (húz)."
+    }
+   ]
+  },
+  {
+   "title": "„Svůj“ v angličtině",
+   "b": [
+    {
+     "t": "text",
+     "s": "Zvláštní slovo pro „svůj“ angličtina nemá. Říká se *my, his, her* … — podle toho, kdo něco dělá. U částí těla a oblečení se obvykle nevynechává, i když v češtině ano."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He loves his son.",
+       "Miluje svého syna."
+      ],
+      [
+       "I am washing my hands.",
+       "Myji si ruce."
+      ],
+      [
+       "I have my own room.",
+       "Mám vlastní pokoj."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*Paul's*, nebo *of*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "U lidí a zvířat se přidává *'s*. K množnému číslu, které už končí na *-s*, se přidává jen apostrof: *my brother's car* — jednoho bratra, *my brothers' car* — více bratrů. Ale: *the children's room* — dětský pokoj."
+    },
+    {
+     "t": "text",
+     "s": "U věcí a míst se často říká *of*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We live at the end of the street.",
+       "Bydlíme na konci ulice."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor: *its* a *it's*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*its* bez apostrofu je „jeho, její, svůj“, ale *it's* je zkrácené *it is* nebo *it has*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The dog is eating its food.",
+       "Pes žere své krmivo."
+      ],
+      [
+       "It's a big dog.",
+       "Je to velký pes."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Tato taška je moje.",
+       "This bag is mine."
+      ],
+      [
+       "Čí je to klíč?",
+       "Whose key is this?"
+      ],
+      [
+       "Je tento pes tvůj?",
+       "Is this dog yours?"
+      ],
+      [
+       "Není to její kniha, je moje.",
+       "It is not her book; it is mine."
+      ],
+      [
+       "Prodali svůj dům.",
+       "They sold their house."
+      ],
+      [
+       "Paul je jeden můj přítel.",
+       "Paul is a friend of mine."
+      ],
+      [
+       "Ona má vlastní auto.",
+       "She has her own car."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 21. lekci"
+}

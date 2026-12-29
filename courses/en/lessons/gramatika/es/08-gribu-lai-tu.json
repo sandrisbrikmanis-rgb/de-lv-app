@@ -1,0 +1,223 @@
+{
+ "id": "pageWantYouTo",
+ "title": "Quiero que tú…",
+ "subtitle": "I want you to come, let me go",
+ "intro": "En español se dice «quiero que vengas». En inglés aquí no hay ninguna palabra para «que»: se dice *I want you to come*, literalmente «quiero a ti venir».",
+ "sections": [
+  {
+   "title": "La idea principal",
+   "b": [
+    {
+     "t": "text",
+     "s": "El orden es este: *want* + quién (*me, you, him, her, us, them* o un nombre, por ejemplo, *Paul*) + *to* + la forma básica."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want you to come.",
+       "Quiero que vengas."
+      ],
+      [
+       "She wants me to help her.",
+       "Ella quiere que yo la ayude."
+      ],
+      [
+       "We don't want him to know.",
+       "No queremos que él lo sepa."
+      ],
+      [
+       "Do you want me to wait?",
+       "¿Quieres que espere?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Más cortés es *I'd like you to…*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I'd like you to read this.",
+       "Me gustaría que leyeras esto."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palabras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "decir; mandar"
+      ],
+      [
+       "ask",
+       "preguntar; pedir"
+      ],
+      [
+       "let → *let* → *let*",
+       "dejar, permitir"
+      ],
+      [
+       "make → *made* → *made*",
+       "obligar; hacer"
+      ],
+      [
+       "know",
+       "saber"
+      ],
+      [
+       "wait",
+       "esperar"
+      ],
+      [
+       "stay",
+       "quedarse"
+      ],
+      [
+       "shop",
+       "tienda"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pedir y mandar: *ask*, *tell*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lo mismo se hace con *ask* (pedir) y *tell* (mandar, decir que se haga algo):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I asked him to close the door.",
+       "Le pedí que cerrara la puerta. (a él)"
+      ],
+      [
+       "Mother told us to clean the room.",
+       "Mi madre nos mandó limpiar la habitación."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "En la negación, *not* va delante de *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me not to wait.",
+       "Él me dijo que no esperara."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sin *to*: *let* y *make*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Detrás de *let* (dejar) y *make* (obligar, hacer) va la forma básica sin *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Let me go!",
+       "¡Déjame ir!"
+      ],
+      [
+       "My parents let me stay.",
+       "Mis padres me dejaron quedarme."
+      ],
+      [
+       "The teacher made us write it again.",
+       "El profesor nos hizo escribirlo otra vez."
+      ],
+      [
+       "Don't make me laugh!",
+       "¡No me hagas reír!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Let's go!* significa «¡Vamos!». Detrás de *help* se puede poner *to* o no ponerlo: *He helped me carry the bag.*"
+    }
+   ]
+  },
+  {
+   "title": "«Para»: la finalidad",
+   "b": [
+    {
+     "t": "text",
+     "s": "Si dices para qué haces algo tú mismo, basta con *to* y la forma básica. «Para ayudar» es *to help*, sin *for*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I came to help you.",
+       "Vine para ayudarte."
+      ],
+      [
+       "He went to the shop to buy milk.",
+       "Él fue a la tienda a comprar leche."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduce",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Quiero que trabajes.",
+       "I want you to work."
+      ],
+      [
+       "Él quiere que esperemos.",
+       "He wants us to wait."
+      ],
+      [
+       "No quiero que ellos lo vean.",
+       "I do not want them to see it."
+      ],
+      [
+       "¡Pídele que venga! (a ella)",
+       "Ask her to come!"
+      ],
+      [
+       "Ella me dijo que no fuera. (con *tell* y *go*)",
+       "She told me not to go."
+      ],
+      [
+       "¡Déjalo hablar! (a él)",
+       "Let him speak!"
+      ],
+      [
+       "Vine para comer.",
+       "I came to eat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado después de la página «El pasado»"
+}

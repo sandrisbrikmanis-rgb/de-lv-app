@@ -1,0 +1,242 @@
+{
+ "id": "pageMustHaveTo",
+ "title": "Duhet, nuk është nevoja, nuk lejohet",
+ "subtitle": "must, mustn't, don't have to, should",
+ "intro": "*must*, *have to* dhe *should* i njeh tashmë. Këtu janë mohimi, ku gabohet lehtë, dhe mënyra si flitet për nevojën në të shkuarën dhe në të ardhmen.",
+ "sections": [
+  {
+   "title": "Përmbledhje e shkurtër",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I must*",
+       "duhet të",
+       "e mendoj vetë kështu ose i tillë është rregulli"
+      ],
+      [
+       "*I have to*",
+       "duhet të, më duhet të",
+       "e kërkojnë të tjerët ose rrethanat; më i shpeshtë në bisedë"
+      ],
+      [
+       "*I should*",
+       "do të duhej të",
+       "këshillë"
+      ],
+      [
+       "*you mustn't*",
+       "nuk të lejohet të",
+       "ndalim"
+      ],
+      [
+       "*you don't have to*",
+       "nuk është nevoja të",
+       "nuk duhet patjetër, por lejohet"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në fjalën *mustn't* shkronja e parë *t* nuk shqiptohet: (MAsnt)."
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pay → *paid*",
+       "paguaj"
+      ],
+      [
+       "wait",
+       "pres"
+      ],
+      [
+       "sleep",
+       "fle"
+      ],
+      [
+       "swim",
+       "notoj"
+      ],
+      [
+       "true",
+       "i vërtetë"
+      ],
+      [
+       "something",
+       "diçka"
+      ],
+      [
+       "so much",
+       "kaq shumë"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nuk lejohet apo nuk është nevoja?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Në kuptim *must* dhe *have to* janë të ngjashme, por në mohim do të thonë gjëra krejt të ndryshme:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You mustn't open this door.",
+       "Nuk të lejohet ta hapësh këtë derë."
+      ],
+      [
+       "You don't have to open the door.",
+       "Nuk është nevoja ta hapësh derën. (por mundesh)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Për një ndalim në bisedë shpesh thuhet edhe *can't*. Në anglishten britanike “nuk është nevoja” mund të thuhet edhe me *needn't*: *You needn't wait.* — Nuk është nevoja të presësh."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You can't swim here.",
+       "Këtu nuk lejohet të notosh."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dje dhe nesër",
+   "b": [
+    {
+     "t": "text",
+     "s": "Folja *must* nuk ka të shkuar. Në të shkuarën thuhet *had to*, në të ardhmen *will have to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had to work yesterday.",
+       "Dje më duhej të punoja."
+      ],
+      [
+       "Did you have to pay?",
+       "A të duhej të paguaje?"
+      ],
+      [
+       "You will have to wait.",
+       "Do të të duhet të presësh."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në pyetje dhe në mohim *have to* kërkon *do, does* ose *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Does he have to go?",
+       "A duhet të shkojë ai?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*should* — këshillë",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You should sleep more.",
+       "Do të duhej të flije më shumë."
+      ],
+      [
+       "You shouldn't eat so much sugar.",
+       "Nuk do të duhej të haje kaq shumë sheqer."
+      ],
+      [
+       "Should I call him?",
+       "A duhet t’i telefonoj atij?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Me siguri",
+   "b": [
+    {
+     "t": "text",
+     "s": "Me *must* mund edhe të nxjerrësh një përfundim, ashtu si me “duhet të jetë” në shqip. E kundërta atëherë është *can't*, jo *mustn't*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He must be ill.",
+       "Ai duhet të jetë i sëmurë."
+      ],
+      [
+       "That can't be true.",
+       "Kjo nuk mund të jetë e vërtetë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Duhet të shkoj në shtëpi. (me *have to*)",
+       "I have to go home."
+      ],
+      [
+       "Nuk të lejohet të luash këtu. (me *must*)",
+       "You must not play here."
+      ],
+      [
+       "Nuk është nevoja që ajo të punojë. (me *have to*)",
+       "She does not have to work."
+      ],
+      [
+       "Dje na u desh të prisnim.",
+       "We had to wait yesterday."
+      ],
+      [
+       "Do të duhej të haje diçka.",
+       "You should eat something."
+      ],
+      [
+       "Ata me siguri janë në shtëpi. (me *must*)",
+       "They must be at home."
+      ],
+      [
+       "A duhet të vij unë? (me *have to*)",
+       "Do I have to come?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas faqes “E shkuara”"
+}

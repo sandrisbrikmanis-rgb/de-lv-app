@@ -1,0 +1,258 @@
+{
+ "id": "pagePassive",
+ "title": "Co je postaveno, co se dělá",
+ "subtitle": "it is made, it was built, I was told",
+ "intro": "Někdy není důležité nebo známé, kdo něco dělá: dům byl postaven, dveře se musí zavřít. Anglicky je pak potřeba *be* a třetí tvar.",
+ "sections": [
+  {
+   "title": "Jak se to tvoří",
+   "b": [
+    {
+     "t": "text",
+     "s": "Čas ukazuje *be*, třetí tvar se nemění."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is made*",
+       "vyrábí se, dělá se",
+       "obvykle"
+      ],
+      [
+       "*is being repaired*",
+       "(právě teď) se opravuje",
+       "právě teď"
+      ],
+      [
+       "*was built*",
+       "byl postaven",
+       "v minulosti"
+      ],
+      [
+       "*has been sold*",
+       "je prodaný",
+       "už je to hotové"
+      ],
+      [
+       "*will be opened*",
+       "bude otevřen",
+       "v budoucnosti"
+      ],
+      [
+       "*must be closed*",
+       "musí být zavřený, musí se zavřít",
+       "je to nutné"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paper is made from wood.",
+       "Papír se vyrábí ze dřeva."
+      ],
+      [
+       "This house was built in 1920.",
+       "Tento dům byl postaven v roce 1920."
+      ],
+      [
+       "The car has been sold.",
+       "Auto je prodané."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "build → *built* → *built*",
+       "stavět, postavit"
+      ],
+      [
+       "sell → *sold* → *sold*",
+       "prodat"
+      ],
+      [
+       "make → *made* → *made*",
+       "dělat, vyrábět"
+      ],
+      [
+       "tell → *told* → *told*",
+       "říct"
+      ],
+      [
+       "steal → *stole* → *stolen*",
+       "ukrást"
+      ],
+      [
+       "repair",
+       "opravovat, opravit"
+      ],
+      [
+       "wait",
+       "čekat"
+      ],
+      [
+       "phone",
+       "telefon"
+      ],
+      [
+       "hair",
+       "vlasy"
+      ],
+      [
+       "English",
+       "angličtina; anglicky"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ještě několik časů",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The bridge is being repaired.",
+       "Most se právě opravuje."
+      ],
+      [
+       "A new school will be opened here.",
+       "Bude tady otevřena nová škola."
+      ],
+      [
+       "The door must be closed.",
+       "Dveře musí být zavřené."
+      ],
+      [
+       "When was this bridge built?",
+       "Kdy byl postaven tento most?"
+      ],
+      [
+       "English is not spoken here.",
+       "Tady se anglicky nemluví."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Chceme-li přece jen říct, kdo to udělal, používá se *by*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book was written by a teacher.",
+       "Knihu napsal učitel."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Řekli mi, dali mi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Česky se říká „řekli mi“ a není řečeno, kdo to byl. V angličtině věta začíná člověkem, kterému to řekli nebo dali:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was told to wait.",
+       "Řekli mi, abych počkal."
+      ],
+      [
+       "We were given two keys.",
+       "Dali nám dva klíče."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pokud někdo něco ukradl, věta začíná ukradenou věcí:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "His phone was stolen.",
+       "Ukradli mu telefon."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Udělá mi to někdo jiný",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dělá-li práci pro tebe odborník (česky „nechat si něco udělat“), řekni *have* + věc + třetí tvar:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had my hair cut.",
+       "Nechal jsem si ostříhat vlasy. (byl jsem u kadeřníka)"
+      ],
+      [
+       "We are having the roof repaired.",
+       "Necháváme si opravit střechu. (dělá to řemeslník)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*I cut my hair* by znamenalo, že sis vlasy ostříhal sám."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dům je prodaný. (s *have*)",
+       "The house has been sold."
+      ],
+      [
+       "Tato kniha byla napsána v Londýně.",
+       "This book was written in London."
+      ],
+      [
+       "Kdy byl postaven tento dům?",
+       "When was this house built?"
+      ],
+      [
+       "Tady se mluví anglicky.",
+       "English is spoken here."
+      ],
+      [
+       "Řekli mi, abych přišel.",
+       "I was told to come."
+      ],
+      [
+       "Dopis napsala Anna. (s *by*)",
+       "The letter was written by Anna."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po stránce „Minulý čas“"
+}

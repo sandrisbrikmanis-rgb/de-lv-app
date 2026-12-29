@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "Eller hur? Jag också!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "På svenska räcker det med ”eller hur?” och ”jag också”. På engelska upprepar man i båda fallen hjälpverbet från den första satsen.",
+ "sections": [
+  {
+   "title": "Vilket ord ska upprepas?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "samma ord"
+      ],
+      [
+       "*have* med tredje formen: *you have eaten*",
+       "*have* eller *has*"
+      ],
+      [
+       "vanlig presens: *you live, you have a car*",
+       "*do* eller *does*"
+      ],
+      [
+       "vanligt preteritum: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Det är kallt i dag, eller hur?"
+      ],
+      [
+       "You live here, don't you?",
+       "Du bor här, eller hur?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "Paul gick hem, eller hur?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "trött"
+      ],
+      [
+       "hungry",
+       "hungrig"
+      ],
+      [
+       "tomorrow",
+       "i morgon"
+      ],
+      [
+       "know",
+       "veta"
+      ],
+      [
+       "think",
+       "tänka, tro"
+      ],
+      [
+       "hope",
+       "hoppas"
+      ],
+      [
+       "swim",
+       "simma"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Eller hur?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om satsen inte är nekande står det en negation i slutet. Om satsen är nekande finns ingen negation i slutet."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Hon kan simma, eller hur?"
+      ],
+      [
+       "You aren't ill, are you?",
+       "Du är inte sjuk, eller hur?"
+      ],
+      [
+       "They haven't come, have they?",
+       "De har inte kommit, eller hur?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I slutet står alltid ett pronomen (*he, she, it* …), inte namnet *Paul*. Efter *I am* säger man *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Om rösten sjunker i slutet väntar du dig bara medhåll; om den stiger frågar du på riktigt."
+    }
+   ]
+  },
+  {
+   "title": "Jag också, inte jag heller",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Jag också.",
+       "svar på en sats utan negation"
+      ],
+      [
+       "*Neither … I.*",
+       "Inte jag heller.",
+       "svar på en nekande sats"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Jag är trött. – Jag också."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Jag tycker om te. – Jag också."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "Jag tycker inte om soppa. – Inte jag heller."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "Mary gick hem, och det gjorde Paul också."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Enklare kan man i samtal säga *Me too* (jag också) och *Me neither* (inte jag heller)."
+    }
+   ]
+  },
+  {
+   "title": "Korta svar",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "Har du ätit? – Ja."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "Kommer han? – Nej."
+      ],
+      [
+       "Is he ill? – I think so.",
+       "Är han sjuk? – Jag tror det."
+      ],
+      [
+       "Is he ill? – I don't think so.",
+       "Är han sjuk? – Det tror jag inte."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "Regnar det? – Det hoppas jag inte."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Du är trött, eller hur?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Hon arbetar här, eller hur?",
+       "She works here, doesn't she?"
+      ],
+      [
+       "De kom, eller hur?",
+       "They came, didn't they?"
+      ],
+      [
+       "Du kan inte komma, eller hur?",
+       "You can't come, can you?"
+      ],
+      [
+       "Jag är hungrig. – Jag också. (med *so*)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "Jag vet inte. – Inte jag heller. (med *neither*)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "Kommer han? – Jag tror det. (med *will*)",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter sidorna ”Dåtid” och ”Framtid”"
+}

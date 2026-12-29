@@ -1,0 +1,240 @@
+{
+ "id": "pageReported",
+ "title": "Han sagde, at …",
+ "subtitle": "he said he was ill, she asked where I lived",
+ "intro": "Når man genfortæller, hvad en anden har sagt, går verbet som regel et skridt tilbage i tid efter *said*: *he said he was ill*. Det ligner dansk: »han sagde, at han var syg«.",
+ "sections": [
+  {
+   "title": "Et skridt tilbage",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*am, is* → *was*, *are* → *were*",
+       "er"
+      ],
+      [
+       "*live* → *lived*",
+       "bor"
+      ],
+      [
+       "*went, have gone* → *had gone*",
+       "gik, er gået"
+      ],
+      [
+       "*will* → *would*",
+       "vil (fremtid)"
+      ],
+      [
+       "*can* → *could*",
+       "kan"
+      ],
+      [
+       "*must, have to* → *had to*",
+       "skal, er nødt til at"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He said that he was ill.",
+       "Han sagde, at han var syg."
+      ],
+      [
+       "She said she would come.",
+       "Hun sagde, at hun ville komme."
+      ],
+      [
+       "Paul said he couldn't swim.",
+       "Paul sagde, at han ikke kunne svømme."
+      ],
+      [
+       "They said they had seen a wolf.",
+       "De sagde, at de havde set en ulv."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ordet *that* (at) kan udelades. Man sætter ikke komma foran det, selv om man ofte gør det på dansk."
+    },
+    {
+     "t": "text",
+     "s": "Personen og tidsudtrykkene ændrer sig også: *I* → *he* eller *she*, *tomorrow* → *the next day*, *yesterday* → *the day before*."
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "sige (til nogen)"
+      ],
+      [
+       "swim",
+       "svømme"
+      ],
+      [
+       "tired",
+       "træt"
+      ],
+      [
+       "hungry",
+       "sulten"
+      ],
+      [
+       "know",
+       "vide"
+      ],
+      [
+       "station",
+       "station"
+      ],
+      [
+       "happy",
+       "glad, lykkelig"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Når tiden ikke ændrer sig",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når der står nutid i begyndelsen, bliver alt, som det var. Også efter *said* må man gerne lade være med at ændre tiden, hvis det stadig er sådan:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He says he is ill.",
+       "Han siger, at han er syg."
+      ],
+      [
+       "She said she lives in London.",
+       "Hun sagde, at hun bor i London. (det gør hun stadig)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*say* eller *tell*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Efter *tell* siger man straks, hvem man siger det til. Efter *say* nævner man ikke personen, eller også sætter man *to* foran. På dansk er det »sige« begge steder."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me that he was tired.",
+       "Han sagde til mig, at han var træt."
+      ],
+      [
+       "What did she say to you?",
+       "Hvad sagde hun til dig?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hun spurgte, hvor …",
+   "b": [
+    {
+     "t": "text",
+     "s": "I et genfortalt spørgsmål er ordstillingen som i en almindelig sætning: man skal ikke bruge *do, does, did*. »Om« hedder *if*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She asked where I lived.",
+       "Hun spurgte, hvor jeg boede."
+      ],
+      [
+       "He asked if I was hungry.",
+       "Han spurgte, om jeg var sulten."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sådan er det også i et høfligt spørgsmål og efter *I don't know*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Do you know where the station is?",
+       "Ved du, hvor stationen er?"
+      ],
+      [
+       "I don't know what he wants.",
+       "Jeg ved ikke, hvad han vil have."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas på",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når man genfortæller en bøn eller en ordre, siger man *ask* eller *tell* og *to*: *He told me to wait.* — Han sagde, at jeg skulle vente."
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hun sagde, at hun var glad.",
+       "She said that she was happy."
+      ],
+      [
+       "Han sagde, at han ville hjælpe.",
+       "He said that he would help."
+      ],
+      [
+       "Jeg sagde til ham, at jeg ikke havde tid. (med *tell* og *no*)",
+       "I told him that I had no time."
+      ],
+      [
+       "Mary siger, at hun er syg.",
+       "Mary says that she is ill."
+      ],
+      [
+       "Hun spurgte, hvor Paul var.",
+       "She asked where Paul was."
+      ],
+      [
+       "Han spurgte, om jeg kunne synge.",
+       "He asked if I could sing."
+      ],
+      [
+       "Ved du, hvor han bor?",
+       "Do you know where he lives?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter siderne »Fortid« og »Hvad der var i gang, og hvordan det var før«"
+}

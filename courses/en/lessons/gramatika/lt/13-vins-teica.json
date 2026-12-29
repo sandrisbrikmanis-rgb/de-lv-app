@@ -1,0 +1,240 @@
+{
+ "id": "pageReported",
+ "title": "Jis pasakė, kad…",
+ "subtitle": "he said he was ill, she asked where I lived",
+ "intro": "Kai perpasakojami kito žmogaus žodžiai, lietuviškai laikas nesikeičia: jis pasakė, kad serga. Angliškai po *said* laikas paprastai žengia žingsnį atgal: *he said he was ill*.",
+ "sections": [
+  {
+   "title": "Žingsnis atgal",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*am, is* → *was*, *are* → *were*",
+       "yra"
+      ],
+      [
+       "*live* → *lived*",
+       "gyvena"
+      ],
+      [
+       "*went, have gone* → *had gone*",
+       "išėjo, yra išėjęs"
+      ],
+      [
+       "*will* → *would*",
+       "(būsimasis laikas)"
+      ],
+      [
+       "*can* → *could*",
+       "gali, moka"
+      ],
+      [
+       "*must, have to* → *had to*",
+       "reikia, turi (ką daryti)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He said that he was ill.",
+       "Jis pasakė, kad serga."
+      ],
+      [
+       "She said she would come.",
+       "Ji pasakė, kad ateis."
+      ],
+      [
+       "Paul said he couldn't swim.",
+       "Paulas pasakė, kad nemoka plaukti."
+      ],
+      [
+       "They said they had seen a wolf.",
+       "Jie pasakė, kad matė vilką."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Žodį *that* (kad) galima praleisti. Kablelis prieš jį nerašomas."
+    },
+    {
+     "t": "text",
+     "s": "Keičiasi ir asmuo bei laiko žodžiai: *I* → *he* arba *she*, *tomorrow* → *the next day*, *yesterday* → *the day before*."
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "pasakyti (kam nors)"
+      ],
+      [
+       "swim",
+       "plaukti, maudytis"
+      ],
+      [
+       "tired",
+       "pavargęs"
+      ],
+      [
+       "hungry",
+       "alkanas"
+      ],
+      [
+       "know",
+       "žinoti"
+      ],
+      [
+       "station",
+       "stotis"
+      ],
+      [
+       "happy",
+       "laimingas, patenkintas"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kada laikas nekeičiamas",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei pradžioje yra esamasis laikas, viskas lieka, kaip buvo. Ir po *said* laiko galima nekeisti, jei taip yra ir dabar:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He says he is ill.",
+       "Jis sako, kad serga."
+      ],
+      [
+       "She said she lives in London.",
+       "Ji pasakė, kad gyvena Londone. (dar ir dabar)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*say* ar *tell*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *tell* iškart pasakoma, kam. Po *say* žmogus nenurodomas arba pridedamas su *to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me that he was tired.",
+       "Jis man pasakė, kad yra pavargęs."
+      ],
+      [
+       "What did she say to you?",
+       "Ką ji tau pasakė?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ji paklausė, kur…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Perpasakotame klausime žodžių tvarka yra kaip paprastame sakinyje: *do, does, did* nereikia. „Ar“ yra *if*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She asked where I lived.",
+       "Ji paklausė, kur aš gyvenu."
+      ],
+      [
+       "He asked if I was hungry.",
+       "Jis paklausė, ar aš alkanas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Taip pat yra mandagiame klausime ir po *I don't know*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Do you know where the station is?",
+       "Ar žinote, kur yra stotis?"
+      ],
+      [
+       "I don't know what he wants.",
+       "Aš nežinau, ko jis nori."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei perpasakoji prašymą arba liepimą, sakyk *ask* arba *tell* ir *to*: *He told me to wait.* — Jis liepė man palaukti."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ji pasakė, kad yra laiminga.",
+       "She said that she was happy."
+      ],
+      [
+       "Jis pasakė, kad padės.",
+       "He said that he would help."
+      ],
+      [
+       "Aš jam pasakiau, kad neturiu laiko. (su *tell* ir *no*)",
+       "I told him that I had no time."
+      ],
+      [
+       "Mary sako, kad serga.",
+       "Mary says that she is ill."
+      ],
+      [
+       "Ji paklausė, kur yra Paulas.",
+       "She asked where Paul was."
+      ],
+      [
+       "Jis paklausė, ar aš moku dainuoti.",
+       "He asked if I could sing."
+      ],
+      [
+       "Ar tu žinai, kur jis gyvena?",
+       "Do you know where he lives?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po puslapių „Būtasis laikas“ ir „Kas tuo metu vyko ir kaip buvo anksčiau“"
+}

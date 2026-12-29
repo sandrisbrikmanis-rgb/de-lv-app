@@ -1,0 +1,267 @@
+{
+ "id": "pageConnectors",
+ "title": "Vezniki",
+ "subtitle": "so, although, while, until, so that",
+ "intro": "*and, or, but* in *because* že poznaš. Tukaj je še nekaj besed, s katerimi povezujemo stavke.",
+ "sections": [
+  {
+   "title": "Zakaj in kljub čemu",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*so*",
+       "zato"
+      ],
+      [
+       "*because of* + samostalnik",
+       "zaradi"
+      ],
+      [
+       "*although*",
+       "čeprav"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It was raining, so we stayed at home.",
+       "Deževalo je, zato smo ostali doma."
+      ],
+      [
+       "We stayed at home because of the rain.",
+       "Zaradi dežja smo ostali doma."
+      ],
+      [
+       "Although it was raining, we went out.",
+       "Čeprav je deževalo, smo šli ven."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "stay",
+       "ostati"
+      ],
+      [
+       "wait",
+       "čakati"
+      ],
+      [
+       "buy",
+       "kupiti"
+      ],
+      [
+       "wash",
+       "umiti, prati"
+      ],
+      [
+       "understand",
+       "razumeti"
+      ],
+      [
+       "tired",
+       "utrujen"
+      ],
+      [
+       "sleep",
+       "spati"
+      ],
+      [
+       "tomorrow",
+       "jutri"
+      ],
+      [
+       "coffee",
+       "kava"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kdaj?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*while*",
+       "medtem ko",
+       "v istem času"
+      ],
+      [
+       "*until*",
+       "dokler ne",
+       "do tistega trenutka"
+      ],
+      [
+       "*as soon as*",
+       "takoj ko, brž ko"
+      ],
+      [
+       "*before*",
+       "preden"
+      ],
+      [
+       "*after*",
+       "potem ko"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ob „dokler“ v pomenu *until* je v slovenščini nikalnica: „dokler se ne vrnem“. V angleščini za *until* glagola ne zanikamo. *while* je „medtem ko“:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait here while I buy the bread!",
+       "Počakaj tukaj, medtem ko kupujem kruh!"
+      ],
+      [
+       "Wait here until I come back!",
+       "Počakaj tukaj, dokler se ne vrnem!"
+      ],
+      [
+       "Call me as soon as you get home!",
+       "Pokliči me, takoj ko prideš domov!"
+      ],
+      [
+       "Wash your hands before you eat!",
+       "Umij si roke, preden ješ!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Za temi besedami o prihodnosti govorimo v sedanjiku, brez *will*."
+    }
+   ]
+  },
+  {
+   "title": "Da, da bi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Če dejanje opravlja nekdo drug, reci *so that*; za tem je pogosto *can* ali *could*. Če ga opravlja ista oseba, pogosto zadostuje *to*: *I came to help you.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Speak slowly so that I can understand you!",
+       "Govori počasi, da te bom lahko razumel!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tako … kot, ali … ali, ne … ne",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*both … and*",
+       "tako … kot, in … in"
+      ],
+      [
+       "*either … or*",
+       "ali … ali"
+      ],
+      [
+       "*neither … nor*",
+       "ne … ne"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Both Paul and Mary are coming.",
+       "Prideta tako Paul kot Mary."
+      ],
+      [
+       "You can have either tea or coffee.",
+       "Dobiš lahko ali čaj ali kavo."
+      ],
+      [
+       "Neither Paul nor Mary came.",
+       "Nista prišla ne Paul ne Mary."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*neither … nor* že izraža zanikanje, zato *not* ni več potreben. V slovenščini zanikamo tudi glagol: „nista prišla ne Paul ne Mary“."
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "V angleščini v isti povedi ne uporabljamo hkrati *although* in *but*. Prav tako ne uporabljamo skupaj *because* in *so*. Zadostuje ena beseda."
+    },
+    {
+     "t": "text",
+     "s": "Če se poved začne z *although, when, while* ali *because*, dela ločimo z vejico. Če je ta beseda na sredini, vejice običajno ne pišemo, drugače kot v slovenščini."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nisem prišel, ker sem bil bolan.",
+       "I did not come because I was sick."
+      ],
+      [
+       "Bil je bolan, zato ni prišel.",
+       "He was sick, so he did not come."
+      ],
+      [
+       "Čeprav je bila utrujena, je delala.",
+       "Although she was tired, she worked."
+      ],
+      [
+       "Medtem ko sem bral, so otroci spali. (v obeh delih *-ing*)",
+       "While I was reading, the children were sleeping."
+      ],
+      [
+       "Počakaj, dokler ne pridem!",
+       "Wait until I come!"
+      ],
+      [
+       "Zapri vrata, preden greš ven!",
+       "Close the door before you go out!"
+      ],
+      [
+       "Pridi ali danes ali jutri!",
+       "Come either today or tomorrow!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po strani „Kaj se je takrat dogajalo in kako je bilo nekoč“"
+}

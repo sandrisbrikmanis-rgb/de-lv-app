@@ -1,0 +1,316 @@
+{
+ "id": "pageTime",
+ "title": "Horas, dias e datas",
+ "subtitle": "at six, on Monday, in May, half past six",
+ "intro": "Aqui aprendes a dizer que horas são e quando acontece alguma coisa: *at*, *on* ou *in*.",
+ "sections": [
+  {
+   "title": "Que horas são?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What time is it?",
+       "Que horas são?"
+      ],
+      [
+       "It is six o'clock.",
+       "São seis horas."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ten past six",
+       "seis e dez"
+      ],
+      [
+       "a quarter past six",
+       "seis e um quarto"
+      ],
+      [
+       "half past six",
+       "seis e meia",
+       "à letra: meia depois das seis"
+      ],
+      [
+       "twenty to seven",
+       "sete menos vinte, vinte para as sete"
+      ],
+      [
+       "a quarter to seven",
+       "sete menos um quarto, um quarto para as sete"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A meia hora conta-se como em português: «seis e meia» é *half past six*. Na linguagem falada britânica diz-se também só *half six*, e significa o mesmo: seis e meia, e não cinco e meia. Nos EUA, em vez de *past*, diz-se muitas vezes *after*: *ten after six*."
+    },
+    {
+     "t": "text",
+     "s": "*o'clock* diz-se só com a hora certa. *am* vai da meia-noite ao meio-dia, *pm* — do meio-dia à meia-noite: *7 am*, *7 pm*."
+    }
+   ]
+  },
+  {
+   "title": "Palavras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "Monday, Tuesday",
+       "segunda-feira, terça-feira"
+      ],
+      [
+       "Wednesday, Thursday",
+       "quarta-feira, quinta-feira"
+      ],
+      [
+       "Friday, Saturday, Sunday",
+       "sexta-feira, sábado, domingo"
+      ],
+      [
+       "January, February, March",
+       "janeiro, fevereiro, março"
+      ],
+      [
+       "April, May, June",
+       "abril, maio, junho"
+      ],
+      [
+       "July, August, September",
+       "julho, agosto, setembro"
+      ],
+      [
+       "October, November, December",
+       "outubro, novembro, dezembro"
+      ],
+      [
+       "leave",
+       "partir, ir-se embora"
+      ],
+      [
+       "get up",
+       "levantar-se"
+      ],
+      [
+       "I was born",
+       "eu nasci"
+      ],
+      [
+       "birthday",
+       "o aniversário, o dia de anos"
+      ],
+      [
+       "date",
+       "a data"
+      ],
+      [
+       "train",
+       "o comboio"
+      ],
+      [
+       "shop",
+       "a loja"
+      ],
+      [
+       "wait",
+       "esperar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*at*, *on* ou *in*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*at* + horas",
+       "*at six, at night, at the weekend*",
+       "às seis, à noite, no fim de semana (nos EUA: *on the weekend*)"
+      ],
+      [
+       "*on* + dia ou data",
+       "*on Monday, on 3 May, on my birthday*",
+       "na segunda-feira, a 3 de maio, no meu dia de anos"
+      ],
+      [
+       "*in* + mês, estação do ano, ano",
+       "*in May, in summer, in 2026*",
+       "em maio, no verão, em 2026"
+      ],
+      [
+       "*in* + parte do dia",
+       "*in the morning, in the evening*",
+       "de manhã, à noite (ao fim da tarde)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop opens at nine.",
+       "A loja abre às nove."
+      ],
+      [
+       "We don't work on Sundays.",
+       "Aos domingos não trabalhamos."
+      ],
+      [
+       "I was born in May.",
+       "Nasci em maio."
+      ],
+      [
+       "I drink tea in the morning.",
+       "De manhã bebo chá."
+      ],
+      [
+       "He works at night.",
+       "Ele trabalha de noite."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Antes de *this, next, last* e *every* não é precisa nenhuma destas palavrinhas:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am working this evening.",
+       "Hoje à noite trabalho."
+      ],
+      [
+       "She comes every Monday.",
+       "Ela vem todas as segundas-feiras."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A data",
+   "b": [
+    {
+     "t": "text",
+     "s": "Escreve-se *3 May*, mas diz-se *the third of May*, com o numeral ordinal, e não «três» como em português. Nos EUA escreve-se *May 3*. O ano divide-se normalmente ao meio: *1998* — *nineteen ninety-eight*, *2026* — *twenty twenty-six*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What's the date today?",
+       "Qual é a data de hoje?"
+      ],
+      [
+       "It is the third of May.",
+       "É dia três de maio."
+      ],
+      [
+       "My birthday is on the tenth of June.",
+       "Faço anos a dez de junho."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Atenção aos números: *03/04/2026* é 3 de abril na Grã-Bretanha, como em Portugal, mas 4 de março nos EUA."
+    }
+   ]
+  },
+  {
+   "title": "De que horas a que horas?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "from nine to five",
+       "das nove às cinco"
+      ],
+      [
+       "until six",
+       "até às seis",
+       "todo o tempo até esse momento"
+      ],
+      [
+       "by six",
+       "até às seis",
+       "o mais tardar às seis"
+      ],
+      [
+       "in ten minutes",
+       "daqui a dez minutos"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop is open until six.",
+       "A loja está aberta até às seis."
+      ],
+      [
+       "Come back by six!",
+       "Volta até às seis! (o mais tardar)"
+      ],
+      [
+       "The bus leaves in ten minutes.",
+       "O autocarro parte daqui a dez minutos."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "O comboio parte às sete e meia.",
+       "The train leaves at half past seven."
+      ],
+      [
+       "São cinco menos dez.",
+       "It is ten to five."
+      ],
+      [
+       "A que horas te levantas?",
+       "What time do you get up?"
+      ],
+      [
+       "Ele veio na segunda-feira.",
+       "He came on Monday."
+      ],
+      [
+       "No verão está calor. (com *warm*)",
+       "It is warm in summer."
+      ],
+      [
+       "A Mary nasceu em abril.",
+       "Mary was born in April."
+      ],
+      [
+       "Espera até às oito!",
+       "Wait until eight!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado depois da lição 21"
+}

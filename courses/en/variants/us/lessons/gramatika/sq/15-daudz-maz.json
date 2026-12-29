@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Shumë, pak, dikush, askush",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Së pari duhet ditur nëse sendi mund të numërohet: *one apple, two apples*. Uji dhe paratë në anglisht nuk numërohen kështu, prandaj fjalët janë të tjera.",
+ "sections": [
+  {
+   "title": "Çfarë nuk numërohet",
+   "b": [
+    {
+     "t": "text",
+     "s": "Disa fjalë në anglisht nuk kanë shumës, dhe para tyre nuk vihet *a*: *water, bread, money, time*, edhe *information, advice, news, furniture, homework*. Në shqip disa prej tyre janë shpesh në shumës: paratë, lajmet, mobiliet."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "Ky informacion është i rëndësishëm."
+      ],
+      [
+       "The news is good.",
+       "Lajmet janë të mira."
+      ],
+      [
+       "I need some advice.",
+       "Kam nevojë për një këshillë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kur duhet vetëm një, thuaj *a piece of advice* — një këshillë."
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "para (paratë)"
+      ],
+      [
+       "advice",
+       "këshillë, këshilla"
+      ],
+      [
+       "news",
+       "lajm, lajme"
+      ],
+      [
+       "furniture",
+       "mobilie"
+      ],
+      [
+       "important",
+       "i rëndësishëm"
+      ],
+      [
+       "need",
+       "kam nevojë, më duhet"
+      ],
+      [
+       "cost",
+       "kushton"
+      ],
+      [
+       "know → *knew*",
+       "di, njoh"
+      ],
+      [
+       "buy → *bought*",
+       "blej"
+      ],
+      [
+       "at the door",
+       "te dera"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Shumë dhe pak",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "sa?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "shumë",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "disa, pak",
+       "a few",
+       "a little"
+      ],
+      [
+       "(tepër) pak",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Sa libra ke?"
+      ],
+      [
+       "How much does it cost?",
+       "Sa kushton kjo?"
+      ],
+      [
+       "We have a lot of time.",
+       "Kemi shumë kohë."
+      ],
+      [
+       "I don't have much money.",
+       "Nuk kam shumë para."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në bisedë, në fjalinë e zakonshme thuhet *a lot of*; *much* dhe *many* janë më të shpeshta në pyetje dhe në mohim."
+    },
+    {
+     "t": "text",
+     "s": "Fjala e vogël *a* e ndryshon kuptimin: me *a* diçka ka, pa *a* ka tepër pak."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "Kam pak kohë. (diçka kam)"
+      ],
+      [
+       "I have little time.",
+       "Kam pak kohë. (nuk mjafton)"
+      ],
+      [
+       "A few people came.",
+       "Erdhën disa njerëz."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në bisedë “pak” në kuptimin “tepër pak” thuhet më shpesh *very little* ose *not much*: *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "Pak njerëz e dinë këtë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikush, diçka, askush",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "dikush, diçka, diku"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "dikush, diçka, diku; askush, asgjë, askund",
+       "në pyetje dhe pas *not*"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "askush, asgjë, askund"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "të gjithë, gjithçka, kudo"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "Dikush është te dera."
+      ],
+      [
+       "Everybody knows him.",
+       "Të gjithë e njohin atë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*everybody* është “të gjithë”, por folja është si pas *he*: *everybody knows*. Në vend të *-body* shkon edhe *-one*: *someone, everyone*; vetëm *no one* shkruhet veç."
+    }
+   ]
+  },
+  {
+   "title": "Kujdes: një mohim i vetëm",
+   "b": [
+    {
+     "t": "text",
+     "s": "Në shqip mohimi është i dyfishtë: “nuk ka askënd”. Në anglisht mjafton një: ose *not*, ose *nobody*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Këtu nuk ka askënd."
+      ],
+      [
+       "I don't know anybody here.",
+       "Këtu nuk njoh askënd."
+      ],
+      [
+       "I saw nothing.",
+       "Nuk pashë asgjë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Sa mollë ke?",
+       "How many apples do you have?"
+      ],
+      [
+       "Sa para ke?",
+       "How much money do you have?"
+      ],
+      [
+       "Bleva disa libra. (me *few*)",
+       "I bought a few books."
+      ],
+      [
+       "Këtu ka pak ujë. (nuk mjafton; me *little*)",
+       "There is little water here."
+      ],
+      [
+       "Ai nuk tha asgjë. (me *did not*)",
+       "He did not say anything."
+      ],
+      [
+       "A është dikush në shtëpi?",
+       "Is anybody at home?"
+      ],
+      [
+       "Të gjithë po punojnë. (tani)",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 21"
+}

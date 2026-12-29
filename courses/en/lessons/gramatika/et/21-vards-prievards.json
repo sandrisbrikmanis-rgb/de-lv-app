@@ -1,0 +1,271 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Tegusõna koos eessõnaga",
+ "subtitle": "wait for, listen to, afraid of",
+ "intro": "Paljudel sõnadel on oma eessõna. Eesti keeles on selle asemel sageli käändelõpp, seepärast õpi need koos nagu ühte väljendit.",
+ "sections": [
+  {
+   "title": "Sagedasemad tegusõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*wait for*",
+       "ootama (keda, mida)"
+      ],
+      [
+       "*listen to*",
+       "kuulama (keda, mida)"
+      ],
+      [
+       "*look at*",
+       "vaatama (keda, mida)"
+      ],
+      [
+       "*look for*",
+       "otsima (keda, mida)"
+      ],
+      [
+       "*look after*",
+       "hoolitsema (kelle eest), järele vaatama"
+      ],
+      [
+       "*ask for*",
+       "paluma, küsima (mida)"
+      ],
+      [
+       "*talk to, talk about*",
+       "rääkima (kellega), rääkima (millest)"
+      ],
+      [
+       "*think about*",
+       "mõtlema (kellest, millest)"
+      ],
+      [
+       "*laugh at*",
+       "naerma (kelle, mille üle)"
+      ],
+      [
+       "*pay for*",
+       "maksma (mille eest)"
+      ],
+      [
+       "*depend on*",
+       "olenema, sõltuma (kellest, millest)"
+      ],
+      [
+       "*belong to*",
+       "kuuluma (kellele)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We are waiting for the bus.",
+       "Me ootame bussi."
+      ],
+      [
+       "Listen to me!",
+       "Kuula mind!"
+      ],
+      [
+       "I am looking for my key.",
+       "Ma otsin oma võtit."
+      ],
+      [
+       "Can you look after the children?",
+       "Kas sa saad laste järele vaadata?"
+      ],
+      [
+       "It depends on the weather.",
+       "See oleneb ilmast."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "bus",
+       "buss"
+      ],
+      [
+       "weather",
+       "ilm"
+      ],
+      [
+       "music",
+       "muusika"
+      ],
+      [
+       "radio",
+       "raadio"
+      ],
+      [
+       "marry → *married*",
+       "abielluma (kellega)"
+      ],
+      [
+       "doctor",
+       "arst"
+      ],
+      [
+       "phone",
+       "telefon"
+      ],
+      [
+       "pay → *paid*",
+       "maksma"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Omadussõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*afraid of*",
+       "kes kardab (keda, mida)"
+      ],
+      [
+       "*interested in*",
+       "kes on huvitatud (millest)"
+      ],
+      [
+       "*good at*",
+       "kes on osav, tubli (milles)"
+      ],
+      [
+       "*proud of*",
+       "uhke (kelle, mille üle)"
+      ],
+      [
+       "*angry with*",
+       "vihane (kelle peale)"
+      ],
+      [
+       "*married to*",
+       "abielus (kellega)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am afraid of wolves.",
+       "Ma kardan hunte."
+      ],
+      [
+       "Are you interested in music?",
+       "Kas sind huvitab muusika?"
+      ],
+      [
+       "She is angry with me.",
+       "Ta on minu peale vihane."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Küsimuses jääb eessõna lõppu",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What are you waiting for?",
+       "Mida sa ootad?"
+      ],
+      [
+       "Who are you talking to?",
+       "Kellega sa räägid?"
+      ],
+      [
+       "What does it depend on?",
+       "Millest see oleneb?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu: siin eessõna ei ole",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eesti keeles on siin käändelõpp, aga inglise keeles ei ole eessõna vaja: *answer* (vastama küsimusele), *marry* (abielluma kellegagi), *phone* (helistama kellelegi), *enter* (sisenema kuhugi)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Answer the question!",
+       "Vasta küsimusele!"
+      ],
+      [
+       "She married a doctor.",
+       "Ta abiellus arstiga."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Saabumise kohta öeldakse *arrive at the station, arrive in London*, mitte *arrive to*. Aga *go* ja *come* on sõnaga *to*; erand on *go home, come home*."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ma ootan Annat.",
+       "I am waiting for Anna."
+      ],
+      [
+       "Mida sa otsid?",
+       "What are you looking for?"
+      ],
+      [
+       "Vaata mind!",
+       "Look at me!"
+      ],
+      [
+       "Ta kuulab raadiot. (mees; praegu)",
+       "He is listening to the radio."
+      ],
+      [
+       "Ta kardab koeri. (naine; sõnaga *afraid*)",
+       "She is afraid of dogs."
+      ],
+      [
+       "See maja kuulub Paulile.",
+       "This house belongs to Paul."
+      ],
+      [
+       "Nad naeravad meie üle. (praegu)",
+       "They are laughing at us."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 21. õppetundi"
+}

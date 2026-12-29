@@ -1,0 +1,267 @@
+{
+ "id": "pageConnectors",
+ "title": "Konjunktiounen",
+ "subtitle": "so, although, while, until, so that",
+ "intro": "*and, or, but* a *because* kenns du schonn. Hei sinn nach e puer Wierder, mat deenen ee Sätz verbënnt.",
+ "sections": [
+  {
+   "title": "Grond a Géigesaz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*so*",
+       "dofir"
+      ],
+      [
+       "*because of* + Substantiv",
+       "wéinst"
+      ],
+      [
+       "*although*",
+       "obwuel"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It was raining, so we stayed at home.",
+       "Et huet gereent, dofir si mir doheem bliwwen."
+      ],
+      [
+       "We stayed at home because of the rain.",
+       "Mir si wéinst dem Reen doheem bliwwen."
+      ],
+      [
+       "Although it was raining, we went out.",
+       "Obwuel et gereent huet, si mir erausgaangen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "stay",
+       "bleiwen"
+      ],
+      [
+       "wait",
+       "waarden"
+      ],
+      [
+       "buy",
+       "kafen"
+      ],
+      [
+       "wash",
+       "wäschen"
+      ],
+      [
+       "understand",
+       "verstoen"
+      ],
+      [
+       "tired",
+       "midd"
+      ],
+      [
+       "sleep",
+       "schlofen"
+      ],
+      [
+       "tomorrow",
+       "muer"
+      ],
+      [
+       "coffee",
+       "de Kaffi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wéini?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*while*",
+       "wärend",
+       "an där Zäit"
+      ],
+      [
+       "*until*",
+       "bis",
+       "bis zu deem Moment"
+      ],
+      [
+       "*as soon as*",
+       "soubal"
+      ],
+      [
+       "*before*",
+       "ier, éier"
+      ],
+      [
+       "*after*",
+       "nodeems"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Verwiessel net: *while* seet, wat gläichzäiteg geschitt, *until* — bis wéini eppes dauert:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait here while I buy the bread!",
+       "Waart hei, wärend ech d’Brout kafen!"
+      ],
+      [
+       "Wait here until I come back!",
+       "Waart hei, bis ech zeréckkommen!"
+      ],
+      [
+       "Call me as soon as you get home!",
+       "Ruff mech un, soubal s du doheem bass!"
+      ],
+      [
+       "Wash your hands before you eat!",
+       "Wäsch dir d’Hänn, ier s du ëss!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "No dëse Wierder steet fir d’Zukunft de Present, ouni *will*."
+    }
+   ]
+  },
+  {
+   "title": "Fir datt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mécht et een aneren, da so *so that*; duerno steet dacks *can* oder *could*. Mécht déi selwecht Persoun béides, da geet dacks *to* duer: *I came to help you.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Speak slowly so that I can understand you!",
+       "Schwätz lues, fir datt ech dech verstoe kann!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Souwuel … wéi och, entweder … oder, weder … nach",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*both … and*",
+       "souwuel … wéi och"
+      ],
+      [
+       "*either … or*",
+       "entweder … oder"
+      ],
+      [
+       "*neither … nor*",
+       "weder … nach"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Both Paul and Mary are coming.",
+       "Souwuel de Paul wéi och d’Mary kommen."
+      ],
+      [
+       "You can have either tea or coffee.",
+       "Du kanns entweder Téi oder Kaffi kréien."
+      ],
+      [
+       "Neither Paul nor Mary came.",
+       "Weder de Paul nach d’Mary si komm."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mat *neither … nor* ass d’Negatioun scho gesot, dofir brauch een *not* net méi."
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "Op Englesch benotzt een *although* a *but* net zesummen an engem Saz. Och *because* a *so* benotzt een net zesummen. Eent dovu geet duer."
+    },
+    {
+     "t": "text",
+     "s": "Fänkt de Saz mat *although, when, while* oder *because* un, da trennt een déi zwee Deeler mat engem Komma. Steet dat Wuert an der Mëtt, da setzt ee meeschtens kee Komma, anescht wéi op Lëtzebuergesch."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ech sinn net komm, well ech krank war.",
+       "I did not come because I was ill."
+      ],
+      [
+       "Hie war krank, dofir ass hien net komm.",
+       "He was ill, so he did not come."
+      ],
+      [
+       "Obwuel si midd war, huet si geschafft.",
+       "Although she was tired, she worked."
+      ],
+      [
+       "Wärend ech gelies hunn, hunn d’Kanner geschlof. (zweemol *-ing*)",
+       "While I was reading, the children were sleeping."
+      ],
+      [
+       "Waart, bis ech kommen!",
+       "Wait until I come!"
+      ],
+      [
+       "Maach d’Dier zou, ier s du erausgees!",
+       "Close the door before you go out!"
+      ],
+      [
+       "Komm entweder haut oder muer!",
+       "Come either today or tomorrow!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Säit „Wat grad amgaang war a wéi et fréier war“"
+}

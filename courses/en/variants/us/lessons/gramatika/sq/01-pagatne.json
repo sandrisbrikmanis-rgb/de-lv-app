@@ -1,0 +1,557 @@
+{
+ "id": "pagePast",
+ "title": "E shkuara",
+ "subtitle": "I went, I have gone",
+ "intro": "Në anglisht për të shkuarën përdoren më shpesh dy trajta: *I went* dhe *I have gone*. Edhe shqipja ka “shkova” dhe “kam shkuar”, por përdorimi i tyre nuk përputhet gjithmonë.",
+ "sections": [
+  {
+   "title": "Dy trajta të së shkuarës",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I ate*",
+       "hëngra",
+       "ndodhi dhe mbaroi: dje, të hënën, vitin e kaluar"
+      ],
+      [
+       "*I have eaten*",
+       "kam ngrënë",
+       "e rëndësishme është çfarë kemi tani si rezultat ose nëse diçka ka ndodhur ndonjëherë në jetë; kur ndodhi, nuk thuhet"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I ate two apples yesterday.",
+       "Dje hëngra dy mollë."
+      ],
+      [
+       "I have eaten your apple.",
+       "E kam ngrënë mollën tënde. (nuk ka më mollë)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "yesterday",
+       "dje"
+      ],
+      [
+       "on Monday",
+       "të hënën"
+      ],
+      [
+       "last year",
+       "vitin e kaluar"
+      ],
+      [
+       "ago",
+       "para (*two days ago* — para dy ditësh)"
+      ],
+      [
+       "already",
+       "tashmë"
+      ],
+      [
+       "yet",
+       "tashmë (në pyetje), ende (në mohim)"
+      ],
+      [
+       "just",
+       "sapo"
+      ],
+      [
+       "ever",
+       "ndonjëherë"
+      ],
+      [
+       "never",
+       "kurrë, asnjëherë"
+      ],
+      [
+       "lose",
+       "humb"
+      ],
+      [
+       "homework",
+       "detyrë shtëpie, detyrat e shtëpisë"
+      ],
+      [
+       "for ten years",
+       "dhjetë vjet (kaq gjatë)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I worked* — shtohet *-ed*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Shumicës së foljeve në të shkuarën u shtohet *-ed*. Trajta është një e vetme për të gjitha vetat."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "work → *worked*",
+       "punoj"
+      ],
+      [
+       "dance → *danced*",
+       "vallëzoj, kërcej; *-e* është tashmë në fund, shtohet vetëm *-d*"
+      ],
+      [
+       "study → *studied*",
+       "mësoj, studioj; bashkëtingëllore + *-y* bëhet *-ied*"
+      ],
+      [
+       "play → *played*",
+       "luaj; para *-y* ka zanore, prandaj asgjë nuk ndryshon"
+      ],
+      [
+       "chop → *chopped*",
+       "çaj, pres (dru); te fjalët e shkurtra bashkëtingëllorja e fundit shpesh shkruhet dy herë"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Shqiptohet: *worked* (uë:rkt), *played* (plejd). Vetëm pas *t* dhe *d* dëgjohet edhe një rrokje më shumë: *wanted* (UA:Ntid)."
+    }
+   ]
+  },
+  {
+   "title": "*I went* — të parregulltat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Shumë folje që përdoren shpesh kanë një trajtë të vetën për të shkuarën. Mësoji menjëherë të tria trajtat: trajtën bazë, të shkuarën dhe trajtën e tretë, që përdoret bashkë me *have*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "be → *was / were* → *been*",
+       "jam"
+      ],
+      [
+       "go → *went* → *gone*",
+       "shkoj"
+      ],
+      [
+       "come → *came* → *come*",
+       "vij"
+      ],
+      [
+       "see → *saw* → *seen*",
+       "shoh"
+      ],
+      [
+       "eat → *ate* → *eaten*",
+       "ha"
+      ],
+      [
+       "take → *took* → *taken*",
+       "marr"
+      ],
+      [
+       "give → *gave* → *given*",
+       "jap"
+      ],
+      [
+       "write → *wrote* → *written*",
+       "shkruaj"
+      ],
+      [
+       "do → *did* → *done*",
+       "bëj"
+      ],
+      [
+       "have → *had* → *had*",
+       "kam"
+      ],
+      [
+       "say → *said* → *said*",
+       "them"
+      ],
+      [
+       "buy → *bought* → *bought*",
+       "blej"
+      ],
+      [
+       "lose → *lost* → *lost*",
+       "humb"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Shqiptohen ndryshe nga ç’shkruhen: *said* (sed), *ate* (ejt), *saw* (so:), *bought* (bo:t), *done* (dan), *gone* (go:n), *was* (uaz), *were* (uë:r)."
+    },
+    {
+     "t": "text",
+     "s": "Edhe këtu trajta e së shkuarës është një e vetme për të gjitha vetat. Përjashtim bën vetëm *be* (jam): ajo ka dy, *was* dhe *were*. Trajta e tretë është *been*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*work*",
+      "*go*",
+      "*be*"
+     ],
+     "rows": [
+      [
+       "I",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "he / she / it",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "we",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "they",
+       "worked",
+       "went",
+       "were"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Anna bought bread and milk on Monday.",
+       "Të hënën Anna bleu bukë dhe qumësht."
+      ],
+      [
+       "The boy opened the door and went out.",
+       "Djali hapi derën dhe doli jashtë."
+      ],
+      [
+       "Grandfather had a dog.",
+       "Gjyshi kishte një qen."
+      ],
+      [
+       "We were at school yesterday.",
+       "Dje ishim në shkollë."
+      ],
+      [
+       "There was a wolf in the forest.",
+       "Në pyll kishte një ujk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pyetja dhe mohimi me *did*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Në të tashmen pyetja bëhet me *do* ose *does*, në të shkuarën me *did* për të gjitha vetat. *did* e tregon tashmë të shkuarën, prandaj folja mbetet në trajtën bazë: *Did you go?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you see my brother?",
+       "A e pe vëllanë tim?"
+      ],
+      [
+       "What did he do yesterday?",
+       "Çfarë bëri ai dje?"
+      ],
+      [
+       "I did not go to school on Monday.",
+       "Të hënën nuk shkova në shkollë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në bisedë *did not* thuhet shkurt: *didn't*. Po ashtu *was not* — *wasn't*, *were not* — *weren't*. Kur *who* do të thotë “kush?”, *did* nuk duhet: *Who opened the window?* — Kush e hapi dritaren?"
+    },
+    {
+     "t": "text",
+     "s": "Edhe me *was* dhe *were* nuk duhet *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Was Mary at home?",
+       "A ishte Mary në shtëpi?"
+      ],
+      [
+       "The children were not in the garden.",
+       "Fëmijët nuk ishin në kopsht."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have eaten* — kam ngrënë",
+   "b": [
+    {
+     "t": "text",
+     "s": "Merr *have* (pas *he, she, it* — *has*) dhe trajtën e tretë. Te foljet e rregullta trajta e tretë është e njëjtë me të shkuarën: *worked*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*have*",
+      "*work*",
+      "*eat*"
+     ],
+     "rows": [
+      [
+       "I",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "he / she / it",
+       "has",
+       "worked",
+       "eaten"
+      ],
+      [
+       "we",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "they",
+       "have",
+       "worked",
+       "eaten"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në pyetje *have* vihet përpara, në mohim shtohet *not*. Në bisedë thuhet shkurt: *I've, he's, haven't, hasn't*."
+    },
+    {
+     "t": "text",
+     "s": "*already, just, never* dhe *ever* zakonisht qëndrojnë para trajtës së tretë, kurse *yet* — në fund të fjalisë."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you written the letter?",
+       "A e ke shkruar letrën?"
+      ],
+      [
+       "He has already gone home.",
+       "Ai ka shkuar tashmë në shtëpi."
+      ],
+      [
+       "The children have not done their homework yet.",
+       "Fëmijët ende nuk i kanë bërë detyrat e shtëpisë."
+      ],
+      [
+       "I have never seen a wolf.",
+       "Nuk kam parë kurrë ujk."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kujdes me dy fjali të ngjashme:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paul has gone to London.",
+       "Pauli ka shkuar në Londër. (nuk është këtu)"
+      ],
+      [
+       "Paul has been to London.",
+       "Pauli ka qenë në Londër. (dhe është kthyer)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cilën trajtë të zgjedhësh?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kur thua ose pyet se kur ndodhi diçka (*yesterday, on Monday, last year, two days ago, when?*), thuaj *I went*. Me këto fjalë *I have gone* nuk përdoret."
+    },
+    {
+     "t": "text",
+     "s": "*I went* thuhet edhe kur tregon çfarë ndodhi ose si ishte atëherë dhe koha del e qartë nga tregimi: *The boy opened the door and went out.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lost my key yesterday.",
+       "Dje humba çelësin."
+      ],
+      [
+       "I have lost my key.",
+       "E kam humbur çelësin. (ende nuk e kam)"
+      ],
+      [
+       "When did you see him?",
+       "Kur e pe atë?"
+      ],
+      [
+       "Have you ever seen him?",
+       "A e ke parë ndonjëherë atë?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Me *just, already* dhe *yet* në anglishten britanike zakonisht përdoret *have*, në Amerikë shpesh thuhet edhe pa të:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have just seen Paul.",
+       "Sapo e pashë Paulin. (kështu thuhet zakonisht në Britaninë e Madhe)"
+      ],
+      [
+       "I just saw Paul.",
+       "Sapo e pashë Paulin. (kështu thuhet shpesh në Amerikë)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "Në shqip mund të thuash “vitin e kaluar kam qenë në Londër”. Në anglisht viti e tregon tashmë se kur, prandaj *have* nuk përdoret:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was in London last year.",
+       "Vitin e kaluar isha në Londër."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kur diçka filloi më parë dhe vazhdon ende, në shqip përdoret e tashmja, kurse në anglisht *have* dhe trajta e tretë. Për këtë ka një faqe më vete."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have lived here for ten years.",
+       "Jetoj këtu prej dhjetë vjetësh."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dje bleva një libër.",
+       "I bought a book yesterday."
+      ],
+      [
+       "A punove dje?",
+       "Did you work yesterday?"
+      ],
+      [
+       "Të hënën ajo nuk erdhi në shkollë.",
+       "She did not come to school on Monday."
+      ],
+      [
+       "Ku ishe dje?",
+       "Where were you yesterday?"
+      ],
+      [
+       "Pamë një ujk para dy ditësh.",
+       "We saw a wolf two days ago."
+      ],
+      [
+       "Nuk kam qenë kurrë në Londër.",
+       "I have never been to London."
+      ],
+      [
+       "Pauli e ka shkruar tashmë këtë letër.",
+       "Paul has already written this letter."
+      ],
+      [
+       "A kanë ngrënë tashmë fëmijët? (me *yet*)",
+       "Have the children eaten yet?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 21"
+}

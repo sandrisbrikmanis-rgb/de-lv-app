@@ -1,0 +1,273 @@
+{
+ "id": "pageIngOrTo",
+ "title": "-ing või to?",
+ "subtitle": "I enjoy reading, I want to read",
+ "intro": "Eesti keeles öeldakse „mulle meeldib lugeda” ja „ma tahan lugeda”: mõlemal juhul on „lugeda”. Inglise keeles on teine tegusõna kas sõnaga *to* või lõpuga *-ing*. Selle määrab esimene sõna, nii nagu eesti keeles „tahan lugeda”, aga „hakkan lugema”.",
+ "sections": [
+  {
+   "title": "Kaks võimalust",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want to read.",
+       "Ma tahan lugeda."
+      ],
+      [
+       "I enjoy reading.",
+       "Mulle meeldib lugeda."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Milline sõna mida nõuab, tuleb ära õppida. Sõnade *can, must, should, will, would* järel ei ole ei *to* ega *-ing*: *I can swim.*"
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decide",
+       "otsustama"
+      ],
+      [
+       "hope",
+       "lootma"
+      ],
+      [
+       "promise",
+       "lubama (lubadust andma)"
+      ],
+      [
+       "need",
+       "vajama, vaja olema"
+      ],
+      [
+       "enjoy",
+       "nautima, meeldima"
+      ],
+      [
+       "finish",
+       "lõpetama, valmis saama"
+      ],
+      [
+       "stop",
+       "lõpetama, katkestama; peatuma"
+      ],
+      [
+       "mind",
+       "midagi selle vastu olema, vastu olema"
+      ],
+      [
+       "remember",
+       "mäletama, meeles pidama"
+      ],
+      [
+       "forget",
+       "unustama"
+      ],
+      [
+       "without",
+       "ilma"
+      ],
+      [
+       "swim",
+       "ujuma"
+      ],
+      [
+       "wait",
+       "ootama"
+      ],
+      [
+       "soon",
+       "varsti"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnaga *to*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sõnaga *to* kasutatakse näiteks *want, would like, need, decide, hope, promise, learn*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We decided to stay at home.",
+       "Me otsustasime koju jääda."
+      ],
+      [
+       "She promised to write.",
+       "Ta lubas kirjutada."
+      ],
+      [
+       "I hope to see you soon.",
+       "Ma loodan sind varsti näha."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lõpuga *-ing*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lõpuga *-ing* kasutatakse näiteks *enjoy, finish, stop* (lõpetama), *mind, keep* (jätkama)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you finished eating?",
+       "Kas sa oled söömise lõpetanud?"
+      ],
+      [
+       "Stop laughing!",
+       "Lõpeta naermine!"
+      ],
+      [
+       "Would you mind waiting?",
+       "Kas te palun ootaksite? (sõna-sõnalt: kas teil oleks midagi ootamise vastu?)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sõnade *like, love, start* ja *begin* järel sobivad mõlemad vormid ja tähendus on peaaegu sama: *I like reading, I like to read.*"
+    }
+   ]
+  },
+  {
+   "title": "Eessõna järel — *-ing*",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Thank you for helping me.",
+       "Aitäh, et sa mind aitasid."
+      ],
+      [
+       "She is good at singing.",
+       "Ta laulab hästi."
+      ],
+      [
+       "He left without saying a word.",
+       "Ta läks ära sõnagi lausumata."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Väljendis *look forward to* (rõõmuga ootama) on *to* eessõna, seepärast on ka siin vaja lõppu *-ing*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am looking forward to seeing you.",
+       "Ma ootan rõõmuga sinuga kohtumist."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vormiga *-ing* saab ka lauset alustada ja koos sõnaga *go* räägib see ujumisest, ostlemisest ja muust, mida tehakse vabal ajal:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Swimming is healthy.",
+       "Ujumine on tervislik."
+      ],
+      [
+       "We went swimming yesterday.",
+       "Eile käisime me ujumas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu: tähendus muutub",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sõnadega *stop, remember* ja *forget* sobivad mõlemad vormid, aga tähendus on erinev. Vorm sõnaga *to* viitab sellele, mis on veel teha, *-ing* sellele, mis on juba olnud."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I stopped to read the letter.",
+       "Ma peatusin, et kirja lugeda."
+      ],
+      [
+       "I stopped reading the letter.",
+       "Ma lõpetasin kirja lugemise. (jätsin pooleli)"
+      ],
+      [
+       "Remember to close the window!",
+       "Pea meeles aken kinni panna!"
+      ],
+      [
+       "I remember closing the window.",
+       "Mul on meeles, et ma panin akna kinni."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ma tahan magada.",
+       "I want to sleep."
+      ],
+      [
+       "Mulle meeldib laulda. (sõnaga *enjoy*)",
+       "I enjoy singing."
+      ],
+      [
+       "Ta otsustas tulla. (naine)",
+       "She decided to come."
+      ],
+      [
+       "Ta lõpetas töötamise. (mees; sõnaga *stop*)",
+       "He stopped working."
+      ],
+      [
+       "Aitäh, et sa tulid!",
+       "Thank you for coming!"
+      ],
+      [
+       "Ära unusta kirjutada!",
+       "Do not forget to write!"
+      ],
+      [
+       "Me läheme ujuma. (praegu)",
+       "We are going swimming."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 21. õppetundi"
+}

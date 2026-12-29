@@ -1,0 +1,294 @@
+{
+ "id": "pageAdverbs",
+ "title": "Ëmmer, dacks, ze, genuch",
+ "subtitle": "always, often, well, too, enough",
+ "intro": "Op Lëtzebuergesch steet „ëmmer“ hannert dem Verb: „hie kënnt ëmmer“. Op Englesch steet *always* virdrun: *he always comes*. All dës Wierder hunn hir fest Plaz.",
+ "sections": [
+  {
+   "title": "Wéi dacks?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*always*",
+       "ëmmer"
+      ],
+      [
+       "*usually*",
+       "normalerweis, meeschtens"
+      ],
+      [
+       "*often*",
+       "dacks"
+      ],
+      [
+       "*sometimes*",
+       "heiansdo"
+      ],
+      [
+       "*rarely*",
+       "seelen"
+      ],
+      [
+       "*never*",
+       "ni"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Si sti virum Verb, awer hannert *am, is, are, was, were*. Gëtt et en Hëllefsverb (*can, have, will* …), da sti si hannendrun."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He always comes late.",
+       "Hie kënnt ëmmer spéit."
+      ],
+      [
+       "She is often tired.",
+       "Si ass dacks midd."
+      ],
+      [
+       "I can never find my key.",
+       "Ech ka mäi Schlëssel ni fannen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "No *never* steet d’Verb ouni *not*. *sometimes* an *usually* kënnen och um Ufank vum Saz stoen:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sometimes I walk to school.",
+       "Heiansdo ginn ech zu Fouss an d’Schoul."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Méi laang Ausdréck stinn normalerweis um Enn vum Saz:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We eat together twice a week.",
+       "Mir iessen zweemol an der Woch zesummen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "late",
+       "spéit"
+      ],
+      [
+       "tired",
+       "midd"
+      ],
+      [
+       "find",
+       "fannen"
+      ],
+      [
+       "walk",
+       "zu Fouss goen"
+      ],
+      [
+       "twice a week",
+       "zweemol an der Woch"
+      ],
+      [
+       "music",
+       "d’Musek"
+      ],
+      [
+       "sound",
+       "kléngen"
+      ],
+      [
+       "wait",
+       "waarden"
+      ],
+      [
+       "happy",
+       "frou, glécklech"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wéi mécht hien dat?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Déi meescht Wierder kréie *-ly*: *slow* → *slowly*, *quick* → *quickly*, *happy* → *happily*. Op Lëtzebuergesch bleift d’Wuert gläich: „hien ass lues“, „hie schwätzt lues“. E puer Wierder muss ee léieren:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "good → *well*",
+       "gutt (wéi ass et?) → gutt (wéi mécht een et?)"
+      ],
+      [
+       "fast → *fast*",
+       "séier (wéi ass et?) → séier (wéi mécht een et?)"
+      ],
+      [
+       "hard → *hard*",
+       "schwéier, haart → haart, fläisseg"
+      ],
+      [
+       "late → *late*",
+       "spéit (wéi ass et?) → spéit (wéini mécht een et?)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works hard.",
+       "Si schafft haart."
+      ],
+      [
+       "She hardly works.",
+       "Si schafft bal net."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Wéi s du gesäis, heescht *hardly* net „haart“, mee „bal net, kaum“."
+    },
+    {
+     "t": "text",
+     "s": "No *be, look* (ausgesinn), *taste, sound* a *feel* (sech fillen) brauch een d’Wuert ouni *-ly*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The soup tastes good.",
+       "D’Zopp schmaacht gutt."
+      ],
+      [
+       "You look tired.",
+       "Du gesäis midd aus."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Trenn d’Verb net vu sengem Objet",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tëscht d’Verb an den Objet setzt een näischt; *very much* a *well* stinn hannendrun:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like music very much.",
+       "Ech hu Musek ganz gär."
+      ],
+      [
+       "She speaks English well.",
+       "Si schwätzt gutt Englesch."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ze a genuch",
+   "b": [
+    {
+     "t": "text",
+     "s": "*too* (ze) steet virdrun. *enough* (genuch) steet hannert dem Adjektiv, awer virum Substantiv, wéi op Lëtzebuergesch: „waarm genuch“, „genuch Brout“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The table is too big.",
+       "Den Dësch ass ze grouss."
+      ],
+      [
+       "The tea isn't warm enough.",
+       "Den Téi ass net waarm genuch."
+      ],
+      [
+       "We have enough bread.",
+       "Mir hu genuch Brout."
+      ],
+      [
+       "He is too young to drive.",
+       "Hien ass ze jonk, fir Auto ze fueren."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Verwiessel net: *very big* ass „ganz grouss“, *too big* — „ze grouss“."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Si ass ëmmer frou.",
+       "She is always happy."
+      ],
+      [
+       "Owes liesen ech dacks.",
+       "I often read in the evenings."
+      ],
+      [
+       "Hie schafft ni méindes.",
+       "He never works on Mondays."
+      ],
+      [
+       "Si séngt ganz gutt.",
+       "She sings very well."
+      ],
+      [
+       "Dës Posch ass ze schwéier.",
+       "This bag is too heavy."
+      ],
+      [
+       "Ass d’Waasser waarm genuch?",
+       "Is the water warm enough?"
+      ],
+      [
+       "Mir hunn net genuch Zäit. (mat *not*)",
+       "We do not have enough time."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 21"
+}

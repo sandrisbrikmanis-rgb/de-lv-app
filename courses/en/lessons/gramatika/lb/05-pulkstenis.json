@@ -1,0 +1,316 @@
+{
+ "id": "pageTime",
+ "title": "Auerzäit, Deeg an Datumen",
+ "subtitle": "at six, on Monday, in May, half past six",
+ "intro": "Hei léiers du soen, wéi vill Auer et ass a wéini eppes geschitt: *at*, *on* oder *in*.",
+ "sections": [
+  {
+   "title": "Wéi vill Auer ass et?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What time is it?",
+       "Wéi vill Auer ass et?"
+      ],
+      [
+       "It is six o'clock.",
+       "Et ass sechs Auer."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ten past six",
+       "zéng op sechs"
+      ],
+      [
+       "a quarter past six",
+       "Véirel op sechs"
+      ],
+      [
+       "half past six",
+       "hallwer siwen",
+       "wuertwiertlech: eng hallef Stonn no sechs"
+      ],
+      [
+       "twenty to seven",
+       "zwanzeg vir siwen"
+      ],
+      [
+       "a quarter to seven",
+       "Véirel vir siwen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Opgepasst mat der hallwer Stonn: „Hallwer siwen“ nennt déi nächst Stonn, awer op Englesch nennt een déi virdrun: *half past six*. An der brittescher Ëmgangssprooch seet een och kuerz *half six*, an dat heescht „hallwer siwen“, net „hallwer sechs“. An Amerika seet een amplaz *past* dacks *after*: *ten after six*."
+    },
+    {
+     "t": "text",
+     "s": "*o'clock* seet een nëmme bei enger voller Stonn. *am* geet vu Mëtternuecht bis mëttes, *pm* — vu mëttes bis Mëtternuecht: *7 am*, *7 pm*."
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "Monday, Tuesday",
+       "Méindeg, Dënschdeg"
+      ],
+      [
+       "Wednesday, Thursday",
+       "Mëttwoch, Donneschdeg"
+      ],
+      [
+       "Friday, Saturday, Sunday",
+       "Freideg, Samschdeg, Sonndeg"
+      ],
+      [
+       "January, February, March",
+       "Januar, Februar, Mäerz"
+      ],
+      [
+       "April, May, June",
+       "Abrëll, Mee, Juni"
+      ],
+      [
+       "July, August, September",
+       "Juli, August, September"
+      ],
+      [
+       "October, November, December",
+       "Oktober, November, Dezember"
+      ],
+      [
+       "leave",
+       "fortfueren, fortgoen"
+      ],
+      [
+       "get up",
+       "opstoen"
+      ],
+      [
+       "I was born",
+       "ech si gebuer"
+      ],
+      [
+       "birthday",
+       "de Gebuertsdag"
+      ],
+      [
+       "date",
+       "den Datum"
+      ],
+      [
+       "train",
+       "den Zuch"
+      ],
+      [
+       "shop",
+       "de Buttek"
+      ],
+      [
+       "wait",
+       "waarden"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*at*, *on* oder *in*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*at* + Auerzäit",
+       "*at six, at night, at the weekend*",
+       "um sechs Auer, an der Nuecht, um Weekend (an Amerika: *on the weekend*)"
+      ],
+      [
+       "*on* + Dag oder Datum",
+       "*on Monday, on 3 May, on my birthday*",
+       "e Méindeg, den 3. Mee, op mengem Gebuertsdag"
+      ],
+      [
+       "*in* + Mount, Joreszäit, Joer",
+       "*in May, in summer, in 2026*",
+       "am Mee, am Summer, am Joer 2026"
+      ],
+      [
+       "*in* + Deel vum Dag",
+       "*in the morning, in the evening*",
+       "moies, owes"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop opens at nine.",
+       "De Buttek mécht um néng Auer op."
+      ],
+      [
+       "We don't work on Sundays.",
+       "Sonndes schaffe mir net."
+      ],
+      [
+       "I was born in May.",
+       "Ech sinn am Mee gebuer."
+      ],
+      [
+       "I drink tea in the morning.",
+       "Moies drénken ech Téi."
+      ],
+      [
+       "He works at night.",
+       "Hie schafft an der Nuecht."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Virun *this, next, last* an *every* brauch ee keent vun dëse klenge Wierder:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am working this evening.",
+       "Haut den Owend schaffen ech."
+      ],
+      [
+       "She comes every Monday.",
+       "Si kënnt all Méindeg."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Den Datum",
+   "b": [
+    {
+     "t": "text",
+     "s": "Et schreift een *3 May*, mee et seet een *the third of May*. An Amerika schreift ee *May 3*. D’Joer deelt ee meeschtens an zwee: *1998* — *nineteen ninety-eight*, *2026* — *twenty twenty-six*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What's the date today?",
+       "Wéi en Datum hu mir haut?"
+      ],
+      [
+       "It is the third of May.",
+       "Haut ass den drëtte Mee."
+      ],
+      [
+       "My birthday is on the tenth of June.",
+       "Mäi Gebuertsdag ass den zéngte Juni."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Opgepasst mat den Zifferen: *03/04/2026* ass a Groussbritannien den 3. Abrëll, awer an Amerika de 4. Mäerz."
+    }
+   ]
+  },
+  {
+   "title": "Vu wéini bis wéini?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "from nine to five",
+       "vun néng bis fënnef"
+      ],
+      [
+       "until six",
+       "bis sechs Auer",
+       "déi ganzen Zäit bis zu deem Moment"
+      ],
+      [
+       "by six",
+       "bis sechs Auer",
+       "net méi spéit wéi sechs Auer"
+      ],
+      [
+       "in ten minutes",
+       "an zéng Minutten"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop is open until six.",
+       "De Buttek ass bis sechs Auer op."
+      ],
+      [
+       "Come back by six!",
+       "Komm bis sechs Auer zeréck! (net méi spéit)"
+      ],
+      [
+       "The bus leaves in ten minutes.",
+       "De Bus fiert an zéng Minutten."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Den Zuch fiert um hallwer aacht.",
+       "The train leaves at half past seven."
+      ],
+      [
+       "Et ass zéng vir fënnef.",
+       "It is ten to five."
+      ],
+      [
+       "Um wéi vill Auer stees du op?",
+       "What time do you get up?"
+      ],
+      [
+       "Hien ass e Méindeg komm.",
+       "He came on Monday."
+      ],
+      [
+       "Am Summer ass et waarm.",
+       "It is warm in summer."
+      ],
+      [
+       "D’Mary ass am Abrëll gebuer.",
+       "Mary was born in April."
+      ],
+      [
+       "Waart bis aacht Auer!",
+       "Wait until eight!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 21"
+}

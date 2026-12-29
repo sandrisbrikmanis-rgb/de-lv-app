@@ -1,0 +1,285 @@
+{
+ "id": "pageArticles2",
+ "title": "Artikkel: raskemad juhud",
+ "subtitle": "go to school, play the piano, in Latvia",
+ "intro": "Põhitõdesid tead sa lehelt „Artiklid”. Siin on juhud, kus on lihtne eksida.",
+ "sections": [
+  {
+   "title": "Üks, see või üldiselt?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Esimest korda mainitakse artikliga *a*, edaspidi artikliga *the*, sest siis on juba selge, kellest või millest on jutt:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is a dog in the garden. The dog is black.",
+       "Aias on koer. Koer on must."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kui räägitakse kõigist üldiselt, kasutatakse mitmust ilma artiklita:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like dogs.",
+       "Mulle meeldivad koerad. (kõik, üldiselt)"
+      ],
+      [
+       "I like the dogs in this picture.",
+       "Mulle meeldivad koerad sellel pildil. (just need)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Samamoodi on sõnadega, millel ei ole mitmust: *I like music. I like the music in this movie.*"
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hospital",
+       "haigla"
+      ],
+      [
+       "piano",
+       "klaver"
+      ],
+      [
+       "movie",
+       "film"
+      ],
+      [
+       "same",
+       "sama"
+      ],
+      [
+       "sea",
+       "meri"
+      ],
+      [
+       "the USA",
+       "USA"
+      ],
+      [
+       "bus",
+       "buss"
+      ],
+      [
+       "soccer",
+       "jalgpall"
+      ],
+      [
+       "I am from",
+       "ma olen pärit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kool, töö, voodi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nendes väljendites artiklit ei ole:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*go to school, be at school*",
+       "kooli minema, koolis olema"
+      ],
+      [
+       "*go to work, be at work*",
+       "tööle minema, tööl olema"
+      ],
+      [
+       "*go to bed, be in bed*",
+       "magama minema, voodis olema"
+      ],
+      [
+       "*at home, by bus, by car*",
+       "kodus, bussiga, autoga"
+      ],
+      [
+       "*have breakfast, at night*",
+       "hommikust sööma, öösel"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The children are at school.",
+       "Lapsed on koolis. (õpivad)"
+      ],
+      [
+       "I am waiting in front of the school.",
+       "Ma ootan kooli ees. (jutt on hoonest)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Briti inglise keeles on patsient *in hospital*, Ameerikas *in the hospital*."
+    }
+   ]
+  },
+  {
+   "title": "Artikliga *the*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*play the piano*",
+       "klaverit mängima",
+       "aga: *play soccer*"
+      ],
+      [
+       "*the sun, the moon*",
+       "päike, kuu",
+       "igaühte on ainult üks"
+      ],
+      [
+       "*the first, the best, the same*",
+       "esimene, parim, sama"
+      ],
+      [
+       "*in the morning, in the evening*",
+       "hommikul, õhtul",
+       "aga: *at night*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mary plays the piano very well.",
+       "Mary mängib väga hästi klaverit."
+      ],
+      [
+       "We go to the same school.",
+       "Me käime samas koolis."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Riigid, jõed, mäed",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ilma artiklita",
+       "*Latvia, London, Lake Geneva, Mount Everest*",
+       "riigid, linnad, järved, üksikud mäed"
+      ],
+      [
+       "artikliga *the*",
+       "*the USA, the UK, the Netherlands*",
+       "riigid, mille nimes on „riigid”, „kuningriik” või mitmus"
+      ],
+      [
+       "artikliga *the*",
+       "*the Thames, the Baltic Sea, the Alps*",
+       "jõed, mered, mäeahelikud"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in the USA.",
+       "Ta töötab USA-s."
+      ],
+      [
+       "The Thames is a long river.",
+       "Thames on pikk jõgi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hüüatused",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sõna *what* või *such* järel on ühe loendatava asja puhul vaja *a* või *an*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What a beautiful day!",
+       "Milline ilus päev!"
+      ],
+      [
+       "It was such a long movie!",
+       "See oli nii pikk film!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Lastele meeldivad kassid. (üldiselt)",
+       "Children like cats."
+      ],
+      [
+       "Koer on aias. (meie koer)",
+       "The dog is in the garden."
+      ],
+      [
+       "Anna on koolis. (õpib)",
+       "Anna is at school."
+      ],
+      [
+       "Ta mängib klaverit. (mees; oskab)",
+       "He plays the piano."
+      ],
+      [
+       "Ma olen Lätist.",
+       "I am from Latvia."
+      ],
+      [
+       "Me elame samas majas.",
+       "We live in the same house."
+      ],
+      [
+       "Milline suur koer!",
+       "What a big dog!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 21. õppetundi"
+}

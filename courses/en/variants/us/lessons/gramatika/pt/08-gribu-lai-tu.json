@@ -1,0 +1,223 @@
+{
+ "id": "pageWantYouTo",
+ "title": "Quero que tu…",
+ "subtitle": "I want you to come, let me go",
+ "intro": "Em português diz-se «quero que venhas». Em inglês não há aqui nenhum «que»: *I want you to come* — à letra «quero-te vir».",
+ "sections": [
+  {
+   "title": "A ideia principal",
+   "b": [
+    {
+     "t": "text",
+     "s": "A ordem é esta: *want* + quem (*me, you, him, her, us, them* ou um nome, por exemplo *Paul*) + *to* + forma base."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want you to come.",
+       "Quero que venhas."
+      ],
+      [
+       "She wants me to help her.",
+       "Ela quer que eu a ajude."
+      ],
+      [
+       "We don't want him to know.",
+       "Não queremos que ele saiba."
+      ],
+      [
+       "Do you want me to wait?",
+       "Queres que eu espere?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mais delicado é *I'd like you to…*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I'd like you to read this.",
+       "Gostaria que lesses isto."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palavras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "dizer, mandar"
+      ],
+      [
+       "ask",
+       "perguntar; pedir"
+      ],
+      [
+       "let → *let* → *let*",
+       "deixar"
+      ],
+      [
+       "make → *made* → *made*",
+       "obrigar, mandar; fazer"
+      ],
+      [
+       "know",
+       "saber"
+      ],
+      [
+       "wait",
+       "esperar"
+      ],
+      [
+       "stay",
+       "ficar"
+      ],
+      [
+       "store",
+       "a loja"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pedir e mandar: *ask*, *tell*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Diz-se da mesma maneira com *ask* (pedir) e *tell* (mandar, dizer para):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I asked him to close the door.",
+       "Pedi-lhe que fechasse a porta."
+      ],
+      [
+       "Mother told us to clean the room.",
+       "A mãe mandou-nos limpar o quarto."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na negação, *not* fica antes de *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me not to wait.",
+       "Ele disse-me para não esperar."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sem *to*: *let* e *make*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Depois de *let* (deixar) e *make* (obrigar, mandar) vem a forma base sem *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Let me go!",
+       "Deixa-me ir!"
+      ],
+      [
+       "My parents let me stay.",
+       "Os meus pais deixaram-me ficar."
+      ],
+      [
+       "The teacher made us write it again.",
+       "O professor mandou-nos escrevê-lo outra vez."
+      ],
+      [
+       "Don't make me laugh!",
+       "Não me faças rir!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Let's go!* significa «Vamos!». Depois de *help* pode pôr-se *to* ou não: *He helped me carry the bag.*"
+    }
+   ]
+  },
+  {
+   "title": "«Para» como finalidade",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se dizes para que é que fazes uma coisa, bastam *to* e a forma base; não se usa *for*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I came to help you.",
+       "Vim para te ajudar."
+      ],
+      [
+       "He went to the store to buy milk.",
+       "Ele foi à loja para comprar leite."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Quero que trabalhes.",
+       "I want you to work."
+      ],
+      [
+       "Ele quer que nós esperemos.",
+       "He wants us to wait."
+      ],
+      [
+       "Não quero que eles o vejam. (uma coisa)",
+       "I do not want them to see it."
+      ],
+      [
+       "Pede-lhe que venha! (a ela)",
+       "Ask her to come!"
+      ],
+      [
+       "Ela disse-me para não ir. (com *tell*)",
+       "She told me not to go."
+      ],
+      [
+       "Deixa-o falar!",
+       "Let him speak!"
+      ],
+      [
+       "Vim para comer.",
+       "I came to eat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado depois da página «Passado»"
+}

@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "Değil mi? Ben de!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "Türkçede “değil mi?” ve “ben de” yeter. İngilizcede iki durumda da ilk cümledeki yardımcı fiil tekrarlanır.",
+ "sections": [
+  {
+   "title": "Hangi kelime tekrarlanır?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "aynı kelime"
+      ],
+      [
+       "*have* ve üçüncü biçim: *you have eaten*",
+       "*have* veya *has*"
+      ],
+      [
+       "geniş zaman: *you live, you have a car*",
+       "*do* veya *does*"
+      ],
+      [
+       "normal geçmiş zaman: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Bugün hava soğuk, değil mi?"
+      ],
+      [
+       "You live here, don't you?",
+       "Burada yaşıyorsun, değil mi?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "Paul eve gitti, değil mi?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "yorgun"
+      ],
+      [
+       "hungry",
+       "aç"
+      ],
+      [
+       "tomorrow",
+       "yarın"
+      ],
+      [
+       "know",
+       "bilmek"
+      ],
+      [
+       "think",
+       "düşünmek, sanmak"
+      ],
+      [
+       "hope",
+       "ummak"
+      ],
+      [
+       "swim",
+       "yüzmek"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Değil mi?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Cümle olumluysa sondaki bölüm olumsuz olur. Cümle olumsuzsa sondaki bölüm olumlu olur."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "O yüzebilir, değil mi?"
+      ],
+      [
+       "You aren't ill, are you?",
+       "Hasta değilsin, değil mi?"
+      ],
+      [
+       "They haven't come, have they?",
+       "Gelmediler, değil mi?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sonda *Paul* gibi bir ad değil, her zaman bir zamir (*he, she, it* …) bulunur. *I am* ifadesinden sonra *aren't I?* denir."
+    },
+    {
+     "t": "text",
+     "s": "Sonda ses alçalıyorsa yalnızca onay bekliyorsundur; yükseliyorsa gerçekten soruyorsundur."
+    }
+   ]
+  },
+  {
+   "title": "Ben de: olumlu ve olumsuz cümleden sonra",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Ben de.",
+       "olumlu cümleye cevap"
+      ],
+      [
+       "*Neither … I.*",
+       "Ben de. (olumsuz)",
+       "olumsuz cümleye cevap; Türkçede yine “ben de” denir"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Yorgunum. – Ben de."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Çayı severim. – Ben de."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "Çorbayı sevmem. – Ben de."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "Mary eve gitti, Paul de."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Konuşmada daha basit olarak *Me too* (ben de) ve olumsuz cümleden sonra *Me neither* (ben de) denebilir."
+    }
+   ]
+  },
+  {
+   "title": "Kısa cevaplar",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "Yemek yedin mi? – Evet."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "Gelecek mi? – Hayır."
+      ],
+      [
+       "Is he ill? – I think so.",
+       "O hasta mı? – Sanırım öyle."
+      ],
+      [
+       "Is he ill? – I don't think so.",
+       "O hasta mı? – Sanmıyorum."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "Yağmur yağıyor mu? – Umarım yağmıyordur."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Yorgunsun, değil mi?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "O (kadın) burada çalışıyor, değil mi? (*work* ile, *-ing* olmadan)",
+       "She works here, doesn't she?"
+      ],
+      [
+       "Onlar geldi, değil mi? (normal geçmiş zaman)",
+       "They came, didn't they?"
+      ],
+      [
+       "Gelemezsin, değil mi?",
+       "You can't come, can you?"
+      ],
+      [
+       "Açım. – Ben de. (*so* ile)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "Bilmiyorum. – Ben de. (*neither* ile)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "O (erkek) gelecek mi? – Sanırım öyle. (*will* ile)",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "“Geçmiş zaman” ve “Gelecek zaman” sayfalarından sonra önerilir"
+}

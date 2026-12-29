@@ -1,0 +1,237 @@
+{
+ "id": "pagePossessive",
+ "title": "Mon, ton, à qui ?",
+ "subtitle": "mine, yours, whose",
+ "intro": "Tu connais déjà *my, your, his* : ils se placent devant le nom. Voici les formes qui s’emploient seules : ce livre est le mien — *mine*.",
+ "sections": [
+  {
+   "title": "*my* ou *mine* ?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "avec un nom",
+      "sans nom"
+     ],
+     "rows": [
+      [
+       "*my* book",
+       "*mine*"
+      ],
+      [
+       "*your* book",
+       "*yours*"
+      ],
+      [
+       "*his* book",
+       "*his*"
+      ],
+      [
+       "*her* book",
+       "*hers*"
+      ],
+      [
+       "*our* book",
+       "*ours*"
+      ],
+      [
+       "*their* book",
+       "*theirs*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This book is mine.",
+       "Ce livre est à moi."
+      ],
+      [
+       "Is this key yours?",
+       "Est-ce que cette clé est à toi ?"
+      ],
+      [
+       "Our house is old, but theirs is new.",
+       "Notre maison est vieille, mais la leur est neuve."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "« Un ami à moi, un de mes amis » se dit en anglais *a friend of mine* :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A friend of mine lives here.",
+       "Un de mes amis habite ici."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "own",
+       "propre (à soi)"
+      ],
+      [
+       "end",
+       "la fin, le bout"
+      ],
+      [
+       "wash",
+       "laver"
+      ],
+      [
+       "sell → *sold*",
+       "vendre"
+      ],
+      [
+       "food",
+       "la nourriture"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "À qui est-ce ?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Whose bag is this?",
+       "À qui est ce sac ?"
+      ],
+      [
+       "Whose are these shoes?",
+       "À qui sont ces chaussures ?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ne confonds pas : *whose* signifie « à qui », mais *who's* est la forme courte de *who is* ou *who has*. Les deux se prononcent de la même façon (hou:z)."
+    }
+   ]
+  },
+  {
+   "title": "« Son, sa, ses » en anglais",
+   "b": [
+    {
+     "t": "text",
+     "s": "En français, « son » ou « sa » dépend de la chose possédée. En anglais, *my, his, her* … dépendent du possesseur : *his* pour un homme, *her* pour une femme. On les emploie aussi pour les parties du corps et les vêtements, là où le français dit souvent « les »."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He loves his son.",
+       "Il aime son fils."
+      ],
+      [
+       "I am washing my hands.",
+       "Je me lave les mains."
+      ],
+      [
+       "I have my own room.",
+       "J’ai ma propre chambre."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*Paul's* ou *of* ?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pour les personnes et les animaux, on ajoute *'s*. Si le nom est au pluriel et se termine déjà par *-s*, on ajoute seulement l’apostrophe : *my brother's car* — un seul frère, *my brothers' car* — plusieurs frères. Mais : *the children's room* — la chambre des enfants."
+    },
+    {
+     "t": "text",
+     "s": "Pour les choses et les lieux, on dit souvent *of* :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We live at the end of the street.",
+       "Nous habitons au bout de la rue."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Attention : *its* et *it's*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*its*, sans apostrophe, signifie « son, sa, ses », mais *it's* est la forme courte de *it is* ou *it has* :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The dog is eating its food.",
+       "Le chien mange sa nourriture."
+      ],
+      [
+       "It's a big dog.",
+       "C’est un grand chien."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduis",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ce sac est à moi.",
+       "This bag is mine."
+      ],
+      [
+       "À qui est cette clé ?",
+       "Whose key is this?"
+      ],
+      [
+       "Est-ce que ce chien est à toi ?",
+       "Is this dog yours?"
+      ],
+      [
+       "Ce n’est pas son livre à elle, c’est le mien.",
+       "It is not her book; it is mine."
+      ],
+      [
+       "Ils ont vendu leur maison. (au prétérit)",
+       "They sold their house."
+      ],
+      [
+       "Paul est un ami à moi.",
+       "Paul is a friend of mine."
+      ],
+      [
+       "Elle a sa propre voiture.",
+       "She has her own car."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Conseillé après la leçon 21"
+}

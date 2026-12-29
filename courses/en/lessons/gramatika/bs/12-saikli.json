@@ -1,0 +1,267 @@
+{
+ "id": "pageConnectors",
+ "title": "Veznici",
+ "subtitle": "so, although, while, until, so that",
+ "intro": "*and, or, but* i *because* već znaš. Ovdje je još nekoliko riječi kojima se povezuju rečenice.",
+ "sections": [
+  {
+   "title": "Zašto i uprkos čemu",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*so*",
+       "zato, pa"
+      ],
+      [
+       "*because of* + imenica",
+       "zbog"
+      ],
+      [
+       "*although*",
+       "iako, mada"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It was raining, so we stayed at home.",
+       "Padala je kiša, pa smo ostali kod kuće."
+      ],
+      [
+       "We stayed at home because of the rain.",
+       "Ostali smo kod kuće zbog kiše."
+      ],
+      [
+       "Although it was raining, we went out.",
+       "Iako je padala kiša, izašli smo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "stay",
+       "ostati"
+      ],
+      [
+       "wait",
+       "čekati"
+      ],
+      [
+       "buy",
+       "kupiti"
+      ],
+      [
+       "wash",
+       "prati"
+      ],
+      [
+       "understand",
+       "razumjeti"
+      ],
+      [
+       "tired",
+       "umoran"
+      ],
+      [
+       "sleep",
+       "spavati"
+      ],
+      [
+       "tomorrow",
+       "sutra"
+      ],
+      [
+       "coffee",
+       "kafa"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kad?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*while*",
+       "dok",
+       "za to vrijeme"
+      ],
+      [
+       "*until*",
+       "dok, dok ne",
+       "do tog trenutka"
+      ],
+      [
+       "*as soon as*",
+       "čim"
+      ],
+      [
+       "*before*",
+       "prije nego što"
+      ],
+      [
+       "*after*",
+       "nakon što"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bosansko „dok“ može značiti i *while* i *until* (tada se često kaže „dok ne“):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait here while I buy the bread!",
+       "Čekaj ovdje dok ja kupujem hljeb!"
+      ],
+      [
+       "Wait here until I come back!",
+       "Čekaj ovdje dok se ne vratim!"
+      ],
+      [
+       "Call me as soon as you get home!",
+       "Nazovi me čim stigneš kući!"
+      ],
+      [
+       "Wash your hands before you eat!",
+       "Operi ruke prije nego što jedeš!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Iza ovih riječi se o budućnosti govori u prezentu, bez *will*."
+    }
+   ]
+  },
+  {
+   "title": "Da, da bi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ako drugu radnju vrši neko drugi, reci *so that*; iza toga često stoji *can* ili *could*. Ako je vršilac radnje isti, često je dovoljno *to*: *I came to help you.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Speak slowly so that I can understand you!",
+       "Govori polako da te mogu razumjeti!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "I… i, ili… ili, ni… ni",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*both … and*",
+       "i … i"
+      ],
+      [
+       "*either … or*",
+       "ili … ili"
+      ],
+      [
+       "*neither … nor*",
+       "ni … ni"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Both Paul and Mary are coming.",
+       "Dolaze i Paul i Mary."
+      ],
+      [
+       "You can have either tea or coffee.",
+       "Možeš dobiti ili čaj ili kafu."
+      ],
+      [
+       "Neither Paul nor Mary came.",
+       "Nisu došli ni Paul ni Mary."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U *neither … nor* negacija je već izražena, zato *not* više nije potrebno, iako u bosanskom kažemo „nisu došli ni…“."
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "U engleskom se u istoj rečenici ne koriste zajedno *although* i *but*. Isto tako se ne koriste zajedno *because* i *so*. Dovoljno je jedno."
+    },
+    {
+     "t": "text",
+     "s": "Ako rečenica počinje sa *although, when, while* ili *because*, dijelovi se odvajaju zarezom. Ako je ta riječ u sredini, zarez se obično ne piše."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nisam došao jer sam bio bolestan.",
+       "I did not come because I was ill."
+      ],
+      [
+       "Bio je bolestan, pa nije došao.",
+       "He was ill, so he did not come."
+      ],
+      [
+       "Iako je bila umorna, radila je.",
+       "Although she was tired, she worked."
+      ],
+      [
+       "Dok sam čitao, djeca su spavala. (u oba dijela *-ing*)",
+       "While I was reading, the children were sleeping."
+      ],
+      [
+       "Čekaj dok ne dođem!",
+       "Wait until I come!"
+      ],
+      [
+       "Zatvori vrata prije nego što izađeš!",
+       "Close the door before you go out!"
+      ],
+      [
+       "Dođi ili danas ili sutra!",
+       "Come either today or tomorrow!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon stranice „Šta se tada dešavalo i kako je bilo prije“"
+}

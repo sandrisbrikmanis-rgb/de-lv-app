@@ -1,0 +1,273 @@
+{
+ "id": "pageIngOrTo",
+ "title": "-ing oder to?",
+ "subtitle": "I enjoy reading, I want to read",
+ "intro": "Im Deutschen steht das zweite Verb in der Grundform, mit oder ohne „zu“: „ich will lesen“, „ich höre auf zu lesen“. Im Englischen steht es entweder mit *to* oder mit *-ing*. Das bestimmt das erste Verb.",
+ "sections": [
+  {
+   "title": "Zwei Möglichkeiten",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want to read.",
+       "Ich will lesen."
+      ],
+      [
+       "I enjoy reading.",
+       "Ich lese gern."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Welches Verb was verlangt, muss man lernen. Nach *can, must, should, will, would* steht weder *to* noch *-ing*: *I can swim.*"
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decide",
+       "beschließen"
+      ],
+      [
+       "hope",
+       "hoffen"
+      ],
+      [
+       "promise",
+       "versprechen"
+      ],
+      [
+       "need",
+       "brauchen, müssen"
+      ],
+      [
+       "enjoy",
+       "genießen, gern tun"
+      ],
+      [
+       "finish",
+       "beenden, fertig werden"
+      ],
+      [
+       "stop",
+       "aufhören; anhalten, stehen bleiben"
+      ],
+      [
+       "mind",
+       "etwas dagegen haben"
+      ],
+      [
+       "remember",
+       "sich erinnern, daran denken"
+      ],
+      [
+       "forget",
+       "vergessen"
+      ],
+      [
+       "without",
+       "ohne"
+      ],
+      [
+       "swim",
+       "schwimmen"
+      ],
+      [
+       "wait",
+       "warten"
+      ],
+      [
+       "soon",
+       "bald"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mit *to*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mit *to* stehen zum Beispiel *want, would like, need, decide, hope, promise, learn*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We decided to stay at home.",
+       "Wir haben beschlossen, zu Hause zu bleiben."
+      ],
+      [
+       "She promised to write.",
+       "Sie hat versprochen zu schreiben."
+      ],
+      [
+       "I hope to see you soon.",
+       "Ich hoffe, dich bald zu sehen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mit *-ing*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mit *-ing* stehen zum Beispiel *enjoy, finish, stop* (aufhören), *mind, keep* (weiter etwas tun)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you finished eating?",
+       "Bist du mit dem Essen fertig?"
+      ],
+      [
+       "Stop laughing!",
+       "Hör auf zu lachen!"
+      ],
+      [
+       "Would you mind waiting?",
+       "Würden Sie bitte warten? (wörtlich: Hätten Sie etwas dagegen, zu warten?)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nach *like, love, start* und *begin* passen beide Formen, und die Bedeutung ist fast gleich: *I like reading, I like to read.*"
+    }
+   ]
+  },
+  {
+   "title": "Nach einer Präposition — *-ing*",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Thank you for helping me.",
+       "Danke, dass du mir geholfen hast."
+      ],
+      [
+       "She is good at singing.",
+       "Sie kann gut singen."
+      ],
+      [
+       "He left without saying a word.",
+       "Er ging, ohne ein Wort zu sagen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In der Wendung *look forward to* (sich freuen auf) ist *to* eine Präposition, deshalb braucht man auch hier *-ing*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am looking forward to seeing you.",
+       "Ich freue mich darauf, dich zu sehen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mit *-ing* kann ein Satz auch beginnen, und mit *go* spricht man so über Schwimmen, Einkaufen und anderes, was man in der Freizeit macht:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Swimming is healthy.",
+       "Schwimmen ist gesund."
+      ],
+      [
+       "We went swimming yesterday.",
+       "Gestern sind wir schwimmen gegangen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Achtung: Die Bedeutung ändert sich",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bei *stop, remember* und *forget* passen beide Formen, aber die Bedeutung ist verschieden. Bei der Form mit *to* geht es um das, was man noch tun muss, bei *-ing* um das, was schon war."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I stopped to read the letter.",
+       "Ich blieb stehen, um den Brief zu lesen."
+      ],
+      [
+       "I stopped reading the letter.",
+       "Ich hörte auf, den Brief zu lesen."
+      ],
+      [
+       "Remember to close the window!",
+       "Denk daran, das Fenster zu schließen!"
+      ],
+      [
+       "I remember closing the window.",
+       "Ich erinnere mich, dass ich das Fenster geschlossen habe."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ich will schlafen.",
+       "I want to sleep."
+      ],
+      [
+       "Ich singe gern. (mit *enjoy*)",
+       "I enjoy singing."
+      ],
+      [
+       "Sie hat beschlossen zu kommen.",
+       "She decided to come."
+      ],
+      [
+       "Er hat aufgehört zu arbeiten. (mit *stop*)",
+       "He stopped working."
+      ],
+      [
+       "Danke, dass du gekommen bist!",
+       "Thank you for coming!"
+      ],
+      [
+       "Vergiss nicht zu schreiben!",
+       "Do not forget to write!"
+      ],
+      [
+       "Wir gehen schwimmen. (jetzt)",
+       "We are going swimming."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach Lektion 21"
+}

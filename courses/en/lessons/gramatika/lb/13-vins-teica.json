@@ -1,0 +1,240 @@
+{
+ "id": "pageReported",
+ "title": "Hien huet gesot, …",
+ "subtitle": "he said he was ill, she asked where I lived",
+ "intro": "Wann een d’Wierder vun engem aneren erëmgëtt, seet een op Lëtzebuergesch „hien huet gesot, datt hie krank ass“ oder „hie wier krank“. Op Englesch geet d’Zäit no *said* meeschtens ee Schrëtt zeréck: *he said he was ill*.",
+ "sections": [
+  {
+   "title": "Ee Schrëtt zeréck",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*am, is* → *was*, *are* → *were*",
+       "ass, sinn"
+      ],
+      [
+       "*live* → *lived*",
+       "wunnt"
+      ],
+      [
+       "*went, have gone* → *had gone*",
+       "ass gaangen"
+      ],
+      [
+       "*will* → *would*",
+       "(Zukunft)"
+      ],
+      [
+       "*can* → *could*",
+       "kann"
+      ],
+      [
+       "*must, have to* → *had to*",
+       "muss"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He said that he was ill.",
+       "Hien huet gesot, datt hie krank ass."
+      ],
+      [
+       "She said she would come.",
+       "Si huet gesot, datt si kënnt."
+      ],
+      [
+       "Paul said he couldn't swim.",
+       "De Paul huet gesot, datt hien net schwamme kann."
+      ],
+      [
+       "They said they had seen a wolf.",
+       "Si hu gesot, datt si e Wollef gesinn hunn."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "D’Wuert *that* (datt) kann een ewechloossen. Virdru setzt ee kee Komma."
+    },
+    {
+     "t": "text",
+     "s": "Et ännere sech och d’Persoun an d’Wierder fir d’Zäit: *I* → *he* oder *she*, *tomorrow* → *the next day*, *yesterday* → *the day before*."
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "(engem eppes) soen"
+      ],
+      [
+       "swim",
+       "schwammen"
+      ],
+      [
+       "tired",
+       "midd"
+      ],
+      [
+       "hungry",
+       "hongereg"
+      ],
+      [
+       "know",
+       "wëssen"
+      ],
+      [
+       "station",
+       "d’Gare"
+      ],
+      [
+       "happy",
+       "frou, glécklech"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wéini een d’Zäit net ännert",
+   "b": [
+    {
+     "t": "text",
+     "s": "Steet um Ufank de Present, da bleift alles, wéi et war. Och no *said* däerf een d’Zäit loossen, wann et nach ëmmer esou ass:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He says he is ill.",
+       "Hie seet, datt hie krank ass."
+      ],
+      [
+       "She said she lives in London.",
+       "Si huet gesot, datt si zu London wunnt. (nach ëmmer)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*say* oder *tell*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "No *tell* seet een direkt, wiem. No *say* nennt een de Mënsch net, oder et setzt een hie mat *to* derbäi."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me that he was tired.",
+       "Hien huet mir gesot, datt hie midd ass."
+      ],
+      [
+       "What did she say to you?",
+       "Wat huet si dir gesot?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Si huet gefrot, wou …",
+   "b": [
+    {
+     "t": "text",
+     "s": "An enger indirekter Fro ass d’Wuertstellung wéi an engem normale Saz: *do, does, did* brauch een net. „Ob“ ass *if*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She asked where I lived.",
+       "Si huet gefrot, wou ech wunnen."
+      ],
+      [
+       "He asked if I was hungry.",
+       "Hien huet gefrot, ob ech Honger hunn."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Genee esou ass et an enger héiflecher Fro an no *I don't know*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Do you know where the station is?",
+       "Wësst Dir, wou d’Gare ass?"
+      ],
+      [
+       "I don't know what he wants.",
+       "Ech weess net, wat hie wëll."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "Gëss du erëm, wat een anere gebieden oder verlaangt huet, da so *ask* oder *tell* an *to*: *He told me to wait.* — Hien huet mir gesot, ech soll waarden."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Si huet gesot, datt si frou ass.",
+       "She said that she was happy."
+      ],
+      [
+       "Hien huet gesot, datt hien hëllefe wäert.",
+       "He said that he would help."
+      ],
+      [
+       "Ech hunn him gesot, datt ech keng Zäit hunn. (mat *tell* an *no*)",
+       "I told him that I had no time."
+      ],
+      [
+       "D’Mary seet, datt hatt krank ass.",
+       "Mary says that she is ill."
+      ],
+      [
+       "Si huet gefrot, wou de Paul ass.",
+       "She asked where Paul was."
+      ],
+      [
+       "Hien huet gefrot, ob ech sange kann.",
+       "He asked if I could sing."
+      ],
+      [
+       "Weess du, wou hie wunnt?",
+       "Do you know where he lives?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no de Säite „Vergaangenheet“ a „Wat grad amgaang war a wéi et fréier war“"
+}

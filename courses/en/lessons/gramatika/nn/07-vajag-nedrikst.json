@@ -1,0 +1,242 @@
+{
+ "id": "pageMustHaveTo",
+ "title": "Må, treng ikkje, får ikkje lov til",
+ "subtitle": "must, mustn't, don't have to, should",
+ "intro": "*must*, *have to* og *should* kan du alt. Her er nektinga, der det er lett å ta feil, og korleis ein seier «måtte» om fortida og framtida.",
+ "sections": [
+  {
+   "title": "Kort oversyn",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I must*",
+       "eg må",
+       "eg meiner det sjølv, eller det er ein regel"
+      ],
+      [
+       "*I have to*",
+       "eg må",
+       "andre eller situasjonen krev det; vanlegare i samtale"
+      ],
+      [
+       "*I should*",
+       "eg bør, eg burde",
+       "råd"
+      ],
+      [
+       "*you mustn't*",
+       "du får ikkje lov til, du må ikkje",
+       "forbod"
+      ],
+      [
+       "*you don't have to*",
+       "du treng ikkje",
+       "det er ikkje nødvendig, men det er lov"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I ordet *mustn't* er den første *t* stum: (MAsnt)."
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pay → *paid*",
+       "betale"
+      ],
+      [
+       "wait",
+       "vente"
+      ],
+      [
+       "sleep",
+       "sove"
+      ],
+      [
+       "swim",
+       "symje"
+      ],
+      [
+       "true",
+       "sann"
+      ],
+      [
+       "something",
+       "noko"
+      ],
+      [
+       "so much",
+       "så mykje"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ikkje lov eller ikkje nødvendig?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* og *have to* liknar på kvarandre i tyding, men i nekting tyder dei noko heilt ulikt. Norsk «du må ikkje» svarar til *must not*, ikkje til *don't have to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You mustn't open this door.",
+       "Du får ikkje lov til å opne denne døra."
+      ],
+      [
+       "You don't have to open the door.",
+       "Du treng ikkje opne døra. (men du kan)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om forbod seier ein i samtale ofte også *can't*. I britisk engelsk kan «treng ikkje» også heite *needn't*: *You needn't wait.* — Du treng ikkje vente."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You can't swim here.",
+       "Her får du ikkje symje."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "I går og i morgon",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* har inga fortid. I fortid seier ein *had to*, i framtid *will have to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had to work yesterday.",
+       "I går måtte eg arbeide."
+      ],
+      [
+       "Did you have to pay?",
+       "Måtte du betale?"
+      ],
+      [
+       "You will have to wait.",
+       "Du kjem til å måtte vente."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I spørsmål og nekting treng *have to* hjelpeverbet *do, does* eller *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Does he have to go?",
+       "Må han gå?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*should* — råd",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You should sleep more.",
+       "Du bør sove meir."
+      ],
+      [
+       "You shouldn't eat so much sugar.",
+       "Du bør ikkje ete så mykje sukker."
+      ],
+      [
+       "Should I call him?",
+       "Bør eg ringje han?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slik må det vere",
+   "b": [
+    {
+     "t": "text",
+     "s": "Med *must* kan ein også trekkje ei slutning, akkurat som med norsk «må». Det motsette er då *can't*, ikkje *mustn't*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He must be ill.",
+       "Han må vere sjuk."
+      ],
+      [
+       "That can't be true.",
+       "Det kan ikkje vere sant."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Eg må gå heim. (med *have to*)",
+       "I have to go home."
+      ],
+      [
+       "Du må ikkje leike her. (forbod, med *must*)",
+       "You must not play here."
+      ],
+      [
+       "Ho treng ikkje arbeide. (med *have to*)",
+       "She does not have to work."
+      ],
+      [
+       "I går måtte vi vente.",
+       "We had to wait yesterday."
+      ],
+      [
+       "Du bør ete noko.",
+       "You should eat something."
+      ],
+      [
+       "Dei må vere heime. (med *must*)",
+       "They must be at home."
+      ],
+      [
+       "Må eg kome? (med *have to*)",
+       "Do I have to come?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter sida «Fortid»"
+}

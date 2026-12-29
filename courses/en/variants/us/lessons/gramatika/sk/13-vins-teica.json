@@ -1,0 +1,240 @@
+{
+ "id": "pageReported",
+ "title": "Povedal, že…",
+ "subtitle": "he said he was sick, she asked where I lived",
+ "intro": "Keď po slovensky opakuješ slová niekoho iného, čas sa nemení: povedal, že je chorý. Po anglicky sa čas po *said* zvyčajne posúva o krok späť: *he said he was sick*.",
+ "sections": [
+  {
+   "title": "O krok späť",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*am, is* → *was*, *are* → *were*",
+       "je, sú"
+      ],
+      [
+       "*live* → *lived*",
+       "žije, býva"
+      ],
+      [
+       "*went, have gone* → *had gone*",
+       "odišiel"
+      ],
+      [
+       "*will* → *would*",
+       "(budúci čas)"
+      ],
+      [
+       "*can* → *could*",
+       "môže, vie"
+      ],
+      [
+       "*must, have to* → *had to*",
+       "musí"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He said that he was sick.",
+       "Povedal, že je chorý."
+      ],
+      [
+       "She said she would come.",
+       "Povedala, že príde."
+      ],
+      [
+       "Paul said he couldn't swim.",
+       "Paul povedal, že nevie plávať."
+      ],
+      [
+       "They said they had seen a wolf.",
+       "Povedali, že videli vlka."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Slovo *that* (že) sa môže vynechať. Čiarka sa pred ním nepíše."
+    },
+    {
+     "t": "text",
+     "s": "Mení sa aj osoba a slová vyjadrujúce čas: *I* → *he* alebo *she*, *tomorrow* → *the next day*, *yesterday* → *the day before*."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "povedať (niekomu)"
+      ],
+      [
+       "swim",
+       "plávať"
+      ],
+      [
+       "tired",
+       "unavený"
+      ],
+      [
+       "hungry",
+       "hladný"
+      ],
+      [
+       "know",
+       "vedieť"
+      ],
+      [
+       "station",
+       "stanica"
+      ],
+      [
+       "happy",
+       "šťastný, rád"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keď sa čas nemení",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ak je na začiatku prítomný čas, všetko zostáva tak, ako bolo. Aj po *said* sa čas nemusí meniť, ak to stále platí:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He says he is sick.",
+       "Hovorí, že je chorý."
+      ],
+      [
+       "She said she lives in London.",
+       "Povedala, že býva v Londýne. (stále tam býva)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*say* alebo *tell*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *tell* sa hneď povie, komu. Po *say* sa osoba neuvádza alebo sa pridáva s *to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me that he was tired.",
+       "Povedal mi, že je unavený."
+      ],
+      [
+       "What did she say to you?",
+       "Čo ti povedala?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spýtala sa, kde…",
+   "b": [
+    {
+     "t": "text",
+     "s": "V nepriamej otázke je slovosled ako v bežnej vete: *do, does, did* netreba. „Či“ je *if*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She asked where I lived.",
+       "Spýtala sa, kde bývam."
+      ],
+      [
+       "He asked if I was hungry.",
+       "Spýtal sa, či som hladný."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Rovnako je to v zdvorilej otázke a po *I don't know*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Do you know where the station is?",
+       "Viete, kde je stanica?"
+      ],
+      [
+       "I don't know what he wants.",
+       "Neviem, čo chce."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ak opakuješ prosbu alebo rozkaz, povedz *ask* alebo *tell* a *to*: *He told me to wait.* — Povedal mi, aby som počkal."
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Povedala, že je šťastná.",
+       "She said that she was happy."
+      ],
+      [
+       "Povedal, že pomôže.",
+       "He said that he would help."
+      ],
+      [
+       "Povedal som mu, že nemám čas. (s *tell* a *no*)",
+       "I told him that I had no time."
+      ],
+      [
+       "Mary hovorí, že je chorá.",
+       "Mary says that she is sick."
+      ],
+      [
+       "Spýtala sa, kde je Paul.",
+       "She asked where Paul was."
+      ],
+      [
+       "Spýtal sa, či viem spievať.",
+       "He asked if I could sing."
+      ],
+      [
+       "Vieš, kde on býva?",
+       "Do you know where he lives?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po stranách „Minulý čas“ a „Čo sa práve dialo a ako to bolo kedysi“"
+}

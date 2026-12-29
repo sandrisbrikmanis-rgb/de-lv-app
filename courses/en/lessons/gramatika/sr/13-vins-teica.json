@@ -1,0 +1,240 @@
+{
+ "id": "pageReported",
+ "title": "Rekao je da…",
+ "subtitle": "he said he was ill, she asked where I lived",
+ "intro": "Kad prenosiš tuđe reči, na srpskom se vreme ne menja: rekao je da je bolestan. Na engleskom se iza *said* vreme obično pomera korak unazad: *he said he was ill*.",
+ "sections": [
+  {
+   "title": "Korak unazad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*am, is* → *was*, *are* → *were*",
+       "je, su"
+      ],
+      [
+       "*live* → *lived*",
+       "živi"
+      ],
+      [
+       "*went, have gone* → *had gone*",
+       "otišao je"
+      ],
+      [
+       "*will* → *would*",
+       "(budućnost)"
+      ],
+      [
+       "*can* → *could*",
+       "može, ume"
+      ],
+      [
+       "*must, have to* → *had to*",
+       "mora"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He said that he was ill.",
+       "Rekao je da je bolestan."
+      ],
+      [
+       "She said she would come.",
+       "Rekla je da će doći."
+      ],
+      [
+       "Paul said he couldn't swim.",
+       "Paul je rekao da ne ume da pliva."
+      ],
+      [
+       "They said they had seen a wolf.",
+       "Rekli su da su videli vuka."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Reč *that* (da) može da se izostavi. Ispred nje nema zareza."
+    },
+    {
+     "t": "text",
+     "s": "Menjaju se i lice i reči za vreme: *I* → *he* ili *she*, *tomorrow* → *the next day*, *yesterday* → *the day before*."
+    }
+   ]
+  },
+  {
+   "title": "Reči",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "reći (nekome)"
+      ],
+      [
+       "swim",
+       "plivati"
+      ],
+      [
+       "tired",
+       "umoran"
+      ],
+      [
+       "hungry",
+       "gladan"
+      ],
+      [
+       "know",
+       "znati"
+      ],
+      [
+       "station",
+       "stanica"
+      ],
+      [
+       "happy",
+       "srećan, radostan"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kad se vreme ne menja",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ako je na početku prezent, sve ostaje kako je bilo. I iza *said* vreme može da ostane isto ako je to i dalje tako:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He says he is ill.",
+       "On kaže da je bolestan."
+      ],
+      [
+       "She said she lives in London.",
+       "Rekla je da živi u Londonu. (još i sada)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*say* ili *tell*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Iza *tell* se odmah kaže kome. Iza *say* se osoba ne navodi ili se dodaje sa *to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me that he was tired.",
+       "Rekao mi je da je umoran."
+      ],
+      [
+       "What did she say to you?",
+       "Šta ti je rekla?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pitala je gde…",
+   "b": [
+    {
+     "t": "text",
+     "s": "U prenesenom pitanju red reči je kao u običnoj rečenici: *do, does, did* nisu potrebni. „Da li“ je *if*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She asked where I lived.",
+       "Pitala je gde živim."
+      ],
+      [
+       "He asked if I was hungry.",
+       "Pitao je da li sam gladan."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Isto je u učtivom pitanju i iza *I don't know*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Do you know where the station is?",
+       "Da li znate gde je stanica?"
+      ],
+      [
+       "I don't know what he wants.",
+       "Ne znam šta on hoće."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ako prenosiš molbu ili zapovest, reci *ask* ili *tell* i *to*: *He told me to wait.* — Rekao mi je da sačekam."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Rekla je da je srećna.",
+       "She said that she was happy."
+      ],
+      [
+       "Rekao je da će pomoći.",
+       "He said that he would help."
+      ],
+      [
+       "Rekao sam mu da nemam vremena. (sa *tell* i *no*)",
+       "I told him that I had no time."
+      ],
+      [
+       "Mary kaže da je bolesna.",
+       "Mary says that she is ill."
+      ],
+      [
+       "Pitala je gde je Paul.",
+       "She asked where Paul was."
+      ],
+      [
+       "Pitao je da li umem da pevam.",
+       "He asked if I could sing."
+      ],
+      [
+       "Da li znaš gde on živi?",
+       "Do you know where he lives?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se posle stranica „Prošlost“ i „Šta se tada dešavalo i kako je bilo ranije“"
+}

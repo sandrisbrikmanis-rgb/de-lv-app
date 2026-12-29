@@ -1,0 +1,281 @@
+{
+ "id": "pageIf",
+ "title": "Kui (tingimus)",
+ "subtitle": "if it rains, if I had time, if I had known",
+ "intro": "Sõnaga *if* väljendatakse tingimust. Vorm sõltub sellest, kas see võib juhtuda, kas praegu ei ole nii või kas tol korral ei olnud nii.",
+ "sections": [
+  {
+   "title": "Kolm liiki",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*If it rains, I will stay.*",
+       "Kui sajab vihma, siis ma jään.",
+       "see võib tõesti juhtuda"
+      ],
+      [
+       "*If I had time, I would come.*",
+       "Kui mul oleks aega, siis ma tuleksin.",
+       "praegu ei ole nii"
+      ],
+      [
+       "*If I had known, I would have come.*",
+       "Kui ma oleksin teadnud, oleksin ma tulnud.",
+       "tol korral ei olnud nii"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Osa sõnaga *if* võib olla lause alguses või lõpus. Koma pannakse ainult siis, kui *if* on alguses."
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "if",
+       "kui (juhul kui)"
+      ],
+      [
+       "unless",
+       "kui … ei (kui just … ei)"
+      ],
+      [
+       "hurry",
+       "kiirustama"
+      ],
+      [
+       "catch the bus",
+       "bussi peale jõudma"
+      ],
+      [
+       "late",
+       "hiline; *be late* — hilinema"
+      ],
+      [
+       "key",
+       "võti"
+      ],
+      [
+       "find",
+       "leidma"
+      ],
+      [
+       "win → *won* → *won*",
+       "võitma"
+      ],
+      [
+       "know → *knew* → *known*",
+       "teadma"
+      ],
+      [
+       "tell → *told* → *told*",
+       "ütlema, rääkima"
+      ],
+      [
+       "tired",
+       "väsinud"
+      ],
+      [
+       "sleep",
+       "magama"
+      ],
+      [
+       "happy",
+       "rõõmus, õnnelik"
+      ],
+      [
+       "drive",
+       "sõitma (autoga), autot juhtima"
+      ],
+      [
+       "wait",
+       "ootama"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "See võib juhtuda",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sõnaga *if* algavas osas on olevik, teises osas *will*, *can* või käsk. Eesti keeles on mõlemas osas tavaliselt olevik, seepärast ära unusta teises osas sõna *will*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you hurry, you will catch the bus.",
+       "Kui sa kiirustad, jõuad sa bussi peale."
+      ],
+      [
+       "I will call you if I find the key.",
+       "Ma helistan sulle, kui ma võtme leian."
+      ],
+      [
+       "If you are tired, go to bed!",
+       "Kui sa oled väsinud, mine magama!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*unless* tähendab juba ise „kui … ei”, seepärast ei ole sõna *not* enam vaja:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We will be late unless we hurry.",
+       "Me jääme hiljaks, kui me ei kiirusta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kui oleks…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jutt on olevikust või tulevikust, aga sõnaga *if* algavas osas on mineviku vorm. Teises osas on *would* ja põhivorm."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I had a car, I would drive to work.",
+       "Kui mul oleks auto, sõidaksin ma sellega tööle."
+      ],
+      [
+       "If I knew, I would tell you.",
+       "Kui ma teaksin, ütleksin ma sulle."
+      ],
+      [
+       "What would you do if you won?",
+       "Mida sa teeksid, kui sa võidaksid?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sõna *be* puhul sobib siin kõigile isikutele *were*: *if I were, if he were*. Vestluses kuuled ka *if I was*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I were you, I would wait.",
+       "Sinu asemel ma ootaksin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kui oleks olnud…",
+   "b": [
+    {
+     "t": "text",
+     "s": "See on juba möödas ja midagi enam muuta ei saa. Sõnaga *if* algavas osas on *had* ja kolmas vorm, teises osas *would have* ja kolmas vorm."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you had asked me, I would have helped you.",
+       "Kui sa oleksid mind palunud, oleksin ma sind aidanud."
+      ],
+      [
+       "We would have come if it had not rained.",
+       "Me oleksime tulnud, kui ei oleks vihma sadanud."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kui ometi…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Väljendiga *I wish* öeldakse „kui ometi oleks teisiti”. Oleviku puhul on selle järel mineviku vorm, juba olnu puhul *had* ja kolmas vorm:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I wish I had a brother.",
+       "Kui mul ometi oleks vend!"
+      ],
+      [
+       "I wish I had stayed at home.",
+       "Oleksin ma ometi koju jäänud!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eesti keeles on lõpp -ks mõlemas osas: kui ma teaksin, siis ma ütleksin. Inglise keeles on *would* ainult ühes osas ja see ei ole osa sõnaga *if*."
+    },
+    {
+     "t": "text",
+     "s": "Eesti „kui” võib olla nii *if* kui ka *when*: *when he comes* — ta tuleb kindlasti, *if he comes* — võib-olla tuleb."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kui ta tuleb, olen ma rõõmus. (naine; võib-olla tuleb)",
+       "If she comes, I will be happy."
+      ],
+      [
+       "Kui sa oled väsinud, siis maga!",
+       "If you are tired, sleep!"
+      ],
+      [
+       "Kui mul oleks aega, siis ma loeksin.",
+       "If I had time, I would read."
+      ],
+      [
+       "Mida sa ütleksid?",
+       "What would you say?"
+      ],
+      [
+       "Sinu asemel ma ei läheks.",
+       "If I were you, I would not go."
+      ],
+      [
+       "Kui ma oleksin teadnud, oleksin ma tulnud.",
+       "If I had known, I would have come."
+      ],
+      [
+       "Kui mul ometi oleks koer!",
+       "I wish I had a dog."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast lehti „Minevik” ja „Ma võiksin, ma tahaksin”"
+}

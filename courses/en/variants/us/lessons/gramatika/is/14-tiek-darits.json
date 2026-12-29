@@ -1,0 +1,258 @@
+{
+ "id": "pagePassive",
+ "title": "Hvað var byggt, hvað er verið að gera",
+ "subtitle": "it is made, it was built, I was told",
+ "intro": "Stundum skiptir ekki máli eða er ekki vitað hver gerir eitthvað: húsið var byggt, það verður að loka hurðinni. Í ensku þarf þá *be* og þriðju myndina.",
+ "sections": [
+  {
+   "title": "Hvernig þetta er myndað",
+   "b": [
+    {
+     "t": "text",
+     "s": "*be* sýnir tíðina en þriðja myndin breytist ekki."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is made*",
+       "er búið til",
+       "yfirleitt"
+      ],
+      [
+       "*is being repaired*",
+       "verið er að gera við (núna)",
+       "einmitt núna"
+      ],
+      [
+       "*was built*",
+       "var byggt",
+       "í þátíð"
+      ],
+      [
+       "*has been sold*",
+       "hefur verið selt",
+       "þegar gert"
+      ],
+      [
+       "*will be opened*",
+       "verður opnað",
+       "í framtíð"
+      ],
+      [
+       "*must be closed*",
+       "verður að loka",
+       "nauðsyn"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paper is made from wood.",
+       "Pappír er búinn til úr viði."
+      ],
+      [
+       "This house was built in 1920.",
+       "Þetta hús var byggt árið 1920."
+      ],
+      [
+       "The car has been sold.",
+       "Bíllinn hefur verið seldur."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "build → *built* → *built*",
+       "byggja"
+      ],
+      [
+       "sell → *sold* → *sold*",
+       "selja"
+      ],
+      [
+       "make → *made* → *made*",
+       "búa til"
+      ],
+      [
+       "tell → *told* → *told*",
+       "segja"
+      ],
+      [
+       "steal → *stole* → *stolen*",
+       "stela"
+      ],
+      [
+       "repair",
+       "gera við"
+      ],
+      [
+       "wait",
+       "bíða"
+      ],
+      [
+       "phone",
+       "sími"
+      ],
+      [
+       "hair",
+       "hár"
+      ],
+      [
+       "English",
+       "enska; á ensku"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nokkrar tíðir í viðbót",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The bridge is being repaired.",
+       "Verið er að gera við brúna."
+      ],
+      [
+       "A new school will be opened here.",
+       "Nýr skóli verður opnaður hér."
+      ],
+      [
+       "The door must be closed.",
+       "Það verður að loka hurðinni."
+      ],
+      [
+       "When was this bridge built?",
+       "Hvenær var þessi brú byggð?"
+      ],
+      [
+       "English is not spoken here.",
+       "Enska er ekki töluð hér."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ef samt er sagt hver gerði það er notað *by*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book was written by a teacher.",
+       "Bókin var skrifuð af kennara."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mér var sagt, mér var gefið",
+   "b": [
+    {
+     "t": "text",
+     "s": "Í íslensku er sagt „mér var sagt“ og ekki kemur fram hver sagði það. Í ensku hefst setningin líka á manninum sem var sagt eða gefið eitthvað, en hann er frumlag: *I*, ekki *me*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was told to wait.",
+       "Mér var sagt að bíða."
+      ],
+      [
+       "We were given two keys.",
+       "Okkur voru afhentir tveir lyklar."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ef einhverju var stolið hefst setningin á hlutnum:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "His phone was stolen.",
+       "Símanum hans var stolið."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Annar gerir það fyrir mig",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef þú lætur fagmann vinna verkið fyrir þig skaltu segja *have* + hlutur + þriðja myndin. Það samsvarar „láta gera“ í íslensku:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had my hair cut.",
+       "Ég lét klippa mig. (ég fór á hárgreiðslustofu)"
+      ],
+      [
+       "We are having the roof repaired.",
+       "Við erum að láta gera við þakið. (iðnaðarmaður gerir það)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*I cut my hair* myndi merkja að þú hefðir klippt þig sjálfur."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Húsið hefur verið selt. (með *have*)",
+       "The house has been sold."
+      ],
+      [
+       "Þessi bók var skrifuð í London.",
+       "This book was written in London."
+      ],
+      [
+       "Hvenær var þetta hús byggt?",
+       "When was this house built?"
+      ],
+      [
+       "Enska er töluð hér.",
+       "English is spoken here."
+      ],
+      [
+       "Mér var sagt að koma.",
+       "I was told to come."
+      ],
+      [
+       "Bréfið var skrifað af Önnu. (með *by*)",
+       "The letter was written by Anna."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir síðunni „Þátíð“"
+}

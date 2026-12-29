@@ -1,0 +1,267 @@
+{
+ "id": "pageConnectors",
+ "title": "Las conjunciones",
+ "subtitle": "so, although, while, until, so that",
+ "intro": "Ya conoces *and, or, but* y *because*. Aquí hay algunas palabras más para unir oraciones.",
+ "sections": [
+  {
+   "title": "Por qué y a pesar de qué",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*so*",
+       "así que, por eso"
+      ],
+      [
+       "*because of* + sustantivo",
+       "por, a causa de"
+      ],
+      [
+       "*although*",
+       "aunque"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It was raining, so we stayed at home.",
+       "Estaba lloviendo, así que nos quedamos en casa."
+      ],
+      [
+       "We stayed at home because of the rain.",
+       "Nos quedamos en casa por la lluvia."
+      ],
+      [
+       "Although it was raining, we went out.",
+       "Aunque estaba lloviendo, salimos."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palabras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "stay",
+       "quedarse"
+      ],
+      [
+       "wait",
+       "esperar"
+      ],
+      [
+       "buy",
+       "comprar"
+      ],
+      [
+       "wash",
+       "lavar"
+      ],
+      [
+       "understand",
+       "entender"
+      ],
+      [
+       "tired",
+       "cansado"
+      ],
+      [
+       "sleep",
+       "dormir"
+      ],
+      [
+       "tomorrow",
+       "mañana"
+      ],
+      [
+       "coffee",
+       "café"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "¿Cuándo?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*while*",
+       "mientras",
+       "durante ese tiempo"
+      ],
+      [
+       "*until*",
+       "hasta que",
+       "hasta ese momento"
+      ],
+      [
+       "*as soon as*",
+       "en cuanto"
+      ],
+      [
+       "*before*",
+       "antes de que, antes de"
+      ],
+      [
+       "*after*",
+       "después de que, después de"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "«Mientras» es *while* y «hasta que» es *until*. En español decimos a veces «hasta que no vuelva», pero en inglés, con *until*, ese «no» no se traduce:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait here while I buy the bread!",
+       "¡Espera aquí mientras compro el pan!"
+      ],
+      [
+       "Wait here until I come back!",
+       "¡Espera aquí hasta que yo vuelva!"
+      ],
+      [
+       "Call me as soon as you get home!",
+       "¡Llámame en cuanto llegues a casa!"
+      ],
+      [
+       "Wash your hands before you eat!",
+       "¡Lávate las manos antes de comer!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Detrás de estas palabras se habla del futuro en presente, sin *will*. En español usamos ahí el subjuntivo: «hasta que vuelva»."
+    }
+   ]
+  },
+  {
+   "title": "Para que",
+   "b": [
+    {
+     "t": "text",
+     "s": "Si quien hace la acción es otra persona, di *so that*; detrás suele ir *can* o *could*. Si es la misma persona, a menudo basta con *to*: *I came to help you.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Speak slowly so that I can understand you!",
+       "¡Habla despacio para que pueda entenderte!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tanto… como, o… o, ni… ni",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*both … and*",
+       "tanto … como"
+      ],
+      [
+       "*either … or*",
+       "o … o"
+      ],
+      [
+       "*neither … nor*",
+       "ni … ni"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Both Paul and Mary are coming.",
+       "Vienen tanto Paul como Mary."
+      ],
+      [
+       "You can have either tea or coffee.",
+       "Puedes tomar o té o café."
+      ],
+      [
+       "Neither Paul nor Mary came.",
+       "No vinieron ni Paul ni Mary."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Con *neither … nor* la negación ya está dicha; por eso, no hace falta *not*, aunque en español digamos «no vinieron ni…»."
+    }
+   ]
+  },
+  {
+   "title": "Cuidado",
+   "b": [
+    {
+     "t": "text",
+     "s": "En inglés no se usan juntos *although* y *but* en una misma oración. Tampoco se usan juntos *because* y *so*. Basta con uno."
+    },
+    {
+     "t": "text",
+     "s": "Si la oración empieza por *although, when, while* o *because*, las partes se separan con una coma. Si esa palabra está en medio, normalmente no se pone coma."
+    }
+   ]
+  },
+  {
+   "title": "Traduce",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "No vine porque estaba enfermo.",
+       "I did not come because I was ill."
+      ],
+      [
+       "Él estaba enfermo, así que no vino.",
+       "He was ill, so he did not come."
+      ],
+      [
+       "Aunque ella estaba cansada, trabajó.",
+       "Although she was tired, she worked."
+      ],
+      [
+       "Mientras yo leía, los niños dormían. (en las dos partes, *-ing*)",
+       "While I was reading, the children were sleeping."
+      ],
+      [
+       "¡Espera hasta que yo venga!",
+       "Wait until I come!"
+      ],
+      [
+       "¡Cierra la puerta antes de salir! (con *you*)",
+       "Close the door before you go out!"
+      ],
+      [
+       "¡Ven o hoy o mañana!",
+       "Come either today or tomorrow!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado después de la página «Qué ocurría en ese momento y cómo era antes»"
+}

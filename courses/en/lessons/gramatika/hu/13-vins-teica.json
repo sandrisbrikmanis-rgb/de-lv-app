@@ -1,0 +1,240 @@
+{
+ "id": "pageReported",
+ "title": "Azt mondta, hogy…",
+ "subtitle": "he said he was ill, she asked where I lived",
+ "intro": "Amikor más szavait adjuk vissza, a magyarban az idő nem változik: „azt mondta, hogy beteg”. Az angolban a *said* után az idő általában egy lépéssel visszalép: *he said he was ill*.",
+ "sections": [
+  {
+   "title": "Egy lépéssel vissza",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*am, is* → *was*, *are* → *were*",
+       "van"
+      ],
+      [
+       "*live* → *lived*",
+       "él, lakik"
+      ],
+      [
+       "*went, have gone* → *had gone*",
+       "elment"
+      ],
+      [
+       "*will* → *would*",
+       "(jövő idő)"
+      ],
+      [
+       "*can* → *could*",
+       "tud, -hat, -het"
+      ],
+      [
+       "*must, have to* → *had to*",
+       "kell"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He said that he was ill.",
+       "Azt mondta, hogy beteg."
+      ],
+      [
+       "She said she would come.",
+       "Azt mondta, hogy el fog jönni."
+      ],
+      [
+       "Paul said he couldn't swim.",
+       "Paul azt mondta, hogy nem tud úszni."
+      ],
+      [
+       "They said they had seen a wolf.",
+       "Azt mondták, hogy láttak egy farkast."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *that* (hogy) elhagyható. Vesszőt nem teszünk elé."
+    },
+    {
+     "t": "text",
+     "s": "A személy és az időt jelölő szavak is megváltoznak: *I* → *he* vagy *she*, *tomorrow* → *the next day*, *yesterday* → *the day before*."
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "mondani (valakinek)"
+      ],
+      [
+       "swim",
+       "úszni"
+      ],
+      [
+       "tired",
+       "fáradt"
+      ],
+      [
+       "hungry",
+       "éhes"
+      ],
+      [
+       "know",
+       "tudni"
+      ],
+      [
+       "station",
+       "állomás"
+      ],
+      [
+       "happy",
+       "boldog"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mikor nem változik az idő?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha az elején jelen idő áll, minden marad, ahogy volt. A *said* után is megtarthatjuk az eredeti időt, ha a dolog még mindig így van:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He says he is ill.",
+       "Azt mondja, hogy beteg."
+      ],
+      [
+       "She said she lives in London.",
+       "Azt mondta, hogy Londonban él. (még most is)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*say* vagy *tell*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *tell* után rögtön megmondjuk, kinek. A *say* után a személyt nem említjük, vagy a *to* szóval kapcsoljuk hozzá."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me that he was tired.",
+       "Azt mondta nekem, hogy fáradt."
+      ],
+      [
+       "What did she say to you?",
+       "Mit mondott neked?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Azt kérdezte, hol…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Amikor más kérdését adjuk vissza, a szórend olyan, mint az egyszerű mondatban: *do, does, did* nem kell. A magyar „-e” vagy „vajon” megfelelője itt az *if*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She asked where I lived.",
+       "Azt kérdezte, hol lakom."
+      ],
+      [
+       "He asked if I was hungry.",
+       "Azt kérdezte, éhes vagyok-e."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ugyanígy van az udvarias kérdésben és az *I don't know* után:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Do you know where the station is?",
+       "Tudja, hol van az állomás?"
+      ],
+      [
+       "I don't know what he wants.",
+       "Nem tudom, mit akar."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha kérést vagy felszólítást adsz vissza, *ask* vagy *tell* és *to* kell: *He told me to wait.* — Azt mondta, hogy várjak."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Azt mondta, hogy boldog. (nő)",
+       "She said that she was happy."
+      ],
+      [
+       "Azt mondta, hogy segíteni fog. (férfi)",
+       "He said that he would help."
+      ],
+      [
+       "Azt mondtam neki, hogy nincs időm. (férfinak; *tell* és *no* szóval)",
+       "I told him that I had no time."
+      ],
+      [
+       "Mary azt mondja, hogy beteg.",
+       "Mary says that she is ill."
+      ],
+      [
+       "Azt kérdezte, hol van Paul. (nő)",
+       "She asked where Paul was."
+      ],
+      [
+       "Azt kérdezte, tudok-e énekelni. (férfi)",
+       "He asked if I could sing."
+      ],
+      [
+       "Tudod, hol lakik? (férfi)",
+       "Do you know where he lives?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A „Múlt idő” és a „Mi történt éppen, és milyen volt régen” oldal után ajánlott"
+}

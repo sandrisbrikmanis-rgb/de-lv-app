@@ -1,0 +1,266 @@
+{
+ "id": "pageCouldWould",
+ "title": "Voisin, haluaisin",
+ "subtitle": "could, would, might",
+ "intro": "Kolmen pienen sanan avulla voi puhua kohteliaasti ja varovasti: *could* (voisin), *would* (haluaisin, tekisin) ja *might* (ehkä).",
+ "sections": [
+  {
+   "title": "Kolme sanaa, yksi muoto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*could* (kud)",
+       "pystyin, osasin; voisin"
+      ],
+      [
+       "*would* (wud)",
+       "-isi-: tulisin, tekisin"
+      ],
+      [
+       "*might* (mait)",
+       "ehkä, saattaa"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Niiden jälkeen tulee perusmuoto ilman sanaa *to*, ja muoto on sama kaikissa persoonissa. Kysymyksessä ne siirtyvät alkuun, kiellossa lisätään *not*; sanaa *do* ei tarvita."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could you help me, please?",
+       "Voisitteko auttaa minua?"
+      ],
+      [
+       "What would you do?",
+       "Mitä sinä tekisit?"
+      ],
+      [
+       "It might rain.",
+       "Saattaa sataa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "would like",
+       "haluaisin, haluaisi"
+      ],
+      [
+       "a cup of tea",
+       "kuppi teetä"
+      ],
+      [
+       "coffee",
+       "kahvi"
+      ],
+      [
+       "the movies",
+       "elokuvateatteri"
+      ],
+      [
+       "be able to",
+       "pystyä, voida"
+      ],
+      [
+       "use",
+       "käyttää"
+      ],
+      [
+       "maybe",
+       "ehkä"
+      ],
+      [
+       "swim",
+       "uida"
+      ],
+      [
+       "find",
+       "löytää"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*could* — osasin ja voisin",
+   "b": [
+    {
+     "t": "text",
+     "s": "Menneessä ajassa *could* tarkoittaa ”osasin” tai ”pystyin”:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I could swim when I was five.",
+       "Osasin uida, kun olin viisivuotias."
+      ],
+      [
+       "She couldn't open the door.",
+       "Hän ei pystynyt avaamaan ovea."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jos jokin onnistui yhden kerran, sanotaan tavallisesti *was able to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We were able to open the window.",
+       "Onnistuimme avaamaan ikkunan."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pyynnössä ja ehdotuksessa *could* tarkoittaa ”voisin”. Se kuulostaa kohteliaammalta kuin *can*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could I use your phone?",
+       "Voisinko käyttää puhelintanne?"
+      ],
+      [
+       "We could go to the movies.",
+       "Voisimme mennä elokuviin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*would* — haluaisin, tekisin",
+   "b": [
+    {
+     "t": "text",
+     "s": "*I would like* on kohtelias ”haluaisin”. Puheessa sanotaan *I'd like*. *I want* kuulostaa paljon suoremmalta."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I would like a cup of tea.",
+       "Haluaisin kupin teetä."
+      ],
+      [
+       "I would like to go home.",
+       "Haluaisin mennä kotiin."
+      ],
+      [
+       "Would you like some soup?",
+       "Haluaisitteko keittoa?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Älä sekoita: *I like* kertoo, mistä yleensä pidät, *I'd like* kertoo, mitä haluat nyt."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like tea.",
+       "Pidän teestä."
+      ],
+      [
+       "I'd like tea, please.",
+       "Haluaisin teetä, kiitos."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*might* ja *may* — ehkä",
+   "b": [
+    {
+     "t": "text",
+     "s": "Molemmat tarkoittavat tässä lähes samaa: se on mahdollista mutta ei varmaa."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He might not come.",
+       "Hän ei ehkä tule."
+      ],
+      [
+       "She may be at home.",
+       "Hän saattaa olla kotona."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*may be* kirjoitetaan kahtena sanana, kun se on verbi. *maybe* yhtenä sanana on ”ehkä” ja on useimmiten lauseen alussa:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Maybe she is at home.",
+       "Ehkä hän on kotona."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Haluaisin kupin kahvia.",
+       "I would like a cup of coffee."
+      ],
+      [
+       "Haluaisitko leipää?",
+       "Would you like some bread?"
+      ],
+      [
+       "Voisitteko sulkea ikkunan?",
+       "Could you close the window?"
+      ],
+      [
+       "Voisimme jäädä kotiin.",
+       "We could stay at home."
+      ],
+      [
+       "Osasin lukea, kun olin viisivuotias.",
+       "I could read when I was five."
+      ],
+      [
+       "En löytänyt avainta. (sanalla *could*)",
+       "I could not find the key."
+      ],
+      [
+       "Hän (nainen) saattaa olla sairas. (sanalla *might*)",
+       "She might be sick."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 21 jälkeen"
+}

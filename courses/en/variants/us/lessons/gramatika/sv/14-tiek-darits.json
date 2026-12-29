@@ -1,0 +1,258 @@
+{
+ "id": "pagePassive",
+ "title": "Vad som görs och vad som har gjorts",
+ "subtitle": "it is made, it was built, I was told",
+ "intro": "Ibland är det inte viktigt eller inte känt vem som gör något: huset byggdes, dörren måste stängas. Engelskan har ingen form som svenskans ”-s”. Där behövs *be* och tredje formen.",
+ "sections": [
+  {
+   "title": "Så bildas formen",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tiden visas av *be*, medan tredje formen inte ändras."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is made*",
+       "görs, tillverkas",
+       "i allmänhet"
+      ],
+      [
+       "*is being repaired*",
+       "håller på att repareras",
+       "just nu"
+      ],
+      [
+       "*was built*",
+       "byggdes",
+       "i dåtid"
+      ],
+      [
+       "*has been sold*",
+       "har sålts, är såld",
+       "är redan gjort"
+      ],
+      [
+       "*will be opened*",
+       "kommer att öppnas",
+       "i framtiden"
+      ],
+      [
+       "*must be closed*",
+       "måste stängas",
+       "nödvändigt"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paper is made from wood.",
+       "Papper tillverkas av trä."
+      ],
+      [
+       "This house was built in 1920.",
+       "Det här huset byggdes 1920."
+      ],
+      [
+       "The car has been sold.",
+       "Bilen har sålts."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "build → *built* → *built*",
+       "bygga"
+      ],
+      [
+       "sell → *sold* → *sold*",
+       "sälja"
+      ],
+      [
+       "make → *made* → *made*",
+       "göra, tillverka"
+      ],
+      [
+       "tell → *told* → *told*",
+       "säga"
+      ],
+      [
+       "steal → *stole* → *stolen*",
+       "stjäla"
+      ],
+      [
+       "repair",
+       "reparera, laga"
+      ],
+      [
+       "wait",
+       "vänta"
+      ],
+      [
+       "phone",
+       "telefon"
+      ],
+      [
+       "hair",
+       "hår"
+      ],
+      [
+       "English",
+       "engelska; på engelska"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Några tidsformer till",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The bridge is being repaired.",
+       "Bron håller på att repareras."
+      ],
+      [
+       "A new school will be opened here.",
+       "En ny skola kommer att öppnas här."
+      ],
+      [
+       "The door must be closed.",
+       "Dörren måste stängas."
+      ],
+      [
+       "When was this bridge built?",
+       "När byggdes den här bron?"
+      ],
+      [
+       "English is not spoken here.",
+       "Här talas inte engelska."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om man ändå säger vem som gjorde det använder man *by*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book was written by a teacher.",
+       "Boken skrevs av en lärare."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jag blev tillsagd, jag fick",
+   "b": [
+    {
+     "t": "text",
+     "s": "På svenska säger man ofta ”de sa till mig” eller ”jag fick”, utan att säga vem det var. På engelska börjar meningen med den som får veta eller får något:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was told to wait.",
+       "Jag blev tillsagd att vänta."
+      ],
+      [
+       "We were given two keys.",
+       "Vi fick två nycklar. (någon gav oss dem)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om något har stulits börjar man meningen med saken:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "His phone was stolen.",
+       "Hans telefon blev stulen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Någon annan gör det åt mig",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om någon annan, till exempel en hantverkare, gör arbetet åt dig säger man *have* + sak + tredje formen:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had my hair cut.",
+       "Jag klippte mig. (jag var hos frisören)"
+      ],
+      [
+       "We are having the roof repaired.",
+       "Vi får taket lagat. (en hantverkare gör det just nu)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*I cut my hair* skulle betyda att du klippte håret själv. Svenska ”jag klippte mig” säger man ju även efter ett besök hos frisören."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Huset har sålts. (med *have*)",
+       "The house has been sold."
+      ],
+      [
+       "Den här boken skrevs i London.",
+       "This book was written in London."
+      ],
+      [
+       "När byggdes det här huset?",
+       "When was this house built?"
+      ],
+      [
+       "Här talas engelska.",
+       "English is spoken here."
+      ],
+      [
+       "Jag blev tillsagd att komma.",
+       "I was told to come."
+      ],
+      [
+       "Brevet skrevs av Anna. (med *by*)",
+       "The letter was written by Anna."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter sidan ”Dåtid”"
+}

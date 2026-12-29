@@ -1,0 +1,240 @@
+{
+ "id": "pageReported",
+ "title": "Ai tha se…",
+ "subtitle": "he said he was sick, she asked where I lived",
+ "intro": "Kur tregon fjalët e dikujt tjetër, në shqip mund të thuash “tha se është i sëmurë” ose “tha se ishte i sëmurë”. Në anglisht pas *said* koha zakonisht shkon një hap prapa: *he said he was sick*.",
+ "sections": [
+  {
+   "title": "Një hap prapa",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*am, is* → *was*, *are* → *were*",
+       "jam, është"
+      ],
+      [
+       "*live* → *lived*",
+       "jeton"
+      ],
+      [
+       "*went, have gone* → *had gone*",
+       "shkoi, ka shkuar"
+      ],
+      [
+       "*will* → *would*",
+       "(e ardhmja)"
+      ],
+      [
+       "*can* → *could*",
+       "mund, di (të bëj diçka)"
+      ],
+      [
+       "*must, have to* → *had to*",
+       "duhet"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He said that he was sick.",
+       "Ai tha se ishte i sëmurë."
+      ],
+      [
+       "She said she would come.",
+       "Ajo tha se do të vinte."
+      ],
+      [
+       "Paul said he couldn't swim.",
+       "Pauli tha se nuk dinte të notonte."
+      ],
+      [
+       "They said they had seen a wolf.",
+       "Ata thanë se kishin parë një ujk."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Fjala *that* (se, që) mund të lihet jashtë. Para saj nuk vihet presje."
+    },
+    {
+     "t": "text",
+     "s": "Ndryshojnë edhe veta dhe fjalët e kohës: *I* → *he* ose *she*, *tomorrow* → *the next day*, *yesterday* → *the day before*."
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "them (dikujt)"
+      ],
+      [
+       "swim",
+       "notoj"
+      ],
+      [
+       "tired",
+       "i lodhur"
+      ],
+      [
+       "hungry",
+       "i uritur"
+      ],
+      [
+       "know",
+       "di"
+      ],
+      [
+       "station",
+       "stacion"
+      ],
+      [
+       "happy",
+       "i gëzuar, i lumtur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kur koha nuk ndryshon",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kur në fillim është e tashmja, gjithçka mbetet siç ishte. Edhe pas *said* koha mund të mos ndryshohet, nëse ende është kështu:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He says he is sick.",
+       "Ai thotë se është i sëmurë."
+      ],
+      [
+       "She said she lives in London.",
+       "Ajo tha se jeton në Londër. (edhe tani)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*say* apo *tell*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pas *tell* thuhet menjëherë kujt. Pas *say* njeriu nuk përmendet ose shtohet me *to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me that he was tired.",
+       "Ai më tha se ishte i lodhur."
+      ],
+      [
+       "What did she say to you?",
+       "Çfarë të tha ajo?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ajo pyeti ku…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Në pyetjen e zhdrejtë rendi i fjalëve është si në fjalinë e zakonshme: *do, does, did* nuk duhen. “Nëse” ose “a” në një pyetje të tillë është *if*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She asked where I lived.",
+       "Ajo pyeti ku jetoja."
+      ],
+      [
+       "He asked if I was hungry.",
+       "Ai pyeti nëse isha i uritur."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Njësoj është në pyetjen e sjellshme dhe pas *I don't know*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Do you know where the station is?",
+       "A e dini ku është stacioni?"
+      ],
+      [
+       "I don't know what he wants.",
+       "Nuk e di çfarë do ai."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kur tregon një lutje ose një urdhër, thuaj *ask* ose *tell* dhe *to*: *He told me to wait.* — Ai më tha të prisja."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ajo tha se ishte e gëzuar.",
+       "She said that she was happy."
+      ],
+      [
+       "Ai tha se do të ndihmonte.",
+       "He said that he would help."
+      ],
+      [
+       "I thashë atij se nuk kisha kohë. (me *tell* dhe *no*)",
+       "I told him that I had no time."
+      ],
+      [
+       "Mary thotë se është e sëmurë.",
+       "Mary says that she is sick."
+      ],
+      [
+       "Ajo pyeti ku ishte Pauli.",
+       "She asked where Paul was."
+      ],
+      [
+       "Ai pyeti nëse dija të këndoja.",
+       "He asked if I could sing."
+      ],
+      [
+       "A e di ku jeton ai?",
+       "Do you know where he lives?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas faqeve “E shkuara” dhe “Çfarë po ndodhte dhe si ishte dikur”"
+}

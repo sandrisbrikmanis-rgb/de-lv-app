@@ -1,0 +1,223 @@
+{
+ "id": "pageWantYouTo",
+ "title": "Aš noriu, kad tu…",
+ "subtitle": "I want you to come, let me go",
+ "intro": "Lietuviškai sakome „aš noriu, kad tu ateitum“. Angliškai žodžio „kad“ čia nėra: *I want you to come* — pažodžiui „aš noriu tave ateiti“.",
+ "sections": [
+  {
+   "title": "Pagrindinė mintis",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tvarka tokia: *want* + ką (*me, you, him, her, us, them* arba vardas, pavyzdžiui, *Paul*) + *to* + pagrindinė forma."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want you to come.",
+       "Aš noriu, kad tu ateitum."
+      ],
+      [
+       "She wants me to help her.",
+       "Ji nori, kad aš jai padėčiau."
+      ],
+      [
+       "We don't want him to know.",
+       "Mes nenorime, kad jis žinotų."
+      ],
+      [
+       "Do you want me to wait?",
+       "Ar tu nori, kad aš palaukčiau?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mandagiau yra *I'd like you to…*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I'd like you to read this.",
+       "Aš norėčiau, kad tu tai perskaitytum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "pasakyti, liepti"
+      ],
+      [
+       "ask",
+       "klausti; prašyti"
+      ],
+      [
+       "let → *let* → *let*",
+       "leisti"
+      ],
+      [
+       "make → *made* → *made*",
+       "priversti; gaminti"
+      ],
+      [
+       "know",
+       "žinoti"
+      ],
+      [
+       "wait",
+       "laukti"
+      ],
+      [
+       "stay",
+       "likti"
+      ],
+      [
+       "store",
+       "parduotuvė"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prašyti ir liepti: *ask*, *tell*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Taip pat sakoma ir su *ask* (paprašyti) bei *tell* (liepti, pasakyti, kad darytų):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I asked him to close the door.",
+       "Aš paprašiau jo uždaryti duris."
+      ],
+      [
+       "Mother told us to clean the room.",
+       "Mama liepė mums sutvarkyti kambarį."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Neigiant *not* stovi prieš *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me not to wait.",
+       "Jis liepė man nelaukti."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Be *to*: *let* ir *make*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *let* (leisti) ir *make* (priversti) eina pagrindinė forma be *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Let me go!",
+       "Leisk man eiti!"
+      ],
+      [
+       "My parents let me stay.",
+       "Tėvai leido man likti."
+      ],
+      [
+       "The teacher made us write it again.",
+       "Mokytojas privertė mus tai parašyti dar kartą."
+      ],
+      [
+       "Don't make me laugh!",
+       "Nejuokink manęs!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Let's go!* reiškia „Eime!“. Po *help* galima vartoti *to*, galima ir nevartoti: *He helped me carry the bag.*"
+    }
+   ]
+  },
+  {
+   "title": "Tikslas: kodėl ką nors darai",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei pasakai, kodėl pats ką nors darai, pakanka *to* ir pagrindinės formos:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I came to help you.",
+       "Aš atėjau tau padėti."
+      ],
+      [
+       "He went to the store to buy milk.",
+       "Jis nuėjo į parduotuvę nupirkti pieno."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Aš noriu, kad tu dirbtum.",
+       "I want you to work."
+      ],
+      [
+       "Jis nori, kad mes palauktume.",
+       "He wants us to wait."
+      ],
+      [
+       "Aš nenoriu, kad jie tai matytų.",
+       "I do not want them to see it."
+      ],
+      [
+       "Paprašyk jos ateiti!",
+       "Ask her to come!"
+      ],
+      [
+       "Ji liepė man neiti. (su *tell*)",
+       "She told me not to go."
+      ],
+      [
+       "Leisk jam kalbėti!",
+       "Let him speak!"
+      ],
+      [
+       "Aš atėjau pavalgyti.",
+       "I came to eat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po puslapio „Būtasis laikas“"
+}

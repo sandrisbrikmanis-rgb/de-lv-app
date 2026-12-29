@@ -1,0 +1,281 @@
+{
+ "id": "pageIf",
+ "title": "Jestli a kdyby",
+ "subtitle": "if it rains, if I had time, if I had known",
+ "intro": "Pomocí *if* se vyjadřuje podmínka. Tvar závisí na tom, zda se to může stát, zda to teď tak není, nebo zda to tehdy tak nebylo.",
+ "sections": [
+  {
+   "title": "Tři druhy",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*If it rains, I will stay.*",
+       "Jestli bude pršet, zůstanu.",
+       "to se opravdu může stát"
+      ],
+      [
+       "*If I had time, I would come.*",
+       "Kdybych měl čas, přišel bych.",
+       "teď to tak není"
+      ],
+      [
+       "*If I had known, I would have come.*",
+       "Kdybych to byl věděl, byl bych přišel.",
+       "tehdy to tak nebylo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Část s *if* může být na začátku nebo na konci věty. Čárka se píše jen tehdy, když je *if* na začátku."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "if",
+       "jestli, pokud; kdyby"
+      ],
+      [
+       "unless",
+       "jestli ne, pokud ne"
+      ],
+      [
+       "hurry",
+       "pospíšit si"
+      ],
+      [
+       "catch the bus",
+       "stihnout autobus"
+      ],
+      [
+       "late",
+       "pozdní, pozdě; *be late* — přijít pozdě"
+      ],
+      [
+       "key",
+       "klíč"
+      ],
+      [
+       "find",
+       "najít"
+      ],
+      [
+       "win → *won* → *won*",
+       "vyhrát"
+      ],
+      [
+       "know → *knew* → *known*",
+       "vědět"
+      ],
+      [
+       "tell → *told* → *told*",
+       "říct, povědět"
+      ],
+      [
+       "tired",
+       "unavený"
+      ],
+      [
+       "sleep",
+       "spát"
+      ],
+      [
+       "happy",
+       "šťastný, rád"
+      ],
+      [
+       "drive",
+       "jet autem, řídit"
+      ],
+      [
+       "wait",
+       "čekat"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "To se může stát",
+   "b": [
+    {
+     "t": "text",
+     "s": "V části s *if* je přítomný čas, ve druhé *will*, *can* nebo rozkaz. Česky je v obou částech často budoucnost."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you hurry, you will catch the bus.",
+       "Jestli si pospíšíš, stihneš autobus."
+      ],
+      [
+       "I will call you if I find the key.",
+       "Zavolám ti, pokud najdu klíč."
+      ],
+      [
+       "If you are tired, go to bed!",
+       "Jestli jsi unavený, jdi spát!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*unless* už znamená „jestli ne“, proto *not* už není potřeba:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We will be late unless we hurry.",
+       "Přijdeme pozdě, jestli si nepospíšíme."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kdyby…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mluví se o přítomnosti nebo budoucnosti, ale v části s *if* je tvar minulého času. Ve druhé části je *would* a základní tvar."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I had a car, I would drive to work.",
+       "Kdybych měl auto, jezdil bych do práce autem."
+      ],
+      [
+       "If I knew, I would tell you.",
+       "Kdybych to věděl, řekl bych ti to."
+      ],
+      [
+       "What would you do if you won?",
+       "Co bys dělal, kdybys vyhrál?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U slovesa *be* se tu pro všechny osoby používá *were*: *if I were, if he were*. V hovoru uslyšíš i *if I was*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I were you, I would wait.",
+       "Na tvém místě bych počkal."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kdyby tehdy…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Je to už pryč a nic se nedá změnit. V části s *if* je *had* a třetí tvar, ve druhé *would have* a třetí tvar."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you had asked me, I would have helped you.",
+       "Kdybys mě byl požádal, byl bych ti pomohl."
+      ],
+      [
+       "We would have come if it had not rained.",
+       "Byli bychom přišli, kdyby nebylo pršelo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kéž…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pomocí *I wish* se říká „kéž by to bylo jinak“. Mluví-li se o přítomnosti, následuje tvar minulého času, mluví-li se o tom, co už bylo, následuje *had* a třetí tvar:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I wish I had a brother.",
+       "Kéž bych měl bratra!"
+      ],
+      [
+       "I wish I had stayed at home.",
+       "Kéž bych byl zůstal doma!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Česky je „by“ v obou částech: kdybych to věděl, řekl bych ti to. V angličtině je *would* jen v jedné části, a není to ta s *if*."
+    },
+    {
+     "t": "text",
+     "s": "České „když“ může být *when* i *if*. V angličtině je v tom rozdíl: *when he comes* — až přijde, určitě přijde, *if he comes* — jestli přijde, tedy možná."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jestli ona přijde, budu šťastný.",
+       "If she comes, I will be happy."
+      ],
+      [
+       "Jestli jsi unavený, spi!",
+       "If you are tired, sleep!"
+      ],
+      [
+       "Kdybych měl čas, četl bych.",
+       "If I had time, I would read."
+      ],
+      [
+       "Co bys řekl?",
+       "What would you say?"
+      ],
+      [
+       "Na tvém místě bych nešel.",
+       "If I were you, I would not go."
+      ],
+      [
+       "Kdybych to byl věděl, byl bych přišel. (tehdy)",
+       "If I had known, I would have come."
+      ],
+      [
+       "Kéž bych měl psa!",
+       "I wish I had a dog."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po stránkách „Minulý čas“ a „Mohl bych, chtěl bych“"
+}

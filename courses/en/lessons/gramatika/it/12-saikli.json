@@ -1,0 +1,267 @@
+{
+ "id": "pageConnectors",
+ "title": "Le congiunzioni",
+ "subtitle": "so, although, while, until, so that",
+ "intro": "*and, or, but* e *because* le conosci già. Qui trovi altre parole che uniscono le frasi.",
+ "sections": [
+  {
+   "title": "Il motivo e l’ostacolo",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*so*",
+       "perciò, quindi"
+      ],
+      [
+       "*because of* + nome",
+       "a causa di"
+      ],
+      [
+       "*although*",
+       "anche se, sebbene"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It was raining, so we stayed at home.",
+       "Pioveva, perciò siamo rimasti a casa."
+      ],
+      [
+       "We stayed at home because of the rain.",
+       "Siamo rimasti a casa a causa della pioggia."
+      ],
+      [
+       "Although it was raining, we went out.",
+       "Anche se pioveva, siamo usciti."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocaboli",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "stay",
+       "restare"
+      ],
+      [
+       "wait",
+       "aspettare"
+      ],
+      [
+       "buy",
+       "comprare"
+      ],
+      [
+       "wash",
+       "lavare"
+      ],
+      [
+       "understand",
+       "capire"
+      ],
+      [
+       "tired",
+       "stanco"
+      ],
+      [
+       "sleep",
+       "dormire"
+      ],
+      [
+       "tomorrow",
+       "domani"
+      ],
+      [
+       "coffee",
+       "caffè"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Quando?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*while*",
+       "mentre",
+       "nello stesso tempo"
+      ],
+      [
+       "*until*",
+       "finché non, fino a quando",
+       "fino a quel momento"
+      ],
+      [
+       "*as soon as*",
+       "appena, non appena"
+      ],
+      [
+       "*before*",
+       "prima che, prima di"
+      ],
+      [
+       "*after*",
+       "dopo che, dopo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In italiano dopo «finché» si mette spesso «non»: «finché non torno». In inglese dopo *until* il *not* non c’è. *while* è «mentre»:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait here while I buy the bread!",
+       "Aspetta qui mentre compro il pane!"
+      ],
+      [
+       "Wait here until I come back!",
+       "Aspetta qui finché non torno!"
+      ],
+      [
+       "Call me as soon as you get home!",
+       "Chiamami appena arrivi a casa!"
+      ],
+      [
+       "Wash your hands before you eat!",
+       "Lavati le mani prima di mangiare!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dopo queste parole per il futuro si usa il presente, senza *will*."
+    }
+   ]
+  },
+  {
+   "title": "Perché, affinché: lo scopo",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se la seconda azione la fa un’altra persona, di’ *so that*; dopo c’è spesso *can* o *could*. In italiano qui c’è «perché» o «affinché» con il congiuntivo. Se la persona è la stessa, spesso basta *to*: *I came to help you.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Speak slowly so that I can understand you!",
+       "Parla lentamente, perché io possa capirti!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sia… sia, o… o, né… né",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*both … and*",
+       "sia … sia"
+      ],
+      [
+       "*either … or*",
+       "o … o"
+      ],
+      [
+       "*neither … nor*",
+       "né … né"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Both Paul and Mary are coming.",
+       "Vengono sia Paul sia Mary."
+      ],
+      [
+       "You can have either tea or coffee.",
+       "Puoi avere o il tè o il caffè."
+      ],
+      [
+       "Neither Paul nor Mary came.",
+       "Non sono venuti né Paul né Mary."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Con *neither … nor* la negazione è già espressa, perciò *not* non serve, mentre in italiano spesso c’è anche «non»: «non sono venuti né Paul né Mary»."
+    }
+   ]
+  },
+  {
+   "title": "Attenzione",
+   "b": [
+    {
+     "t": "text",
+     "s": "In inglese *although* e *but* non si usano insieme nella stessa frase. Lo stesso vale per *because* e *so*. Ne basta una."
+    },
+    {
+     "t": "text",
+     "s": "Se la frase comincia con *although, when, while* o *because*, le due parti si separano con la virgola. Se la parola sta in mezzo, la virgola di solito non si mette."
+    }
+   ]
+  },
+  {
+   "title": "Traduci",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Non sono venuto perché ero malato.",
+       "I did not come because I was ill."
+      ],
+      [
+       "Lui era malato, perciò non è venuto.",
+       "He was ill, so he did not come."
+      ],
+      [
+       "Anche se era stanca, lei ha lavorato.",
+       "Although she was tired, she worked."
+      ],
+      [
+       "Mentre leggevo, i bambini dormivano. (*-ing* in tutte e due le parti)",
+       "While I was reading, the children were sleeping."
+      ],
+      [
+       "Aspetta finché non vengo!",
+       "Wait until I come!"
+      ],
+      [
+       "Chiudi la porta prima di uscire!",
+       "Close the door before you go out!"
+      ],
+      [
+       "Vieni o oggi o domani!",
+       "Come either today or tomorrow!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Consigliata dopo la pagina «Che cosa succedeva e com’era una volta»"
+}

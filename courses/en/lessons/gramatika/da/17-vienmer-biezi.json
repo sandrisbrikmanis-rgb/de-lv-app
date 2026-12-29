@@ -1,0 +1,294 @@
+{
+ "id": "pageAdverbs",
+ "title": "Altid, ofte, for, nok",
+ "subtitle": "always, often, well, too, enough",
+ "intro": "På dansk siger man »han kommer altid« med »altid« efter verbet. På engelsk er det omvendt: *he always comes*. Den slags ord har deres faste plads.",
+ "sections": [
+  {
+   "title": "Hvor ofte?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*always*",
+       "altid"
+      ],
+      [
+       "*usually*",
+       "som regel"
+      ],
+      [
+       "*often*",
+       "ofte"
+      ],
+      [
+       "*sometimes*",
+       "nogle gange"
+      ],
+      [
+       "*rarely*",
+       "sjældent"
+      ],
+      [
+       "*never*",
+       "aldrig"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "De står foran verbet, men efter *am, is, are, was, were*. Når der er et hjælpeord (*can, have, will* …), står de efter det."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He always comes late.",
+       "Han kommer altid for sent."
+      ],
+      [
+       "She is often tired.",
+       "Hun er ofte træt."
+      ],
+      [
+       "I can never find my key.",
+       "Jeg kan aldrig finde min nøgle."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *never* har verbet ikke *not*. *sometimes* og *usually* kan også stå først i sætningen:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sometimes I walk to school.",
+       "Nogle gange går jeg til fods til skole."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Længere udtryk står som regel sidst i sætningen:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We eat together twice a week.",
+       "Vi spiser sammen to gange om ugen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "late",
+       "sent"
+      ],
+      [
+       "tired",
+       "træt"
+      ],
+      [
+       "find",
+       "finde"
+      ],
+      [
+       "walk",
+       "gå (til fods)"
+      ],
+      [
+       "twice a week",
+       "to gange om ugen"
+      ],
+      [
+       "music",
+       "musik"
+      ],
+      [
+       "sound",
+       "lyde"
+      ],
+      [
+       "wait",
+       "vente"
+      ],
+      [
+       "happy",
+       "glad, lykkelig"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvordan gør han det?",
+   "b": [
+    {
+     "t": "text",
+     "s": "De fleste ord får *-ly*, hvor man på dansk ofte tilføjer -t: *slow* → *slowly*, *quick* → *quickly*, *happy* → *happily*. Nogle må man lære udenad:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "good → *well*",
+       "god → godt"
+      ],
+      [
+       "fast → *fast*",
+       "hurtig → hurtigt"
+      ],
+      [
+       "hard → *hard*",
+       "hård, svær → hårdt, flittigt"
+      ],
+      [
+       "late → *late*",
+       "sen → sent"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works hard.",
+       "Hun arbejder hårdt."
+      ],
+      [
+       "She hardly works.",
+       "Hun arbejder næsten ikke."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Som du kan se, betyder *hardly* ikke »hårdt«, men »næsten ikke«."
+    },
+    {
+     "t": "text",
+     "s": "Efter *be, look* (se ud), *taste, sound* og *feel* (føle sig) skal ordet stå uden *-ly*. På dansk siger man »smager godt«, men på engelsk *tastes good*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The soup tastes good.",
+       "Suppen smager godt."
+      ],
+      [
+       "You look tired.",
+       "Du ser træt ud."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Skil ikke verbet fra genstandsleddet",
+   "b": [
+    {
+     "t": "text",
+     "s": "Man sætter ikke noget mellem verbet og genstandsleddet; *very much* og *well* står bagefter. På dansk siger man »hun taler godt engelsk«, men på engelsk er rækkefølgen en anden:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like music very much.",
+       "Jeg kan rigtig godt lide musik."
+      ],
+      [
+       "She speaks English well.",
+       "Hun taler godt engelsk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "For og nok",
+   "b": [
+    {
+     "t": "text",
+     "s": "*too* (for) står foran. *enough* (nok) står efter et tillægsord, men foran et navneord."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The table is too big.",
+       "Bordet er for stort."
+      ],
+      [
+       "The tea isn't warm enough.",
+       "Teen er ikke varm nok."
+      ],
+      [
+       "We have enough bread.",
+       "Vi har nok brød."
+      ],
+      [
+       "He is too young to drive.",
+       "Han er for ung til at køre bil."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bland dem ikke sammen: *very big* er »meget stor«, *too big* er »for stor«."
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hun er altid glad.",
+       "She is always happy."
+      ],
+      [
+       "Jeg læser ofte om aftenen.",
+       "I often read in the evenings."
+      ],
+      [
+       "Han arbejder aldrig om mandagen.",
+       "He never works on Mondays."
+      ],
+      [
+       "Hun synger meget godt.",
+       "She sings very well."
+      ],
+      [
+       "Denne taske er for tung.",
+       "This bag is too heavy."
+      ],
+      [
+       "Er vandet varmt nok?",
+       "Is the water warm enough?"
+      ],
+      [
+       "Vi har ikke nok tid. (med *not*)",
+       "We do not have enough time."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter lektion 21"
+}

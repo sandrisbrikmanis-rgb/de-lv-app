@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Sok, kevés, valaki, senki",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Először azt kell tudni, megszámlálható-e a dolog: *one apple, two apples*. A vizet és a pénzt az angol nem számlálja így, ezért más szavak kellenek hozzájuk.",
+ "sections": [
+  {
+   "title": "Ami nem számlálható meg",
+   "b": [
+    {
+     "t": "text",
+     "s": "Néhány szónak az angolban nincs többes száma, és *a* sem áll előtte: *water, bread, money, time*, valamint *information, advice, news, furniture, homework*. A magyarban ezek egy része többes számban is használható: „hírek, tanácsok, bútorok”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "Ez az információ fontos."
+      ],
+      [
+       "The news is good.",
+       "A hírek jók."
+      ],
+      [
+       "I need some advice.",
+       "Tanácsra van szükségem."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ha csak egyről van szó, azt mondjuk: *a piece of advice* — egy tanács."
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "pénz"
+      ],
+      [
+       "advice",
+       "tanács, tanácsok"
+      ],
+      [
+       "news",
+       "hír, hírek"
+      ],
+      [
+       "furniture",
+       "bútor, bútorok"
+      ],
+      [
+       "important",
+       "fontos"
+      ],
+      [
+       "need",
+       "szüksége van rá, kell neki"
+      ],
+      [
+       "cost",
+       "kerülni (valamennyibe)"
+      ],
+      [
+       "know → *knew*",
+       "tudni, ismerni"
+      ],
+      [
+       "buy → *bought*",
+       "venni, vásárolni"
+      ],
+      [
+       "at the door",
+       "az ajtónál"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sok és kevés",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "hány? mennyi?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "sok",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "néhány, egy kevés",
+       "a few",
+       "a little"
+      ],
+      [
+       "(túl) kevés",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Hány könyved van?"
+      ],
+      [
+       "How much does it cost?",
+       "Mennyibe kerül?"
+      ],
+      [
+       "We have a lot of time.",
+       "Sok időnk van."
+      ],
+      [
+       "I don't have much money.",
+       "Nincs sok pénzem."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kijelentő mondatban beszélgetés közben azt mondjuk: *a lot of*; a *much* és a *many* inkább kérdésben és tagadásban fordul elő."
+    },
+    {
+     "t": "text",
+     "s": "A kis *a* megváltoztatja a jelentést: ha ott van az *a*, van belőle valamennyi, *a* nélkül túl kevés van."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "Van egy kis időm."
+      ],
+      [
+       "I have little time.",
+       "Kevés időm van."
+      ],
+      [
+       "A few people came.",
+       "Eljött néhány ember."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Beszélgetésben a „kevés” inkább *very little* vagy *not much*: *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "Kevesen tudják."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Valaki, valami, senki",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "valaki, valami, valahol"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "valaki, valami, valahol; senki, semmi, sehol",
+       "kérdésben és a *not* után"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "senki, semmi, sehol"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "mindenki, minden, mindenhol"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "Valaki van az ajtónál."
+      ],
+      [
+       "Everybody knows him.",
+       "Mindenki ismeri őt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Az *everybody* jelentése „mindenki”, az ige pedig olyan, mint a *he* után: *everybody knows*. A *-body* helyett *-one* is állhat: *someone, everyone*; csak a *no one* alakot írjuk külön."
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz: csak egy tagadás",
+   "b": [
+    {
+     "t": "text",
+     "s": "A magyarban két tagadószó van: „senki sincs itt”, „nem láttam semmit”. Az angolban elég egy: vagy *not*, vagy *nobody*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Nincs itt senki."
+      ],
+      [
+       "I don't know anybody here.",
+       "Senkit sem ismerek itt."
+      ],
+      [
+       "I saw nothing.",
+       "Semmit sem láttam."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hány almád van?",
+       "How many apples do you have?"
+      ],
+      [
+       "Mennyi pénzed van?",
+       "How much money do you have?"
+      ],
+      [
+       "Vettem néhány könyvet. (*few* szóval)",
+       "I bought a few books."
+      ],
+      [
+       "Kevés víz van itt. (*little* szóval)",
+       "There is little water here."
+      ],
+      [
+       "Nem mondott semmit. (férfi; *did not* alakkal)",
+       "He did not say anything."
+      ],
+      [
+       "Van otthon valaki?",
+       "Is anybody at home?"
+      ],
+      [
+       "Mindenki dolgozik. (most)",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 21. lecke után ajánlott"
+}

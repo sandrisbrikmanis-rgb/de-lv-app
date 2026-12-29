@@ -1,0 +1,258 @@
+{
+ "id": "pagePassive",
+ "title": "Ce a fost construit, ce se face",
+ "subtitle": "it is made, it was built, I was told",
+ "intro": "Uneori nu contează sau nu se știe cine face ceva: casa a fost construită, ușa trebuie închisă. În engleză este nevoie atunci de *be* și de forma a treia.",
+ "sections": [
+  {
+   "title": "Cum se formează",
+   "b": [
+    {
+     "t": "text",
+     "s": "Timpul îl arată *be*, iar forma a treia nu se schimbă."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is made*",
+       "este făcut, se face",
+       "de obicei"
+      ],
+      [
+       "*is being repaired*",
+       "este reparat (acum), se repară",
+       "chiar acum"
+      ],
+      [
+       "*was built*",
+       "a fost construit",
+       "la trecut"
+      ],
+      [
+       "*has been sold*",
+       "a fost vândut (deja)",
+       "este deja făcut"
+      ],
+      [
+       "*will be opened*",
+       "va fi deschis",
+       "la viitor"
+      ],
+      [
+       "*must be closed*",
+       "trebuie închis",
+       "este necesar"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paper is made from wood.",
+       "Hârtia se face din lemn."
+      ],
+      [
+       "This house was built in 1920.",
+       "Această casă a fost construită în 1920."
+      ],
+      [
+       "The car has been sold.",
+       "Mașina a fost vândută."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "build → *built* → *built*",
+       "a construi"
+      ],
+      [
+       "sell → *sold* → *sold*",
+       "a vinde"
+      ],
+      [
+       "make → *made* → *made*",
+       "a face"
+      ],
+      [
+       "tell → *told* → *told*",
+       "a spune"
+      ],
+      [
+       "steal → *stole* → *stolen*",
+       "a fura"
+      ],
+      [
+       "repair",
+       "a repara"
+      ],
+      [
+       "wait",
+       "a aștepta"
+      ],
+      [
+       "phone",
+       "telefon"
+      ],
+      [
+       "hair",
+       "păr"
+      ],
+      [
+       "English",
+       "limba engleză; în engleză"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Alte câteva timpuri",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The bridge is being repaired.",
+       "Podul este în reparație acum."
+      ],
+      [
+       "A new school will be opened here.",
+       "Aici va fi deschisă o școală nouă."
+      ],
+      [
+       "The door must be closed.",
+       "Ușa trebuie închisă."
+      ],
+      [
+       "When was this bridge built?",
+       "Când a fost construit acest pod?"
+      ],
+      [
+       "English is not spoken here.",
+       "Aici nu se vorbește engleza."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dacă totuși spui cine a făcut acțiunea, folosești *by*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book was written by a teacher.",
+       "Cartea a fost scrisă de un profesor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mi s-a spus, mi s-a dat",
+   "b": [
+    {
+     "t": "text",
+     "s": "În română spunem „mi s-a spus”, fără să arătăm cine. În engleză, persoana căreia i s-a spus sau i s-a dat ceva devine subiect și stă la început:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was told to wait.",
+       "Mi s-a spus să aștept."
+      ],
+      [
+       "We were given two keys.",
+       "Ni s-au dat două chei."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dacă s-a furat ceva, propoziția începe cu lucrul:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "His phone was stolen.",
+       "Lui i s-a furat telefonul."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Altcineva face asta pentru mine",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dacă lucrul îl face pentru tine un meseriaș, spune *have* + lucrul + forma a treia:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had my hair cut.",
+       "M-am tuns. (am fost la frizer)"
+      ],
+      [
+       "We are having the roof repaired.",
+       "Ni se repară acoperișul. (lucrează un meșter)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„M-am tuns” poate avea în română ambele sensuri, dar *I cut my hair* ar însemna că te-ai tuns singur."
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Casa a fost vândută. (cu *have*)",
+       "The house has been sold."
+      ],
+      [
+       "Această carte a fost scrisă la Londra.",
+       "This book was written in London."
+      ],
+      [
+       "Când a fost construită această casă?",
+       "When was this house built?"
+      ],
+      [
+       "Aici se vorbește engleza.",
+       "English is spoken here."
+      ],
+      [
+       "Mi s-a spus să vin.",
+       "I was told to come."
+      ],
+      [
+       "Scrisoarea a fost scrisă de Anna. (cu *by*)",
+       "The letter was written by Anna."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după pagina „Trecutul”"
+}

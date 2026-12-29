@@ -1,0 +1,242 @@
+{
+ "id": "pageMustHaveTo",
+ "title": "Müssen, nicht müssen, nicht dürfen",
+ "subtitle": "must, mustn't, don't have to, should",
+ "intro": "*must*, *have to* und *should* kennst du schon. Hier geht es um die Verneinung, bei der man leicht Fehler macht, und darum, wie man in der Vergangenheit und in der Zukunft „müssen“ sagt.",
+ "sections": [
+  {
+   "title": "Kurzer Überblick",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I must*",
+       "ich muss",
+       "ich finde das selbst oder es ist eine Regel"
+      ],
+      [
+       "*I have to*",
+       "ich muss",
+       "andere oder die Umstände verlangen es; im Gespräch häufiger"
+      ],
+      [
+       "*I should*",
+       "ich sollte",
+       "ein Rat"
+      ],
+      [
+       "*you mustn't*",
+       "du darfst nicht",
+       "ein Verbot"
+      ],
+      [
+       "*you don't have to*",
+       "du musst nicht",
+       "es ist nicht nötig, aber erlaubt"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Im Wort *mustn't* spricht man das erste *t* nicht: (MAßnt)."
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pay → *paid*",
+       "bezahlen"
+      ],
+      [
+       "wait",
+       "warten"
+      ],
+      [
+       "sleep",
+       "schlafen"
+      ],
+      [
+       "swim",
+       "schwimmen"
+      ],
+      [
+       "true",
+       "wahr"
+      ],
+      [
+       "something",
+       "etwas"
+      ],
+      [
+       "so much",
+       "so viel"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nicht dürfen oder nicht müssen?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* und *have to* haben eine ähnliche Bedeutung, aber in der Verneinung heißen sie etwas ganz anderes. *you mustn't* sieht aus wie „du musst nicht“, bedeutet aber „du darfst nicht“:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You mustn't open this door.",
+       "Du darfst diese Tür nicht öffnen."
+      ],
+      [
+       "You don't have to open the door.",
+       "Du musst die Tür nicht öffnen. (aber du kannst)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Für ein Verbot sagt man im Gespräch oft auch *can't*. „Nicht müssen“ kann man im britischen Englisch auch mit *needn't* sagen: *You needn't wait.* — Du brauchst nicht zu warten."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You can't swim here.",
+       "Hier darf man nicht schwimmen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gestern und morgen",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* hat keine Vergangenheitsform. In der Vergangenheit sagt man *had to*, in der Zukunft *will have to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had to work yesterday.",
+       "Gestern musste ich arbeiten."
+      ],
+      [
+       "Did you have to pay?",
+       "Musstest du bezahlen?"
+      ],
+      [
+       "You will have to wait.",
+       "Du wirst warten müssen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In Frage und Verneinung braucht *have to* ein *do, does* oder *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Does he have to go?",
+       "Muss er gehen?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*should* — ein Rat",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You should sleep more.",
+       "Du solltest mehr schlafen."
+      ],
+      [
+       "You shouldn't eat so much sugar.",
+       "Du solltest nicht so viel Zucker essen."
+      ],
+      [
+       "Should I call him?",
+       "Soll ich ihn anrufen?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bestimmt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mit *must* kann man auch etwas vermuten, wie im Deutschen „er muss krank sein“ oder „er ist bestimmt krank“. Das Gegenteil ist dann *can't*, nicht *mustn't*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He must be ill.",
+       "Er ist bestimmt krank."
+      ],
+      [
+       "That can't be true.",
+       "Das kann nicht wahr sein."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ich muss nach Hause gehen. (mit *have to*)",
+       "I have to go home."
+      ],
+      [
+       "Du darfst hier nicht spielen. (mit *must*)",
+       "You must not play here."
+      ],
+      [
+       "Sie muss nicht arbeiten. (mit *have to*)",
+       "She does not have to work."
+      ],
+      [
+       "Gestern mussten wir warten.",
+       "We had to wait yesterday."
+      ],
+      [
+       "Du solltest etwas essen.",
+       "You should eat something."
+      ],
+      [
+       "Sie sind bestimmt zu Hause. (mehrere; mit *must*)",
+       "They must be at home."
+      ],
+      [
+       "Muss ich kommen? (mit *have to*)",
+       "Do I have to come?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach der Seite „Vergangenheit“"
+}

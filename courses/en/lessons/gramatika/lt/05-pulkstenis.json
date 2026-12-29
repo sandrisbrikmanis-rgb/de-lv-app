@@ -1,0 +1,316 @@
+{
+ "id": "pageTime",
+ "title": "Laikrodis, dienos ir datos",
+ "subtitle": "at six, on Monday, in May, half past six",
+ "intro": "Čia išmoksi pasakyti, kiek valandų ir kada kas nors vyksta: *at*, *on* ar *in*.",
+ "sections": [
+  {
+   "title": "Kiek valandų?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What time is it?",
+       "Kiek valandų?"
+      ],
+      [
+       "It is six o'clock.",
+       "Dabar šešios."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ten past six",
+       "dešimt po šešių"
+      ],
+      [
+       "a quarter past six",
+       "ketvirtis po šešių"
+      ],
+      [
+       "half past six",
+       "pusė septynių",
+       "pažodžiui: pusė po šešių"
+      ],
+      [
+       "twenty to seven",
+       "be dvidešimt septynios"
+      ],
+      [
+       "a quarter to seven",
+       "be ketvirčio septynios"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Atkreipk dėmesį į pusę: lietuvių „pusė septynių“ siejama su septyniomis, o anglų kalboje — su šešiomis: *half past six*. Britų šnekamojoje kalboje sakoma ir trumpai *half six*, ir tai reiškia tą patį. Amerikoje vietoj *past* dažnai sakoma *after*: *ten after six*."
+    },
+    {
+     "t": "text",
+     "s": "*o'clock* sakoma tik tada, kai valanda lygi. *am* yra nuo vidurnakčio iki vidurdienio, *pm* — nuo vidurdienio iki vidurnakčio: *7 am*, *7 pm*."
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "Monday, Tuesday",
+       "pirmadienis, antradienis"
+      ],
+      [
+       "Wednesday, Thursday",
+       "trečiadienis, ketvirtadienis"
+      ],
+      [
+       "Friday, Saturday, Sunday",
+       "penktadienis, šeštadienis, sekmadienis"
+      ],
+      [
+       "January, February, March",
+       "sausis, vasaris, kovas"
+      ],
+      [
+       "April, May, June",
+       "balandis, gegužė, birželis"
+      ],
+      [
+       "July, August, September",
+       "liepa, rugpjūtis, rugsėjis"
+      ],
+      [
+       "October, November, December",
+       "spalis, lapkritis, gruodis"
+      ],
+      [
+       "leave",
+       "išvykti, išeiti"
+      ],
+      [
+       "get up",
+       "keltis"
+      ],
+      [
+       "I was born",
+       "aš gimiau"
+      ],
+      [
+       "birthday",
+       "gimtadienis"
+      ],
+      [
+       "date",
+       "data"
+      ],
+      [
+       "train",
+       "traukinys"
+      ],
+      [
+       "shop",
+       "parduotuvė"
+      ],
+      [
+       "wait",
+       "laukti"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*at*, *on* ar *in*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*at* + valanda",
+       "*at six, at night, at the weekend*",
+       "šeštą valandą, naktį, savaitgalį (Amerikoje: *on the weekend*)"
+      ],
+      [
+       "*on* + diena arba data",
+       "*on Monday, on 3 May, on my birthday*",
+       "pirmadienį, gegužės 3 dieną, per savo gimtadienį"
+      ],
+      [
+       "*in* + mėnuo, metų laikas, metai",
+       "*in May, in summer, in 2026*",
+       "gegužę, vasarą, 2026 metais"
+      ],
+      [
+       "*in* + paros dalis",
+       "*in the morning, in the evening*",
+       "rytą, vakare"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop opens at nine.",
+       "Parduotuvė atidaroma devintą."
+      ],
+      [
+       "We don't work on Sundays.",
+       "Sekmadieniais mes nedirbame."
+      ],
+      [
+       "I was born in May.",
+       "Aš gimiau gegužę."
+      ],
+      [
+       "I drink tea in the morning.",
+       "Rytais aš geriu arbatą."
+      ],
+      [
+       "He works at night.",
+       "Jis dirba naktimis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Prieš *this, next, last* ir *every* nereikia nė vieno iš šių žodelių:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am working this evening.",
+       "Šįvakar aš dirbu."
+      ],
+      [
+       "She comes every Monday.",
+       "Ji ateina kiekvieną pirmadienį."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Data",
+   "b": [
+    {
+     "t": "text",
+     "s": "Rašoma *3 May*, bet sakoma *the third of May*. Amerikoje rašoma *May 3*. Metai paprastai dalijami pusiau: *1998* — *nineteen ninety-eight*, *2026* — *twenty twenty-six*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What's the date today?",
+       "Kelinta šiandien diena?"
+      ],
+      [
+       "It is the third of May.",
+       "Šiandien gegužės trečioji."
+      ],
+      [
+       "My birthday is on the tenth of June.",
+       "Mano gimtadienis yra birželio dešimtąją."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Atkreipk dėmesį į skaitmenis: *03/04/2026* Didžiojoje Britanijoje yra balandžio 3 diena, o Amerikoje — kovo 4 diena."
+    }
+   ]
+  },
+  {
+   "title": "Nuo kelintos iki kelintos?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "from nine to five",
+       "nuo devintos iki penktos"
+      ],
+      [
+       "until six",
+       "iki šeštos",
+       "visą laiką iki to momento"
+      ],
+      [
+       "by six",
+       "iki šeštos",
+       "ne vėliau kaip šeštą"
+      ],
+      [
+       "in ten minutes",
+       "po dešimties minučių"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop is open until six.",
+       "Parduotuvė atidaryta iki šeštos."
+      ],
+      [
+       "Come back by six!",
+       "Grįžk iki šeštos! (ne vėliau)"
+      ],
+      [
+       "The bus leaves in ten minutes.",
+       "Autobusas išvyksta po dešimties minučių."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Traukinys išvyksta pusę aštuonių.",
+       "The train leaves at half past seven."
+      ],
+      [
+       "Dabar be dešimt penkios.",
+       "It is ten to five."
+      ],
+      [
+       "Kelintą valandą tu keliesi?",
+       "What time do you get up?"
+      ],
+      [
+       "Jis atėjo pirmadienį.",
+       "He came on Monday."
+      ],
+      [
+       "Vasarą šilta.",
+       "It is warm in summer."
+      ],
+      [
+       "Mary gimė balandį.",
+       "Mary was born in April."
+      ],
+      [
+       "Palauk iki aštuntos!",
+       "Wait until eight!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 21 pamokos"
+}

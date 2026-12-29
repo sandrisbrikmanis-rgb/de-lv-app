@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Много, малко, някой, никой",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Първо трябва да се знае дали предметът може да се брои: *one apple, two apples*. Водата и парите на английски не се броят така, затова думите са други.",
+ "sections": [
+  {
+   "title": "Какво не може да се брои",
+   "b": [
+    {
+     "t": "text",
+     "s": "Някои думи на английски нямат множествено число и пред тях не се поставя *a*: *water, bread, money, time*, а също *information, advice, news, furniture, homework*. На български част от тях имат множествено число: съвети, новини, мебели."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "Тази информация е важна."
+      ],
+      [
+       "The news is good.",
+       "Новините са добри."
+      ],
+      [
+       "I need some advice.",
+       "Трябва ми съвет."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ако ти трябва един, кажи *a piece of advice* — един съвет."
+    }
+   ]
+  },
+  {
+   "title": "Думи",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "пари"
+      ],
+      [
+       "advice",
+       "съвет, съвети"
+      ],
+      [
+       "news",
+       "новина, новини"
+      ],
+      [
+       "furniture",
+       "мебели"
+      ],
+      [
+       "important",
+       "важен"
+      ],
+      [
+       "need",
+       "нуждая се, трябва ми"
+      ],
+      [
+       "cost",
+       "струвам"
+      ],
+      [
+       "know → *knew*",
+       "знам, познавам"
+      ],
+      [
+       "buy → *bought*",
+       "купувам"
+      ],
+      [
+       "at the door",
+       "на вратата"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Много и малко",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "колко?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "много",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "няколко, малко",
+       "a few",
+       "a little"
+      ],
+      [
+       "(твърде) малко",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Колко книги имаш?"
+      ],
+      [
+       "How much does it cost?",
+       "Колко струва това?"
+      ],
+      [
+       "We have a lot of time.",
+       "Имаме много време."
+      ],
+      [
+       "I don't have much money.",
+       "Нямам много пари."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "В обикновено изречение в разговор се казва *a lot of*; *much* и *many* са по-чести във въпрос и отрицание."
+    },
+    {
+     "t": "text",
+     "s": "Малкото *a* променя значението: с *a* има поне малко, без *a* е твърде малко. На български и в двата случая може да се каже „малко“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "Имам малко време. (все пак имам)"
+      ],
+      [
+       "I have little time.",
+       "Имам твърде малко време."
+      ],
+      [
+       "A few people came.",
+       "Дойдоха няколко души."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "В разговор за „твърде малко“ по-често се казва *very little* или *not much*: *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "Малко хора знаят това."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Някой, нещо, никой",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "някой, нещо, някъде"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "някой, нещо, някъде; никой, нищо, никъде",
+       "във въпрос и след *not*"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "никой, нищо, никъде"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "всички, всичко, навсякъде"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "На вратата има някой."
+      ],
+      [
+       "Everybody knows him.",
+       "Всички го познават."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*everybody* е „всички“, но глаголът е както след *he*: *everybody knows*. Вместо *-body* може и *-one*: *someone, everyone*; само *no one* се пише разделно."
+    }
+   ]
+  },
+  {
+   "title": "Внимавай: едно отрицание",
+   "b": [
+    {
+     "t": "text",
+     "s": "На български има две отрицания: „няма никого“. На английски е достатъчно едно: или *not*, или *nobody*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Тук няма никого."
+      ],
+      [
+       "I don't know anybody here.",
+       "Не познавам никого тук."
+      ],
+      [
+       "I saw nothing.",
+       "Не видях нищо."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Преведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Колко ябълки имаш?",
+       "How many apples do you have?"
+      ],
+      [
+       "Колко пари имаш?",
+       "How much money do you have?"
+      ],
+      [
+       "Купих няколко книги. (с *few*)",
+       "I bought a few books."
+      ],
+      [
+       "Тук има твърде малко вода. (с *little*)",
+       "There is little water here."
+      ],
+      [
+       "Той не каза нищо. (с *did not*)",
+       "He did not say anything."
+      ],
+      [
+       "Има ли някой вкъщи?",
+       "Is anybody at home?"
+      ],
+      [
+       "Всички работят. (сега)",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Препоръчва се след урок 21"
+}

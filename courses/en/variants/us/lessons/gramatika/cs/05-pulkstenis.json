@@ -1,0 +1,316 @@
+{
+ "id": "pageTime",
+ "title": "Hodiny, dny a data",
+ "subtitle": "at six, on Monday, in May, half past six",
+ "intro": "Tady se naučíš říct, kolik je hodin a kdy se něco děje: *at*, *on* nebo *in*.",
+ "sections": [
+  {
+   "title": "Kolik je hodin?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What time is it?",
+       "Kolik je hodin?"
+      ],
+      [
+       "It is six o'clock.",
+       "Je šest hodin."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ten past six",
+       "šest hodin deset minut"
+      ],
+      [
+       "a quarter past six",
+       "čtvrt na sedm"
+      ],
+      [
+       "half past six",
+       "půl sedmé",
+       "doslova: půl po šesté"
+      ],
+      [
+       "twenty to seven",
+       "za dvacet minut sedm"
+      ],
+      [
+       "a quarter to seven",
+       "tři čtvrtě na sedm"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pozor na půl a na čtvrt: české „půl sedmé“ a „čtvrt na sedm“ hledí k sedmé, ale anglicky se počítá od šesté: *half past six*, *a quarter past six*. V britské hovorové řeči se říká i krátce *half six* a znamená to totéž, tedy půl sedmé. V Americe se místo *past* často říká *after*: *ten after six*."
+    },
+    {
+     "t": "text",
+     "s": "*o'clock* se říká jen u celé hodiny. *am* je od půlnoci do poledne, *pm* od poledne do půlnoci: *7 am*, *7 pm*."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "Monday, Tuesday",
+       "pondělí, úterý"
+      ],
+      [
+       "Wednesday, Thursday",
+       "středa, čtvrtek"
+      ],
+      [
+       "Friday, Saturday, Sunday",
+       "pátek, sobota, neděle"
+      ],
+      [
+       "January, February, March",
+       "leden, únor, březen"
+      ],
+      [
+       "April, May, June",
+       "duben, květen, červen"
+      ],
+      [
+       "July, August, September",
+       "červenec, srpen, září"
+      ],
+      [
+       "October, November, December",
+       "říjen, listopad, prosinec"
+      ],
+      [
+       "leave",
+       "odjet, odejít"
+      ],
+      [
+       "get up",
+       "vstávat"
+      ],
+      [
+       "I was born",
+       "narodil jsem se"
+      ],
+      [
+       "birthday",
+       "narozeniny"
+      ],
+      [
+       "date",
+       "datum"
+      ],
+      [
+       "train",
+       "vlak"
+      ],
+      [
+       "store",
+       "obchod"
+      ],
+      [
+       "wait",
+       "čekat"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*at*, *on*, nebo *in*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*at* + hodiny",
+       "*at six, at night, at the weekend*",
+       "v šest, v noci, o víkendu (v Americe: *on the weekend*)"
+      ],
+      [
+       "*on* + den nebo datum",
+       "*on Monday, on May 3, on my birthday*",
+       "v pondělí, 3. května, na moje narozeniny"
+      ],
+      [
+       "*in* + měsíc, roční období, rok",
+       "*in May, in summer, in 2026*",
+       "v květnu, v létě, v roce 2026"
+      ],
+      [
+       "*in* + část dne",
+       "*in the morning, in the evening*",
+       "ráno, večer"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store opens at nine.",
+       "Obchod otevírá v devět."
+      ],
+      [
+       "We don't work on Sundays.",
+       "V neděli nepracujeme."
+      ],
+      [
+       "I was born in May.",
+       "Narodil jsem se v květnu."
+      ],
+      [
+       "I drink tea in the morning.",
+       "Ráno piji čaj."
+      ],
+      [
+       "He works at night.",
+       "Pracuje v noci."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Před *this, next, last* a *every* není žádné z těchto slovíček potřeba:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am working this evening.",
+       "Dnes večer pracuji."
+      ],
+      [
+       "She comes every Monday.",
+       "Přichází každé pondělí."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Datum",
+   "b": [
+    {
+     "t": "text",
+     "s": "Píše se *3 May*, ale říká se *the third of May*. V Americe se píše *May 3*. Rok se obvykle dělí na dvě poloviny: *1998* — *nineteen ninety-eight*, *2026* — *twenty twenty-six*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What's the date today?",
+       "Kolikátého je dnes?"
+      ],
+      [
+       "It is the third of May.",
+       "Je třetího května."
+      ],
+      [
+       "My birthday is on the tenth of June.",
+       "Narozeniny mám desátého června."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pozor na číslice: *03/04/2026* je ve Velké Británii 3. dubna, ale v Americe 4. března."
+    }
+   ]
+  },
+  {
+   "title": "Od kolika do kolika?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "from nine to five",
+       "od devíti do pěti"
+      ],
+      [
+       "until six",
+       "do šesti",
+       "celou dobu až do té chvíle"
+      ],
+      [
+       "by six",
+       "do šesti",
+       "nejpozději v šest"
+      ],
+      [
+       "in ten minutes",
+       "za deset minut"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store is open until six.",
+       "Obchod je otevřený do šesti."
+      ],
+      [
+       "Come back by six!",
+       "Vrať se do šesti! (ne později)"
+      ],
+      [
+       "The bus leaves in ten minutes.",
+       "Autobus odjíždí za deset minut."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vlak odjíždí v půl osmé.",
+       "The train leaves at half past seven."
+      ],
+      [
+       "Je za deset minut pět.",
+       "It is ten to five."
+      ],
+      [
+       "V kolik hodin vstáváš?",
+       "What time do you get up?"
+      ],
+      [
+       "Přišel v pondělí.",
+       "He came on Monday."
+      ],
+      [
+       "V létě je teplo.",
+       "It is warm in summer."
+      ],
+      [
+       "Mary se narodila v dubnu.",
+       "Mary was born in April."
+      ],
+      [
+       "Počkej do osmi!",
+       "Wait until eight!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 21. lekci"
+}

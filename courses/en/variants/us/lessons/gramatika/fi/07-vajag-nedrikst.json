@@ -1,0 +1,242 @@
+{
+ "id": "pageMustHaveTo",
+ "title": "Täytyy, ei tarvitse, ei saa",
+ "subtitle": "must, mustn't, don't have to, should",
+ "intro": "*must*, *have to* ja *should* ovat sinulle jo tuttuja. Tässä opit kiellon, jossa on helppo erehtyä, ja sen, miten pakosta puhutaan menneessä ja tulevassa ajassa.",
+ "sections": [
+  {
+   "title": "Lyhyt yhteenveto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I must*",
+       "minun täytyy",
+       "olen itse sitä mieltä tai niin sanoo sääntö"
+      ],
+      [
+       "*I have to*",
+       "minun täytyy, minun on pakko",
+       "muut tai olosuhteet vaativat sitä; puheessa tavallisempi"
+      ],
+      [
+       "*I should*",
+       "minun pitäisi",
+       "neuvo"
+      ],
+      [
+       "*you mustn't*",
+       "sinä et saa",
+       "kielto"
+      ],
+      [
+       "*you don't have to*",
+       "sinun ei tarvitse",
+       "ei ole pakko, mutta saa"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sanassa *mustn't* ei äännetä ensimmäistä kirjainta *t*: (MAsnt)."
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pay → *paid*",
+       "maksaa"
+      ],
+      [
+       "wait",
+       "odottaa"
+      ],
+      [
+       "sleep",
+       "nukkua"
+      ],
+      [
+       "swim",
+       "uida"
+      ],
+      [
+       "true",
+       "totta, tosi"
+      ],
+      [
+       "something",
+       "jotakin, jokin"
+      ],
+      [
+       "so much",
+       "niin paljon"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ei saa vai ei tarvitse?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Merkitykseltään *must* ja *have to* ovat lähellä toisiaan, mutta kiellossa ne tarkoittavat aivan eri asiaa:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You mustn't open this door.",
+       "Et saa avata tätä ovea."
+      ],
+      [
+       "You don't have to open the door.",
+       "Sinun ei tarvitse avata ovea. (mutta voit)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kun jokin on kiellettyä, puheessa sanotaan usein myös *can't*. Brittienglannissa ”ei tarvitse” voi olla myös *needn't*: *You needn't wait.* — Sinun ei tarvitse odottaa."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You can't swim here.",
+       "Täällä ei saa uida."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Eilen ja huomenna",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sanalla *must* ei ole mennyttä aikaa. Menneessä ajassa sanotaan *had to*, tulevassa *will have to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had to work yesterday.",
+       "Minun täytyi eilen tehdä työtä."
+      ],
+      [
+       "Did you have to pay?",
+       "Täytyikö sinun maksaa?"
+      ],
+      [
+       "You will have to wait.",
+       "Joudut odottamaan."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kysymyksessä ja kiellossa *have to* tarvitsee avuksi sanan *do, does* tai *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Does he have to go?",
+       "Täytyykö hänen mennä?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*should* — neuvo",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You should sleep more.",
+       "Sinun pitäisi nukkua enemmän."
+      ],
+      [
+       "You shouldn't eat so much sugar.",
+       "Sinun ei pitäisi syödä niin paljon sokeria."
+      ],
+      [
+       "Should I call him?",
+       "Pitäisikö minun soittaa hänelle?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Varmaankin",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sanalla *must* voi myös päätellä: ”varmaankin”. Vastakohta on silloin *can't*, ei *mustn't*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He must be sick.",
+       "Hän on varmaankin sairas."
+      ],
+      [
+       "That can't be true.",
+       "Se ei voi olla totta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Minun täytyy mennä kotiin. (ilmauksella *have to*)",
+       "I have to go home."
+      ],
+      [
+       "Sinä et saa leikkiä täällä. (sanalla *must*)",
+       "You must not play here."
+      ],
+      [
+       "Hänen (naisen) ei tarvitse tehdä työtä. (ilmauksella *have to*)",
+       "She does not have to work."
+      ],
+      [
+       "Meidän täytyi eilen odottaa.",
+       "We had to wait yesterday."
+      ],
+      [
+       "Sinun pitäisi syödä jotakin.",
+       "You should eat something."
+      ],
+      [
+       "He ovat varmaankin kotona. (sanalla *must*)",
+       "They must be at home."
+      ],
+      [
+       "Täytyykö minun tulla? (ilmauksella *have to*)",
+       "Do I have to come?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan sivun ”Mennyt aika” jälkeen"
+}

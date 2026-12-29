@@ -1,0 +1,285 @@
+{
+ "id": "pageArticles2",
+ "title": "Artikel: daha zor durumlar",
+ "subtitle": "go to school, play the piano, in Latvia",
+ "intro": "Temelleri “Artikeller” sayfasından biliyorsun. Burada kolayca hata yapılan durumlar var. Türkçede artikel olmadığı için bunlara özellikle dikkat et.",
+ "sections": [
+  {
+   "title": "Bir tane mi, bu mu, genel olarak mı?",
+   "b": [
+    {
+     "t": "text",
+     "s": "İlk kez *a* ile, sonra *the* ile söz edilir, çünkü o zaman hangisi olduğu artık bellidir:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is a dog in the garden. The dog is black.",
+       "Bahçede bir köpek var. Köpek siyah."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Genel olarak hepsinden söz ediliyorsa artikelsiz çoğul kullanılır:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like dogs.",
+       "Köpekleri severim. (hepsini, genel olarak)"
+      ],
+      [
+       "I like the dogs in this picture.",
+       "Bu resimdeki köpekleri seviyorum. (tam olarak bunları)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Çoğulu olmayan kelimelerde de böyledir: *I like music. I like the music in this film.*"
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hospital",
+       "hastane"
+      ],
+      [
+       "piano",
+       "piyano"
+      ],
+      [
+       "film",
+       "film"
+      ],
+      [
+       "same",
+       "aynı"
+      ],
+      [
+       "sea",
+       "deniz"
+      ],
+      [
+       "the USA",
+       "ABD"
+      ],
+      [
+       "bus",
+       "otobüs"
+      ],
+      [
+       "football",
+       "futbol"
+      ],
+      [
+       "I am from",
+       "ben …-liyim, …-denim"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Okul, iş, yatak",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bu ifadelerde artikel yoktur:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*go to school, be at school*",
+       "okula gitmek, okulda olmak"
+      ],
+      [
+       "*go to work, be at work*",
+       "işe gitmek, işte olmak"
+      ],
+      [
+       "*go to bed, be in bed*",
+       "yatmaya gitmek, yatakta olmak"
+      ],
+      [
+       "*at home, by bus, by car*",
+       "evde, otobüsle, arabayla"
+      ],
+      [
+       "*have breakfast, at night*",
+       "kahvaltı etmek, geceleyin"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The children are at school.",
+       "Çocuklar okulda. (ders görüyorlar)"
+      ],
+      [
+       "I am waiting in front of the school.",
+       "Okulun önünde bekliyorum. (binadan söz ediliyor)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Britanya İngilizcesinde hasta kişi *in hospital*, ABD'de ise *in the hospital* olur."
+    }
+   ]
+  },
+  {
+   "title": "*the* ile",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*play the piano*",
+       "piyano çalmak",
+       "ama: *play football*"
+      ],
+      [
+       "*the sun, the moon*",
+       "güneş, ay",
+       "her birinden yalnızca bir tane var"
+      ],
+      [
+       "*the first, the best, the same*",
+       "birinci, en iyi, aynı"
+      ],
+      [
+       "*in the morning, in the evening*",
+       "sabahleyin, akşamleyin",
+       "ama: *at night*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mary plays the piano very well.",
+       "Mary çok iyi piyano çalar."
+      ],
+      [
+       "We go to the same school.",
+       "Aynı okula gidiyoruz."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ülkeler, nehirler, dağlar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "artikelsiz",
+       "*Latvia, London, Lake Geneva, Mount Everest*",
+       "ülkeler, şehirler, göller, tek tek dağlar"
+      ],
+      [
+       "*the* ile",
+       "*the USA, the UK, the Netherlands*",
+       "adında “devletler” veya “krallık” geçen ya da adı çoğul olan ülkeler"
+      ],
+      [
+       "*the* ile",
+       "*the Thames, the Baltic Sea, the Alps*",
+       "nehirler, denizler, sıradağlar"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in the USA.",
+       "O ABD'de çalışıyor."
+      ],
+      [
+       "The Thames is a long river.",
+       "Thames uzun bir nehirdir."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ünlemler",
+   "b": [
+    {
+     "t": "text",
+     "s": "*what* veya *such* kelimesinden sonra sayılabilen tekil isim *a* veya *an* ister:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What a beautiful day!",
+       "Ne güzel bir gün!"
+      ],
+      [
+       "It was such a long film!",
+       "O kadar uzun bir filmdi ki!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Çocuklar kedileri sever. (genel olarak)",
+       "Children like cats."
+      ],
+      [
+       "Köpek bahçede. (bizim köpek)",
+       "The dog is in the garden."
+      ],
+      [
+       "Anna okulda. (ders görüyor)",
+       "Anna is at school."
+      ],
+      [
+       "O (erkek) piyano çalar. (çalmayı bilir)",
+       "He plays the piano."
+      ],
+      [
+       "Ben Letonya'danım.",
+       "I am from Latvia."
+      ],
+      [
+       "Aynı evde yaşıyoruz.",
+       "We live in the same house."
+      ],
+      [
+       "Ne büyük bir köpek!",
+       "What a big dog!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "21. dersten sonra önerilir"
+}

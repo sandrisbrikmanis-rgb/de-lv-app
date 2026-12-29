@@ -1,0 +1,358 @@
+{
+ "id": "pagePastMore",
+ "title": "Kas tuo metu vyko ir kaip buvo anksčiau",
+ "subtitle": "I was reading, I used to live, he had gone",
+ "intro": "Pasakojimui vien *I went* neužtenka. Čia išmoksi pasakyti, kas tuo metu vyko, kaip buvo anksčiau ir kas buvo įvykę dar prieš tai.",
+ "sections": [
+  {
+   "title": "Trys naujos formos",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I was reading*",
+       "aš (tuo metu) skaičiau",
+       "veiksmas tą akimirką dar tęsėsi"
+      ],
+      [
+       "*I used to live*",
+       "aš anksčiau gyvenau",
+       "taip buvo anksčiau, dabar nebėra"
+      ],
+      [
+       "*he had gone*",
+       "jis buvo išėjęs",
+       "tai įvyko dar prieš kitą įvykį"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when he came.",
+       "Aš skaičiau, kai jis atėjo."
+      ],
+      [
+       "I used to live in London.",
+       "Anksčiau aš gyvenau Londone."
+      ],
+      [
+       "When I came home, he had already gone.",
+       "Kai aš grįžau namo, jis jau buvo išėjęs."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "when",
+       "kai"
+      ],
+      [
+       "while",
+       "kol, tuo metu, kai"
+      ],
+      [
+       "before",
+       "anksčiau, prieš tai"
+      ],
+      [
+       "yesterday evening",
+       "vakar vakare"
+      ],
+      [
+       "ring → *rang* → *rung*",
+       "skambėti, skambinti"
+      ],
+      [
+       "fall → *fell* → *fallen*",
+       "kristi"
+      ],
+      [
+       "leave → *left* → *left*",
+       "išeiti, išvažiuoti, išvykti"
+      ],
+      [
+       "know → *knew* → *known*",
+       "žinoti, pažinoti"
+      ],
+      [
+       "hungry",
+       "alkanas"
+      ],
+      [
+       "tired",
+       "pavargęs"
+      ],
+      [
+       "sleep → *slept* → *slept*",
+       "miegoti"
+      ],
+      [
+       "train",
+       "traukinys"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I was reading* — veiksmas tęsėsi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Imk *was* arba *were* ir veiksmažodį su *-ing*. Tai ta pati forma kaip *I am reading*, tik būtojo laiko."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*be*",
+      "*read*",
+      "*play*"
+     ],
+     "rows": [
+      [
+       "I",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "he / she / it",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "we",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "they",
+       "were",
+       "reading",
+       "playing"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What were you doing yesterday evening?",
+       "Ką tu veikei vakar vakare?"
+      ],
+      [
+       "It was raining and we were sitting at home.",
+       "Lijo, ir mes sėdėjome namie."
+      ],
+      [
+       "The children were not sleeping.",
+       "Vaikai nemiegojo."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Viename sakinyje dažnai būna dvi formos: *I was reading* rodo, kas tęsėsi, o *he came* — kas per tą laiką įvyko."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The phone rang while we were eating.",
+       "Kol mes valgėme, suskambo telefonas."
+      ],
+      [
+       "Paul was climbing a tree when he fell.",
+       "Paulas lipo į medį, kai nukrito."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Su *know, like, want* ir su *have*, kai jis reiškia „turėti“, forma su *-ing* paprastai nevartojama:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I knew him well.",
+       "Aš jį gerai pažinojau."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I used to live* — anksčiau, dabar nebe",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sakyk *used to* (jūst tu) ir pagrindinę formą. Taip pasakojama, kaip kadaise buvo arba kas nuolat kartodavosi. Lietuviškai tokiam kartojimuisi dažnai tinka „-davo“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Grandmother used to sing in the evening.",
+       "Anksčiau senelė vakarais dainuodavo."
+      ],
+      [
+       "There used to be a mill here.",
+       "Anksčiau čia buvo malūnas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po *did* rašoma *use to*, be *-d*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you use to play here?",
+       "Ar tu anksčiau čia žaisdavai?"
+      ],
+      [
+       "I didn't use to like soup.",
+       "Anksčiau man nepatiko sriuba."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Esamajam laikui tokios formos nėra. Apie tai, ką paprastai darai dabar, sakyk *I usually read*."
+    }
+   ]
+  },
+  {
+   "title": "*he had gone* — dar anksčiau",
+   "b": [
+    {
+     "t": "text",
+     "s": "Imk *had* ir trečiąją formą; ji vienoda visiems asmenims. Šios formos reikia, kai pasakoji apie praeitį ir nori parodyti, kad kas nors buvo įvykę dar prieš tai. Trumpai sakoma *I'd, he'd*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The train had already left when we came to the station.",
+       "Kai mes atėjome į stotį, traukinys jau buvo išvykęs."
+      ],
+      [
+       "I was hungry because I had not eaten.",
+       "Aš buvau alkanas, nes nebuvau valgęs."
+      ],
+      [
+       "She had never seen a wolf before.",
+       "Ji anksčiau niekada nebuvo mačiusi vilko."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jei įvykius pasakoji iš eilės, pakanka paprastojo būtojo laiko:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He opened the door, went in and sat down.",
+       "Jis atidarė duris, įėjo vidun ir atsisėdo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lietuviškai „skaičiau“ gali reikšti ir „tuo metu“, ir „vakar, ir tai baigėsi“. Angliškai reikia pasirinkti:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when you called.",
+       "Aš skaičiau, kai tu paskambinai."
+      ],
+      [
+       "I read that book last year.",
+       "Praėjusiais metais aš perskaičiau tą knygą."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Būtojo laiko forma *read* rašoma taip pat kaip pagrindinė forma, bet tariama (red)."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ką tu veikei, kai aš atėjau? (tuo metu)",
+       "What were you doing when I came?"
+      ],
+      [
+       "Mes valgėme, kai atėjo Anna. (tuo metu)",
+       "We were eating when Anna came."
+      ],
+      [
+       "Mary nemiegojo, ji skaitė. (tuo metu)",
+       "Mary was not sleeping; she was reading."
+      ],
+      [
+       "Anksčiau aš turėjau šunį. (su *used to*)",
+       "I used to have a dog."
+      ],
+      [
+       "Anksčiau Paulas gyveno čia. (su *used to*)",
+       "Paul used to live here."
+      ],
+      [
+       "Aš buvau pavargęs, nes nebuvau miegojęs.",
+       "I was tired because I had not slept."
+      ],
+      [
+       "Jie jau buvo išėję. (su *go*)",
+       "They had already gone."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po puslapio „Būtasis laikas“"
+}

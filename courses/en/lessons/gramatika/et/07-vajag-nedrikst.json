@@ -1,0 +1,242 @@
+{
+ "id": "pageMustHaveTo",
+ "title": "Peab, ei pea, ei tohi",
+ "subtitle": "must, mustn't, don't have to, should",
+ "intro": "Sõnu *must*, *have to* ja *should* sa juba tunned. Siin on eitus, kus on lihtne eksida, ja see, kuidas rääkida vajadusest minevikus ja tulevikus.",
+ "sections": [
+  {
+   "title": "Lühiülevaade",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I must*",
+       "ma pean, mul on vaja",
+       "arvan ise nii või selline on reegel"
+      ],
+      [
+       "*I have to*",
+       "ma pean, mul on vaja",
+       "seda nõuavad teised või olukord; vestluses sagedamini"
+      ],
+      [
+       "*I should*",
+       "ma peaksin",
+       "nõuanne"
+      ],
+      [
+       "*you mustn't*",
+       "sa ei tohi",
+       "keeld"
+      ],
+      [
+       "*you don't have to*",
+       "sa ei pea",
+       "ei ole vaja, aga tohib"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sõnas *mustn't* jäetakse esimene *t* hääldamata: (MAsnt)."
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pay → *paid*",
+       "maksma"
+      ],
+      [
+       "wait",
+       "ootama"
+      ],
+      [
+       "sleep",
+       "magama"
+      ],
+      [
+       "swim",
+       "ujuma"
+      ],
+      [
+       "true",
+       "tõsi, tõene"
+      ],
+      [
+       "something",
+       "miski, midagi"
+      ],
+      [
+       "so much",
+       "nii palju"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ei tohi või ei pea?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tähenduselt on *must* ja *have to* sarnased, aga eituses tähendavad need täiesti erinevat asja:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You mustn't open this door.",
+       "Sa ei tohi seda ust avada."
+      ],
+      [
+       "You don't have to open the door.",
+       "Sa ei pea ust avama. (aga võid)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Keelu kohta öeldakse vestluses sageli ka *can't*. Briti inglise keeles saab „ei pea” öelda ka sõnaga *needn't*: *You needn't wait.* — Sa ei pea ootama."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You can't swim here.",
+       "Siin ei tohi ujuda."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Eile ja homme",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sõnal *must* minevikku ei ole. Minevikus öeldakse *had to*, tulevikus *will have to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had to work yesterday.",
+       "Eile pidin ma töötama."
+      ],
+      [
+       "Did you have to pay?",
+       "Kas sa pidid maksma?"
+      ],
+      [
+       "You will have to wait.",
+       "Sa pead ootama. (tulevikus)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Küsimuses ja eituses on väljendiga *have to* vaja *do, does* või *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Does he have to go?",
+       "Kas ta peab minema?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*should* — nõuanne",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You should sleep more.",
+       "Sa peaksid rohkem magama."
+      ],
+      [
+       "You shouldn't eat so much sugar.",
+       "Sa ei peaks nii palju suhkrut sööma."
+      ],
+      [
+       "Should I call him?",
+       "Kas ma peaksin talle helistama?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Küllap",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sõnaga *must* saab ka järeldada: „küllap, ilmselt”. Vastupidine on siis *can't*, mitte *mustn't*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He must be ill.",
+       "Ta on ilmselt haige."
+      ],
+      [
+       "That can't be true.",
+       "See ei saa tõsi olla."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ma pean koju minema. (sõnadega *have to*)",
+       "I have to go home."
+      ],
+      [
+       "Sa ei tohi siin mängida. (sõnaga *must*)",
+       "You must not play here."
+      ],
+      [
+       "Ta ei pea töötama. (naine; sõnadega *have to*)",
+       "She does not have to work."
+      ],
+      [
+       "Eile pidime me ootama.",
+       "We had to wait yesterday."
+      ],
+      [
+       "Sa peaksid midagi sööma.",
+       "You should eat something."
+      ],
+      [
+       "Nad on ilmselt kodus. (sõnaga *must*)",
+       "They must be at home."
+      ],
+      [
+       "Kas ma pean tulema? (sõnadega *have to*)",
+       "Do I have to come?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast lehte „Minevik”"
+}

@@ -1,0 +1,281 @@
+{
+ "id": "pageIf",
+ "title": "Se",
+ "subtitle": "if it rains, if I had time, if I had known",
+ "intro": "Con *if* si esprime una condizione. La forma dipende da questo: la cosa può succedere, adesso non è così oppure allora non era così.",
+ "sections": [
+  {
+   "title": "Tre tipi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*If it rains, I will stay.*",
+       "Se piove, resto.",
+       "può succedere davvero"
+      ],
+      [
+       "*If I had time, I would come.*",
+       "Se avessi tempo, verrei.",
+       "adesso non è così"
+      ],
+      [
+       "*If I had known, I would have come.*",
+       "Se l’avessi saputo, sarei venuto.",
+       "allora non era così"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "La parte con *if* può stare all’inizio o alla fine della frase. La virgola si mette solo se *if* è all’inizio."
+    }
+   ]
+  },
+  {
+   "title": "Vocaboli",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "if",
+       "se"
+      ],
+      [
+       "unless",
+       "se non, a meno che"
+      ],
+      [
+       "hurry",
+       "sbrigarsi"
+      ],
+      [
+       "catch the bus",
+       "prendere l’autobus, fare in tempo a prenderlo"
+      ],
+      [
+       "late",
+       "tardi, in ritardo; *be late* — essere in ritardo"
+      ],
+      [
+       "key",
+       "chiave"
+      ],
+      [
+       "find",
+       "trovare"
+      ],
+      [
+       "win → *won* → *won*",
+       "vincere"
+      ],
+      [
+       "know → *knew* → *known*",
+       "sapere"
+      ],
+      [
+       "tell → *told* → *told*",
+       "dire, raccontare"
+      ],
+      [
+       "tired",
+       "stanco"
+      ],
+      [
+       "sleep",
+       "dormire"
+      ],
+      [
+       "happy",
+       "felice, contento"
+      ],
+      [
+       "drive",
+       "guidare, andare in macchina"
+      ],
+      [
+       "wait",
+       "aspettare"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Può succedere",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nella parte con *if* c’è il presente, nell’altra *will*, *can* o l’imperativo. In italiano si può dire «se pioverà, resterò», con il futuro in tutte e due le parti; in inglese dopo *if* c’è il presente."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you hurry, you will catch the bus.",
+       "Se ti sbrighi, prenderai l’autobus."
+      ],
+      [
+       "I will call you if I find the key.",
+       "Ti chiamerò se troverò la chiave."
+      ],
+      [
+       "If you are tired, go to bed!",
+       "Se sei stanco, va’ a letto!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*unless* significa già «se non», perciò *not* non serve più:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We will be late unless we hurry.",
+       "Faremo tardi se non ci sbrighiamo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se fosse…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Si parla del presente o del futuro, ma nella parte con *if* c’è la forma del passato, dove in italiano c’è «avessi», «sapessi». Nell’altra parte ci sono *would* e la forma base."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I had a car, I would drive to work.",
+       "Se avessi una macchina, andrei al lavoro in macchina."
+      ],
+      [
+       "If I knew, I would tell you.",
+       "Se lo sapessi, te lo direi."
+      ],
+      [
+       "What would you do if you won?",
+       "Che cosa faresti se vincessi?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Con *be* qui va bene *were* per tutte le persone: *if I were, if he were*. Nella conversazione sentirai anche *if I was*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I were you, I would wait.",
+       "Se fossi in te, aspetterei."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se fosse stato…",
+   "b": [
+    {
+     "t": "text",
+     "s": "È già passato e non si può più cambiare niente. Nella parte con *if* ci sono *had* e il participio passato, nell’altra *would have* e il participio passato."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you had asked me, I would have helped you.",
+       "Se me l’avessi chiesto, ti avrei aiutato."
+      ],
+      [
+       "We would have come if it had not rained.",
+       "Saremmo venuti se non avesse piovuto."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Magari…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Con *I wish* si dice «magari fosse diverso». Per il presente dopo c’è la forma del passato, per ciò che è già successo *had* e il participio passato:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I wish I had a brother.",
+       "Magari avessi un fratello!"
+      ],
+      [
+       "I wish I had stayed at home.",
+       "Magari fossi rimasto a casa!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Attenzione",
+   "b": [
+    {
+     "t": "text",
+     "s": "Come in italiano, il condizionale sta in una parte sola: «se lo sapessi, lo direi». *would* corrisponde a «direi» e non sta nella parte con *if*: si dice *if I knew*."
+    },
+    {
+     "t": "text",
+     "s": "*if* è «se», *when* è «quando»: *when he comes* — viene di sicuro, *if he comes* — forse."
+    }
+   ]
+  },
+  {
+   "title": "Traduci",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Se lei verrà, sarò felice.",
+       "If she comes, I will be happy."
+      ],
+      [
+       "Se sei stanco, dormi!",
+       "If you are tired, sleep!"
+      ],
+      [
+       "Se avessi tempo, leggerei.",
+       "If I had time, I would read."
+      ],
+      [
+       "Che cosa diresti?",
+       "What would you say?"
+      ],
+      [
+       "Se fossi in te, non andrei.",
+       "If I were you, I would not go."
+      ],
+      [
+       "Se l’avessi saputo, sarei venuto.",
+       "If I had known, I would have come."
+      ],
+      [
+       "Magari avessi un cane!",
+       "I wish I had a dog."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Consigliata dopo le pagine «Il passato» e «Potrei, vorrei»"
+}

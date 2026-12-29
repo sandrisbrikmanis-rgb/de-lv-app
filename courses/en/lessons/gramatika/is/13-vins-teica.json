@@ -1,0 +1,240 @@
+{
+ "id": "pageReported",
+ "title": "Hann sagði að …",
+ "subtitle": "he said he was ill, she asked where I lived",
+ "intro": "Þegar haft er eftir öðrum er oft notaður viðtengingarháttur í íslensku: „hann sagði að hann væri veikur“. Í ensku færist tíðin yfirleitt eitt skref aftur á eftir *said*: *he said he was ill*.",
+ "sections": [
+  {
+   "title": "Skref aftur",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*am, is* → *was*, *are* → *were*",
+       "er"
+      ],
+      [
+       "*live* → *lived*",
+       "býr"
+      ],
+      [
+       "*went, have gone* → *had gone*",
+       "fór, er farinn"
+      ],
+      [
+       "*will* → *would*",
+       "(framtíð)"
+      ],
+      [
+       "*can* → *could*",
+       "getur, kann"
+      ],
+      [
+       "*must, have to* → *had to*",
+       "þarf"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He said that he was ill.",
+       "Hann sagði að hann væri veikur."
+      ],
+      [
+       "She said she would come.",
+       "Hún sagði að hún myndi koma."
+      ],
+      [
+       "Paul said he couldn't swim.",
+       "Paul sagðist ekki kunna að synda."
+      ],
+      [
+       "They said they had seen a wolf.",
+       "Þau sögðu að þau hefðu séð úlf."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Orðinu *that* (að) má sleppa. Engin komma er sett á undan því."
+    },
+    {
+     "t": "text",
+     "s": "Persónan og tímaorðin breytast líka: *I* → *he* eða *she*, *tomorrow* → *the next day*, *yesterday* → *the day before*."
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "segja (einhverjum)"
+      ],
+      [
+       "swim",
+       "synda"
+      ],
+      [
+       "tired",
+       "þreyttur"
+      ],
+      [
+       "hungry",
+       "svangur"
+      ],
+      [
+       "know",
+       "vita"
+      ],
+      [
+       "station",
+       "lestarstöð"
+      ],
+      [
+       "happy",
+       "glaður, hamingjusamur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvenær breytist tíðin ekki",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef fyrri sögnin er í nútíð helst allt eins og það var. Á eftir *said* má líka halda tíðinni ef þetta er enn þannig:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He says he is ill.",
+       "Hann segist vera veikur."
+      ],
+      [
+       "She said she lives in London.",
+       "Hún sagðist búa í London. (hún býr þar enn)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*say* eða *tell*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á eftir *tell* er strax sagt hverjum. Á eftir *say* er maðurinn ekki nefndur eða honum er bætt við með *to*. Í íslensku er „segja“ notað í báðum tilvikum."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me that he was tired.",
+       "Hann sagði mér að hann væri þreyttur."
+      ],
+      [
+       "What did she say to you?",
+       "Hvað sagði hún við þig?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hún spurði hvar …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Í óbeinni spurningu er orðaröðin eins og í venjulegri setningu: *do, does, did* þarf ekki. „Hvort“ er *if*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She asked where I lived.",
+       "Hún spurði hvar ég byggi."
+      ],
+      [
+       "He asked if I was hungry.",
+       "Hann spurði hvort ég væri svangur."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Eins er það í kurteislegri spurningu og á eftir *I don't know*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Do you know where the station is?",
+       "Veist þú hvar lestarstöðin er?"
+      ],
+      [
+       "I don't know what he wants.",
+       "Ég veit ekki hvað hann vill."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Þegar þú hefur eftir beiðni eða skipun skaltu segja *ask* eða *tell* og *to*: *He told me to wait.* — Hann sagði mér að bíða."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hún sagði að hún væri glöð.",
+       "She said that she was happy."
+      ],
+      [
+       "Hann sagði að hann myndi hjálpa.",
+       "He said that he would help."
+      ],
+      [
+       "Ég sagði honum að ég hefði engan tíma. (með *tell* og *no*)",
+       "I told him that I had no time."
+      ],
+      [
+       "Mary segir að hún sé veik.",
+       "Mary says that she is ill."
+      ],
+      [
+       "Hún spurði hvar Paul væri.",
+       "She asked where Paul was."
+      ],
+      [
+       "Hann spurði hvort ég kynni að syngja.",
+       "He asked if I could sing."
+      ],
+      [
+       "Veist þú hvar hann býr?",
+       "Do you know where he lives?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir síðunum „Þátíð“ og „Hvað stóð yfir og hvernig var það áður“"
+}

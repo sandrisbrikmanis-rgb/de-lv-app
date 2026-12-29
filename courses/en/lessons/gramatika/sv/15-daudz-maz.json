@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Mycket, lite, någon, ingen",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Först måste man veta om saken går att räkna: *one apple, two apples*. Vatten och pengar räknar man inte så på engelska, och därför är orden andra.",
+ "sections": [
+  {
+   "title": "Det som inte går att räkna",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vissa ord har ingen plural på engelska, och man sätter inte *a* före dem: *water, bread, money, time*, även *information, advice, news, furniture, homework*. På svenska kan man räkna flera av dem: ett råd, två nyheter, flera möbler."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "Den här informationen är viktig."
+      ],
+      [
+       "The news is good.",
+       "Nyheterna är bra."
+      ],
+      [
+       "I need some advice.",
+       "Jag behöver några råd."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om man menar ett enda säger man *a piece of advice* — ett råd."
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "pengar"
+      ],
+      [
+       "advice",
+       "råd"
+      ],
+      [
+       "news",
+       "nyhet, nyheter"
+      ],
+      [
+       "furniture",
+       "möbler"
+      ],
+      [
+       "important",
+       "viktig"
+      ],
+      [
+       "need",
+       "behöva"
+      ],
+      [
+       "cost",
+       "kosta"
+      ],
+      [
+       "know → *knew*",
+       "veta, känna"
+      ],
+      [
+       "buy → *bought*",
+       "köpa"
+      ],
+      [
+       "at the door",
+       "vid dörren"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mycket och lite",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "hur många? hur mycket?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "många, mycket",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "några, lite",
+       "a few",
+       "a little"
+      ],
+      [
+       "(för) få, (för) lite",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Hur många böcker har du?"
+      ],
+      [
+       "How much does it cost?",
+       "Hur mycket kostar det?"
+      ],
+      [
+       "We have a lot of time.",
+       "Vi har mycket tid."
+      ],
+      [
+       "I don't have much money.",
+       "Jag har inte mycket pengar."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I vanliga påståenden säger man i samtal *a lot of*; *much* och *many* är vanligare i frågor och nekande satser."
+    },
+    {
+     "t": "text",
+     "s": "Det lilla *a* ändrar betydelsen: med *a* finns det något, utan *a* är det för lite. Svenska ”lite” kan betyda båda delarna."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "Jag har lite tid. (en stund)"
+      ],
+      [
+       "I have little time.",
+       "Jag har ont om tid."
+      ],
+      [
+       "A few people came.",
+       "Några få människor kom."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I samtal säger man hellre *very little* eller *not much* om det som är för lite: *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "Få människor vet det."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Någon, något, ingen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "någon, något, någonstans"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "någon, något, någonstans; ingen, inget, ingenstans",
+       "i frågor och efter *not*"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "ingen, inget, ingenstans"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "alla, allt, överallt"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "Det är någon vid dörren."
+      ],
+      [
+       "Everybody knows him.",
+       "Alla känner honom."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*everybody* är ”alla”, men verbet är som efter *he*: *everybody knows*. I stället för *-body* kan man också säga *-one*: *someone, everyone*; bara *no one* skrivs isär."
+    }
+   ]
+  },
+  {
+   "title": "Se upp: bara en negation",
+   "b": [
+    {
+     "t": "text",
+     "s": "Det räcker med en negation, precis som på svenska: antingen *not* eller *nobody*. Jämför ”inte någon” och ”ingen”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Det är ingen här."
+      ],
+      [
+       "I don't know anybody here.",
+       "Jag känner inte någon här."
+      ],
+      [
+       "I saw nothing.",
+       "Jag såg ingenting."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hur många äpplen har du?",
+       "How many apples do you have?"
+      ],
+      [
+       "Hur mycket pengar har du?",
+       "How much money do you have?"
+      ],
+      [
+       "Jag köpte några böcker. (med *few*)",
+       "I bought a few books."
+      ],
+      [
+       "Här är det ont om vatten. (med *little*)",
+       "There is little water here."
+      ],
+      [
+       "Han sa inte något. (med *did not*)",
+       "He did not say anything."
+      ],
+      [
+       "Är någon hemma?",
+       "Is anybody at home?"
+      ],
+      [
+       "Alla arbetar. (nu)",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 21"
+}

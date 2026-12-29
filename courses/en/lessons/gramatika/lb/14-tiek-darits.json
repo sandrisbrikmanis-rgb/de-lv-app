@@ -1,0 +1,258 @@
+{
+ "id": "pagePassive",
+ "title": "Wat gebaut gouf, wat gemaach gëtt",
+ "subtitle": "it is made, it was built, I was told",
+ "intro": "Heiansdo ass et net wichteg oder net bekannt, wien eppes mécht: D’Haus gouf gebaut, d’Dier muss zougemaach ginn. Op Lëtzebuergesch hëlt een dofir „ginn“, op Englesch *be* mat der drëtter Form.",
+ "sections": [
+  {
+   "title": "Wéi een dat bilt",
+   "b": [
+    {
+     "t": "text",
+     "s": "D’Zäit weist *be*, awer déi drëtt Form ännert sech net."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is made*",
+       "gëtt gemaach",
+       "normalerweis"
+      ],
+      [
+       "*is being repaired*",
+       "gëtt (grad) reparéiert",
+       "grad elo"
+      ],
+      [
+       "*was built*",
+       "gouf gebaut",
+       "an der Vergaangenheet"
+      ],
+      [
+       "*has been sold*",
+       "ass verkaaft ginn",
+       "ass scho gemaach"
+      ],
+      [
+       "*will be opened*",
+       "gëtt opgemaach, wäert opgemaach ginn",
+       "an der Zukunft"
+      ],
+      [
+       "*must be closed*",
+       "muss zougemaach ginn",
+       "et muss sinn"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paper is made from wood.",
+       "Pabeier gëtt aus Holz gemaach."
+      ],
+      [
+       "This house was built in 1920.",
+       "Dëst Haus gouf 1920 gebaut."
+      ],
+      [
+       "The car has been sold.",
+       "Den Auto ass verkaaft ginn."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "build → *built* → *built*",
+       "bauen"
+      ],
+      [
+       "sell → *sold* → *sold*",
+       "verkafen"
+      ],
+      [
+       "make → *made* → *made*",
+       "maachen"
+      ],
+      [
+       "tell → *told* → *told*",
+       "soen"
+      ],
+      [
+       "steal → *stole* → *stolen*",
+       "klauen, stielen"
+      ],
+      [
+       "repair",
+       "reparéieren, flécken"
+      ],
+      [
+       "wait",
+       "waarden"
+      ],
+      [
+       "phone",
+       "den Telefon"
+      ],
+      [
+       "hair",
+       "d’Hoer"
+      ],
+      [
+       "English",
+       "Englesch; op Englesch"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nach e puer Zäiten",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The bridge is being repaired.",
+       "D’Bréck gëtt grad reparéiert."
+      ],
+      [
+       "A new school will be opened here.",
+       "Hei gëtt eng nei Schoul opgemaach. (an der Zukunft)"
+      ],
+      [
+       "The door must be closed.",
+       "D’Dier muss zougemaach ginn."
+      ],
+      [
+       "When was this bridge built?",
+       "Wéini gouf dës Bréck gebaut?"
+      ],
+      [
+       "English is not spoken here.",
+       "Hei gëtt keen Englesch geschwat."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Seet een awer, wien et gemaach huet, da benotzt ee *by*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book was written by a teacher.",
+       "D’Buch gouf vun engem Enseignant geschriwwen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Et gouf mir gesot, ech hu kritt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Op Lëtzebuergesch seet een „et gouf mir gesot“. Op Englesch fänkt de Saz mat deem Mënsch un, deem eppes gesot oder gi gouf, an et seet een *I*, net *me*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was told to wait.",
+       "Et gouf mir gesot, ech soll waarden."
+      ],
+      [
+       "We were given two keys.",
+       "Mir hunn zwee Schlëssele kritt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Gouf eppes geklaut, da fänkt de Saz mat der Saach un:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "His phone was stolen.",
+       "Säin Telefon gouf geklaut."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "En anere mécht et fir mech",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mécht e Fachmann d’Aarbecht fir dech, da so *have* + Saach + drëtt Form. Dat ass wéi „eppes maache loossen“:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had my hair cut.",
+       "Ech hu mir d’Hoer schneide gelooss. (ech war beim Coiffeur)"
+      ],
+      [
+       "We are having the roof repaired.",
+       "Mir loossen den Daach reparéieren. (e Fachmann mécht dat)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*I cut my hair* géif heeschen, datt s du dir d’Hoer selwer geschnidden hues."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "D’Haus ass verkaaft ginn. (mat *have*)",
+       "The house has been sold."
+      ],
+      [
+       "Dëst Buch gouf zu London geschriwwen.",
+       "This book was written in London."
+      ],
+      [
+       "Wéini gouf dëst Haus gebaut?",
+       "When was this house built?"
+      ],
+      [
+       "Hei gëtt Englesch geschwat.",
+       "English is spoken here."
+      ],
+      [
+       "Et gouf mir gesot, ech soll kommen.",
+       "I was told to come."
+      ],
+      [
+       "De Bréif gouf vum Anna geschriwwen. (mat *by*)",
+       "The letter was written by Anna."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Säit „Vergaangenheet“"
+}

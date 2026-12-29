@@ -1,0 +1,271 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Verbum med forholdsord",
+ "subtitle": "wait for, listen to, afraid of",
+ "intro": "Mange verber har deres eget forholdsord, og det er ofte et andet end på dansk. Lær dem samlet som ét udtryk.",
+ "sections": [
+  {
+   "title": "De mest almindelige verber",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*wait for*",
+       "vente (på)"
+      ],
+      [
+       "*listen to*",
+       "lytte (til), høre"
+      ],
+      [
+       "*look at*",
+       "se (på), kigge (på)"
+      ],
+      [
+       "*look for*",
+       "lede (efter)"
+      ],
+      [
+       "*look after*",
+       "passe (nogen eller noget)"
+      ],
+      [
+       "*ask for*",
+       "bede (om)"
+      ],
+      [
+       "*talk to, talk about*",
+       "tale (med), tale (om)"
+      ],
+      [
+       "*think about*",
+       "tænke (på)"
+      ],
+      [
+       "*laugh at*",
+       "grine (ad)"
+      ],
+      [
+       "*pay for*",
+       "betale (for)"
+      ],
+      [
+       "*depend on*",
+       "afhænge (af)"
+      ],
+      [
+       "*belong to*",
+       "tilhøre"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We are waiting for the bus.",
+       "Vi venter på bussen."
+      ],
+      [
+       "Listen to me!",
+       "Hør på mig!"
+      ],
+      [
+       "I am looking for my key.",
+       "Jeg leder efter min nøgle."
+      ],
+      [
+       "Can you look after the children?",
+       "Kan du passe børnene?"
+      ],
+      [
+       "It depends on the weather.",
+       "Det afhænger af vejret."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "bus",
+       "bus"
+      ],
+      [
+       "weather",
+       "vejr"
+      ],
+      [
+       "music",
+       "musik"
+      ],
+      [
+       "radio",
+       "radio"
+      ],
+      [
+       "marry → *married*",
+       "gifte sig (med)"
+      ],
+      [
+       "doctor",
+       "læge"
+      ],
+      [
+       "phone",
+       "telefon"
+      ],
+      [
+       "pay → *paid*",
+       "betale"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tillægsord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*afraid of*",
+       "bange (for)"
+      ],
+      [
+       "*interested in*",
+       "interesseret (i)"
+      ],
+      [
+       "*good at*",
+       "god (til)"
+      ],
+      [
+       "*proud of*",
+       "stolt (af)"
+      ],
+      [
+       "*angry with*",
+       "vred (på)"
+      ],
+      [
+       "*married to*",
+       "gift (med)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am afraid of wolves.",
+       "Jeg er bange for ulve."
+      ],
+      [
+       "Are you interested in music?",
+       "Er du interesseret i musik?"
+      ],
+      [
+       "She is angry with me.",
+       "Hun er vred på mig."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "I spørgsmål bliver forholdsordet stående til sidst",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What are you waiting for?",
+       "Hvad venter du på?"
+      ],
+      [
+       "Who are you talking to?",
+       "Hvem taler du med?"
+      ],
+      [
+       "What does it depend on?",
+       "Hvad afhænger det af?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas på: her er der ikke noget forholdsord",
+   "b": [
+    {
+     "t": "text",
+     "s": "På dansk er der et forholdsord her, men ikke på engelsk: *answer* (svare på), *marry* (gifte sig med), *phone* (ringe til), *enter* (gå ind i)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Answer the question!",
+       "Svar på spørgsmålet!"
+      ],
+      [
+       "She married a doctor.",
+       "Hun giftede sig med en læge."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "»Ankomme til« hedder *arrive at the station, arrive in London*, ikke *arrive to*. Men *go* og *come* bruger man med *to*; undtagelsen er *go home, come home*."
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jeg venter på Anna.",
+       "I am waiting for Anna."
+      ],
+      [
+       "Hvad leder du efter?",
+       "What are you looking for?"
+      ],
+      [
+       "Se på mig!",
+       "Look at me!"
+      ],
+      [
+       "Han hører radio. (nu)",
+       "He is listening to the radio."
+      ],
+      [
+       "Hun er bange for hunde.",
+       "She is afraid of dogs."
+      ],
+      [
+       "Dette hus tilhører Paul.",
+       "This house belongs to Paul."
+      ],
+      [
+       "De griner ad os. (nu)",
+       "They are laughing at us."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter lektion 21"
+}

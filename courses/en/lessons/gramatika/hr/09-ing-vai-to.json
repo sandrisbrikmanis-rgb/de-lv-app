@@ -1,0 +1,273 @@
+{
+ "id": "pageIngOrTo",
+ "title": "-ing ili to?",
+ "subtitle": "I enjoy reading, I want to read",
+ "intro": "U hrvatskom se kaže „volim čitati” i „želim čitati”: na oba je mjesta infinitiv. U engleskom drugi glagol stoji ili s *to* ili s *-ing*. O tome odlučuje prvi glagol.",
+ "sections": [
+  {
+   "title": "Dvije mogućnosti",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want to read.",
+       "Želim čitati."
+      ],
+      [
+       "I enjoy reading.",
+       "Volim čitati."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Koji glagol što traži, treba naučiti. Iza *can, must, should, will, would* nema ni *to* ni *-ing*: *I can swim.*"
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decide",
+       "odlučiti"
+      ],
+      [
+       "hope",
+       "nadati se"
+      ],
+      [
+       "promise",
+       "obećati"
+      ],
+      [
+       "need",
+       "trebati"
+      ],
+      [
+       "enjoy",
+       "uživati (u čemu), voljeti (nešto raditi)"
+      ],
+      [
+       "finish",
+       "završiti"
+      ],
+      [
+       "stop",
+       "prestati; zaustaviti se"
+      ],
+      [
+       "mind",
+       "imati nešto protiv"
+      ],
+      [
+       "remember",
+       "sjećati se, zapamtiti"
+      ],
+      [
+       "forget",
+       "zaboraviti"
+      ],
+      [
+       "without",
+       "bez"
+      ],
+      [
+       "swim",
+       "plivati"
+      ],
+      [
+       "wait",
+       "čekati"
+      ],
+      [
+       "soon",
+       "uskoro"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "S *to*",
+   "b": [
+    {
+     "t": "text",
+     "s": "S *to* se upotrebljavaju, na primjer, *want, would like, need, decide, hope, promise, learn*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We decided to stay at home.",
+       "Odlučili smo ostati kod kuće."
+      ],
+      [
+       "She promised to write.",
+       "Obećala je da će pisati."
+      ],
+      [
+       "I hope to see you soon.",
+       "Nadam se da ćemo se uskoro vidjeti."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "S *-ing*",
+   "b": [
+    {
+     "t": "text",
+     "s": "S *-ing* se upotrebljavaju, na primjer, *enjoy, finish, stop* (prestati), *mind, keep* (nastaviti, stalno nešto raditi)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you finished eating?",
+       "Jesi li završio s jelom?"
+      ],
+      [
+       "Stop laughing!",
+       "Prestani se smijati!"
+      ],
+      [
+       "Would you mind waiting?",
+       "Biste li, molim Vas, pričekali? (doslovno: biste li imali nešto protiv čekanja)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Iza *like, love, start* i *begin* mogu stajati oba oblika, a značenje je gotovo isto: *I like reading, I like to read.*"
+    }
+   ]
+  },
+  {
+   "title": "Iza prijedloga — *-ing*",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Thank you for helping me.",
+       "Hvala ti što si mi pomogao."
+      ],
+      [
+       "She is good at singing.",
+       "Ona dobro pjeva."
+      ],
+      [
+       "He left without saying a word.",
+       "Otišao je, a da nije rekao ni riječi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U izrazu *look forward to* (veseliti se čemu) *to* je prijedlog, zato i ovdje treba *-ing*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am looking forward to seeing you.",
+       "Veselim se što ću te vidjeti."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "S *-ing* rečenica može i početi, a uz *go* taj oblik govori o plivanju, kupovini i drugome što se radi u slobodno vrijeme:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Swimming is healthy.",
+       "Plivanje je zdravo."
+      ],
+      [
+       "We went swimming yesterday.",
+       "Jučer smo išli plivati."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi: mijenja se značenje",
+   "b": [
+    {
+     "t": "text",
+     "s": "Uz *stop, remember* i *forget* mogu stajati oba oblika, ali je značenje različito. Oblik s *to* gleda na ono što tek treba učiniti, a *-ing* na ono što je već bilo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I stopped to read the letter.",
+       "Zaustavio sam se da pročitam pismo."
+      ],
+      [
+       "I stopped reading the letter.",
+       "Prestao sam čitati pismo."
+      ],
+      [
+       "Remember to close the window!",
+       "Sjeti se da zatvoriš prozor!"
+      ],
+      [
+       "I remember closing the window.",
+       "Sjećam se da sam zatvorio prozor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Želim spavati.",
+       "I want to sleep."
+      ],
+      [
+       "Volim pjevati. (s *enjoy*)",
+       "I enjoy singing."
+      ],
+      [
+       "Odlučila je doći.",
+       "She decided to come."
+      ],
+      [
+       "Prestao je raditi. (s *stop*)",
+       "He stopped working."
+      ],
+      [
+       "Hvala ti što si došao!",
+       "Thank you for coming!"
+      ],
+      [
+       "Ne zaboravi pisati!",
+       "Do not forget to write!"
+      ],
+      [
+       "Idemo plivati. (sada)",
+       "We are going swimming."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon 21. lekcije"
+}

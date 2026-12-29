@@ -1,0 +1,273 @@
+{
+ "id": "pageIngOrTo",
+ "title": "-ing oder to?",
+ "subtitle": "I enjoy reading, I want to read",
+ "intro": "Op Lëtzebuergesch steet dat zweet Verb an der Grondform, mat „ze“ oder ouni „ze“: „ech wëll liesen“, „ech hoffen, dech ze gesinn“. Op Englesch steet et entweder mat *to* oder mat *-ing*. Dat hänkt vum éischte Verb of.",
+ "sections": [
+  {
+   "title": "Zwou Méiglechkeeten",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want to read.",
+       "Ech wëll liesen."
+      ],
+      [
+       "I enjoy reading.",
+       "Ech liese gär."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Wéi eng Form no wéi engem Verb steet, muss ee léieren. No *can, must, should, will, would* steet weder *to* nach *-ing*: *I can swim.*"
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decide",
+       "decidéieren"
+      ],
+      [
+       "hope",
+       "hoffen"
+      ],
+      [
+       "promise",
+       "verspriechen"
+      ],
+      [
+       "need",
+       "brauchen"
+      ],
+      [
+       "enjoy",
+       "gär maachen, genéissen"
+      ],
+      [
+       "finish",
+       "fäerdeg maachen"
+      ],
+      [
+       "stop",
+       "ophalen; stoe bleiwen"
+      ],
+      [
+       "mind",
+       "eppes dogéint hunn"
+      ],
+      [
+       "remember",
+       "sech erënneren; drun denken"
+      ],
+      [
+       "forget",
+       "vergiessen"
+      ],
+      [
+       "without",
+       "ouni"
+      ],
+      [
+       "swim",
+       "schwammen"
+      ],
+      [
+       "wait",
+       "waarden"
+      ],
+      [
+       "soon",
+       "geschwënn"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mat *to*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mat *to* benotzt ee zum Beispill *want, would like, need, decide, hope, promise, learn*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We decided to stay at home.",
+       "Mir hunn decidéiert, doheem ze bleiwen."
+      ],
+      [
+       "She promised to write.",
+       "Si huet versprach ze schreiwen."
+      ],
+      [
+       "I hope to see you soon.",
+       "Ech hoffen, dech geschwënn ze gesinn."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mat *-ing*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mat *-ing* benotzt een zum Beispill *enjoy, finish, stop* (ophalen), *mind, keep* (weidermaachen)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you finished eating?",
+       "Bass du fäerdeg mat iessen?"
+      ],
+      [
+       "Stop laughing!",
+       "Hal op ze laachen!"
+      ],
+      [
+       "Would you mind waiting?",
+       "Kéint Dir w.e.g. waarden? (wuertwiertlech: hätt Dir eppes dogéint ze waarden)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "No *like, love, start* a *begin* si béid Forme méiglech, an d’Bedeitung ass bal d’selwecht: *I like reading, I like to read.*"
+    }
+   ]
+  },
+  {
+   "title": "No enger Präpositioun — *-ing*",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Thank you for helping me.",
+       "Merci, datt s du mir gehollef hues."
+      ],
+      [
+       "She is good at singing.",
+       "Si séngt gutt."
+      ],
+      [
+       "He left without saying a word.",
+       "Hien ass gaangen, ouni ee Wuert ze soen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Am Ausdrock *look forward to* (sech op eppes freeën) ass *to* eng Präpositioun, dofir brauch een och hei *-ing*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am looking forward to seeing you.",
+       "Ech freeë mech drop, dech ze gesinn."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mat *-ing* kann een och e Saz ufänken, a mat *go* seet een domat, datt ee schwamme geet, akafe geet oder eppes anescht an der Fräizäit mécht:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Swimming is healthy.",
+       "Schwammen ass gesond."
+      ],
+      [
+       "We went swimming yesterday.",
+       "Gëschter si mir schwamme gaangen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst: D’Bedeitung ännert sech",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mat *stop, remember* a *forget* si béid Forme méiglech, mee d’Bedeitung ass eng aner. D’Form mat *to* kuckt op dat, wat nach ze maachen ass, *-ing* — op dat, wat scho war."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I stopped to read the letter.",
+       "Ech si stoe bliwwen, fir de Bréif ze liesen."
+      ],
+      [
+       "I stopped reading the letter.",
+       "Ech hunn opgehalen, de Bréif ze liesen."
+      ],
+      [
+       "Remember to close the window!",
+       "Denk drun, d’Fënster zouzemaachen!"
+      ],
+      [
+       "I remember closing the window.",
+       "Ech erënnere mech drun, datt ech d’Fënster zougemaach hunn."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ech wëll schlofen.",
+       "I want to sleep."
+      ],
+      [
+       "Ech sange gär. (mat *enjoy*)",
+       "I enjoy singing."
+      ],
+      [
+       "Si huet decidéiert ze kommen.",
+       "She decided to come."
+      ],
+      [
+       "Hien huet opgehalen ze schaffen. (mat *stop*)",
+       "He stopped working."
+      ],
+      [
+       "Merci, datt s du komm bass!",
+       "Thank you for coming!"
+      ],
+      [
+       "Vergiess net ze schreiwen!",
+       "Do not forget to write!"
+      ],
+      [
+       "Mir gi schwammen. (elo)",
+       "We are going swimming."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 21"
+}

@@ -1,0 +1,273 @@
+{
+ "id": "pageIngOrTo",
+ "title": "-ing eða to?",
+ "subtitle": "I enjoy reading, I want to read",
+ "intro": "Í íslensku er sagt „gaman að lesa“ og „vil lesa“: á báðum stöðum er „lesa“. Í ensku er seinni sögnin annaðhvort með *to* eða með *-ing*. Fyrri sögnin ræður því.",
+ "sections": [
+  {
+   "title": "Tveir möguleikar",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want to read.",
+       "Ég vil lesa."
+      ],
+      [
+       "I enjoy reading.",
+       "Mér þykir gaman að lesa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Læra þarf hvað hver sögn tekur með sér. Á eftir *can, must, should, will, would* er hvorki *to* né *-ing*: *I can swim.*"
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decide",
+       "ákveða"
+      ],
+      [
+       "hope",
+       "vona"
+      ],
+      [
+       "promise",
+       "lofa"
+      ],
+      [
+       "need",
+       "þurfa"
+      ],
+      [
+       "enjoy",
+       "njóta, hafa gaman af"
+      ],
+      [
+       "finish",
+       "ljúka, klára"
+      ],
+      [
+       "stop",
+       "hætta; stansa"
+      ],
+      [
+       "mind",
+       "hafa á móti"
+      ],
+      [
+       "remember",
+       "muna"
+      ],
+      [
+       "forget",
+       "gleyma"
+      ],
+      [
+       "without",
+       "án"
+      ],
+      [
+       "swim",
+       "synda"
+      ],
+      [
+       "wait",
+       "bíða"
+      ],
+      [
+       "soon",
+       "bráðum, fljótlega"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Með *to*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Með *to* eru til dæmis *want, would like, need, decide, hope, promise, learn*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We decided to stay at home.",
+       "Við ákváðum að vera heima."
+      ],
+      [
+       "She promised to write.",
+       "Hún lofaði að skrifa."
+      ],
+      [
+       "I hope to see you soon.",
+       "Ég vona að ég hitti þig bráðum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Með *-ing*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Með *-ing* eru til dæmis *enjoy, finish, stop* (hætta), *mind, keep* (halda áfram)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you finished eating?",
+       "Ert þú búinn að borða?"
+      ],
+      [
+       "Stop laughing!",
+       "Hættu að hlæja!"
+      ],
+      [
+       "Would you mind waiting?",
+       "Hefðir þú nokkuð á móti því að bíða? (kurteisleg beiðni)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Á eftir *like, love, start* og *begin* ganga báðar myndirnar og merkingin er næstum sú sama: *I like reading, I like to read.*"
+    }
+   ]
+  },
+  {
+   "title": "Á eftir forsetningu — *-ing*",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Thank you for helping me.",
+       "Takk fyrir að hjálpa mér."
+      ],
+      [
+       "She is good at singing.",
+       "Hún er góð í að syngja."
+      ],
+      [
+       "He left without saying a word.",
+       "Hann fór án þess að segja orð."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í orðasambandinu *look forward to* (hlakka til) er *to* forsetning og því þarf líka *-ing* hér:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am looking forward to seeing you.",
+       "Ég hlakka til að hitta þig."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Setning getur líka hafist á *-ing* og með *go* er þannig sagt frá sundi, búðarferðum og öðru sem gert er í frístundum:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Swimming is healthy.",
+       "Það er hollt að synda."
+      ],
+      [
+       "We went swimming yesterday.",
+       "Í gær fórum við að synda."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu: merkingin breytist",
+   "b": [
+    {
+     "t": "text",
+     "s": "Með *stop, remember* og *forget* ganga báðar myndirnar en merkingin er ólík. Myndin með *to* vísar til þess sem er ógert, *-ing* til þess sem hefur þegar gerst."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I stopped to read the letter.",
+       "Ég stansaði til að lesa bréfið."
+      ],
+      [
+       "I stopped reading the letter.",
+       "Ég hætti að lesa bréfið."
+      ],
+      [
+       "Remember to close the window!",
+       "Mundu að loka glugganum!"
+      ],
+      [
+       "I remember closing the window.",
+       "Ég man eftir að hafa lokað glugganum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ég vil sofa.",
+       "I want to sleep."
+      ],
+      [
+       "Mér þykir gaman að syngja. (með *enjoy*)",
+       "I enjoy singing."
+      ],
+      [
+       "Hún ákvað að koma.",
+       "She decided to come."
+      ],
+      [
+       "Hann hætti að vinna. (með *stop*)",
+       "He stopped working."
+      ],
+      [
+       "Takk fyrir að koma!",
+       "Thank you for coming!"
+      ],
+      [
+       "Ekki gleyma að skrifa!",
+       "Do not forget to write!"
+      ],
+      [
+       "Við erum að fara að synda. (núna, með *go* + *-ing*)",
+       "We are going swimming."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 21. kennslustund"
+}

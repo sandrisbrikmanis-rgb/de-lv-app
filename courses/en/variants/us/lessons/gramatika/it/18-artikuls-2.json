@@ -1,0 +1,285 @@
+{
+ "id": "pageArticles2",
+ "title": "L’articolo: i casi più difficili",
+ "subtitle": "go to school, play the piano, in Latvia",
+ "intro": "Le basi le conosci già dalla pagina «Gli articoli». Qui trovi i casi in cui è facile sbagliare.",
+ "sections": [
+  {
+   "title": "Uno, questo o in generale?",
+   "b": [
+    {
+     "t": "text",
+     "s": "La prima volta si usa *a*, poi *the*, perché ormai è chiaro di quale si parla:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is a dog in the garden. The dog is black.",
+       "In giardino c’è un cane. Il cane è nero."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se parli di tutti in generale, usa il plurale senza articolo. In italiano invece l’articolo c’è: «mi piacciono i cani»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like dogs.",
+       "Mi piacciono i cani. (tutti, in generale)"
+      ],
+      [
+       "I like the dogs in this picture.",
+       "Mi piacciono i cani in questa foto. (proprio questi)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "È così anche con le parole senza plurale: *I like music. I like the music in this movie.*"
+    }
+   ]
+  },
+  {
+   "title": "Vocaboli",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hospital",
+       "ospedale"
+      ],
+      [
+       "piano",
+       "pianoforte"
+      ],
+      [
+       "movie",
+       "film"
+      ],
+      [
+       "same",
+       "stesso"
+      ],
+      [
+       "sea",
+       "mare"
+      ],
+      [
+       "the USA",
+       "gli Stati Uniti"
+      ],
+      [
+       "bus",
+       "autobus"
+      ],
+      [
+       "soccer",
+       "calcio"
+      ],
+      [
+       "I am from",
+       "sono di, vengo da"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Scuola, lavoro, letto",
+   "b": [
+    {
+     "t": "text",
+     "s": "In queste espressioni l’articolo non c’è:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*go to school, be at school*",
+       "andare a scuola, essere a scuola"
+      ],
+      [
+       "*go to work, be at work*",
+       "andare al lavoro, essere al lavoro"
+      ],
+      [
+       "*go to bed, be in bed*",
+       "andare a letto, essere a letto"
+      ],
+      [
+       "*at home, by bus, by car*",
+       "a casa, in autobus, in macchina"
+      ],
+      [
+       "*have breakfast, at night*",
+       "fare colazione, di notte"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The children are at school.",
+       "I bambini sono a scuola. (a lezione)"
+      ],
+      [
+       "I am waiting in front of the school.",
+       "Sto aspettando davanti alla scuola. (si parla dell’edificio)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nell’inglese britannico un paziente è *in hospital*, in America *in the hospital*."
+    }
+   ]
+  },
+  {
+   "title": "Con *the*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*play the piano*",
+       "suonare il pianoforte",
+       "ma: *play soccer*"
+      ],
+      [
+       "*the sun, the moon*",
+       "il sole, la luna",
+       "ne esiste uno solo"
+      ],
+      [
+       "*the first, the best, the same*",
+       "il primo, il migliore, lo stesso"
+      ],
+      [
+       "*in the morning, in the evening*",
+       "di mattina, di sera",
+       "ma: *at night*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mary plays the piano very well.",
+       "Mary suona molto bene il pianoforte."
+      ],
+      [
+       "We go to the same school.",
+       "Andiamo alla stessa scuola."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Paesi, fiumi, montagne",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "senza articolo",
+       "*Latvia, London, Lake Geneva, Mount Everest*",
+       "Paesi (anche dove in italiano c’è l’articolo: l’Italia — *Italy*), città, laghi, singole montagne"
+      ],
+      [
+       "con *the*",
+       "*the USA, the UK, the Netherlands*",
+       "Paesi con «stati» o «regno» nel nome o con il nome al plurale"
+      ],
+      [
+       "con *the*",
+       "*the Thames, the Baltic Sea, the Alps*",
+       "fiumi, mari, catene di montagne"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in the USA.",
+       "Lavora negli Stati Uniti."
+      ],
+      [
+       "The Thames is a long river.",
+       "Il Tamigi è un fiume lungo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Esclamazioni",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dopo *what* o *such*, davanti a un nome singolare che si può contare, ci vuole *a* o *an*. In italiano «che bella giornata» è senza articolo:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What a beautiful day!",
+       "Che bella giornata!"
+      ],
+      [
+       "It was such a long movie!",
+       "Era un film così lungo!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduci",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ai bambini piacciono i gatti. (in generale)",
+       "Children like cats."
+      ],
+      [
+       "Il cane è in giardino. (il nostro cane)",
+       "The dog is in the garden."
+      ],
+      [
+       "Anna è a scuola. (a lezione)",
+       "Anna is at school."
+      ],
+      [
+       "Lui suona il pianoforte. (sa suonarlo)",
+       "He plays the piano."
+      ],
+      [
+       "Vengo dalla Lettonia. (con *be*)",
+       "I am from Latvia."
+      ],
+      [
+       "Viviamo nella stessa casa.",
+       "We live in the same house."
+      ],
+      [
+       "Che cane grande!",
+       "What a big dog!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Consigliata dopo la lezione 21"
+}

@@ -1,0 +1,266 @@
+{
+ "id": "pageCouldWould",
+ "title": "Tudnék, szeretnék",
+ "subtitle": "could, would, might",
+ "intro": "Három kis szóval udvariasan és óvatosan beszélhetünk: *could* (tudnék), *would* (szeretnék, tennék) és *might* (lehet, hogy).",
+ "sections": [
+  {
+   "title": "Három szó, egy alak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*could* (kud)",
+       "tudtam, képes voltam; tudnék, -hatnék, -hetnék"
+      ],
+      [
+       "*would* (wud)",
+       "-na, -ne: jönne, tenne"
+      ],
+      [
+       "*might* (májt)",
+       "lehet, hogy; talán"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Utánuk alapalak áll *to* nélkül, és az alak minden személyben ugyanaz. Kérdésben előre kerülnek, tagadásban hozzátesszük: *not*; a *do* nem kell."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could you help me, please?",
+       "Tudna segíteni nekem, kérem?"
+      ],
+      [
+       "What would you do?",
+       "Mit tennél?"
+      ],
+      [
+       "It might rain.",
+       "Lehet, hogy esni fog."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "would like",
+       "szeretne"
+      ],
+      [
+       "a cup of tea",
+       "egy csésze tea"
+      ],
+      [
+       "coffee",
+       "kávé"
+      ],
+      [
+       "the movies",
+       "mozi"
+      ],
+      [
+       "be able to",
+       "képes lenni, tudni (megtenni)"
+      ],
+      [
+       "use",
+       "használni"
+      ],
+      [
+       "maybe",
+       "talán"
+      ],
+      [
+       "swim",
+       "úszni"
+      ],
+      [
+       "find",
+       "találni, megtalálni"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*could* — tudtam és tudnék",
+   "b": [
+    {
+     "t": "text",
+     "s": "Múlt időben a *could* jelentése „tudtam” vagy „képes voltam”:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I could swim when I was five.",
+       "Ötéves koromban már tudtam úszni."
+      ],
+      [
+       "She couldn't open the door.",
+       "Nem tudta kinyitni az ajtót."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ha valami egy adott alkalommal sikerült, általában azt mondjuk: *was able to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We were able to open the window.",
+       "Sikerült kinyitnunk az ablakot."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kérésben és javaslatban a *could* jelentése „tudna”, „-hatna, -hetne”. Udvariasabban hangzik, mint a *can*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could I use your phone?",
+       "Használhatnám a telefonját?"
+      ],
+      [
+       "We could go to the movies.",
+       "Elmehetnénk moziba."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*would* — szeretnék, tennék",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az *I would like* az udvarias „szeretnék”. Beszélgetésben azt mondjuk: *I'd like*. Az *I want* sokkal közvetlenebbül hangzik."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I would like a cup of tea.",
+       "Szeretnék egy csésze teát."
+      ],
+      [
+       "I would like to go home.",
+       "Szeretnék hazamenni."
+      ],
+      [
+       "Would you like some soup?",
+       "Szeretne levest?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ne keverd össze: az *I like* arról szól, amit általában szeretsz, az *I'd like* arról, amit most szeretnél."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like tea.",
+       "Szeretem a teát."
+      ],
+      [
+       "I'd like tea, please.",
+       "Teát szeretnék, kérem."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*might* és *may* — lehet, hogy",
+   "b": [
+    {
+     "t": "text",
+     "s": "Itt mindkettő szinte ugyanazt jelenti: lehetséges, de nem biztos."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He might not come.",
+       "Lehet, hogy nem jön."
+      ],
+      [
+       "She may be at home.",
+       "Lehet, hogy otthon van."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *may be* két szó, ha igeként áll a mondatban. Az egybeírt *maybe* jelentése „talán”, és leggyakrabban a mondat elején áll:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Maybe she is at home.",
+       "Talán otthon van."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Szeretnék egy csésze kávét.",
+       "I would like a cup of coffee."
+      ],
+      [
+       "Szeretnél egy kis kenyeret?",
+       "Would you like some bread?"
+      ],
+      [
+       "Be tudná csukni az ablakot?",
+       "Could you close the window?"
+      ],
+      [
+       "Otthon maradhatnánk.",
+       "We could stay at home."
+      ],
+      [
+       "Ötéves koromban tudtam olvasni.",
+       "I could read when I was five."
+      ],
+      [
+       "Nem tudtam megtalálni a kulcsot.",
+       "I could not find the key."
+      ],
+      [
+       "Lehet, hogy beteg. (nő; *might* szóval)",
+       "She might be sick."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 21. lecke után ajánlott"
+}

@@ -1,0 +1,281 @@
+{
+ "id": "pageIf",
+ "title": "Eğer, -se",
+ "subtitle": "if it rains, if I had time, if I had known",
+ "intro": "*if* ile koşul bildirilir. Biçim, bunun olabilecek bir şey mi, şimdi gerçek olmayan bir şey mi, yoksa o zaman gerçekleşmemiş bir şey mi olduğuna bağlıdır.",
+ "sections": [
+  {
+   "title": "Üç tür",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*If it rains, I will stay.*",
+       "Yağmur yağarsa kalacağım.",
+       "bu gerçekten olabilir"
+      ],
+      [
+       "*If I had time, I would come.*",
+       "Vaktim olsa gelirdim.",
+       "şimdi öyle değil"
+      ],
+      [
+       "*If I had known, I would have come.*",
+       "Bilseydim gelirdim.",
+       "o zaman öyle değildi"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*if* bölümü cümlenin başında veya sonunda olabilir. Virgül yalnızca *if* baştaysa konur."
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "if",
+       "eğer, -se"
+      ],
+      [
+       "unless",
+       "-mezse, -medikçe"
+      ],
+      [
+       "hurry",
+       "acele etmek"
+      ],
+      [
+       "catch the bus",
+       "otobüse yetişmek"
+      ],
+      [
+       "late",
+       "geç; *be late* — geç kalmak"
+      ],
+      [
+       "key",
+       "anahtar"
+      ],
+      [
+       "find",
+       "bulmak"
+      ],
+      [
+       "win → *won* → *won*",
+       "kazanmak"
+      ],
+      [
+       "know → *knew* → *known*",
+       "bilmek"
+      ],
+      [
+       "tell → *told* → *told*",
+       "söylemek, anlatmak"
+      ],
+      [
+       "tired",
+       "yorgun"
+      ],
+      [
+       "sleep",
+       "uyumak"
+      ],
+      [
+       "happy",
+       "mutlu, sevinçli"
+      ],
+      [
+       "drive",
+       "(araba) sürmek, arabayla gitmek"
+      ],
+      [
+       "wait",
+       "beklemek"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bu olabilir",
+   "b": [
+    {
+     "t": "text",
+     "s": "*if* bölümünde geniş zaman, öbür bölümde *will*, *can* veya emir bulunur. Türkçedeki “yağarsa … kalacağım” gibi, *if* bölümünde gelecek zaman kullanılmaz."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you hurry, you will catch the bus.",
+       "Acele edersen otobüse yetişirsin."
+      ],
+      [
+       "I will call you if I find the key.",
+       "Anahtarı bulursam seni ararım."
+      ],
+      [
+       "If you are tired, go to bed!",
+       "Yorgunsan yat!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*unless* zaten “-mezse” demektir, bu yüzden ayrıca *not* gerekmez:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We will be late unless we hurry.",
+       "Acele etmezsek geç kalacağız."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Olsa…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Şimdiki zamandan veya gelecekten söz edilir, ama *if* bölümünde geçmiş zaman biçimi bulunur. Öbür bölümde *would* ve temel biçim vardır."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I had a car, I would drive to work.",
+       "Arabam olsa işe arabayla giderdim."
+      ],
+      [
+       "If I knew, I would tell you.",
+       "Bilsem sana söylerdim."
+      ],
+      [
+       "What would you do if you won?",
+       "Kazansan ne yapardın?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*be* fiilinde burada bütün kişiler için *were* olur: *if I were, if he were*. Konuşmada *if I was* da duyarsın."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I were you, I would wait.",
+       "Yerinde olsam beklerdim."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Olsaydı…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bu artık geçmişte kaldı ve hiçbir şey değiştirilemez. *if* bölümünde *had* ve üçüncü biçim, öbür bölümde *would have* ve üçüncü biçim vardır."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you had asked me, I would have helped you.",
+       "Benden isteseydin sana yardım ederdim."
+      ],
+      [
+       "We would have come if it had not rained.",
+       "Yağmur yağmasaydı gelirdik."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keşke…",
+   "b": [
+    {
+     "t": "text",
+     "s": "*I wish* ile “keşke başka türlü olsa” denir. Şimdiki zaman için ondan sonra geçmiş zaman biçimi, olup bitmiş şeyler için *had* ve üçüncü biçim gelir:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I wish I had a brother.",
+       "Keşke bir erkek kardeşim olsa!"
+      ],
+      [
+       "I wish I had stayed at home.",
+       "Keşke evde kalsaydım!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Türkçede “bilseydim gelirdim” hem bugün hem geçmiş için söylenebilir. İngilizcede ikisi ayrıdır: *If I knew, I would come* ve *If I had known, I would have come*. *would* yalnızca bir bölümde bulunur ve bu, *if* bölümü değildir."
+    },
+    {
+     "t": "text",
+     "s": "*if* “-se”, *when* ise “-ince” demektir: *when he comes* — kesinlikle gelecek, *if he comes* — belki gelir."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "O (kadın) gelirse mutlu olacağım.",
+       "If she comes, I will be happy."
+      ],
+      [
+       "Yorgunsan uyu! (*sleep* ile)",
+       "If you are tired, sleep!"
+      ],
+      [
+       "Vaktim olsa okurdum. (şimdi)",
+       "If I had time, I would read."
+      ],
+      [
+       "Ne derdin?",
+       "What would you say?"
+      ],
+      [
+       "Yerinde olsam gitmezdim. (şimdi)",
+       "If I were you, I would not go."
+      ],
+      [
+       "Bilseydim gelirdim. (o zaman)",
+       "If I had known, I would have come."
+      ],
+      [
+       "Keşke bir köpeğim olsa!",
+       "I wish I had a dog."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "“Geçmiş zaman” ve “Yapabilirdim, isterdim” sayfalarından sonra önerilir"
+}

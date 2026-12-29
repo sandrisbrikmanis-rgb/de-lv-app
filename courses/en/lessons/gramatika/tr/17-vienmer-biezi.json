@@ -1,0 +1,294 @@
+{
+ "id": "pageAdverbs",
+ "title": "Her zaman, sık sık, fazla, yeterince",
+ "subtitle": "always, often, well, too, enough",
+ "intro": "Türkçede “her zaman” cümlede farklı yerlere konabilir. İngilizcede bu tür kelimelerin belli bir yeri vardır.",
+ "sections": [
+  {
+   "title": "Ne sıklıkla?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*always*",
+       "her zaman"
+      ],
+      [
+       "*usually*",
+       "genellikle"
+      ],
+      [
+       "*often*",
+       "sık sık"
+      ],
+      [
+       "*sometimes*",
+       "bazen"
+      ],
+      [
+       "*rarely*",
+       "nadiren"
+      ],
+      [
+       "*never*",
+       "asla, hiçbir zaman"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bunlar fiilden önce, ama *am, is, are, was, were* kelimelerinden sonra durur. Yardımcı fiil varsa (*can, have, will* …) ondan sonra gelirler."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He always comes late.",
+       "O her zaman geç gelir."
+      ],
+      [
+       "She is often tired.",
+       "O sık sık yorgundur."
+      ],
+      [
+       "I can never find my key.",
+       "Anahtarımı hiçbir zaman bulamıyorum."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*never* kelimesinden sonra fiil, Türkçeden farklı olarak, *not* almaz. *sometimes* ve *usually* cümlenin başına da konabilir:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sometimes I walk to school.",
+       "Bazen okula yürüyerek giderim."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Daha uzun ifadeler genellikle cümlenin sonunda bulunur:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We eat together twice a week.",
+       "Haftada iki kez birlikte yemek yeriz."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "late",
+       "geç"
+      ],
+      [
+       "tired",
+       "yorgun"
+      ],
+      [
+       "find",
+       "bulmak"
+      ],
+      [
+       "walk",
+       "yürümek"
+      ],
+      [
+       "twice a week",
+       "haftada iki kez"
+      ],
+      [
+       "music",
+       "müzik"
+      ],
+      [
+       "sound",
+       "(kulağa) gelmek, duyulmak"
+      ],
+      [
+       "wait",
+       "beklemek"
+      ],
+      [
+       "happy",
+       "mutlu, sevinçli"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bunu nasıl yapıyor?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Türkçede “yavaş” hem “yavaş araba” hem “yavaş konuş” derken kullanılır. İngilizcede bir işin nasıl yapıldığını söylerken kelimelerin çoğuna *-ly* eklenir: *slow* → *slowly*, *quick* → *quickly*, *happy* → *happily*. Bazılarını öğrenmek gerekir:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "good → *well*",
+       "iyi → iyi, iyi bir şekilde"
+      ],
+      [
+       "fast → *fast*",
+       "hızlı → hızlı, hızla"
+      ],
+      [
+       "hard → *hard*",
+       "sert, zor → çok, sıkı"
+      ],
+      [
+       "late → *late*",
+       "geç → geç"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works hard.",
+       "O çok çalışır."
+      ],
+      [
+       "She hardly works.",
+       "O neredeyse hiç çalışmaz."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Gördüğün gibi *hardly* “çok, sıkı” değil, “neredeyse hiç” demektir."
+    },
+    {
+     "t": "text",
+     "s": "*be, look* (görünmek), *taste, sound* ve *feel* (hissetmek) fiillerinden sonra *-ly* almayan kelime gerekir:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The soup tastes good.",
+       "Çorbanın tadı güzel."
+      ],
+      [
+       "You look tired.",
+       "Yorgun görünüyorsun."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fiili nesnesinden ayırma",
+   "b": [
+    {
+     "t": "text",
+     "s": "Fiil ile nesnenin arasına hiçbir şey konmaz; *very much* ve *well* nesneden sonra gelir:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like music very much.",
+       "Müziği çok severim."
+      ],
+      [
+       "She speaks English well.",
+       "O iyi İngilizce konuşur."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fazla ve yeterince",
+   "b": [
+    {
+     "t": "text",
+     "s": "*too* (fazla) başta durur. *enough* (yeterince) sıfattan sonra, ama isimden önce gelir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The table is too big.",
+       "Masa fazla büyük."
+      ],
+      [
+       "The tea isn't warm enough.",
+       "Çay yeterince sıcak değil."
+      ],
+      [
+       "We have enough bread.",
+       "Yeterince ekmeğimiz var."
+      ],
+      [
+       "He is too young to drive.",
+       "O araba kullanmak için fazla genç."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Karıştırma: *very big* “çok büyük”, *too big* ise “fazla büyük, gereğinden büyük” demektir."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "O (kadın) her zaman mutlu.",
+       "She is always happy."
+      ],
+      [
+       "Akşamları sık sık kitap okurum. (yalnızca *read* ile)",
+       "I often read in the evenings."
+      ],
+      [
+       "O (erkek) pazartesi günleri hiç çalışmaz. (*never* ile)",
+       "He never works on Mondays."
+      ],
+      [
+       "O (kadın) çok iyi şarkı söyler.",
+       "She sings very well."
+      ],
+      [
+       "Bu çanta fazla ağır.",
+       "This bag is too heavy."
+      ],
+      [
+       "Su yeterince sıcak mı? (*warm* ile)",
+       "Is the water warm enough?"
+      ],
+      [
+       "Yeterince vaktimiz yok. (*not* ile)",
+       "We do not have enough time."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "21. dersten sonra önerilir"
+}

@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Veľa, málo, niekto, nikto",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Najprv treba vedieť, či sa vec dá počítať: *one apple, two apples*. Voda a peniaze sa po anglicky takto nepočítajú, preto sa pri nich používajú iné slová.",
+ "sections": [
+  {
+   "title": "Čo sa nedá počítať",
+   "b": [
+    {
+     "t": "text",
+     "s": "Niektoré slová nemajú v angličtine množné číslo a *a* sa pred ne nedáva: *water, bread, money, time*, ale aj *information, advice, news, furniture, homework*. Po slovensky sú niektoré z nich bežne v množnom čísle: peniaze, informácie, rady, správy."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "Táto informácia je dôležitá."
+      ],
+      [
+       "The news is good.",
+       "Správy sú dobré."
+      ],
+      [
+       "I need some advice.",
+       "Potrebujem radu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ak potrebuješ jednu, povedz *a piece of advice* — jedna rada."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "peniaze"
+      ],
+      [
+       "advice",
+       "rada, rady"
+      ],
+      [
+       "news",
+       "správa, správy"
+      ],
+      [
+       "furniture",
+       "nábytok"
+      ],
+      [
+       "important",
+       "dôležitý"
+      ],
+      [
+       "need",
+       "potrebovať"
+      ],
+      [
+       "cost",
+       "stáť (o cene)"
+      ],
+      [
+       "know → *knew*",
+       "vedieť, poznať"
+      ],
+      [
+       "buy → *bought*",
+       "kúpiť"
+      ],
+      [
+       "at the door",
+       "pri dverách"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Veľa a málo",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "koľko?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "veľa",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "niekoľko, trochu",
+       "a few",
+       "a little"
+      ],
+      [
+       "(príliš) málo",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Koľko máš kníh?"
+      ],
+      [
+       "How much does it cost?",
+       "Koľko to stojí?"
+      ],
+      [
+       "We have a lot of time.",
+       "Máme veľa času."
+      ],
+      [
+       "I don't have much money.",
+       "Nemám veľa peňazí."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V bežnej kladnej vete sa v rozhovore hovorí *a lot of*; *much* a *many* sú častejšie v otázke a zápore."
+    },
+    {
+     "t": "text",
+     "s": "Malé *a* mení význam: s *a* niečo je, bez *a* je toho príliš málo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "Mám trochu času."
+      ],
+      [
+       "I have little time.",
+       "Mám málo času."
+      ],
+      [
+       "A few people came.",
+       "Prišlo niekoľko ľudí."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V rozhovore sa „málo“ častejšie povie *very little* alebo *not much*: *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "Vie to málo ľudí."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Niekto, niečo, nikto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "niekto, niečo, niekde"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "niekto, niečo, niekde; nikto, nič, nikde",
+       "v otázke a po *not*"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "nikto, nič, nikde"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "všetci, všetko, všade"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "Niekto je pri dverách."
+      ],
+      [
+       "Everybody knows him.",
+       "Všetci ho poznajú."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*everybody* sú „všetci“, ale sloveso je ako po *he*: *everybody knows*. Namiesto *-body* môže byť aj *-one*: *someone, everyone*; iba *no one* sa píše oddelene."
+    }
+   ]
+  },
+  {
+   "title": "Pozor: jeden zápor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po slovensky sú dva zápory: nikto tu nie je. Po anglicky stačí jeden: buď *not*, alebo *nobody*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Nikto tu nie je."
+      ],
+      [
+       "I don't know anybody here.",
+       "Nikoho tu nepoznám."
+      ],
+      [
+       "I saw nothing.",
+       "Nič som nevidel."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Koľko máš jabĺk?",
+       "How many apples do you have?"
+      ],
+      [
+       "Koľko máš peňazí?",
+       "How much money do you have?"
+      ],
+      [
+       "Kúpil som niekoľko kníh. (s *few*)",
+       "I bought a few books."
+      ],
+      [
+       "Je tu málo vody. (s *little*)",
+       "There is little water here."
+      ],
+      [
+       "Nič nepovedal. (s *did not*)",
+       "He did not say anything."
+      ],
+      [
+       "Je niekto doma?",
+       "Is anybody at home?"
+      ],
+      [
+       "Všetci pracujú. (teraz)",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po 21. lekcii"
+}

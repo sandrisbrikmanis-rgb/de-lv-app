@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "Nicht wahr? Ich auch!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "Im Deutschen genügen „nicht wahr?“, „oder?“ und „ich auch“. Im Englischen wiederholt man in beiden Fällen das Hilfsverb aus dem ersten Satz.",
+ "sections": [
+  {
+   "title": "Welches Wort wiederholt man?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "dasselbe Wort"
+      ],
+      [
+       "*have* mit der dritten Form: *you have eaten*",
+       "*have* oder *has*"
+      ],
+      [
+       "einfaches Präsens: *you live, you have a car*",
+       "*do* oder *does*"
+      ],
+      [
+       "einfache Vergangenheit: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Heute ist es kalt, nicht wahr?"
+      ],
+      [
+       "You live here, don't you?",
+       "Du wohnst hier, nicht wahr?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "Paul ist nach Hause gegangen, nicht wahr?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "müde"
+      ],
+      [
+       "hungry",
+       "hungrig"
+      ],
+      [
+       "tomorrow",
+       "morgen"
+      ],
+      [
+       "know",
+       "wissen"
+      ],
+      [
+       "think",
+       "denken, glauben"
+      ],
+      [
+       "hope",
+       "hoffen"
+      ],
+      [
+       "swim",
+       "schwimmen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nicht wahr?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Hat der Satz keine Verneinung, steht am Ende eine. Hat der Satz eine Verneinung, steht am Ende keine."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Sie kann schwimmen, nicht wahr?"
+      ],
+      [
+       "You aren't sick, are you?",
+       "Du bist nicht krank, oder?"
+      ],
+      [
+       "They haven't come, have they?",
+       "Sie sind nicht gekommen, oder?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Am Ende steht immer ein Pronomen (*he, she, it* …), nicht der Name *Paul*. Nach *I am* sagt man *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Geht die Stimme am Ende nach unten, erwartest du nur Zustimmung; geht sie nach oben, fragst du wirklich."
+    }
+   ]
+  },
+  {
+   "title": "Ich auch, ich auch nicht",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Ich auch.",
+       "Antwort auf einen Satz ohne Verneinung"
+      ],
+      [
+       "*Neither … I.*",
+       "Ich auch nicht.",
+       "Antwort auf eine Verneinung"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Ich bin müde. – Ich auch."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Ich mag Tee. – Ich auch."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "Ich mag keine Suppe. – Ich auch nicht."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "Mary ist nach Hause gegangen und Paul auch."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Einfacher kann man im Gespräch *Me too* (ich auch) und *Me neither* (ich auch nicht) sagen."
+    }
+   ]
+  },
+  {
+   "title": "Kurze Antworten",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "Hast du schon gegessen? – Ja."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "Wird er kommen? – Nein."
+      ],
+      [
+       "Is he sick? – I think so.",
+       "Ist er krank? – Ich glaube ja."
+      ],
+      [
+       "Is he sick? – I don't think so.",
+       "Ist er krank? – Ich glaube nicht."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "Regnet es? – Ich hoffe nicht."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Du bist müde, nicht wahr?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Sie arbeitet hier, nicht wahr?",
+       "She works here, doesn't she?"
+      ],
+      [
+       "Sie sind gekommen, nicht wahr? (mehrere; mit *did*)",
+       "They came, didn't they?"
+      ],
+      [
+       "Du kannst nicht kommen, oder?",
+       "You can't come, can you?"
+      ],
+      [
+       "Ich bin hungrig. – Ich auch. (mit *so*)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "Ich weiß es nicht. – Ich auch nicht. (mit *neither*)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "Wird er kommen? – Ich glaube ja.",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach den Seiten „Vergangenheit“ und „Zukunft“"
+}

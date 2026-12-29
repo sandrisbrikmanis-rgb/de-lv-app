@@ -1,0 +1,271 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Verb med preposisjon",
+ "subtitle": "wait for, listen to, afraid of",
+ "intro": "Mange verb har sin eigen preposisjon, og ofte er han ein annan enn på norsk. Lær dei saman som eitt uttrykk.",
+ "sections": [
+  {
+   "title": "Dei vanlegaste verba",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*wait for*",
+       "vente på"
+      ],
+      [
+       "*listen to*",
+       "høyre på, lytte til"
+      ],
+      [
+       "*look at*",
+       "sjå på"
+      ],
+      [
+       "*look for*",
+       "leite etter"
+      ],
+      [
+       "*look after*",
+       "passe på"
+      ],
+      [
+       "*ask for*",
+       "be om"
+      ],
+      [
+       "*talk to, talk about*",
+       "snakke med, snakke om"
+      ],
+      [
+       "*think about*",
+       "tenkje på"
+      ],
+      [
+       "*laugh at*",
+       "le av"
+      ],
+      [
+       "*pay for*",
+       "betale for"
+      ],
+      [
+       "*depend on*",
+       "kome an på, vere avhengig av"
+      ],
+      [
+       "*belong to*",
+       "høyre til"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We are waiting for the bus.",
+       "Vi ventar på bussen."
+      ],
+      [
+       "Listen to me!",
+       "Høyr på meg!"
+      ],
+      [
+       "I am looking for my key.",
+       "Eg leitar etter nøkkelen min."
+      ],
+      [
+       "Can you look after the children?",
+       "Kan du passe på borna?"
+      ],
+      [
+       "It depends on the weather.",
+       "Det kjem an på vêret."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "bus",
+       "buss"
+      ],
+      [
+       "weather",
+       "vêr"
+      ],
+      [
+       "music",
+       "musikk"
+      ],
+      [
+       "radio",
+       "radio"
+      ],
+      [
+       "marry → *married*",
+       "gifte seg med"
+      ],
+      [
+       "doctor",
+       "lege"
+      ],
+      [
+       "phone",
+       "telefon"
+      ],
+      [
+       "pay → *paid*",
+       "betale"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Adjektiv",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*afraid of*",
+       "redd for"
+      ],
+      [
+       "*interested in*",
+       "interessert i"
+      ],
+      [
+       "*good at*",
+       "flink til, flink i"
+      ],
+      [
+       "*proud of*",
+       "stolt av"
+      ],
+      [
+       "*angry with*",
+       "sint på"
+      ],
+      [
+       "*married to*",
+       "gift med"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am afraid of wolves.",
+       "Eg er redd for ulvar."
+      ],
+      [
+       "Are you interested in music?",
+       "Er du interessert i musikk?"
+      ],
+      [
+       "She is angry with me.",
+       "Ho er sint på meg."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "I spørsmål blir preposisjonen ståande til slutt",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What are you waiting for?",
+       "Kva ventar du på?"
+      ],
+      [
+       "Who are you talking to?",
+       "Kven snakkar du med?"
+      ],
+      [
+       "What does it depend on?",
+       "Kva kjem det an på?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på: her er det ingen preposisjon",
+   "b": [
+    {
+     "t": "text",
+     "s": "Desse verba har ingen preposisjon på engelsk: *answer* (svare på), *marry* (gifte seg med), *phone* (ringje til), *enter* (gå inn i)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Answer the question!",
+       "Svar på spørsmålet!"
+      ],
+      [
+       "She married a doctor.",
+       "Ho gifta seg med ein lege."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når ein kjem fram, seier ein *arrive at the station, arrive in London*, ikkje *arrive to*. Men *go* og *come* har *to*; unntaket er *go home, come home*."
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Eg ventar på Anna.",
+       "I am waiting for Anna."
+      ],
+      [
+       "Kva leitar du etter?",
+       "What are you looking for?"
+      ],
+      [
+       "Sjå på meg!",
+       "Look at me!"
+      ],
+      [
+       "Han høyrer på radio. (no)",
+       "He is listening to the radio."
+      ],
+      [
+       "Ho er redd for hundar.",
+       "She is afraid of dogs."
+      ],
+      [
+       "Dette huset høyrer til Paul.",
+       "This house belongs to Paul."
+      ],
+      [
+       "Dei ler av oss. (no)",
+       "They are laughing at us."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter leksjon 21"
+}

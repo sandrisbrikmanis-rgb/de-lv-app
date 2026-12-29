@@ -1,0 +1,298 @@
+{
+ "id": "pageFalseFriends",
+ "title": "Zradné slová",
+ "subtitle": "actually, sympathetic, magazine",
+ "intro": "Niektoré anglické slová vyzerajú známo, ale znamenajú niečo iné. Tu sú tie, pri ktorých sa ľahko pomýliť.",
+ "sections": [
+  {
+   "title": "Vyzerajú známo",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*actually*",
+       "v skutočnosti, vlastne",
+       "nie je „aktuálne“"
+      ],
+      [
+       "*eventually*",
+       "nakoniec, napokon",
+       "nie je „eventuálne“"
+      ],
+      [
+       "*sympathetic*",
+       "súcitný, chápavý",
+       "nie je „sympatický“"
+      ],
+      [
+       "*magazine*",
+       "časopis",
+       "podobne ako slovenské „magazín“"
+      ],
+      [
+       "*fabric*",
+       "látka, tkanina",
+       "nie je „fabrika“"
+      ],
+      [
+       "*novel*",
+       "román",
+       "nie je „novela“"
+      ],
+      [
+       "*chef*",
+       "kuchár, šéfkuchár",
+       "nie je „šéf“"
+      ],
+      [
+       "*gymnasium, gym*",
+       "telocvičňa, posilňovňa",
+       "nie je „gymnázium“"
+      ],
+      [
+       "*physician*",
+       "lekár (najmä v Amerike)",
+       "nie je „fyzik“"
+      ],
+      [
+       "*artist*",
+       "umelec, výtvarník",
+       "zvyčajne nie je „artista“ (v cirkuse)"
+      ],
+      [
+       "*accurate*",
+       "presný",
+       "nie je „akurát“ vo význame „práve“"
+      ],
+      [
+       "*pathetic*",
+       "úbohý, žalostný",
+       "nie je „patetický“"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Actually, I don't like tea.",
+       "V skutočnosti mi čaj nechutí."
+      ],
+      [
+       "We eventually found the house.",
+       "Nakoniec sme dom našli."
+      ],
+      [
+       "She was very sympathetic when I was ill.",
+       "Keď som bol chorý, bola veľmi chápavá."
+      ],
+      [
+       "I read it in a magazine.",
+       "Čítal som to v časopise."
+      ],
+      [
+       "This fabric is very soft.",
+       "Táto látka je veľmi mäkká."
+      ],
+      [
+       "The chef is making soup.",
+       "Kuchár varí polievku."
+      ],
+      [
+       "He is an artist; he paints pictures.",
+       "Je umelec, maľuje obrazy."
+      ],
+      [
+       "She has lived here for a decade.",
+       "Býva tu už desať rokov."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "find → *found*",
+       "nájsť"
+      ],
+      [
+       "soft",
+       "mäkký"
+      ],
+      [
+       "paint",
+       "maľovať, natierať"
+      ],
+      [
+       "tired",
+       "unavený"
+      ],
+      [
+       "need",
+       "potrebovať"
+      ],
+      [
+       "cake",
+       "koláč, torta"
+      ],
+      [
+       "nice",
+       "milý, sympatický"
+      ],
+      [
+       "decade",
+       "desaťročie"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ako sa to teda povie?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "aktuálny",
+       "*current, topical*"
+      ],
+      [
+       "eventuálne, možno",
+       "*possibly*"
+      ],
+      [
+       "sympatický",
+       "*nice, likeable*"
+      ],
+      [
+       "obchod",
+       "*shop* (v Amerike aj *store*)"
+      ],
+      [
+       "fabrika, továreň",
+       "*factory*"
+      ],
+      [
+       "poviedka",
+       "*short story*"
+      ],
+      [
+       "šéf",
+       "*boss*"
+      ],
+      [
+       "gymnázium",
+       "*grammar school, secondary school*"
+      ],
+      [
+       "fyzik",
+       "*physicist*"
+      ],
+      [
+       "oblek, dámsky kostým",
+       "*suit*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in a factory.",
+       "Pracuje v továrni."
+      ],
+      [
+       "My boss is very nice.",
+       "Môj šéf je veľmi sympatický."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Recept, pokladničný blok, miliarda",
+   "b": [
+    {
+     "t": "text",
+     "s": "Slovenské „recept“ sú po anglicky dve rôzne slová a *receipt* (riSÍT) nie je ani jedno z nich:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*recipe*",
+       "recept na jedlo"
+      ],
+      [
+       "*prescription*",
+       "recept na lieky"
+      ],
+      [
+       "*receipt*",
+       "pokladničný blok, potvrdenka"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I need a recipe for this cake.",
+       "Potrebujem recept na tento koláč."
+      ],
+      [
+       "Can I have the receipt, please?",
+       "Môžem dostať pokladničný blok, prosím?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Zradné sú aj čísla: *billion* je miliarda, nie bilión."
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "V skutočnosti som unavený.",
+       "Actually, I am tired."
+      ],
+      [
+       "Môj šéf je chorý.",
+       "My boss is ill."
+      ],
+      [
+       "On pracuje v továrni.",
+       "He works in a factory."
+      ],
+      [
+       "Čítam román. (teraz)",
+       "I am reading a novel."
+      ],
+      [
+       "Ona je veľmi sympatická. (s *nice*)",
+       "She is very nice."
+      ],
+      [
+       "Kde je pokladničný blok?",
+       "Where is the receipt?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po 21. lekcii"
+}

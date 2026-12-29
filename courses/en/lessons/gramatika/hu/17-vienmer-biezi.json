@@ -1,0 +1,294 @@
+{
+ "id": "pageAdverbs",
+ "title": "Mindig, gyakran, túl, elég",
+ "subtitle": "always, often, well, too, enough",
+ "intro": "A magyar mondatban a „mindig” több helyen is állhat. Az angolban az ilyen szavaknak megvan a maguk helye.",
+ "sections": [
+  {
+   "title": "Milyen gyakran?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*always*",
+       "mindig"
+      ],
+      [
+       "*usually*",
+       "általában"
+      ],
+      [
+       "*often*",
+       "gyakran"
+      ],
+      [
+       "*sometimes*",
+       "néha"
+      ],
+      [
+       "*rarely*",
+       "ritkán"
+      ],
+      [
+       "*never*",
+       "soha"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Az ige előtt állnak, de az *am, is, are, was, were* után. Ha van segédige (*can, have, will* …), utána állnak."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He always comes late.",
+       "Mindig későn jön."
+      ],
+      [
+       "She is often tired.",
+       "Gyakran fáradt."
+      ],
+      [
+       "I can never find my key.",
+       "Soha nem találom a kulcsomat."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *never* után az ige *not* nélkül áll, bár a magyar „soha” mellé „nem” is kell. A *sometimes* és a *usually* a mondat elejére is kerülhet:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sometimes I walk to school.",
+       "Néha gyalog megyek az iskolába."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A hosszabb kifejezések általában a mondat végén állnak:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We eat together twice a week.",
+       "Hetente kétszer együtt eszünk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "late",
+       "későn"
+      ],
+      [
+       "tired",
+       "fáradt"
+      ],
+      [
+       "find",
+       "találni, megtalálni"
+      ],
+      [
+       "walk",
+       "gyalog menni"
+      ],
+      [
+       "twice a week",
+       "hetente kétszer"
+      ],
+      [
+       "music",
+       "zene"
+      ],
+      [
+       "sound",
+       "hangzani"
+      ],
+      [
+       "wait",
+       "várni"
+      ],
+      [
+       "happy",
+       "boldog"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hogyan csinálja?",
+   "b": [
+    {
+     "t": "text",
+     "s": "A legtöbb szó *-ly* végződést kap: *slow* → *slowly*, *quick* → *quickly*, *happy* → *happily*. Néhányat meg kell tanulni:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "good → *well*",
+       "jó → jól"
+      ],
+      [
+       "fast → *fast*",
+       "gyors → gyorsan"
+      ],
+      [
+       "hard → *hard*",
+       "kemény, nehéz → keményen, szorgalmasan"
+      ],
+      [
+       "late → *late*",
+       "késő → későn"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works hard.",
+       "Szorgalmasan dolgozik."
+      ],
+      [
+       "She hardly works.",
+       "Alig dolgozik."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Amint látod, a *hardly* nem azt jelenti, hogy „keményen”, hanem azt, hogy „alig”."
+    },
+    {
+     "t": "text",
+     "s": "A *be, look* (kinézni valahogyan), *taste, sound* és *feel* (érezni magát) után a szó *-ly* nélkül áll:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The soup tastes good.",
+       "A leves jó ízű."
+      ],
+      [
+       "You look tired.",
+       "Fáradtnak látszol."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ne válaszd el az igét a tárgyától",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az ige és a tárgy közé semmit sem teszünk; a *very much* és a *well* a tárgy után áll:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like music very much.",
+       "Nagyon szeretem a zenét."
+      ],
+      [
+       "She speaks English well.",
+       "Jól beszél angolul."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Túl és elég",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *too* (túl) elöl áll. Az *enough* (elég) a melléknév után, de a főnév előtt áll, míg a magyar „elég” mindkettő előtt."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The table is too big.",
+       "Az asztal túl nagy."
+      ],
+      [
+       "The tea isn't warm enough.",
+       "A tea nem elég meleg."
+      ],
+      [
+       "We have enough bread.",
+       "Van elég kenyerünk."
+      ],
+      [
+       "He is too young to drive.",
+       "Túl fiatal ahhoz, hogy autót vezessen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ne keverd össze: a *very big* jelentése „nagyon nagy”, a *too big* jelentése „túl nagy”."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ő (nő) mindig boldog.",
+       "She is always happy."
+      ],
+      [
+       "Esténként gyakran olvasok.",
+       "I often read in the evenings."
+      ],
+      [
+       "Hétfőnként soha nem dolgozik. (férfi)",
+       "He never works on Mondays."
+      ],
+      [
+       "Nagyon jól énekel. (nő)",
+       "She sings very well."
+      ],
+      [
+       "Ez a táska túl nehéz.",
+       "This bag is too heavy."
+      ],
+      [
+       "Elég meleg a víz?",
+       "Is the water warm enough?"
+      ],
+      [
+       "Nincs elég időnk. (*not* szóval)",
+       "We do not have enough time."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 21. lecke után ajánlott"
+}

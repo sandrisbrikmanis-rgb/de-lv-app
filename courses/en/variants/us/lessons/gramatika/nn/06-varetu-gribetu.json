@@ -1,0 +1,266 @@
+{
+ "id": "pageCouldWould",
+ "title": "Eg kunne, eg ville gjerne",
+ "subtitle": "could, would, might",
+ "intro": "Tre små ord gjer det mogleg å snakke høfleg og forsiktig: *could* (kunne), *would* (ville) og *might* (kanskje).",
+ "sections": [
+  {
+   "title": "Tre ord, éi form",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*could* (kod)",
+       "kunne (i fortid); kunne (høfleg eller om noko mogleg)"
+      ],
+      [
+       "*would* (wod)",
+       "ville: ville kome, ville gjere"
+      ],
+      [
+       "*might* (mait)",
+       "kanskje, kan hende"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Etter dei kjem grunnforma utan *to*, og forma er den same for alle personar. I spørsmål stiller dei seg først, i nekting legg ein til *not*; *do* trengst ikkje."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could you help me, please?",
+       "Kunne du hjelpe meg, er du snill?"
+      ],
+      [
+       "What would you do?",
+       "Kva ville du gjere?"
+      ],
+      [
+       "It might rain.",
+       "Kanskje det kjem til å regne."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "would like",
+       "ville gjerne (ha)"
+      ],
+      [
+       "a cup of tea",
+       "ein kopp te"
+      ],
+      [
+       "coffee",
+       "kaffi"
+      ],
+      [
+       "the movies",
+       "kino"
+      ],
+      [
+       "be able to",
+       "kunne, greie"
+      ],
+      [
+       "use",
+       "bruke"
+      ],
+      [
+       "maybe",
+       "kanskje"
+      ],
+      [
+       "swim",
+       "symje"
+      ],
+      [
+       "find",
+       "finne"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*could* — «kunne» på to måtar",
+   "b": [
+    {
+     "t": "text",
+     "s": "I fortid tyder *could* at nokon kunne eller greidde noko:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I could swim when I was five.",
+       "Eg kunne symje då eg var fem år."
+      ],
+      [
+       "She couldn't open the door.",
+       "Ho greidde ikkje å opne døra."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når noko lukkast éin gong, seier ein vanlegvis *was able to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We were able to open the window.",
+       "Vi greidde å opne vindauget."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I spørsmål om hjelp og i framlegg er *could* eit høfleg «kunne», akkurat som på norsk. Det lyder høflegare enn *can*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could I use your phone?",
+       "Kunne eg få bruke telefonen din?"
+      ],
+      [
+       "We could go to the movies.",
+       "Vi kunne gå på kino."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*would* — ville, ville gjerne",
+   "b": [
+    {
+     "t": "text",
+     "s": "*I would like* er eit høfleg «eg vil gjerne (ha)». I samtale seier ein *I'd like*. *I want* lyder mykje meir direkte."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I would like a cup of tea.",
+       "Eg vil gjerne ha ein kopp te."
+      ],
+      [
+       "I would like to go home.",
+       "Eg vil gjerne gå heim."
+      ],
+      [
+       "Would you like some soup?",
+       "Har du lyst på litt suppe?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ikkje bland saman: *I like* fortel kva du likar generelt, *I'd like* kva du vil ha no."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like tea.",
+       "Eg likar te."
+      ],
+      [
+       "I'd like tea, please.",
+       "Eg vil gjerne ha te, takk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*might* og *may* — kanskje",
+   "b": [
+    {
+     "t": "text",
+     "s": "Her tyder dei to nesten det same: Det er mogleg, men ikkje sikkert."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He might not come.",
+       "Kanskje han ikkje kjem."
+      ],
+      [
+       "She may be at home.",
+       "Ho er kanskje heime."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*may be* skriv ein i to ord når det er verb («kan vere»). *maybe* i eitt ord er «kanskje» og står oftast først i setninga:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Maybe she is at home.",
+       "Kanskje ho er heime."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Eg vil gjerne ha ein kopp kaffi.",
+       "I would like a cup of coffee."
+      ],
+      [
+       "Vil du ha litt brød? (høfleg)",
+       "Would you like some bread?"
+      ],
+      [
+       "Kunne du late att vindauget?",
+       "Could you close the window?"
+      ],
+      [
+       "Vi kunne bli heime.",
+       "We could stay at home."
+      ],
+      [
+       "Eg kunne lese då eg var fem år.",
+       "I could read when I was five."
+      ],
+      [
+       "Eg kunne ikkje finne nøkkelen.",
+       "I could not find the key."
+      ],
+      [
+       "Ho er kanskje sjuk. (med *might*)",
+       "She might be sick."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter leksjon 21"
+}

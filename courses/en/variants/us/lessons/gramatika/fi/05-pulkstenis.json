@@ -1,0 +1,316 @@
+{
+ "id": "pageTime",
+ "title": "Kello, päivät ja päivämäärät",
+ "subtitle": "at six, on Monday, in May, half past six",
+ "intro": "Tässä opit sanomaan, paljonko kello on ja milloin jotakin tapahtuu: *at*, *on* tai *in*.",
+ "sections": [
+  {
+   "title": "Paljonko kello on?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What time is it?",
+       "Paljonko kello on?"
+      ],
+      [
+       "It is six o'clock.",
+       "Kello on kuusi."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ten past six",
+       "kymmenen yli kuusi"
+      ],
+      [
+       "a quarter past six",
+       "varttia yli kuusi"
+      ],
+      [
+       "half past six",
+       "puoli seitsemän",
+       "sanatarkasti: puoli yli kuuden"
+      ],
+      [
+       "twenty to seven",
+       "kaksikymmentä vaille seitsemän"
+      ],
+      [
+       "a quarter to seven",
+       "varttia vaille seitsemän"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ole tarkkana puolien tuntien kanssa: suomen ”puoli seitsemän” nimeää seuraavan tunnin, mutta englannissa nimetään edellinen: *half past six*. Britannian puhekielessä sanotaan myös lyhyesti *half six*, ja se tarkoittaa samaa, siis ei ”puoli kuusi”. Amerikassa sanotaan sanan *past* sijasta usein *after*: *ten after six*."
+    },
+    {
+     "t": "text",
+     "s": "*o'clock* sanotaan vain tasatunneista. *am* on keskiyöstä keskipäivään, *pm* keskipäivästä keskiyöhön: *7 am*, *7 pm*."
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "Monday, Tuesday",
+       "maanantai, tiistai"
+      ],
+      [
+       "Wednesday, Thursday",
+       "keskiviikko, torstai"
+      ],
+      [
+       "Friday, Saturday, Sunday",
+       "perjantai, lauantai, sunnuntai"
+      ],
+      [
+       "January, February, March",
+       "tammikuu, helmikuu, maaliskuu"
+      ],
+      [
+       "April, May, June",
+       "huhtikuu, toukokuu, kesäkuu"
+      ],
+      [
+       "July, August, September",
+       "heinäkuu, elokuu, syyskuu"
+      ],
+      [
+       "October, November, December",
+       "lokakuu, marraskuu, joulukuu"
+      ],
+      [
+       "leave",
+       "lähteä"
+      ],
+      [
+       "get up",
+       "nousta (sängystä)"
+      ],
+      [
+       "I was born",
+       "olen syntynyt"
+      ],
+      [
+       "birthday",
+       "syntymäpäivä"
+      ],
+      [
+       "date",
+       "päivämäärä"
+      ],
+      [
+       "train",
+       "juna"
+      ],
+      [
+       "store",
+       "kauppa"
+      ],
+      [
+       "wait",
+       "odottaa"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*at*, *on* vai *in*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*at* + kellonaika",
+       "*at six, at night, at the weekend*",
+       "kuudelta, yöllä, viikonloppuna (Amerikassa: *on the weekend*)"
+      ],
+      [
+       "*on* + päivä tai päivämäärä",
+       "*on Monday, on May 3, on my birthday*",
+       "maanantaina, 3. toukokuuta, syntymäpäivänäni"
+      ],
+      [
+       "*in* + kuukausi, vuodenaika, vuosi",
+       "*in May, in summer, in 2026*",
+       "toukokuussa, kesällä, vuonna 2026"
+      ],
+      [
+       "*in* + vuorokaudenaika",
+       "*in the morning, in the evening*",
+       "aamulla, illalla"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store opens at nine.",
+       "Kauppa aukeaa yhdeksältä."
+      ],
+      [
+       "We don't work on Sundays.",
+       "Emme tee työtä sunnuntaisin."
+      ],
+      [
+       "I was born in May.",
+       "Olen syntynyt toukokuussa."
+      ],
+      [
+       "I drink tea in the morning.",
+       "Juon aamulla teetä."
+      ],
+      [
+       "He works at night.",
+       "Hän tekee työtä yöllä."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sanojen *this, next, last* ja *every* edessä ei tarvita mitään näistä pikkusanoista:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am working this evening.",
+       "Teen tänä iltana työtä."
+      ],
+      [
+       "She comes every Monday.",
+       "Hän tulee joka maanantai."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Päivämäärä",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kirjoitetaan *3 May*, mutta sanotaan *the third of May*. Amerikassa kirjoitetaan *May 3*. Vuosiluku jaetaan tavallisesti kahteen osaan: *1998* — *nineteen ninety-eight*, *2026* — *twenty twenty-six*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What's the date today?",
+       "Monesko päivä tänään on?"
+      ],
+      [
+       "It is the third of May.",
+       "On kolmas toukokuuta."
+      ],
+      [
+       "My birthday is on the tenth of June.",
+       "Syntymäpäiväni on kymmenes kesäkuuta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ole tarkkana numeroiden kanssa: *03/04/2026* on Isossa-Britanniassa 3. huhtikuuta mutta Amerikassa 4. maaliskuuta."
+    }
+   ]
+  },
+  {
+   "title": "Mistä mihin?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "from nine to five",
+       "yhdeksästä viiteen"
+      ],
+      [
+       "until six",
+       "kuuteen asti",
+       "koko ajan siihen hetkeen asti"
+      ],
+      [
+       "by six",
+       "kuuteen mennessä",
+       "viimeistään kuudelta"
+      ],
+      [
+       "in ten minutes",
+       "kymmenen minuutin kuluttua"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store is open until six.",
+       "Kauppa on auki kuuteen asti."
+      ],
+      [
+       "Come back by six!",
+       "Tule takaisin kuuteen mennessä! (viimeistään silloin)"
+      ],
+      [
+       "The bus leaves in ten minutes.",
+       "Bussi lähtee kymmenen minuutin kuluttua."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Juna lähtee puoli kahdeksalta.",
+       "The train leaves at half past seven."
+      ],
+      [
+       "Kello on kymmentä vaille viisi.",
+       "It is ten to five."
+      ],
+      [
+       "Mihin aikaan sinä nouset?",
+       "What time do you get up?"
+      ],
+      [
+       "Hän (mies) tuli maanantaina.",
+       "He came on Monday."
+      ],
+      [
+       "Kesällä on lämmintä.",
+       "It is warm in summer."
+      ],
+      [
+       "Mary on syntynyt huhtikuussa.",
+       "Mary was born in April."
+      ],
+      [
+       "Odota kahdeksaan asti!",
+       "Wait until eight!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 21 jälkeen"
+}

@@ -1,0 +1,285 @@
+{
+ "id": "pageArticles2",
+ "title": "Articolul: cazuri mai dificile",
+ "subtitle": "go to school, play the piano, in Latvia",
+ "intro": "Bazele le știi din pagina „Articolele”. Aici sunt cazurile în care se greșește ușor.",
+ "sections": [
+  {
+   "title": "Unul, acesta sau în general?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Prima dată lucrul se numește cu *a*, apoi cu *the*, pentru că este deja clar care anume, la fel ca „un câine” și „câinele” în română:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is a dog in the garden. The dog is black.",
+       "În grădină este un câine. Câinele este negru."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Când vorbești despre toți în general, folosești pluralul fără articol, deși în română articolul se pune („îmi plac câinii”):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like dogs.",
+       "Îmi plac câinii. (toți, în general)"
+      ],
+      [
+       "I like the dogs in this picture.",
+       "Îmi plac câinii din această imagine. (chiar aceștia)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "La fel este cu cuvintele fără plural: *I like music. I like the music in this movie.*"
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hospital",
+       "spital"
+      ],
+      [
+       "piano",
+       "pian"
+      ],
+      [
+       "movie",
+       "film"
+      ],
+      [
+       "same",
+       "același, aceeași"
+      ],
+      [
+       "sea",
+       "mare (apă)"
+      ],
+      [
+       "the USA",
+       "SUA"
+      ],
+      [
+       "bus",
+       "autobuz"
+      ],
+      [
+       "soccer",
+       "fotbal"
+      ],
+      [
+       "I am from",
+       "eu sunt din"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Școală, serviciu, pat",
+   "b": [
+    {
+     "t": "text",
+     "s": "În aceste expresii nu se pune articol:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*go to school, be at school*",
+       "a merge la școală, a fi la școală"
+      ],
+      [
+       "*go to work, be at work*",
+       "a merge la serviciu, a fi la serviciu"
+      ],
+      [
+       "*go to bed, be in bed*",
+       "a merge la culcare, a fi în pat"
+      ],
+      [
+       "*at home, by bus, by car*",
+       "acasă, cu autobuzul, cu mașina"
+      ],
+      [
+       "*have breakfast, at night*",
+       "a lua micul dejun, noaptea"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The children are at school.",
+       "Copiii sunt la școală. (învață)"
+      ],
+      [
+       "I am waiting in front of the school.",
+       "Aștept în fața școlii. (este vorba despre clădire)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "În engleza britanică, un pacient este *in hospital*, iar în SUA — *in the hospital*."
+    }
+   ]
+  },
+  {
+   "title": "Cu *the*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*play the piano*",
+       "a cânta la pian",
+       "dar: *play soccer*"
+      ],
+      [
+       "*the sun, the moon*",
+       "soarele, luna",
+       "există unul singur"
+      ],
+      [
+       "*the first, the best, the same*",
+       "primul, cel mai bun, același"
+      ],
+      [
+       "*in the morning, in the evening*",
+       "dimineața, seara",
+       "dar: *at night*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mary plays the piano very well.",
+       "Mary cântă foarte bine la pian."
+      ],
+      [
+       "We go to the same school.",
+       "Mergem la aceeași școală."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Țări, râuri, munți",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "fără articol",
+       "*Latvia, London, Lake Geneva, Mount Everest*",
+       "țări (deși noi spunem „Franța”, cu articol), orașe, lacuri, munți luați separat (vârfuri)"
+      ],
+      [
+       "cu *the*",
+       "*the USA, the UK, the Netherlands*",
+       "țări al căror nume conține „state”, „regat” sau este la plural"
+      ],
+      [
+       "cu *the*",
+       "*the Thames, the Baltic Sea, the Alps*",
+       "râuri, mări, lanțuri muntoase"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in the USA.",
+       "Ea lucrează în SUA."
+      ],
+      [
+       "The Thames is a long river.",
+       "Tamisa este un râu lung."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exclamații",
+   "b": [
+    {
+     "t": "text",
+     "s": "După *what* sau *such*, un substantiv numărabil la singular are nevoie de *a* sau *an*; în română, după „ce” nu se pune articol:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What a beautiful day!",
+       "Ce zi frumoasă!"
+      ],
+      [
+       "It was such a long movie!",
+       "A fost un film atât de lung!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Copiilor le plac pisicile. (în general)",
+       "Children like cats."
+      ],
+      [
+       "Câinele este în grădină. (câinele nostru)",
+       "The dog is in the garden."
+      ],
+      [
+       "Anna este la școală. (învață)",
+       "Anna is at school."
+      ],
+      [
+       "El cântă la pian. (știe să cânte)",
+       "He plays the piano."
+      ],
+      [
+       "Sunt din Letonia.",
+       "I am from Latvia."
+      ],
+      [
+       "Locuim în aceeași casă.",
+       "We live in the same house."
+      ],
+      [
+       "Ce câine mare!",
+       "What a big dog!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după lecția 21"
+}

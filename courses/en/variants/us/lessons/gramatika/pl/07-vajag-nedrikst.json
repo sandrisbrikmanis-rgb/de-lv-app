@@ -1,0 +1,242 @@
+{
+ "id": "pageMustHaveTo",
+ "title": "Trzeba, nie trzeba, nie wolno",
+ "subtitle": "must, mustn't, don't have to, should",
+ "intro": "*must*, *have to* i *should* już znasz. Tutaj jest przeczenie, w którym łatwo o pomyłkę, oraz to, jak mówić o konieczności w przeszłości i w przyszłości.",
+ "sections": [
+  {
+   "title": "Krótki przegląd",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I must*",
+       "muszę",
+       "sam tak uważam albo taka jest zasada"
+      ],
+      [
+       "*I have to*",
+       "muszę",
+       "wymagają tego inni lub okoliczności; częstsze w rozmowie"
+      ],
+      [
+       "*I should*",
+       "powinienem",
+       "rada"
+      ],
+      [
+       "*you mustn't*",
+       "nie wolno ci",
+       "zakaz"
+      ],
+      [
+       "*you don't have to*",
+       "nie musisz",
+       "nie trzeba, ale można"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "W słowie *mustn't* pierwszego *t* się nie wymawia: (MAsnt)."
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pay → *paid*",
+       "płacić"
+      ],
+      [
+       "wait",
+       "czekać"
+      ],
+      [
+       "sleep",
+       "spać"
+      ],
+      [
+       "swim",
+       "pływać"
+      ],
+      [
+       "true",
+       "prawdziwy"
+      ],
+      [
+       "something",
+       "coś"
+      ],
+      [
+       "so much",
+       "tak dużo, tyle"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nie wolno czy nie trzeba?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* i *have to* mają podobne znaczenie, ale w przeczeniu znaczą coś zupełnie innego. *mustn't* to „nie wolno”, a nie „nie musisz”:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You mustn't open this door.",
+       "Nie wolno ci otwierać tych drzwi."
+      ],
+      [
+       "You don't have to open the door.",
+       "Nie musisz otwierać drzwi. (ale możesz)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "O zakazie w rozmowie często mówi się też *can't*. W Wielkiej Brytanii „nie musisz” można powiedzieć także za pomocą *needn't*: *You needn't wait.* — Nie musisz czekać."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You can't swim here.",
+       "Tu nie wolno pływać."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wczoraj i jutro",
+   "b": [
+    {
+     "t": "text",
+     "s": "Słowo *must* nie ma czasu przeszłego. O przeszłości mówi się *had to*, o przyszłości *will have to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had to work yesterday.",
+       "Wczoraj musiałem pracować."
+      ],
+      [
+       "Did you have to pay?",
+       "Czy musiałeś zapłacić?"
+      ],
+      [
+       "You will have to wait.",
+       "Będziesz musiał poczekać."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "W pytaniu i przeczeniu *have to* wymaga *do, does* lub *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Does he have to go?",
+       "Czy on musi iść?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*should* — rada",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You should sleep more.",
+       "Powinieneś więcej spać."
+      ],
+      [
+       "You shouldn't eat so much sugar.",
+       "Nie powinieneś jeść tyle cukru."
+      ],
+      [
+       "Should I call him?",
+       "Czy powinienem do niego zadzwonić?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Musi być, nie może być",
+   "b": [
+    {
+     "t": "text",
+     "s": "Za pomocą *must* można też wyciągać wnioski, tak jak po polsku: „on musi być chory”, czyli na pewno jest. Przeciwieństwem jest wtedy *can't*, a nie *mustn't*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He must be sick.",
+       "On musi być chory. (na pewno jest)"
+      ],
+      [
+       "That can't be true.",
+       "To nie może być prawda."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Muszę iść do domu. (z *have to*)",
+       "I have to go home."
+      ],
+      [
+       "Nie wolno ci się tu bawić. (z *must*)",
+       "You must not play here."
+      ],
+      [
+       "Ona nie musi pracować. (z *have to*)",
+       "She does not have to work."
+      ],
+      [
+       "Wczoraj musieliśmy czekać.",
+       "We had to wait yesterday."
+      ],
+      [
+       "Powinieneś coś zjeść.",
+       "You should eat something."
+      ],
+      [
+       "Na pewno są w domu. (z *must*)",
+       "They must be at home."
+      ],
+      [
+       "Czy muszę przyjść? (z *have to*)",
+       "Do I have to come?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po stronie „Przeszłość”"
+}

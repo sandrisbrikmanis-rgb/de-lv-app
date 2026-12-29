@@ -1,0 +1,298 @@
+{
+ "id": "pageFalseFriends",
+ "title": "Zdradliwe wyrazy",
+ "subtitle": "actually, sympathetic, magazine",
+ "intro": "Niektóre angielskie wyrazy wyglądają znajomo, ale znaczą co innego. Tutaj są te, przy których łatwo o pomyłkę.",
+ "sections": [
+  {
+   "title": "Wyglądają znajomo",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*actually*",
+       "właściwie, w rzeczywistości",
+       "nie „aktualnie”"
+      ],
+      [
+       "*eventually*",
+       "w końcu, ostatecznie",
+       "nie „ewentualnie”"
+      ],
+      [
+       "*sympathetic*",
+       "współczujący, wyrozumiały",
+       "nie „sympatyczny”"
+      ],
+      [
+       "*magazine*",
+       "czasopismo",
+       "tak jak „magazyn” do czytania, ale nie „magazyn” na towary"
+      ],
+      [
+       "*fabric*",
+       "tkanina, materiał",
+       "nie „fabryka”"
+      ],
+      [
+       "*novel*",
+       "powieść",
+       "nie „nowela”"
+      ],
+      [
+       "*chef*",
+       "kucharz, szef kuchni",
+       "nie „szef” w biurze"
+      ],
+      [
+       "*gymnasium, gym*",
+       "sala gimnastyczna, siłownia",
+       "nie „gimnazjum”"
+      ],
+      [
+       "*physician*",
+       "lekarz (głównie w Ameryce)",
+       "nie „fizyk”"
+      ],
+      [
+       "*artist*",
+       "artysta, najczęściej plastyk",
+       "zwykle nie chodzi o aktora ani piosenkarza"
+      ],
+      [
+       "*accurate*",
+       "dokładny, precyzyjny",
+       "nie „akurat”"
+      ],
+      [
+       "*pathetic*",
+       "żałosny",
+       "nie „patetyczny”"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Actually, I don't like tea.",
+       "Właściwie nie lubię herbaty."
+      ],
+      [
+       "We eventually found the house.",
+       "W końcu znaleźliśmy ten dom."
+      ],
+      [
+       "She was very sympathetic when I was sick.",
+       "Kiedy byłem chory, była bardzo wyrozumiała."
+      ],
+      [
+       "I read it in a magazine.",
+       "Przeczytałem to w czasopiśmie."
+      ],
+      [
+       "This fabric is very soft.",
+       "Ta tkanina jest bardzo miękka."
+      ],
+      [
+       "The chef is making soup.",
+       "Kucharz gotuje zupę."
+      ],
+      [
+       "He is an artist; he paints pictures.",
+       "On jest artystą, maluje obrazy."
+      ],
+      [
+       "She has lived here for a decade.",
+       "Ona mieszka tu od dziesięciu lat."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "find → *found*",
+       "znajdować"
+      ],
+      [
+       "soft",
+       "miękki"
+      ],
+      [
+       "paint",
+       "malować"
+      ],
+      [
+       "tired",
+       "zmęczony"
+      ],
+      [
+       "need",
+       "potrzebować"
+      ],
+      [
+       "cake",
+       "ciasto, tort"
+      ],
+      [
+       "nice",
+       "miły, sympatyczny"
+      ],
+      [
+       "decade",
+       "dziesięciolecie, dekada"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jak więc to powiedzieć?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "aktualny",
+       "*current, topical*"
+      ],
+      [
+       "ewentualnie, być może",
+       "*possibly*"
+      ],
+      [
+       "sympatyczny",
+       "*nice, likeable*"
+      ],
+      [
+       "sklep",
+       "*shop* (w Ameryce też *store*)"
+      ],
+      [
+       "fabryka",
+       "*factory*"
+      ],
+      [
+       "nowela, opowiadanie",
+       "*short story*"
+      ],
+      [
+       "szef",
+       "*boss*"
+      ],
+      [
+       "gimnazjum, szkoła średnia",
+       "*grammar school, secondary school*"
+      ],
+      [
+       "fizyk",
+       "*physicist*"
+      ],
+      [
+       "garnitur, kostium (damski)",
+       "*suit*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in a factory.",
+       "Ona pracuje w fabryce."
+      ],
+      [
+       "My boss is very nice.",
+       "Mój szef jest bardzo sympatyczny."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Przepis, recepta, paragon, miliard",
+   "b": [
+    {
+     "t": "text",
+     "s": "*receipt* (rySI:T) przypomina polską „receptę”, ale to paragon. Przepis kulinarny i recepta od lekarza to po angielsku jeszcze inne słowa:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*recipe*",
+       "przepis (kulinarny)"
+      ],
+      [
+       "*prescription*",
+       "recepta (na lek)"
+      ],
+      [
+       "*receipt*",
+       "paragon, pokwitowanie"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I need a recipe for this cake.",
+       "Potrzebuję przepisu na to ciasto."
+      ],
+      [
+       "Can I have the receipt, please?",
+       "Czy mogę prosić o paragon?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Liczby też mylą: *billion* to miliard, a nie bilion."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Właściwie jestem zmęczony.",
+       "Actually, I am tired."
+      ],
+      [
+       "Mój szef jest chory.",
+       "My boss is sick."
+      ],
+      [
+       "On pracuje w fabryce.",
+       "He works in a factory."
+      ],
+      [
+       "Czytam powieść. (teraz)",
+       "I am reading a novel."
+      ],
+      [
+       "Ona jest bardzo sympatyczna. (z *nice*)",
+       "She is very nice."
+      ],
+      [
+       "Gdzie jest paragon?",
+       "Where is the receipt?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po lekcji 21"
+}

@@ -1,0 +1,285 @@
+{
+ "id": "pageArticles2",
+ "title": "Član: teži slučajevi",
+ "subtitle": "go to school, play the piano, in Latvia",
+ "intro": "Osnove znaš sa stranice „Članovi”. Ovdje su slučajevi u kojima je lako pogriješiti.",
+ "sections": [
+  {
+   "title": "Jedan, ovaj ili općenito?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Prvi se put nešto spominje s *a*, a dalje s *the* jer je tada već jasno o čemu je riječ:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is a dog in the garden. The dog is black.",
+       "U vrtu je pas. Pas je crn."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ako govoriš o svima općenito, upotrijebi množinu bez člana:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like dogs.",
+       "Volim pse. (sve, općenito)"
+      ],
+      [
+       "I like the dogs in this picture.",
+       "Sviđaju mi se psi na ovoj slici. (upravo ovi)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Isto vrijedi za riječi bez množine: *I like music. I like the music in this film.*"
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hospital",
+       "bolnica"
+      ],
+      [
+       "piano",
+       "klavir"
+      ],
+      [
+       "film",
+       "film"
+      ],
+      [
+       "same",
+       "isti"
+      ],
+      [
+       "sea",
+       "more"
+      ],
+      [
+       "the USA",
+       "SAD"
+      ],
+      [
+       "bus",
+       "autobus"
+      ],
+      [
+       "football",
+       "nogomet"
+      ],
+      [
+       "I am from",
+       "ja sam iz"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Škola, posao, krevet",
+   "b": [
+    {
+     "t": "text",
+     "s": "U ovim izrazima člana nema:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*go to school, be at school*",
+       "ići u školu, biti u školi"
+      ],
+      [
+       "*go to work, be at work*",
+       "ići na posao, biti na poslu"
+      ],
+      [
+       "*go to bed, be in bed*",
+       "ići spavati, biti u krevetu"
+      ],
+      [
+       "*at home, by bus, by car*",
+       "kod kuće, autobusom, automobilom"
+      ],
+      [
+       "*have breakfast, at night*",
+       "doručkovati, noću"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The children are at school.",
+       "Djeca su u školi. (uče)"
+      ],
+      [
+       "I am waiting in front of the school.",
+       "Čekam ispred škole. (riječ je o zgradi)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U britanskom je engleskom bolesnik *in hospital*, a u Americi *in the hospital*."
+    }
+   ]
+  },
+  {
+   "title": "S *the*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*play the piano*",
+       "svirati klavir",
+       "ali: *play football*"
+      ],
+      [
+       "*the sun, the moon*",
+       "sunce, mjesec",
+       "postoji samo jedno takvo"
+      ],
+      [
+       "*the first, the best, the same*",
+       "prvi, najbolji, isti"
+      ],
+      [
+       "*in the morning, in the evening*",
+       "ujutro, navečer",
+       "ali: *at night*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mary plays the piano very well.",
+       "Mary vrlo dobro svira klavir."
+      ],
+      [
+       "We go to the same school.",
+       "Idemo u istu školu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Države, rijeke, planine",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "bez člana",
+       "*Latvia, London, Lake Geneva, Mount Everest*",
+       "države, gradovi, jezera, pojedini vrhovi"
+      ],
+      [
+       "s *the*",
+       "*the USA, the UK, the Netherlands*",
+       "države u čijem su nazivu „države”, „kraljevstvo” ili množina"
+      ],
+      [
+       "s *the*",
+       "*the Thames, the Baltic Sea, the Alps*",
+       "rijeke, mora, planinski lanci"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in the USA.",
+       "Ona radi u SAD-u."
+      ],
+      [
+       "The Thames is a long river.",
+       "Temza je duga rijeka."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzvici",
+   "b": [
+    {
+     "t": "text",
+     "s": "Iza *what* ili *such* uz jednu brojivu imenicu treba *a* ili *an*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What a beautiful day!",
+       "Kako lijep dan!"
+      ],
+      [
+       "It was such a long film!",
+       "Bio je to tako dug film!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Djeca vole mačke. (općenito)",
+       "Children like cats."
+      ],
+      [
+       "Pas je u vrtu. (naš pas)",
+       "The dog is in the garden."
+      ],
+      [
+       "Anna je u školi. (uči)",
+       "Anna is at school."
+      ],
+      [
+       "On svira klavir. (zna svirati)",
+       "He plays the piano."
+      ],
+      [
+       "Ja sam iz Latvije.",
+       "I am from Latvia."
+      ],
+      [
+       "Živimo u istoj kući.",
+       "We live in the same house."
+      ],
+      [
+       "Kako velik pas!",
+       "What a big dog!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon 21. lekcije"
+}

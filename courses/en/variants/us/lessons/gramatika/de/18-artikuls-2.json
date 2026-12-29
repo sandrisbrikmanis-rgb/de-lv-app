@@ -1,0 +1,285 @@
+{
+ "id": "pageArticles2",
+ "title": "Artikel: die schwierigsten Fälle",
+ "subtitle": "go to school, play the piano, in Latvia",
+ "intro": "Die Grundlagen kennst du von der Seite „Artikel“. Hier sind Fälle, in denen man leicht Fehler macht.",
+ "sections": [
+  {
+   "title": "Einer, dieser oder allgemein?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Beim ersten Mal sagt man *a*, danach *the*, denn dann ist schon klar, wer oder was gemeint ist. Das ist wie bei „ein“ und „der“:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is a dog in the garden. The dog is black.",
+       "Im Garten ist ein Hund. Der Hund ist schwarz."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Wenn du über alle im Allgemeinen sprichst, nimm den Plural ohne Artikel:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like dogs.",
+       "Ich mag Hunde. (alle, allgemein)"
+      ],
+      [
+       "I like the dogs in this picture.",
+       "Ich mag die Hunde auf diesem Bild. (genau diese)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Genauso ist es bei Wörtern ohne Plural: *I like music. I like the music in this movie.*"
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hospital",
+       "das Krankenhaus"
+      ],
+      [
+       "piano",
+       "das Klavier"
+      ],
+      [
+       "movie",
+       "der Film"
+      ],
+      [
+       "same",
+       "derselbe, dieselbe, dasselbe"
+      ],
+      [
+       "sea",
+       "das Meer"
+      ],
+      [
+       "the USA",
+       "die USA"
+      ],
+      [
+       "bus",
+       "der Bus"
+      ],
+      [
+       "soccer",
+       "der Fußball"
+      ],
+      [
+       "I am from",
+       "ich komme aus"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Schule, Arbeit, Bett",
+   "b": [
+    {
+     "t": "text",
+     "s": "In diesen Wendungen steht kein Artikel, auch wenn im Deutschen oft einer steckt („zur Schule“, „ins Bett“):"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*go to school, be at school*",
+       "zur Schule gehen, in der Schule sein"
+      ],
+      [
+       "*go to work, be at work*",
+       "zur Arbeit gehen, bei der Arbeit sein"
+      ],
+      [
+       "*go to bed, be in bed*",
+       "ins Bett gehen, im Bett sein"
+      ],
+      [
+       "*at home, by bus, by car*",
+       "zu Hause, mit dem Bus, mit dem Auto"
+      ],
+      [
+       "*have breakfast, at night*",
+       "frühstücken, in der Nacht"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The children are at school.",
+       "Die Kinder sind in der Schule. (sie haben Unterricht)"
+      ],
+      [
+       "I am waiting in front of the school.",
+       "Ich warte vor der Schule. (gemeint ist das Gebäude)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Im britischen Englisch ist ein Patient *in hospital*, in den USA *in the hospital*."
+    }
+   ]
+  },
+  {
+   "title": "Mit *the*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*play the piano*",
+       "Klavier spielen",
+       "aber: *play soccer*"
+      ],
+      [
+       "*the sun, the moon*",
+       "die Sonne, der Mond",
+       "das gibt es nur einmal"
+      ],
+      [
+       "*the first, the best, the same*",
+       "der erste, der beste, derselbe"
+      ],
+      [
+       "*in the morning, in the evening*",
+       "am Morgen, am Abend",
+       "aber: *at night*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mary plays the piano very well.",
+       "Mary spielt sehr gut Klavier."
+      ],
+      [
+       "We go to the same school.",
+       "Wir gehen in dieselbe Schule."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Länder, Flüsse, Berge",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ohne Artikel",
+       "*Latvia, London, Lake Geneva, Mount Everest*",
+       "Länder (auch die Schweiz: *Switzerland*), Städte, Seen, einzelne Berge"
+      ],
+      [
+       "mit *the*",
+       "*the USA, the UK, the Netherlands*",
+       "Länder mit „Staaten“, „Königreich“ oder einem Plural im Namen"
+      ],
+      [
+       "mit *the*",
+       "*the Thames, the Baltic Sea, the Alps*",
+       "Flüsse, Meere, Gebirge"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in the USA.",
+       "Sie arbeitet in den USA."
+      ],
+      [
+       "The Thames is a long river.",
+       "Die Themse ist ein langer Fluss."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ausrufe",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nach *what* oder *such* braucht ein einzelnes zählbares Nomen *a* oder *an*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What a beautiful day!",
+       "Was für ein schöner Tag!"
+      ],
+      [
+       "It was such a long movie!",
+       "Es war so ein langer Film!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kinder mögen Katzen. (allgemein)",
+       "Children like cats."
+      ],
+      [
+       "Der Hund ist im Garten.",
+       "The dog is in the garden."
+      ],
+      [
+       "Anna ist in der Schule. (sie hat Unterricht)",
+       "Anna is at school."
+      ],
+      [
+       "Er spielt Klavier. (er kann es)",
+       "He plays the piano."
+      ],
+      [
+       "Ich komme aus Lettland. (mit *I am*)",
+       "I am from Latvia."
+      ],
+      [
+       "Wir wohnen in demselben Haus.",
+       "We live in the same house."
+      ],
+      [
+       "Was für ein großer Hund!",
+       "What a big dog!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach Lektion 21"
+}

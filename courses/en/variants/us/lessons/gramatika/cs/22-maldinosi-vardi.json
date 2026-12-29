@@ -1,0 +1,298 @@
+{
+ "id": "pageFalseFriends",
+ "title": "Zrádná slova",
+ "subtitle": "actually, sympathetic, magazine",
+ "intro": "Některá anglická slova vypadají povědomě, ale znamenají něco jiného. Tady jsou ta, u kterých se snadno udělá chyba.",
+ "sections": [
+  {
+   "title": "Vypadají povědomě",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*actually*",
+       "vlastně, ve skutečnosti",
+       "ne „aktuálně“"
+      ],
+      [
+       "*eventually*",
+       "nakonec",
+       "ne „eventuálně“"
+      ],
+      [
+       "*sympathetic*",
+       "soucitný, chápavý",
+       "ne „sympatický“"
+      ],
+      [
+       "*magazine*",
+       "časopis",
+       "jako české „magazín“"
+      ],
+      [
+       "*fabric*",
+       "látka, textilie",
+       "ne „fabrika“"
+      ],
+      [
+       "*novel*",
+       "román",
+       "ne „novela“"
+      ],
+      [
+       "*chef*",
+       "kuchař, šéfkuchař",
+       "ne „šéf“"
+      ],
+      [
+       "*gymnasium, gym*",
+       "tělocvična, posilovna",
+       "ne „gymnázium“"
+      ],
+      [
+       "*physician*",
+       "lékař (hlavně v Americe)",
+       "ne „fyzik“"
+      ],
+      [
+       "*artist*",
+       "umělec, výtvarník",
+       "obvykle ne „artista“ z cirkusu"
+      ],
+      [
+       "*accurate*",
+       "přesný",
+       "ne „akurátní“ ve smyslu „pečlivý, pořádný“"
+      ],
+      [
+       "*pathetic*",
+       "ubohý, žalostný",
+       "ne „patetický“"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Actually, I don't like tea.",
+       "Vlastně nemám rád čaj."
+      ],
+      [
+       "We eventually found the house.",
+       "Nakonec jsme ten dům našli."
+      ],
+      [
+       "She was very sympathetic when I was sick.",
+       "Když jsem byl nemocný, měla pro mě velké pochopení."
+      ],
+      [
+       "I read it in a magazine.",
+       "Četl jsem to v časopise."
+      ],
+      [
+       "This fabric is very soft.",
+       "Tato látka je velmi měkká."
+      ],
+      [
+       "The chef is making soup.",
+       "Kuchař vaří polévku."
+      ],
+      [
+       "He is an artist; he paints pictures.",
+       "Je umělec, maluje obrazy."
+      ],
+      [
+       "She has lived here for a decade.",
+       "Bydlí tady už deset let."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "find → *found*",
+       "najít"
+      ],
+      [
+       "soft",
+       "měkký"
+      ],
+      [
+       "paint",
+       "malovat, natírat"
+      ],
+      [
+       "tired",
+       "unavený"
+      ],
+      [
+       "need",
+       "potřebovat"
+      ],
+      [
+       "cake",
+       "dort, koláč"
+      ],
+      [
+       "nice",
+       "milý, sympatický"
+      ],
+      [
+       "decade",
+       "desetiletí"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jak se to tedy řekne?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "aktuální",
+       "*current, topical*"
+      ],
+      [
+       "eventuálně, možná",
+       "*possibly*"
+      ],
+      [
+       "sympatický",
+       "*nice, likeable*"
+      ],
+      [
+       "obchod",
+       "*shop* (v Americe také *store*)"
+      ],
+      [
+       "fabrika, továrna",
+       "*factory*"
+      ],
+      [
+       "novela",
+       "*short story*"
+      ],
+      [
+       "šéf",
+       "*boss*"
+      ],
+      [
+       "gymnázium",
+       "*grammar school, secondary school*"
+      ],
+      [
+       "fyzik",
+       "*physicist*"
+      ],
+      [
+       "kostým (dámský), oblek",
+       "*suit*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in a factory.",
+       "Pracuje v továrně."
+      ],
+      [
+       "My boss is very nice.",
+       "Můj šéf je velmi sympatický."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Recept, účtenka, miliarda",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pro české „recept“ má angličtina dvě různá slova a *receipt* (riSÍT) není ani jedno z nich:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*recipe*",
+       "recept na jídlo"
+      ],
+      [
+       "*prescription*",
+       "recept na léky"
+      ],
+      [
+       "*receipt*",
+       "účtenka, stvrzenka"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I need a recipe for this cake.",
+       "Potřebuji recept na tento dort."
+      ],
+      [
+       "Can I have the receipt, please?",
+       "Mohl bych dostat účtenku, prosím?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Matou i čísla: *billion* je miliarda, ne bilion."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vlastně jsem unavený.",
+       "Actually, I am tired."
+      ],
+      [
+       "Můj šéf je nemocný.",
+       "My boss is sick."
+      ],
+      [
+       "On pracuje v továrně.",
+       "He works in a factory."
+      ],
+      [
+       "Čtu román. (teď)",
+       "I am reading a novel."
+      ],
+      [
+       "Ona je velmi sympatická. (s *nice*)",
+       "She is very nice."
+      ],
+      [
+       "Kde je účtenka?",
+       "Where is the receipt?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 21. lekci"
+}

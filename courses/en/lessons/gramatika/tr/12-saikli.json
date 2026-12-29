@@ -1,0 +1,267 @@
+{
+ "id": "pageConnectors",
+ "title": "Bağlaçlar",
+ "subtitle": "so, although, while, until, so that",
+ "intro": "*and, or, but* ve *because* kelimelerini zaten biliyorsun. Burada cümleleri birbirine bağlayan birkaç kelime daha var.",
+ "sections": [
+  {
+   "title": "Neden ve neye rağmen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*so*",
+       "bu yüzden"
+      ],
+      [
+       "*because of* + isim",
+       "yüzünden, -den dolayı"
+      ],
+      [
+       "*although*",
+       "-diği hâlde, -mesine rağmen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It was raining, so we stayed at home.",
+       "Yağmur yağıyordu, bu yüzden evde kaldık."
+      ],
+      [
+       "We stayed at home because of the rain.",
+       "Yağmur yüzünden evde kaldık."
+      ],
+      [
+       "Although it was raining, we went out.",
+       "Yağmur yağdığı hâlde dışarı çıktık."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "stay",
+       "kalmak"
+      ],
+      [
+       "wait",
+       "beklemek"
+      ],
+      [
+       "buy",
+       "satın almak"
+      ],
+      [
+       "wash",
+       "yıkamak"
+      ],
+      [
+       "understand",
+       "anlamak"
+      ],
+      [
+       "tired",
+       "yorgun"
+      ],
+      [
+       "sleep",
+       "uyumak"
+      ],
+      [
+       "tomorrow",
+       "yarın"
+      ],
+      [
+       "coffee",
+       "kahve"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ne zaman?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*while*",
+       "-ken",
+       "bu süre içinde"
+      ],
+      [
+       "*until*",
+       "-ene kadar, -e kadar",
+       "o ana kadar"
+      ],
+      [
+       "*as soon as*",
+       "-er -mez"
+      ],
+      [
+       "*before*",
+       "-meden önce"
+      ],
+      [
+       "*after*",
+       "-dikten sonra"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*while* ile *until* kelimelerini karıştırma: *while* “-ken”, *until* ise “-ene kadar” demektir:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait here while I buy the bread!",
+       "Ben ekmeği alırken burada bekle!"
+      ],
+      [
+       "Wait here until I come back!",
+       "Ben geri gelene kadar burada bekle!"
+      ],
+      [
+       "Call me as soon as you get home!",
+       "Eve varır varmaz beni ara!"
+      ],
+      [
+       "Wash your hands before you eat!",
+       "Yemekten önce ellerini yıka!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bu kelimelerden sonra gelecekten geniş zamanla, *will* olmadan söz edilir."
+    }
+   ]
+  },
+  {
+   "title": "-sin diye, -mesi için",
+   "b": [
+    {
+     "t": "text",
+     "s": "İşi yapan kişi başkaysa *so that* denir; ondan sonra çoğu zaman *can* veya *could* gelir. İşi yapan aynı kişiyse çoğu zaman *to* yeter: *I came to help you.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Speak slowly so that I can understand you!",
+       "Seni anlayabilmem için yavaş konuş!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hem … hem, ya … ya, ne … ne",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*both … and*",
+       "hem … hem"
+      ],
+      [
+       "*either … or*",
+       "ya … ya"
+      ],
+      [
+       "*neither … nor*",
+       "ne … ne"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Both Paul and Mary are coming.",
+       "Hem Paul hem Mary geliyor."
+      ],
+      [
+       "You can have either tea or coffee.",
+       "Ya çay ya kahve alabilirsin."
+      ],
+      [
+       "Neither Paul nor Mary came.",
+       "Ne Paul ne Mary geldi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*neither … nor*, Türkçedeki “ne … ne” gibi, olumsuzluğu zaten bildirir, bu yüzden ayrıca *not* gerekmez."
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "İngilizcede aynı cümlede *although* ve *but* birlikte kullanılmaz. *because* ve *so* da birlikte kullanılmaz. Biri yeter."
+    },
+    {
+     "t": "text",
+     "s": "Cümle *although, when, while* veya *because* ile başlıyorsa bölümler virgülle ayrılır. Bu kelime ortadaysa genellikle virgül konmaz."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Gelmedim, çünkü hastaydım.",
+       "I did not come because I was ill."
+      ],
+      [
+       "O (erkek) hastaydı, bu yüzden gelmedi.",
+       "He was ill, so he did not come."
+      ],
+      [
+       "O (kadın) yorgun olduğu hâlde çalıştı. (*although* başta)",
+       "Although she was tired, she worked."
+      ],
+      [
+       "Ben okurken çocuklar uyuyordu. (iki bölümde de *-ing*)",
+       "While I was reading, the children were sleeping."
+      ],
+      [
+       "Ben gelene kadar bekle!",
+       "Wait until I come!"
+      ],
+      [
+       "Dışarı çıkmadan önce kapıyı kapat!",
+       "Close the door before you go out!"
+      ],
+      [
+       "Ya bugün ya yarın gel!",
+       "Come either today or tomorrow!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "“O anda ne oluyordu, eskiden nasıldı” sayfasından sonra önerilir"
+}

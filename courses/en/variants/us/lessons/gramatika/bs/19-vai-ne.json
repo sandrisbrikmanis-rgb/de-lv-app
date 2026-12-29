@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "Zar ne? I ja!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "U bosanskom je dovoljno „zar ne?“ i „i ja“. U engleskom se u oba slučaja ponavlja pomoćna riječ iz prve rečenice.",
+ "sections": [
+  {
+   "title": "Koju riječ treba ponoviti?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "istu riječ"
+      ],
+      [
+       "*have* s trećim oblikom: *you have eaten*",
+       "*have* ili *has*"
+      ],
+      [
+       "običan prezent: *you live, you have a car*",
+       "*do* ili *does*"
+      ],
+      [
+       "obično prošlo vrijeme: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Danas je hladno, zar ne?"
+      ],
+      [
+       "You live here, don't you?",
+       "Ti živiš ovdje, zar ne?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "Paul je otišao kući, zar ne?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "umoran"
+      ],
+      [
+       "hungry",
+       "gladan"
+      ],
+      [
+       "tomorrow",
+       "sutra"
+      ],
+      [
+       "know",
+       "znati"
+      ],
+      [
+       "think",
+       "misliti"
+      ],
+      [
+       "hope",
+       "nadati se"
+      ],
+      [
+       "swim",
+       "plivati"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Zar ne?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ako je rečenica bez negacije, na kraju je negacija. Ako u rečenici ima negacije, na kraju je nema."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Ona zna plivati, zar ne?"
+      ],
+      [
+       "You aren't sick, are you?",
+       "Nisi bolestan, zar ne?"
+      ],
+      [
+       "They haven't come, have they?",
+       "Oni nisu došli, zar ne?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na kraju je uvijek zamjenica (*he, she, it* …), a ne ime *Paul*. Iza *I am* kaže se *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Ako se glas na kraju spušta, samo očekuješ potvrdu; ako se podiže, zaista pitaš."
+    }
+   ]
+  },
+  {
+   "title": "I ja, ni ja",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "I ja.",
+       "odgovor na rečenicu bez negacije"
+      ],
+      [
+       "*Neither … I.*",
+       "Ni ja.",
+       "odgovor na negaciju"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Umoran sam. – I ja."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Volim čaj. – I ja."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "Ne volim supu. – Ni ja."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "Mary je otišla kući, a i Paul."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jednostavnije se u razgovoru može reći *Me too* (i ja) i *Me neither* (ni ja)."
+    }
+   ]
+  },
+  {
+   "title": "Kratki odgovori",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "Jesi li jeo? – Jesam."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "Hoće li on doći? – Neće."
+      ],
+      [
+       "Is he sick? – I think so.",
+       "Je li on bolestan? – Mislim da jeste."
+      ],
+      [
+       "Is he sick? – I don't think so.",
+       "Je li on bolestan? – Mislim da nije."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "Pada li kiša? – Nadam se da ne pada."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Umoran si, zar ne?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Ona radi ovdje, zar ne?",
+       "She works here, doesn't she?"
+      ],
+      [
+       "Oni su došli, zar ne?",
+       "They came, didn't they?"
+      ],
+      [
+       "Ti ne možeš doći, zar ne?",
+       "You can't come, can you?"
+      ],
+      [
+       "Gladan sam. – I ja. (sa *so*)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "Ne znam. – Ni ja. (sa *neither*)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "Hoće li on doći? – Mislim da hoće.",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon stranica „Prošlost“ i „Budućnost“"
+}

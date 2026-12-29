@@ -1,0 +1,271 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Sloveso s předložkou",
+ "subtitle": "wait for, listen to, afraid of",
+ "intro": "Mnohá slovesa mají svou předložku a ta se často neshoduje s češtinou. Uč se je společně jako jeden výraz.",
+ "sections": [
+  {
+   "title": "Nejčastější slovesa",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*wait for*",
+       "čekat (na)"
+      ],
+      [
+       "*listen to*",
+       "poslouchat (co)"
+      ],
+      [
+       "*look at*",
+       "dívat se (na)"
+      ],
+      [
+       "*look for*",
+       "hledat (co)"
+      ],
+      [
+       "*look after*",
+       "hlídat (koho), starat se (o)"
+      ],
+      [
+       "*ask for*",
+       "prosit, žádat (o)"
+      ],
+      [
+       "*talk to, talk about*",
+       "mluvit (s), mluvit (o)"
+      ],
+      [
+       "*think about*",
+       "přemýšlet (o)"
+      ],
+      [
+       "*laugh at*",
+       "smát se (komu, čemu)"
+      ],
+      [
+       "*pay for*",
+       "zaplatit (za)"
+      ],
+      [
+       "*depend on*",
+       "záviset, záležet (na)"
+      ],
+      [
+       "*belong to*",
+       "patřit (komu)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We are waiting for the bus.",
+       "Čekáme na autobus."
+      ],
+      [
+       "Listen to me!",
+       "Poslouchej mě!"
+      ],
+      [
+       "I am looking for my key.",
+       "Hledám svůj klíč."
+      ],
+      [
+       "Can you look after the children?",
+       "Můžeš pohlídat děti?"
+      ],
+      [
+       "It depends on the weather.",
+       "Záleží na počasí."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "bus",
+       "autobus"
+      ],
+      [
+       "weather",
+       "počasí"
+      ],
+      [
+       "music",
+       "hudba"
+      ],
+      [
+       "radio",
+       "rádio"
+      ],
+      [
+       "marry → *married*",
+       "oženit se (s), vdát se (za)"
+      ],
+      [
+       "doctor",
+       "lékař"
+      ],
+      [
+       "phone",
+       "telefon"
+      ],
+      [
+       "pay → *paid*",
+       "platit, zaplatit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Přídavná jména",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*afraid of*",
+       "bojí se (koho, čeho)"
+      ],
+      [
+       "*interested in*",
+       "zajímá se (o)"
+      ],
+      [
+       "*good at*",
+       "dobrý (v čem), jde mu (co)"
+      ],
+      [
+       "*proud of*",
+       "hrdý, pyšný (na)"
+      ],
+      [
+       "*angry with*",
+       "rozzlobený (na)"
+      ],
+      [
+       "*married to*",
+       "ženatý (s), vdaná (za)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am afraid of wolves.",
+       "Bojím se vlků."
+      ],
+      [
+       "Are you interested in music?",
+       "Zajímáš se o hudbu?"
+      ],
+      [
+       "She is angry with me.",
+       "Zlobí se na mě."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "V otázce zůstává předložka na konci",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What are you waiting for?",
+       "Na co čekáš?"
+      ],
+      [
+       "Who are you talking to?",
+       "S kým mluvíš?"
+      ],
+      [
+       "What does it depend on?",
+       "Na čem to závisí?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor: tady předložka není",
+   "b": [
+    {
+     "t": "text",
+     "s": "U těchto sloves anglicky předložka není: *answer* (odpovědět na), *marry* (oženit se s, vdát se za), *phone* (zavolat někomu), *enter* (vstoupit do)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Answer the question!",
+       "Odpověz na otázku!"
+      ],
+      [
+       "She married a doctor.",
+       "Vdala se za lékaře."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "O příjezdu nebo příchodu se říká *arrive at the station, arrive in London*, ne *arrive to*. Ale *go* a *come* se pojí s *to*; výjimkou je *go home, come home*."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Čekám na Annu.",
+       "I am waiting for Anna."
+      ],
+      [
+       "Co hledáš?",
+       "What are you looking for?"
+      ],
+      [
+       "Podívej se na mě!",
+       "Look at me!"
+      ],
+      [
+       "On poslouchá rádio. (teď)",
+       "He is listening to the radio."
+      ],
+      [
+       "Ona se bojí psů.",
+       "She is afraid of dogs."
+      ],
+      [
+       "Tento dům patří Paulovi.",
+       "This house belongs to Paul."
+      ],
+      [
+       "Oni se nám smějí. (teď)",
+       "They are laughing at us."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 21. lekci"
+}

@@ -1,0 +1,358 @@
+{
+ "id": "pagePastMore",
+ "title": "Kaj se je takrat dogajalo in kako je bilo nekoč",
+ "subtitle": "I was reading, I used to live, he had gone",
+ "intro": "Za pripovedovanje samo *I went* ne zadostuje. Tukaj se boš naučil povedati, kaj se je takrat dogajalo, kako je bilo nekoč in kaj se je zgodilo že pred tem.",
+ "sections": [
+  {
+   "title": "Tri nove oblike",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I was reading*",
+       "(takrat) sem bral",
+       "dejanje je v tistem trenutku še trajalo"
+      ],
+      [
+       "*I used to live*",
+       "nekoč sem živel",
+       "tako je bilo prej, zdaj ni več"
+      ],
+      [
+       "*he had gone*",
+       "(že prej) je odšel",
+       "to se je zgodilo še pred drugim dogodkom"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when he came.",
+       "Bral sem, ko je prišel."
+      ],
+      [
+       "I used to live in London.",
+       "Nekoč sem živel v Londonu."
+      ],
+      [
+       "When I came home, he had already gone.",
+       "Ko sem prišel domov, je on že odšel."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "when",
+       "ko"
+      ],
+      [
+       "while",
+       "medtem ko"
+      ],
+      [
+       "before",
+       "prej, pred tem"
+      ],
+      [
+       "yesterday evening",
+       "sinoči, včeraj zvečer"
+      ],
+      [
+       "ring → *rang* → *rung*",
+       "zvoniti, pozvoniti"
+      ],
+      [
+       "fall → *fell* → *fallen*",
+       "pasti"
+      ],
+      [
+       "leave → *left* → *left*",
+       "oditi, odpeljati"
+      ],
+      [
+       "know → *knew* → *known*",
+       "vedeti, poznati"
+      ],
+      [
+       "hungry",
+       "lačen"
+      ],
+      [
+       "tired",
+       "utrujen"
+      ],
+      [
+       "sleep → *slept* → *slept*",
+       "spati"
+      ],
+      [
+       "train",
+       "vlak"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I was reading* — dejanje je trajalo",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vzemi *was* ali *were* in glagol z *-ing*. To je ista oblika kot *I am reading*, samo v pretekliku."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*be*",
+      "*read*",
+      "*play*"
+     ],
+     "rows": [
+      [
+       "I",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "he / she / it",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "we",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "they",
+       "were",
+       "reading",
+       "playing"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What were you doing yesterday evening?",
+       "Kaj si delal včeraj zvečer?"
+      ],
+      [
+       "It was raining and we were sitting at home.",
+       "Deževalo je in sedeli smo doma."
+      ],
+      [
+       "The children were not sleeping.",
+       "Otroci niso spali."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V eni povedi sta pogosto obe obliki: *I was reading* pokaže, kaj je trajalo, *he came* pa, kaj se je medtem zgodilo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The phone rang while we were eating.",
+       "Medtem ko smo jedli, je zazvonil telefon."
+      ],
+      [
+       "Paul was climbing a tree when he fell.",
+       "Paul je plezal na drevo, ko je padel."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pri glagolih *know, like, want* in pri *have* v pomenu „imeti“ oblike z *-ing* običajno ne uporabljamo:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I knew him well.",
+       "Dobro sem ga poznal."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I used to live* — nekoč, zdaj ne več",
+   "b": [
+    {
+     "t": "text",
+     "s": "Reci *used to* (ju:st tu) in osnovno obliko. S tem poveš, kako je bilo nekoč ali kaj se je takrat redno dogajalo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Grandmother used to sing in the evening.",
+       "Babica je nekoč ob večerih pela."
+      ],
+      [
+       "There used to be a mill here.",
+       "Nekoč je bil tukaj mlin."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Za *did* pišemo *use to*, brez *-d*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you use to play here?",
+       "Ali si se nekoč igral tukaj?"
+      ],
+      [
+       "I didn't use to like soup.",
+       "Nekoč mi juha ni teknila."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Za sedanjost takšne oblike ni. Za to, kar običajno počneš zdaj, reci *I usually read*."
+    }
+   ]
+  },
+  {
+   "title": "*he had gone* — še prej",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vzemi *had* in tretjo obliko; enaka je za vse osebe. To obliko potrebuješ, če pripoveduješ o preteklosti in hočeš pokazati, da se je nekaj zgodilo že pred tem. V slovenščini običajno zadostuje preteklik z besedo „že“ ali „prej“. Na kratko rečemo *I'd, he'd*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The train had already left when we came to the station.",
+       "Ko smo prišli na postajo, je vlak že odpeljal."
+      ],
+      [
+       "I was hungry because I had not eaten.",
+       "Bil sem lačen, ker prej nisem jedel."
+      ],
+      [
+       "She had never seen a wolf before.",
+       "Prej še nikoli ni videla volka."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Če dogodke pripoveduješ po vrsti, zadostuje navadni preteklik:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He opened the door, went in and sat down.",
+       "Odprl je vrata, šel noter in se usedel."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "V slovenščini to pogosto pokaže izbira glagola: „bral sem“ (takrat je še trajalo) ali „prebral sem“ (končano). V angleščini moraš izbrati obliko:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when you called.",
+       "Bral sem, ko si poklical."
+      ],
+      [
+       "I read that book last year.",
+       "Tisto knjigo sem prebral lani."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Preteklo obliko *read* pišemo enako kot osnovno, izgovorimo pa jo (red)."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kaj si delal, ko sem prišel? (takrat)",
+       "What were you doing when I came?"
+      ],
+      [
+       "Jedli smo, ko je prišla Anna. (takrat)",
+       "We were eating when Anna came."
+      ],
+      [
+       "Mary ni spala, brala je. (takrat)",
+       "Mary was not sleeping; she was reading."
+      ],
+      [
+       "Nekoč sem imel psa. (z *used to*)",
+       "I used to have a dog."
+      ],
+      [
+       "Nekoč je Paul živel tukaj. (z *used to*)",
+       "Paul used to live here."
+      ],
+      [
+       "Bil sem utrujen, ker prej nisem spal.",
+       "I was tired because I had not slept."
+      ],
+      [
+       "Oni so takrat že odšli. (z *go*)",
+       "They had already gone."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po strani „Preteklost“"
+}

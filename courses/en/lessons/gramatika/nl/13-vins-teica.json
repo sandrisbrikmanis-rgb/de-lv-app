@@ -1,0 +1,240 @@
+{
+ "id": "pageReported",
+ "title": "Hij zei dat …",
+ "subtitle": "he said he was ill, she asked where I lived",
+ "intro": "Als je iemands woorden navertelt, kun je in het Nederlands vaak kiezen: ‘hij zei dat hij ziek is’ of ‘ziek was’. In het Engels gaat de tijd na *said* meestal een stap terug: *he said he was ill*.",
+ "sections": [
+  {
+   "title": "Een stap terug",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*am, is* → *was*, *are* → *were*",
+       "ben, bent, is, zijn"
+      ],
+      [
+       "*live* → *lived*",
+       "woont"
+      ],
+      [
+       "*went, have gone* → *had gone*",
+       "ging, is gegaan"
+      ],
+      [
+       "*will* → *would*",
+       "zal"
+      ],
+      [
+       "*can* → *could*",
+       "kan"
+      ],
+      [
+       "*must, have to* → *had to*",
+       "moet"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He said that he was ill.",
+       "Hij zei dat hij ziek was."
+      ],
+      [
+       "She said she would come.",
+       "Ze zei dat ze zou komen."
+      ],
+      [
+       "Paul said he couldn't swim.",
+       "Paul zei dat hij niet kon zwemmen."
+      ],
+      [
+       "They said they had seen a wolf.",
+       "Ze zeiden dat ze een wolf hadden gezien."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Het woord *that* (dat) mag je weglaten. Er komt geen komma voor."
+    },
+    {
+     "t": "text",
+     "s": "Ook de persoon en de woorden voor tijd veranderen: *I* → *he* of *she*, *tomorrow* → *the next day*, *yesterday* → *the day before*."
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "vertellen, zeggen (tegen iemand)"
+      ],
+      [
+       "swim",
+       "zwemmen"
+      ],
+      [
+       "tired",
+       "moe"
+      ],
+      [
+       "hungry",
+       "hongerig"
+      ],
+      [
+       "know",
+       "weten"
+      ],
+      [
+       "station",
+       "station"
+      ],
+      [
+       "happy",
+       "blij, gelukkig"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wanneer de tijd niet verandert",
+   "b": [
+    {
+     "t": "text",
+     "s": "Staat er aan het begin een tegenwoordige tijd, dan blijft alles zoals het was. Ook na *said* hoef je de tijd niet te veranderen als het nog steeds zo is:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He says he is ill.",
+       "Hij zegt dat hij ziek is."
+      ],
+      [
+       "She said she lives in London.",
+       "Ze zei dat ze in Londen woont. (nu nog steeds)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*say* of *tell*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Na *tell* zeg je meteen tegen wie. Na *say* noem je de persoon niet, of je zet er *to* voor."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me that he was tired.",
+       "Hij vertelde me dat hij moe was."
+      ],
+      [
+       "What did she say to you?",
+       "Wat zei ze tegen je?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ze vroeg waar …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vertel je een vraag na, dan is de woordvolgorde die van een gewone Engelse zin: eerst het onderwerp, dan meteen het werkwoord. *do, does, did* heb je niet nodig. ‘Of’ is hier *if*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She asked where I lived.",
+       "Ze vroeg waar ik woonde."
+      ],
+      [
+       "He asked if I was hungry.",
+       "Hij vroeg of ik honger had."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Zo gaat het ook in een beleefde vraag en na *I don't know*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Do you know where the station is?",
+       "Weet u waar het station is?"
+      ],
+      [
+       "I don't know what he wants.",
+       "Ik weet niet wat hij wil."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas op",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vertel je een verzoek of een opdracht na, dan zeg je *ask* of *tell* en *to*: *He told me to wait.* — Hij zei dat ik moest wachten."
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ze zei dat ze blij was.",
+       "She said that she was happy."
+      ],
+      [
+       "Hij zei dat hij zou helpen.",
+       "He said that he would help."
+      ],
+      [
+       "Ik zei tegen hem dat ik geen tijd had. (met *tell* en *no*)",
+       "I told him that I had no time."
+      ],
+      [
+       "Mary zegt dat ze ziek is.",
+       "Mary says that she is ill."
+      ],
+      [
+       "Ze vroeg waar Paul was.",
+       "She asked where Paul was."
+      ],
+      [
+       "Hij vroeg of ik kon zingen.",
+       "He asked if I could sing."
+      ],
+      [
+       "Weet je waar hij woont?",
+       "Do you know where he lives?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na de pagina’s ‘De verleden tijd’ en ‘Wat er toen gebeurde en hoe het vroeger was’"
+}

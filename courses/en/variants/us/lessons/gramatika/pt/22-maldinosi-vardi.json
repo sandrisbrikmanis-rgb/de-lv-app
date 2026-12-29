@@ -1,0 +1,298 @@
+{
+ "id": "pageFalseFriends",
+ "title": "Palavras enganadoras",
+ "subtitle": "actually, sympathetic, magazine",
+ "intro": "Algumas palavras inglesas parecem conhecidas, mas significam outra coisa. Aqui estão aquelas em que é fácil errar.",
+ "sections": [
+  {
+   "title": "Parecem conhecidas",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*actually*",
+       "na verdade",
+       "não é «atualmente»"
+      ],
+      [
+       "*eventually*",
+       "por fim, finalmente",
+       "não é «eventualmente»"
+      ],
+      [
+       "*sympathetic*",
+       "compreensivo, solidário",
+       "não é «simpático»"
+      ],
+      [
+       "*magazine*",
+       "a revista",
+       "em português também se diz «magazine»"
+      ],
+      [
+       "*fabric*",
+       "o tecido",
+       "não é «fábrica»"
+      ],
+      [
+       "*novel*",
+       "o romance",
+       "não é «novela»"
+      ],
+      [
+       "*chef*",
+       "o chefe de cozinha",
+       "não é um «chefe» qualquer"
+      ],
+      [
+       "*gymnasium, gym*",
+       "o ginásio",
+       "tal como «ginásio» em português"
+      ],
+      [
+       "*physician*",
+       "o médico (sobretudo nos EUA)",
+       "não é «físico»"
+      ],
+      [
+       "*artist*",
+       "o artista",
+       "sobretudo quem pinta ou desenha"
+      ],
+      [
+       "*accurate*",
+       "exato, preciso",
+       "o contrário é *inaccurate*"
+      ],
+      [
+       "*pathetic*",
+       "lamentável, deplorável",
+       "normalmente não é «comovente»"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Actually, I don't like tea.",
+       "Na verdade, não gosto de chá."
+      ],
+      [
+       "We eventually found the house.",
+       "Por fim, encontrámos a casa."
+      ],
+      [
+       "She was very sympathetic when I was sick.",
+       "Ela foi muito compreensiva quando estive doente."
+      ],
+      [
+       "I read it in a magazine.",
+       "Li isso numa revista."
+      ],
+      [
+       "This fabric is very soft.",
+       "Este tecido é muito macio."
+      ],
+      [
+       "The chef is making soup.",
+       "O chefe de cozinha está a fazer sopa."
+      ],
+      [
+       "He is an artist; he paints pictures.",
+       "Ele é artista, pinta quadros."
+      ],
+      [
+       "She has lived here for a decade.",
+       "Ela vive aqui há uma década."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palavras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "find → *found*",
+       "encontrar"
+      ],
+      [
+       "soft",
+       "macio, mole"
+      ],
+      [
+       "paint",
+       "pintar"
+      ],
+      [
+       "tired",
+       "cansado"
+      ],
+      [
+       "need",
+       "precisar de"
+      ],
+      [
+       "cake",
+       "o bolo"
+      ],
+      [
+       "nice",
+       "simpático, agradável"
+      ],
+      [
+       "decade",
+       "a década"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Então como se diz?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "atual",
+       "*current, topical*"
+      ],
+      [
+       "eventualmente, possivelmente",
+       "*possibly*"
+      ],
+      [
+       "simpático",
+       "*nice, likeable*"
+      ],
+      [
+       "a loja",
+       "*shop* (nos EUA também *store*)"
+      ],
+      [
+       "a fábrica",
+       "*factory*"
+      ],
+      [
+       "o conto",
+       "*short story*"
+      ],
+      [
+       "o chefe",
+       "*boss*"
+      ],
+      [
+       "a escola secundária",
+       "*grammar school, secondary school*"
+      ],
+      [
+       "o físico",
+       "*physicist*"
+      ],
+      [
+       "o fato (casaco e calças)",
+       "*suit*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in a factory.",
+       "Ela trabalha numa fábrica."
+      ],
+      [
+       "My boss is very nice.",
+       "O meu chefe é muito simpático."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Receita, recibo, mil milhões",
+   "b": [
+    {
+     "t": "text",
+     "s": "«Receita» são em inglês duas palavras diferentes, e *receipt* (riSSI:T) não é nenhuma delas:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*recipe*",
+       "a receita de cozinha"
+      ],
+      [
+       "*prescription*",
+       "a receita médica"
+      ],
+      [
+       "*receipt*",
+       "o recibo, o talão"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I need a recipe for this cake.",
+       "Preciso de uma receita para este bolo."
+      ],
+      [
+       "Can I have the receipt, please?",
+       "Pode dar-me o recibo, por favor?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Os números também enganam: *billion* são mil milhões (1 000 000 000), e não um bilião."
+    }
+   ]
+  },
+  {
+   "title": "Traduz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Na verdade, estou cansado.",
+       "Actually, I am tired."
+      ],
+      [
+       "O meu chefe está doente.",
+       "My boss is sick."
+      ],
+      [
+       "Ele trabalha numa fábrica.",
+       "He works in a factory."
+      ],
+      [
+       "Estou a ler um romance.",
+       "I am reading a novel."
+      ],
+      [
+       "Ela é muito simpática. (com *nice*)",
+       "She is very nice."
+      ],
+      [
+       "Onde está o recibo?",
+       "Where is the receipt?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado depois da lição 21"
+}

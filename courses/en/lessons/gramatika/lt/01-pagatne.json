@@ -1,0 +1,557 @@
+{
+ "id": "pagePast",
+ "title": "Būtasis laikas",
+ "subtitle": "I went, I have gone",
+ "intro": "Angliškai apie praeitį dažniausiai kalbama dviem formomis: *I went* ir *I have gone*. Lietuviškai dažnai pakanka vienos: „nuėjau“.",
+ "sections": [
+  {
+   "title": "Dvi būtojo laiko formos",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I ate*",
+       "valgiau, suvalgiau",
+       "įvyko ir baigėsi: vakar, pirmadienį, praėjusiais metais"
+      ],
+      [
+       "*I have eaten*",
+       "esu valgęs; (jau) suvalgiau",
+       "svarbus rezultatas dabar arba tai, ar kas nors gyvenime yra buvę; kada tai įvyko, nesakoma"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I ate two apples yesterday.",
+       "Vakar aš suvalgiau du obuolius."
+      ],
+      [
+       "I have eaten your apple.",
+       "Aš suvalgiau tavo obuolį. (jo nebėra)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "yesterday",
+       "vakar"
+      ],
+      [
+       "on Monday",
+       "pirmadienį"
+      ],
+      [
+       "last year",
+       "praėjusiais metais"
+      ],
+      [
+       "ago",
+       "prieš (*two days ago* — prieš dvi dienas)"
+      ],
+      [
+       "already",
+       "jau"
+      ],
+      [
+       "yet",
+       "jau (klausime), dar (neiginyje)"
+      ],
+      [
+       "just",
+       "ką tik"
+      ],
+      [
+       "ever",
+       "kada nors"
+      ],
+      [
+       "never",
+       "niekada"
+      ],
+      [
+       "lose",
+       "pamesti"
+      ],
+      [
+       "homework",
+       "namų darbai"
+      ],
+      [
+       "for ten years",
+       "dešimt metų (tiek laiko)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I worked* — pridedama *-ed*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Daugumai veiksmažodžių būtajame laike pridedama *-ed*. Forma viena visiems asmenims."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "work → *worked*",
+       "dirbti"
+      ],
+      [
+       "dance → *danced*",
+       "šokti; *-e* gale jau yra, pridedama tik *-d*"
+      ],
+      [
+       "study → *studied*",
+       "mokytis; priebalsis + *-y* virsta *-ied*"
+      ],
+      [
+       "play → *played*",
+       "žaisti; prieš *-y* yra balsis, todėl niekas nesikeičia"
+      ],
+      [
+       "chop → *chopped*",
+       "kapoti, skaldyti; trumpo žodžio galinis priebalsis dažnai rašomas dukart"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tariama *worked* (we:kt), *played* (pleid). Tik po *t* ir *d* girdėti dar vienas skiemuo: *wanted* (WONtid)."
+    }
+   ]
+  },
+  {
+   "title": "*I went* — netaisyklingieji",
+   "b": [
+    {
+     "t": "text",
+     "s": "Daugelis dažnai vartojamų veiksmažodžių turi savą būtojo laiko formą. Iš karto mokykis trijų formų: pagrindinės formos, būtojo laiko formos ir trečiosios formos, kuri vartojama kartu su *have*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "be → *was / were* → *been*",
+       "būti"
+      ],
+      [
+       "go → *went* → *gone*",
+       "eiti, važiuoti"
+      ],
+      [
+       "come → *came* → *come*",
+       "ateiti"
+      ],
+      [
+       "see → *saw* → *seen*",
+       "matyti"
+      ],
+      [
+       "eat → *ate* → *eaten*",
+       "valgyti"
+      ],
+      [
+       "take → *took* → *taken*",
+       "imti"
+      ],
+      [
+       "give → *gave* → *given*",
+       "duoti"
+      ],
+      [
+       "write → *wrote* → *written*",
+       "rašyti"
+      ],
+      [
+       "do → *did* → *done*",
+       "daryti"
+      ],
+      [
+       "have → *had* → *had*",
+       "turėti"
+      ],
+      [
+       "say → *said* → *said*",
+       "sakyti"
+      ],
+      [
+       "buy → *bought* → *bought*",
+       "pirkti"
+      ],
+      [
+       "lose → *lost* → *lost*",
+       "pamesti"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tariama kitaip, nei rašoma: *said* (sed), *ate* (et), *saw* (so:), *bought* (bo:t), *done* (dan), *gone* (gon), *was* (woz), *were* (we:)."
+    },
+    {
+     "t": "text",
+     "s": "Čia irgi būtojo laiko forma viena visiems asmenims. Išimtis yra tik *be* (būti): jis turi dvi formas, *was* ir *were*. Trečioji forma yra *been*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*work*",
+      "*go*",
+      "*be*"
+     ],
+     "rows": [
+      [
+       "I",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "he / she / it",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "we",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "they",
+       "worked",
+       "went",
+       "were"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Anna bought bread and milk on Monday.",
+       "Pirmadienį Anna nupirko duonos ir pieno."
+      ],
+      [
+       "The boy opened the door and went out.",
+       "Berniukas atidarė duris ir išėjo į lauką."
+      ],
+      [
+       "Grandfather had a dog.",
+       "Senelis turėjo šunį."
+      ],
+      [
+       "We were at school yesterday.",
+       "Vakar mes buvome mokykloje."
+      ],
+      [
+       "There was a wolf in the forest.",
+       "Miške buvo vilkas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Klausimas ir neigimas su *did*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Esamajame laike klausiama su *do* arba *does*, būtajame laike visiems asmenims — su *did*. *did* jau rodo būtąjį laiką, todėl veiksmažodis lieka pagrindinės formos: *Did you go?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you see my brother?",
+       "Ar tu matei mano brolį?"
+      ],
+      [
+       "What did he do yesterday?",
+       "Ką jis vakar veikė?"
+      ],
+      [
+       "I did not go to school on Monday.",
+       "Pirmadienį aš nėjau į mokyklą."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pokalbyje *did not* sakoma trumpai: *didn't*. Taip pat *was not* — *wasn't*, *were not* — *weren't*. Jei *who* reiškia „kas?“, *did* nereikia: *Who opened the window?* — Kas atidarė langą?"
+    },
+    {
+     "t": "text",
+     "s": "Su *was* ir *were* irgi nereikia *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Was Mary at home?",
+       "Ar Mary buvo namie?"
+      ],
+      [
+       "The children were not in the garden.",
+       "Vaikai nebuvo sode."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have eaten* — esu valgęs, jau suvalgiau",
+   "b": [
+    {
+     "t": "text",
+     "s": "Imk *have* (po *he, she, it* — *has*) ir trečiąją formą. Taisyklingųjų veiksmažodžių trečioji forma tokia pati kaip būtojo laiko: *worked*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*have*",
+      "*work*",
+      "*eat*"
+     ],
+     "rows": [
+      [
+       "I",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "he / she / it",
+       "has",
+       "worked",
+       "eaten"
+      ],
+      [
+       "we",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "they",
+       "have",
+       "worked",
+       "eaten"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Klausime *have* atsistoja į priekį, neigiant pridedama *not*. Pokalbyje sakoma trumpai: *I've, he's, haven't, hasn't*."
+    },
+    {
+     "t": "text",
+     "s": "*already, just, never* ir *ever* paprastai stovi prieš trečiąją formą, o *yet* — sakinio gale."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you written the letter?",
+       "Ar tu parašei laišką?"
+      ],
+      [
+       "He has already gone home.",
+       "Jis jau išėjo namo."
+      ],
+      [
+       "The children have not done their homework yet.",
+       "Vaikai dar nepadarė namų darbų."
+      ],
+      [
+       "I have never seen a wolf.",
+       "Aš niekada nesu matęs vilko."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Atkreipk dėmesį į du panašius sakinius:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paul has gone to London.",
+       "Paulas išvažiavo į Londoną. (jo čia nėra)"
+      ],
+      [
+       "Paul has been to London.",
+       "Paulas yra buvęs Londone. (ir jau grįžo)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kurią formą pasirinkti?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei pasakai arba klausi, kada tai įvyko (*yesterday, on Monday, last year, two days ago, when?*), sakyk *I went*. Su šiais žodžiais *I have gone* nevartojama."
+    },
+    {
+     "t": "text",
+     "s": "*I went* sakyk ir tada, kai pasakoji, kas tuomet įvyko arba kaip buvo, o laikas aiškus iš pasakojimo: *The boy opened the door and went out.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lost my key yesterday.",
+       "Vakar aš pamečiau raktą."
+      ],
+      [
+       "I have lost my key.",
+       "Aš pamečiau raktą. (jo vis dar nėra)"
+      ],
+      [
+       "When did you see him?",
+       "Kada tu jį matei?"
+      ],
+      [
+       "Have you ever seen him?",
+       "Ar tu kada nors esi jį matęs?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Su *just, already* ir *yet* britų anglų kalboje paprastai vartojama *have*, Amerikoje dažnai sakoma ir be jo:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have just seen Paul.",
+       "Aš ką tik mačiau Paulą. (taip paprastai sakoma Didžiojoje Britanijoje)"
+      ],
+      [
+       "I just saw Paul.",
+       "Aš ką tik mačiau Paulą. (taip dažnai sakoma Amerikoje)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lietuviškai galima pasakyti „praėjusiais metais esu buvęs Londone“. Angliškai metai jau pasako, kada, todėl *have* nevartojama:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was in London last year.",
+       "Praėjusiais metais aš buvau Londone."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jei kas nors prasidėjo anksčiau ir tebesitęsia dabar, lietuviškai vartojamas esamasis laikas, o angliškai — *have* ir trečioji forma. Apie tai bus atskiras puslapis."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have lived here for ten years.",
+       "Aš čia gyvenu jau dešimt metų."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vakar aš nupirkau knygą.",
+       "I bought a book yesterday."
+      ],
+      [
+       "Ar tu vakar dirbai?",
+       "Did you work yesterday?"
+      ],
+      [
+       "Pirmadienį ji neatėjo į mokyklą.",
+       "She did not come to school on Monday."
+      ],
+      [
+       "Kur tu buvai vakar?",
+       "Where were you yesterday?"
+      ],
+      [
+       "Mes matėme vilką prieš dvi dienas.",
+       "We saw a wolf two days ago."
+      ],
+      [
+       "Aš niekada nesu buvęs Londone.",
+       "I have never been to London."
+      ],
+      [
+       "Paulas jau parašė šį laišką.",
+       "Paul has already written this letter."
+      ],
+      [
+       "Ar vaikai jau pavalgė? (su *yet*)",
+       "Have the children eaten yet?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 21 pamokos"
+}

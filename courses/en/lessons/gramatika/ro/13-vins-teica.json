@@ -1,0 +1,240 @@
+{
+ "id": "pageReported",
+ "title": "El a spus că…",
+ "subtitle": "he said he was ill, she asked where I lived",
+ "intro": "Când redai cuvintele altcuiva, în română timpul nu se schimbă: el a spus că este bolnav. În engleză, după *said* timpul face de obicei un pas înapoi: *he said he was ill*.",
+ "sections": [
+  {
+   "title": "Un pas înapoi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*am, is* → *was*, *are* → *were*",
+       "este, sunt"
+      ],
+      [
+       "*live* → *lived*",
+       "locuiește"
+      ],
+      [
+       "*went, have gone* → *had gone*",
+       "a plecat"
+      ],
+      [
+       "*will* → *would*",
+       "(viitorul)"
+      ],
+      [
+       "*can* → *could*",
+       "poate, știe să"
+      ],
+      [
+       "*must, have to* → *had to*",
+       "trebuie"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He said that he was ill.",
+       "El a spus că este bolnav."
+      ],
+      [
+       "She said she would come.",
+       "Ea a spus că va veni."
+      ],
+      [
+       "Paul said he couldn't swim.",
+       "Paul a spus că nu știe să înoate."
+      ],
+      [
+       "They said they had seen a wolf.",
+       "Ei au spus că au văzut un lup."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Cuvântul *that* (că) se poate omite. Înaintea lui nu se pune virgulă."
+    },
+    {
+     "t": "text",
+     "s": "Se schimbă și persoana, și cuvintele de timp: *I* → *he* sau *she*, *tomorrow* → *the next day*, *yesterday* → *the day before*."
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "a spune (cuiva)"
+      ],
+      [
+       "swim",
+       "a înota"
+      ],
+      [
+       "tired",
+       "obosit"
+      ],
+      [
+       "hungry",
+       "flămând, înfometat"
+      ],
+      [
+       "know",
+       "a ști"
+      ],
+      [
+       "station",
+       "gară"
+      ],
+      [
+       "happy",
+       "bucuros, fericit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Când timpul nu se schimbă",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dacă la început este prezentul, totul rămâne cum era. Și după *said* timpul poate rămâne neschimbat, dacă lucrul este valabil și acum:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He says he is ill.",
+       "El spune că este bolnav."
+      ],
+      [
+       "She said she lives in London.",
+       "Ea a spus că locuiește la Londra. (și acum)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*say* sau *tell*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "După *tell* spui imediat cui. După *say* persoana nu se numește sau se adaugă cu *to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me that he was tired.",
+       "El mi-a spus că este obosit."
+      ],
+      [
+       "What did she say to you?",
+       "Ce ți-a spus ea?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ea a întrebat unde…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Într-o întrebare redată, ordinea cuvintelor este ca într-o propoziție obișnuită: *do, does, did* nu sunt necesare. „Dacă” este *if*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She asked where I lived.",
+       "Ea a întrebat unde locuiesc."
+      ],
+      [
+       "He asked if I was hungry.",
+       "El a întrebat dacă îmi este foame."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "La fel este într-o întrebare politicoasă și după *I don't know*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Do you know where the station is?",
+       "Știți unde este gara?"
+      ],
+      [
+       "I don't know what he wants.",
+       "Nu știu ce vrea el."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atenție",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dacă redai o rugăminte sau un ordin, spune *ask* sau *tell* și *to*: *He told me to wait.* — El mi-a spus să aștept."
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ea a spus că este fericită.",
+       "She said that she was happy."
+      ],
+      [
+       "El a spus că va ajuta.",
+       "He said that he would help."
+      ],
+      [
+       "Eu i-am spus lui că nu am timp. (cu *tell* și *no*)",
+       "I told him that I had no time."
+      ],
+      [
+       "Mary spune că este bolnavă.",
+       "Mary says that she is ill."
+      ],
+      [
+       "Ea a întrebat unde este Paul.",
+       "She asked where Paul was."
+      ],
+      [
+       "El a întrebat dacă știu să cânt.",
+       "He asked if I could sing."
+      ],
+      [
+       "Știi unde locuiește el?",
+       "Do you know where he lives?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după paginile „Trecutul” și „Ce se întâmpla atunci și cum era înainte”"
+}

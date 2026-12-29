@@ -1,0 +1,273 @@
+{
+ "id": "pageIngOrTo",
+ "title": "¿-ing o to?",
+ "subtitle": "I enjoy reading, I want to read",
+ "intro": "En español se dice «me gusta leer» y «quiero leer»: en los dos casos, con el infinitivo «leer». En inglés, el segundo verbo lleva *to* o *-ing*. Lo decide el primer verbo.",
+ "sections": [
+  {
+   "title": "Dos posibilidades",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want to read.",
+       "Quiero leer."
+      ],
+      [
+       "I enjoy reading.",
+       "Me gusta leer."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Hay que aprender qué pide cada verbo. Detrás de *can, must, should, will, would* no hay ni *to* ni *-ing*: *I can swim.*"
+    }
+   ]
+  },
+  {
+   "title": "Palabras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decide",
+       "decidir"
+      ],
+      [
+       "hope",
+       "esperar (tener esperanza)"
+      ],
+      [
+       "promise",
+       "prometer"
+      ],
+      [
+       "need",
+       "necesitar"
+      ],
+      [
+       "enjoy",
+       "disfrutar, gustar"
+      ],
+      [
+       "finish",
+       "terminar"
+      ],
+      [
+       "stop",
+       "dejar de; parar, pararse"
+      ],
+      [
+       "mind",
+       "importar, tener inconveniente"
+      ],
+      [
+       "remember",
+       "recordar, acordarse de"
+      ],
+      [
+       "forget",
+       "olvidar"
+      ],
+      [
+       "without",
+       "sin"
+      ],
+      [
+       "swim",
+       "nadar"
+      ],
+      [
+       "wait",
+       "esperar"
+      ],
+      [
+       "soon",
+       "pronto"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Con *to*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Con *to* se usan, por ejemplo, *want, would like, need, decide, hope, promise, learn*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We decided to stay at home.",
+       "Decidimos quedarnos en casa."
+      ],
+      [
+       "She promised to write.",
+       "Ella prometió escribir."
+      ],
+      [
+       "I hope to see you soon.",
+       "Espero verte pronto."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Con *-ing*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Con *-ing* se usan, por ejemplo, *enjoy, finish, stop* (dejar de), *mind, keep* (seguir, continuar)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you finished eating?",
+       "¿Has terminado de comer?"
+      ],
+      [
+       "Stop laughing!",
+       "¡Deja de reírte!"
+      ],
+      [
+       "Would you mind waiting?",
+       "¿Le importaría esperar? (literalmente: ¿tendría inconveniente en esperar?)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Detrás de *like, love, start* y *begin* valen las dos formas, y el significado es casi igual: *I like reading, I like to read.*"
+    }
+   ]
+  },
+  {
+   "title": "Detrás de preposición — *-ing*",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Thank you for helping me.",
+       "Gracias por ayudarme."
+      ],
+      [
+       "She is good at singing.",
+       "A ella se le da bien cantar."
+      ],
+      [
+       "He left without saying a word.",
+       "Él se fue sin decir ni una palabra."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "En la expresión *look forward to* (esperar con ilusión), *to* es una preposición; por eso, aquí también hace falta *-ing*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am looking forward to seeing you.",
+       "Tengo muchas ganas de verte."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Con la forma en *-ing* también se puede empezar una oración, donde en español usamos el infinitivo. Y con *go* sirve para hablar de nadar, ir de compras y otras cosas que se hacen en el tiempo libre:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Swimming is healthy.",
+       "Nadar es sano."
+      ],
+      [
+       "We went swimming yesterday.",
+       "Ayer fuimos a nadar."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuidado: cambia el significado",
+   "b": [
+    {
+     "t": "text",
+     "s": "Con *stop, remember* y *forget* valen las dos formas, pero el significado es distinto. La forma con *to* mira a lo que aún queda por hacer; *-ing*, a lo que ya ha ocurrido."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I stopped to read the letter.",
+       "Me paré a leer la carta."
+      ],
+      [
+       "I stopped reading the letter.",
+       "Dejé de leer la carta."
+      ],
+      [
+       "Remember to close the window!",
+       "¡Acuérdate de cerrar la ventana!"
+      ],
+      [
+       "I remember closing the window.",
+       "Recuerdo haber cerrado la ventana."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduce",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Quiero dormir.",
+       "I want to sleep."
+      ],
+      [
+       "Me gusta cantar. (con *enjoy*)",
+       "I enjoy singing."
+      ],
+      [
+       "Ella decidió venir.",
+       "She decided to come."
+      ],
+      [
+       "Él dejó de trabajar. (con *stop*)",
+       "He stopped working."
+      ],
+      [
+       "¡Gracias por venir!",
+       "Thank you for coming!"
+      ],
+      [
+       "¡No te olvides de escribir!",
+       "Do not forget to write!"
+      ],
+      [
+       "Nos vamos a nadar. (ahora; con *go* + *-ing*)",
+       "We are going swimming."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado después de la lección 21"
+}

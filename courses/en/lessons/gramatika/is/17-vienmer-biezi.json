@@ -1,0 +1,294 @@
+{
+ "id": "pageAdverbs",
+ "title": "Alltaf, oft, of, nógu",
+ "subtitle": "always, often, well, too, enough",
+ "intro": "Í íslensku stendur „alltaf“ yfirleitt á eftir sögninni: „hann kemur alltaf“. Í ensku standa slík orð oftast á undan sögninni.",
+ "sections": [
+  {
+   "title": "Hve oft?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*always*",
+       "alltaf"
+      ],
+      [
+       "*usually*",
+       "yfirleitt, venjulega"
+      ],
+      [
+       "*often*",
+       "oft"
+      ],
+      [
+       "*sometimes*",
+       "stundum"
+      ],
+      [
+       "*rarely*",
+       "sjaldan"
+      ],
+      [
+       "*never*",
+       "aldrei"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Þau standa á undan sögninni en á eftir *am, is, are, was, were*. Ef hjálparsögn er í setningunni (*can, have, will* …) standa þau á eftir henni."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He always comes late.",
+       "Hann kemur alltaf seint."
+      ],
+      [
+       "She is often tired.",
+       "Hún er oft þreytt."
+      ],
+      [
+       "I can never find my key.",
+       "Ég get aldrei fundið lykilinn minn."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Á eftir *never* er sögnin án *not*. *sometimes* og *usually* má líka hafa fremst í setningu:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sometimes I walk to school.",
+       "Stundum geng ég í skólann."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Lengri orðasambönd eru yfirleitt aftast í setningu:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We eat together twice a week.",
+       "Við borðum saman tvisvar í viku."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "late",
+       "seint"
+      ],
+      [
+       "tired",
+       "þreyttur"
+      ],
+      [
+       "find",
+       "finna"
+      ],
+      [
+       "walk",
+       "ganga"
+      ],
+      [
+       "twice a week",
+       "tvisvar í viku"
+      ],
+      [
+       "music",
+       "tónlist"
+      ],
+      [
+       "sound",
+       "hljóma"
+      ],
+      [
+       "wait",
+       "bíða"
+      ],
+      [
+       "happy",
+       "glaður, hamingjusamur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvernig gerir hann það?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Flest orð fá *-ly*, líkt og „-lega“ í íslensku: *slow* → *slowly*, *quick* → *quickly*, *happy* → *happily*. Nokkur þarf að læra:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "good → *well*",
+       "góður → vel"
+      ],
+      [
+       "fast → *fast*",
+       "hraður → hratt"
+      ],
+      [
+       "hard → *hard*",
+       "harður, erfiður → af kappi, mikið"
+      ],
+      [
+       "late → *late*",
+       "seinn → seint"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works hard.",
+       "Hún vinnur af kappi."
+      ],
+      [
+       "She hardly works.",
+       "Hún vinnur varla neitt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Eins og sést er *hardly* ekki „af kappi“ heldur „varla“."
+    },
+    {
+     "t": "text",
+     "s": "Á eftir *be, look* (líta út), *taste, sound* og *feel* (líða) þarf orðið án *-ly*. Í íslensku „bragðast“ matur „vel“ en í ensku er hann *good*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The soup tastes good.",
+       "Súpan bragðast vel."
+      ],
+      [
+       "You look tired.",
+       "Þú lítur þreytulega út."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ekki skilja sögnina frá andlaginu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ekkert er sett á milli sagnar og andlags; *very much* og *well* eru á eftir andlaginu:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like music very much.",
+       "Mér þykir mjög gaman að tónlist."
+      ],
+      [
+       "She speaks English well.",
+       "Hún talar ensku vel."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Of og nógu",
+   "b": [
+    {
+     "t": "text",
+     "s": "*too* (of) stendur á undan. *enough* (nógu, nóg) stendur á eftir lýsingarorði en á undan nafnorði."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The table is too big.",
+       "Borðið er of stórt."
+      ],
+      [
+       "The tea isn't warm enough.",
+       "Teið er ekki nógu heitt."
+      ],
+      [
+       "We have enough bread.",
+       "Við eigum nóg brauð."
+      ],
+      [
+       "He is too young to drive.",
+       "Hann er of ungur til að keyra bíl."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ekki rugla saman: *very big* er „mjög stór“, *too big* — „of stór“."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hún er alltaf glöð.",
+       "She is always happy."
+      ],
+      [
+       "Ég les oft á kvöldin.",
+       "I often read in the evenings."
+      ],
+      [
+       "Hann vinnur aldrei á mánudögum.",
+       "He never works on Mondays."
+      ],
+      [
+       "Hún syngur mjög vel.",
+       "She sings very well."
+      ],
+      [
+       "Þessi taska er of þung.",
+       "This bag is too heavy."
+      ],
+      [
+       "Er vatnið nógu hlýtt?",
+       "Is the water warm enough?"
+      ],
+      [
+       "Við höfum ekki nægan tíma. (með *not*)",
+       "We do not have enough time."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 21. kennslustund"
+}

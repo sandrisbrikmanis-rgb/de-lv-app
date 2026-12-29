@@ -1,0 +1,273 @@
+{
+ "id": "pageIngOrTo",
+ "title": "-ing, nebo to?",
+ "subtitle": "I enjoy reading, I want to read",
+ "intro": "Česky se říká „baví mě číst“ i „chci číst“: na obou místech je „číst“. V angličtině je druhé sloveso buď s *to*, nebo s *-ing*. Určuje to první slovo.",
+ "sections": [
+  {
+   "title": "Dvě možnosti",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want to read.",
+       "Chci číst."
+      ],
+      [
+       "I enjoy reading.",
+       "Baví mě číst."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Které slovo vyžaduje co, je třeba se naučit. Po *can, must, should, will, would* není ani *to*, ani *-ing*: *I can swim.*"
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decide",
+       "rozhodnout se"
+      ],
+      [
+       "hope",
+       "doufat"
+      ],
+      [
+       "promise",
+       "slíbit"
+      ],
+      [
+       "need",
+       "potřebovat"
+      ],
+      [
+       "enjoy",
+       "mít požitek z něčeho; baví mě"
+      ],
+      [
+       "finish",
+       "skončit, dokončit"
+      ],
+      [
+       "stop",
+       "přestat; zastavit se"
+      ],
+      [
+       "mind",
+       "mít něco proti, vadit"
+      ],
+      [
+       "remember",
+       "pamatovat si, vzpomenout si"
+      ],
+      [
+       "forget",
+       "zapomenout"
+      ],
+      [
+       "without",
+       "bez"
+      ],
+      [
+       "swim",
+       "plavat"
+      ],
+      [
+       "wait",
+       "čekat"
+      ],
+      [
+       "soon",
+       "brzy"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "S *to*",
+   "b": [
+    {
+     "t": "text",
+     "s": "S *to* se používají například *want, would like, need, decide, hope, promise, learn*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We decided to stay at home.",
+       "Rozhodli jsme se zůstat doma."
+      ],
+      [
+       "She promised to write.",
+       "Slíbila, že napíše."
+      ],
+      [
+       "I hope to see you soon.",
+       "Doufám, že tě brzy uvidím."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "S *-ing*",
+   "b": [
+    {
+     "t": "text",
+     "s": "S *-ing* se používají například *enjoy, finish, stop* (přestat), *mind, keep* (dělat dál, pokračovat)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you finished eating?",
+       "Už jsi dojedl?"
+      ],
+      [
+       "Stop laughing!",
+       "Přestaň se smát!"
+      ],
+      [
+       "Would you mind waiting?",
+       "Mohl byste prosím počkat? (doslova: vadilo by vám čekat?)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po *like, love, start* a *begin* jsou možné oba tvary a význam je téměř stejný: *I like reading, I like to read.*"
+    }
+   ]
+  },
+  {
+   "title": "Po předložce — *-ing*",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Thank you for helping me.",
+       "Děkuji, že jsi mi pomohl."
+      ],
+      [
+       "She is good at singing.",
+       "Umí dobře zpívat."
+      ],
+      [
+       "He left without saying a word.",
+       "Odešel a neřekl ani slovo."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ve spojení *look forward to* (těšit se na) je *to* předložka, stejně jako české „na“, proto je i tady potřeba *-ing*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am looking forward to seeing you.",
+       "Těším se, až tě uvidím."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Slovem s *-ing* může věta i začínat a s *go* se tak mluví o plavání, nakupování a dalších věcech, které děláme ve volném čase:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Swimming is healthy.",
+       "Plavání je zdravé."
+      ],
+      [
+       "We went swimming yesterday.",
+       "Včera jsme si šli zaplavat."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor: mění se význam",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se *stop, remember* a *forget* jsou možné oba tvary, ale význam je jiný. Tvar s *to* hledí k tomu, co se teprve má udělat, *-ing* k tomu, co už bylo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I stopped to read the letter.",
+       "Zastavil jsem se, abych si přečetl dopis."
+      ],
+      [
+       "I stopped reading the letter.",
+       "Přestal jsem číst dopis."
+      ],
+      [
+       "Remember to close the window!",
+       "Pamatuj, že máš zavřít okno!"
+      ],
+      [
+       "I remember closing the window.",
+       "Pamatuji si, že jsem okno zavřel."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Chci spát.",
+       "I want to sleep."
+      ],
+      [
+       "Baví mě zpívat. (s *enjoy*)",
+       "I enjoy singing."
+      ],
+      [
+       "Rozhodla se přijít.",
+       "She decided to come."
+      ],
+      [
+       "Přestal pracovat. (se *stop*)",
+       "He stopped working."
+      ],
+      [
+       "Děkuji, že jsi přišel!",
+       "Thank you for coming!"
+      ],
+      [
+       "Nezapomeň napsat!",
+       "Do not forget to write!"
+      ],
+      [
+       "Jdeme si zaplavat. (teď)",
+       "We are going swimming."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 21. lekci"
+}

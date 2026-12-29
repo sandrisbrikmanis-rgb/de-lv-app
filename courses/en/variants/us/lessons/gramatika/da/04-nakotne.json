@@ -1,0 +1,285 @@
+{
+ "id": "pageFuture",
+ "title": "Fremtid",
+ "subtitle": "I will, I am going to, I am meeting",
+ "intro": "På engelsk er der ikke kun én form for fremtid. Oftest bruger man tre: *will*, *going to* og nutid med *-ing*.",
+ "sections": [
+  {
+   "title": "De tre former i fremtid",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I will help*",
+       "jeg hjælper, jeg skal nok hjælpe",
+       "man beslutter sig lige nu, lover noget eller siger, hvad man tror, der sker"
+      ],
+      [
+       "*I am going to buy*",
+       "jeg skal købe, jeg har tænkt mig at købe",
+       "man har allerede planen"
+      ],
+      [
+       "*I am meeting Anna*",
+       "jeg skal mødes med Anna",
+       "det er allerede aftalt"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait, I will help you.",
+       "Vent, jeg skal nok hjælpe dig."
+      ],
+      [
+       "I am going to buy a new bag.",
+       "Jeg skal købe en ny taske. (det har jeg besluttet)"
+      ],
+      [
+       "I am meeting Anna tomorrow.",
+       "Jeg skal mødes med Anna i morgen. (vi har aftalt det)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tomorrow",
+       "i morgen"
+      ],
+      [
+       "next week",
+       "i næste uge"
+      ],
+      [
+       "this evening",
+       "i aften"
+      ],
+      [
+       "wait",
+       "vente"
+      ],
+      [
+       "meet",
+       "møde, mødes med"
+      ],
+      [
+       "buy",
+       "købe"
+      ],
+      [
+       "sell",
+       "sælge"
+      ],
+      [
+       "think",
+       "tro, synes, tænke"
+      ],
+      [
+       "leave",
+       "gå, køre, tage af sted"
+      ],
+      [
+       "look",
+       "se, kigge"
+      ],
+      [
+       "cloud",
+       "sky"
+      ],
+      [
+       "train",
+       "tog"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*will* — jeg lover, beslutter, tror",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sig *will* og grundformen; formen er ens for alle personer. I samtale siger man det kort: *I'll, he'll*. I nægtelser forkorter man *will not* til *won't* (wåunt). Pas på: »Jeg vil« om noget, man har lyst til, hedder *I want to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It will rain tomorrow.",
+       "Det regner i morgen."
+      ],
+      [
+       "I think Paul will come.",
+       "Jeg tror, Paul kommer."
+      ],
+      [
+       "We won't tell him.",
+       "Vi siger det ikke til ham."
+      ],
+      [
+       "Will you help me?",
+       "Vil du hjælpe mig?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "På britisk engelsk hører man også *shall*, oftest i forslag: *Shall we go?* — Skal vi gå?"
+    }
+   ]
+  },
+  {
+   "title": "*going to* — jeg har tænkt mig at",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sig *am, is* eller *are* + *going to* og grundformen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What are you going to do tomorrow?",
+       "Hvad skal du lave i morgen?"
+      ],
+      [
+       "She is going to study in London.",
+       "Hun skal studere i London. (det har hun besluttet)"
+      ],
+      [
+       "He isn't going to sell the house.",
+       "Han har ikke tænkt sig at sælge huset."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Man siger det også, når man allerede kan se, hvad der snart sker:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Look at the clouds! It is going to rain.",
+       "Se på skyerne! Det bliver regnvejr lige om lidt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I samtale lyder *going to* ofte som *gonna* (GÅNa), men sådan skriver man det som regel ikke."
+    }
+   ]
+  },
+  {
+   "title": "Det, der allerede er aftalt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om en aftale eller en rejse, der er planlagt, bruger man ofte nutid med *-ing* og et tidspunkt:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Are you coming on Monday?",
+       "Kommer du på mandag?"
+      ],
+      [
+       "We are going to London next week.",
+       "I næste uge tager vi til London."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om tog, lektioner og andet, der følger en plan, bruger man almindelig nutid:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The train leaves at six.",
+       "Toget kører klokken seks."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas på",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når en del af sætningen begynder med *when* (når) eller *if* (hvis), taler man om fremtiden i nutid, uden *will*. Sådan er det også på dansk: »når jeg kommer hjem«."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I will call you when I come home.",
+       "Jeg ringer til dig, når jeg kommer hjem."
+      ],
+      [
+       "If it rains, we will stay at home.",
+       "Hvis det regner, bliver vi hjemme."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I spørgsmål bruger man stadig *will*: *When will you come?* — Hvornår kommer du?"
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jeg åbner vinduet. (du beslutter det nu)",
+       "I will open the window."
+      ],
+      [
+       "Det bliver varmt i morgen. (med *will*)",
+       "It will be warm tomorrow."
+      ],
+      [
+       "De kommer ikke. (med *will*)",
+       "They will not come."
+      ],
+      [
+       "Hvad skal du købe? (hvad har du tænkt dig)",
+       "What are you going to buy?"
+      ],
+      [
+       "Jeg skal mødes med Paul i aften. (det er aftalt)",
+       "I am meeting Paul this evening."
+      ],
+      [
+       "Når jeg kommer, spiser vi. (*will* i den ene del)",
+       "When I come, we will eat."
+      ],
+      [
+       "Toget kører klokken otte.",
+       "The train leaves at eight."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter lektion 21"
+}

@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "Ako dlho už?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "Po slovensky je tu prítomný čas: „bývam tu už desať rokov“. Po anglicky treba *have*, lebo reč je o čase od minulosti až po túto chvíľu.",
+ "sections": [
+  {
+   "title": "Od minulosti až doteraz",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ak sa niečo začalo skôr a trvá to dodnes, povedz *have* alebo *has* a tretí tvar."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "V tomto dome bývame už päť rokov."
+      ],
+      [
+       "I have known Paul since January.",
+       "Paula poznám od januára."
+      ],
+      [
+       "She has been sick since Monday.",
+       "Je chorá od pondelka."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V tomto význame sa nedá povedať *I live here for five years*."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "ako dlho"
+      ],
+      [
+       "for",
+       "už (tak dlho)"
+      ],
+      [
+       "since",
+       "od (odkedy)"
+      ],
+      [
+       "week",
+       "týždeň"
+      ],
+      [
+       "May",
+       "máj"
+      ],
+      [
+       "wait",
+       "čakať"
+      ],
+      [
+       "know → *knew* → *known*",
+       "vedieť, poznať"
+      ],
+      [
+       "all day",
+       "celý deň"
+      ],
+      [
+       "hour",
+       "hodina"
+      ],
+      [
+       "store",
+       "obchod"
+      ],
+      [
+       "learn English",
+       "učiť sa po anglicky"
+      ],
+      [
+       "for a long time",
+       "dlho, už dávno"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* alebo *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + ako dlho",
+       "*for two hours* — (už) dve hodiny",
+       "hodiny, dni, roky"
+      ],
+      [
+       "*since* + odkedy",
+       "*since Monday* — od pondelka",
+       "deň, mesiac, rok, udalosť"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store has been closed for a week.",
+       "Obchod je zatvorený už týždeň."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Túto tašku mám od minulého roka."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "Hudba sa mu páči od detstva."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — dej, ktorý trvá",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ak chceš zdôrazniť, že dej celý čas trvá alebo sa práve skončil, povedz *have been* alebo *has been* a sloveso s *-ing*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "Ako dlho už čakáš?"
+      ],
+      [
+       "It has been raining all day.",
+       "Celý deň prší."
+      ],
+      [
+       "We have been learning English since January.",
+       "Po anglicky sa učíme od januára."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "Máš špinavé ruky. Kopal si v zemi?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "S *be, know, like* a s *have* vo význame „mať, vlastniť“ sa tento tvar zvyčajne nepoužíva: *I have known him for years.* S *live* a *work* sú možné oba tvary."
+    }
+   ]
+  },
+  {
+   "title": "Trvá to ešte?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*for* sa používa aj v jednoduchom minulom čase. Vtedy sa už všetko skončilo:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Dva roky som býval v Londýne. (teraz už nie)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "V Londýne bývam už dva roky. (stále)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* a *this week* sa ešte neskončili, preto sa s nimi často používa *have*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "Dnes som napísal tri listy."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ako dlho tu už bývaš? (bez *-ing*)",
+       "How long have you lived here?"
+      ],
+      [
+       "Paul je chorý od utorka.",
+       "Paul has been sick since Tuesday."
+      ],
+      [
+       "Poznám ho už päť rokov.",
+       "I have known him for five years."
+      ],
+      [
+       "Čakám už dve hodiny. (s *-ing*)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Prší už tri hodiny.",
+       "It has been raining for three hours."
+      ],
+      [
+       "Tohto psa máme od mája.",
+       "We have had this dog since May."
+      ],
+      [
+       "Dva roky pracovala v Londýne. (teraz už nie)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po strane „Minulý čas“"
+}

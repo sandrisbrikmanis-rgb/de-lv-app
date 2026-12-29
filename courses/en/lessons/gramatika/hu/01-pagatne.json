@@ -1,0 +1,557 @@
+{
+ "id": "pagePast",
+ "title": "Múlt idő",
+ "subtitle": "I went, I have gone",
+ "intro": "A múltról az angolban leggyakrabban két alakkal beszélünk: *I went* és *I have gone*. A magyarban egyetlen múlt idő is elég: „elmentem”.",
+ "sections": [
+  {
+   "title": "A két múlt idejű alak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I ate*",
+       "ettem, megettem (akkor)",
+       "megtörtént és lezárult: tegnap, hétfőn, tavaly"
+      ],
+      [
+       "*I have eaten*",
+       "már ettem, megettem (és ez most számít)",
+       "a mostani eredmény a fontos, vagy az, hogy valami előfordult-e már az életben; azt, hogy mikor történt, nem mondjuk meg"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I ate two apples yesterday.",
+       "Tegnap megettem két almát."
+      ],
+      [
+       "I have eaten your apple.",
+       "Megettem az almádat. (már nincs meg)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "yesterday",
+       "tegnap"
+      ],
+      [
+       "on Monday",
+       "hétfőn"
+      ],
+      [
+       "last year",
+       "tavaly"
+      ],
+      [
+       "ago",
+       "ezelőtt (*two days ago* — két nappal ezelőtt, két napja)"
+      ],
+      [
+       "already",
+       "már"
+      ],
+      [
+       "yet",
+       "már (kérdésben), még (tagadásban)"
+      ],
+      [
+       "just",
+       "éppen most, az imént"
+      ],
+      [
+       "ever",
+       "valaha"
+      ],
+      [
+       "never",
+       "soha"
+      ],
+      [
+       "lose",
+       "elveszíteni"
+      ],
+      [
+       "homework",
+       "házi feladat"
+      ],
+      [
+       "for ten years",
+       "tíz éve, tíz éven át (ennyi ideig)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I worked* — hozzátesszük: *-ed*",
+   "b": [
+    {
+     "t": "text",
+     "s": "A legtöbb ige múlt időben *-ed* végződést kap. Az alak minden személyben ugyanaz."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "work → *worked*",
+       "dolgozni"
+      ],
+      [
+       "dance → *danced*",
+       "táncolni; az *-e* már ott van a végén, ezért csak *-d* kell"
+      ],
+      [
+       "study → *studied*",
+       "tanulni; mássalhangzó + *-y* helyett *-ied* áll"
+      ],
+      [
+       "play → *played*",
+       "játszani; az *-y* előtt magánhangzó áll, ezért semmi sem változik"
+      ],
+      [
+       "chop → *chopped*",
+       "aprítani, vágni; rövid szóban az utolsó mássalhangzót gyakran kétszer írjuk"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kiejtés: *worked* (wőkt), *played* (plejd). Csak a *t* és a *d* után hallunk még egy szótagot: *wanted* (WONtid)."
+    }
+   ]
+  },
+  {
+   "title": "*I went* — a rendhagyó igék",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sok gyakran használt igének saját múlt idejű alakja van. Mindjárt három alakot tanulj meg: az alapalakot, a múlt idejű alakot és a harmadik alakot, amelyet a *have* igével együtt használunk."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "be → *was / were* → *been*",
+       "lenni"
+      ],
+      [
+       "go → *went* → *gone*",
+       "menni (gyalog vagy járművel)"
+      ],
+      [
+       "come → *came* → *come*",
+       "jönni"
+      ],
+      [
+       "see → *saw* → *seen*",
+       "látni"
+      ],
+      [
+       "eat → *ate* → *eaten*",
+       "enni"
+      ],
+      [
+       "take → *took* → *taken*",
+       "venni, elvenni"
+      ],
+      [
+       "give → *gave* → *given*",
+       "adni"
+      ],
+      [
+       "write → *wrote* → *written*",
+       "írni"
+      ],
+      [
+       "do → *did* → *done*",
+       "csinálni, tenni"
+      ],
+      [
+       "have → *had* → *had*",
+       "birtokolni (nekem van)"
+      ],
+      [
+       "say → *said* → *said*",
+       "mondani"
+      ],
+      [
+       "buy → *bought* → *bought*",
+       "venni, vásárolni"
+      ],
+      [
+       "lose → *lost* → *lost*",
+       "elveszíteni"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Másképp ejtjük, mint ahogy írjuk: *said* (szed), *ate* (et), *saw* (szó), *bought* (bót), *done* (dán), *gone* (gon), *was* (woz), *were* (wő)."
+    },
+    {
+     "t": "text",
+     "s": "A múlt idejű alak itt is ugyanaz minden személyben. Csak a *be* (lenni) kivétel: ennek két alakja van, *was* és *were*. A harmadik alak *been*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*work*",
+      "*go*",
+      "*be*"
+     ],
+     "rows": [
+      [
+       "I",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "he / she / it",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "we",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "they",
+       "worked",
+       "went",
+       "were"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Anna bought bread and milk on Monday.",
+       "Hétfőn Anna kenyeret és tejet vett."
+      ],
+      [
+       "The boy opened the door and went out.",
+       "A fiú kinyitotta az ajtót, és kiment."
+      ],
+      [
+       "Grandfather had a dog.",
+       "Nagyapának volt egy kutyája."
+      ],
+      [
+       "We were at school yesterday.",
+       "Tegnap iskolában voltunk."
+      ],
+      [
+       "There was a wolf in the forest.",
+       "Az erdőben volt egy farkas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kérdés és tagadás a *did* szóval",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jelen időben a *do* vagy a *does*, múlt időben minden személyben a *did* szóval kérdezünk. A *did* már mutatja a múlt időt, ezért az ige alapalakban marad: *Did you go?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you see my brother?",
+       "Láttad a fivéremet?"
+      ],
+      [
+       "What did he do yesterday?",
+       "Mit csinált tegnap?"
+      ],
+      [
+       "I did not go to school on Monday.",
+       "Hétfőn nem mentem iskolába."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Beszélgetésben a *did not* rövid alakja *didn't*. Ugyanígy lesz a *was not* alakból *wasn't*, a *were not* alakból *weren't*. Ha a *who* jelentése „ki?”, nem kell *did*: *Who opened the window?* — Ki nyitotta ki az ablakot?"
+    },
+    {
+     "t": "text",
+     "s": "A *was* és a *were* mellé sem kell *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Was Mary at home?",
+       "Otthon volt Mary?"
+      ],
+      [
+       "The children were not in the garden.",
+       "A gyermekek nem voltak a kertben."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have eaten* — megettem, már ettem",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vedd a *have* (*he, she, it* után a *has*) alakot és a harmadik alakot. A szabályos igék harmadik alakja ugyanaz, mint a múlt idejű: *worked*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*have*",
+      "*work*",
+      "*eat*"
+     ],
+     "rows": [
+      [
+       "I",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "he / she / it",
+       "has",
+       "worked",
+       "eaten"
+      ],
+      [
+       "we",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "they",
+       "have",
+       "worked",
+       "eaten"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kérdésben a *have* előre kerül, tagadásban hozzátesszük: *not*. Beszélgetésben rövidítünk: *I've, he's, haven't, hasn't*."
+    },
+    {
+     "t": "text",
+     "s": "Az *already, just, never* és *ever* általában a harmadik alak előtt áll, a *yet* viszont a mondat végén."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you written the letter?",
+       "Megírtad a levelet?"
+      ],
+      [
+       "He has already gone home.",
+       "Ő már hazament."
+      ],
+      [
+       "The children have not done their homework yet.",
+       "A gyermekek még nem csinálták meg a házi feladatukat."
+      ],
+      [
+       "I have never seen a wolf.",
+       "Még soha nem láttam farkast."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vigyázz két hasonló mondattal:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paul has gone to London.",
+       "Paul Londonba ment. (nincs itt)"
+      ],
+      [
+       "Paul has been to London.",
+       "Paul járt már Londonban. (és visszajött)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Melyik alakot válasszuk?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha megmondod vagy megkérdezed, mikor történt (*yesterday, on Monday, last year, two days ago, when?*), ezt mondd: *I went*. Ezekkel a szavakkal az *I have gone* nem használható."
+    },
+    {
+     "t": "text",
+     "s": "Akkor is azt mondd, hogy *I went*, ha elmeséled, mi történt akkor vagy milyen volt valami, és az idő a történetből világos: *The boy opened the door and went out.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lost my key yesterday.",
+       "Tegnap elveszítettem a kulcsomat."
+      ],
+      [
+       "I have lost my key.",
+       "Elveszítettem a kulcsomat. (még mindig nincs meg)"
+      ],
+      [
+       "When did you see him?",
+       "Mikor láttad őt?"
+      ],
+      [
+       "Have you ever seen him?",
+       "Láttad őt valaha?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *just, already* és *yet* mellett a brit angolban általában *have* áll, Amerikában gyakran nélküle is mondják:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have just seen Paul.",
+       "Az imént láttam Pault. (Nagy-Britanniában általában így mondják)"
+      ],
+      [
+       "I just saw Paul.",
+       "Az imént láttam Pault. (Amerikában gyakran így mondják)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "A magyarban ugyanaz a múlt idő áll a „már jártam Londonban” és a „tavaly Londonban voltam” mondatban. Az angolban az év már megmondja, mikor történt, ezért nem használunk *have* szót:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was in London last year.",
+       "Tavaly Londonban voltam."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ha valami régebben kezdődött, és még most is tart, a magyarban jelen idő áll, az angolban viszont *have* és a harmadik alak. Erről külön oldal szól."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have lived here for ten years.",
+       "Tíz éve itt élek."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Tegnap vettem egy könyvet.",
+       "I bought a book yesterday."
+      ],
+      [
+       "Dolgoztál tegnap?",
+       "Did you work yesterday?"
+      ],
+      [
+       "Hétfőn nem jött iskolába. (nő)",
+       "She did not come to school on Monday."
+      ],
+      [
+       "Hol voltál tegnap?",
+       "Where were you yesterday?"
+      ],
+      [
+       "Két nappal ezelőtt láttunk egy farkast.",
+       "We saw a wolf two days ago."
+      ],
+      [
+       "Még soha nem jártam Londonban.",
+       "I have never been to London."
+      ],
+      [
+       "Paul már megírta ezt a levelet.",
+       "Paul has already written this letter."
+      ],
+      [
+       "Ettek már a gyermekek? (*yet* szóval)",
+       "Have the children eaten yet?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 21. lecke után ajánlott"
+}

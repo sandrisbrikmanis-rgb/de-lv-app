@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "Ugye? Én is!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "A magyarban elég az „ugye?” és az „én is”. Az angolban mindkét esetben megismételjük az első mondat segédigéjét.",
+ "sections": [
+  {
+   "title": "Melyik szót kell megismételni?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "ugyanaz a szó"
+      ],
+      [
+       "*have* a harmadik alakkal: *you have eaten*",
+       "*have* vagy *has*"
+      ],
+      [
+       "egyszerű jelen idő: *you live, you have a car*",
+       "*do* vagy *does*"
+      ],
+      [
+       "egyszerű múlt idő: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Ma hideg van, ugye?"
+      ],
+      [
+       "You live here, don't you?",
+       "Itt laksz, ugye?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "Paul hazament, ugye?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "fáradt"
+      ],
+      [
+       "hungry",
+       "éhes"
+      ],
+      [
+       "tomorrow",
+       "holnap"
+      ],
+      [
+       "know",
+       "tudni"
+      ],
+      [
+       "think",
+       "gondolni, gondolkodni"
+      ],
+      [
+       "hope",
+       "remélni"
+      ],
+      [
+       "swim",
+       "úszni"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ugye?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha a mondatban nincs tagadás, a végén tagadás áll. Ha a mondatban tagadás van, a végén nincs."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Tud úszni, ugye?"
+      ],
+      [
+       "You aren't sick, are you?",
+       "Nem vagy beteg, ugye?"
+      ],
+      [
+       "They haven't come, have they?",
+       "Nem jöttek meg, ugye?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A végén mindig névmás áll (*he, she, it* …), nem pedig a név, például *Paul*. Az *I am* után azt mondjuk: *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Ha a hangod a végén ereszkedik, csak egyetértést vársz; ha emelkedik, valóban kérdezel."
+    }
+   ]
+  },
+  {
+   "title": "Én is, én sem",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Én is.",
+       "válasz tagadás nélküli mondatra"
+      ],
+      [
+       "*Neither … I.*",
+       "Én sem.",
+       "válasz tagadó mondatra"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Fáradt vagyok. – Én is."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Szeretem a teát. – Én is."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "Nem szeretem a levest. – Én sem."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "Mary hazament, és Paul is."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Beszélgetésben egyszerűbben azt is mondhatjuk: *Me too* (én is) és *Me neither* (én sem)."
+    }
+   ]
+  },
+  {
+   "title": "Rövid válaszok",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "Ettél már? – Igen."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "El fog jönni? – Nem."
+      ],
+      [
+       "Is he sick? – I think so.",
+       "Beteg? – Azt hiszem, igen."
+      ],
+      [
+       "Is he sick? – I don't think so.",
+       "Beteg? – Azt hiszem, nem."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "Esik az eső? – Remélem, nem."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Fáradt vagy, ugye?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Itt dolgozik, ugye? (nő)",
+       "She works here, doesn't she?"
+      ],
+      [
+       "Megjöttek, ugye?",
+       "They came, didn't they?"
+      ],
+      [
+       "Nem tudsz eljönni, ugye?",
+       "You can't come, can you?"
+      ],
+      [
+       "Éhes vagyok. – Én is. (*so* szóval)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "Nem tudom. – Én sem. (*neither* szóval)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "El fog jönni? (férfi) – Azt hiszem, igen.",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A „Múlt idő” és a „Jövő idő” oldal után ajánlott"
+}

@@ -1,0 +1,294 @@
+{
+ "id": "pageAdverbs",
+ "title": "Vienmēr, bieži, pārāk, pietiekami",
+ "subtitle": "always, often, well, too, enough",
+ "intro": "Latviski vārdu „vienmēr” var likt gandrīz jebkur. Angliski šādiem vārdiem ir sava vieta.",
+ "sections": [
+  {
+   "title": "Cik bieži?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*always*",
+       "vienmēr"
+      ],
+      [
+       "*usually*",
+       "parasti"
+      ],
+      [
+       "*often*",
+       "bieži"
+      ],
+      [
+       "*sometimes*",
+       "dažreiz"
+      ],
+      [
+       "*rarely*",
+       "reti"
+      ],
+      [
+       "*never*",
+       "nekad"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tie stāv pirms darbības vārda, bet aiz *am, is, are, was, were*. Ja ir palīgvārds (*can, have, will* …), tie stāv aiz tā."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He always comes late.",
+       "Viņš vienmēr nāk vēlu."
+      ],
+      [
+       "She is often tired.",
+       "Viņa bieži ir nogurusi."
+      ],
+      [
+       "I can never find my key.",
+       "Es nekad nevaru atrast savu atslēgu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Aiz *never* darbības vārds ir bez *not*. *sometimes* un *usually* var likt arī teikuma sākumā:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sometimes I walk to school.",
+       "Dažreiz es uz skolu eju kājām."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Garāki izteicieni parasti ir teikuma beigās:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We eat together twice a week.",
+       "Mēs ēdam kopā divreiz nedēļā."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "late",
+       "vēlu"
+      ],
+      [
+       "tired",
+       "noguris"
+      ],
+      [
+       "find",
+       "atrast"
+      ],
+      [
+       "walk",
+       "iet kājām"
+      ],
+      [
+       "twice a week",
+       "divreiz nedēļā"
+      ],
+      [
+       "music",
+       "mūzika"
+      ],
+      [
+       "sound",
+       "skanēt"
+      ],
+      [
+       "wait",
+       "gaidīt"
+      ],
+      [
+       "happy",
+       "priecīgs, laimīgs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kā viņš to dara?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lielākajai daļai vārdu pieliek *-ly*: *slow* → *slowly*, *quick* → *quickly*, *happy* → *happily*. Daži ir jāiemācās:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "good → *well*",
+       "labs → labi"
+      ],
+      [
+       "fast → *fast*",
+       "ātrs → ātri"
+      ],
+      [
+       "hard → *hard*",
+       "smags, grūts → cītīgi, stipri"
+      ],
+      [
+       "late → *late*",
+       "vēls → vēlu"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works hard.",
+       "Viņa cītīgi strādā."
+      ],
+      [
+       "She hardly works.",
+       "Viņa tikpat kā nestrādā."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kā redzi, *hardly* nav „cītīgi”, bet „tikpat kā ne”."
+    },
+    {
+     "t": "text",
+     "s": "Aiz *be, look* (izskatīties), *taste, sound* un *feel* (justies) vajag vārdu bez *-ly*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The soup tastes good.",
+       "Zupa garšo labi."
+      ],
+      [
+       "You look tired.",
+       "Tu izskaties noguris."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Neatdali darbības vārdu no tā, ko dara",
+   "b": [
+    {
+     "t": "text",
+     "s": "Starp darbības vārdu un papildinātāju neko neliek; *very much* un *well* ir aiz tā:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like music very much.",
+       "Man ļoti patīk mūzika."
+      ],
+      [
+       "She speaks English well.",
+       "Viņa labi runā angliski."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pārāk un pietiekami",
+   "b": [
+    {
+     "t": "text",
+     "s": "*too* (pārāk) stāv priekšā. *enough* (pietiekami) stāv aiz īpašības vārda, bet pirms lietvārda."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The table is too big.",
+       "Galds ir pārāk liels."
+      ],
+      [
+       "The tea isn't warm enough.",
+       "Tēja nav pietiekami silta."
+      ],
+      [
+       "We have enough bread.",
+       "Mums maizes pietiek."
+      ],
+      [
+       "He is too young to drive.",
+       "Viņš ir par jaunu, lai brauktu ar automašīnu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nejauc: *very big* ir „ļoti liels”, *too big* — „par lielu”."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Viņa vienmēr ir priecīga.",
+       "She is always happy."
+      ],
+      [
+       "Vakaros es bieži lasu.",
+       "I often read in the evenings."
+      ],
+      [
+       "Viņš nekad nestrādā pirmdienās.",
+       "He never works on Mondays."
+      ],
+      [
+       "Viņa ļoti labi dzied.",
+       "She sings very well."
+      ],
+      [
+       "Šī soma ir pārāk smaga.",
+       "This bag is too heavy."
+      ],
+      [
+       "Vai ūdens ir pietiekami silts?",
+       "Is the water warm enough?"
+      ],
+      [
+       "Mums nepietiek laika. (ar *not*)",
+       "We do not have enough time."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 21. nodarbības"
+}

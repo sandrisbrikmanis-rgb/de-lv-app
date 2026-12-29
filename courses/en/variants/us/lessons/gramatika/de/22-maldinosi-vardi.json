@@ -1,0 +1,298 @@
+{
+ "id": "pageFalseFriends",
+ "title": "Falsche Freunde",
+ "subtitle": "actually, sympathetic, magazine",
+ "intro": "Einige englische Wörter sehen bekannt aus, bedeuten aber etwas anderes. Hier sind die, bei denen man leicht Fehler macht.",
+ "sections": [
+  {
+   "title": "Sie sehen bekannt aus",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*actually*",
+       "eigentlich, tatsächlich",
+       "nicht „aktuell“"
+      ],
+      [
+       "*eventually*",
+       "schließlich, am Ende",
+       "nicht „eventuell“"
+      ],
+      [
+       "*sympathetic*",
+       "mitfühlend, verständnisvoll",
+       "nicht „sympathisch“"
+      ],
+      [
+       "*magazine*",
+       "die Zeitschrift",
+       "wie „Magazin“, aber nicht im Sinn von „Lager“"
+      ],
+      [
+       "*fabric*",
+       "der Stoff",
+       "nicht „Fabrik“"
+      ],
+      [
+       "*novel*",
+       "der Roman",
+       "nicht „Novelle“"
+      ],
+      [
+       "*chef*",
+       "der Koch",
+       "nicht „Chef“"
+      ],
+      [
+       "*gymnasium, gym*",
+       "die Turnhalle, das Fitnessstudio",
+       "nicht „Gymnasium“"
+      ],
+      [
+       "*physician*",
+       "der Arzt (vor allem in den USA)",
+       "nicht „Physiker“"
+      ],
+      [
+       "*artist*",
+       "der Künstler",
+       "meistens nicht „Artist“ (im Zirkus)"
+      ],
+      [
+       "*accurate*",
+       "genau, präzise",
+       "nicht „akkurat“ im Sinn von „ordentlich“"
+      ],
+      [
+       "*pathetic*",
+       "erbärmlich, jämmerlich",
+       "nicht „pathetisch“"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Actually, I don't like tea.",
+       "Eigentlich mag ich keinen Tee."
+      ],
+      [
+       "We eventually found the house.",
+       "Schließlich haben wir das Haus gefunden."
+      ],
+      [
+       "She was very sympathetic when I was sick.",
+       "Sie war sehr verständnisvoll, als ich krank war."
+      ],
+      [
+       "I read it in a magazine.",
+       "Ich habe es in einer Zeitschrift gelesen."
+      ],
+      [
+       "This fabric is very soft.",
+       "Dieser Stoff ist sehr weich."
+      ],
+      [
+       "The chef is making soup.",
+       "Der Koch kocht Suppe."
+      ],
+      [
+       "He is an artist; he paints pictures.",
+       "Er ist Künstler, er malt Bilder."
+      ],
+      [
+       "She has lived here for a decade.",
+       "Sie wohnt schon seit zehn Jahren hier."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "find → *found*",
+       "finden"
+      ],
+      [
+       "soft",
+       "weich"
+      ],
+      [
+       "paint",
+       "malen, streichen"
+      ],
+      [
+       "tired",
+       "müde"
+      ],
+      [
+       "need",
+       "brauchen, müssen"
+      ],
+      [
+       "cake",
+       "der Kuchen"
+      ],
+      [
+       "nice",
+       "nett, sympathisch"
+      ],
+      [
+       "decade",
+       "das Jahrzehnt"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Und wie sagt man das dann?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "aktuell",
+       "*current, topical*"
+      ],
+      [
+       "eventuell, möglicherweise",
+       "*possibly*"
+      ],
+      [
+       "sympathisch",
+       "*nice, likeable*"
+      ],
+      [
+       "das Geschäft, der Laden",
+       "*shop* (in den USA auch *store*)"
+      ],
+      [
+       "die Fabrik",
+       "*factory*"
+      ],
+      [
+       "die Novelle",
+       "*short story*"
+      ],
+      [
+       "der Chef",
+       "*boss*"
+      ],
+      [
+       "das Gymnasium",
+       "*grammar school, secondary school*"
+      ],
+      [
+       "der Physiker",
+       "*physicist*"
+      ],
+      [
+       "der Anzug, das Kostüm (für Frauen)",
+       "*suit*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in a factory.",
+       "Sie arbeitet in einer Fabrik."
+      ],
+      [
+       "My boss is very nice.",
+       "Mein Chef ist sehr sympathisch."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Rezept, Kassenzettel, Milliarde",
+   "b": [
+    {
+     "t": "text",
+     "s": "Für „Rezept“ gibt es im Englischen zwei verschiedene Wörter, und *receipt* (riSSIET) ist keines davon:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*recipe*",
+       "das Rezept (zum Kochen)"
+      ],
+      [
+       "*prescription*",
+       "das Rezept (vom Arzt)"
+      ],
+      [
+       "*receipt*",
+       "der Kassenzettel, die Quittung"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I need a recipe for this cake.",
+       "Ich brauche ein Rezept für diesen Kuchen."
+      ],
+      [
+       "Can I have the receipt, please?",
+       "Kann ich bitte den Kassenzettel haben?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Auch Zahlen täuschen: *billion* ist eine Milliarde, keine Billion."
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Eigentlich bin ich müde.",
+       "Actually, I am tired."
+      ],
+      [
+       "Mein Chef ist krank.",
+       "My boss is sick."
+      ],
+      [
+       "Er arbeitet in einer Fabrik.",
+       "He works in a factory."
+      ],
+      [
+       "Ich lese einen Roman. (gerade)",
+       "I am reading a novel."
+      ],
+      [
+       "Sie ist sehr sympathisch. (mit *nice*)",
+       "She is very nice."
+      ],
+      [
+       "Wo ist der Kassenzettel?",
+       "Where is the receipt?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach Lektion 21"
+}

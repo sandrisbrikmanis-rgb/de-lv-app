@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Vill, wéineg, iergendeen, keen",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Fir d’éischt muss ee wëssen, ob een eppes ziele kann: *one apple, two apples*. Waasser a Suen zielt een op Englesch net esou, dofir brauch een do aner Wierder.",
+ "sections": [
+  {
+   "title": "Wat een net ziele kann",
+   "b": [
+    {
+     "t": "text",
+     "s": "E puer Wierder hunn op Englesch kee Plural, an et setzt een och keen *a* virdrun: *water, bread, money, time*, och *information, advice, news, furniture, homework*. Op Lëtzebuergesch hunn e puer dovun e Plural: Informatiounen, Noriichten, Hausaufgaben."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "Dës Informatioun ass wichteg."
+      ],
+      [
+       "The news is good.",
+       "D’Noriichte si gutt."
+      ],
+      [
+       "I need some advice.",
+       "Ech brauch e Rot."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Wann een nëmmen ee brauch, seet een *a piece of advice* — ee Rot."
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "d’Suen"
+      ],
+      [
+       "advice",
+       "de Rot, d’Réit"
+      ],
+      [
+       "news",
+       "d’Noriicht, d’Noriichten"
+      ],
+      [
+       "furniture",
+       "d’Miwwelen"
+      ],
+      [
+       "important",
+       "wichteg"
+      ],
+      [
+       "need",
+       "brauchen"
+      ],
+      [
+       "cost",
+       "kaschten"
+      ],
+      [
+       "know → *knew*",
+       "wëssen, kennen"
+      ],
+      [
+       "buy → *bought*",
+       "kafen"
+      ],
+      [
+       "at the door",
+       "un der Dier"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vill a wéineg",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "wéi vill?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "vill",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "e puer, e bëssen",
+       "a few",
+       "a little"
+      ],
+      [
+       "(ze) wéineg",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Wéi vill Bicher hues du?"
+      ],
+      [
+       "How much does it cost?",
+       "Wéi vill kascht dat?"
+      ],
+      [
+       "We have a lot of time.",
+       "Mir hu vill Zäit."
+      ],
+      [
+       "I don't have much money.",
+       "Ech hunn net vill Suen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "An enger normaler Ausso seet een am Gespréich *a lot of*; *much* a *many* stinn éischter an der Fro an der Negatioun."
+    },
+    {
+     "t": "text",
+     "s": "De klengen *a* ännert d’Bedeitung: Mat *a* ass eppes do, ouni *a* ass et ze wéineg."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "Ech hunn e bëssen Zäit."
+      ],
+      [
+       "I have little time.",
+       "Ech hu wéineg Zäit."
+      ],
+      [
+       "A few people came.",
+       "Et sinn e puer Leit komm."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Am Gespréich seet ee fir „wéineg“ méi dacks *very little* oder *not much*: *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "Wéineg Leit wëssen dat."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Iergendeen, eppes, keen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "iergendeen, eppes, iergendwou"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "iergendeen, eppes, iergendwou; keen, näischt, néierens",
+       "an der Fro an no *not*"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "keen, näischt, néierens"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "jiddereen, alles, iwwerall"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "Et ass iergendeen un der Dier."
+      ],
+      [
+       "Everybody knows him.",
+       "Jidderee kennt hien."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Wéi „jiddereen“ ass och *everybody* Singular, an d’Verb steet wéi no *he*: *everybody knows*. Amplaz *-body* geet och *-one*: *someone, everyone*; nëmmen *no one* schreift een an zwee Wierder."
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst: eng eenzeg Negatioun",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wéi op Lëtzebuergesch geet eng Negatioun duer: entweder *not* oder *nobody*. No *not* seet een also *anybody*, net *nobody*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Hei ass keen."
+      ],
+      [
+       "I don't know anybody here.",
+       "Ech kennen hei keen."
+      ],
+      [
+       "I saw nothing.",
+       "Ech hunn näischt gesinn."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Wéi vill Äppel hues du?",
+       "How many apples do you have?"
+      ],
+      [
+       "Wéi vill Suen hues du?",
+       "How much money do you have?"
+      ],
+      [
+       "Ech hunn e puer Bicher kaaft. (mat *few*)",
+       "I bought a few books."
+      ],
+      [
+       "Hei ass wéineg Waasser. (mat *little*)",
+       "There is little water here."
+      ],
+      [
+       "Hien huet näischt gesot. (mat *did not*)",
+       "He did not say anything."
+      ],
+      [
+       "Ass iergendeen doheem?",
+       "Is anybody at home?"
+      ],
+      [
+       "Jidderee schafft. (elo)",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 21"
+}

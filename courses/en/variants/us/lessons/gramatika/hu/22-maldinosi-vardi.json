@@ -1,0 +1,298 @@
+{
+ "id": "pageFalseFriends",
+ "title": "Megtévesztő szavak",
+ "subtitle": "actually, sympathetic, magazine",
+ "intro": "Néhány angol szó ismerősnek tűnik, de mást jelent. Itt azokat találod, amelyekkel könnyű hibázni.",
+ "sections": [
+  {
+   "title": "Ismerősnek tűnnek",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*actually*",
+       "valójában",
+       "nem „aktuálisan”"
+      ],
+      [
+       "*eventually*",
+       "végül",
+       "nem „eventuálisan”, azaz nem „esetleg”"
+      ],
+      [
+       "*sympathetic*",
+       "együttérző, megértő",
+       "nem „szimpatikus”"
+      ],
+      [
+       "*magazine*",
+       "folyóirat, magazin",
+       "ugyanaz, mint a magyar „magazin”"
+      ],
+      [
+       "*fabric*",
+       "szövet, anyag",
+       "nem „fabrika”"
+      ],
+      [
+       "*novel*",
+       "regény",
+       "nem „novella”"
+      ],
+      [
+       "*chef*",
+       "séf, konyhafőnök",
+       "ugyanaz, mint a „séf”, de nem bármilyen „főnök”"
+      ],
+      [
+       "*gymnasium, gym*",
+       "tornaterem, edzőterem",
+       "nem „gimnázium”"
+      ],
+      [
+       "*physician*",
+       "orvos (főleg Amerikában)",
+       "nem „fizikus”"
+      ],
+      [
+       "*artist*",
+       "művész",
+       "nem cirkuszi „artista”"
+      ],
+      [
+       "*accurate*",
+       "pontos",
+       "nem „akkurátus”, azaz nem gondos, pedáns ember"
+      ],
+      [
+       "*pathetic*",
+       "szánalmas",
+       "nem „patetikus”"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Actually, I don't like tea.",
+       "Valójában nem szeretem a teát."
+      ],
+      [
+       "We eventually found the house.",
+       "Végül megtaláltuk a házat."
+      ],
+      [
+       "She was very sympathetic when I was sick.",
+       "Nagyon megértő volt, amikor beteg voltam."
+      ],
+      [
+       "I read it in a magazine.",
+       "Egy magazinban olvastam."
+      ],
+      [
+       "This fabric is very soft.",
+       "Ez az anyag nagyon puha."
+      ],
+      [
+       "The chef is making soup.",
+       "A séf levest főz."
+      ],
+      [
+       "He is an artist; he paints pictures.",
+       "Ő művész, képeket fest."
+      ],
+      [
+       "She has lived here for a decade.",
+       "Egy évtizede itt él."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "find → *found*",
+       "találni, megtalálni"
+      ],
+      [
+       "soft",
+       "puha"
+      ],
+      [
+       "paint",
+       "festeni"
+      ],
+      [
+       "tired",
+       "fáradt"
+      ],
+      [
+       "need",
+       "szüksége van rá, kell neki"
+      ],
+      [
+       "cake",
+       "torta, sütemény"
+      ],
+      [
+       "nice",
+       "kedves, szimpatikus"
+      ],
+      [
+       "decade",
+       "évtized"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Akkor hogyan mondjuk?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "aktuális",
+       "*current, topical*"
+      ],
+      [
+       "esetleg, eventuálisan",
+       "*possibly*"
+      ],
+      [
+       "szimpatikus",
+       "*nice, likeable*"
+      ],
+      [
+       "üzlet, bolt",
+       "*shop* (Amerikában *store* is)"
+      ],
+      [
+       "gyár, fabrika",
+       "*factory*"
+      ],
+      [
+       "novella",
+       "*short story*"
+      ],
+      [
+       "főnök",
+       "*boss*"
+      ],
+      [
+       "gimnázium",
+       "*grammar school, secondary school*"
+      ],
+      [
+       "fizikus",
+       "*physicist*"
+      ],
+      [
+       "öltöny, kosztüm",
+       "*suit*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in a factory.",
+       "Egy gyárban dolgozik."
+      ],
+      [
+       "My boss is very nice.",
+       "A főnököm nagyon szimpatikus."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Recept, nyugta, milliárd",
+   "b": [
+    {
+     "t": "text",
+     "s": "A „recept” az angolban két különböző szó, és a *receipt* (riSZÍT) egyik sem:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*recipe*",
+       "ételrecept"
+      ],
+      [
+       "*prescription*",
+       "orvosi recept"
+      ],
+      [
+       "*receipt*",
+       "nyugta, blokk"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I need a recipe for this cake.",
+       "Szükségem van egy receptre ehhez a tortához."
+      ],
+      [
+       "Can I have the receipt, please?",
+       "Megkaphatnám a blokkot, kérem?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A számok is megtéveszthetnek: a *billion* milliárd, nem pedig billió."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Valójában fáradt vagyok.",
+       "Actually, I am tired."
+      ],
+      [
+       "A főnököm beteg.",
+       "My boss is sick."
+      ],
+      [
+       "Egy gyárban dolgozik. (férfi)",
+       "He works in a factory."
+      ],
+      [
+       "Egy regényt olvasok. (most)",
+       "I am reading a novel."
+      ],
+      [
+       "Nagyon kedves. (nő; *nice* szóval)",
+       "She is very nice."
+      ],
+      [
+       "Hol van a blokk?",
+       "Where is the receipt?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 21. lecke után ajánlott"
+}

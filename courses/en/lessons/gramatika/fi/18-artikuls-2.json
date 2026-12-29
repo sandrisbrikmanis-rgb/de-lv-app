@@ -1,0 +1,285 @@
+{
+ "id": "pageArticles2",
+ "title": "Artikkeli: vaikeammat tapaukset",
+ "subtitle": "go to school, play the piano, in Latvia",
+ "intro": "Perusasiat tunnet sivulta ”Artikkelit”. Tässä on tapauksia, joissa on helppo erehtyä. Suomessa ei ole artikkeleita, joten ole erityisen tarkkana.",
+ "sections": [
+  {
+   "title": "Yksi, tämä vai yleensä?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ensimmäisellä kerralla sanotaan *a*, sen jälkeen *the*, koska silloin on jo selvää, mikä:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is a dog in the garden. The dog is black.",
+       "Puutarhassa on koira. Koira on musta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kun puhutaan kaikista yleensä, käytetään monikkoa ilman artikkelia:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like dogs.",
+       "Pidän koirista. (kaikista, yleensä)"
+      ],
+      [
+       "I like the dogs in this picture.",
+       "Pidän tämän kuvan koirista. (juuri näistä)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Samoin on sanoissa, joilla ei ole monikkoa: *I like music. I like the music in this film.*"
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hospital",
+       "sairaala"
+      ],
+      [
+       "piano",
+       "piano"
+      ],
+      [
+       "film",
+       "elokuva"
+      ],
+      [
+       "same",
+       "sama"
+      ],
+      [
+       "sea",
+       "meri"
+      ],
+      [
+       "the USA",
+       "Yhdysvallat"
+      ],
+      [
+       "bus",
+       "bussi"
+      ],
+      [
+       "football",
+       "jalkapallo"
+      ],
+      [
+       "I am from",
+       "olen kotoisin jostakin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Koulu, työ, sänky",
+   "b": [
+    {
+     "t": "text",
+     "s": "Näissä ilmauksissa ei ole artikkelia:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*go to school, be at school*",
+       "mennä kouluun, olla koulussa"
+      ],
+      [
+       "*go to work, be at work*",
+       "mennä työhön, olla työssä"
+      ],
+      [
+       "*go to bed, be in bed*",
+       "mennä nukkumaan, olla sängyssä"
+      ],
+      [
+       "*at home, by bus, by car*",
+       "kotona, bussilla, autolla"
+      ],
+      [
+       "*have breakfast, at night*",
+       "syödä aamiaista, yöllä"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The children are at school.",
+       "Lapset ovat koulussa. (opiskelemassa)"
+      ],
+      [
+       "I am waiting in front of the school.",
+       "Odotan koulun edessä. (puhutaan rakennuksesta)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Brittienglannissa potilas on *in hospital*, Amerikassa *in the hospital*."
+    }
+   ]
+  },
+  {
+   "title": "Artikkelin *the* kanssa",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*play the piano*",
+       "soittaa pianoa",
+       "mutta: *play football*"
+      ],
+      [
+       "*the sun, the moon*",
+       "aurinko, kuu",
+       "kumpaakin on vain yksi"
+      ],
+      [
+       "*the first, the best, the same*",
+       "ensimmäinen, paras, sama"
+      ],
+      [
+       "*in the morning, in the evening*",
+       "aamulla, illalla",
+       "mutta: *at night*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mary plays the piano very well.",
+       "Mary soittaa pianoa erittäin hyvin."
+      ],
+      [
+       "We go to the same school.",
+       "Käymme samaa koulua."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Maat, joet, vuoret",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ilman artikkelia",
+       "*Latvia, London, Lake Geneva, Mount Everest*",
+       "maat, kaupungit, järvet, yksittäiset vuoret"
+      ],
+      [
+       "artikkelin *the* kanssa",
+       "*the USA, the UK, the Netherlands*",
+       "maat, joiden nimessä on ”valtiot”, ”kuningaskunta” tai monikko"
+      ],
+      [
+       "artikkelin *the* kanssa",
+       "*the Thames, the Baltic Sea, the Alps*",
+       "joet, meret, vuoristot"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in the USA.",
+       "Hän tekee työtä Yhdysvalloissa."
+      ],
+      [
+       "The Thames is a long river.",
+       "Thames on pitkä joki."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Huudahdukset",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kun sanojen *what* tai *such* jälkeen tulee yksi laskettava substantiivi, tarvitaan *a* tai *an*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What a beautiful day!",
+       "Miten kaunis päivä!"
+      ],
+      [
+       "It was such a long film!",
+       "Se oli niin pitkä elokuva!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Lapset pitävät kissoista. (yleensä)",
+       "Children like cats."
+      ],
+      [
+       "Koira on puutarhassa. (meidän koiramme)",
+       "The dog is in the garden."
+      ],
+      [
+       "Anna on koulussa. (opiskelemassa)",
+       "Anna is at school."
+      ],
+      [
+       "Hän (mies) soittaa pianoa. (osaa soittaa)",
+       "He plays the piano."
+      ],
+      [
+       "Olen kotoisin Latviasta.",
+       "I am from Latvia."
+      ],
+      [
+       "Asumme samassa talossa.",
+       "We live in the same house."
+      ],
+      [
+       "Miten iso koira!",
+       "What a big dog!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 21 jälkeen"
+}

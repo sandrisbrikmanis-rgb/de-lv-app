@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "Toch? Ik ook!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "In het Nederlands is ‘toch?’ of ‘ik ook’ genoeg. In het Engels herhaal je in beide gevallen het hulpwerkwoord uit de eerste zin.",
+ "sections": [
+  {
+   "title": "Welk woord herhaal je?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "hetzelfde woord"
+      ],
+      [
+       "*have* met een voltooid deelwoord: *you have eaten*",
+       "*have* of *has*"
+      ],
+      [
+       "gewone tegenwoordige tijd: *you live, you have a car*",
+       "*do* of *does*"
+      ],
+      [
+       "gewone verleden tijd: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Het is koud vandaag, hè?"
+      ],
+      [
+       "You live here, don't you?",
+       "Je woont hier, toch?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "Paul is naar huis gegaan, toch?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "moe"
+      ],
+      [
+       "hungry",
+       "hongerig"
+      ],
+      [
+       "tomorrow",
+       "morgen"
+      ],
+      [
+       "know",
+       "weten"
+      ],
+      [
+       "think",
+       "denken"
+      ],
+      [
+       "hope",
+       "hopen"
+      ],
+      [
+       "swim",
+       "zwemmen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Toch?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Staat er in de zin geen ontkenning, dan staat er aan het eind wel een. Staat er in de zin wel een ontkenning, dan staat er aan het eind geen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Ze kan zwemmen, toch?"
+      ],
+      [
+       "You aren't ill, are you?",
+       "Je bent niet ziek, toch?"
+      ],
+      [
+       "They haven't come, have they?",
+       "Ze zijn niet gekomen, toch?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Aan het eind staat altijd een voornaamwoord (*he, she, it* …), niet de naam *Paul*. Na *I am* zeg je *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Gaat je stem aan het eind omlaag, dan verwacht je alleen instemming; gaat je stem omhoog, dan vraag je het echt."
+    }
+   ]
+  },
+  {
+   "title": "Ik ook, ik ook niet",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Ik ook.",
+       "antwoord op een zin zonder ontkenning"
+      ],
+      [
+       "*Neither … I.*",
+       "Ik ook niet.",
+       "antwoord op een ontkenning"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Ik ben moe. – Ik ook."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Ik vind thee lekker. – Ik ook."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "Ik vind soep niet lekker. – Ik ook niet."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "Mary ging naar huis, en Paul ook."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In een gesprek kun je ook eenvoudiger *Me too* (ik ook) en *Me neither* (ik ook niet) zeggen."
+    }
+   ]
+  },
+  {
+   "title": "Korte antwoorden",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "Heb je gegeten? – Ja."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "Zal hij komen? – Nee."
+      ],
+      [
+       "Is he ill? – I think so.",
+       "Is hij ziek? – Ik denk het wel."
+      ],
+      [
+       "Is he ill? – I don't think so.",
+       "Is hij ziek? – Ik denk het niet."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "Regent het? – Ik hoop het niet."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Je bent moe, toch?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Ze werkt hier, toch?",
+       "She works here, doesn't she?"
+      ],
+      [
+       "Ze kwamen, toch?",
+       "They came, didn't they?"
+      ],
+      [
+       "Je kunt niet komen, toch?",
+       "You can't come, can you?"
+      ],
+      [
+       "Ik heb honger. – Ik ook. (met *so*)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "Ik weet het niet. – Ik ook niet. (met *neither*)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "Zal hij komen? – Ik denk het wel.",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na de pagina’s ‘De verleden tijd’ en ‘De toekomende tijd’"
+}

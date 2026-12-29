@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "Vai ne? Es arī!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "Latviski pietiek ar „vai ne?” un „es arī”. Angliski abos gadījumos atkārto palīgvārdu no pirmā teikuma.",
+ "sections": [
+  {
+   "title": "Kurš vārds jāatkārto?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "to pašu vārdu"
+      ],
+      [
+       "*have* ar trešo formu: *you have eaten*",
+       "*have* vai *has*"
+      ],
+      [
+       "parastā tagadne: *you live, you have a car*",
+       "*do* vai *does*"
+      ],
+      [
+       "parastā pagātne: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Šodien ir auksts, vai ne?"
+      ],
+      [
+       "You live here, don't you?",
+       "Tu dzīvo šeit, vai ne?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "Pols aizgāja mājās, vai ne?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "noguris"
+      ],
+      [
+       "hungry",
+       "izsalcis"
+      ],
+      [
+       "tomorrow",
+       "rīt"
+      ],
+      [
+       "know",
+       "zināt"
+      ],
+      [
+       "think",
+       "domāt"
+      ],
+      [
+       "hope",
+       "cerēt"
+      ],
+      [
+       "swim",
+       "peldēt"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vai ne?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja teikums ir bez nolieguma, galā ir noliegums. Ja teikumā ir noliegums, galā tā nav."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Viņa prot peldēt, vai ne?"
+      ],
+      [
+       "You aren't sick, are you?",
+       "Tu neesi slims, vai ne?"
+      ],
+      [
+       "They haven't come, have they?",
+       "Viņi nav atnākuši, vai ne?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Galā vienmēr ir vietniekvārds (*he, she, it* …), nevis vārds *Paul*. Pēc *I am* saka *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Ja balss galā krīt, tu tikai gaidi piekrišanu; ja ceļas, tu tiešām jautā."
+    }
+   ]
+  },
+  {
+   "title": "Es arī, es arī ne",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Es arī.",
+       "atbilde uz teikumu bez nolieguma"
+      ],
+      [
+       "*Neither … I.*",
+       "Es arī ne.",
+       "atbilde uz noliegumu"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Es esmu noguris. – Es arī."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Man garšo tēja. – Man arī."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "Man negaršo zupa. – Man arī ne."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "Mērija aizgāja mājās, un Pols arī."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vienkāršāk sarunā var teikt *Me too* (es arī) un *Me neither* (es arī ne)."
+    }
+   ]
+  },
+  {
+   "title": "Īsas atbildes",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "Vai tu esi paēdis? – Jā."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "Vai viņš nāks? – Nē."
+      ],
+      [
+       "Is he sick? – I think so.",
+       "Vai viņš ir slims? – Domāju, ka jā."
+      ],
+      [
+       "Is he sick? – I don't think so.",
+       "Vai viņš ir slims? – Domāju, ka nē."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "Vai līst? – Ceru, ka nē."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Tu esi noguris, vai ne?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Viņa šeit strādā, vai ne?",
+       "She works here, doesn't she?"
+      ],
+      [
+       "Viņi atnāca, vai ne?",
+       "They came, didn't they?"
+      ],
+      [
+       "Tu nevari atnākt, vai ne?",
+       "You can't come, can you?"
+      ],
+      [
+       "Es esmu izsalcis. – Es arī. (ar *so*)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "Es nezinu. – Es arī ne. (ar *neither*)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "Vai viņš nāks? – Domāju, ka jā.",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc lapām „Pagātne” un „Nākotne”"
+}

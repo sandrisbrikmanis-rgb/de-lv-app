@@ -1,0 +1,242 @@
+{
+ "id": "pageMustHaveTo",
+ "title": "Gerek, gerek yok, yasak",
+ "subtitle": "must, mustn't, don't have to, should",
+ "intro": "*must*, *have to* ve *should* kelimelerini zaten biliyorsun. Burada kolayca hata yapılan olumsuz biçim ve gerekliliği geçmişte ve gelecekte söylemenin yolu var.",
+ "sections": [
+  {
+   "title": "Kısa özet",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I must*",
+       "yapmam gerek",
+       "kendin böyle düşünüyorsun ya da kural böyle"
+      ],
+      [
+       "*I have to*",
+       "yapmak zorundayım",
+       "başkaları ya da koşullar bunu gerektiriyor; konuşmada daha sık"
+      ],
+      [
+       "*I should*",
+       "yapmalıyım, yapsam iyi olur",
+       "öğüt"
+      ],
+      [
+       "*you mustn't*",
+       "yapman yasak, yapmamalısın",
+       "yasak"
+      ],
+      [
+       "*you don't have to*",
+       "yapmak zorunda değilsin",
+       "gerekli değil, ama yapabilirsin"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*mustn't* kelimesindeki ilk *t* okunmaz: (MAsnt)."
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pay → *paid*",
+       "ödemek"
+      ],
+      [
+       "wait",
+       "beklemek"
+      ],
+      [
+       "sleep",
+       "uyumak"
+      ],
+      [
+       "swim",
+       "yüzmek"
+      ],
+      [
+       "true",
+       "doğru, gerçek"
+      ],
+      [
+       "something",
+       "bir şey"
+      ],
+      [
+       "so much",
+       "bu kadar çok"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Yasak mı, gerek yok mu?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* ve *have to* anlamca benzerdir, ama olumsuzda bambaşka şeyler anlatırlar:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You mustn't open this door.",
+       "Bu kapıyı açman yasak."
+      ],
+      [
+       "You don't have to open the door.",
+       "Kapıyı açmak zorunda değilsin. (ama açabilirsin)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Yasaklar için konuşmada çoğu zaman *can't* da denir. Britanya İngilizcesinde “zorunda değil” anlamı *needn't* ile de söylenebilir: *You needn't wait.* — Beklemek zorunda değilsin."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You can't swim here.",
+       "Burada yüzmek yasak."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dün ve yarın",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* kelimesinin geçmiş zamanı yoktur. Geçmişte *had to*, gelecekte *will have to* denir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had to work yesterday.",
+       "Dün çalışmak zorundaydım."
+      ],
+      [
+       "Did you have to pay?",
+       "Ödemek zorunda mıydın?"
+      ],
+      [
+       "You will have to wait.",
+       "Beklemen gerekecek."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Soruda ve olumsuzda *have to* ile *do, does* veya *did* gerekir:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Does he have to go?",
+       "Gitmek zorunda mı?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*should* — öğüt",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You should sleep more.",
+       "Daha çok uyumalısın."
+      ],
+      [
+       "You shouldn't eat so much sugar.",
+       "Bu kadar çok şeker yememelisin."
+      ],
+      [
+       "Should I call him?",
+       "Onu aramalı mıyım?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Büyük ihtimalle",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* ile, Türkçedeki -meli/-malı eki gibi, bir sonuç da çıkarılabilir: “hasta olmalı”. O zaman karşıtı *mustn't* değil, *can't* olur:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He must be ill.",
+       "O hasta olmalı."
+      ],
+      [
+       "That can't be true.",
+       "Bu doğru olamaz."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Eve gitmem gerek. (*have to* ile)",
+       "I have to go home."
+      ],
+      [
+       "Burada oynaman yasak. (*must* ile)",
+       "You must not play here."
+      ],
+      [
+       "O (kadın) çalışmak zorunda değil. (*have to* ile)",
+       "She does not have to work."
+      ],
+      [
+       "Dün beklemek zorunda kaldık.",
+       "We had to wait yesterday."
+      ],
+      [
+       "Bir şey yemelisin. (öğüt)",
+       "You should eat something."
+      ],
+      [
+       "Onlar evde olmalı. (*must* ile)",
+       "They must be at home."
+      ],
+      [
+       "Gelmem gerekiyor mu? (*have to* ile)",
+       "Do I have to come?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "“Geçmiş zaman” sayfasından sonra önerilir"
+}

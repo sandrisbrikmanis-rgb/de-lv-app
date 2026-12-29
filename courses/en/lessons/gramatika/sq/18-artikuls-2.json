@@ -1,0 +1,285 @@
+{
+ "id": "pageArticles2",
+ "title": "Nyja: rastet më të vështira",
+ "subtitle": "go to school, play the piano, in Latvia",
+ "intro": "Bazat i njeh nga faqja “Nyjat”. Këtu janë rastet ku gabohet lehtë, sepse trajta e shquar e shqipes nuk i përgjigjet gjithmonë nyjës angleze.",
+ "sections": [
+  {
+   "title": "Një, ky apo në përgjithësi?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Herën e parë përmendet me *a*, më tej me *the*, sepse atëherë është tashmë e qartë cili:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is a dog in the garden. The dog is black.",
+       "Në kopsht ka një qen. Qeni është i zi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kur flet për të gjithë në përgjithësi, përdor shumësin pa nyjë. Në shqip këtu është trajta e shquar, “qentë”, prandaj ki kujdes:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like dogs.",
+       "Më pëlqejnë qentë. (të gjithë, në përgjithësi)"
+      ],
+      [
+       "I like the dogs in this picture.",
+       "Më pëlqejnë qentë në këtë fotografi. (pikërisht këta)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Njësoj është me fjalët pa shumës: *I like music. I like the music in this film.*"
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hospital",
+       "spital"
+      ],
+      [
+       "piano",
+       "piano"
+      ],
+      [
+       "film",
+       "film"
+      ],
+      [
+       "same",
+       "i njëjtë"
+      ],
+      [
+       "sea",
+       "det"
+      ],
+      [
+       "the USA",
+       "SHBA"
+      ],
+      [
+       "bus",
+       "autobus"
+      ],
+      [
+       "football",
+       "futboll"
+      ],
+      [
+       "I am from",
+       "jam nga"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Shkolla, puna, shtrati",
+   "b": [
+    {
+     "t": "text",
+     "s": "Në këto shprehje nuk ka nyjë:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*go to school, be at school*",
+       "shkoj në shkollë, jam në shkollë"
+      ],
+      [
+       "*go to work, be at work*",
+       "shkoj në punë, jam në punë"
+      ],
+      [
+       "*go to bed, be in bed*",
+       "shkoj të fle, jam në shtrat"
+      ],
+      [
+       "*at home, by bus, by car*",
+       "në shtëpi, me autobus, me makinë"
+      ],
+      [
+       "*have breakfast, at night*",
+       "ha mëngjes, natën"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The children are at school.",
+       "Fëmijët janë në shkollë. (mësojnë)"
+      ],
+      [
+       "I am waiting in front of the school.",
+       "Po pres para shkollës. (bëhet fjalë për ndërtesën)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në anglishten britanike i sëmuri është *in hospital*, në Amerikë — *in the hospital*."
+    }
+   ]
+  },
+  {
+   "title": "Me *the*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*play the piano*",
+       "i bie pianos",
+       "por: *play football*"
+      ],
+      [
+       "*the sun, the moon*",
+       "dielli, hëna",
+       "ka vetëm një të tillë"
+      ],
+      [
+       "*the first, the best, the same*",
+       "i pari, më i miri, i njëjti"
+      ],
+      [
+       "*in the morning, in the evening*",
+       "në mëngjes, në mbrëmje",
+       "por: *at night*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mary plays the piano very well.",
+       "Mary i bie shumë mirë pianos."
+      ],
+      [
+       "We go to the same school.",
+       "Shkojmë në të njëjtën shkollë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Shtete, lumenj, male",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pa nyjë",
+       "*Latvia, London, Lake Geneva, Mount Everest*",
+       "shtetet, qytetet, liqenet, malet e veçanta (edhe pse në shqip janë të shquara: Franca, Tirana)"
+      ],
+      [
+       "me *the*",
+       "*the USA, the UK, the Netherlands*",
+       "shtetet që kanë në emër fjalën “shtete”, “mbretëri” ose një shumës"
+      ],
+      [
+       "me *the*",
+       "*the Thames, the Baltic Sea, the Alps*",
+       "lumenjtë, detet, vargmalet"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in the USA.",
+       "Ajo punon në SHBA."
+      ],
+      [
+       "The Thames is a long river.",
+       "Tamiza është një lumë i gjatë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Thirrmat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pas *what* ose *such* një emër i numërueshëm në njëjës kërkon *a* ose *an*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What a beautiful day!",
+       "Sa ditë e bukur!"
+      ],
+      [
+       "It was such a long film!",
+       "Ishte një film kaq i gjatë!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Fëmijëve u pëlqejnë macet. (në përgjithësi)",
+       "Children like cats."
+      ],
+      [
+       "Qeni është në kopsht. (qeni ynë)",
+       "The dog is in the garden."
+      ],
+      [
+       "Anna është në shkollë. (mëson)",
+       "Anna is at school."
+      ],
+      [
+       "Ai i bie pianos. (di t’i bjerë)",
+       "He plays the piano."
+      ],
+      [
+       "Jam nga Letonia.",
+       "I am from Latvia."
+      ],
+      [
+       "Jetojmë në të njëjtën shtëpi.",
+       "We live in the same house."
+      ],
+      [
+       "Sa qen i madh!",
+       "What a big dog!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 21"
+}

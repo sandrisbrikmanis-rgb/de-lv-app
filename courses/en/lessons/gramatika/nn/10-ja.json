@@ -1,0 +1,281 @@
+{
+ "id": "pageIf",
+ "title": "Dersom",
+ "subtitle": "if it rains, if I had time, if I had known",
+ "intro": "Med *if* set ein eit vilkår. Forma kjem an på om noko kan skje, om det ikkje er slik no, eller om det ikkje var slik den gongen.",
+ "sections": [
+  {
+   "title": "Tre typar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*If it rains, I will stay.*",
+       "Dersom det regnar, blir eg heime.",
+       "det kan verkeleg skje"
+      ],
+      [
+       "*If I had time, I would come.*",
+       "Dersom eg hadde tid, ville eg kome.",
+       "slik er det ikkje no"
+      ],
+      [
+       "*If I had known, I would have come.*",
+       "Dersom eg hadde visst det, ville eg ha kome.",
+       "slik var det ikkje den gongen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Delen med *if* kan stå først eller sist i setninga. Komma set ein berre når *if* står først."
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "if",
+       "dersom, om, viss"
+      ],
+      [
+       "unless",
+       "med mindre, dersom … ikkje"
+      ],
+      [
+       "hurry",
+       "skunde seg"
+      ],
+      [
+       "catch the bus",
+       "rekke bussen"
+      ],
+      [
+       "late",
+       "sein; *be late* — kome for seint"
+      ],
+      [
+       "key",
+       "nøkkel"
+      ],
+      [
+       "find",
+       "finne"
+      ],
+      [
+       "win → *won* → *won*",
+       "vinne"
+      ],
+      [
+       "know → *knew* → *known*",
+       "vite"
+      ],
+      [
+       "tell → *told* → *told*",
+       "seie, fortelje"
+      ],
+      [
+       "tired",
+       "trøytt"
+      ],
+      [
+       "sleep",
+       "sove"
+      ],
+      [
+       "happy",
+       "glad, lykkeleg"
+      ],
+      [
+       "drive",
+       "køyre (bil)"
+      ],
+      [
+       "wait",
+       "vente"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Det kan skje",
+   "b": [
+    {
+     "t": "text",
+     "s": "I delen med *if* er det presens, i den andre *will*, *can* eller imperativ. På norsk er det også presens etter «dersom»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you hurry, you will catch the bus.",
+       "Dersom du skundar deg, rekk du bussen."
+      ],
+      [
+       "I will call you if I find the key.",
+       "Eg skal ringje deg dersom eg finn nøkkelen."
+      ],
+      [
+       "If you are tired, go to bed!",
+       "Dersom du er trøytt, så gå og legg deg!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*unless* tyder «med mindre, dersom … ikkje», difor trengst ikkje *not*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We will be late unless we hurry.",
+       "Vi kjem for seint med mindre vi skundar oss."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dersom det var slik …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Det gjeld notida eller framtida, men i delen med *if* står fortidsforma. I den andre delen står *would* og grunnforma."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I had a car, I would drive to work.",
+       "Dersom eg hadde bil, ville eg køyre til arbeidet."
+      ],
+      [
+       "If I knew, I would tell you.",
+       "Dersom eg visste det, ville eg seie det til deg."
+      ],
+      [
+       "What would you do if you won?",
+       "Kva ville du gjere dersom du vann?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ved *be* passar *were* her for alle personar: *if I were, if he were*. I samtale høyrer du også *if I was*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I were you, I would wait.",
+       "Dersom eg var deg, ville eg vente."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dersom det hadde vore slik …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Det er over, og ingenting kan endrast lenger. I delen med *if* står *had* og den tredje forma, i den andre *would have* og den tredje forma."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you had asked me, I would have helped you.",
+       "Dersom du hadde spurt meg, ville eg ha hjelpt deg."
+      ],
+      [
+       "We would have come if it had not rained.",
+       "Vi ville ha kome dersom det ikkje hadde regna."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Eg skulle ønskje …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Med *I wish* seier ein «eg skulle ønskje det var annleis». Om notida følgjer fortidsforma, om det som alt har hendt, *had* og den tredje forma:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I wish I had a brother.",
+       "Eg skulle ønskje eg hadde ein bror."
+      ],
+      [
+       "I wish I had stayed at home.",
+       "Eg skulle ønskje eg hadde vorte heime."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "På norsk kan det same ordet stå i begge delane: «Hadde eg visst det, hadde eg kome.» På engelsk står *would* berre i den eine delen, og det er ikkje delen med *if*."
+    },
+    {
+     "t": "text",
+     "s": "*if* er «dersom», *when* er «når»: *when he comes* — det er sikkert at han kjem, *if he comes* — kanskje."
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dersom ho kjem, blir eg glad.",
+       "If she comes, I will be happy."
+      ],
+      [
+       "Dersom du er trøytt, så sov!",
+       "If you are tired, sleep!"
+      ],
+      [
+       "Dersom eg hadde tid, ville eg lese.",
+       "If I had time, I would read."
+      ],
+      [
+       "Kva ville du seie?",
+       "What would you say?"
+      ],
+      [
+       "Dersom eg var deg, ville eg ikkje gå.",
+       "If I were you, I would not go."
+      ],
+      [
+       "Dersom eg hadde visst det, ville eg ha kome.",
+       "If I had known, I would have come."
+      ],
+      [
+       "Eg skulle ønskje eg hadde ein hund.",
+       "I wish I had a dog."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter sidene «Fortid» og «Eg kunne, eg ville gjerne»"
+}

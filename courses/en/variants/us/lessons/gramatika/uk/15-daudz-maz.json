@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Багато, мало, хтось, ніхто",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Спочатку треба знати, чи можна річ полічити: *one apple, two apples*. Воду й гроші англійською так не лічать, тому слова інші.",
+ "sections": [
+  {
+   "title": "Що не можна полічити",
+   "b": [
+    {
+     "t": "text",
+     "s": "Деякі слова в англійській мові не мають множини, і *a* перед ними не ставлять: *water, bread, money, time*, а також *information, advice, news, furniture, homework*. Українською деякі з них стоять у множині: гроші, новини, меблі."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "Ця інформація важлива."
+      ],
+      [
+       "The news is good.",
+       "Новини добрі."
+      ],
+      [
+       "I need some advice.",
+       "Мені потрібна порада."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Якщо потрібна одна, кажи *a piece of advice* — одна порада."
+    }
+   ]
+  },
+  {
+   "title": "Слова",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "гроші"
+      ],
+      [
+       "advice",
+       "порада, поради"
+      ],
+      [
+       "news",
+       "новина, новини"
+      ],
+      [
+       "furniture",
+       "меблі"
+      ],
+      [
+       "important",
+       "важливий"
+      ],
+      [
+       "need",
+       "потребувати"
+      ],
+      [
+       "cost",
+       "коштувати"
+      ],
+      [
+       "know → *knew*",
+       "знати"
+      ],
+      [
+       "buy → *bought*",
+       "купувати"
+      ],
+      [
+       "at the door",
+       "біля дверей"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Багато й мало",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "скільки?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "багато",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "кілька, трохи",
+       "a few",
+       "a little"
+      ],
+      [
+       "(за)мало",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Скільки в тебе книжок?"
+      ],
+      [
+       "How much does it cost?",
+       "Скільки це коштує?"
+      ],
+      [
+       "We have a lot of time.",
+       "У нас багато часу."
+      ],
+      [
+       "I don't have much money.",
+       "У мене небагато грошей."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "У звичайному реченні в розмові кажуть *a lot of*; *much* і *many* частіше вживають у питанні й запереченні."
+    },
+    {
+     "t": "text",
+     "s": "Маленьке *a* змінює значення: з *a* щось є, без *a* цього замало."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "У мене є трохи часу."
+      ],
+      [
+       "I have little time.",
+       "У мене мало часу."
+      ],
+      [
+       "A few people came.",
+       "Прийшло кілька людей."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "У розмові замість «мало» частіше кажуть *very little* або *not much*: *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "Мало хто це знає."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Хтось, щось, ніхто",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "хтось, щось, десь"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "хтось, щось, десь; ніхто, ніщо, ніде",
+       "у питанні та після *not*"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "ніхто, ніщо, ніде"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "усі, усе, усюди"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "Хтось стоїть біля дверей."
+      ],
+      [
+       "Everybody knows him.",
+       "Його всі знають."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*everybody* — це «усі», але дієслово таке, як після *he*: *everybody knows*. Замість *-body* підходить також *-one*: *someone, everyone*; лише *no one* пишуть окремо."
+    }
+   ]
+  },
+  {
+   "title": "Зверни увагу: одне заперечення",
+   "b": [
+    {
+     "t": "text",
+     "s": "Українською є два заперечення: «нікого немає». Англійською досить одного: або *not*, або *nobody*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Тут нікого немає."
+      ],
+      [
+       "I don't know anybody here.",
+       "Я тут нікого не знаю."
+      ],
+      [
+       "I saw nothing.",
+       "Я нічого не бачив."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Переклади",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Скільки в тебе яблук?",
+       "How many apples do you have?"
+      ],
+      [
+       "Скільки в тебе грошей?",
+       "How much money do you have?"
+      ],
+      [
+       "Я купив кілька книжок. (з *few*)",
+       "I bought a few books."
+      ],
+      [
+       "Тут мало води. (з *little*)",
+       "There is little water here."
+      ],
+      [
+       "Він нічого не сказав. (з *did not*)",
+       "He did not say anything."
+      ],
+      [
+       "Є хтось удома?",
+       "Is anybody at home?"
+      ],
+      [
+       "Усі працюють. (зараз)",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Рекомендовано після уроку 21"
+}

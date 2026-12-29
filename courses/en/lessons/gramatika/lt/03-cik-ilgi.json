@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "Kiek laiko jau?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "Lietuviškai sakome esamuoju laiku: „aš čia gyvenu jau dešimt metų“. Angliškai čia reikia *have*, nes kalbama apie laiką nuo praeities iki šios akimirkos.",
+ "sections": [
+  {
+   "title": "Nuo anksčiau iki dabar",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei kas nors prasidėjo anksčiau ir tebesitęsia dabar, sakyk *have* arba *has* ir trečiąją formą."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "Mes šiame name gyvename jau penkerius metus."
+      ],
+      [
+       "I have known Paul since January.",
+       "Aš pažįstu Paulą nuo sausio."
+      ],
+      [
+       "She has been ill since Monday.",
+       "Ji serga nuo pirmadienio."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Šia reikšme negalima sakyti *I live here for five years*."
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "kiek laiko, ar ilgai"
+      ],
+      [
+       "for",
+       "jau (tiek laiko)"
+      ],
+      [
+       "since",
+       "nuo (kada)"
+      ],
+      [
+       "week",
+       "savaitė"
+      ],
+      [
+       "May",
+       "gegužė"
+      ],
+      [
+       "wait",
+       "laukti"
+      ],
+      [
+       "know → *knew* → *known*",
+       "žinoti, pažinoti"
+      ],
+      [
+       "all day",
+       "visą dieną"
+      ],
+      [
+       "hour",
+       "valanda"
+      ],
+      [
+       "shop",
+       "parduotuvė"
+      ],
+      [
+       "learn English",
+       "mokytis anglų kalbos"
+      ],
+      [
+       "for a long time",
+       "ilgai, jau seniai"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* ar *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + kiek laiko",
+       "*for two hours* — (jau) dvi valandas",
+       "valandos, dienos, metai"
+      ],
+      [
+       "*since* + nuo kurio momento",
+       "*since Monday* — nuo pirmadienio",
+       "diena, mėnuo, metai, įvykis"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop has been closed for a week.",
+       "Parduotuvė uždaryta jau savaitę."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Šį krepšį aš turiu nuo praėjusių metų."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "Jam muzika patinka nuo vaikystės."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — veiksmas, kuris tęsiasi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei nori pabrėžti, kad veiksmas visą laiką tęsiasi arba ką tik baigėsi, sakyk *have been* arba *has been* ir veiksmažodį su *-ing*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "Kiek laiko tu jau lauki?"
+      ],
+      [
+       "It has been raining all day.",
+       "Visą dieną lyja."
+      ],
+      [
+       "We have been learning English since January.",
+       "Mes mokomės anglų kalbos nuo sausio."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "Tavo rankos nešvarios. Ar tu kasei žemę?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Su *be, know, like* ir su *have*, kai jis reiškia „turėti“, ši forma paprastai nevartojama: *I have known him for years.* Su *live* ir *work* tinka abi formos."
+    }
+   ]
+  },
+  {
+   "title": "Ar tai dar tęsiasi?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*for* vartojama ir su paprastuoju būtuoju laiku. Tada viskas jau pasibaigę:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Aš dvejus metus gyvenau Londone. (dabar nebe)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "Aš Londone gyvenu jau dvejus metus. (dar ir dabar)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* ir *this week* dar nesibaigė, todėl su jais dažnai vartojama *have*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "Šiandien aš parašiau tris laiškus."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kiek laiko tu čia jau gyveni? (be *-ing*)",
+       "How long have you lived here?"
+      ],
+      [
+       "Paulas serga nuo antradienio.",
+       "Paul has been ill since Tuesday."
+      ],
+      [
+       "Aš jį pažįstu jau penkerius metus.",
+       "I have known him for five years."
+      ],
+      [
+       "Aš laukiu jau dvi valandas. (su *-ing*)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Lyja jau tris valandas.",
+       "It has been raining for three hours."
+      ],
+      [
+       "Šį šunį mes turime nuo gegužės.",
+       "We have had this dog since May."
+      ],
+      [
+       "Ji dvejus metus dirbo Londone. (dabar nebe)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po puslapio „Būtasis laikas“"
+}

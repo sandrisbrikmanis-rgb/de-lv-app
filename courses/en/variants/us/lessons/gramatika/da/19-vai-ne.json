@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "Ikke også? Det gør jeg også!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "På dansk kan man nøjes med »ikke?« eller »vel?« og »mig også«. På engelsk gentager man i begge tilfælde hjælpeordet fra den første sætning, omtrent som i »det gør jeg også«.",
+ "sections": [
+  {
+   "title": "Hvilket ord skal gentages?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "det samme ord"
+      ],
+      [
+       "*have* med den tredje form: *you have eaten*",
+       "*have* eller *has*"
+      ],
+      [
+       "almindelig nutid: *you live, you have a car*",
+       "*do* eller *does*"
+      ],
+      [
+       "almindelig datid: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Det er koldt i dag, ikke?"
+      ],
+      [
+       "You live here, don't you?",
+       "Du bor her, ikke?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "Paul gik hjem, ikke?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "træt"
+      ],
+      [
+       "hungry",
+       "sulten"
+      ],
+      [
+       "tomorrow",
+       "i morgen"
+      ],
+      [
+       "know",
+       "vide"
+      ],
+      [
+       "think",
+       "tro, synes, tænke"
+      ],
+      [
+       "hope",
+       "håbe"
+      ],
+      [
+       "swim",
+       "svømme"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ikke? Vel?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når sætningen er uden nægtelse, er der nægtelse til sidst (som »ikke?«). Når der er nægtelse i sætningen, er der ingen til sidst (som »vel?«)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Hun kan svømme, ikke?"
+      ],
+      [
+       "You aren't sick, are you?",
+       "Du er ikke syg, vel?"
+      ],
+      [
+       "They haven't come, have they?",
+       "De er ikke kommet, vel?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Til sidst står der altid et stedord (*he, she, it* …), ikke navnet *Paul*. Efter *I am* siger man *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Når stemmen falder til sidst, venter man bare, at den anden er enig; når den stiger, spørger man virkelig."
+    }
+   ]
+  },
+  {
+   "title": "Det gør jeg også, det gør jeg heller ikke",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Det gør jeg også. Mig også.",
+       "svar på en sætning uden nægtelse"
+      ],
+      [
+       "*Neither … I.*",
+       "Det gør jeg heller ikke. Heller ikke mig.",
+       "svar på en nægtelse"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Jeg er træt. – Det er jeg også."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Jeg kan lide te. – Det kan jeg også."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "Jeg kan ikke lide suppe. – Det kan jeg heller ikke."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "Mary gik hjem, og det gjorde Paul også."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I samtale kan man sige det mere enkelt: *Me too* (mig også) og *Me neither* (heller ikke mig)."
+    }
+   ]
+  },
+  {
+   "title": "Korte svar",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "Har du spist? – Ja, det har jeg."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "Kommer han? – Nej, det gør han ikke."
+      ],
+      [
+       "Is he sick? – I think so.",
+       "Er han syg? – Det tror jeg."
+      ],
+      [
+       "Is he sick? – I don't think so.",
+       "Er han syg? – Det tror jeg ikke."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "Regner det? – Det håber jeg ikke."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Du er træt, ikke?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Hun arbejder her, ikke?",
+       "She works here, doesn't she?"
+      ],
+      [
+       "De kom, ikke?",
+       "They came, didn't they?"
+      ],
+      [
+       "Du kan ikke komme, vel?",
+       "You can't come, can you?"
+      ],
+      [
+       "Jeg er sulten. – Det er jeg også. (med *so*)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "Jeg ved det ikke. – Det gør jeg heller ikke. (med *neither*)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "Kommer han? – Det tror jeg. (med *will*)",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter siderne »Fortid« og »Fremtid«"
+}

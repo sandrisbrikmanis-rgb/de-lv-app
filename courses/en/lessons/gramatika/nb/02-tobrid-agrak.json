@@ -1,0 +1,358 @@
+{
+ "id": "pagePastMore",
+ "title": "Hva som pågikk, og hvordan det var før",
+ "subtitle": "I was reading, I used to live, he had gone",
+ "intro": "Til en fortelling er det ikke nok med *I went*. Her lærer du å si hva som pågikk akkurat da, hvordan det var før, og hva som allerede hadde skjedd.",
+ "sections": [
+  {
+   "title": "Tre nye former",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I was reading*",
+       "jeg leste, jeg holdt på å lese",
+       "handlingen pågikk fortsatt akkurat da"
+      ],
+      [
+       "*I used to live*",
+       "jeg bodde før",
+       "slik var det før, men ikke nå lenger"
+      ],
+      [
+       "*he had gone*",
+       "han hadde gått",
+       "det skjedde før noe annet skjedde"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when he came.",
+       "Jeg leste da han kom."
+      ],
+      [
+       "I used to live in London.",
+       "Før bodde jeg i London."
+      ],
+      [
+       "When I came home, he had already gone.",
+       "Da jeg kom hjem, hadde han allerede gått."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "when",
+       "når; da"
+      ],
+      [
+       "while",
+       "mens"
+      ],
+      [
+       "before",
+       "før, tidligere"
+      ],
+      [
+       "yesterday evening",
+       "i går kveld"
+      ],
+      [
+       "ring → *rang* → *rung*",
+       "å ringe"
+      ],
+      [
+       "fall → *fell* → *fallen*",
+       "å falle"
+      ],
+      [
+       "leave → *left* → *left*",
+       "å gå, å dra, å reise"
+      ],
+      [
+       "know → *knew* → *known*",
+       "å vite, å kjenne"
+      ],
+      [
+       "hungry",
+       "sulten"
+      ],
+      [
+       "tired",
+       "trett"
+      ],
+      [
+       "sleep → *slept* → *slept*",
+       "å sove"
+      ],
+      [
+       "train",
+       "tog"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I was reading* — handlingen pågikk",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ta *was* eller *were* og verbet med *-ing*. Det er den samme formen som *I am reading*, bare i fortid."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*be*",
+      "*read*",
+      "*play*"
+     ],
+     "rows": [
+      [
+       "I",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "he / she / it",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "we",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "they",
+       "were",
+       "reading",
+       "playing"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What were you doing yesterday evening?",
+       "Hva gjorde du i går kveld?"
+      ],
+      [
+       "It was raining and we were sitting at home.",
+       "Det regnet, og vi satt hjemme."
+      ],
+      [
+       "The children were not sleeping.",
+       "Barna sov ikke."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ofte står det to former i samme setning: *I was reading* viser hva som pågikk, og *he came* hva som skjedde imens."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The phone rang while we were eating.",
+       "Telefonen ringte mens vi spiste."
+      ],
+      [
+       "Paul was climbing a tree when he fell.",
+       "Paul holdt på å klatre opp i et tre da han falt ned."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *know, like, want* og med *have* når det betyr «å eie», bruker man vanligvis ikke formen med *-ing*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I knew him well.",
+       "Jeg kjente ham godt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I used to live* — før, men ikke nå lenger",
+   "b": [
+    {
+     "t": "text",
+     "s": "Si *used to* (jo:st to) og grunnformen. Slik forteller man hvordan det var før, eller hva man pleide å gjøre."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Grandmother used to sing in the evening.",
+       "Bestemor pleide å synge om kvelden."
+      ],
+      [
+       "There used to be a mill here.",
+       "Før lå det en mølle her."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Etter *did* skriver man *use to*, uten *-d*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you use to play here?",
+       "Pleide du å leke her før?"
+      ],
+      [
+       "I didn't use to like soup.",
+       "Før likte jeg ikke suppe."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Norsk har både «pleide å» og «pleier å», men den engelske formen finnes ikke i presens. Om det du pleier å gjøre nå, sier du *I usually read*."
+    }
+   ]
+  },
+  {
+   "title": "*he had gone* — enda tidligere",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ta *had* og den tredje formen; den er lik for alle personer. Du trenger denne formen når du forteller om fortiden og vil vise at noe hadde skjedd enda tidligere. Kort sier man *I'd, he'd*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The train had already left when we came to the station.",
+       "Da vi kom til stasjonen, hadde toget allerede gått."
+      ],
+      [
+       "I was hungry because I had not eaten.",
+       "Jeg var sulten fordi jeg ikke hadde spist."
+      ],
+      [
+       "She had never seen a wolf before.",
+       "Hun hadde aldri sett en ulv før."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når du forteller om hendelsene i den rekkefølgen de skjedde, er vanlig fortid nok:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He opened the door, went in and sat down.",
+       "Han åpnet døren, gikk inn og satte seg."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "På norsk kan «leste» bety både «holdt på å lese» og «leste og ble ferdig». På engelsk må man velge:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when you called.",
+       "Jeg leste da du ringte."
+      ],
+      [
+       "I read that book last year.",
+       "I fjor leste jeg den boken."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Fortidsformen *read* skrives som grunnformen, men uttales (red)."
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hva gjorde du da jeg kom? (akkurat da)",
+       "What were you doing when I came?"
+      ],
+      [
+       "Vi spiste da Anna kom. (akkurat da)",
+       "We were eating when Anna came."
+      ],
+      [
+       "Mary sov ikke, hun leste. (akkurat da)",
+       "Mary was not sleeping; she was reading."
+      ],
+      [
+       "Før hadde jeg en hund. (med *used to*)",
+       "I used to have a dog."
+      ],
+      [
+       "Før bodde Paul her. (med *used to*)",
+       "Paul used to live here."
+      ],
+      [
+       "Jeg var trett fordi jeg ikke hadde sovet.",
+       "I was tired because I had not slept."
+      ],
+      [
+       "De hadde allerede gått. (med *go*)",
+       "They had already gone."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter siden «Fortid»"
+}

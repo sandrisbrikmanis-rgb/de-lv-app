@@ -1,0 +1,266 @@
+{
+ "id": "pageCouldWould",
+ "title": "Je pourrais, je voudrais",
+ "subtitle": "could, would, might",
+ "intro": "Trois petits mots permettent de parler avec politesse et prudence : *could* (je pourrais), *would* (je voudrais, je ferais) et *might* (peut-être).",
+ "sections": [
+  {
+   "title": "Trois mots, une seule forme",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*could* (koud)",
+       "je pouvais, je savais ; je pourrais"
+      ],
+      [
+       "*would* (woud)",
+       "le conditionnel : je viendrais, je ferais"
+      ],
+      [
+       "*might* (maït)",
+       "peut-être, il se peut que"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ils sont suivis de la base verbale sans *to*, et leur forme est la même à toutes les personnes. Dans la question, ils passent devant ; dans la négation, on ajoute *not* ; *do* n’est pas nécessaire."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could you help me, please?",
+       "Pourriez-vous m’aider, s’il vous plaît ?"
+      ],
+      [
+       "What would you do?",
+       "Que ferais-tu ?"
+      ],
+      [
+       "It might rain.",
+       "Il va peut-être pleuvoir."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "would like",
+       "je voudrais, tu voudrais…"
+      ],
+      [
+       "a cup of tea",
+       "une tasse de thé"
+      ],
+      [
+       "coffee",
+       "le café"
+      ],
+      [
+       "cinema",
+       "le cinéma"
+      ],
+      [
+       "be able to",
+       "pouvoir, être capable de"
+      ],
+      [
+       "use",
+       "utiliser, se servir de"
+      ],
+      [
+       "maybe",
+       "peut-être"
+      ],
+      [
+       "swim",
+       "nager"
+      ],
+      [
+       "find",
+       "trouver"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*could* — je pouvais et je pourrais",
+   "b": [
+    {
+     "t": "text",
+     "s": "Au passé, *could* signifie « savais » ou « pouvais » :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I could swim when I was five.",
+       "Je savais nager quand j’avais cinq ans."
+      ],
+      [
+       "She couldn't open the door.",
+       "Elle ne pouvait pas ouvrir la porte."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Si l’on a réussi à faire quelque chose une fois, on dit généralement *was able to* :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We were able to open the window.",
+       "Nous avons réussi à ouvrir la fenêtre."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dans une demande ou une proposition, *could* correspond au conditionnel « pourrais ». C’est plus poli que *can* :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could I use your phone?",
+       "Est-ce que je pourrais utiliser votre téléphone ?"
+      ],
+      [
+       "We could go to the cinema.",
+       "Nous pourrions aller au cinéma."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*would* — je voudrais, je ferais",
+   "b": [
+    {
+     "t": "text",
+     "s": "*I would like* est un « je voudrais » poli. Dans la conversation, on dit *I'd like*. *I want* est beaucoup plus direct."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I would like a cup of tea.",
+       "Je voudrais une tasse de thé."
+      ],
+      [
+       "I would like to go home.",
+       "Je voudrais rentrer à la maison."
+      ],
+      [
+       "Would you like some soup?",
+       "Voudriez-vous de la soupe ?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ne confonds pas : *I like* dit ce qu’on aime en général, *I'd like* ce qu’on veut maintenant."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like tea.",
+       "J’aime le thé."
+      ],
+      [
+       "I'd like tea, please.",
+       "Je voudrais du thé, s’il vous plaît."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*might* et *may* — peut-être",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ici, les deux signifient presque la même chose : c’est possible, mais ce n’est pas sûr."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He might not come.",
+       "Il ne viendra peut-être pas."
+      ],
+      [
+       "She may be at home.",
+       "Il se peut qu’elle soit à la maison."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*may be* s’écrit en deux mots quand c’est un verbe, un peu comme « peut être ». *maybe*, en un seul mot, signifie « peut-être » et se place le plus souvent en début de phrase :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Maybe she is at home.",
+       "Peut-être qu’elle est à la maison."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduis",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Je voudrais une tasse de café.",
+       "I would like a cup of coffee."
+      ],
+      [
+       "Voudrais-tu du pain ?",
+       "Would you like some bread?"
+      ],
+      [
+       "Pourriez-vous fermer la fenêtre ?",
+       "Could you close the window?"
+      ],
+      [
+       "Nous pourrions rester à la maison.",
+       "We could stay at home."
+      ],
+      [
+       "Je savais lire quand j’avais cinq ans.",
+       "I could read when I was five."
+      ],
+      [
+       "Je ne pouvais pas trouver la clé.",
+       "I could not find the key."
+      ],
+      [
+       "Elle est peut-être malade. (avec *might*)",
+       "She might be ill."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Conseillé après la leçon 21"
+}

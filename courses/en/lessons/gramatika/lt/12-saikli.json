@@ -1,0 +1,267 @@
+{
+ "id": "pageConnectors",
+ "title": "Jungtukai",
+ "subtitle": "so, although, while, until, so that",
+ "intro": "*and, or, but* ir *because* jau žinai. Čia yra dar keli žodžiai, kuriais sujungiami sakiniai.",
+ "sections": [
+  {
+   "title": "Kodėl ir nepaisant ko",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*so*",
+       "todėl"
+      ],
+      [
+       "*because of* + daiktavardis",
+       "dėl"
+      ],
+      [
+       "*although*",
+       "nors"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It was raining, so we stayed at home.",
+       "Lijo, todėl mes likome namie."
+      ],
+      [
+       "We stayed at home because of the rain.",
+       "Mes likome namie dėl lietaus."
+      ],
+      [
+       "Although it was raining, we went out.",
+       "Nors lijo, mes išėjome į lauką."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "stay",
+       "likti"
+      ],
+      [
+       "wait",
+       "laukti"
+      ],
+      [
+       "buy",
+       "pirkti"
+      ],
+      [
+       "wash",
+       "plauti"
+      ],
+      [
+       "understand",
+       "suprasti"
+      ],
+      [
+       "tired",
+       "pavargęs"
+      ],
+      [
+       "sleep",
+       "miegoti"
+      ],
+      [
+       "tomorrow",
+       "rytoj"
+      ],
+      [
+       "coffee",
+       "kava"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kada?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*while*",
+       "kol, kai",
+       "tuo metu"
+      ],
+      [
+       "*until*",
+       "kol",
+       "iki to momento"
+      ],
+      [
+       "*as soon as*",
+       "kai tik"
+      ],
+      [
+       "*before*",
+       "prieš"
+      ],
+      [
+       "*after*",
+       "po to, kai"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Lietuviškai „kol“ gali reikšti ir *while*, ir *until*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait here while I buy the bread!",
+       "Palauk čia, kol aš perku duoną!"
+      ],
+      [
+       "Wait here until I come back!",
+       "Palauk čia, kol aš grįšiu!"
+      ],
+      [
+       "Call me as soon as you get home!",
+       "Paskambink man, kai tik būsi namie!"
+      ],
+      [
+       "Wash your hands before you eat!",
+       "Nusiplauk rankas prieš valgydamas!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po šių žodžių apie ateitį kalbama esamuoju laiku, be *will*."
+    }
+   ]
+  },
+  {
+   "title": "Kad",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei veikėjas kitas, sakyk *so that*; po jo dažnai eina *can* arba *could*. Jei veikėjas tas pats, dažnai pakanka *to*: *I came to help you.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Speak slowly so that I can understand you!",
+       "Kalbėk lėtai, kad galėčiau tave suprasti!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ir… ir, arba… arba, nei… nei",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*both … and*",
+       "ir … ir"
+      ],
+      [
+       "*either … or*",
+       "arba … arba"
+      ],
+      [
+       "*neither … nor*",
+       "nei … nei"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Both Paul and Mary are coming.",
+       "Ateis ir Paulas, ir Mary."
+      ],
+      [
+       "You can have either tea or coffee.",
+       "Gali gauti arba arbatos, arba kavos."
+      ],
+      [
+       "Neither Paul nor Mary came.",
+       "Neatėjo nei Paulas, nei Mary."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Su *neither … nor* neigimas jau pasakytas, todėl *not* nebereikia."
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Angliškai viename sakinyje *although* ir *but* kartu nevartojami. Kartu nevartojami ir *because* bei *so*. Pakanka vieno."
+    },
+    {
+     "t": "text",
+     "s": "Jei sakinys prasideda žodžiu *although, when, while* arba *because*, dalys atskiriamos kableliu. Jei šis žodis yra viduryje, kablelis paprastai nerašomas."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Aš neatėjau, nes sirgau.",
+       "I did not come because I was ill."
+      ],
+      [
+       "Jis sirgo, todėl neatėjo.",
+       "He was ill, so he did not come."
+      ],
+      [
+       "Nors ji buvo pavargusi, ji dirbo.",
+       "Although she was tired, she worked."
+      ],
+      [
+       "Kol aš skaičiau, vaikai miegojo. (abiejose dalyse *-ing*)",
+       "While I was reading, the children were sleeping."
+      ],
+      [
+       "Palauk, kol aš ateisiu!",
+       "Wait until I come!"
+      ],
+      [
+       "Uždaryk duris prieš išeidamas į lauką!",
+       "Close the door before you go out!"
+      ],
+      [
+       "Ateik arba šiandien, arba rytoj!",
+       "Come either today or tomorrow!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po puslapio „Kas tuo metu vyko ir kaip buvo anksčiau“"
+}

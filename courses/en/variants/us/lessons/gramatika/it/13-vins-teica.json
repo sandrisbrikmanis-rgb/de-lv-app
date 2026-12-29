@@ -1,0 +1,240 @@
+{
+ "id": "pageReported",
+ "title": "Ha detto che…",
+ "subtitle": "he said he was sick, she asked where I lived",
+ "intro": "Quando riferisci le parole di un altro, in italiano si dice «ha detto che era malato», ma spesso anche «ha detto che è malato». In inglese dopo *said* il tempo di solito fa un passo indietro: *he said he was sick*.",
+ "sections": [
+  {
+   "title": "Un passo indietro",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*am, is* → *was*, *are* → *were*",
+       "è, sono"
+      ],
+      [
+       "*live* → *lived*",
+       "vive"
+      ],
+      [
+       "*went, have gone* → *had gone*",
+       "è andato"
+      ],
+      [
+       "*will* → *would*",
+       "(il futuro) verrà → sarebbe venuto"
+      ],
+      [
+       "*can* → *could*",
+       "può, sa"
+      ],
+      [
+       "*must, have to* → *had to*",
+       "deve"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He said that he was sick.",
+       "Ha detto che era malato."
+      ],
+      [
+       "She said she would come.",
+       "Ha detto che sarebbe venuta."
+      ],
+      [
+       "Paul said he couldn't swim.",
+       "Paul ha detto che non sapeva nuotare."
+      ],
+      [
+       "They said they had seen a wolf.",
+       "Hanno detto che avevano visto un lupo."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "La parola *that* (che) si può omettere, e davanti non si mette la virgola. Attenzione: «ha detto che sarebbe venuta» è *she said she would come*, senza *have*."
+    },
+    {
+     "t": "text",
+     "s": "Cambiano anche la persona e le parole di tempo: *I* → *he* o *she*, *tomorrow* → *the next day*, *yesterday* → *the day before*."
+    }
+   ]
+  },
+  {
+   "title": "Vocaboli",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "dire (a qualcuno)"
+      ],
+      [
+       "swim",
+       "nuotare"
+      ],
+      [
+       "tired",
+       "stanco"
+      ],
+      [
+       "hungry",
+       "affamato, che ha fame"
+      ],
+      [
+       "know",
+       "sapere"
+      ],
+      [
+       "station",
+       "stazione"
+      ],
+      [
+       "happy",
+       "felice, contento"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Quando il tempo non cambia",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se all’inizio c’è il presente, tutto resta com’era. Anche dopo *said* il tempo può restare uguale, se la cosa è ancora così:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He says he is sick.",
+       "Dice che è malato."
+      ],
+      [
+       "She said she lives in London.",
+       "Ha detto che vive a Londra. (ancora adesso)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*say* o *tell*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dopo *tell* si dice subito a chi, senza *to*. Dopo *say* la persona non si nomina, oppure si aggiunge con *to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me that he was tired.",
+       "Mi ha detto che era stanco."
+      ],
+      [
+       "What did she say to you?",
+       "Che cosa ti ha detto lei?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ha chiesto dove…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nella domanda riferita l’ordine delle parole è quello di una frase normale: *do, does, did* non servono. «Se» è *if*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She asked where I lived.",
+       "Ha chiesto dove vivevo."
+      ],
+      [
+       "He asked if I was hungry.",
+       "Ha chiesto se avevo fame."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "È così anche nella domanda cortese e dopo *I don't know*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Do you know where the station is?",
+       "Sa dov’è la stazione?"
+      ],
+      [
+       "I don't know what he wants.",
+       "Non so che cosa vuole."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Attenzione",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se riferisci una richiesta o un ordine, di’ *ask* o *tell* e *to*: *He told me to wait.* — Mi ha detto di aspettare."
+    }
+   ]
+  },
+  {
+   "title": "Traduci",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Lei ha detto che era felice.",
+       "She said that she was happy."
+      ],
+      [
+       "Lui ha detto che avrebbe aiutato.",
+       "He said that he would help."
+      ],
+      [
+       "Gli ho detto che non avevo tempo. (con *tell* e *no*)",
+       "I told him that I had no time."
+      ],
+      [
+       "Mary dice che è malata.",
+       "Mary says that she is sick."
+      ],
+      [
+       "Lei ha chiesto dov’era Paul.",
+       "She asked where Paul was."
+      ],
+      [
+       "Lui ha chiesto se sapevo cantare.",
+       "He asked if I could sing."
+      ],
+      [
+       "Sai dove vive lui?",
+       "Do you know where he lives?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Consigliata dopo le pagine «Il passato» e «Che cosa succedeva e com’era una volta»"
+}

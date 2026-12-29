@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "Hur länge har det pågått?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "På svenska säger man ”jag har bott här i tio år”. Engelskan gör likadant: här behövs *have*, för det gäller tiden från en tidigare tidpunkt fram till nu.",
+ "sections": [
+  {
+   "title": "Från en tidigare tid fram till nu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om något började tidigare och fortfarande pågår säger man *have* eller *has* och tredje formen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "Vi har bott i det här huset i fem år."
+      ],
+      [
+       "I have known Paul since January.",
+       "Jag har känt Paul sedan i januari."
+      ],
+      [
+       "She has been ill since Monday.",
+       "Hon har varit sjuk sedan i måndags."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I den här betydelsen kan man inte säga *I live here for five years*."
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "hur länge"
+      ],
+      [
+       "for",
+       "i (så länge)"
+      ],
+      [
+       "since",
+       "sedan"
+      ],
+      [
+       "week",
+       "vecka"
+      ],
+      [
+       "May",
+       "maj"
+      ],
+      [
+       "wait",
+       "vänta"
+      ],
+      [
+       "know → *knew* → *known*",
+       "veta, känna"
+      ],
+      [
+       "all day",
+       "hela dagen"
+      ],
+      [
+       "hour",
+       "timme"
+      ],
+      [
+       "shop",
+       "affär, butik"
+      ],
+      [
+       "learn English",
+       "lära sig engelska"
+      ],
+      [
+       "for a long time",
+       "länge, sedan länge"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* eller *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + hur länge",
+       "*for two hours* — i två timmar",
+       "timmar, dagar, år"
+      ],
+      [
+       "*since* + från vilken tidpunkt",
+       "*since Monday* — sedan i måndags",
+       "dag, månad, år, händelse"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop has been closed for a week.",
+       "Affären har varit stängd i en vecka."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Jag har haft den här väskan sedan förra året."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "Han har tyckt om musik sedan han var barn."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — en handling som pågår",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om man vill betona att handlingen har pågått hela tiden eller just har tagit slut säger man *have been* eller *has been* och verbet med *-ing*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "Hur länge har du väntat?"
+      ],
+      [
+       "It has been raining all day.",
+       "Det har regnat hela dagen."
+      ],
+      [
+       "We have been learning English since January.",
+       "Vi har läst engelska sedan i januari."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "Du är smutsig om händerna. Har du grävt?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *be, know, like* och med *have* i betydelsen ”äga, ha” använder man oftast inte den här formen: *I have known him for years.* Med *live* och *work* passar båda formerna."
+    }
+   ]
+  },
+  {
+   "title": "Pågår det fortfarande?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*for* används också i vanligt preteritum. Då är allt redan slut:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Jag bodde i London i två år. (inte längre)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "Jag har bott i London i två år. (bor kvar)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* och *this week* är inte slut än, och därför använder man ofta *have* med dem:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "I dag har jag skrivit tre brev."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hur länge har du bott här? (utan *-ing*)",
+       "How long have you lived here?"
+      ],
+      [
+       "Paul har varit sjuk sedan i tisdags.",
+       "Paul has been ill since Tuesday."
+      ],
+      [
+       "Jag har känt honom i fem år.",
+       "I have known him for five years."
+      ],
+      [
+       "Jag har väntat i två timmar. (med *-ing*)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Det har regnat i tre timmar. (med *-ing*)",
+       "It has been raining for three hours."
+      ],
+      [
+       "Vi har haft den här hunden sedan i maj.",
+       "We have had this dog since May."
+      ],
+      [
+       "Hon arbetade i London i två år. (inte längre)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter sidan ”Dåtid”"
+}

@@ -1,0 +1,258 @@
+{
+ "id": "pagePassive",
+ "title": "Was gebaut wurde, was gerade gemacht wird",
+ "subtitle": "it is made, it was built, I was told",
+ "intro": "Manchmal ist nicht wichtig oder nicht bekannt, wer etwas tut: Das Haus wurde gebaut, die Tür muss geschlossen werden. Im Deutschen nimmt man dafür „werden“, im Englischen *be* und die dritte Form.",
+ "sections": [
+  {
+   "title": "Wie man es bildet",
+   "b": [
+    {
+     "t": "text",
+     "s": "Die Zeit zeigt *be*, die dritte Form ändert sich nicht."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is made*",
+       "wird gemacht, wird hergestellt",
+       "normalerweise"
+      ],
+      [
+       "*is being repaired*",
+       "wird (gerade) repariert",
+       "genau jetzt"
+      ],
+      [
+       "*was built*",
+       "wurde gebaut",
+       "in der Vergangenheit"
+      ],
+      [
+       "*has been sold*",
+       "ist verkauft worden",
+       "ist schon erledigt"
+      ],
+      [
+       "*will be opened*",
+       "wird geöffnet werden",
+       "in der Zukunft"
+      ],
+      [
+       "*must be closed*",
+       "muss geschlossen werden",
+       "es ist nötig"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paper is made from wood.",
+       "Papier wird aus Holz gemacht."
+      ],
+      [
+       "This house was built in 1920.",
+       "Dieses Haus wurde 1920 gebaut."
+      ],
+      [
+       "The car has been sold.",
+       "Das Auto ist verkauft worden."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "build → *built* → *built*",
+       "bauen"
+      ],
+      [
+       "sell → *sold* → *sold*",
+       "verkaufen"
+      ],
+      [
+       "make → *made* → *made*",
+       "machen"
+      ],
+      [
+       "tell → *told* → *told*",
+       "sagen"
+      ],
+      [
+       "steal → *stole* → *stolen*",
+       "stehlen"
+      ],
+      [
+       "repair",
+       "reparieren"
+      ],
+      [
+       "wait",
+       "warten"
+      ],
+      [
+       "phone",
+       "das Telefon"
+      ],
+      [
+       "hair",
+       "die Haare"
+      ],
+      [
+       "English",
+       "Englisch; auf Englisch"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Noch einige Zeiten",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The bridge is being repaired.",
+       "Die Brücke wird gerade repariert."
+      ],
+      [
+       "A new school will be opened here.",
+       "Hier wird eine neue Schule eröffnet werden."
+      ],
+      [
+       "The door must be closed.",
+       "Die Tür muss geschlossen werden."
+      ],
+      [
+       "When was this bridge built?",
+       "Wann wurde diese Brücke gebaut?"
+      ],
+      [
+       "English is not spoken here.",
+       "Hier wird kein Englisch gesprochen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Wenn man doch sagt, wer es getan hat, benutzt man *by* (von):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book was written by a teacher.",
+       "Das Buch wurde von einem Lehrer geschrieben."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Man hat mir gesagt, man hat mir gegeben",
+   "b": [
+    {
+     "t": "text",
+     "s": "Im Deutschen sagt man „man hat mir gesagt“ oder „mir wurde gesagt“. Im Englischen ist die Person, der etwas gesagt oder gegeben wurde, das Subjekt, also *I*, nicht *me*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was told to wait.",
+       "Man hat mir gesagt, dass ich warten soll."
+      ],
+      [
+       "We were given two keys.",
+       "Man hat uns zwei Schlüssel gegeben."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Wenn etwas gestohlen wurde, beginnt der Satz mit der Sache:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "His phone was stolen.",
+       "Ihm wurde das Telefon gestohlen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Das macht jemand anders für mich",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wenn man etwas machen lässt, zum Beispiel von einem Handwerker, sagt man *have* + Sache + dritte Form:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had my hair cut.",
+       "Ich habe mir die Haare schneiden lassen. (ich war beim Friseur)"
+      ],
+      [
+       "We are having the roof repaired.",
+       "Wir lassen gerade das Dach reparieren. (das macht ein Handwerker)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*I cut my hair* würde bedeuten, dass du dir die Haare selbst geschnitten hast."
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Das Haus ist verkauft worden. (mit *have*)",
+       "The house has been sold."
+      ],
+      [
+       "Dieses Buch wurde in London geschrieben.",
+       "This book was written in London."
+      ],
+      [
+       "Wann wurde dieses Haus gebaut?",
+       "When was this house built?"
+      ],
+      [
+       "Hier wird Englisch gesprochen.",
+       "English is spoken here."
+      ],
+      [
+       "Man hat mir gesagt, dass ich kommen soll.",
+       "I was told to come."
+      ],
+      [
+       "Der Brief wurde von Anna geschrieben.",
+       "The letter was written by Anna."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach der Seite „Vergangenheit“"
+}

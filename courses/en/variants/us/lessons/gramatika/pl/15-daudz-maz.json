@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Dużo, mało, ktoś, nikt",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Najpierw trzeba wiedzieć, czy rzecz można policzyć: *one apple, two apples*. Wody i pieniędzy po angielsku tak się nie liczy, dlatego słowa są inne.",
+ "sections": [
+  {
+   "title": "Czego nie można policzyć",
+   "b": [
+    {
+     "t": "text",
+     "s": "Niektóre słowa nie mają po angielsku liczby mnogiej i nie stawia się przed nimi *a*: *water, bread, money, time*, a także *information, advice, news, furniture, homework*. Po polsku część z nich ma liczbę mnogą: pieniądze, rady, meble."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "Ta informacja jest ważna."
+      ],
+      [
+       "The news is good.",
+       "Wiadomości są dobre."
+      ],
+      [
+       "I need some advice.",
+       "Potrzebuję rady."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jeśli potrzebna jest jedna, powiedz *a piece of advice* — jedna rada."
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "pieniądze"
+      ],
+      [
+       "advice",
+       "rada, rady"
+      ],
+      [
+       "news",
+       "wiadomość, wiadomości"
+      ],
+      [
+       "furniture",
+       "meble"
+      ],
+      [
+       "important",
+       "ważny"
+      ],
+      [
+       "need",
+       "potrzebować"
+      ],
+      [
+       "cost",
+       "kosztować"
+      ],
+      [
+       "know → *knew*",
+       "wiedzieć, znać"
+      ],
+      [
+       "buy → *bought*",
+       "kupować"
+      ],
+      [
+       "at the door",
+       "przy drzwiach"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dużo i mało",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "ile?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "dużo",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "kilka, trochę",
+       "a few",
+       "a little"
+      ],
+      [
+       "(za) mało",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Ile masz książek?"
+      ],
+      [
+       "How much does it cost?",
+       "Ile to kosztuje?"
+      ],
+      [
+       "We have a lot of time.",
+       "Mamy dużo czasu."
+      ],
+      [
+       "I don't have much money.",
+       "Nie mam dużo pieniędzy."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "W zwykłym zdaniu w rozmowie mówi się *a lot of*; *much* i *many* częściej występują w pytaniu i przeczeniu."
+    },
+    {
+     "t": "text",
+     "s": "Małe *a* zmienia znaczenie: z *a* coś jest, bez *a* jest tego za mało."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "Mam trochę czasu."
+      ],
+      [
+       "I have little time.",
+       "Mam mało czasu."
+      ],
+      [
+       "A few people came.",
+       "Przyszło kilka osób."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "W rozmowie „mało” to częściej *very little* lub *not much*: *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "Mało ludzi o tym wie."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ktoś, coś, nikt",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "ktoś, coś, gdzieś"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "ktoś, coś, gdzieś; nikt, nic, nigdzie",
+       "w pytaniu i po *not*"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "nikt, nic, nigdzie"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "wszyscy, wszystko, wszędzie"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "Ktoś jest przy drzwiach."
+      ],
+      [
+       "Everybody knows him.",
+       "Wszyscy go znają."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*everybody* to „wszyscy”, ale czasownik jest taki jak po *he*: *everybody knows*. Zamiast *-body* może być też *-one*: *someone, everyone*; tylko *no one* pisze się osobno."
+    }
+   ]
+  },
+  {
+   "title": "Uwaga: jedno przeczenie",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po polsku są dwa przeczenia: „nikogo nie ma”. Po angielsku wystarczy jedno: albo *not*, albo *nobody*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Nikogo tu nie ma."
+      ],
+      [
+       "I don't know anybody here.",
+       "Nikogo tu nie znam."
+      ],
+      [
+       "I saw nothing.",
+       "Nic nie widziałem."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ile masz jabłek?",
+       "How many apples do you have?"
+      ],
+      [
+       "Ile masz pieniędzy?",
+       "How much money do you have?"
+      ],
+      [
+       "Kupiłem kilka książek. (z *few*)",
+       "I bought a few books."
+      ],
+      [
+       "Jest tu mało wody. (z *little*)",
+       "There is little water here."
+      ],
+      [
+       "Nic nie powiedział. (z *did not*)",
+       "He did not say anything."
+      ],
+      [
+       "Czy jest ktoś w domu?",
+       "Is anybody at home?"
+      ],
+      [
+       "Wszyscy pracują. (teraz)",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po lekcji 21"
+}

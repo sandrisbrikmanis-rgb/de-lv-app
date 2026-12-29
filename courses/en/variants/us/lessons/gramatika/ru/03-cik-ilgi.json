@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "Как давно?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "По-русски говорят в настоящем времени: «я живу здесь уже десять лет». По-английски здесь нужно *have*, потому что речь идёт о времени от прошлого до этого момента.",
+ "sections": [
+  {
+   "title": "С прошлого до настоящего момента",
+   "b": [
+    {
+     "t": "text",
+     "s": "Если что-то началось раньше и всё ещё продолжается, говори *have* или *has* и третью форму."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "Мы живём в этом доме уже пять лет."
+      ],
+      [
+       "I have known Paul since January.",
+       "Я знаю Пола с января."
+      ],
+      [
+       "She has been sick since Monday.",
+       "Она болеет с понедельника."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "В этом значении нельзя сказать *I live here for five years*."
+    }
+   ]
+  },
+  {
+   "title": "Слова",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "как долго, сколько времени"
+      ],
+      [
+       "for",
+       "уже (столько времени)"
+      ],
+      [
+       "since",
+       "с (какого-то момента)"
+      ],
+      [
+       "week",
+       "неделя"
+      ],
+      [
+       "May",
+       "май"
+      ],
+      [
+       "wait",
+       "ждать"
+      ],
+      [
+       "know → *knew* → *known*",
+       "знать"
+      ],
+      [
+       "all day",
+       "весь день"
+      ],
+      [
+       "hour",
+       "час"
+      ],
+      [
+       "store",
+       "магазин"
+      ],
+      [
+       "learn English",
+       "учить английский язык"
+      ],
+      [
+       "for a long time",
+       "долго, уже давно"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* или *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + сколько времени",
+       "*for two hours* — (уже) два часа",
+       "часы, дни, годы"
+      ],
+      [
+       "*since* + с какого момента",
+       "*since Monday* — с понедельника",
+       "день, месяц, год, событие"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store has been closed for a week.",
+       "Магазин закрыт уже неделю."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Эта сумка у меня с прошлого года."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "Ему нравится музыка с детства."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — действие, которое продолжается",
+   "b": [
+    {
+     "t": "text",
+     "s": "Если хочешь подчеркнуть, что действие всё время продолжается или только что закончилось, говори *have been* или *has been* и глагол с *-ing*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "Сколько ты уже ждёшь?"
+      ],
+      [
+       "It has been raining all day.",
+       "Весь день идёт дождь."
+      ],
+      [
+       "We have been learning English since January.",
+       "Мы учим английский язык с января."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "У тебя грязные руки. Ты копал землю?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "С *be, know, like* и с *have*, если оно означает «у меня есть», эту форму обычно не используют: *I have known him for years.* С *live* и *work* подходят обе формы."
+    }
+   ]
+  },
+  {
+   "title": "Это ещё продолжается?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*for* используют и в обычном прошедшем времени. Тогда всё уже закончилось:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Я два года жил в Лондоне. (теперь уже нет)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "Я живу в Лондоне уже два года. (и сейчас)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* и *this week* ещё не закончились, поэтому с ними часто используют *have*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "Сегодня я написал три письма."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Переведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Сколько ты уже здесь живёшь? (без *-ing*)",
+       "How long have you lived here?"
+      ],
+      [
+       "Пол болеет со вторника.",
+       "Paul has been sick since Tuesday."
+      ],
+      [
+       "Я знаю его уже пять лет.",
+       "I have known him for five years."
+      ],
+      [
+       "Я жду уже два часа. (с *-ing*)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Дождь идёт уже три часа.",
+       "It has been raining for three hours."
+      ],
+      [
+       "Эта собака у нас с мая.",
+       "We have had this dog since May."
+      ],
+      [
+       "Она два года работала в Лондоне. (теперь уже нет)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Рекомендуется после страницы «Прошедшее время»"
+}

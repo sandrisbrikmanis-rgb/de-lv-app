@@ -50,7 +50,7 @@ if __name__=='__main__':
             o.append(f'{i} | {t} | [{k}]'+(f' {e}' if e else ''))
         open(W+'/lv.txt','w').write('\n'.join(o)); print(len(K),'rindas',sum(len(t) for t,_ in K),'zīmes')
     else:
-        l=sys.argv[2]; T=load(l)
+        l=sys.argv[2]; T=load(l) if l!='lv' else {}
     if c=='check':
         E=[];B=[]
         for i,(t,e) in enumerate(K,1):
@@ -78,15 +78,29 @@ if __name__=='__main__':
             if v!=last: o.append('\n## '+v); last=v
             o.append(f'{i} | '+(f'EN {e} | ' if e else '')+f'LV {t} | TULK {T.get(i,"—")}')
         open(f'{W}/{l}-view.txt','w').write('\n'.join(o))
-    if c=='build':
-        D=os.path.join(os.path.dirname(SRC),'gramatika',l); os.makedirs(D,exist_ok=True); I={k:i for i,k in enumerate(K,1)}
-        sys.path.insert(0,os.path.join(SRC,'../../tools'))
+    if c=='build':  # build <l>|lv -> ../gramatika/<l>/ (GB) un variants/us/lessons/gramatika/<l>/ (ASV)
+        EN=os.path.join(SRC,'../..'); sys.path.insert(0,EN+'/tools')
         import pron; from pron import Pron; pron.WEAK.discard('et')  # ate: uzsvērts
-        P=Pron(l); pl=lambda x:PL.sub(lambda m:'('+P(m[0][1:-1])+')',x)
-        for n,d in walk(lambda t,e,v,k:pl(T[I[(mark(t),e)]])):
-            for q in d['sections']:
-                for b in q['b']:
-                    if b['t']=='list': b['rows']=[[pl(mark(r[0]))]+r[1:] for r in b['rows']]
-            json.dump(d,open(f'{D}/{n}','w',encoding='utf-8'),ensure_ascii=False,indent=1)
-        open(f'{SRC}/../gramatika/{l}/tulk.txt','w').write('\n'.join(f'{i}|{T[i]}' for i in sorted(T)))
-        print(l,'uzbūvēts',D)
+        P=Pron(l) if l!='lv' else (lambda x:x); I={k:i for i,k in enumerate(K,1)}; US=json.load(open(EN+'/variants/us/gramatika.json'))
+        rx=re.compile(r'\b('+'|'.join(US['vardi'])+r')\b')
+        def us(x,en):  # en: viss lauks ir angliski; citādi tikai *…*
+            if x in US['rindas']: return US['rindas'][x]
+            if any(n in x for n in US['nemainit']): return x
+            f=lambda y:rx.sub(lambda m:US['vardi'][m[1]],US['rindas'].get(y,y))
+            return f(x) if en else star.sub(lambda m:f(m[0]),x)
+        for v,D in (('gb',f'{EN}/lessons/gramatika/{l}'),('us',f'{EN}/variants/us/lessons/gramatika/{l}')):
+            if (v,l)==('gb','lv'): continue
+            os.makedirs(D,exist_ok=True)
+            pl=lambda x:PL.sub(lambda m:'('+P(US['izruna'].get(m[0][1:-1],m[0][1:-1]) if v=='us' else m[0][1:-1])+')',x)
+            tr=lambda t,e,q,k:pl(mark(t) if l=='lv' else T[I[(mark(t),e)]])
+            for n,d in walk(tr):
+                if v=='us': d['subtitle']=us(d['subtitle'],1); d['intro']=us(d['intro'],0)
+                for q in d['sections']:
+                    for b in q['b']:
+                        if b['t']=='list': b['rows']=[[pl(mark(r[0]))]+r[1:] for r in b['rows']]
+                        if v=='us':
+                            if b['t']=='text': b['s']=us(b['s'],0)
+                            elif b['t']!='forms': b['rows']=[[us(x,(b['t']=='cards')==(j==1) and j<2 and not (b['t']=='list' and lvc(x))) for j,x in enumerate(r)] for r in b['rows']]
+                json.dump(d,open(f'{D}/{n}','w',encoding='utf-8'),ensure_ascii=False,indent=1)
+        if l!='lv': open(f'{EN}/lessons/gramatika/{l}/tulk.txt','w').write('\n'.join(f'{i}|{T[i]}' for i in sorted(T)))
+        print(l,'uzbūvēts')

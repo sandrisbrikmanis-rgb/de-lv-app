@@ -1,0 +1,267 @@
+{
+ "id": "pageConnectors",
+ "title": "Samtengingar",
+ "subtitle": "so, although, while, until, so that",
+ "intro": "*and, or, but* og *because* þekkir þú nú þegar. Hér eru nokkur orð í viðbót sem tengja setningar.",
+ "sections": [
+  {
+   "title": "Hvers vegna og þrátt fyrir hvað",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*so*",
+       "þannig að, þess vegna"
+      ],
+      [
+       "*because of* + nafnorð",
+       "vegna, út af"
+      ],
+      [
+       "*although*",
+       "þó að, þótt"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It was raining, so we stayed at home.",
+       "Það rigndi, þannig að við vorum heima."
+      ],
+      [
+       "We stayed at home because of the rain.",
+       "Við vorum heima vegna rigningarinnar."
+      ],
+      [
+       "Although it was raining, we went out.",
+       "Þó að það rigndi fórum við út."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "stay",
+       "vera kyrr, vera áfram"
+      ],
+      [
+       "wait",
+       "bíða"
+      ],
+      [
+       "buy",
+       "kaupa"
+      ],
+      [
+       "wash",
+       "þvo"
+      ],
+      [
+       "understand",
+       "skilja"
+      ],
+      [
+       "tired",
+       "þreyttur"
+      ],
+      [
+       "sleep",
+       "sofa"
+      ],
+      [
+       "tomorrow",
+       "á morgun"
+      ],
+      [
+       "coffee",
+       "kaffi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvenær?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*while*",
+       "á meðan",
+       "á sama tíma"
+      ],
+      [
+       "*until*",
+       "þangað til, þar til",
+       "fram að þeirri stundu"
+      ],
+      [
+       "*as soon as*",
+       "um leið og"
+      ],
+      [
+       "*before*",
+       "áður en"
+      ],
+      [
+       "*after*",
+       "eftir að"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ekki rugla saman: „á meðan“ er *while* en „þangað til“ er *until*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait here while I buy the bread!",
+       "Bíddu hér á meðan ég kaupi brauðið!"
+      ],
+      [
+       "Wait here until I come back!",
+       "Bíddu hér þangað til ég kem aftur!"
+      ],
+      [
+       "Call me as soon as you get home!",
+       "Hringdu í mig um leið og þú kemur heim!"
+      ],
+      [
+       "Wash your hands before you eat!",
+       "Þvoðu þér um hendurnar áður en þú borðar!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Á eftir þessum orðum er nútíð notuð um framtíð, án *will*."
+    }
+   ]
+  },
+  {
+   "title": "Svo að",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef gerandinn er annar er sagt *so that*; á eftir því kemur oft *can* eða *could*. Ef gerandinn er sá sami nægir oft *to*: *I came to help you.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Speak slowly so that I can understand you!",
+       "Talaðu hægt svo að ég geti skilið þig!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bæði … og, annaðhvort … eða, hvorki … né",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*both … and*",
+       "bæði … og"
+      ],
+      [
+       "*either … or*",
+       "annaðhvort … eða"
+      ],
+      [
+       "*neither … nor*",
+       "hvorki … né"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Both Paul and Mary are coming.",
+       "Bæði Paul og Mary koma."
+      ],
+      [
+       "You can have either tea or coffee.",
+       "Þú getur fengið annaðhvort te eða kaffi."
+      ],
+      [
+       "Neither Paul nor Mary came.",
+       "Hvorki Paul né Mary kom."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Með *neither … nor* er neitunin þegar komin og því þarf ekki *not*, rétt eins og ekki þarf „ekki“ með „hvorki … né“."
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Í ensku eru *although* og *but* ekki notuð saman í einni setningu. Eins eru *because* og *so* ekki notuð saman. Annað nægir."
+    },
+    {
+     "t": "text",
+     "s": "Ef setning hefst á *although, when, while* eða *because* er komma á milli hlutanna. Ef orðið er í miðjunni er yfirleitt engin komma."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ég kom ekki, því að ég var veikur.",
+       "I did not come because I was ill."
+      ],
+      [
+       "Hann var veikur, þannig að hann kom ekki.",
+       "He was ill, so he did not come."
+      ],
+      [
+       "Þó að hún væri þreytt vann hún.",
+       "Although she was tired, she worked."
+      ],
+      [
+       "Á meðan ég var að lesa voru börnin sofandi. (*-ing* í báðum hlutum)",
+       "While I was reading, the children were sleeping."
+      ],
+      [
+       "Bíddu þangað til ég kem!",
+       "Wait until I come!"
+      ],
+      [
+       "Lokaðu hurðinni áður en þú ferð út!",
+       "Close the door before you go out!"
+      ],
+      [
+       "Komdu annaðhvort í dag eða á morgun!",
+       "Come either today or tomorrow!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir síðunni „Hvað stóð yfir og hvernig var það áður“"
+}

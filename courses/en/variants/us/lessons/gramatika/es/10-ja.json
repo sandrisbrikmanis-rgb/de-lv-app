@@ -1,0 +1,281 @@
+{
+ "id": "pageIf",
+ "title": "Si…",
+ "subtitle": "if it rains, if I had time, if I had known",
+ "intro": "Con *if* se expresa una condición. La forma depende de si algo puede ocurrir, si ahora no es así o si entonces no fue así.",
+ "sections": [
+  {
+   "title": "Tres tipos",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*If it rains, I will stay.*",
+       "Si llueve, me quedaré.",
+       "puede ocurrir de verdad"
+      ],
+      [
+       "*If I had time, I would come.*",
+       "Si tuviera tiempo, vendría.",
+       "ahora no es así"
+      ],
+      [
+       "*If I had known, I would have come.*",
+       "Si lo hubiera sabido, habría venido.",
+       "entonces no fue así"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "La parte con *if* puede ir al principio o al final de la oración. La coma se pone solo si *if* está al principio."
+    }
+   ]
+  },
+  {
+   "title": "Palabras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "if",
+       "si"
+      ],
+      [
+       "unless",
+       "a menos que, si no"
+      ],
+      [
+       "hurry",
+       "darse prisa"
+      ],
+      [
+       "catch the bus",
+       "coger el autobús (llegar a tiempo)"
+      ],
+      [
+       "late",
+       "tarde; *be late* — llegar tarde"
+      ],
+      [
+       "key",
+       "llave"
+      ],
+      [
+       "find",
+       "encontrar"
+      ],
+      [
+       "win → *won* → *won*",
+       "ganar"
+      ],
+      [
+       "know → *knew* → *known*",
+       "saber"
+      ],
+      [
+       "tell → *told* → *told*",
+       "decir, contar"
+      ],
+      [
+       "tired",
+       "cansado"
+      ],
+      [
+       "sleep",
+       "dormir"
+      ],
+      [
+       "happy",
+       "feliz, contento"
+      ],
+      [
+       "drive",
+       "conducir, ir en coche"
+      ],
+      [
+       "wait",
+       "esperar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Puede ocurrir",
+   "b": [
+    {
+     "t": "text",
+     "s": "En la parte con *if* va el presente; en la otra, *will*, *can* o un imperativo. Es igual que en español: «si llueve, me quedaré»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you hurry, you will catch the bus.",
+       "Si te das prisa, cogerás el autobús."
+      ],
+      [
+       "I will call you if I find the key.",
+       "Te llamaré si encuentro la llave."
+      ],
+      [
+       "If you are tired, go to bed!",
+       "Si estás cansado, ¡vete a la cama!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*unless* ya significa «si no»; por eso, no hace falta añadir *not*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We will be late unless we hurry.",
+       "Llegaremos tarde si no nos damos prisa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Si fuera…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se habla del presente o del futuro, pero la parte con *if* lleva la forma de pasado, donde en español decimos «tuviera» o «supiera». En la otra parte van *would* y la forma básica."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I had a car, I would drive to work.",
+       "Si tuviera coche, iría al trabajo en coche."
+      ],
+      [
+       "If I knew, I would tell you.",
+       "Si lo supiera, te lo diría."
+      ],
+      [
+       "What would you do if you won?",
+       "¿Qué harías si ganaras?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Con el verbo *be*, aquí vale *were* para todas las personas: *if I were, if he were*. Al hablar oirás también *if I was*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I were you, I would wait.",
+       "Yo que tú, esperaría."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Si hubiera sido…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ya ha pasado y no se puede cambiar nada. En la parte con *if* van *had* y el participio; en la otra, *would have* y el participio."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you had asked me, I would have helped you.",
+       "Si me lo hubieras pedido, te habría ayudado."
+      ],
+      [
+       "We would have come if it had not rained.",
+       "Habríamos venido si no hubiera llovido."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ojalá…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Con *I wish* se dice «ojalá fuera de otra manera». Para el presente, detrás va la forma de pasado; para lo que ya ha ocurrido, *had* y el participio:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I wish I had a brother.",
+       "¡Ojalá tuviera un hermano!"
+      ],
+      [
+       "I wish I had stayed at home.",
+       "¡Ojalá me hubiera quedado en casa!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuidado",
+   "b": [
+    {
+     "t": "text",
+     "s": "En español se puede decir «si lo hubiera sabido, hubiera venido», con la misma forma en las dos partes. En inglés *would* va solo en una parte, y no es la parte con *if*."
+    },
+    {
+     "t": "text",
+     "s": "*if* es «si», *when* es «cuando»: *when he comes* — seguro que viene, *if he comes* — quizá venga."
+    }
+   ]
+  },
+  {
+   "title": "Traduce",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Si ella viene, estaré contento.",
+       "If she comes, I will be happy."
+      ],
+      [
+       "Si estás cansado, ¡duerme!",
+       "If you are tired, sleep!"
+      ],
+      [
+       "Si yo tuviera tiempo, leería.",
+       "If I had time, I would read."
+      ],
+      [
+       "¿Qué dirías?",
+       "What would you say?"
+      ],
+      [
+       "Yo que tú, no iría.",
+       "If I were you, I would not go."
+      ],
+      [
+       "Si lo hubiera sabido, habría venido. (yo)",
+       "If I had known, I would have come."
+      ],
+      [
+       "¡Ojalá yo tuviera un perro!",
+       "I wish I had a dog."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado después de las páginas «El pasado» y «Podría, me gustaría»"
+}

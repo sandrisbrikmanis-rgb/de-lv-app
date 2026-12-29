@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Veel, weinig, iemand, niemand",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Eerst moet je weten of je iets kunt tellen: *one apple, two apples*. Water en geld tel je zo niet, en daarom gebruikt het Engels er andere woorden bij.",
+ "sections": [
+  {
+   "title": "Wat je niet kunt tellen",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sommige woorden hebben in het Engels geen meervoud, en je zet er geen *a* voor: *water, bread, money, time*, en ook *information, advice, news, furniture, homework*. In het Nederlands hebben enkele daarvan wel een meervoud: adviezen, meubels."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "Deze informatie is belangrijk."
+      ],
+      [
+       "The news is good.",
+       "Het nieuws is goed."
+      ],
+      [
+       "I need some advice.",
+       "Ik heb advies nodig."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bedoel je er één, dan zeg je *a piece of advice* — een advies."
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "geld"
+      ],
+      [
+       "advice",
+       "advies, adviezen"
+      ],
+      [
+       "news",
+       "nieuws"
+      ],
+      [
+       "furniture",
+       "meubels"
+      ],
+      [
+       "important",
+       "belangrijk"
+      ],
+      [
+       "need",
+       "nodig hebben, moeten"
+      ],
+      [
+       "cost",
+       "kosten"
+      ],
+      [
+       "know → *knew*",
+       "weten, kennen"
+      ],
+      [
+       "buy → *bought*",
+       "kopen"
+      ],
+      [
+       "at the door",
+       "aan de deur, bij de deur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Veel en weinig",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "hoeveel?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "veel",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "een paar, een beetje",
+       "a few",
+       "a little"
+      ],
+      [
+       "(te) weinig",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Hoeveel boeken heb je?"
+      ],
+      [
+       "How much does it cost?",
+       "Hoeveel kost het?"
+      ],
+      [
+       "We have a lot of time.",
+       "We hebben veel tijd."
+      ],
+      [
+       "I don't have much money.",
+       "Ik heb niet veel geld."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In een gewone zin zeg je in een gesprek *a lot of*; *much* en *many* staan vaker in een vraag en een ontkenning."
+    },
+    {
+     "t": "text",
+     "s": "Het kleine woordje *a* verandert de betekenis: met *a* is er wel iets, zonder *a* is het te weinig. Zo verschillen ook ‘een beetje’ en ‘weinig’."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "Ik heb een beetje tijd."
+      ],
+      [
+       "I have little time.",
+       "Ik heb weinig tijd."
+      ],
+      [
+       "A few people came.",
+       "Er kwamen een paar mensen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In een gesprek zeg je voor ‘weinig’ vaker *very little* of *not much*: *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "Weinig mensen weten het."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Iemand, iets, niemand",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "iemand, iets, ergens"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "iemand, iets, ergens; niemand, niets, nergens",
+       "in een vraag en na *not*"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "niemand, niets, nergens"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "iedereen, alles, overal"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "Er is iemand aan de deur."
+      ],
+      [
+       "Everybody knows him.",
+       "Iedereen kent hem."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*everybody* is ‘iedereen’, en het werkwoord heeft dezelfde vorm als na *he*: *everybody knows*. In plaats van *-body* kan ook *-one*: *someone, everyone*; alleen *no one* schrijf je los."
+    }
+   ]
+  },
+  {
+   "title": "Pas op: één ontkenning",
+   "b": [
+    {
+     "t": "text",
+     "s": "Net als in het Nederlands ontken je maar één keer: óf met *not*, óf met *nobody*. Na de eerste gebruik je voor ‘niemand’ dus een ander woord, *anybody*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Er is hier niemand."
+      ],
+      [
+       "I don't know anybody here.",
+       "Ik ken hier niemand."
+      ],
+      [
+       "I saw nothing.",
+       "Ik zag niets."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hoeveel appels heb je?",
+       "How many apples do you have?"
+      ],
+      [
+       "Hoeveel geld heb je?",
+       "How much money do you have?"
+      ],
+      [
+       "Ik kocht een paar boeken. (met *few*)",
+       "I bought a few books."
+      ],
+      [
+       "Er is hier weinig water. (met *little*)",
+       "There is little water here."
+      ],
+      [
+       "Hij zei niets. (met *did not*)",
+       "He did not say anything."
+      ],
+      [
+       "Is er iemand thuis?",
+       "Is anybody at home?"
+      ],
+      [
+       "Iedereen is aan het werk. (nu)",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na les 21"
+}

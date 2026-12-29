@@ -1,0 +1,267 @@
+{
+ "id": "pageConnectors",
+ "title": "Bindeord",
+ "subtitle": "so, although, while, until, so that",
+ "intro": "*and, or, but* och *because* kan du redan. Här kommer några ord till som binder ihop satser.",
+ "sections": [
+  {
+   "title": "Varför och trots vad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*so*",
+       "så, därför"
+      ],
+      [
+       "*because of* + substantiv",
+       "på grund av"
+      ],
+      [
+       "*although*",
+       "fastän, trots att"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It was raining, so we stayed at home.",
+       "Det regnade, så vi stannade hemma."
+      ],
+      [
+       "We stayed at home because of the rain.",
+       "Vi stannade hemma på grund av regnet."
+      ],
+      [
+       "Although it was raining, we went out.",
+       "Fastän det regnade gick vi ut."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "stay",
+       "stanna (kvar)"
+      ],
+      [
+       "wait",
+       "vänta"
+      ],
+      [
+       "buy",
+       "köpa"
+      ],
+      [
+       "wash",
+       "tvätta"
+      ],
+      [
+       "understand",
+       "förstå"
+      ],
+      [
+       "tired",
+       "trött"
+      ],
+      [
+       "sleep",
+       "sova"
+      ],
+      [
+       "tomorrow",
+       "i morgon"
+      ],
+      [
+       "coffee",
+       "kaffe"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "När?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*while*",
+       "medan",
+       "under tiden"
+      ],
+      [
+       "*until*",
+       "tills",
+       "fram till dess"
+      ],
+      [
+       "*as soon as*",
+       "så snart som"
+      ],
+      [
+       "*before*",
+       "innan"
+      ],
+      [
+       "*after*",
+       "efter att"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Orden motsvarar svenska ”medan” (*while*) och ”tills” (*until*):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait here while I buy the bread!",
+       "Vänta här medan jag köper brödet!"
+      ],
+      [
+       "Wait here until I come back!",
+       "Vänta här tills jag kommer tillbaka!"
+      ],
+      [
+       "Call me as soon as you get home!",
+       "Ring mig så snart du kommer hem!"
+      ],
+      [
+       "Wash your hands before you eat!",
+       "Tvätta händerna innan du äter!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Efter de här orden talar man om framtiden i presens, utan *will*."
+    }
+   ]
+  },
+  {
+   "title": "För att, så att",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om det är någon annan som gör det säger man *so that*; ofta följer *can* eller *could*. Om det är samma person räcker det ofta med *to*: *I came to help you.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Speak slowly so that I can understand you!",
+       "Tala långsamt så att jag kan förstå dig!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Både … och, antingen … eller, varken … eller",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*both … and*",
+       "både … och"
+      ],
+      [
+       "*either … or*",
+       "antingen … eller"
+      ],
+      [
+       "*neither … nor*",
+       "varken … eller"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Both Paul and Mary are coming.",
+       "Både Paul och Mary kommer."
+      ],
+      [
+       "You can have either tea or coffee.",
+       "Du kan få antingen te eller kaffe."
+      ],
+      [
+       "Neither Paul nor Mary came.",
+       "Varken Paul eller Mary kom."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *neither … nor* är satsen redan nekande, och därför behövs inte *not*."
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "På engelska använder man inte *although* och *but* tillsammans i samma mening. Inte heller *because* och *so* används tillsammans. Det räcker med ett av dem."
+    },
+    {
+     "t": "text",
+     "s": "Om meningen börjar med *although, when, while* eller *because* skiljer man delarna åt med komma. Om ordet står i mitten sätter man oftast inget komma."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jag kom inte, eftersom jag var sjuk.",
+       "I did not come because I was ill."
+      ],
+      [
+       "Han var sjuk, så han kom inte.",
+       "He was ill, so he did not come."
+      ],
+      [
+       "Fastän hon var trött arbetade hon.",
+       "Although she was tired, she worked."
+      ],
+      [
+       "Medan jag läste sov barnen. (med *-ing* i båda delarna)",
+       "While I was reading, the children were sleeping."
+      ],
+      [
+       "Vänta tills jag kommer!",
+       "Wait until I come!"
+      ],
+      [
+       "Stäng dörren innan du går ut!",
+       "Close the door before you go out!"
+      ],
+      [
+       "Kom antingen i dag eller i morgon!",
+       "Come either today or tomorrow!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter sidan ”Vad som pågick och hur det var förr”"
+}

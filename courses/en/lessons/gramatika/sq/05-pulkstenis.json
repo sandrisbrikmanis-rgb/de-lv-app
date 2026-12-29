@@ -1,0 +1,316 @@
+{
+ "id": "pageTime",
+ "title": "Ora, ditët dhe datat",
+ "subtitle": "at six, on Monday, in May, half past six",
+ "intro": "Këtu do të mësosh të thuash sa është ora dhe kur ndodh diçka: *at*, *on* apo *in*.",
+ "sections": [
+  {
+   "title": "Sa është ora?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What time is it?",
+       "Sa është ora?"
+      ],
+      [
+       "It is six o'clock.",
+       "Ora është gjashtë."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ten past six",
+       "gjashtë e dhjetë"
+      ],
+      [
+       "a quarter past six",
+       "gjashtë e një çerek"
+      ],
+      [
+       "half past six",
+       "gjashtë e gjysmë",
+       "fjalë për fjalë: gjysmë pas gjashtës"
+      ],
+      [
+       "twenty to seven",
+       "shtatë pa njëzet"
+      ],
+      [
+       "a quarter to seven",
+       "shtatë pa një çerek"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Gjysma thuhet si në shqip, me orën që ka kaluar: *half past six* është gjashtë e gjysmë. Në gjuhën e folur britanike thuhet shkurt edhe *half six*, dhe kjo do të thotë të njëjtën gjë: 6.30, jo 5.30. Në Amerikë në vend të *past* shpesh thuhet *after*: *ten after six*."
+    },
+    {
+     "t": "text",
+     "s": "*o'clock* thuhet vetëm për orën e plotë. *am* është nga mesnata deri në mesditë, *pm* — nga mesdita deri në mesnatë: *7 am*, *7 pm*."
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "Monday, Tuesday",
+       "e hënë, e martë"
+      ],
+      [
+       "Wednesday, Thursday",
+       "e mërkurë, e enjte"
+      ],
+      [
+       "Friday, Saturday, Sunday",
+       "e premte, e shtunë, e diel"
+      ],
+      [
+       "January, February, March",
+       "janar, shkurt, mars"
+      ],
+      [
+       "April, May, June",
+       "prill, maj, qershor"
+      ],
+      [
+       "July, August, September",
+       "korrik, gusht, shtator"
+      ],
+      [
+       "October, November, December",
+       "tetor, nëntor, dhjetor"
+      ],
+      [
+       "leave",
+       "nisem, iki"
+      ],
+      [
+       "get up",
+       "ngrihem (nga shtrati)"
+      ],
+      [
+       "I was born",
+       "kam lindur"
+      ],
+      [
+       "birthday",
+       "ditëlindje"
+      ],
+      [
+       "date",
+       "datë"
+      ],
+      [
+       "train",
+       "tren"
+      ],
+      [
+       "shop",
+       "dyqan"
+      ],
+      [
+       "wait",
+       "pres"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*at*, *on* apo *in*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*at* + ora",
+       "*at six, at night, at the weekend*",
+       "në orën gjashtë, natën, në fundjavë (në Amerikë: *on the weekend*)"
+      ],
+      [
+       "*on* + dita ose data",
+       "*on Monday, on 3 May, on my birthday*",
+       "të hënën, më 3 maj, në ditëlindjen time"
+      ],
+      [
+       "*in* + muaji, stina, viti",
+       "*in May, in summer, in 2026*",
+       "në maj, në verë, në vitin 2026"
+      ],
+      [
+       "*in* + pjesa e ditës",
+       "*in the morning, in the evening*",
+       "në mëngjes, në mbrëmje"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop opens at nine.",
+       "Dyqani hapet në orën nëntë."
+      ],
+      [
+       "We don't work on Sundays.",
+       "Të dielave nuk punojmë."
+      ],
+      [
+       "I was born in May.",
+       "Kam lindur në maj."
+      ],
+      [
+       "I drink tea in the morning.",
+       "Në mëngjes pi çaj."
+      ],
+      [
+       "He works at night.",
+       "Ai punon natën."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Para *this, next, last* dhe *every* nuk duhet asnjë nga këto fjalëza:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am working this evening.",
+       "Sonte punoj."
+      ],
+      [
+       "She comes every Monday.",
+       "Ajo vjen çdo të hënë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Data",
+   "b": [
+    {
+     "t": "text",
+     "s": "Shkruhet *3 May*, por thuhet *the third of May*. Në Amerikë shkruhet *May 3*. Viti zakonisht ndahet përgjysmë: *1998* — *nineteen ninety-eight*, *2026* — *twenty twenty-six*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What's the date today?",
+       "Sa është data sot?"
+      ],
+      [
+       "It is the third of May.",
+       "Është tre maj."
+      ],
+      [
+       "My birthday is on the tenth of June.",
+       "Ditëlindjen e kam më dhjetë qershor."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kujdes me shifrat: *03/04/2026* në Britaninë e Madhe është 3 prill, kurse në Amerikë 4 mars."
+    }
+   ]
+  },
+  {
+   "title": "Nga ora sa deri në orën sa?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "from nine to five",
+       "nga ora nëntë deri në pesë"
+      ],
+      [
+       "until six",
+       "deri në orën gjashtë",
+       "gjatë gjithë kohës deri në atë çast"
+      ],
+      [
+       "by six",
+       "deri në orën gjashtë",
+       "jo më vonë se në orën gjashtë"
+      ],
+      [
+       "in ten minutes",
+       "pas dhjetë minutash"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop is open until six.",
+       "Dyqani është i hapur deri në orën gjashtë."
+      ],
+      [
+       "Come back by six!",
+       "Kthehu deri në orën gjashtë! (jo më vonë)"
+      ],
+      [
+       "The bus leaves in ten minutes.",
+       "Autobusi niset pas dhjetë minutash."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Treni niset në orën shtatë e gjysmë.",
+       "The train leaves at half past seven."
+      ],
+      [
+       "Ora është pesë pa dhjetë.",
+       "It is ten to five."
+      ],
+      [
+       "Në ç’orë ngrihesh?",
+       "What time do you get up?"
+      ],
+      [
+       "Ai erdhi të hënën.",
+       "He came on Monday."
+      ],
+      [
+       "Në verë është ngrohtë.",
+       "It is warm in summer."
+      ],
+      [
+       "Mary ka lindur në prill.",
+       "Mary was born in April."
+      ],
+      [
+       "Prit deri në orën tetë!",
+       "Wait until eight!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 21"
+}

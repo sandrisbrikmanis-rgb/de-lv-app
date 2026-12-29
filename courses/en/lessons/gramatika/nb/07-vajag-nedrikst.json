@@ -1,0 +1,242 @@
+{
+ "id": "pageMustHaveTo",
+ "title": "Må, trenger ikke, har ikke lov",
+ "subtitle": "must, mustn't, don't have to, should",
+ "intro": "*must*, *have to* og *should* kjenner du allerede. Her kommer nektelsen, der det er lett å gjøre feil, og hvordan man sier at noe er nødvendig i fortid og framtid.",
+ "sections": [
+  {
+   "title": "Kort oversikt",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I must*",
+       "jeg må",
+       "jeg mener det selv, eller det er en regel"
+      ],
+      [
+       "*I have to*",
+       "jeg må",
+       "andre eller omstendighetene krever det; vanligere i samtale"
+      ],
+      [
+       "*I should*",
+       "jeg bør, jeg burde",
+       "råd"
+      ],
+      [
+       "*you mustn't*",
+       "du har ikke lov til, du må ikke",
+       "forbud"
+      ],
+      [
+       "*you don't have to*",
+       "du trenger ikke å",
+       "det er ikke nødvendig, men det er lov"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I ordet *mustn't* uttales ikke den første *t*-en: (MAsnt)."
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pay → *paid*",
+       "å betale"
+      ],
+      [
+       "wait",
+       "å vente"
+      ],
+      [
+       "sleep",
+       "å sove"
+      ],
+      [
+       "swim",
+       "å svømme"
+      ],
+      [
+       "true",
+       "sann"
+      ],
+      [
+       "something",
+       "noe"
+      ],
+      [
+       "so much",
+       "så mye"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Har ikke lov eller trenger ikke?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* og *have to* betyr omtrent det samme, men i nektelser betyr de noe helt forskjellig. Norsk «må ikke» svarer til *mustn't*, ikke til *don't have to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You mustn't open this door.",
+       "Du har ikke lov til å åpne denne døren."
+      ],
+      [
+       "You don't have to open the door.",
+       "Du trenger ikke å åpne døren. (men du kan)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om forbud sier man i samtale ofte også *can't*. På britisk engelsk kan man også si «trenger ikke» med *needn't*: *You needn't wait.* — Du trenger ikke å vente."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You can't swim here.",
+       "Her er det ikke lov å bade."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "I går og i morgen",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* har ingen fortidsform. I fortid sier man *had to*, i framtid *will have to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had to work yesterday.",
+       "I går måtte jeg arbeide."
+      ],
+      [
+       "Did you have to pay?",
+       "Måtte du betale?"
+      ],
+      [
+       "You will have to wait.",
+       "Du kommer til å måtte vente."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I spørsmål og nektelser trenger *have to* hjelp av *do, does* eller *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Does he have to go?",
+       "Må han gå?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*should* — råd",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You should sleep more.",
+       "Du bør sove mer."
+      ],
+      [
+       "You shouldn't eat so much sugar.",
+       "Du bør ikke spise så mye sukker."
+      ],
+      [
+       "Should I call him?",
+       "Bør jeg ringe ham?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Det må være slik",
+   "b": [
+    {
+     "t": "text",
+     "s": "Med *must* kan man også trekke en slutning, akkurat som med «må» på norsk: «det må være slik». Det motsatte er da *can't*, ikke *mustn't*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He must be ill.",
+       "Han må være syk."
+      ],
+      [
+       "That can't be true.",
+       "Det kan ikke være sant."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jeg må gå hjem. (med *have to*)",
+       "I have to go home."
+      ],
+      [
+       "Du har ikke lov til å leke her. (med *must*)",
+       "You must not play here."
+      ],
+      [
+       "Hun trenger ikke å arbeide. (med *have to*)",
+       "She does not have to work."
+      ],
+      [
+       "I går måtte vi vente.",
+       "We had to wait yesterday."
+      ],
+      [
+       "Du bør spise noe.",
+       "You should eat something."
+      ],
+      [
+       "De må være hjemme. (med *must*)",
+       "They must be at home."
+      ],
+      [
+       "Må jeg komme? (med *have to*)",
+       "Do I have to come?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter siden «Fortid»"
+}

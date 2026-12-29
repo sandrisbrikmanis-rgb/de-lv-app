@@ -1,0 +1,254 @@
+{
+ "id": "pageRelative",
+ "title": "Knjiga koju čitam",
+ "subtitle": "who, which, that, whose, where",
+ "intro": "Ovim rečima se imenici dodaje objašnjenje: čovek koji ovde živi; knjiga koju čitam.",
+ "sections": [
+  {
+   "title": "Glavne reči",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*who*",
+       "koji, koja, koje",
+       "za ljude"
+      ],
+      [
+       "*which*",
+       "koji, koja, koje",
+       "za stvari i životinje"
+      ],
+      [
+       "*that*",
+       "koji, koja, koje",
+       "za sve; u razgovoru veoma često"
+      ],
+      [
+       "*whose*",
+       "čiji, čija, čije",
+       "kome pripada"
+      ],
+      [
+       "*where*",
+       "gde, u kojem",
+       "za mesto"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na srpskom se nastavak menja: koji, kojeg, kojem. Na engleskom se *who, which* i *that* ne menjaju."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The man who lives here is a teacher.",
+       "Čovek koji ovde živi je učitelj."
+      ],
+      [
+       "The book which is on the table is new.",
+       "Knjiga koja je na stolu je nova."
+      ],
+      [
+       "I know a girl that sings very well.",
+       "Poznajem devojčicu koja veoma dobro peva."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Reči",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "movie",
+       "film"
+      ],
+      [
+       "town",
+       "grad"
+      ],
+      [
+       "true",
+       "istinit"
+      ],
+      [
+       "lose → *lost*",
+       "izgubiti"
+      ],
+      [
+       "buy → *bought*",
+       "kupiti"
+      ],
+      [
+       "wait for",
+       "čekati (koga, šta)"
+      ],
+      [
+       "mine",
+       "moj, moja (samostalno, bez imenice)"
+      ],
+      [
+       "talk to",
+       "razgovarati sa"
+      ],
+      [
+       "I was born",
+       "rođen sam"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kad reč može da se izostavi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ako iza *who, which* ili *that* dolazi novi vršilac radnje (*I, you, Paul* …), u razgovoru se ta reč obično izostavlja:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book I am reading is good.",
+       "Knjiga koju čitam je dobra."
+      ],
+      [
+       "Is this the key you lost?",
+       "Da li je ovo ključ koji si izgubio?"
+      ],
+      [
+       "The movie we saw yesterday was long.",
+       "Film koji smo juče gledali bio je dug."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ako odmah iza nje stoji glagol, ne sme da se izostavi: *the man who lives here*."
+    },
+    {
+     "t": "text",
+     "s": "Reči *it* ili *him* ne dodaju se još jednom: *the book I bought*, bez *it* na kraju."
+    }
+   ]
+  },
+  {
+   "title": "Predlog ostaje na kraju",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This is the house we live in.",
+       "Ovo je kuća u kojoj živimo."
+      ],
+      [
+       "The boy I was talking to is my cousin.",
+       "Dečak s kojim sam razgovarao je moj rođak."
+      ],
+      [
+       "The friend we are waiting for is called Jack.",
+       "Prijatelj kojeg čekamo zove se Jack."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*whose*, *where* i *what*",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "That is the woman whose son is sick.",
+       "To je žena čiji je sin bolestan."
+      ],
+      [
+       "The town where I was born is small.",
+       "Grad u kojem sam rođen je mali."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Ono što“ je jedna reč, *what*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I know what you want.",
+       "Znam šta hoćeš."
+      ],
+      [
+       "What he said is true.",
+       "Ono što je rekao je istina."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi: zarezi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kao i na srpskom, zarezi se stavljaju samo ako objašnjenje može da se izbaci, a i dalje je jasno o kome ili čemu je reč. Tada se *that* ne koristi, a reč se ne izostavlja."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "My father, who lives in London, is a baker.",
+       "Moj otac, koji živi u Londonu, pekar je."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ovo je knjiga koju sam kupio. (prošlo vreme, bez *have*)",
+       "This is the book I bought."
+      ],
+      [
+       "Gde je čovek koji ovde radi?",
+       "Where is the man who works here?"
+      ],
+      [
+       "Znam šta si video. (prošlo vreme, bez *have*)",
+       "I know what you saw."
+      ],
+      [
+       "To je devojčica čiji je pas crn.",
+       "That is the girl whose dog is black."
+      ],
+      [
+       "Škola u kojoj radim je velika. (sa *where*)",
+       "The school where I work is big."
+      ],
+      [
+       "Jabuka koju si pojeo bila je moja.",
+       "The apple you ate was mine."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se posle stranice „Prošlost“"
+}

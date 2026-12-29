@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Viel, wenig, jemand, niemand",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Zuerst muss man wissen, ob man etwas zählen kann: *one apple, two apples*. Wasser und Geld zählt man nicht, deshalb nimmt man andere Wörter, ähnlich wie bei „viele Äpfel“ und „viel Wasser“.",
+ "sections": [
+  {
+   "title": "Was man nicht zählen kann",
+   "b": [
+    {
+     "t": "text",
+     "s": "Einige Wörter haben im Englischen keinen Plural, und davor steht kein *a*: *water, bread, money, time*, auch *information, advice, news, furniture, homework*. Im Deutschen stehen einige davon im Plural: Informationen, Ratschläge, Möbel, Hausaufgaben."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "Diese Informationen sind wichtig."
+      ],
+      [
+       "The news is good.",
+       "Die Nachrichten sind gut."
+      ],
+      [
+       "I need some advice.",
+       "Ich brauche einen Rat."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Wenn man einen einzelnen meint, sagt man *a piece of advice* — ein Ratschlag."
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "das Geld"
+      ],
+      [
+       "advice",
+       "der Rat, die Ratschläge"
+      ],
+      [
+       "news",
+       "die Nachricht, die Nachrichten"
+      ],
+      [
+       "furniture",
+       "die Möbel"
+      ],
+      [
+       "important",
+       "wichtig"
+      ],
+      [
+       "need",
+       "brauchen, müssen"
+      ],
+      [
+       "cost",
+       "kosten"
+      ],
+      [
+       "know → *knew*",
+       "wissen, kennen"
+      ],
+      [
+       "buy → *bought*",
+       "kaufen"
+      ],
+      [
+       "at the door",
+       "an der Tür"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Viel und wenig",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "wie viele?, wie viel?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "viele, viel",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "ein paar, ein wenig",
+       "a few",
+       "a little"
+      ],
+      [
+       "(zu) wenige, (zu) wenig",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Wie viele Bücher hast du?"
+      ],
+      [
+       "How much does it cost?",
+       "Wie viel kostet das?"
+      ],
+      [
+       "We have a lot of time.",
+       "Wir haben viel Zeit."
+      ],
+      [
+       "I don't have much money.",
+       "Ich habe nicht viel Geld."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In normalen Sätzen sagt man im Gespräch *a lot of*; *much* und *many* stehen häufiger in Fragen und Verneinungen."
+    },
+    {
+     "t": "text",
+     "s": "Das kleine *a* ändert die Bedeutung, genau wie bei „ein wenig“ und „wenig“: Mit *a* ist etwas da, ohne *a* ist es zu wenig."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "Ich habe ein wenig Zeit."
+      ],
+      [
+       "I have little time.",
+       "Ich habe wenig Zeit."
+      ],
+      [
+       "A few people came.",
+       "Ein paar Leute kamen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Im Gespräch sagt man für „wenig“ häufiger *very little* oder *not much*: *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "Wenige Leute wissen das."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jemand, etwas, niemand",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "jemand, etwas, irgendwo"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "jemand, etwas, irgendwo; niemand, nichts, nirgends",
+       "in Fragen und nach *not*"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "niemand, nichts, nirgends"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "alle, alles, überall"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "Jemand ist an der Tür."
+      ],
+      [
+       "Everybody knows him.",
+       "Alle kennen ihn."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*everybody* heißt „alle“, aber das Verb steht wie nach *he* (und wie nach „jeder“): *everybody knows*. Statt *-body* passt auch *-one*: *someone, everyone*; nur *no one* schreibt man getrennt."
+    }
+   ]
+  },
+  {
+   "title": "Achtung: nur eine Verneinung",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wie im Deutschen verneint man nur einmal: entweder mit *not* oder mit *nobody*. Nach *not* steht deshalb *anybody*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Hier ist niemand."
+      ],
+      [
+       "I don't know anybody here.",
+       "Ich kenne hier niemanden."
+      ],
+      [
+       "I saw nothing.",
+       "Ich habe nichts gesehen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Wie viele Äpfel hast du?",
+       "How many apples do you have?"
+      ],
+      [
+       "Wie viel Geld hast du?",
+       "How much money do you have?"
+      ],
+      [
+       "Ich habe ein paar Bücher gekauft. (mit *few*)",
+       "I bought a few books."
+      ],
+      [
+       "Hier ist wenig Wasser. (mit *little*)",
+       "There is little water here."
+      ],
+      [
+       "Er hat nichts gesagt. (mit *did not*)",
+       "He did not say anything."
+      ],
+      [
+       "Ist jemand zu Hause?",
+       "Is anybody at home?"
+      ],
+      [
+       "Alle arbeiten. (gerade)",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach Lektion 21"
+}

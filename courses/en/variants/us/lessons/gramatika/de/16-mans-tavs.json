@@ -1,0 +1,237 @@
+{
+ "id": "pagePossessive",
+ "title": "Mein, dein, wessen?",
+ "subtitle": "mine, yours, whose",
+ "intro": "*my, your, his* kennst du schon: Sie stehen vor dem Nomen. Hier sind die Formen, die allein stehen: Dieses Buch ist meins — *mine*.",
+ "sections": [
+  {
+   "title": "*my* oder *mine*?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "mit Nomen",
+      "ohne Nomen"
+     ],
+     "rows": [
+      [
+       "*my* book",
+       "*mine*"
+      ],
+      [
+       "*your* book",
+       "*yours*"
+      ],
+      [
+       "*his* book",
+       "*his*"
+      ],
+      [
+       "*her* book",
+       "*hers*"
+      ],
+      [
+       "*our* book",
+       "*ours*"
+      ],
+      [
+       "*their* book",
+       "*theirs*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This book is mine.",
+       "Dieses Buch ist meins."
+      ],
+      [
+       "Is this key yours?",
+       "Ist dieser Schlüssel deiner?"
+      ],
+      [
+       "Our house is old, but theirs is new.",
+       "Unser Haus ist alt, aber ihres ist neu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Ein Freund von mir“ heißt im Englischen *a friend of mine*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A friend of mine lives here.",
+       "Hier wohnt ein Freund von mir."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "own",
+       "eigen"
+      ],
+      [
+       "end",
+       "das Ende"
+      ],
+      [
+       "wash",
+       "waschen"
+      ],
+      [
+       "sell → *sold*",
+       "verkaufen"
+      ],
+      [
+       "food",
+       "das Essen, das Futter"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wessen? Wem gehört das?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Whose bag is this?",
+       "Wessen Tasche ist das?"
+      ],
+      [
+       "Whose are these shoes?",
+       "Wem gehören diese Schuhe?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Verwechsle nicht: *whose* heißt „wessen“, aber *who's* ist die Kurzform von *who is* oder *who has*. Beide spricht man gleich (huhs)."
+    }
+   ]
+  },
+  {
+   "title": "„Sein“, „ihr“, „eigen“ auf Englisch",
+   "b": [
+    {
+     "t": "text",
+     "s": "Man sagt *my, his, her* …, je nachdem, wem etwas gehört. Bei Körperteilen und Kleidung lässt man dieses Wort normalerweise nicht weg, auch wenn man im Deutschen nur „mir die Hände“ sagt."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He loves his son.",
+       "Er liebt seinen Sohn."
+      ],
+      [
+       "I am washing my hands.",
+       "Ich wasche mir die Hände."
+      ],
+      [
+       "I have my own room.",
+       "Ich habe mein eigenes Zimmer."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*Paul's* oder *of*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bei Menschen und Tieren hängt man *'s* an, immer mit Apostroph. Endet ein Wort im Plural schon auf *-s*, hängt man nur den Apostroph an: *my brother's car* — von einem Bruder, *my brothers' car* — von mehreren Brüdern. Aber: *the children's room* — das Kinderzimmer."
+    },
+    {
+     "t": "text",
+     "s": "Bei Sachen und Orten sagt man oft *of*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We live at the end of the street.",
+       "Wir wohnen am Ende der Straße."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Achtung: *its* und *it's*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*its* ohne Apostroph heißt „sein, ihr“ (von einer Sache oder einem Tier), aber *it's* ist die Kurzform von *it is* oder *it has*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The dog is eating its food.",
+       "Der Hund frisst sein Futter."
+      ],
+      [
+       "It's a big dog.",
+       "Es ist ein großer Hund."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Diese Tasche ist meine.",
+       "This bag is mine."
+      ],
+      [
+       "Wessen Schlüssel ist das?",
+       "Whose key is this?"
+      ],
+      [
+       "Ist dieser Hund deiner?",
+       "Is this dog yours?"
+      ],
+      [
+       "Es ist nicht ihr Buch, es ist meins. (nicht das Buch dieser Frau)",
+       "It is not her book; it is mine."
+      ],
+      [
+       "Sie haben ihr Haus verkauft. (mehrere)",
+       "They sold their house."
+      ],
+      [
+       "Paul ist ein Freund von mir.",
+       "Paul is a friend of mine."
+      ],
+      [
+       "Sie hat ihr eigenes Auto.",
+       "She has her own car."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach Lektion 21"
+}

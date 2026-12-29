@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Mnogo, malo, netko, nitko",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Najprije treba znati može li se stvar brojiti: *one apple, two apples*. Voda i novac u engleskom se tako ne broje, zato su riječi drukčije.",
+ "sections": [
+  {
+   "title": "Što se ne može brojiti",
+   "b": [
+    {
+     "t": "text",
+     "s": "Neke riječi u engleskom nemaju množinu i ispred njih se ne stavlja *a*: *water, bread, money, time*, ali i *information, advice, news, furniture, homework*. U hrvatskom neke od njih imaju množinu: „informacije”, „savjeti”, „vijesti”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "Ova je informacija važna."
+      ],
+      [
+       "The news is good.",
+       "Vijesti su dobre."
+      ],
+      [
+       "I need some advice.",
+       "Trebam savjet."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ako je riječ samo o jednom, kaže se *a piece of advice* — jedan savjet."
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "novac"
+      ],
+      [
+       "advice",
+       "savjet, savjeti"
+      ],
+      [
+       "news",
+       "vijest, vijesti"
+      ],
+      [
+       "furniture",
+       "namještaj"
+      ],
+      [
+       "important",
+       "važan"
+      ],
+      [
+       "need",
+       "trebati"
+      ],
+      [
+       "cost",
+       "stajati, koštati"
+      ],
+      [
+       "know → *knew*",
+       "znati, poznavati"
+      ],
+      [
+       "buy → *bought*",
+       "kupiti"
+      ],
+      [
+       "at the door",
+       "na vratima"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mnogo i malo",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "koliko?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "mnogo",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "nekoliko, nešto malo",
+       "a few",
+       "a little"
+      ],
+      [
+       "(pre)malo",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Koliko knjiga imaš?"
+      ],
+      [
+       "How much does it cost?",
+       "Koliko to stoji?"
+      ],
+      [
+       "We have a lot of time.",
+       "Imamo mnogo vremena."
+      ],
+      [
+       "I don't have much money.",
+       "Nemam mnogo novca."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U običnoj rečenici u razgovoru se kaže *a lot of*; *much* i *many* češći su u pitanju i negaciji."
+    },
+    {
+     "t": "text",
+     "s": "Malo *a* mijenja značenje: s *a* nečega ima, a bez *a* toga je premalo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "Imam nešto vremena."
+      ],
+      [
+       "I have little time.",
+       "Imam malo vremena. (gotovo nimalo)"
+      ],
+      [
+       "A few people came.",
+       "Došlo je nekoliko ljudi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U razgovoru se „malo” češće kaže *very little* ili *not much*: *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "Malo ljudi to zna."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Netko, nešto, nitko",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "netko, nešto, negdje"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "itko, išta, igdje; nitko, ništa, nigdje",
+       "u pitanju i iza *not*"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "nitko, ništa, nigdje"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "svi, sve, svugdje"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "Netko je na vratima."
+      ],
+      [
+       "Everybody knows him.",
+       "Svi ga poznaju."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*everybody* znači „svi”, ali glagol stoji kao iza *he*: *everybody knows*. Umjesto *-body* može stajati i *-one*: *someone, everyone*; samo se *no one* piše odvojeno."
+    }
+   ]
+  },
+  {
+   "title": "Pazi: jedna negacija",
+   "b": [
+    {
+     "t": "text",
+     "s": "U hrvatskom su dvije negacije: nikoga nema. U engleskom je dovoljna jedna: ili *not* ili *nobody*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Ovdje nema nikoga."
+      ],
+      [
+       "I don't know anybody here.",
+       "Ovdje nikoga ne poznajem."
+      ],
+      [
+       "I saw nothing.",
+       "Ništa nisam vidio."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Koliko jabuka imaš?",
+       "How many apples do you have?"
+      ],
+      [
+       "Koliko novca imaš?",
+       "How much money do you have?"
+      ],
+      [
+       "Kupio sam nekoliko knjiga. (s *few*)",
+       "I bought a few books."
+      ],
+      [
+       "Ovdje je malo vode. (s *little*)",
+       "There is little water here."
+      ],
+      [
+       "Ništa nije rekao. (s *did not*)",
+       "He did not say anything."
+      ],
+      [
+       "Je li itko kod kuće?",
+       "Is anybody at home?"
+      ],
+      [
+       "Svi rade. (sada)",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon 21. lekcije"
+}

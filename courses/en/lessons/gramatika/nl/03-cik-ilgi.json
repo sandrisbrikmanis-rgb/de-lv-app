@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "Hoelang al?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "In het Nederlands gebruik je de tegenwoordige tijd: ‘ik woon hier al tien jaar’. In het Engels heb je hier *have* nodig, want het gaat over de tijd van toen tot nu.",
+ "sections": [
+  {
+   "title": "Van vroeger tot nu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Als iets vroeger begon en nu nog doorgaat, zeg je *have* of *has* en het voltooid deelwoord."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "We wonen al vijf jaar in dit huis."
+      ],
+      [
+       "I have known Paul since January.",
+       "Ik ken Paul sinds januari."
+      ],
+      [
+       "She has been ill since Monday.",
+       "Ze is sinds maandag ziek."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In deze betekenis kun je niet zeggen *I live here for five years*."
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "hoelang"
+      ],
+      [
+       "for",
+       "al (zo lang)"
+      ],
+      [
+       "since",
+       "sinds"
+      ],
+      [
+       "week",
+       "week"
+      ],
+      [
+       "May",
+       "mei"
+      ],
+      [
+       "wait",
+       "wachten"
+      ],
+      [
+       "know → *knew* → *known*",
+       "weten, kennen"
+      ],
+      [
+       "all day",
+       "de hele dag"
+      ],
+      [
+       "hour",
+       "uur"
+      ],
+      [
+       "shop",
+       "winkel"
+      ],
+      [
+       "learn English",
+       "Engels leren"
+      ],
+      [
+       "for a long time",
+       "lang, al lang"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* of *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + hoelang",
+       "*for two hours* — (al) twee uur",
+       "uren, dagen, jaren"
+      ],
+      [
+       "*since* + vanaf welk moment",
+       "*since Monday* — sinds maandag",
+       "een dag, een maand, een jaar, een gebeurtenis"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop has been closed for a week.",
+       "De winkel is al een week dicht."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Ik heb deze tas sinds vorig jaar."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "Hij houdt al van muziek sinds hij een kind was."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — een handeling die doorgaat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wil je benadrukken dat een handeling de hele tijd doorgaat of net is afgelopen, dan zeg je *have been* of *has been* en het werkwoord met *-ing*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "Hoelang wacht je al?"
+      ],
+      [
+       "It has been raining all day.",
+       "Het regent al de hele dag."
+      ],
+      [
+       "We have been learning English since January.",
+       "We leren sinds januari Engels."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "Je handen zijn vies. Heb je in de grond gegraven?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bij *be, know, like* en bij *have* in de betekenis ‘hebben, bezitten’ gebruik je deze vorm meestal niet: *I have known him for years.* Bij *live* en *work* zijn beide vormen goed."
+    }
+   ]
+  },
+  {
+   "title": "Gaat het nog door?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*for* gebruik je ook in de gewone verleden tijd. Dan is alles al voorbij, ook al zegt het Nederlands vaak ‘ik heb gewoond’:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Ik heb twee jaar in Londen gewoond. (nu niet meer)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "Ik woon al twee jaar in Londen. (nu nog steeds)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* en *this week* zijn nog niet voorbij, daarom staat er vaak *have* bij:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "Vandaag heb ik drie brieven geschreven."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hoelang woon je hier al? (zonder *-ing*)",
+       "How long have you lived here?"
+      ],
+      [
+       "Paul is sinds dinsdag ziek.",
+       "Paul has been ill since Tuesday."
+      ],
+      [
+       "Ik ken hem al vijf jaar.",
+       "I have known him for five years."
+      ],
+      [
+       "Ik wacht al twee uur. (met *-ing*)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Het regent al drie uur.",
+       "It has been raining for three hours."
+      ],
+      [
+       "We hebben deze hond sinds mei.",
+       "We have had this dog since May."
+      ],
+      [
+       "Ze heeft twee jaar in Londen gewerkt. (nu niet meer)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na de pagina ‘De verleden tijd’"
+}

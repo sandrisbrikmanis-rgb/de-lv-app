@@ -1,0 +1,223 @@
+{
+ "id": "pageWantYouTo",
+ "title": "Ik wil dat je …",
+ "subtitle": "I want you to come, let me go",
+ "intro": "In het Nederlands zeg je ‘ik wil dat je komt’. In het Engels gebruik je hier geen woord voor ‘dat’: *I want you to come* — letterlijk ‘ik wil jou te komen’.",
+ "sections": [
+  {
+   "title": "Zo werkt het",
+   "b": [
+    {
+     "t": "text",
+     "s": "De volgorde is: *want* + wie (*me, you, him, her, us, them* of een naam, bijvoorbeeld *Paul*) + *to* + de basisvorm."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want you to come.",
+       "Ik wil dat je komt."
+      ],
+      [
+       "She wants me to help her.",
+       "Ze wil dat ik haar help."
+      ],
+      [
+       "We don't want him to know.",
+       "We willen niet dat hij het weet."
+      ],
+      [
+       "Do you want me to wait?",
+       "Wil je dat ik wacht?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Beleefder is *I'd like you to…*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I'd like you to read this.",
+       "Ik zou graag willen dat je dit leest."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "vertellen, zeggen; opdragen"
+      ],
+      [
+       "ask",
+       "vragen; verzoeken"
+      ],
+      [
+       "let → *let* → *let*",
+       "laten, toestaan"
+      ],
+      [
+       "make → *made* → *made*",
+       "laten, dwingen; maken"
+      ],
+      [
+       "know",
+       "weten"
+      ],
+      [
+       "wait",
+       "wachten"
+      ],
+      [
+       "stay",
+       "blijven"
+      ],
+      [
+       "store",
+       "winkel"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vragen en opdragen: *ask*, *tell*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Zo zeg je het ook met *ask* (vragen om iets te doen) en *tell* (zeggen dat iemand iets moet doen):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I asked him to close the door.",
+       "Ik vroeg hem de deur dicht te doen."
+      ],
+      [
+       "Mother told us to clean the room.",
+       "Moeder zei dat we de kamer moesten schoonmaken."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bij een ontkenning staat *not* voor *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me not to wait.",
+       "Hij zei dat ik niet moest wachten."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Zonder *to*: *let* en *make*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Voor ‘laten’ heeft het Engels twee woorden: *let* (toestaan) en *make* (ervoor zorgen, dwingen). Erna komt de basisvorm zonder *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Let me go!",
+       "Laat me gaan!"
+      ],
+      [
+       "My parents let me stay.",
+       "Mijn ouders lieten me blijven. (het mocht)"
+      ],
+      [
+       "The teacher made us write it again.",
+       "De leraar liet het ons nog een keer schrijven. (het moest)"
+      ],
+      [
+       "Don't make me laugh!",
+       "Maak me niet aan het lachen!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Let's go!* betekent ‘Laten we gaan!’. Na *help* mag *to* staan, maar het hoeft niet: *He helped me carry the bag.*"
+    }
+   ]
+  },
+  {
+   "title": "‘Om te’: het doel",
+   "b": [
+    {
+     "t": "text",
+     "s": "Zeg je waarom je zelf iets doet, dan is *to* met de basisvorm genoeg. Een apart woord voor ‘om’ heb je niet nodig:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I came to help you.",
+       "Ik ben gekomen om je te helpen."
+      ],
+      [
+       "He went to the store to buy milk.",
+       "Hij ging naar de winkel om melk te kopen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ik wil dat je werkt.",
+       "I want you to work."
+      ],
+      [
+       "Hij wil dat we wachten.",
+       "He wants us to wait."
+      ],
+      [
+       "Ik wil niet dat ze het zien.",
+       "I do not want them to see it."
+      ],
+      [
+       "Vraag haar om te komen!",
+       "Ask her to come!"
+      ],
+      [
+       "Ze zei dat ik niet moest gaan. (met *tell*)",
+       "She told me not to go."
+      ],
+      [
+       "Laat hem spreken!",
+       "Let him speak!"
+      ],
+      [
+       "Ik kwam om te eten.",
+       "I came to eat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na de pagina ‘De verleden tijd’"
+}

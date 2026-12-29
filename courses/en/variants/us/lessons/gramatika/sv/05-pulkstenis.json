@@ -1,0 +1,316 @@
+{
+ "id": "pageTime",
+ "title": "Klockan, dagar och datum",
+ "subtitle": "at six, on Monday, in May, half past six",
+ "intro": "Här lär du dig att säga vad klockan är och när något händer: *at*, *on* eller *in*.",
+ "sections": [
+  {
+   "title": "Vad är klockan?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What time is it?",
+       "Vad är klockan?"
+      ],
+      [
+       "It is six o'clock.",
+       "Klockan är sex."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ten past six",
+       "tio över sex"
+      ],
+      [
+       "a quarter past six",
+       "kvart över sex"
+      ],
+      [
+       "half past six",
+       "halv sju",
+       "ordagrant: halv över sex"
+      ],
+      [
+       "twenty to seven",
+       "tjugo i sju"
+      ],
+      [
+       "a quarter to seven",
+       "kvart i sju"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se upp med halvtimmen: svenska ”halv sju” räknar mot sju, men engelskan räknar från sex: *half past six*. I brittiskt talspråk säger man också kort *half six*, och det betyder samma sak, alltså inte ”halv sex”. I USA säger man ofta *after* i stället för *past*: *ten after six*."
+    },
+    {
+     "t": "text",
+     "s": "*o'clock* säger man bara vid hel timme. *am* är från midnatt till mitt på dagen, *pm* är från mitt på dagen till midnatt: *7 am*, *7 pm*."
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "Monday, Tuesday",
+       "måndag, tisdag"
+      ],
+      [
+       "Wednesday, Thursday",
+       "onsdag, torsdag"
+      ],
+      [
+       "Friday, Saturday, Sunday",
+       "fredag, lördag, söndag"
+      ],
+      [
+       "January, February, March",
+       "januari, februari, mars"
+      ],
+      [
+       "April, May, June",
+       "april, maj, juni"
+      ],
+      [
+       "July, August, September",
+       "juli, augusti, september"
+      ],
+      [
+       "October, November, December",
+       "oktober, november, december"
+      ],
+      [
+       "leave",
+       "avgå, gå"
+      ],
+      [
+       "get up",
+       "gå upp, stiga upp"
+      ],
+      [
+       "I was born",
+       "jag är född"
+      ],
+      [
+       "birthday",
+       "födelsedag"
+      ],
+      [
+       "date",
+       "datum"
+      ],
+      [
+       "train",
+       "tåg"
+      ],
+      [
+       "store",
+       "affär, butik"
+      ],
+      [
+       "wait",
+       "vänta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*at*, *on* eller *in*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*at* + klockslag",
+       "*at six, at night, at the weekend*",
+       "klockan sex, på natten, på helgen (i USA: *on the weekend*)"
+      ],
+      [
+       "*on* + dag eller datum",
+       "*on Monday, on May 3, on my birthday*",
+       "på måndag, den 3 maj, på min födelsedag"
+      ],
+      [
+       "*in* + månad, årstid, år",
+       "*in May, in summer, in 2026*",
+       "i maj, på sommaren, år 2026"
+      ],
+      [
+       "*in* + del av dagen",
+       "*in the morning, in the evening*",
+       "på morgonen, på kvällen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store opens at nine.",
+       "Affären öppnar klockan nio."
+      ],
+      [
+       "We don't work on Sundays.",
+       "På söndagar arbetar vi inte."
+      ],
+      [
+       "I was born in May.",
+       "Jag är född i maj."
+      ],
+      [
+       "I drink tea in the morning.",
+       "På morgonen dricker jag te."
+      ],
+      [
+       "He works at night.",
+       "Han arbetar på natten."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Före *this, next, last* och *every* behövs inget av de här småorden:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am working this evening.",
+       "I kväll arbetar jag."
+      ],
+      [
+       "She comes every Monday.",
+       "Hon kommer varje måndag."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Datum",
+   "b": [
+    {
+     "t": "text",
+     "s": "Man skriver *3 May* men säger *the third of May*. I USA skriver man *May 3*. Årtal delas oftast på mitten: *1998* — *nineteen ninety-eight*, *2026* — *twenty twenty-six*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What's the date today?",
+       "Vad är det för datum i dag?"
+      ],
+      [
+       "It is the third of May.",
+       "Det är den tredje maj."
+      ],
+      [
+       "My birthday is on the tenth of June.",
+       "Min födelsedag är den tionde juni."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se upp med siffrorna: *03/04/2026* är i Storbritannien den 3 april men i USA den 4 mars."
+    }
+   ]
+  },
+  {
+   "title": "Från när till när?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "from nine to five",
+       "från nio till fem"
+      ],
+      [
+       "until six",
+       "till klockan sex",
+       "hela tiden fram till dess"
+      ],
+      [
+       "by six",
+       "senast klockan sex",
+       "inte senare än klockan sex"
+      ],
+      [
+       "in ten minutes",
+       "om tio minuter"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store is open until six.",
+       "Affären är öppen till klockan sex."
+      ],
+      [
+       "Come back by six!",
+       "Kom tillbaka senast klockan sex!"
+      ],
+      [
+       "The bus leaves in ten minutes.",
+       "Bussen går om tio minuter."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Tåget går halv åtta.",
+       "The train leaves at half past seven."
+      ],
+      [
+       "Klockan är tio i fem.",
+       "It is ten to five."
+      ],
+      [
+       "Hur dags går du upp?",
+       "What time do you get up?"
+      ],
+      [
+       "Han kom i måndags.",
+       "He came on Monday."
+      ],
+      [
+       "Det är varmt på sommaren.",
+       "It is warm in summer."
+      ],
+      [
+       "Mary är född i april.",
+       "Mary was born in April."
+      ],
+      [
+       "Vänta till klockan åtta!",
+       "Wait until eight!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 21"
+}

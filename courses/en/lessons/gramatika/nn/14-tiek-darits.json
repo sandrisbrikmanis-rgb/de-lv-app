@@ -1,0 +1,258 @@
+{
+ "id": "pagePassive",
+ "title": "Det er bygt, det blir gjort",
+ "subtitle": "it is made, it was built, I was told",
+ "intro": "Av og til er det ikkje viktig eller ikkje kjent kven som gjer noko: huset vart bygt, døra må latast att. På engelsk treng ein då *be* og den tredje forma.",
+ "sections": [
+  {
+   "title": "Korleis ein lagar det",
+   "b": [
+    {
+     "t": "text",
+     "s": "*be* viser tida, medan den tredje forma ikkje endrar seg. Norsk «er seld» om noko som alt er gjort, er *has been sold*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is made*",
+       "blir laga",
+       "vanlegvis"
+      ],
+      [
+       "*is being repaired*",
+       "blir reparert (for tida)",
+       "akkurat no"
+      ],
+      [
+       "*was built*",
+       "vart bygt",
+       "i fortid"
+      ],
+      [
+       "*has been sold*",
+       "er seld, har vorte seld",
+       "det er alt gjort"
+      ],
+      [
+       "*will be opened*",
+       "skal opnast, kjem til å bli opna",
+       "i framtid"
+      ],
+      [
+       "*must be closed*",
+       "må latast att",
+       "det er nødvendig"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paper is made from wood.",
+       "Papir blir laga av tre."
+      ],
+      [
+       "This house was built in 1920.",
+       "Dette huset vart bygt i 1920."
+      ],
+      [
+       "The car has been sold.",
+       "Bilen er seld."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "build → *built* → *built*",
+       "byggje"
+      ],
+      [
+       "sell → *sold* → *sold*",
+       "selje"
+      ],
+      [
+       "make → *made* → *made*",
+       "lage"
+      ],
+      [
+       "tell → *told* → *told*",
+       "seie, fortelje"
+      ],
+      [
+       "steal → *stole* → *stolen*",
+       "stele"
+      ],
+      [
+       "repair",
+       "reparere"
+      ],
+      [
+       "wait",
+       "vente"
+      ],
+      [
+       "phone",
+       "telefon"
+      ],
+      [
+       "hair",
+       "hår"
+      ],
+      [
+       "English",
+       "engelsk"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nokre tider til",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The bridge is being repaired.",
+       "Brua blir reparert for tida."
+      ],
+      [
+       "A new school will be opened here.",
+       "Her skal det opnast ein ny skule."
+      ],
+      [
+       "The door must be closed.",
+       "Døra må latast att."
+      ],
+      [
+       "When was this bridge built?",
+       "Når vart denne brua bygd?"
+      ],
+      [
+       "English is not spoken here.",
+       "Her blir det ikkje snakka engelsk."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når ein likevel seier kven som gjorde det, brukar ein *by*, som norsk «av»:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book was written by a teacher.",
+       "Boka vart skriven av ein lærar."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Eg fekk beskjed, vi fekk noko",
+   "b": [
+    {
+     "t": "text",
+     "s": "På norsk seier vi ofte «eg fekk beskjed om» utan å nemne kven som gav beskjeden. På engelsk byrjar setninga også med den som får noko eller får vite noko, men verbet er *be* og den tredje forma:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was told to wait.",
+       "Eg fekk beskjed om å vente."
+      ],
+      [
+       "We were given two keys.",
+       "Vi fekk to nøklar."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når noko er stole, byrjar setninga med tingen:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "His phone was stolen.",
+       "Telefonen hans vart stolen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nokon andre gjer det for meg",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når ein fagperson gjer arbeidet for deg, seier du *have* + ting + den tredje forma:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had my hair cut.",
+       "Eg fekk klipt håret. (eg var hos frisøren)"
+      ],
+      [
+       "We are having the roof repaired.",
+       "Vi får reparert taket. (ein handverkar gjer det)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*I cut my hair* ville tyde at du klipte håret sjølv."
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Huset er selt. (med *have*)",
+       "The house has been sold."
+      ],
+      [
+       "Denne boka vart skriven i London.",
+       "This book was written in London."
+      ],
+      [
+       "Når vart dette huset bygt?",
+       "When was this house built?"
+      ],
+      [
+       "Her blir det snakka engelsk.",
+       "English is spoken here."
+      ],
+      [
+       "Eg fekk beskjed om å kome.",
+       "I was told to come."
+      ],
+      [
+       "Brevet vart skrive av Anna.",
+       "The letter was written by Anna."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter sida «Fortid»"
+}

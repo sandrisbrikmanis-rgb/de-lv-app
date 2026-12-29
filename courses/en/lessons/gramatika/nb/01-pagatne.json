@@ -1,0 +1,557 @@
+{
+ "id": "pagePast",
+ "title": "Fortid",
+ "subtitle": "I went, I have gone",
+ "intro": "Om fortiden bruker engelsk oftest to former: *I went* og *I have gone*. De ligner på norsk «jeg gikk» og «jeg har gått», og ofte brukes de på samme måte.",
+ "sections": [
+  {
+   "title": "To fortidsformer",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I ate*",
+       "jeg spiste",
+       "det skjedde og tok slutt: i går, på mandag, i fjor"
+      ],
+      [
+       "*I have eaten*",
+       "jeg har spist",
+       "det viktige er resultatet nå, eller om noe har hendt i livet; man sier ikke når det skjedde"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I ate two apples yesterday.",
+       "I går spiste jeg to epler."
+      ],
+      [
+       "I have eaten your apple.",
+       "Jeg har spist eplet ditt. (det er borte)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "yesterday",
+       "i går"
+      ],
+      [
+       "on Monday",
+       "på mandag"
+      ],
+      [
+       "last year",
+       "i fjor"
+      ],
+      [
+       "ago",
+       "for … siden (*two days ago* — for to dager siden)"
+      ],
+      [
+       "already",
+       "allerede"
+      ],
+      [
+       "yet",
+       "allerede, ennå (i spørsmål), ennå (i nektelser)"
+      ],
+      [
+       "just",
+       "nettopp"
+      ],
+      [
+       "ever",
+       "noen gang"
+      ],
+      [
+       "never",
+       "aldri"
+      ],
+      [
+       "lose",
+       "å miste"
+      ],
+      [
+       "homework",
+       "lekser"
+      ],
+      [
+       "for ten years",
+       "i ti år (så lenge)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I worked* — legg til *-ed*",
+   "b": [
+    {
+     "t": "text",
+     "s": "De fleste verb får *-ed* i fortid. Formen er den samme for alle personer."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "work → *worked*",
+       "å arbeide"
+      ],
+      [
+       "dance → *danced*",
+       "å danse; det står allerede en *-e* på slutten, så man legger bare til *-d*"
+      ],
+      [
+       "study → *studied*",
+       "å studere, å lære; konsonant + *-y* blir til *-ied*"
+      ],
+      [
+       "play → *played*",
+       "å spille, å leke; det står en vokal foran *-y*, derfor endres ingenting"
+      ],
+      [
+       "chop → *chopped*",
+       "å hogge, å hakke; i korte ord skrives den siste konsonanten ofte dobbelt"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Man uttaler *worked* (wø:kt) og *played* (pleid). Bare etter *t* og *d* hører man en stavelse til: *wanted* (WÅNtid)."
+    }
+   ]
+  },
+  {
+   "title": "*I went* — uregelmessige verb",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mange vanlige verb har sin egen fortidsform. Lær tre former med en gang: grunnformen, fortidsformen og den tredje formen, som brukes sammen med *have*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "be → *was / were* → *been*",
+       "å være"
+      ],
+      [
+       "go → *went* → *gone*",
+       "å gå, å reise"
+      ],
+      [
+       "come → *came* → *come*",
+       "å komme"
+      ],
+      [
+       "see → *saw* → *seen*",
+       "å se"
+      ],
+      [
+       "eat → *ate* → *eaten*",
+       "å spise"
+      ],
+      [
+       "take → *took* → *taken*",
+       "å ta"
+      ],
+      [
+       "give → *gave* → *given*",
+       "å gi"
+      ],
+      [
+       "write → *wrote* → *written*",
+       "å skrive"
+      ],
+      [
+       "do → *did* → *done*",
+       "å gjøre"
+      ],
+      [
+       "have → *had* → *had*",
+       "å ha"
+      ],
+      [
+       "say → *said* → *said*",
+       "å si"
+      ],
+      [
+       "buy → *bought* → *bought*",
+       "å kjøpe"
+      ],
+      [
+       "lose → *lost* → *lost*",
+       "å miste"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Uttalen er en annen enn skrivemåten: *said* (sed), *ate* (et), *saw* (så:), *bought* (bå:t), *done* (dan), *gone* (gån), *was* (wåz), *were* (wø:)."
+    },
+    {
+     "t": "text",
+     "s": "Også her er fortidsformen den samme for alle personer. Det eneste unntaket er *be* (å være): Det har to, *was* og *were*. Den tredje formen er *been*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*work*",
+      "*go*",
+      "*be*"
+     ],
+     "rows": [
+      [
+       "I",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "he / she / it",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "we",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "they",
+       "worked",
+       "went",
+       "were"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Anna bought bread and milk on Monday.",
+       "På mandag kjøpte Anna brød og melk."
+      ],
+      [
+       "The boy opened the door and went out.",
+       "Gutten åpnet døren og gikk ut."
+      ],
+      [
+       "Grandfather had a dog.",
+       "Bestefar hadde en hund."
+      ],
+      [
+       "We were at school yesterday.",
+       "I går var vi på skolen."
+      ],
+      [
+       "There was a wolf in the forest.",
+       "Det var en ulv i skogen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spørsmål og nektelse med *did*",
+   "b": [
+    {
+     "t": "text",
+     "s": "I presens spør man med *do* eller *does*, i fortid med *did* for alle personer. *did* viser allerede at det er fortid, derfor står verbet i grunnform: *Did you go?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you see my brother?",
+       "Så du broren min?"
+      ],
+      [
+       "What did he do yesterday?",
+       "Hva gjorde han i går?"
+      ],
+      [
+       "I did not go to school on Monday.",
+       "På mandag gikk jeg ikke på skolen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I samtale sier man *did not* kort: *didn't*. På samme måte blir *was not* til *wasn't* og *were not* til *weren't*. Når *who* er subjekt, trenger man ikke *did*: *Who opened the window?* — Hvem åpnet vinduet?"
+    },
+    {
+     "t": "text",
+     "s": "Heller ikke med *was* og *were* trenger man *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Was Mary at home?",
+       "Var Mary hjemme?"
+      ],
+      [
+       "The children were not in the garden.",
+       "Barna var ikke i hagen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have eaten* — jeg har spist",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ta *have* (etter *he, she, it* — *has*) og den tredje formen. For regelmessige verb er den tredje formen lik fortidsformen: *worked*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*have*",
+      "*work*",
+      "*eat*"
+     ],
+     "rows": [
+      [
+       "I",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "he / she / it",
+       "has",
+       "worked",
+       "eaten"
+      ],
+      [
+       "we",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "they",
+       "have",
+       "worked",
+       "eaten"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I spørsmål stiller *have* seg først, i nektelser legger man til *not*. I samtale sier man det kort: *I've, he's, haven't, hasn't*."
+    },
+    {
+     "t": "text",
+     "s": "*already, just, never* og *ever* står vanligvis foran den tredje formen, men *yet* står på slutten av setningen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you written the letter?",
+       "Har du skrevet brevet?"
+      ],
+      [
+       "He has already gone home.",
+       "Han har allerede gått hjem."
+      ],
+      [
+       "The children have not done their homework yet.",
+       "Barna har ikke gjort leksene sine ennå."
+      ],
+      [
+       "I have never seen a wolf.",
+       "Jeg har aldri sett en ulv."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pass på disse to setningene, som ligner på hverandre:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paul has gone to London.",
+       "Paul har reist til London. (han er ikke her)"
+      ],
+      [
+       "Paul has been to London.",
+       "Paul har vært i London. (og har kommet tilbake)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvilken form skal man velge?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når du sier eller spør når det skjedde (*yesterday, on Monday, last year, two days ago, when?*), sier du *I went*. Sammen med disse ordene bruker man ikke *I have gone*."
+    },
+    {
+     "t": "text",
+     "s": "*I went* bruker du også når du forteller hva som skjedde eller hvordan det var den gangen, og tiden går fram av fortellingen: *The boy opened the door and went out.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lost my key yesterday.",
+       "I går mistet jeg nøkkelen min."
+      ],
+      [
+       "I have lost my key.",
+       "Jeg har mistet nøkkelen min. (den er fortsatt borte)"
+      ],
+      [
+       "When did you see him?",
+       "Når så du ham?"
+      ],
+      [
+       "Have you ever seen him?",
+       "Har du noen gang sett ham?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *just, already* og *yet* bruker man på britisk engelsk vanligvis *have*. I USA sier man det ofte også uten:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have just seen Paul.",
+       "Jeg har nettopp sett Paul. (vanlig i Storbritannia)"
+      ],
+      [
+       "I just saw Paul.",
+       "Jeg så nettopp Paul. (vanlig i USA)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "På norsk kan man si «Dette bildet har jeg tatt i fjor». På engelsk bruker man ikke *have* når tidspunktet er nevnt, bare fortidsformen:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was in London last year.",
+       "I fjor var jeg i London."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når noe begynte før og fortsatt pågår, bruker man *have* og den tredje formen, akkurat som norsk «har bodd». Dette får en egen side."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have lived here for ten years.",
+       "Jeg har bodd her i ti år."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "I går kjøpte jeg en bok.",
+       "I bought a book yesterday."
+      ],
+      [
+       "Arbeidet du i går?",
+       "Did you work yesterday?"
+      ],
+      [
+       "På mandag kom hun ikke på skolen.",
+       "She did not come to school on Monday."
+      ],
+      [
+       "Hvor var du i går?",
+       "Where were you yesterday?"
+      ],
+      [
+       "Vi så en ulv for to dager siden.",
+       "We saw a wolf two days ago."
+      ],
+      [
+       "Jeg har aldri vært i London.",
+       "I have never been to London."
+      ],
+      [
+       "Paul har allerede skrevet dette brevet.",
+       "Paul has already written this letter."
+      ],
+      [
+       "Har barna spist ennå? (med *yet*)",
+       "Have the children eaten yet?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter leksjon 21"
+}

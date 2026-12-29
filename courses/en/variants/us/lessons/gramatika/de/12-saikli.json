@@ -1,0 +1,267 @@
+{
+ "id": "pageConnectors",
+ "title": "Konjunktionen",
+ "subtitle": "so, although, while, until, so that",
+ "intro": "*and, or, but* und *because* kennst du schon. Hier sind noch einige Wörter, mit denen man Sätze verbindet.",
+ "sections": [
+  {
+   "title": "Grund und Gegensatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*so*",
+       "deshalb, also"
+      ],
+      [
+       "*because of* + Nomen",
+       "wegen"
+      ],
+      [
+       "*although*",
+       "obwohl"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It was raining, so we stayed at home.",
+       "Es regnete, deshalb blieben wir zu Hause."
+      ],
+      [
+       "We stayed at home because of the rain.",
+       "Wir blieben wegen des Regens zu Hause."
+      ],
+      [
+       "Although it was raining, we went out.",
+       "Obwohl es regnete, gingen wir hinaus."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "stay",
+       "bleiben"
+      ],
+      [
+       "wait",
+       "warten"
+      ],
+      [
+       "buy",
+       "kaufen"
+      ],
+      [
+       "wash",
+       "waschen"
+      ],
+      [
+       "understand",
+       "verstehen"
+      ],
+      [
+       "tired",
+       "müde"
+      ],
+      [
+       "sleep",
+       "schlafen"
+      ],
+      [
+       "tomorrow",
+       "morgen"
+      ],
+      [
+       "coffee",
+       "der Kaffee"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wann?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*while*",
+       "während",
+       "zur gleichen Zeit"
+      ],
+      [
+       "*until*",
+       "bis",
+       "bis zu diesem Zeitpunkt"
+      ],
+      [
+       "*as soon as*",
+       "sobald"
+      ],
+      [
+       "*before*",
+       "bevor"
+      ],
+      [
+       "*after*",
+       "nachdem"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*while* zeigt, was gleichzeitig geschieht, *until*, wann etwas endet. Vor einem ganzen Satz heißt „bis“ *until*, nicht *by*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait here while I buy the bread!",
+       "Warte hier, während ich das Brot kaufe!"
+      ],
+      [
+       "Wait here until I come back!",
+       "Warte hier, bis ich zurückkomme!"
+      ],
+      [
+       "Call me as soon as you get home!",
+       "Ruf mich an, sobald du zu Hause bist!"
+      ],
+      [
+       "Wash your hands before you eat!",
+       "Wasch dir die Hände, bevor du isst!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nach diesen Wörtern steht auch für die Zukunft das Präsens, ohne *will*."
+    }
+   ]
+  },
+  {
+   "title": "Damit",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wenn eine andere Person etwas tut, sag *so that*; danach steht oft *can* oder *could*. Wenn es dieselbe Person ist, genügt oft *to*: *I came to help you.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Speak slowly so that I can understand you!",
+       "Sprich langsam, damit ich dich verstehen kann!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sowohl … als auch, entweder … oder, weder … noch",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*both … and*",
+       "sowohl … als auch"
+      ],
+      [
+       "*either … or*",
+       "entweder … oder"
+      ],
+      [
+       "*neither … nor*",
+       "weder … noch"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Both Paul and Mary are coming.",
+       "Sowohl Paul als auch Mary kommen."
+      ],
+      [
+       "You can have either tea or coffee.",
+       "Du kannst entweder Tee oder Kaffee haben."
+      ],
+      [
+       "Neither Paul nor Mary came.",
+       "Weder Paul noch Mary ist gekommen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In *neither … nor* steckt die Verneinung schon, deshalb braucht man kein *not* mehr, genau wie bei „weder … noch“."
+    }
+   ]
+  },
+  {
+   "title": "Achtung",
+   "b": [
+    {
+     "t": "text",
+     "s": "Im Englischen benutzt man *although* und *but* nicht zusammen in einem Satz. Auch *because* und *so* stehen nicht zusammen. Eines davon genügt."
+    },
+    {
+     "t": "text",
+     "s": "Beginnt der Satz mit *although, when, while* oder *because*, trennt man die Teile mit einem Komma. Steht das Wort in der Mitte, setzt man anders als im Deutschen meistens kein Komma."
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ich bin nicht gekommen, weil ich krank war.",
+       "I did not come because I was sick."
+      ],
+      [
+       "Er war krank, deshalb ist er nicht gekommen.",
+       "He was sick, so he did not come."
+      ],
+      [
+       "Obwohl sie müde war, arbeitete sie.",
+       "Although she was tired, she worked."
+      ],
+      [
+       "Während ich las, schliefen die Kinder. (in beiden Teilen *-ing*)",
+       "While I was reading, the children were sleeping."
+      ],
+      [
+       "Warte, bis ich komme!",
+       "Wait until I come!"
+      ],
+      [
+       "Mach die Tür zu, bevor du hinausgehst!",
+       "Close the door before you go out!"
+      ],
+      [
+       "Komm entweder heute oder morgen!",
+       "Come either today or tomorrow!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach der Seite „Was gerade geschah und wie es früher war“"
+}

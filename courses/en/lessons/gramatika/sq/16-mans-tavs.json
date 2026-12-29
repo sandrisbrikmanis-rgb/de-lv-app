@@ -1,0 +1,237 @@
+{
+ "id": "pagePossessive",
+ "title": "Imi, yti, i kujt?",
+ "subtitle": "mine, yours, whose",
+ "intro": "*my, your, his* i njeh tashmë: ato qëndrojnë para emrit. Këtu janë trajtat që qëndrojnë më vete: ky libër është imi — *mine*.",
+ "sections": [
+  {
+   "title": "*my* apo *mine*?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "me emër",
+      "pa emër"
+     ],
+     "rows": [
+      [
+       "*my* book",
+       "*mine*"
+      ],
+      [
+       "*your* book",
+       "*yours*"
+      ],
+      [
+       "*his* book",
+       "*his*"
+      ],
+      [
+       "*her* book",
+       "*hers*"
+      ],
+      [
+       "*our* book",
+       "*ours*"
+      ],
+      [
+       "*their* book",
+       "*theirs*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This book is mine.",
+       "Ky libër është imi."
+      ],
+      [
+       "Is this key yours?",
+       "A është yti ky çelës?"
+      ],
+      [
+       "Our house is old, but theirs is new.",
+       "Shtëpia jonë është e vjetër, por e tyrja është e re."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "“Një miku im” në anglisht është *a friend of mine*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A friend of mine lives here.",
+       "Këtu jeton një miku im."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "own",
+       "i vet"
+      ],
+      [
+       "end",
+       "fund"
+      ],
+      [
+       "wash",
+       "laj"
+      ],
+      [
+       "sell → *sold*",
+       "shes"
+      ],
+      [
+       "food",
+       "ushqim"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "I kujt? Kujt i përket?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Whose bag is this?",
+       "E kujt është kjo çantë?"
+      ],
+      [
+       "Whose are these shoes?",
+       "Të kujt janë këto këpucë?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mos i ngatërro: *whose* është “i kujt”, kurse *who's* është shkurtimi i *who is* ose *who has*. Të dyja shqiptohen njësoj (hu:z)."
+    }
+   ]
+  },
+  {
+   "title": "“I vet” në anglisht",
+   "b": [
+    {
+     "t": "text",
+     "s": "Një fjalë të veçantë si “i vet” anglishtja nuk ka. Thuhet *my, his, her* … sipas asaj se kush vepron. Te pjesët e trupit dhe te rrobat kjo fjalë zakonisht nuk lihet jashtë, kurse në shqip mjafton “laj duart”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He loves his son.",
+       "Ai e do djalin e vet."
+      ],
+      [
+       "I am washing my hands.",
+       "Po laj duart."
+      ],
+      [
+       "I have my own room.",
+       "Kam dhomën time."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*Paul's* apo *of*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Njerëzve dhe kafshëve u shtohet *'s*. Shumësit që mbaron tashmë me *-s* i shtohet vetëm apostrofi: *my brother's car* — e një vëllai, *my brothers' car* — e disa vëllezërve. Por: *the children's room* — dhoma e fëmijëve."
+    },
+    {
+     "t": "text",
+     "s": "Për sende dhe vende shpesh thuhet *of*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We live at the end of the street.",
+       "Jetojmë në fund të rrugës."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes: *its* dhe *it's*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*its* pa apostrof është “i tij, i saj, i vet”, kurse *it's* është shkurtimi i *it is* ose *it has*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The dog is eating its food.",
+       "Qeni po ha ushqimin e vet."
+      ],
+      [
+       "It's a big dog.",
+       "Është një qen i madh."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kjo çantë është imja.",
+       "This bag is mine."
+      ],
+      [
+       "I kujt është ky çelës?",
+       "Whose key is this?"
+      ],
+      [
+       "A është yti ky qen?",
+       "Is this dog yours?"
+      ],
+      [
+       "Nuk është libri i saj, është imi.",
+       "It is not her book; it is mine."
+      ],
+      [
+       "Ata e shitën shtëpinë e tyre.",
+       "They sold their house."
+      ],
+      [
+       "Pauli është një miku im.",
+       "Paul is a friend of mine."
+      ],
+      [
+       "Ajo ka makinën e vet.",
+       "She has her own car."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 21"
+}

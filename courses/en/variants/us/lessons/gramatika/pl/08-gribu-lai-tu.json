@@ -1,0 +1,223 @@
+{
+ "id": "pageWantYouTo",
+ "title": "Chcę, żebyś…",
+ "subtitle": "I want you to come, let me go",
+ "intro": "Po polsku mówi się „chcę, żebyś przyszedł”. Po angielsku słowa „żeby” tu nie ma: *I want you to come* — dosłownie „chcę ciebie przyjść”.",
+ "sections": [
+  {
+   "title": "Główna myśl",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kolejność jest taka: *want* + kto (*me, you, him, her, us, them* lub imię, na przykład *Paul*) + *to* + forma podstawowa."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want you to come.",
+       "Chcę, żebyś przyszedł."
+      ],
+      [
+       "She wants me to help her.",
+       "Ona chce, żebym jej pomógł."
+      ],
+      [
+       "We don't want him to know.",
+       "Nie chcemy, żeby on o tym wiedział."
+      ],
+      [
+       "Do you want me to wait?",
+       "Czy chcesz, żebym poczekał?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Grzeczniej brzmi *I'd like you to…*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I'd like you to read this.",
+       "Chciałbym, żebyś to przeczytał."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "powiedzieć, kazać"
+      ],
+      [
+       "ask",
+       "pytać; prosić"
+      ],
+      [
+       "let → *let* → *let*",
+       "pozwalać"
+      ],
+      [
+       "make → *made* → *made*",
+       "kazać, zmuszać; robić"
+      ],
+      [
+       "know",
+       "wiedzieć, znać"
+      ],
+      [
+       "wait",
+       "czekać"
+      ],
+      [
+       "stay",
+       "zostawać"
+      ],
+      [
+       "store",
+       "sklep"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prosić i kazać: *ask*, *tell*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tak samo mówi się z *ask* (poprosić) i *tell* (kazać, powiedzieć, żeby):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I asked him to close the door.",
+       "Poprosiłem go, żeby zamknął drzwi."
+      ],
+      [
+       "Mother told us to clean the room.",
+       "Matka kazała nam posprzątać pokój."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "W przeczeniu *not* stoi przed *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me not to wait.",
+       "Powiedział mi, żebym nie czekał."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bez *to*: *let* i *make*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *let* (pozwalać) i *make* (kazać, zmuszać) stoi forma podstawowa bez *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Let me go!",
+       "Pozwól mi iść!"
+      ],
+      [
+       "My parents let me stay.",
+       "Rodzice pozwolili mi zostać."
+      ],
+      [
+       "The teacher made us write it again.",
+       "Nauczyciel kazał nam napisać to jeszcze raz."
+      ],
+      [
+       "Don't make me laugh!",
+       "Nie rozśmieszaj mnie!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Let's go!* znaczy „Chodźmy!”. Po *help* można postawić *to* albo je opuścić: *He helped me carry the bag.*"
+    }
+   ]
+  },
+  {
+   "title": "„Żeby” jako cel",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jeśli mówisz, po co sam coś robisz, wystarczy *to* i forma podstawowa:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I came to help you.",
+       "Przyszedłem, żeby ci pomóc."
+      ],
+      [
+       "He went to the store to buy milk.",
+       "Poszedł do sklepu, żeby kupić mleko."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Chcę, żebyś pracował.",
+       "I want you to work."
+      ],
+      [
+       "On chce, żebyśmy poczekali.",
+       "He wants us to wait."
+      ],
+      [
+       "Nie chcę, żeby oni to widzieli.",
+       "I do not want them to see it."
+      ],
+      [
+       "Poproś ją, żeby przyszła!",
+       "Ask her to come!"
+      ],
+      [
+       "Powiedziała mi, żebym nie szedł. (z *tell*)",
+       "She told me not to go."
+      ],
+      [
+       "Pozwól mu mówić!",
+       "Let him speak!"
+      ],
+      [
+       "Przyszedłem, żeby zjeść.",
+       "I came to eat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po stronie „Przeszłość”"
+}

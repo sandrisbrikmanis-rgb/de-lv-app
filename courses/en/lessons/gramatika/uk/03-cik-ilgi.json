@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "Як довго це триває?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "Українською кажуть у теперішньому часі: «я живу тут уже десять років». Англійською тут потрібне *have*, бо йдеться про час від минулого до цієї миті.",
+ "sections": [
+  {
+   "title": "Від минулого дотепер",
+   "b": [
+    {
+     "t": "text",
+     "s": "Якщо щось почалося раніше й триває досі, кажи *have* або *has* і третю форму."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "Ми живемо в цьому будинку вже п’ять років."
+      ],
+      [
+       "I have known Paul since January.",
+       "Я знаю Пола із січня."
+      ],
+      [
+       "She has been ill since Monday.",
+       "Вона хворіє з понеділка."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "У цьому значенні не можна сказати *I live here for five years*."
+    }
+   ]
+  },
+  {
+   "title": "Слова",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "як довго"
+      ],
+      [
+       "for",
+       "уже (так довго)"
+      ],
+      [
+       "since",
+       "з, від (якогось часу)"
+      ],
+      [
+       "week",
+       "тиждень"
+      ],
+      [
+       "May",
+       "травень"
+      ],
+      [
+       "wait",
+       "чекати"
+      ],
+      [
+       "know → *knew* → *known*",
+       "знати"
+      ],
+      [
+       "all day",
+       "увесь день"
+      ],
+      [
+       "hour",
+       "година"
+      ],
+      [
+       "shop",
+       "крамниця, магазин"
+      ],
+      [
+       "learn English",
+       "вивчати англійську мову"
+      ],
+      [
+       "for a long time",
+       "довго, уже давно"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* чи *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + як довго",
+       "*for two hours* — (уже) дві години",
+       "години, дні, роки"
+      ],
+      [
+       "*since* + від якої миті",
+       "*since Monday* — з понеділка",
+       "день, місяць, рік, подія"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop has been closed for a week.",
+       "Крамниця зачинена вже тиждень."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Ця сумка в мене з минулого року."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "Він любить музику з дитинства."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — дія, яка триває",
+   "b": [
+    {
+     "t": "text",
+     "s": "Якщо хочеш підкреслити, що дія весь час триває або щойно закінчилася, кажи *have been* або *has been* і дієслово з *-ing*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "Як довго ти вже чекаєш?"
+      ],
+      [
+       "It has been raining all day.",
+       "Увесь день іде дощ."
+      ],
+      [
+       "We have been learning English since January.",
+       "Ми вивчаємо англійську мову із січня."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "У тебе брудні руки. Ти копав землю?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "З *be, know, like* і з *have*, якщо воно означає «у мене є», цю форму зазвичай не вживають: *I have known him for years.* З *live* та *work* підходять обидві форми."
+    }
+   ]
+  },
+  {
+   "title": "Це ще триває?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*for* уживають і у звичайному минулому часі. Тоді все вже закінчилося:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Я два роки жив у Лондоні. (тепер уже ні)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "Я живу в Лондоні вже два роки. (і досі)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* і *this week* ще не закінчилися, тому з ними часто вживають *have*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "Сьогодні я написав три листи."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Переклади",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Як довго ти вже тут живеш? (без *-ing*)",
+       "How long have you lived here?"
+      ],
+      [
+       "Пол хворіє з вівторка.",
+       "Paul has been ill since Tuesday."
+      ],
+      [
+       "Я знаю його вже п’ять років.",
+       "I have known him for five years."
+      ],
+      [
+       "Я чекаю вже дві години. (з *-ing*)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Дощ іде вже три години.",
+       "It has been raining for three hours."
+      ],
+      [
+       "Цей собака в нас із травня.",
+       "We have had this dog since May."
+      ],
+      [
+       "Вона два роки працювала в Лондоні. (тепер уже ні)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Рекомендовано після сторінки «Минулий час»"
+}

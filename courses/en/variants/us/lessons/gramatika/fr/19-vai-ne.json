@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "N’est-ce pas ? Moi aussi !",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "En français, « n’est-ce pas ? » et « moi aussi » suffisent. En anglais, dans les deux cas, on reprend l’auxiliaire de la première phrase.",
+ "sections": [
+  {
+   "title": "Quel mot faut-il reprendre ?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "le même mot"
+      ],
+      [
+       "*have* avec le participe passé : *you have eaten*",
+       "*have* ou *has*"
+      ],
+      [
+       "présent simple : *you live, you have a car*",
+       "*do* ou *does*"
+      ],
+      [
+       "prétérit : *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Il fait froid aujourd’hui, n’est-ce pas ?"
+      ],
+      [
+       "You live here, don't you?",
+       "Tu habites ici, n’est-ce pas ?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "Paul est rentré à la maison, n’est-ce pas ?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "fatigué"
+      ],
+      [
+       "hungry",
+       "qui a faim"
+      ],
+      [
+       "tomorrow",
+       "demain"
+      ],
+      [
+       "know",
+       "savoir"
+      ],
+      [
+       "think",
+       "penser, croire"
+      ],
+      [
+       "hope",
+       "espérer"
+      ],
+      [
+       "swim",
+       "nager"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "N’est-ce pas ?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Si la phrase est affirmative, la fin est négative. Si la phrase est négative, la fin ne l’est pas."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Elle sait nager, n’est-ce pas ?"
+      ],
+      [
+       "You aren't sick, are you?",
+       "Tu n’es pas malade, n’est-ce pas ?"
+      ],
+      [
+       "They haven't come, have they?",
+       "Ils ne sont pas venus, n’est-ce pas ?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "À la fin, on met toujours un pronom (*he, she, it* …), et non un nom comme *Paul*. Après *I am*, on dit *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Si la voix descend à la fin, tu attends simplement qu’on soit d’accord ; si elle monte, tu poses vraiment une question."
+    }
+   ]
+  },
+  {
+   "title": "Moi aussi, moi non plus",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Moi aussi.",
+       "réponse à une phrase affirmative"
+      ],
+      [
+       "*Neither … I.*",
+       "Moi non plus.",
+       "réponse à une phrase négative"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Je suis fatigué. – Moi aussi."
+      ],
+      [
+       "I like tea. – So do I.",
+       "J’aime le thé. – Moi aussi."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "Je n’aime pas la soupe. – Moi non plus."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "Mary est rentrée à la maison, et Paul aussi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Plus simplement, dans la conversation, on peut dire *Me too* (moi aussi) et *Me neither* (moi non plus)."
+    }
+   ]
+  },
+  {
+   "title": "Les réponses courtes",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "As-tu mangé ? – Oui."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "Est-ce qu’il viendra ? – Non."
+      ],
+      [
+       "Is he sick? – I think so.",
+       "Est-il malade ? – Je pense que oui."
+      ],
+      [
+       "Is he sick? – I don't think so.",
+       "Est-il malade ? – Je ne pense pas."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "Est-ce qu’il pleut ? – J’espère que non."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduis",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Tu es fatigué, n’est-ce pas ?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Elle travaille ici, n’est-ce pas ?",
+       "She works here, doesn't she?"
+      ],
+      [
+       "Ils sont venus, n’est-ce pas ? (au prétérit)",
+       "They came, didn't they?"
+      ],
+      [
+       "Tu ne peux pas venir, n’est-ce pas ?",
+       "You can't come, can you?"
+      ],
+      [
+       "J’ai faim. – Moi aussi. (avec *so*)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "Je ne sais pas. – Moi non plus. (avec *neither*)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "Est-ce qu’il viendra ? – Je pense que oui.",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Conseillé après les pages « Le passé » et « Le futur »"
+}

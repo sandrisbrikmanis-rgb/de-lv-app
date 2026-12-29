@@ -1,0 +1,294 @@
+{
+ "id": "pageAdverbs",
+ "title": "Toujours, souvent, trop, assez",
+ "subtitle": "always, often, well, too, enough",
+ "intro": "En français, « toujours » se place après le verbe : « il vient toujours ». En anglais, ces mots ont une autre place.",
+ "sections": [
+  {
+   "title": "À quelle fréquence ?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*always*",
+       "toujours"
+      ],
+      [
+       "*usually*",
+       "d’habitude, en général"
+      ],
+      [
+       "*often*",
+       "souvent"
+      ],
+      [
+       "*sometimes*",
+       "parfois, quelquefois"
+      ],
+      [
+       "*rarely*",
+       "rarement"
+      ],
+      [
+       "*never*",
+       "jamais"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ils se placent devant le verbe, mais après *am, is, are, was, were*. S’il y a un auxiliaire (*can, have, will* …), ils se placent après lui."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He always comes late.",
+       "Il arrive toujours tard."
+      ],
+      [
+       "She is often tired.",
+       "Elle est souvent fatiguée."
+      ],
+      [
+       "I can never find my key.",
+       "Je n’arrive jamais à trouver ma clé."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Avec *never*, le verbe s’emploie sans *not*. *sometimes* et *usually* peuvent aussi se mettre en début de phrase :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sometimes I walk to school.",
+       "Parfois, je vais à l’école à pied."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Les expressions plus longues se placent généralement à la fin de la phrase :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We eat together twice a week.",
+       "Nous mangeons ensemble deux fois par semaine."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "late",
+       "tard ; en retard"
+      ],
+      [
+       "tired",
+       "fatigué"
+      ],
+      [
+       "find",
+       "trouver"
+      ],
+      [
+       "walk",
+       "marcher, aller à pied"
+      ],
+      [
+       "twice a week",
+       "deux fois par semaine"
+      ],
+      [
+       "music",
+       "la musique"
+      ],
+      [
+       "sound",
+       "sonner, avoir l’air (à l’oreille)"
+      ],
+      [
+       "wait",
+       "attendre"
+      ],
+      [
+       "happy",
+       "content, heureux"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Comment le fait-il ?",
+   "b": [
+    {
+     "t": "text",
+     "s": "À la plupart des adjectifs, on ajoute *-ly*, un peu comme « -ment » en français : *slow* → *slowly*, *quick* → *quickly*, *happy* → *happily*. Quelques-uns sont à apprendre :"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "good → *well*",
+       "bon → bien"
+      ],
+      [
+       "fast → *fast*",
+       "rapide → vite"
+      ],
+      [
+       "hard → *hard*",
+       "dur, difficile → dur, avec application"
+      ],
+      [
+       "late → *late*",
+       "tardif, en retard → tard"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works hard.",
+       "Elle travaille dur."
+      ],
+      [
+       "She hardly works.",
+       "Elle ne travaille presque pas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Comme tu le vois, *hardly* ne signifie pas « dur », mais « presque pas, à peine »."
+    },
+    {
+     "t": "text",
+     "s": "Après *be, look* (avoir l’air), *taste, sound* et *feel* (se sentir), on emploie le mot sans *-ly* :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The soup tastes good.",
+       "La soupe a bon goût."
+      ],
+      [
+       "You look tired.",
+       "Tu as l’air fatigué."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ne sépare pas le verbe de son complément",
+   "b": [
+    {
+     "t": "text",
+     "s": "On ne met rien entre le verbe et son complément ; *very much* et *well* viennent après, alors que le français dit « j’aime beaucoup la musique » :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like music very much.",
+       "J’aime beaucoup la musique."
+      ],
+      [
+       "She speaks English well.",
+       "Elle parle bien anglais."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Trop et assez",
+   "b": [
+    {
+     "t": "text",
+     "s": "*too* (trop) se place devant. *enough* (assez) se place après l’adjectif, mais devant le nom."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The table is too big.",
+       "La table est trop grande."
+      ],
+      [
+       "The tea isn't warm enough.",
+       "Le thé n’est pas assez chaud."
+      ],
+      [
+       "We have enough bread.",
+       "Nous avons assez de pain."
+      ],
+      [
+       "He is too young to drive.",
+       "Il est trop jeune pour conduire."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ne confonds pas : *very big* signifie « très grand », *too big* « trop grand »."
+    }
+   ]
+  },
+  {
+   "title": "Traduis",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Elle est toujours contente.",
+       "She is always happy."
+      ],
+      [
+       "Le soir, je lis souvent.",
+       "I often read in the evenings."
+      ],
+      [
+       "Il ne travaille jamais le lundi.",
+       "He never works on Mondays."
+      ],
+      [
+       "Elle chante très bien.",
+       "She sings very well."
+      ],
+      [
+       "Ce sac est trop lourd.",
+       "This bag is too heavy."
+      ],
+      [
+       "Est-ce que l’eau est assez chaude ? (avec *warm*)",
+       "Is the water warm enough?"
+      ],
+      [
+       "Nous n’avons pas assez de temps. (avec *not*)",
+       "We do not have enough time."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Conseillé après la leçon 21"
+}

@@ -1,0 +1,281 @@
+{
+ "id": "pageIf",
+ "title": "Om",
+ "subtitle": "if it rains, if I had time, if I had known",
+ "intro": "Med *if* uttrycker man ett villkor. Formen beror på om det kan hända, om det inte är så nu eller om det inte var så då.",
+ "sections": [
+  {
+   "title": "Tre typer",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*If it rains, I will stay.*",
+       "Om det regnar stannar jag.",
+       "det kan verkligen hända"
+      ],
+      [
+       "*If I had time, I would come.*",
+       "Om jag hade tid skulle jag komma.",
+       "så är det inte nu"
+      ],
+      [
+       "*If I had known, I would have come.*",
+       "Om jag hade vetat det skulle jag ha kommit.",
+       "så var det inte då"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Delen med *if* kan stå först eller sist i meningen. Komma sätter man bara när *if* står först."
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "if",
+       "om"
+      ],
+      [
+       "unless",
+       "om inte"
+      ],
+      [
+       "hurry",
+       "skynda sig"
+      ],
+      [
+       "catch the bus",
+       "hinna med bussen"
+      ],
+      [
+       "late",
+       "sen; *be late* — komma för sent"
+      ],
+      [
+       "key",
+       "nyckel"
+      ],
+      [
+       "find",
+       "hitta"
+      ],
+      [
+       "win → *won* → *won*",
+       "vinna"
+      ],
+      [
+       "know → *knew* → *known*",
+       "veta, känna"
+      ],
+      [
+       "tell → *told* → *told*",
+       "säga, berätta"
+      ],
+      [
+       "tired",
+       "trött"
+      ],
+      [
+       "sleep",
+       "sova"
+      ],
+      [
+       "happy",
+       "glad, lycklig"
+      ],
+      [
+       "drive",
+       "köra (bil)"
+      ],
+      [
+       "wait",
+       "vänta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Det kan hända",
+   "b": [
+    {
+     "t": "text",
+     "s": "I delen med *if* står presens, i den andra *will*, *can* eller en uppmaning. På svenska står det ofta presens i båda delarna."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you hurry, you will catch the bus.",
+       "Om du skyndar dig hinner du med bussen."
+      ],
+      [
+       "I will call you if I find the key.",
+       "Jag ringer dig om jag hittar nyckeln."
+      ],
+      [
+       "If you are tired, go to bed!",
+       "Om du är trött, gå och lägg dig!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*unless* betyder redan ”om inte”, och därför behövs inte *not*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We will be late unless we hurry.",
+       "Vi kommer för sent om vi inte skyndar oss."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Om det vore så …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Det gäller nutid eller framtid, men i delen med *if* står preteritum. I den andra delen står *would* och grundformen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I had a car, I would drive to work.",
+       "Om jag hade en bil skulle jag köra till arbetet."
+      ],
+      [
+       "If I knew, I would tell you.",
+       "Om jag visste det skulle jag säga det till dig."
+      ],
+      [
+       "What would you do if you won?",
+       "Vad skulle du göra om du vann?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Av *be* passar här *were* för alla personer: *if I were, if he were*. Jämför svenskans ”om jag vore”. I samtal hör man också *if I was*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I were you, I would wait.",
+       "Om jag vore du skulle jag vänta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Om det hade varit så …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Det är redan förbi, och ingenting går att ändra. I delen med *if* står *had* och tredje formen, i den andra *would have* och tredje formen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you had asked me, I would have helped you.",
+       "Om du hade bett mig skulle jag ha hjälpt dig."
+      ],
+      [
+       "We would have come if it had not rained.",
+       "Vi skulle ha kommit om det inte hade regnat."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jag önskar att …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Med *I wish* säger man att man önskar att det vore annorlunda. När det gäller nutid följer preteritum, när det gäller det som redan har varit följer *had* och tredje formen:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I wish I had a brother.",
+       "Jag önskar att jag hade en bror."
+      ],
+      [
+       "I wish I had stayed at home.",
+       "Jag önskar att jag hade stannat hemma."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "På svenska kan ”skulle” stå i båda delarna: ”om jag skulle vinna skulle jag bli glad”. På engelska står *would* bara i den ena delen, och det är inte delen med *if*."
+    },
+    {
+     "t": "text",
+     "s": "*if* är ”om”, *when* är ”när”: *when he comes* — han kommer säkert, *if he comes* — kanske."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Om hon kommer blir jag glad.",
+       "If she comes, I will be happy."
+      ],
+      [
+       "Om du är trött, sov!",
+       "If you are tired, sleep!"
+      ],
+      [
+       "Om jag hade tid skulle jag läsa.",
+       "If I had time, I would read."
+      ],
+      [
+       "Vad skulle du säga?",
+       "What would you say?"
+      ],
+      [
+       "Om jag vore du skulle jag inte gå.",
+       "If I were you, I would not go."
+      ],
+      [
+       "Om jag hade vetat det skulle jag ha kommit.",
+       "If I had known, I would have come."
+      ],
+      [
+       "Jag önskar att jag hade en hund.",
+       "I wish I had a dog."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter sidorna ”Dåtid” och ”Jag skulle kunna, jag skulle vilja”"
+}

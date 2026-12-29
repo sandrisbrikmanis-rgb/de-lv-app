@@ -1,0 +1,237 @@
+{
+ "id": "pagePossessive",
+ "title": "Min, din, vems?",
+ "subtitle": "mine, yours, whose",
+ "intro": "*my, your, his* kan du redan: de står före substantivet. Här är formerna som står ensamma: den här boken är min — *mine*.",
+ "sections": [
+  {
+   "title": "*my* eller *mine*?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "med substantiv",
+      "utan substantiv"
+     ],
+     "rows": [
+      [
+       "*my* book",
+       "*mine*"
+      ],
+      [
+       "*your* book",
+       "*yours*"
+      ],
+      [
+       "*his* book",
+       "*his*"
+      ],
+      [
+       "*her* book",
+       "*hers*"
+      ],
+      [
+       "*our* book",
+       "*ours*"
+      ],
+      [
+       "*their* book",
+       "*theirs*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This book is mine.",
+       "Den här boken är min."
+      ],
+      [
+       "Is this key yours?",
+       "Är den här nyckeln din?"
+      ],
+      [
+       "Our house is old, but theirs is new.",
+       "Vårt hus är gammalt, men deras är nytt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "”En vän till mig” heter på engelska *a friend of mine*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A friend of mine lives here.",
+       "En vän till mig bor här."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "own",
+       "egen"
+      ],
+      [
+       "end",
+       "slut, ände"
+      ],
+      [
+       "wash",
+       "tvätta"
+      ],
+      [
+       "sell → *sold*",
+       "sälja"
+      ],
+      [
+       "food",
+       "mat"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vems? Vem tillhör det?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Whose bag is this?",
+       "Vems väska är det här?"
+      ],
+      [
+       "Whose are these shoes?",
+       "Vems är de här skorna?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Blanda inte ihop dem: *whose* är ”vems”, men *who's* är kortformen av *who is* eller *who has*. Båda uttalas likadant (ho:z)."
+    }
+   ]
+  },
+  {
+   "title": "”Sin” på engelska",
+   "b": [
+    {
+     "t": "text",
+     "s": "Det finns inget särskilt ord för ”sin, sitt, sina”. Man säger *my, his, her* … efter den som gör något. Vid kroppsdelar och kläder utelämnas det oftast inte, även om svenskan där har bestämd form: ”tvätta händerna”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He loves his son.",
+       "Han älskar sin son."
+      ],
+      [
+       "I am washing my hands.",
+       "Jag tvättar händerna."
+      ],
+      [
+       "I have my own room.",
+       "Jag har ett eget rum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*Paul's* eller *of*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Människor och djur får *'s*, alltså med apostrof, till skillnad från svenskans ”s”. Plural som redan slutar på *-s* får bara en apostrof: *my brother's car* — min brors bil, *my brothers' car* — mina bröders bil. Men: *the children's room* — barnens rum."
+    },
+    {
+     "t": "text",
+     "s": "Om saker och platser säger man ofta *of*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We live at the end of the street.",
+       "Vi bor i slutet av gatan."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se upp: *its* och *it's*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*its* utan apostrof är ”dess” eller ”sin, sitt, sina”, men *it's* är kortformen av *it is* eller *it has*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The dog is eating its food.",
+       "Hunden äter sin mat."
+      ],
+      [
+       "It's a big dog.",
+       "Det är en stor hund."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Den här väskan är min.",
+       "This bag is mine."
+      ],
+      [
+       "Vems nyckel är det här?",
+       "Whose key is this?"
+      ],
+      [
+       "Är den här hunden din?",
+       "Is this dog yours?"
+      ],
+      [
+       "Det är inte hennes bok, den är min.",
+       "It is not her book; it is mine."
+      ],
+      [
+       "De sålde sitt hus.",
+       "They sold their house."
+      ],
+      [
+       "Paul är en vän till mig.",
+       "Paul is a friend of mine."
+      ],
+      [
+       "Hon har en egen bil.",
+       "She has her own car."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 21"
+}

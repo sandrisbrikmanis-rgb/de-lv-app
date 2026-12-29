@@ -1,0 +1,237 @@
+{
+ "id": "pagePossessive",
+ "title": "Mój, twój, czyj?",
+ "subtitle": "mine, yours, whose",
+ "intro": "*my, your, his* już znasz: stoją przed rzeczownikiem. Tutaj są formy, które stoją samodzielnie: ta książka jest moja — *mine*.",
+ "sections": [
+  {
+   "title": "*my* czy *mine*?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "z rzeczownikiem",
+      "bez rzeczownika"
+     ],
+     "rows": [
+      [
+       "*my* book",
+       "*mine*"
+      ],
+      [
+       "*your* book",
+       "*yours*"
+      ],
+      [
+       "*his* book",
+       "*his*"
+      ],
+      [
+       "*her* book",
+       "*hers*"
+      ],
+      [
+       "*our* book",
+       "*ours*"
+      ],
+      [
+       "*their* book",
+       "*theirs*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This book is mine.",
+       "Ta książka jest moja."
+      ],
+      [
+       "Is this key yours?",
+       "Czy ten klucz jest twój?"
+      ],
+      [
+       "Our house is old, but theirs is new.",
+       "Nasz dom jest stary, a ich jest nowy."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Jeden z moich przyjaciół” to po angielsku *a friend of mine*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A friend of mine lives here.",
+       "Mieszka tu jeden z moich przyjaciół."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "own",
+       "własny"
+      ],
+      [
+       "end",
+       "koniec"
+      ],
+      [
+       "wash",
+       "myć"
+      ],
+      [
+       "sell → *sold*",
+       "sprzedawać"
+      ],
+      [
+       "food",
+       "jedzenie"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Czyj? Do kogo należy?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Whose bag is this?",
+       "Czyja to torba?"
+      ],
+      [
+       "Whose are these shoes?",
+       "Czyje są te buty?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nie myl: *whose* to „czyj”, a *who's* to skrócone *who is* lub *who has*. Oba wymawia się tak samo (hu:z)."
+    }
+   ]
+  },
+  {
+   "title": "„Swój” po angielsku",
+   "b": [
+    {
+     "t": "text",
+     "s": "Osobnego słowa „swój” nie ma. Mówi się *my, his, her* … — zależnie od tego, kto wykonuje czynność. Przy częściach ciała i ubraniach zwykle się tych słów nie opuszcza, choć po polsku mówimy po prostu „myję ręce”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He loves his son.",
+       "On kocha swojego syna."
+      ],
+      [
+       "I am washing my hands.",
+       "Myję ręce."
+      ],
+      [
+       "I have my own room.",
+       "Mam własny pokój."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*Paul's* czy *of*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Przy ludziach i zwierzętach dodaje się *'s*. Do liczby mnogiej, która już kończy się na *-s*, dodaje się tylko apostrof: *my brother's car* — jednego brata, *my brothers' car* — kilku braci. Ale: *the children's room* — pokój dzieci."
+    },
+    {
+     "t": "text",
+     "s": "Przy rzeczach i miejscach często mówi się *of*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We live at the end of the street.",
+       "Mieszkamy na końcu ulicy."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uwaga: *its* i *it's*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*its* bez apostrofu to „jego, jej, swój”, a *it's* to skrócone *it is* lub *it has*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The dog is eating its food.",
+       "Pies je swoje jedzenie."
+      ],
+      [
+       "It's a big dog.",
+       "To duży pies."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ta torba jest moja.",
+       "This bag is mine."
+      ],
+      [
+       "Czyj to klucz?",
+       "Whose key is this?"
+      ],
+      [
+       "Czy ten pies jest twój?",
+       "Is this dog yours?"
+      ],
+      [
+       "To nie jest jej książka, ona jest moja.",
+       "It is not her book; it is mine."
+      ],
+      [
+       "Sprzedali swój dom.",
+       "They sold their house."
+      ],
+      [
+       "Paul jest jednym z moich przyjaciół. (z *mine*)",
+       "Paul is a friend of mine."
+      ],
+      [
+       "Ona ma własny samochód.",
+       "She has her own car."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po lekcji 21"
+}

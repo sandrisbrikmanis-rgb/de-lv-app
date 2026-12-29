@@ -1,0 +1,258 @@
+{
+ "id": "pagePassive",
+ "title": "O que foi construído, o que está a ser feito",
+ "subtitle": "it is made, it was built, I was told",
+ "intro": "Às vezes não importa ou não se sabe quem faz uma coisa: a casa foi construída, a porta tem de ser fechada. Em inglês é preciso então *be* e a terceira forma.",
+ "sections": [
+  {
+   "title": "Como se forma",
+   "b": [
+    {
+     "t": "text",
+     "s": "O tempo vê-se em *be*, mas a terceira forma não muda, nem no feminino nem no plural."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is made*",
+       "é feito, faz-se",
+       "normalmente"
+      ],
+      [
+       "*is being repaired*",
+       "está a ser reparado",
+       "neste momento"
+      ],
+      [
+       "*was built*",
+       "foi construído",
+       "no passado"
+      ],
+      [
+       "*has been sold*",
+       "foi vendido, já está vendido",
+       "já está feito"
+      ],
+      [
+       "*will be opened*",
+       "vai ser aberto, será aberto",
+       "no futuro"
+      ],
+      [
+       "*must be closed*",
+       "tem de ser fechado",
+       "é preciso"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paper is made from wood.",
+       "O papel é feito de madeira."
+      ],
+      [
+       "This house was built in 1920.",
+       "Esta casa foi construída em 1920."
+      ],
+      [
+       "The car has been sold.",
+       "O carro foi vendido."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palavras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "build → *built* → *built*",
+       "construir"
+      ],
+      [
+       "sell → *sold* → *sold*",
+       "vender"
+      ],
+      [
+       "make → *made* → *made*",
+       "fazer"
+      ],
+      [
+       "tell → *told* → *told*",
+       "dizer"
+      ],
+      [
+       "steal → *stole* → *stolen*",
+       "roubar"
+      ],
+      [
+       "repair",
+       "reparar, arranjar"
+      ],
+      [
+       "wait",
+       "esperar"
+      ],
+      [
+       "phone",
+       "o telefone"
+      ],
+      [
+       "hair",
+       "o cabelo"
+      ],
+      [
+       "English",
+       "o inglês; em inglês"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mais alguns tempos",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The bridge is being repaired.",
+       "A ponte está a ser reparada."
+      ],
+      [
+       "A new school will be opened here.",
+       "Vai ser aberta aqui uma escola nova."
+      ],
+      [
+       "The door must be closed.",
+       "A porta tem de ser fechada."
+      ],
+      [
+       "When was this bridge built?",
+       "Quando foi construída esta ponte?"
+      ],
+      [
+       "English is not spoken here.",
+       "Aqui não se fala inglês."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se mesmo assim se diz quem fez a ação, usa-se *by*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book was written by a teacher.",
+       "O livro foi escrito por um professor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Disseram-me, deram-me",
+   "b": [
+    {
+     "t": "text",
+     "s": "Em português diz-se «disseram-me», sem dizer quem. Em inglês, a frase começa pela pessoa a quem se disse ou se deu alguma coisa:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was told to wait.",
+       "Disseram-me para esperar."
+      ],
+      [
+       "We were given two keys.",
+       "Deram-nos duas chaves."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se alguma coisa foi roubada, a frase começa pela coisa:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "His phone was stolen.",
+       "Roubaram-lhe o telefone. (a ele)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Outra pessoa faz isso por mim",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se é um profissional que faz o trabalho para ti, usa *have* + coisa + terceira forma:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had my hair cut.",
+       "Cortei o cabelo. (fui ao cabeleireiro)"
+      ],
+      [
+       "We are having the roof repaired.",
+       "Estamos a mandar arranjar o telhado. (quem o faz é um profissional)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Em português, «cortei o cabelo» serve para os dois casos. Mas *I cut my hair* significaria que o cortaste com as tuas próprias mãos."
+    }
+   ]
+  },
+  {
+   "title": "Traduz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "A casa foi vendida. (com *have*)",
+       "The house has been sold."
+      ],
+      [
+       "Este livro foi escrito em Londres.",
+       "This book was written in London."
+      ],
+      [
+       "Quando foi construída esta casa?",
+       "When was this house built?"
+      ],
+      [
+       "Aqui fala-se inglês.",
+       "English is spoken here."
+      ],
+      [
+       "Disseram-me para vir.",
+       "I was told to come."
+      ],
+      [
+       "A carta foi escrita pela Anna. (com *by*)",
+       "The letter was written by Anna."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado depois da página «Passado»"
+}

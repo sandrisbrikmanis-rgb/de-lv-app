@@ -1,0 +1,240 @@
+{
+ "id": "pageReported",
+ "title": "Ta ütles, et…",
+ "subtitle": "he said he was sick, she asked where I lived",
+ "intro": "Kui annad edasi kellegi teise sõnu, siis eesti keeles aeg tavaliselt ei muutu: ta ütles, et on haige. Inglise keeles läheb aeg sõna *said* järel tavaliselt sammu võrra tagasi: *he said he was sick*.",
+ "sections": [
+  {
+   "title": "Samm tagasi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*am, is* → *was*, *are* → *were*",
+       "on"
+      ],
+      [
+       "*live* → *lived*",
+       "elab"
+      ],
+      [
+       "*went, have gone* → *had gone*",
+       "läks, on läinud"
+      ],
+      [
+       "*will* → *would*",
+       "(tulevik)"
+      ],
+      [
+       "*can* → *could*",
+       "saab, oskab"
+      ],
+      [
+       "*must, have to* → *had to*",
+       "peab"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He said that he was sick.",
+       "Ta ütles, et on haige."
+      ],
+      [
+       "She said she would come.",
+       "Ta ütles, et tuleb."
+      ],
+      [
+       "Paul said he couldn't swim.",
+       "Paul ütles, et ei oska ujuda."
+      ],
+      [
+       "They said they had seen a wolf.",
+       "Nad ütlesid, et on hunti näinud."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sõna *that* (et) võib ära jätta. Koma selle ette ei panda."
+    },
+    {
+     "t": "text",
+     "s": "Muutuvad ka isik ja ajasõnad: *I* → *he* või *she*, *tomorrow* → *the next day*, *yesterday* → *the day before*."
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "ütlema (kellelegi)"
+      ],
+      [
+       "swim",
+       "ujuma"
+      ],
+      [
+       "tired",
+       "väsinud"
+      ],
+      [
+       "hungry",
+       "näljane"
+      ],
+      [
+       "know",
+       "teadma"
+      ],
+      [
+       "station",
+       "jaam"
+      ],
+      [
+       "happy",
+       "rõõmus, õnnelik"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Millal aega ei muudeta",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui alguses on olevik, jääb kõik nii, nagu oli. Ka sõna *said* järel võib aja muutmata jätta, kui see on ikka veel nii:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He says he is sick.",
+       "Ta ütleb, et on haige."
+      ],
+      [
+       "She said she lives in London.",
+       "Ta ütles, et elab Londonis. (ikka veel)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*say* või *tell*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sõna *tell* järel öeldakse kohe, kellele. Sõna *say* järel inimest ei nimetata või lisatakse ta sõnaga *to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me that he was tired.",
+       "Ta ütles mulle, et on väsinud."
+      ],
+      [
+       "What did she say to you?",
+       "Mida ta sulle ütles?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ta küsis, kus…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Edasiantud küsimuses on sõnajärg nagu tavalises lauses: sõnu *do, does, did* ei ole vaja. „Kas” on *if*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She asked where I lived.",
+       "Ta küsis, kus ma elan."
+      ],
+      [
+       "He asked if I was hungry.",
+       "Ta küsis, kas mul on kõht tühi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Samamoodi on viisakas küsimuses ja väljendi *I don't know* järel:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Do you know where the station is?",
+       "Kas te teate, kus jaam on?"
+      ],
+      [
+       "I don't know what he wants.",
+       "Ma ei tea, mida ta tahab."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui annad edasi palvet või käsku, ütle *ask* või *tell* ja *to*: *He told me to wait.* — Ta ütles, et ma ootaksin."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ta ütles, et on rõõmus. (naine)",
+       "She said that she was happy."
+      ],
+      [
+       "Ta ütles, et aitab. (mees)",
+       "He said that he would help."
+      ],
+      [
+       "Ma ütlesin talle, et mul ei ole aega. (mehele; sõnadega *tell* ja *no*)",
+       "I told him that I had no time."
+      ],
+      [
+       "Mary ütleb, et on haige.",
+       "Mary says that she is sick."
+      ],
+      [
+       "Ta küsis, kus Paul on. (naine)",
+       "She asked where Paul was."
+      ],
+      [
+       "Ta küsis, kas ma oskan laulda. (mees)",
+       "He asked if I could sing."
+      ],
+      [
+       "Kas sa tead, kus ta elab? (mees)",
+       "Do you know where he lives?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast lehti „Minevik” ja „Mis parajasti toimus ja kuidas oli varem”"
+}

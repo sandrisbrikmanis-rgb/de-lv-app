@@ -1,0 +1,281 @@
+{
+ "id": "pageIf",
+ "title": "Ako",
+ "subtitle": "if it rains, if I had time, if I had known",
+ "intro": "S *if* se izriče uvjet. Oblik ovisi o tome može li se to doista dogoditi ili samo zamišljamo da je sada, odnosno da je tada bilo, drukčije.",
+ "sections": [
+  {
+   "title": "Tri vrste",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*If it rains, I will stay.*",
+       "Ako bude padala kiša, ostat ću.",
+       "to se doista može dogoditi"
+      ],
+      [
+       "*If I had time, I would come.*",
+       "Da imam vremena, došao bih.",
+       "sada nije tako"
+      ],
+      [
+       "*If I had known, I would have come.*",
+       "Da sam znao, bio bih došao.",
+       "tada nije bilo tako"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dio s *if* može stajati na početku ili na kraju rečenice. Zarez se piše samo ako je *if* na početku."
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "if",
+       "ako; da, kad (bih)"
+      ],
+      [
+       "unless",
+       "ako ne, osim ako"
+      ],
+      [
+       "hurry",
+       "požuriti se"
+      ],
+      [
+       "catch the bus",
+       "stići na autobus"
+      ],
+      [
+       "late",
+       "kasan; *be late* — zakasniti"
+      ],
+      [
+       "key",
+       "ključ"
+      ],
+      [
+       "find",
+       "naći"
+      ],
+      [
+       "win → *won* → *won*",
+       "pobijediti"
+      ],
+      [
+       "know → *knew* → *known*",
+       "znati"
+      ],
+      [
+       "tell → *told* → *told*",
+       "reći, ispričati"
+      ],
+      [
+       "tired",
+       "umoran"
+      ],
+      [
+       "sleep",
+       "spavati"
+      ],
+      [
+       "happy",
+       "sretan"
+      ],
+      [
+       "drive",
+       "voziti (automobil)"
+      ],
+      [
+       "wait",
+       "čekati"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "To se može dogoditi",
+   "b": [
+    {
+     "t": "text",
+     "s": "U dijelu s *if* je prezent, a u drugom *will*, *can* ili zapovijed. U hrvatskom iza „ako” može stajati prezent („ako požuriš”) ili „budem, budeš” („ako budeš imao vremena”), a u engleskom je u oba slučaja prezent."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you hurry, you will catch the bus.",
+       "Ako požuriš, stići ćeš na autobus."
+      ],
+      [
+       "I will call you if I find the key.",
+       "Nazvat ću te ako nađem ključ."
+      ],
+      [
+       "If you are tired, go to bed!",
+       "Ako si umoran, idi spavati!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*unless* već znači „ako ne”, zato *not* više ne treba:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We will be late unless we hurry.",
+       "Zakasnit ćemo ako ne požurimo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kad bi bilo…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Riječ je o sadašnjosti ili budućnosti, ali je u dijelu s *if* prošli oblik. U drugom su dijelu *would* i osnovni oblik."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I had a car, I would drive to work.",
+       "Da imam automobil, vozio bih se njime na posao."
+      ],
+      [
+       "If I knew, I would tell you.",
+       "Da znam, rekao bih ti."
+      ],
+      [
+       "What would you do if you won?",
+       "Što bi učinio kad bi pobijedio?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Od glagola *be* ovdje se u svim licima može upotrijebiti *were*: *if I were, if he were*. U razgovoru ćeš čuti i *if I was*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I were you, I would wait.",
+       "Na tvom bih mjestu pričekao."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Da je bilo…",
+   "b": [
+    {
+     "t": "text",
+     "s": "To je već prošlo i više se ništa ne može promijeniti. U dijelu s *if* su *had* i treći oblik, a u drugom *would have* i treći oblik."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you had asked me, I would have helped you.",
+       "Da si me zamolio, bio bih ti pomogao."
+      ],
+      [
+       "We would have come if it had not rained.",
+       "Bili bismo došli da nije padala kiša."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kad bi barem…",
+   "b": [
+    {
+     "t": "text",
+     "s": "S *I wish* se kaže „kad bi barem bilo drukčije”. Za sadašnjost iza toga stoji prošli oblik, a za ono što je već bilo *had* i treći oblik:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I wish I had a brother.",
+       "Kad bih barem imao brata!"
+      ],
+      [
+       "I wish I had stayed at home.",
+       "Da sam barem ostao kod kuće!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "U hrvatskom „bih” može stajati u oba dijela: „kad bih znao, rekao bih”. U engleskom je *would* samo u jednom dijelu, i to ne u dijelu s *if*."
+    },
+    {
+     "t": "text",
+     "s": "*if* je „ako”, a *when* je „kad”: *when he comes* — sigurno će doći, *if he comes* — možda."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ako ona dođe, bit ću sretan.",
+       "If she comes, I will be happy."
+      ],
+      [
+       "Ako si umoran, spavaj!",
+       "If you are tired, sleep!"
+      ],
+      [
+       "Da imam vremena, čitao bih.",
+       "If I had time, I would read."
+      ],
+      [
+       "Što bi ti rekao?",
+       "What would you say?"
+      ],
+      [
+       "Na tvom mjestu ne bih išao.",
+       "If I were you, I would not go."
+      ],
+      [
+       "Da sam znao, bio bih došao.",
+       "If I had known, I would have come."
+      ],
+      [
+       "Kad bih barem imao psa!",
+       "I wish I had a dog."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon stranica „Prošlost” i „Mogao bih, želio bih”"
+}

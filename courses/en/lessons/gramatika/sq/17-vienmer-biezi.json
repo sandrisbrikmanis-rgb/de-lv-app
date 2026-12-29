@@ -1,0 +1,294 @@
+{
+ "id": "pageAdverbs",
+ "title": "Gjithmonë, shpesh, tepër, mjaft",
+ "subtitle": "always, often, well, too, enough",
+ "intro": "Në shqip mund të thuash “ai gjithmonë vjen vonë” dhe “ai vjen gjithmonë vonë”. Në anglisht fjalë të tilla kanë vendin e tyre.",
+ "sections": [
+  {
+   "title": "Sa shpesh?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*always*",
+       "gjithmonë"
+      ],
+      [
+       "*usually*",
+       "zakonisht"
+      ],
+      [
+       "*often*",
+       "shpesh"
+      ],
+      [
+       "*sometimes*",
+       "ndonjëherë"
+      ],
+      [
+       "*rarely*",
+       "rrallë"
+      ],
+      [
+       "*never*",
+       "kurrë"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ato qëndrojnë para foljes, por pas *am, is, are, was, were*. Kur ka një fjalë ndihmëse (*can, have, will* …), ato qëndrojnë pas saj."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He always comes late.",
+       "Ai gjithmonë vjen vonë."
+      ],
+      [
+       "She is often tired.",
+       "Ajo është shpesh e lodhur."
+      ],
+      [
+       "I can never find my key.",
+       "Nuk mund ta gjej kurrë çelësin tim."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pas *never* folja është pa *not*, kurse në shqip themi “nuk … kurrë”. *sometimes* dhe *usually* mund të vihen edhe në fillim të fjalisë:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sometimes I walk to school.",
+       "Ndonjëherë shkoj në shkollë më këmbë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Shprehjet më të gjata zakonisht janë në fund të fjalisë:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We eat together twice a week.",
+       "Hamë bashkë dy herë në javë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "late",
+       "vonë"
+      ],
+      [
+       "tired",
+       "i lodhur"
+      ],
+      [
+       "find",
+       "gjej"
+      ],
+      [
+       "walk",
+       "eci, shkoj më këmbë"
+      ],
+      [
+       "twice a week",
+       "dy herë në javë"
+      ],
+      [
+       "music",
+       "muzikë"
+      ],
+      [
+       "sound",
+       "tingëlloj"
+      ],
+      [
+       "wait",
+       "pres"
+      ],
+      [
+       "happy",
+       "i gëzuar, i lumtur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Si e bën ai këtë?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Shumicës së fjalëve u shtohet *-ly*: *slow* → *slowly*, *quick* → *quickly*, *happy* → *happily*. Disa duhen mësuar:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "good → *well*",
+       "i mirë → mirë"
+      ],
+      [
+       "fast → *fast*",
+       "i shpejtë → shpejt"
+      ],
+      [
+       "hard → *hard*",
+       "i rëndë, i vështirë → me zell, fort"
+      ],
+      [
+       "late → *late*",
+       "i vonë → vonë"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works hard.",
+       "Ajo punon me zell."
+      ],
+      [
+       "She hardly works.",
+       "Ajo pothuajse nuk punon."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Siç e sheh, *hardly* nuk është “me zell”, por “pothuajse nuk”."
+    },
+    {
+     "t": "text",
+     "s": "Pas *be, look* (dukem), *taste, sound* dhe *feel* (ndihem) duhet fjala pa *-ly*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The soup tastes good.",
+       "Supa ka shije të mirë."
+      ],
+      [
+       "You look tired.",
+       "Dukesh i lodhur."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mos e nda foljen nga kundrinori",
+   "b": [
+    {
+     "t": "text",
+     "s": "Midis foljes dhe kundrinorit nuk vihet asgjë; *very much* dhe *well* vijnë pas tij:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like music very much.",
+       "Muzika më pëlqen shumë."
+      ],
+      [
+       "She speaks English well.",
+       "Ajo flet mirë anglisht."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tepër dhe mjaft",
+   "b": [
+    {
+     "t": "text",
+     "s": "*too* (tepër) qëndron përpara. *enough* (mjaft) qëndron pas mbiemrit, por para emrit."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The table is too big.",
+       "Tryeza është tepër e madhe."
+      ],
+      [
+       "The tea isn't warm enough.",
+       "Çaji nuk është mjaft i ngrohtë."
+      ],
+      [
+       "We have enough bread.",
+       "Kemi mjaft bukë."
+      ],
+      [
+       "He is too young to drive.",
+       "Ai është tepër i ri për të ngarë makinën."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mos i ngatërro: *very big* është “shumë i madh”, *too big* — “tepër i madh”."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ajo është gjithmonë e gëzuar.",
+       "She is always happy."
+      ],
+      [
+       "Në mbrëmje shpesh lexoj.",
+       "I often read in the evenings."
+      ],
+      [
+       "Ai nuk punon kurrë të hënave.",
+       "He never works on Mondays."
+      ],
+      [
+       "Ajo këndon shumë mirë.",
+       "She sings very well."
+      ],
+      [
+       "Kjo çantë është tepër e rëndë.",
+       "This bag is too heavy."
+      ],
+      [
+       "A është uji mjaftueshëm i ngrohtë?",
+       "Is the water warm enough?"
+      ],
+      [
+       "Nuk kemi mjaft kohë. (me *not*)",
+       "We do not have enough time."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 21"
+}

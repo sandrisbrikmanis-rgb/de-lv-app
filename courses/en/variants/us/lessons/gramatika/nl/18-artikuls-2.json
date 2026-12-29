@@ -1,0 +1,285 @@
+{
+ "id": "pageArticles2",
+ "title": "Het lidwoord: moeilijke gevallen",
+ "subtitle": "go to school, play the piano, in Latvia",
+ "intro": "De basis ken je van de pagina ‘Lidwoorden’. Hier staan de gevallen waarin je makkelijk een fout maakt.",
+ "sections": [
+  {
+   "title": "Eén, deze of in het algemeen?",
+   "b": [
+    {
+     "t": "text",
+     "s": "De eerste keer noem je iets met *a*, daarna met *the*, want dan is al duidelijk welk ding of welke persoon je bedoelt. Dat gaat net als met ‘een’ en ‘de’ of ‘het’:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is a dog in the garden. The dog is black.",
+       "Er is een hond in de tuin. De hond is zwart."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Gaat het over alle in het algemeen, dan gebruik je het meervoud zonder lidwoord, net als meestal in het Nederlands:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like dogs.",
+       "Ik houd van honden. (alle, in het algemeen)"
+      ],
+      [
+       "I like the dogs in this picture.",
+       "Ik vind de honden op deze foto leuk. (precies deze)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Zo gaat het ook met woorden zonder meervoud: *I like music. I like the music in this movie.* Let op: ook ‘het leven’ of ‘de natuur’ in het algemeen staat in het Engels zonder lidwoord."
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hospital",
+       "ziekenhuis"
+      ],
+      [
+       "piano",
+       "piano"
+      ],
+      [
+       "movie",
+       "film"
+      ],
+      [
+       "same",
+       "dezelfde, hetzelfde"
+      ],
+      [
+       "sea",
+       "zee"
+      ],
+      [
+       "the USA",
+       "de VS"
+      ],
+      [
+       "bus",
+       "bus"
+      ],
+      [
+       "soccer",
+       "voetbal"
+      ],
+      [
+       "I am from",
+       "ik kom uit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "School, werk, bed",
+   "b": [
+    {
+     "t": "text",
+     "s": "In deze uitdrukkingen staat geen lidwoord, ook waar het Nederlands er wel een heeft (‘naar het werk’, ‘met de bus’):"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*go to school, be at school*",
+       "naar school gaan, op school zijn"
+      ],
+      [
+       "*go to work, be at work*",
+       "naar het werk gaan, op het werk zijn"
+      ],
+      [
+       "*go to bed, be in bed*",
+       "naar bed gaan, in bed liggen"
+      ],
+      [
+       "*at home, by bus, by car*",
+       "thuis, met de bus, met de auto"
+      ],
+      [
+       "*have breakfast, at night*",
+       "ontbijten, ’s nachts"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The children are at school.",
+       "De kinderen zijn op school. (ze hebben les)"
+      ],
+      [
+       "I am waiting in front of the school.",
+       "Ik wacht voor de school. (het gaat om het gebouw)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In het Brits-Engels ligt een patiënt *in hospital*, in Amerika *in the hospital*, met lidwoord zoals in ‘in het ziekenhuis’."
+    }
+   ]
+  },
+  {
+   "title": "Met *the*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*play the piano*",
+       "piano spelen",
+       "maar: *play soccer*"
+      ],
+      [
+       "*the sun, the moon*",
+       "de zon, de maan",
+       "daar is er maar één van"
+      ],
+      [
+       "*the first, the best, the same*",
+       "de eerste, de beste, dezelfde"
+      ],
+      [
+       "*in the morning, in the evening*",
+       "’s ochtends, ’s avonds",
+       "maar: *at night*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mary plays the piano very well.",
+       "Mary speelt heel goed piano."
+      ],
+      [
+       "We go to the same school.",
+       "We gaan naar dezelfde school."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Landen, rivieren, bergen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "zonder lidwoord",
+       "*Latvia, London, Lake Geneva, Mount Everest*",
+       "landen, steden, meren, afzonderlijke bergen"
+      ],
+      [
+       "met *the*",
+       "*the USA, the UK, the Netherlands*",
+       "landen met ‘staten’, ‘koninkrijk’ of een meervoud in de naam"
+      ],
+      [
+       "met *the*",
+       "*the Thames, the Baltic Sea, the Alps*",
+       "rivieren, zeeën, bergketens"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in the USA.",
+       "Ze werkt in de VS."
+      ],
+      [
+       "The Thames is a long river.",
+       "De Theems is een lange rivier."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uitroepen",
+   "b": [
+    {
+     "t": "text",
+     "s": "Na *what* of *such* heb je bij één telbaar zelfstandig naamwoord *a* of *an* nodig:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What a beautiful day!",
+       "Wat een mooie dag!"
+      ],
+      [
+       "It was such a long movie!",
+       "Het was zo’n lange film!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kinderen houden van katten. (in het algemeen)",
+       "Children like cats."
+      ],
+      [
+       "De hond is in de tuin.",
+       "The dog is in the garden."
+      ],
+      [
+       "Anna is op school. (ze heeft les)",
+       "Anna is at school."
+      ],
+      [
+       "Hij speelt piano. (hij kan het)",
+       "He plays the piano."
+      ],
+      [
+       "Ik kom uit Letland.",
+       "I am from Latvia."
+      ],
+      [
+       "We wonen in hetzelfde huis.",
+       "We live in the same house."
+      ],
+      [
+       "Wat een grote hond!",
+       "What a big dog!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na les 21"
+}

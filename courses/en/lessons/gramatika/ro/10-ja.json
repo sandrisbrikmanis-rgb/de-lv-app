@@ -1,0 +1,281 @@
+{
+ "id": "pageIf",
+ "title": "Dacă",
+ "subtitle": "if it rains, if I had time, if I had known",
+ "intro": "Cu *if* se exprimă o condiție. Forma depinde de situație: lucrul se poate întâmpla, acum nu este așa sau atunci nu a fost așa.",
+ "sections": [
+  {
+   "title": "Trei tipuri",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*If it rains, I will stay.*",
+       "Dacă va ploua, voi rămâne.",
+       "chiar se poate întâmpla"
+      ],
+      [
+       "*If I had time, I would come.*",
+       "Dacă aș avea timp, aș veni.",
+       "acum nu este așa"
+      ],
+      [
+       "*If I had known, I would have come.*",
+       "Dacă aș fi știut, aș fi venit.",
+       "atunci nu a fost așa"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Partea cu *if* poate sta la începutul sau la sfârșitul propoziției. Virgula se pune numai dacă *if* este la început."
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "if",
+       "dacă"
+      ],
+      [
+       "unless",
+       "dacă nu"
+      ],
+      [
+       "hurry",
+       "a se grăbi"
+      ],
+      [
+       "catch the bus",
+       "a prinde autobuzul"
+      ],
+      [
+       "late",
+       "târziu; *be late* — a întârzia"
+      ],
+      [
+       "key",
+       "cheie"
+      ],
+      [
+       "find",
+       "a găsi"
+      ],
+      [
+       "win → *won* → *won*",
+       "a câștiga"
+      ],
+      [
+       "know → *knew* → *known*",
+       "a ști"
+      ],
+      [
+       "tell → *told* → *told*",
+       "a spune, a povesti"
+      ],
+      [
+       "tired",
+       "obosit"
+      ],
+      [
+       "sleep",
+       "a dormi"
+      ],
+      [
+       "happy",
+       "bucuros, fericit"
+      ],
+      [
+       "drive",
+       "a conduce (o mașină)"
+      ],
+      [
+       "wait",
+       "a aștepta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se poate întâmpla",
+   "b": [
+    {
+     "t": "text",
+     "s": "În partea cu *if* se folosește prezentul, iar în cealaltă — *will*, *can* sau imperativul. În română putem pune viitorul în ambele părți, dar în engleză nu."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you hurry, you will catch the bus.",
+       "Dacă te grăbești, vei prinde autobuzul."
+      ],
+      [
+       "I will call you if I find the key.",
+       "Te voi suna dacă voi găsi cheia."
+      ],
+      [
+       "If you are tired, go to bed!",
+       "Dacă ești obosit, du-te la culcare!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*unless* înseamnă deja „dacă nu”, de aceea *not* nu mai este necesar:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We will be late unless we hurry.",
+       "Vom întârzia dacă nu ne grăbim."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dacă ar fi…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Este vorba despre prezent sau viitor, dar în partea cu *if* se folosește forma de trecut. În cealaltă parte stau *would* și forma de bază."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I had a car, I would drive to work.",
+       "Dacă aș avea mașină, aș merge cu ea la serviciu."
+      ],
+      [
+       "If I knew, I would tell you.",
+       "Dacă aș ști, ți-aș spune."
+      ],
+      [
+       "What would you do if you won?",
+       "Ce ai face dacă ai câștiga?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "La verbul *be*, aici *were* este bun pentru toate persoanele: *if I were, if he were*. În conversație o să auzi și *if I was*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I were you, I would wait.",
+       "În locul tău, aș aștepta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dacă ar fi fost…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lucrurile au trecut deja și nu se mai poate schimba nimic. În partea cu *if* stau *had* și forma a treia, iar în cealaltă — *would have* și forma a treia."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you had asked me, I would have helped you.",
+       "Dacă m-ai fi rugat, te-aș fi ajutat."
+      ],
+      [
+       "We would have come if it had not rained.",
+       "Am fi venit dacă nu ar fi plouat."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ce bine ar fi…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Cu *I wish* spui „ce bine ar fi să fie altfel”. Pentru prezent urmează forma de trecut, iar pentru ceea ce a trecut deja — *had* și forma a treia:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I wish I had a brother.",
+       "Ce bine ar fi să am un frate!"
+      ],
+      [
+       "I wish I had stayed at home.",
+       "Ce bine ar fi fost să rămân acasă!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atenție",
+   "b": [
+    {
+     "t": "text",
+     "s": "În română, „aș, ai, ar” apar în ambele părți: dacă aș ști, aș spune. În engleză, *would* apare într-o singură parte, și aceea nu este partea cu *if*."
+    },
+    {
+     "t": "text",
+     "s": "*if* înseamnă „dacă”, *when* înseamnă „când”: *when he comes* — el va veni sigur, *if he comes* — poate că va veni."
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dacă ea va veni, eu voi fi fericit.",
+       "If she comes, I will be happy."
+      ],
+      [
+       "Dacă ești obosit, dormi!",
+       "If you are tired, sleep!"
+      ],
+      [
+       "Dacă aș avea timp, aș citi.",
+       "If I had time, I would read."
+      ],
+      [
+       "Ce ai spune?",
+       "What would you say?"
+      ],
+      [
+       "În locul tău, nu m-aș duce.",
+       "If I were you, I would not go."
+      ],
+      [
+       "Dacă aș fi știut, aș fi venit.",
+       "If I had known, I would have come."
+      ],
+      [
+       "Ce bine ar fi să am un câine!",
+       "I wish I had a dog."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după paginile „Trecutul” și „Aș putea, aș vrea”"
+}

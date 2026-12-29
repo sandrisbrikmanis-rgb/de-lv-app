@@ -1,0 +1,267 @@
+{
+ "id": "pageConnectors",
+ "title": "Lidhëzat",
+ "subtitle": "so, although, while, until, so that",
+ "intro": "*and, or, but* dhe *because* i njeh tashmë. Këtu janë edhe disa fjalë të tjera që lidhin fjalitë.",
+ "sections": [
+  {
+   "title": "Pse dhe megjithatë",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*so*",
+       "prandaj"
+      ],
+      [
+       "*because of* + emër",
+       "për shkak të"
+      ],
+      [
+       "*although*",
+       "megjithëse, edhe pse"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It was raining, so we stayed at home.",
+       "Po binte shi, prandaj ndenjëm në shtëpi."
+      ],
+      [
+       "We stayed at home because of the rain.",
+       "Ndenjëm në shtëpi për shkak të shiut."
+      ],
+      [
+       "Although it was raining, we went out.",
+       "Megjithëse po binte shi, dolëm jashtë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "stay",
+       "rri, qëndroj"
+      ],
+      [
+       "wait",
+       "pres"
+      ],
+      [
+       "buy",
+       "blej"
+      ],
+      [
+       "wash",
+       "laj"
+      ],
+      [
+       "understand",
+       "kuptoj"
+      ],
+      [
+       "tired",
+       "i lodhur"
+      ],
+      [
+       "sleep",
+       "fle"
+      ],
+      [
+       "tomorrow",
+       "nesër"
+      ],
+      [
+       "coffee",
+       "kafe"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kur?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*while*",
+       "ndërsa, ndërkohë që",
+       "në të njëjtën kohë"
+      ],
+      [
+       "*until*",
+       "derisa",
+       "deri në atë çast"
+      ],
+      [
+       "*as soon as*",
+       "sapo, posa"
+      ],
+      [
+       "*before*",
+       "para se"
+      ],
+      [
+       "*after*",
+       "pasi"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në shqip “sa” mund të thotë edhe *while* (“sa jam këtu”), edhe *until* (“prit sa të kthehem”). Në anglisht janë dy fjalë:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait here while I buy the bread!",
+       "Prit këtu ndërsa unë blej bukën!"
+      ],
+      [
+       "Wait here until I come back!",
+       "Prit këtu derisa të kthehem!"
+      ],
+      [
+       "Call me as soon as you get home!",
+       "Më telefono sapo të arrish në shtëpi!"
+      ],
+      [
+       "Wash your hands before you eat!",
+       "Laji duart para se të hash!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pas këtyre fjalëve për të ardhmen përdoret e tashmja, pa *will*."
+    }
+   ]
+  },
+  {
+   "title": "Që të",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kur vepron dikush tjetër, thuaj *so that*; pas saj shpesh vjen *can* ose *could*. Kur vepron i njëjti njeri, shpesh mjafton *to*: *I came to help you.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Speak slowly so that I can understand you!",
+       "Fol ngadalë, që të mund të të kuptoj!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Edhe… edhe, ose… ose, as… as",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*both … and*",
+       "edhe … edhe"
+      ],
+      [
+       "*either … or*",
+       "ose … ose"
+      ],
+      [
+       "*neither … nor*",
+       "as … as"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Both Paul and Mary are coming.",
+       "Do të vijnë edhe Pauli, edhe Mary."
+      ],
+      [
+       "You can have either tea or coffee.",
+       "Mund të marrësh ose çaj, ose kafe."
+      ],
+      [
+       "Neither Paul nor Mary came.",
+       "Nuk erdhi as Pauli, as Mary."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Me *neither … nor* mohimi është thënë tashmë. Prandaj, ndryshe nga “nuk … as … as” në shqip, *not* nuk duhet më."
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "Në anglisht *although* dhe *but* nuk përdoren bashkë në një fjali. Po ashtu nuk përdoren bashkë *because* dhe *so*. Mjafton njëra."
+    },
+    {
+     "t": "text",
+     "s": "Kur fjalia fillon me *although, when, while* ose *because*, pjesët ndahen me presje. Kur kjo fjalë është në mes, presja zakonisht nuk vihet."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nuk erdha, sepse isha i sëmurë.",
+       "I did not come because I was sick."
+      ],
+      [
+       "Ai ishte i sëmurë, prandaj nuk erdhi.",
+       "He was sick, so he did not come."
+      ],
+      [
+       "Megjithëse ishte e lodhur, ajo punoi.",
+       "Although she was tired, she worked."
+      ],
+      [
+       "Ndërsa unë po lexoja, fëmijët po flinin. (në të dyja pjesët *-ing*)",
+       "While I was reading, the children were sleeping."
+      ],
+      [
+       "Prit derisa të vij!",
+       "Wait until I come!"
+      ],
+      [
+       "Mbylle derën para se të dalësh jashtë!",
+       "Close the door before you go out!"
+      ],
+      [
+       "Eja ose sot, ose nesër!",
+       "Come either today or tomorrow!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas faqes “Çfarë po ndodhte dhe si ishte dikur”"
+}

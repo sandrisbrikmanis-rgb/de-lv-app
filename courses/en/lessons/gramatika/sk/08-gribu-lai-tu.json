@@ -1,0 +1,223 @@
+{
+ "id": "pageWantYouTo",
+ "title": "Chcem, aby si…",
+ "subtitle": "I want you to come, let me go",
+ "intro": "Po slovensky sa povie „chcem, aby si prišiel“. V angličtine tu slovo „aby“ nie je: *I want you to come* — doslova „chcem ťa prísť“.",
+ "sections": [
+  {
+   "title": "Hlavná myšlienka",
+   "b": [
+    {
+     "t": "text",
+     "s": "Poradie je takéto: *want* + kto (*me, you, him, her, us, them* alebo meno, napríklad *Paul*) + *to* + základný tvar."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want you to come.",
+       "Chcem, aby si prišiel."
+      ],
+      [
+       "She wants me to help her.",
+       "Chce, aby som jej pomohol."
+      ],
+      [
+       "We don't want him to know.",
+       "Nechceme, aby to vedel."
+      ],
+      [
+       "Do you want me to wait?",
+       "Chceš, aby som počkal?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Zdvorilejšie je *I'd like you to…*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I'd like you to read this.",
+       "Chcel by som, aby si si toto prečítal."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "povedať, prikázať"
+      ],
+      [
+       "ask",
+       "pýtať sa; požiadať"
+      ],
+      [
+       "let → *let* → *let*",
+       "dovoliť, nechať"
+      ],
+      [
+       "make → *made* → *made*",
+       "prinútiť; robiť"
+      ],
+      [
+       "know",
+       "vedieť"
+      ],
+      [
+       "wait",
+       "čakať"
+      ],
+      [
+       "stay",
+       "zostať"
+      ],
+      [
+       "shop",
+       "obchod"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Požiadať a prikázať: *ask*, *tell*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Rovnako sa používa aj *ask* (požiadať) a *tell* (prikázať, povedať, aby):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I asked him to close the door.",
+       "Požiadal som ho, aby zatvoril dvere."
+      ],
+      [
+       "Mother told us to clean the room.",
+       "Matka nám povedala, aby sme upratali izbu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V zápore stojí *not* pred *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me not to wait.",
+       "Povedal mi, aby som nečakal."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bez *to*: *let* a *make*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *let* (dovoliť, nechať) a *make* (prinútiť) je základný tvar bez *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Let me go!",
+       "Nechaj ma ísť!"
+      ],
+      [
+       "My parents let me stay.",
+       "Rodičia mi dovolili zostať."
+      ],
+      [
+       "The teacher made us write it again.",
+       "Učiteľ nás prinútil napísať to znova."
+      ],
+      [
+       "Don't make me laugh!",
+       "Nerozosmievaj ma!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Let's go!* znamená „Poďme!“. Po *help* môže *to* byť, ale nemusí: *He helped me carry the bag.*"
+    }
+   ]
+  },
+  {
+   "title": "„Aby“ ako cieľ",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ak hovoríš, prečo niečo robíš ty sám, stačí *to* a základný tvar:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I came to help you.",
+       "Prišiel som, aby som ti pomohol."
+      ],
+      [
+       "He went to the shop to buy milk.",
+       "Išiel do obchodu kúpiť mlieko."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Chcem, aby si pracoval.",
+       "I want you to work."
+      ],
+      [
+       "On chce, aby sme počkali.",
+       "He wants us to wait."
+      ],
+      [
+       "Nechcem, aby to videli.",
+       "I do not want them to see it."
+      ],
+      [
+       "Požiadaj ju, aby prišla!",
+       "Ask her to come!"
+      ],
+      [
+       "Povedala mi, aby som nešiel. (s *tell*)",
+       "She told me not to go."
+      ],
+      [
+       "Nechaj ho hovoriť!",
+       "Let him speak!"
+      ],
+      [
+       "Prišiel som sa najesť.",
+       "I came to eat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po strane „Minulý čas“"
+}

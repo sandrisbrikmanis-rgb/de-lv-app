@@ -1,0 +1,358 @@
+{
+ "id": "pagePastMore",
+ "title": "O anda ne oluyordu, eskiden nasıldı",
+ "subtitle": "I was reading, I used to live, he had gone",
+ "intro": "Bir şey anlatmak için yalnızca *I went* yetmez. Burada o anda ne olduğunu, eskiden nasıl olduğunu ve daha önce ne olmuş olduğunu söylemeyi öğreneceksin.",
+ "sections": [
+  {
+   "title": "Üç yeni biçim",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I was reading*",
+       "(o anda) okuyordum",
+       "eylem o anda hâlâ sürüyordu"
+      ],
+      [
+       "*I used to live*",
+       "eskiden yaşardım, yaşıyordum",
+       "eskiden böyleydi, artık değil"
+      ],
+      [
+       "*he had gone*",
+       "o gitmişti",
+       "bu, başka bir olaydan da önce oldu"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when he came.",
+       "O geldiğinde okuyordum."
+      ],
+      [
+       "I used to live in London.",
+       "Eskiden Londra'da yaşıyordum."
+      ],
+      [
+       "When I came home, he had already gone.",
+       "Eve geldiğimde o çoktan gitmişti."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "when",
+       "-diğinde, -ince; ne zaman"
+      ],
+      [
+       "while",
+       "-ken, -diği sırada"
+      ],
+      [
+       "before",
+       "önce, daha önce"
+      ],
+      [
+       "yesterday evening",
+       "dün akşam"
+      ],
+      [
+       "ring → *rang* → *rung*",
+       "(telefon, zil) çalmak"
+      ],
+      [
+       "fall → *fell* → *fallen*",
+       "düşmek"
+      ],
+      [
+       "leave → *left* → *left*",
+       "ayrılmak, gitmek, kalkmak"
+      ],
+      [
+       "know → *knew* → *known*",
+       "bilmek, tanımak"
+      ],
+      [
+       "hungry",
+       "aç"
+      ],
+      [
+       "tired",
+       "yorgun"
+      ],
+      [
+       "sleep → *slept* → *slept*",
+       "uyumak"
+      ],
+      [
+       "train",
+       "tren"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I was reading* — eylem sürüyordu",
+   "b": [
+    {
+     "t": "text",
+     "s": "*was* veya *were* ve *-ing* ekli fiili al. Bu, *I am reading* ile aynı yapıdır, yalnızca geçmiş zamandadır."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*be*",
+      "*read*",
+      "*play*"
+     ],
+     "rows": [
+      [
+       "I",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "he / she / it",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "we",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "they",
+       "were",
+       "reading",
+       "playing"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What were you doing yesterday evening?",
+       "Dün akşam ne yapıyordun?"
+      ],
+      [
+       "It was raining and we were sitting at home.",
+       "Yağmur yağıyordu ve biz evde oturuyorduk."
+      ],
+      [
+       "The children were not sleeping.",
+       "Çocuklar uyumuyordu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bir cümlede çoğu zaman iki biçim bulunur: *I was reading* neyin sürdüğünü, *he came* ise bu sırada ne olduğunu gösterir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The phone rang while we were eating.",
+       "Biz yemek yerken telefon çaldı."
+      ],
+      [
+       "Paul was climbing a tree when he fell.",
+       "Paul düştüğünde ağaca tırmanıyordu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*know, like, want* ile ve “benim … var” anlamındaki *have* ile *-ing* ekli biçim genellikle kullanılmaz:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I knew him well.",
+       "Onu iyi tanıyordum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I used to live* — eskiden, artık değil",
+   "b": [
+    {
+     "t": "text",
+     "s": "*used to* (yu:st tu) ve temel biçimi söyle. Bu, eskiden nasıl olduğunu ya da neyin sık sık yapıldığını anlatır."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Grandmother used to sing in the evening.",
+       "Büyükanne eskiden akşamları şarkı söylerdi."
+      ],
+      [
+       "There used to be a mill here.",
+       "Eskiden burada bir değirmen vardı."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*did* kelimesinden sonra *-d* olmadan *use to* yazılır:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you use to play here?",
+       "Eskiden burada oynar mıydın?"
+      ],
+      [
+       "I didn't use to like soup.",
+       "Eskiden çorbayı sevmezdim."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Şimdiki zaman için böyle bir biçim yoktur. Şimdi genellikle yaptığın şeyler için *I usually read* de."
+    }
+   ]
+  },
+  {
+   "title": "*he had gone* — daha da önce",
+   "b": [
+    {
+     "t": "text",
+     "s": "*had* ve üçüncü biçimi al; bütün kişiler için aynıdır. Geçmişi anlatırken bir şeyin ondan da önce olduğunu göstermek istiyorsan bu biçim gerekir; Türkçedeki “gitmişti” gibi. Kısaca *I'd, he'd* denir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The train had already left when we came to the station.",
+       "İstasyona geldiğimizde tren çoktan kalkmıştı."
+      ],
+      [
+       "I was hungry because I had not eaten.",
+       "Açtım, çünkü yemek yememiştim."
+      ],
+      [
+       "She had never seen a wolf before.",
+       "O daha önce hiç kurt görmemişti."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Olayları sırayla anlatıyorsan normal geçmiş zaman yeter:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He opened the door, went in and sat down.",
+       "Kapıyı açtı, içeri girdi ve oturdu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Türkçede “okuyordum” ile “okudum” nasıl farklıysa İngilizcede de iki biçim farklıdır:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when you called.",
+       "Sen aradığında okuyordum."
+      ],
+      [
+       "I read that book last year.",
+       "O kitabı geçen yıl okudum."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*read* fiilinin geçmiş zaman biçimi temel biçim gibi yazılır, ama (red) diye okunur."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Geldiğimde ne yapıyordun? (o anda)",
+       "What were you doing when I came?"
+      ],
+      [
+       "Anna geldiğinde yemek yiyorduk. (o anda)",
+       "We were eating when Anna came."
+      ],
+      [
+       "Mary uyumuyordu, okuyordu. (o anda)",
+       "Mary was not sleeping; she was reading."
+      ],
+      [
+       "Eskiden bir köpeğim vardı. (*used to* ile)",
+       "I used to have a dog."
+      ],
+      [
+       "Paul eskiden burada yaşıyordu. (*used to* ile)",
+       "Paul used to live here."
+      ],
+      [
+       "Yorgundum, çünkü uyumamıştım.",
+       "I was tired because I had not slept."
+      ],
+      [
+       "Onlar çoktan gitmişti. (*go* ile)",
+       "They had already gone."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "“Geçmiş zaman” sayfasından sonra önerilir"
+}

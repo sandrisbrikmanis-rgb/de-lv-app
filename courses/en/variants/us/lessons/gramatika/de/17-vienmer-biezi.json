@@ -1,0 +1,294 @@
+{
+ "id": "pageAdverbs",
+ "title": "Immer, oft, zu, genug",
+ "subtitle": "always, often, well, too, enough",
+ "intro": "Im Deutschen steht „immer“ oft nach dem Verb: „Er kommt immer spät.“ Im Englischen haben solche Wörter einen anderen festen Platz.",
+ "sections": [
+  {
+   "title": "Wie oft?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*always*",
+       "immer"
+      ],
+      [
+       "*usually*",
+       "meistens, normalerweise"
+      ],
+      [
+       "*often*",
+       "oft"
+      ],
+      [
+       "*sometimes*",
+       "manchmal"
+      ],
+      [
+       "*rarely*",
+       "selten"
+      ],
+      [
+       "*never*",
+       "nie"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sie stehen vor dem Verb, aber nach *am, is, are, was, were*. Gibt es ein Hilfsverb (*can, have, will* …), stehen sie danach."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He always comes late.",
+       "Er kommt immer spät."
+      ],
+      [
+       "She is often tired.",
+       "Sie ist oft müde."
+      ],
+      [
+       "I can never find my key.",
+       "Ich kann meinen Schlüssel nie finden."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nach *never* steht das Verb ohne *not*. *sometimes* und *usually* können auch am Satzanfang stehen:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sometimes I walk to school.",
+       "Manchmal gehe ich zu Fuß zur Schule."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Längere Ausdrücke stehen meistens am Satzende:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We eat together twice a week.",
+       "Wir essen zweimal pro Woche zusammen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "late",
+       "spät"
+      ],
+      [
+       "tired",
+       "müde"
+      ],
+      [
+       "find",
+       "finden"
+      ],
+      [
+       "walk",
+       "zu Fuß gehen"
+      ],
+      [
+       "twice a week",
+       "zweimal pro Woche"
+      ],
+      [
+       "music",
+       "die Musik"
+      ],
+      [
+       "sound",
+       "klingen"
+      ],
+      [
+       "wait",
+       "warten"
+      ],
+      [
+       "happy",
+       "glücklich, froh"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wie macht er das?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Auf die Frage „wie?“ bekommen die meisten Wörter die Endung *-ly*: *slow* → *slowly*, *quick* → *quickly*, *happy* → *happily*. Im Deutschen bleibt das Wort gleich: „er ist langsam“, „er geht langsam“. Einige muss man lernen:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "good → *well*",
+       "gut (wie ist es?) → gut (wie macht man es?)"
+      ],
+      [
+       "fast → *fast*",
+       "schnell (wie ist es?) → schnell (wie macht man es?)"
+      ],
+      [
+       "hard → *hard*",
+       "hart, schwer → hart, fleißig"
+      ],
+      [
+       "late → *late*",
+       "spät (wie ist es?) → spät (wann?)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works hard.",
+       "Sie arbeitet hart."
+      ],
+      [
+       "She hardly works.",
+       "Sie arbeitet kaum."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Wie du siehst, bedeutet *hardly* nicht „hart“, sondern „kaum“."
+    },
+    {
+     "t": "text",
+     "s": "Nach *be, look* (aussehen), *taste, sound* und *feel* (sich fühlen) braucht man das Wort ohne *-ly*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The soup tastes good.",
+       "Die Suppe schmeckt gut."
+      ],
+      [
+       "You look tired.",
+       "Du siehst müde aus."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Trenne Verb und Objekt nicht",
+   "b": [
+    {
+     "t": "text",
+     "s": "Zwischen Verb und Objekt steht nichts; *very much* und *well* kommen danach:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like music very much.",
+       "Ich mag Musik sehr."
+      ],
+      [
+       "She speaks English well.",
+       "Sie spricht gut Englisch."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Zu und genug",
+   "b": [
+    {
+     "t": "text",
+     "s": "*too* (zu) steht davor. *enough* (genug) steht nach dem Adjektiv, aber vor dem Nomen, wie in „warm genug“ und „genug Brot“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The table is too big.",
+       "Der Tisch ist zu groß."
+      ],
+      [
+       "The tea isn't warm enough.",
+       "Der Tee ist nicht warm genug."
+      ],
+      [
+       "We have enough bread.",
+       "Wir haben genug Brot."
+      ],
+      [
+       "He is too young to drive.",
+       "Er ist zu jung, um Auto zu fahren."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Verwechsle nicht: *very big* heißt „sehr groß“, *too big* — „zu groß“."
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Sie ist immer glücklich.",
+       "She is always happy."
+      ],
+      [
+       "Abends lese ich oft.",
+       "I often read in the evenings."
+      ],
+      [
+       "Montags arbeitet er nie.",
+       "He never works on Mondays."
+      ],
+      [
+       "Sie singt sehr gut.",
+       "She sings very well."
+      ],
+      [
+       "Diese Tasche ist zu schwer.",
+       "This bag is too heavy."
+      ],
+      [
+       "Ist das Wasser warm genug?",
+       "Is the water warm enough?"
+      ],
+      [
+       "Wir haben nicht genug Zeit.",
+       "We do not have enough time."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach Lektion 21"
+}

@@ -1,0 +1,557 @@
+{
+ "id": "pagePast",
+ "title": "Dåtid",
+ "subtitle": "I went, I have gone",
+ "intro": "På engelska talar man oftast om dåtid i två former: *I went* och *I have gone*. Svenskan har ett liknande par: ”jag gick” och ”jag har gått”, men de används inte alltid på samma sätt.",
+ "sections": [
+  {
+   "title": "Två former för dåtid",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I ate*",
+       "jag åt, jag åt upp",
+       "det hände och tog slut: i går, i måndags, förra året"
+      ],
+      [
+       "*I have eaten*",
+       "jag har ätit, jag har ätit upp",
+       "det viktiga är resultatet nu eller om man någonsin har varit med om något; man säger inte när det hände"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I ate two apples yesterday.",
+       "I går åt jag två äpplen."
+      ],
+      [
+       "I have eaten your apple.",
+       "Jag har ätit upp ditt äpple. (det finns inte kvar)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "yesterday",
+       "i går"
+      ],
+      [
+       "on Monday",
+       "i måndags"
+      ],
+      [
+       "last year",
+       "förra året"
+      ],
+      [
+       "ago",
+       "för … sedan (*two days ago* — för två dagar sedan)"
+      ],
+      [
+       "already",
+       "redan"
+      ],
+      [
+       "yet",
+       "redan, än (i frågor); än (i nekande satser)"
+      ],
+      [
+       "just",
+       "just, precis"
+      ],
+      [
+       "ever",
+       "någonsin"
+      ],
+      [
+       "never",
+       "aldrig"
+      ],
+      [
+       "lose",
+       "tappa bort, förlora"
+      ],
+      [
+       "homework",
+       "läxa, läxor"
+      ],
+      [
+       "for ten years",
+       "i tio år (så länge)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I worked* — man lägger till *-ed*",
+   "b": [
+    {
+     "t": "text",
+     "s": "De flesta verb får *-ed* i preteritum. Formen är densamma för alla personer."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "work → *worked*",
+       "arbeta"
+      ],
+      [
+       "dance → *danced*",
+       "dansa; det finns redan ett *-e* i slutet, så man lägger bara till *-d*"
+      ],
+      [
+       "study → *studied*",
+       "studera; konsonant + *-y* blir *-ied*"
+      ],
+      [
+       "play → *played*",
+       "leka, spela; före *-y* står en vokal, därför ändras ingenting"
+      ],
+      [
+       "chop → *chopped*",
+       "hugga; i korta ord dubbelskrivs ofta den sista konsonanten"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Uttal: *worked* (wö:kt), *played* (plejd). Bara efter *t* och *d* hör man en stavelse till: *wanted* (WÅNtid)."
+    }
+   ]
+  },
+  {
+   "title": "*I went* — oregelbundna verb",
+   "b": [
+    {
+     "t": "text",
+     "s": "Många vanliga verb har en egen form i preteritum. Lär dig tre former på en gång: grundformen, preteritum och tredje formen, som används tillsammans med *have*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "be → *was / were* → *been*",
+       "vara"
+      ],
+      [
+       "go → *went* → *gone*",
+       "gå, åka"
+      ],
+      [
+       "come → *came* → *come*",
+       "komma"
+      ],
+      [
+       "see → *saw* → *seen*",
+       "se"
+      ],
+      [
+       "eat → *ate* → *eaten*",
+       "äta"
+      ],
+      [
+       "take → *took* → *taken*",
+       "ta"
+      ],
+      [
+       "give → *gave* → *given*",
+       "ge"
+      ],
+      [
+       "write → *wrote* → *written*",
+       "skriva"
+      ],
+      [
+       "do → *did* → *done*",
+       "göra"
+      ],
+      [
+       "have → *had* → *had*",
+       "ha"
+      ],
+      [
+       "say → *said* → *said*",
+       "säga"
+      ],
+      [
+       "buy → *bought* → *bought*",
+       "köpa"
+      ],
+      [
+       "lose → *lost* → *lost*",
+       "tappa bort, förlora"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Uttalet skiljer sig från stavningen: *said* (sed), *ate* (et), *saw* (så:), *bought* (bå:t), *done* (dan), *gone* (gån), *was* (wåz), *were* (wö:)."
+    },
+    {
+     "t": "text",
+     "s": "Även här är preteritum likadant för alla personer. Det enda undantaget är *be* (vara), som har två former, *was* och *were*. Tredje formen är *been*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*work*",
+      "*go*",
+      "*be*"
+     ],
+     "rows": [
+      [
+       "I",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "he / she / it",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "we",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "they",
+       "worked",
+       "went",
+       "were"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Anna bought bread and milk on Monday.",
+       "I måndags köpte Anna bröd och mjölk."
+      ],
+      [
+       "The boy opened the door and went out.",
+       "Pojken öppnade dörren och gick ut."
+      ],
+      [
+       "Grandfather had a dog.",
+       "Farfar hade en hund."
+      ],
+      [
+       "We were at school yesterday.",
+       "I går var vi i skolan."
+      ],
+      [
+       "There was a wolf in the forest.",
+       "Det fanns en varg i skogen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Frågor och negation med *did*",
+   "b": [
+    {
+     "t": "text",
+     "s": "I presens frågar man med *do* eller *does*, i dåtid med *did* för alla personer. *did* visar redan att det gäller dåtid, och därför står verbet kvar i grundform: *Did you go?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you see my brother?",
+       "Såg du min bror?"
+      ],
+      [
+       "What did he do yesterday?",
+       "Vad gjorde han i går?"
+      ],
+      [
+       "I did not go to school on Monday.",
+       "I måndags gick jag inte till skolan."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I samtal förkortas *did not* till *didn't*. På samma sätt blir *was not* — *wasn't* och *were not* — *weren't*. Om *who* är subjekt behövs inte *did*: *Who opened the window?* — Vem öppnade fönstret?"
+    },
+    {
+     "t": "text",
+     "s": "Med *was* och *were* behövs inte heller *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Was Mary at home?",
+       "Var Mary hemma?"
+      ],
+      [
+       "The children were not in the garden.",
+       "Barnen var inte i trädgården."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have eaten* — jag har ätit",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ta *have* (efter *he, she, it* — *has*) och tredje formen. Hos regelbundna verb är tredje formen likadan som preteritum: *worked*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*have*",
+      "*work*",
+      "*eat*"
+     ],
+     "rows": [
+      [
+       "I",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "he / she / it",
+       "has",
+       "worked",
+       "eaten"
+      ],
+      [
+       "we",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "they",
+       "have",
+       "worked",
+       "eaten"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I frågor ställs *have* först, i nekande satser lägger man till *not*. I samtal säger man kort: *I've, he's, haven't, hasn't*."
+    },
+    {
+     "t": "text",
+     "s": "*already, just, never* och *ever* står oftast före tredje formen, men *yet* står i slutet av meningen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you written the letter?",
+       "Har du skrivit brevet?"
+      ],
+      [
+       "He has already gone home.",
+       "Han har redan gått hem."
+      ],
+      [
+       "The children have not done their homework yet.",
+       "Barnen har inte gjort läxorna än."
+      ],
+      [
+       "I have never seen a wolf.",
+       "Jag har aldrig sett en varg."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se upp med två meningar som liknar varandra:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paul has gone to London.",
+       "Paul har åkt till London. (han är inte här)"
+      ],
+      [
+       "Paul has been to London.",
+       "Paul har varit i London. (och har kommit tillbaka)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vilken form ska man välja?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om du säger eller frågar när det hände (*yesterday, on Monday, last year, two days ago, when?*) säger du *I went*. Med de här orden använder man inte *I have gone*."
+    },
+    {
+     "t": "text",
+     "s": "*I went* säger man också när man berättar vad som hände eller hur det var då och tiden framgår av berättelsen: *The boy opened the door and went out.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lost my key yesterday.",
+       "I går tappade jag bort min nyckel."
+      ],
+      [
+       "I have lost my key.",
+       "Jag har tappat bort min nyckel. (den är fortfarande borta)"
+      ],
+      [
+       "When did you see him?",
+       "När såg du honom?"
+      ],
+      [
+       "Have you ever seen him?",
+       "Har du någonsin sett honom?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *just, already* och *yet* använder man i brittisk engelska oftast *have*, i USA säger man ofta också utan:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have just seen Paul.",
+       "Jag har just sett Paul. (så säger man oftast i Storbritannien)"
+      ],
+      [
+       "I just saw Paul.",
+       "Jag såg just Paul. (så säger man ofta i USA)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "På svenska kan man fråga ”var har du köpt den?” om ett köp som är avslutat. På engelska väljer man då preteritum. Om tiden är angiven, till exempel förra året, går det aldrig att använda *have*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was in London last year.",
+       "Förra året var jag i London."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om något började tidigare och fortfarande pågår säger man *have* och tredje formen, precis som svenskans ”jag har bott”. Det finns en egen sida om detta."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have lived here for ten years.",
+       "Jag har bott här i tio år."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "I går köpte jag en bok.",
+       "I bought a book yesterday."
+      ],
+      [
+       "Arbetade du i går?",
+       "Did you work yesterday?"
+      ],
+      [
+       "I måndags kom hon inte till skolan.",
+       "She did not come to school on Monday."
+      ],
+      [
+       "Var var du i går?",
+       "Where were you yesterday?"
+      ],
+      [
+       "Vi såg en varg för två dagar sedan.",
+       "We saw a wolf two days ago."
+      ],
+      [
+       "Jag har aldrig varit i London.",
+       "I have never been to London."
+      ],
+      [
+       "Paul har redan skrivit det här brevet.",
+       "Paul has already written this letter."
+      ],
+      [
+       "Har barnen ätit än? (med *yet*)",
+       "Have the children eaten yet?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 21"
+}

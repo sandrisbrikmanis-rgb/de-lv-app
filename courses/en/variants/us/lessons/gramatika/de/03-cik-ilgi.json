@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "Wie lange schon?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "Im Deutschen steht das Präsens: „Ich wohne schon seit zehn Jahren hier.“ Im Englischen braucht man hier *have*, denn es geht um die Zeit von früher bis zu diesem Moment.",
+ "sections": [
+  {
+   "title": "Von früher bis jetzt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wenn etwas früher begonnen hat und jetzt noch andauert, sag *have* oder *has* und die dritte Form."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "Wir wohnen schon seit fünf Jahren in diesem Haus."
+      ],
+      [
+       "I have known Paul since January.",
+       "Ich kenne Paul seit Januar."
+      ],
+      [
+       "She has been sick since Monday.",
+       "Sie ist seit Montag krank."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In dieser Bedeutung kann man nicht *I live here for five years* sagen. Achte auch auf das deutsche „seit“: Im Englischen sind das zwei Wörter, *for* und *since*."
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "wie lange"
+      ],
+      [
+       "for",
+       "seit (so lange schon), … lang"
+      ],
+      [
+       "since",
+       "seit (ab diesem Zeitpunkt)"
+      ],
+      [
+       "week",
+       "die Woche"
+      ],
+      [
+       "May",
+       "der Mai"
+      ],
+      [
+       "wait",
+       "warten"
+      ],
+      [
+       "know → *knew* → *known*",
+       "wissen, kennen"
+      ],
+      [
+       "all day",
+       "den ganzen Tag"
+      ],
+      [
+       "hour",
+       "die Stunde"
+      ],
+      [
+       "store",
+       "das Geschäft, der Laden"
+      ],
+      [
+       "learn English",
+       "Englisch lernen"
+      ],
+      [
+       "for a long time",
+       "lange, seit Langem"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* oder *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + wie lange",
+       "*for two hours* — (schon) seit zwei Stunden, zwei Stunden lang",
+       "Stunden, Tage, Jahre"
+      ],
+      [
+       "*since* + seit wann",
+       "*since Monday* — seit Montag",
+       "Tag, Monat, Jahr, Ereignis"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store has been closed for a week.",
+       "Das Geschäft ist schon seit einer Woche geschlossen."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Diese Tasche habe ich seit letztem Jahr."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "Er mag Musik seit seiner Kindheit."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — eine Handlung, die andauert",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wenn du betonen willst, dass eine Handlung die ganze Zeit andauert oder gerade erst aufgehört hat, sag *have been* oder *has been* und das Verb mit *-ing*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "Wie lange wartest du schon?"
+      ],
+      [
+       "It has been raining all day.",
+       "Es regnet schon den ganzen Tag."
+      ],
+      [
+       "We have been learning English since January.",
+       "Wir lernen seit Januar Englisch."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "Deine Hände sind schmutzig. Hast du in der Erde gegraben?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bei *be, know, like* und bei *have* im Sinn von „besitzen“ benutzt man diese Form normalerweise nicht: *I have known him for years.* Bei *live* und *work* passen beide Formen."
+    }
+   ]
+  },
+  {
+   "title": "Dauert es noch an?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*for* benutzt man auch in der einfachen Vergangenheit. Dann ist alles schon vorbei:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Ich habe zwei Jahre in London gewohnt. (jetzt nicht mehr)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "Ich wohne schon seit zwei Jahren in London. (immer noch)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* und *this week* sind noch nicht vorbei, deshalb steht bei ihnen oft *have*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "Heute habe ich drei Briefe geschrieben."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Wie lange wohnst du schon hier? (ohne *-ing*)",
+       "How long have you lived here?"
+      ],
+      [
+       "Paul ist seit Dienstag krank.",
+       "Paul has been sick since Tuesday."
+      ],
+      [
+       "Ich kenne ihn schon seit fünf Jahren.",
+       "I have known him for five years."
+      ],
+      [
+       "Ich warte schon seit zwei Stunden. (mit *-ing*)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Es regnet schon seit drei Stunden.",
+       "It has been raining for three hours."
+      ],
+      [
+       "Diesen Hund haben wir seit Mai.",
+       "We have had this dog since May."
+      ],
+      [
+       "Sie hat zwei Jahre in London gearbeitet. (jetzt nicht mehr)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach der Seite „Vergangenheit“"
+}

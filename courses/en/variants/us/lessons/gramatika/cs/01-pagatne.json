@@ -1,0 +1,557 @@
+{
+ "id": "pagePast",
+ "title": "Minulý čas",
+ "subtitle": "I went, I have gone",
+ "intro": "V angličtině se o minulosti nejčastěji mluví dvěma tvary: *I went* a *I have gone*. Čeština má jen jeden minulý čas: „odešel jsem“.",
+ "sections": [
+  {
+   "title": "Dva tvary pro minulost",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I ate*",
+       "jedl jsem, snědl jsem (včera)",
+       "stalo se to a skončilo: včera, v pondělí, minulý rok"
+      ],
+      [
+       "*I have eaten*",
+       "jedl jsem, snědl jsem (už, někdy)",
+       "důležitý je výsledek teď, nebo to, zda se něco v životě stalo; kdy se to stalo, se neříká"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I ate two apples yesterday.",
+       "Včera jsem snědl dvě jablka."
+      ],
+      [
+       "I have eaten your apple.",
+       "Snědl jsem ti jablko. (už tam není)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "yesterday",
+       "včera"
+      ],
+      [
+       "on Monday",
+       "v pondělí"
+      ],
+      [
+       "last year",
+       "minulý rok, loni"
+      ],
+      [
+       "ago",
+       "před (*two days ago* — před dvěma dny)"
+      ],
+      [
+       "already",
+       "už"
+      ],
+      [
+       "yet",
+       "už (v otázce), ještě (v záporu)"
+      ],
+      [
+       "just",
+       "právě, zrovna"
+      ],
+      [
+       "ever",
+       "někdy"
+      ],
+      [
+       "never",
+       "nikdy"
+      ],
+      [
+       "lose",
+       "ztratit"
+      ],
+      [
+       "homework",
+       "domácí úkol"
+      ],
+      [
+       "for ten years",
+       "deset let (tak dlouho)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I worked* — přidává se *-ed*",
+   "b": [
+    {
+     "t": "text",
+     "s": "K většině sloves se v minulém čase přidává *-ed*. Tvar je pro všechny osoby stejný."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "work → *worked*",
+       "pracovat"
+      ],
+      [
+       "dance → *danced*",
+       "tančit; *-e* na konci už je, přidává se jen *-d*"
+      ],
+      [
+       "study → *studied*",
+       "učit se; souhláska + *-y* se mění na *-ied*"
+      ],
+      [
+       "play → *played*",
+       "hrát, hrát si; před *-y* je samohláska, proto se nic nemění"
+      ],
+      [
+       "chop → *chopped*",
+       "štípat, sekat; u krátkého slova se koncová souhláska často píše dvakrát"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Výslovnost: *worked* (wérkt), *played* (plejd). Jen po *t* a *d* je slyšet ještě jedna slabika navíc: *wanted* (WÁNtyd)."
+    }
+   ]
+  },
+  {
+   "title": "*I went* — nepravidelná slovesa",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mnohá často používaná slovesa mají vlastní tvar minulého času. Uč se rovnou tři tvary: základní tvar, minulý čas a třetí tvar, který se používá spolu s *have*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "be → *was / were* → *been*",
+       "být"
+      ],
+      [
+       "go → *went* → *gone*",
+       "jít, jet"
+      ],
+      [
+       "come → *came* → *come*",
+       "přijít"
+      ],
+      [
+       "see → *saw* → *seen*",
+       "vidět"
+      ],
+      [
+       "eat → *ate* → *eaten*",
+       "jíst"
+      ],
+      [
+       "take → *took* → *taken*",
+       "vzít, brát"
+      ],
+      [
+       "give → *gave* → *given*",
+       "dát"
+      ],
+      [
+       "write → *wrote* → *written*",
+       "psát"
+      ],
+      [
+       "do → *did* → *done*",
+       "dělat"
+      ],
+      [
+       "have → *had* → *had*",
+       "mít"
+      ],
+      [
+       "say → *said* → *said*",
+       "říct"
+      ],
+      [
+       "buy → *bought* → *bought*",
+       "koupit"
+      ],
+      [
+       "lose → *lost* → *lost*",
+       "ztratit"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vyslovují se jinak, než se píšou: *said* (sed), *ate* (ejt), *saw* (só), *bought* (bót), *done* (dan), *gone* (gón), *was* (waz), *were* (wér)."
+    },
+    {
+     "t": "text",
+     "s": "I tady je tvar minulého času pro všechny osoby stejný. Výjimkou je jen *be* (být): to má tvary dva, *was* a *were*. Třetí tvar je *been*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*work*",
+      "*go*",
+      "*be*"
+     ],
+     "rows": [
+      [
+       "I",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "he / she / it",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "we",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "they",
+       "worked",
+       "went",
+       "were"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Anna bought bread and milk on Monday.",
+       "Anna v pondělí koupila chléb a mléko."
+      ],
+      [
+       "The boy opened the door and went out.",
+       "Chlapec otevřel dveře a vyšel ven."
+      ],
+      [
+       "Grandfather had a dog.",
+       "Dědeček měl psa."
+      ],
+      [
+       "We were at school yesterday.",
+       "Včera jsme byli ve škole."
+      ],
+      [
+       "There was a wolf in the forest.",
+       "V lese byl vlk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Otázka a zápor s *did*",
+   "b": [
+    {
+     "t": "text",
+     "s": "V přítomném čase se ptáme pomocí *do* nebo *does*, v minulém ve všech osobách pomocí *did*. Minulý čas ukazuje už *did*, proto sloveso zůstává v základním tvaru: *Did you go?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you see my brother?",
+       "Viděl jsi mého bratra?"
+      ],
+      [
+       "What did he do yesterday?",
+       "Co včera dělal?"
+      ],
+      [
+       "I did not go to school on Monday.",
+       "V pondělí jsem nešel do školy."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V hovoru se *did not* říká krátce: *didn't*. Stejně tak *was not* — *wasn't*, *were not* — *weren't*. Znamená-li *who* „kdo?“, *did* není potřeba: *Who opened the window?* — Kdo otevřel okno?"
+    },
+    {
+     "t": "text",
+     "s": "Ani s *was* a *were* není *did* potřeba:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Was Mary at home?",
+       "Byla Mary doma?"
+      ],
+      [
+       "The children were not in the garden.",
+       "Děti nebyly na zahradě."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have eaten* — už jsem jedl, snědl jsem",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vezmi *have* (po *he, she, it* — *has*) a třetí tvar. U pravidelných sloves je třetí tvar stejný jako minulý čas: *worked*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*have*",
+      "*work*",
+      "*eat*"
+     ],
+     "rows": [
+      [
+       "I",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "he / she / it",
+       "has",
+       "worked",
+       "eaten"
+      ],
+      [
+       "we",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "they",
+       "have",
+       "worked",
+       "eaten"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V otázce se *have* postaví na začátek, v záporu se přidá *not*. V hovoru se říká krátce: *I've, he's, haven't, hasn't*."
+    },
+    {
+     "t": "text",
+     "s": "*already, just, never* a *ever* stojí obvykle před třetím tvarem, ale *yet* na konci věty."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you written the letter?",
+       "Napsal jsi ten dopis?"
+      ],
+      [
+       "He has already gone home.",
+       "Už odešel domů."
+      ],
+      [
+       "The children have not done their homework yet.",
+       "Děti ještě neudělaly domácí úkoly."
+      ],
+      [
+       "I have never seen a wolf.",
+       "Nikdy jsem neviděl vlka."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pozor na dvě podobné věty:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paul has gone to London.",
+       "Paul odjel do Londýna. (není tady)"
+      ],
+      [
+       "Paul has been to London.",
+       "Paul už byl v Londýně. (a vrátil se)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Který tvar vybrat?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Říkáš-li, kdy se to stalo, nebo se na to ptáš (*yesterday, on Monday, last year, two days ago, when?*), řekni *I went*. S těmito slovy se *I have gone* nepoužívá."
+    },
+    {
+     "t": "text",
+     "s": "*I went* řekni i tehdy, když vyprávíš, co se tehdy stalo nebo jak to bylo, a doba je z vyprávění jasná: *The boy opened the door and went out.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lost my key yesterday.",
+       "Včera jsem ztratil klíč."
+      ],
+      [
+       "I have lost my key.",
+       "Ztratil jsem klíč. (pořád ho nemám)"
+      ],
+      [
+       "When did you see him?",
+       "Kdy jsi ho viděl?"
+      ],
+      [
+       "Have you ever seen him?",
+       "Viděl jsi ho někdy?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "S *just, already* a *yet* se v britské angličtině obvykle používá *have*, v Americe se často říká i bez něj:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have just seen Paul.",
+       "Právě jsem viděl Paula. (tak se to obvykle říká ve Velké Británii)"
+      ],
+      [
+       "I just saw Paul.",
+       "Právě jsem viděl Paula. (tak se to často říká v Americe)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Česky je v obou větách „byl jsem“: „už jsem byl v Londýně“ i „loni jsem byl v Londýně“. V angličtině rok už říká, kdy to bylo, proto se *have* nepoužívá:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was in London last year.",
+       "Minulý rok jsem byl v Londýně."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Když něco začalo dřív a trvá to dodnes, česky je přítomný čas, ale anglicky *have* a třetí tvar. O tom bude samostatná stránka."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have lived here for ten years.",
+       "Bydlím tady už deset let."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Včera jsem koupil knihu.",
+       "I bought a book yesterday."
+      ],
+      [
+       "Pracoval jsi včera?",
+       "Did you work yesterday?"
+      ],
+      [
+       "V pondělí nepřišla do školy.",
+       "She did not come to school on Monday."
+      ],
+      [
+       "Kde jsi byl včera?",
+       "Where were you yesterday?"
+      ],
+      [
+       "Před dvěma dny jsme viděli vlka.",
+       "We saw a wolf two days ago."
+      ],
+      [
+       "Nikdy jsem nebyl v Londýně.",
+       "I have never been to London."
+      ],
+      [
+       "Paul už tento dopis napsal.",
+       "Paul has already written this letter."
+      ],
+      [
+       "Jedly už děti? (s *yet*)",
+       "Have the children eaten yet?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 21. lekci"
+}

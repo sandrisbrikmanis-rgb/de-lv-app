@@ -1,0 +1,285 @@
+{
+ "id": "pageFuture",
+ "title": "Le futur",
+ "subtitle": "I will, I am going to, I am meeting",
+ "intro": "En anglais, il n’y a pas une forme unique pour le futur. On en emploie surtout trois : *will*, *going to* et le présent en *-ing*.",
+ "sections": [
+  {
+   "title": "Trois formes du futur",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I will help*",
+       "j’aiderai",
+       "tu décides à l’instant, tu promets ou tu dis comment ce sera à ton avis"
+      ],
+      [
+       "*I am going to buy*",
+       "je vais acheter, j’ai l’intention d’acheter",
+       "l’intention existe déjà"
+      ],
+      [
+       "*I am meeting Anna*",
+       "je retrouve Anna",
+       "c’est déjà convenu"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait, I will help you.",
+       "Attends, je vais t’aider."
+      ],
+      [
+       "I am going to buy a new bag.",
+       "Je vais acheter un nouveau sac. (je l’ai décidé)"
+      ],
+      [
+       "I am meeting Anna tomorrow.",
+       "Demain, je retrouve Anna. (c’est convenu entre nous)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tomorrow",
+       "demain"
+      ],
+      [
+       "next week",
+       "la semaine prochaine"
+      ],
+      [
+       "this evening",
+       "ce soir"
+      ],
+      [
+       "wait",
+       "attendre"
+      ],
+      [
+       "meet",
+       "rencontrer, retrouver"
+      ],
+      [
+       "buy",
+       "acheter"
+      ],
+      [
+       "sell",
+       "vendre"
+      ],
+      [
+       "think",
+       "penser, croire"
+      ],
+      [
+       "leave",
+       "partir, quitter"
+      ],
+      [
+       "look",
+       "regarder"
+      ],
+      [
+       "cloud",
+       "le nuage"
+      ],
+      [
+       "train",
+       "le train"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*will* — je promets, je décide, je pense",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dis *will* et la base verbale ; la forme est la même à toutes les personnes. Formes courtes dans la conversation : *I'll, he'll*. Dans la négation, *will not* s’abrège en *won't* (wôounnt). Pour une décision prise à l’instant, le français dit souvent « je vais t’aider », mais l’anglais dit *I will help you*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It will rain tomorrow.",
+       "Demain, il pleuvra."
+      ],
+      [
+       "I think Paul will come.",
+       "Je pense que Paul viendra."
+      ],
+      [
+       "We won't tell him.",
+       "Nous ne le lui dirons pas."
+      ],
+      [
+       "Will you help me?",
+       "Est-ce que tu m’aideras ?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "En anglais britannique, tu entendras aussi *shall*, surtout pour proposer quelque chose : *Shall we go?* — On y va ?"
+    }
+   ]
+  },
+  {
+   "title": "*going to* — j’ai l’intention de",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dis *am, is* ou *are* + *going to* et la base verbale. La construction ressemble à « je vais acheter »."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What are you going to do tomorrow?",
+       "Que vas-tu faire demain ?"
+      ],
+      [
+       "She is going to study in London.",
+       "Elle va étudier à Londres. (elle l’a décidé)"
+      ],
+      [
+       "He isn't going to sell the house.",
+       "Il n’a pas l’intention de vendre la maison."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "On le dit aussi quand on voit déjà ce qui va se passer :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Look at the clouds! It is going to rain.",
+       "Regarde les nuages ! Il va pleuvoir."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dans la conversation, *going to* s’entend souvent comme *gonna* (GONa), mais en général on ne l’écrit pas ainsi."
+    }
+   ]
+  },
+  {
+   "title": "Ce qui est déjà convenu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pour un rendez-vous ou un voyage déjà convenu, on emploie souvent le présent en *-ing* avec une indication de temps :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Are you coming on Monday?",
+       "Viens-tu lundi ?"
+      ],
+      [
+       "We are going to London next week.",
+       "La semaine prochaine, nous allons à Londres."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pour les trains, les cours et tout ce qui suit un horaire, on emploie le présent simple :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The train leaves at six.",
+       "Le train part à six heures."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Attention",
+   "b": [
+    {
+     "t": "text",
+     "s": "Si une partie de la phrase commence par *when* (quand) ou *if* (si), on y parle du futur au présent, sans *will*. Le français fait de même après « si », mais pas après « quand » : « quand je rentrerai » est au futur."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I will call you when I come home.",
+       "Je t’appellerai quand je rentrerai à la maison."
+      ],
+      [
+       "If it rains, we will stay at home.",
+       "S’il pleut, nous resterons à la maison."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dans une question, *will* reste : *When will you come?* — Quand viendras-tu ?"
+    }
+   ]
+  },
+  {
+   "title": "Traduis",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Je vais ouvrir la fenêtre. (tu le décides à l’instant, avec *will*)",
+       "I will open the window."
+      ],
+      [
+       "Demain, il fera chaud. (avec *will* et *warm*)",
+       "It will be warm tomorrow."
+      ],
+      [
+       "Ils ne viendront pas. (avec *will*)",
+       "They will not come."
+      ],
+      [
+       "Que vas-tu acheter ? (ce que tu as prévu)",
+       "What are you going to buy?"
+      ],
+      [
+       "Ce soir, je retrouve Paul. (c’est convenu)",
+       "I am meeting Paul this evening."
+      ],
+      [
+       "Quand je viendrai, nous mangerons.",
+       "When I come, we will eat."
+      ],
+      [
+       "Le train part à huit heures.",
+       "The train leaves at eight."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Conseillé après la leçon 21"
+}

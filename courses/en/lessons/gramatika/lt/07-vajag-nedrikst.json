@@ -1,0 +1,242 @@
+{
+ "id": "pageMustHaveTo",
+ "title": "Reikia, nereikia, negalima",
+ "subtitle": "must, mustn't, don't have to, should",
+ "intro": "*must*, *have to* ir *should* jau žinai. Čia yra neigimas, kur lengva suklysti, ir tai, kaip apie būtinybę kalbėti būtuoju ir būsimuoju laiku.",
+ "sections": [
+  {
+   "title": "Trumpa apžvalga",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I must*",
+       "man reikia, aš turiu (ką daryti)",
+       "taip manau pats arba tokia yra taisyklė"
+      ],
+      [
+       "*I have to*",
+       "man reikia, aš turiu (ką daryti)",
+       "to reikalauja kiti arba aplinkybės; pokalbyje dažniau"
+      ],
+      [
+       "*I should*",
+       "man reikėtų, aš turėčiau",
+       "patarimas"
+      ],
+      [
+       "*you mustn't*",
+       "tau negalima",
+       "draudimas"
+      ],
+      [
+       "*you don't have to*",
+       "tau nereikia, tu neprivalai",
+       "nereikia, bet galima"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Žodyje *mustn't* pirmoji *t* netariama: (MAsnt)."
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pay → *paid*",
+       "mokėti"
+      ],
+      [
+       "wait",
+       "laukti"
+      ],
+      [
+       "sleep",
+       "miegoti"
+      ],
+      [
+       "swim",
+       "plaukti, maudytis"
+      ],
+      [
+       "true",
+       "tikras, teisingas"
+      ],
+      [
+       "something",
+       "kas nors, kažkas"
+      ],
+      [
+       "so much",
+       "tiek daug"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Negalima ar nereikia?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* ir *have to* reikšmė panaši, bet neiginiai reiškia visai skirtingus dalykus:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You mustn't open this door.",
+       "Tau negalima atidaryti šių durų."
+      ],
+      [
+       "You don't have to open the door.",
+       "Tau nereikia atidaryti durų. (bet gali)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Apie draudimą pokalbyje dažnai sakoma ir *can't*. Britų anglų kalboje „nereikia“ galima pasakyti ir su *needn't*: *You needn't wait.* — Tau nereikia laukti."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You can't swim here.",
+       "Čia negalima maudytis."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vakar ir rytoj",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* neturi būtojo laiko formos. Būtajame laike sakoma *had to*, būsimajame — *will have to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had to work yesterday.",
+       "Vakar aš turėjau dirbti."
+      ],
+      [
+       "Did you have to pay?",
+       "Ar tau reikėjo mokėti?"
+      ],
+      [
+       "You will have to wait.",
+       "Tau reikės palaukti."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Klausiant ir neigiant su *have to* reikia *do, does* arba *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Does he have to go?",
+       "Ar jis turi eiti?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*should* — patarimas",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You should sleep more.",
+       "Tau reikėtų daugiau miegoti."
+      ],
+      [
+       "You shouldn't eat so much sugar.",
+       "Tau nereikėtų valgyti tiek daug cukraus."
+      ],
+      [
+       "Should I call him?",
+       "Ar man jam paskambinti?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tikriausiai",
+   "b": [
+    {
+     "t": "text",
+     "s": "Su *must* galima ir daryti išvadą: „tikriausiai“. Priešinga išvada tada yra *can't*, o ne *mustn't*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He must be ill.",
+       "Jis tikriausiai serga."
+      ],
+      [
+       "That can't be true.",
+       "Tai negali būti tiesa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Aš turiu eiti namo. (su *have to*)",
+       "I have to go home."
+      ],
+      [
+       "Tau negalima čia žaisti. (su *must*)",
+       "You must not play here."
+      ],
+      [
+       "Jai nereikia dirbti. (su *have to*)",
+       "She does not have to work."
+      ],
+      [
+       "Vakar mes turėjome laukti.",
+       "We had to wait yesterday."
+      ],
+      [
+       "Tau reikėtų ką nors suvalgyti.",
+       "You should eat something."
+      ],
+      [
+       "Jie tikriausiai namie. (su *must*)",
+       "They must be at home."
+      ],
+      [
+       "Ar aš turiu ateiti? (su *have to*)",
+       "Do I have to come?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po puslapio „Būtasis laikas“"
+}

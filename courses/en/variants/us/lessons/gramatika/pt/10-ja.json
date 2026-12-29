@@ -1,0 +1,281 @@
+{
+ "id": "pageIf",
+ "title": "Se",
+ "subtitle": "if it rains, if I had time, if I had known",
+ "intro": "Com *if* exprime-se uma condição. A forma depende de uma coisa: se pode acontecer, se agora não é assim ou se na altura não foi assim.",
+ "sections": [
+  {
+   "title": "Três tipos",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*If it rains, I will stay.*",
+       "Se chover, eu fico.",
+       "pode mesmo acontecer"
+      ],
+      [
+       "*If I had time, I would come.*",
+       "Se eu tivesse tempo, viria.",
+       "agora não é assim"
+      ],
+      [
+       "*If I had known, I would have come.*",
+       "Se eu tivesse sabido, teria vindo.",
+       "na altura não foi assim"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A parte com *if* pode estar no início ou no fim da frase. Só se põe vírgula quando *if* está no início."
+    }
+   ]
+  },
+  {
+   "title": "Palavras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "if",
+       "se"
+      ],
+      [
+       "unless",
+       "a não ser que"
+      ],
+      [
+       "hurry",
+       "despachar-se"
+      ],
+      [
+       "catch the bus",
+       "apanhar o autocarro"
+      ],
+      [
+       "late",
+       "tarde; *be late* — chegar atrasado"
+      ],
+      [
+       "key",
+       "a chave"
+      ],
+      [
+       "find",
+       "encontrar"
+      ],
+      [
+       "win → *won* → *won*",
+       "ganhar"
+      ],
+      [
+       "know → *knew* → *known*",
+       "saber"
+      ],
+      [
+       "tell → *told* → *told*",
+       "dizer, contar"
+      ],
+      [
+       "tired",
+       "cansado"
+      ],
+      [
+       "sleep",
+       "dormir"
+      ],
+      [
+       "happy",
+       "feliz, contente"
+      ],
+      [
+       "drive",
+       "conduzir"
+      ],
+      [
+       "wait",
+       "esperar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pode acontecer",
+   "b": [
+    {
+     "t": "text",
+     "s": "Na parte com *if* está o presente, na outra — *will*, *can* ou o imperativo. Em português, depois de «se» diz-se «chover», «vier»; em inglês é o presente normal: *if it rains*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you hurry, you will catch the bus.",
+       "Se te despachares, apanhas o autocarro."
+      ],
+      [
+       "I will call you if I find the key.",
+       "Ligo-te se encontrar a chave."
+      ],
+      [
+       "If you are tired, go to bed!",
+       "Se estás cansado, vai para a cama!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*unless* já significa «se não», por isso não é preciso *not*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We will be late unless we hurry.",
+       "Vamos chegar atrasados, a não ser que nos despachemos."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se fosse…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Fala-se do presente ou do futuro, mas na parte com *if* está a forma do passado. Na outra parte está *would* e a forma base."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I had a car, I would drive to work.",
+       "Se eu tivesse carro, ia de carro para o trabalho."
+      ],
+      [
+       "If I knew, I would tell you.",
+       "Se eu soubesse, dizia-te."
+      ],
+      [
+       "What would you do if you won?",
+       "O que farias se ganhasses?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Com o verbo *be*, *were* serve aqui para todas as pessoas: *if I were, if he were*. Na conversa ouvirás também *if I was*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I were you, I would wait.",
+       "Se eu fosse a ti, esperava."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se tivesse sido…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Já passou, e não se pode mudar nada. Na parte com *if* está *had* e a terceira forma, na outra — *would have* e a terceira forma."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you had asked me, I would have helped you.",
+       "Se me tivesses pedido, eu tinha-te ajudado."
+      ],
+      [
+       "We would have come if it had not rained.",
+       "Teríamos vindo se não tivesse chovido."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Quem me dera…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Com *I wish* diz-se «quem me dera que fosse diferente». Para o presente, a seguir vem a forma do passado; para o que já aconteceu — *had* e a terceira forma:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I wish I had a brother.",
+       "Quem me dera ter um irmão!"
+      ],
+      [
+       "I wish I had stayed at home.",
+       "Quem me dera ter ficado em casa!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atenção",
+   "b": [
+    {
+     "t": "text",
+     "s": "Em português dizemos «se eu soubesse, diria», e não «se eu saberia». Em inglês é igual: *would* fica só numa parte, e não é a parte com *if*."
+    },
+    {
+     "t": "text",
+     "s": "*if* é «se», *when* é «quando»: *when he comes* — ele vem de certeza, *if he comes* — talvez."
+    }
+   ]
+  },
+  {
+   "title": "Traduz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Se ela vier, vou ficar feliz.",
+       "If she comes, I will be happy."
+      ],
+      [
+       "Se estás cansado, dorme!",
+       "If you are tired, sleep!"
+      ],
+      [
+       "Se eu tivesse tempo, leria.",
+       "If I had time, I would read."
+      ],
+      [
+       "O que dirias?",
+       "What would you say?"
+      ],
+      [
+       "Se eu fosse a ti, não ia.",
+       "If I were you, I would not go."
+      ],
+      [
+       "Se eu tivesse sabido, teria vindo.",
+       "If I had known, I would have come."
+      ],
+      [
+       "Quem me dera ter um cão!",
+       "I wish I had a dog."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado depois das páginas «Passado» e «Podia, gostaria»"
+}

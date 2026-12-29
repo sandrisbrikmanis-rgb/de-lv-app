@@ -1,0 +1,242 @@
+{
+ "id": "pageMustHaveTo",
+ "title": "Moeten, niet hoeven, niet mogen",
+ "subtitle": "must, mustn't, don't have to, should",
+ "intro": "*must*, *have to* en *should* ken je al. Hier gaat het over de ontkenning, waarbij je makkelijk een fout maakt, en over ‘moeten’ in de verleden en de toekomende tijd.",
+ "sections": [
+  {
+   "title": "Kort overzicht",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I must*",
+       "ik moet",
+       "je vindt het zelf of het is een regel"
+      ],
+      [
+       "*I have to*",
+       "ik moet",
+       "anderen of de omstandigheden vragen het; in een gesprek vaker"
+      ],
+      [
+       "*I should*",
+       "ik zou moeten",
+       "een advies"
+      ],
+      [
+       "*you mustn't*",
+       "je mag niet",
+       "een verbod"
+      ],
+      [
+       "*you don't have to*",
+       "je hoeft niet",
+       "het is niet nodig, maar het mag wel"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In *mustn't* spreek je de eerste *t* niet uit: (MAsnt)."
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pay → *paid*",
+       "betalen"
+      ],
+      [
+       "wait",
+       "wachten"
+      ],
+      [
+       "sleep",
+       "slapen"
+      ],
+      [
+       "swim",
+       "zwemmen"
+      ],
+      [
+       "true",
+       "waar"
+      ],
+      [
+       "something",
+       "iets"
+      ],
+      [
+       "so much",
+       "zoveel"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Niet mogen of niet hoeven?",
+   "b": [
+    {
+     "t": "text",
+     "s": "In betekenis lijken *must* en *have to* op elkaar, maar in de ontkenning betekenen ze iets heel anders. De eerste is dan ‘niet mogen’, niet ‘niet moeten’:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You mustn't open this door.",
+       "Je mag deze deur niet opendoen."
+      ],
+      [
+       "You don't have to open the door.",
+       "Je hoeft de deur niet open te doen. (maar het mag wel)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Voor een verbod zeg je in een gesprek ook vaak *can't*. ‘Niet hoeven’ kun je in het Brits-Engels ook met *needn't* zeggen: *You needn't wait.* — Je hoeft niet te wachten."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You can't swim here.",
+       "Je mag hier niet zwemmen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gisteren en morgen",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* heeft geen verleden tijd. In de verleden tijd zeg je *had to*, in de toekomende tijd *will have to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had to work yesterday.",
+       "Gisteren moest ik werken."
+      ],
+      [
+       "Did you have to pay?",
+       "Moest je betalen?"
+      ],
+      [
+       "You will have to wait.",
+       "Je zult moeten wachten."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In een vraag en een ontkenning heeft *have to* het hulpwerkwoord *do, does* of *did* nodig:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Does he have to go?",
+       "Moet hij gaan?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*should* — een advies",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You should sleep more.",
+       "Je zou meer moeten slapen."
+      ],
+      [
+       "You shouldn't eat so much sugar.",
+       "Je zou niet zoveel suiker moeten eten."
+      ],
+      [
+       "Should I call him?",
+       "Zou ik hem moeten bellen?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vast wel",
+   "b": [
+    {
+     "t": "text",
+     "s": "Met *must* kun je ook een conclusie trekken: ‘vast’, ‘dat moet wel’. Het tegendeel is dan *can't*, niet *mustn't*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He must be sick.",
+       "Hij is vast ziek."
+      ],
+      [
+       "That can't be true.",
+       "Dat kan niet waar zijn."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ik moet naar huis gaan. (met *have to*)",
+       "I have to go home."
+      ],
+      [
+       "Je mag hier niet spelen. (met *must*)",
+       "You must not play here."
+      ],
+      [
+       "Ze hoeft niet te werken. (met *have to*)",
+       "She does not have to work."
+      ],
+      [
+       "Gisteren moesten we wachten.",
+       "We had to wait yesterday."
+      ],
+      [
+       "Je zou iets moeten eten.",
+       "You should eat something."
+      ],
+      [
+       "Ze zijn vast thuis. (met *must*)",
+       "They must be at home."
+      ],
+      [
+       "Moet ik komen? (met *have to*)",
+       "Do I have to come?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na de pagina ‘De verleden tijd’"
+}

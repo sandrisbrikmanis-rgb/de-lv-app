@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Mult, puțin, cineva, nimeni",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Mai întâi trebuie să știi dacă lucrul se poate număra: *one apple, two apples*. Apa și banii nu se numără așa în engleză, de aceea cuvintele sunt altele.",
+ "sections": [
+  {
+   "title": "Ce nu se poate număra",
+   "b": [
+    {
+     "t": "text",
+     "s": "Unele cuvinte nu au plural în engleză, iar înaintea lor nu se pune *a*: *water, bread, money, time*, dar și *information, advice, news, furniture, homework*. În română, unele dintre ele stau la plural: bani, informații, știri, sfaturi."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "Aceste informații sunt importante."
+      ],
+      [
+       "The news is good.",
+       "Veștile sunt bune."
+      ],
+      [
+       "I need some advice.",
+       "Am nevoie de niște sfaturi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dacă vrei să spui unul singur, folosește *a piece of advice* — un sfat."
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "bani"
+      ],
+      [
+       "advice",
+       "sfat, sfaturi"
+      ],
+      [
+       "news",
+       "veste, vești; știre, știri"
+      ],
+      [
+       "furniture",
+       "mobilă"
+      ],
+      [
+       "important",
+       "important"
+      ],
+      [
+       "need",
+       "a avea nevoie"
+      ],
+      [
+       "cost",
+       "a costa"
+      ],
+      [
+       "know → *knew*",
+       "a ști, a cunoaște"
+      ],
+      [
+       "buy → *bought*",
+       "a cumpăra"
+      ],
+      [
+       "at the door",
+       "la ușă"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mult și puțin",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "cât? câți?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "mult, mulți",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "câțiva, puțin",
+       "a few",
+       "a little"
+      ],
+      [
+       "(prea) puțini, (prea) puțin",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Câte cărți ai?"
+      ],
+      [
+       "How much does it cost?",
+       "Cât costă?"
+      ],
+      [
+       "We have a lot of time.",
+       "Avem mult timp."
+      ],
+      [
+       "I don't have much money.",
+       "Nu am mulți bani."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Într-o afirmație, în conversație se spune *a lot of*; *much* și *many* apar mai des în întrebări și negații."
+    },
+    {
+     "t": "text",
+     "s": "Micul *a* schimbă sensul: cu *a* există ceva, fără *a* este prea puțin."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "Am puțin timp. (ceva timp am)"
+      ],
+      [
+       "I have little time.",
+       "Am puțin timp. (aproape deloc)"
+      ],
+      [
+       "A few people came.",
+       "Au venit câțiva oameni."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "În conversație, pentru „puțin” se spune mai des *very little* sau *not much*: *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "Puțini oameni știu asta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cineva, ceva, nimeni",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "cineva, ceva, undeva"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "cineva, ceva, undeva; nimeni, nimic, nicăieri",
+       "în întrebări și după *not*"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "nimeni, nimic, nicăieri"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "toată lumea, totul, peste tot"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "Cineva este la ușă."
+      ],
+      [
+       "Everybody knows him.",
+       "Toată lumea îl cunoaște."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*everybody* înseamnă „toți”, dar verbul este ca după *he*, la fel ca după „toată lumea”: *everybody knows*. În loc de *-body* merge și *-one*: *someone, everyone*; numai *no one* se scrie separat."
+    }
+   ]
+  },
+  {
+   "title": "Atenție: o singură negație",
+   "b": [
+    {
+     "t": "text",
+     "s": "În română sunt două negații: nu este nimeni. În engleză ajunge una: fie *not*, fie *nobody*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Aici nu este nimeni."
+      ],
+      [
+       "I don't know anybody here.",
+       "Nu cunosc pe nimeni aici."
+      ],
+      [
+       "I saw nothing.",
+       "Nu am văzut nimic."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Câte mere ai?",
+       "How many apples do you have?"
+      ],
+      [
+       "Câți bani ai?",
+       "How much money do you have?"
+      ],
+      [
+       "Eu am cumpărat câteva cărți. (cu *few*)",
+       "I bought a few books."
+      ],
+      [
+       "Aici este puțină apă, aproape deloc. (cu *little*)",
+       "There is little water here."
+      ],
+      [
+       "El nu a spus nimic. (cu *did not*)",
+       "He did not say anything."
+      ],
+      [
+       "Este cineva acasă?",
+       "Is anybody at home?"
+      ],
+      [
+       "Toată lumea lucrează. (acum)",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după lecția 21"
+}

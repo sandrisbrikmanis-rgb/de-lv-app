@@ -1,0 +1,240 @@
+{
+ "id": "pageReported",
+ "title": "Hän sanoi, että…",
+ "subtitle": "he said he was ill, she asked where I lived",
+ "intro": "Kun kerrot, mitä joku muu sanoi, suomessa aikamuoto voi pysyä samana: hän sanoi, että hän on sairas. Englannissa aikamuoto siirtyy sanan *said* jälkeen tavallisesti askelen taaksepäin: *he said he was ill*.",
+ "sections": [
+  {
+   "title": "Askel taaksepäin",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*am, is* → *was*, *are* → *were*",
+       "on"
+      ],
+      [
+       "*live* → *lived*",
+       "asuu"
+      ],
+      [
+       "*went, have gone* → *had gone*",
+       "meni, on mennyt"
+      ],
+      [
+       "*will* → *would*",
+       "(tuleva aika)"
+      ],
+      [
+       "*can* → *could*",
+       "voi, osaa"
+      ],
+      [
+       "*must, have to* → *had to*",
+       "täytyy"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He said that he was ill.",
+       "Hän sanoi, että hän on sairas."
+      ],
+      [
+       "She said she would come.",
+       "Hän sanoi, että hän tulee."
+      ],
+      [
+       "Paul said he couldn't swim.",
+       "Paul sanoi, ettei hän osaa uida."
+      ],
+      [
+       "They said they had seen a wolf.",
+       "He sanoivat, että he olivat nähneet suden."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sanan *that* (että) voi jättää pois. Sen edessä ei ole pilkkua, toisin kuin suomessa."
+    },
+    {
+     "t": "text",
+     "s": "Myös persoona ja aikaa ilmaisevat sanat muuttuvat: *I* → *he* tai *she*, *tomorrow* → *the next day*, *yesterday* → *the day before*."
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "sanoa, kertoa (jollekulle)"
+      ],
+      [
+       "swim",
+       "uida"
+      ],
+      [
+       "tired",
+       "väsynyt"
+      ],
+      [
+       "hungry",
+       "nälkäinen"
+      ],
+      [
+       "know",
+       "tietää"
+      ],
+      [
+       "station",
+       "asema"
+      ],
+      [
+       "happy",
+       "iloinen, onnellinen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Milloin aikamuoto ei muutu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos alussa on preesens, kaikki pysyy ennallaan. Myös sanan *said* jälkeen aikamuodon saa pitää samana, jos asia on yhä niin:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He says he is ill.",
+       "Hän sanoo, että hän on sairas."
+      ],
+      [
+       "She said she lives in London.",
+       "Hän sanoi, että hän asuu Lontoossa. (yhä)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*say* vai *tell*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Verbin *tell* jälkeen sanotaan heti, kenelle. Verbin *say* jälkeen ihmistä ei mainita tai hänet lisätään sanalla *to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me that he was tired.",
+       "Hän sanoi minulle, että hän on väsynyt."
+      ],
+      [
+       "What did she say to you?",
+       "Mitä hän sanoi sinulle?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hän kysyi, missä…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kun kysymys kerrotaan eteenpäin, sanajärjestys on kuin tavallisessa lauseessa: sanoja *do, does, did* ei tarvita. Suomen päätettä -ko/-kö vastaa *if*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She asked where I lived.",
+       "Hän kysyi, missä asun."
+      ],
+      [
+       "He asked if I was hungry.",
+       "Hän kysyi, onko minulla nälkä."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Samoin on kohteliaassa kysymyksessä ja sanojen *I don't know* jälkeen:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Do you know where the station is?",
+       "Tiedättekö, missä asema on?"
+      ],
+      [
+       "I don't know what he wants.",
+       "En tiedä, mitä hän haluaa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos kerrot eteenpäin pyynnön tai käskyn, sano *ask* tai *tell* ja *to*: *He told me to wait.* — Hän käski minun odottaa."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hän (nainen) sanoi, että hän on iloinen.",
+       "She said that she was happy."
+      ],
+      [
+       "Hän (mies) sanoi, että hän auttaa.",
+       "He said that he would help."
+      ],
+      [
+       "Sanoin hänelle (miehelle), ettei minulla ole aikaa. (sanoilla *tell* ja *no*)",
+       "I told him that I had no time."
+      ],
+      [
+       "Mary sanoo, että hän on sairas.",
+       "Mary says that she is ill."
+      ],
+      [
+       "Hän (nainen) kysyi, missä Paul on.",
+       "She asked where Paul was."
+      ],
+      [
+       "Hän (mies) kysyi, osaanko laulaa.",
+       "He asked if I could sing."
+      ],
+      [
+       "Tiedätkö, missä hän (mies) asuu?",
+       "Do you know where he lives?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan sivujen ”Mennyt aika” ja ”Mitä silloin tapahtui ja miten oli ennen” jälkeen"
+}

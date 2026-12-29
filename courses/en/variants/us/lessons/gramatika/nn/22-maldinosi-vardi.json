@@ -1,0 +1,298 @@
+{
+ "id": "pageFalseFriends",
+ "title": "Falske vener",
+ "subtitle": "actually, sympathetic, magazine",
+ "intro": "Nokre engelske ord ser kjende ut, men tyder noko anna. Her er dei som det er lett å ta feil av.",
+ "sections": [
+  {
+   "title": "Dei ser kjende ut",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*actually*",
+       "eigentleg, faktisk",
+       "ikkje «aktuell»"
+      ],
+      [
+       "*eventually*",
+       "til slutt, omsider",
+       "ikkje «eventuelt»"
+      ],
+      [
+       "*sympathetic*",
+       "medfølande, forståingsfull",
+       "ikkje «sympatisk»"
+      ],
+      [
+       "*magazine*",
+       "blad, tidsskrift, magasin",
+       "ikkje «varemagasin»"
+      ],
+      [
+       "*fabric*",
+       "stoff, tøy",
+       "ikkje «fabrikk»"
+      ],
+      [
+       "*novel*",
+       "roman",
+       "ikkje «novelle»"
+      ],
+      [
+       "*chef*",
+       "kokk (på restaurant)",
+       "ikkje «sjef»"
+      ],
+      [
+       "*gymnasium, gym*",
+       "gymsal, treningssenter",
+       "ikkje «gymnas»"
+      ],
+      [
+       "*physician*",
+       "lege (mest i USA)",
+       "ikkje «fysikar»"
+      ],
+      [
+       "*artist*",
+       "kunstnar",
+       "vanlegvis ikkje «artist» i tydinga songar eller musikar"
+      ],
+      [
+       "*accurate*",
+       "nøyaktig, presis",
+       "ikkje «akkurat» som i «akkurat no»"
+      ],
+      [
+       "*pathetic*",
+       "ynkeleg",
+       "ikkje «patetisk» i tydinga høgstemt"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Actually, I don't like tea.",
+       "Eg likar eigentleg ikkje te."
+      ],
+      [
+       "We eventually found the house.",
+       "Til slutt fann vi huset."
+      ],
+      [
+       "She was very sympathetic when I was sick.",
+       "Ho var svært forståingsfull då eg var sjuk."
+      ],
+      [
+       "I read it in a magazine.",
+       "Eg las det i eit blad."
+      ],
+      [
+       "This fabric is very soft.",
+       "Dette stoffet er svært mjukt."
+      ],
+      [
+       "The chef is making soup.",
+       "Kokken lagar suppe."
+      ],
+      [
+       "He is an artist; he paints pictures.",
+       "Han er kunstnar, han målar bilete."
+      ],
+      [
+       "She has lived here for a decade.",
+       "Ho har budd her i eit tiår."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "find → *found*",
+       "finne"
+      ],
+      [
+       "soft",
+       "mjuk"
+      ],
+      [
+       "paint",
+       "måle"
+      ],
+      [
+       "tired",
+       "trøytt"
+      ],
+      [
+       "need",
+       "trenge, måtte"
+      ],
+      [
+       "cake",
+       "kake"
+      ],
+      [
+       "nice",
+       "hyggjeleg, sympatisk"
+      ],
+      [
+       "decade",
+       "tiår"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Korleis seier ein det då?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "aktuell",
+       "*current, topical*"
+      ],
+      [
+       "eventuelt, kanskje",
+       "*possibly*"
+      ],
+      [
+       "sympatisk",
+       "*nice, likeable*"
+      ],
+      [
+       "butikk",
+       "*shop* (i USA også *store*)"
+      ],
+      [
+       "fabrikk",
+       "*factory*"
+      ],
+      [
+       "novelle",
+       "*short story*"
+      ],
+      [
+       "sjef",
+       "*boss*"
+      ],
+      [
+       "gymnas, vidaregåande skule",
+       "*grammar school, secondary school*"
+      ],
+      [
+       "fysikar",
+       "*physicist*"
+      ],
+      [
+       "dress",
+       "*suit*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in a factory.",
+       "Ho arbeider på ein fabrikk."
+      ],
+      [
+       "My boss is very nice.",
+       "Sjefen min er svært sympatisk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oppskrift, resept, kvittering, milliard",
+   "b": [
+    {
+     "t": "text",
+     "s": "«Oppskrift» og «resept» er to ulike ord på engelsk også, og *receipt* (riSI:T) er ingen av dei, sjølv om det liknar på «resept»:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*recipe*",
+       "oppskrift (på mat)"
+      ],
+      [
+       "*prescription*",
+       "resept (på medisin)"
+      ],
+      [
+       "*receipt*",
+       "kvittering"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I need a recipe for this cake.",
+       "Eg treng ei oppskrift på denne kaka."
+      ],
+      [
+       "Can I have the receipt, please?",
+       "Kan eg få kvitteringa, takk?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tal kan også lure deg: *billion* er ein milliard, ikkje ein billion."
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Eigentleg er eg trøytt.",
+       "Actually, I am tired."
+      ],
+      [
+       "Sjefen min er sjuk.",
+       "My boss is sick."
+      ],
+      [
+       "Han arbeider på ein fabrikk.",
+       "He works in a factory."
+      ],
+      [
+       "Eg les ein roman. (no)",
+       "I am reading a novel."
+      ],
+      [
+       "Ho er svært hyggjeleg. (med *nice*)",
+       "She is very nice."
+      ],
+      [
+       "Kvar er kvitteringa?",
+       "Where is the receipt?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter leksjon 21"
+}

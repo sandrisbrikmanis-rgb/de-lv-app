@@ -1,0 +1,281 @@
+{
+ "id": "pageIf",
+ "title": "Jos",
+ "subtitle": "if it rains, if I had time, if I had known",
+ "intro": "Sanalla *if* ilmaistaan ehto. Muoto riippuu siitä, voiko asia tapahtua, onko se nyt toisin vai oliko se silloin toisin.",
+ "sections": [
+  {
+   "title": "Kolme tyyppiä",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*If it rains, I will stay.*",
+       "Jos sataa, minä jään.",
+       "se voi todella tapahtua"
+      ],
+      [
+       "*If I had time, I would come.*",
+       "Jos minulla olisi aikaa, tulisin.",
+       "nyt ei ole niin"
+      ],
+      [
+       "*If I had known, I would have come.*",
+       "Jos olisin tiennyt, olisin tullut.",
+       "silloin ei ollut niin"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Osa, jossa on *if*, voi olla lauseen alussa tai lopussa. Pilkku tarvitaan vain, jos *if* on alussa."
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "if",
+       "jos"
+      ],
+      [
+       "unless",
+       "jos ei, ellei"
+      ],
+      [
+       "hurry",
+       "kiirehtiä"
+      ],
+      [
+       "catch the bus",
+       "ehtiä bussiin"
+      ],
+      [
+       "late",
+       "myöhässä oleva, myöhäinen; *be late* — myöhästyä"
+      ],
+      [
+       "key",
+       "avain"
+      ],
+      [
+       "find",
+       "löytää"
+      ],
+      [
+       "win → *won* → *won*",
+       "voittaa"
+      ],
+      [
+       "know → *knew* → *known*",
+       "tietää"
+      ],
+      [
+       "tell → *told* → *told*",
+       "sanoa, kertoa"
+      ],
+      [
+       "tired",
+       "väsynyt"
+      ],
+      [
+       "sleep",
+       "nukkua"
+      ],
+      [
+       "happy",
+       "iloinen, onnellinen"
+      ],
+      [
+       "drive",
+       "ajaa (autoa)"
+      ],
+      [
+       "wait",
+       "odottaa"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se voi tapahtua",
+   "b": [
+    {
+     "t": "text",
+     "s": "Osassa, jossa on *if*, on preesens, toisessa osassa on *will*, *can* tai käsky. Suomessa molemmissa osissa on yleensä preesens."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you hurry, you will catch the bus.",
+       "Jos kiirehdit, ehdit bussiin."
+      ],
+      [
+       "I will call you if I find the key.",
+       "Soitan sinulle, jos löydän avaimen."
+      ],
+      [
+       "If you are tired, go to bed!",
+       "Jos olet väsynyt, mene nukkumaan!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*unless* tarkoittaa jo ”jos ei”, joten sanaa *not* ei enää tarvita:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We will be late unless we hurry.",
+       "Myöhästymme, ellemme kiirehdi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jos olisi…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Puhutaan nykyhetkestä tai tulevasta, mutta osassa, jossa on *if*, on menneen ajan muoto. Toisessa osassa on *would* ja perusmuoto."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I had a car, I would drive to work.",
+       "Jos minulla olisi auto, ajaisin töihin."
+      ],
+      [
+       "If I knew, I would tell you.",
+       "Jos tietäisin, kertoisin sinulle."
+      ],
+      [
+       "What would you do if you won?",
+       "Mitä tekisit, jos voittaisit?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Verbistä *be* sopii tässä kaikkiin persooniin *were*: *if I were, if he were*. Puheessa kuulet myös *if I was*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I were you, I would wait.",
+       "Sinun sijassasi odottaisin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jos olisi ollut…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se on jo ohi, eikä mitään voi enää muuttaa. Osassa, jossa on *if*, on *had* ja kolmas muoto, toisessa osassa *would have* ja kolmas muoto."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you had asked me, I would have helped you.",
+       "Jos olisit pyytänyt minua, olisin auttanut sinua."
+      ],
+      [
+       "We would have come if it had not rained.",
+       "Olisimme tulleet, jos ei olisi satanut."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kunpa…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sanoilla *I wish* ilmaistaan ”kunpa olisi toisin”. Kun puhutaan nykyhetkestä, niiden jälkeen on menneen ajan muoto; kun puhutaan jo tapahtuneesta, *had* ja kolmas muoto:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I wish I had a brother.",
+       "Kunpa minulla olisi veli!"
+      ],
+      [
+       "I wish I had stayed at home.",
+       "Kunpa olisin jäänyt kotiin!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Suomessa konditionaali on molemmissa osissa: ”jos tietäisin, kertoisin”. Englannissa *would* on vain yhdessä osassa, eikä se ole se osa, jossa on *if*."
+    },
+    {
+     "t": "text",
+     "s": "*if* on ”jos”, *when* on ”kun”: *when he comes* — hän tulee varmasti, *if he comes* — ehkä."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jos hän (nainen) tulee, olen iloinen.",
+       "If she comes, I will be happy."
+      ],
+      [
+       "Jos olet väsynyt, nuku!",
+       "If you are tired, sleep!"
+      ],
+      [
+       "Jos minulla olisi aikaa, lukisin.",
+       "If I had time, I would read."
+      ],
+      [
+       "Mitä sinä sanoisit?",
+       "What would you say?"
+      ],
+      [
+       "Sinun sijassasi en menisi.",
+       "If I were you, I would not go."
+      ],
+      [
+       "Jos olisin tiennyt, olisin tullut.",
+       "If I had known, I would have come."
+      ],
+      [
+       "Kunpa minulla olisi koira!",
+       "I wish I had a dog."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan sivujen ”Mennyt aika” ja ”Voisin, haluaisin” jälkeen"
+}

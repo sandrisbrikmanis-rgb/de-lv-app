@@ -1,0 +1,285 @@
+{
+ "id": "pageFuture",
+ "title": "Framtíð",
+ "subtitle": "I will, I am going to, I am meeting",
+ "intro": "Í ensku er ekki til nein ein framtíðarmynd. Oftast eru notaðar þrjár: *will*, *going to* og nútíð með *-ing*.",
+ "sections": [
+  {
+   "title": "Þrjár myndir um framtíð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I will help*",
+       "ég skal hjálpa, ég hjálpa",
+       "ákvörðun tekin á stundinni, loforð eða skoðun á því hvernig eitthvað verður"
+      ],
+      [
+       "*I am going to buy*",
+       "ég ætla að kaupa",
+       "ásetningurinn er þegar til"
+      ],
+      [
+       "*I am meeting Anna*",
+       "ég hitti Önnu",
+       "það er þegar umsamið"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait, I will help you.",
+       "Bíddu, ég skal hjálpa þér."
+      ],
+      [
+       "I am going to buy a new bag.",
+       "Ég ætla að kaupa nýja tösku. (ég er búinn að ákveða það)"
+      ],
+      [
+       "I am meeting Anna tomorrow.",
+       "Ég hitti Önnu á morgun. (við erum búin að ákveða það)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tomorrow",
+       "á morgun"
+      ],
+      [
+       "next week",
+       "í næstu viku"
+      ],
+      [
+       "this evening",
+       "í kvöld"
+      ],
+      [
+       "wait",
+       "bíða"
+      ],
+      [
+       "meet",
+       "hitta, hittast"
+      ],
+      [
+       "buy",
+       "kaupa"
+      ],
+      [
+       "sell",
+       "selja"
+      ],
+      [
+       "think",
+       "halda, hugsa"
+      ],
+      [
+       "leave",
+       "fara, fara burt"
+      ],
+      [
+       "look",
+       "horfa, líta"
+      ],
+      [
+       "cloud",
+       "ský"
+      ],
+      [
+       "train",
+       "lest"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*will* — ég lofa, ákveð, held",
+   "b": [
+    {
+     "t": "text",
+     "s": "Segðu *will* og grunnmyndina; myndin er eins í öllum persónum. Í samtali er sagt stutt: *I'll, he'll*. Í neitun styttist *will not* í *won't* (wónt)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It will rain tomorrow.",
+       "Það rignir á morgun."
+      ],
+      [
+       "I think Paul will come.",
+       "Ég held að Paul komi."
+      ],
+      [
+       "We won't tell him.",
+       "Við segjum honum það ekki."
+      ],
+      [
+       "Will you help me?",
+       "Hjálpar þú mér?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í breskri ensku heyrist líka *shall*, oftast í uppástungu: *Shall we go?* — Eigum við að fara?"
+    }
+   ]
+  },
+  {
+   "title": "*going to* — ég ætla að",
+   "b": [
+    {
+     "t": "text",
+     "s": "Segðu *am, is* eða *are* + *going to* og grunnmyndina."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What are you going to do tomorrow?",
+       "Hvað ætlar þú að gera á morgun?"
+      ],
+      [
+       "She is going to study in London.",
+       "Hún ætlar í nám í London. (hún er búin að ákveða það)"
+      ],
+      [
+       "He isn't going to sell the house.",
+       "Hann ætlar ekki að selja húsið."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Þetta er líka sagt ef nú þegar sést hvað er í þann veginn að gerast:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Look at the clouds! It is going to rain.",
+       "Sjáðu skýin! Það er að fara að rigna."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í samtali hljómar *going to* oft eins og *gonna* (GONa) en það er yfirleitt ekki skrifað þannig."
+    }
+   ]
+  },
+  {
+   "title": "Það sem er þegar umsamið",
+   "b": [
+    {
+     "t": "text",
+     "s": "Um umsaminn fund eða ferð er oft notuð nútíð með *-ing* og tímasetning:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Are you coming on Monday?",
+       "Kemur þú á mánudaginn?"
+      ],
+      [
+       "We are going to London next week.",
+       "Í næstu viku förum við til London."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Um lestir, kennslustundir og annað sem fylgir áætlun er notuð venjuleg nútíð:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The train leaves at six.",
+       "Lestin fer klukkan sex."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef hluti setningar hefst á *when* (þegar) eða *if* (ef) er nútíð notuð þar um framtíð, án *will*. Í íslensku er líka nútíð þar, en í hinum hlutanum þarf enska *will* þótt íslenska segi bara „ég hringi“:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I will call you when I come home.",
+       "Ég hringi í þig þegar ég kem heim."
+      ],
+      [
+       "If it rains, we will stay at home.",
+       "Ef það rignir verðum við heima."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í spurningu helst *will*: *When will you come?* — Hvenær kemur þú?"
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ég skal opna gluggann. (ákveðið núna)",
+       "I will open the window."
+      ],
+      [
+       "Það verður hlýtt á morgun. (með *will*)",
+       "It will be warm tomorrow."
+      ],
+      [
+       "Þau koma ekki. (með *will*)",
+       "They will not come."
+      ],
+      [
+       "Hvað ætlar þú að kaupa?",
+       "What are you going to buy?"
+      ],
+      [
+       "Ég hitti Paul í kvöld. (umsamið)",
+       "I am meeting Paul this evening."
+      ],
+      [
+       "Þegar ég kem borðum við. (með *will*)",
+       "When I come, we will eat."
+      ],
+      [
+       "Lestin fer klukkan átta.",
+       "The train leaves at eight."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 21. kennslustund"
+}

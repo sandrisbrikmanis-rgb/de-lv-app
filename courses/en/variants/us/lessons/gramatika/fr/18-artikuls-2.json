@@ -1,0 +1,285 @@
+{
+ "id": "pageArticles2",
+ "title": "L’article : les cas difficiles",
+ "subtitle": "go to school, play the piano, in Latvia",
+ "intro": "Tu connais les bases grâce à la page « Les articles ». Voici les cas où l’on se trompe facilement.",
+ "sections": [
+  {
+   "title": "Un seul, celui-ci ou en général ?",
+   "b": [
+    {
+     "t": "text",
+     "s": "La première fois, on emploie *a*, ensuite *the*, car on sait déjà de qui ou de quoi on parle :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is a dog in the garden. The dog is black.",
+       "Il y a un chien dans le jardin. Le chien est noir."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pour parler de toute une catégorie en général, le français dit « les », mais l’anglais emploie le pluriel sans article :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like dogs.",
+       "J’aime les chiens. (tous, en général)"
+      ],
+      [
+       "I like the dogs in this picture.",
+       "J’aime les chiens sur cette image. (ceux-là précisément)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Il en va de même pour les mots sans pluriel : *I like music. I like the music in this movie.*"
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hospital",
+       "l’hôpital"
+      ],
+      [
+       "piano",
+       "le piano"
+      ],
+      [
+       "movie",
+       "le film"
+      ],
+      [
+       "same",
+       "le même, la même"
+      ],
+      [
+       "sea",
+       "la mer"
+      ],
+      [
+       "the USA",
+       "les États-Unis"
+      ],
+      [
+       "bus",
+       "le bus"
+      ],
+      [
+       "soccer",
+       "le football"
+      ],
+      [
+       "I am from",
+       "je viens de, je suis de"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "L’école, le travail, le lit",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dans ces expressions, il n’y a pas d’article en anglais :"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*go to school, be at school*",
+       "aller à l’école, être à l’école"
+      ],
+      [
+       "*go to work, be at work*",
+       "aller au travail, être au travail"
+      ],
+      [
+       "*go to bed, be in bed*",
+       "aller se coucher, être au lit"
+      ],
+      [
+       "*at home, by bus, by car*",
+       "à la maison, en bus, en voiture"
+      ],
+      [
+       "*have breakfast, at night*",
+       "prendre le petit déjeuner, la nuit"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The children are at school.",
+       "Les enfants sont à l’école. (ils y étudient)"
+      ],
+      [
+       "I am waiting in front of the school.",
+       "J’attends devant l’école. (il s’agit du bâtiment)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "En anglais britannique, un malade est *in hospital* ; aux États-Unis, *in the hospital*."
+    }
+   ]
+  },
+  {
+   "title": "Avec *the*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*play the piano*",
+       "jouer du piano",
+       "mais : *play soccer*"
+      ],
+      [
+       "*the sun, the moon*",
+       "le soleil, la lune",
+       "il n’y en a qu’un seul"
+      ],
+      [
+       "*the first, the best, the same*",
+       "le premier, le meilleur, le même"
+      ],
+      [
+       "*in the morning, in the evening*",
+       "le matin, le soir",
+       "mais : *at night*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mary plays the piano very well.",
+       "Mary joue très bien du piano."
+      ],
+      [
+       "We go to the same school.",
+       "Nous allons à la même école."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pays, cours d’eau, montagnes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "sans article",
+       "*Latvia, London, Lake Geneva, Mount Everest*",
+       "pays (*France*, alors qu’on dit « la France »), villes, lacs, montagnes isolées"
+      ],
+      [
+       "avec *the*",
+       "*the USA, the UK, the Netherlands*",
+       "pays dont le nom contient « États », « royaume » ou un pluriel"
+      ],
+      [
+       "avec *the*",
+       "*the Thames, the Baltic Sea, the Alps*",
+       "cours d’eau, mers, chaînes de montagnes"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in the USA.",
+       "Elle travaille aux États-Unis."
+      ],
+      [
+       "The Thames is a long river.",
+       "La Tamise est un long fleuve."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Les exclamations",
+   "b": [
+    {
+     "t": "text",
+     "s": "Après *what* ou *such*, il faut *a* ou *an* devant un nom singulier que l’on peut compter. Le français dit simplement « quelle belle journée » :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What a beautiful day!",
+       "Quelle belle journée !"
+      ],
+      [
+       "It was such a long movie!",
+       "C’était un film tellement long !"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduis",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Les enfants aiment les chats. (en général)",
+       "Children like cats."
+      ],
+      [
+       "Le chien est dans le jardin. (notre chien)",
+       "The dog is in the garden."
+      ],
+      [
+       "Anna est à l’école. (elle y étudie)",
+       "Anna is at school."
+      ],
+      [
+       "Il joue du piano. (il sait en jouer)",
+       "He plays the piano."
+      ],
+      [
+       "Je viens de Lettonie. (avec *am*)",
+       "I am from Latvia."
+      ],
+      [
+       "Nous habitons dans la même maison.",
+       "We live in the same house."
+      ],
+      [
+       "Quel grand chien !",
+       "What a big dog!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Conseillé après la leçon 21"
+}

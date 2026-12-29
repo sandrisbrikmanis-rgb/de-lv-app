@@ -1,0 +1,254 @@
+{
+ "id": "pageRelative",
+ "title": "Cartea pe care o citesc",
+ "subtitle": "who, which, that, whose, where",
+ "intro": "Cu aceste cuvinte adaugi o explicație la un substantiv: bărbatul care locuiește aici; cartea pe care o citesc.",
+ "sections": [
+  {
+   "title": "Cuvintele principale",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*who*",
+       "care, pe care",
+       "despre oameni"
+      ],
+      [
+       "*which*",
+       "care, pe care",
+       "despre lucruri și animale"
+      ],
+      [
+       "*that*",
+       "care, pe care",
+       "despre oameni, lucruri și animale; foarte des în conversație"
+      ],
+      [
+       "*whose*",
+       "al cărui, a cărei, ai căror, ale căror",
+       "cui aparține"
+      ],
+      [
+       "*where*",
+       "unde, în care",
+       "despre un loc"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "În română forma se schimbă: care, pe care, căruia. În engleză, *who, which* și *that* nu se schimbă."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The man who lives here is a teacher.",
+       "Bărbatul care locuiește aici este profesor."
+      ],
+      [
+       "The book which is on the table is new.",
+       "Cartea care este pe masă este nouă."
+      ],
+      [
+       "I know a girl that sings very well.",
+       "Cunosc o fată care cântă foarte bine."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "film",
+       "film"
+      ],
+      [
+       "town",
+       "oraș"
+      ],
+      [
+       "true",
+       "adevărat"
+      ],
+      [
+       "lose → *lost*",
+       "a pierde"
+      ],
+      [
+       "buy → *bought*",
+       "a cumpăra"
+      ],
+      [
+       "wait for",
+       "a aștepta (pe cineva, ceva)"
+      ],
+      [
+       "mine",
+       "al meu, a mea (singur, fără substantiv)"
+      ],
+      [
+       "talk to",
+       "a vorbi cu"
+      ],
+      [
+       "I was born",
+       "m-am născut"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Când poți omite cuvântul",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dacă după *who, which* sau *that* urmează un alt subiect (*I, you, Paul* …), în conversație acest cuvânt se omite de obicei. În română, „care” nu se poate omite:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book I am reading is good.",
+       "Cartea pe care o citesc este bună."
+      ],
+      [
+       "Is this the key you lost?",
+       "Aceasta este cheia pe care ai pierdut-o?"
+      ],
+      [
+       "The film we saw yesterday was long.",
+       "Filmul pe care l-am văzut ieri a fost lung."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dacă imediat după el urmează verbul, nu se poate omite: *the man who lives here*."
+    },
+    {
+     "t": "text",
+     "s": "În română reluăm obiectul: „cartea pe care am cumpărat-o”. În engleză, *it* sau *him* nu se mai adaugă: *the book I bought*, fără *it* la sfârșit."
+    }
+   ]
+  },
+  {
+   "title": "Prepoziția rămâne la sfârșit",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This is the house we live in.",
+       "Aceasta este casa în care locuim."
+      ],
+      [
+       "The boy I was talking to is my cousin.",
+       "Băiatul cu care vorbeam este vărul meu."
+      ],
+      [
+       "The friend we are waiting for is called Jack.",
+       "Prietenul pe care îl așteptăm se numește Jack."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*whose*, *where* și *what*",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "That is the woman whose son is ill.",
+       "Aceea este femeia al cărei fiu este bolnav."
+      ],
+      [
+       "The town where I was born is small.",
+       "Orașul în care m-am născut este mic."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Ceea ce” se spune printr-un singur cuvânt, *what*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I know what you want.",
+       "Știu ce vrei."
+      ],
+      [
+       "What he said is true.",
+       "Ceea ce a spus el este adevărat."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atenție: virgulele",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ca în română, virgulele se pun numai dacă explicația se poate scoate și este clar oricum despre cine sau ce este vorba. Atunci nu se folosește *that*, iar cuvântul nu se omite."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "My father, who lives in London, is a baker.",
+       "Tatăl meu, care locuiește la Londra, este brutar."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Aceasta este cartea pe care am cumpărat-o eu.",
+       "This is the book I bought."
+      ],
+      [
+       "Unde este bărbatul care lucrează aici?",
+       "Where is the man who works here?"
+      ],
+      [
+       "Știu ce ai văzut.",
+       "I know what you saw."
+      ],
+      [
+       "Aceea este fata al cărei câine este negru.",
+       "That is the girl whose dog is black."
+      ],
+      [
+       "Școala unde lucrez este mare. (cu *where*)",
+       "The school where I work is big."
+      ],
+      [
+       "Mărul pe care l-ai mâncat era al meu.",
+       "The apple you ate was mine."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după pagina „Trecutul”"
+}

@@ -1,0 +1,316 @@
+{
+ "id": "pageTime",
+ "title": "Ora, zilele și data",
+ "subtitle": "at six, on Monday, in May, half past six",
+ "intro": "Aici înveți să spui cât este ceasul și când se întâmplă ceva: *at*, *on* sau *in*.",
+ "sections": [
+  {
+   "title": "Cât este ceasul?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What time is it?",
+       "Cât este ceasul?"
+      ],
+      [
+       "It is six o'clock.",
+       "Este ora șase."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ten past six",
+       "șase și zece"
+      ],
+      [
+       "a quarter past six",
+       "șase și un sfert"
+      ],
+      [
+       "half past six",
+       "șase și jumătate",
+       "literal: jumătate după șase"
+      ],
+      [
+       "twenty to seven",
+       "șapte fără douăzeci"
+      ],
+      [
+       "a quarter to seven",
+       "șapte fără un sfert"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jumătatea se socotește ca în română, de la ora care a trecut: șase și jumătate — *half past six*. În limbajul colocvial britanic se spune și pe scurt *half six*; atenție, înseamnă tot șase și jumătate, nu cinci și jumătate. În SUA, în loc de *past* se spune adesea *after*: *ten after six*."
+    },
+    {
+     "t": "text",
+     "s": "*o'clock* se spune numai la oră fixă. *am* este de la miezul nopții până la prânz, *pm* — de la prânz până la miezul nopții: *7 am*, *7 pm*."
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "Monday, Tuesday",
+       "luni, marți"
+      ],
+      [
+       "Wednesday, Thursday",
+       "miercuri, joi"
+      ],
+      [
+       "Friday, Saturday, Sunday",
+       "vineri, sâmbătă, duminică"
+      ],
+      [
+       "January, February, March",
+       "ianuarie, februarie, martie"
+      ],
+      [
+       "April, May, June",
+       "aprilie, mai, iunie"
+      ],
+      [
+       "July, August, September",
+       "iulie, august, septembrie"
+      ],
+      [
+       "October, November, December",
+       "octombrie, noiembrie, decembrie"
+      ],
+      [
+       "leave",
+       "a pleca"
+      ],
+      [
+       "get up",
+       "a se scula"
+      ],
+      [
+       "I was born",
+       "m-am născut"
+      ],
+      [
+       "birthday",
+       "zi de naștere"
+      ],
+      [
+       "date",
+       "dată"
+      ],
+      [
+       "train",
+       "tren"
+      ],
+      [
+       "store",
+       "magazin"
+      ],
+      [
+       "wait",
+       "a aștepta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*at*, *on* sau *in*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*at* + ora",
+       "*at six, at night, at the weekend*",
+       "la șase, noaptea, în weekend (în SUA: *on the weekend*)"
+      ],
+      [
+       "*on* + ziua sau data",
+       "*on Monday, on May 3, on my birthday*",
+       "luni, pe 3 mai, de ziua mea"
+      ],
+      [
+       "*in* + luna, anotimpul, anul",
+       "*in May, in summer, in 2026*",
+       "în mai, vara, în 2026"
+      ],
+      [
+       "*in* + partea zilei",
+       "*in the morning, in the evening*",
+       "dimineața, seara"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store opens at nine.",
+       "Magazinul se deschide la nouă."
+      ],
+      [
+       "We don't work on Sundays.",
+       "Duminica nu lucrăm."
+      ],
+      [
+       "I was born in May.",
+       "M-am născut în mai."
+      ],
+      [
+       "I drink tea in the morning.",
+       "Dimineața beau ceai."
+      ],
+      [
+       "He works at night.",
+       "El lucrează noaptea."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Înainte de *this, next, last* și *every* nu este nevoie de niciunul dintre aceste cuvinte:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am working this evening.",
+       "În seara aceasta lucrez."
+      ],
+      [
+       "She comes every Monday.",
+       "Ea vine în fiecare luni."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Data",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se scrie *3 May*, dar se spune *the third of May*, cu numeral ordinal, deși în română spunem „trei mai”. În SUA se scrie *May 3*. Anul se împarte de obicei în două: *1998* — *nineteen ninety-eight*, *2026* — *twenty twenty-six*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What's the date today?",
+       "Ce dată este azi?"
+      ],
+      [
+       "It is the third of May.",
+       "Este trei mai."
+      ],
+      [
+       "My birthday is on the tenth of June.",
+       "Ziua mea este pe zece iunie."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Atenție la cifre: *03/04/2026* înseamnă în Marea Britanie 3 aprilie, iar în SUA 4 martie."
+    }
+   ]
+  },
+  {
+   "title": "De la ce oră până la ce oră?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "from nine to five",
+       "de la nouă la cinci"
+      ],
+      [
+       "until six",
+       "până la șase",
+       "tot timpul până în acel moment"
+      ],
+      [
+       "by six",
+       "până la șase",
+       "cel târziu la șase"
+      ],
+      [
+       "in ten minutes",
+       "peste zece minute"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store is open until six.",
+       "Magazinul este deschis până la șase."
+      ],
+      [
+       "Come back by six!",
+       "Întoarce-te până la șase! (cel târziu)"
+      ],
+      [
+       "The bus leaves in ten minutes.",
+       "Autobuzul pleacă peste zece minute."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Trenul pleacă la șapte și jumătate.",
+       "The train leaves at half past seven."
+      ],
+      [
+       "Este cinci fără zece.",
+       "It is ten to five."
+      ],
+      [
+       "La ce oră te scoli?",
+       "What time do you get up?"
+      ],
+      [
+       "El a venit luni.",
+       "He came on Monday."
+      ],
+      [
+       "Vara este cald.",
+       "It is warm in summer."
+      ],
+      [
+       "Mary s-a născut în aprilie.",
+       "Mary was born in April."
+      ],
+      [
+       "Așteaptă până la opt!",
+       "Wait until eight!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după lecția 21"
+}

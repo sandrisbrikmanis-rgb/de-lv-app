@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "Hvor lenge har det vart?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "«Jeg har bodd her i ti år»: Også på engelsk bruker man *have* her, for det gjelder tiden fra noe begynte og fram til nå. Det vanskelige er de små ordene *for* og *since* og formen med *-ing*.",
+ "sections": [
+  {
+   "title": "Fra tidligere og fram til nå",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når noe begynte før og fortsatt pågår, sier du *have* eller *has* og den tredje formen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "Vi har bodd i dette huset i fem år."
+      ],
+      [
+       "I have known Paul since January.",
+       "Jeg har kjent Paul siden januar."
+      ],
+      [
+       "She has been sick since Monday.",
+       "Hun har vært syk siden mandag."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I denne betydningen kan man ikke si *I live here for five years*."
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "hvor lenge"
+      ],
+      [
+       "for",
+       "i (så lenge)"
+      ],
+      [
+       "since",
+       "siden"
+      ],
+      [
+       "week",
+       "uke"
+      ],
+      [
+       "May",
+       "mai"
+      ],
+      [
+       "wait",
+       "å vente"
+      ],
+      [
+       "know → *knew* → *known*",
+       "å vite, å kjenne"
+      ],
+      [
+       "all day",
+       "hele dagen"
+      ],
+      [
+       "hour",
+       "time"
+      ],
+      [
+       "store",
+       "butikk"
+      ],
+      [
+       "learn English",
+       "å lære engelsk"
+      ],
+      [
+       "for a long time",
+       "lenge, i lang tid"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* eller *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + hvor lenge",
+       "*for two hours* — i to timer",
+       "timer, dager, år"
+      ],
+      [
+       "*since* + fra når",
+       "*since Monday* — siden mandag",
+       "dag, måned, år, hendelse"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store has been closed for a week.",
+       "Butikken har vært stengt i en uke."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Jeg har hatt denne vesken siden i fjor."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "Han har likt musikk siden han var barn."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — en handling som pågår",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når du vil understreke at handlingen har pågått hele tiden eller nettopp er over, sier du *have been* eller *has been* og verbet med *-ing*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "Hvor lenge har du ventet?"
+      ],
+      [
+       "It has been raining all day.",
+       "Det har regnet hele dagen."
+      ],
+      [
+       "We have been learning English since January.",
+       "Vi har lært engelsk siden januar."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "Du er skitten på hendene. Har du gravd i jorden?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *be, know, like* og med *have* når det betyr «å eie», bruker man vanligvis ikke denne formen: *I have known him for years.* Med *live* og *work* passer begge formene."
+    }
+   ]
+  },
+  {
+   "title": "Pågår det fortsatt?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*for* brukes også i vanlig fortid. Da er alt over:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Jeg bodde i London i to år. (ikke nå lenger)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "Jeg har bodd i London i to år. (bor der fortsatt)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* og *this week* er ikke over ennå, derfor bruker man ofte *have* sammen med dem:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "I dag har jeg skrevet tre brev."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hvor lenge har du bodd her? (uten *-ing*)",
+       "How long have you lived here?"
+      ],
+      [
+       "Paul har vært syk siden tirsdag.",
+       "Paul has been sick since Tuesday."
+      ],
+      [
+       "Jeg har kjent ham i fem år.",
+       "I have known him for five years."
+      ],
+      [
+       "Jeg har ventet i to timer. (med *-ing*)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Det har regnet i tre timer. (med *-ing*)",
+       "It has been raining for three hours."
+      ],
+      [
+       "Vi har hatt denne hunden siden mai.",
+       "We have had this dog since May."
+      ],
+      [
+       "Hun arbeidet i London i to år. (ikke nå lenger)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter siden «Fortid»"
+}

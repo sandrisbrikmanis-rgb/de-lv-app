@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "Há quanto tempo?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "Em português usa-se o presente: «vivo aqui há dez anos». Em inglês é preciso *have*, porque se fala do tempo que vai do passado até este momento.",
+ "sections": [
+  {
+   "title": "Do passado até agora",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se uma coisa começou antes e ainda continua, usa *have* ou *has* e a terceira forma."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "Vivemos nesta casa há cinco anos."
+      ],
+      [
+       "I have known Paul since January.",
+       "Conheço o Paul desde janeiro."
+      ],
+      [
+       "She has been ill since Monday.",
+       "Ela está doente desde segunda-feira."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Neste sentido não se pode dizer *I live here for five years*. E atenção a «há»: «vivo aqui há cinco anos» — *for five years*, mas «cheguei há cinco anos» — *five years ago*."
+    }
+   ]
+  },
+  {
+   "title": "Palavras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "há quanto tempo, quanto tempo"
+      ],
+      [
+       "for",
+       "há, durante (tanto tempo)"
+      ],
+      [
+       "since",
+       "desde"
+      ],
+      [
+       "week",
+       "a semana"
+      ],
+      [
+       "May",
+       "maio"
+      ],
+      [
+       "wait",
+       "esperar"
+      ],
+      [
+       "know → *knew* → *known*",
+       "saber, conhecer"
+      ],
+      [
+       "all day",
+       "todo o dia, o dia todo"
+      ],
+      [
+       "hour",
+       "a hora"
+      ],
+      [
+       "shop",
+       "a loja"
+      ],
+      [
+       "learn English",
+       "aprender inglês"
+      ],
+      [
+       "for a long time",
+       "há muito tempo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* ou *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + quanto tempo",
+       "*for two hours* — há duas horas, durante duas horas",
+       "horas, dias, anos"
+      ],
+      [
+       "*since* + desde que momento",
+       "*since Monday* — desde segunda-feira",
+       "dia, mês, ano, acontecimento"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop has been closed for a week.",
+       "A loja está fechada há uma semana."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Tenho esta mala desde o ano passado."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "Ele gosta de música desde criança."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — uma ação que continua",
+   "b": [
+    {
+     "t": "text",
+     "s": "Para sublinhar que a ação continua sem parar ou que acabou há pouco, usa *have been* ou *has been* e o verbo com *-ing*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "Há quanto tempo estás à espera?"
+      ],
+      [
+       "It has been raining all day.",
+       "Tem estado a chover o dia todo."
+      ],
+      [
+       "We have been learning English since January.",
+       "Estamos a aprender inglês desde janeiro."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "Tens as mãos sujas. Andaste a cavar?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Com *be, know, like* e com *have* no sentido de «ter», normalmente não se usa esta forma: *I have known him for years.* Com *live* e *work* servem as duas."
+    }
+   ]
+  },
+  {
+   "title": "Ainda continua?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*for* usa-se também no passado simples. Nesse caso, já tudo acabou:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Vivi dois anos em Londres. (agora já não)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "Vivo em Londres há dois anos. (ainda agora)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* e *this week* ainda não acabaram, por isso usa-se muitas vezes *have* com estas palavras:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "Hoje já escrevi três cartas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Há quanto tempo vives aqui? (sem *-ing*)",
+       "How long have you lived here?"
+      ],
+      [
+       "O Paul está doente desde terça-feira.",
+       "Paul has been ill since Tuesday."
+      ],
+      [
+       "Conheço-o há cinco anos. (um homem)",
+       "I have known him for five years."
+      ],
+      [
+       "Estou à espera há duas horas. (com *-ing*)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Está a chover há três horas.",
+       "It has been raining for three hours."
+      ],
+      [
+       "Temos este cão desde maio.",
+       "We have had this dog since May."
+      ],
+      [
+       "Ela trabalhou dois anos em Londres. (agora já não)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado depois da página «Passado»"
+}

@@ -1,0 +1,285 @@
+{
+ "id": "pageArticles2",
+ "title": "Kendeord: de sværeste tilfælde",
+ "subtitle": "go to school, play the piano, in Latvia",
+ "intro": "Det grundlæggende kender du fra siden »Kendeord«. Her er de tilfælde, hvor det er let at tage fejl.",
+ "sections": [
+  {
+   "title": "En, den her eller i almindelighed?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Første gang nævner man noget med *a*, derefter med *the*, for så er det klart, hvilken det er:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is a dog in the garden. The dog is black.",
+       "Der er en hund i haven. Hunden er sort."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når man taler om alle i almindelighed, bruger man flertal uden kendeord, ligesom på dansk:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like dogs.",
+       "Jeg kan lide hunde. (alle, i almindelighed)"
+      ],
+      [
+       "I like the dogs in this picture.",
+       "Jeg kan lide hundene på dette billede. (netop dem)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Det samme gælder ord uden flertal: *I like music. I like the music in this film.*"
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hospital",
+       "hospital"
+      ],
+      [
+       "piano",
+       "klaver"
+      ],
+      [
+       "film",
+       "film"
+      ],
+      [
+       "same",
+       "samme"
+      ],
+      [
+       "sea",
+       "hav"
+      ],
+      [
+       "the USA",
+       "USA"
+      ],
+      [
+       "bus",
+       "bus"
+      ],
+      [
+       "football",
+       "fodbold"
+      ],
+      [
+       "I am from",
+       "jeg kommer fra, jeg er fra"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Skole, arbejde, seng",
+   "b": [
+    {
+     "t": "text",
+     "s": "I disse udtryk er der ikke noget kendeord:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*go to school, be at school*",
+       "gå i skole, være i skole"
+      ],
+      [
+       "*go to work, be at work*",
+       "gå på arbejde, være på arbejde"
+      ],
+      [
+       "*go to bed, be in bed*",
+       "gå i seng, være i seng"
+      ],
+      [
+       "*at home, by bus, by car*",
+       "hjemme, med bus, med bil"
+      ],
+      [
+       "*have breakfast, at night*",
+       "spise morgenmad, om natten"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The children are at school.",
+       "Børnene er i skole. (til undervisning)"
+      ],
+      [
+       "I am waiting in front of the school.",
+       "Jeg venter foran skolen. (det handler om bygningen)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "På britisk engelsk er en patient *in hospital*, i USA *in the hospital*."
+    }
+   ]
+  },
+  {
+   "title": "Med *the*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*play the piano*",
+       "spille klaver",
+       "på dansk uden kendeord, på engelsk med; men: *play football*"
+      ],
+      [
+       "*the sun, the moon*",
+       "solen, månen",
+       "der findes kun én af hver"
+      ],
+      [
+       "*the first, the best, the same*",
+       "den første, den bedste, den samme"
+      ],
+      [
+       "*in the morning, in the evening*",
+       "om morgenen, om aftenen",
+       "men: *at night*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mary plays the piano very well.",
+       "Mary spiller klaver meget godt."
+      ],
+      [
+       "We go to the same school.",
+       "Vi går på den samme skole."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lande, floder, bjerge",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "uden kendeord",
+       "*Latvia, London, Lake Geneva, Mount Everest*",
+       "lande, byer, søer, enkelte bjerge"
+      ],
+      [
+       "med *the*",
+       "*the USA, the UK, the Netherlands*",
+       "lande med »stater«, »kongerige« eller flertal i navnet"
+      ],
+      [
+       "med *the*",
+       "*the Thames, the Baltic Sea, the Alps*",
+       "floder, have, bjergkæder"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in the USA.",
+       "Hun arbejder i USA."
+      ],
+      [
+       "The Thames is a long river.",
+       "Themsen er en lang flod."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Udråb",
+   "b": [
+    {
+     "t": "text",
+     "s": "Efter *what* eller *such* skal der *a* eller *an* foran et navneord i ental, som man kan tælle:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What a beautiful day!",
+       "Sikke en smuk dag!"
+      ],
+      [
+       "It was such a long film!",
+       "Det var sådan en lang film!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Børn kan lide katte. (i almindelighed)",
+       "Children like cats."
+      ],
+      [
+       "Hunden er i haven. (vores hund)",
+       "The dog is in the garden."
+      ],
+      [
+       "Anna er i skole. (til undervisning)",
+       "Anna is at school."
+      ],
+      [
+       "Han spiller klaver. (han kan det)",
+       "He plays the piano."
+      ],
+      [
+       "Jeg kommer fra Letland. (med *am*)",
+       "I am from Latvia."
+      ],
+      [
+       "Vi bor i det samme hus.",
+       "We live in the same house."
+      ],
+      [
+       "Sikke en stor hund!",
+       "What a big dog!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter lektion 21"
+}

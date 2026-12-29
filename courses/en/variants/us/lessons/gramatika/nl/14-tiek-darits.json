@@ -1,0 +1,258 @@
+{
+ "id": "pagePassive",
+ "title": "Wat gebouwd is, wat gedaan wordt",
+ "subtitle": "it is made, it was built, I was told",
+ "intro": "Soms is het niet belangrijk of niet bekend wie iets doet: het huis werd gebouwd, de deur moet gesloten worden. In het Engels heb je dan *be* en het voltooid deelwoord nodig.",
+ "sections": [
+  {
+   "title": "Hoe je het vormt",
+   "b": [
+    {
+     "t": "text",
+     "s": "De tijd zie je aan *be*, het voltooid deelwoord verandert niet. Voor ‘worden’ heeft het Engels hier geen apart woord."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is made*",
+       "wordt gemaakt",
+       "gewoonlijk"
+      ],
+      [
+       "*is being repaired*",
+       "wordt (nu) gerepareerd",
+       "precies op dit moment"
+      ],
+      [
+       "*was built*",
+       "werd gebouwd",
+       "in de verleden tijd"
+      ],
+      [
+       "*has been sold*",
+       "is verkocht",
+       "het is al gebeurd"
+      ],
+      [
+       "*will be opened*",
+       "zal geopend worden",
+       "in de toekomst"
+      ],
+      [
+       "*must be closed*",
+       "moet gesloten worden",
+       "het is nodig"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paper is made from wood.",
+       "Papier wordt van hout gemaakt."
+      ],
+      [
+       "This house was built in 1920.",
+       "Dit huis werd in 1920 gebouwd."
+      ],
+      [
+       "The car has been sold.",
+       "De auto is verkocht."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "build → *built* → *built*",
+       "bouwen"
+      ],
+      [
+       "sell → *sold* → *sold*",
+       "verkopen"
+      ],
+      [
+       "make → *made* → *made*",
+       "maken"
+      ],
+      [
+       "tell → *told* → *told*",
+       "vertellen, zeggen"
+      ],
+      [
+       "steal → *stole* → *stolen*",
+       "stelen"
+      ],
+      [
+       "repair",
+       "repareren"
+      ],
+      [
+       "wait",
+       "wachten"
+      ],
+      [
+       "phone",
+       "telefoon"
+      ],
+      [
+       "hair",
+       "haar"
+      ],
+      [
+       "English",
+       "Engels"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nog een paar tijden",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The bridge is being repaired.",
+       "De brug wordt op dit moment gerepareerd."
+      ],
+      [
+       "A new school will be opened here.",
+       "Hier zal een nieuwe school geopend worden."
+      ],
+      [
+       "The door must be closed.",
+       "De deur moet gesloten worden."
+      ],
+      [
+       "When was this bridge built?",
+       "Wanneer werd deze brug gebouwd?"
+      ],
+      [
+       "English is not spoken here.",
+       "Hier wordt geen Engels gesproken."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Zeg je toch wie het heeft gedaan, dan gebruik je *by* (door):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book was written by a teacher.",
+       "Het boek werd door een leraar geschreven."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Er werd me gezegd, ik kreeg",
+   "b": [
+    {
+     "t": "text",
+     "s": "In het Nederlands zeg je ‘er werd me gezegd’, zonder te zeggen door wie. In het Engels begin je de zin met de persoon tegen wie iets is gezegd of aan wie iets is gegeven, zoals in ‘ik kreeg’:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was told to wait.",
+       "Er werd me gezegd dat ik moest wachten."
+      ],
+      [
+       "We were given two keys.",
+       "We kregen twee sleutels."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Is er iets gestolen, dan begin je de zin met het ding:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "His phone was stolen.",
+       "Zijn telefoon werd gestolen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Iets laten doen",
+   "b": [
+    {
+     "t": "text",
+     "s": "Doet een vakman het werk voor jou, dan zeg je *have* + het ding + het voltooid deelwoord:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had my hair cut.",
+       "Ik heb mijn haar laten knippen. (ik was bij de kapper)"
+      ],
+      [
+       "We are having the roof repaired.",
+       "We laten het dak repareren. (een vakman doet het)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*I cut my hair* zou betekenen dat je zelf je haar hebt geknipt."
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Het huis is verkocht. (met *have*)",
+       "The house has been sold."
+      ],
+      [
+       "Dit boek werd in Londen geschreven.",
+       "This book was written in London."
+      ],
+      [
+       "Wanneer werd dit huis gebouwd?",
+       "When was this house built?"
+      ],
+      [
+       "Hier wordt Engels gesproken.",
+       "English is spoken here."
+      ],
+      [
+       "Er werd me gezegd dat ik moest komen.",
+       "I was told to come."
+      ],
+      [
+       "De brief werd door Anna geschreven. (met *by*)",
+       "The letter was written by Anna."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na de pagina ‘De verleden tijd’"
+}

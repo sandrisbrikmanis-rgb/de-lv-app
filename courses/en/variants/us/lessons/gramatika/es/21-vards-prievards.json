@@ -1,0 +1,271 @@
+{
+ "id": "pageVerbPrep",
+ "title": "El verbo con preposición",
+ "subtitle": "wait for, listen to, afraid of",
+ "intro": "Muchos verbos tienen su propia preposición, y a menudo no coincide con la española. Apréndelos juntos, como una sola expresión.",
+ "sections": [
+  {
+   "title": "Los verbos más frecuentes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*wait for*",
+       "esperar (algo, a alguien)"
+      ],
+      [
+       "*listen to*",
+       "escuchar (algo, a alguien)"
+      ],
+      [
+       "*look at*",
+       "mirar (algo, a alguien)"
+      ],
+      [
+       "*look for*",
+       "buscar (algo, a alguien)"
+      ],
+      [
+       "*look after*",
+       "cuidar (algo, a alguien)"
+      ],
+      [
+       "*ask for*",
+       "pedir (algo)"
+      ],
+      [
+       "*talk to, talk about*",
+       "hablar (con), hablar (de)"
+      ],
+      [
+       "*think about*",
+       "pensar (en)"
+      ],
+      [
+       "*laugh at*",
+       "reírse (de)"
+      ],
+      [
+       "*pay for*",
+       "pagar (algo)"
+      ],
+      [
+       "*depend on*",
+       "depender (de)"
+      ],
+      [
+       "*belong to*",
+       "pertenecer (a)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We are waiting for the bus.",
+       "Estamos esperando el autobús."
+      ],
+      [
+       "Listen to me!",
+       "¡Escúchame!"
+      ],
+      [
+       "I am looking for my key.",
+       "Estoy buscando mi llave."
+      ],
+      [
+       "Can you look after the children?",
+       "¿Puedes cuidar a los niños?"
+      ],
+      [
+       "It depends on the weather.",
+       "Depende del tiempo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palabras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "bus",
+       "autobús"
+      ],
+      [
+       "weather",
+       "tiempo (atmosférico)"
+      ],
+      [
+       "music",
+       "música"
+      ],
+      [
+       "radio",
+       "radio"
+      ],
+      [
+       "marry → *married*",
+       "casarse (con)"
+      ],
+      [
+       "doctor",
+       "médico"
+      ],
+      [
+       "phone",
+       "teléfono"
+      ],
+      [
+       "pay → *paid*",
+       "pagar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Adjetivos",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*afraid of*",
+       "que tiene miedo (de)"
+      ],
+      [
+       "*interested in*",
+       "interesado (en)"
+      ],
+      [
+       "*good at*",
+       "bueno (en), que hace bien (algo)"
+      ],
+      [
+       "*proud of*",
+       "orgulloso (de)"
+      ],
+      [
+       "*angry with*",
+       "enfadado (con)"
+      ],
+      [
+       "*married to*",
+       "casado (con)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am afraid of wolves.",
+       "Tengo miedo de los lobos."
+      ],
+      [
+       "Are you interested in music?",
+       "¿Te interesa la música?"
+      ],
+      [
+       "She is angry with me.",
+       "Ella está enfadada conmigo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "En la pregunta, la preposición se queda al final",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What are you waiting for?",
+       "¿Qué estás esperando?"
+      ],
+      [
+       "Who are you talking to?",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "What does it depend on?",
+       "¿De qué depende?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuidado: aquí no hay preposición",
+   "b": [
+    {
+     "t": "text",
+     "s": "En español estos verbos llevan preposición, pero en inglés no: *answer* (contestar a), *marry* (casarse con), *phone* (llamar a), *enter* (entrar en)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Answer the question!",
+       "¡Contesta a la pregunta!"
+      ],
+      [
+       "She married a doctor.",
+       "Ella se casó con un médico."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Para una llegada se dice *arrive at the station, arrive in London*, y no *arrive to*. En cambio, *go* y *come* van con *to*; la excepción es *go home, come home*."
+    }
+   ]
+  },
+  {
+   "title": "Traduce",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Estoy esperando a Anna.",
+       "I am waiting for Anna."
+      ],
+      [
+       "¿Qué estás buscando?",
+       "What are you looking for?"
+      ],
+      [
+       "¡Mírame!",
+       "Look at me!"
+      ],
+      [
+       "Él está escuchando la radio.",
+       "He is listening to the radio."
+      ],
+      [
+       "Ella tiene miedo de los perros.",
+       "She is afraid of dogs."
+      ],
+      [
+       "Esta casa pertenece a Paul.",
+       "This house belongs to Paul."
+      ],
+      [
+       "Ellos se están riendo de nosotros.",
+       "They are laughing at us."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado después de la lección 21"
+}

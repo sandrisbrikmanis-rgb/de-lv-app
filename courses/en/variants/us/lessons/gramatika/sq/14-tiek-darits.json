@@ -1,0 +1,258 @@
+{
+ "id": "pagePassive",
+ "title": "Çfarë është ndërtuar, çfarë po bëhet",
+ "subtitle": "it is made, it was built, I was told",
+ "intro": "Ndonjëherë nuk ka rëndësi ose nuk dihet kush e bën diçka: shtëpia u ndërtua, dera duhet mbyllur. Në anglisht atëherë duhet *be* dhe trajta e tretë.",
+ "sections": [
+  {
+   "title": "Si formohet",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kohën e tregon *be*, kurse trajta e tretë nuk ndryshon."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is made*",
+       "bëhet",
+       "zakonisht"
+      ],
+      [
+       "*is being repaired*",
+       "po riparohet",
+       "pikërisht tani"
+      ],
+      [
+       "*was built*",
+       "u ndërtua",
+       "në të shkuarën"
+      ],
+      [
+       "*has been sold*",
+       "është shitur",
+       "është bërë tashmë"
+      ],
+      [
+       "*will be opened*",
+       "do të hapet",
+       "në të ardhmen"
+      ],
+      [
+       "*must be closed*",
+       "duhet mbyllur",
+       "duhet"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paper is made from wood.",
+       "Letra bëhet nga druri."
+      ],
+      [
+       "This house was built in 1920.",
+       "Kjo shtëpi u ndërtua në vitin 1920."
+      ],
+      [
+       "The car has been sold.",
+       "Makina është shitur."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "build → *built* → *built*",
+       "ndërtoj"
+      ],
+      [
+       "sell → *sold* → *sold*",
+       "shes"
+      ],
+      [
+       "make → *made* → *made*",
+       "bëj, prodhoj"
+      ],
+      [
+       "tell → *told* → *told*",
+       "them"
+      ],
+      [
+       "steal → *stole* → *stolen*",
+       "vjedh"
+      ],
+      [
+       "repair",
+       "riparoj"
+      ],
+      [
+       "wait",
+       "pres"
+      ],
+      [
+       "phone",
+       "telefon"
+      ],
+      [
+       "hair",
+       "flokë"
+      ],
+      [
+       "English",
+       "gjuha angleze; anglisht"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Edhe disa kohë të tjera",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The bridge is being repaired.",
+       "Ura po riparohet tani."
+      ],
+      [
+       "A new school will be opened here.",
+       "Këtu do të hapet një shkollë e re."
+      ],
+      [
+       "The door must be closed.",
+       "Dera duhet mbyllur."
+      ],
+      [
+       "When was this bridge built?",
+       "Kur u ndërtua kjo urë?"
+      ],
+      [
+       "English is not spoken here.",
+       "Këtu nuk flitet anglisht."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kur megjithatë thuhet kush e bëri, përdoret *by*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book was written by a teacher.",
+       "Libri u shkrua nga një mësues."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Më thanë, më dhanë",
+   "b": [
+    {
+     "t": "text",
+     "s": "Në shqip themi “më thanë”, dhe nuk tregohet kush. Në anglisht fjalia fillon me njeriun të cilit i thanë ose i dhanë diçka:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was told to wait.",
+       "Më thanë të prisja."
+      ],
+      [
+       "We were given two keys.",
+       "Na dhanë dy çelësa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kur vidhet diçka, fjalia fillon me sendin:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "His phone was stolen.",
+       "Atij i vodhën telefonin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Këtë ma bën dikush tjetër",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kur punën për ty e bën një mjeshtër, thuaj *have* + sendi + trajta e tretë:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had my hair cut.",
+       "I preva flokët. (isha te berberi)"
+      ],
+      [
+       "We are having the roof repaired.",
+       "Po riparojmë çatinë. (e bën një mjeshtër)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*I cut my hair* do të thoshte se flokët i preve me duart e tua. Në shqip “i preva flokët” thuhet në të dyja rastet."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Shtëpia është shitur. (me *have*)",
+       "The house has been sold."
+      ],
+      [
+       "Ky libër u shkrua në Londër.",
+       "This book was written in London."
+      ],
+      [
+       "Kur u ndërtua kjo shtëpi?",
+       "When was this house built?"
+      ],
+      [
+       "Këtu flitet anglisht.",
+       "English is spoken here."
+      ],
+      [
+       "Më thanë të vija.",
+       "I was told to come."
+      ],
+      [
+       "Letra u shkrua nga Anna. (me *by*)",
+       "The letter was written by Anna."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas faqes “E shkuara”"
+}

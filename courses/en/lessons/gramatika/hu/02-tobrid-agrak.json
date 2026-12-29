@@ -1,0 +1,358 @@
+{
+ "id": "pagePastMore",
+ "title": "Mi történt éppen, és milyen volt régen",
+ "subtitle": "I was reading, I used to live, he had gone",
+ "intro": "Egy történethez az *I went* önmagában nem elég. Itt megtanulod elmondani, mi történt éppen akkor, milyen volt valami régen, és mi történt meg már azelőtt.",
+ "sections": [
+  {
+   "title": "Három új alak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I was reading*",
+       "(éppen) olvastam",
+       "a cselekvés abban a pillanatban még tartott"
+      ],
+      [
+       "*I used to live*",
+       "régen (valahol) éltem",
+       "régen így volt, most már nem"
+      ],
+      [
+       "*he had gone*",
+       "ő (akkorra már) elment",
+       "ez egy másik esemény előtt történt"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when he came.",
+       "Éppen olvastam, amikor megjött."
+      ],
+      [
+       "I used to live in London.",
+       "Régen Londonban éltem."
+      ],
+      [
+       "When I came home, he had already gone.",
+       "Amikor hazaértem, ő már elment."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "when",
+       "amikor"
+      ],
+      [
+       "while",
+       "mialatt, miközben"
+      ],
+      [
+       "before",
+       "azelőtt, korábban"
+      ],
+      [
+       "yesterday evening",
+       "tegnap este"
+      ],
+      [
+       "ring → *rang* → *rung*",
+       "csengeni, csörögni"
+      ],
+      [
+       "fall → *fell* → *fallen*",
+       "esni, leesni"
+      ],
+      [
+       "leave → *left* → *left*",
+       "elmenni, elutazni, elindulni"
+      ],
+      [
+       "know → *knew* → *known*",
+       "tudni, ismerni"
+      ],
+      [
+       "hungry",
+       "éhes"
+      ],
+      [
+       "tired",
+       "fáradt"
+      ],
+      [
+       "sleep → *slept* → *slept*",
+       "aludni"
+      ],
+      [
+       "train",
+       "vonat"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I was reading* — a cselekvés még tartott",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vedd a *was* vagy *were* alakot és az ige *-ing* végű alakját. Ez ugyanaz a forma, mint az *I am reading*, csak múlt időben."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*be*",
+      "*read*",
+      "*play*"
+     ],
+     "rows": [
+      [
+       "I",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "he / she / it",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "we",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "they",
+       "were",
+       "reading",
+       "playing"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What were you doing yesterday evening?",
+       "Mit csináltál tegnap este?"
+      ],
+      [
+       "It was raining and we were sitting at home.",
+       "Esett az eső, és otthon ültünk."
+      ],
+      [
+       "The children were not sleeping.",
+       "A gyermekek nem aludtak."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Egy mondatban gyakran mindkét alak szerepel: az *I was reading* azt mutatja, mi volt folyamatban, a *he came* pedig azt, mi történt közben."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The phone rang while we were eating.",
+       "Miközben ettünk, megcsörrent a telefon."
+      ],
+      [
+       "Paul was climbing a tree when he fell.",
+       "Paul éppen fára mászott, amikor leesett."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *know, like, want* igével, valamint a *have* igével, ha a jelentése „nekem van”, az *-ing* végű alakot általában nem használjuk:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I knew him well.",
+       "Jól ismertem őt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I used to live* — régen igen, most már nem",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mondd azt, hogy *used to* (júszt tu), és tedd hozzá az alapalakot. Ez azt fejezi ki, milyen volt valami valamikor, vagy mi történt régen rendszeresen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Grandmother used to sing in the evening.",
+       "Nagymama régen esténként énekelt."
+      ],
+      [
+       "There used to be a mill here.",
+       "Régen itt egy malom állt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *did* után a helyes írásmód *use to*, *-d* nélkül:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you use to play here?",
+       "Régen itt játszottál?"
+      ],
+      [
+       "I didn't use to like soup.",
+       "Régen nem szerettem a levest."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jelen időben nincs ilyen alak. Arról, amit most szoktál csinálni, így beszélj: *I usually read* — olvasni szoktam."
+    }
+   ]
+  },
+  {
+   "title": "*he had gone* — még korábban",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vedd a *had* szót és a harmadik alakot; ez minden személyben ugyanaz. Akkor kell, ha a múltról mesélsz, és meg akarod mutatni, hogy valami még azelőtt történt. Röviden: *I'd, he'd*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The train had already left when we came to the station.",
+       "Amikor az állomásra értünk, a vonat már elment."
+      ],
+      [
+       "I was hungry because I had not eaten.",
+       "Éhes voltam, mert nem ettem."
+      ],
+      [
+       "She had never seen a wolf before.",
+       "Azelőtt még soha nem látott farkast."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ha az eseményeket sorrendben meséled el, elég az egyszerű múlt idő:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He opened the door, went in and sat down.",
+       "Kinyitotta az ajtót, bement, és leült."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "A magyar „olvastam” jelentheti azt is, hogy „éppen akkor”, és azt is, hogy „tegnap, és befejeződött”. Az angolban választani kell:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when you called.",
+       "Éppen olvastam, amikor felhívtál."
+      ],
+      [
+       "I read that book last year.",
+       "Tavaly elolvastam azt a könyvet."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *read* múlt idejű alakját ugyanúgy írjuk, mint az alapalakot, de a kiejtése (red)."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mit csináltál éppen, amikor megjöttem?",
+       "What were you doing when I came?"
+      ],
+      [
+       "Éppen ettünk, amikor Anna megjött.",
+       "We were eating when Anna came."
+      ],
+      [
+       "Mary nem aludt, hanem olvasott. (éppen akkor)",
+       "Mary was not sleeping; she was reading."
+      ],
+      [
+       "Régen volt egy kutyám. (*used to* kifejezéssel)",
+       "I used to have a dog."
+      ],
+      [
+       "Régen Paul itt lakott. (*used to* kifejezéssel)",
+       "Paul used to live here."
+      ],
+      [
+       "Fáradt voltam, mert előtte nem aludtam.",
+       "I was tired because I had not slept."
+      ],
+      [
+       "Ők akkorra már elmentek. (*go* igével)",
+       "They had already gone."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A „Múlt idő” oldal után ajánlott"
+}

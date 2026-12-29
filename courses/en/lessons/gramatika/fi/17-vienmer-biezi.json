@@ -1,0 +1,294 @@
+{
+ "id": "pageAdverbs",
+ "title": "Aina, usein, liian, tarpeeksi",
+ "subtitle": "always, often, well, too, enough",
+ "intro": "Suomessa sana ”aina” voi olla lauseessa melko vapaasti eri paikoissa. Englannissa tällaisilla sanoilla on oma paikkansa.",
+ "sections": [
+  {
+   "title": "Kuinka usein?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*always*",
+       "aina"
+      ],
+      [
+       "*usually*",
+       "tavallisesti"
+      ],
+      [
+       "*often*",
+       "usein"
+      ],
+      [
+       "*sometimes*",
+       "joskus"
+      ],
+      [
+       "*rarely*",
+       "harvoin"
+      ],
+      [
+       "*never*",
+       "ei koskaan"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ne ovat ennen verbiä mutta sanojen *am, is, are, was, were* jäljessä. Jos lauseessa on apusana (*can, have, will* …), ne ovat sen jäljessä."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He always comes late.",
+       "Hän tulee aina myöhään."
+      ],
+      [
+       "She is often tired.",
+       "Hän on usein väsynyt."
+      ],
+      [
+       "I can never find my key.",
+       "En koskaan löydä avaintani."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sanan *never* kanssa ei käytetä sanaa *not*, vaikka suomessa sanotaan ”en koskaan”. *sometimes* ja *usually* voivat olla myös lauseen alussa:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sometimes I walk to school.",
+       "Joskus kävelen kouluun."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pitemmät ilmaukset ovat tavallisesti lauseen lopussa:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We eat together twice a week.",
+       "Syömme yhdessä kaksi kertaa viikossa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "late",
+       "myöhään"
+      ],
+      [
+       "tired",
+       "väsynyt"
+      ],
+      [
+       "find",
+       "löytää"
+      ],
+      [
+       "walk",
+       "kävellä"
+      ],
+      [
+       "twice a week",
+       "kaksi kertaa viikossa"
+      ],
+      [
+       "music",
+       "musiikki"
+      ],
+      [
+       "sound",
+       "kuulostaa"
+      ],
+      [
+       "wait",
+       "odottaa"
+      ],
+      [
+       "happy",
+       "iloinen, onnellinen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Miten hän sen tekee?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Useimpiin sanoihin lisätään *-ly*, joka vastaa usein suomen päätettä -sti: *slow* → *slowly*, *quick* → *quickly*, *happy* → *happily*. Jotkin sanat on opeteltava:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "good → *well*",
+       "hyvä → hyvin"
+      ],
+      [
+       "fast → *fast*",
+       "nopea → nopeasti"
+      ],
+      [
+       "hard → *hard*",
+       "kova, vaikea → ahkerasti, kovasti"
+      ],
+      [
+       "late → *late*",
+       "myöhäinen → myöhään"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works hard.",
+       "Hän tekee ahkerasti työtä."
+      ],
+      [
+       "She hardly works.",
+       "Hän ei tee juuri lainkaan työtä."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kuten näet, *hardly* ei ole ”ahkerasti” vaan ”tuskin, ei juuri lainkaan”."
+    },
+    {
+     "t": "text",
+     "s": "Verbien *be, look* (näyttää joltakin), *taste, sound* ja *feel* (tuntea olonsa joksikin) jälkeen tarvitaan sana ilman päätettä *-ly*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The soup tastes good.",
+       "Keitto maistuu hyvältä."
+      ],
+      [
+       "You look tired.",
+       "Näytät väsyneeltä."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Älä erota verbiä objektista",
+   "b": [
+    {
+     "t": "text",
+     "s": "Verbin ja objektin väliin ei panna mitään; *very much* ja *well* tulevat objektin jälkeen:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like music very much.",
+       "Pidän musiikista hyvin paljon."
+      ],
+      [
+       "She speaks English well.",
+       "Hän puhuu hyvin englantia."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Liian ja tarpeeksi",
+   "b": [
+    {
+     "t": "text",
+     "s": "*too* (liian) on sanan edessä. *enough* (tarpeeksi) on adjektiivin jäljessä mutta substantiivin edessä."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The table is too big.",
+       "Pöytä on liian iso."
+      ],
+      [
+       "The tea isn't warm enough.",
+       "Tee ei ole tarpeeksi lämmintä."
+      ],
+      [
+       "We have enough bread.",
+       "Meillä on tarpeeksi leipää."
+      ],
+      [
+       "He is too young to drive.",
+       "Hän on liian nuori ajamaan autoa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Älä sekoita: *very big* on ”hyvin iso”, *too big* on ”liian iso”."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hän (nainen) on aina iloinen.",
+       "She is always happy."
+      ],
+      [
+       "Luen usein iltaisin.",
+       "I often read in the evenings."
+      ],
+      [
+       "Hän (mies) ei koskaan tee työtä maanantaisin.",
+       "He never works on Mondays."
+      ],
+      [
+       "Hän (nainen) laulaa erittäin hyvin.",
+       "She sings very well."
+      ],
+      [
+       "Tämä laukku on liian painava.",
+       "This bag is too heavy."
+      ],
+      [
+       "Onko vesi tarpeeksi lämmintä?",
+       "Is the water warm enough?"
+      ],
+      [
+       "Meillä ei ole tarpeeksi aikaa. (sanalla *not*)",
+       "We do not have enough time."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 21 jälkeen"
+}

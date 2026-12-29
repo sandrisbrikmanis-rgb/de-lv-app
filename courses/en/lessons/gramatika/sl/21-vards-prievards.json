@@ -1,0 +1,271 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Glagol s predlogom",
+ "subtitle": "wait for, listen to, afraid of",
+ "intro": "Veliko glagolov ima svoj predlog, ki se pogosto ne ujema s slovenskim. Uči se ju skupaj kot en izraz.",
+ "sections": [
+  {
+   "title": "Najpogostejši glagoli",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*wait for*",
+       "čakati (koga, kaj)"
+      ],
+      [
+       "*listen to*",
+       "poslušati (koga, kaj)"
+      ],
+      [
+       "*look at*",
+       "gledati (koga, kaj)"
+      ],
+      [
+       "*look for*",
+       "iskati (koga, kaj)"
+      ],
+      [
+       "*look after*",
+       "paziti (na koga, kaj)"
+      ],
+      [
+       "*ask for*",
+       "prositi (za kaj)"
+      ],
+      [
+       "*talk to, talk about*",
+       "govoriti (s kom), govoriti (o čem)"
+      ],
+      [
+       "*think about*",
+       "misliti (na koga, kaj), razmišljati (o čem)"
+      ],
+      [
+       "*laugh at*",
+       "smejati se (komu, čemu)"
+      ],
+      [
+       "*pay for*",
+       "plačati (kaj)"
+      ],
+      [
+       "*depend on*",
+       "biti odvisen (od)"
+      ],
+      [
+       "*belong to*",
+       "pripadati (komu)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We are waiting for the bus.",
+       "Čakamo avtobus."
+      ],
+      [
+       "Listen to me!",
+       "Poslušaj me!"
+      ],
+      [
+       "I am looking for my key.",
+       "Iščem svoj ključ."
+      ],
+      [
+       "Can you look after the children?",
+       "Ali lahko popaziš na otroke?"
+      ],
+      [
+       "It depends on the weather.",
+       "To je odvisno od vremena."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "bus",
+       "avtobus"
+      ],
+      [
+       "weather",
+       "vreme"
+      ],
+      [
+       "music",
+       "glasba"
+      ],
+      [
+       "radio",
+       "radio"
+      ],
+      [
+       "marry → *married*",
+       "poročiti se (s kom)"
+      ],
+      [
+       "doctor",
+       "zdravnik"
+      ],
+      [
+       "phone",
+       "telefon"
+      ],
+      [
+       "pay → *paid*",
+       "plačati"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pridevniki",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*afraid of*",
+       "ki se boji (koga, česa)"
+      ],
+      [
+       "*interested in*",
+       "ki ga zanima (kaj)"
+      ],
+      [
+       "*good at*",
+       "dober (v čem)"
+      ],
+      [
+       "*proud of*",
+       "ponosen (na)"
+      ],
+      [
+       "*angry with*",
+       "jezen (na)"
+      ],
+      [
+       "*married to*",
+       "poročen (s kom)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am afraid of wolves.",
+       "Bojim se volkov."
+      ],
+      [
+       "Are you interested in music?",
+       "Ali te zanima glasba?"
+      ],
+      [
+       "She is angry with me.",
+       "Jezna je name."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "V vprašanju predlog ostane na koncu",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What are you waiting for?",
+       "Kaj čakaš?"
+      ],
+      [
+       "Who are you talking to?",
+       "S kom govoriš?"
+      ],
+      [
+       "What does it depend on?",
+       "Od česa je to odvisno?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi: tukaj predloga ni",
+   "b": [
+    {
+     "t": "text",
+     "s": "V angleščini predloga ni pri glagolih *answer* (odgovoriti na), *marry* (poročiti se s kom) in *enter* (vstopiti v). Tudi pri *phone* (poklicati koga) ga ni, tako kot v slovenščini."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Answer the question!",
+       "Odgovori na vprašanje!"
+      ],
+      [
+       "She married a doctor.",
+       "Poročila se je z zdravnikom."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "O prihodu rečemo *arrive at the station, arrive in London*, ne *arrive to*. *go* in *come* pa sta s *to*; izjema je *go home, come home*."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Čakam Anno.",
+       "I am waiting for Anna."
+      ],
+      [
+       "Kaj iščeš?",
+       "What are you looking for?"
+      ],
+      [
+       "Poglej me!",
+       "Look at me!"
+      ],
+      [
+       "Posluša radio. (on, zdaj)",
+       "He is listening to the radio."
+      ],
+      [
+       "Boji se psov. (ona)",
+       "She is afraid of dogs."
+      ],
+      [
+       "Ta hiša pripada Paulu.",
+       "This house belongs to Paul."
+      ],
+      [
+       "Smejejo se nam. (zdaj)",
+       "They are laughing at us."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po 21. lekciji"
+}

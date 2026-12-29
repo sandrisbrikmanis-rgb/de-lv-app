@@ -1,0 +1,242 @@
+{
+ "id": "pageMustHaveTo",
+ "title": "É preciso, não é preciso, é proibido",
+ "subtitle": "must, mustn't, don't have to, should",
+ "intro": "Já conheces *must*, *have to* e *should*. Aqui tens a negação, em que é fácil errar, e a maneira de falar de uma obrigação no passado e no futuro.",
+ "sections": [
+  {
+   "title": "Resumo rápido",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I must*",
+       "tenho de",
+       "sou eu que acho que é preciso ou é uma regra"
+      ],
+      [
+       "*I have to*",
+       "tenho de",
+       "são os outros ou as circunstâncias que obrigam; mais frequente na conversa"
+      ],
+      [
+       "*I should*",
+       "eu devia",
+       "conselho"
+      ],
+      [
+       "*you mustn't*",
+       "não podes",
+       "proibição"
+      ],
+      [
+       "*you don't have to*",
+       "não precisas de, não tens de",
+       "não é preciso, mas pode fazer-se"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na palavra *mustn't*, o primeiro *t* não se pronuncia: (MAsnt)."
+    }
+   ]
+  },
+  {
+   "title": "Palavras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pay → *paid*",
+       "pagar"
+      ],
+      [
+       "wait",
+       "esperar"
+      ],
+      [
+       "sleep",
+       "dormir"
+      ],
+      [
+       "swim",
+       "nadar"
+      ],
+      [
+       "true",
+       "verdadeiro"
+      ],
+      [
+       "something",
+       "alguma coisa"
+      ],
+      [
+       "so much",
+       "tanto"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "É proibido ou não é preciso?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* e *have to* têm significados parecidos, mas na negação dizem coisas completamente diferentes:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You mustn't open this door.",
+       "Não podes abrir esta porta."
+      ],
+      [
+       "You don't have to open the door.",
+       "Não precisas de abrir a porta. (mas podes)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Para uma proibição, na conversa diz-se muitas vezes também *can't*. No inglês britânico, «não precisas de» também se pode dizer com *needn't*: *You needn't wait.* — Não precisas de esperar."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You can't swim here.",
+       "Aqui não se pode nadar."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ontem e amanhã",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* não tem passado. No passado diz-se *had to*, no futuro *will have to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had to work yesterday.",
+       "Ontem tive de trabalhar."
+      ],
+      [
+       "Did you have to pay?",
+       "Tiveste de pagar?"
+      ],
+      [
+       "You will have to wait.",
+       "Vais ter de esperar."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na pergunta e na negação, *have to* precisa de *do, does* ou *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Does he have to go?",
+       "Ele tem de ir?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*should* — conselho",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You should sleep more.",
+       "Devias dormir mais."
+      ],
+      [
+       "You shouldn't eat so much sugar.",
+       "Não devias comer tanto açúcar."
+      ],
+      [
+       "Should I call him?",
+       "Devo ligar-lhe?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Deve ser",
+   "b": [
+    {
+     "t": "text",
+     "s": "Com *must* também se tira uma conclusão, como com «deve» em português: «deve estar doente». O contrário é então *can't*, e não *mustn't*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He must be sick.",
+       "Ele deve estar doente."
+      ],
+      [
+       "That can't be true.",
+       "Isso não pode ser verdade."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Tenho de ir para casa. (com *have to*)",
+       "I have to go home."
+      ],
+      [
+       "Não podes brincar aqui. (com *must*)",
+       "You must not play here."
+      ],
+      [
+       "Ela não precisa de trabalhar. (com *have to*)",
+       "She does not have to work."
+      ],
+      [
+       "Ontem tivemos de esperar.",
+       "We had to wait yesterday."
+      ],
+      [
+       "Devias comer alguma coisa.",
+       "You should eat something."
+      ],
+      [
+       "Eles devem estar em casa. (com *must*)",
+       "They must be at home."
+      ],
+      [
+       "Tenho de vir? (com *have to*)",
+       "Do I have to come?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado depois da página «Passado»"
+}

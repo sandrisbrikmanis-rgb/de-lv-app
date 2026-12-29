@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Многу, малку, некој, никој",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Прво треба да знаеш дали нешто може да се брои: *one apple, two apples*. Водата и парите на англиски не се бројат така, затоа зборовите се други.",
+ "sections": [
+  {
+   "title": "Што не може да се брои",
+   "b": [
+    {
+     "t": "text",
+     "s": "Некои зборови на англиски немаат множина и пред нив не се става *a*: *water, bread, money, time*, а исто така *information, advice, news, furniture, homework*. На македонски некои од нив имаат множина: пари, вести, совети, информации."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "Оваа информација е важна."
+      ],
+      [
+       "The news is good.",
+       "Вестите се добри."
+      ],
+      [
+       "I need some advice.",
+       "Ми треба совет."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ако е потребен еден, кажи *a piece of advice* — еден совет."
+    }
+   ]
+  },
+  {
+   "title": "Зборови",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "пари"
+      ],
+      [
+       "advice",
+       "совет, совети"
+      ],
+      [
+       "news",
+       "вест, вести"
+      ],
+      [
+       "furniture",
+       "мебел"
+      ],
+      [
+       "important",
+       "важен"
+      ],
+      [
+       "need",
+       "има потреба, треба"
+      ],
+      [
+       "cost",
+       "чини, кошта"
+      ],
+      [
+       "know → *knew*",
+       "знае, познава"
+      ],
+      [
+       "buy → *bought*",
+       "купува"
+      ],
+      [
+       "at the door",
+       "на вратата"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Многу и малку",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "колку?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "многу",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "неколку, малку",
+       "a few",
+       "a little"
+      ],
+      [
+       "(пре)малку",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Колку книги имаш?"
+      ],
+      [
+       "How much does it cost?",
+       "Колку чини тоа?"
+      ],
+      [
+       "We have a lot of time.",
+       "Имаме многу време."
+      ],
+      [
+       "I don't have much money.",
+       "Немам многу пари."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Во обична реченица во разговор се вели *a lot of*; *much* и *many* почесто се користат во прашање и одрекување."
+    },
+    {
+     "t": "text",
+     "s": "Малото *a* го менува значењето: со *a* нешто има, без *a* е премалку."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "Имам малку време. (нешто сепак има)"
+      ],
+      [
+       "I have little time.",
+       "Имам премалку време."
+      ],
+      [
+       "A few people came.",
+       "Дојдоа неколку луѓе."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Во разговор за „премалку“ почесто се вели *very little* или *not much*: *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "Малку луѓе го знаат тоа."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Некој, нешто, никој",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "некој, нешто, некаде"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "некој, нешто, некаде; никој, ништо, никаде",
+       "во прашање и по *not*"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "никој, ништо, никаде"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "сите, сѐ, секаде"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "Некој е на вратата."
+      ],
+      [
+       "Everybody knows him.",
+       "Сите го познаваат."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*everybody* е „сите“, но глаголот е како по *he*: *everybody knows*. Наместо *-body* може и *-one*: *someone, everyone*; само *no one* се пишува одделно."
+    }
+   ]
+  },
+  {
+   "title": "Внимавај: едно одрекување",
+   "b": [
+    {
+     "t": "text",
+     "s": "На македонски има двојна негација: нема никого. На англиски е доволна една: или *not* или *nobody*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Тука нема никого."
+      ],
+      [
+       "I don't know anybody here.",
+       "Не познавам никого тука."
+      ],
+      [
+       "I saw nothing.",
+       "Ништо не видов."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Преведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Колку јаболка имаш?",
+       "How many apples do you have?"
+      ],
+      [
+       "Колку пари имаш?",
+       "How much money do you have?"
+      ],
+      [
+       "Купив неколку книги. (со *few*)",
+       "I bought a few books."
+      ],
+      [
+       "Тука има премалку вода. (со *little*)",
+       "There is little water here."
+      ],
+      [
+       "Тој ништо не рече. (со *did not*)",
+       "He did not say anything."
+      ],
+      [
+       "Дали има некој дома?",
+       "Is anybody at home?"
+      ],
+      [
+       "Сите работат. (сега)",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Се препорачува по лекција 21"
+}

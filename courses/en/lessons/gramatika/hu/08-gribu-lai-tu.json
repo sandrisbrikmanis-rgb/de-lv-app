@@ -1,0 +1,223 @@
+{
+ "id": "pageWantYouTo",
+ "title": "Azt akarom, hogy te…",
+ "subtitle": "I want you to come, let me go",
+ "intro": "Magyarul azt mondjuk: „azt akarom, hogy eljöjj”. Az angolban itt nincs „hogy”: *I want you to come* — szó szerint „akarlak téged jönni”.",
+ "sections": [
+  {
+   "title": "A lényeg",
+   "b": [
+    {
+     "t": "text",
+     "s": "A sorrend a következő: *want* + kit (*me, you, him, her, us, them* vagy név, például *Paul*) + *to* + alapalak."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want you to come.",
+       "Azt akarom, hogy eljöjj."
+      ],
+      [
+       "She wants me to help her.",
+       "Azt akarja, hogy segítsek neki."
+      ],
+      [
+       "We don't want him to know.",
+       "Nem akarjuk, hogy tudja."
+      ],
+      [
+       "Do you want me to wait?",
+       "Akarod, hogy várjak?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Udvariasabb az *I'd like you to…*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I'd like you to read this.",
+       "Szeretném, ha ezt elolvasnád."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "mondani; felszólítani"
+      ],
+      [
+       "ask",
+       "kérdezni; kérni"
+      ],
+      [
+       "let → *let* → *let*",
+       "hagyni, engedni"
+      ],
+      [
+       "make → *made* → *made*",
+       "kényszeríteni, rávenni; készíteni"
+      ],
+      [
+       "know",
+       "tudni"
+      ],
+      [
+       "wait",
+       "várni"
+      ],
+      [
+       "stay",
+       "maradni"
+      ],
+      [
+       "shop",
+       "üzlet, bolt"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kérés és felszólítás: *ask*, *tell*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ugyanígy használjuk az *ask* (megkérni) és a *tell* (felszólítani, azt mondani, hogy …) igét:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I asked him to close the door.",
+       "Megkértem, hogy csukja be az ajtót."
+      ],
+      [
+       "Mother told us to clean the room.",
+       "Anya azt mondta nekünk, hogy takarítsuk ki a szobát."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tagadásban a *not* a *to* előtt áll:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me not to wait.",
+       "Azt mondta nekem, hogy ne várjak."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*to* nélkül: *let* és *make*",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *let* (hagyni, engedni) és a *make* (kényszeríteni, rávenni) után alapalak áll *to* nélkül:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Let me go!",
+       "Engedj el!"
+      ],
+      [
+       "My parents let me stay.",
+       "A szüleim megengedték, hogy maradjak."
+      ],
+      [
+       "The teacher made us write it again.",
+       "A tanár még egyszer megíratta velünk."
+      ],
+      [
+       "Don't make me laugh!",
+       "Ne nevettess meg!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *Let's go!* jelentése „Menjünk!”. A *help* után állhat *to*, de el is maradhat: *He helped me carry the bag.*"
+    }
+   ]
+  },
+  {
+   "title": "A célt kifejező „hogy”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha azt mondod meg, miért csinálsz valamit te magad, elég a *to* és az alapalak:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I came to help you.",
+       "Azért jöttem, hogy segítsek neked."
+      ],
+      [
+       "He went to the shop to buy milk.",
+       "Elment a boltba, hogy tejet vegyen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Azt akarom, hogy dolgozz.",
+       "I want you to work."
+      ],
+      [
+       "Azt akarja, hogy várjunk. (férfi)",
+       "He wants us to wait."
+      ],
+      [
+       "Nem akarom, hogy ők ezt lássák.",
+       "I do not want them to see it."
+      ],
+      [
+       "Kérd meg, hogy jöjjön el! (nőt)",
+       "Ask her to come!"
+      ],
+      [
+       "Azt mondta nekem, hogy ne menjek. (nő; *tell* igével)",
+       "She told me not to go."
+      ],
+      [
+       "Hagyd beszélni! (férfit)",
+       "Let him speak!"
+      ],
+      [
+       "Azért jöttem, hogy egyek.",
+       "I came to eat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A „Múlt idő” oldal után ajánlott"
+}

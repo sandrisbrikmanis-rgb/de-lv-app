@@ -1,0 +1,258 @@
+{
+ "id": "pagePassive",
+ "title": "Mis on ehitatud, mida tehakse",
+ "subtitle": "it is made, it was built, I was told",
+ "intro": "Mõnikord ei ole tähtis või teada, kes midagi teeb: maja ehitati, uks tuleb sulgeda. Inglise keeles on siis vaja sõna *be* ja kolmandat vormi.",
+ "sections": [
+  {
+   "title": "Kuidas seda moodustada",
+   "b": [
+    {
+     "t": "text",
+     "s": "Aega näitab *be*, aga kolmas vorm ei muutu."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is made*",
+       "tehakse, valmistatakse",
+       "tavaliselt"
+      ],
+      [
+       "*is being repaired*",
+       "(praegu) parandatakse",
+       "just praegu"
+      ],
+      [
+       "*was built*",
+       "ehitati",
+       "minevikus"
+      ],
+      [
+       "*has been sold*",
+       "on müüdud",
+       "on juba tehtud"
+      ],
+      [
+       "*will be opened*",
+       "avatakse",
+       "tulevikus"
+      ],
+      [
+       "*must be closed*",
+       "tuleb sulgeda",
+       "on vaja"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paper is made from wood.",
+       "Paberit tehakse puidust."
+      ],
+      [
+       "This house was built in 1920.",
+       "See maja ehitati 1920. aastal."
+      ],
+      [
+       "The car has been sold.",
+       "Auto on müüdud."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "build → *built* → *built*",
+       "ehitama"
+      ],
+      [
+       "sell → *sold* → *sold*",
+       "müüma"
+      ],
+      [
+       "make → *made* → *made*",
+       "tegema, valmistama"
+      ],
+      [
+       "tell → *told* → *told*",
+       "ütlema"
+      ],
+      [
+       "steal → *stole* → *stolen*",
+       "varastama"
+      ],
+      [
+       "repair",
+       "parandama"
+      ],
+      [
+       "wait",
+       "ootama"
+      ],
+      [
+       "phone",
+       "telefon"
+      ],
+      [
+       "hair",
+       "juuksed"
+      ],
+      [
+       "English",
+       "inglise keel; inglise keeles"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Veel mõned ajad",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The bridge is being repaired.",
+       "Silda parandatakse praegu."
+      ],
+      [
+       "A new school will be opened here.",
+       "Siin avatakse uus kool."
+      ],
+      [
+       "The door must be closed.",
+       "Uks tuleb sulgeda."
+      ],
+      [
+       "When was this bridge built?",
+       "Millal see sild ehitati?"
+      ],
+      [
+       "English is not spoken here.",
+       "Siin ei räägita inglise keelt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kui siiski öeldakse, kes seda tegi, kasutatakse sõna *by*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book was written by a teacher.",
+       "Raamatu kirjutas üks õpetaja."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mulle öeldi, mulle anti",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eesti keeles öeldakse „mulle öeldi” ja ei nimetata, kes ütles. Inglise keeles on lause alus inimene, kellele öeldi või anti:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was told to wait.",
+       "Mulle öeldi, et ma ootaksin."
+      ],
+      [
+       "We were given two keys.",
+       "Meile anti kaks võtit."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kui midagi varastati, algab lause asjaga:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "His phone was stolen.",
+       "Tal varastati telefon ära."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keegi teine teeb selle minu eest",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui lased töö teha meistril, ütle *have* + asi + kolmas vorm:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had my hair cut.",
+       "Ma lasin juukseid lõigata. (käisin juuksuri juures)"
+      ],
+      [
+       "We are having the roof repaired.",
+       "Me laseme katust parandada. (seda teeb meister)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*I cut my hair* tähendaks, et lõikasid juukseid ise."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Maja on müüdud. (sõnaga *have*)",
+       "The house has been sold."
+      ],
+      [
+       "See raamat kirjutati Londonis.",
+       "This book was written in London."
+      ],
+      [
+       "Millal see maja ehitati?",
+       "When was this house built?"
+      ],
+      [
+       "Siin räägitakse inglise keelt.",
+       "English is spoken here."
+      ],
+      [
+       "Mulle öeldi, et ma tuleksin.",
+       "I was told to come."
+      ],
+      [
+       "Kirja kirjutas Anna. (sõnaga *by*)",
+       "The letter was written by Anna."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast lehte „Minevik”"
+}

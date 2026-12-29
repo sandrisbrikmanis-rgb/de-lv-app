@@ -1,0 +1,298 @@
+{
+ "id": "pageFalseFriends",
+ "title": "Lömska ord",
+ "subtitle": "actually, sympathetic, magazine",
+ "intro": "En del engelska ord ser bekanta ut men betyder något annat. Här är de som det är lätt att ta fel på.",
+ "sections": [
+  {
+   "title": "Ser bekanta ut",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*actually*",
+       "egentligen, faktiskt",
+       "inte ”aktuellt”"
+      ],
+      [
+       "*eventually*",
+       "till slut, så småningom",
+       "inte ”eventuellt”"
+      ],
+      [
+       "*sympathetic*",
+       "medkännande, förstående",
+       "inte ”sympatisk”"
+      ],
+      [
+       "*magazine*",
+       "tidskrift, veckotidning",
+       "som ”magasin” i betydelsen tidskrift"
+      ],
+      [
+       "*fabric*",
+       "tyg",
+       "inte ”fabrik”"
+      ],
+      [
+       "*novel*",
+       "roman",
+       "inte ”novell”"
+      ],
+      [
+       "*chef*",
+       "kock",
+       "inte ”chef”"
+      ],
+      [
+       "*gymnasium, gym*",
+       "gymnastiksal, gym",
+       "inte ”gymnasium”"
+      ],
+      [
+       "*physician*",
+       "läkare (främst i USA)",
+       "inte ”fysiker”"
+      ],
+      [
+       "*artist*",
+       "konstnär",
+       "oftast inte ”artist” (sångare och andra som uppträder)"
+      ],
+      [
+       "*accurate*",
+       "exakt, noggrann",
+       "inte ”ackurat” (just, precis)"
+      ],
+      [
+       "*pathetic*",
+       "ynklig, patetisk",
+       "ungefär som ”patetisk” i vardagligt tal"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Actually, I don't like tea.",
+       "Egentligen tycker jag inte om te."
+      ],
+      [
+       "We eventually found the house.",
+       "Till slut hittade vi huset."
+      ],
+      [
+       "She was very sympathetic when I was ill.",
+       "Hon var mycket förstående när jag var sjuk."
+      ],
+      [
+       "I read it in a magazine.",
+       "Jag läste det i en tidskrift."
+      ],
+      [
+       "This fabric is very soft.",
+       "Det här tyget är mycket mjukt."
+      ],
+      [
+       "The chef is making soup.",
+       "Kocken lagar soppa."
+      ],
+      [
+       "He is an artist; he paints pictures.",
+       "Han är konstnär, han målar tavlor."
+      ],
+      [
+       "She has lived here for a decade.",
+       "Hon har bott här i ett årtionde."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "find → *found*",
+       "hitta"
+      ],
+      [
+       "soft",
+       "mjuk"
+      ],
+      [
+       "paint",
+       "måla"
+      ],
+      [
+       "tired",
+       "trött"
+      ],
+      [
+       "need",
+       "behöva"
+      ],
+      [
+       "cake",
+       "kaka, tårta"
+      ],
+      [
+       "nice",
+       "trevlig, sympatisk"
+      ],
+      [
+       "decade",
+       "årtionde, decennium"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hur säger man det då?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "aktuell",
+       "*current, topical*"
+      ],
+      [
+       "eventuellt, möjligen",
+       "*possibly*"
+      ],
+      [
+       "sympatisk",
+       "*nice, likeable*"
+      ],
+      [
+       "affär, butik",
+       "*shop* (i USA också *store*)"
+      ],
+      [
+       "fabrik",
+       "*factory*"
+      ],
+      [
+       "novell",
+       "*short story*"
+      ],
+      [
+       "chef",
+       "*boss*"
+      ],
+      [
+       "gymnasium",
+       "*grammar school, secondary school*"
+      ],
+      [
+       "fysiker",
+       "*physicist*"
+      ],
+      [
+       "kostym",
+       "*suit*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in a factory.",
+       "Hon arbetar i en fabrik."
+      ],
+      [
+       "My boss is very nice.",
+       "Min chef är mycket trevlig."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Recept, kvitto, miljard",
+   "b": [
+    {
+     "t": "text",
+     "s": "”Recept” är två olika ord på engelska, och *receipt* (riSI:T) är inget av dem:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*recipe*",
+       "matrecept"
+      ],
+      [
+       "*prescription*",
+       "recept på medicin"
+      ],
+      [
+       "*receipt*",
+       "kvitto"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I need a recipe for this cake.",
+       "Jag behöver ett recept på den här kakan."
+      ],
+      [
+       "Can I have the receipt, please?",
+       "Kan jag få kvittot, tack?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Även tal kan lura dig: *billion* är en miljard, inte en biljon."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Egentligen är jag trött.",
+       "Actually, I am tired."
+      ],
+      [
+       "Min chef är sjuk.",
+       "My boss is ill."
+      ],
+      [
+       "Han arbetar i en fabrik.",
+       "He works in a factory."
+      ],
+      [
+       "Jag läser en roman. (nu)",
+       "I am reading a novel."
+      ],
+      [
+       "Hon är mycket trevlig. (med *nice*)",
+       "She is very nice."
+      ],
+      [
+       "Var är kvittot?",
+       "Where is the receipt?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 21"
+}

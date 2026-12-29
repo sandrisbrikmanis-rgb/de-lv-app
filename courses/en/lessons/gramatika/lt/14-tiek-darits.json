@@ -1,0 +1,258 @@
+{
+ "id": "pagePassive",
+ "title": "Kas pastatyta, kas daroma",
+ "subtitle": "it is made, it was built, I was told",
+ "intro": "Kartais nesvarbu arba nežinoma, kas ką nors daro: namas buvo pastatytas, durys turi būti uždarytos. Angliškai tada reikia *be* ir trečiosios formos.",
+ "sections": [
+  {
+   "title": "Kaip tai sudaroma",
+   "b": [
+    {
+     "t": "text",
+     "s": "Laiką rodo *be*, o trečioji forma nesikeičia."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is made*",
+       "yra gaminamas",
+       "paprastai"
+      ],
+      [
+       "*is being repaired*",
+       "(šiuo metu) yra taisomas",
+       "kaip tik dabar"
+      ],
+      [
+       "*was built*",
+       "buvo pastatytas",
+       "praeityje"
+      ],
+      [
+       "*has been sold*",
+       "yra parduotas",
+       "jau padaryta"
+      ],
+      [
+       "*will be opened*",
+       "bus atidarytas",
+       "ateityje"
+      ],
+      [
+       "*must be closed*",
+       "turi būti uždarytas",
+       "reikia"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paper is made from wood.",
+       "Popierius gaminamas iš medienos."
+      ],
+      [
+       "This house was built in 1920.",
+       "Šis namas buvo pastatytas 1920 metais."
+      ],
+      [
+       "The car has been sold.",
+       "Automobilis parduotas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "build → *built* → *built*",
+       "statyti"
+      ],
+      [
+       "sell → *sold* → *sold*",
+       "parduoti"
+      ],
+      [
+       "make → *made* → *made*",
+       "gaminti, daryti"
+      ],
+      [
+       "tell → *told* → *told*",
+       "pasakyti"
+      ],
+      [
+       "steal → *stole* → *stolen*",
+       "pavogti"
+      ],
+      [
+       "repair",
+       "taisyti"
+      ],
+      [
+       "wait",
+       "laukti"
+      ],
+      [
+       "phone",
+       "telefonas"
+      ],
+      [
+       "hair",
+       "plaukai"
+      ],
+      [
+       "English",
+       "anglų kalba; angliškai"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dar keli laikai",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The bridge is being repaired.",
+       "Tiltas šiuo metu taisomas."
+      ],
+      [
+       "A new school will be opened here.",
+       "Čia bus atidaryta nauja mokykla."
+      ],
+      [
+       "The door must be closed.",
+       "Durys turi būti uždarytos."
+      ],
+      [
+       "When was this bridge built?",
+       "Kada buvo pastatytas šis tiltas?"
+      ],
+      [
+       "English is not spoken here.",
+       "Čia angliškai nekalbama."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jei vis dėlto pasakoma, kas tai padarė, vartojama *by*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book was written by a teacher.",
+       "Knygą parašė mokytojas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Man pasakė, man davė",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lietuviškai sakome „man pasakė“, ir nenurodoma, kas. Angliškai sakinys pradedamas žmogumi, kuriam pasakė arba davė:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was told to wait.",
+       "Man liepė palaukti."
+      ],
+      [
+       "We were given two keys.",
+       "Mums davė du raktus."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jei ką nors pavogė, sakinys pradedamas daiktu:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "His phone was stolen.",
+       "Jam pavogė telefoną."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tai man padaro kitas",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei darbą tau atlieka meistras, sakyk *have* + daiktas + trečioji forma:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had my hair cut.",
+       "Man nukirpo plaukus. (buvau pas kirpėją)"
+      ],
+      [
+       "We are having the roof repaired.",
+       "Mums taiso stogą. (tai daro meistras)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*I cut my hair* reikštų, kad plaukus nusikirpai pats."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Namas parduotas. (su *have*)",
+       "The house has been sold."
+      ],
+      [
+       "Ši knyga buvo parašyta Londone.",
+       "This book was written in London."
+      ],
+      [
+       "Kada buvo pastatytas šis namas?",
+       "When was this house built?"
+      ],
+      [
+       "Čia kalbama angliškai.",
+       "English is spoken here."
+      ],
+      [
+       "Man liepė ateiti.",
+       "I was told to come."
+      ],
+      [
+       "Laišką parašė Anna. (su *by*)",
+       "The letter was written by Anna."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po puslapio „Būtasis laikas“"
+}

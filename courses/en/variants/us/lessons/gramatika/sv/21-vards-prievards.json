@@ -1,0 +1,271 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Verb med preposition",
+ "subtitle": "wait for, listen to, afraid of",
+ "intro": "Många verb har en egen preposition, och den är ofta en annan än på svenska. Lär dig dem tillsammans som ett enda uttryck.",
+ "sections": [
+  {
+   "title": "De vanligaste verben",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*wait for*",
+       "vänta (på)"
+      ],
+      [
+       "*listen to*",
+       "lyssna (på)"
+      ],
+      [
+       "*look at*",
+       "titta (på)"
+      ],
+      [
+       "*look for*",
+       "leta (efter)"
+      ],
+      [
+       "*look after*",
+       "ta hand (om), passa"
+      ],
+      [
+       "*ask for*",
+       "be (om)"
+      ],
+      [
+       "*talk to, talk about*",
+       "tala (med), tala (om)"
+      ],
+      [
+       "*think about*",
+       "tänka (på)"
+      ],
+      [
+       "*laugh at*",
+       "skratta (åt)"
+      ],
+      [
+       "*pay for*",
+       "betala (för)"
+      ],
+      [
+       "*depend on*",
+       "bero (på)"
+      ],
+      [
+       "*belong to*",
+       "tillhöra"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We are waiting for the bus.",
+       "Vi väntar på bussen."
+      ],
+      [
+       "Listen to me!",
+       "Lyssna på mig!"
+      ],
+      [
+       "I am looking for my key.",
+       "Jag letar efter min nyckel."
+      ],
+      [
+       "Can you look after the children?",
+       "Kan du passa barnen?"
+      ],
+      [
+       "It depends on the weather.",
+       "Det beror på vädret."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "bus",
+       "buss"
+      ],
+      [
+       "weather",
+       "väder"
+      ],
+      [
+       "music",
+       "musik"
+      ],
+      [
+       "radio",
+       "radio"
+      ],
+      [
+       "marry → *married*",
+       "gifta sig (med)"
+      ],
+      [
+       "doctor",
+       "läkare"
+      ],
+      [
+       "phone",
+       "telefon"
+      ],
+      [
+       "pay → *paid*",
+       "betala"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Adjektiv",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*afraid of*",
+       "rädd (för)"
+      ],
+      [
+       "*interested in*",
+       "intresserad (av)"
+      ],
+      [
+       "*good at*",
+       "bra, duktig (på)"
+      ],
+      [
+       "*proud of*",
+       "stolt (över)"
+      ],
+      [
+       "*angry with*",
+       "arg (på)"
+      ],
+      [
+       "*married to*",
+       "gift (med)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am afraid of wolves.",
+       "Jag är rädd för vargar."
+      ],
+      [
+       "Are you interested in music?",
+       "Är du intresserad av musik?"
+      ],
+      [
+       "She is angry with me.",
+       "Hon är arg på mig."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "I frågor står prepositionen kvar i slutet",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What are you waiting for?",
+       "Vad väntar du på?"
+      ],
+      [
+       "Who are you talking to?",
+       "Vem pratar du med?"
+      ],
+      [
+       "What does it depend on?",
+       "Vad beror det på?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se upp: ingen preposition här",
+   "b": [
+    {
+     "t": "text",
+     "s": "Här har engelskan ingen preposition, fast svenskan ofta har en: *answer* (svara på), *marry* (gifta sig med), *phone* (ringa till någon), *enter* (gå in i något)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Answer the question!",
+       "Svara på frågan!"
+      ],
+      [
+       "She married a doctor.",
+       "Hon gifte sig med en läkare."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om ankomst säger man *arrive at the station, arrive in London*, inte *arrive to*. Men *go* och *come* har *to*; undantag är *go home, come home*."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jag väntar på Anna.",
+       "I am waiting for Anna."
+      ],
+      [
+       "Vad letar du efter?",
+       "What are you looking for?"
+      ],
+      [
+       "Titta på mig!",
+       "Look at me!"
+      ],
+      [
+       "Han lyssnar på radio. (nu)",
+       "He is listening to the radio."
+      ],
+      [
+       "Hon är rädd för hundar.",
+       "She is afraid of dogs."
+      ],
+      [
+       "Det här huset tillhör Paul.",
+       "This house belongs to Paul."
+      ],
+      [
+       "De skrattar åt oss. (nu)",
+       "They are laughing at us."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 21"
+}

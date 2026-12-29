@@ -1,0 +1,316 @@
+{
+ "id": "pageTime",
+ "title": "Pulkstenis, dienas un datumi",
+ "subtitle": "at six, on Monday, in May, half past six",
+ "intro": "Šeit iemācīsies pateikt, cik ir pulkstenis un kad kaut kas notiek: *at*, *on* vai *in*.",
+ "sections": [
+  {
+   "title": "Cik ir pulkstenis?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What time is it?",
+       "Cik ir pulkstenis?"
+      ],
+      [
+       "It is six o'clock.",
+       "Ir seši."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ten past six",
+       "desmit pāri sešiem"
+      ],
+      [
+       "a quarter past six",
+       "ceturksnis pāri sešiem"
+      ],
+      [
+       "half past six",
+       "pusseptiņi",
+       "burtiski: puse pēc sešiem"
+      ],
+      [
+       "twenty to seven",
+       "bez divdesmit septiņi"
+      ],
+      [
+       "a quarter to seven",
+       "bez ceturkšņa septiņi"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Uzmanies ar pusi: latviski „pusseptiņi” skatās uz septiņiem, bet angliski — uz sešiem: *half past six*. Britu sarunvalodā saka arī īsi *half six*, un tas nozīmē to pašu. Amerikā *past* vietā bieži saka *after*: *ten after six*."
+    },
+    {
+     "t": "text",
+     "s": "*o'clock* saka tikai pilnai stundai. *am* ir no pusnakts līdz dienas vidum, *pm* — no dienas vidus līdz pusnaktij: *7 am*, *7 pm*."
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "Monday, Tuesday",
+       "pirmdiena, otrdiena"
+      ],
+      [
+       "Wednesday, Thursday",
+       "trešdiena, ceturtdiena"
+      ],
+      [
+       "Friday, Saturday, Sunday",
+       "piektdiena, sestdiena, svētdiena"
+      ],
+      [
+       "January, February, March",
+       "janvāris, februāris, marts"
+      ],
+      [
+       "April, May, June",
+       "aprīlis, maijs, jūnijs"
+      ],
+      [
+       "July, August, September",
+       "jūlijs, augusts, septembris"
+      ],
+      [
+       "October, November, December",
+       "oktobris, novembris, decembris"
+      ],
+      [
+       "leave",
+       "atiet, aiziet"
+      ],
+      [
+       "get up",
+       "celties"
+      ],
+      [
+       "I was born",
+       "es esmu dzimis"
+      ],
+      [
+       "birthday",
+       "dzimšanas diena"
+      ],
+      [
+       "date",
+       "datums"
+      ],
+      [
+       "train",
+       "vilciens"
+      ],
+      [
+       "store",
+       "veikals"
+      ],
+      [
+       "wait",
+       "gaidīt"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*at*, *on* vai *in*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*at* + pulkstenis",
+       "*at six, at night, at the weekend*",
+       "sešos, naktī, nedēļas nogalē (Amerikā: *on the weekend*)"
+      ],
+      [
+       "*on* + diena vai datums",
+       "*on Monday, on May 3, on my birthday*",
+       "pirmdien, 3. maijā, manā dzimšanas dienā"
+      ],
+      [
+       "*in* + mēnesis, gadalaiks, gads",
+       "*in May, in summer, in 2026*",
+       "maijā, vasarā, 2026. gadā"
+      ],
+      [
+       "*in* + dienas daļa",
+       "*in the morning, in the evening*",
+       "no rīta, vakarā"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store opens at nine.",
+       "Veikals atveras deviņos."
+      ],
+      [
+       "We don't work on Sundays.",
+       "Svētdienās mēs nestrādājam."
+      ],
+      [
+       "I was born in May.",
+       "Es esmu dzimis maijā."
+      ],
+      [
+       "I drink tea in the morning.",
+       "No rīta es dzeru tēju."
+      ],
+      [
+       "He works at night.",
+       "Viņš strādā naktī."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pirms *this, next, last* un *every* neviens no šiem vārdiņiem nav vajadzīgs:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am working this evening.",
+       "Šovakar es strādāju."
+      ],
+      [
+       "She comes every Monday.",
+       "Viņa nāk katru pirmdienu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Datums",
+   "b": [
+    {
+     "t": "text",
+     "s": "Raksta *3 May*, bet saka *the third of May*. Amerikā raksta *May 3*. Gadu parasti dala uz pusēm: *1998* — *nineteen ninety-eight*, *2026* — *twenty twenty-six*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What's the date today?",
+       "Kāds šodien datums?"
+      ],
+      [
+       "It is the third of May.",
+       "Ir trešais maijs."
+      ],
+      [
+       "My birthday is on the tenth of June.",
+       "Mana dzimšanas diena ir desmitajā jūnijā."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Uzmanies ar cipariem: *03/04/2026* Lielbritānijā ir 3. aprīlis, bet Amerikā 4. marts."
+    }
+   ]
+  },
+  {
+   "title": "No cikiem līdz cikiem?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "from nine to five",
+       "no deviņiem līdz pieciem"
+      ],
+      [
+       "until six",
+       "līdz sešiem",
+       "visu laiku līdz tam brīdim"
+      ],
+      [
+       "by six",
+       "līdz sešiem",
+       "ne vēlāk kā sešos"
+      ],
+      [
+       "in ten minutes",
+       "pēc desmit minūtēm"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store is open until six.",
+       "Veikals ir atvērts līdz sešiem."
+      ],
+      [
+       "Come back by six!",
+       "Atnāc atpakaļ līdz sešiem! (ne vēlāk)"
+      ],
+      [
+       "The bus leaves in ten minutes.",
+       "Autobuss atiet pēc desmit minūtēm."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vilciens atiet pusastoņos.",
+       "The train leaves at half past seven."
+      ],
+      [
+       "Ir bez desmit pieci.",
+       "It is ten to five."
+      ],
+      [
+       "Cikos tu celies?",
+       "What time do you get up?"
+      ],
+      [
+       "Viņš atnāca pirmdien.",
+       "He came on Monday."
+      ],
+      [
+       "Vasarā ir silti.",
+       "It is warm in summer."
+      ],
+      [
+       "Mērija ir dzimusi aprīlī.",
+       "Mary was born in April."
+      ],
+      [
+       "Pagaidi līdz astoņiem!",
+       "Wait until eight!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 21. nodarbības"
+}

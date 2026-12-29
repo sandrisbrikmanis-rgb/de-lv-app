@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "Apo jo? Edhe unë!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "Në shqip mjaftojnë “apo jo?” dhe “edhe unë”. Në anglisht në të dyja rastet përsëritet fjala ndihmëse e fjalisë së parë.",
+ "sections": [
+  {
+   "title": "Cila fjalë përsëritet?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "e njëjta fjalë"
+      ],
+      [
+       "*have* me trajtën e tretë: *you have eaten*",
+       "*have* ose *has*"
+      ],
+      [
+       "e tashmja e thjeshtë: *you live, you have a car*",
+       "*do* ose *does*"
+      ],
+      [
+       "e shkuara e thjeshtë: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Sot është ftohtë, apo jo?"
+      ],
+      [
+       "You live here, don't you?",
+       "Ti jeton këtu, apo jo?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "Pauli shkoi në shtëpi, apo jo?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "i lodhur"
+      ],
+      [
+       "hungry",
+       "i uritur"
+      ],
+      [
+       "tomorrow",
+       "nesër"
+      ],
+      [
+       "know",
+       "di"
+      ],
+      [
+       "think",
+       "mendoj"
+      ],
+      [
+       "hope",
+       "shpresoj"
+      ],
+      [
+       "swim",
+       "notoj"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Apo jo?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kur fjalia është pa mohim, në fund ka mohim. Kur në fjali ka mohim, në fund nuk ka."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Ajo di të notojë, apo jo?"
+      ],
+      [
+       "You aren't ill, are you?",
+       "Ti nuk je i sëmurë, apo jo?"
+      ],
+      [
+       "They haven't come, have they?",
+       "Ata nuk kanë ardhur, apo jo?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në fund është gjithmonë një përemër (*he, she, it* …), jo emri *Paul*. Pas *I am* thuhet *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Kur zëri në fund ulet, ti pret vetëm miratim; kur ngrihet, ti pyet vërtet."
+    }
+   ]
+  },
+  {
+   "title": "Edhe unë, as unë",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Edhe unë.",
+       "përgjigje për një fjali pa mohim"
+      ],
+      [
+       "*Neither … I.*",
+       "As unë.",
+       "përgjigje për një mohim"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Jam i lodhur. – Edhe unë."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Më pëlqen çaji. – Edhe mua."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "Nuk më pëlqen supa. – As mua."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "Mary shkoi në shtëpi, dhe Pauli gjithashtu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Më thjesht, në bisedë mund të thuhet *Me too* (edhe unë) dhe *Me neither* (as unë)."
+    }
+   ]
+  },
+  {
+   "title": "Përgjigjet e shkurtra",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "A ke ngrënë? – Po."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "A do të vijë ai? – Jo."
+      ],
+      [
+       "Is he ill? – I think so.",
+       "A është ai i sëmurë? – Besoj se po."
+      ],
+      [
+       "Is he ill? – I don't think so.",
+       "A është ai i sëmurë? – Besoj se jo."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "A po bie shi? – Shpresoj se jo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ti je i lodhur, apo jo?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Ajo punon këtu, apo jo?",
+       "She works here, doesn't she?"
+      ],
+      [
+       "Ata erdhën, apo jo?",
+       "They came, didn't they?"
+      ],
+      [
+       "Ti nuk mund të vish, apo jo?",
+       "You can't come, can you?"
+      ],
+      [
+       "Jam i uritur. – Edhe unë. (me *so*)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "Nuk e di. – As unë. (me *neither*)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "A do të vijë ai? – Besoj se po.",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas faqeve “E shkuara” dhe “E ardhmja”"
+}

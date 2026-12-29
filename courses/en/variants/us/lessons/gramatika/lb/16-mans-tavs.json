@@ -1,0 +1,237 @@
+{
+ "id": "pagePossessive",
+ "title": "Mäin, däin, wiem säin?",
+ "subtitle": "mine, yours, whose",
+ "intro": "*my, your, his* kenns du schonn: Si sti virum Substantiv. Hei sinn d’Formen, déi eleng stinn: Dëst Buch ass mäint — *mine*.",
+ "sections": [
+  {
+   "title": "*my* oder *mine*?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "mat Substantiv",
+      "ouni Substantiv"
+     ],
+     "rows": [
+      [
+       "*my* book",
+       "*mine*"
+      ],
+      [
+       "*your* book",
+       "*yours*"
+      ],
+      [
+       "*his* book",
+       "*his*"
+      ],
+      [
+       "*her* book",
+       "*hers*"
+      ],
+      [
+       "*our* book",
+       "*ours*"
+      ],
+      [
+       "*their* book",
+       "*theirs*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This book is mine.",
+       "Dëst Buch ass mäint."
+      ],
+      [
+       "Is this key yours?",
+       "Ass dëse Schlëssel däin?"
+      ],
+      [
+       "Our house is old, but theirs is new.",
+       "Eist Haus ass al, awer hiert ass nei."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„E Frënd vu mir“ ass op Englesch *a friend of mine*, net *of me*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A friend of mine lives here.",
+       "Hei wunnt e Frënd vu mir."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "own",
+       "eegen"
+      ],
+      [
+       "end",
+       "d’Enn"
+      ],
+      [
+       "wash",
+       "wäschen"
+      ],
+      [
+       "sell → *sold*",
+       "verkafen"
+      ],
+      [
+       "food",
+       "d’Iessen, d’Fudder"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wiem säin? Wiem gehéiert et?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Whose bag is this?",
+       "Wiem seng Posch ass dat?"
+      ],
+      [
+       "Whose are these shoes?",
+       "Wiem gehéieren dës Schong?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Verwiessel net: *whose* ass „wiem säin, wiem hiren“, awer *who's* ass déi kuerz Form vun *who is* oder *who has*. Et schwätzt ee béides d’selwecht aus: (huus)."
+    }
+   ]
+  },
+  {
+   "title": "„Säin“ an „hiren“ op Englesch",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wéi op Lëtzebuergesch riicht sech d’Wuert no deem, deem eppes gehéiert: *his* — säin, *her* — hiren. Et ännert sech awer net nom Substantiv. Bei Kierperdeeler a Kleeder steet op Englesch *my, his, her* …, net *the*: *my hands*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He loves his son.",
+       "Hien huet säi Jong gär."
+      ],
+      [
+       "I am washing my hands.",
+       "Ech wäsche mir d’Hänn."
+      ],
+      [
+       "I have my own room.",
+       "Ech hu mäin eegent Zëmmer."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*Paul's* oder *of*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bei Mënschen an Déiere kënnt *'s* drun. Bei engem Plural, dee schonn op *-s* ophält, kënnt nëmmen den Apostroph drun: *my brother's car* — vun engem Brudder, *my brothers' car* — vu méi Bridder. Awer: *the children's room* — d’Zëmmer vun de Kanner."
+    },
+    {
+     "t": "text",
+     "s": "Bei Saachen a Plaze seet een dacks *of*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We live at the end of the street.",
+       "Mir wunnen um Enn vun der Strooss."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst: *its* an *it's*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*its* ouni Apostroph ass „säin, seng, hiren, hir“, awer *it's* ass déi kuerz Form vun *it is* oder *it has*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The dog is eating its food.",
+       "Den Hond frësst säi Fudder."
+      ],
+      [
+       "It's a big dog.",
+       "Et ass e groussen Hond."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dës Posch ass meng.",
+       "This bag is mine."
+      ],
+      [
+       "Wiem säi Schlëssel ass dat?",
+       "Whose key is this?"
+      ],
+      [
+       "Ass dësen Hond däin?",
+       "Is this dog yours?"
+      ],
+      [
+       "Et ass net hiert Buch, et ass mäint. (vun enger Fra)",
+       "It is not her book; it is mine."
+      ],
+      [
+       "Si hunn hiert Haus verkaaft. (méi Leit)",
+       "They sold their house."
+      ],
+      [
+       "De Paul ass e Frënd vu mir.",
+       "Paul is a friend of mine."
+      ],
+      [
+       "Si huet hiren eegenen Auto.",
+       "She has her own car."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Lektioun 21"
+}

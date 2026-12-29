@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Margir, fáir, einhver, enginn",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Fyrst þarf að vita hvort hægt er að telja hlutinn: *one apple, two apples*. Vatn og peningar eru ekki talin þannig í ensku og því eru orðin önnur.",
+ "sections": [
+  {
+   "title": "Það sem ekki er hægt að telja",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sum orð hafa enga fleirtölu í ensku og fá ekki *a* á undan sér: *water, bread, money, time*, líka *information, advice, news, furniture, homework*. Í íslensku eru sum þeirra í fleirtölu: peningar, upplýsingar, fréttir, húsgögn."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "Þessar upplýsingar eru mikilvægar."
+      ],
+      [
+       "The news is good.",
+       "Fréttirnar eru góðar."
+      ],
+      [
+       "I need some advice.",
+       "Mig vantar ráð."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ef átt er við eitt er sagt *a piece of advice* — eitt ráð."
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "peningar"
+      ],
+      [
+       "advice",
+       "ráð"
+      ],
+      [
+       "news",
+       "frétt, fréttir"
+      ],
+      [
+       "furniture",
+       "húsgögn"
+      ],
+      [
+       "important",
+       "mikilvægur"
+      ],
+      [
+       "need",
+       "þurfa"
+      ],
+      [
+       "cost",
+       "kosta"
+      ],
+      [
+       "know → *knew*",
+       "vita, þekkja"
+      ],
+      [
+       "buy → *bought*",
+       "kaupa"
+      ],
+      [
+       "at the door",
+       "við dyrnar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mikið og lítið",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "hve margir? hve mikið?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "margir, mikið",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "nokkrir, dálítið",
+       "a few",
+       "a little"
+      ],
+      [
+       "fáir, lítið",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Hvað átt þú margar bækur?"
+      ],
+      [
+       "How much does it cost?",
+       "Hvað kostar þetta mikið?"
+      ],
+      [
+       "We have a lot of time.",
+       "Við höfum mikinn tíma."
+      ],
+      [
+       "I don't have much money.",
+       "Ég á ekki mikla peninga."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í venjulegri setningu er sagt *a lot of* í samtali; *much* og *many* eru algengari í spurningu og neitun."
+    },
+    {
+     "t": "text",
+     "s": "Litla orðið *a* breytir merkingunni: með *a* er eitthvað til, án *a* er of lítið af því."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "Ég hef dálítinn tíma."
+      ],
+      [
+       "I have little time.",
+       "Ég hef lítinn tíma."
+      ],
+      [
+       "A few people came.",
+       "Nokkrir komu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í samtali er „lítið“ oftar *very little* eða *not much*: *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "Fáir vita það."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Einhver, eitthvað, enginn",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "einhver, eitthvað, einhvers staðar"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "einhver, eitthvað, einhvers staðar; neinn, neitt, neins staðar",
+       "í spurningu og á eftir *not*"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "enginn, ekkert, hvergi"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "allir, allt, alls staðar"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "Einhver er við dyrnar."
+      ],
+      [
+       "Everybody knows him.",
+       "Allir þekkja hann."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*everybody* er „allir“ en sögnin er eins og á eftir *he*: *everybody knows*. Í stað *-body* gengur líka *-one*: *someone, everyone*; aðeins *no one* er skrifað í tvennu lagi."
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu: ein neitun",
+   "b": [
+    {
+     "t": "text",
+     "s": "Í ensku nægir ein neitun, eins og í íslensku („ekki neinn“ eða „enginn“): annaðhvort *not* eða *nobody*, ekki bæði í einu."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Hér er enginn."
+      ],
+      [
+       "I don't know anybody here.",
+       "Ég þekki engan hér."
+      ],
+      [
+       "I saw nothing.",
+       "Ég sá ekkert."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hvað átt þú mörg epli?",
+       "How many apples do you have?"
+      ],
+      [
+       "Hvað átt þú mikla peninga?",
+       "How much money do you have?"
+      ],
+      [
+       "Ég keypti nokkrar bækur. (með *few*)",
+       "I bought a few books."
+      ],
+      [
+       "Það er lítið vatn hér. (með *little*)",
+       "There is little water here."
+      ],
+      [
+       "Hann sagði ekki neitt. (með *did not*)",
+       "He did not say anything."
+      ],
+      [
+       "Er einhver heima?",
+       "Is anybody at home?"
+      ],
+      [
+       "Allir eru að vinna.",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 21. kennslustund"
+}

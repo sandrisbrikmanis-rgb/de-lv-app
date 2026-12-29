@@ -1,0 +1,266 @@
+{
+ "id": "pageCouldWould",
+ "title": "Es varētu, es gribētu",
+ "subtitle": "could, would, might",
+ "intro": "Trīs mazi vārdi ļauj runāt pieklājīgi un piesardzīgi: *could* (varētu), *would* (gribētu, darītu) un *might* (varbūt).",
+ "sections": [
+  {
+   "title": "Trīs vārdi, viena forma",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*could* (kud)",
+       "varēju, pratu; varētu"
+      ],
+      [
+       "*would* (wud)",
+       "-tu: nāktu, darītu"
+      ],
+      [
+       "*might* (mait)",
+       "varbūt"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Aiz tiem ir pamatforma bez *to*, un forma ir viena visām personām. Jautājumā tie nostājas priekšā, noliegumā pieliek *not*; *do* nevajag."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could you help me, please?",
+       "Vai jūs varētu man palīdzēt?"
+      ],
+      [
+       "What would you do?",
+       "Ko tu darītu?"
+      ],
+      [
+       "It might rain.",
+       "Varbūt līs."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "would like",
+       "gribētu"
+      ],
+      [
+       "a cup of tea",
+       "tase tējas"
+      ],
+      [
+       "coffee",
+       "kafija"
+      ],
+      [
+       "the movies",
+       "kino"
+      ],
+      [
+       "be able to",
+       "spēt, varēt"
+      ],
+      [
+       "use",
+       "lietot, izmantot"
+      ],
+      [
+       "maybe",
+       "varbūt"
+      ],
+      [
+       "swim",
+       "peldēt"
+      ],
+      [
+       "find",
+       "atrast"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*could* — varēju un varētu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pagātnē *could* nozīmē „pratu” vai „varēju”:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I could swim when I was five.",
+       "Es pratu peldēt, kad man bija pieci gadi."
+      ],
+      [
+       "She couldn't open the door.",
+       "Viņa nevarēja atvērt durvis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja kaut kas vienu reizi izdevās, parasti saka *was able to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We were able to open the window.",
+       "Mums izdevās atvērt logu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Lūgumā un priekšlikumā *could* nozīmē „varētu”. Tas skan pieklājīgāk nekā *can*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could I use your phone?",
+       "Vai es varētu izmantot jūsu telefonu?"
+      ],
+      [
+       "We could go to the movies.",
+       "Mēs varētu aiziet uz kino."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*would* — gribētu, darītu",
+   "b": [
+    {
+     "t": "text",
+     "s": "*I would like* ir pieklājīgs „es gribētu”. Sarunā saka *I'd like*. *I want* skan daudz tiešāk."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I would like a cup of tea.",
+       "Es gribētu tasi tējas."
+      ],
+      [
+       "I would like to go home.",
+       "Es gribētu iet mājās."
+      ],
+      [
+       "Would you like some soup?",
+       "Vai jūs gribētu zupu?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nejauc: *I like* stāsta, kas vispār patīk, *I'd like* — ko gribi tagad."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like tea.",
+       "Man garšo tēja."
+      ],
+      [
+       "I'd like tea, please.",
+       "Es gribētu tēju, lūdzu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*might* un *may* — varbūt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Abi te nozīmē gandrīz to pašu: tas ir iespējams, bet nav droši."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He might not come.",
+       "Viņš varbūt nenāks."
+      ],
+      [
+       "She may be at home.",
+       "Viņa varbūt ir mājās."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*may be* raksta divos vārdos, ja tas ir darbības vārds. *maybe* vienā vārdā ir „varbūt” un visbiežāk stāv teikuma sākumā:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Maybe she is at home.",
+       "Varbūt viņa ir mājās."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Es gribētu tasi kafijas.",
+       "I would like a cup of coffee."
+      ],
+      [
+       "Vai tu gribētu maizi?",
+       "Would you like some bread?"
+      ],
+      [
+       "Vai jūs varētu aizvērt logu?",
+       "Could you close the window?"
+      ],
+      [
+       "Mēs varētu palikt mājās.",
+       "We could stay at home."
+      ],
+      [
+       "Es pratu lasīt, kad man bija pieci gadi.",
+       "I could read when I was five."
+      ],
+      [
+       "Es nevarēju atrast atslēgu.",
+       "I could not find the key."
+      ],
+      [
+       "Viņa varbūt ir slima. (ar *might*)",
+       "She might be sick."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 21. nodarbības"
+}

@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "Hve lengi?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "Í íslensku er sagt „ég hef búið hér í tíu ár“. Í ensku þarf líka *have*, því að átt er við tímann frá því áður og fram til þessa.",
+ "sections": [
+  {
+   "title": "Frá liðnum tíma til dagsins í dag",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef eitthvað hófst fyrr og stendur enn yfir er sagt *have* eða *has* og þriðja myndin."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "Við höfum búið í þessu húsi í fimm ár."
+      ],
+      [
+       "I have known Paul since January.",
+       "Ég hef þekkt Paul síðan í janúar."
+      ],
+      [
+       "She has been ill since Monday.",
+       "Hún hefur verið veik síðan á mánudaginn."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í þessari merkingu er ekki hægt að segja *I live here for five years*."
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "hve lengi"
+      ],
+      [
+       "for",
+       "í (svona lengi)"
+      ],
+      [
+       "since",
+       "síðan, frá"
+      ],
+      [
+       "week",
+       "vika"
+      ],
+      [
+       "May",
+       "maí"
+      ],
+      [
+       "wait",
+       "bíða"
+      ],
+      [
+       "know → *knew* → *known*",
+       "vita, þekkja"
+      ],
+      [
+       "all day",
+       "allan daginn"
+      ],
+      [
+       "hour",
+       "klukkutími"
+      ],
+      [
+       "shop",
+       "búð"
+      ],
+      [
+       "learn English",
+       "læra ensku"
+      ],
+      [
+       "for a long time",
+       "lengi, í langan tíma"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* eða *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + hve lengi",
+       "*for two hours* — í tvo tíma",
+       "klukkutímar, dagar, ár"
+      ],
+      [
+       "*since* + frá hvaða stund",
+       "*since Monday* — síðan á mánudaginn",
+       "dagur, mánuður, ár, atburður"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop has been closed for a week.",
+       "Búðin hefur verið lokuð í viku."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Ég hef átt þessa tösku síðan í fyrra."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "Hann hefur haft gaman af tónlist síðan hann var barn."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — eitthvað sem stendur yfir",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef þú vilt leggja áherslu á að eitthvað standi yfir allan tímann eða því sé nýlokið skaltu segja *have been* eða *has been* og sögn með *-ing*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "Hvað ert þú búinn að bíða lengi?"
+      ],
+      [
+       "It has been raining all day.",
+       "Það hefur rignt í allan dag."
+      ],
+      [
+       "We have been learning English since January.",
+       "Við höfum verið að læra ensku síðan í janúar."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "Þú ert óhreinn á höndunum. Varst þú að grafa í moldinni?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Með *be, know, like* og með *have* í merkingunni „eiga“ er þessi mynd yfirleitt ekki notuð: *I have known him for years.* Með *live* og *work* ganga báðar myndirnar."
+    }
+   ]
+  },
+  {
+   "title": "Stendur það enn yfir?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*for* er líka notað í venjulegri þátíð. Þá er öllu lokið:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Ég bjó í London í tvö ár. (ekki lengur)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "Ég hef búið í London í tvö ár. (og bý þar enn)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* og *this week* er ekki enn lokið og því er oft notað *have* með þeim:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "Ég hef skrifað þrjú bréf í dag."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hvað hefur þú búið hér lengi? (án *-ing*)",
+       "How long have you lived here?"
+      ],
+      [
+       "Paul hefur verið veikur síðan á þriðjudaginn.",
+       "Paul has been ill since Tuesday."
+      ],
+      [
+       "Ég hef þekkt hann í fimm ár.",
+       "I have known him for five years."
+      ],
+      [
+       "Ég er búinn að bíða í tvo tíma. (með *-ing*)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Það hefur rignt í þrjá tíma. (með *-ing*)",
+       "It has been raining for three hours."
+      ],
+      [
+       "Við höfum átt þennan hund síðan í maí.",
+       "We have had this dog since May."
+      ],
+      [
+       "Hún vann í London í tvö ár. (ekki lengur)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir síðunni „Þátíð“"
+}

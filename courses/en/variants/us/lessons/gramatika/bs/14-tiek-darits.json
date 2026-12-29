@@ -1,0 +1,258 @@
+{
+ "id": "pagePassive",
+ "title": "Šta je izgrađeno, šta se radi",
+ "subtitle": "it is made, it was built, I was told",
+ "intro": "Ponekad nije važno ili se ne zna ko nešto radi: kuća je izgrađena, vrata se moraju zatvoriti. U engleskom tada treba *be* i treći oblik.",
+ "sections": [
+  {
+   "title": "Kako se to gradi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vrijeme pokazuje *be*, a treći oblik se ne mijenja."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is made*",
+       "pravi se",
+       "obično"
+      ],
+      [
+       "*is being repaired*",
+       "(upravo) se popravlja",
+       "upravo sada"
+      ],
+      [
+       "*was built*",
+       "izgrađen je",
+       "u prošlosti"
+      ],
+      [
+       "*has been sold*",
+       "prodan je",
+       "već je urađeno"
+      ],
+      [
+       "*will be opened*",
+       "bit će otvoren",
+       "u budućnosti"
+      ],
+      [
+       "*must be closed*",
+       "mora se zatvoriti",
+       "obaveza"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paper is made from wood.",
+       "Papir se pravi od drveta."
+      ],
+      [
+       "This house was built in 1920.",
+       "Ova kuća je izgrađena 1920. godine."
+      ],
+      [
+       "The car has been sold.",
+       "Auto je prodan."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "build → *built* → *built*",
+       "graditi"
+      ],
+      [
+       "sell → *sold* → *sold*",
+       "prodati"
+      ],
+      [
+       "make → *made* → *made*",
+       "praviti"
+      ],
+      [
+       "tell → *told* → *told*",
+       "reći"
+      ],
+      [
+       "steal → *stole* → *stolen*",
+       "ukrasti"
+      ],
+      [
+       "repair",
+       "popravljati"
+      ],
+      [
+       "wait",
+       "čekati"
+      ],
+      [
+       "phone",
+       "telefon"
+      ],
+      [
+       "hair",
+       "kosa"
+      ],
+      [
+       "English",
+       "engleski jezik; na engleskom"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Još neka vremena",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The bridge is being repaired.",
+       "Most se upravo popravlja."
+      ],
+      [
+       "A new school will be opened here.",
+       "Ovdje će biti otvorena nova škola."
+      ],
+      [
+       "The door must be closed.",
+       "Vrata se moraju zatvoriti."
+      ],
+      [
+       "When was this bridge built?",
+       "Kad je izgrađen ovaj most?"
+      ],
+      [
+       "English is not spoken here.",
+       "Ovdje se ne govori engleski."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ako se ipak kaže ko je to uradio, koristi se *by*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book was written by a teacher.",
+       "Knjigu je napisao učitelj."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Rekli su mi, dali su mi",
+   "b": [
+    {
+     "t": "text",
+     "s": "U bosanskom se kaže „rekli su mi“, a ne navodi se ko. U engleskom rečenica počinje osobom kojoj je nešto rečeno ili dato:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was told to wait.",
+       "Rekli su mi da čekam."
+      ],
+      [
+       "We were given two keys.",
+       "Dali su nam dva ključa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ako je nešto ukradeno, rečenica počinje tom stvari:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "His phone was stolen.",
+       "Ukrali su mu telefon."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "To za mene uradi neko drugi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ako posao za tebe uradi majstor, reci *have* + stvar + treći oblik:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had my hair cut.",
+       "Ošišao sam se. (bio sam kod frizera)"
+      ],
+      [
+       "We are having the roof repaired.",
+       "Popravljaju nam krov. (to rade majstori)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*I cut my hair* bi značilo da si se ošišao sam, bez frizera."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kuća je prodana. (sa *have*)",
+       "The house has been sold."
+      ],
+      [
+       "Ova knjiga je napisana u Londonu.",
+       "This book was written in London."
+      ],
+      [
+       "Kad je izgrađena ova kuća?",
+       "When was this house built?"
+      ],
+      [
+       "Ovdje se govori engleski.",
+       "English is spoken here."
+      ],
+      [
+       "Rekli su mi da dođem. (ne kaže se ko)",
+       "I was told to come."
+      ],
+      [
+       "Pismo je napisala Anna. (sa *by*)",
+       "The letter was written by Anna."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon stranice „Prošlost“"
+}

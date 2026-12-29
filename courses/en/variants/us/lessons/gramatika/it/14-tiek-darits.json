@@ -1,0 +1,258 @@
+{
+ "id": "pagePassive",
+ "title": "È stato costruito, viene fatto",
+ "subtitle": "it is made, it was built, I was told",
+ "intro": "A volte non è importante o non si sa chi fa qualcosa: la casa è stata costruita, la porta va chiusa. In inglese ci vogliono allora *be* e il participio passato.",
+ "sections": [
+  {
+   "title": "Come si forma",
+   "b": [
+    {
+     "t": "text",
+     "s": "Il tempo lo indica *be*, il participio passato non cambia mai, neanche al femminile o al plurale."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is made*",
+       "viene fatto, si fa",
+       "di solito"
+      ],
+      [
+       "*is being repaired*",
+       "lo stanno riparando",
+       "proprio adesso"
+      ],
+      [
+       "*was built*",
+       "fu costruito, è stato costruito",
+       "al passato"
+      ],
+      [
+       "*has been sold*",
+       "è stato venduto",
+       "è già fatto"
+      ],
+      [
+       "*will be opened*",
+       "sarà aperto",
+       "al futuro"
+      ],
+      [
+       "*must be closed*",
+       "deve essere chiuso",
+       "è necessario"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paper is made from wood.",
+       "La carta si fa con il legno."
+      ],
+      [
+       "This house was built in 1920.",
+       "Questa casa è stata costruita nel 1920."
+      ],
+      [
+       "The car has been sold.",
+       "La macchina è stata venduta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocaboli",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "build → *built* → *built*",
+       "costruire"
+      ],
+      [
+       "sell → *sold* → *sold*",
+       "vendere"
+      ],
+      [
+       "make → *made* → *made*",
+       "fare"
+      ],
+      [
+       "tell → *told* → *told*",
+       "dire"
+      ],
+      [
+       "steal → *stole* → *stolen*",
+       "rubare"
+      ],
+      [
+       "repair",
+       "riparare"
+      ],
+      [
+       "wait",
+       "aspettare"
+      ],
+      [
+       "phone",
+       "telefono"
+      ],
+      [
+       "hair",
+       "capelli"
+      ],
+      [
+       "English",
+       "inglese (la lingua)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Altri tempi",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The bridge is being repaired.",
+       "Il ponte è in riparazione."
+      ],
+      [
+       "A new school will be opened here.",
+       "Qui sarà aperta una nuova scuola."
+      ],
+      [
+       "The door must be closed.",
+       "La porta deve essere chiusa."
+      ],
+      [
+       "When was this bridge built?",
+       "Quando è stato costruito questo ponte?"
+      ],
+      [
+       "English is not spoken here.",
+       "Qui non si parla inglese."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se si dice comunque chi l’ha fatto, si usa *by*, in italiano «da»:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book was written by a teacher.",
+       "Il libro è stato scritto da un maestro."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mi hanno detto, mi hanno dato",
+   "b": [
+    {
+     "t": "text",
+     "s": "In italiano si dice «mi hanno detto» senza precisare chi. In inglese la frase comincia con la persona a cui si dice o si dà qualcosa:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was told to wait.",
+       "Mi hanno detto di aspettare."
+      ],
+      [
+       "We were given two keys.",
+       "Ci hanno dato due chiavi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se hanno rubato qualcosa, la frase comincia con la cosa:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "His phone was stolen.",
+       "Gli hanno rubato il telefono."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lo fa un altro per me",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se il lavoro lo fa per te una persona del mestiere, di’ *have* + la cosa + il participio passato:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had my hair cut.",
+       "Mi sono fatto tagliare i capelli. (sono stato dal parrucchiere)"
+      ],
+      [
+       "We are having the roof repaired.",
+       "Ci stiamo facendo riparare il tetto. (lo fa un operaio)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In italiano si dice «mi sono tagliato i capelli» anche dopo il parrucchiere. In inglese *I cut my hair* significa che te li sei tagliati da solo."
+    }
+   ]
+  },
+  {
+   "title": "Traduci",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "La casa è stata venduta. (con *have*)",
+       "The house has been sold."
+      ],
+      [
+       "Questo libro è stato scritto a Londra. (con *was*)",
+       "This book was written in London."
+      ],
+      [
+       "Quando è stata costruita questa casa?",
+       "When was this house built?"
+      ],
+      [
+       "Qui si parla inglese.",
+       "English is spoken here."
+      ],
+      [
+       "Mi hanno detto di venire. (comincia con *I*)",
+       "I was told to come."
+      ],
+      [
+       "La lettera è stata scritta da Anna. (con *was* e *by*)",
+       "The letter was written by Anna."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Consigliata dopo la pagina «Il passato»"
+}

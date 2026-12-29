@@ -1,0 +1,316 @@
+{
+ "id": "pageTime",
+ "title": "Klokken, dager og datoer",
+ "subtitle": "at six, on Monday, in May, half past six",
+ "intro": "Her lærer du å si hvor mye klokken er, og når noe skjer: *at*, *on* eller *in*.",
+ "sections": [
+  {
+   "title": "Hvor mye er klokken?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What time is it?",
+       "Hvor mye er klokken?"
+      ],
+      [
+       "It is six o'clock.",
+       "Klokken er seks."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ten past six",
+       "ti over seks"
+      ],
+      [
+       "a quarter past six",
+       "kvart over seks"
+      ],
+      [
+       "half past six",
+       "halv sju",
+       "ordrett: en halv (time) over seks"
+      ],
+      [
+       "twenty to seven",
+       "tjue på sju, ti over halv sju"
+      ],
+      [
+       "a quarter to seven",
+       "kvart på sju"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pass på halvtimene: Norsk «halv sju» regnes fram mot sju, men engelsk regner fra seks: *half past six*. I britisk dagligtale sier man også kort *half six*, og det betyr halv sju, ikke halv seks! I USA sier man ofte *after* i stedet for *past*: *ten after six*."
+    },
+    {
+     "t": "text",
+     "s": "*o'clock* bruker man bare ved hele timer. *am* er fra midnatt til klokken tolv om dagen, *pm* fra klokken tolv om dagen til midnatt: *7 am*, *7 pm*."
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "Monday, Tuesday",
+       "mandag, tirsdag"
+      ],
+      [
+       "Wednesday, Thursday",
+       "onsdag, torsdag"
+      ],
+      [
+       "Friday, Saturday, Sunday",
+       "fredag, lørdag, søndag"
+      ],
+      [
+       "January, February, March",
+       "januar, februar, mars"
+      ],
+      [
+       "April, May, June",
+       "april, mai, juni"
+      ],
+      [
+       "July, August, September",
+       "juli, august, september"
+      ],
+      [
+       "October, November, December",
+       "oktober, november, desember"
+      ],
+      [
+       "leave",
+       "å gå, å dra"
+      ],
+      [
+       "get up",
+       "å stå opp"
+      ],
+      [
+       "I was born",
+       "jeg er født"
+      ],
+      [
+       "birthday",
+       "fødselsdag"
+      ],
+      [
+       "date",
+       "dato"
+      ],
+      [
+       "train",
+       "tog"
+      ],
+      [
+       "shop",
+       "butikk"
+      ],
+      [
+       "wait",
+       "å vente"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*at*, *on* eller *in*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*at* + klokkeslett",
+       "*at six, at night, at the weekend*",
+       "klokken seks, om natten, i helgen (i USA: *on the weekend*)"
+      ],
+      [
+       "*on* + dag eller dato",
+       "*on Monday, on 3 May, on my birthday*",
+       "på mandag, 3. mai, på fødselsdagen min"
+      ],
+      [
+       "*in* + måned, årstid, år",
+       "*in May, in summer, in 2026*",
+       "i mai, om sommeren, i 2026"
+      ],
+      [
+       "*in* + del av dagen",
+       "*in the morning, in the evening*",
+       "om morgenen, om kvelden"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop opens at nine.",
+       "Butikken åpner klokken ni."
+      ],
+      [
+       "We don't work on Sundays.",
+       "På søndager arbeider vi ikke."
+      ],
+      [
+       "I was born in May.",
+       "Jeg er født i mai."
+      ],
+      [
+       "I drink tea in the morning.",
+       "Om morgenen drikker jeg te."
+      ],
+      [
+       "He works at night.",
+       "Han arbeider om natten."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Foran *this, next, last* og *every* trenger man ingen av disse små ordene:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am working this evening.",
+       "I kveld arbeider jeg."
+      ],
+      [
+       "She comes every Monday.",
+       "Hun kommer hver mandag."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dato",
+   "b": [
+    {
+     "t": "text",
+     "s": "Man skriver *3 May*, men sier *the third of May*. I USA skriver man *May 3*. Årstallet deler man vanligvis i to: *1998* — *nineteen ninety-eight*, *2026* — *twenty twenty-six*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What's the date today?",
+       "Hvilken dato er det i dag?"
+      ],
+      [
+       "It is the third of May.",
+       "Det er tredje mai."
+      ],
+      [
+       "My birthday is on the tenth of June.",
+       "Fødselsdagen min er den tiende juni."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pass på tallene: *03/04/2026* er 3. april i Storbritannia, som på norsk, men 4. mars i USA."
+    }
+   ]
+  },
+  {
+   "title": "Fra når til når?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "from nine to five",
+       "fra ni til fem"
+      ],
+      [
+       "until six",
+       "til klokken seks",
+       "hele tiden fram til da"
+      ],
+      [
+       "by six",
+       "innen klokken seks",
+       "ikke senere enn klokken seks"
+      ],
+      [
+       "in ten minutes",
+       "om ti minutter"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop is open until six.",
+       "Butikken er åpen til klokken seks."
+      ],
+      [
+       "Come back by six!",
+       "Kom tilbake innen klokken seks!"
+      ],
+      [
+       "The bus leaves in ten minutes.",
+       "Bussen går om ti minutter."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Toget går klokken halv åtte.",
+       "The train leaves at half past seven."
+      ],
+      [
+       "Klokken er ti på fem.",
+       "It is ten to five."
+      ],
+      [
+       "Når står du opp? (hvilket klokkeslett)",
+       "What time do you get up?"
+      ],
+      [
+       "Han kom på mandag.",
+       "He came on Monday."
+      ],
+      [
+       "Om sommeren er det varmt.",
+       "It is warm in summer."
+      ],
+      [
+       "Mary er født i april.",
+       "Mary was born in April."
+      ],
+      [
+       "Vent til klokken åtte!",
+       "Wait until eight!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter leksjon 21"
+}

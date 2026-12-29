@@ -1,0 +1,285 @@
+{
+ "id": "pageArticles2",
+ "title": "Artikuls: grūtākie gadījumi",
+ "subtitle": "go to school, play the piano, in Latvia",
+ "intro": "Pamatus tu zini no lapas „Artikuli”. Šeit ir gadījumi, kuros viegli kļūdīties.",
+ "sections": [
+  {
+   "title": "Viens, šis vai vispār?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pirmo reizi piemin ar *a*, tālāk ar *the*, jo tad jau ir skaidrs, kurš:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is a dog in the garden. The dog is black.",
+       "Dārzā ir suns. Suns ir melns."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja runā par visiem vispār, saki daudzskaitli bez artikula:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like dogs.",
+       "Man patīk suņi. (visi, vispār)"
+      ],
+      [
+       "I like the dogs in this picture.",
+       "Man patīk suņi šajā bildē. (tieši šie)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tāpat ir ar vārdiem bez daudzskaitļa: *I like music. I like the music in this movie.*"
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hospital",
+       "slimnīca"
+      ],
+      [
+       "piano",
+       "klavieres"
+      ],
+      [
+       "movie",
+       "filma"
+      ],
+      [
+       "same",
+       "tas pats"
+      ],
+      [
+       "sea",
+       "jūra"
+      ],
+      [
+       "the USA",
+       "ASV"
+      ],
+      [
+       "bus",
+       "autobuss"
+      ],
+      [
+       "soccer",
+       "futbols"
+      ],
+      [
+       "I am from",
+       "es esmu no"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Skola, darbs, gulta",
+   "b": [
+    {
+     "t": "text",
+     "s": "Šajos izteicienos artikula nav:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*go to school, be at school*",
+       "iet skolā, būt skolā"
+      ],
+      [
+       "*go to work, be at work*",
+       "iet uz darbu, būt darbā"
+      ],
+      [
+       "*go to bed, be in bed*",
+       "iet gulēt, būt gultā"
+      ],
+      [
+       "*at home, by bus, by car*",
+       "mājās, ar autobusu, ar automašīnu"
+      ],
+      [
+       "*have breakfast, at night*",
+       "brokastot, naktī"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The children are at school.",
+       "Bērni ir skolā. (mācās)"
+      ],
+      [
+       "I am waiting in front of the school.",
+       "Es gaidu skolas priekšā. (runa ir par ēku)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Britu valodā slimnieks ir *in hospital*, Amerikā — *in the hospital*."
+    }
+   ]
+  },
+  {
+   "title": "Ar *the*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*play the piano*",
+       "spēlēt klavieres",
+       "bet: *play soccer*"
+      ],
+      [
+       "*the sun, the moon*",
+       "saule, mēness",
+       "katrs ir tikai viens"
+      ],
+      [
+       "*the first, the best, the same*",
+       "pirmais, labākais, tas pats"
+      ],
+      [
+       "*in the morning, in the evening*",
+       "no rīta, vakarā",
+       "bet: *at night*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mary plays the piano very well.",
+       "Mērija ļoti labi spēlē klavieres."
+      ],
+      [
+       "We go to the same school.",
+       "Mēs ejam vienā skolā."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Valstis, upes, kalni",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "bez artikula",
+       "*Latvia, London, Lake Geneva, Mount Everest*",
+       "valstis, pilsētas, ezeri, atsevišķi kalni"
+      ],
+      [
+       "ar *the*",
+       "*the USA, the UK, the Netherlands*",
+       "valstis, kuru nosaukumā ir „valstis”, „karaliste” vai daudzskaitlis"
+      ],
+      [
+       "ar *the*",
+       "*the Thames, the Baltic Sea, the Alps*",
+       "upes, jūras, kalnu grēdas"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in the USA.",
+       "Viņa strādā ASV."
+      ],
+      [
+       "The Thames is a long river.",
+       "Temza ir gara upe."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Izsaucieni",
+   "b": [
+    {
+     "t": "text",
+     "s": "Aiz *what* vai *such* vienam skaitāmam lietvārdam vajag *a* vai *an*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What a beautiful day!",
+       "Cik skaista diena!"
+      ],
+      [
+       "It was such a long movie!",
+       "Tā bija tik gara filma!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Bērniem patīk kaķi. (vispār)",
+       "Children like cats."
+      ],
+      [
+       "Suns ir dārzā. (mūsu suns)",
+       "The dog is in the garden."
+      ],
+      [
+       "Anna ir skolā. (mācās)",
+       "Anna is at school."
+      ],
+      [
+       "Viņš spēlē klavieres. (prot)",
+       "He plays the piano."
+      ],
+      [
+       "Es esmu no Latvijas.",
+       "I am from Latvia."
+      ],
+      [
+       "Mēs dzīvojam vienā un tajā pašā mājā.",
+       "We live in the same house."
+      ],
+      [
+       "Cik liels suns!",
+       "What a big dog!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 21. nodarbības"
+}

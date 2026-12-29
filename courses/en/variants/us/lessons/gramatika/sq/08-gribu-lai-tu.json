@@ -1,0 +1,223 @@
+{
+ "id": "pageWantYouTo",
+ "title": "Dua që ti të…",
+ "subtitle": "I want you to come, let me go",
+ "intro": "Në shqip themi “dua që ti të vish”. Në anglisht fjala “që” këtu nuk ka: *I want you to come* — fjalë për fjalë “dua ty të vish”.",
+ "sections": [
+  {
+   "title": "Ideja kryesore",
+   "b": [
+    {
+     "t": "text",
+     "s": "Rendi është ky: *want* + kush (*me, you, him, her, us, them* ose një emër, për shembull *Paul*) + *to* + trajta bazë."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want you to come.",
+       "Dua që ti të vish."
+      ],
+      [
+       "She wants me to help her.",
+       "Ajo do që unë ta ndihmoj."
+      ],
+      [
+       "We don't want him to know.",
+       "Nuk duam që ai ta dijë këtë."
+      ],
+      [
+       "Do you want me to wait?",
+       "A do që unë të pres?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Më e sjellshme është *I'd like you to…*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I'd like you to read this.",
+       "Do të doja që ti ta lexoje këtë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "them, urdhëroj"
+      ],
+      [
+       "ask",
+       "pyes; i lutem, i kërkoj"
+      ],
+      [
+       "let → *let* → *let*",
+       "lë, lejoj"
+      ],
+      [
+       "make → *made* → *made*",
+       "detyroj; bëj"
+      ],
+      [
+       "know",
+       "di"
+      ],
+      [
+       "wait",
+       "pres"
+      ],
+      [
+       "stay",
+       "rri, qëndroj"
+      ],
+      [
+       "store",
+       "dyqan"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "I lutem dhe urdhëroj: *ask*, *tell*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Njësoj thuhet edhe me *ask* (i lutem, i kërkoj) dhe *tell* (urdhëroj, i them të):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I asked him to close the door.",
+       "I kërkova atij ta mbyllte derën."
+      ],
+      [
+       "Mother told us to clean the room.",
+       "Nëna na tha ta pastronim dhomën."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në mohim *not* qëndron para *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me not to wait.",
+       "Ai më tha të mos prisja."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pa *to*: *let* dhe *make*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pas *let* (lë, lejoj) dhe *make* (detyroj) vjen trajta bazë pa *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Let me go!",
+       "Më lër të shkoj!"
+      ],
+      [
+       "My parents let me stay.",
+       "Prindërit më lanë të rrija."
+      ],
+      [
+       "The teacher made us write it again.",
+       "Mësuesi na detyroi ta shkruanim përsëri."
+      ],
+      [
+       "Don't make me laugh!",
+       "Mos më bëj të qesh!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Let's go!* do të thotë “Hajde të shkojmë!”. Pas *help* mund të vihet *to*, por mund edhe të mos vihet: *He helped me carry the bag.*"
+    }
+   ]
+  },
+  {
+   "title": "“Që të” si qëllim",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kur tregon pse e bën diçka ti vetë, mjafton *to* dhe trajta bazë:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I came to help you.",
+       "Erdha që të të ndihmoj."
+      ],
+      [
+       "He went to the store to buy milk.",
+       "Ai shkoi në dyqan që të blinte qumësht."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dua që ti të punosh.",
+       "I want you to work."
+      ],
+      [
+       "Ai do që ne të presim.",
+       "He wants us to wait."
+      ],
+      [
+       "Nuk dua që ata ta shohin këtë.",
+       "I do not want them to see it."
+      ],
+      [
+       "Kërkoji asaj të vijë!",
+       "Ask her to come!"
+      ],
+      [
+       "Ajo më tha të mos shkoja. (me *tell*)",
+       "She told me not to go."
+      ],
+      [
+       "Lëre atë të flasë! (një burrë)",
+       "Let him speak!"
+      ],
+      [
+       "Erdha që të ha.",
+       "I came to eat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas faqes “E shkuara”"
+}

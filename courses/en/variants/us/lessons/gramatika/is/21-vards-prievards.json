@@ -1,0 +1,271 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Sögn með forsetningu",
+ "subtitle": "wait for, listen to, afraid of",
+ "intro": "Margar sagnir hafa sína eigin forsetningu og hún er oft önnur en í íslensku. Lærðu þær saman sem eitt orðasamband.",
+ "sections": [
+  {
+   "title": "Algengustu sagnirnar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*wait for*",
+       "bíða (eftir)"
+      ],
+      [
+       "*listen to*",
+       "hlusta (á)"
+      ],
+      [
+       "*look at*",
+       "horfa (á), líta (á)"
+      ],
+      [
+       "*look for*",
+       "leita (að)"
+      ],
+      [
+       "*look after*",
+       "gæta, líta eftir"
+      ],
+      [
+       "*ask for*",
+       "biðja (um)"
+      ],
+      [
+       "*talk to, talk about*",
+       "tala (við), tala (um)"
+      ],
+      [
+       "*think about*",
+       "hugsa (um)"
+      ],
+      [
+       "*laugh at*",
+       "hlæja (að)"
+      ],
+      [
+       "*pay for*",
+       "borga (fyrir)"
+      ],
+      [
+       "*depend on*",
+       "fara eftir, vera háður"
+      ],
+      [
+       "*belong to*",
+       "tilheyra"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We are waiting for the bus.",
+       "Við erum að bíða eftir strætó."
+      ],
+      [
+       "Listen to me!",
+       "Hlustaðu á mig!"
+      ],
+      [
+       "I am looking for my key.",
+       "Ég er að leita að lyklinum mínum."
+      ],
+      [
+       "Can you look after the children?",
+       "Getur þú litið eftir börnunum?"
+      ],
+      [
+       "It depends on the weather.",
+       "Það fer eftir veðrinu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "bus",
+       "strætó"
+      ],
+      [
+       "weather",
+       "veður"
+      ],
+      [
+       "music",
+       "tónlist"
+      ],
+      [
+       "radio",
+       "útvarp"
+      ],
+      [
+       "marry → *married*",
+       "giftast"
+      ],
+      [
+       "doctor",
+       "læknir"
+      ],
+      [
+       "phone",
+       "sími"
+      ],
+      [
+       "pay → *paid*",
+       "borga"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lýsingarorð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*afraid of*",
+       "hræddur (við)"
+      ],
+      [
+       "*interested in*",
+       "sem hefur áhuga (á)"
+      ],
+      [
+       "*good at*",
+       "góður (í)"
+      ],
+      [
+       "*proud of*",
+       "stoltur (af)"
+      ],
+      [
+       "*angry with*",
+       "reiður (við)"
+      ],
+      [
+       "*married to*",
+       "giftur (einhverjum)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am afraid of wolves.",
+       "Ég er hræddur við úlfa."
+      ],
+      [
+       "Are you interested in music?",
+       "Hefur þú áhuga á tónlist?"
+      ],
+      [
+       "She is angry with me.",
+       "Hún er reið við mig."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Í spurningu er forsetningin aftast",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What are you waiting for?",
+       "Eftir hverju ert þú að bíða?"
+      ],
+      [
+       "Who are you talking to?",
+       "Við hvern ert þú að tala?"
+      ],
+      [
+       "What does it depend on?",
+       "Eftir hverju fer það?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu: hér er engin forsetning",
+   "b": [
+    {
+     "t": "text",
+     "s": "Í ensku er engin forsetning með *answer* (svara), *marry* (giftast), *phone* (hringja í) og *enter* (ganga inn í). Gættu einkum að þeim tveimur síðustu, því að í íslensku er forsetning með þeim."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Answer the question!",
+       "Svaraðu spurningunni!"
+      ],
+      [
+       "She married a doctor.",
+       "Hún giftist lækni."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Um komu á stað er sagt *arrive at the station, arrive in London*, ekki *arrive to*. En *go* og *come* eru með *to*; undantekning er *go home, come home*."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ég er að bíða eftir Önnu.",
+       "I am waiting for Anna."
+      ],
+      [
+       "Að hverju ert þú að leita?",
+       "What are you looking for?"
+      ],
+      [
+       "Horfðu á mig!",
+       "Look at me!"
+      ],
+      [
+       "Hann er að hlusta á útvarpið.",
+       "He is listening to the radio."
+      ],
+      [
+       "Hún er hrædd við hunda.",
+       "She is afraid of dogs."
+      ],
+      [
+       "Þetta hús tilheyrir Paul.",
+       "This house belongs to Paul."
+      ],
+      [
+       "Þau eru að hlæja að okkur.",
+       "They are laughing at us."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 21. kennslustund"
+}

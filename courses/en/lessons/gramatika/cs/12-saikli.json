@@ -1,0 +1,267 @@
+{
+ "id": "pageConnectors",
+ "title": "Spojky",
+ "subtitle": "so, although, while, until, so that",
+ "intro": "*and, or, but* a *because* už znáš. Tady je několik dalších slov, kterými se spojují věty.",
+ "sections": [
+  {
+   "title": "Proč a čemu navzdory",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*so*",
+       "a proto, takže"
+      ],
+      [
+       "*because of* + podstatné jméno",
+       "kvůli"
+      ],
+      [
+       "*although*",
+       "ačkoli, i když"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It was raining, so we stayed at home.",
+       "Pršelo, a proto jsme zůstali doma."
+      ],
+      [
+       "We stayed at home because of the rain.",
+       "Zůstali jsme doma kvůli dešti."
+      ],
+      [
+       "Although it was raining, we went out.",
+       "Ačkoli pršelo, šli jsme ven."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "stay",
+       "zůstat"
+      ],
+      [
+       "wait",
+       "čekat"
+      ],
+      [
+       "buy",
+       "kupovat, koupit"
+      ],
+      [
+       "wash",
+       "mýt, umýt"
+      ],
+      [
+       "understand",
+       "rozumět"
+      ],
+      [
+       "tired",
+       "unavený"
+      ],
+      [
+       "sleep",
+       "spát"
+      ],
+      [
+       "tomorrow",
+       "zítra"
+      ],
+      [
+       "coffee",
+       "káva"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kdy?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*while*",
+       "zatímco",
+       "ve stejné době"
+      ],
+      [
+       "*until*",
+       "dokud ne, než",
+       "až do té chvíle"
+      ],
+      [
+       "*as soon as*",
+       "jakmile"
+      ],
+      [
+       "*before*",
+       "než, dřív než"
+      ],
+      [
+       "*after*",
+       "potom, co; když"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "České „než“ může být *until* i *before*. *until* se používá, když něco trvá až do té chvíle, *before*, když se něco má stát dřív. „Zatímco“ je *while*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait here while I buy the bread!",
+       "Počkej tady, zatímco budu kupovat chléb!"
+      ],
+      [
+       "Wait here until I come back!",
+       "Počkej tady, než se vrátím!"
+      ],
+      [
+       "Call me as soon as you get home!",
+       "Zavolej mi, jakmile budeš doma!"
+      ],
+      [
+       "Wash your hands before you eat!",
+       "Umyj si ruce, než začneš jíst!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po těchto slovech se o budoucnosti mluví v přítomném čase, bez *will*."
+    }
+   ]
+  },
+  {
+   "title": "Aby",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dělá-li to někdo jiný, řekni *so that*; po něm často následuje *can* nebo *could*. Je-li to tatáž osoba, často stačí *to*: *I came to help you.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Speak slowly so that I can understand you!",
+       "Mluv pomalu, abych ti rozuměl!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jak… tak, buď… nebo, ani… ani",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*both … and*",
+       "jak … tak"
+      ],
+      [
+       "*either … or*",
+       "buď … nebo"
+      ],
+      [
+       "*neither … nor*",
+       "ani … ani"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Both Paul and Mary are coming.",
+       "Přijde jak Paul, tak Mary."
+      ],
+      [
+       "You can have either tea or coffee.",
+       "Můžeš dostat buď čaj, nebo kávu."
+      ],
+      [
+       "Neither Paul nor Mary came.",
+       "Nepřišel ani Paul, ani Mary."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V *neither … nor* už zápor je, proto na rozdíl od češtiny *not* není potřeba."
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "V angličtině se *although* a *but* v jedné větě nepoužívají společně. Společně se nepoužívají ani *because* a *so*. Stačí jedno z nich."
+    },
+    {
+     "t": "text",
+     "s": "Začíná-li věta slovem *although, when, while* nebo *because*, oddělují se její části čárkou. Je-li toto slovo uprostřed, čárka se na rozdíl od češtiny obvykle nepíše."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nepřišel jsem, protože jsem byl nemocný.",
+       "I did not come because I was ill."
+      ],
+      [
+       "Byl nemocný, a proto nepřišel.",
+       "He was ill, so he did not come."
+      ],
+      [
+       "Ačkoli byla unavená, pracovala.",
+       "Although she was tired, she worked."
+      ],
+      [
+       "Zatímco jsem četl, děti spaly. (v obou částech *-ing*)",
+       "While I was reading, the children were sleeping."
+      ],
+      [
+       "Počkej, dokud nepřijdu!",
+       "Wait until I come!"
+      ],
+      [
+       "Zavři dveře, než půjdeš ven!",
+       "Close the door before you go out!"
+      ],
+      [
+       "Přijď buď dnes, nebo zítra!",
+       "Come either today or tomorrow!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po stránce „Co se právě dělo a jak to bylo dřív“"
+}

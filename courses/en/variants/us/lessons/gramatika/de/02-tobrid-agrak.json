@@ -1,0 +1,358 @@
+{
+ "id": "pagePastMore",
+ "title": "Was gerade geschah und wie es früher war",
+ "subtitle": "I was reading, I used to live, he had gone",
+ "intro": "Zum Erzählen reicht *I went* allein nicht. Hier lernst du zu sagen, was in dem Moment gerade geschah, wie es früher war und was schon vorher passiert war.",
+ "sections": [
+  {
+   "title": "Drei neue Formen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I was reading*",
+       "ich las (gerade)",
+       "die Handlung dauerte in dem Moment noch an"
+      ],
+      [
+       "*I used to live*",
+       "ich wohnte früher",
+       "so war es früher, jetzt nicht mehr"
+      ],
+      [
+       "*he had gone*",
+       "er war gegangen",
+       "das geschah noch vor einem anderen Ereignis"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when he came.",
+       "Ich las gerade, als er kam."
+      ],
+      [
+       "I used to live in London.",
+       "Früher habe ich in London gewohnt."
+      ],
+      [
+       "When I came home, he had already gone.",
+       "Als ich nach Hause kam, war er schon gegangen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "when",
+       "wann; als; wenn"
+      ],
+      [
+       "while",
+       "während"
+      ],
+      [
+       "before",
+       "vorher, früher"
+      ],
+      [
+       "yesterday evening",
+       "gestern Abend"
+      ],
+      [
+       "ring → *rang* → *rung*",
+       "klingeln"
+      ],
+      [
+       "fall → *fell* → *fallen*",
+       "fallen"
+      ],
+      [
+       "leave → *left* → *left*",
+       "weggehen, wegfahren, abfahren"
+      ],
+      [
+       "know → *knew* → *known*",
+       "wissen, kennen"
+      ],
+      [
+       "hungry",
+       "hungrig"
+      ],
+      [
+       "tired",
+       "müde"
+      ],
+      [
+       "sleep → *slept* → *slept*",
+       "schlafen"
+      ],
+      [
+       "train",
+       "der Zug"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I was reading* — die Handlung dauerte an",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nimm *was* oder *were* und das Verb mit *-ing*. Es ist dieselbe Form wie *I am reading*, nur in der Vergangenheit."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*be*",
+      "*read*",
+      "*play*"
+     ],
+     "rows": [
+      [
+       "I",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "he / she / it",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "we",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "they",
+       "were",
+       "reading",
+       "playing"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What were you doing yesterday evening?",
+       "Was hast du gestern Abend gemacht?"
+      ],
+      [
+       "It was raining and we were sitting at home.",
+       "Es regnete und wir saßen zu Hause."
+      ],
+      [
+       "The children were not sleeping.",
+       "Die Kinder schliefen nicht."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In einem Satz stehen oft beide Formen: *I was reading* zeigt, was gerade andauerte, und *he came*, was in dieser Zeit passierte."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The phone rang while we were eating.",
+       "Während wir aßen, klingelte das Telefon."
+      ],
+      [
+       "Paul was climbing a tree when he fell.",
+       "Paul kletterte gerade auf einen Baum, als er herunterfiel."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bei *know, like, want* und bei *have* im Sinn von „besitzen“ benutzt man die Form mit *-ing* normalerweise nicht:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I knew him well.",
+       "Ich kannte ihn gut."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I used to live* — früher, jetzt nicht mehr",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sag *used to* (juhßt tu) und die Grundform. Damit erzählt man, wie es früher einmal war oder was man früher regelmäßig tat."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Grandmother used to sing in the evening.",
+       "Die Großmutter hat früher abends gesungen."
+      ],
+      [
+       "There used to be a mill here.",
+       "Früher stand hier eine Mühle."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nach *did* schreibt man *use to*, ohne *-d*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you use to play here?",
+       "Hast du früher hier gespielt?"
+      ],
+      [
+       "I didn't use to like soup.",
+       "Früher mochte ich keine Suppe."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Für das Präsens gibt es diese Form nicht. Was du jetzt normalerweise tust, sagst du so: *I usually read*."
+    }
+   ]
+  },
+  {
+   "title": "*he had gone* — noch früher",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nimm *had* und die dritte Form; sie ist für alle Personen gleich, auch dort, wo im Deutschen „er war“ steht (er war gegangen). Diese Form brauchst du, wenn du von der Vergangenheit erzählst und zeigen willst, dass etwas schon vorher passiert war. Kurz sagt man *I'd, he'd*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The train had already left when we came to the station.",
+       "Als wir zum Bahnhof kamen, war der Zug schon abgefahren."
+      ],
+      [
+       "I was hungry because I had not eaten.",
+       "Ich war hungrig, weil ich nichts gegessen hatte."
+      ],
+      [
+       "She had never seen a wolf before.",
+       "Sie hatte vorher noch nie einen Wolf gesehen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Wenn du die Ereignisse der Reihe nach erzählst, genügt die einfache Vergangenheit:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He opened the door, went in and sat down.",
+       "Er öffnete die Tür, ging hinein und setzte sich."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Achtung",
+   "b": [
+    {
+     "t": "text",
+     "s": "Im Deutschen kann „ich las“ beides bedeuten: „gerade in dem Moment“ und „gestern, und dann war es vorbei“. Im Englischen muss man wählen:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when you called.",
+       "Ich las gerade, als du angerufen hast."
+      ],
+      [
+       "I read that book last year.",
+       "Letztes Jahr habe ich dieses Buch gelesen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Die Vergangenheitsform *read* schreibt man wie die Grundform, aber man spricht sie (red)."
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Was hast du gerade gemacht, als ich kam?",
+       "What were you doing when I came?"
+      ],
+      [
+       "Wir aßen gerade, als Anna kam.",
+       "We were eating when Anna came."
+      ],
+      [
+       "Mary schlief nicht, sie las. (in dem Moment)",
+       "Mary was not sleeping; she was reading."
+      ],
+      [
+       "Früher hatte ich einen Hund. (mit *used to*)",
+       "I used to have a dog."
+      ],
+      [
+       "Früher hat Paul hier gewohnt. (mit *used to*)",
+       "Paul used to live here."
+      ],
+      [
+       "Ich war müde, weil ich nicht geschlafen hatte.",
+       "I was tired because I had not slept."
+      ],
+      [
+       "Sie waren schon gegangen. (mehrere; mit *go*)",
+       "They had already gone."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach der Seite „Vergangenheit“"
+}

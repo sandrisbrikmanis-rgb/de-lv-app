@@ -1,0 +1,557 @@
+{
+ "id": "pagePast",
+ "title": "El pasado",
+ "subtitle": "I went, I have gone",
+ "intro": "En inglés, del pasado se habla sobre todo con dos formas: *I went* y *I have gone*. Se parecen a «fui» y «he ido», pero no siempre se usan igual que en español.",
+ "sections": [
+  {
+   "title": "Dos formas del pasado",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I ate*",
+       "comí, me comí",
+       "ocurrió y terminó: ayer, el lunes, el año pasado"
+      ],
+      [
+       "*I have eaten*",
+       "he comido, me he comido",
+       "importa el resultado actual o si algo ha ocurrido alguna vez en la vida; no se dice cuándo ocurrió"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I ate two apples yesterday.",
+       "Ayer comí dos manzanas."
+      ],
+      [
+       "I have eaten your apple.",
+       "Me he comido tu manzana. (ya no está)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palabras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "yesterday",
+       "ayer"
+      ],
+      [
+       "on Monday",
+       "el lunes"
+      ],
+      [
+       "last year",
+       "el año pasado"
+      ],
+      [
+       "ago",
+       "hace (*two days ago* — hace dos días)"
+      ],
+      [
+       "already",
+       "ya"
+      ],
+      [
+       "yet",
+       "ya (en preguntas), todavía (en negaciones)"
+      ],
+      [
+       "just",
+       "acabar de (hacer algo)"
+      ],
+      [
+       "ever",
+       "alguna vez"
+      ],
+      [
+       "never",
+       "nunca"
+      ],
+      [
+       "lose",
+       "perder"
+      ],
+      [
+       "homework",
+       "deberes"
+      ],
+      [
+       "for ten years",
+       "durante diez años, desde hace diez años"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I worked* — se añade *-ed*",
+   "b": [
+    {
+     "t": "text",
+     "s": "A la mayoría de los verbos se les añade *-ed* en pasado. La forma es la misma para todas las personas."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "work → *worked*",
+       "trabajar"
+      ],
+      [
+       "dance → *danced*",
+       "bailar; ya termina en *-e*, así que solo se añade *-d*"
+      ],
+      [
+       "study → *studied*",
+       "estudiar; consonante + *-y* se convierte en *-ied*"
+      ],
+      [
+       "play → *played*",
+       "jugar; delante de *-y* hay una vocal, por eso no cambia nada"
+      ],
+      [
+       "chop → *chopped*",
+       "cortar, partir; en las palabras cortas, la consonante final a menudo se escribe doble"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "En la pronunciación: *worked* (ue:kt), *played* (pleid). Solo detrás de *t* y *d* se oye una sílaba más: *wanted* (UONtid)."
+    }
+   ]
+  },
+  {
+   "title": "*I went* — los irregulares",
+   "b": [
+    {
+     "t": "text",
+     "s": "Muchos verbos frecuentes tienen su propia forma de pasado. Aprende desde el principio las tres formas: la forma básica, el pasado y el participio, que se usa junto con *have*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "be → *was / were* → *been*",
+       "ser, estar"
+      ],
+      [
+       "go → *went* → *gone*",
+       "ir"
+      ],
+      [
+       "come → *came* → *come*",
+       "venir"
+      ],
+      [
+       "see → *saw* → *seen*",
+       "ver"
+      ],
+      [
+       "eat → *ate* → *eaten*",
+       "comer"
+      ],
+      [
+       "take → *took* → *taken*",
+       "coger, tomar"
+      ],
+      [
+       "give → *gave* → *given*",
+       "dar"
+      ],
+      [
+       "write → *wrote* → *written*",
+       "escribir"
+      ],
+      [
+       "do → *did* → *done*",
+       "hacer"
+      ],
+      [
+       "have → *had* → *had*",
+       "tener"
+      ],
+      [
+       "say → *said* → *said*",
+       "decir"
+      ],
+      [
+       "buy → *bought* → *bought*",
+       "comprar"
+      ],
+      [
+       "lose → *lost* → *lost*",
+       "perder"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "No se pronuncian como se escriben: *said* (sed), *ate* (et), *saw* (so:), *bought* (bo:t), *done* (dan), *gone* (gon), *was* (uoz), *were* (ue:)."
+    },
+    {
+     "t": "text",
+     "s": "También aquí la forma de pasado es la misma para todas las personas. La única excepción es *be* (ser, estar), que tiene dos: *was* y *were*. El participio es *been*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*work*",
+      "*go*",
+      "*be*"
+     ],
+     "rows": [
+      [
+       "I",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "he / she / it",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "we",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "they",
+       "worked",
+       "went",
+       "were"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Anna bought bread and milk on Monday.",
+       "El lunes Anna compró pan y leche."
+      ],
+      [
+       "The boy opened the door and went out.",
+       "El niño abrió la puerta y salió."
+      ],
+      [
+       "Grandfather had a dog.",
+       "El abuelo tenía un perro."
+      ],
+      [
+       "We were at school yesterday.",
+       "Ayer estuvimos en la escuela."
+      ],
+      [
+       "There was a wolf in the forest.",
+       "Había un lobo en el bosque."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "La pregunta y la negación con *did*",
+   "b": [
+    {
+     "t": "text",
+     "s": "En presente se pregunta con *do* o *does*; en pasado, con *did* para todas las personas. *did* ya indica el pasado; por eso, el verbo se queda en la forma básica: *Did you go?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you see my brother?",
+       "¿Viste a mi hermano?"
+      ],
+      [
+       "What did he do yesterday?",
+       "¿Qué hizo él ayer?"
+      ],
+      [
+       "I did not go to school on Monday.",
+       "El lunes no fui a la escuela."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Al hablar, *did not* se abrevia: *didn't*. Del mismo modo, *was not* — *wasn't*, *were not* — *weren't*. Si *who* es el sujeto («¿quién?»), no hace falta *did*: *Who opened the window?* — ¿Quién abrió la ventana?"
+    },
+    {
+     "t": "text",
+     "s": "Con *was* y *were* tampoco hace falta *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Was Mary at home?",
+       "¿Estaba Mary en casa?"
+      ],
+      [
+       "The children were not in the garden.",
+       "Los niños no estaban en el jardín."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have eaten* — he comido",
+   "b": [
+    {
+     "t": "text",
+     "s": "Usa *have* (con *he, she, it* — *has*) y el participio. En los verbos regulares, el participio es igual que el pasado: *worked*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*have*",
+      "*work*",
+      "*eat*"
+     ],
+     "rows": [
+      [
+       "I",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "he / she / it",
+       "has",
+       "worked",
+       "eaten"
+      ],
+      [
+       "we",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "they",
+       "have",
+       "worked",
+       "eaten"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "En la pregunta, *have* se coloca delante; en la negación se añade *not*. Al hablar se usan las formas cortas: *I've, he's, haven't, hasn't*."
+    },
+    {
+     "t": "text",
+     "s": "*already, just, never* y *ever* van normalmente delante del participio, y *yet*, al final de la oración."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you written the letter?",
+       "¿Has escrito la carta?"
+      ],
+      [
+       "He has already gone home.",
+       "Él ya se ha ido a casa."
+      ],
+      [
+       "The children have not done their homework yet.",
+       "Los niños todavía no han hecho los deberes."
+      ],
+      [
+       "I have never seen a wolf.",
+       "Nunca he visto un lobo."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Cuidado con dos oraciones parecidas:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paul has gone to London.",
+       "Paul se ha ido a Londres. (no está aquí)"
+      ],
+      [
+       "Paul has been to London.",
+       "Paul ha estado en Londres. (y ha vuelto)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "¿Qué forma elegir?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Si dices o preguntas cuándo ocurrió algo (*yesterday, on Monday, last year, two days ago, when?*), usa *I went*. Con estas palabras no se usa *I have gone*."
+    },
+    {
+     "t": "text",
+     "s": "Usa *I went* también cuando cuentas qué pasó entonces o cómo era algo y el momento queda claro por el relato: *The boy opened the door and went out.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lost my key yesterday.",
+       "Ayer perdí la llave."
+      ],
+      [
+       "I have lost my key.",
+       "He perdido la llave. (sigue sin aparecer)"
+      ],
+      [
+       "When did you see him?",
+       "¿Cuándo lo viste?"
+      ],
+      [
+       "Have you ever seen him?",
+       "¿Lo has visto alguna vez?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Con *just, already* y *yet*, en inglés británico se suele usar *have*; en Estados Unidos a menudo se dice también sin él:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have just seen Paul.",
+       "Acabo de ver a Paul. (así se suele decir en Gran Bretaña)"
+      ],
+      [
+       "I just saw Paul.",
+       "Acabo de ver a Paul. (así se dice a menudo en Estados Unidos)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuidado",
+   "b": [
+    {
+     "t": "text",
+     "s": "En España decimos «esta mañana he perdido la llave» aunque ya sea de noche. En inglés, si se nombra un momento ya terminado, no se usa *have*: *I lost my key this morning.* Lo mismo ocurre con *last year*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was in London last year.",
+       "El año pasado estuve en Londres."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Si algo empezó antes y continúa ahora, en español usamos el presente («vivo aquí desde hace diez años»), pero en inglés, *have* y el participio. De esto trata otra página."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have lived here for ten years.",
+       "Vivo aquí desde hace diez años."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduce",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ayer compré un libro.",
+       "I bought a book yesterday."
+      ],
+      [
+       "¿Trabajaste ayer?",
+       "Did you work yesterday?"
+      ],
+      [
+       "El lunes ella no vino a la escuela.",
+       "She did not come to school on Monday."
+      ],
+      [
+       "¿Dónde estuviste ayer?",
+       "Where were you yesterday?"
+      ],
+      [
+       "Vimos un lobo hace dos días.",
+       "We saw a wolf two days ago."
+      ],
+      [
+       "Nunca he estado en Londres.",
+       "I have never been to London."
+      ],
+      [
+       "Paul ya ha escrito esta carta.",
+       "Paul has already written this letter."
+      ],
+      [
+       "¿Han comido ya los niños? (con *yet*)",
+       "Have the children eaten yet?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado después de la lección 21"
+}

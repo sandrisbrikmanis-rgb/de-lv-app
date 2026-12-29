@@ -1,0 +1,266 @@
+{
+ "id": "pageCouldWould",
+ "title": "Ma võiksin, ma tahaksin",
+ "subtitle": "could, would, might",
+ "intro": "Kolm väikest sõna aitavad rääkida viisakalt ja ettevaatlikult: *could* (võiks, saaks), *would* (tahaks, teeks) ja *might* (võib-olla).",
+ "sections": [
+  {
+   "title": "Kolm sõna, üks vorm",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*could* (kud)",
+       "sain, oskasin; võiksin, saaksin"
+      ],
+      [
+       "*would* (wud)",
+       "-ks: tuleks, teeks"
+      ],
+      [
+       "*might* (mait)",
+       "võib-olla"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nende järel on põhivorm ilma sõnata *to* ja vorm on kõigil isikutel ühesugune. Küsimuses lähevad need ettepoole, eituses lisatakse *not*; sõna *do* ei ole vaja."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could you help me, please?",
+       "Kas te võiksite mind aidata?"
+      ],
+      [
+       "What would you do?",
+       "Mida sa teeksid?"
+      ],
+      [
+       "It might rain.",
+       "Võib-olla sajab vihma."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "would like",
+       "tahaks"
+      ],
+      [
+       "a cup of tea",
+       "tass teed"
+      ],
+      [
+       "coffee",
+       "kohv"
+      ],
+      [
+       "the movies",
+       "kino"
+      ],
+      [
+       "be able to",
+       "suutma, saama"
+      ],
+      [
+       "use",
+       "kasutama"
+      ],
+      [
+       "maybe",
+       "võib-olla"
+      ],
+      [
+       "swim",
+       "ujuma"
+      ],
+      [
+       "find",
+       "leidma"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*could* — sain ja võiksin",
+   "b": [
+    {
+     "t": "text",
+     "s": "Minevikus tähendab *could* „oskasin” või „sain”:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I could swim when I was five.",
+       "Ma oskasin ujuda, kui ma olin viieaastane."
+      ],
+      [
+       "She couldn't open the door.",
+       "Ta ei saanud ust lahti."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kui miski ühel korral õnnestus, öeldakse tavaliselt *was able to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We were able to open the window.",
+       "Meil õnnestus aken lahti teha."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Palves ja ettepanekus tähendab *could* „võiks”. See kõlab viisakamalt kui *can*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could I use your phone?",
+       "Kas ma võiksin teie telefoni kasutada?"
+      ],
+      [
+       "We could go to the movies.",
+       "Me võiksime kinno minna."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*would* — tahaks, teeks",
+   "b": [
+    {
+     "t": "text",
+     "s": "*I would like* on viisakas „ma tahaksin”. Vestluses öeldakse *I'd like*. *I want* kõlab palju otsesemalt."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I would like a cup of tea.",
+       "Ma tahaksin tassi teed."
+      ],
+      [
+       "I would like to go home.",
+       "Ma tahaksin koju minna."
+      ],
+      [
+       "Would you like some soup?",
+       "Kas te tahaksite suppi?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ära aja segi: *I like* räägib sellest, mis üldiselt meeldib, *I'd like* sellest, mida praegu tahad."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like tea.",
+       "Mulle maitseb tee."
+      ],
+      [
+       "I'd like tea, please.",
+       "Ma tahaksin teed, palun."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*might* ja *may* — võib-olla",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mõlemad tähendavad siin peaaegu sama: see on võimalik, aga ei ole kindel."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He might not come.",
+       "Võib-olla ta ei tule."
+      ],
+      [
+       "She may be at home.",
+       "Ta on võib-olla kodus."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*may be* kirjutatakse kahe sõnana, kui see on tegusõna. *maybe* ühe sõnana on „võib-olla” ja seisab kõige sagedamini lause alguses:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Maybe she is at home.",
+       "Võib-olla on ta kodus."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ma tahaksin tassi kohvi.",
+       "I would like a cup of coffee."
+      ],
+      [
+       "Kas sa tahaksid leiba?",
+       "Would you like some bread?"
+      ],
+      [
+       "Kas te võiksite akna kinni panna?",
+       "Could you close the window?"
+      ],
+      [
+       "Me võiksime koju jääda.",
+       "We could stay at home."
+      ],
+      [
+       "Ma oskasin lugeda, kui ma olin viieaastane.",
+       "I could read when I was five."
+      ],
+      [
+       "Ma ei suutnud võtit leida. (sõnaga *could*)",
+       "I could not find the key."
+      ],
+      [
+       "Ta on võib-olla haige. (naine; sõnaga *might*)",
+       "She might be sick."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 21. õppetundi"
+}

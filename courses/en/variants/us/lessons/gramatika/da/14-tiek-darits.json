@@ -1,0 +1,258 @@
+{
+ "id": "pagePassive",
+ "title": "Hvad der er bygget, og hvad der bliver lavet",
+ "subtitle": "it is made, it was built, I was told",
+ "intro": "Nogle gange er det ikke vigtigt, eller man ved ikke, hvem der gør noget: huset blev bygget, døren skal lukkes. På engelsk bruger man så *be* og den tredje form.",
+ "sections": [
+  {
+   "title": "Sådan danner man det",
+   "b": [
+    {
+     "t": "text",
+     "s": "*be* viser tiden, men den tredje form ændrer sig ikke."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is made*",
+       "bliver lavet, laves",
+       "som regel"
+      ],
+      [
+       "*is being repaired*",
+       "er ved at blive repareret",
+       "lige nu"
+      ],
+      [
+       "*was built*",
+       "blev bygget",
+       "i fortid"
+      ],
+      [
+       "*has been sold*",
+       "er blevet solgt, er solgt",
+       "det er allerede sket"
+      ],
+      [
+       "*will be opened*",
+       "vil blive åbnet, bliver åbnet",
+       "i fremtid"
+      ],
+      [
+       "*must be closed*",
+       "skal lukkes",
+       "det er nødvendigt"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paper is made from wood.",
+       "Papir laves af træ."
+      ],
+      [
+       "This house was built in 1920.",
+       "Dette hus blev bygget i 1920."
+      ],
+      [
+       "The car has been sold.",
+       "Bilen er blevet solgt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "build → *built* → *built*",
+       "bygge"
+      ],
+      [
+       "sell → *sold* → *sold*",
+       "sælge"
+      ],
+      [
+       "make → *made* → *made*",
+       "lave"
+      ],
+      [
+       "tell → *told* → *told*",
+       "sige, fortælle"
+      ],
+      [
+       "steal → *stole* → *stolen*",
+       "stjæle"
+      ],
+      [
+       "repair",
+       "reparere"
+      ],
+      [
+       "wait",
+       "vente"
+      ],
+      [
+       "phone",
+       "telefon"
+      ],
+      [
+       "hair",
+       "hår"
+      ],
+      [
+       "English",
+       "engelsk"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nogle flere tider",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The bridge is being repaired.",
+       "Broen er ved at blive repareret."
+      ],
+      [
+       "A new school will be opened here.",
+       "Her bliver der åbnet en ny skole."
+      ],
+      [
+       "The door must be closed.",
+       "Døren skal lukkes."
+      ],
+      [
+       "When was this bridge built?",
+       "Hvornår blev denne bro bygget?"
+      ],
+      [
+       "English is not spoken here.",
+       "Her tales der ikke engelsk."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når man alligevel siger, hvem der gjorde det, bruger man *by*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book was written by a teacher.",
+       "Bogen blev skrevet af en lærer."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jeg fik at vide, jeg fik",
+   "b": [
+    {
+     "t": "text",
+     "s": "På dansk siger man »jeg fik at vide«, og det bliver ikke sagt, hvem der fortalte det. På engelsk begynder man også med den person, der får noget at vide eller får en ting, men man bruger *be* og den tredje form:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was told to wait.",
+       "Jeg fik at vide, at jeg skulle vente."
+      ],
+      [
+       "We were given two keys.",
+       "Vi fik to nøgler. (nogen gav os dem)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "På dansk kan man sige »han fik stjålet sin telefon«. På engelsk begynder man her med tingen:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "His phone was stolen.",
+       "Hans telefon blev stjålet."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "En anden gør det for mig",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når en fagmand gør arbejdet for dig, siger man *have* + ting + tredje form. Det ligner »få bilen repareret« på dansk:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had my hair cut.",
+       "Jeg fik klippet mit hår. (jeg var hos frisøren)"
+      ],
+      [
+       "We are having the roof repaired.",
+       "Vi er ved at få repareret taget. (det gør en håndværker)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*I cut my hair* ville betyde, at man selv har klippet sit hår."
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Huset er blevet solgt. (med *have*)",
+       "The house has been sold."
+      ],
+      [
+       "Denne bog blev skrevet i London.",
+       "This book was written in London."
+      ],
+      [
+       "Hvornår blev dette hus bygget?",
+       "When was this house built?"
+      ],
+      [
+       "Her tales der engelsk.",
+       "English is spoken here."
+      ],
+      [
+       "Jeg fik at vide, at jeg skulle komme.",
+       "I was told to come."
+      ],
+      [
+       "Brevet blev skrevet af Anna. (med *by*)",
+       "The letter was written by Anna."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter siden »Fortid«"
+}

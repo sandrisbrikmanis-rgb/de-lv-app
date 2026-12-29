@@ -1,0 +1,223 @@
+{
+ "id": "pageWantYouTo",
+ "title": "Chci, abys…",
+ "subtitle": "I want you to come, let me go",
+ "intro": "Česky se říká „chci, abys přišel“. V angličtině tu slovo „aby“ není: *I want you to come* — doslova „chci tě přijít“.",
+ "sections": [
+  {
+   "title": "Hlavní myšlenka",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pořadí je takové: *want* + kdo (*me, you, him, her, us, them* nebo jméno, například *Paul*) + *to* + základní tvar."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want you to come.",
+       "Chci, abys přišel."
+      ],
+      [
+       "She wants me to help her.",
+       "Chce, abych jí pomohl."
+      ],
+      [
+       "We don't want him to know.",
+       "Nechceme, aby to věděl."
+      ],
+      [
+       "Do you want me to wait?",
+       "Chceš, abych počkal?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Zdvořilejší je *I'd like you to…*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I'd like you to read this.",
+       "Chtěl bych, aby sis tohle přečetl."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "říct, nařídit"
+      ],
+      [
+       "ask",
+       "ptát se; prosit, požádat"
+      ],
+      [
+       "let → *let* → *let*",
+       "nechat, dovolit"
+      ],
+      [
+       "make → *made* → *made*",
+       "přimět, donutit; dělat"
+      ],
+      [
+       "know",
+       "vědět"
+      ],
+      [
+       "wait",
+       "čekat"
+      ],
+      [
+       "stay",
+       "zůstat"
+      ],
+      [
+       "store",
+       "obchod"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Požádat a nařídit: *ask*, *tell*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Stejně se to říká i s *ask* (požádat) a *tell* (říct někomu, aby něco udělal):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I asked him to close the door.",
+       "Požádal jsem ho, aby zavřel dveře."
+      ],
+      [
+       "Mother told us to clean the room.",
+       "Matka nám řekla, abychom uklidili pokoj."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V záporu stojí *not* před *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me not to wait.",
+       "Řekl mi, abych nečekal."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bez *to*: *let* a *make*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *let* (nechat, dovolit) a *make* (přimět, donutit) je základní tvar bez *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Let me go!",
+       "Nech mě jít!"
+      ],
+      [
+       "My parents let me stay.",
+       "Rodiče mi dovolili zůstat."
+      ],
+      [
+       "The teacher made us write it again.",
+       "Učitel nás přiměl napsat to znovu."
+      ],
+      [
+       "Don't make me laugh!",
+       "Nerozesmívej mě!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Let's go!* znamená „Pojďme!“. Po *help* může *to* být, ale nemusí: *He helped me carry the bag.*"
+    }
+   ]
+  },
+  {
+   "title": "„Aby“ jako účel",
+   "b": [
+    {
+     "t": "text",
+     "s": "Říkáš-li, proč něco děláš ty sám, stačí *to* a základní tvar:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I came to help you.",
+       "Přišel jsem, abych ti pomohl."
+      ],
+      [
+       "He went to the store to buy milk.",
+       "Šel do obchodu koupit mléko."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Chci, abys pracoval.",
+       "I want you to work."
+      ],
+      [
+       "Chce, abychom počkali. (on)",
+       "He wants us to wait."
+      ],
+      [
+       "Nechci, aby to viděli.",
+       "I do not want them to see it."
+      ],
+      [
+       "Požádej ji, aby přišla!",
+       "Ask her to come!"
+      ],
+      [
+       "Řekla mi, abych nechodil. (s *tell*)",
+       "She told me not to go."
+      ],
+      [
+       "Nech ho mluvit!",
+       "Let him speak!"
+      ],
+      [
+       "Přišel jsem se najíst.",
+       "I came to eat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po stránce „Minulý čas“"
+}

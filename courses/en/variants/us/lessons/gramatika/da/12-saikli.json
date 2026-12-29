@@ -1,0 +1,267 @@
+{
+ "id": "pageConnectors",
+ "title": "Bindeord",
+ "subtitle": "so, although, while, until, so that",
+ "intro": "*and, or, but* og *because* kender du allerede. Her er nogle flere ord, som man forbinder sætninger med.",
+ "sections": [
+  {
+   "title": "Hvorfor og på trods af",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*so*",
+       "så, derfor"
+      ],
+      [
+       "*because of* + navneord",
+       "på grund af"
+      ],
+      [
+       "*although*",
+       "selv om, skønt"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It was raining, so we stayed at home.",
+       "Det regnede, så vi blev hjemme."
+      ],
+      [
+       "We stayed at home because of the rain.",
+       "Vi blev hjemme på grund af regnen."
+      ],
+      [
+       "Although it was raining, we went out.",
+       "Selv om det regnede, gik vi ud."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "stay",
+       "blive (et sted)"
+      ],
+      [
+       "wait",
+       "vente"
+      ],
+      [
+       "buy",
+       "købe"
+      ],
+      [
+       "wash",
+       "vaske"
+      ],
+      [
+       "understand",
+       "forstå"
+      ],
+      [
+       "tired",
+       "træt"
+      ],
+      [
+       "sleep",
+       "sove"
+      ],
+      [
+       "tomorrow",
+       "i morgen"
+      ],
+      [
+       "coffee",
+       "kaffe"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvornår?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*while*",
+       "mens",
+       "i løbet af den tid"
+      ],
+      [
+       "*until*",
+       "indtil, til",
+       "frem til det tidspunkt"
+      ],
+      [
+       "*as soon as*",
+       "så snart"
+      ],
+      [
+       "*before*",
+       "før, inden"
+      ],
+      [
+       "*after*",
+       "efter at"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bland ikke *while* og *until* sammen: *while* er »mens«, *until* er »indtil«:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait here while I buy the bread!",
+       "Vent her, mens jeg køber brødet!"
+      ],
+      [
+       "Wait here until I come back!",
+       "Vent her, indtil jeg kommer tilbage!"
+      ],
+      [
+       "Call me as soon as you get home!",
+       "Ring til mig, så snart du er hjemme!"
+      ],
+      [
+       "Wash your hands before you eat!",
+       "Vask dine hænder, før du spiser!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Efter disse ord taler man om fremtiden i nutid, uden *will*."
+    }
+   ]
+  },
+  {
+   "title": "Så og for at",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når det er en anden, der gør noget, siger man *so that*; bagefter står der ofte *can* eller *could*. På dansk er »så« tit nok. Når det er den samme person, er *to* ofte nok: *I came to help you.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Speak slowly so that I can understand you!",
+       "Tal langsomt, så jeg kan forstå dig!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Både … og, enten … eller, hverken … eller",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*both … and*",
+       "både … og"
+      ],
+      [
+       "*either … or*",
+       "enten … eller"
+      ],
+      [
+       "*neither … nor*",
+       "hverken … eller"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Both Paul and Mary are coming.",
+       "Både Paul og Mary kommer."
+      ],
+      [
+       "You can have either tea or coffee.",
+       "Du kan få enten te eller kaffe."
+      ],
+      [
+       "Neither Paul nor Mary came.",
+       "Hverken Paul eller Mary kom."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I *neither … nor* ligger nægtelsen allerede, og derfor skal der ikke også *not* med. Læg mærke til, at »eller« her hedder *nor*."
+    }
+   ]
+  },
+  {
+   "title": "Pas på",
+   "b": [
+    {
+     "t": "text",
+     "s": "På engelsk bruger man ikke *although* og *but* sammen i én sætning. Man bruger heller ikke *because* og *so* sammen. Ét af ordene er nok."
+    },
+    {
+     "t": "text",
+     "s": "Når sætningen begynder med *although, when, while* eller *because*, sætter man komma mellem delene. Når ordet står midt i sætningen, sætter man som regel ikke komma, selv om man ofte gør det på dansk."
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jeg kom ikke, fordi jeg var syg.",
+       "I did not come because I was sick."
+      ],
+      [
+       "Han var syg, så han kom ikke.",
+       "He was sick, so he did not come."
+      ],
+      [
+       "Selv om hun var træt, arbejdede hun.",
+       "Although she was tired, she worked."
+      ],
+      [
+       "Mens jeg læste, sov børnene. (*-ing* i begge dele)",
+       "While I was reading, the children were sleeping."
+      ],
+      [
+       "Vent, indtil jeg kommer!",
+       "Wait until I come!"
+      ],
+      [
+       "Luk døren, før du går ud!",
+       "Close the door before you go out!"
+      ],
+      [
+       "Kom enten i dag eller i morgen!",
+       "Come either today or tomorrow!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter siden »Hvad der var i gang, og hvordan det var før«"
+}

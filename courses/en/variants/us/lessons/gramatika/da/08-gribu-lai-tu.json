@@ -1,0 +1,223 @@
+{
+ "id": "pageWantYouTo",
+ "title": "Jeg vil have, at du …",
+ "subtitle": "I want you to come, let me go",
+ "intro": "På dansk siger man »jeg vil have, at du kommer«. På engelsk er der ikke noget »at du« her: *I want you to come* — ordret »jeg vil have dig til at komme«.",
+ "sections": [
+  {
+   "title": "Det vigtigste",
+   "b": [
+    {
+     "t": "text",
+     "s": "Rækkefølgen er sådan: *want* + hvem (*me, you, him, her, us, them* eller et navneord eller navn, for eksempel *Paul*) + *to* + grundform."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want you to come.",
+       "Jeg vil have, at du kommer."
+      ],
+      [
+       "She wants me to help her.",
+       "Hun vil have, at jeg hjælper hende."
+      ],
+      [
+       "We don't want him to know.",
+       "Vi vil ikke have, at han ved det."
+      ],
+      [
+       "Do you want me to wait?",
+       "Vil du have, at jeg venter?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Det er mere høfligt at sige *I'd like you to…*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I'd like you to read this.",
+       "Jeg vil gerne have, at du læser det her."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "sige (til), give besked om"
+      ],
+      [
+       "ask",
+       "spørge; bede (om)"
+      ],
+      [
+       "let → *let* → *let*",
+       "lade, give lov til"
+      ],
+      [
+       "make → *made* → *made*",
+       "få til at, tvinge; lave"
+      ],
+      [
+       "know",
+       "vide"
+      ],
+      [
+       "wait",
+       "vente"
+      ],
+      [
+       "stay",
+       "blive (et sted)"
+      ],
+      [
+       "store",
+       "butik, forretning"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bede om og give besked: *ask*, *tell*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Man siger det på samme måde med *ask* (bede om) og *tell* (sige, at nogen skal gøre noget):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I asked him to close the door.",
+       "Jeg bad ham om at lukke døren."
+      ],
+      [
+       "Mother told us to clean the room.",
+       "Mor sagde, at vi skulle gøre værelset rent."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I nægtelser står *not* foran *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me not to wait.",
+       "Han sagde, at jeg ikke skulle vente."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uden *to*: *let* og *make*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Efter *let* (lade) og *make* (få til at, tvinge) står grundformen uden *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Let me go!",
+       "Lad mig gå!"
+      ],
+      [
+       "My parents let me stay.",
+       "Mine forældre lod mig blive."
+      ],
+      [
+       "The teacher made us write it again.",
+       "Læreren fik os til at skrive det igen."
+      ],
+      [
+       "Don't make me laugh!",
+       "Få mig ikke til at grine!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Let's go!* betyder »Lad os gå!«. Efter *help* kan man bruge *to*, men man kan også lade være: *He helped me carry the bag.*"
+    }
+   ]
+  },
+  {
+   "title": "»For at« om et formål",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når man siger, hvorfor man selv gør noget, er *to* og grundformen nok. »For at« hedder altså bare *to*, ikke *for to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I came to help you.",
+       "Jeg kom for at hjælpe dig."
+      ],
+      [
+       "He went to the store to buy milk.",
+       "Han gik hen i butikken for at købe mælk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jeg vil have, at du arbejder.",
+       "I want you to work."
+      ],
+      [
+       "Han vil have, at vi venter.",
+       "He wants us to wait."
+      ],
+      [
+       "Jeg vil ikke have, at de ser det.",
+       "I do not want them to see it."
+      ],
+      [
+       "Bed hende om at komme!",
+       "Ask her to come!"
+      ],
+      [
+       "Hun sagde, at jeg ikke skulle gå. (med *tell*)",
+       "She told me not to go."
+      ],
+      [
+       "Lad ham tale!",
+       "Let him speak!"
+      ],
+      [
+       "Jeg kom for at spise.",
+       "I came to eat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter siden »Fortid«"
+}

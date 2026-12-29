@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "Ikkje sant? Eg også!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "På norsk held det med «ikkje sant?» (eller «vel?» etter ei nekting) og «eg også». På engelsk tek ein i begge tilfella opp att hjelpeverbet frå den første setninga.",
+ "sections": [
+  {
+   "title": "Kva ord skal ein ta opp att?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "det same ordet"
+      ],
+      [
+       "*have* med den tredje forma: *you have eaten*",
+       "*have* eller *has*"
+      ],
+      [
+       "vanleg presens: *you live, you have a car*",
+       "*do* eller *does*"
+      ],
+      [
+       "vanleg fortid: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Det er kaldt i dag, ikkje sant?"
+      ],
+      [
+       "You live here, don't you?",
+       "Du bur her, ikkje sant?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "Paul gjekk heim, ikkje sant?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "trøytt"
+      ],
+      [
+       "hungry",
+       "svolten"
+      ],
+      [
+       "tomorrow",
+       "i morgon"
+      ],
+      [
+       "know",
+       "vite"
+      ],
+      [
+       "think",
+       "tenkje, tru"
+      ],
+      [
+       "hope",
+       "håpe"
+      ],
+      [
+       "swim",
+       "symje"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ikkje sant?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Er setninga utan nekting, kjem det nekting til slutt. Har setninga nekting, er det inga nekting til slutt."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Ho kan symje, ikkje sant?"
+      ],
+      [
+       "You aren't ill, are you?",
+       "Du er ikkje sjuk, vel?"
+      ],
+      [
+       "They haven't come, have they?",
+       "Dei har ikkje kome, vel?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Til slutt står det alltid eit pronomen (*he, she, it* …), ikkje namnet *Paul*. Etter *I am* seier ein *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Når stemma går ned til slutt, ventar du berre at den andre er samd; når ho går opp, spør du på ordentleg."
+    }
+   ]
+  },
+  {
+   "title": "Eg også, ikkje eg heller",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Eg også.",
+       "svar på ei setning utan nekting"
+      ],
+      [
+       "*Neither … I.*",
+       "Ikkje eg heller.",
+       "svar på ei nekting"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Eg er trøytt. – Eg også."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Eg likar te. – Eg også."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "Eg likar ikkje suppe. – Ikkje eg heller."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "Mary gjekk heim, og det gjorde Paul også."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Enklare i samtale er *Me too* (eg også) og *Me neither* (ikkje eg heller)."
+    }
+   ]
+  },
+  {
+   "title": "Korte svar",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "Har du ete? – Ja, det har eg."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "Kjem han? – Nei, det gjer han ikkje."
+      ],
+      [
+       "Is he ill? – I think so.",
+       "Er han sjuk? – Eg trur det."
+      ],
+      [
+       "Is he ill? – I don't think so.",
+       "Er han sjuk? – Eg trur ikkje det."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "Regnar det? – Eg håpar ikkje det."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Du er trøytt, ikkje sant?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Ho arbeider her, ikkje sant?",
+       "She works here, doesn't she?"
+      ],
+      [
+       "Dei kom, ikkje sant?",
+       "They came, didn't they?"
+      ],
+      [
+       "Du kan ikkje kome, vel?",
+       "You can't come, can you?"
+      ],
+      [
+       "Eg er svolten. – Eg også. (med *so*)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "Eg veit ikkje. – Ikkje eg heller. (med *neither*)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "Kjem han? – Eg trur det.",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter sidene «Fortid» og «Framtid»"
+}

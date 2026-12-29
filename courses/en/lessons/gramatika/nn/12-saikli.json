@@ -1,0 +1,267 @@
+{
+ "id": "pageConnectors",
+ "title": "Konjunksjonar",
+ "subtitle": "so, although, while, until, so that",
+ "intro": "*and, or, but* og *because* kan du alt. Her er nokre fleire ord som bind saman setningar.",
+ "sections": [
+  {
+   "title": "Kvifor og trass i kva",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*so*",
+       "så, difor"
+      ],
+      [
+       "*because of* + substantiv",
+       "på grunn av"
+      ],
+      [
+       "*although*",
+       "sjølv om, enda"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It was raining, so we stayed at home.",
+       "Det regna, så vi vart heime."
+      ],
+      [
+       "We stayed at home because of the rain.",
+       "Vi vart heime på grunn av regnet."
+      ],
+      [
+       "Although it was raining, we went out.",
+       "Sjølv om det regna, gjekk vi ut."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "stay",
+       "bli (verande)"
+      ],
+      [
+       "wait",
+       "vente"
+      ],
+      [
+       "buy",
+       "kjøpe"
+      ],
+      [
+       "wash",
+       "vaske"
+      ],
+      [
+       "understand",
+       "forstå, skjøne"
+      ],
+      [
+       "tired",
+       "trøytt"
+      ],
+      [
+       "sleep",
+       "sove"
+      ],
+      [
+       "tomorrow",
+       "i morgon"
+      ],
+      [
+       "coffee",
+       "kaffi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Når?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*while*",
+       "medan",
+       "på same tid"
+      ],
+      [
+       "*until*",
+       "til, heilt til",
+       "fram til den augneblinken"
+      ],
+      [
+       "*as soon as*",
+       "så snart"
+      ],
+      [
+       "*before*",
+       "før"
+      ],
+      [
+       "*after*",
+       "etter at"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Skilnaden mellom *while* og *until* er den same som mellom «medan» og «til» på norsk:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait here while I buy the bread!",
+       "Vent her medan eg kjøper brødet!"
+      ],
+      [
+       "Wait here until I come back!",
+       "Vent her til eg kjem tilbake!"
+      ],
+      [
+       "Call me as soon as you get home!",
+       "Ring meg så snart du kjem heim!"
+      ],
+      [
+       "Wash your hands before you eat!",
+       "Vask hendene før du et!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Etter desse orda snakkar ein om framtida i presens, utan *will*."
+    }
+   ]
+  },
+  {
+   "title": "Slik at",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når det er ein annan som gjer noko, seier du *so that*; etter det kjem ofte *can* eller *could*. Når det er den same personen, held det ofte med *to*: *I came to help you.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Speak slowly so that I can understand you!",
+       "Snakk sakte, slik at eg kan forstå deg!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Både … og, anten … eller, verken … eller",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*both … and*",
+       "både … og"
+      ],
+      [
+       "*either … or*",
+       "anten … eller"
+      ],
+      [
+       "*neither … nor*",
+       "verken … eller"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Both Paul and Mary are coming.",
+       "Både Paul og Mary kjem."
+      ],
+      [
+       "You can have either tea or coffee.",
+       "Du kan få anten te eller kaffi."
+      ],
+      [
+       "Neither Paul nor Mary came.",
+       "Verken Paul eller Mary kom."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *neither … nor* er nektinga alt uttrykt, difor trengst ikkje *not*."
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "På engelsk brukar ein ikkje *although* og *but* saman i ei setning. Heller ikkje *because* og *so* brukar ein saman. Det held med eitt av dei."
+    },
+    {
+     "t": "text",
+     "s": "Når setninga byrjar med *although, when, while* eller *because*, skil ein delane med komma. Når ordet står midt i, set ein vanlegvis ikkje komma."
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Eg kom ikkje fordi eg var sjuk.",
+       "I did not come because I was ill."
+      ],
+      [
+       "Han var sjuk, så han kom ikkje.",
+       "He was ill, so he did not come."
+      ],
+      [
+       "Sjølv om ho var trøytt, arbeidde ho.",
+       "Although she was tired, she worked."
+      ],
+      [
+       "Medan eg las, sov borna. (*-ing* i begge delane)",
+       "While I was reading, the children were sleeping."
+      ],
+      [
+       "Vent til eg kjem!",
+       "Wait until I come!"
+      ],
+      [
+       "Lat att døra før du går ut!",
+       "Close the door before you go out!"
+      ],
+      [
+       "Kom anten i dag eller i morgon!",
+       "Come either today or tomorrow!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter sida «Kva som gjekk føre seg, og korleis det var før»"
+}

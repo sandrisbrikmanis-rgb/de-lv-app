@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "Kuinka kauan?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "Suomessa sanotaan ”olen asunut täällä kymmenen vuotta”. Myös englannissa tarvitaan *have*, koska puhutaan ajasta menneestä tähän hetkeen. Suomen ”asun täällä jo kymmenettä vuotta” on preesensissä, mutta englannissa preesens ei tässä sovi.",
+ "sections": [
+  {
+   "title": "Aiemmasta ajasta tähän hetkeen",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos jokin alkoi aiemmin ja jatkuu yhä, sano *have* tai *has* ja kolmas muoto."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "Olemme asuneet tässä talossa viisi vuotta."
+      ],
+      [
+       "I have known Paul since January.",
+       "Olen tuntenut Paulin tammikuusta lähtien."
+      ],
+      [
+       "She has been ill since Monday.",
+       "Hän on ollut sairaana maanantaista lähtien."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tässä merkityksessä ei voi sanoa *I live here for five years*."
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "kuinka kauan"
+      ],
+      [
+       "for",
+       "(niin ja niin) kauan, jonkin ajan"
+      ],
+      [
+       "since",
+       "jostakin lähtien"
+      ],
+      [
+       "week",
+       "viikko"
+      ],
+      [
+       "May",
+       "toukokuu"
+      ],
+      [
+       "wait",
+       "odottaa"
+      ],
+      [
+       "know → *knew* → *known*",
+       "tietää, tuntea"
+      ],
+      [
+       "all day",
+       "koko päivän"
+      ],
+      [
+       "hour",
+       "tunti"
+      ],
+      [
+       "shop",
+       "kauppa"
+      ],
+      [
+       "learn English",
+       "opiskella englantia"
+      ],
+      [
+       "for a long time",
+       "kauan, pitkään"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* vai *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + kuinka kauan",
+       "*for two hours* — kaksi tuntia",
+       "tunnit, päivät, vuodet"
+      ],
+      [
+       "*since* + mistä hetkestä lähtien",
+       "*since Monday* — maanantaista lähtien",
+       "päivä, kuukausi, vuosi, tapahtuma"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop has been closed for a week.",
+       "Kauppa on ollut suljettuna viikon."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Minulla on ollut tämä laukku viime vuodesta lähtien."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "Hän on pitänyt musiikista lapsesta asti."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — tekeminen, joka jatkuu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos haluat korostaa, että tekeminen on jatkunut koko ajan tai on juuri päättynyt, sano *have been* tai *has been* ja verbi, jossa on *-ing*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "Kuinka kauan olet odottanut?"
+      ],
+      [
+       "It has been raining all day.",
+       "On satanut koko päivän."
+      ],
+      [
+       "We have been learning English since January.",
+       "Olemme opiskelleet englantia tammikuusta lähtien."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "Kätesi ovat likaiset. Oletko kaivanut maata?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Verbeistä *be, know, like* ja verbistä *have*, kun se tarkoittaa ”minulla on”, ei tavallisesti käytetä tätä muotoa: *I have known him for years.* Verbeillä *live* ja *work* molemmat muodot sopivat."
+    }
+   ]
+  },
+  {
+   "title": "Jatkuuko se yhä?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*for* sopii myös tavalliseen menneen ajan muotoon. Silloin kaikki on jo päättynyt:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Asuin Lontoossa kaksi vuotta. (en enää)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "Olen asunut Lontoossa kaksi vuotta. (asun yhä)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* ja *this week* eivät ole vielä päättyneet, joten niiden kanssa käytetään usein sanaa *have*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "Olen kirjoittanut tänään kolme kirjettä."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kuinka kauan olet asunut täällä? (ilman päätettä *-ing*)",
+       "How long have you lived here?"
+      ],
+      [
+       "Paul on ollut sairaana tiistaista lähtien.",
+       "Paul has been ill since Tuesday."
+      ],
+      [
+       "Olen tuntenut hänet viisi vuotta. (miehen)",
+       "I have known him for five years."
+      ],
+      [
+       "Olen odottanut kaksi tuntia. (päätteen *-ing* kanssa)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "On satanut kolme tuntia. (päätteen *-ing* kanssa)",
+       "It has been raining for three hours."
+      ],
+      [
+       "Meillä on ollut tämä koira toukokuusta lähtien.",
+       "We have had this dog since May."
+      ],
+      [
+       "Hän (nainen) teki työtä Lontoossa kaksi vuotta. (ei enää)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan sivun ”Mennyt aika” jälkeen"
+}

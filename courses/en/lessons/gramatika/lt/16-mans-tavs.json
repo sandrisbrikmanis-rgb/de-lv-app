@@ -1,0 +1,237 @@
+{
+ "id": "pagePossessive",
+ "title": "Mano, tavo, kieno?",
+ "subtitle": "mine, yours, whose",
+ "intro": "*my, your, his* jau žinai: jie stovi prieš daiktavardį. Čia yra formos, kurios stovi vienos pačios: ši knyga yra mano — *mine*. Lietuviškai abiem atvejais tinka „mano“.",
+ "sections": [
+  {
+   "title": "*my* ar *mine*?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "su daiktavardžiu",
+      "be daiktavardžio"
+     ],
+     "rows": [
+      [
+       "*my* book",
+       "*mine*"
+      ],
+      [
+       "*your* book",
+       "*yours*"
+      ],
+      [
+       "*his* book",
+       "*his*"
+      ],
+      [
+       "*her* book",
+       "*hers*"
+      ],
+      [
+       "*our* book",
+       "*ours*"
+      ],
+      [
+       "*their* book",
+       "*theirs*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This book is mine.",
+       "Ši knyga yra mano."
+      ],
+      [
+       "Is this key yours?",
+       "Ar šis raktas tavo?"
+      ],
+      [
+       "Our house is old, but theirs is new.",
+       "Mūsų namas senas, o jų — naujas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Vienas mano draugas“ angliškai yra *a friend of mine*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A friend of mine lives here.",
+       "Čia gyvena vienas mano draugas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "own",
+       "savas, nuosavas"
+      ],
+      [
+       "end",
+       "pabaiga, galas"
+      ],
+      [
+       "wash",
+       "plauti"
+      ],
+      [
+       "sell → *sold*",
+       "parduoti"
+      ],
+      [
+       "food",
+       "maistas, ėdalas"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kieno? Kam priklauso?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Whose bag is this?",
+       "Kieno šis krepšys?"
+      ],
+      [
+       "Whose are these shoes?",
+       "Kieno šie batai?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nesupainiok: *whose* yra „kieno“, o *who's* yra trumpasis *who is* arba *who has*. Abu tariami vienodai (hūz)."
+    }
+   ]
+  },
+  {
+   "title": "„Savo“ angliškai",
+   "b": [
+    {
+     "t": "text",
+     "s": "Atskiro žodžio „savo“ nėra. Sakoma *my, his, her* … — pagal tai, kas daro. Prieš kūno dalis ir drabužius jis paprastai nepraleidžiamas."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He loves his son.",
+       "Jis myli savo sūnų."
+      ],
+      [
+       "I am washing my hands.",
+       "Aš plaunuosi rankas."
+      ],
+      [
+       "I have my own room.",
+       "Aš turiu savo atskirą kambarį."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*Paul's* ar *of*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Žmonėms ir gyvūnams pridedama *'s*. Daugiskaitai, kuri jau baigiasi *-s*, pridedamas tik apostrofas: *my brother's car* — vieno brolio, *my brothers' car* — kelių brolių. Bet: *the children's room* — vaikų kambarys."
+    },
+    {
+     "t": "text",
+     "s": "Apie daiktus ir vietas dažnai sakoma *of*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We live at the end of the street.",
+       "Mes gyvename gatvės gale."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį: *its* ir *it's*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*its* be apostrofo yra „jo, jos, savo“, o *it's* yra trumpasis *it is* arba *it has*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The dog is eating its food.",
+       "Šuo ėda savo maistą."
+      ],
+      [
+       "It's a big dog.",
+       "Tai didelis šuo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Šis krepšys yra mano.",
+       "This bag is mine."
+      ],
+      [
+       "Kieno šis raktas?",
+       "Whose key is this?"
+      ],
+      [
+       "Ar šis šuo tavo?",
+       "Is this dog yours?"
+      ],
+      [
+       "Tai ne jos knyga, ji yra mano.",
+       "It is not her book; it is mine."
+      ],
+      [
+       "Jie pardavė savo namą.",
+       "They sold their house."
+      ],
+      [
+       "Paulas yra vienas mano draugas. (su *mine*)",
+       "Paul is a friend of mine."
+      ],
+      [
+       "Ji turi nuosavą automobilį.",
+       "She has her own car."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 21 pamokos"
+}

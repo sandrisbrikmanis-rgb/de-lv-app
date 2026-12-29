@@ -1,0 +1,294 @@
+{
+ "id": "pageAdverbs",
+ "title": "Sempre, spesso, troppo, abbastanza",
+ "subtitle": "always, often, well, too, enough",
+ "intro": "In italiano «sempre» e «spesso» stanno di solito dopo il verbo: «viene sempre tardi». In inglese queste parole hanno un posto fisso.",
+ "sections": [
+  {
+   "title": "Quanto spesso?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*always*",
+       "sempre"
+      ],
+      [
+       "*usually*",
+       "di solito"
+      ],
+      [
+       "*often*",
+       "spesso"
+      ],
+      [
+       "*sometimes*",
+       "a volte"
+      ],
+      [
+       "*rarely*",
+       "raramente"
+      ],
+      [
+       "*never*",
+       "non … mai"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Stanno prima del verbo, ma dopo *am, is, are, was, were*. Se c’è un ausiliare (*can, have, will* …), stanno dopo l’ausiliare."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He always comes late.",
+       "Viene sempre tardi."
+      ],
+      [
+       "She is often tired.",
+       "È spesso stanca."
+      ],
+      [
+       "I can never find my key.",
+       "Non riesco mai a trovare la mia chiave."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Con *never* il verbo è senza *not*, mentre in italiano c’è «non … mai». *sometimes* e *usually* possono stare anche all’inizio della frase:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sometimes I walk to school.",
+       "A volte vado a scuola a piedi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Le espressioni più lunghe di solito stanno alla fine della frase:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We eat together twice a week.",
+       "Mangiamo insieme due volte alla settimana."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocaboli",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "late",
+       "tardi"
+      ],
+      [
+       "tired",
+       "stanco"
+      ],
+      [
+       "find",
+       "trovare"
+      ],
+      [
+       "walk",
+       "andare a piedi, camminare"
+      ],
+      [
+       "twice a week",
+       "due volte alla settimana"
+      ],
+      [
+       "music",
+       "musica"
+      ],
+      [
+       "sound",
+       "suonare, sembrare (all’ascolto)"
+      ],
+      [
+       "wait",
+       "aspettare"
+      ],
+      [
+       "happy",
+       "felice, contento"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Come lo fa?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Alla maggior parte delle parole si aggiunge *-ly*, come in italiano «-mente»: *slow* → *slowly*, *quick* → *quickly*, *happy* → *happily*. Alcune vanno imparate:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "good → *well*",
+       "buono, bravo → bene"
+      ],
+      [
+       "fast → *fast*",
+       "veloce → velocemente"
+      ],
+      [
+       "hard → *hard*",
+       "duro, difficile → con impegno, forte"
+      ],
+      [
+       "late → *late*",
+       "tardo, in ritardo → tardi"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works hard.",
+       "Lavora con impegno."
+      ],
+      [
+       "She hardly works.",
+       "Non lavora quasi per niente."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Come vedi, *hardly* non significa «con impegno», ma «quasi per niente»."
+    },
+    {
+     "t": "text",
+     "s": "Dopo *be, look* (sembrare, avere l’aria), *taste, sound* e *feel* (sentirsi) ci vuole la parola senza *-ly*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The soup tastes good.",
+       "La minestra è buona."
+      ],
+      [
+       "You look tired.",
+       "Hai l’aria stanca."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Non separare il verbo dal complemento",
+   "b": [
+    {
+     "t": "text",
+     "s": "In italiano si dice «mi piace molto la musica», «parla bene l’inglese». In inglese tra il verbo e il complemento non si mette niente; *very much* e *well* vengono dopo:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like music very much.",
+       "Mi piace molto la musica."
+      ],
+      [
+       "She speaks English well.",
+       "Parla bene l’inglese."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Troppo e abbastanza",
+   "b": [
+    {
+     "t": "text",
+     "s": "*too* (troppo) sta davanti. *enough* (abbastanza) sta dopo l’aggettivo, ma prima del nome."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The table is too big.",
+       "Il tavolo è troppo grande."
+      ],
+      [
+       "The tea isn't warm enough.",
+       "Il tè non è abbastanza caldo."
+      ],
+      [
+       "We have enough bread.",
+       "Abbiamo abbastanza pane."
+      ],
+      [
+       "He is too young to drive.",
+       "È troppo giovane per guidare."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Non confondere: *very big* è «molto grande», *too big* è «troppo grande»."
+    }
+   ]
+  },
+  {
+   "title": "Traduci",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Lei è sempre felice.",
+       "She is always happy."
+      ],
+      [
+       "La sera leggo spesso.",
+       "I often read in the evenings."
+      ],
+      [
+       "Lui non lavora mai il lunedì.",
+       "He never works on Mondays."
+      ],
+      [
+       "Lei canta molto bene.",
+       "She sings very well."
+      ],
+      [
+       "Questa borsa è troppo pesante.",
+       "This bag is too heavy."
+      ],
+      [
+       "L’acqua è abbastanza calda? (con *warm*)",
+       "Is the water warm enough?"
+      ],
+      [
+       "Non abbiamo abbastanza tempo. (con *not*)",
+       "We do not have enough time."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Consigliata dopo la lezione 21"
+}

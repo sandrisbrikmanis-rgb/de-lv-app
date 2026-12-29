@@ -1,0 +1,240 @@
+{
+ "id": "pageReported",
+ "title": "Han sa at …",
+ "subtitle": "he said he was sick, she asked where I lived",
+ "intro": "Når du gjengir det andre har sagt, går tiden etter *said* vanligvis ett skritt tilbake: *he said he was sick*. Det er som på norsk: han sa at han var syk.",
+ "sections": [
+  {
+   "title": "Ett skritt tilbake",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*am, is* → *was*, *are* → *were*",
+       "er"
+      ],
+      [
+       "*live* → *lived*",
+       "bor"
+      ],
+      [
+       "*went, have gone* → *had gone*",
+       "gikk, har gått"
+      ],
+      [
+       "*will* → *would*",
+       "skal, kommer til å"
+      ],
+      [
+       "*can* → *could*",
+       "kan"
+      ],
+      [
+       "*must, have to* → *had to*",
+       "må"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He said that he was sick.",
+       "Han sa at han var syk."
+      ],
+      [
+       "She said she would come.",
+       "Hun sa at hun skulle komme."
+      ],
+      [
+       "Paul said he couldn't swim.",
+       "Paul sa at han ikke kunne svømme."
+      ],
+      [
+       "They said they had seen a wolf.",
+       "De sa at de hadde sett en ulv."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ordet *that* (at) kan utelates. Man setter ikke komma foran det."
+    },
+    {
+     "t": "text",
+     "s": "Også personen og tidsuttrykkene endres: *I* → *he* eller *she*, *tomorrow* → *the next day*, *yesterday* → *the day before*."
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "å si (til noen), å fortelle"
+      ],
+      [
+       "swim",
+       "å svømme"
+      ],
+      [
+       "tired",
+       "trett"
+      ],
+      [
+       "hungry",
+       "sulten"
+      ],
+      [
+       "know",
+       "å vite"
+      ],
+      [
+       "station",
+       "stasjon"
+      ],
+      [
+       "happy",
+       "glad, lykkelig"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Når tiden ikke endres",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når det står presens først, beholder man tiden som den var. Også etter *said* kan man la være å endre tiden hvis det fortsatt er slik:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He says he is sick.",
+       "Han sier at han er syk."
+      ],
+      [
+       "She said she lives in London.",
+       "Hun sa at hun bor i London. (fortsatt)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*say* eller *tell*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Etter *tell* sier man med en gang hvem man snakker til. Etter *say* nevner man ikke personen, eller man setter *to* foran."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me that he was tired.",
+       "Han sa til meg at han var trett."
+      ],
+      [
+       "What did she say to you?",
+       "Hva sa hun til deg?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hun spurte hvor …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når man gjengir et spørsmål, er ordstillingen som i en vanlig setning: Man trenger ikke *do, does, did*. «Om» heter *if*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She asked where I lived.",
+       "Hun spurte hvor jeg bodde."
+      ],
+      [
+       "He asked if I was hungry.",
+       "Han spurte om jeg var sulten."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Det er likedan i høflige spørsmål og etter *I don't know*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Do you know where the station is?",
+       "Vet du hvor stasjonen er?"
+      ],
+      [
+       "I don't know what he wants.",
+       "Jeg vet ikke hva han vil ha."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når du gjengir en oppfordring eller en ordre, sier du *ask* eller *tell* og *to*: *He told me to wait.* — Han sa at jeg skulle vente."
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hun sa at hun var glad.",
+       "She said that she was happy."
+      ],
+      [
+       "Han sa at han skulle hjelpe. (med *would*)",
+       "He said that he would help."
+      ],
+      [
+       "Jeg sa til ham at jeg ikke hadde tid. (med *tell* og *no*)",
+       "I told him that I had no time."
+      ],
+      [
+       "Mary sier at hun er syk.",
+       "Mary says that she is sick."
+      ],
+      [
+       "Hun spurte hvor Paul var.",
+       "She asked where Paul was."
+      ],
+      [
+       "Han spurte om jeg kunne synge.",
+       "He asked if I could sing."
+      ],
+      [
+       "Vet du hvor han bor?",
+       "Do you know where he lives?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter sidene «Fortid» og «Hva som pågikk, og hvordan det var før»"
+}

@@ -1,0 +1,267 @@
+{
+ "id": "pageConnectors",
+ "title": "Spójniki",
+ "subtitle": "so, although, while, until, so that",
+ "intro": "*and, or, but* i *because* już znasz. Tutaj jest jeszcze kilka słów, którymi łączy się zdania.",
+ "sections": [
+  {
+   "title": "Dlaczego i mimo czego",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*so*",
+       "więc, dlatego"
+      ],
+      [
+       "*because of* + rzeczownik",
+       "z powodu"
+      ],
+      [
+       "*although*",
+       "chociaż, mimo że"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It was raining, so we stayed at home.",
+       "Padało, więc zostaliśmy w domu."
+      ],
+      [
+       "We stayed at home because of the rain.",
+       "Zostaliśmy w domu z powodu deszczu."
+      ],
+      [
+       "Although it was raining, we went out.",
+       "Chociaż padało, wyszliśmy na dwór."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "stay",
+       "zostawać"
+      ],
+      [
+       "wait",
+       "czekać"
+      ],
+      [
+       "buy",
+       "kupować"
+      ],
+      [
+       "wash",
+       "myć"
+      ],
+      [
+       "understand",
+       "rozumieć"
+      ],
+      [
+       "tired",
+       "zmęczony"
+      ],
+      [
+       "sleep",
+       "spać"
+      ],
+      [
+       "tomorrow",
+       "jutro"
+      ],
+      [
+       "coffee",
+       "kawa"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kiedy?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*while*",
+       "podczas gdy, kiedy",
+       "w tym samym czasie"
+      ],
+      [
+       "*until*",
+       "aż, dopóki nie",
+       "do tej chwili"
+      ],
+      [
+       "*as soon as*",
+       "gdy tylko"
+      ],
+      [
+       "*before*",
+       "zanim"
+      ],
+      [
+       "*after*",
+       "po tym, jak"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*while* mówi, co dzieje się w tym samym czasie, a *until* — do kiedy coś trwa. Po polsku mówimy „dopóki nie wrócę”, ale po *until* nie dodaje się *not*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait here while I buy the bread!",
+       "Poczekaj tutaj, podczas gdy ja będę kupować chleb!"
+      ],
+      [
+       "Wait here until I come back!",
+       "Poczekaj tutaj, dopóki nie wrócę!"
+      ],
+      [
+       "Call me as soon as you get home!",
+       "Zadzwoń do mnie, gdy tylko dotrzesz do domu!"
+      ],
+      [
+       "Wash your hands before you eat!",
+       "Umyj ręce, zanim zaczniesz jeść!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po tych słowach o przyszłości mówi się w czasie teraźniejszym, bez *will*."
+    }
+   ]
+  },
+  {
+   "title": "Żeby",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jeśli drugą czynność wykonuje ktoś inny, powiedz *so that*; po nim często stoi *can* lub *could*. Jeśli obie czynności wykonuje ta sama osoba, często wystarczy *to*: *I came to help you.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Speak slowly so that I can understand you!",
+       "Mów wolno, żebym mógł cię zrozumieć!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Zarówno… jak i, albo… albo, ani… ani",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*both … and*",
+       "zarówno … jak i"
+      ],
+      [
+       "*either … or*",
+       "albo … albo"
+      ],
+      [
+       "*neither … nor*",
+       "ani … ani"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Both Paul and Mary are coming.",
+       "Przyjdą zarówno Paul, jak i Mary."
+      ],
+      [
+       "You can have either tea or coffee.",
+       "Możesz dostać albo herbatę, albo kawę."
+      ],
+      [
+       "Neither Paul nor Mary came.",
+       "Ani Paul, ani Mary nie przyszli."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po polsku przy „ani… ani” jest jeszcze „nie”. W *neither … nor* przeczenie już się zawiera, dlatego *not* nie jest potrzebne."
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po angielsku w jednym zdaniu nie używa się razem *although* i *but*. Nie używa się też razem *because* i *so*. Wystarczy jedno."
+    },
+    {
+     "t": "text",
+     "s": "Jeśli zdanie zaczyna się od *although, when, while* lub *because*, części oddziela się przecinkiem. Jeśli to słowo stoi w środku, przecinka zwykle się nie stawia, inaczej niż po polsku."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nie przyszedłem, bo byłem chory.",
+       "I did not come because I was sick."
+      ],
+      [
+       "Był chory, więc nie przyszedł.",
+       "He was sick, so he did not come."
+      ],
+      [
+       "Chociaż była zmęczona, pracowała.",
+       "Although she was tired, she worked."
+      ],
+      [
+       "Kiedy czytałem, dzieci spały. (z *while*, w obu częściach *-ing*)",
+       "While I was reading, the children were sleeping."
+      ],
+      [
+       "Poczekaj, aż przyjdę!",
+       "Wait until I come!"
+      ],
+      [
+       "Zamknij drzwi, zanim wyjdziesz!",
+       "Close the door before you go out!"
+      ],
+      [
+       "Przyjdź albo dziś, albo jutro!",
+       "Come either today or tomorrow!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po stronie „Co się właśnie działo i jak było dawniej”"
+}

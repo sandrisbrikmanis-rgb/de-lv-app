@@ -1,0 +1,557 @@
+{
+ "id": "pagePast",
+ "title": "Mennyt aika",
+ "subtitle": "I went, I have gone",
+ "intro": "Englannissa menneestä ajasta puhutaan useimmiten kahdella muodolla: *I went* ja *I have gone*. Suomessakin on kaksi muotoa, ”menin” ja ”olen mennyt”, mutta niitä ei aina käytetä samoissa kohdissa.",
+ "sections": [
+  {
+   "title": "Kaksi menneen ajan muotoa",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I ate*",
+       "söin",
+       "tapahtui ja päättyi: eilen, maanantaina, viime vuonna"
+      ],
+      [
+       "*I have eaten*",
+       "olen syönyt",
+       "tärkeää on tulos nyt tai se, onko jotakin elämässä tapahtunut; ei sanota, milloin se tapahtui"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I ate two apples yesterday.",
+       "Söin eilen kaksi omenaa."
+      ],
+      [
+       "I have eaten your apple.",
+       "Olen syönyt omenasi. (sitä ei enää ole)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "yesterday",
+       "eilen"
+      ],
+      [
+       "on Monday",
+       "maanantaina"
+      ],
+      [
+       "last year",
+       "viime vuonna"
+      ],
+      [
+       "ago",
+       "sitten (*two days ago* — kaksi päivää sitten)"
+      ],
+      [
+       "already",
+       "jo"
+      ],
+      [
+       "yet",
+       "jo (kysymyksessä), vielä (kiellossa)"
+      ],
+      [
+       "just",
+       "juuri, äsken"
+      ],
+      [
+       "ever",
+       "koskaan, joskus"
+      ],
+      [
+       "never",
+       "ei koskaan"
+      ],
+      [
+       "lose",
+       "kadottaa, hukata"
+      ],
+      [
+       "homework",
+       "kotitehtävät"
+      ],
+      [
+       "for ten years",
+       "kymmenen vuotta (niin kauan)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I worked* — lisätään *-ed*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Useimpiin verbeihin lisätään menneessä ajassa *-ed*. Muoto on sama kaikissa persoonissa."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "work → *worked*",
+       "tehdä työtä"
+      ],
+      [
+       "dance → *danced*",
+       "tanssia; lopussa on jo *-e*, joten lisätään vain *-d*"
+      ],
+      [
+       "study → *studied*",
+       "opiskella; konsonantti + *-y* muuttuu muotoon *-ied*"
+      ],
+      [
+       "play → *played*",
+       "leikkiä, pelata; ennen kirjainta *-y* on vokaali, joten mikään ei muutu"
+      ],
+      [
+       "chop → *chopped*",
+       "hakata, pilkkoa; lyhyen sanan loppukonsonantti kirjoitetaan usein kahdesti"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ääntäminen: *worked* (wöörkt), *played* (pleid). Vain kirjainten *t* ja *d* jälkeen kuuluu yksi tavu lisää: *wanted* (WAANtid)."
+    }
+   ]
+  },
+  {
+   "title": "*I went* — epäsäännölliset verbit",
+   "b": [
+    {
+     "t": "text",
+     "s": "Monilla usein käytetyillä verbeillä on oma menneen ajan muotonsa. Opettele heti kolme muotoa: perusmuoto, menneen ajan muoto ja kolmas muoto, jota käytetään yhdessä sanan *have* kanssa."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "be → *was / were* → *been*",
+       "olla"
+      ],
+      [
+       "go → *went* → *gone*",
+       "mennä"
+      ],
+      [
+       "come → *came* → *come*",
+       "tulla"
+      ],
+      [
+       "see → *saw* → *seen*",
+       "nähdä"
+      ],
+      [
+       "eat → *ate* → *eaten*",
+       "syödä"
+      ],
+      [
+       "take → *took* → *taken*",
+       "ottaa"
+      ],
+      [
+       "give → *gave* → *given*",
+       "antaa"
+      ],
+      [
+       "write → *wrote* → *written*",
+       "kirjoittaa"
+      ],
+      [
+       "do → *did* → *done*",
+       "tehdä"
+      ],
+      [
+       "have → *had* → *had*",
+       "olla jollakulla (minulla on)"
+      ],
+      [
+       "say → *said* → *said*",
+       "sanoa"
+      ],
+      [
+       "buy → *bought* → *bought*",
+       "ostaa"
+      ],
+      [
+       "lose → *lost* → *lost*",
+       "kadottaa, hukata"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nämä äännetään toisin kuin kirjoitetaan: *said* (sed), *ate* (eit), *saw* (soo), *bought* (boot), *done* (dan), *gone* (goon), *was* (waz), *were* (wöör)."
+    },
+    {
+     "t": "text",
+     "s": "Tässäkin menneen ajan muoto on sama kaikissa persoonissa. Ainoa poikkeus on *be* (olla): sillä on kaksi muotoa, *was* ja *were*. Kolmas muoto on *been*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*work*",
+      "*go*",
+      "*be*"
+     ],
+     "rows": [
+      [
+       "I",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "he / she / it",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "we",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "they",
+       "worked",
+       "went",
+       "were"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Anna bought bread and milk on Monday.",
+       "Anna osti maanantaina leipää ja maitoa."
+      ],
+      [
+       "The boy opened the door and went out.",
+       "Poika avasi oven ja meni ulos."
+      ],
+      [
+       "Grandfather had a dog.",
+       "Isoisällä oli koira."
+      ],
+      [
+       "We were at school yesterday.",
+       "Olimme eilen koulussa."
+      ],
+      [
+       "There was a wolf in the forest.",
+       "Metsässä oli susi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kysymys ja kielto sanalla *did*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Preesensissä kysytään sanalla *do* tai *does*, menneessä ajassa kaikissa persoonissa sanalla *did*. *did* näyttää jo menneen ajan, joten verbi on perusmuodossa: *Did you go?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you see my brother?",
+       "Näitkö veljeni?"
+      ],
+      [
+       "What did he do yesterday?",
+       "Mitä hän teki eilen?"
+      ],
+      [
+       "I did not go to school on Monday.",
+       "En mennyt maanantaina kouluun."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Puheessa *did not* lyhennetään: *didn't*. Samoin *was not* — *wasn't*, *were not* — *weren't*. Jos *who* tarkoittaa ”kuka?”, sanaa *did* ei tarvita: *Who opened the window?* — Kuka avasi ikkunan?"
+    },
+    {
+     "t": "text",
+     "s": "Myöskään sanojen *was* ja *were* kanssa ei tarvita sanaa *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Was Mary at home?",
+       "Oliko Mary kotona?"
+      ],
+      [
+       "The children were not in the garden.",
+       "Lapset eivät olleet puutarhassa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have eaten* — olen syönyt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ota *have* (sanojen *he, she, it* jälkeen *has*) ja kolmas muoto. Säännöllisillä verbeillä kolmas muoto on sama kuin menneen ajan muoto: *worked*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*have*",
+      "*work*",
+      "*eat*"
+     ],
+     "rows": [
+      [
+       "I",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "he / she / it",
+       "has",
+       "worked",
+       "eaten"
+      ],
+      [
+       "we",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "they",
+       "have",
+       "worked",
+       "eaten"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kysymyksessä *have* siirtyy alkuun, kiellossa lisätään *not*. Puheessa käytetään lyhyitä muotoja: *I've, he's, haven't, hasn't*."
+    },
+    {
+     "t": "text",
+     "s": "*already, just, never* ja *ever* ovat tavallisesti ennen kolmatta muotoa, mutta *yet* on lauseen lopussa."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you written the letter?",
+       "Oletko kirjoittanut kirjeen?"
+      ],
+      [
+       "He has already gone home.",
+       "Hän on jo mennyt kotiin."
+      ],
+      [
+       "The children have not done their homework yet.",
+       "Lapset eivät ole vielä tehneet kotitehtäviään."
+      ],
+      [
+       "I have never seen a wolf.",
+       "En ole koskaan nähnyt sutta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ole tarkkana kahden samannäköisen lauseen kanssa:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paul has gone to London.",
+       "Paul on mennyt Lontooseen. (hän ei ole täällä)"
+      ],
+      [
+       "Paul has been to London.",
+       "Paul on käynyt Lontoossa. (ja on tullut takaisin)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kumpi muoto valitaan?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos sanot tai kysyt, milloin jokin tapahtui (*yesterday, on Monday, last year, two days ago, when?*), sano *I went*. Näiden sanojen kanssa ei käytetä muotoa *I have gone*."
+    },
+    {
+     "t": "text",
+     "s": "*I went* sopii myös silloin, kun kerrot, mitä silloin tapahtui tai millaista oli, ja aika selviää kertomuksesta: *The boy opened the door and went out.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lost my key yesterday.",
+       "Kadotin eilen avaimeni."
+      ],
+      [
+       "I have lost my key.",
+       "Olen kadottanut avaimeni. (se on yhä kadoksissa)"
+      ],
+      [
+       "When did you see him?",
+       "Milloin näit hänet?"
+      ],
+      [
+       "Have you ever seen him?",
+       "Oletko koskaan nähnyt häntä?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sanojen *just, already* ja *yet* kanssa brittienglannissa käytetään tavallisesti sanaa *have*, Amerikassa sanotaan usein myös ilman sitä:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have just seen Paul.",
+       "Näin juuri Paulin. (näin sanotaan tavallisesti Isossa-Britanniassa)"
+      ],
+      [
+       "I just saw Paul.",
+       "Näin juuri Paulin. (näin sanotaan usein Amerikassa)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Suomessa voi sanoa ”olen käynyt viime vuonna Lontoossa”. Englannissa vuosi kertoo jo, milloin, joten sanaa *have* ei käytetä:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was in London last year.",
+       "Olin viime vuonna Lontoossa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jos jokin alkoi aiemmin ja jatkuu yhä, englannissa käytetään sanaa *have* ja kolmatta muotoa, siis samaan tapaan kuin suomen ”olen asunut”. Siitä on oma sivunsa."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have lived here for ten years.",
+       "Olen asunut täällä kymmenen vuotta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ostin eilen kirjan.",
+       "I bought a book yesterday."
+      ],
+      [
+       "Teitkö sinä eilen työtä?",
+       "Did you work yesterday?"
+      ],
+      [
+       "Hän (nainen) ei tullut maanantaina kouluun.",
+       "She did not come to school on Monday."
+      ],
+      [
+       "Missä sinä olit eilen?",
+       "Where were you yesterday?"
+      ],
+      [
+       "Näimme suden kaksi päivää sitten.",
+       "We saw a wolf two days ago."
+      ],
+      [
+       "En ole koskaan käynyt Lontoossa.",
+       "I have never been to London."
+      ],
+      [
+       "Paul on jo kirjoittanut tämän kirjeen.",
+       "Paul has already written this letter."
+      ],
+      [
+       "Ovatko lapset jo syöneet? (sanalla *yet*)",
+       "Have the children eaten yet?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 21 jälkeen"
+}

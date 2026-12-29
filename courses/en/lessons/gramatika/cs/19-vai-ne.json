@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "Že ano? Já také!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "Česky stačí „že ano?“ a „já také“. V angličtině se v obou případech opakuje pomocné slovo z první věty.",
+ "sections": [
+  {
+   "title": "Které slovo se opakuje?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "totéž slovo"
+      ],
+      [
+       "*have* s třetím tvarem: *you have eaten*",
+       "*have* nebo *has*"
+      ],
+      [
+       "přítomný čas prostý: *you live, you have a car*",
+       "*do* nebo *does*"
+      ],
+      [
+       "minulý čas prostý: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Dnes je zima, že ano?"
+      ],
+      [
+       "You live here, don't you?",
+       "Bydlíš tady, že ano?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "Paul šel domů, že ano?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "unavený"
+      ],
+      [
+       "hungry",
+       "hladový"
+      ],
+      [
+       "tomorrow",
+       "zítra"
+      ],
+      [
+       "know",
+       "vědět"
+      ],
+      [
+       "think",
+       "myslet (si)"
+      ],
+      [
+       "hope",
+       "doufat"
+      ],
+      [
+       "swim",
+       "plavat"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Že ano?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Je-li věta bez záporu, na konci zápor je. Je-li ve větě zápor, na konci není. V češtině je to obráceně: „umí, že ano?“, „neumí, že ne?“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Umí plavat, že ano?"
+      ],
+      [
+       "You aren't ill, are you?",
+       "Nejsi nemocný, že ne?"
+      ],
+      [
+       "They haven't come, have they?",
+       "Nepřišli, že ne?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na konci je vždy zájmeno (*he, she, it* …), ne jméno *Paul*. Po *I am* se říká *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Klesá-li hlas na konci, čekáš jen na souhlas; stoupá-li, opravdu se ptáš."
+    }
+   ]
+  },
+  {
+   "title": "Já také, já také ne",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Já také.",
+       "odpověď na větu bez záporu"
+      ],
+      [
+       "*Neither … I.*",
+       "Já také ne.",
+       "odpověď na zápor"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Jsem unavený. – Já také."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Mám rád čaj. – Já také."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "Nemám rád polévku. – Já také ne."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "Mary šla domů a Paul také."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jednodušeji se v hovoru dá říct *Me too* (já také) a *Me neither* (já také ne)."
+    }
+   ]
+  },
+  {
+   "title": "Krátké odpovědi",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "Jedl jsi už? – Ano."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "Přijde? – Ne."
+      ],
+      [
+       "Is he ill? – I think so.",
+       "Je nemocný? – Myslím, že ano."
+      ],
+      [
+       "Is he ill? – I don't think so.",
+       "Je nemocný? – Myslím, že ne."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "Prší? – Doufám, že ne."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jsi unavený, že ano?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Ona tady pracuje, že ano?",
+       "She works here, doesn't she?"
+      ],
+      [
+       "Oni přišli, že ano?",
+       "They came, didn't they?"
+      ],
+      [
+       "Nemůžeš přijít, že ne?",
+       "You can't come, can you?"
+      ],
+      [
+       "Mám hlad. – Já také. (se *so*)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "Nevím. – Já také ne. (s *neither*)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "Přijde? – Myslím, že ano. (on)",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po stránkách „Minulý čas“ a „Budoucí čas“"
+}

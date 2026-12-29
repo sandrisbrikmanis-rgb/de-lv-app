@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "Gell? Ech och!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "Op Lëtzebuergesch gi „gell?“ an „ech och“ duer. Op Englesch widderhëlt een a béide Fäll d’Hëllefsverb aus dem éischte Saz.",
+ "sections": [
+  {
+   "title": "Wéi e Wuert widderhëlt een?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "dat selwecht Wuert"
+      ],
+      [
+       "*have* mat der drëtter Form: *you have eaten*",
+       "*have* oder *has*"
+      ],
+      [
+       "einfache Present: *you live, you have a car*",
+       "*do* oder *does*"
+      ],
+      [
+       "einfach Vergaangenheet: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Haut ass et kal, gell?"
+      ],
+      [
+       "You live here, don't you?",
+       "Du wunns hei, gell?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "De Paul ass heemgaangen, gell?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "midd"
+      ],
+      [
+       "hungry",
+       "hongereg"
+      ],
+      [
+       "tomorrow",
+       "muer"
+      ],
+      [
+       "know",
+       "wëssen"
+      ],
+      [
+       "think",
+       "mengen, denken"
+      ],
+      [
+       "hope",
+       "hoffen"
+      ],
+      [
+       "swim",
+       "schwammen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gell?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ass de Saz ouni Negatioun, da steet um Enn eng Negatioun. Ass am Saz eng Negatioun, da steet um Enn keng."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Si ka schwammen, gell?"
+      ],
+      [
+       "You aren't sick, are you?",
+       "Du bass net krank, oder?"
+      ],
+      [
+       "They haven't come, have they?",
+       "Si sinn net komm, oder?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Um Enn steet ëmmer e Pronomen (*he, she, it* …), net den Numm *Paul*. No *I am* seet een *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Geet d’Stëmm um Enn erof, da waarts du nëmmen op Zoustëmmung; geet se erop, da frees du wierklech."
+    }
+   ]
+  },
+  {
+   "title": "Ech och, ech och net",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Ech och.",
+       "Äntwert op e Saz ouni Negatioun"
+      ],
+      [
+       "*Neither … I.*",
+       "Ech och net.",
+       "Äntwert op eng Negatioun"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Ech si midd. – Ech och."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Ech hunn Téi gär. – Ech och."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "Ech hu Zopp net gär. – Ech och net."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "D’Mary ass heemgaangen, an de Paul och."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Méi einfach kann een am Gespréich *Me too* (ech och) a *Me neither* (ech och net) soen."
+    }
+   ]
+  },
+  {
+   "title": "Kuerz Äntwerten",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "Hues du giess? – Jo."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "Kënnt hien? – Nee."
+      ],
+      [
+       "Is he sick? – I think so.",
+       "Ass hie krank? – Ech menge jo."
+      ],
+      [
+       "Is he sick? – I don't think so.",
+       "Ass hie krank? – Ech mengen net."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "Reent et? – Hoffentlech net."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Du bass midd, gell?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Si schafft hei, gell?",
+       "She works here, doesn't she?"
+      ],
+      [
+       "Si si komm, gell?",
+       "They came, didn't they?"
+      ],
+      [
+       "Du kanns net kommen, oder?",
+       "You can't come, can you?"
+      ],
+      [
+       "Ech hunn Honger. – Ech och. (mat *so*)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "Ech weess et net. – Ech och net. (mat *neither*)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "Kënnt hien? – Ech menge jo.",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no de Säite „Vergaangenheet“ an „Zukunft“"
+}

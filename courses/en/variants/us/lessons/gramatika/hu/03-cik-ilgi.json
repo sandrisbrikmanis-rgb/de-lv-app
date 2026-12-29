@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "Mióta? Mennyi ideje?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "A magyarban ilyenkor jelen idő áll: „tíz éve itt élek”. Az angolban ide *have* kell, mert a múlttól a mostani pillanatig tartó időről van szó.",
+ "sections": [
+  {
+   "title": "A múlttól mostanáig",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha valami régebben kezdődött, és még most is tart, *have* vagy *has* és a harmadik alak kell."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "Öt éve élünk ebben a házban."
+      ],
+      [
+       "I have known Paul since January.",
+       "Január óta ismerem Pault."
+      ],
+      [
+       "She has been sick since Monday.",
+       "Hétfő óta beteg."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ebben a jelentésben nem mondhatjuk azt, hogy *I live here for five years*."
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "mennyi ideje, meddig"
+      ],
+      [
+       "for",
+       "valamennyi ideje, valamennyi ideig"
+      ],
+      [
+       "since",
+       "óta"
+      ],
+      [
+       "week",
+       "hét (hét nap)"
+      ],
+      [
+       "May",
+       "május"
+      ],
+      [
+       "wait",
+       "várni"
+      ],
+      [
+       "know → *knew* → *known*",
+       "tudni, ismerni"
+      ],
+      [
+       "all day",
+       "egész nap"
+      ],
+      [
+       "hour",
+       "óra (hatvan perc)"
+      ],
+      [
+       "store",
+       "üzlet, bolt"
+      ],
+      [
+       "learn English",
+       "angolul tanulni"
+      ],
+      [
+       "for a long time",
+       "régóta, sokáig"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* vagy *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + mennyi ideje",
+       "*for two hours* — két órája",
+       "órák, napok, évek"
+      ],
+      [
+       "*since* + mikortól",
+       "*since Monday* — hétfő óta",
+       "nap, hónap, év, esemény"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store has been closed for a week.",
+       "Az üzlet egy hete zárva van."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Tavaly óta van meg ez a táskám."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "Gyermekkora óta szereti a zenét."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — folyamatos cselekvés",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha hangsúlyozni akarod, hogy a cselekvés végig tart, vagy éppen most ért véget, mondd azt, hogy *have been* vagy *has been*, és tedd hozzá az ige *-ing* végű alakját."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "Mióta vársz?"
+      ],
+      [
+       "It has been raining all day.",
+       "Egész nap esik az eső."
+      ],
+      [
+       "We have been learning English since January.",
+       "Január óta tanulunk angolul."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "Piszkos a kezed. Ástál?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *be, know, like* igével, valamint a *have* igével, ha a jelentése „nekem van”, ezt az alakot általában nem használjuk: *I have known him for years.* A *live* és a *work* mellett mindkét alak jó."
+    }
+   ]
+  },
+  {
+   "title": "Tart még?",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *for* az egyszerű múlt időben is használható. Ilyenkor már minden lezárult:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Két évig Londonban éltem. (most már nem)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "Két éve Londonban élek. (még most is)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *today* és a *this week* még nem ért véget, ezért gyakran *have* áll mellettük:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "Ma három levelet írtam."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mennyi ideje élsz itt? (*-ing* nélkül)",
+       "How long have you lived here?"
+      ],
+      [
+       "Paul kedd óta beteg.",
+       "Paul has been sick since Tuesday."
+      ],
+      [
+       "Öt éve ismerem őt. (férfit)",
+       "I have known him for five years."
+      ],
+      [
+       "Két órája várok. (*-ing* végű alakkal)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Három órája esik az eső.",
+       "It has been raining for three hours."
+      ],
+      [
+       "Május óta van meg nekünk ez a kutya.",
+       "We have had this dog since May."
+      ],
+      [
+       "Két évig Londonban dolgozott. (nő; most már nem)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A „Múlt idő” oldal után ajánlott"
+}

@@ -1,0 +1,223 @@
+{
+ "id": "pageWantYouTo",
+ "title": "Vreau ca tu să…",
+ "subtitle": "I want you to come, let me go",
+ "intro": "În română spunem „vreau să vii” sau „vreau ca tu să vii”. În engleză nu există aici un cuvânt pentru „ca … să”: *I want you to come* — cuvânt cu cuvânt „te vreau a veni”.",
+ "sections": [
+  {
+   "title": "Ideea principală",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ordinea este aceasta: *want* + persoana (*me, you, him, her, us, them* sau un nume, de exemplu *Paul*) + *to* + forma de bază."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want you to come.",
+       "Vreau să vii."
+      ],
+      [
+       "She wants me to help her.",
+       "Ea vrea să o ajut."
+      ],
+      [
+       "We don't want him to know.",
+       "Nu vrem ca el să știe asta."
+      ],
+      [
+       "Do you want me to wait?",
+       "Vrei să aștept?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mai politicos este *I'd like you to…*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I'd like you to read this.",
+       "Aș vrea să citești asta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "a spune, a cere (cuiva să facă ceva)"
+      ],
+      [
+       "ask",
+       "a întreba; a ruga"
+      ],
+      [
+       "let → *let* → *let*",
+       "a lăsa, a permite"
+      ],
+      [
+       "make → *made* → *made*",
+       "a pune, a obliga (pe cineva să facă ceva); a face"
+      ],
+      [
+       "know",
+       "a ști"
+      ],
+      [
+       "wait",
+       "a aștepta"
+      ],
+      [
+       "stay",
+       "a rămâne"
+      ],
+      [
+       "shop",
+       "magazin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A ruga și a cere: *ask*, *tell*",
+   "b": [
+    {
+     "t": "text",
+     "s": "La fel se spune și cu *ask* (a ruga) și *tell* (a cere, a spune cuiva să facă ceva):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I asked him to close the door.",
+       "L-am rugat să închidă ușa."
+      ],
+      [
+       "Mother told us to clean the room.",
+       "Mama ne-a spus să facem curat în cameră."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "La negație, *not* stă înainte de *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me not to wait.",
+       "El mi-a spus să nu aștept."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fără *to*: *let* și *make*",
+   "b": [
+    {
+     "t": "text",
+     "s": "După *let* (a lăsa) și *make* (a pune, a obliga) urmează forma de bază fără *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Let me go!",
+       "Lasă-mă să plec!"
+      ],
+      [
+       "My parents let me stay.",
+       "Părinții m-au lăsat să rămân."
+      ],
+      [
+       "The teacher made us write it again.",
+       "Profesorul ne-a pus să scriem asta din nou."
+      ],
+      [
+       "Don't make me laugh!",
+       "Nu mă face să râd!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Let's go!* înseamnă „Să mergem!”. După *help* poți pune *to* sau nu: *He helped me carry the bag.*"
+    }
+   ]
+  },
+  {
+   "title": "„Ca să”: scopul",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dacă spui de ce faci tu însuți ceva, ajung *to* și forma de bază:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I came to help you.",
+       "Am venit ca să te ajut."
+      ],
+      [
+       "He went to the shop to buy milk.",
+       "El s-a dus la magazin ca să cumpere lapte."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vreau să lucrezi.",
+       "I want you to work."
+      ],
+      [
+       "El vrea să așteptăm.",
+       "He wants us to wait."
+      ],
+      [
+       "Nu vreau ca ei să vadă asta.",
+       "I do not want them to see it."
+      ],
+      [
+       "Roag-o să vină!",
+       "Ask her to come!"
+      ],
+      [
+       "Ea mi-a spus să nu mă duc. (cu *tell*)",
+       "She told me not to go."
+      ],
+      [
+       "Lasă-l să vorbească!",
+       "Let him speak!"
+      ],
+      [
+       "Eu am venit ca să mănânc.",
+       "I came to eat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după pagina „Trecutul”"
+}

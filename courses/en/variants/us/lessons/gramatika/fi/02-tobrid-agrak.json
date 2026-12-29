@@ -1,0 +1,358 @@
+{
+ "id": "pagePastMore",
+ "title": "Mitä silloin tapahtui ja miten oli ennen",
+ "subtitle": "I was reading, I used to live, he had gone",
+ "intro": "Kertomukseen ei riitä pelkkä *I went*. Tässä opit sanomaan, mitä juuri silloin oli kesken, miten oli ennen ja mitä oli tapahtunut jo sitä ennen.",
+ "sections": [
+  {
+   "title": "Kolme uutta muotoa",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I was reading*",
+       "minä luin, olin lukemassa (juuri silloin)",
+       "tekeminen oli sillä hetkellä vielä kesken"
+      ],
+      [
+       "*I used to live*",
+       "minä asuin ennen",
+       "ennen oli niin, nyt ei enää"
+      ],
+      [
+       "*he had gone*",
+       "hän oli mennyt",
+       "se tapahtui jo ennen toista tapahtumaa"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when he came.",
+       "Olin lukemassa, kun hän tuli."
+      ],
+      [
+       "I used to live in London.",
+       "Asuin ennen Lontoossa."
+      ],
+      [
+       "When I came home, he had already gone.",
+       "Kun tulin kotiin, hän oli jo mennyt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "when",
+       "kun"
+      ],
+      [
+       "while",
+       "kun, sillä aikaa kun"
+      ],
+      [
+       "before",
+       "aiemmin, sitä ennen"
+      ],
+      [
+       "yesterday evening",
+       "eilen illalla"
+      ],
+      [
+       "ring → *rang* → *rung*",
+       "soida; soittaa"
+      ],
+      [
+       "fall → *fell* → *fallen*",
+       "pudota, kaatua"
+      ],
+      [
+       "leave → *left* → *left*",
+       "lähteä"
+      ],
+      [
+       "know → *knew* → *known*",
+       "tietää, tuntea"
+      ],
+      [
+       "hungry",
+       "nälkäinen"
+      ],
+      [
+       "tired",
+       "väsynyt"
+      ],
+      [
+       "sleep → *slept* → *slept*",
+       "nukkua"
+      ],
+      [
+       "train",
+       "juna"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I was reading* — tekeminen oli kesken",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ota *was* tai *were* ja verbi, jossa on *-ing*. Se on sama muoto kuin *I am reading*, mutta menneessä ajassa."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*be*",
+      "*read*",
+      "*play*"
+     ],
+     "rows": [
+      [
+       "I",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "he / she / it",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "we",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "they",
+       "were",
+       "reading",
+       "playing"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What were you doing yesterday evening?",
+       "Mitä sinä teit eilen illalla?"
+      ],
+      [
+       "It was raining and we were sitting at home.",
+       "Satoi, ja me istuimme kotona."
+      ],
+      [
+       "The children were not sleeping.",
+       "Lapset eivät nukkuneet."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Samassa lauseessa on usein kaksi muotoa: *I was reading* kertoo, mikä oli kesken, ja *he came* kertoo, mitä sillä välin tapahtui."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The phone rang while we were eating.",
+       "Puhelin soi, kun olimme syömässä."
+      ],
+      [
+       "Paul was climbing a tree when he fell.",
+       "Paul oli kiipeämässä puuhun, kun hän putosi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Verbeistä *know, like, want* ja verbistä *have*, kun se tarkoittaa ”minulla on”, ei tavallisesti käytetä muotoa, jossa on *-ing*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I knew him well.",
+       "Tunsin hänet hyvin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I used to live* — ennen, ei enää nyt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sano *used to* (juust tu) ja perusmuoto. Näin kerrotaan, miten joskus oli tai mitä oli tapana tehdä."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Grandmother used to sing in the evening.",
+       "Isoäiti lauloi ennen iltaisin."
+      ],
+      [
+       "There used to be a mill here.",
+       "Täällä oli ennen mylly."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sanan *did* jälkeen kirjoitetaan *use to*, ilman kirjainta *-d*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you use to play here?",
+       "Leikitkö sinä ennen täällä?"
+      ],
+      [
+       "I didn't use to like soup.",
+       "En ennen pitänyt keitosta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Preesensissä tällaista muotoa ei ole. Siitä, mitä nykyään tavallisesti teet, sanotaan *I usually read*."
+    }
+   ]
+  },
+  {
+   "title": "*he had gone* — vielä aiemmin",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ota *had* ja kolmas muoto; se on sama kaikissa persoonissa. Tätä muotoa tarvitaan, kun kerrot menneestä ja haluat näyttää, että jotakin oli tapahtunut jo sitä ennen. Suomen ”olin lukenut” toimii samalla tavalla. Lyhyesti sanotaan *I'd, he'd*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The train had already left when we came to the station.",
+       "Kun tulimme asemalle, juna oli jo lähtenyt."
+      ],
+      [
+       "I was hungry because I had not eaten.",
+       "Minulla oli nälkä, koska en ollut syönyt."
+      ],
+      [
+       "She had never seen a wolf before.",
+       "Hän ei ollut koskaan aiemmin nähnyt sutta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jos kerrot tapahtumat järjestyksessä, tavallinen menneen ajan muoto riittää:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He opened the door, went in and sat down.",
+       "Hän avasi oven, meni sisään ja istuutui."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Suomen ”luin” voi tarkoittaa sekä sitä, mikä oli silloin kesken, että sitä, mikä päättyi. Eron näyttää usein objekti: ”luin kirjaa”, ”luin kirjan”. Englannissa eron näyttää verbin muoto:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when you called.",
+       "Olin lukemassa, kun soitit."
+      ],
+      [
+       "I read that book last year.",
+       "Luin sen kirjan viime vuonna."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Menneen ajan muoto *read* kirjoitetaan samoin kuin perusmuoto, mutta äännetään (red)."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mitä olit tekemässä, kun tulin?",
+       "What were you doing when I came?"
+      ],
+      [
+       "Olimme juuri syömässä, kun Anna tuli.",
+       "We were eating when Anna came."
+      ],
+      [
+       "Mary ei nukkunut, hän luki. (juuri silloin)",
+       "Mary was not sleeping; she was reading."
+      ],
+      [
+       "Minulla oli ennen koira. (ilmauksella *used to*)",
+       "I used to have a dog."
+      ],
+      [
+       "Paul asui ennen täällä. (ilmauksella *used to*)",
+       "Paul used to live here."
+      ],
+      [
+       "Olin väsynyt, koska en ollut nukkunut.",
+       "I was tired because I had not slept."
+      ],
+      [
+       "He olivat jo menneet. (verbillä *go*)",
+       "They had already gone."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan sivun ”Mennyt aika” jälkeen"
+}

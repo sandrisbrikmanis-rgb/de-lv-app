@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "От колко време?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "На български се казва в сегашно време: „живея тук от десет години“. На английски тук трябва *have*, защото става дума за времето от миналото до този момент. Българското „от“ тук е или *for*, или *since*.",
+ "sections": [
+  {
+   "title": "От по-рано досега",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ако нещо е започнало по-рано и още продължава, кажи *have* или *has* и третата форма."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "Живеем в тази къща от пет години."
+      ],
+      [
+       "I have known Paul since January.",
+       "Познавам Пол от януари."
+      ],
+      [
+       "She has been sick since Monday.",
+       "Тя е болна от понеделник."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "В този смисъл не може да се каже *I live here for five years*."
+    }
+   ]
+  },
+  {
+   "title": "Думи",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "колко дълго, от колко време"
+      ],
+      [
+       "for",
+       "от (толкова време)"
+      ],
+      [
+       "since",
+       "от (този момент), откакто"
+      ],
+      [
+       "week",
+       "седмица"
+      ],
+      [
+       "May",
+       "май"
+      ],
+      [
+       "wait",
+       "чакам"
+      ],
+      [
+       "know → *knew* → *known*",
+       "знам, познавам"
+      ],
+      [
+       "all day",
+       "цял ден"
+      ],
+      [
+       "hour",
+       "час (60 минути)"
+      ],
+      [
+       "store",
+       "магазин"
+      ],
+      [
+       "learn English",
+       "уча английски"
+      ],
+      [
+       "for a long time",
+       "дълго, отдавна"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* или *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + колко време",
+       "*for two hours* — (вече) два часа",
+       "часове, дни, години"
+      ],
+      [
+       "*since* + от кой момент",
+       "*since Monday* — от понеделник",
+       "ден, месец, година, събитие"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store has been closed for a week.",
+       "Магазинът е затворен от една седмица."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Имам тази чанта от миналата година."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "Той обича музиката от дете."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — действие, което продължава",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ако искаш да подчертаеш, че действието продължава през цялото време или току-що е приключило, кажи *have been* или *has been* и глагол с *-ing*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "От колко време чакаш?"
+      ],
+      [
+       "It has been raining all day.",
+       "Цял ден вали."
+      ],
+      [
+       "We have been learning English since January.",
+       "Учим английски от януари."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "Ръцете ти са мръсни. Копал ли си?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "С *be, know, like* и с *have*, ако означава „имам“, тази форма обикновено не се използва: *I have known him for years.* С *live* и *work* са възможни и двете форми."
+    }
+   ]
+  },
+  {
+   "title": "Продължава ли още?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*for* се използва и в обикновеното минало време. Тогава всичко вече е приключило:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Живях две години в Лондон. (сега вече не)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "Живея в Лондон от две години. (и сега)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* и *this week* още не са свършили, затова с тях често се използва *have*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "Днес съм написал три писма."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Преведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "От колко време живееш тук? (без *-ing*)",
+       "How long have you lived here?"
+      ],
+      [
+       "Пол е болен от вторник.",
+       "Paul has been sick since Tuesday."
+      ],
+      [
+       "Познавам го от пет години.",
+       "I have known him for five years."
+      ],
+      [
+       "Чакам вече два часа. (с *-ing*)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Вали вече три часа.",
+       "It has been raining for three hours."
+      ],
+      [
+       "Имаме това куче от май.",
+       "We have had this dog since May."
+      ],
+      [
+       "Тя работи две години в Лондон. (в миналото, сега вече не)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Препоръчва се след страницата „Минало време“"
+}

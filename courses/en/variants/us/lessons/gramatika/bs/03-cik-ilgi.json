@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "Koliko dugo već?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "U bosanskom se kaže u prezentu: „živim ovdje već deset godina“. U engleskom tu treba *have*, jer je riječ o vremenu od prošlosti do ovog trenutka.",
+ "sections": [
+  {
+   "title": "Od ranije do sada",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ako je nešto počelo ranije i još traje, reci *have* ili *has* i treći oblik."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "U ovoj kući živimo već pet godina."
+      ],
+      [
+       "I have known Paul since January.",
+       "Poznajem Paula od januara."
+      ],
+      [
+       "She has been sick since Monday.",
+       "Ona je bolesna od ponedjeljka."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U ovom značenju ne može se reći *I live here for five years*."
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "koliko dugo"
+      ],
+      [
+       "for",
+       "već (toliko dugo)"
+      ],
+      [
+       "since",
+       "od (nekog trenutka)"
+      ],
+      [
+       "week",
+       "sedmica"
+      ],
+      [
+       "May",
+       "maj"
+      ],
+      [
+       "wait",
+       "čekati"
+      ],
+      [
+       "know → *knew* → *known*",
+       "znati, poznavati"
+      ],
+      [
+       "all day",
+       "cijeli dan"
+      ],
+      [
+       "hour",
+       "sat (60 minuta)"
+      ],
+      [
+       "store",
+       "prodavnica"
+      ],
+      [
+       "learn English",
+       "učiti engleski"
+      ],
+      [
+       "for a long time",
+       "dugo, već odavno"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* ili *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + koliko dugo",
+       "*for two hours* — (već) dva sata",
+       "sati, dani, godine"
+      ],
+      [
+       "*since* + od kojeg trenutka",
+       "*since Monday* — od ponedjeljka",
+       "dan, mjesec, godina, događaj"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store has been closed for a week.",
+       "Prodavnica je zatvorena već sedmicu dana."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Imam ovu torbu od prošle godine."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "On voli muziku od djetinjstva."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — radnja koja traje",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ako želiš naglasiti da radnja cijelo vrijeme traje ili da je upravo završila, reci *have been* ili *has been* i glagol sa *-ing*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "Koliko dugo već čekaš?"
+      ],
+      [
+       "It has been raining all day.",
+       "Cijeli dan pada kiša."
+      ],
+      [
+       "We have been learning English since January.",
+       "Engleski učimo od januara."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "Ruke su ti prljave. Jesi li kopao?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Uz *be, know, like* i uz *have* kad znači „imati“ ovaj oblik se obično ne koristi: *I have known him for years.* Uz *live* i *work* mogu se koristiti oba oblika."
+    }
+   ]
+  },
+  {
+   "title": "Traje li to još?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*for* se koristi i u običnom prošlom vremenu. Tada je sve već završilo:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Dvije godine sam živio u Londonu. (sada više ne)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "Živim u Londonu već dvije godine. (još i sada)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* i *this week* još nisu završili, zato se uz njih često koristi *have*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "Danas sam napisao tri pisma."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Koliko dugo već živiš ovdje? (bez *-ing*)",
+       "How long have you lived here?"
+      ],
+      [
+       "Paul je bolestan od utorka.",
+       "Paul has been sick since Tuesday."
+      ],
+      [
+       "Poznajem ga već pet godina.",
+       "I have known him for five years."
+      ],
+      [
+       "Čekam već dva sata. (sa *-ing*)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Kiša pada već tri sata.",
+       "It has been raining for three hours."
+      ],
+      [
+       "Ovog psa imamo od maja.",
+       "We have had this dog since May."
+      ],
+      [
+       "Ona je dvije godine radila u Londonu. (sada više ne)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon stranice „Prošlost“"
+}

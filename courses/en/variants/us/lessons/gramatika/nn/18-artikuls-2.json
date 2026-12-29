@@ -1,0 +1,285 @@
+{
+ "id": "pageArticles2",
+ "title": "Artikkelen: dei vanskelegaste tilfella",
+ "subtitle": "go to school, play the piano, in Latvia",
+ "intro": "Det grunnleggjande kan du frå sida «Artiklar». Her er tilfelle der det er lett å ta feil.",
+ "sections": [
+  {
+   "title": "Ein, den eller generelt?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Første gongen nemner ein noko med *a*, etterpå med *the*, for då er det alt klart kven eller kva det gjeld:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is a dog in the garden. The dog is black.",
+       "Det er ein hund i hagen. Hunden er svart."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når du snakkar om alle generelt, seier du fleirtal utan artikkel:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like dogs.",
+       "Eg likar hundar. (alle, generelt)"
+      ],
+      [
+       "I like the dogs in this picture.",
+       "Eg likar hundane på dette biletet. (akkurat desse)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Slik er det også med ord utan fleirtal: *I like music. I like the music in this movie.*"
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hospital",
+       "sjukehus"
+      ],
+      [
+       "piano",
+       "piano"
+      ],
+      [
+       "movie",
+       "film"
+      ],
+      [
+       "same",
+       "same, den same"
+      ],
+      [
+       "sea",
+       "hav, sjø"
+      ],
+      [
+       "the USA",
+       "USA"
+      ],
+      [
+       "bus",
+       "buss"
+      ],
+      [
+       "soccer",
+       "fotball"
+      ],
+      [
+       "I am from",
+       "eg er frå"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Skule, arbeid, seng",
+   "b": [
+    {
+     "t": "text",
+     "s": "Desse uttrykka har ingen artikkel, sjølv om norsk ofte har bunden form, som i «på skulen»:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*go to school, be at school*",
+       "gå på skulen, vere på skulen"
+      ],
+      [
+       "*go to work, be at work*",
+       "gå på arbeid, vere på arbeid"
+      ],
+      [
+       "*go to bed, be in bed*",
+       "leggje seg, liggje i senga"
+      ],
+      [
+       "*at home, by bus, by car*",
+       "heime, med buss, med bil"
+      ],
+      [
+       "*have breakfast, at night*",
+       "ete frukost, om natta"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The children are at school.",
+       "Borna er på skulen. (dei har undervisning)"
+      ],
+      [
+       "I am waiting in front of the school.",
+       "Eg ventar framfor skulen. (det gjeld bygningen)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I britisk engelsk er den sjuke *in hospital*, i USA *in the hospital*."
+    }
+   ]
+  },
+  {
+   "title": "Med *the*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*play the piano*",
+       "spele piano",
+       "men: *play soccer*"
+      ],
+      [
+       "*the sun, the moon*",
+       "sola, månen",
+       "det finst berre éin av kvar"
+      ],
+      [
+       "*the first, the best, the same*",
+       "den første, den beste, den same"
+      ],
+      [
+       "*in the morning, in the evening*",
+       "om morgonen, om kvelden",
+       "men: *at night*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mary plays the piano very well.",
+       "Mary spelar piano svært godt."
+      ],
+      [
+       "We go to the same school.",
+       "Vi går på same skulen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Land, elvar, fjell",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "utan artikkel",
+       "*Latvia, London, Lake Geneva, Mount Everest*",
+       "land, byar, innsjøar, enkelte fjell"
+      ],
+      [
+       "med *the*",
+       "*the USA, the UK, the Netherlands*",
+       "land der namnet inneheld «statar» eller «kongerike» eller står i fleirtal"
+      ],
+      [
+       "med *the*",
+       "*the Thames, the Baltic Sea, the Alps*",
+       "elvar, hav, fjellkjeder"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in the USA.",
+       "Ho arbeider i USA."
+      ],
+      [
+       "The Thames is a long river.",
+       "Themsen er ei lang elv."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Utrop",
+   "b": [
+    {
+     "t": "text",
+     "s": "Etter *what* eller *such* må eit teljeleg substantiv i eintal ha *a* eller *an*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What a beautiful day!",
+       "For ein vakker dag!"
+      ],
+      [
+       "It was such a long movie!",
+       "Det var ein så lang film!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Born likar kattar. (generelt)",
+       "Children like cats."
+      ],
+      [
+       "Hunden er i hagen. (hunden vår)",
+       "The dog is in the garden."
+      ],
+      [
+       "Anna er på skulen. (ho har undervisning)",
+       "Anna is at school."
+      ],
+      [
+       "Han spelar piano. (han kan det)",
+       "He plays the piano."
+      ],
+      [
+       "Eg er frå Latvia.",
+       "I am from Latvia."
+      ],
+      [
+       "Vi bur i det same huset.",
+       "We live in the same house."
+      ],
+      [
+       "For ein stor hund!",
+       "What a big dog!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter leksjon 21"
+}

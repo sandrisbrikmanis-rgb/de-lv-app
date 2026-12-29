@@ -1,0 +1,298 @@
+{
+ "id": "pageFalseFriends",
+ "title": "Villandi orð",
+ "subtitle": "actually, sympathetic, magazine",
+ "intro": "Sum ensk orð virðast kunnugleg en merkja annað. Hér eru þau sem auðvelt er að ruglast á.",
+ "sections": [
+  {
+   "title": "Virðast kunnugleg",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*actually*",
+       "í raun, reyndar",
+       "ekki „um þessar mundir“, sem er *currently*"
+      ],
+      [
+       "*eventually*",
+       "á endanum, að lokum",
+       "ekki „ef til vill“, sem er *possibly*"
+      ],
+      [
+       "*sympathetic*",
+       "skilningsríkur, samúðarfullur",
+       "ekki „viðkunnanlegur“, sem er *nice*"
+      ],
+      [
+       "*magazine*",
+       "tímarit",
+       "líka „blað“, en dagblað er *newspaper*"
+      ],
+      [
+       "*fabric*",
+       "efni, tau",
+       "ekki „fabrikka“, sem er *factory*"
+      ],
+      [
+       "*novel*",
+       "skáldsaga",
+       "ekki „nóvella“, sem er stutt skáldsaga"
+      ],
+      [
+       "*chef*",
+       "kokkur, matreiðslumaður",
+       "ekki yfirmaður, sem er *boss*"
+      ],
+      [
+       "*gymnasium, gym*",
+       "íþróttasalur, líkamsræktarstöð",
+       "ekki menntaskóli, sem er *gymnasium* á dönsku"
+      ],
+      [
+       "*physician*",
+       "læknir (einkum í Bandaríkjunum)",
+       "ekki eðlisfræðingur, sem er *physicist*"
+      ],
+      [
+       "*artist*",
+       "listamaður",
+       "oft myndlistarmaður en líka sagt um tónlistarmenn"
+      ],
+      [
+       "*accurate*",
+       "nákvæmur",
+       "ekki „akkúrat“, sem er *exactly*"
+      ],
+      [
+       "*pathetic*",
+       "aumkunarverður",
+       "ekki „hátíðlegur“ eða „tilfinningaþrunginn“"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Actually, I don't like tea.",
+       "Mér þykir te reyndar ekki gott."
+      ],
+      [
+       "We eventually found the house.",
+       "Á endanum fundum við húsið."
+      ],
+      [
+       "She was very sympathetic when I was sick.",
+       "Hún var mjög skilningsrík þegar ég var veikur."
+      ],
+      [
+       "I read it in a magazine.",
+       "Ég las það í tímariti."
+      ],
+      [
+       "This fabric is very soft.",
+       "Þetta efni er mjög mjúkt."
+      ],
+      [
+       "The chef is making soup.",
+       "Kokkurinn er að búa til súpu."
+      ],
+      [
+       "He is an artist; he paints pictures.",
+       "Hann er listamaður, hann málar myndir."
+      ],
+      [
+       "She has lived here for a decade.",
+       "Hún hefur búið hér í áratug."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "find → *found*",
+       "finna"
+      ],
+      [
+       "soft",
+       "mjúkur"
+      ],
+      [
+       "paint",
+       "mála"
+      ],
+      [
+       "tired",
+       "þreyttur"
+      ],
+      [
+       "need",
+       "þurfa"
+      ],
+      [
+       "cake",
+       "kaka"
+      ],
+      [
+       "nice",
+       "viðkunnanlegur, indæll"
+      ],
+      [
+       "decade",
+       "áratugur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvernig er þetta þá sagt?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "núverandi; ofarlega á baugi",
+       "*current, topical*"
+      ],
+      [
+       "hugsanlega, ef til vill",
+       "*possibly*"
+      ],
+      [
+       "viðkunnanlegur",
+       "*nice, likeable*"
+      ],
+      [
+       "búð, verslun",
+       "*shop* (í Bandaríkjunum líka *store*)"
+      ],
+      [
+       "verksmiðja, fabrikka",
+       "*factory*"
+      ],
+      [
+       "smásaga",
+       "*short story*"
+      ],
+      [
+       "yfirmaður",
+       "*boss*"
+      ],
+      [
+       "menntaskóli, framhaldsskóli",
+       "*grammar school, secondary school*"
+      ],
+      [
+       "eðlisfræðingur",
+       "*physicist*"
+      ],
+      [
+       "jakkaföt",
+       "*suit*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in a factory.",
+       "Hún vinnur í verksmiðju."
+      ],
+      [
+       "My boss is very nice.",
+       "Yfirmaður minn er mjög viðkunnanlegur."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uppskrift, kvittun, milljarður",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Uppskrift“ og „lyfseðill“ eru líka tvö orð í ensku, og *receipt* (riSÍT) er hvorugt þeirra þótt það líkist *recipe*:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*recipe*",
+       "uppskrift að mat"
+      ],
+      [
+       "*prescription*",
+       "lyfseðill"
+      ],
+      [
+       "*receipt*",
+       "kvittun"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I need a recipe for this cake.",
+       "Mig vantar uppskrift að þessari köku."
+      ],
+      [
+       "Can I have the receipt, please?",
+       "Get ég fengið kvittunina?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tölur geta líka villt um fyrir þér: *billion* er milljarður, ekki billjón."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Reyndar er ég þreyttur.",
+       "Actually, I am tired."
+      ],
+      [
+       "Yfirmaður minn er veikur.",
+       "My boss is sick."
+      ],
+      [
+       "Hann vinnur í verksmiðju.",
+       "He works in a factory."
+      ],
+      [
+       "Ég er að lesa skáldsögu.",
+       "I am reading a novel."
+      ],
+      [
+       "Hún er mjög viðkunnanleg. (með *nice*)",
+       "She is very nice."
+      ],
+      [
+       "Hvar er kvittunin?",
+       "Where is the receipt?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 21. kennslustund"
+}

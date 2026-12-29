@@ -1,0 +1,281 @@
+{
+ "id": "pageIf",
+ "title": "Ef",
+ "subtitle": "if it rains, if I had time, if I had known",
+ "intro": "Með *if* er sett skilyrði. Myndin fer eftir því hvort þetta getur gerst, er ekki svona núna eða var ekki svona þá.",
+ "sections": [
+  {
+   "title": "Þrjár gerðir",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*If it rains, I will stay.*",
+       "Ef það rignir verð ég kyrr.",
+       "það getur í raun gerst"
+      ],
+      [
+       "*If I had time, I would come.*",
+       "Ef ég hefði tíma myndi ég koma.",
+       "svo er ekki núna"
+      ],
+      [
+       "*If I had known, I would have come.*",
+       "Ef ég hefði vitað það hefði ég komið.",
+       "svo var ekki þá"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Hlutinn með *if* getur verið fremst eða aftast í setningunni. Komma er aðeins sett ef *if* er fremst."
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "if",
+       "ef"
+      ],
+      [
+       "unless",
+       "nema"
+      ],
+      [
+       "hurry",
+       "flýta sér"
+      ],
+      [
+       "catch the bus",
+       "ná strætó"
+      ],
+      [
+       "late",
+       "seinn, seint; *be late* — verða of seinn"
+      ],
+      [
+       "key",
+       "lykill"
+      ],
+      [
+       "find",
+       "finna"
+      ],
+      [
+       "win → *won* → *won*",
+       "vinna, sigra"
+      ],
+      [
+       "know → *knew* → *known*",
+       "vita"
+      ],
+      [
+       "tell → *told* → *told*",
+       "segja, segja frá"
+      ],
+      [
+       "tired",
+       "þreyttur"
+      ],
+      [
+       "sleep",
+       "sofa"
+      ],
+      [
+       "happy",
+       "glaður, hamingjusamur"
+      ],
+      [
+       "drive",
+       "keyra, aka (bíl)"
+      ],
+      [
+       "wait",
+       "bíða"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Þetta getur gerst",
+   "b": [
+    {
+     "t": "text",
+     "s": "Í hlutanum með *if* er nútíð, í hinum *will*, *can* eða boðháttur. Í íslensku er oft nútíð í báðum hlutum."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you hurry, you will catch the bus.",
+       "Ef þú flýtir þér nærð þú strætó."
+      ],
+      [
+       "I will call you if I find the key.",
+       "Ég hringi í þig ef ég finn lykilinn."
+      ],
+      [
+       "If you are tired, go to bed!",
+       "Farðu að sofa ef þú ert þreyttur!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*unless* merkir „nema“ og felur þegar í sér neitun. Því þarf ekki *not*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We will be late unless we hurry.",
+       "Við verðum of sein nema við flýtum okkur."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ef svo væri …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Átt er við nútíð eða framtíð en í hlutanum með *if* er þátíðarmynd. Í hinum hlutanum er *would* og grunnmynd."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I had a car, I would drive to work.",
+       "Ef ég ætti bíl myndi ég keyra í vinnuna."
+      ],
+      [
+       "If I knew, I would tell you.",
+       "Ef ég vissi það myndi ég segja þér það."
+      ],
+      [
+       "What would you do if you won?",
+       "Hvað myndir þú gera ef þú ynnir?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Af sögninni *be* gengur *were* hér í öllum persónum: *if I were, if he were*. Í samtali heyrist líka *if I was*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I were you, I would wait.",
+       "Í þínum sporum myndi ég bíða."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ef svo hefði verið …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Þetta er liðið og engu verður breytt lengur. Í hlutanum með *if* er *had* og þriðja myndin, í hinum *would have* og þriðja myndin."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you had asked me, I would have helped you.",
+       "Ef þú hefðir beðið mig hefði ég hjálpað þér."
+      ],
+      [
+       "We would have come if it had not rained.",
+       "Við hefðum komið ef það hefði ekki rignt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ég vildi að …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Með *I wish* er sagt „ég vildi að þetta væri öðruvísi“. Um nútíð kemur þátíðarmynd á eftir, um það sem er liðið *had* og þriðja myndin:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I wish I had a brother.",
+       "Ég vildi að ég ætti bróður!"
+      ],
+      [
+       "I wish I had stayed at home.",
+       "Ég vildi að ég hefði verið kyrr heima!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Í íslensku getur sams konar mynd verið í báðum hlutum: „ef ég vissi það segði ég þér það“. Í ensku er *would* aðeins í öðrum hlutanum og það er ekki hlutinn með *if*."
+    },
+    {
+     "t": "text",
+     "s": "*if* er „ef“, *when* er „þegar“: *when he comes* — hann kemur örugglega, *if he comes* — kannski."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ef hún kemur verð ég glaður.",
+       "If she comes, I will be happy."
+      ],
+      [
+       "Ef þú ert þreyttur skaltu sofa!",
+       "If you are tired, sleep!"
+      ],
+      [
+       "Ef ég hefði tíma myndi ég lesa.",
+       "If I had time, I would read."
+      ],
+      [
+       "Hvað myndir þú segja?",
+       "What would you say?"
+      ],
+      [
+       "Í þínum sporum myndi ég ekki fara. (með *if*)",
+       "If I were you, I would not go."
+      ],
+      [
+       "Ef ég hefði vitað það hefði ég komið.",
+       "If I had known, I would have come."
+      ],
+      [
+       "Ég vildi að ég ætti hund!",
+       "I wish I had a dog."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir síðunum „Þátíð“ og „Ég gæti, ég vildi gjarnan“"
+}

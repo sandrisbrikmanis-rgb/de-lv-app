@@ -1,0 +1,294 @@
+{
+ "id": "pageAdverbs",
+ "title": "Întotdeauna, des, prea, destul",
+ "subtitle": "always, often, well, too, enough",
+ "intro": "În română, cuvântul „întotdeauna” își poate schimba destul de liber locul. În engleză, astfel de cuvinte au locul lor.",
+ "sections": [
+  {
+   "title": "Cât de des?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*always*",
+       "întotdeauna"
+      ],
+      [
+       "*usually*",
+       "de obicei"
+      ],
+      [
+       "*often*",
+       "des, adesea"
+      ],
+      [
+       "*sometimes*",
+       "uneori"
+      ],
+      [
+       "*rarely*",
+       "rar"
+      ],
+      [
+       "*never*",
+       "niciodată"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ele stau înaintea verbului, dar după *am, is, are, was, were*. Dacă există un cuvânt ajutător (*can, have, will* …), ele stau după acesta."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He always comes late.",
+       "El vine întotdeauna târziu."
+      ],
+      [
+       "She is often tired.",
+       "Ea este adesea obosită."
+      ],
+      [
+       "I can never find my key.",
+       "Niciodată nu pot să-mi găsesc cheia."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "După *never*, verbul este fără *not*, deși în română spunem „nu … niciodată”. *sometimes* și *usually* pot sta și la începutul propoziției:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sometimes I walk to school.",
+       "Uneori merg pe jos la școală."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Expresiile mai lungi stau de obicei la sfârșitul propoziției:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We eat together twice a week.",
+       "Mâncăm împreună de două ori pe săptămână."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "late",
+       "târziu"
+      ],
+      [
+       "tired",
+       "obosit"
+      ],
+      [
+       "find",
+       "a găsi"
+      ],
+      [
+       "walk",
+       "a merge pe jos"
+      ],
+      [
+       "twice a week",
+       "de două ori pe săptămână"
+      ],
+      [
+       "music",
+       "muzică"
+      ],
+      [
+       "sound",
+       "a suna, a avea un anumit sunet"
+      ],
+      [
+       "wait",
+       "a aștepta"
+      ],
+      [
+       "happy",
+       "bucuros, fericit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cum face el asta?",
+   "b": [
+    {
+     "t": "text",
+     "s": "La cele mai multe cuvinte se adaugă *-ly*: *slow* → *slowly*, *quick* → *quickly*, *happy* → *happily*. Câteva trebuie învățate:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "good → *well*",
+       "bun → bine"
+      ],
+      [
+       "fast → *fast*",
+       "rapid → repede"
+      ],
+      [
+       "hard → *hard*",
+       "greu, dificil → din greu, tare"
+      ],
+      [
+       "late → *late*",
+       "târziu, întârziat → târziu"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works hard.",
+       "Ea lucrează din greu."
+      ],
+      [
+       "She hardly works.",
+       "Ea aproape că nu lucrează."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "După cum vezi, *hardly* nu înseamnă „din greu”, ci „aproape că nu”."
+    },
+    {
+     "t": "text",
+     "s": "După *be, look* (a arăta), *taste, sound* și *feel* (a se simți) este nevoie de cuvântul fără *-ly*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The soup tastes good.",
+       "Supa are gust bun."
+      ],
+      [
+       "You look tired.",
+       "Arăți obosit."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nu despărți verbul de complement",
+   "b": [
+    {
+     "t": "text",
+     "s": "Între verb și complement nu se pune nimic; *very much* și *well* stau după complement:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like music very much.",
+       "Îmi place foarte mult muzica."
+      ],
+      [
+       "She speaks English well.",
+       "Ea vorbește bine engleza."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prea și destul",
+   "b": [
+    {
+     "t": "text",
+     "s": "*too* (prea) stă în față. *enough* (destul) stă după adjectiv, dar înaintea substantivului."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The table is too big.",
+       "Masa este prea mare."
+      ],
+      [
+       "The tea isn't warm enough.",
+       "Ceaiul nu este destul de cald."
+      ],
+      [
+       "We have enough bread.",
+       "Avem destulă pâine."
+      ],
+      [
+       "He is too young to drive.",
+       "El este prea tânăr ca să conducă."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nu confunda: *very big* înseamnă „foarte mare”, *too big* — „prea mare”."
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ea este întotdeauna fericită.",
+       "She is always happy."
+      ],
+      [
+       "Seara citesc adesea.",
+       "I often read in the evenings."
+      ],
+      [
+       "El nu lucrează niciodată lunea.",
+       "He never works on Mondays."
+      ],
+      [
+       "Ea cântă foarte bine.",
+       "She sings very well."
+      ],
+      [
+       "Geanta aceasta este prea grea.",
+       "This bag is too heavy."
+      ],
+      [
+       "Apa este destul de caldă?",
+       "Is the water warm enough?"
+      ],
+      [
+       "Nu avem destul timp. (cu *not*)",
+       "We do not have enough time."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după lecția 21"
+}

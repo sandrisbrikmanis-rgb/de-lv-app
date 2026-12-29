@@ -1,0 +1,240 @@
+{
+ "id": "pageReported",
+ "title": "Rekel je, da …",
+ "subtitle": "he said he was ill, she asked where I lived",
+ "intro": "Ko povzemamo besede nekoga drugega, se v slovenščini čas ne spremeni: rekel je, da je bolan. V angleščini se čas za *said* običajno pomakne korak nazaj: *he said he was ill*.",
+ "sections": [
+  {
+   "title": "Korak nazaj",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*am, is* → *was*, *are* → *were*",
+       "sem, je, so"
+      ],
+      [
+       "*live* → *lived*",
+       "živi"
+      ],
+      [
+       "*went, have gone* → *had gone*",
+       "je odšel"
+      ],
+      [
+       "*will* → *would*",
+       "(prihodnjik)"
+      ],
+      [
+       "*can* → *could*",
+       "zna, more"
+      ],
+      [
+       "*must, have to* → *had to*",
+       "mora"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He said that he was ill.",
+       "Rekel je, da je bolan."
+      ],
+      [
+       "She said she would come.",
+       "Rekla je, da bo prišla."
+      ],
+      [
+       "Paul said he couldn't swim.",
+       "Paul je rekel, da ne zna plavati."
+      ],
+      [
+       "They said they had seen a wolf.",
+       "Rekli so, da so videli volka."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Besedo *that* (da) lahko izpustimo. Vejice pred njo ne pišemo, drugače kot v slovenščini."
+    },
+    {
+     "t": "text",
+     "s": "Spremenijo se tudi oseba in časovni izrazi: *I* → *he* ali *she*, *tomorrow* → *the next day*, *yesterday* → *the day before*."
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "reči, povedati (komu)"
+      ],
+      [
+       "swim",
+       "plavati"
+      ],
+      [
+       "tired",
+       "utrujen"
+      ],
+      [
+       "hungry",
+       "lačen"
+      ],
+      [
+       "know",
+       "vedeti"
+      ],
+      [
+       "station",
+       "postaja"
+      ],
+      [
+       "happy",
+       "vesel, srečen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kdaj časa ne spremenimo",
+   "b": [
+    {
+     "t": "text",
+     "s": "Če je na začetku sedanjik, vse ostane tako, kot je bilo. Tudi za *said* lahko čas ostane enak, če to še vedno drži:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He says he is ill.",
+       "Pravi, da je bolan."
+      ],
+      [
+       "She said she lives in London.",
+       "Rekla je, da živi v Londonu. (še zdaj)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*say* ali *tell*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Za *tell* takoj povemo, komu. Za *say* osebe ne povemo ali pa jo dodamo s *to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me that he was tired.",
+       "Povedal mi je, da je utrujen."
+      ],
+      [
+       "What did she say to you?",
+       "Kaj ti je rekla?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vprašala je, kje …",
+   "b": [
+    {
+     "t": "text",
+     "s": "V povzetem vprašanju je besedni red tak kot v navadni povedi: *do, does, did* niso potrebni. „Ali“ je *if*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She asked where I lived.",
+       "Vprašala je, kje živim."
+      ],
+      [
+       "He asked if I was hungry.",
+       "Vprašal je, ali sem lačen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Enako je v vljudnem vprašanju in za *I don't know*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Do you know where the station is?",
+       "Ali veste, kje je postaja?"
+      ],
+      [
+       "I don't know what he wants.",
+       "Ne vem, kaj hoče."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Če povzemaš prošnjo ali ukaz, reci *ask* ali *tell* in *to*: *He told me to wait.* — Rekel mi je, naj počakam."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Rekla je, da je srečna.",
+       "She said that she was happy."
+      ],
+      [
+       "Rekel je, da bo pomagal.",
+       "He said that he would help."
+      ],
+      [
+       "Povedal sem mu, da nimam časa. (s *tell* in *no*)",
+       "I told him that I had no time."
+      ],
+      [
+       "Mary pravi, da je bolna.",
+       "Mary says that she is ill."
+      ],
+      [
+       "Vprašala je, kje je Paul.",
+       "She asked where Paul was."
+      ],
+      [
+       "Vprašal je, ali znam peti.",
+       "He asked if I could sing."
+      ],
+      [
+       "Ali veš, kje živi? (on)",
+       "Do you know where he lives?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po straneh „Preteklost“ in „Kaj se je takrat dogajalo in kako je bilo nekoč“"
+}

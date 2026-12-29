@@ -1,0 +1,358 @@
+{
+ "id": "pagePastMore",
+ "title": "Hvad der var i gang, og hvordan det var før",
+ "subtitle": "I was reading, I used to live, he had gone",
+ "intro": "Til en historie er *I went* alene ikke nok. Her lærer du at sige, hvad der var i gang på et bestemt tidspunkt, hvordan det var før i tiden, og hvad der allerede var sket inden da.",
+ "sections": [
+  {
+   "title": "Tre nye former",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I was reading*",
+       "jeg læste, jeg var ved at læse",
+       "handlingen var stadig i gang i det øjeblik"
+      ],
+      [
+       "*I used to live*",
+       "jeg boede (før i tiden)",
+       "sådan var det før, men ikke længere"
+      ],
+      [
+       "*he had gone*",
+       "han var gået",
+       "det skete, før noget andet skete"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when he came.",
+       "Jeg var ved at læse, da han kom."
+      ],
+      [
+       "I used to live in London.",
+       "Før i tiden boede jeg i London."
+      ],
+      [
+       "When I came home, he had already gone.",
+       "Da jeg kom hjem, var han allerede gået."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "when",
+       "da, når; hvornår"
+      ],
+      [
+       "while",
+       "mens"
+      ],
+      [
+       "before",
+       "før, tidligere"
+      ],
+      [
+       "yesterday evening",
+       "i går aftes"
+      ],
+      [
+       "ring → *rang* → *rung*",
+       "ringe"
+      ],
+      [
+       "fall → *fell* → *fallen*",
+       "falde"
+      ],
+      [
+       "leave → *left* → *left*",
+       "gå, tage af sted, køre"
+      ],
+      [
+       "know → *knew* → *known*",
+       "vide, kende"
+      ],
+      [
+       "hungry",
+       "sulten"
+      ],
+      [
+       "tired",
+       "træt"
+      ],
+      [
+       "sleep → *slept* → *slept*",
+       "sove"
+      ],
+      [
+       "train",
+       "tog"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I was reading* — handlingen var i gang",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tag *was* eller *were* og verbet med *-ing*. Det er den samme form som *I am reading*, bare i datid."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*be*",
+      "*read*",
+      "*play*"
+     ],
+     "rows": [
+      [
+       "I",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "he / she / it",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "we",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "they",
+       "were",
+       "reading",
+       "playing"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What were you doing yesterday evening?",
+       "Hvad lavede du i går aftes?"
+      ],
+      [
+       "It was raining and we were sitting at home.",
+       "Det regnede, og vi sad derhjemme."
+      ],
+      [
+       "The children were not sleeping.",
+       "Børnene sov ikke."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ofte er der to former i samme sætning: *I was reading* viser, hvad der var i gang, og *he came* viser, hvad der skete imens."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The phone rang while we were eating.",
+       "Mens vi spiste, ringede telefonen."
+      ],
+      [
+       "Paul was climbing a tree when he fell.",
+       "Paul var ved at klatre op i et træ, da han faldt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *know, like, want* og med *have*, når det betyder, at man har noget, bruger man som regel ikke formen med *-ing*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I knew him well.",
+       "Jeg kendte ham godt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I used to live* — før i tiden, men ikke længere",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sig *used to* (ju:st tu) og grundformen. Det fortæller, hvordan noget var engang, eller hvad man plejede at gøre."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Grandmother used to sing in the evening.",
+       "Bedstemor plejede at synge om aftenen."
+      ],
+      [
+       "There used to be a mill here.",
+       "Før i tiden var der en mølle her."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Efter *did* skriver man *use to* uden *-d*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you use to play here?",
+       "Plejede du at lege her?"
+      ],
+      [
+       "I didn't use to like soup.",
+       "Før i tiden kunne jeg ikke lide suppe."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "»Plejede at« kan være *used to*, men »plejer at« kan ikke: formen findes ikke i nutid. Om det, man plejer at gøre nu, siger man *I usually read*."
+    }
+   ]
+  },
+  {
+   "title": "*he had gone* — endnu tidligere",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tag *had* og den tredje form; den er ens for alle personer. Du skal bruge formen, når du fortæller om fortiden og vil vise, at noget var sket endnu tidligere. Kort siger man *I'd, he'd*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The train had already left when we came to the station.",
+       "Da vi kom til stationen, var toget allerede kørt."
+      ],
+      [
+       "I was hungry because I had not eaten.",
+       "Jeg var sulten, fordi jeg ikke havde spist."
+      ],
+      [
+       "She had never seen a wolf before.",
+       "Hun havde aldrig set en ulv før."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når man fortæller tingene i den rækkefølge, de skete, er almindelig datid nok:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He opened the door, went in and sat down.",
+       "Han åbnede døren, gik ind og satte sig."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas på",
+   "b": [
+    {
+     "t": "text",
+     "s": "På dansk kan »jeg læste« betyde både »lige på det tidspunkt« og »i går, og så var det slut«. På engelsk skal man vælge:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when you called.",
+       "Jeg læste, da du ringede."
+      ],
+      [
+       "I read that book last year.",
+       "Sidste år læste jeg den bog."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Datidsformen *read* skrives ligesom grundformen, men udtales (red)."
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hvad lavede du, da jeg kom? (lige på det tidspunkt)",
+       "What were you doing when I came?"
+      ],
+      [
+       "Vi var ved at spise, da Anna kom.",
+       "We were eating when Anna came."
+      ],
+      [
+       "Mary sov ikke, hun læste. (lige på det tidspunkt)",
+       "Mary was not sleeping; she was reading."
+      ],
+      [
+       "Før i tiden havde jeg en hund. (med *used to*)",
+       "I used to have a dog."
+      ],
+      [
+       "Før i tiden boede Paul her. (med *used to*)",
+       "Paul used to live here."
+      ],
+      [
+       "Jeg var træt, fordi jeg ikke havde sovet.",
+       "I was tired because I had not slept."
+      ],
+      [
+       "De var allerede gået. (med *go*)",
+       "They had already gone."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter siden »Fortid«"
+}

@@ -1,0 +1,281 @@
+{
+ "id": "pageIf",
+ "title": "Hvis",
+ "subtitle": "if it rains, if I had time, if I had known",
+ "intro": "Med *if* udtrykker man en betingelse. Formen afhænger af, om det kan ske, om det ikke er sådan nu, eller om det ikke var sådan dengang.",
+ "sections": [
+  {
+   "title": "Tre slags",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*If it rains, I will stay.*",
+       "Hvis det regner, bliver jeg her.",
+       "det kan virkelig ske"
+      ],
+      [
+       "*If I had time, I would come.*",
+       "Hvis jeg havde tid, ville jeg komme.",
+       "sådan er det ikke nu"
+      ],
+      [
+       "*If I had known, I would have come.*",
+       "Hvis jeg havde vidst det, ville jeg være kommet.",
+       "sådan var det ikke dengang"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Delen med *if* kan stå først eller sidst i sætningen. Man sætter kun komma, når *if* står først."
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "if",
+       "hvis"
+      ],
+      [
+       "unless",
+       "medmindre, hvis ikke"
+      ],
+      [
+       "hurry",
+       "skynde sig"
+      ],
+      [
+       "catch the bus",
+       "nå bussen"
+      ],
+      [
+       "late",
+       "sen; *be late* — komme for sent"
+      ],
+      [
+       "key",
+       "nøgle"
+      ],
+      [
+       "find",
+       "finde"
+      ],
+      [
+       "win → *won* → *won*",
+       "vinde"
+      ],
+      [
+       "know → *knew* → *known*",
+       "vide, kende"
+      ],
+      [
+       "tell → *told* → *told*",
+       "sige, fortælle"
+      ],
+      [
+       "tired",
+       "træt"
+      ],
+      [
+       "sleep",
+       "sove"
+      ],
+      [
+       "happy",
+       "glad, lykkelig"
+      ],
+      [
+       "drive",
+       "køre (bil)"
+      ],
+      [
+       "wait",
+       "vente"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Det kan ske",
+   "b": [
+    {
+     "t": "text",
+     "s": "I delen med *if* står nutid, i den anden *will*, *can* eller en bydeform. *will* skal altså ikke stå lige efter *if*, selv om det handler om fremtiden."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you hurry, you will catch the bus.",
+       "Hvis du skynder dig, når du bussen."
+      ],
+      [
+       "I will call you if I find the key.",
+       "Jeg ringer til dig, hvis jeg finder nøglen."
+      ],
+      [
+       "If you are tired, go to bed!",
+       "Hvis du er træt, så gå i seng!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*unless* betyder allerede »hvis ikke«, og derfor skal der ikke også *not* med:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We will be late unless we hurry.",
+       "Vi kommer for sent, hvis vi ikke skynder os."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvis det var sådan …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Det handler om nutid eller fremtid, men i delen med *if* står datidsformen, ligesom på dansk. I den anden del står *would* og grundformen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I had a car, I would drive to work.",
+       "Hvis jeg havde en bil, ville jeg køre på arbejde."
+      ],
+      [
+       "If I knew, I would tell you.",
+       "Hvis jeg vidste det, ville jeg sige det til dig."
+      ],
+      [
+       "What would you do if you won?",
+       "Hvad ville du gøre, hvis du vandt?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Af *be* kan man her bruge *were* til alle personer: *if I were, if he were*. I samtale hører man også *if I was*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I were you, I would wait.",
+       "Hvis jeg var dig, ville jeg vente."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvis det havde været sådan …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Det er allerede forbi, og man kan ikke længere ændre noget. I delen med *if* står *had* og den tredje form, i den anden *would have* og den tredje form."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you had asked me, I would have helped you.",
+       "Hvis du havde bedt mig om det, ville jeg have hjulpet dig."
+      ],
+      [
+       "We would have come if it had not rained.",
+       "Vi ville være kommet, hvis det ikke havde regnet."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bare …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Med *I wish* siger man »bare det var anderledes«. Når det handler om nutiden, står datidsformen bagefter, og når det handler om det, der allerede er sket, *had* og den tredje form:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I wish I had a brother.",
+       "Bare jeg havde en bror!"
+      ],
+      [
+       "I wish I had stayed at home.",
+       "Bare jeg var blevet hjemme!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas på",
+   "b": [
+    {
+     "t": "text",
+     "s": "På dansk kan man også sige »hvis jeg havde vidst det, var jeg kommet« uden »ville«. På engelsk skal *would* med, men kun i den ene del, og det er ikke delen med *if*."
+    },
+    {
+     "t": "text",
+     "s": "*if* er »hvis«, *when* er »når«: *when he comes* — han kommer helt sikkert, *if he comes* — måske."
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hvis hun kommer, bliver jeg glad.",
+       "If she comes, I will be happy."
+      ],
+      [
+       "Hvis du er træt, så sov!",
+       "If you are tired, sleep!"
+      ],
+      [
+       "Hvis jeg havde tid, ville jeg læse.",
+       "If I had time, I would read."
+      ],
+      [
+       "Hvad ville du sige?",
+       "What would you say?"
+      ],
+      [
+       "Hvis jeg var dig, ville jeg ikke gå.",
+       "If I were you, I would not go."
+      ],
+      [
+       "Hvis jeg havde vidst det, ville jeg være kommet.",
+       "If I had known, I would have come."
+      ],
+      [
+       "Bare jeg havde en hund!",
+       "I wish I had a dog."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter siderne »Fortid« og »Jeg kunne, jeg ville gerne«"
+}

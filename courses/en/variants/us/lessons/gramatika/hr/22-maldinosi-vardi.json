@@ -1,0 +1,298 @@
+{
+ "id": "pageFalseFriends",
+ "title": "Riječi koje zavaravaju",
+ "subtitle": "actually, sympathetic, magazine",
+ "intro": "Neke engleske riječi izgledaju poznato, a znače nešto drugo. Ovdje su one kod kojih je lako pogriješiti.",
+ "sections": [
+  {
+   "title": "Izgledaju poznato",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*actually*",
+       "zapravo",
+       "nije „aktualno”"
+      ],
+      [
+       "*eventually*",
+       "na kraju, naposljetku",
+       "nije „eventualno”"
+      ],
+      [
+       "*sympathetic*",
+       "suosjećajan, pun razumijevanja",
+       "nije „simpatičan”"
+      ],
+      [
+       "*magazine*",
+       "časopis",
+       "isto što i hrvatski „magazin”"
+      ],
+      [
+       "*fabric*",
+       "tkanina",
+       "nije „fabrika”"
+      ],
+      [
+       "*novel*",
+       "roman",
+       "nije „novela”"
+      ],
+      [
+       "*chef*",
+       "kuhar (profesionalni)",
+       "nije „šef”"
+      ],
+      [
+       "*gymnasium, gym*",
+       "teretana, sportska dvorana",
+       "nije „gimnazija”"
+      ],
+      [
+       "*physician*",
+       "liječnik (uglavnom u Americi)",
+       "nije „fizičar”"
+      ],
+      [
+       "*artist*",
+       "umjetnik",
+       "obično nije „artist” (u cirkusu)"
+      ],
+      [
+       "*accurate*",
+       "točan, precizan",
+       "na primjer o podacima, mjerenju ili opisu"
+      ],
+      [
+       "*pathetic*",
+       "jadan, bijedan",
+       "nije „patetičan” u smislu „pretjerano osjećajan”"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Actually, I don't like tea.",
+       "Zapravo ne volim čaj."
+      ],
+      [
+       "We eventually found the house.",
+       "Na kraju smo našli kuću."
+      ],
+      [
+       "She was very sympathetic when I was sick.",
+       "Imala je mnogo razumijevanja kad sam bio bolestan."
+      ],
+      [
+       "I read it in a magazine.",
+       "Pročitao sam to u časopisu."
+      ],
+      [
+       "This fabric is very soft.",
+       "Ova je tkanina vrlo mekana."
+      ],
+      [
+       "The chef is making soup.",
+       "Kuhar kuha juhu."
+      ],
+      [
+       "He is an artist; he paints pictures.",
+       "On je umjetnik, on slika."
+      ],
+      [
+       "She has lived here for a decade.",
+       "Ona živi ovdje već deset godina."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "find → *found*",
+       "naći"
+      ],
+      [
+       "soft",
+       "mekan"
+      ],
+      [
+       "paint",
+       "slikati, bojiti"
+      ],
+      [
+       "tired",
+       "umoran"
+      ],
+      [
+       "need",
+       "trebati"
+      ],
+      [
+       "cake",
+       "kolač, torta"
+      ],
+      [
+       "nice",
+       "drag, simpatičan"
+      ],
+      [
+       "decade",
+       "desetljeće"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kako se onda to kaže?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "aktualan",
+       "*current, topical*"
+      ],
+      [
+       "eventualno, moguće",
+       "*possibly*"
+      ],
+      [
+       "simpatičan",
+       "*nice, likeable*"
+      ],
+      [
+       "trgovina, dućan",
+       "*shop* (u Americi i *store*)"
+      ],
+      [
+       "tvornica, fabrika",
+       "*factory*"
+      ],
+      [
+       "novela",
+       "*short story*"
+      ],
+      [
+       "šef",
+       "*boss*"
+      ],
+      [
+       "gimnazija",
+       "*grammar school, secondary school*"
+      ],
+      [
+       "fizičar",
+       "*physicist*"
+      ],
+      [
+       "odijelo, ženski kostim",
+       "*suit*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in a factory.",
+       "Ona radi u tvornici."
+      ],
+      [
+       "My boss is very nice.",
+       "Moj je šef vrlo simpatičan."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Recept, račun, milijarda",
+   "b": [
+    {
+     "t": "text",
+     "s": "Hrvatskoj riječi „recept” u engleskom odgovaraju dvije različite riječi, a *receipt* (riSI:T) nije nijedna od njih:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*recipe*",
+       "recept za jelo"
+      ],
+      [
+       "*prescription*",
+       "liječnički recept"
+      ],
+      [
+       "*receipt*",
+       "račun, potvrda o plaćanju"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I need a recipe for this cake.",
+       "Trebam recept za ovaj kolač."
+      ],
+      [
+       "Can I have the receipt, please?",
+       "Mogu li dobiti račun, molim?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I brojevi zavaravaju: *billion* je milijarda, a ne bilijun."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Zapravo sam umoran.",
+       "Actually, I am tired."
+      ],
+      [
+       "Moj je šef bolestan.",
+       "My boss is sick."
+      ],
+      [
+       "On radi u tvornici.",
+       "He works in a factory."
+      ],
+      [
+       "Čitam roman. (sada)",
+       "I am reading a novel."
+      ],
+      [
+       "Ona je vrlo simpatična. (s *nice*)",
+       "She is very nice."
+      ],
+      [
+       "Gdje je račun?",
+       "Where is the receipt?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon 21. lekcije"
+}

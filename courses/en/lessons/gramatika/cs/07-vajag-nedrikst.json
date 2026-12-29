@@ -1,0 +1,242 @@
+{
+ "id": "pageMustHaveTo",
+ "title": "Musím, nemusím, nesmím",
+ "subtitle": "must, mustn't, don't have to, should",
+ "intro": "*must*, *have to* a *should* už znáš. Tady je zápor, ve kterém se snadno udělá chyba, a způsob, jak o povinnosti mluvit v minulosti a v budoucnosti.",
+ "sections": [
+  {
+   "title": "Krátký přehled",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I must*",
+       "musím",
+       "myslím si to sám, nebo je to pravidlo"
+      ],
+      [
+       "*I have to*",
+       "musím",
+       "vyžadují to jiní nebo okolnosti; v hovoru častější"
+      ],
+      [
+       "*I should*",
+       "měl bych",
+       "rada"
+      ],
+      [
+       "*you mustn't*",
+       "nesmíš",
+       "zákaz"
+      ],
+      [
+       "*you don't have to*",
+       "nemusíš",
+       "není to nutné, ale můžeš"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ve slově *mustn't* se první *t* nevyslovuje: (MAsnt)."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pay → *paid*",
+       "platit, zaplatit"
+      ],
+      [
+       "wait",
+       "čekat"
+      ],
+      [
+       "sleep",
+       "spát"
+      ],
+      [
+       "swim",
+       "plavat"
+      ],
+      [
+       "true",
+       "pravdivý"
+      ],
+      [
+       "something",
+       "něco"
+      ],
+      [
+       "so much",
+       "tolik, tak moc"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nesmíš, nebo nemusíš?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Významem jsou si *must* a *have to* podobné, ale v záporu znamenají něco úplně jiného. Pozor: *mustn't* není „nemusíš“, ale „nesmíš“:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You mustn't open this door.",
+       "Tyto dveře nesmíš otevřít."
+      ],
+      [
+       "You don't have to open the door.",
+       "Dveře otvírat nemusíš. (ale můžeš)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "O zákazu se v hovoru často říká i *can't*. V britské angličtině se „nemusíš“ dá říct i pomocí *needn't*: *You needn't wait.* — Nemusíš čekat."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You can't swim here.",
+       "Tady se nesmí plavat."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Včera a zítra",
+   "b": [
+    {
+     "t": "text",
+     "s": "Slovo *must* nemá minulý čas. V minulosti se říká *had to*, v budoucnosti *will have to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had to work yesterday.",
+       "Včera jsem musel pracovat."
+      ],
+      [
+       "Did you have to pay?",
+       "Musel jsi platit?"
+      ],
+      [
+       "You will have to wait.",
+       "Budeš muset počkat."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V otázce a v záporu potřebuje *have to* slovo *do, does* nebo *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Does he have to go?",
+       "Musí jít? (on)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*should* — rada",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You should sleep more.",
+       "Měl bys víc spát."
+      ],
+      [
+       "You shouldn't eat so much sugar.",
+       "Neměl bys jíst tolik cukru."
+      ],
+      [
+       "Should I call him?",
+       "Měl bych mu zavolat?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Určitě, nejspíš",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pomocí *must* se dá i usuzovat, stejně jako českým „musí být“: „určitě, nejspíš“. Opakem je pak *can't*, ne *mustn't*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He must be ill.",
+       "Určitě je nemocný."
+      ],
+      [
+       "That can't be true.",
+       "To nemůže být pravda."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Musím jít domů. (s *have to*)",
+       "I have to go home."
+      ],
+      [
+       "Tady si nesmíš hrát. (s *must*)",
+       "You must not play here."
+      ],
+      [
+       "Ona nemusí pracovat. (s *have to*)",
+       "She does not have to work."
+      ],
+      [
+       "Včera jsme museli čekat.",
+       "We had to wait yesterday."
+      ],
+      [
+       "Měl bys něco sníst.",
+       "You should eat something."
+      ],
+      [
+       "Určitě jsou doma. (s *must*)",
+       "They must be at home."
+      ],
+      [
+       "Musím přijít? (s *have to*)",
+       "Do I have to come?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po stránce „Minulý čas“"
+}

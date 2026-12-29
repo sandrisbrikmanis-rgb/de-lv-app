@@ -1,0 +1,267 @@
+{
+ "id": "pageConnectors",
+ "title": "Kötőszók",
+ "subtitle": "so, although, while, until, so that",
+ "intro": "Az *and, or, but* és *because* már ismerős. Itt még néhány szót találsz, amellyel mondatokat kapcsolunk össze.",
+ "sections": [
+  {
+   "title": "Ok és ellentét",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*so*",
+       "ezért, úgyhogy"
+      ],
+      [
+       "*because of* + főnév",
+       "miatt"
+      ],
+      [
+       "*although*",
+       "bár, noha"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It was raining, so we stayed at home.",
+       "Esett az eső, ezért otthon maradtunk."
+      ],
+      [
+       "We stayed at home because of the rain.",
+       "Az eső miatt otthon maradtunk."
+      ],
+      [
+       "Although it was raining, we went out.",
+       "Bár esett az eső, kimentünk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "stay",
+       "maradni"
+      ],
+      [
+       "wait",
+       "várni"
+      ],
+      [
+       "buy",
+       "venni, vásárolni"
+      ],
+      [
+       "wash",
+       "mosni, megmosni"
+      ],
+      [
+       "understand",
+       "érteni, megérteni"
+      ],
+      [
+       "tired",
+       "fáradt"
+      ],
+      [
+       "sleep",
+       "aludni"
+      ],
+      [
+       "tomorrow",
+       "holnap"
+      ],
+      [
+       "coffee",
+       "kávé"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mikor?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*while*",
+       "amíg, miközben",
+       "ugyanabban az időben"
+      ],
+      [
+       "*until*",
+       "amíg (nem), -ig",
+       "egészen addig az időpontig"
+      ],
+      [
+       "*as soon as*",
+       "amint, mihelyt"
+      ],
+      [
+       "*before*",
+       "mielőtt"
+      ],
+      [
+       "*after*",
+       "miután"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A magyar „amíg” azt is jelentheti, hogy *while*, és azt is, hogy *until*. Az utóbbi esetben a magyarban gyakran tagadószó is áll („amíg vissza nem jövök”), az angolban viszont nem:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait here while I buy the bread!",
+       "Várj itt, amíg megveszem a kenyeret!"
+      ],
+      [
+       "Wait here until I come back!",
+       "Várj itt, amíg vissza nem jövök!"
+      ],
+      [
+       "Call me as soon as you get home!",
+       "Hívj fel, amint hazaérsz!"
+      ],
+      [
+       "Wash your hands before you eat!",
+       "Moss kezet, mielőtt eszel!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ezek után a szavak után a jövőről is jelen időben beszélünk, *will* nélkül."
+    }
+   ]
+  },
+  {
+   "title": "Hogy (cél)",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha a cselekvő más, azt mondjuk: *so that*; utána gyakran *can* vagy *could* áll. Ha a cselekvő ugyanaz, gyakran elég a *to*: *I came to help you.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Speak slowly so that I can understand you!",
+       "Beszélj lassan, hogy megértselek!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Is … is, vagy … vagy, sem … sem",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*both … and*",
+       "is … is"
+      ],
+      [
+       "*either … or*",
+       "vagy … vagy"
+      ],
+      [
+       "*neither … nor*",
+       "sem … sem"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Both Paul and Mary are coming.",
+       "Paul is, Mary is jön."
+      ],
+      [
+       "You can have either tea or coffee.",
+       "Vagy teát, vagy kávét kaphatsz."
+      ],
+      [
+       "Neither Paul nor Mary came.",
+       "Sem Paul, sem Mary nem jött el."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *neither … nor* már maga a tagadás, ezért a *not* már nem kell, bár a magyarban a „sem … sem” mellett „nem” is áll."
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az angolban egy mondatban nem használjuk együtt az *although* és a *but* szót. Ugyanígy nem áll együtt a *because* és a *so*. Elég az egyik."
+    },
+    {
+     "t": "text",
+     "s": "Ha a mondat *although, when, while* vagy *because* szóval kezdődik, a részeket vessző választja el. Ha ez a szó középen áll, általában nem teszünk vesszőt."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nem jöttem el, mert beteg voltam.",
+       "I did not come because I was ill."
+      ],
+      [
+       "Beteg volt, ezért nem jött el. (férfi)",
+       "He was ill, so he did not come."
+      ],
+      [
+       "Bár fáradt volt, dolgozott. (nő)",
+       "Although she was tired, she worked."
+      ],
+      [
+       "Miközben olvastam, a gyermekek aludtak. (mindkét részben *-ing*)",
+       "While I was reading, the children were sleeping."
+      ],
+      [
+       "Várj, amíg meg nem jövök!",
+       "Wait until I come!"
+      ],
+      [
+       "Csukd be az ajtót, mielőtt kimész!",
+       "Close the door before you go out!"
+      ],
+      [
+       "Gyere vagy ma, vagy holnap!",
+       "Come either today or tomorrow!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A „Mi történt éppen, és milyen volt régen” oldal után ajánlott"
+}

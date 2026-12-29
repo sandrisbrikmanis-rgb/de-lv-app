@@ -1,0 +1,281 @@
+{
+ "id": "pageIf",
+ "title": "Ha",
+ "subtitle": "if it rains, if I had time, if I had known",
+ "intro": "Az *if* szóval feltételt fejezünk ki. Az alak attól függ, hogy a dolog megtörténhet-e, most nincs-e így, vagy akkor nem volt-e így.",
+ "sections": [
+  {
+   "title": "Három fajta",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*If it rains, I will stay.*",
+       "Ha esik, maradok.",
+       "ez valóban megtörténhet"
+      ],
+      [
+       "*If I had time, I would come.*",
+       "Ha lenne időm, jönnék.",
+       "most nincs így"
+      ],
+      [
+       "*If I had known, I would have come.*",
+       "Ha tudtam volna, eljöttem volna.",
+       "akkor nem így volt"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Az *if* kezdetű rész állhat a mondat elején vagy végén. Vesszőt csak akkor teszünk, ha az *if* elöl áll; a magyarban a vessző mindig kell."
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "if",
+       "ha"
+      ],
+      [
+       "unless",
+       "hacsak nem"
+      ],
+      [
+       "hurry",
+       "sietni"
+      ],
+      [
+       "catch the bus",
+       "elérni a buszt"
+      ],
+      [
+       "late",
+       "késő; *be late* — elkésni"
+      ],
+      [
+       "key",
+       "kulcs"
+      ],
+      [
+       "find",
+       "találni, megtalálni"
+      ],
+      [
+       "win → *won* → *won*",
+       "győzni, nyerni"
+      ],
+      [
+       "know → *knew* → *known*",
+       "tudni"
+      ],
+      [
+       "tell → *told* → *told*",
+       "megmondani, elmondani"
+      ],
+      [
+       "tired",
+       "fáradt"
+      ],
+      [
+       "sleep",
+       "aludni"
+      ],
+      [
+       "happy",
+       "boldog"
+      ],
+      [
+       "drive",
+       "vezetni, autóval menni"
+      ],
+      [
+       "wait",
+       "várni"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ez megtörténhet",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az *if* kezdetű részben jelen idő áll, a másikban *will*, *can* vagy felszólítás. A magyar „ha” után is gyakran jelen idő van; az angolban ide jövő idejű alak nem kerülhet."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you hurry, you will catch the bus.",
+       "Ha sietsz, eléred a buszt."
+      ],
+      [
+       "I will call you if I find the key.",
+       "Felhívlak, ha megtalálom a kulcsot."
+      ],
+      [
+       "If you are tired, go to bed!",
+       "Ha fáradt vagy, menj aludni!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Az *unless* már magában azt jelenti: „hacsak nem”, ezért a *not* már nem kell:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We will be late unless we hurry.",
+       "El fogunk késni, hacsak nem sietünk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ha lenne…",
+   "b": [
+    {
+     "t": "text",
+     "s": "A jelenről vagy a jövőről van szó, az *if* kezdetű részben mégis múlt idejű alak áll. A másik részben *would* és alapalak van."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I had a car, I would drive to work.",
+       "Ha lenne autóm, azzal járnék dolgozni."
+      ],
+      [
+       "If I knew, I would tell you.",
+       "Ha tudnám, megmondanám neked."
+      ],
+      [
+       "What would you do if you won?",
+       "Mit tennél, ha nyernél?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *be* igénél itt minden személyben jó a *were*: *if I were, if he were*. Beszélgetésben azt is hallani fogod: *if I was*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I were you, I would wait.",
+       "A helyedben várnék."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ha lett volna…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ez már elmúlt, és semmin sem lehet változtatni. Az *if* kezdetű részben *had* és a harmadik alak áll, a másikban *would have* és a harmadik alak."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you had asked me, I would have helped you.",
+       "Ha megkértél volna, segítettem volna neked."
+      ],
+      [
+       "We would have come if it had not rained.",
+       "Eljöttünk volna, ha nem esett volna az eső."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bárcsak…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az *I wish* azt fejezi ki, hogy „bárcsak másképp lenne”. Ha a jelenről van szó, múlt idejű alak áll utána, ha arról, ami már elmúlt, *had* és a harmadik alak:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I wish I had a brother.",
+       "Bárcsak lenne egy fivérem!"
+      ],
+      [
+       "I wish I had stayed at home.",
+       "Bárcsak otthon maradtam volna!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "A magyarban mindkét részben feltételes mód áll: „ha tudnám, megmondanám”. Az angolban a *would* csak az egyik részben szerepel, és az nem az *if* kezdetű rész."
+    },
+    {
+     "t": "text",
+     "s": "Az *if* jelentése „ha”, a *when* jelentése „amikor”. A magyar „ha” a jövőről szólva mindkettőt jelentheti, az angolban viszont választani kell: *when he comes* — biztosan jön, *if he comes* — talán jön."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ha ő (nő) eljön, boldog leszek. (nem biztos, hogy eljön)",
+       "If she comes, I will be happy."
+      ],
+      [
+       "Ha fáradt vagy, aludj!",
+       "If you are tired, sleep!"
+      ],
+      [
+       "Ha lenne időm, olvasnék.",
+       "If I had time, I would read."
+      ],
+      [
+       "Mit mondanál?",
+       "What would you say?"
+      ],
+      [
+       "A helyedben nem mennék.",
+       "If I were you, I would not go."
+      ],
+      [
+       "Ha tudtam volna, eljöttem volna.",
+       "If I had known, I would have come."
+      ],
+      [
+       "Bárcsak lenne egy kutyám!",
+       "I wish I had a dog."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A „Múlt idő” és a „Tudnék, szeretnék” oldal után ajánlott"
+}

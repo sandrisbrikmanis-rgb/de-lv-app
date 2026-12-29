@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "Kajne? Tudi jaz!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "V slovenščini zadostujeta „kajne?“ in „tudi jaz“. V angleščini v obeh primerih ponovimo pomožni glagol iz prve povedi.",
+ "sections": [
+  {
+   "title": "Katero besedo ponovimo?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "isto besedo"
+      ],
+      [
+       "*have* s tretjo obliko: *you have eaten*",
+       "*have* ali *has*"
+      ],
+      [
+       "navadni sedanjik: *you live, you have a car*",
+       "*do* ali *does*"
+      ],
+      [
+       "navadni preteklik: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Danes je mrzlo, kajne?"
+      ],
+      [
+       "You live here, don't you?",
+       "Tukaj živiš, kajne?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "Paul je šel domov, kajne?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "utrujen"
+      ],
+      [
+       "hungry",
+       "lačen"
+      ],
+      [
+       "tomorrow",
+       "jutri"
+      ],
+      [
+       "know",
+       "vedeti"
+      ],
+      [
+       "think",
+       "misliti"
+      ],
+      [
+       "hope",
+       "upati"
+      ],
+      [
+       "swim",
+       "plavati"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kajne?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Če je poved brez zanikanja, je zanikanje na koncu. Če je zanikanje v povedi, ga na koncu ni."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Ona zna plavati, kajne?"
+      ],
+      [
+       "You aren't ill, are you?",
+       "Nisi bolan, kajne?"
+      ],
+      [
+       "They haven't come, have they?",
+       "Niso prišli, kajne?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na koncu je vedno zaimek (*he, she, it* …), ne ime *Paul*. Za *I am* rečemo *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Če se glas na koncu spusti, samo pričakuješ pritrditev; če se dvigne, res sprašuješ."
+    }
+   ]
+  },
+  {
+   "title": "Tudi jaz, tudi jaz ne",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Tudi jaz.",
+       "odgovor na poved brez zanikanja"
+      ],
+      [
+       "*Neither … I.*",
+       "Tudi jaz ne.",
+       "odgovor na zanikanje"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Utrujen sem. – Tudi jaz."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Čaj mi tekne. – Tudi meni."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "Juha mi ne tekne. – Tudi meni ne."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "Mary je šla domov in Paul tudi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V pogovoru lahko preprosteje rečemo *Me too* (tudi jaz) in *Me neither* (tudi jaz ne)."
+    }
+   ]
+  },
+  {
+   "title": "Kratki odgovori",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "Ali si že jedel? – Da."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "Ali bo prišel? – Ne."
+      ],
+      [
+       "Is he ill? – I think so.",
+       "Ali je bolan? – Mislim, da je."
+      ],
+      [
+       "Is he ill? – I don't think so.",
+       "Ali je bolan? – Mislim, da ni."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "Ali dežuje? – Upam, da ne."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Utrujen si, kajne?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Ona dela tukaj, kajne?",
+       "She works here, doesn't she?"
+      ],
+      [
+       "Prišli so, kajne?",
+       "They came, didn't they?"
+      ],
+      [
+       "Ne moreš priti, kajne?",
+       "You can't come, can you?"
+      ],
+      [
+       "Lačen sem. – Tudi jaz. (s *so*)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "Ne vem. – Tudi jaz ne. (z *neither*)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "Ali bo prišel? – Mislim, da bo.",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po straneh „Preteklost“ in „Prihodnost“"
+}

@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Paljon, vähän, joku, ei kukaan",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Ensin on tiedettävä, voiko asian laskea: *one apple, two apples*. Vettä ja rahaa ei englannissa lasketa näin, joten sanat ovat eri.",
+ "sections": [
+  {
+   "title": "Mitä ei voi laskea",
+   "b": [
+    {
+     "t": "text",
+     "s": "Joillakin sanoilla ei ole englannissa monikkoa, eikä niiden eteen panna artikkelia *a*: *water, bread, money, time*, myös *information, advice, news, furniture, homework*. Suomessa osa niistä on usein monikossa: tiedot, neuvot, uutiset, huonekalut."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "Tämä tieto on tärkeä."
+      ],
+      [
+       "The news is good.",
+       "Uutiset ovat hyviä."
+      ],
+      [
+       "I need some advice.",
+       "Tarvitsen neuvoja."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jos tarvitset vain yhden, sano *a piece of advice* — yksi neuvo."
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "raha"
+      ],
+      [
+       "advice",
+       "neuvo, neuvot"
+      ],
+      [
+       "news",
+       "uutinen, uutiset"
+      ],
+      [
+       "furniture",
+       "huonekalut"
+      ],
+      [
+       "important",
+       "tärkeä"
+      ],
+      [
+       "need",
+       "tarvita"
+      ],
+      [
+       "cost",
+       "maksaa (jonkin verran)"
+      ],
+      [
+       "know → *knew*",
+       "tietää, tuntea"
+      ],
+      [
+       "buy → *bought*",
+       "ostaa"
+      ],
+      [
+       "at the door",
+       "ovella"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Paljon ja vähän",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "montako? paljonko?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "monta, paljon",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "muutama, hiukan",
+       "a few",
+       "a little"
+      ],
+      [
+       "harva, (liian) vähän",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Montako kirjaa sinulla on?"
+      ],
+      [
+       "How much does it cost?",
+       "Paljonko se maksaa?"
+      ],
+      [
+       "We have a lot of time.",
+       "Meillä on paljon aikaa."
+      ],
+      [
+       "I don't have much money.",
+       "Minulla ei ole paljon rahaa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tavallisessa lauseessa sanotaan puheessa *a lot of*; *much* ja *many* ovat useammin kysymyksessä ja kiellossa."
+    },
+    {
+     "t": "text",
+     "s": "Pieni *a* muuttaa merkityksen: kun *a* on mukana, jotakin on; ilman sitä jotakin on liian vähän."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "Minulla on hiukan aikaa."
+      ],
+      [
+       "I have little time.",
+       "Minulla on vain vähän aikaa."
+      ],
+      [
+       "A few people came.",
+       "Muutama ihminen tuli."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Puheessa ”vain vähän” on useammin *very little* tai *not much*: *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "Harva tietää sen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Joku, jokin, ei kukaan",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "joku, jokin, jossakin"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "joku, jokin, jossakin; (ei) kukaan, mikään, missään",
+       "kysymyksessä ja sanan *not* jälkeen"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "ei kukaan, ei mikään, ei missään"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "kaikki (ihmiset), kaikki (asiat), kaikkialla"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "Joku on ovella."
+      ],
+      [
+       "Everybody knows him.",
+       "Kaikki tuntevat hänet."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*everybody* on ”kaikki”, mutta verbi on yksikössä kuten sanan *he* jälkeen: *everybody knows*. Osan *-body* sijasta sopii myös *-one*: *someone, everyone*; vain *no one* kirjoitetaan erikseen."
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana: yksi kielto",
+   "b": [
+    {
+     "t": "text",
+     "s": "Suomessa kieltoverbi on aina mukana: ”kukaan ei tule”. Englannissa riittää yksi kieltosana: joko *not* tai *nobody*, ei molempia."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Täällä ei ole ketään."
+      ],
+      [
+       "I don't know anybody here.",
+       "En tunne täällä ketään."
+      ],
+      [
+       "I saw nothing.",
+       "En nähnyt mitään."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Montako omenaa sinulla on?",
+       "How many apples do you have?"
+      ],
+      [
+       "Paljonko rahaa sinulla on?",
+       "How much money do you have?"
+      ],
+      [
+       "Ostin muutaman kirjan. (sanalla *few*)",
+       "I bought a few books."
+      ],
+      [
+       "Täällä on vain vähän vettä. (sanalla *little*)",
+       "There is little water here."
+      ],
+      [
+       "Hän (mies) ei sanonut mitään. (sanoilla *did not*)",
+       "He did not say anything."
+      ],
+      [
+       "Onko ketään kotona?",
+       "Is anybody at home?"
+      ],
+      [
+       "Kaikki tekevät työtä. (nyt)",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 21 jälkeen"
+}

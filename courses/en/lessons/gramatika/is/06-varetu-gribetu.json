@@ -1,0 +1,266 @@
+{
+ "id": "pageCouldWould",
+ "title": "Ég gæti, ég vildi gjarnan",
+ "subtitle": "could, would, might",
+ "intro": "Með þremur smáorðum má tala kurteislega og varlega: *could* (gæti), *would* (vildi gjarnan, myndi) og *might* (kannski).",
+ "sections": [
+  {
+   "title": "Þrjú orð, ein mynd",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*could* (kúd)",
+       "gat, kunni; gæti"
+      ],
+      [
+       "*would* (wúd)",
+       "myndi: myndi koma, myndi gera"
+      ],
+      [
+       "*might* (mæt)",
+       "kannski"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Á eftir þeim er grunnmynd án *to* og myndin er eins í öllum persónum. Í spurningu eru þau sett fremst, í neitun er *not* bætt við; *do* þarf ekki."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could you help me, please?",
+       "Gætir þú hjálpað mér?"
+      ],
+      [
+       "What would you do?",
+       "Hvað myndir þú gera?"
+      ],
+      [
+       "It might rain.",
+       "Það rignir kannski."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "would like",
+       "vildi gjarnan, langar"
+      ],
+      [
+       "a cup of tea",
+       "bolli af tei"
+      ],
+      [
+       "coffee",
+       "kaffi"
+      ],
+      [
+       "cinema",
+       "bíó"
+      ],
+      [
+       "be able to",
+       "geta"
+      ],
+      [
+       "use",
+       "nota"
+      ],
+      [
+       "maybe",
+       "kannski"
+      ],
+      [
+       "swim",
+       "synda"
+      ],
+      [
+       "find",
+       "finna"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*could* — gat og gæti",
+   "b": [
+    {
+     "t": "text",
+     "s": "Um liðinn tíma merkir *could* „kunni“ eða „gat“:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I could swim when I was five.",
+       "Ég kunni að synda þegar ég var fimm ára."
+      ],
+      [
+       "She couldn't open the door.",
+       "Hún gat ekki opnað dyrnar."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ef eitthvað tókst í eitt skipti er yfirleitt sagt *was able to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We were able to open the window.",
+       "Okkur tókst að opna gluggann."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í beiðni og uppástungu merkir *could* „gæti“. Það hljómar kurteislegar en *can*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could I use your phone?",
+       "Gæti ég fengið að nota símann þinn?"
+      ],
+      [
+       "We could go to the cinema.",
+       "Við gætum farið í bíó."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*would* — vildi gjarnan, myndi",
+   "b": [
+    {
+     "t": "text",
+     "s": "*I would like* er kurteislegt „ég vildi gjarnan“ eða „mig langar“. Í samtali er sagt *I'd like*. *I want* hljómar miklu ákveðnara."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I would like a cup of tea.",
+       "Ég vildi gjarnan fá bolla af tei."
+      ],
+      [
+       "I would like to go home.",
+       "Ég vildi gjarnan fara heim."
+      ],
+      [
+       "Would you like some soup?",
+       "Má bjóða þér súpu?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ekki rugla saman: *I like* segir hvað þér líkar almennt, *I'd like* hvað þú vilt núna."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like tea.",
+       "Mér þykir te gott."
+      ],
+      [
+       "I'd like tea, please.",
+       "Ég vildi gjarnan fá te, takk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*might* og *may* — kannski",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bæði merkja hér næstum það sama: það er mögulegt en ekki víst."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He might not come.",
+       "Hann kemur kannski ekki."
+      ],
+      [
+       "She may be at home.",
+       "Hún er kannski heima."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*may be* er skrifað í tveimur orðum þegar það er sögn. *maybe* í einu orði er „kannski“ og stendur oftast fremst í setningu:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Maybe she is at home.",
+       "Kannski er hún heima."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ég vildi gjarnan fá bolla af kaffi.",
+       "I would like a cup of coffee."
+      ],
+      [
+       "Má bjóða þér brauð? (með *would*)",
+       "Would you like some bread?"
+      ],
+      [
+       "Gætir þú lokað glugganum?",
+       "Could you close the window?"
+      ],
+      [
+       "Við gætum verið heima.",
+       "We could stay at home."
+      ],
+      [
+       "Ég kunni að lesa þegar ég var fimm ára.",
+       "I could read when I was five."
+      ],
+      [
+       "Ég gat ekki fundið lykilinn.",
+       "I could not find the key."
+      ],
+      [
+       "Hún er kannski veik. (með *might*)",
+       "She might be ill."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 21. kennslustund"
+}

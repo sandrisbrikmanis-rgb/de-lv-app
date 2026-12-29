@@ -1,0 +1,298 @@
+{
+ "id": "pageFalseFriends",
+ "title": "Misleidende woorden",
+ "subtitle": "actually, sympathetic, magazine",
+ "intro": "Sommige Engelse woorden zien er bekend uit, maar betekenen iets anders. Hier staan woorden waarmee je makkelijk een fout maakt.",
+ "sections": [
+  {
+   "title": "Ze zien er bekend uit",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*actually*",
+       "eigenlijk, in werkelijkheid",
+       "niet ‘actueel’"
+      ],
+      [
+       "*eventually*",
+       "uiteindelijk",
+       "niet ‘eventueel’"
+      ],
+      [
+       "*sympathetic*",
+       "meelevend, begripvol",
+       "niet ‘sympathiek’"
+      ],
+      [
+       "*magazine*",
+       "tijdschrift",
+       "niet ‘magazijn’"
+      ],
+      [
+       "*fabric*",
+       "stof (textiel)",
+       "niet ‘fabriek’"
+      ],
+      [
+       "*novel*",
+       "roman",
+       "niet ‘novelle’"
+      ],
+      [
+       "*chef*",
+       "kok, chef-kok",
+       "niet ‘chef’ in de betekenis ‘baas’"
+      ],
+      [
+       "*gymnasium, gym*",
+       "gymzaal, sportschool",
+       "niet ‘gymnasium’ als school"
+      ],
+      [
+       "*physician*",
+       "arts (vooral in Amerika)",
+       "niet ‘fysicus’"
+      ],
+      [
+       "*artist*",
+       "kunstenaar",
+       "meestal niet ‘artiest’"
+      ],
+      [
+       "*accurate*",
+       "nauwkeurig, precies",
+       "hier klopt het wel: ongeveer ‘accuraat’"
+      ],
+      [
+       "*pathetic*",
+       "zielig, erbarmelijk",
+       "niet ‘pathetisch’ in de betekenis ‘hoogdravend’"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Actually, I don't like tea.",
+       "Eigenlijk vind ik thee niet lekker."
+      ],
+      [
+       "We eventually found the house.",
+       "Uiteindelijk vonden we het huis."
+      ],
+      [
+       "She was very sympathetic when I was ill.",
+       "Ze was heel begripvol toen ik ziek was."
+      ],
+      [
+       "I read it in a magazine.",
+       "Ik las het in een tijdschrift."
+      ],
+      [
+       "This fabric is very soft.",
+       "Deze stof is heel zacht."
+      ],
+      [
+       "The chef is making soup.",
+       "De kok maakt soep."
+      ],
+      [
+       "He is an artist; he paints pictures.",
+       "Hij is kunstenaar, hij schildert."
+      ],
+      [
+       "She has lived here for a decade.",
+       "Ze woont hier al tien jaar."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "find → *found*",
+       "vinden"
+      ],
+      [
+       "soft",
+       "zacht"
+      ],
+      [
+       "paint",
+       "schilderen, verven"
+      ],
+      [
+       "tired",
+       "moe"
+      ],
+      [
+       "need",
+       "nodig hebben, moeten"
+      ],
+      [
+       "cake",
+       "taart, cake"
+      ],
+      [
+       "nice",
+       "aardig, leuk"
+      ],
+      [
+       "decade",
+       "decennium, tien jaar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hoe zeg je het dan wel?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "actueel",
+       "*current, topical*"
+      ],
+      [
+       "eventueel, mogelijk",
+       "*possibly*"
+      ],
+      [
+       "sympathiek",
+       "*nice, likeable*"
+      ],
+      [
+       "winkel",
+       "*shop* (in Amerika ook *store*)"
+      ],
+      [
+       "fabriek",
+       "*factory*"
+      ],
+      [
+       "novelle",
+       "*short story*"
+      ],
+      [
+       "chef, baas",
+       "*boss*"
+      ],
+      [
+       "gymnasium",
+       "*grammar school, secondary school*"
+      ],
+      [
+       "fysicus, natuurkundige",
+       "*physicist*"
+      ],
+      [
+       "kostuum, pak",
+       "*suit*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in a factory.",
+       "Ze werkt in een fabriek."
+      ],
+      [
+       "My boss is very nice.",
+       "Mijn baas is heel aardig."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Recept, kassabon, miljard",
+   "b": [
+    {
+     "t": "text",
+     "s": "Voor ‘recept’ heeft het Engels twee verschillende woorden, en *receipt* (riSIET) is geen van beide:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*recipe*",
+       "recept (om te koken)"
+      ],
+      [
+       "*prescription*",
+       "recept (voor medicijnen)"
+      ],
+      [
+       "*receipt*",
+       "kassabon, kwitantie"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I need a recipe for this cake.",
+       "Ik heb een recept voor deze taart nodig."
+      ],
+      [
+       "Can I have the receipt, please?",
+       "Mag ik de kassabon, alstublieft?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ook getallen misleiden: *billion* is een miljard, geen biljoen."
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Eigenlijk ben ik moe. (met *actually*)",
+       "Actually, I am tired."
+      ],
+      [
+       "Mijn baas is ziek.",
+       "My boss is ill."
+      ],
+      [
+       "Hij werkt in een fabriek.",
+       "He works in a factory."
+      ],
+      [
+       "Ik lees een roman. (nu)",
+       "I am reading a novel."
+      ],
+      [
+       "Ze is heel aardig. (met *nice*)",
+       "She is very nice."
+      ],
+      [
+       "Waar is de kassabon?",
+       "Where is the receipt?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na les 21"
+}

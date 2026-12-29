@@ -1,0 +1,281 @@
+{
+ "id": "pageIf",
+ "title": "Če",
+ "subtitle": "if it rains, if I had time, if I had known",
+ "intro": "Z *if* povemo pogoj. Oblika je odvisna od tega, ali se to lahko zgodi, ali zdaj ni tako ali takrat ni bilo tako.",
+ "sections": [
+  {
+   "title": "Tri vrste",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*If it rains, I will stay.*",
+       "Če bo deževalo, bom ostal.",
+       "to se res lahko zgodi"
+      ],
+      [
+       "*If I had time, I would come.*",
+       "Če bi imel čas, bi prišel.",
+       "zdaj ni tako"
+      ],
+      [
+       "*If I had known, I would have come.*",
+       "Če bi bil vedel, bi bil prišel.",
+       "takrat ni bilo tako"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Del z *if* je lahko na začetku ali na koncu povedi. Vejico pišemo samo, če je *if* na začetku; v slovenščini je vejica v obeh primerih."
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "if",
+       "če"
+      ],
+      [
+       "unless",
+       "če ne, razen če"
+      ],
+      [
+       "hurry",
+       "pohiteti"
+      ],
+      [
+       "catch the bus",
+       "ujeti avtobus"
+      ],
+      [
+       "late",
+       "pozen, pozno; *be late* — zamuditi"
+      ],
+      [
+       "key",
+       "ključ"
+      ],
+      [
+       "find",
+       "najti"
+      ],
+      [
+       "win → *won* → *won*",
+       "zmagati"
+      ],
+      [
+       "know → *knew* → *known*",
+       "vedeti"
+      ],
+      [
+       "tell → *told* → *told*",
+       "reči, povedati"
+      ],
+      [
+       "tired",
+       "utrujen"
+      ],
+      [
+       "sleep",
+       "spati"
+      ],
+      [
+       "happy",
+       "vesel, srečen"
+      ],
+      [
+       "drive",
+       "voziti, peljati se (z avtom)"
+      ],
+      [
+       "wait",
+       "čakati"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "To se lahko zgodi",
+   "b": [
+    {
+     "t": "text",
+     "s": "V delu z *if* je sedanjik, v drugem pa *will*, *can* ali velelnik. V slovenščini je v obeh delih pogosto prihodnjik: „če bo deževalo, bom ostal“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you hurry, you will catch the bus.",
+       "Če pohitiš, boš ujel avtobus."
+      ],
+      [
+       "I will call you if I find the key.",
+       "Poklical te bom, če najdem ključ."
+      ],
+      [
+       "If you are tired, go to bed!",
+       "Če si utrujen, pojdi spat!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*unless* že pomeni „če ne“, zato *not* ni več potreben:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We will be late unless we hurry.",
+       "Zamudili bomo, če ne pohitimo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Če bi …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Govorimo o sedanjosti ali prihodnosti, vendar je v delu z *if* pretekla oblika. V drugem delu sta *would* in osnovna oblika."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I had a car, I would drive to work.",
+       "Če bi imel avto, bi se v službo vozil z njim."
+      ],
+      [
+       "If I knew, I would tell you.",
+       "Če bi vedel, bi ti povedal."
+      ],
+      [
+       "What would you do if you won?",
+       "Kaj bi naredil, če bi zmagal?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pri glagolu *be* je tu za vse osebe primerna oblika *were*: *if I were, if he were*. V pogovoru boš slišal tudi *if I was*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I were you, I would wait.",
+       "Na tvojem mestu bi počakal."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Če bi bil …",
+   "b": [
+    {
+     "t": "text",
+     "s": "To je že mimo in ničesar ni več mogoče spremeniti. V delu z *if* sta *had* in tretja oblika, v drugem pa *would have* in tretja oblika. V slovenščini temu ustreza pretekli pogojnik („če bi bil vedel“), v pogovoru pa pogosto rečemo kar „če bi vedel“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you had asked me, I would have helped you.",
+       "Če bi me bil prosil, bi ti bil pomagal."
+      ],
+      [
+       "We would have come if it had not rained.",
+       "Bili bi prišli, če ne bi bilo deževalo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ko bi le …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Z *I wish* povemo „ko bi le bilo drugače“. Za sedanjost je za tem pretekla oblika, za to, kar je že minilo, pa *had* in tretja oblika:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I wish I had a brother.",
+       "Ko bi le imel brata!"
+      ],
+      [
+       "I wish I had stayed at home.",
+       "Ko bi bil le ostal doma!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "V slovenščini je „bi“ v obeh delih: če bi vedel, bi povedal. V angleščini je *would* samo v enem delu, in to ne v delu z *if*."
+    },
+    {
+     "t": "text",
+     "s": "*if* je „če“, *when* je „ko“: *when he comes* — zagotovo bo prišel, *if he comes* — morda."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Če ona pride, bom vesel.",
+       "If she comes, I will be happy."
+      ],
+      [
+       "Če si utrujen, spi!",
+       "If you are tired, sleep!"
+      ],
+      [
+       "Če bi jaz imel čas, bi bral.",
+       "If I had time, I would read."
+      ],
+      [
+       "Kaj bi rekel ti?",
+       "What would you say?"
+      ],
+      [
+       "Na tvojem mestu ne bi šel. (z *if*)",
+       "If I were you, I would not go."
+      ],
+      [
+       "Če bi jaz bil vedel, bi bil prišel. (takrat)",
+       "If I had known, I would have come."
+      ],
+      [
+       "Ko bi jaz le imel psa! (z *wish*)",
+       "I wish I had a dog."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po straneh „Preteklost“ in „Lahko bi, rad bi“"
+}

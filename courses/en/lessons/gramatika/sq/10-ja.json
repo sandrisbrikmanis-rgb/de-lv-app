@@ -1,0 +1,281 @@
+{
+ "id": "pageIf",
+ "title": "Nëse",
+ "subtitle": "if it rains, if I had time, if I had known",
+ "intro": "Me *if* thuhet një kusht. Trajta varet nga ajo nëse kjo mund të ndodhë, nëse tani nuk është kështu apo nëse atëherë nuk ishte kështu.",
+ "sections": [
+  {
+   "title": "Tri lloje",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*If it rains, I will stay.*",
+       "Nëse bie shi, do të qëndroj.",
+       "kjo mund të ndodhë vërtet"
+      ],
+      [
+       "*If I had time, I would come.*",
+       "Po të kisha kohë, do të vija.",
+       "tani nuk është kështu"
+      ],
+      [
+       "*If I had known, I would have come.*",
+       "Po ta kisha ditur, do të kisha ardhur.",
+       "atëherë nuk ishte kështu"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pjesa me *if* mund të jetë në fillim ose në fund të fjalisë. Presja vihet vetëm kur *if* është në fillim."
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "if",
+       "nëse, po të"
+      ],
+      [
+       "unless",
+       "nëse nuk, përveçse nëse"
+      ],
+      [
+       "hurry",
+       "nxitoj"
+      ],
+      [
+       "catch the bus",
+       "e kap autobusin"
+      ],
+      [
+       "late",
+       "i vonuar, vonë; *be late* — vonohem"
+      ],
+      [
+       "key",
+       "çelës"
+      ],
+      [
+       "find",
+       "gjej"
+      ],
+      [
+       "win → *won* → *won*",
+       "fitoj"
+      ],
+      [
+       "know → *knew* → *known*",
+       "di"
+      ],
+      [
+       "tell → *told* → *told*",
+       "them, tregoj"
+      ],
+      [
+       "tired",
+       "i lodhur"
+      ],
+      [
+       "sleep",
+       "fle"
+      ],
+      [
+       "happy",
+       "i gëzuar, i lumtur"
+      ],
+      [
+       "drive",
+       "ngas makinën, shkoj me makinë"
+      ],
+      [
+       "wait",
+       "pres"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kjo mund të ndodhë",
+   "b": [
+    {
+     "t": "text",
+     "s": "Në pjesën me *if* është e tashmja, në tjetrën — *will*, *can* ose urdhërorja. Njësoj është zakonisht në shqip: pas “nëse” nuk vihet “do të”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you hurry, you will catch the bus.",
+       "Nëse nxiton, do ta kapësh autobusin."
+      ],
+      [
+       "I will call you if I find the key.",
+       "Do të të telefonoj nëse e gjej çelësin."
+      ],
+      [
+       "If you are tired, go to bed!",
+       "Nëse je i lodhur, shko të flesh!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*unless* do të thotë tashmë “nëse nuk”, prandaj *not* nuk duhet më:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We will be late unless we hurry.",
+       "Do të vonohemi nëse nuk nxitojmë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Po të ishte…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Flitet për të tashmen ose për të ardhmen, por në pjesën me *if* është trajta e së shkuarës. Në pjesën tjetër është *would* dhe trajta bazë."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I had a car, I would drive to work.",
+       "Po të kisha makinë, do të shkoja me të në punë."
+      ],
+      [
+       "If I knew, I would tell you.",
+       "Po ta dija, do të të thosha."
+      ],
+      [
+       "What would you do if you won?",
+       "Çfarë do të bëje po të fitoje?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Te folja *be* këtu shkon *were* për të gjitha vetat: *if I were, if he were*. Në bisedë do të dëgjosh edhe *if I was*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I were you, I would wait.",
+       "Unë në vendin tënd do të prisja."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Po të kishte qenë…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kjo ka kaluar tashmë, dhe asgjë nuk mund të ndryshohet më. Në pjesën me *if* është *had* dhe trajta e tretë, në tjetrën — *would have* dhe trajta e tretë."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you had asked me, I would have helped you.",
+       "Po të më kishe kërkuar ndihmë, do të të kisha ndihmuar."
+      ],
+      [
+       "We would have come if it had not rained.",
+       "Do të kishim ardhur po të mos kishte rënë shi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ah, sikur…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Me *I wish* thuhet “ah, sikur të ishte ndryshe”. Për të tashmen pas saj vjen trajta e së shkuarës, për atë që ka ndodhur tashmë, — *had* dhe trajta e tretë:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I wish I had a brother.",
+       "Ah, sikur të kisha një vëlla!"
+      ],
+      [
+       "I wish I had stayed at home.",
+       "Ah, sikur të kisha ndenjur në shtëpi!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "Në shqip ndonjëherë dëgjohet “do të” në të dyja pjesët: “nëse do ta dija, do të të thosha”. Në anglisht *would* është vetëm në njërën pjesë, dhe kjo nuk është pjesa me *if*."
+    },
+    {
+     "t": "text",
+     "s": "*if* është “nëse”, *when* është “kur”: *when he comes* — ai do të vijë patjetër, *if he comes* — ndoshta."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nëse ajo vjen, do të jem i gëzuar.",
+       "If she comes, I will be happy."
+      ],
+      [
+       "Nëse je i lodhur, fli!",
+       "If you are tired, sleep!"
+      ],
+      [
+       "Po të kisha kohë, do të lexoja.",
+       "If I had time, I would read."
+      ],
+      [
+       "Çfarë do të thoshe ti?",
+       "What would you say?"
+      ],
+      [
+       "Unë në vendin tënd nuk do të shkoja.",
+       "If I were you, I would not go."
+      ],
+      [
+       "Po ta kisha ditur, do të kisha ardhur.",
+       "If I had known, I would have come."
+      ],
+      [
+       "Ah, sikur të kisha një qen!",
+       "I wish I had a dog."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas faqeve “E shkuara” dhe “Do të mundja, do të doja”"
+}

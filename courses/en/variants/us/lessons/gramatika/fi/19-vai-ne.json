@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "Eikö niin? Minäkin!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "Suomessa riittää ”eikö niin?” ja ”niin minäkin”. Englannissa molemmissa tapauksissa toistetaan ensimmäisen lauseen apusana.",
+ "sections": [
+  {
+   "title": "Mikä sana toistetaan?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "sama sana"
+      ],
+      [
+       "*have* ja kolmas muoto: *you have eaten*",
+       "*have* tai *has*"
+      ],
+      [
+       "tavallinen preesens: *you live, you have a car*",
+       "*do* tai *does*"
+      ],
+      [
+       "tavallinen menneen ajan muoto: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Tänään on kylmä, eikö niin?"
+      ],
+      [
+       "You live here, don't you?",
+       "Sinä asut täällä, eikö niin?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "Paul meni kotiin, eikö niin?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "väsynyt"
+      ],
+      [
+       "hungry",
+       "nälkäinen"
+      ],
+      [
+       "tomorrow",
+       "huomenna"
+      ],
+      [
+       "know",
+       "tietää"
+      ],
+      [
+       "think",
+       "ajatella, luulla"
+      ],
+      [
+       "hope",
+       "toivoa"
+      ],
+      [
+       "swim",
+       "uida"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Eikö niin?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos lauseessa ei ole kieltoa, lopussa on kielto. Jos lauseessa on kielto, lopussa sitä ei ole."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Hän osaa uida, eikö niin?"
+      ],
+      [
+       "You aren't sick, are you?",
+       "Et ole sairas, ethän?"
+      ],
+      [
+       "They haven't come, have they?",
+       "He eivät ole tulleet, eiväthän?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Lopussa on aina pronomini (*he, she, it* …), ei nimi *Paul*. Sanojen *I am* jälkeen sanotaan *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Jos ääni lopussa laskee, odotat vain, että toinen on samaa mieltä; jos se nousee, kysyt todella."
+    }
+   ]
+  },
+  {
+   "title": "Minäkin, en minäkään",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Niin minäkin.",
+       "vastaus lauseeseen, jossa ei ole kieltoa"
+      ],
+      [
+       "*Neither … I.*",
+       "En minäkään.",
+       "vastaus kieltoon"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Olen väsynyt. – Niin minäkin."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Pidän teestä. – Niin minäkin."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "En pidä keitosta. – En minäkään."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "Mary meni kotiin, ja niin meni Paulkin."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Puheessa voi sanoa yksinkertaisemmin *Me too* (minä myös) ja *Me neither* (en minäkään)."
+    }
+   ]
+  },
+  {
+   "title": "Lyhyet vastaukset",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "Oletko syönyt? – Kyllä."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "Tuleeko hän? – Ei."
+      ],
+      [
+       "Is he sick? – I think so.",
+       "Onko hän sairas? – Luulen niin."
+      ],
+      [
+       "Is he sick? – I don't think so.",
+       "Onko hän sairas? – En usko."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "Sataako? – Toivottavasti ei."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Olet väsynyt, eikö niin?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Hän (nainen) työskentelee täällä, eikö niin?",
+       "She works here, doesn't she?"
+      ],
+      [
+       "He tulivat, eikö niin?",
+       "They came, didn't they?"
+      ],
+      [
+       "Et voi tulla, ethän?",
+       "You can't come, can you?"
+      ],
+      [
+       "Minulla on nälkä. – Niin minullakin. (sanalla *so*)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "En tiedä. – En minäkään. (sanalla *neither*)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "Tuleeko hän (mies)? – Luulen niin.",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan sivujen ”Mennyt aika” ja ”Tuleva aika” jälkeen"
+}

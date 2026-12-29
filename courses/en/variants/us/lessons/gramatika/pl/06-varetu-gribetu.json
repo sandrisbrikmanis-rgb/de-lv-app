@@ -1,0 +1,266 @@
+{
+ "id": "pageCouldWould",
+ "title": "Mógłbym, chciałbym",
+ "subtitle": "could, would, might",
+ "intro": "Trzy małe słowa pozwalają mówić grzecznie i ostrożnie: *could* (mógłbym), *would* (chciałbym, zrobiłbym) i *might* (może).",
+ "sections": [
+  {
+   "title": "Trzy słowa, jedna forma",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*could* (kud)",
+       "mogłem, umiałem; mógłbym"
+      ],
+      [
+       "*would* (łud)",
+       "-by: przyszedłbym, zrobiłbym"
+      ],
+      [
+       "*might* (majt)",
+       "może, być może"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po nich stoi forma podstawowa bez *to*, a forma jest jedna dla wszystkich osób. W pytaniu stają na początku, w przeczeniu dodaje się *not*; *do* nie jest potrzebne."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could you help me, please?",
+       "Czy mógłby mi pan pomóc?"
+      ],
+      [
+       "What would you do?",
+       "Co byś zrobił?"
+      ],
+      [
+       "It might rain.",
+       "Może będzie padać."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "would like",
+       "chciałbym, chciałabym"
+      ],
+      [
+       "a cup of tea",
+       "filiżanka herbaty"
+      ],
+      [
+       "coffee",
+       "kawa"
+      ],
+      [
+       "the movies",
+       "kino"
+      ],
+      [
+       "be able to",
+       "być w stanie, móc"
+      ],
+      [
+       "use",
+       "używać, korzystać"
+      ],
+      [
+       "maybe",
+       "może, być może"
+      ],
+      [
+       "swim",
+       "pływać"
+      ],
+      [
+       "find",
+       "znajdować"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*could* — mogłem i mógłbym",
+   "b": [
+    {
+     "t": "text",
+     "s": "W przeszłości *could* znaczy „umiałem” lub „mogłem”:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I could swim when I was five.",
+       "Umiałem pływać, kiedy miałem pięć lat."
+      ],
+      [
+       "She couldn't open the door.",
+       "Nie mogła otworzyć drzwi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jeśli coś udało się jeden raz, mówi się zwykle *was able to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We were able to open the window.",
+       "Udało nam się otworzyć okno."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "W prośbie i propozycji *could* znaczy „mógłbym”, „moglibyśmy”. Brzmi to grzeczniej niż *can*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could I use your phone?",
+       "Czy mógłbym skorzystać z pana telefonu?"
+      ],
+      [
+       "We could go to the movies.",
+       "Moglibyśmy pójść do kina."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*would* — chciałbym, zrobiłbym",
+   "b": [
+    {
+     "t": "text",
+     "s": "*I would like* to grzeczne „chciałbym”. W rozmowie mówi się *I'd like*. *I want* brzmi o wiele bardziej bezpośrednio."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I would like a cup of tea.",
+       "Chciałbym filiżankę herbaty."
+      ],
+      [
+       "I would like to go home.",
+       "Chciałbym iść do domu."
+      ],
+      [
+       "Would you like some soup?",
+       "Czy chciałby pan trochę zupy?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nie myl: *I like* mówi, co w ogóle lubisz, *I'd like* — czego chcesz teraz."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like tea.",
+       "Lubię herbatę."
+      ],
+      [
+       "I'd like tea, please.",
+       "Chciałbym poprosić o herbatę."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*might* i *may* — może",
+   "b": [
+    {
+     "t": "text",
+     "s": "Oba znaczą tu prawie to samo: coś jest możliwe, ale niepewne."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He might not come.",
+       "On może nie przyjść."
+      ],
+      [
+       "She may be at home.",
+       "Ona może być w domu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*may be* pisze się osobno, jeśli to czasownik („może być”). *maybe* pisane razem to „może” i najczęściej stoi na początku zdania:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Maybe she is at home.",
+       "Może ona jest w domu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Chciałbym filiżankę kawy.",
+       "I would like a cup of coffee."
+      ],
+      [
+       "Czy chciałbyś trochę chleba?",
+       "Would you like some bread?"
+      ],
+      [
+       "Czy mógłby pan zamknąć okno?",
+       "Could you close the window?"
+      ],
+      [
+       "Moglibyśmy zostać w domu.",
+       "We could stay at home."
+      ],
+      [
+       "Umiałem czytać, kiedy miałem pięć lat.",
+       "I could read when I was five."
+      ],
+      [
+       "Nie mogłem znaleźć klucza.",
+       "I could not find the key."
+      ],
+      [
+       "Ona może być chora. (z *might*)",
+       "She might be sick."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po lekcji 21"
+}

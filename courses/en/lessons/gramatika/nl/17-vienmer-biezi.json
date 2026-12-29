@@ -1,0 +1,294 @@
+{
+ "id": "pageAdverbs",
+ "title": "Altijd, vaak, te, genoeg",
+ "subtitle": "always, often, well, too, enough",
+ "intro": "In het Nederlands staat ‘altijd’ meestal achter het werkwoord: ‘hij komt altijd laat’. In het Engels hebben zulke woorden een andere vaste plaats.",
+ "sections": [
+  {
+   "title": "Hoe vaak?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*always*",
+       "altijd"
+      ],
+      [
+       "*usually*",
+       "meestal, gewoonlijk"
+      ],
+      [
+       "*often*",
+       "vaak"
+      ],
+      [
+       "*sometimes*",
+       "soms"
+      ],
+      [
+       "*rarely*",
+       "zelden"
+      ],
+      [
+       "*never*",
+       "nooit"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ze staan voor het werkwoord, maar achter *am, is, are, was, were*. Is er een hulpwerkwoord (*can, have, will* …), dan staan ze daarachter."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He always comes late.",
+       "Hij komt altijd laat."
+      ],
+      [
+       "She is often tired.",
+       "Ze is vaak moe."
+      ],
+      [
+       "I can never find my key.",
+       "Ik kan mijn sleutel nooit vinden."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bij *never* staat het werkwoord zonder *not*. *sometimes* en *usually* kun je ook aan het begin van de zin zetten:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sometimes I walk to school.",
+       "Soms loop ik naar school."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Langere uitdrukkingen staan meestal aan het eind van de zin:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We eat together twice a week.",
+       "We eten twee keer per week samen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "late",
+       "laat"
+      ],
+      [
+       "tired",
+       "moe"
+      ],
+      [
+       "find",
+       "vinden"
+      ],
+      [
+       "walk",
+       "lopen, te voet gaan"
+      ],
+      [
+       "twice a week",
+       "twee keer per week"
+      ],
+      [
+       "music",
+       "muziek"
+      ],
+      [
+       "sound",
+       "klinken"
+      ],
+      [
+       "wait",
+       "wachten"
+      ],
+      [
+       "happy",
+       "blij, gelukkig"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hoe doet hij het?",
+   "b": [
+    {
+     "t": "text",
+     "s": "In het Nederlands is ‘langzaam’ in ‘een langzame auto’ en ‘langzaam rijden’ hetzelfde woord. In het Engels voeg je in het tweede geval meestal *-ly* toe: *slow* → *slowly*, *quick* → *quickly*, *happy* → *happily*. Enkele woorden moet je leren:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "good → *well*",
+       "goed (hoe iets is) → goed (hoe je iets doet)"
+      ],
+      [
+       "fast → *fast*",
+       "snel (hoe iets is) → snel (hoe je iets doet)"
+      ],
+      [
+       "hard → *hard*",
+       "zwaar, moeilijk → hard, ijverig"
+      ],
+      [
+       "late → *late*",
+       "laat (hoe iets is) → laat (wanneer je iets doet)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works hard.",
+       "Ze werkt hard."
+      ],
+      [
+       "She hardly works.",
+       "Ze werkt nauwelijks."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Zoals je ziet, is *hardly* niet ‘hard’, maar ‘nauwelijks’."
+    },
+    {
+     "t": "text",
+     "s": "Na *be, look* (eruitzien), *taste, sound* en *feel* (zich voelen) heb je het woord zonder *-ly* nodig:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The soup tastes good.",
+       "De soep smaakt goed."
+      ],
+      [
+       "You look tired.",
+       "Je ziet er moe uit."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Houd het werkwoord en het voorwerp bij elkaar",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tussen het werkwoord en het lijdend voorwerp zet je niets; *very much* en *well* staan erachter, anders dan in ‘ze spreekt goed Engels’:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like music very much.",
+       "Ik houd erg van muziek."
+      ],
+      [
+       "She speaks English well.",
+       "Ze spreekt goed Engels."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Te en genoeg",
+   "b": [
+    {
+     "t": "text",
+     "s": "*too* (te) staat ervoor. *enough* (genoeg) staat achter een bijvoeglijk naamwoord, maar voor een zelfstandig naamwoord, net als in ‘warm genoeg’ en ‘genoeg brood’."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The table is too big.",
+       "De tafel is te groot."
+      ],
+      [
+       "The tea isn't warm enough.",
+       "De thee is niet warm genoeg."
+      ],
+      [
+       "We have enough bread.",
+       "We hebben genoeg brood."
+      ],
+      [
+       "He is too young to drive.",
+       "Hij is te jong om auto te rijden."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Haal ze niet door elkaar: *very big* is ‘heel groot’, *too big* is ‘te groot’."
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ze is altijd blij.",
+       "She is always happy."
+      ],
+      [
+       "’s Avonds lees ik vaak.",
+       "I often read in the evenings."
+      ],
+      [
+       "Hij werkt nooit op maandag.",
+       "He never works on Mondays."
+      ],
+      [
+       "Ze zingt heel goed.",
+       "She sings very well."
+      ],
+      [
+       "Deze tas is te zwaar.",
+       "This bag is too heavy."
+      ],
+      [
+       "Is het water warm genoeg?",
+       "Is the water warm enough?"
+      ],
+      [
+       "We hebben niet genoeg tijd.",
+       "We do not have enough time."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na les 21"
+}

@@ -1,0 +1,258 @@
+{
+ "id": "pagePassive",
+ "title": "Qué se ha construido, qué se está haciendo",
+ "subtitle": "it is made, it was built, I was told",
+ "intro": "A veces no importa o no se sabe quién hace algo: la casa fue construida, hay que cerrar la puerta. En inglés hacen falta entonces *be* y el participio.",
+ "sections": [
+  {
+   "title": "Cómo se forma",
+   "b": [
+    {
+     "t": "text",
+     "s": "El tiempo lo indica *be*; el participio no cambia."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is made*",
+       "se hace, es hecho",
+       "normalmente"
+      ],
+      [
+       "*is being repaired*",
+       "se está reparando",
+       "justo ahora"
+      ],
+      [
+       "*was built*",
+       "fue construido, se construyó",
+       "en pasado"
+      ],
+      [
+       "*has been sold*",
+       "ha sido vendido, se ha vendido",
+       "ya está hecho"
+      ],
+      [
+       "*will be opened*",
+       "será abierto, se abrirá",
+       "en futuro"
+      ],
+      [
+       "*must be closed*",
+       "debe cerrarse, hay que cerrarlo",
+       "obligación"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paper is made from wood.",
+       "El papel se hace a partir de madera."
+      ],
+      [
+       "This house was built in 1920.",
+       "Esta casa fue construida en 1920."
+      ],
+      [
+       "The car has been sold.",
+       "El coche se ha vendido."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palabras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "build → *built* → *built*",
+       "construir"
+      ],
+      [
+       "sell → *sold* → *sold*",
+       "vender"
+      ],
+      [
+       "make → *made* → *made*",
+       "hacer"
+      ],
+      [
+       "tell → *told* → *told*",
+       "decir"
+      ],
+      [
+       "steal → *stole* → *stolen*",
+       "robar"
+      ],
+      [
+       "repair",
+       "reparar"
+      ],
+      [
+       "wait",
+       "esperar"
+      ],
+      [
+       "phone",
+       "teléfono"
+      ],
+      [
+       "hair",
+       "pelo"
+      ],
+      [
+       "English",
+       "el inglés; en inglés"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Algunos tiempos más",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The bridge is being repaired.",
+       "El puente se está reparando."
+      ],
+      [
+       "A new school will be opened here.",
+       "Aquí se abrirá una escuela nueva."
+      ],
+      [
+       "The door must be closed.",
+       "Hay que cerrar la puerta."
+      ],
+      [
+       "When was this bridge built?",
+       "¿Cuándo se construyó este puente?"
+      ],
+      [
+       "English is not spoken here.",
+       "Aquí no se habla inglés."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Si aun así se dice quién lo hizo, se usa *by*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book was written by a teacher.",
+       "El libro fue escrito por un profesor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Me dijeron, me dieron",
+   "b": [
+    {
+     "t": "text",
+     "s": "En español se dice «me dijeron», sin indicar quién. En inglés, la oración empieza por la persona a la que le dijeron o le dieron algo:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was told to wait.",
+       "Me dijeron que esperara."
+      ],
+      [
+       "We were given two keys.",
+       "Nos dieron dos llaves."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Si han robado algo, la oración empieza por la cosa:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "His phone was stolen.",
+       "Le robaron el teléfono. (a él)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Me lo hace otra persona",
+   "b": [
+    {
+     "t": "text",
+     "s": "Si un profesional hace un trabajo para ti, di *have* + cosa + participio. En español decimos simplemente «me corté el pelo», aunque lo haga el peluquero:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had my hair cut.",
+       "Me corté el pelo. (en la peluquería)"
+      ],
+      [
+       "We are having the roof repaired.",
+       "Nos están reparando el tejado. (lo hace un profesional)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*I cut my hair* significaría que te cortaste el pelo tú mismo."
+    }
+   ]
+  },
+  {
+   "title": "Traduce",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "La casa se ha vendido. (con *have*)",
+       "The house has been sold."
+      ],
+      [
+       "Este libro fue escrito en Londres.",
+       "This book was written in London."
+      ],
+      [
+       "¿Cuándo se construyó esta casa?",
+       "When was this house built?"
+      ],
+      [
+       "Aquí se habla inglés.",
+       "English is spoken here."
+      ],
+      [
+       "Me dijeron que viniera. (empieza por *I*)",
+       "I was told to come."
+      ],
+      [
+       "La carta fue escrita por Anna. (con *by*)",
+       "The letter was written by Anna."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado después de la página «El pasado»"
+}

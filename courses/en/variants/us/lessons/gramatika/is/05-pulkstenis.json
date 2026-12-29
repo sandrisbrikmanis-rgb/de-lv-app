@@ -1,0 +1,316 @@
+{
+ "id": "pageTime",
+ "title": "Klukkan, dagar og dagsetningar",
+ "subtitle": "at six, on Monday, in May, half past six",
+ "intro": "Hér lærir þú að segja hvað klukkan er og hvenær eitthvað gerist: *at*, *on* eða *in*.",
+ "sections": [
+  {
+   "title": "Hvað er klukkan?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What time is it?",
+       "Hvað er klukkan?"
+      ],
+      [
+       "It is six o'clock.",
+       "Klukkan er sex."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ten past six",
+       "tíu mínútur yfir sex"
+      ],
+      [
+       "a quarter past six",
+       "korter yfir sex"
+      ],
+      [
+       "half past six",
+       "hálfsjö",
+       "orðrétt: hálftími yfir sex"
+      ],
+      [
+       "twenty to seven",
+       "tuttugu mínútur í sjö"
+      ],
+      [
+       "a quarter to seven",
+       "korter í sjö"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Gættu að hálfa tímanum: íslenska „hálfsjö“ miðast við sjö en enska við sex: *half past six*. Í bresku talmáli er líka sagt stutt *half six* og það merkir það sama, hálfsjö en ekki hálfsex. Í Bandaríkjunum er oft sagt *after* í stað *past*: *ten after six*."
+    },
+    {
+     "t": "text",
+     "s": "*o'clock* er aðeins sagt um heila tímann. *am* er frá miðnætti til hádegis, *pm* frá hádegi til miðnættis: *7 am*, *7 pm*."
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "Monday, Tuesday",
+       "mánudagur, þriðjudagur"
+      ],
+      [
+       "Wednesday, Thursday",
+       "miðvikudagur, fimmtudagur"
+      ],
+      [
+       "Friday, Saturday, Sunday",
+       "föstudagur, laugardagur, sunnudagur"
+      ],
+      [
+       "January, February, March",
+       "janúar, febrúar, mars"
+      ],
+      [
+       "April, May, June",
+       "apríl, maí, júní"
+      ],
+      [
+       "July, August, September",
+       "júlí, ágúst, september"
+      ],
+      [
+       "October, November, December",
+       "október, nóvember, desember"
+      ],
+      [
+       "leave",
+       "fara, leggja af stað"
+      ],
+      [
+       "get up",
+       "fara á fætur"
+      ],
+      [
+       "I was born",
+       "ég er fæddur, ég fæddist"
+      ],
+      [
+       "birthday",
+       "afmælisdagur"
+      ],
+      [
+       "date",
+       "dagsetning"
+      ],
+      [
+       "train",
+       "lest"
+      ],
+      [
+       "store",
+       "búð"
+      ],
+      [
+       "wait",
+       "bíða"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*at*, *on* eða *in*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*at* + klukkan",
+       "*at six, at night, at the weekend*",
+       "klukkan sex, á nóttunni, um helgina (í Bandaríkjunum: *on the weekend*)"
+      ],
+      [
+       "*on* + dagur eða dagsetning",
+       "*on Monday, on May 3, on my birthday*",
+       "á mánudaginn, 3. maí, á afmælisdaginn minn"
+      ],
+      [
+       "*in* + mánuður, árstíð, ár",
+       "*in May, in summer, in 2026*",
+       "í maí, á sumrin, árið 2026"
+      ],
+      [
+       "*in* + hluti dagsins",
+       "*in the morning, in the evening*",
+       "á morgnana, á kvöldin"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store opens at nine.",
+       "Búðin er opnuð klukkan níu."
+      ],
+      [
+       "We don't work on Sundays.",
+       "Við vinnum ekki á sunnudögum."
+      ],
+      [
+       "I was born in May.",
+       "Ég er fæddur í maí."
+      ],
+      [
+       "I drink tea in the morning.",
+       "Á morgnana drekk ég te."
+      ],
+      [
+       "He works at night.",
+       "Hann vinnur á nóttunni."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Á undan *this, next, last* og *every* þarf ekkert þessara smáorða:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am working this evening.",
+       "Ég er að vinna í kvöld."
+      ],
+      [
+       "She comes every Monday.",
+       "Hún kemur á hverjum mánudegi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dagsetning",
+   "b": [
+    {
+     "t": "text",
+     "s": "Skrifað er *3 May* en sagt *the third of May*. Í Bandaríkjunum er skrifað *May 3*. Ártöl eru yfirleitt lesin í tvennu lagi: *1998* — *nineteen ninety-eight*, *2026* — *twenty twenty-six*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What's the date today?",
+       "Hvaða mánaðardagur er í dag?"
+      ],
+      [
+       "It is the third of May.",
+       "Það er þriðji maí."
+      ],
+      [
+       "My birthday is on the tenth of June.",
+       "Ég á afmæli tíunda júní."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Gættu að tölustöfunum: *03/04/2026* er 3. apríl í Bretlandi en 4. mars í Bandaríkjunum."
+    }
+   ]
+  },
+  {
+   "title": "Frá klukkan hvað til klukkan hvað?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "from nine to five",
+       "frá klukkan níu til fimm"
+      ],
+      [
+       "until six",
+       "til klukkan sex",
+       "allan tímann fram að þeirri stundu"
+      ],
+      [
+       "by six",
+       "fyrir klukkan sex",
+       "í síðasta lagi klukkan sex"
+      ],
+      [
+       "in ten minutes",
+       "eftir tíu mínútur"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store is open until six.",
+       "Búðin er opin til klukkan sex."
+      ],
+      [
+       "Come back by six!",
+       "Komdu aftur fyrir klukkan sex! (ekki seinna)"
+      ],
+      [
+       "The bus leaves in ten minutes.",
+       "Strætó fer eftir tíu mínútur."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Lestin fer klukkan hálfátta.",
+       "The train leaves at half past seven."
+      ],
+      [
+       "Klukkan er tíu mínútur í fimm.",
+       "It is ten to five."
+      ],
+      [
+       "Klukkan hvað ferð þú á fætur?",
+       "What time do you get up?"
+      ],
+      [
+       "Hann kom á mánudaginn.",
+       "He came on Monday."
+      ],
+      [
+       "Það er hlýtt á sumrin.",
+       "It is warm in summer."
+      ],
+      [
+       "Mary er fædd í apríl.",
+       "Mary was born in April."
+      ],
+      [
+       "Bíddu til klukkan átta!",
+       "Wait until eight!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 21. kennslustund"
+}

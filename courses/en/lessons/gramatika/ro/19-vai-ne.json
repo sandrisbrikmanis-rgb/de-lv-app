@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "Nu-i așa? Și eu!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "În română ajunge „nu-i așa?” și „și eu”. În engleză, în ambele cazuri se repetă cuvântul ajutător din prima propoziție.",
+ "sections": [
+  {
+   "title": "Ce cuvânt se repetă?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "același cuvânt"
+      ],
+      [
+       "*have* cu forma a treia: *you have eaten*",
+       "*have* sau *has*"
+      ],
+      [
+       "prezentul simplu: *you live, you have a car*",
+       "*do* sau *does*"
+      ],
+      [
+       "trecutul simplu: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Azi este frig, nu-i așa?"
+      ],
+      [
+       "You live here, don't you?",
+       "Locuiești aici, nu-i așa?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "Paul s-a dus acasă, nu-i așa?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "obosit"
+      ],
+      [
+       "hungry",
+       "flămând, înfometat"
+      ],
+      [
+       "tomorrow",
+       "mâine"
+      ],
+      [
+       "know",
+       "a ști"
+      ],
+      [
+       "think",
+       "a crede, a se gândi"
+      ],
+      [
+       "hope",
+       "a spera"
+      ],
+      [
+       "swim",
+       "a înota"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nu-i așa?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dacă propoziția este fără negație, la sfârșit apare negația. Dacă în propoziție este o negație, la sfârșit nu mai apare."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Ea știe să înoate, nu-i așa?"
+      ],
+      [
+       "You aren't ill, are you?",
+       "Nu ești bolnav, nu-i așa?"
+      ],
+      [
+       "They haven't come, have they?",
+       "Ei nu au venit, nu-i așa?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "La sfârșit stă întotdeauna un pronume (*he, she, it* …), nu numele *Paul*. După *I am* se spune *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Dacă vocea coboară la sfârșit, aștepți doar o confirmare; dacă urcă, întrebi cu adevărat."
+    }
+   ]
+  },
+  {
+   "title": "Și eu, nici eu",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Și eu.",
+       "răspuns la o propoziție fără negație"
+      ],
+      [
+       "*Neither … I.*",
+       "Nici eu.",
+       "răspuns la o negație"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Sunt obosit. – Și eu."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Îmi place ceaiul. – Și mie."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "Nu îmi place supa. – Nici mie."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "Mary s-a dus acasă, și Paul la fel."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mai simplu, în conversație poți spune *Me too* (și eu) și *Me neither* (nici eu)."
+    }
+   ]
+  },
+  {
+   "title": "Răspunsuri scurte",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "Ai mâncat? – Da."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "El va veni? – Nu."
+      ],
+      [
+       "Is he ill? – I think so.",
+       "El este bolnav? – Cred că da."
+      ],
+      [
+       "Is he ill? – I don't think so.",
+       "El este bolnav? – Cred că nu."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "Plouă? – Sper că nu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ești obosit, nu-i așa?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Ea lucrează aici, nu-i așa?",
+       "She works here, doesn't she?"
+      ],
+      [
+       "Ei au venit, nu-i așa?",
+       "They came, didn't they?"
+      ],
+      [
+       "Nu poți să vii, nu-i așa?",
+       "You can't come, can you?"
+      ],
+      [
+       "Mi-e foame. – Și mie. (cu *so*)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "Nu știu. – Nici eu. (cu *neither*)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "El va veni? – Cred că da.",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după paginile „Trecutul” și „Viitorul”"
+}

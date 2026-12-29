@@ -1,0 +1,223 @@
+{
+ "id": "pageWantYouTo",
+ "title": "Haluan, että sinä…",
+ "subtitle": "I want you to come, let me go",
+ "intro": "Suomessa sanotaan ”haluan, että tulet”. Englannissa sanaa ”että” ei tässä ole: *I want you to come* — sanatarkasti ”haluan sinut tulla”. Rakenne on lähempänä suomen lausetta ”haluan sinun tulevan”.",
+ "sections": [
+  {
+   "title": "Tärkein asia",
+   "b": [
+    {
+     "t": "text",
+     "s": "Järjestys on tämä: *want* + kuka (*me, you, him, her, us, them* tai nimi tai muu sana, esimerkiksi *Paul*) + *to* + perusmuoto."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want you to come.",
+       "Haluan, että tulet."
+      ],
+      [
+       "She wants me to help her.",
+       "Hän haluaa, että autan häntä."
+      ],
+      [
+       "We don't want him to know.",
+       "Emme halua, että hän tietää."
+      ],
+      [
+       "Do you want me to wait?",
+       "Haluatko, että odotan?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kohteliaampi on *I'd like you to…*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I'd like you to read this.",
+       "Haluaisin, että lukisit tämän."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "sanoa, käskeä"
+      ],
+      [
+       "ask",
+       "kysyä; pyytää"
+      ],
+      [
+       "let → *let* → *let*",
+       "antaa (tehdä jotakin), sallia"
+      ],
+      [
+       "make → *made* → *made*",
+       "panna (tekemään jotakin), pakottaa; tehdä, valmistaa"
+      ],
+      [
+       "know",
+       "tietää"
+      ],
+      [
+       "wait",
+       "odottaa"
+      ],
+      [
+       "stay",
+       "jäädä"
+      ],
+      [
+       "shop",
+       "kauppa"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pyytää ja käskeä: *ask*, *tell*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Samalla tavalla käytetään verbejä *ask* (pyytää) ja *tell* (käskeä, sanoa, että pitää tehdä jotakin):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I asked him to close the door.",
+       "Pyysin häntä sulkemaan oven."
+      ],
+      [
+       "Mother told us to clean the room.",
+       "Äiti käski meidän siivota huoneen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kiellossa *not* on ennen sanaa *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me not to wait.",
+       "Hän käski minun olla odottamatta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ilman sanaa *to*: *let* ja *make*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Verbien *let* (antaa, sallia) ja *make* (panna tekemään, pakottaa) jälkeen tulee perusmuoto ilman sanaa *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Let me go!",
+       "Anna minun mennä!"
+      ],
+      [
+       "My parents let me stay.",
+       "Vanhempani antoivat minun jäädä."
+      ],
+      [
+       "The teacher made us write it again.",
+       "Opettaja pani meidät kirjoittamaan sen uudelleen."
+      ],
+      [
+       "Don't make me laugh!",
+       "Älä naurata minua!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Let's go!* tarkoittaa ”Mennään!”. Verbin *help* jälkeen voi olla *to*, mutta sen voi myös jättää pois: *He helped me carry the bag.*"
+    }
+   ]
+  },
+  {
+   "title": "Mitä varten?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos kerrot, miksi itse teet jotakin, riittää *to* ja perusmuoto. Se vastaa suomen muotoja ”auttamaan” ja ”ostaakseen”:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I came to help you.",
+       "Tulin auttamaan sinua."
+      ],
+      [
+       "He went to the shop to buy milk.",
+       "Hän meni kauppaan ostamaan maitoa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Haluan, että teet työtä.",
+       "I want you to work."
+      ],
+      [
+       "Hän (mies) haluaa, että odotamme.",
+       "He wants us to wait."
+      ],
+      [
+       "En halua, että he näkevät sen.",
+       "I do not want them to see it."
+      ],
+      [
+       "Pyydä häntä (naista) tulemaan!",
+       "Ask her to come!"
+      ],
+      [
+       "Hän (nainen) käski minun olla menemättä. (verbillä *tell*)",
+       "She told me not to go."
+      ],
+      [
+       "Anna hänen (miehen) puhua!",
+       "Let him speak!"
+      ],
+      [
+       "Tulin syömään.",
+       "I came to eat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan sivun ”Mennyt aika” jälkeen"
+}

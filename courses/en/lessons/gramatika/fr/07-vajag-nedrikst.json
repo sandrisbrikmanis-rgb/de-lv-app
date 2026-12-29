@@ -1,0 +1,242 @@
+{
+ "id": "pageMustHaveTo",
+ "title": "Il faut, pas besoin, interdit",
+ "subtitle": "must, mustn't, don't have to, should",
+ "intro": "Tu connais déjà *must*, *have to* et *should*. Voici la négation, où l’on se trompe facilement, et la façon de parler d’une obligation au passé et au futur.",
+ "sections": [
+  {
+   "title": "En bref",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I must*",
+       "je dois, il faut que je…",
+       "c’est mon avis, ou c’est la règle"
+      ],
+      [
+       "*I have to*",
+       "je dois, je suis obligé de",
+       "les autres ou les circonstances l’exigent ; plus fréquent dans la conversation"
+      ],
+      [
+       "*I should*",
+       "je devrais",
+       "un conseil"
+      ],
+      [
+       "*you mustn't*",
+       "tu n’as pas le droit de, tu ne dois pas",
+       "une interdiction"
+      ],
+      [
+       "*you don't have to*",
+       "tu n’es pas obligé de",
+       "ce n’est pas nécessaire, mais c’est permis"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dans *mustn't*, on ne prononce pas le premier *t* : (MAsnt)."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pay → *paid*",
+       "payer"
+      ],
+      [
+       "wait",
+       "attendre"
+      ],
+      [
+       "sleep",
+       "dormir"
+      ],
+      [
+       "swim",
+       "nager"
+      ],
+      [
+       "true",
+       "vrai"
+      ],
+      [
+       "something",
+       "quelque chose"
+      ],
+      [
+       "so much",
+       "tant, autant"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Interdit ou pas nécessaire ?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* et *have to* ont un sens proche, mais à la forme négative, ils signifient des choses tout à fait différentes :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You mustn't open this door.",
+       "Tu n’as pas le droit d’ouvrir cette porte."
+      ],
+      [
+       "You don't have to open the door.",
+       "Tu n’es pas obligé d’ouvrir la porte. (mais tu peux)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pour une interdiction, on dit souvent aussi *can't* dans la conversation. En anglais britannique, « ne pas être obligé » peut aussi se dire avec *needn't* : *You needn't wait.* — Tu n’es pas obligé d’attendre."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You can't swim here.",
+       "Il est interdit de nager ici."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hier et demain",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* n’a pas de passé. Au passé, on dit *had to* ; au futur, *will have to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had to work yesterday.",
+       "Hier, j’ai dû travailler."
+      ],
+      [
+       "Did you have to pay?",
+       "As-tu dû payer ?"
+      ],
+      [
+       "You will have to wait.",
+       "Tu devras attendre."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dans la question et la négation, *have to* demande *do, does* ou *did* :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Does he have to go?",
+       "Est-ce qu’il doit partir ?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*should* — un conseil",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You should sleep more.",
+       "Tu devrais dormir davantage."
+      ],
+      [
+       "You shouldn't eat so much sugar.",
+       "Tu ne devrais pas manger autant de sucre."
+      ],
+      [
+       "Should I call him?",
+       "Est-ce que je devrais l’appeler ?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sûrement",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* sert aussi à tirer une conclusion, comme « devoir » dans « il doit être malade ». Le contraire est alors *can't*, et non *mustn't* :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He must be ill.",
+       "Il doit être malade."
+      ],
+      [
+       "That can't be true.",
+       "Ça ne peut pas être vrai."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduis",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Je dois rentrer à la maison. (avec *have to*)",
+       "I have to go home."
+      ],
+      [
+       "Tu n’as pas le droit de jouer ici. (avec *must*)",
+       "You must not play here."
+      ],
+      [
+       "Elle n’est pas obligée de travailler. (avec *have to*)",
+       "She does not have to work."
+      ],
+      [
+       "Hier, nous avons dû attendre.",
+       "We had to wait yesterday."
+      ],
+      [
+       "Tu devrais manger quelque chose.",
+       "You should eat something."
+      ],
+      [
+       "Ils doivent être à la maison. (c’est très probable, avec *must*)",
+       "They must be at home."
+      ],
+      [
+       "Est-ce que je dois venir ? (avec *have to*)",
+       "Do I have to come?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Conseillé après la page « Le passé »"
+}

@@ -1,0 +1,223 @@
+{
+ "id": "pageWantYouTo",
+ "title": "Ich will, dass du …",
+ "subtitle": "I want you to come, let me go",
+ "intro": "Im Deutschen sagt man „ich will, dass du kommst“. Im Englischen gibt es hier kein Wort für „dass“: *I want you to come* — wörtlich „ich will dich zu kommen“.",
+ "sections": [
+  {
+   "title": "Hauptgedanke",
+   "b": [
+    {
+     "t": "text",
+     "s": "Die Reihenfolge ist so: *want* + wen (*me, you, him, her, us, them* oder ein Name, zum Beispiel *Paul*) + *to* + Grundform."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want you to come.",
+       "Ich will, dass du kommst."
+      ],
+      [
+       "She wants me to help her.",
+       "Sie will, dass ich ihr helfe."
+      ],
+      [
+       "We don't want him to know.",
+       "Wir wollen nicht, dass er es weiß."
+      ],
+      [
+       "Do you want me to wait?",
+       "Willst du, dass ich warte?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Höflicher ist *I'd like you to…*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I'd like you to read this.",
+       "Ich möchte, dass du das liest."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "sagen, auffordern"
+      ],
+      [
+       "ask",
+       "fragen; bitten"
+      ],
+      [
+       "let → *let* → *let*",
+       "lassen, erlauben"
+      ],
+      [
+       "make → *made* → *made*",
+       "dazu bringen, zwingen; machen"
+      ],
+      [
+       "know",
+       "wissen"
+      ],
+      [
+       "wait",
+       "warten"
+      ],
+      [
+       "stay",
+       "bleiben"
+      ],
+      [
+       "shop",
+       "das Geschäft, der Laden"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bitten und auffordern: *ask*, *tell*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Genauso ist es bei *ask* (bitten) und *tell* (auffordern, sagen, dass jemand etwas tun soll):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I asked him to close the door.",
+       "Ich bat ihn, die Tür zu schließen."
+      ],
+      [
+       "Mother told us to clean the room.",
+       "Die Mutter sagte uns, dass wir das Zimmer aufräumen sollen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In der Verneinung steht *not* vor *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me not to wait.",
+       "Er sagte mir, dass ich nicht warten soll."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ohne *to*: *let* und *make*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nach *let* (lassen, erlauben) und *make* (dazu bringen, zwingen) steht die Grundform ohne *to*. Das deutsche „lassen“ kann beides bedeuten, im Englischen muss man wählen:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Let me go!",
+       "Lass mich gehen!"
+      ],
+      [
+       "My parents let me stay.",
+       "Meine Eltern ließen mich bleiben."
+      ],
+      [
+       "The teacher made us write it again.",
+       "Der Lehrer ließ uns das noch einmal schreiben. (wir mussten)"
+      ],
+      [
+       "Don't make me laugh!",
+       "Bring mich nicht zum Lachen!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Let's go!* bedeutet „Gehen wir!“. Nach *help* kann *to* stehen, muss aber nicht: *He helped me carry the bag.*"
+    }
+   ]
+  },
+  {
+   "title": "„Um … zu“: das Ziel",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wenn du sagst, wozu du selbst etwas tust, genügt *to* mit der Grundform. Für „um“ braucht man kein eigenes Wort:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I came to help you.",
+       "Ich bin gekommen, um dir zu helfen."
+      ],
+      [
+       "He went to the shop to buy milk.",
+       "Er ging ins Geschäft, um Milch zu kaufen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ich will, dass du arbeitest.",
+       "I want you to work."
+      ],
+      [
+       "Er will, dass wir warten.",
+       "He wants us to wait."
+      ],
+      [
+       "Ich will nicht, dass sie es sehen.",
+       "I do not want them to see it."
+      ],
+      [
+       "Bitte sie, zu kommen! (eine Frau)",
+       "Ask her to come!"
+      ],
+      [
+       "Sie sagte mir, dass ich nicht gehen soll. (mit *tell*)",
+       "She told me not to go."
+      ],
+      [
+       "Lass ihn sprechen!",
+       "Let him speak!"
+      ],
+      [
+       "Ich bin gekommen, um zu essen.",
+       "I came to eat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach der Seite „Vergangenheit“"
+}

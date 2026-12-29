@@ -1,0 +1,298 @@
+{
+ "id": "pageFalseFriends",
+ "title": "Cuvinte înșelătoare",
+ "subtitle": "actually, sympathetic, magazine",
+ "intro": "Unele cuvinte englezești par cunoscute, dar înseamnă altceva. Aici sunt cele la care se greșește ușor.",
+ "sections": [
+  {
+   "title": "Par cunoscute",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*actually*",
+       "de fapt",
+       "nu „actualmente”"
+      ],
+      [
+       "*eventually*",
+       "în cele din urmă, până la urmă",
+       "nu „eventual”"
+      ],
+      [
+       "*sympathetic*",
+       "înțelegător, plin de compasiune",
+       "nu „simpatic”"
+      ],
+      [
+       "*magazine*",
+       "revistă",
+       "nu „magazin”"
+      ],
+      [
+       "*fabric*",
+       "țesătură, material",
+       "nu „fabrică”"
+      ],
+      [
+       "*novel*",
+       "roman",
+       "nu „nuvelă”"
+      ],
+      [
+       "*chef*",
+       "bucătar, bucătar-șef",
+       "nu orice „șef”"
+      ],
+      [
+       "*gymnasium, gym*",
+       "sală de sport",
+       "nu „gimnaziu”"
+      ],
+      [
+       "*physician*",
+       "medic (mai ales în SUA)",
+       "nu „fizician”"
+      ],
+      [
+       "*artist*",
+       "artist, mai ales pictor sau sculptor",
+       "„artist” se spune în română des și despre actori și cântăreți"
+      ],
+      [
+       "*accurate*",
+       "exact, precis",
+       "„acurat” înseamnă în română mai ales „îngrijit”"
+      ],
+      [
+       "*pathetic*",
+       "jalnic",
+       "nu „patetic” în sensul de „plin de emoție”"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Actually, I don't like tea.",
+       "De fapt, nu îmi place ceaiul."
+      ],
+      [
+       "We eventually found the house.",
+       "În cele din urmă am găsit casa."
+      ],
+      [
+       "She was very sympathetic when I was sick.",
+       "Ea a fost foarte înțelegătoare când eram bolnav."
+      ],
+      [
+       "I read it in a magazine.",
+       "Am citit asta într-o revistă."
+      ],
+      [
+       "This fabric is very soft.",
+       "Această țesătură este foarte moale."
+      ],
+      [
+       "The chef is making soup.",
+       "Bucătarul face supă."
+      ],
+      [
+       "He is an artist; he paints pictures.",
+       "El este artist, pictează tablouri."
+      ],
+      [
+       "She has lived here for a decade.",
+       "Ea locuiește aici de un deceniu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "find → *found*",
+       "a găsi"
+      ],
+      [
+       "soft",
+       "moale"
+      ],
+      [
+       "paint",
+       "a picta, a vopsi"
+      ],
+      [
+       "tired",
+       "obosit"
+      ],
+      [
+       "need",
+       "a avea nevoie"
+      ],
+      [
+       "cake",
+       "prăjitură, tort"
+      ],
+      [
+       "nice",
+       "drăguț, simpatic"
+      ],
+      [
+       "decade",
+       "deceniu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Și atunci cum se spune?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "actual",
+       "*current, topical*"
+      ],
+      [
+       "eventual, posibil",
+       "*possibly*"
+      ],
+      [
+       "simpatic",
+       "*nice, likeable*"
+      ],
+      [
+       "magazin",
+       "*shop* (în SUA și *store*)"
+      ],
+      [
+       "fabrică",
+       "*factory*"
+      ],
+      [
+       "nuvelă",
+       "*short story*"
+      ],
+      [
+       "șef",
+       "*boss*"
+      ],
+      [
+       "gimnaziu, liceu",
+       "*grammar school, secondary school*"
+      ],
+      [
+       "fizician",
+       "*physicist*"
+      ],
+      [
+       "costum (sacou și pantaloni)",
+       "*suit*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in a factory.",
+       "Ea lucrează într-o fabrică."
+      ],
+      [
+       "My boss is very nice.",
+       "Șeful meu este foarte simpatic."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Rețetă, bon, miliard",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Rețetă” se spune în engleză prin două cuvinte diferite, iar *receipt* (riSI:T) nu este niciunul dintre ele:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*recipe*",
+       "rețetă culinară"
+      ],
+      [
+       "*prescription*",
+       "rețetă medicală"
+      ],
+      [
+       "*receipt*",
+       "bon, chitanță"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I need a recipe for this cake.",
+       "Am nevoie de o rețetă pentru această prăjitură."
+      ],
+      [
+       "Can I have the receipt, please?",
+       "Îmi puteți da bonul, vă rog?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Și numerele înșală: *billion* înseamnă miliard, nu bilion."
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "De fapt, sunt obosit.",
+       "Actually, I am tired."
+      ],
+      [
+       "Șeful meu este bolnav.",
+       "My boss is sick."
+      ],
+      [
+       "El lucrează într-o fabrică.",
+       "He works in a factory."
+      ],
+      [
+       "Citesc un roman. (acum)",
+       "I am reading a novel."
+      ],
+      [
+       "Ea este foarte drăguță. (cu *nice*)",
+       "She is very nice."
+      ],
+      [
+       "Unde este bonul?",
+       "Where is the receipt?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după lecția 21"
+}

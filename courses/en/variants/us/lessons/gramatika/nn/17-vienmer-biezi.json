@@ -1,0 +1,294 @@
+{
+ "id": "pageAdverbs",
+ "title": "Alltid, ofte, for, nok",
+ "subtitle": "always, often, well, too, enough",
+ "intro": "På norsk står «alltid» vanlegvis etter verbet: «han kjem alltid». På engelsk står slike ord oftast framfor verbet.",
+ "sections": [
+  {
+   "title": "Kor ofte?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*always*",
+       "alltid"
+      ],
+      [
+       "*usually*",
+       "vanlegvis"
+      ],
+      [
+       "*often*",
+       "ofte"
+      ],
+      [
+       "*sometimes*",
+       "av og til"
+      ],
+      [
+       "*rarely*",
+       "sjeldan"
+      ],
+      [
+       "*never*",
+       "aldri"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dei står framfor verbet, men etter *am, is, are, was, were*. Når det er eit hjelpeverb (*can, have, will* …), står dei etter det."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He always comes late.",
+       "Han kjem alltid seint."
+      ],
+      [
+       "She is often tired.",
+       "Ho er ofte trøytt."
+      ],
+      [
+       "I can never find my key.",
+       "Eg kan aldri finne nøkkelen min."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Etter *never* står verbet utan *not*. *sometimes* og *usually* kan også stå først i setninga. Då byter ikkje personen og verbet plass, slik dei gjer på norsk:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sometimes I walk to school.",
+       "Av og til går eg til fots til skulen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Lengre uttrykk står vanlegvis til slutt i setninga:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We eat together twice a week.",
+       "Vi et saman to gonger i veka."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "late",
+       "seint"
+      ],
+      [
+       "tired",
+       "trøytt"
+      ],
+      [
+       "find",
+       "finne"
+      ],
+      [
+       "walk",
+       "gå (til fots)"
+      ],
+      [
+       "twice a week",
+       "to gonger i veka"
+      ],
+      [
+       "music",
+       "musikk"
+      ],
+      [
+       "sound",
+       "lyde, høyrast ut"
+      ],
+      [
+       "wait",
+       "vente"
+      ],
+      [
+       "happy",
+       "glad, lykkeleg"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Korleis gjer han det?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dei fleste orda får *-ly*: *slow* → *slowly*, *quick* → *quickly*, *happy* → *happily*. Nokre må ein lære:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "good → *well*",
+       "god → godt"
+      ],
+      [
+       "fast → *fast*",
+       "rask → raskt"
+      ],
+      [
+       "hard → *hard*",
+       "hard, tung → hardt"
+      ],
+      [
+       "late → *late*",
+       "sein → seint"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works hard.",
+       "Ho arbeider hardt."
+      ],
+      [
+       "She hardly works.",
+       "Ho arbeider nesten ikkje."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Som du ser, tyder *hardly* ikkje «hardt», men «knapt, nesten ikkje»."
+    },
+    {
+     "t": "text",
+     "s": "Etter *be, look* (sjå ut), *taste, sound* og *feel* (kjenne seg) treng ein ordet utan *-ly*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The soup tastes good.",
+       "Suppa smakar godt."
+      ],
+      [
+       "You look tired.",
+       "Du ser trøytt ut."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ikkje skil verbet frå objektet",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mellom verbet og objektet set ein ingenting; *very much* og *well* kjem etter objektet, ikkje framfor som i norsk «ho snakkar godt engelsk»:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like music very much.",
+       "Eg likar musikk svært godt."
+      ],
+      [
+       "She speaks English well.",
+       "Ho snakkar godt engelsk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "For og nok",
+   "b": [
+    {
+     "t": "text",
+     "s": "*too* (for) står framfor. *enough* (nok) står etter adjektivet, men framfor substantivet."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The table is too big.",
+       "Bordet er for stort."
+      ],
+      [
+       "The tea isn't warm enough.",
+       "Teen er ikkje varm nok."
+      ],
+      [
+       "We have enough bread.",
+       "Vi har nok brød."
+      ],
+      [
+       "He is too young to drive.",
+       "Han er for ung til å køyre bil."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ikkje bland saman: *very big* er «svært stor», *too big* er «for stor»."
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ho er alltid glad.",
+       "She is always happy."
+      ],
+      [
+       "Eg les ofte om kveldane.",
+       "I often read in the evenings."
+      ],
+      [
+       "Han arbeider aldri på måndagar.",
+       "He never works on Mondays."
+      ],
+      [
+       "Ho syng svært godt.",
+       "She sings very well."
+      ],
+      [
+       "Denne veska er for tung.",
+       "This bag is too heavy."
+      ],
+      [
+       "Er vatnet varmt nok?",
+       "Is the water warm enough?"
+      ],
+      [
+       "Vi har ikkje nok tid. (med *not*)",
+       "We do not have enough time."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter leksjon 21"
+}

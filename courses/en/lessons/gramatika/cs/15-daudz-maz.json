@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Hodně, málo, někdo, nikdo",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Nejdřív musíš vědět, zda se věc dá počítat: *one apple, two apples*. Voda a peníze se v angličtině takto nepočítají, proto se používají jiná slova.",
+ "sections": [
+  {
+   "title": "Co se nedá počítat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Některá slova nemají v angličtině množné číslo a *a* se před ně nedává: *water, bread, money, time*, také *information, advice, news, furniture, homework*. V češtině některá z nich množné číslo mají: informace, rady, zprávy, úkoly."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "Tato informace je důležitá."
+      ],
+      [
+       "The news is good.",
+       "Zprávy jsou dobré."
+      ],
+      [
+       "I need some advice.",
+       "Potřebuji radu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Potřebuješ-li jen jednu, řekni *a piece of advice* — jedna rada."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "peníze"
+      ],
+      [
+       "advice",
+       "rada, rady"
+      ],
+      [
+       "news",
+       "zpráva, zprávy"
+      ],
+      [
+       "furniture",
+       "nábytek"
+      ],
+      [
+       "important",
+       "důležitý"
+      ],
+      [
+       "need",
+       "potřebovat"
+      ],
+      [
+       "cost",
+       "stát (o ceně)"
+      ],
+      [
+       "know → *knew*",
+       "vědět, znát"
+      ],
+      [
+       "buy → *bought*",
+       "koupit"
+      ],
+      [
+       "at the door",
+       "u dveří"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hodně a málo",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "kolik?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "hodně, mnoho",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "několik, trochu",
+       "a few",
+       "a little"
+      ],
+      [
+       "(příliš) málo",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Kolik máš knih?"
+      ],
+      [
+       "How much does it cost?",
+       "Kolik to stojí?"
+      ],
+      [
+       "We have a lot of time.",
+       "Máme hodně času."
+      ],
+      [
+       "I don't have much money.",
+       "Nemám moc peněz."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V kladné větě se v hovoru říká *a lot of*; *much* a *many* jsou častější v otázce a v záporu."
+    },
+    {
+     "t": "text",
+     "s": "Malé *a* mění význam: s *a* něco je, bez *a* je toho příliš málo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "Mám trochu času."
+      ],
+      [
+       "I have little time.",
+       "Mám málo času."
+      ],
+      [
+       "A few people came.",
+       "Přišlo několik lidí."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V hovoru se „málo“ častěji řekne *very little* nebo *not much*: *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "Ví to málo lidí."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Někdo, něco, nikdo",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "někdo, něco, někde"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "někdo, něco, někde; nikdo, nic, nikde",
+       "v otázce a po *not*"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "nikdo, nic, nikde"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "všichni, všechno, všude"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "Někdo je u dveří."
+      ],
+      [
+       "Everybody knows him.",
+       "Všichni ho znají."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*everybody* je „všichni“, ale sloveso je jako po *he*: *everybody knows*. Místo *-body* může být i *-one*: *someone, everyone*; jen *no one* se píše zvlášť."
+    }
+   ]
+  },
+  {
+   "title": "Pozor: jen jeden zápor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Česky jsou zápory dva: nikdo tu není. V angličtině stačí jeden: buď *not*, nebo *nobody*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Nikdo tady není."
+      ],
+      [
+       "I don't know anybody here.",
+       "Nikoho tady neznám."
+      ],
+      [
+       "I saw nothing.",
+       "Nic jsem neviděl."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kolik máš jablek?",
+       "How many apples do you have?"
+      ],
+      [
+       "Kolik máš peněz?",
+       "How much money do you have?"
+      ],
+      [
+       "Koupil jsem několik knih. (s *few*)",
+       "I bought a few books."
+      ],
+      [
+       "Tady je málo vody. (s *little*)",
+       "There is little water here."
+      ],
+      [
+       "Nic neřekl. (s *did not*)",
+       "He did not say anything."
+      ],
+      [
+       "Je někdo doma?",
+       "Is anybody at home?"
+      ],
+      [
+       "Všichni pracují. (teď)",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 21. lekci"
+}

@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "Não é? Eu também!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "Em português bastam muitas vezes «não é?» e «eu também». Em inglês, nos dois casos repete-se o auxiliar da primeira frase.",
+ "sections": [
+  {
+   "title": "Que palavra se repete?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "a mesma palavra"
+      ],
+      [
+       "*have* com a terceira forma: *you have eaten*",
+       "*have* ou *has*"
+      ],
+      [
+       "presente simples: *you live, you have a car*",
+       "*do* ou *does*"
+      ],
+      [
+       "passado simples: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Hoje está frio, não está?"
+      ],
+      [
+       "You live here, don't you?",
+       "Vives aqui, não vives?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "O Paul foi para casa, não foi?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palavras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "cansado"
+      ],
+      [
+       "hungry",
+       "com fome"
+      ],
+      [
+       "tomorrow",
+       "amanhã"
+      ],
+      [
+       "know",
+       "saber"
+      ],
+      [
+       "think",
+       "pensar, achar"
+      ],
+      [
+       "hope",
+       "esperar, ter esperança"
+      ],
+      [
+       "swim",
+       "nadar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Não é?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se a frase é afirmativa, no fim vem a negação. Se a frase é negativa, no fim não há negação (em português: «pois não?»)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Ela sabe nadar, não sabe?"
+      ],
+      [
+       "You aren't ill, are you?",
+       "Não estás doente, pois não?"
+      ],
+      [
+       "They haven't come, have they?",
+       "Eles não vieram, pois não?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "No fim está sempre um pronome (*he, she, it* …), e não o nome *Paul*. Depois de *I am* diz-se *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Se a voz desce no fim, só esperas que concordem contigo; se sobe, estás mesmo a perguntar."
+    }
+   ]
+  },
+  {
+   "title": "Eu também, eu também não",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Eu também.",
+       "resposta a uma frase afirmativa"
+      ],
+      [
+       "*Neither … I.*",
+       "Eu também não.",
+       "resposta a uma negação"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Estou cansado. – Eu também."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Gosto de chá. – Eu também."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "Não gosto de sopa. – Eu também não."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "A Mary foi para casa, e o Paul também."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na conversa pode dizer-se, de forma mais simples, *Me too* (eu também) e *Me neither* (eu também não)."
+    }
+   ]
+  },
+  {
+   "title": "Respostas curtas",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "Já comeste? – Já."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "Ele vem? – Não."
+      ],
+      [
+       "Is he ill? – I think so.",
+       "Ele está doente? – Acho que sim."
+      ],
+      [
+       "Is he ill? – I don't think so.",
+       "Ele está doente? – Acho que não."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "Está a chover? – Espero que não."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Estás cansado, não estás?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Ela trabalha aqui, não trabalha?",
+       "She works here, doesn't she?"
+      ],
+      [
+       "Eles vieram, não vieram?",
+       "They came, didn't they?"
+      ],
+      [
+       "Não podes vir, pois não?",
+       "You can't come, can you?"
+      ],
+      [
+       "Tenho fome. – Eu também. (com *so*)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "Não sei. – Eu também não. (com *neither*)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "Ele vem? – Acho que sim. (com *will*)",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado depois das páginas «Passado» e «Futuro»"
+}

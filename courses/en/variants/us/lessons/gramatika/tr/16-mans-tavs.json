@@ -1,0 +1,237 @@
+{
+ "id": "pagePossessive",
+ "title": "Benim, senin, kimin?",
+ "subtitle": "mine, yours, whose",
+ "intro": "*my, your, his* kelimelerini zaten biliyorsun: isimden önce dururlar. Burada tek başına duran biçimler var: bu kitap benim — *mine*.",
+ "sections": [
+  {
+   "title": "*my* mı, *mine* mı?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "isimle",
+      "isimsiz"
+     ],
+     "rows": [
+      [
+       "*my* book",
+       "*mine*"
+      ],
+      [
+       "*your* book",
+       "*yours*"
+      ],
+      [
+       "*his* book",
+       "*his*"
+      ],
+      [
+       "*her* book",
+       "*hers*"
+      ],
+      [
+       "*our* book",
+       "*ours*"
+      ],
+      [
+       "*their* book",
+       "*theirs*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This book is mine.",
+       "Bu kitap benim."
+      ],
+      [
+       "Is this key yours?",
+       "Bu anahtar senin mi?"
+      ],
+      [
+       "Our house is old, but theirs is new.",
+       "Bizim evimiz eski, ama onlarınki yeni."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "“Bir arkadaşım” İngilizcede *a friend of mine* olur:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A friend of mine lives here.",
+       "Burada bir arkadaşım yaşıyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "own",
+       "kendi"
+      ],
+      [
+       "end",
+       "son, uç"
+      ],
+      [
+       "wash",
+       "yıkamak"
+      ],
+      [
+       "sell → *sold*",
+       "satmak"
+      ],
+      [
+       "food",
+       "yiyecek, yemek"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kimin? Kime ait?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Whose bag is this?",
+       "Bu kimin çantası?"
+      ],
+      [
+       "Whose are these shoes?",
+       "Bu ayakkabılar kimin?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Karıştırma: *whose* “kimin” demektir, *who's* ise *who is* veya *who has* ifadesinin kısasıdır. İkisi de aynı okunur: (hu:z)."
+    }
+   ]
+  },
+  {
+   "title": "“Oğlunu”, “ellerimi” İngilizcede nasıl denir?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Türkçede sahipliği çoğu zaman ek gösterir: oğlunu, ellerimi. İngilizcede işi yapana göre ayrı bir kelime gerekir: *my, his, her* … Vücut bölümleri ve giysilerle de bu kelime genellikle atlanmaz."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He loves his son.",
+       "O, oğlunu seviyor."
+      ],
+      [
+       "I am washing my hands.",
+       "Ellerimi yıkıyorum."
+      ],
+      [
+       "I have my own room.",
+       "Kendi odam var."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*Paul's* mu, *of* mu?",
+   "b": [
+    {
+     "t": "text",
+     "s": "İnsan ve hayvan adlarına *'s* eklenir. Zaten *-s* ile biten çoğul kelimelere yalnızca kesme işareti eklenir: *my brother's car* — bir erkek kardeşin arabası, *my brothers' car* — birden çok erkek kardeşin arabası. Ama: *the children's room* — çocukların odası."
+    },
+    {
+     "t": "text",
+     "s": "Eşyalar ve yerler için çoğu zaman *of* denir:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We live at the end of the street.",
+       "Sokağın sonunda yaşıyoruz."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikkat: *its* ve *it's*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kesme işaretsiz *its* “onun” (eşyanın, hayvanın) demektir, *it's* ise *it is* veya *it has* ifadesinin kısasıdır:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The dog is eating its food.",
+       "Köpek mamasını yiyor."
+      ],
+      [
+       "It's a big dog.",
+       "Bu büyük bir köpek."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Bu çanta benim.",
+       "This bag is mine."
+      ],
+      [
+       "Bu kimin anahtarı?",
+       "Whose key is this?"
+      ],
+      [
+       "Bu köpek senin mi?",
+       "Is this dog yours?"
+      ],
+      [
+       "Bu onun (kadının) kitabı değil, benim.",
+       "It is not her book; it is mine."
+      ],
+      [
+       "Onlar evlerini sattı.",
+       "They sold their house."
+      ],
+      [
+       "Paul bir arkadaşım. (*mine* ile)",
+       "Paul is a friend of mine."
+      ],
+      [
+       "Onun (kadının) kendi arabası var.",
+       "She has her own car."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "21. dersten sonra önerilir"
+}

@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "Jak dlouho už?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "Česky se používá přítomný čas: „bydlím tady už deset let“. Anglicky je tu potřeba *have*, protože jde o dobu od minulosti až do této chvíle.",
+ "sections": [
+  {
+   "title": "Od dřívějška až doteď",
+   "b": [
+    {
+     "t": "text",
+     "s": "Když něco začalo dřív a trvá to dodnes, řekni *have* nebo *has* a třetí tvar."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "Bydlíme v tomto domě už pět let."
+      ],
+      [
+       "I have known Paul since January.",
+       "Znám Paula od ledna."
+      ],
+      [
+       "She has been ill since Monday.",
+       "Od pondělí je nemocná."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V tomto významu se nedá říct *I live here for five years*."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "jak dlouho"
+      ],
+      [
+       "for",
+       "už (tak dlouho)"
+      ],
+      [
+       "since",
+       "od (určité doby)"
+      ],
+      [
+       "week",
+       "týden"
+      ],
+      [
+       "May",
+       "květen"
+      ],
+      [
+       "wait",
+       "čekat"
+      ],
+      [
+       "know → *knew* → *known*",
+       "vědět, znát"
+      ],
+      [
+       "all day",
+       "celý den"
+      ],
+      [
+       "hour",
+       "hodina"
+      ],
+      [
+       "shop",
+       "obchod"
+      ],
+      [
+       "learn English",
+       "učit se anglicky"
+      ],
+      [
+       "for a long time",
+       "dlouho, už dlouho"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for*, nebo *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + jak dlouho",
+       "*for two hours* — (už) dvě hodiny",
+       "hodiny, dny, roky"
+      ],
+      [
+       "*since* + od kdy",
+       "*since Monday* — od pondělí",
+       "den, měsíc, rok, událost"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The shop has been closed for a week.",
+       "Obchod je zavřený už týden."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Tuto tašku mám od minulého roku."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "Od dětství má rád hudbu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — děj, který trvá",
+   "b": [
+    {
+     "t": "text",
+     "s": "Chceš-li zdůraznit, že děj celou dobu trvá nebo právě skončil, řekni *have been* nebo *has been* a sloveso s *-ing*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "Jak dlouho už čekáš?"
+      ],
+      [
+       "It has been raining all day.",
+       "Celý den prší."
+      ],
+      [
+       "We have been learning English since January.",
+       "Od ledna se učíme anglicky."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "Máš špinavé ruce. Kopal jsi v zemi?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "S *be, know, like* a s *have* ve významu „mít, vlastnit“ se tento tvar obvykle nepoužívá: *I have known him for years.* S *live* a *work* jsou možné oba tvary."
+    }
+   ]
+  },
+  {
+   "title": "Trvá to ještě?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*for* se používá i v obyčejném minulém čase. Pak už všechno skončilo:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Dva roky jsem bydlel v Londýně. (teď už ne)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "Bydlím v Londýně už dva roky. (ještě teď)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* a *this week* ještě neskončily, proto se s nimi často používá *have*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "Dnes jsem napsal tři dopisy."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jak dlouho už tady bydlíš? (bez *-ing*)",
+       "How long have you lived here?"
+      ],
+      [
+       "Paul je od úterý nemocný.",
+       "Paul has been ill since Tuesday."
+      ],
+      [
+       "Znám ho už pět let.",
+       "I have known him for five years."
+      ],
+      [
+       "Čekám už dvě hodiny. (s *-ing*)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Prší už tři hodiny.",
+       "It has been raining for three hours."
+      ],
+      [
+       "Tohoto psa máme od května.",
+       "We have had this dog since May."
+      ],
+      [
+       "Dva roky pracovala v Londýně. (teď už ne)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po stránce „Minulý čas“"
+}

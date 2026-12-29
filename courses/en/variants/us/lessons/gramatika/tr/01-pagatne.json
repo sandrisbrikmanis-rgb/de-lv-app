@@ -1,0 +1,557 @@
+{
+ "id": "pagePast",
+ "title": "Geçmiş zaman",
+ "subtitle": "I went, I have gone",
+ "intro": "İngilizcede geçmişten en sık iki biçimle söz edilir: *I went* ve *I have gone*. Türkçede çoğu zaman tek biçim yeter: “gittim”. -miş eki de (“gitmiş”) *I have gone* ile aynı şey değildir.",
+ "sections": [
+  {
+   "title": "Geçmiş zamanın iki biçimi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I ate*",
+       "yedim",
+       "oldu ve bitti: dün, pazartesi günü, geçen yıl"
+      ],
+      [
+       "*I have eaten*",
+       "yedim (sonucu şimdi önemli)",
+       "önemli olan şimdiki sonuç ya da bir şeyin hayatta hiç yaşanıp yaşanmadığıdır; ne zaman olduğu söylenmez"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I ate two apples yesterday.",
+       "Dün iki elma yedim."
+      ],
+      [
+       "I have eaten your apple.",
+       "Senin elmanı yedim. (elma artık yok)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "yesterday",
+       "dün"
+      ],
+      [
+       "on Monday",
+       "pazartesi günü"
+      ],
+      [
+       "last year",
+       "geçen yıl"
+      ],
+      [
+       "ago",
+       "önce (*two days ago* — iki gün önce)"
+      ],
+      [
+       "already",
+       "çoktan, zaten"
+      ],
+      [
+       "yet",
+       "(soruda) artık, şimdiye kadar; (olumsuz cümlede) henüz"
+      ],
+      [
+       "just",
+       "az önce, daha yeni"
+      ],
+      [
+       "ever",
+       "hiç (soruda: hayatında hiç)"
+      ],
+      [
+       "never",
+       "asla, hiçbir zaman"
+      ],
+      [
+       "lose",
+       "kaybetmek"
+      ],
+      [
+       "homework",
+       "ev ödevi"
+      ],
+      [
+       "for ten years",
+       "on yıldır, on yıl boyunca"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I worked* — *-ed* eklenir",
+   "b": [
+    {
+     "t": "text",
+     "s": "Fiillerin çoğuna geçmiş zamanda *-ed* eklenir. Biçim bütün kişiler için aynıdır."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "work → *worked*",
+       "çalışmak"
+      ],
+      [
+       "dance → *danced*",
+       "dans etmek; sonda zaten *-e* var, yalnızca *-d* eklenir"
+      ],
+      [
+       "study → *studied*",
+       "ders çalışmak, öğrenmek; ünsüz + *-y* yerine *-ied* yazılır"
+      ],
+      [
+       "play → *played*",
+       "oynamak; *-y* harfinden önce ünlü var, bu yüzden hiçbir şey değişmez"
+      ],
+      [
+       "chop → *chopped*",
+       "(odun) yarmak, doğramak; kısa kelimede sondaki ünsüz çoğu zaman iki kez yazılır"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Okunuşu: *worked* (wö:rkt), *played* (pleyd). Yalnızca *t* ve *d* harflerinden sonra bir hece daha duyulur: *wanted* (WA:Ntid)."
+    }
+   ]
+  },
+  {
+   "title": "*I went* — düzensiz fiiller",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sık kullanılan birçok fiilin kendine özgü bir geçmiş zaman biçimi vardır. Üç biçimi birden öğren: temel biçim, geçmiş zaman ve *have* ile kullanılan üçüncü biçim."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "be → *was / were* → *been*",
+       "olmak"
+      ],
+      [
+       "go → *went* → *gone*",
+       "gitmek"
+      ],
+      [
+       "come → *came* → *come*",
+       "gelmek"
+      ],
+      [
+       "see → *saw* → *seen*",
+       "görmek"
+      ],
+      [
+       "eat → *ate* → *eaten*",
+       "yemek"
+      ],
+      [
+       "take → *took* → *taken*",
+       "almak"
+      ],
+      [
+       "give → *gave* → *given*",
+       "vermek"
+      ],
+      [
+       "write → *wrote* → *written*",
+       "yazmak"
+      ],
+      [
+       "do → *did* → *done*",
+       "yapmak"
+      ],
+      [
+       "have → *had* → *had*",
+       "sahip olmak (benim … var)"
+      ],
+      [
+       "say → *said* → *said*",
+       "söylemek, demek"
+      ],
+      [
+       "buy → *bought* → *bought*",
+       "satın almak"
+      ],
+      [
+       "lose → *lost* → *lost*",
+       "kaybetmek"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Yazıldığından farklı okunurlar: *said* (sed), *ate* (eyt), *saw* (so:), *bought* (bo:t), *done* (dan), *gone* (go:n), *was* (waz), *were* (wö:r)."
+    },
+    {
+     "t": "text",
+     "s": "Burada da geçmiş zaman biçimi bütün kişiler için aynıdır. Tek istisna *be* (olmak) fiilidir: onun iki biçimi vardır, *was* ve *were*. Üçüncü biçimi *been* olur."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*work*",
+      "*go*",
+      "*be*"
+     ],
+     "rows": [
+      [
+       "I",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "he / she / it",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "we",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "they",
+       "worked",
+       "went",
+       "were"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Anna bought bread and milk on Monday.",
+       "Anna pazartesi günü ekmek ve süt aldı."
+      ],
+      [
+       "The boy opened the door and went out.",
+       "Çocuk kapıyı açtı ve dışarı çıktı."
+      ],
+      [
+       "Grandfather had a dog.",
+       "Dedenin bir köpeği vardı."
+      ],
+      [
+       "We were at school yesterday.",
+       "Dün okuldaydık."
+      ],
+      [
+       "There was a wolf in the forest.",
+       "Ormanda bir kurt vardı."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*did* ile soru ve olumsuzluk",
+   "b": [
+    {
+     "t": "text",
+     "s": "Geniş zamanda soru *do* veya *does* ile, geçmiş zamanda ise bütün kişiler için *did* ile sorulur. *did* geçmiş zamanı zaten gösterir, bu yüzden fiil temel biçimde kalır: *Did you go?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you see my brother?",
+       "Erkek kardeşimi gördün mü?"
+      ],
+      [
+       "What did he do yesterday?",
+       "O dün ne yaptı?"
+      ],
+      [
+       "I did not go to school on Monday.",
+       "Pazartesi günü okula gitmedim."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Konuşmada *did not* kısaca *didn't* olur. Aynı şekilde *was not* — *wasn't*, *were not* — *weren't*. *who* “kim?” anlamındaysa *did* gerekmez: *Who opened the window?* — Pencereyi kim açtı?"
+    },
+    {
+     "t": "text",
+     "s": "*was* ve *were* ile de *did* gerekmez:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Was Mary at home?",
+       "Mary evde miydi?"
+      ],
+      [
+       "The children were not in the garden.",
+       "Çocuklar bahçede değildi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have eaten* — yedim, sonucu şimdi önemli",
+   "b": [
+    {
+     "t": "text",
+     "s": "*have* (*he, she, it* kelimelerinden sonra *has*) ve üçüncü biçimi al. Düzenli fiillerde üçüncü biçim geçmiş zamanla aynıdır: *worked*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*have*",
+      "*work*",
+      "*eat*"
+     ],
+     "rows": [
+      [
+       "I",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "he / she / it",
+       "has",
+       "worked",
+       "eaten"
+      ],
+      [
+       "we",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "they",
+       "have",
+       "worked",
+       "eaten"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Soruda *have* başa geçer, olumsuzda *not* eklenir. Konuşmada kısaca şöyle denir: *I've, he's, haven't, hasn't*."
+    },
+    {
+     "t": "text",
+     "s": "*already, just, never* ve *ever* genellikle üçüncü biçimden önce, *yet* ise cümlenin sonunda durur."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you written the letter?",
+       "Mektubu yazdın mı?"
+      ],
+      [
+       "He has already gone home.",
+       "O çoktan eve gitti."
+      ],
+      [
+       "The children have not done their homework yet.",
+       "Çocuklar ev ödevlerini henüz yapmadı."
+      ],
+      [
+       "I have never seen a wolf.",
+       "Hiç kurt görmedim."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Birbirine benzeyen iki cümleye dikkat et:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paul has gone to London.",
+       "Paul Londra'ya gitti. (şu anda burada değil)"
+      ],
+      [
+       "Paul has been to London.",
+       "Paul Londra'da bulundu. (ve geri döndü)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hangi biçimi seçmeli?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bir şeyin ne zaman olduğunu söylüyor veya soruyorsan (*yesterday, on Monday, last year, two days ago, when?*) *I went* de. Bu kelimelerle *I have gone* kullanılmaz."
+    },
+    {
+     "t": "text",
+     "s": "O zaman ne olduğunu ya da nasıl olduğunu anlatıyorsan ve zaman anlatılandan belliyse yine *I went* denir: *The boy opened the door and went out.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lost my key yesterday.",
+       "Dün anahtarımı kaybettim."
+      ],
+      [
+       "I have lost my key.",
+       "Anahtarımı kaybettim. (hâlâ yok)"
+      ],
+      [
+       "When did you see him?",
+       "Onu ne zaman gördün?"
+      ],
+      [
+       "Have you ever seen him?",
+       "Onu hiç gördün mü?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*just, already* ve *yet* ile Britanya İngilizcesinde genellikle *have* kullanılır, ABD'de ise çoğu zaman onsuz da söylenir:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have just seen Paul.",
+       "Paul'ü az önce gördüm. (Büyük Britanya'da genellikle böyle denir)"
+      ],
+      [
+       "I just saw Paul.",
+       "Paul'ü az önce gördüm. (ABD'de çoğu zaman böyle denir)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Türkçede “Londra'da bulundum” da “geçen yıl Londra'da bulundum” da aynı biçimle söylenir. İngilizcede yıl, bunun ne zaman olduğunu zaten bildirir, bu yüzden *have* kullanılmaz:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was in London last year.",
+       "Geçen yıl Londra'daydım."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bir şey eskiden başlayıp şimdi de sürüyorsa Türkçede şimdiki zaman, İngilizcede ise *have* ve üçüncü biçim kullanılır. Bunun için ayrı bir sayfa var."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have lived here for ten years.",
+       "On yıldır burada yaşıyorum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dün bir kitap aldım.",
+       "I bought a book yesterday."
+      ],
+      [
+       "Dün çalıştın mı?",
+       "Did you work yesterday?"
+      ],
+      [
+       "O (kadın) pazartesi günü okula gelmedi.",
+       "She did not come to school on Monday."
+      ],
+      [
+       "Dün neredeydin?",
+       "Where were you yesterday?"
+      ],
+      [
+       "İki gün önce bir kurt gördük.",
+       "We saw a wolf two days ago."
+      ],
+      [
+       "Londra'da hiç bulunmadım.",
+       "I have never been to London."
+      ],
+      [
+       "Paul bu mektubu çoktan yazdı. (*already* ile)",
+       "Paul has already written this letter."
+      ],
+      [
+       "Çocuklar yemek yedi mi? (*yet* ile)",
+       "Have the children eaten yet?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "21. dersten sonra önerilir"
+}

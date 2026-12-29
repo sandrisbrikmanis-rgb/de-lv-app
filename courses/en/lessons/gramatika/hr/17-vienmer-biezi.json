@@ -1,0 +1,294 @@
+{
+ "id": "pageAdverbs",
+ "title": "Uvijek, često, previše, dovoljno",
+ "subtitle": "always, often, well, too, enough",
+ "intro": "U hrvatskom riječ „uvijek” može stajati na različitim mjestima u rečenici. U engleskom takve riječi imaju svoje mjesto.",
+ "sections": [
+  {
+   "title": "Koliko često?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*always*",
+       "uvijek"
+      ],
+      [
+       "*usually*",
+       "obično"
+      ],
+      [
+       "*often*",
+       "često"
+      ],
+      [
+       "*sometimes*",
+       "katkad, ponekad"
+      ],
+      [
+       "*rarely*",
+       "rijetko"
+      ],
+      [
+       "*never*",
+       "nikad"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Stoje ispred glagola, ali iza *am, is, are, was, were*. Ako postoji pomoćna riječ (*can, have, will* …), stoje iza nje."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He always comes late.",
+       "On uvijek dolazi kasno."
+      ],
+      [
+       "She is often tired.",
+       "Ona je često umorna."
+      ],
+      [
+       "I can never find my key.",
+       "Nikad ne mogu naći svoj ključ."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Uz *never* glagol je bez *not*. *sometimes* i *usually* mogu stajati i na početku rečenice:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sometimes I walk to school.",
+       "Katkad idem u školu pješice."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dulji izrazi obično stoje na kraju rečenice:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We eat together twice a week.",
+       "Jedemo zajedno dvaput tjedno."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "late",
+       "kasno"
+      ],
+      [
+       "tired",
+       "umoran"
+      ],
+      [
+       "find",
+       "naći"
+      ],
+      [
+       "walk",
+       "ići pješice, hodati"
+      ],
+      [
+       "twice a week",
+       "dvaput tjedno"
+      ],
+      [
+       "music",
+       "glazba"
+      ],
+      [
+       "sound",
+       "zvučati"
+      ],
+      [
+       "wait",
+       "čekati"
+      ],
+      [
+       "happy",
+       "sretan"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kako on to radi?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Većini riječi dodaje se *-ly*: *slow* → *slowly*, *quick* → *quickly*, *happy* → *happily*. Neke treba naučiti:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "good → *well*",
+       "dobar → dobro"
+      ],
+      [
+       "fast → *fast*",
+       "brz → brzo"
+      ],
+      [
+       "hard → *hard*",
+       "težak, tvrd → naporno, marljivo"
+      ],
+      [
+       "late → *late*",
+       "kasan → kasno"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works hard.",
+       "Ona marljivo radi."
+      ],
+      [
+       "She hardly works.",
+       "Ona gotovo uopće ne radi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kao što vidiš, *hardly* nije „marljivo”, nego „jedva, gotovo uopće ne”."
+    },
+    {
+     "t": "text",
+     "s": "Iza *be, look* (izgledati), *taste, sound* i *feel* (osjećati se) treba riječ bez *-ly*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The soup tastes good.",
+       "Juha je ukusna."
+      ],
+      [
+       "You look tired.",
+       "Izgledaš umorno."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ne odvajaj glagol od objekta",
+   "b": [
+    {
+     "t": "text",
+     "s": "Između glagola i objekta ništa se ne stavlja; *very much* i *well* stoje iza objekta:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like music very much.",
+       "Glazba mi se jako sviđa."
+      ],
+      [
+       "She speaks English well.",
+       "Ona dobro govori engleski."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Previše i dovoljno",
+   "b": [
+    {
+     "t": "text",
+     "s": "*too* (previše, pre-) stoji ispred riječi. *enough* (dovoljno) stoji iza pridjeva, ali ispred imenice."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The table is too big.",
+       "Stol je prevelik."
+      ],
+      [
+       "The tea isn't warm enough.",
+       "Čaj nije dovoljno topao."
+      ],
+      [
+       "We have enough bread.",
+       "Imamo dovoljno kruha."
+      ],
+      [
+       "He is too young to drive.",
+       "Premlad je da bi vozio."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ne miješaj: *very big* je „vrlo velik”, a *too big* „prevelik”."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ona je uvijek sretna.",
+       "She is always happy."
+      ],
+      [
+       "Navečer često čitam.",
+       "I often read in the evenings."
+      ],
+      [
+       "On nikad ne radi ponedjeljkom.",
+       "He never works on Mondays."
+      ],
+      [
+       "Ona vrlo dobro pjeva.",
+       "She sings very well."
+      ],
+      [
+       "Ova je torba preteška.",
+       "This bag is too heavy."
+      ],
+      [
+       "Je li voda dovoljno topla?",
+       "Is the water warm enough?"
+      ],
+      [
+       "Nemamo dovoljno vremena. (s *not*)",
+       "We do not have enough time."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon 21. lekcije"
+}

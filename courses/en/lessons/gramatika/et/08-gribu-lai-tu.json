@@ -1,0 +1,223 @@
+{
+ "id": "pageWantYouTo",
+ "title": "Ma tahan, et sa…",
+ "subtitle": "I want you to come, let me go",
+ "intro": "Eesti keeles öeldakse „ma tahan, et sa tuleksid”. Inglise keeles sõna „et” siin ei ole: *I want you to come* — sõna-sõnalt „ma tahan sind tulema”.",
+ "sections": [
+  {
+   "title": "Põhiidee",
+   "b": [
+    {
+     "t": "text",
+     "s": "Järjekord on selline: *want* + kes (*me, you, him, her, us, them* või nimi, näiteks *Paul*) + *to* + põhivorm."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want you to come.",
+       "Ma tahan, et sa tuleksid."
+      ],
+      [
+       "She wants me to help her.",
+       "Ta tahab, et ma teda aitaksin."
+      ],
+      [
+       "We don't want him to know.",
+       "Me ei taha, et ta seda teaks."
+      ],
+      [
+       "Do you want me to wait?",
+       "Kas sa tahad, et ma ootaksin?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Viisakam on *I'd like you to…*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I'd like you to read this.",
+       "Ma sooviksin, et sa seda loeksid."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "ütlema, käskima"
+      ],
+      [
+       "ask",
+       "küsima; paluma"
+      ],
+      [
+       "let → *let* → *let*",
+       "laskma, lubama"
+      ],
+      [
+       "make → *made* → *made*",
+       "panema, sundima; tegema"
+      ],
+      [
+       "know",
+       "teadma"
+      ],
+      [
+       "wait",
+       "ootama"
+      ],
+      [
+       "stay",
+       "jääma"
+      ],
+      [
+       "shop",
+       "pood"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Paluda ja käskida: *ask*, *tell*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Samamoodi öeldakse ka sõnadega *ask* (paluma) ja *tell* (käskima, ütlema, et keegi midagi teeks):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I asked him to close the door.",
+       "Ma palusin tal ukse kinni panna."
+      ],
+      [
+       "Mother told us to clean the room.",
+       "Ema käskis meil toa ära koristada."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Eituses seisab *not* sõna *to* ees:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me not to wait.",
+       "Ta ütles, et ma ei ootaks."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ilma sõnata *to*: *let* ja *make*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sõnade *let* (laskma, lubama) ja *make* (panema, sundima) järel on põhivorm ilma sõnata *to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Let me go!",
+       "Lase mul minna!"
+      ],
+      [
+       "My parents let me stay.",
+       "Vanemad lubasid mul jääda."
+      ],
+      [
+       "The teacher made us write it again.",
+       "Õpetaja sundis meid seda uuesti kirjutama."
+      ],
+      [
+       "Don't make me laugh!",
+       "Ära aja mind naerma!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Let's go!* tähendab „Lähme!”. Sõna *help* järel võib *to* olla, aga võib ka puududa: *He helped me carry the bag.*"
+    }
+   ]
+  },
+  {
+   "title": "„Et” eesmärgi väljendamiseks",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui ütled, milleks sa ise midagi teed, piisab sõnast *to* ja põhivormist:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I came to help you.",
+       "Ma tulin, et sind aidata."
+      ],
+      [
+       "He went to the shop to buy milk.",
+       "Ta läks poodi, et piima osta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ma tahan, et sa töötaksid.",
+       "I want you to work."
+      ],
+      [
+       "Ta tahab, et me ootaksime. (mees)",
+       "He wants us to wait."
+      ],
+      [
+       "Ma ei taha, et nad seda näeksid.",
+       "I do not want them to see it."
+      ],
+      [
+       "Palu tal tulla! (naisel)",
+       "Ask her to come!"
+      ],
+      [
+       "Ta ütles, et ma ei läheks. (naine; sõnaga *tell*)",
+       "She told me not to go."
+      ],
+      [
+       "Lase tal rääkida! (mehel)",
+       "Let him speak!"
+      ],
+      [
+       "Ma tulin, et süüa.",
+       "I came to eat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast lehte „Minevik”"
+}

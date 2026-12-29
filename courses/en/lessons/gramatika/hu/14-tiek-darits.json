@@ -1,0 +1,258 @@
+{
+ "id": "pagePassive",
+ "title": "Felépítették, éppen javítják",
+ "subtitle": "it is made, it was built, I was told",
+ "intro": "Néha nem fontos vagy nem tudjuk, ki csinál valamit: a házat felépítették, az ajtót be kell csukni. Az angolban ilyenkor *be* és a harmadik alak kell.",
+ "sections": [
+  {
+   "title": "Hogyan képezzük?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az időt a *be* mutatja, a harmadik alak viszont nem változik."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is made*",
+       "készítik, készül",
+       "általában"
+      ],
+      [
+       "*is being repaired*",
+       "(éppen) javítják",
+       "éppen most"
+      ],
+      [
+       "*was built*",
+       "felépítették, épült",
+       "múlt időben"
+      ],
+      [
+       "*has been sold*",
+       "eladták, el van adva",
+       "már megtörtént"
+      ],
+      [
+       "*will be opened*",
+       "meg fogják nyitni",
+       "jövő időben"
+      ],
+      [
+       "*must be closed*",
+       "be kell csukni",
+       "kell"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paper is made from wood.",
+       "A papírt fából készítik."
+      ],
+      [
+       "This house was built in 1920.",
+       "Ez a ház 1920-ban épült."
+      ],
+      [
+       "The car has been sold.",
+       "Az autót eladták."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "build → *built* → *built*",
+       "építeni"
+      ],
+      [
+       "sell → *sold* → *sold*",
+       "eladni"
+      ],
+      [
+       "make → *made* → *made*",
+       "készíteni, csinálni"
+      ],
+      [
+       "tell → *told* → *told*",
+       "mondani"
+      ],
+      [
+       "steal → *stole* → *stolen*",
+       "ellopni"
+      ],
+      [
+       "repair",
+       "javítani, megjavítani"
+      ],
+      [
+       "wait",
+       "várni"
+      ],
+      [
+       "phone",
+       "telefon"
+      ],
+      [
+       "hair",
+       "haj"
+      ],
+      [
+       "English",
+       "angol nyelv; angolul"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "További idők",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The bridge is being repaired.",
+       "A hidat éppen javítják."
+      ],
+      [
+       "A new school will be opened here.",
+       "Itt új iskolát fognak nyitni."
+      ],
+      [
+       "The door must be closed.",
+       "Az ajtót be kell csukni."
+      ],
+      [
+       "When was this bridge built?",
+       "Mikor épült ez a híd?"
+      ],
+      [
+       "English is not spoken here.",
+       "Itt nem beszélnek angolul."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ha mégis megmondjuk, ki tette, a *by* szót használjuk:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book was written by a teacher.",
+       "A könyvet egy tanár írta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Azt mondták nekem, adtak nekem",
+   "b": [
+    {
+     "t": "text",
+     "s": "Magyarul azt mondjuk: „azt mondták nekem”, és nem derül ki, ki volt az. Az angol mondat azzal a személlyel kezdődik, akinek mondtak vagy adtak valamit:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was told to wait.",
+       "Azt mondták nekem, hogy várjak."
+      ],
+      [
+       "We were given two keys.",
+       "Két kulcsot adtak nekünk."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ha elloptak valamit, a mondat a dologgal kezdődik:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "His phone was stolen.",
+       "Ellopták a telefonját."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mással csináltatjuk meg",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha a munkát más, például egy mester végzi el neked, ez a szerkezet: *have* + dolog + harmadik alak. A magyarban ezt gyakran a -tat, -tet képző fejezi ki („javíttat”)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had my hair cut.",
+       "Levágattam a hajamat. (fodrásznál voltam)"
+      ],
+      [
+       "We are having the roof repaired.",
+       "Éppen javíttatjuk a tetőt. (mester csinálja)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Az *I cut my hair* azt jelentené, hogy te magad vágtad le a hajadat."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "A házat eladták. (*have* szóval)",
+       "The house has been sold."
+      ],
+      [
+       "Ezt a könyvet Londonban írták.",
+       "This book was written in London."
+      ],
+      [
+       "Mikor épült ez a ház?",
+       "When was this house built?"
+      ],
+      [
+       "Itt beszélnek angolul.",
+       "English is spoken here."
+      ],
+      [
+       "Azt mondták nekem, hogy jöjjek.",
+       "I was told to come."
+      ],
+      [
+       "A levelet Anna írta. (*by* szóval)",
+       "The letter was written by Anna."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A „Múlt idő” oldal után ajánlott"
+}

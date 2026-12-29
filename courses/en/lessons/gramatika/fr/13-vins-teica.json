@@ -1,0 +1,240 @@
+{
+ "id": "pageReported",
+ "title": "Il a dit que…",
+ "subtitle": "he said he was ill, she asked where I lived",
+ "intro": "Quand on rapporte les paroles de quelqu’un, le temps recule généralement d’un pas après *said*, comme en français : « il a dit qu’il était malade » — *he said he was ill*.",
+ "sections": [
+  {
+   "title": "Un pas en arrière",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*am, is* → *was*, *are* → *were*",
+       "est, sont"
+      ],
+      [
+       "*live* → *lived*",
+       "habite"
+      ],
+      [
+       "*went, have gone* → *had gone*",
+       "est allé"
+      ],
+      [
+       "*will* → *would*",
+       "(le futur)"
+      ],
+      [
+       "*can* → *could*",
+       "peut, sait"
+      ],
+      [
+       "*must, have to* → *had to*",
+       "doit"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He said that he was ill.",
+       "Il a dit qu’il était malade."
+      ],
+      [
+       "She said she would come.",
+       "Elle a dit qu’elle viendrait."
+      ],
+      [
+       "Paul said he couldn't swim.",
+       "Paul a dit qu’il ne savait pas nager."
+      ],
+      [
+       "They said they had seen a wolf.",
+       "Ils ont dit qu’ils avaient vu un loup."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "On peut omettre *that*, alors que « que » est obligatoire en français. On ne met pas de virgule devant."
+    },
+    {
+     "t": "text",
+     "s": "La personne et les mots de temps changent aussi : *I* → *he* ou *she*, *tomorrow* → *the next day*, *yesterday* → *the day before*."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "dire (à quelqu’un)"
+      ],
+      [
+       "swim",
+       "nager"
+      ],
+      [
+       "tired",
+       "fatigué"
+      ],
+      [
+       "hungry",
+       "qui a faim"
+      ],
+      [
+       "know",
+       "savoir"
+      ],
+      [
+       "station",
+       "la gare"
+      ],
+      [
+       "happy",
+       "content, heureux"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Quand le temps ne change pas",
+   "b": [
+    {
+     "t": "text",
+     "s": "Si le premier verbe est au présent, rien ne change. Même après *said*, on peut garder le temps si c’est toujours vrai :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He says he is ill.",
+       "Il dit qu’il est malade."
+      ],
+      [
+       "She said she lives in London.",
+       "Elle a dit qu’elle habite à Londres. (encore maintenant)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*say* ou *tell* ?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Après *tell*, on dit tout de suite à qui l’on parle. Après *say*, on ne nomme pas la personne ou on l’ajoute avec *to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me that he was tired.",
+       "Il m’a dit qu’il était fatigué."
+      ],
+      [
+       "What did she say to you?",
+       "Que t’a-t-elle dit ?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Elle a demandé où…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dans une question rapportée, l’ordre des mots est celui d’une phrase ordinaire : on n’emploie pas *do, does, did*. « Si » se dit *if*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She asked where I lived.",
+       "Elle a demandé où j’habitais."
+      ],
+      [
+       "He asked if I was hungry.",
+       "Il a demandé si j’avais faim."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Il en va de même dans une question polie et après *I don't know* :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Do you know where the station is?",
+       "Savez-vous où est la gare ?"
+      ],
+      [
+       "I don't know what he wants.",
+       "Je ne sais pas ce qu’il veut."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Attention",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pour rapporter une demande ou un ordre, dis *ask* ou *tell* et *to* : *He told me to wait.* — Il m’a dit d’attendre."
+    }
+   ]
+  },
+  {
+   "title": "Traduis",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Elle a dit qu’elle était contente.",
+       "She said that she was happy."
+      ],
+      [
+       "Il a dit qu’il aiderait.",
+       "He said that he would help."
+      ],
+      [
+       "Je lui ai dit que je n’avais pas le temps. (à lui, avec *tell* et *no*)",
+       "I told him that I had no time."
+      ],
+      [
+       "Mary dit qu’elle est malade.",
+       "Mary says that she is ill."
+      ],
+      [
+       "Elle a demandé où était Paul.",
+       "She asked where Paul was."
+      ],
+      [
+       "Il a demandé si je savais chanter.",
+       "He asked if I could sing."
+      ],
+      [
+       "Sais-tu où il habite ?",
+       "Do you know where he lives?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Conseillé après les pages « Le passé » et « Ce qui se passait et comment c’était avant »"
+}

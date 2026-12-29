@@ -1,0 +1,242 @@
+{
+ "id": "pageMustHaveTo",
+ "title": "Kell, nem kell, nem szabad",
+ "subtitle": "must, mustn't, don't have to, should",
+ "intro": "A *must*, a *have to* és a *should* már ismerős. Itt a tagadásról lesz szó, ahol könnyű hibázni, és arról, hogyan beszéljünk a szükségességről múlt és jövő időben.",
+ "sections": [
+  {
+   "title": "Rövid áttekintés",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I must*",
+       "kell, meg kell tennem",
+       "én magam gondolom így, vagy szabály írja elő"
+      ],
+      [
+       "*I have to*",
+       "kell, meg kell tennem",
+       "mások vagy a körülmények követelik meg; beszélgetésben gyakoribb"
+      ],
+      [
+       "*I should*",
+       "kellene",
+       "tanács"
+      ],
+      [
+       "*you mustn't*",
+       "nem szabad (megtenned)",
+       "tilalom"
+      ],
+      [
+       "*you don't have to*",
+       "nem kell (megtenned)",
+       "nem szükséges, de szabad"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *mustn't* szóban az első *t* hangot nem ejtjük: (MÁsznt)."
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pay → *paid*",
+       "fizetni"
+      ],
+      [
+       "wait",
+       "várni"
+      ],
+      [
+       "sleep",
+       "aludni"
+      ],
+      [
+       "swim",
+       "úszni"
+      ],
+      [
+       "true",
+       "igaz"
+      ],
+      [
+       "something",
+       "valami"
+      ],
+      [
+       "so much",
+       "ennyi, annyi (ilyen sok)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nem szabad vagy nem kell?",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *must* és a *have to* jelentése hasonló, de tagadásban egészen mást jelentenek:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You mustn't open this door.",
+       "Ezt az ajtót nem szabad kinyitnod."
+      ],
+      [
+       "You don't have to open the door.",
+       "Nem kell kinyitnod az ajtót. (de kinyithatod)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tilalom kifejezésére beszélgetésben gyakran azt is mondjuk: *can't*. A brit angolban a „nem kell” a *needn't* szóval is kifejezhető: *You needn't wait.* — Nem kell várnod."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You can't swim here.",
+       "Itt nem szabad úszni."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tegnap és holnap",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *must* igének nincs múlt ideje. Múlt időben azt mondjuk: *had to*, jövő időben: *will have to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had to work yesterday.",
+       "Tegnap dolgoznom kellett."
+      ],
+      [
+       "Did you have to pay?",
+       "Fizetned kellett?"
+      ],
+      [
+       "You will have to wait.",
+       "Várnod kell majd."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kérdésben és tagadásban a *have to* mellé *do, does* vagy *did* kell:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Does he have to go?",
+       "Mennie kell?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*should* — tanács",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You should sleep more.",
+       "Többet kellene aludnod."
+      ],
+      [
+       "You shouldn't eat so much sugar.",
+       "Nem kellene ennyi cukrot enned."
+      ],
+      [
+       "Should I call him?",
+       "Felhívjam?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Biztosan",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *must* következtetést is kifejezhet: „biztosan, minden bizonnyal”. Ennek az ellentéte a *can't*, nem pedig a *mustn't*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He must be ill.",
+       "Biztosan beteg."
+      ],
+      [
+       "That can't be true.",
+       "Ez nem lehet igaz."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Haza kell mennem. (*have to* kifejezéssel)",
+       "I have to go home."
+      ],
+      [
+       "Itt nem szabad játszanod. (*must* szóval)",
+       "You must not play here."
+      ],
+      [
+       "Nem kell dolgoznia. (nő; *have to* kifejezéssel)",
+       "She does not have to work."
+      ],
+      [
+       "Tegnap várnunk kellett.",
+       "We had to wait yesterday."
+      ],
+      [
+       "Enned kellene valamit.",
+       "You should eat something."
+      ],
+      [
+       "Biztosan otthon vannak. (*must* szóval)",
+       "They must be at home."
+      ],
+      [
+       "Jönnöm kell? (*have to* kifejezéssel)",
+       "Do I have to come?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A „Múlt idő” oldal után ajánlott"
+}

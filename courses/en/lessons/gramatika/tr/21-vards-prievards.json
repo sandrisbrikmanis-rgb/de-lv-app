@@ -1,0 +1,271 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Edatlı fiiller",
+ "subtitle": "wait for, listen to, afraid of",
+ "intro": "Birçok fiilin kendi edatı vardır ve bu çoğu zaman Türkçedeki ek veya edatla aynı değildir. Onları birlikte, tek bir ifade olarak öğren.",
+ "sections": [
+  {
+   "title": "En sık kullanılan fiiller",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*wait for*",
+       "(-i) beklemek"
+      ],
+      [
+       "*listen to*",
+       "(-i) dinlemek"
+      ],
+      [
+       "*look at*",
+       "(-e) bakmak"
+      ],
+      [
+       "*look for*",
+       "(-i) aramak"
+      ],
+      [
+       "*look after*",
+       "(-e) bakmak, göz kulak olmak"
+      ],
+      [
+       "*ask for*",
+       "(-i) istemek, rica etmek"
+      ],
+      [
+       "*talk to, talk about*",
+       "(ile) konuşmak, (hakkında) konuşmak"
+      ],
+      [
+       "*think about*",
+       "(-i) düşünmek"
+      ],
+      [
+       "*laugh at*",
+       "(-e) gülmek"
+      ],
+      [
+       "*pay for*",
+       "(-in) parasını ödemek"
+      ],
+      [
+       "*depend on*",
+       "(-e) bağlı olmak"
+      ],
+      [
+       "*belong to*",
+       "(-e) ait olmak"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We are waiting for the bus.",
+       "Otobüsü bekliyoruz."
+      ],
+      [
+       "Listen to me!",
+       "Beni dinle!"
+      ],
+      [
+       "I am looking for my key.",
+       "Anahtarımı arıyorum."
+      ],
+      [
+       "Can you look after the children?",
+       "Çocuklara bakabilir misin?"
+      ],
+      [
+       "It depends on the weather.",
+       "Bu havaya bağlı."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "bus",
+       "otobüs"
+      ],
+      [
+       "weather",
+       "hava, hava durumu"
+      ],
+      [
+       "music",
+       "müzik"
+      ],
+      [
+       "radio",
+       "radyo"
+      ],
+      [
+       "marry → *married*",
+       "(ile) evlenmek"
+      ],
+      [
+       "doctor",
+       "doktor"
+      ],
+      [
+       "phone",
+       "telefon"
+      ],
+      [
+       "pay → *paid*",
+       "ödemek"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sıfatlar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*afraid of*",
+       "(-den) korkan"
+      ],
+      [
+       "*interested in*",
+       "(ile) ilgilenen"
+      ],
+      [
+       "*good at*",
+       "(-de) iyi, başarılı"
+      ],
+      [
+       "*proud of*",
+       "(ile) gurur duyan"
+      ],
+      [
+       "*angry with*",
+       "(-e) kızgın"
+      ],
+      [
+       "*married to*",
+       "(ile) evli"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am afraid of wolves.",
+       "Kurtlardan korkarım."
+      ],
+      [
+       "Are you interested in music?",
+       "Müzikle ilgileniyor musun?"
+      ],
+      [
+       "She is angry with me.",
+       "O bana kızgın."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Soruda edat sonda kalır",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What are you waiting for?",
+       "Neyi bekliyorsun?"
+      ],
+      [
+       "Who are you talking to?",
+       "Kiminle konuşuyorsun?"
+      ],
+      [
+       "What does it depend on?",
+       "Bu neye bağlı?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikkat: burada edat yok",
+   "b": [
+    {
+     "t": "text",
+     "s": "Türkçede ek veya “ile” gereken şu fiillerden sonra İngilizcede edat yoktur: *answer* (-e cevap vermek), *marry* (ile evlenmek), *phone* (-e telefon etmek), *enter* (-e girmek)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Answer the question!",
+       "Soruya cevap ver!"
+      ],
+      [
+       "She married a doctor.",
+       "O bir doktorla evlendi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bir yere varmak için *arrive to* değil, *arrive at the station, arrive in London* denir. *go* ve *come* ise *to* ile kullanılır; istisna *go home, come home* ifadeleridir."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Anna'yı bekliyorum.",
+       "I am waiting for Anna."
+      ],
+      [
+       "Ne arıyorsun?",
+       "What are you looking for?"
+      ],
+      [
+       "Bana bak!",
+       "Look at me!"
+      ],
+      [
+       "O (erkek) radyo dinliyor. (şimdi)",
+       "He is listening to the radio."
+      ],
+      [
+       "O (kadın) köpeklerden korkar.",
+       "She is afraid of dogs."
+      ],
+      [
+       "Bu ev Paul'e ait.",
+       "This house belongs to Paul."
+      ],
+      [
+       "Onlar bize gülüyor. (şimdi)",
+       "They are laughing at us."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "21. dersten sonra önerilir"
+}

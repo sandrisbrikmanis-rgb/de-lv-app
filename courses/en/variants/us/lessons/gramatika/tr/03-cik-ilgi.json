@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "Ne kadar zamandır?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "Türkçede “on yıldır burada yaşıyorum” denir, yani şimdiki zaman kullanılır. İngilizcede burada *have* gerekir, çünkü geçmişten bu ana kadar olan süreden söz edilir.",
+ "sections": [
+  {
+   "title": "Eskiden şimdiye kadar",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bir şey eskiden başlayıp şimdi de sürüyorsa *have* veya *has* ve üçüncü biçimi kullan."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "Beş yıldır bu evde yaşıyoruz."
+      ],
+      [
+       "I have known Paul since January.",
+       "Paul'ü ocaktan beri tanıyorum."
+      ],
+      [
+       "She has been sick since Monday.",
+       "O pazartesiden beri hasta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bu anlamda *I live here for five years* denemez."
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "ne kadar zamandır, ne kadar süre"
+      ],
+      [
+       "for",
+       "-dır, -dir (bu kadar süredir)"
+      ],
+      [
+       "since",
+       "-den beri, -dan beri"
+      ],
+      [
+       "week",
+       "hafta"
+      ],
+      [
+       "May",
+       "mayıs"
+      ],
+      [
+       "wait",
+       "beklemek"
+      ],
+      [
+       "know → *knew* → *known*",
+       "bilmek, tanımak"
+      ],
+      [
+       "all day",
+       "bütün gün"
+      ],
+      [
+       "hour",
+       "saat (süre)"
+      ],
+      [
+       "store",
+       "mağaza, dükkân"
+      ],
+      [
+       "learn English",
+       "İngilizce öğrenmek"
+      ],
+      [
+       "for a long time",
+       "uzun zamandır, uzun süre"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* mu, *since* mi?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + ne kadar süre",
+       "*for two hours* — iki saattir, iki saat boyunca",
+       "saatler, günler, yıllar"
+      ],
+      [
+       "*since* + hangi andan beri",
+       "*since Monday* — pazartesiden beri",
+       "gün, ay, yıl, olay"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store has been closed for a week.",
+       "Mağaza bir haftadır kapalı."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Bu çanta geçen yıldan beri bende."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "O, çocukluğundan beri müziği seviyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — süren eylem",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bir eylemin aralıksız sürdüğünü ya da daha yeni bittiğini vurgulamak istiyorsan *have been* veya *has been* ve *-ing* ekli fiili kullan."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "Ne kadar zamandır bekliyorsun?"
+      ],
+      [
+       "It has been raining all day.",
+       "Bütün gündür yağmur yağıyor."
+      ],
+      [
+       "We have been learning English since January.",
+       "Ocaktan beri İngilizce öğreniyoruz."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "Ellerin kirli. Toprak mı kazıyordun?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*be, know, like* ile ve “benim … var” anlamındaki *have* ile bu biçim genellikle kullanılmaz: *I have known him for years.* *live* ve *work* ile iki biçim de olur."
+    }
+   ]
+  },
+  {
+   "title": "Hâlâ sürüyor mu?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*for* normal geçmiş zamanla da kullanılır. O zaman her şey çoktan bitmiştir:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "İki yıl Londra'da yaşadım. (artık değil)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "İki yıldır Londra'da yaşıyorum. (hâlâ)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* ve *this week* henüz bitmemiştir, bu yüzden bunlarla çoğu zaman *have* kullanılır:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "Bugün üç mektup yazdım."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ne kadar zamandır burada yaşıyorsun? (*-ing* olmadan)",
+       "How long have you lived here?"
+      ],
+      [
+       "Paul salıdan beri hasta.",
+       "Paul has been sick since Tuesday."
+      ],
+      [
+       "Onu beş yıldır tanıyorum. (erkeği)",
+       "I have known him for five years."
+      ],
+      [
+       "İki saattir bekliyorum. (*-ing* ile)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Üç saattir yağmur yağıyor.",
+       "It has been raining for three hours."
+      ],
+      [
+       "Bu köpek mayıstan beri bizde.",
+       "We have had this dog since May."
+      ],
+      [
+       "O (kadın) iki yıl Londra'da çalıştı. (artık değil)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "“Geçmiş zaman” sayfasından sonra önerilir"
+}

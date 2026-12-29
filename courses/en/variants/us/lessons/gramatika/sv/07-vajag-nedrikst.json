@@ -1,0 +1,242 @@
+{
+ "id": "pageMustHaveTo",
+ "title": "Måste, behöver inte, får inte",
+ "subtitle": "must, mustn't, don't have to, should",
+ "intro": "*must*, *have to* och *should* kan du redan. Här kommer negationen, där det är lätt att göra fel, och hur man talar om det man måste i dåtid och framtid.",
+ "sections": [
+  {
+   "title": "Kort översikt",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I must*",
+       "jag måste",
+       "jag tycker det själv, eller så är regeln"
+      ],
+      [
+       "*I have to*",
+       "jag måste, jag är tvungen att",
+       "andra eller omständigheterna kräver det; vanligare i samtal"
+      ],
+      [
+       "*I should*",
+       "jag borde",
+       "råd"
+      ],
+      [
+       "*you mustn't*",
+       "du får inte",
+       "förbud"
+      ],
+      [
+       "*you don't have to*",
+       "du behöver inte",
+       "det är inte nödvändigt, men det är tillåtet"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I ordet *mustn't* uttalas inte det första *t*: (MAsnt)."
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pay → *paid*",
+       "betala"
+      ],
+      [
+       "wait",
+       "vänta"
+      ],
+      [
+       "sleep",
+       "sova"
+      ],
+      [
+       "swim",
+       "simma"
+      ],
+      [
+       "true",
+       "sann"
+      ],
+      [
+       "something",
+       "något"
+      ],
+      [
+       "so much",
+       "så mycket"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Får inte eller behöver inte?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*must* och *have to* betyder ungefär samma sak, men i nekande satser betyder de helt olika saker. Se upp med svenska ”måste inte”, som brukar betyda ”behöver inte”:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You mustn't open this door.",
+       "Du får inte öppna den här dörren."
+      ],
+      [
+       "You don't have to open the door.",
+       "Du behöver inte öppna dörren. (men du kan)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om förbud säger man i samtal ofta också *can't*. ”Behöver inte” kan man i brittisk engelska också uttrycka med *needn't*: *You needn't wait.* — Du behöver inte vänta."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You can't swim here.",
+       "Man får inte bada här."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "I går och i morgon",
+   "b": [
+    {
+     "t": "text",
+     "s": "Svenska ”måste” kan också gälla dåtid, men *must* har inget preteritum. I dåtid säger man *had to*, i framtid *will have to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had to work yesterday.",
+       "I går var jag tvungen att arbeta."
+      ],
+      [
+       "Did you have to pay?",
+       "Var du tvungen att betala?"
+      ],
+      [
+       "You will have to wait.",
+       "Du kommer att behöva vänta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I frågor och nekande satser behöver *have to* hjälp av *do, does* eller *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Does he have to go?",
+       "Måste han gå?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*should* — råd",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You should sleep more.",
+       "Du borde sova mer."
+      ],
+      [
+       "You shouldn't eat so much sugar.",
+       "Du borde inte äta så mycket socker."
+      ],
+      [
+       "Should I call him?",
+       "Borde jag ringa honom?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Det måste vara så",
+   "b": [
+    {
+     "t": "text",
+     "s": "Med *must* kan man också dra en slutsats, precis som med svenska ”måste”. Motsatsen är då *can't*, inte *mustn't*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He must be sick.",
+       "Han måste vara sjuk. (det är han säkert)"
+      ],
+      [
+       "That can't be true.",
+       "Det kan inte vara sant."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jag måste gå hem. (med *have to*)",
+       "I have to go home."
+      ],
+      [
+       "Du får inte leka här. (med *must*)",
+       "You must not play here."
+      ],
+      [
+       "Hon behöver inte arbeta. (med *have to*)",
+       "She does not have to work."
+      ],
+      [
+       "I går var vi tvungna att vänta.",
+       "We had to wait yesterday."
+      ],
+      [
+       "Du borde äta något.",
+       "You should eat something."
+      ],
+      [
+       "De är säkert hemma. (med *must*)",
+       "They must be at home."
+      ],
+      [
+       "Måste jag komma? (med *have to*)",
+       "Do I have to come?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter sidan ”Dåtid”"
+}

@@ -1,0 +1,223 @@
+{
+ "id": "pageWantYouTo",
+ "title": "Gelmeni istiyorum",
+ "subtitle": "I want you to come, let me go",
+ "intro": "Türkçede “gelmeni istiyorum” denir ve kimin geleceğini ek gösterir. İngilizcede bu kişi ayrı bir kelimedir: *I want you to come* — kelime kelime “istiyorum seni gelmek”.",
+ "sections": [
+  {
+   "title": "Ana fikir",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sıra şöyledir: *want* + kim (*me, you, him, her, us, them* ya da bir isim, örneğin *Paul*) + *to* + temel biçim."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I want you to come.",
+       "Gelmeni istiyorum."
+      ],
+      [
+       "She wants me to help her.",
+       "Ona yardım etmemi istiyor."
+      ],
+      [
+       "We don't want him to know.",
+       "Onun bilmesini istemiyoruz."
+      ],
+      [
+       "Do you want me to wait?",
+       "Beklememi istiyor musun?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*I'd like you to…* daha kibardır:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I'd like you to read this.",
+       "Bunu okumanı isterdim."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "söylemek, (yapmasını) söylemek"
+      ],
+      [
+       "ask",
+       "sormak; rica etmek"
+      ],
+      [
+       "let → *let* → *let*",
+       "izin vermek, bırakmak"
+      ],
+      [
+       "make → *made* → *made*",
+       "yaptırmak, zorlamak; yapmak"
+      ],
+      [
+       "know",
+       "bilmek"
+      ],
+      [
+       "wait",
+       "beklemek"
+      ],
+      [
+       "stay",
+       "kalmak"
+      ],
+      [
+       "store",
+       "mağaza, dükkân"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Rica etmek ve yapmasını söylemek: *ask*, *tell*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*ask* (rica etmek) ve *tell* (yapmasını söylemek) ile de aynı yapı kullanılır:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I asked him to close the door.",
+       "Ondan kapıyı kapatmasını rica ettim."
+      ],
+      [
+       "Mother told us to clean the room.",
+       "Anne bize odayı temizlememizi söyledi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Olumsuzda *not* kelimesi *to* kelimesinden önce durur:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me not to wait.",
+       "Bana beklemememi söyledi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*to* olmadan: *let* ve *make*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*let* (izin vermek) ve *make* (yaptırmak, zorlamak) fiillerinden sonra *to* olmadan temel biçim gelir:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Let me go!",
+       "Bırak gideyim!"
+      ],
+      [
+       "My parents let me stay.",
+       "Annemle babam kalmama izin verdi."
+      ],
+      [
+       "The teacher made us write it again.",
+       "Öğretmen bunu bize yeniden yazdırdı."
+      ],
+      [
+       "Don't make me laugh!",
+       "Beni güldürme!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Let's go!* “Gidelim!” demektir. *help* fiilinden sonra *to* konabilir de konmayabilir de: *He helped me carry the bag.*"
+    }
+   ]
+  },
+  {
+   "title": "Amaç: “-mek için”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kendi yaptığın bir şeyi neden yaptığını söylüyorsan *to* ve temel biçim yeter:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I came to help you.",
+       "Sana yardım etmek için geldim."
+      ],
+      [
+       "He went to the store to buy milk.",
+       "Süt almak için dükkâna gitti."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Çalışmanı istiyorum.",
+       "I want you to work."
+      ],
+      [
+       "O (erkek) beklememizi istiyor.",
+       "He wants us to wait."
+      ],
+      [
+       "Onların bunu görmesini istemiyorum.",
+       "I do not want them to see it."
+      ],
+      [
+       "Ondan (kadın) gelmesini rica et!",
+       "Ask her to come!"
+      ],
+      [
+       "O (kadın) bana gitmememi söyledi. (*tell* ile)",
+       "She told me not to go."
+      ],
+      [
+       "Bırak konuşsun! (erkek)",
+       "Let him speak!"
+      ],
+      [
+       "Yemek yemek için geldim.",
+       "I came to eat."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "“Geçmiş zaman” sayfasından sonra önerilir"
+}

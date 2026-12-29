@@ -1,0 +1,557 @@
+{
+ "id": "pagePast",
+ "title": "Minulý čas",
+ "subtitle": "I went, I have gone",
+ "intro": "O minulosti sa v angličtine najčastejšie hovorí dvoma tvarmi: *I went* a *I have gone*. V slovenčine zvyčajne stačí jeden: „odišiel som“.",
+ "sections": [
+  {
+   "title": "Dva tvary minulého času",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I ate*",
+       "jedol som, zjedol som",
+       "stalo sa a skončilo: včera, v pondelok, minulý rok"
+      ],
+      [
+       "*I have eaten*",
+       "(už) som jedol, zjedol som",
+       "dôležitý je výsledok teraz alebo to, či sa niečo v živote stalo; kedy to bolo, sa nehovorí"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I ate two apples yesterday.",
+       "Včera som zjedol dve jablká."
+      ],
+      [
+       "I have eaten your apple.",
+       "Zjedol som tvoje jablko. (už tu nie je)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "yesterday",
+       "včera"
+      ],
+      [
+       "on Monday",
+       "v pondelok"
+      ],
+      [
+       "last year",
+       "minulý rok"
+      ],
+      [
+       "ago",
+       "pred (*two days ago* — pred dvoma dňami)"
+      ],
+      [
+       "already",
+       "už"
+      ],
+      [
+       "yet",
+       "už (v otázke), ešte (v zápore)"
+      ],
+      [
+       "just",
+       "práve, pred chvíľou"
+      ],
+      [
+       "ever",
+       "niekedy, už niekedy"
+      ],
+      [
+       "never",
+       "nikdy"
+      ],
+      [
+       "lose",
+       "stratiť"
+      ],
+      [
+       "homework",
+       "domáca úloha"
+      ],
+      [
+       "for ten years",
+       "desať rokov (tak dlho)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I worked* — pridáva sa *-ed*",
+   "b": [
+    {
+     "t": "text",
+     "s": "K väčšine slovies sa v minulom čase pridáva *-ed*. Tvar je rovnaký pre všetky osoby."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "work → *worked*",
+       "pracovať"
+      ],
+      [
+       "dance → *danced*",
+       "tancovať; *-e* na konci už je, pridáva sa iba *-d*"
+      ],
+      [
+       "study → *studied*",
+       "učiť sa; spoluhláska + *-y* sa mení na *-ied*"
+      ],
+      [
+       "play → *played*",
+       "hrať, hrať sa; pred *-y* je samohláska, preto sa nič nemení"
+      ],
+      [
+       "chop → *chopped*",
+       "rúbať, sekať; pri krátkom slove sa koncová spoluhláska často píše dvakrát"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Výslovnosť: *worked* (wérkt), *played* (plejd). Iba po *t* a *d* počuť ešte jednu slabiku: *wanted* (WÁNtyd)."
+    }
+   ]
+  },
+  {
+   "title": "*I went* — nepravidelné slovesá",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mnohé časté slovesá majú vlastný minulý tvar. Uč sa hneď tri tvary: základný tvar, minulý tvar a tretí tvar, ktorý sa používa spolu s *have*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "be → *was / were* → *been*",
+       "byť"
+      ],
+      [
+       "go → *went* → *gone*",
+       "ísť, cestovať"
+      ],
+      [
+       "come → *came* → *come*",
+       "prísť"
+      ],
+      [
+       "see → *saw* → *seen*",
+       "vidieť"
+      ],
+      [
+       "eat → *ate* → *eaten*",
+       "jesť"
+      ],
+      [
+       "take → *took* → *taken*",
+       "brať, vziať"
+      ],
+      [
+       "give → *gave* → *given*",
+       "dať, dávať"
+      ],
+      [
+       "write → *wrote* → *written*",
+       "písať"
+      ],
+      [
+       "do → *did* → *done*",
+       "robiť"
+      ],
+      [
+       "have → *had* → *had*",
+       "mať"
+      ],
+      [
+       "say → *said* → *said*",
+       "povedať"
+      ],
+      [
+       "buy → *bought* → *bought*",
+       "kúpiť"
+      ],
+      [
+       "lose → *lost* → *lost*",
+       "stratiť"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vyslovuje sa inak, ako sa píše: *said* (sed), *ate* (ejt), *saw* (só), *bought* (bót), *done* (dan), *gone* (gón), *was* (waz), *were* (wér)."
+    },
+    {
+     "t": "text",
+     "s": "Aj tu je minulý tvar rovnaký pre všetky osoby. Výnimkou je iba *be* (byť): má dva minulé tvary, *was* a *were*. Tretí tvar je *been*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*work*",
+      "*go*",
+      "*be*"
+     ],
+     "rows": [
+      [
+       "I",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "he / she / it",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "we",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "they",
+       "worked",
+       "went",
+       "were"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Anna bought bread and milk on Monday.",
+       "V pondelok Anna kúpila chlieb a mlieko."
+      ],
+      [
+       "The boy opened the door and went out.",
+       "Chlapec otvoril dvere a vyšiel von."
+      ],
+      [
+       "Grandfather had a dog.",
+       "Starý otec mal psa."
+      ],
+      [
+       "We were at school yesterday.",
+       "Včera sme boli v škole."
+      ],
+      [
+       "There was a wolf in the forest.",
+       "V lese bol vlk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Otázka a zápor s *did*",
+   "b": [
+    {
+     "t": "text",
+     "s": "V prítomnom čase sa pýtame pomocou *do* alebo *does*, v minulom čase pri všetkých osobách pomocou *did*. *did* už ukazuje minulosť, preto sloveso zostáva v základnom tvare: *Did you go?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you see my brother?",
+       "Videl si môjho brata?"
+      ],
+      [
+       "What did he do yesterday?",
+       "Čo včera robil?"
+      ],
+      [
+       "I did not go to school on Monday.",
+       "V pondelok som nešiel do školy."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V rozhovore sa *did not* skracuje na *didn't*. Podobne *was not* — *wasn't*, *were not* — *weren't*. Ak *who* znamená „kto?“, *did* netreba: *Who opened the window?* — Kto otvoril okno?"
+    },
+    {
+     "t": "text",
+     "s": "Ani pri *was* a *were* netreba *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Was Mary at home?",
+       "Bola Mary doma?"
+      ],
+      [
+       "The children were not in the garden.",
+       "Deti neboli v záhrade."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have eaten* — už som jedol",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vezmi *have* (po *he, she, it* — *has*) a tretí tvar. Pri pravidelných slovesách je tretí tvar rovnaký ako minulý: *worked*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*have*",
+      "*work*",
+      "*eat*"
+     ],
+     "rows": [
+      [
+       "I",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "he / she / it",
+       "has",
+       "worked",
+       "eaten"
+      ],
+      [
+       "we",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "they",
+       "have",
+       "worked",
+       "eaten"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V otázke sa *have* dáva dopredu, v zápore sa pridáva *not*. V rozhovore sa používajú krátke tvary: *I've, he's, haven't, hasn't*."
+    },
+    {
+     "t": "text",
+     "s": "*already, just, never* a *ever* stoja zvyčajne pred tretím tvarom, ale *yet* na konci vety."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you written the letter?",
+       "Napísal si ten list?"
+      ],
+      [
+       "He has already gone home.",
+       "Už odišiel domov."
+      ],
+      [
+       "The children have not done their homework yet.",
+       "Deti ešte neurobili domácu úlohu."
+      ],
+      [
+       "I have never seen a wolf.",
+       "Nikdy som nevidel vlka."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pozor na dve podobné vety:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paul has gone to London.",
+       "Paul odcestoval do Londýna. (nie je tu)"
+      ],
+      [
+       "Paul has been to London.",
+       "Paul už bol v Londýne. (a vrátil sa)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ktorý tvar si vybrať?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ak hovoríš alebo sa pýtaš, kedy sa to stalo (*yesterday, on Monday, last year, two days ago, when?*), povedz *I went*. S týmito slovami sa *I have gone* nepoužíva."
+    },
+    {
+     "t": "text",
+     "s": "*I went* sa hovorí aj vtedy, keď rozprávaš, čo sa vtedy stalo alebo aké to bolo, a čas je jasný z rozprávania: *The boy opened the door and went out.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lost my key yesterday.",
+       "Včera som stratil kľúč."
+      ],
+      [
+       "I have lost my key.",
+       "Stratil som kľúč. (stále ho nemám)"
+      ],
+      [
+       "When did you see him?",
+       "Kedy si ho videl?"
+      ],
+      [
+       "Have you ever seen him?",
+       "Videl si ho už niekedy?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "S *just, already* a *yet* sa v britskej angličtine zvyčajne používa *have*, v Amerike sa často hovorí aj bez neho:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have just seen Paul.",
+       "Práve som videl Paula. (tak sa to zvyčajne povie v Británii)"
+      ],
+      [
+       "I just saw Paul.",
+       "Práve som videl Paula. (tak sa to často povie v Amerike)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po slovensky je v oboch vetách rovnaký tvar: „už som bol v Londýne“, „minulý rok som bol v Londýne“. V druhej vete už rok hovorí, kedy to bolo, preto sa po anglicky *have* nepoužíva:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was in London last year.",
+       "Minulý rok som bol v Londýne."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ak sa niečo začalo skôr a trvá to dodnes, po slovensky je prítomný čas, ale po anglicky *have* a tretí tvar. Bude o tom osobitná strana."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have lived here for ten years.",
+       "Bývam tu už desať rokov."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Včera som kúpil knihu.",
+       "I bought a book yesterday."
+      ],
+      [
+       "Pracoval si včera?",
+       "Did you work yesterday?"
+      ],
+      [
+       "V pondelok neprišla do školy.",
+       "She did not come to school on Monday."
+      ],
+      [
+       "Kde si bol včera?",
+       "Where were you yesterday?"
+      ],
+      [
+       "Pred dvoma dňami sme videli vlka.",
+       "We saw a wolf two days ago."
+      ],
+      [
+       "Nikdy som nebol v Londýne.",
+       "I have never been to London."
+      ],
+      [
+       "Paul už napísal tento list.",
+       "Paul has already written this letter."
+      ],
+      [
+       "Už deti jedli? (s *yet*)",
+       "Have the children eaten yet?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po 21. lekcii"
+}

@@ -1,0 +1,285 @@
+{
+ "id": "pageFuture",
+ "title": "Framtid",
+ "subtitle": "I will, I am going to, I am meeting",
+ "intro": "Engelskan har inte bara en form för framtid. Oftast använder man tre: *will*, *going to* och presens med *-ing*.",
+ "sections": [
+  {
+   "title": "Tre former för framtid",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I will help*",
+       "jag ska hjälpa, jag hjälper",
+       "man bestämmer sig just nu, lovar något eller tror hur det blir"
+      ],
+      [
+       "*I am going to buy*",
+       "jag ska köpa, jag tänker köpa",
+       "avsikten finns redan"
+      ],
+      [
+       "*I am meeting Anna*",
+       "jag ska träffa Anna",
+       "det är redan avtalat"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait, I will help you.",
+       "Vänta, jag ska hjälpa dig."
+      ],
+      [
+       "I am going to buy a new bag.",
+       "Jag ska köpa en ny väska. (jag har bestämt mig)"
+      ],
+      [
+       "I am meeting Anna tomorrow.",
+       "I morgon ska jag träffa Anna. (vi har kommit överens)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tomorrow",
+       "i morgon"
+      ],
+      [
+       "next week",
+       "nästa vecka"
+      ],
+      [
+       "this evening",
+       "i kväll"
+      ],
+      [
+       "wait",
+       "vänta"
+      ],
+      [
+       "meet",
+       "träffa, träffas"
+      ],
+      [
+       "buy",
+       "köpa"
+      ],
+      [
+       "sell",
+       "sälja"
+      ],
+      [
+       "think",
+       "tänka, tro"
+      ],
+      [
+       "leave",
+       "gå, åka, avgå"
+      ],
+      [
+       "look",
+       "titta"
+      ],
+      [
+       "cloud",
+       "moln"
+      ],
+      [
+       "train",
+       "tåg"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*will* — jag lovar, bestämmer mig, tror",
+   "b": [
+    {
+     "t": "text",
+     "s": "Säg *will* och grundformen; formen är densamma för alla personer. Blanda inte ihop det med svenska ”vill”. I samtal säger man kort: *I'll, he'll*. I nekande satser förkortas *will not* till *won't* (wåont)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It will rain tomorrow.",
+       "I morgon kommer det att regna."
+      ],
+      [
+       "I think Paul will come.",
+       "Jag tror att Paul kommer."
+      ],
+      [
+       "We won't tell him.",
+       "Vi kommer inte att säga det till honom."
+      ],
+      [
+       "Will you help me?",
+       "Hjälper du mig?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I brittisk engelska hör man också *shall*, oftast i förslag: *Shall we go?* — Ska vi gå?"
+    }
+   ]
+  },
+  {
+   "title": "*going to* — jag tänker göra det",
+   "b": [
+    {
+     "t": "text",
+     "s": "Säg *am, is* eller *are* + *going to* och grundformen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What are you going to do tomorrow?",
+       "Vad ska du göra i morgon?"
+      ],
+      [
+       "She is going to study in London.",
+       "Hon ska studera i London. (det har hon bestämt)"
+      ],
+      [
+       "He isn't going to sell the house.",
+       "Han tänker inte sälja huset."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Så säger man också när man redan ser vad som snart kommer att hända:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Look at the clouds! It is going to rain.",
+       "Titta på molnen! Det kommer snart att regna."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I samtal låter *going to* ofta som *gonna* (GÅNa), men så skriver man oftast inte."
+    }
+   ]
+  },
+  {
+   "title": "Det som redan är avtalat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om ett avtalat möte eller en planerad resa säger man ofta presens med *-ing* och en tid:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Are you coming on Monday?",
+       "Kommer du på måndag?"
+      ],
+      [
+       "We are going to London next week.",
+       "Nästa vecka åker vi till London."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om tåg, lektioner och annat som följer en tidtabell säger man vanlig presens:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The train leaves at six.",
+       "Tåget går klockan sex."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om en del av meningen börjar med *when* (när) eller *if* (om) står verbet där i presens, utan *will*. Så är det på svenska också, men i den andra delen, där svenskan ofta har presens, behövs *will*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I will call you when I come home.",
+       "Jag ringer dig när jag kommer hem."
+      ],
+      [
+       "If it rains, we will stay at home.",
+       "Om det regnar stannar vi hemma."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I en fråga står *will* kvar: *When will you come?* — När kommer du?"
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jag öppnar fönstret. (du bestämmer dig nu)",
+       "I will open the window."
+      ],
+      [
+       "I morgon blir det varmt. (med *will*)",
+       "It will be warm tomorrow."
+      ],
+      [
+       "De kommer inte att komma. (med *will*)",
+       "They will not come."
+      ],
+      [
+       "Vad ska du köpa? (vad du har tänkt dig)",
+       "What are you going to buy?"
+      ],
+      [
+       "I kväll ska jag träffa Paul. (det är avtalat)",
+       "I am meeting Paul this evening."
+      ],
+      [
+       "När jag kommer ska vi äta. (med *will*)",
+       "When I come, we will eat."
+      ],
+      [
+       "Tåget går klockan åtta.",
+       "The train leaves at eight."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 21"
+}

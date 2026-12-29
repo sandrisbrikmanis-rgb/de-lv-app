@@ -1,0 +1,266 @@
+{
+ "id": "pageCouldWould",
+ "title": "Podría, me gustaría",
+ "subtitle": "could, would, might",
+ "intro": "Tres palabras pequeñas permiten hablar con cortesía y prudencia: *could* (podría), *would* (querría, haría) y *might* (quizá).",
+ "sections": [
+  {
+   "title": "Tres palabras, una sola forma",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*could* (kud)",
+       "podía, sabía; podría"
+      ],
+      [
+       "*would* (uud)",
+       "la forma en «-ría»: vendría, haría"
+      ],
+      [
+       "*might* (mait)",
+       "quizá, puede que"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Detrás va la forma básica sin *to*, y la forma es la misma para todas las personas. En la pregunta se colocan delante; en la negación se añade *not*; no hace falta *do*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could you help me, please?",
+       "¿Podría ayudarme, por favor?"
+      ],
+      [
+       "What would you do?",
+       "¿Qué harías?"
+      ],
+      [
+       "It might rain.",
+       "Puede que llueva."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palabras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "would like",
+       "querría, me gustaría"
+      ],
+      [
+       "a cup of tea",
+       "una taza de té"
+      ],
+      [
+       "coffee",
+       "café"
+      ],
+      [
+       "cinema",
+       "cine"
+      ],
+      [
+       "be able to",
+       "poder, ser capaz de"
+      ],
+      [
+       "use",
+       "usar"
+      ],
+      [
+       "maybe",
+       "quizá"
+      ],
+      [
+       "swim",
+       "nadar"
+      ],
+      [
+       "find",
+       "encontrar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*could* — podía y podría",
+   "b": [
+    {
+     "t": "text",
+     "s": "En pasado, *could* significa «sabía» o «podía»:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I could swim when I was five.",
+       "Yo sabía nadar cuando tenía cinco años."
+      ],
+      [
+       "She couldn't open the door.",
+       "Ella no podía abrir la puerta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Si algo se consiguió en una ocasión concreta, se suele decir *was able to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We were able to open the window.",
+       "Pudimos abrir la ventana. (lo conseguimos)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "En una petición o una propuesta, *could* significa «podría». Suena más cortés que *can*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could I use your phone?",
+       "¿Podría usar su teléfono?"
+      ],
+      [
+       "We could go to the cinema.",
+       "Podríamos ir al cine."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*would* — querría, haría",
+   "b": [
+    {
+     "t": "text",
+     "s": "*I would like* es una forma cortés de decir «quiero», como «quisiera» o «me gustaría». Al hablar se dice *I'd like*. *I want* suena mucho más directo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I would like a cup of tea.",
+       "Quisiera una taza de té."
+      ],
+      [
+       "I would like to go home.",
+       "Me gustaría irme a casa."
+      ],
+      [
+       "Would you like some soup?",
+       "¿Querría un poco de sopa?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "No confundas: *I like* dice lo que te gusta en general; *I'd like*, lo que quieres ahora."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like tea.",
+       "Me gusta el té."
+      ],
+      [
+       "I'd like tea, please.",
+       "Quisiera té, por favor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*might* y *may* — quizá",
+   "b": [
+    {
+     "t": "text",
+     "s": "Aquí las dos significan casi lo mismo: es posible, pero no seguro."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He might not come.",
+       "Puede que él no venga."
+      ],
+      [
+       "She may be at home.",
+       "Puede que ella esté en casa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*may be* se escribe en dos palabras cuando es el verbo. *maybe*, en una palabra, es «quizá» y va casi siempre al principio de la oración:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Maybe she is at home.",
+       "Quizá ella esté en casa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduce",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Quisiera una taza de café.",
+       "I would like a cup of coffee."
+      ],
+      [
+       "¿Querrías un poco de pan?",
+       "Would you like some bread?"
+      ],
+      [
+       "¿Podría usted cerrar la ventana?",
+       "Could you close the window?"
+      ],
+      [
+       "Podríamos quedarnos en casa.",
+       "We could stay at home."
+      ],
+      [
+       "Yo sabía leer cuando tenía cinco años.",
+       "I could read when I was five."
+      ],
+      [
+       "No pude encontrar la llave.",
+       "I could not find the key."
+      ],
+      [
+       "Puede que ella esté enferma. (con *might*)",
+       "She might be ill."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado después de la lección 21"
+}

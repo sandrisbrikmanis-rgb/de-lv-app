@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "Kui kaua juba?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "Eesti keeles kasutatakse tavaliselt olevikku: „ma elan siin juba kümme aastat”. Inglise keeles on siin vaja sõna *have*, sest jutt on ajast, mis ulatub minevikust praeguse hetkeni.",
+ "sections": [
+  {
+   "title": "Varasemast ajast praeguseni",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui miski algas varem ja kestab ikka veel, ütle *have* või *has* ja kolmas vorm."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "Me elame selles majas juba viis aastat."
+      ],
+      [
+       "I have known Paul since January.",
+       "Ma tunnen Pauli jaanuarist saadik."
+      ],
+      [
+       "She has been sick since Monday.",
+       "Ta on esmaspäevast saadik haige."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Selles tähenduses ei saa öelda *I live here for five years*."
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "kui kaua"
+      ],
+      [
+       "for",
+       "juba (nii kaua)"
+      ],
+      [
+       "since",
+       "alates, saadik"
+      ],
+      [
+       "week",
+       "nädal"
+      ],
+      [
+       "May",
+       "mai"
+      ],
+      [
+       "wait",
+       "ootama"
+      ],
+      [
+       "know → *knew* → *known*",
+       "teadma, tundma"
+      ],
+      [
+       "all day",
+       "terve päeva, kogu päeva"
+      ],
+      [
+       "hour",
+       "tund"
+      ],
+      [
+       "store",
+       "pood"
+      ],
+      [
+       "learn English",
+       "inglise keelt õppima"
+      ],
+      [
+       "for a long time",
+       "kaua, juba ammu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* või *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + kui kaua",
+       "*for two hours* — (juba) kaks tundi",
+       "tunnid, päevad, aastad"
+      ],
+      [
+       "*since* + mis hetkest",
+       "*since Monday* — esmaspäevast saadik",
+       "päev, kuu, aasta, sündmus"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store has been closed for a week.",
+       "Pood on juba nädal aega suletud."
+      ],
+      [
+       "I have had this bag since last year.",
+       "See kott on mul eelmisest aastast saadik."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "Talle meeldib muusika lapsepõlvest saadik."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — tegevus, mis kestab",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui tahad rõhutada, et tegevus kestab kogu aeg või on äsja lõppenud, ütle *have been* või *has been* ja tegusõna lõpuga *-ing*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "Kui kaua sa juba ootad?"
+      ],
+      [
+       "It has been raining all day.",
+       "Terve päeva sajab vihma."
+      ],
+      [
+       "We have been learning English since January.",
+       "Me õpime inglise keelt jaanuarist saadik."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "Su käed on mustad. Kas sa kaevasid maad?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sõnadega *be, know, like* ja sõnaga *have*, kui see tähendab „mul on”, seda vormi tavaliselt ei kasutata: *I have known him for years.* Sõnadega *live* ja *work* sobivad mõlemad vormid."
+    }
+   ]
+  },
+  {
+   "title": "Kas see kestab veel?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sõna *for* kasutatakse ka lihtminevikus. Siis on kõik juba lõppenud:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Ma elasin kaks aastat Londonis. (nüüd enam mitte)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "Ma elan Londonis juba kaks aastat. (ikka veel)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* ja *this week* ei ole veel lõppenud, seepärast kasutatakse nendega sageli sõna *have*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "Täna olen ma kolm kirja kirjutanud."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kui kaua sa siin juba elad? (ilma lõputa *-ing*)",
+       "How long have you lived here?"
+      ],
+      [
+       "Paul on teisipäevast saadik haige.",
+       "Paul has been sick since Tuesday."
+      ],
+      [
+       "Ma tunnen teda juba viis aastat. (meest)",
+       "I have known him for five years."
+      ],
+      [
+       "Ma ootan juba kaks tundi. (lõpuga *-ing*)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Vihma sajab juba kolm tundi.",
+       "It has been raining for three hours."
+      ],
+      [
+       "See koer on meil maist saadik.",
+       "We have had this dog since May."
+      ],
+      [
+       "Ta töötas kaks aastat Londonis. (naine; nüüd enam mitte)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast lehte „Minevik”"
+}

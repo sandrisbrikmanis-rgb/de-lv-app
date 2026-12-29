@@ -1,0 +1,358 @@
+{
+ "id": "pagePastMore",
+ "title": "Vad som pågick och hur det var förr",
+ "subtitle": "I was reading, I used to live, he had gone",
+ "intro": "För att berätta något räcker det inte med *I went*. Här lär du dig att säga vad som pågick just då, hur det var förr och vad som redan hade hänt dessförinnan.",
+ "sections": [
+  {
+   "title": "Tre nya former",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I was reading*",
+       "jag läste (just då), jag höll på att läsa",
+       "handlingen pågick fortfarande i det ögonblicket"
+      ],
+      [
+       "*I used to live*",
+       "jag bodde förr",
+       "så var det förr, men inte längre"
+      ],
+      [
+       "*he had gone*",
+       "han hade gått",
+       "det hände före en annan händelse"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when he came.",
+       "Jag läste när han kom."
+      ],
+      [
+       "I used to live in London.",
+       "Förr bodde jag i London."
+      ],
+      [
+       "When I came home, he had already gone.",
+       "När jag kom hem hade han redan gått."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "when",
+       "när"
+      ],
+      [
+       "while",
+       "medan, under tiden som"
+      ],
+      [
+       "before",
+       "förut, tidigare"
+      ],
+      [
+       "yesterday evening",
+       "i går kväll"
+      ],
+      [
+       "ring → *rang* → *rung*",
+       "ringa"
+      ],
+      [
+       "fall → *fell* → *fallen*",
+       "falla, ramla"
+      ],
+      [
+       "leave → *left* → *left*",
+       "gå, åka, avgå"
+      ],
+      [
+       "know → *knew* → *known*",
+       "veta, känna"
+      ],
+      [
+       "hungry",
+       "hungrig"
+      ],
+      [
+       "tired",
+       "trött"
+      ],
+      [
+       "sleep → *slept* → *slept*",
+       "sova"
+      ],
+      [
+       "train",
+       "tåg"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I was reading* — handlingen pågick",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ta *was* eller *were* och verbet med *-ing*. Det är samma form som *I am reading*, fast i dåtid."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*be*",
+      "*read*",
+      "*play*"
+     ],
+     "rows": [
+      [
+       "I",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "he / she / it",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "we",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "they",
+       "were",
+       "reading",
+       "playing"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What were you doing yesterday evening?",
+       "Vad gjorde du i går kväll?"
+      ],
+      [
+       "It was raining and we were sitting at home.",
+       "Det regnade, och vi satt hemma."
+      ],
+      [
+       "The children were not sleeping.",
+       "Barnen sov inte."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ofta finns båda formerna i samma mening: *I was reading* visar vad som pågick, men *he came* visar vad som hände under tiden."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The phone rang while we were eating.",
+       "Medan vi åt ringde telefonen."
+      ],
+      [
+       "Paul was climbing a tree when he fell.",
+       "Paul klättrade i ett träd när han ramlade ner."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *know, like, want* och med *have* i betydelsen ”äga, ha” använder man oftast inte formen med *-ing*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I knew him well.",
+       "Jag kände honom väl."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I used to live* — förr, men inte längre",
+   "b": [
+    {
+     "t": "text",
+     "s": "Säg *used to* (jo:st to) och grundformen. Så berättar man hur det var förr eller vad som brukade hända."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Grandmother used to sing in the evening.",
+       "Förr brukade farmor sjunga på kvällen."
+      ],
+      [
+       "There used to be a mill here.",
+       "Förr fanns det en kvarn här."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Efter *did* skriver man *use to*, utan *-d*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you use to play here?",
+       "Brukade du leka här förr?"
+      ],
+      [
+       "I didn't use to like soup.",
+       "Förr tyckte jag inte om soppa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Formen finns inte i presens. Om det du brukar göra nu säger man *I usually read*, alltså ”jag brukar läsa”."
+    }
+   ]
+  },
+  {
+   "title": "*he had gone* — ännu tidigare",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ta *had* och tredje formen; den är likadan för alla personer. Formen behövs när man berättar om dåtid och vill visa att något hade hänt ännu tidigare, precis som svenskans ”hade gått”. Kort säger man *I'd, he'd*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The train had already left when we came to the station.",
+       "När vi kom till stationen hade tåget redan gått."
+      ],
+      [
+       "I was hungry because I had not eaten.",
+       "Jag var hungrig, för jag hade inte ätit."
+      ],
+      [
+       "She had never seen a wolf before.",
+       "Hon hade aldrig sett en varg förut."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om man berättar händelserna i tur och ordning räcker det med vanligt preteritum:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He opened the door, went in and sat down.",
+       "Han öppnade dörren, gick in och satte sig."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "Svenska ”jag läste” kan betyda både ”höll på att läsa just då” och ”läste, och det tog slut”. På engelska måste man välja:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when you called.",
+       "Jag läste när du ringde."
+      ],
+      [
+       "I read that book last year.",
+       "Förra året läste jag den boken."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Preteritum *read* skrivs likadant som grundformen men uttalas (red)."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vad gjorde du när jag kom? (just då)",
+       "What were you doing when I came?"
+      ],
+      [
+       "Vi åt när Anna kom. (höll på att äta)",
+       "We were eating when Anna came."
+      ],
+      [
+       "Mary sov inte, hon läste. (just då)",
+       "Mary was not sleeping; she was reading."
+      ],
+      [
+       "Förr hade jag en hund. (med *used to*)",
+       "I used to have a dog."
+      ],
+      [
+       "Förr bodde Paul här. (med *used to*)",
+       "Paul used to live here."
+      ],
+      [
+       "Jag var trött, för jag hade inte sovit.",
+       "I was tired because I had not slept."
+      ],
+      [
+       "De hade redan gått. (med *go*)",
+       "They had already gone."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter sidan ”Dåtid”"
+}

@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Daug, mažai, kažkas, niekas",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Pirmiausia reikia žinoti, ar daiktą galima skaičiuoti: *one apple, two apples*. Vanduo ir pinigai angliškai taip neskaičiuojami, todėl žodžiai yra kiti.",
+ "sections": [
+  {
+   "title": "Ko negalima skaičiuoti",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kai kurie žodžiai angliškai neturi daugiskaitos, ir *a* prieš juos nerašomas: *water, bread, money, time*, taip pat *information, advice, news, furniture, homework*. Lietuviškai kai kurie iš jų yra daugiskaitos: pinigai, baldai, namų darbai."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "Ši informacija yra svarbi."
+      ],
+      [
+       "The news is good.",
+       "Naujienos geros."
+      ],
+      [
+       "I need some advice.",
+       "Man reikia patarimo."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jei reikia vieno, sakyk *a piece of advice* — vienas patarimas."
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "pinigai"
+      ],
+      [
+       "advice",
+       "patarimas, patarimai"
+      ],
+      [
+       "news",
+       "naujiena, naujienos, žinios"
+      ],
+      [
+       "furniture",
+       "baldai"
+      ],
+      [
+       "important",
+       "svarbus"
+      ],
+      [
+       "need",
+       "reikėti"
+      ],
+      [
+       "cost",
+       "kainuoti"
+      ],
+      [
+       "know → *knew*",
+       "žinoti, pažinoti"
+      ],
+      [
+       "buy → *bought*",
+       "pirkti"
+      ],
+      [
+       "at the door",
+       "prie durų"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Daug ir mažai",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "kiek?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "daug",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "keli, šiek tiek",
+       "a few",
+       "a little"
+      ],
+      [
+       "(per) mažai",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Kiek knygų tu turi?"
+      ],
+      [
+       "How much does it cost?",
+       "Kiek tai kainuoja?"
+      ],
+      [
+       "We have a lot of time.",
+       "Mes turime daug laiko."
+      ],
+      [
+       "I don't have much money.",
+       "Aš neturiu daug pinigų."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Paprastame sakinyje pokalbyje sakoma *a lot of*; *much* ir *many* dažniau vartojami klausiant ir neigiant."
+    },
+    {
+     "t": "text",
+     "s": "Mažasis *a* keičia reikšmę: su *a* kažkiek yra, be *a* yra per mažai."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "Aš turiu šiek tiek laiko."
+      ],
+      [
+       "I have little time.",
+       "Aš turiu mažai laiko."
+      ],
+      [
+       "A few people came.",
+       "Atėjo keli žmonės."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pokalbyje „mažai“ dažniau yra *very little* arba *not much*: *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "Tai žino mažai žmonių."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kažkas, kas nors, niekas",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "kažkas (žmogus), kažkas (daiktas), kažkur"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "kas nors, kur nors; niekas, niekur",
+       "klausime ir po *not*"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "niekas (žmogus), niekas (daiktas), niekur"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "visi, viskas, visur"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "Kažkas yra prie durų."
+      ],
+      [
+       "Everybody knows him.",
+       "Jį pažįsta visi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*everybody* yra „visi“, bet veiksmažodis yra kaip po *he*: *everybody knows*. Vietoj *-body* tinka ir *-one*: *someone, everyone*; tik *no one* rašoma atskirai."
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį: vienas neigimas",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lietuviškai neigiama du kartus: nieko nėra. Angliškai pakanka vieno neigimo: arba *not*, arba *nobody*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Čia nieko nėra. (nė vieno žmogaus)"
+      ],
+      [
+       "I don't know anybody here.",
+       "Aš čia nieko nepažįstu."
+      ],
+      [
+       "I saw nothing.",
+       "Aš nieko nemačiau. (jokio daikto)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kiek obuolių tu turi?",
+       "How many apples do you have?"
+      ],
+      [
+       "Kiek pinigų tu turi?",
+       "How much money do you have?"
+      ],
+      [
+       "Aš nupirkau kelias knygas. (su *few*)",
+       "I bought a few books."
+      ],
+      [
+       "Čia mažai vandens. (su *little*)",
+       "There is little water here."
+      ],
+      [
+       "Jis nieko nepasakė. (su *did not*)",
+       "He did not say anything."
+      ],
+      [
+       "Ar kas nors yra namie?",
+       "Is anybody at home?"
+      ],
+      [
+       "Visi dirba. (dabar)",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 21 pamokos"
+}

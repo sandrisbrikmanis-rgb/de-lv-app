@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Beaucoup, peu, quelqu’un, personne",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Il faut d’abord savoir si l’on peut compter la chose : *one apple, two apples*. L’eau et l’argent ne se comptent pas ainsi en anglais, les mots sont donc différents.",
+ "sections": [
+  {
+   "title": "Ce qu’on ne peut pas compter",
+   "b": [
+    {
+     "t": "text",
+     "s": "En anglais, certains mots n’ont pas de pluriel et ne prennent pas *a* : *water, bread, money, time*, mais aussi *information, advice, news, furniture, homework*. En français, plusieurs d’entre eux se comptent : des informations, un conseil, des meubles."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "Cette information est importante."
+      ],
+      [
+       "The news is good.",
+       "Les nouvelles sont bonnes."
+      ],
+      [
+       "I need some advice.",
+       "J’ai besoin de conseils."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "S’il n’y en a qu’un, dis *a piece of advice* — un conseil."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "l’argent"
+      ],
+      [
+       "advice",
+       "le conseil, les conseils"
+      ],
+      [
+       "news",
+       "la nouvelle, les nouvelles"
+      ],
+      [
+       "furniture",
+       "les meubles"
+      ],
+      [
+       "important",
+       "important"
+      ],
+      [
+       "need",
+       "avoir besoin de"
+      ],
+      [
+       "cost",
+       "coûter"
+      ],
+      [
+       "know → *knew*",
+       "savoir, connaître"
+      ],
+      [
+       "buy → *bought*",
+       "acheter"
+      ],
+      [
+       "at the door",
+       "à la porte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Beaucoup et peu",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "combien ?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "beaucoup",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "quelques, un peu",
+       "a few",
+       "a little"
+      ],
+      [
+       "(trop) peu",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Combien de livres as-tu ?"
+      ],
+      [
+       "How much does it cost?",
+       "Combien ça coûte ?"
+      ],
+      [
+       "We have a lot of time.",
+       "Nous avons beaucoup de temps."
+      ],
+      [
+       "I don't have much money.",
+       "Je n’ai pas beaucoup d’argent."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dans une phrase affirmative, on dit *a lot of* dans la conversation ; *much* et *many* s’emploient plutôt dans la question et la négation."
+    },
+    {
+     "t": "text",
+     "s": "Le petit *a* change le sens, comme « un » dans « un peu » : avec *a*, il y en a ; sans *a*, il y en a trop peu."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "J’ai un peu de temps."
+      ],
+      [
+       "I have little time.",
+       "J’ai peu de temps."
+      ],
+      [
+       "A few people came.",
+       "Quelques personnes sont venues."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dans la conversation, « peu » se dit plutôt *very little* ou *not much* : *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "Peu de gens le savent."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Quelqu’un, quelque chose, personne",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "quelqu’un, quelque chose, quelque part"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "quelqu’un, quelque chose, quelque part ; personne, rien, nulle part",
+       "dans une question et après *not*"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "personne, rien, nulle part"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "tout le monde, tout, partout"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "Il y a quelqu’un à la porte."
+      ],
+      [
+       "Everybody knows him.",
+       "Tout le monde le connaît."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Comme « tout le monde », *everybody* prend un verbe au singulier : *everybody knows*. À la place de *-body*, on peut aussi dire *-one* : *someone, everyone* ; seul *no one* s’écrit en deux mots."
+    }
+   ]
+  },
+  {
+   "title": "Attention : une seule négation",
+   "b": [
+    {
+     "t": "text",
+     "s": "En français, la négation a deux éléments : « ne … personne ». En anglais, un seul suffit : soit *not*, soit *nobody*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Il n’y a personne ici."
+      ],
+      [
+       "I don't know anybody here.",
+       "Je ne connais personne ici."
+      ],
+      [
+       "I saw nothing.",
+       "Je n’ai rien vu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduis",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Combien de pommes as-tu ?",
+       "How many apples do you have?"
+      ],
+      [
+       "Combien d’argent as-tu ?",
+       "How much money do you have?"
+      ],
+      [
+       "J’ai acheté quelques livres. (au prétérit, avec *few*)",
+       "I bought a few books."
+      ],
+      [
+       "Il y a peu d’eau ici. (avec *little*)",
+       "There is little water here."
+      ],
+      [
+       "Il n’a rien dit. (avec *did not*)",
+       "He did not say anything."
+      ],
+      [
+       "Est-ce que quelqu’un est à la maison ?",
+       "Is anybody at home?"
+      ],
+      [
+       "Tout le monde travaille. (en ce moment)",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Conseillé après la leçon 21"
+}

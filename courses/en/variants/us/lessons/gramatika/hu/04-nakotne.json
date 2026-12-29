@@ -1,0 +1,285 @@
+{
+ "id": "pageFuture",
+ "title": "Jövő idő",
+ "subtitle": "I will, I am going to, I am meeting",
+ "intro": "Az angolban a jövőre nincs egyetlen külön alak. Leggyakrabban hármat használunk: *will*, *going to* és az *-ing* végű jelen időt.",
+ "sections": [
+  {
+   "title": "A három jövő idejű alak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I will help*",
+       "segítek, segíteni fogok",
+       "éppen most döntesz, ígérsz valamit, vagy azt mondod, szerinted mi lesz"
+      ],
+      [
+       "*I am going to buy*",
+       "venni fogok, venni készülök",
+       "a szándék már megvan"
+      ],
+      [
+       "*I am meeting Anna*",
+       "találkozom Annával",
+       "ezt már megbeszéltük"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait, I will help you.",
+       "Várj, segítek neked."
+      ],
+      [
+       "I am going to buy a new bag.",
+       "Új táskát fogok venni. (elhatároztam)"
+      ],
+      [
+       "I am meeting Anna tomorrow.",
+       "Holnap Annával találkozom. (megbeszéltük)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tomorrow",
+       "holnap"
+      ],
+      [
+       "next week",
+       "jövő héten"
+      ],
+      [
+       "this evening",
+       "ma este"
+      ],
+      [
+       "wait",
+       "várni"
+      ],
+      [
+       "meet",
+       "találkozni"
+      ],
+      [
+       "buy",
+       "venni, vásárolni"
+      ],
+      [
+       "sell",
+       "eladni"
+      ],
+      [
+       "think",
+       "gondolni, gondolkodni"
+      ],
+      [
+       "leave",
+       "elmenni, elindulni, elutazni"
+      ],
+      [
+       "look",
+       "nézni"
+      ],
+      [
+       "cloud",
+       "felhő"
+      ],
+      [
+       "train",
+       "vonat"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*will* — ígérem, eldöntöm, gondolom",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mondd azt, hogy *will*, és tedd hozzá az alapalakot; az alak minden személyben ugyanaz. Beszélgetésben rövidítünk: *I'll, he'll*. Tagadásban a *will not* rövid alakja *won't* (wount)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It will rain tomorrow.",
+       "Holnap esni fog az eső."
+      ],
+      [
+       "I think Paul will come.",
+       "Azt hiszem, Paul el fog jönni."
+      ],
+      [
+       "We won't tell him.",
+       "Nem fogjuk megmondani neki."
+      ],
+      [
+       "Will you help me?",
+       "Segítesz majd nekem?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A brit angolban a *shall* szót is hallani fogod, leggyakrabban javaslatban: *Shall we go?* — Menjünk?"
+    }
+   ]
+  },
+  {
+   "title": "*going to* — ezt tervezem",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mondd azt, hogy *am, is* vagy *are* + *going to*, és tedd hozzá az alapalakot."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What are you going to do tomorrow?",
+       "Mit fogsz csinálni holnap?"
+      ],
+      [
+       "She is going to study in London.",
+       "Londonban fog tanulni. (így döntött)"
+      ],
+      [
+       "He isn't going to sell the house.",
+       "Nem fogja eladni a házat."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Akkor is így mondjuk, ha már látszik, mi fog mindjárt történni:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Look at the clouds! It is going to rain.",
+       "Nézd a felhőket! Mindjárt esni fog."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Beszélgetésben a *going to* gyakran úgy hangzik, mint a *gonna* (GONá), de így általában nem írjuk."
+    }
+   ]
+  },
+  {
+   "title": "Amit már megbeszéltünk",
+   "b": [
+    {
+     "t": "text",
+     "s": "Megbeszélt találkozóról vagy utazásról gyakran az *-ing* végű jelen idővel és az időpont megadásával beszélünk:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Are you coming on Monday?",
+       "Jössz hétfőn?"
+      ],
+      [
+       "We are going to London next week.",
+       "Jövő héten Londonba utazunk."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vonatokról, tanórákról és más, menetrend vagy órarend szerint történő dolgokról egyszerű jelen időben beszélünk:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The train leaves at six.",
+       "A vonat hatkor indul."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha a tagmondat *when* (amikor) vagy *if* (ha) szóval kezdődik, a jövőről is jelen időben beszélünk benne, *will* nélkül. A magyarban is gyakran jelen idő áll itt („ha hazaérek”), de az angolban ez kötelező:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I will call you when I come home.",
+       "Felhívlak, amikor hazaérek."
+      ],
+      [
+       "If it rains, we will stay at home.",
+       "Ha esik az eső, otthon maradunk."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kérdésben a *will* megmarad: *When will you come?* — Mikor jössz?"
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kinyitom az ablakot. (most döntöd el)",
+       "I will open the window."
+      ],
+      [
+       "Holnap meleg lesz. (*will* szóval)",
+       "It will be warm tomorrow."
+      ],
+      [
+       "Ők nem fognak jönni. (*will* szóval)",
+       "They will not come."
+      ],
+      [
+       "Mit fogsz venni? (mit tervezel)",
+       "What are you going to buy?"
+      ],
+      [
+       "Ma este Paullal találkozom. (megbeszéltétek)",
+       "I am meeting Paul this evening."
+      ],
+      [
+       "Amikor megjövök, enni fogunk.",
+       "When I come, we will eat."
+      ],
+      [
+       "A vonat nyolckor indul.",
+       "The train leaves at eight."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 21. lecke után ajánlott"
+}

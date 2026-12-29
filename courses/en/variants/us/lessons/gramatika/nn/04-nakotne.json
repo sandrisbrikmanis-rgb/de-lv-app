@@ -1,0 +1,285 @@
+{
+ "id": "pageFuture",
+ "title": "Framtid",
+ "subtitle": "I will, I am going to, I am meeting",
+ "intro": "Engelsk har ikkje éi fast framtidsform. Oftast brukar ein tre: *will*, *going to* og presens med *-ing*.",
+ "sections": [
+  {
+   "title": "Tre framtidsformer",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I will help*",
+       "eg skal hjelpe",
+       "ein bestemmer seg akkurat no, lovar noko eller trur noko om framtida"
+      ],
+      [
+       "*I am going to buy*",
+       "eg skal kjøpe, eg har tenkt å kjøpe",
+       "planen er der allereie"
+      ],
+      [
+       "*I am meeting Anna*",
+       "eg skal møte Anna",
+       "det er allereie avtalt"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait, I will help you.",
+       "Vent, eg skal hjelpe deg."
+      ],
+      [
+       "I am going to buy a new bag.",
+       "Eg skal kjøpe ei ny veske. (eg har bestemt meg)"
+      ],
+      [
+       "I am meeting Anna tomorrow.",
+       "I morgon skal eg møte Anna. (vi har avtalt det)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tomorrow",
+       "i morgon"
+      ],
+      [
+       "next week",
+       "neste veke"
+      ],
+      [
+       "this evening",
+       "i kveld"
+      ],
+      [
+       "wait",
+       "vente"
+      ],
+      [
+       "meet",
+       "møte, møtast"
+      ],
+      [
+       "buy",
+       "kjøpe"
+      ],
+      [
+       "sell",
+       "selje"
+      ],
+      [
+       "think",
+       "tenkje, tru"
+      ],
+      [
+       "leave",
+       "gå, reise, dra"
+      ],
+      [
+       "look",
+       "sjå"
+      ],
+      [
+       "cloud",
+       "sky"
+      ],
+      [
+       "train",
+       "tog"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*will* — eg lovar, bestemmer meg, trur",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sei *will* og grunnforma; forma er den same for alle personar. I samtale brukar ein kortformer: *I'll, he'll*. I nekting blir *will not* til *won't* (wåont). Ikkje bland *will* saman med norsk «vil» om ønske: «eg vil» er *I want to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It will rain tomorrow.",
+       "I morgon kjem det til å regne."
+      ],
+      [
+       "I think Paul will come.",
+       "Eg trur Paul kjem."
+      ],
+      [
+       "We won't tell him.",
+       "Vi skal ikkje seie det til han."
+      ],
+      [
+       "Will you help me?",
+       "Vil du hjelpe meg?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I britisk engelsk høyrer du også *shall*, oftast i framlegg: *Shall we go?* — Skal vi gå? Elles svarar norsk «skal» vanlegvis til *will* eller *going to*."
+    }
+   ]
+  },
+  {
+   "title": "*going to* — eg har tenkt å",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sei *am, is* eller *are* + *going to* og grunnforma."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What are you going to do tomorrow?",
+       "Kva skal du gjere i morgon?"
+      ],
+      [
+       "She is going to study in London.",
+       "Ho skal studere i London. (det har ho bestemt)"
+      ],
+      [
+       "He isn't going to sell the house.",
+       "Han har ikkje tenkt å selje huset."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Slik seier ein også når ein alt ser kva som snart skal skje:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Look at the clouds! It is going to rain.",
+       "Sjå på skyene! Det kjem snart til å regne."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I samtale lyder *going to* ofte som *gonna* (GÅNa), men slik skriv ein det vanlegvis ikkje."
+    }
+   ]
+  },
+  {
+   "title": "Det som er avtalt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om eit avtalt møte eller ei avtalt reise seier ein ofte presens med *-ing* og eit tidspunkt:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Are you coming on Monday?",
+       "Kjem du på måndag?"
+      ],
+      [
+       "We are going to London next week.",
+       "Neste veke reiser vi til London."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om tog, skuletimar og anna som følgjer ein tidsplan, brukar ein vanleg presens:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The train leaves at six.",
+       "Toget går klokka seks."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når ein del av setninga byrjar med *when* (når) eller *if* (dersom), snakkar ein der om framtida i presens, utan *will*. Slik er det på norsk også: «når eg kjem heim»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I will call you when I come home.",
+       "Eg skal ringje deg når eg kjem heim."
+      ],
+      [
+       "If it rains, we will stay at home.",
+       "Dersom det regnar, blir vi heime."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I spørsmål blir *will* ståande: *When will you come?* — Når kjem du?"
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Eg skal opne vindauget. (du bestemmer deg akkurat no)",
+       "I will open the window."
+      ],
+      [
+       "I morgon blir det varmt. (med *will*)",
+       "It will be warm tomorrow."
+      ],
+      [
+       "Dei kjem ikkje. (framtid, med *will*)",
+       "They will not come."
+      ],
+      [
+       "Kva skal du kjøpe? (kva du har tenkt)",
+       "What are you going to buy?"
+      ],
+      [
+       "I kveld skal eg møte Paul. (avtalt)",
+       "I am meeting Paul this evening."
+      ],
+      [
+       "Når eg kjem, skal vi ete.",
+       "When I come, we will eat."
+      ],
+      [
+       "Toget går klokka åtte.",
+       "The train leaves at eight."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter leksjon 21"
+}

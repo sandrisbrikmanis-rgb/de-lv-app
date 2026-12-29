@@ -1,0 +1,266 @@
+{
+ "id": "pageCouldWould",
+ "title": "Mohl bych, chtěl bych",
+ "subtitle": "could, would, might",
+ "intro": "Tři malá slova ti umožní mluvit zdvořile a opatrně: *could* (mohl bych), *would* (chtěl bych, udělal bych) a *might* (možná).",
+ "sections": [
+  {
+   "title": "Tři slova, jeden tvar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*could* (kud)",
+       "mohl jsem, uměl jsem; mohl bych"
+      ],
+      [
+       "*would* (wud)",
+       "bych, bys, by: přišel bych, udělal bych"
+      ],
+      [
+       "*might* (majt)",
+       "možná"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po nich je základní tvar bez *to* a tvar je pro všechny osoby stejný. V otázce stojí na začátku, v záporu se přidává *not*; *do* není potřeba."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could you help me, please?",
+       "Mohl byste mi prosím pomoci?"
+      ],
+      [
+       "What would you do?",
+       "Co bys udělal?"
+      ],
+      [
+       "It might rain.",
+       "Možná bude pršet."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "would like",
+       "chtěl bych"
+      ],
+      [
+       "a cup of tea",
+       "šálek čaje"
+      ],
+      [
+       "coffee",
+       "káva"
+      ],
+      [
+       "the movies",
+       "kino"
+      ],
+      [
+       "be able to",
+       "být schopen, moci"
+      ],
+      [
+       "use",
+       "používat, použít"
+      ],
+      [
+       "maybe",
+       "možná"
+      ],
+      [
+       "swim",
+       "plavat"
+      ],
+      [
+       "find",
+       "najít"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*could* — mohl jsem a mohl bych",
+   "b": [
+    {
+     "t": "text",
+     "s": "V minulosti *could* znamená „uměl jsem“ nebo „mohl jsem“:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I could swim when I was five.",
+       "V pěti letech jsem uměl plavat."
+      ],
+      [
+       "She couldn't open the door.",
+       "Nemohla otevřít dveře."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Když se něco jednou podařilo, říká se obvykle *was able to*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We were able to open the window.",
+       "Podařilo se nám otevřít okno."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V prosbě a v návrhu *could* znamená „mohl bych, mohl bys“. Zní to zdvořileji než *can*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Could I use your phone?",
+       "Mohl bych použít váš telefon?"
+      ],
+      [
+       "We could go to the movies.",
+       "Mohli bychom jít do kina."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*would* — chtěl bych, udělal bych",
+   "b": [
+    {
+     "t": "text",
+     "s": "*I would like* je zdvořilé „chtěl bych“. V hovoru se říká *I'd like*. *I want* zní mnohem příměji."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I would like a cup of tea.",
+       "Chtěl bych šálek čaje."
+      ],
+      [
+       "I would like to go home.",
+       "Chtěl bych jít domů."
+      ],
+      [
+       "Would you like some soup?",
+       "Chtěl byste polévku?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nepleť si: *I like* říká, co máš obecně rád, *I'd like* — co chceš teď."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like tea.",
+       "Mám rád čaj."
+      ],
+      [
+       "I'd like tea, please.",
+       "Chtěl bych čaj, prosím."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*might* a *may* — možná",
+   "b": [
+    {
+     "t": "text",
+     "s": "Obě slova tu znamenají téměř totéž: je to možné, ale není to jisté."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He might not come.",
+       "Možná nepřijde."
+      ],
+      [
+       "She may be at home.",
+       "Možná je doma."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*may be* se píše jako dvě slova, je-li to sloveso. *maybe* jako jedno slovo je „možná“ a nejčastěji stojí na začátku věty:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Maybe she is at home.",
+       "Možná je doma."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Chtěl bych šálek kávy.",
+       "I would like a cup of coffee."
+      ],
+      [
+       "Chtěl bys trochu chleba?",
+       "Would you like some bread?"
+      ],
+      [
+       "Mohl byste zavřít okno?",
+       "Could you close the window?"
+      ],
+      [
+       "Mohli bychom zůstat doma.",
+       "We could stay at home."
+      ],
+      [
+       "V pěti letech jsem uměl číst.",
+       "I could read when I was five."
+      ],
+      [
+       "Nemohl jsem najít klíč.",
+       "I could not find the key."
+      ],
+      [
+       "Ona je možná nemocná. (s *might*)",
+       "She might be sick."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 21. lekci"
+}

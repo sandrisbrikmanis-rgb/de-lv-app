@@ -1,0 +1,237 @@
+{
+ "id": "pagePossessive",
+ "title": "Mío, tuyo, ¿de quién?",
+ "subtitle": "mine, yours, whose",
+ "intro": "Ya conoces *my, your, his*: van delante del sustantivo. Aquí están las formas que van solas: este libro es mío — *mine*.",
+ "sections": [
+  {
+   "title": "¿*my* o *mine*?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "con sustantivo",
+      "sin sustantivo"
+     ],
+     "rows": [
+      [
+       "*my* book",
+       "*mine*"
+      ],
+      [
+       "*your* book",
+       "*yours*"
+      ],
+      [
+       "*his* book",
+       "*his*"
+      ],
+      [
+       "*her* book",
+       "*hers*"
+      ],
+      [
+       "*our* book",
+       "*ours*"
+      ],
+      [
+       "*their* book",
+       "*theirs*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This book is mine.",
+       "Este libro es mío."
+      ],
+      [
+       "Is this key yours?",
+       "¿Es tuya esta llave?"
+      ],
+      [
+       "Our house is old, but theirs is new.",
+       "Nuestra casa es vieja, pero la de ellos es nueva."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "«Un amigo mío» es en inglés *a friend of mine*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A friend of mine lives here.",
+       "Aquí vive un amigo mío."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palabras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "own",
+       "propio"
+      ],
+      [
+       "end",
+       "fin, final"
+      ],
+      [
+       "wash",
+       "lavar"
+      ],
+      [
+       "sell → *sold*",
+       "vender"
+      ],
+      [
+       "food",
+       "comida"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "¿De quién es?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Whose bag is this?",
+       "¿De quién es este bolso?"
+      ],
+      [
+       "Whose are these shoes?",
+       "¿De quién son estos zapatos?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "No confundas: *whose* es «de quién», pero *who's* es la forma corta de *who is* o *who has*. Los dos se pronuncian igual (ju:z)."
+    }
+   ]
+  },
+  {
+   "title": "«Su» en inglés",
+   "b": [
+    {
+     "t": "text",
+     "s": "En español, «su» puede ser de él, de ella, de ellos o de usted. En inglés hay que elegir: *his, her, their, your* … según de quién sea. Con las partes del cuerpo y la ropa normalmente no se omite, aunque en español digamos «me lavo las manos»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He loves his son.",
+       "Él quiere a su hijo."
+      ],
+      [
+       "I am washing my hands.",
+       "Me estoy lavando las manos."
+      ],
+      [
+       "I have my own room.",
+       "Tengo mi propia habitación."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "¿*Paul's* u *of*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Con personas y animales se añade *'s*. Al plural que ya termina en *-s* se le añade solo el apóstrofo: *my brother's car* — de un hermano, *my brothers' car* — de varios hermanos. Pero: *the children's room* — la habitación de los niños."
+    },
+    {
+     "t": "text",
+     "s": "Con cosas y lugares se dice a menudo *of*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We live at the end of the street.",
+       "Vivimos al final de la calle."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuidado: *its* e *it's*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*its*, sin apóstrofo, es «su» (de una cosa o un animal), pero *it's* es la forma corta de *it is* o *it has*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The dog is eating its food.",
+       "El perro se está comiendo su comida."
+      ],
+      [
+       "It's a big dog.",
+       "Es un perro grande."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduce",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Este bolso es mío.",
+       "This bag is mine."
+      ],
+      [
+       "¿De quién es esta llave? (con *whose key*)",
+       "Whose key is this?"
+      ],
+      [
+       "¿Es tuyo este perro?",
+       "Is this dog yours?"
+      ],
+      [
+       "No es el libro de ella, es mío.",
+       "It is not her book; it is mine."
+      ],
+      [
+       "Ellos vendieron su casa.",
+       "They sold their house."
+      ],
+      [
+       "Paul es un amigo mío.",
+       "Paul is a friend of mine."
+      ],
+      [
+       "Ella tiene su propio coche.",
+       "She has her own car."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado después de la lección 21"
+}

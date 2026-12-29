@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Mye, lite, noen, ingen",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Først må man vite om noe kan telles: *one apple, two apples*. Vann og penger telles ikke slik på engelsk, derfor er ordene andre.",
+ "sections": [
+  {
+   "title": "Det som ikke kan telles",
+   "b": [
+    {
+     "t": "text",
+     "s": "Noen ord har ikke flertall på engelsk, og man setter ikke *a* foran dem: *water, bread, money, time*, også *information, advice, news, furniture, homework*. På norsk står flere av dem ofte i flertall: penger, råd, nyheter, møbler, lekser."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "Denne informasjonen er viktig."
+      ],
+      [
+       "The news is good.",
+       "Nyhetene er gode."
+      ],
+      [
+       "I need some advice.",
+       "Jeg trenger råd."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når du bare mener ett, sier du *a piece of advice* — et råd."
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "penger"
+      ],
+      [
+       "advice",
+       "råd (ett eller flere)"
+      ],
+      [
+       "news",
+       "nyhet, nyheter"
+      ],
+      [
+       "furniture",
+       "møbler"
+      ],
+      [
+       "important",
+       "viktig"
+      ],
+      [
+       "need",
+       "å trenge, å måtte"
+      ],
+      [
+       "cost",
+       "å koste"
+      ],
+      [
+       "know → *knew*",
+       "å vite, å kjenne"
+      ],
+      [
+       "buy → *bought*",
+       "å kjøpe"
+      ],
+      [
+       "at the door",
+       "ved døren"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mye og lite",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "hvor mange / hvor mye?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "mange / mye",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "noen få / litt",
+       "a few",
+       "a little"
+      ],
+      [
+       "(for) få / (for) lite",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Hvor mange bøker har du?"
+      ],
+      [
+       "How much does it cost?",
+       "Hvor mye koster det?"
+      ],
+      [
+       "We have a lot of time.",
+       "Vi har mye tid."
+      ],
+      [
+       "I don't have much money.",
+       "Jeg har ikke mye penger."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I vanlige setninger sier man *a lot of* i samtale; *much* og *many* står oftere i spørsmål og nektelser."
+    },
+    {
+     "t": "text",
+     "s": "Den lille *a*-en endrer betydningen, omtrent som forskjellen mellom «litt» og «lite»: Med *a* finnes det noe, uten *a* er det for lite."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "Jeg har litt tid."
+      ],
+      [
+       "I have little time.",
+       "Jeg har lite tid."
+      ],
+      [
+       "A few people came.",
+       "Det kom noen få mennesker."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I samtale sier man «lite» oftere med *very little* eller *not much*: *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "Få mennesker vet det."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Noen, noe, ingen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "noen, noe, et sted"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "noen, noe, noe sted; ingen, ingenting, ingen steder",
+       "i spørsmål og etter *not*"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "ingen, ingenting, ingen steder"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "alle, alt, overalt"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "Det er noen ved døren."
+      ],
+      [
+       "Everybody knows him.",
+       "Alle kjenner ham."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*everybody* er «alle», men verbet er som etter *he*: *everybody knows*. I stedet for *-body* kan man også si *-one*: *someone, everyone*; bare *no one* skrives i to ord."
+    }
+   ]
+  },
+  {
+   "title": "Pass på: én nektelse",
+   "b": [
+    {
+     "t": "text",
+     "s": "Det er nok med én nektelse, som på norsk: enten *not* sammen med *anybody* («ikke noen») eller bare *nobody* («ingen»)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Det er ingen her."
+      ],
+      [
+       "I don't know anybody here.",
+       "Jeg kjenner ikke noen her."
+      ],
+      [
+       "I saw nothing.",
+       "Jeg så ingenting."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hvor mange epler har du?",
+       "How many apples do you have?"
+      ],
+      [
+       "Hvor mye penger har du?",
+       "How much money do you have?"
+      ],
+      [
+       "Jeg kjøpte noen få bøker. (med *few*)",
+       "I bought a few books."
+      ],
+      [
+       "Det er lite vann her. (med *little*)",
+       "There is little water here."
+      ],
+      [
+       "Han sa ikke noe. (med *did not*)",
+       "He did not say anything."
+      ],
+      [
+       "Er det noen hjemme?",
+       "Is anybody at home?"
+      ],
+      [
+       "Alle arbeider. (nå)",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter leksjon 21"
+}

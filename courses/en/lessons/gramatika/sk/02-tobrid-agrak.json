@@ -1,0 +1,358 @@
+{
+ "id": "pagePastMore",
+ "title": "Čo sa práve dialo a ako to bolo kedysi",
+ "subtitle": "I was reading, I used to live, he had gone",
+ "intro": "Na rozprávanie samotné *I went* nestačí. Tu sa naučíš povedať, čo sa práve vtedy dialo, ako to bolo kedysi a čo sa stalo ešte predtým.",
+ "sections": [
+  {
+   "title": "Tri nové tvary",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I was reading*",
+       "(práve vtedy) som čítal",
+       "dej v tej chvíli ešte trval"
+      ],
+      [
+       "*I used to live*",
+       "kedysi som býval",
+       "bolo to tak kedysi, teraz už nie"
+      ],
+      [
+       "*he had gone*",
+       "on (už predtým) odišiel",
+       "stalo sa to ešte pred inou udalosťou"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when he came.",
+       "Čítal som, keď prišiel."
+      ],
+      [
+       "I used to live in London.",
+       "Kedysi som býval v Londýne."
+      ],
+      [
+       "When I came home, he had already gone.",
+       "Keď som prišiel domov, on už bol preč."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "when",
+       "keď"
+      ],
+      [
+       "while",
+       "kým, zatiaľ čo"
+      ],
+      [
+       "before",
+       "predtým"
+      ],
+      [
+       "yesterday evening",
+       "včera večer"
+      ],
+      [
+       "ring → *rang* → *rung*",
+       "zvoniť"
+      ],
+      [
+       "fall → *fell* → *fallen*",
+       "spadnúť, padať"
+      ],
+      [
+       "leave → *left* → *left*",
+       "odísť, odcestovať"
+      ],
+      [
+       "know → *knew* → *known*",
+       "vedieť, poznať"
+      ],
+      [
+       "hungry",
+       "hladný"
+      ],
+      [
+       "tired",
+       "unavený"
+      ],
+      [
+       "sleep → *slept* → *slept*",
+       "spať"
+      ],
+      [
+       "train",
+       "vlak"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I was reading* — dej trval",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vezmi *was* alebo *were* a sloveso s *-ing*. Je to ten istý tvar ako *I am reading*, len v minulosti."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*be*",
+      "*read*",
+      "*play*"
+     ],
+     "rows": [
+      [
+       "I",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "he / she / it",
+       "was",
+       "reading",
+       "playing"
+      ],
+      [
+       "we",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "you",
+       "were",
+       "reading",
+       "playing"
+      ],
+      [
+       "they",
+       "were",
+       "reading",
+       "playing"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What were you doing yesterday evening?",
+       "Čo si robil včera večer?"
+      ],
+      [
+       "It was raining and we were sitting at home.",
+       "Pršalo a my sme sedeli doma."
+      ],
+      [
+       "The children were not sleeping.",
+       "Deti nespali."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V jednej vete sú často dva tvary: *I was reading* ukazuje, čo trvalo, a *he came* to, čo sa medzitým stalo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The phone rang while we were eating.",
+       "Kým sme jedli, zazvonil telefón."
+      ],
+      [
+       "Paul was climbing a tree when he fell.",
+       "Paul liezol na strom, keď spadol."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "S *know, like, want* a s *have* vo význame „mať, vlastniť“ sa tvar s *-ing* zvyčajne nepoužíva:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I knew him well.",
+       "Dobre som ho poznal."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I used to live* — kedysi, teraz už nie",
+   "b": [
+    {
+     "t": "text",
+     "s": "Povedz *used to* (júst tu) a základný tvar. Takto sa hovorí, ako to kedysi bolo alebo čo sa zvyklo diať."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Grandmother used to sing in the evening.",
+       "Stará mama kedysi večer spievala."
+      ],
+      [
+       "There used to be a mill here.",
+       "Kedysi tu bol mlyn."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po *did* sa píše *use to*, bez *-d*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you use to play here?",
+       "Hrával si sa tu kedysi?"
+      ],
+      [
+       "I didn't use to like soup.",
+       "Kedysi mi polievka nechutila."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V prítomnom čase takýto tvar nie je. O tom, čo zvyčajne robíš teraz, povedz *I usually read*."
+    }
+   ]
+  },
+  {
+   "title": "*he had gone* — ešte predtým",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vezmi *had* a tretí tvar; je rovnaký pre všetky osoby. Tento tvar treba, keď rozprávaš o minulosti a chceš ukázať, že sa niečo stalo ešte predtým. Krátko: *I'd, he'd*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The train had already left when we came to the station.",
+       "Keď sme prišli na stanicu, vlak už bol preč."
+      ],
+      [
+       "I was hungry because I had not eaten.",
+       "Bol som hladný, lebo som predtým nejedol."
+      ],
+      [
+       "She had never seen a wolf before.",
+       "Nikdy predtým nevidela vlka."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ak udalosti rozprávaš po poradí, stačí jednoduchý minulý čas:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He opened the door, went in and sat down.",
+       "Otvoril dvere, vošiel dnu a sadol si."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Slovenské „čítal som“ môže znamenať „práve vtedy“ aj „minulý rok, a skončilo sa to“. Po anglicky si treba vybrať:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was reading when you called.",
+       "Čítal som, keď si zavolal."
+      ],
+      [
+       "I read that book last year.",
+       "Minulý rok som čítal tú knihu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Minulý tvar *read* sa píše rovnako ako základný tvar, ale vyslovuje sa (red)."
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Čo si robil, keď som prišiel? (práve vtedy)",
+       "What were you doing when I came?"
+      ],
+      [
+       "Jedli sme, keď prišla Anna. (práve vtedy)",
+       "We were eating when Anna came."
+      ],
+      [
+       "Mary nespala, čítala. (práve vtedy)",
+       "Mary was not sleeping; she was reading."
+      ],
+      [
+       "Kedysi som mal psa. (s *used to*)",
+       "I used to have a dog."
+      ],
+      [
+       "Paul tu kedysi býval. (s *used to*)",
+       "Paul used to live here."
+      ],
+      [
+       "Bol som unavený, lebo som predtým nespal.",
+       "I was tired because I had not slept."
+      ],
+      [
+       "Oni už predtým odišli. (s *go*)",
+       "They had already gone."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po strane „Minulý čas“"
+}

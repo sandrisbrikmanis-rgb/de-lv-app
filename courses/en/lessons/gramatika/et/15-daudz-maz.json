@@ -1,0 +1,291 @@
+{
+ "id": "pageQuantity",
+ "title": "Palju, vähe, keegi, mitte keegi",
+ "subtitle": "much, many, little, few, somebody, nobody",
+ "intro": "Kõigepealt on vaja teada, kas asja saab loendada: *one apple, two apples*. Vett ja raha inglise keeles nii ei loendata, seepärast on sõnad teised.",
+ "sections": [
+  {
+   "title": "Mida ei saa loendada",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mõnel sõnal ei ole inglise keeles mitmust ja nende ette ei panda *a*: *water, bread, money, time*, samuti *information, advice, news, furniture, homework*. Eesti keeles saab mõnda neist loendada: üks uudis, kaks nõuannet."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This information is important.",
+       "See teave on tähtis."
+      ],
+      [
+       "The news is good.",
+       "Uudised on head."
+      ],
+      [
+       "I need some advice.",
+       "Mul on nõu vaja."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kui on vaja üht, ütle *a piece of advice* — üks nõuanne."
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "money",
+       "raha"
+      ],
+      [
+       "advice",
+       "nõu, nõuanne, nõuanded"
+      ],
+      [
+       "news",
+       "uudis, uudised"
+      ],
+      [
+       "furniture",
+       "mööbel"
+      ],
+      [
+       "important",
+       "tähtis"
+      ],
+      [
+       "need",
+       "vajama, vaja olema"
+      ],
+      [
+       "cost",
+       "maksma"
+      ],
+      [
+       "know → *knew*",
+       "teadma, tundma"
+      ],
+      [
+       "buy → *bought*",
+       "ostma"
+      ],
+      [
+       "at the door",
+       "ukse juures, ukse taga"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palju ja vähe",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*apples*",
+      "*water*"
+     ],
+     "rows": [
+      [
+       "mitu? kui palju?",
+       "how many?",
+       "how much?"
+      ],
+      [
+       "palju",
+       "a lot of, many",
+       "a lot of, much"
+      ],
+      [
+       "mõned, natuke",
+       "a few",
+       "a little"
+      ],
+      [
+       "(liiga) vähe",
+       "few",
+       "little"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How many books do you have?",
+       "Mitu raamatut sul on?"
+      ],
+      [
+       "How much does it cost?",
+       "Kui palju see maksab?"
+      ],
+      [
+       "We have a lot of time.",
+       "Meil on palju aega."
+      ],
+      [
+       "I don't have much money.",
+       "Mul ei ole palju raha."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tavalises lauses öeldakse vestluses *a lot of*; *much* ja *many* on sagedamini küsimuses ja eituses."
+    },
+    {
+     "t": "text",
+     "s": "Väike *a* muudab tähendust: sõnaga *a* on midagi olemas, ilma sõnata *a* on seda liiga vähe."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have a little time.",
+       "Mul on natuke aega."
+      ],
+      [
+       "I have little time.",
+       "Mul on vähe aega."
+      ],
+      [
+       "A few people came.",
+       "Tulid mõned inimesed."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vestluses on „vähe” sagedamini *very little* või *not much*: *I have very little time.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Few people know it.",
+       "Seda teavad vähesed."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keegi, miski, mitte keegi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*somebody, something, somewhere*",
+       "keegi, miski, kuskil"
+      ],
+      [
+       "*anybody, anything, anywhere*",
+       "keegi, miski, kuskil (ka koos sõnaga „ei”)",
+       "küsimuses ja sõna *not* järel"
+      ],
+      [
+       "*nobody, nothing, nowhere*",
+       "mitte keegi, mitte miski, mitte kuskil"
+      ],
+      [
+       "*everybody, everything, everywhere*",
+       "kõik (inimesed), kõik (asjad), kõikjal"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Somebody is at the door.",
+       "Keegi on ukse taga."
+      ],
+      [
+       "Everybody knows him.",
+       "Kõik tunnevad teda."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*everybody* on „kõik”, aga tegusõna on nagu sõna *he* järel: *everybody knows*. Osa *-body* asemel sobib ka *-one*: *someone, everyone*; ainult *no one* kirjutatakse lahku."
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu: üks eitus",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eesti keeles on „ei” alati vajalik ja rõhutamiseks võib lisada veel „mitte”: siin ei ole mitte kedagi. Inglise keeles on ainult üks eitus: kas *not* või *nobody*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is nobody here.",
+       "Siin ei ole kedagi."
+      ],
+      [
+       "I don't know anybody here.",
+       "Ma ei tunne siin kedagi."
+      ],
+      [
+       "I saw nothing.",
+       "Ma ei näinud midagi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mitu õuna sul on?",
+       "How many apples do you have?"
+      ],
+      [
+       "Kui palju raha sul on?",
+       "How much money do you have?"
+      ],
+      [
+       "Ma ostsin mõned raamatud. (sõnaga *few*)",
+       "I bought a few books."
+      ],
+      [
+       "Siin on vähe vett. (sõnaga *little*)",
+       "There is little water here."
+      ],
+      [
+       "Ta ei öelnud midagi. (mees; sõnadega *did not*)",
+       "He did not say anything."
+      ],
+      [
+       "Kas keegi on kodus?",
+       "Is anybody at home?"
+      ],
+      [
+       "Kõik töötavad. (praegu)",
+       "Everybody is working."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 21. õppetundi"
+}

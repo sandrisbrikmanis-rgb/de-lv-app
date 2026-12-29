@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "Ar ne? Aš irgi!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "Lietuviškai pakanka „ar ne?“ ir „aš irgi“. Angliškai abiem atvejais pakartojamas pagalbinis žodis iš pirmojo sakinio.",
+ "sections": [
+  {
+   "title": "Kurį žodį reikia pakartoti?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "tą patį žodį"
+      ],
+      [
+       "*have* su trečiąja forma: *you have eaten*",
+       "*have* arba *has*"
+      ],
+      [
+       "paprastasis esamasis laikas: *you live, you have a car*",
+       "*do* arba *does*"
+      ],
+      [
+       "paprastasis būtasis laikas: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Šiandien šalta, ar ne?"
+      ],
+      [
+       "You live here, don't you?",
+       "Tu gyveni čia, ar ne?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "Paulas išėjo namo, ar ne?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "pavargęs"
+      ],
+      [
+       "hungry",
+       "alkanas"
+      ],
+      [
+       "tomorrow",
+       "rytoj"
+      ],
+      [
+       "know",
+       "žinoti"
+      ],
+      [
+       "think",
+       "galvoti, manyti"
+      ],
+      [
+       "hope",
+       "tikėtis"
+      ],
+      [
+       "swim",
+       "plaukti, maudytis"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ar ne?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei sakinys be neiginio, gale yra neiginys. Jei sakinyje yra neiginys, gale jo nėra."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Ji moka plaukti, ar ne?"
+      ],
+      [
+       "You aren't sick, are you?",
+       "Tu nesergi, ar ne?"
+      ],
+      [
+       "They haven't come, have they?",
+       "Jie neatėjo, ar ne?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Gale visada yra įvardis (*he, she, it* …), o ne vardas *Paul*. Po *I am* sakoma *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Jei balsas gale krinta, tu tik lauki pritarimo; jei kyla, tu iš tikrųjų klausi."
+    }
+   ]
+  },
+  {
+   "title": "Aš irgi, aš irgi ne",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Aš irgi.",
+       "atsakymas į sakinį be neiginio"
+      ],
+      [
+       "*Neither … I.*",
+       "Aš irgi ne.",
+       "atsakymas į neiginį"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Aš pavargęs. – Aš irgi."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Man patinka arbata. – Man irgi."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "Man nepatinka sriuba. – Man irgi ne."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "Mary išėjo namo, ir Paulas taip pat."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Paprasčiau pokalbyje galima sakyti *Me too* (aš irgi) ir *Me neither* (aš irgi ne)."
+    }
+   ]
+  },
+  {
+   "title": "Trumpi atsakymai",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "Ar tu pavalgei? – Taip."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "Ar jis ateis? – Ne."
+      ],
+      [
+       "Is he sick? – I think so.",
+       "Ar jis serga? – Manau, kad taip."
+      ],
+      [
+       "Is he sick? – I don't think so.",
+       "Ar jis serga? – Manau, kad ne."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "Ar lyja? – Tikiuosi, kad ne."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Tu pavargęs, ar ne?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Ji čia dirba, ar ne?",
+       "She works here, doesn't she?"
+      ],
+      [
+       "Jie atėjo, ar ne?",
+       "They came, didn't they?"
+      ],
+      [
+       "Tu negali ateiti, ar ne?",
+       "You can't come, can you?"
+      ],
+      [
+       "Aš alkanas. – Aš irgi. (su *so*)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "Aš nežinau. – Aš irgi ne. (su *neither*)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "Ar jis ateis? – Manau, kad taip.",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po puslapių „Būtasis laikas“ ir „Būsimasis laikas“"
+}

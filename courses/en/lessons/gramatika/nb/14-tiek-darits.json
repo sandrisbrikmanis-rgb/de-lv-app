@@ -1,0 +1,258 @@
+{
+ "id": "pagePassive",
+ "title": "Hva som er bygd, og hva som blir gjort",
+ "subtitle": "it is made, it was built, I was told",
+ "intro": "Noen ganger er det ikke viktig eller ikke kjent hvem som gjør noe: Huset ble bygd, døren må lukkes. Da må man på engelsk ha *be* og den tredje formen.",
+ "sections": [
+  {
+   "title": "Slik lager man det",
+   "b": [
+    {
+     "t": "text",
+     "s": "*be* viser tiden, men den tredje formen endres ikke."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is made*",
+       "lages, blir laget",
+       "vanligvis"
+      ],
+      [
+       "*is being repaired*",
+       "blir reparert, er under reparasjon",
+       "akkurat nå"
+      ],
+      [
+       "*was built*",
+       "ble bygd",
+       "i fortid"
+      ],
+      [
+       "*has been sold*",
+       "er solgt, har blitt solgt",
+       "det er allerede gjort"
+      ],
+      [
+       "*will be opened*",
+       "skal åpnes, kommer til å bli åpnet",
+       "i framtid"
+      ],
+      [
+       "*must be closed*",
+       "må lukkes",
+       "det er nødvendig"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paper is made from wood.",
+       "Papir lages av tre."
+      ],
+      [
+       "This house was built in 1920.",
+       "Dette huset ble bygd i 1920."
+      ],
+      [
+       "The car has been sold.",
+       "Bilen er solgt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "build → *built* → *built*",
+       "å bygge"
+      ],
+      [
+       "sell → *sold* → *sold*",
+       "å selge"
+      ],
+      [
+       "make → *made* → *made*",
+       "å lage"
+      ],
+      [
+       "tell → *told* → *told*",
+       "å si, å fortelle"
+      ],
+      [
+       "steal → *stole* → *stolen*",
+       "å stjele"
+      ],
+      [
+       "repair",
+       "å reparere"
+      ],
+      [
+       "wait",
+       "å vente"
+      ],
+      [
+       "phone",
+       "telefon"
+      ],
+      [
+       "hair",
+       "hår"
+      ],
+      [
+       "English",
+       "engelsk; på engelsk"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Noen flere tider",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The bridge is being repaired.",
+       "Broen blir reparert nå."
+      ],
+      [
+       "A new school will be opened here.",
+       "Her skal det åpnes en ny skole."
+      ],
+      [
+       "The door must be closed.",
+       "Døren må lukkes."
+      ],
+      [
+       "When was this bridge built?",
+       "Når ble denne broen bygd?"
+      ],
+      [
+       "English is not spoken here.",
+       "Her snakkes det ikke engelsk."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når man likevel sier hvem som gjorde det, bruker man *by*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The book was written by a teacher.",
+       "Boken ble skrevet av en lærer."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jeg fikk beskjed, jeg fikk noe",
+   "b": [
+    {
+     "t": "text",
+     "s": "På norsk sier man gjerne «jeg fikk beskjed om» eller «vi fikk» når det ikke er sagt hvem som sa eller ga noe. På engelsk begynner man med personen og bruker *be* og den tredje formen:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was told to wait.",
+       "Jeg fikk beskjed om å vente."
+      ],
+      [
+       "We were given two keys.",
+       "Vi fikk to nøkler. (noen ga oss dem)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når noe er stjålet, begynner man setningen med tingen:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "His phone was stolen.",
+       "Telefonen hans ble stjålet."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Noen andre gjorde det for meg",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når en fagperson gjør en jobb for deg, sier du *have* + ting + den tredje formen, omtrent som norsk «å få håret klippet»:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had my hair cut.",
+       "Jeg fikk klippet håret. (jeg var hos frisøren)"
+      ],
+      [
+       "We are having the roof repaired.",
+       "Vi holder på å få taket reparert. (en håndverker gjør det)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Norsk «jeg klippet meg» sier man også når man har vært hos frisøren. *I cut my hair* betyr vanligvis at du klippet håret selv."
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Huset er solgt. (med *have*)",
+       "The house has been sold."
+      ],
+      [
+       "Denne boken ble skrevet i London.",
+       "This book was written in London."
+      ],
+      [
+       "Når ble dette huset bygd?",
+       "When was this house built?"
+      ],
+      [
+       "Her snakkes det engelsk.",
+       "English is spoken here."
+      ],
+      [
+       "Jeg fikk beskjed om å komme.",
+       "I was told to come."
+      ],
+      [
+       "Brevet ble skrevet av Anna.",
+       "The letter was written by Anna."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter siden «Fortid»"
+}

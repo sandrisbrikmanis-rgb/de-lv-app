@@ -1,0 +1,285 @@
+{
+ "id": "pageArticles2",
+ "title": "Névelő: a nehezebb esetek",
+ "subtitle": "go to school, play the piano, in Latvia",
+ "intro": "Az alapokat a „Névelők” oldalról már ismered. Itt olyan eseteket találsz, amelyekben könnyű hibázni.",
+ "sections": [
+  {
+   "title": "Egy, ez vagy általában?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Első említéskor *a* áll, utána *the*, mert akkor már világos, melyikről van szó:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "There is a dog in the garden. The dog is black.",
+       "A kertben van egy kutya. A kutya fekete."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ha általában mindegyikről beszélünk, többes szám áll névelő nélkül, pedig a magyarban ilyenkor is van névelő:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I like dogs.",
+       "Szeretem a kutyákat. (mindet, általában)"
+      ],
+      [
+       "I like the dogs in this picture.",
+       "Tetszenek a kutyák ezen a képen. (éppen ezek)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ugyanez a helyzet a többes szám nélküli szavakkal: *I like music. I like the music in this movie.*"
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hospital",
+       "kórház"
+      ],
+      [
+       "piano",
+       "zongora"
+      ],
+      [
+       "movie",
+       "film"
+      ],
+      [
+       "same",
+       "ugyanaz"
+      ],
+      [
+       "sea",
+       "tenger"
+      ],
+      [
+       "the USA",
+       "az USA"
+      ],
+      [
+       "bus",
+       "busz"
+      ],
+      [
+       "soccer",
+       "futball"
+      ],
+      [
+       "I am from",
+       "(valahonnan) származom"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Iskola, munka, ágy",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ezekben a kifejezésekben nincs névelő:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*go to school, be at school*",
+       "iskolába menni, iskolában lenni"
+      ],
+      [
+       "*go to work, be at work*",
+       "munkába menni, munkában lenni"
+      ],
+      [
+       "*go to bed, be in bed*",
+       "lefeküdni aludni, ágyban lenni"
+      ],
+      [
+       "*at home, by bus, by car*",
+       "otthon, busszal, autóval"
+      ],
+      [
+       "*have breakfast, at night*",
+       "reggelizni, éjjel"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The children are at school.",
+       "A gyermekek iskolában vannak. (tanulnak)"
+      ],
+      [
+       "I am waiting in front of the school.",
+       "Az iskola előtt várok. (az épületről van szó)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A brit angolban a beteg *in hospital* van, Amerikában *in the hospital*."
+    }
+   ]
+  },
+  {
+   "title": "*the* névelővel",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*play the piano*",
+       "zongorázni",
+       "de: *play soccer*"
+      ],
+      [
+       "*the sun, the moon*",
+       "a nap, a hold",
+       "mindegyikből csak egy van"
+      ],
+      [
+       "*the first, the best, the same*",
+       "az első, a legjobb, ugyanaz"
+      ],
+      [
+       "*in the morning, in the evening*",
+       "reggel, este",
+       "de: *at night*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mary plays the piano very well.",
+       "Mary nagyon jól zongorázik."
+      ],
+      [
+       "We go to the same school.",
+       "Ugyanabba az iskolába járunk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Országok, folyók, hegyek",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "névelő nélkül",
+       "*Latvia, London, Lake Geneva, Mount Everest*",
+       "országok, városok, tavak, egyes hegyek"
+      ],
+      [
+       "*the* névelővel",
+       "*the USA, the UK, the Netherlands*",
+       "országok, amelyek nevében „államok”, „királyság” vagy többes szám van"
+      ],
+      [
+       "*the* névelővel",
+       "*the Thames, the Baltic Sea, the Alps*",
+       "folyók, tengerek, hegységek"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She works in the USA.",
+       "Az USA-ban dolgozik."
+      ],
+      [
+       "The Thames is a long river.",
+       "A Temze hosszú folyó."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Felkiáltások",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *what* vagy a *such* után egyetlen megszámlálható főnév elé *a* vagy *an* kell:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What a beautiful day!",
+       "Milyen szép nap!"
+      ],
+      [
+       "It was such a long movie!",
+       "Olyan hosszú film volt!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "A gyermekek szeretik a macskákat. (általában)",
+       "Children like cats."
+      ],
+      [
+       "A kutya a kertben van. (a mi kutyánk)",
+       "The dog is in the garden."
+      ],
+      [
+       "Anna iskolában van. (tanul)",
+       "Anna is at school."
+      ],
+      [
+       "Zongorázik. (férfi; tud zongorázni)",
+       "He plays the piano."
+      ],
+      [
+       "Lettországból származom.",
+       "I am from Latvia."
+      ],
+      [
+       "Ugyanabban a házban lakunk.",
+       "We live in the same house."
+      ],
+      [
+       "Milyen nagy kutya!",
+       "What a big dog!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 21. lecke után ajánlott"
+}

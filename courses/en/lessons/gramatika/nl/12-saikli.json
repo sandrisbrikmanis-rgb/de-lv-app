@@ -1,0 +1,267 @@
+{
+ "id": "pageConnectors",
+ "title": "Voegwoorden",
+ "subtitle": "so, although, while, until, so that",
+ "intro": "*and, or, but* en *because* ken je al. Hier staan nog een paar woorden waarmee je zinnen verbindt.",
+ "sections": [
+  {
+   "title": "Waarom en ondanks wat",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*so*",
+       "dus, daarom"
+      ],
+      [
+       "*because of* + zelfstandig naamwoord",
+       "vanwege, door"
+      ],
+      [
+       "*although*",
+       "hoewel, ook al"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It was raining, so we stayed at home.",
+       "Het regende, dus we bleven thuis."
+      ],
+      [
+       "We stayed at home because of the rain.",
+       "We bleven thuis vanwege de regen."
+      ],
+      [
+       "Although it was raining, we went out.",
+       "Hoewel het regende, gingen we naar buiten."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "stay",
+       "blijven"
+      ],
+      [
+       "wait",
+       "wachten"
+      ],
+      [
+       "buy",
+       "kopen"
+      ],
+      [
+       "wash",
+       "wassen"
+      ],
+      [
+       "understand",
+       "begrijpen, verstaan"
+      ],
+      [
+       "tired",
+       "moe"
+      ],
+      [
+       "sleep",
+       "slapen"
+      ],
+      [
+       "tomorrow",
+       "morgen"
+      ],
+      [
+       "coffee",
+       "koffie"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wanneer?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*while*",
+       "terwijl",
+       "in diezelfde tijd"
+      ],
+      [
+       "*until*",
+       "tot, totdat",
+       "tot dat moment"
+      ],
+      [
+       "*as soon as*",
+       "zodra"
+      ],
+      [
+       "*before*",
+       "voordat"
+      ],
+      [
+       "*after*",
+       "nadat"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Haal *while* en *until* niet door elkaar. Bij de eerste gebeuren twee dingen tegelijk, bij de tweede duurt iets tot een bepaald moment:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Wait here while I buy the bread!",
+       "Wacht hier terwijl ik het brood koop!"
+      ],
+      [
+       "Wait here until I come back!",
+       "Wacht hier tot ik terugkom!"
+      ],
+      [
+       "Call me as soon as you get home!",
+       "Bel me zodra je thuis bent!"
+      ],
+      [
+       "Wash your hands before you eat!",
+       "Was je handen voordat je eet!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na deze woorden gebruik je voor de toekomst de tegenwoordige tijd, zonder *will*."
+    }
+   ]
+  },
+  {
+   "title": "Zodat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Doet iemand anders iets, dan zeg je *so that*; erna staat vaak *can* of *could*. Is het onderwerp hetzelfde, dan is *to* vaak genoeg: *I came to help you.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Speak slowly so that I can understand you!",
+       "Spreek langzaam, zodat ik je kan verstaan!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Zowel … als, óf … óf, noch … noch",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*both … and*",
+       "zowel … als"
+      ],
+      [
+       "*either … or*",
+       "óf … óf"
+      ],
+      [
+       "*neither … nor*",
+       "noch … noch"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Both Paul and Mary are coming.",
+       "Zowel Paul als Mary komt."
+      ],
+      [
+       "You can have either tea or coffee.",
+       "Je kunt óf thee óf koffie krijgen."
+      ],
+      [
+       "Neither Paul nor Mary came.",
+       "Noch Paul noch Mary kwam."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Met *neither … nor* is de ontkenning al uitgedrukt, daarom heb je *not* niet meer nodig."
+    }
+   ]
+  },
+  {
+   "title": "Pas op",
+   "b": [
+    {
+     "t": "text",
+     "s": "In het Engels gebruik je *although* en *but* niet samen in één zin. Ook *because* en *so* gebruik je niet samen. Eén van de twee is genoeg."
+    },
+    {
+     "t": "text",
+     "s": "Begint de zin met *although, when, while* of *because*, dan scheid je de delen met een komma. Staat dat woord in het midden, dan zet je meestal geen komma."
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ik kwam niet, omdat ik ziek was.",
+       "I did not come because I was ill."
+      ],
+      [
+       "Hij was ziek, dus hij kwam niet.",
+       "He was ill, so he did not come."
+      ],
+      [
+       "Hoewel ze moe was, werkte ze.",
+       "Although she was tired, she worked."
+      ],
+      [
+       "Terwijl ik las, sliepen de kinderen. (in beide delen *-ing*)",
+       "While I was reading, the children were sleeping."
+      ],
+      [
+       "Wacht tot ik kom!",
+       "Wait until I come!"
+      ],
+      [
+       "Doe de deur dicht voordat je naar buiten gaat!",
+       "Close the door before you go out!"
+      ],
+      [
+       "Kom óf vandaag óf morgen!",
+       "Come either today or tomorrow!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na de pagina ‘Wat er toen gebeurde en hoe het vroeger was’"
+}

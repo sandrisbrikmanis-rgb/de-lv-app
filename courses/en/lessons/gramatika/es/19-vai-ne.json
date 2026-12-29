@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "¿Verdad? ¡Yo también!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "En español basta con «¿verdad?» y «yo también». En inglés, en los dos casos se repite la palabra auxiliar de la primera oración.",
+ "sections": [
+  {
+   "title": "¿Qué palabra hay que repetir?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "la misma palabra"
+      ],
+      [
+       "*have* con participio: *you have eaten*",
+       "*have* o *has*"
+      ],
+      [
+       "presente simple: *you live, you have a car*",
+       "*do* o *does*"
+      ],
+      [
+       "pasado simple: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Hoy hace frío, ¿verdad?"
+      ],
+      [
+       "You live here, don't you?",
+       "Vives aquí, ¿verdad?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "Paul se fue a casa, ¿verdad?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palabras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "cansado"
+      ],
+      [
+       "hungry",
+       "hambriento, con hambre"
+      ],
+      [
+       "tomorrow",
+       "mañana"
+      ],
+      [
+       "know",
+       "saber"
+      ],
+      [
+       "think",
+       "pensar, creer"
+      ],
+      [
+       "hope",
+       "esperar (tener esperanza)"
+      ],
+      [
+       "swim",
+       "nadar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "¿Verdad?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Si la oración no lleva negación, al final hay una negación. Si la oración lleva negación, al final no la hay."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Ella sabe nadar, ¿verdad?"
+      ],
+      [
+       "You aren't ill, are you?",
+       "No estás enfermo, ¿verdad?"
+      ],
+      [
+       "They haven't come, have they?",
+       "Ellos no han venido, ¿verdad?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Al final va siempre un pronombre (*he, she, it* …), y no el nombre *Paul*. Con *I am* se dice *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Si la voz baja al final, solo esperas que te den la razón; si sube, preguntas de verdad."
+    }
+   ]
+  },
+  {
+   "title": "Yo también, yo tampoco",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Yo también.",
+       "respuesta a una oración sin negación"
+      ],
+      [
+       "*Neither … I.*",
+       "Yo tampoco.",
+       "respuesta a una negación"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Estoy cansado. – Yo también."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Me gusta el té. – A mí también."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "No me gusta la sopa. – A mí tampoco."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "Mary se fue a casa, y Paul también."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Al hablar también se puede decir, de forma más sencilla, *Me too* (yo también) y *Me neither* (yo tampoco)."
+    }
+   ]
+  },
+  {
+   "title": "Respuestas cortas",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "¿Has comido? – Sí."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "¿Vendrá él? – No."
+      ],
+      [
+       "Is he ill? – I think so.",
+       "¿Está enfermo él? – Creo que sí."
+      ],
+      [
+       "Is he ill? – I don't think so.",
+       "¿Está enfermo él? – Creo que no."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "¿Está lloviendo? – Espero que no."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduce",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Estás cansado, ¿verdad?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Ella trabaja aquí, ¿verdad?",
+       "She works here, doesn't she?"
+      ],
+      [
+       "Ellos vinieron, ¿verdad?",
+       "They came, didn't they?"
+      ],
+      [
+       "No puedes venir, ¿verdad?",
+       "You can't come, can you?"
+      ],
+      [
+       "Tengo hambre. – Yo también. (con *so*)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "No lo sé. – Yo tampoco. (con *neither*)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "¿Vendrá él? – Creo que sí.",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado después de las páginas «El pasado» y «El futuro»"
+}

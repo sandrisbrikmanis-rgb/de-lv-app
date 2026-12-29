@@ -1,0 +1,281 @@
+{
+ "id": "pageIf",
+ "title": "Jei",
+ "subtitle": "if it rains, if I had time, if I had known",
+ "intro": "Su *if* pasakoma sąlyga. Forma priklauso nuo to, ar tai gali įvykti, ar dabar taip nėra, ar tada taip nebuvo.",
+ "sections": [
+  {
+   "title": "Trys tipai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*If it rains, I will stay.*",
+       "Jei lis, aš liksiu.",
+       "tai tikrai gali įvykti"
+      ],
+      [
+       "*If I had time, I would come.*",
+       "Jei turėčiau laiko, ateičiau.",
+       "dabar taip nėra"
+      ],
+      [
+       "*If I had known, I would have come.*",
+       "Jei būčiau žinojęs, būčiau atėjęs.",
+       "tada taip nebuvo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dalis su *if* gali būti sakinio pradžioje arba gale. Kablelis rašomas tik tada, kai *if* yra pradžioje."
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "if",
+       "jei"
+      ],
+      [
+       "unless",
+       "jei ne, nebent"
+      ],
+      [
+       "hurry",
+       "paskubėti"
+      ],
+      [
+       "catch the bus",
+       "suspėti į autobusą"
+      ],
+      [
+       "late",
+       "vėlus, vėlai; *be late* — vėluoti"
+      ],
+      [
+       "key",
+       "raktas"
+      ],
+      [
+       "find",
+       "rasti"
+      ],
+      [
+       "win → *won* → *won*",
+       "laimėti"
+      ],
+      [
+       "know → *knew* → *known*",
+       "žinoti"
+      ],
+      [
+       "tell → *told* → *told*",
+       "pasakyti, papasakoti"
+      ],
+      [
+       "tired",
+       "pavargęs"
+      ],
+      [
+       "sleep",
+       "miegoti"
+      ],
+      [
+       "happy",
+       "laimingas, patenkintas"
+      ],
+      [
+       "drive",
+       "vairuoti, važiuoti (automobiliu)"
+      ],
+      [
+       "wait",
+       "laukti"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tai gali įvykti",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dalyje su *if* yra esamasis laikas, kitoje — *will*, *can* arba liepimas. Lietuviškai abiejose dalyse dažnai yra būsimasis laikas."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you hurry, you will catch the bus.",
+       "Jei paskubėsi, suspėsi į autobusą."
+      ],
+      [
+       "I will call you if I find the key.",
+       "Aš tau paskambinsiu, jei rasiu raktą."
+      ],
+      [
+       "If you are tired, go to bed!",
+       "Jei esi pavargęs, eik miegoti!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*unless* jau reiškia „jei ne“, todėl *not* nebereikia:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We will be late unless we hurry.",
+       "Mes pavėluosime, jei nepaskubėsime."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jei būtų…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kalbama apie dabartį arba ateitį, bet dalyje su *if* yra būtojo laiko forma. Kitoje dalyje yra *would* ir pagrindinė forma."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I had a car, I would drive to work.",
+       "Jei turėčiau automobilį, važiuočiau juo į darbą."
+      ],
+      [
+       "If I knew, I would tell you.",
+       "Jei žinočiau, tau pasakyčiau."
+      ],
+      [
+       "What would you do if you won?",
+       "Ką tu darytum, jei laimėtum?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Su *be* čia visiems asmenims tinka *were*: *if I were, if he were*. Pokalbyje išgirsi ir *if I was*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I were you, I would wait.",
+       "Tavo vietoje aš palaukčiau."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jei būtų buvę…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tai jau praėjo, ir nieko nebegalima pakeisti. Dalyje su *if* yra *had* ir trečioji forma, kitoje — *would have* ir trečioji forma."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you had asked me, I would have helped you.",
+       "Jei būtum manęs paprašęs, būčiau tau padėjęs."
+      ],
+      [
+       "We would have come if it had not rained.",
+       "Mes būtume atėję, jei nebūtų liję."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "O kad…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Su *I wish* pasakoma „o kad būtų kitaip“. Kai kalbama apie dabartį, po jo eina būtojo laiko forma, kai apie tai, kas jau buvo, — *had* ir trečioji forma:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I wish I had a brother.",
+       "O kad aš turėčiau brolį!"
+      ],
+      [
+       "I wish I had stayed at home.",
+       "O kad būčiau likęs namie!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lietuviškai abiejose dalyse yra tariamoji nuosaka: jei žinočiau, pasakyčiau. Angliškai *would* yra tik vienoje dalyje, ir tai ne dalis su *if*."
+    },
+    {
+     "t": "text",
+     "s": "*if* yra „jei“, *when* yra „kai“: *when he comes* — jis tikrai ateis, *if he comes* — galbūt."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jei ji ateis, aš būsiu laimingas.",
+       "If she comes, I will be happy."
+      ],
+      [
+       "Jei tu pavargęs, miegok!",
+       "If you are tired, sleep!"
+      ],
+      [
+       "Jei turėčiau laiko, skaityčiau.",
+       "If I had time, I would read."
+      ],
+      [
+       "Ką tu pasakytum?",
+       "What would you say?"
+      ],
+      [
+       "Tavo vietoje aš neičiau.",
+       "If I were you, I would not go."
+      ],
+      [
+       "Jei būčiau žinojęs, būčiau atėjęs.",
+       "If I had known, I would have come."
+      ],
+      [
+       "O kad aš turėčiau šunį!",
+       "I wish I had a dog."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po puslapių „Būtasis laikas“ ir „Aš galėčiau, aš norėčiau“"
+}

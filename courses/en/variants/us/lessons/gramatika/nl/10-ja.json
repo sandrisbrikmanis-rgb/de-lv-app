@@ -1,0 +1,281 @@
+{
+ "id": "pageIf",
+ "title": "Als",
+ "subtitle": "if it rains, if I had time, if I had known",
+ "intro": "Met *if* noem je een voorwaarde. De vorm hangt ervan af: kan het gebeuren, is het nu niet zo, of was het toen niet zo?",
+ "sections": [
+  {
+   "title": "Drie soorten",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*If it rains, I will stay.*",
+       "Als het regent, blijf ik.",
+       "dat kan echt gebeuren"
+      ],
+      [
+       "*If I had time, I would come.*",
+       "Als ik tijd had, zou ik komen.",
+       "nu is het niet zo"
+      ],
+      [
+       "*If I had known, I would have come.*",
+       "Als ik het had geweten, zou ik gekomen zijn.",
+       "toen was het niet zo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Het deel met *if* kan vooraan of achteraan in de zin staan. Een komma zet je alleen als *if* vooraan staat. Na die komma komt in het Engels eerst het onderwerp en dan pas het werkwoord."
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "if",
+       "als"
+      ],
+      [
+       "unless",
+       "tenzij"
+      ],
+      [
+       "hurry",
+       "opschieten, zich haasten"
+      ],
+      [
+       "catch the bus",
+       "de bus halen"
+      ],
+      [
+       "late",
+       "laat; *be late* — te laat komen"
+      ],
+      [
+       "key",
+       "sleutel"
+      ],
+      [
+       "find",
+       "vinden"
+      ],
+      [
+       "win → *won* → *won*",
+       "winnen"
+      ],
+      [
+       "know → *knew* → *known*",
+       "weten"
+      ],
+      [
+       "tell → *told* → *told*",
+       "vertellen, zeggen"
+      ],
+      [
+       "tired",
+       "moe"
+      ],
+      [
+       "sleep",
+       "slapen"
+      ],
+      [
+       "happy",
+       "blij, gelukkig"
+      ],
+      [
+       "drive",
+       "rijden (met de auto)"
+      ],
+      [
+       "wait",
+       "wachten"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Het kan gebeuren",
+   "b": [
+    {
+     "t": "text",
+     "s": "In het deel met *if* staat de tegenwoordige tijd, in het andere deel *will*, *can* of de gebiedende wijs. In het Nederlands staat in beide delen vaak de tegenwoordige tijd."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you hurry, you will catch the bus.",
+       "Als je opschiet, haal je de bus."
+      ],
+      [
+       "I will call you if I find the key.",
+       "Ik bel je als ik de sleutel vind."
+      ],
+      [
+       "If you are tired, go to bed!",
+       "Als je moe bent, ga dan naar bed!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*unless* is ‘tenzij’ en betekent al ‘als niet’, daarom heb je *not* niet meer nodig:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We will be late unless we hurry.",
+       "We komen te laat, tenzij we opschieten."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Als het zo was …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Het gaat over nu of over de toekomst, maar in het deel met *if* staat de verleden tijd, net als in ‘als ik tijd had’. In het andere deel staat *would* en de basisvorm."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I had a car, I would drive to work.",
+       "Als ik een auto had, zou ik ermee naar mijn werk rijden."
+      ],
+      [
+       "If I knew, I would tell you.",
+       "Als ik het wist, zou ik het je vertellen."
+      ],
+      [
+       "What would you do if you won?",
+       "Wat zou je doen als je won?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bij *be* gebruik je hier voor alle personen *were*: *if I were, if he were*. In een gesprek hoor je ook *if I was*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If I were you, I would wait.",
+       "Als ik jou was, zou ik wachten."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Als het zo was geweest …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Het is al voorbij en er is niets meer aan te veranderen. In het deel met *if* staat *had* en het voltooid deelwoord, in het andere deel *would have* en het voltooid deelwoord."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "If you had asked me, I would have helped you.",
+       "Als je het me had gevraagd, zou ik je geholpen hebben."
+      ],
+      [
+       "We would have come if it had not rained.",
+       "We zouden gekomen zijn als het niet had geregend."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Had ik maar …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Met *I wish* zeg je dat je iets graag anders zou willen: ‘had ik maar’, ‘was het maar zo’. Gaat het over nu, dan komt erna de verleden tijd; gaat het over wat al gebeurd is, dan *had* en het voltooid deelwoord:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I wish I had a brother.",
+       "Had ik maar een broer!"
+      ],
+      [
+       "I wish I had stayed at home.",
+       "Was ik maar thuisgebleven!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas op",
+   "b": [
+    {
+     "t": "text",
+     "s": "In het Nederlands kan ‘zou’ of ‘had’ in beide delen staan: ‘als ik het zou weten, zou ik het zeggen’. In het Engels staat *would* maar in één deel, en dat is niet het deel met *if*."
+    },
+    {
+     "t": "text",
+     "s": "‘Als’ is in het Engels soms *if* en soms *when*: *when he comes* — hij komt zeker, *if he comes* — misschien komt hij."
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Als ze komt, zal ik blij zijn. (misschien komt ze)",
+       "If she comes, I will be happy."
+      ],
+      [
+       "Als je moe bent, slaap dan!",
+       "If you are tired, sleep!"
+      ],
+      [
+       "Als ik tijd had, zou ik lezen.",
+       "If I had time, I would read."
+      ],
+      [
+       "Wat zou je zeggen?",
+       "What would you say?"
+      ],
+      [
+       "Als ik jou was, zou ik niet gaan.",
+       "If I were you, I would not go."
+      ],
+      [
+       "Als ik het had geweten, zou ik gekomen zijn.",
+       "If I had known, I would have come."
+      ],
+      [
+       "Had ik maar een hond! (met *wish*)",
+       "I wish I had a dog."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na de pagina’s ‘De verleden tijd’ en ‘Ik zou kunnen, ik zou graag willen’"
+}

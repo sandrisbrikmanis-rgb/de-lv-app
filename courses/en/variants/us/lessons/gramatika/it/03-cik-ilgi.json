@@ -1,0 +1,241 @@
+{
+ "id": "pageHowLong",
+ "title": "Da quanto tempo?",
+ "subtitle": "I have lived here for ten years, since May",
+ "intro": "In italiano si usa il presente: «vivo qui da dieci anni». In inglese qui ci vuole *have*, perché si parla del tempo che va dal passato fino a questo momento.",
+ "sections": [
+  {
+   "title": "Dal passato fino ad adesso",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se una cosa è cominciata in passato e continua ancora, di’ *have* o *has* e il participio passato."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We have lived in this house for five years.",
+       "Viviamo in questa casa da cinque anni."
+      ],
+      [
+       "I have known Paul since January.",
+       "Conosco Paul da gennaio."
+      ],
+      [
+       "She has been sick since Monday.",
+       "È malata da lunedì."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In questo senso non si può dire *I live here for five years*."
+    }
+   ]
+  },
+  {
+   "title": "Vocaboli",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "how long",
+       "da quanto tempo"
+      ],
+      [
+       "for",
+       "da (per tutto questo tempo)"
+      ],
+      [
+       "since",
+       "da (a partire da un certo momento)"
+      ],
+      [
+       "week",
+       "settimana"
+      ],
+      [
+       "May",
+       "maggio"
+      ],
+      [
+       "wait",
+       "aspettare"
+      ],
+      [
+       "know → *knew* → *known*",
+       "sapere, conoscere"
+      ],
+      [
+       "all day",
+       "tutto il giorno"
+      ],
+      [
+       "hour",
+       "ora"
+      ],
+      [
+       "store",
+       "negozio"
+      ],
+      [
+       "learn English",
+       "imparare l’inglese"
+      ],
+      [
+       "for a long time",
+       "da molto tempo, per molto tempo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*for* o *since*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*for* + quanto tempo",
+       "*for two hours* — da due ore",
+       "ore, giorni, anni"
+      ],
+      [
+       "*since* + da quale momento",
+       "*since Monday* — da lunedì",
+       "giorno, mese, anno, avvenimento"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store has been closed for a week.",
+       "Il negozio è chiuso da una settimana."
+      ],
+      [
+       "I have had this bag since last year.",
+       "Ho questa borsa dall’anno scorso."
+      ],
+      [
+       "He has liked music since he was a child.",
+       "Gli piace la musica da quando era bambino."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have been working* — un’azione che continua",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se vuoi sottolineare che l’azione continua per tutto il tempo o è appena finita, di’ *have been* o *has been* e il verbo con *-ing*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "How long have you been waiting?",
+       "Da quanto tempo stai aspettando?"
+      ],
+      [
+       "It has been raining all day.",
+       "È tutto il giorno che piove."
+      ],
+      [
+       "We have been learning English since January.",
+       "Impariamo l’inglese da gennaio."
+      ],
+      [
+       "Your hands are dirty. Have you been digging?",
+       "Hai le mani sporche. Hai scavato?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Con *be, know, like* e con *have* nel senso di «avere, possedere» questa forma di solito non si usa: *I have known him for years.* Con *live* e *work* vanno bene tutte e due le forme."
+    }
+   ]
+  },
+  {
+   "title": "Continua ancora?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*for* si usa anche con il passato semplice. In questo caso è tutto finito, e in italiano si dice «per», non «da»:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lived in London for two years.",
+       "Ho vissuto a Londra per due anni. (adesso non più)"
+      ],
+      [
+       "I have lived in London for two years.",
+       "Vivo a Londra da due anni. (ancora adesso)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*today* e *this week* non sono ancora finiti, perciò con queste parole si usa spesso *have*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have written three letters today.",
+       "Oggi ho scritto tre lettere."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduci",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Da quanto tempo vivi qui? (senza *-ing*)",
+       "How long have you lived here?"
+      ],
+      [
+       "Paul è malato da martedì.",
+       "Paul has been sick since Tuesday."
+      ],
+      [
+       "Lo conosco da cinque anni. (un uomo)",
+       "I have known him for five years."
+      ],
+      [
+       "Aspetto da due ore. (con *-ing*)",
+       "I have been waiting for two hours."
+      ],
+      [
+       "Piove da tre ore.",
+       "It has been raining for three hours."
+      ],
+      [
+       "Abbiamo questo cane da maggio.",
+       "We have had this dog since May."
+      ],
+      [
+       "Lei ha lavorato a Londra per due anni. (adesso non più)",
+       "She worked in London for two years."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Consigliata dopo la pagina «Il passato»"
+}

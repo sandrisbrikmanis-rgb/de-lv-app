@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "Prawda? Ja też!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "Po polsku wystarczy „prawda?” i „ja też”. Po angielsku w obu przypadkach powtarza się słowo pomocnicze z pierwszego zdania.",
+ "sections": [
+  {
+   "title": "Które słowo trzeba powtórzyć?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "to samo słowo"
+      ],
+      [
+       "*have* z trzecią formą: *you have eaten*",
+       "*have* lub *has*"
+      ],
+      [
+       "zwykły czas teraźniejszy: *you live, you have a car*",
+       "*do* lub *does*"
+      ],
+      [
+       "zwykły czas przeszły: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Dziś jest zimno, prawda?"
+      ],
+      [
+       "You live here, don't you?",
+       "Mieszkasz tu, prawda?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "Paul poszedł do domu, prawda?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "zmęczony"
+      ],
+      [
+       "hungry",
+       "głodny"
+      ],
+      [
+       "tomorrow",
+       "jutro"
+      ],
+      [
+       "know",
+       "wiedzieć, znać"
+      ],
+      [
+       "think",
+       "myśleć"
+      ],
+      [
+       "hope",
+       "mieć nadzieję"
+      ],
+      [
+       "swim",
+       "pływać"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prawda?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jeśli zdanie jest bez przeczenia, na końcu jest przeczenie. Jeśli w zdaniu jest przeczenie, na końcu go nie ma."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Ona umie pływać, prawda?"
+      ],
+      [
+       "You aren't sick, are you?",
+       "Nie jesteś chory, prawda?"
+      ],
+      [
+       "They haven't come, have they?",
+       "Oni nie przyszli, prawda?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na końcu zawsze stoi zaimek (*he, she, it* …), a nie imię *Paul*. Po *I am* mówi się *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Jeśli głos na końcu opada, czekasz tylko na potwierdzenie; jeśli się wznosi, naprawdę pytasz."
+    }
+   ]
+  },
+  {
+   "title": "Ja też, ja też nie",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Ja też.",
+       "odpowiedź na zdanie bez przeczenia"
+      ],
+      [
+       "*Neither … I.*",
+       "Ja też nie.",
+       "odpowiedź na przeczenie"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Jestem zmęczony. – Ja też."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Lubię herbatę. – Ja też."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "Nie lubię zupy. – Ja też nie."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "Mary poszła do domu i Paul też."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Prościej można w rozmowie powiedzieć *Me too* (ja też) i *Me neither* (ja też nie)."
+    }
+   ]
+  },
+  {
+   "title": "Krótkie odpowiedzi",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "Jadłeś już? – Tak."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "Czy on przyjdzie? – Nie."
+      ],
+      [
+       "Is he sick? – I think so.",
+       "Czy on jest chory? – Myślę, że tak."
+      ],
+      [
+       "Is he sick? – I don't think so.",
+       "Czy on jest chory? – Nie sądzę."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "Czy pada? – Mam nadzieję, że nie."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jesteś zmęczony, prawda?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Ona tu pracuje, prawda?",
+       "She works here, doesn't she?"
+      ],
+      [
+       "Oni przyszli, prawda?",
+       "They came, didn't they?"
+      ],
+      [
+       "Nie możesz przyjść, prawda?",
+       "You can't come, can you?"
+      ],
+      [
+       "Jestem głodny. – Ja też. (z *so*)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "Nie wiem. – Ja też nie. (z *neither*)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "Czy on przyjdzie? – Myślę, że tak.",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po stronach „Przeszłość” i „Przyszłość”"
+}

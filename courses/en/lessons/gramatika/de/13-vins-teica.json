@@ -1,0 +1,240 @@
+{
+ "id": "pageReported",
+ "title": "Er sagte, dass …",
+ "subtitle": "he said he was ill, she asked where I lived",
+ "intro": "Wenn man wiedergibt, was jemand gesagt hat, bleibt im Deutschen oft das Präsens: „er sagte, dass er krank ist“ (oder „er sei krank“). Im Englischen geht die Zeit nach *said* meistens einen Schritt zurück: *he said he was ill*.",
+ "sections": [
+  {
+   "title": "Einen Schritt zurück",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*am, is* → *was*, *are* → *were*",
+       "bin, ist, sind"
+      ],
+      [
+       "*live* → *lived*",
+       "wohnt, lebt"
+      ],
+      [
+       "*went, have gone* → *had gone*",
+       "ging, ist gegangen"
+      ],
+      [
+       "*will* → *would*",
+       "(Zukunft)"
+      ],
+      [
+       "*can* → *could*",
+       "kann"
+      ],
+      [
+       "*must, have to* → *had to*",
+       "muss"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He said that he was ill.",
+       "Er sagte, dass er krank ist."
+      ],
+      [
+       "She said she would come.",
+       "Sie sagte, dass sie kommt."
+      ],
+      [
+       "Paul said he couldn't swim.",
+       "Paul sagte, dass er nicht schwimmen kann."
+      ],
+      [
+       "They said they had seen a wolf.",
+       "Sie sagten, dass sie einen Wolf gesehen haben."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Das Wort *that* (dass) kann man weglassen. Anders als im Deutschen steht davor kein Komma."
+    },
+    {
+     "t": "text",
+     "s": "Auch die Person und die Zeitangaben ändern sich: *I* → *he* oder *she*, *tomorrow* → *the next day*, *yesterday* → *the day before*."
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tell → *told* → *told*",
+       "sagen (jemandem)"
+      ],
+      [
+       "swim",
+       "schwimmen"
+      ],
+      [
+       "tired",
+       "müde"
+      ],
+      [
+       "hungry",
+       "hungrig"
+      ],
+      [
+       "know",
+       "wissen"
+      ],
+      [
+       "station",
+       "der Bahnhof"
+      ],
+      [
+       "happy",
+       "glücklich, froh"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wann sich die Zeit nicht ändert",
+   "b": [
+    {
+     "t": "text",
+     "s": "Steht am Anfang das Präsens, bleibt alles, wie es war. Auch nach *said* darf die Zeit gleich bleiben, wenn es immer noch so ist:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He says he is ill.",
+       "Er sagt, dass er krank ist."
+      ],
+      [
+       "She said she lives in London.",
+       "Sie sagte, dass sie in London wohnt. (immer noch)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*say* oder *tell*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nach *tell* nennt man sofort die Person, der man etwas sagt. Nach *say* nennt man die Person nicht oder man setzt *to* davor."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He told me that he was tired.",
+       "Er sagte mir, dass er müde ist."
+      ],
+      [
+       "What did she say to you?",
+       "Was hat sie zu dir gesagt?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sie fragte, wo …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bei einer wiedergegebenen Frage ist die Wortstellung wie in einem normalen englischen Satz: *do, does, did* braucht man nicht, und das Verb rückt nicht ans Ende wie im Deutschen. „Ob“ heißt *if*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She asked where I lived.",
+       "Sie fragte, wo ich wohne."
+      ],
+      [
+       "He asked if I was hungry.",
+       "Er fragte, ob ich hungrig bin."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Genauso ist es in einer höflichen Frage und nach *I don't know*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Do you know where the station is?",
+       "Wissen Sie, wo der Bahnhof ist?"
+      ],
+      [
+       "I don't know what he wants.",
+       "Ich weiß nicht, was er will."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Achtung",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wenn du eine Bitte oder eine Aufforderung wiedergibst, sag *ask* oder *tell* und *to*: *He told me to wait.* — Er sagte mir, dass ich warten soll."
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Sie sagte, dass sie glücklich ist.",
+       "She said that she was happy."
+      ],
+      [
+       "Er sagte, dass er helfen wird.",
+       "He said that he would help."
+      ],
+      [
+       "Ich sagte ihm, dass ich keine Zeit habe. (mit *tell* und *no*)",
+       "I told him that I had no time."
+      ],
+      [
+       "Mary sagt, dass sie krank ist.",
+       "Mary says that she is ill."
+      ],
+      [
+       "Sie fragte, wo Paul ist.",
+       "She asked where Paul was."
+      ],
+      [
+       "Er fragte, ob ich singen kann.",
+       "He asked if I could sing."
+      ],
+      [
+       "Weißt du, wo er wohnt?",
+       "Do you know where he lives?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach den Seiten „Vergangenheit“ und „Was gerade geschah und wie es früher war“"
+}

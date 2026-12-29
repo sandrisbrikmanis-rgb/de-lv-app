@@ -1,0 +1,242 @@
+{
+ "id": "pageMustHaveTo",
+ "title": "Trebuie, nu e nevoie, nu ai voie",
+ "subtitle": "must, mustn't, don't have to, should",
+ "intro": "*must*, *have to* și *should* le știi deja. Aici este vorba despre negație, unde se greșește ușor, și despre cum spui la trecut și la viitor că ceva este necesar.",
+ "sections": [
+  {
+   "title": "Pe scurt",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I must*",
+       "trebuie să",
+       "așa consider eu sau așa este regula"
+      ],
+      [
+       "*I have to*",
+       "trebuie să",
+       "o cer alții sau împrejurările; mai des în conversație"
+      ],
+      [
+       "*I should*",
+       "ar trebui să",
+       "sfat"
+      ],
+      [
+       "*you mustn't*",
+       "nu ai voie să",
+       "interdicție"
+      ],
+      [
+       "*you don't have to*",
+       "nu e nevoie să",
+       "nu e necesar, dar ai voie"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "În cuvântul *mustn't*, primul *t* nu se pronunță: (MAsnt)."
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pay → *paid*",
+       "a plăti"
+      ],
+      [
+       "wait",
+       "a aștepta"
+      ],
+      [
+       "sleep",
+       "a dormi"
+      ],
+      [
+       "swim",
+       "a înota"
+      ],
+      [
+       "true",
+       "adevărat"
+      ],
+      [
+       "something",
+       "ceva"
+      ],
+      [
+       "so much",
+       "atât de mult"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nu ai voie sau nu e nevoie?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ca sens, *must* și *have to* sunt apropiate, dar la negație înseamnă lucruri cu totul diferite. Atenție: „nu trebuie să” poate avea în română ambele sensuri:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You mustn't open this door.",
+       "Nu ai voie să deschizi această ușă."
+      ],
+      [
+       "You don't have to open the door.",
+       "Nu e nevoie să deschizi ușa. (dar poți)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pentru o interdicție, în conversație se spune adesea și *can't*. În engleza britanică, „nu e nevoie să” se poate spune și cu *needn't*: *You needn't wait.* — Nu e nevoie să aștepți."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You can't swim here.",
+       "Aici nu ai voie să înoți."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ieri și mâine",
+   "b": [
+    {
+     "t": "text",
+     "s": "Cuvântul *must* nu are formă de trecut. La trecut se spune *had to*, la viitor *will have to*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I had to work yesterday.",
+       "Ieri a trebuit să lucrez."
+      ],
+      [
+       "Did you have to pay?",
+       "A trebuit să plătești?"
+      ],
+      [
+       "You will have to wait.",
+       "Va trebui să aștepți."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "La întrebare și la negație, *have to* are nevoie de *do, does* sau *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Does he have to go?",
+       "El trebuie să plece?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*should* — un sfat",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "You should sleep more.",
+       "Ar trebui să dormi mai mult."
+      ],
+      [
+       "You shouldn't eat so much sugar.",
+       "Nu ar trebui să mănânci atât de mult zahăr."
+      ],
+      [
+       "Should I call him?",
+       "Ar trebui să îl sun?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Probabil",
+   "b": [
+    {
+     "t": "text",
+     "s": "Cu *must* poți și să tragi o concluzie, ca în română cu „trebuie să fie”. Opusul este atunci *can't*, nu *mustn't*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He must be ill.",
+       "Trebuie să fie bolnav. (probabil este)"
+      ],
+      [
+       "That can't be true.",
+       "Nu poate fi adevărat."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Trebuie să merg acasă. (cu *have to*)",
+       "I have to go home."
+      ],
+      [
+       "Nu ai voie să te joci aici. (cu *must*)",
+       "You must not play here."
+      ],
+      [
+       "Nu e nevoie ca ea să lucreze. (cu *have to*)",
+       "She does not have to work."
+      ],
+      [
+       "Ieri a trebuit să așteptăm.",
+       "We had to wait yesterday."
+      ],
+      [
+       "Ar trebui să mănânci ceva.",
+       "You should eat something."
+      ],
+      [
+       "Ei sunt probabil acasă. (cu *must*)",
+       "They must be at home."
+      ],
+      [
+       "Trebuie să vin? (cu *have to*)",
+       "Do I have to come?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după pagina „Trecutul”"
+}

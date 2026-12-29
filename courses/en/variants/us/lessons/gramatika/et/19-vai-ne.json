@@ -1,0 +1,237 @@
+{
+ "id": "pageTags",
+ "title": "Eks ole? Mina ka!",
+ "subtitle": "isn't it?, so do I, neither do I",
+ "intro": "Eesti keeles piisab väljenditest „eks ole?” ja „mina ka”. Inglise keeles korratakse mõlemal juhul esimese lause abitegusõna.",
+ "sections": [
+  {
+   "title": "Millist sõna korrata?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*is, are, was, can, will* …",
+       "sama sõna"
+      ],
+      [
+       "*have* kolmanda vormiga: *you have eaten*",
+       "*have* või *has*"
+      ],
+      [
+       "lihtolevik: *you live, you have a car*",
+       "*do* või *does*"
+      ],
+      [
+       "lihtminevik: *you lived*",
+       "*did*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "It is cold today, isn't it?",
+       "Täna on külm, eks ole?"
+      ],
+      [
+       "You live here, don't you?",
+       "Sa elad siin, eks ole?"
+      ],
+      [
+       "Paul went home, didn't he?",
+       "Paul läks koju, eks ole?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tired",
+       "väsinud"
+      ],
+      [
+       "hungry",
+       "näljane"
+      ],
+      [
+       "tomorrow",
+       "homme"
+      ],
+      [
+       "know",
+       "teadma"
+      ],
+      [
+       "think",
+       "mõtlema, arvama"
+      ],
+      [
+       "hope",
+       "lootma"
+      ],
+      [
+       "swim",
+       "ujuma"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Eks ole?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui lause on ilma eituseta, on lõpus eitus. Kui lauses on eitus, siis lõpus seda ei ole."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "She can swim, can't she?",
+       "Ta oskab ujuda, eks ole?"
+      ],
+      [
+       "You aren't sick, are you?",
+       "Sa ei ole haige, eks ole?"
+      ],
+      [
+       "They haven't come, have they?",
+       "Nad ei ole tulnud, eks ole?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Lõpus on alati asesõna (*he, she, it* …), mitte nimi *Paul*. Pärast väljendit *I am* öeldakse *aren't I?*"
+    },
+    {
+     "t": "text",
+     "s": "Kui hääl lõpus langeb, ootad sa ainult nõustumist; kui tõuseb, siis sa tõesti küsid."
+    }
+   ]
+  },
+  {
+   "title": "Mina ka, mina ka mitte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*So … I.*",
+       "Mina ka.",
+       "vastus lausele ilma eituseta"
+      ],
+      [
+       "*Neither … I.*",
+       "Mina ka mitte.",
+       "vastus eitusele"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am tired. – So am I.",
+       "Ma olen väsinud. – Mina ka."
+      ],
+      [
+       "I like tea. – So do I.",
+       "Mulle maitseb tee. – Mulle ka."
+      ],
+      [
+       "I don't like soup. – Neither do I.",
+       "Mulle ei maitse supp. – Mulle ka mitte."
+      ],
+      [
+       "Mary went home, and so did Paul.",
+       "Mary läks koju ja Paul ka."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Lihtsamalt võib vestluses öelda *Me too* (mina ka) ja *Me neither* (mina ka mitte)."
+    }
+   ]
+  },
+  {
+   "title": "Lühivastused",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you eaten? – Yes, I have.",
+       "Kas sa oled söönud? – Jah."
+      ],
+      [
+       "Will he come? – No, he won't.",
+       "Kas ta tuleb? – Ei."
+      ],
+      [
+       "Is he sick? – I think so.",
+       "Kas ta on haige? – Ma arvan, et jah."
+      ],
+      [
+       "Is he sick? – I don't think so.",
+       "Kas ta on haige? – Ma arvan, et ei."
+      ],
+      [
+       "Is it raining? – I hope not.",
+       "Kas vihma sajab? – Ma loodan, et ei."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Sa oled väsinud, eks ole?",
+       "You are tired, aren't you?"
+      ],
+      [
+       "Ta töötab siin, eks ole? (naine)",
+       "She works here, doesn't she?"
+      ],
+      [
+       "Nad tulid, eks ole?",
+       "They came, didn't they?"
+      ],
+      [
+       "Sa ei saa tulla, eks ole?",
+       "You can't come, can you?"
+      ],
+      [
+       "Mul on kõht tühi. – Minul ka. (sõnaga *so*)",
+       "I am hungry. – So am I."
+      ],
+      [
+       "Ma ei tea. – Mina ka mitte. (sõnaga *neither*)",
+       "I don't know. – Neither do I."
+      ],
+      [
+       "Kas ta tuleb? – Ma arvan, et jah. (mees; tulevik)",
+       "Will he come? – I think so."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast lehti „Minevik” ja „Tulevik”"
+}

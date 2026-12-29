@@ -1,0 +1,237 @@
+{
+ "id": "pagePossessive",
+ "title": "Van mij, van jou, van wie?",
+ "subtitle": "mine, yours, whose",
+ "intro": "*my, your, his* ken je al: die staan voor een zelfstandig naamwoord. Hier staan de vormen die alleen staan: dit boek is van mij — *mine*.",
+ "sections": [
+  {
+   "title": "*my* of *mine*?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "met zelfstandig naamwoord",
+      "zonder zelfstandig naamwoord"
+     ],
+     "rows": [
+      [
+       "*my* book",
+       "*mine*"
+      ],
+      [
+       "*your* book",
+       "*yours*"
+      ],
+      [
+       "*his* book",
+       "*his*"
+      ],
+      [
+       "*her* book",
+       "*hers*"
+      ],
+      [
+       "*our* book",
+       "*ours*"
+      ],
+      [
+       "*their* book",
+       "*theirs*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "This book is mine.",
+       "Dit boek is van mij."
+      ],
+      [
+       "Is this key yours?",
+       "Is deze sleutel van jou?"
+      ],
+      [
+       "Our house is old, but theirs is new.",
+       "Ons huis is oud, maar dat van hen is nieuw."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "‘Een vriend van mij’ is in het Engels *a friend of mine*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A friend of mine lives here.",
+       "Hier woont een vriend van mij."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "own",
+       "eigen"
+      ],
+      [
+       "end",
+       "eind, einde"
+      ],
+      [
+       "wash",
+       "wassen"
+      ],
+      [
+       "sell → *sold*",
+       "verkopen"
+      ],
+      [
+       "food",
+       "eten, voer"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Van wie is het?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Whose bag is this?",
+       "Van wie is deze tas?"
+      ],
+      [
+       "Whose are these shoes?",
+       "Van wie zijn deze schoenen?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Haal ze niet door elkaar: *whose* is ‘van wie’, maar *who's* is kort voor *who is* of *who has*. Je spreekt ze allebei hetzelfde uit (hoe:z)."
+    }
+   ]
+  },
+  {
+   "title": "‘Zijn’, ‘haar’ en ‘eigen’",
+   "b": [
+    {
+     "t": "text",
+     "s": "*my, his, her* … kies je naar de persoon van wie iets is, net als in het Nederlands. Bij lichaamsdelen en kleren laat je zo’n woord meestal niet weg."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "He loves his son.",
+       "Hij houdt van zijn zoon."
+      ],
+      [
+       "I am washing my hands.",
+       "Ik was mijn handen."
+      ],
+      [
+       "I have my own room.",
+       "Ik heb mijn eigen kamer."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*Paul's* of *of*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bij personen en dieren voeg je *'s* toe, ook waar het Nederlands ‘van’ gebruikt. Bij een meervoud dat al op *-s* eindigt, voeg je alleen een apostrof toe: *my brother's car* — de auto van één broer, *my brothers' car* — de auto van meerdere broers. Maar: *the children's room* — de kinderkamer."
+    },
+    {
+     "t": "text",
+     "s": "Bij dingen en plaatsen zeg je vaak *of*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "We live at the end of the street.",
+       "We wonen aan het eind van de straat."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas op: *its* en *it's*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*its* zonder apostrof is ‘zijn, haar’ (van een ding of een dier), maar *it's* is kort voor *it is* of *it has*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The dog is eating its food.",
+       "De hond eet zijn voer."
+      ],
+      [
+       "It's a big dog.",
+       "Het is een grote hond."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Deze tas is van mij.",
+       "This bag is mine."
+      ],
+      [
+       "Van wie is deze sleutel?",
+       "Whose key is this?"
+      ],
+      [
+       "Is deze hond van jou?",
+       "Is this dog yours?"
+      ],
+      [
+       "Het is niet haar boek, het is van mij.",
+       "It is not her book; it is mine."
+      ],
+      [
+       "Ze verkochten hun huis.",
+       "They sold their house."
+      ],
+      [
+       "Paul is een vriend van mij.",
+       "Paul is a friend of mine."
+      ],
+      [
+       "Ze heeft haar eigen auto.",
+       "She has her own car."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na les 21"
+}

@@ -1,0 +1,316 @@
+{
+ "id": "pageTime",
+ "title": "Óra, napok és dátumok",
+ "subtitle": "at six, on Monday, in May, half past six",
+ "intro": "Itt megtanulod megmondani, hány óra van, és mikor történik valami: *at*, *on* vagy *in*.",
+ "sections": [
+  {
+   "title": "Hány óra van?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What time is it?",
+       "Hány óra van?"
+      ],
+      [
+       "It is six o'clock.",
+       "Hat óra van."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ten past six",
+       "tíz perccel múlt hat"
+      ],
+      [
+       "a quarter past six",
+       "negyed hét"
+      ],
+      [
+       "half past six",
+       "fél hét",
+       "szó szerint: fél órával hat után"
+      ],
+      [
+       "twenty to seven",
+       "húsz perc múlva hét"
+      ],
+      [
+       "a quarter to seven",
+       "háromnegyed hét"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vigyázz: a magyar „fél hét” és „negyed hét” a hét órához viszonyít, az angol viszont a hathoz: *half past six*. A brit beszélt nyelvben röviden azt is mondják: *half six*, és ez ugyanezt jelenti, tehát fél hetet, nem fél hatot. Amerikában a *past* helyett gyakran *after* áll: *ten after six*."
+    },
+    {
+     "t": "text",
+     "s": "Az *o'clock* csak egész óra mellett áll. Az *am* éjféltől délig, a *pm* déltől éjfélig tart: *7 am*, *7 pm*."
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "Monday, Tuesday",
+       "hétfő, kedd"
+      ],
+      [
+       "Wednesday, Thursday",
+       "szerda, csütörtök"
+      ],
+      [
+       "Friday, Saturday, Sunday",
+       "péntek, szombat, vasárnap"
+      ],
+      [
+       "January, February, March",
+       "január, február, március"
+      ],
+      [
+       "April, May, June",
+       "április, május, június"
+      ],
+      [
+       "July, August, September",
+       "július, augusztus, szeptember"
+      ],
+      [
+       "October, November, December",
+       "október, november, december"
+      ],
+      [
+       "leave",
+       "elindulni, elmenni"
+      ],
+      [
+       "get up",
+       "felkelni"
+      ],
+      [
+       "I was born",
+       "születtem"
+      ],
+      [
+       "birthday",
+       "születésnap"
+      ],
+      [
+       "date",
+       "dátum"
+      ],
+      [
+       "train",
+       "vonat"
+      ],
+      [
+       "store",
+       "üzlet, bolt"
+      ],
+      [
+       "wait",
+       "várni"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*at*, *on* vagy *in*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*at* + óra",
+       "*at six, at night, at the weekend*",
+       "hatkor, éjjel, hétvégén (Amerikában: *on the weekend*)"
+      ],
+      [
+       "*on* + nap vagy dátum",
+       "*on Monday, on May 3, on my birthday*",
+       "hétfőn, május 3-án, a születésnapomon"
+      ],
+      [
+       "*in* + hónap, évszak, év",
+       "*in May, in summer, in 2026*",
+       "májusban, nyáron, 2026-ban"
+      ],
+      [
+       "*in* + napszak",
+       "*in the morning, in the evening*",
+       "reggel, este"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store opens at nine.",
+       "Az üzlet kilenckor nyit."
+      ],
+      [
+       "We don't work on Sundays.",
+       "Vasárnaponként nem dolgozunk."
+      ],
+      [
+       "I was born in May.",
+       "Májusban születtem."
+      ],
+      [
+       "I drink tea in the morning.",
+       "Reggel teát iszom."
+      ],
+      [
+       "He works at night.",
+       "Éjjel dolgozik."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *this, next, last* és *every* elé e szócskák közül egyik sem kell:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I am working this evening.",
+       "Ma este dolgozom."
+      ],
+      [
+       "She comes every Monday.",
+       "Minden hétfőn jön."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A dátum",
+   "b": [
+    {
+     "t": "text",
+     "s": "Írásban *3 May*, kimondva viszont *the third of May*. Amerikában így írják: *May 3*. Az évszámot általában kettéosztjuk: *1998* — *nineteen ninety-eight*, *2026* — *twenty twenty-six*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "What's the date today?",
+       "Hányadika van ma?"
+      ],
+      [
+       "It is the third of May.",
+       "Május harmadika van."
+      ],
+      [
+       "My birthday is on the tenth of June.",
+       "A születésnapom június tizedikén van."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vigyázz a számokkal: a *03/04/2026* Nagy-Britanniában április 3., Amerikában viszont március 4. Az év mindkét helyen a végén áll, nem az elején, mint a magyarban."
+    }
+   ]
+  },
+  {
+   "title": "Mettől meddig?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "from nine to five",
+       "kilenctől ötig"
+      ],
+      [
+       "until six",
+       "hatig",
+       "végig, egészen addig az időpontig"
+      ],
+      [
+       "by six",
+       "hatra, legkésőbb hatig",
+       "nem később, mint hatkor"
+      ],
+      [
+       "in ten minutes",
+       "tíz perc múlva"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "The store is open until six.",
+       "Az üzlet hatig van nyitva."
+      ],
+      [
+       "Come back by six!",
+       "Gyere vissza hatra! (nem később)"
+      ],
+      [
+       "The bus leaves in ten minutes.",
+       "A busz tíz perc múlva indul."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "A vonat fél nyolckor indul.",
+       "The train leaves at half past seven."
+      ],
+      [
+       "Tíz perc múlva öt óra.",
+       "It is ten to five."
+      ],
+      [
+       "Hány órakor kelsz?",
+       "What time do you get up?"
+      ],
+      [
+       "Hétfőn jött. (férfi)",
+       "He came on Monday."
+      ],
+      [
+       "Nyáron meleg van.",
+       "It is warm in summer."
+      ],
+      [
+       "Mary áprilisban született.",
+       "Mary was born in April."
+      ],
+      [
+       "Várj nyolcig!",
+       "Wait until eight!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 21. lecke után ajánlott"
+}

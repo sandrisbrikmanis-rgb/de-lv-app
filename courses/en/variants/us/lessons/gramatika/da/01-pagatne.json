@@ -1,0 +1,557 @@
+{
+ "id": "pagePast",
+ "title": "Fortid",
+ "subtitle": "I went, I have gone",
+ "intro": "På engelsk taler man oftest om fortiden med to former: *I went* og *I have gone*. På dansk har vi også to: »jeg gik« og »jeg er gået«. Reglerne ligner hinanden, men de er ikke helt ens.",
+ "sections": [
+  {
+   "title": "De to former i fortid",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*I ate*",
+       "jeg spiste",
+       "det skete og blev afsluttet: i går, i mandags, sidste år"
+      ],
+      [
+       "*I have eaten*",
+       "jeg har spist",
+       "det vigtige er resultatet nu, eller om man har oplevet noget; man siger ikke, hvornår det skete"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I ate two apples yesterday.",
+       "I går spiste jeg to æbler."
+      ],
+      [
+       "I have eaten your apple.",
+       "Jeg har spist dit æble. (det er der ikke mere)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "yesterday",
+       "i går"
+      ],
+      [
+       "on Monday",
+       "i mandags; på mandag"
+      ],
+      [
+       "last year",
+       "sidste år"
+      ],
+      [
+       "ago",
+       "for … siden (*two days ago* — for to dage siden)"
+      ],
+      [
+       "already",
+       "allerede"
+      ],
+      [
+       "yet",
+       "allerede, endnu (i spørgsmål), endnu (i nægtelser)"
+      ],
+      [
+       "just",
+       "lige, netop"
+      ],
+      [
+       "ever",
+       "nogensinde"
+      ],
+      [
+       "never",
+       "aldrig"
+      ],
+      [
+       "lose",
+       "miste, tabe"
+      ],
+      [
+       "homework",
+       "lektier"
+      ],
+      [
+       "for ten years",
+       "i ti år (så længe)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I worked* — man tilføjer *-ed*",
+   "b": [
+    {
+     "t": "text",
+     "s": "De fleste verber får *-ed* i datid. Formen er den samme for alle personer."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "work → *worked*",
+       "arbejde"
+      ],
+      [
+       "dance → *danced*",
+       "danse; der står allerede *-e* til sidst, så man tilføjer kun *-d*"
+      ],
+      [
+       "study → *studied*",
+       "studere, læse lektier; konsonant + *-y* bliver til *-ied*"
+      ],
+      [
+       "play → *played*",
+       "spille, lege; foran *-y* står der en vokal, så intet ændrer sig"
+      ],
+      [
+       "chop → *chopped*",
+       "hugge, hakke; i et kort ord skriver man ofte den sidste konsonant dobbelt"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Udtalen: *worked* (wø:rkt), *played* (plæid). Kun efter *t* og *d* hører man en ekstra stavelse: *wanted* (WA:Ntid)."
+    }
+   ]
+  },
+  {
+   "title": "*I went* — de uregelmæssige",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mange almindelige verber har deres egen datidsform. Lær tre former med det samme: grundformen, datid og den tredje form, som man bruger sammen med *have*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "be → *was / were* → *been*",
+       "være"
+      ],
+      [
+       "go → *went* → *gone*",
+       "gå, tage af sted, køre"
+      ],
+      [
+       "come → *came* → *come*",
+       "komme"
+      ],
+      [
+       "see → *saw* → *seen*",
+       "se"
+      ],
+      [
+       "eat → *ate* → *eaten*",
+       "spise"
+      ],
+      [
+       "take → *took* → *taken*",
+       "tage"
+      ],
+      [
+       "give → *gave* → *given*",
+       "give"
+      ],
+      [
+       "write → *wrote* → *written*",
+       "skrive"
+      ],
+      [
+       "do → *did* → *done*",
+       "gøre, lave"
+      ],
+      [
+       "have → *had* → *had*",
+       "have"
+      ],
+      [
+       "say → *said* → *said*",
+       "sige"
+      ],
+      [
+       "buy → *bought* → *bought*",
+       "købe"
+      ],
+      [
+       "lose → *lost* → *lost*",
+       "miste, tabe"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Udtalen er anderledes end stavemåden: *said* (sed), *ate* (æit), *saw* (så:), *bought* (bå:t), *done* (dan), *gone* (gå:n), *was* (waz), *were* (wø:r)."
+    },
+    {
+     "t": "text",
+     "s": "Også her er datidsformen ens for alle personer. Den eneste undtagelse er *be* (være): det har to, *was* og *were*. Den tredje form er *been*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*work*",
+      "*go*",
+      "*be*"
+     ],
+     "rows": [
+      [
+       "I",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "he / she / it",
+       "worked",
+       "went",
+       "was"
+      ],
+      [
+       "we",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "you",
+       "worked",
+       "went",
+       "were"
+      ],
+      [
+       "they",
+       "worked",
+       "went",
+       "were"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Anna bought bread and milk on Monday.",
+       "I mandags købte Anna brød og mælk."
+      ],
+      [
+       "The boy opened the door and went out.",
+       "Drengen åbnede døren og gik ud."
+      ],
+      [
+       "Grandfather had a dog.",
+       "Bedstefar havde en hund."
+      ],
+      [
+       "We were at school yesterday.",
+       "I går var vi i skole."
+      ],
+      [
+       "There was a wolf in the forest.",
+       "Der var en ulv i skoven."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spørgsmål og nægtelse med *did*",
+   "b": [
+    {
+     "t": "text",
+     "s": "I nutid spørger man med *do* eller *does*, i datid med *did* for alle personer. *did* viser allerede, at det er datid, og derfor står verbet i grundform: *Did you go?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Did you see my brother?",
+       "Så du min bror?"
+      ],
+      [
+       "What did he do yesterday?",
+       "Hvad lavede han i går?"
+      ],
+      [
+       "I did not go to school on Monday.",
+       "I mandags gik jeg ikke i skole."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I samtale siger man *did not* kort: *didn't*. På samme måde bliver *was not* til *wasn't* og *were not* til *weren't*. Når *who* er grundled, skal man ikke bruge *did*: *Who opened the window?* — Hvem åbnede vinduet?"
+    },
+    {
+     "t": "text",
+     "s": "Heller ikke med *was* og *were* skal man bruge *did*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Was Mary at home?",
+       "Var Mary hjemme?"
+      ],
+      [
+       "The children were not in the garden.",
+       "Børnene var ikke i haven."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*I have eaten* — jeg har spist",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tag *have* (efter *he, she, it* — *has*) og den tredje form. Ved regelmæssige verber er den tredje form den samme som datid: *worked*. På dansk siger man både »jeg har spist« og »jeg er gået«, men på engelsk bruger man altid *have*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*have*",
+      "*work*",
+      "*eat*"
+     ],
+     "rows": [
+      [
+       "I",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "he / she / it",
+       "has",
+       "worked",
+       "eaten"
+      ],
+      [
+       "we",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "you",
+       "have",
+       "worked",
+       "eaten"
+      ],
+      [
+       "they",
+       "have",
+       "worked",
+       "eaten"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I spørgsmål kommer *have* først, og i nægtelser tilføjer man *not*. I samtale siger man det kort: *I've, he's, haven't, hasn't*."
+    },
+    {
+     "t": "text",
+     "s": "*already, just, never* og *ever* står som regel foran den tredje form, men *yet* står sidst i sætningen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Have you written the letter?",
+       "Har du skrevet brevet?"
+      ],
+      [
+       "He has already gone home.",
+       "Han er allerede gået hjem."
+      ],
+      [
+       "The children have not done their homework yet.",
+       "Børnene har ikke lavet deres lektier endnu."
+      ],
+      [
+       "I have never seen a wolf.",
+       "Jeg har aldrig set en ulv."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pas på med to sætninger, der ligner hinanden:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Paul has gone to London.",
+       "Paul er taget til London. (han er her ikke)"
+      ],
+      [
+       "Paul has been to London.",
+       "Paul har været i London. (og er kommet tilbage)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvilken form skal man vælge?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når du siger eller spørger, hvornår det skete (*yesterday, on Monday, last year, two days ago, when?*), så sig *I went*. Med disse ord bruger man ikke *I have gone*."
+    },
+    {
+     "t": "text",
+     "s": "Man siger også *I went*, når man fortæller, hvad der skete dengang, eller hvordan det var, og tidspunktet fremgår af historien: *The boy opened the door and went out.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I lost my key yesterday.",
+       "I går mistede jeg min nøgle."
+      ],
+      [
+       "I have lost my key.",
+       "Jeg har mistet min nøgle. (den er stadig væk)"
+      ],
+      [
+       "When did you see him?",
+       "Hvornår så du ham?"
+      ],
+      [
+       "Have you ever seen him?",
+       "Har du nogensinde set ham?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *just, already* og *yet* bruger man som regel *have* på britisk engelsk. I USA siger man det ofte uden:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have just seen Paul.",
+       "Jeg har lige set Paul. (sådan siger man som regel i Storbritannien)"
+      ],
+      [
+       "I just saw Paul.",
+       "Jeg har lige set Paul. (sådan siger man ofte i USA)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas på",
+   "b": [
+    {
+     "t": "text",
+     "s": "På dansk kan man godt sige »han er rejst i går«. På engelsk fortæller »i går« eller »sidste år« allerede hvornår, og derfor bruger man ikke *have*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I was in London last year.",
+       "Sidste år var jeg i London."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når noget begyndte tidligere og stadig er i gang, bruger man *have* og den tredje form, ligesom på dansk. Det er der en særlig side om."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "I have lived here for ten years.",
+       "Jeg har boet her i ti år."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "I går købte jeg en bog.",
+       "I bought a book yesterday."
+      ],
+      [
+       "Arbejdede du i går?",
+       "Did you work yesterday?"
+      ],
+      [
+       "I mandags kom hun ikke i skole.",
+       "She did not come to school on Monday."
+      ],
+      [
+       "Hvor var du i går?",
+       "Where were you yesterday?"
+      ],
+      [
+       "Vi så en ulv for to dage siden.",
+       "We saw a wolf two days ago."
+      ],
+      [
+       "Jeg har aldrig været i London.",
+       "I have never been to London."
+      ],
+      [
+       "Paul har allerede skrevet dette brev.",
+       "Paul has already written this letter."
+      ],
+      [
+       "Har børnene spist endnu? (med *yet*)",
+       "Have the children eaten yet?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter lektion 21"
+}
