@@ -1,0 +1,3 @@
+# Vārdu un teikumu sarakstu saskaņošana ar kartīšu labojumiem (2026-12-29, lietotāja „Ja” 13:30)
+Visas 32 valodas: salīdzināts ar vācu kursa šodienas glosām un teikumiem pēc id, un meklēts katrs kopš 24.12. kartītēs labotais vārds. 21 ieraksts (tr 1, nb 4, gr 3, is 4, nl 4, lb 1, mk 1, bs 2, pt 1). Neatkarīgs palīgs pārbaudīja; viņa atradums: LB 460 „D'Schëlleren hiewen” (LOD), arī kartītē shoulder. Bez normas avota: is, bs, gr teikumi, tr (TDK neatvērās), mk испакнатост.
+Vācu kursā nav mainīts (jājautā): BS biciklist, virtualan; GR βρώμης, „μου άρεσαν”; PT b1:587 roubo • furto; MK b2:2003 испакнатина.
