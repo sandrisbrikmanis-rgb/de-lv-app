@@ -18,7 +18,7 @@ def lower(w,l):
     return w.lower()
 def clean(t):return re.sub(r'\*[^*]*\*',' ',re.sub(r'\{[^}]*\}',' ',t)).replace('_','')
 def cards(l):
-    for f in sorted(glob.glob(R+f'cards/tulk/{l}/*k-*.txt')+glob.glob(R+f'cards/tulk/{l}/pa*.txt')):
+    for f in [f for f in sorted(glob.glob(R+f'cards/tulk/{l}/*.txt')) if os.path.basename(f)!='ok.txt']:
         en=''
         for n,s in enumerate(open(f),1):
             if not re.match(r'[@XECTI] ',s):continue

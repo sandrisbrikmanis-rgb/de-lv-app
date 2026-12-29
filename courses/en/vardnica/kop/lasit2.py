@@ -5,7 +5,7 @@ from tisas import T as TT
 random.seed(SEED);ec=[];xs=[];cnt=None
 for b,n,k,en,t in cards(l):
     if k=='@':cnt=collections.Counter();xs.append([None,None,f'## {en} | {t}\n']);continue
-    cnt[k]+=1;a=SR[b][en,k,cnt[k]]
+    cnt[k]+=1;a=Z.AV[b,n]
     if k in 'EC':
         p=a[2:].split(' = ');e=p[0] if k=='E' else p[0]+' = '+p[2].split(' – ')[0];ec.append([f'{b}:{n}',t,f'{b}:{n} {k} [{en}] {e} → '])
     else:xs.append([f'{b}:{n}',t,f'{b}:{n} {k} '])

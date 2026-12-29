@@ -9,14 +9,22 @@ def rows(p):
         elif s[:1] in 'XECTI' and s[1:2]==' ':cnt[s[0]]+=1;o[c,s[0],cnt[s[0]]]=s
     return o
 SR={os.path.basename(p)[:-4]:rows(p) for p in glob.glob(SRC+'*.txt')}
+class _S(dict):
+    def __init__(s):
+        for b in SR:
+            q=R+f'cards/tulk/{l}/{b}.txt'
+            if not os.path.exists(q):continue
+            A=[x.rstrip('\n') for x in open(SRC+b+'.txt') if re.match('[@XECTI] ',x)];B=[(i,x) for i,x in enumerate(open(q),1) if re.match('[@XECTI] ',x)];assert [x[0] for x in A]==[x[1][0] for x in B],b
+            for a,(i,_) in zip(A,B):s[b,i]=a
+AV=_S()
 pons=lambda e:' / '.join(x[0][:150] for x in V.K.execute('select x from pons where en=? limit 3',(norm(e),)))
 def items():
     cnt=None
     for b,n,k,en,t in cards(l):
         if k=='@':
-            cnt=0;q=SR[b][en,'@',0].split(' | ');lv=(q[3] if len(q)>3 else '').split(' • ')
+            cnt=0;q=AV[b,n].split(' | ');lv=(q[3] if len(q)>3 else '').split(' • ')
             for j,m in enumerate(t.split(' • ')):yield f'{b}:{n}',en,m,lv[j] if j<len(lv) else ''
-        elif k=='C':cnt+=1;e=SR[b][en,'C',cnt][2:].split(' = ');yield f'{b}:{n}',e[0],t.split(' = ')[0],e[1]
+        elif k=='C':e=AV[b,n][2:].split(' = ');yield f'{b}:{n}',e[0],t.split(' = ')[0],e[1]
     for f,i,_,en,m,lv in lessons(l):
         if en and m and '*' not in m and '{' not in m and len(m.split())<=4 and not re.search(r'[.?!—/=→;:]',m) and '…' not in m:yield f'nod:{i}',en,m,lv
 def main():

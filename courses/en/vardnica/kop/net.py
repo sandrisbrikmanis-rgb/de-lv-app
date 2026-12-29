@@ -4,6 +4,7 @@ import sys,time,html,urllib.request,urllib.parse,urllib.error;from pamats import
 l=sys.argv[1];V=Val(l);q=urllib.parse.quote
 UA={'User-Agent':'Mozilla/5.0 (vardnicas parbaude; pa vienam vardam)'}
 class Stop(Exception):pass
+class Vel(Exception):pass
 def get(u):
     for k in range(3):
         try:return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=30).read().decode('utf8','replace')
@@ -12,7 +13,7 @@ def get(u):
             if e.code in(401,403,429):raise Stop(f'{e.code} {u}')
         except Exception as e:pass
         time.sleep(8)
-    raise Stop('neatbild '+u)
+    raise Vel(u)
 def txt(s):return re.sub(r'\s+',' ',html.unescape(re.sub('<[^>]*>',' ',re.sub(r'<(script|style).*?</\1>','',s,flags=re.S)))).strip()
 def ro(w):
     d=json.loads(get(f'https://dexonline.ro/definitie/{q(w)}/json') or '{"definitions":[]}');o=[]
@@ -67,10 +68,15 @@ def order():
         else:D_.append(V.lem(w)[0])
     return [w for w in dict.fromkeys(A+B+C+D_) if len(w)>1]
 if __name__=='__main__':
-    O=order();done={x[0] for x in V.K.execute('select w from web')};T=[w for w in O if w not in done];print('kopā',len(O),'vēl',len(T),flush=True);t0=time.time();n=0
+    O=order();done={x[0] for x in V.K.execute('select w from web')};T=[w for w in O if w not in done];print('kopā',len(O),'vēl',len(T),flush=True);t0=time.time();n=k0=0
     try:
         for w in T:
-            ok,t=F(w);V.K.execute('insert or replace into web values(?,?,?)',(w,int(ok),t));V.K.commit();n+=1
+            try:ok,t=F(w);k0=0
+            except Vel as e:
+                k0+=1;print('neatbild',w,flush=True);time.sleep(60)
+                if k0>5:raise Stop('6 reizes neatbild')
+                continue
+            V.K.execute('insert or replace into web values(?,?,?)',(w,int(ok),t));V.K.commit();n+=1
             if n%200==0:print(n,int(time.time()-t0),flush=True)
             time.sleep(P)
     except Stop as e:print('APSTĀJOS:',e,'pēc',n,flush=True)

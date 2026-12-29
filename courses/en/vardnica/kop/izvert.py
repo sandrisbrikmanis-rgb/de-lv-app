@@ -6,8 +6,8 @@ l,c=sys.argv[1:3];K=f'kt/{l}/';T=R+f'cards/tulk/{l}/';import saraksti as Z
 def rowmap():
     M={};cnt=None
     for b,n,k,en,t in cards(l):
-        if k=='@':cnt=collections.Counter();s=Z.SR[b][en,'@',0]
-        else:cnt[k]+=1;s=Z.SR[b][en,k,cnt[k]]
+        if k=='@':cnt=collections.Counter();s=Z.AV[b,n]
+        else:cnt[k]+=1;s=Z.AV[b,n]
         M[f'{b}:{n}']=(k,en,t,s)
     for f,i,_,en,t,lv in lessons(l):M[f'nod:{i}']=('L',en,t,f'{en} = {lv}')
     return M
@@ -25,6 +25,7 @@ def rd(kar):
 if c=='rada':
     kar=sys.argv[3] if len(sys.argv)>3 else '1';M=rowmap();S={x[1]:x for x in json.load(open(f'.t/{l}.json'))} if kar=='1' else {};fnd=set();O=collections.OrderedDict()
     for v,ab,a,b,w,src in rd(kar):
+        if '/' in v:continue
         if v not in M:print('?? vietas nav',v,a,b);continue
         k,en,t,s=M[v];note=''
         for p in('E ','C ','X ','T ','I ','@ '):
@@ -40,9 +41,10 @@ if c=='rada':
         print('TĪŠĀS: atrastas',len(fnd),'no',len(S));P=collections.Counter(S[v][0] for v in fnd);print('  pa daļām',dict(P))
         for v in S:
             if v not in fnd:print('  NAV ATRASTA',S[v][0],v,'|',S[v][2][:80],'→',S[v][3][:80])
+    import nodk
     L=list(O.values());json.dump(L,open(K+f'saraksts-{kar}.json','w'),ensure_ascii=False)
     for i,(v,ab,a,b,nt,w,src) in enumerate(L,1):
-        k,en,t,s=M[v];print(f'#{i} {v} {k} {ab} {src}{nt} | {s[:260]}\n   {t[:330]}\n   «{a}» → «{b}» | {w[:420]}')
+        k,en,t,s=M[v];s=s+('  [ANGĻU VIETAS: '+' ¦ '.join(nodk.ctx(v[4:]))+']' if v[:3]=='nod' and len(nodk.ctx(v[4:]))>1 else '');print(f'#{i} {v} {k} {ab} {src}{nt} | {s[:230]}\n   {t[:260]}\n   «{a}» → «{b}» | {w[:230]}')
 else:
     kar=sys.argv[3];L=json.load(open(K+f'saraksts-{kar}.json')) if os.path.exists(K+f'saraksts-{kar}.json') else [];M=rowmap();P=[];N=[];used=set()
     for s in open(K+f'lemumi-{kar}.txt'):

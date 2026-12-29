@@ -97,3 +97,13 @@ for i,(v,(s,a,b,w)) in enumerate(M.items(),1):
     s=re.sub('[*_]','',re.sub(r'^[@XECTI] ','',s));en,_,lv=s.partition(' = ') if ' = ' in s else ('(skaidrojums)','',s);a,b=(re.sub('[*_]','',t) for t in(a,CR[v]))
     G+=f'<div><p><strong>{i}. {html.escape(v)}</strong> — {html.escape(en)}</p><p>Latviski: {html.escape(lv)}</p><p>Bija: {mk(a,b,"v")}</p><p>Ir: {mk(b,a,"j")}</p><p><small>Iemesls: {html.escape(" + ".join(w))}</small></p></div>'
 open(OUT+f'{VL} labojumi.html','w').write(G);print('labojumi',len(M),'parbauditie +',len(o),'nav',len(nv))
+
+NG=collections.Counter(r[8] for r in R_)
+open(OUT+'00 Par valodu.md','w').write(open(U+'00 Par valodu.md').read().split('\n## Kartītes un nodarbības')[0].rstrip().replace('- Vēl NAV: kartīšu un lekciju pārbaude normas vārdnīcā (dara cita saruna, claude/UZDEVUMS-vardnicu-parbaude-30-valodas.md). Papildināt šos failus, nevis rakstīt no jauna.\n','').replace('- Vēl NAV: kartīšu un lekciju pārbaude normas vārdnīcā (dara cita saruna, claude/UZDEVUMS-vardnicu-parbaude-30-valodas.md). Papildināt šos failus, nevis rakstīt no jauna.','')+f"""
+
+## Kartītes un nodarbības, vārdnīcu pārbaude ({DAT})
+- Sameklētas {len({w.lower() for w in json.load(open(V.D+'W.json'))})} dažādas formas. Avoti: {open('kop/val/'+l+'.md').read().split(chr(10))[1].strip('- ')}
+- vardi.tsv tagad {len(R_)} ieraksti: {NG[OK]} pārbaudīti vārdnīcā, {NG[NE]} neapstiprināti (iemesls kolonnā „avots”). Ja vārds ir tikai teikumos, pārbaudīta tikai rakstība, un tas ir pierakstīts.
+- Izlabotas {len(M)} rindas angļu kursā: `{VL} labojumi.html` (pilnos teikumos) un `parbauditie.tsv`.
+""")
+json.dump(dict(formas=len({w.lower() for w in json.load(open(V.D+'W.json'))}),vardi=len(R_),ok=NG[OK],ne=NG[NE],labotas=len(M),nod=sum(1 for v in M if v[:3]=='nod'),nav=len(nv),noraiditi=len(N)),open(OUT+'../'+l+'.json','w'))
