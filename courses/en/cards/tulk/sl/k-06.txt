@@ -93,7 +93,7 @@ E Če gremo z vlakom, _prihranimo_ čas.
 E Ne pozabi _shraniti_ datoteke.
 E Zapri pipo in _prihrani_ vodo.
 C trošiti = Preveč troši.
-C obdržati, hraniti = Pero lahko obdržiš.
+C obdržati, hraniti = Pisalo lahko obdržiš.
 C rešiti (iz nevarnosti) = Gasilci so rešili mačko.
 T Poglej predmet: *life* — _rešiti_, *money* — _varčevati_, *time* in *energy* — _prihraniti_, *file* — _shraniti_.
 T Nasprotji pri denarju: *save* — *spend* (_varčevati_ — trošiti).
@@ -318,7 +318,7 @@ C pokrovka, pokrov = Daj pokrovko na ponev.
 C vrh (gore) = Na vrhu je sneg.
 T Nasprotji: *top* — *bottom* (_vrh_ — dno).
 T Ob besedi *wear* je to _top_, ob besedah *bottle* ali *pen* _pokrovček_, ob zvezah *of the page* ali *of the hill* _vrh_.
-I Lonec ali škatla ima *lid*, steklenica in pero pa *top* (_pokrovček_).
+I Lonec ali škatla ima *lid*, steklenica in pisalo pa *top* (_pokrovček_).
 I Ne zamenjuj zvez *at the top of* in *on top of*: *at the top of the stairs* — na _vrhu_ stopnic, *on top of the box* — _na_ škatli.
 
 @ gate | Vrata (v ograji) • Izhod (na letališču)
@@ -420,7 +420,7 @@ C vrsta; prijazen = Rad imam vse vrste sadja.
 C tiskati (s tiskalnikom) = Tiskalnik noče tiskati.
 T Če za besedo *type* stoji *of*, je to _vrsta_. Če je zraven *password*, *email* ali *keyboard*, pomeni _tipkati_.
 T *He is not my type* v pogovornem jeziku pomeni, da on ni moj _tip_.
-I *Type* je _tipkati_ s tipkami, *write* pa pisati s peresom ali na splošno sestavljati besedilo.
+I *Type* je _tipkati_ s tipkami, *write* pa pisati s pisalom ali na splošno sestavljati besedilo.
 I Za zvezo *type of* je samostalnik navadno brez člena: *this type of car*, ne »this type of a car«.
 
 @ accident | Nesreča • Naključje
@@ -692,7 +692,7 @@ C vleči, povleči = Povleci vrata, ne potiskaj jih.
 C predal = Žlice so v zgornjem predalu.
 T Ob besedah *picture* in *pencil* pomeni _risati_, ob besedi *curtains* _povleči_, ob besedi *match* je _neodločen izid_, ob besedi *prize* _žrebanje_.
 T Pri _risanju_ svinčnik _povlečeš_ po papirju — tako sta pomena povezana.
-I *Draw* je s svinčnikom ali pisalom, *paint* pa z barvami in čopičem.
+I *Draw* je s svinčnikom ali drugim pisalom, *paint* pa z barvami in čopičem.
 I V pretekliku reci *drew*, ne »drawed«. V vsakdanjem govoru je »povleči« navadno *pull*.
 
 @ as | Kot (primerjava) • Ker • Medtem ko • Kot (poklic, vloga)
