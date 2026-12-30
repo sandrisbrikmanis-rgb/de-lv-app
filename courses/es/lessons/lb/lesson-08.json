@@ -13,12 +13,12 @@
       {
        "id": "d.1",
        "es": "El profesor viene. Todos los alumnos se levantan y saludan al profesor. Dicen: «¡Buenos días, señor profesor!».",
-       "lv": "De Léierer kënnt. All d’Schüler stinn op a gréissen de Léierer. Si soen: „Gudde Moien, Här Léierer!“"
+       "lv": "De Schoulmeeschter kënnt. All d’Schüler stinn op a gréissen de Schoulmeeschter. Si soen: „Gudde Moien, Här Schoulmeeschter!“"
       },
       {
        "id": "d.2",
        "es": "El profesor saluda a los alumnos y dice: «Niños, ¡sentaos!».",
-       "lv": "De Léierer gréisst d’Schüler a seet: „Kanner, setzt iech!“"
+       "lv": "De Schoulmeeschter gréisst d’Schüler a seet: „Kanner, setzt iech!“"
       },
       {
        "id": "d.3",
@@ -28,12 +28,12 @@
       {
        "id": "d.4",
        "es": "El profesor pregunta a los alumnos, pero Pablo habla en voz muy baja.",
-       "lv": "De Léierer freet d’Schüler, awer de Pablo schwätzt ganz lues."
+       "lv": "De Schoulmeeschter freet d’Schüler, awer de Pablo schwätzt ganz lues."
       },
       {
        "id": "d.5",
        "es": "El profesor dice: «Pablo, ¡no hables en voz baja, habla en voz alta!».",
-       "lv": "De Léierer seet: „Pablo, schwätz net lues, schwätz haart!“"
+       "lv": "De Schoulmeeschter seet: „Pablo, schwätz net lues, schwätz haart!“"
       },
       {
        "id": "d.6",
@@ -43,7 +43,7 @@
       {
        "id": "d.7",
        "es": "El profesor dice: «Luis, ¡coge el libro y lee!».",
-       "lv": "De Léierer seet: „Luis, huel d’Buch a lies!“"
+       "lv": "De Schoulmeeschter seet: „Luis, huel d’Buch a lies!“"
       },
       {
        "id": "d.8",
@@ -58,7 +58,7 @@
       {
        "id": "d.10",
        "es": "El profesor dice: «¡Leed en voz alta y claro!».",
-       "lv": "De Léierer seet: „Liest haart an däitlech!“"
+       "lv": "De Schoulmeeschter seet: „Liest haart an däitlech!“"
       },
       {
        "id": "d.11",
@@ -73,7 +73,7 @@
       {
        "id": "d.13",
        "es": "Por fin el profesor cuenta una historia y los alumnos escuchan.",
-       "lv": "Endlech erzielt de Léierer eng Geschicht, an d’Schüler lauschteren no."
+       "lv": "Endlech erzielt de Schoulmeeschter eng Geschicht, an d’Schüler lauschteren no."
       },
       {
        "id": "d.14",
@@ -83,7 +83,7 @@
       {
        "id": "d.15",
        "es": "Es el molinero. Son tres molineros.",
-       "lv": "Dat ass de Mëller. Dat sinn dräi Mëller."
+       "lv": "Dat ass de Mëller. Dat sinn dräi Mëlleren."
       },
       {
        "id": "d.16",
@@ -98,7 +98,7 @@
       {
        "id": "d.18",
        "es": "Es el sastre. Son los sastres.",
-       "lv": "Dat ass de Schneider. Dat sinn d’Schneider."
+       "lv": "Dat ass de Schneider. Dat sinn d’Schneideren."
       },
       {
        "id": "d.19",
@@ -362,7 +362,7 @@
       },
       {
        "id": "i.3",
-       "lv": "A Spuenie gi c virun e an i an och z ausgeschwat wéi th: *decir* (déTHIR), *voz* (both), *zapatero* (thapaTÉro)."
+       "lv": "A Spuenie ginn c virun e an i an och z ausgeschwat wéi th: *decir* (déTHIR), *voz* (both), *zapatero* (thapaTÉro)."
       },
       {
        "id": "i.4",
@@ -659,7 +659,7 @@
       {
        "id": "t.1",
        "type": "translate",
-       "lv": "Gréiss de Léierer an d’Léierin!",
+       "lv": "Gréiss de Schoulmeeschter an d’Léierin!",
        "es": "¡Saluda al profesor y a la profesora!"
       },
       {
@@ -788,7 +788,7 @@
       {
        "id": "t.20",
        "type": "translate",
-       "lv": "Här Léierer, setzt Iech w.e.g.!",
+       "lv": "Här Schoulmeeschter, setzt Iech w.e.g.!",
        "es": "Señor profesor, ¡siéntese, por favor!"
       }
      ]

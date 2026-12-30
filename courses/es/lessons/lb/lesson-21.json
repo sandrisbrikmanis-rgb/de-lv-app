@@ -13,12 +13,12 @@
       {
        "id": "d.1",
        "es": "Los leñadores trabajan en el granero.",
-       "lv": "D’Holzfäller schaffen an der Schäier."
+       "lv": "D’Bëschaarbechter schaffen an der Scheier."
       },
       {
        "id": "d.2",
        "es": "Sierran y parten leña.",
-       "lv": "Si seeën a spalen Holz."
+       "lv": "Si seeën a splécken Holz."
       },
       {
        "id": "d.3",
@@ -28,7 +28,7 @@
       {
        "id": "d.4",
        "es": "Dos hombres sierran con una sierra; un hombre parte la leña con un hacha.",
-       "lv": "Zwee Männer seeë mat enger Seeg; ee Mann hackt d’Brennholz mat enger Aaxt."
+       "lv": "Zwee Männer seeë mat enger See; ee Mann spléckt d’Brennholz mat enger Aaxt."
       },
       {
        "id": "d.5",
@@ -48,12 +48,12 @@
       {
        "id": "d.8",
        "es": "Quiere ir al granero.",
-       "lv": "Hie wëll an d’Schäier goen."
+       "lv": "Hie wëll an d’Scheier goen."
       },
       {
        "id": "d.9",
        "es": "Quiere ayudar a los leñadores.",
-       "lv": "Hie wëll den Holzfäller hëllefen."
+       "lv": "Hie wëll de Bëschaarbechter hëllefen."
       },
       {
        "id": "d.10",
@@ -83,7 +83,7 @@
       {
        "id": "d.15",
        "es": "El padre sale del granero.",
-       "lv": "De Papp kënnt aus der Schäier."
+       "lv": "De Papp kënnt aus der Scheier."
       },
       {
        "id": "d.16",
@@ -93,7 +93,7 @@
       {
        "id": "d.17",
        "es": "La granjera sale de la cocina.",
-       "lv": "D’Bäierin kënnt aus der Kichen."
+       "lv": "D’Bauerefra kënnt aus der Kichen."
       },
       {
        "id": "d.18",
@@ -138,7 +138,7 @@
       {
        "id": "v.1",
        "es": "el leñador",
-       "lv": "den Holzfäller",
+       "lv": "de Bëschaarbechter",
        "ipa": "él lénjaDOR"
       },
       {
@@ -150,7 +150,7 @@
       {
        "id": "v.3",
        "es": "partir leña",
-       "lv": "Holz spalen",
+       "lv": "Holz splécken",
        "ipa": "parTIR LÉnja"
       },
       {
@@ -264,7 +264,7 @@
       {
        "id": "v.23",
        "es": "el granero",
-       "lv": "d’Schäier",
+       "lv": "d’Scheier",
        "ipa": "él graNÉro"
       },
       {
@@ -318,7 +318,7 @@
       {
        "id": "v.32",
        "es": "la sierra",
-       "lv": "d’Seeg",
+       "lv": "d’See",
        "ipa": "la SSJÉrra"
       },
       {
@@ -336,7 +336,7 @@
       {
        "id": "v.35",
        "es": "quitar de",
-       "lv": "ofhuelen vun",
+       "lv": "ofhuele vun",
        "ipa": "kiTAR dé"
       },
       {
@@ -354,7 +354,7 @@
       {
        "id": "v.38",
        "es": "el bolsillo",
-       "lv": "d’Posch",
+       "lv": "d’Täsch",
        "ipa": "él bolSSIjo"
       },
       {
@@ -427,7 +427,7 @@
       {
        "id": "g2.2",
        "es": "La granjera está en la cocina.",
-       "lv": "D’Bäierin ass an der Kichen."
+       "lv": "D’Bauerefra ass an der Kichen."
       },
       {
        "id": "g2.3",
@@ -478,12 +478,12 @@
       {
        "id": "g3.2",
        "es": "¿Adónde va? — Va al granero.",
-       "lv": "Wouhi geet hien? — An d’Schäier."
+       "lv": "Wouhi geet hien? — An d’Scheier."
       },
       {
        "id": "g3.3",
        "es": "¿Dónde trabaja? — Trabaja en el granero.",
-       "lv": "Wou schafft hien? — An der Schäier."
+       "lv": "Wou schafft hien? — An der Scheier."
       }
      ],
      "id": "g-trisj"
@@ -726,19 +726,19 @@
       {
        "id": "t.1",
        "type": "translate",
-       "lv": "All d’Hefter sinn an der Mapp.",
+       "lv": "All d’Hefter sinn am Schoulsak.",
        "es": "Todos los cuadernos están en la mochila."
       },
       {
        "id": "t.2",
        "type": "translate",
-       "lv": "Ech huelen d’Hefter aus der Mapp.",
+       "lv": "Ech huelen d’Hefter aus dem Schoulsak.",
        "es": "Saco los cuadernos de la mochila."
       },
       {
        "id": "t.3",
        "type": "translate",
-       "lv": "Ech huelen d’Auer aus der Posch.",
+       "lv": "Ech huelen d’Auer aus der Täsch.",
        "es": "Saco el reloj del bolsillo."
       },
       {
@@ -813,13 +813,13 @@
       {
        "id": "t.13",
        "type": "translate",
-       "lv": "Mir komme vum Léierer.",
+       "lv": "Mir komme vum Schoulmeeschter.",
        "es": "Venimos de casa del profesor."
       },
       {
        "id": "t.14",
        "type": "translate",
-       "lv": "All komme vum Frënd, vun der Frëndin a vum Léierer.",
+       "lv": "Alleguer komme vum Frënd, vun der Frëndin a vum Schoulmeeschter.",
        "es": "Todos vienen de casa del amigo, de la amiga y del profesor."
       }
      ]

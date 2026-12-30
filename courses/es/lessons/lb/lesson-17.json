@@ -73,12 +73,12 @@
       {
        "id": "d.13",
        "es": "La conserje tiene un trapo.",
-       "lv": "D’Concierge huet e Lomp."
+       "lv": "D’Concierge huet eng Lomp."
       },
       {
        "id": "d.14",
        "es": "Quita el polvo con el trapo.",
-       "lv": "Si wëscht de Stëbs mam Lomp of."
+       "lv": "Si wëscht de Stëbs mat der Lomp of."
       },
       {
        "id": "d.15",
@@ -207,7 +207,7 @@
       {
        "id": "v.15",
        "es": "el trapo",
-       "lv": "de Lomp",
+       "lv": "d’Lomp",
        "ipa": "él TRApo"
       },
       {
@@ -309,7 +309,7 @@
       {
        "id": "v.32",
        "es": "la sierra",
-       "lv": "d’Seeg",
+       "lv": "d’See",
        "ipa": "la SSJÉrra"
       },
       {
@@ -351,7 +351,7 @@
       {
        "id": "v.39",
        "es": "la prima",
-       "lv": "d’Kusinn",
+       "lv": "d’Kusin",
        "ipa": "la PRIma"
       }
      ]
@@ -413,7 +413,7 @@
       {
        "id": "g3.4",
        "es": "con el trapo",
-       "lv": "mam Lomp"
+       "lv": "mat der Lomp"
       },
       {
        "id": "g3.5",
@@ -533,7 +533,7 @@
      "items": [
       {
        "id": "g7.1",
-       "lv": "*barrer* a *limpiar* heeschen allebéid „propper maachen“, awer si ginn anescht benotzt: Dat éischt heescht „kieren“, dat zweet „botzen“ oder „wëschen“."
+       "lv": "*barrer* a *limpiar* heeschen alle béid „propper maachen“, awer si ginn anescht benotzt: Dat éischt heescht „kieren“, dat zweet „botzen“ oder „wëschen“."
       },
       {
        "id": "g7.2",
@@ -548,7 +548,7 @@
       {
        "id": "g7.4",
        "es": "limpiar, quitar el polvo",
-       "lv": "mam Lomp wëschen, de Stëbs ofwëschen"
+       "lv": "mat der Lomp wëschen, de Stëbs ofwëschen"
       },
       {
        "id": "g7.5",
@@ -813,7 +813,7 @@
       {
        "id": "t.25",
        "type": "translate",
-       "lv": "De Brudder geet mam Papp, mat der Mamm, mam Léierer, mam Monni, mat der Tatta, mam Koseng, mat der Kusinn.",
+       "lv": "De Brudder geet mam Papp, mat der Mamm, mam Schoulmeeschter, mam Monni, mat der Tatta, mam Koseng, mat der Kusin.",
        "es": "El hermano va con el padre, con la madre, con el profesor, con el tío, con la tía, con el primo, con la prima."
       }
      ]

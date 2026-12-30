@@ -93,7 +93,7 @@
       {
        "id": "d.17",
        "es": "¡Echa el agua en la jarra!",
-       "lv": "Schëdd d’Waasser an d’Kan!"
+       "lv": "Schëtt d’Waasser an d’Kan!"
       },
       {
        "id": "d.18",
@@ -278,7 +278,7 @@
       {
        "id": "v.26",
        "es": "la mochila",
-       "lv": "d’Mapp (fir an d’Schoul)",
+       "lv": "de Schoulsak",
        "ipa": "la moTSCHIla"
       },
       {
@@ -332,13 +332,13 @@
       {
        "id": "v.35",
        "es": "la baya, las bayas",
-       "lv": "d’Beer, d’Beeren",
+       "lv": "d’Bier, d’Bier (Plural)",
        "ipa": "la BAja, las BAjas"
       },
       {
        "id": "v.36",
        "es": "recoger",
-       "lv": "sichen (Beeren)",
+       "lv": "plécken (Bier)",
        "ipa": "rékoCHÉR"
       },
       {
@@ -385,7 +385,7 @@
       {
        "id": "g2.3",
        "es": "La granjera va a la cocina.",
-       "lv": "D’Bäierin geet an d’Kichen."
+       "lv": "D’Bauerefra geet an d’Kichen."
       }
      ],
      "id": "g-a"
@@ -435,7 +435,7 @@
       {
        "id": "g4.4",
        "es": "Meto los cuadernos en la mochila.",
-       "lv": "Ech leeën d’Hefter an d’Mapp."
+       "lv": "Ech leeën d’Hefter an de Schoulsak."
       }
      ],
      "id": "g-poner"
@@ -779,7 +779,7 @@
       {
        "id": "t.8",
        "type": "translate",
-       "lv": "Si siche Beeren am Bësch.",
+       "lv": "Si plécke Bier am Bësch.",
        "es": "Recogen bayas en el bosque.",
        "also": [
         "En el bosque recogen bayas."
@@ -788,7 +788,7 @@
       {
        "id": "t.9",
        "type": "translate",
-       "lv": "Si fannen am Bësch vill Beeren.",
+       "lv": "Si fannen am Bësch vill Bier.",
        "es": "Encuentran muchas bayas en el bosque.",
        "also": [
         "En el bosque encuentran muchas bayas."
@@ -809,7 +809,7 @@
       {
        "id": "t.12",
        "type": "translate",
-       "lv": "De Schüler leet d’Hefter an d’Mapp.",
+       "lv": "De Schüler leet d’Hefter an de Schoulsak.",
        "es": "El alumno mete los cuadernos en la mochila."
       },
       {
@@ -821,7 +821,7 @@
       {
        "id": "t.14",
        "type": "translate",
-       "lv": "D’Hefter sinn elo an der Mapp.",
+       "lv": "D’Hefter sinn elo am Schoulsak.",
        "es": "Los cuadernos están ahora en la mochila.",
        "also": [
         "Ahora los cuadernos están en la mochila."
@@ -830,7 +830,7 @@
       {
        "id": "t.15",
        "type": "translate",
-       "lv": "Wouhi geet de Léierer?",
+       "lv": "Wouhi geet de Schoulmeeschter?",
        "es": "¿Adónde va el profesor?"
       },
       {
@@ -845,13 +845,13 @@
       {
        "id": "t.17",
        "type": "translate",
-       "lv": "Wou sëtzt de Léierer?",
+       "lv": "Wou sëtzt de Schoulmeeschter?",
        "es": "¿Dónde está sentado el profesor?"
       },
       {
        "id": "t.18",
        "type": "translate",
-       "lv": "De Léierer sëtzt an der Klass.",
+       "lv": "De Schoulmeeschter sëtzt an der Klass.",
        "es": "El profesor está sentado en el aula."
       }
      ]

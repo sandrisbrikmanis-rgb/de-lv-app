@@ -103,7 +103,7 @@
       {
        "id": "d.19",
        "es": "A los niños les gusta comer manzanas, peras, ciruelas y cerezas.",
-       "lv": "D’Kanner iesse gär Äppel, Biren, Prommen a Kiischten."
+       "lv": "D’Kanner iesse gär Äppel, Bieren, Prommen a Kiischten."
       },
       {
        "id": "d.20",
@@ -128,12 +128,12 @@
       {
        "id": "d.24",
        "es": "Mamá, ¿podemos comer estas peras?",
-       "lv": "Mamm, dierfe mir dës Biren iessen?"
+       "lv": "Mamm, dierfe mir dës Bieren iessen?"
       },
       {
        "id": "d.25",
        "es": "No, niños, no debéis comer estas peras; no están maduras, están verdes.",
-       "lv": "Nee, Kanner, dës Bire sollt dir net iessen; si sinn net zeideg, si sinn onzeideg."
+       "lv": "Nee, Kanner, dës Biere sollt dir net iessen; si sinn net zeideg, si sinn onzeideg."
       }
      ]
     }
@@ -266,13 +266,13 @@
       {
        "id": "v.23",
        "es": "la pera",
-       "lv": "d’Bir",
+       "lv": "d’Bier",
        "ipa": "la PÉra"
       },
       {
        "id": "v.24",
        "es": "las peras",
-       "lv": "d’Biren",
+       "lv": "d’Bieren",
        "ipa": "las PÉras"
       },
       {
@@ -574,7 +574,7 @@
       {
        "id": "g6.3",
        "es": "A los niños les gusta comer peras.",
-       "lv": "D’Kanner iesse gär Biren."
+       "lv": "D’Kanner iesse gär Bieren."
       }
      ],
      "id": "g-gusta"
@@ -609,12 +609,12 @@
       {
        "id": "g8.2",
        "es": "La pera está madura.",
-       "lv": "D’Bir ass zeideg."
+       "lv": "D’Bier ass zeideg."
       },
       {
        "id": "g8.3",
        "es": "Las peras están verdes.",
-       "lv": "D’Bire sinn onzeideg."
+       "lv": "D’Biere sinn onzeideg."
       }
      ],
      "id": "g-maduro"
@@ -637,7 +637,7 @@
       },
       {
        "id": "i.3",
-       "lv": "A Spuenie gi c virun e an i an och z ausgeschwat wéi th: *cereza* (théRÉtha), *ciruela* (thiRUÉla), *manzana* (manTHAna)."
+       "lv": "A Spuenie ginn c virun e an i an och z ausgeschwat wéi th: *cereza* (théRÉtha), *ciruela* (thiRUÉla), *manzana* (manTHAna)."
       },
       {
        "id": "i.4",
@@ -700,19 +700,19 @@
       {
        "id": "t.7",
        "type": "translate",
-       "lv": "Ëss du en Apel oder eng Bir?",
+       "lv": "Ëss du en Apel oder eng Bier?",
        "es": "¿Comes una manzana o una pera?"
       },
       {
        "id": "t.8",
        "type": "translate",
-       "lv": "Ech iessen eng Bir.",
+       "lv": "Ech iessen eng Bier.",
        "es": "Como una pera."
       },
       {
        "id": "t.9",
        "type": "translate",
-       "lv": "Wéi schmaacht d’Bir?",
+       "lv": "Wéi schmaacht d’Bier?",
        "es": "¿Cómo está la pera?",
        "also": [
         "¿Qué tal está la pera?"
@@ -721,7 +721,7 @@
       {
        "id": "t.10",
        "type": "translate",
-       "lv": "D’Bir schmaacht ganz gutt.",
+       "lv": "D’Bier schmaacht ganz gutt.",
        "es": "La pera está muy buena."
       },
       {

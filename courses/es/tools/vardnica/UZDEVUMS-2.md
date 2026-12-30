@@ -1,0 +1,18 @@
+# Otrā lasīšana — 2. palīgs (tu NEesi autors)
+Spāņu kursa 21 nodarbība un 6 pamatu lapas valodā `<l>`, tava daļa `<A|B>` (ziņā). Vajag ĪSTU lasīšanu rindu pa rindai. Tikai ziņo; repo failus NELABO, git nelieto, citus palīgus nesauc, mapi `esv/.t` never vaļā. Raksti latviski.
+**Vispirms izlasi** `/home/claude/de-lv-app/courses/en/cards/tulk/<l>/NOTEIKUMI.md` (ja tāda nav, turpini) un, ja ir, `/home/claude/de-lv-app/courses/en/vardnica/kop/val/<l>.md`.
+## Kārtība (obligāti)
+- Lasi `/home/claude/w/esv/<l>/lasit/<daļa>/` failus pēc kārtas: **viens fails = viens `cat`**, tad žurnāla rinda un atzīmes, tad nākamais (to visu drīkst vienā Bash izsaukumā ar nākamā faila `cat`). Neapvieno, grep lasīšanas vietā nelieto, žurnālu uz priekšu neraksti.
+- Kopijā ir vairākas APZINĀTI ieliktas kontroles kļūdas; ja atrastas mazāk par 80 %, viss jālasa vēlreiz. Ziņo par to, ko redzi lasāmajā failā, arī ja citur ir pareizi.
+- Rinda: `nr | vieta | spāņu | latviešu | tulkojums {nr: izruna}`. Spāņu teikums nosaka nozīmi, latviešu to precizē. Izrunā skaties tikai, vai tā atbilst spāņu vārdam un nav acīmredzami kļūdaina; tās kļūdas ziņo ar izrunas nr.
+## Ko meklēt (DROŠAS kļūdas)
+Tulkojums nenozīmē to pašu (persona, skaitlis, laiks, noliegums, izlaists, pielikts vai cits vārds); artikuls ↔ dzimte ↔ galotne; locījums un rekcija; darbības vārda persona, laiks, veids; vietniekvārdi; prievārdi; vārdu kārta; kopā, šķirti, defise; komati pēc šīs valodas normas; diakritika; neesošs vārds; kalks no latviešu, spāņu, vācu, angļu vai krievu valodas; viltus draugs; skaidrojumā NEPATIESS apgalvojums par spāņu vai šo valodu (tulkots no latviešu, bet šai valodai neder); palicis latviešu vārds; viens un tas pats vārds dažādās rindās tulkots pretrunīgi.
+## Kursa likumi (NAV kļūda)
+Vārdi apzināti: bolígrafo = pildspalva, lápiz = zīmulis, goma = dzēšgumija, granjero = fermeris, conserje = skolas apkopējs, joven = jauniete. Spāņu personvārdi (kirilicā un grieķiski pārrakstīti). vosotros = jūs (daudzskaitlis), usted = pieklājīgi. „/” un „;” atdala variantus. Teikumi ir vienkārši un reizēm neparasti, jo lieto tikai jau mācītos vārdus: tas nav kļūda. Latviešu un spāņu tekstu un `*…*` nemaini (ja tur redzi kļūdu: `avots.txt`). Divas normā atļautas formas nav kļūda. Gaumes dēļ nemaini.
+Vietas, kur citās valodās bija kļūdas (pārbaudi, bet nemaini, ja labi): 88 (vosotros = vairāki cilvēki), 933, 1350, 1659 un 2490 (quedarse de pie = palikt stāvam), 1843, 2012, 2117, 2273/2340/2341 (baya = oga vispār), 2271, 2366/2367/2474/2486 (colgar = pakārt, darbība), 2484 (viene = nāk, ne ieiet), 2633, 2650, 2653 (con una llama clara), 2656 (21. kārtas skaitlis), 2768 (subo = nesu augšā), 2963, skaidrojumi par rr („mēles sitieni”).
+## Rīki (no `/home/claude/w/sv-es/courses/es/tools/vardnica`)
+`python3 v.py <l> <vārdi>` | `--es <spāņu vārds>` | `--kur '<regex>'` | `--r <nr>` | `--kart '<regex>'`. WebSearch un WebFetch drīkst (WebSearch ≤8); lapu, kas atsaka vai prasa cilvēka pārbaudi, neapiet. Drošu kļūdu ar `--kur` sameklē visur un ziņo katru vietu. Nozīmes maiņai vajag avotu; bez avota → `jautajumi-<daļa>.tsv`.
+## Izvade `/home/claude/w/esv/<l>/2/`
+- `atzimes-<daļa>.tsv`, 5 lauki ar TAB, bez galvas: nr, A (droša) | B (uzlabojums), aizstājamais teksts BURTISKI no tulkojuma (BEZ ailes zīmēm „|” un „{”; tik garš, lai rindā ir vienreiz; ja tulkojums ir viens vārds, viss tulkojums), jaunais teksts, iemesls latviski + likums vai avots.
+- `zurnals-<daļa>.txt`: fails, pirmais un pēdējais nr, apšaubītais vai „nekas”.
+Gala atbilde ≤5 rindas: izlasītie faili (godīgi, kuri ne), A/B skaits. Atzīmes neatkārto. Atļaujas logu negaidi: ja lapa uzreiz neatveras, ņem citu avotu.

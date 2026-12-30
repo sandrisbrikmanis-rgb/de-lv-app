@@ -13,7 +13,7 @@
       {
        "id": "d.1",
        "es": "¿Quién está sentado y pregunta? El profesor está sentado y pregunta.",
-       "lv": "Wie sëtzt a freet? De Léierer sëtzt a freet."
+       "lv": "Wie sëtzt a freet? De Schoulmeeschter sëtzt a freet."
       },
       {
        "id": "d.2",
@@ -28,7 +28,7 @@
       {
        "id": "d.4",
        "es": "¿A quién elogia el profesor? El profesor elogia al alumno.",
-       "lv": "Wie lueft de Léierer? De Léierer lueft de Schüler."
+       "lv": "Wie lueft de Schoulmeeschter? De Schoulmeeschter lueft de Schüler."
       },
       {
        "id": "d.5",
@@ -95,7 +95,7 @@
       {
        "id": "v.3",
        "es": "el profesor",
-       "lv": "de Léierer",
+       "lv": "de Schoulmeeschter",
        "ipa": "él proféSSOR"
       },
       {
@@ -244,17 +244,17 @@
       {
        "id": "g1.3",
        "es": "¿Quién pregunta? — El profesor.",
-       "lv": "Wie freet? — De Léierer."
+       "lv": "Wie freet? — De Schoulmeeschter."
       },
       {
        "id": "g1.4",
        "es": "¿A quién elogia el profesor? — Al alumno.",
-       "lv": "Wie lueft de Léierer? — De Schüler."
+       "lv": "Wie lueft de Schoulmeeschter? — De Schüler."
       },
       {
        "id": "g1.5",
        "es": "¿Qué coge el profesor? — Un libro.",
-       "lv": "Wat hëlt de Léierer? — E Buch."
+       "lv": "Wat hëlt de Schoulmeeschter? — E Buch."
       }
      ]
     },
@@ -332,12 +332,12 @@
       {
        "id": "g4.2",
        "es": "¿A quién pregunta el profesor?",
-       "lv": "Wie freet de Léierer (Objet)?"
+       "lv": "Wie freet de Schoulmeeschter (Objet)?"
       },
       {
        "id": "g4.3",
        "es": "El profesor pregunta al alumno.",
-       "lv": "De Léierer freet de Schüler."
+       "lv": "De Schoulmeeschter freet de Schüler."
       }
      ]
     },
@@ -351,7 +351,7 @@
       {
        "id": "g5.2",
        "es": "el profesor → la profesora",
-       "lv": "de Léierer → d’Léierin"
+       "lv": "de Schoulmeeschter → d’Léierin"
       },
       {
        "id": "g5.3",
@@ -429,13 +429,13 @@
       {
        "id": "t.5",
        "type": "translate",
-       "lv": "Wie vernennt de Léierer (Objet)?",
+       "lv": "Wie vernennt de Schoulmeeschter (Objet)?",
        "es": "¿A quién reprende el profesor?"
       },
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "De Léierer freet de Schüler.",
+       "lv": "De Schoulmeeschter freet de Schüler.",
        "es": "El profesor pregunta al alumno."
       },
       {

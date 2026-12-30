@@ -38,12 +38,12 @@
       {
        "id": "d.6",
        "es": "Después coge la navaja.",
-       "lv": "Dann hëlt hien d’Poschemesser."
+       "lv": "Dann hëlt hien d’Täschemesser."
       },
       {
        "id": "d.7",
        "es": "Abre la navaja.",
-       "lv": "Hie klappt d’Poschemesser op."
+       "lv": "Hie klappt d’Täschemesser op."
       },
       {
        "id": "d.8",
@@ -58,7 +58,7 @@
       {
        "id": "d.10",
        "es": "Deja la navaja.",
-       "lv": "Hie leet d’Poschemesser of."
+       "lv": "Hie leet d’Täschemesser of."
       },
       {
        "id": "d.11",
@@ -138,7 +138,7 @@
       {
        "id": "d.26",
        "es": "Es un trineo. Son diez trineos.",
-       "lv": "Dat ass e Schlitt. Dat sinn zéng Schlitten."
+       "lv": "Dat ass e Schlitt. Dat sinn zéng Schlitter."
       },
       {
        "id": "d.27",
@@ -173,7 +173,7 @@
       {
        "id": "d.33",
        "es": "El trineo es ligero. Los trineos son ligeros.",
-       "lv": "De Schlitt ass liicht. D’Schlitte si liicht."
+       "lv": "De Schlitt ass liicht. D’Schlitterr si liicht."
       }
      ]
     }
@@ -218,7 +218,7 @@
       {
        "id": "v.7",
        "es": "la navaja",
-       "lv": "d’Poschemesser",
+       "lv": "d’Täschemesser",
        "ipa": "la naBAcha"
       },
       {
@@ -421,7 +421,7 @@
       },
       {
        "id": "i.3",
-       "lv": "A Spuenie gi c virun e an i an och z ausgeschwat wéi th: *cinco* (THINko), *diez* (djéth), *lápiz* (LApith)."
+       "lv": "A Spuenie ginn c virun e an i an och z ausgeschwat wéi th: *cinco* (THINko), *diez* (djéth), *lápiz* (LApith)."
       },
       {
        "id": "i.4",
@@ -573,7 +573,7 @@
      "items": [
       {
        "id": "g5.1",
-       "lv": "D’Wuert *el trineo* gëtt am Singular an am Plural benotzt, wéi am Lëtzebuergeschen de Schlitt — d’Schlitten: *un trineo, diez trineos*."
+       "lv": "D’Wuert *el trineo* gëtt am Singular an am Plural benotzt, wéi am Lëtzebuergeschen de Schlitt — d’Schlitter: *un trineo, diez trineos*."
       }
      ]
     },
@@ -789,13 +789,13 @@
       {
        "id": "t.16",
        "type": "translate",
-       "lv": "Wat mécht de Léierer?",
+       "lv": "Wat mécht de Schoulmeeschter?",
        "es": "¿Qué hace el profesor?"
       },
       {
        "id": "t.17",
        "type": "translate",
-       "lv": "De Léierer hëlt e Messer a mécht de Bläistëft spatz.",
+       "lv": "De Schoulmeeschter hëlt e Messer a mécht de Bläistëft spatz.",
        "es": "El profesor coge un cuchillo y le saca punta al lápiz."
       },
       {

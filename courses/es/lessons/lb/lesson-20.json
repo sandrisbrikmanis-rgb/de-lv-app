@@ -2,7 +2,7 @@
  "id": "lesson20",
  "title": "Lektioun 20",
  "subtitle": "la casa, d’Stäck, de (aus wat?), al / del",
- "intro": "Zwanzegst Lektioun: d’Haus, d’Stäck, Uerdnungszuelen, Material mat de an Zäitausdréck.",
+ "intro": "Zwanzegst Lektioun: d’Haus, d’Stäck, Ordinalzuelen, Material mat de an Zäitausdréck.",
  "sections": [
   {
    "key": "teksts",
@@ -68,7 +68,7 @@
       {
        "id": "d.12",
        "es": "El deshollinador sube al tejado y limpia las chimeneas.",
-       "lv": "De Kamäinsfeeër klëmmt op den Daach a botzt d’Kamäiner."
+       "lv": "De Schaarschtechbotzer klëmmt op den Daach a botzt d’Kamäiner."
       },
       {
        "id": "d.13",
@@ -123,7 +123,7 @@
       {
        "id": "d.23",
        "es": "Pronto la leña arde con una llama clara y brillante.",
-       "lv": "D’Brennholz brennt geschwënn mat enger heller, blénkeger Flam."
+       "lv": "D’Brennholz brennt geschwë mat enger heller, blénkeger Flam."
       }
      ]
     }
@@ -228,7 +228,7 @@
       {
        "id": "v.16",
        "es": "el deshollinador",
-       "lv": "de Kamäinsfeeër",
+       "lv": "de Schaarschtechbotzer",
        "ipa": "él déssojinaDOR"
       },
       {
@@ -330,7 +330,7 @@
       {
        "id": "v.33",
        "es": "el leñador",
-       "lv": "den Holzfäller",
+       "lv": "de Bëschaarbechter",
        "ipa": "él lénjaDOR"
       },
       {
@@ -348,7 +348,7 @@
       {
        "id": "v.36",
        "es": "la cómoda",
-       "lv": "d’Kommoud",
+       "lv": "d’Komoud",
        "ipa": "la KOmoda"
       },
       {
@@ -410,11 +410,11 @@
      "id": "g-stavs"
     },
     {
-     "title": "Uerdnungszuelen",
+     "title": "Ordinalzuelen",
      "items": [
       {
        "id": "g2.1",
-       "lv": "D’Uerdnungszuel riicht sech am Geschlecht nom Substantiv: *el cuarto piso*, *la cuarta planta*. *primero* an *tercero* verléiere virun engem männleche Substantiv den -o: *el primer piso*, *el tercer piso*."
+       "lv": "D’Ordinalzuel riicht sech am Geschlecht nom Substantiv: *el cuarto piso*, *la cuarta planta*. *primero* an *tercero* verléiere virun engem männleche Substantiv den -o: *el primer piso*, *el tercer piso*."
       },
       {
        "id": "g2.2",
@@ -554,7 +554,7 @@
       {
        "id": "g6.4",
        "es": "el deshollinador",
-       "lv": "de Kamäinsfeeër"
+       "lv": "de Schaarschtechbotzer"
       },
       {
        "id": "g6.5",
@@ -619,7 +619,7 @@
       {
        "id": "g8.3",
        "es": "El deshollinador sube al tejado.",
-       "lv": "De Kamäinsfeeër klëmmt op den Daach."
+       "lv": "De Schaarschtechbotzer klëmmt op den Daach."
       }
      ],
      "id": "g-subir"
@@ -852,7 +852,7 @@
       {
        "id": "t.12",
        "type": "translate",
-       "lv": "Wouhi klëmmt de Kamäinsfeeër?",
+       "lv": "Wouhi klëmmt de Schaarschtechbotzer?",
        "es": "¿Adónde sube el deshollinador?"
       },
       {
@@ -906,13 +906,13 @@
       {
        "id": "t.21",
        "type": "translate",
-       "lv": "Wouhi muss du d’Holz droen?",
+       "lv": "Wouhi muss du d’Brennholz droen?",
        "es": "¿Adónde tienes que llevar la leña?"
       },
       {
        "id": "t.22",
        "type": "translate",
-       "lv": "Wouhi stéchs du d’Holz?",
+       "lv": "Wouhi stéchs du d’Brennholz?",
        "es": "¿Dónde metes la leña?"
       },
       {

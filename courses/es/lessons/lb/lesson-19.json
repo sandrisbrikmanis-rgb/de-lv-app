@@ -113,7 +113,7 @@
       {
        "id": "d.21",
        "es": "¿Dónde pone la granjera la silla?",
-       "lv": "Wouhi stellt d’Bäierin de Stull?"
+       "lv": "Wouhi stellt d’Bauerefra de Stull?"
       },
       {
        "id": "d.22",
@@ -293,7 +293,7 @@
       {
        "id": "v.26",
        "es": "el granero",
-       "lv": "d’Schäier",
+       "lv": "d’Scheier",
        "ipa": "él graNÉro"
       },
       {
@@ -581,7 +581,7 @@
       {
        "id": "g5.3",
        "es": "El profesor entra en el aula.",
-       "lv": "De Léierer geet an d’Klass eran."
+       "lv": "De Schoulmeeschter geet an d’Klass eran."
       },
       {
        "id": "g5.4",
@@ -810,7 +810,7 @@
       {
        "id": "t.1",
        "type": "translate",
-       "lv": "De Léierer kënnt an d’Klass.",
+       "lv": "De Schoulmeeschter kënnt an d’Klass.",
        "es": "El profesor viene al aula.",
        "also": [
         "El profesor entra en el aula."
@@ -840,7 +840,7 @@
       {
        "id": "t.5",
        "type": "translate",
-       "lv": "Da rifft de Léierer e Schüler op.",
+       "lv": "Da rifft de Schoulmeeschter e Schüler op.",
        "es": "Después el profesor llama a un alumno.",
        "also": [
         "Luego el profesor llama a un alumno."
@@ -861,7 +861,7 @@
       {
        "id": "t.8",
        "type": "translate",
-       "lv": "Hien nennt a weist dem Léierer d’Stied, d’Bierger an d’Flëss.",
+       "lv": "Hien nennt a weist dem Schoulmeeschter d’Stied, d’Bierger an d’Flëss.",
        "es": "Nombra y le muestra al profesor las ciudades, las montañas y los ríos.",
        "also": [
         "Nombra y muestra al profesor las ciudades, las montañas y los ríos."
@@ -870,7 +870,7 @@
       {
        "id": "t.9",
        "type": "translate",
-       "lv": "Esou schafft de Léierer an der Klass.",
+       "lv": "Esou schafft de Schoulmeeschter an der Klass.",
        "es": "Así trabaja el profesor en el aula."
       }
      ]
