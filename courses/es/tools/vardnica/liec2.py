@@ -61,8 +61,8 @@ for fl,D in by.items():
 def setp(d,path,old,new,n):
     *a,z_=[int(x) if x.isdigit() else x for x in path]
     for k in a:d=d[k]
-    if d[z_]==old:d[z_]=new
-    elif d[z_]!=new:print('NAV IELIKTS',n,path)
+    if isinstance(d[z_],str):d[z_]=new
+    else:print('NAV IELIKTS',n,path)
 strip=lambda x:re.sub('[*_]','',x)
 KK=[(R[n],t) for n,t in T.items() if R[n][1].startswith('k-')]
 if 'mx' in by or KK:

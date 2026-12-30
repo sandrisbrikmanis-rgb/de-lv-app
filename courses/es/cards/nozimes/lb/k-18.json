@@ -476,14 +476,14 @@
   "level": "A1",
   "es": "la comida",
   "type": "POLY",
-  "translation": "Iessen • Molzäit • Mëttegiessen",
+  "translation": "Iessen • Molzecht • Mëttegiessen",
   "forms": [
    "comida",
    "comidas"
   ],
   "explanation": [
-   "Haaptiddi: comida ass d’Iessen am Allgemengen, eng eenzel Molzäit an a Spuenien och d’Mëttegiessen.",
-   "Mat Wierder wéi rica, mexicana, comprar ass et d’Iessen. Mat enger Zuel oder cada (tres comidas al día, cada comida) ass et eng Molzäit. Mat enger Auerzäit oder después de la comida ass et dacks d’Mëttegiessen.",
+   "Haaptiddi: comida ass d’Iessen am Allgemengen, eng eenzel Molzecht an a Spuenien och d’Mëttegiessen.",
+   "Mat Wierder wéi rica, mexicana, comprar ass et d’Iessen. Mat enger Zuel oder cada (tres comidas al día, cada comida) ass et eng Molzecht. Mat enger Auerzäit oder después de la comida ass et dacks d’Mëttegiessen.",
    "A Spuenien ësst een d’Mëttegiesse spéit, normalerweis géint zwou oder dräi Auer."
   ],
   "examples": [
@@ -493,7 +493,7 @@
    },
    {
     "es": "Tome una pastilla después de cada comida.",
-    "lv": "Huelt no all Molzäit eng Pëll!"
+    "lv": "Huelt no all Molzecht eng Pëll!"
    },
    {
     "es": "La comida es a las dos.",
@@ -505,7 +505,7 @@
    },
    {
     "es": "Hago tres comidas al día.",
-    "lv": "Ech iessen dräi Molzäiten den Dag."
+    "lv": "Ech iessen dräi Molzechten den Dag."
    }
   ],
   "comparison": [
@@ -530,7 +530,7 @@
    "Wann eng Auerzäit derbäi steet, denk un d’Mëttegiessen: la comida de las dos."
   ],
   "important": [
-   "D’Molzäit owes ass la cena, net la comida.",
+   "D’Molzecht owes ass la cena, net la comida.",
    "D’Menüskaart ass la carta, mee ee bestëmmte Plat dovun ass el plato."
   ],
   "sectionAccents": {
@@ -541,7 +541,7 @@
      ],
      "purple": [
       "Iessen",
-      "Molzäit",
+      "Molzecht",
       "Mëttegiessen"
      ]
     },
@@ -557,7 +557,7 @@
      ],
      "purple": [
       "Iessen",
-      "Molzäit",
+      "Molzecht",
       "Mëttegiessen"
      ]
     },
@@ -588,7 +588,7 @@
      },
      "lv": {
       "purple": [
-       "Molzäit"
+       "Molzecht"
       ]
      }
     },
@@ -624,7 +624,7 @@
      },
      "lv": {
       "purple": [
-       "Molzäiten"
+       "Molzechten"
       ]
      }
     }
@@ -690,7 +690,7 @@
       "la comida"
      ],
      "purple": [
-      "Molzäit"
+      "Molzecht"
      ]
     },
     {
@@ -2367,7 +2367,7 @@
    },
    {
     "es": "El portero cogió el balón.",
-    "lv": "De Goalkeeper huet de Ball gefaangen."
+    "lv": "De Golkipp huet de Ball gefaangen."
    },
    {
     "es": "Todos los días cojo el metro.",
@@ -8618,7 +8618,7 @@
   "level": "A2",
   "es": "concluir",
   "type": "POLY",
-  "translation": "Ofschléissen • Schlussfolgeren",
+  "translation": "Ofschléissen • Schlussfollgeren",
   "forms": [
    "concluir",
    "concluye",
@@ -8627,8 +8627,8 @@
    "concluimos"
   ],
   "explanation": [
-   "Haaptiddi: concluir heescht, eng Aarbecht ofzeschléissen oder op en Enn ze kommen, mee mat que heescht et schlussfolgeren.",
-   "Concluir el trabajo heescht eng Aarbecht ofschléissen. Concluimos que es mejor esperar heescht „mir schlussfolgeren, datt et besser ass ze waarden“.",
+   "Haaptiddi: concluir heescht, eng Aarbecht ofzeschléissen oder op en Enn ze kommen, mee mat que heescht et schlussfollgeren.",
+   "Concluir el trabajo heescht eng Aarbecht ofschléissen. Concluimos que es mejor esperar heescht „mir schlussfollgeren, datt et besser ass ze waarden“.",
    "An engem Deel vun de Formen erschéngt en y: concluyo, concluyes, concluye, concluyen; an der Vergaangenheet concluí, concluyó."
   ],
   "examples": [
@@ -8638,7 +8638,7 @@
    },
    {
     "es": "El médico concluyó que era una alergia.",
-    "lv": "Den Dokter huet schlussgefolgert, datt et eng Allergie war."
+    "lv": "Den Dokter huet geschlussfollgert, datt et eng Allergie war."
    },
    {
     "es": "Tenemos que concluir el proyecto esta semana.",
@@ -8646,7 +8646,7 @@
    },
    {
     "es": "De todo esto concluimos que el plan funciona.",
-    "lv": "Aus all deem schlussfolgere mir, datt de Plang funktionéiert."
+    "lv": "Aus all deem schlussfollgere mir, datt de Plang funktionéiert."
    },
    {
     "es": "La fiesta concluye con un concierto.",
@@ -8666,12 +8666,12 @@
    },
    {
     "word": "la conclusión",
-    "meaning": "Konklusioun",
-    "example": "Es una conclusión lógica. – Dat ass eng logesch Konklusioun."
+    "meaning": "Conclusioun",
+    "example": "Es una conclusión lógica. – Dat ass eng logesch Conclusioun."
    }
   ],
   "tip": [
-   "Wann direkt que duerno kënnt, heescht et schlussfolgeren; bei enger Aarbecht oder enger Veranstaltung ofschléissen.",
+   "Wann direkt que duerno kënnt, heescht et schlussfollgeren; bei enger Aarbecht oder enger Veranstaltung ofschléissen.",
    "En conclusión um Enn vun enger Ried heescht „zum Schluss“ oder „zesummegefaasst“."
   ],
   "important": [
@@ -8687,7 +8687,7 @@
      ],
      "purple": [
       "ofzeschléissen",
-      "schlussfolgeren"
+      "schlussfollgeren"
      ]
     },
     {
@@ -8697,7 +8697,7 @@
      ],
      "purple": [
       "ofschléissen",
-      "schlussfolgeren"
+      "schlussfollgeren"
      ]
     },
     {
@@ -8733,7 +8733,7 @@
      },
      "lv": {
       "purple": [
-       "schlussgefolgert"
+       "geschlussfollgert"
       ]
      }
     },
@@ -8757,7 +8757,7 @@
      },
      "lv": {
       "purple": [
-       "schlussfolgere"
+       "schlussfollgere"
       ]
      }
     },
@@ -8809,7 +8809,7 @@
      },
      "meaning": {
       "purple": [
-       "Konklusioun"
+       "Conclusioun"
       ]
      }
     }
@@ -8820,7 +8820,7 @@
       "que"
      ],
      "purple": [
-      "schlussfolgeren",
+      "schlussfollgeren",
       "ofschléissen"
      ]
     },

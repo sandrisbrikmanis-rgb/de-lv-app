@@ -25,7 +25,7 @@
    },
    {
     "es": "Tuve la oportunidad de conocer a su familia.",
-    "lv": "Ech hat d’Geleeënheet, seng Famill kennenzeléieren."
+    "lv": "Ech hat d’Geleeënheet, seng Famill kennen ze léieren."
    },
    {
     "es": "Este sofá por cien euros es una oportunidad.",
@@ -946,8 +946,8 @@
    },
    {
     "word": "la pajarita",
-    "meaning": "Papillon (fir ëm den Hals)",
-    "example": "El camarero lleva pajarita. – De Garçon huet e Papillon un."
+    "meaning": "Méck (fir ëm den Hals)",
+    "example": "El camarero lleva pajarita. – De Garçon huet eng Méck un."
    }
   ],
   "tip": [
@@ -955,7 +955,7 @@
    "¿Qué mosca te ha picado? heescht „Wat ass an dech gefuer?“, wuertwiertlech „Wéi eng Méck huet dech gestach?“."
   ],
   "important": [
-   "De Papillon, deen een zum Hiem undeet, heescht la pajarita, net la mosca.",
+   "D’Méck, déi een zum Hiem undeet, heescht la pajarita, net la mosca.",
    "Estar mosca ass Ëmgangssprooch. Neutral ass sospechar — verdächtegen."
   ],
   "sectionAccents": {
@@ -1081,7 +1081,7 @@
      },
      "meaning": {
       "purple": [
-       "Papillon"
+       "Méck"
       ]
      }
     }
@@ -2264,13 +2264,13 @@
   "level": "A2",
   "es": "el corazón",
   "type": "POLY",
-  "translation": "Häerz • Schatz • Kärgehais",
+  "translation": "Häerz • Schatz • Batz",
   "forms": [
    "corazón",
    "corazones"
   ],
   "explanation": [
-   "Haaptiddi: corazón ass d’Häerz, als Uried — Schatz, mee beim Apel oder bei der Bier — d’Kärgehais.",
+   "Haaptiddi: corazón ass d’Häerz, als Uried — Schatz, mee beim Apel oder bei der Bier — de Batz.",
    "Als Uried steet et ouni Artikel: corazón oder corazón mío.",
    "Am Plural fält den Accent ewech: el corazón, los corazones."
   ],
@@ -2289,7 +2289,7 @@
    },
    {
     "es": "Quita el corazón de la manzana.",
-    "lv": "Huel d’Kärgehais aus dem Apel eraus."
+    "lv": "Huel de Batz aus dem Apel eraus."
    },
    {
     "es": "Tiene un corazón de oro.",
@@ -2314,7 +2314,7 @@
    }
   ],
   "tip": [
-   "Wann d’Wuert duerch e Komma getrennt ass, ass et d’Uried Schatz, wann no de eng Fruucht steet — Kärgehais, soss — Häerz.",
+   "Wann d’Wuert duerch e Komma getrennt ass, ass et d’Uried Schatz, wann no de eng Fruucht steet — Batz, soss — Häerz.",
    "De todo corazón heescht „vu ganzem Häerzen“."
   ],
   "important": [
@@ -2330,7 +2330,7 @@
      "purple": [
       "Häerz",
       "Schatz",
-      "Kärgehais"
+      "Batz"
      ]
     },
     {
@@ -2391,7 +2391,7 @@
      },
      "lv": {
       "purple": [
-       "Kärgehais"
+       "Batz"
       ]
      }
     },
@@ -2455,7 +2455,7 @@
      ],
      "purple": [
       "Schatz",
-      "Kärgehais",
+      "Batz",
       "Häerz"
      ]
     },
@@ -5020,7 +5020,7 @@
   "level": "A2",
   "es": "aparcar",
   "type": "POLY",
-  "translation": "Parken • Zréckstellen",
+  "translation": "Parken • Zeréckstellen",
   "forms": [
    "aparcar",
    "aparco",
@@ -5028,9 +5028,9 @@
    "aparcado"
   ],
   "explanation": [
-   "Haaptiddi: aparcar heescht en Auto parken, mee am iwwerdroene Sënn — eng Fro oder e Plang op méi spéit zréckstellen.",
+   "Haaptiddi: aparcar heescht en Auto parken, mee am iwwerdroene Sënn — eng Fro oder e Plang op méi spéit zeréckstellen.",
    "Am Sënn vu parke geet et och ouni Objet: aquí no se puede aparcar.",
-   "Zréckstellen: Nom Verb steet en abstrakt Wuert — aparcar un proyecto, aparcar un tema."
+   "Zeréckstellen: Nom Verb steet en abstrakt Wuert — aparcar un proyecto, aparcar un tema."
   ],
   "examples": [
    {
@@ -5047,11 +5047,11 @@
    },
    {
     "es": "Vamos a aparcar este tema hasta el lunes.",
-    "lv": "Mir stellen dësen Thema bis e Méindeg zréck."
+    "lv": "Mir stellen dësen Thema bis e Méindeg zeréck."
    },
    {
     "es": "El ayuntamiento ha aparcado el proyecto.",
-    "lv": "D’Gemeng huet de Projet zréckgestallt."
+    "lv": "D’Gemeng huet de Projet zeréckgestallt."
    }
   ],
   "comparison": [
@@ -5072,8 +5072,8 @@
    }
   ],
   "tip": [
-   "Wann coche, calle oder garaje do steet, heescht et parken, bei tema, plan oder proyecto — zréckstellen.",
-   "D’Bild ass einfach: Och en Thema kann een op engem Parking ofstellen a méi spéit drop zréckkommen."
+   "Wann coche, calle oder garaje do steet, heescht et parken, bei tema, plan oder proyecto — zeréckstellen.",
+   "D’Bild ass einfach: Och en Thema kann een op engem Parking ofstellen a méi spéit drop zeréckkommen."
   ],
   "important": [
    "An der Vergaangenheet schreift een d’Form fir yo mat qu: aparqué, net „aparcé“.",
@@ -5087,7 +5087,7 @@
      ],
      "purple": [
       "parken",
-      "zréckstellen"
+      "zeréckstellen"
      ]
     },
     {
@@ -5104,7 +5104,7 @@
       "aparcar un tema"
      ],
      "purple": [
-      "Zréckstellen"
+      "Zeréckstellen"
      ]
     }
    ],
@@ -5154,7 +5154,7 @@
      "lv": {
       "purple": [
        "stellen",
-       "zréck"
+       "zeréck"
       ]
      }
     },
@@ -5166,7 +5166,7 @@
      },
      "lv": {
       "purple": [
-       "zréckgestallt"
+       "zeréckgestallt"
       ]
      }
     }
@@ -5222,7 +5222,7 @@
      ],
      "purple": [
       "parken",
-      "zréckstellen"
+      "zeréckstellen"
      ]
     },
     {}

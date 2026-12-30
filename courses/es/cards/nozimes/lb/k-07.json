@@ -1583,7 +1583,7 @@
   "level": "B1",
   "es": "dictar",
   "type": "POLY",
-  "translation": "Diktéieren • Verkënnen (en Urteel)",
+  "translation": "Diktéieren • Verkënnegen (en Urteel)",
   "forms": [
    "dictar",
    "dicta",
@@ -1591,18 +1591,18 @@
    "dictado"
   ],
   "explanation": [
-   "Haaptiddi: dictar bedeit en Text diktéieren, deen een aneren opschreift, an och offiziell en Urteel verkënnen.",
-   "Viru Geriicht seet een dictar sentencia — en Urteel verkënnen. Dat mécht de Riichter.",
+   "Haaptiddi: dictar bedeit en Text diktéieren, deen een aneren opschreift, an och offiziell en Urteel verkënnegen.",
+   "Viru Geriicht seet een dictar sentencia — en Urteel verkënnegen. Dat mécht de Riichter.",
    "D’Forme si reegelméisseg: dicto, dicta, dictó, ha dictado."
   ],
   "examples": [
    {
     "es": "La profesora dicta un texto corto.",
-    "lv": "D’Proffin diktéiert e kuerzen Text."
+    "lv": "D’Proff diktéiert e kuerzen Text."
    },
    {
     "es": "El juez dictó sentencia ayer.",
-    "lv": "De Riichter huet gëschter d’Urteel verkënnt."
+    "lv": "De Riichter huet gëschter d’Urteel verkënnegt."
    },
    {
     "es": "¿Me puedes dictar el número?",
@@ -1610,7 +1610,7 @@
    },
    {
     "es": "El tribunal ha dictado una sentencia justa.",
-    "lv": "D’Geriicht huet e gerecht Urteel verkënnt."
+    "lv": "D’Geriicht huet e gerecht Urteel verkënnegt."
    },
    {
     "es": "El jefe dicta las cartas a su secretario.",
@@ -1635,7 +1635,7 @@
    }
   ],
   "tip": [
-   "Mat texto, carta oder número heescht et diktéieren. Mat sentencia heescht et verkënnen.",
+   "Mat texto, carta oder número heescht et diktéieren. Mat sentencia heescht et verkënnegen.",
    "En Diktat an der Schoul ass el dictado: Hoy tenemos un dictado. — Haut hu mir en Diktat."
   ],
   "important": [
@@ -1650,7 +1650,7 @@
      ],
      "purple": [
       "diktéieren",
-      "verkënnen"
+      "verkënnegen"
      ]
     },
     {
@@ -1658,7 +1658,7 @@
       "dictar sentencia"
      ],
      "purple": [
-      "verkënnen"
+      "verkënnegen"
      ]
     },
     {
@@ -1691,7 +1691,7 @@
      },
      "lv": {
       "purple": [
-       "verkënnt"
+       "verkënnegt"
       ]
      }
     },
@@ -1715,7 +1715,7 @@
      },
      "lv": {
       "purple": [
-       "verkënnt"
+       "verkënnegt"
       ]
      }
     },
@@ -1781,7 +1781,7 @@
      ],
      "purple": [
       "diktéieren",
-      "verkënnen"
+      "verkënnegen"
      ]
     },
     {
@@ -1828,7 +1828,7 @@
    },
    {
     "es": "La intérprete de esta canción es italiana.",
-    "lv": "D’Interpretin vun dësem Lidd ass Italienerin."
+    "lv": "D’Interpretin vun dësem Lidd ass Italieenerin."
    },
    {
     "es": "Mi prima es intérprete de japonés.",
@@ -2041,7 +2041,7 @@
   "explanation": [
    "Haaptiddi: yema ass dat Giel vum Ee, also d’Eegiel, mee la yema del dedo ass d’Fangerspëtzt, mat där een eppes beréiert.",
    "An der Kiche geet meeschtens dat eent Wuert duer: la yema. Bei der Hand seet een et méi komplett: la yema del dedo.",
-   "Am Plural kënne las yemas d’Eegieler sinn oder las yemas de los dedos — d’Fangerspëtzten."
+   "Am Plural kënne las yemas d’Eegiel sinn oder las yemas de los dedos — d’Fangerspëtzten."
   ],
   "examples": [
    {
@@ -2054,7 +2054,7 @@
    },
    {
     "es": "La crema lleva cuatro yemas.",
-    "lv": "An der Crème si véier Eegieler."
+    "lv": "An der Crème si véier Eegiel."
    },
    {
     "es": "Toca la tela con las yemas de los dedos.",
@@ -2114,7 +2114,7 @@
       "las yemas de los dedos"
      ],
      "purple": [
-      "Eegieler",
+      "Eegiel",
       "Fangerspëtzten"
      ]
     }
@@ -2152,7 +2152,7 @@
      },
      "lv": {
       "purple": [
-       "Eegieler"
+       "Eegiel"
       ]
      }
     },
@@ -5263,7 +5263,7 @@
   ],
   "important": [
    "„Am Spill fuddelen“ heescht hacer trampas, net „jugar trampas“.",
-   "Verwiessel la trampa net mat la trampilla: dat ass eng Luk am Buedem oder am Plaffong."
+   "Verwiessel la trampa net mat la trampilla: dat ass eng Trapp am Buedem oder am Plaffong."
   ],
   "sectionAccents": {
    "explanation": [
@@ -5461,7 +5461,7 @@
    },
    {
     "es": "El pavo real tiene plumas azules.",
-    "lv": "De Po huet blo Fiederen."
+    "lv": "De Pohunn huet blo Fiederen."
    },
    {
     "es": "Le regalaron una pluma muy cara.",
@@ -7034,7 +7034,7 @@
    },
    {
     "es": "Los guías conocen bien la montaña.",
-    "lv": "D’Guide kennen d’Bierger gutt."
+    "lv": "D’Guidë kennen d’Bierger gutt."
    }
   ],
   "comparison": [
@@ -7146,7 +7146,7 @@
      },
      "lv": {
       "purple": [
-       "Guide"
+       "Guidë"
       ]
      }
     }
@@ -9725,15 +9725,15 @@
   "level": "B1",
   "es": "el rumor",
   "type": "POLY",
-  "translation": "Rumeur • Rauschen",
+  "translation": "Rumeur • Gedauschs",
   "forms": [
    "rumor",
    "rumores"
   ],
   "explanation": [
-   "Haaptiddi: rumor ass eng Rumeur, déi d’Leit weidererzielen, an och e rouegen, gläichméissegen Toun — e Rauschen.",
+   "Haaptiddi: rumor ass eng Rumeur, déi d’Leit weidererzielen, an och e rouegen, gläichméissegen Toun — e Gedauschs.",
    "Bei enger Rumeur seet ee corre el rumor de que — et geet d’Rumeur, datt.",
-   "Wou d’Rausche hierkënnt, seet ee mat de: el rumor del mar — d’Rausche vum Mier."
+   "Wou d’Gedauschs hierkënnt, seet ee mat de: el rumor del mar — d’Gedauschs vum Mier."
   ],
   "examples": [
    {
@@ -9742,7 +9742,7 @@
    },
    {
     "es": "Desde la cama oigo el rumor del mar.",
-    "lv": "Vum Bett aus héieren ech d’Rausche vum Mier."
+    "lv": "Vum Bett aus héieren ech d’Gedauschs vum Mier."
    },
    {
     "es": "Corren rumores sobre su boda.",
@@ -9750,7 +9750,7 @@
    },
    {
     "es": "El rumor de los árboles me relaja.",
-    "lv": "D’Rausche vun de Beem berouegt mech."
+    "lv": "D’Gedauschs vun de Beem berouegt mech."
    },
    {
     "es": "¿Quién empezó ese rumor?",
@@ -9775,7 +9775,7 @@
    }
   ],
   "tip": [
-   "Wann et ëm Leit an Noriichte geet, ass et eng Rumeur, beim Mier, beim Wand oder am Bësch e Rauschen.",
+   "Wann et ëm Leit an Noriichte geet, ass et eng Rumeur, beim Mier, beim Wand oder am Bësch e Gedauschs.",
    "D’Iddi ass déi selwecht: e rouegen Toun, dee sech iwwerall verbreet."
   ],
   "important": [
@@ -9790,7 +9790,7 @@
      ],
      "purple": [
       "Rumeur",
-      "Rauschen"
+      "Gedauschs"
      ]
     },
     {
@@ -9807,7 +9807,7 @@
       "el rumor del mar"
      ],
      "purple": [
-      "Rausche"
+      "Gedauschs"
      ]
     }
    ],
@@ -9832,7 +9832,7 @@
      },
      "lv": {
       "purple": [
-       "Rausche"
+       "Gedauschs"
       ]
      }
     },
@@ -9856,7 +9856,7 @@
      },
      "lv": {
       "purple": [
-       "Rausche"
+       "Gedauschs"
       ]
      }
     },
@@ -9915,7 +9915,7 @@
     {
      "purple": [
       "Rumeur",
-      "Rauschen"
+      "Gedauschs"
      ]
     },
     {}
@@ -10430,7 +10430,7 @@
   "comparison": [
    {
     "word": "la marcha",
-    "meaning": "Gank; Marche",
+    "meaning": "Gank; Marsch",
     "example": "Mete la segunda marcha. – Maach den zweete Gank dran."
    },
    {
@@ -10553,7 +10553,7 @@
      "meaning": {
       "purple": [
        "Gank",
-       "Marche"
+       "Marsch"
       ]
      }
     },

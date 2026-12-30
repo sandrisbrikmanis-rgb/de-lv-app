@@ -43,7 +43,7 @@
    },
    {
     "word": "la pandilla",
-    "meaning": "Bande, Clique",
+    "meaning": "Band, Clique",
     "example": "Salgo con mi pandilla. – Ech gi mat menger Clique eraus."
    },
    {
@@ -170,7 +170,7 @@
      },
      "meaning": {
       "purple": [
-       "Bande",
+       "Band",
        "Clique"
       ]
      }
@@ -263,8 +263,8 @@
   "comparison": [
    {
     "word": "colar",
-    "meaning": "duerchsippen",
-    "example": "Cuela la sopa antes de servirla. – Sipp d’Zopp duerch, ier s de se zerwéiers."
+    "meaning": "passéieren",
+    "example": "Cuela la sopa antes de servirla. – Sift d’Zopp duerch, ier s de se zerwéiers."
    },
    {
     "word": "publicar",
@@ -381,7 +381,7 @@
      },
      "meaning": {
       "purple": [
-       "duerchsippen"
+       "passéieren"
       ]
      }
     },
@@ -939,8 +939,8 @@
    },
    {
     "word": "la yegua",
-    "meaning": "Stut",
-    "example": "La yegua es blanca. – D’Stut ass wäiss."
+    "meaning": "Mier",
+    "example": "La yegua es blanca. – D’Mier ass wäiss."
    },
    {
     "word": "la cabra",
@@ -1065,7 +1065,7 @@
      },
      "meaning": {
       "purple": [
-       "Stut"
+       "Mier"
       ]
      }
     },
@@ -2725,7 +2725,7 @@
    },
    {
     "es": "Los italianos hablan con muchos gestos.",
-    "lv": "D’Italiener schwätze mat ville Gesten."
+    "lv": "D’Italieener schwätze mat ville Gesten."
    }
   ],
   "comparison": [
@@ -4534,7 +4534,7 @@
    {
     "word": "la chincheta",
     "meaning": "Punaise",
-    "example": "El cartel está sujeto con chinchetas. – D’Affiche ass mat Punaise festgemaach."
+    "example": "El cartel está sujeto con chinchetas. – D’Affiche ass mat Punaisse festgemaach."
    },
    {
     "word": "el vino",
@@ -4726,7 +4726,7 @@
   ],
   "explanation": [
    "Haaptiddi: patio ass en Haff an der Mëtt vun engem Haus oder hannendrun, mee am Theater ass el patio de butacas de Parterre — d’Plazen ënne virun der Bün.",
-   "De Schoul-Haff ass el patio del colegio, an do sinn d’Kanner an der Paus.",
+   "De Schoulhaff ass el patio del colegio, an do sinn d’Kanner an der Paus.",
    "A Südspuenien ass e patio dacks e Bannenhaff mat Blummen an engem Sprangbuer."
   ],
   "examples": [
@@ -4793,7 +4793,7 @@
       "el patio del colegio"
      ],
      "purple": [
-      "Haff"
+      "Schoulhaff"
      ]
     },
     {
@@ -5393,7 +5393,7 @@
    },
    {
     "es": "El tren viene y bajan las barreras.",
-    "lv": "Den Zuch kënnt, an d’Barrière ginn erof."
+    "lv": "Den Zuch kënnt, an d’Barrièrë ginn erof."
    },
    {
     "es": "Queremos una ciudad sin barreras.",
@@ -5498,7 +5498,7 @@
      },
      "lv": {
       "purple": [
-       "Barrière"
+       "Barrièrë"
       ]
      }
     },
@@ -5824,13 +5824,13 @@
   ],
   "explanation": [
    "Haaptiddi: campaña ass eng Campagne — fir Walen, Reklamm oder Gesondheet —, mee an der Geschicht och e Feldzuch.",
-   "Wat fir eng et ass, seet en Adjektiv oder de: campaña electoral — Wal-Campagne, campaña de publicidad — Reklamms-Campagne.",
+   "Wat fir eng et ass, seet en Adjektiv oder de: campaña electoral — Walcampagne, campaña de publicidad — Reklamms-Campagne.",
    "D’Bedeitung Feld ass a feste Verbindungen erhale bliwwen: hospital de campaña — Feld-Spidol, tienda de campaña — Zelt."
   ],
   "examples": [
    {
     "es": "La campaña electoral dura quince días.",
-    "lv": "D’Wal-Campagne dauert fofzéng Deeg."
+    "lv": "D’Walcampagne dauert fofzéng Deeg."
    },
    {
     "es": "Napoleón perdió la campaña de Rusia.",
@@ -5892,6 +5892,7 @@
       "campaña de publicidad"
      ],
      "purple": [
+      "Walcampagne",
       "Campagne"
      ]
     },
@@ -5914,7 +5915,7 @@
      },
      "lv": {
       "purple": [
-       "Campagne"
+       "Walcampagne"
       ]
      }
     },
@@ -6491,7 +6492,7 @@
   ],
   "explanation": [
    "Haaptiddi: trébol ass de Kléi, deen op der Wiss wiisst, mee an de Kaarten — Kräiz.",
-   "D’Zeechen op der Kaart gesäit aus wéi e Kléi-Blat mat dräi Deeler, an dovu kënnt den Numm.",
+   "D’Zeechen op der Kaart gesäit aus wéi e Kléiblat mat dräi Deeler, an dovu kënnt den Numm.",
    "An de Kaarte steet meeschtens de Plural: el rey de tréboles — de Kräiz-Kinnek."
   ],
   "examples": [
@@ -6554,7 +6555,7 @@
     },
     {
      "purple": [
-      "Kléi"
+      "Kléiblat"
      ]
     },
     {
@@ -6732,7 +6733,7 @@
    },
    {
     "es": "Los clientes quisquillosos siempre encuentran un error.",
-    "lv": "Pingeleg Cliente fannen ëmmer e Feeler."
+    "lv": "Pingeleg Clientë fannen ëmmer e Feeler."
    }
   ],
   "comparison": [
@@ -7835,20 +7836,20 @@
   "level": "B1",
   "es": "la muleta",
   "type": "POLY",
-  "translation": "Kréck • Muleta (rout Duch)",
+  "translation": "Krätsch • Muleta (rout Duch)",
   "forms": [
    "muleta",
    "muletas"
   ],
   "explanation": [
-   "Haaptiddi: muleta ass eng Kréck, op déi ee sech stäipt, wann d’Been wéideet, mee am Stéierkampf — d’Muleta, dat rout Duch vum Matador.",
-   "Bei Krécke steet meeschtens de Plural: andar con muletas.",
+   "Haaptiddi: muleta ass eng Krätsch, op déi ee sech stäipt, wann d’Been wéideet, mee am Stéierkampf — d’Muleta, dat rout Duch vum Matador.",
+   "Bei Krätsche steet meeschtens de Plural: andar con muletas.",
    "D’Muleta hält de Matador am leschten Deel vum Kampf an der Hand."
   ],
   "examples": [
    {
     "es": "Se rompió la pierna y anda con muletas.",
-    "lv": "Hien huet sech d’Been gebrach a geet mat Krécken."
+    "lv": "Hien huet sech d’Been gebrach a geet mat Krätschen."
    },
    {
     "es": "El torero mueve la muleta delante del toro.",
@@ -7856,7 +7857,7 @@
    },
    {
     "es": "¿Me pasas la otra muleta?",
-    "lv": "Gëss du mir déi aner Kréck?"
+    "lv": "Gëss du mir déi aner Krätsch?"
    },
    {
     "es": "La muleta es de tela roja.",
@@ -7864,7 +7865,7 @@
    },
    {
     "es": "El hospital me prestó unas muletas.",
-    "lv": "D’Spidol huet mir Krécke geléint."
+    "lv": "D’Spidol huet mir Krätsche geléint."
    }
   ],
   "comparison": [
@@ -7885,8 +7886,8 @@
    }
   ],
   "tip": [
-   "Spidol a Been — Kréck, Stéier an Aren — Muleta.",
-   "D’Muleta gëtt vun engem Bengel gehalen, an e Mënsch gëtt vun enger Kréck gehalen: Béid Kéieren ass eng Stäip do."
+   "Spidol a Been — Krätsch, Stéier an Areena — Muleta.",
+   "D’Muleta gëtt vun engem Bengel gehalen, an e Mënsch gëtt vun enger Krätsch gehalen: Béid Kéieren ass eng Stäip do."
   ],
   "important": [
    "De Bengel vun engem ale Mënsch ass el bastón, net la muleta.",
@@ -7899,7 +7900,7 @@
       "muleta"
      ],
      "purple": [
-      "Kréck",
+      "Krätsch",
       "Muleta"
      ]
     },
@@ -7908,7 +7909,7 @@
       "andar con muletas"
      ],
      "purple": [
-      "Krécke"
+      "Krätsche"
      ]
     },
     {
@@ -7926,7 +7927,7 @@
      },
      "lv": {
       "purple": [
-       "Krécken"
+       "Krätschen"
       ]
      }
     },
@@ -7950,7 +7951,7 @@
      },
      "lv": {
       "purple": [
-       "Kréck"
+       "Krätsch"
       ]
      }
     },
@@ -7974,7 +7975,7 @@
      },
      "lv": {
       "purple": [
-       "Krécke"
+       "Krätsche"
       ]
      }
     }
@@ -8020,14 +8021,14 @@
    "tip": [
     {
      "purple": [
-      "Kréck",
+      "Krätsch",
       "Muleta"
      ]
     },
     {
      "purple": [
       "Muleta",
-      "Kréck"
+      "Krätsch"
      ]
     }
    ],
@@ -8103,7 +8104,7 @@
    }
   ],
   "tip": [
-   "Wann de Géigendeel zurdo ass, ass et e Rietshänner, wann et ëm eng Aarbecht geet — geschéckt, bei engem Stéier an enger Aren — den Torero.",
+   "Wann de Géigendeel zurdo ass, ass et e Rietshänner, wann et ëm eng Aarbecht geet — geschéckt, bei engem Stéier an enger Areena — den Torero.",
    "Den Ausdrock a diestro y siniestro heescht „riets a lénks, ouni Ënnerscheed“."
   ],
   "important": [
@@ -8525,7 +8526,7 @@
    },
    {
     "es": "Mis primas solo hablan de trapos.",
-    "lv": "Meng Cousinë schwätzen nëmmen iwwer Kleeder."
+    "lv": "Meng Cousineë schwätzen nëmmen iwwer Kleeder."
    },
    {
     "es": "Seca los vasos con este trapo.",

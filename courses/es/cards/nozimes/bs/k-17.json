@@ -502,7 +502,7 @@
   "comparison": [
    {
     "word": "desde",
-    "meaning": "od; otkad",
+    "meaning": "od, iz; od (nekog trenutka)",
     "example": "Trabajo desde las ocho. – Radim od osam."
    },
    {
@@ -629,7 +629,8 @@
      "meaning": {
       "purple": [
        "od",
-       "otkad"
+       "iz",
+       "od"
       ]
      }
     },
@@ -962,7 +963,7 @@
    },
    {
     "es": "Nos quedamos tres días en Málaga.",
-    "lv": "Ostali smo tri dana u Málagi."
+    "lv": "Ostali smo tri dana u Malagi."
    },
    {
     "es": "Al final me quedo con la camisa azul.",
@@ -7721,7 +7722,7 @@
    {
     "word": "el dedo",
     "meaning": "prst",
-    "example": "Me corté el dedo. – Posjekao sam se na prst."
+    "example": "Me corté el dedo. – Posjekao sam prst."
    },
    {
     "word": "el lado",

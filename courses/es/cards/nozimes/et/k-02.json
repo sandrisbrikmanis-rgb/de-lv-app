@@ -4123,7 +4123,7 @@
   "level": "A1",
   "es": "rellenar",
   "type": "POLY",
-  "translation": "Täitma, täidistama • Täitma (ankeeti)",
+  "translation": "Täidisega täitma • Täitma (ankeeti)",
   "forms": [
    "rellenar",
    "rellena",
@@ -4132,8 +4132,8 @@
    "rellenamos"
   ],
   "explanation": [
-   "Põhiidee: rellenar tähendab ankeedi puhul „täitma“, paprika, kana või padja puhul millegagi „täidistama“ või „täitma“.",
-   "Seda, millega täidetakse, näitab de või con: rellenar los pimientos con arroz – „paprikaid riisiga täidistama“.",
+   "Põhiidee: rellenar tähendab ankeedi puhul „täitma“, paprika, kana või padja puhul millegagi „täidisega täitma“.",
+   "Seda, millega täidetakse, näitab de või con: rellenar los pimientos con arroz – „paprikaid riisiga täitma“.",
    "Tegusõna on reeglipärane: relleno, rellenas, rellena."
   ],
   "examples": [
@@ -4143,7 +4143,7 @@
    },
    {
     "es": "Mi madre rellena los pimientos con carne.",
-    "lv": "Mu ema täidistab paprikaid lihaga."
+    "lv": "Mu ema täidab paprikaid lihaga."
    },
    {
     "es": "Rellenamos la tarta de crema.",
@@ -4176,7 +4176,7 @@
    }
   ],
   "tip": [
-   "Kui sihitis on formulario, ficha või datos, on tegu ankeedi või lünkade täitmisega, toidu või padja puhul täidistamisega.",
+   "Kui sihitis on formulario, ficha või datos, on tegu ankeedi või lünkade täitmisega, toidu või padja puhul täidise sissepanemisega.",
    "Relleno võib olla ka omadussõna: aceitunas rellenas – täidetud oliivid."
   ],
   "important": [
@@ -4191,7 +4191,7 @@
      ],
      "purple": [
       "täitma",
-      "täidistama"
+      "täidisega täitma"
      ]
     },
     {
@@ -4201,7 +4201,7 @@
       "rellenar los pimientos con arroz"
      ],
      "purple": [
-      "täidistama"
+      "täitma"
      ]
     },
     {
@@ -4233,7 +4233,7 @@
      },
      "lv": {
       "purple": [
-       "täidistab"
+       "täidab"
       ]
      }
     },
@@ -4323,7 +4323,7 @@
      ],
      "purple": [
       "täitmisega",
-      "täidistamisega"
+      "täidise sissepanemisega"
      ]
     },
     {

@@ -235,14 +235,14 @@
   "level": "A2",
   "es": "el clavo",
   "type": "POLY",
-  "translation": "Nol • Neelchen (Gewierz)",
+  "translation": "Nol • Neelcheskapp (Gewierz)",
   "forms": [
    "clavo",
    "clavos"
   ],
   "explanation": [
    "Haaptiddi: clavo ass en Nol aus Metall, deen ee mam Hummer aschléit.",
-   "An der Kichen ass el clavo en Neelchen — e Gewierz, dat ausgesäit wéi e klengen Nol.",
+   "An der Kichen ass el clavo en Neelcheskapp — e Gewierz, dat ausgesäit wéi e klengen Nol.",
    "Béid Bedeitunge si männlech: el clavo, los clavos."
   ],
   "examples": [
@@ -285,8 +285,8 @@
    }
   ],
   "tip": [
-   "Wann martillo oder pared dernieft steet, ass et en Nol, bei canela (Kanéil) oder té en Neelchen.",
-   "Och op Lëtzebuergesch ass Neelchen eigentlech e klengen Nol, dofir kann ee sech déi zwou Bedeitunge liicht zesumme mierken."
+   "Wann martillo oder pared dernieft steet, ass et en Nol, bei canela (Kanéil) oder té en Neelcheskapp.",
+   "Och op Lëtzebuergesch ass Neelcheskapp eigentlech de Kapp vun engem klengen Nol, dofir kann ee sech déi zwou Bedeitunge liicht zesumme mierken."
   ],
   "important": [
    "De Fangernol ass la uña, net el clavo.",
@@ -307,7 +307,7 @@
       "el clavo"
      ],
      "purple": [
-      "Neelchen",
+      "Neelcheskapp",
       "Nol"
      ]
     },
@@ -428,12 +428,12 @@
      ],
      "purple": [
       "Nol",
-      "Neelchen"
+      "Neelcheskapp"
      ]
     },
     {
      "purple": [
-      "Neelchen",
+      "Neelcheskapp",
       "Nol"
      ]
     }
@@ -498,8 +498,8 @@
    },
    {
     "word": "los apuntes",
-    "meaning": "Notizzen aus dem Cours",
-    "example": "¿Me dejas tus apuntes? – Léins du mir deng Notizzen?"
+    "meaning": "Notizen aus dem Cours",
+    "example": "¿Me dejas tus apuntes? – Léins du mir deng Notizen?"
    },
    {
     "word": "el mensaje",
@@ -625,7 +625,7 @@
      },
      "meaning": {
       "purple": [
-       "Notizzen aus dem Cours"
+       "Notizen aus dem Cours"
       ]
      }
     },
@@ -3679,7 +3679,7 @@
   "level": "A2",
   "es": "quedar",
   "type": "POLY",
-  "translation": "Iwwreg bleiwen • Ofmaachen, sech ze treffen • Stoen (Kleeder)",
+  "translation": "Iwwregbleiwen • Ofmaachen, sech ze treffen • Stoen (Kleeder)",
   "forms": [
    "quedar",
    "queda",
@@ -3688,7 +3688,7 @@
    "quedado"
   ],
   "explanation": [
-   "Haaptiddi: quedar heescht iwwreg bleiwen: Queda un poco de leche. — Et ass nach e bësse Mëllech iwwreg.",
+   "Haaptiddi: quedar heescht iwwregbleiwen: Queda un poco de leche. — Et ass nach e bësse Mëllech iwwreg.",
    "Mat Frënn heescht quedar ofmaachen, sech ze treffen: quedar con alguien.",
    "Bei Kleeder heescht quedar bien engem gutt stoen: Te queda bien."
   ],
@@ -3722,8 +3722,8 @@
    },
    {
     "word": "sobrar",
-    "meaning": "iwwreg bleiwen",
-    "example": "Ha sobrado mucha tarta. – Et ass vill Taart iwwreg bliwwen."
+    "meaning": "iwwregbleiwen",
+    "example": "Ha sobrado mucha tarta. – Et ass vill Taart iwwregbliwwen."
    },
    {
     "word": "encontrarse",
@@ -3732,7 +3732,7 @@
    }
   ],
   "tip": [
-   "Kuck, wat dernieft steet: con an e Mënsch — ofmaachen, sech ze treffen, me, te, le an e Kleedungsstéck — stoen, eng Quantitéit — iwwreg bleiwen.",
+   "Kuck, wat dernieft steet: con an e Mënsch — ofmaachen, sech ze treffen, me, te, le an e Kleedungsstéck — stoen, eng Quantitéit — iwwregbleiwen.",
    "¿Quedamos? heescht ënner Frënn „Treffe mir eis?“"
   ],
   "important": [
@@ -3747,7 +3747,7 @@
       "Queda un poco de leche."
      ],
      "purple": [
-      "iwwreg bleiwen",
+      "iwwregbleiwen",
       "iwwreg"
      ]
     },
@@ -3853,7 +3853,7 @@
      },
      "meaning": {
       "purple": [
-       "iwwreg bleiwen"
+       "iwwregbleiwen"
       ]
      }
     },
@@ -3882,7 +3882,7 @@
      "purple": [
       "ofmaachen, sech ze treffen",
       "stoen",
-      "iwwreg bleiwen"
+      "iwwregbleiwen"
      ]
     },
     {
@@ -5324,7 +5324,7 @@
    },
    {
     "es": "Escribe la cita entre comillas.",
-    "lv": "Schreif d’Zitat a Gänseféisschen."
+    "lv": "Schreif d’Zitat a Gänseféisercher."
    },
    {
     "es": "He olvidado la cita con el dentista.",
@@ -5782,7 +5782,7 @@
    },
    {
     "es": "Mi prima presenta un programa de radio.",
-    "lv": "Meng Kusinn moderéiert eng Radiosemissioun."
+    "lv": "Meng Kusin moderéiert eng Radiosemissioun."
    },
    {
     "es": "¿Ya has presentado la solicitud?",
@@ -5796,8 +5796,8 @@
   "comparison": [
    {
     "word": "conocer",
-    "meaning": "kennen; kenneléieren",
-    "example": "Encantada de conocerte. – Et freet mech, dech kennenzeléieren."
+    "meaning": "kennen; kenne léieren",
+    "example": "Encantada de conocerte. – Et freet mech, dech kennen ze léieren."
    },
    {
     "word": "entregar",
@@ -5919,7 +5919,7 @@
      "meaning": {
       "purple": [
        "kennen",
-       "kenneléieren"
+       "kenne léieren"
       ]
      }
     },
@@ -6692,7 +6692,7 @@
   "level": "A2",
   "es": "volver",
   "type": "POLY",
-  "translation": "Zréckkommen • Nach eng Kéier maachen • Dréinen",
+  "translation": "Zeréckkommen • Nach eng Kéier maachen • Dréinen",
   "forms": [
    "volver",
    "vuelvo",
@@ -6703,14 +6703,14 @@
    "volvió"
   ],
   "explanation": [
-   "Haaptiddi: volver heescht zréckkommen: volver a casa — heem zréckkommen.",
+   "Haaptiddi: volver heescht zeréckkommen: volver a casa — heem zeréckkommen.",
    "Volver a an en Infinitiv heescht eppes nach eng Kéier maachen: volver a leer — nach eng Kéier liesen.",
    "Mat enger Saach oder engem Kierperdeel heescht et dréinen: volver la cabeza. Formen: vuelvo, vuelves, vuelve, volvemos."
   ],
   "examples": [
    {
     "es": "¿A qué hora vuelves del trabajo?",
-    "lv": "Um wéi vill Auer kënns du vun der Aarbecht zréck?"
+    "lv": "Um wéi vill Auer kënns du vun der Aarbecht zeréck?"
    },
    {
     "es": "Ha vuelto a llover.",
@@ -6722,7 +6722,7 @@
    },
    {
     "es": "Volvemos de las vacaciones el domingo.",
-    "lv": "Mir kommen e Sonndeg aus der Vakanz zréck."
+    "lv": "Mir kommen e Sonndeg aus der Vakanz zeréck."
    },
    {
     "es": "Quiero volver a ver esta serie.",
@@ -6732,13 +6732,13 @@
   "comparison": [
    {
     "word": "regresar",
-    "meaning": "zréckkommen",
-    "example": "Regresó a su país. – Hien ass a säi Land zréckkomm."
+    "meaning": "zeréckkommen",
+    "example": "Regresó a su país. – Hien ass a säi Land zeréckkomm."
    },
    {
     "word": "devolver",
-    "meaning": "zréckginn",
-    "example": "Devuélveme el libro. – Gëff mir d’Buch zréck."
+    "meaning": "zeréckginn",
+    "example": "Devuélveme el libro. – Gëff mir d’Buch zeréck."
    },
    {
     "word": "volverse",
@@ -6747,12 +6747,12 @@
    }
   ],
   "tip": [
-   "Wann hannert volver a eng Plaz steet, heescht et zréckkommen, bei engem Verb eppes nach eng Kéier maachen.",
-   "Vuelvo enseguida heescht „Ech kommen direkt zréck“."
+   "Wann hannert volver a eng Plaz steet, heescht et zeréckkommen, bei engem Verb eppes nach eng Kéier maachen.",
+   "Vuelvo enseguida heescht „Ech kommen direkt zeréck“."
   ],
   "important": [
    "Am Perfekt heescht et vuelto, net „volvido“: Ha vuelto.",
-   "Eng Saach zréckginn ass devolver, net volver."
+   "Eng Saach zeréckginn ass devolver, net volver."
   ],
   "sectionAccents": {
    "explanation": [
@@ -6762,7 +6762,7 @@
       "volver a casa"
      ],
      "purple": [
-      "zréckkommen"
+      "zeréckkommen"
      ]
     },
     {
@@ -6797,7 +6797,7 @@
      "lv": {
       "purple": [
        "kënns",
-       "zréck"
+       "zeréck"
       ]
      }
     },
@@ -6834,7 +6834,7 @@
      "lv": {
       "purple": [
        "kommen",
-       "zréck"
+       "zeréck"
       ]
      }
     },
@@ -6860,7 +6860,7 @@
      },
      "meaning": {
       "purple": [
-       "zréckkommen"
+       "zeréckkommen"
       ]
      }
     },
@@ -6872,7 +6872,7 @@
      },
      "meaning": {
       "purple": [
-       "zréckginn"
+       "zeréckginn"
       ]
      }
     },
@@ -6896,7 +6896,7 @@
       "volver a"
      ],
      "purple": [
-      "zréckkommen",
+      "zeréckkommen",
       "nach eng Kéier"
      ]
     },
@@ -6906,7 +6906,7 @@
      ],
      "purple": [
       "kommen",
-      "zréck"
+      "zeréck"
      ]
     }
    ],

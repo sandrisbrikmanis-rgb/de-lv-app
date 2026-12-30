@@ -27,7 +27,7 @@ a1:135	A1	deutsch	alemán	däitsch • Däitschen	LAB
 a1:169	A1	etwas	algo	eppes • e bëssen	DE
 a1:301	A1	jemand	alguien	een • iergendeen	DE
 a1:142	A1	dort	allí	do	DE
-a1:285	A1	hoch	alto	héich • grouss	LAB
+a1:285	A1	hoch	alto	héich • stopp!	LAB
 a1:636	A1	vor	antes de • delante de	virun	DE
 a2:1740	A2	vorher	antes	virdrun	DE
 a2:536	A2	früher	anteriormente	fréier • virdrun	LAB
@@ -303,7 +303,7 @@ a1:32	A1	Angst	el miedo	Angscht	DE
 b1:968	B1	Furcht	el temor	Angscht	DE
 a1:29	A1	anschauen	mirar	ukucken	DE
 b1:405	B1	betrachten	contemplar	betruechten	DE
-b1:460	B1	blicken	dirigir la mirada	kucken • blécken	DE
+b1:460	B1	blicken	dirigir la mirada	kucken	DE
 b2:2760	B2	angucken	echar un vistazo	ukucken	DE
 b2:2773	B2	hinsehen	fijarse	hikucken • oppassen	LAB
 a1:412	A1	Mittwoch	el miércoles	Mëttwoch	DE
@@ -1138,14 +1138,14 @@ b2:622	B2	entfallen	omitirse • olvidarse	ausgelooss ginn • vergiessen	LAB
 a2:670	A2	hinfallen	caerse	falen • ëmfalen	LAB
 a2:1197	A2	Schachtel	la caja	Këscht • Kartrong	LAB
 a2:772	A2	Kasse	la caja • la taquilla	Keess	DE
-a2:195	A2	Bankautomat	el cajero automático	Bankomat	DE
+a2:195	A2	Bankautomat	el cajero automático	Bancomat	DE
 a2:1130	A2	rechnen	hacer cuentas	rechnen	DE
 b1:350	B1	berechnen	calcular	berechnen • ausrechnen	DE
 c1:502	C1	veranschlagen	estimar • presupuestar	schätzen • en Devis maachen	LAB
 a2:148	A2	aufwärmen	recalentar	opwiermen	DE
 a2:431	A2	erwärmen	calentar	opwiermen	LAB
 a2:648	A2	heizen	calefactar	hëtzen	LAB
-b1:791	B1	erhitzen	calentar intensamente	erhëtzen • waarm maachen	DE
+b1:791	B1	erhitzen	calentar intensamente	ophëtzen • waarm maachen	DE
 a2:1115	A2	Qualität	la calidad	Qualitéit	DE
 c1:229	C1	Beschaffenheit	la naturaleza • la característica	Natur • Eegenschaft	LAB
 a2:1261	A2	schweigen	callar	roueg sinn • näischt soen	LAB
@@ -1762,7 +1762,7 @@ a2:705	A2	innen	en el interior	bannen • dobannen	DE
 a2:1356	A2	Sportler	el/la deportista	Sportler	DE
 a2:1719	A2	sportlich	deportivo	sportlech	DE
 a2:1132	A2	Recht	el derecho	Recht	DE
-b1:181	B1	aufrecht	erguido	riicht • oprecht	DE
+b1:181	B1	aufrecht	erguido	opgeriicht • riicht	DE
 a2:1494	A2	unangenehm	desagradable	desagreabel • onangeneem	LAB
 c1:503	C1	verdrießlich	desagradable • malhumorado	verdrësslech • motzeg	LAB
 a2:154	A2	ausarbeiten	elaborar	ausschaffen • elaboréieren	LAB
@@ -1880,7 +1880,7 @@ a2:1457	A2	Trainer	el entrenador	Trainer	DE
 b2:2439	B2	Coach	el preparador	Coach	DE
 a2:389	A2	einpacken	embalar	apaken	DE
 b1:3248	B1	wickeln	envolver	wéckelen	DE
-b2:1804	B2	umwickeln	envolver • enrollar	ëmwéckelen	DE
+b2:1804	B2	umwickeln	envolver • enrollar	awéckelen	DE
 a2:1733	A2	Team	el equipo	Equipe	DE
 b1:3321	B1	Mannschaft	el equipo deportivo	Equipe • Mannschaft	DE
 a2:1172	A2	Rolltreppe	la escalera mecánica	Rolltrap	DE
@@ -2520,7 +2520,7 @@ a2:369	A2	eben	hace un momento	grad • eben	DE
 b1:1071	B1	gerecht	justo	gerecht	DE
 b1:3468	B1	fair	honrado	éierlech • fair	LAB
 a2:882	A2	Leser	el lector	Lieser	DE
-b2:1239	B2	Lektor	el lector • el editor	Lekter	DE
+b2:1239	B2	Lektor	el lector • el editor	Lekter • Redakter	DE
 a2:1575	A2	weit	lejano • amplio	wäit • breet	DE
 a2:118	A2	aufheben	levantar • anular	ophiewen • annuléieren	LAB
 a2:643	A2	heben	levantar	hiewen • ophiewen	DE
@@ -3564,7 +3564,7 @@ b1:2521	B1	Schubfach	el cajón	Tirang	DE
 b1:510	B1	Brühe	el caldo	Bouillon	DE
 b1:907	B1	Fleischbrühe	el caldo de carne	Bouillon	DE
 b1:3189	B1	sich wärmen	calentarse	sech wiermen	DE
-b1:792	B1	sich erhitzen	subir de temperatura	sech erhëtzen	DE
+b1:792	B1	sich erhitzen	subir de temperatura	sech ophëtzen	DE
 b1:2196	B1	Quergasse	la calle transversal	Quergaass	DE
 b1:368	B1	beruhigen	calmar	berouegen	DE
 b2:1248	B2	lindern	aliviar	erliichteren	LAB
@@ -4106,7 +4106,7 @@ b1:1743	B1	Leertaste	la barra espaciadora	Espace-Tast	LAB
 b1:1745	B1	Lehm	la arcilla	Leem	DE
 b1:1747	B1	Lehre	la enseñanza	Léier • Enseignement	LAB
 b1:1749	B1	Lehrmittel	el material didáctico	Léiermëttel	DE
-b1:1751	B1	Leibgericht	el plato favorito	Liblingsplat • Liblingsiessen	LAB
+b1:1751	B1	Leibgericht	el plato favorito	Liiblingsplat • Liiblingsiessen	LAB
 b1:1752	B1	Leiche	el cadáver	Läich	DE
 b1:1573	B1	kompliziert	complicado	komplizéiert	DE
 b2:1183	B2	knifflig	enrevesado	komplizéiert	DE
@@ -4116,7 +4116,7 @@ b1:342	B1	Benehmen	la conducta	Behuelen	DE
 b2:1882	B2	Verfahren	el procedimiento • el proceso	Prozedur • Prozess	LAB
 b1:3067	B1	sich verhalten	comportarse	sech behuelen	DE
 b1:341	B1	sich benehmen	portarse	sech behuelen	DE
-b1:184	B1	Aufsatz	la redacción	Opsaz • Redaktioun	DE
+b1:184	B1	Aufsatz	la redacción	Aufsatz • Redaktioun	DE
 b2:211	B2	Bestand	la composición • las existencias	Bestand • Stock	DE
 b1:3086	B1	sich verloben	comprometerse	sech verloben	DE
 c1:520	C1	sich verpflichten	asumir un compromiso	sech verflichten • sech engagéieren	DE
@@ -4947,7 +4947,7 @@ b2:552	B2	eingerechnet	incluido en el cálculo	matgerechent • abegraff	DE
 b1:3003	B1	unglaublich	increíble	net ze gleewen	LAB
 b2:2568	B2	unfassbar	inconcebible	onvirstellbar • onbegräiflech	LAB
 b1:2989	B1	unbequem	incómodo	onbequeem	LAB
-b2:1813	B2	unbehaglich	desasosegado	ongemittlech • onwuel	DE
+b2:1813	B2	unbehaglich	desasosegado	onroueg • onwuel	DE
 b1:2591	B1	selbstständig	autónomo	selbstänneg	LAB
 b1:2986	B1	unabhängig	independiente	onofhängeg	DE
 b1:1276	B1	Hinweis	la indicación	Hiwäis • Tipp	DE
@@ -5519,7 +5519,7 @@ b1:2757	B1	Stiftung	la fundación	Stëftung • Fondatioun	DE
 b1:2758	B1	Stille	el silencio	Rou • Stëllt	DE
 b1:2759	B1	stillen	amamantar	stëllen	DE
 b1:2761	B1	Stimmrecht	el derecho de voto	Stëmmrecht	DE
-b1:2763	B1	Stimmzettel	la papeleta electoral	Wahlziedel	DE
+b1:2763	B1	Stimmzettel	la papeleta electoral	Walziedel	DE
 b1:2764	B1	Stipendium	la beca	Bourse	LAB
 b1:2765	B1	Stöckelschuh	el zapato de tacón alto	Tallekeschong	LAB
 b1:2767	B1	stolpern	tropezar	stolperen	DE
@@ -6091,7 +6091,7 @@ b2:1460	B2	Possen	la travesura	Spiicht	LAB
 b2:1112	B2	heucheln	fingir	virtäuschen • virspillen	LAB
 b2:1945	B2	sich verstellen	hacerse pasar por	sech verstellen • maache wéi wann	DE
 b2:2632	B2	vorgeben	aparentar	maachen, wéi wann	DE
-b2:1326	B2	missglücken	malograrse	mëssglécken • schifgoen	DE
+b2:1326	B2	missglücken	malograrse	feelschloen • schifgoen	DE
 b2:1570	B2	scheitern	fracasar	scheiteren	DE
 b2:1477	B2	Putsch	el golpe de Estado	Putsch	DE
 b2:1877	B2	verehren	venerar • regalar	veréieren • schenken	LAB
@@ -6800,7 +6800,7 @@ b2:442	B2	Dressman	el modelo masculino	Mannequin	DE
 b2:443	B2	dringen	irrumpir • exigir	andréngen • verlaangen	DE
 b2:444	B2	Drogensucht	la adicción a las drogas	Drogesucht	DE
 b2:445	B2	Drohung	la amenaza	Droung • Menace	LAB
-b2:446	B2	Drops	el caramelo ácido	sauer Bonbon • Kamell	LAB
+b2:446	B2	Drops	el caramelo ácido	sauere Bonbon • Kamell	LAB
 b2:447	B2	Drossel	el zorzal	Dréischel	LAB
 b2:448	B2	drosseln	estrangular • sofocar	erwiergen • erstécken	LAB
 b2:449	B2	Nadeldrucker	la impresora matricial	Nolendrécker	DE
@@ -7237,8 +7237,8 @@ b2:1120	B2	Hinsicht	el aspecto	Aspekt • Ausgesinn	LAB
 b2:1121	B2	hinsichtlich	con respecto a	betreffend • wat ubelaangt	DE
 b2:1123	B2	Hinterhalt	la emboscada	Hannerhalt	DE
 b2:1124	B2	hinterziehen	defraudar	hannerzéien	DE
-b2:1126	B2	Hirntumor	el tumor cerebral	Gehirtumor	DE
-b2:1127	B2	Hirnzelle	la célula cerebral	Gehirzell	DE
+b2:1126	B2	Hirntumor	el tumor cerebral	Gehiertumor	DE
+b2:1127	B2	Hirnzelle	la célula cerebral	Gehierzell	DE
 b2:1128	B2	Hirschgeweih	la cornamenta de ciervo	Hirschgewei	DE
 b2:1129	B2	Hirschkuh	la cierva	Hirschkou	DE
 b2:1130	B2	hitzig	acalorado • irascible	hëtzeg • choleeresch	LAB
@@ -7373,8 +7373,8 @@ b2:1308	B2	meutern	amotinarse	rebelléieren • revoltéieren	LAB
 b2:1309	B2	Mieder	el corsé • el corpiño	Korsett • Mieder	LAB
 b2:1310	B2	Miederwaren	los corsés • los sujetadores	Gainen • Soutienen	LAB
 b2:1311	B2	Mikrofilm	el microfilme	Mikrofilm	DE
-b2:1312	B2	Milbe	el ácaro	Mëlb	DE
-b2:1313	B2	Hausstaubmilbe	el ácaro del polvo	Hausstëbsmëlb	DE
+b2:1312	B2	Milbe	el ácaro	Milb	DE
+b2:1313	B2	Hausstaubmilbe	el ácaro del polvo	Hausstëbsmilb	DE
 b2:1314	B2	mildern	mitigar • atenuar	berouegen • ofschwächen	LAB
 b2:1315	B2	militant	beligerante	militant	DE
 b2:1318	B2	militärfrei	exento del servicio militar	vum Militärdéngscht befreit	LAB
@@ -7588,7 +7588,7 @@ b2:1606	B2	Schutzfarbe	la pintura protectora	Schutzfaarf	DE
 b2:1607	B2	Schutzimpfung	la vacunación preventiva	Impfung	DE
 b2:1608	B2	schutzlos	desprotegido	ongeschützt	LAB
 b2:1609	B2	Schwankung	la fluctuación	Schwankung	DE
-b2:1610	B2	Schwarm	el enjambre	Schwarm	DE
+b2:1610	B2	Schwarm	el enjambre	Schwaarm	DE
 b2:1612	B2	Schwarzarbeit	el trabajo no declarado	Schwaarzaarbecht	DE
 b2:1613	B2	Schwarze	la persona negra	schwaarz Persoun	LAB
 b2:1614	B2	Schwarzmarkt	el mercado negro	Schwaarzmaart	DE
@@ -7823,7 +7823,7 @@ b2:1972	B2	Vielfalt	la diversidad	Villfalt • Diversitéit	DE
 b2:1973	B2	vielseitig	versátil	villsäiteg	DE
 b2:1974	B2	visuell	visual	visuell	DE
 b2:1975	B2	Volkszählung	el censo de población	Vollekszielung	DE
-b2:1979	B2	Vollmacht	el poder notarial	Vollmacht • Prokuratioun	LAB
+b2:1979	B2	Vollmacht	el poder notarial	Vollmacht • Procuratioun	LAB
 b2:1988	B2	vorbestraft	con antecedentes penales	virbestrooft	DE
 b2:1990	B2	Vorbildung	los conocimientos previos • la formación previa	Virkenntnisser • Virbildung	LAB
 b2:1992	B2	Vordergrund	el primer plano	Vierdergrond	LAB
@@ -8452,7 +8452,7 @@ c1:220	C1	benachteiligen	perjudicar • discriminar	benodeelegen • diskriminé
 c1:221	C1	Berufsberater	el orientador profesional	Beruffsberoder	DE
 c1:225	C1	Berufsberatung	la orientación profesional	Beruffsberodung	DE
 c1:226	C1	Berufsgeheimnis	el secreto profesional	Beruffsgeheimnis	DE
-c1:227	C1	Berufung	la vocación	Beruffung	LAB
+c1:227	C1	Berufung	la vocación	Vocatioun	LAB
 c1:228	C1	Besatzungsmacht	la potencia ocupante	Besatzungsmuecht	DE
 c1:235	C1	beträchtlich	sustancial	beträchtlech	LAB
 c1:236	C1	Betriebskosten	los gastos de explotación • los costes de producción	Betribskäschten	DE
@@ -8730,7 +8730,7 @@ c2:14	C2	beaufsichtigen	supervisar	iwwerwaachen	LAB
 c2:15	C2	Lebensbedingungen	las condiciones de vida	Liewensbedéngungen	LAB
 c2:16	C2	Behandlungsraum	el consultorio	Cabinet • Behandlungsraum	LAB
 c2:17	C2	beispielsweise	por ejemplo	zum Beispill	DE
-c2:18	C2	Mitgliedsbeitrag	la cuota de socio	Memberskotisatioun • Cotisatioun	DE
+c2:18	C2	Mitgliedsbeitrag	la cuota de socio	Memberscotisatioun • Cotisatioun	DE
 c2:19	C2	benachrichtigen	notificar	informéieren • Bescheed ginn	DE
 c2:20	C2	Benzingutschein	el vale de gasolina	Bensinnsbong	DE
 c2:21	C2	Benzinkanister	el bidón de gasolina	Bensinnskanister	DE
@@ -8742,7 +8742,7 @@ c2:27	C2	Gewichtseinheit	la unidad de peso	Gewiichtseenheet	DE
 c2:29	C2	entgegenkommen	salir al encuentro • hacer concesiones	entgéintkommen	DE
 c2:30	C2	Gebrauchtwagen	el coche de segunda mano	Occasiounsauto • Occasioun	DE
 c2:32	C2	Gehaltsabrechnung	el recibo de nómina	Paiziedel	LAB
-c2:34	C2	Gehirnerschütterung	la conmoción cerebral	Gehirnerschütterung	LAB
+c2:34	C2	Gehirnerschütterung	la conmoción cerebral	Gehiererschütterung	LAB
 c2:35	C2	Gepäckaufbewahrung	la consigna	Consigne	LAB
 c2:38	C2	Geschenkgutschein	la tarjeta regalo	Kaddosbong	DE
 c2:39	C2	Geschenkpackung	el envoltorio de regalo	Kaddosverpackung	DE

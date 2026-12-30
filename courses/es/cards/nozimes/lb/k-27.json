@@ -254,7 +254,7 @@
    },
    {
     "es": "Los topos viven debajo de la tierra.",
-    "lv": "D’Mauleffe liewen ënner der Äerd."
+    "lv": "D’Maulefe liewen ënner der Äerd."
    },
    {
     "es": "Alguien cuenta nuestros planes: tenemos un topo en el equipo.",
@@ -356,7 +356,7 @@
      },
      "lv": {
       "purple": [
-       "Mauleffe"
+       "Maulefe"
       ]
      }
     },
@@ -459,15 +459,15 @@
   "level": "B1",
   "es": "el rasgo",
   "type": "POLY",
-  "translation": "Gesiichtszuch • Mierkmol",
+  "translation": "Gesiichtszuch • Eegenaart",
   "forms": [
    "rasgo",
    "rasgos"
   ],
   "explanation": [
-   "Haaptiddi: rasgo ass e Gesiichtszuch, mee bei engem Charakter, engem Text oder enger Epoch — en typescht Mierkmol.",
+   "Haaptiddi: rasgo ass e Gesiichtszuch, mee bei engem Charakter, engem Text oder enger Epoch — eng typesch Eegenaart.",
    "Beim Gesiicht steet meeschtens de Plural: los rasgos de la cara — d’Gesiichtszich.",
-   "Vun der Natur vun engem Mënsch seet een un rasgo de carácter — e Mierkmol vum Charakter."
+   "Vun der Natur vun engem Mënsch seet een un rasgo de carácter — eng Eegenaart vum Charakter."
   ],
   "examples": [
    {
@@ -476,7 +476,7 @@
    },
    {
     "es": "La paciencia es un rasgo de su carácter.",
-    "lv": "D’Gedold ass e Mierkmol vun hirem Charakter."
+    "lv": "D’Gedold ass eng Eegenaart vun hirem Charakter."
    },
    {
     "es": "La modelo tiene rasgos muy finos.",
@@ -484,11 +484,11 @@
    },
    {
     "es": "El humor es un rasgo típico de sus libros.",
-    "lv": "Den Humor ass en typescht Mierkmol vu senge Bicher."
+    "lv": "Den Humor ass eng typesch Eegenaart vu senge Bicher."
    },
    {
     "es": "¿Qué rasgos tienen en común los dos hermanos?",
-    "lv": "Wéi eng Mierkmoler hunn déi zwee Bridder gemeinsam?"
+    "lv": "Wéi eng Eegenaarten hunn déi zwee Bridder gemeinsam?"
    }
   ],
   "comparison": [
@@ -509,7 +509,7 @@
    }
   ],
   "tip": [
-   "Wann cara oder finos derbäisteet, denk u Gesiichtszich, bei carácter oder típico — un e Mierkmol.",
+   "Wann cara oder finos derbäisteet, denk u Gesiichtszich, bei carácter oder típico — un eng Eegenaart.",
    "Den Ausdrock a grandes rasgos heescht „a grousse Linnen“: Te lo explico a grandes rasgos."
   ],
   "important": [
@@ -524,7 +524,7 @@
      ],
      "purple": [
       "Gesiichtszuch",
-      "Mierkmol"
+      "Eegenaart"
      ]
     },
     {
@@ -540,7 +540,7 @@
       "un rasgo de carácter"
      ],
      "purple": [
-      "Mierkmol"
+      "Eegenaart"
      ]
     }
    ],
@@ -565,7 +565,7 @@
      },
      "lv": {
       "purple": [
-       "Mierkmol"
+       "Eegenaart"
       ]
      }
     },
@@ -589,7 +589,7 @@
      },
      "lv": {
       "purple": [
-       "Mierkmol"
+       "Eegenaart"
       ]
      }
     },
@@ -601,7 +601,7 @@
      },
      "lv": {
       "purple": [
-       "Mierkmoler"
+       "Eegenaarten"
       ]
      }
     }
@@ -654,7 +654,7 @@
      ],
      "purple": [
       "Gesiichtszich",
-      "Mierkmol"
+      "Eegenaart"
      ]
     },
     {
@@ -1166,7 +1166,7 @@
   "comparison": [
    {
     "word": "la urgencia",
-    "meaning": "Dréngendes; dréngende Fall",
+    "meaning": "Drénglechkeet; dréngende Fall",
     "example": "El médico atiende primero las urgencias. – Den Dokter këmmert sech als Éischt ëm déi dréngend Fäll."
    },
    {
@@ -1286,7 +1286,7 @@
      },
      "meaning": {
       "purple": [
-       "Dréngendes",
+       "Drénglechkeet",
        "dréngende Fall"
       ]
      }
@@ -2295,7 +2295,7 @@
    },
    {
     "es": "Los plátanos maduran más rápido en casa.",
-    "lv": "D’Banane ginn doheem méi séier zeideg."
+    "lv": "D’Bananne ginn doheem méi séier zeideg."
    },
    {
     "es": "Llevan meses madurando el proyecto.",
@@ -2537,13 +2537,13 @@
   "comparison": [
    {
     "word": "encantado",
-    "meaning": "frou, ee kennenzeléieren",
+    "meaning": "frou, ee kennen ze léieren",
     "example": "Encantado, soy Pablo. – Freet mech, ech sinn de Pablo."
    },
    {
     "word": "el mago",
     "meaning": "Zauberer; Magier",
-    "example": "El mago sacó un conejo del sombrero. – De Magier huet e Kanéngchen aus dem Hutt gezunn."
+    "example": "El mago sacó un conejo del sombrero. – De Magier huet eng Kanéngchen aus dem Hutt gezunn."
    },
    {
     "word": "amable",
@@ -2660,7 +2660,7 @@
      "meaning": {
       "purple": [
        "frou",
-       "ee kennenzeléieren"
+       "ee kennen ze léieren"
       ]
      }
     },
@@ -2779,7 +2779,7 @@
    {
     "word": "estafar",
     "meaning": "bedréien (fir Geld)",
-    "example": "Ese hombre estafó a muchos clientes. – Dee Mann huet vill Cliente bedrunn."
+    "example": "Ese hombre estafó a muchos clientes. – Dee Mann huet vill Clientë bedrunn."
    }
   ],
   "tip": [
@@ -4100,7 +4100,7 @@
    },
    {
     "es": "El partido terminó con una pelea bochornosa.",
-    "lv": "De Match huet mat enger peinlecher Schléierei opgehalen."
+    "lv": "De Match huet mat enger peinlecher Kläpperei opgehalen."
    },
    {
     "es": "Era una noche bochornosa y nadie podía dormir.",
@@ -4128,7 +4128,7 @@
    },
    {
     "word": "vergonzoso",
-    "meaning": "beschimmend; schei",
+    "meaning": "peinlech; schei",
     "example": "Mi hijo es muy vergonzoso. – Mäi Jong ass ganz schei."
    }
   ],
@@ -4264,7 +4264,7 @@
      },
      "meaning": {
       "purple": [
-       "beschimmend",
+       "peinlech",
        "schei"
       ]
      }
@@ -4299,7 +4299,7 @@
   "level": "B1",
   "es": "suspirar",
   "type": "POLY",
-  "translation": "Keimen • Sech seenen",
+  "translation": "Keimen • Verlaangeren",
   "forms": [
    "suspirar",
    "suspira",
@@ -4307,7 +4307,7 @@
    "suspiran"
   ],
   "explanation": [
-   "Haaptiddi: suspirar heescht keimen, mee mat por heescht et sech no engem oder eppes seenen.",
+   "Haaptiddi: suspirar heescht keimen, mee mat por heescht et no engem oder eppes verlaangeren.",
    "Keime kann ee viru Middegkeet, Trauregkeet oder Erliichterung: suspirar de alivio.",
    "No suspirar por steet dat, wat ee ganz gär hätt: suspira por un coche nuevo."
   ],
@@ -4318,7 +4318,7 @@
    },
    {
     "es": "Mi hermano suspira por su vecina.",
-    "lv": "Mäi Brudder seent sech no senger Nopesch."
+    "lv": "Mäi Brudder verlaangert no senger Nopesch."
    },
    {
     "es": "¿Por qué suspiras? ¿Estás cansado?",
@@ -4326,7 +4326,7 @@
    },
    {
     "es": "Los aficionados suspiran por una victoria.",
-    "lv": "D’Supporter seene sech no enger Victoire."
+    "lv": "D’Supporter verlaangeren no enger Victoire."
    },
    {
     "es": "Al ver la nota, suspiró de alivio.",
@@ -4351,7 +4351,7 @@
    }
   ],
   "tip": [
-   "Kuck, ob no dem Wuert por steet: Wa jo, heescht et meeschtens sech seenen, wann net — keimen.",
+   "Kuck, ob no dem Wuert por steet: Wa jo, heescht et meeschtens verlaangeren, wann net — keimen.",
    "Stell der e verléifte Mënsch vir, deen aus der Fënster kuckt a keimt: Esou passen déi zwou Bedeitungen zesummen."
   ],
   "important": [
@@ -4367,8 +4367,7 @@
      ],
      "purple": [
       "keimen",
-      "sech",
-      "seenen"
+      "verlaangeren"
      ]
     },
     {
@@ -4407,7 +4406,7 @@
      },
      "lv": {
       "purple": [
-       "seent sech"
+       "verlaangert"
       ]
      }
     },
@@ -4431,7 +4430,7 @@
      },
      "lv": {
       "purple": [
-       "seene sech"
+       "verlaangeren"
       ]
      }
     },
@@ -4492,7 +4491,7 @@
       "por"
      ],
      "purple": [
-      "sech seenen",
+      "verlaangeren",
       "keimen"
      ]
     },
@@ -4525,13 +4524,13 @@
   "level": "B1",
   "es": "el/la especialista",
   "type": "POLY",
-  "translation": "Spezialist • Stuntmann",
+  "translation": "Spezialist • Stuntman",
   "forms": [
    "especialista",
    "especialistas"
   ],
   "explanation": [
-   "Haaptiddi: especialista ass e Spezialist an engem Beräich, dacks och en Dokter, mee am Kino — e Stuntmann.",
+   "Haaptiddi: especialista ass e Spezialist an engem Beräich, dacks och en Dokter, mee am Kino — e Stuntman.",
    "D’Form ass fir e Mann a fir eng Fra déi selwecht, nëmmen den Artikel ännert sech: el especialista, la especialista.",
    "De Beräich seet ee mat en: especialista en historia — Spezialist fir Geschicht."
   ],
@@ -4542,7 +4541,7 @@
    },
    {
     "es": "El especialista saltó del coche en marcha.",
-    "lv": "De Stuntmann ass aus dem Auto gesprongen, wärend et gefuer ass."
+    "lv": "De Stuntman ass aus dem Auto gesprongen, wärend et gefuer ass."
    },
    {
     "es": "El médico me envió a un especialista.",
@@ -4575,7 +4574,7 @@
    }
   ],
   "tip": [
-   "Wann am Saz película, escena oder saltar steet, kann et e Stuntmann sinn, soss ass et e Spezialist.",
+   "Wann am Saz película, escena oder saltar steet, kann et e Stuntman sinn, soss ass et e Spezialist.",
    "Pedir cita con el especialista heescht e Rendez-vous beim Spezialist froen, also bei engem Dokter fir e bestëmmte Beräich."
   ],
   "important": [
@@ -4590,7 +4589,7 @@
      ],
      "purple": [
       "Spezialist",
-      "Stuntmann"
+      "Stuntman"
      ]
     },
     {
@@ -4630,7 +4629,7 @@
      },
      "lv": {
       "purple": [
-       "Stuntmann"
+       "Stuntman"
       ]
      }
     },
@@ -4717,7 +4716,7 @@
       "saltar"
      ],
      "purple": [
-      "Stuntmann",
+      "Stuntman",
       "Spezialist"
      ]
     },
@@ -5668,7 +5667,7 @@
   "examples": [
    {
     "es": "El buzo encontró un barco hundido.",
-    "lv": "Den Taucher huet e Schëff fonnt, dat versonk war."
+    "lv": "Den Taucher huet e Schëff fonnt, dat ënnergaange war."
    },
    {
     "es": "El mecánico lleva un buzo azul.",
@@ -5925,7 +5924,7 @@
    {
     "word": "la acción",
     "meaning": "Aktie; Handlung",
-    "example": "Las acciones del banco han subido. – D’Aktië vun der Bank sinn an d’Luucht gaangen."
+    "example": "Las acciones del banco han subido. – D’Aktie vun der Bank sinn an d’Luucht gaangen."
    },
    {
     "word": "el billete",
@@ -6839,7 +6838,7 @@
   ],
   "tip": [
    "Bei sacar oder engem Schoulfach ass et eng ongenügend Nott, soss — net genuch.",
-   "D’Virsilb in- heescht „net“: suficiente — genuch, insuficiente — net genuch."
+   "De Prefix in- heescht „net“: suficiente — genuch, insuficiente — net genuch."
   ],
   "important": [
    "Am Gespréich heescht eng ongenügend Nott méi dacks un suspenso.",
@@ -8641,7 +8640,7 @@
    },
    {
     "word": "el afecto",
-    "meaning": "Zouneegung",
+    "meaning": "Zouneigung",
     "example": "Le tengo mucho afecto a mi tía. – Ech hu meng Tatta ganz gär."
    }
   ],
@@ -8650,7 +8649,7 @@
    "En efecto heescht „tatsächlech, esou ass et“, an los efectos especiales sinn d’Spezialeffekter am Film."
   ],
   "important": [
-   "Verwiessel net efecto mat afecto: Ee Buschtaf mécht aus der „Wierkung“ eng „Zouneegung“.",
+   "Verwiessel net efecto mat afecto: Ee Buschtaf mécht aus der „Wierkung“ eng „Zouneigung“.",
    "Wann e Medikament wierkt, heescht dat hacer efecto, ouni Artikel."
   ],
   "sectionAccents": {
@@ -8776,7 +8775,7 @@
      },
      "meaning": {
       "purple": [
-       "Zouneegung"
+       "Zouneigung"
       ]
      }
     }
@@ -9321,7 +9320,7 @@
    },
    {
     "es": "El panadero despachó a veinte clientes en una hora.",
-    "lv": "De Bäcker huet an enger Stonn zwanzeg Cliente zerwéiert."
+    "lv": "De Bäcker huet an enger Stonn zwanzeg Clientë zerwéiert."
    }
   ],
   "comparison": [

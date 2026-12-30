@@ -1,0 +1,916 @@
+nr	fails	vieta	spāņu	lēmums	bija	ir	iemesls	kas atzīmēja
+1	k-01	la manzana#0	la manzana	ielikts	Heiserbl	Haiserbl	LOD.lu: Haus, dsk. Haiser (nav „Heiser”)	A1
+2	k-01	la manzana#1		ielikts	Heiserbl	Haiserbl	LOD.lu: Haus, dsk. Haiser (nav „Heiser”)	A1
+3	k-01	la manzana#2		ielikts	Heiserbl	Haiserbl	LOD.lu: Haus, dsk. Haiser (nav „Heiser”)	A1
+6	k-01	la manzana#5	La farmacia está en la misma manzana.	ielikts	Heiserbl	Haiserbl	LOD.lu: Haus, dsk. Haiser (nav „Heiser”)	A1
+8	k-01	la manzana#7	El hotel está a dos manzanas de aquí.	ielikts	Heiserbl	Haiserbl	LOD.lu: Haus, dsk. Haiser (nav „Heiser”)	A1
+9	k-01	la manzana#8	He dado una vuelta a la manzana con el perro.	ielikts	Heiserbl	Haiserbl	LOD.lu: Haus, dsk. Haiser (nav „Heiser”)	A1
+16	k-01	la manzana#12		ielikts	Heiserbl	Haiserbl	LOD.lu: Haus, dsk. Haiser (nav „Heiser”)	A1
+17	k-01	la manzana#13		ielikts	Heiserbl	Haiserbl	LOD.lu: Haus, dsk. Haiser (nav „Heiser”)	A1
+102	k-01	el mono#6	¡Qué mono es tu perrito!	ielikts	däin Hondchen	däi klengen Hond	„Hondchen” nav nevienā avotā (deminutīvam vajag pārskaņu); droši „klengen Hond”, n-likums däi pirms k	A1
+251	k-01	entonces#3		ielikts	Schlussfolgerung	Schlussfollgerung	LOD.lu: Schlussfollgerung; tā arī nr 13339–13354	A1
+441	k-01	el café#3		ielikts	Taassen	Tasen	LOD.lu: Taass, dsk. Tasen	A1
+939	k-02	el juego#7	Nos regalaron un juego de tazas.	ielikts	Taasse	Tase	LOD.lu: Taass, dsk. Tasen	A1
+1299	k-02	menos#6	Me gusta toda la fruta menos el plátano.	ielikts	Bananen	Banannen	LOD.lu: Banann, dsk. Banannen	A1
+1515	k-02	el parado#11	jubilado	ielikts	Pensionär	Pensionnaire	LOD.lu: pensionārs = Pensionnaire, dsk. Pensionnairen (arī Rentner)	B1
+1953	k-03	la tapa#11	Los pinchos están en la barra.	ielikts	D’Maufele stinn	D’Mäifel stinn	LOD.lu: Maufel, dsk. Mäifel	A1
+2393	k-03	liso#14		ielikts	rutscheg	glëtscheg	LOD.lu: slidens = glëtscheg	B1
+2643	k-03	la caja#1		ielikts	opbewaart	versuergt	LOD.lu: glabāt = versuergen (aufbewahren/to keep); „opbewaren” nav nevienā avotā	A1
+2644	k-03	la caja#2		ielikts	Pralinnen	Knippercher	LOD.lu: šokolādes konfekte = Knippchen, dsk. Knippercher; tā arī nr 42510; „Pralinnen” nav nevienā avotā	A1
+2680	k-04	el grano#0	el grano	ielikts	Pickel	Eess	LOD.lu: pūtīte = Eess (siev. dz.), dsk. Eessen; „Pickel” nav nevienā avotā; tā kursā jau pie la espinilla (nr 8000)	A1
+2681	k-04	el grano#1		ielikts	e _Pickel	eng _Eess	LOD.lu: pūtīte = Eess (siev. dz.), dsk. Eessen; „Pickel” nav nevienā avotā; tā kursā jau pie la espinilla (nr 8000)	A1
+2685	k-04	el grano#5	Me ha salido un grano en la nariz.	ielikts	e _Pickel	eng _Eess	LOD.lu: pūtīte = Eess (siev. dz.), dsk. Eessen; „Pickel” nav nevienā avotā; tā kursā jau pie la espinilla (nr 8000)	A1
+2687	k-04	el grano#7	Mi hermano tiene granos en la frente.	ielikts	Pickelen	Eessen	LOD.lu: pūtīte = Eess (siev. dz.), dsk. Eessen; „Pickel” nav nevienā avotā; tā kursā jau pie la espinilla (nr 8000)	A1
+2691	k-04	el grano#10	la espinilla	ielikts	Pickel	Eess	LOD.lu: pūtīte = Eess (siev. dz.), dsk. Eessen; „Pickel” nav nevienā avotā; tā kursā jau pie la espinilla (nr 8000)	A1
+2692	k-04	el grano#10	No te toques esa espinilla.	ielikts	dee Pickel	déi Eess	LOD.lu: pūtīte = Eess (siev. dz.), dsk. Eessen; „Pickel” nav nevienā avotā; tā kursā jau pie la espinilla (nr 8000)	A1
+2695	k-04	el grano#12		ielikts	e _Pickel	eng _Eess	LOD.lu: pūtīte = Eess (siev. dz.), dsk. Eessen; „Pickel” nav nevienā avotā; tā kursā jau pie la espinilla (nr 8000)	A1
+2697	k-04	el grano#14		ielikts	e _Pickel	eng _Eess	LOD.lu: pūtīte = Eess (siev. dz.), dsk. Eessen; „Pickel” nav nevienā avotā; tā kursā jau pie la espinilla (nr 8000)	A1
+3063	k-04	la aguja#3		ielikts	Kiffere	Kifere	LOD.lu: priede = Kifer, dsk. Kiferen	A1
+3068	k-04	la aguja#8	El suelo del bosque está lleno de agujas de pino.	ielikts	Kifferen	Kiferen	LOD.lu: priede = Kifer, dsk. Kiferen	A1
+3168	k-04	la pensión#11	el jubilado	ielikts	Pensionär	Pensionnaire	LOD.lu: pensionārs = Pensionnaire, dsk. Pensionnairen (arī Rentner)	B1
+3169	k-04	la pensión#11	Los jubilados juegan a las cartas.	ielikts	D’Pensionäre	D’Pensionnairë	LOD.lu: pensionārs = Pensionnaire, dsk. Pensionnairen (arī Rentner)	B1
+3173	k-04	la pensión#15		ielikts	Pensionär	Pensionnaire	LOD.lu: pensionārs = Pensionnaire, dsk. Pensionnairen (arī Rentner)	B1
+3440	k-04	el/la radio#0	el/la radio	ielikts	Speech	Speechel	LOD.lu: spieķis = Speechel (spoke), dsk. Speechelen; „Speech” nav nevienā avotā	A1
+3442	k-04	el/la radio#2		ielikts	Speech	Speechel	LOD.lu: spieķis = Speechel (spoke), dsk. Speechelen; „Speech” nav nevienā avotā	A1
+3446	k-04	el/la radio#6	Se ha roto un radio de la bicicleta.	ielikts	Speech	Speechel	LOD.lu: spieķis = Speechel (spoke), dsk. Speechelen; „Speech” nav nevienā avotā	A1
+3448	k-04	el/la radio#8	La rueda tiene treinta y dos radios.	ielikts	Speechen	Speechelen	LOD.lu: spieķis = Speechel (spoke), dsk. Speechelen; „Speech” nav nevienā avotā	A1
+3452	k-04	el/la radio#10	Es mi emisora favorita.	ielikts	Liblings	Liiblings	kursā citur „Liiblings-” (nr 11438, 21115 u. c.); LOD.lu nav neviena	B1
+3456	k-04	el/la radio#13		ielikts	Speech	Speechel	LOD.lu: spieķis = Speechel (spoke), dsk. Speechelen; „Speech” nav nevienā avotā	A1
+4137	k-05	sorprender#11	asustar	ielikts	erfäerten	erféieren	LOD.lu: erféieren (hunn; erféiert) = nobiedēt; „erfäerten” nav nevienā avotā	A1
+4138	k-05	sorprender#11	El perro asustó al niño.	ielikts	erfäert	erféiert	LOD.lu: erféieren (hunn; erféiert) = nobiedēt; „erfäerten” nav nevienā avotā	A1
+4488	k-06	terminar#3		ielikts	engem Koppel	enger Koppel	LOD.lu: Koppel ir siev. dz.	A1
+4536	k-06	el enlace#11	la conexión	ielikts	Connectioun	Connexioun	LOD.lu: Connexioun	A1
+4537	k-06	el enlace#11	La conexión a internet es lenta.	ielikts	connectioun	connexioun	LOD.lu: Connexioun	A1
+4577	k-06	próximo#13		ielikts	Beim Äddisoe kann ee soen	Wann een Äddi seet, kann ee soen	LOD.lu: „Äddi soen” raksta šķirti	A1
+4708	k-06	el salón#11	La feria del libro es en junio.	ielikts	Bichermass	Bicherfoire	LOD.lu: Bicherfoire; tā arī nr 6748, 6753, 45386	A1
+4891	k-06	la observación#7	La profesora puso una observación en mi trabajo.	ielikts	Proffin	Proff	LOD.lu: Proff ir arī siev. dz. (dsk. Proffen); „Proffin” nav nevienā avotā	A1
+5019	k-06	pronunciar#2		ielikts	verkënnen	verkënnegen	LOD.lu: pasludināt = verkënnegen (verkënnegt); „verkënnen” = kļūt vecuma plānprātīgam	A1
+5036	k-06	la base#0	la base	ielikts	Base (Militär)	Militärbasis	LOD.lu: Militärbasis, Basis (vsk. „Base” nav)	A1
+5037	k-06	la base#1		ielikts	eng _Base	eng _Basis	LOD.lu: Militärbasis, Basis (vsk. „Base” nav)	A1
+5037	k-06	la base#1		ielikts	Militärbase	Militärbasis	LOD.lu: Militärbasis, Basis (vsk. „Base” nav)	A1
+5041	k-06	la base#5	Hay una base militar cerca del puerto.	ielikts	Militärbase	Militärbasis	LOD.lu: Militärbasis, Basis (vsk. „Base” nav)	A1
+5044	k-06	la base#8	Los aviones vuelven a la base.	ielikts	d’_Base	d’_Basis	LOD.lu: Militärbasis, Basis (vsk. „Base” nav)	A1
+5051	k-06	la base#12		ielikts	eng _Base	eng _Basis	LOD.lu: Militärbasis, Basis (vsk. „Base” nav)	A1
+5324	k-06	la cervecería#3		ielikts	Glacebuttek	Glacëbuttek	n-likums (Glacen + b…), kā LOD.lu Chancëgläichheet; tā arī nr 14625	A1
+5342	k-06	el rayo#2		ielikts	Röntge	Rëntge	LOD.lu: Rëntgen	A1
+5358	k-06	el rayo#15		ielikts	Röntge	Rëntge	LOD.lu: Rëntgen; n-likums pirms b	A1
+5492	k-07	dictar#0	dictar	ielikts	Verkënnen	Verkënnegen	LOD.lu: pasludināt = verkënnegen (verkënnegt); „verkënnen” = kļūt vecuma plānprātīgam	A1
+5493	k-07	dictar#1		ielikts	verkënnen	verkënnegen	LOD.lu: pasludināt = verkënnegen (verkënnegt); „verkënnen” = kļūt vecuma plānprātīgam	A1
+5494	k-07	dictar#2		ielikts	verkënnen	verkënnegen	LOD.lu: pasludināt = verkënnegen (verkënnegt); „verkënnen” = kļūt vecuma plānprātīgam	A1
+5496	k-07	dictar#4	La profesora dicta un texto corto.	ielikts	Proffin	Proff	LOD.lu: Proff ir arī siev. dz. (dsk. Proffen); „Proffin” nav nevienā avotā	A1
+5497	k-07	dictar#5	El juez dictó sentencia ayer.	ielikts	verkënnt	verkënnegt	LOD.lu: pasludināt = verkënnegen (verkënnegt); „verkënnen” = kļūt vecuma plānprātīgam	A1
+5499	k-07	dictar#7	El tribunal ha dictado una sentencia justa.	ielikts	verkënnt	verkënnegt	LOD.lu: pasludināt = verkënnegen (verkënnegt); „verkënnen” = kļūt vecuma plānprātīgam	A1
+5507	k-07	dictar#12		ielikts	verkënnen	verkënnegen	LOD.lu: pasludināt = verkënnegen (verkënnegt); „verkënnen” = kļūt vecuma plānprātīgam	A1
+5516	k-07	el/la intérprete#5	La intérprete de esta canción es italiana.	ielikts	Italienerin	Italieenerin	LOD.lu: Italieener, Italieenerin	A1
+5533	k-07	la yema#3		ielikts	Eegieler	Eegiel	LOD.lu: Eegiel, dsk. Eegiel	A1
+5536	k-07	la yema#6	La crema lleva cuatro yemas.	ielikts	Eegieler	Eegiel	LOD.lu: Eegiel, dsk. Eegiel	A1
+5814	k-07	la trampa#15		ielikts	eng Luk	eng Trapp	LOD.lu: lūka = Trapp (siev. dz., Falltür/trapdoor); „Luk” nav nevienā avotā	A1
+5821	k-07	la pluma#6	El pavo real tiene plumas azules.	ielikts	De Po	De Pohunn	LOD.lu: pāvs = Pohunn; tā arī nr 47043	A1
+6176	k-07	el rumor#0	el rumor	ielikts	Rauschen	Gedauschs	LOD.lu: šalkt = dauschen, šalkoņa = Gedauschs (nekatr. dz.); „rauschen” nav nevienā avotā	A1
+6177	k-07	el rumor#1		ielikts	Rauschen	Gedauschs	LOD.lu: šalkt = dauschen, šalkoņa = Gedauschs (nekatr. dz.); „rauschen” nav nevienā avotā	A1
+6179	k-07	el rumor#3		ielikts	Wou d’_Rausche	Wou d’_Gedauschs	LOD.lu: šalkt = dauschen, šalkoņa = Gedauschs (nekatr. dz.); „rauschen” nav nevienā avotā	A1
+6179	k-07	el rumor#3		ielikts	— d’_Rausche	— d’_Gedauschs	LOD.lu: šalkt = dauschen, šalkoņa = Gedauschs (nekatr. dz.); „rauschen” nav nevienā avotā	A1
+6181	k-07	el rumor#5	Desde la cama oigo el rumor del mar.	ielikts	d’_Rausche	d’_Gedauschs	LOD.lu: šalkt = dauschen, šalkoņa = Gedauschs (nekatr. dz.); „rauschen” nav nevienā avotā	A1
+6183	k-07	el rumor#7	El rumor de los árboles me relaja.	ielikts	D’_Rausche	D’_Gedauschs	LOD.lu: šalkt = dauschen, šalkoņa = Gedauschs (nekatr. dz.); „rauschen” nav nevienā avotā	A1
+6191	k-07	el rumor#12		ielikts	Rauschen	Gedauschs	LOD.lu: šalkt = dauschen, šalkoņa = Gedauschs (nekatr. dz.); „rauschen” nav nevienā avotā	A1
+6327	k-08	el grado#15		ielikts	Eng Trapestuf	En Träpplek	LOD.lu: pakāpiens = Träpplek (vīr. dz.); tā arī nr 47884	B1
+6369	k-08	el principio#3		ielikts	Prinzipie	Prinzippie	LOD.lu: Prinzip, dsk. Prinzippien	A1
+6371	k-08	el principio#5	Es un hombre de principios.	ielikts	Prinzipien	Prinzippien	LOD.lu: Prinzip, dsk. Prinzippien	A1
+6374	k-08	el principio#8	Mentir va contra mis principios.	ielikts	Prinzipien	Prinzippien	LOD.lu: Prinzip, dsk. Prinzippien	A1
+6479	k-08	el rastrillo#15		ielikts	Sprech den	Schwätz den	LOD.lu: izrunāt = ausschwätzen („sprechen” nav; vācisms)	A1
+7383	k-09	la pintura#9	¿Cuál es tu color favorito?	ielikts	Liblings	Liiblings	kursā citur „Liiblings-” (nr 11438, 21115 u. c.); LOD.lu nav neviena	B1
+7601	k-09	murmurar#0	murmurar	ielikts	Hannerrécks	Hannert dem Réck	LOD.lu: hannerrécks = tikai „atmuguriski” (rückwärts); aiz muguras = hannert dem Réck	A1
+7601	k-09	murmurar#0	murmurar	ielikts	Rauschen	Gedauschs	LOD.lu: šalkt = dauschen, šalkoņa = Gedauschs (nekatr. dz.); „rauschen” nav nevienā avotā	A1
+7602	k-09	murmurar#1		ielikts	hannerrécks	hannert dem Réck	LOD.lu: hannerrécks = tikai „atmuguriski” (rückwärts); aiz muguras = hannert dem Réck	A1
+7603	k-09	murmurar#2		ielikts	Hannerrécks	Hannert dem Réck	LOD.lu: hannerrécks = tikai „atmuguriski” (rückwärts); aiz muguras = hannert dem Réck	A1
+7604	k-09	murmurar#3		ielikts	rauschen	dauschen	LOD.lu: šalkt = dauschen, šalkoņa = Gedauschs (nekatr. dz.); „rauschen” nav nevienā avotā	A1
+7606	k-09	murmurar#5	Los vecinos murmuran de ella.	ielikts	hannerrécks	hannert dem Réck	LOD.lu: hannerrécks = tikai „atmuguriski” (rückwärts); aiz muguras = hannert dem Réck	A1
+7607	k-09	murmurar#6	Las hojas murmuran con el viento.	ielikts	rauschen	dauschen	LOD.lu: šalkt = dauschen, šalkoņa = Gedauschs (nekatr. dz.); „rauschen” nav nevienā avotā	A1
+7608	k-09	murmurar#7	No me gusta murmurar de los compañeros.	ielikts	hannerrécks	hannert dem Réck	LOD.lu: hannerrécks = tikai „atmuguriski” (rückwärts); aiz muguras = hannert dem Réck	A1
+7614	k-09	murmurar#11	cotillear	ielikts	klatschen	traatschen	LOD.lu: tenkot = traatschen (tratschen)	B1
+7615	k-09	murmurar#11	Pasan la tarde cotilleando.	ielikts	klatschen	traatschen	LOD.lu: tenkot = traatschen (tratschen)	B1
+7616	k-09	murmurar#12		ielikts	hannerrécks	hannert dem Réck	LOD.lu: hannerrécks = tikai „atmuguriski” (rückwärts); aiz muguras = hannert dem Réck	A1
+7619	k-09	murmurar#15		ielikts	hannerrécks	hannert dem Réck	LOD.lu: hannerrécks = tikai „atmuguriski” (rückwärts); aiz muguras = hannert dem Réck	A1
+7631	k-09	el lunar#10	la peca	ielikts	Summersprëtz	Speechel	LOD.lu: vasarraibums = Speechel, dsk. Speechelen; tā arī nr 47794; „Summersprëtz” nav nevienā avotā	A1
+7632	k-09	el lunar#10	Tiene pecas en la nariz.	ielikts	Summersprëtzen	Speechelen	LOD.lu: vasarraibums = Speechel, dsk. Speechelen; tā arī nr 47794; „Summersprëtz” nav nevienā avotā	A1
+7889	k-09	la pasta#3		ielikts	Zännpasta	Zanpasta	LOD.lu: Zanpasta (arī Zännseef); tā arī nr 48785	A1
+7891	k-09	la pasta#5	¿Dónde está la pasta de dientes?	ielikts	Zännpasta	Zanpasta	LOD.lu: Zanpasta (arī Zännseef); tā arī nr 48785	A1
+8237	k-10	la revolución#9	la vuelta	ielikts	Réckkéier	Retour	„Réckkéier” nav nevienā avotā; kursā un LOD.lu Retour (nr 10774, 10783, 30963)	A1
+8421	k-10	el escudo#3		ielikts	Trikot	Maillot	LOD.lu: sporta krekls = Maillot; tā arī nr 4660	B1
+8798	k-10	el tronco#0	el tronco	ielikts	Rumpf	Uewerkierper	LOD.lu: rumpis = Uewerkierper (tā arī nr 47211); „Rumpf” nav nevienā avotā (vācisms)	A1
+8799	k-10	el tronco#1		ielikts	de _Rumpf	den _Uewerkierper	LOD.lu: rumpis = Uewerkierper (tā arī nr 47211); „Rumpf” nav nevienā avotā (vācisms)	A1
+8803	k-10	el tronco#5	Gira el tronco a la derecha.	ielikts	de _Rumpf	den _Uewerkierper	LOD.lu: rumpis = Uewerkierper (tā arī nr 47211); „Rumpf” nav nevienā avotā (vācisms)	A1
+8805	k-10	el tronco#7	Este ejercicio fortalece el tronco.	ielikts	de _Rumpf	den _Uewerkierper	LOD.lu: rumpis = Uewerkierper (tā arī nr 47211); „Rumpf” nav nevienā avotā (vācisms)	A1
+8806	k-10	el tronco#8	La estatua solo conserva la cabeza y el tronco.	ielikts	de _Rumpf	den _Uewerkierper	LOD.lu: rumpis = Uewerkierper (tā arī nr 47211); „Rumpf” nav nevienā avotā (vācisms)	A1
+8813	k-10	el tronco#12		ielikts	Rumpf	Uewerkierper	LOD.lu: rumpis = Uewerkierper (tā arī nr 47211); „Rumpf” nav nevienā avotā (vācisms)	A1
+9007	k-11	la raya#0	la raya	ielikts	Scheedel	Scheet	LOD.lu: celiņš matos = Scheet (vīr. dz.)	B1
+9008	k-11	la raya#1		ielikts	Scheedel	Scheet	LOD.lu: celiņš matos = Scheet (vīr. dz.)	B1
+9010	k-11	la raya#3		ielikts	Scheedel	Scheet	LOD.lu: celiņš matos = Scheet (vīr. dz.)	B1
+9012	k-11	la raya#5	Llevo la raya a la izquierda.	ielikts	Scheedel	Scheet	LOD.lu: celiņš matos = Scheet (vīr. dz.)	B1
+9015	k-11	la raya#8	El peluquero me hace la raya en medio.	ielikts	Scheedel	Scheet	LOD.lu: celiņš matos = Scheet (vīr. dz.)	B1
+9022	k-11	la raya#12		ielikts	Scheedel	Scheet	LOD.lu: celiņš matos = Scheet (vīr. dz.)	B1
+9083	k-11	el compás#0	el compás	ielikts	Zirkel	Zierkel	LOD.lu: cirkulis = Zierkel; „Zirkel” nav nevienā avotā	A1
+9084	k-11	el compás#1		ielikts	Zirkel	Zierkel	LOD.lu: cirkulis = Zierkel; „Zirkel” nav nevienā avotā	A1
+9088	k-11	el compás#5	Necesito un compás para dibujar un círculo.	ielikts	Zirkel	Zierkel	LOD.lu: cirkulis = Zierkel; „Zirkel” nav nevienā avotā	A1
+9090	k-11	el compás#7	Esta canción empieza con cuatro compases de piano.	ielikts	Takten	Täkt	LOD.lu: Takt, dsk. Täkt	A1
+9091	k-11	el compás#8	He dejado el compás en la mochila del colegio.	ielikts	Zirkel	Zierkel	LOD.lu: cirkulis = Zierkel; „Zirkel” nav nevienā avotā	A1
+9098	k-11	el compás#12		ielikts	Zirkel	Zierkel	LOD.lu: cirkulis = Zierkel; „Zirkel” nav nevienā avotā	A1
+9099	k-11	el compás#13		ielikts	Zirkel	Zierkel	LOD.lu: cirkulis = Zierkel; „Zirkel” nav nevienā avotā	A1
+9101	k-11	el compás#15		ielikts	Zirkel	Zierkel	LOD.lu: cirkulis = Zierkel; „Zirkel” nav nevienā avotā	A1
+9141	k-11	el triunfo#1		ielikts	den _Tromp	d’_Tromp	LOD.lu: Tromp ir siev. dz.	A1
+9147	k-11	el triunfo#7	Todavía me quedan dos triunfos.	ielikts	zwee _Trëmp	zwou _Trëmp	LOD.lu: Tromp ir siev. dz.	A1
+9155	k-11	el triunfo#12		ielikts	den _Tromp	d’_Tromp	LOD.lu: Tromp ir siev. dz.	A1
+9662	k-11	el giro#9	la vuelta	ielikts	Réckkéier	Retour	„Réckkéier” nav nevienā avotā; kursā un LOD.lu Retour (nr 10774, 10783, 30963)	A1
+10142	k-12	la terminal#11	La puerta de embarque es la B12.	ielikts	De Gate	D’Gate	LOD.lu: Gate ir nekatr. dz.; tā arī nr 1087	A1
+10404	k-12	disecar#9	Seca los platos, por favor.	ielikts	wann ech gelift	wannechgelift	LOD.lu: wannechgelift (kopā)	A1
+10548	k-12	el complemento#2		ielikts	Nahrungsergänzung	Narungsergänzung	LOD.lu: Narung; tā arī nr 43409	A1
+10803	k-13	sofocar#9	Apaga la luz, por favor.	ielikts	wann ech gelift	wannechgelift	LOD.lu: wannechgelift (kopā)	A1
+10997	k-13	extraer#11	Trae dos sillas, por favor.	ielikts	wann ech gelift	wannechgelift	LOD.lu: wannechgelift (kopā)	A1
+11002	k-13	deducir#0	deducir	ielikts	Schlussfolgeren	Schlussfollgeren	LOD.lu: ar -ll- (Schlussfollgerung, Nofollger); divdabis kursā dažāds	B1
+11003	k-13	deducir#1		ielikts	schlussfolgeren	schlussfollgeren	LOD.lu: ar -ll- (Schlussfollgerung, Nofollger); divdabis kursā dažāds	B1
+11006	k-13	deducir#4	Por tu cara deduzco que estás cansado.	ielikts	schlussfolgeren	schlussfollgeren	LOD.lu: ar -ll- (Schlussfollgerung, Nofollger); divdabis kursā dažāds	B1
+11008	k-13	deducir#6	La policía dedujo que el ladrón tenía una llave.	ielikts	geschlussfolgert	geschlussfollgert	LOD.lu: ar -ll- (Schlussfollgerung, Nofollger); divdabis kursā dažāds	B1
+11017	k-13	deducir#12		ielikts	schlussfolgeren	schlussfollgeren	LOD.lu: ar -ll- (Schlussfollgerung, Nofollger); divdabis kursā dažāds	B1
+11173	k-13	la aleta#0	la aleta	ielikts	Kotflügel	Schutzblech	LOD.lu: spārns (auto) = Schutzblech (vīr. dz.; Kotflügel/wing); vācisms	A1
+11175	k-13	la aleta#2		ielikts	Kotflügel	Schutzblech	LOD.lu: spārns (auto) = Schutzblech (vīr. dz.; Kotflügel/wing); vācisms	A1
+11179	k-13	la aleta#6	El coche tiene un golpe en la aleta derecha.	ielikts	en Tëtsch	eng Téitsch	LOD.lu: iespiedums = Téitsch (siev. dz.); „Tëtsch” nav nevienā avotā	A1
+11179	k-13	la aleta#6	El coche tiene un golpe en la aleta derecha.	ielikts	Kotflügel	Schutzblech	LOD.lu: spārns (auto) = Schutzblech (vīr. dz.; Kotflügel/wing); vācisms	A1
+11188	k-13	la aleta#12		ielikts	Kotflügel	Schutzblech	LOD.lu: spārns (auto) = Schutzblech (vīr. dz.; Kotflügel/wing); vācisms	A1
+11395	k-13	el contraste#11	la radiografía	ielikts	Röntgen	Rëntge	LOD.lu: Rëntgen; n-likums pirms b	A1
+11396	k-13	el contraste#11	El médico mira la radiografía.	ielikts	Röntgen	Rëntge	LOD.lu: Rëntgen; n-likums pirms b	A1
+11456	k-13	el cañón#14		ielikts	e Schilf	eng Lëtsch	LOD.lu: niedre = Lëtsch (siev. dz.); tā arī nr 47260	B1
+11691	k-14	convertir#5	Los misioneros convirtieron a todo el pueblo.	ielikts	Missionären	Missionnairen	LOD.lu: Missionnaire, dsk. Missionnairen	A1
+11824	k-14	moderar#5	Modere su velocidad, por favor.	ielikts	wann ech gelift	wannechgelift	LOD.lu: wannechgelift (kopā)	A1
+11871	k-14	deponer#11	Pon la mesa, por favor.	ielikts	wann ech gelift	wannechgelift	LOD.lu: wannechgelift (kopā)	A1
+12017	k-14	la propaganda#8	Aquí pone: „No se admite propaganda”.	ielikts	wann ech gelift	wannechgelift	LOD.lu: wannechgelift (kopā)	A1
+12161	k-14	virtuoso#0	virtuoso	ielikts	Tugendhaft	Dugendhaft	LOD.lu: Dugend; tā arī nr 12164, 50041	A1
+12163	k-14	virtuoso#2		ielikts	tugendhaft	dugendhaft	LOD.lu: Dugend; tā arī nr 12164, 50041	A1
+12166	k-14	virtuoso#5	Fue un hombre virtuoso que ayudó a los pobres.	ielikts	tugendhafte	dugendhafte	LOD.lu: Dugend; tā arī nr 12164, 50041	A1
+12168	k-14	virtuoso#7	En el cuento, la princesa es buena y virtuosa.	ielikts	tugendhaft	dugendhaft	LOD.lu: Dugend; tā arī nr 12164, 50041	A1
+12176	k-14	virtuoso#12		ielikts	tugendhaft	dugendhaft	LOD.lu: Dugend; tā arī nr 12164, 50041	A1
+12352	k-14	la órbita#1		ielikts	am Schiedel	am Kapp	„Schiedel” nav nevienā avotā; LOD.lu galvaskausam neitrāla vārda nav	B1
+12410	k-14	diluir#2		ielikts	Pulver	Polver	LOD.lu: Polver; tā arī nr 3801–3816	A1
+12415	k-14	diluir#7	El polvo ya se ha diluido en la leche.	ielikts	Pulver	Polver	LOD.lu: Polver; tā arī nr 3801–3816	A1
+12423	k-14	diluir#12		ielikts	Pulver	Polver	LOD.lu: Polver; tā arī nr 3801–3816	A1
+12494	k-14	empeñar#9	No insistas, por favor.	ielikts	wann ech gelift	wannechgelift	LOD.lu: wannechgelift (kopā)	A1
+12529	k-14	fallar#7	El juez ha fallado a favor de la vecina.	ielikts	zugonschte vun	zu Gonschte vun	LOD.lu: Gonscht (zu … Gonschten)	B1
+12583	k-15	el volumen#4	Baja el volumen, por favor.	ielikts	wann ech gelift	wannechgelift	LOD.lu: wannechgelift (kopā)	A1
+12648	k-15	tejer#10	¿Sabes coser un botón?	ielikts	e Knapp unnéien	e Knapp ubitzen	LOD.lu: piešūt = ubitzen; tā arī nr 2133	B1
+12705	k-15	informal#10	Sé puntual, por favor.	ielikts	wann ech gelift	wannechgelift	LOD.lu: wannechgelift (kopā)	A1
+12859	k-15	la libra#11	Un kilo de tomates, por favor.	ielikts	wann ech gelift	wannechgelift	LOD.lu: wannechgelift (kopā)	A1
+12878	k-15	tocar#11	Coge el teléfono, por favor.	ielikts	wann ech gelift	wannechgelift	LOD.lu: wannechgelift (kopā)	A1
+12893	k-15	quitar#9	Pon la tapa, por favor.	ielikts	wann ech gelift	wannechgelift	LOD.lu: wannechgelift (kopā)	A1
+13049	k-15	soportar#11	Sostén la escalera, por favor.	ielikts	wann ech gelift	wannechgelift	LOD.lu: wannechgelift (kopā)	A1
+13125	k-15	la banda#11	La orquesta toca un vals.	ielikts	eng Valse	eng Walz	LOD.lu: valsis = Walz (siev. dz.); tā arī nr 48075	A1
+13355	k-15	la deducción#13		ielikts	schlussfolgeren	schlussfollgeren	LOD.lu: ar -ll- (Schlussfollgerung, Nofollger); divdabis kursā dažāds	B1
+13435	k-15	el pantano#1		ielikts	eng naass, bulleg Plaz	eng naass Plaz voller Bulli	„bulleg” nav nevienā avotā; LOD.lu Bulli	B1
+13565	k-16	la fuga#14		ielikts	D’Fug tëschent	D’Fou tëschent	LOD.lu: flīžu šuve = Fou (siev. dz.)	B1
+14544	k-17	la#8	Es mi canción favorita, la escucho cada día.	ielikts	Liblings	Liiblings	kursā citur „Liiblings-” (nr 11438, 21115 u. c.); LOD.lu nav neviena	B1
+15980	k-18	concluir#0	concluir	ielikts	Schlussfolgeren	Schlussfollgeren	LOD.lu: ar -ll- (Schlussfollgerung, Nofollger); divdabis kursā dažāds	B1
+15981	k-18	concluir#1		ielikts	schlussfolgeren	schlussfollgeren	LOD.lu: ar -ll- (Schlussfollgerung, Nofollger); divdabis kursā dažāds	B1
+15982	k-18	concluir#2		ielikts	schlussfolgeren	schlussfollgeren	LOD.lu: ar -ll- (Schlussfollgerung, Nofollger); divdabis kursā dažāds	B1
+15985	k-18	concluir#5	El médico concluyó que era una alergia.	ielikts	schlussgefolgert	geschlussfollgert	LOD.lu: ar -ll- (Schlussfollgerung, Nofollger); divdabis kursā dažāds	B1
+15987	k-18	concluir#7	De todo esto concluimos que el plan funciona.	ielikts	schlussfolgere	schlussfollgere	LOD.lu: ar -ll- (Schlussfollgerung, Nofollger); divdabis kursā dažāds	B1
+15993	k-18	concluir#11	la conclusión	ielikts	Konklusioun	Conclusioun	LOD.lu: Conclusioun; tā arī nr 17842–17859	A1
+15994	k-18	concluir#11	Es una conclusión lógica.	ielikts	Konklusioun	Conclusioun	LOD.lu: Conclusioun; tā arī nr 17842–17859	A1
+15995	k-18	concluir#12		ielikts	schlussfolgeren	schlussfollgeren	LOD.lu: ar -ll- (Schlussfollgerung, Nofollger); divdabis kursā dažāds	B1
+16750	k-19	experimentar#9	Siento un dolor en la pierna.	ielikts	e Schmäerz	eng Péng	LOD.lu: sāpes = Péng (siev. dz.); „Schmäerz” LOD nav	B1
+16915	k-19	sentir#4	Siento un dolor en la espalda.	ielikts	e Schmäerz	eng Péng	LOD.lu: sāpes = Péng (siev. dz.); „Schmäerz” LOD nav	B1
+17150	k-20	la nota#10	los apuntes	ielikts	Notizzen	Notizen	LOD.lu: Notiz, dsk. Notizen; tā arī nr 9612	A1
+17151	k-20	la nota#10	¿Me dejas tus apuntes?	ielikts	Notizzen	Notizen	LOD.lu: Notiz, dsk. Notizen; tā arī nr 9612	A1
+17545	k-20	la cita#7	Escribe la cita entre comillas.	ielikts	Gänseféisschen	Gänseféisercher	LOD.lu: Gänseféisercher; tā arī nr 45964	A1
+18499	k-21	el/la coma#10	las comillas	ielikts	Gänseféisschen	Gänseféisercher	LOD.lu: Gänseféisercher; tā arī nr 45964	A1
+18500	k-21	el/la coma#10	Escribe el título entre comillas.	ielikts	Gänseféisschen	Gänseféisercher	LOD.lu: Gänseféisercher; tā arī nr 45964	A1
+18515	k-21	el curso#8	Los cursos de verano son muy caros.	ielikts	Couren	Coursen	LOD.lu: Cours, dsk. Coursen (Couren = Cour, tiesa)	A1
+18862	k-21	la exposición#11	la feria	ielikts	Mess	Foire	LOD.lu: gadatirgus, izstāde = Foire („Mess” LOD nav)	A1
+18863	k-21	la exposición#11	Vamos a la feria del libro.	ielikts	Bichermess	Bicherfoire	LOD.lu: Bicherfoire; tā arī nr 6748, 6753, 45386	A1
+19327	k-22	el boletín#3		ielikts	en Newsletter, deen ee	eng Newsletter, déi ee	LOD.lu: Newsletter ir siev. dz.	A1
+19361	k-22	torcer#15		ielikts	e Knach briechen	eng Schank briechen	LOD.lu: kauls = Schank (siev. dz.); „sech e Knach” nav	A1
+19648	k-22	el partido#1		ielikts	Equipen	Equippen	LOD.lu: Equipe, dsk. Equippen; tā citur kursā	A1
+19663	k-22	el partido#13		ielikts	Equipen	Equippen	LOD.lu: Equipe, dsk. Equippen; tā citur kursā	A1
+20635	k-24	el corazón#0	el corazón	ielikts	Kärgehais	Batz	LOD.lu: serde = Batz (vīr. dz., Kerngehäuse); „Kärgehais” nav nevienā avotā	B1
+20636	k-24	el corazón#1		ielikts	d’_Kärgehais	de _Batz	LOD.lu: serde = Batz (vīr. dz., Kerngehäuse); „Kärgehais” nav nevienā avotā	B1
+20642	k-24	el corazón#7	Quita el corazón de la manzana.	ielikts	d’_Kärgehais	de _Batz	LOD.lu: serde = Batz (vīr. dz., Kerngehäuse); „Kärgehais” nav nevienā avotā	B1
+20650	k-24	el corazón#12		ielikts	Kärgehais	Batz	LOD.lu: serde = Batz (vīr. dz., Kerngehäuse); „Kärgehais” nav nevienā avotā	B1
+21927	k-25	la crianza#0	la crianza	ielikts	Reifung	Räifung	LOD.lu: räifen (nav „reifen”)	A1
+21928	k-25	la crianza#1		ielikts	Reifung	Räifung	LOD.lu: räifen (nav „reifen”)	A1
+21930	k-25	la crianza#3		ielikts	gereift	geräift	LOD.lu: nogatavoties = räifen, geräift	A1
+21933	k-25	la crianza#6	Este vino tiene un año de crianza.	ielikts	Reifung	Räifung	LOD.lu: räifen (nav „reifen”)	A1
+21935	k-25	la crianza#8	La crianza en barrica cambia el sabor del vino.	ielikts	Reifung	Räifung	LOD.lu: räifen (nav „reifen”)	A1
+21942	k-25	la crianza#12		ielikts	Reifung	Räifung	LOD.lu: räifen (nav „reifen”)	A1
+21943	k-25	la crianza#13		ielikts	gereifte	geräifte	LOD.lu: nogatavoties = räifen, geräift	A1
+22182	k-26	el gesto#8	Los italianos hablan con muchos gestos.	ielikts	Italiener	Italieener	LOD.lu: Italieener, Italieenerin	A1
+22807	k-27	el topo#6	Los topos viven debajo de la tierra.	ielikts	Mauleffe	Maulefe	LOD.lu: Maulef, dsk. Maulefen	A1
+23003	k-27	encantador#10	El mago sacó un conejo del sombrero.	ielikts	e Kanéngchen	eng Kanéngchen	LOD.lu: Kanéngchen ir siev. dz.; tā arī nr 4692	A1
+23734	k-28	espinoso#2		ielikts	Fëschgrät	Sprenz	LOD.lu: asaka = Sprenz; tā arī nr 6335	A1
+23749	k-28	espinoso#14		ielikts	Fëschgrät	Sprenz	LOD.lu: asaka = Sprenz; tā arī nr 6335	A1
+23770	k-28	calar#0	calar	ielikts	Duerchschauen	Duerchkucken	LOD.lu: redzēt cauri cilvēkam = duerchkucken (durchschauen); „duerchschauen” nav nevienā avotā	A1
+23771	k-28	calar#1		ielikts	duerchschaus	duerchkucks	LOD.lu: redzēt cauri cilvēkam = duerchkucken (durchschauen); „duerchschauen” nav nevienā avotā	A1
+23772	k-28	calar#2		ielikts	duerchschauen	duerchkucken	LOD.lu: redzēt cauri cilvēkam = duerchkucken (durchschauen); „duerchschauen” nav nevienā avotā	A1
+23775	k-28	calar#5	Te he calado: quieres dinero.	ielikts	duerchschaut	duerchkuckt	LOD.lu: redzēt cauri cilvēkam = duerchkucken (durchschauen); „duerchschauen” nav nevienā avotā	A1
+23778	k-28	calar#8	Lo calé el primer día: es un mentiroso.	ielikts	duerchschaut	duerchkuckt	LOD.lu: redzēt cauri cilvēkam = duerchkucken (durchschauen); „duerchschauen” nav nevienā avotā	A1
+23785	k-28	calar#12		ielikts	duerchschauen	duerchkucken	LOD.lu: redzēt cauri cilvēkam = duerchkucken (durchschauen); „duerchschauen” nav nevienā avotā	A1
+24113	k-28	adjudicar#1		ielikts	Versteigerung	Stee	LOD.lu: izsole = Stee (siev. dz.); tā arī nr 48867; vācisms	A1
+24120	k-28	adjudicar#8	En la subasta adjudicaron el cuadro por mil euros.	ielikts	Versteigerung	Stee	LOD.lu: izsole = Stee (siev. dz.); tā arī nr 48867; vācisms	A1
+24128	k-28	adjudicar#13		ielikts	Versteigerung	Stee	LOD.lu: izsole = Stee (siev. dz.); tā arī nr 48867; vācisms	A1
+24423	k-29	tachar#7	Siempre me tachan de vago.	ielikts	Lidderhannes	Faulenzer	LOD.lu: Faulenzer; tā arī nr 18193; „Lidderhannes” nav nevienā avotā	B1
+24652	k-29	práctico#8	Los zapatos sin cordones son muy prácticos.	ielikts	ouni Schnéierbänner	ouni Stréckele	LOD.lu: Stréckel, Schongstréckel (Schnürsenkel; tā arī nr 3643–3647); n-likums pirms s	A1
+24912	k-29	recto#2		ielikts	Prinzipien	Prinzippien	LOD.lu: Prinzip, dsk. Prinzippien	A1
+24928	k-29	recto#15		ielikts	Prinzipien	Prinzippien	LOD.lu: Prinzip, dsk. Prinzippien	A1
+25176	k-30	despierto#0	despierto	ielikts	Opgeweckt	Viv	LOD.lu: attapīgs = viv (aufgeweckt, gewitzt); „opgeweckt” nav nevienā avotā	B1
+25178	k-30	despierto#2		ielikts	opgeweckt	viv	LOD.lu: attapīgs = viv (aufgeweckt, gewitzt); „opgeweckt” nav nevienā avotā	B1
+25181	k-30	despierto#5	Es una niña muy despierta.	ielikts	opgeweckt	vivt	LOD.lu: attapīgs = viv (aufgeweckt, gewitzt); „opgeweckt” nav nevienā avotā	B1
+25183	k-30	despierto#7	Tu hija es despierta y aprende rápido.	ielikts	opgeweckt	viv	LOD.lu: attapīgs = viv (aufgeweckt, gewitzt); „opgeweckt” nav nevienā avotā	B1
+25191	k-30	despierto#12		ielikts	opgeweckt	viv	LOD.lu: attapīgs = viv (aufgeweckt, gewitzt); „opgeweckt” nav nevienā avotā	B1
+25252	k-30	la conexión#0	la conexión	ielikts	Connectioun	Connexioun	LOD.lu: Connexioun	A1
+25253	k-30	la conexión#1		ielikts	Connectioun	Connexioun	LOD.lu: Connexioun	A1
+25256	k-30	la conexión#4	Aquí no hay conexión a internet.	ielikts	Connectioun	Connexioun	LOD.lu: Connexioun	A1
+25259	k-30	la conexión#7	La conexión es muy lenta hoy.	ielikts	Connectioun	Connexioun	LOD.lu: Connexioun	A1
+25267	k-30	la conexión#12		ielikts	Connectioun	Connexioun	LOD.lu: Connexioun	A1
+25576	k-30	hundirse#1		ielikts	versénken	agoen	LOD.lu: iegrimt = agoen (versinken); „versénken” nav nevienā avotā	B1
+25581	k-30	hundirse#6	Las botas se hunden en el barro.	ielikts	_versénken_ am Bulli	_ginn_ am Bulli _an_	LOD.lu: iegrimt = agoen (versinken); „versénken” nav nevienā avotā	B1
+25590	k-30	hundirse#12		ielikts	versénken	agoen	LOD.lu: iegrimt = agoen (versinken); „versénken” nav nevienā avotā	B1
+25841	k-30	el suplemento#0	el suplemento	ielikts	Nahrungsergänzung	Narungsergänzung	LOD.lu: Narung; tā arī nr 43409	A1
+25844	k-30	el suplemento#3		ielikts	Nahrungsergänzung	Narungsergänzung	LOD.lu: Narung; tā arī nr 43409	A1
+25847	k-30	el suplemento#6	Toma un suplemento de vitamina D en invierno.	ielikts	Nahrungsergänzung	Narungsergänzung	LOD.lu: Narung; tā arī nr 43409	A1
+25856	k-30	el suplemento#12		ielikts	Nahrungsergänzung	Narungsergänzung	LOD.lu: Narung; tā arī nr 43409	A1
+25880	paraugs	el banco#1		ielikts	opbewaart	versuergt	LOD.lu: glabāt = versuergen (aufbewahren/to keep); „opbewaren” nav nevienā avotā	A1
+27343	mx	/kartites/84/important/0	liso	ielikts	rutscheg	glëtscheg	LOD.lu: slidens = glëtscheg	B1
+27466	mx	/kartites/94/explanation/1	la caja	ielikts	Pralinnen	Knippercher	LOD.lu: šokolādes konfekte = Knippchen, dsk. Knippercher; tā arī nr 42510; „Pralinnen” nav nevienā avotā	A1
+27509	mx	/kartites/96/comparison/1/example	la espinilla	ielikts	dee Pickel	déi Eess	LOD.lu: pūtīte = Eess (siev. dz.), dsk. Eessen; „Pickel” nav nevienā avotā; tā kursā jau pie la espinilla (nr 8000)	A1
+27512	mx	/kartites/96/sectionAccents/explanation/0/purple/1	el grano	ielikts	Pickel	Eess	LOD.lu: pūtīte = Eess (siev. dz.), dsk. Eessen; „Pickel” nav nevienā avotā; tā kursā jau pie la espinilla (nr 8000)	A1
+27514	mx	/kartites/96/sectionAccents/examples/1/lv/purple/0	el grano	ielikts	Pickel	Eess	LOD.lu: pūtīte = Eess (siev. dz.), dsk. Eessen; „Pickel” nav nevienā avotā; tā kursā jau pie la espinilla (nr 8000)	A1
+27516	mx	/kartites/96/sectionAccents/examples/3/lv/purple/0	el grano	ielikts	Pickelen	Eessen	LOD.lu: pūtīte = Eess (siev. dz.), dsk. Eessen; „Pickel” nav nevienā avotā; tā kursā jau pie la espinilla (nr 8000)	A1
+27519	mx	/kartites/96/sectionAccents/comparison/1/meaning/purple/1	el grano	ielikts	Pickel	Eess	LOD.lu: pūtīte = Eess (siev. dz.), dsk. Eessen; „Pickel” nav nevienā avotā; tā kursā jau pie la espinilla (nr 8000)	A1
+27523	mx	/kartites/96/sectionAccents/tip/0/purple/1	el grano	ielikts	Pickel	Eess	LOD.lu: pūtīte = Eess (siev. dz.), dsk. Eessen; „Pickel” nav nevienā avotā; tā kursā jau pie la espinilla (nr 8000)	A1
+27525	mx	/kartites/96/sectionAccents/important/0/purple/0	el grano	ielikts	Pickel	Eess	LOD.lu: pūtīte = Eess (siev. dz.), dsk. Eessen; „Pickel” nav nevienā avotā; tā kursā jau pie la espinilla (nr 8000)	A1
+27992	mx	/kartites/125/comparison/1/example	la emisora	ielikts	Liblings	Liiblings	kursā citur „Liiblings-” (nr 11438, 21115 u. c.); LOD.lu nav neviena	B1
+27996	mx	/kartites/125/important/0	el/la radio	ielikts	Speech	Speechel	LOD.lu: spieķis = Speechel (spoke), dsk. Speechelen; „Speech” nav nevienā avotā	A1
+28365	mx	/kartites/147/comparison/2/example	asustar	ielikts	erfäert	erféiert	LOD.lu: erféieren (hunn; erféiert) = nobiedēt; „erfäerten” nav nevienā avotā	A1
+28588	mx	/kartites/162/comparison/2/example	la conexión	ielikts	connectioun	connexioun	LOD.lu: Connexioun	A1
+28596	mx	/kartites/162/sectionAccents/comparison/2/meaning/purple/0	el enlace	ielikts	Connectioun	Connexioun	LOD.lu: Connexioun	A1
+28643	mx	/kartites/167/comparison/2/example	la feria	ielikts	Bichermass	Bicherfoire	LOD.lu: Bicherfoire; tā arī nr 6748, 6753, 45386	A1
+29112	mx	/kartites/193/sectionAccents/explanation/2/purple/0	la yema	ielikts	Eegieler	Eegiel	LOD.lu: Eegiel, dsk. Eegiel	A1
+29116	mx	/kartites/193/sectionAccents/examples/2/lv/purple/0	la yema	ielikts	Eegieler	Eegiel	LOD.lu: Eegiel, dsk. Eegiel	A1
+29412	mx	/kartites/212/sectionAccents/explanation/0/purple/1	el rumor	ielikts	Rauschen	Gedauschs	LOD.lu: šalkt = dauschen, šalkoņa = Gedauschs (nekatr. dz.); „rauschen” nav nevienā avotā	A1
+29414	mx	/kartites/212/sectionAccents/explanation/2/purple/0	el rumor	ielikts	Rausche	Gedauschs	LOD.lu: šalkt = dauschen, šalkoņa = Gedauschs (nekatr. dz.); „rauschen” nav nevienā avotā	A1
+29416	mx	/kartites/212/sectionAccents/examples/1/lv/purple/0	el rumor	ielikts	Rausche	Gedauschs	LOD.lu: šalkt = dauschen, šalkoņa = Gedauschs (nekatr. dz.); „rauschen” nav nevienā avotā	A1
+29418	mx	/kartites/212/sectionAccents/examples/3/lv/purple/0	el rumor	ielikts	Rausche	Gedauschs	LOD.lu: šalkt = dauschen, šalkoņa = Gedauschs (nekatr. dz.); „rauschen” nav nevienā avotā	A1
+29421	mx	/kartites/212/sectionAccents/tip/0/purple/1	el rumor	ielikts	Rauschen	Gedauschs	LOD.lu: šalkt = dauschen, šalkoņa = Gedauschs (nekatr. dz.); „rauschen” nav nevienā avotā	A1
+29554	mx	/kartites/220/translation	el casco	ielikts	Schëffsrumpf	Coque (vum Schëff)	LOD.lu: kuģa korpuss = Coque (siev. dz.); „Rumpf” nav nevienā avotā (vācisms)	A1
+29555	mx	/kartites/220/explanation/0	el casco	ielikts	de Schëffsrumpf	d’Coque vum Schëff	LOD.lu: kuģa korpuss = Coque (siev. dz.); „Rumpf” nav nevienā avotā (vācisms)	A1
+29556	mx	/kartites/220/explanation/1	el casco	ielikts	de Rumpf	d’Coque	LOD.lu: kuģa korpuss = Coque (siev. dz.); „Rumpf” nav nevienā avotā (vācisms)	A1
+29557	mx	/kartites/220/examples/1/lv	El casco del barco es de metal.	ielikts	De Rumpf	D’Coque	LOD.lu: kuģa korpuss = Coque (siev. dz.); „Rumpf” nav nevienā avotā (vācisms)	A1
+29558	mx	/kartites/220/examples/2/lv	El barco tiene un agujero en el casco.	ielikts	am Rumpf	an der Coque	LOD.lu: kuģa korpuss = Coque (siev. dz.); „Rumpf” nav nevienā avotā (vācisms)	A1
+29562	mx	/kartites/220/tip/0	el casco	ielikts	Rumpf	Coque	LOD.lu: kuģa korpuss = Coque (siev. dz.); „Rumpf” nav nevienā avotā (vācisms)	A1
+29566	mx	/kartites/220/sectionAccents/explanation/0/purple/2	el casco	ielikts	Schëffsrumpf	Coque (vum Schëff)	LOD.lu: kuģa korpuss = Coque (siev. dz.); „Rumpf” nav nevienā avotā (vācisms)	A1
+29567	mx	/kartites/220/sectionAccents/explanation/1/purple/0	el casco	ielikts	Rumpf	Coque	LOD.lu: kuģa korpuss = Coque (siev. dz.); „Rumpf” nav nevienā avotā (vācisms)	A1
+29570	mx	/kartites/220/sectionAccents/examples/1/lv/purple/0	el casco	ielikts	Rumpf	Coque	LOD.lu: kuģa korpuss = Coque (siev. dz.); „Rumpf” nav nevienā avotā (vācisms)	A1
+29571	mx	/kartites/220/sectionAccents/examples/2/lv/purple/0	el casco	ielikts	Rumpf	Coque	LOD.lu: kuģa korpuss = Coque (siev. dz.); „Rumpf” nav nevienā avotā (vācisms)	A1
+29576	mx	/kartites/220/sectionAccents/tip/0/purple/2	el casco	ielikts	Rumpf	Coque	LOD.lu: kuģa korpuss = Coque (siev. dz.); „Rumpf” nav nevienā avotā (vācisms)	A1
+30055	mx	/kartites/249/comparison/2/example	chismear	ielikts	klatschen	traatschen	LOD.lu: tenkot = traatschen (tratschen)	B1
+30057	mx	/kartites/249/sectionAccents/explanation/0/purple/1	murmurar	ielikts	hannerrécks	hannert dem Réck	LOD.lu: hannerrécks = tikai „atmuguriski” (rückwärts); aiz muguras = hannert dem Réck	A1
+30058	mx	/kartites/249/sectionAccents/explanation/1/purple/0	murmurar	ielikts	Hannerrécks	Hannert dem Réck	LOD.lu: hannerrécks = tikai „atmuguriski” (rückwärts); aiz muguras = hannert dem Réck	A1
+30059	mx	/kartites/249/sectionAccents/explanation/2/purple/0	murmurar	ielikts	rauschen	dauschen	LOD.lu: šalkt = dauschen, šalkoņa = Gedauschs (nekatr. dz.); „rauschen” nav nevienā avotā	A1
+30061	mx	/kartites/249/sectionAccents/examples/1/lv/purple/0	murmurar	ielikts	hannerrécks	hannert dem Réck	LOD.lu: hannerrécks = tikai „atmuguriski” (rückwärts); aiz muguras = hannert dem Réck	A1
+30062	mx	/kartites/249/sectionAccents/examples/2/lv/purple/0	murmurar	ielikts	rauschen	dauschen	LOD.lu: šalkt = dauschen, šalkoņa = Gedauschs (nekatr. dz.); „rauschen” nav nevienā avotā	A1
+30064	mx	/kartites/249/sectionAccents/tip/0/purple/0	murmurar	ielikts	hannerrécks	hannert dem Réck	LOD.lu: hannerrécks = tikai „atmuguriski” (rückwärts); aiz muguras = hannert dem Réck	A1
+30066	mx	/kartites/249/sectionAccents/important/1/purple/0	murmurar	ielikts	hannerrécks	hannert dem Réck	LOD.lu: hannerrécks = tikai „atmuguriski” (rückwärts); aiz muguras = hannert dem Réck	A1
+30244	mx	/kartites/260/examples/2/lv	Mezcla el polvo con agua hasta formar una pasta.	ielikts	Pulver	Polver	LOD.lu: Polver; tā arī nr 3801–3816	A1
+30245	mx	/kartites/260/examples/4/lv	Esta pasta de dientes sabe a menta.	ielikts	Zännpasta	Zanpasta	LOD.lu: Zanpasta (arī Zännseef); tā arī nr 48785	A1
+30249	mx	/kartites/260/tip/0	la pasta	ielikts	Zännpasta	Zanpasta	LOD.lu: Zanpasta (arī Zännseef); tā arī nr 48785	A1
+30254	mx	/kartites/260/sectionAccents/explanation/2/purple/0	la pasta	ielikts	Zännpasta	Zanpasta	LOD.lu: Zanpasta (arī Zännseef); tā arī nr 48785	A1
+30256	mx	/kartites/260/sectionAccents/examples/1/lv/purple/0	la pasta	ielikts	Zännpasta	Zanpasta	LOD.lu: Zanpasta (arī Zännseef); tā arī nr 48785	A1
+30259	mx	/kartites/260/sectionAccents/examples/4/lv/purple/0	la pasta	ielikts	Zännpasta	Zanpasta	LOD.lu: Zanpasta (arī Zännseef); tā arī nr 48785	A1
+30262	mx	/kartites/260/sectionAccents/tip/0/purple/1	la pasta	ielikts	Zännpasta	Zanpasta	LOD.lu: Zanpasta (arī Zännseef); tā arī nr 48785	A1
+31443	mx	/kartites/330/comparison/2/example	la puerta de abordaje	ielikts	– De Gate	– D’Gate	LOD.lu: Gate ir nekatr. dz.; tā arī nr 1087	A1
+31837	mx	/kartites/355/comparison/0/example	apagar	ielikts	wann ech gelift	wannechgelift	LOD.lu: wannechgelift (kopā)	A1
+31936	mx	/kartites/361/comparison/2/example	traer	ielikts	wann ech gelift	wannechgelift	LOD.lu: wannechgelift (kopā)	A1
+32019	mx	/kartites/366/comparison/2/meaning	la salpicadera	ielikts	Kotflügel	Schutzblech	LOD.lu: spārns (auto) = Schutzblech (vīr. dz.; Kotflügel/wing); vācisms	A1
+32020	mx	/kartites/366/comparison/2/example	la salpicadera	ielikts	en Tëtsch	eng Téitsch	LOD.lu: iespiedums = Téitsch (siev. dz.); „Tëtsch” nav nevienā avotā	A1
+32020	mx	/kartites/366/comparison/2/example	la salpicadera	ielikts	Kotflügel	Schutzblech	LOD.lu: spārns (auto) = Schutzblech (vīr. dz.; Kotflügel/wing); vācisms	A1
+32031	mx	/kartites/366/sectionAccents/comparison/2/meaning/purple/0	la aleta	ielikts	Kotflügel	Schutzblech	LOD.lu: spārns (auto) = Schutzblech (vīr. dz.; Kotflügel/wing); vācisms	A1
+32582	mx	/kartites/402/comparison/0/example	insistir	ielikts	wann ech gelift	wannechgelift	LOD.lu: wannechgelift (kopā)	A1
+32647	mx	/kartites/406/comparison/1/example	coser	ielikts	e Knapp unnéien	e Knapp ubitzen	LOD.lu: piešūt = ubitzen; tā arī nr 2133	B1
+32770	mx	/kartites/413/comparison/2/example	el kilo	ielikts	wann ech gelift	wannechgelift	LOD.lu: wannechgelift (kopā)	A1
+32797	mx	/kartites/415/comparison/0/example	poner	ielikts	wann ech gelift	wannechgelift	LOD.lu: wannechgelift (kopā)	A1
+32939	mx	/kartites/424/comparison/2/example	la orquesta	ielikts	eng Valse	eng Walz	LOD.lu: valsis = Walz (siev. dz.); tā arī nr 48075	A1
+34124	mx	/kartites/507/comparison/2/example	la conclusión	ielikts	Konklusioun	Conclusioun	LOD.lu: Conclusioun; tā arī nr 17842–17859	A1
+34126	mx	/kartites/507/sectionAccents/explanation/0/purple/1	concluir	ielikts	schlussfolgeren	schlussfollgeren	LOD.lu: ar -ll- (Schlussfollgerung, Nofollger); divdabis kursā dažāds	B1
+34128	mx	/kartites/507/sectionAccents/explanation/1/purple/1	concluir	ielikts	schlussfolgeren	schlussfollgeren	LOD.lu: ar -ll- (Schlussfollgerung, Nofollger); divdabis kursā dažāds	B1
+34130	mx	/kartites/507/sectionAccents/examples/1/lv/purple/0	concluir	ielikts	schlussgefolgert	geschlussfollgert	LOD.lu: ar -ll- (Schlussfollgerung, Nofollger); divdabis kursā dažāds	B1
+34132	mx	/kartites/507/sectionAccents/examples/3/lv/purple/0	concluir	ielikts	schlussfolgere	schlussfollgere	LOD.lu: ar -ll- (Schlussfollgerung, Nofollger); divdabis kursā dažāds	B1
+34135	mx	/kartites/507/sectionAccents/tip/0/purple/0	concluir	ielikts	schlussfolgeren	schlussfollgeren	LOD.lu: ar -ll- (Schlussfollgerung, Nofollger); divdabis kursā dažāds	B1
+34692	mx	/kartites/546/comparison/1/example	los apuntes	ielikts	Notizzen	Notizen	LOD.lu: Notiz, dsk. Notizen; tā arī nr 9612	A1
+35417	mx	/kartites/590/sectionAccents/examples/4/lv/purple/0	el curso	ielikts	Couren	Coursen	LOD.lu: Cours, dsk. Coursen (Couren = Cour, tiesa)	A1
+36424	mx	/kartites/655/examples/3/lv	La feria del libro ocupa dos pabellones.	ielikts	Bichermass	Bicherfoire	LOD.lu: Bicherfoire; tā arī nr 6748, 6753, 45386	A1
+36439	mx	/kartites/656/sectionAccents/explanation/0/purple/2	el corazón	ielikts	Kärgehais	Batz	LOD.lu: serde = Batz (vīr. dz., Kerngehäuse); „Kärgehais” nav nevienā avotā	B1
+36442	mx	/kartites/656/sectionAccents/examples/3/lv/purple/0	el corazón	ielikts	Kärgehais	Batz	LOD.lu: serde = Batz (vīr. dz., Kerngehäuse); „Kärgehais” nav nevienā avotā	B1
+36445	mx	/kartites/656/sectionAccents/tip/0/purple/1	el corazón	ielikts	Kärgehais	Batz	LOD.lu: serde = Batz (vīr. dz., Kerngehäuse); „Kärgehais” nav nevienā avotā	B1
+37472	mx	/kartites/722/sectionAccents/examples/2/lv/purple/0	el topo	ielikts	Mauleffe	Maulefe	LOD.lu: Maulef, dsk. Maulefen	A1
+37539	mx	/kartites/727/comparison/1/example	el mago	ielikts	e Kanéngchen	eng Kanéngchen	LOD.lu: Kanéngchen ir siev. dz.; tā arī nr 4692	A1
+37688	mx	/kartites/737/translation	el buzo	ielikts	opgeweckt	viv	LOD.lu: attapīgs = viv (aufgeweckt, gewitzt); „opgeweckt” nav nevienā avotā	B1
+37689	mx	/kartites/737/explanation/0	el buzo	ielikts	en opgeweckte	e vive	LOD.lu: attapīgs = viv (aufgeweckt, gewitzt); „opgeweckt” nav nevienā avotā	B1
+37699	mx	/kartites/737/sectionAccents/explanation/0/purple/1	el buzo	ielikts	opgeweckte	vive	LOD.lu: attapīgs = viv (aufgeweckt, gewitzt); „opgeweckt” nav nevienā avotā	B1
+37899	mx	/kartites/750/translation	calar	ielikts	Duerchschauen	Duerchkucken	LOD.lu: redzēt cauri cilvēkam = duerchkucken (durchschauen); „duerchschauen” nav nevienā avotā	A1
+37905	mx	/kartites/750/tip/0	calar	ielikts	duerchschauen	duerchkucken	LOD.lu: redzēt cauri cilvēkam = duerchkucken (durchschauen); „duerchschauen” nav nevienā avotā	A1
+37909	mx	/kartites/750/sectionAccents/explanation/0/purple/2	calar	ielikts	duerchschaus	duerchkucks	LOD.lu: redzēt cauri cilvēkam = duerchkucken (durchschauen); „duerchschauen” nav nevienā avotā	A1
+37910	mx	/kartites/750/sectionAccents/explanation/1/purple/0	calar	ielikts	duerchschauen	duerchkucken	LOD.lu: redzēt cauri cilvēkam = duerchkucken (durchschauen); „duerchschauen” nav nevienā avotā	A1
+37913	mx	/kartites/750/sectionAccents/examples/1/lv/purple/0	calar	ielikts	duerchschaut	duerchkuckt	LOD.lu: redzēt cauri cilvēkam = duerchkucken (durchschauen); „duerchschauen” nav nevienā avotā	A1
+37916	mx	/kartites/750/sectionAccents/examples/4/lv/purple/0	calar	ielikts	duerchschaut	duerchkuckt	LOD.lu: redzēt cauri cilvēkam = duerchkucken (durchschauen); „duerchschauen” nav nevienā avotā	A1
+37920	mx	/kartites/750/sectionAccents/tip/0/purple/1	calar	ielikts	duerchschauen	duerchkucken	LOD.lu: redzēt cauri cilvēkam = duerchkucken (durchschauen); „duerchschauen” nav nevienā avotā	A1
+38957	mx	/kartites/820/examples/3/lv	Hay una escuela en la otra manzana.	ielikts	Heiserbl	Haiserbl	LOD.lu: Haus, dsk. Haiser (nav „Heiser”)	A1
+38961	mx	/kartites/820/tip/1	la manzana	ielikts	Heiserbl	Haiserbl	LOD.lu: Haus, dsk. Haiser (nav „Heiser”)	A1
+38962	mx	/kartites/820/sectionAccents/explanation/0/purple/1	la manzana	ielikts	Heiserbl	Haiserbl	LOD.lu: Haus, dsk. Haiser (nav „Heiser”)	A1
+38963	mx	/kartites/820/sectionAccents/explanation/1/purple/1	la manzana	ielikts	Heiserbl	Haiserbl	LOD.lu: Haus, dsk. Haiser (nav „Heiser”)	A1
+38964	mx	/kartites/820/sectionAccents/examples/1/lv/purple/0	la manzana	ielikts	Heiserbl	Haiserbl	LOD.lu: Haus, dsk. Haiser (nav „Heiser”)	A1
+38966	mx	/kartites/820/sectionAccents/examples/3/lv/purple/0	la manzana	ielikts	Heiserbl	Haiserbl	LOD.lu: Haus, dsk. Haiser (nav „Heiser”)	A1
+38967	mx	/kartites/820/sectionAccents/examples/4/lv/purple/0	la manzana	ielikts	Heiserbl	Haiserbl	LOD.lu: Haus, dsk. Haiser (nav „Heiser”)	A1
+38969	mx	/kartites/820/sectionAccents/tip/0/purple/1	la manzana	ielikts	Heiserbl	Haiserbl	LOD.lu: Haus, dsk. Haiser (nav „Heiser”)	A1
+39619	gram	08-kurs-cik/sections/2/b/4/s		ielikts	Schäier	Scheier	LOD.lu: Scheier	A1
+39654	gram	09-laikapstakli/title		ielikts	Hunger	Honger	LOD.lu: Honger; „Hunger” = vācisms	A1
+39655	gram	09-laikapstakli/intro		ielikts	Hunger	Honger	LOD.lu: Honger; „Hunger” = vācisms	A1
+39661	gram	09-laikapstakli/sections/0/b/0/rows/2/1		ielikts	Hunger	Honger	LOD.lu: Honger; „Hunger” = vācisms	A1
+39665	gram	09-laikapstakli/sections/0/b/1/rows/2/1		ielikts	Hunger	Honger	LOD.lu: Honger; „Hunger” = vācisms	A1
+39679	gram	09-laikapstakli/sections/1/b/0/rows/10/1		ielikts	Hunger	Honger	LOD.lu: Honger; „Hunger” = vācisms	A1
+39702	gram	09-laikapstakli/sections/4/title		ielikts	Hunger	Honger	LOD.lu: Honger; „Hunger” = vācisms	A1
+39703	gram	09-laikapstakli/sections/4/b/0/rows/0/1		ielikts	Hunger	Honger	LOD.lu: Honger; „Hunger” = vācisms	A1
+39712	gram	09-laikapstakli/sections/4/b/2/rows/0/1		ielikts	Hunger	Honger	LOD.lu: Honger; „Hunger” = vācisms	A1
+39717	gram	09-laikapstakli/sections/4/b/3/s		ielikts	Hunger	Honger	LOD.lu: Honger; „Hunger” = vācisms	A1
+39730	gram	09-laikapstakli/sections/6/b/0/rows/3/0		ielikts	Hunger	Honger	LOD.lu: Honger; „Hunger” = vācisms	A1
+39740	gram	10-por-para/sections/0/b/0/rows/0/2		ielikts	Terminn	Termin	LOD.lu: Termin	A1
+39760	gram	10-por-para/sections/2/b/0/rows/3/1		ielikts	Terminn	Termin	LOD.lu: Termin	A1
+39772	gram	10-por-para/sections/3/b/2/rows/1/1		ielikts	wann ech gelift	wannechgelift	LOD.lu: wannechgelift (kopā)	A1
+40173	gram	16-ja/sections/1/b/0/rows/4/1		ielikts	Hunger	Honger	LOD.lu: Honger; „Hunger” = vācisms	A1
+40174	gram	16-ja/sections/1/b/0/rows/5/1		ielikts	Hunger	Honger	LOD.lu: Honger; „Hunger” = vācisms	A1
+40190	gram	16-ja/sections/2/b/2/rows/2/1		ielikts	Hunger	Honger	LOD.lu: Honger; „Hunger” = vācisms	A1
+40527	gram	21-nedari/sections/1/b/0/rows/9/1		ielikts	wann ech gelift	wannechgelift	LOD.lu: wannechgelift (kopā)	A1
+40546	gram	21-nedari/sections/2/b/4/rows/3/1		ielikts	wann ech gelift	wannechgelift	LOD.lu: wannechgelift (kopā)	A1
+40566	gram	21-nedari/sections/3/b/3/rows/4/1		ielikts	Paak	Pak	LOD.lu: upaken, pavēle „pak … un”	A1
+40865	gram	25-klut/sections/7/b/0/rows/6/0		ielikts	Schäier	Scheier	LOD.lu: Scheier	A1
+41178	gram	29-rakstiba/sections/1/b/0/rows/10/1		ielikts	Ski	Schi	LOD.lu: Schi	A1
+41204	gram	29-rakstiba/sections/2/b/5/s		ielikts	Paak	Pak	LOD.lu: upaken, pavēle „pak … un”	A1
+41230	gram	29-rakstiba/sections/5/b/2/rows/2/1		ielikts	Ski	Schi	LOD.lu: Schi	A1
+41483	gram	32-skaitli-daudzums/sections/5/title		ielikts	Halschent	Hallschent	LOD.lu: Hallschent; tā arī nr 8135	A1
+41484	gram	32-skaitli-daudzums/sections/5/b/0/rows/0/1		ielikts	d’Halschent	d’Hallschent	LOD.lu: Hallschent; tā arī nr 8135	A1
+41495	gram	32-skaitli-daudzums/sections/5/b/2/rows/0/1		ielikts	D’Halschent	D’Hallschent	LOD.lu: Hallschent; tā arī nr 8135	A1
+41518	gram	32-skaitli-daudzums/sections/8/b/0/rows/5/0		ielikts	d’Halschent	d’Hallschent	LOD.lu: Hallschent; tā arī nr 8135	A1
+41582	gram	33-tas-un-divi-vietniekvardi/sections/6/b/2/rows/3/1		ielikts	wann ech gelift	wannechgelift	LOD.lu: wannechgelift (kopā)	A1
+41602	gram	34-maldinosi-vardi/sections/0/b/0/rows/1/1		ielikts	net de Kondukter	net de Schaffner	LOD.lu: vilciena konduktors = Schaffner; „Kondukter” nav nevienā avotā	B1
+41607	gram	34-maldinosi-vardi/sections/1/b/0/rows/2/1		ielikts	Couren	Coursen	LOD.lu: Cours, dsk. Coursen (Couren = Cour, tiesa)	A1
+42079	gram	39-darbibas-vards-prievards-2/sections/1/b/0/rows/15/1		ielikts	Couren	Coursen	LOD.lu: Cours, dsk. Coursen (Couren = Cour, tiesa)	A1
+46449	vardi	b1:1751	el plato favorito	ielikts	Liblingsplat	Liiblingsplat	kursā citur „Liiblings-” (nr 11438, 21115 u. c.); LOD.lu nav neviena	B1
+46449	vardi	b1:1751	el plato favorito	ielikts	• Liblings	• Liiblings	kursā citur „Liiblings-” (nr 11438, 21115 u. c.); LOD.lu nav neviena	B1
+51072	vardi	c2:18	la cuota de socio	ielikts	Memberskotisatioun	Memberscotisatioun	LOD.lu: Cotisatioun	B1
+51084	vardi	c2:34	la conmoción cerebral	ielikts	Gehirnerschütterung	Gehiererschütterung	LOD.lu: Gehier; tā arī nr 45937	B1
+853	k-01	mandar#13		ielikts	allebéid	alle béid	LOD (lod.lu) + saskaņa ar nodarbībām: raksta šķirti	A2
+1071	k-02	el aseo#6	Los aseos están al fondo a la derecha.	ielikts	D’_Toilette_	D’_Toilettë_	LOD (lod.lu): daudzskaitlis bez -n franču vārdam: Toilettë	A2
+1097	k-02	la puerta#11	la portería	ielikts	Goal	Gol	LOD (lod.lu): vārti, vārtu guvums = Gol (m.); „Goal” nav	A2
+1098	k-02	la puerta#11	El balón entró en la portería.	ielikts	Goal	Gol	LOD (lod.lu): vārti, vārtu guvums = Gol (m.); „Goal” nav	A2
+1102	k-02	la puerta#15		ielikts	De Goal	De Gol	LOD (lod.lu): vārti, vārtu guvums = Gol (m.); „Goal” nav	A2
+1102	k-02	la puerta#15		ielikts	Goalkeeper	Golkipp	LOD (lod.lu): vārtsargs = Golkipp (m.); „Goalkeeper” nav	A2
+1664	k-02	la manifestación#9	Los profesores están en huelga.	ielikts	D’Enseignante	D’Enseignantë	LOD (lod.lu): daudzskaitlis bez -n franču vārdam: Enseignantë	A2
+2378	k-03	liso#2		ielikts	gekrauselt	krauseleg	LOD (lod.lu): cirtains = krauseleg („lockig, curly”)	B2
+2385	k-03	liso#9	rizado	ielikts	gekrauselt	krauseleg	LOD (lod.lu): cirtains = krauseleg („lockig, curly”)	B2
+2386	k-03	liso#9	El niño tiene el pelo rizado.	ielikts	gekrauselt	krauseleg	LOD (lod.lu): cirtains = krauseleg („lockig, curly”)	B2
+2693	k-04	el grano#11	la picadura	ielikts	Pick	Stach	LOD (lod.lu): kukaiņa dzēliens/kodums = Stach (m.); Pick (f.) = ērkšķis, dzelonis	B2
+2694	k-04	el grano#11	Tengo una picadura de mosquito.	ielikts	eng Pick	e Stach	LOD (lod.lu): kukaiņa dzēliens/kodums = Stach (m.); Pick (f.) = ērkšķis, dzelonis	B2
+3061	k-04	la aguja#1		ielikts	eng _Zär_	en _Zär_	LOD (lod.lu): pulksteņa/mēraparāta rādītājs = Zär vīr. dz. (siev. dz. Zär = siltumnīca)	A2
+3065	k-04	la aguja#5	La aguja pequeña marca las horas.	ielikts	Déi kleng _Zär_	De klengen _Zär_	LOD (lod.lu): pulksteņa/mēraparāta rādītājs = Zär vīr. dz. (siev. dz. Zär = siltumnīca)	A2
+3075	k-04	la aguja#12		ielikts	eng _Zär_	en _Zär_	LOD (lod.lu): pulksteņa/mēraparāta rādītājs = Zär vīr. dz. (siev. dz. Zär = siltumnīca)	A2
+3223	k-04	el piloto#10	la bombilla	ielikts	Luuchtebir	Luuchtebier	LOD (lod.lu) + saskaņa ar nodarbībām: Bier (f.) = bumbieris, spuldze; „Bir” ir atcelta rakstība	A2
+3224	k-04	el piloto#10	He comprado una bombilla nueva.	ielikts	Luuchtebir	Luuchtebier	LOD (lod.lu) + saskaņa ar nodarbībām: Bier (f.) = bumbieris, spuldze; „Bir” ir atcelta rakstība	A2
+3478	k-04	la arena#0	la arena	ielikts	Arena	Areena	LOD (lod.lu): Areena (f.)	A2
+3480	k-04	la arena#2		ielikts	Arena	Areena	LOD (lod.lu): Areena (f.)	A2
+3483	k-04	la arena#5	Los gladiadores luchaban en la arena.	ielikts	Arena	Areena	LOD (lod.lu): Areena (f.)	A2
+3485	k-04	la arena#7	El torero sale a la arena.	ielikts	Arena	Areena	LOD (lod.lu): Areena (f.)	A2
+3493	k-04	la arena#12		ielikts	Arena	Areena	LOD (lod.lu): Areena (f.)	A2
+3494	k-04	la arena#13		ielikts	Arena	Areena	LOD (lod.lu): Areena (f.)	A2
+3630	k-05	la cuerda#0	la cuerda	ielikts	Seet	Säit	LOD (lod.lu): stīga = Säit (f., dsk. Säiten); „Seet” ir tikai soen/seeën forma	A2
+3631	k-05	la cuerda#1		ielikts	Seet	Säit	LOD (lod.lu): stīga = Säit (f., dsk. Säiten); „Seet” ir tikai soen/seeën forma	A2
+3632	k-05	la cuerda#2		ielikts	Seet	Säit	LOD (lod.lu): stīga = Säit (f., dsk. Säiten); „Seet” ir tikai soen/seeën forma	A2
+3637	k-05	la cuerda#7	Se ha roto una cuerda del violín.	ielikts	Seet	Säit	LOD (lod.lu): stīga = Säit (f., dsk. Säiten); „Seet” ir tikai soen/seeën forma	A2
+3645	k-05	la cuerda#12		ielikts	Seet	Säit	LOD (lod.lu): stīga = Säit (f., dsk. Säiten); „Seet” ir tikai soen/seeën forma	A2
+4264	k-05	el lavabo#7	Los lavabos están al fondo del bar.	ielikts	D’_Toilette_	D’_Toilettë_	LOD (lod.lu): daudzskaitlis bez -n franču vārdam: Toilettë	A2
+4817	k-06	el/la pendiente#9	la cuesta	ielikts	Knupp; Hiwwel	Montée; Hang	LOD (lod.lu): kāpums = Montée, nogāze = Hang (tā arī 11847); Knupp/Hiwwel = paugurs	B2
+4893	k-06	la observación#9	la nota	ielikts	Nout	Nott	LOD (lod.lu): atzīme skolā = Nott (f., dsk. Notten); Nout = nots, vajadzība, šuve	A2
+4902	k-06	la observación#15		ielikts	D’Nout	D’Nott	LOD (lod.lu): atzīme skolā = Nott (f., dsk. Notten); Nout = nots, vajadzība, šuve	A2
+5956	k-07	el/la guía#8	Los guías conocen bien la montaña.	ielikts	D’_Guide_	D’_Guidë_	LOD (lod.lu): daudzskaitlis bez -n franču vārdam: Guidë	A2
+6242	k-07	la velocidad#9	la marcha	ielikts	Marche	Marsch	LOD (lod.lu): gājiens = Marsch (m.); „Marche” nav nevienā avotā	A2
+6498	k-08	el portal#15		ielikts	Goal	Gol	LOD (lod.lu): vārti, vārtu guvums = Gol (m.); „Goal” nav	A2
+6695	k-08	el/la titular#6	El portero titular está enfermo.	ielikts	Goalkeeper	Golkipp	LOD (lod.lu): vārtsargs = Golkipp (m.); „Goalkeeper” nav	A2
+6703	k-08	el/la titular#11	El suplente marcó un gol.	ielikts	Goal	Gol	LOD (lod.lu): vārti, vārtu guvums = Gol (m.); „Goal” nav	A2
+7392	k-09	marcar#0	marcar	ielikts	Goal	Gol	LOD (lod.lu): vārti, vārtu guvums = Gol (m.); „Goal” nav	A2
+7393	k-09	marcar#1		ielikts	Goal	Gol	LOD (lod.lu): vārti, vārtu guvums = Gol (m.); „Goal” nav	A2
+7394	k-09	marcar#2		ielikts	Goal	Gol	LOD (lod.lu): vārti, vārtu guvums = Gol (m.); „Goal” nav	A2
+7397	k-09	marcar#5	Nuestro equipo marcó en el último minuto.	ielikts	Goal	Gol	LOD (lod.lu): vārti, vārtu guvums = Gol (m.); „Goal” nav	A2
+7400	k-09	marcar#8	Es difícil marcar contra este portero.	ielikts	Goalkeeper	Golkipp	LOD (lod.lu): vārtsargs = Golkipp (m.); „Goalkeeper” nav	A2
+7400	k-09	marcar#8	Es difícil marcar contra este portero.	ielikts	_e Goal	_e Gol	LOD (lod.lu): vārti, vārtu guvums = Gol (m.); „Goal” nav	A2
+7401	k-09	marcar#9	señalar	ielikts	weisen; zeechnen	hiweisen op; weisen	LOD (lod.lu): zeechnen = zīmēt; norādīt = hiweisen (op), rādīt = weisen (sk. 7402)	A2
+7407	k-09	marcar#12		ielikts	Goal	Gol	LOD (lod.lu): vārti, vārtu guvums = Gol (m.); „Goal” nav	A2
+7875	k-09	el pase#8	El gol llegó después de un pase largo.	ielikts	Goal	Gol	LOD (lod.lu): vārti, vārtu guvums = Gol (m.); „Goal” nav	A2
+8106	k-10	la prensa#10	la prisa	ielikts	Hektik	Hetz	LOD (lod.lu): steiga = Hetz (f.; „hurry”); Hektik = drudžainība	B2
+8190	k-10	la reserva#0	la reserva	ielikts	Zréck	Zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+8192	k-10	la reserva#2		ielikts	d’_Zréck	d’_Zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+8192	k-10	la reserva#2		ielikts	mat _Zréckhalung_	mat _Zeréckhalung_	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+8197	k-10	la reserva#7	Habló del problema con mucha reserva.	ielikts	Zréck	Zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+8205	k-10	la reserva#12		ielikts	Zréck	Zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+8342	k-10	la vergüenza#0	la vergüenza	ielikts	Scheiheet	Schei	LOD (lod.lu): kautrība = Schei (f.); „Scheiheet” LOD nav	B2
+8343	k-10	la vergüenza#1		ielikts	Scheiheet	Schei	LOD (lod.lu): kautrība = Schei (f.); „Scheiheet” LOD nav	B2
+8349	k-10	la vergüenza#7	Por vergüenza no pidió ayuda.	ielikts	Scheiheet	Schei	LOD (lod.lu): kautrība = Schei (f.); „Scheiheet” LOD nav	B2
+8357	k-10	la vergüenza#12		ielikts	Scheiheet	Schei	LOD (lod.lu): kautrība = Schei (f.); „Scheiheet” LOD nav	B2
+8532	k-10	el pico#0	el pico	ielikts	Bickel	Piosch	LOD (lod.lu): cirtnis = Piosch (f.); „Bickel” nav nevienā avotā	A2
+8533	k-10	el pico#1		ielikts	e _Bickel_	eng _Piosch_	LOD (lod.lu): cirtnis = Piosch (f.); „Bickel” nav nevienā avotā	A2
+8534	k-10	el pico#2		ielikts	Mam _Bickel_	Mat der _Piosch_	LOD (lod.lu): cirtnis = Piosch (f.); „Bickel” nav nevienā avotā	A2
+8538	k-10	el pico#6	El obrero rompe la piedra con un pico.	ielikts	mat engem _Bickel_	mat enger _Piosch_	LOD (lod.lu): cirtnis = Piosch (f.); „Bickel” nav nevienā avotā	A2
+8547	k-10	el pico#12		ielikts	_Bickel_	_Piosch_	LOD (lod.lu): cirtnis = Piosch (f.); „Bickel” nav nevienā avotā	A2
+8940	k-10	el pinchazo#9	la picadura	ielikts	Pick	Stach	LOD (lod.lu): kukaiņa dzēliens/kodums = Stach (m.); Pick (f.) = ērkšķis, dzelonis	B2
+8941	k-10	el pinchazo#9	La picadura de avispa duele mucho.	ielikts	D’Pick	De Stach	LOD (lod.lu): kukaiņa dzēliens/kodums = Stach (m.); Pick (f.) = ērkšķis, dzelonis	B2
+8948	k-10	el pinchazo#14		ielikts	D’Pick	De Stach	LOD (lod.lu): kukaiņa dzēliens/kodums = Stach (m.); Pick (f.) = ērkšķis, dzelonis	B2
+9382	k-11	la violeta#11	Mi prima toca el violín.	ielikts	Kusinn	Kusin	LOD (lod.lu) + saskaņa ar nodarbībām: vsk. Kusin (f.), dsk. Kusinnen	A2
+10394	k-12	disecar#0	disecar	ielikts	ausstoppen	opstoppen	LOD (lod.lu): izbāzt dzīvnieku = opstoppen; „ausstoppen” nav (sk. arī 43242)	A2
+10395	k-12	disecar#1		ielikts	ausstoppen	opstoppen	LOD (lod.lu): izbāzt dzīvnieku = opstoppen; „ausstoppen” nav (sk. arī 43242)	A2
+10402	k-12	disecar#8	Mi abuelo quería disecar su pez más grande.	ielikts	ausstoppen	opstoppen	LOD (lod.lu): izbāzt dzīvnieku = opstoppen; „ausstoppen” nav (sk. arī 43242)	A2
+10409	k-12	disecar#12		ielikts	ausstoppen	opstoppen	LOD (lod.lu): izbāzt dzīvnieku = opstoppen; „ausstoppen” nav (sk. arī 43242)	A2
+11420	k-13	el/la amante#0	el/la amante	ielikts	Geléiften	Amant	LOD (lod.lu): mīļākais = Amant (m., dsk. Amanten); „Geléiften” nav nevienā avotā	A2
+11421	k-13	el/la amante#1		ielikts	de _Geléiften_	den _Amant_	LOD (lod.lu): mīļākais = Amant (m., dsk. Amanten); „Geléiften” nav nevienā avotā	A2
+11426	k-13	el/la amante#6	Los amantes se veían en secreto.	ielikts	_Geléift_	_Amanten_	LOD (lod.lu): mīļākais = Amant (m., dsk. Amanten); „Geléiften” nav nevienā avotā	A2
+11428	k-13	el/la amante#8	Ella dejó a su amante y volvió a casa.	ielikts	hire _Geléifte_	hiren _Amant_	LOD (lod.lu): mīļākais = Amant (m., dsk. Amanten); „Geléiften” nav nevienā avotā	A2
+11435	k-13	el/la amante#12		ielikts	de _Geléiften_	den _Amant_	LOD (lod.lu): mīļākais = Amant (m., dsk. Amanten); „Geléiften” nav nevienā avotā	A2
+12180	k-14	el brote#0	el brote	ielikts	Dreif	Schoss	LOD (lod.lu): dzinums = Schoss (m., dsk. Schëss); „Dreif” LOD ir tikai dreiwen forma	B2
+12181	k-14	el brote#1		ielikts	jonken _Dreif_	jonke _Schoss_	LOD (lod.lu): dzinums = Schoss (m., dsk. Schëss); „Dreif” LOD ir tikai dreiwen forma	B2
+12184	k-14	el brote#4	El rosal ya tiene brotes verdes.	ielikts	_Dreif_	_Schëss_	LOD (lod.lu): dzinums = Schoss (m., dsk. Schëss); „Dreif” LOD ir tikai dreiwen forma	B2
+12186	k-14	el brote#6	En primavera salen los primeros brotes.	ielikts	_Dreif_	_Schëss_	LOD (lod.lu): dzinums = Schoss (m., dsk. Schëss); „Dreif” LOD ir tikai dreiwen forma	B2
+12195	k-14	el brote#12		ielikts	en _Dreif_	e _Schoss_	LOD (lod.lu): dzinums = Schoss (m., dsk. Schëss); „Dreif” LOD ir tikai dreiwen forma	B2
+12523	k-14	fallar#1		ielikts	Goal	Gol	LOD (lod.lu): vārti, vārtu guvums = Gol (m.); „Goal” nav	A2
+13085	k-15	el/la asistente#10	Los participantes corren diez kilómetros.	ielikts	D’Participante	D’Participantë	LOD (lod.lu): daudzskaitlis bez -n franču vārdam: Participantë	A2
+13384	k-15	captar#7	La tienda quiere captar nuevos clientes.	ielikts	Cliente	Clientë	LOD (lod.lu): daudzskaitlis bez -n franču vārdam: Clientë	A2
+13453	k-15	ascender#0	ascender	ielikts	Befërdert ginn	Avancéieren	LOD (lod.lu): tikt paaugstinātam = avancéieren (sinn); „befërderen” LOD nav	B2
+13455	k-15	ascender#2		ielikts	Poste _befërdert ginn_	Posten _avancéieren_	LOD (lod.lu): tikt paaugstinātam = avancéieren (sinn); „befërderen” LOD nav	B2
+13459	k-15	ascender#6	Mi madre ascendió a jefa de equipo.	ielikts	gouf zur Equippecheffin _befërdert_	ass zur Equippecheffin _avancéiert_	LOD (lod.lu): tikt paaugstinātam = avancéieren (sinn); „befërderen” LOD nav	B2
+13468	k-15	ascender#12		ielikts	Poste _befërdert ginn_	Posten _avancéieren_	LOD (lod.lu): tikt paaugstinātam = avancéieren (sinn); „befërderen” LOD nav	B2
+13778	k-16	comercial#2		ielikts	Cliente	Clientë	LOD (lod.lu): daudzskaitlis bez -n franču vārdam: Clientë	A2
+15472	k-18	coger#5	El portero cogió el balón.	ielikts	Goalkeeper	Golkipp	LOD (lod.lu): vārtsargs = Golkipp (m.); „Goalkeeper” nav	A2
+17582	k-20	presentar#6	Mi prima presenta un programa de radio.	ielikts	Kusinn	Kusin	LOD (lod.lu) + saskaņa ar nodarbībām: vsk. Kusin (f.), dsk. Kusinnen	A2
+17652	k-20	volver#0	volver	ielikts	Zréck	Zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+17653	k-20	volver#1		ielikts	heescht _zréckkommen_:	heescht _zeréckkommen_:	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+17653	k-20	volver#1		ielikts	heem _zréckkommen_.	heem _zeréckkommen_.	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+17656	k-20	volver#4	¿A qué hora vuelves del trabajo?	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+17659	k-20	volver#7	Volvemos de las vacaciones el domingo.	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+17661	k-20	volver#9	regresar	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+17662	k-20	volver#9	Regresó a su país.	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+17663	k-20	volver#10	devolver	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+17664	k-20	volver#10	Devuélveme el libro.	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+17667	k-20	volver#12		ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+17668	k-20	volver#13		ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+17670	k-20	volver#15		ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+18127	k-21	contener#0	contener	ielikts	Zréck	Zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+18128	k-21	contener#1		ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+18129	k-21	contener#2		ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+18133	k-21	contener#6	Ana no pudo contener las lágrimas.	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+18135	k-21	contener#8	Pablo contuvo la risa en clase.	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+18142	k-21	contener#12		ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+18145	k-21	contener#15		ielikts	_zréck	_zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+18145	k-21	contener#15		ielikts	_mech zréck	_mech zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+18352	k-21	el bien#13		ielikts	Immobilië	Immobilie	LOD (lod.lu): Aktie, dsk. Aktien → bez -n Aktie; Immobilien → Immobilie	B2
+18510	k-21	el curso#3		ielikts	Uerdnungszuel	Ordinalzuel	LOD (lod.lu) + saskaņa ar nodarbībām: Ordinalzuel (f.)	A2
+18577	k-21	resolver#11	devolver	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+18578	k-21	resolver#11	Tengo que devolver este libro.	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+18658	k-21	ceder#15		ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+18757	k-21	el puesto#3		ielikts	Uerdnungszuel	Ordinalzuel	LOD (lod.lu) + saskaņa ar nodarbībām: Ordinalzuel (f.)	A2
+19101	k-22	el título#5	Mi prima ya tiene el título de médica.	ielikts	Kusinn	Kusin	LOD (lod.lu) + saskaņa ar nodarbībām: vsk. Kusin (f.), dsk. Kusinnen	A2
+19846	k-23	el primo#9	la prima	ielikts	Kusinn	Kusin	LOD (lod.lu) + saskaņa ar nodarbībām: vsk. Kusin (f.), dsk. Kusinnen	A2
+19847	k-23	el primo#9	Mi prima estudia Medicina.	ielikts	Kusinn	Kusin	LOD (lod.lu) + saskaņa ar nodarbībām: vsk. Kusin (f.), dsk. Kusinnen	A2
+19872	k-23	quinto#13		ielikts	Uerdnungszuel	Ordinalzuel	LOD (lod.lu) + saskaņa ar nodarbībām: Ordinalzuel (f.)	A2
+19874	k-23	quinto#15		ielikts	Uerdnungszuel	Ordinalzuel	LOD (lod.lu) + saskaņa ar nodarbībām: Ordinalzuel (f.)	A2
+19989	k-23	la vaca#0	la vaca	ielikts	Rëndsfleesch	Rëndfleesch	LOD (lod.lu): Rëndfleesch (n.); „Rëndsfleesch” nav	A2
+19990	k-23	la vaca#1		ielikts	Rëndsfleesch	Rëndfleesch	LOD (lod.lu): Rëndfleesch (n.); „Rëndsfleesch” nav	A2
+19991	k-23	la vaca#2		ielikts	Rëndsfleesch	Rëndfleesch	LOD (lod.lu): Rëndfleesch (n.); „Rëndsfleesch” nav	A2
+19995	k-23	la vaca#6	No como carne de vaca.	ielikts	Rëndsfleesch	Rëndfleesch	LOD (lod.lu): Rëndfleesch (n.); „Rëndsfleesch” nav	A2
+19996	k-23	la vaca#7	La hamburguesa es de vaca.	ielikts	Rëndsfleesch	Rëndfleesch	LOD (lod.lu): Rëndfleesch (n.); „Rëndsfleesch” nav	A2
+20004	k-23	la vaca#12		ielikts	Rëndsfleesch	Rëndfleesch	LOD (lod.lu): Rëndfleesch (n.); „Rëndsfleesch” nav	A2
+20065	k-23	la boca#0	la boca	ielikts	Mëndung	Mündung	LOD (lod.lu): Mündung (f., upes grīva); „Mëndung” nav	A2
+20066	k-23	la boca#1		ielikts	Mëndung	Mündung	LOD (lod.lu): Mündung (f., upes grīva); „Mëndung” nav	A2
+20068	k-23	la boca#3		ielikts	Mëndung	Mündung	LOD (lod.lu): Mündung (f., upes grīva); „Mëndung” nav	A2
+20073	k-23	la boca#8	En la boca del río hay muchos barcos.	ielikts	Mëndung	Mündung	LOD (lod.lu): Mündung (f., upes grīva); „Mëndung” nav	A2
+20078	k-23	la boca#11	la desembocadura	ielikts	Mëndung	Mündung	LOD (lod.lu): Mündung (f., upes grīva); „Mëndung” nav	A2
+20079	k-23	la boca#11	La desembocadura del Ebro es ancha.	ielikts	Mëndung	Mündung	LOD (lod.lu): Mündung (f., upes grīva); „Mëndung” nav	A2
+20080	k-23	la boca#12		ielikts	Mëndung	Mündung	LOD (lod.lu): Mündung (f., upes grīva); „Mëndung” nav	A2
+20082	k-23	la boca#14		ielikts	Mëndung	Mündung	LOD (lod.lu): Mündung (f., upes grīva); „Mëndung” nav	A2
+20274	k-23	el aparato#0	el aparato	ielikts	Zännspaang	Zanspang	LOD (lod.lu): Zanspang (f.); „Zännspaang” nav	A2
+20275	k-23	el aparato#1		ielikts	Zännspaang	Zanspang	LOD (lod.lu): Zanspang (f.); „Zännspaang” nav	A2
+20276	k-23	el aparato#2		ielikts	Zännspaang	Zanspang	LOD (lod.lu): Zanspang (f.); „Zännspaang” nav	A2
+20280	k-23	el aparato#6	Mi hermana lleva aparato en los dientes.	ielikts	Zännspaang	Zanspang	LOD (lod.lu): Zanspang (f.); „Zännspaang” nav	A2
+20289	k-23	el aparato#12		ielikts	Zännspaang	Zanspang	LOD (lod.lu): Zanspang (f.); „Zännspaang” nav	A2
+20292	k-23	el aparato#15		ielikts	Zännspaang	Zanspang	LOD (lod.lu): Zanspang (f.); „Zännspaang” nav	A2
+20534	k-24	la mosca#11	la pajarita	ielikts	Papillon	Méck	LOD (lod.lu): tauriņš = Méck (f.; „Fliege, bow tie”); „Papillon” LOD nav	B2
+20535	k-24	la mosca#11	El camarero lleva pajarita.	ielikts	e Papillon	eng Méck	LOD (lod.lu): tauriņš = Méck (f.; „Fliege, bow tie”); „Papillon” LOD nav	B2
+20538	k-24	la mosca#14		ielikts	De Papillon, deen een	D’Méck, déi een	LOD (lod.lu): tauriņš = Méck (f.; „Fliege, bow tie”); „Papillon” LOD nav	B2
+20863	k-24	aparcar#0	aparcar	ielikts	Zréck	Zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+20864	k-24	aparcar#1		ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+20866	k-24	aparcar#3		ielikts	Zréck	Zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+20870	k-24	aparcar#7	Vamos a aparcar este tema hasta el lunes.	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+20871	k-24	aparcar#8	El ayuntamiento ha aparcado el proyecto.	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+20878	k-24	aparcar#12		ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+20879	k-24	aparcar#13		ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+21235	k-25	el bastón#10	la muleta	ielikts	Kréck	Krätsch	LOD (lod.lu): kruķis = Krätsch (f., dsk. Krätschen); „Kréck” pazīst tikai pareizrakstības rīks	B2
+21236	k-25	el bastón#10	Anda con muletas desde el accidente.	ielikts	Krécken	Krätschen	LOD (lod.lu): kruķis = Krätsch (f., dsk. Krätschen); „Kréck” pazīst tikai pareizrakstības rīks	B2
+21241	k-25	el bastón#14		ielikts	Kréck	Krätsch	LOD (lod.lu): kruķis = Krätsch (f., dsk. Krätschen); „Kréck” pazīst tikai pareizrakstības rīks	B2
+21262	k-25	el teatro#0	el teatro	ielikts	Komedie	Comedie	LOD (lod.lu): Comedie (f.)	A2
+21263	k-25	el teatro#1		ielikts	Komedie	Comedie	LOD (lod.lu): Comedie (f.)	A2
+21264	k-25	el teatro#2		ielikts	Komedie	Comedie	LOD (lod.lu): Comedie (f.)	A2
+21267	k-25	el teatro#5	No llora de verdad, es puro teatro.	ielikts	Komedie	Comedie	LOD (lod.lu): Comedie (f.)	A2
+21269	k-25	el teatro#7	Deja de hacer teatro, no te duele nada.	ielikts	Komedie	Comedie	LOD (lod.lu): Comedie (f.)	A2
+21277	k-25	el teatro#12		ielikts	Komedie	Comedie	LOD (lod.lu): Comedie (f.)	A2
+21363	k-25	el tenedor#6	Los tenedores de acciones votan hoy.	ielikts	Aktië	Aktie	LOD (lod.lu): Aktie, dsk. Aktien → bez -n Aktie; Immobilien → Immobilie	B2
+21975	k-26	filtrar#9	Cuela la sopa antes de servirla.	ielikts	Sipp d’Zopp	Sift d’Zopp	LOD (lod.lu): sippen = iedzert; izkāst/sijāt = siften	A2
+22033	k-26	el potro#10	la yegua	ielikts	Stut	Mier	LOD (lod.lu): ķēve = Mier (f., dsk. Mieren); „Stut” nav nevienā avotā	A2
+22034	k-26	el potro#10	La yegua es blanca.	ielikts	Stut	Mier	LOD (lod.lu): ķēve = Mier (f., dsk. Mieren); „Stut” nav nevienā avotā	A2
+22338	k-26	la grapa#10	El cartel está sujeto con chinchetas.	ielikts	mat Punaise	mat Punaisse	LOD (lod.lu): dsk. Punaissen, bez -n Punaisse	A2
+22347	k-26	el patio#2		ielikts	Schoul-_Haff_	_Schoulhaff_	LOD (lod.lu): Schoulhaff (m.) raksta kopā	B2
+22409	k-26	la barrera#7	El tren viene y bajan las barreras.	ielikts	d’_Barrière_	d’_Barrièrë_	LOD (lod.lu): daudzskaitlis bez -n franču vārdam: Barrièrë	A2
+22442	k-26	la campaña#2		ielikts	Wal-_Campagne_	_Walcampagne_	LOD (lod.lu): Walcampagne (f.) raksta kopā	B2
+22444	k-26	la campaña#4	La campaña electoral dura quince días.	ielikts	Wal-_Campagne_	_Walcampagne_	LOD (lod.lu): Walcampagne (f.) raksta kopā	B2
+22499	k-26	el trébol#2		ielikts	_Kléi_-Blat	_Kléiblat_	LOD (lod.lu): Kléiblat (n.) raksta kopā	B2
+22524	k-26	quisquilloso#8	Los clientes quisquillosos siempre encuentran un error.	ielikts	Cliente	Clientë	LOD (lod.lu): daudzskaitlis bez -n franču vārdam: Clientë	A2
+22611	k-26	la muleta#0	la muleta	ielikts	Kréck	Krätsch	LOD (lod.lu): kruķis = Krätsch (f., dsk. Krätschen); „Kréck” pazīst tikai pareizrakstības rīks	B2
+22612	k-26	la muleta#1		ielikts	Kréck	Krätsch	LOD (lod.lu): kruķis = Krätsch (f., dsk. Krätschen); „Kréck” pazīst tikai pareizrakstības rīks	B2
+22613	k-26	la muleta#2		ielikts	Krécke	Krätsche	LOD (lod.lu): kruķis = Krätsch (f., dsk. Krätschen); „Kréck” pazīst tikai pareizrakstības rīks	B2
+22615	k-26	la muleta#4	Se rompió la pierna y anda con muletas.	ielikts	Krécken	Krätschen	LOD (lod.lu): kruķis = Krätsch (f., dsk. Krätschen); „Kréck” pazīst tikai pareizrakstības rīks	B2
+22617	k-26	la muleta#6	¿Me pasas la otra muleta?	ielikts	Kréck	Krätsch	LOD (lod.lu): kruķis = Krätsch (f., dsk. Krätschen); „Kréck” pazīst tikai pareizrakstības rīks	B2
+22619	k-26	la muleta#8	El hospital me prestó unas muletas.	ielikts	Krécke	Krätsche	LOD (lod.lu): kruķis = Krätsch (f., dsk. Krätschen); „Kréck” pazīst tikai pareizrakstības rīks	B2
+22626	k-26	la muleta#12		ielikts	Kréck	Krätsch	LOD (lod.lu): kruķis = Krätsch (f., dsk. Krätschen); „Kréck” pazīst tikai pareizrakstības rīks	B2
+22626	k-26	la muleta#12		ielikts	Aren	Areena	LOD (lod.lu): Areena (f.)	A2
+22627	k-26	la muleta#13		ielikts	Kréck	Krätsch	LOD (lod.lu): kruķis = Krätsch (f., dsk. Krätschen); „Kréck” pazīst tikai pareizrakstības rīks	B2
+22645	k-26	diestro#12		ielikts	Aren	Areena	LOD (lod.lu): Areena (f.)	A2
+22675	k-26	el trapo#7	Mis primas solo hablan de trapos.	ielikts	Cousinë	Cousineë	LOD (lod.lu): primas = Cousine, dsk. Cousineën → Cousineë; Cousinë ir no Cousin (vīr.)	A2
+22820	k-27	el rasgo#0	el rasgo	ielikts	Mierkmol	Eegenaart	LOD (lod.lu): iezīme = Eegenaart (f., dsk. Eegenaarten; „Merkmal, characteristic”); „Mierkmol” LOD nav	B2
+22821	k-27	el rasgo#1		ielikts	en typescht _Mierkmol_	eng typesch _Eegenaart_	LOD (lod.lu): iezīme = Eegenaart (f., dsk. Eegenaarten; „Merkmal, characteristic”); „Mierkmol” LOD nav	B2
+22823	k-27	el rasgo#3		ielikts	e _Mierkmol_	eng _Eegenaart_	LOD (lod.lu): iezīme = Eegenaart (f., dsk. Eegenaarten; „Merkmal, characteristic”); „Mierkmol” LOD nav	B2
+22825	k-27	el rasgo#5	La paciencia es un rasgo de su carácter.	ielikts	e _Mierkmol_	eng _Eegenaart_	LOD (lod.lu): iezīme = Eegenaart (f., dsk. Eegenaarten; „Merkmal, characteristic”); „Mierkmol” LOD nav	B2
+22827	k-27	el rasgo#7	El humor es un rasgo típico de sus libros.	ielikts	en typescht _Mierkmol_	eng typesch _Eegenaart_	LOD (lod.lu): iezīme = Eegenaart (f., dsk. Eegenaarten; „Merkmal, characteristic”); „Mierkmol” LOD nav	B2
+22828	k-27	el rasgo#8	¿Qué rasgos tienen en común los dos hermanos?	ielikts	Mierkmoler	Eegenaarten	LOD (lod.lu): iezīme = Eegenaart (f., dsk. Eegenaarten; „Merkmal, characteristic”); „Mierkmol” LOD nav	B2
+22835	k-27	el rasgo#12		ielikts	un e _Mierkmol_	un eng _Eegenaart_	LOD (lod.lu): iezīme = Eegenaart (f., dsk. Eegenaarten; „Merkmal, characteristic”); „Mierkmol” LOD nav	B2
+22979	k-27	madurar#7	Los plátanos maduran más rápido en casa.	ielikts	D’Banane	D’Bananne	LOD (lod.lu): Banann (f., dsk. Banannen)	A2
+23024	k-27	desplumar#11	Ese hombre estafó a muchos clientes.	ielikts	Cliente	Clientë	LOD (lod.lu): daudzskaitlis bez -n franču vārdam: Clientë	A2
+23162	k-27	el/la especialista#0	el/la especialista	ielikts	Stuntmann	Stuntman	LOD (lod.lu): Stuntman (m.)	A2
+23163	k-27	el/la especialista#1		ielikts	Stuntmann	Stuntman	LOD (lod.lu): Stuntman (m.)	A2
+23167	k-27	el/la especialista#5	El especialista saltó del coche en marcha.	ielikts	Stuntmann	Stuntman	LOD (lod.lu): Stuntman (m.)	A2
+23177	k-27	el/la especialista#12		ielikts	Stuntmann	Stuntman	LOD (lod.lu): Stuntman (m.)	A2
+23261	k-27	el buzo#4	El buzo encontró un barco hundido.	ielikts	dat versonk war	dat ënnergaange war	LOD (lod.lu): nogrimt = ënnergoen (sinn, ënnergaang(en)); „versonk” nav	A2
+23288	k-27	la participación#10	Las acciones del banco han subido.	ielikts	Aktië	Aktie	LOD (lod.lu): Aktie, dsk. Aktien → bez -n Aktie; Immobilien → Immobilie	B2
+23368	k-27	insuficiente#13		ielikts	D’Virsilb	De Prefix	LOD (lod.lu): priedēklis = Prefix (m.); „Virsilb” nav	B2
+23569	k-27	despachar#8	El panadero despachó a veinte clientes en una hora.	ielikts	Cliente	Clientë	LOD (lod.lu): daudzskaitlis bez -n franču vārdam: Clientë	A2
+23648	k-28	rescatar#10	recuperar	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+23649	k-28	rescatar#10	He recuperado mi maleta.	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+23789	k-28	colar#0	colar	ielikts	Duerchseien	Siften	LOD (lod.lu): izkāst = siften; „duerchseien” nav nevienā avotā	B2
+23790	k-28	colar#1		ielikts	duerchseien	siften	LOD (lod.lu): izkāst = siften; „duerchseien” nav nevienā avotā	B2
+23793	k-28	colar#4	Cuela el té antes de servirlo.	ielikts	_Sei_ den Téi _duerch_	_Sift_ den Téi	LOD (lod.lu): izkāst = siften; „duerchseien” nav nevienā avotā	B2
+23796	k-28	colar#7	Hay que colar el caldo.	ielikts	duerchseien	siften	LOD (lod.lu): izkāst = siften; „duerchseien” nav nevienā avotā	B2
+23804	k-28	colar#12		ielikts	duerchseien	siften	LOD (lod.lu): izkāst = siften; „duerchseien” nav nevienā avotā	B2
+23856	k-28	curtido#9	Has vuelto muy moreno de la playa.	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+23891	k-28	secuestrar#7	El juzgado secuestró todos los ejemplares del libro.	ielikts	d’Exemplaire	d’Exemplairë	LOD (lod.lu): daudzskaitlis bez -n franču vārdam: Exemplairë	A2
+23979	k-28	el vástago#0	el vástago	ielikts	Trieb	Schoss	LOD (lod.lu): Trieb nav; dzinums = Schoss (m., dsk. Schëss)	A2
+23980	k-28	el vástago#1		ielikts	neien _Trieb_	neie _Schoss_	LOD (lod.lu): Trieb nav; dzinums = Schoss (m., dsk. Schëss)	A2
+23983	k-28	el vástago#4	Al rosal le ha salido un vástago.	ielikts	neien _Trieb_	neie _Schoss_	LOD (lod.lu): Trieb nav; dzinums = Schoss (m., dsk. Schëss)	A2
+23985	k-28	el vástago#6	Corta los vástagos secos del árbol.	ielikts	déi dréchen _Trieb_	déi dréche _Schëss_	LOD (lod.lu): Trieb nav; dzinums = Schoss (m., dsk. Schëss)	A2
+23987	k-28	el vástago#8	Del tronco viejo nació un vástago verde.	ielikts	e gréngen _Trieb_	e grénge _Schoss_	LOD (lod.lu): Trieb nav; dzinums = Schoss (m., dsk. Schëss)	A2
+23994	k-28	el vástago#12		ielikts	en _Trieb_	e _Schoss_	LOD (lod.lu): Trieb nav; dzinums = Schoss (m., dsk. Schëss)	A2
+23995	k-28	el vástago#13		ielikts	neien _Trieb_	neie _Schoss_	LOD (lod.lu): Trieb nav; dzinums = Schoss (m., dsk. Schëss)	A2
+24229	k-28	el cumplido#3		ielikts	Bedingung	Bedéngung	LOD (lod.lu): Bedéngung (f.); „Bedingung” nav	A2
+24252	k-28	el/la teniente#7	Mi prima es teniente del ejército.	ielikts	Kusinn	Kusin	LOD (lod.lu) + saskaņa ar nodarbībām: vsk. Kusin (f.), dsk. Kusinnen	A2
+24264	k-28	la lanzadera#0	la lanzadera	ielikts	Navette	Navett	LOD (lod.lu): vsk. Navett (f.); „Navette” ir tikai dsk. bez -n	A2
+24265	k-28	la lanzadera#1		ielikts	Navette	Navett	LOD (lod.lu): vsk. Navett (f.); „Navette” ir tikai dsk. bez -n	A2
+24268	k-28	la lanzadera#4	Una lanzadera une el aeropuerto con el hotel.	ielikts	Navette	Navett	LOD (lod.lu): vsk. Navett (f.); „Navette” ir tikai dsk. bez -n	A2
+24271	k-28	la lanzadera#7	La lanzadera sale cada diez minutos.	ielikts	Navette	Navett	LOD (lod.lu): vsk. Navett (f.); „Navette” ir tikai dsk. bez -n	A2
+24279	k-28	la lanzadera#12		ielikts	Navette	Navett	LOD (lod.lu): vsk. Navett (f.); „Navette” ir tikai dsk. bez -n	A2
+24280	k-28	la lanzadera#13		ielikts	Navette	Navett	LOD (lod.lu): vsk. Navett (f.); „Navette” ir tikai dsk. bez -n	A2
+24365	k-29	albergar#6	Todavía alberga la esperanza de volver.	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+24384	k-29	la chinche#6	Pon el cartel en la pared con cuatro chinches.	ielikts	Punaisen	Punaissen	LOD (lod.lu): dsk. Punaissen, bez -n Punaisse	A2
+24394	k-29	la chinche#13		ielikts	_Punaise_	_Punaisse_	LOD (lod.lu): dsk. Punaissen, bez -n Punaisse	A2
+24402	k-29	el desfile#5	Mi prima trabaja en desfiles de moda.	ielikts	Kusinn	Kusin	LOD (lod.lu) + saskaņa ar nodarbībām: vsk. Kusin (f.), dsk. Kusinnen	A2
+24406	k-29	el desfile#9	la procesión	ielikts	Prozessioun	Pressessioun	LOD (lod.lu): procesija = Pressessioun (f.); „Prozessioun” nav	A2
+24407	k-29	el desfile#9	La procesión sale de la iglesia.	ielikts	Prozessioun	Pressessioun	LOD (lod.lu): procesija = Pressessioun (f.); „Prozessioun” nav	A2
+24543	k-29	venir#11	volver	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+24544	k-29	venir#11	Vuelvo mañana.	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+24561	k-29	el mediodía#10	Volvimos a medianoche.	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+24702	k-29	la tirada#1		ielikts	vill Exemplaire	vill Exemplairë	LOD (lod.lu): daudzskaitlis bez -n franču vārdam: Exemplairë	A2
+24809	k-29	la cinta#11	el lazo	ielikts	d’Schläif	d’Schleef	LOD (lod.lu): bante = Schleef (f.; tā arī 8494); „Schläif” ir tikai schläifen forma	A2
+24810	k-29	la cinta#11	Lleva un lazo en el pelo.	ielikts	Schläif	Schleef	LOD (lod.lu): bante = Schleef (f.; tā arī 8494)	A2
+24845	k-29	prestar#10	devolver	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+24846	k-29	prestar#10	Mañana te devuelvo el libro.	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+25009	k-29	medir#4	Mide la mesa antes de comprar el mantel.	ielikts	d’Dëschduch	d’Dëschelduch	LOD (lod.lu): galdauts = Dëschelduch (n.); „Dëschduch” nav	A2
+25054	k-29	la rueda#10	la rodaja	ielikts	d’Rondelle	de Rondel	LOD (lod.lu): ripiņa = Rondel (m.); „Rondelle” nav	A2
+25241	k-30	apoyar#8	No apoyes los codos en la mesa.	ielikts	_Stëtz_ d’Ielebouen	_Stäip_ d’Ielebéi	LOD (lod.lu): elkonis = Ielebou, dsk. Ielebéi; atbalstīt = stäipen („stëtzen” nav)	A2
+25413	k-30	la apuesta#9	el juego	ielikts	Gléckspill	Glécksspill	Pareizrakstības rīks pazīst tikai Glécksspill (Glécks+Spill); LOD: Glécksfall	A2
+25414	k-30	la apuesta#9	El juego no es un trabajo.	ielikts	Gléckspill	Glécksspill	Pareizrakstības rīks pazīst tikai Glécksspill (Glécks+Spill); LOD: Glécksfall	A2
+25518	k-30	sobrio#0	sobrio	ielikts	Zréck	Zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+25520	k-30	sobrio#2		ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+25523	k-30	sobrio#5	Es un hombre sobrio: come poco y habla poco.	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+25533	k-30	sobrio#12		ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+25535	k-30	sobrio#14		ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+25797	k-30	desembocar#11	la desembocadura	ielikts	Mëndung	Mündung	LOD (lod.lu): Mündung (f., upes grīva); „Mëndung” nav	A2
+25798	k-30	desembocar#11	Hay muchas aves en la desembocadura.	ielikts	Mëndung	Mündung	LOD (lod.lu): Mündung (f., upes grīva); „Mëndung” nav	A2
+25850	k-30	el suplemento#9	el complemento	ielikts	d’Accessoire	den Accessoire	LOD (lod.lu): Accessoire ir vīr. dz. (tā arī 25851)	A2
+25890	paraugs	el banco#10	el cajero	ielikts	Bankomat	Bancomat	LOD (lod.lu): Bancomat (m.)	A2
+25891	paraugs	el banco#10	¿Hay un cajero cerca?	ielikts	Bankomat	Bancomat	LOD (lod.lu): Bancomat (m.)	A2
+26362	mx	/kartites/20/important/0	la planta	ielikts	Uerdnungszuel	Ordinalzuel	LOD (lod.lu) + saskaņa ar nodarbībām: Ordinalzuel (f.)	A2
+26605	mx	/kartites/37/comparison/2/example	la portería	ielikts	Goal	Gol	LOD (lod.lu): vārti, vārtu guvums = Gol (m.); „Goal” nav	A2
+26613	mx	/kartites/37/sectionAccents/comparison/2/meaning/purple/0	la puerta	ielikts	Goal	Gol	LOD (lod.lu): vārti, vārtu guvums = Gol (m.); „Goal” nav	A2
+26730	mx	/kartites/46/explanation/0	el piso	ielikts	Uerdnungszuel	Ordinalzuel	LOD (lod.lu) + saskaņa ar nodarbībām: Ordinalzuel (f.)	A2
+26925	mx	/kartites/57/comparison/0/example	la huelga	ielikts	D’Enseignante	D’Enseignantë	LOD (lod.lu): daudzskaitlis bez -n franču vārdam: Enseignantë	A2
+27339	mx	/kartites/84/explanation/1	liso	ielikts	gekrauselt	krauseleg	LOD (lod.lu): cirtains = krauseleg („lockig, curly”)	B2
+27340	mx	/kartites/84/comparison/0/example	rizado	ielikts	gekrauselt	krauseleg	LOD (lod.lu): cirtains = krauseleg („lockig, curly”)	B2
+27510	mx	/kartites/96/comparison/2/example	el piquete	ielikts	eng Pick	e Stach	LOD (lod.lu): kukaiņa dzēliens/kodums = Stach (m.); Pick (f.) = ērkšķis, dzelonis	B2
+27520	mx	/kartites/96/sectionAccents/comparison/2/meaning/purple/0	el grano	ielikts	Pick	Stach	LOD (lod.lu): kukaiņa dzēliens/kodums = Stach (m.); Pick (f.) = ērkšķis, dzelonis	B2
+27795	mx	/kartites/112/explanation/0	la aguja	ielikts	eng Zär	en Zär	LOD (lod.lu): pulksteņa/mēraparāta rādītājs = Zär vīr. dz. (siev. dz. Zär = siltumnīca)	A2
+27796	mx	/kartites/112/explanation/1	la aguja	ielikts	d’Zär	den Zär	LOD (lod.lu): pulksteņa/mēraparāta rādītājs = Zär vīr. dz. (siev. dz. Zär = siltumnīca)	A2
+27797	mx	/kartites/112/examples/1/lv	La aguja de la gasolina está en cero.	ielikts	D’Zär	Den Zär	LOD (lod.lu): pulksteņa/mēraparāta rādītājs = Zär vīr. dz. (siev. dz. Zär = siltumnīca)	A2
+27798	mx	/kartites/112/examples/3/lv	La aguja del velocímetro marca cien.	ielikts	D’Zär	Den Zär	LOD (lod.lu): pulksteņa/mēraparāta rādītājs = Zär vīr. dz. (siev. dz. Zär = siltumnīca)	A2
+27802	mx	/kartites/112/tip/0	la aguja	ielikts	eng Zär	en Zär	LOD (lod.lu): pulksteņa/mēraparāta rādītājs = Zär vīr. dz. (siev. dz. Zär = siltumnīca)	A2
+27880	mx	/kartites/117/comparison/1/example	el foco	ielikts	Luuchtebir	Luuchtebier	LOD (lod.lu) + saskaņa ar nodarbībām: Bier (f.) = bumbieris, spuldze; „Bir” ir atcelta rakstība	A2
+28048	mx	/kartites/129/explanation/1	la cuerda	ielikts	Seet	Säit	LOD (lod.lu): stīga = Säit (f., dsk. Säiten); „Seet” ir tikai soen/seeën forma	A2
+28054	mx	/kartites/129/sectionAccents/explanation/0/purple/1	la cuerda	ielikts	Seet	Säit	LOD (lod.lu): stīga = Säit (f., dsk. Säiten); „Seet” ir tikai soen/seeën forma	A2
+28055	mx	/kartites/129/sectionAccents/explanation/1/purple/1	la cuerda	ielikts	Seet	Säit	LOD (lod.lu): stīga = Säit (f., dsk. Säiten); „Seet” ir tikai soen/seeën forma	A2
+28057	mx	/kartites/129/sectionAccents/examples/3/lv/purple/0	la cuerda	ielikts	Seet	Säit	LOD (lod.lu): stīga = Säit (f., dsk. Säiten); „Seet” ir tikai soen/seeën forma	A2
+28060	mx	/kartites/129/sectionAccents/tip/0/purple/1	la cuerda	ielikts	Seet	Säit	LOD (lod.lu): stīga = Säit (f., dsk. Säiten); „Seet” ir tikai soen/seeën forma	A2
+28747	mx	/kartites/172/important/1	la observación	ielikts	D’Nout	D’Nott	LOD (lod.lu): atzīme skolā = Nott (f., dsk. Notten); Nout = nots, vajadzība, šuve	A2
+29424	mx	/kartites/213/comparison/0/meaning	la marcha	ielikts	Marche	Marsch	LOD (lod.lu): gājiens = Marsch (m.); „Marche” nav nevienā avotā	A2
+29425	mx	/kartites/213/comparison/0/example	la marcha	ielikts	op d’Marche	op de Marsch	LOD (lod.lu): gājiens = Marsch (m.); „Marche” nav nevienā avotā	A2
+29436	mx	/kartites/213/sectionAccents/comparison/0/meaning/purple/0	la velocidad	ielikts	Marche	Marsch	LOD (lod.lu): gājiens = Marsch (m.); „Marche” nav nevienā avotā	A2
+30424	mx	/kartites/271/translation	la reserva	ielikts	Zréck	Zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+30433	mx	/kartites/271/tip/0	la reserva	ielikts	Zréck	Zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+30438	mx	/kartites/271/sectionAccents/explanation/1/purple/0	la reserva	ielikts	Zréck	Zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+30444	mx	/kartites/271/sectionAccents/examples/3/lv/purple/0	la reserva	ielikts	Zréck	Zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+30450	mx	/kartites/271/sectionAccents/tip/0/purple/2	la reserva	ielikts	Zréck	Zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+30510	mx	/kartites/275/examples/0/lv	Los sanitarios están al fondo del pasillo.	ielikts	D’Toilette	D’Toilettë	LOD (lod.lu): daudzskaitlis bez -n franču vārdam: Toilettë	A2
+32473	mx	/kartites/394/sectionAccents/explanation/0/purple/0	el brote	ielikts	Dreif	Schoss	LOD (lod.lu): dzinums = Schoss (m., dsk. Schëss); „Dreif” LOD ir tikai dreiwen forma	B2
+32476	mx	/kartites/394/sectionAccents/examples/0/lv/purple/0	el brote	ielikts	Dreif	Schëss	LOD (lod.lu): dzinums = Schoss (m., dsk. Schëss); „Dreif” LOD ir tikai dreiwen forma	B2
+32478	mx	/kartites/394/sectionAccents/examples/2/lv/purple/0	el brote	ielikts	Dreif	Schëss	LOD (lod.lu): dzinums = Schoss (m., dsk. Schëss); „Dreif” LOD ir tikai dreiwen forma	B2
+32481	mx	/kartites/394/sectionAccents/tip/0/purple/0	el brote	ielikts	Dreif	Schoss	LOD (lod.lu): dzinums = Schoss (m., dsk. Schëss); „Dreif” LOD ir tikai dreiwen forma	B2
+32712	mx	/kartites/410/explanation/0	la valla	ielikts	enger Marche	engem Marsch	LOD (lod.lu): gājiens = Marsch (m.); „Marche” nav nevienā avotā	A2
+32922	mx	/kartites/423/comparison/1/example	el participante	ielikts	D’Participante	D’Participantë	LOD (lod.lu): daudzskaitlis bez -n franču vārdam: Participantë	A2
+32927	mx	/kartites/423/sectionAccents/explanation/2/purple/0	el/la asistente	ielikts	Participante	Participantë	LOD (lod.lu): daudzskaitlis bez -n franču vārdam: Participantë	A2
+35013	mx	/kartites/566/comparison/0/example	regresar	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+35014	mx	/kartites/566/comparison/1/example	regresar algo	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+35016	mx	/kartites/566/important/1	volver	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+35408	mx	/kartites/590/explanation/2	el curso	ielikts	Uerdnungszuel	Ordinalzuel	LOD (lod.lu) + saskaņa ar nodarbībām: Ordinalzuel (f.)	A2
+35451	mx	/kartites/593/comparison/2/example	regresar algo	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+35484	mx	/kartites/595/important/1	ceder	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+36064	mx	/kartites/631/comparison/0/example	la prima	ielikts	Kusinn	Kusin	LOD (lod.lu) + saskaņa ar nodarbībām: vsk. Kusin (f.), dsk. Kusinnen	A2
+36158	mx	/kartites/637/comparison/2/example	la desembocadura	ielikts	Mëndung	Mündung	LOD (lod.lu): Mündung (f., upes grīva); „Mëndung” nav	A2
+36269	mx	/kartites/645/important/1	el aparato	ielikts	Zännspaang	Zanspang	LOD (lod.lu): Zanspang (f.); „Zännspaang” nav	A2
+36762	mx	/kartites/677/tip/0	la venta	ielikts	An der Eenzuel	Am Singular	LOD (lod.lu): „Eenzuel” nav (Einzal/Singular); šajā teikumā tālāk „am Plural”	A2
+37075	mx	/kartites/696/comparison/0/example	colar	ielikts	Sipp d’Zopp	Sift d’Zopp	LOD (lod.lu): sippen = iedzert; izkāst/sijāt = siften	A2
+37238	mx	/kartites/706/comparison/1/example	la chinche	ielikts	mat Punaise	mat Punaisse	LOD (lod.lu): dsk. Punaissen, bez -n Punaisse	A2
+37479	mx	/kartites/723/sectionAccents/explanation/0/purple/1	el rasgo	ielikts	Mierkmol	Eegenaart	LOD (lod.lu): iezīme = Eegenaart (f., dsk. Eegenaarten; „Merkmal, characteristic”); „Mierkmol” LOD nav	B2
+37481	mx	/kartites/723/sectionAccents/explanation/2/purple/0	el rasgo	ielikts	Mierkmol	Eegenaart	LOD (lod.lu): iezīme = Eegenaart (f., dsk. Eegenaarten; „Merkmal, characteristic”); „Mierkmol” LOD nav	B2
+37483	mx	/kartites/723/sectionAccents/examples/1/lv/purple/0	el rasgo	ielikts	Mierkmol	Eegenaart	LOD (lod.lu): iezīme = Eegenaart (f., dsk. Eegenaarten; „Merkmal, characteristic”); „Mierkmol” LOD nav	B2
+37485	mx	/kartites/723/sectionAccents/examples/3/lv/purple/0	el rasgo	ielikts	Mierkmol	Eegenaart	LOD (lod.lu): iezīme = Eegenaart (f., dsk. Eegenaarten; „Merkmal, characteristic”); „Mierkmol” LOD nav	B2
+37486	mx	/kartites/723/sectionAccents/examples/4/lv/purple/0	el rasgo	ielikts	Mierkmoler	Eegenaarten	LOD (lod.lu): iezīme = Eegenaart (f., dsk. Eegenaarten; „Merkmal, characteristic”); „Mierkmol” LOD nav	B2
+37488	mx	/kartites/723/sectionAccents/tip/0/purple/1	el rasgo	ielikts	Mierkmol	Eegenaart	LOD (lod.lu): iezīme = Eegenaart (f., dsk. Eegenaarten; „Merkmal, characteristic”); „Mierkmol” LOD nav	B2
+37556	mx	/kartites/728/comparison/2/example	estafar	ielikts	Cliente	Clientë	LOD (lod.lu): daudzskaitlis bez -n franču vārdam: Clientë	A2
+37710	mx	/kartites/738/comparison/1/example	la acción	ielikts	Aktië	Aktie	LOD (lod.lu): Aktie, dsk. Aktien → bez -n Aktie; Immobilien → Immobilie	B2
+37829	mx	/kartites/745/comparison/1/example	recuperar	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+37927	mx	/kartites/751/sectionAccents/explanation/0/purple/0	colar	ielikts	duerchseien	siften	LOD (lod.lu): izkāst = siften; „duerchseien” nav nevienā avotā	B2
+37930	mx	/kartites/751/sectionAccents/examples/0/lv/purple/0	colar	ielikts	Sei	Sift	LOD (lod.lu): izkāst = siften; „duerchseien” nav nevienā avotā	B2
+37933	mx	/kartites/751/sectionAccents/examples/3/lv/purple/0	colar	ielikts	duerchseien	siften	LOD (lod.lu): izkāst = siften; „duerchseien” nav nevienā avotā	B2
+37935	mx	/kartites/751/sectionAccents/tip/0/purple/0	colar	ielikts	duerchseien	siften	LOD (lod.lu): izkāst = siften; „duerchseien” nav nevienā avotā	B2
+37966	mx	/kartites/754/comparison/0/example	bronceado	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+38172	mx	/kartites/767/tip/1	la chinche	ielikts	Buttek Punaise	Buttek Punaisse	LOD (lod.lu): dsk. Punaissen, bez -n Punaisse	A2
+38172	mx	/kartites/767/tip/1	la chinche	ielikts	Punaisen	Punaissen	LOD (lod.lu): dsk. Punaissen, bez -n Punaisse	A2
+38176	mx	/kartites/767/sectionAccents/examples/2/lv/purple/0	la chinche	ielikts	Punaisen	Punaissen	LOD (lod.lu): dsk. Punaissen, bez -n Punaisse	A2
+38180	mx	/kartites/767/sectionAccents/tip/1/purple/1	la chinche	ielikts	Punaisen	Punaissen	LOD (lod.lu): dsk. Punaissen, bez -n Punaisse	A2
+38242	mx	/kartites/773/comparison/2/example	volver	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+38258	mx	/kartites/774/comparison/1/example	la medianoche	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+38403	mx	/kartites/783/comparison/1/example	regresar	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+38509	mx	/kartites/789/sectionAccents/comparison/1/meaning/purple/1	la rueda	ielikts	d’Rondelle	de Rondel	LOD (lod.lu): ripiņa = Rondel (m.); „Rondelle” nav	A2
+38710	mx	/kartites/802/comparison/0/example	el juego	ielikts	Gléckspill	Glécksspill	Pareizrakstības rīks pazīst tikai Glécksspill (Glécks+Spill); LOD: Glécksfall	A2
+38721	mx	/kartites/802/sectionAccents/comparison/0/meaning/purple/1	la apuesta	ielikts	Gléckspill	Glécksspill	Pareizrakstības rīks pazīst tikai Glécksspill (Glécks+Spill); LOD: Glécksfall	A2
+38769	mx	/kartites/806/sectionAccents/explanation/1/purple/0	sobrio	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+38771	mx	/kartites/806/sectionAccents/examples/1/lv/purple/0	sobrio	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+38774	mx	/kartites/806/sectionAccents/tip/0/purple/1	sobrio	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+38776	mx	/kartites/806/sectionAccents/important/0/purple/1	sobrio	ielikts	zréck	zeréck	LOD (lod.lu): zeréck(-); „zréck” nav	A2
+39300	gram	04-mans-tavs/sections/0/b/1/rows/1/1		ielikts	deng Mapp	däi Schoulsak	LOD (lod.lu) + saskaņa ar nodarbībām: soma (mochila, skolas soma) = Schoulsak (m.); Mapp = dokumentu mape	A2
+39353	gram	04-mans-tavs/sections/7/b/0/rows/5/0		ielikts	dës Mapp	dëse Schoulsak	LOD (lod.lu) + saskaņa ar nodarbībām: soma (mochila, skolas soma) = Schoulsak (m.); Mapp = dokumentu mape	A2
+39354	gram	04-mans-tavs/sections/7/b/0/rows/6/0		ielikts	seng Mapp	säi Schoulsak	LOD (lod.lu) + saskaņa ar nodarbībām: soma (mochila, skolas soma) = Schoulsak (m.); Mapp = dokumentu mape	A2
+39597	gram	08-kurs-cik/sections/0/b/1/rows/0/1		ielikts	Wéi eng ass deng Mapp	Wéi een ass däi Schoulsak	LOD (lod.lu) + saskaņa ar nodarbībām: soma (mochila, skolas soma) = Schoulsak (m.); Mapp = dokumentu mape	A2
+39794	gram	10-por-para/sections/6/b/0/rows/7/0		ielikts	Dës Mapp	Dëse Schoulsak	LOD (lod.lu) + saskaņa ar nodarbībām: soma (mochila, skolas soma) = Schoulsak (m.); Mapp = dokumentu mape	A2
+39874	gram	11-darbibas-vards-prievards/sections/7/b/3/s		ielikts	allebéid	alle béid	LOD (lod.lu) + saskaņa ar nodarbībām: raksta šķirti	A2
+40012	gram	13-transports-vieta/sections/5/b/1/rows/0/1		ielikts	meng Mapp	mäi Schoulsak	LOD (lod.lu) + saskaņa ar nodarbībām: soma (mochila, skolas soma) = Schoulsak (m.); Mapp = dokumentu mape	A2
+40081	gram	14-saikli/sections/5/b/1/rows/1/1		ielikts	Kusinn	Kusin	LOD (lod.lu) + saskaņa ar nodarbībām: vsk. Kusin (f.), dsk. Kusinnen	A2
+40114	gram	15-lo-que/sections/0/b/1/rows/2/1		ielikts	Kusinn	Kusin	LOD (lod.lu) + saskaņa ar nodarbībām: vsk. Kusin (f.), dsk. Kusinnen	A2
+40144	gram	15-lo-que/sections/4/b/1/rows/0/1		ielikts	Léierer	Schoulmeeschter	LOD (lod.lu) + saskaņa ar nodarbībām: „Léierer” LOD nav; Schoulmeeschter (m., dsk. Schoulmeeschteren)	A2
+40156	gram	15-lo-que/sections/6/b/0/rows/3/0		ielikts	Léierer	Schoulmeeschter	LOD (lod.lu) + saskaņa ar nodarbībām: „Léierer” LOD nav; Schoulmeeschter (m., dsk. Schoulmeeschteren)	A2
+40161	gram	16-ja/title		ielikts	Bedingung	Bedéngung	LOD (lod.lu): Bedéngung (f.); „Bedingung” nav	A2
+40162	gram	16-ja/intro		ielikts	Bedingung	Bedéngung	LOD (lod.lu): Bedéngung (f.); „Bedingung” nav	A2
+40204	gram	16-ja/sections/4/b/1/rows/2/1		ielikts	Léierer	Schoulmeeschter	LOD (lod.lu) + saskaņa ar nodarbībām: „Léierer” LOD nav; Schoulmeeschter (m., dsk. Schoulmeeschteren)	A2
+40214	gram	16-ja/sections/5/b/0/rows/6/0		ielikts	Léierer	Schoulmeeschter	LOD (lod.lu) + saskaņa ar nodarbībām: „Léierer” LOD nav; Schoulmeeschter (m., dsk. Schoulmeeschteren)	A2
+40320	gram	18-gribu-lai/sections/2/b/2/rows/1/1		ielikts	Léierer	Schoulmeeschter	LOD (lod.lu) + saskaņa ar nodarbībām: „Léierer” LOD nav; Schoulmeeschter (m., dsk. Schoulmeeschteren)	A2
+40345	gram	18-gribu-lai/sections/4/b/2/rows/1/1		ielikts	Léierer	Schoulmeeschter	LOD (lod.lu) + saskaņa ar nodarbībām: „Léierer” LOD nav; Schoulmeeschter (m., dsk. Schoulmeeschteren)	A2
+40425	gram	19-kad-lai/sections/7/b/0/rows/3/0		ielikts	Léierer	Schoulmeeschter	LOD (lod.lu) + saskaņa ar nodarbībām: „Léierer” LOD nav; Schoulmeeschter (m., dsk. Schoulmeeschteren)	A2
+40515	gram	21-nedari/sections/0/b/1/rows/1/1		ielikts	d’Beeren	d’Bier	LOD (lod.lu) + saskaņa ar nodarbībām: ogas = d’Bier (n., kopnozīmē); „Beeren” LOD nav	A2
+40866	gram	25-klut/sections/7/b/0/rows/7/0		ielikts	Léierer	Schoulmeeschter	LOD (lod.lu) + saskaņa ar nodarbībām: „Léierer” LOD nav; Schoulmeeschter (m., dsk. Schoulmeeschteren)	A2
+41049	gram	27-dzimte/sections/5/b/1/rows/5/1		ielikts	d’Zeiin	d’Zeien	LOD (lod.lu): lieciniece = Zeien (f.), tāda pati kā vīr. dz.; „Zeiin” nav	A2
+41052	gram	27-dzimte/sections/5/b/2/rows/1/1		ielikts	D’Zeiin	D’Zeien	LOD (lod.lu): lieciniece = Zeien (f.); „Zeiin” nav	A2
+41203	gram	29-rakstiba/sections/2/b/4/rows/4/1		ielikts	aus der Mapp	aus dem Schoulsak	LOD (lod.lu) + saskaņa ar nodarbībām: soma (mochila, skolas soma) = Schoulsak (m.); Mapp = dokumentu mape	A2
+41308	gram	30-artikuls-daudzskaitlis/sections/3/b/2/rows/1/1		ielikts	Léierer	Schoulmeeschter	LOD (lod.lu) + saskaņa ar nodarbībām: „Léierer” LOD nav; Schoulmeeschter (m., dsk. Schoulmeeschteren)	A2
+41310	gram	30-artikuls-daudzskaitlis/sections/3/b/2/rows/3/1		ielikts	Léierer	Schoulmeeschter	LOD (lod.lu) + saskaņa ar nodarbībām: „Léierer” LOD nav; Schoulmeeschter (m., dsk. Schoulmeeschteren)	A2
+41397	gram	31-ipasibas-vards-vieta/sections/3/b/1/rows/1/1		ielikts	eng kleng Mapp	e klenge Schoulsak	LOD (lod.lu) + saskaņa ar nodarbībām: soma (mochila, skolas soma) = Schoulsak (m.); Mapp = dokumentu mape	A2
+41592	gram	33-tas-un-divi-vietniekvardi/sections/8/b/0/rows/3/0		ielikts	Léierer	Schoulmeeschter	LOD (lod.lu) + saskaņa ar nodarbībām: „Léierer” LOD nav; Schoulmeeschter (m., dsk. Schoulmeeschteren)	A2
+41635	gram	34-maldinosi-vardi/sections/2/b/0/rows/7/1		ielikts	Léierer	Schoulmeeschter	LOD (lod.lu) + saskaņa ar nodarbībām: „Léierer” LOD nav; Schoulmeeschter (m., dsk. Schoulmeeschteren)	A2
+41636	gram	34-maldinosi-vardi/sections/2/b/0/rows/7/2		ielikts	fir aner Léierer	fir aner Schoulmeeschteren	LOD (lod.lu) + saskaņa ar nodarbībām: „Léierer” LOD nav; Schoulmeeschter (m., dsk. Schoulmeeschteren)	A2
+41786	gram	35-pavele-un-izteicieni/sections/5/b/2/rows/0/1		ielikts	Biren	Bieren	LOD (lod.lu) + saskaņa ar nodarbībām: bumbieris = Bier, dsk. Bieren („Bir” ir atcelta rakstība)	A2
+41959	gram	37-gribeju-lai/sections/7/b/0/rows/1/0		ielikts	Léierer	Schoulmeeschter	LOD (lod.lu) + saskaņa ar nodarbībām: „Léierer” LOD nav; Schoulmeeschter (m., dsk. Schoulmeeschteren)	A2
+41968	gram	38-normali-ka/intro		ielikts	Bedingung	Bedéngung	LOD (lod.lu): Bedéngung (f.); „Bedingung” nav	A2
+42032	gram	38-normali-ka/sections/6/b/0/s		ielikts	Bedingung	Bedéngung	LOD (lod.lu): Bedéngung (f.); „Bedingung” nav	A2
+42034	gram	38-normali-ka/sections/6/b/1/rows/1/1		ielikts	Bedingung	Bedéngung	LOD (lod.lu): Bedéngung (f.); „Bedingung” nav	A2
+42038	gram	38-normali-ka/sections/6/b/2/rows/1/1		ielikts	Bedingung	Bedéngung	LOD (lod.lu): Bedéngung (f.); „Bedingung” nav	A2
+42045	gram	38-normali-ka/sections/8/b/0/s		ielikts	Bedingung	Bedéngung	LOD (lod.lu): Bedéngung (f.); „Bedingung” nav	A2
+42053	gram	38-normali-ka/sections/9/b/0/rows/6/0		ielikts	Léierer	Schoulmeeschter	LOD (lod.lu) + saskaņa ar nodarbībām: „Léierer” LOD nav; Schoulmeeschter (m., dsk. Schoulmeeschteren)	A2
+42647	vardi	b1:460	dirigir la mirada	ielikts	kucken • blécken	kucken	LOD (lod.lu): „blécken” nav (vācu blicken); LV ir viena nozīme	B2
+43481	vardi	a2:195	el cajero automático	ielikts	Bankomat	Bancomat	LOD (lod.lu): Bancomat (m.)	A2
+43488	vardi	b1:791	calentar intensamente	ielikts	erhëtzen	ophëtzen	LOD (lod.lu): sakarsēt = ophëtzen; „erhëtzen” nav	B2
+44105	vardi	b1:181	erguido	ielikts	riicht • oprecht	opgeriicht • riicht	LOD (lod.lu): „oprecht” nav; izslējies = opgeriicht (opriichten), taisns = riicht	B2
+44223	vardi	b2:1804	envolver • enrollar	ielikts	ëmwéckelen	awéckelen	LOD (lod.lu): aptīt, ievīstīt = awéckelen; „ëmwéckelen” nav	B2
+45907	vardi	b1:792	subir de temperatura	ielikts	erhëtzen	ophëtzen	LOD (lod.lu): sakarsēt = ophëtzen; „erhëtzen” nav	B2
+50165	vardi	b2:1979	el poder notarial	ielikts	Prokuratioun	Procuratioun	LOD (lod.lu): Procuratioun (f.)	A2
+50794	vardi	c1:227	la vocación	ielikts	Beruffung	Vocatioun	LOD (lod.lu): aicinājums = Vocatioun (f.); „Beruffung” nav	B2
+1185	k-02	atrás#6	Nos conocimos años atrás.	ielikts	kennegeléiert	kenne geléiert	LOD.lu: kenne léieren, kenne geléiert — šķirti (kennenlernen/to meet); nr 42446 jau tā	A3
+4960	k-06	la redacción#0	la redacción	ielikts	Opsaz	Aufsatz	sacerējums = Aufsatz, dsk. Aufsätz (LOD.lu: essay); Opsaz LOD.lu ir tikai uzliktnis, piederums (accessory, attachment)	A3
+4968	k-06	la redacción#8	El profesor corrige las redacciones.	ielikts	Opsätz	Aufsätz	sacerējums = Aufsatz, dsk. Aufsätz (LOD.lu: essay); Opsaz LOD.lu ir tikai uzliktnis, piederums (accessory, attachment)	A3
+6714	k-08	el instituto#6	Nos conocimos en el instituto.	ielikts	kennegeléiert	kenne geléiert	LOD.lu: kenne léieren, kenne geléiert — šķirti (kennenlernen/to meet); nr 42446 jau tā	A3
+8735	k-10	el escándalo#11	la pelea	ielikts	Schléierei	Kläpperei	„Schléierei” nav nevienā avotā; LOD.lu: Kläpperei (Schlägerei/brawl), tā arī nr 3888, 23597, 25790	A3
+8736	k-10	el escándalo#11	Hubo una pelea en el bar.	ielikts	Schléierei	Kläpperei	„Schléierei” nav nevienā avotā; LOD.lu: Kläpperei (Schlägerei/brawl), tā arī nr 3888, 23597, 25790	A3
+10565	k-12	la composición#0	la composición	ielikts	Opsaz	Aufsatz	sacerējums = Aufsatz, dsk. Aufsätz (LOD.lu: essay); Opsaz LOD.lu ir tikai uzliktnis, piederums (accessory, attachment)	A3
+10574	k-12	la composición#9	la redacción	ielikts	Opsaz	Aufsatz	sacerējums = Aufsatz, dsk. Aufsätz (LOD.lu: essay); Opsaz LOD.lu ir tikai uzliktnis, piederums (accessory, attachment)	A3
+10575	k-12	la composición#9	La redacción tiene cien palabras.	ielikts	Opsaz	Aufsatz	sacerējums = Aufsatz, dsk. Aufsätz (LOD.lu: essay); Opsaz LOD.lu ir tikai uzliktnis, piederums (accessory, attachment)	A3
+12519	k-14	liquidar#13		ielikts	iwwreg bleift	iwwregbleift	atdalāmais darbības vārds nenoteiksmē, divdabī un palīgteikuma beigās rakstāms kopā: iwweregbleiwen / iwwregbleiwen (LOD.lu, ar piemēriem)	A3
+13777	k-16	comercial#1		ielikts	Akafszentrum	Akafszenter	LOD.lu normas vārds ir Akafszenter (vīr. dz.); „Akafszentrum” LOD.lu nav	B3
+13780	k-16	comercial#4	Han abierto un centro comercial cerca de aquí.	ielikts	Akafszentrum	Akafszenter	LOD.lu normas vārds ir Akafszenter (vīr. dz.); „Akafszentrum” LOD.lu nav	B3
+14469	k-17	quedarse#9	quedar	ielikts	iwwereg bleiwen	iwweregbleiwen	atdalāmais darbības vārds nenoteiksmē, divdabī un palīgteikuma beigās rakstāms kopā: iwweregbleiwen / iwwregbleiwen (LOD.lu, ar piemēriem)	A3
+14637	k-17	la tierra#6	Echo de menos mi tierra.	ielikts	Ech verlaangere mech no	Ech verlaangeren no	LOD.lu: verlaangeren (no) bez „sech”	B3
+15144	k-17	conocer#0	conocer	ielikts	Kenneléieren	Kenne léieren	LOD.lu: kenne léieren, kenne geléiert — šķirti (kennenlernen/to meet); nr 42446 jau tā	A3
+15145	k-17	conocer#1		ielikts	kenneléieren	kenne léieren	LOD.lu: kenne léieren, kenne geléiert — šķirti (kennenlernen/to meet); nr 42446 jau tā	A3
+15146	k-17	conocer#2		ielikts	kennegeléiert	kenne geléiert	LOD.lu: kenne léieren, kenne geléiert — šķirti (kennenlernen/to meet); nr 42446 jau tā	A3
+15149	k-17	conocer#5	Nos conocimos en la universidad.	ielikts	kennegeléiert	kenne geléiert	LOD.lu: kenne léieren, kenne geléiert — šķirti (kennenlernen/to meet); nr 42446 jau tā	A3
+15151	k-17	conocer#7	Quiero conocer a tus padres.	ielikts	kenneléieren	kenne léieren	LOD.lu: kenne léieren, kenne geléiert — šķirti (kennenlernen/to meet); nr 42446 jau tā	A3
+15152	k-17	conocer#8	Conocí a mi marido en un tren.	ielikts	kennegeléiert	kenne geléiert	LOD.lu: kenne léieren, kenne geléiert — šķirti (kennenlernen/to meet); nr 42446 jau tā	A3
+15160	k-17	conocer#13		ielikts	kennenzeléieren	kennen ze léieren	LOD.lu: kenne léieren, kenne geléiert — šķirti (kennenlernen/to meet); nr 42446 jau tā	A3
+15315	k-18	la comida#0	la comida	ielikts	Molzäit	Molzecht	LOD.lu: Molzecht, dsk. Molzechten (Mahlzeit/meal); „Molzäit” LOD.lu nav; nr 42440 jau ir Molzecht	A3
+15316	k-18	la comida#1		ielikts	Molzäit	Molzecht	LOD.lu: Molzecht, dsk. Molzechten (Mahlzeit/meal); „Molzäit” LOD.lu nav; nr 42440 jau ir Molzecht	A3
+15317	k-18	la comida#2		ielikts	Molzäit	Molzecht	LOD.lu: Molzecht, dsk. Molzechten (Mahlzeit/meal); „Molzäit” LOD.lu nav; nr 42440 jau ir Molzecht	A3
+15320	k-18	la comida#5	Tome una pastilla después de cada comida.	ielikts	Molzäit	Molzecht	LOD.lu: Molzecht, dsk. Molzechten (Mahlzeit/meal); „Molzäit” LOD.lu nav; nr 42440 jau ir Molzecht	A3
+15323	k-18	la comida#8	Hago tres comidas al día.	ielikts	Molzäit	Molzecht	LOD.lu: Molzecht, dsk. Molzechten (Mahlzeit/meal); „Molzäit” LOD.lu nav; nr 42440 jau ir Molzecht	A3
+15332	k-18	la comida#14		ielikts	Molzäit	Molzecht	LOD.lu: Molzecht, dsk. Molzechten (Mahlzeit/meal); „Molzäit” LOD.lu nav; nr 42440 jau ir Molzecht	A3
+16768	k-19	reconocer#9	conocer	ielikts	kenneléieren	kenne léieren	LOD.lu: kenne léieren, kenne geléiert — šķirti (kennenlernen/to meet); nr 42446 jau tā	A3
+16865	k-19	faltar#10	sobrar	ielikts	iwwereg bleiwen	iwweregbleiwen	atdalāmais darbības vārds nenoteiksmē, divdabī un palīgteikuma beigās rakstāms kopā: iwweregbleiwen / iwwregbleiwen (LOD.lu, ar piemēriem)	A3
+16866	k-19	faltar#10	Ha sobrado mucha comida.	ielikts	iwwereg bliwwen	iwweregbliwwen	atdalāmais darbības vārds nenoteiksmē, divdabī un palīgteikuma beigās rakstāms kopā: iwweregbleiwen / iwwregbleiwen (LOD.lu, ar piemēriem)	A3
+16952	k-19	el gusto#3		ielikts	kenneléiert	kenne léiert	LOD.lu: kenne léieren, kenne geléiert — šķirti (kennenlernen/to meet); nr 42446 jau tā	A3
+17120	k-20	el clavo#0	el clavo	ielikts	Neelchen	Neelcheskapp	krustnagliņa ir Neelcheskapp, vīr. dz. (LOD.lu: Gewürznelke/clove); Neelchen LOD.lu zina tikai izteicienā par nosalušiem pirkstiem; pašu nr 46965 jau ir Neelcheskapp	A3
+17122	k-20	el clavo#2		ielikts	Neelchen	Neelcheskapp	krustnagliņa ir Neelcheskapp, vīr. dz. (LOD.lu: Gewürznelke/clove); Neelchen LOD.lu zina tikai izteicienā par nosalušiem pirkstiem; pašu nr 46965 jau ir Neelcheskapp	A3
+17135	k-20	el clavo#12		ielikts	Neelchen	Neelcheskapp	krustnagliņa ir Neelcheskapp, vīr. dz. (LOD.lu: Gewürznelke/clove); Neelchen LOD.lu zina tikai izteicienā par nosalušiem pirkstiem; pašu nr 46965 jau ir Neelcheskapp	A3
+17136	k-20	el clavo#13		ielikts	_Neelchen_ eigentlech e klengen _Nol_	_Neelcheskapp_ eigentlech de Kapp vun engem klengen _Nol_	krustnagliņa ir Neelcheskapp, vīr. dz. (LOD.lu: Gewürznelke/clove); Neelchen LOD.lu zina tikai izteicienā par nosalušiem pirkstiem; pašu nr 46965 jau ir Neelcheskapp	A3
+17405	k-20	quedar#0	quedar	ielikts	Iwwreg bleiwen	Iwwregbleiwen	atdalāmais darbības vārds nenoteiksmē, divdabī un palīgteikuma beigās rakstāms kopā: iwweregbleiwen / iwwregbleiwen (LOD.lu, ar piemēriem)	A3
+17406	k-20	quedar#1		ielikts	iwwreg bleiwen	iwwregbleiwen	atdalāmais darbības vārds nenoteiksmē, divdabī un palīgteikuma beigās rakstāms kopā: iwweregbleiwen / iwwregbleiwen (LOD.lu, ar piemēriem)	A3
+17416	k-20	quedar#10	sobrar	ielikts	iwwreg bleiwen	iwwregbleiwen	atdalāmais darbības vārds nenoteiksmē, divdabī un palīgteikuma beigās rakstāms kopā: iwweregbleiwen / iwwregbleiwen (LOD.lu, ar piemēriem)	A3
+17417	k-20	quedar#10	Ha sobrado mucha tarta.	ielikts	iwwreg bliwwen	iwwregbliwwen	atdalāmais darbības vārds nenoteiksmē, divdabī un palīgteikuma beigās rakstāms kopā: iwweregbleiwen / iwwregbleiwen (LOD.lu, ar piemēriem)	A3
+17420	k-20	quedar#12		ielikts	iwwreg bleiwen	iwwregbleiwen	atdalāmais darbības vārds nenoteiksmē, divdabī un palīgteikuma beigās rakstāms kopā: iwweregbleiwen / iwwregbleiwen (LOD.lu, ar piemēriem)	A3
+17585	k-20	presentar#9	conocer	ielikts	kenneléieren	kenne léieren	LOD.lu: kenne léieren, kenne geléiert — šķirti (kennenlernen/to meet); nr 42446 jau tā	A3
+17586	k-20	presentar#9	Encantada de conocerte.	ielikts	kennenzeléieren	kennen ze léieren	LOD.lu: kenne léieren, kenne geléiert — šķirti (kennenlernen/to meet); nr 42446 jau tā	A3
+18326	k-21	el mango#9	el asa	ielikts	Hank	Hänk	Hank (LOD.lu) ir tikai „Hang” (nogāze) variants; osa = Hänk, siev. dz. (LOD.lu: Henkel/handle), tā arī nr 48999	A3
+18327	k-21	el mango#9	El asa de la taza está rota.	ielikts	Den Hank	D’Hänk	Hank (LOD.lu) ir tikai „Hang” (nogāze) variants; osa = Hänk, siev. dz. (LOD.lu: Henkel/handle), tā arī nr 48999	A3
+18672	k-21	la inclinación#11	inclinarse	ielikts	verbeugen	verneigen	„verbeugen” nav nevienā avotā; LOD.lu: sech verneigen (sich verbeugen/to bow)	A3
+18786	k-21	el ensayo#11	la redacción	ielikts	Opsaz	Aufsatz	sacerējums = Aufsatz, dsk. Aufsätz (LOD.lu: essay); Opsaz LOD.lu ir tikai uzliktnis, piederums (accessory, attachment)	A3
+18787	k-21	el ensayo#11	Escribe una redacción sobre tu familia.	ielikts	Opsaz	Aufsatz	sacerējums = Aufsatz, dsk. Aufsätz (LOD.lu: essay); Opsaz LOD.lu ir tikai uzliktnis, piederums (accessory, attachment)	A3
+19166	k-22	entretener#11	retrasar	ielikts	verspéiten	verspéiden	LOD.lu: verspéiden (verspäten/to delay); „verspéiten” LOD.lu nav	A3
+20302	k-23	la manga#9	el cuello	ielikts	Krop	Kolli	Krop = āķis, ķeksis (LOD.lu: Haken); apkakle ir Kolli (LOD.lu: Kragen/collar), tā arī nr 400 un 42466	A3
+20303	k-23	la manga#9	El cuello de la camisa está sucio.	ielikts	Krop	Kolli	Krop = āķis, ķeksis (LOD.lu: Haken); apkakle ir Kolli (LOD.lu: Kragen/collar), tā arī nr 400 un 42466	A3
+20399	k-23	acompañar#10	adjuntar	ielikts	uhänken	unhänken	pirms h priedēklis paliek „un-”: unhänken (LOD.lu: anhängen)	A3
+20451	k-24	la oportunidad#6	Tuve la oportunidad de conocer a su familia.	ielikts	kennenzeléieren	kennen ze léieren	LOD.lu: kenne léieren, kenne geléiert — šķirti (kennenlernen/to meet); nr 42446 jau tā	A3
+21284	k-25	la olla#3		ielikts	Kichererbsen	Kicherierbessen	vācu rakstība; LOD.lu: Kicherierbes, dsk. Kicherierbessen	A3
+21286	k-25	la olla#5	La olla de mi abuela lleva carne y garbanzos.	ielikts	Kichererbsen	Kicherierbessen	vācu rakstība; LOD.lu: Kicherierbes, dsk. Kicherierbessen	A3
+21294	k-25	la olla#11	el cocido	ielikts	Kichererbsen	Kicherierbessen	vācu rakstība; LOD.lu: Kicherierbes, dsk. Kicherierbessen	A3
+21295	k-25	la olla#11	En invierno hacemos cocido.	ielikts	Kichererbsen	Kicherierbessen	vācu rakstība; LOD.lu: Kicherierbes, dsk. Kicherierbessen	A3
+21528	k-25	restar#0	restar	ielikts	Iwwereg bleiwen	Iwweregbleiwen	atdalāmais darbības vārds nenoteiksmē, divdabī un palīgteikuma beigās rakstāms kopā: iwweregbleiwen / iwwregbleiwen (LOD.lu, ar piemēriem)	A3
+21529	k-25	restar#1		ielikts	iwwereg bleiwen	iwweregbleiwen	atdalāmais darbības vārds nenoteiksmē, divdabī un palīgteikuma beigās rakstāms kopā: iwweregbleiwen / iwwregbleiwen (LOD.lu, ar piemēriem)	A3
+21531	k-25	restar#3		ielikts	iwwereg bleiwen	iwweregbleiwen	atdalāmais darbības vārds nenoteiksmē, divdabī un palīgteikuma beigās rakstāms kopā: iwweregbleiwen / iwwregbleiwen (LOD.lu, ar piemēriem)	A3
+21536	k-25	restar#8	Es lo único que resta por hacer.	ielikts	iwwereg bleift	iwweregbleift	atdalāmais darbības vārds nenoteiksmē, divdabī un palīgteikuma beigās rakstāms kopā: iwweregbleiwen / iwwregbleiwen (LOD.lu, ar piemēriem)	A3
+21539	k-25	restar#10	quedar	ielikts	iwwereg bleiwen	iwweregbleiwen	atdalāmais darbības vārds nenoteiksmē, divdabī un palīgteikuma beigās rakstāms kopā: iwweregbleiwen / iwwregbleiwen (LOD.lu, ar piemēriem)	A3
+21543	k-25	restar#12		ielikts	iwwereg bleiwen	iwweregbleiwen	atdalāmais darbības vārds nenoteiksmē, divdabī un palīgteikuma beigās rakstāms kopā: iwweregbleiwen / iwwregbleiwen (LOD.lu, ar piemēriem)	A3
+21545	k-25	restar#14		ielikts	iwwereg bleift	iwweregbleift	atdalāmais darbības vārds nenoteiksmē, divdabī un palīgteikuma beigās rakstāms kopā: iwweregbleiwen / iwwregbleiwen (LOD.lu, ar piemēriem)	A3
+21689	k-25	el roce#9	la pelea	ielikts	Schléierei	Kläpperei	„Schléierei” nav nevienā avotā; LOD.lu: Kläpperei (Schlägerei/brawl), tā arī nr 3888, 23597, 25790	A3
+21690	k-25	el roce#9	Hubo una pelea en el bar.	ielikts	Schléierei	Kläpperei	„Schléierei” nav nevienā avotā; LOD.lu: Kläpperei (Schlägerei/brawl), tā arī nr 3888, 23597, 25790	A3
+21737	k-25	el/la contable#0	el/la contable	ielikts	Zielbar	Wat een ziele kann	NOTEIKUMI.md: „zielbar” nav → „kann een (net) zielen”; LOD.lu arī nav	A3
+21738	k-25	el/la contable#1		ielikts	zielbar	wat een ziele kann	NOTEIKUMI.md: „zielbar” nav → „kann een (net) zielen”; LOD.lu arī nav	A3
+21744	k-25	el/la contable#7	El agua y el aire no son contables.	ielikts	sinn net _zielbar_	kann een net _zielen_	NOTEIKUMI.md: „zielbar” nav → „kann een (net) zielen”; LOD.lu arī nav	A3
+21752	k-25	el/la contable#12		ielikts	zielbar	wat een ziele kann	NOTEIKUMI.md: „zielbar” nav → „kann een (net) zielen”; LOD.lu arī nav	A3
+21755	k-25	el/la contable#15		ielikts	net zielbar	wat een net ziele kann	NOTEIKUMI.md: „zielbar” nav → „kann een (net) zielen”; LOD.lu arī nav	A3
+21957	k-26	la peña#10	la pandilla	ielikts	Bande, Clique	Band, Clique	LOD.lu: vienskaitlī Band, siev. dz., dsk. Banden (Bande/gang)	A3
+21974	k-26	filtrar#9	colar	ielikts	duerchsippen	passéieren	„Seier, duerchseien, duerchsippen” nav nevienā avotā; LOD.lu: Passett, siev. dz. (sietiņš), passéieren (seihen); nr 47773 jau ir Passett	B3
+22886	k-27	la emergencia#9	la urgencia	ielikts	Dréngendes	Drénglechkeet	steidzamība = Drénglechkeet, siev. dz. (LOD.lu: Dringlichkeit/urgency); „Dréngendes” ir lokīta īpašības vārda forma	A3
+23000	k-27	encantador#9	encantado	ielikts	kennenzeléieren	kennen ze léieren	LOD.lu: kenne léieren, kenne geléiert — šķirti (kennenlernen/to meet); nr 42446 jau tā	A3
+23129	k-27	bochornoso#5	El partido terminó con una pelea bochornosa.	ielikts	Schléierei	Kläpperei	„Schléierei” nav nevienā avotā; LOD.lu: Kläpperei (Schlägerei/brawl), tā arī nr 3888, 23597, 25790	A3
+23137	k-27	bochornoso#11	vergonzoso	ielikts	beschimmend	peinlech	„beschimmend” nav nevienā avotā; LOD.lu: peinlech (embarrassing), tā arī kartītē bochornoso	B3
+23143	k-27	suspirar#0	suspirar	ielikts	Sech seenen	Verlaangeren	seenen = svētīt (LOD.lu: segnen/to bless; tā arī nr 50298); ilgoties = verlaangeren no, bez „sech” (LOD.lu: sich sehnen nach)	A3
+23144	k-27	suspirar#1		ielikts	_sech_ no engem oder eppes _seenen_	no engem oder eppes _verlaangeren_	seenen = svētīt (LOD.lu: segnen/to bless; tā arī nr 50298); ilgoties = verlaangeren no, bez „sech” (LOD.lu: sich sehnen nach)	A3
+23148	k-27	suspirar#5	Mi hermano suspira por su vecina.	ielikts	_seent sech_	_verlaangert_	seenen = svētīt (LOD.lu: segnen/to bless; tā arī nr 50298); ilgoties = verlaangeren no, bez „sech” (LOD.lu: sich sehnen nach)	A3
+23150	k-27	suspirar#7	Los aficionados suspiran por una victoria.	ielikts	_seene sech_	_verlaangeren_	seenen = svētīt (LOD.lu: segnen/to bless; tā arī nr 50298); ilgoties = verlaangeren no, bez „sech” (LOD.lu: sich sehnen nach)	A3
+23158	k-27	suspirar#12		ielikts	_sech seenen_	_verlaangeren_	seenen = svētīt (LOD.lu: segnen/to bless; tā arī nr 50298); ilgoties = verlaangeren no, bez „sech” (LOD.lu: sich sehnen nach)	A3
+23517	k-27	el efecto#11	el afecto	ielikts	Zouneegung	Zouneigung	LOD.lu: Zouneigung (Zuneigung)	A3
+23521	k-27	el efecto#14		ielikts	Zouneegung	Zouneigung	LOD.lu: Zouneigung (Zuneigung)	A3
+23722	k-28	desmentir#9	negar	ielikts	verneenen	refuséieren	„verneenen” nav nevienā avotā; LOD.lu: refuséieren (ablehnen/to refuse) = atteikt	A3
+23723	k-28	desmentir#9	Negó con la cabeza.	ielikts	verneenend	verneinend	LOD.lu: verneinen; „verneenen” nav nevienā avotā	A3
+23732	k-28	espinoso#0	espinoso	ielikts	Stachelech	Pickeg	„stachelech” nav nevienā avotā (un nr 23748 lieto „stachelege”); LOD.lu: pickeg (dornig/thorny)	B3
+23733	k-28	espinoso#1		ielikts	stachelech	pickeg	„stachelech” nav nevienā avotā (un nr 23748 lieto „stachelege”); LOD.lu: pickeg (dornig/thorny)	B3
+23736	k-28	espinoso#4	El cactus es una planta espinosa.	ielikts	stachelech	pickeg	„stachelech” nav nevienā avotā (un nr 23748 lieto „stachelege”); LOD.lu: pickeg (dornig/thorny)	B3
+23738	k-28	espinoso#6	El camino está lleno de arbustos espinosos.	ielikts	stachelechem	pickegem	„stachelech” nav nevienā avotā (un nr 23748 lieto „stachelege”); LOD.lu: pickeg (dornig/thorny)	B3
+23740	k-28	espinoso#8	Las ramas espinosas me rompieron la camisa.	ielikts	stachelech	pickeg	„stachelech” nav nevienā avotā (un nr 23748 lieto „stachelege”); LOD.lu: pickeg (dornig/thorny)	B3
+23747	k-28	espinoso#12		ielikts	stachelech	pickeg	„stachelech” nav nevienā avotā (un nr 23748 lieto „stachelege”); LOD.lu: pickeg (dornig/thorny)	B3
+23748	k-28	espinoso#13		ielikts	stachelege	pickege	„stachelech” nav nevienā avotā; LOD.lu: pickeg (dornig/thorny)	B3
+23798	k-28	colar#9	el colador	ielikts	de Seier	d’Passett	„Seier, duerchseien, duerchsippen” nav nevienā avotā; LOD.lu: Passett, siev. dz. (sietiņš), passéieren (seihen); nr 47773 jau ir Passett	B3
+23799	k-28	colar#9	¿Dónde está el colador?	ielikts	ass de Seier	ass d’Passett	„Seier, duerchseien, duerchsippen” nav nevienā avotā; LOD.lu: Passett, siev. dz. (sietiņš), passéieren (seihen); nr 47773 jau ir Passett	B3
+24206	k-28	el encanto#15		ielikts	kennenzeléieren	kennen ze léieren	LOD.lu: kenne léieren, kenne geléiert — šķirti (kennenlernen/to meet); nr 42446 jau tā	A3
+24893	k-29	enterarse#2		ielikts	Verneenung	Negatioun	„Verneenung” nav nevienā avotā; LOD.lu: Negatioun (Verneinung), tā arī nr 664, 21108, 39189 un citur	A3
+24946	k-29	apenas#14		ielikts	Verneenung	Negatioun	„Verneenung” nav nevienā avotā; LOD.lu: Negatioun (Verneinung), tā arī nr 664, 21108, 39189 un citur	A3
+25139	k-30	sino#1		ielikts	Verneenung	Negatioun	„Verneenung” nav nevienā avotā; LOD.lu: Negatioun (Verneinung), tā arī nr 664, 21108, 39189 un citur	A3
+25155	k-30	sino#14		ielikts	Verneenung	Negatioun	„Verneenung” nav nevienā avotā; LOD.lu: Negatioun (Verneinung), tā arī nr 664, 21108, 39189 un citur	A3
+25301	k-30	la perspectiva#10	la vista	ielikts	d’Gesiicht (d’Gesinn)	d’Vue (d’Gesinn)	redze = Vue (LOD.lu: Sehvermögen, „meng Vue hëlt of”); Gesiicht LOD.lu tikai seja	B3
+25607	k-30	tropezar#11	quedar con	ielikts	sech verofreeden	ofmaachen, sech ze treffen	„verofreeden” nav nevienā avotā; LOD.lu: ofmaachen (abmachen/to arrange), tā arī nr 17397, 17405	A3
+25608	k-30	tropezar#11	He quedado con Luis a las seis.	ielikts	Ech hu mech mam Luis fir sechs Auer verofreet	Ech hu mam Luis ofgemaach, eis um sechs Auer ze treffen	„verofreeden” nav nevienā avotā; LOD.lu: ofmaachen (abmachen/to arrange), tā arī nr 17397, 17405	A3
+25738	k-30	vacilar#10	bromear	ielikts	geckegen	gecksen	geckegen ir īpašības vārda geckeg (traks) forma; jokot = gecksen (LOD.lu), arī teikumā nr 25739 „gegeckst”	A3
+25746	k-30	borracho#0	borracho	ielikts	Säifer	Sëffer	dzērājs = Sëffer (LOD.lu: Säufer/drunkard); „Säifer” nav nevienā avotā	A3
+25748	k-30	borracho#2		ielikts	Säifer	Sëffer	dzērājs = Sëffer (LOD.lu: Säufer/drunkard); „Säifer” nav nevienā avotā	A3
+25751	k-30	borracho#5	Su tío era un borracho.	ielikts	Säifer	Sëffer	dzērājs = Sëffer (LOD.lu: Säufer/drunkard); „Säifer” nav nevienā avotā	A3
+25753	k-30	borracho#7	En la puerta del bar duerme un borracho.	ielikts	Säifer	Sëffer	dzērājs = Sëffer (LOD.lu: Säufer/drunkard); „Säifer” nav nevienā avotā	A3
+25761	k-30	borracho#12		ielikts	Säifer	Sëffer	dzērājs = Sëffer (LOD.lu: Säufer/drunkard); „Säifer” nav nevienā avotā	A3
+25879	paraugs	el banco#0	el banco	ielikts	Fëschschwarm	Fëschschwaarm	zivju (kukaiņu) bars = Schwaarm, vīr. dz. (LOD.lu: swarm, shoal); Schwarm LOD.lu = sirdsāķis (heart-throb)	A3
+25881	paraugs	el banco#2		ielikts	Fëschschwarm	Fëschschwaarm	zivju (kukaiņu) bars = Schwaarm, vīr. dz. (LOD.lu: swarm, shoal); Schwarm LOD.lu = sirdsāķis (heart-throb)	A3
+25887	paraugs	el banco#8	Los buzos vieron un banco de peces.	ielikts	Fëschschwarm	Fëschschwaarm	zivju (kukaiņu) bars = Schwaarm, vīr. dz. (LOD.lu: swarm, shoal); Schwarm LOD.lu = sirdsāķis (heart-throb)	A3
+25895	paraugs	el banco#13		ielikts	Fëschschwarm	Fëschschwaarm	zivju (kukaiņu) bars = Schwaarm, vīr. dz. (LOD.lu: swarm, shoal); Schwarm LOD.lu = sirdsāķis (heart-throb)	A3
+25930	paraugs	la tienda#11	el centro comercial	ielikts	Akafszentrum	Akafszenter	LOD.lu normas vārds ir Akafszenter (vīr. dz.); „Akafszentrum” LOD.lu nav	B3
+25931	paraugs	la tienda#11	Quedamos en el centro comercial.	ielikts	Akafszentrum	Akafszenter	LOD.lu normas vārds ir Akafszenter (vīr. dz.); „Akafszentrum” LOD.lu nav	B3
+28807	mx	/kartites/175/sectionAccents/examples/4/lv/purple/0	la redacción	ielikts	Opsätz	Aufsätz	sacerējums = Aufsatz, dsk. Aufsätz (LOD.lu: essay); Opsaz LOD.lu ir tikai uzliktnis, piederums (accessory, attachment)	A3
+30684	mx	/kartites/284/comparison/2/example	la pelea	ielikts	Schléierei	Kläpperei	„Schléierei” nav nevienā avotā; LOD.lu: Kläpperei (Schlägerei/brawl), tā arī nr 3888, 23597, 25790	A3
+30690	mx	/kartites/284/sectionAccents/comparison/2/meaning/purple/0	el escándalo	ielikts	Schléierei	Kläpperei	„Schléierei” nav nevienā avotā; LOD.lu: Kläpperei (Schlägerei/brawl), tā arī nr 3888, 23597, 25790	A3
+33762	mx	/kartites/481/explanation/0	la comida	ielikts	Molzäit	Molzecht	LOD.lu: Molzecht, dsk. Molzechten (Mahlzeit/meal); „Molzäit” LOD.lu nav; nr 42440 jau ir Molzecht	A3
+33769	mx	/kartites/481/sectionAccents/explanation/0/purple/1	la comida	ielikts	Molzäit	Molzecht	LOD.lu: Molzecht, dsk. Molzechten (Mahlzeit/meal); „Molzäit” LOD.lu nav; nr 42440 jau ir Molzecht	A3
+33772	mx	/kartites/481/sectionAccents/explanation/1/purple/1	la comida	ielikts	Molzäit	Molzecht	LOD.lu: Molzecht, dsk. Molzechten (Mahlzeit/meal); „Molzäit” LOD.lu nav; nr 42440 jau ir Molzecht	A3
+33776	mx	/kartites/481/sectionAccents/examples/1/lv/purple/0	la comida	ielikts	Molzäit	Molzecht	LOD.lu: Molzecht, dsk. Molzechten (Mahlzeit/meal); „Molzäit” LOD.lu nav; nr 42440 jau ir Molzecht	A3
+33779	mx	/kartites/481/sectionAccents/examples/4/lv/purple/0	la comida	ielikts	Molzäit	Molzecht	LOD.lu: Molzecht, dsk. Molzechten (Mahlzeit/meal); „Molzäit” LOD.lu nav; nr 42440 jau ir Molzecht	A3
+33783	mx	/kartites/481/sectionAccents/important/0/purple/0	la comida	ielikts	Molzäit	Molzecht	LOD.lu: Molzecht, dsk. Molzechten (Mahlzeit/meal); „Molzäit” LOD.lu nav; nr 42440 jau ir Molzecht	A3
+34020	mx	/kartites/500/tip/0	comer	ielikts	Molzäit	Molzecht	LOD.lu: Molzecht, dsk. Molzechten (Mahlzeit/meal); „Molzäit” LOD.lu nav; nr 42440 jau ir Molzecht	A3
+34533	mx	/kartites/534/sectionAccents/comparison/0/meaning/purple/1	reconocer	ielikts	kenneléieren	kenne léieren	LOD.lu: kenne léieren, kenne geléiert — šķirti (kennenlernen/to meet); nr 42446 jau tā	A3
+34558	mx	/kartites/536/comparison/1/example	sobrar	ielikts	iwwereg bliwwen	iwweregbliwwen	atdalāmais darbības vārds nenoteiksmē, divdabī un palīgteikuma beigās rakstāms kopā: iwweregbleiwen / iwwregbleiwen (LOD.lu, ar piemēriem)	A3
+34685	mx	/kartites/545/sectionAccents/explanation/1/purple/0	el clavo	ielikts	Neelchen	Neelcheskapp	krustnagliņa ir Neelcheskapp, vīr. dz. (LOD.lu: Gewürznelke/clove); Neelchen LOD.lu zina tikai izteicienā par nosalušiem pirkstiem; pašu nr 46965 jau ir Neelcheskapp	A3
+34689	mx	/kartites/545/sectionAccents/tip/0/purple/1	el clavo	ielikts	Neelchen	Neelcheskapp	krustnagliņa ir Neelcheskapp, vīr. dz. (LOD.lu: Gewürznelke/clove); Neelchen LOD.lu zina tikai izteicienā par nosalušiem pirkstiem; pašu nr 46965 jau ir Neelcheskapp	A3
+34851	mx	/kartites/556/translation	quedar	ielikts	Iwwreg bleiwen	Iwwregbleiwen	atdalāmais darbības vārds nenoteiksmē, divdabī un palīgteikuma beigās rakstāms kopā: iwweregbleiwen / iwwregbleiwen (LOD.lu, ar piemēriem)	A3
+34855	mx	/kartites/556/comparison/1/example	sobrar	ielikts	iwwreg bliwwen	iwwregbliwwen	atdalāmais darbības vārds nenoteiksmē, divdabī un palīgteikuma beigās rakstāms kopā: iwweregbleiwen / iwwregbleiwen (LOD.lu, ar piemēriem)	A3
+34857	mx	/kartites/556/tip/0	quedar	ielikts	iwwreg bleiwen	iwwregbleiwen	atdalāmais darbības vārds nenoteiksmē, divdabī un palīgteikuma beigās rakstāms kopā: iwweregbleiwen / iwwregbleiwen (LOD.lu, ar piemēriem)	A3
+34983	mx	/kartites/564/comparison/0/example	conocer	ielikts	kennenzeléieren	kennen ze léieren	LOD.lu: kenne léieren, kenne geléiert — šķirti (kennenlernen/to meet); nr 42446 jau tā	A3
+34994	mx	/kartites/564/sectionAccents/comparison/0/meaning/purple/1	presentar	ielikts	kenneléieren	kenne léieren	LOD.lu: kenne léieren, kenne geléiert — šķirti (kennenlernen/to meet); nr 42446 jau tā	A3
+35322	mx	/kartites/585/comparison/0/example	el asa	ielikts	Den Hank	D’Hänk	Hank (LOD.lu) ir tikai „Hang” (nogāze) variants; osa = Hänk, siev. dz. (LOD.lu: Henkel/handle), tā arī nr 48999	A3
+35336	mx	/kartites/585/sectionAccents/comparison/0/meaning/purple/0	el mango	ielikts	Hank	Hänk	Hank (LOD.lu) ir tikai „Hang” (nogāze) variants; osa = Hänk, siev. dz. (LOD.lu: Henkel/handle), tā arī nr 48999	A3
+35509	mx	/kartites/596/sectionAccents/comparison/2/meaning/purple/1	la inclinación	ielikts	verbeugen	verneigen	„verbeugen” nav nevienā avotā; LOD.lu: sech verneigen (sich verbeugen/to bow)	A3
+36279	mx	/kartites/646/comparison/0/example	el cuello	ielikts	Krop	Kolli	Krop = āķis, ķeksis (LOD.lu: Haken); apkakle ir Kolli (LOD.lu: Kragen/collar), tā arī nr 400 un 42466	A3
+36290	mx	/kartites/646/sectionAccents/comparison/0/meaning/purple/0	la manga	ielikts	Krop	Kolli	Krop = āķis, ķeksis (LOD.lu: Haken); apkakle ir Kolli (LOD.lu: Kragen/collar), tā arī nr 400 un 42466	A3
+36954	mx	/kartites/688/sectionAccents/examples/4/lv/purple/0	restar	ielikts	iwwereg bleift	iwweregbleift	atdalāmais darbības vārds nenoteiksmē, divdabī un palīgteikuma beigās rakstāms kopā: iwweregbleiwen / iwwregbleiwen (LOD.lu, ar piemēriem)	A3
+36989	mx	/kartites/691/translation	el/la contable	ielikts	Zielbar	Wat een ziele kann	NOTEIKUMI.md: „zielbar” nav → „kann een (net) zielen”; LOD.lu arī nav	A3
+36990	mx	/kartites/691/explanation/0	el/la contable	ielikts	zielbar	wat een ziele kann	NOTEIKUMI.md: „zielbar” nav → „kann een (net) zielen”; LOD.lu arī nav	A3
+36998	mx	/kartites/691/tip/0	el/la contable	ielikts	zielbar	wat een ziele kann	NOTEIKUMI.md: „zielbar” nav → „kann een (net) zielen”; LOD.lu arī nav	A3
+37002	mx	/kartites/691/sectionAccents/explanation/0/purple/1	el/la contable	ielikts	zielbar	wat een ziele kann	NOTEIKUMI.md: „zielbar” nav → „kann een (net) zielen”; LOD.lu arī nav	A3
+37005	mx	/kartites/691/sectionAccents/examples/3/lv/purple/0	el/la contable	ielikts	zielbar	wat een ziele kann	NOTEIKUMI.md: „zielbar” nav → „kann een (net) zielen”; LOD.lu arī nav	A3
+37009	mx	/kartites/691/sectionAccents/tip/0/purple/1	el/la contable	ielikts	zielbar	wat een ziele kann	NOTEIKUMI.md: „zielbar” nav → „kann een (net) zielen”; LOD.lu arī nav	A3
+37502	mx	/kartites/724/sectionAccents/comparison/0/meaning/purple/0	la emergencia	ielikts	Dréngendes	Drénglechkeet	steidzamība = Drénglechkeet, siev. dz. (LOD.lu: Dringlichkeit/urgency); „Dréngendes” ir lokīta īpašības vārda forma	A3
+37548	mx	/kartites/727/sectionAccents/comparison/0/meaning/purple/1	encantador	ielikts	kennenzeléieren	kennen ze léieren	LOD.lu: kenne léieren, kenne geléiert — šķirti (kennenlernen/to meet); nr 42446 jau tā	A3
+37633	mx	/kartites/732/sectionAccents/comparison/2/meaning/purple/0	bochornoso	ielikts	beschimmend	peinlech	„beschimmend” nav nevienā avotā; LOD.lu: peinlech (embarrassing), tā arī kartītē bochornoso	B3
+37641	mx	/kartites/733/sectionAccents/explanation/0/purple/1	suspirar	ielikts	sech	verlaangeren	seenen = svētīt (LOD.lu: segnen/to bless; tā arī nr 50298); ilgoties = verlaangeren no, bez „sech” (LOD.lu: sich sehnen nach) (izcēlums skaidrojumā)	A3
+37644	mx	/kartites/733/sectionAccents/examples/1/lv/purple/0	suspirar	ielikts	seent sech	verlaangert	seenen = svētīt (LOD.lu: segnen/to bless; tā arī nr 50298); ilgoties = verlaangeren no, bez „sech” (LOD.lu: sich sehnen nach)	A3
+37646	mx	/kartites/733/sectionAccents/examples/3/lv/purple/0	suspirar	ielikts	seene sech	verlaangeren	seenen = svētīt (LOD.lu: segnen/to bless; tā arī nr 50298); ilgoties = verlaangeren no, bez „sech” (LOD.lu: sich sehnen nach)	A3
+37648	mx	/kartites/733/sectionAccents/tip/0/purple/0	suspirar	ielikts	sech seenen	verlaangeren	seenen = svētīt (LOD.lu: segnen/to bless; tā arī nr 50298); ilgoties = verlaangeren no, bez „sech” (LOD.lu: sich sehnen nach)	A3
+37872	mx	/kartites/748/comparison/0/example	negar	ielikts	verneenend	verneinend	LOD.lu: verneinen; „verneenen” nav nevienā avotā	A3
+37884	mx	/kartites/748/sectionAccents/comparison/0/meaning/purple/1	desmentir	ielikts	verneenen	refuséieren	„verneenen” nav nevienā avotā; LOD.lu: refuséieren (ablehnen/to refuse) = atteikt	A3
+37922	mx	/kartites/751/comparison/0/example	el colador	ielikts	ass de Seier	ass d’Passett	„Seier, duerchseien, duerchsippen” nav nevienā avotā; LOD.lu: Passett, siev. dz. (sietiņš), passéieren (seihen); nr 47773 jau ir Passett	B3
+37925	mx	/kartites/751/tip/1	colar	ielikts	duerch de Seier	duerch d’Passett	„Seier, duerchseien, duerchsippen” nav nevienā avotā; LOD.lu: Passett, siev. dz. (sietiņš), passéieren (seihen); nr 47773 jau ir Passett	B3
+38416	mx	/kartites/784/explanation/1	enterarse	ielikts	Verneenung	Negatioun	„Verneenung” nav nevienā avotā; LOD.lu: Negatioun (Verneinung), tā arī nr 664, 21108, 39189 un citur	A3
+38421	mx	/kartites/784/tip/0	enterarse	ielikts	Verneenung	Negatioun	„Verneenung” nav nevienā avotā; LOD.lu: Negatioun (Verneinung), tā arī nr 664, 21108, 39189 un citur	A3
+38793	mx	/kartites/808/comparison/2/example	quedar de verse con	ielikts	Ech hu mech mam Luis fir sechs Auer verofreet	Ech hu mam Luis ofgemaach, eis um sechs Auer ze treffen	„verofreeden” nav nevienā avotā; LOD.lu: ofmaachen (abmachen/to arrange), tā arī nr 17397, 17405	A3
+38847	mx	/kartites/812/sectionAccents/comparison/1/meaning/purple/0	vacilar	ielikts	geckegen	gecksen	geckegen ir īpašības vārda geckeg (traks) forma; jokot = gecksen (LOD.lu), arī teikumā nr 25739 „gegeckst”	A3
+38855	mx	/kartites/813/sectionAccents/explanation/1/purple/0	borracho	ielikts	Säifer	Sëffer	dzērājs = Sëffer (LOD.lu: Säufer/drunkard); „Säifer” nav nevienā avotā	A3
+38856	mx	/kartites/813/sectionAccents/examples/1/lv/purple/0	borracho	ielikts	Säifer	Sëffer	dzērājs = Sëffer (LOD.lu: Säufer/drunkard); „Säifer” nav nevienā avotā	A3
+38857	mx	/kartites/813/sectionAccents/examples/3/lv/purple/0	borracho	ielikts	Säifer	Sëffer	dzērājs = Sëffer (LOD.lu: Säufer/drunkard); „Säifer” nav nevienā avotā	A3
+38858	mx	/kartites/813/sectionAccents/tip/0/purple/1	borracho	ielikts	Säifer	Sëffer	dzērājs = Sëffer (LOD.lu: Säufer/drunkard); „Säifer” nav nevienā avotā	A3
+39062	mx	/kartites/827/comparison/0/example	la redacción	ielikts	Opsaz	Aufsatz	sacerējums = Aufsatz, dsk. Aufsätz (LOD.lu: essay); Opsaz LOD.lu ir tikai uzliktnis, piederums (accessory, attachment)	A3
+39065	mx	/kartites/827/important/0	la composición	ielikts	Opsaz	Aufsatz	sacerējums = Aufsatz, dsk. Aufsätz (LOD.lu: essay); Opsaz LOD.lu ir tikai uzliktnis, piederums (accessory, attachment)	A3
+42371	vardi	a1:285	alto	ielikts	héich • grouss	héich • stopp!	latviski ir „augsts • stop!”, bet otrā nozīme tulkota „grouss”; kartītē nr 15049 „Stopp!”	A3
+44863	vardi	b2:1239	el lector • el editor	ielikts	Lekter	Lekter • Redakter	latviski divas nozīmes (lektors • redaktors); redaktors = Redakter (LOD.lu)	B3
+46459	vardi	b1:184	la redacción	ielikts	Opsaz	Aufsatz	sacerējums = Aufsatz, dsk. Aufsätz (LOD.lu: essay); Opsaz LOD.lu ir tikai uzliktnis, piederums (accessory, attachment)	A3
+47290	vardi	b2:1813	desasosegado	ielikts	ongemittlech • onwuel	onroueg • onwuel	nemierīgs = onroueg (LOD.lu: unruhig); ongemittlech = neomulīgs	B3
+47862	vardi	b1:2763	la papeleta electoral	ielikts	Wahlziedel	Walziedel	LOD.lu: Walziedel (Wahlzettel); vēlēšanas = Wal	A3
+48434	vardi	b2:1326	malograrse	ielikts	mëssglécken	feelschloen	„mëssglécken” nav nevienā avotā; LOD.lu: feelschloen (fehlschlagen/to fail)	A3
+49142	vardi	b2:446	el caramelo ácido	ielikts	sauer Bonbon	sauere Bonbon	Bonbon ir vīr. dz. (LOD.lu); vīr. dz. forma saueren, pirms b bez -n	A3
+49579	vardi	b2:1126	el tumor cerebral	ielikts	Gehirtumor	Gehiertumor	LOD.lu: Gehiertumor	A3
+49580	vardi	b2:1127	la célula cerebral	ielikts	Gehirzell	Gehierzell	LOD.lu: Gehier (smadzenes), Gehiertumor	A3
+49715	vardi	b2:1312	el ácaro	ielikts	Mëlb	Milb	„Mëlb” nav nevienā avotā; LOD.lu saliktenī Milbenallergie (dust mite) celms ir Milb-	A3
+49716	vardi	b2:1313	el ácaro del polvo	ielikts	Hausstëbsmëlb	Hausstëbsmilb	„Mëlb” nav nevienā avotā; LOD.lu saliktenī Milbenallergie (dust mite) celms ir Milb-	A3
+49930	vardi	b2:1610	el enjambre	ielikts	Schwarm	Schwaarm	zivju (kukaiņu) bars = Schwaarm, vīr. dz. (LOD.lu: swarm, shoal); Schwarm LOD.lu = sirdsāķis (heart-throb)	A3

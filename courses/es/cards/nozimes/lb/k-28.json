@@ -734,8 +734,8 @@
    },
    {
     "word": "recuperar",
-    "meaning": "zréckkréien",
-    "example": "He recuperado mi maleta. – Ech hu meng Wallis zréckkritt."
+    "meaning": "zeréckkréien",
+    "example": "He recuperado mi maleta. – Ech hu meng Wallis zeréckkritt."
    },
    {
     "word": "el rescate",
@@ -863,7 +863,7 @@
      },
      "meaning": {
       "purple": [
-       "zréckkréien"
+       "zeréckkréien"
       ]
      }
     },
@@ -1639,8 +1639,8 @@
   "comparison": [
    {
     "word": "negar",
-    "meaning": "ofstreiden; verneenen",
-    "example": "Negó con la cabeza. – Hien huet verneenend de Kapp gerëselt."
+    "meaning": "ofstreiden; refuséieren",
+    "example": "Negó con la cabeza. – Hien huet verneinend de Kapp gerëselt."
    },
    {
     "word": "mentir",
@@ -1763,7 +1763,7 @@
      "meaning": {
       "purple": [
        "ofstreiden",
-       "verneenen"
+       "refuséieren"
       ]
      }
     },
@@ -1830,7 +1830,7 @@
   "level": "B2",
   "es": "espinoso",
   "type": "POLY",
-  "translation": "Stachelech • Heikel",
+  "translation": "Pickeg • Heikel",
   "forms": [
    "espinoso",
    "espinosa",
@@ -1838,14 +1838,14 @@
    "espinosas"
   ],
   "explanation": [
-   "Haaptiddi: espinoso heescht bei enger Planz stachelech, bei enger Fro oder engem Thema — heikel, schwéier an onangeneem.",
-   "D’Wuert kënnt vun la espina — Stachel an och Fëschgrät.",
+   "Haaptiddi: espinoso heescht bei enger Planz pickeg, bei enger Fro oder engem Thema — heikel, schwéier an onangeneem.",
+   "D’Wuert kënnt vun la espina — Stachel an och Sprenz.",
    "Heikel ass meeschtens asunto, tema oder cuestión: un tema espinoso."
   ],
   "examples": [
    {
     "es": "El cactus es una planta espinosa.",
-    "lv": "De Kaktus ass eng stachelech Planz."
+    "lv": "De Kaktus ass eng pickeg Planz."
    },
    {
     "es": "El dinero es un tema espinoso en mi familia.",
@@ -1853,7 +1853,7 @@
    },
    {
     "es": "El camino está lleno de arbustos espinosos.",
-    "lv": "De Wee ass voller stachelechem Gestrëpp."
+    "lv": "De Wee ass voller pickegem Gestrëpp."
    },
    {
     "es": "El periodista hizo una pregunta espinosa.",
@@ -1861,7 +1861,7 @@
    },
    {
     "es": "Las ramas espinosas me rompieron la camisa.",
-    "lv": "Déi stachelech Äscht hu mir d’Hiem zerrass."
+    "lv": "Déi pickeg Äscht hu mir d’Hiem zerrass."
    }
   ],
   "comparison": [
@@ -1882,11 +1882,11 @@
    }
   ],
   "tip": [
-   "Eng Planz — stachelech, e Gespréichsthema — heikel.",
-   "Stell dir vir: E stachelege Strauch an eng heikel Fro paakt een am léifsten net un."
+   "Eng Planz — pickeg, e Gespréichsthema — heikel.",
+   "Stell dir vir: E pickege Strauch an eng heikel Fro paakt een am léifsten net un."
   ],
   "important": [
-   "De Stachel vun enger Rous an d’Fëschgrät sinn op Spuenesch dat selwecht Wuert: la espina.",
+   "De Stachel vun enger Rous an d’Sprenz sinn op Spuenesch dat selwecht Wuert: la espina.",
    "Verwiessel et net mat las espinacas — dat ass de Spinat."
   ],
   "sectionAccents": {
@@ -1896,7 +1896,7 @@
       "espinoso"
      ],
      "purple": [
-      "stachelech",
+      "pickeg",
       "heikel"
      ]
     },
@@ -1926,7 +1926,7 @@
      },
      "lv": {
       "purple": [
-       "stachelech"
+       "pickeg"
       ]
      }
     },
@@ -1950,7 +1950,7 @@
      },
      "lv": {
       "purple": [
-       "stachelechem"
+       "pickegem"
       ]
      }
     },
@@ -1974,7 +1974,7 @@
      },
      "lv": {
       "purple": [
-       "stachelech"
+       "pickeg"
       ]
      }
     }
@@ -2020,13 +2020,13 @@
    "tip": [
     {
      "purple": [
-      "stachelech",
+      "pickeg",
       "heikel"
      ]
     },
     {
      "purple": [
-      "stachelege",
+      "pickege",
       "heikel"
      ]
     }
@@ -2271,7 +2271,7 @@
   "level": "B2",
   "es": "calar",
   "type": "POLY",
-  "translation": "Duerchnaass maachen • Duerchschauen • Sech festsetzen • Ofstierwen",
+  "translation": "Duerchnaass maachen • Duerchkucken • Sech festsetzen • Ofstierwen",
   "forms": [
    "calar",
    "caló",
@@ -2279,8 +2279,8 @@
    "calé"
   ],
   "explanation": [
-   "Haaptiddi: calar heescht duerch eppes duerchkommen: De Ree mécht d’Kleeder duerchnaass, du duerchschaus e Mënsch, eng Iddi setzt sech an de Käpp fest.",
-   "An der Ëmgangssprooch heescht calar a alguien een duerchschauen, verstoen, wéi een a Wierklechkeet ass.",
+   "Haaptiddi: calar heescht duerch eppes duerchkommen: De Ree mécht d’Kleeder duerchnaass, du duerchkucks e Mënsch, eng Iddi setzt sech an de Käpp fest.",
+   "An der Ëmgangssprooch heescht calar a alguien een duerchkucken, verstoen, wéi een a Wierklechkeet ass.",
    "Beim Motor seet een calarse: se me ha calado el coche — den Auto ass mir ofgestuerwen."
   ],
   "examples": [
@@ -2290,7 +2290,7 @@
    },
    {
     "es": "Te he calado: quieres dinero.",
-    "lv": "Ech hunn dech duerchschaut: Du wëlls Suen."
+    "lv": "Ech hunn dech duerchkuckt: Du wëlls Suen."
    },
    {
     "es": "Su mensaje caló en los jóvenes.",
@@ -2302,7 +2302,7 @@
    },
    {
     "es": "Lo calé el primer día: es un mentiroso.",
-    "lv": "Ech hunn hien den éischten Dag duerchschaut: Hien ass e Ligener."
+    "lv": "Ech hunn hien den éischten Dag duerchkuckt: Hien ass e Ligener."
    }
   ],
   "comparison": [
@@ -2323,7 +2323,7 @@
    }
   ],
   "tip": [
-   "De Reen — duerchnaass maachen, e Mënsch — duerchschauen, eng Iddi — sech festsetzen, den Auto mat se — ofstierwen.",
+   "De Reen — duerchnaass maachen, e Mënsch — duerchkucken, eng Iddi — sech festsetzen, den Auto mat se — ofstierwen.",
    "Den Ausdrock calado hasta los huesos heescht „naass bis op d’Haut“."
   ],
   "important": [
@@ -2339,7 +2339,7 @@
      "purple": [
       "mécht",
       "duerchnaass",
-      "duerchschaus",
+      "duerchkucks",
       "setzt sech",
       "fest"
      ]
@@ -2349,7 +2349,7 @@
       "calar a alguien"
      ],
      "purple": [
-      "duerchschauen"
+      "duerchkucken"
      ]
     },
     {
@@ -2383,7 +2383,7 @@
      },
      "lv": {
       "purple": [
-       "duerchschaut"
+       "duerchkuckt"
       ]
      }
     },
@@ -2420,7 +2420,7 @@
      },
      "lv": {
       "purple": [
-       "duerchschaut"
+       "duerchkuckt"
       ]
      }
     }
@@ -2471,7 +2471,7 @@
      ],
      "purple": [
       "duerchnaass maachen",
-      "duerchschauen",
+      "duerchkucken",
       "sech festsetzen",
       "ofstierwen"
      ]
@@ -2507,7 +2507,7 @@
   "level": "B2",
   "es": "colar",
   "type": "POLY",
-  "translation": "Duerchseien • Undréinen • Sech eraschläichen",
+  "translation": "Siften • Undréinen • Sech eraschläichen",
   "forms": [
    "colar",
    "cuela",
@@ -2515,14 +2515,14 @@
    "coló"
   ],
   "explanation": [
-   "Haaptiddi: colar heescht eng Flëssegkeet duerch e Seier duerchseien, an der Ëmgangssprooch — engem eppes Falsches oder Schlechtes undréinen.",
+   "Haaptiddi: colar heescht eng Flëssegkeet duerch e Seier siften, an der Ëmgangssprooch — engem eppes Falsches oder Schlechtes undréinen.",
    "Mat se heescht et sech ouni Billjee eraschläichen oder sech virdrängen: colarse en el metro, colarse en la cola.",
    "Am Präsens gëtt aus o en ue: cuelo, cuelas, cuela, awer colamos."
   ],
   "examples": [
    {
     "es": "Cuela el té antes de servirlo.",
-    "lv": "Sei den Téi duerch, ier s du en zerwéiers!"
+    "lv": "Sift den Téi, ier s du en zerwéiers!"
    },
    {
     "es": "Me colaron un billete falso.",
@@ -2534,7 +2534,7 @@
    },
    {
     "es": "Hay que colar el caldo.",
-    "lv": "Et muss een de Bouillon duerchseien."
+    "lv": "Et muss een de Bouillon siften."
    },
    {
     "es": "¡Eh, no te cueles! Estamos en la cola.",
@@ -2544,8 +2544,8 @@
   "comparison": [
    {
     "word": "el colador",
-    "meaning": "de Seier",
-    "example": "¿Dónde está el colador? – Wou ass de Seier?"
+    "meaning": "d’Passett",
+    "example": "¿Dónde está el colador? – Wou ass d’Passett?"
    },
    {
     "word": "engañar",
@@ -2559,7 +2559,7 @@
    }
   ],
   "tip": [
-   "An der Kichen ass et duerchseien, mat eppes Falschem — undréinen, mat se — sech eraschläichen.",
+   "An der Kichen ass et siften, mat eppes Falschem — undréinen, mat se — sech eraschläichen.",
    "An der Ëmgangssprooch heescht eso no cuela „dat gleeft keen“."
   ],
   "important": [
@@ -2573,7 +2573,7 @@
       "colar"
      ],
      "purple": [
-      "duerchseien",
+      "siften",
       "undréinen"
      ]
     },
@@ -2608,8 +2608,7 @@
      },
      "lv": {
       "purple": [
-       "Sei",
-       "duerch"
+       "Sift"
       ]
      }
     },
@@ -2646,7 +2645,7 @@
      },
      "lv": {
       "purple": [
-       "duerchseien"
+       "siften"
       ]
      }
     },
@@ -2673,7 +2672,7 @@
      },
      "meaning": {
       "purple": [
-       "de Seier"
+       "d’Passett"
       ]
      }
     },
@@ -2708,7 +2707,7 @@
       "se"
      ],
      "purple": [
-      "duerchseien",
+      "siften",
       "undréinen",
       "sech eraschläichen"
      ]
@@ -3224,7 +3223,7 @@
    {
     "word": "moreno",
     "meaning": "brong; donkelhoreg",
-    "example": "Has vuelto muy moreno de la playa. – Du bass ganz brong vun der Plage zréckkomm."
+    "example": "Has vuelto muy moreno de la playa. – Du bass ganz brong vun der Plage zeréckkomm."
    },
    {
     "word": "el cuero",
@@ -3669,7 +3668,7 @@
    },
    {
     "es": "El juzgado secuestró todos los ejemplares del libro.",
-    "lv": "D’Geriicht huet all d’Exemplaire vum Buch beschlagnaamt."
+    "lv": "D’Geriicht huet all d’Exemplairë vum Buch beschlagnaamt."
    },
    {
     "es": "El periodista estuvo secuestrado tres meses.",
@@ -4745,20 +4744,20 @@
   "level": "B2",
   "es": "el vástago",
   "type": "POLY",
-  "translation": "Trieb • Nokommen",
+  "translation": "Schoss • Nokommen",
   "forms": [
    "vástago",
    "vástagos"
   ],
   "explanation": [
-   "Haaptiddi: vástago ass en neien Trieb vun enger Planz, an am iwwerdroene Sënn — en Nokommen vun engem Mënsch, e Jong oder eng Duechter.",
+   "Haaptiddi: vástago ass en neie Schoss vun enger Planz, an am iwwerdroene Sënn — en Nokommen vun engem Mënsch, e Jong oder eng Duechter.",
    "Bei enger Planz wiisst en aus der Wuerzel oder dem Stamm: un vástago del olivo.",
    "Bei Mënsche steet et a Bicher an Zeitungen, dacks fir berüümt Familljen."
   ],
   "examples": [
    {
     "es": "Al rosal le ha salido un vástago.",
-    "lv": "De Rousestack huet en neien Trieb kritt."
+    "lv": "De Rousestack huet en neie Schoss kritt."
    },
    {
     "es": "El rey tuvo tres vástagos.",
@@ -4766,7 +4765,7 @@
    },
    {
     "es": "Corta los vástagos secos del árbol.",
-    "lv": "Schneid déi dréchen Trieb vum Bam of!"
+    "lv": "Schneid déi dréche Schëss vum Bam of!"
    },
    {
     "es": "Es el último vástago de una familia de músicos.",
@@ -4774,7 +4773,7 @@
    },
    {
     "es": "Del tronco viejo nació un vástago verde.",
-    "lv": "Aus dem ale Stamm ass e gréngen Trieb gewuess."
+    "lv": "Aus dem ale Stamm ass e grénge Schoss gewuess."
    }
   ],
   "comparison": [
@@ -4795,8 +4794,8 @@
    }
   ],
   "tip": [
-   "Am Gaart ass et en Trieb, an enger Familljegeschicht — en Nokommen.",
-   "D’Bild ass einfach: E Kand wiisst aus der Famill wéi en neien Trieb aus dem Bam."
+   "Am Gaart ass et e Schoss, an enger Familljegeschicht — en Nokommen.",
+   "D’Bild ass einfach: E Kand wiisst aus der Famill wéi en neie Schoss aus dem Bam."
   ],
   "important": [
    "Fir däin eegent Kand sees du am Gespréich mi hijo oder mi hija. Mi vástago kléngt feierlech oder witzeg.",
@@ -4809,7 +4808,7 @@
       "vástago"
      ],
      "purple": [
-      "Trieb",
+      "Schoss",
       "Nokommen"
      ]
     },
@@ -4829,7 +4828,7 @@
      },
      "lv": {
       "purple": [
-       "Trieb"
+       "Schoss"
       ]
      }
     },
@@ -4853,7 +4852,7 @@
      },
      "lv": {
       "purple": [
-       "Trieb"
+       "Schëss"
       ]
      }
     },
@@ -4877,7 +4876,7 @@
      },
      "lv": {
       "purple": [
-       "Trieb"
+       "Schoss"
       ]
      }
     }
@@ -4924,13 +4923,13 @@
    "tip": [
     {
      "purple": [
-      "Trieb",
+      "Schoss",
       "Nokommen"
      ]
     },
     {
      "purple": [
-      "Trieb"
+      "Schoss"
      ]
     }
    ],
@@ -6308,7 +6307,7 @@
    "adjudicarse"
   ],
   "explanation": [
-   "Haaptiddi: adjudicar heescht engem offiziell e Kontrakt, eng Wunneng, e Präis oder den Zouschlag op enger Versteigerung zouspriechen.",
+   "Haaptiddi: adjudicar heescht engem offiziell e Kontrakt, eng Wunneng, e Präis oder den Zouschlag op enger Stee zouspriechen.",
    "Mat se heescht adjudicarse am Sport gewannen: adjudicarse la victoria.",
    "Mat se kann et och heeschen, eppes fir sech ze beanspruchen, wat engem net zousteet: adjudicarse el mérito."
   ],
@@ -6331,7 +6330,7 @@
    },
    {
     "es": "En la subasta adjudicaron el cuadro por mil euros.",
-    "lv": "Op der Versteigerung gouf d’Bild fir dausend Euro zougesprach."
+    "lv": "Op der Stee gouf d’Bild fir dausend Euro zougesprach."
    }
   ],
   "comparison": [
@@ -6353,7 +6352,7 @@
   ],
   "tip": [
    "Ouni se sprécht eng Institutioun engem aneren eppes zou, mat se kritt een eppes fir sech selwer: gewannen oder fir sech beanspruchen.",
-   "Op enger Versteigerung heescht d’Wuert ¡Adjudicado! „verkaaft!“."
+   "Op enger Stee heescht d’Wuert ¡Adjudicado! „verkaaft!“."
   ],
   "important": [
    "An der Vergaangenheet schreift een an der „ech“-Form qu: adjudiqué, awer adjudicó.",
@@ -7265,7 +7264,7 @@
   ],
   "important": [
    "A Spuenien ass encanto och eng léif Uried: Hola, encanto.",
-   "Encantado (et freet mech, Iech kennenzeléieren) ass en anert Wuert, nëmme mat därselwechter Wuerzel."
+   "Encantado (et freet mech, Iech kennen ze léieren) ass en anert Wuert, nëmme mat därselwechter Wuerzel."
   ],
   "sectionAccents": {
    "explanation": [
@@ -7675,7 +7674,7 @@
   "explanation": [
    "Haaptiddi: el cumplido ass e Kompliment, also léif Wierder, awer d’Adjektiv cumplido heescht erfëllt.",
    "Fir „e Kompliment maachen“ seet een hacer: hacer un cumplido.",
-   "Erfëllt kann eng Aufgab, e Verspriechen oder eng Bedingung sinn: misión cumplida."
+   "Erfëllt kann eng Aufgab, e Verspriechen oder eng Bedéngung sinn: misión cumplida."
   ],
   "examples": [
    {
@@ -7922,7 +7921,7 @@
    },
    {
     "es": "Mi prima es teniente del ejército.",
-    "lv": "Meng Kusinn ass Lieutenant an der Arméi."
+    "lv": "Meng Kusin ass Lieutenant an der Arméi."
    },
    {
     "es": "Los tenientes saludaron al general.",
@@ -8119,19 +8118,19 @@
   "level": "B2",
   "es": "la lanzadera",
   "type": "POLY",
-  "translation": "Navette (Bus) • Raumfär • Wiefschëffchen",
+  "translation": "Navett (Bus) • Raumfär • Wiefschëffchen",
   "forms": [
    "lanzadera"
   ],
   "explanation": [
-   "Haaptiddi: lanzadera ass eppes, wat déi ganzen Zäit hin an hier geet, meeschtens eng Navette tëschent zwou Plazen.",
+   "Haaptiddi: lanzadera ass eppes, wat déi ganzen Zäit hin an hier geet, meeschtens eng Navett tëschent zwou Plazen.",
    "Am Weltraum ass la lanzadera espacial eng Raumfär, déi e puermol fléie kann.",
    "Déi ursprénglech Bedeitung ass d’Wiefschëffchen: Am Wiefstull zitt et de Fuedem vun enger Säit op déi aner."
   ],
   "examples": [
    {
     "es": "Una lanzadera une el aeropuerto con el hotel.",
-    "lv": "Eng Navette fiert tëschent dem Fluchhafen an dem Hotel."
+    "lv": "Eng Navett fiert tëschent dem Fluchhafen an dem Hotel."
    },
    {
     "es": "La lanzadera espacial aterrizó sin problemas.",
@@ -8143,7 +8142,7 @@
    },
    {
     "es": "La lanzadera sale cada diez minutos.",
-    "lv": "D’Navette fiert all zéng Minutten."
+    "lv": "D’Navett fiert all zéng Minutten."
    },
    {
     "es": "En el museo hay una lanzadera de madera.",
@@ -8168,8 +8167,8 @@
    }
   ],
   "tip": [
-   "Um Fluchhafen a bei Manifestatiounen ass et eng Navette, mat espacial — eng Raumfär, bei der Wiewesch — e Wiefschëffchen.",
-   "Stell dir d’Wiefschëffche vir, dat hin an hier flitzt: Grad esou fiert och d’Navette."
+   "Um Fluchhafen a bei Manifestatiounen ass et eng Navett, mat espacial — eng Raumfär, bei der Wiewesch — e Wiefschëffchen.",
+   "Stell dir d’Wiefschëffche vir, dat hin an hier flitzt: Grad esou fiert och d’Navett."
   ],
   "important": [
    "En normale Stadbus ass el autobús. La lanzadera fiert nëmmen tëschent e puer Plazen.",
@@ -8182,7 +8181,7 @@
       "lanzadera"
      ],
      "purple": [
-      "Navette"
+      "Navett"
      ]
     },
     {
@@ -8208,7 +8207,7 @@
      },
      "lv": {
       "purple": [
-       "Navette"
+       "Navett"
       ]
      }
     },
@@ -8244,7 +8243,7 @@
      },
      "lv": {
       "purple": [
-       "Navette"
+       "Navett"
       ]
      }
     },
@@ -8305,7 +8304,7 @@
       "espacial"
      ],
      "purple": [
-      "Navette",
+      "Navett",
       "Raumfär",
       "Wiefschëffchen"
      ]
@@ -8313,7 +8312,7 @@
     {
      "purple": [
       "Wiefschëffche",
-      "Navette"
+      "Navett"
      ]
     }
    ],
