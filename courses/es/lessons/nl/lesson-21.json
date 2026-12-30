@@ -366,7 +366,7 @@
       {
        "id": "v.40",
        "es": "las partituras",
-       "lv": "de muziekbladen",
+       "lv": "de bladmuziek",
        "ipa": "las partieTOEras"
       }
      ]
@@ -493,7 +493,7 @@
      "items": [
       {
        "id": "g4.1",
-       "lv": "Kom je bij iemand vandaan (uit zijn of haar huis), dan zeg je in het Spaans *de casa de*: *Venimos de casa del amigo.* — Wij komen van de vriend."
+       "lv": "Kom je bij iemand vandaan (uit zijn of haar huis), dan zeg je in het Spaans *de casa de*: *Venimos de casa del amigo.* — Wij komen bij de vriend vandaan."
       }
      ],
      "id": "g-casade"
@@ -753,7 +753,7 @@
       {
        "id": "t.5",
        "type": "translate",
-       "lv": "Ik haal de emmer uit de kelder.",
+       "lv": "Ik draag de emmer uit de kelder naar boven.",
        "es": "Subo el cubo del sótano.",
        "also": [
         "Saco el cubo del sótano."
@@ -786,7 +786,7 @@
       {
        "id": "t.9",
        "type": "translate",
-       "lv": "De muziekbladen liggen op de piano.",
+       "lv": "De bladmuziek ligt op de piano.",
        "es": "Las partituras están sobre el piano.",
        "also": [
         "Las partituras están en el piano."
@@ -795,31 +795,31 @@
       {
        "id": "t.10",
        "type": "translate",
-       "lv": "Ik haal de muziekbladen van de piano.",
+       "lv": "Ik haal de bladmuziek van de piano.",
        "es": "Quito las partituras del piano."
       },
       {
        "id": "t.11",
        "type": "translate",
-       "lv": "Wij komen van de vriend.",
+       "lv": "Wij komen bij de vriend vandaan.",
        "es": "Venimos de casa del amigo."
       },
       {
        "id": "t.12",
        "type": "translate",
-       "lv": "Wij komen van de vriendin.",
+       "lv": "Wij komen bij de vriendin vandaan.",
        "es": "Venimos de casa de la amiga."
       },
       {
        "id": "t.13",
        "type": "translate",
-       "lv": "Wij komen van de leraar.",
+       "lv": "Wij komen bij de leraar vandaan.",
        "es": "Venimos de casa del profesor."
       },
       {
        "id": "t.14",
        "type": "translate",
-       "lv": "Allen komen van de vriend, van de vriendin, van de leraar.",
+       "lv": "Allen komen bij de vriend, de vriendin en de leraar vandaan.",
        "es": "Todos vienen de casa del amigo, de la amiga y del profesor."
       }
      ]

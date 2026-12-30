@@ -103,7 +103,7 @@
       {
        "id": "d.19",
        "es": "Habla con el amigo, con la amiga, con la niña.",
-       "lv": "He is talking to his friend, to his girlfriend, to the girl."
+       "lv": "He is talking to his friend, to his female friend, to the girl."
       },
       {
        "id": "d.20",
@@ -315,7 +315,7 @@
       {
        "id": "v.33",
        "es": "el papel",
-       "lv": "paper",
+       "lv": "the paper",
        "ipa": "el pah-PEL"
       },
       {
@@ -720,7 +720,7 @@
       {
        "id": "t.12",
        "type": "translate",
-       "lv": "What is he cutting the paper in two with?",
+       "lv": "What is he cutting the paper in half with?",
        "es": "¿Con qué corta el papel por la mitad?",
        "also": [
         "¿Con qué corta el papel?"
@@ -729,7 +729,7 @@
       {
        "id": "t.13",
        "type": "translate",
-       "lv": "He cuts the paper in two with the scissors.",
+       "lv": "He is cutting the paper in half with the scissors.",
        "es": "Corta el papel por la mitad con las tijeras.",
        "also": [
         "Corta el papel con las tijeras."
@@ -744,7 +744,7 @@
       {
        "id": "t.15",
        "type": "translate",
-       "lv": "He draws with the pencil and with the chalk.",
+       "lv": "He is drawing with the pencil and with the chalk.",
        "es": "Dibuja con el lápiz y con la tiza."
       },
       {
@@ -759,7 +759,7 @@
       {
        "id": "t.17",
        "type": "translate",
-       "lv": "I hold the spade with my hand.",
+       "lv": "I am holding the spade with my hand.",
        "es": "Sostengo la pala de cavar con la mano.",
        "also": [
         "Sostengo la pala con la mano."

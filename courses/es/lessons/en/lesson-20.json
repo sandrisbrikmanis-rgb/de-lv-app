@@ -13,7 +13,7 @@
       {
        "id": "d.1",
        "es": "Esta casa es alta.",
-       "lv": "This house is high."
+       "lv": "This house is tall."
       },
       {
        "id": "d.2",
@@ -324,7 +324,7 @@
       {
        "id": "v.32",
        "es": "el lobo",
-       "lv": "wolf",
+       "lv": "the wolf",
        "ipa": "el LOH-boh"
       },
       {
@@ -342,7 +342,7 @@
       {
        "id": "v.35",
        "es": "el vaso",
-       "lv": "glass",
+       "lv": "the glass",
        "ipa": "el BAH-soh"
       },
       {
@@ -354,13 +354,13 @@
       {
        "id": "v.37",
        "es": "el gato",
-       "lv": "cat",
+       "lv": "the cat",
        "ipa": "el GAH-toh"
       },
       {
        "id": "v.38",
        "es": "meterse",
-       "lv": "to crawl under (something)",
+       "lv": "to crawl into, to crawl under",
        "ipa": "meh-TEHR-seh"
       },
       {
@@ -378,7 +378,7 @@
       {
        "id": "v.41",
        "es": "la calle",
-       "lv": "street",
+       "lv": "the street",
        "ipa": "lah KAH-yeh"
       }
      ]
@@ -783,7 +783,7 @@
       {
        "id": "t.1",
        "type": "translate",
-       "lv": "What is high?",
+       "lv": "What is tall?",
        "es": "¿Qué es alto?"
       },
       {
@@ -795,7 +795,7 @@
       {
        "id": "t.3",
        "type": "translate",
-       "lv": "Where are windows and doors?",
+       "lv": "Where are there windows and doors?",
        "es": "¿Dónde hay ventanas y puertas?"
       },
       {
@@ -870,7 +870,7 @@
       {
        "id": "t.15",
        "type": "translate",
-       "lv": "What does the town have?",
+       "lv": "What does the city have?",
        "es": "¿Qué tiene la ciudad?"
       },
       {
@@ -924,7 +924,7 @@
       {
        "id": "t.24",
        "type": "translate",
-       "lv": "What burns brightly?",
+       "lv": "What burns with a bright flame?",
        "es": "¿Qué arde con una llama clara?"
       }
      ]

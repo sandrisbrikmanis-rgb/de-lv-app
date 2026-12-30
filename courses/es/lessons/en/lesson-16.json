@@ -83,7 +83,7 @@
       {
        "id": "d.15",
        "es": "Los campos, los prados y los bosques pertenecen a los campesinos y a las campesinas.",
-       "lv": "The fields, the meadows and the forests belong to the countrymen and countrywomen."
+       "lv": "The fields, the meadows and the forests belong to the peasants, men and women."
       },
       {
        "id": "d.16",
@@ -251,13 +251,13 @@
       {
        "id": "v.24",
        "es": "el campesino",
-       "lv": "the countryman, the farmer",
+       "lv": "the peasant, the farmer",
        "ipa": "el kahm-peh-SEE-noh"
       },
       {
        "id": "v.25",
        "es": "la campesina",
-       "lv": "the countrywoman, the farmer",
+       "lv": "the peasant woman, the farmer",
        "ipa": "lah kahm-peh-SEE-nah"
       },
       {
@@ -299,7 +299,7 @@
       {
        "id": "v.32",
        "es": "el perro",
-       "lv": "dog",
+       "lv": "the dog",
        "ipa": "el PEH-rroh"
       },
       {
@@ -732,7 +732,7 @@
       {
        "id": "t.4",
        "type": "translate",
-       "lv": "This forest belongs to the countryman.",
+       "lv": "This forest belongs to the peasant.",
        "es": "Este bosque pertenece al campesino.",
        "also": [
         "Este bosque es del campesino."
