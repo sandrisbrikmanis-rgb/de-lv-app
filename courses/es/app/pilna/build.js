@@ -30,17 +30,21 @@ ui = sub(ui, '.replace(/[A-Z]{2,3}-DE\\b/g, pair)', '.replace(/[A-Z]{2,3}-ES\\b/
 ui = sub(ui, '  document.title = localizedAppTitle();', '  esRenderVariantSwitch();\n  document.title = localizedAppTitle();');
 put('ui.js', ui + me('ui-es.js'));
 
-for (const f of ['groups.js', 'storage.js', 'confetti.browser.js', 'premium.js', 'splash-anim.js', 'splash-anim.css', 'languages/i18n.js', 'languages/launch.js', 'languages/launch.css', 'languages/launch-config.js']) put(f, rd(f));
+for (const f of ['groups.js', 'storage.js', 'confetti.browser.js', 'premium.js', 'splash-anim.js', 'splash-anim.css', 'languages/launch.js', 'languages/launch.css', 'languages/launch-config.js']) put(f, rd(f));
 put('wordRain.js', rd('wordRain.js').split('der|die|das').join(ART));
 put('languages/language-context.js', sub(rd('languages/language-context.js'), 'const TARGET_LANGUAGE = "de";', 'const TARGET_LANGUAGE = "es";'));
 put('languages/datasets.js', rd('languages/datasets.js'));
+put('languages/i18n.js', sub(rd('languages/i18n.js'), 'document.documentElement.lang = code;', 'document.documentElement.lang = code === "br" ? "pt-BR" : code;'));
 put('es-dati.js', me('es-dati.js')); put('es-ielade.js', me('es-ielade.js'));
 for (const f of ['assets/home-eagle.webp', 'assets/icon-only.png', 'assets/splash/base.webp', 'assets/splash/bub_A.webp', 'assets/splash/bub_ahi.webp', 'assets/splash/bub_ain.webp', 'assets/splash/bub_ajp.webp', 'assets/splash/bub_wen.webp', 'assets/splash/globe.webp', 'assets/splash/splash.mp3']) put(f, cp.execFileSync('git', ['show', 'HEAD:' + f], { cwd: R, maxBuffer: 1e8 }));
 
 // valodas: visas izejas valodas + vācu, bez spāņu
 let reg = rd('languages/registry.js');
 reg = sub(reg, /\{\s*code: "es",[\s\S]*?\},/g, '{\n      code: "de",\n      nativeName: "Deutsch",\n      nativeCode: "DE",\n      active: true,\n      uiAvailable: true,\n      uiPath: "./languages/de/ui.js"\n    },');
-put('languages/registry.js', reg);
+const BR = require('./br.js');   // Português (Brasil): savi avoti courses/es/br/
+const PT = reg.match(/code: "pt",[\s\S]*?\},/)[0];
+put('languages/registry.js', sub(reg, PT, PT + BR.reg));
+put('languages/br/ui.js', BR.ui());
 const W = require('./ui-vardi.js'), codes = [...reg.matchAll(/code: "(\w\w)"/g)].map(m => m[1]);
 if (codes.length !== 32) throw Error('valodas ' + codes.length);
 const map = (x, f) => x && typeof x === 'object' ? (Array.isArray(x) ? x.map(y => map(y, f)) : Object.fromEntries(Object.entries(x).map(([k, v]) => [k, map(v, f)]))) : typeof x === 'string' ? f(x) : x;
@@ -69,18 +73,20 @@ for (const l of codes) {
 
 // index.html
 let h = rd('index.html').replace(/(\.(?:js|css))\?v=\d+/g, '$1');
-h = sub(h, '<title>X Orbiglot</title>', '<title>Spāņu kurss: darba versija</title>\n  <meta name="claude:search" content="Spāņu valodas kursa darba versija: A1–C2 vārdu kartītes, teikumi, darbības vārdi un nodarbības 32 valodās, ar izrunas skaņu Spānijas un Meksikas variantam. Lietotnes izskats ar sākuma izvēlni un kartītēm.">');
+h = sub(h, '<title>X Orbiglot</title>', '<title>Spāņu kurss: darba versija</title>\n  <meta name="claude:search" content="Spāņu valodas kursa darba versija: A1–C2 vārdu kartītes, teikumi, darbības vārdi un nodarbības 33 valodās, ar izrunas skaņu Spānijas un Meksikas variantam. Lietotnes izskats ar sākuma izvēlni un kartītēm.">');
 h = sub(h, /\s*<link rel="manifest"[^>]*>/g, ''); h = h.replace(/\s*<meta http-equiv="(?:Cache-Control|Pragma|Expires)"[^>]*>/g, '');
 h = sub(h, '<link rel="stylesheet" href="./splash-anim.css">', '<link rel="stylesheet" href="./splash-anim.css">\n  <link rel="stylesheet" href="./kurss.css">\n  <link rel="stylesheet" href="./es.css">');
 h = sub(h, /\s*<script src="\.\/audio-index\.js"><\/script>/g, '');
 h = sub(h, './languages/data-loader.js', './es-dati.js');
 const panel = kurssHtml.match(/<section class="kurss-overlay" id="kurssPanel"[\s\S]*?<\/section>/)[0].replace('id="kurssPanel"', 'id="esKurss" hidden');
 const names = Object.fromEntries(codes.map(l => { const r = new Intl.DisplayNames([{ gr: 'el', sr: 'sr-Latn' }[l] || l], { type: 'region' }); return [l, [r.of('ES'), r.of('MX')]]; }));
-const L = kurssHtml.match(/window\.LANGS=(\[\[.*?\]\]);/)[1];
+const L = sub(kurssHtml.match(/window\.LANGS=(\[\[.*?\]\]);/)[1], '["pt","Português"],', '["pt","Português"],["br","Português (Brasil)"],');
+names.br = names.pt;
 h = sub(h, '<script src="./storage.js"></script>', panel + `\n  <script>window.LANGS=${L};window.ES_APP=true;window.ES_NAMES=${JSON.stringify(names)};</script>\n  <script src="./es-ielade.js"></script>\n  <script src="./kurss.js"></script>\n  <script src="./storage.js"></script>`);
 put('index.html', h);
 put('es.css', me('es.css'));
 cp.execFileSync('python3', [path.join(__dirname, 'dati.py'), out], { stdio: 'inherit' });
+BR(out);
 // saspiež datus (sk. es-ielade.js)
 const zlib = require('zlib'), D = path.join(out, 'data'), raw = {};
 for (const f of fs.readdirSync(D)) { const [, v, d] = fs.readFileSync(path.join(D, f), 'utf8').match(/^window\.(\w+)=([\s\S]*);\n$/); raw[f.slice(0, -3)] = [v, d]; }

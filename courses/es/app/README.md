@@ -11,3 +11,4 @@ Nodarbību pirmā sadaļa (dialogi, teksts; 1. nodarbībā „Piemēri”) ir ti
 - Izvēle „Spānija / Meksika” sākuma ekrānā maina tekstu un balsi (Triana / Dalia).
 - Atšķirības no vācu kursa: darbības vārdiem 7 formas (nevis 5); rakstot der jebkurš no variantiem „a • b”; ja vārdam ir vairākas skaidrojošās kartītes, tās rāda pēc kārtas; „Avoti un licences” paslēpts, jo tur ir vācu kursa avoti.
 - **Izmērs:** artefakta robeža ir 256 MB (268 435 456 baiti), pašlaik brīvi ap 1,6 MB. Tāpēc dati ir saspiesti (`es-ielade.js`) un skaņai beigās atstāts 0,1 s klusuma: `griezt.py` ar 0.1 → mape, tad `ES_MP3=<mape> node courses/es/app/pilna/build.js <izvade>`. Skaņas kvalitāte tā pati (48 kbit/s); 32 kbit/s nogriež „s” un „th” skaņas, tāpēc nelietot.
+- **33. valoda:** „Português (Brasil)” (`br`) nāk no `courses/es/br/` ar `pilna/br.js`; pārējās 32 no `lang/`, `cards/`, `lessons/`.
