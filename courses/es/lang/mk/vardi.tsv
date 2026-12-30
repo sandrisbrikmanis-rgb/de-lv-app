@@ -279,7 +279,7 @@ a2:1046	A2	Ort	el lugar	место	DE
 a1:416	A1	Montag	el lunes	понеделник	DE
 a2:1693	A2	montags	los lunes	секој понеделник	DE
 a1:102	A1	Bleistift	el lápiz	молив	DE
-b1:2755	B1	Stift	el lápiz • el instrumento de escritura	молив • пенкало	DE
+b1:2755	B1	Stift	el lápiz • el instrumento de escritura	молив • прибор за пишување	DE
 a1:513	A1	schlecht	malo	лош	DE
 a2:1230	A2	schlimm	grave	сериозен • тежок	LAB
 a2:277	A2	böse	malvado • enfadado	зол • лут	DE
@@ -345,7 +345,7 @@ a1:9	A1	alles	todo	сѐ	DE
 a1:10	A1	alt	viejo	стар	DE
 a1:11	A1	Alter	la edad	возраст	DE
 a1:21	A1	aber	pero	но	DE
-a1:22	A1	achten	respetar • observar	почитува • внимава	DE
+a1:22	A1	achten	respetar • observar	почитува • се придржува (до)	DE
 a1:25	A1	Album	el álbum	албум	DE
 a1:34	A1	Antenne	la antena	антена	DE
 a1:37	A1	Anzug	el traje	костум	DE
@@ -1004,7 +1004,7 @@ a2:414	A2	entlang	a lo largo de	покрај • долж	DE
 a2:365	A2	durch	a través de	низ • преку	DE
 a2:1418	A2	Tanne	el abeto	ела	DE
 a2:1419	A2	Tannenbaum	el abeto • el árbol de Navidad	ела • новогодишна елка	DE
-a2:116	A2	aufgehen	abrirse • salir	се отвора • се отвори	DE
+a2:116	A2	aufgehen	abrirse • salir	се отвора • се отвори • изгрева • изгрее	DE
 b2:624	B2	sich entfalten	desplegarse • desarrollarse	се отвора • се развива • се шири	DE
 a2:1399	A2	streicheln	acariciar	гали • погали	DE
 b2:1246	B2	liebkosen	acariciar • mimar	гали • милува	DE
@@ -1162,7 +1162,7 @@ a2:36	A2	Änderung	la modificación	промена	DE
 b1:3039	B1	Veränderung	el cambio	промена	DE
 a2:63	A2	anstecken	prender • contagiar	закачува • закачи • запалува • запали • заразува • зарази	DE
 a2:64	A2	ansteckend	contagioso • infeccioso	заразен • инфективен	DE
-a2:67	A2	anstrengend	agotador • estresante	напорен • заморен	DE
+a2:67	A2	anstrengend	agotador • estresante	напорен • стресен	DE
 a2:68	A2	Antibiotikum	el antibiótico	антибиотик	DE
 a2:72	A2	Anwesenheit	la presencia	присуство	DE
 a2:76	A2	Apotheke	la farmacia	аптека	DE
@@ -1704,7 +1704,7 @@ b1:373	B1	Berührung	el roce	допир • триење	LAB
 a2:433	A2	erzählen	contar	раскажува • раскаже • брои	LAB
 a2:1062	A2	Passwort	la contraseña	лозинка	DE
 b2:1426	B2	Parole	la contraseña • la consigna	лозинка • парола	DE
-a2:65	A2	anstellen	encender • contratar	вклучува • вклучи	DE
+a2:65	A2	anstellen	encender • contratar	вклучува • вклучи • вработува • вработи	DE
 b2:2342	B2	engagieren	contratar	ангажира	DE
 a2:587	A2	Gespräch	la conversación	разговор	DE
 b1:3705	B1	Unterhaltung	la charla	разговор	DE
@@ -1775,7 +1775,7 @@ a2:659	A2	herunterladen	descargar	презема • преземе (од инт
 a2:145	A2	auftauen	descongelar	одмрзнува • одмрзне	DE
 a2:235	A2	beschreiben	describir	опишува • опише	DE
 b1:2432	B1	schildern	relatar	раскажува • раскаже • опишува	LAB
-b2:1796	B2	umschreiben	parafrasear • reescribir	опишува • опише	DE
+b2:1796	B2	umschreiben	parafrasear • reescribir	парафразира • повторно пишува	DE
 a2:1664	A2	Ermäßigung	el descuento	попуст	DE
 b1:3608	B1	Rabatt	la rebaja	попуст	DE
 a2:1181	A2	rutschen	resbalar	се лизга • се лизне	DE
@@ -1809,7 +1809,7 @@ b1:2792	B1	streiten	reñir	се кара • се скара • кара (не�
 b1:352	B1	bereden	hablar de	разговара за • дискутира	DE
 b2:696	B2	erörtern	debatir	дискутира • разгледува	DE
 a2:1219	A2	schießen	disparar	пука • истрела	DE
-b1:894	B1	feuern	disparar • despedir	пука • стрела	DE
+b1:894	B1	feuern	disparar • despedir	пука • стрела • отпушта • отпушти	DE
 a2:14	A2	Abstand	la distancia	растојание • оддалеченост	DE
 b1:886	B1	Ferne	la lejanía	далечина	DE
 a2:457	A2	falten	plegar	превиткува • превитка	DE
@@ -1872,7 +1872,7 @@ b1:698	B1	Einreise	la entrada en el país	влез (во држава)	DE
 a2:669	A2	hineingehen	entrar	влегува • влезе	DE
 a2:887	A2	Lieferung	la entrega	испорака • достава	DE
 b2:150	B2	Beförderung	el transporte • el ascenso	превоз • унапредување	DE
-a2:5	A2	abgeben	entregar • devolver	предава • предаде • поднесува • поднесе	DE
+a2:5	A2	abgeben	entregar • devolver	предава • предаде • враќа • врати • поднесува • поднесе	DE
 a2:886	A2	liefern	entregar	доставува • достави • испорачува • испорача	DE
 b2:1759	B2	überbringen	transmitir • entregar	пренесува • пренесе • предава • предаде (вест, поздрав, подарок)	LAB
 b2:2432	B2	ausliefern	extraditar	екстрадира • предава (престапник)	LAB
@@ -1994,7 +1994,7 @@ b1:2615	B1	sieden	hervir	врие • зоврие	DE
 a2:446	A2	Faden	el hilo	конец	DE
 b1:980	B1	Garn	el hilado	предиво	DE
 a2:1607	A2	Zuhause	el hogar	дом	DE
-a2:647	A2	Heim	el hogar • el refugio	дом • живеалиште	DE
+a2:647	A2	Heim	el hogar • el refugio	дом • живеалиште • засолниште	DE
 b1:1214	B1	Haushalt	la unidad doméstica	домаќинство	DE
 a2:294	A2	Brotlaib	la hogaza	векна леб	DE
 a2:377	A2	ehrlich	honesto • sincero	чесен • искрен	DE
@@ -2505,7 +2505,7 @@ a2:711	A2	intelligent	inteligente	интелигентен	DE
 b1:1541	B1	klug	sensato	разумен • расудлив	LAB
 b2:1649	B2	smart	inteligente • astuto	паметен • лукав	DE
 a2:387	A2	einladen	invitar	поканува • покани • чести	LAB
-a2:82	A2	Ärger	el enfado • la molestia	гнев • лутина	DE
+a2:82	A2	Ärger	el enfado • la molestia	гнев • раздразнетост	DE
 b1:3277	B1	Zorn	la ira	гнев • лутина	DE
 b2:1032	B2	Grimm	la furia	гнев • бес • лутина	DE
 a2:160	A2	ausstrahlen	irradiar	зрачи	DE
@@ -2571,7 +2571,7 @@ b1:1351	B1	indessen	entretanto	во меѓувреме	DE
 a2:955	A2	Modell	el modelo	модел	DE
 b1:3147	B1	Vorbild	el modelo a seguir	пример за углед • пример	DE
 a2:1394	A2	stören	molestar	пречи • вознемирува	DE
-a2:84	A2	ärgern	irritar • enfadar	лути • налути	DE
+a2:84	A2	ärgern	irritar • enfadar	нервира • лути • налути	DE
 b2:177	B2	belästigen	importunar • acosar	вознемирува • досадува • малтретира	DE
 a2:83	A2	ärgerlich	irritante • enfadado	досаден • лут	DE
 b2:1215	B2	lästig	molesto	тегобен • досаден	DE
@@ -2645,7 +2645,7 @@ b2:2690	B2	weitergeben	hacer llegar	препраќа • препрати	DE
 a2:1344	A2	Spaziergang	el paseo	прошетка	DE
 a2:551	A2	Gang	el pasillo • el plato	ходник • јадење (во оброк)	LAB
 a2:836	A2	Korridor	el pasillo	ходник • коридор	DE
-b1:1213	B1	Hausflur	el portal • el pasillo	ходник • претсобје	DE
+b1:1213	B1	Hausflur	el portal • el pasillo	влез (во зграда) • ходник	DE
 a2:1251	A2	Schritt	el paso	чекор • премин	LAB
 b1:2918	B1	Tritt	el paso • la patada	чекор • клоца	DE
 a2:1024	A2	Nudeln	los fideos	фиде • тестенини	LAB
@@ -2691,7 +2691,7 @@ a2:1481	A2	üben	practicar	вежба	DE
 b1:2909	B1	treiben	empujar • practicar	турка • турне • се занимава (со спорт)	LAB
 b2:589	B2	einüben	aprender • ensayar	увежбува • увежба • научува	DE
 a2:1534	A2	vorbereiten	preparar	подготвува • подготви	DE
-b1:2365	B1	rüsten	prepararse • armarse	се подготвува • се подготви	DE
+b1:2365	B1	rüsten	prepararse • armarse	се подготвува • се подготви • се вооружува • се вооружи	DE
 a2:1542	A2	vorstellen	presentar	претставува • претстави • запознава • поднесува	LAB
 b1:3169	B1	vorweisen	exhibir	покажува • покаже • изложува	LAB
 a2:315	A2	dabei	presente	присутен	DE
@@ -2756,7 +2756,7 @@ a2:1159	A2	Restaurant	el restaurante	ресторан	DE
 a2:897	A2	Lokal	el restaurante • el bar	ресторан • бар	LAB
 a2:1158	A2	Rest	el resto • el retal	остаток • парче ткаенина	LAB
 c1:491	C1	Überbleibsel	el resto • el vestigio	остаток • остатоци	DE
-a2:6	A2	abgemacht	acordado • resuelto	договорено • решено	DE
+a2:6	A2	abgemacht	acordado • resuelto	договорен • решен	DE
 b2:2075	B2	zielbewusst	resuelto	решителен • упорен во целта	LAB
 a2:1756	A2	Zeitschrift	la revista	списание	DE
 a2:1375	A2	stehlen	robar	краде • украде	DE
@@ -3343,7 +3343,7 @@ a2:332	A2	Deckel	la tapa	капак	DE
 b2:1178	B2	Klappe	la válvula	вентил • клапна	LAB
 a2:1102	A2	Postkarte	la tarjeta postal	разгледница	DE
 a2:1437	A2	Theater	el teatro	театар	DE
-a2:793	A2	Keyboard	el sintetizador • el teclado	клавијатура • тастатура	LAB
+a2:793	A2	Keyboard	el sintetizador • el teclado	синтисајзер • тастатура	LAB
 b1:3671	B1	Tastatur	el teclado	тастатура	DE
 a2:1186	A2	Saison	la temporada	сезона	DE
 a2:39	A2	angespannt	tenso	напнат	DE
@@ -3511,7 +3511,7 @@ b2:2097	B2	zuweisen	asignar • destinar	доделува • додели • �
 b1:2065	B1	Partnerschaft	la colaboración	соработка • партнерство	LAB
 b1:3058	B1	Verein	la asociación	здружение • друштво	DE
 b1:2451	B1	schlau	astuto	лукав	DE
-b2:977	B2	gewieft	curtido • hábil	препреден • итар	DE
+b2:977	B2	gewieft	curtido • hábil	прекален • вешт	DE
 b1:2951	B1	übernehmen	asumir	презема • преземе	DE
 b2:2445	B2	antreten	asumir el cargo	стапува на должност • стапи на должност	LAB
 b1:25	B1	Angelegenheit	el asunto	работа • прашање	DE
@@ -3543,7 +3543,7 @@ b1:465	B1	Block	el bloque	блок	DE
 b1:2681	B1	sperren	bloquear	блокира • затвора • затвори	DE
 b1:466	B1	blockieren	obstruir	запушува • запуши • блокира	LAB
 b1:3530	B1	Kloß	la bola de masa	кнедла	DE
-b1:1797	B1	Los	el billete • la suerte	ждрепка • лоз	DE
+b1:1797	B1	Los	el billete • la suerte	ждрепка • лоз • судбина	DE
 b1:2739	B1	Steinpilz	el boleto	вргањ	DE
 b1:2183	B1	Pumpe	la bomba	пумпа • бомба	LAB
 b1:3426	B1	betrunken	borracho	пијан	DE
@@ -3641,7 +3641,7 @@ b1:995	B1	gebildet	culto	образован	DE
 b1:996	B1	Gebirge	la cordillera	планински венец	DE
 b1:997	B1	gebogen	arqueado	свиткан • закривен	DE
 b1:1000	B1	Gebrauchsanweisung	el manual de instrucciones	упатство за употреба	DE
-b1:1002	B1	gebunden	atado • encuadernado	врзан • поврзан	DE
+b1:1002	B1	gebunden	atado • encuadernado	врзан • подврзан	DE
 b1:1003	B1	Geburt	el nacimiento	раѓање	DE
 b1:1007	B1	Gedränge	la aglomeración	гужва • туркање	DE
 b1:1008	B1	gedruckt	impreso	печатен	DE
@@ -4445,7 +4445,7 @@ b1:2709	B1	Spur	la huella	трага • отпечаток	LAB
 b1:910	B1	fliehen	huir	бега • побегне	DE
 b1:938	B1	fortlaufen	salir corriendo	бега • побегне • истрча	DE
 b2:2780	B2	davonlaufen	salir huyendo	бега • избега	DE
-b1:2626	B1	sinken	hundirse • bajar	тоне • потоне	DE
+b1:2626	B1	sinken	hundirse • bajar	тоне • потоне • опаѓа • опадне	DE
 b2:1937	B2	versinken	hundirse	потонува • потоне	DE
 b1:1085	B1	geschickt	hábil	вешт • умешен	DE
 b1:1668	B1	kunstfertig	diestro	вешт	DE
@@ -5694,7 +5694,7 @@ b1:3091	B1	vernünftig	razonable	разумен	DE
 b1:3093	B1	verraten	traicionar	предава • предаде • издава	DE
 b1:3094	B1	sich verrechnen	errar el cálculo	погрешно пресметува • погрешно пресмета	DE
 b1:3097	B1	sich versammeln	reunirse	се собира • се собере • се среќава	LAB
-b1:3101	B1	verschlafen	quedarse dormido • dormir de más	преспива • преспие	DE
+b1:3101	B1	verschlafen	quedarse dormido • dormir de más	се успива • се успие • преспива • преспие	DE
 b1:3104	B1	versorgen	abastecer	снабдува • снабди	DE
 b1:3105	B1	sich versorgen	abastecerse	се снабдува • се снабди • се обезбедува	DE
 b1:3106	B1	sich verspäten	llegar tarde	доцни • задоцни	DE
@@ -5760,7 +5760,7 @@ b1:3229	B1	Weltkrieg	la guerra mundial	светска војна	DE
 b1:3230	B1	Weltmeister	el campeón mundial	светски шампион	DE
 b1:3231	B1	Weltraum	el espacio exterior	космос • вселена	DE
 b1:3232	B1	Weltteil	el continente	дел од светот • континент	DE
-b1:3234	B1	sich wenden	girarse • dirigirse a	се свртува • се сврти	DE
+b1:3234	B1	sich wenden	girarse • dirigirse a	се свртува • се сврти • се обраќа • се обрати	DE
 b1:3240	B1	wertlos	sin valor	безвреден	DE
 b1:3242	B1	wesentlich	esencial	суштински • битен	DE
 b1:3244	B1	westlich	occidental	западен	DE
@@ -5892,7 +5892,7 @@ c1:514	C1	Verkehrswesen	el sistema de transporte	транспортен сист
 b1:1546	B1	knattern	tabletear	тропоти • чука	DE
 b2:2735	B2	klappern	traquetear	тропа	DE
 b1:3084	B1	verlegen	trasladar • aplazar	преместува • премести • одложува	DE
-b2:1765	B2	überführen	trasladar • probar la culpabilidad	префрла • префрли • пренесува • пренесе	DE
+b2:1765	B2	überführen	trasladar • probar la culpabilidad	префрла • префрли • пренесува • пренесе • докажува вина • докаже вина	DE
 b2:2313	B2	umlegen	recolocar	преместува • прераспоредува	LAB
 b1:2127	B1	Plunder	los cachivaches	крш • старудија	DE
 b2:2372	B2	Kram	los trastos	ситници	DE
@@ -6196,7 +6196,7 @@ b2:722	B2	sich erweisen	revelarse como	се покажува • се покаж
 b2:2782	B2	offenbaren	revelar	открива • открие	DE
 b2:630	B2	enthüllen	desvelar	открива • открие • разоткрива	DE
 b2:129	B2	Bankraub	el atraco a un banco	банкарски грабеж	DE
-b2:1176	B2	kidnappen	secuestrar • tomar como rehén	киднапира • грабнува • грабне	DE
+b2:1176	B2	kidnappen	secuestrar • tomar como rehén	киднапира • грабнува • грабне • зема како заложник • земе како заложник	DE
 b2:626	B2	entführen	raptar	одведува • киднапира	DE
 b2:1381	B2	Niederschlag	el sedimento • la precipitación	талог • врнежи	DE
 b2:280	B2	Bodensatz	los posos	талог	DE
@@ -6570,7 +6570,7 @@ b2:175	B2	belagern	asediar	опседнува • опседне	DE
 b2:176	B2	belanglos	insignificante	незначаен • неважен	DE
 b2:179	B2	beleben	revitalizar	оживува • оживее	DE
 b2:181	B2	beleibt	corpulento	дебел • пополн	DE
-b2:183	B2	Belieben	el gusto • la voluntad	волја • желба	DE
+b2:183	B2	Belieben	el gusto • la voluntad	задоволство • волја • желба	DE
 b2:185	B2	sich bemächtigen	apoderarse de	зграпчува • зазема • презема	DE
 b2:186	B2	Benennung	la designación	именување • назив	DE
 b2:187	B2	Steuerberater	el asesor fiscal	даночен советник	DE
@@ -6897,7 +6897,7 @@ b2:601	B2	eisfrei	libre de hielo	без мраз	DE
 b2:602	B2	Eisgang	el movimiento del hielo	пловење мраз	DE
 b2:603	B2	Eisschnelllauf	el patinaje de velocidad sobre hielo	брзо лизгање	DE
 b2:604	B2	Eissegeln	la navegación a vela sobre hielo	едрење на мраз	DE
-b2:605	B2	eitel	vanidoso • superficial	суетен • вообразен • празен	DE
+b2:605	B2	eitel	vanidoso • superficial	суетен • вообразен • површен • празен	DE
 b2:606	B2	Ekel	el asco	гадење • одвратност	DE
 b2:607	B2	Elfenbein	el marfil	слонова коска	DE
 b2:608	B2	Elster	la urraca	страчка	DE
@@ -7621,7 +7621,7 @@ b2:1648	B2	Skalpell	el bisturí	скалпел	DE
 b2:1651	B2	Söldner	el mercenario	платеник	DE
 b2:1652	B2	solidarisch	solidario	солидарен	DE
 b2:1653	B2	Sonde	la sonda	сонда	DE
-b2:1654	B2	Sonderausgabe	la edición especial • la emisión especial	специјално издание • специјален број	DE
+b2:1654	B2	Sonderausgabe	la edición especial • la emisión especial	специјално издание • специјална емисија	DE
 b2:1655	B2	Sonderfall	el caso excepcional	исклучителен случај	DE
 b2:1656	B2	Sonnenuhr	el reloj de sol	сончев часовник	DE
 b2:1657	B2	Sonnenwende	el solsticio	краткодневица • долгодневица	DE
@@ -7690,7 +7690,7 @@ b2:1741	B2	Tragbahre	la camilla	носилка	DE
 b2:1742	B2	Trägerrakete	el cohete portador	ракета-носач	DE
 b2:1744	B2	Transvestit	el travesti	трансвестит	DE
 b2:1745	B2	Trauma	el trauma	траума	DE
-b2:1746	B2	treffend	acertado • significativo	погоден • соодветен	DE
+b2:1746	B2	treffend	acertado • significativo	погоден • значаен	DE
 b2:1747	B2	Tretmine	la mina antipersonal	противпешадиска мина	DE
 b2:1749	B2	treulos	desleal	неверен • нелојален	DE
 b2:1750	B2	Triebkraft	la fuerza motriz	движечка сила	DE
@@ -7892,7 +7892,7 @@ b2:2088	B2	Zusage	la respuesta afirmativa	позитивен одговор • 
 b2:2090	B2	zusammenlegen	juntar	собира • собере • спојува	LAB
 b2:2091	B2	zuschneiden	cortar a medida	сече по мерка • крои	LAB
 b2:2094	B2	zutrauen	creer capaz	очекува • смета за способен	DE
-b2:2098	B2	Zuwendung	la ayuda económica • la atención	финансиска помош • внимание	LAB
+b2:2098	B2	Zuwendung	la ayuda económica • la atención	финансиска помош • грижа	LAB
 b2:2099	B2	zuwider	en contra de	против • спротивно на	LAB
 b2:2100	B2	zwanglos	espontáneo • informal	слободен • неприсилен	DE
 b2:2106	B2	Zwischenraum	el espacio intermedio	растојание • меѓупростор	DE

@@ -54,7 +54,7 @@ a1:615	A1	unter	bajo	ënner • niddereg	LAB
 a1:105	A1	Boot	la barca	Boot	DE
 b1:1447	B1	Kahn	el bote	Naachen	DE
 a1:601	A1	Toilette	el aseo	Toilette	DE
-a1:64	A1	Bad	la bañera • el cuarto de baño	Buedzëmmer • Bad	DE
+a1:64	A1	Bad	la bañera • el cuarto de baño	Buedbidden • Buedzëmmer	DE
 a1:65	A1	Badezimmer	el cuarto de baño	Buedzëmmer	DE
 a1:733	A1	Fahrkarte	el billete	Billjee	DE
 a2:1440	A2	Ticket	el billete • la entrada	Ticket • Billjee	DE
@@ -1373,7 +1373,7 @@ a2:499	A2	Fliege	la mosca • la pajarita	Méck	DE
 a2:500	A2	Fliese	la baldosa	Plättchen	DE
 a2:501	A2	Flohmarkt	el mercadillo	Floumaart	DE
 a2:502	A2	Flug	el vuelo	Fluch	DE
-a2:505	A2	Flur	el vestíbulo • el pasillo	Gank • Couloir	DE
+a2:505	A2	Flur	el vestíbulo • el pasillo	Entrée • Gank	DE
 a2:507	A2	föhnen	secarse el pelo	fönen	DE
 a2:509	A2	folgend	siguiente	follgend • nächst	DE
 a2:512	A2	Formular	el formulario	Formulaire	DE
@@ -1897,7 +1897,7 @@ a2:316	A2	dabei sein	estar presente	derbäi sinn	DE
 b2:167	B2	beiwohnen	asistir a	deelhuelen • dobäi sinn	LAB
 a2:1383	A2	Stil	el estilo	Stil	DE
 a2:1237	A2	schmal	estrecho	schmuel	DE
-a2:410	A2	eng	estrecho • apretado	enk • knapp	DE
+a2:410	A2	eng	estrecho • apretado	schmuel • enk	DE
 a2:441	A2	Europäer	el europeo	Europäer	DE
 a2:1109	A2	Prüfung	el examen	Examen • Prüfung	LAB
 b1:3528	B1	Klassenarbeit	el examen de clase	Prüfung	DE
@@ -4117,7 +4117,7 @@ b2:1882	B2	Verfahren	el procedimiento • el proceso	Prozedur • Prozess	LAB
 b1:3067	B1	sich verhalten	comportarse	sech behuelen	DE
 b1:341	B1	sich benehmen	portarse	sech behuelen	DE
 b1:184	B1	Aufsatz	la redacción	Aufsatz • Redaktioun	DE
-b2:211	B2	Bestand	la composición • las existencias	Bestand • Stock	DE
+b2:211	B2	Bestand	la composición • las existencias	Zesummesetzung • Bestand	DE
 b1:3086	B1	sich verloben	comprometerse	sech verloben	DE
 c1:520	C1	sich verpflichten	asumir un compromiso	sech verflichten • sech engagéieren	DE
 b1:2834	B1	Takt	el compás	Takt	DE
@@ -4218,7 +4218,7 @@ b1:2838	B1	Tank	el depósito	Tank	DE
 b2:905	B2	Geldeinlage	el depósito bancario	Depot	DE
 c1:282	C1	Einlage	el depósito • el anexo	Depot • Annex	LAB
 b1:714	B1	einstürzen	derrumbarse	zesummefalen	DE
-b2:1884	B2	verfallen	derrumbarse • decaer	verfalen • zerfalen	DE
+b2:1884	B2	verfallen	derrumbarse • decaer	zesummebriechen • verfalen	DE
 b2:2678	B2	zusammenbrechen	colapsar	zesummebriechen	DE
 b1:3357	B1	Trotz	la terquedad	Stuerheet	LAB
 c1:195	C1	Herausforderung	el reto	Erausfuerderung • Challenge	DE
@@ -5938,7 +5938,7 @@ b1:2710	B1	Stab	la pértiga	Staang • Bengel	DE
 b1:2407	B1	Scham	la vergüenza	Schimmt	DE
 b2:1588	B2	Schmach	la afrenta	Schan • Beleidegung	LAB
 b1:420	B1	bewachen	vigilar	bewaachen	DE
-b2:1396	B2	observieren	seguir • observar	observéieren • iwwerwaachen	DE
+b2:1396	B2	observieren	seguir • observar	verfollegen • observéieren	DE
 b1:3035	B1	Veilchen	la violeta	Veilchen • Vioul	LAB
 b1:3725	B1	violett	violáceo	violett	DE
 b1:2940	B1	Überblick	la visión de conjunto	Iwwerbléck	DE
@@ -6113,7 +6113,7 @@ b2:2520	B2	naiv	ingenuo	naiv	DE
 b2:539	B2	einfältig	cándido	naiv	LAB
 b2:1512	B2	regungslos	inmóvil	onbeweeglech	LAB
 b2:1691	B2	starr	rígido • entumecido	steif	LAB
-b2:382	B2	deuten	interpretar • señalar	deiten • interpretéieren	DE
+b2:382	B2	deuten	interpretar • señalar	deiten • hiweisen op	DE
 b2:1162	B2	Intervention	la intervención	Interventioun	DE
 b2:559	B2	Eingriff	la intervención • la operación	Agrëff • Operatioun	DE
 b2:2192	B2	hingehen	ir allí	higoen	DE
@@ -6153,7 +6153,7 @@ b2:1216	B2	latent	latente	latent	DE
 b2:1872	B2	verborgen	oculto	verstoppt • geheim	DE
 b2:2067	B2	sich widersetzen	resistirse a	sech widdersetzen	DE
 c1:297	C1	sich entgegensetzen	oponerse	sech widdersetzen	LAB
-b2:893	B2	Gegensatz	el contraste • la contradicción	Géigesaz • Kontrast	DE
+b2:893	B2	Gegensatz	el contraste • la contradicción	Géigesaz • Widdersproch	DE
 c2:112	C2	entgegengesetzt	contrario	entgéintgesat • contraire	DE
 b2:1428	B2	parteiisch	parcial	parteiesch	DE
 c1:539	C1	voreingenommen	lleno de prejuicios	voller Virurteeler	LAB
@@ -7772,7 +7772,7 @@ b2:1875	B2	Verdruss	el fastidio • el desagrado	Verdross • Ierger	DE
 b2:1876	B2	verdünnen	adelgazar • diluir	verdënnen	DE
 b2:1879	B2	sich vereinigen	fusionarse	fusionéieren • sech vereenen	LAB
 b2:1881	B2	vererben	legar	verierwen	LAB
-b2:1883	B2	Verfall	el derrumbe • la decadencia	Verfall • Zerfall	DE
+b2:1883	B2	Verfall	el derrumbe • la decadencia	Zesummebroch • Verfall	DE
 b2:1888	B2	verführen	seducir	verféieren	DE
 b2:1892	B2	vergiften	envenenar	vergëften	DE
 b2:1893	B2	verhandeln	negociar	verhandelen	DE

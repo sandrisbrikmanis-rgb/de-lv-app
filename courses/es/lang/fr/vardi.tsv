@@ -172,7 +172,7 @@ a1:14	A1	anfangen	empezar	commencer	DE
 a1:77	A1	beginnen	comenzar	commencer	DE
 a2:1362	A2	starten	arrancar	démarrer • lancer	DE
 b2:2306	B2	losgehen	dar comienzo	commencer	DE
-b2:25	B2	anbrechen	empezar • forzar	commencer • entamer	DE
+b2:25	B2	anbrechen	empezar • forzar	commencer • forcer	DE
 b2:2708	B2	loslegen	ponerse manos a la obra	se mettre au travail • s'y mettre	LAB
 a1:12	A1	an	junto a	à côté de • près de	LAB
 a1:295	A1	in	en • a	dans • à	LAB
@@ -314,8 +314,8 @@ a1:400	A1	mehr	más	plus	DE
 a1:763	A1	später	más tarde	plus tard	DE
 a1:39	A1	Apfelsine	la naranja	orange	DE
 a1:106	A1	brauchen	necesitar	avoir besoin de	DE
-a2:229	A2	benötigen	necesitar • ser necesario	avoir besoin de • nécessiter	DE
-b2:147	B2	bedürfen	precisar • ser necesario	avoir besoin de • nécessiter	DE
+a2:229	A2	benötigen	necesitar • ser necesario	avoir besoin de • être nécessaire	DE
+b2:147	B2	bedürfen	precisar • ser necesario	avoir besoin de • être nécessaire	DE
 a1:308	A1	kein	ninguno	aucun • pas de	DE
 a1:436	A1	nein	no	non	DE
 a1:18	A1	Abend	la tarde	après-midi • soir	LAB
@@ -345,7 +345,7 @@ a1:9	A1	alles	todo	tout	DE
 a1:10	A1	alt	viejo	vieux	DE
 a1:11	A1	Alter	la edad	âge	DE
 a1:21	A1	aber	pero	mais	DE
-a1:22	A1	achten	respetar • observar	faire attention • respecter	DE
+a1:22	A1	achten	respetar • observar	respecter • observer	DE
 a1:25	A1	Album	el álbum	album	DE
 a1:34	A1	Antenne	la antena	antenne	DE
 a1:37	A1	Anzug	el traje	costume	DE
@@ -1635,7 +1635,7 @@ a2:23	A2	Acker	el campo de cultivo	champ cultivé • champ	LAB
 a2:474	A2	Feld	el campo	champ	DE
 b1:353	B1	Bereich	el ámbito	domaine • secteur	DE
 b1:994	B1	Gebiet	el ámbito • la región	domaine • région	DE
-b2:809	B2	Flur	el campo • el descampado	champ • campagne	DE
+b2:809	B2	Flur	el campo • el descampado	champ • terrain vague	DE
 a2:756	A2	Kanal	el canal	canal	DE
 b1:2318	B1	Rinne	la canaleta	rigole • gouttière	LAB
 a2:11	A2	absagen	cancelar	annuler	DE
@@ -1668,7 +1668,7 @@ a2:650	A2	hell	luminoso	clair • lumineux	DE
 b1:1770	B1	Lichtung	el claro del bosque	clairière	DE
 b2:1775	B2	übersichtlich	bien organizado	bien organisé • clair	LAB
 a2:1336	A2	sortieren	clasificar	trier	DE
-b1:696	B1	einordnen	ordenar • encuadrar	classer • ranger	DE
+b1:696	B1	einordnen	ordenar • encuadrar	ranger • intégrer	DE
 b2:1181	B2	klassifizieren	agrupar por categorías	regrouper par catégories • classer	LAB
 a2:1659	A2	Club	el club	club	DE
 a2:1080	A2	pflücken	recoger	cueillir • ramasser	LAB
@@ -2488,7 +2488,7 @@ b1:3496	B1	gleichfalls	lo mismo digo	pareillement • moi de même	LAB
 a2:980	A2	nachmachen	copiar	copier • imiter	LAB
 b1:1343	B1	imitieren	imitar	imiter	DE
 a2:1141	A2	Reich	el imperio • el reino	empire • royaume	DE
-b2:1513	B2	Reich	el imperio • el Estado	empire • royaume	DE
+b2:1513	B2	Reich	el imperio • el Estado	empire • État	DE
 a2:1139	A2	Regenmantel	el impermeable	imperméable	DE
 b1:3197	B1	wasserdicht	estanco	étanche	DE
 a2:108	A2	aufdrängen	imponer	imposer	LAB
@@ -2794,7 +2794,7 @@ b2:969	B2	Gewähr	la garantía • la fianza	garantie • caution	DE
 a2:1379	A2	Stempel	el sello	tampon	DE
 a2:291	A2	Briefmarke	el sello de correos	timbre-poste • timbre	LAB
 a2:1516	A2	Verkehrsampel	el semáforo	feu de circulation	DE
-a2:567	A2	Gefühl	la sensación • el sentimiento	sentiment • sentiments	DE
+a2:567	A2	Gefühl	la sensación • el sentimiento	sensation • sentiment	DE
 b1:2603	B1	Sensation	la sensación	sensation	DE
 a2:1299	A2	sich setzen	sentarse	s'asseoir	DE
 b2:2350	B2	hinsetzen	tomar asiento	prendre place • s'asseoir	LAB
@@ -4286,7 +4286,7 @@ b1:3314	B1	Energie	la energía	énergie	DE
 b2:1725	B2	Tatkraft	el empuje	dynamisme • énergie	LAB
 b1:2864	B1	täuschen	inducir a error	induire en erreur • tromper	LAB
 b1:412	B1	betrügen	estafar	escroquer • arnaquer	LAB
-b2:1122	B2	hintergehen	engañar • traicionar	tromper • duper	DE
+b2:1122	B2	hintergehen	engañar • traicionar	tromper • trahir	DE
 b2:2259	B2	reinlegen	engañar con un ardid	tromper par une ruse • rouler	LAB
 b1:1102	B1	gewaltig	enorme	énorme	DE
 b1:2997	B1	ungeheuer	descomunal	démesuré • énorme	LAB
@@ -4316,7 +4316,7 @@ b1:3647	B1	speziell	especial	spécial	DE
 b1:850	B1	extra	aparte • adicionalmente	à part • en plus	LAB
 b1:2682	B1	Spezialist	el/la especialista	spécialiste	DE
 b1:1138	B1	Gräte	la espina	arête	DE
-b2:418	B2	Dorn	la espina • el aguijón	épine • piquant	DE
+b2:418	B2	Dorn	la espina • el aguijón	épine • aiguillon	DE
 b1:2150	B1	prächtig	espléndido	magnifique	DE
 b1:2151	B1	prachtvoll	suntuoso	somptueux • fastueux	LAB
 b1:214	B1	ausstrecken	estirar	tendre • étendre	DE
@@ -5261,7 +5261,7 @@ b1:61	B1	ablehnen	rechazar	rejeter	DE
 b2:2087	B2	zurückweisen	desestimar	rejeter	DE
 b1:1435	B1	jüngst	recientemente	récemment	DE
 b1:1684	B1	kürzlich	hace poco	il y a peu • récemment	LAB
-b2:886	B2	Gefäß	el recipiente • el vaso sanguíneo	vaisseau • vaisseau sanguin	DE
+b2:886	B2	Gefäß	el recipiente • el vaso sanguíneo	récipient • vaisseau sanguin	DE
 b1:2965	B1	Umbau	la remodelación	transformation • réaménagement	DE
 b2:2069	B2	Wiederaufbau	la reconstrucción	restauration • reconstruction	DE
 b1:31	B1	Andenken	el recuerdo	souvenir	DE
@@ -5772,7 +5772,7 @@ b1:3250	B1	Widerstand	la resistencia	résistance	DE
 b1:3252	B1	Wiederhören	¡hasta la próxima	à la prochaine • à bientôt	LAB
 b1:3253	B1	Wiege	la cuna	berceau	DE
 b1:3254	B1	wieweit	hasta dónde	jusqu'à quel point	DE
-b1:3255	B1	wild	salvaje • silvestre	sauvage • déchaîné	DE
+b1:3255	B1	wild	salvaje • silvestre	sauvage	DE
 b1:3256	B1	Wimper	la pestaña	cil	DE
 b1:3257	B1	Wimperntusche	la máscara de pestañas	mascara	DE
 b1:3258	B1	Windmühle	el molino de viento	moulin à vent	DE
@@ -6527,7 +6527,7 @@ b2:94	B2	Atomenergie	la energía atómica	énergie atomique	DE
 b2:96	B2	Ausbeutung	la explotación	exploitation	DE
 b2:97	B2	Auktion	la subasta	vente aux enchères	DE
 b2:98	B2	sich aufdrängen	importunar	s'imposer	DE
-b2:100	B2	Aufschluss	la explicación • la información	explication • éclaircissement	DE
+b2:100	B2	Aufschluss	la explicación • la información	explication • information	DE
 b2:101	B2	Augenleiden	la enfermedad ocular	maladie oculaire	DE
 b2:102	B2	Augenmaß	el sentido de la proporción	sens des proportions • sens de la mesure	DE
 b2:103	B2	Äußerlichkeit	la afectación	affectation • manque de naturel	LAB
@@ -7216,7 +7216,7 @@ b2:1088	B2	Heizöl	el gasóleo de calefacción • el fuelóleo	combustible liqu
 b2:1089	B2	Heldentat	la hazaña	exploit	DE
 b2:1091	B2	Hemmung	la inhibición • el obstáculo	inhibition • obstacle	LAB
 b2:1092	B2	henken	ahorcar	pendre	DE
-b2:1094	B2	herangehen	acercarse • abordar	aborder • s'attaquer à	DE
+b2:1094	B2	herangehen	acercarse • abordar	s'approcher • s'attaquer à	DE
 b2:1097	B2	sich herausbilden	formarse	se former • se développer	DE
 b2:1098	B2	herausfordern	desafiar	défier • provoquer	DE
 b2:1099	B2	sich heraushalten	mantenerse al margen	se tenir à l'écart • ne pas se mêler de	DE
@@ -7359,7 +7359,7 @@ b2:1291	B2	Maschinenbau	la ingeniería mecánica	génie mécanique	DE
 b2:1292	B2	Maskenbildner	el caracterizador	maquilleur	DE
 b2:1293	B2	Massaker	la masacre	massacre • carnage	DE
 b2:1294	B2	Massenware	el producto de consumo masivo	produit de grande consommation	LAB
-b2:1295	B2	maßlos	desmesurado • ilimitado	démesuré • excessif	DE
+b2:1295	B2	maßlos	desmesurado • ilimitado	démesuré • illimité	DE
 b2:1296	B2	Materialismus	el materialismo	matérialisme	DE
 b2:1297	B2	Matinee	la función matinal	spectacle du matin	DE
 b2:1298	B2	mechanisieren	mecanizar	mécaniser	DE
@@ -7721,7 +7721,7 @@ b2:1794	B2	Umriss	el contorno	contour	DE
 b2:1797	B2	umschulen	recualificar profesionalmente	reconvertir professionnellement • requalifier	LAB
 b2:1800	B2	umsiedeln	reasentar por la fuerza	déplacer de force • réinstaller de force	LAB
 b2:1805	B2	unangebracht	fuera de lugar	hors de propos	DE
-b2:1806	B2	unanständig	indecente • grosero	indécent • inconvenant	DE
+b2:1806	B2	unanständig	indecente • grosero	indécent • grossier	DE
 b2:1807	B2	unaufhörlich	incesante	continu • incessant	DE
 b2:1809	B2	unbebaut	sin cultivar • sin edificar	inculte • non bâti	DE
 b2:1812	B2	unbegründet	infundado	infondé • injustifié	DE
@@ -8455,7 +8455,7 @@ c1:226	C1	Berufsgeheimnis	el secreto profesional	secret professionnel	DE
 c1:227	C1	Berufung	la vocación	vocation	LAB
 c1:228	C1	Besatzungsmacht	la potencia ocupante	puissance occupante	DE
 c1:235	C1	beträchtlich	sustancial	substantiel • considérable	LAB
-c1:236	C1	Betriebskosten	los gastos de explotación • los costes de producción	frais d'exploitation • coûts de fonctionnement	DE
+c1:236	C1	Betriebskosten	los gastos de explotación • los costes de producción	frais d'exploitation • coûts de production	DE
 c1:237	C1	Betriebssystem	el sistema operativo	système d'exploitation	DE
 c1:239	C1	bevorstehend	inminente	imminent • proche	LAB
 c1:240	C1	sich bewähren	dar buen resultado	donner de bons résultats • faire ses preuves	LAB
@@ -8560,7 +8560,7 @@ c1:359	C1	Geschäftsjahr	el ejercicio económico	exercice financier • exercice
 c1:360	C1	geschlechtsreif	sexualmente maduro	sexuellement mature • pubère	DE
 c1:362	C1	gesetzgebend	legislativo	législatif	DE
 c1:363	C1	gesetzlos	fuera de la ley	hors-la-loi • illégal	LAB
-c1:364	C1	gesetzmäßig	conforme a la ley • regular	légal • conforme aux lois	DE
+c1:364	C1	gesetzmäßig	conforme a la ley • regular	légal • régulier	DE
 c1:367	C1	Gewinnanteil	la participación en los beneficios	participation aux bénéfices	LAB
 c1:368	C1	Gewissensbisse	los remordimientos de conciencia	remords	DE
 c1:369	C1	gewissermaßen	hasta cierto punto	jusqu'à un certain point • dans une certaine mesure	LAB

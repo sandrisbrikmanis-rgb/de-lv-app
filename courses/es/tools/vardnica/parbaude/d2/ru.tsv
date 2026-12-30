@@ -146,3 +146,29 @@ nr	fails	vieta	spāņu	lēmums	bija	ir	iemesls	kas atzīmēja
 43743	vardi	a1:276	llamarse • significar	ielikts	зваться	означать	Claude: 3. lasījums	CClaude
 44096	vardi	a2:580	el plato • el tribunal	ielikts	еда	суд	Claude: 3. lasījums	CClaude
 49115	vardi	b1:2586	el funicular	ielikts	канатная дорога	фуникулёр	Claude: 3. lasījums	CClaude
+44255	vardi	a2:116	abrirse • salir	ielikts	открываться • открыться	открываться • открыться • всходить • взойти (о солнце)	noz2: trūkst „salir” (uzlēkt)	CClaude
+44411	vardi	a2:63	prender • contagiar	ielikts	прикалывать • приколоть	прикалывать • приколоть • зажигать • зажечь • заражать • заразить	noz2: trūkst „contagiar” (inficēt); „prender” ir arī aizdedzināt	CClaude
+44826	vardi	a2:848	la bola • la esfera	ielikts	пуля • шар	шар • сфера	noz2: „пуля” (šāviņa lode) spāņu valodā ir „bala”, ne „bola”/„esfera”	CClaude
+44955	vardi	a2:65	encender • contratar	ielikts	включать • включить	включать • включить • нанимать • нанять	noz2: trūkst „contratar” (pieņemt darbā)	CClaude
+45026	vardi	b2:1796	parafrasear • reescribir	ielikts	описывать • описать	перефразировать • переписывать • переписать	noz2: trūkst „reescribir” (pārrakstīt); „parafrasear” ir pārfrāzēt, ne „описывать”	CClaude
+45092	vardi	b2:434	presionar • apremiar	ielikts	толкать • толкнуть • торопить • поторопить	давить • надавить • торопить • поторопить	noz2: „толкать” ir grūst (empujar); „presionar” ir spiest	CClaude
+45942	vardi	b1:2365	prepararse • armarse	ielikts	готовиться • подготовиться	готовиться • подготовиться • вооружаться • вооружиться	noz2: trūkst „armarse” (bruņoties)	CClaude
+46145	vardi	b1:213	expedir • exponer	ielikts	выдавать • выдать	выдавать • выдать • выставлять • выставить	noz2: trūkst „exponer” (izstādīt)	CClaude
+46566	vardi	b2:435	la mugre • el barro	ielikts	грязь • глина	грязь	noz2: „глина” ir māls, bet te domāti dubļi; „грязь” sedz gan netīrumus, gan dubļus	CClaude
+46766	vardi	b2:76	el escándalo • la aventura	ielikts	афера • любовная связь	скандал • любовная связь	noz2: „афера” ir krāpniecisks darījums; „escándalo” ir skandāls	CClaude
+47409	vardi	b2:1935	contaminar • infectar	ielikts	загрязнять • загрязнить	загрязнять • загрязнить • заражать • заразить	noz2: trūkst „infectar” (inficēt)	CClaude
+47478	vardi	c1:500	despedir • aprobar	ielikts	прощаться • попрощаться • принять (закон)	провожать • проводить • принять (закон)	noz2: „прощаться” ir „despedirse”; „despedir” ir pavadīt	CClaude
+47482	vardi	b2:1927	destruir • devastar	ielikts	уничтожать • уничтожить • разрушать • разрушить	уничтожать • уничтожить • опустошать • опустошить	noz2: „разрушать” atkārto „destruir”; „devastar” (izpostīt) ir „опустошать”	CClaude
+47537	vardi	b2:1122	engañar • traicionar	ielikts	обманывать • обмануть	обманывать • обмануть • предавать • предать	noz2: trūkst „traicionar” (pievilt, nodot)	CClaude
+47556	vardi	b1:1545	escaso • justo	ielikts	скудный • недостаточный	скудный • едва достаточный	noz2: „justo” ir tikko pietiekams; „недостаточный” ir nepietiekams – pretēja nozīme	CClaude
+48780	vardi	b1:2784	el tramo • la distancia	ielikts	отрезок пути • участок	отрезок пути • расстояние	noz2: trūkst „la distancia” (attālums); abi vārdi nozīmē „el tramo”	CClaude
+49011	vardi	b1:3234	girarse • dirigirse a	ielikts	поворачиваться • повернуться	поворачиваться • повернуться • обращаться • обратиться (к)	noz2: trūkst „dirigirse a” (vērsties pie)	CClaude
+49860	vardi	b2:255	el examinador • el auditor	ielikts	аудитор • ревизор	экзаменатор • аудитор	noz2: trūkst „el examinador” (eksaminētājs); „ревизор” ir tas pats, kas auditors	CClaude
+50073	vardi	b2:485	revisar • mirar a través	ielikts	просматривать • просмотреть • проверять • проверить	просматривать • просмотреть • проверять • проверить • смотреть сквозь	noz2: trūkst „mirar a través” (skatīties cauri)	CClaude
+50341	vardi	b2:911	la importancia • la validez	ielikts	значение • значимость	значение • действительность (документа)	noz2: „la validez” ir derīgums, spēkā esamība; „значимость” atkārto „la importancia”	CClaude
+51739	vardi	c1:279	certificado • inscrito	ielikts	записанный • зарегистрированный	заказной (о письме) • зарегистрированный	noz2: ierakstīts sūtījums krieviski ir „заказной”; „записанный” ir pierakstīts	CClaude
+45186	vardi	b1:2780	apretado • fuerte	ielikts	тугой • крепкий • строгий	тугой • крепкий	noz3: строгий ir „stingrs (par cilvēku, noteikumiem)”, neatbilst ne „ciešs”, ne „spēcīgs”	CClaude
+47696	vardi	b1:2626	hundirse • bajar	ielikts	тонуть • утонуть • погружаться • погрузиться	тонуть • утонуть • погружаться • погрузиться • снижаться • снизиться	noz3: trūkst „bajar” (kristies); тонуть un погружаться abi ir „grimt”	CClaude
+49757	vardi	b2:61	disuadir • enfriar bruscamente	ielikts	отпугивать • отпугнуть • резко охлаждать • резко охладить	отговаривать • отговорить • резко охлаждать • резко охладить	noz3: отпугивать ir „aizbiedēt”; disuadir (atturēt) = отговаривать	CClaude
+50047	vardi	b2:443	irrumpir • exigir	ielikts	пробиваться • пробиться • требовать • потребовать	врываться • ворваться • требовать • потребовать	noz3: пробиваться ir „izlauzties cauri”; irrumpir (ielauzties) = врываться	CClaude
+50136	vardi	b2:593	inaugurar • poner al corriente	ielikts	торжественно открывать • торжественно открыть • посвящать в тайну • посвятить в тайну	торжественно открывать • торжественно открыть • вводить в курс дела • ввести в курс дела	noz3: посвящать в тайну ir „iesvētīt noslēpumā”; „poner al corriente” ir informēt	CClaude

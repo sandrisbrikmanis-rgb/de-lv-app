@@ -345,7 +345,7 @@ a1:9	A1	alles	todo	Alt	DE
 a1:10	A1	alt	viejo	Gammel	DE
 a1:11	A1	Alter	la edad	Alder	DE
 a1:21	A1	aber	pero	Men	DE
-a1:22	A1	achten	respetar • observar	At være opmærksom på • At respektere	DE
+a1:22	A1	achten	respetar • observar	At respektere • At overholde	DE
 a1:25	A1	Album	el álbum	Album	DE
 a1:34	A1	Antenne	la antena	Antenne	DE
 a1:37	A1	Anzug	el traje	Jakkesæt	DE
@@ -1775,7 +1775,7 @@ a2:659	A2	herunterladen	descargar	At downloade • At læsse af	LAB
 a2:145	A2	auftauen	descongelar	At tø op	DE
 a2:235	A2	beschreiben	describir	At beskrive	DE
 b1:2432	B1	schildern	relatar	At beskrive	DE
-b2:1796	B2	umschreiben	parafrasear • reescribir	At omskrive • At beskrive	DE
+b2:1796	B2	umschreiben	parafrasear • reescribir	At omformulere • At omskrive	DE
 a2:1664	A2	Ermäßigung	el descuento	Rabat	DE
 b1:3608	B1	Rabatt	la rebaja	Rabat	DE
 a2:1181	A2	rutschen	resbalar	At glide	DE
@@ -1788,7 +1788,7 @@ b1:1260	B1	hierauf	a continuación	Efter det	DE
 a2:117	A2	aufhalten	retrasar	At forsinke • At udsætte	LAB
 b2:2270	B2	festnehmen	apresar	At anholde	DE
 a2:1614	A2	zurückgeben	devolver	At give tilbage	DE
-b2:2070	B2	wiedergeben	devolver • reproducir	At gengive • At reproducere	DE
+b2:2070	B2	wiedergeben	devolver • reproducir	At give tilbage • At gengive • At reproducere	DE
 a2:599	A2	Gott	el dios	Gud	DE
 b2:2242	B2	Herrgott	el Señor Dios	Vorherre	DE
 a2:344	A2	direkt	directo	Direkte	DE
@@ -3511,7 +3511,7 @@ b2:2097	B2	zuweisen	asignar • destinar	At tildele • At anvise	DE
 b1:2065	B1	Partnerschaft	la colaboración	Samarbejde • Partnerskab	LAB
 b1:3058	B1	Verein	la asociación	Forening	DE
 b1:2451	B1	schlau	astuto	Udspekuleret	DE
-b2:977	B2	gewieft	curtido • hábil	Snu • Durkdreven	DE
+b2:977	B2	gewieft	curtido • hábil	Garvet • Snu	DE
 b1:2951	B1	übernehmen	asumir	At overtage	DE
 b2:2445	B2	antreten	asumir el cargo	At tiltræde	DE
 b1:25	B1	Angelegenheit	el asunto	Sag • Anliggende	DE
@@ -4113,7 +4113,7 @@ b2:1183	B2	knifflig	enrevesado	Kompliceret	DE
 b2:1801	B2	umständlich	engorroso • prolijo	Omstændelig • Besværlig	DE
 b1:3068	B1	Verhalten	el comportamiento	Opførsel	DE
 b1:342	B1	Benehmen	la conducta	Opførsel	DE
-b2:1882	B2	Verfahren	el procedimiento • el proceso	Fremgangsmåde • Procedure	DE
+b2:1882	B2	Verfahren	el procedimiento • el proceso	Fremgangsmåde • Retssag	DE
 b1:3067	B1	sich verhalten	comportarse	At opføre sig	DE
 b1:341	B1	sich benehmen	portarse	At opføre sig	DE
 b1:184	B1	Aufsatz	la redacción	Stil • Redaktion	LAB
@@ -4182,7 +4182,7 @@ b1:1543	B1	knacken	crujir	At knage • At knække	DE
 b1:1275	B1	hinübergehen	cruzar	At krydse • At gå over	LAB
 b2:1125	B2	hinüberfahren	cruzar • transportar	At køre over • At sejle over	DE
 b1:2096	B1	Pflege	el cuidado	Pleje	DE
-b2:855	B2	Fürsorge	el cuidado • la tutela	Omsorg • Forsorg	DE
+b2:855	B2	Fürsorge	el cuidado • la tutela	Omsorg • Værgemål	DE
 b1:3423	B1	Betreuer	el cuidador	Omsorgsperson	DE
 b1:18	B1	anbauen	cultivar	At dyrke	DE
 b2:146	B2	bebauen	cultivar • edificar	At bebygge • At dyrke	DE
@@ -4301,7 +4301,7 @@ b2:1835	B2	untereinander	entre sí	Indbyrdes • Gensidigt	DE
 b1:3414	B1	begeistert	entusiasmado	Begejstret	DE
 b2:654	B2	entzückt	encantado	Henrykt • Hyggeligt at møde dig!	LAB
 b1:291	B1	sich begeistern	entusiasmarse	At blive begejstret	DE
-b2:1611	B2	schwärmen	entusiasmarse • soñar	At sværme • At være begejstret	DE
+b2:1611	B2	schwärmen	entusiasmarse • soñar	At sværme • At drømme	DE
 b1:343	B1	beneiden	envidiar	At misunde	DE
 b1:1397	B1	sich irren	equivocarse	At tage fejl	DE
 b1:755	B1	entkommen	escapar	At undslippe	DE
@@ -5885,7 +5885,7 @@ b2:1619	B2	schwerfällig	pesado	Tung • Kedelig • Klodset	LAB
 b1:2335	B1	rösten	tostar	At riste	DE
 b1:2889	B1	toasten	tostar pan	At riste	DE
 b1:3404	B1	ausrichten	transmitir	At overbringe	DE
-b2:1771	B2	übermitteln	comunicar • remitir	At videregive • At overbringe	DE
+b2:1771	B2	übermitteln	comunicar • remitir	At videregive • At oversende	DE
 c1:160	C1	transportieren	transportar	At transportere	DE
 b1:3688	B1	Transport	el transporte	Transport	DE
 c1:514	C1	Verkehrswesen	el sistema de transporte	Transportvæsen • Trafikvæsen	DE
@@ -6062,7 +6062,7 @@ b2:1981	B2	vollziehen	llevar a efecto	At udføre	DE
 b2:2566	B2	hinrichten	ajusticiar	At henrette	DE
 b2:2752	B2	Exemplar	el ejemplar	Eksemplar	DE
 c1:216	C1	beispielhaft	modélico	Eksemplarisk • Forbilledlig	DE
-b2:467	B2	durcharbeiten	desarrollar • estudiar a fondo	At gennemarbejde • At arbejde sig igennem	DE
+b2:467	B2	durcharbeiten	desarrollar • estudiar a fondo	At udarbejde • At gennemarbejde	DE
 b2:1338	B2	Müllentsorgung	la eliminación de residuos	Bortskaffelse af affald	DE
 b2:1442	B2	pfänden	embargar	At gøre udlæg i • At beslaglægge	DE
 c1:232	C1	beschlagnahmen	incautarse de • confiscar	At beslaglægge • At konfiskere	DE
@@ -6196,7 +6196,7 @@ b2:722	B2	sich erweisen	revelarse como	At vise sig	DE
 b2:2782	B2	offenbaren	revelar	At åbenbare	DE
 b2:630	B2	enthüllen	desvelar	At afsløre • At afdække	DE
 b2:129	B2	Bankraub	el atraco a un banco	Bankrøveri	DE
-b2:1176	B2	kidnappen	secuestrar • tomar como rehén	At kidnappe • At bortføre	DE
+b2:1176	B2	kidnappen	secuestrar • tomar como rehén	At kidnappe • At tage som gidsel	DE
 b2:626	B2	entführen	raptar	At bortføre • At kidnappe	DE
 b2:1381	B2	Niederschlag	el sedimento • la precipitación	Sediment • Nedbør	DE
 b2:280	B2	Bodensatz	los posos	Bundfald • Sediment	DE
@@ -6584,7 +6584,7 @@ b2:197	B2	sich berufen	remitirse a	At påberåbe sig • At henvise til	DE
 b2:198	B2	beruhen	basarse en	At bero på • At være baseret på	DE
 b2:203	B2	beschimpfen	insultar	At skælde ud • At fornærme	DE
 b2:204	B2	sich beschränken	limitarse a	At begrænse sig til	DE
-b2:205	B2	Beschützer	el protector • el/la guardia	Beskytter • Forsvarer	DE
+b2:205	B2	Beschützer	el protector • el/la guardia	Beskytter • Vagt	DE
 b2:207	B2	besessen	obsesionado	Besat • Optaget	DE
 b2:208	B2	besiedeln	poblar	At befolke • At kolonisere	DE
 b2:212	B2	beständig	constante	Bestandig • Konstant	DE
@@ -7404,7 +7404,7 @@ b2:1351	B2	nachgiebig	condescendiente	Eftergivende • Medgørlig	DE
 b2:1353	B2	Nachruf	el obituario	Nekrolog	DE
 b2:1354	B2	Nachsicht	la indulgencia	Tolerance • Forståelse	DE
 b2:1355	B2	nachsitzen	quedarse castigado	At sidde efter	DE
-b2:1356	B2	nachträglich	posterior • adicional	Efterfølgende • Senere	DE
+b2:1356	B2	nachträglich	posterior • adicional	Efterfølgende • Supplerende • Senere	DE
 b2:1358	B2	Nachwort	el epílogo	Efterord • Epilog	DE
 b2:1359	B2	Nährboden	el medio de cultivo	Grobund • Næringssubstrat	DE
 b2:1361	B2	Namensvetter	el tocayo	Navnebror	DE
@@ -7535,7 +7535,7 @@ b2:1531	B2	rückständig	atrasado • moroso	Tilbagestående • I restance	LAB
 b2:1532	B2	Rücktritt	la renuncia	Tilbagetræden • Fratræden	DE
 b2:1534	B2	rühmen	elogiar • jactarse de	At rose • At prale af	DE
 b2:1535	B2	rührselig	sentimental	Sentimental	DE
-b2:1537	B2	Rüstung	el armamento • el rearme	Oprustning • Rustning	DE
+b2:1537	B2	Rüstung	el armamento • el rearme	Bevæbning • Oprustning	DE
 b2:1538	B2	Sabotage	el sabotaje	Sabotage	DE
 b2:1542	B2	sächlich	neutro	Intetkøn	DE
 b2:1543	B2	Sägewerk	el aserradero	Savværk	DE
@@ -7621,7 +7621,7 @@ b2:1648	B2	Skalpell	el bisturí	Skalpel	DE
 b2:1651	B2	Söldner	el mercenario	Lejesoldat	DE
 b2:1652	B2	solidarisch	solidario	Solidarisk	DE
 b2:1653	B2	Sonde	la sonda	Sonde	DE
-b2:1654	B2	Sonderausgabe	la edición especial • la emisión especial	Særudgave • Specialudgave	DE
+b2:1654	B2	Sonderausgabe	la edición especial • la emisión especial	Særudgave • Særudsendelse	DE
 b2:1655	B2	Sonderfall	el caso excepcional	Særtilfælde • Undtagelsestilfælde	DE
 b2:1656	B2	Sonnenuhr	el reloj de sol	Solur	DE
 b2:1657	B2	Sonnenwende	el solsticio	Solhverv	DE
@@ -7690,7 +7690,7 @@ b2:1741	B2	Tragbahre	la camilla	Båre	DE
 b2:1742	B2	Trägerrakete	el cohete portador	Bæreraket	DE
 b2:1744	B2	Transvestit	el travesti	Transvestit	DE
 b2:1745	B2	Trauma	el trauma	Trauma	DE
-b2:1746	B2	treffend	acertado • significativo	Rammende • Træffende	DE
+b2:1746	B2	treffend	acertado • significativo	Rammende • Betegnende	DE
 b2:1747	B2	Tretmine	la mina antipersonal	Personelmine • Landmine	DE
 b2:1749	B2	treulos	desleal	Troløs • Utro	DE
 b2:1750	B2	Triebkraft	la fuerza motriz	Drivkraft	DE
@@ -7739,7 +7739,7 @@ b2:1829	B2	Unkosten	los gastos	Udgifter	DE
 b2:1830	B2	unmenschlich	inhumano	Umenneskelig	DE
 b2:1832	B2	Unstimmigkeit	la discrepancia	Uoverensstemmelse • Uenighed	DE
 b2:1834	B2	unterdrücken	reprimir	At undertrykke • At kvæle	DE
-b2:1836	B2	Untergang	el ocaso • el colapso	Undergang • Sammenbrud	DE
+b2:1836	B2	Untergang	el ocaso • el colapso	Solnedgang • Undergang • Sammenbrud	DE
 b2:1837	B2	Untergrund	la clandestinidad	Undergrund	DE
 b2:1838	B2	Unterhalt	la manutención • el sustento	Underhold • Forsørgelse	DE
 b2:1839	B2	unterirdisch	subterráneo	Underjordisk	DE
@@ -8455,13 +8455,13 @@ c1:226	C1	Berufsgeheimnis	el secreto profesional	Tavshedspligt • Erhvervshemme
 c1:227	C1	Berufung	la vocación	Appel • Kald	DE
 c1:228	C1	Besatzungsmacht	la potencia ocupante	Besættelsesmagt	DE
 c1:235	C1	beträchtlich	sustancial	Betydelig • Betragtelig	DE
-c1:236	C1	Betriebskosten	los gastos de explotación • los costes de producción	Driftsomkostninger • Driftsudgifter	DE
+c1:236	C1	Betriebskosten	los gastos de explotación • los costes de producción	Driftsomkostninger • Produktionsomkostninger	DE
 c1:237	C1	Betriebssystem	el sistema operativo	Styresystem	DE
 c1:239	C1	bevorstehend	inminente	Forestående • Kommende	DE
 c1:240	C1	sich bewähren	dar buen resultado	At vise sig egnet • At holde stik	DE
 c1:241	C1	Beweismaterial	el material probatorio	Bevismateriale	DE
 c1:242	C1	sich bewerben	presentar una candidatura • solicitar un puesto	At søge • At ansøge	DE
-c1:243	C1	Bezugsperson	la persona de referencia • la persona cercana	Kontaktperson • Omsorgsperson	DE
+c1:243	C1	Bezugsperson	la persona de referencia • la persona cercana	Kontaktperson • Nærtstående	DE
 c1:244	C1	Bildhauerkunst	la escultura	Skulptur	DE
 c1:245	C1	Bilanz	el balance	Balance	DE
 c1:246	C1	Finanzblockade	el bloqueo financiero	Finansiel blokade	DE

@@ -83,7 +83,7 @@ a1:177	A1	fast	casi	quasi	DE
 a2:222	A2	beinahe	por poco	per poco • quasi	LAB
 a1:19	A1	Abendessen	la cena	cena	DE
 a1:743	A1	geschlossen	cerrado	chiuso	DE
-c1:522	C1	verschlossen	cerrado con llave • reservado	chiuso • riservato	DE
+c1:522	C1	verschlossen	cerrado con llave • reservado	chiuso a chiave • riservato	DE
 a1:673	A1	zumachen	cerrar	chiudere	DE
 a2:1228	A2	schließen	clausurar	chiudere	DE
 a1:63	A1	Auto	el coche	macchina • auto	DE
@@ -279,7 +279,7 @@ a2:1046	A2	Ort	el lugar	luogo	DE
 a1:416	A1	Montag	el lunes	lunedì	DE
 a2:1693	A2	montags	los lunes	il lunedì	DE
 a1:102	A1	Bleistift	el lápiz	matita	DE
-b1:2755	B1	Stift	el lápiz • el instrumento de escritura	matita • penna	DE
+b1:2755	B1	Stift	el lápiz • el instrumento de escritura	matita • strumento per scrivere	DE
 a1:513	A1	schlecht	malo	cattivo • brutto	DE
 a2:1230	A2	schlimm	grave	grave • serio	LAB
 a2:277	A2	böse	malvado • enfadado	cattivo • arrabbiato	DE
@@ -315,7 +315,7 @@ a1:763	A1	später	más tarde	più tardi	DE
 a1:39	A1	Apfelsine	la naranja	arancia	DE
 a1:106	A1	brauchen	necesitar	avere bisogno di	DE
 a2:229	A2	benötigen	necesitar • ser necesario	avere bisogno di • necessitare	DE
-b2:147	B2	bedürfen	precisar • ser necesario	aver bisogno di • richiedere	DE
+b2:147	B2	bedürfen	precisar • ser necesario	aver bisogno di • essere necessario	DE
 a1:308	A1	kein	ninguno	nessuno	DE
 a1:436	A1	nein	no	no	DE
 a1:18	A1	Abend	la tarde	pomeriggio • sera	LAB
@@ -845,7 +845,7 @@ b1:258	B1	Becken	el vaso de piscina	vasca della piscina	LAB
 a1:775	A1	Wohnung	el piso	appartamento • piano	LAB
 a1:475	A1	Pflanze	la planta	pianta • piano	LAB
 a1:595	A1	Teller	el plato	piatto	DE
-a2:580	A2	Gericht	el plato • el tribunal	piatto • pietanza	DE
+a2:580	A2	Gericht	el plato • el tribunal	piatto • tribunale	DE
 a1:654	A1	wenig	poco	poco	DE
 a1:92	A1	bisschen	un poco	un po'	DE
 a1:150	A1	dürfen	poder	potere • avere il permesso di	DE
@@ -1097,7 +1097,7 @@ b1:2734	B1	steigern	incrementar	aumentare • incrementare	DE
 b1:3065	B1	vergrößern	ampliar	ampliare • ingrandire	LAB
 b1:3066	B1	sich vergrößern	aumentar	ingrandirsi • aumentare	DE
 b1:793	B1	erhöhen	elevar	elevare • alzare	LAB
-b2:1920	B2	vermehren	multiplicar • reproducir	aumentare • moltiplicare	DE
+b2:1920	B2	vermehren	multiplicar • reproducir	moltiplicare • riprodurre	DE
 a2:1034	A2	obwohl	aunque	benché • sebbene	DE
 b1:3330	B1	obwohl	si bien	sebbene • benché	DE
 b2:1393	B2	obgleich	aun cuando	anche se • sebbene	LAB
@@ -1399,7 +1399,7 @@ a2:545	A2	Fußballspieler	el/la futbolista	calciatore	DE
 a2:547	A2	Fußgänger	el peatón	pedone	DE
 a2:550	A2	Galerie	la galería	galleria	DE
 a2:552	A2	Gans	el ganso	oca	DE
-a2:554	A2	Garderobe	el guardarropa • el vestuario	guardaroba • camerino	DE
+a2:554	A2	Garderobe	el guardarropa • el vestuario	guardaroba • spogliatoio	DE
 a2:556	A2	Gärtner	el jardinero	giardiniere	DE
 a2:557	A2	Gas	el gas	gas	DE
 a2:558	A2	Gasse	el callejón	vicolo	DE
@@ -1575,7 +1575,7 @@ a2:844	A2	Kreditkarte	la tarjeta de crédito	carta di credito	DE
 a2:845	A2	Kreis	el círculo	cerchio	DE
 a2:846	A2	Kreuz	la cruz	croce	DE
 a2:847	A2	Krieg	la guerra	guerra	DE
-a2:848	A2	Kugel	la bola • la esfera	palla • proiettile	DE
+a2:848	A2	Kugel	la bola • la esfera	palla • sfera	DE
 a2:849	A2	Kugelschreiber	el bolígrafo	penna a sfera	DE
 a2:851	A2	kühlen	enfriar	raffreddare • rinfrescare	DE
 a2:852	A2	Kunst	el arte	arte	DE
@@ -1635,7 +1635,7 @@ a2:23	A2	Acker	el campo de cultivo	campo coltivato	LAB
 a2:474	A2	Feld	el campo	campo	DE
 b1:353	B1	Bereich	el ámbito	settore • ambito	DE
 b1:994	B1	Gebiet	el ámbito • la región	settore • territorio	DE
-b2:809	B2	Flur	el campo • el descampado	campagna • campi	DE
+b2:809	B2	Flur	el campo • el descampado	campo • spiazzo	DE
 a2:756	A2	Kanal	el canal	canale	DE
 b1:2318	B1	Rinne	la canaleta	canaletta • grondaia	LAB
 a2:11	A2	absagen	cancelar	disdire • annullare	DE
@@ -1775,7 +1775,7 @@ a2:659	A2	herunterladen	descargar	scaricare	DE
 a2:145	A2	auftauen	descongelar	scongelare • disgelare	DE
 a2:235	A2	beschreiben	describir	descrivere	DE
 b1:2432	B1	schildern	relatar	raccontare • descrivere	LAB
-b2:1796	B2	umschreiben	parafrasear • reescribir	descrivere • parafrasare	DE
+b2:1796	B2	umschreiben	parafrasear • reescribir	parafrasare • riscrivere	DE
 a2:1664	A2	Ermäßigung	el descuento	riduzione	DE
 b1:3608	B1	Rabatt	la rebaja	ribasso • sconto	LAB
 a2:1181	A2	rutschen	resbalar	scivolare	DE
@@ -1824,7 +1824,7 @@ a2:348	A2	Dokument	el documento	documento	DE
 b2:1862	B2	Urkunde	el documento oficial	documento ufficiale • atto	LAB
 a2:1569	A2	wehtun	doler	fare male	DE
 a2:1568	A2	weh	doloroso	doloroso	DE
-b2:1592	B2	schmerzlich	doloroso • triste	doloroso • penoso	DE
+b2:1592	B2	schmerzlich	doloroso • triste	doloroso • triste	DE
 a2:1730	A2	Süßigkeiten	los dulces	dolciumi	DE
 b1:1962	B1	Naschwerk	la golosina	dolciume • leccornia	LAB
 a2:1258	A2	schwach	débil	debole	DE
@@ -2488,7 +2488,7 @@ b1:3496	B1	gleichfalls	lo mismo digo	altrettanto	DE
 a2:980	A2	nachmachen	copiar	copiare • imitare	LAB
 b1:1343	B1	imitieren	imitar	imitare	DE
 a2:1141	A2	Reich	el imperio • el reino	impero • regno	DE
-b2:1513	B2	Reich	el imperio • el Estado	impero • regno	DE
+b2:1513	B2	Reich	el imperio • el Estado	impero • Stato	DE
 a2:1139	A2	Regenmantel	el impermeable	impermeabile	DE
 b1:3197	B1	wasserdicht	estanco	stagno • impermeabile	LAB
 a2:108	A2	aufdrängen	imponer	imporre	LAB
@@ -2543,7 +2543,7 @@ b1:3763	B1	Zeile	el renglón	riga	DE
 a2:497	A2	Fleck	la mancha	macchia	DE
 a2:907	A2	Make-up	el maquillaje	trucco	DE
 a2:914	A2	Marke	la marca	marca • marchio	DE
-a2:129	A2	Aufmarsch	la marcha • la manifestación	sfilata • corteo	DE
+a2:129	A2	Aufmarsch	la marcha • la manifestación	corteo • manifestazione	DE
 b2:2554	B2	Marsch	la marcha	marcia	DE
 a2:919	A2	Mathematik	las matemáticas	matematica	DE
 a2:918	A2	Material	el material	materiale	DE
@@ -2615,7 +2615,7 @@ a2:306	A2	Chance	la oportunidad • la posibilidad	opportunità • possibilità
 b1:1046	B1	Gelegenheit	la oportunidad	occasione • opportunità	DE
 a2:1045	A2	Ordnung	el orden	ordine	DE
 a2:61	A2	Anordnung	la orden • la disposición	ordine • disposizione	DE
-b2:1410	B2	Order	la orden • el encargo	ordine • disposizione	DE
+b2:1410	B2	Order	la orden • el encargo	ordine • incarico	DE
 b2:683	B2	Erlass	el decreto • la condonación	decreto • condono	LAB
 b2:875	B2	Gebot	el mandato • el mandamiento	comando • comandamento	LAB
 a2:1044	A2	ordnen	ordenar	ordinare • sistemare	DE
@@ -2756,7 +2756,7 @@ a2:1159	A2	Restaurant	el restaurante	ristorante	DE
 a2:897	A2	Lokal	el restaurante • el bar	ristorante • bar	LAB
 a2:1158	A2	Rest	el resto • el retal	resto • ritaglio	LAB
 c1:491	C1	Überbleibsel	el resto • el vestigio	residuo • avanzo	DE
-a2:6	A2	abgemacht	acordado • resuelto	concordato • deciso	LAB
+a2:6	A2	abgemacht	acordado • resuelto	concordato • risolto	LAB
 b2:2075	B2	zielbewusst	resuelto	risoluto • determinato	DE
 a2:1756	A2	Zeitschrift	la revista	rivista	DE
 a2:1375	A2	stehlen	robar	rubare	DE
@@ -3493,7 +3493,7 @@ b2:2267	B2	bewaffnen	armar	armare	DE
 b1:1518	B1	klarkommen	arreglárselas	cavarsela	DE
 b1:3776	B1	zurechtkommen	desenvolverse	cavarsela	DE
 b1:1556	B1	knüllen	estrujar	spiegazzare • strizzare	LAB
-b2:1536	B2	runzeln	arrugar • fruncir	corrugare • aggrottare	DE
+b2:1536	B2	runzeln	arrugar • fruncir	spiegazzare • aggrottare	DE
 b1:1670	B1	künstlich	artificial	artificiale	DE
 b2:898	B2	gekünstelt	forzado	forzato • artificioso	LAB
 b1:1905	B1	Moosbeere	el arándano rojo	mirtillo palustre	DE
@@ -3511,7 +3511,7 @@ b2:2097	B2	zuweisen	asignar • destinar	assegnare • destinare	DE
 b1:2065	B1	Partnerschaft	la colaboración	collaborazione • partenariato	LAB
 b1:3058	B1	Verein	la asociación	associazione • club	DE
 b1:2451	B1	schlau	astuto	furbo • astuto	DE
-b2:977	B2	gewieft	curtido • hábil	scaltro • furbo	DE
+b2:977	B2	gewieft	curtido • hábil	temprato • abile	DE
 b1:2951	B1	übernehmen	asumir	assumere • rilevare	DE
 b2:2445	B2	antreten	asumir el cargo	entrare in carica • assumere l'incarico	LAB
 b1:25	B1	Angelegenheit	el asunto	faccenda • questione	DE
@@ -3641,7 +3641,7 @@ b1:995	B1	gebildet	culto	colto • istruito	DE
 b1:996	B1	Gebirge	la cordillera	catena montuosa • montagne	DE
 b1:997	B1	gebogen	arqueado	arcuato • curvo	LAB
 b1:1000	B1	Gebrauchsanweisung	el manual de instrucciones	manuale di istruzioni • istruzioni per l'uso	LAB
-b1:1002	B1	gebunden	atado • encuadernado	legato • vincolato	DE
+b1:1002	B1	gebunden	atado • encuadernado	legato • rilegato	DE
 b1:1003	B1	Geburt	el nacimiento	nascita • parto	DE
 b1:1007	B1	Gedränge	la aglomeración	calca • ressa	DE
 b1:1008	B1	gedruckt	impreso	stampato	DE
@@ -4158,7 +4158,7 @@ b1:3048	B1	verbrauchen	consumir	consumare	DE
 b1:3047	B1	Verbrauch	el consumo	consumo	DE
 b1:450	B1	Buchhalter	el/la contable	contabile • ragioniere	DE
 b1:3721	B1	verschmutzen	contaminar	inquinare	DE
-b2:1935	B2	verseuchen	contaminar • infectar	contaminare • inquinare	DE
+b2:1935	B2	verseuchen	contaminar • infectar	inquinare • infettare	DE
 b1:754	B1	enthalten	contener	contenere	DE
 b2:2746	B2	beinhalten	incluir	includere • contenere	LAB
 b1:1028	B1	Gehalt	el contenido	contenuto • tenore	DE
@@ -4182,7 +4182,7 @@ b1:1543	B1	knacken	crujir	scricchiolare • crepitare	DE
 b1:1275	B1	hinübergehen	cruzar	attraversare	LAB
 b2:1125	B2	hinüberfahren	cruzar • transportar	attraversare • traghettare	LAB
 b1:2096	B1	Pflege	el cuidado	cura • manutenzione	DE
-b2:855	B2	Fürsorge	el cuidado • la tutela	cura • assistenza	DE
+b2:855	B2	Fürsorge	el cuidado • la tutela	cura • tutela	DE
 b1:3423	B1	Betreuer	el cuidador	badante	DE
 b1:18	B1	anbauen	cultivar	coltivare	DE
 b2:146	B2	bebauen	cultivar • edificar	coltivare • edificare	DE
@@ -4231,7 +4231,7 @@ c1:500	C1	verabschieden	despedir • aprobar	congedare • approvare	DE
 b1:3392	B1	aufwachen	despertarse	svegliarsi	DE
 b1:2654	B1	sorglos	despreocupado	spensierato	DE
 b1:3767	B1	zerstören	destruir	distruggere	DE
-b2:1927	B2	vernichten	destruir • devastar	distruggere • annientare	DE
+b2:1927	B2	vernichten	destruir • devastar	distruggere • devastare	DE
 b1:3028	B1	unverschämt	desvergonzado	sfacciato • sfrontato	DE
 b1:943	B1	frech	insolente	sfacciato • insolente	DE
 b1:2978	B1	Umleitung	el desvío	deviazione	DE
@@ -4286,7 +4286,7 @@ b1:3314	B1	Energie	la energía	energia	DE
 b2:1725	B2	Tatkraft	el empuje	slancio • energia	LAB
 b1:2864	B1	täuschen	inducir a error	indurre in errore • ingannare	LAB
 b1:412	B1	betrügen	estafar	truffare • imbrogliare	LAB
-b2:1122	B2	hintergehen	engañar • traicionar	ingannare • raggirare	DE
+b2:1122	B2	hintergehen	engañar • traicionar	ingannare • tradire	DE
 b2:2259	B2	reinlegen	engañar con un ardid	ingannare con un'astuzia • fregare	LAB
 b1:1102	B1	gewaltig	enorme	enorme • immenso	DE
 b1:2997	B1	ungeheuer	descomunal	smisurato • enorme	LAB
@@ -5529,7 +5529,7 @@ b1:2774	B1	Stoßzahn	el colmillo	zanna	DE
 b1:2775	B1	stottern	tartamudear	balbettare	DE
 b1:2777	B1	Strahl	el haz	raggio • fascio	DE
 b1:2782	B1	Straßenverkehrsordnung	el reglamento de circulación	codice della strada	DE
-b1:2784	B1	Strecke	el tramo • la distancia	tratto • percorso	DE
+b1:2784	B1	Strecke	el tramo • la distancia	tratto • distanza	DE
 b1:2786	B1	Streich	la broma	scherzo • burla	DE
 b1:2790	B1	Streik	la huelga	sciopero	DE
 b1:2791	B1	streiken	hacer huelga	scioperare	DE
@@ -5892,7 +5892,7 @@ c1:514	C1	Verkehrswesen	el sistema de transporte	sistema dei trasporti • trasp
 b1:1546	B1	knattern	tabletear	crepitare • scoppiettare	DE
 b2:2735	B2	klappern	traquetear	sferragliare	DE
 b1:3084	B1	verlegen	trasladar • aplazar	trasferire • rinviare	DE
-b2:1765	B2	überführen	trasladar • probar la culpabilidad	trasferire • trasportare	DE
+b2:1765	B2	überführen	trasladar • probar la culpabilidad	trasferire • provare la colpevolezza	DE
 b2:2313	B2	umlegen	recolocar	spostare • ricollocare	LAB
 b1:2127	B1	Plunder	los cachivaches	cianfrusaglie	DE
 b2:2372	B2	Kram	los trastos	cianfrusaglie	DE
@@ -6559,7 +6559,7 @@ b2:154	B2	begnadigen	indultar	graziare	DE
 b2:155	B2	sich begnügen	conformarse con	accontentarsi di	LAB
 b2:156	B2	begünstigen	favorecer	favorire	LAB
 b2:158	B2	beharren	mantenerse firme	restare fermo • insistere	LAB
-b2:161	B2	Beihilfe	la ayuda estatal • el complemento	sussidio • sovvenzione	DE
+b2:161	B2	Beihilfe	la ayuda estatal • el complemento	sussidio • supplemento	DE
 b2:162	B2	beiläufig	casual	casuale • fortuito	LAB
 b2:163	B2	beispiellos	sin precedentes	senza precedenti	LAB
 b2:168	B2	beizen	decapar • teñir	mordenzare • decapare	DE
@@ -6584,7 +6584,7 @@ b2:197	B2	sich berufen	remitirse a	richiamarsi a • appellarsi a	DE
 b2:198	B2	beruhen	basarse en	basarsi su • fondarsi su	LAB
 b2:203	B2	beschimpfen	insultar	insultare • ingiuriare	DE
 b2:204	B2	sich beschränken	limitarse a	limitarsi a	LAB
-b2:205	B2	Beschützer	el protector • el/la guardia	protettore • difensore	DE
+b2:205	B2	Beschützer	el protector • el/la guardia	protettore • guardia	DE
 b2:207	B2	besessen	obsesionado	ossessionato	LAB
 b2:208	B2	besiedeln	poblar	popolare • colonizzare	DE
 b2:212	B2	beständig	constante	costante • stabile	DE
@@ -7006,7 +7006,7 @@ b2:776	B2	Feldmesser	el topógrafo	agrimensore	DE
 b2:777	B2	Ferkel	el lechón	maialino • porcellino	DE
 b2:778	B2	fernstudieren	estudiar a distancia	studiare a distanza	DE
 b2:779	B2	Fernstudium	la enseñanza a distancia	insegnamento a distanza	LAB
-b2:782	B2	Festigkeit	la dureza • la resistencia	solidità • resistenza	DE
+b2:782	B2	Festigkeit	la dureza • la resistencia	durezza • resistenza	DE
 b2:784	B2	Festung	la fortaleza	fortezza	DE
 b2:785	B2	Fetzen	el jirón	brandello • straccio	DE
 b2:786	B2	feuerfest	ignífugo	ignifugo • resistente al fuoco	DE
@@ -7359,7 +7359,7 @@ b2:1291	B2	Maschinenbau	la ingeniería mecánica	ingegneria meccanica • costru
 b2:1292	B2	Maskenbildner	el caracterizador	truccatore	DE
 b2:1293	B2	Massaker	la masacre	massacro • strage	DE
 b2:1294	B2	Massenware	el producto de consumo masivo	prodotto di largo consumo	LAB
-b2:1295	B2	maßlos	desmesurado • ilimitado	smisurato • eccessivo	DE
+b2:1295	B2	maßlos	desmesurado • ilimitado	smisurato • illimitato	DE
 b2:1296	B2	Materialismus	el materialismo	materialismo	DE
 b2:1297	B2	Matinee	la función matinal	spettacolo mattutino	DE
 b2:1298	B2	mechanisieren	mecanizar	meccanizzare	DE
@@ -7690,7 +7690,7 @@ b2:1741	B2	Tragbahre	la camilla	barella	DE
 b2:1742	B2	Trägerrakete	el cohete portador	razzo vettore	LAB
 b2:1744	B2	Transvestit	el travesti	travestito	DE
 b2:1745	B2	Trauma	el trauma	trauma	DE
-b2:1746	B2	treffend	acertado • significativo	calzante • azzeccato	DE
+b2:1746	B2	treffend	acertado • significativo	azzeccato • significativo	DE
 b2:1747	B2	Tretmine	la mina antipersonal	mina antiuomo	DE
 b2:1749	B2	treulos	desleal	infedele • sleale	DE
 b2:1750	B2	Triebkraft	la fuerza motriz	forza motrice	DE
@@ -7721,7 +7721,7 @@ b2:1794	B2	Umriss	el contorno	contorno • sagoma	DE
 b2:1797	B2	umschulen	recualificar profesionalmente	riqualificare professionalmente	LAB
 b2:1800	B2	umsiedeln	reasentar por la fuerza	trasferire forzatamente	LAB
 b2:1805	B2	unangebracht	fuera de lugar	fuori luogo • inopportuno	DE
-b2:1806	B2	unanständig	indecente • grosero	indecente • sconveniente	DE
+b2:1806	B2	unanständig	indecente • grosero	indecente • maleducato	DE
 b2:1807	B2	unaufhörlich	incesante	incessante • continuo	DE
 b2:1809	B2	unbebaut	sin cultivar • sin edificar	incolto • non edificato	DE
 b2:1812	B2	unbegründet	infundado	infondato	DE
@@ -7782,13 +7782,13 @@ b2:1897	B2	Verhör	el interrogatorio	interrogatorio	DE
 b2:1899	B2	sich verhören	oír mal	sentire male • capire male	LAB
 b2:1902	B2	Verleger	el editor	editore	DE
 b2:1904	B2	Vermächtnis	el legado • el testamento	lascito • testamento	LAB
-b2:1906	B2	Vermögen	el patrimonio • la capacidad	patrimonio • beni	DE
+b2:1906	B2	Vermögen	el patrimonio • la capacidad	patrimonio • capacità	DE
 b2:1908	B2	Vernehmung	el interrogatorio policial	interrogatorio di polizia	LAB
 b2:1909	B2	Verrat	la traición	tradimento	DE
 b2:1910	B2	Vers	el verso	verso • strofa	DE
 b2:1911	B2	Versager	el fracasado	fallito	LAB
 b2:1912	B2	Verschluss	el cierre • la cerradura	chiusura • serratura	LAB
-b2:1914	B2	verkommen	deteriorarse • descarriarse	andare in rovina • degradarsi	DE
+b2:1914	B2	verkommen	deteriorarse • descarriarse	degradarsi • traviarsi	DE
 b2:1915	B2	verkörpern	encarnar	incarnare • impersonare	DE
 b2:1916	B2	verkraften	sobrellevar	sopportare • reggere	LAB
 b2:1919	B2	verleumden	difamar	calunniare • diffamare	DE
@@ -8470,7 +8470,7 @@ c1:248	C1	Blutsverwandte	el/la pariente consanguíneo	parente consanguineo	LAB
 c1:249	C1	Botschafter	el embajador	ambasciatore	DE
 c1:251	C1	Computersprache	el lenguaje informático	linguaggio informatico	DE
 c1:252	C1	Dachgepäckträger	la baca	portapacchi da tetto	DE
-c1:255	C1	dauerhaft	duradero • resistente	durevole • duraturo	DE
+c1:255	C1	dauerhaft	duradero • resistente	duraturo • resistente	DE
 c1:256	C1	dazwischenkommen	surgir • interponerse	sopraggiungere • intromettersi	DE
 c1:257	C1	Haushaltsdefizit	el déficit presupuestario	deficit di bilancio	DE
 c1:258	C1	Zolldeklaration	la declaración aduanera	dichiarazione doganale	DE
@@ -8564,7 +8564,7 @@ c1:364	C1	gesetzmäßig	conforme a la ley • regular	conforme alla legge • re
 c1:367	C1	Gewinnanteil	la participación en los beneficios	quota degli utili	DE
 c1:368	C1	Gewissensbisse	los remordimientos de conciencia	rimorsi di coscienza	DE
 c1:369	C1	gewissermaßen	hasta cierto punto	fino a un certo punto • in un certo senso	LAB
-c1:370	C1	glaubhaft	creíble • convincente	credibile • attendibile	DE
+c1:370	C1	glaubhaft	creíble • convincente	credibile • convincente	DE
 c1:371	C1	gleichberechtigt	en igualdad de derechos	con pari diritti	LAB
 c1:373	C1	Grenzverletzung	la violación de la frontera	violazione di confine	DE
 c1:374	C1	Grundgesetz	la ley fundamental	legge fondamentale • costituzione	DE

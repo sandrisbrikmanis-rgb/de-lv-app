@@ -172,7 +172,7 @@ a1:14	A1	anfangen	empezar	byrja	DE
 a1:77	A1	beginnen	comenzar	byrja • hefja	DE
 a2:1362	A2	starten	arrancar	ræsa • setja í gang	LAB
 b2:2306	B2	losgehen	dar comienzo	byrja	DE
-b2:25	B2	anbrechen	empezar • forzar	hefjast • opna	DE
+b2:25	B2	anbrechen	empezar • forzar	hefjast • brjóta upp	DE
 b2:2708	B2	loslegen	ponerse manos a la obra	hefjast handa	LAB
 a1:12	A1	an	junto a	við hliðina á • við	LAB
 a1:295	A1	in	en • a	í • inn í	DE
@@ -607,7 +607,7 @@ a1:467	A1	Ostern	la Pascua de Resurrección	páskar	DE
 a1:468	A1	Paar	el par • la pareja	par	DE
 a1:469	A1	Papier	el papel	pappír	DE
 a1:470	A1	Park	el parque	almenningsgarður	DE
-a1:471	A1	passen	servir • quedar bien	passa • henta	DE
+a1:471	A1	passen	servir • quedar bien	passa • fara vel	DE
 a1:474	A1	Pferd	el caballo	hestur	DE
 a1:476	A1	Pizza	la pizza	pitsa	DE
 a1:477	A1	Plan	el plan	áætlun	DE
@@ -793,7 +793,7 @@ a1:776	A1	Wort	la palabra	orð	DE
 a1:779	A1	Zeitung	el periódico	dagblað	DE
 a2:0	A2	ab und zu	de vez en cuando	öðru hverju • stundum	DE
 a2:1	A2	Abenteuer	la aventura	ævintýri	DE
-a2:8	A2	holen	traer • ir a buscar	sækja • ná í	DE
+a2:8	A2	holen	traer • ir a buscar	koma með • sækja	DE
 a2:10	A2	abreisen	partir	fara • leggja af stað	DE
 a2:18	A2	Abteil	el compartimento	klefi	DE
 a2:20	A2	abwesend	ausente	fjarverandi	DE
@@ -959,7 +959,7 @@ a2:1637	A2	auch	asimismo	líka • einnig	DE
 a2:370	A2	ebenfalls	igualmente	einnig • sömuleiðis	DE
 a1:569	A1	spät	tardío	seinn • síðbúinn	LAB
 a1:590	A1	Tasse	la taza	bolli	DE
-a2:211	A2	Becher	el vaso • la taza	bolli • krús	DE
+a2:211	A2	Becher	el vaso • la taza	glas • bolli	DE
 a1:271	A1	Handy	el teléfono móvil	farsími	DE
 a1:205	A1	früh	temprano	snemma	DE
 b1:959	B1	frühzeitig	oportuno	tímabær • heppilegur	LAB
@@ -1091,7 +1091,7 @@ a2:1365	A2	Stau	el atasco de tráfico	umferðarteppa	DE
 c1:172	C1	Verkehrsstau	la retención de tráfico	umferðarteppa	DE
 a2:100	A2	attraktiv	atractivo	aðlaðandi	DE
 b1:2280	B1	reizvoll	encantador	heillandi • aðlaðandi	LAB
-b2:85	B2	Anmut	la gracia • la belleza	þokki • yndisþokki	DE
+b2:85	B2	Anmut	la gracia • la belleza	þokki • fegurð	DE
 a2:1612	A2	zunehmen	ganar peso	þyngjast	DE
 b1:2734	B1	steigern	incrementar	auka • hækka	DE
 b1:3065	B1	vergrößern	ampliar	stækka	DE
@@ -1853,7 +1853,7 @@ a2:391	A2	einschalten	encender	kveikja á	DE
 a2:45	A2	anheizen	encender el fuego	kynda	DE
 a2:75	A2	anzünden	prender fuego	kveikja í	DE
 b1:3288	B1	zünden	prender	kveikja í	DE
-b2:625	B2	entflammen	inflamar • entusiasmar	kveikja í • vekja áhuga	LAB
+b2:625	B2	entflammen	inflamar • entusiasmar	kveikja í • hrífa	LAB
 a2:1370	A2	Stecker	la clavija	kló	DE
 b1:3655	B1	Steckdose	la toma de corriente	innstunga	DE
 a2:324	A2	darauf	encima • después	á því • eftir það	DE
@@ -3315,7 +3315,7 @@ b1:3152	B1	vorkommen	ocurrir	gerast • koma fyrir	DE
 b1:3340	B1	sich ereignen	acontecer	gerast • eiga sér stað	DE
 b2:2857	B2	widerfahren	sucederle	henda	DE
 a2:1240	A2	Schmutz	la suciedad	óhreinindi	DE
-b2:435	B2	Dreck	la mugre • el barro	skítur • óhreinindi	DE
+b2:435	B2	Dreck	la mugre • el barro	óhreinindi • drulla	DE
 a2:272	A2	Boden	el suelo • la tierra	gólf • jörð	DE
 a2:546	A2	Fußboden	el suelo	gólf	DE
 a2:1224	A2	Schlaf	el sueño	svefn • draumur	LAB
@@ -3515,7 +3515,7 @@ b2:977	B2	gewieft	curtido • hábil	reyndur • slyngur	DE
 b1:2951	B1	übernehmen	asumir	taka við • yfirtaka	DE
 b2:2445	B2	antreten	asumir el cargo	taka við	DE
 b1:25	B1	Angelegenheit	el asunto	mál	DE
-b2:76	B2	Affäre	el escándalo • la aventura	mál • ástarævintýri	DE
+b2:76	B2	Affäre	el escándalo • la aventura	hneykslismál • ástarævintýri	DE
 b1:1558	B1	knüpfen	anudar	hnýta	DE
 b1:2503	B1	schnüren	atar	reima • binda	DE
 b2:2381	B2	fesseln	amarrar	binda	DE
@@ -4182,7 +4182,7 @@ b1:1543	B1	knacken	crujir	bresta • braka	DE
 b1:1275	B1	hinübergehen	cruzar	fara yfir	DE
 b2:1125	B2	hinüberfahren	cruzar • transportar	fara yfir • aka yfir	DE
 b1:2096	B1	Pflege	el cuidado	umhirða • umönnun	DE
-b2:855	B2	Fürsorge	el cuidado • la tutela	umhyggja • umönnun	DE
+b2:855	B2	Fürsorge	el cuidado • la tutela	umhyggja • forsjá	DE
 b1:3423	B1	Betreuer	el cuidador	umönnunaraðili • umsjónarmaður	DE
 b1:18	B1	anbauen	cultivar	rækta	DE
 b2:146	B2	bebauen	cultivar • edificar	rækta • byggja á	DE
@@ -4301,7 +4301,7 @@ b2:1835	B2	untereinander	entre sí	sín á milli • innbyrðis	DE
 b1:3414	B1	begeistert	entusiasmado	hrifinn	DE
 b2:654	B2	entzückt	encantado	hrifinn • himinlifandi	DE
 b1:291	B1	sich begeistern	entusiasmarse	hrífast	DE
-b2:1611	B2	schwärmen	entusiasmarse • soñar	hrífast • dásama	DE
+b2:1611	B2	schwärmen	entusiasmarse • soñar	hrífast • láta sig dreyma	DE
 b1:343	B1	beneiden	envidiar	öfunda	DE
 b1:1397	B1	sich irren	equivocarse	skjátlast	DE
 b1:755	B1	entkommen	escapar	sleppa • komast undan	DE
@@ -4391,7 +4391,7 @@ b1:1594	B1	körperlich	corporal	líkamlegur	DE
 b2:2624	B2	physisch	físico	líkamlegur	DE
 b1:1105	B1	Gewinn	la ganancia	hagnaður • vinningur	DE
 b1:3056	B1	Verdienst	los ingresos	tekjur • laun	DE
-b1:824	B1	Ertrag	el rendimiento • la cosecha	arður • afrakstur	DE
+b1:824	B1	Ertrag	el rendimiento • la cosecha	afrakstur • uppskera	DE
 b1:3487	B1	garantieren	garantizar	ábyrgjast • tryggja	LAB
 b1:1487	B1	Kehle	la garganta	kverk • háls	DE
 b1:2202	B1	Rachen	la faringe	kok	DE
@@ -6559,7 +6559,7 @@ b2:154	B2	begnadigen	indultar	náða	DE
 b2:155	B2	sich begnügen	conformarse con	láta sér nægja	DE
 b2:156	B2	begünstigen	favorecer	stuðla að • ívilna	DE
 b2:158	B2	beharren	mantenerse firme	halda fast við • þráast við	DE
-b2:161	B2	Beihilfe	la ayuda estatal • el complemento	styrkur • aðstoð	DE
+b2:161	B2	Beihilfe	la ayuda estatal • el complemento	styrkur • uppbót	DE
 b2:162	B2	beiläufig	casual	tilviljunarkenndur • af tilviljun	DE
 b2:163	B2	beispiellos	sin precedentes	fordæmalaus • einstakur	DE
 b2:168	B2	beizen	decapar • teñir	æta • bæsa	DE
@@ -6595,7 +6595,7 @@ b2:221	B2	beteuern	aseverar	fullyrða • fullvissa	DE
 b2:224	B2	Betriebsrat	el comité de empresa	starfsmannaráð	DE
 b2:225	B2	Betrug	el fraude • el engaño	svik • blekking	LAB
 b2:226	B2	beurlauben	conceder un permiso • suspender de empleo	veita leyfi • víkja tímabundið	DE
-b2:227	B2	Beute	el botín • el trofeo	ránsfengur • bráð	DE
+b2:227	B2	Beute	el botín • el trofeo	ránsfengur • herfang	DE
 b2:229	B2	sich bewähren	demostrar su valía	reynast vel • sanna sig	DE
 b2:230	B2	bewährt	probado • fiable	reyndur • áreiðanlegur	DE
 b2:232	B2	bewandert	versado	vel að sér • fróður	DE
@@ -6866,7 +6866,7 @@ b2:541	B2	einflussreich	influyente	áhrifamikill	DE
 b2:543	B2	einfrieren	congelar • paralizar	frysta • stöðva	DE
 b2:545	B2	Einfuhrsperre	el bloqueo de importaciones	innflutningsbann	DE
 b2:547	B2	eingebildet	engreído	montinn • hrokafullur	DE
-b2:550	B2	eingehend	minucioso • entrante	ítarlegur • nákvæmur	DE
+b2:550	B2	eingehend	minucioso • entrante	ítarlegur • innkomandi	DE
 b2:555	B2	Eingeweide	las entrañas	innyfli	DE
 b2:556	B2	eingewurzelt	arraigado	rótgróinn	DE
 b2:557	B2	eingleisig	de vía única	einspora	DE
@@ -7378,7 +7378,7 @@ b2:1313	B2	Hausstaubmilbe	el ácaro del polvo	rykmaur	DE
 b2:1314	B2	mildern	mitigar • atenuar	milda • lina	DE
 b2:1315	B2	militant	beligerante	herskár	DE
 b2:1318	B2	militärfrei	exento del servicio militar	undanþeginn herskyldu	DE
-b2:1319	B2	minder	menor • menos	minni • síður	DE
+b2:1319	B2	minder	menor • menos	minni • minna	DE
 b2:1321	B2	minderwertig	de baja calidad	óæðri • lélegur	DE
 b2:1323	B2	missbilligen	desaprobar	lýsa vanþóknun á • fordæma	DE
 b2:1324	B2	missbrauchen	abusar de	misnota	DE
@@ -7404,7 +7404,7 @@ b2:1351	B2	nachgiebig	condescendiente	eftirlátur • undanlátssamur	DE
 b2:1353	B2	Nachruf	el obituario	minningargrein	DE
 b2:1354	B2	Nachsicht	la indulgencia	umburðarlyndi • tillitssemi	DE
 b2:1355	B2	nachsitzen	quedarse castigado	sitja eftir	DE
-b2:1356	B2	nachträglich	posterior • adicional	síðari • eftir á	DE
+b2:1356	B2	nachträglich	posterior • adicional	síðari • aukalegur • eftir á	DE
 b2:1358	B2	Nachwort	el epílogo	eftirmáli	DE
 b2:1359	B2	Nährboden	el medio de cultivo	æti • gróðrarstía	DE
 b2:1361	B2	Namensvetter	el tocayo	nafni	DE
@@ -7690,7 +7690,7 @@ b2:1741	B2	Tragbahre	la camilla	börur	DE
 b2:1742	B2	Trägerrakete	el cohete portador	burðareldflaug	DE
 b2:1744	B2	Transvestit	el travesti	klæðskiptingur	DE
 b2:1745	B2	Trauma	el trauma	áfall • áverki	DE
-b2:1746	B2	treffend	acertado • significativo	hnitmiðaður • viðeigandi	DE
+b2:1746	B2	treffend	acertado • significativo	hnitmiðaður • lýsandi	DE
 b2:1747	B2	Tretmine	la mina antipersonal	jarðsprengja	DE
 b2:1749	B2	treulos	desleal	ótrúr • svikull	DE
 b2:1750	B2	Triebkraft	la fuerza motriz	drifkraftur	DE
@@ -7772,7 +7772,7 @@ b2:1875	B2	Verdruss	el fastidio • el desagrado	gremja • ami	DE
 b2:1876	B2	verdünnen	adelgazar • diluir	þynna	LAB
 b2:1879	B2	sich vereinigen	fusionarse	sameinast	DE
 b2:1881	B2	vererben	legar	ánafna • láta í arf	DE
-b2:1883	B2	Verfall	el derrumbe • la decadencia	hnignun • hrörnun	DE
+b2:1883	B2	Verfall	el derrumbe • la decadencia	hrun • hnignun	DE
 b2:1888	B2	verführen	seducir	tæla • freista	DE
 b2:1892	B2	vergiften	envenenar	eitra	DE
 b2:1893	B2	verhandeln	negociar	semja • ræða	DE
@@ -7782,7 +7782,7 @@ b2:1897	B2	Verhör	el interrogatorio	yfirheyrsla	DE
 b2:1899	B2	sich verhören	oír mal	misheyrast	DE
 b2:1902	B2	Verleger	el editor	útgefandi	DE
 b2:1904	B2	Vermächtnis	el legado • el testamento	arfleifð • erfðaskrá	DE
-b2:1906	B2	Vermögen	el patrimonio • la capacidad	eignir • auður	DE
+b2:1906	B2	Vermögen	el patrimonio • la capacidad	eignir • geta	DE
 b2:1908	B2	Vernehmung	el interrogatorio policial	yfirheyrsla	DE
 b2:1909	B2	Verrat	la traición	svik	DE
 b2:1910	B2	Vers	el verso	erindi • ljóðlína	DE
@@ -7833,7 +7833,7 @@ b2:1999	B2	vornherein	desde el principio	frá upphafi • fyrir fram	DE
 b2:2000	B2	Vorrecht	el privilegio	forréttindi	DE
 b2:2001	B2	vorsätzlich	deliberado	vísvitandi • af ásettu ráði	DE
 b2:2002	B2	Vorspiel	el preludio	forleikur	DE
-b2:2004	B2	Vorstand	la junta directiva • el directivo	stjórn • framkvæmdastjórn	DE
+b2:2004	B2	Vorstand	la junta directiva • el directivo	stjórn • stjórnandi	DE
 b2:2005	B2	Vorstrafe	los antecedentes penales	fyrri dómur	DE
 b2:2006	B2	vortragen	exponer • recitar	flytja • halda fyrirlestur	DE
 b2:2008	B2	Vorverkauf	la venta anticipada	forsala	DE

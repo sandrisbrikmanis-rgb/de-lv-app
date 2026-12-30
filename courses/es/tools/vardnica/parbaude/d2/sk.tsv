@@ -104,3 +104,45 @@ nr	fails	vieta	spāņu	lēmums	bija	ir	iemesls	kas atzīmēja
 51273	vardi	b2:2681	la finca	ielikts	sídlo	vidiecke sídlo • statok	sídlo vien = mītne, rezidence (seat); finca = lauku īpašums; kartīte 5596 statok	B3
 51542	vardi	c1:243	la persona de referencia • la persona cercana	ielikts	blízka osoba • kontaktná osoba	kontaktná osoba • blízka osoba	kārtība neatbilst spāņu un latviešu kārtībai: persona de referencia = kontaktpersona, persona cercana = tuvākais cilvēks	B3
 43293	vardi	b2:25	empezar • forzar	ielikts	nastať • načať	začať sa • vylomiť	Claude: 3. lasījums	CClaude
+43542	vardi	a1:170	os • vosotros	ielikts	vás • vám	vás • vám • vy	noz2: trūkst „vosotros” kā teikuma priekšmets (43620: vy)	CClaude
+44138	vardi	a2:1124	aconsejar • adivinar	ielikts	radiť • hádať	radiť • uhádnuť	noz2: „uzminēt” ir „uhádnuť” (tā 46306); „hádať” ir minēt	CClaude
+44270	vardi	a2:35	modificar • cambiar	ielikts	zmeniť • meniť sa	zmeniť • pozmeniť	noz2: „meniť sa” ir mainīties, bet te ir mainīt, pārgrozīt	CClaude
+44338	vardi	a2:193	la cinta • el cordón	ielikts	stuha • páska	stuha • šnúra	noz2: trūkst „el cordón” (aukla); 44826 tam ir „šnúra”	CClaude
+44920	vardi	b1:894	disparar • despedir	ielikts	strieľať • páliť	strieľať • prepustiť	noz2: trūkst „despedir” (atlaist); 47325 tam ir „prepustiť”	CClaude
+47281	vardi	b2:855	el cuidado • la tutela	ielikts	starostlivosť • sociálna starostlivosť	starostlivosť • opatrovníctvo	noz2: „la tutela” (aizgādība) nav sociālā aprūpe	CClaude
+47415	vardi	b2:418	la espina • el aguijón	ielikts	tŕň • osteň	tŕň • žihadlo	noz2: dzelonis kukainim ir „žihadlo”; „osteň” ir arī ērkšķis	CClaude
+48626	vardi	b1:2784	el tramo • la distancia	ielikts	úsek • trasa	úsek • vzdialenosť	noz2: trūkst „la distancia” (attālums); „trasa” ir maršruts	CClaude
+49587	vardi	b2:47	delimitar • distanciarse	ielikts	ohraničiť • vymedziť	ohraničiť • dištancovať sa	noz2: trūkst „distanciarse”; abi vārdi nozīmē norobežot	CClaude
+49686	vardi	b2:227	el botín • el trofeo	ielikts	korisť • lup	korisť • trofej	noz2: trūkst „el trofeo”; „lup” ir tas pats laupījums	CClaude
+49957	vardi	b2:550	minucioso • entrante	ielikts	dôkladný • podrobný	dôkladný • podrobný • prichádzajúci	noz2: trūkst „entrante” (ienākošs)	CClaude
+43175	vardi	a1:64	la bañera • el cuarto de baño	ielikts	kúpeľňa	vaňa • kúpeľňa	fin2: trūkst „la bañera”; 49336 vannai ir „vaňa”	CClaude
+43435	vardi	a2:229	necesitar • ser necesario	ielikts	potrebovať	potrebovať • byť potrebný	fin2: trūkst „ser necesario” (būt nepieciešamam)	CClaude
+43961	vardi	a2:580	el plato • el tribunal	ielikts	jedlo	jedlo • súd	fin2: trūkst „el tribunal” (tiesa)	CClaude
+44120	vardi	a2:116	abrirse • salir	ielikts	otvoriť sa	otvoriť sa • vyjsť (o slnku)	fin2: trūkst „salir” (uzlēkt)	CClaude
+44355	vardi	a2:232	cómodo • práctico	ielikts	pohodlný	pohodlný • praktický	fin2: „práctico” (parocīgs) ir „praktický”	CClaude
+44815	vardi	a2:65	encender • contratar	ielikts	zapnúť	zapnúť • zamestnať	fin2: trūkst „contratar” (pieņemt darbā)	CClaude
+45032	vardi	a2:187	el ferrocarril • la pista	ielikts	železnica	železnica • trať	fin2: trūkst „la pista” (trase)	CClaude
+45054	vardi	a2:166	fuera de casa • como visitante	ielikts	mimo domu	mimo domu • u súpera	fin2: trūkst „como visitante” (izbraukumā, sportā)	CClaude
+45105	vardi	a2:647	el hogar • el refugio	ielikts	domov	domov • útulok	fin2: trūkst „el refugio” (patversme)	CClaude
+45755	vardi	b1:2918	el paso • la patada	ielikts	krok	krok • kopnutie	fin2: trūkst „la patada” (spēriens)	CClaude
+46422	vardi	a2:272	el suelo • la tierra	ielikts	podlaha	podlaha • zem	fin2: trūkst „la tierra” (zeme, augsne)	CClaude
+48766	vardi	b1:3042	el vendaje • la asociación	ielikts	obväz	obväz • zväz	fin2: trūkst „la asociación” (apvienība)	CClaude
+49292	vardi	b2:1176	secuestrar • tomar como rehén	ielikts	uniesť	uniesť • vziať ako rukojemníka	fin2: trūkst „tomar como rehén”	CClaude
+49675	vardi	b2:205	el protector • el/la guardia	ielikts	ochranca	ochranca • strážca	fin2: trūkst „el/la guardia” (sargs)	CClaude
+49690	vardi	b2:233	el riego • el sistema de riego	ielikts	zavlažovanie	zavlažovanie • zavlažovací systém	fin2: trūkst „el sistema de riego” (slovēņu pusē ir abi)	CClaude
+50068	vardi	b2:744	la fábula • la leyenda	ielikts	bájka	bájka • povesť	fin2: trūkst „la leyenda” (teika); 48122 tai ir „povesť • legenda”	CClaude
+43436	vardi	b2:147	precisar • ser necesario	ielikts	potrebovať • vyžadovať	potrebovať • byť potrebný	noz3: „vyžadovať” ir prasīt; ser necesario = byť potrebný (kā 43435)	CClaude
+44278	vardi	a2:67	agotador • estresante	ielikts	vyčerpávajúci • namáhavý	vyčerpávajúci • stresujúci	noz3: abas daļas ir nogurdinošs; trūkst estresante (saspringts) = stresujúci	CClaude
+44886	vardi	b2:1796	parafrasear • reescribir	ielikts	opísať • vyjadriť inými slovami	vyjadriť inými slovami • prepísať	noz3: abas daļas ir pārfrāzēt; trūkst reescribir (pārrakstīt) = prepísať	CClaude
+44983	vardi	a2:5	entregar • devolver	ielikts	odovzdať • podať	odovzdať • vrátiť • podať	noz3: trūkst devolver (atdot) = vrátiť	CClaude
+45797	vardi	b2:589	aprender • ensayar	ielikts	nacvičiť • naštudovať	naučiť sa • nacvičiť	noz3: abas daļas ir iestudēt; trūkst aprender (iemācīties) = naučiť sa	CClaude
+47257	vardi	b2:1935	contaminar • infectar	ielikts	zamoriť • kontaminovať	kontaminovať • nakaziť	noz3: abas daļas ir piesārņot; trūkst infectar (inficēt) = nakaziť	CClaude
+47330	vardi	b2:1927	destruir • devastar	ielikts	zničiť • vyhubiť	zničiť • spustošiť	noz3: „vyhubiť” ir iznīdēt (dzīvas būtnes); devastar (izpostīt) = spustošiť	CClaude
+47400	vardi	b2:1611	entusiasmarse • soñar	ielikts	nadchýnať sa • blúzniť	nadchýnať sa • snívať	noz3: „blúzniť” ir murgot; soñar (sapņot) = snívať	CClaude
+47499	vardi	b2:874	el gesto • la expresión	ielikts	gesto • posunok	gesto • výraz tváre	noz3: abas daļas ir žests; trūkst la expresión (vaibsts) = výraz tváre	CClaude
+50024	vardi	b2:666	aplastar • oprimir	ielikts	zdrviť • zavaliť	zdrviť • utláčať	noz3: „zavaliť” ir apbērt, aizgāzt; oprimir (nomākt) = utláčať	CClaude
+50439	vardi	b2:1284	la marina de guerra • el paisaje marino	ielikts	vojnové námorníctvo • marína	vojnové námorníctvo • morská krajina	noz3: „marína” vispirms saprotama kā flote/jahtu osta; el paisaje marino (jūras ainava) = morská krajina	CClaude
+50757	vardi	b2:1718	el panel de pared • el revestimiento	ielikts	obloženie • obklad	stenový panel • obklad	noz3: abas daļas ir apšuvums; trūkst el panel de pared (sienas panelis)	CClaude
+50776	vardi	b2:1746	acertado • significativo	ielikts	výstižný • priliehavý	výstižný • príznačný	noz3: abas daļas ir trāpīgs; trūkst significativo (zīmīgs) = príznačný	CClaude
+50978	vardi	b2:2098	la ayuda económica • la atención	ielikts	finančná pomoc • pozornosť	finančná pomoc • starostlivosť	noz3: „pozornosť” ir uzmanība; la atención šeit ir gādība = starostlivosť (kā sr 50573)	CClaude
+51383	vardi	c1:7	la resistencia al estrés • la capacidad de carga	ielikts	odolnosť • zaťažiteľnosť	odolnosť voči stresu • zaťažiteľnosť	noz3: „odolnosť” ir tikai izturība; trūkst norāde uz stresu	CClaude

@@ -540,7 +540,7 @@ a1:347	A1	Kühlschrank	el frigorífico	Lednička	DE
 a1:348	A1	Kuss	el beso	Polibek	DE
 a1:349	A1	Laden	la tienda	Obchod	DE
 a1:350	A1	Lampe	la lámpara	Lampa	DE
-a1:351	A1	Land	el país • la tierra	Země • Venkov	DE
+a1:351	A1	Land	el país • la tierra	Země	DE
 a1:352	A1	lang	largo	Dlouhý • Dlouho	DE
 a1:353	A1	lange	durante mucho tiempo	Dlouho	DE
 a1:354	A1	langsam	lento	Pomalý	DE
@@ -726,7 +726,7 @@ a1:656	A1	wer	quién	Kdo	DE
 a1:657	A1	werden	convertirse en	Stát se	DE
 a1:658	A1	Wetter	el tiempo	Počasí • Čas	LAB
 a1:659	A1	wichtig	importante	Důležitý	DE
-a1:660	A1	wie	cómo • cuánto	Jak • Kolik • Jako	DE
+a1:660	A1	wie	cómo • cuánto	Jak • Kolik	DE
 a1:662	A1	wie viel	cuánto	Kolik	DE
 a1:663	A1	Wind	el viento	Vítr	DE
 a1:664	A1	Zigarette	el cigarrillo	Cigareta	DE
@@ -2521,7 +2521,7 @@ b1:1071	B1	gerecht	justo	Spravedlivý	DE
 b1:3468	B1	fair	honrado	Poctivý • Čestný	LAB
 a2:882	A2	Leser	el lector	Čtenář	DE
 b2:1239	B2	Lektor	el lector • el editor	Lektor • Redaktor	DE
-a2:1575	A2	weit	lejano • amplio	Daleko • Široký	DE
+a2:1575	A2	weit	lejano • amplio	Daleký • Široký	DE
 a2:118	A2	aufheben	levantar • anular	Zvednout • Zrušit	LAB
 a2:643	A2	heben	levantar	Zvednout	DE
 b2:677	B2	erheben	elevar • protestar	Zvednout • Protestovat	LAB
@@ -2756,7 +2756,7 @@ a2:1159	A2	Restaurant	el restaurante	Restaurace	DE
 a2:897	A2	Lokal	el restaurante • el bar	Restaurace • Bar	LAB
 a2:1158	A2	Rest	el resto • el retal	Zbytek • Odstřižek (látky)	LAB
 c1:491	C1	Überbleibsel	el resto • el vestigio	Pozůstatek • Zbytek	DE
-a2:6	A2	abgemacht	acordado • resuelto	Dohodnutý • Ujednaný	LAB
+a2:6	A2	abgemacht	acordado • resuelto	Dohodnutý • Vyřízený	LAB
 b2:2075	B2	zielbewusst	resuelto	Rozhodný • Odhodlaný	LAB
 a2:1756	A2	Zeitschrift	la revista	Časopis	DE
 a2:1375	A2	stehlen	robar	Krást	DE
@@ -3343,7 +3343,7 @@ a2:332	A2	Deckel	la tapa	Víko	DE
 b2:1178	B2	Klappe	la válvula	Ventil • Chlopeň	LAB
 a2:1102	A2	Postkarte	la tarjeta postal	Pohlednice	DE
 a2:1437	A2	Theater	el teatro	Divadlo	DE
-a2:793	A2	Keyboard	el sintetizador • el teclado	Klávesový nástroj • Klávesnice	DE
+a2:793	A2	Keyboard	el sintetizador • el teclado	Syntezátor • Klávesnice	DE
 b1:3671	B1	Tastatur	el teclado	Klávesnice	DE
 a2:1186	A2	Saison	la temporada	Sezóna	DE
 a2:39	A2	angespannt	tenso	Napjatý	DE
@@ -4273,7 +4273,7 @@ c1:2	C1	Auswirkung	la repercusión	Dopad • Vliv	LAB
 b1:1221	B1	Heer	el ejército	Vojsko • Armáda	LAB
 b1:385	B1	beseitigen	eliminar	Odstranit	DE
 b1:3317	B1	Firma	la empresa	Firma • Podnik	LAB
-c1:162	C1	Unternehmen	la empresa • la iniciativa	Podnik • Společnost	DE
+c1:162	C1	Unternehmen	la empresa • la iniciativa	Podnik • Iniciativa	DE
 b1:553	B1	dagegen	en cambio	Naproti tomu • Zato	LAB
 b2:2304	B2	stattdessen	en su lugar	Místo toho	DE
 b1:1377	B1	insofern	en esa medida	Do té míry	DE
@@ -5489,7 +5489,7 @@ b1:2708	B1	Spule	el carrete	Cívka	DE
 b1:2711	B1	stabil	estable	Stabilní	DE
 b1:2712	B1	Stachel	el aguijón	Žihadlo	DE
 b1:2713	B1	Stachelbeere	la grosella espinosa	Angrešt	DE
-b1:2714	B1	Stadtbahn	el tren urbano • el metro ligero	Městská dráha • Rychlodráha	LAB
+b1:2714	B1	Stadtbahn	el tren urbano • el metro ligero	Městská dráha • Lehké metro	LAB
 b1:2715	B1	Städter	el/la urbanita	Měšťan	DE
 b1:2716	B1	Stahl	el acero	Ocel	DE
 b1:2717	B1	Stall	el establo	Stáj	DE
@@ -7033,7 +7033,7 @@ b2:814	B2	Hilfsfonds	el fondo de ayuda	Fond pomoci	LAB
 b2:815	B2	Studienfonds	el fondo para estudios	Stipendijní fond	LAB
 b2:817	B2	Formsache	la formalidad	Formalita	DE
 b2:818	B2	Förster	el/la agente forestal	Lesník	DE
-b2:819	B2	sich fortpflanzen	reproducirse • propagarse	Množit se • Šířit	DE
+b2:819	B2	sich fortpflanzen	reproducirse • propagarse	Množit se • Šířit se	DE
 b2:824	B2	fraglich	discutible	Pochybný • Diskutabilní	DE
 b2:826	B2	Fraktion	la fracción	Frakce	DE
 b2:827	B2	fräsen	fresar	Frézovat	DE
@@ -7158,7 +7158,7 @@ b2:1011	B2	Goldmine	la mina de oro	Zlatý důl	DE
 b2:1012	B2	Goldwäscher	el buscador de oro	Rýžovač zlata	DE
 b2:1013	B2	Goldschmied	el/la orfebre	Zlatník	DE
 b2:1014	B2	Gondel	la góndola • la cabina de teleférico	Gondola • Kabina lanovky	LAB
-b2:1015	B2	Gönner	el benefactor • el mecenas	Dobrodinec • Patron	DE
+b2:1015	B2	Gönner	el benefactor • el mecenas	Dobrodinec • Mecenáš	DE
 b2:1016	B2	Gottheit	la deidad	Božstvo	DE
 b2:1017	B2	Götze	el ídolo	Idol	DE
 b2:1019	B2	Grabung	la excavación	Vykopávky	DE
@@ -7301,7 +7301,7 @@ b2:1209	B2	Länderkunde	la geografía regional	Regionální geografie	DE
 b2:1210	B2	Landsmann	el/la compatriota	Krajan • Obyvatel kraje	DE
 b2:1211	B2	Landung	el desembarco • el aterrizaje	Vylodění • Přistání	LAB
 b2:1212	B2	Landzunge	la lengua de tierra	Výběžek pevniny • Kosa	LAB
-b2:1213	B2	langfristig	a largo plazo • duradero	Dlouhodobý • Trvalejší	DE
+b2:1213	B2	langfristig	a largo plazo • duradero	Dlouhodobý • Dlouhotrvající	DE
 b2:1214	B2	länglich	alargado	Protáhlý	DE
 b2:1217	B2	lauern	acechar	Číhat • Čekat v záloze	DE
 b2:1218	B2	Staffellauf	la carrera de relevos	Štafetový závod	DE
@@ -7612,7 +7612,7 @@ b2:1635	B2	Senat	el senado • el consejo académico	Senát • Vědecká rada	D
 b2:1636	B2	Sensenblatt	la hoja de guadaña	Čepel kosy	DE
 b2:1638	B2	Separatismus	el separatismo	Separatismus	DE
 b2:1640	B2	Seuchenherd	el foco epidémico	Ohnisko epidemie	LAB
-b2:1641	B2	sickern	filtrarse • gotear	Prosakovat • Vsakovat se	DE
+b2:1641	B2	sickern	filtrarse • gotear	Prosakovat • Kapat	DE
 b2:1642	B2	siegreich	victorioso	Vítězný • Úspěšný	DE
 b2:1643	B2	Silberschmied	el platero	Stříbrník	DE
 b2:1644	B2	Simulator	el simulador	Simulátor	DE
@@ -7739,7 +7739,7 @@ b2:1829	B2	Unkosten	los gastos	Výdaje	DE
 b2:1830	B2	unmenschlich	inhumano	Nelidský • Nehumánní	DE
 b2:1832	B2	Unstimmigkeit	la discrepancia	Neshody	DE
 b2:1834	B2	unterdrücken	reprimir	Utlačovat • Potlačit	DE
-b2:1836	B2	Untergang	el ocaso • el colapso	Úpadek • Zhroucení	LAB
+b2:1836	B2	Untergang	el ocaso • el colapso	Západ (slunce) • Úpadek • Zhroucení	LAB
 b2:1837	B2	Untergrund	la clandestinidad	Podzemí	DE
 b2:1838	B2	Unterhalt	la manutención • el sustento	Výživné • Obživa • Zaopatření	DE
 b2:1839	B2	unterirdisch	subterráneo	Podzemní	DE
@@ -7747,7 +7747,7 @@ b2:1840	B2	unterjochen	subyugar	Podmanit si	DE
 b2:1842	B2	unterlassen	dejar de hacer • omitir	Přestat (dělat) • Opomenout	LAB
 b2:1843	B2	unterordnen	subordinar	Podřídit • Podrobit	DE
 b2:1844	B2	unterschlagen	apropiarse indebidamente	Zpronevěřit • Přivlastnit si	LAB
-b2:1845	B2	Unterstellung	la insinuación • la calumnia	Pomluva • Křivé obvinění	DE
+b2:1845	B2	Unterstellung	la insinuación • la calumnia	Insinuace • Pomluva	DE
 b2:1846	B2	Untertan	el súbdito	Poddaný	DE
 b2:1847	B2	untertauchen	bucear • sumergir	Potápět se • Ponořit	LAB
 b2:1849	B2	unterwerfen	someter	Podrobit • Podřídit	DE
@@ -7892,7 +7892,7 @@ b2:2088	B2	Zusage	la respuesta afirmativa	Kladná odpověď • Příslib	LAB
 b2:2090	B2	zusammenlegen	juntar	Složit dohromady • Spojit	LAB
 b2:2091	B2	zuschneiden	cortar a medida	Přistřihnout • Přikrojit	DE
 b2:2094	B2	zutrauen	creer capaz	Považovat za schopného • Věřit (někomu)	LAB
-b2:2098	B2	Zuwendung	la ayuda económica • la atención	Finanční pomoc • Pozornost	LAB
+b2:2098	B2	Zuwendung	la ayuda económica • la atención	Finanční pomoc • Péče	LAB
 b2:2099	B2	zuwider	en contra de	Proti • V rozporu s	LAB
 b2:2100	B2	zwanglos	espontáneo • informal	Volný • Nenucený	DE
 b2:2106	B2	Zwischenraum	el espacio intermedio	Mezera • Meziprostor	LAB
@@ -8302,7 +8302,7 @@ b2:2870	B2	identisch	idéntico	Totožný	DE
 c1:0	C1	Wahrnehmung	la percepción	Vnímání	DE
 c1:3	C1	umstritten	controvertido	Kontroverzní • Sporný	DE
 c1:4	C1	Stellungnahme	la declaración oficial • el pronunciamiento	Úřední vyjádření • Vyjádření názoru	DE
-c1:7	C1	Belastbarkeit	la resistencia al estrés • la capacidad de carga	Odolnost proti namáhání • Odolnost proti zátěži	DE
+c1:7	C1	Belastbarkeit	la resistencia al estrés • la capacidad de carga	Odolnost vůči stresu • Odolnost proti zátěži	DE
 c1:8	C1	akkreditieren	acreditar	Akreditovat	DE
 c1:9	C1	Aktiengesellschaft	la sociedad anónima	Akciová společnost	DE
 c1:10	C1	Aktionsprogramm	el programa de acción	Akční program	DE

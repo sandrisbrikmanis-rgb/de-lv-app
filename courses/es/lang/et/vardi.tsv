@@ -172,7 +172,7 @@ a1:14	A1	anfangen	empezar	alustama	DE
 a1:77	A1	beginnen	comenzar	alustama • algama	LAB
 a2:1362	A2	starten	arrancar	käivitama • startima • välja kiskuma	LAB
 b2:2306	B2	losgehen	dar comienzo	algust tegema • alustama	LAB
-b2:25	B2	anbrechen	empezar • forzar	algama • avama	DE
+b2:25	B2	anbrechen	empezar • forzar	algama • lahti murdma	DE
 b2:2708	B2	loslegen	ponerse manos a la obra	tööle asuma • käed külge lööma	LAB
 a1:12	A1	an	junto a	kõrval • juures	LAB
 a1:295	A1	in	en • a	sees • sisse	DE
@@ -726,7 +726,7 @@ a1:656	A1	wer	quién	kes	DE
 a1:657	A1	werden	convertirse en	saama	DE
 a1:658	A1	Wetter	el tiempo	ilm • aeg	LAB
 a1:659	A1	wichtig	importante	tähtis	DE
-a1:660	A1	wie	cómo • cuánto	kuidas • kui	DE
+a1:660	A1	wie	cómo • cuánto	kuidas • kui palju	DE
 a1:662	A1	wie viel	cuánto	kui palju	DE
 a1:663	A1	Wind	el viento	tuul	DE
 a1:664	A1	Zigarette	el cigarrillo	sigaret	DE
@@ -1223,7 +1223,7 @@ a2:188	A2	Bahngleis	la vía férrea	rööbastee	DE
 a2:190	A2	Bahnsteig	el andén	perroon	DE
 a2:191	A2	Ballett	el ballet	ballett	DE
 a2:192	A2	Ballon	el globo	õhupall	DE
-a2:193	A2	Band	la cinta • el cordón	lint • side	DE
+a2:193	A2	Band	la cinta • el cordón	lint • nöör	DE
 a2:194	A2	Bank	el banco	pank	DE
 a2:196	A2	Bankkonto	la cuenta bancaria	pangakonto	DE
 a2:197	A2	bar	en efectivo	sularahas	DE
@@ -1905,7 +1905,7 @@ a2:656	A2	herrlich	magnífico	suurepärane	DE
 b1:1151	B1	großartig	extraordinario	erakordne • suurepärane	LAB
 b1:1257	B1	hervorragend	sobresaliente	silmapaistev	DE
 c1:64	C1	fabelhaft	fabuloso	suurepärane	DE
-a2:1518	A2	verlangen	pedir • exigir	nõudma • taotlema	DE
+a2:1518	A2	verlangen	pedir • exigir	paluma • nõudma	DE
 b1:931	B1	fordern	exigir	nõudma	DE
 b2:152	B2	begehren	solicitar • desear	taotlema • ihaldama	LAB
 a2:424	A2	erklären	explicar	selgitama	DE
@@ -4316,13 +4316,13 @@ b1:3647	B1	speziell	especial	eriline	DE
 b1:850	B1	extra	aparte • adicionalmente	eraldi • lisaks	LAB
 b1:2682	B1	Spezialist	el/la especialista	spetsialist	DE
 b1:1138	B1	Gräte	la espina	kalaluu	DE
-b2:418	B2	Dorn	la espina • el aguijón	oga • okas	DE
+b2:418	B2	Dorn	la espina • el aguijón	okas • astel	DE
 b1:2150	B1	prächtig	espléndido	toretsev	DE
 b1:2151	B1	prachtvoll	suntuoso	uhke • toretsev	LAB
 b1:214	B1	ausstrecken	estirar	sirutama	DE
 b1:2664	B1	spannen	tensar	pingutama • pingule tõmbama	DE
 b1:2785	B1	strecken	extender	sirutama	DE
-b2:1501	B2	recken	estirar • estirarse	sirutama • venitama	DE
+b2:1501	B2	recken	estirar • estirarse	venitama • end sirutama	DE
 b1:3660	B1	Struktur	la estructura	struktuur	DE
 b2:889	B2	Gefüge	la estructura • el ensamblaje	struktuur • ülesehitus • ühendus	DE
 b1:2806	B1	Studie	el estudio	uuring • õpingud • stuudio	LAB
@@ -4351,7 +4351,7 @@ b1:3393	B1	Ausdruck	la expresión	väljend	DE
 b1:860	B1	Fakultät	la facultad	teaduskond	DE
 b2:151	B2	Befugnis	la facultad • la autorización	volitus • õigus	DE
 b1:1881	B1	misslingen	salir mal	ebaõnnestuma	DE
-b2:1932	B2	versagen	negar • fallar	eitama • ebaõnnestuma • üles ütlema	LAB
+b2:1932	B2	versagen	negar • fallar	keelduma • ebaõnnestuma • üles ütlema	LAB
 b2:2638	B2	verfehlen	fallar	mööda laskma	DE
 b1:2355	B1	Ruhm	la fama	kuulsus	DE
 b1:370	B1	Berühmtheit	la fama • la celebridad	kuulsus	DE
@@ -5099,7 +5099,7 @@ b1:2890	B1	tödlich	letal	surmav	DE
 b1:421	B1	bewegen	mover	liigutama	DE
 b2:1934	B2	versetzen	trasladar	ümber paigutama • üle viima	DE
 b1:422	B1	Bewegung	el movimiento	liikumine	DE
-b2:1511	B2	Regung	el impulso • la emoción	ajend • emotsioon	LAB
+b2:1511	B2	Regung	el impulso • la emoción	impulss • emotsioon	LAB
 b1:1448	B1	Kai	el muelle	kai	DE
 b1:2108	B1	Pier	el espigón	muul	DE
 b1:2705	B1	Sprungfeder	el resorte	vedru	DE
@@ -6017,7 +6017,7 @@ b2:2023	B2	wahren	salvaguardar	säilitama	DE
 b2:569	B2	einmachen	conservar • encurtir	konserveerima • marineerima	LAB
 b2:1190	B2	Komplott	el complot	vandenõu	DE
 c1:516	C1	Verschwörung	la conspiración	vandenõu	DE
-b2:218	B2	bestürzt	perplejo • confundido	jahmunud • rabatud	DE
+b2:218	B2	bestürzt	perplejo • confundido	jahmunud • segaduses	DE
 b2:769	B2	fassungslos	consternado	jahmunud • vapustatud	DE
 b2:307	B2	Buchführung	la contabilidad	raamatupidamine	DE
 b2:2101	B2	zweckmäßig	funcional	otstarbekas	DE
@@ -6496,7 +6496,7 @@ b2:40	B2	Abfallprodukt	el producto de desecho	jääkprodukt	DE
 b2:41	B2	abfällig	despectivo	halvustav • taunav	DE
 b2:43	B2	sich abfinden	resignarse a	leppima	LAB
 b2:44	B2	abgesehen	aparte de • a excepción de	välja arvatud • arvestamata	DE
-b2:47	B2	abgrenzen	delimitar • distanciarse	piiritlema • eraldama	DE
+b2:47	B2	abgrenzen	delimitar • distanciarse	piiritlema • distantseeruma	DE
 b2:48	B2	Abgrund	el abismo	kuristik	DE
 b2:50	B2	ableiten	desviar • derivar	ära juhtima • tuletama	DE
 b2:51	B2	Abneigung	la aversión	vastumeelsus • antipaatia	DE
@@ -6594,12 +6594,12 @@ b2:220	B2	Betäubung	el aturdimiento • la anestesia	uimasus • tuimestus	LAB
 b2:221	B2	beteuern	aseverar	kinnitama	DE
 b2:224	B2	Betriebsrat	el comité de empresa	töönõukogu	DE
 b2:225	B2	Betrug	el fraude • el engaño	pettus • kelmus	DE
-b2:226	B2	beurlauben	conceder un permiso • suspender de empleo	puhkust andma • töölt vabastama	DE
-b2:227	B2	Beute	el botín • el trofeo	saak • röövsaak	DE
+b2:226	B2	beurlauben	conceder un permiso • suspender de empleo	puhkust andma • töölt kõrvaldama	DE
+b2:227	B2	Beute	el botín • el trofeo	saak • trofee	DE
 b2:229	B2	sich bewähren	demostrar su valía	end tõestama • end õigustama	DE
 b2:230	B2	bewährt	probado • fiable	järeleproovitud • usaldusväärne	DE
 b2:232	B2	bewandert	versado	asjatundlik • kogenud	DE
-b2:233	B2	Bewässerung	el riego • el sistema de riego	niisutamine • kastmine	DE
+b2:233	B2	Bewässerung	el riego • el sistema de riego	kastmine • kastmissüsteem	DE
 b2:238	B2	bezeugen	atestiguar	tõendama	DE
 b2:240	B2	bezüglich	en lo referente a	seoses • mis puutub	LAB
 b2:245	B2	Bildhauer	el escultor	skulptor	DE
@@ -6866,7 +6866,7 @@ b2:541	B2	einflussreich	influyente	mõjukas	DE
 b2:543	B2	einfrieren	congelar • paralizar	külmutama • peatama	DE
 b2:545	B2	Einfuhrsperre	el bloqueo de importaciones	impordikeeld	DE
 b2:547	B2	eingebildet	engreído	upsakas • kõrk	DE
-b2:550	B2	eingehend	minucioso • entrante	põhjalik • üksikasjalik	DE
+b2:550	B2	eingehend	minucioso • entrante	põhjalik • üksikasjalik • saabuv	DE
 b2:555	B2	Eingeweide	las entrañas	sisikond • siseelundid	DE
 b2:556	B2	eingewurzelt	arraigado	juurdunud	DE
 b2:557	B2	eingleisig	de vía única	üherööpmeline	DE
@@ -7531,7 +7531,7 @@ b2:1525	B2	Rivale	el/la rival	rivaal • konkurent	DE
 b2:1526	B2	rivalisieren	competir	konkureerima	DE
 b2:1527	B2	Rückfall	la recaída	retsidiiv	DE
 b2:1530	B2	rücksichtslos	desconsiderado • despiadado	hoolimatu • halastamatu	DE
-b2:1531	B2	rückständig	atrasado • moroso	mahajäänud • tasumata	DE
+b2:1531	B2	rückständig	atrasado • moroso	mahajäänud • maksega hilinenud	DE
 b2:1532	B2	Rücktritt	la renuncia	ametist tagasiastumine	DE
 b2:1534	B2	rühmen	elogiar • jactarse de	kiitma • kiitlema	LAB
 b2:1535	B2	rührselig	sentimental	sentimentaalne	DE
@@ -7690,7 +7690,7 @@ b2:1741	B2	Tragbahre	la camilla	kanderaam	DE
 b2:1742	B2	Trägerrakete	el cohete portador	kanderakett	DE
 b2:1744	B2	Transvestit	el travesti	transvestiit	DE
 b2:1745	B2	Trauma	el trauma	trauma	DE
-b2:1746	B2	treffend	acertado • significativo	tabav • täpne	DE
+b2:1746	B2	treffend	acertado • significativo	tabav • tähendusrikas	DE
 b2:1747	B2	Tretmine	la mina antipersonal	jalaväemiin	DE
 b2:1749	B2	treulos	desleal	truudusetu • ebausaldusväärne	DE
 b2:1750	B2	Triebkraft	la fuerza motriz	liikumapanev jõud	DE
@@ -7739,7 +7739,7 @@ b2:1829	B2	Unkosten	los gastos	kulud	DE
 b2:1830	B2	unmenschlich	inhumano	ebainimlik	DE
 b2:1832	B2	Unstimmigkeit	la discrepancia	erimeelsus • lahknevus • vastuolu	DE
 b2:1834	B2	unterdrücken	reprimir	alla suruma • rõhuma	DE
-b2:1836	B2	Untergang	el ocaso • el colapso	allakäik • kokkuvarisemine	LAB
+b2:1836	B2	Untergang	el ocaso • el colapso	päikeseloojang • allakäik • kokkuvarisemine	LAB
 b2:1837	B2	Untergrund	la clandestinidad	põrandaalusus	DE
 b2:1838	B2	Unterhalt	la manutención • el sustento	elatis • ülalpidamine	DE
 b2:1839	B2	unterirdisch	subterráneo	maa-alune	DE
@@ -7788,7 +7788,7 @@ b2:1909	B2	Verrat	la traición	reetmine	DE
 b2:1910	B2	Vers	el verso	salm	DE
 b2:1911	B2	Versager	el fracasado	äpardaja	LAB
 b2:1912	B2	Verschluss	el cierre • la cerradura	sulgur • lukk	LAB
-b2:1914	B2	verkommen	deteriorarse • descarriarse	alla käima • laostuma • riknema	DE
+b2:1914	B2	verkommen	deteriorarse • descarriarse	alla käima • laostuma • hukka minema	DE
 b2:1915	B2	verkörpern	encarnar	kehastama	DE
 b2:1916	B2	verkraften	sobrellevar	toime tulema • üle elama • taluma	DE
 b2:1919	B2	verleumden	difamar	laimama	DE

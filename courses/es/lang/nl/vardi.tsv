@@ -172,7 +172,7 @@ a1:14	A1	anfangen	empezar	beginnen	DE
 a1:77	A1	beginnen	comenzar	beginnen	DE
 a2:1362	A2	starten	arrancar	starten • lostrekken	LAB
 b2:2306	B2	losgehen	dar comienzo	beginnen	DE
-b2:25	B2	anbrechen	empezar • forzar	aanbreken • aansnijden	DE
+b2:25	B2	anbrechen	empezar • forzar	aanbreken • openbreken	DE
 b2:2708	B2	loslegen	ponerse manos a la obra	van start gaan	DE
 a1:12	A1	an	junto a	naast • bij	LAB
 a1:295	A1	in	en • a	in	DE
@@ -315,7 +315,7 @@ a1:763	A1	später	más tarde	later	DE
 a1:39	A1	Apfelsine	la naranja	sinaasappel	DE
 a1:106	A1	brauchen	necesitar	nodig hebben • hoeven	DE
 a2:229	A2	benötigen	necesitar • ser necesario	nodig hebben • nodig zijn	DE
-b2:147	B2	bedürfen	precisar • ser necesario	behoeven • nodig hebben	DE
+b2:147	B2	bedürfen	precisar • ser necesario	nodig hebben • nodig zijn	DE
 a1:308	A1	kein	ninguno	geen	DE
 a1:436	A1	nein	no	nee • niet	LAB
 a1:18	A1	Abend	la tarde	middag • avond	LAB
@@ -845,7 +845,7 @@ b1:258	B1	Becken	el vaso de piscina	bassin • zwembad	LAB
 a1:775	A1	Wohnung	el piso	appartement • verdieping	LAB
 a1:475	A1	Pflanze	la planta	plant • verdieping	LAB
 a1:595	A1	Teller	el plato	bord	DE
-a2:580	A2	Gericht	el plato • el tribunal	gerecht • maaltijd	DE
+a2:580	A2	Gericht	el plato • el tribunal	gerecht • rechtbank	DE
 a1:654	A1	wenig	poco	weinig	DE
 a1:92	A1	bisschen	un poco	beetje	DE
 a1:150	A1	dürfen	poder	mogen	DE
@@ -878,7 +878,7 @@ b1:2153	B1	Prämie	la bonificación	bonus • korting	LAB
 a1:206	A1	Frühling	la primavera	lente • voorjaar	DE
 a1:165	A1	erst	solo • primero	pas • eerst	DE
 a1:166	A1	erste	primero	eerste	DE
-a2:1632	A2	erst	apenas • no antes de	pas • eerst	DE
+a2:1632	A2	erst	apenas • no antes de	nog maar • pas	DE
 a1:124	A1	Cousin	el primo	neef	DE
 a1:482	A1	probieren	probar	proberen • proeven	DE
 b1:2880	B1	testen	poner a prueba	testen • uitproberen	DE
@@ -1097,7 +1097,7 @@ b1:2734	B1	steigern	incrementar	verhogen • opvoeren	DE
 b1:3065	B1	vergrößern	ampliar	vergroten • uitbreiden	LAB
 b1:3066	B1	sich vergrößern	aumentar	groter worden • toenemen	DE
 b1:793	B1	erhöhen	elevar	verhogen	DE
-b2:1920	B2	vermehren	multiplicar • reproducir	vermeerderen • vergroten	DE
+b2:1920	B2	vermehren	multiplicar • reproducir	vermenigvuldigen • vermeerderen	DE
 a2:1034	A2	obwohl	aunque	hoewel • ofschoon	DE
 b1:3330	B1	obwohl	si bien	hoewel • ofschoon	DE
 b2:1393	B2	obgleich	aun cuando	hoewel • ofschoon	DE
@@ -3511,7 +3511,7 @@ b2:2097	B2	zuweisen	asignar • destinar	toewijzen	DE
 b1:2065	B1	Partnerschaft	la colaboración	samenwerking • partnerschap	LAB
 b1:3058	B1	Verein	la asociación	vereniging • club	DE
 b1:2451	B1	schlau	astuto	slim • sluw	DE
-b2:977	B2	gewieft	curtido • hábil	uitgekookt • sluw	DE
+b2:977	B2	gewieft	curtido • hábil	doorgewinterd • uitgekookt	DE
 b1:2951	B1	übernehmen	asumir	overnemen	DE
 b2:2445	B2	antreten	asumir el cargo	het ambt aanvaarden • aantreden	LAB
 b1:25	B1	Angelegenheit	el asunto	aangelegenheid • zaak	DE
@@ -5088,7 +5088,7 @@ b1:711	B1	einstecken	meter • insertar	insteken	DE
 b2:2526	B2	reinziehen	arrastrar hacia dentro	naar binnen trekken	DE
 b1:1878	B1	Mischung	la mezcla	mengsel • mengeling	DE
 b1:1877	B1	Mine	la mina	mijn	DE
-b2:194	B2	Bergwerk	la explotación minera • el pozo minero	mijnbouw • mijnschacht	LAB
+b2:194	B2	Bergwerk	la explotación minera • el pozo minero	mijn • mijnschacht	LAB
 b1:1879	B1	miserabel	pésimo	miserabel • ellendig	DE
 b2:2695	B2	armselig	miserable	armzalig	DE
 b1:578	B1	derselbe	el mismo	dezelfde	DE
@@ -5160,7 +5160,7 @@ b1:2872	B1	teilweise	parcialmente	gedeeltelijk	DE
 b1:3126	B1	Verwandte	el pariente	familielid • verwant	DE
 b1:2064	B1	Partie	la partida	partij • vertrek	LAB
 b1:625	B1	durchfahren	atravesar	doorkruisen • doorrijden	LAB
-b2:479	B2	durchmachen	pasar por • completar	doormaken • doorstaan	DE
+b2:479	B2	durchmachen	pasar por • completar	doormaken • voltooien	DE
 b1:2954	B1	übersehen	pasar por alto	over het hoofd zien	DE
 b2:1766	B2	übergehen	ignorar • omitir	negeren • overslaan	LAB
 b1:3018	B1	Unterführung	el paso subterráneo	onderdoorgang • tunnel	DE
@@ -5489,7 +5489,7 @@ b1:2708	B1	Spule	el carrete	spoel	DE
 b1:2711	B1	stabil	estable	stabiel	DE
 b1:2712	B1	Stachel	el aguijón	angel • stekel	DE
 b1:2713	B1	Stachelbeere	la grosella espinosa	kruisbes	DE
-b1:2714	B1	Stadtbahn	el tren urbano • el metro ligero	sneltram • lightrail	DE
+b1:2714	B1	Stadtbahn	el tren urbano • el metro ligero	stadstrein • lightrail	DE
 b1:2715	B1	Städter	el/la urbanita	stedeling	DE
 b1:2716	B1	Stahl	el acero	staal	DE
 b1:2717	B1	Stall	el establo	stal	DE
@@ -5804,7 +5804,7 @@ b2:436	B2	Dreharbeiten	el rodaje	filmopnamen	DE
 b1:2970	B1	umgeben	rodear	omgeven • omringen	DE
 b2:1791	B2	umkreisen	orbitar	in een baan draaien om • cirkelen om	LAB
 b2:1795	B2	umschließen	envolver • abarcar	inwikkelen • omvatten	LAB
-b1:2275	B1	reißen	rasgar • rasgarse	scheuren • rukken	DE
+b1:2275	B1	reißen	rasgar • rasgarse	scheuren	DE
 b1:3524	B1	kaputtmachen	romper	kapotmaken	DE
 b1:495	B1	brechen	quebrar	breken • failliet gaan	LAB
 b2:469	B2	durchbrechen	romper • abrirse paso	doorbreken	DE
@@ -5892,7 +5892,7 @@ c1:514	C1	Verkehrswesen	el sistema de transporte	verkeerswezen • vervoer	DE
 b1:1546	B1	knattern	tabletear	knetteren • ratelen	DE
 b2:2735	B2	klappern	traquetear	klepperen	DE
 b1:3084	B1	verlegen	trasladar • aplazar	verplaatsen • verzetten	DE
-b2:1765	B2	überführen	trasladar • probar la culpabilidad	overbrengen • overzetten	DE
+b2:1765	B2	überführen	trasladar • probar la culpabilidad	overbrengen • iemands schuld bewijzen	DE
 b2:2313	B2	umlegen	recolocar	verplaatsen	DE
 b1:2127	B1	Plunder	los cachivaches	rommel • prullaria	DE
 b2:2372	B2	Kram	los trastos	rommel	DE
@@ -6589,13 +6589,13 @@ b2:207	B2	besessen	obsesionado	bezeten • geobsedeerd	DE
 b2:208	B2	besiedeln	poblar	bevolken • koloniseren	DE
 b2:212	B2	beständig	constante	bestendig • constant	DE
 b2:215	B2	bestechlich	susceptible de soborno	omkoopbaar	DE
-b2:219	B2	sich betätigen	dedicarse a • participar	actief zijn • zich bezighouden	DE
+b2:219	B2	sich betätigen	dedicarse a • participar	zich bezighouden met • deelnemen	DE
 b2:220	B2	Betäubung	el aturdimiento • la anestesia	verdoving • narcose	DE
 b2:221	B2	beteuern	aseverar	verzekeren • betuigen	DE
 b2:224	B2	Betriebsrat	el comité de empresa	ondernemingsraad	DE
 b2:225	B2	Betrug	el fraude • el engaño	bedrog • oplichting	DE
 b2:226	B2	beurlauben	conceder un permiso • suspender de empleo	verlof geven • schorsen	DE
-b2:227	B2	Beute	el botín • el trofeo	buit • prooi	DE
+b2:227	B2	Beute	el botín • el trofeo	buit • trofee	DE
 b2:229	B2	sich bewähren	demostrar su valía	zich bewijzen • zich waarmaken	DE
 b2:230	B2	bewährt	probado • fiable	beproefd • betrouwbaar	DE
 b2:232	B2	bewandert	versado	bedreven • onderlegd	DE
@@ -7232,7 +7232,7 @@ b2:1113	B2	Heuschnupfen	la fiebre del heno	hooikoorts	DE
 b2:1115	B2	Hilfsaktion	la campaña de ayuda	hulpactie	DE
 b2:1116	B2	Hilfsdienst	el servicio de asistencia	hulpdienst	DE
 b2:1118	B2	sich hingeben	entregarse • dedicarse	zich overgeven • zich wijden	DE
-b2:1119	B2	hinreißen	entusiasmar • conmover	meeslepen • in vervoering brengen	DE
+b2:1119	B2	hinreißen	entusiasmar • conmover	meeslepen • aangrijpen	DE
 b2:1120	B2	Hinsicht	el aspecto	aspect • opzicht • uiterlijk	LAB
 b2:1121	B2	hinsichtlich	con respecto a	met betrekking tot • wat betreft	DE
 b2:1123	B2	Hinterhalt	la emboscada	hinderlaag	DE
@@ -7488,7 +7488,7 @@ b2:1457	B2	Porno	la obra pornográfica	pornografisch werk	DE
 b2:1458	B2	porös	poroso	poreus	DE
 b2:1461	B2	postlagernd	en lista de correos	poste restante	DE
 b2:1462	B2	prägen	acuñar • moldear	munten • vormen	LAB
-b2:1463	B2	prägnant	conciso • contundente	kernachtig • treffend	DE
+b2:1463	B2	prägnant	conciso • contundente	kernachtig • overtuigend	DE
 b2:1464	B2	prahlen	jactarse	opscheppen • pochen	DE
 b2:1466	B2	Präsidium	la presidencia	presidium	DE
 b2:1467	B2	predigen	predicar	preken	DE
@@ -7621,7 +7621,7 @@ b2:1648	B2	Skalpell	el bisturí	scalpel	DE
 b2:1651	B2	Söldner	el mercenario	huursoldaat	DE
 b2:1652	B2	solidarisch	solidario	solidair	DE
 b2:1653	B2	Sonde	la sonda	sonde	DE
-b2:1654	B2	Sonderausgabe	la edición especial • la emisión especial	speciale uitgave • extra editie	DE
+b2:1654	B2	Sonderausgabe	la edición especial • la emisión especial	speciale uitgave • speciale uitzending	DE
 b2:1655	B2	Sonderfall	el caso excepcional	uitzonderingsgeval • bijzonder geval	DE
 b2:1656	B2	Sonnenuhr	el reloj de sol	zonnewijzer	DE
 b2:1657	B2	Sonnenwende	el solsticio	zonnewende	DE
@@ -7747,7 +7747,7 @@ b2:1840	B2	unterjochen	subyugar	onderwerpen • knechten	DE
 b2:1842	B2	unterlassen	dejar de hacer • omitir	nalaten	DE
 b2:1843	B2	unterordnen	subordinar	ondergeschikt maken • onderwerpen	DE
 b2:1844	B2	unterschlagen	apropiarse indebidamente	verduisteren	DE
-b2:1845	B2	Unterstellung	la insinuación • la calumnia	insinuatie • aantijging	DE
+b2:1845	B2	Unterstellung	la insinuación • la calumnia	insinuatie • laster	DE
 b2:1846	B2	Untertan	el súbdito	onderdaan	DE
 b2:1847	B2	untertauchen	bucear • sumergir	duiken • onderdompelen	LAB
 b2:1849	B2	unterwerfen	someter	onderwerpen	DE
@@ -8632,7 +8632,7 @@ c1:447	C1	Produktionsweise	el modo de producción	productiewijze	DE
 c1:448	C1	Rangierbahnhof	la estación de clasificación	rangeerterrein • rangeerstation	DE
 c1:449	C1	rätselhaft	enigmático	raadselachtig • onbegrijpelijk	DE
 c1:450	C1	Raumausstatter	el decorador de interiores	interieurdecorateur • woninginrichter	LAB
-c1:451	C1	Rechenschaft	la rendición de cuentas • la responsabilidad	verantwoording • rekenschap	DE
+c1:451	C1	Rechenschaft	la rendición de cuentas • la responsabilidad	rekenschap • verantwoordelijkheid	DE
 c1:453	C1	Regenbogenpresse	la prensa sensacionalista	roddelpers • boulevardpers	DE
 c1:454	C1	Regierungschef	el/la jefe de gobierno	regeringsleider • premier	DE
 c1:455	C1	Regierungspartei	el partido gobernante	regeringspartij	DE

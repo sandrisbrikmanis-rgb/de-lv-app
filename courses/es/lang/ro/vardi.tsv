@@ -124,7 +124,7 @@ a1:627	A1	vierte	cuarto	al patrulea • cameră	LAB
 a2:1527	A2	Viertel	la cuarta parte	sfert	DE
 a1:264	A1	Hals	el cuello	gât • guler	LAB
 a1:641	A1	warm	cálido	cald	DE
-b2:920	B2	gemütvoll	cordial • acogedor	cordial • afectuos	DE
+b2:920	B2	gemütvoll	cordial • acogedor	cordial • primitor	DE
 a1:57	A1	aus	de	din • de la	DE
 a1:661	A1	wieder	otra vez	din nou • iar	DE
 a1:701	A1	noch mal	una vez más	încă o dată	DE
@@ -172,7 +172,7 @@ a1:14	A1	anfangen	empezar	a începe	DE
 a1:77	A1	beginnen	comenzar	a începe	DE
 a2:1362	A2	starten	arrancar	a porni • a smulge	LAB
 b2:2306	B2	losgehen	dar comienzo	a începe	DE
-b2:25	B2	anbrechen	empezar • forzar	a începe • a deschide	DE
+b2:25	B2	anbrechen	empezar • forzar	a începe • a forța	DE
 b2:2708	B2	loslegen	ponerse manos a la obra	a se apuca de treabă	LAB
 a1:12	A1	an	junto a	lângă • alături de	LAB
 a1:295	A1	in	en • a	în • la	DE
@@ -279,7 +279,7 @@ a2:1046	A2	Ort	el lugar	loc • localitate	DE
 a1:416	A1	Montag	el lunes	luni	DE
 a2:1693	A2	montags	los lunes	lunea	DE
 a1:102	A1	Bleistift	el lápiz	creion	DE
-b1:2755	B1	Stift	el lápiz • el instrumento de escritura	creion • pix	DE
+b1:2755	B1	Stift	el lápiz • el instrumento de escritura	creion • instrument de scris	DE
 a1:513	A1	schlecht	malo	rău • prost	DE
 a2:1230	A2	schlimm	grave	grav • serios	LAB
 a2:277	A2	böse	malvado • enfadado	rău • supărat	DE
@@ -314,8 +314,8 @@ a1:400	A1	mehr	más	mai mult	DE
 a1:763	A1	später	más tarde	mai târziu	DE
 a1:39	A1	Apfelsine	la naranja	portocală	DE
 a1:106	A1	brauchen	necesitar	a avea nevoie de	DE
-a2:229	A2	benötigen	necesitar • ser necesario	a avea nevoie de • a necesita	DE
-b2:147	B2	bedürfen	precisar • ser necesario	a avea nevoie de • a necesita	DE
+a2:229	A2	benötigen	necesitar • ser necesario	a avea nevoie de • a fi necesar	DE
+b2:147	B2	bedürfen	precisar • ser necesario	a avea nevoie de • a fi necesar	DE
 a1:308	A1	kein	ninguno	niciun • nicio	DE
 a1:436	A1	nein	no	nu	DE
 a1:18	A1	Abend	la tarde	după-amiază • seară	LAB
@@ -422,7 +422,7 @@ a1:163	A1	Erbse	el guisante	mazăre	DE
 a1:164	A1	Erde	la tierra	pământ	DE
 a1:167	A1	es	ello	aceasta • asta	LAB
 a1:168	A1	Esslöffel	la cuchara sopera	lingură	DE
-a1:170	A1	euch	os • vosotros	vă • vouă • pe voi	DE
+a1:170	A1	euch	os • vosotros	vă • voi	DE
 a1:171	A1	euer	vuestro	vostru	DE
 a1:174	A1	Familie	la familia	familie	DE
 a1:176	A1	Farbe	el color	culoare	DE
@@ -845,7 +845,7 @@ b1:258	B1	Becken	el vaso de piscina	bazin	DE
 a1:775	A1	Wohnung	el piso	apartament • etaj	LAB
 a1:475	A1	Pflanze	la planta	plantă • etaj	LAB
 a1:595	A1	Teller	el plato	farfurie	DE
-a2:580	A2	Gericht	el plato • el tribunal	fel de mâncare • mâncare	DE
+a2:580	A2	Gericht	el plato • el tribunal	fel de mâncare • tribunal	DE
 a1:654	A1	wenig	poco	puțin	DE
 a1:92	A1	bisschen	un poco	puțin	DE
 a1:150	A1	dürfen	poder	a avea voie • a putea	DE
@@ -1091,7 +1091,7 @@ a2:1365	A2	Stau	el atasco de tráfico	ambuteiaj • blocaj	DE
 c1:172	C1	Verkehrsstau	la retención de tráfico	ambuteiaj	DE
 a2:100	A2	attraktiv	atractivo	atrăgător • atractiv	DE
 b1:2280	B1	reizvoll	encantador	atrăgător • fermecător	DE
-b2:85	B2	Anmut	la gracia • la belleza	grație • farmec	DE
+b2:85	B2	Anmut	la gracia • la belleza	grație • frumusețe	DE
 a2:1612	A2	zunehmen	ganar peso	a se îngrășa • a lua în greutate	LAB
 b1:2734	B1	steigern	incrementar	a mări • a spori	DE
 b1:3065	B1	vergrößern	ampliar	a mări • a extinde	LAB
@@ -1241,7 +1241,7 @@ a2:221	A2	behalten	conservar • recordar	a păstra • a ține minte	DE
 a2:223	A2	beißen	morder	a mușca	DE
 a2:228	A2	bellen	ladrar	a lătra	DE
 a2:231	A2	Benzin	la gasolina	benzină	DE
-a2:232	A2	bequem	cómodo • práctico	comod • confortabil	DE
+a2:232	A2	bequem	cómodo • práctico	comod • practic	DE
 a2:236	A2	Beschreibung	la descripción	descriere	DE
 a2:237	A2	Besen	la escoba	mătură	DE
 a2:238	A2	besitzen	poseer	a poseda • a deține	DE
@@ -1575,7 +1575,7 @@ a2:844	A2	Kreditkarte	la tarjeta de crédito	card de credit	DE
 a2:845	A2	Kreis	el círculo	cerc	DE
 a2:846	A2	Kreuz	la cruz	cruce	DE
 a2:847	A2	Krieg	la guerra	război	DE
-a2:848	A2	Kugel	la bola • la esfera	glonț • bilă	DE
+a2:848	A2	Kugel	la bola • la esfera	bilă • sferă	DE
 a2:849	A2	Kugelschreiber	el bolígrafo	pix	DE
 a2:851	A2	kühlen	enfriar	a răci • a răcori	DE
 a2:852	A2	Kunst	el arte	artă	DE
@@ -1704,7 +1704,7 @@ b1:373	B1	Berührung	el roce	atingere • contact	DE
 a2:433	A2	erzählen	contar	a povesti • a număra	LAB
 a2:1062	A2	Passwort	la contraseña	parolă	DE
 b2:1426	B2	Parole	la contraseña • la consigna	parolă • lozincă	DE
-a2:65	A2	anstellen	encender • contratar	a porni • a deschide	DE
+a2:65	A2	anstellen	encender • contratar	a porni • a angaja	DE
 b2:2342	B2	engagieren	contratar	a angaja	DE
 a2:587	A2	Gespräch	la conversación	conversație • discuție	DE
 b1:3705	B1	Unterhaltung	la charla	conversație	DE
@@ -1775,7 +1775,7 @@ a2:659	A2	herunterladen	descargar	a descărca	DE
 a2:145	A2	auftauen	descongelar	a dezgheța • a decongela	DE
 a2:235	A2	beschreiben	describir	a descrie	DE
 b1:2432	B1	schildern	relatar	a relata • a povesti	LAB
-b2:1796	B2	umschreiben	parafrasear • reescribir	a descrie • a parafraza	DE
+b2:1796	B2	umschreiben	parafrasear • reescribir	a parafraza • a rescrie	DE
 a2:1664	A2	Ermäßigung	el descuento	reducere	DE
 b1:3608	B1	Rabatt	la rebaja	reducere	DE
 a2:1181	A2	rutschen	resbalar	a aluneca	DE
@@ -1809,7 +1809,7 @@ b1:2792	B1	streiten	reñir	a se certa	DE
 b1:352	B1	bereden	hablar de	a discuta	DE
 b2:696	B2	erörtern	debatir	a discuta • a dezbate	DE
 a2:1219	A2	schießen	disparar	a trage • a împușca • a șuta	DE
-b1:894	B1	feuern	disparar • despedir	a trage • a face foc	DE
+b1:894	B1	feuern	disparar • despedir	a trage • a concedia	DE
 a2:14	A2	Abstand	la distancia	distanță	DE
 b1:886	B1	Ferne	la lejanía	depărtare	DE
 a2:457	A2	falten	plegar	a îndoi • a plia	DE
@@ -1994,7 +1994,7 @@ b1:2615	B1	sieden	hervir	a fierbe	DE
 a2:446	A2	Faden	el hilo	fir • ață	DE
 b1:980	B1	Garn	el hilado	fir • ață	DE
 a2:1607	A2	Zuhause	el hogar	cămin • casă	DE
-a2:647	A2	Heim	el hogar • el refugio	cămin • casă	DE
+a2:647	A2	Heim	el hogar • el refugio	cămin • adăpost	DE
 b1:1214	B1	Haushalt	la unidad doméstica	gospodărie	DE
 a2:294	A2	Brotlaib	la hogaza	pâine întreagă • franzelă	DE
 a2:377	A2	ehrlich	honesto • sincero	cinstit • sincer	DE
@@ -2488,7 +2488,7 @@ b1:3496	B1	gleichfalls	lo mismo digo	la fel și eu • asemenea	LAB
 a2:980	A2	nachmachen	copiar	a copia • a imita	LAB
 b1:1343	B1	imitieren	imitar	a imita	DE
 a2:1141	A2	Reich	el imperio • el reino	imperiu • regat	LAB
-b2:1513	B2	Reich	el imperio • el Estado	imperiu • regat	DE
+b2:1513	B2	Reich	el imperio • el Estado	imperiu • stat	DE
 a2:1139	A2	Regenmantel	el impermeable	pelerină de ploaie • impermeabil	DE
 b1:3197	B1	wasserdicht	estanco	impermeabil • rezistent la apă	DE
 a2:108	A2	aufdrängen	imponer	a impune • a-și impune prezența	DE
@@ -2521,7 +2521,7 @@ b1:1071	B1	gerecht	justo	drept • just	DE
 b1:3468	B1	fair	honrado	cinstit • corect	LAB
 a2:882	A2	Leser	el lector	cititor	DE
 b2:1239	B2	Lektor	el lector • el editor	lector universitar • redactor	DE
-a2:1575	A2	weit	lejano • amplio	departe • larg	DE
+a2:1575	A2	weit	lejano • amplio	îndepărtat • larg	DE
 a2:118	A2	aufheben	levantar • anular	a ridica • a anula	LAB
 a2:643	A2	heben	levantar	a ridica	DE
 b2:677	B2	erheben	elevar • protestar	a ridica • a protesta	LAB
@@ -2689,7 +2689,7 @@ a2:983	A2	Nachspeise	el postre	desert	DE
 a2:1301	A2	sich üben	ejercitarse	a exersa • a se antrena	DE
 a2:1481	A2	üben	practicar	a exersa	DE
 b1:2909	B1	treiben	empujar • practicar	a practica • a împinge	DE
-b2:589	B2	einüben	aprender • ensayar	a exersa • a repeta	DE
+b2:589	B2	einüben	aprender • ensayar	a învăța • a repeta	DE
 a2:1534	A2	vorbereiten	preparar	a pregăti	DE
 b1:2365	B1	rüsten	prepararse • armarse	a se pregăti • a se înarma	DE
 a2:1542	A2	vorstellen	presentar	a prezenta	DE
@@ -3343,7 +3343,7 @@ a2:332	A2	Deckel	la tapa	capac	DE
 b2:1178	B2	Klappe	la válvula	supapă • valvă	LAB
 a2:1102	A2	Postkarte	la tarjeta postal	carte poștală	DE
 a2:1437	A2	Theater	el teatro	teatru	DE
-a2:793	A2	Keyboard	el sintetizador • el teclado	claviatură • tastatură	DE
+a2:793	A2	Keyboard	el sintetizador • el teclado	sintetizator • tastatură	DE
 b1:3671	B1	Tastatur	el teclado	tastatură	DE
 a2:1186	A2	Saison	la temporada	sezon	DE
 a2:39	A2	angespannt	tenso	încordat • tensionat	DE
@@ -3515,7 +3515,7 @@ b2:977	B2	gewieft	curtido • hábil	călit • iscusit	DE
 b1:2951	B1	übernehmen	asumir	a prelua • a-și asuma	DE
 b2:2445	B2	antreten	asumir el cargo	a prelua funcția	LAB
 b1:25	B1	Angelegenheit	el asunto	chestiune • problemă	DE
-b2:76	B2	Affäre	el escándalo • la aventura	afacere • aventură amoroasă	DE
+b2:76	B2	Affäre	el escándalo • la aventura	scandal • aventură amoroasă	DE
 b1:1558	B1	knüpfen	anudar	a înnoda • a lega	DE
 b1:2503	B1	schnüren	atar	a lega • a șnurui	DE
 b2:2381	B2	fesseln	amarrar	a lega	DE
@@ -3580,7 +3580,7 @@ b1:1210	B1	Hauptmann	el capitán	căpitan	DE
 b1:1868	B1	Merkmal	el rasgo	trăsătură • caracteristică	DE
 b1:654	B1	Eigenschaft	la característica	însușire • calitate	DE
 b1:1702	B1	Ladung	la carga	încărcătură • povară	LAB
-b2:823	B2	Fracht	la carga • el flete	încărcătură • marfă	DE
+b2:823	B2	Fracht	la carga • el flete	încărcătură • navlu	DE
 b2:844	B2	Fuhre	el cargamento	încărcătură • transport	LAB
 b1:1474	B1	Karneval	el carnaval	carnaval	DE
 b1:2522	B1	Schubkarren	la carretilla	roabă	DE
@@ -3634,7 +3634,7 @@ b1:3534	B1	Konkurrenz	la competencia	concurență	DE
 b2:1539	B2	Sachkenntnis	la pericia	competență • pricepere	DE
 b1:1572	B1	komplett	completo	complet	DE
 b1:3144	B1	vollständig	íntegro	complet • întreg	DE
-b1:990	B1	Gasthaus	la posada • la taberna	han • pensiune	DE
+b1:990	B1	Gasthaus	la posada • la taberna	han • cârciumă	DE
 b1:992	B1	gebären	dar a luz	a naște	DE
 b1:993	B1	Gebet	la plegaria	rugăciune	DE
 b1:995	B1	gebildet	culto	cult • instruit	DE
@@ -4182,7 +4182,7 @@ b1:1543	B1	knacken	crujir	a trosni • a pârâi	DE
 b1:1275	B1	hinübergehen	cruzar	a trece dincolo • a traversa	DE
 b2:1125	B2	hinüberfahren	cruzar • transportar	a traversa • a transporta (dincolo)	LAB
 b1:2096	B1	Pflege	el cuidado	îngrijire • întreținere	DE
-b2:855	B2	Fürsorge	el cuidado • la tutela	grijă • asistență socială	DE
+b2:855	B2	Fürsorge	el cuidado • la tutela	grijă • tutelă	DE
 b1:3423	B1	Betreuer	el cuidador	îngrijitor	DE
 b1:18	B1	anbauen	cultivar	a cultiva	DE
 b2:146	B2	bebauen	cultivar • edificar	a cultiva • a construi	DE
@@ -4286,7 +4286,7 @@ b1:3314	B1	Energie	la energía	energie	DE
 b2:1725	B2	Tatkraft	el empuje	elan • energie	LAB
 b1:2864	B1	täuschen	inducir a error	a induce în eroare	LAB
 b1:412	B1	betrügen	estafar	a înșela	DE
-b2:1122	B2	hintergehen	engañar • traicionar	a înșela • a păcăli	DE
+b2:1122	B2	hintergehen	engañar • traicionar	a înșela • a trăda	DE
 b2:2259	B2	reinlegen	engañar con un ardid	a păcăli	DE
 b1:1102	B1	gewaltig	enorme	enorm • uriaș	DE
 b1:2997	B1	ungeheuer	descomunal	imens • enorm	DE
@@ -4316,7 +4316,7 @@ b1:3647	B1	speziell	especial	special	DE
 b1:850	B1	extra	aparte • adicionalmente	separat • în plus	LAB
 b1:2682	B1	Spezialist	el/la especialista	specialist	DE
 b1:1138	B1	Gräte	la espina	os de pește	DE
-b2:418	B2	Dorn	la espina • el aguijón	spin • ghimpe	DE
+b2:418	B2	Dorn	la espina • el aguijón	spin • ac	DE
 b1:2150	B1	prächtig	espléndido	splendid • magnific	DE
 b1:2151	B1	prachtvoll	suntuoso	splendid • fastuos	DE
 b1:214	B1	ausstrecken	estirar	a întinde	DE
@@ -4351,7 +4351,7 @@ b1:3393	B1	Ausdruck	la expresión	expresie	DE
 b1:860	B1	Fakultät	la facultad	facultate	DE
 b2:151	B2	Befugnis	la facultad • la autorización	competență • împuternicire	DE
 b1:1881	B1	misslingen	salir mal	a eșua • a nu reuși	DE
-b2:1932	B2	versagen	negar • fallar	a nega • a da greș	LAB
+b2:1932	B2	versagen	negar • fallar	a refuza • a da greș	LAB
 b2:2638	B2	verfehlen	fallar	a rata	DE
 b1:2355	B1	Ruhm	la fama	glorie • faimă	DE
 b1:370	B1	Berühmtheit	la fama • la celebridad	celebritate • faimă	DE
@@ -4800,7 +4800,7 @@ b1:2244	B1	rechtzeitig	a tiempo	la timp	DE
 b1:2245	B1	Reck	la barra fija	bară fixă	DE
 b1:2247	B1	Redaktion	el equipo de redacción	redacție	DE
 b1:2249	B1	Redner	el orador	vorbitor • orator	DE
-b1:2251	B1	regeln	organizar • regular	a reglementa • a regla	DE
+b1:2251	B1	regeln	organizar • regular	a organiza • a regla	DE
 b1:2253	B1	Regenschauer	el chubasco	aversă	DE
 b1:2256	B1	Regierung	el gobierno	guvern	DE
 b1:2257	B1	Region	la región	regiune	DE
@@ -5160,7 +5160,7 @@ b1:2872	B1	teilweise	parcialmente	parțial • în parte	DE
 b1:3126	B1	Verwandte	el pariente	rudă	DE
 b1:2064	B1	Partie	la partida	partidă • plecare	LAB
 b1:625	B1	durchfahren	atravesar	a traversa • a trece prin	DE
-b2:479	B2	durchmachen	pasar por • completar	a trece prin • a completa	LAB
+b2:479	B2	durchmachen	pasar por • completar	a trece prin • a finaliza	LAB
 b1:2954	B1	übersehen	pasar por alto	a scăpa din vedere • a nu observa	DE
 b2:1766	B2	übergehen	ignorar • omitir	a ignora • a omite	LAB
 b1:3018	B1	Unterführung	el paso subterráneo	pasaj subteran	DE
@@ -5670,7 +5670,7 @@ b1:3031	B1	unwohl	indispuesto	indispus • bolnav	DE
 b1:3032	B1	uralt	antiquísimo	străvechi	DE
 b1:3033	B1	Ursache	la causa	cauză • motiv	DE
 b1:3041	B1	verärgern	enfadar	a supăra • a enerva	DE
-b1:3042	B1	Verband	el vendaje • la asociación	pansament • bandaj	DE
+b1:3042	B1	Verband	el vendaje • la asociación	pansament • asociație	DE
 b1:3046	B1	Verbot	la prohibición	interdicție	DE
 b1:3049	B1	Verbrechen	el delito	crimă • infracțiune	DE
 b1:3050	B1	verbreiten	difundir	a răspândi	DE
@@ -6559,7 +6559,7 @@ b2:154	B2	begnadigen	indultar	a grația	DE
 b2:155	B2	sich begnügen	conformarse con	a se mulțumi cu	DE
 b2:156	B2	begünstigen	favorecer	a favoriza • a sprijini	DE
 b2:158	B2	beharren	mantenerse firme	a rămâne ferm • a persista	LAB
-b2:161	B2	Beihilfe	la ayuda estatal • el complemento	ajutor financiar • subvenție	DE
+b2:161	B2	Beihilfe	la ayuda estatal • el complemento	ajutor financiar • supliment	DE
 b2:162	B2	beiläufig	casual	întâmplător • ocazional	LAB
 b2:163	B2	beispiellos	sin precedentes	fără precedent • neegalat	DE
 b2:168	B2	beizen	decapar • teñir	a băițui • a decapa	DE
@@ -6584,7 +6584,7 @@ b2:197	B2	sich berufen	remitirse a	a invoca • a se referi la	DE
 b2:198	B2	beruhen	basarse en	a se baza pe	LAB
 b2:203	B2	beschimpfen	insultar	a insulta • a înjura	DE
 b2:204	B2	sich beschränken	limitarse a	a se limita la	DE
-b2:205	B2	Beschützer	el protector • el/la guardia	protector • apărător	DE
+b2:205	B2	Beschützer	el protector • el/la guardia	protector • gardian	DE
 b2:207	B2	besessen	obsesionado	posedat • obsedat	DE
 b2:208	B2	besiedeln	poblar	a popula • a coloniza	DE
 b2:212	B2	beständig	constante	constant • statornic	DE
@@ -6595,7 +6595,7 @@ b2:221	B2	beteuern	aseverar	a afirma • a susține	LAB
 b2:224	B2	Betriebsrat	el comité de empresa	consiliu al salariaților	DE
 b2:225	B2	Betrug	el fraude • el engaño	fraudă • înșelăciune	LAB
 b2:226	B2	beurlauben	conceder un permiso • suspender de empleo	a acorda concediu • a suspenda din funcție	DE
-b2:227	B2	Beute	el botín • el trofeo	pradă • captură	DE
+b2:227	B2	Beute	el botín • el trofeo	pradă • captură • trofeu	DE
 b2:229	B2	sich bewähren	demostrar su valía	a-și dovedi valoarea	DE
 b2:230	B2	bewährt	probado • fiable	verificat • de încredere	DE
 b2:232	B2	bewandert	versado	versat • competent	DE
@@ -7216,7 +7216,7 @@ b2:1088	B2	Heizöl	el gasóleo de calefacción • el fuelóleo	păcură • com
 b2:1089	B2	Heldentat	la hazaña	faptă eroică • act de eroism	DE
 b2:1091	B2	Hemmung	la inhibición • el obstáculo	inhibiție • piedică	DE
 b2:1092	B2	henken	ahorcar	a spânzura	DE
-b2:1094	B2	herangehen	acercarse • abordar	a aborda • a se apuca de	DE
+b2:1094	B2	herangehen	acercarse • abordar	a se apropia • a se apuca de	DE
 b2:1097	B2	sich herausbilden	formarse	a se forma • a se dezvolta	DE
 b2:1098	B2	herausfordern	desafiar	a provoca • a sfida	DE
 b2:1099	B2	sich heraushalten	mantenerse al margen	a se ține deoparte • a nu se amesteca	DE
@@ -7769,7 +7769,7 @@ b2:1871	B2	verbittert	amargado	amărât • înrăit	DE
 b2:1873	B2	verdauen	digerir	a digera	DE
 b2:1874	B2	Verdienst	el mérito	merit	DE
 b2:1875	B2	Verdruss	el fastidio • el desagrado	neplăcere • supărare • necaz	DE
-b2:1876	B2	verdünnen	adelgazar • diluir	a slăbi • a dilua	LAB
+b2:1876	B2	verdünnen	adelgazar • diluir	a subția • a dilua	LAB
 b2:1879	B2	sich vereinigen	fusionarse	a se uni	DE
 b2:1881	B2	vererben	legar	a lăsa moștenire • a transmite	DE
 b2:1883	B2	Verfall	el derrumbe • la decadencia	decădere • declin • ruină	DE
@@ -7782,7 +7782,7 @@ b2:1897	B2	Verhör	el interrogatorio	interogatoriu	DE
 b2:1899	B2	sich verhören	oír mal	a auzi greșit	DE
 b2:1902	B2	Verleger	el editor	editor	DE
 b2:1904	B2	Vermächtnis	el legado • el testamento	moștenire • legat • testament	DE
-b2:1906	B2	Vermögen	el patrimonio • la capacidad	avere • patrimoniu	DE
+b2:1906	B2	Vermögen	el patrimonio • la capacidad	avere • patrimoniu • capacitate	DE
 b2:1908	B2	Vernehmung	el interrogatorio policial	interogatoriu la poliție	LAB
 b2:1909	B2	Verrat	la traición	trădare	DE
 b2:1910	B2	Vers	el verso	vers • strofă	DE

@@ -100,3 +100,39 @@ nr	fails	vieta	spāņu	lēmums	bija	ir	iemesls	kas atzīmēja
 51428	vardi	c2:85	el consultor empresarial	ielikts	įmonės konsultantas	verslo konsultantas	biznesa konsultants; įmonės konsultantas saprotams kā uzņēmuma darbinieks	B3
 51430	vardi	c2:87	la denominación profesional	ielikts	pareigų pavadinimas	profesijos pavadinimas	denominación profesional = profesijas nosaukums; pareigos = ieņemamais amats	B3
 51534	vardi	c2:206	como base	ielikts	pagrinde • pamate	kaip pagrindas	como base = par pamatu; pagrinde ir normatīvi nevēlams, pamate = ēkas pamatos	B3
+42871	vardi	a1:64	la bañera • el cuarto de baño	ielikts	vonios kambarys	vonia • vonios kambarys	fin1: trūka „vanna” (la bañera)	CClaude
+43090	vardi	b1:2755	el lápiz • el instrumento de escritura	ielikts	pieštukas	pieštukas • rašiklis	fin1: trūka „rakstāmais”	CClaude
+43334	vardi	a1:345	el pastel • la tarta	ielikts	pyragas	pyragas • tortas	fin1: trūka „torte” (la tarta)	CClaude
+43944	vardi	a2:63	prender • contagiar	ielikts	prisegti	prisegti • uždegti • užkrėsti	fin1: trūka „aizdedzināt” un „inficēt” (contagiar)	CClaude
+44470	vardi	a2:65	encender • contratar	ielikts	įjungti	įjungti • priimti į darbą	fin1: trūka „pieņemt darbā”; kartītēs contratar = priimti į darbą	CClaude
+44541	vardi	b2:1796	parafrasear • reescribir	ielikts	aprašyti	perfrazuoti • perrašyti	fin1: aprašyti = aprakstīt (describir), neatbilst parafrasear; trūka arī „pārrakstīt” (reescribir)	CClaude
+44575	vardi	b1:894	disparar • despedir	ielikts	šauti	šauti • atleisti	fin1: trūka „atlaist” (despedir)	CClaude
+44683	vardi	a2:187	el ferrocarril • la pista	ielikts	geležinkelis	geležinkelis • trasa	fin1: trūka „trase” (la pista)	CClaude
+45120	vardi	a2:1610	por último • la última vez	ielikts	galiausiai	galiausiai • paskutinį kartą	fin1: trūka „pēdējoreiz”; kartītē 14135 „paskutinį kartą”	CClaude
+45393	vardi	b1:2918	el paso • la patada	ielikts	žingsnis	žingsnis • spyris	fin1: trūka „spēriens” (la patada); kartītē 18895 spyris	CClaude
+45638	vardi	b1:213	expedir • exponer	ielikts	išduoti	išduoti • eksponuoti	fin1: trūka „izstādīt” (exponer); kartītē 17882 eksponuoti	CClaude
+45709	vardi	b1:360	el funicular • el teleférico	ielikts	kalnų keltuvas	funikulierius • lynų kelias	fin1: viens vispārīgs vārds divām ierīcēm; saskaņots ar 48560 (funikulierius) un 49833 (lynų kelio kabina)	CClaude
+46052	vardi	a2:272	el suelo • la tierra	ielikts	grindys	grindys • žemė	fin1: trūka „zeme • augsne” (la tierra); kartītē 1337 grindys; žemė	CClaude
+46373	vardi	b1:1002	atado • encuadernado	ielikts	susijęs	surištas • įrištas	fin1: susijęs = saistīts ar kaut ko (relacionado), nevis sasiets; trūka „iesiets”	CClaude
+46877	vardi	b2:1935	contaminar • infectar	ielikts	užteršti	užteršti • užkrėsti	fin1: trūka „inficēt” (infectar)	CClaude
+47071	vardi	b1:370	la fama • la celebridad	ielikts	šlovė	šlovė • įžymybė	fin1: trūka „slavenība” (la celebridad)	CClaude
+47162	vardi	b1:2626	hundirse • bajar	ielikts	skęsti	skęsti • kristi	fin1: trūka „kristies” (bajar)	CClaude
+47413	vardi	b1:2089	el silbato • la pipa	ielikts	švilpukas	švilpukas • pypkė	fin1: trūka „pīpe” (la pipa)	CClaude
+47509	vardi	b1:2251	organizar • regular	ielikts	sutvarkyti	sutvarkyti • reguliuoti	fin1: trūka „regulēt” (regular)	CClaude
+48124	vardi	b1:2598	el envío • el programa	ielikts	siunta	siunta • laida	fin1: trūka „raidījums” (el programa)	CClaude
+48369	vardi	b1:3042	el vendaje • la asociación	ielikts	tvarstis	tvarstis • asociacija	fin1: trūka „apvienība” (la asociación); kartītē 18234 asociacija	CClaude
+48458	vardi	b1:3234	girarse • dirigirse a	ielikts	pasisukti	pasisukti • kreiptis	fin1: trūka „vērsties” (dirigirse a); 17920 un 48921 kreiptis	CClaude
+48540	vardi	b1:904	la superficie • el área	ielikts	paviršius	paviršius • plotas	fin1: trūka „laukums” (el área)	CClaude
+49655	vardi	b2:744	la fábula • la leyenda	ielikts	pasakėčia	pasakėčia • legenda	fin1: trūka „teika” (la leyenda); 47732 legenda	CClaude
+50391	vardi	b2:1816	incalculable • imprevisible	ielikts	nenuspėjamas	neapskaičiuojamas • nenuspėjamas	fin1: trūka „neaprēķināms” (incalculable)	CClaude
+50412	vardi	b2:1845	la insinuación • la calumnia	ielikts	šmeižtas	insinuacija • šmeižtas	fin1: trūka „insinuācija”	CClaude
+50446	vardi	b2:1904	el legado • el testamento	ielikts	testamentas	palikimas • testamentas	fin1: trūka „mantojums” (el legado); kartītē 23989 palikimas	CClaude
+51220	vardi	c1:378	responder de • avalar	ielikts	atsakyti	atsakyti • laiduoti	fin1: trūka „galvot” (avalar); 49391 laiduoti	CClaude
+42952	vardi	a2:16	colocar • apagar	ielikts	padėti • pastatyti • atjungti	padėti • pastatyti • išjungti	noz2: apagar = izslēgt; visās kartītēs (3783 u. c.) išjungti, atjungti = atvienot	CClaude
+43227	vardi	a1:170	os • vosotros	ielikts	jus • jums	jus • jums • jūs	noz2: jus un jums der tikai „os”; vosotros kā teikuma priekšmets = jūs	CClaude
+43636	vardi	a2:580	el plato • el tribunal	ielikts	patiekalas • valgis	patiekalas • teismas	noz2: patiekalas un valgis abi = ēdiens; trūka „tiesa” (el tribunal)	CClaude
+50447	vardi	b2:1906	el patrimonio • la capacidad	ielikts	turtas • nuosavybė	turtas • gebėjimas	noz2: turtas un nuosavybė abi = īpašums; trūka „spēja” (la capacidad); 46306 gebėjimas	CClaude
+43981	vardi	a2:142	saltar • abrirse de golpe	ielikts	pašokti • atsidaryti	pašokti • staigiai atsidaryti	noz3: „atsidaryti” ir tikai „atvērties”; pietrūkst „pēkšņi” (abrirse de golpe = atsprāgt vaļā)	CClaude
+44006	vardi	a2:193	la cinta • el cordón	ielikts	kaspinas • saitas	kaspinas • virvelė	noz3: „saitas” ir „saite, piesiets”; el cordón = aukla ir „virvelė”	CClaude
+47068	vardi	b2:1932	negar • fallar	ielikts	neigti • sutrikti	nesuteikti • sutrikti	noz3: „neigti” ir „noliegt (ka tā ir)”; te vajag „liegt, atteikt”	CClaude
+50227	vardi	b2:1569	la coronilla • la raya del pelo	ielikts	viršugalvis • plaukų skyrimo linija	viršugalvis • sklastymas	noz3: matu celiņš lietuviski ir „sklastymas” (tā arī kursa kartītēs); pašreizējais ir aprakstošs	CClaude

@@ -172,7 +172,7 @@ a1:14	A1	anfangen	empezar	başlamak	DE
 a1:77	A1	beginnen	comenzar	başlamak	DE
 a2:1362	A2	starten	arrancar	başlamak • başlatmak	DE
 b2:2306	B2	losgehen	dar comienzo	başlamak	DE
-b2:25	B2	anbrechen	empezar • forzar	başlamak • açmak	DE
+b2:25	B2	anbrechen	empezar • forzar	başlamak • zorla açmak	DE
 b2:2708	B2	loslegen	ponerse manos a la obra	işe koyulmak	DE
 a1:12	A1	an	junto a	yanında • bitişiğinde	LAB
 a1:295	A1	in	en • a	içinde • içine	DE
@@ -345,7 +345,7 @@ a1:9	A1	alles	todo	her şey • hepsi	DE
 a1:10	A1	alt	viejo	yaşlı • eski	DE
 a1:11	A1	Alter	la edad	yaş • yaşlılık	DE
 a1:21	A1	aber	pero	ama • fakat	DE
-a1:22	A1	achten	respetar • observar	dikkat etmek • uymak	DE
+a1:22	A1	achten	respetar • observar	saygı göstermek • uymak	DE
 a1:25	A1	Album	el álbum	albüm	DE
 a1:34	A1	Antenne	la antena	anten	DE
 a1:37	A1	Anzug	el traje	takım elbise	DE
@@ -929,7 +929,7 @@ b1:1106	B1	gewiss	cierto	kesin • doğru	LAB
 a1:542	A1	sein	ser • estar	olmak	DE
 b2:2058	B2	Wesen	el ser • la esencia	varlık • yaratık • öz	DE
 a1:457	A1	ob	si	eğer • acaba	LAB
-a1:655	A1	wenn	si • cuando	eğer • ne zaman	DE
+a1:655	A1	wenn	si • cuando	eğer • -dığında	DE
 b1:862	B1	falls	en caso de que	eğer • şayet	DE
 b2:1650	B2	sofern	siempre que	eğer • yeter ki	DE
 a1:294	A1	immer	siempre	her zaman • daima	DE
@@ -981,7 +981,7 @@ a1:156	A1	eins	uno	bir	DE
 a1:83	A1	benutzen	usar	kullanmak	DE
 a2:1028	A2	nutzen	aprovechar	yararlanmak • değerlendirmek	LAB
 b1:3129	B1	verwenden	emplear	kullanmak	DE
-b1:708	B1	einsetzen	utilizar • insertar	kullanmak • eklemek	LAB
+b1:708	B1	einsetzen	utilizar • insertar	kullanmak • yerleştirmek	LAB
 a1:318	A1	kommen	venir	gelmek	DE
 a1:539	A1	sehen	ver	görmek	DE
 a2:1622	A2	ansehen	mirar • ver	bakmak • incelemek • izlemek	DE
@@ -1013,7 +1013,7 @@ c2:69	C2	Verkehrsunfall	el accidente de tráfico	trafik kazası	DE
 a2:31	A2	akzeptieren	aceptar	kabul etmek	DE
 b1:3777	B1	zusagen	dar el consentimiento	onay vermek • razı olmak	LAB
 a2:302	A2	Bürgersteig	la acera	kaldırım	DE
-a2:548	A2	Fußweg	la acera • el sendero peatonal	yaya yolu • patika	DE
+a2:548	A2	Fußweg	la acera • el sendero peatonal	kaldırım • yaya yolu • patika	DE
 a2:122	A2	aufklären	esclarecer	aydınlatmak • açıklamak	DE
 b1:1517	B1	klären	aclarar	açıklığa kavuşturmak • netleştirmek	DE
 b1:1519	B1	klarstellen	dejar claro	açıklamak • netleştirmek	DE
@@ -1575,7 +1575,7 @@ a2:844	A2	Kreditkarte	la tarjeta de crédito	kredi kartı	DE
 a2:845	A2	Kreis	el círculo	daire • çember	DE
 a2:846	A2	Kreuz	la cruz	haç • çarpı	DE
 a2:847	A2	Krieg	la guerra	savaş	DE
-a2:848	A2	Kugel	la bola • la esfera	kurşun • top • küre	DE
+a2:848	A2	Kugel	la bola • la esfera	top • küre	DE
 a2:849	A2	Kugelschreiber	el bolígrafo	tükenmez kalem	DE
 a2:851	A2	kühlen	enfriar	soğutmak	DE
 a2:852	A2	Kunst	el arte	sanat	DE
@@ -1872,7 +1872,7 @@ b1:698	B1	Einreise	la entrada en el país	ülkeye giriş	DE
 a2:669	A2	hineingehen	entrar	içeri girmek	DE
 a2:887	A2	Lieferung	la entrega	teslimat	DE
 b2:150	B2	Beförderung	el transporte • el ascenso	taşıma • nakliye • terfi	DE
-a2:5	A2	abgeben	entregar • devolver	teslim etmek • vermek	DE
+a2:5	A2	abgeben	entregar • devolver	teslim etmek • geri vermek	DE
 a2:886	A2	liefern	entregar	teslim etmek • vermek	LAB
 b2:1759	B2	überbringen	transmitir • entregar	iletmek • teslim etmek	DE
 b2:2432	B2	ausliefern	extraditar	iade etmek (suçlu)	LAB
@@ -1921,7 +1921,7 @@ a2:596	A2	Glückwunsch	la felicitación	tebrik • kutlama	DE
 b1:1139	B1	Gratulation	la enhorabuena	tebrik • kutlama	DE
 a2:602	A2	gratulieren	felicitar	tebrik etmek • kutlamak	DE
 c1:213	C1	beglückwünschen	dar la enhorabuena	tebrik etmek • kutlamak	DE
-a2:187	A2	Bahn	el ferrocarril • la pista	demir yolu • tren	DE
+a2:187	A2	Bahn	el ferrocarril • la pista	demir yolu • pist	DE
 a2:400	A2	Eisenbahn	el ferrocarril	demir yolu	DE
 a2:1668	A2	Festival	el festival	festival	DE
 a2:1058	A2	Party	la fiesta	parti	DE
@@ -1935,7 +1935,7 @@ a2:1229	A2	schließlich	finalmente	sonunda • nihayet	DE
 a2:409	A2	endlich	por fin	sonunda • nihayet	DE
 a2:1503	A2	unterschreiben	firmar	imzalamak	DE
 a2:481	A2	fest	duro	sert • katı • zor	LAB
-b1:2780	B1	stramm	apretado • fuerte	gergin • sıkı	DE
+b1:2780	B1	stramm	apretado • fuerte	sıkı • güçlü	DE
 a2:1573	A2	Weise	la manera	biçim • tarz	DE
 a2:510	A2	Form	la forma	biçim • şekil	DE
 a2:156	A2	ausbilden	formar	yetiştirmek • oluşturmak	LAB
@@ -1994,7 +1994,7 @@ b1:2615	B1	sieden	hervir	kaynamak	DE
 a2:446	A2	Faden	el hilo	iplik	DE
 b1:980	B1	Garn	el hilado	iplik	DE
 a2:1607	A2	Zuhause	el hogar	ev • yuva	DE
-a2:647	A2	Heim	el hogar • el refugio	yuva • ev	DE
+a2:647	A2	Heim	el hogar • el refugio	yuva • ev • barınak	DE
 b1:1214	B1	Haushalt	la unidad doméstica	hane • ev idaresi	DE
 a2:294	A2	Brotlaib	la hogaza	somun • ekmek somunu	DE
 a2:377	A2	ehrlich	honesto • sincero	dürüst • açık sözlü	DE
@@ -2689,7 +2689,7 @@ a2:983	A2	Nachspeise	el postre	tatlı	DE
 a2:1301	A2	sich üben	ejercitarse	alıştırma yapmak • pratik yapmak	DE
 a2:1481	A2	üben	practicar	alıştırma yapmak • pratik yapmak	DE
 b1:2909	B1	treiben	empujar • practicar	itmek • yapmak (spor)	LAB
-b2:589	B2	einüben	aprender • ensayar	alıştırma yapmak • prova etmek	DE
+b2:589	B2	einüben	aprender • ensayar	öğrenmek • prova etmek	DE
 a2:1534	A2	vorbereiten	preparar	hazırlamak	DE
 b1:2365	B1	rüsten	prepararse • armarse	hazırlanmak • silahlanmak	DE
 a2:1542	A2	vorstellen	presentar	tanıştırmak • sunmak • teslim etmek	LAB
@@ -3316,7 +3316,7 @@ b1:3340	B1	sich ereignen	acontecer	olmak • meydana gelmek	DE
 b2:2857	B2	widerfahren	sucederle	başına gelmek	DE
 a2:1240	A2	Schmutz	la suciedad	kir	DE
 b2:435	B2	Dreck	la mugre • el barro	pislik • kir • çamur	DE
-a2:272	A2	Boden	el suelo • la tierra	zemin • yer	DE
+a2:272	A2	Boden	el suelo • la tierra	zemin • yer • toprak	DE
 a2:546	A2	Fußboden	el suelo	zemin • döşeme	DE
 a2:1224	A2	Schlaf	el sueño	uyku	DE
 a2:875	A2	Leid	el sufrimiento • la pena	acı • keder	DE
@@ -3511,7 +3511,7 @@ b2:2097	B2	zuweisen	asignar • destinar	tahsis etmek • görevlendirmek	DE
 b1:2065	B1	Partnerschaft	la colaboración	iş birliği • ortaklık	LAB
 b1:3058	B1	Verein	la asociación	dernek • kulüp	DE
 b1:2451	B1	schlau	astuto	kurnaz • açıkgöz	DE
-b2:977	B2	gewieft	curtido • hábil	açıkgöz • kurnaz	DE
+b2:977	B2	gewieft	curtido • hábil	deneyimli • açıkgöz	DE
 b1:2951	B1	übernehmen	asumir	devralmak • üstlenmek	DE
 b2:2445	B2	antreten	asumir el cargo	göreve başlamak	DE
 b1:25	B1	Angelegenheit	el asunto	mesele • iş	DE
@@ -3543,7 +3543,7 @@ b1:465	B1	Block	el bloque	blok	DE
 b1:2681	B1	sperren	bloquear	kapatmak • engellemek	DE
 b1:466	B1	blockieren	obstruir	engellemek • bloke etmek	DE
 b1:3530	B1	Kloß	la bola de masa	hamur topu	DE
-b1:1797	B1	Los	el billete • la suerte	kura • piyango bileti	DE
+b1:1797	B1	Los	el billete • la suerte	piyango bileti • kader	DE
 b1:2739	B1	Steinpilz	el boleto	çörek mantarı	DE
 b1:2183	B1	Pumpe	la bomba	pompa • bomba	LAB
 b1:3426	B1	betrunken	borracho	sarhoş	DE
@@ -3634,7 +3634,7 @@ b1:3534	B1	Konkurrenz	la competencia	rekabet	DE
 b2:1539	B2	Sachkenntnis	la pericia	uzmanlık • yetkinlik	DE
 b1:1572	B1	komplett	completo	tam • eksiksiz	DE
 b1:3144	B1	vollständig	íntegro	tam • eksiksiz	DE
-b1:990	B1	Gasthaus	la posada • la taberna	pansiyon • han	DE
+b1:990	B1	Gasthaus	la posada • la taberna	han • meyhane	DE
 b1:992	B1	gebären	dar a luz	doğurmak	DE
 b1:993	B1	Gebet	la plegaria	dua	DE
 b1:995	B1	gebildet	culto	eğitimli • kültürlü	DE
@@ -4235,7 +4235,7 @@ b2:1927	B2	vernichten	destruir • devastar	yok etmek • ortadan kaldırmak •
 b1:3028	B1	unverschämt	desvergonzado	utanmaz • küstah	DE
 b1:943	B1	frech	insolente	küstah • arsız	DE
 b1:2978	B1	Umleitung	el desvío	alternatif yol • yol değişikliği	DE
-b2:65	B2	Abstecher	el desvío • la excursión	kısa gezi • sapma	DE
+b2:65	B2	Abstecher	el desvío • la excursión	dolambaçlı yol • kısa gezi	DE
 b2:78	B2	Abzweigung	la bifurcación	yol ayrımı • sapak	DE
 b1:580	B1	Detail	el detalle	ayrıntı • detay	DE
 b1:721	B1	Einzelheit	el pormenor	ayrıntı • detay	DE
@@ -4286,7 +4286,7 @@ b1:3314	B1	Energie	la energía	enerji	DE
 b2:1725	B2	Tatkraft	el empuje	enerji • azim	DE
 b1:2864	B1	täuschen	inducir a error	yanıltmak • yanlışa sürüklemek	LAB
 b1:412	B1	betrügen	estafar	aldatmak • dolandırmak	DE
-b2:1122	B2	hintergehen	engañar • traicionar	aldatmak • kandırmak	DE
+b2:1122	B2	hintergehen	engañar • traicionar	aldatmak • ihanet etmek	DE
 b2:2259	B2	reinlegen	engañar con un ardid	hileyle kandırmak	LAB
 b1:1102	B1	gewaltig	enorme	muazzam • devasa	DE
 b1:2997	B1	ungeheuer	descomunal	muazzam • devasa	DE
@@ -5670,7 +5670,7 @@ b1:3031	B1	unwohl	indispuesto	rahatsız • keyifsiz	DE
 b1:3032	B1	uralt	antiquísimo	çok eski • kadim	DE
 b1:3033	B1	Ursache	la causa	neden • sebep	DE
 b1:3041	B1	verärgern	enfadar	kızdırmak	DE
-b1:3042	B1	Verband	el vendaje • la asociación	sargı • bandaj	DE
+b1:3042	B1	Verband	el vendaje • la asociación	sargı • dernek	DE
 b1:3046	B1	Verbot	la prohibición	yasak	DE
 b1:3049	B1	Verbrechen	el delito	suç	DE
 b1:3050	B1	verbreiten	difundir	yaymak	DE
@@ -6570,7 +6570,7 @@ b2:175	B2	belagern	asediar	kuşatmak	DE
 b2:176	B2	belanglos	insignificante	önemsiz	DE
 b2:179	B2	beleben	revitalizar	canlandırmak	DE
 b2:181	B2	beleibt	corpulento	şişman • tombul	DE
-b2:183	B2	Belieben	el gusto • la voluntad	istek • arzu	DE
+b2:183	B2	Belieben	el gusto • la voluntad	zevk • istek	DE
 b2:185	B2	sich bemächtigen	apoderarse de	ele geçirmek	DE
 b2:186	B2	Benennung	la designación	adlandırma • atama	LAB
 b2:187	B2	Steuerberater	el asesor fiscal	vergi danışmanı	DE
@@ -6584,12 +6584,12 @@ b2:197	B2	sich berufen	remitirse a	dayanmak • atıfta bulunmak	DE
 b2:198	B2	beruhen	basarse en	dayanmak	DE
 b2:203	B2	beschimpfen	insultar	sövmek • hakaret etmek	DE
 b2:204	B2	sich beschränken	limitarse a	yetinmek • sınırlı kalmak	DE
-b2:205	B2	Beschützer	el protector • el/la guardia	koruyucu • hami	DE
+b2:205	B2	Beschützer	el protector • el/la guardia	koruyucu • muhafız	DE
 b2:207	B2	besessen	obsesionado	takıntılı • tutkun	DE
 b2:208	B2	besiedeln	poblar	yerleşmek • iskân etmek	DE
 b2:212	B2	beständig	constante	sürekli • değişmez • kalıcı	DE
 b2:215	B2	bestechlich	susceptible de soborno	rüşvete açık • rüşvetçi	LAB
-b2:219	B2	sich betätigen	dedicarse a • participar	faaliyet göstermek • uğraşmak	DE
+b2:219	B2	sich betätigen	dedicarse a • participar	faaliyet göstermek • katılmak	DE
 b2:220	B2	Betäubung	el aturdimiento • la anestesia	sersemlik • anestezi • narkoz	LAB
 b2:221	B2	beteuern	aseverar	kesin olarak söylemek • iddia etmek	LAB
 b2:224	B2	Betriebsrat	el comité de empresa	işçi temsilcileri kurulu	DE
@@ -6960,7 +6960,7 @@ b2:714	B2	sich erstrecken	extenderse	uzanmak • yayılmak	DE
 b2:715	B2	ertappen	sorprender in fraganti	suçüstü yakalamak	LAB
 b2:716	B2	ertönen	empezar a sonar	çalmaya başlamak • çınlamak	LAB
 b2:718	B2	erträglich	soportable	katlanılır • dayanılabilir	DE
-b2:721	B2	erweisen	demostrar • hacer	göstermek • kanıtlamak	DE
+b2:721	B2	erweisen	demostrar • hacer	göstermek • kanıtlamak • yapmak	DE
 b2:723	B2	Erwerb	la ganancia • la adquisición	kazanç • gelir • edinim	DE
 b2:725	B2	Erz	el mineral	cevher • maden filizi	DE
 b2:727	B2	erzürnen	enfurecer	öfkelendirmek • kızdırmak	DE
@@ -7175,7 +7175,7 @@ b2:1037	B2	Gründonnerstag	el Jueves Santo	Kutsal Perşembe	DE
 b2:1038	B2	Grundrecht	el derecho fundamental	temel hak	DE
 b2:1040	B2	Grußwort	las palabras de bienvenida	selamlama konuşması	DE
 b2:1041	B2	Gummizug	la goma elástica	lastik • elastik bant	DE
-b2:1043	B2	Günstling	el protegido • el favorito	gözde • favori	DE
+b2:1043	B2	Günstling	el protegido • el favorito	himaye edilen • gözde	DE
 b2:1044	B2	gurgeln	hacer gárgaras	gargara yapmak	DE
 b2:1045	B2	Guss	la fundición • el aguacero	döküm • sağanak	LAB
 b2:1046	B2	Gutachten	el informe pericial	bilirkişi raporu • uzman görüşü	DE
@@ -7690,7 +7690,7 @@ b2:1741	B2	Tragbahre	la camilla	sedye	DE
 b2:1742	B2	Trägerrakete	el cohete portador	taşıyıcı roket	DE
 b2:1744	B2	Transvestit	el travesti	travesti	DE
 b2:1745	B2	Trauma	el trauma	travma	DE
-b2:1746	B2	treffend	acertado • significativo	yerinde • isabetli	DE
+b2:1746	B2	treffend	acertado • significativo	isabetli • anlamlı	DE
 b2:1747	B2	Tretmine	la mina antipersonal	antipersonel mayın • kara mayını	DE
 b2:1749	B2	treulos	desleal	sadakatsiz • vefasız	DE
 b2:1750	B2	Triebkraft	la fuerza motriz	itici güç	DE
@@ -7710,7 +7710,7 @@ b2:1770	B2	Überlegung	la reflexión	düşünüp taşınma • değerlendirme �
 b2:1772	B2	Übermüdung	el agotamiento	aşırı yorgunluk • bitkinlik	DE
 b2:1773	B2	überschätzen	sobreestimar	fazla değer biçmek • gözünde büyütmek	DE
 b2:1776	B2	übersiedeln	trasladarse de domicilio	taşınmak • ikametgâh değiştirmek	LAB
-b2:1779	B2	übertreten	infringir • traspasar	ihlal etmek • çiğnemek	DE
+b2:1779	B2	übertreten	infringir • traspasar	ihlal etmek • aşmak	DE
 b2:1782	B2	Ultraschall	el ultrasonido	ultrason	DE
 b2:1783	B2	umarbeiten	reelaborar	yeniden düzenlemek • elden geçirmek	DE
 b2:1785	B2	umdenken	replantearse	düşünce tarzını değiştirmek	DE
@@ -7769,7 +7769,7 @@ b2:1871	B2	verbittert	amargado	küskün • hayata küsmüş	DE
 b2:1873	B2	verdauen	digerir	sindirmek	DE
 b2:1874	B2	Verdienst	el mérito	katkı • hizmet • liyakat	DE
 b2:1875	B2	Verdruss	el fastidio • el desagrado	can sıkıntısı • kırgınlık • hoşnutsuzluk	DE
-b2:1876	B2	verdünnen	adelgazar • diluir	zayıflamak • inceltmek • seyreltmek	LAB
+b2:1876	B2	verdünnen	adelgazar • diluir	inceltmek • seyreltmek	LAB
 b2:1879	B2	sich vereinigen	fusionarse	birleşmek	DE
 b2:1881	B2	vererben	legar	miras bırakmak • vasiyet etmek	DE
 b2:1883	B2	Verfall	el derrumbe • la decadencia	çöküş • gerileme • yozlaşma	DE
@@ -7782,7 +7782,7 @@ b2:1897	B2	Verhör	el interrogatorio	sorgu • sorgulama	DE
 b2:1899	B2	sich verhören	oír mal	yanlış duymak • yanlış işitmek	DE
 b2:1902	B2	Verleger	el editor	yayıncı	DE
 b2:1904	B2	Vermächtnis	el legado • el testamento	vasiyet • miras	DE
-b2:1906	B2	Vermögen	el patrimonio • la capacidad	servet • mal varlığı	DE
+b2:1906	B2	Vermögen	el patrimonio • la capacidad	servet • mal varlığı • yetenek	DE
 b2:1908	B2	Vernehmung	el interrogatorio policial	sorgu • ifade alma	DE
 b2:1909	B2	Verrat	la traición	ihanet	DE
 b2:1910	B2	Vers	el verso	dize • kıta	DE
@@ -8302,7 +8302,7 @@ b2:2870	B2	identisch	idéntico	özdeş	DE
 c1:0	C1	Wahrnehmung	la percepción	algı	DE
 c1:3	C1	umstritten	controvertido	tartışmalı	DE
 c1:4	C1	Stellungnahme	la declaración oficial • el pronunciamiento	açıklama • görüş bildirme	DE
-c1:7	C1	Belastbarkeit	la resistencia al estrés • la capacidad de carga	dayanıklılık • yük kapasitesi	DE
+c1:7	C1	Belastbarkeit	la resistencia al estrés • la capacidad de carga	strese dayanıklılık • yük kapasitesi	DE
 c1:8	C1	akkreditieren	acreditar	akredite etmek	DE
 c1:9	C1	Aktiengesellschaft	la sociedad anónima	anonim şirket	DE
 c1:10	C1	Aktionsprogramm	el programa de acción	eylem programı	DE

@@ -119,3 +119,39 @@ nr	fails	vieta	spāņu	lēmums	bija	ir	iemesls	kas atzīmēja
 47493	vardi	b2:1201	el cáncer • el cangrejo	ielikts	cancro	cancro • caranguejo	3. lasījums: trūkst el cangrejo; „cancro” ir tikai slimība	CClaude
 47667	vardi	b2:1433	la partícula • el grano	ielikts	partícula	partícula • grão	3. lasījums: trūkst el grano	CClaude
 48659	vardi	c1:243	la persona de referencia • la persona cercana	ielikts	pessoa de referência	pessoa de referência • pessoa próxima	3. lasījums: trūkst la persona cercana	CClaude
+40494	vardi	b1:2755	el lápiz • el instrumento de escritura	ielikts	lápis • caneta	lápis • instrumento de escrita	noz2: „caneta” ir tikai pildspalva; el instrumento de escritura = rakstāmais	CClaude
+40529	vardi	a2:229	necesitar • ser necesario	ielikts	precisar de • necessitar	precisar de • ser necessário	noz2: abi vārdi ir necesitar; trūkst ser necesario	CClaude
+40530	vardi	b2:147	precisar • ser necesario	ielikts	necessitar • precisar	necessitar • ser necessário	noz2: abi vārdi ir precisar/necesitar; trūkst ser necesario	CClaude
+40560	vardi	a1:22	respetar • observar	ielikts	respeitar • prestar atenção	respeitar • observar	noz2: „prestar atenção” = pievērst uzmanību; observar (ievērot) = observar	CClaude
+41373	vardi	a2:67	agotador • estresante	ielikts	cansativo • extenuante	extenuante • stressante	noz2: abi vārdi ir agotador; trūkst estresante (saspringts)	CClaude
+41452	vardi	a2:232	cómodo • práctico	ielikts	confortável • cómodo	confortável • prático	noz2: abi vārdi ir cómodo; práctico (parocīgs) = prático	CClaude
+41986	vardi	b2:1796	parafrasear • reescribir	ielikts	descrever • parafrasear	parafrasear • reescrever	noz2: „descrever” = aprakstīt, nav nevienā spāņu nozīmē; trūkst reescribir	CClaude
+42699	vardi	b2:1513	el imperio • el Estado	ielikts	império • reino	império • Estado	noz2: „reino” = karaliste; el Estado = valsts	CClaude
+42732	vardi	a2:1575	lejano • amplio	ielikts	longe • largo	distante • amplo	noz2: „longe” ir apstākļa vārds, lejano – īpašības vārds; amplio = amplo	CClaude
+42900	vardi	b2:589	aprender • ensayar	ielikts	praticar • ensaiar	aprender • ensaiar	noz2: trūkst aprender (iemācīties); „praticar” = vingrināties	CClaude
+42902	vardi	b1:2365	prepararse • armarse	ielikts	preparar-se • armar	preparar-se • armar-se	noz2: armarse ir atgriezenisks (bruņoties); „armar” = apbruņot	CClaude
+43843	vardi	b1:990	la posada • la taberna	ielikts	estalagem • pousada	estalagem • taberna	noz2: abi vārdi ir la posada; trūkst la taberna (krogs)	CClaude
+44524	vardi	b2:418	la espina • el aguijón	ielikts	espinho • pico	espinho • ferrão	noz2: el aguijón (dzelonis) = ferrão; „pico” ir ērkšķis	CClaude
+44530	vardi	b2:1501	estirar • estirarse	ielikts	esticar • estender	esticar • esticar-se	noz2: abi vārdi ir pārejoši; trūkst estirarse (stiepties)	CClaude
+44852	vardi	b1:2013	desolado • aburrido	ielikts	deserto • desolado	desolado • aborrecido	noz2: abi vārdi ir desolado; trūkst aburrido (garlaicīgs)	CClaude
+45008	vardi	b1:2251	organizar • regular	ielikts	regular • resolver	organizar • regular	noz2: „resolver” = atrisināt; trūkst organizar (kārtot)	CClaude
+45627	vardi	b1:2598	el envío • el programa	ielikts	envio • remessa	envio • programa	noz2: abi vārdi ir el envío; trūkst el programa (raidījums)	CClaude
+46788	vardi	b2:205	el protector • el/la guardia	ielikts	protetor • defensor	protetor • guarda	noz2: abi vārdi ir el protector; trūkst el/la guardia (sargs)	CClaude
+46803	vardi	b2:233	el riego • el sistema de riego	ielikts	rega • irrigação	rega • sistema de rega	noz2: abi vārdi ir el riego; trūkst el sistema de riego	CClaude
+47070	vardi	b2:550	minucioso • entrante	ielikts	minucioso • pormenorizado	minucioso • entrante	noz2: abi vārdi ir minucioso; trūkst entrante (ienākošs)	CClaude
+47912	vardi	b2:1779	infringir • traspasar	ielikts	infringir • transgredir	infringir • transpor	noz2: abi vārdi ir infringir; trūkst traspasar (pārkāpt pāri)	CClaude
+47923	vardi	b2:1806	indecente • grosero	ielikts	indecente • inconveniente	indecente • grosseiro	noz2: abi vārdi ir indecente; trūkst grosero (neuzvedīgs)	CClaude
+47933	vardi	b2:1822	gratuito • no remunerado	ielikts	gratuito • de graça	gratuito • não remunerado	noz2: abi vārdi ir gratuito; no remunerado = bez atlīdzības	CClaude
+47984	vardi	b2:1906	el patrimonio • la capacidad	ielikts	fortuna • património	património • capacidade	noz2: abi vārdi ir el patrimonio; trūkst la capacidad (spēja)	CClaude
+41345	vardi	b2:622	omitirse • olvidarse	ielikts	omitir-se • esquecer-se	ser omitido • esquecer-se	noz3: „omitir-se” ir „atturēties, nerīkoties”; „izkrist, tikt izlaistam” = „ser omitido”	CClaude
+41621	vardi	a2:570	frente a • en comparación con	ielikts	em frente • em relação a	em frente de • em relação a	noz3: trūkst prievārda: „em frente” vien ir „pretī, taisni” (apstākļa vārds); „frente a” = „em frente de”	CClaude
+44439	vardi	b2:1927	destruir • devastar	ielikts	destruir • aniquilar	destruir • devastar	noz3: „aniquilar” ir vēlreiz „iznīcināt”; „devastar” (izpostīt) = „devastar”	CClaude
+46106	vardi	b1:2969	el trato • el manejo	ielikts	trato • relacionamento	trato • manuseamento	noz3: „relacionamento” ir „attiecības”; „el manejo” (apiešanās ar ko) = „manuseamento”	CClaude
+46688	vardi	b2:30	creado • invertido	ielikts	concebido • investido	criado • investido	noz3: „concebido” ir „iecerēts, izdomāts”; „creado” (izveidots) = „criado”	CClaude
+46720	vardi	b2:83	la insinuación • el indicio	ielikts	alusão • indireta	alusão • indício	noz3: „alusão” un „indireta” abi ir „mājiens”; trūkst „el indicio” (norāde)	CClaude
+46763	vardi	b2:161	la ayuda estatal • el complemento	ielikts	subsídio • apoio	subsídio • complemento	noz3: „apoio” ir „atbalsts”; trūkst „el complemento” (piemaksa)	CClaude
+47824	vardi	b2:1654	la edición especial • la emisión especial	ielikts	edição especial • número especial	edição especial • emissão especial	noz3: „edição especial” un „número especial” abi ir speciālizdevums; trūkst speciālraidījuma	CClaude
+47892	vardi	b2:1746	acertado • significativo	ielikts	certeiro • acertado • pertinente	certeiro • acertado • significativo	noz3: „pertinente” ir „atbilstošs”; trūkst „significativo” (zīmīgs)	CClaude
+47990	vardi	b2:1914	deteriorarse • descarriarse	ielikts	decair • degradar-se	decair • degradar-se • desencaminhar-se	noz3: trūkst „descarriarse” (paklīst, noiet no ceļa); abi esošie ir „panīkt, pagrimt”	CClaude
+48500	vardi	c1:7	la resistencia al estrés • la capacidad de carga	ielikts	resistência • capacidade de carga	resistência ao stress • capacidade de carga	noz3: „resistência” viena pati ir jebkāda pretestība; trūkst „al estrés”	CClaude
+48653	vardi	c1:236	los gastos de explotación • los costes de producción	ielikts	custos de exploração • custos operacionais	custos de exploração • custos de produção	noz3: trūkst ražošanas izmaksu: „custos operacionais” ir vēlreiz ekspluatācijas izdevumi	CClaude

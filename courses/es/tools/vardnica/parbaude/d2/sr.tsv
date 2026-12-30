@@ -122,3 +122,27 @@ nr	fails	vieta	spāņu	lēmums	bija	ir	iemesls	kas atzīmēja
 49667	vardi	b2:744	la fábula • la leyenda	ielikts	basna	basna • legenda	3. lasījums: trūkst la leyenda	CClaude
 49991	vardi	b2:1213	a largo plazo • duradero	ielikts	dugoročan	dugoročan • dugotrajan	3. lasījums: trūkst duradero (ilgstošs)	CClaude
 51240	vardi	c1:378	responder de • avalar	ielikts	odgovarati (za)	odgovarati (za) • jemčiti	3. lasījums: trūkst avalar (galvot)	CClaude
+42936	vardi	b2:25	empezar • forzar	ielikts	započeti • načeti	započeti • provaliti	noz2: „načeti” ir iesākt; forzar (uzlauzt) = provaliti trūkst	CClaude
+44322	vardi	a2:848	la bola • la esfera	ielikts	kugla • metak	kugla • sfera	noz2: „metak” ir patrona/šāviņš, tādas nozīmes spāņu ailē nav; la esfera = sfera	CClaude
+44520	vardi	b2:1796	parafrasear • reescribir	ielikts	opisati • parafrazirati	parafrazirati • ponovo napisati	noz2: reescribir (pārrakstīt) trūkst; „opisati” ir describir	CClaude
+44617	vardi	a2:5	entregar • devolver	ielikts	predati • dati	predati • vratiti	noz2: devolver (atdot) = vratiti trūkst; „dati” ir tikai dot	CClaude
+46074	vardi	a2:793	el sintetizador • el teclado	ielikts	klavijatura • tastatura	sintisajzer • tastatura	noz2: abas daļas ir klaviatūra/tastatūra; el sintetizador (sintezators) trūkst	CClaude
+46853	vardi	b2:1958	confundir • desconcertar	ielikts	zbuniti • smesti	pobrkati • zbuniti	noz2: abas daļas ir samulsināt; confundir (sajaukt) = pobrkati	CClaude
+48613	vardi	b2:561	la unidad • la unanimidad	ielikts	jedinstvo • sloga	jedinstvo • jednoglasnost	noz2: la unanimidad (vienprātība) precīzi = jednoglasnost; „sloga” ir saticība	CClaude
+50219	vardi	b2:1537	el armamento • el rearme	ielikts	naoružanje • oklop	naoružanje • naoružavanje	noz2: „oklop” ir bruņas; el rearme (bruņošanās) = naoružavanje trūkst	CClaude
+50428	vardi	b2:1845	la insinuación • la calumnia	ielikts	podmetanje • insinuacija	insinuacija • kleveta	noz2: la calumnia (apmelojums) = kleveta trūkst; „podmetanje” ir insinuācijas sinonīms	CClaude
+50463	vardi	b2:1906	el patrimonio • la capacidad	ielikts	imovina • imetak	imovina • sposobnost	noz2: abas daļas ir īpašums; la capacidad (spēja) = sposobnost trūkst	CClaude
+50469	vardi	b2:1914	deteriorarse • descarriarse	ielikts	propasti • zapustiti se	propasti • zastraniti	noz2: descarriarse (paklīst, noiet no ceļa) = zastraniti trūkst; „zapustiti se” ir nolaisties	CClaude
+50573	vardi	b2:2098	la ayuda económica • la atención	ielikts	novčana pomoć • pažnja	novčana pomoć • briga	noz2: la atención šeit ir gādība = briga; „pažnja” ir uzmanība	CClaude
+51124	vardi	c1:236	los gastos de explotación • los costes de producción	ielikts	troškovi poslovanja • pogonski troškovi	troškovi poslovanja • troškovi proizvodnje	noz2: abas daļas ir ekspluatācijas izdevumi; los costes de producción (ražošanas izmaksas) trūkst	CClaude
+43079	vardi	b2:147	precisar • ser necesario	ielikts	trebati • iziskivati	trebati • biti potreban	noz3: „iziskivati” ir prasīt; ser necesario = biti potreban (kā 43078)	CClaude
+43549	vardi	a2:8	traer • ir a buscar	ielikts	doneti • dovesti	doneti • otići po	noz3: „dovesti” ir atvest; ir a buscar (aiziet pakaļ) = otići po	CClaude
+44381	vardi	b2:809	el campo • el descampado	ielikts	polje • njiva	polje • poljana	noz3: „njiva” ir tīrums; el descampado (klajums) = poljana	CClaude
+45377	vardi	b2:1774	cruzar • infringir	ielikts	prekoračiti • preći	preći • prekršiti	noz3: „prekoračiti” ir pārsniegt; infringir (pārkāpt likumu) = prekršiti; secība kā spāņu ailē	CClaude
+46874	vardi	b2:1935	contaminar • infectar	ielikts	zagaditi • kontaminirati	zagaditi • zaraziti	noz3: abas daļas ir piesārņot; trūkst infectar (inficēt) = zaraziti	CClaude
+47160	vardi	b1:2626	hundirse • bajar	ielikts	tonuti • potonuti	tonuti • spuštati se	noz3: abas daļas ir grimt/nogrimt; trūkst bajar (kristies) = spuštati se	CClaude
+48235	vardi	b1:2784	el tramo • la distancia	ielikts	deonica • relacija	deonica • razdaljina	noz3: „relacija” ir maršruts; trūkst la distancia (attālums) = razdaljina	CClaude
+48900	vardi	b2:1176	secuestrar • tomar como rehén	ielikts	oteti • kidnapovati	oteti • uzeti za taoca	noz3: abas daļas ir nolaupīt; trūkst tomar como rehén (saņemt par ķīlnieku)	CClaude
+49556	vardi	b2:550	minucioso • entrante	ielikts	temeljan • detaljan	temeljan • detaljan • dolazni	noz3: trūkst entrante (ienākošs) = dolazni	CClaude
+50038	vardi	b2:1284	la marina de guerra • el paisaje marino	ielikts	ratna mornarica • marina	ratna mornarica • morski pejzaž	noz3: „marina” vispirms saprotama kā flote/jahtu osta; el paisaje marino (jūras ainava) = morski pejzaž	CClaude
+50059	vardi	b2:1309	el corsé • el corpiño	ielikts	korset • steznik	korset • prsluk (haljine)	noz3: abas daļas ir korsete; trūkst el corpiño (ņieburs) = prsluk (haljine), kā bs un hr	CClaude

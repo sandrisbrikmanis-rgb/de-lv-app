@@ -172,7 +172,7 @@ a1:14	A1	anfangen	empezar	početi	DE
 a1:77	A1	beginnen	comenzar	početi • počinjati	LAB
 a2:1362	A2	starten	arrancar	pokrenuti • upaliti (motor)	LAB
 b2:2306	B2	losgehen	dar comienzo	započeti	LAB
-b2:25	B2	anbrechen	empezar • forzar	početi • načeti	DE
+b2:25	B2	anbrechen	empezar • forzar	početi • obiti	DE
 b2:2708	B2	loslegen	ponerse manos a la obra	prionuti na posao	LAB
 a1:12	A1	an	junto a	pored • uz • kod	LAB
 a1:295	A1	in	en • a	u	DE
@@ -422,7 +422,7 @@ a1:163	A1	Erbse	el guisante	grašak	DE
 a1:164	A1	Erde	la tierra	zemlja	DE
 a1:167	A1	es	ello	ono • to	LAB
 a1:168	A1	Esslöffel	la cuchara sopera	supena kašika	DE
-a1:170	A1	euch	os • vosotros	vas • vam	DE
+a1:170	A1	euch	os • vosotros	vas • vam • vi	DE
 a1:171	A1	euer	vuestro	vaš	DE
 a1:174	A1	Familie	la familia	porodica	DE
 a1:176	A1	Farbe	el color	boja	DE
@@ -2376,7 +2376,7 @@ a2:1613	A2	Zunge	la lengua	jezik	DE
 a2:1617	A2	Zuschauer	el espectador	gledalac	DE
 a2:1618	A2	zweitens	en segundo lugar	drugo	DE
 a2:1619	A2	Zwilling	el gemelo	blizanac	DE
-a2:1634	A2	über	sobre • por encima de	iznad, preko, o	DE
+a2:1634	A2	über	sobre • por encima de	iznad • preko • o	DE
 a2:1639	A2	als	como	kao	DE
 a2:1641	A2	Arbeitstag	el día laborable	radni dan	DE
 a2:1643	A2	Ausbildung	la formación	obrazovanje	DE
@@ -3343,7 +3343,7 @@ a2:332	A2	Deckel	la tapa	poklopac	DE
 b2:1178	B2	Klappe	la válvula	ventil • zalistak	LAB
 a2:1102	A2	Postkarte	la tarjeta postal	razglednica • dopisnica	LAB
 a2:1437	A2	Theater	el teatro	pozorište	DE
-a2:793	A2	Keyboard	el sintetizador • el teclado	klavijatura • tastatura	DE
+a2:793	A2	Keyboard	el sintetizador • el teclado	sintisajzer • tastatura	DE
 b1:3671	B1	Tastatur	el teclado	tastatura	DE
 a2:1186	A2	Saison	la temporada	sezona	DE
 a2:39	A2	angespannt	tenso	napet	DE
@@ -3511,7 +3511,7 @@ b2:2097	B2	zuweisen	asignar • destinar	dodijeliti • uputiti	DE
 b1:2065	B1	Partnerschaft	la colaboración	saradnja • partnerstvo	LAB
 b1:3058	B1	Verein	la asociación	društvo	DE
 b1:2451	B1	schlau	astuto	lukav	DE
-b2:977	B2	gewieft	curtido • hábil	lukav • oštrouman	DE
+b2:977	B2	gewieft	curtido • hábil	prekaljen • vješt	DE
 b1:2951	B1	übernehmen	asumir	preuzeti	DE
 b2:2445	B2	antreten	asumir el cargo	preuzeti dužnost	LAB
 b1:25	B1	Angelegenheit	el asunto	stvar	DE
@@ -4137,7 +4137,7 @@ b1:395	B1	bestätigen	confirmar	potvrditi	DE
 b2:169	B2	bejahen	contestar que sí	potvrditi • odgovoriti potvrdno	LAB
 b2:172	B2	bekräftigen	ratificar	potvrditi • ratificirati	LAB
 b1:3128	B1	verwechseln	confundir	pobrkati • zamijeniti	DE
-b2:1958	B2	verwirren	confundir • desconcertar	zbuniti • smesti	LAB
+b2:1958	B2	verwirren	confundir • desconcertar	pobrkati • zbuniti	LAB
 b1:1494	B1	Kenntnis	el conocimiento	znanje	DE
 b1:325	B1	Bekanntschaft	el trato	odnos • poznanstvo • postupanje	LAB
 b2:681	B2	Erkenntnis	la comprensión • la conclusión	razumijevanje • zaključak	LAB
@@ -7196,7 +7196,7 @@ b2:1062	B2	Hängsel	la presilla	ušivena vješalica za odjeću	DE
 b2:1065	B2	Harn	la orina	urin	DE
 b2:1066	B2	Harsch	la costra de nieve	snježna kora	LAB
 b2:1067	B2	härten	endurecer	kaliti • očvršćivati	DE
-b2:1069	B2	Haube	la cofia • la cubierta	kapa • kapuljača	DE
+b2:1069	B2	Haube	la cofia • la cubierta	kapa • pokrov	DE
 b2:1070	B2	Haushaltung	la economía doméstica	vođenje domaćinstva • domaćinstvo	LAB
 b2:1071	B2	Hausherr	el dueño de la casa • el anfitrión	gospodar kuće • domaćin	LAB
 b2:1072	B2	Hausrat	los enseres domésticos	kućni predmeti • pokućstvo	LAB
@@ -7531,7 +7531,7 @@ b2:1525	B2	Rivale	el/la rival	rival • konkurent	DE
 b2:1526	B2	rivalisieren	competir	takmičiti se	DE
 b2:1527	B2	Rückfall	la recaída	recidiv	DE
 b2:1530	B2	rücksichtslos	desconsiderado • despiadado	bezobziran • nemilosrdan	LAB
-b2:1531	B2	rückständig	atrasado • moroso	zaostao • u zaostatku	LAB
+b2:1531	B2	rückständig	atrasado • moroso	zaostao • u zaostatku s plaćanjem	LAB
 b2:1532	B2	Rücktritt	la renuncia	ostavka	DE
 b2:1534	B2	rühmen	elogiar • jactarse de	hvaliti • hvaliti se	LAB
 b2:1535	B2	rührselig	sentimental	sentimentalan	DE
@@ -7690,7 +7690,7 @@ b2:1741	B2	Tragbahre	la camilla	nosila	DE
 b2:1742	B2	Trägerrakete	el cohete portador	raketa-nosač	DE
 b2:1744	B2	Transvestit	el travesti	transvestit	DE
 b2:1745	B2	Trauma	el trauma	trauma	DE
-b2:1746	B2	treffend	acertado • significativo	pogođen • prikladan • tačan	DE
+b2:1746	B2	treffend	acertado • significativo	pogođen • prikladan • znakovit	DE
 b2:1747	B2	Tretmine	la mina antipersonal	protivpješadijska mina	DE
 b2:1749	B2	treulos	desleal	nevjeran • nelojalan	DE
 b2:1750	B2	Triebkraft	la fuerza motriz	pokretačka snaga	DE
@@ -7747,7 +7747,7 @@ b2:1840	B2	unterjochen	subyugar	potčiniti	DE
 b2:1842	B2	unterlassen	dejar de hacer • omitir	prestati (raditi) • propustiti	LAB
 b2:1843	B2	unterordnen	subordinar	podrediti • podčiniti	DE
 b2:1844	B2	unterschlagen	apropiarse indebidamente	pronevjeriti • protivpravno prisvojiti	LAB
-b2:1845	B2	Unterstellung	la insinuación • la calumnia	insinuacija • podmetanje	DE
+b2:1845	B2	Unterstellung	la insinuación • la calumnia	insinuacija • kleveta	DE
 b2:1846	B2	Untertan	el súbdito	podanik	DE
 b2:1847	B2	untertauchen	bucear • sumergir	roniti • uroniti	LAB
 b2:1849	B2	unterwerfen	someter	podrediti	DE

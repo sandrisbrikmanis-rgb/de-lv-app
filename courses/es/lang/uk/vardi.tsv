@@ -1,6 +1,6 @@
 id	level	de	es	glosa	avots
 a1:426	A1	nach	a • después de	до • після	DE
-a1:668	A1	zu	a • en	до • біля	DE
+a1:668	A1	zu	a • en	до • у	DE
 a1:461	A1	oft	a menudo	часто	DE
 a2:636	A2	häufig	frecuentemente	часто	DE
 b1:3135	B1	vielfach	repetidas veces	багаторазово • неодноразово	LAB
@@ -1097,7 +1097,7 @@ b1:2734	B1	steigern	incrementar	збільшувати • збільшити �
 b1:3065	B1	vergrößern	ampliar	збільшувати • збільшити • розширювати	LAB
 b1:3066	B1	sich vergrößern	aumentar	збільшуватися • збільшитися	DE
 b1:793	B1	erhöhen	elevar	підвищувати • підвищити	DE
-b2:1920	B2	vermehren	multiplicar • reproducir	примножувати • примножити • збільшувати • збільшити	DE
+b2:1920	B2	vermehren	multiplicar • reproducir	примножувати • примножити • розмножувати • розмножити	DE
 a2:1034	A2	obwohl	aunque	хоча	DE
 b1:3330	B1	obwohl	si bien	хоча	DE
 b2:1393	B2	obgleich	aun cuando	навіть якщо • хоча	LAB
@@ -1704,7 +1704,7 @@ b1:373	B1	Berührung	el roce	легкий дотик • тертя	LAB
 a2:433	A2	erzählen	contar	розповідати • розповісти • рахувати	LAB
 a2:1062	A2	Passwort	la contraseña	пароль	DE
 b2:1426	B2	Parole	la contraseña • la consigna	пароль • гасло	DE
-a2:65	A2	anstellen	encender • contratar	вмикати • увімкнути	DE
+a2:65	A2	anstellen	encender • contratar	вмикати • увімкнути • наймати • найняти	DE
 b2:2342	B2	engagieren	contratar	наймати • найняти	DE
 a2:587	A2	Gespräch	la conversación	розмова	DE
 b1:3705	B1	Unterhaltung	la charla	розмова	DE
@@ -1775,7 +1775,7 @@ a2:659	A2	herunterladen	descargar	завантажувати • заванта�
 a2:145	A2	auftauen	descongelar	розморожувати • розморозити	DE
 a2:235	A2	beschreiben	describir	описувати • описати	DE
 b1:2432	B1	schildern	relatar	розповідати • описувати	LAB
-b2:1796	B2	umschreiben	parafrasear • reescribir	описувати • описати	DE
+b2:1796	B2	umschreiben	parafrasear • reescribir	перефразовувати • перефразувати • переписувати • переписати	DE
 a2:1664	A2	Ermäßigung	el descuento	знижка	DE
 b1:3608	B1	Rabatt	la rebaja	знижка	DE
 a2:1181	A2	rutschen	resbalar	ковзати • послизнутися	LAB
@@ -2689,9 +2689,9 @@ a2:983	A2	Nachspeise	el postre	десерт	DE
 a2:1301	A2	sich üben	ejercitarse	вправлятися	DE
 a2:1481	A2	üben	practicar	вправлятися	DE
 b1:2909	B1	treiben	empujar • practicar	штовхати • займатися (спортом)	LAB
-b2:589	B2	einüben	aprender • ensayar	розучувати • розучити	DE
+b2:589	B2	einüben	aprender • ensayar	розучувати • розучити • репетирувати	DE
 a2:1534	A2	vorbereiten	preparar	готувати • підготувати	DE
-b1:2365	B1	rüsten	prepararse • armarse	готуватися • підготуватися	DE
+b1:2365	B1	rüsten	prepararse • armarse	готуватися • підготуватися • озброюватися • озброїтися	DE
 a2:1542	A2	vorstellen	presentar	представляти • представити • знайомити • познайомити	LAB
 b1:3169	B1	vorweisen	exhibir	пред’являти • пред’явити • виставляти	LAB
 a2:315	A2	dabei	presente	присутній • наявний	LAB
@@ -2894,7 +2894,7 @@ b1:208	B1	äußerst	extremadamente	надзвичайно	DE
 b1:209	B1	Aussicht	la vista • la perspectiva	краєвид • перспектива	LAB
 b1:210	B1	Aussichtsturm	la torre de observación	оглядова вежа	DE
 b1:211	B1	Aussprache	la pronunciación	вимова	DE
-b1:213	B1	ausstellen	expedir • exponer	видавати • видати	DE
+b1:213	B1	ausstellen	expedir • exponer	видавати • видати • виставляти • виставити	DE
 b1:215	B1	sich ausstrecken	estirarse	витягуватися • витягнутися	DE
 b1:217	B1	austrocknen	secarse	висихати • висохнути	DE
 b1:218	B1	ausüben	ejercer	виконувати • виконати	DE
@@ -3315,7 +3315,7 @@ b1:3152	B1	vorkommen	ocurrir	траплятися • трапитися	DE
 b1:3340	B1	sich ereignen	acontecer	траплятися • трапитися	DE
 b2:2857	B2	widerfahren	sucederle	траплятися • трапитися	DE
 a2:1240	A2	Schmutz	la suciedad	бруд	DE
-b2:435	B2	Dreck	la mugre • el barro	бруд • глина	LAB
+b2:435	B2	Dreck	la mugre • el barro	бруд • багно	LAB
 a2:272	A2	Boden	el suelo • la tierra	підлога • земля	DE
 a2:546	A2	Fußboden	el suelo	підлога	DE
 a2:1224	A2	Schlaf	el sueño	сон	DE
@@ -3506,7 +3506,7 @@ b2:2450	B2	sichergehen	asegurarse	переконуватися • переко�
 b1:147	B1	Ansiedlung	el asentamiento	невелике поселення	DE
 b1:2616	B1	Siedlung	el poblado	селище	DE
 b1:3775	B1	zuordnen	adscribir	відносити • віднести	DE
-b2:2093	B2	zuteilen	repartir • asignar	виділяти • виділити • надавати • надати	DE
+b2:2093	B2	zuteilen	repartir • asignar	розподіляти • розподілити • надавати • надати	DE
 b2:2097	B2	zuweisen	asignar • destinar	надавати • надати • призначати • призначити	DE
 b1:2065	B1	Partnerschaft	la colaboración	співпраця • партнерство	LAB
 b1:3058	B1	Verein	la asociación	товариство	DE
@@ -4158,7 +4158,7 @@ b1:3048	B1	verbrauchen	consumir	споживати • спожити • вит
 b1:3047	B1	Verbrauch	el consumo	споживання	DE
 b1:450	B1	Buchhalter	el/la contable	бухгалтер	DE
 b1:3721	B1	verschmutzen	contaminar	забруднювати • забруднити	DE
-b2:1935	B2	verseuchen	contaminar • infectar	забруднювати • забруднити	DE
+b2:1935	B2	verseuchen	contaminar • infectar	забруднювати • забруднити • заражати • заразити	DE
 b1:754	B1	enthalten	contener	містити	DE
 b2:2746	B2	beinhalten	incluir	включати • містити	LAB
 b1:1028	B1	Gehalt	el contenido	вміст	DE
@@ -4227,7 +4227,7 @@ b1:1935	B1	mutlos	desanimado	зневірений • малодушний	DE
 b1:1946	B1	nachlässig	descuidado	недбалий	DE
 b2:1247	B2	liederlich	negligente	недбалий • неохайний	DE
 b1:756	B1	entlassen	despedir	звільняти • звільнити	DE
-c1:500	C1	verabschieden	despedir • aprobar	прощатися • попрощатися • ухвалити (закон)	LAB
+c1:500	C1	verabschieden	despedir • aprobar	проводжати • провести • ухвалити (закон)	LAB
 b1:3392	B1	aufwachen	despertarse	прокидатися • прокинутися	DE
 b1:2654	B1	sorglos	despreocupado	безтурботний	DE
 b1:3767	B1	zerstören	destruir	руйнувати • зруйнувати	DE
@@ -4286,7 +4286,7 @@ b1:3314	B1	Energie	la energía	енергія	DE
 b2:1725	B2	Tatkraft	el empuje	енергія • завзяття	DE
 b1:2864	B1	täuschen	inducir a error	обманювати • обманути • вводити в оману • ввести в оману	DE
 b1:412	B1	betrügen	estafar	обманювати • обманути	DE
-b2:1122	B2	hintergehen	engañar • traicionar	обманювати • обманути • ошукувати • ошукати	DE
+b2:1122	B2	hintergehen	engañar • traicionar	обманювати • обманути • зраджувати • зрадити	DE
 b2:2259	B2	reinlegen	engañar con un ardid	обдурювати • обдурити	DE
 b1:1102	B1	gewaltig	enorme	величезний	DE
 b1:2997	B1	ungeheuer	descomunal	величезний	DE
@@ -5084,7 +5084,7 @@ b1:391	B1	bessern	mejorar	поліпшувати • поліпшити	DE
 b1:392	B1	sich bessern	mejorarse	одужувати • поліпшуватися	LAB
 b1:827	B1	erwähnen	mencionar	згадувати • згадати	DE
 b2:17	B2	anführen	citar • encabezar	наводити • навести • очолювати • очолити	DE
-b1:711	B1	einstecken	meter • insertar	засовувати • засунути	DE
+b1:711	B1	einstecken	meter • insertar	засовувати • засунути • вставляти • вставити	DE
 b2:2526	B2	reinziehen	arrastrar hacia dentro	втягувати • втягти	DE
 b1:1878	B1	Mischung	la mezcla	суміш	DE
 b1:1877	B1	Mine	la mina	шахта • копальня	DE
@@ -5529,7 +5529,7 @@ b1:2774	B1	Stoßzahn	el colmillo	бивень	DE
 b1:2775	B1	stottern	tartamudear	заїкатися	DE
 b1:2777	B1	Strahl	el haz	промінь	DE
 b1:2782	B1	Straßenverkehrsordnung	el reglamento de circulación	правила дорожнього руху	DE
-b1:2784	B1	Strecke	el tramo • la distancia	відрізок • ділянка	DE
+b1:2784	B1	Strecke	el tramo • la distancia	відрізок • відстань	DE
 b1:2786	B1	Streich	la broma	витівка • жарт	DE
 b1:2790	B1	Streik	la huelga	страйк	DE
 b1:2791	B1	streiken	hacer huelga	страйкувати	DE
@@ -6535,7 +6535,7 @@ b2:104	B2	Äußerung	el enunciado • la expresión	висловлювання �
 b2:106	B2	aussichtslos	sin perspectivas	безнадійний • безперспективний	DE
 b2:107	B2	ausspannen	desenganchar • relajarse	розпрягати • розпрягти • відпочивати • відпочити	DE
 b2:108	B2	ausstatten	equipar • decorar	оснащувати • оснастити • оформлювати • оформити	DE
-b2:114	B2	austreten	desgastar • darse de baja	витоптувати • витоптати • виходити з організації • вийти з організації	DE
+b2:114	B2	austreten	desgastar • darse de baja	зношувати • зносити • виходити з організації • вийти з організації	DE
 b2:115	B2	auswärtig	exterior	закордонний • зовнішній	DE
 b2:116	B2	ausweichend	evasivo	ухильний • невизначений	DE
 b2:121	B2	Auszeichnung	la distinción • la condecoración	нагорода • орден	LAB
@@ -6797,7 +6797,7 @@ b2:438	B2	Drehbleistift	el portaminas	механічний олівець	DE
 b2:440	B2	Dreisprung	el triple salto	потрійний стрибок	DE
 b2:441	B2	dreschen	trillar	молотити • змолотити	DE
 b2:442	B2	Dressman	el modelo masculino	манекенник	DE
-b2:443	B2	dringen	irrumpir • exigir	пробиватися • пробитися • вимагати	DE
+b2:443	B2	dringen	irrumpir • exigir	вдиратися • вдертися • вимагати	DE
 b2:444	B2	Drogensucht	la adicción a las drogas	наркоманія	DE
 b2:445	B2	Drohung	la amenaza	погроза	DE
 b2:446	B2	Drops	el caramelo ácido	льодяник • фруктова карамель	DE
@@ -6823,7 +6823,7 @@ b2:478	B2	durchlaufen	atravesar • recorrer	проходити наскрізь
 b2:480	B2	Durchmesser	el diámetro	діаметр	DE
 b2:483	B2	durchschauen	calar	розгадувати • розгадати • викривати • викрити	DE
 b2:484	B2	durchschlagen	colar • perforar	проціджувати • процідити • пробивати • пробити	DE
-b2:485	B2	durchsehen	revisar • mirar a través	переглядати • переглянути • перевіряти • перевірити	DE
+b2:485	B2	durchsehen	revisar • mirar a través	переглядати • переглянути • перевіряти • перевірити • дивитися крізь	DE
 b2:487	B2	durchstellen	pasar una llamada	з’єднувати • з’єднати (телефоном)	DE
 b2:489	B2	Dürre	la sequía	посуха	DE
 b2:490	B2	dürsten	tener sed • anhelar	відчувати спрагу • жадати	DE
@@ -7057,7 +7057,7 @@ b2:849	B2	Funkspruch	el radiograma	радіограма	DE
 b2:850	B2	Funkstation	la emisora	радіостанція	DE
 b2:851	B2	Funkstörung	la interferencia de radio	радіоперешкоди	DE
 b2:852	B2	Funkverbindung	la radiocomunicación	радіозв’язок	DE
-b2:853	B2	Funktionär	el/la dirigente • el/la activista	функціонер • активіст	LAB
+b2:853	B2	Funktionär	el/la dirigente • el/la activista	керівник • активіст	LAB
 b2:854	B2	Furche	el surco • la arruga	борозна • зморшка	DE
 b2:856	B2	Fürsprache	la intercesión	заступництво • добре слово	DE
 b2:857	B2	Futtertrog	el comedero	годівниця	DE
@@ -7232,7 +7232,7 @@ b2:1113	B2	Heuschnupfen	la fiebre del heno	поліноз • алергічни
 b2:1115	B2	Hilfsaktion	la campaña de ayuda	акція допомоги	DE
 b2:1116	B2	Hilfsdienst	el servicio de asistencia	служба допомоги	DE
 b2:1118	B2	sich hingeben	entregarse • dedicarse	віддаватися • віддатися	DE
-b2:1119	B2	hinreißen	entusiasmar • conmover	захоплювати • захопити	DE
+b2:1119	B2	hinreißen	entusiasmar • conmover	захоплювати • захопити • зворушувати • зворушити	DE
 b2:1120	B2	Hinsicht	el aspecto	відношення • аспект	DE
 b2:1121	B2	hinsichtlich	con respecto a	щодо • стосовно • у зв’язку з	DE
 b2:1123	B2	Hinterhalt	la emboscada	засідка	DE
@@ -7531,7 +7531,7 @@ b2:1525	B2	Rivale	el/la rival	суперник • конкурент	DE
 b2:1526	B2	rivalisieren	competir	конкурувати	DE
 b2:1527	B2	Rückfall	la recaída	рецидив	DE
 b2:1530	B2	rücksichtslos	desconsiderado • despiadado	безцеремонний • нещадний	LAB
-b2:1531	B2	rückständig	atrasado • moroso	відсталий • прострочений (про платіж)	DE
+b2:1531	B2	rückständig	atrasado • moroso	відсталий • який прострочив платіж	DE
 b2:1532	B2	Rücktritt	la renuncia	відставка	DE
 b2:1534	B2	rühmen	elogiar • jactarse de	вихваляти • вихвалити • хвалитися • похвалитися	DE
 b2:1535	B2	rührselig	sentimental	сентиментальний	DE
@@ -7892,7 +7892,7 @@ b2:2088	B2	Zusage	la respuesta afirmativa	позитивна відповідь	
 b2:2090	B2	zusammenlegen	juntar	складати • скласти	DE
 b2:2091	B2	zuschneiden	cortar a medida	викроювати • викроїти	DE
 b2:2094	B2	zutrauen	creer capaz	вважати здатним	DE
-b2:2098	B2	Zuwendung	la ayuda económica • la atención	грошова допомога • увага	LAB
+b2:2098	B2	Zuwendung	la ayuda económica • la atención	грошова допомога • турбота	LAB
 b2:2099	B2	zuwider	en contra de	проти • всупереч	LAB
 b2:2100	B2	zwanglos	espontáneo • informal	вільний • невимушений	DE
 b2:2106	B2	Zwischenraum	el espacio intermedio	проміжок	DE
@@ -8470,7 +8470,7 @@ c1:248	C1	Blutsverwandte	el/la pariente consanguíneo	кровний родич	
 c1:249	C1	Botschafter	el embajador	посол	DE
 c1:251	C1	Computersprache	el lenguaje informático	комп’ютерна мова	DE
 c1:252	C1	Dachgepäckträger	la baca	багажник на даху автомобіля	DE
-c1:255	C1	dauerhaft	duradero • resistente	тривалий • довговічний	DE
+c1:255	C1	dauerhaft	duradero • resistente	тривалий • міцний	DE
 c1:256	C1	dazwischenkommen	surgir • interponerse	виникати • виникнути • втручатися • втрутитися	DE
 c1:257	C1	Haushaltsdefizit	el déficit presupuestario	бюджетний дефіцит	DE
 c1:258	C1	Zolldeklaration	la declaración aduanera	митна декларація	DE

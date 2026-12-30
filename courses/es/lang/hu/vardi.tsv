@@ -1,6 +1,6 @@
 id	level	de	es	glosa	avots
 a1:426	A1	nach	a • después de	-ba/-be • -hoz/-hez/-höz • után	LAB
-a1:668	A1	zu	a • en	-hoz/-hez/-höz	DE
+a1:668	A1	zu	a • en	-hoz/-hez/-höz • -nál/-nél	DE
 a1:461	A1	oft	a menudo	gyakran	DE
 a2:636	A2	häufig	frecuentemente	gyakran	LAB
 b1:3135	B1	vielfach	repetidas veces	ismételten • többször	LAB
@@ -279,7 +279,7 @@ a2:1046	A2	Ort	el lugar	hely	DE
 a1:416	A1	Montag	el lunes	hétfő	DE
 a2:1693	A2	montags	los lunes	hétfőnként	DE
 a1:102	A1	Bleistift	el lápiz	ceruza	DE
-b1:2755	B1	Stift	el lápiz • el instrumento de escritura	ceruza • toll	DE
+b1:2755	B1	Stift	el lápiz • el instrumento de escritura	ceruza • íróeszköz	DE
 a1:513	A1	schlecht	malo	rossz	DE
 a2:1230	A2	schlimm	grave	súlyos • komoly	LAB
 a2:277	A2	böse	malvado • enfadado	gonosz • mérges	DE
@@ -314,8 +314,8 @@ a1:400	A1	mehr	más	több • plusz	LAB
 a1:763	A1	später	más tarde	később	DE
 a1:39	A1	Apfelsine	la naranja	narancs	DE
 a1:106	A1	brauchen	necesitar	kell • szüksége van	DE
-a2:229	A2	benötigen	necesitar • ser necesario	igényel • szüksége van	DE
-b2:147	B2	bedürfen	precisar • ser necesario	igényel • rászorul	DE
+a2:229	A2	benötigen	necesitar • ser necesario	szüksége van • szükséges	DE
+b2:147	B2	bedürfen	precisar • ser necesario	igényel • szükséges	DE
 a1:308	A1	kein	ninguno	egy sem • semmilyen	DE
 a1:436	A1	nein	no	nem	DE
 a1:18	A1	Abend	la tarde	délután • este	LAB
@@ -845,7 +845,7 @@ b1:258	B1	Becken	el vaso de piscina	medence	DE
 a1:775	A1	Wohnung	el piso	lakás • emelet	LAB
 a1:475	A1	Pflanze	la planta	növény • emelet	LAB
 a1:595	A1	Teller	el plato	tányér	DE
-a2:580	A2	Gericht	el plato • el tribunal	étel • fogás	DE
+a2:580	A2	Gericht	el plato • el tribunal	étel • bíróság	DE
 a1:654	A1	wenig	poco	kevés	DE
 a1:92	A1	bisschen	un poco	egy kicsit	DE
 a1:150	A1	dürfen	poder	szabad • -hat/-het	DE
@@ -1162,7 +1162,7 @@ a2:36	A2	Änderung	la modificación	módosítás • változtatás	LAB
 b1:3039	B1	Veränderung	el cambio	változás	DE
 a2:63	A2	anstecken	prender • contagiar	feltűz • meggyújt • megfertőz	DE
 a2:64	A2	ansteckend	contagioso • infeccioso	fertőző • ragályos	DE
-a2:67	A2	anstrengend	agotador • estresante	fárasztó • megerőltető	DE
+a2:67	A2	anstrengend	agotador • estresante	fárasztó • stresszes	DE
 a2:68	A2	Antibiotikum	el antibiótico	antibiotikum	DE
 a2:72	A2	Anwesenheit	la presencia	jelenlét	DE
 a2:76	A2	Apotheke	la farmacia	gyógyszertár • patika	DE
@@ -1223,7 +1223,7 @@ a2:188	A2	Bahngleis	la vía férrea	vasúti sín • vágány	DE
 a2:190	A2	Bahnsteig	el andén	peron	DE
 a2:191	A2	Ballett	el ballet	balett	DE
 a2:192	A2	Ballon	el globo	léggömb • lufi	DE
-a2:193	A2	Band	la cinta • el cordón	szalag • kötelék	DE
+a2:193	A2	Band	la cinta • el cordón	szalag • zsinór	DE
 a2:194	A2	Bank	el banco	bank	DE
 a2:196	A2	Bankkonto	la cuenta bancaria	bankszámla	DE
 a2:197	A2	bar	en efectivo	készpénzben	DE
@@ -1809,7 +1809,7 @@ b1:2792	B1	streiten	reñir	vitatkozik • veszekszik	DE
 b1:352	B1	bereden	hablar de	beszél (valamiről) • megbeszél	LAB
 b2:696	B2	erörtern	debatir	megvitat • megtárgyal	DE
 a2:1219	A2	schießen	disparar	lő	DE
-b1:894	B1	feuern	disparar • despedir	lő • tüzel	DE
+b1:894	B1	feuern	disparar • despedir	lő • elbocsát	DE
 a2:14	A2	Abstand	la distancia	távolság	DE
 b1:886	B1	Ferne	la lejanía	messzeség • távolság	DE
 a2:457	A2	falten	plegar	hajtogat • összehajt	DE
@@ -1872,7 +1872,7 @@ b1:698	B1	Einreise	la entrada en el país	beutazás	DE
 a2:669	A2	hineingehen	entrar	bemegy	DE
 a2:887	A2	Lieferung	la entrega	szállítás	DE
 b2:150	B2	Beförderung	el transporte • el ascenso	szállítás • előléptetés	DE
-a2:5	A2	abgeben	entregar • devolver	átad • lead • benyújt	DE
+a2:5	A2	abgeben	entregar • devolver	átad • visszaad • benyújt	DE
 a2:886	A2	liefern	entregar	szállít • átad • kézbesít	LAB
 b2:1759	B2	überbringen	transmitir • entregar	átad • közvetít	LAB
 b2:2432	B2	ausliefern	extraditar	kiad (bűnözőt)	LAB
@@ -2503,7 +2503,7 @@ b1:3515	B1	installieren	instalar	telepít	DE
 b2:2809	B2	einbauen	empotrar	beépít	DE
 a2:711	A2	intelligent	inteligente	intelligens • okos	DE
 b1:1541	B1	klug	sensato	értelmes • józan	LAB
-b2:1649	B2	smart	inteligente • astuto	okos • ügyes	DE
+b2:1649	B2	smart	inteligente • astuto	okos • ravasz	DE
 a2:387	A2	einladen	invitar	meghív • vendégül lát	LAB
 a2:82	A2	Ärger	el enfado • la molestia	bosszúság • harag	DE
 b1:3277	B1	Zorn	la ira	harag • düh	DE
@@ -2645,7 +2645,7 @@ b2:2690	B2	weitergeben	hacer llegar	eljuttat • továbbít	LAB
 a2:1344	A2	Spaziergang	el paseo	séta	DE
 a2:551	A2	Gang	el pasillo • el plato	folyosó • fogás	LAB
 a2:836	A2	Korridor	el pasillo	folyosó	DE
-b1:1213	B1	Hausflur	el portal • el pasillo	előszoba • folyosó	DE
+b1:1213	B1	Hausflur	el portal • el pasillo	lépcsőház • folyosó	DE
 a2:1251	A2	Schritt	el paso	lépés • átkelő	LAB
 b1:2918	B1	Tritt	el paso • la patada	lépés • rúgás	DE
 a2:1024	A2	Nudeln	los fideos	tészta • metélt	DE
@@ -3511,11 +3511,11 @@ b2:2097	B2	zuweisen	asignar • destinar	kiutal • kijelöl	DE
 b1:2065	B1	Partnerschaft	la colaboración	együttműködés • partnerség	LAB
 b1:3058	B1	Verein	la asociación	egyesület • klub	DE
 b1:2451	B1	schlau	astuto	ravasz • okos	DE
-b2:977	B2	gewieft	curtido • hábil	rafinált • furfangos	DE
+b2:977	B2	gewieft	curtido • hábil	edzett • ügyes	DE
 b1:2951	B1	übernehmen	asumir	átvesz • elvállal	DE
 b2:2445	B2	antreten	asumir el cargo	hivatalba lép	LAB
 b1:25	B1	Angelegenheit	el asunto	ügy	DE
-b2:76	B2	Affäre	el escándalo • la aventura	ügy • viszony	DE
+b2:76	B2	Affäre	el escándalo • la aventura	botrány • viszony	DE
 b1:1558	B1	knüpfen	anudar	köt • csomóz	DE
 b1:2503	B1	schnüren	atar	átköt • megköt	DE
 b2:2381	B2	fesseln	amarrar	megkötöz • kiköt (hajót)	LAB
@@ -4182,7 +4182,7 @@ b1:1543	B1	knacken	crujir	ropog • reccsen	DE
 b1:1275	B1	hinübergehen	cruzar	átmegy • átkel	LAB
 b2:1125	B2	hinüberfahren	cruzar • transportar	átkel • átszállít	LAB
 b1:2096	B1	Pflege	el cuidado	ápolás • gondozás	DE
-b2:855	B2	Fürsorge	el cuidado • la tutela	gondoskodás • gondozás	DE
+b2:855	B2	Fürsorge	el cuidado • la tutela	gondoskodás • gyámság	DE
 b1:3423	B1	Betreuer	el cuidador	gondozó	DE
 b1:18	B1	anbauen	cultivar	termeszt	DE
 b2:146	B2	bebauen	cultivar • edificar	megművel • beépít	DE
@@ -4316,7 +4316,7 @@ b1:3647	B1	speziell	especial	speciális	DE
 b1:850	B1	extra	aparte • adicionalmente	külön • ezenkívül	LAB
 b1:2682	B1	Spezialist	el/la especialista	szakember • specialista	DE
 b1:1138	B1	Gräte	la espina	szálka	DE
-b2:418	B2	Dorn	la espina • el aguijón	tüske • tövis	DE
+b2:418	B2	Dorn	la espina • el aguijón	tövis • fullánk	DE
 b1:2150	B1	prächtig	espléndido	pompás • nagyszerű	DE
 b1:2151	B1	prachtvoll	suntuoso	pompás • fényűző	LAB
 b1:214	B1	ausstrecken	estirar	kinyújt	DE
@@ -4400,7 +4400,7 @@ b1:2766	B1	stöhnen	gemir	nyög	DE
 b1:3556	B1	Manager	el/la gerente	menedzser	DE
 c2:36	C2	Geschäftsführer	el director general	vezérigazgató • ügyvezető igazgató	LAB
 b1:1095	B1	Geste	el gesto	gesztus	DE
-b2:874	B2	Gebärde	el gesto • la expresión	gesztus • mozdulat	DE
+b2:874	B2	Gebärde	el gesto • la expresión	gesztus • arckifejezés	DE
 b1:3235	B1	Wendung	el giro	fordulat	DE
 b2:2768	B2	Wende	el cambio de rumbo	irányváltás • fordulat	LAB
 b2:439	B2	Drehung	el giro • la vuelta	forgás • fordulat	DE
@@ -5084,7 +5084,7 @@ b1:391	B1	bessern	mejorar	javít • megjavít	DE
 b1:392	B1	sich bessern	mejorarse	javul	DE
 b1:827	B1	erwähnen	mencionar	megemlít	DE
 b2:17	B2	anführen	citar • encabezar	idéz • élén áll	LAB
-b1:711	B1	einstecken	meter • insertar	bedug • zsebre tesz	DE
+b1:711	B1	einstecken	meter • insertar	betesz • bedug	DE
 b2:2526	B2	reinziehen	arrastrar hacia dentro	behúz	DE
 b1:1878	B1	Mischung	la mezcla	keverék	DE
 b1:1877	B1	Mine	la mina	bánya • akna	DE
@@ -5302,7 +5302,7 @@ b1:85	B1	abspielen	reproducir	lejátszik	DE
 c1:532	C1	vervielfältigen	copiar • multiplicar	másol • megsokszoroz	LAB
 b1:779	B1	erfordern	requerir	igényel • megkövetel	DE
 b2:1986	B2	voraussetzen	presuponer	feltételez • előfeltételez	LAB
-c1:208	C1	beanspruchen	exigir • reclamar	igényel • követel • igénybe vesz	DE
+c1:208	C1	beanspruchen	exigir • reclamar	követel • igényel	DE
 b1:2298	B1	Rettung	el rescate	mentés • váltságdíj	LAB
 b1:2294	B1	Reserve	la reserva	tartalék • foglalás	LAB
 b1:3157	B1	Vorrat	las provisiones	élelmiszerkészlet • készlet	LAB
@@ -5670,7 +5670,7 @@ b1:3031	B1	unwohl	indispuesto	rosszul • gyengélkedő	DE
 b1:3032	B1	uralt	antiquísimo	ősi • nagyon régi	DE
 b1:3033	B1	Ursache	la causa	ok	DE
 b1:3041	B1	verärgern	enfadar	felbosszant • feldühít	DE
-b1:3042	B1	Verband	el vendaje • la asociación	kötés • kötszer	DE
+b1:3042	B1	Verband	el vendaje • la asociación	kötés • szövetség	DE
 b1:3046	B1	Verbot	la prohibición	tilalom	DE
 b1:3049	B1	Verbrechen	el delito	bűncselekmény • bűntett	DE
 b1:3050	B1	verbreiten	difundir	terjeszt	DE
@@ -5892,7 +5892,7 @@ c1:514	C1	Verkehrswesen	el sistema de transporte	közlekedési rendszer	LAB
 b1:1546	B1	knattern	tabletear	kerepel • kattog	DE
 b2:2735	B2	klappern	traquetear	zörög	DE
 b1:3084	B1	verlegen	trasladar • aplazar	áthelyez • elhalaszt	DE
-b2:1765	B2	überführen	trasladar • probar la culpabilidad	átszállít • átvisz	DE
+b2:1765	B2	überführen	trasladar • probar la culpabilidad	átszállít • rábizonyít	DE
 b2:2313	B2	umlegen	recolocar	áthelyez	DE
 b1:2127	B1	Plunder	los cachivaches	limlom • kacat	DE
 b2:2372	B2	Kram	los trastos	kacat	DE
@@ -6469,7 +6469,7 @@ b2:5	B2	widersprechen	objetar	ellentmond	DE
 b2:6	B2	Entwicklung	la evolución	fejlődés • alakulás	LAB
 b2:7	B2	Akrobat	el/la acróbata	akrobata	DE
 b2:8	B2	Akrobatik	la acrobacia	akrobatika	DE
-b2:9	B2	Akt	el acto • el documento	aktus • felvonás	DE
+b2:9	B2	Akt	el acto • el documento	aktus • irat	DE
 b2:11	B2	Alibi	la coartada	alibi	DE
 b2:12	B2	Alkoholismus	el alcoholismo	alkoholizmus	DE
 b2:13	B2	anbelangen	atañer a	illet • vonatkozik	DE
@@ -6534,7 +6534,7 @@ b2:103	B2	Äußerlichkeit	la afectación	modorosság • mesterkéltség	LAB
 b2:104	B2	Äußerung	el enunciado • la expresión	kijelentés • kifejezés	LAB
 b2:106	B2	aussichtslos	sin perspectivas	reménytelen • kilátástalan	DE
 b2:107	B2	ausspannen	desenganchar • relajarse	kifog (lovat) • kikapcsolódik	LAB
-b2:108	B2	ausstatten	equipar • decorar	felszerel • díszít	LAB
+b2:108	B2	ausstatten	equipar • decorar	felszerel • berendez	LAB
 b2:114	B2	austreten	desgastar • darse de baja	elkoptat • kilép	LAB
 b2:115	B2	auswärtig	exterior	külső • külföldi	LAB
 b2:116	B2	ausweichend	evasivo	kitérő	LAB
@@ -6595,7 +6595,7 @@ b2:221	B2	beteuern	aseverar	állít • bizonygat	LAB
 b2:224	B2	Betriebsrat	el comité de empresa	üzemi tanács	DE
 b2:225	B2	Betrug	el fraude • el engaño	csalás • megtévesztés • szélhámosság	DE
 b2:226	B2	beurlauben	conceder un permiso • suspender de empleo	szabadságol • felfüggeszt	DE
-b2:227	B2	Beute	el botín • el trofeo	zsákmány • préda	DE
+b2:227	B2	Beute	el botín • el trofeo	zsákmány • trófea	DE
 b2:229	B2	sich bewähren	demostrar su valía	beválik • megállja a helyét	DE
 b2:230	B2	bewährt	probado • fiable	bevált • megbízható	DE
 b2:232	B2	bewandert	versado	jártas • tájékozott	DE
@@ -6645,7 +6645,7 @@ b2:291	B2	brach	en barbecho	parlagon hagyott	LAB
 b2:292	B2	Brandschaden	los daños por incendio	tűzkár	DE
 b2:293	B2	Brandstätte	el lugar del incendio	tűzeset helyszíne	DE
 b2:294	B2	Brandanschlag	el incendio provocado	gyújtogatás	LAB
-b2:295	B2	Brandmal	la quemadura • la cicatriz de quemadura	égésnyom • égési heg	DE
+b2:295	B2	Brandmal	la quemadura • la cicatriz de quemadura	égési sérülés • égési heg	DE
 b2:296	B2	Brandstifter	el incendiario	gyújtogató	DE
 b2:297	B2	Brandwunde	la quemadura	égési seb	DE
 b2:298	B2	brauen	elaborar cerveza	sört főz	LAB
@@ -6960,7 +6960,7 @@ b2:714	B2	sich erstrecken	extenderse	kiterjed • elnyúlik • húzódik	DE
 b2:715	B2	ertappen	sorprender in fraganti	rajtakap • tetten ér	DE
 b2:716	B2	ertönen	empezar a sonar	felhangzik • megszólal	DE
 b2:718	B2	erträglich	soportable	elviselhető • tűrhető	DE
-b2:721	B2	erweisen	demostrar • hacer	tanúsít • bizonyít	DE
+b2:721	B2	erweisen	demostrar • hacer	tanúsít • bizonyít • tesz	DE
 b2:723	B2	Erwerb	la ganancia • la adquisición	kereset • szerzés	DE
 b2:725	B2	Erz	el mineral	érc	DE
 b2:727	B2	erzürnen	enfurecer	feldühít • megharagít	DE
@@ -7690,7 +7690,7 @@ b2:1741	B2	Tragbahre	la camilla	hordágy	DE
 b2:1742	B2	Trägerrakete	el cohete portador	hordozórakéta	DE
 b2:1744	B2	Transvestit	el travesti	transzvesztita	DE
 b2:1745	B2	Trauma	el trauma	trauma	DE
-b2:1746	B2	treffend	acertado • significativo	találó • frappáns	DE
+b2:1746	B2	treffend	acertado • significativo	találó • sokatmondó	DE
 b2:1747	B2	Tretmine	la mina antipersonal	gyalogsági akna	DE
 b2:1749	B2	treulos	desleal	hűtlen • megbízhatatlan	DE
 b2:1750	B2	Triebkraft	la fuerza motriz	hajtóerő	DE
@@ -7710,7 +7710,7 @@ b2:1770	B2	Überlegung	la reflexión	megfontolás • mérlegelés	DE
 b2:1772	B2	Übermüdung	el agotamiento	túlfáradtság • kimerültség	DE
 b2:1773	B2	überschätzen	sobreestimar	túlbecsül	DE
 b2:1776	B2	übersiedeln	trasladarse de domicilio	átköltözik • áttelepül	DE
-b2:1779	B2	übertreten	infringir • traspasar	megszeg • áthág	DE
+b2:1779	B2	übertreten	infringir • traspasar	megszeg • átlép	DE
 b2:1782	B2	Ultraschall	el ultrasonido	ultrahang	DE
 b2:1783	B2	umarbeiten	reelaborar	átdolgoz • átalakít	DE
 b2:1785	B2	umdenken	replantearse	átértékel • újragondol	DE

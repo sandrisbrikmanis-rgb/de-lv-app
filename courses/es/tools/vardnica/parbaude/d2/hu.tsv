@@ -1,5 +1,5 @@
 nr	fails	vieta	spāņu	lēmums	bija	ir	iemesls	kas atzīmēja
-13639	k-16	la liga#14		ielikts	labdarúgó-_liga_	labdarúgó_liga_	3 locekļu saliktenis ar 6 zilbēm (lab-da-rú-gó-li-ga) rakstāms kopā, defise tikai virs 6 zilbēm (AkH 12, zilbju skaitīšanas likums); Hunspell zina „labdarúgóliga”	A1
+13639	k-16	la liga#14		ielikts	labdarúgó-_liga_	_labdarúgóliga_	3 locekļu saliktenis ar 6 zilbēm (lab-da-rú-gó-li-ga) rakstāms kopā, defise tikai virs 6 zilbēm (AkH 12, zilbju skaitīšanas likums); Hunspell zina „labdarúgóliga” || Claude: izcēlums pa visu vārdu	A1
 50981	vardi	b2:1263	la fotografía aérea	ielikts	légifelvétel	légi felvétel	„légi” ir īpašības vārds, šķirti; v.py: „misspelling of légi felvétel” (Vikivārdnīca)	A1
 50985	vardi	b2:1269	el/la pirata aéreo	ielikts	légikalóz	légi kalóz	„légi” ir īpašības vārds (avotā aerial, air-), šķirti kā „légi felvétel”, „légi forgalom”, „légi utas” šajā pašā sarakstā; kopā rakstītā nav nevienā avotā	A1
 49391	vardi	b1:3200	los deportes acuáticos	ielikts	vízisport	vízi sport	„vízi” ir īpašības vārds, apzīmētājs šķirti (AkH 12); kopā rakstītā forma nav nevienā avotā	A1
@@ -138,3 +138,30 @@ nr	fails	vieta	spāņu	lēmums	bija	ir	iemesls	kas atzīmēja
 45651	vardi	a2:647	el hogar • el refugio	ielikts	otthon	otthon • menhely	3. lasījums: trūkst „patversme”	CClaude
 50948	vardi	b2:1213	a largo plazo • duradero	ielikts	hosszú távú	hosszú távú • tartós	3. lasījums: trūkst „ilgstošs”	CClaude
 51427	vardi	b2:1906	el patrimonio • la capacidad	ielikts	vagyon	vagyon • képesség	3. lasījums: trūkst „spēja”	CClaude
+43938	vardi	b1:2755	el lápiz • el instrumento de escritura	ielikts	ceruza • toll	ceruza • íróeszköz	noz2: „toll” ir tikai pildspalva; „instrumento de escritura” (rakstāmais) = „íróeszköz”	CClaude
+43973	vardi	a2:229	necesitar • ser necesario	ielikts	igényel • szüksége van	szüksége van • szükséges	noz2: „szüksége van” ir „necesitar”; trūkst „ser necesario” (būt nepieciešamam)	CClaude
+44503	vardi	a2:580	el plato • el tribunal	ielikts	étel • fogás	étel • bíróság	noz2: abas daļas ir „ēdiens”; trūkst „tribunal” (tiesa)	CClaude
+44881	vardi	a2:193	la cinta • el cordón	ielikts	szalag • kötelék	szalag • zsinór	noz2: „kötelék” ir saite, saikne; „cordón” (aukla) = „zsinór”	CClaude
+45466	vardi	b1:894	disparar • despedir	ielikts	lő • tüzel	lő • elbocsát	noz2: abas daļas ir „šaut”; trūkst „despedir” (atlaist no darba)	CClaude
+45529	vardi	a2:5	entregar • devolver	ielikts	átad • lead • benyújt	átad • visszaad • benyújt	noz2: trūkst „devolver” (atdot atpakaļ); „lead” ir „nodot”, tāpat kā „átad”	CClaude
+46157	vardi	b2:1649	inteligente • astuto	ielikts	okos • ügyes	okos • ravasz	noz2: „ügyes” ir „veikls, prasmīgs”; „astuto” (viltīgs) = „ravasz”	CClaude
+46298	vardi	b1:1213	el portal • el pasillo	ielikts	előszoba • folyosó	lépcsőház • folyosó	noz2: „előszoba” ir dzīvokļa priekšnams; „portal” (kāpņu telpa) = „lépcsőház”	CClaude
+47164	vardi	b2:977	curtido • hábil	ielikts	rafinált • furfangos	edzett • ügyes	noz2: abas daļas ir „viltīgs”; trūkst „curtido” (rūdīts), „hábil” = „ügyes”	CClaude
+47168	vardi	b2:76	el escándalo • la aventura	ielikts	ügy • viszony	botrány • viszony	noz2: „ügy” ir „lieta, jautājums”; „escándalo” = „botrány”	CClaude
+47835	vardi	b2:855	el cuidado • la tutela	ielikts	gondoskodás • gondozás	gondoskodás • gyámság	noz2: abas daļas ir „gādība, kopšana”; trūkst „tutela” (aizgādība)	CClaude
+47969	vardi	b2:418	la espina • el aguijón	ielikts	tüske • tövis	tövis • fullánk	noz2: abas daļas ir „ērkšķis”; trūkst „aguijón” (dzelonis)	CClaude
+48053	vardi	b2:874	el gesto • la expresión	ielikts	gesztus • mozdulat	gesztus • arckifejezés	noz2: „mozdulat” ir „kustība”; trūkst „expresión” (sejas izteiksme, vaibsts)	CClaude
+48737	vardi	b1:711	meter • insertar	ielikts	bedug • zsebre tesz	betesz • bedug	noz2: „zsebre tesz” ir „ielikt kabatā”, par šauru; „meter” (ielikt) = „betesz”	CClaude
+48955	vardi	c1:208	exigir • reclamar	ielikts	igényel • követel • igénybe vesz	követel • igényel	noz2: „igénybe vesz” ir „izmantot”, neatbilst nevienai nozīmei	CClaude
+49321	vardi	b1:3042	el vendaje • la asociación	ielikts	kötés • kötszer	kötés • szövetség	noz2: abas daļas ir „pārsējs”; trūkst „asociación” (apvienība)	CClaude
+49543	vardi	b2:1765	trasladar • probar la culpabilidad	ielikts	átszállít • átvisz	átszállít • rábizonyít	noz2: abas daļas ir „pārvest, pārnest”; trūkst „probar la culpabilidad” (pierādīt vainu)	CClaude
+50117	vardi	b2:9	el acto • el documento	ielikts	aktus • felvonás	aktus • irat	noz2: „felvonás” ir lugas cēliens; trūkst „documento” (dokuments)	CClaude
+50181	vardi	b2:108	equipar • decorar	ielikts	felszerel • díszít	felszerel • berendez	noz2: „díszít” ir „rotāt”; latviski „iekārtot” = „berendez”	CClaude
+50242	vardi	b2:227	el botín • el trofeo	ielikts	zsákmány • préda	zsákmány • trófea	noz2: abas daļas ir „laupījums”; trūkst „trofeo” (trofeja)	CClaude
+50607	vardi	b2:721	demostrar • hacer	ielikts	tanúsít • bizonyít	tanúsít • bizonyít • tesz	noz2: abas daļas ir „izrādīt, pierādīt”; trūkst „hacer” (izdarīt)	CClaude
+43659	vardi	a1:668	a • en	ielikts	-hoz/-hez/-höz	-hoz/-hez/-höz • -nál/-nél	noz3: ir tikai virziens (a = uz); trūkst en = pie (kur?)	CClaude
+43974	vardi	b2:147	precisar • ser necesario	ielikts	igényel • rászorul	igényel • szükséges	noz3: „igényel” un „rászorul” abi ir precisar; trūkst ser necesario = būt nepieciešamam	CClaude
+44820	vardi	a2:67	agotador • estresante	ielikts	fárasztó • megerőltető	fárasztó • stresszes	noz3: abi vārdi nozīmē „nogurdinošs”; trūkst estresante = saspringts	CClaude
+50292	vardi	b2:295	la quemadura • la cicatriz de quemadura	ielikts	égésnyom • égési heg	égési sérülés • égési heg	noz3: „égésnyom” ir apdeguma pēda vai rēta; trūkst la quemadura = apdegums	CClaude
+51335	vardi	b2:1746	acertado • significativo	ielikts	találó • frappáns	találó • sokatmondó	noz3: „találó” un „frappáns” abi ir trāpīgs; trūkst significativo = zīmīgs	CClaude
+51355	vardi	b2:1779	infringir • traspasar	ielikts	megszeg • áthág	megszeg • átlép	noz3: „megszeg” un „áthág” abi ir pārkāpt likumu; traspasar = pārkāpt pāri ir „átlép”	CClaude

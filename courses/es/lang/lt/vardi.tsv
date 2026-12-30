@@ -54,7 +54,7 @@ a1:615	A1	unter	bajo	po • žemas	LAB
 a1:105	A1	Boot	la barca	valtis	DE
 b1:1447	B1	Kahn	el bote	valtis	DE
 a1:601	A1	Toilette	el aseo	tualetas	DE
-a1:64	A1	Bad	la bañera • el cuarto de baño	vonios kambarys	DE
+a1:64	A1	Bad	la bañera • el cuarto de baño	vonia • vonios kambarys	DE
 a1:65	A1	Badezimmer	el cuarto de baño	vonios kambarys	DE
 a1:733	A1	Fahrkarte	el billete	bilietas	DE
 a2:1440	A2	Ticket	el billete • la entrada	bilietas	DE
@@ -136,7 +136,7 @@ a1:714	A1	Aussage	la afirmación	teiginys • tvirtinimas	LAB
 b2:370	B2	Deklaration	la declaración	pareiškimas • deklaracija	LAB
 a1:356	A1	lassen	dejar • permitir	palikti • leisti	DE
 a2:1519	A2	verlassen	abandonar	palikti	DE
-a2:16	A2	abstellen	colocar • apagar	padėti • pastatyti • atjungti	DE
+a2:16	A2	abstellen	colocar • apagar	padėti • pastatyti • išjungti	DE
 b1:1777	B1	liegen lassen	dejarse	palikti • pamiršti (kur nors)	LAB
 b1:60	B1	ablegen	depositar	padėti • įnešti (pinigus)	LAB
 b1:79	B1	absetzen	dejar	padėti	DE
@@ -279,7 +279,7 @@ a2:1046	A2	Ort	el lugar	vieta	DE
 a1:416	A1	Montag	el lunes	pirmadienis	DE
 a2:1693	A2	montags	los lunes	pirmadieniais	DE
 a1:102	A1	Bleistift	el lápiz	pieštukas	DE
-b1:2755	B1	Stift	el lápiz • el instrumento de escritura	pieštukas	DE
+b1:2755	B1	Stift	el lápiz • el instrumento de escritura	pieštukas • rašiklis	DE
 a1:513	A1	schlecht	malo	blogas	DE
 a2:1230	A2	schlimm	grave	rimtas • sunkus	LAB
 a2:277	A2	böse	malvado • enfadado	piktas • supykęs	DE
@@ -422,7 +422,7 @@ a1:163	A1	Erbse	el guisante	žirnis	DE
 a1:164	A1	Erde	la tierra	žemė	DE
 a1:167	A1	es	ello	tai	DE
 a1:168	A1	Esslöffel	la cuchara sopera	valgomasis šaukštas	DE
-a1:170	A1	euch	os • vosotros	jus • jums	DE
+a1:170	A1	euch	os • vosotros	jus • jums • jūs	DE
 a1:171	A1	euer	vuestro	jūsų	DE
 a1:174	A1	Familie	la familia	šeima	DE
 a1:176	A1	Farbe	el color	spalva	DE
@@ -534,7 +534,7 @@ a1:339	A1	Knoblauch	el ajo	česnakas	DE
 a1:340	A1	Koch	el cocinero	virėjas	DE
 a1:341	A1	Köchin	la cocinera	virėja	DE
 a1:343	A1	Kraftwagen	el automóvil	automobilis	DE
-a1:345	A1	Kuchen	el pastel • la tarta	pyragas	DE
+a1:345	A1	Kuchen	el pastel • la tarta	pyragas • tortas	DE
 a1:346	A1	Kuh	la vaca	karvė	DE
 a1:347	A1	Kühlschrank	el frigorífico	šaldytuvas	DE
 a1:348	A1	Kuss	el beso	bučinys	DE
@@ -845,7 +845,7 @@ b1:258	B1	Becken	el vaso de piscina	baseinas	DE
 a1:775	A1	Wohnung	el piso	butas • aukštas	LAB
 a1:475	A1	Pflanze	la planta	augalas • aukštas	LAB
 a1:595	A1	Teller	el plato	lėkštė	DE
-a2:580	A2	Gericht	el plato • el tribunal	patiekalas • valgis	DE
+a2:580	A2	Gericht	el plato • el tribunal	patiekalas • teismas	DE
 a1:654	A1	wenig	poco	mažai	DE
 a1:92	A1	bisschen	un poco	truputį	DE
 a1:150	A1	dürfen	poder	galėti	DE
@@ -1160,7 +1160,7 @@ b2:2107	B2	wechseln	cambiar • sustituir	sukeisti • pakeisti	DE
 a2:1302	A2	sich umziehen	cambiarse de ropa	persirengti	DE
 a2:36	A2	Änderung	la modificación	pakeitimas	DE
 b1:3039	B1	Veränderung	el cambio	permaina	DE
-a2:63	A2	anstecken	prender • contagiar	prisegti	DE
+a2:63	A2	anstecken	prender • contagiar	prisegti • uždegti • užkrėsti	DE
 a2:64	A2	ansteckend	contagioso • infeccioso	užkrečiamas • infekcinis	DE
 a2:67	A2	anstrengend	agotador • estresante	varginantis • įtemptas	DE
 a2:68	A2	Antibiotikum	el antibiótico	antibiotikas	DE
@@ -1198,7 +1198,7 @@ a2:132	A2	Aufnahme	la admisión • la grabación	priėmimas • įrašas	LAB
 a2:136	A2	aufregen	alterar	jaudinti • neraminti	DE
 a2:137	A2	Aufregung	el nerviosismo	susijaudinimas	DE
 a2:141	A2	Aufschub	el aplazamiento	atidėjimas	DE
-a2:142	A2	aufspringen	saltar • abrirse de golpe	pašokti • atsidaryti	DE
+a2:142	A2	aufspringen	saltar • abrirse de golpe	pašokti • staigiai atsidaryti	DE
 a2:144	A2	Aufstrich	la crema para untar	užtepas	DE
 a2:152	A2	Augenarzt	el oftalmólogo	akių gydytojas	DE
 a2:153	A2	Augentropfen	el colirio	akių lašai	DE
@@ -1223,7 +1223,7 @@ a2:188	A2	Bahngleis	la vía férrea	bėgiai	DE
 a2:190	A2	Bahnsteig	el andén	platforma	DE
 a2:191	A2	Ballett	el ballet	baletas	DE
 a2:192	A2	Ballon	el globo	balionas	DE
-a2:193	A2	Band	la cinta • el cordón	kaspinas • saitas	DE
+a2:193	A2	Band	la cinta • el cordón	kaspinas • virvelė	DE
 a2:194	A2	Bank	el banco	bankas	DE
 a2:196	A2	Bankkonto	la cuenta bancaria	banko sąskaita	DE
 a2:197	A2	bar	en efectivo	grynaisiais pinigais	DE
@@ -1704,7 +1704,7 @@ b1:373	B1	Berührung	el roce	prisilietimas	DE
 a2:433	A2	erzählen	contar	pasakoti • skaičiuoti	LAB
 a2:1062	A2	Passwort	la contraseña	slaptažodis	DE
 b2:1426	B2	Parole	la contraseña • la consigna	slaptažodis • šūkis	DE
-a2:65	A2	anstellen	encender • contratar	įjungti	DE
+a2:65	A2	anstellen	encender • contratar	įjungti • priimti į darbą	DE
 b2:2342	B2	engagieren	contratar	pasamdyti	DE
 a2:587	A2	Gespräch	la conversación	pokalbis	DE
 b1:3705	B1	Unterhaltung	la charla	pokalbis	DE
@@ -1775,7 +1775,7 @@ a2:659	A2	herunterladen	descargar	atsisiųsti • iškrauti	LAB
 a2:145	A2	auftauen	descongelar	atitirpinti	DE
 a2:235	A2	beschreiben	describir	aprašyti	DE
 b1:2432	B1	schildern	relatar	papasakoti • aprašyti	LAB
-b2:1796	B2	umschreiben	parafrasear • reescribir	aprašyti	DE
+b2:1796	B2	umschreiben	parafrasear • reescribir	perfrazuoti • perrašyti	DE
 a2:1664	A2	Ermäßigung	el descuento	nuolaida	DE
 b1:3608	B1	Rabatt	la rebaja	nuolaida	DE
 a2:1181	A2	rutschen	resbalar	slysti	DE
@@ -1809,7 +1809,7 @@ b1:2792	B1	streiten	reñir	ginčytis	DE
 b1:352	B1	bereden	hablar de	kalbėti apie • aptarti	LAB
 b2:696	B2	erörtern	debatir	aptarti • diskutuoti	DE
 a2:1219	A2	schießen	disparar	šauti	DE
-b1:894	B1	feuern	disparar • despedir	šauti	DE
+b1:894	B1	feuern	disparar • despedir	šauti • atleisti	DE
 a2:14	A2	Abstand	la distancia	atstumas • distancija	DE
 b1:886	B1	Ferne	la lejanía	tolis	DE
 a2:457	A2	falten	plegar	lankstyti • sulankstyti	DE
@@ -1921,7 +1921,7 @@ a2:596	A2	Glückwunsch	la felicitación	sveikinimas	DE
 b1:1139	B1	Gratulation	la enhorabuena	sveikinimas	DE
 a2:602	A2	gratulieren	felicitar	sveikinti	DE
 c1:213	C1	beglückwünschen	dar la enhorabuena	pasveikinti	LAB
-a2:187	A2	Bahn	el ferrocarril • la pista	geležinkelis	DE
+a2:187	A2	Bahn	el ferrocarril • la pista	geležinkelis • trasa	DE
 a2:400	A2	Eisenbahn	el ferrocarril	geležinkelis	DE
 a2:1668	A2	Festival	el festival	festivalis	DE
 a2:1058	A2	Party	la fiesta	vakarėlis	DE
@@ -2371,7 +2371,7 @@ a2:1601	A2	Zirkus	el circo	cirkas	DE
 a2:1602	A2	Zopf	la trenza	kasa	DE
 a2:1603	A2	zu sein	estar cerrado	būti uždarytam	DE
 a2:1606	A2	zufrieden	satisfecho	patenkintas	DE
-a2:1610	A2	zuletzt	por último • la última vez	galiausiai	DE
+a2:1610	A2	zuletzt	por último • la última vez	galiausiai • paskutinį kartą	DE
 a2:1613	A2	Zunge	la lengua	liežuvis	DE
 a2:1617	A2	Zuschauer	el espectador	žiūrovas	DE
 a2:1618	A2	zweitens	en segundo lugar	antra	DE
@@ -2647,7 +2647,7 @@ a2:551	A2	Gang	el pasillo • el plato	koridorius • patiekalas	LAB
 a2:836	A2	Korridor	el pasillo	koridorius	DE
 b1:1213	B1	Hausflur	el portal • el pasillo	laiptinė • koridorius	DE
 a2:1251	A2	Schritt	el paso	žingsnis • perėja	LAB
-b1:2918	B1	Tritt	el paso • la patada	žingsnis	DE
+b1:2918	B1	Tritt	el paso • la patada	žingsnis • spyris	DE
 a2:1024	A2	Nudeln	los fideos	makaronai	DE
 b1:2067	B1	Paste	la pasta	pasta • makaronai	LAB
 a2:525	A2	Frieden	la paz	taika	DE
@@ -2894,7 +2894,7 @@ b1:208	B1	äußerst	extremadamente	nepaprastai	DE
 b1:209	B1	Aussicht	la vista • la perspectiva	vaizdas • perspektyvos	LAB
 b1:210	B1	Aussichtsturm	la torre de observación	apžvalgos bokštas	DE
 b1:211	B1	Aussprache	la pronunciación	tarimas	DE
-b1:213	B1	ausstellen	expedir • exponer	išduoti	DE
+b1:213	B1	ausstellen	expedir • exponer	išduoti • eksponuoti	DE
 b1:215	B1	sich ausstrecken	estirarse	išsitiesti	DE
 b1:217	B1	austrocknen	secarse	išdžiūti	DE
 b1:218	B1	ausüben	ejercer	vykdyti	DE
@@ -2966,7 +2966,7 @@ b1:356	B1	bereuen	arrepentirse	apgailestauti	DE
 b1:357	B1	Bergführer	el/la guía de montaña	kalnų gidas	DE
 b1:358	B1	bergab	cuesta abajo	žemyn	DE
 b1:359	B1	bergauf	cuesta arriba	į kalną	DE
-b1:360	B1	Bergbahn	el funicular • el teleférico	kalnų keltuvas	DE
+b1:360	B1	Bergbahn	el funicular • el teleférico	funikulierius • lynų kelias	DE
 b1:361	B1	bergig	montañoso	kalnuotas	DE
 b1:362	B1	Bericht	el informe	pranešimas	DE
 b1:364	B1	Bernstein	el ámbar	gintaras	DE
@@ -3316,7 +3316,7 @@ b1:3340	B1	sich ereignen	acontecer	atsitikti	DE
 b2:2857	B2	widerfahren	sucederle	nutikti	DE
 a2:1240	A2	Schmutz	la suciedad	nešvarumai	DE
 b2:435	B2	Dreck	la mugre • el barro	nešvarumai • purvas	LAB
-a2:272	A2	Boden	el suelo • la tierra	grindys	DE
+a2:272	A2	Boden	el suelo • la tierra	grindys • žemė	DE
 a2:546	A2	Fußboden	el suelo	grindys	DE
 a2:1224	A2	Schlaf	el sueño	miegas • sapnas	LAB
 a2:875	A2	Leid	el sufrimiento • la pena	kančia • sielvartas	DE
@@ -3641,7 +3641,7 @@ b1:995	B1	gebildet	culto	išsilavinęs	DE
 b1:996	B1	Gebirge	la cordillera	kalnų grandinė	DE
 b1:997	B1	gebogen	arqueado	išlenktas	DE
 b1:1000	B1	Gebrauchsanweisung	el manual de instrucciones	naudojimo instrukcija	DE
-b1:1002	B1	gebunden	atado • encuadernado	susijęs	DE
+b1:1002	B1	gebunden	atado • encuadernado	surištas • įrištas	DE
 b1:1003	B1	Geburt	el nacimiento	gimimas	DE
 b1:1007	B1	Gedränge	la aglomeración	spūstis	DE
 b1:1008	B1	gedruckt	impreso	atspausdintas	DE
@@ -4158,7 +4158,7 @@ b1:3048	B1	verbrauchen	consumir	suvartoti	DE
 b1:3047	B1	Verbrauch	el consumo	suvartojimas	DE
 b1:450	B1	Buchhalter	el/la contable	buhalteris	DE
 b1:3721	B1	verschmutzen	contaminar	teršti	DE
-b2:1935	B2	verseuchen	contaminar • infectar	užteršti	DE
+b2:1935	B2	verseuchen	contaminar • infectar	užteršti • užkrėsti	DE
 b1:754	B1	enthalten	contener	turėti savo sudėtyje	DE
 b2:2746	B2	beinhalten	incluir	apimti	DE
 b1:1028	B1	Gehalt	el contenido	turinys	DE
@@ -4351,10 +4351,10 @@ b1:3393	B1	Ausdruck	la expresión	posakis	DE
 b1:860	B1	Fakultät	la facultad	fakultetas	DE
 b2:151	B2	Befugnis	la facultad • la autorización	teisės • įgaliojimas	DE
 b1:1881	B1	misslingen	salir mal	nepavykti	DE
-b2:1932	B2	versagen	negar • fallar	neigti • sutrikti	LAB
+b2:1932	B2	versagen	negar • fallar	nesuteikti • sutrikti	LAB
 b2:2638	B2	verfehlen	fallar	nepataikyti	DE
 b1:2355	B1	Ruhm	la fama	šlovė	DE
-b1:370	B1	Berühmtheit	la fama • la celebridad	šlovė	DE
+b1:370	B1	Berühmtheit	la fama • la celebridad	šlovė • įžymybė	DE
 b1:1768	B1	Leuchtturm	el faro	švyturys	DE
 b1:2421	B1	Scheinwerfer	el reflector • el faro	prožektorius • žibintas	LAB
 b1:1014	B1	Gefallen	el favor	paslauga	DE
@@ -4445,7 +4445,7 @@ b1:2709	B1	Spur	la huella	pėdsakas • atspaudas	LAB
 b1:910	B1	fliehen	huir	bėgti	DE
 b1:938	B1	fortlaufen	salir corriendo	nubėgti	DE
 b2:2780	B2	davonlaufen	salir huyendo	pabėgti	DE
-b1:2626	B1	sinken	hundirse • bajar	skęsti	DE
+b1:2626	B1	sinken	hundirse • bajar	skęsti • kristi	DE
 b2:1937	B2	versinken	hundirse	nuskęsti	DE
 b1:1085	B1	geschickt	hábil	vikrus	DE
 b1:1668	B1	kunstfertig	diestro	įgudęs	DE
@@ -4702,7 +4702,7 @@ b1:2085	B1	Pfand	la prenda	užstatas	DE
 b1:2086	B1	Pfarrer	el párroco	klebonas	LAB
 b1:2087	B1	Pfau	el pavo real	povas	DE
 b1:2088	B1	Pfefferminze	la menta piperita	pipirmėtė	DE
-b1:2089	B1	Pfeife	el silbato • la pipa	švilpukas	DE
+b1:2089	B1	Pfeife	el silbato • la pipa	švilpukas • pypkė	DE
 b1:2090	B1	pfeifen	silbar	švilpti	DE
 b1:2091	B1	Pfeiler	el pilar	kolona	DE
 b1:2092	B1	Pfiff	el silbido	švilpimas	DE
@@ -4800,7 +4800,7 @@ b1:2244	B1	rechtzeitig	a tiempo	laiku	DE
 b1:2245	B1	Reck	la barra fija	skersinis	DE
 b1:2247	B1	Redaktion	el equipo de redacción	redakcija	DE
 b1:2249	B1	Redner	el orador	kalbėtojas	DE
-b1:2251	B1	regeln	organizar • regular	sutvarkyti	DE
+b1:2251	B1	regeln	organizar • regular	sutvarkyti • reguliuoti	DE
 b1:2253	B1	Regenschauer	el chubasco	liūtis	DE
 b1:2256	B1	Regierung	el gobierno	vyriausybė	DE
 b1:2257	B1	Region	la región	regionas	DE
@@ -5419,7 +5419,7 @@ b1:2589	B1	Sekt	el vino espumoso	putojantis vynas	DE
 b1:2592	B1	selbstbewusst	seguro de sí mismo	pasitikintis savimi	DE
 b1:2595	B1	Semester	el semestre	semestras	DE
 b1:2597	B1	Sender	el transmisor	siųstuvas	DE
-b1:2598	B1	Sendung	el envío • el programa	siunta	DE
+b1:2598	B1	Sendung	el envío • el programa	siunta • laida	DE
 b1:2599	B1	Senior	el/la sénior	senjoras	DE
 b1:2601	B1	sich senken	descender	kristi	DE
 b1:2602	B1	senkrecht	vertical	vertikalus	DE
@@ -5670,7 +5670,7 @@ b1:3031	B1	unwohl	indispuesto	nesveikas	DE
 b1:3032	B1	uralt	antiquísimo	senovinis	DE
 b1:3033	B1	Ursache	la causa	priežastis	DE
 b1:3041	B1	verärgern	enfadar	supykdyti	DE
-b1:3042	B1	Verband	el vendaje • la asociación	tvarstis	DE
+b1:3042	B1	Verband	el vendaje • la asociación	tvarstis • asociacija	DE
 b1:3046	B1	Verbot	la prohibición	draudimas	DE
 b1:3049	B1	Verbrechen	el delito	nusikaltimas	DE
 b1:3050	B1	verbreiten	difundir	platinti	DE
@@ -5760,7 +5760,7 @@ b1:3229	B1	Weltkrieg	la guerra mundial	pasaulinis karas	DE
 b1:3230	B1	Weltmeister	el campeón mundial	pasaulio čempionas	DE
 b1:3231	B1	Weltraum	el espacio exterior	kosmosas	DE
 b1:3232	B1	Weltteil	el continente	žemynas • pasaulio dalis	LAB
-b1:3234	B1	sich wenden	girarse • dirigirse a	pasisukti	DE
+b1:3234	B1	sich wenden	girarse • dirigirse a	pasisukti • kreiptis	DE
 b1:3240	B1	wertlos	sin valor	nevertingas	DE
 b1:3242	B1	wesentlich	esencial	esminis	DE
 b1:3244	B1	westlich	occidental	vakarų • vakarinis	DE
@@ -5844,7 +5844,7 @@ b2:1780	B2	überwältigen	doblegar	palaužti • nugalėti	LAB
 b2:231	B2	bewältigen	afrontar	susidurti su • susitvarkyti su	LAB
 b2:241	B2	bezwingen	vencer • dominar	įveikti • nugalėti • suvaldyti	DE
 b1:2005	B1	Oberfläche	la superficie	paviršius	DE
-b1:904	B1	Fläche	la superficie • el área	paviršius	DE
+b1:904	B1	Fläche	la superficie • el área	paviršius • plotas	DE
 b1:125	B1	Annahme	la suposición	prielaida	DE
 b2:1907	B2	Vermutung	la conjetura • la hipótesis	spėjimas • prielaida • hipotezė	DE
 b1:3363	B1	Abo	la suscripción	prenumerata	DE
@@ -6977,7 +6977,7 @@ b2:740	B2	Export	la exportación	eksportas • išvežimas	DE
 b2:741	B2	exportieren	exportar	eksportuoti • išvežti	DE
 b2:742	B2	exquisit	exquisito	rafinuotas • subtilus	DE
 b2:743	B2	Extremismus	el extremismo	ekstremizmas	DE
-b2:744	B2	Fabel	la fábula • la leyenda	pasakėčia	DE
+b2:744	B2	Fabel	la fábula • la leyenda	pasakėčia • legenda	DE
 b2:745	B2	Fabrikat	el producto manufacturado	pramoninis gaminys	LAB
 b2:748	B2	Fackel	la antorcha	deglas	DE
 b2:749	B2	fahl	pálido • apagado	blankus • blyškus	DE
@@ -7557,7 +7557,7 @@ b2:1563	B2	Schattierung	el matiz	atspalvis • nuansas	DE
 b2:1564	B2	schaudern	horrorizarse • estremecerse	šiurpti • drebėti	DE
 b2:1566	B2	Schaustück	la pieza de exposición	eksponatas	DE
 b2:1568	B2	Scheidewand	el tabique	pertvara • tarpinė sienelė	DE
-b2:1569	B2	Scheitel	la coronilla • la raya del pelo	viršugalvis • plaukų skyrimo linija	DE
+b2:1569	B2	Scheitel	la coronilla • la raya del pelo	viršugalvis • sklastymas	DE
 b2:1571	B2	schelmisch	pícaro	šelmiškas	DE
 b2:1573	B2	sich scheren	preocuparse por	nerimauti dėl • rūpintis	LAB
 b2:1574	B2	Schiebedach	el techo corredero	stumdomas stoglangis	LAB
@@ -7726,7 +7726,7 @@ b2:1807	B2	unaufhörlich	incesante	nenutrūkstantis • nuolatinis	DE
 b2:1809	B2	unbebaut	sin cultivar • sin edificar	nedirbamas • neužstatytas	DE
 b2:1812	B2	unbegründet	infundado	nepagrįstas • nepamatuotas	DE
 b2:1815	B2	unbemerkbar	imperceptible	nepastebimas	DE
-b2:1816	B2	unberechenbar	incalculable • imprevisible	nenuspėjamas	DE
+b2:1816	B2	unberechenbar	incalculable • imprevisible	neapskaičiuojamas • nenuspėjamas	DE
 b2:1817	B2	unbeschränkt	ilimitado	neribotas	DE
 b2:1818	B2	unbestechlich	incorruptible	nepaperkamas	DE
 b2:1820	B2	undenkbar	inimaginable	neįsivaizduojamas	DE
@@ -7747,7 +7747,7 @@ b2:1840	B2	unterjochen	subyugar	pavergti • pajungti	DE
 b2:1842	B2	unterlassen	dejar de hacer • omitir	liautis daryti • praleisti	LAB
 b2:1843	B2	unterordnen	subordinar	subordinuoti • pajungti	DE
 b2:1844	B2	unterschlagen	apropiarse indebidamente	pasisavinti	DE
-b2:1845	B2	Unterstellung	la insinuación • la calumnia	šmeižtas	DE
+b2:1845	B2	Unterstellung	la insinuación • la calumnia	insinuacija • šmeižtas	DE
 b2:1846	B2	Untertan	el súbdito	pavaldinys	DE
 b2:1847	B2	untertauchen	bucear • sumergir	nardyti • panardinti	LAB
 b2:1849	B2	unterwerfen	someter	pajungti • paklusdinti	DE
@@ -7781,8 +7781,8 @@ b2:1895	B2	verheeren	devastar	nuniokoti • nusiaubti	DE
 b2:1897	B2	Verhör	el interrogatorio	apklausa • tardymas	DE
 b2:1899	B2	sich verhören	oír mal	neteisingai išgirsti	LAB
 b2:1902	B2	Verleger	el editor	leidėjas	DE
-b2:1904	B2	Vermächtnis	el legado • el testamento	testamentas	DE
-b2:1906	B2	Vermögen	el patrimonio • la capacidad	turtas • nuosavybė	DE
+b2:1904	B2	Vermächtnis	el legado • el testamento	palikimas • testamentas	DE
+b2:1906	B2	Vermögen	el patrimonio • la capacidad	turtas • gebėjimas	DE
 b2:1908	B2	Vernehmung	el interrogatorio policial	apklausa policijoje	DE
 b2:1909	B2	Verrat	la traición	išdavystė	DE
 b2:1910	B2	Vers	el verso	eilutė • posmas	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	pagrindinis įstatymas • konstitucija
 c1:375	C1	Gütertransport	el transporte de mercancías	prekių pervežimas	DE
 c1:376	C1	Haft	la detención	sulaikymas • areštas	DE
 c1:377	C1	Haftbefehl	la orden de detención	arešto orderis	DE
-c1:378	C1	haften	responder de • avalar	atsakyti	LAB
+c1:378	C1	haften	responder de • avalar	atsakyti • laiduoti	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	saugojimo laikas	DE
 c1:382	C1	Handelsvertretung	la representación comercial	prekybos atstovybė	DE
 c1:383	C1	Hauptversammlung	la junta general	visuotinis susirinkimas	DE

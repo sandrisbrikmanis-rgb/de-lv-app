@@ -155,3 +155,25 @@ nr	fails	vieta	spāņu	lēmums	bija	ir	iemesls	kas atzīmēja
 51086	vardi	b2:1906	el patrimonio • la capacidad	ielikts	майно	майно • здатність	3. lasījums: trūka la capacidad (spēja)	CClaude
 44646	vardi	a2:444	el compartimento • la asignatura	ielikts	відсік	навчальний предмет	Claude: 3. lasījums	CClaude
 49169	vardi	b1:2586	el funicular	ielikts	канатна дорога	фунікулер	Claude: 3. lasījums	CClaude
+43305	vardi	a1:668	a • en	ielikts	до • біля	до • у	noz2: „біля” ir blakus (cerca de), neatbilst ne „a”, ne „en”	CClaude
+44402	vardi	b2:1920	multiplicar • reproducir	ielikts	примножувати • примножити • збільшувати • збільшити	примножувати • примножити • розмножувати • розмножити	noz2: „reproducir” ir pavairot; „збільшувати” ir palielināt	CClaude
+45009	vardi	a2:65	encender • contratar	ielikts	вмикати • увімкнути	вмикати • увімкнути • наймати • найняти	noz2: trūkst „contratar” (pieņemt darbā)	CClaude
+45080	vardi	b2:1796	parafrasear • reescribir	ielikts	описувати • описати	перефразовувати • перефразувати • переписувати • переписати	noz2: trūkst „reescribir” (pārrakstīt); „parafrasear” ir pārfrāzēt, ne „описувати”	CClaude
+45996	vardi	b1:2365	prepararse • armarse	ielikts	готуватися • підготуватися	готуватися • підготуватися • озброюватися • озброїтися	noz2: trūkst „armarse” (bruņoties)	CClaude
+46199	vardi	b1:213	expedir • exponer	ielikts	видавати • видати	видавати • видати • виставляти • виставити	noz2: trūkst „exponer” (izstādīt)	CClaude
+46620	vardi	b2:435	la mugre • el barro	ielikts	бруд • глина	бруд • багно	noz2: „глина” ir māls; „el barro” te ir dubļi (kursā atsevišķi „багно”)	CClaude
+46811	vardi	b2:2093	repartir • asignar	ielikts	виділяти • виділити • надавати • надати	розподіляти • розподілити • надавати • надати	noz2: „repartir” ir sadalīt; „виділяти” un „надавати” abi ir „asignar”	CClaude
+47463	vardi	b2:1935	contaminar • infectar	ielikts	забруднювати • забруднити	забруднювати • забруднити • заражати • заразити	noz2: trūkst „infectar” (inficēt)	CClaude
+47532	vardi	c1:500	despedir • aprobar	ielikts	прощатися • попрощатися • ухвалити (закон)	проводжати • провести • ухвалити (закон)	noz2: „прощатися” ir „despedirse”; „despedir” ir pavadīt	CClaude
+48834	vardi	b1:2784	el tramo • la distancia	ielikts	відрізок • ділянка	відрізок • відстань	noz2: trūkst „la distancia” (attālums); abi vārdi nozīmē „el tramo”	CClaude
+50127	vardi	b2:485	revisar • mirar a través	ielikts	переглядати • переглянути • перевіряти • перевірити	переглядати • переглянути • перевіряти • перевірити • дивитися крізь	noz2: trūkst „mirar a través” (skatīties cauri)	CClaude
+50536	vardi	b2:1119	entusiasmar • conmover	ielikts	захоплювати • захопити	захоплювати • захопити • зворушувати • зворушити	noz2: trūkst „conmover” (aizkustināt)	CClaude
+51774	vardi	c1:255	duradero • resistente	ielikts	тривалий • довговічний	тривалий • міцний	noz2: trūkst „resistente” (izturīgs); „довговічний” ir ilgmūžīgs, tuvs „duradero”	CClaude
+45994	vardi	b2:589	aprender • ensayar	ielikts	розучувати • розучити	розучувати • розучити • репетирувати	noz3: trūkst „ensayar” (iestudēt); kartītē ensayar = репетирувати	CClaude
+47591	vardi	b2:1122	engañar • traicionar	ielikts	обманювати • обманути • ошукувати • ошукати	обманювати • обманути • зраджувати • зрадити	noz3: ошукувати ir tas pats, kas обманювати; „traicionar” (pievilt, nodot) ir зраджувати	CClaude
+48389	vardi	b1:711	meter • insertar	ielikts	засовувати • засунути	засовувати • засунути • вставляти • вставити	noz3: „insertar” (iespraust) ir вставляти, kā rindā 44286; засовувати ir „iebāzt”	CClaude
+49839	vardi	b2:114	desgastar • darse de baja	ielikts	витоптувати • витоптати • виходити з організації • вийти з організації	зношувати • зносити • виходити з організації • вийти з організації	noz3: витоптувати ir „izmīdīt (zāli)”; desgastar (nonēsāt apavus) = зношувати	CClaude
+50101	vardi	b2:443	irrumpir • exigir	ielikts	пробиватися • пробитися • вимагати	вдиратися • вдертися • вимагати	noz3: пробиватися ir „izlauzties cauri”; irrumpir = вдиратися, kā rindā 49469	CClaude
+50361	vardi	b2:853	el/la dirigente • el/la activista	ielikts	функціонер • активіст	керівник • активіст	noz3: функціонер ir (partijas) funkcionārs; trūkst „vadītājs” (dirigente) – керівник	CClaude
+50835	vardi	b2:1531	atrasado • moroso	ielikts	відсталий • прострочений (про платіж)	відсталий • який прострочив платіж	noz3: прострочений (про платіж) saka par maksājumu; moroso ir cilvēks, kas nokavējis maksājumu	CClaude
+51196	vardi	b2:2098	la ayuda económica • la atención	ielikts	грошова допомога • увага	грошова допомога • турбота	noz3: увага ir „uzmanība”; „gādība” ir турбота	CClaude

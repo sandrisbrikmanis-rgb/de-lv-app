@@ -1004,7 +1004,7 @@ a2:414	A2	entlang	a lo largo de	вдоль	DE
 a2:365	A2	durch	a través de	через • сквозь	DE
 a2:1418	A2	Tanne	el abeto	ель • пихта	DE
 a2:1419	A2	Tannenbaum	el abeto • el árbol de Navidad	пихта • рождественская ёлка	DE
-a2:116	A2	aufgehen	abrirse • salir	открываться • открыться	DE
+a2:116	A2	aufgehen	abrirse • salir	открываться • открыться • всходить • взойти (о солнце)	DE
 b2:624	B2	sich entfalten	desplegarse • desarrollarse	раскрываться • раскрыться • развиваться • развиться	DE
 a2:1399	A2	streicheln	acariciar	гладить • погладить • ласкать	DE
 b2:1246	B2	liebkosen	acariciar • mimar	ласкать • приласкать	DE
@@ -1160,7 +1160,7 @@ b2:2107	B2	wechseln	cambiar • sustituir	обменивать • обменя�
 a2:1302	A2	sich umziehen	cambiarse de ropa	переодеваться • переодеться	DE
 a2:36	A2	Änderung	la modificación	изменение	DE
 b1:3039	B1	Veränderung	el cambio	перемена • изменение	DE
-a2:63	A2	anstecken	prender • contagiar	прикалывать • приколоть	DE
+a2:63	A2	anstecken	prender • contagiar	прикалывать • приколоть • зажигать • зажечь • заражать • заразить	DE
 a2:64	A2	ansteckend	contagioso • infeccioso	заразный • инфекционный	DE
 a2:67	A2	anstrengend	agotador • estresante	утомительный • напряжённый	DE
 a2:68	A2	Antibiotikum	el antibiótico	антибиотик	DE
@@ -1575,7 +1575,7 @@ a2:844	A2	Kreditkarte	la tarjeta de crédito	кредитная карта	DE
 a2:845	A2	Kreis	el círculo	круг	DE
 a2:846	A2	Kreuz	la cruz	крест	DE
 a2:847	A2	Krieg	la guerra	война	DE
-a2:848	A2	Kugel	la bola • la esfera	пуля • шар	DE
+a2:848	A2	Kugel	la bola • la esfera	шар • сфера	DE
 a2:849	A2	Kugelschreiber	el bolígrafo	шариковая ручка	DE
 a2:851	A2	kühlen	enfriar	охлаждать • охладить	DE
 a2:852	A2	Kunst	el arte	искусство	DE
@@ -1704,7 +1704,7 @@ b1:373	B1	Berührung	el roce	лёгкое прикосновение • тре�
 a2:433	A2	erzählen	contar	рассказывать • рассказать • считать	LAB
 a2:1062	A2	Passwort	la contraseña	пароль	DE
 b2:1426	B2	Parole	la contraseña • la consigna	пароль • лозунг	DE
-a2:65	A2	anstellen	encender • contratar	включать • включить	DE
+a2:65	A2	anstellen	encender • contratar	включать • включить • нанимать • нанять	DE
 b2:2342	B2	engagieren	contratar	нанимать • нанять	DE
 a2:587	A2	Gespräch	la conversación	разговор • беседа	DE
 b1:3705	B1	Unterhaltung	la charla	разговор	DE
@@ -1775,7 +1775,7 @@ a2:659	A2	herunterladen	descargar	скачивать • скачать • ра
 a2:145	A2	auftauen	descongelar	размораживать • разморозить	DE
 a2:235	A2	beschreiben	describir	описывать • описать	DE
 b1:2432	B1	schildern	relatar	рассказывать • описывать	LAB
-b2:1796	B2	umschreiben	parafrasear • reescribir	описывать • описать	DE
+b2:1796	B2	umschreiben	parafrasear • reescribir	перефразировать • переписывать • переписать	DE
 a2:1664	A2	Ermäßigung	el descuento	скидка	DE
 b1:3608	B1	Rabatt	la rebaja	скидка	DE
 a2:1181	A2	rutschen	resbalar	скользить • поскользнуться	LAB
@@ -1841,7 +1841,7 @@ a2:1340	A2	spannend	apasionante	захватывающий • волнующи�
 a2:1642	A2	aufregend	emocionante	волнующий	DE
 a2:1218	A2	schieben	empujar	толкать • толкнуть	DE
 b2:2536	B2	schubsen	dar un empujón	толкать • толкнуть	DE
-b2:434	B2	drängen	presionar • apremiar	толкать • толкнуть • торопить • поторопить	DE
+b2:434	B2	drängen	presionar • apremiar	давить • надавить • торопить • поторопить	DE
 a2:378	A2	eigentlich	en realidad	на самом деле	DE
 b1:2851	B1	tatsächlich	de hecho	на самом деле • в действительности	DE
 a2:709	A2	insgesamt	en total	всего • в общей сложности	DE
@@ -1935,7 +1935,7 @@ a2:1229	A2	schließlich	finalmente	наконец	DE
 a2:409	A2	endlich	por fin	наконец	DE
 a2:1503	A2	unterschreiben	firmar	подписывать • подписать	DE
 a2:481	A2	fest	duro	твёрдый • жёсткий • трудный	LAB
-b1:2780	B1	stramm	apretado • fuerte	тугой • крепкий • строгий	DE
+b1:2780	B1	stramm	apretado • fuerte	тугой • крепкий	DE
 a2:1573	A2	Weise	la manera	способ	DE
 a2:510	A2	Form	la forma	форма • вид	DE
 a2:156	A2	ausbilden	formar	обучать • обучить • формировать	LAB
@@ -2691,7 +2691,7 @@ a2:1481	A2	üben	practicar	упражняться	DE
 b1:2909	B1	treiben	empujar • practicar	толкать • заниматься (спортом)	LAB
 b2:589	B2	einüben	aprender • ensayar	разучивать • разучить • репетировать • отрепетировать	DE
 a2:1534	A2	vorbereiten	preparar	готовить • подготовить	DE
-b1:2365	B1	rüsten	prepararse • armarse	готовиться • подготовиться	DE
+b1:2365	B1	rüsten	prepararse • armarse	готовиться • подготовиться • вооружаться • вооружиться	DE
 a2:1542	A2	vorstellen	presentar	представлять • представить • знакомить • познакомить	DE
 b1:3169	B1	vorweisen	exhibir	предъявлять • предъявить • выставлять	LAB
 a2:315	A2	dabei	presente	присутствующий	LAB
@@ -2894,7 +2894,7 @@ b1:208	B1	äußerst	extremadamente	чрезвычайно	DE
 b1:209	B1	Aussicht	la vista • la perspectiva	вид • перспектива	LAB
 b1:210	B1	Aussichtsturm	la torre de observación	смотровая башня	DE
 b1:211	B1	Aussprache	la pronunciación	произношение	DE
-b1:213	B1	ausstellen	expedir • exponer	выдавать • выдать	DE
+b1:213	B1	ausstellen	expedir • exponer	выдавать • выдать • выставлять • выставить	DE
 b1:215	B1	sich ausstrecken	estirarse	вытягиваться • вытянуться	DE
 b1:217	B1	austrocknen	secarse	высыхать • высохнуть	DE
 b1:218	B1	ausüben	ejercer	осуществлять • осуществить	DE
@@ -3315,7 +3315,7 @@ b1:3152	B1	vorkommen	ocurrir	случаться • случиться	DE
 b1:3340	B1	sich ereignen	acontecer	происходить • произойти • случаться • случиться	DE
 b2:2857	B2	widerfahren	sucederle	случаться • случиться	DE
 a2:1240	A2	Schmutz	la suciedad	грязь	DE
-b2:435	B2	Dreck	la mugre • el barro	грязь • глина	LAB
+b2:435	B2	Dreck	la mugre • el barro	грязь	LAB
 a2:272	A2	Boden	el suelo • la tierra	пол • земля	DE
 a2:546	A2	Fußboden	el suelo	пол	DE
 a2:1224	A2	Schlaf	el sueño	сон	DE
@@ -3515,7 +3515,7 @@ b2:977	B2	gewieft	curtido • hábil	закалённый • ловкий	DE
 b1:2951	B1	übernehmen	asumir	принимать • принять • брать на себя • взять на себя	DE
 b2:2445	B2	antreten	asumir el cargo	вступать в должность • вступить в должность	LAB
 b1:25	B1	Angelegenheit	el asunto	дело	DE
-b2:76	B2	Affäre	el escándalo • la aventura	афера • любовная связь	DE
+b2:76	B2	Affäre	el escándalo • la aventura	скандал • любовная связь	DE
 b1:1558	B1	knüpfen	anudar	завязывать • завязать (узлом)	LAB
 b1:2503	B1	schnüren	atar	завязывать • завязать • шнуровать • зашнуровать	DE
 b2:2381	B2	fesseln	amarrar	связывать • связать	DE
@@ -4158,7 +4158,7 @@ b1:3048	B1	verbrauchen	consumir	потреблять • потребить • 
 b1:3047	B1	Verbrauch	el consumo	потребление • расход	DE
 b1:450	B1	Buchhalter	el/la contable	бухгалтер	DE
 b1:3721	B1	verschmutzen	contaminar	загрязнять • загрязнить	DE
-b2:1935	B2	verseuchen	contaminar • infectar	загрязнять • загрязнить	DE
+b2:1935	B2	verseuchen	contaminar • infectar	загрязнять • загрязнить • заражать • заразить	DE
 b1:754	B1	enthalten	contener	содержать	DE
 b2:2746	B2	beinhalten	incluir	включать • содержать	LAB
 b1:1028	B1	Gehalt	el contenido	содержание	DE
@@ -4227,11 +4227,11 @@ b1:1935	B1	mutlos	desanimado	малодушный	DE
 b1:1946	B1	nachlässig	descuidado	небрежный	DE
 b2:1247	B2	liederlich	negligente	небрежный • неряшливый	DE
 b1:756	B1	entlassen	despedir	увольнять • уволить • отпускать • отпустить	DE
-c1:500	C1	verabschieden	despedir • aprobar	прощаться • попрощаться • принять (закон)	LAB
+c1:500	C1	verabschieden	despedir • aprobar	провожать • проводить • принять (закон)	LAB
 b1:3392	B1	aufwachen	despertarse	просыпаться • проснуться	DE
 b1:2654	B1	sorglos	despreocupado	беззаботный	DE
 b1:3767	B1	zerstören	destruir	разрушать • разрушить	DE
-b2:1927	B2	vernichten	destruir • devastar	уничтожать • уничтожить • разрушать • разрушить	DE
+b2:1927	B2	vernichten	destruir • devastar	уничтожать • уничтожить • опустошать • опустошить	DE
 b1:3028	B1	unverschämt	desvergonzado	бессовестный • наглый	DE
 b1:943	B1	frech	insolente	наглый • дерзкий	DE
 b1:2978	B1	Umleitung	el desvío	объезд	DE
@@ -4286,7 +4286,7 @@ b1:3314	B1	Energie	la energía	энергия	DE
 b2:1725	B2	Tatkraft	el empuje	энергия • рвение	DE
 b1:2864	B1	täuschen	inducir a error	обманывать • обмануть	DE
 b1:412	B1	betrügen	estafar	обманывать • обмануть	DE
-b2:1122	B2	hintergehen	engañar • traicionar	обманывать • обмануть	DE
+b2:1122	B2	hintergehen	engañar • traicionar	обманывать • обмануть • предавать • предать	DE
 b2:2259	B2	reinlegen	engañar con un ardid	обманывать • обмануть	DE
 b1:1102	B1	gewaltig	enorme	огромный	DE
 b1:2997	B1	ungeheuer	descomunal	огромный	DE
@@ -4305,7 +4305,7 @@ b2:1611	B2	schwärmen	entusiasmarse • soñar	увлекаться • увле
 b1:343	B1	beneiden	envidiar	завидовать • позавидовать	DE
 b1:1397	B1	sich irren	equivocarse	ошибаться • ошибиться	DE
 b1:755	B1	entkommen	escapar	убегать • убежать • спасаться • спастись	DE
-b1:1545	B1	knapp	escaso • justo	скудный • недостаточный	DE
+b1:1545	B1	knapp	escaso • justo	скудный • едва достаточный	DE
 b2:1664	B2	spärlich	escaso • ralo	скудный • редкий	DE
 b1:523	B1	Bühne	el escenario	сцена	DE
 b1:2674	B1	speien	escupir	плевать	DE
@@ -4445,7 +4445,7 @@ b1:2709	B1	Spur	la huella	след • отпечаток	LAB
 b1:910	B1	fliehen	huir	убегать • убежать • спасаться бегством • спастись бегством	DE
 b1:938	B1	fortlaufen	salir corriendo	убегать • убежать	DE
 b2:2780	B2	davonlaufen	salir huyendo	убегать • убежать	DE
-b1:2626	B1	sinken	hundirse • bajar	тонуть • утонуть • погружаться • погрузиться	DE
+b1:2626	B1	sinken	hundirse • bajar	тонуть • утонуть • погружаться • погрузиться • снижаться • снизиться	DE
 b2:1937	B2	versinken	hundirse	тонуть • утонуть • погружаться • погрузиться	DE
 b1:1085	B1	geschickt	hábil	ловкий • умелый	DE
 b1:1668	B1	kunstfertig	diestro	умелый • искусный	DE
@@ -5529,7 +5529,7 @@ b1:2774	B1	Stoßzahn	el colmillo	бивень	DE
 b1:2775	B1	stottern	tartamudear	заикаться	DE
 b1:2777	B1	Strahl	el haz	луч	DE
 b1:2782	B1	Straßenverkehrsordnung	el reglamento de circulación	правила дорожного движения	DE
-b1:2784	B1	Strecke	el tramo • la distancia	отрезок пути • участок	DE
+b1:2784	B1	Strecke	el tramo • la distancia	отрезок пути • расстояние	DE
 b1:2786	B1	Streich	la broma	шутка • проделка • шалость	DE
 b1:2790	B1	Streik	la huelga	забастовка	DE
 b1:2791	B1	streiken	hacer huelga	бастовать	DE
@@ -5760,7 +5760,7 @@ b1:3229	B1	Weltkrieg	la guerra mundial	мировая война	DE
 b1:3230	B1	Weltmeister	el campeón mundial	чемпион мира	DE
 b1:3231	B1	Weltraum	el espacio exterior	космос	DE
 b1:3232	B1	Weltteil	el continente	часть света	DE
-b1:3234	B1	sich wenden	girarse • dirigirse a	поворачиваться • повернуться	DE
+b1:3234	B1	sich wenden	girarse • dirigirse a	поворачиваться • повернуться • обращаться • обратиться (к)	DE
 b1:3240	B1	wertlos	sin valor	не имеющий ценности	DE
 b1:3242	B1	wesentlich	esencial	существенный	DE
 b1:3244	B1	westlich	occidental	западный	DE
@@ -6507,7 +6507,7 @@ b2:55	B2	Abrüstung	el desarme	разоружение	DE
 b2:56	B2	Absatzmarkt	el mercado de destino	рынок сбыта	DE
 b2:58	B2	abschieben	empujar • deportar	отодвигать • отодвинуть • высылать • выслать	DE
 b2:60	B2	abschleppen	retirar con grúa	буксировать • отбуксировать	DE
-b2:61	B2	abschrecken	disuadir • enfriar bruscamente	отпугивать • отпугнуть • резко охлаждать • резко охладить	DE
+b2:61	B2	abschrecken	disuadir • enfriar bruscamente	отговаривать • отговорить • резко охлаждать • резко охладить	DE
 b2:62	B2	Abschrift	la transcripción • la copia	копия	DE
 b2:63	B2	absondern	segregar • aislar	выделять • выделить • отделять • отделить	DE
 b2:66	B2	abstimmen	votar • coordinar	голосовать • проголосовать • согласовывать • согласовать	DE
@@ -6610,7 +6610,7 @@ b2:251	B2	Binnenhandel	el comercio interior	внутренняя торговл�
 b2:252	B2	Bienenwachs	la cera de abeja	пчелиный воск	DE
 b2:253	B2	Bienenstock	la colmena	улей	DE
 b2:254	B2	Bienenzucht	la apicultura	пчеловодство	DE
-b2:255	B2	Prüfer	el examinador • el auditor	аудитор • ревизор	DE
+b2:255	B2	Prüfer	el examinador • el auditor	экзаменатор • аудитор	DE
 b2:256	B2	Bildbericht	el reportaje fotográfico	фоторепортаж	DE
 b2:257	B2	bildend	educativo	образовательный • познавательный	LAB
 b2:258	B2	blähen	hinchar	надувать • надуть • раздувать • раздуть	DE
@@ -6797,7 +6797,7 @@ b2:438	B2	Drehbleistift	el portaminas	механический карандаш	
 b2:440	B2	Dreisprung	el triple salto	тройной прыжок	DE
 b2:441	B2	dreschen	trillar	молотить	DE
 b2:442	B2	Dressman	el modelo masculino	манекенщик	DE
-b2:443	B2	dringen	irrumpir • exigir	пробиваться • пробиться • требовать • потребовать	DE
+b2:443	B2	dringen	irrumpir • exigir	врываться • ворваться • требовать • потребовать	DE
 b2:444	B2	Drogensucht	la adicción a las drogas	наркомания	DE
 b2:445	B2	Drohung	la amenaza	угроза	DE
 b2:446	B2	Drops	el caramelo ácido	фруктовая карамель • леденец	DE
@@ -6823,7 +6823,7 @@ b2:478	B2	durchlaufen	atravesar • recorrer	проходить • пройти
 b2:480	B2	Durchmesser	el diámetro	диаметр	DE
 b2:483	B2	durchschauen	calar	видеть насквозь • разгадывать • разгадать	DE
 b2:484	B2	durchschlagen	colar • perforar	процеживать • процедить • пробивать • пробить	DE
-b2:485	B2	durchsehen	revisar • mirar a través	просматривать • просмотреть • проверять • проверить	DE
+b2:485	B2	durchsehen	revisar • mirar a través	просматривать • просмотреть • проверять • проверить • смотреть сквозь	DE
 b2:487	B2	durchstellen	pasar una llamada	соединять по телефону • соединить по телефону	DE
 b2:489	B2	Dürre	la sequía	засуха	DE
 b2:490	B2	dürsten	tener sed • anhelar	жаждать • испытывать жажду	DE
@@ -6886,7 +6886,7 @@ b2:580	B2	einspeichern	almacenar datos	сохранять данные • со�
 b2:585	B2	eintauchen	sumergir • sumergirse	окунать • окунуть • погружать • погрузить	DE
 b2:587	B2	Eintracht	la concordia	согласие • единодушие • гармония	DE
 b2:592	B2	einweichen	poner en remojo	замачивать • замочить	DE
-b2:593	B2	einweihen	inaugurar • poner al corriente	торжественно открывать • торжественно открыть • посвящать в тайну • посвятить в тайну	DE
+b2:593	B2	einweihen	inaugurar • poner al corriente	торжественно открывать • торжественно открыть • вводить в курс дела • ввести в курс дела	DE
 b2:595	B2	einwilligen	dar su consentimiento	соглашаться • согласиться	DE
 b2:596	B2	Eisblume	la flor de hielo	ледяной узор	DE
 b2:597	B2	Eisbrecher	el rompehielos	ледокол	DE
@@ -7091,7 +7091,7 @@ b2:902	B2	gelaunt	de humor	в (хорошем, плохом) настроени�
 b2:906	B2	Geldumlauf	la circulación monetaria	денежное обращение	DE
 b2:909	B2	Geliebte	el/la amante • el amado	любимый • возлюбленный • любовник	DE
 b2:910	B2	Gelöbnis	la promesa solemne	торжественное обещание	DE
-b2:911	B2	Geltung	la importancia • la validez	значение • значимость	DE
+b2:911	B2	Geltung	la importancia • la validez	значение • действительность (документа)	DE
 b2:915	B2	gemessen	mesurado	сдержанный • обдуманный	DE
 b2:916	B2	Gemetzel	la matanza	кровавая бойня • массовое убийство	DE
 b2:921	B2	Genforscher	el/la genetista	исследователь генов • генетик	DE
@@ -8489,7 +8489,7 @@ c1:273	C1	Diskettenlaufwerk	la disquetera	дисковод для дискет	D
 c1:274	C1	disqualifizieren	descalificar	дисквалифицировать	DE
 c1:275	C1	Durchfuhrverbot	la prohibición de tránsito	запрет сквозного проезда	DE
 c1:276	C1	Durchgangsverkehr	el tráfico de paso	транзитное движение	DE
-c1:279	C1	eingeschrieben	certificado • inscrito	записанный • зарегистрированный	DE
+c1:279	C1	eingeschrieben	certificado • inscrito	заказной (о письме) • зарегистрированный	DE
 c1:281	C1	Einkommensteuer	el impuesto sobre la renta	подоходный налог	DE
 c1:283	C1	einreden	hacer creer • tratar de convencer	внушать • внушить • уверять • убеждать	DE
 c1:284	C1	sich einschmeicheln	ganarse el favor	добиваться расположения • заискивать	LAB

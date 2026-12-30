@@ -26,6 +26,10 @@ if len(sys.argv)>2:
         v=r[6].replace(x[2],x[3],1) if r[1]=='vardi' else f'«{x[2][:60]}» → «{x[3][:60]}»'
         print(x[0],x[1]+('' if r[1]=='vardi' else ' '+r[1]),r[4][:32],'|',(r[6] if r[1]=='vardi' else '')[:60],'⇒',v[:90])
     print('nederīgas',bad);sys.exit()
+# iepriekšējā gājienā ieliktie teksti (d2/mainitas-v1.txt): kartītē tagad var būt starpvariants
+V1={};f=O+'mainitas-v1.txt'
+if os.path.exists(f):
+    for m in re.finditer(r'(?m)^(\d+) \| .*\n   BIJA: .*\n   IR:   (.*)$',open(f,encoding='utf8').read()):V1[int(m[1])]=m[2]
 T={};z=[];C=collections.Counter()
 for x in X+P:
     n,a,v,j,ie,av=x;r=R[n];q=L.get(n);t=T.get(n,r[6])
@@ -51,7 +55,7 @@ for fl,D in by.items():
             es,i=R[n][2].rsplit('#',1);i=int(i);hit=0
             for bi,b in enumerate(B):
                 if not b.startswith('@ '+es+' |'):continue
-                Z=b.split('\n');k=[m for m,s in enumerate(Z) if s[:2] in('@ ','X ','E ','C ','T ','I ')][i];s=Z[k];old=R[n][6]
+                Z=b.split('\n');k=[m for m,s in enumerate(Z) if s[:2] in('@ ','X ','E ','C ','T ','I ')][i];s=Z[k];old=next((o for o in(t,R[n][6],V1.get(n)) if o and o in s),R[n][6])
                 if old in s and s.count(old)>=1:
                     a=s.index(old) if R[n][3]!='Ct' else s.index(' = ')+3
                     if s[a:a+len(old)]==old:Z[k]=s[:a]+t+s[a+len(old):];hit+=1;B[bi]='\n'.join(Z)
@@ -70,7 +74,9 @@ if 'mx' in by or KK:
     # tās pašas kartītes Meksikas slānī: vienādie teksti un krāsas
     W=collections.defaultdict(dict)
     for r,t in KK:
-        es=r[2].rsplit('#',1)[0];W[es][strip(r[6])]=strip(t);o_,n_=re.findall('_([^_]+)_',r[6]),re.findall('_([^_]+)_',t)
+      for b_ in(r[6],V1.get(r[0])):
+        if not b_ or b_==t:continue
+        es=r[2].rsplit('#',1)[0];W[es][strip(b_)]=strip(t);o_,n_=re.findall('_([^_]+)_',b_),re.findall('_([^_]+)_',t)
         if len(o_)==len(n_):W[es].update({x:y for x,y in zip(o_,n_) if x!=y})
     def wk(x,w):
         if isinstance(x,dict):return {k:wk(v,w) for k,v in x.items()}
@@ -126,6 +132,6 @@ P_=ES+'tools/vardnica/parbaude/d2/';os.makedirs(P_,exist_ok=True)
 open(P_+l+'.tsv','w').write('nr\tfails\tvieta\tspāņu\tlēmums\tbija\tir\tiemesls\tkas atzīmēja\n'+'\n'.join('\t'.join(map(str,x)) for x in z)+'\n')
 open(O+'mainitas.txt','w').write('\n'.join(f'{n} | {R[n][1]} | {R[n][4]} | {R[n][5]}\n   BIJA: {R[n][6]}\n   IR:   {T[n]}' for n in sorted(T))+'\n')
 if km:
-    r=subprocess.run([sys.executable,'tools/check_nozimes_lang.py',l]+sorted(k for k in km if k.startswith('k-')),cwd=ES,capture_output=True,text=True);print((r.stdout+r.stderr).strip().split('\n')[-1])
+    r=subprocess.run([sys.executable,'tools/check_nozimes_lang.py',l]+sorted(k for k in km ),cwd=ES,capture_output=True,text=True);print((r.stdout+r.stderr).strip().split('\n')[-1])
 if bad:print('nederīgas',bad)
 print(l,dict(C),'rindas',len(T),{k:len(v) for k,v in by.items()})

@@ -203,3 +203,18 @@ nr	fails	vieta	spāņu	lēmums	bija	ir	iemesls	kas atzīmēja
 50468	vardi	b2:1201	el cáncer • el cangrejo	ielikts	Rakovina	Rakovina • Rak	3. lasījums: trūkst „vēzis (dzīvnieks)”	CClaude
 50960	vardi	b2:1904	el legado • el testamento	ielikts	Testament	Odkaz • Testament	3. lasījums: trūkst „novēlējums, mantojums” (el legado)	CClaude
 50961	vardi	b2:1906	el patrimonio • la capacidad	ielikts	Majetek	Majetek • Schopnost	3. lasījums: trūkst „spēja”	CClaude
+43720	vardi	a1:351	el país • la tierra	ielikts	Země • Venkov	Země	noz2: „Venkov” ir lauki (laukiem pretstatā pilsētai), tādas nozīmes nav; „Země” sedz gan valsti, gan zemi	CClaude
+43906	vardi	a1:660	cómo • cuánto	ielikts	Jak • Kolik • Jako	Jak • Kolik	noz2: „Jako” ir salīdzinājuma „kā” (como), neatbilst ne cómo, ne cuánto	CClaude
+45701	vardi	a2:1575	lejano • amplio	ielikts	Daleko • Široký	Daleký • Široký	noz2: lejano ir īpašības vārds; „Daleko” ir apstākļa vārds	CClaude
+47453	vardi	c1:162	la empresa • la iniciativa	ielikts	Podnik • Společnost	Podnik • Iniciativa	noz2: abas daļas ir uzņēmums; la iniciativa trūkst	CClaude
+50212	vardi	b2:819	reproducirse • propagarse	ielikts	Množit se • Šířit	Množit se • Šířit se	noz2: propagarse (izplatīties) ir atgriezenisks; „Šířit” ir izplatīt	CClaude
+50480	vardi	b2:1213	a largo plazo • duradero	ielikts	Dlouhodobý • Trvalejší	Dlouhodobý • Dlouhotrvající	noz2: „Trvalejší” ir pārākā pakāpe (ilgstošāks); duradero = ilgstošs	CClaude
+50918	vardi	b2:1836	el ocaso • el colapso	ielikts	Úpadek • Zhroucení	Západ (slunce) • Úpadek • Zhroucení	noz2: el ocaso pamatnozīme (riets, norietēšana) trūkst	CClaude
+50926	vardi	b2:1845	la insinuación • la calumnia	ielikts	Pomluva • Křivé obvinění	Insinuace • Pomluva	noz2: abas daļas ir apmelojums; la insinuación (insinuācija) trūkst	CClaude
+51071	vardi	b2:2098	la ayuda económica • la atención	ielikts	Finanční pomoc • Pozornost	Finanční pomoc • Péče	noz2: la atención šeit ir gādība = Péče; „Pozornost” ir uzmanība	CClaude
+51481	vardi	c1:7	la resistencia al estrés • la capacidad de carga	ielikts	Odolnost proti namáhání • Odolnost proti zátěži	Odolnost vůči stresu • Odolnost proti zátěži	noz2: abas daļas ir izturība pret slodzi; stresa noturība trūkst	CClaude
+45936	vardi	a2:6	acordado • resuelto	ielikts	Dohodnutý • Ujednaný	Dohodnutý • Vyřízený	noz3: abi vārdi ir „norunāts”; trūkst „resuelto” (nokārtots)	CClaude
+46523	vardi	a2:793	el sintetizador • el teclado	ielikts	Klávesový nástroj • Klávesnice	Syntezátor • Klávesnice	noz3: „Klávesový nástroj” ir jebkurš taustiņinstruments; „el sintetizador” = „Syntezátor”	CClaude
+48669	vardi	b1:2714	el tren urbano • el metro ligero	ielikts	Městská dráha • Rychlodráha	Městská dráha • Lehké metro	noz3: „Rychlodráha” ir ātrgaitas pilsētas dzelzceļš; „el metro ligero” (vieglais metro) = „Lehké metro”	CClaude
+50337	vardi	b2:1015	el benefactor • el mecenas	ielikts	Dobrodinec • Patron	Dobrodinec • Mecenáš	noz3: „Patron” ir „aizbildnis, aizgādnis”; „el mecenas” = „Mecenáš”	CClaude
+50791	vardi	b2:1641	filtrarse • gotear	ielikts	Prosakovat • Vsakovat se	Prosakovat • Kapat	noz3: „Prosakovat” un „Vsakovat se” abi ir „sūkties”; trūkst „gotear” (pilēt)	CClaude

@@ -54,7 +54,7 @@ a1:615	A1	unter	bajo	under • låg	LAB
 a1:105	A1	Boot	la barca	båt	DE
 b1:1447	B1	Kahn	el bote	eka • båt	DE
 a1:601	A1	Toilette	el aseo	toalett	DE
-a1:64	A1	Bad	la bañera • el cuarto de baño	badrum • bad	DE
+a1:64	A1	Bad	la bañera • el cuarto de baño	badkar • badrum	DE
 a1:65	A1	Badezimmer	el cuarto de baño	badrum	DE
 a1:733	A1	Fahrkarte	el billete	biljett	DE
 a2:1440	A2	Ticket	el billete • la entrada	biljett	DE
@@ -1704,7 +1704,7 @@ b1:373	B1	Berührung	el roce	beröring	DE
 a2:433	A2	erzählen	contar	berätta • räkna	LAB
 a2:1062	A2	Passwort	la contraseña	lösenord	DE
 b2:1426	B2	Parole	la contraseña • la consigna	paroll • lösenord	DE
-a2:65	A2	anstellen	encender • contratar	sätta på • slå på	DE
+a2:65	A2	anstellen	encender • contratar	sätta på • anställa	DE
 b2:2342	B2	engagieren	contratar	anställa • anlita	LAB
 a2:587	A2	Gespräch	la conversación	samtal	DE
 b1:3705	B1	Unterhaltung	la charla	samtal • pratstund	LAB
@@ -1775,7 +1775,7 @@ a2:659	A2	herunterladen	descargar	ladda ner • lasta av	LAB
 a2:145	A2	auftauen	descongelar	tina • tina upp	DE
 a2:235	A2	beschreiben	describir	beskriva	DE
 b1:2432	B1	schildern	relatar	skildra • beskriva	DE
-b2:1796	B2	umschreiben	parafrasear • reescribir	omskriva • beskriva	DE
+b2:1796	B2	umschreiben	parafrasear • reescribir	omskriva • skriva om	DE
 a2:1664	A2	Ermäßigung	el descuento	rabatt	DE
 b1:3608	B1	Rabatt	la rebaja	rabatt	DE
 a2:1181	A2	rutschen	resbalar	glida • halka	DE
@@ -1809,7 +1809,7 @@ b1:2792	B1	streiten	reñir	gräla • bråka	DE
 b1:352	B1	bereden	hablar de	diskutera • prata om	DE
 b2:696	B2	erörtern	debatir	debattera • diskutera	LAB
 a2:1219	A2	schießen	disparar	skjuta	DE
-b1:894	B1	feuern	disparar • despedir	skjuta • avfyra	DE
+b1:894	B1	feuern	disparar • despedir	skjuta • avskeda	DE
 a2:14	A2	Abstand	la distancia	avstånd	DE
 b1:886	B1	Ferne	la lejanía	fjärran • avstånd	DE
 a2:457	A2	falten	plegar	vika	DE
@@ -1935,7 +1935,7 @@ a2:1229	A2	schließlich	finalmente	slutligen • till slut	DE
 a2:409	A2	endlich	por fin	äntligen • till slut	DE
 a2:1503	A2	unterschreiben	firmar	skriva under • underteckna	DE
 a2:481	A2	fest	duro	hård • svår	LAB
-b1:2780	B1	stramm	apretado • fuerte	stram • spänd	DE
+b1:2780	B1	stramm	apretado • fuerte	stram • stark	DE
 a2:1573	A2	Weise	la manera	sätt	DE
 a2:510	A2	Form	la forma	form	DE
 a2:156	A2	ausbilden	formar	forma • utbilda	LAB
@@ -2063,7 +2063,7 @@ a2:1071	A2	Pfanne	la sartén	stekpanna	DE
 a2:1073	A2	Pfeffer	la pimienta	peppar	DE
 a2:1074	A2	Pfefferkuchen	la galleta de especias	pepparkaka	DE
 a2:1075	A2	Pfirsich	el melocotón	persika	DE
-a2:1077	A2	Pflaster	la tirita • el adoquinado	plåster • gatsten	DE
+a2:1077	A2	Pflaster	la tirita • el adoquinado	plåster • stenläggning	DE
 a2:1078	A2	Pflaume	la ciruela	plommon	DE
 a2:1079	A2	Pflicht	la obligación	plikt • skyldighet	DE
 a2:1081	A2	Physik	la física	fysik	DE
@@ -2521,7 +2521,7 @@ b1:1071	B1	gerecht	justo	rättvis • precis	LAB
 b1:3468	B1	fair	honrado	ärlig • hederlig	LAB
 a2:882	A2	Leser	el lector	läsare	DE
 b2:1239	B2	Lektor	el lector • el editor	lektor • redaktör	DE
-a2:1575	A2	weit	lejano • amplio	långt • vid	DE
+a2:1575	A2	weit	lejano • amplio	avlägsen • vid	DE
 a2:118	A2	aufheben	levantar • anular	lyfta • upphäva	LAB
 a2:643	A2	heben	levantar	lyfta	DE
 b2:677	B2	erheben	elevar • protestar	höja • protestera	LAB
@@ -4158,7 +4158,7 @@ b1:3048	B1	verbrauchen	consumir	förbruka • konsumera	DE
 b1:3047	B1	Verbrauch	el consumo	förbrukning • konsumtion	DE
 b1:450	B1	Buchhalter	el/la contable	bokförare	DE
 b1:3721	B1	verschmutzen	contaminar	förorena	DE
-b2:1935	B2	verseuchen	contaminar • infectar	förorena • kontaminera	DE
+b2:1935	B2	verseuchen	contaminar • infectar	förorena • smitta	DE
 b1:754	B1	enthalten	contener	innehålla	DE
 b2:2746	B2	beinhalten	incluir	inkludera • innehålla	LAB
 b1:1028	B1	Gehalt	el contenido	halt • innehåll	DE
@@ -4182,7 +4182,7 @@ b1:1543	B1	knacken	crujir	knaka • knastra	DE
 b1:1275	B1	hinübergehen	cruzar	korsa • gå över	LAB
 b2:1125	B2	hinüberfahren	cruzar • transportar	åka över • köra över	DE
 b1:2096	B1	Pflege	el cuidado	vård • skötsel	DE
-b2:855	B2	Fürsorge	el cuidado • la tutela	omsorg • socialvård	DE
+b2:855	B2	Fürsorge	el cuidado • la tutela	omsorg • förmyndarskap	DE
 b1:3423	B1	Betreuer	el cuidador	vårdare	DE
 b1:18	B1	anbauen	cultivar	odla	DE
 b2:146	B2	bebauen	cultivar • edificar	odla • bebygga	DE
@@ -4301,7 +4301,7 @@ b2:1835	B2	untereinander	entre sí	sinsemellan • inbördes	DE
 b1:3414	B1	begeistert	entusiasmado	entusiastisk	DE
 b2:654	B2	entzückt	encantado	förtjust • trevligt att träffas!	LAB
 b1:291	B1	sich begeistern	entusiasmarse	bli entusiastisk • bli hänförd	DE
-b2:1611	B2	schwärmen	entusiasmarse • soñar	svärma • vara förtjust	DE
+b2:1611	B2	schwärmen	entusiasmarse • soñar	svärma • vara förtjust • drömma	DE
 b1:343	B1	beneiden	envidiar	avundas	DE
 b1:1397	B1	sich irren	equivocarse	ta fel • missta sig	DE
 b1:755	B1	entkommen	escapar	undkomma • fly	DE
@@ -4316,7 +4316,7 @@ b1:3647	B1	speziell	especial	speciell	DE
 b1:850	B1	extra	aparte • adicionalmente	separat • dessutom	LAB
 b1:2682	B1	Spezialist	el/la especialista	specialist	DE
 b1:1138	B1	Gräte	la espina	fiskben	DE
-b2:418	B2	Dorn	la espina • el aguijón	tagg • törne	DE
+b2:418	B2	Dorn	la espina • el aguijón	tagg • gadd	DE
 b1:2150	B1	prächtig	espléndido	praktfull • ståtlig	DE
 b1:2151	B1	prachtvoll	suntuoso	praktfull	DE
 b1:214	B1	ausstrecken	estirar	sträcka ut	DE
@@ -4324,7 +4324,7 @@ b1:2664	B1	spannen	tensar	spänna	DE
 b1:2785	B1	strecken	extender	sträcka ut • utvidga • breda ut	LAB
 b2:1501	B2	recken	estirar • estirarse	sträcka • sträcka på sig	DE
 b1:3660	B1	Struktur	la estructura	struktur	DE
-b2:889	B2	Gefüge	la estructura • el ensamblaje	struktur • uppbyggnad	DE
+b2:889	B2	Gefüge	la estructura • el ensamblaje	struktur • sammanfogning	DE
 b1:2806	B1	Studie	el estudio	studie • studio	LAB
 b1:2811	B1	stupid	estúpido	dum	DE
 b2:271	B2	blödsinnig	absurdo • estúpido	dum • idiotisk	DE
@@ -4400,7 +4400,7 @@ b1:2766	B1	stöhnen	gemir	stöna • jämra sig	DE
 b1:3556	B1	Manager	el/la gerente	chef	DE
 c2:36	C2	Geschäftsführer	el director general	verkställande direktör • vd	DE
 b1:1095	B1	Geste	el gesto	gest	DE
-b2:874	B2	Gebärde	el gesto • la expresión	gest • åtbörd	DE
+b2:874	B2	Gebärde	el gesto • la expresión	gest • ansiktsuttryck	DE
 b1:3235	B1	Wendung	el giro	vändning	DE
 b2:2768	B2	Wende	el cambio de rumbo	kursändring • vändning	LAB
 b2:439	B2	Drehung	el giro • la vuelta	vridning • rotation • varv	DE
@@ -5160,7 +5160,7 @@ b1:2872	B1	teilweise	parcialmente	delvis	DE
 b1:3126	B1	Verwandte	el pariente	släkting	DE
 b1:2064	B1	Partie	la partida	parti • avresa	LAB
 b1:625	B1	durchfahren	atravesar	korsa • passera genom	LAB
-b2:479	B2	durchmachen	pasar por • completar	gå igenom • genomgå • uthärda	DE
+b2:479	B2	durchmachen	pasar por • completar	gå igenom • uthärda • slutföra	DE
 b1:2954	B1	übersehen	pasar por alto	förbise • missa	DE
 b2:1766	B2	übergehen	ignorar • omitir	ignorera • hoppa över	LAB
 b1:3018	B1	Unterführung	el paso subterráneo	gångtunnel • tunnel	DE
@@ -6559,7 +6559,7 @@ b2:154	B2	begnadigen	indultar	benåda	DE
 b2:155	B2	sich begnügen	conformarse con	nöja sig	DE
 b2:156	B2	begünstigen	favorecer	gynna • främja	DE
 b2:158	B2	beharren	mantenerse firme	envisas • hålla fast vid	DE
-b2:161	B2	Beihilfe	la ayuda estatal • el complemento	bidrag • stöd	DE
+b2:161	B2	Beihilfe	la ayuda estatal • el complemento	bidrag • tillägg	DE
 b2:162	B2	beiläufig	casual	tillfällig • slumpmässig	LAB
 b2:163	B2	beispiellos	sin precedentes	exempellös • enastående	DE
 b2:168	B2	beizen	decapar • teñir	betsa • etsa	DE
@@ -6589,7 +6589,7 @@ b2:207	B2	besessen	obsesionado	besatt	DE
 b2:208	B2	besiedeln	poblar	kolonisera • befolka	DE
 b2:212	B2	beständig	constante	beständig • ständig	DE
 b2:215	B2	bestechlich	susceptible de soborno	mutbar • korrumperbar	DE
-b2:219	B2	sich betätigen	dedicarse a • participar	vara verksam • ägna sig åt	DE
+b2:219	B2	sich betätigen	dedicarse a • participar	vara verksam • delta	DE
 b2:220	B2	Betäubung	el aturdimiento • la anestesia	bedövning • narkos	DE
 b2:221	B2	beteuern	aseverar	försäkra • bedyra	DE
 b2:224	B2	Betriebsrat	el comité de empresa	personalråd	LAB
@@ -6610,7 +6610,7 @@ b2:251	B2	Binnenhandel	el comercio interior	inrikeshandel	DE
 b2:252	B2	Bienenwachs	la cera de abeja	bivax	DE
 b2:253	B2	Bienenstock	la colmena	bikupa	DE
 b2:254	B2	Bienenzucht	la apicultura	biodling	DE
-b2:255	B2	Prüfer	el examinador • el auditor	revisor • granskare	DE
+b2:255	B2	Prüfer	el examinador • el auditor	examinator • revisor	DE
 b2:256	B2	Bildbericht	el reportaje fotográfico	bildreportage	DE
 b2:257	B2	bildend	educativo	lärorik • bildande	LAB
 b2:258	B2	blähen	hinchar	blåsa upp • svälla	DE
@@ -6797,12 +6797,12 @@ b2:438	B2	Drehbleistift	el portaminas	stiftpenna	DE
 b2:440	B2	Dreisprung	el triple salto	tresteg	DE
 b2:441	B2	dreschen	trillar	tröska	DE
 b2:442	B2	Dressman	el modelo masculino	manlig modell • manlig mannekäng	DE
-b2:443	B2	dringen	irrumpir • exigir	tränga • tränga fram • kräva	DE
+b2:443	B2	dringen	irrumpir • exigir	tränga in • kräva	DE
 b2:444	B2	Drogensucht	la adicción a las drogas	narkotikamissbruk • drogberoende	DE
 b2:445	B2	Drohung	la amenaza	hot	DE
 b2:446	B2	Drops	el caramelo ácido	fruktkaramell • syrlig karamell	DE
 b2:447	B2	Drossel	el zorzal	trast	DE
-b2:448	B2	drosseln	estrangular • sofocar	strypa • dämpa	DE
+b2:448	B2	drosseln	estrangular • sofocar	strypa • kväva	DE
 b2:449	B2	Nadeldrucker	la impresora matricial	matrisskrivare	DE
 b2:450	B2	Druckerei	la imprenta	tryckeri	DE
 b2:451	B2	Druckfehler	la errata	tryckfel	DE
@@ -6933,7 +6933,7 @@ b2:661	B2	sich erbarmen	apiadarse	förbarma sig	DE
 b2:662	B2	Erbauer	el constructor	byggare • byggherre	DE
 b2:663	B2	Erbanspruch	el derecho hereditario	arvsanspråk • arvsrätt	DE
 b2:665	B2	Erdgas	el gas natural	naturgas	DE
-b2:666	B2	erdrücken	aplastar • oprimir	krossa • förkrossa	DE
+b2:666	B2	erdrücken	aplastar • oprimir	krossa • förtrycka	DE
 b2:667	B2	Erdrutsch	el corrimiento de tierras	jordskred	DE
 b2:668	B2	Erdsatellit	el satélite artificial	konstgjord satellit • jordsatellit	DE
 b2:669	B2	Erdtrabant	el satélite de la Tierra	måne • jordsatellit	DE
@@ -6960,7 +6960,7 @@ b2:714	B2	sich erstrecken	extenderse	sträcka sig • breda ut sig	DE
 b2:715	B2	ertappen	sorprender in fraganti	ertappa • ta på bar gärning	DE
 b2:716	B2	ertönen	empezar a sonar	ljuda • klinga	DE
 b2:718	B2	erträglich	soportable	dräglig • uthärdlig	DE
-b2:721	B2	erweisen	demostrar • hacer	visa • bevisa	DE
+b2:721	B2	erweisen	demostrar • hacer	visa • göra	DE
 b2:723	B2	Erwerb	la ganancia • la adquisición	förvärv • inkomst • förtjänst	DE
 b2:725	B2	Erz	el mineral	malm	DE
 b2:727	B2	erzürnen	enfurecer	reta upp • förarga • göra arg	DE
@@ -7404,7 +7404,7 @@ b2:1351	B2	nachgiebig	condescendiente	eftergiven • medgörlig	DE
 b2:1353	B2	Nachruf	el obituario	dödsruna • nekrolog	DE
 b2:1354	B2	Nachsicht	la indulgencia	överseende • förståelse	DE
 b2:1355	B2	nachsitzen	quedarse castigado	sitta kvar efter skolan	DE
-b2:1356	B2	nachträglich	posterior • adicional	efterföljande • i efterhand	DE
+b2:1356	B2	nachträglich	posterior • adicional	efterföljande • kompletterande • i efterhand	DE
 b2:1358	B2	Nachwort	el epílogo	efterord • epilog	DE
 b2:1359	B2	Nährboden	el medio de cultivo	grogrund • näringssubstrat	DE
 b2:1361	B2	Namensvetter	el tocayo	namne	DE
@@ -7621,7 +7621,7 @@ b2:1648	B2	Skalpell	el bisturí	skalpell	DE
 b2:1651	B2	Söldner	el mercenario	legosoldat	DE
 b2:1652	B2	solidarisch	solidario	solidarisk	DE
 b2:1653	B2	Sonde	la sonda	sond	DE
-b2:1654	B2	Sonderausgabe	la edición especial • la emisión especial	specialutgåva • extranummer	DE
+b2:1654	B2	Sonderausgabe	la edición especial • la emisión especial	specialutgåva • specialsändning	DE
 b2:1655	B2	Sonderfall	el caso excepcional	specialfall • undantagsfall	DE
 b2:1656	B2	Sonnenuhr	el reloj de sol	solur	DE
 b2:1657	B2	Sonnenwende	el solsticio	solstånd	DE

@@ -162,3 +162,34 @@ nr	fails	vieta	spāņu	lēmums	bija	ir	iemesls	kas atzīmēja
 49927	vardi	b2:1310	los corsés • los sujetadores	ielikts	steznici i grudnjaci	steznici • grudnjaci	3. lasījums: divas nozīmes atdala „•”, nevis „i”	CClaude
 50018	vardi	b2:1433	la partícula • el grano	ielikts	čestica	čestica • zrnce	3. lasījums: trūkst „graudiņš”	CClaude
 51097	vardi	c1:364	conforme a la ley • regular	ielikts	zakonit	zakonit • zakonomjeran	3. lasījums: trūkst „likumsakarīgs”	CClaude
+42794	vardi	b2:25	empezar • forzar	ielikts	započeti • načeti	započeti • provaliti	noz2: „načeti” ir iesākt; forzar (uzlauzt) = provaliti trūkst	CClaude
+44182	vardi	a2:848	la bola • la esfera	ielikts	kugla • metak	kugla • sfera	noz2: „metak” ir patrona/šāviņš, tādas nozīmes spāņu ailē nav; la esfera = sfera	CClaude
+44381	vardi	b2:1796	parafrasear • reescribir	ielikts	opisati • parafrazirati	parafrazirati • ponovno napisati	noz2: reescribir (pārrakstīt) trūkst; „opisati” ir describir	CClaude
+44478	vardi	a2:5	entregar • devolver	ielikts	predati • dati	predati • vratiti	noz2: devolver (atdot) = vratiti trūkst; „dati” ir tikai dot	CClaude
+45258	vardi	a2:1264	pesado • difícil	ielikts	težak • teško	težak	noz2: „težak” sedz abas nozīmes; „teško” ir apstākļa vārds vai nekatrā dzimte	CClaude
+45934	vardi	a2:793	el sintetizador • el teclado	ielikts	tipkovnica • klavijatura	sintetizator • tipkovnica	noz2: abas daļas ir tastatūra/klaviatūra; el sintetizador (sintezators) trūkst	CClaude
+46100	vardi	b2:977	curtido • hábil	ielikts	prepreden • lukav	prekaljen • vješt	noz2: abas daļas ir viltīgs; curtido (rūdīts) = prekaljen un hábil (izmanīgs) = vješt trūkst	CClaude
+46717	vardi	b2:1958	confundir • desconcertar	ielikts	zbuniti • smesti	pobrkati • zbuniti	noz2: abas daļas ir samulsināt; confundir (sajaukt) = pobrkati	CClaude
+46762	vardi	b2:855	el cuidado • la tutela	ielikts	skrb • briga	briga • skrbništvo	noz2: abas daļas ir gādība; la tutela (aizgādība) = skrbništvo trūkst	CClaude
+47024	vardi	b1:2626	hundirse • bajar	ielikts	tonuti • potonuti	tonuti • padati	noz2: abas daļas ir grimt/nogrimt; bajar (kristies) = padati trūkst	CClaude
+48463	vardi	b2:1765	trasladar • probar la culpabilidad	ielikts	prevesti • prebaciti	prebaciti • dokazati krivnju	noz2: abas daļas ir pārvest; probar la culpabilidad (pierādīt vainu) trūkst	CClaude
+49142	vardi	b2:205	el protector • el/la guardia	ielikts	zaštitnik • branitelj	zaštitnik • čuvar	noz2: abas daļas ir aizstāvis; el/la guardia (sargs) = čuvar trūkst	CClaude
+50331	vardi	b2:1906	el patrimonio • la capacidad	ielikts	imovina • imetak	imovina • sposobnost	noz2: abas daļas ir īpašums; la capacidad (spēja) = sposobnost trūkst	CClaude
+42759	vardi	a2:16	colocar • apagar	ielikts	odložiti • parkirati • isključiti	odložiti • isključiti	noz3: „parkirati” ir novietot auto, tādas nozīmes ailē nav; colocar = odložiti	CClaude
+42937	vardi	b2:147	precisar • ser necesario	ielikts	trebati • zahtijevati	trebati • biti potreban	noz3: „zahtijevati” ir prasīt; ser necesario = biti potreban (kā 42936)	CClaude
+43775	vardi	a2:67	agotador • estresante	ielikts	naporan • zamoran	naporan • stresan	noz3: abas daļas ir nogurdinošs; trūkst estresante (saspringts) = stresan	CClaude
+43835	vardi	a2:193	la cinta • el cordón	ielikts	vrpca • traka • veza	vrpca • traka • uzica	noz3: „veza” ir saikne, ne aukla; el cordón = uzica	CClaude
+45171	vardi	a2:83	irritante • enfadado	ielikts	neugodan • ljut	iritantan • ljut	noz3: „neugodan” ir nepatīkams; irritante (kaitinošs) = iritantan	CClaude
+45243	vardi	b1:1213	el portal • el pasillo	ielikts	predsoblje • hodnik	stubište • hodnik	noz3: „predsoblje” ir dzīvokļa priekštelpa; kāpņu telpa = stubište	CClaude
+45287	vardi	b2:589	aprender • ensayar	ielikts	uvježbati • uvježbavati	naučiti • uvježbati	noz3: abas daļas ir iestudēt (tikai cits veids); trūkst aprender = naučiti	CClaude
+46738	vardi	b2:1935	contaminar • infectar	ielikts	zagaditi • kontaminirati	zagaditi • zaraziti	noz3: abas daļas ir piesārņot; trūkst infectar (inficēt) = zaraziti	CClaude
+46896	vardi	b2:418	la espina • el aguijón	ielikts	trn • bodlja	trn • žalac	noz3: „bodlja” ir ērkšķis, adata; el aguijón (dzelonis) = žalac	CClaude
+46979	vardi	b2:874	el gesto • la expresión	ielikts	gesta • kretnja	gesta • izraz lica	noz3: abas daļas ir žests; trūkst la expresión (vaibsts) = izraz lica	CClaude
+48101	vardi	b1:2784	el tramo • la distancia	ielikts	dionica • relacija • put	dionica • udaljenost	noz3: „relacija” ir maršruts, „put” ir ceļš; trūkst la distancia (attālums) = udaljenost	CClaude
+48479	vardi	b2:561	la unidad • la unanimidad	ielikts	jedinstvo • sloga • slaganje	jedinstvo • sloga • jednoglasnost	noz3: „slaganje” ir saskaņa, piekrišana; la unanimidad = jednoglasnost	CClaude
+49390	vardi	b2:497	noble • excelso	ielikts	plemenit • otmjen	plemenit • uzvišen	noz3: „otmjen” ir smalks, elegants; excelso (cildens) = uzvišen	CClaude
+49423	vardi	b2:550	minucioso • entrante	ielikts	temeljit • detaljan • pristigli	temeljit • detaljan • dolazni	noz3: „pristigli” ir jau pienācis un citā formā; entrante (ienākošs) = dolazni	CClaude
+49517	vardi	b2:721	demostrar • hacer	ielikts	iskazati • ukazati	iskazati • učiniti	noz3: abas daļas ir izrādīt/parādīt; trūkst hacer (izdarīt) = učiniti	CClaude
+50220	vardi	b2:1718	el panel de pared • el revestimiento	ielikts	drvena obloga • oplata	zidni panel • obloga	noz3: abas daļas ir apšuvums; trūkst el panel de pared (sienas panelis)	CClaude
+50337	vardi	b2:1914	deteriorarse • descarriarse	ielikts	propasti • zapustiti se • propadati	propasti • zastraniti	noz3: visas daļas ir panīkt/nolaisties; trūkst descarriarse (paklīst) = zastraniti (kā sr 50469)	CClaude
+50441	vardi	b2:2098	la ayuda económica • la atención	ielikts	novčana pomoć • pažnja	novčana pomoć • briga	noz3: „pažnja” ir uzmanība; la atención šeit ir gādība = briga (kā sr 50573)	CClaude

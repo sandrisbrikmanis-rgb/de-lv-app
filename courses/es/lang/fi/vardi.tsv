@@ -124,7 +124,7 @@ a1:627	A1	vierte	cuarto	neljäs • huone	LAB
 a2:1527	A2	Viertel	la cuarta parte	neljännes • neljäsosa	DE
 a1:264	A1	Hals	el cuello	kaula • kaulus	LAB
 a1:641	A1	warm	cálido	lämmin	DE
-b2:920	B2	gemütvoll	cordial • acogedor	lämminsydäminen • sydämellinen	DE
+b2:920	B2	gemütvoll	cordial • acogedor	sydämellinen • kodikas	DE
 a1:57	A1	aus	de	-sta/-stä • -lta/-ltä (jostakin)	DE
 a1:661	A1	wieder	otra vez	taas • uudelleen	DE
 a1:701	A1	noch mal	una vez más	vielä kerran • uudelleen	DE
@@ -172,7 +172,7 @@ a1:14	A1	anfangen	empezar	aloittaa • alkaa	DE
 a1:77	A1	beginnen	comenzar	aloittaa • alkaa	DE
 a2:1362	A2	starten	arrancar	käynnistää • lähteä liikkeelle • repiä irti	LAB
 b2:2306	B2	losgehen	dar comienzo	aloittaa	LAB
-b2:25	B2	anbrechen	empezar • forzar	alkaa • avata	DE
+b2:25	B2	anbrechen	empezar • forzar	alkaa • murtaa auki	DE
 b2:2708	B2	loslegen	ponerse manos a la obra	tarttua toimeen • ryhtyä töihin	LAB
 a1:12	A1	an	junto a	vieressä • luona	LAB
 a1:295	A1	in	en • a	sisällä • sisään	DE
@@ -726,7 +726,7 @@ a1:656	A1	wer	quién	kuka	DE
 a1:657	A1	werden	convertirse en	tulla • muuttua	DE
 a1:658	A1	Wetter	el tiempo	sää • aika	LAB
 a1:659	A1	wichtig	importante	tärkeä	DE
-a1:660	A1	wie	cómo • cuánto	miten • kuinka	DE
+a1:660	A1	wie	cómo • cuánto	miten • kuinka paljon	DE
 a1:662	A1	wie viel	cuánto	kuinka paljon • paljonko	DE
 a1:663	A1	Wind	el viento	tuuli	DE
 a1:664	A1	Zigarette	el cigarrillo	savuke	DE
@@ -1160,9 +1160,9 @@ b2:2107	B2	wechseln	cambiar • sustituir	vaihtaa	DE
 a2:1302	A2	sich umziehen	cambiarse de ropa	vaihtaa vaatteita	DE
 a2:36	A2	Änderung	la modificación	muutos	DE
 b1:3039	B1	Veränderung	el cambio	muutos	DE
-a2:63	A2	anstecken	prender • contagiar	kiinnittää • tartuttaa	DE
+a2:63	A2	anstecken	prender • contagiar	kiinnittää • sytyttää • tartuttaa	DE
 a2:64	A2	ansteckend	contagioso • infeccioso	tarttuva	DE
-a2:67	A2	anstrengend	agotador • estresante	rasittava • väsyttävä	DE
+a2:67	A2	anstrengend	agotador • estresante	väsyttävä • stressaava	DE
 a2:68	A2	Antibiotikum	el antibiótico	antibiootti	DE
 a2:72	A2	Anwesenheit	la presencia	läsnäolo	DE
 a2:76	A2	Apotheke	la farmacia	apteekki	DE
@@ -1575,7 +1575,7 @@ a2:844	A2	Kreditkarte	la tarjeta de crédito	luottokortti	DE
 a2:845	A2	Kreis	el círculo	ympyrä • piiri	DE
 a2:846	A2	Kreuz	la cruz	risti	DE
 a2:847	A2	Krieg	la guerra	sota	DE
-a2:848	A2	Kugel	la bola • la esfera	luoti • kuula • pallo	DE
+a2:848	A2	Kugel	la bola • la esfera	kuula • pallo	DE
 a2:849	A2	Kugelschreiber	el bolígrafo	kuulakärkikynä	DE
 a2:851	A2	kühlen	enfriar	jäähdyttää • viilentää	DE
 a2:852	A2	Kunst	el arte	taide	DE
@@ -1635,7 +1635,7 @@ a2:23	A2	Acker	el campo de cultivo	pelto	DE
 a2:474	A2	Feld	el campo	pelto • kenttä	DE
 b1:353	B1	Bereich	el ámbito	alue • ala	DE
 b1:994	B1	Gebiet	el ámbito • la región	alue • ala	DE
-b2:809	B2	Flur	el campo • el descampado	pelto • vainio	DE
+b2:809	B2	Flur	el campo • el descampado	pelto • aukea	DE
 a2:756	A2	Kanal	el canal	kanava	DE
 b1:2318	B1	Rinne	la canaleta	kouru	DE
 a2:11	A2	absagen	cancelar	perua • peruuttaa	DE
@@ -1704,7 +1704,7 @@ b1:373	B1	Berührung	el roce	kosketus	DE
 a2:433	A2	erzählen	contar	kertoa • laskea	LAB
 a2:1062	A2	Passwort	la contraseña	salasana	DE
 b2:1426	B2	Parole	la contraseña • la consigna	tunnussana • iskulause	DE
-a2:65	A2	anstellen	encender • contratar	kytkeä päälle • laittaa päälle	DE
+a2:65	A2	anstellen	encender • contratar	kytkeä päälle • palkata	DE
 b2:2342	B2	engagieren	contratar	palkata • tehdä sopimus	LAB
 a2:587	A2	Gespräch	la conversación	keskustelu	DE
 b1:3705	B1	Unterhaltung	la charla	keskustelu	DE
@@ -1824,7 +1824,7 @@ a2:348	A2	Dokument	el documento	asiakirja • dokumentti	DE
 b2:1862	B2	Urkunde	el documento oficial	asiakirja • todistus	DE
 a2:1569	A2	wehtun	doler	sattua • tehdä kipeää	DE
 a2:1568	A2	weh	doloroso	kipeä	DE
-b2:1592	B2	schmerzlich	doloroso • triste	tuskallinen • kipeä	DE
+b2:1592	B2	schmerzlich	doloroso • triste	tuskallinen • surullinen	DE
 a2:1730	A2	Süßigkeiten	los dulces	makeiset	DE
 b1:1962	B1	Naschwerk	la golosina	makeiset • herkut	DE
 a2:1258	A2	schwach	débil	heikko	DE
@@ -1872,7 +1872,7 @@ b1:698	B1	Einreise	la entrada en el país	maahantulo	DE
 a2:669	A2	hineingehen	entrar	mennä sisään	DE
 a2:887	A2	Lieferung	la entrega	toimitus	DE
 b2:150	B2	Beförderung	el transporte • el ascenso	kuljetus • ylennys	DE
-a2:5	A2	abgeben	entregar • devolver	luovuttaa • antaa pois • jättää	DE
+a2:5	A2	abgeben	entregar • devolver	luovuttaa • palauttaa • jättää	DE
 a2:886	A2	liefern	entregar	toimittaa	DE
 b2:1759	B2	überbringen	transmitir • entregar	välittää • toimittaa	LAB
 b2:2432	B2	ausliefern	extraditar	luovuttaa	DE
@@ -2562,7 +2562,7 @@ b1:3185	B1	Wange	el carrillo	poski	DE
 a2:421	A2	Erinnerung	el recuerdo • la memoria	muisto • muisti	DE
 b1:1005	B1	Gedächtnis	la memoria	muisti	DE
 a2:903	A2	lügen	mentir	valehdella	DE
-b1:2562	B1	schwindeln	engañar • marearse	huijata • saada huimausta	LAB
+b1:2562	B1	schwindeln	engañar • marearse	huijata • tuntea huimausta	LAB
 a2:946	A2	Mitglied	el miembro	jäsen	DE
 b2:999	B2	Glied	la extremidad • el eslabón	raaja • lenkki	LAB
 a2:1326	A2	solange	mientras	niin kauan kuin	DE
@@ -3634,7 +3634,7 @@ b1:3534	B1	Konkurrenz	la competencia	kilpailu	DE
 b2:1539	B2	Sachkenntnis	la pericia	asiantuntemus • pätevyys	DE
 b1:1572	B1	komplett	completo	täydellinen • kokonainen	DE
 b1:3144	B1	vollständig	íntegro	täydellinen • kokonainen	DE
-b1:990	B1	Gasthaus	la posada • la taberna	majatalo • ravintola	DE
+b1:990	B1	Gasthaus	la posada • la taberna	majatalo • kapakka	DE
 b1:992	B1	gebären	dar a luz	synnyttää	DE
 b1:993	B1	Gebet	la plegaria	rukous	DE
 b1:995	B1	gebildet	culto	sivistynyt • koulutettu	DE
@@ -4322,7 +4322,7 @@ b1:2151	B1	prachtvoll	suntuoso	upea • loistelias	DE
 b1:214	B1	ausstrecken	estirar	ojentaa	DE
 b1:2664	B1	spannen	tensar	jännittää • pingottaa	DE
 b1:2785	B1	strecken	extender	levittää • ojentaa • laajentaa	LAB
-b2:1501	B2	recken	estirar • estirarse	venyttää • kurottaa	DE
+b2:1501	B2	recken	estirar • estirarse	venyttää • venytellä	DE
 b1:3660	B1	Struktur	la estructura	rakenne	DE
 b2:889	B2	Gefüge	la estructura • el ensamblaje	rakenne • liitos	DE
 b1:2806	B1	Studie	el estudio	tutkimus • opiskelu • studio	LAB
@@ -5160,7 +5160,7 @@ b1:2872	B1	teilweise	parcialmente	osittain	DE
 b1:3126	B1	Verwandte	el pariente	sukulainen	DE
 b1:2064	B1	Partie	la partida	peli • erä	DE
 b1:625	B1	durchfahren	atravesar	ajaa läpi	DE
-b2:479	B2	durchmachen	pasar por • completar	käydä läpi • kokea	DE
+b2:479	B2	durchmachen	pasar por • completar	käydä läpi • suorittaa loppuun	DE
 b1:2954	B1	übersehen	pasar por alto	jättää huomaamatta	DE
 b2:1766	B2	übergehen	ignorar • omitir	sivuuttaa • jättää pois	LAB
 b1:3018	B1	Unterführung	el paso subterráneo	alikulkukäytävä • alikulku	DE
@@ -5489,7 +5489,7 @@ b1:2708	B1	Spule	el carrete	puola • kela	DE
 b1:2711	B1	stabil	estable	vakaa • tukeva	DE
 b1:2712	B1	Stachel	el aguijón	piikki • pistin	DE
 b1:2713	B1	Stachelbeere	la grosella espinosa	karviainen	DE
-b1:2714	B1	Stadtbahn	el tren urbano • el metro ligero	kaupunkirata • paikallisjuna	DE
+b1:2714	B1	Stadtbahn	el tren urbano • el metro ligero	paikallisjuna • pikaraitiotie	DE
 b1:2715	B1	Städter	el/la urbanita	kaupunkilainen	DE
 b1:2716	B1	Stahl	el acero	teräs	DE
 b1:2717	B1	Stall	el establo	navetta • talli	DE
@@ -6196,7 +6196,7 @@ b2:722	B2	sich erweisen	revelarse como	osoittautua	DE
 b2:2782	B2	offenbaren	revelar	paljastaa	DE
 b2:630	B2	enthüllen	desvelar	paljastaa	DE
 b2:129	B2	Bankraub	el atraco a un banco	pankkiryöstö	DE
-b2:1176	B2	kidnappen	secuestrar • tomar como rehén	kidnapata • siepata	DE
+b2:1176	B2	kidnappen	secuestrar • tomar como rehén	siepata • ottaa panttivangiksi	DE
 b2:626	B2	entführen	raptar	kaapata • siepata	DE
 b2:1381	B2	Niederschlag	el sedimento • la precipitación	sademäärä • sakka • sade	DE
 b2:280	B2	Bodensatz	los posos	pohjasakka • sakka	DE
@@ -6559,7 +6559,7 @@ b2:154	B2	begnadigen	indultar	armahtaa	DE
 b2:155	B2	sich begnügen	conformarse con	tyytyä	DE
 b2:156	B2	begünstigen	favorecer	edistää • suosia	DE
 b2:158	B2	beharren	mantenerse firme	pitää kiinni • pysyä	DE
-b2:161	B2	Beihilfe	la ayuda estatal • el complemento	avustus • tuki	DE
+b2:161	B2	Beihilfe	la ayuda estatal • el complemento	avustus • lisä	DE
 b2:162	B2	beiläufig	casual	satunnainen • sattumanvarainen	LAB
 b2:163	B2	beispiellos	sin precedentes	ennennäkemätön • vertaansa vailla	DE
 b2:168	B2	beizen	decapar • teñir	syövyttää • petsata	DE
@@ -6802,7 +6802,7 @@ b2:444	B2	Drogensucht	la adicción a las drogas	huumeriippuvuus	DE
 b2:445	B2	Drohung	la amenaza	uhkaus	DE
 b2:446	B2	Drops	el caramelo ácido	hedelmäkaramelli	DE
 b2:447	B2	Drossel	el zorzal	rastas	DE
-b2:448	B2	drosseln	estrangular • sofocar	kuristaa • hillitä	DE
+b2:448	B2	drosseln	estrangular • sofocar	kuristaa • tukahduttaa	DE
 b2:449	B2	Nadeldrucker	la impresora matricial	neulakirjoitin • matriisikirjoitin	DE
 b2:450	B2	Druckerei	la imprenta	kirjapaino	DE
 b2:451	B2	Druckfehler	la errata	painovirhe	DE
@@ -6977,7 +6977,7 @@ b2:740	B2	Export	la exportación	vienti	DE
 b2:741	B2	exportieren	exportar	viedä maasta	DE
 b2:742	B2	exquisit	exquisito	hienostunut • erinomainen	DE
 b2:743	B2	Extremismus	el extremismo	ääriajattelu	DE
-b2:744	B2	Fabel	la fábula • la leyenda	faabeli • eläinsatu	DE
+b2:744	B2	Fabel	la fábula • la leyenda	faabeli • taru	DE
 b2:745	B2	Fabrikat	el producto manufacturado	tuote • valmiste	DE
 b2:748	B2	Fackel	la antorcha	soihtu	DE
 b2:749	B2	fahl	pálido • apagado	kalpea • himmeä	DE
@@ -7531,7 +7531,7 @@ b2:1525	B2	Rivale	el/la rival	kilpailija • kilpakumppani	DE
 b2:1526	B2	rivalisieren	competir	kilpailla	DE
 b2:1527	B2	Rückfall	la recaída	uusiutuminen • retkahdus	DE
 b2:1530	B2	rücksichtslos	desconsiderado • despiadado	piittaamaton • häikäilemätön	LAB
-b2:1531	B2	rückständig	atrasado • moroso	jälkeenjäänyt • maksamatta oleva	DE
+b2:1531	B2	rückständig	atrasado • moroso	jälkeenjäänyt • maksuissaan jäljessä oleva	DE
 b2:1532	B2	Rücktritt	la renuncia	ero • eroaminen	DE
 b2:1534	B2	rühmen	elogiar • jactarse de	ylistää • kerskailla	LAB
 b2:1535	B2	rührselig	sentimental	tunteellinen • sentimentaalinen	DE
@@ -7690,7 +7690,7 @@ b2:1741	B2	Tragbahre	la camilla	paarit	DE
 b2:1742	B2	Trägerrakete	el cohete portador	kantoraketti	DE
 b2:1744	B2	Transvestit	el travesti	transvestiitti	DE
 b2:1745	B2	Trauma	el trauma	trauma	DE
-b2:1746	B2	treffend	acertado • significativo	osuva • sattuva	DE
+b2:1746	B2	treffend	acertado • significativo	osuva • kuvaava	DE
 b2:1747	B2	Tretmine	la mina antipersonal	jalkaväkimiina	DE
 b2:1749	B2	treulos	desleal	uskoton • epälojaali	DE
 b2:1750	B2	Triebkraft	la fuerza motriz	käyttövoima	DE
@@ -7739,7 +7739,7 @@ b2:1829	B2	Unkosten	los gastos	kulut • kustannukset	DE
 b2:1830	B2	unmenschlich	inhumano	epäinhimillinen	DE
 b2:1832	B2	Unstimmigkeit	la discrepancia	erimielisyys • ristiriita	DE
 b2:1834	B2	unterdrücken	reprimir	tukahduttaa • sortaa	DE
-b2:1836	B2	Untergang	el ocaso • el colapso	rappio • romahdus	LAB
+b2:1836	B2	Untergang	el ocaso • el colapso	auringonlasku • rappio • romahdus	LAB
 b2:1837	B2	Untergrund	la clandestinidad	maanalainen liike	DE
 b2:1838	B2	Unterhalt	la manutención • el sustento	elatus • elatusapu • ylläpito	DE
 b2:1839	B2	unterirdisch	subterráneo	maanalainen	DE
@@ -7752,7 +7752,7 @@ b2:1846	B2	Untertan	el súbdito	alamainen	DE
 b2:1847	B2	untertauchen	bucear • sumergir	sukeltaa • upottaa	DE
 b2:1849	B2	unterwerfen	someter	alistaa • kukistaa	DE
 b2:1850	B2	sich unterwerfen	someterse	alistua • antautua	DE
-b2:1851	B2	untragbar	inaceptable • insostenible	kestämätön • sietämätön	DE
+b2:1851	B2	untragbar	inaceptable • insostenible	mahdoton hyväksyä • kestämätön	DE
 b2:1853	B2	unvermeidlich	inevitable	väistämätön • vääjäämätön	DE
 b2:1854	B2	unverzeihlich	imperdonable	anteeksiantamaton	DE
 b2:1855	B2	unwiderlegbar	irrefutable	kiistaton • kumoamaton	DE
@@ -7782,7 +7782,7 @@ b2:1897	B2	Verhör	el interrogatorio	kuulustelu	DE
 b2:1899	B2	sich verhören	oír mal	kuulla väärin	DE
 b2:1902	B2	Verleger	el editor	kustantaja	DE
 b2:1904	B2	Vermächtnis	el legado • el testamento	perintö • testamentti	DE
-b2:1906	B2	Vermögen	el patrimonio • la capacidad	omaisuus • varallisuus	DE
+b2:1906	B2	Vermögen	el patrimonio • la capacidad	omaisuus • kyky	DE
 b2:1908	B2	Vernehmung	el interrogatorio policial	kuulustelu	DE
 b2:1909	B2	Verrat	la traición	petos • kavallus	DE
 b2:1910	B2	Vers	el verso	säe • jae	DE
@@ -8661,7 +8661,7 @@ c1:483	C1	Steuereinnahmen	los ingresos fiscales	verotulot	DE
 c1:485	C1	Studienbewerber	el/la aspirante a una plaza universitaria	opiskelupaikan hakija	DE
 c1:487	C1	Tageseinnahmen	los ingresos diarios	päivän tulot	DE
 c1:488	C1	Transfusion	la transfusión de sangre	verensiirto	DE
-c1:489	C1	überanstrengen	forzar en exceso • esforzarse demasiado	rasittaa liikaa • ylirasittaa	DE
+c1:489	C1	überanstrengen	forzar en exceso • esforzarse demasiado	ylirasittaa • ylirasittua	DE
 c1:490	C1	Überbevölkerung	la superpoblación	liikakansoitus	DE
 c1:492	C1	übereinstimmen	coincidir • estar de acuerdo	vastata • olla samaa mieltä	DE
 c1:493	C1	Überschuss	el excedente • el superávit	ylijäämä • liika	DE
@@ -8709,7 +8709,7 @@ c1:557	C1	zusammenstellen	confeccionar	koota • laatia	DE
 c1:558	C1	Zuschlag	el suplemento • el recargo	lisämaksu • hinnanlisä	DE
 c1:559	C1	beziehen auf	relacionar con • referirse a	kohdistaa • koskea • viitata	DE
 c1:560	C1	beabsichtigen	proponerse	aikoa • suunnitella	DE
-c1:561	C1	unterstellen	achacar • atribuir sin fundamento	panna syyksi • vihjailla	DE
+c1:561	C1	unterstellen	achacar • atribuir sin fundamento	panna syyksi • syyttää perusteettomasti	DE
 c1:562	C1	voraussetzen	dar por supuesto	pitää itsestään selvänä • olettaa	LAB
 c1:564	C1	aufrechterhalten	mantener en vigor	pitää voimassa	LAB
 c1:565	C1	Hektar	la hectárea	hehtaari	DE

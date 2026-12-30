@@ -136,7 +136,7 @@ a1:714	A1	Aussage	la afirmación	tvrdnja • izjava	LAB
 b2:370	B2	Deklaration	la declaración	deklaracija • izjava	DE
 a1:356	A1	lassen	dejar • permitir	ostaviti • pustiti	DE
 a2:1519	A2	verlassen	abandonar	napustiti • ostaviti	DE
-a2:16	A2	abstellen	colocar • apagar	odložiti • parkirati • isključiti	DE
+a2:16	A2	abstellen	colocar • apagar	odložiti • isključiti	DE
 b1:1777	B1	liegen lassen	dejarse	ostaviti • zaboraviti (negdje)	LAB
 b1:60	B1	ablegen	depositar	odložiti • položiti (na čuvanje)	LAB
 b1:79	B1	absetzen	dejar	odložiti • spustiti	DE
@@ -172,7 +172,7 @@ a1:14	A1	anfangen	empezar	početi • počinjati	DE
 a1:77	A1	beginnen	comenzar	početi • počinjati	DE
 a2:1362	A2	starten	arrancar	pokrenuti • upaliti (motor)	LAB
 b2:2306	B2	losgehen	dar comienzo	započeti	LAB
-b2:25	B2	anbrechen	empezar • forzar	započeti • načeti	DE
+b2:25	B2	anbrechen	empezar • forzar	započeti • provaliti	DE
 b2:2708	B2	loslegen	ponerse manos a la obra	prionuti na posao	LAB
 a1:12	A1	an	junto a	pokraj • uz • kod	LAB
 a1:295	A1	in	en • a	u	DE
@@ -315,7 +315,7 @@ a1:763	A1	später	más tarde	kasnije	DE
 a1:39	A1	Apfelsine	la naranja	naranča	DE
 a1:106	A1	brauchen	necesitar	trebati	DE
 a2:229	A2	benötigen	necesitar • ser necesario	trebati • biti potreban	DE
-b2:147	B2	bedürfen	precisar • ser necesario	trebati • zahtijevati	DE
+b2:147	B2	bedürfen	precisar • ser necesario	trebati • biti potreban	DE
 a1:308	A1	kein	ninguno	nijedan • nikakav	DE
 a1:436	A1	nein	no	ne	DE
 a1:18	A1	Abend	la tarde	poslijepodne • večer	LAB
@@ -1162,7 +1162,7 @@ a2:36	A2	Änderung	la modificación	promjena	DE
 b1:3039	B1	Veränderung	el cambio	promjena	DE
 a2:63	A2	anstecken	prender • contagiar	pričvrstiti • zapaliti • zaraziti	DE
 a2:64	A2	ansteckend	contagioso • infeccioso	zarazan	DE
-a2:67	A2	anstrengend	agotador • estresante	naporan • zamoran	DE
+a2:67	A2	anstrengend	agotador • estresante	naporan • stresan	DE
 a2:68	A2	Antibiotikum	el antibiótico	antibiotik	DE
 a2:72	A2	Anwesenheit	la presencia	prisutnost	DE
 a2:76	A2	Apotheke	la farmacia	ljekarna	DE
@@ -1223,7 +1223,7 @@ a2:188	A2	Bahngleis	la vía férrea	tračnice • kolosijek	DE
 a2:190	A2	Bahnsteig	el andén	peron	DE
 a2:191	A2	Ballett	el ballet	balet	DE
 a2:192	A2	Ballon	el globo	balon	DE
-a2:193	A2	Band	la cinta • el cordón	vrpca • traka • veza	DE
+a2:193	A2	Band	la cinta • el cordón	vrpca • traka • uzica	DE
 a2:194	A2	Bank	el banco	banka	DE
 a2:196	A2	Bankkonto	la cuenta bancaria	bankovni račun	DE
 a2:197	A2	bar	en efectivo	gotovinom • u gotovini	DE
@@ -1575,7 +1575,7 @@ a2:844	A2	Kreditkarte	la tarjeta de crédito	kreditna kartica	DE
 a2:845	A2	Kreis	el círculo	krug	DE
 a2:846	A2	Kreuz	la cruz	križ	DE
 a2:847	A2	Krieg	la guerra	rat	DE
-a2:848	A2	Kugel	la bola • la esfera	kugla • metak	DE
+a2:848	A2	Kugel	la bola • la esfera	kugla • sfera	DE
 a2:849	A2	Kugelschreiber	el bolígrafo	kemijska olovka	DE
 a2:851	A2	kühlen	enfriar	hladiti • ohladiti	DE
 a2:852	A2	Kunst	el arte	umjetnost	DE
@@ -1775,7 +1775,7 @@ a2:659	A2	herunterladen	descargar	preuzeti • istovariti	LAB
 a2:145	A2	auftauen	descongelar	odmrznuti	DE
 a2:235	A2	beschreiben	describir	opisati • opisivati	DE
 b1:2432	B1	schildern	relatar	pripovijedati • opisati	LAB
-b2:1796	B2	umschreiben	parafrasear • reescribir	opisati • parafrazirati	DE
+b2:1796	B2	umschreiben	parafrasear • reescribir	parafrazirati • ponovno napisati	DE
 a2:1664	A2	Ermäßigung	el descuento	popust	DE
 b1:3608	B1	Rabatt	la rebaja	popust • sniženje	LAB
 a2:1181	A2	rutschen	resbalar	skliznuti • okliznuti se	LAB
@@ -1872,7 +1872,7 @@ b1:698	B1	Einreise	la entrada en el país	ulazak u zemlju	DE
 a2:669	A2	hineingehen	entrar	ući	DE
 a2:887	A2	Lieferung	la entrega	dostava • isporuka	DE
 b2:150	B2	Beförderung	el transporte • el ascenso	prijevoz • promaknuće	DE
-a2:5	A2	abgeben	entregar • devolver	predati • dati	DE
+a2:5	A2	abgeben	entregar • devolver	predati • vratiti	DE
 a2:886	A2	liefern	entregar	dostaviti • predati	LAB
 b2:1759	B2	überbringen	transmitir • entregar	prenijeti (poruku) • uručiti	LAB
 b2:2432	B2	ausliefern	extraditar	izručiti	DE
@@ -2573,7 +2573,7 @@ b1:3147	B1	Vorbild	el modelo a seguir	uzor	DE
 a2:1394	A2	stören	molestar	smetati • gnjaviti	LAB
 a2:84	A2	ärgern	irritar • enfadar	ljutiti • nervirati	DE
 b2:177	B2	belästigen	importunar • acosar	uznemiravati • dosađivati	DE
-a2:83	A2	ärgerlich	irritante • enfadado	neugodan • ljut	DE
+a2:83	A2	ärgerlich	irritante • enfadado	iritantan • ljut	DE
 b2:1215	B2	lästig	molesto	dosadan • naporan	DE
 a2:958	A2	Moment	el momento	trenutak	DE
 b1:3218	B1	Weile	el rato	trenutak • neko vrijeme	DE
@@ -2645,7 +2645,7 @@ b2:2690	B2	weitergeben	hacer llegar	dostaviti • proslijediti	LAB
 a2:1344	A2	Spaziergang	el paseo	šetnja	DE
 a2:551	A2	Gang	el pasillo • el plato	hodnik • slijed jela	LAB
 a2:836	A2	Korridor	el pasillo	hodnik	DE
-b1:1213	B1	Hausflur	el portal • el pasillo	predsoblje • hodnik	DE
+b1:1213	B1	Hausflur	el portal • el pasillo	stubište • hodnik	DE
 a2:1251	A2	Schritt	el paso	korak • prijelaz	LAB
 b1:2918	B1	Tritt	el paso • la patada	korak • udarac nogom	DE
 a2:1024	A2	Nudeln	los fideos	rezanci • tjestenina	DE
@@ -2660,7 +2660,7 @@ a2:426	A2	Erlaubnis	el permiso	dopuštenje • dozvola	DE
 b1:1057	B1	Genehmigung	la autorización	ovlaštenje • dozvola	LAB
 a2:425	A2	erlauben	permitir	dopustiti • dozvoliti	DE
 a2:1067	A2	Personal	el personal	osoblje	DE
-a2:1264	A2	schwer	pesado • difícil	težak • teško	DE
+a2:1264	A2	schwer	pesado • difícil	težak	DE
 a2:493	A2	Fischer	el pescador	ribar	DE
 b1:112	B1	Angler	el pescador con caña	ribič (s udicom)	LAB
 a2:492	A2	fischen	pescar	loviti ribu • pecati	DE
@@ -2689,7 +2689,7 @@ a2:983	A2	Nachspeise	el postre	desert • slastica	DE
 a2:1301	A2	sich üben	ejercitarse	vježbati	DE
 a2:1481	A2	üben	practicar	vježbati	DE
 b1:2909	B1	treiben	empujar • practicar	gurati • baviti se (sportom)	LAB
-b2:589	B2	einüben	aprender • ensayar	uvježbati • uvježbavati	DE
+b2:589	B2	einüben	aprender • ensayar	naučiti • uvježbati	DE
 a2:1534	A2	vorbereiten	preparar	pripremiti • pripremati	DE
 b1:2365	B1	rüsten	prepararse • armarse	pripremati se • naoružati se	DE
 a2:1542	A2	vorstellen	presentar	predstaviti • prezentirati • podnijeti	LAB
@@ -3343,7 +3343,7 @@ a2:332	A2	Deckel	la tapa	poklopac	DE
 b2:1178	B2	Klappe	la válvula	ventil • zalistak	LAB
 a2:1102	A2	Postkarte	la tarjeta postal	razglednica • dopisnica	DE
 a2:1437	A2	Theater	el teatro	kazalište	DE
-a2:793	A2	Keyboard	el sintetizador • el teclado	tipkovnica • klavijatura	DE
+a2:793	A2	Keyboard	el sintetizador • el teclado	sintetizator • tipkovnica	DE
 b1:3671	B1	Tastatur	el teclado	tipkovnica	DE
 a2:1186	A2	Saison	la temporada	sezona	DE
 a2:39	A2	angespannt	tenso	napet	DE
@@ -3511,7 +3511,7 @@ b2:2097	B2	zuweisen	asignar • destinar	dodijeliti • uputiti	DE
 b1:2065	B1	Partnerschaft	la colaboración	suradnja • partnerstvo	LAB
 b1:3058	B1	Verein	la asociación	udruga • klub	DE
 b1:2451	B1	schlau	astuto	lukav • pametan	DE
-b2:977	B2	gewieft	curtido • hábil	prepreden • lukav	DE
+b2:977	B2	gewieft	curtido • hábil	prekaljen • vješt	DE
 b1:2951	B1	übernehmen	asumir	preuzeti	DE
 b2:2445	B2	antreten	asumir el cargo	preuzeti dužnost	LAB
 b1:25	B1	Angelegenheit	el asunto	stvar • posao	DE
@@ -4137,7 +4137,7 @@ b1:395	B1	bestätigen	confirmar	potvrditi	DE
 b2:169	B2	bejahen	contestar que sí	potvrditi • odgovoriti potvrdno	DE
 b2:172	B2	bekräftigen	ratificar	potvrditi • ratificirati	LAB
 b1:3128	B1	verwechseln	confundir	zamijeniti • pobrkati	DE
-b2:1958	B2	verwirren	confundir • desconcertar	zbuniti • smesti	LAB
+b2:1958	B2	verwirren	confundir • desconcertar	pobrkati • zbuniti	LAB
 b1:1494	B1	Kenntnis	el conocimiento	znanje • poznavanje	DE
 b1:325	B1	Bekanntschaft	el trato	odnos • poznanstvo • postupanje	LAB
 b2:681	B2	Erkenntnis	la comprensión • la conclusión	razumijevanje • zaključak	LAB
@@ -4158,7 +4158,7 @@ b1:3048	B1	verbrauchen	consumir	potrošiti • trošiti	DE
 b1:3047	B1	Verbrauch	el consumo	potrošnja	DE
 b1:450	B1	Buchhalter	el/la contable	knjigovođa • računovođa	DE
 b1:3721	B1	verschmutzen	contaminar	zagaditi	DE
-b2:1935	B2	verseuchen	contaminar • infectar	zagaditi • kontaminirati	DE
+b2:1935	B2	verseuchen	contaminar • infectar	zagaditi • zaraziti	DE
 b1:754	B1	enthalten	contener	sadržavati	DE
 b2:2746	B2	beinhalten	incluir	uključivati • sadržavati	LAB
 b1:1028	B1	Gehalt	el contenido	sadržaj • udio	DE
@@ -4182,7 +4182,7 @@ b1:1543	B1	knacken	crujir	pucketati • krckati	DE
 b1:1275	B1	hinübergehen	cruzar	prijeći • prelaziti	DE
 b2:1125	B2	hinüberfahren	cruzar • transportar	prijeći • prevesti	LAB
 b1:2096	B1	Pflege	el cuidado	njega • održavanje	DE
-b2:855	B2	Fürsorge	el cuidado • la tutela	skrb • briga	DE
+b2:855	B2	Fürsorge	el cuidado • la tutela	briga • skrbništvo	DE
 b1:3423	B1	Betreuer	el cuidador	njegovatelj	DE
 b1:18	B1	anbauen	cultivar	uzgajati • uzgojiti	DE
 b2:146	B2	bebauen	cultivar • edificar	obrađivati • izgraditi	DE
@@ -4316,7 +4316,7 @@ b1:3647	B1	speziell	especial	poseban	DE
 b1:850	B1	extra	aparte • adicionalmente	posebno • dodatno	LAB
 b1:2682	B1	Spezialist	el/la especialista	stručnjak • specijalist	DE
 b1:1138	B1	Gräte	la espina	riblja kost	DE
-b2:418	B2	Dorn	la espina • el aguijón	trn • bodlja	DE
+b2:418	B2	Dorn	la espina • el aguijón	trn • žalac	DE
 b1:2150	B1	prächtig	espléndido	raskošan • veličanstven	DE
 b1:2151	B1	prachtvoll	suntuoso	raskošan • veličanstven	DE
 b1:214	B1	ausstrecken	estirar	ispružiti	DE
@@ -4400,7 +4400,7 @@ b1:2766	B1	stöhnen	gemir	stenjati • jaukati	DE
 b1:3556	B1	Manager	el/la gerente	menadžer	DE
 c2:36	C2	Geschäftsführer	el director general	generalni direktor • glavni direktor	LAB
 b1:1095	B1	Geste	el gesto	gesta • kretnja	DE
-b2:874	B2	Gebärde	el gesto • la expresión	gesta • kretnja	DE
+b2:874	B2	Gebärde	el gesto • la expresión	gesta • izraz lica	DE
 b1:3235	B1	Wendung	el giro	okret • preokret	DE
 b2:2768	B2	Wende	el cambio de rumbo	promjena smjera • preokret	LAB
 b2:439	B2	Drehung	el giro • la vuelta	okretanje • okret • rotacija	DE
@@ -4445,7 +4445,7 @@ b1:2709	B1	Spur	la huella	trag • otisak	LAB
 b1:910	B1	fliehen	huir	bježati • pobjeći	DE
 b1:938	B1	fortlaufen	salir corriendo	pobjeći • otrčati	LAB
 b2:2780	B2	davonlaufen	salir huyendo	pobjeći	DE
-b1:2626	B1	sinken	hundirse • bajar	tonuti • potonuti	DE
+b1:2626	B1	sinken	hundirse • bajar	tonuti • padati	DE
 b2:1937	B2	versinken	hundirse	potonuti • utonuti	DE
 b1:1085	B1	geschickt	hábil	spretan • vješt	DE
 b1:1668	B1	kunstfertig	diestro	vješt • spretan	DE
@@ -5529,7 +5529,7 @@ b1:2774	B1	Stoßzahn	el colmillo	kljova	DE
 b1:2775	B1	stottern	tartamudear	mucati	DE
 b1:2777	B1	Strahl	el haz	zraka • snop	DE
 b1:2782	B1	Straßenverkehrsordnung	el reglamento de circulación	pravila cestovnog prometa	DE
-b1:2784	B1	Strecke	el tramo • la distancia	dionica • relacija • put	DE
+b1:2784	B1	Strecke	el tramo • la distancia	dionica • udaljenost	DE
 b1:2786	B1	Streich	la broma	šala • psina	DE
 b1:2790	B1	Streik	la huelga	štrajk	DE
 b1:2791	B1	streiken	hacer huelga	štrajkati	DE
@@ -5892,7 +5892,7 @@ c1:514	C1	Verkehrswesen	el sistema de transporte	prometni sustav	LAB
 b1:1546	B1	knattern	tabletear	štektati • praskati	DE
 b2:2735	B2	klappern	traquetear	zveckati	DE
 b1:3084	B1	verlegen	trasladar • aplazar	premjestiti • odgoditi	DE
-b2:1765	B2	überführen	trasladar • probar la culpabilidad	prevesti • prebaciti	DE
+b2:1765	B2	überführen	trasladar • probar la culpabilidad	prebaciti • dokazati krivnju	DE
 b2:2313	B2	umlegen	recolocar	premjestiti • presložiti	LAB
 b1:2127	B1	Plunder	los cachivaches	starudija • stare stvari	DE
 b2:2372	B2	Kram	los trastos	starudija	DE
@@ -5908,7 +5908,7 @@ b1:3684	B1	Tourismus	el turismo	turizam	DE
 b1:3696	B1	Ukrainer	el ucraniano	Ukrajinac	DE
 b1:2931	B1	Trupp	el destacamento	odred	LAB
 b1:679	B1	Einheit	la unidad	jedinica • jedinstvo	DE
-b2:561	B2	Einigkeit	la unidad • la unanimidad	jedinstvo • sloga • slaganje	DE
+b2:561	B2	Einigkeit	la unidad • la unanimidad	jedinstvo • sloga • jednoglasnost	DE
 b1:1125	B1	gleichmäßig	uniforme	ravnomjeran • jednoličan	DE
 b1:681	B1	einheitlich	unitario	jedinstven • ujednačen	DE
 b2:542	B2	einförmig	monótono	jednoličan • monoton	DE
@@ -6584,7 +6584,7 @@ b2:197	B2	sich berufen	remitirse a	pozivati se na	DE
 b2:198	B2	beruhen	basarse en	temeljiti se na	LAB
 b2:203	B2	beschimpfen	insultar	izgrditi • vrijeđati	DE
 b2:204	B2	sich beschränken	limitarse a	ograničiti se na	LAB
-b2:205	B2	Beschützer	el protector • el/la guardia	zaštitnik • branitelj	DE
+b2:205	B2	Beschützer	el protector • el/la guardia	zaštitnik • čuvar	DE
 b2:207	B2	besessen	obsesionado	opsjednut • obuzet	DE
 b2:208	B2	besiedeln	poblar	naseliti	DE
 b2:212	B2	beständig	constante	postojan • stalan	DE
@@ -6833,7 +6833,7 @@ b2:493	B2	ebenbürtig	equivalente	jednakovrijedan • ravan • dorastao	DE
 b2:494	B2	Eberesche	el serbal	jarebika	DE
 b2:495	B2	ebnen	nivelar	poravnati • izravnati	DE
 b2:496	B2	Echse	el lagarto	gušter	DE
-b2:497	B2	edel	noble • excelso	plemenit • otmjen	DE
+b2:497	B2	edel	noble • excelso	plemenit • uzvišen	DE
 b2:498	B2	Edelstein	la gema	dragi kamen	DE
 b2:499	B2	effektvoll	impactante	efektan • dojmljiv	DE
 b2:500	B2	Egge	la grada	drljača	DE
@@ -6866,7 +6866,7 @@ b2:541	B2	einflussreich	influyente	utjecajan	DE
 b2:543	B2	einfrieren	congelar • paralizar	zamrznuti • obustaviti	DE
 b2:545	B2	Einfuhrsperre	el bloqueo de importaciones	blokada uvoza • zabrana uvoza	LAB
 b2:547	B2	eingebildet	engreído	uobražen • umišljen	DE
-b2:550	B2	eingehend	minucioso • entrante	temeljit • detaljan • pristigli	DE
+b2:550	B2	eingehend	minucioso • entrante	temeljit • detaljan • dolazni	DE
 b2:555	B2	Eingeweide	las entrañas	utroba • unutarnji organi	DE
 b2:556	B2	eingewurzelt	arraigado	ukorijenjen	DE
 b2:557	B2	eingleisig	de vía única	jednokolosiječan	DE
@@ -6960,7 +6960,7 @@ b2:714	B2	sich erstrecken	extenderse	protezati se • prostirati se	DE
 b2:715	B2	ertappen	sorprender in fraganti	uhvatiti na djelu	LAB
 b2:716	B2	ertönen	empezar a sonar	zazvučati • oglasiti se	DE
 b2:718	B2	erträglich	soportable	podnošljiv	DE
-b2:721	B2	erweisen	demostrar • hacer	iskazati • ukazati	DE
+b2:721	B2	erweisen	demostrar • hacer	iskazati • učiniti	DE
 b2:723	B2	Erwerb	la ganancia • la adquisición	stjecanje • zarada	DE
 b2:725	B2	Erz	el mineral	ruda	DE
 b2:727	B2	erzürnen	enfurecer	razljutiti • rasrditi	DE
@@ -7670,7 +7670,7 @@ b2:1712	B2	Strolch	el vagabundo	skitnica • probisvijet	DE
 b2:1713	B2	Stücklohn	el salario a destajo	plaća po komadu	LAB
 b2:1714	B2	Studiengebühr	la tasa de matrícula	upisnina • školarina	LAB
 b2:1717	B2	Suchaktion	el operativo de búsqueda	potražna akcija	LAB
-b2:1718	B2	Täfelung	el panel de pared • el revestimiento	drvena obloga • oplata	DE
+b2:1718	B2	Täfelung	el panel de pared • el revestimiento	zidni panel • obloga	DE
 b2:1719	B2	Tagebau	la minería a cielo abierto	površinski kop	DE
 b2:1720	B2	Tagegeld	las dietas	dnevnica	DE
 b2:1721	B2	Tagelohn	el salario diario	nadnica	DE
@@ -7782,13 +7782,13 @@ b2:1897	B2	Verhör	el interrogatorio	saslušanje • ispitivanje	DE
 b2:1899	B2	sich verhören	oír mal	krivo čuti	DE
 b2:1902	B2	Verleger	el editor	izdavač • nakladnik	DE
 b2:1904	B2	Vermächtnis	el legado • el testamento	oporuka • ostavština	DE
-b2:1906	B2	Vermögen	el patrimonio • la capacidad	imovina • imetak	DE
+b2:1906	B2	Vermögen	el patrimonio • la capacidad	imovina • sposobnost	DE
 b2:1908	B2	Vernehmung	el interrogatorio policial	saslušanje • ispitivanje	DE
 b2:1909	B2	Verrat	la traición	izdaja	DE
 b2:1910	B2	Vers	el verso	stih	DE
 b2:1911	B2	Versager	el fracasado	gubitnik	DE
 b2:1912	B2	Verschluss	el cierre • la cerradura	zatvarač • brava	LAB
-b2:1914	B2	verkommen	deteriorarse • descarriarse	propasti • zapustiti se • propadati	DE
+b2:1914	B2	verkommen	deteriorarse • descarriarse	propasti • zastraniti	DE
 b2:1915	B2	verkörpern	encarnar	utjeloviti • utjelovljivati	DE
 b2:1916	B2	verkraften	sobrellevar	podnijeti • preboljeti	DE
 b2:1919	B2	verleumden	difamar	klevetati • ocrniti	DE
@@ -7892,7 +7892,7 @@ b2:2088	B2	Zusage	la respuesta afirmativa	potvrdan odgovor	LAB
 b2:2090	B2	zusammenlegen	juntar	spojiti • sastaviti	LAB
 b2:2091	B2	zuschneiden	cortar a medida	krojiti • izrezati po mjeri	DE
 b2:2094	B2	zutrauen	creer capaz	smatrati sposobnim	LAB
-b2:2098	B2	Zuwendung	la ayuda económica • la atención	novčana pomoć • pažnja	LAB
+b2:2098	B2	Zuwendung	la ayuda económica • la atención	novčana pomoć • briga	LAB
 b2:2099	B2	zuwider	en contra de	protiv • protivno	LAB
 b2:2100	B2	zwanglos	espontáneo • informal	neusiljen • ležeran • neformalan	DE
 b2:2106	B2	Zwischenraum	el espacio intermedio	razmak • međuprostor	DE

@@ -945,3 +945,13 @@ nr	fails	vieta	spāņu	lēmums	bija	ir	iemesls	kas atzīmēja
 34688	mx	/kartites/545/sectionAccents/examples/3/lv/purple/0	el clavo	ielikts	Neelercher	Neelcheskäpp	Claude: 3. lasījums	CClaude
 37687	mx	/kartites/736/sectionAccents/comparison/0/meaning/purple/1	el alfiler	ielikts	Zeiger	Zär	Claude: 3. lasījums	CClaude
 20244	k-23	la disposición#8	El hotel pone bicicletas a disposición de los clientes.	ielikts	Cliente 	Clientë 	Claude: 3. lasījums	CClaude
+23569	k-27	despachar#8	El panadero despachó a veinte clientes en una hora.	ielikts	Clientë 	Clienten 	Claude: 3. lasījums	CClaude
+43716	vardi	a2:505	el vestíbulo • el pasillo	ielikts	Gank • Couloir	Entrée • Gank	noz2: Gank un Couloir abi ir gaitenis; trūkst „el vestíbulo” = priekšnams (LOD: Entrée = vestibule)	CClaude
+44240	vardi	a2:410	estrecho • apretado	ielikts	enk • knapp	schmuel • enk	noz2: LOD „knapp” = trūcīgs, tik tikko, nevis ciešs; „enk” sedz „apretado”, „schmuel” = šaurs	CClaude
+46460	vardi	b2:211	la composición • las existencias	ielikts	Bestand • Stock	Zesummesetzung • Bestand	noz2: Bestand un Stock abi ir krājums; trūkst „la composición” = sastāvs	CClaude
+46561	vardi	b2:1884	derrumbarse • decaer	ielikts	verfalen • zerfalen	zesummebriechen • verfalen	noz2: verfalen un zerfalen abi ir panīkt/sadalīties; trūkst „derrumbarse” = sabrukt	CClaude
+48281	vardi	b2:1396	seguir • observar	ielikts	observéieren • iwwerwaachen	verfollegen • observéieren	noz2: abi pašreizējie nozīmē novērot; trūkst „seguir” = izsekot	CClaude
+48456	vardi	b2:382	interpretar • señalar	ielikts	deiten • interpretéieren	deiten • hiweisen op	noz2: abi pašreizējie nozīmē iztulkot (LOD „deiten” = izskaidrot, interpretēt); trūkst „señalar” = norādīt	CClaude
+48496	vardi	b2:893	el contraste • la contradicción	ielikts	Géigesaz • Kontrast	Géigesaz • Widdersproch	noz2: abi pašreizējie nozīmē kontrasts; trūkst „la contradicción” = pretruna	CClaude
+50114	vardi	b2:1883	el derrumbe • la decadencia	ielikts	Verfall • Zerfall	Zesummebroch • Verfall	noz2: Verfall un Zerfall abi ir panīkums; „el derrumbe” = sabrukums (Zesummebroch lietots kursa kartītēs, LOD ir tikai darbības vārds zesummebriechen)	CClaude
+42398	vardi	a1:64	la bañera • el cuarto de baño	ielikts	Buedzëmmer • Bad	Buedbidden • Buedzëmmer	noz3: la bañera = vanna kā trauks: Buedbidden (LOD: Badewanne; tā arī rindā „la bañera”); „Bad” LOD ir pelde	CClaude

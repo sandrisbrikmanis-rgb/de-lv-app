@@ -194,3 +194,23 @@ nr	fails	vieta	spāņu	lēmums	bija	ir	iemesls	kas atzīmēja
 51577	vardi	c1:370	creíble • convincente	ielikts	trúverðugur	trúverðugur • sannfærandi	3. lasījums: trūka «pārliecinošs» (convincente)	CClaude
 51584	vardi	c1:378	responder de • avalar	ielikts	bera ábyrgð	bera ábyrgð • ábyrgjast	3. lasījums: trūka «galvot» (avalar)	CClaude
 51695	vardi	c1:523	cifrar • codificar	ielikts	dulkóða	dulkóða • kóða	3. lasījums: trūka «kodēt» (codificar)	CClaude
+43189	vardi	b2:25	empezar • forzar	ielikts	hefjast • opna	hefjast • brjóta upp	noz2: „opna” = atvērt; „forzar” = uzlauzt ir „brjóta upp” (tā arī kartītē „forzar”)	CClaude
+43624	vardi	a1:471	servir • quedar bien	ielikts	passa • henta	passa • fara vel	noz2: passa un henta abi nozīmē derēt; „quedar bien” = piestāvēt ir „fara vel” (tā arī kartītēs)	CClaude
+43810	vardi	a2:8	traer • ir a buscar	ielikts	sækja • ná í	koma með • sækja	noz2: abi pašreizējie nozīmē aiziet pakaļ; trūkst „traer” = atnest	CClaude
+43976	vardi	a2:211	el vaso • la taza	ielikts	bolli • krús	glas • bolli	noz2: krús un bolli abi ir krūze/tase; trūkst „el vaso” = glāze	CClaude
+44108	vardi	b2:85	la gracia • la belleza	ielikts	þokki • yndisþokki	þokki • fegurð	noz2: yndisþokki ir tas pats, kas þokki (grācija, pievilcība); „la belleza” = fegurð	CClaude
+46329	vardi	b2:435	la mugre • el barro	ielikts	skítur • óhreinindi	óhreinindi • drulla	noz2: abi pašreizējie nozīmē netīrumi; trūkst „el barro” = dubļi	CClaude
+47405	vardi	b1:824	el rendimiento • la cosecha	ielikts	arður • afrakstur	afrakstur • uppskera	noz2: arður un afrakstur abi ir ienesīgums; trūkst „la cosecha” = raža	CClaude
+49608	vardi	b2:227	el botín • el trofeo	ielikts	ránsfengur • bráð	ránsfengur • herfang	noz2: bráð = medījums (dzīvnieks); „el trofeo” = kara guvums, trofeja: herfang (rakstība Hunspell; nozīme avotos nav pārbaudīta)	CClaude
+49879	vardi	b2:550	minucioso • entrante	ielikts	ítarlegur • nákvæmur	ítarlegur • innkomandi	noz2: abi pašreizējie nozīmē pamatīgs; trūkst „entrante” = ienākošs (innkomandi vietējos avotos nav – pirms likšanas pārbaudīt)	CClaude
+50391	vardi	b2:1319	menor • menos	ielikts	minni • síður	minni • minna	noz2: „síður” = mazākā mērā; „menos” = mazāk (daudzums) ir „minna”	CClaude
+50785	vardi	b2:1883	el derrumbe • la decadencia	ielikts	hnignun • hrörnun	hrun • hnignun	noz2: hnignun un hrörnun abi ir panīkums; trūkst „el derrumbe” = sabrukums	CClaude
+50795	vardi	b2:1906	el patrimonio • la capacidad	ielikts	eignir • auður	eignir • geta	noz2: eignir un auður abi ir īpašums/bagātība; trūkst „la capacidad” = spēja	CClaude
+44869	vardi	b2:625	inflamar • entusiasmar	ielikts	kveikja í • vekja áhuga	kveikja í • hrífa	noz3: „vekja áhuga” ir tikai ieinteresēt; sajūsmināt ir „hrífa”	CClaude
+46529	vardi	b2:76	el escándalo • la aventura	ielikts	mál • ástarævintýri	hneykslismál • ástarævintýri	noz3: „mál” ir tikai „lieta”; afēra, skandāls ir „hneykslismál”	CClaude
+47196	vardi	b2:855	el cuidado • la tutela	ielikts	umhyggja • umönnun	umhyggja • forsjá	noz3: abi vārdi nozīmē gādību; trūkst „aizgādība” (la tutela)	CClaude
+47315	vardi	b2:1611	entusiasmarse • soñar	ielikts	hrífast • dásama	hrífast • láta sig dreyma	noz3: „dásama” ir slavināt; trūkst „sapņot” (soñar)	CClaude
+49572	vardi	b2:161	la ayuda estatal • el complemento	ielikts	styrkur • aðstoð	styrkur • uppbót	noz3: abi vārdi nozīmē atbalstu; trūkst „piemaksa” (el complemento)	CClaude
+50417	vardi	b2:1356	posterior • adicional	ielikts	síðari • eftir á	síðari • aukalegur • eftir á	noz3: trūkst nozīmes „papildu” (adicional)	CClaude
+50703	vardi	b2:1746	acertado • significativo	ielikts	hnitmiðaður • viðeigandi	hnitmiðaður • lýsandi	noz3: „viðeigandi” ir piemērots; trūkst „zīmīgs” (significativo)	CClaude
+50846	vardi	b2:2004	la junta directiva • el directivo	ielikts	stjórn • framkvæmdastjórn	stjórn • stjórnandi	noz3: abi vārdi nozīmē valdi; trūkst personas „vadītājs” (el directivo)	CClaude

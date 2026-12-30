@@ -91,3 +91,27 @@ nr	fails	vieta	spāņu	lēmums	bija	ir	iemesls	kas atzīmēja
 48219	vardi	b1:2598	el envío • el programa	ielikts	пратка	пратка • предаване	3. lasījums: trūkst el programa (raidījums)	CClaude
 48470	vardi	b1:3042	el vendaje • la asociación	ielikts	превръзка	превръзка • сдружение	3. lasījums: trūkst la asociación	CClaude
 50580	vardi	b2:1904	el legado • el testamento	ielikts	завещание	наследство • завещание	3. lasījums: trūkst el legado (mantojums)	CClaude
+43079	vardi	b1:2755	el lápiz • el instrumento de escritura	ielikts	молив • писалка	молив • пособие за писане	noz2: „el instrumento de escritura” ir jebkurš rakstāmais; писалка ir tikai pildspalva	CClaude
+43645	vardi	a2:580	el plato • el tribunal	ielikts	ястие • ядене	ястие • ядене • съд	noz2: trūkst „el tribunal” (tiesa) – съд; ястие un ядене abi ir ēdiens	CClaude
+43804	vardi	a2:116	abrirse • salir	ielikts	отварям се • отворя се	отварям се • отворя се • изгрявам • изгрея	noz2: trūkst „salir” (uzlēkt, par sauli)	CClaude
+44504	vardi	a2:65	encender • contratar	ielikts	включвам • включа	включвам • включа • наемам (на работа)	noz2: trūkst „contratar” (pieņemt darbā); kartītēs contratar = наемам (на работа)	CClaude
+44575	vardi	b2:1796	parafrasear • reescribir	ielikts	описвам • опиша	перифразирам • пренаписвам • пренапиша	noz2: nav ne „parafrasear”, ne „reescribir” (pārrakstīt); описвам ir „describir”	CClaude
+44672	vardi	a2:5	entregar • devolver	ielikts	предавам • предам • подавам • подам	предавам • предам • връщам • върна • подавам • подам	noz2: trūkst „devolver” (atdot) – връщам	CClaude
+45491	vardi	b1:2365	prepararse • armarse	ielikts	подготвям се • подготвя се	подготвям се • подготвя се • въоръжавам се • въоръжа се	noz2: trūkst „armarse” (bruņoties)	CClaude
+45694	vardi	b1:213	expedir • exponer	ielikts	издавам • издам	издавам • издам • излагам • изложа	noz2: trūkst „exponer” (izstādīt)	CClaude
+46343	vardi	b1:1797	el billete • la suerte	ielikts	жребий • лотариен билет	жребий • лотариен билет • съдба	noz2: „la suerte” (liktenis) skaidri nav: жребий ir loze, tikai pārnesti liktenis	CClaude
+47086	vardi	b2:1122	engañar • traicionar	ielikts	мамя • измамвам • измамя	мамя • измамвам • измамя • предавам • предам	noz2: trūkst „traicionar” (nodot, pievilt); visi trīs vārdi ir „engañar”	CClaude
+47116	vardi	b2:418	la espina • el aguijón	ielikts	трън • бодил	трън • жило	noz2: „el aguijón” (dzelonis) ir жило; бодил ir ērkšķis vai dadzis, tātad tā pati pirmā nozīme	CClaude
+47245	vardi	b1:2626	hundirse • bajar	ielikts	потъвам • потъна	потъвам • потъна • спадам • спадна	noz2: trūkst „bajar” (kristies)	CClaude
+48329	vardi	b1:2784	el tramo • la distancia	ielikts	участък • отсечка	участък • отсечка • разстояние	noz2: trūkst „la distancia” (attālums)	CClaude
+48755	vardi	b2:1348	el énfasis • la reimpresión	ielikts	подчертаване • акцент	подчертаване • акцент • препечатване	noz2: trūkst „la reimpresión” (pārdruka)	CClaude
+48996	vardi	b2:1176	secuestrar • tomar como rehén	ielikts	отвличам • отвлека	отвличам • отвлека • вземам за заложник • взема за заложник	noz2: trūkst „tomar como rehén” (saņemt par ķīlnieku)	CClaude
+49369	vardi	b2:183	el gusto • la voluntad	ielikts	желание • воля	удоволствие • желание • воля	noz2: trūkst „el gusto” (patika); желание un воля abi ir „la voluntad”	CClaude
+49632	vardi	b2:497	noble • excelso	ielikts	благороден • знатен	благороден • възвишен • знатен	noz2: trūkst „excelso” (cildens) – възвишен; знатен ir tikai dižciltīgs	CClaude
+49696	vardi	b2:605	vanidoso • superficial	ielikts	суетен • празен	суетен • повърхностен • празен	noz2: „superficial” (sekls) ir повърхностен; празен ir „tukšs”	CClaude
+49890	vardi	b2:911	la importancia • la validez	ielikts	значение • значимост	значение • значимост • валидност	noz2: „la validez” (derīgums, spēkā esamība) nav iztulkots; latviešu ailē gan ir „nozīmība”, tāpēc jāizlemj, vai pielikt	CClaude
+50441	vardi	b2:1679	el dicho • la sentencia	ielikts	поговорка • изречение • присъда	поговорка • присъда	noz2: изречение ir teikums (gramatikā) un neatbilst ne izteicienam, ne spriedumam	CClaude
+50581	vardi	b2:1906	el patrimonio • la capacidad	ielikts	имущество • състояние	имущество • състояние • способност	noz2: trūkst „la capacidad” (spēja); имущество un състояние abi ir īpašums, bagātība	CClaude
+43145	vardi	a1:22	respetar • observar	ielikts	уважавам • спазвам • спазя • внимавам	уважавам • спазвам • спазя	noz3: внимавам ir „uzmanīties”, neatbilst ne „cienīt”, ne „ievērot”; observar sedz спазвам	CClaude
+47888	vardi	b2:194	la explotación minera • el pozo minero	ielikts	мина • рудник	мина • шахта	noz3: trūkst „el pozo minero” (šahta) – шахта; мина un рудник abi ir raktuves	CClaude
+50015	vardi	b2:1094	acercarse • abordar	ielikts	залавям се • заловя се (за работа)	приближавам се • приближа се • залавям се • заловя се (за работа)	noz3: trūkst „acercarse” (pieiet klāt)	CClaude

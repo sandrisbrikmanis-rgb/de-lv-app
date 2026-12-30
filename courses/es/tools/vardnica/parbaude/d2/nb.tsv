@@ -144,3 +144,29 @@ nr	fails	vieta	spāņu	lēmums	bija	ir	iemesls	kas atzīmēja
 50279	vardi	b2:1433	la partícula • el grano	ielikts	partikkel	partikkel • korn	3. lasījums: trūka graudiņa	CClaude
 50595	vardi	b2:1906	el patrimonio • la capacidad	ielikts	formue	formue • evne	3. lasījums: trūka spējas; „formue” ir tikai īpašums	CClaude
 51231	vardi	c1:173	el desconcierto • la turbación	ielikts	forlegenhet	forvirring • forlegenhet	3. lasījums: trūka apjukuma (el desconcierto)	CClaude
+42867	vardi	a2:74	el anuncio • el aviso	ielikts	annonse • kunngjøring • anmeldelse	annonse • kunngjøring	noz2: „anmeldelse” ir recenzija vai iesniegums policijā, neatbilst nevienai nozīmei	CClaude
+42888	vardi	a1:64	la bañera • el cuarto de baño	ielikts	bad • baderom	badekar • baderom	noz2: „bad” parasti ir vannas istaba, vanna (la bañera) neskaidra; kartītē un rindā 49060 „badekar”	CClaude
+43557	vardi	a1:660	cómo • cuánto	ielikts	hvordan • hvor	hvordan • hvor mye	noz2: „hvor” viens pats ir „kur”; cik (cuánto) = „hvor mye”, tā arī rindā 43558	CClaude
+44053	vardi	a2:193	la cinta • el cordón	ielikts	bånd • tape	bånd • snor	noz2: trūkst auklas (el cordón): „bånd” un „tape” abi ir lente; rindā 44543 „snor”	CClaude
+44603	vardi	b2:1796	parafrasear • reescribir	ielikts	omskrive • beskrive	omskrive • skrive om	noz2: „beskrive” ir „aprakstīt, attēlot”, neatbilst ne parafrasear, ne reescribir; pārrakstīt = „skrive om”	CClaude
+45345	vardi	a2:1575	lejano • amplio	ielikts	langt • vid	fjern • vid	noz2: lejano ir īpašības vārds; „langt” ir apstākļa vārds „tālu”; kartītēs un rindā 44187 „fjern”	CClaude
+46213	vardi	b2:2003	el saliente • la ventaja	ielikts	forsprang • fordel	framspring • forsprang	noz2: trūkst izciļņa (el saliente): „forsprang” un „fordel” abi ir pārsvars, priekšrocība	CClaude
+47004	vardi	b2:855	el cuidado • la tutela	ielikts	omsorg • velferd	omsorg • vergemål	noz2: „velferd” ir labklājība; la tutela (aizgādība) = „vergemål”	CClaude
+47905	vardi	b1:711	meter • insertar	ielikts	stikke inn • putte i lomma	putte inn • stikke inn	noz2: „putte i lomma” ir tikai „iebāzt kabatā”, meter ir vispārīgs „ielikt”	CClaude
+47981	vardi	b2:479	pasar por • completar	ielikts	gjennomgå • oppleve	gjennomgå • fullføre	noz2: trūkst „pabeigt” (completar): „gjennomgå” un „oppleve” abi ir pārdzīvot; kartītē „fullføre”	CClaude
+48800	vardi	b2:1761	atropellar • dar una pasada	ielikts	kjøre over • kjøre ned	kjøre over • stryke over	noz2: trūkst „pārvilkt pāri (ar otu)” (dar una pasada): abi esošie ir notriekt; zviedru sarakstā jau „stryka över”	CClaude
+49400	vardi	b2:205	el protector • el/la guardia	ielikts	beskytter • forsvarer	beskytter • vakt	noz2: trūkst sarga (el/la guardia): „forsvarer” ir aizstāvis; kartītēs sargs ir „vakt”	CClaude
+49749	vardi	b2:666	aplastar • oprimir	ielikts	knuse • overvelde	knuse • undertrykke	noz2: „overvelde” ir pārņemt, pārmākt; oprimir = „undertrykke”, tā arī kartītē	CClaude
+43113	vardi	b1:2755	el lápiz • el instrumento de escritura	ielikts	blyant • stift	blyant • skrivesaker	noz3: „stift” ir spraudīte vai grafīta serdenis; trūkst „rakstāmais”	CClaude
+43676	vardi	a2:580	el plato • el tribunal	ielikts	rett • måltid	rett • domstol	noz3: „måltid” ir maltīte, ne ēdiens; tiesai labāk nepārprotams „domstol”	CClaude
+44822	vardi	a2:647	el hogar • el refugio	ielikts	hjem • bolig	hjem • tilfluktssted	noz3: abi vārdi nozīmē mājokli; trūkst „patversme” (el refugio)	CClaude
+45513	vardi	b2:589	aprender • ensayar	ielikts	innøve • øve inn	lære inn • øve inn	noz3: „innøve” un „øve inn” ir viens un tas pats vārds; „iemācīties” ir „lære inn”	CClaude
+47123	vardi	b2:1611	entusiasmarse • soñar	ielikts	sverme • være begeistret	sverme • være begeistret • drømme	noz3: trūkst nozīmes „sapņot” (soñar)	CClaude
+47213	vardi	b1:824	el rendimiento • la cosecha	ielikts	avkastning • utbytte	avkastning • avling	noz3: trūkst nozīmes „raža” (la cosecha); „utbytte” ir peļņa, ieguvums	CClaude
+49426	vardi	b2:255	el examinador • el auditor	ielikts	revisor • kontrollør	eksaminator • revisor	noz3: trūkst nozīmes „eksaminētājs”; „kontrollør” ir kontrolieris	CClaude
+49613	vardi	b2:443	irrumpir • exigir	ielikts	trenge seg fram • bryte gjennom • kreve	trenge inn • bryte gjennom • kreve	noz3: „trenge seg fram” ir spraukties uz priekšu; ielauzties ir „trenge inn”	CClaude
+49873	vardi	b2:853	el/la dirigente • el/la activista	ielikts	tillitsvalgt • aktivist	leder • aktivist	noz3: „tillitsvalgt/tillitsvald” ir arodbiedrības uzticības persona, ne vadītājs (el dirigente)	CClaude
+50220	vardi	b2:1356	posterior • adicional	ielikts	etterfølgende • i ettertid	etterfølgende • supplerende • i ettertid	noz3: trūkst nozīmes „papildu” (adicional)	CClaude
+50435	vardi	b2:1654	la edición especial • la emisión especial	ielikts	særutgave • spesialutgave	særutgave • spesialsending	noz3: abi vārdi nozīmē izdevumu; trūkst „speciālraidījums” (la emisión especial)	CClaude
+50503	vardi	b2:1746	acertado • significativo	ielikts	treffende • rammende	treffende • betegnende	noz3: abi vārdi nozīmē „trāpīgs, precīzs”; trūkst „zīmīgs” (significativo)	CClaude
+51265	vardi	c1:236	los gastos de explotación • los costes de producción	ielikts	driftskostnader • driftsutgifter	driftskostnader • produksjonskostnader	noz3: abi vārdi nozīmē ekspluatācijas izdevumus; trūkst „ražošanas izmaksas”	CClaude
