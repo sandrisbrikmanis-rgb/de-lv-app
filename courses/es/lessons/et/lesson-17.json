@@ -23,12 +23,12 @@
       {
        "id": "d.3",
        "es": "¿Con qué cava el hoyo?",
-       "lv": "Millega ta augu kaevab?"
+       "lv": "Millega ta auku kaevab?"
       },
       {
        "id": "d.4",
        "es": "Cava el hoyo con la pala de cavar.",
-       "lv": "Ta kaevab augu labidaga."
+       "lv": "Ta kaevab auku labidaga."
       },
       {
        "id": "d.5",
@@ -195,7 +195,7 @@
       {
        "id": "v.13",
        "es": "barrer",
-       "lv": "luudaga pühkima",
+       "lv": "luuaga pühkima",
        "ipa": "baRRER"
       },
       {
@@ -351,7 +351,7 @@
       {
        "id": "v.39",
        "es": "la prima",
-       "lv": "nõbutüdruk",
+       "lv": "nõbu, onutütar, täditütar",
        "ipa": "la PRIma"
       }
      ]
@@ -533,12 +533,12 @@
      "items": [
       {
        "id": "g7.1",
-       "lv": "*barrer* ja *limpiar* võivad mõlemad tähendada pühkima, aga neid kasutatakse erinevalt."
+       "lv": "*barrer* ja *limpiar* võivad mõlemad tähendada „pühkima”, aga neid kasutatakse erinevalt."
       },
       {
        "id": "g7.2",
        "es": "barrer",
-       "lv": "luudaga pühkima"
+       "lv": "luuaga pühkima"
       },
       {
        "id": "g7.3",
@@ -813,7 +813,7 @@
       {
        "id": "t.25",
        "type": "translate",
-       "lv": "Vend läheb isaga, emaga, õpetajaga, onuga, tädiga, nõbupoisiga, nõbutüdrukuga.",
+       "lv": "Vend läheb isaga, emaga, õpetajaga, onuga, tädiga, onupojaga, onutütrega.",
        "es": "El hermano va con el padre, con la madre, con el profesor, con el tío, con la tía, con el primo, con la prima."
       }
      ]

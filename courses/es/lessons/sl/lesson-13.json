@@ -58,12 +58,12 @@
       {
        "id": "d.10",
        "es": "Cada mano tiene cinco dedos.",
-       "lv": "Vsaka dlan ima pet prstov."
+       "lv": "Vsaka roka ima pet prstov."
       },
       {
        "id": "d.11",
        "es": "Las dos manos tienen diez dedos.",
-       "lv": "Obe dlani imata deset prstov."
+       "lv": "Obe roki imata deset prstov."
       },
       {
        "id": "d.12",
@@ -134,7 +134,7 @@
       {
        "id": "v.7",
        "es": "la mano, las manos",
-       "lv": "dlan, dlani",
+       "lv": "roka (dlan), roke (dlani)",
        "ipa": "la MAno, las MAnos"
       },
       {
@@ -757,25 +757,25 @@
       {
        "id": "t.11",
        "type": "translate",
-       "lv": "Koliko prstov ima dlan?",
+       "lv": "Koliko prstov ima roka?",
        "es": "¿Cuántos dedos tiene la mano?"
       },
       {
        "id": "t.12",
        "type": "translate",
-       "lv": "Dlan ima pet prstov.",
+       "lv": "Roka ima pet prstov.",
        "es": "La mano tiene cinco dedos."
       },
       {
        "id": "t.13",
        "type": "translate",
-       "lv": "Koliko prstov imata dve dlani?",
+       "lv": "Koliko prstov imata dve roki?",
        "es": "¿Cuántos dedos tienen las dos manos?"
       },
       {
        "id": "t.14",
        "type": "translate",
-       "lv": "Dve dlani imata deset prstov.",
+       "lv": "Dve roki imata deset prstov.",
        "es": "Las dos manos tienen diez dedos."
       },
       {
@@ -898,7 +898,7 @@
       {
        "id": "t.33",
        "type": "translate",
-       "lv": "Naredite dva koraka in potem obstanite!",
+       "lv": "Naredite dva koraka in potem ostanite stoje!",
        "es": "¡Dé dos pasos y después quédese de pie!"
       }
      ]

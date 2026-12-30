@@ -23,7 +23,7 @@
       {
        "id": "d.3",
        "es": "En los muros hay ventanas y puertas.",
-       "lv": "Í múrunum eru gluggar og hurðir."
+       "lv": "Í múrunum eru gluggar og dyr."
       },
       {
        "id": "d.4",
@@ -324,7 +324,7 @@
       {
        "id": "v.32",
        "es": "el lobo",
-       "lv": "úlfur",
+       "lv": "úlfurinn",
        "ipa": "el LObo"
       },
       {
@@ -342,7 +342,7 @@
       {
        "id": "v.35",
        "es": "el vaso",
-       "lv": "glas",
+       "lv": "glasið",
        "ipa": "el BAso"
       },
       {
@@ -354,13 +354,13 @@
       {
        "id": "v.37",
        "es": "el gato",
-       "lv": "köttur",
+       "lv": "kötturinn",
        "ipa": "el GAto"
       },
       {
        "id": "v.38",
        "es": "meterse",
-       "lv": "skríða undir",
+       "lv": "skríða inn, skríða undir",
        "ipa": "meTERse"
       },
       {
@@ -378,7 +378,7 @@
       {
        "id": "v.41",
        "es": "la calle",
-       "lv": "gata",
+       "lv": "gatan",
        "ipa": "la KAje"
       }
      ]
@@ -529,7 +529,7 @@
       {
        "id": "g5.5",
        "es": "en el piso",
-       "lv": "í íbúðinni (en rennur ekki saman við greininn)"
+       "lv": "í íbúðinni (forsetningin en rennur ekki saman við greininn)"
       }
      ],
      "id": "g-al"
@@ -795,7 +795,7 @@
       {
        "id": "t.3",
        "type": "translate",
-       "lv": "Hvar eru gluggar og hurðir?",
+       "lv": "Hvar eru gluggar og dyr?",
        "es": "¿Dónde hay ventanas y puertas?"
       },
       {
