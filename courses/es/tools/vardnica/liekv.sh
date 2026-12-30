@@ -1,0 +1,1 @@
+cd /home/claude/w/sv-es/courses/es/tools/vardnica; for l in "$@"; do (python3 liec2.py $l > /home/claude/w/esv/$l/liec.log 2>&1; echo "beidzu $?" >> /home/claude/w/esv/$l/liec.log) & [ $(jobs -r | wc -l) -ge 6 ] && wait -n; done; wait

@@ -1,0 +1,1 @@
+cd /home/claude/w/sv-es; git add courses/es/{cards,lang,variants,tools/vardnica,lessons/gramatika}; git commit -qm "Spāņu kurss: kartīšu, gramatikas un vārdu saraksta vārdnīcu pārbaude $1"; git fetch -q; git push -q origin HEAD:spanu-valoda && git log --oneline -1; git status -sb | head -2

@@ -1,0 +1,119 @@
+# 1/nav.tsv
+Kamäinsfeeër	2507,2545,2623,2642	LOD ir tikai Schaarschtechbotzer; salikums „Kamäinsfeeër” citur nav atrasts, varētu būt reģionāls → B
+Léierer	434…2777 (sk. ieteikumi.tsv)	LOD vīriešu formas nav, Hunspell to pieļauj → B; ja maina, tad visās rindās reizē
+Uerdnungszuel	2495,2585,2586	LOD tikai Ordinalzuel, bet paša kursa kartītēs k-21, k-23 lietots Uerdnungszuel → B
+onzeideg	1791,1827,1871,1873,1884	LOD ir zeideg, „onzeideg” nav; regulārs atvasinājums, lietots arī kartītē k-21; atstāt
+hisetzen, histellen	2389,2430	LOD atsevišķa šķirkļa nav (ir hikommen); lietoti kartītē k-01; atstāt
+Kan (jarra)	2212,2214,2216,2243,2245,2287,2290	LOD Kan = piena/degvielas kanna, krūze = Krou m. (Kréi); vardi.tsv a2:758 jarra = Kan; otra avota maiņai nav
+spatz maachen (sacar punta)	545,579,581,702,960,1047,1048	saprotami; LOD zīmuļa asināšanai ir spëtzen; vai mainīt, izlemj 2. palīgs
+asw.	83,1288	LOD nav; saīsinājuma forma nav pārbaudīta
+Dëschluucht, Steenhaus, Motorradsmarken, Zongeschléi, Aussoesaz, Froesaz, Sazmelodie u. c. salikteņi	1222,1268,1321,2611,2823 u. c.	LOD salikteņa nav, bet daļas ir; atstāt
+
+# d2/1/nav.tsv
+Raséierer	193, 194, 199, 26128, 29506, 29507, 29508, 29509, 29510, 29515, 29519, 29521, 29523, 29525, 29529	LOD tikai Raséierapparat (elektriskais); skuveklis vispār nav apstiprināts
+Waldhorn	8266, 8267, 8269, 8271, 8273, 8281, 8282, 30476	nav nevienā avotā (mežrags)
+Geschworene	6765, 6766, 6770, 6772, 6780, 6781, 6782, 29632, 29634, 29636, 29639, 29640, 29641	nav nevienā avotā (zvērinātie)
+Schlofrack	7563, 7564, 7566, 7567, 7569, 7571, 7578, 30031, 30034, 30035, 30037, 30039, 30040	nav nevienā avotā (rītakleita)
+Welp	12683, 12684, 32672, 32686	nav nevienā avotā; LOD Jongt = mazulis
+Gehëllef	13082, 13083, 32921	nav nevienā avotā (palīgs)
+Schëmpfwuer	23387, 24169, 24170, 24172, 24174, 24176, 24184, 38123, 38124, 38125, 38126, 38129	nav nevienā avotā; LOD lamuvārdam vārda nav, Fluch = lāsts
+beanspruch	24112, 24115, 24118, 24127, 38090	nav nevienā avotā; LOD Usproch
+Beherberg	24359, 24360, 24366, 24374	nav nevienā avotā
+Bürgschaft	23827, 23830, 23833, 23835, 23842, 37958, 37961, 37962, 37963, 37964	nav nevienā avotā; LOD Kautioun (jau blakus)
+Verofreech	9520, 9521, 9523, 9525, 9527, 9535, 31049, 31050, 31052, 31054, 31060	nav nevienā avotā; LOD ievadīt zāles = aginn; lietvārds neskaidrs
+Behörd	25272, 25289, 36851, 36852, 36853, 36854, 36860, 36864, 36867, 38623, 38625, 38627, 38628, 38629, 38633, 38635, 38637, 38638, 38640, 38642, 38644, 38647	nav nevienā avotā; LOD Agence, Administratioun
+hifalen	41092	nav nevienā avotā; LOD falen, trëllen
+proppevoll	23235	nav nevienā avotā
+Leitfaden	47407	nav nevienā avotā; LOD Fuedem → Leitfuedem?
+Trophee	48937	nav nevienā avotā (LOD trofejas nav)
+Kasper	20578, 20579, 20580, 20585, 20586, 20593	āksts: nav nevienā avotā; LOD Clown
+Soustractioun	3939, 3943, 3944, 3949, 7750, 28238	LOD nav neviena; kursā divas rakstības — vienādot
+Edelmetall	7090, 10847	LOD atļauj edel un eedel; kursā jaukti
+Stade	2662, 3368, 3491, 3492, 3496	LOD tikai Stadion; „Stade” zina pareizrakstības rīks; kursā jaukti
+Onebenheet	2377	nav nevienā avotā (nelīdzenums)
+Dompeg	19400, 19401, 19402, 19405, 19407, 19415, 47741	LOD dompeg = tikai tveicīgs; nozīme „dobjš (skaņa)” nav apstiprināta
+Zréck	8190, 8192, 8197, 8205, 17652, 17653, 17656, 17659, 17661, 17662, 17663, 17664, 17667, 17668, 17670, 18127, 18128, 18129, 18133, 18135, 18142, 18145, 18577, 18578, 18658, 20863, 20864, 20866, 20870, 20871 …	LOD tikai zeréck; „zréck” zina pareizrakstības rīks (variants?)
+erausragend	24322, 24325, 24329, 24336	nav nevienā avotā; LOD formidabel
+enteren	11629, 11631, 11635, 11644, 32181, 32182, 32187, 32192, 32195, 32201	nav nevienā avotā (abordāža)
+Pächter	11930	nav nevienā avotā; LOD ir pachten
+Kondukter	41602, 41624	„gesäit aus wéi …“: vai luksemburgiski tāds vārds ir
+Fug	13548, 13550, 13554, 13563, 13565, 33040, 33043, 33051	mūzikas fūga: LOD nav
+Gumm	2395, 2396, 2397, 2400, 2402, 2410, 2413	dzēšgumija siev. dz.: LOD Gumm = tikai aukslējas, Gummi (vīr. dz.) = gumija
+Laster	12174, 12175	LOD nav; dzimte (en deiert Laster) nepārbaudāma
+Spaltung	13320, 13323, 13328, 13335, 48395	nav nevienā avotā; LOD Trennung
+Betäubung	48932	nav nevienā avotā; LOD Narkos
+Kostbar	7088, 7089, 7095, 7103, 29837, 29841, 29844	zina tikai pareizrakstības rīks; LOD wäertvoll
+Virschoss	12823	zina tikai pareizrakstības rīks; LOD Avance
+Personalakt	49810	LOD Akt nav lietas mape (Dossier)
+gewäert.	10362	žēlastību piešķīra: LOD accordéieren, bewëllegen
+
+# d2/2/nav.tsv
+Posch	822,948,1055,1056,1062,1063,2478,2486,5877,9933,11000,11649,11652,12447,12453,15002,15836,16000,16014,21777,21783,22955,22957,26504,26552…	uzdots Posch (kabata) → Täsch, bet šajos tekstos Posch visur ir rokassomiņa (bolso); LOD Posch = Handtasche, Täsch = kabata. NEMAINĪTS
+Pann	535,8942,8943,8949,8980,8981,26284,30784,30799,43554,49086	uzdots Pann (virtuves) → Pan, bet šeit Pann visur ir bojājums (avería); LOD Pann = Panne. NEMAINĪTS
+Rumpf	29556,29557,29558,29562,29567,29570,29571,29576	kuģa korpuss (29556–29576): LOD nav ne Rumpf, ne cita vārda šai nozīmei; Uewerkierper neder. NEMAINĪTS
+Undriff	20787,20788,20790,20794,20795,20802,21585,21586,21590,21593,21600	dzinējspēks: LOD ir Driff (Elan, Antrieb) un undreiwen, bet lietvārda Undriff nav; vai Driff der teikumos, neskaidrs
+nosiichteg	21338,21339,21341,21343,21345,21353,21356,36778,36779,36780,36782,36784,36785	iecietīgs: LOD nav; tuvākie gedam, mëll
+Utensilien	20825,20826,20828,20832,20833,20840,20842,36538,36539,36540,36542,36543,36545,36546	piederumi: LOD nav nevienas formas (ne Ustensil); pareizrakstības rīks pazīst
+Klangfaarf	20654,20655,20657,20661,20662,20669,36453,36454,36458,36459,36461	tembrs: LOD dod Timber (m.); salikums pats par sevi saprotams
+vereitel(en|t|te)	24473,24474,24477,24479,24481,24488,24489,38207,38210,38212,38214,38217	izjaukt: LOD nav; ir verhënneren, ofwieren
+enth(iewen|uewen)	21452,21453,21455,21457,21460,21467,36876,36878,36880,36883,36886	atcelt no amata: LOD nav; ir revoquéieren, entloossen
+Behörden	25272,25289,36851,36852,36853,36854,36860,36864,36867,38623,38625,38627,38628,38629,38633,38635,38637,38638,38640,38642,38644,38647	iestāde: LOD nav; ir Verwaltung, Autoritéit
+schweigen	1585,3611,3612,3618,3626,23238,23239,23241,23243,23246,23253,23254,28038,28042,28045	klusēt: LOD nav; tikai pareizrakstības rīks; ir „näischt soen, roueg sinn”, Rou
+schlussfolgeren	11002,11003,11006,11017,13355,15980,15981,15982,15987,15995,34126,34128,34132,34135	secināt: LOD nav; ir zeréckbehalen
+gewaltsam	11298	vardarbīgs: LOD nav (ne gewaltsam, ne gewalttäteg); ir brutal, hefteg
+schiedegen	8382,8384,8386	ēnains: LOD nav; ir tikai Schiet; darbības vārds schiedegen = kaitēt
+Vizebuergermeeschter|Vizebuergermeeschtesch	24245,24246,24250,24260,24261	LOD vicemērs = Schäffen (m./f.); nosaukuma maiņa skartu 5 rindas ar etimoloģiju
+Ermëttler|Ermëttlerin	22041,22042,22043,22046,22048,22056	izmeklētājs: LOD ir Enquêteur; Ermëttler nav
+Somen	2690,23185,27508	LOD Som bez daudzskaitļa (2690, 23185, 27508 ir dsk. Somen/Some)
+Zebrasträifen	11716,11717,12300	LOD ir abas: Zeebrasträifen (pamatforma) un Zebrasträifen
+Empfängnis	21566,21567,21569,21571,21573,21581	LOD nav; pazīstams tikai kā svētku nosaukums
+Léin	7246,8175,12047,12048,12049,12051,12055,12062,32409,32411,32413,32417,32421	atzveltne: LOD Léin ir tikai Loun dsk.; atzveltnei dod Réck
+Doubel	1977,1980,1983,1992,27148,27150,27153	dublieris filmā: LOD nav; ir Stuntman
+Uleedung	22855,43156	pamācība: LOD dod Gebrauchsanweisung, Beschreiwung
+Knachebroch	46329	LOD dod Broch, Fraktur; salikums saprotams
+Korsett	49712	LOD nav (arī Corset nav)
+Déiwin	9926,31300	zagle: LOD nav; tikai pareizrakstības rīks
+verloossent	25582	LOD divdabis ir verlooss; locītā forma nav apstiprināta
+Opprall	1673,1674,1677,1679,1681,1688,26938,26942,26944,26946,26947,44305	trieciens: LOD dod Schock; Opprall nav
+Bau-Autorisatioun|Schalt-Hiewel|Feld-Spidol|Raséier-Schaum|Mëllech-Schaum	37224,37288,37413,37568	defise salikumā: LOD šo salikumu nav; līdzīgos raksta kopā
+
+# d2/3/nav.tsv
+Dréckknapp	20369, 20370, 20372, 20376, 20377, 20384, 20386	LOD dod Knicks (siev. dz., press stud); „Dréckknapp” nav nevienā avotā, bet saliktenis ir saprotams
+Trombonn (saspraude)	5397, 5398, 5401, 5403, 5405, 5412, 5414, 22335, 22336, 37237, 37247, 38168, 38169, 38178	LOD Trombonn = tikai mūzikas instruments; saspraude LOD ir Bürosklamer, Klamer (nozīme no franču trombone iespējama)
+Schaumstoff	23029, 23030, 23032, 23034, 23037, 23044, 23047, 37572, 37574, 37576, 37578, 37581, 37583, 37585	nav nevienā avotā; LOD: Schaumgummi (foam rubber)
+verleeden (apnikt)	21870, 21871, 21885, 37063, 37072	LOD verleeden = tikai „verleiten” (kārdināt); nozīme „apnikt” nav apstiprināta
+erwiederen (atbildēt ar to pašu)	19514, 19516, 19520, 19522, 19529	LOD erwiederen = tikai „ausschimpfen” (bārt); droša aizstājēja LOD nav
+verwiedert	23846, 23848, 23852, 23854, 23861, 37972, 37977, 37979, 37982	nav nevienā avotā (vējā un saulē iededzis)
+Rat (maksājuma daļa)	17557, 18811, 18820, 31182, 31183, 31190, 31195, 31205, 35575, 35587	LOD Rat = tikai žurka (tā arī nr 47129); maksājuma daļai droša vārda LOD neatradu
+Rous (kvēpi)	47216	LOD Rous = tikai roze; kvēpi LOD nav atrodami (Rous/Rouss?)
+Gesiicht (redze)	6056	LOD Gesiicht = tikai seja; redze = Vue, bet šeit Vue jau ir otrajā nozīmē
+Uleenen	25233, 25234, 25235, 25248	LOD nav; piesliet LOD ir „stäipen”, „leeën un”
+Plouschar	25499, 25501, 25504, 25506, 25514, 38756, 38758, 38760, 38765	nav nevienā avotā (LOD ir tikai Plou)
+Aschenputtel	43519	nav nevienā avotā; vācu vārds?
+Bernstein	45312	nav nevienā avotā; vācu vārds?
+Gehorsam	46003	nav nevienā avotā; LOD ir tikai darbības vārds follegen
+Karneval	45925	LOD ir tikai Fuesent (zina pareizrakstības rīks)
+Kéider	46333	nav nevienā avotā (ēsma)
+keesch	46294	nav nevienā avotā (šķīsts)
+nicken	44375	nav nevienā avotā (pamāt ar galvu)
+notzbar	46980	nav nevienā avotā (izmantojams); LOD tuvākais asazfäeg vai apraksts ar benotzen
+bewiirten	45331	nav nevienā avotā (pacienāt)
+Lekter	44863	LOD nav (lektors)
+Verbeugung	18659, 18661, 18665, 18674, 35499, 35503, 35512	nav nevienā avotā; LOD ir tikai darbības vārds verneigen
+Kläger	21072	nav nevienā avotā (prasītājs tiesā)
+Lotse	24644, 24647, 24650, 24659	nav nevienā avotā (locis)
+Dénger	15545, 22288, 22289, 22293, 22295, 22303, 37214, 37218, 37220, 37223	LOD kā „kalps” nav (Dénger = lietas, dsk. no Déngen)
+Ongnod	23371, 23372, 23374, 23376, 23378, 23386	nav nevienā avotā (nežēlastība)
+Schwéierhéiereg	24245, 24247, 24251, 24260	nav nevienā avotā (pakurls)
+Deck (kuģa klājs)	11376, 11377, 11631, 19457, 32070, 32079, 32182, 35920, 35922, 35923, 35925, 35931, 49085	lietvārda LOD nav (tikai decken); dzimte neapstiprināta
+Respekt afléissen	24682, 24684, 24697	LOD afléissen = tikai „tikt ņemtam vērā”; iedvest cieņu — kalks?
+Pier	47444	nav LOD (mols)
+Spaltung	13320, 13323, 13328, 13335, 48395	nav nevienā avotā; LOD: Trennung
+Haft	50911, 50912	lietvārda LOD nav (apcietinājums)
+Box (kaste ar vāku)	45366	LOD Box = bikses, skaļrunis, boksa nodalījums; kaste nav
+duerchquéieren, iwwerquéieren	23333, 23334, 23339, 23341, 23346, 23348, 25366, 25367, 25370, 25375, 25381, 38701	nav nevienā avotā (šķērsot)
+Fuerer	43687	LOD tikai Chauffer (zina pareizrakstības rīks)
+iergendwouhin	39218, 41085, 43843	LOD: variants anzwouschhin (abas atļautas), pārbaudīts tikai šādi
+avancéiert (vēlā stadijā)	50857	LOD avancéiert = tikai „frühreif”; „progresējis” ir fortgeschratt, evoluéiert
+Beut, Lieutenant, opsichen, méintlech, Mieder, Hannerhalt, Entschlossenheet	–	lietotāja bibliotēkā atzīmēti „LOD.lu: vārds un nozīme”, bet LOD meklētājs tos šodien neatrod; tulkojumi izskatās pareizi, tāpēc nelaboju
+
