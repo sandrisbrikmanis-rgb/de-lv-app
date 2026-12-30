@@ -113,7 +113,7 @@
       {
        "id": "d.21",
        "es": "Meto la leña en la estufa.",
-       "lv": "Meto a lenha no fogão."
+       "lv": "Meto a lenha na salamandra."
       },
       {
        "id": "d.22",
@@ -264,7 +264,7 @@
       {
        "id": "v.22",
        "es": "la estufa",
-       "lv": "o fogão",
+       "lv": "a salamandra",
        "ipa": "la esTUfa"
       },
       {
@@ -324,7 +324,7 @@
       {
        "id": "v.32",
        "es": "el lobo",
-       "lv": "lobo",
+       "lv": "o lobo",
        "ipa": "el LObo"
       },
       {
@@ -342,7 +342,7 @@
       {
        "id": "v.35",
        "es": "el vaso",
-       "lv": "copo",
+       "lv": "o copo",
        "ipa": "el BAsso"
       },
       {
@@ -354,7 +354,7 @@
       {
        "id": "v.37",
        "es": "el gato",
-       "lv": "gato",
+       "lv": "o gato",
        "ipa": "el GAto"
       },
       {
@@ -378,7 +378,7 @@
       {
        "id": "v.41",
        "es": "la calle",
-       "lv": "rua",
+       "lv": "a rua",
        "ipa": "la KAye"
       }
      ]
@@ -900,7 +900,7 @@
       {
        "id": "t.20",
        "type": "translate",
-       "lv": "Em que andar moras?",
+       "lv": "Em que andar vives?",
        "es": "¿En qué planta vives?"
       },
       {
@@ -912,7 +912,7 @@
       {
        "id": "t.22",
        "type": "translate",
-       "lv": "Para onde metes a lenha?",
+       "lv": "Onde metes a lenha?",
        "es": "¿Dónde metes la leña?"
       },
       {

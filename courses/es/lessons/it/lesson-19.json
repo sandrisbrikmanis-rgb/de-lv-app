@@ -83,12 +83,12 @@
       {
        "id": "d.15",
        "es": "¿Dónde cuelga el cuadro?",
-       "lv": "Dov’è il quadro?"
+       "lv": "Dov’è appeso il quadro?"
       },
       {
        "id": "d.16",
        "es": "El cuadro cuelga encima del piano.",
-       "lv": "Il quadro è sopra il pianoforte."
+       "lv": "Il quadro è appeso sopra il pianoforte."
       },
       {
        "id": "d.17",
@@ -810,7 +810,7 @@
       {
        "id": "t.1",
        "type": "translate",
-       "lv": "Il maestro entra in classe.",
+       "lv": "Il maestro viene in classe.",
        "es": "El profesor viene al aula.",
        "also": [
         "El profesor entra en el aula."

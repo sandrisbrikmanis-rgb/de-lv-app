@@ -73,12 +73,12 @@
       {
        "id": "d.13",
        "es": "¿Dónde cuelga el padre el cuadro?",
-       "lv": "Où le père accroche-t-il l’image ?"
+       "lv": "Où le père accroche-t-il le tableau ?"
       },
       {
        "id": "d.14",
        "es": "Cuelga el cuadro encima del piano.",
-       "lv": "Il accroche l’image au-dessus du piano."
+       "lv": "Il accroche le tableau au-dessus du piano."
       },
       {
        "id": "d.15",
@@ -88,7 +88,7 @@
       {
        "id": "d.16",
        "es": "El cuadro cuelga encima del piano.",
-       "lv": "L’image est au-dessus du piano."
+       "lv": "Le tableau est accroché au-dessus du piano."
       },
       {
        "id": "d.17",
@@ -810,7 +810,7 @@
       {
        "id": "t.1",
        "type": "translate",
-       "lv": "Le professeur entre dans la classe.",
+       "lv": "Le professeur vient dans la classe.",
        "es": "El profesor viene al aula.",
        "also": [
         "El profesor entra en el aula."
