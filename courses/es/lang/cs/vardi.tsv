@@ -171,8 +171,8 @@ a1:286	A1	höflich	educado	Zdvořilý	DE
 a1:14	A1	anfangen	empezar	Začít	DE
 a1:77	A1	beginnen	comenzar	Začít	DE
 a2:1362	A2	starten	arrancar	Nastartovat • Spustit	LAB
-b2:2306	B2	losgehen	dar comienzo	Zahájit	LAB
-b2:25	B2	anbrechen	empezar • forzar	Začít • Načít	DE
+b2:2306	B2	losgehen	dar comienzo	Začít	LAB
+b2:25	B2	anbrechen	empezar • forzar	Začít • Vypáčit	DE
 b2:2708	B2	loslegen	ponerse manos a la obra	Pustit se do práce	LAB
 a1:12	A1	an	junto a	U • Vedle	LAB
 a1:295	A1	in	en • a	V • Do	DE
@@ -465,7 +465,7 @@ a1:223	A1	geben	dar	Dát	DE
 a1:224	A1	geboren	nacido	Narozený	DE
 a1:228	A1	gelb	amarillo	Žlutý	DE
 a1:229	A1	Geld	el dinero	Peníze	DE
-a1:231	A1	geradeaus	todo recto	Přímo vpřed	DE
+a1:231	A1	geradeaus	todo recto	Rovně	DE
 a1:232	A1	gern	de buena gana	Rád	DE
 a1:234	A1	Geschwister	los hermanos	Bratři a sestry	DE
 a1:236	A1	gestern	ayer	Včera	DE
@@ -793,7 +793,7 @@ a1:776	A1	Wort	la palabra	Slovo	DE
 a1:779	A1	Zeitung	el periódico	Noviny	DE
 a2:0	A2	ab und zu	de vez en cuando	Občas	DE
 a2:1	A2	Abenteuer	la aventura	Dobrodružství	DE
-a2:8	A2	holen	traer • ir a buscar	Dojít pro	DE
+a2:8	A2	holen	traer • ir a buscar	Přinést • Dojít pro	DE
 a2:10	A2	abreisen	partir	Odjet	DE
 a2:18	A2	Abteil	el compartimento	Kupé	DE
 a2:20	A2	abwesend	ausente	Nepřítomný	DE
@@ -959,7 +959,7 @@ a2:1637	A2	auch	asimismo	Také • Rovněž	LAB
 a2:370	A2	ebenfalls	igualmente	Rovněž • Stejně tak	LAB
 a1:569	A1	spät	tardío	Pozdní	LAB
 a1:590	A1	Tasse	la taza	Šálek	DE
-a2:211	A2	Becher	el vaso • la taza	Kelímek	DE
+a2:211	A2	Becher	el vaso • la taza	Sklenice • Hrnek	DE
 a1:271	A1	Handy	el teléfono móvil	Mobilní telefon	DE
 a1:205	A1	früh	temprano	Brzy	DE
 b1:959	B1	frühzeitig	oportuno	Vhodný • Včasný	LAB
@@ -1078,7 +1078,7 @@ b2:1102	B2	herb	amargo • agrio	Hořký • Kyselý	LAB
 a2:119	A2	aufheitern	alegrar	Potěšit • Rozveselit	LAB
 a2:131	A2	aufmuntern	animar	Povzbudit	DE
 b1:33	B1	anfeuern	alentar	Povzbuzovat • Fandit	LAB
-a2:147	A2	auftreten	aparecer	Vystupovat	DE
+a2:147	A2	auftreten	aparecer	Objevit se	DE
 a2:1648	A2	Auszubildende	el/la aprendiz	Učeň	DE
 a2:730	A2	jener	aquel	Onen	DE
 b2:381	B2	derjenige	el que	Ten, který	LAB
@@ -1160,7 +1160,7 @@ b2:2107	B2	wechseln	cambiar • sustituir	Vyměnit • Změnit	DE
 a2:1302	A2	sich umziehen	cambiarse de ropa	Převléknout se	DE
 a2:36	A2	Änderung	la modificación	Změna	DE
 b1:3039	B1	Veränderung	el cambio	Změna	DE
-a2:63	A2	anstecken	prender • contagiar	Připnout	DE
+a2:63	A2	anstecken	prender • contagiar	Připnout • Zapálit • Nakazit	DE
 a2:64	A2	ansteckend	contagioso • infeccioso	Nakažlivý	DE
 a2:67	A2	anstrengend	agotador • estresante	Náročný	DE
 a2:68	A2	Antibiotikum	el antibiótico	Antibiotikum	DE
@@ -1184,7 +1184,7 @@ a2:99	A2	Atom	el átomo	Atom	DE
 a2:102	A2	auf die Schulter klopfen	dar una palmada en el hombro	Poklepat na rameno	DE
 a2:104	A2	auf jeden Fall	en cualquier caso	V každém případě	DE
 a2:105	A2	auf und ab	de un lado a otro • arriba y abajo	Tam a zpět • Nahoru a dolů	DE
-a2:109	A2	aufeinander	uno sobre otro	Na sebe navzájem	DE
+a2:109	A2	aufeinander	uno sobre otro	Jeden na druhém	DE
 a2:110	A2	Aufenthalt	la estancia	Pobyt	DE
 a2:111	A2	auffallen	llamar la atención	Upoutat pozornost	DE
 a2:114	A2	Aufgabe	la tarea	Úkol	DE
@@ -1295,7 +1295,7 @@ a2:312	A2	Computerspiel	el juego de ordenador	Počítačová hra	DE
 a2:313	A2	Cornflakes	los copos de maíz	Kukuřičné vločky	DE
 a2:314	A2	Creme	la crema	Krém	DE
 a2:317	A2	Dach	el tejado	Střecha	DE
-a2:318	A2	dafür	para eso • en cambio	K tomu • Za to	LAB
+a2:318	A2	dafür	para eso • en cambio	K tomu • Zato	LAB
 a2:320	A2	Dame	la dama	Dáma	DE
 a2:327	A2	dauern	durar	Trvat	DE
 a2:328	A2	davon	de eso	Z toho	DE
@@ -1403,7 +1403,7 @@ a2:554	A2	Garderobe	el guardarropa • el vestuario	Šatní skříň • Šatna	
 a2:556	A2	Gärtner	el jardinero	Zahradník	DE
 a2:557	A2	Gas	el gas	Plyn	DE
 a2:558	A2	Gasse	el callejón	Ulička	DE
-a2:559	A2	Gebäck	las pastas • los productos de pastelería	Sušenky • Pečivo	DE
+a2:559	A2	Gebäck	las pastas • los productos de pastelería	Sušenky • Cukrářské výrobky	DE
 a2:561	A2	Geburtstag	el cumpleaños	Narozeniny	DE
 a2:562	A2	Gedanke	el pensamiento • la idea	Myšlenka • Nápad	DE
 a2:563	A2	Gedicht	el poema	Báseň	DE
@@ -1445,7 +1445,7 @@ a2:618	A2	Haferflocken	los copos de avena	Ovesné vločky	DE
 a2:619	A2	Hahn	el gallo	Kohout	DE
 a2:620	A2	Hähnchen	el pollo	Kuře	DE
 a2:621	A2	Halbfinale	la semifinal	Semifinále	DE
-a2:623	A2	Halle	el pabellón • la nave	Sál	DE
+a2:623	A2	Halle	el pabellón • la nave	Hala	DE
 a2:624	A2	Hallenbad	la piscina cubierta	Krytý bazén	DE
 a2:625	A2	halt!	¡alto!	Stůj!	DE
 a2:626	A2	Hammer	el martillo	Kladivo	DE
@@ -1469,7 +1469,7 @@ a2:661	A2	herzlich	cordial	Srdečný	DE
 a2:662	A2	Hexe	la bruja	Čarodějnice	DE
 a2:664	A2	Himbeere	la frambuesa	Malina	DE
 a2:665	A2	Himmel	el cielo	Nebe	DE
-a2:671	A2	hinten	detrás	V zadní části	DE
+a2:671	A2	hinten	detrás	Vzadu	DE
 a2:674	A2	Hochzeit	la boda	Svatba	DE
 a2:675	A2	Hockey	el hockey	Hokej	DE
 a2:677	A2	Hoffnung	la esperanza	Naděje	DE
@@ -1691,7 +1691,7 @@ b1:2962	B1	üblich	usual	Obvyklý	DE
 a2:321	A2	damit	con eso	Tím	DE
 b2:1114	B2	hierdurch	con esto	S tím • S tímto	DE
 a2:1202	A2	schalten	cambiar de marcha	Přeřadit	LAB
-a2:1509	A2	verbinden	conectar • vendar	Spojit • Vázat	DE
+a2:1509	A2	verbinden	conectar • vendar	Spojit • Obvázat	DE
 b1:3382	B1	anschließen	conectar	Připojit	DE
 b2:901	B2	geläufig	conocido • fluido	Známý • Plynulý (o řeči)	LAB
 a2:1735	A2	Tipp	el consejo	Rada • Tip	LAB
@@ -1736,7 +1736,7 @@ b2:1197	B2	Korps	el cuerpo de ejército	Armádní sbor	LAB
 a2:1335	A2	sorgen	ocuparse de	Zabývat se • Starat se o	LAB
 b1:2098	B1	pflegen	cuidar	Pečovat • Starat se o	LAB
 b1:2506	B1	schonen	preservar	Chránit • Zachovat	LAB
-a2:1254	A2	Schuld	la culpa	Vina • Dluh • Odpovědnost	DE
+a2:1254	A2	Schuld	la culpa	Vina • Odpovědnost	DE
 b1:2525	B1	Schuld	tener la culpa	Být vinen • Mít vinu	LAB
 a2:646	A2	heilen	curar	Léčit	DE
 b1:1677	B1	kurieren	sanar	Léčit • Uzdravit se	LAB
@@ -1935,7 +1935,7 @@ a2:1229	A2	schließlich	finalmente	Konečně	DE
 a2:409	A2	endlich	por fin	Konečně	DE
 a2:1503	A2	unterschreiben	firmar	Podepsat	DE
 a2:481	A2	fest	duro	Tvrdý • Těžký	LAB
-b1:2780	B1	stramm	apretado • fuerte	Napnutý	DE
+b1:2780	B1	stramm	apretado • fuerte	Těsný • Silný	DE
 a2:1573	A2	Weise	la manera	Způsob	DE
 a2:510	A2	Form	la forma	Forma	DE
 a2:156	A2	ausbilden	formar	Vzdělávat • Tvořit	LAB
@@ -1943,7 +1943,7 @@ a2:511	A2	formen	moldear	Tvarovat	DE
 a2:1388	A2	Stirn	la frente	Čelo	DE
 b1:956	B1	Front	la línea del frente	Frontová linie • Fronta	LAB
 a2:751	A2	kalt	frío	Studený	DE
-a2:166	A2	auswärts	fuera de casa • como visitante	Mimo domov	DE
+a2:166	A2	auswärts	fuera de casa • como visitante	Mimo domov • Venku (na hřišti soupeře)	DE
 a2:1708	A2	raus	fuera	Venku • Ven • Pryč	LAB
 b1:3407	B1	außen	por fuera	Zvenku • Vně	LAB
 a2:839	A2	Kraft	la fuerza	Síla	DE
@@ -2156,7 +2156,7 @@ a2:1216	A2	Schere	las tijeras	Nůžky	DE
 a2:1220	A2	Schiff	el barco	Loď	DE
 a2:1221	A2	Schild	el letrero • la placa	Vývěsní štít • Tabulka	LAB
 a2:1222	A2	Schinken	el jamón	Šunka	DE
-a2:1226	A2	Schlagsahne	la nata para montar	Šlehačka	DE
+a2:1226	A2	Schlagsahne	la nata para montar	Smetana ke šlehání	DE
 a2:1227	A2	Schlange	la serpiente • la cola	Had • Fronta	DE
 a2:1232	A2	Schlitten	el trineo	Sáně	DE
 a2:1233	A2	Schlittschuh	el patín de hielo	Brusle	DE
@@ -2198,7 +2198,7 @@ a2:1287	A2	sich bedanken	dar las gracias	Poděkovat	DE
 a2:1288	A2	sich beeilen	darse prisa	Pospíšit si	DE
 a2:1294	A2	sich frisieren	peinarse	Česat se	DE
 a2:1295	A2	sich fühlen	sentirse	Cítit se	DE
-a2:1296	A2	sich fürchten	tener miedo	Se bát	DE
+a2:1296	A2	sich fürchten	tener miedo	Bát se	DE
 a2:1297	A2	sich interessieren	interesarse por	Mít zájem	DE
 a2:1303	A2	sich unterhalten	conversar	Bavit se	DE
 a2:1305	A2	sich verabschieden	despedirse	Rozloučit se	DE
@@ -2264,7 +2264,7 @@ a2:1416	A2	Tal	el valle	Údolí	DE
 a2:1417	A2	Tankstelle	la gasolinera	Čerpací stanice	DE
 a2:1420	A2	Tanz	el baile	Tanec	DE
 a2:1421	A2	Tapete	el papel pintado	Tapeta	DE
-a2:1422	A2	Taschenbuch	el libro de bolsillo	Brožovaná kniha	DE
+a2:1422	A2	Taschenbuch	el libro de bolsillo	Kapesní kniha	DE
 a2:1423	A2	Taube	la paloma	Holub	DE
 a2:1425	A2	Taxistand	la parada de taxis	Stanoviště taxi	DE
 a2:1426	A2	Technik	la técnica	Technika	DE
@@ -2520,7 +2520,7 @@ a2:369	A2	eben	hace un momento	Před chvílí	LAB
 b1:1071	B1	gerecht	justo	Spravedlivý	DE
 b1:3468	B1	fair	honrado	Poctivý • Čestný	LAB
 a2:882	A2	Leser	el lector	Čtenář	DE
-b2:1239	B2	Lektor	el lector • el editor	Vysokoškolský lektor	DE
+b2:1239	B2	Lektor	el lector • el editor	Lektor • Redaktor	DE
 a2:1575	A2	weit	lejano • amplio	Daleko • Široký	DE
 a2:118	A2	aufheben	levantar • anular	Zvednout • Zrušit	LAB
 a2:643	A2	heben	levantar	Zvednout	DE
@@ -2573,7 +2573,7 @@ b1:3147	B1	Vorbild	el modelo a seguir	Vzor	DE
 a2:1394	A2	stören	molestar	Rušit • Obtěžovat	LAB
 a2:84	A2	ärgern	irritar • enfadar	Zlobit	DE
 b2:177	B2	belästigen	importunar • acosar	Obtěžovat • Dotírat • Vnucovat se	DE
-a2:83	A2	ärgerlich	irritante • enfadado	Nepříjemný	DE
+a2:83	A2	ärgerlich	irritante • enfadado	Otravný • Rozzlobený	DE
 b2:1215	B2	lästig	molesto	Obtížný • Otravný	LAB
 a2:958	A2	Moment	el momento	Okamžik	DE
 b1:3218	B1	Weile	el rato	Chvíle	DE
@@ -2602,7 +2602,7 @@ a2:1018	A2	Note	la nota	Známka • Poznámka • Nota	LAB
 a2:1021	A2	Notiz	el apunte	Poznámka • Zápisek	LAB
 b1:124	B1	Anmerkung	la observación	Poznámka • Pozorování	LAB
 b2:1905	B2	Vermerk	la anotación	Poznámka • Záznam	DE
-a2:285	A2	brav	obediente	Hodný	DE
+a2:285	A2	brav	obediente	Poslušný	DE
 a2:1598	A2	Ziel	el objetivo	Cíl	DE
 b1:3301	B1	Zweck	la finalidad	Účel • Cíl	LAB
 a2:569	A2	Gegenstand	el objeto • el tema	Předmět • Věc • Téma	DE
@@ -2678,7 +2678,7 @@ a2:1366	A2	Staub	el polvo	Prach • Prášek	LAB
 a2:1095	A2	Politiker	el político	Politik	DE
 a2:107	A2	aufbrechen	partir • forzar	Vyrazit • Vypáčit	LAB
 a2:339	A2	deswegen	por ese motivo	Proto • Z toho důvodu	LAB
-a2:334	A2	denn	porque	Vždyť	DE
+a2:334	A2	denn	porque	Protože	DE
 b1:3328	B1	weil	puesto que	Protože	DE
 a2:1452	A2	Torwart	el portero	Brankář	DE
 a2:957	A2	möglich	posible	Možný	DE
@@ -2749,7 +2749,7 @@ b1:3463	B1	erkältet	acatarrado	Nachlazený	DE
 a2:1292	A2	sich erkälten	resfriarse	Nastydnout	DE
 b1:3342	B1	sich erkälten	acatarrarse	Nastydnout	DE
 a2:398	A2	Einwohner	el/la habitante	Obyvatel	DE
-b1:428	B1	Bewohner	el/la residente	Rezident	DE
+b1:428	B1	Bewohner	el/la residente	Obyvatel	DE
 a2:22	A2	Achtung	el respeto • la atención	Respekt • Pozornost	DE
 b1:3622	B1	Respekt	el respeto	Respekt	DE
 a2:1159	A2	Restaurant	el restaurante	Restaurace	DE
@@ -2801,7 +2801,7 @@ b2:2350	B2	hinsetzen	tomar asiento	Posadit se	DE
 a2:1686	A2	leidtun	lamentar	Litovat • Želet	LAB
 a2:538	A2	fühlen	sentir	Cítit	DE
 a2:427	A2	ernst	serio	Vážný	DE
-a2:1279	A2	Service	el servicio	Servis • Obsluha • Toaleta	LAB
+a2:1279	A2	Service	el servicio	Servis • Služba • Obsluha	LAB
 a2:214	A2	Bedienung	la atención	Obsluha • Pozornost	LAB
 a2:1280	A2	servieren	servir	Podávat • Sloužit	LAB
 a2:213	A2	bedienen	atender	Obsluhovat	DE
@@ -2832,7 +2832,7 @@ b1:81	B1	Absicht	la intención	Záměr	DE
 b1:83	B1	absolvieren	terminar los estudios	Dokončit studium	DE
 b1:84	B1	absperren	acordonar	Uzavřít kordonem	LAB
 b1:87	B1	abstatten	hacer una visita	Navštívit	DE
-b1:88	B1	abstürzen	estrellarse	Spadnout	DE
+b1:88	B1	abstürzen	estrellarse	Zřítit se	DE
 b1:89	B1	abwechseln	alternar	Střídat	DE
 b1:93	B1	Agentur	la agencia	Agentura	DE
 b1:94	B1	Abwesenheit	la ausencia	Absence	DE
@@ -2879,7 +2879,7 @@ b1:177	B1	Attribut	el atributo	Atribut	DE
 b1:179	B1	Auflauf	el plato gratinado	Zapečené jídlo	DE
 b1:185	B1	Aufschnitt	el fiambre	Studené nářezy	DE
 b1:187	B1	Aufschwung	el auge	Vzestup	DE
-b1:188	B1	Aufsehen	el revuelo	Pozornost	DE
+b1:188	B1	Aufsehen	el revuelo	Rozruch	DE
 b1:189	B1	Aufsicht	la supervisión	Dozor	DE
 b1:190	B1	Aufstieg	el ascenso	Vzestup	DE
 b1:191	B1	Auftrag	el encargo	Úkol	DE
@@ -2890,7 +2890,7 @@ b1:202	B1	Augenklinik	la clínica oftalmológica	Oční klinika	DE
 b1:204	B1	außerhalb	fuera de	Mimo	DE
 b1:205	B1	äußerlich	externo	Vnější	DE
 b1:207	B1	sich äußern	expresarse	Vyjádřit se	DE
-b1:208	B1	äußerst	extremadamente	Velmi	DE
+b1:208	B1	äußerst	extremadamente	Nesmírně	DE
 b1:209	B1	Aussicht	la vista • la perspectiva	Výhled • Šance	LAB
 b1:210	B1	Aussichtsturm	la torre de observación	Vyhlídková věž	DE
 b1:211	B1	Aussprache	la pronunciación	Výslovnost	DE
@@ -2909,7 +2909,7 @@ b1:228	B1	Autogeschäft	el concesionario	Prodejna aut	DE
 b1:229	B1	Autorennen	la carrera de coches	Automobilové závody	DE
 b1:230	B1	Autoverleih	el alquiler de coches	Půjčovna aut	DE
 b1:234	B1	Bagger	la excavadora	Rypadlo	DE
-b1:235	B1	Güterbahnhof	la estación de mercancías	Nákladní stanice	DE
+b1:235	B1	Güterbahnhof	la estación de mercancías	Nákladové nádraží	DE
 b1:236	B1	Balken	la viga	Trám	DE
 b1:237	B1	Faschingsball	el baile de carnaval	Karnevalový ples	DE
 b1:239	B1	Fließband	la cinta transportadora	Dopravník	DE
@@ -3074,7 +3074,7 @@ b1:569	B1	dazwischen	en medio	Uprostřed • Mezi tím	LAB
 b1:571	B1	Definition	la definición	Definice	DE
 b1:572	B1	Demokratie	la democracia	Demokracie	DE
 b1:573	B1	demokratisch	democrático	Demokratický	DE
-b1:576	B1	Denkmal	el monumento	Památka	DE
+b1:576	B1	Denkmal	el monumento	Pomník	DE
 b1:581	B1	Detektiv	el/la detective	Detektiv	DE
 b1:582	B1	Dialog	el diálogo	Dialog	DE
 b1:583	B1	Diät	la dieta	Dieta	DE
@@ -3135,7 +3135,7 @@ b1:666	B1	Eindruck	la impresión	Dojem	DE
 b1:668	B1	einerseits	por un lado	Na jedné straně	DE
 b1:669	B1	Einfahrt	el acceso de vehículos	Příjezdová cesta	DE
 b1:670	B1	einfallen	ocurrirse	Přijít na mysl	DE
-b1:671	B1	einfarbig	monocromo	Monochromatický	DE
+b1:671	B1	einfarbig	monocromo	Jednobarevný	DE
 b1:672	B1	Einfluss	la influencia	Vliv	DE
 b1:676	B1	sich eingewöhnen	acostumbrarse	Zvyknout si	DE
 b1:680	B1	Längeneinheit	la unidad de longitud	Jednotka délky	DE
@@ -3225,7 +3225,7 @@ b1:871	B1	faszinieren	fascinar	Fascinovat	DE
 b1:873	B1	faulenzen	holgazanear	Lenošit	DE
 b1:874	B1	Faulheit	la pereza	Lenost	DE
 b1:876	B1	faxen	enviar por fax	Poslat faxem	DE
-b1:877	B1	Feder	la pluma	Peří	DE
+b1:877	B1	Feder	la pluma	Pero	DE
 b1:878	B1	feierlich	solemne	Slavnostní	DE
 b1:879	B1	Feige	el higo	Fík	DE
 b1:882	B1	Feinwäsche	la ropa delicada	Jemné prádlo	DE
@@ -3454,7 +3454,7 @@ b1:869	B1	fassen	asir	Uchopit	DE
 b1:1823	B1	Makler	el/la agente inmobiliario	Realitní makléř	LAB
 b1:92	B1	Agent	el/la agente	Agent	DE
 b1:1720	B1	Landwirtschaft	la agricultura	Zemědělství	DE
-b1:90	B1	Ackerbau	el cultivo de la tierra	Rostlinná výroba	DE
+b1:90	B1	Ackerbau	el cultivo de la tierra	Obdělávání půdy	DE
 b1:2702	B1	Sprudel	el agua mineral con gas	Perlivá minerální voda	LAB
 b1:3567	B1	Mineralwasser	el agua mineral	Minerální voda	DE
 b1:1127	B1	gleichzeitig	simultáneamente	Současně • Zároveň	LAB
@@ -3504,14 +3504,14 @@ b1:3102	B1	versichern	contratar un seguro	Uzavřít pojištění • Pojistit se
 b1:3103	B1	sich versichern	cerciorarse • asegurarse	Ujistit se • Pojistit se	LAB
 b2:2450	B2	sichergehen	asegurarse	Ujistit se	DE
 b1:147	B1	Ansiedlung	el asentamiento	Malá osada	DE
-b1:2616	B1	Siedlung	el poblado	Osada • Sídliště	LAB
+b1:2616	B1	Siedlung	el poblado	Osada • Vesnice	LAB
 b1:3775	B1	zuordnen	adscribir	Přiřadit	DE
 b2:2093	B2	zuteilen	repartir • asignar	Přiřadit • Přidělit	DE
 b2:2097	B2	zuweisen	asignar • destinar	Přidělit • Určit	DE
 b1:2065	B1	Partnerschaft	la colaboración	Spolupráce • Partnerství	LAB
 b1:3058	B1	Verein	la asociación	Spolek	DE
 b1:2451	B1	schlau	astuto	Mazaný	DE
-b2:977	B2	gewieft	curtido • hábil	Ostřílený • Vychytralý	DE
+b2:977	B2	gewieft	curtido • hábil	Ostřílený • Obratný	DE
 b1:2951	B1	übernehmen	asumir	Převzít	DE
 b2:2445	B2	antreten	asumir el cargo	Nastoupit do funkce	LAB
 b1:25	B1	Angelegenheit	el asunto	Věc	DE
@@ -3593,7 +3593,7 @@ b1:2815	B1	Sturz	la caída	Pád	DE
 b2:69	B2	Absturz	el desplome	Zřícení • Pád	LAB
 b1:1609	B1	Kraftwerk	la central eléctrica	Elektrárna	DE
 b1:1285	B1	hobeln	cepillar	Hoblovat • Kartáčovat	LAB
-b1:2960	B1	sich überzeugen	cerciorarse	Ujistěte se	DE
+b1:2960	B1	sich überzeugen	cerciorarse	Ujistit se	DE
 b1:1031	B1	Gehirn	el cerebro	Mozek	DE
 b1:3262	B1	Zeugnis	el boletín • el testimonio	Vysvědčení • Svědectví	LAB
 b1:3768	B1	Zertifikat	el certificado	Certifikát	DE
@@ -3672,7 +3672,7 @@ b1:1045	B1	Geldwechsel	el cambio de moneda	Směna peněz	DE
 b1:1047	B1	Gelenk	la articulación	Kloub	DE
 b1:1049	B1	gelten	estar vigente	Být platný	DE
 b1:1050	B1	Gemälde	el cuadro	Obraz	DE
-b1:1051	B1	gemein	mezquino	Nečestný	DE
+b1:1051	B1	gemein	mezquino	Podlý	DE
 b1:1052	B1	Gemeinde	el municipio	Obec	DE
 b1:1053	B1	Gemeinschaft	la comunidad	Společenství	DE
 b1:1054	B1	gemischt	mezclado	Smíšený	DE
@@ -3690,7 +3690,7 @@ b1:1073	B1	gereizt	irritado	Podrážděný	DE
 b1:1074	B1	Fleischgericht	el plato de carne	Masový pokrm	DE
 b1:1076	B1	Gerste	la cebada	Ječmen	DE
 b1:1077	B1	Geruch	el olor	Pach	DE
-b1:1078	B1	Gerücht	el rumor	Pověst	DE
+b1:1078	B1	Gerücht	el rumor	Fáma	DE
 b1:1079	B1	gesammelt	recopilado	Shromážděné	DE
 b1:1081	B1	Gesamtsumme	el importe total	Celková částka	DE
 b1:1082	B1	Gesang	el canto	Zpěv	DE
@@ -3823,7 +3823,7 @@ b1:1306	B1	Hopfen	el lúpulo	Chmel	DE
 b1:1307	B1	Hopfenstange	el poste para lúpulo	Chmelová tyč	DE
 b1:1308	B1	hörbar	audible	Slyšitelný	DE
 b1:1311	B1	Horn	el cuerno	Roh	DE
-b1:1312	B1	Hörsaal	el aula	Přednáškový sál	DE
+b1:1312	B1	Hörsaal	el aula	Posluchárna	DE
 b1:1313	B1	Hörspiel	la obra radiofónica	Rozhlasová hra	DE
 b1:1314	B1	Hort	el centro extraescolar	Školní družina • Dětské denní centrum	DE
 b1:1317	B1	Hufeisen	la herradura	Podkova	DE
@@ -3831,14 +3831,14 @@ b1:1318	B1	Hüfte	la cadera	Kyčel	DE
 b1:1319	B1	Hüftgelenk	la articulación de la cadera	Kyčelní kloub	DE
 b1:1320	B1	Hüftumfang	el contorno de cadera	Obvod boků	DE
 b1:1321	B1	Hühnerstall	el gallinero	Kurník	DE
-b1:1322	B1	Hühnerzucht	la cría de gallinas	Chov drůbeže	DE
+b1:1322	B1	Hühnerzucht	la cría de gallinas	Chov slepic	DE
 b1:1323	B1	Hülle	la envoltura	Obal	DE
 b1:1324	B1	Hülse	la vaina	Lusk	DE
 b1:1325	B1	Hülsenfrucht	la legumbre	Luštěnina	DE
 b1:1326	B1	Hummer	el bogavante	Humr	DE
 b1:1328	B1	Hungersnot	la hambruna	Hladomor	DE
 b1:1329	B1	Hupe	el claxon	Klakson	DE
-b1:1331	B1	Hürdenlauf	la carrera de vallas	Překážkový závod	DE
+b1:1331	B1	Hürdenlauf	la carrera de vallas	Překážkový běh	DE
 b1:1332	B1	Hustenanfall	el ataque de tos	Záchvat kašle	DE
 b1:1334	B1	Hygiene	la higiene	Hygiena	DE
 b1:1335	B1	Hymne	el himno	Hymna	DE
@@ -3863,10 +3863,10 @@ b1:1366	B1	Injektion	la inyección	Injekce	DE
 b1:1367	B1	injizieren	inyectar	Aplikovat injekci	DE
 b1:1369	B1	inmitten	en medio de	Uprostřed • Mezi	LAB
 b1:1371	B1	innerhalb	dentro de	Uvnitř • Během • Za (o čase)	LAB
-b1:1375	B1	Insektenstich	la picadura de insecto	Bodnutí hmyzem	DE
+b1:1375	B1	Insektenstich	la picadura de insecto	Štípnutí • Bodnutí hmyzem	DE
 b1:1379	B1	inständig	insistente	Naléhavý	DE
 b1:1380	B1	Instinkt	el instinto	Instinkt	DE
-b1:1382	B1	intakt	operativo	Nepoškozený	DE
+b1:1382	B1	intakt	operativo	Funkční	DE
 b1:1383	B1	integrieren	integrar	Integrovat	DE
 b1:1384	B1	Intelligenz	la inteligencia	Inteligence	DE
 b1:1385	B1	intensiv	intenso	Intenzivní	DE
@@ -3934,7 +3934,7 @@ b1:1472	B1	Karies	la caries	Zubní kaz	DE
 b1:1473	B1	karitativ	caritativo	Charitativní	DE
 b1:1475	B1	Karpfen	la carpa	Kapr	DE
 b1:1477	B1	Kartei	el fichero	Kartotéka	DE
-b1:1478	B1	Karteizettel	la ficha	Indexová karta	DE
+b1:1478	B1	Karteizettel	la ficha	Kartotéční lístek	DE
 b1:1479	B1	Kartoffelerntemaschine	la cosechadora de patatas	Kombajn na brambory	DE
 b1:1480	B1	Kartoffellegemaschine	la plantadora de patatas	Stroj na sázení brambor	DE
 b1:1481	B1	Kassenpatient	el/la paciente del seguro público	Pacient veřejného zdravotního pojištění	LAB
@@ -4018,7 +4018,7 @@ b1:1597	B1	Kosmetik	los cosméticos	Kosmetika	DE
 b1:1598	B1	kosmetisch	cosmético	Kosmetický	DE
 b1:1600	B1	Kost	la alimentación	Výživa	DE
 b1:1601	B1	Rohkost	los alimentos crudos	Syrové potraviny	DE
-b1:1602	B1	Schonkost	la dieta blanda	Šetřící dieta	DE
+b1:1602	B1	Schonkost	la dieta blanda	Šetřicí dieta	DE
 b1:1604	B1	Kostensenkung	la reducción de costes	Snížení nákladů	DE
 b1:1606	B1	krächzen	graznar	Krákat	DE
 b1:1608	B1	Kraftverkehr	el tráfico rodado	Automobilový provoz	DE
@@ -4077,7 +4077,7 @@ b1:1698	B1	Lackentferner	el quitaesmalte	Odlakovač na nehty	DE
 b1:1700	B1	Ladendieb	el ladrón de tiendas	Zloděj v obchodě	DE
 b1:1701	B1	Laderaum	el espacio de carga	Nákladový prostor	DE
 b1:1703	B1	Lager	el almacén	Sklad	DE
-b1:1704	B1	lagern	almacenar	Uložit	DE
+b1:1704	B1	lagern	almacenar	Skladovat	DE
 b1:1705	B1	lahm	cojo	Chromý	DE
 b1:1706	B1	lahmlegen	paralizar	Paralyzovat	DE
 b1:1710	B1	Kastanie	el castaño	Kaštan	DE
@@ -4324,7 +4324,7 @@ b1:2664	B1	spannen	tensar	Napnout	DE
 b1:2785	B1	strecken	extender	Natáhnout	DE
 b2:1501	B2	recken	estirar • estirarse	Natahovat • Protahovat se	LAB
 b1:3660	B1	Struktur	la estructura	Struktura	DE
-b2:889	B2	Gefüge	la estructura • el ensamblaje	Struktura • Sestava	LAB
+b2:889	B2	Gefüge	la estructura • el ensamblaje	Struktura • Spoj	LAB
 b1:2806	B1	Studie	el estudio	Studie • Studium • Studio	LAB
 b1:2811	B1	stupid	estúpido	Hloupý	DE
 b2:271	B2	blödsinnig	absurdo • estúpido	Absurdní • Hloupý	LAB
@@ -4415,7 +4415,7 @@ b1:1638	B1	Krippe	la guardería infantil	Jesle	DE
 b1:3172	B1	Wache	la guardia	Stráž	DE
 b1:1062	B1	Genre	el género	Žánr	DE
 b1:1086	B1	Geschlecht	el sexo	Pohlaví	DE
-b2:873	B2	Gattung	la especie • la clase	Druh • Rod	DE
+b2:873	B2	Gattung	la especie • la clase	Druh • Typ	DE
 b1:1583	B1	Können	la habilidad	Dovednost	DE
 b1:888	B1	Fertigkeit	la destreza	Dovednost	DE
 b1:2640	B1	soeben	ahora mismo	Právě teď • Před chvílí	LAB
@@ -4426,7 +4426,7 @@ b1:2489	B1	Schnalle	la hebilla	Přezka	DE
 b1:1315	B1	Hubschrauber	el helicóptero	Helikoptéra	DE
 b1:3352	B1	Erbe	la herencia	Dědictví	DE
 c2:164	C2	Hinterlassenschaft	el legado	Dědictví	DE
-b1:3085	B1	verletzen	herir	Ublížit	DE
+b1:3085	B1	verletzen	herir	Zranit	DE
 b1:2553	B1	schwellen	hincharse	Otékat	DE
 b1:1282	B1	historisch	histórico	Historický	DE
 b1:1852	B1	Maul	el hocico	Tlama	DE
@@ -4482,7 +4482,7 @@ b1:1774	B1	Lieferschein	el albarán	Dodací list	DE
 b1:1775	B1	Liefertermin	la fecha de entrega	Termín dodání	DE
 b1:1776	B1	Lieferwagen	la furgoneta de reparto	Dodávka	LAB
 b1:1778	B1	Liegeplatz	la litera	Místo k ležení	DE
-b1:1779	B1	Liegestuhl	la tumbona	Lenoška	DE
+b1:1779	B1	Liegestuhl	la tumbona	Lehátko	DE
 b1:1780	B1	Limit	el límite	Limit	DE
 b1:1781	B1	Linde	el tilo	Lípa	DE
 b1:1782	B1	Linke	la mano izquierda	Levá ruka	DE
@@ -4517,9 +4517,9 @@ b1:1819	B1	Maiglöckchen	el lirio de los valles	Konvalinka	DE
 b1:1820	B1	Mailbox	el buzón electrónico	E-mailová schránka	DE
 b1:1821	B1	Mais	el maíz	Kukuřice	DE
 b1:1822	B1	Maiskolben	la mazorca de maíz	Kukuřičný klas	DE
-b1:1824	B1	Makulatur	el papel usado	Odpadový papír	DE
+b1:1824	B1	Makulatur	el papel usado	Starý papír	DE
 b1:1826	B1	Malerei	la pintura	Malování	DE
-b1:1827	B1	mancherlei	variado	Všelijaký	DE
+b1:1827	B1	mancherlei	variado	Rozmanitý	DE
 b1:1828	B1	Mandel	la almendra	Mandle	DE
 b1:1829	B1	Mangel	la carencia	Nedostatek	DE
 b1:1831	B1	Marathonlauf	el maratón	Maratonský běh	DE
@@ -4776,7 +4776,7 @@ b1:2208	B1	Radiosendung	el programa de radio	Rozhlasový pořad	DE
 b1:2209	B1	Radspur	la huella de rueda	Stopa kola	DE
 b1:2210	B1	ragen	sobresalir	Vyčnívat • Vynikat	LAB
 b1:2211	B1	Rahmen	el marco	Rámec	DE
-b1:2212	B1	Rang	el rango	Pořadí	DE
+b1:2212	B1	Rang	el rango	Hodnost	DE
 b1:2213	B1	Ranzen	la mochila escolar	Školní batoh • Aktovka	LAB
 b1:2215	B1	rasen	ir a toda velocidad	Uhánět	DE
 b1:2216	B1	Rasenmäher	el cortacésped	Sekačka na trávu	DE
@@ -4856,7 +4856,7 @@ b1:2334	B1	rosten	oxidarse	Rezivět	DE
 b1:2336	B1	rostig	oxidado	Rezavý	DE
 b1:2337	B1	Route	la ruta	Trasa	DE
 b1:2338	B1	Routine	la rutina	Rutina	DE
-b1:2339	B1	Rübe	el nabo	Tuřín	DE
+b1:2339	B1	Rübe	el nabo	Vodnice	DE
 b1:2340	B1	Ruck	el tirón	Trhnutí	DE
 b1:2341	B1	Rückfahrkarte	el billete de ida y vuelta	Zpáteční jízdenka	DE
 b1:2342	B1	Rückkehr	el regreso	Návrat	DE
@@ -4889,7 +4889,7 @@ b1:2387	B1	satteln	ensillar	Sedlat	DE
 b1:2388	B1	Sauerampfer	la acedera	Šťovík	DE
 b1:2389	B1	Sauerstoff	el oxígeno	Kyslík	DE
 b1:2390	B1	saufen	beber en exceso	Pít nadměrně • Chlastat	LAB
-b1:2392	B1	Sauger	la tetina	Dudlík na lahvičce	DE
+b1:2392	B1	Sauger	la tetina	Savička na láhev	DE
 b1:2393	B1	Säugling	el/la lactante	Nemluvně	DE
 b1:2395	B1	Saum	el dobladillo	Lem	DE
 b1:2396	B1	säumen	hacer el dobladillo	Lemovat	DE
@@ -4950,7 +4950,7 @@ b1:2989	B1	unbequem	incómodo	Nepohodlný	DE
 b2:1813	B2	unbehaglich	desasosegado	Neklidný • Znepokojený	LAB
 b1:2591	B1	selbstständig	autónomo	Samostatný • Samostatně výdělečně činný	LAB
 b1:2986	B1	unabhängig	independiente	Nezávislý	DE
-b1:1276	B1	Hinweis	la indicación	Upozornění	DE
+b1:1276	B1	Hinweis	la indicación	Pokyn	DE
 b1:21	B1	Angabe	la referencia	Odkaz • Údaj	LAB
 b1:22	B1	angeben	indicar	Uvést	DE
 b1:3221	B1	weisen	señalar	Ukázat • Poukázat	LAB
@@ -4989,7 +4989,7 @@ b1:1386	B1	intern	interno	Vnitřní	DE
 b2:1898	B2	verhören	interrogar	Vyslýchat	LAB
 b1:3015	B1	unterbrechen	interrumpir	Přerušit	DE
 b1:40	B1	abbrechen	suspender	Přerušit • Zrušit • Neuspět (u zkoušky)	LAB
-b1:675	B1	Einführung	la introducción	Zavedení	DE
+b1:675	B1	Einführung	la introducción	Úvod	DE
 b1:2731	B1	stecken	clavar	Zatlouct (hřebík) • Zabodnout	LAB
 b1:674	B1	einführen	implantar	Zavést	DE
 b1:927	B1	Flut	la marea alta	Příliv	LAB
@@ -5182,7 +5182,7 @@ b1:872	B1	faul	perezoso	Líný	DE
 b1:2722	B1	ständig	permanente	Trvalý	DE
 b2:822	B2	fortwährend	continuo	Stálý • Nepřetržitý	DE
 b1:2953	B1	überreden	persuadir	Přemluvit	DE
-b1:2308	B1	Riegel	el pestillo	Západka	DE
+b1:2308	B1	Riegel	el pestillo	Závora	DE
 b2:1575	B2	Schieber	la corredera • el/la especulador	Šoupátko • Spekulant	LAB
 b1:1172	B1	hacken	picar	Sekat	DE
 b1:1430	B1	jucken	dar picor	Svědit	DE
@@ -5198,7 +5198,7 @@ b1:2964	B1	übrigens	por cierto	Mimochodem • Ostatně	LAB
 b1:2146	B1	Position	la posición	Pozice	DE
 b1:2400	B1	Schacht	el pozo minero	Šachta	DE
 b1:514	B1	Brunnen	el pozo	Studna	DE
-b1:3161	B1	Vorsicht	la precaución	Pozor	DE
+b1:3161	B1	Vorsicht	la precaución	Opatrnost	DE
 b2:1799	B2	Umsicht	la prudencia	Opatrnost • Rozvaha	DE
 b1:2155	B1	präzise	preciso	Přesný	DE
 b1:3170	B1	vorziehen	preferir	Dát přednost	DE
@@ -5237,7 +5237,7 @@ b1:3153	B1	vorläufig	provisional	Dočasný	DE
 b1:1247	B1	herausgeben	editar	Vydat • Redigovat • Upravit (text)	LAB
 c2:70	C2	veröffentlichen	publicar	Zveřejnit	DE
 b1:2686	B1	Spitze	la punta	Špička • Hrot	LAB
-b1:3265	B1	Zipfel	el extremo	Konec • Okraj	LAB
+b1:3265	B1	Zipfel	el extremo	Konec • Krajnost	LAB
 b1:1771	B1	Lid	el párpado	Oční víčko	DE
 b1:3076	B1	Verlust	la pérdida	Ztráta	DE
 b1:3353	B1	Schaden	el daño • la pérdida	Škoda • Ztráta	LAB
@@ -5289,7 +5289,7 @@ b1:1761	B1	Leistung	el logro	Úspěch • Výdobytek	LAB
 b2:1389	B2	Nutzeffekt	el rendimiento	Koeficient účinnosti	DE
 c2:173	C2	Leistungsfähigkeit	la capacidad de trabajo • el rendimiento	Pracovní kapacita • Výkonnost	LAB
 b1:3117	B1	verteilen	repartir	Rozdělit	DE
-b2:112	B2	austragen	repartir • disputar	Nést • Doručit • Vyhrát	DE
+b2:112	B2	austragen	repartir • disputar	Roznášet • Doručit • Vybojovat	DE
 b1:2831	B1	tadeln	reprender	Kárat	DE
 b1:3309	B1	Aufführung	la función	Představení • Funkce	LAB
 b2:353	B2	Darstellung	la representación • la exposición	Zobrazení • Výklad	LAB
@@ -5327,7 +5327,7 @@ b1:1791	B1	lockig	rizado	Kudrnatý	DE
 b1:587	B1	Diebstahl	el hurto	Krádež	DE
 b2:2133	B2	Raub	el robo	Loupež	DE
 b1:2464	B1	Schließfach	la taquilla	Zamykatelná skříňka	DE
-b1:2466	B1	schlingen	entrelazar	Ovíjet	DE
+b1:2466	B1	schlingen	entrelazar	Proplétat	DE
 b1:2467	B1	Schlitz	la ranura	Štěrbina	DE
 b1:2468	B1	Schlosser	el cerrajero	Zámečník	DE
 b1:2470	B1	schluchzen	sollozar	Vzlykat	DE
@@ -5358,7 +5358,7 @@ b1:2504	B1	schnurren	ronronear	Vrnět	DE
 b1:2505	B1	Schock	la conmoción	Šok	DE
 b1:2507	B1	schöpfen	sacar agua	Nabrat vodu	LAB
 b1:2509	B1	Schoß	el regazo	Klín	DE
-b1:2510	B1	schräg	oblicuo	Nakloněný	DE
+b1:2510	B1	schräg	oblicuo	Šikmý	DE
 b1:2511	B1	Schramme	la raspadura	Škrábnutí • Oděrka	LAB
 b1:2513	B1	Schrankwand	el mueble modular de salón	Skříňová stěna	DE
 b1:2514	B1	Schraube	el tornillo	Šroub	DE
@@ -5501,7 +5501,7 @@ b1:2730	B1	stechen	pinchar	Bodnout	DE
 b1:2732	B1	Stecknadel	el alfiler	Špendlík	DE
 b1:2733	B1	steif	rígido	Tuhý	DE
 b1:2735	B1	steil	empinado	Strmý	DE
-b1:2736	B1	Steingut	la loza	Kamenina	DE
+b1:2736	B1	Steingut	la loza	Fajáns	DE
 b1:2737	B1	steinig	pedregoso	Kamenitý	DE
 b1:2738	B1	Steinkohle	la hulla	Černé uhlí	DE
 b1:2742	B1	Sternbild	la constelación	Souhvězdí	DE
@@ -5603,7 +5603,7 @@ b1:2913	B1	treten	pisar • dar una patada	Šlápnout • Kopnout	LAB
 b1:2914	B1	treu	fiel	Věrný	DE
 b1:2915	B1	Treue	la lealtad	Věrnost	DE
 b1:2916	B1	Tribüne	la tribuna	Tribuna	DE
-b1:2919	B1	Trittbrett	el estribo	Stupačka	DE
+b1:2919	B1	Trittbrett	el estribo	Třmen • Stupačka	DE
 b1:2921	B1	Trödelmarkt	el mercadillo de segunda mano	Bleší trh	DE
 b1:2922	B1	trommeln	tocar el tambor	Bubnovat	DE
 b1:2923	B1	Tropen	los trópicos	Geogr. tropy	DE
@@ -5611,7 +5611,7 @@ b1:2925	B1	Trost	el consuelo	Útěcha	DE
 b1:2926	B1	trösten	consolar	Utěšovat	DE
 b1:2927	B1	trotzig	obstinado	Tvrdohlavý	DE
 b1:2928	B1	trübe	turbio	Zakalený	DE
-b1:2929	B1	Trümmer	los escombros	Ruiny	DE
+b1:2929	B1	Trümmer	los escombros	Trosky • Suť	DE
 b1:2932	B1	Truppe	la compañía teatral • la tropa	Divadelní soubor • Vojsko	LAB
 b1:2933	B1	Truthahn	el pavo	Krocan	DE
 b1:2934	B1	Truthenne	la pava	Krůta	DE
@@ -5620,7 +5620,7 @@ b1:2937	B1	Turnhalle	el gimnasio	Tělocvična	DE
 b1:2938	B1	Turnübung	el ejercicio gimnástico	Cvičení	DE
 b1:2941	B1	übereinander	uno encima de otro	Jeden na druhém	LAB
 b1:2942	B1	Überfahrt	la travesía	Přejezd	DE
-b1:2943	B1	überflüssig	superfluo	Redundantní	DE
+b1:2943	B1	überflüssig	superfluo	Zbytečný	DE
 b1:2944	B1	überfüllt	abarrotado	Přeplněný	DE
 b1:2945	B1	Übergang	la transición	Přechod	DE
 b1:2947	B1	überhaupt	en general • en absoluto	Obecně • Vůbec	LAB
@@ -5666,7 +5666,7 @@ b1:3019	B1	unterhalten	entretener	Bavit	DE
 b1:3021	B1	unterscheiden	distinguir	Rozlišovat	DE
 b1:3027	B1	unvernünftig	irrazonable	Nerozumný	DE
 b1:3030	B1	Unwetter	el temporal	Silná bouře	DE
-b1:3031	B1	unwohl	indispuesto	Necítit se dobře	DE
+b1:3031	B1	unwohl	indispuesto	Churavý • Indisponovaný	DE
 b1:3032	B1	uralt	antiquísimo	Prastarý	DE
 b1:3033	B1	Ursache	la causa	Důvod	DE
 b1:3041	B1	verärgern	enfadar	Rozzlobit	DE
@@ -5694,9 +5694,9 @@ b1:3091	B1	vernünftig	razonable	Rozumný	DE
 b1:3093	B1	verraten	traicionar	Zradit • Prozradit	LAB
 b1:3094	B1	sich verrechnen	errar el cálculo	Přepočítat se • Špatně spočítat	LAB
 b1:3097	B1	sich versammeln	reunirse	Shromáždit se • Sejít se	LAB
-b1:3101	B1	verschlafen	quedarse dormido • dormir de más	Přespat	DE
+b1:3101	B1	verschlafen	quedarse dormido • dormir de más	Zaspat	DE
 b1:3104	B1	versorgen	abastecer	Dodávat	DE
-b1:3105	B1	sich versorgen	abastecerse	Postarat se o sebe	DE
+b1:3105	B1	sich versorgen	abastecerse	Zásobit se	DE
 b1:3106	B1	sich verspäten	llegar tarde	Přijít pozdě • Zpozdit se	LAB
 b1:3107	B1	sich versprechen	trabucarse	Přeřeknout se	DE
 b1:3110	B1	verstärken	reforzar	Posílit	DE
@@ -5712,7 +5712,7 @@ b1:3125	B1	verwandt	emparentado	Příbuzný	DE
 b1:3131	B1	Verzeihung	el perdón	Odpuštění	DE
 b1:3132	B1	verzichten	renunciar a	Vzdát se • Zříci se	LAB
 b1:3133	B1	Videoclip	el videoclip	Videoklip	DE
-b1:3134	B1	Vieh	el ganado	Hospodářská zvířata	DE
+b1:3134	B1	Vieh	el ganado	Dobytek	DE
 b1:3136	B1	Viereck	el cuadrilátero	Čtyřúhelník	DE
 b1:3138	B1	Virus	el virus	Virus	DE
 b1:3139	B1	Volk	el pueblo	Národ	DE
@@ -5752,7 +5752,7 @@ b1:3216	B1	weiden	pastar	Pást se	DE
 b1:3217	B1	sich weigern	negarse	Odmítnout	DE
 b1:3219	B1	Weinbrand	el coñac	Koňak	DE
 b1:3222	B1	Weisheit	la sabiduría	Moudrost	DE
-b1:3223	B1	Weite	la amplitud	Šířka	DE
+b1:3223	B1	Weite	la amplitud	Rozlehlost	DE
 b1:3224	B1	Weitsprung	el salto de longitud	Skok do dálky	DE
 b1:3225	B1	Weizen	el trigo	Pšenice	DE
 b1:3227	B1	Welle	la ola	Vlna	DE
@@ -5812,7 +5812,7 @@ b1:2282	B1	Rekord	el récord	Rekord	DE
 c1:479	C1	Spitzenleistung	el máximo rendimiento • la potencia máxima	Špičkový výkon • Maximální výkon	LAB
 b1:3220	B1	weise	sabio	Moudrý	DE
 b1:3361	B1	abheben	retirar dinero	Vybrat peníze	LAB
-b2:1100	B2	herausstellen	sacar	Vystavit ven	DE
+b2:1100	B2	herausstellen	sacar	Dát ven	DE
 b2:2231	B2	rausholen	extraer	Vytáhnout	DE
 b1:2034	B1	opfern	sacrificar	Obětovat	DE
 b1:2368	B1	rütteln	agitar	Zatřást • Zamíchat	LAB
@@ -5851,7 +5851,7 @@ b1:3363	B1	Abo	la suscripción	Předplatné	DE
 b1:3364	B1	Abonnement	el abono	Předplatné • Permanentka	LAB
 b1:816	B1	Ersatz	el sustituto	Náhrada	DE
 c1:151	C1	Stellvertreter	el/la suplente	Zástupce • Náhradník	LAB
-b1:1143	B1	Grieß	la sémola	Manna	DE
+b1:1143	B1	Grieß	la sémola	Krupice	DE
 b1:1161	B1	Grütze	el grano partido	Kroupy	DE
 b2:1646	B2	Sinnbild	el emblema	Emblém • Symbol	LAB
 b1:2787	B1	streichen	suprimir	Vyškrtnout • Zrušit	LAB
@@ -5892,7 +5892,7 @@ c1:514	C1	Verkehrswesen	el sistema de transporte	Doprava • Dopravní systém	L
 b1:1546	B1	knattern	tabletear	Rachotit	LAB
 b2:2735	B2	klappern	traquetear	Klapat	DE
 b1:3084	B1	verlegen	trasladar • aplazar	Přesunout	DE
-b2:1765	B2	überführen	trasladar • probar la culpabilidad	Převézt na druhou stranu • Přepravit přes řeku	DE
+b2:1765	B2	überführen	trasladar • probar la culpabilidad	Převézt • Usvědčit	DE
 b2:2313	B2	umlegen	recolocar	Přemístit • Přeskupit	LAB
 b1:2127	B1	Plunder	los cachivaches	Haraburdí	DE
 b2:2372	B2	Kram	los trastos	Krámy	DE
@@ -6007,7 +6007,7 @@ b2:2599	B2	durchgeknallt	trastornado	Pomatený • Praštěný	LAB
 b2:2253	B2	chinesisch	chino	Čínský	DE
 b2:2720	B2	kassieren	cobrar	Inkasovat	DE
 b2:562	B2	einkassieren	recaudar	Inkasovat • Vybírat	LAB
-b2:1053	B2	habsüchtig	codicioso	Lakomý • Chamtivý	LAB
+b2:1053	B2	habsüchtig	codicioso	Chamtivý • Hrabivý	LAB
 b2:985	B2	raffgierig	avaricioso	Chamtivý • Hrabivý	DE
 b2:1189	B2	kompetent	cualificado	Kvalifikovaný • Kompetentní	LAB
 b2:1540	B2	sachkundig	entendido	Znalý • Odborný	LAB
@@ -6033,10 +6033,10 @@ b2:1808	B2	unbarmherzig	despiadado	Krutý • Bezcitný	DE
 b2:582	B2	Einstandsgeld	la cuota de ingreso	Zápisné • Vstupní poplatek	LAB
 c1:287	C1	Einstandsgebühr	el derecho de entrada	Vstupní poplatek	DE
 b2:1329	B2	mitschuldig	corresponsable	Spoluzodpovědný	LAB
-b2:1333	B2	Mitwisser	el/la confidente	Zasvěcenec	LAB
+b2:1333	B2	Mitwisser	el/la confidente	Důvěrník	LAB
 b2:2574	B2	Komplize	el/la cómplice	Spolupachatel	DE
 b2:2194	B2	entschieden	decidido	Rozhodný	DE
-b2:1379	B2	Niedergang	el declive	Západ • Úpadek • Chátrání	DE
+b2:1379	B2	Niedergang	el declive	Soumrak • Úpadek • Chátrání	DE
 b2:1528	B2	Rückgang	el retroceso • la disminución	Ústup • Pokles	LAB
 b2:2785	B2	heikel	delicado	Choulostivý	DE
 b2:372	B2	delikat	delicado • delicioso	Jemný • Lahodný	DE
@@ -6363,7 +6363,7 @@ b1:3617	B1	Reform	la reforma	Reforma	DE
 b1:3618	B1	regional	regional	Regionální	DE
 b1:3620	B1	Reportage	el reportaje	Reportáž	DE
 b1:3623	B1	Rufnummer	el número de teléfono	Telefonní číslo	DE
-b1:3624	B1	runterwerfen	tirar hacia abajo	Stáhnout dolů	LAB
+b1:3624	B1	runterwerfen	tirar hacia abajo	Shodit dolů	LAB
 b1:3626	B1	salzig	salado	Slaný	DE
 b1:3627	B1	Sandwich	el sándwich	Sendvič	DE
 b1:3630	B1	schminken	maquillarse	Líčit se	DE
@@ -6465,7 +6465,7 @@ b1:3794	B1	Überzeugung	la convicción	Přesvědčení	DE
 b2:1	B2	beeinflussen	influir en	Ovlivnit	DE
 b2:2	B2	Voraussetzung	el requisito previo	Předpoklad	DE
 b2:3	B2	nachhaltig	sostenible	Udržitelný	DE
-b2:5	B2	widersprechen	objetar	Odporovat	DE
+b2:5	B2	widersprechen	objetar	Namítnout	DE
 b2:6	B2	Entwicklung	la evolución	Vývoj • Evoluce	LAB
 b2:7	B2	Akrobat	el/la acróbata	Akrobat	DE
 b2:8	B2	Akrobatik	la acrobacia	Akrobacie	DE
@@ -6507,7 +6507,7 @@ b2:55	B2	Abrüstung	el desarme	Odzbrojení	DE
 b2:56	B2	Absatzmarkt	el mercado de destino	Odbytový trh	DE
 b2:58	B2	abschieben	empujar • deportar	Odstrčit • Deportovat	LAB
 b2:60	B2	abschleppen	retirar con grúa	Odtáhnout (odtahovým vozem)	LAB
-b2:61	B2	abschrecken	disuadir • enfriar bruscamente	Odstrašit • Prudce ochladit	LAB
+b2:61	B2	abschrecken	disuadir • enfriar bruscamente	Odradit • Prudce ochladit	LAB
 b2:62	B2	Abschrift	la transcripción • la copia	Přepis • Opis	DE
 b2:63	B2	absondern	segregar • aislar	Vylučovat • Izolovat	LAB
 b2:66	B2	abstimmen	votar • coordinar	Hlasovat • Koordinovat	DE
@@ -6530,7 +6530,7 @@ b2:98	B2	sich aufdrängen	importunar	Vnucovat se	DE
 b2:100	B2	Aufschluss	la explicación • la información	Vysvětlení • Informace	DE
 b2:101	B2	Augenleiden	la enfermedad ocular	Oční onemocnění	DE
 b2:102	B2	Augenmaß	el sentido de la proporción	Smysl pro míru • Cit	LAB
-b2:103	B2	Äußerlichkeit	la afectación	Vnější stránka	DE
+b2:103	B2	Äußerlichkeit	la afectación	Afektovanost • Strojenost	DE
 b2:104	B2	Äußerung	el enunciado • la expresión	Výpověď • Výraz	LAB
 b2:106	B2	aussichtslos	sin perspectivas	Beznadějný • Bez vyhlídek	DE
 b2:107	B2	ausspannen	desenganchar • relajarse	Vypřáhnout • Odpočívat	LAB
@@ -6637,7 +6637,7 @@ b2:281	B2	Bodenschätze	los recursos minerales	Nerostné suroviny	DE
 b2:282	B2	bohnern	encerar	Voskovat podlahu	DE
 b2:283	B2	Bootsmann	el/la contramaestre	Bocman	DE
 b2:284	B2	Bootssteg	el embarcadero	Přístaviště lodí	DE
-b2:285	B2	Bord	la borda	Paluba • Bok lodi	DE
+b2:285	B2	Bord	la borda	Bok lodi	DE
 b2:286	B2	Bordbuch	el cuaderno de bitácora	Lodní deník	DE
 b2:287	B2	Börse	la bolsa de valores	Burza cenných papírů	DE
 b2:288	B2	Borte	el ribete	Lemovka • Ozdobný lem	DE
@@ -6645,7 +6645,7 @@ b2:291	B2	brach	en barbecho	Neobdělávaný • Ležící ladem	DE
 b2:292	B2	Brandschaden	los daños por incendio	Škoda způsobená požárem	LAB
 b2:293	B2	Brandstätte	el lugar del incendio	Místo požáru • Spáleniště	LAB
 b2:294	B2	Brandanschlag	el incendio provocado	Žhářství	DE
-b2:295	B2	Brandmal	la quemadura • la cicatriz de quemadura	Vypálená značka • Jizva po popálení	DE
+b2:295	B2	Brandmal	la quemadura • la cicatriz de quemadura	Popálenina • Jizva po popálení	DE
 b2:296	B2	Brandstifter	el incendiario	Žhář	DE
 b2:297	B2	Brandwunde	la quemadura	Popálenina	DE
 b2:298	B2	brauen	elaborar cerveza	Vařit pivo	LAB
@@ -6710,7 +6710,7 @@ c2:73	C2	Vorstellungsgespräch	la entrevista laboral	Pracovní pohovor	DE
 c2:212	C2	inwiefern	en qué medida	Do jaké míry	DE
 c2:213	C2	inwieweit	hasta qué punto	Do jaké míry	DE
 b2:319	B2	Bürge	el/la garante	Ručitel • Garant	DE
-b2:320	B2	bürgen	avalar	Zaručit	DE
+b2:320	B2	bürgen	avalar	Ručit	DE
 b2:321	B2	bürgerlich	cívico • burgués	Občanský • Měšťanský	LAB
 b2:322	B2	Chaot	la persona desordenada	Nepořádný člověk	DE
 b2:323	B2	chartern	fletar	Pronajmout si letadlo nebo loď na konkrétní cestu	DE
@@ -6821,11 +6821,11 @@ b2:476	B2	Durchführung	la ejecución	Provedení • Realizace	LAB
 b2:477	B2	durchgreifend	radical	Radikální	DE
 b2:478	B2	durchlaufen	atravesar • recorrer	Projít • Procestovat	LAB
 b2:480	B2	Durchmesser	el diámetro	Průměr • Diametr	DE
-b2:483	B2	durchschauen	calar	Prozřít • Odhalit	DE
+b2:483	B2	durchschauen	calar	Prokouknout • Odhalit	DE
 b2:484	B2	durchschlagen	colar • perforar	Přecedit • Prorazit	LAB
 b2:485	B2	durchsehen	revisar • mirar a través	Zkontrolovat • Dívat se skrz	LAB
 b2:487	B2	durchstellen	pasar una llamada	Přepojit hovor	LAB
-b2:489	B2	Dürre	la sequía	Suchost	DE
+b2:489	B2	Dürre	la sequía	Sucho	DE
 b2:490	B2	dürsten	tener sed • anhelar	Žíznit • Mít žízeň • Toužit	DE
 b2:491	B2	Düsenantrieb	el motor a reacción	Tryskový motor	DE
 b2:492	B2	Ebbe	la marea baja	Odliv	DE
@@ -6860,7 +6860,7 @@ b2:530	B2	Eilbrief	la carta urgente	Expresní dopis	LAB
 b2:531	B2	einäschern	incinerar • reducir a cenizas	Zpopelnit • Spálit na popel	LAB
 b2:532	B2	Einband	la encuadernación	Vazba	DE
 b2:533	B2	einberufen	convocar • movilizar	Svolat • Povolat (do armády)	LAB
-b2:535	B2	einbürgern	naturalizar • arraigarse	Udělit občanství • Zavést • Zakořenit	DE
+b2:535	B2	einbürgern	naturalizar • arraigarse	Udělit občanství • Ujmout se • Zakořenit	DE
 b2:540	B2	einfassen	enmarcar • engastar	Zarámovat • Zasadit (kámen)	LAB
 b2:541	B2	einflussreich	influyente	Vlivný	DE
 b2:543	B2	einfrieren	congelar • paralizar	Zmrazit • Zamrazit • Pozastavit	DE
@@ -6923,7 +6923,7 @@ b2:641	B2	entseuchen	desinfectar	Dezinfikovat	DE
 b2:643	B2	Entspannung	la relajación • la distensión	Uvolnění • Relaxace • Snížení napětí	DE
 b2:644	B2	entstellen	desfigurar • tergiversar	Znetvořit • Zohavit • Zkreslit	DE
 b2:646	B2	entwerfen	esbozar	Navrhnout • Načrtnout	DE
-b2:647	B2	Entwerter	la validadora	Kompostér	DE
+b2:647	B2	Entwerter	la validadora	Označovač jízdenek	DE
 b2:648	B2	Entwertung	la depreciación • la devaluación	Snížení hodnoty • Devalvace	DE
 b2:650	B2	entwurzeln	desarraigar • erradicar	Vykořenit • Vymýtit	LAB
 b2:656	B2	sich entzünden	prenderse • inflamarse	Vzplanout • Vznítit se • Zanítit se	DE
@@ -6933,7 +6933,7 @@ b2:661	B2	sich erbarmen	apiadarse	Smilovat se • Slitovat se	DE
 b2:662	B2	Erbauer	el constructor	Stavitel	DE
 b2:663	B2	Erbanspruch	el derecho hereditario	Dědické právo	LAB
 b2:665	B2	Erdgas	el gas natural	Zemní plyn	DE
-b2:666	B2	erdrücken	aplastar • oprimir	Rozdrtit • Udusit tlakem	DE
+b2:666	B2	erdrücken	aplastar • oprimir	Rozdrtit • Utlačovat	DE
 b2:667	B2	Erdrutsch	el corrimiento de tierras	Sesuv půdy	DE
 b2:668	B2	Erdsatellit	el satélite artificial	Umělá družice	LAB
 b2:669	B2	Erdtrabant	el satélite de la Tierra	Družice Země • Měsíc	LAB
@@ -6954,7 +6954,7 @@ b2:703	B2	Erscheinung	la aparición • el aspecto	Objevení se • Vzhled	LAB
 b2:706	B2	erschöpfen	agotar	Vyčerpat • Unavit	DE
 b2:708	B2	erschweren	dificultar	Ztížit • Učinit obtížnějším	DE
 b2:711	B2	Ersparnis	el ahorro	Úspora • Úspory	DE
-b2:712	B2	erstarren	quedarse rígido • solidificarse	Zamrznout	DE
+b2:712	B2	erstarren	quedarse rígido • solidificarse	Ztuhnout	DE
 b2:713	B2	ersticken	asfixiar • asfixiarse	Dusit • Dusit se	LAB
 b2:714	B2	sich erstrecken	extenderse	Rozprostírat se • Sahat • Táhnout se	DE
 b2:715	B2	ertappen	sorprender in fraganti	Přistihnout při činu	LAB
@@ -7086,7 +7086,7 @@ b2:895	B2	gehörig	perteneciente • debido	Příslušný • Náležitý	LAB
 b2:896	B2	Geiselnahme	la toma de rehenes	Braní rukojmí	DE
 b2:897	B2	Geistliche	el clérigo	Duchovní	DE
 b2:899	B2	Geländelauf	la carrera campo a través	Přespolní běh	DE
-b2:900	B2	gelassen	sereno	Klidný • Zdrženlivý	DE
+b2:900	B2	gelassen	sereno	Klidný • Vyrovnaný	DE
 b2:902	B2	gelaunt	de humor	V náladě • Naladěný	LAB
 b2:906	B2	Geldumlauf	la circulación monetaria	Peněžní oběh	DE
 b2:909	B2	Geliebte	el/la amante • el amado	Milovaný • Miláček • Milenec	DE
@@ -7142,7 +7142,7 @@ b2:991	B2	Glasfiber	la fibra de vidrio	Skleněné vlákno	DE
 b2:992	B2	Glashütte	la fábrica de vidrio	Sklárna	DE
 b2:993	B2	Glasur	el glaseado • el esmalte	Poleva • Glazura	LAB
 b2:994	B2	Glatze	la calva	Pleš	DE
-b2:995	B2	Stirnglatze	las entradas	Odkryté čelo	DE
+b2:995	B2	Stirnglatze	las entradas	Kouty (ve vlasech)	DE
 b2:996	B2	gleichmütig	ecuánime	Vyrovnaný • Chladnokrevný	DE
 b2:997	B2	Gleichnis	la parábola	Podobenství • Přirovnání	DE
 b2:1000	B2	gliedern	estructurar	Rozdělit	DE
@@ -7192,7 +7192,7 @@ b2:1058	B2	Haltung	la postura • la actitud	Držení těla • Postoj	LAB
 b2:1059	B2	Handelsflotte	la flota mercante	Obchodní loďstvo	DE
 b2:1060	B2	Handelsklasse	la categoría comercial	Jakostní třída	LAB
 b2:1061	B2	Hängebrücke	el puente colgante	Visutý most	LAB
-b2:1062	B2	Hängsel	la presilla	Šité ramínko na šaty	DE
+b2:1062	B2	Hängsel	la presilla	Poutko	DE
 b2:1065	B2	Harn	la orina	Moč	DE
 b2:1066	B2	Harsch	la costra de nieve	Sněhová krusta	LAB
 b2:1067	B2	härten	endurecer	Ztvrdnout	DE
@@ -7205,7 +7205,7 @@ b2:1074	B2	Hautrötung	el enrojecimiento de la piel	Zarudnutí kůže	DE
 b2:1075	B2	hauteng	ceñido	Těsné oblečení	DE
 b2:1076	B2	Heck	la popa	Záď lodi	DE
 b2:1077	B2	Heckklappe	el portón trasero	Páté dveře • Víko zavazadlového prostoru	LAB
-b2:1079	B2	Heiligtum	el santuario	Svaté místo • Svatost	DE
+b2:1079	B2	Heiligtum	el santuario	Svaté místo • Svatyně	DE
 b2:1081	B2	Heilquelle	el manantial medicinal	Léčivý pramen	DE
 b2:1083	B2	Heilpraktiker	el/la terapeuta alternativo	Alternativní terapeut • Léčitel	LAB
 b2:1084	B2	heimatlos	apátrida	Bez státní příslušnosti	LAB
@@ -7222,7 +7222,7 @@ b2:1098	B2	herausfordern	desafiar	Vyzvat	DE
 b2:1099	B2	sich heraushalten	mantenerse al margen	Držet se stranou	DE
 b2:1104	B2	hervorheben	resaltar	Zvýraznit • Zdůraznit	DE
 b2:1105	B2	hervorrufen	provocar • evocar	Vyvolat • Připomenout (vzpomínky)	LAB
-b2:1106	B2	sich hervortun	distinguirse	Vyčnívat	DE
+b2:1106	B2	sich hervortun	distinguirse	Vynikat	DE
 b2:1107	B2	Herzflattern	las palpitaciones	Bušení srdce	DE
 b2:1108	B2	Herzschwäche	la insuficiencia cardíaca	Srdeční selhání • Srdeční nedostatečnost	LAB
 b2:1109	B2	Herzversagen	el fallo cardíaco • la parada cardíaca	Srdeční selhání • Zástava srdce	LAB
@@ -7235,8 +7235,8 @@ b2:1118	B2	sich hingeben	entregarse • dedicarse	Odevzdat se	DE
 b2:1119	B2	hinreißen	entusiasmar • conmover	Strhnout • Nadchnout	DE
 b2:1120	B2	Hinsicht	el aspecto	Ohled • Aspekt • Vzhled	LAB
 b2:1121	B2	hinsichtlich	con respecto a	Ohledně • Pokud jde o	LAB
-b2:1123	B2	Hinterhalt	la emboscada	Úkryt	DE
-b2:1124	B2	hinterziehen	defraudar	Zpronevěřit peníze • Neplatit daně	DE
+b2:1123	B2	Hinterhalt	la emboscada	Záloha	DE
+b2:1124	B2	hinterziehen	defraudar	Krátit daně • Neplatit daně	DE
 b2:1126	B2	Hirntumor	el tumor cerebral	Mozkový nádor	DE
 b2:1127	B2	Hirnzelle	la célula cerebral	Mozková buňka	DE
 b2:1128	B2	Hirschgeweih	la cornamenta de ciervo	Jelení parohy	DE
@@ -7383,7 +7383,7 @@ b2:1321	B2	minderwertig	de baja calidad	Nekvalitní • Podřadný	LAB
 b2:1323	B2	missbilligen	desaprobar	Neschvalovat • Odsoudit	DE
 b2:1324	B2	missbrauchen	abusar de	Zneužívat	LAB
 b2:1325	B2	missfallen	desagradar	Nelíbit se	DE
-b2:1328	B2	misstrauen	desconfiar	Nevěřit	DE
+b2:1328	B2	misstrauen	desconfiar	Nedůvěřovat	DE
 b2:1330	B2	mittels	mediante	S pomocí něčeho	DE
 b2:1331	B2	Mittelsmann	el intermediario	Prostředník mezi protivníky nebo partnery	DE
 b2:1334	B2	mobilisieren	movilizar	Mobilizovat	DE
@@ -7415,11 +7415,11 @@ b2:1365	B2	Naturgewalten	las fuerzas de la naturaleza	Přírodní síly • Živ
 b2:1366	B2	Nebelschwaden	el banco de niebla	Pás mlhy	DE
 b2:1367	B2	Nebenprodukt	el subproducto	Vedlejší produkt	DE
 b2:1368	B2	Nenner	el denominador	Jmenovatel	DE
-b2:1369	B2	Nervenarzt	el neurólogo	Lékař nervových chorob	DE
+b2:1369	B2	Nervenarzt	el neurólogo	Neurolog	DE
 b2:1370	B2	Nesselfieber	la urticaria	Kopřivka	DE
 b2:1371	B2	Neuauflage	la reedición	Nové vydání • Přepracované vydání	DE
 b2:1372	B2	neuerdings	últimamente • de nuevo	V poslední době • Znovu	LAB
-b2:1373	B2	Neuerer	el innovador	Zlepšovatel	DE
+b2:1373	B2	Neuerer	el innovador	Novátor	DE
 b2:1375	B2	Neuerung	la innovación	Inovace • Novinka	DE
 b2:1376	B2	Neutralität	la neutralidad	Neutralita	DE
 b2:1377	B2	Nichtbeachtung	la inobservancia • el incumplimiento	Nedodržení • Ignorování	DE
@@ -7469,7 +7469,7 @@ b2:1435	B2	Peepshow	el espectáculo erótico de cabina	Peep show	LAB
 b2:1437	B2	Pendelverkehr	el servicio de cercanías • el servicio de lanzadera	Příměstská doprava • Kyvadlová doprava	LAB
 b2:1439	B2	Penis	el pene	Penis	DE
 b2:1440	B2	Personalakte	el expediente personal	Osobní spis	DE
-b2:1441	B2	Pfahlbau	el palafito	Pilotová konstrukce	DE
+b2:1441	B2	Pfahlbau	el palafito	Kůlová stavba	DE
 b2:1443	B2	Pfandschein	la papeleta de empeño	Zástavní lístek	DE
 b2:1444	B2	Pflichtbesuch	la visita de cortesía	Zdvořilostní návštěva	DE
 b2:1445	B2	pfuschen	chapucear	Pracovat špatně • Neodborně • Ledabyle	DE
@@ -7651,7 +7651,7 @@ b2:1685	B2	Staatsexamen	el examen estatal	Státní zkouška	DE
 b2:1686	B2	Staatshaushalt	el presupuesto estatal	Státní rozpočet	DE
 b2:1687	B2	Staatsmann	el/la estadista	Státník	DE
 b2:1689	B2	stabilisieren	estabilizar	Stabilizovat	DE
-b2:1690	B2	Stahlwerk	la acería	Slévárna oceli	DE
+b2:1690	B2	Stahlwerk	la acería	Ocelárna	DE
 b2:1697	B2	Steckbrief	el cartel de búsqueda	Pátrací plakát	LAB
 b2:1699	B2	Steuergelder	los ingresos tributarios	Daňové příjmy	LAB
 b2:1700	B2	Steuererhöhung	el aumento de impuestos	Zvýšení daní	DE
@@ -7680,7 +7680,7 @@ b2:1726	B2	telegrafieren	telegrafiar	Telegrafovat	DE
 b2:1727	B2	Terrorismus	el terrorismo	Terorismus	DE
 b2:1728	B2	Testperson	el/la participante en un ensayo	Testovaná osoba • Účastník studie	LAB
 b2:1729	B2	texten	escribir letras • redactar anuncios	Psát texty písní • Psát reklamní texty	LAB
-b2:1730	B2	These	la tesis	Práce	DE
+b2:1730	B2	These	la tesis	Teze	DE
 b2:1731	B2	Tiefsinn	la profundidad de pensamiento	Hloubka myšlení • Hloubavost	LAB
 b2:1734	B2	Töpferscheibe	el torno de alfarero	Hrnčířský kruh	DE
 b2:1736	B2	Totalschaden	el siniestro total	Totální škoda	LAB
@@ -7741,8 +7741,8 @@ b2:1832	B2	Unstimmigkeit	la discrepancia	Neshody	DE
 b2:1834	B2	unterdrücken	reprimir	Utlačovat • Potlačit	DE
 b2:1836	B2	Untergang	el ocaso • el colapso	Úpadek • Zhroucení	LAB
 b2:1837	B2	Untergrund	la clandestinidad	Podzemí	DE
-b2:1838	B2	Unterhalt	la manutención • el sustento	Výživné • Údržba • Zaopatření	DE
-b2:1839	B2	unterirdisch	subterráneo	Podzemí-	DE
+b2:1838	B2	Unterhalt	la manutención • el sustento	Výživné • Obživa • Zaopatření	DE
+b2:1839	B2	unterirdisch	subterráneo	Podzemní	DE
 b2:1840	B2	unterjochen	subyugar	Podmanit si	DE
 b2:1842	B2	unterlassen	dejar de hacer • omitir	Přestat (dělat) • Opomenout	LAB
 b2:1843	B2	unterordnen	subordinar	Podřídit • Podrobit	DE
@@ -7790,14 +7790,14 @@ b2:1911	B2	Versager	el fracasado	Poražený • Neúspěšný člověk	DE
 b2:1912	B2	Verschluss	el cierre • la cerradura	Uzávěr • Zámek	DE
 b2:1914	B2	verkommen	deteriorarse • descarriarse	Chátrat • Upadat • Zpustnout	DE
 b2:1915	B2	verkörpern	encarnar	Ztělesnit • Ztělesňovat	DE
-b2:1916	B2	verkraften	sobrellevar	Zachovat morální sílu překonat něco nepříjemného	DE
+b2:1916	B2	verkraften	sobrellevar	Snášet • Vyrovnat se s něčím	DE
 b2:1919	B2	verleumden	difamar	Pomlouvat • Očerňovat	DE
 b2:1921	B2	sich vermehren	multiplicarse	Rozmnožovat se • Množit se	DE
 b2:1924	B2	vermitteln	mediar • procurar	Zprostředkovat • Obstarat	LAB
 b2:1925	B2	vermögend	acomodado	Majetný • Zámožný	DE
 b2:1929	B2	verpfänden	empeñar	Zastavit • Dát do zástavy	DE
 b2:1931	B2	verrenken	dislocar	Vykloubit • Vymknout	DE
-b2:1936	B2	versiegeln	sellar	Utěsnit	DE
+b2:1936	B2	versiegeln	sellar	Zapečetit	DE
 b2:1938	B2	versöhnen	reconciliar	Smířit	DE
 b2:1939	B2	sich versöhnen	reconciliarse	Smířit se s	DE
 b2:1940	B2	verspielen	perder en el juego	Prohrát (hazardem)	LAB
@@ -7820,7 +7820,7 @@ b2:1968	B2	verzweifeln	desesperarse	Zoufat si • Propadat zoufalství	DE
 b2:1970	B2	Viehbestand	la cabaña ganadera	Stav hospodářských zvířat	LAB
 b2:1971	B2	Viehzucht	la ganadería	Chov zvířat	DE
 b2:1972	B2	Vielfalt	la diversidad	Rozmanitost	DE
-b2:1973	B2	vielseitig	versátil	Univerzální	DE
+b2:1973	B2	vielseitig	versátil	Všestranný	DE
 b2:1974	B2	visuell	visual	Vizuální	DE
 b2:1975	B2	Volkszählung	el censo de población	Sčítání lidu	LAB
 b2:1979	B2	Vollmacht	el poder notarial	Plná moc	DE
@@ -7829,7 +7829,7 @@ b2:1990	B2	Vorbildung	los conocimientos previos • la formación previa	Předch
 b2:1992	B2	Vordergrund	el primer plano	Popředí	DE
 b2:1996	B2	Vorkehrung	la medida preventiva	Preventivní opatření	LAB
 b2:1997	B2	Vorliebe	la predilección	Zvláštní obliba • Záliba	DE
-b2:1999	B2	vornherein	desde el principio	Od samého začátku • Předem	LAB
+b2:1999	B2	vornherein	desde el principio	Od samého začátku	LAB
 b2:2000	B2	Vorrecht	el privilegio	Přednostní právo • Výsada	DE
 b2:2001	B2	vorsätzlich	deliberado	Úmyslný • Záměrný	DE
 b2:2002	B2	Vorspiel	el preludio	Předehra • Prolog	LAB
@@ -7849,7 +7849,7 @@ b2:2019	B2	Wahlfach	la asignatura optativa	Volitelný předmět	LAB
 b2:2021	B2	Wahlrecht	el derecho de sufragio	Volební právo	DE
 b2:2022	B2	Wählscheibe	el disco de marcación	Číselník (telefonu)	LAB
 b2:2024	B2	wahrnehmen	percibir	Vnímat	DE
-b2:2027	B2	wankelmütig	indeciso	Kolísavý	DE
+b2:2027	B2	wankelmütig	indeciso	Nerozhodný	DE
 b2:2029	B2	Warenausgabe	la entrega de mercancías	Výdej zboží	LAB
 b2:2030	B2	Warnanlage	el sistema de alarma	Poplašné zařízení • Alarm	LAB
 b2:2031	B2	Wartung	el mantenimiento	Údržba	DE
@@ -7886,7 +7886,7 @@ b2:2078	B2	zollpflichtig	sujeto a aranceles	Podléhající clu	LAB
 b2:2079	B2	Zucht	la crianza • la cría	Výchova • Chov	DE
 b2:2080	B2	Zuckerrübe	la remolacha azucarera	Cukrovka	DE
 b2:2083	B2	Zufluss	el afluente	Přítok	DE
-b2:2085	B2	zürnen	enfadarse	Vztekat se	DE
+b2:2085	B2	zürnen	enfadarse	Zlobit se	DE
 b2:2086	B2	zurückprallen	rebotar	Odrazit se	DE
 b2:2088	B2	Zusage	la respuesta afirmativa	Kladná odpověď • Příslib	LAB
 b2:2090	B2	zusammenlegen	juntar	Složit dohromady • Spojit	LAB
@@ -7946,7 +7946,7 @@ b2:2208	B2	Hintern	el trasero	Zadek	DE
 b2:2209	B2	Knast	la cárcel	Basa	DE
 b2:2211	B2	Meile	la milla	Míle	DE
 b2:2215	B2	Zelle	la celda	Cela	DE
-b2:2218	B2	wund	herido	Odřený	DE
+b2:2218	B2	wund	herido	Zraněný	DE
 b2:2220	B2	woanders	en otra parte	Jinde	DE
 b2:2221	B2	russisch	ruso	Ruský	DE
 b2:2222	B2	Pfund	la libra	Libra	DE
@@ -8190,7 +8190,7 @@ b2:2674	B2	auffliegen	quedar al descubierto	Prasknout • Vyjít najevo	LAB
 b2:2675	B2	Donut	el dónut	Kobliha	DE
 b2:2677	B2	Depression	la depresión	Deprese	DE
 b2:2680	B2	Bischof	el obispo	Biskup	DE
-b2:2681	B2	Anwesen	la finca	Sídlo	DE
+b2:2681	B2	Anwesen	la finca	Statek	DE
 b2:2682	B2	liebevoll	cariñoso	Láskyplný	DE
 b2:2684	B2	Eindringling	el intruso	Vetřelec	DE
 b2:2685	B2	psychologisch	psicológico	Psychologický	DE
@@ -8262,7 +8262,7 @@ b2:2802	B2	Turnier	el torneo	Turnaj	DE
 b2:2803	B2	Enge	la estrechez	Těsnost	DE
 b2:2804	B2	Nickerchen	la siesta	Zdřímnutí	DE
 b2:2805	B2	hierbei	en esto	Přitom • V tom	LAB
-b2:2806	B2	rummachen	besarse	Muchlovat se	DE
+b2:2806	B2	rummachen	besarse	Líbat se	DE
 b2:2807	B2	bluffen	farolear	Blafovat	DE
 b2:2808	B2	hiervon	de esto	Z toho	DE
 b2:2810	B2	Angreifer	el/la atacante	Útočník	DE
@@ -8413,7 +8413,7 @@ c1:153	C1	Strampelhöschen	el pelele de bebé	Dupačky	DE
 c1:154	C1	Stromverbrauch	el consumo eléctrico	Spotřeba elektřiny	DE
 c1:155	C1	Tagesnachrichten	las noticias del día	Zprávy dne	DE
 c1:156	C1	Teilzeitarbeit	el trabajo a tiempo parcial	Práce na částečný úvazek	DE
-c1:157	C1	Terminkalender	la agenda	Kalendář termínů	DE
+c1:157	C1	Terminkalender	la agenda	Diář	DE
 c1:158	C1	Thermosflasche	el termo	Termoska	DE
 c1:159	C1	Tierkreiszeichen	el signo del zodiaco	Znamení zvěrokruhu	DE
 c1:163	C1	unterstreichen	subrayar	Podtrhnout	DE
@@ -8452,7 +8452,7 @@ c1:220	C1	benachteiligen	perjudicar • discriminar	Znevýhodňovat • Poškozo
 c1:221	C1	Berufsberater	el orientador profesional	Kariérní poradce	LAB
 c1:225	C1	Berufsberatung	la orientación profesional	Profesní poradenství	DE
 c1:226	C1	Berufsgeheimnis	el secreto profesional	Profesní tajemství	DE
-c1:227	C1	Berufung	la vocación	Povolání • Odvolání se	DE
+c1:227	C1	Berufung	la vocación	Povolání • Poslání	DE
 c1:228	C1	Besatzungsmacht	la potencia ocupante	Okupační moc	DE
 c1:235	C1	beträchtlich	sustancial	Podstatný • Značný	LAB
 c1:236	C1	Betriebskosten	los gastos de explotación • los costes de producción	Provozní náklady • Výrobní náklady	LAB
@@ -8493,11 +8493,11 @@ c1:279	C1	eingeschrieben	certificado • inscrito	Doporučený (dopis) • Zapsa
 c1:281	C1	Einkommensteuer	el impuesto sobre la renta	Daň z příjmu	DE
 c1:283	C1	einreden	hacer creer • tratar de convencer	Namluvit • Přesvědčovat	DE
 c1:284	C1	sich einschmeicheln	ganarse el favor	Získat si přízeň • Vetřít se do přízně	LAB
-c1:286	C1	Einspruchsrecht	el derecho de objeción • el derecho de veto	Právo podat námitku	DE
+c1:286	C1	Einspruchsrecht	el derecho de objeción • el derecho de veto	Právo podat námitku • Právo veta	DE
 c1:288	C1	Einverständnis	el acuerdo • el consentimiento	Porozumění • Konsensus • Souhlas	DE
 c1:289	C1	Eisenbahnunglück	el accidente ferroviario	Železniční neštěstí	LAB
 c1:290	C1	Eisenbahnverkehr	el tráfico ferroviario	Železniční provoz	DE
-c1:292	C1	Elementarbegriff	el concepto básico	Základní koncept	DE
+c1:292	C1	Elementarbegriff	el concepto básico	Základní pojem	DE
 c1:293	C1	Elementarregel	la regla básica	Základní pravidlo	DE
 c1:294	C1	Energieerzeugung	la producción de energía	Výroba energie	DE
 c1:295	C1	Energieversorgung	el suministro de energía	Zásobování energií	DE
@@ -8640,7 +8640,7 @@ c1:456	C1	Regierungswechsel	el cambio de gobierno	Změna vlády	DE
 c1:457	C1	Rentenanspruch	el derecho a pensión	Nárok na důchod	DE
 c1:459	C1	republikanisch	republicano	Republikánský • Republikový	DE
 c1:460	C1	Sanktion	la sanción	Sankce	DE
-c1:461	C1	sanktionieren	sancionar	Sankcionovat	DE
+c1:461	C1	sanktionieren	sancionar	Schválit • Sankcionovat	DE
 c1:462	C1	Lüftungsschacht	el conducto de ventilación	Ventilační šachta	DE
 c1:463	C1	Scheidungsgrund	la causa de divorcio	Důvod k rozvodu	DE
 c1:464	C1	Schicksalsschlag	el revés del destino	Rána osudu	DE
@@ -8819,7 +8819,7 @@ c2:126	C2	Gedächtnisschwäche	la mala memoria	Špatná paměť	DE
 c2:127	C2	Gedächtnisstörung	el trastorno de la memoria	Porucha paměti	DE
 c2:128	C2	Gefängnisaufseher	el funcionario de prisiones	Vězeňský dozorce	DE
 c2:129	C2	Gefängnisinsasse	el recluso	Vězeň	DE
-c2:130	C2	Gefäßerweiterung	la vasodilatación	Dilataci krevních cév	DE
+c2:130	C2	Gefäßerweiterung	la vasodilatación	Dilatace krevních cév	DE
 c2:131	C2	Geistesgegenwart	la presencia de ánimo	Duchapřítomnost	DE
 c2:132	C2	geistige Getränke	las bebidas alcohólicas	Alkoholické nápoje	DE
 c2:133	C2	Gelegenheitsarbeiter	el trabajador eventual	Příležitostný dělník	DE
@@ -8840,7 +8840,7 @@ c2:147	C2	Geschwindigkeitskontrolle	el control de velocidad	Kontrola rychlosti �
 c2:148	C2	Geschwindigkeitsmessung	la medición de velocidad	Měření rychlosti	DE
 c2:149	C2	Geschwindigkeitsüberschreitung	el exceso de velocidad	Překročení rychlosti	DE
 c2:151	C2	Gesellschaftsordnung	el orden social	Společenské uspořádání • Společenský řád	DE
-c2:153	C2	gesetzgebende Gewalt	el poder legislativo	Zákonodárnou moc	DE
+c2:153	C2	gesetzgebende Gewalt	el poder legislativo	Zákonodárná moc	DE
 c2:154	C2	Gewerkschaftsbeitrag	la cuota sindical	Odborový příspěvek	LAB
 c2:155	C2	Gewerkschaftsmitglied	el miembro del sindicato	Člen odborů	DE
 c2:156	C2	Gewinnauszahlung	el pago de premios	Výplata výher	LAB

@@ -533,7 +533,7 @@ a1:337	A1	Kleid	el vestido	das Kleid	DE
 a1:339	A1	Knoblauch	el ajo	der Knoblauch	DE
 a1:340	A1	Koch	el cocinero	der Koch	DE
 a1:341	A1	Köchin	la cocinera	die Köchin	DE
-a1:343	A1	Kraftwagen	el automóvil	der Kraftwagen	DE
+a1:343	A1	Kraftwagen	el automóvil	das Auto • der Kraftwagen	DE
 a1:345	A1	Kuchen	el pastel • la tarta	der Kuchen • die Torte	LAB
 a1:346	A1	Kuh	la vaca	die Kuh	DE
 a1:347	A1	Kühlschrank	el frigorífico	der Kühlschrank	DE
@@ -821,7 +821,7 @@ a2:1373	A2	stehen bleiben	detenerse	stehen bleiben	DE
 a2:1392	A2	stoppen	detener	stoppen • anhalten • festnehmen	LAB
 b1:1188	B1	haltmachen	hacer una parada	haltmachen	DE
 a1:715	A1	aussehen	tener aspecto de	aussehen	DE
-b2:465	B2	dünken	parecer	dünken	DE
+b2:465	B2	dünken	parecer	scheinen	DE
 a1:580	A1	Stück	el pedazo	das Stück	DE
 b1:506	B1	Brocken	el trozo	der Brocken • das Stück	LAB
 a1:98	A1	bitten	pedir	bitten	DE
@@ -1308,7 +1308,7 @@ a2:342	A2	dies und jenes	esto y aquello	dies und jenes	DE
 a2:343	A2	Dill	el eneldo	der Dill	DE
 a2:350	A2	Dorf	la aldea	das Dorf	DE
 a2:354	A2	dreißigste	trigésimo	dreißigste	DE
-a2:355	A2	dreiviertel	tres cuartos	dreiviertel	DE
+a2:355	A2	dreiviertel	tres cuartos	drei Viertel	DE
 a2:356	A2	dreizehnte	decimotercero	dreizehnte	DE
 a2:358	A2	Drittel	el tercio	das Drittel	DE
 a2:360	A2	drücken	presionar	drücken	DE
@@ -2905,7 +2905,7 @@ b1:224	B1	ausziehbar	extensible	ausziehbar	DE
 b1:225	B1	Auszug	el extracto	der Auszug	DE
 b1:226	B1	Bankauszug	el extracto de cuenta	der Bankauszug	DE
 b1:227	B1	Autoabgase	los gases de escape	die Autoabgase	DE
-b1:228	B1	Autogeschäft	el concesionario	das Autogeschäft	DE
+b1:228	B1	Autogeschäft	el concesionario	das Autohaus	DE
 b1:229	B1	Autorennen	la carrera de coches	das Autorennen	DE
 b1:230	B1	Autoverleih	el alquiler de coches	der Autoverleih	DE
 b1:234	B1	Bagger	la excavadora	der Bagger	DE
@@ -3137,7 +3137,7 @@ b1:669	B1	Einfahrt	el acceso de vehículos	die Einfahrt	DE
 b1:670	B1	einfallen	ocurrirse	einfallen	DE
 b1:671	B1	einfarbig	monocromo	einfarbig	DE
 b1:672	B1	Einfluss	la influencia	der Einfluss	DE
-b1:676	B1	sich eingewöhnen	acostumbrarse	sich eingewöhnen	DE
+b1:676	B1	sich eingewöhnen	acostumbrarse	sich gewöhnen (an)	DE
 b1:680	B1	Längeneinheit	la unidad de longitud	die Längeneinheit	DE
 b1:685	B1	sich einigen	ponerse de acuerdo	sich einigen	DE
 b1:688	B1	einjährig	anual	einjährig	DE
@@ -3520,7 +3520,7 @@ b1:1558	B1	knüpfen	anudar	knüpfen	DE
 b1:2503	B1	schnüren	atar	schnüren	DE
 b2:2381	B2	fesseln	amarrar	fesseln • festbinden	LAB
 b1:139	B1	Anschlag	el atentado	der Anschlag	DE
-b1:174	B1	Athletik	el atletismo	die Athletik	DE
+b1:174	B1	Athletik	el atletismo	die Leichtathletik	DE
 b1:2188	B1	quälen	atormentar	quälen	DE
 b2:2151	B2	auffangen	recoger al vuelo	auffangen	DE
 b1:3462	B1	Erhöhung	el aumento	die Erhöhung	DE
@@ -3565,7 +3565,7 @@ b1:510	B1	Brühe	el caldo	die Brühe	DE
 b1:907	B1	Fleischbrühe	el caldo de carne	die Fleischbrühe	DE
 b1:3189	B1	sich wärmen	calentarse	sich wärmen	DE
 b1:792	B1	sich erhitzen	subir de temperatura	sich erhitzen	DE
-b1:2196	B1	Quergasse	la calle transversal	die Quergasse	DE
+b1:2196	B1	Quergasse	la calle transversal	die Querstraße	DE
 b1:368	B1	beruhigen	calmar	beruhigen	DE
 b2:1248	B2	lindern	aliviar	lindern • erleichtern	LAB
 b2:199	B2	besänftigen	apaciguar	besänftigen	DE
@@ -3706,7 +3706,7 @@ b1:1103	B1	Gewehr	el fusil	das Gewehr	DE
 b1:1104	B1	Gewerkschaft	el sindicato	die Gewerkschaft	DE
 b1:1107	B1	Gewissen	la conciencia	das Gewissen • das Bewusstsein	LAB
 b1:1109	B1	gewöhnen	acostumbrar	gewöhnen	DE
-b1:1110	B1	sich gewöhnen	acostumbrarse a	sich gewöhnen	DE
+b1:1110	B1	sich gewöhnen	acostumbrarse a	sich gewöhnen an	DE
 b1:1112	B1	Gift	el veneno	das Gift	DE
 b1:1113	B1	giftig	venenoso	giftig	DE
 b1:1114	B1	Gips	el yeso	der Gips	DE
@@ -3934,7 +3934,7 @@ b1:1472	B1	Karies	la caries	die Karies	DE
 b1:1473	B1	karitativ	caritativo	karitativ	DE
 b1:1475	B1	Karpfen	la carpa	der Karpfen	DE
 b1:1477	B1	Kartei	el fichero	die Kartei	DE
-b1:1478	B1	Karteizettel	la ficha	der Karteizettel	DE
+b1:1478	B1	Karteizettel	la ficha	die Karteikarte	DE
 b1:1479	B1	Kartoffelerntemaschine	la cosechadora de patatas	die Kartoffelerntemaschine	DE
 b1:1480	B1	Kartoffellegemaschine	la plantadora de patatas	die Kartoffellegemaschine	DE
 b1:1481	B1	Kassenpatient	el/la paciente del seguro público	der Kassenpatient	DE
@@ -3967,7 +3967,7 @@ b1:1522	B1	Klaue	la garra	die Klaue	DE
 b1:1523	B1	Klausur	la prueba escrita	die Klausur	DE
 b1:1524	B1	klebrig	pegajoso	klebrig	DE
 b1:1526	B1	Klee	el trébol	der Klee	DE
-b1:1527	B1	Kleinauto	el coche pequeño	das Kleinauto	DE
+b1:1527	B1	Kleinauto	el coche pequeño	der Kleinwagen	DE
 b1:1528	B1	Kleinigkeit	la nimiedad	die Kleinigkeit	DE
 b1:1529	B1	kleinlich	quisquilloso	kleinlich	DE
 b1:1531	B1	Klemme	la pinza • el borne	die Klammer • die Klemme (elektrisch)	LAB
@@ -4560,7 +4560,7 @@ b1:1887	B1	mittelmäßig	mediocre	mittelmäßig	DE
 b1:1888	B1	mitten	en el centro	mitten	DE
 b1:1890	B1	Mobbing	el acoso laboral	das Mobbing	DE
 b1:1891	B1	mobil	móvil	mobil	DE
-b1:1892	B1	Mobilfunk	la red de telefonía móvil	der Mobilfunk	DE
+b1:1892	B1	Mobilfunk	la red de telefonía móvil	das Mobilfunknetz	DE
 b1:1894	B1	Modem	el módem	das Modem	DE
 b1:1895	B1	Modenschau	el desfile de moda	die Modenschau	DE
 b1:1896	B1	Mohn	la amapola	der Mohn	DE
@@ -4753,7 +4753,7 @@ b1:2169	B1	Projektor	el proyector	der Projektor	DE
 b1:2174	B1	protestieren	protestar	protestieren	DE
 b1:2175	B1	Protokoll	el protocolo	das Protokoll	DE
 b1:2176	B1	Prozentsatz	el tanto por ciento	der Prozentsatz	DE
-b1:2177	B1	Prüfzeit	el periodo de prueba	die Prüfzeit	DE
+b1:2177	B1	Prüfzeit	el periodo de prueba	die Probezeit	DE
 b1:2179	B1	Psychologie	la psicología	die Psychologie	DE
 b1:2180	B1	Puder	los polvos	der Puder	DE
 b1:2181	B1	Puls	el pulso	der Puls	DE
@@ -4965,7 +4965,7 @@ c1:339	C1	Geldentwertung	la depreciación monetaria	die Geldentwertung	DE
 b1:797	B1	sich erkundigen	informarse	sich erkundigen	DE
 b2:1789	B2	sich umhören	preguntar por ahí	sich umhören	DE
 b1:1361	B1	Informatik	la informática	die Informatik	DE
-c2:96	C2	Computerwissenschaft	las ciencias de la computación	die Computerwissenschaft	DE
+c2:96	C2	Computerwissenschaft	las ciencias de la computación	die Informatik	DE
 b1:3061	B1	Vergehen	la infracción	das Vergehen	DE
 b1:3454	B1	einzahlen	ingresar	einzahlen	DE
 b1:3455	B1	Einzahlung	el ingreso	die Einzahlung	DE
@@ -5142,7 +5142,7 @@ b1:2045	B1	östlich	oriental	östlich	DE
 b1:1254	B1	Herkunft	la procedencia	die Herkunft	DE
 b2:1863	B2	Ursprung	el origen	der Ursprung	DE
 b2:64	B2	Abstammung	la ascendencia	die Abstammung	DE
-b1:1976	B1	Nessel	la ortiga	die Nessel	DE
+b1:1976	B1	Nessel	la ortiga	die Brennnessel	DE
 b1:622	B1	Dunkelheit	la oscuridad	die Dunkelheit	DE
 b2:789	B2	Finsternis	las tinieblas	die Finsternis	DE
 b1:1707	B1	Hörer	el/la oyente	der Hörer	DE
@@ -5189,7 +5189,7 @@ b1:1430	B1	jucken	dar picor	jucken	DE
 b1:2402	B1	Schädling	el organismo nocivo	der Schädling	DE
 b2:1639	B2	Seuche	la epidemia	die Seuche	DE
 b1:1444	B1	Kader	la plantilla • el núcleo	der Kader • die Belegschaft • der Kern	LAB
-b1:2120	B1	Plast	el plástico	der Plast	DE
+b1:2120	B1	Plast	el plástico	das Plastik • der Kunststoff	DE
 b1:3545	B1	Kunststoff	el material plástico	der Kunststoff	DE
 b1:2130	B1	Poesie	la poesía	die Poesie	DE
 b2:394	B2	Dichtung	la creación poética	die Dichtung (Poesie)	LAB
@@ -5286,7 +5286,7 @@ b2:239	B2	Bezug	el vínculo • la funda	die Beziehung • der Bezug (Kissen)	LA
 b1:2347	B1	Ruder	el remo	das Ruder	DE
 b1:2351	B1	Rudersport	el remo deportivo	der Rudersport	DE
 b1:1761	B1	Leistung	el logro	die Leistung • die Errungenschaft	LAB
-b2:1389	B2	Nutzeffekt	el rendimiento	der Nutzeffekt	DE
+b2:1389	B2	Nutzeffekt	el rendimiento	der Wirkungsgrad	DE
 c2:173	C2	Leistungsfähigkeit	la capacidad de trabajo • el rendimiento	die Leistungsfähigkeit • die Leistung	LAB
 b1:3117	B1	verteilen	repartir	verteilen	DE
 b2:112	B2	austragen	repartir • disputar	austragen	DE
@@ -6778,7 +6778,7 @@ b2:411	B2	Dohle	la grajilla	die Dohle	DE
 b2:412	B2	Dom	la catedral	der Dom	DE
 b2:413	B2	donnern	tronar • retumbar	donnern	DE
 b2:414	B2	dopen	doparse	dopen	DE
-b2:415	B2	Doping	la sustancia dopante	das Dopingmittel • das Doping	LAB
+b2:415	B2	Doping	la sustancia dopante	das Dopingmittel	LAB
 b2:416	B2	doppelsinnig	ambiguo	doppelsinnig	DE
 b2:417	B2	Doppelzentner	el quintal	der Doppelzentner	DE
 b2:419	B2	dornig	espinoso	dornig	DE
@@ -6882,7 +6882,7 @@ b2:575	B2	Einschnitt	la incisión • la muesca	der Einschnitt • die Kerbe	LAB
 b2:576	B2	sich einschränken	limitarse	sich einschränken	DE
 b2:577	B2	Einschreiben	el envío certificado	das Einschreiben	DE
 b2:578	B2	einschulen	escolarizar	einschulen	DE
-b2:580	B2	einspeichern	almacenar datos	einspeichern	DE
+b2:580	B2	einspeichern	almacenar datos	speichern	DE
 b2:585	B2	eintauchen	sumergir • sumergirse	eintauchen	DE
 b2:587	B2	Eintracht	la concordia	die Eintracht	DE
 b2:592	B2	einweichen	poner en remojo	einweichen	DE
@@ -6919,7 +6919,7 @@ b2:634	B2	entlarven	desenmascarar	entlarven	DE
 b2:636	B2	entlegen	apartado	entlegen	DE
 b2:637	B2	entmutigen	desanimar	entmutigen	DE
 b2:640	B2	entsagen	renunciar	entsagen	DE
-b2:641	B2	entseuchen	desinfectar	entseuchen	DE
+b2:641	B2	entseuchen	desinfectar	desinfizieren	DE
 b2:643	B2	Entspannung	la relajación • la distensión	die Entspannung	DE
 b2:644	B2	entstellen	desfigurar • tergiversar	entstellen	DE
 b2:646	B2	entwerfen	esbozar	entwerfen	DE
@@ -7004,7 +7004,7 @@ b2:773	B2	feilen	limar	feilen	DE
 b2:775	B2	Feingefühl	el tacto	das Feingefühl	DE
 b2:776	B2	Feldmesser	el topógrafo	der Feldmesser	DE
 b2:777	B2	Ferkel	el lechón	das Ferkel	DE
-b2:778	B2	fernstudieren	estudiar a distancia	fernstudieren	DE
+b2:778	B2	fernstudieren	estudiar a distancia	ein Fernstudium machen • fernstudieren	DE
 b2:779	B2	Fernstudium	la enseñanza a distancia	das Fernstudium	DE
 b2:782	B2	Festigkeit	la dureza • la resistencia	die Festigkeit	DE
 b2:784	B2	Festung	la fortaleza	die Festung	DE
@@ -7223,7 +7223,7 @@ b2:1099	B2	sich heraushalten	mantenerse al margen	sich heraushalten	DE
 b2:1104	B2	hervorheben	resaltar	hervorheben	DE
 b2:1105	B2	hervorrufen	provocar • evocar	hervorrufen	DE
 b2:1106	B2	sich hervortun	distinguirse	sich hervortun	DE
-b2:1107	B2	Herzflattern	las palpitaciones	das Herzflattern	DE
+b2:1107	B2	Herzflattern	las palpitaciones	das Herzklopfen	DE
 b2:1108	B2	Herzschwäche	la insuficiencia cardíaca	die Herzschwäche	DE
 b2:1109	B2	Herzversagen	el fallo cardíaco • la parada cardíaca	das Herzversagen	DE
 b2:1110	B2	Hetze	la incitación • el hostigamiento	die Hetze	DE
@@ -7475,7 +7475,7 @@ b2:1444	B2	Pflichtbesuch	la visita de cortesía	der Höflichkeitsbesuch	DE
 b2:1445	B2	pfuschen	chapucear	pfuschen	DE
 b2:1446	B2	Philologie	la filología	die Philologie	DE
 b2:1447	B2	Philosophie	la filosofía	die Philosophie	DE
-b2:1448	B2	Pieper	el buscapersonas	der Pieper	DE
+b2:1448	B2	Pieper	el buscapersonas	der Piepser • der Pieper	DE
 b2:1449	B2	pikiert	ofendido	pikiert	DE
 b2:1450	B2	Pilotfilm	el episodio piloto	der Pilotfilm	DE
 b2:1451	B2	Pilotprojekt	el proyecto piloto	das Pilotprojekt	DE
@@ -7725,7 +7725,7 @@ b2:1806	B2	unanständig	indecente • grosero	unanständig	DE
 b2:1807	B2	unaufhörlich	incesante	unaufhörlich	DE
 b2:1809	B2	unbebaut	sin cultivar • sin edificar	unbebaut	DE
 b2:1812	B2	unbegründet	infundado	unbegründet	DE
-b2:1815	B2	unbemerkbar	imperceptible	unbemerkbar	DE
+b2:1815	B2	unbemerkbar	imperceptible	unmerklich	DE
 b2:1816	B2	unberechenbar	incalculable • imprevisible	unberechenbar	DE
 b2:1817	B2	unbeschränkt	ilimitado	unbeschränkt	DE
 b2:1818	B2	unbestechlich	incorruptible	unbestechlich	DE
@@ -7858,7 +7858,7 @@ b2:2034	B2	Wasserwerfer	el cañón de agua	der Wasserwerfer	DE
 b2:2035	B2	weben	tejer	weben	DE
 b2:2036	B2	Weber	el tejedor	der Weber	DE
 b2:2037	B2	Wegstrecke	el tramo de camino	die Wegstrecke	DE
-b2:2038	B2	Wegwerfware	el artículo desechable	die Wegwerfware	DE
+b2:2038	B2	Wegwerfware	el artículo desechable	der Wegwerfartikel	DE
 b2:2041	B2	Wehrpflicht	el servicio militar obligatorio	die Wehrpflicht	DE
 b2:2043	B2	Weinbau	la viticultura	der Weinbau	DE
 b2:2045	B2	weitsichtig	previsor • hipermétrope	weitsichtig	DE
@@ -8124,7 +8124,7 @@ b2:2559	B2	erstechen	matar a puñaladas	erstechen	DE
 b2:2560	B2	Halloween	el Halloween	das Halloween	DE
 b2:2561	B2	quasi	por así decirlo	quasi	DE
 b2:2563	B2	Abschaum	la escoria	der Abschaum	DE
-b2:2564	B2	andermal	en otra ocasión	andermal	DE
+b2:2564	B2	andermal	en otra ocasión	ein andermal	DE
 b2:2567	B2	Profil	el perfil	das Profil	DE
 b2:2569	B2	weltweit	en todo el mundo	weltweit	DE
 b2:2572	B2	Perle	la perla	die Perle	DE
@@ -8216,7 +8216,7 @@ b2:2719	B2	Revolver	el revólver	der Revolver	DE
 b2:2722	B2	psychisch	psíquico	psychisch	DE
 b2:2723	B2	massiv	macizo	massiv	DE
 b2:2726	B2	Karre	el coche viejo	die Karre (altes Auto)	LAB
-b2:2729	B2	wiederhaben	recuperar	wiederhaben	DE
+b2:2729	B2	wiederhaben	recuperar	zurückbekommen	DE
 b2:2730	B2	Dolch	el puñal	der Dolch	DE
 b2:2732	B2	Astronaut	el/la astronauta	der Astronaut	DE
 b2:2733	B2	Ressource	el recurso	die Ressource	DE
@@ -8498,7 +8498,7 @@ c1:288	C1	Einverständnis	el acuerdo • el consentimiento	das Einverständnis	D
 c1:289	C1	Eisenbahnunglück	el accidente ferroviario	das Eisenbahnunglück	DE
 c1:290	C1	Eisenbahnverkehr	el tráfico ferroviario	der Eisenbahnverkehr	DE
 c1:292	C1	Elementarbegriff	el concepto básico	der Elementarbegriff	DE
-c1:293	C1	Elementarregel	la regla básica	die Elementarregel	DE
+c1:293	C1	Elementarregel	la regla básica	die Grundregel	DE
 c1:294	C1	Energieerzeugung	la producción de energía	die Energieerzeugung	DE
 c1:295	C1	Energieversorgung	el suministro de energía	die Energieversorgung	DE
 c1:296	C1	entgegensetzen	oponer	entgegensetzen	DE
@@ -8532,7 +8532,7 @@ c1:329	C1	Geflügelzucht	la avicultura	die Geflügelzucht	DE
 c1:330	C1	Gefrierpunkt	el punto de congelación	der Gefrierpunkt	DE
 c1:331	C1	Gehaltskürzung	la reducción salarial	die Gehaltskürzung	DE
 c1:332	C1	Beichtgeheimnis	el secreto de confesión	das Beichtgeheimnis	DE
-c1:333	C1	Gehirnschlag	el ictus	der Gehirnschlag	DE
+c1:333	C1	Gehirnschlag	el ictus	der Schlaganfall • der Gehirnschlag	DE
 c1:334	C1	Geisterstunde	la hora de los fantasmas	die Geisterstunde	DE
 c1:335	C1	geistesabwesend	distraído	geistesabwesend	DE
 c1:336	C1	geisteskrank	mentalmente enfermo	geisteskrank	DE
@@ -8803,7 +8803,7 @@ c2:106	C2	Durchschnittsleistung	el rendimiento medio	die Durchschnittsleistung	D
 c2:107	C2	Durchschnittsmensch	la persona corriente	der Durchschnittsmensch	DE
 c2:108	C2	Einfuhrbeschränkung	la restricción a la importación	die Einfuhrbeschränkung	DE
 c2:110	C2	Empfehlungsschreiben	la carta de recomendación	das Empfehlungsschreiben	DE
-c2:111	C2	Entbindungsanstalt	la maternidad	die Entbindungsanstalt	DE
+c2:111	C2	Entbindungsanstalt	la maternidad	die Entbindungsklinik	DE
 c2:113	C2	Entschlossenheit	la firmeza	die Entschlossenheit • die Festigkeit	LAB
 c2:114	C2	Entwicklungsland	el país en desarrollo	das Entwicklungsland	DE
 c2:116	C2	Regierungserklärung	la declaración del Gobierno	die Regierungserklärung	DE
@@ -8826,7 +8826,7 @@ c2:133	C2	Gelegenheitsarbeiter	el trabajador eventual	der Gelegenheitsarbeiter	D
 c2:134	C2	Gemäldeausstellung	la exposición de pintura	die Gemäldeausstellung	DE
 c2:135	C2	Arbeitsgemeinschaft	el grupo de trabajo	die Arbeitsgemeinschaft	DE
 c2:136	C2	Dorfgemeinschaft	la comunidad rural	die Dorfgemeinschaft	DE
-c2:137	C2	Forschungsgemeinschaft	el grupo de investigación	die Forschungsgemeinschaft	DE
+c2:137	C2	Forschungsgemeinschaft	el grupo de investigación	die Forschungsgruppe	DE
 c2:138	C2	Generalreparatur	la reparación integral	die Generalreparatur	DE
 c2:139	C2	Generalversammlung	la asamblea general	die Generalversammlung	DE
 c2:140	C2	Genossenschaft	la cooperativa	die Genossenschaft	DE
@@ -8856,7 +8856,7 @@ c2:166	C2	Kabinettsmitglied	el miembro del gabinete	das Kabinettsmitglied	DE
 c2:167	C2	Koalitionspartner	el socio de coalición	der Koalitionspartner	DE
 c2:168	C2	Koalitionsregierung	el gobierno de coalición	die Koalitionsregierung	DE
 c2:169	C2	Kriegsentschädigung	la reparación de guerra	die Kriegsentschädigung	DE
-c2:170	C2	Lebenserhaltungstrieb	el instinto de supervivencia	der Lebenserhaltungstrieb	DE
+c2:170	C2	Lebenserhaltungstrieb	el instinto de supervivencia	der Selbsterhaltungstrieb	DE
 c2:171	C2	Lebenshaltungskosten	el coste de la vida	die Lebenshaltungskosten	DE
 c2:172	C2	Lebensversicherung	el seguro de vida	die Lebensversicherung	DE
 c2:174	C2	Mannschaftskampf	la competición por equipos	der Mannschaftskampf	DE

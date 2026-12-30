@@ -32,7 +32,7 @@ a1:636	A1	vor	antes de • delante de	para • përpara	DE
 a2:1740	A2	vorher	antes	më parë	DE
 a2:536	A2	früher	anteriormente	më parë • dikur	LAB
 b1:3298	B1	zuvor	previamente	paraprakisht • më parë	LAB
-a1:704	A1	Ansage	el aviso por megafonía	njoftim	DE
+a1:704	A1	Ansage	el aviso por megafonía	njoftim me altoparlant	DE
 a2:74	A2	Anzeige	el anuncio • el aviso	njoftim • lajmërim	DE
 b1:1376	B1	Inserat	el anuncio	njoftim • reklamë	DE
 b1:3648	B1	Spot	el anuncio publicitario	spot reklamues	DE
@@ -59,7 +59,7 @@ a1:65	A1	Badezimmer	el cuarto de baño	banjë	DE
 a1:733	A1	Fahrkarte	el billete	biletë	DE
 a2:1440	A2	Ticket	el billete • la entrada	biletë	DE
 a1:589	A1	Tasche	la bolsa	çantë	DE
-a2:1479	A2	Tüte	la bolsa de papel	qese	DE
+a2:1479	A2	Tüte	la bolsa de papel	qese letre	DE
 a1:44	A1	Arm	el brazo	krah	DE
 a1:584	A1	suchen	buscar	kërkoj	DE
 a2:982	A2	nachschlagen	consultar	konsultoj • shikoj në fjalor	LAB
@@ -120,7 +120,7 @@ a2:734	A2	joggen	trotar	vrapoj ngadalë • bëj vrap	DE
 a1:140	A1	Ding	la cosa	send • gjë	DE
 a1:273	A1	Heft	el cuaderno	fletore	DE
 a2:1022	A2	Notizbuch	el bloc de notas	bllok shënimesh	DE
-a1:627	A1	vierte	cuarto	i katërt	LAB
+a1:627	A1	vierte	cuarto	i katërt • dhomë	LAB
 a2:1527	A2	Viertel	la cuarta parte	çerek • një e katërt	LAB
 a1:264	A1	Hals	el cuello	qafë	DE
 a1:641	A1	warm	cálido	i ngrohtë	DE
@@ -207,7 +207,7 @@ a1:577	A1	Stern	la estrella	yll	DE
 a1:581	A1	Student	el/la estudiante	student	DE
 a1:299	A1	jawohl	así es	ashtu është • pikërisht	LAB
 a2:576	A2	genau	exacto	i saktë • i përpiktë	LAB
-a1:711	A1	Ausland	el extranjero	jashtë shtetit	DE
+a1:711	A1	Ausland	el extranjero	jashtë shtetit • i huaj	DE
 b1:3400	B1	ausländisch	de fuera	nga jashtë • i huaj	LAB
 a1:245	A1	glücklich	feliz	i lumtur	DE
 a2:531	A2	froh	contento	i gëzuar • i kënaqur	LAB
@@ -290,7 +290,7 @@ b2:912	B2	Gemahl	el esposo	bashkëshort	DE
 a1:138	A1	Dienstag	el martes	e martë	DE
 a2:1660	A2	dienstags	los martes	çdo të martë	DE
 a1:417	A1	morgen	mañana	nesër	DE
-a1:262	A1	halb	medio	gjysmë • përgjysmë	DE
+a1:262	A1	halb	medio	gjysmë • mesatar	DE
 b1:1889	B1	mittlere	intermedio	i mesëm	DE
 b2:2377	B2	Medium	el medio de comunicación	mjet komunikimi • media	LAB
 a1:85	A1	besser	mejor	më i mirë • më mirë	LAB
@@ -408,7 +408,7 @@ a1:144	A1	dreihundert	trescientos	treqind	DE
 a1:145	A1	dreimal	tres veces	tri herë	DE
 a1:146	A1	dreißig	treinta	tridhjetë	DE
 a1:147	A1	dreizehn	trece	trembëdhjetë	DE
-a1:148	A1	dritte	tercero	i treti	DE
+a1:148	A1	dritte	tercero	i tretë	DE
 a1:149	A1	du	tú	ti	DE
 a1:152	A1	Ecke	la esquina	cep • kënd	DE
 a1:153	A1	Ei	el huevo	vezë	DE
@@ -449,11 +449,11 @@ a1:207	A1	Frühstück	el desayuno	mëngjes	DE
 a1:208	A1	frühstücken	desayunar	ha mëngjes	DE
 a1:209	A1	fünf	cinco	pesë	DE
 a1:210	A1	fünfhundert	quinientos	pesëqind	DE
-a1:211	A1	fünfte	quinto	i pesti	DE
+a1:211	A1	fünfte	quinto	i pestë	DE
 a1:212	A1	fünfzehn	quince	pesëmbëdhjetë	DE
-a1:213	A1	fünfzehnte	decimoquinto	i pesëmbëdhjeti	DE
+a1:213	A1	fünfzehnte	decimoquinto	i pesëmbëdhjetë	DE
 a1:214	A1	fünfzig	cincuenta	pesëdhjetë	DE
-a1:215	A1	fünfzigste	quincuagésimo	i pesëdhjeti	DE
+a1:215	A1	fünfzigste	quincuagésimo	i pesëdhjetë	DE
 a1:216	A1	für	para • por	për	DE
 a1:217	A1	Fuß	el pie	shputë • këmbë	DE
 a1:218	A1	Fußball	el fútbol	futboll	DE
@@ -588,11 +588,11 @@ a1:432	A1	Natur	la naturaleza	natyrë	DE
 a1:439	A1	neu	nuevo	i ri	DE
 a1:440	A1	neun	nueve	nëntë	DE
 a1:441	A1	neunhundert	novecientos	nëntëqind	DE
-a1:442	A1	neunte	noveno	i nënti	DE
+a1:442	A1	neunte	noveno	i nëntë	DE
 a1:443	A1	neunzehn	diecinueve	nëntëmbëdhjetë	DE
-a1:444	A1	neunzehnte	decimonoveno	i nëntëmbëdhjeti	DE
+a1:444	A1	neunzehnte	decimonoveno	i nëntëmbëdhjetë	DE
 a1:445	A1	neunzig	noventa	nëntëdhjetë	DE
-a1:446	A1	neunzigste	nonagésimo	i nëntëdhjeti	DE
+a1:446	A1	neunzigste	nonagésimo	i nëntëdhjetë	DE
 a1:448	A1	nichts	nada	asgjë	DE
 a1:450	A1	niemand	nadie	askush • asnjeri	DE
 a1:452	A1	normal	normal	normal	DE
@@ -643,11 +643,11 @@ a1:530	A1	Schwester	la hermana	motër	DE
 a1:531	A1	schwimmen	nadar	notoj	DE
 a1:532	A1	sechs	seis	gjashtë	DE
 a1:533	A1	sechshundert	seiscientos	gjashtëqind	DE
-a1:534	A1	sechste	sexto	i gjashti	DE
+a1:534	A1	sechste	sexto	i gjashtë	DE
 a1:535	A1	sechzehn	dieciséis	gjashtëmbëdhjetë	DE
-a1:536	A1	sechzehnte	decimosexto	i gjashtëmbëdhjeti	DE
+a1:536	A1	sechzehnte	decimosexto	i gjashtëmbëdhjetë	DE
 a1:537	A1	sechzig	sesenta	gjashtëdhjetë	DE
-a1:538	A1	sechzigste	sexagésimo	i gjashtëdhjeti	DE
+a1:538	A1	sechzigste	sexagésimo	i gjashtëdhjetë	DE
 a1:540	A1	sehr	muy	shumë	DE
 a1:541	A1	Seife	el jabón	sapun	DE
 a1:544	A1	Seite	la página • el lado	faqe • anë	DE
@@ -656,11 +656,11 @@ a1:547	A1	sich	se	veten • vetes	DE
 a1:549	A1	sie	ella • ellos	ajo • ata	LAB
 a1:550	A1	Sie	usted	ju	DE
 a1:551	A1	siebenhundert	setecientos	shtatëqind	DE
-a1:552	A1	siebente	séptimo	i shtati	DE
+a1:552	A1	siebente	séptimo	i shtatë	DE
 a1:553	A1	siebzehn	diecisiete	shtatëmbëdhjetë	DE
-a1:554	A1	siebzehnte	decimoséptimo	i shtatëmbëdhjeti	DE
+a1:554	A1	siebzehnte	decimoséptimo	i shtatëmbëdhjetë	DE
 a1:555	A1	siebzig	setenta	shtatëdhjetë	DE
-a1:556	A1	siebzigste	septuagésimo	i shtatëdhjeti	DE
+a1:556	A1	siebzigste	septuagésimo	i shtatëdhjetë	DE
 a1:557	A1	singen	cantar	këndoj	DE
 a1:559	A1	so	así	kështu • ashtu	DE
 a1:563	A1	Sohn	el hijo	bir • djalë	DE
@@ -705,9 +705,9 @@ a1:624	A1	vielleicht	tal vez	ndoshta	DE
 a1:625	A1	vier	cuatro	katër	DE
 a1:626	A1	vierhundert	cuatrocientos	katërqind	DE
 a1:628	A1	vierzehn	catorce	katërmbëdhjetë	DE
-a1:629	A1	vierzehnte	decimocuarto	i katërmbëdhjeti	DE
+a1:629	A1	vierzehnte	decimocuarto	i katërmbëdhjetë	DE
 a1:630	A1	vierzig	cuarenta	dyzet	DE
-a1:631	A1	vierzigste	cuadragésimo	i dyzeti	DE
+a1:631	A1	vierzigste	cuadragésimo	i dyzetë	DE
 a1:632	A1	Vogel	el pájaro	zog	DE
 a1:634	A1	vom	del	nga	DE
 a1:637	A1	Vorname	el nombre de pila	emër	DE
@@ -735,14 +735,14 @@ a1:669	A1	Zucker	el azúcar	sheqer	DE
 a1:671	A1	Zug	el tren	tren	DE
 a1:674	A1	zurück	atrás	prapa	DE
 a1:677	A1	zwanzig	veinte	njëzet	DE
-a1:678	A1	zwanzigste	vigésimo	i njëzeti	DE
+a1:678	A1	zwanzigste	vigésimo	i njëzetë	DE
 a1:679	A1	zwei	dos	dy	DE
 a1:680	A1	zweihundert	doscientos	dyqind	DE
 a1:681	A1	zweimal	dos veces	dy herë	DE
 a1:683	A1	Zwiebel	la cebolla	qepë	DE
 a1:684	A1	zwischen	entre	ndërmjet • midis	DE
 a1:685	A1	zwölf	doce	dymbëdhjetë	DE
-a1:686	A1	zwölfte	duodécimo	i dymbëdhjeti	DE
+a1:686	A1	zwölfte	duodécimo	i dymbëdhjetë	DE
 a1:687	A1	fernsehen	ver la televisión	shikoj televizor	DE
 a1:688	A1	Fernsehen	la televisión	televizion	DE
 a1:689	A1	Appetit	el apetito	oreks	DE
@@ -877,7 +877,7 @@ a1:125	A1	Cousine	la prima	kushërirë	DE
 b1:2153	B1	Prämie	la bonificación	shpërblim	DE
 a1:206	A1	Frühling	la primavera	pranverë	DE
 a1:165	A1	erst	solo • primero	vetëm • së pari	DE
-a1:166	A1	erste	primero	i pari	DE
+a1:166	A1	erste	primero	i pari • së pari	DE
 a2:1632	A2	erst	apenas • no antes de	vetëm • sapo	DE
 a1:124	A1	Cousin	el primo	kushëri	DE
 a1:482	A1	probieren	probar	provoj • shijoj	DE
@@ -1112,7 +1112,7 @@ b1:2600	B1	senken	reducir	ul • zvogëloj	LAB
 b2:692	B2	erniedrigen	rebajar • humillar	ul • poshtëroj	DE
 c1:390	C1	herunterkommen	bajar • decaer	zbres • dobësohem	LAB
 a2:1211	A2	schaukeln	columpiarse	lëkundem • kolovitem	DE
-b1:2563	B1	schwingen	balancearse	lëkundem • tund	DE
+b1:2563	B1	schwingen	balancearse	lëkundem • tundem	DE
 a2:447	A2	Fahne	la bandera	flamur	DE
 a2:466	A2	fegen	barrer	fshij	DE
 a2:1142	A2	reichen	bastar • pasar	mjaftoj • jap	DE
@@ -1295,11 +1295,11 @@ a2:312	A2	Computerspiel	el juego de ordenador	lojë kompjuterike	DE
 a2:313	A2	Cornflakes	los copos de maíz	drithëra misri	DE
 a2:314	A2	Creme	la crema	krem	DE
 a2:317	A2	Dach	el tejado	çati	DE
-a2:318	A2	dafür	para eso • en cambio	për këtë • në këmbim	DE
+a2:318	A2	dafür	para eso • en cambio	për këtë • përkundrazi	DE
 a2:320	A2	Dame	la dama	zonjë	DE
 a2:327	A2	dauern	durar	zgjat • vazhdoj	DE
 a2:328	A2	davon	de eso	prej tij • për këtë	DE
-a2:330	A2	dazu	para eso	për këtë • përveç kësaj	DE
+a2:330	A2	dazu	para eso	për këtë	DE
 a2:331	A2	Decke	la manta	batanije • mbulesë	DE
 a2:335	A2	Deo	el desodorante	deodorant	DE
 a2:336	A2	Paprika	el pimiento	spec • piper i kuq	DE
@@ -1307,9 +1307,9 @@ a2:341	A2	dick	grueso	i trashë	DE
 a2:342	A2	dies und jenes	esto y aquello	këtë e atë	DE
 a2:343	A2	Dill	el eneldo	kopër	DE
 a2:350	A2	Dorf	la aldea	fshat	DE
-a2:354	A2	dreißigste	trigésimo	i tridhjeti	DE
+a2:354	A2	dreißigste	trigésimo	i tridhjetë	DE
 a2:355	A2	dreiviertel	tres cuartos	tre të katërtat	DE
-a2:356	A2	dreizehnte	decimotercero	i trembëdhjeti	DE
+a2:356	A2	dreizehnte	decimotercero	i trembëdhjetë	DE
 a2:358	A2	Drittel	el tercio	pjesë e tretë	DE
 a2:360	A2	drücken	presionar	shtyp	DE
 a2:361	A2	Drucker	la impresora	printer • shtypës	DE
@@ -1853,7 +1853,7 @@ a2:391	A2	einschalten	encender	ndez • lëshoj	DE
 a2:45	A2	anheizen	encender el fuego	ndez	DE
 a2:75	A2	anzünden	prender fuego	ndez	DE
 b1:3288	B1	zünden	prender	ndez	DE
-b2:625	B2	entflammen	inflamar • entusiasmar	ndez • ndizem	DE
+b2:625	B2	entflammen	inflamar • entusiasmar	ndez • entuziazmoj	DE
 a2:1370	A2	Stecker	la clavija	spinë	DE
 b1:3655	B1	Steckdose	la toma de corriente	prizë	DE
 a2:324	A2	darauf	encima • después	mbi të • pas kësaj	DE
@@ -1943,11 +1943,11 @@ a2:511	A2	formen	moldear	formoj • i jap formë	DE
 a2:1388	A2	Stirn	la frente	ballë	DE
 b1:956	B1	Front	la línea del frente	vijë e frontit • front	LAB
 a2:751	A2	kalt	frío	i ftohtë	DE
-a2:166	A2	auswärts	fuera de casa • como visitante	jashtë shtëpisë • në udhëtim	DE
+a2:166	A2	auswärts	fuera de casa • como visitante	jashtë shtëpisë • në transfertë	DE
 a2:1708	A2	raus	fuera	jashtë	DE
 b1:3407	B1	außen	por fuera	jashtë	DE
 a2:839	A2	Kraft	la fuerza	forcë • fuqi	DE
-b1:2726	B1	Stärke	la intensidad	forcë • fuqi	DE
+b1:2726	B1	Stärke	la intensidad	intensitet • forcë	DE
 a2:1609	A2	Zukunft	el futuro	e ardhme	DE
 a2:1313	A2	Sieger	el ganador	fitues	DE
 b2:2437	B2	Gewinner	el vencedor	fitues	DE
@@ -1972,7 +1972,7 @@ b2:2433	B2	zuschlagen	propinar un golpe	godas	DE
 a2:1473	A2	Tropfen	la gota	pikë	DE
 a2:150	A2	aufzeichnen	grabar	regjistroj	LAB
 b2:210	B2	bespielen	grabar en cinta	regjistroj në shirit • incizoj	LAB
-a2:780	A2	Kaufhaus	los grandes almacenes	magazinë • qendër tregtare	DE
+a2:780	A2	Kaufhaus	los grandes almacenes	dyqan i madh • qendër tregtare	DE
 a2:463	A2	Farm	la granja	fermë	DE
 a2:834	A2	Korn	el grano	kokërr • drithë	DE
 b1:1097	B1	Getreide	el cereal	drithë	DE
@@ -2117,7 +2117,7 @@ a2:1155	A2	Reparatur	la reparación	riparim	DE
 a2:1163	A2	riechen	oler	nuhas • mbaj erë	DE
 a2:1164	A2	Rindfleisch	la carne de vacuno	mish lope	DE
 a2:1165	A2	Ring	el anillo	unazë	DE
-a2:1166	A2	Rock	la falda	fund • xhaketë	DE
+a2:1166	A2	Rock	la falda	fund	DE
 a2:1167	A2	rodeln	deslizarse en trineo	rrëshqas me slitë	DE
 a2:1168	A2	Roggenbrot	el pan de centeno	bukë thekre	DE
 a2:1169	A2	roh	crudo	i papjekur • i papërpunuar	DE
@@ -2162,7 +2162,7 @@ a2:1232	A2	Schlitten	el trineo	slitë	DE
 a2:1233	A2	Schlittschuh	el patín de hielo	patinë	DE
 a2:1238	A2	Schmerz	el dolor	dhimbje	DE
 a2:1239	A2	Schmetterling	la mariposa	flutur	DE
-a2:1242	A2	Schnitzel	el escalope	kotëletë	DE
+a2:1242	A2	Schnitzel	el escalope	shnicel	DE
 a2:1243	A2	Schnuller	el chupete	biberon • thithë	DE
 a2:1244	A2	Schnupfen	el catarro	rrufë	DE
 a2:1245	A2	Schnurrbart	el bigote	mustaqe	DE
@@ -2248,7 +2248,7 @@ a2:1389	A2	Stock	el bastón	shkop	DE
 a2:1390	A2	Stoff	la tela • la sustancia	pëlhurë • lëndë	LAB
 a2:1391	A2	stolz	orgulloso	krenar	DE
 a2:1393	A2	Storch	la cigüeña	lejlek	DE
-a2:1395	A2	Strafe	el castigo	dënim • gjobë	DE
+a2:1395	A2	Strafe	el castigo	dënim • ndëshkim	DE
 a2:1396	A2	Strand	la playa	plazh	DE
 a2:1400	A2	Streichholz	la cerilla	shkrepëse	DE
 a2:1402	A2	Stress	el estrés	stres	DE
@@ -2259,7 +2259,7 @@ a2:1409	A2	System	el sistema	sistem	DE
 a2:1410	A2	Tabak	el tabaco	duhan	DE
 a2:1412	A2	Tablett	la bandeja	tabaka	DE
 a2:1414	A2	Tafel	la pizarra • la placa	dërrasë e zezë • pllakë	DE
-a2:1415	A2	täglich	a diario	çdo ditë • i përditshëm	DE
+a2:1415	A2	täglich	a diario	çdo ditë • përditë	DE
 a2:1416	A2	Tal	el valle	luginë	DE
 a2:1417	A2	Tankstelle	la gasolinera	pikë karburanti	DE
 a2:1420	A2	Tanz	el baile	vallëzim • valle	DE
@@ -2435,7 +2435,7 @@ a2:1739	A2	viermal	cuatro veces	katër herë	DE
 a2:1743	A2	Winter	el invierno	dimër	DE
 a2:1744	A2	wirklich	realmente	vërtet	DE
 a2:1745	A2	Witz	el chiste	shaka	DE
-a2:1746	A2	witzig	ingenioso	me humor	DE
+a2:1746	A2	witzig	ingenioso	i mprehtë • me humor	DE
 a2:1748	A2	Wolke	la nube	re	DE
 a2:1750	A2	Wunsch	el deseo	dëshirë	DE
 a2:1751	A2	Wurst	el embutido	salsiçe	DE
@@ -2470,7 +2470,7 @@ b1:55	B1	Abhängigkeit	la dependencia	varësi	DE
 b1:56	B1	Abitur	el examen final de bachillerato	maturë • provim i maturës	DE
 b1:57	B1	Abiturient	el/la bachiller	maturant	DE
 b1:58	B1	Abkürzung	la abreviatura	shkurtim • shkurtesë	DE
-b1:62	B1	ablenken	distraer	shpërqendroj • tërheq vëmendjen	DE
+b1:62	B1	ablenken	distraer	shpërqendroj	DE
 b1:65	B1	Ablösung	la sustitución	zëvendësim • ndërrim	DE
 b1:69	B1	abreißen	demoler	shemb • rrëzoj	LAB
 b1:70	B1	Absatz	el párrafo	paragraf • kryerresht	DE
@@ -2520,7 +2520,7 @@ a2:369	A2	eben	hace un momento	para pak çastesh • sapo	LAB
 b1:1071	B1	gerecht	justo	i drejtë	DE
 b1:3468	B1	fair	honrado	i ndershëm • i drejtë	LAB
 a2:882	A2	Leser	el lector	lexues	DE
-b2:1239	B2	Lektor	el lector • el editor	lektor	DE
+b2:1239	B2	Lektor	el lector • el editor	lektor • redaktor	DE
 a2:1575	A2	weit	lejano • amplio	i largët • i gjerë	DE
 a2:118	A2	aufheben	levantar • anular	ngre • anuloj	LAB
 a2:643	A2	heben	levantar	ngre	DE
@@ -2645,7 +2645,7 @@ b2:2690	B2	weitergeben	hacer llegar	dërgoj • përcjell	LAB
 a2:1344	A2	Spaziergang	el paseo	shëtitje	DE
 a2:551	A2	Gang	el pasillo • el plato	korridor • pjatë	LAB
 a2:836	A2	Korridor	el pasillo	korridor	DE
-b1:1213	B1	Hausflur	el portal • el pasillo	paradhomë • korridor	DE
+b1:1213	B1	Hausflur	el portal • el pasillo	hyrje e ndërtesës • korridor	DE
 a2:1251	A2	Schritt	el paso	hap	DE
 b1:2918	B1	Tritt	el paso • la patada	hap • shkelm	DE
 a2:1024	A2	Nudeln	los fideos	petë • makarona të holla	LAB
@@ -2689,14 +2689,14 @@ a2:983	A2	Nachspeise	el postre	ëmbëlsirë	DE
 a2:1301	A2	sich üben	ejercitarse	ushtrohem	DE
 a2:1481	A2	üben	practicar	ushtroj • ushtrohem	DE
 b1:2909	B1	treiben	empujar • practicar	shtyj • ushtroj	LAB
-b2:589	B2	einüben	aprender • ensayar	ushtroj • bëj prova	DE
+b2:589	B2	einüben	aprender • ensayar	mësoj • bëj prova	DE
 a2:1534	A2	vorbereiten	preparar	përgatit	DE
 b1:2365	B1	rüsten	prepararse • armarse	përgatitem • armatosem	DE
 a2:1542	A2	vorstellen	presentar	prezantoj	DE
 b1:3169	B1	vorweisen	exhibir	ekspozoj • paraqes	LAB
 a2:315	A2	dabei	presente	i pranishëm • i tanishëm	LAB
 b1:1024	B1	Gegenwart	el presente gramatical	kohë e tashme	LAB
-a2:1638	A2	Ahnung	el presentimiento	ide	DE
+a2:1638	A2	Ahnung	el presentimiento	parandjenjë	DE
 b2:1983	B2	Vorahnung	la corazonada	parandjenjë	DE
 a2:877	A2	leihen	prestar • pedir prestado	jap hua • marr hua	DE
 b2:2422	B2	verleihen	prestar	jap hua	DE
@@ -2753,14 +2753,14 @@ b1:428	B1	Bewohner	el/la residente	banor	DE
 a2:22	A2	Achtung	el respeto • la atención	respekt • vëmendje	DE
 b1:3622	B1	Respekt	el respeto	respekt	DE
 a2:1159	A2	Restaurant	el restaurante	restorant	DE
-a2:897	A2	Lokal	el restaurante • el bar	lokal • restorant	DE
+a2:897	A2	Lokal	el restaurante • el bar	restorant • bar	DE
 a2:1158	A2	Rest	el resto • el retal	mbetje • copë pëlhure	LAB
 c1:491	C1	Überbleibsel	el resto • el vestigio	mbetje • tepricë	DE
 a2:6	A2	abgemacht	acordado • resuelto	i rënë dakord • i zgjidhur	LAB
 b2:2075	B2	zielbewusst	resuelto	i vendosur • me synim të qartë	DE
 a2:1756	A2	Zeitschrift	la revista	revistë	DE
 a2:1375	A2	stehlen	robar	vjedh	DE
-b1:2231	B1	rauben	arrebatar	grabis • vjedh	DE
+b1:2231	B1	rauben	arrebatar	rrëmbej • grabis	DE
 b2:2421	B2	ausrauben	atracar	grabis	DE
 a2:762	A2	kaputt	roto	i prishur • i thyer	DE
 b2:2791	B2	zerrissen	rasgado	i grisur	DE
@@ -2775,7 +2775,7 @@ a2:1357	A2	springen	saltar	kërcej	DE
 a2:695	A2	hüpfen	dar saltos	kërcej • hidhem	DE
 a2:1160	A2	retten	salvar	shpëtoj	DE
 b2:192	B2	bergen	rescatar • cosechar	shpëtoj • korr	LAB
-a2:1747	A2	Wohnzimmer	el salón	dhomë ndenjeje	DE
+a2:1747	A2	Wohnzimmer	el salón	dhomë ndenjjeje	DE
 a2:1471	A2	trocknen	secar	thaj	DE
 b2:420	B2	dörren	deshidratar	dehidratoj • thaj	LAB
 a2:1470	A2	trocken	seco	i thatë	DE
@@ -3169,7 +3169,7 @@ b1:747	B1	Endstation	la estación terminal	stacion i fundit	DE
 b1:748	B1	Energiequelle	la fuente de energía	burim energjie	DE
 b1:749	B1	Ensemble	el conjunto	ansambël	DE
 b1:751	B1	sich entfernen	alejarse	largohem	DE
-b1:753	B1	entgegen	hacia	kundër • përballë	DE
+b1:753	B1	entgegen	hacia	drejt • në drejtim të	DE
 b1:761	B1	entsprechen	corresponder a	i përgjigjem • përputhem me	LAB
 b1:763	B1	enttäuschen	decepcionar	zhgënjej	DE
 b1:765	B1	sich entwickeln	desarrollarse	zhvillohem	DE
@@ -3293,7 +3293,7 @@ b1:986	B1	Gasherd	la cocina de gas	sobë me gaz	DE
 b1:987	B1	Gästebuch	el libro de visitas	libër përshtypjesh	DE
 b1:988	B1	Gastfamilie	la familia anfitriona	familje pritëse	DE
 b1:989	B1	Gastfreundschaft	la hospitalidad	mikpritje	DE
-a2:58	A2	Anmeldung	la solicitud • la inscripción	regjistrim • paraqitje	DE
+a2:58	A2	Anmeldung	la solicitud • la inscripción	kërkesë • regjistrim	DE
 b1:154	B1	Ansuchen	la solicitud	kërkesë • lutje	DE
 b1:157	B1	Antrag	la instancia	kërkesë • lutje zyrtare	DE
 b2:234	B2	Bewerbung	la candidatura • la solicitud	kandidaturë • kërkesë	LAB
@@ -3432,7 +3432,7 @@ b1:3362	B1	abmachen	llegar a un acuerdo	bie dakord	DE
 b1:86	B1	absprechen	concertar	merrem vesh • bie dakord	DE
 b1:1682	B1	kürzen	acortar	shkurtoj	DE
 b1:3081	B1	verkürzen	abreviar	shkurtoj	DE
-b1:1111	B1	gewohnt	habitual	i mësuar • i zakonshëm	DE
+b1:1111	B1	gewohnt	habitual	i zakonshëm	DE
 b1:3493	B1	gewöhnt	acostumbrado	i mësuar	DE
 b1:201	B1	Auftritt	la actuación	paraqitje • dalje në skenë	DE
 b2:348	B2	Darbietung	la interpretación	shfaqje • interpretim	DE
@@ -3592,7 +3592,7 @@ b2:1870	B2	veranlassen	provocar • instar	shkaktoj • nxit	LAB
 b1:2815	B1	Sturz	la caída	rënie • rrëzim	DE
 b2:69	B2	Absturz	el desplome	rrëzim • rënie	DE
 b1:1609	B1	Kraftwerk	la central eléctrica	central elektrik	DE
-b1:1285	B1	hobeln	cepillar	zdrukthoj	DE
+b1:1285	B1	hobeln	cepillar	zdrukthoj • pastroj me furçë	DE
 b1:2960	B1	sich überzeugen	cerciorarse	bindem • sigurohem	DE
 b1:1031	B1	Gehirn	el cerebro	tru	DE
 b1:3262	B1	Zeugnis	el boletín • el testimonio	dëftesë • dëshmi	LAB
@@ -3625,7 +3625,7 @@ b1:976	B1	Gänsefüßchen	las comillas	thonjëza	DE
 b1:1289	B1	höchstens	como máximo	më së shumti • jo më shumë se	DE
 b1:3558	B1	maximal	a lo sumo	maksimalisht	DE
 b1:1568	B1	Komfort	la comodidad	rehati	DE
-b1:1883	B1	Mitgefühl	la compasión	dhembshuri • ngushëllim	DE
+b1:1883	B1	Mitgefühl	la compasión	dhembshuri • keqardhje	DE
 b1:1451	B1	Kamerad	el compañero	shok • bashkëpunëtor	LAB
 b2:2822	B2	Kompanie	la compañía	kompani	DE
 b2:1930	B2	verrechnen	compensar • liquidar	kompensoj • shlyej	LAB
@@ -3701,7 +3701,7 @@ b1:1091	B1	gesprächig	hablador	fjalaman • llafazan	DE
 b1:1096	B1	gestrig	de ayer	i djeshëm	DE
 b1:1098	B1	geübt	experimentado	i stërvitur • i ushtruar	DE
 b1:1100	B1	Gewächshaus	el invernadero	serë	DE
-b1:1101	B1	Gewalt	la violencia	dhunë • pushtet	DE
+b1:1101	B1	Gewalt	la violencia	dhunë	DE
 b1:1103	B1	Gewehr	el fusil	pushkë	DE
 b1:1104	B1	Gewerkschaft	el sindicato	sindikatë	DE
 b1:1107	B1	Gewissen	la conciencia	ndërgjegje	DE
@@ -3805,7 +3805,7 @@ b1:1280	B1	Hirsch	el ciervo	dre	DE
 b1:1281	B1	Hirte	el pastor	bari	DE
 b1:1284	B1	Hobel	el cepillo de carpintero	zdrukth	DE
 b1:1286	B1	Hochhaus	el edificio alto	pallat shumëkatësh • ndërtesë e lartë	DE
-b1:1288	B1	höchst	máximo	më i larti • tepër	DE
+b1:1288	B1	höchst	máximo	më i larti • maksimal	DE
 b1:1290	B1	Hochzeitspaar	los recién casados	çift i porsamartuar • nusja dhe dhëndri	DE
 b1:1291	B1	hocken	estar en cuclillas	rri galiç	DE
 b1:1292	B1	Hocker	el taburete	stol • fron	DE
@@ -3969,7 +3969,7 @@ b1:1524	B1	klebrig	pegajoso	ngjitës • i ngjitshëm	DE
 b1:1526	B1	Klee	el trébol	tërfil	DE
 b1:1527	B1	Kleinauto	el coche pequeño	makinë e vogël	DE
 b1:1528	B1	Kleinigkeit	la nimiedad	vogëlsirë • gjë e vogël	DE
-b1:1529	B1	kleinlich	quisquilloso	meskin • shpirtvogël	DE
+b1:1529	B1	kleinlich	quisquilloso	pedant	DE
 b1:1531	B1	Klemme	la pinza • el borne	kapëse • lidhëse elektrike	DE
 b1:1532	B1	Klima	el clima	klimë	DE
 b1:1533	B1	Klimaanlage	el aire acondicionado	kondicioner	DE
@@ -4308,7 +4308,7 @@ b1:755	B1	entkommen	escapar	shpëtoj • arratisem	DE
 b1:1545	B1	knapp	escaso • justo	i pakët • mezi i mjaftueshëm	LAB
 b2:1664	B2	spärlich	escaso • ralo	i pakët • i rrallë	LAB
 b1:523	B1	Bühne	el escenario	skenë	DE
-b1:2674	B1	speien	escupir	pështyj • vjell	DE
+b1:2674	B1	speien	escupir	pështyj	DE
 b1:152	B1	sich anstrengen	esforzarse	përpiqem • mundohem	DE
 b1:339	B1	sich bemühen	poner empeño	përpiqem	DE
 b1:2636	B1	Slalom	el eslalon	sllallom	DE
@@ -4343,7 +4343,7 @@ b1:3464	B1	Erlebnis	la vivencia	përjetim	DE
 b1:846	B1	Experte	el experto	ekspert	DE
 c2:214	C2	Sachverständige	el perito	ekspert • specialist	DE
 b1:847	B1	explodieren	explotar	shpërthej	DE
-b1:2250	B1	Referat	la exposición	referat	DE
+b1:2250	B1	Referat	la exposición	ekspozitë • referat	DE
 b1:206	B1	äußern	expresar	shpreh	DE
 b1:212	B1	aussprechen	pronunciar • expresar	shpreh • shqiptoj	DE
 b1:2248	B1	Redensart	la locución	shprehje	DE
@@ -4366,10 +4366,10 @@ b1:1222	B1	heften	grapar	mbërthej me kapëse	LAB
 b1:274	B1	befestigen	fijar	fiksoj • mbërthej	DE
 b2:2602	B2	ansetzen	señalar una fecha	caktoj datën	LAB
 b1:269	B1	beendigen	finalizar	përfundoj • mbaroj	DE
-b2:1977	B2	vollenden	culminar	përfundoj • përsos	DE
+b2:1977	B2	vollenden	culminar	përfundoj • kurorëzoj	DE
 b1:3477	B1	flexibel	flexible	fleksibël	DE
 b2:242	B2	biegsam	maleable	i lakueshëm • i epshëm	DE
-b1:2319	B1	rinnen	correr	rrjedh • pikoj	DE
+b1:2319	B1	rinnen	correr	rrjedh • vrapoj	DE
 b1:2802	B1	strömen	fluir	rrjedh • derdhet	DE
 b2:111	B2	ausströmen	emanar • irradiar	buron • rrezatoj	LAB
 b1:2173	B1	Prospekt	el folleto	prospekt • broshurë	DE
@@ -4390,8 +4390,8 @@ b1:3755	B1	wütend	furioso	i zemëruar	DE
 b1:1594	B1	körperlich	corporal	fizik • trupor	DE
 b2:2624	B2	physisch	físico	fizik	DE
 b1:1105	B1	Gewinn	la ganancia	fitim	DE
-b1:3056	B1	Verdienst	los ingresos	të ardhura • pagë	LAB
-b1:824	B1	Ertrag	el rendimiento • la cosecha	fitim • rendiment	DE
+b1:3056	B1	Verdienst	los ingresos	të ardhura • arkëtime	LAB
+b1:824	B1	Ertrag	el rendimiento • la cosecha	rendiment • të korra	DE
 b1:3487	B1	garantieren	garantizar	garantoj	DE
 b1:1487	B1	Kehle	la garganta	fyt • grykë	DE
 b1:2202	B1	Rachen	la faringe	fyt • grykë	DE
@@ -4591,7 +4591,7 @@ b1:1924	B1	Mumps	las paperas	shyta	DE
 b1:1927	B1	mündlich	oral	gojor	DE
 b1:1928	B1	Mündung	la desembocadura	grykëderdhje	DE
 b1:1930	B1	murmeln	murmurar	pëshpëris • mërmëris	DE
-b1:1931	B1	Muschel	la concha	guaskë • midhje	DE
+b1:1931	B1	Muschel	la concha	guaskë	DE
 b1:1932	B1	Musikstück	la pieza musical	pjesë muzikore	DE
 b1:1933	B1	Muskel	el músculo	muskul	DE
 b1:1934	B1	mustern	examinar atentamente	vështroj me vëmendje • shqyrtoj	DE
@@ -4600,7 +4600,7 @@ b1:1937	B1	Muttermal	el lunar	nishan	DE
 b1:1938	B1	Nabel	el ombligo	kërthizë	DE
 b1:1940	B1	nachdem	después de que	pasi	DE
 b1:1941	B1	Nachfolger	el sucesor	pasardhës	DE
-b1:1942	B1	Nachfrage	la demanda	kërkesë • pyetje	DE
+b1:1942	B1	Nachfrage	la demanda	kërkesë	DE
 b1:1943	B1	nachgeben	ceder	lëshoj pe • tërhiqem	DE
 b1:1944	B1	nachholen	recuperar lo perdido	plotësoj • rikuperoj	DE
 b1:1945	B1	Nachkomme	el/la descendiente	pasardhës	DE
@@ -4646,7 +4646,7 @@ b1:2011	B1	Obstschale	el frutero	pjatë frutash	DE
 b1:2012	B1	Ochse	el buey	ka	DE
 b1:2013	B1	öde	desolado • aburrido	i shkretë • i mërzitshëm	LAB
 b1:2014	B1	ofenfrisch	recién horneado	i freskët nga furra	DE
-b1:2015	B1	offenbar	evidente	i dukshëm • me sa duket	DE
+b1:2015	B1	offenbar	evidente	i dukshëm • i qartë	DE
 b1:2020	B1	Ohnmacht	el desmayo	humbje ndjenjash • pavetëdije	DE
 b1:2021	B1	Ohrfeige	la bofetada	shuplakë	DE
 b1:2022	B1	Ökologie	la ecología	ekologji	DE
@@ -4737,7 +4737,7 @@ b1:2137	B1	Versicherungspolice	la póliza de seguro	policë sigurimi	DE
 b1:2138	B1	Poliklinik	la policlínica	poliklinikë	DE
 b1:2139	B1	Polizeirevier	la comisaría de policía	komisariat policie	DE
 b1:2140	B1	Pollen	el polen	pjalm • polen	DE
-b1:2141	B1	Polster	el cojín	tapiceri • mbushje	DE
+b1:2141	B1	Polster	el cojín	jastëk divani	DE
 b1:2143	B1	Porto	el franqueo	tarifë postare	DE
 b1:2145	B1	Porzellan	la porcelana	porcelan	DE
 b1:2147	B1	Postanweisung	el giro postal	mandapostë	DE
@@ -4800,7 +4800,7 @@ b1:2244	B1	rechtzeitig	a tiempo	me kohë • në kohë	DE
 b1:2245	B1	Reck	la barra fija	shufër horizontale	DE
 b1:2247	B1	Redaktion	el equipo de redacción	redaksi	DE
 b1:2249	B1	Redner	el orador	folës • orator	DE
-b1:2251	B1	regeln	organizar • regular	rregulloj • zgjidh	DE
+b1:2251	B1	regeln	organizar • regular	organizoj • rregulloj	DE
 b1:2253	B1	Regenschauer	el chubasco	rrebesh	DE
 b1:2256	B1	Regierung	el gobierno	qeveri	DE
 b1:2257	B1	Region	la región	rajon	DE
@@ -4999,7 +4999,7 @@ b1:3702	B1	ungewöhnlich	inusual	i pazakontë	DE
 c1:36	C1	außergewöhnlich	insólito	i pazakontë • i jashtëzakonshëm	DE
 b1:775	B1	erfinden	inventar	shpik	DE
 b2:2352	B2	ausdenken	idear	sajoj	DE
-b1:3025	B1	Untersuchung	la investigación	hetim • ekzaminim	DE
+b1:3025	B1	Untersuchung	la investigación	hetim • kërkim shkencor	DE
 b1:3613	B1	Recherche	la documentación	dokumentacion • hulumtim	LAB
 b1:935	B1	Forscher	el/la investigador	studiues • hulumtues	DE
 b1:934	B1	forschen	investigar	hulumtoj • kërkoj	DE
@@ -5333,8 +5333,8 @@ b1:2468	B1	Schlosser	el cerrajero	bravapunues • axhustator	DE
 b1:2470	B1	schluchzen	sollozar	dënes	DE
 b1:2471	B1	Schluck	el sorbo	gllënjkë	DE
 b1:2472	B1	Schluckauf	el hipo	lemzë	DE
-b1:2473	B1	schlummern	dormitar	dremit • fle	DE
-b1:2474	B1	schlüpfen	escurrirse	rrëshqas • futem	DE
+b1:2473	B1	schlummern	dormitar	dremit • kotem	DE
+b1:2474	B1	schlüpfen	escurrirse	rrëshqas	DE
 b1:2475	B1	Schmalz	la manteca	dhjamë i shkrirë	DE
 b1:2477	B1	schmelzen	derretirse	shkrihem • shkrij	DE
 b1:2480	B1	schmerzlos	indoloro	pa dhimbje	DE
@@ -5397,7 +5397,7 @@ b1:2557	B1	Schwiegersohn	el yerno	dhëndër	DE
 b1:2558	B1	Schwiele	el callo	kallo	DE
 b1:2559	B1	Schwierigkeit	la dificultad	vështirësi	DE
 b1:2560	B1	Schwimmsport	la natación	not	DE
-b1:2561	B1	Schwindel	el mareo	marramendje • mashtrim	DE
+b1:2561	B1	Schwindel	el mareo	marramendje	DE
 b1:2567	B1	schwül	bochornoso	mbytës • me zagushi	DE
 b1:2568	B1	Schwung	el brío	vrull • hov	DE
 b1:2571	B1	Seegang	el oleaje	dallgëzim i detit • valëzim	DE
@@ -5480,7 +5480,7 @@ b1:2693	B1	Sprecher	el/la hablante	folës	LAB
 b1:2694	B1	Sprechstunde	el horario de consulta	orar pritjeje	DE
 b1:2695	B1	Sprechzimmer	la consulta	dhomë pritjeje • kabinet mjekësor	DE
 b1:2696	B1	Sprichwort	el refrán	proverb • fjalë e urtë	DE
-b1:2700	B1	Spritze	la jeringuilla	shiringë • injeksion	DE
+b1:2700	B1	Spritze	la jeringuilla	shiringë	DE
 b1:2701	B1	spritzen	salpicar	spërkat	DE
 b1:2703	B1	Sprung	el salto	kërcim	DE
 b1:2704	B1	Sprungbrett	el trampolín	trampolinë	DE
@@ -5603,7 +5603,7 @@ b1:2913	B1	treten	pisar • dar una patada	shkelmoj • shkel	DE
 b1:2914	B1	treu	fiel	besnik	DE
 b1:2915	B1	Treue	la lealtad	besnikëri	DE
 b1:2916	B1	Tribüne	la tribuna	tribunë	DE
-b1:2919	B1	Trittbrett	el estribo	shkallare • këmbëz	DE
+b1:2919	B1	Trittbrett	el estribo	yzengji • këmbëz	DE
 b1:2921	B1	Trödelmarkt	el mercadillo de segunda mano	treg plaçkash të vjetra	DE
 b1:2922	B1	trommeln	tocar el tambor	i bie daulles	DE
 b1:2923	B1	Tropen	los trópicos	tropikë	DE
@@ -5849,9 +5849,9 @@ b1:125	B1	Annahme	la suposición	supozim • hamendje	DE
 b2:1907	B2	Vermutung	la conjetura • la hipótesis	supozim • hipotezë	DE
 b1:3363	B1	Abo	la suscripción	abonim	DE
 b1:3364	B1	Abonnement	el abono	abonim	DE
-b1:816	B1	Ersatz	el sustituto	zëvendësim • zëvendësues	DE
+b1:816	B1	Ersatz	el sustituto	zëvendësues	DE
 c1:151	C1	Stellvertreter	el/la suplente	zëvendës	DE
-b1:1143	B1	Grieß	la sémola	bollgur gruri • griz	DE
+b1:1143	B1	Grieß	la sémola	griz	DE
 b1:1161	B1	Grütze	el grano partido	bollgur	DE
 b2:1646	B2	Sinnbild	el emblema	emblemë • simbol	LAB
 b1:2787	B1	streichen	suprimir	heq • fshij	LAB
@@ -5862,7 +5862,7 @@ b1:285	B1	Begabung	la aptitud	talent • aftësi	DE
 b1:973	B1	Gabe	el don	talent • dhunti	DE
 b1:2862	B1	taumeln	tambalearse	lëkundem • më merren këmbët	DE
 b1:3177	B1	wackeln	bambolearse	lëkundem • tundem	DE
-b1:1001	B1	Gebühr	la tasa	taksë • pagesë	DE
+b1:1001	B1	Gebühr	la tasa	taksë • normë	DE
 b1:2841	B1	Tarif	la tarifa	tarifë	DE
 b1:2586	B1	Seilbahn	el funicular	teleferik	DE
 b1:255	B1	beben	estremecerse	dridhem	DE
@@ -5898,7 +5898,7 @@ b1:2127	B1	Plunder	los cachivaches	hedhurina • rrangulla	DE
 b2:2372	B2	Kram	los trastos	rraqe	DE
 b1:1675	B1	Kur	la cura	kurë • mjekim	DE
 b1:304	B1	Behandlung	el tratamiento	mjekim	DE
-b1:2969	B1	Umgang	el trato • el manejo	trajtim • marrëdhënie	DE
+b1:2969	B1	Umgang	el trato • el manejo	trajtim • sjellje	DE
 b1:2498	B1	Schnellzug	el tren expreso	tren i shpejtë	DE
 b1:2920	B1	Triumph	el triunfo	triumf	DE
 b1:2930	B1	Trumpf	la baza	atu • kartë fituese	DE
@@ -6198,7 +6198,7 @@ b2:630	B2	enthüllen	desvelar	zbuloj • shpalos	DE
 b2:129	B2	Bankraub	el atraco a un banco	grabitje banke	DE
 b2:1176	B2	kidnappen	secuestrar • tomar como rehén	rrëmbej • marr peng	DE
 b2:626	B2	entführen	raptar	rrëmbej	DE
-b2:1381	B2	Niederschlag	el sedimento • la precipitación	reshje • fundërrinë	DE
+b2:1381	B2	Niederschlag	el sedimento • la precipitación	fundërrinë • reshje	DE
 b2:280	B2	Bodensatz	los posos	fundërri • llum	DE
 b1:3312	B1	Beruf	la profesión	profesion	DE
 b1:3315	B1	Fahrprüfung	el examen de conducir	provim për patentë	LAB
@@ -6228,7 +6228,7 @@ b1:3380	B1	Anrufbeantworter	el contestador automático	sekretari telefonike	DE
 b1:3381	B1	anschaffen	adquirir	blej	DE
 b1:3383	B1	anschnallen	abrocharse el cinturón	lidh rripin e sigurimit	LAB
 b1:3384	B1	ansprechen	dirigirse a	i drejtohem	DE
-b1:3385	B1	Anspruch	la exigencia	e drejtë	DE
+b1:3385	B1	Anspruch	la exigencia	kërkesë	DE
 b1:3386	B1	Antwortbogen	la hoja de respuestas	fletë përgjigjesh	DE
 b1:3387	B1	Anwältin	la abogada	avokate	DE
 b1:3388	B1	anzeigen	denunciar	denoncoj	DE
@@ -6241,7 +6241,7 @@ b1:3401	B1	Ausnahme	la excepción	përjashtim	DE
 b1:3405	B1	ausschließen	excluir	përjashtoj	DE
 b1:3406	B1	ausschließlich	exclusivamente	ekskluzivisht	DE
 b1:3409	B1	Badewanne	la bañera	vaskë	DE
-b1:3411	B1	beantragen	solicitar	aplikoj	DE
+b1:3411	B1	beantragen	solicitar	kërkoj • aplikoj	DE
 b1:3412	B1	Bedienungsanleitung	las instrucciones de uso	udhëzime përdorimi	DE
 b1:3413	B1	befriedigend	satisfactorio	i kënaqshëm	DE
 b1:3415	B1	begrenzt	limitado	i kufizuar	DE
@@ -6259,7 +6259,7 @@ b1:3434	B1	Bundesrat	el Consejo Federal	Këshilli Federal	DE
 b1:3435	B1	Bundestag	el Bundestag	Bundestag	DE
 b1:3436	B1	Bürgermeister	el alcalde	kryetar bashkie	DE
 b1:3438	B1	City	el centro de la ciudad	qendër e qytetit	DE
-b1:3440	B1	cool	estupendamente	i lezetshëm	DE
+b1:3440	B1	cool	estupendamente	mrekullisht	DE
 b1:3442	B1	Daten	los datos	të dhëna	DE
 b1:3446	B1	digital	digital	digjital	DE
 b1:3449	B1	DVD	el DVD	DVD	DE
@@ -6367,7 +6367,7 @@ b1:3624	B1	runterwerfen	tirar hacia abajo	tërheq poshtë	LAB
 b1:3626	B1	salzig	salado	i kripur	DE
 b1:3627	B1	Sandwich	el sándwich	sanduiç	DE
 b1:3630	B1	schminken	maquillarse	grimohem	DE
-b1:3631	B1	Schreck	el susto	tmerr	DE
+b1:3631	B1	Schreck	el susto	trembje • frikë	DE
 b1:3632	B1	Schulden	las deudas	borxhe	DE
 b1:3633	B1	Schweiz	la Suiza	Zvicër	DE
 b1:3635	B1	Show	el espectáculo	shfaqje	DE
@@ -6453,7 +6453,7 @@ b1:3779	B1	Zustimmung	la conformidad	pëlqim	DE
 b1:3781	B1	zusätzlich	adicional	shtesë	DE
 b1:3782	B1	Zutaten	los ingredientes	përbërës	DE
 b1:3783	B1	Zweitsprache	la segunda lengua	gjuhë e dytë	DE
-b1:3785	B1	ängstlich	miedoso	i frikësuar	DE
+b1:3785	B1	ängstlich	miedoso	frikacak	DE
 b1:3786	B1	öfter	más a menudo	më shpesh	DE
 b1:3787	B1	Übernachtung	la pernoctación	fjetje	DE
 b1:3789	B1	Überraschung	la sorpresa	surprizë	DE
@@ -6487,8 +6487,8 @@ b2:29	B2	angeboren	congénito	i lindur	DE
 b2:30	B2	angelegt	creado • invertido	i ndërtuar • i investuar	DE
 b2:32	B2	angehoben	elevado	i ngritur	DE
 b2:33	B2	angegriffen	debilitado • atacado	i dobësuar • i sulmuar	LAB
-b2:34	B2	abberufen	destituir • retirar	tërheq • shkarkoj nga detyra	DE
-b2:36	B2	abbringen	disuadir • desviar	largoj • i heq mendjen	DE
+b2:34	B2	abberufen	destituir • retirar	shkarkoj nga detyra • tërheq	DE
+b2:36	B2	abbringen	disuadir • desviar	i heq mendjen • largoj	DE
 b2:37	B2	Abendblatt	el periódico vespertino	gazetë e mbrëmjes	DE
 b2:38	B2	Abendgebet	la oración de la tarde	lutje e mbrëmjes	DE
 b2:39	B2	Abenteuerlust	el afán de aventura	etje për aventura	DE
@@ -6507,7 +6507,7 @@ b2:55	B2	Abrüstung	el desarme	çarmatim	DE
 b2:56	B2	Absatzmarkt	el mercado de destino	treg shitjeje	DE
 b2:58	B2	abschieben	empujar • deportar	shtyj • dëboj	DE
 b2:60	B2	abschleppen	retirar con grúa	rimorkioj	DE
-b2:61	B2	abschrecken	disuadir • enfriar bruscamente	frikësoj • ftoh menjëherë	DE
+b2:61	B2	abschrecken	disuadir • enfriar bruscamente	shkurajoj • ftoh menjëherë	DE
 b2:62	B2	Abschrift	la transcripción • la copia	kopje	DE
 b2:63	B2	absondern	segregar • aislar	veçoj • izoloj	LAB
 b2:66	B2	abstimmen	votar • coordinar	votoj • harmonizoj	DE
@@ -6538,7 +6538,7 @@ b2:108	B2	ausstatten	equipar • decorar	pajis • mobiloj	DE
 b2:114	B2	austreten	desgastar • darse de baja	konsumoj • çregjistrohem	LAB
 b2:115	B2	auswärtig	exterior	i jashtëm • i huaj	DE
 b2:116	B2	ausweichend	evasivo	evaziv • i paqartë	DE
-b2:121	B2	Auszeichnung	la distinción • la condecoración	dallim • dekoratë	LAB
+b2:121	B2	Auszeichnung	la distinción • la condecoración	nderim • dekoratë	LAB
 b2:123	B2	Schwebebalken	la barra de equilibrio	tra ekuilibri	DE
 b2:125	B2	Blutbank	el banco de sangre	bankë gjaku	DE
 b2:126	B2	Organbank	el banco de órganos	bankë organesh	DE
@@ -6879,8 +6879,8 @@ b2:572	B2	einrechnen	computar	përfshij • llogarit	DE
 b2:573	B2	einschläfern	adormecer • sacrificar	vë në gjumë	DE
 b2:574	B2	sich einschleichen	colarse	futem fshehurazi • përvidhem	DE
 b2:575	B2	Einschnitt	la incisión • la muesca	prerje • e çarë	LAB
-b2:576	B2	sich einschränken	limitarse	kufizohem • kursehem	DE
-b2:577	B2	Einschreiben	el envío certificado	letër rekomande	DE
+b2:576	B2	sich einschränken	limitarse	kufizohem	DE
+b2:577	B2	Einschreiben	el envío certificado	dërgesë rekomande	DE
 b2:578	B2	einschulen	escolarizar	regjistroj në shkollë	DE
 b2:580	B2	einspeichern	almacenar datos	ruaj • fus të dhëna	DE
 b2:585	B2	eintauchen	sumergir • sumergirse	zhyt • zhytem	LAB
@@ -7064,7 +7064,7 @@ b2:857	B2	Futtertrog	el comedero	grazhd	DE
 b2:858	B2	Futterpflanze	la planta forrajera	bimë foragjere	DE
 b2:859	B2	Gage	el caché	honorar	DE
 b2:860	B2	Galle	la bilis	vrer	LAB
-b2:861	B2	gangbar	transitable	i kalueshëm • i zbatueshëm	DE
+b2:861	B2	gangbar	transitable	i kalueshëm	DE
 b2:862	B2	gängig	de fácil venta	që shitet lehtë • i kërkuar	LAB
 b2:863	B2	Gangster	el/la gánster	gangster	DE
 b2:864	B2	Garbe	la gavilla	dorëz • demet	DE
@@ -7091,7 +7091,7 @@ b2:902	B2	gelaunt	de humor	në humor • i disponuar	DE
 b2:906	B2	Geldumlauf	la circulación monetaria	qarkullim parash	DE
 b2:909	B2	Geliebte	el/la amante • el amado	i dashur • dashnor	DE
 b2:910	B2	Gelöbnis	la promesa solemne	betim • zotim solemn	DE
-b2:911	B2	Geltung	la importancia • la validez	vlefshmëri • rëndësi	DE
+b2:911	B2	Geltung	la importancia • la validez	rëndësi • vlefshmëri	DE
 b2:915	B2	gemessen	mesurado	i matur • i përmbajtur	DE
 b2:916	B2	Gemetzel	la matanza	masakër • gjakderdhje	DE
 b2:921	B2	Genforscher	el/la genetista	studiues i gjenetikës	DE
@@ -7104,7 +7104,7 @@ b2:931	B2	Genugtuung	la satisfacción	kënaqësi • shpërblim moral	DE
 b2:932	B2	Gepäcknetz	la red portaequipajes	rrjetë bagazhesh	DE
 b2:933	B2	Gepäckwagen	el vagón de equipajes	vagon bagazhesh	DE
 b2:934	B2	geraten	acabar en • salir bien	përfundoj në • dal mirë	LAB
-b2:935	B2	aufs Geratewohl	al azar	kuturu • rastësi	DE
+b2:935	B2	aufs Geratewohl	al azar	kuturu • rastësisht	DE
 b2:936	B2	geräuschlos	sin ruido	pa zhurmë • në heshtje	DE
 b2:938	B2	gerinnen	coagularse • cuajarse	mpikset • ngurtësohet	DE
 b2:939	B2	Gerippe	el esqueleto • el armazón	skelet • kornizë	LAB
@@ -7158,7 +7158,7 @@ b2:1011	B2	Goldmine	la mina de oro	minierë ari	DE
 b2:1012	B2	Goldwäscher	el buscador de oro	kërkues ari • larës ari	DE
 b2:1013	B2	Goldschmied	el/la orfebre	argjendar • punues ari	DE
 b2:1014	B2	Gondel	la góndola • la cabina de teleférico	gondolë • kabinë teleferiku	DE
-b2:1015	B2	Gönner	el benefactor • el mecenas	mbrojtës • bamirës	DE
+b2:1015	B2	Gönner	el benefactor • el mecenas	bamirës • mbrojtës	DE
 b2:1016	B2	Gottheit	la deidad	hyjni • perëndi	DE
 b2:1017	B2	Götze	el ídolo	idhull	DE
 b2:1019	B2	Grabung	la excavación	gërmim • gërmime arkeologjike	DE
@@ -7208,7 +7208,7 @@ b2:1077	B2	Heckklappe	el portón trasero	kapak i bagazhit • derë e pasme	DE
 b2:1079	B2	Heiligtum	el santuario	vend i shenjtë • shenjtëri	DE
 b2:1081	B2	Heilquelle	el manantial medicinal	burim shërues	DE
 b2:1083	B2	Heilpraktiker	el/la terapeuta alternativo	shërues • mjek popullor	DE
-b2:1084	B2	heimatlos	apátrida	pa atdhe	DE
+b2:1084	B2	heimatlos	apátrida	pa shtetësi	DE
 b2:1085	B2	Heimkehr	el regreso a casa	kthim në shtëpi • kthim në atdhe	DE
 b2:1086	B2	Heimwerker	el aficionado al bricolaje	mjeshtër amator	DE
 b2:1087	B2	Heizkraftwerk	la central de cogeneración	termocentral	DE
@@ -7216,7 +7216,7 @@ b2:1088	B2	Heizöl	el gasóleo de calefacción • el fuelóleo	naftë ngrohjeje
 b2:1089	B2	Heldentat	la hazaña	vepër heroike • heroizëm	DE
 b2:1091	B2	Hemmung	la inhibición • el obstáculo	pengesë • frenim	DE
 b2:1092	B2	henken	ahorcar	var	DE
-b2:1094	B2	herangehen	acercarse • abordar	i përvishem • i afrohem	DE
+b2:1094	B2	herangehen	acercarse • abordar	i afrohem • i përvishem	DE
 b2:1097	B2	sich herausbilden	formarse	formohem • zhvillohem	DE
 b2:1098	B2	herausfordern	desafiar	sfidoj • provokoj	DE
 b2:1099	B2	sich heraushalten	mantenerse al margen	rri mënjanë • nuk përzihem	DE
@@ -7225,7 +7225,7 @@ b2:1105	B2	hervorrufen	provocar • evocar	shkaktoj • ngjall	DE
 b2:1106	B2	sich hervortun	distinguirse	dallohem • shquhem	DE
 b2:1107	B2	Herzflattern	las palpitaciones	rrahje zemre	DE
 b2:1108	B2	Herzschwäche	la insuficiencia cardíaca	dobësi e zemrës • pamjaftueshmëri kardiake	DE
-b2:1109	B2	Herzversagen	el fallo cardíaco • la parada cardíaca	ndalim i zemrës • pamjaftueshmëri kardiake	DE
+b2:1109	B2	Herzversagen	el fallo cardíaco • la parada cardíaca	pamjaftueshmëri kardiake • ndalim i zemrës	DE
 b2:1110	B2	Hetze	la incitación • el hostigamiento	nxitje • ngacmim	DE
 b2:1111	B2	hetzen	azuzar • perseguir	nxit • ndjek	LAB
 b2:1113	B2	Heuschnupfen	la fiebre del heno	rinit alergjik • alergji nga poleni	DE
@@ -7287,7 +7287,7 @@ b2:1188	B2	kompatibel	compatible	i pajtueshëm • i përputhshëm	DE
 b2:1192	B2	Konsulat	el consulado	konsullatë	DE
 b2:1194	B2	Konsumgüter	los bienes de consumo	mallra konsumi	DE
 b2:1198	B2	korrumpieren	sobornar	korruptoj • jap ryshfet	DE
-b2:1199	B2	korrupt	sobornable	i korruptuar	DE
+b2:1199	B2	korrupt	sobornable	i korruptueshëm	DE
 b2:1200	B2	Kosmonaut	el/la cosmonauta	kozmonaut	DE
 b2:1201	B2	Krebs	el cáncer • el cangrejo	kancer • gaforre	DE
 b2:1202	B2	Kriegszustand	el estado de guerra	gjendje lufte	DE
@@ -7500,7 +7500,7 @@ b2:1473	B2	Prostitution	la prostitución	prostitucion	DE
 b2:1475	B2	PS	el caballo de vapor	kalë-fuqi	DE
 b2:1476	B2	Psychoterror	el acoso psicológico	ngacmim psikologjik	LAB
 b2:1478	B2	qualifizieren	cualificar	kualifikoj	DE
-b2:1481	B2	querüber	enfrente	përballë • tejpërtej	DE
+b2:1481	B2	querüber	enfrente	përballë	DE
 b2:1482	B2	quittieren	acusar recibo	vërtetoj marrjen	DE
 b2:1483	B2	Quote	el cupo	kuotë	DE
 b2:1484	B2	Rabbiner	el rabino	rabin	DE
@@ -7592,7 +7592,7 @@ b2:1610	B2	Schwarm	el enjambre	tufë • mizëri	DE
 b2:1612	B2	Schwarzarbeit	el trabajo no declarado	punë e zezë	DE
 b2:1613	B2	Schwarze	la persona negra	person me ngjyrë	LAB
 b2:1614	B2	Schwarzmarkt	el mercado negro	treg i zi	DE
-b2:1615	B2	Schwebebahn	el ferrocarril suspendido	hekurudhë e varur • teleferik	DE
+b2:1615	B2	Schwebebahn	el ferrocarril suspendido	hekurudhë e varur	DE
 b2:1616	B2	Schweinezucht	la cría de cerdos	rritje derrash • mbarështim derrash	DE
 b2:1617	B2	schwelen	arder lentamente sin llama	digjem pa flakë • tymoj	DE
 b2:1618	B2	Schwerathletik	los deportes de fuerza	sporte force • atletikë e rëndë	LAB
@@ -7603,7 +7603,7 @@ b2:1623	B2	Seemacht	la potencia naval	fuqi detare	DE
 b2:1624	B2	Segelflieger	el/la piloto de planeador	pilot planeri	DE
 b2:1625	B2	Segelflugzeug	el planeador	planer • avion pa motor	DE
 b2:1627	B2	Naturseide	la seda natural	mëndafsh natyral	DE
-b2:1629	B2	Selbstgefühl	la autoestima	vetëbesim • vetëdije	DE
+b2:1629	B2	Selbstgefühl	la autoestima	vetëbesim • vetëvlerësim	DE
 b2:1630	B2	Selbstkosten	el coste de producción	kosto • çmim kostoje	DE
 b2:1631	B2	Selbstkritik	la autocrítica	autokritikë	DE
 b2:1632	B2	selbstlos	altruista	vetëmohues • altruist	DE
@@ -7656,7 +7656,7 @@ b2:1697	B2	Steckbrief	el cartel de búsqueda	njoftim për person në kërkim	DE
 b2:1699	B2	Steuergelder	los ingresos tributarios	të ardhura nga taksat	LAB
 b2:1700	B2	Steuererhöhung	el aumento de impuestos	rritje taksash	DE
 b2:1701	B2	Steuersenkung	la reducción de impuestos	ulje taksash	DE
-b2:1702	B2	Stoßverkehr	el tráfico en hora punta	orë kulmi • trafik i rënduar	DE
+b2:1702	B2	Stoßverkehr	el tráfico en hora punta	trafik në orët e kulmit • trafik i rënduar	DE
 b2:1703	B2	Strafanzeige	la denuncia penal	kallëzim penal	DE
 b2:1704	B2	stranden	encallar	ngec në cekëtinë • mbetem pa rrugëdalje	DE
 b2:1705	B2	streben	aspirar a	synoj • përpiqem	DE
@@ -7833,7 +7833,7 @@ b2:1999	B2	vornherein	desde el principio	që në fillim	DE
 b2:2000	B2	Vorrecht	el privilegio	privilegj • përparësi	DE
 b2:2001	B2	vorsätzlich	deliberado	i qëllimshëm • me qëllim	DE
 b2:2002	B2	Vorspiel	el preludio	prelud • uverturë	LAB
-b2:2004	B2	Vorstand	la junta directiva • el directivo	drejtori • kryesi	DE
+b2:2004	B2	Vorstand	la junta directiva • el directivo	kryesi • drejtues	DE
 b2:2005	B2	Vorstrafe	los antecedentes penales	dënim i mëparshëm	DE
 b2:2006	B2	vortragen	exponer • recitar	paraqes • recitoj	LAB
 b2:2008	B2	Vorverkauf	la venta anticipada	shitje paraprake	DE
@@ -7865,7 +7865,7 @@ b2:2045	B2	weitsichtig	previsor • hipermétrope	largpamës • presbit	DE
 b2:2046	B2	Welpe	el cachorro	këlysh	DE
 b2:2047	B2	Weltlage	la situación internacional	gjendje ndërkombëtare	DE
 b2:2048	B2	Weltmacht	la potencia mundial	fuqi botërore • fuqi e madhe	DE
-b2:2049	B2	Weltraumfahrt	el viaje espacial	astronautikë • fluturim kozmik	DE
+b2:2049	B2	Weltraumfahrt	el viaje espacial	fluturim kozmik	DE
 b2:2050	B2	Wendepunkt	el punto de inflexión	pikë kthese	DE
 b2:2051	B2	Werft	el astillero	kantier detar	DE
 b2:2052	B2	Werkbank	el banco de trabajo	bankë pune	DE
@@ -7909,7 +7909,7 @@ b2:2129	B2	Euro	el euro	euro	DE
 b2:2130	B2	verziehen	torcer el gesto	shtrembëroj fytyrën • ngërdheshem	LAB
 b2:2135	B2	Villa	la villa	vilë	DE
 b2:2137	B2	erstatten	reembolsar	rimbursoj	DE
-b2:2140	B2	Ehrlichkeit	la honradez	sinqeritet	DE
+b2:2140	B2	Ehrlichkeit	la honradez	ndershmëri	DE
 b2:2141	B2	Perspektive	la perspectiva	perspektivë	DE
 b2:2143	B2	Trompete	la trompeta	trumbetë	DE
 b2:2146	B2	Knecht	el mozo de labor	argat • shërbëtor	LAB
@@ -8058,7 +8058,7 @@ b2:2424	B2	ausnutzen	aprovechar • aprovecharse de	shfrytëzoj	DE
 b2:2429	B2	ansonsten	por lo demás	përveç kësaj • përndryshe	LAB
 b2:2436	B2	aua	¡ay!	oh	DE
 b2:2438	B2	Teenager	el/la adolescente	adoleshent	DE
-b2:2440	B2	sacht	suavemente	ngadalë	DE
+b2:2440	B2	sacht	suavemente	butësisht • lehtë	DE
 b2:2443	B2	Thron	el trono	fron	DE
 b2:2444	B2	riskant	arriesgado	i rrezikshëm	DE
 b2:2446	B2	Bandit	el bandido	bandit	DE
@@ -8155,7 +8155,7 @@ b2:2611	B2	Frequenz	la frecuencia	frekuencë	DE
 b2:2612	B2	ticken	hacer tictac	bën tiktak	LAB
 b2:2614	B2	neidisch	envidioso	ziliqar	DE
 b2:2615	B2	Status	el estatus	status	DE
-b2:2617	B2	verbannen	desterrar	internoj	DE
+b2:2617	B2	verbannen	desterrar	dëboj	DE
 b2:2618	B2	Schuft	el/la canalla	maskara	DE
 b2:2619	B2	Kommunist	el/la comunista	komunist	DE
 b2:2620	B2	basieren	basarse	bazohet	DE
@@ -8274,7 +8274,7 @@ b2:2817	B2	aufdecken	destapar	zbuloj	DE
 b2:2818	B2	Medaille	la medalla	medalje	DE
 b2:2819	B2	Wanze	la chinche	çimkë	DE
 b2:2820	B2	Pony	el poni	poni	DE
-b2:2823	B2	Wrack	el pecio	rrënojë	DE
+b2:2823	B2	Wrack	el pecio	anije e mbytur	DE
 b2:2825	B2	Invasion	la invasión	pushtim	DE
 b2:2826	B2	spirituell	espiritual	shpirtëror	DE
 b2:2827	B2	Pest	la peste	murtajë	DE
@@ -8541,9 +8541,9 @@ c1:338	C1	Geländefahrt	el recorrido todoterreno	udhëtim jashtë rrugës	DE
 c1:340	C1	gelegentlich	esporádicamente	herë pas here • rrallë	LAB
 c1:341	C1	Gemäldegalerie	la galería de pintura	galeri pikture	DE
 c1:342	C1	Gemäldesammlung	la colección de pinturas	koleksion pikturash	DE
-c1:343	C1	Gemeineigentum	la propiedad colectiva	pronë e përbashkët • pronë publike	DE
+c1:343	C1	Gemeineigentum	la propiedad colectiva	pronë e përbashkët • pronë kolektive	DE
 c1:344	C1	Gemütsmensch	la persona bondadosa	njeri zemërmirë	DE
-c1:345	C1	Genmanipulation	la modificación genética	manipulim gjenetik	DE
+c1:345	C1	Genmanipulation	la modificación genética	modifikim gjenetik	DE
 c1:346	C1	Generalprobe	el ensayo general	provë gjenerale	DE
 c1:347	C1	Generalstreik	la huelga general	grevë e përgjithshme	DE
 c1:348	C1	genmanipuliert	modificado genéticamente	i modifikuar gjenetikisht	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	ligj themelor • kushtetutë	DE
 c1:375	C1	Gütertransport	el transporte de mercancías	transport mallrash	DE
 c1:376	C1	Haft	la detención	arrest • burgim	DE
 c1:377	C1	Haftbefehl	la orden de detención	urdhër arresti	DE
-c1:378	C1	haften	responder de • avalar	mbaj përgjegjësi	LAB
+c1:378	C1	haften	responder de • avalar	mbaj përgjegjësi • dal dorëzanë	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	afat ruajtjeje • afat përdorimi	DE
 c1:382	C1	Handelsvertretung	la representación comercial	përfaqësi tregtare	DE
 c1:383	C1	Hauptversammlung	la junta general	mbledhje e përgjithshme • asamble e përgjithshme	DE

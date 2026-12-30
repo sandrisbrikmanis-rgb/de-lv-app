@@ -24,7 +24,7 @@ if len(sys.argv)>2:
         r=R[x[0]]
         if x[0]<no:continue
         v=r[6].replace(x[2],x[3],1) if r[1]=='vardi' else f'«{x[2][:60]}» → «{x[3][:60]}»'
-        print(x[0],x[1],'' if r[1]=='vardi' else r[1],r[4][:38],'|',r[5][:45],'|',r[6][:75],'⇒',v[:130])
+        print(x[0],x[1]+('' if r[1]=='vardi' else ' '+r[1]),r[4][:32],'|',(r[6] if r[1]=='vardi' else '')[:60],'⇒',v[:90])
     print('nederīgas',bad);sys.exit()
 T={};z=[];C=collections.Counter()
 for x in X+P:
@@ -63,10 +63,40 @@ def setp(d,path,old,new,n):
     for k in a:d=d[k]
     if d[z_]==old:d[z_]=new
     elif d[z_]!=new:print('NAV IELIKTS',n,path)
-if 'mx' in by:
+strip=lambda x:re.sub('[*_]','',x)
+KK=[(R[n],t) for n,t in T.items() if R[n][1].startswith('k-')]
+if 'mx' in by or KK:
     p=ES+f'variants/mx/nozimes/{l}.json';s=open(p).read();d=json.loads(s)
-    for n,t in by['mx'].items():setp(d,re.split('/',R[n][2])[1:],R[n][6],t,n)
+    # tās pašas kartītes Meksikas slānī: vienādie teksti un krāsas
+    W=collections.defaultdict(dict)
+    for r,t in KK:
+        es=r[2].rsplit('#',1)[0];W[es][strip(r[6])]=strip(t);o_,n_=re.findall('_([^_]+)_',r[6]),re.findall('_([^_]+)_',t)
+        if len(o_)==len(n_):W[es].update({x:y for x,y in zip(o_,n_) if x!=y})
+    def wk(x,w):
+        if isinstance(x,dict):return {k:wk(v,w) for k,v in x.items()}
+        if isinstance(x,list):return [wk(v,w) for v in x]
+        if isinstance(x,str):
+            if x in w:return w[x]
+            h,m,y=x.partition(' – ')
+            if m and y in w:return h+m+w[y]
+        return x
+    d['kartites']=[wk(c,W[c['es']]) if c.get('es') in W else c for c in d['kartites']]
+    for n,t in by.get('mx',{}).items():setp(d,re.split('/',R[n][2])[1:],R[n][6],t,n)
     ind=re.search(r'\n( +)',s);json.dump(d,open(p,'w'),ensure_ascii=False,indent=len(ind[1]) if ind else None,**({} if ind or ', ' in s[:300] else dict(separators=(',',':'))))
+    def acc(d):
+        o=set()
+        for c in d['kartites']:
+            for k,v in c['sectionAccents'].items():
+                for i,x in enumerate(v if isinstance(v,list) else []):
+                    if k in('explanation','tip','important') and isinstance(x,dict):
+                        for y in x.get('purple',[]):
+                            if y not in c[k][i]:o.add((c['es'],k,i,y))
+                    if k=='examples' and isinstance(x,dict):
+                        for y in (x.get('lv') or {}).get('purple',[]):
+                            if y not in c[k][i]['lv']:o.add((c['es'],k,i,y))
+        return o
+    q=acc(d)-acc(json.loads(subprocess.run(['git','show',f'2e9cc5a8e:courses/es/variants/mx/nozimes/{l}.json'],cwd=ES,capture_output=True,text=True).stdout))
+    if q:print('MX KRĀSAS',sorted(q))
 if 'gram' in by:
     G=collections.defaultdict(dict)
     for n,t in by['gram'].items():a,_,b=R[n][2].partition('/');G[a][n]=(b.split('/'),t)

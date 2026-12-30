@@ -1,0 +1,116 @@
+nr	fails	vieta	spāņu	lēmums	bija	ir	iemesls	kas atzīmēja
+42630	vardi	a1:276	llamarse • significar	ielikts	λέγομαι • ονομάζομαι	λέγομαι • ονομάζομαι • σημαίνω	trūkst nozīmes significar = nozīmēt; σημαίνω tā ir arī rindā 43072 (v.py --es significar)	A1
+43026	vardi	b1:3389	el lugar de trabajo	ielikts	θέση εργασίας	χώρος εργασίας	lugar de trabajo = vieta, kur strādā (workplace → χώρος εργασίας, v.py --es); θέση εργασίας = amata vieta, el puesto de trabajo (43025)	A1
+43210	vardi	b1:2973	de un lado a otro	ielikts	τριγύρω • ολόγυρα	πέρα δώθε • από δω κι από κει	de un lado a otro = šurpu turpu; τριγύρω/ολόγυρα = visapkārt (v.py). Pareizi rindās 43321 un 24280	A1
+43272	vardi	b2:622	omitirse • olvidarse	ielikts	πέφτω •	παραλείπομαι •	omitirse = tikt izlaistam; πέφτω = krist. omitir → παραλείπω (v.py --es, rinda 50311)	A1
+43298	vardi	a2:63	prender • contagiar	ielikts	καρφιτσώνω	καρφιτσώνω • ανάβω • μεταδίδω (αρρώστια)	trūkst divu nozīmju: aizdedzināt (prender) un inficēt (contagiar); sk. 16170 un 17036	A1
+43327	vardi	a2:120	alcanzar	ielikts	αναπληρώνω	φτάνω	alcanzar = panākt, sasniegt (to reach, catch up); αναπληρώνω = aizstāt, atgūt nokavēto (vācu aufholen) (v.py)	A1
+43361	vardi	a2:193	la cinta • el cordón	ielikts	δεσμός	κορδόνι	el cordón = aukla → κορδόνι (rinda 43853, v.py); δεσμός = saikne, saite starp cilvēkiem	A1
+43479	vardi	a2:444	el compartimento • la asignatura	ielikts	διαμέρισμα	μάθημα	la asignatura = mācību priekšmets → μάθημα (v.py --es); διαμέρισμα galvenokārt = dzīvoklis (vācu Fach)	A1
+43583	vardi	a2:623	el pabellón • la nave	ielikts	χολ	βιομηχανικός χώρος	χολ = priekšnams (v.py, 43511); la nave = halle, kartītēs 2452 βιομηχανικός χώρος	A1
+43786	vardi	b1:1733	la trayectoria	ielikts	καριέρα	τροχιά	trūkst nozīmes trajektorija → τροχιά (v.py --es trayectoria, kartīte 7297); καριέρα tikai atkārto σταδιοδρομία	A1
+43874	vardi	a2:1254	la culpa	ielikts	χρέος	φταίξιμο	χρέος = parāds (vācu Schuld); la culpa = vaina → φταίξιμο, ενοχή (v.py)	A1
+44073	vardi	b1:2780	apretado • fuerte	ielikts	αυστηρός	δυνατός	αυστηρός = bargs, stingrs (cilvēks); fuerte = spēcīgs → δυνατός (rinda 42354, v.py)	A1
+44105	vardi	b1:702	dar un golpe	ielikts	χτυπώ • καρφώνω	χτυπώ	καρφώνω = iedzīt naglu (clavar, 47128); dar un golpe = iesist, dot sitienu	A1
+44246	vardi	a2:1147	la guía de viaje	ielikts	ξεναγός • ταξιδιωτικός οδηγός	ταξιδιωτικός οδηγός	la guía de viaje = grāmata (guide book); ξεναγός = gids, cilvēks (v.py, kartītes 5949, 5963)	A1
+44255	vardi	a2:1166	la falda	ielikts	φούστα • σακάκι	φούστα	σακάκι = žakete; la falda = svārki (v.py; rindas 506, 3402, 24296)	A1
+44536	vardi	a2:1678	ojalá	ielikts	ελπίζω	μακάρι	ojalá = kaut, cerams (izsauksmes vārds) → μακάρι (I wish; kartīte 15839, v.py); ελπίζω = es ceru, esperar	A1
+44573	vardi	a2:1746	ingenioso	ielikts	αστείος	πνευματώδης	ingenioso = atjautīgs, asprātīgs (witty); αστείος = smieklīgs, gracioso (4859, 17746)	A1
+44609	vardi	b1:65	la sustitución	ielikts	αντικατάσταση • αλλαγή βάρδιας	αντικατάσταση	la sustitución = aizstāšana, nomaiņa; αλλαγή βάρδιας = maiņu maiņa darbā (vācu Ablösung, cambio de turno)	A1
+44658	vardi	b2:1239	el lector • el editor	ielikts	λέκτορας	λέκτορας • επιμελητής (εκδόσεων)	trūkst el editor = redaktors → επιμελητής (v.py --es editor)	A1
+46258	vardi	b1:2834	el compás	ielikts	ρυθμός • λεπτότητα	ρυθμός	λεπτότητα = smalkjūtība (vācu Takt); el compás = mūzikas takts; smalkjūtība ir el tacto (49138)	A1
+48171	vardi	b2:1333	el/la confidente	ielikts	μυημένος	έμπιστος	el confidente = cilvēks, kam uztic noslēpumus (confidant) → έμπιστος; μυημένος = iesvētītais	A1
+48442	vardi	b1:3531	el bar	ielikts	μπυραρία	μπαρ	el bar → μπαρ (v.py --es; kartīte 451); μπυραρία = la cervecería (5321)	A1
+50589	vardi	c1:227	la vocación	ielikts	κλίση • επίκληση	κλίση	επίκληση = piesaukšana (invokācija); la vocación = aicinājums → κλίση (v.py)	A1
+29210	mx	/kartites/208/sectionAccents/tip/1/purple/0	el/la guía	noraidīts	ξεναγός	οδηγός	LV izceltais vārds ir ceļvedis = grāmata → οδηγός (kartītes 5963, 5964; blakus 29211 οδηγό); pārbaudīt, vai vārds ir šajā padomā || Claude: teksts tajā padomā jāsalīdzina; paliek	B1
+43334	vardi	a2:137	el nerviosismo	ielikts	αναστάτωση	νευρικότητα	el nerviosismo = nervozitāte → νευρικότητα; αναστάτωση = juceklis, satraukums	B1
+44114	vardi	b1:2107	la espinilla	ielikts	 • κνήμη		κνήμη = apakšstilbs; LV dota tikai pūtīte	B1
+46002	vardi	b1:1379	insistente	ielikts	επίμονος • ένθερμος	επίμονος	ένθερμος = dedzīgs, kvēls (entusiasta, 48989); insistente = neatlaidīgs	B1
+47467	vardi	b1:2468	el cerrajero	ielikts	κλειδαράς • μηχανουργός	κλειδαράς	μηχανουργός = mašīnbūves atslēdznieks, virpotājs (vācu Schlosser); el cerrajero = locksmith → κλειδαράς (v.py)	B1
+48120	vardi	b2:1993	abrirse paso	ielikts	προελαύνω	ανοίγω δρόμο	abrirse paso = lauzt sev ceļu; προελαύνω = (karaspēks) virzās uz priekšu	B1
+48722	vardi	b2:207	obsesionado	ielikts	δαιμονισμένος • εμμονικός	εμμονικός	δαιμονισμένος = velna apsēsts (endemoniado); obsesionado = uzmācīgas domas pārņemts	B1
+44827	vardi	b2:589	aprender • ensayar	ielikts	εξασκούμαι • κάνω πρόβα	μαθαίνω • κάνω πρόβα	aprender = iemācīties (to learn); εξασκούμαι = vingrināties (LV bibliotēka, arī kartītē k-13)	A2
+44870	vardi	b1:2950	considerar	ielikts	συλλογίζομαι	θεωρώ	considerar „uzskatīt” = to regard, to deem (Vikiv.); συλλογίζομαι atkārto tikai „apdomāt”	A2
+44928	vardi	b2:969	la garantía • la fianza	ielikts	ασφάλεια • εγγύηση	εγγύηση • εγγυοδοσία	garantía = guarantee, fianza = suretyship; ασφάλεια = drošība, drošinātājs (vācu „Sicherheit” palieka); tāda pati atbilde jau rindā 50729	A2
+44991	vardi	b1:132	la sugerencia	ielikts	ερέθισμα	υπόδειξη	sugerencia = suggestion; ερέθισμα = kairinājums, stimuls (vācu „Anregung”); υπόδειξη = suggestion (Vikiv.)	A2
+45307	vardi	b1:753	hacia	ielikts	αντίθετα	προς το μέρος	hacia = toward; αντίθετα = gluži otrādi, pretstatā (vācu „entgegen”)	A2
+45403	vardi	b1:951	devorar	ielikts	τρώω (για ζώα)	καταβροχθίζω	devorar = to devour = καταβροχθίζω (v.py --es, LV bibliotēka „rīt”); „τρώω (για ζώα)” ir vācu „fressen”	A2
+45487	vardi	a2:1533	de largo	ielikts	από δίπλα • κατά μήκος	από δίπλα • χωρίς στάση	de largo (pasar de largo) = garām neapstājoties; κατά μήκος = gar, visā garumā	A2
+45492	vardi	a2:790	el hombre	ielikts	τύπος	άνθρωπος	hombre „cilvēks” = άνθρωπος; τύπος = tips, čalis	A2
+45499	vardi	b1:1961	el necio	ielikts	τρελός	βλάκας	necio = fool, stupid (v.py --es: ανόητος, βλάκας); τρελός = traks (vācu „Narr”)	A2
+45582	vardi	b2:148	atacar • afectar	ielikts	κυριεύω • προσβάλλω	επιτίθεμαι • επηρεάζω	atacar = uzbrukt = επιτίθεμαι, afectar = ietekmēt = επηρεάζω; κυριεύω = iekarot, pārņemt (vācu „befallen”)	A2
+45658	vardi	b1:174	el atletismo	ielikts	αθλητισμός	στίβος	atletismo = athletics, track and field = στίβος (Vikiv., LV bibliotēka); αθλητισμός = sports vispār	A2
+45681	vardi	b1:1797	el billete • la suerte	ielikts	κλήρος • λαχνός	λαχνός • μοίρα	loze = λαχνός, liktenis = μοίρα (LV bibliotēka); abi esošie vārdi nozīmē tikai lozi, otrā nozīme trūkst	A2
+45731	vardi	b1:2960	cerciorarse	ielikts	πείθομαι	σιγουρεύομαι	cerciorarse = to make sure = σιγουρεύομαι (Vikiv.); πείθομαι = ļauties pierunāties	A2
+46004	vardi	b1:1382	operativo	ielikts	άθικτος • λειτουργικός	λειτουργικός	operativo = darbspējīgs; άθικτος = neskarts, nebojāts (vācu „intakt”); viena LV nozīme	A2
+46067	vardi	b1:1467	la capilla	ielikts	παρεκκλήσι • ορχήστρα	παρεκκλήσι	capilla = kapela (baznīca); ορχήστρα = orķestris (vācu „Kapelle” otra nozīme)	A2
+46202	vardi	b1:1683	a corto plazo	ielikts	βραχυπρόθεσμος • για λίγο	βραχυπρόθεσμα	a corto plazo „īstermiņā” ir apstākļa vārds; βραχυπρόθεσμος ir īpašības vārds, για λίγο = uz brīdi	A2
+46325	vardi	b1:1678	el curso	ielikts	σειρά μαθημάτων • πορεία • ισοτιμία	σειρά μαθημάτων • πορεία	ισοτιμία = valūtas kurss, spāniski el tipo de cambio; kartīte k-21 (rinda 18524) tieši saka, ka tas nav el curso	A2
+46333	vardi	b1:2644	de este modo	ielikts	επομένως • έτσι	έτσι • με αυτόν τον τρόπο	de este modo = šādā veidā; επομένως = tāpēc, līdz ar to (LV bibliotēka)	A2
+46414	vardi	b1:1377	en esa medida	ielikts	εφόσον • στον βαθμό που	σε αυτόν τον βαθμό • ως εκεί	en esa medida = tādā mērā; εφόσον = ja, ar noteikumu, ka; „στον βαθμό που” = ciktāl (saiklis)	A2
+46659	vardi	b1:1829	la carencia	ielikts	ελάττωμα	ανεπάρκεια	carencia = lack, shortage; ελάττωμα = defekts (vācu „Mangel” otra nozīme); ανεπάρκεια = insufficiency (Vikiv.)	A2
+46875	vardi	b1:2141	el cojín	ielikts	επένδυση καναπέ • μαξιλάρι	μαξιλάρι (καναπέ)	cojín = cushion = μαξιλάρι; επένδυση = apšuvums, pārvilkums (vācu „Polster”)	A2
+47012	vardi	b1:2364	la trompa	ielikts	προβοσκίδα • μουσούδα	προβοσκίδα	la trompa = snuķis = προβοσκίδα; μουσούδα = purns = el hocico (kartīte k-10, rinda 8284, tieši nošķir)	A2
+47427	vardi	b2:112	repartir • disputar	ielikts	μοιράζω • κυοφορώ • διεξάγω (αγώνα)	μοιράζω • παραδίδω • διεκδικώ (νίκη)	κυοφορώ = iznēsāt bērnu, būt grūtai (to gestate; vācu „austragen”); repartir = piegādāt, disputar = cīnīties par	A2
+47556	vardi	b1:2597	el transmisor	ielikts	πομπός • σταθμός	πομπός	el transmisor = raidītājs (ierīce) = πομπός; σταθμός = stacija (vācu „Sender” otra nozīme)	A2
+47557	vardi	b1:2598	el envío • el programa	ielikts	αποστολή • δέμα	αποστολή • εκπομπή	el programa = raidījums = εκπομπή (tāpat rindās 46910, 50568); δέμα = paka	A2
+47614	vardi	b1:2693	el/la hablante	ielikts	ομιλητής • εκπρόσωπος	ομιλητής	hablante = runātājs = ομιλητής; εκπρόσωπος = preses pārstāvis, portavoz (vācu „Sprecher”)	A2
+47668	vardi	b1:2786	la broma	ielikts	φάρσα • αταξία	αστείο • φάρσα	broma = joks = αστείο; αταξία = nekārtība, blēņas	A2
+47785	vardi	b1:2994	empatado	ielikts	ισόπαλος • αναποφάσιστος	ισόπαλος	empatado = neizšķirts (spēle) = ισόπαλος; αναποφάσιστος = svārstīgs, neizlēmīgs (vācu „unentschieden”)	A2
+48030	vardi	b2:1765	trasladar • probar la culpabilidad	ielikts	μεταφέρω απέναντι • περνώ στην απέναντι όχθη	μεταφέρω • αποδεικνύω την ενοχή	otrā nozīme „pierādīt vainu” = αποδεικνύω την ενοχή; tagad abi tulkojumi ir „pārvest pāri” (vācu „überführen”)	A2
+48418	vardi	b1:3485	pagadero	ielikts	ληξιπρόθεσμος	πληρωτέος	pagadero = maksājams = πληρωτέος (Vikiv., LV bibliotēka); ληξιπρόθεσμος = nokavēts (maksājums)	A2
+48667	vardi	b2:103	la afectación	ielikts	επιφανειακότητα	επιτήδευση • προσποίηση	afectación = affectation, mākslotība; επιφανειακότητα = virspusība, paviršība (LV bibliotēka; vācu „Äußerlichkeit”)	A2
+49023	vardi	b2:593	inaugurar • poner al corriente	ielikts	μυώ	ενημερώνω	poner al corriente = informēt = ενημερώνω; μυώ = iesvētīt (noslēpumā)	A2
+49098	vardi	b2:723	la ganancia • la adquisición	ielikts	βιοπορισμός • κέρδος • απόκτηση	κέρδος • απολαβές • απόκτηση	ganancia = profit, earnings; βιοπορισμός = iztikas pelnīšana (livelihood, Vikiv.; vācu „Erwerb”)	A2
+49342	vardi	b2:1079	el santuario	ielikts	ιερότητα	προσκύνημα	santuario = shrine, vieta; ιερότητα = svētums kā īpašība; προσκύνημα = svētvieta (LV bibliotēka)	A2
+49672	vardi	b2:1537	el armamento • el rearme	ielikts	πανοπλία	επανεξοπλισμός	el rearme = επανεξοπλισμός (tāpat rindā 45624); πανοπλία = bruņas (suit of armour; vācu „Rüstung”)	A2
+49740	vardi	b2:1629	la autoestima	ielikts	αυτοπεποίθηση • αυτοσυνειδησία	αυτοεκτίμηση	autoestima = self-esteem = αυτοεκτίμηση (v.py --es, LV bibliotēka „pašcieņa • pašapziņa”); αυτοπεποίθηση = pašpārliecība	A2
+49884	vardi	b2:1845	la insinuación • la calumnia	ielikts	συκοφαντία • ανυπόστατη κατηγορία	υπαινιγμός • συκοφαντία	insinuación = insinuācija = υπαινιγμός (LV bibliotēka, rinda 44947), calumnia = συκοφαντία; pirmā nozīme trūkst	A2
+49986	vardi	b2:2027	indeciso	ielikts	ασταθής • ευμετάβλητος	αναποφάσιστος • διστακτικός	indeciso = indecisive = αναποφάσιστος (Vikiv., LV bibliotēka „svārstīgs”); ασταθής = nestabils	A2
+50025	vardi	b2:2088	la respuesta afirmativa	ielikts	καταφατική απάντηση • δέσμευση	καταφατική απάντηση	respuesta afirmativa = piekritoša atbilde; δέσμευση = saistības (vācu „Zusage”)	A2
+50171	vardi	b2:2395	el/la teniente	ielikts	ανθυπολοχαγός	υπολοχαγός	teniente = υπολοχαγός: visa kartīte k-28 (rindas 24245–24253), LV bibliotēka „leitnants”; ανθυπολοχαγός = alférez, jaunākais leitnants	A2
+50174	vardi	b2:2398	el excéntrico	ielikts	φρικιό	εκκεντρικός	excéntrico = eccentric = εκκεντρικός; φρικιό = nicinošs „freak”	A2
+50706	vardi	c1:376	la detención	ielikts	φυλάκιση	σύλληψη	detención = arrest = σύλληψη (Vikiv.: arrest, capture); φυλάκιση = brīvības atņemšanas sods	A2
+44921	vardi	b1:3060	perseguir	ielikts	επιδιώκω	ακολουθώ	perseguir „sekot”; επιδιώκω = tiekties pēc mērķa	B2
+44939	vardi	a2:1279	el servicio	ielikts	εξυπηρέτηση • σέρβις	σέρβις • εξυπηρέτηση • υπηρεσία	trešā LV nozīme „dienests” = υπηρεσία trūkst	B2
+44941	vardi	a2:1280	servir	ielikts	σερβίρω • χρησιμεύω	σερβίρω • υπηρετώ • χρησιμεύω	servir „kalpot” (to be a servant) = υπηρετώ trūkst	B2
+45115	vardi	b1:393	la mejora	ielikts	βελτίωση • ανάρρωση	βελτίωση	la mejora = uzlabošanās; ανάρρωση = atveseļošanās (vācu „Besserung”)	B2
+45235	vardi	b1:613	la droguería	ielikts	κατάστημα καλλυντικών	κατάστημα καλλυντικών και ειδών οικιακής χρήσης	LV „kosmētikas un sadzīves preču veikals”; otrā daļa trūkst	B2
+45552	vardi	b1:82	a propósito	ielikts	σκόπιμα • επίτηδες • παρεμπιπτόντως	σκόπιμα • επίτηδες	LV rāda tikai „tīšām”; παρεμπιπτόντως = starp citu	B2
+45579	vardi	b1:109	adecuado	ielikts	εύλογος	ταιριαστός	adecuado = piemērots; εύλογος = saprātīgs, pamatots (vācu „angemessen”)	B2
+45741	vardi	b1:1631	la circulación	ielikts	κυκλοφορία • κύκλος	κυκλοφορία	circulación = κυκλοφορία; κύκλος = aplis, cikls (vācu „Kreislauf”)	B2
+45810	vardi	b1:1051	mezquino	ielikts	άτιμος	μικροπρεπής	mezquino = petty, small-minded; άτιμος = negodīgs, bez goda	B2
+45988	vardi	b1:1349	el símbolo	ielikts	σύμβολο • ενσάρκωση	σύμβολο	símbolo = simbols; ενσάρκωση = iemiesojums	B2
+46286	vardi	b1:2343	la consideración	ielikts	σεβασμός • κατανόηση	κατανόηση • σκέψη	LV secība „iecietība • apsvērums”; σεβασμός = cieņa, „apsvērums” trūkst (σκέψη = apsvērums, LV bibliotēka)	B2
+46361	vardi	b1:1935	desanimado	ielikts	άτολμος	αποκαρδιωμένος	desanimado = discouraged = αποκαρδιωμένος (Vikiv.); άτολμος = bikls	B2
+46369	vardi	b2:1927	destruir • devastar	ielikts	εξοντώνω • καταστρέφω	καταστρέφω • ερημώνω	destruir = καταστρέφω, devastar = ερημώνω (LV bibliotēka „izpostīt”); εξοντώνω = iznīdēt (dzīvas būtnes)	B2
+46657	vardi	b1:1827	variado	ielikts	διάφοροι • ποικίλοι	ποικίλος • διαφορετικός	variado un „dažāds” ir vienskaitlī; citur vārdu sarakstā īpašības vārdi vīriešu dz. vsk.	B2
+46742	vardi	b1:1949	la desventaja	ielikts	ζημία	μειονεκτική θέση	desventaja = trūkums, neizdevīgums; ζημία = zaudējums, kaitējums (vācu „Nachteil”)	B2
+47055	vardi	b1:2434	el carrizo	ielikts	καλάμια • βούρλα	καλάμια	carrizo = niedres = καλάμια; βούρλα = doņi (rush, Vikiv.)	B2
+47380	vardi	c1:97	la reclamación	ielikts	διαμαρτυρία • αξίωση	παράπονο • αξίωση	reclamación „sūdzība” = παράπονο (tāpat rindā 46959); διαμαρτυρία = protests	B2
+47616	vardi	b1:2695	la consulta	ielikts	γραφείο υποδοχής	εξεταστήριο	la consulta = ārsta pieņemamā telpa; γραφείο υποδοχής = reģistratūra	B2
+47645	vardi	b1:2747	el pinchazo	ielikts	μαχαιριά	τρύπημα	pinchazo = prick, puncture; μαχαιριά = naža dūriens (puñalada)	B2
+47736	vardi	b1:2908	el acierto	ielikts	χτύπημα	επιτυχία	acierto = success, hit; χτύπημα = sitiens (vācu „Treffer”)	B2
+47843	vardi	b1:3119	llevarse bien	ielikts	συμβιώνω	ταιριάζω	llevarse bien = labi saprasties; συμβιώνω = dzīvot kopā	B2
+47934	vardi	b1:3310	el esclarecimiento	ielikts	διαφώτιση	διαλεύκανση	esclarecimiento = noskaidrošana; διαφώτιση = izglītošana, apgaismošana (vācu „Aufklärung”)	B2
+47977	vardi	b2:1777	sobreponerse a	ielikts	αντέχω	συνέρχομαι από	„atgūties no” = συνέρχομαι (LV bibliotēka); αντέχω = izturēt	B2
+48064	vardi	b1:659	apremiante	ielikts	βιαστικός	πιεστικός	apremiante = pressing = πιεστικός (LV bibliotēka „steidzams”); βιαστικός = steidzīgs (cilvēks)	B2
+48374	vardi	b1:3399	el trabajador temporal	ielikts	προσωρινός βοηθός	προσωρινός εργαζόμενος	trabajador temporal = pagaidu darbinieks; βοηθός = palīgs (vācu „Aushilfe”)	B2
+48397	vardi	b1:3440	estupendamente	ielikts	κουλ	υπέροχα • τέλεια	estupendamente ir apstākļa vārds „lieliski”; κουλ ir slenga īpašības vārds	B2
+48504	vardi	b1:3631	el susto	ielikts	τρόμος	τρομάρα	susto = izbīlis = τρομάρα; τρόμος = šausmas	B2
+48559	vardi	b1:3729	previsiblemente	ielikts	πιθανώς	όπως προβλέπεται	previsiblemente = paredzami; πιθανώς = droši vien	B2
+48663	vardi	b2:98	importunar	ielikts	επιβάλλομαι	ενοχλώ	importunar = to bother, pester = ενοχλώ; επιβάλλομαι = gūt virsroku, uzspiest autoritāti	B2
+48666	vardi	b2:102	el sentido de la proporción	ielikts	αίσθηση του μέτρου • εκτίμηση με το μάτι	αίσθηση του μέτρου	sentido de la proporción = samēra izjūta; otrais = novērtēšana ar acumēru (vācu „Augenmaß”)	B2
+48953	vardi	b2:472	el avance decisivo • la brecha	ielikts	σημαντική ανακάλυψη	καθοριστική πρόοδος	avance decisivo = izrāviens, izšķirošs progress; ανακάλυψη = atklājums	B2
+49154	vardi	b2:796	mullido	ielikts	χνουδωτός	αφράτος • χνουδωτός	mullido = soft, spongy = αφράτος (Vikiv.: soft, frothy)	B2
+49283	vardi	b2:1001	arder sin llama	ielikts	λάμπω	κρυφοκαίω	arder sin llama = gruzdēt; λάμπω = spīdēt	B2
+49304	vardi	b2:1033	sonreír con sorna	ielikts	χαμογελώ ειρωνικά • χαμογελώ πλατιά	χαμογελώ ειρωνικά	sonreír con sorna = izsmejoši; χαμογελώ πλατιά = plati smaidīt (vācu „grinsen”)	B2
+49668	vardi	b2:1531	atrasado • moroso	ielikts	ληξιπρόθεσμος	καθυστερημένος (σε πληρωμή)	moroso = kas kavē maksājumu (cilvēks); ληξιπρόθεσμος saka par parādu	B2
+49850	vardi	b2:1785	replantearse	ielikts	αλλάζω νοοτροπία	αναθεωρώ • επανεξετάζω	replantearse = pārskatīt, pārdomāt no jauna; αλλάζω νοοτροπία = mainīt domāšanas veidu (vācu „umdenken”)	B2
+49904	vardi	b2:1874	el mérito	ielikts	προσφορά • συμβολή	αξία • προσφορά	mérito = merit, worth = αξία; tā trūkst	B2
+49944	vardi	b2:1956	la utilización	ielikts	κατανάλωση	αξιοποίηση	utilización = izmantošana; κατανάλωση = patēriņš	B2
+50168	vardi	b2:2391	añorar	ielikts	λαχταρώ	νοσταλγώ • λαχταρώ	añorar = ilgoties pēc zaudētā, prombūtnē esošā = νοσταλγώ	B2
+50302	vardi	b2:2636	aportar	ielikts	αποφέρω	συνεισφέρω • αποφέρω	aportar = to contribute = συνεισφέρω (Vikiv.)	B2
+50307	vardi	b2:2644	el malvado	ielikts	κακοποιός	αχρείος • κακός	malvado = ļauns cilvēks, nelietis; κακοποιός = noziedznieks	B2
+50624	vardi	c1:275	la prohibición de tránsito	ielikts	διαμετακόμισης	διέλευσης	„caurbraukšanas aizliegums”; διαμετακόμιση = preču tranzīts, διέλευση = caurbraukšana (LV bibliotēka; tāpat rindā 50934)	B2
+50720	vardi	c1:393	las emisiones industriales	ielikts	βιομηχανικά καυσαέρια	βιομηχανικές εκπομπές	emisiones = izmeši = εκπομπές (Vikiv.); καυσαέρια = tikai dūmgāzes, izplūdes gāzes	B2
