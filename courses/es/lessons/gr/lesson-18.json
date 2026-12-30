@@ -278,7 +278,7 @@
       {
        "id": "v.26",
        "es": "la mochila",
-       "lv": "η σάκα (του σχολείου)",
+       "lv": "η σχολική τσάντα",
        "ipa": "λα μοΤΣΙλα"
       },
       {
@@ -435,7 +435,7 @@
       {
        "id": "g4.4",
        "es": "Meto los cuadernos en la mochila.",
-       "lv": "Βάζω τα τετράδια μέσα στη σάκα."
+       "lv": "Βάζω τα τετράδια μέσα στην τσάντα."
       }
      ],
      "id": "g-poner"
@@ -809,7 +809,7 @@
       {
        "id": "t.12",
        "type": "translate",
-       "lv": "Ο μαθητής βάζει τα τετράδια μέσα στη σάκα.",
+       "lv": "Ο μαθητής βάζει τα τετράδια μέσα στην τσάντα.",
        "es": "El alumno mete los cuadernos en la mochila."
       },
       {
@@ -821,7 +821,7 @@
       {
        "id": "t.14",
        "type": "translate",
-       "lv": "Τα τετράδια είναι τώρα μέσα στη σάκα.",
+       "lv": "Τα τετράδια είναι τώρα μέσα στην τσάντα.",
        "es": "Los cuadernos están ahora en la mochila.",
        "also": [
         "Ahora los cuadernos están en la mochila."

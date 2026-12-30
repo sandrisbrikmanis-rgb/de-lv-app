@@ -726,13 +726,13 @@
       {
        "id": "t.1",
        "type": "translate",
-       "lv": "Όλα τα τετράδια είναι μέσα στη σάκα.",
+       "lv": "Όλα τα τετράδια είναι μέσα στην τσάντα.",
        "es": "Todos los cuadernos están en la mochila."
       },
       {
        "id": "t.2",
        "type": "translate",
-       "lv": "Βγάζω τα τετράδια από τη σάκα.",
+       "lv": "Βγάζω τα τετράδια από την τσάντα.",
        "es": "Saco los cuadernos de la mochila."
       },
       {
@@ -753,7 +753,7 @@
       {
        "id": "t.5",
        "type": "translate",
-       "lv": "Βγάζω τον κουβά από το υπόγειο.",
+       "lv": "Ανεβάζω τον κουβά από το υπόγειο.",
        "es": "Subo el cubo del sótano.",
        "also": [
         "Saco el cubo del sótano."

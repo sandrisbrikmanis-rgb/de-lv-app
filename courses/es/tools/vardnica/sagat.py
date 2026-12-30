@@ -58,7 +58,7 @@ def liec(r):
         elif v in(1,2) and V.db['formas']:
             fs=[]
             for q in V.lem(w)[1:3]:fs+=[V.low(a) for (a,) in V.db['formas'].execute('select f from formas join lemmas on lemmas.id=formas.l where lemmas.l=?',(q,)) if ' ' not in a]
-            fs=[a for a in dict.fromkeys(fs) if a!=V.low(w) and a[:2]==V.low(w)[:2] and a[-1:]!=w[-1:] and ('K' in V.rakst(a) or l=='en' and 'H' in V.rakst(a))]
+            fs=[a for a in dict.fromkeys(fs) if a!=V.low(w) and a[:2]==V.low(w)[:2] and a[-1:]!=w[-1:]];rnd.shuffle(fs);fs=[a for a in fs[:12 if l=='tr' else None] if ('K' in V.rakst(a) or l=='en' and 'H' in V.rakst(a))]
             if fs:return w,rnd.choice(fs),'locījums'
         elif v==3:
             o=[q for q in cand if q[0]!=r[0] and len(V.toks(q[6]))>=3];q=rnd.choice(o);y=[z for z in V.toks(q[6]) if len(z)>=5 and z[0].islower() and z[-1]==w[-1] and z not in t]
