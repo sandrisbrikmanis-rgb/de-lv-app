@@ -2,7 +2,11 @@
 rindas.json: [nr, fails, atslēga, veids, spāņu, latviešu, tulkojums]; fails: k-NN | mx | gram | vardi"""
 import sys;from pam import *
 l=sys.argv[1];V=Val(l);O=D+l+'/d2/';os.makedirs(O,exist_ok=True);R=[]
+SK=set()
 def add(f,k,t,es,lv,tr):
+    if f=='mx':
+        if tr in SK:return
+    else:SK.add(tr);SK.add(tr.replace('*','').replace('_',''))
     if tr and tr!=lv:R.append([len(R)+1,f,k,t,es,lv,tr])
 def bl(p):return [b.rstrip('\n').split('\n') for b in re.split(r'(?m)^(?=@ )',open(p,encoding='utf8').read()) if b.startswith('@ ')]
 N=ES+'cards/nozimes/';PARI=[]
@@ -44,7 +48,7 @@ C=collections.OrderedDict()
 for r in R:
     for w in V.toks(r[6]):
         if len(w)>1:C.setdefault(w,[]).append(r[0])
-V.hun(list(C)+[w.lower() for w in C]);a=[];ku=V.kurss()
+V.hun(list(C)+[w.lower() for w in C]);a=[];hf=0;ku=V.kurss()
 for w,n in C.items():
     q=V.low(w)
     if q in ku or q in KN or any(x[0] for x in V.lib.get(q,())):continue
@@ -52,12 +56,13 @@ for w,n in C.items():
     s=V.rakst(w)
     # forma no pārbaudīta pamatvārda (locījumu tabula) = zināma
     if 'F' in s and any(x in ku or x in KN or any(y[0] for y in V.lib.get(x,())) for x in V.lem(w)[1:]):continue
+    if 'H' in s and 'F' in s:hf+=1;continue  # rakstība UN locījumu tabula to zina
     a.append(('1-NAV' if not s else '2-H' if s=='H' else '3-HF' if 'H' in s else '4-F',w,n))
 a.sort(key=lambda x:x[0])
 with open(O+'rakst.tsv','w') as f:
     f.write('grupa\tvārds\tvietas\tkur\tspāņu | latviešu | tulkojums\tskaidrojums\n')
     for g,w,n in a:
-        r=T[n[0]];t=clean(r[6]);i=t.find(w);f.write('\t'.join([g,w,','.join(map(str,n[:4]))+('…%d'%len(n) if len(n)>4 else ''),r[1],f'{r[4][:60]} | {"" if r[4] else clean(r[5])[:90]} | {t[max(0,i-45):i+len(w)+45]}',V.sk(w)[:160]])+'\n')
+        r=T[n[0]];t=clean(r[6]);i=t.find(w);f.write('\t'.join([g,w,','.join(map(str,n[:4]))+('…%d'%len(n) if len(n)>4 else ''),r[1],f'{r[4][:45]} | {"" if r[4] else clean(r[5])[:60]} | {t[max(0,i-32):i+len(w)+28]}',V.sk(w)[:80]])+'\n')
 # nozīmes: virsraksti, C vārdi, vārdu saraksts
 q=0;b=[]
 for r in R:
@@ -75,5 +80,5 @@ for r in R:
     if ok<len(P):b.append((r,ok))
 with open(O+'noz.tsv','w') as f:
     f.write('nr\tfails\tspāņu\tlatviešu\ttulkojums\tspāņu vārds angliski\ttulkojuma vārdi avotos\n')
-    for r,ok in b:f.write('\t'.join([str(r[0]),r[1],r[4],r[5],r[6],' | '.join(x for e in re.split(r' • |, ',r[4]) for x in es_en(e)[:3])[:150],' ¦ '.join(filter(None,(V.sk(w,60) for w in V.toks(r[6])[:3])))[:170]])+'\n')
-print(l,'rindas',len(R),collections.Counter(r[1][:2] for r in R),'vārdi',len(C),'rakst',collections.Counter(x[0] for x in a),os.path.getsize(O+'rakst.tsv')//1000,'KB; nozīmes',q,'jāskatās',len(b),os.path.getsize(O+'noz.tsv')//1000,'KB')
+    for r,ok in b:f.write('\t'.join([str(r[0]),r[1],r[4],r[5],r[6],' | '.join(x for e in re.split(r' • |, ',r[4]) for x in es_en(e)[:3])[:100],' ¦ '.join(filter(None,(V.sk(w,60) for w in V.toks(r[6])[:3])))[:110]])+'\n')
+print(l,'rindas',len(R),collections.Counter(r[1][:2] for r in R),'vārdi',len(C),'rakst',collections.Counter(x[0] for x in a),'H+F izlaisti',hf,os.path.getsize(O+'rakst.tsv')//1000,'KB; nozīmes',q,'jāskatās',len(b),os.path.getsize(O+'noz.tsv')//1000,'KB')
