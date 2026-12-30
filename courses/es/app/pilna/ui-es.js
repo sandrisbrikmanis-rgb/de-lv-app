@@ -61,3 +61,24 @@ function esRenderVariantSwitch() {
   const names = window.ES_NAMES[window.AppLanguageContext.getNativeLanguage()];
   box.innerHTML = ["es", "mx"].map((v, i) => `<button type="button" data-v="${v}" aria-pressed="${window.EsVariant.get() === v}">${escapeHtml(names[i])}</button>`).join("");
 }
+/* dzīvnieka foto turpinās virs pogām: katrai pogai ieraksta, kur fonā atrodas attēls */
+function fonsUzPogam() {
+  const f = document.querySelector("img.mh-eagle"); if (!f) return;
+  const r = f.getBoundingClientRect(); if (!r.width || !r.height) return;
+  document.querySelectorAll("#homeMenuScreen .menu-button-container button").forEach((b) => {
+    const k = b.getBoundingClientRect(), s = b.style;
+    s.setProperty("--fx", (r.left - k.left - b.clientLeft) + "px"); s.setProperty("--fy", (r.top - k.top - b.clientTop) + "px");
+    s.setProperty("--fw", r.width + "px"); s.setProperty("--fh", r.height + "px");
+  });
+  document.documentElement.dataset.fons = "1";
+}
+(function () {
+  let gaida = 0; const velak = () => { if (!gaida) gaida = requestAnimationFrame(() => { gaida = 0; fonsUzPogam(); }); };
+  const sakt = () => {
+    const f = document.querySelector("img.mh-eagle"), m = document.getElementById("mainMenuButtons"); if (!f || !m) return;
+    f.addEventListener("load", velak); window.addEventListener("resize", velak); window.addEventListener("scroll", velak, { passive: true, capture: true });
+    if (window.ResizeObserver) { const o = new ResizeObserver(velak); o.observe(f); o.observe(m); }
+    new MutationObserver(velak).observe(m, { childList: true }); velak();
+  };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", sakt); else sakt();
+})();
