@@ -3449,13 +3449,13 @@
   "level": "B1",
   "es": "el hábito",
   "type": "POLY",
-  "translation": "Alışkanlık • Cüppe (rahip, rahibe)",
+  "translation": "Alışkanlık • Cübbe (rahip, rahibe)",
   "forms": [
    "hábito",
    "hábitos"
   ],
   "explanation": [
-   "Temel anlam: hábito, düzenli olarak yapılan bir alışkanlıktır; manastırda ise rahibin ya da rahibenin giydiği cüppedir.",
+   "Temel anlam: hábito, düzenli olarak yapılan bir alışkanlıktır; manastırda ise rahibin ya da rahibenin giydiği cübbedir.",
    "Alışkanlık için tener el hábito de ve bir fiil kullanılır: tener el hábito de leer.",
    "Çoğulu los hábitos olur: hábitos sanos — sağlıklı alışkanlıklar."
   ],
@@ -3466,7 +3466,7 @@
    },
    {
     "es": "El monje lleva un hábito marrón.",
-    "lv": "Rahip kahverengi bir cüppe giyiyor."
+    "lv": "Rahip kahverengi bir cübbe giyiyor."
    },
    {
     "es": "Quiero cambiar mis hábitos.",
@@ -3474,7 +3474,7 @@
    },
    {
     "es": "La monja se quitó el hábito.",
-    "lv": "Rahibe cüppesini çıkardı."
+    "lv": "Rahibe cübbesini çıkardı."
    },
    {
     "es": "Fumar es un mal hábito.",
@@ -3499,8 +3499,8 @@
    }
   ],
   "tip": [
-   "Monje ya da monja ile cüppe, bueno, malo ya da sano ile alışkanlık demektir.",
-   "El hábito no hace al monje atasözü şu demektir: İnsanı rahip yapan cüppe değildir, yani görünüş aldatabilir."
+   "Monje ya da monja ile cübbe, bueno, malo ya da sano ile alışkanlık demektir.",
+   "El hábito no hace al monje atasözü şu demektir: İnsanı rahip yapan cübbe değildir, yani görünüş aldatabilir."
   ],
   "important": [
    "Bir halkın geleneği la costumbre olur, el hábito değil.",
@@ -3514,7 +3514,7 @@
      ],
      "purple": [
       "alışkanlıktır",
-      "cüppedir"
+      "cübbedir"
      ]
     },
     {
@@ -3557,7 +3557,7 @@
      },
      "lv": {
       "purple": [
-       "cüppe"
+       "cübbe"
       ]
      }
     },
@@ -3581,7 +3581,7 @@
      },
      "lv": {
       "purple": [
-       "cüppesini"
+       "cübbesini"
       ]
      }
     },
@@ -3649,7 +3649,7 @@
       "sano"
      ],
      "purple": [
-      "cüppe",
+      "cübbe",
       "alışkanlık"
      ]
     },
@@ -3658,7 +3658,7 @@
       "El hábito no hace al monje"
      ],
      "purple": [
-      "cüppe"
+      "cübbe"
      ]
     }
    ],
@@ -8270,7 +8270,7 @@
   "level": "B1",
   "es": "dominar",
   "type": "POLY",
-  "translation": "Hükmetmek • Çok iyi bilmek • Dizginlemek • Tepeden bakmak",
+  "translation": "Hükmetmek • Çok iyi bilmek • Dizginlemek • Yüksekten hâkim olmak",
   "forms": [
    "dominar",
    "domina",
@@ -8280,7 +8280,7 @@
   "explanation": [
    "Temel anlam: dominar, birine ya da bir yere hükmetmektir; bir dil ya da meslek için ise çok iyi bilmek demektir.",
    "Öfke, korku ya da hayvan için dizginlemek, dominarse ise kendini tutmak demektir.",
-   "Dağ, kule ya da kale için dominar çevreye tepeden bakmak demektir."
+   "Dağ, kule ya da kale için dominar çevreye yüksekten hâkim olmak demektir."
   ],
   "examples": [
    {
@@ -8297,7 +8297,7 @@
    },
    {
     "es": "El castillo domina el pueblo.",
-    "lv": "Kale köye tepeden bakıyor."
+    "lv": "Kale köye yüksekten hâkim."
    },
    {
     "es": "Quiero dominar el español.",
@@ -8322,7 +8322,7 @@
    }
   ],
   "tip": [
-   "Idioma, técnica ya da tema ile çok iyi bilmek, miedo ya da caballo ile dizginlemek, castillo ya da torre ile tepeden bakmak demektir.",
+   "Idioma, técnica ya da tema ile çok iyi bilmek, miedo ya da caballo ile dizginlemek, castillo ya da torre ile yüksekten hâkim olmak demektir.",
    "Dominante sıfatı „baskın” demektir: el color dominante."
   ],
   "important": [
@@ -8354,7 +8354,7 @@
       "dominar"
      ],
      "purple": [
-      "tepeden bakmak"
+      "yüksekten hâkim olmak"
      ]
     }
    ],
@@ -8403,7 +8403,7 @@
      },
      "lv": {
       "purple": [
-       "tepeden bakıyor"
+       "yüksekten hâkim"
       ]
      }
     },
@@ -8474,7 +8474,7 @@
      "purple": [
       "çok iyi bilmek",
       "dizginlemek",
-      "tepeden bakmak"
+      "yüksekten hâkim olmak"
      ]
     },
     {

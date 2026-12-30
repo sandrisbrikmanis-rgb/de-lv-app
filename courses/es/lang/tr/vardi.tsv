@@ -124,7 +124,7 @@ a1:627	A1	vierte	cuarto	dördüncü • oda	LAB
 a2:1527	A2	Viertel	la cuarta parte	çeyrek • dörtte bir	DE
 a1:264	A1	Hals	el cuello	boyun • yaka	LAB
 a1:641	A1	warm	cálido	sıcak • ılık	DE
-b2:920	B2	gemütvoll	cordial • acogedor	sıcakkanlı • içten	DE
+b2:920	B2	gemütvoll	cordial • acogedor	sıcakkanlı • sıcak (ortam)	DE
 a1:57	A1	aus	de	-den • içinden	DE
 a1:661	A1	wieder	otra vez	yine • tekrar	DE
 a1:701	A1	noch mal	una vez más	bir daha • tekrar	DE
@@ -187,7 +187,7 @@ c1:5	C1	nachvollziehen	seguir el razonamiento	mantığını takip etmek • anla
 a1:128	A1	dann	entonces	sonra • o zaman	DE
 a2:319	A2	damals	por aquel entonces	o zaman • o zamanlar	DE
 a1:511	A1	schicken	mandar	göndermek • emretmek	LAB
-b1:2596	B1	senden	enviar	göndermek • yayınlamak	DE
+b1:2596	B1	senden	enviar	göndermek • yollamak	DE
 b1:77	B1	absenden	remitir	göndermek • yollamak	DE
 a1:179	A1	Fehler	el error	hata • yanlış	DE
 b1:1398	B1	Irrtum	la equivocación	yanılgı • hata	DE
@@ -430,7 +430,7 @@ a1:178	A1	Februar	el febrero	şubat	DE
 a1:180	A1	Fenster	la ventana	pencere	DE
 a1:181	A1	Wochenende	el fin de semana	hafta sonu	DE
 a1:182	A1	Fernseher	el televisor	televizyon	DE
-a1:184	A1	fett	graso	yağlı • şişman	DE
+a1:184	A1	fett	graso	yağlı	DE
 a1:185	A1	Film	la película	film	DE
 a1:186	A1	Filzstift	el rotulador	keçeli kalem	DE
 a1:188	A1	Finger	el dedo	parmak	DE
@@ -905,7 +905,7 @@ a2:1653	A2	beantworten	contestar	cevaplamak	DE
 b1:832	B1	erwidern	replicar	yanıt vermek • karşılık vermek	DE
 a1:35	A1	Antwort	la respuesta	cevap • yanıt	DE
 b1:3625	B1	Rückmeldung	los comentarios	yorumlar • geri bildirim	LAB
-b1:377	B1	Bescheid	el aviso • la respuesta	bilgi • cevap	DE
+b1:377	B1	Bescheid	el aviso • la respuesta	duyuru • cevap	DE
 a1:338	A1	Kleidung	la ropa	giysi • kıyafet	DE
 a2:810	A2	Kleidung	la vestimenta	giysi • kıyafet	DE
 a1:498	A1	rosa	rosa	pembe • gül	LAB
@@ -935,7 +935,7 @@ b2:1650	B2	sofern	siempre que	eğer • yeter ki	DE
 a1:294	A1	immer	siempre	her zaman • daima	DE
 b1:2745	B1	stets	en todo momento	her zaman • daima	DE
 a1:75	A1	bedeuten	significar	anlamına gelmek • demek	DE
-a1:368	A1	leise	silencioso	sessiz • alçak sesle	DE
+a1:368	A1	leise	silencioso	sessiz • sakin	DE
 b1:1514	B1	klanglos	apagado	boğuk • donuk	LAB
 a1:155	A1	einfach	sencillo	basit • kolay	DE
 b2:2613	B2	simpel	simple	basit	DE
@@ -971,8 +971,8 @@ a1:435	A1	nehmen	coger	almak • yakalamak	LAB
 b2:638	B2	entnehmen	extraer • deducir	çıkarmak • sonuç çıkarmak	LAB
 a1:42	A1	Arbeit	el trabajo	iş	DE
 a2:732	A2	Job	el trabajo temporal	geçici iş	LAB
-a1:111	A1	bringen	traer	getirmek • götürmek	DE
-a2:9	A2	bringen	traer • entregar	getirmek • götürmek	DE
+a1:111	A1	bringen	traer	getirmek	DE
+a2:9	A2	bringen	traer • entregar	getirmek • teslim etmek	DE
 a1:780	A1	überweisen	transferir	havale etmek	DE
 b2:1778	B2	übertragen	transmitir • traducir	aktarmak • yayınlamak • çevirmek	LAB
 a1:579	A1	Straßenbahn	el tranvía	tramvay	DE
@@ -1028,8 +1028,8 @@ a2:29	A2	Aktivität	la actividad	etkinlik • faaliyet	DE
 b1:2848	B1	Tätigkeit	la labor	faaliyet • iş	DE
 a2:28	A2	aktiv	activo	aktif • etkin	DE
 a2:30	A2	aktuell	actual	güncel	DE
-a2:1616	A2	zurzeit	actualmente	şu anda • şimdilik	DE
-b1:1898	B1	momentan	en este momento	şu anda • şimdilik	DE
+a2:1616	A2	zurzeit	actualmente	şu anda • günümüzde	DE
+b1:1898	B1	momentan	en este momento	şu anda • bu anda	DE
 b2:2660	B2	derzeit	en la actualidad	şu anda	DE
 a2:48	A2	anklagen	acusar	suçlamak	DE
 c1:233	C1	beschuldigen	inculpar	suçlamak • itham etmek	DE
@@ -1059,7 +1059,7 @@ a2:1293	A2	sich freuen	alegrarse	sevinmek	DE
 a2:209	A2	Baumwolle	el algodón	pamuk	DE
 a2:725	A2	je	alguna vez	hiç • bir kez	LAB
 a2:384	A2	einige	algunos	birkaç • bazı	DE
-b1:839	B1	etliche	unos cuantos	birkaç • epeyce	DE
+b1:839	B1	etliche	unos cuantos	birkaç • birkaç tane	DE
 a2:716	A2	irgendein	alguno	herhangi bir • bir	DE
 a2:96	A2	Atem	el aliento	nefes	DE
 b1:1206	B1	Hauch	el soplo	nefes • esinti	DE
@@ -1134,7 +1134,7 @@ a2:186	A2	Badminton	el bádminton	badminton	DE
 a2:726	A2	jedes Mal	cada vez	her seferinde	DE
 b1:3522	B1	jeweils	en cada ocasión	her seferinde	DE
 a2:456	A2	fallen	caer	düşmek	DE
-b2:622	B2	entfallen	omitirse • olvidarse	iptal edilmek • akıldan çıkmak	DE
+b2:622	B2	entfallen	omitirse • olvidarse	atlanmak • akıldan çıkmak	DE
 a2:670	A2	hinfallen	caerse	düşmek	DE
 a2:1197	A2	Schachtel	la caja	kutu • kasa	LAB
 a2:772	A2	Kasse	la caja • la taquilla	kasa	DE
@@ -1160,7 +1160,7 @@ b2:2107	B2	wechseln	cambiar • sustituir	değiştirmek • bozdurmak	DE
 a2:1302	A2	sich umziehen	cambiarse de ropa	üstünü değiştirmek	DE
 a2:36	A2	Änderung	la modificación	değişiklik	DE
 b1:3039	B1	Veränderung	el cambio	değişiklik • değişim	DE
-a2:63	A2	anstecken	prender • contagiar	iğneyle tutturmak • takmak	DE
+a2:63	A2	anstecken	prender • contagiar	iğneyle tutturmak • tutuşturmak • bulaştırmak	DE
 a2:64	A2	ansteckend	contagioso • infeccioso	bulaşıcı	DE
 a2:67	A2	anstrengend	agotador • estresante	yorucu	DE
 a2:68	A2	Antibiotikum	el antibiótico	antibiyotik	DE
@@ -1182,9 +1182,9 @@ a2:97	A2	atemlos	sin aliento	nefes nefese	DE
 a2:98	A2	athletisch	atlético	atletik	DE
 a2:99	A2	Atom	el átomo	atom	DE
 a2:102	A2	auf die Schulter klopfen	dar una palmada en el hombro	omzuna vurmak	DE
-a2:104	A2	auf jeden Fall	en cualquier caso	her durumda • kesinlikle	DE
+a2:104	A2	auf jeden Fall	en cualquier caso	her durumda • her hâlükârda	DE
 a2:105	A2	auf und ab	de un lado a otro • arriba y abajo	bir ileri bir geri • bir aşağı bir yukarı	DE
-a2:109	A2	aufeinander	uno sobre otro	üst üste • birbirine	DE
+a2:109	A2	aufeinander	uno sobre otro	üst üste • birbirinin üstüne	DE
 a2:110	A2	Aufenthalt	la estancia	kalış • ikamet	DE
 a2:111	A2	auffallen	llamar la atención	göze çarpmak	DE
 a2:114	A2	Aufgabe	la tarea	görev • ödev	DE
@@ -1341,7 +1341,7 @@ a2:436	A2	Essig	el vinagre	sirke	DE
 a2:438	A2	Etikett	la etiqueta	etiket	DE
 a2:440	A2	Eule	el búho	baykuş	DE
 a2:443	A2	Fabrik	la fábrica	fabrika	DE
-a2:444	A2	Fach	el compartimento • la asignatura	bölme • göz	DE
+a2:444	A2	Fach	el compartimento • la asignatura	bölme • ders	DE
 a2:445	A2	Fächer	el abanico	yelpaze	DE
 a2:448	A2	Fähre	el ferri	feribot • vapur	DE
 a2:449	A2	Fahrer	el conductor	sürücü • şoför	DE
@@ -1416,7 +1416,7 @@ a2:577	A2	Geografie	la geografía	coğrafya	DE
 a2:578	A2	Gepäck	el equipaje	bagaj	DE
 a2:579	A2	gerade	recto	düz • doğru	DE
 a2:582	A2	Geschenk	el regalo	hediye	DE
-a2:583	A2	Geschirr	la vajilla	bulaşık • tabak çanak	DE
+a2:583	A2	Geschirr	la vajilla	tabak çanak • yemek takımı	DE
 a2:584	A2	Geschmack	el sabor • el gusto	tat • zevk	DE
 a2:585	A2	Geschwister	los hermanos y hermanas	kardeşler	DE
 a2:586	A2	Gesetz	la ley	kanun • yasa	DE
@@ -1617,9 +1617,9 @@ a2:920	A2	Matratze	el colchón	şilte • yatak	DE
 a2:922	A2	Mayonnaise	la mayonesa	mayonez	DE
 a2:925	A2	mehrere	varios	birkaç • çeşitli	DE
 a2:926	A2	mehrmals	varias veces	birkaç kez • defalarca	DE
-a2:928	A2	meist	por lo general	en çok • çoğu zaman	DE
+a2:928	A2	meist	por lo general	genellikle • çoğu zaman	DE
 a2:929	A2	meistens	generalmente	genellikle • çoğunlukla	DE
-a2:930	A2	Meister	el maestro	usta • şampiyon	DE
+a2:930	A2	Meister	el maestro	usta • üstat	DE
 a2:932	A2	Melone	el melón	kavun	DE
 a2:934	A2	Menü	el menú	menü • yemek listesi	DE
 a2:935	A2	merken	notar • memorizar	fark etmek • aklında tutmak	DE
@@ -1685,7 +1685,7 @@ b1:3141	B1	völlig	completamente	tamamen • büsbütün	DE
 b2:468	B2	durchaus	enteramente	tamamen • büsbütün	LAB
 a2:1108	A2	prüfen	examinar	kontrol etmek • denetlemek	DE
 b1:3788	B1	überprüfen	verificar	kontrol etmek	DE
-a2:574	A2	gemeinsam	común	ortak • birlikte	DE
+a2:574	A2	gemeinsam	común	ortak • müşterek	DE
 a2:592	A2	gewöhnlich	corriente	olağan • sıradan	DE
 b1:2962	B1	üblich	usual	olağan • alışılmış	DE
 a2:321	A2	damit	con eso	bununla • onunla	DE
@@ -1704,7 +1704,7 @@ b1:373	B1	Berührung	el roce	dokunuş • temas	DE
 a2:433	A2	erzählen	contar	anlatmak • saymak	LAB
 a2:1062	A2	Passwort	la contraseña	şifre • parola	DE
 b2:1426	B2	Parole	la contraseña • la consigna	parola • slogan	DE
-a2:65	A2	anstellen	encender • contratar	açmak • çalıştırmak	DE
+a2:65	A2	anstellen	encender • contratar	açmak • işe almak	DE
 b2:2342	B2	engagieren	contratar	işe almak • tutmak	LAB
 a2:587	A2	Gespräch	la conversación	konuşma • sohbet	DE
 b1:3705	B1	Unterhaltung	la charla	sohbet	DE
@@ -1736,7 +1736,7 @@ b2:1197	B2	Korps	el cuerpo de ejército	kolordu	LAB
 a2:1335	A2	sorgen	ocuparse de	ilgilenmek • bakmak	LAB
 b1:2098	B1	pflegen	cuidar	bakmak • özen göstermek	DE
 b1:2506	B1	schonen	preservar	korumak • muhafaza etmek	LAB
-a2:1254	A2	Schuld	la culpa	suç • borç • sorumluluk	DE
+a2:1254	A2	Schuld	la culpa	suç • kabahat • sorumluluk	DE
 b1:2525	B1	Schuld	tener la culpa	suçlu olmak • kabahatli olmak	LAB
 a2:646	A2	heilen	curar	iyileştirmek • tedavi etmek	DE
 b1:1677	B1	kurieren	sanar	iyileştirmek • iyileşmek	LAB
@@ -1772,7 +1772,7 @@ a2:1647	A2	ausruhen	descansar	dinlenmek	DE
 b1:2222	B1	rasten	hacer un alto	mola vermek • dinlenmek	DE
 b1:2353	B1	ruhen	reposar	dinlenmek	DE
 a2:659	A2	herunterladen	descargar	indirmek • boşaltmak	LAB
-a2:145	A2	auftauen	descongelar	buzunu çözmek • erimek	DE
+a2:145	A2	auftauen	descongelar	buzunu çözmek • eritmek	DE
 a2:235	A2	beschreiben	describir	tarif etmek • betimlemek	DE
 b1:2432	B1	schildern	relatar	anlatmak • betimlemek	DE
 b2:1796	B2	umschreiben	parafrasear • reescribir	başka sözlerle anlatmak • tarif etmek	DE
@@ -1800,7 +1800,7 @@ a2:539	A2	führen	guiar	yol göstermek • rehberlik etmek • yönlendirmek	LAB
 a2:878	A2	leiten	dirigir	yönetmek • yönlendirmek	DE
 b1:1762	B1	lenken	manejar	kullanmak • idare etmek • yönetmek	LAB
 b1:409	B1	betreiben	gestionar	yönetmek • işletmek	LAB
-b1:98	B1	adressieren	dirigir a	adres yazmak	DE
+b1:98	B1	adressieren	dirigir a	-e hitaben yazmak • -e yöneltmek	DE
 a2:1290	A2	sich entschuldigen	disculparse	özür dilemek	DE
 b1:3339	B1	sich entschuldigen	pedir disculpas	özür dilemek	DE
 a2:1401	A2	Streit	la discusión	kavga • tartışma	DE
@@ -2020,7 +2020,7 @@ a2:990	A2	Nähe	la proximidad	yakınlık • civar	DE
 a2:991	A2	nähen	coser	dikmek	DE
 a2:992	A2	näher	más cercano	daha yakın	DE
 a2:994	A2	Nahrungsmittel	el producto alimenticio	gıda ürünü • besin maddesi	LAB
-a2:995	A2	nämlich	a saber	yani • çünkü	DE
+a2:995	A2	nämlich	a saber	yani • şöyle ki	DE
 a2:996	A2	naschen	comer dulces	tatlı yemek • atıştırmak	LAB
 a2:998	A2	Nebel	la niebla	sis	DE
 a2:999	A2	nebeneinander	uno al lado del otro	yan yana	DE
@@ -2037,7 +2037,7 @@ a2:1014	A2	niesen	estornudar	hapşırmak	DE
 a2:1015	A2	nirgends	en ningún sitio	hiçbir yerde	DE
 a2:1017	A2	Norden	el norte	kuzey	DE
 a2:1019	A2	notieren	anotar	not etmek • not almak	DE
-a2:1027	A2	Nuss	la nuez	fındık • ceviz	DE
+a2:1027	A2	Nuss	la nuez	ceviz	DE
 a2:1032	A2	Obstbaum	el árbol frutal	meyve ağacı	DE
 a2:1037	A2	Öffnungszeit	el horario de apertura	çalışma saatleri • açılış saati	DE
 a2:1038	A2	Öl	el aceite • el petróleo	yağ • petrol	DE
@@ -2091,7 +2091,7 @@ a2:1112	A2	Puppe	la muñeca	oyuncak bebek	DE
 a2:1113	A2	Putzfrau	la limpiadora	temizlikçi kadın	DE
 a2:1114	A2	Quadrat	el cuadrado	kare	DE
 a2:1116	A2	Quark	el requesón	lor peyniri	DE
-a2:1118	A2	Rad	la rueda	tekerlek • bisiklet	DE
+a2:1118	A2	Rad	la rueda	tekerlek	DE
 a2:1119	A2	radieren	borrar	silmek	LAB
 a2:1120	A2	Radieschen	el rábano	kırmızıturp	DE
 a2:1122	A2	Rasen	el césped	çim • çimen	DE
@@ -2117,7 +2117,7 @@ a2:1155	A2	Reparatur	la reparación	tamir • onarım	DE
 a2:1163	A2	riechen	oler	kokmak • koklamak	DE
 a2:1164	A2	Rindfleisch	la carne de vacuno	sığır eti	DE
 a2:1165	A2	Ring	el anillo	yüzük • halka	DE
-a2:1166	A2	Rock	la falda	etek • ceket	DE
+a2:1166	A2	Rock	la falda	etek	DE
 a2:1167	A2	rodeln	deslizarse en trineo	kızakla kaymak	DE
 a2:1168	A2	Roggenbrot	el pan de centeno	çavdar ekmeği	DE
 a2:1169	A2	roh	crudo	çiğ	DE
@@ -2156,7 +2156,7 @@ a2:1216	A2	Schere	las tijeras	makas	DE
 a2:1220	A2	Schiff	el barco	gemi	DE
 a2:1221	A2	Schild	el letrero • la placa	tabela • levha • plaka	LAB
 a2:1222	A2	Schinken	el jamón	jambon	DE
-a2:1226	A2	Schlagsahne	la nata para montar	krem şanti	DE
+a2:1226	A2	Schlagsahne	la nata para montar	çırpmalık krema	DE
 a2:1227	A2	Schlange	la serpiente • la cola	yılan • kuyruk	DE
 a2:1232	A2	Schlitten	el trineo	kızak	DE
 a2:1233	A2	Schlittschuh	el patín de hielo	paten	DE
@@ -2182,7 +2182,7 @@ a2:1265	A2	schwierig	difícil	zor	DE
 a2:1267	A2	Schwimmer	el nadador	yüzücü	DE
 a2:1268	A2	schwitzen	sudar	terlemek	DE
 a2:1269	A2	See	el lago	göl	DE
-a2:1271	A2	Seilspringen	saltar a la comba	ip atlama	DE
+a2:1271	A2	Seilspringen	saltar a la comba	ip atlamak	DE
 a2:1272	A2	seitdem	desde entonces	o zamandan beri	DE
 a2:1273	A2	Sekretär	el secretario	sekreter	DE
 a2:1274	A2	selbst	mismo	kendisi • bizzat	DE
@@ -2241,7 +2241,7 @@ a2:1374	A2	Stehlampe	la lámpara de pie	lambader	DE
 a2:1377	A2	Stein	la piedra	taş	DE
 a2:1380	A2	sterben	morir	ölmek	DE
 a2:1382	A2	Stiefel	la bota	çizme • bot	DE
-a2:1385	A2	Stimme	la voz	ses • oy	DE
+a2:1385	A2	Stimme	la voz	ses	DE
 a2:1386	A2	stimmen	cuadrar • ser correcto	tutmak (hesap) • doğru olmak	LAB
 a2:1387	A2	stinken	apestar	kötü kokmak	DE
 a2:1389	A2	Stock	el bastón	baston • değnek	DE
@@ -2471,8 +2471,8 @@ b1:56	B1	Abitur	el examen final de bachillerato	lise bitirme sınavı	DE
 b1:57	B1	Abiturient	el/la bachiller	lise mezunu	DE
 b1:58	B1	Abkürzung	la abreviatura	kısaltma	DE
 b1:62	B1	ablenken	distraer	dikkat dağıtmak	DE
-b1:65	B1	Ablösung	la sustitución	nöbet değişimi • değiştirme	DE
-b1:69	B1	abreißen	demoler	yıkmak • koparmak	DE
+b1:65	B1	Ablösung	la sustitución	değiştirme • yerine koyma	DE
+b1:69	B1	abreißen	demoler	yıkmak	DE
 b1:70	B1	Absatz	el párrafo	paragraf	DE
 a2:1035	A2	Ofen	la estufa	soba • ısıtıcı	LAB
 a2:183	A2	Backofen	el horno	fırın	DE
@@ -2513,14 +2513,14 @@ b2:216	B2	bestrahlen	irradiar • iluminar	ışınlamak • aydınlatmak	DE
 a2:1567	A2	wegfahren	irse en un vehículo	araçla gitmek • ayrılmak	LAB
 a2:514	A2	fortgehen	marcharse	gitmek • uzaklaşmak	DE
 b1:49	B1	abgehen	irse	ayrılmak • çıkmak	DE
-a2:758	A2	Kanne	la jarra	sürahi • demlik	DE
+a2:758	A2	Kanne	la jarra	sürahi • testi	DE
 b1:1470	B1	Karaffe	la garrafa	damacana • sürahi	LAB
 b1:1647	B1	Krug	el jarro	testi • sürahi	DE
 a2:369	A2	eben	hace un momento	az önce • demin	DE
 b1:1071	B1	gerecht	justo	adil	DE
 b1:3468	B1	fair	honrado	dürüst • namuslu	LAB
 a2:882	A2	Leser	el lector	okur • okuyucu	DE
-b2:1239	B2	Lektor	el lector • el editor	okutman	DE
+b2:1239	B2	Lektor	el lector • el editor	okutman • editör	DE
 a2:1575	A2	weit	lejano • amplio	uzak • geniş	DE
 a2:118	A2	aufheben	levantar • anular	kaldırmak • iptal etmek	LAB
 a2:643	A2	heben	levantar	kaldırmak	DE
@@ -2635,7 +2635,7 @@ b1:1147	B1	Grillrost	la parrilla	ızgara	DE
 a2:1429	A2	Teil	la parte • la pieza	parça • kısım • bölüm	DE
 a2:947	A2	mitmachen	participar	katılmak	DE
 b1:2869	B1	teilnehmen	tomar parte	katılmak	DE
-b2:1332	B2	mitwirken	colaborar	katılmak • katkıda bulunmak	DE
+b2:1332	B2	mitwirken	colaborar	iş birliği yapmak • katkıda bulunmak	DE
 b2:2454	B2	mitspielen	jugar con otros	başkalarıyla oynamak • oyuna katılmak	LAB
 a2:1060	A2	Passagier	el pasajero	yolcu	DE
 b1:3168	B1	vorübergehen	pasar de largo	yanından geçmek • geçip gitmek	DE
@@ -2838,7 +2838,7 @@ b1:93	B1	Agentur	la agencia	ajans	DE
 b1:94	B1	Abwesenheit	la ausencia	yokluk • devamsızlık	DE
 b1:95	B1	abziehen	restar	çıkarmak • eksiltmek	DE
 b1:96	B1	Ader	la vena	damar	DE
-b1:97	B1	adrett	aseado	derli toplu • şık	DE
+b1:97	B1	adrett	aseado	derli toplu • bakımlı	DE
 b1:99	B1	Aggression	la agresión	saldırganlık	DE
 b1:100	B1	aggressiv	agresivo	saldırgan	DE
 b1:101	B1	Ähnlichkeit	la semejanza	benzerlik	DE
@@ -2853,7 +2853,7 @@ b1:117	B1	Anlauf	la carrera de impulso	hız alma	LAB
 b1:128	B1	Anprobe	la prueba de ropa	prova	DE
 b1:129	B1	Anrede	la fórmula de tratamiento	hitap şekli	LAB
 b1:131	B1	anregend	estimulante	teşvik edici • uyarıcı	DE
-b1:132	B1	Anregung	la sugerencia	öneri • teşvik	DE
+b1:132	B1	Anregung	la sugerencia	öneri	DE
 b1:133	B1	anrichten	causar	yol açmak • zarar vermek	DE
 b1:134	B1	Anruf	la llamada	telefon • arama	DE
 b1:135	B1	Ansager	el locutor	spiker • sunucu	DE
@@ -2902,7 +2902,7 @@ b1:219	B1	auswandern	emigrar	göç etmek	DE
 b1:220	B1	Ausweg	la escapatoria	çıkış yolu • çare	DE
 b1:222	B1	sich ausweisen	identificarse	kimlik göstermek	DE
 b1:224	B1	ausziehbar	extensible	uzatılabilir • çekmeli	DE
-b1:225	B1	Auszug	el extracto	alıntı • döküm	DE
+b1:225	B1	Auszug	el extracto	özet • döküm	DE
 b1:226	B1	Bankauszug	el extracto de cuenta	hesap özeti • banka ekstresi	DE
 b1:227	B1	Autoabgase	los gases de escape	egzoz gazları	DE
 b1:228	B1	Autogeschäft	el concesionario	oto galeri	DE
@@ -3097,7 +3097,7 @@ b1:607	B1	Dreieck	el triángulo	üçgen	DE
 b1:608	B1	dreifach	triple	üç kat • üçlü	DE
 b1:610	B1	zu dritt	entre tres	üç kişi olarak • üçlü olarak	DE
 b1:611	B1	drittens	en tercer lugar	üçüncüsü • üçüncü olarak	DE
-b1:613	B1	Drogerie	la droguería	kişisel bakım mağazası • parfümeri	DE
+b1:613	B1	Drogerie	la droguería	temizlik ve kişisel bakım ürünleri mağazası	DE
 b1:615	B1	Druck	la presión	basınç • baskı	DE
 b1:617	B1	Laserdrucker	la impresora láser	lazer yazıcı	DE
 b1:618	B1	Duft	el aroma	koku • güzel koku	DE
@@ -3158,7 +3158,7 @@ b1:729	B1	eisern	férreo	demir • demirden	DE
 b1:731	B1	Eiskunstlauf	el patinaje artístico	artistik patinaj	DE
 b1:732	B1	Eiszapfen	el carámbano	buz sarkıtı	DE
 b1:733	B1	Eiweiß	la proteína	protein	LAB
-b1:734	B1	Elch	el alce	sığın • Kanada geyiği	DE
+b1:734	B1	Elch	el alce	sığın	DE
 b1:735	B1	Elektrizität	la electricidad	elektrik	DE
 b1:736	B1	Element	el elemento	element • öge	DE
 b1:737	B1	elementar	elemental	temel • basit	DE
@@ -3169,7 +3169,7 @@ b1:747	B1	Endstation	la estación terminal	son istasyon • son durak	LAB
 b1:748	B1	Energiequelle	la fuente de energía	enerji kaynağı	DE
 b1:749	B1	Ensemble	el conjunto	topluluk	DE
 b1:751	B1	sich entfernen	alejarse	uzaklaşmak	DE
-b1:753	B1	entgegen	hacia	karşı • aksine	DE
+b1:753	B1	entgegen	hacia	-e doğru • karşı	DE
 b1:761	B1	entsprechen	corresponder a	uymak • karşılık gelmek	DE
 b1:763	B1	enttäuschen	decepcionar	hayal kırıklığına uğratmak	DE
 b1:765	B1	sich entwickeln	desarrollarse	gelişmek	DE
@@ -3207,7 +3207,7 @@ b1:822	B1	Erstaunen	el asombro	hayret • şaşkınlık	DE
 b1:825	B1	ertrinken	ahogarse	boğulmak	DE
 b1:829	B1	Erwartung	la expectativa	beklenti	DE
 b1:840	B1	euretwegen	por vosotros	sizin yüzünüzden • sizin için	DE
-b1:841	B1	eventuell	posiblemente	muhtemel • belki	DE
+b1:841	B1	eventuell	posiblemente	muhtemelen • belki	DE
 b1:842	B1	ewig	eterno	sonsuz • ebedî	DE
 b1:848	B1	Explosion	la explosión	patlama	DE
 b1:852	B1	Facharbeiter	el trabajador cualificado	kalifiye işçi • nitelikli işçi	DE
@@ -3347,9 +3347,9 @@ a2:793	A2	Keyboard	el sintetizador • el teclado	klavye	DE
 b1:3671	B1	Tastatur	el teclado	klavye	DE
 a2:1186	A2	Saison	la temporada	sezon • mevsim	DE
 a2:39	A2	angespannt	tenso	gergin	DE
-a2:700	A2	Imbiss	el tentempié	atıştırmalık • büfe	DE
+a2:700	A2	Imbiss	el tentempié	atıştırmalık	DE
 b1:3639	B1	Snack	el refrigerio	hafif yemek • atıştırmalık	LAB
-a2:1533	A2	vorbei	de largo	yanından geçerek • uzunlamasına	LAB
+a2:1533	A2	vorbei	de largo	yanından geçerek	LAB
 b2:46	B2	abgetan	zanjado	halledilmiş • kapanmış	DE
 a2:1654	A2	beenden	terminar	bitirmek	DE
 b2:2538	B2	fertigmachen	acabar	bitirmek • bitmek	LAB
@@ -3361,7 +3361,7 @@ b1:2461	B1	schleudern	arrojar	fırlatmak	DE
 b2:118	B2	auswerfen	arrojar • expulsar	dışarı atmak • fırlatmak	DE
 b2:2355	B2	wegwerfen	tirar a la basura	atmak	DE
 a2:1656	A2	blöd	tonto	aptal	DE
-b1:1961	B1	Narr	el necio	aptal • soytarı	DE
+b1:1961	B1	Narr	el necio	aptal • budala	DE
 a2:1072	A2	Pfannkuchen	la tortita	krep	DE
 a2:498	A2	fleißig	aplicado	çalışkan	DE
 b2:2055	B2	Werktätige	el trabajador	çalışan • emekçi	DE
@@ -3477,7 +3477,7 @@ c1:40	C1	bekannt geben	dar a conocer	duyurmak • ilan etmek	DE
 b1:138	B1	anscheinend	al parecer	görünüşe göre • anlaşılan	DE
 c1:203	C1	augenscheinlich	a todas luces	apaçık • belli ki	LAB
 b1:2019	B1	Öffnung	la abertura	açıklık • delik	DE
-b2:695	B2	Eröffnung	la apertura • la inauguración	açılış • açıklama • bildirim	DE
+b2:695	B2	Eröffnung	la apertura • la inauguración	açılış • açılış töreni	DE
 b1:120	B1	anlehnen	apoyar	dayamak • yaslamak	DE
 b1:1746	B1	lehnen	arrimar	yanaştırmak • dayamak	LAB
 b1:2818	B1	stützen	apuntalar	desteklemek • dayamak	DE
@@ -3487,12 +3487,12 @@ b2:1529	B2	Rückhalt	el respaldo	destek • dayanak	DE
 b1:3391	B1	aufschreiben	poner por escrito	yazıya dökmek • not etmek	LAB
 b1:2783	B1	Strauch	el arbusto	çalı	DE
 b1:183	B1	Aufrüstung	el rearme	yeniden silahlanma	LAB
-b2:228	B2	Bewaffnung	el armamento	silahlanma • silahlandırma	DE
+b2:228	B2	Bewaffnung	el armamento	silahlanma • silah donanımı	DE
 b1:182	B1	aufrüsten	rearmar	yeniden silahlandırmak	LAB
 b2:2267	B2	bewaffnen	armar	silahlandırmak	DE
 b1:1518	B1	klarkommen	arreglárselas	başa çıkmak • idare etmek	DE
 b1:3776	B1	zurechtkommen	desenvolverse	başa çıkmak	DE
-b1:1556	B1	knüllen	estrujar	buruşturmak	DE
+b1:1556	B1	knüllen	estrujar	buruşturmak • sıkmak	DE
 b2:1536	B2	runzeln	arrugar • fruncir	buruşturmak • kaş çatmak	DE
 b1:1670	B1	künstlich	artificial	yapay	DE
 b2:898	B2	gekünstelt	forzado	zoraki • yapmacık	LAB
@@ -3501,7 +3501,7 @@ b1:2156	B1	Preiselbeere	el arándano rojo europeo	kırmızı yaban mersini	DE
 b1:193	B1	Aufzug	el ascensor	asansör	DE
 b1:2611	B1	sichern	asegurar	güvenceye almak • sağlamak	DE
 b1:3102	B1	versichern	contratar un seguro	sigorta yaptırmak	LAB
-b1:3103	B1	sich versichern	cerciorarse • asegurarse	sigorta yaptırmak	DE
+b1:3103	B1	sich versichern	cerciorarse • asegurarse	emin olmak • sigorta yaptırmak	DE
 b2:2450	B2	sichergehen	asegurarse	emin olmak	DE
 b1:147	B1	Ansiedlung	el asentamiento	yerleşim yeri • küçük yerleşim	DE
 b1:2616	B1	Siedlung	el poblado	yerleşim yeri • köy	DE
@@ -3526,7 +3526,7 @@ b2:2151	B2	auffangen	recoger al vuelo	havada yakalamak	LAB
 b1:3462	B1	Erhöhung	el aumento	artış	DE
 b2:2096	B2	Zuwachs	el incremento	artış	DE
 b1:1989	B1	Nordlicht	la aurora boreal	kuzey ışıkları	DE
-b1:3491	B1	genehmigen	autorizar	onaylamak	DE
+b1:3491	B1	genehmigen	autorizar	izin vermek • yetki vermek	DE
 b2:689	B2	ermächtigen	conferir poderes	yetkilendirmek • yetki vermek	DE
 c1:238	C1	bevollmächtigen	apoderar	yetkilendirmek • vekâlet vermek	DE
 b1:2746	B1	Stewardess	la auxiliar de vuelo	hostes • kabin memuru	DE
@@ -3557,7 +3557,7 @@ b1:2419	B1	Schein	el resplandor	parıltı • ışık	DE
 b1:2697	B1	sprießen	brotar	filizlenmek • çimlenmek	DE
 b2:1480	B2	quellen	manar • hincharse	fışkırmak • akmak • şişmek	DE
 b1:1499	B1	Kette	la cadena	zincir • kolye	DE
-b2:780	B2	Fessel	los grilletes	zincir	DE
+b2:780	B2	Fessel	los grilletes	pranga	DE
 b1:2912	B1	Tresor	la caja fuerte	kasa • çelik kasa	DE
 b2:1425	B2	Panzerschrank	el armario blindado	kasa • çelik kasa	DE
 b1:2521	B1	Schubfach	el cajón	çekmece	DE
@@ -3625,10 +3625,10 @@ b1:976	B1	Gänsefüßchen	las comillas	tırnak işareti	DE
 b1:1289	B1	höchstens	como máximo	en fazla • en çok	DE
 b1:3558	B1	maximal	a lo sumo	en fazla	DE
 b1:1568	B1	Komfort	la comodidad	konfor	DE
-b1:1883	B1	Mitgefühl	la compasión	duygudaşlık • şefkat	DE
+b1:1883	B1	Mitgefühl	la compasión	merhamet • acıma	DE
 b1:1451	B1	Kamerad	el compañero	arkadaş • yoldaş	DE
 b2:2822	B2	Kompanie	la compañía	bölük	DE
-b2:1930	B2	verrechnen	compensar • liquidar	mahsup etmek • hesabı kapatmak	LAB
+b2:1930	B2	verrechnen	compensar • liquidar	telafi etmek • hesabı kapatmak	LAB
 c1:298	C1	entschädigen	indemnizar	tazmin etmek • tazminat ödemek	DE
 b1:3534	B1	Konkurrenz	la competencia	rekabet	DE
 b2:1539	B2	Sachkenntnis	la pericia	uzmanlık • yetkinlik	DE
@@ -3760,7 +3760,7 @@ b1:1183	B1	Halsband	el collar	tasma	DE
 b1:1184	B1	Halstuch	el pañuelo de cuello	fular • boyun atkısı	DE
 b1:1186	B1	haltbar	duradero	dayanıklı	DE
 b1:1187	B1	Halteverbot	la prohibición de parar	durma yasağı	DE
-b1:1189	B1	Hammel	el carnero	iğdiş koç	DE
+b1:1189	B1	Hammel	el carnero	koç	DE
 b1:1190	B1	Handarbeit	las labores	el işi	DE
 b1:1193	B1	handeln	actuar	davranmak • hareket etmek	DE
 b1:1194	B1	Handgriff	la maniobra	manevra • el hareketi	LAB
@@ -3942,10 +3942,10 @@ b1:1482	B1	Katastrophe	la catástrofe	felaket • afet	DE
 b1:1483	B1	Kategorie	la categoría	kategori • sınıf	DE
 b1:1485	B1	Kegel	el cono	koni • lobut	DE
 b1:1486	B1	kegeln	jugar a los bolos	bovling oynamak	DE
-b1:1490	B1	Kehrseite	el reverso	arka yüz • olumsuz yan	DE
+b1:1490	B1	Kehrseite	el reverso	arka yüz • ters yüz	DE
 b1:1491	B1	Keil	la cuña	kama • takoz	DE
 b1:1492	B1	Keim	el germen	filiz • mikrop	DE
-b1:1495	B1	kennzeichnen	caracterizar	nitelendirmek • işaretlemek	DE
+b1:1495	B1	kennzeichnen	caracterizar	nitelendirmek • özelliklerini belirtmek	DE
 b1:1496	B1	Kerbe	la muesca	çentik	DE
 b1:1497	B1	Kern	el núcleo	çekirdek • öz	DE
 b1:1498	B1	Kessel	el caldero	kazan	DE
@@ -3969,7 +3969,7 @@ b1:1524	B1	klebrig	pegajoso	yapışkan	DE
 b1:1526	B1	Klee	el trébol	yonca	DE
 b1:1527	B1	Kleinauto	el coche pequeño	küçük otomobil	DE
 b1:1528	B1	Kleinigkeit	la nimiedad	ufak şey • önemsiz şey	DE
-b1:1529	B1	kleinlich	quisquilloso	küçük hesaplı • dar görüşlü	DE
+b1:1529	B1	kleinlich	quisquilloso	kılı kırk yaran • alıngan	DE
 b1:1531	B1	Klemme	la pinza • el borne	bağlantı ucu • kıskaç	DE
 b1:1532	B1	Klima	el clima	iklim	DE
 b1:1533	B1	Klimaanlage	el aire acondicionado	klima • iklimlendirme cihazı	DE
@@ -4116,7 +4116,7 @@ b1:342	B1	Benehmen	la conducta	davranış • tutum	LAB
 b2:1882	B2	Verfahren	el procedimiento • el proceso	yöntem • süreç • dava	LAB
 b1:3067	B1	sich verhalten	comportarse	davranmak	DE
 b1:341	B1	sich benehmen	portarse	davranmak	DE
-b1:184	B1	Aufsatz	la redacción	kompozisyon • yazım	LAB
+b1:184	B1	Aufsatz	la redacción	kompozisyon • yazı işleri	LAB
 b2:211	B2	Bestand	la composición • las existencias	bileşim • stok	LAB
 b1:3086	B1	sich verloben	comprometerse	nişanlanmak	DE
 c1:520	C1	sich verpflichten	asumir un compromiso	taahhüt etmek • üstlenmek	DE
@@ -4245,7 +4245,7 @@ b2:1886	B2	verfügen	disponer • ordenar	sahip olmak • karar vermek • emret
 b1:1925	B1	Mundart	el dialecto	lehçe • ağız	DE
 b1:3022	B1	sich unterscheiden	diferir	farklı olmak	DE
 b2:73	B2	abweichen	diferir • desviarse	farklı olmak • sapmak	DE
-b1:355	B1	Bereitschaft	la disposición	hazır olma • isteklilik	DE
+b1:355	B1	Bereitschaft	la disposición	hazır olma • talimat	DE
 b1:2302	B1	Revier	la demarcación	bölge • idari bölge	LAB
 b1:435	B1	Bezirk	el distrito	ilçe • bölge	DE
 b1:107	B1	amüsieren	divertir	eğlendirmek	DE
@@ -4308,7 +4308,7 @@ b1:755	B1	entkommen	escapar	kaçmak • kurtulmak	DE
 b1:1545	B1	knapp	escaso • justo	kıt • ancak yeterli	DE
 b2:1664	B2	spärlich	escaso • ralo	az • kıt • seyrek	DE
 b1:523	B1	Bühne	el escenario	sahne	DE
-b1:2674	B1	speien	escupir	tükürmek • kusmak	DE
+b1:2674	B1	speien	escupir	tükürmek	DE
 b1:152	B1	sich anstrengen	esforzarse	çaba göstermek • gayret etmek	DE
 b1:339	B1	sich bemühen	poner empeño	çabalamak • uğraşmak	DE
 b1:2636	B1	Slalom	el eslalon	slalom	DE
@@ -4368,7 +4368,7 @@ b2:2602	B2	ansetzen	señalar una fecha	tarih belirlemek	LAB
 b1:269	B1	beendigen	finalizar	bitirmek • sona erdirmek	DE
 b2:1977	B2	vollenden	culminar	doruğa ulaşmak • tamamlamak	LAB
 b1:3477	B1	flexibel	flexible	esnek	DE
-b2:242	B2	biegsam	maleable	esnek • bükülgen	DE
+b2:242	B2	biegsam	maleable	dövülgen • bükülgen	DE
 b1:2319	B1	rinnen	correr	akmak • koşmak	LAB
 b1:2802	B1	strömen	fluir	akmak	DE
 b2:111	B2	ausströmen	emanar • irradiar	yayılmak • yaymak	LAB
@@ -4487,7 +4487,7 @@ b1:1780	B1	Limit	el límite	sınır • limit	DE
 b1:1781	B1	Linde	el tilo	ıhlamur	DE
 b1:1782	B1	Linke	la mano izquierda	sol el	DE
 b1:1783	B1	Linkshänder	el zurdo	solak	DE
-b1:1784	B1	Linse	la lente	mercek • mercimek	DE
+b1:1784	B1	Linse	la lente	mercek • lens	DE
 b1:1785	B1	Lizenz	la licencia	lisans • ruhsat • izin	LAB
 b1:1786	B1	Lob	el elogio	övgü	DE
 b1:1787	B1	Locke	el rizo	bukle • lüle	DE
@@ -4591,7 +4591,7 @@ b1:1924	B1	Mumps	las paperas	kabakulak	DE
 b1:1927	B1	mündlich	oral	sözlü	DE
 b1:1928	B1	Mündung	la desembocadura	nehir ağzı	DE
 b1:1930	B1	murmeln	murmurar	mırıldanmak	DE
-b1:1931	B1	Muschel	la concha	deniz kabuğu • midye	DE
+b1:1931	B1	Muschel	la concha	deniz kabuğu	DE
 b1:1932	B1	Musikstück	la pieza musical	müzik parçası	DE
 b1:1933	B1	Muskel	el músculo	kas	DE
 b1:1934	B1	mustern	examinar atentamente	dikkatle incelemek	LAB
@@ -4600,7 +4600,7 @@ b1:1937	B1	Muttermal	el lunar	ben • doğum lekesi	DE
 b1:1938	B1	Nabel	el ombligo	göbek	DE
 b1:1940	B1	nachdem	después de que	-dikten sonra	LAB
 b1:1941	B1	Nachfolger	el sucesor	halef • ardıl	DE
-b1:1942	B1	Nachfrage	la demanda	talep • bilgi isteme	DE
+b1:1942	B1	Nachfrage	la demanda	talep • istem	DE
 b1:1943	B1	nachgeben	ceder	taviz vermek • boyun eğmek	DE
 b1:1944	B1	nachholen	recuperar lo perdido	telafi etmek	DE
 b1:1945	B1	Nachkomme	el/la descendiente	soyundan gelen • torun	DE
@@ -4646,7 +4646,7 @@ b1:2011	B1	Obstschale	el frutero	meyvelik • meyve tabağı	DE
 b1:2012	B1	Ochse	el buey	öküz	DE
 b1:2013	B1	öde	desolado • aburrido	ıssız • sıkıcı	LAB
 b1:2014	B1	ofenfrisch	recién horneado	fırından taze çıkmış	DE
-b1:2015	B1	offenbar	evidente	belli ki • anlaşılan	DE
+b1:2015	B1	offenbar	evidente	belli • apaçık	DE
 b1:2020	B1	Ohnmacht	el desmayo	baygınlık	DE
 b1:2021	B1	Ohrfeige	la bofetada	tokat	DE
 b1:2022	B1	Ökologie	la ecología	ekoloji	DE
@@ -4719,7 +4719,7 @@ b1:2109	B1	pikant	picante	baharatlı • keskin	DE
 b1:2110	B1	Pilger	el peregrino	hacı	DE
 b1:2111	B1	Pionier	el pionero	öncü	DE
 b1:2112	B1	Pistole	la pistola	tabanca	DE
-b1:2113	B1	Plage	el tormento	eziyet • bela	DE
+b1:2113	B1	Plage	el tormento	eziyet • azap	DE
 b1:2115	B1	Plane	la lona	branda	DE
 b1:2116	B1	Planetarium	el planetario	planetaryum	DE
 b1:2117	B1	plangemäß	según lo previsto	planlandığı gibi • plana uygun	LAB
@@ -4737,7 +4737,7 @@ b1:2137	B1	Versicherungspolice	la póliza de seguro	sigorta poliçesi	DE
 b1:2138	B1	Poliklinik	la policlínica	poliklinik	DE
 b1:2139	B1	Polizeirevier	la comisaría de policía	karakol	DE
 b1:2140	B1	Pollen	el polen	polen • çiçek tozu	DE
-b1:2141	B1	Polster	el cojín	döşeme • minder	DE
+b1:2141	B1	Polster	el cojín	minder • yastık	DE
 b1:2143	B1	Porto	el franqueo	posta ücreti	DE
 b1:2145	B1	Porzellan	la porcelana	porselen	DE
 b1:2147	B1	Postanweisung	el giro postal	posta havalesi	DE
@@ -4843,7 +4843,7 @@ b1:2312	B1	Rind	la res vacuna	sığır	DE
 b1:2320	B1	Rippe	la costilla	kaburga	DE
 b1:2321	B1	Risiko	el riesgo	risk	DE
 b1:2322	B1	riskieren	arriesgarse	riske atmak • göze almak	DE
-b1:2323	B1	Riss	la grieta	çatlak • yırtık	DE
+b1:2323	B1	Riss	la grieta	çatlak • yarık	DE
 b1:2324	B1	Ritual	el ritual	ritüel • ayin	DE
 b1:2325	B1	Ritze	la rendija	aralık • yarık	DE
 b1:2326	B1	Roggen	el centeno	çavdar	DE
@@ -4856,7 +4856,7 @@ b1:2334	B1	rosten	oxidarse	paslanmak	DE
 b1:2336	B1	rostig	oxidado	paslı	DE
 b1:2337	B1	Route	la ruta	güzergâh • rota	DE
 b1:2338	B1	Routine	la rutina	rutin • alışkanlık	DE
-b1:2339	B1	Rübe	el nabo	şalgam • pancar	DE
+b1:2339	B1	Rübe	el nabo	şalgam	DE
 b1:2340	B1	Ruck	el tirón	sarsıntı • ani çekiş	DE
 b1:2341	B1	Rückfahrkarte	el billete de ida y vuelta	gidiş dönüş bileti	DE
 b1:2342	B1	Rückkehr	el regreso	dönüş	DE
@@ -5000,7 +5000,7 @@ c1:36	C1	außergewöhnlich	insólito	alışılmadık • görülmemiş	LAB
 b1:775	B1	erfinden	inventar	icat etmek • uydurmak	DE
 b2:2352	B2	ausdenken	idear	tasarlamak • bulmak (fikir)	LAB
 b1:3025	B1	Untersuchung	la investigación	araştırma • soruşturma	LAB
-b1:3613	B1	Recherche	la documentación	belgeleme • araştırma	LAB
+b1:3613	B1	Recherche	la documentación	belgeler • belgeleme • araştırma	LAB
 b1:935	B1	Forscher	el/la investigador	araştırmacı	DE
 b1:934	B1	forschen	investigar	araştırmak	DE
 b2:2753	B2	recherchieren	documentarse	araştırmak	DE
@@ -5046,7 +5046,7 @@ b1:628	B1	durchführen	ejecutar	gerçekleştirmek • uygulamak	DE
 b2:2364	B2	durchziehen	llevar hasta el final	sonuna kadar götürmek	DE
 b1:2043	B1	örtlich	local	yerel	DE
 b1:678	B1	einheimisch	autóctono	yerli • yerel	DE
-b1:2316	B1	Ringkampf	la lucha libre	güreş	DE
+b1:2316	B1	Ringkampf	la lucha libre	serbest güreş	DE
 b1:1460	B1	kämpfen	luchar	savaşmak • mücadele etmek	DE
 b1:2314	B1	ringen	forcejear	boğuşmak • çabalamak	LAB
 b1:914	B1	Flitterwochen	la luna de miel	balayı	DE
@@ -5062,7 +5062,7 @@ b2:2257	B2	verfluchen	maldecir	lanetlemek	DE
 b1:1016	B1	gefleckt	moteado	benekli • lekeli	DE
 b2:798	B2	fleckig	manchado • moteado	lekeli • benekli	DE
 b1:1663	B1	Kundgebung	la concentración	miting • toplanma • yoğunlaşma	LAB
-b1:574	B1	Demonstration	la manifestación	gösteri • tanıtım	DE
+b1:574	B1	Demonstration	la manifestación	gösteri • protesto gösterisi	DE
 b1:1191	B1	Handbuch	el manual	el kitabı • kılavuz	DE
 b2:1238	B2	Leitfaden	la guía	el kitabı • kılavuz	DE
 b1:3045	B1	verblühen	dejar de florecer	solmak	DE
@@ -5124,7 +5124,7 @@ b1:308	B1	behindern	obstaculizar	engellemek	DE
 b2:1090	B2	hemmen	frenar • retrasar	frenlemek • geciktirmek	LAB
 b1:330	B1	belegt	ocupado	dolu • meşgul	DE
 b1:376	B1	beschäftigt	atareado	meşgul	DE
-b1:329	B1	belegen	ocupar	yer tutmak • ayırtmak	DE
+b1:329	B1	belegen	ocupar	yer tutmak • kaplamak	DE
 b1:386	B1	besetzen	tomar	almak • işgal etmek	LAB
 b1:1658	B1	sich kümmern	cuidar de	ilgilenmek • bakmak	DE
 b2:149	B2	sich befassen	dedicarse a	uğraşmak • ilgilenmek	DE
@@ -5184,7 +5184,7 @@ b2:822	B2	fortwährend	continuo	sürekli • aralıksız	DE
 b1:2953	B1	überreden	persuadir	ikna etmek	DE
 b1:2308	B1	Riegel	el pestillo	sürgü • mandal	DE
 b2:1575	B2	Schieber	la corredera • el/la especulador	sürgü • vurguncu	LAB
-b1:1172	B1	hacken	picar	doğramak • çapalamak	DE
+b1:1172	B1	hacken	picar	doğramak • kıymak	DE
 b1:1430	B1	jucken	dar picor	kaşındırmak	LAB
 b1:2402	B1	Schädling	el organismo nocivo	zararlı böcek • haşere	DE
 b2:1639	B2	Seuche	la epidemia	salgın hastalık	DE
@@ -5197,7 +5197,7 @@ b1:1964	B1	nebenbei	dicho sea de paso	bu arada • yeri gelmişken	DE
 b1:2964	B1	übrigens	por cierto	bu arada	DE
 b1:2146	B1	Position	la posición	konum • pozisyon	DE
 b1:2400	B1	Schacht	el pozo minero	maden kuyusu • kuyu	DE
-b1:514	B1	Brunnen	el pozo	kuyu • çeşme	DE
+b1:514	B1	Brunnen	el pozo	kuyu	DE
 b1:3161	B1	Vorsicht	la precaución	dikkat • ihtiyat	DE
 b2:1799	B2	Umsicht	la prudencia	ihtiyat • sağduyu	DE
 b1:2155	B1	präzise	preciso	kesin • hassas	DE
@@ -5267,7 +5267,7 @@ b2:2069	B2	Wiederaufbau	la reconstrucción	yeniden inşa • restorasyon	DE
 b1:31	B1	Andenken	el recuerdo	hatıra • hediyelik eşya	DE
 b1:2246	B1	Redakteur	el redactor	redaktör • editör	DE
 b1:1687	B1	Kürzung	el recorte	kesinti • azaltma	DE
-b1:37	B1	Abbau	la reducción	azaltma • sökme	DE
+b1:37	B1	Abbau	la reducción	azaltma	DE
 b2:1320	B2	Minderung	la disminución	azalma • düşüş	LAB
 b1:3080	B1	verkleinern	reducir el tamaño	küçültmek	DE
 b1:38	B1	abbauen	recortar	kısmak • azaltmak	LAB
@@ -5280,16 +5280,16 @@ b1:2003	B1	Obdach	el cobijo	barınak • sığınak	DE
 b2:2082	B2	Zuflucht	el refugio	sığınak • sığınma	DE
 b1:716	B1	eintragen	inscribir	kaydetmek • yazmak	DE
 b2:2219	B2	durchsuchen	registrar	aramak • kaydetmek	LAB
-b1:3069	B1	Verhältnis	la relación	ilişki • oran	DE
+b1:3069	B1	Verhältnis	la relación	ilişki • bağlantı	DE
 b1:3291	B1	Zusammenhang	el nexo	bağlantı • bağlam	DE
 b2:239	B2	Bezug	el vínculo • la funda	bağ • kılıf	LAB
-b1:2347	B1	Ruder	el remo	kürek • dümen	DE
+b1:2347	B1	Ruder	el remo	kürek	DE
 b1:2351	B1	Rudersport	el remo deportivo	kürek sporu	DE
 b1:1761	B1	Leistung	el logro	başarı • kazanım	LAB
 b2:1389	B2	Nutzeffekt	el rendimiento	verim • randıman	DE
 c2:173	C2	Leistungsfähigkeit	la capacidad de trabajo • el rendimiento	çalışma gücü • verimlilik • kapasite	DE
 b1:3117	B1	verteilen	repartir	dağıtmak • bölüştürmek	DE
-b2:112	B2	austragen	repartir • disputar	dağıtmak • doğuma kadar taşımak • mücadele etmek	DE
+b2:112	B2	austragen	repartir • disputar	dağıtmak • teslim etmek • mücadele etmek	DE
 b1:2831	B1	tadeln	reprender	eleştirmek • kınamak	DE
 b1:3309	B1	Aufführung	la función	gösteri • işlev	LAB
 b2:353	B2	Darstellung	la representación • la exposición	canlandırma • tasvir • anlatım	DE
@@ -5306,7 +5306,7 @@ c1:208	C1	beanspruchen	exigir • reclamar	talep etmek • hak iddia etmek	LAB
 b1:2298	B1	Rettung	el rescate	kurtarma • fidye	LAB
 b1:2294	B1	Reserve	la reserva	yedek • rezervasyon	LAB
 b1:3157	B1	Vorrat	las provisiones	stok • erzak	DE
-b2:1987	B2	Vorbehalt	la salvedad	çekince • şart	DE
+b2:1987	B2	Vorbehalt	la salvedad	çekince • istisna	DE
 b1:1229	B1	Altenheim	la residencia para mayores	huzurevi	DE
 b1:15	B1	Altersheim	la residencia geriátrica	huzurevi	DE
 b1:1800	B1	lösen	resolver	çözmek	DE
@@ -5315,7 +5315,7 @@ c2:68	C2	verantwortlich	responsable	sorumlu	DE
 b1:2297	B1	Resultat	el resultado	sonuç	DE
 b1:3210	B1	wegschaffen	retirar	kaldırmak • geri çekmek	LAB
 b1:3214	B1	weichen	retroceder	çekilmek • geri çekilmek	DE
-b2:2631	B2	wegtreten	retirarse	dağılmak	DE
+b2:2631	B2	wegtreten	retirarse	çekilmek • geri çekilmek	DE
 b1:2144	B1	Porträt	el retrato	portre	DE
 b2:247	B2	Bildnis	el retrato • la imagen	portre • resim	DE
 b1:3096	B1	versammeln	reunir	toplamak • bir araya getirmek	LAB
@@ -5329,13 +5329,13 @@ b2:2133	B2	Raub	el robo	soygun	DE
 b1:2464	B1	Schließfach	la taquilla	emanet dolabı	DE
 b1:2466	B1	schlingen	entrelazar	iç içe geçirmek • örmek	LAB
 b1:2467	B1	Schlitz	la ranura	yarık	DE
-b1:2468	B1	Schlosser	el cerrajero	tesviyeci • çilingir	DE
+b1:2468	B1	Schlosser	el cerrajero	çilingir • anahtarcı	DE
 b1:2470	B1	schluchzen	sollozar	hıçkırarak ağlamak • hıçkırmak	DE
 b1:2471	B1	Schluck	el sorbo	yudum	DE
 b1:2472	B1	Schluckauf	el hipo	hıçkırık	DE
 b1:2473	B1	schlummern	dormitar	uyuklamak • kestirmek	DE
 b1:2474	B1	schlüpfen	escurrirse	sıyrılmak • kaymak	DE
-b1:2475	B1	Schmalz	la manteca	eritilmiş yağ • içyağı	DE
+b1:2475	B1	Schmalz	la manteca	domuz yağı • eritilmiş hayvansal yağ	DE
 b1:2477	B1	schmelzen	derretirse	erimek • eritmek	DE
 b1:2480	B1	schmerzlos	indoloro	ağrısız • acısız	DE
 b1:2481	B1	Schmied	el herrero	demirci	DE
@@ -5360,7 +5360,7 @@ b1:2507	B1	schöpfen	sacar agua	su çekmek	LAB
 b1:2509	B1	Schoß	el regazo	kucak	DE
 b1:2510	B1	schräg	oblicuo	eğik • eğimli	DE
 b1:2511	B1	Schramme	la raspadura	sıyrık • çizik	DE
-b1:2513	B1	Schrankwand	el mueble modular de salón	duvar dolabı	DE
+b1:2513	B1	Schrankwand	el mueble modular de salón	duvar ünitesi	DE
 b1:2514	B1	Schraube	el tornillo	vida	DE
 b1:2515	B1	schrauben	atornillar	vidalamak	DE
 b1:2516	B1	Schrecken	el espanto	korku • dehşet	DE
@@ -5391,7 +5391,7 @@ b1:2550	B1	Schwefel	el azufre	kükürt	DE
 b1:2551	B1	schweigsam	taciturno	sessiz • az konuşan	DE
 b1:2552	B1	Schwelle	el umbral	eşik	DE
 b1:2554	B1	Schwellung	la hinchazón	şişlik	DE
-b1:2555	B1	schwerfallen	costar trabajo	zor gelmek • güçlük çekmek	DE
+b1:2555	B1	schwerfallen	costar trabajo	zor gelmek	DE
 b1:2556	B1	schwerhörig	hipoacúsico	ağır işiten • az işiten	DE
 b1:2557	B1	Schwiegersohn	el yerno	damat	DE
 b1:2558	B1	Schwiele	el callo	nasır	DE
@@ -5439,7 +5439,7 @@ b1:2622	B1	Rauchsignal	la señal de humo	duman işareti	DE
 b1:2623	B1	Silbe	la sílaba	hece	DE
 b1:2624	B1	silbern	de plata	gümüş • gümüşten	DE
 b1:2625	B1	Sinfonie	la sinfonía	senfoni	DE
-b1:2628	B1	sinnlos	absurdo	anlamsız • boşuna	DE
+b1:2628	B1	sinnlos	absurdo	anlamsız • saçma	DE
 b1:2630	B1	Sitten	las costumbres	gelenekler • âdetler	DE
 b1:2631	B1	Sitz	el asiento	koltuk • oturak	DE
 b1:2632	B1	Sitzung	la sesión	oturum • toplantı	DE
@@ -5476,7 +5476,7 @@ b1:2689	B1	sponsern	patrocinar	sponsor olmak • desteklemek	DE
 b1:2690	B1	spontan	espontáneo	kendiliğinden • spontane	DE
 b1:2691	B1	Sportfunk	los programas deportivos	spor yayını • spor programları	DE
 b1:2692	B1	Sprachführer	la guía de conversación	konuşma kılavuzu	DE
-b1:2693	B1	Sprecher	el/la hablante	konuşmacı • sözcü	DE
+b1:2693	B1	Sprecher	el/la hablante	konuşan • konuşmacı	DE
 b1:2694	B1	Sprechstunde	el horario de consulta	muayene saati • görüşme saati	DE
 b1:2695	B1	Sprechzimmer	la consulta	muayenehane • görüşme odası	DE
 b1:2696	B1	Sprichwort	el refrán	atasözü	DE
@@ -5493,7 +5493,7 @@ b1:2714	B1	Stadtbahn	el tren urbano • el metro ligero	şehir treni • hafif r
 b1:2715	B1	Städter	el/la urbanita	şehirli	DE
 b1:2716	B1	Stahl	el acero	çelik	DE
 b1:2717	B1	Stall	el establo	ahır	DE
-b1:2718	B1	Stamm	el tronco	gövde • kabile	DE
+b1:2718	B1	Stamm	el tronco	gövde	DE
 b1:2721	B1	Standesamt	el registro civil	nüfus müdürlüğü • evlendirme dairesi	DE
 b1:2723	B1	Standlicht	la luz de posición	park lambası	DE
 b1:2725	B1	Stange	la barra	sırık • çubuk	DE
@@ -5598,7 +5598,7 @@ b1:2902	B1	Tramper	el/la autostopista	otostopçu	DE
 b1:2904	B1	Trauer	el luto	yas	DE
 b1:2905	B1	trauern	estar de luto	yas tutmak	DE
 b1:2906	B1	Trauung	la ceremonia nupcial	nikâh • evlenme töreni	DE
-b1:2908	B1	Treffer	el acierto	isabet • gol	DE
+b1:2908	B1	Treffer	el acierto	isabet	DE
 b1:2913	B1	treten	pisar • dar una patada	basmak • çiğnemek • tekmelemek	LAB
 b1:2914	B1	treu	fiel	sadık	DE
 b1:2915	B1	Treue	la lealtad	sadakat • bağlılık	DE
@@ -5622,14 +5622,14 @@ b1:2941	B1	übereinander	uno encima de otro	üst üste	DE
 b1:2942	B1	Überfahrt	la travesía	karşıya geçiş • geçiş	DE
 b1:2943	B1	überflüssig	superfluo	gereksiz • fazla	DE
 b1:2944	B1	überfüllt	abarrotado	çok kalabalık • tıklım tıklım	DE
-b1:2945	B1	Übergang	la transición	geçiş • geçit	DE
+b1:2945	B1	Übergang	la transición	geçiş	DE
 b1:2947	B1	überhaupt	en general • en absoluto	genel olarak • hiç	DE
 b1:2948	B1	überholen	adelantar	sollamak • geçmek	DE
 b1:2949	B1	überleben	sobrevivir	hayatta kalmak	DE
 b1:2956	B1	Überstunden	las horas extra	fazla mesai	DE
 b1:2957	B1	übertreiben	exagerar	abartmak	DE
 b1:2959	B1	überzeugen	convencer	ikna etmek	DE
-b1:2961	B1	Überzug	la funda	kılıf • kaplama	DE
+b1:2961	B1	Überzug	la funda	kılıf	DE
 b1:2963	B1	U-Boot	el submarino	denizaltı	DE
 b1:2967	B1	sich umdrehen	darse la vuelta	dönmek • arkaya dönmek	DE
 b1:2971	B1	umgehen	tratar	ele almak • davranmak • tedavi etmek	LAB
@@ -5647,11 +5647,11 @@ b1:2988	B1	unbedingt	sin falta	mutlaka • kesinlikle	DE
 b1:2990	B1	unbestimmt	indeterminado	belirsiz	DE
 b1:2991	B1	unbrauchbar	inservible	kullanılmaz • işe yaramaz	DE
 b1:2992	B1	undankbar	desagradecido	nankör	DE
-b1:2994	B1	unentschieden	empatado	berabere • kararsız	DE
+b1:2994	B1	unentschieden	empatado	berabere	DE
 b1:2995	B1	unerwartet	inesperado	beklenmedik	DE
 b1:2996	B1	Ungeduld	la impaciencia	sabırsızlık	DE
 b1:2998	B1	ungemütlich	poco acogedor	rahat olmayan • soğuk (ortam)	LAB
-b1:2999	B1	ungenau	impreciso	kesin olmayan • özensiz	DE
+b1:2999	B1	ungenau	impreciso	kesin olmayan • belirsiz	DE
 b1:3000	B1	ungenügend	insuficiente	yetersiz	DE
 b1:3001	B1	ungerecht	injusto	adaletsiz • haksız	DE
 b1:3004	B1	Unglück	la desgracia	felaket • talihsizlik	DE
@@ -5695,7 +5695,7 @@ b1:3093	B1	verraten	traicionar	ihanet etmek • ele vermek • açığa vurmak	D
 b1:3094	B1	sich verrechnen	errar el cálculo	yanlış hesaplamak • hesap hatası yapmak	DE
 b1:3097	B1	sich versammeln	reunirse	toplanmak	DE
 b1:3101	B1	verschlafen	quedarse dormido • dormir de más	uyuyakalmak • uyuyarak geçirmek	DE
-b1:3104	B1	versorgen	abastecer	sağlamak • bakmak	DE
+b1:3104	B1	versorgen	abastecer	sağlamak • ikmal etmek	DE
 b1:3105	B1	sich versorgen	abastecerse	ihtiyacını karşılamak • tedarik etmek	DE
 b1:3106	B1	sich verspäten	llegar tarde	gecikmek • geç kalmak	DE
 b1:3107	B1	sich versprechen	trabucarse	dili sürçmek	DE
@@ -5725,7 +5725,7 @@ b1:3151	B1	vorig	anterior	önceki • geçen	DE
 b1:3155	B1	vorletzt	penúltimo	sondan bir önceki	DE
 b1:3163	B1	Vorspeise	el entrante	meze • başlangıç yemeği	DE
 b1:3171	B1	Vulkan	el volcán	yanardağ • volkan	DE
-b1:3173	B1	wachen	estar despierto	uyanık olmak • nöbet tutmak	DE
+b1:3173	B1	wachen	estar despierto	uyanık olmak	DE
 b1:3174	B1	Wachs	la cera	mum • bal mumu	DE
 b1:3175	B1	Wachstum	el crecimiento	büyüme	DE
 b1:3178	B1	Waffe	el arma	silah	DE
@@ -5752,7 +5752,7 @@ b1:3216	B1	weiden	pastar	otlamak	DE
 b1:3217	B1	sich weigern	negarse	kabul etmemek • reddetmek	DE
 b1:3219	B1	Weinbrand	el coñac	konyak	DE
 b1:3222	B1	Weisheit	la sabiduría	bilgelik	DE
-b1:3223	B1	Weite	la amplitud	genişlik • uzaklık	DE
+b1:3223	B1	Weite	la amplitud	genişlik	DE
 b1:3224	B1	Weitsprung	el salto de longitud	uzun atlama	DE
 b1:3225	B1	Weizen	el trigo	buğday	DE
 b1:3227	B1	Welle	la ola	dalga	DE
@@ -5767,7 +5767,7 @@ b1:3244	B1	westlich	occidental	batı • batılı	DE
 b1:3245	B1	Wette	la apuesta	bahis • iddia	DE
 b1:3246	B1	wetten	apostar	bahse girmek • iddiaya girmek	DE
 b1:3247	B1	Wettkampf	la competición	yarışma • müsabaka	DE
-b1:3249	B1	Widerspruch	la contradicción	çelişki • itiraz	DE
+b1:3249	B1	Widerspruch	la contradicción	çelişki	DE
 b1:3250	B1	Widerstand	la resistencia	direnç • direniş	DE
 b1:3252	B1	Wiederhören	¡hasta la próxima	bir sonraki sefere! • görüşmek üzere	LAB
 b1:3253	B1	Wiege	la cuna	beşik	DE
@@ -5892,7 +5892,7 @@ c1:514	C1	Verkehrswesen	el sistema de transporte	ulaşım sistemi	LAB
 b1:1546	B1	knattern	tabletear	takırdamak	DE
 b2:2735	B2	klappern	traquetear	takırdamak	DE
 b1:3084	B1	verlegen	trasladar • aplazar	nakletmek • ertelemek	DE
-b2:1765	B2	überführen	trasladar • probar la culpabilidad	karşıya geçirmek • nakletmek	DE
+b2:1765	B2	überführen	trasladar • probar la culpabilidad	nakletmek • suçunu kanıtlamak	DE
 b2:2313	B2	umlegen	recolocar	yerini değiştirmek • yeniden düzenlemek	LAB
 b1:2127	B1	Plunder	los cachivaches	ıvır zıvır • eski püskü eşya	DE
 b2:2372	B2	Kram	los trastos	ıvır zıvır	DE
@@ -6033,7 +6033,7 @@ b2:1808	B2	unbarmherzig	despiadado	acımasız • merhametsiz	DE
 b2:582	B2	Einstandsgeld	la cuota de ingreso	giriş ücreti • üyelik aidatı	DE
 c1:287	C1	Einstandsgebühr	el derecho de entrada	giriş ücreti • üyelik ücreti	DE
 b2:1329	B2	mitschuldig	corresponsable	ortak sorumlu	LAB
-b2:1333	B2	Mitwisser	el/la confidente	bilen kişi	LAB
+b2:1333	B2	Mitwisser	el/la confidente	sırdaş	LAB
 b2:2574	B2	Komplize	el/la cómplice	suç ortağı	DE
 b2:2194	B2	entschieden	decidido	kararlı	DE
 b2:1379	B2	Niedergang	el declive	batış • çöküş • gerileme	DE
@@ -6231,7 +6231,7 @@ b1:3384	B1	ansprechen	dirigirse a	hitap etmek • başvurmak	LAB
 b1:3385	B1	Anspruch	la exigencia	hak	DE
 b1:3386	B1	Antwortbogen	la hoja de respuestas	cevap kâğıdı	DE
 b1:3387	B1	Anwältin	la abogada	kadın avukat	DE
-b1:3388	B1	anzeigen	denunciar	şikâyet etmek	DE
+b1:3388	B1	anzeigen	denunciar	ihbar etmek • şikâyet etmek	DE
 b1:3390	B1	Architekt	el arquitecto	mimar	DE
 b1:3395	B1	auseinander	por separado	ayrı ayrı	LAB
 b1:3397	B1	ausfallen	suspenderse	iptal olmak	DE
@@ -6248,7 +6248,7 @@ b1:3415	B1	begrenzt	limitado	sınırlı	DE
 b1:3416	B1	Begründung	la justificación	gerekçe	DE
 b1:3419	B1	Berufsschule	la escuela de formación profesional	meslek okulu	DE
 b1:3421	B1	Bestätigung	la confirmación	onay	DE
-b1:3425	B1	Betriebsrätin	la miembro del comité de empresa	iş yeri temsilcisi	LAB
+b1:3425	B1	Betriebsrätin	la miembro del comité de empresa	işçi temsilcileri kurulu üyesi	LAB
 b1:3427	B1	Bikini	el biquini	bikini	DE
 b1:3428	B1	Biologie	la biología	biyoloji	DE
 b1:3429	B1	bloggen	bloguear	blog yazmak	DE
@@ -6259,11 +6259,11 @@ b1:3434	B1	Bundesrat	el Consejo Federal	Federal Konsey	DE
 b1:3435	B1	Bundestag	el Bundestag	Federal Meclis	DE
 b1:3436	B1	Bürgermeister	el alcalde	belediye başkanı	DE
 b1:3438	B1	City	el centro de la ciudad	şehir merkezi	DE
-b1:3440	B1	cool	estupendamente	havalı	DE
+b1:3440	B1	cool	estupendamente	harika • çok iyi	DE
 b1:3442	B1	Daten	los datos	veriler	DE
 b1:3446	B1	digital	digital	dijital	DE
 b1:3449	B1	DVD	el DVD	DVD	DE
-b1:3451	B1	Einbruch	el allanamiento de morada	konut dokunulmazlığının ihlali • ev hırsızlığı	LAB
+b1:3451	B1	Einbruch	el allanamiento de morada	konut dokunulmazlığının ihlali • konuta izinsiz girme	LAB
 b1:3452	B1	Einfall	la ocurrencia	fikir	DE
 b1:3456	B1	Elefant	el elefante	fil	DE
 b1:3457	B1	Entlassung	el despido	işten çıkarma	DE
@@ -6271,7 +6271,7 @@ b1:3459	B1	entsorgen	desechar	atmak	DE
 b1:3460	B1	Enttäuschung	la decepción	hayal kırıklığı	DE
 b1:3469	B1	Faktor	el factor	etken	DE
 b1:3471	B1	farbig	de colores	renkli	DE
-b1:3472	B1	feststehen	estar decidido	kesinleşmek	DE
+b1:3472	B1	feststehen	estar decidido	kararlaştırılmış olmak	DE
 b1:3473	B1	feucht	húmedo	nemli	DE
 b1:3474	B1	Feuerwehr	los bomberos	itfaiye	DE
 b1:3475	B1	finanziell	financiero	mali	DE
@@ -6281,7 +6281,7 @@ b1:3480	B1	Fortbildung	la formación continua	sürekli eğitim • mesleki geli�
 b1:3481	B1	Fortsetzung	la continuación	devam	DE
 b1:3482	B1	Forum	el foro	forum	DE
 b1:3484	B1	Fußgängerzone	la zona peatonal	yaya bölgesi	DE
-b1:3485	B1	fällig	pagadero	vadesi gelmiş	DE
+b1:3485	B1	fällig	pagadero	ödenecek • vadesi gelmiş	DE
 b1:3494	B1	Girokonto	la cuenta corriente	vadesiz hesap	DE
 b1:3495	B1	Gitarre	la guitarra	gitar	DE
 b1:3497	B1	Golf	el golf	golf	DE
@@ -6329,7 +6329,7 @@ b1:3566	B1	Milliarde	mil millones	milyar	DE
 b1:3568	B1	minimal	mínimo	asgari	DE
 b1:3569	B1	Minister	el ministro	bakan	DE
 b1:3570	B1	mittags	al mediodía	öğlen	DE
-b1:3571	B1	Mittelschule	la escuela secundaria	ortaokul	DE
+b1:3571	B1	Mittelschule	la escuela secundaria	lise • ortaokul	DE
 b1:3572	B1	Mobilität	la movilidad	hareketlilik	DE
 b1:3574	B1	Moderator	el presentador	sunucu	DE
 b1:3575	B1	Modul	el módulo	modül	DE
@@ -6475,7 +6475,7 @@ b2:12	B2	Alkoholismus	el alcoholismo	alkolizm	DE
 b2:13	B2	anbelangen	atañer a	ilgilendirmek	DE
 b2:14	B2	Analyse	el análisis	analiz • çözümleme	DE
 b2:15	B2	Anbau	el anexo • el cultivo	ek bina • yetiştirme	DE
-b2:19	B2	angehen	concernir • actuar contra	ilgilendirmek • saldırmak	DE
+b2:19	B2	angehen	concernir • actuar contra	ilgilendirmek • karşı harekete geçmek	DE
 b2:20	B2	angehören	pertenecer a	ait olmak	DE
 b2:21	B2	Aktienkurs	la cotización de la acción	hisse senedi fiyatı	DE
 b2:22	B2	allerhand	de toda clase	her türlü • çeşitli	DE
@@ -6492,7 +6492,7 @@ b2:36	B2	abbringen	disuadir • desviar	vazgeçirmek • caydırmak • saptırm
 b2:37	B2	Abendblatt	el periódico vespertino	akşam gazetesi	DE
 b2:38	B2	Abendgebet	la oración de la tarde	akşam duası	DE
 b2:39	B2	Abenteuerlust	el afán de aventura	macera tutkusu	DE
-b2:40	B2	Abfallprodukt	el producto de desecho	atık ürün • yan ürün	DE
+b2:40	B2	Abfallprodukt	el producto de desecho	atık ürün	DE
 b2:41	B2	abfällig	despectivo	küçümseyici • aşağılayıcı	LAB
 b2:43	B2	sich abfinden	resignarse a	razı olmak • katlanmak	DE
 b2:44	B2	abgesehen	aparte de • a excepción de	dışında • hariç	DE
@@ -6529,8 +6529,8 @@ b2:97	B2	Auktion	la subasta	açık artırma • müzayede	DE
 b2:98	B2	sich aufdrängen	importunar	sırnaşmak • kendini dayatmak	DE
 b2:100	B2	Aufschluss	la explicación • la información	açıklama • bilgi	DE
 b2:101	B2	Augenleiden	la enfermedad ocular	göz hastalığı	DE
-b2:102	B2	Augenmaß	el sentido de la proporción	ölçü duygusu • göz kararı	LAB
-b2:103	B2	Äußerlichkeit	la afectación	dış görünüş • formalite	DE
+b2:102	B2	Augenmaß	el sentido de la proporción	ölçü duygusu	LAB
+b2:103	B2	Äußerlichkeit	la afectación	yapmacıklık • gösteriş	DE
 b2:104	B2	Äußerung	el enunciado • la expresión	ifade • söz • beyan	DE
 b2:106	B2	aussichtslos	sin perspectivas	umutsuz • ümitsiz	DE
 b2:107	B2	ausspannen	desenganchar • relajarse	koşumdan çözmek • dinlenmek	LAB
@@ -6711,7 +6711,7 @@ c2:212	C2	inwiefern	en qué medida	ne ölçüde • ne dereceye kadar	DE
 c2:213	C2	inwieweit	hasta qué punto	ne ölçüde • ne dereceye kadar	DE
 b2:319	B2	Bürge	el/la garante	kefil	DE
 b2:320	B2	bürgen	avalar	kefil olmak	DE
-b2:321	B2	bürgerlich	cívico • burgués	medeni • burjuva	DE
+b2:321	B2	bürgerlich	cívico • burgués	yurttaşlıkla ilgili • burjuva	DE
 b2:322	B2	Chaot	la persona desordenada	dağınık kişi • düzensiz kişi	DE
 b2:323	B2	chartern	fletar	uçak ya da gemi kiralamak	DE
 b2:324	B2	Chefarzt	el médico jefe	başhekim	DE
@@ -6800,7 +6800,7 @@ b2:442	B2	Dressman	el modelo masculino	erkek manken	DE
 b2:443	B2	dringen	irrumpir • exigir	zorla girmek • talep etmek	LAB
 b2:444	B2	Drogensucht	la adicción a las drogas	uyuşturucu bağımlılığı	DE
 b2:445	B2	Drohung	la amenaza	tehdit	DE
-b2:446	B2	Drops	el caramelo ácido	meyveli şeker • akide şekeri	DE
+b2:446	B2	Drops	el caramelo ácido	ekşi meyveli şeker • akide şekeri	DE
 b2:447	B2	Drossel	el zorzal	ardıç kuşu	DE
 b2:448	B2	drosseln	estrangular • sofocar	boğmak • bastırmak	LAB
 b2:449	B2	Nadeldrucker	la impresora matricial	nokta vuruşlu yazıcı	DE
@@ -6886,7 +6886,7 @@ b2:580	B2	einspeichern	almacenar datos	veri depolamak • kaydetmek	LAB
 b2:585	B2	eintauchen	sumergir • sumergirse	batırmak • daldırmak • dalmak	DE
 b2:587	B2	Eintracht	la concordia	uyum • birlik • ahenk	DE
 b2:592	B2	einweichen	poner en remojo	ıslatmak • suya yatırmak	DE
-b2:593	B2	einweihen	inaugurar • poner al corriente	törenle açmak • sırrı paylaşmak	DE
+b2:593	B2	einweihen	inaugurar • poner al corriente	törenle açmak • bilgilendirmek	DE
 b2:595	B2	einwilligen	dar su consentimiento	razı olmak • onaylamak	DE
 b2:596	B2	Eisblume	la flor de hielo	buz çiçeği	DE
 b2:597	B2	Eisbrecher	el rompehielos	buzkıran	DE
@@ -6930,7 +6930,7 @@ b2:656	B2	sich entzünden	prenderse • inflamarse	tutuşmak • alevlenmek • 
 b2:657	B2	Entzündung	la ignición • la inflamación	tutuşma • iltihap	DE
 b2:659	B2	Epoche	la época	çağ • dönem	DE
 b2:661	B2	sich erbarmen	apiadarse	acımak • merhamet etmek	DE
-b2:662	B2	Erbauer	el constructor	kurucu • inşa eden	DE
+b2:662	B2	Erbauer	el constructor	inşaatçı • inşa eden	DE
 b2:663	B2	Erbanspruch	el derecho hereditario	miras hakkı	DE
 b2:665	B2	Erdgas	el gas natural	doğal gaz	DE
 b2:666	B2	erdrücken	aplastar • oprimir	ezmek • bunaltmak	DE
@@ -6977,7 +6977,7 @@ b2:740	B2	Export	la exportación	ihracat • dış satım	DE
 b2:741	B2	exportieren	exportar	ihraç etmek • ihracat yapmak	DE
 b2:742	B2	exquisit	exquisito	seçkin • nefis • zarif	DE
 b2:743	B2	Extremismus	el extremismo	aşırıcılık • aşırılık	DE
-b2:744	B2	Fabel	la fábula • la leyenda	fabl • masal	DE
+b2:744	B2	Fabel	la fábula • la leyenda	fabl • efsane	DE
 b2:745	B2	Fabrikat	el producto manufacturado	mamul • sanayi ürünü	LAB
 b2:748	B2	Fackel	la antorcha	meşale	DE
 b2:749	B2	fahl	pálido • apagado	soluk • donuk	DE
@@ -7211,12 +7211,12 @@ b2:1083	B2	Heilpraktiker	el/la terapeuta alternativo	alternatif tıp uygulayıc�
 b2:1084	B2	heimatlos	apátrida	vatansız • uyruksuz	LAB
 b2:1085	B2	Heimkehr	el regreso a casa	eve dönüş • yurda dönüş	DE
 b2:1086	B2	Heimwerker	el aficionado al bricolaje	ev tamircisi • kendin yap meraklısı	DE
-b2:1087	B2	Heizkraftwerk	la central de cogeneración	termik santral	DE
+b2:1087	B2	Heizkraftwerk	la central de cogeneración	kojenerasyon santrali • birleşik ısı ve güç santrali	DE
 b2:1088	B2	Heizöl	el gasóleo de calefacción • el fuelóleo	kalorifer yakıtı	DE
 b2:1089	B2	Heldentat	la hazaña	kahramanlık	DE
 b2:1091	B2	Hemmung	la inhibición • el obstáculo	engel • ketlenme	DE
 b2:1092	B2	henken	ahorcar	asmak	DE
-b2:1094	B2	herangehen	acercarse • abordar	girişmek • ele almak	DE
+b2:1094	B2	herangehen	acercarse • abordar	yaklaşmak • ele almak	DE
 b2:1097	B2	sich herausbilden	formarse	oluşmak • ortaya çıkmak	DE
 b2:1098	B2	herausfordern	desafiar	meydan okumak	DE
 b2:1099	B2	sich heraushalten	mantenerse al margen	karışmamak • uzak durmak	DE
@@ -7225,7 +7225,7 @@ b2:1105	B2	hervorrufen	provocar • evocar	neden olmak • yol açmak • uyand�
 b2:1106	B2	sich hervortun	distinguirse	sivrilmek • öne çıkmak	DE
 b2:1107	B2	Herzflattern	las palpitaciones	çarpıntı • kalp çarpıntısı	DE
 b2:1108	B2	Herzschwäche	la insuficiencia cardíaca	kalp yetmezliği	DE
-b2:1109	B2	Herzversagen	el fallo cardíaco • la parada cardíaca	kalp durması • kalp yetmezliği	DE
+b2:1109	B2	Herzversagen	el fallo cardíaco • la parada cardíaca	kalp yetmezliği • kalp durması	DE
 b2:1110	B2	Hetze	la incitación • el hostigamiento	kışkırtma • taciz	LAB
 b2:1111	B2	hetzen	azuzar • perseguir	kışkırtmak • kovalamak	DE
 b2:1113	B2	Heuschnupfen	la fiebre del heno	saman nezlesi • polen alerjisi	DE
@@ -7236,7 +7236,7 @@ b2:1119	B2	hinreißen	entusiasmar • conmover	büyülemek • kendinden geçirm
 b2:1120	B2	Hinsicht	el aspecto	bakım • yön	DE
 b2:1121	B2	hinsichtlich	con respecto a	ile ilgili olarak • hakkında	DE
 b2:1123	B2	Hinterhalt	la emboscada	pusu	DE
-b2:1124	B2	hinterziehen	defraudar	vergi kaçırmak • zimmete geçirmek	DE
+b2:1124	B2	hinterziehen	defraudar	vergi kaçırmak	DE
 b2:1126	B2	Hirntumor	el tumor cerebral	beyin tümörü	DE
 b2:1127	B2	Hirnzelle	la célula cerebral	beyin hücresi	DE
 b2:1128	B2	Hirschgeweih	la cornamenta de ciervo	geyik boynuzu	DE
@@ -7287,7 +7287,7 @@ b2:1188	B2	kompatibel	compatible	uyumlu • bağdaşabilir	DE
 b2:1192	B2	Konsulat	el consulado	konsolosluk	DE
 b2:1194	B2	Konsumgüter	los bienes de consumo	tüketim malları	DE
 b2:1198	B2	korrumpieren	sobornar	rüşvet vermek • yozlaştırmak	DE
-b2:1199	B2	korrupt	sobornable	yozlaşmış • rüşvetçi	DE
+b2:1199	B2	korrupt	sobornable	rüşvete açık • rüşvetçi	DE
 b2:1200	B2	Kosmonaut	el/la cosmonauta	kozmonot	DE
 b2:1201	B2	Krebs	el cáncer • el cangrejo	kanser • yengeç	DE
 b2:1202	B2	Kriegszustand	el estado de guerra	savaş durumu	DE
@@ -7356,7 +7356,7 @@ b2:1288	B2	Marssonde	la sonda de Marte	Mars sondası	DE
 b2:1289	B2	Marschall	el mariscal	mareşal	DE
 b2:1290	B2	Marxismus	el marxismo	Marksizm	DE
 b2:1291	B2	Maschinenbau	la ingeniería mecánica	makine mühendisliği	DE
-b2:1292	B2	Maskenbildner	el caracterizador	makyaj sanatçısı • makyöz	DE
+b2:1292	B2	Maskenbildner	el caracterizador	makyaj sanatçısı • makyajcı	DE
 b2:1293	B2	Massaker	la masacre	katliam	DE
 b2:1294	B2	Massenware	el producto de consumo masivo	kitlesel tüketim malı	LAB
 b2:1295	B2	maßlos	desmesurado • ilimitado	ölçüsüz • sınırsız	DE
@@ -7535,7 +7535,7 @@ b2:1531	B2	rückständig	atrasado • moroso	geri kalmış • borcunu ödemeyen
 b2:1532	B2	Rücktritt	la renuncia	istifa • görevden çekilme	DE
 b2:1534	B2	rühmen	elogiar • jactarse de	övmek • övünmek	LAB
 b2:1535	B2	rührselig	sentimental	aşırı duygusal • içli	DE
-b2:1537	B2	Rüstung	el armamento • el rearme	silahlanma • zırh	DE
+b2:1537	B2	Rüstung	el armamento • el rearme	silahlanma • silah donanımı	DE
 b2:1538	B2	Sabotage	el sabotaje	sabotaj	DE
 b2:1542	B2	sächlich	neutro	nötr	DE
 b2:1543	B2	Sägewerk	el aserradero	bıçkıhane • kereste fabrikası	DE
@@ -7559,7 +7559,7 @@ b2:1566	B2	Schaustück	la pieza de exposición	sergi parçası • teşhir ürü
 b2:1568	B2	Scheidewand	el tabique	ara duvar • bölme	DE
 b2:1569	B2	Scheitel	la coronilla • la raya del pelo	baş tepesi • saç ayrımı	DE
 b2:1571	B2	schelmisch	pícaro	muzip	DE
-b2:1573	B2	sich scheren	preocuparse por	umursamak • aldırmak	DE
+b2:1573	B2	sich scheren	preocuparse por	endişelenmek • ilgilenmek	DE
 b2:1574	B2	Schiebedach	el techo corredero	açılır tavan • sürgülü tavan	DE
 b2:1576	B2	Schiffbau	la construcción naval	gemi inşası	DE
 b2:1577	B2	Schiffbruch	el naufragio	gemi kazası	DE
@@ -7636,7 +7636,7 @@ b2:1667	B2	Sphäre	la esfera • el área	küre • alan	DE
 b2:1668	B2	Spielgerät	el equipo de juego	oyun malzemesi • oyun aracı	LAB
 b2:1669	B2	Spießbürger	el filisteo	küçük burjuva • dar kafalı kimse	DE
 b2:1670	B2	spionieren	espiar	casusluk yapmak • gözetlemek	DE
-b2:1672	B2	spötteln	ironizar	takılmak • iğnelemek	DE
+b2:1672	B2	spötteln	ironizar	ironi yapmak • iğnelemek	DE
 b2:1674	B2	spöttisch	burlón	alaycı • alaylı	DE
 b2:1675	B2	Sprechanlage	el portero automático	diyafon • interkom	DE
 b2:1676	B2	sprengen	hacer estallar • rociar	patlatmak • püskürtmek • sulamak	LAB
@@ -7652,7 +7652,7 @@ b2:1686	B2	Staatshaushalt	el presupuesto estatal	devlet bütçesi	DE
 b2:1687	B2	Staatsmann	el/la estadista	devlet adamı	DE
 b2:1689	B2	stabilisieren	estabilizar	dengelemek • istikrara kavuşturmak	DE
 b2:1690	B2	Stahlwerk	la acería	çelik fabrikası	DE
-b2:1697	B2	Steckbrief	el cartel de búsqueda	aranan kişi ilanı • eşkâl	DE
+b2:1697	B2	Steckbrief	el cartel de búsqueda	aranan kişi ilanı	DE
 b2:1699	B2	Steuergelder	los ingresos tributarios	vergi gelirleri	DE
 b2:1700	B2	Steuererhöhung	el aumento de impuestos	vergi artışı	DE
 b2:1701	B2	Steuersenkung	la reducción de impuestos	vergi indirimi	DE
@@ -7747,7 +7747,7 @@ b2:1840	B2	unterjochen	subyugar	boyunduruk altına almak	DE
 b2:1842	B2	unterlassen	dejar de hacer • omitir	yapmamak • ihmal etmek • atlamak	LAB
 b2:1843	B2	unterordnen	subordinar	tabi kılmak • ikinci plana koymak	DE
 b2:1844	B2	unterschlagen	apropiarse indebidamente	zimmetine geçirmek	DE
-b2:1845	B2	Unterstellung	la insinuación • la calumnia	iftira • asılsız iddia	DE
+b2:1845	B2	Unterstellung	la insinuación • la calumnia	ima • iftira	DE
 b2:1846	B2	Untertan	el súbdito	uyruk	DE
 b2:1847	B2	untertauchen	bucear • sumergir	dalmak • batırmak • daldırmak	DE
 b2:1849	B2	unterwerfen	someter	boyun eğdirmek • tabi kılmak	DE
@@ -7888,7 +7888,7 @@ b2:2080	B2	Zuckerrübe	la remolacha azucarera	şeker pancarı	DE
 b2:2083	B2	Zufluss	el afluente	akarsu kolu	DE
 b2:2085	B2	zürnen	enfadarse	kızmak • öfkelenmek	DE
 b2:2086	B2	zurückprallen	rebotar	geri sekmek	DE
-b2:2088	B2	Zusage	la respuesta afirmativa	olumlu cevap • söz • taahhüt	DE
+b2:2088	B2	Zusage	la respuesta afirmativa	olumlu cevap	DE
 b2:2090	B2	zusammenlegen	juntar	bir araya koymak • birleştirmek	DE
 b2:2091	B2	zuschneiden	cortar a medida	biçmek • ölçüye göre kesmek	DE
 b2:2094	B2	zutrauen	creer capaz	yapabileceğine inanmak	LAB
@@ -8037,7 +8037,7 @@ b2:2394	B2	Zauberer	el mago	büyücü	DE
 b2:2395	B2	Leutnant	el/la teniente	teğmen	DE
 b2:2396	B2	logisch	lógico	mantıklı	DE
 b2:2397	B2	Cowboy	el vaquero	kovboy	DE
-b2:2398	B2	Freak	el excéntrico	ucube	DE
+b2:2398	B2	Freak	el excéntrico	tuhaf kişi • eksantrik	DE
 b2:2401	B2	Gebiss	la dentadura	dişler	DE
 b2:2403	B2	Liebhaber	el/la amante	sevgili	DE
 b2:2404	B2	Bande	la banda	çete	DE
@@ -8122,7 +8122,7 @@ b2:2557	B2	Zentimeter	el centímetro	santimetre	DE
 b2:2558	B2	Kombination	la combinación	kombinasyon	DE
 b2:2559	B2	erstechen	matar a puñaladas	bıçaklayarak öldürmek	DE
 b2:2560	B2	Halloween	el Halloween	Cadılar Bayramı	DE
-b2:2561	B2	quasi	por así decirlo	adeta	DE
+b2:2561	B2	quasi	por así decirlo	âdeta	DE
 b2:2563	B2	Abschaum	la escoria	ayaktakımı	DE
 b2:2564	B2	andermal	en otra ocasión	başka zaman	DE
 b2:2567	B2	Profil	el perfil	profil	DE
@@ -8143,7 +8143,7 @@ b2:2593	B2	Ranch	el rancho	çiftlik	DE
 b2:2595	B2	Abzug	la deducción	kesinti	DE
 b2:2596	B2	programmieren	programar	programlamak	DE
 b2:2598	B2	Autopsie	la autopsia	otopsi	DE
-b2:2600	B2	vorwerfen	reprochar	suçlamak	DE
+b2:2600	B2	vorwerfen	reprochar	sitem etmek • suçlamak	DE
 b2:2601	B2	vornehm	distinguido	kibar	DE
 b2:2605	B2	davonkommen	librarse	paçayı kurtarmak	DE
 b2:2606	B2	Prophet	el profeta	peygamber	DE
@@ -8448,11 +8448,11 @@ c1:211	C1	Befangenheit	la turbación	çekingenlik • mahcubiyet	DE
 c1:214	C1	beiderseitig	recíproco	karşılıklı • iki taraflı	DE
 c1:215	C1	Familienbeihilfe	la prestación familiar	aile yardımı	DE
 c1:218	C1	Zahnbelag	la placa dental	diş plağı	DE
-c1:220	C1	benachteiligen	perjudicar • discriminar	haksızlık etmek • mağdur etmek	DE
+c1:220	C1	benachteiligen	perjudicar • discriminar	zarar vermek • haksızlık etmek	DE
 c1:221	C1	Berufsberater	el orientador profesional	meslek danışmanı	DE
 c1:225	C1	Berufsberatung	la orientación profesional	meslek danışmanlığı • kariyer danışmanlığı	DE
 c1:226	C1	Berufsgeheimnis	el secreto profesional	meslek sırrı	DE
-c1:227	C1	Berufung	la vocación	çağrı • atama • istinaf	DE
+c1:227	C1	Berufung	la vocación	içsel çağrı • eğilim	DE
 c1:228	C1	Besatzungsmacht	la potencia ocupante	işgal kuvveti • işgalci devlet	DE
 c1:235	C1	beträchtlich	sustancial	önemli • esaslı	LAB
 c1:236	C1	Betriebskosten	los gastos de explotación • los costes de producción	işletme giderleri • üretim maliyetleri	DE
@@ -8484,7 +8484,7 @@ c1:267	C1	dienstpflichtig	sujeto al servicio militar	askerlikle yükümlü	DE
 c1:268	C1	diensttauglich	apto para el servicio militar	askerliğe elverişli	DE
 c1:269	C1	Dieseltreibstoff	el gasóleo	dizel yakıt • motorin	DE
 c1:270	C1	Diplomatie	la diplomacia	diplomasi	DE
-c1:272	C1	Dirigentenstab	la batuta	baton • şef çubuğu	DE
+c1:272	C1	Dirigentenstab	la batuta	şef çubuğu • orkestra şefi değneği	DE
 c1:273	C1	Diskettenlaufwerk	la disquetera	disket sürücüsü	DE
 c1:274	C1	disqualifizieren	descalificar	diskalifiye etmek	DE
 c1:275	C1	Durchfuhrverbot	la prohibición de tránsito	transit yasağı	DE
@@ -8501,7 +8501,7 @@ c1:292	C1	Elementarbegriff	el concepto básico	temel kavram	DE
 c1:293	C1	Elementarregel	la regla básica	temel kural	DE
 c1:294	C1	Energieerzeugung	la producción de energía	enerji üretimi	DE
 c1:295	C1	Energieversorgung	el suministro de energía	enerji arzı • enerji temini	DE
-c1:296	C1	entgegensetzen	oponer	karşısına koymak • karşı çıkmak	DE
+c1:296	C1	entgegensetzen	oponer	karşısına koymak	DE
 c1:303	C1	Entziehungskur	el tratamiento de desintoxicación	bağımlılık tedavisi	DE
 c1:304	C1	Erbkrankheit	la enfermedad hereditaria	kalıtsal hastalık	DE
 c1:305	C1	Kriegserklärung	la declaración de guerra	savaş ilanı	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	anayasa • temel yasa	DE
 c1:375	C1	Gütertransport	el transporte de mercancías	yük taşımacılığı	DE
 c1:376	C1	Haft	la detención	tutukluluk • hapis	DE
 c1:377	C1	Haftbefehl	la orden de detención	tutuklama müzekkeresi	DE
-c1:378	C1	haften	responder de • avalar	sorumlu olmak	LAB
+c1:378	C1	haften	responder de • avalar	kefil olmak • sorumlu olmak	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	raf ömrü • saklama süresi	DE
 c1:382	C1	Handelsvertretung	la representación comercial	ticari temsilcilik	DE
 c1:383	C1	Hauptversammlung	la junta general	genel kurul	DE
@@ -8588,7 +8588,7 @@ c1:394	C1	Industrieabwässer	las aguas residuales industriales	sanayi atık sula
 c1:395	C1	Industrieanlage	la instalación industrial	sanayi tesisi	DE
 c1:396	C1	inhaftieren	encarcelar	tutuklamak	DE
 c1:397	C1	Innenarchitekt	el arquitecto de interiores	iç mimar	DE
-c1:398	C1	Innenminister	el ministro del Interior	içişleri bakanı	DE
+c1:398	C1	Innenminister	el ministro del Interior	iç işleri bakanı	DE
 c1:399	C1	Intensivstation	la unidad de cuidados intensivos	yoğun bakım ünitesi	DE
 c1:402	C1	Kabinettsitzung	la reunión del gabinete	kabine toplantısı	DE
 c1:403	C1	Kapitalverbrechen	el delito muy grave	ağır suç	DE

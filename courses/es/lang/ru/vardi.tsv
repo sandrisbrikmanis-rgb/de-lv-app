@@ -146,7 +146,7 @@ b1:1605	B1	köstlich	delicioso	вкусный	DE
 a1:676	A1	zu viel	demasiado	слишком много	DE
 b1:30	B1	allzu	en exceso	слишком • чрезмерно	LAB
 a1:472	A1	Pause	la pausa	перерыв	DE
-b1:2221	B1	Rast	el descanso	отдых • привал	DE
+b1:2221	B1	Rast	el descanso	отдых • передышка	DE
 b1:3461	B1	Erholung	el reposo	отдых • покой	LAB
 a1:17	A1	ab	a partir de	с • начиная с	LAB
 a1:543	A1	seit	desde	с (о времени)	DE
@@ -171,8 +171,8 @@ a1:286	A1	höflich	educado	вежливый	DE
 a1:14	A1	anfangen	empezar	начинать • начать	DE
 a1:77	A1	beginnen	comenzar	начинать • начать	DE
 a2:1362	A2	starten	arrancar	стартовать • заводиться (о моторе)	LAB
-b2:2306	B2	losgehen	dar comienzo	начинать • начать	LAB
-b2:25	B2	anbrechen	empezar • forzar	начинаться • начаться • надламывать • надломить	DE
+b2:2306	B2	losgehen	dar comienzo	начинаться • начаться	LAB
+b2:25	B2	anbrechen	empezar • forzar	начинаться • начаться • взламывать • взломать	DE
 b2:2708	B2	loslegen	ponerse manos a la obra	приступать • приступить	DE
 a1:12	A1	an	junto a	у • возле • рядом с	LAB
 a1:295	A1	in	en • a	в • на	DE
@@ -254,7 +254,7 @@ a1:434	A1	neben	al lado de	рядом с	DE
 a1:78	A1	bei	en casa de • cerca de	у (кого-либо) • возле	LAB
 a1:675	A1	zusammen	juntos	вместе	DE
 a1:117	A1	Buchstabe	la letra	буква	DE
-b1:1196	B1	Handschrift	la letra manuscrita	почерк • рукопись	DE
+b1:1196	B1	Handschrift	la letra manuscrita	почерк	DE
 a1:487	A1	putzen	limpiar	чистить • почистить	DE
 b2:2145	B2	abwischen	pasar un paño	вытирать • вытереть	DE
 a1:508	A1	sauber	limpio	чистый	DE
@@ -345,7 +345,7 @@ a1:9	A1	alles	todo	всё	DE
 a1:10	A1	alt	viejo	старый	DE
 a1:11	A1	Alter	la edad	возраст • старость	DE
 a1:21	A1	aber	pero	но	DE
-a1:22	A1	achten	respetar • observar	уважать • соблюдать • соблюсти • обращать внимание • обратить внимание	LAB
+a1:22	A1	achten	respetar • observar	уважать • соблюдать • соблюсти	LAB
 a1:25	A1	Album	el álbum	альбом	DE
 a1:34	A1	Antenne	la antena	антенна	DE
 a1:37	A1	Anzug	el traje	костюм	DE
@@ -366,7 +366,7 @@ a1:59	A1	auf dem Bahnhof	en la estación	на вокзале • на станц
 a1:61	A1	Augenbraue	la ceja	бровь	DE
 a1:62	A1	Augenfarbe	el color de ojos	цвет глаз	DE
 a1:67	A1	Sauna	la sauna	сауна	DE
-a1:68	A1	baden	bañarse	купаться • искупаться	DE
+a1:68	A1	baden	bañarse	принимать ванну • принять ванну • купаться • искупаться	DE
 a1:70	A1	Balkon	el balcón	балкон	DE
 a1:71	A1	Ball	la pelota	мяч	DE
 a1:72	A1	Banane	el plátano	банан	DE
@@ -751,7 +751,7 @@ a1:693	A1	Obst	la fruta	фрукты	DE
 a1:694	A1	Ferien	las vacaciones	каникулы • отпуск	LAB
 a1:696	A1	Stadt	la ciudad	город	DE
 a1:698	A1	Uhr	el reloj	часы	DE
-a1:702	A1	abfliegen	despegar	вылетать • вылететь	DE
+a1:702	A1	abfliegen	despegar	взлетать • взлететь • вылетать • вылететь	DE
 a1:703	A1	ankreuzen	marcar con una cruz	отмечать крестиком • отметить крестиком	DE
 a1:705	A1	Apartment	el apartamento	апартаменты	DE
 a1:707	A1	Ausflug	la excursión	экскурсия	DE
@@ -1003,7 +1003,7 @@ b1:3681	B1	Tierpark	el parque zoológico	зоопарк	DE
 a2:414	A2	entlang	a lo largo de	вдоль	DE
 a2:365	A2	durch	a través de	через • сквозь	DE
 a2:1418	A2	Tanne	el abeto	ель • пихта	DE
-a2:1419	A2	Tannenbaum	el abeto • el árbol de Navidad	ель • рождественская ёлка	DE
+a2:1419	A2	Tannenbaum	el abeto • el árbol de Navidad	пихта • рождественская ёлка	DE
 a2:116	A2	aufgehen	abrirse • salir	открываться • открыться	DE
 b2:624	B2	sich entfalten	desplegarse • desarrollarse	раскрываться • раскрыться • развиваться • развиться	DE
 a2:1399	A2	streicheln	acariciar	гладить • погладить • ласкать	DE
@@ -1223,7 +1223,7 @@ a2:188	A2	Bahngleis	la vía férrea	рельсы • железнодорожн�
 a2:190	A2	Bahnsteig	el andén	перрон • платформа	DE
 a2:191	A2	Ballett	el ballet	балет	DE
 a2:192	A2	Ballon	el globo	воздушный шар • баллон	DE
-a2:193	A2	Band	la cinta • el cordón	лента • узы	DE
+a2:193	A2	Band	la cinta • el cordón	лента • шнур • шнурок	DE
 a2:194	A2	Bank	el banco	банк	DE
 a2:196	A2	Bankkonto	la cuenta bancaria	банковский счёт	DE
 a2:197	A2	bar	en efectivo	наличными	DE
@@ -1445,7 +1445,7 @@ a2:618	A2	Haferflocken	los copos de avena	овсяные хлопья	DE
 a2:619	A2	Hahn	el gallo	петух	DE
 a2:620	A2	Hähnchen	el pollo	цыплёнок • курятина	DE
 a2:621	A2	Halbfinale	la semifinal	полуфинал	DE
-a2:623	A2	Halle	el pabellón • la nave	зал	DE
+a2:623	A2	Halle	el pabellón • la nave	павильон • цех	DE
 a2:624	A2	Hallenbad	la piscina cubierta	крытый бассейн	DE
 a2:625	A2	halt!	¡alto!	стой! • стоп!	DE
 a2:626	A2	Hammer	el martillo	молоток	DE
@@ -1635,7 +1635,7 @@ a2:23	A2	Acker	el campo de cultivo	поле	DE
 a2:474	A2	Feld	el campo	поле	DE
 b1:353	B1	Bereich	el ámbito	область • сфера	DE
 b1:994	B1	Gebiet	el ámbito • la región	область • сфера	DE
-b2:809	B2	Flur	el campo • el descampado	поле • равнина	DE
+b2:809	B2	Flur	el campo • el descampado	поле • пустырь	DE
 a2:756	A2	Kanal	el canal	канал	DE
 b1:2318	B1	Rinne	la canaleta	жёлоб	DE
 a2:11	A2	absagen	cancelar	отменять • отменить	DE
@@ -1666,9 +1666,9 @@ b1:3269	B1	Zitat	la cita	цитата • встреча (по договорё�
 a2:340	A2	deutlich	claro	ясный • ясно • понятный	DE
 a2:650	A2	hell	luminoso	светлый	DE
 b1:1770	B1	Lichtung	el claro del bosque	лесная поляна • прогалина	LAB
-b2:1775	B2	übersichtlich	bien organizado	хорошо организованный • наглядный	LAB
+b2:1775	B2	übersichtlich	bien organizado	хорошо организованный • упорядоченный	LAB
 a2:1336	A2	sortieren	clasificar	сортировать • рассортировать	DE
-b1:696	B1	einordnen	ordenar • encuadrar	упорядочивать • классифицировать	LAB
+b1:696	B1	einordnen	ordenar • encuadrar	упорядочивать • упорядочить • включать • включить	LAB
 b2:1181	B2	klassifizieren	agrupar por categorías	классифицировать	DE
 a2:1659	A2	Club	el club	клуб	DE
 a2:1080	A2	pflücken	recoger	собирать • срывать • забирать (кого-либо)	LAB
@@ -1722,7 +1722,7 @@ a2:1536	A2	Vorhang	la cortina • el telón	занавеска • занаве�
 a2:555	A2	Gardine	la cortina	занавеска	DE
 a2:1547	A2	wachsen	crecer	расти • вырасти	DE
 b2:2250	B2	aufwachsen	criarse	вырастать • вырасти	DE
-a2:151	A2	aufziehen	criar • fastidiar	растить • вырастить • дразнить	DE
+a2:151	A2	aufziehen	criar • fastidiar	растить • вырастить • досаждать • раздражать	DE
 b1:837	B1	erziehen	educar	воспитывать • воспитать • обучать	LAB
 a2:241	A2	Besteck	los cubiertos	столовые приборы	DE
 a2:435	A2	Essbesteck	la cubertería	столовые приборы	DE
@@ -1736,7 +1736,7 @@ b2:1197	B2	Korps	el cuerpo de ejército	корпус	DE
 a2:1335	A2	sorgen	ocuparse de	заботиться • заниматься (чем-либо)	LAB
 b1:2098	B1	pflegen	cuidar	ухаживать • заботиться	LAB
 b1:2506	B1	schonen	preservar	беречь • сохранять	LAB
-a2:1254	A2	Schuld	la culpa	вина • долг • ответственность	DE
+a2:1254	A2	Schuld	la culpa	вина	DE
 b1:2525	B1	Schuld	tener la culpa	быть виноватым	LAB
 a2:646	A2	heilen	curar	лечить • вылечить	DE
 b1:1677	B1	kurieren	sanar	вылечивать • выздоравливать	LAB
@@ -1994,7 +1994,7 @@ b1:2615	B1	sieden	hervir	кипеть	DE
 a2:446	A2	Faden	el hilo	нить	DE
 b1:980	B1	Garn	el hilado	пряжа	DE
 a2:1607	A2	Zuhause	el hogar	дом	DE
-a2:647	A2	Heim	el hogar • el refugio	дом • жилище	DE
+a2:647	A2	Heim	el hogar • el refugio	жилище • приют	DE
 b1:1214	B1	Haushalt	la unidad doméstica	домашнее хозяйство	DE
 a2:294	A2	Brotlaib	la hogaza	буханка хлеба	DE
 a2:377	A2	ehrlich	honesto • sincero	честный • откровенный	DE
@@ -2117,7 +2117,7 @@ a2:1155	A2	Reparatur	la reparación	ремонт	DE
 a2:1163	A2	riechen	oler	пахнуть • нюхать • понюхать	DE
 a2:1164	A2	Rindfleisch	la carne de vacuno	говядина	DE
 a2:1165	A2	Ring	el anillo	кольцо	DE
-a2:1166	A2	Rock	la falda	юбка • жакет	DE
+a2:1166	A2	Rock	la falda	юбка	DE
 a2:1167	A2	rodeln	deslizarse en trineo	кататься на санках	DE
 a2:1168	A2	Roggenbrot	el pan de centeno	ржаной хлеб	DE
 a2:1169	A2	roh	crudo	сырой	DE
@@ -2418,7 +2418,7 @@ a2:1706	A2	Quiz	el concurso de preguntas	викторина	DE
 a2:1709	A2	Reinigung	la tintorería	химчистка	DE
 a2:1711	A2	Rezept	la receta	рецепт	DE
 a2:1712	A2	romantisch	romántico	романтичный	DE
-a2:1713	A2	Rundgang	el recorrido	обход	DE
+a2:1713	A2	Rundgang	el recorrido	осмотр • экскурсия	DE
 a2:1714	A2	samstags	los sábados	по субботам	DE
 a2:1715	A2	Schlafzimmer	el dormitorio	спальня	DE
 a2:1718	A2	sonntags	los domingos	по воскресеньям	DE
@@ -2520,7 +2520,7 @@ a2:369	A2	eben	hace un momento	только что	DE
 b1:1071	B1	gerecht	justo	справедливый	DE
 b1:3468	B1	fair	honrado	честный • порядочный	LAB
 a2:882	A2	Leser	el lector	читатель	DE
-b2:1239	B2	Lektor	el lector • el editor	лектор (в вузе)	DE
+b2:1239	B2	Lektor	el lector • el editor	лектор (в вузе) • редактор	DE
 a2:1575	A2	weit	lejano • amplio	далёкий • широкий	DE
 a2:118	A2	aufheben	levantar • anular	поднимать • поднять • отменять • отменить	DE
 a2:643	A2	heben	levantar	поднимать • поднять	DE
@@ -2617,7 +2617,7 @@ a2:1045	A2	Ordnung	el orden	порядок	DE
 a2:61	A2	Anordnung	la orden • la disposición	распоряжение • расположение	DE
 b2:1410	B2	Order	la orden • el encargo	распоряжение • приказ • задание	DE
 b2:683	B2	Erlass	el decreto • la condonación	указ • списание долга	LAB
-b2:875	B2	Gebot	el mandato • el mandamiento	поручение • заповедь	LAB
+b2:875	B2	Gebot	el mandato • el mandamiento	приказ • мандат • заповедь	LAB
 a2:1044	A2	ordnen	ordenar	приводить в порядок • привести в порядок	DE
 a2:135	A2	aufräumen	poner en orden	убирать • убрать	DE
 a2:60	A2	anordnen	ordenar • organizar	приказывать • приказать • располагать • расположить	DE
@@ -2645,7 +2645,7 @@ b2:2690	B2	weitergeben	hacer llegar	передавать • передать	DE
 a2:1344	A2	Spaziergang	el paseo	прогулка	DE
 a2:551	A2	Gang	el pasillo • el plato	коридор • блюдо (часть обеда)	LAB
 a2:836	A2	Korridor	el pasillo	коридор	DE
-b1:1213	B1	Hausflur	el portal • el pasillo	вестибюль • прихожая	DE
+b1:1213	B1	Hausflur	el portal • el pasillo	подъезд • коридор	DE
 a2:1251	A2	Schritt	el paso	шаг • переход • проход	LAB
 b1:2918	B1	Tritt	el paso • la patada	шаг	DE
 a2:1024	A2	Nudeln	los fideos	лапша	DE
@@ -2694,7 +2694,7 @@ a2:1534	A2	vorbereiten	preparar	готовить • подготовить	DE
 b1:2365	B1	rüsten	prepararse • armarse	готовиться • подготовиться	DE
 a2:1542	A2	vorstellen	presentar	представлять • представить • знакомить • познакомить	DE
 b1:3169	B1	vorweisen	exhibir	предъявлять • предъявить • выставлять	LAB
-a2:315	A2	dabei	presente	присутствующий • рядом	LAB
+a2:315	A2	dabei	presente	присутствующий	LAB
 b1:1024	B1	Gegenwart	el presente gramatical	настоящее время	DE
 a2:1638	A2	Ahnung	el presentimiento	предчувствие	DE
 b2:1983	B2	Vorahnung	la corazonada	предчувствие	DE
@@ -2822,7 +2822,7 @@ b2:1399	B2	offenherzig	sincero	откровенный	DE
 b2:832	B2	freimütig	franco	откровенный • открытый	DE
 a2:1317	A2	Situation	la situación	ситуация	DE
 a2:325	A2	darüber	sobre eso	об этом	DE
-b1:561	B1	daran	en eso	об этом	DE
+b1:561	B1	daran	en eso	об этом • при этом	DE
 a2:1338	A2	sozial	social	социальный	DE
 b1:71	B1	abschaffen	abolir	отменять • отменить	DE
 b1:72	B1	Abschied	la despedida	прощание	DE
@@ -2832,7 +2832,7 @@ b1:81	B1	Absicht	la intención	намерение	DE
 b1:83	B1	absolvieren	terminar los estudios	оканчивать • окончить (учёбу)	DE
 b1:84	B1	absperren	acordonar	ограждать • оградить	DE
 b1:87	B1	abstatten	hacer una visita	посещать • посетить	DE
-b1:88	B1	abstürzen	estrellarse	падать • упасть	DE
+b1:88	B1	abstürzen	estrellarse	разбиваться • разбиться	DE
 b1:89	B1	abwechseln	alternar	чередовать • сменять • сменить	DE
 b1:93	B1	Agentur	la agencia	агентство	DE
 b1:94	B1	Abwesenheit	la ausencia	отсутствие	DE
@@ -2879,7 +2879,7 @@ b1:177	B1	Attribut	el atributo	атрибут	DE
 b1:179	B1	Auflauf	el plato gratinado	запеканка	DE
 b1:185	B1	Aufschnitt	el fiambre	мясная нарезка	DE
 b1:187	B1	Aufschwung	el auge	подъём	DE
-b1:188	B1	Aufsehen	el revuelo	внимание	DE
+b1:188	B1	Aufsehen	el revuelo	шумиха • переполох	DE
 b1:189	B1	Aufsicht	la supervisión	надзор	DE
 b1:190	B1	Aufstieg	el ascenso	подъём	DE
 b1:191	B1	Auftrag	el encargo	задание • поручение	DE
@@ -2966,7 +2966,7 @@ b1:356	B1	bereuen	arrepentirse	раскаиваться • раскаяться
 b1:357	B1	Bergführer	el/la guía de montaña	горный проводник	DE
 b1:358	B1	bergab	cuesta abajo	под гору • вниз	DE
 b1:359	B1	bergauf	cuesta arriba	в гору	DE
-b1:360	B1	Bergbahn	el funicular • el teleférico	горный подъёмник	DE
+b1:360	B1	Bergbahn	el funicular • el teleférico	фуникулёр • канатная дорога	DE
 b1:361	B1	bergig	montañoso	гористый	DE
 b1:362	B1	Bericht	el informe	отчёт • доклад	DE
 b1:364	B1	Bernstein	el ámbar	янтарь	DE
@@ -3162,7 +3162,7 @@ b1:734	B1	Elch	el alce	лось	DE
 b1:735	B1	Elektrizität	la electricidad	электричество	DE
 b1:736	B1	Element	el elemento	элемент	DE
 b1:737	B1	elementar	elemental	элементарный	DE
-b1:738	B1	Elend	la miseria	бедствие • плачевное состояние	DE
+b1:738	B1	Elend	la miseria	нищета • плачевное состояние	DE
 b1:741	B1	Empfänger	el destinatario	получатель	DE
 b1:742	B1	Empfehlung	la recomendación	рекомендация	DE
 b1:747	B1	Endstation	la estación terminal	конечная станция	DE
@@ -3265,7 +3265,7 @@ b1:944	B1	Freie	el aire libre	открытый воздух • природа	D
 b1:945	B1	Freikarte	la entrada gratuita	бесплатный билет	DE
 b1:949	B1	Fremdenführer	el guía turístico	гид • экскурсовод	DE
 b1:950	B1	Fremdwort	el extranjerismo	иностранное слово	DE
-b1:951	B1	fressen	devorar	есть • съесть (о животных)	DE
+b1:951	B1	fressen	devorar	пожирать • сожрать	DE
 b1:952	B1	freundschaftlich	amistoso	дружеский	DE
 b1:954	B1	Frische	la frescura	свежесть	DE
 b1:955	B1	Frist	el plazo	срок	DE
@@ -3409,7 +3409,7 @@ a2:419	A2	Erfolg	el éxito	успех	DE
 b1:1557	B1	Knüller	el gran éxito	хит • большой успех	LAB
 a2:399	A2	einzig	único	единственный	DE
 b2:2410	B2	einzigartig	singular	уникальный	DE
-b2:2513	B2	einmalig	irrepetible	неповторимый • однократный	LAB
+b2:2513	B2	einmalig	irrepetible	неповторимый	LAB
 a2:1029	A2	nützlich	útil	полезный	DE
 b1:493	B1	brauchbar	aprovechable	пригодный	DE
 b1:3358	B1	trotz	a pesar de	несмотря на	DE
@@ -3477,7 +3477,7 @@ c1:40	C1	bekannt geben	dar a conocer	сообщать • сообщить • �
 b1:138	B1	anscheinend	al parecer	по-видимому	DE
 c1:203	C1	augenscheinlich	a todas luces	очевидно	DE
 b1:2019	B1	Öffnung	la abertura	отверстие	DE
-b2:695	B2	Eröffnung	la apertura • la inauguración	открытие • сообщение	DE
+b2:695	B2	Eröffnung	la apertura • la inauguración	открытие	DE
 b1:120	B1	anlehnen	apoyar	прислонять • прислонить • поддерживать	LAB
 b1:1746	B1	lehnen	arrimar	прислонять • придвигать	LAB
 b1:2818	B1	stützen	apuntalar	поддерживать • поддержать • подпирать • подпереть	DE
@@ -3505,14 +3505,14 @@ b1:3103	B1	sich versichern	cerciorarse • asegurarse	убеждаться • �
 b2:2450	B2	sichergehen	asegurarse	убеждаться • убедиться	DE
 b1:147	B1	Ansiedlung	el asentamiento	посёлок • поселение	DE
 b1:2616	B1	Siedlung	el poblado	посёлок	DE
-b1:3775	B1	zuordnen	adscribir	соотносить • соотнести	DE
+b1:3775	B1	zuordnen	adscribir	прикреплять • прикрепить	DE
 b2:2093	B2	zuteilen	repartir • asignar	распределять • распределить • выделять • выделить	DE
 b2:2097	B2	zuweisen	asignar • destinar	выделять • выделить • направлять • направить	DE
 b1:2065	B1	Partnerschaft	la colaboración	сотрудничество • партнёрство	LAB
 b1:3058	B1	Verein	la asociación	общество • объединение	DE
 b1:2451	B1	schlau	astuto	хитрый	DE
-b2:977	B2	gewieft	curtido • hábil	искушённый • изворотливый	DE
-b1:2951	B1	übernehmen	asumir	перенимать • перенять • брать на себя • взять на себя	DE
+b2:977	B2	gewieft	curtido • hábil	закалённый • ловкий	DE
+b1:2951	B1	übernehmen	asumir	принимать • принять • брать на себя • взять на себя	DE
 b2:2445	B2	antreten	asumir el cargo	вступать в должность • вступить в должность	LAB
 b1:25	B1	Angelegenheit	el asunto	дело	DE
 b2:76	B2	Affäre	el escándalo • la aventura	афера • любовная связь	DE
@@ -3628,7 +3628,7 @@ b1:1568	B1	Komfort	la comodidad	комфорт	DE
 b1:1883	B1	Mitgefühl	la compasión	сочувствие	DE
 b1:1451	B1	Kamerad	el compañero	товарищ	DE
 b2:2822	B2	Kompanie	la compañía	рота	DE
-b2:1930	B2	verrechnen	compensar • liquidar	засчитывать • рассчитываться (по счёту)	LAB
+b2:1930	B2	verrechnen	compensar • liquidar	компенсировать • рассчитываться (по счёту)	LAB
 c1:298	C1	entschädigen	indemnizar	возмещать • возместить • компенсировать	DE
 b1:3534	B1	Konkurrenz	la competencia	конкуренция	DE
 b2:1539	B2	Sachkenntnis	la pericia	знание дела • компетентность	DE
@@ -3647,7 +3647,7 @@ b1:1007	B1	Gedränge	la aglomeración	давка • толпа	DE
 b1:1008	B1	gedruckt	impreso	напечатанный • печатный	DE
 b1:1009	B1	Geduld	la paciencia	терпение	DE
 b1:1010	B1	sich gedulden	tener paciencia	терпеть • потерпеть	DE
-b1:1013	B1	gefährden	poner en peligro	угрожать • подвергать опасности • подвергнуть опасности	DE
+b1:1013	B1	gefährden	poner en peligro	ставить под угрозу • подвергать опасности • подвергнуть опасности	DE
 b1:1015	B1	Gefangene	el prisionero	пленный	DE
 b1:1017	B1	Geflügel	las aves de corral	домашняя птица	DE
 b1:1018	B1	Geflüster	el susurro	шёпот	DE
@@ -3755,7 +3755,7 @@ b1:1178	B1	Haken	el gancho	крюк • крючок	DE
 b1:1179	B1	Halbinsel	la península	полуостров	DE
 b1:1180	B1	Halbmond	la media luna	полумесяц	DE
 b1:1181	B1	Halbschuh	el zapato bajo	полуботинок	DE
-b1:1182	B1	halbtags	a tiempo parcial	неполный рабочий день	DE
+b1:1182	B1	halbtags	a tiempo parcial	на неполный рабочий день	DE
 b1:1183	B1	Halsband	el collar	ошейник	DE
 b1:1184	B1	Halstuch	el pañuelo de cuello	шейный платок	DE
 b1:1186	B1	haltbar	duradero	прочный • долговечный	DE
@@ -3850,7 +3850,7 @@ b1:1342	B1	Illustration	la ilustración	иллюстрация	DE
 b1:1344	B1	Imker	el apicultor	пчеловод	DE
 b1:1346	B1	impfen	vacunar	делать прививку • сделать прививку	DE
 b1:1348	B1	importieren	importar	импортировать	DE
-b1:1349	B1	Inbegriff	el símbolo	символ • воплощение	DE
+b1:1349	B1	Inbegriff	el símbolo	символ	DE
 b1:1352	B1	indirekt	indirecto	косвенный • непрямой	DE
 b1:1353	B1	indiskret	indiscreto	нетактичный • нескромный	DE
 b1:1355	B1	Industrie	la industria	промышленность • индустрия	DE
@@ -3866,7 +3866,7 @@ b1:1371	B1	innerhalb	dentro de	внутри • в пределах • чере
 b1:1375	B1	Insektenstich	la picadura de insecto	укус насекомого	DE
 b1:1379	B1	inständig	insistente	настойчивый • настоятельный	DE
 b1:1380	B1	Instinkt	el instinto	инстинкт	DE
-b1:1382	B1	intakt	operativo	исправный • неповреждённый	DE
+b1:1382	B1	intakt	operativo	исправный • рабочий	DE
 b1:1383	B1	integrieren	integrar	включать • включить • интегрировать	DE
 b1:1384	B1	Intelligenz	la inteligencia	интеллект • интеллигенция	DE
 b1:1385	B1	intensiv	intenso	интенсивный	DE
@@ -3992,7 +3992,7 @@ b1:1555	B1	Knoten	el nudo	узел	DE
 b1:1559	B1	knurren	gruñir	рычать	DE
 b1:1560	B1	Köder	el cebo	приманка • наживка	DE
 b1:1561	B1	Kohle	el carbón	уголь	DE
-b1:1562	B1	Kollegbuch	la libreta de calificaciones	тетрадь для конспектов	DE
+b1:1562	B1	Kollegbuch	la libreta de calificaciones	зачётная книжка	DE
 b1:1564	B1	Kollektiv	el colectivo	коллектив	DE
 b1:1565	B1	Kolonie	la colonia	колония	DE
 b1:1567	B1	Komet	el cometa	комета	DE
@@ -4018,7 +4018,7 @@ b1:1597	B1	Kosmetik	los cosméticos	косметика	DE
 b1:1598	B1	kosmetisch	cosmético	косметический	DE
 b1:1600	B1	Kost	la alimentación	питание • пища	DE
 b1:1601	B1	Rohkost	los alimentos crudos	сырая пища	DE
-b1:1602	B1	Schonkost	la dieta blanda	диетическое питание	DE
+b1:1602	B1	Schonkost	la dieta blanda	щадящая диета	DE
 b1:1604	B1	Kostensenkung	la reducción de costes	снижение издержек	DE
 b1:1606	B1	krächzen	graznar	каркать	DE
 b1:1608	B1	Kraftverkehr	el tráfico rodado	автомобильное движение	DE
@@ -4054,7 +4054,7 @@ b1:1656	B1	kulturell	cultural	культурный	DE
 b1:1657	B1	Kummer	la pena	горе • печаль	DE
 b1:1661	B1	Kundendienst	el servicio al cliente	обслуживание клиентов	DE
 b1:1664	B1	kündigen	dimitir	увольняться • уволиться	DE
-b1:1665	B1	Kündigung	la rescisión del contrato laboral	увольнение	DE
+b1:1665	B1	Kündigung	la rescisión del contrato laboral	увольнение • расторжение трудового договора	DE
 b1:1666	B1	Kundschaft	la clientela	клиентура	DE
 b1:1669	B1	künstlerisch	artístico	художественный	DE
 b1:1671	B1	Kunstseide	la seda artificial	искусственный шёлк	DE
@@ -4064,7 +4064,7 @@ b1:1674	B1	kuppeln	acoplar	соединять • соединить	DE
 b1:1676	B1	Kurbel	la manivela	кривошип • рукоятка	DE
 b1:1679	B1	Kursbuch	el horario de trenes	расписание поездов	DE
 b1:1681	B1	Kürze	la brevedad	краткость	DE
-b1:1683	B1	kurzfristig	a corto plazo	краткосрочный • на короткое время	DE
+b1:1683	B1	kurzfristig	a corto plazo	в краткосрочной перспективе • на короткий срок	DE
 b1:1685	B1	Kurzschluss	el cortocircuito	короткое замыкание	DE
 b1:1686	B1	kurzsichtig	miope	близорукий	DE
 b1:1689	B1	kuscheln	acurrucarse	прижиматься • прижаться	DE
@@ -4083,7 +4083,7 @@ b1:1706	B1	lahmlegen	paralizar	парализовать	DE
 b1:1710	B1	Kastanie	el castaño	каштан	DE
 b1:1711	B1	Kosten	los costes	затраты • расходы • издержки	DE
 b1:1714	B1	landen	aterrizar	приземляться • приземлиться	DE
-b1:1715	B1	Länderspiel	el partido internacional	международное соревнование • международный матч	DE
+b1:1715	B1	Länderspiel	el partido internacional	международный матч • матч сборных	DE
 b1:1716	B1	Landhaus	la casa de campo	загородный дом • деревенский дом	DE
 b1:1717	B1	ländlich	rural	сельский • деревенский	DE
 b1:1718	B1	Landstraße	la carretera	шоссе	DE
@@ -4183,7 +4183,7 @@ b1:1275	B1	hinübergehen	cruzar	переходить • перейти	DE
 b2:1125	B2	hinüberfahren	cruzar • transportar	перевозить • перевезти • переезжать • переехать	DE
 b1:2096	B1	Pflege	el cuidado	уход	DE
 b2:855	B2	Fürsorge	el cuidado • la tutela	забота • попечение	DE
-b1:3423	B1	Betreuer	el cuidador	опекун	DE
+b1:3423	B1	Betreuer	el cuidador	сиделка • работник по уходу	DE
 b1:18	B1	anbauen	cultivar	выращивать • вырастить	DE
 b2:146	B2	bebauen	cultivar • edificar	обрабатывать • обработать • застраивать • застроить	DE
 b1:784	B1	erfüllen	cumplir	выполнять • выполнить	DE
@@ -4391,7 +4391,7 @@ b1:1594	B1	körperlich	corporal	физический	DE
 b2:2624	B2	physisch	físico	физический	DE
 b1:1105	B1	Gewinn	la ganancia	прибыль	DE
 b1:3056	B1	Verdienst	los ingresos	доходы • заработок	LAB
-b1:824	B1	Ertrag	el rendimiento • la cosecha	доход • урожай	LAB
+b1:824	B1	Ertrag	el rendimiento • la cosecha	урожайность • урожай	LAB
 b1:3487	B1	garantieren	garantizar	гарантировать • обеспечивать	LAB
 b1:1487	B1	Kehle	la garganta	горло	DE
 b1:2202	B1	Rachen	la faringe	глотка • зев	DE
@@ -4431,7 +4431,7 @@ b1:2553	B1	schwellen	hincharse	опухать • опухнуть • набу�
 b1:1282	B1	historisch	histórico	исторический	DE
 b1:1852	B1	Maul	el hocico	морда • пасть	DE
 b1:2492	B1	Schnauze	el morro	морда (животного)	DE
-b1:1305	B1	Homosexuelle	el/la homosexual	гомосексуалист	DE
+b1:1305	B1	Homosexuelle	el/la homosexual	гомосексуал	DE
 b1:1310	B1	Horizont	el horizonte	горизонт	DE
 c1:366	C1	Gesichtskreis	el campo de visión	поле зрения • кругозор	LAB
 b1:2517	B1	schrecklich	horrible	ужасный • страшный	DE
@@ -4519,7 +4519,7 @@ b1:1821	B1	Mais	el maíz	кукуруза	DE
 b1:1822	B1	Maiskolben	la mazorca de maíz	кукурузный початок	DE
 b1:1824	B1	Makulatur	el papel usado	макулатура	DE
 b1:1826	B1	Malerei	la pintura	живопись	DE
-b1:1827	B1	mancherlei	variado	разный • всякий	DE
+b1:1827	B1	mancherlei	variado	разнообразный • разный	DE
 b1:1828	B1	Mandel	la almendra	миндаль • миндалина	DE
 b1:1829	B1	Mangel	la carencia	недостаток • нехватка	DE
 b1:1831	B1	Marathonlauf	el maratón	марафонский бег	DE
@@ -4555,7 +4555,7 @@ b1:1873	B1	Mietvertrag	el contrato de alquiler	договор найма • д�
 b1:1875	B1	Minderheit	la minoría	меньшинство	DE
 b1:1876	B1	minderjährig	menor de edad	несовершеннолетний	DE
 b1:1880	B1	Misserfolg	el fracaso	неудача	DE
-b1:1882	B1	mitführen	llevar consigo	везти с собой • иметь при себе	DE
+b1:1882	B1	mitführen	llevar consigo	брать с собой • носить с собой	DE
 b1:1887	B1	mittelmäßig	mediocre	посредственный • заурядный	DE
 b1:1888	B1	mitten	en el centro	посреди • в середине	DE
 b1:1890	B1	Mobbing	el acoso laboral	травля на работе • моббинг	LAB
@@ -4604,7 +4604,7 @@ b1:1942	B1	Nachfrage	la demanda	спрос • запрос	DE
 b1:1943	B1	nachgeben	ceder	уступать • уступить	DE
 b1:1944	B1	nachholen	recuperar lo perdido	навёрстывать • наверстать	DE
 b1:1945	B1	Nachkomme	el/la descendiente	потомок	DE
-b1:1949	B1	Nachteil	la desventaja	ущерб • недостаток	DE
+b1:1949	B1	Nachteil	la desventaja	недостаток • невыгодное положение	DE
 b1:1950	B1	Nachtigall	el ruiseñor	соловей	DE
 b1:1951	B1	Nachtklub	el club nocturno	ночной клуб	DE
 b1:1952	B1	nächtlich	nocturno	ночной	DE
@@ -4672,7 +4672,7 @@ b1:2048	B1	paarweise	por parejas	парами • попарно	DE
 b1:2050	B1	Palast	el palacio	дворец	DE
 b1:2051	B1	Panik	el pánico	паника	DE
 b1:2052	B1	Panne	el contratiempo	неприятность • неудача	LAB
-b1:2053	B1	Pannendienst	la asistencia en carretera	аварийная служба для автомобилей	DE
+b1:2053	B1	Pannendienst	la asistencia en carretera	техническая помощь на дороге	DE
 b1:2054	B1	Pantoffel	la zapatilla de casa	тапочка • домашняя туфля	DE
 b1:2055	B1	Panzer	el tanque	танк	DE
 b1:2056	B1	Pappe	el cartón	картон	DE
@@ -4719,10 +4719,10 @@ b1:2109	B1	pikant	picante	пикантный • острый	DE
 b1:2110	B1	Pilger	el peregrino	паломник	DE
 b1:2111	B1	Pionier	el pionero	пионер	DE
 b1:2112	B1	Pistole	la pistola	пистолет	DE
-b1:2113	B1	Plage	el tormento	мучение • бедствие	DE
+b1:2113	B1	Plage	el tormento	мучение • мука	DE
 b1:2115	B1	Plane	la lona	брезент • тент	DE
 b1:2116	B1	Planetarium	el planetario	планетарий	DE
-b1:2117	B1	plangemäß	según lo previsto	плановый • планомерный	DE
+b1:2117	B1	plangemäß	según lo previsto	по плану • как запланировано	DE
 b1:2118	B1	planmäßig	planificado	планомерный • плановый	DE
 b1:2119	B1	plantschen	chapotear	плескаться	DE
 b1:2122	B1	platzen	estallar	лопаться • лопнуть • взрываться	LAB
@@ -4737,7 +4737,7 @@ b1:2137	B1	Versicherungspolice	la póliza de seguro	страховой поли�
 b1:2138	B1	Poliklinik	la policlínica	поликлиника	DE
 b1:2139	B1	Polizeirevier	la comisaría de policía	полицейский участок	DE
 b1:2140	B1	Pollen	el polen	пыльца	DE
-b1:2141	B1	Polster	el cojín	обивка дивана	DE
+b1:2141	B1	Polster	el cojín	диванная подушка	DE
 b1:2143	B1	Porto	el franqueo	почтовые расходы	DE
 b1:2145	B1	Porzellan	la porcelana	фарфор	DE
 b1:2147	B1	Postanweisung	el giro postal	денежный перевод	DE
@@ -4891,7 +4891,7 @@ b1:2389	B1	Sauerstoff	el oxígeno	кислород	DE
 b1:2390	B1	saufen	beber en exceso	пьянствовать	DE
 b1:2392	B1	Sauger	la tetina	соска (на бутылочке)	DE
 b1:2393	B1	Säugling	el/la lactante	грудной ребёнок • младенец	DE
-b1:2395	B1	Saum	el dobladillo	кайма • край	DE
+b1:2395	B1	Saum	el dobladillo	подогнутый край • подшитый край	DE
 b1:2396	B1	säumen	hacer el dobladillo	подрубать • подрубить	DE
 b1:2397	B1	Säure	el ácido	кислота	DE
 b1:2398	B1	Schachbrett	el tablero de ajedrez	шахматная доска	DE
@@ -4945,7 +4945,7 @@ b1:3453	B1	einschließlich	con inclusión de	включая	DE
 b1:3514	B1	inklusive	inclusive	включая	DE
 b2:552	B2	eingerechnet	incluido en el cálculo	включённый • учтённый	DE
 b1:3003	B1	unglaublich	increíble	невероятный	DE
-b2:2568	B2	unfassbar	inconcebible	невероятный	DE
+b2:2568	B2	unfassbar	inconcebible	непостижимый • немыслимый	DE
 b1:2989	B1	unbequem	incómodo	неудобный	DE
 b2:1813	B2	unbehaglich	desasosegado	беспокойный • неспокойный	LAB
 b1:2591	B1	selbstständig	autónomo	самостоятельный • самозанятый	LAB
@@ -5103,7 +5103,7 @@ b2:1511	B2	Regung	el impulso • la emoción	порыв • эмоция	LAB
 b1:1448	B1	Kai	el muelle	набережная • причал	DE
 b1:2108	B1	Pier	el espigón	мол • пирс	DE
 b1:2705	B1	Sprungfeder	el resorte	пружина	DE
-b1:3659	B1	Strafzettel	la multa de tráfico	штрафная квитанция	DE
+b1:3659	B1	Strafzettel	la multa de tráfico	штраф за нарушение правил дорожного движения	DE
 b2:903	B2	Geldbuße	la multa	денежный штраф	DE
 b1:1992	B1	Not	la penuria	нужда • нехватка	LAB
 b1:259	B1	Bedarf	la necesidad	потребность	DE
@@ -5187,7 +5187,7 @@ b2:1575	B2	Schieber	la corredera • el/la especulador	задвижка • сп
 b1:1172	B1	hacken	picar	рубить	DE
 b1:1430	B1	jucken	dar picor	чесаться	DE
 b1:2402	B1	Schädling	el organismo nocivo	вредитель	DE
-b2:1639	B2	Seuche	la epidemia	эпидемия • заразная болезнь	DE
+b2:1639	B2	Seuche	la epidemia	эпидемия	DE
 b1:1444	B1	Kader	la plantilla • el núcleo	состав • ядро (коллектива)	DE
 b1:2120	B1	Plast	el plástico	пластмасса	DE
 b1:3545	B1	Kunststoff	el material plástico	пластмасса	DE
@@ -5289,7 +5289,7 @@ b1:1761	B1	Leistung	el logro	достижение	DE
 b2:1389	B2	Nutzeffekt	el rendimiento	коэффициент полезного действия	DE
 c2:173	C2	Leistungsfähigkeit	la capacidad de trabajo • el rendimiento	работоспособность • производительность	LAB
 b1:3117	B1	verteilen	repartir	распределять • распределить • разделять • разделить	DE
-b2:112	B2	austragen	repartir • disputar	разносить • разнести • вынашивать • выносить	DE
+b2:112	B2	austragen	repartir • disputar	разносить • разнести • доставлять • проводить (соревнование)	DE
 b1:2831	B1	tadeln	reprender	порицать	DE
 b1:3309	B1	Aufführung	la función	спектакль • функция	LAB
 b2:353	B2	Darstellung	la representación • la exposición	изображение • изложение	DE
@@ -5327,7 +5327,7 @@ b1:1791	B1	lockig	rizado	кудрявый	DE
 b1:587	B1	Diebstahl	el hurto	кража	DE
 b2:2133	B2	Raub	el robo	грабёж	DE
 b1:2464	B1	Schließfach	la taquilla	ячейка камеры хранения	DE
-b1:2466	B1	schlingen	entrelazar	вить • свить • обвивать • обвить	DE
+b1:2466	B1	schlingen	entrelazar	сплетать • сплести • переплетать • переплести	DE
 b1:2467	B1	Schlitz	la ranura	щель • прорезь	DE
 b1:2468	B1	Schlosser	el cerrajero	слесарь	DE
 b1:2470	B1	schluchzen	sollozar	всхлипывать • рыдать	DE
@@ -5371,7 +5371,7 @@ b1:2524	B1	Schuhwerk	el calzado	обувь	DE
 b1:2526	B1	schuldig	culpable	виновный • виноватый	DE
 b1:2527	B1	Schuppen	el cobertizo	сарай	DE
 b1:2528	B1	Schuss	el disparo	выстрел	DE
-b1:2529	B1	Schüttelfrost	los escalofríos	озноб • лихорадка	DE
+b1:2529	B1	Schüttelfrost	los escalofríos	озноб • дрожь	DE
 b1:2532	B1	Schutz	la protección	защита	DE
 b1:2533	B1	Schutzbrille	las gafas protectoras	защитные очки	DE
 b1:2534	B1	Schutzhelm	el casco protector	защитная каска	DE
@@ -5419,7 +5419,7 @@ b1:2589	B1	Sekt	el vino espumoso	игристое вино	DE
 b1:2592	B1	selbstbewusst	seguro de sí mismo	уверенный в себе	DE
 b1:2595	B1	Semester	el semestre	семестр	DE
 b1:2597	B1	Sender	el transmisor	передатчик • радиостанция	DE
-b1:2598	B1	Sendung	el envío • el programa	посылка • отправление	DE
+b1:2598	B1	Sendung	el envío • el programa	отправление • передача	DE
 b1:2599	B1	Senior	el/la sénior	пожилой человек • пенсионер	DE
 b1:2601	B1	sich senken	descender	опускаться • опуститься • понижаться • понизиться	DE
 b1:2602	B1	senkrecht	vertical	вертикальный	DE
@@ -5476,7 +5476,7 @@ b1:2689	B1	sponsern	patrocinar	спонсировать	DE
 b1:2690	B1	spontan	espontáneo	спонтанный	DE
 b1:2691	B1	Sportfunk	los programas deportivos	спортивные передачи	DE
 b1:2692	B1	Sprachführer	la guía de conversación	разговорник	DE
-b1:2693	B1	Sprecher	el/la hablante	оратор • докладчик • диктор	DE
+b1:2693	B1	Sprecher	el/la hablante	говорящий • носитель языка	DE
 b1:2694	B1	Sprechstunde	el horario de consulta	часы приёма	DE
 b1:2695	B1	Sprechzimmer	la consulta	приёмная • врачебный кабинет	DE
 b1:2696	B1	Sprichwort	el refrán	пословица	DE
@@ -5489,7 +5489,7 @@ b1:2708	B1	Spule	el carrete	катушка	DE
 b1:2711	B1	stabil	estable	стабильный • устойчивый	DE
 b1:2712	B1	Stachel	el aguijón	жало • шип	DE
 b1:2713	B1	Stachelbeere	la grosella espinosa	крыжовник	DE
-b1:2714	B1	Stadtbahn	el tren urbano • el metro ligero	городская железная дорога	DE
+b1:2714	B1	Stadtbahn	el tren urbano • el metro ligero	городская железная дорога • лёгкое метро	DE
 b1:2715	B1	Städter	el/la urbanita	горожанин	DE
 b1:2716	B1	Stahl	el acero	сталь	DE
 b1:2717	B1	Stall	el establo	хлев • конюшня	DE
@@ -5647,7 +5647,7 @@ b1:2988	B1	unbedingt	sin falta	обязательно • непременно	D
 b1:2990	B1	unbestimmt	indeterminado	неопределённый	DE
 b1:2991	B1	unbrauchbar	inservible	непригодный	DE
 b1:2992	B1	undankbar	desagradecido	неблагодарный	DE
-b1:2994	B1	unentschieden	empatado	нерешённый • ничейный	DE
+b1:2994	B1	unentschieden	empatado	ничейный	DE
 b1:2995	B1	unerwartet	inesperado	неожиданный	DE
 b1:2996	B1	Ungeduld	la impaciencia	нетерпение	DE
 b1:2998	B1	ungemütlich	poco acogedor	неуютный	DE
@@ -5741,7 +5741,7 @@ b1:3196	B1	Wäscherei	la lavandería	прачечная	DE
 b1:3198	B1	Wasserfall	la cascada	водопад	DE
 b1:3199	B1	Wasserleitung	la tubería de agua	водопровод	DE
 b1:3200	B1	Wassersport	los deportes acuáticos	водный спорт	DE
-b1:3201	B1	Wasserski	el esquí acuático	водная лыжа	DE
+b1:3201	B1	Wasserski	el esquí acuático	водные лыжи	DE
 b1:3204	B1	Webadresse	la dirección de internet	интернет-адрес • веб-адрес	DE
 b1:3208	B1	weder	ni	ни	DE
 b1:3209	B1	weglegen	apartar	откладывать в сторону • отложить в сторону	DE
@@ -5789,7 +5789,7 @@ b1:3281	B1	Zufall	la casualidad	случайность	DE
 b1:3282	B1	zufällig	fortuito	случайный	DE
 b1:3289	B1	zurückbleiben	quedarse atrás	отставать • отстать	DE
 b1:3292	B1	Zuschauerraum	la sala de espectadores	зрительный зал	DE
-b1:3295	B1	Zutat	el ingrediente	ингредиент • добавка	DE
+b1:3295	B1	Zutat	el ingrediente	ингредиент • составная часть	DE
 b1:3297	B1	zuverlässig	fiable	надёжный	DE
 b1:3300	B1	zwar	ciertamente	хотя • правда	DE
 b1:3302	B1	zwecklos	vano	бесполезный • напрасный	DE
@@ -5892,7 +5892,7 @@ c1:514	C1	Verkehrswesen	el sistema de transporte	транспортная сис
 b1:1546	B1	knattern	tabletear	трещать	DE
 b2:2735	B2	klappern	traquetear	греметь	DE
 b1:3084	B1	verlegen	trasladar • aplazar	переносить • перенести	DE
-b2:1765	B2	überführen	trasladar • probar la culpabilidad	перевозить • перевезти • переправлять • переправить (через реку)	DE
+b2:1765	B2	überführen	trasladar • probar la culpabilidad	перевозить • перевезти • доказывать вину • доказать вину	DE
 b2:2313	B2	umlegen	recolocar	перекладывать • переложить	DE
 b1:2127	B1	Plunder	los cachivaches	хлам	DE
 b2:2372	B2	Kram	los trastos	барахло	DE
@@ -5955,7 +5955,7 @@ b1:602	B1	Dotter	la yema	желток	DE
 b2:520	B2	Eidotter	la yema de huevo	яичный желток	DE
 b2:919	B2	Gemüt	el temperamento	темперамент • нрав	LAB
 b1:404	B1	Betonung	el énfasis	ударение • акцент	DE
-b2:1348	B2	Nachdruck	el énfasis • la reimpresión	упор • акцент	DE
+b2:1348	B2	Nachdruck	el énfasis • la reimpresión	акцент • перепечатка	DE
 b1:1373	B1	innig	entrañable	сердечный • искренний	DE
 b1:1389	B1	intim	íntimo	интимный	DE
 b1:2037	B1	Organ	el órgano	орган	DE
@@ -5994,7 +5994,7 @@ b2:2339	B2	britisch	británico	британский	DE
 b2:1147	B2	Hohn	el escarnio	насмешка • издевательство	DE
 b2:1671	B2	Spott	la burla • la mofa	насмешка • издевательство • злая шутка	DE
 b2:958	B2	Gespött	la burla	насмешка	DE
-b2:1063	B2	hänseln	ridiculizar	дразнить	DE
+b2:1063	B2	hänseln	ridiculizar	высмеивать • высмеять • насмехаться	DE
 b2:1673	B2	spotten	burlarse de	высмеивать • высмеять • насмехаться	DE
 b2:1896	B2	verhöhnen	escarnecer	высмеивать • высмеять	DE
 b2:1941	B2	verspotten	mofarse de	высмеивать • высмеять	DE
@@ -6062,7 +6062,7 @@ b2:1981	B2	vollziehen	llevar a efecto	исполнять • исполнить 
 b2:2566	B2	hinrichten	ajusticiar	казнить	DE
 b2:2752	B2	Exemplar	el ejemplar	экземпляр	DE
 c1:216	C1	beispielhaft	modélico	образцовый • примерный	DE
-b2:467	B2	durcharbeiten	desarrollar • estudiar a fondo	прорабатывать • проработать • вымешивать • вымесить	DE
+b2:467	B2	durcharbeiten	desarrollar • estudiar a fondo	разрабатывать • разработать • тщательно изучать • тщательно изучить	DE
 b2:1338	B2	Müllentsorgung	la eliminación de residuos	утилизация отходов	DE
 b2:1442	B2	pfänden	embargar	описывать имущество • описать имущество • арестовывать имущество • арестовать имущество	DE
 c1:232	C1	beschlagnahmen	incautarse de • confiscar	конфисковать • изымать	LAB
@@ -6122,8 +6122,8 @@ b2:2329	B2	italienisch	italiano	итальянский	DE
 b2:2346	B2	japanisch	japonés	японский	DE
 b2:1240	B2	Lesbe	la lesbiana	лесбиянка	DE
 b2:2686	B2	lesbisch	lésbico	лесбийский	DE
-b2:1417	B2	orten	detectar	определять местонахождение • определить местонахождение	DE
-b2:2849	B2	ausfindig machen	hallar	разыскивать • разыскать	DE
+b2:1417	B2	orten	detectar	обнаруживать • обнаружить	DE
+b2:2849	B2	ausfindig machen	hallar	находить • найти • разыскать	DE
 b2:2160	B2	Mama	la mamá	мама	DE
 b2:1282	B2	manipulieren	manipular	манипулировать	DE
 b2:1739	B2	totschlagen	matar a golpes	забивать насмерть • забить насмерть	DE
@@ -6227,7 +6227,7 @@ b1:3377	B1	anhaben	llevar puesto	быть одетым в	DE
 b1:3380	B1	Anrufbeantworter	el contestador automático	автоответчик	DE
 b1:3381	B1	anschaffen	adquirir	приобретать • приобрести	DE
 b1:3383	B1	anschnallen	abrocharse el cinturón	пристёгиваться • пристегнуться	DE
-b1:3384	B1	ansprechen	dirigirse a	обращаться • обратиться к • заговорить с	LAB
+b1:3384	B1	ansprechen	dirigirse a	обращаться к • обратиться к • заговорить с	LAB
 b1:3385	B1	Anspruch	la exigencia	претензия	DE
 b1:3386	B1	Antwortbogen	la hoja de respuestas	бланк ответов	DE
 b1:3387	B1	Anwältin	la abogada	адвокат	DE
@@ -6259,7 +6259,7 @@ b1:3434	B1	Bundesrat	el Consejo Federal	бундесрат	DE
 b1:3435	B1	Bundestag	el Bundestag	бундестаг	DE
 b1:3436	B1	Bürgermeister	el alcalde	мэр	DE
 b1:3438	B1	City	el centro de la ciudad	центр города	DE
-b1:3440	B1	cool	estupendamente	классный	DE
+b1:3440	B1	cool	estupendamente	классно	DE
 b1:3442	B1	Daten	los datos	данные	DE
 b1:3446	B1	digital	digital	цифровой	DE
 b1:3449	B1	DVD	el DVD	DVD	DE
@@ -6530,12 +6530,12 @@ b2:98	B2	sich aufdrängen	importunar	навязываться • навязат
 b2:100	B2	Aufschluss	la explicación • la información	разъяснение • информация	DE
 b2:101	B2	Augenleiden	la enfermedad ocular	глазная болезнь	DE
 b2:102	B2	Augenmaß	el sentido de la proporción	чувство меры • глазомер	LAB
-b2:103	B2	Äußerlichkeit	la afectación	внешняя сторона	DE
+b2:103	B2	Äußerlichkeit	la afectación	манерность • показное поведение	DE
 b2:104	B2	Äußerung	el enunciado • la expresión	высказывание • проявление	DE
 b2:106	B2	aussichtslos	sin perspectivas	безнадёжный • бесперспективный	DE
 b2:107	B2	ausspannen	desenganchar • relajarse	распрягать • распрячь • отдыхать • отдохнуть	DE
 b2:108	B2	ausstatten	equipar • decorar	оснащать • оснастить • оформлять • оформить	DE
-b2:114	B2	austreten	desgastar • darse de baja	вытаптывать • вытоптать • выходить (из организации) • выйти (из организации)	DE
+b2:114	B2	austreten	desgastar • darse de baja	изнашивать • износить • выходить (из организации) • выйти (из организации)	DE
 b2:115	B2	auswärtig	exterior	иностранный • внешний	DE
 b2:116	B2	ausweichend	evasivo	уклончивый • неопределённый	DE
 b2:121	B2	Auszeichnung	la distinción • la condecoración	награда • орден	LAB
@@ -6560,7 +6560,7 @@ b2:155	B2	sich begnügen	conformarse con	довольствоваться • у
 b2:156	B2	begünstigen	favorecer	благоприятствовать • способствовать	LAB
 b2:158	B2	beharren	mantenerse firme	стоять на своём • настаивать	LAB
 b2:161	B2	Beihilfe	la ayuda estatal • el complemento	государственное пособие • надбавка	DE
-b2:162	B2	beiläufig	casual	случайный • мимоходом	LAB
+b2:162	B2	beiläufig	casual	случайный • непреднамеренный	LAB
 b2:163	B2	beispiellos	sin precedentes	беспрецедентный • небывалый	LAB
 b2:168	B2	beizen	decapar • teñir	протравливать • протравить • морить (древесину)	DE
 b2:170	B2	bejahrt	de edad avanzada	пожилой	DE
@@ -6570,7 +6570,7 @@ b2:175	B2	belagern	asediar	осаждать • осадить • окружа�
 b2:176	B2	belanglos	insignificante	незначительный • неважный	DE
 b2:179	B2	beleben	revitalizar	оживлять • оживить	DE
 b2:181	B2	beleibt	corpulento	тучный • полный • дородный	DE
-b2:183	B2	Belieben	el gusto • la voluntad	усмотрение • желание	DE
+b2:183	B2	Belieben	el gusto • la voluntad	удовольствие • желание	DE
 b2:185	B2	sich bemächtigen	apoderarse de	захватывать • захватить • овладевать • овладеть	DE
 b2:186	B2	Benennung	la designación	наименование • назначение	LAB
 b2:187	B2	Steuerberater	el asesor fiscal	налоговый консультант	DE
@@ -6627,7 +6627,7 @@ b2:269	B2	Blockade	el bloqueo	блокада	DE
 b2:270	B2	Blockhaus	la casa de troncos	бревенчатый дом	DE
 b2:272	B2	Blumenkranz	la corona de flores	венок из цветов	DE
 b2:273	B2	Blumenzucht	la floricultura	цветоводство	DE
-b2:274	B2	Blutkonserve	la bolsa de sangre	консервированная кровь	DE
+b2:274	B2	Blutkonserve	la bolsa de sangre	пакет с кровью • консервированная кровь	DE
 b2:275	B2	Blutalkohol	la alcoholemia	содержание алкоголя в крови	DE
 b2:276	B2	blutarm	anémico	малокровный	DE
 b2:277	B2	Blutarmut	la anemia	малокровие	DE
@@ -6675,7 +6675,7 @@ b2:1743	B2	Transit	el tránsito	транзит	DE
 b2:475	B2	Durchfuhr	el transporte en tránsito	транзит • провоз	DE
 b2:2653	B2	Tumor	el tumor	опухоль	DE
 b2:570	B2	einmütig	unánime	единодушный	DE
-b2:583	B2	einstimmig	por unanimidad	единогласный • единодушный	DE
+b2:583	B2	einstimmig	por unanimidad	единогласно • единодушно	DE
 b2:1626	B2	Sehkraft	la vista	зрение • вид	LAB
 b2:2303	B2	Vision	la visión	видение	DE
 b2:1028	B2	Grenzbezirk	la zona fronteriza	приграничный район	DE
@@ -6819,7 +6819,7 @@ b2:471	B2	durchbringen	sacar adelante • despilfarrar	проводить • п
 b2:472	B2	Durchbruch	el avance decisivo • la brecha	прорыв	DE
 b2:476	B2	Durchführung	la ejecución	выполнение • осуществление	LAB
 b2:477	B2	durchgreifend	radical	радикальный	DE
-b2:478	B2	durchlaufen	atravesar • recorrer	пробегать • пробежать • протекать • протечь	DE
+b2:478	B2	durchlaufen	atravesar • recorrer	проходить • пройти • обходить • обойти	DE
 b2:480	B2	Durchmesser	el diámetro	диаметр	DE
 b2:483	B2	durchschauen	calar	видеть насквозь • разгадывать • разгадать	DE
 b2:484	B2	durchschlagen	colar • perforar	процеживать • процедить • пробивать • пробить	DE
@@ -6966,7 +6966,7 @@ b2:725	B2	Erz	el mineral	руда	DE
 b2:727	B2	erzürnen	enfurecer	сердить • рассердить	DE
 b2:728	B2	Esche	el fresno	ясень	DE
 b2:729	B2	Espe	el álamo temblón	осина	DE
-b2:731	B2	europaweit	en toda Europa	общеевропейский • в масштабе всей Европы	DE
+b2:731	B2	europaweit	en toda Europa	во всей Европе • в масштабе всей Европы	DE
 b2:732	B2	Euter	la ubre	вымя	DE
 b2:734	B2	Exekutive	el poder ejecutivo	исполнительный орган • исполнительная власть	DE
 b2:735	B2	Exil	el destierro	изгнание • ссылка	DE
@@ -6977,7 +6977,7 @@ b2:740	B2	Export	la exportación	экспорт • вывоз	DE
 b2:741	B2	exportieren	exportar	экспортировать • вывозить • вывезти	DE
 b2:742	B2	exquisit	exquisito	изысканный • утончённый	DE
 b2:743	B2	Extremismus	el extremismo	экстремизм	DE
-b2:744	B2	Fabel	la fábula • la leyenda	басня • фабула	DE
+b2:744	B2	Fabel	la fábula • la leyenda	басня • легенда	DE
 b2:745	B2	Fabrikat	el producto manufacturado	промышленная продукция • изделие	DE
 b2:748	B2	Fackel	la antorcha	факел	DE
 b2:749	B2	fahl	pálido • apagado	тусклый • бледный	DE
@@ -7057,7 +7057,7 @@ b2:849	B2	Funkspruch	el radiograma	радиограмма	DE
 b2:850	B2	Funkstation	la emisora	радиостанция	DE
 b2:851	B2	Funkstörung	la interferencia de radio	радиопомехи	DE
 b2:852	B2	Funkverbindung	la radiocomunicación	радиосвязь	DE
-b2:853	B2	Funktionär	el/la dirigente • el/la activista	активист • функционер	DE
+b2:853	B2	Funktionär	el/la dirigente • el/la activista	руководитель • активист	DE
 b2:854	B2	Furche	el surco • la arruga	борозда • морщина	DE
 b2:856	B2	Fürsprache	la intercesión	заступничество • доброе слово	DE
 b2:857	B2	Futtertrog	el comedero	кормушка	DE
@@ -7104,7 +7104,7 @@ b2:931	B2	Genugtuung	la satisfacción	удовлетворение	DE
 b2:932	B2	Gepäcknetz	la red portaequipajes	багажная сетка	DE
 b2:933	B2	Gepäckwagen	el vagón de equipajes	багажный вагон	DE
 b2:934	B2	geraten	acabar en • salir bien	попадать • попасть • удаваться • удаться	DE
-b2:935	B2	aufs Geratewohl	al azar	удача (наудачу)	DE
+b2:935	B2	aufs Geratewohl	al azar	наугад • наудачу	DE
 b2:936	B2	geräuschlos	sin ruido	тихо • бесшумно	DE
 b2:938	B2	gerinnen	coagularse • cuajarse	свёртываться • свернуться • створаживаться	LAB
 b2:939	B2	Gerippe	el esqueleto • el armazón	скелет • остов • каркас	DE
@@ -7145,7 +7145,7 @@ b2:994	B2	Glatze	la calva	лысина	DE
 b2:995	B2	Stirnglatze	las entradas	залысина	DE
 b2:996	B2	gleichmütig	ecuánime	уравновешенный • хладнокровный	DE
 b2:997	B2	Gleichnis	la parábola	притча	DE
-b2:1000	B2	gliedern	estructurar	разделять • разделить	DE
+b2:1000	B2	gliedern	estructurar	структурировать • разделять на части	DE
 b2:1001	B2	glimmen	arder sin llama	тлеть	DE
 b2:1004	B2	Glut	la brasa • el calor intenso	жар • зной	DE
 b2:1005	B2	Gnade	la misericordia • el perdón	милость • помилование	DE
@@ -7225,7 +7225,7 @@ b2:1105	B2	hervorrufen	provocar • evocar	вызывать • вызвать �
 b2:1106	B2	sich hervortun	distinguirse	выделяться • выделиться • отличаться • отличиться	DE
 b2:1107	B2	Herzflattern	las palpitaciones	сердцебиение	DE
 b2:1108	B2	Herzschwäche	la insuficiencia cardíaca	сердечная недостаточность	DE
-b2:1109	B2	Herzversagen	el fallo cardíaco • la parada cardíaca	остановка сердца • сердечная недостаточность	DE
+b2:1109	B2	Herzversagen	el fallo cardíaco • la parada cardíaca	сердечная недостаточность • остановка сердца	DE
 b2:1110	B2	Hetze	la incitación • el hostigamiento	подстрекательство • натравливание	DE
 b2:1111	B2	hetzen	azuzar • perseguir	натравливать • травить (преследовать)	LAB
 b2:1113	B2	Heuschnupfen	la fiebre del heno	сенная лихорадка • поллиноз	DE
@@ -7379,7 +7379,7 @@ b2:1314	B2	mildern	mitigar • atenuar	облегчать • смягчать	L
 b2:1315	B2	militant	beligerante	воинственный	DE
 b2:1318	B2	militärfrei	exento del servicio militar	не подлежащий призыву	DE
 b2:1319	B2	minder	menor • menos	меньший • меньше	DE
-b2:1321	B2	minderwertig	de baja calidad	низкокачественный • неполноценный	LAB
+b2:1321	B2	minderwertig	de baja calidad	низкокачественный • низкосортный	LAB
 b2:1323	B2	missbilligen	desaprobar	не одобрять • осуждать • осудить	DE
 b2:1324	B2	missbrauchen	abusar de	злоупотреблять • злоупотребить	DE
 b2:1325	B2	missfallen	desagradar	не нравиться • не понравиться	DE
@@ -7391,7 +7391,7 @@ b2:1335	B2	moderieren	moderar • presentar	модерировать • вес�
 b2:1336	B2	Moment	el factor decisivo	решающий фактор	LAB
 b2:1337	B2	Monatsschrift	la revista mensual	ежемесячный журнал	DE
 b2:1339	B2	Atommüll	los residuos radiactivos	радиоактивные отходы	DE
-b2:1340	B2	mulmig	intranquilo	неуютный • небезопасный • боязливый	DE
+b2:1340	B2	mulmig	intranquilo	беспокойный • тревожный • боязливый	DE
 b2:1341	B2	münden	desembocar	впадать (о реке) • выходить (об улице)	LAB
 b2:1342	B2	Muße	el ocio	свободное время • досуг	DE
 b2:1343	B2	müßig	ocioso	бездеятельный • праздный	DE
@@ -7429,7 +7429,7 @@ b2:1383	B2	nimmermehr	nunca más	больше никогда	DE
 b2:1384	B2	nominieren	nominar	выдвигать • выдвинуть • номинировать	DE
 b2:1385	B2	normieren	normalizar	нормировать	DE
 b2:1386	B2	nötigenfalls	si es necesario	при необходимости	DE
-b2:1387	B2	Notstand	el estado de emergencia • el estado de excepción	бедственное положение • чрезвычайное положение	DE
+b2:1387	B2	Notstand	el estado de emergencia • el estado de excepción	чрезвычайная ситуация • чрезвычайное положение	DE
 b2:1388	B2	Notwehr	la legítima defensa	необходимая оборона	DE
 b2:1390	B2	Nutzholz	la madera industrial	деловая древесина	DE
 b2:1392	B2	Oberst	el/la coronel	полковник	DE
@@ -7572,7 +7572,7 @@ b2:1585	B2	Schleudersitz	el asiento eyectable	катапультное крес�
 b2:1587	B2	Schlusswort	las palabras de clausura	заключительное слово	DE
 b2:1589	B2	Schmarotzer	el parásito	тунеядец • паразит	DE
 b2:1590	B2	schmeicheln	adular	льстить • польстить	DE
-b2:1591	B2	Schmerzensgeld	la indemnización por daños morales	компенсация за причинённые страдания	DE
+b2:1591	B2	Schmerzensgeld	la indemnización por daños morales	компенсация морального вреда	DE
 b2:1593	B2	schmollen	enfurruñarse	дуться • обижаться	LAB
 b2:1594	B2	Schmuggel	el contrabando	контрабанда	DE
 b2:1595	B2	Schnappschuss	la instantánea	моментальный снимок	DE
@@ -7652,7 +7652,7 @@ b2:1686	B2	Staatshaushalt	el presupuesto estatal	государственный 
 b2:1687	B2	Staatsmann	el/la estadista	государственный деятель	DE
 b2:1689	B2	stabilisieren	estabilizar	стабилизировать	DE
 b2:1690	B2	Stahlwerk	la acería	сталелитейный завод	DE
-b2:1697	B2	Steckbrief	el cartel de búsqueda	описание разыскиваемого лица	DE
+b2:1697	B2	Steckbrief	el cartel de búsqueda	объявление о розыске	DE
 b2:1699	B2	Steuergelder	los ingresos tributarios	налоговые поступления	DE
 b2:1700	B2	Steuererhöhung	el aumento de impuestos	повышение налогов	DE
 b2:1701	B2	Steuersenkung	la reducción de impuestos	снижение налогов	DE
@@ -7815,7 +7815,7 @@ b2:1961	B2	verwundern	asombrar	удивлять • удивить	DE
 b2:1963	B2	Verwüstung	la devastación	опустошение	DE
 b2:1965	B2	verzögern	demorar	затягивать • затянуть • задерживать • задержать	DE
 b2:1966	B2	sich verzögern	demorarse	задерживаться • задержаться • затягиваться • затянуться	DE
-b2:1967	B2	verzollen	declarar en aduana	оплачивать пошлину • оплатить пошлину	DE
+b2:1967	B2	verzollen	declarar en aduana	декларировать на таможне • задекларировать на таможне	DE
 b2:1968	B2	verzweifeln	desesperarse	отчаиваться • отчаяться	DE
 b2:1970	B2	Viehbestand	la cabaña ganadera	поголовье скота	DE
 b2:1971	B2	Viehzucht	la ganadería	животноводство	DE
@@ -7892,7 +7892,7 @@ b2:2088	B2	Zusage	la respuesta afirmativa	согласие • положите�
 b2:2090	B2	zusammenlegen	juntar	складывать • сложить	DE
 b2:2091	B2	zuschneiden	cortar a medida	кроить • скроить	DE
 b2:2094	B2	zutrauen	creer capaz	считать способным • ожидать (от кого-либо)	DE
-b2:2098	B2	Zuwendung	la ayuda económica • la atención	денежная помощь • внимание	LAB
+b2:2098	B2	Zuwendung	la ayuda económica • la atención	денежная помощь • забота	LAB
 b2:2099	B2	zuwider	en contra de	против • вопреки	LAB
 b2:2100	B2	zwanglos	espontáneo • informal	непринуждённый • свободный	DE
 b2:2106	B2	Zwischenraum	el espacio intermedio	промежуток • зазор	DE
@@ -7906,7 +7906,7 @@ b2:2125	B2	womit	con qué	чем	DE
 b2:2126	B2	Diener	el criado	слуга	DE
 b2:2127	B2	Kilo	el kilo	килограмм	DE
 b2:2129	B2	Euro	el euro	евро	DE
-b2:2130	B2	verziehen	torcer el gesto	кривить • скривить	DE
+b2:2130	B2	verziehen	torcer el gesto	кривиться • скривиться	DE
 b2:2135	B2	Villa	la villa	вилла	DE
 b2:2137	B2	erstatten	reembolsar	возмещать • возместить	DE
 b2:2140	B2	Ehrlichkeit	la honradez	честность	DE
@@ -7946,7 +7946,7 @@ b2:2208	B2	Hintern	el trasero	зад	DE
 b2:2209	B2	Knast	la cárcel	тюряга	DE
 b2:2211	B2	Meile	la milla	миля	DE
 b2:2215	B2	Zelle	la celda	камера	DE
-b2:2218	B2	wund	herido	израненный	DE
+b2:2218	B2	wund	herido	раненый	DE
 b2:2220	B2	woanders	en otra parte	в другом месте	DE
 b2:2221	B2	russisch	ruso	русский	DE
 b2:2222	B2	Pfund	la libra	фунт	DE
@@ -8058,7 +8058,7 @@ b2:2424	B2	ausnutzen	aprovechar • aprovecharse de	использовать	DE
 b2:2429	B2	ansonsten	por lo demás	в остальном	DE
 b2:2436	B2	aua	¡ay!	ой	DE
 b2:2438	B2	Teenager	el/la adolescente	подросток	DE
-b2:2440	B2	sacht	suavemente	осторожно	DE
+b2:2440	B2	sacht	suavemente	мягко • легко	DE
 b2:2443	B2	Thron	el trono	трон	DE
 b2:2444	B2	riskant	arriesgado	рискованный	DE
 b2:2446	B2	Bandit	el bandido	бандит	DE
@@ -8096,7 +8096,7 @@ b2:2495	B2	hurra	¡hurra!	ура	DE
 b2:2496	B2	widerstehen	resistir	сопротивляться • устоять	DE
 b2:2499	B2	Unschuld	la inocencia	невинность	DE
 b2:2500	B2	Sensor	el sensor	датчик	DE
-b2:2501	B2	Nachbarschaft	el vecindario	соседство	DE
+b2:2501	B2	Nachbarschaft	el vecindario	округа • соседство	DE
 b2:2503	B2	flirten	coquetear	флиртовать	DE
 b2:2504	B2	ausleihen	tomar prestado	брать взаймы • взять взаймы	DE
 b2:2506	B2	Zwang	la coacción	принуждение	DE
@@ -8128,7 +8128,7 @@ b2:2564	B2	andermal	en otra ocasión	в другой раз	DE
 b2:2567	B2	Profil	el perfil	профиль	DE
 b2:2569	B2	weltweit	en todo el mundo	во всём мире	DE
 b2:2572	B2	Perle	la perla	жемчужина	DE
-b2:2575	B2	Ranger	el/la guardabosques	лесничий	DE
+b2:2575	B2	Ranger	el/la guardabosques	лесник	DE
 b2:2576	B2	Wurzel	la raíz	корень	DE
 b2:2577	B2	Produzent	el productor	продюсер	DE
 b2:2578	B2	komplex	complejo	сложный	DE
@@ -8182,7 +8182,7 @@ b2:2659	B2	Formel	la fórmula	формула	DE
 b2:2661	B2	katholisch	católico	католический	DE
 b2:2664	B2	Echo	el eco	эхо	DE
 b2:2666	B2	talentiert	talentoso	талантливый	DE
-b2:2667	B2	herrje	¡ay de mí!	ой-ой	DE
+b2:2667	B2	herrje	¡ay de mí!	горе мне • увы	DE
 b2:2669	B2	Henker	el verdugo	палач	DE
 b2:2672	B2	heimkommen	volver a casa	приходить домой • прийти домой	DE
 b2:2673	B2	schmuggeln	traficar de contrabando	провозить контрабандой • провезти контрабандой	DE
@@ -8262,7 +8262,7 @@ b2:2802	B2	Turnier	el torneo	турнир	DE
 b2:2803	B2	Enge	la estrechez	теснота	DE
 b2:2804	B2	Nickerchen	la siesta	короткий сон	DE
 b2:2805	B2	hierbei	en esto	при этом	DE
-b2:2806	B2	rummachen	besarse	обжиматься	DE
+b2:2806	B2	rummachen	besarse	целоваться • поцеловаться	DE
 b2:2807	B2	bluffen	farolear	блефовать	DE
 b2:2808	B2	hiervon	de esto	из этого	DE
 b2:2810	B2	Angreifer	el/la atacante	нападающий	DE
@@ -8392,7 +8392,7 @@ c1:127	C1	Prozessor	el procesador	процессор	DE
 c1:128	C1	Radioübertragung	la transmisión radiofónica	радиопередача	DE
 c1:131	C1	Rennen mit Hindernissen	la carrera de obstáculos	бег с препятствиями	DE
 c1:132	C1	Reparaturkosten	los costes de reparación	расходы на ремонт	DE
-c1:133	C1	Rettungsstelle	el puesto de primeros auxilios	пункт скорой помощи	DE
+c1:133	C1	Rettungsstelle	el puesto de primeros auxilios	пункт первой помощи	DE
 c1:134	C1	rezeptpflichtig	sujeto a prescripción médica	отпускаемый по рецепту	DE
 c1:136	C1	Scheibenwischer	el limpiaparabrisas	стеклоочиститель	DE
 c1:137	C1	Schiedsrichter	el árbitro	судья • арбитр	DE
@@ -8452,7 +8452,7 @@ c1:220	C1	benachteiligen	perjudicar • discriminar	ущемлять • уще�
 c1:221	C1	Berufsberater	el orientador profesional	консультант по профориентации	DE
 c1:225	C1	Berufsberatung	la orientación profesional	консультация по профориентации	DE
 c1:226	C1	Berufsgeheimnis	el secreto profesional	профессиональная тайна	DE
-c1:227	C1	Berufung	la vocación	призвание • ссылка (на что-либо)	DE
+c1:227	C1	Berufung	la vocación	призвание	DE
 c1:228	C1	Besatzungsmacht	la potencia ocupante	оккупационная власть	DE
 c1:235	C1	beträchtlich	sustancial	значительный • немалый	DE
 c1:236	C1	Betriebskosten	los gastos de explotación • los costes de producción	эксплуатационные расходы • производственные расходы	DE
@@ -8471,11 +8471,11 @@ c1:249	C1	Botschafter	el embajador	посол	DE
 c1:251	C1	Computersprache	el lenguaje informático	компьютерный язык	DE
 c1:252	C1	Dachgepäckträger	la baca	багажник на крыше автомобиля	DE
 c1:255	C1	dauerhaft	duradero • resistente	длительный • прочный	DE
-c1:256	C1	dazwischenkommen	surgir • interponerse	случаться • случиться • вмешиваться • вмешаться	DE
+c1:256	C1	dazwischenkommen	surgir • interponerse	возникать • возникнуть • вмешиваться • вмешаться	DE
 c1:257	C1	Haushaltsdefizit	el déficit presupuestario	бюджетный дефицит	DE
 c1:258	C1	Zolldeklaration	la declaración aduanera	таможенная декларация	DE
 c1:259	C1	Delegation	la delegación	делегация	DE
-c1:260	C1	Eigentumsdelikt	el delito contra la propiedad	нарушение права собственности	DE
+c1:260	C1	Eigentumsdelikt	el delito contra la propiedad	преступление против собственности	DE
 c1:261	C1	Verkehrsdelikt	la infracción de tráfico	нарушение правил движения	DE
 c1:263	C1	dessen ungeachtet	a pesar de ello	несмотря на это • невзирая на это	DE
 c1:264	C1	Nachrichtendienst	el servicio de inteligencia	разведывательная служба	DE
@@ -8487,7 +8487,7 @@ c1:270	C1	Diplomatie	la diplomacia	дипломатия	DE
 c1:272	C1	Dirigentenstab	la batuta	дирижёрская палочка	DE
 c1:273	C1	Diskettenlaufwerk	la disquetera	дисковод для дискет	DE
 c1:274	C1	disqualifizieren	descalificar	дисквалифицировать	DE
-c1:275	C1	Durchfuhrverbot	la prohibición de tránsito	запрет транзита	DE
+c1:275	C1	Durchfuhrverbot	la prohibición de tránsito	запрет сквозного проезда	DE
 c1:276	C1	Durchgangsverkehr	el tráfico de paso	транзитное движение	DE
 c1:279	C1	eingeschrieben	certificado • inscrito	записанный • зарегистрированный	DE
 c1:281	C1	Einkommensteuer	el impuesto sobre la renta	подоходный налог	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	основной закон • кон�
 c1:375	C1	Gütertransport	el transporte de mercancías	перевозка грузов	DE
 c1:376	C1	Haft	la detención	заключение под стражу • арест	DE
 c1:377	C1	Haftbefehl	la orden de detención	ордер на арест	DE
-c1:378	C1	haften	responder de • avalar	нести ответственность	LAB
+c1:378	C1	haften	responder de • avalar	нести ответственность • ручаться	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	срок хранения	DE
 c1:382	C1	Handelsvertretung	la representación comercial	торговое представительство	DE
 c1:383	C1	Hauptversammlung	la junta general	общее собрание	DE
@@ -8583,7 +8583,7 @@ c1:388	C1	heldenhaft	heroico	героический	DE
 c1:389	C1	Herrschaft	el dominio	господство • власть	DE
 c1:391	C1	herunterstürzen	precipitarse • caer al suelo	падать • упасть • обрушиваться • обрушиться	DE
 c1:392	C1	sich hinreißen lassen	dejarse llevar	увлекаться • увлечься	DE
-c1:393	C1	Industrieabgase	las emisiones industriales	промышленные отходящие газы	DE
+c1:393	C1	Industrieabgase	las emisiones industriales	промышленные выбросы	DE
 c1:394	C1	Industrieabwässer	las aguas residuales industriales	промышленные сточные воды	DE
 c1:395	C1	Industrieanlage	la instalación industrial	промышленный комплекс	DE
 c1:396	C1	inhaftieren	encarcelar	заключать под стражу • заключить под стражу	DE
@@ -8597,7 +8597,7 @@ c1:406	C1	körperbehindert	con discapacidad física	с ограниченным�
 c1:408	C1	Kriegsbeschädigte	el mutilado de guerra	инвалид войны	DE
 c1:409	C1	Kriegsgefangene	el prisionero de guerra	военнопленный	DE
 c1:411	C1	Lawinenwarnung	el aviso de aludes	предупреждение о лавине	DE
-c1:412	C1	Lebenserwartung	la esperanza de vida	средняя продолжительность жизни	DE
+c1:412	C1	Lebenserwartung	la esperanza de vida	ожидаемая продолжительность жизни	DE
 c1:413	C1	lebensgefährlich	potencialmente mortal	угрожающий жизни • опасный	DE
 c1:414	C1	Lebensgefährte	la pareja de hecho	гражданский партнёр • спутник (спутница) жизни	LAB
 c1:415	C1	Lebensstandard	el nivel de vida	уровень жизни	DE
@@ -8750,7 +8750,7 @@ c2:40	C2	Gleichheitszeichen	el signo de igualdad	знак равенства	DE
 c2:41	C2	Inhaltsverzeichnis	el índice	оглавление	DE
 c2:42	C2	Streichinstrument	el instrumento de cuerda frotada	смычковый струнный инструмент	DE
 c2:43	C2	Kassettenrecorder	la grabadora de casetes	кассетный магнитофон	DE
-c2:44	C2	Katastrophendienst	el servicio de protección civil	служба помощи при катастрофах	DE
+c2:44	C2	Katastrophendienst	el servicio de protección civil	служба гражданской защиты	DE
 c2:45	C2	Kostenerstattung	el reembolso de gastos	возмещение расходов	DE
 c2:46	C2	Kostensteigerung	el aumento de costes	рост расходов	DE
 c2:47	C2	Krankenversicherung	el seguro médico	медицинское страхование	DE
@@ -8793,7 +8793,7 @@ c2:93	C2	Wirtschaftsblockade	el bloqueo económico	экономическая б
 c2:94	C2	Bluttransfusion	la transfusión sanguínea	переливание крови	DE
 c2:95	C2	Computersimulation	la simulación por ordenador	компьютерное моделирование	DE
 c2:97	C2	Informationsdefizit	el déficit de información	дефицит информации	DE
-c2:98	C2	Sittlichkeitsdelikt	el delito contra la moral	нарушение норм нравственности	DE
+c2:98	C2	Sittlichkeitsdelikt	el delito contra la moral	преступление против нравственности	DE
 c2:99	C2	Rauschgiftdezernat	la brigada de estupefacientes	отдел борьбы с наркотиками	DE
 c2:100	C2	Dialektik	la dialéctica	диалектика	DE
 c2:101	C2	Bereitschaftsdienst	el servicio de guardia	дежурная служба	DE
@@ -8875,7 +8875,7 @@ c2:187	C2	Preisausschreiben	el certamen	конкурс	DE
 c2:188	C2	rechtsextremistisch	de extrema derecha	правоэкстремистский	DE
 c2:189	C2	Satellitenübertragung	la transmisión por satélite	спутниковая трансляция	DE
 c2:190	C2	Scheidungsprozess	el proceso de divorcio	бракоразводный процесс	DE
-c2:191	C2	Beschwerdeschrift	la reclamación escrita	жалоба	DE
+c2:191	C2	Beschwerdeschrift	la reclamación escrita	письменная жалоба	DE
 c2:192	C2	Schwangerschaftsabbruch	la interrupción del embarazo	прерывание беременности	DE
 c2:193	C2	Selbstbestimmungsrecht	el derecho de autodeterminación	право на самоопределение	DE
 c2:194	C2	Selbsterhaltungstrieb	el instinto de conservación	инстинкт самосохранения	DE
