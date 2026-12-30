@@ -34,7 +34,10 @@ for (const f of ['assets/icon-only.png', 'assets/splash/base.webp', 'assets/spla
 // valodas: visas izejas valodas + vācu, bez angļu
 let reg = rd('languages/registry.js');
 reg = sub(reg, /\{\s*code: "en",[\s\S]*?\},/g, '{\n      code: "de",\n      nativeName: "Deutsch",\n      nativeCode: "DE",\n      active: true,\n      uiAvailable: true,\n      uiPath: "./languages/de/ui.js"\n    },');
-put('languages/registry.js', reg);
+const BR = require('./br.js');   // Português (Brasil): savi avoti courses/en/br/
+put('languages/registry.js', sub(reg, /code: "pt",[\s\S]*?\},/g, reg.match(/code: "pt",[\s\S]*?\},/)[0] + BR.reg));
+put('languages/br/ui.js', BR.ui());
+put('languages/i18n.js', sub(rd('languages/i18n.js'), 'document.documentElement.lang = code;', 'document.documentElement.lang = code === "br" ? "pt-BR" : code;'));
 const codes = [...reg.matchAll(/code: "(\w\w)"/g)].map(m => m[1]), TX = JSON.parse(me('ui-teksti.json'));
 if (codes.length !== 32 || codes.some(l => !TX[l])) throw Error('valodas ' + codes.length);
 const map = (x, f) => x && typeof x === 'object' ? (Array.isArray(x) ? x.map(y => map(y, f)) : Object.fromEntries(Object.entries(x).map(([k, v]) => [k, map(v, f)]))) : typeof x === 'string' ? f(x) : x;
@@ -70,13 +73,14 @@ h = sub(h, '<link rel="stylesheet" href="./splash-anim.css">', '<link rel="style
 h = sub(h, /\s*<script src="\.\/audio-index\.js"><\/script>/g, '');
 h = sub(h, './languages/data-loader.js', './en-dati.js');
 const panel = kurssHtml.match(/<section class="kurss-overlay" id="kurssPanel"[\s\S]*?<\/section>/)[0].replace('id="kurssPanel"', 'id="enKurss" hidden');
-const names = Object.fromEntries(codes.map(l => [l, [TX[l].gb, TX[l].us]])), nn = Object.fromEntries([...reg.matchAll(/code: "(\w+)",\s*nativeName: "([^"]+)"/g)].map(m => [m[1], m[2]]));
-h = sub(h, '<script src="./storage.js"></script>', panel + `\n  <script>window.LANGS=${JSON.stringify(codes.map(l => [l, nn[l]]))};window.EN_APP=true;window.EN_NAMES=${JSON.stringify(names)};</script>\n  <script src="./en-ielade.js"></script>\n  <script src="./kurss.js"></script>\n  <script src="./storage.js"></script>`);
+const names = Object.fromEntries(codes.flatMap(l => [[l, [TX[l].gb, TX[l].us]], ...(l === 'pt' ? [['br', [TX.pt.gb, TX.pt.us]]] : [])])), nn = Object.fromEntries([...reg.matchAll(/code: "(\w+)",\s*nativeName: "([^"]+)"/g)].map(m => [m[1], m[2]]));
+h = sub(h, '<script src="./storage.js"></script>', panel + `\n  <script>window.LANGS=${JSON.stringify(codes.flatMap(l => l === 'pt' ? [[l, nn[l]], ['br', 'Português (Brasil)']] : [[l, nn[l]]]))};window.EN_APP=true;window.EN_NAMES=${JSON.stringify(names)};</script>\n  <script src="./en-ielade.js"></script>\n  <script src="./kurss.js"></script>\n  <script src="./storage.js"></script>`);
 // sākuma ekrāna foto: Lielbritānija — lauva, ASV — baltgalvas ērglis (maina enRenderVariantSwitch)
 h = sub(h, 'class="mh-eagle" src="./assets/home-eagle.webp"', 'class="mh-eagle" src="./assets/home-lion.webp"');
 for (const f of ['home-lion.webp', 'home-bald-eagle.webp']) put('assets/' + f, fs.readFileSync(path.join(__dirname, f)));
 put('index.html', h);
 cp.execFileSync('python3', [path.join(__dirname, 'dati.py'), out], { stdio: 'inherit' });
+BR(out);
 
 // saspiež datus (sk. en-ielade.js); USA failos skaitlis = tāda pati rinda kā GB failā
 const D = path.join(out, 'data'), raw = {};

@@ -101,7 +101,7 @@ ${sec('study-section study-important', '❗', S.important, ps(c[9]))}</div></art
   function show(back) {
     decks = [];
     const [t, s, h] = V[view[0]](view[1]);
-    if (!APP) document.documentElement.lang = D.l === 'gr' ? 'el' : D.l;
+    if (!APP) document.documentElement.lang = D.l === 'gr' ? 'el' : D.l === 'br' ? 'pt-BR' : D.l;
     $('title').innerHTML = m(t); $('sub').innerHTML = m(s); $('back').textContent = APP && view[0] === 'menu' ? '✕' : D.ui.back; $('back').hidden = view[0] === 'menu' && !APP; $('lang').hidden = view[0] !== 'menu' || APP;
     body.innerHTML = h; body.querySelectorAll('[data-deck]').forEach(draw);
     body.scrollTop = back ? pos[view.join('/')] || 0 : 0;

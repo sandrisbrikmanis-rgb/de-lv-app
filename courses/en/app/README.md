@@ -5,3 +5,4 @@
 - Darbības vārdiem 7 formas; formas, kuru nav (know, must …), nerāda. Rakstot der jebkurš variants no „a • b”, un „went” der tikpat labi kā „he went”.
 - **Skaņas vēl nav** (lietotājs 2026-12-29). Kad būs: `EnAudio` failā `en-dati.js` un audio gabali `dati.py` tāpat kā `courses/es/app/pilna`.
 - „Avoti un licences” paslēpts: tur ir vācu kursa avoti.
+- **Português (Brasil)** (`br`) ir 33. valoda: avoti `courses/en/br/`, ieliek `br.js`.
