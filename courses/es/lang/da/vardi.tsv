@@ -33,7 +33,7 @@ a2:1740	A2	vorher	antes	Før	DE
 a2:536	A2	früher	anteriormente	Tidligere • Før	LAB
 b1:3298	B1	zuvor	previamente	Forinden • Tidligere	DE
 a1:704	A1	Ansage	el aviso por megafonía	Meddelelse (over højttaler)	LAB
-a2:74	A2	Anzeige	el anuncio • el aviso	Annonce • Meddelelse • Anmeldelse	DE
+a2:74	A2	Anzeige	el anuncio • el aviso	Annonce • Meddelelse	DE
 b1:1376	B1	Inserat	el anuncio	Annonce	DE
 b1:3648	B1	Spot	el anuncio publicitario	Reklame • Reklamespot	LAB
 a1:713	A1	ausmachen	apagar	At slukke	DE
@@ -59,7 +59,7 @@ a1:65	A1	Badezimmer	el cuarto de baño	Badeværelse	DE
 a1:733	A1	Fahrkarte	el billete	Billet	DE
 a2:1440	A2	Ticket	el billete • la entrada	Billet	DE
 a1:589	A1	Tasche	la bolsa	Taske • Pose	LAB
-a2:1479	A2	Tüte	la bolsa de papel	Pose	DE
+a2:1479	A2	Tüte	la bolsa de papel	Papirspose	DE
 a1:44	A1	Arm	el brazo	Arm	DE
 a1:584	A1	suchen	buscar	At søge • At lede efter	LAB
 a2:982	A2	nachschlagen	consultar	At slå op • At rådføre sig med	LAB
@@ -67,7 +67,7 @@ b2:750	B2	fahnden	buscar intensamente	At efterlyse • At eftersøge	DE
 a1:342	A1	Kopf	la cabeza	Hoved	DE
 a1:121	A1	Café	la cafetería	Cafe	DE
 a1:560	A1	Socke	el calcetín	Sok	DE
-a2:1404	A2	Strumpf	la media	Strømpe • Strømpebukser	LAB
+a2:1404	A2	Strumpf	la media	Strømpe	LAB
 a1:647	A1	Weg	el camino	Vej	DE
 a1:278	A1	Hemd	la camisa	Skjorte	DE
 b1:2007	B1	Oberhemd	la camisa de vestir	Skjorte	DE
@@ -125,7 +125,7 @@ a2:1527	A2	Viertel	la cuarta parte	Fjerdedel	LAB
 a1:264	A1	Hals	el cuello	Hals • Krave	LAB
 a1:641	A1	warm	cálido	Varm	DE
 b2:920	B2	gemütvoll	cordial • acogedor	Varm • Hyggelig	DE
-a1:57	A1	aus	de	Fra • Ud	DE
+a1:57	A1	aus	de	Fra • Ud af	DE
 a1:661	A1	wieder	otra vez	Igen	DE
 a1:701	A1	noch mal	una vez más	Igen	DE
 b2:2332	B2	erneut	de nuevo	Igen	DE
@@ -492,7 +492,7 @@ a1:268	A1	Handschuh	el guante	Handske	DE
 a1:269	A1	Handtasche	el bolso	Håndtaske	DE
 a1:270	A1	Handtuch	la toalla	Håndklæde	DE
 a1:275	A1	heiß	caliente	Varm • Hed	DE
-a1:276	A1	heißen	llamarse • significar	At hedde	DE
+a1:276	A1	heißen	llamarse • significar	At hedde • At betyde	DE
 a1:279	A1	Herbst	el otoño	Efterår	DE
 a1:280	A1	Herr	el señor	Herre • Hr.	DE
 a1:281	A1	heute	hoy	I dag	DE
@@ -845,7 +845,7 @@ b1:258	B1	Becken	el vaso de piscina	Bassin	LAB
 a1:775	A1	Wohnung	el piso	Lejlighed • Etage	LAB
 a1:475	A1	Pflanze	la planta	Plante • Etage	LAB
 a1:595	A1	Teller	el plato	Tallerken	DE
-a2:580	A2	Gericht	el plato • el tribunal	Ret • Måltid	DE
+a2:580	A2	Gericht	el plato • el tribunal	Ret • Domstol	DE
 a1:654	A1	wenig	poco	Lidt • Få	DE
 a1:92	A1	bisschen	un poco	Lidt	DE
 a1:150	A1	dürfen	poder	At få lov	DE
@@ -1059,7 +1059,7 @@ a2:1293	A2	sich freuen	alegrarse	At glæde sig	DE
 a2:209	A2	Baumwolle	el algodón	Bomuld	DE
 a2:725	A2	je	alguna vez	Nogensinde • En gang	LAB
 a2:384	A2	einige	algunos	Nogle • Få	DE
-b1:839	B1	etliche	unos cuantos	Adskillige	DE
+b1:839	B1	etliche	unos cuantos	Nogle få • Nogle	DE
 a2:716	A2	irgendein	alguno	En eller anden	DE
 a2:96	A2	Atem	el aliento	Ånde	DE
 b1:1206	B1	Hauch	el soplo	Pust • Vindpust	LAB
@@ -1072,7 +1072,7 @@ b1:3088	B1	vermieten	poner en alquiler	At udleje	DE
 a2:938	A2	Miete	el alquiler	Leje	DE
 b1:3717	B1	Vermietung	el arrendamiento	Udlejning	DE
 a2:657	A2	herum	alrededor	Omkring	DE
-b1:2973	B1	umher	de un lado a otro	Omkring	DE
+b1:2973	B1	umher	de un lado a otro	Frem og tilbage	DE
 a2:258	A2	bitter	amargo	Bitter	DE
 b2:1102	B2	herb	amargo • agrio	Bitter • Sur	LAB
 a2:119	A2	aufheitern	alegrar	At opmuntre	DE
@@ -1160,7 +1160,7 @@ b2:2107	B2	wechseln	cambiar • sustituir	At skifte • At veksle	DE
 a2:1302	A2	sich umziehen	cambiarse de ropa	At klæde om • At skifte tøj	DE
 a2:36	A2	Änderung	la modificación	Ændring	DE
 b1:3039	B1	Veränderung	el cambio	Forandring	DE
-a2:63	A2	anstecken	prender • contagiar	At sætte fast • At smitte	DE
+a2:63	A2	anstecken	prender • contagiar	At sætte fast • At sætte ild til • At smitte	DE
 a2:64	A2	ansteckend	contagioso • infeccioso	Smitsom	DE
 a2:67	A2	anstrengend	agotador • estresante	Anstrengende • Udmattende	DE
 a2:68	A2	Antibiotikum	el antibiótico	Antibiotikum	DE
@@ -1234,7 +1234,7 @@ a2:201	A2	Bart	la barba	Skæg	DE
 a2:202	A2	Basketball	el baloncesto	Basketball	DE
 a2:204	A2	Bauarbeiter	el obrero de la construcción	Bygningsarbejder • Bygningshåndværker	DE
 a2:205	A2	Bauchweh	el dolor de estómago	Ondt i maven	DE
-a2:208	A2	Bäuerin	la agricultora	Bondekone	DE
+a2:208	A2	Bäuerin	la agricultora	Kvindelig landmand	DE
 a2:215	A2	Beere	la baya	Bær	DE
 a2:216	A2	Beet	el bancal	Bed	DE
 a2:221	A2	behalten	conservar • recordar	At beholde • At huske	DE
@@ -1267,7 +1267,7 @@ a2:269	A2	Bluse	la blusa	Bluse	DE
 a2:270	A2	Blut	la sangre	Blod	DE
 a2:271	A2	bluten	sangrar	At bløde	DE
 a2:273	A2	Bohne	la judía	Bønne	DE
-a2:275	A2	Bootfahren	el paseo en barca	Sejlads	DE
+a2:275	A2	Bootfahren	el paseo en barca	Sejltur	DE
 a2:276	A2	borgen	pedir prestado • prestar	At låne • At låne ud	DE
 a2:278	A2	Bowling	los bolos	Bowling	DE
 a2:279	A2	Boxen	el boxeo	Boksning	DE
@@ -1295,7 +1295,7 @@ a2:312	A2	Computerspiel	el juego de ordenador	Computerspil	DE
 a2:313	A2	Cornflakes	los copos de maíz	Cornflakes	DE
 a2:314	A2	Creme	la crema	Creme	DE
 a2:317	A2	Dach	el tejado	Tag	DE
-a2:318	A2	dafür	para eso • en cambio	For det • Til gengæld	DE
+a2:318	A2	dafür	para eso • en cambio	Til det • Til gengæld	DE
 a2:320	A2	Dame	la dama	Dame	DE
 a2:327	A2	dauern	durar	At vare	DE
 a2:328	A2	davon	de eso	Af det • Om det	DE
@@ -1430,7 +1430,7 @@ a2:598	A2	Gold	el oro	Guld	DE
 a2:600	A2	graben	cavar	At grave	DE
 a2:603	A2	Grenze	la frontera	Grænse	DE
 a2:604	A2	Grießbrei	las gachas de sémola	Semuljegrød	DE
-a2:607	A2	Grundschule	la escuela primaria	Folkeskole	DE
+a2:607	A2	Grundschule	la escuela primaria	Grundskole	DE
 a2:608	A2	Gulasch	el goulash	Gullasch	DE
 a2:609	A2	Gummi	la goma	Gummi	DE
 a2:610	A2	Gürtel	el cinturón	Bælte	DE
@@ -1522,7 +1522,7 @@ a2:753	A2	Kamel	el camello	Kamel	DE
 a2:754	A2	Kamm	el peine	Kam	DE
 a2:757	A2	Kaninchen	el conejo	Kanin	DE
 a2:760	A2	Kapitel	el capítulo	Kapitel	DE
-a2:761	A2	Kappe	la gorra	Kasket • Hætte	DE
+a2:761	A2	Kappe	la gorra	Kasket	DE
 a2:763	A2	kaputtgehen	estropearse	At gå i stykker	DE
 a2:765	A2	Karate	el kárate	Karate	DE
 a2:766	A2	Karte	la tarjeta	Kort	DE
@@ -1568,7 +1568,7 @@ a2:830	A2	Konto	la cuenta	Konto	DE
 a2:831	A2	Kopfschmerzen	el dolor de cabeza	Hovedpine	DE
 a2:832	A2	Kopie	la copia	Kopi	DE
 a2:833	A2	Korb	la cesta	Kurv	DE
-a2:838	A2	Kostüm	el traje de chaqueta	Dragt • Kostume	DE
+a2:838	A2	Kostüm	el traje de chaqueta	Dragt • Spadseredragt	DE
 a2:842	A2	Krankenhaus	el hospital	Hospital	DE
 a2:843	A2	Krankheit	la enfermedad	Sygdom	DE
 a2:844	A2	Kreditkarte	la tarjeta de crédito	Kreditkort	DE
@@ -1722,7 +1722,7 @@ a2:1536	A2	Vorhang	la cortina • el telón	Gardin • Tæppe	DE
 a2:555	A2	Gardine	la cortina	Vinduesgardin	DE
 a2:1547	A2	wachsen	crecer	At vokse	DE
 b2:2250	B2	aufwachsen	criarse	At vokse op	DE
-a2:151	A2	aufziehen	criar • fastidiar	At opfostre • At trække op • At drille	DE
+a2:151	A2	aufziehen	criar • fastidiar	At opfostre • At drille	DE
 b1:837	B1	erziehen	educar	At opdrage • At uddanne	LAB
 a2:241	A2	Besteck	los cubiertos	Bestik	DE
 a2:435	A2	Essbesteck	la cubertería	Bestik	DE
@@ -1736,7 +1736,7 @@ b2:1197	B2	Korps	el cuerpo de ejército	Armékorps	LAB
 a2:1335	A2	sorgen	ocuparse de	At sørge for • At tage sig af	DE
 b1:2098	B1	pflegen	cuidar	At pleje • At passe	DE
 b1:2506	B1	schonen	preservar	At bevare • At beskytte	LAB
-a2:1254	A2	Schuld	la culpa	Skyld • Gæld	DE
+a2:1254	A2	Schuld	la culpa	Skyld	DE
 b1:2525	B1	Schuld	tener la culpa	At have skylden • At være skyld i	LAB
 a2:646	A2	heilen	curar	At helbrede • At hele	DE
 b1:1677	B1	kurieren	sanar	At helbrede • At blive rask	LAB
@@ -1764,7 +1764,7 @@ a2:1719	A2	sportlich	deportivo	Sportslig	DE
 a2:1132	A2	Recht	el derecho	Ret • Rettighed	DE
 b1:181	B1	aufrecht	erguido	Oprejst • Rank	DE
 a2:1494	A2	unangenehm	desagradable	Ubehagelig	DE
-c1:503	C1	verdrießlich	desagradable • malhumorado	Irriteret • Gnaven	DE
+c1:503	C1	verdrießlich	desagradable • malhumorado	Ubehagelig • Gnaven	DE
 a2:154	A2	ausarbeiten	elaborar	At udarbejde	DE
 b1:764	B1	entwickeln	desarrollar	At udvikle	DE
 a2:1291	A2	sich erholen	descansar • recuperarse	At hvile sig • At komme sig	DE
@@ -1888,7 +1888,7 @@ a2:1525	A2	verstecken	esconder	At gemme	DE
 b1:3043	B1	verbergen	ocultar	At skjule	DE
 a2:1608	A2	zuhören	escuchar	At lytte	DE
 b1:1309	B1	horchen	prestar oído	At lytte	DE
-a2:965	A2	Mühe	el esfuerzo	Besvær • Umage	DE
+a2:965	A2	Mühe	el esfuerzo	Anstrengelse • Umage	DE
 a2:240	A2	besonders	especialmente	Særligt • Især	DE
 a2:706	A2	insbesondere	en particular	Især	DE
 a2:189	A2	Bahnhof	la estación de tren	Jernbanestation	DE
@@ -1970,7 +1970,7 @@ b1:2178	B1	prügeln	dar una paliza	At prygle • At slå	DE
 b1:702	B1	einschlagen	dar un golpe	At slå ind	DE
 b2:2433	B2	zuschlagen	propinar un golpe	At slå til	DE
 a2:1473	A2	Tropfen	la gota	Dråbe	DE
-a2:150	A2	aufzeichnen	grabar	At optage • At nedskrive	DE
+a2:150	A2	aufzeichnen	grabar	At optage • At indspille	DE
 b2:210	B2	bespielen	grabar en cinta	At indspille	DE
 a2:780	A2	Kaufhaus	los grandes almacenes	Stormagasin	DE
 a2:463	A2	Farm	la granja	Gård	DE
@@ -1987,14 +1987,14 @@ b1:271	B1	Johannisbeere	la grosella roja	Ribs	DE
 a2:50	A2	anklicken	hacer clic	At klikke	DE
 a2:815	A2	klicken	clicar	At klikke	DE
 a2:351	A2	dorthin	hacia allí	Derhen	DE
-a2:651	A2	her	hacia aquí	Her	DE
+a2:651	A2	her	hacia aquí	Herhen	DE
 a2:1346	A2	Speiseeis	el helado	Flødeis	DE
 a2:124	A2	aufkochen	llevar a ebullición	At koge op	DE
 b1:2615	B1	sieden	hervir	At koge	DE
 a2:446	A2	Faden	el hilo	Tråd	DE
 b1:980	B1	Garn	el hilado	Garn	DE
 a2:1607	A2	Zuhause	el hogar	Hjem	DE
-a2:647	A2	Heim	el hogar • el refugio	Hjem • Bolig	DE
+a2:647	A2	Heim	el hogar • el refugio	Hjem • Tilflugtssted	DE
 b1:1214	B1	Haushalt	la unidad doméstica	Husstand	DE
 a2:294	A2	Brotlaib	la hogaza	Brød	DE
 a2:377	A2	ehrlich	honesto • sincero	Ærlig • Åben	DE
@@ -2008,7 +2008,7 @@ a2:962	A2	Motor	el motor	Motor	DE
 a2:964	A2	Mücke	el mosquito	Myg	DE
 a2:968	A2	Museum	el museo	Museum	DE
 a2:969	A2	Musiker	el músico	Musiker	DE
-a2:970	A2	Muster	la muestra	Mønster • Prøve	DE
+a2:970	A2	Muster	la muestra	Prøve	DE
 a2:973	A2	Muttersprache	la lengua materna	Modersmål	DE
 a2:974	A2	na gut	está bien	Okay • Det er i orden	LAB
 a2:975	A2	nach außen	hacia fuera	Udad	DE
@@ -2117,7 +2117,7 @@ a2:1155	A2	Reparatur	la reparación	Reparation	DE
 a2:1163	A2	riechen	oler	At lugte • At dufte	DE
 a2:1164	A2	Rindfleisch	la carne de vacuno	Oksekød	DE
 a2:1165	A2	Ring	el anillo	Ring	DE
-a2:1166	A2	Rock	la falda	Nederdel • Blazer	DE
+a2:1166	A2	Rock	la falda	Nederdel	DE
 a2:1167	A2	rodeln	deslizarse en trineo	At kælke	DE
 a2:1168	A2	Roggenbrot	el pan de centeno	Rugbrød	DE
 a2:1169	A2	roh	crudo	Rå	DE
@@ -2264,7 +2264,7 @@ a2:1416	A2	Tal	el valle	Dal	DE
 a2:1417	A2	Tankstelle	la gasolinera	Tankstation	DE
 a2:1420	A2	Tanz	el baile	Dans	DE
 a2:1421	A2	Tapete	el papel pintado	Tapet	DE
-a2:1422	A2	Taschenbuch	el libro de bolsillo	Lommebog • Paperback	DE
+a2:1422	A2	Taschenbuch	el libro de bolsillo	Pocketbog • Paperback	DE
 a2:1423	A2	Taube	la paloma	Due	DE
 a2:1425	A2	Taxistand	la parada de taxis	Taxaholdeplads	DE
 a2:1426	A2	Technik	la técnica	Teknik	DE
@@ -2274,7 +2274,7 @@ a2:1430	A2	teilen	dividir	At dele	DE
 a2:1431	A2	Telefonat	la conversación telefónica	Telefonsamtale	DE
 a2:1432	A2	Temperatur	la temperatura	Temperatur	DE
 a2:1433	A2	Tennisplatz	la pista de tenis	Tennisbane	DE
-a2:1434	A2	Tennisschläger	la raqueta de tenis	Tennisketcher	DE
+a2:1434	A2	Tennisschläger	la raqueta de tenis	Tennisketsjer	DE
 a2:1435	A2	Teppich	la alfombra	Tæppe	DE
 a2:1438	A2	Thema	el tema	Emne	DE
 a2:1439	A2	Thermometer	el termómetro	Termometer	DE
@@ -2296,7 +2296,7 @@ a2:1461	A2	Träne	la lágrima	Tåre	DE
 a2:1463	A2	Traubensaft	el zumo de uva	Druesaft	DE
 a2:1465	A2	träumen	soñar	At drømme	DE
 a2:1466	A2	traurig	triste	Trist • Ked af det	DE
-a2:1467	A2	treffen	encontrarse con	At møde • At ramme	DE
+a2:1467	A2	treffen	encontrarse con	At møde • At træffe	DE
 a2:1468	A2	Treffpunkt	el lugar de encuentro	Mødested	DE
 a2:1469	A2	Trick	el truco	Trick	DE
 a2:1472	A2	Trommel	el tambor	Tromme	DE
@@ -2350,7 +2350,7 @@ a2:1561	A2	Wassermelone	la sandía	Vandmelon	DE
 a2:1564	A2	Wecker	el despertador	Vækkeur	DE
 a2:1571	A2	weich gekocht	pasado por agua	Blødkogt	DE
 a2:1574	A2	Weißbrot	el pan blanco	Hvidt brød	DE
-a2:1576	A2	weiter	más adelante	Længere	DE
+a2:1576	A2	weiter	más adelante	Længere fremme • Senere	DE
 a2:1580	A2	Werkzeug	la herramienta	Værktøj	DE
 a2:1581	A2	Wert	el valor	Værdi	DE
 a2:1582	A2	Weste	el chaleco	Vest	DE
@@ -2435,7 +2435,7 @@ a2:1739	A2	viermal	cuatro veces	Fire gange	DE
 a2:1743	A2	Winter	el invierno	Vinter	DE
 a2:1744	A2	wirklich	realmente	Virkelig	DE
 a2:1745	A2	Witz	el chiste	Vittighed	DE
-a2:1746	A2	witzig	ingenioso	Morsom	DE
+a2:1746	A2	witzig	ingenioso	Vittig	DE
 a2:1748	A2	Wolke	la nube	Sky	DE
 a2:1750	A2	Wunsch	el deseo	Ønske	DE
 a2:1751	A2	Wurst	el embutido	Pølse	DE
@@ -2474,7 +2474,7 @@ b1:62	B1	ablenken	distraer	At distrahere • At aflede	DE
 b1:65	B1	Ablösung	la sustitución	Udskiftning	DE
 b1:69	B1	abreißen	demoler	At rive ned	DE
 b1:70	B1	Absatz	el párrafo	Afsnit	DE
-a2:1035	A2	Ofen	la estufa	Kamin • Varmeovn	LAB
+a2:1035	A2	Ofen	la estufa	Brændeovn • Varmeovn	LAB
 a2:183	A2	Backofen	el horno	Ovn	DE
 a2:1349	A2	Spiegelei	el huevo frito	Spejlæg	DE
 a2:1127	A2	Rauch	el humo	Røg	DE
@@ -2520,8 +2520,8 @@ a2:369	A2	eben	hace un momento	For et øjeblik siden • Lige	LAB
 b1:1071	B1	gerecht	justo	Retfærdig • Præcis	LAB
 b1:3468	B1	fair	honrado	Ærlig • Hæderlig	LAB
 a2:882	A2	Leser	el lector	Læser	DE
-b2:1239	B2	Lektor	el lector • el editor	Universitetslektor	DE
-a2:1575	A2	weit	lejano • amplio	Langt • Vid	DE
+b2:1239	B2	Lektor	el lector • el editor	Universitetslektor • Redaktør	DE
+a2:1575	A2	weit	lejano • amplio	Fjern • Vid	DE
 a2:118	A2	aufheben	levantar • anular	At løfte • At ophæve	LAB
 a2:643	A2	heben	levantar	At løfte	DE
 b2:677	B2	erheben	elevar • protestar	At hæve • At protestere	LAB
@@ -2664,7 +2664,7 @@ a2:1264	A2	schwer	pesado • difícil	Tung • Svær	DE
 a2:493	A2	Fischer	el pescador	Fisker	DE
 b1:112	B1	Angler	el pescador con caña	Lystfisker	DE
 a2:492	A2	fischen	pescar	At fiske	DE
-b1:113	B1	angeln	pescar con caña	At fiske	DE
+b1:113	B1	angeln	pescar con caña	At fiske med stang	DE
 a2:475	A2	Fell	el pelaje	Pels • Skind	DE
 a2:642	A2	Haut	la piel	Hud • Skind • Pels	LAB
 a2:1091	A2	Platte	la placa	Plade	DE
@@ -2732,7 +2732,7 @@ a2:420	A2	erinnern	recordar	At minde om • At huske	DE
 b2:880	B2	gedenken	recordar • conmemorar	At mindes • At ære mindet om	LAB
 a2:1005	A2	Netz	la red	Net • Netværk	DE
 a2:977	A2	nachdenken	reflexionar	At tænke over • At tænke efter	DE
-b1:2950	B1	überlegen	considerar	At overveje	DE
+b1:2950	B1	überlegen	considerar	At overveje • At betragte som	DE
 a2:1215	A2	schenken	regalar	At forære	DE
 b1:3099	B1	verschenken	obsequiar	At forære • At give væk	DE
 a2:594	A2	gießen	regar • verter	At vande • At hælde	DE
@@ -2894,7 +2894,7 @@ b1:208	B1	äußerst	extremadamente	Yderst	DE
 b1:209	B1	Aussicht	la vista • la perspectiva	Udsigt • Chance	DE
 b1:210	B1	Aussichtsturm	la torre de observación	Udsigtstårn	DE
 b1:211	B1	Aussprache	la pronunciación	Udtale	DE
-b1:213	B1	ausstellen	expedir • exponer	At udstede	DE
+b1:213	B1	ausstellen	expedir • exponer	At udstede • At udstille	DE
 b1:215	B1	sich ausstrecken	estirarse	At strække sig	DE
 b1:217	B1	austrocknen	secarse	At tørre ud	DE
 b1:218	B1	ausüben	ejercer	At udøve	DE
@@ -2912,7 +2912,7 @@ b1:234	B1	Bagger	la excavadora	Gravemaskine	DE
 b1:235	B1	Güterbahnhof	la estación de mercancías	Godsbanegård	DE
 b1:236	B1	Balken	la viga	Bjælke	DE
 b1:237	B1	Faschingsball	el baile de carnaval	Karnevalsbal • Fastelavnsbal	DE
-b1:239	B1	Fließband	la cinta transportadora	Samlebånd	DE
+b1:239	B1	Fließband	la cinta transportadora	Transportbånd	DE
 b1:240	B1	bange	asustado	Bange	DE
 b1:241	B1	Datenbank	la base de datos	Databank	DE
 b1:243	B1	Barsch	la perca	Aborre	DE
@@ -2944,7 +2944,7 @@ b1:307	B1	behilflich	servicial	Hjælpsom	DE
 b1:309	B1	Behinderte	la persona con discapacidad	Person med handicap	LAB
 b1:310	B1	Behörde	el organismo público	Offentligt organ • Myndighed	LAB
 b1:313	B1	Beifall	los aplausos	Bifald	DE
-b1:315	B1	Beilage	la guarnición	Tilbehør • Bilag	DE
+b1:315	B1	Beilage	la guarnición	Tilbehør	DE
 b1:316	B1	Beileid	las condolencias	Kondolence • Medfølelse	DE
 b1:317	B1	Beiname	el apodo	Kaldenavn	DE
 b1:319	B1	beiseite	aparte	Til side	DE
@@ -2952,7 +2952,7 @@ b1:320	B1	beißend	mordaz	Bidende • Skarp	DE
 b1:321	B1	Beitrag	la contribución	Bidrag	DE
 b1:322	B1	beitragen	contribuir	At bidrage	DE
 b1:324	B1	bekämpfen	combatir	At bekæmpe	DE
-b1:326	B1	Belag	el revestimiento	Belægning • Pålæg	DE
+b1:326	B1	Belag	el revestimiento	Belægning • Beklædning	DE
 b1:331	B1	beleidigen	ofender	At fornærme	DE
 b1:332	B1	Beleidigung	el insulto	Fornærmelse	DE
 b1:334	B1	Beleuchtung	la iluminación	Belysning	DE
@@ -2996,7 +2996,7 @@ b1:431	B1	bezeichnen	designar	At betegne	DE
 b1:437	B1	Biathlon	el biatlón	Skiskydning	DE
 b1:438	B1	Bibel	la Biblia	Bibel	DE
 b1:439	B1	Biber	el castor	Bæver	DE
-b1:441	B1	Biskuit	el bizcocho	Kiks • Sukkerbrød	DE
+b1:441	B1	Biskuit	el bizcocho	Sukkerbrødsbund • Lagkagebund	DE
 b1:442	B1	Biss	el mordisco	Bid	DE
 b1:445	B1	Binde	la venda	Bandage	DE
 b1:447	B1	Birke	el abedul	Birk	DE
@@ -3116,7 +3116,7 @@ b1:636	B1	durchsichtig	transparente	Gennemsigtig	DE
 b1:637	B1	düster	lúgubre	Dyster	DE
 b1:638	B1	Dutzend	la docena	Dusin	DE
 b1:639	B1	duzen	tutear	At sige du til	DE
-b1:640	B1	Ebene	la llanura	Slette • Plan • Niveau	DE
+b1:640	B1	Ebene	la llanura	Slette	DE
 b1:641	B1	eckig	anguloso	Kantet	DE
 b1:643	B1	effektiv	eficaz	Effektiv	DE
 b1:646	B1	ehemals	antiguamente	Tidligere	DE
@@ -3174,7 +3174,7 @@ b1:761	B1	entsprechen	corresponder a	At svare til	DE
 b1:763	B1	enttäuschen	decepcionar	At skuffe	DE
 b1:765	B1	sich entwickeln	desarrollarse	At udvikle sig	DE
 b1:766	B1	erben	heredar	At arve	DE
-b1:767	B1	erblicken	divisar	At se	DE
+b1:767	B1	erblicken	divisar	At få øje på	DE
 b1:769	B1	Erdbeben	el terremoto	Jordskælv	DE
 b1:770	B1	Walderdbeere	la fresa silvestre	Skovjordbær	DE
 b1:771	B1	Erdnuss	el cacahuete	Jordnød	DE
@@ -3207,7 +3207,7 @@ b1:822	B1	Erstaunen	el asombro	Forbavselse	DE
 b1:825	B1	ertrinken	ahogarse	At drukne	DE
 b1:829	B1	Erwartung	la expectativa	Forventning	DE
 b1:840	B1	euretwegen	por vosotros	For jeres skyld • På grund af jer	DE
-b1:841	B1	eventuell	posiblemente	Eventuel • Muligvis	DE
+b1:841	B1	eventuell	posiblemente	Eventuelt • Muligvis	DE
 b1:842	B1	ewig	eterno	Evig	DE
 b1:848	B1	Explosion	la explosión	Eksplosion	DE
 b1:852	B1	Facharbeiter	el trabajador cualificado	Faglært arbejder	DE
@@ -3227,7 +3227,7 @@ b1:874	B1	Faulheit	la pereza	Dovenskab	DE
 b1:876	B1	faxen	enviar por fax	At faxe	DE
 b1:877	B1	Feder	la pluma	Fjer	DE
 b1:878	B1	feierlich	solemne	Højtidelig	DE
-b1:879	B1	Feige	el higo	Fig	DE
+b1:879	B1	Feige	el higo	Figen	DE
 b1:882	B1	Feinwäsche	la ropa delicada	Finvask	DE
 b1:884	B1	Ferienkurs	el curso de vacaciones	Feriekursus	DE
 b1:885	B1	fernbleiben	no asistir	At udeblive	DE
@@ -3295,13 +3295,13 @@ b1:988	B1	Gastfamilie	la familia anfitriona	Værtsfamilie	DE
 b1:989	B1	Gastfreundschaft	la hospitalidad	Gæstfrihed	DE
 a2:58	A2	Anmeldung	la solicitud • la inscripción	Tilmelding • Registrering	DE
 b1:154	B1	Ansuchen	la solicitud	Anmodning	DE
-b1:157	B1	Antrag	la instancia	Ansøgning • Forslag	DE
+b1:157	B1	Antrag	la instancia	Ansøgning	DE
 b2:234	B2	Bewerbung	la candidatura • la solicitud	Ansøgning • Kandidatur	DE
 b2:546	B2	Eingabe	la solicitud • la introducción	Andragende • Indtastning	DE
 a2:871	A2	ledig	soltero	Ugift	DE
 a2:817	A2	klingeln	sonar	At ringe • At lyde	LAB
 a2:865	A2	läuten	repicar	At ringe	DE
-b1:2406	B1	schallen	resonar	At lyde	DE
+b1:2406	B1	schallen	resonar	At lyde • At give genlyd	DE
 b2:1733	B2	tönen	sonar • teñir	At lyde • At farve	LAB
 a2:259	A2	blasen	soplar	At blæse	DE
 b1:3158	B1	vorsagen	apuntar	At notere • At sigte • At sufflere	LAB
@@ -3349,7 +3349,7 @@ a2:1186	A2	Saison	la temporada	Sæson	DE
 a2:39	A2	angespannt	tenso	Anspændt	DE
 a2:700	A2	Imbiss	el tentempié	Mellemmåltid	DE
 b1:3639	B1	Snack	el refrigerio	Snack • Forfriskning	LAB
-a2:1533	A2	vorbei	de largo	Forbi • På langs	LAB
+a2:1533	A2	vorbei	de largo	Forbi	LAB
 b2:46	B2	abgetan	zanjado	Afgjort • Klaret	LAB
 a2:1654	A2	beenden	terminar	At afslutte • At slutte	LAB
 b2:2538	B2	fertigmachen	acabar	At afslutte • At gøre færdig	LAB
@@ -3557,7 +3557,7 @@ b1:2419	B1	Schein	el resplandor	Skin • Glans	LAB
 b1:2697	B1	sprießen	brotar	At spire	DE
 b2:1480	B2	quellen	manar • hincharse	At vælde frem • At svulme	DE
 b1:1499	B1	Kette	la cadena	Kæde	DE
-b2:780	B2	Fessel	los grilletes	Lænke • Fodlænke	DE
+b2:780	B2	Fessel	los grilletes	Lænker • Fodlænker	DE
 b1:2912	B1	Tresor	la caja fuerte	Pengeskab	DE
 b2:1425	B2	Panzerschrank	el armario blindado	Pengeskab • Boks	DE
 b1:2521	B1	Schubfach	el cajón	Skuffe	DE
@@ -3647,7 +3647,7 @@ b1:1007	B1	Gedränge	la aglomeración	Trængsel	DE
 b1:1008	B1	gedruckt	impreso	Trykt	DE
 b1:1009	B1	Geduld	la paciencia	Tålmodighed	DE
 b1:1010	B1	sich gedulden	tener paciencia	At være tålmodig	DE
-b1:1013	B1	gefährden	poner en peligro	At true	DE
+b1:1013	B1	gefährden	poner en peligro	At bringe i fare	DE
 b1:1015	B1	Gefangene	el prisionero	Fange	DE
 b1:1017	B1	Geflügel	las aves de corral	Fjerkræ	DE
 b1:1018	B1	Geflüster	el susurro	Hvisken	DE
@@ -3760,7 +3760,7 @@ b1:1183	B1	Halsband	el collar	Halsbånd	DE
 b1:1184	B1	Halstuch	el pañuelo de cuello	Halstørklæde	DE
 b1:1186	B1	haltbar	duradero	Holdbar	DE
 b1:1187	B1	Halteverbot	la prohibición de parar	Standsningsforbud	DE
-b1:1189	B1	Hammel	el carnero	Bede	DE
+b1:1189	B1	Hammel	el carnero	Vædder	DE
 b1:1190	B1	Handarbeit	las labores	Håndarbejde	DE
 b1:1193	B1	handeln	actuar	At handle	DE
 b1:1194	B1	Handgriff	la maniobra	Manøvre • Håndgreb	LAB
@@ -3866,7 +3866,7 @@ b1:1371	B1	innerhalb	dentro de	Inden for • Inde i	LAB
 b1:1375	B1	Insektenstich	la picadura de insecto	Insektstik • Insektbid	LAB
 b1:1379	B1	inständig	insistente	Indtrængende	DE
 b1:1380	B1	Instinkt	el instinto	Instinkt	DE
-b1:1382	B1	intakt	operativo	Intakt	DE
+b1:1382	B1	intakt	operativo	Funktionsdygtig	DE
 b1:1383	B1	integrieren	integrar	At integrere	DE
 b1:1384	B1	Intelligenz	la inteligencia	Intelligens	DE
 b1:1385	B1	intensiv	intenso	Intens	DE
@@ -3891,7 +3891,7 @@ b1:1409	B1	Schaltjahr	el año bisiesto	Skudår	DE
 b1:1410	B1	jahrelang	durante años	I årevis	DE
 b1:1411	B1	Jahresbericht	el informe anual	Årsberetning	DE
 b1:1413	B1	Jahreszeit	la estación del año	Årstid	DE
-b1:1414	B1	Jahrgang	el año de publicación	Årgang	DE
+b1:1414	B1	Jahrgang	el año de publicación	Udgivelsesår	DE
 b1:1415	B1	Jahrhundert	el siglo	Århundrede	DE
 b1:1417	B1	Jahrzehnt	la década	Årti	DE
 b1:1419	B1	Jasmin	el jazmín	Jasmin	DE
@@ -3942,7 +3942,7 @@ b1:1482	B1	Katastrophe	la catástrofe	Katastrofe	DE
 b1:1483	B1	Kategorie	la categoría	Kategori	DE
 b1:1485	B1	Kegel	el cono	Kegle	DE
 b1:1486	B1	kegeln	jugar a los bolos	At spille kegler	DE
-b1:1490	B1	Kehrseite	el reverso	Bagside • Skyggeside	DE
+b1:1490	B1	Kehrseite	el reverso	Bagside	DE
 b1:1491	B1	Keil	la cuña	Kile	DE
 b1:1492	B1	Keim	el germen	Kim	DE
 b1:1495	B1	kennzeichnen	caracterizar	At kendetegne • At karakterisere	DE
@@ -4196,7 +4196,7 @@ b1:2974	B1	umkehren	volver atrás	At vende om	DE
 b1:658	B1	eilen	apresurarse	At skynde sig • At ile	DE
 b1:374	B1	beschädigen	dañar	At beskadige	DE
 b1:2644	B1	somit	de este modo	Således	DE
-b1:3750	B1	worum	de qué	Hvad ... om	DE
+b1:3750	B1	worum	de qué	Hvad ... om • Hvad ... af	DE
 b1:2658	B1	sowieso	de todos modos	I hvert fald	DE
 b2:2658	B2	ohnehin	de todas formas	Alligevel	DE
 b1:2	B1	entscheiden	decidir	At bestemme	DE
@@ -4235,7 +4235,7 @@ b2:1927	B2	vernichten	destruir • devastar	At tilintetgøre • At ødelægge	D
 b1:3028	B1	unverschämt	desvergonzado	Skamløs	DE
 b1:943	B1	frech	insolente	Fræk	DE
 b1:2978	B1	Umleitung	el desvío	Omkørsel	DE
-b2:65	B2	Abstecher	el desvío • la excursión	Afstikker • Smuttur	DE
+b2:65	B2	Abstecher	el desvío • la excursión	Omkørsel • Udflugt	DE
 b2:78	B2	Abzweigung	la bifurcación	Afgrening • Sidevej	DE
 b1:580	B1	Detail	el detalle	Detalje	DE
 b1:721	B1	Einzelheit	el pormenor	Detalje	DE
@@ -4251,7 +4251,7 @@ b1:435	B1	Bezirk	el distrito	Distrikt	DE
 b1:107	B1	amüsieren	divertir	At more • At underholde	DE
 b1:108	B1	sich amüsieren	divertirse	At more sig	DE
 b1:3348	B1	sich vergnügen	recrearse	At more sig	DE
-b1:715	B1	einteilen	distribuir	At inddele	DE
+b1:715	B1	einteilen	distribuir	At fordele • At distribuere	DE
 b1:3492	B1	geschieden	divorciado	Skilt	DE
 b1:2418	B1	Scheidung	el divorcio	Skilsmisse	DE
 b2:503	B2	Ehescheidung	la disolución del matrimonio	Skilsmisse	DE
@@ -4368,7 +4368,7 @@ b2:2602	B2	ansetzen	señalar una fecha	At fastsætte	DE
 b1:269	B1	beendigen	finalizar	At afslutte	DE
 b2:1977	B2	vollenden	culminar	At fuldende • At fuldføre	DE
 b1:3477	B1	flexibel	flexible	Fleksibel	DE
-b2:242	B2	biegsam	maleable	Fleksibel	DE
+b2:242	B2	biegsam	maleable	Formbar • Fleksibel	DE
 b1:2319	B1	rinnen	correr	At løbe • At rinde	LAB
 b1:2802	B1	strömen	fluir	At strømme	DE
 b2:111	B2	ausströmen	emanar • irradiar	At strømme ud • At udstråle	DE
@@ -4390,7 +4390,7 @@ b1:3755	B1	wütend	furioso	Rasende	DE
 b1:1594	B1	körperlich	corporal	Fysisk	DE
 b2:2624	B2	physisch	físico	Fysisk	DE
 b1:1105	B1	Gewinn	la ganancia	Gevinst • Fortjeneste	DE
-b1:3056	B1	Verdienst	los ingresos	Fortjeneste	DE
+b1:3056	B1	Verdienst	los ingresos	Indkomst • Indtægter	DE
 b1:824	B1	Ertrag	el rendimiento • la cosecha	Udbytte	DE
 b1:3487	B1	garantieren	garantizar	At garantere	DE
 b1:1487	B1	Kehle	la garganta	Hals	DE
@@ -4400,7 +4400,7 @@ b1:2766	B1	stöhnen	gemir	At stønne	DE
 b1:3556	B1	Manager	el/la gerente	Leder	DE
 c2:36	C2	Geschäftsführer	el director general	Administrerende direktør • Direktør	LAB
 b1:1095	B1	Geste	el gesto	Gestus	DE
-b2:874	B2	Gebärde	el gesto • la expresión	Gestus • Gebærde	DE
+b2:874	B2	Gebärde	el gesto • la expresión	Gestus • Ansigtsudtryk	DE
 b1:3235	B1	Wendung	el giro	Vending • Drejning	DE
 b2:2768	B2	Wende	el cambio de rumbo	Kursændring • Vending	LAB
 b2:439	B2	Drehung	el giro • la vuelta	Drejning • Omdrejning	DE
@@ -4411,7 +4411,7 @@ b1:3176	B1	Wächter	el/la vigilante	Vagt	DE
 b1:3192	B1	Wärter	el/la guarda	Vagt	DE
 b2:2527	B2	aufbewahren	conservar	At opbevare • At bevare	LAB
 b1:1505	B1	Kinderkrippe	la guardería	Vuggestue	DE
-b1:1638	B1	Krippe	la guardería infantil	Vuggestue • Krybbe	DE
+b1:1638	B1	Krippe	la guardería infantil	Vuggestue	DE
 b1:3172	B1	Wache	la guardia	Vagt	DE
 b1:1062	B1	Genre	el género	Genre	DE
 b1:1086	B1	Geschlecht	el sexo	Køn • Sex	LAB
@@ -4429,7 +4429,7 @@ c2:164	C2	Hinterlassenschaft	el legado	Arv	DE
 b1:3085	B1	verletzen	herir	At såre • At skade	DE
 b1:2553	B1	schwellen	hincharse	At svulme • At hæve	DE
 b1:1282	B1	historisch	histórico	Historisk	DE
-b1:1852	B1	Maul	el hocico	Mule • Gab	DE
+b1:1852	B1	Maul	el hocico	Mule • Snude	DE
 b1:2492	B1	Schnauze	el morro	Snude • Mule	DE
 b1:1305	B1	Homosexuelle	el/la homosexual	Homoseksuel	DE
 b1:1310	B1	Horizont	el horizonte	Horisont	DE
@@ -4541,7 +4541,7 @@ b1:1853	B1	Maulkorb	el bozal	Mundkurv	DE
 b1:1854	B1	Maulwurf	el topo	Muldvarp	DE
 b1:1855	B1	Maurer	el albañil	Murer	DE
 b1:1857	B1	Meerrettich	el rábano picante	Peberrod	DE
-b1:1858	B1	mehrfach	múltiple	Gentagen • Flere gange	DE
+b1:1858	B1	mehrfach	múltiple	Gentagen • Flerdobbelt	DE
 b1:1859	B1	Mehrheit	la mayoría	Flertal	DE
 b1:1860	B1	meinetwegen	por mí	For min skyld	DE
 b1:1863	B1	melken	ordeñar	At malke	DE
@@ -4608,7 +4608,7 @@ b1:1949	B1	Nachteil	la desventaja	Ulempe	DE
 b1:1950	B1	Nachtigall	el ruiseñor	Nattergal	DE
 b1:1951	B1	Nachtklub	el club nocturno	Natklub	DE
 b1:1952	B1	nächtlich	nocturno	Natlig	DE
-b1:1953	B1	Nachwuchs	la nueva generación	Ny generation • Afkom	DE
+b1:1953	B1	Nachwuchs	la nueva generación	Ny generation	DE
 b1:1955	B1	nagen	roer	At gnave	DE
 b1:1958	B1	Naht	la costura	Søm	DE
 b1:1959	B1	Narbe	la cicatriz	Ar	DE
@@ -4636,7 +4636,7 @@ b1:1990	B1	Nordpol	el polo norte	Nordpol	DE
 b1:1994	B1	Notausgang	la salida de emergencia	Nødudgang	DE
 b1:1995	B1	Notdienst	el servicio de emergencia	Nødtjeneste • Vagttjeneste	LAB
 b1:1996	B1	Notfall	la emergencia	Nødstilfælde • Nødsituation	DE
-b1:1998	B1	nüchtern	sobrio	Ædru • Fastende	DE
+b1:1998	B1	nüchtern	sobrio	Ædru	DE
 b1:1999	B1	nutzbar	utilizable	Brugbar	DE
 b1:2002	B1	Oase	el oasis	Oase	DE
 b1:2004	B1	Obdachlose	la persona sin hogar	Hjemløs	DE
@@ -4646,7 +4646,7 @@ b1:2011	B1	Obstschale	el frutero	Frugtskål	DE
 b1:2012	B1	Ochse	el buey	Okse	DE
 b1:2013	B1	öde	desolado • aburrido	Øde • Kedelig	LAB
 b1:2014	B1	ofenfrisch	recién horneado	Friskbagt	DE
-b1:2015	B1	offenbar	evidente	Åbenbar • Tilsyneladende	DE
+b1:2015	B1	offenbar	evidente	Åbenbar • Tydelig	DE
 b1:2020	B1	Ohnmacht	el desmayo	Bevidstløshed	DE
 b1:2021	B1	Ohrfeige	la bofetada	Lussing • Øretæve	DE
 b1:2022	B1	Ökologie	la ecología	Økologi	DE
@@ -4714,7 +4714,7 @@ b1:2099	B1	Pflichtgefühl	el sentido del deber	Pligtfølelse	DE
 b1:2100	B1	Pflichtfach	la asignatura obligatoria	Obligatorisk fag	DE
 b1:2101	B1	Pflug	el arado	Plov	DE
 b1:2102	B1	pflügen	arar	At pløje	DE
-b1:2105	B1	Pfropfen	el tapón	Kork	DE
+b1:2105	B1	Pfropfen	el tapón	Prop • Korkprop	DE
 b1:2109	B1	pikant	picante	Krydret	DE
 b1:2110	B1	Pilger	el peregrino	Pilgrim	DE
 b1:2111	B1	Pionier	el pionero	Pioner	DE
@@ -4737,7 +4737,7 @@ b1:2137	B1	Versicherungspolice	la póliza de seguro	Forsikringspolice	DE
 b1:2138	B1	Poliklinik	la policlínica	Poliklinik	DE
 b1:2139	B1	Polizeirevier	la comisaría de policía	Politistation	DE
 b1:2140	B1	Pollen	el polen	Pollen	DE
-b1:2141	B1	Polster	el cojín	Polstring • Hynde	DE
+b1:2141	B1	Polster	el cojín	Hynde • Pude	DE
 b1:2143	B1	Porto	el franqueo	Porto	DE
 b1:2145	B1	Porzellan	la porcelana	Porcelæn	DE
 b1:2147	B1	Postanweisung	el giro postal	Postanvisning	DE
@@ -4929,7 +4929,7 @@ b1:2443	B1	Schlafmittel	el somnífero	Sovemiddel	DE
 b1:2444	B1	schläfrig	somnoliento	Søvnig	DE
 b1:2445	B1	Schlafwagen	el coche cama	Sovevogn	DE
 b1:2447	B1	Schlager	el éxito musical	Hit • Slager	LAB
-b1:2448	B1	Schläger	el palo	Ketsjer • Kølle • Bat	DE
+b1:2448	B1	Schläger	el palo	Stok • Kølle	DE
 b1:2449	B1	Schlamm	el barro	Mudder	DE
 b1:2452	B1	Schlauch	la manguera	Slange	DE
 b1:2453	B1	Schlauchboot	la lancha neumática	Gummibåd	DE
@@ -5084,7 +5084,7 @@ b1:391	B1	bessern	mejorar	At forbedre	DE
 b1:392	B1	sich bessern	mejorarse	At forbedre sig • At blive bedre	DE
 b1:827	B1	erwähnen	mencionar	At nævne	DE
 b2:17	B2	anführen	citar • encabezar	At nævne • At lede	DE
-b1:711	B1	einstecken	meter • insertar	At stikke i • At putte i lommen	DE
+b1:711	B1	einstecken	meter • insertar	At stikke i • At indsætte	DE
 b2:2526	B2	reinziehen	arrastrar hacia dentro	At trække ind	DE
 b1:1878	B1	Mischung	la mezcla	Blanding	DE
 b1:1877	B1	Mine	la mina	Mine	DE
@@ -5124,12 +5124,12 @@ b1:308	B1	behindern	obstaculizar	At hindre • At hæmme	DE
 b2:1090	B2	hemmen	frenar • retrasar	At hæmme • At bremse	DE
 b1:330	B1	belegt	ocupado	Optaget	DE
 b1:376	B1	beschäftigt	atareado	Optaget	DE
-b1:329	B1	belegen	ocupar	At optage • At belægge • At dokumentere	DE
+b1:329	B1	belegen	ocupar	At optage • At belægge	DE
 b1:386	B1	besetzen	tomar	At indtage • At besætte	LAB
 b1:1658	B1	sich kümmern	cuidar de	At tage sig af	DE
 b2:149	B2	sich befassen	dedicarse a	At beskæftige sig med	DE
 b1:2017	B1	offiziell	oficial	Officiel	DE
-b2:954	B2	Geselle	el oficial • el/la ayudante	Svend • Håndværkersvend	DE
+b2:954	B2	Geselle	el oficial • el/la ayudante	Svend • Medhjælper	DE
 b1:449	B1	bieten	ofrecer	At tilbyde	DE
 b2:2108	B2	bieten	ofrecer • proporcionar	At tilbyde • At byde	DE
 b2:2109	B2	anbieten	brindar	At tilbyde • At skåle	LAB
@@ -5145,7 +5145,7 @@ b2:64	B2	Abstammung	la ascendencia	Oprindelse	DE
 b1:1976	B1	Nessel	la ortiga	Nælde	DE
 b1:622	B1	Dunkelheit	la oscuridad	Mørke	DE
 b2:789	B2	Finsternis	las tinieblas	Mørke • Dunkelhed	DE
-b1:1707	B1	Hörer	el/la oyente	Lytter • Telefonrør	DE
+b1:1707	B1	Hörer	el/la oyente	Lytter • Tilhører	DE
 b2:836	B2	friedfertig	pacífico	Fredelig • Fredsommelig	DE
 b1:2225	B1	Ratenzahlung	el pago a plazos	Betaling i rater	DE
 b1:2873	B1	Teilzahlung	el pago fraccionado	Betaling i rater	DE
@@ -5160,7 +5160,7 @@ b1:2872	B1	teilweise	parcialmente	Delvist	DE
 b1:3126	B1	Verwandte	el pariente	Slægtning	DE
 b1:2064	B1	Partie	la partida	Parti • Afrejse	LAB
 b1:625	B1	durchfahren	atravesar	At krydse • At køre igennem	LAB
-b2:479	B2	durchmachen	pasar por • completar	At gennemgå • At opleve	DE
+b2:479	B2	durchmachen	pasar por • completar	At gennemgå • At gennemføre	DE
 b1:2954	B1	übersehen	pasar por alto	At overse	DE
 b2:1766	B2	übergehen	ignorar • omitir	At ignorere • At springe over	LAB
 b1:3018	B1	Unterführung	el paso subterráneo	Fodgængertunnel • Underføring	DE
@@ -5197,7 +5197,7 @@ b1:1964	B1	nebenbei	dicho sea de paso	Forresten	DE
 b1:2964	B1	übrigens	por cierto	Forresten	DE
 b1:2146	B1	Position	la posición	Position	DE
 b1:2400	B1	Schacht	el pozo minero	Skakt	DE
-b1:514	B1	Brunnen	el pozo	Brønd • Springvand	DE
+b1:514	B1	Brunnen	el pozo	Brønd	DE
 b1:3161	B1	Vorsicht	la precaución	Forsigtighed	DE
 b2:1799	B2	Umsicht	la prudencia	Omsigt • Omtanke	DE
 b1:2155	B1	präzise	preciso	Præcis	DE
@@ -5270,7 +5270,7 @@ b1:1687	B1	Kürzung	el recorte	Reduktion	DE
 b1:37	B1	Abbau	la reducción	Reduktion	DE
 b2:1320	B2	Minderung	la disminución	Formindskelse • Nedsættelse	DE
 b1:3080	B1	verkleinern	reducir el tamaño	At formindske • At reducere	DE
-b1:38	B1	abbauen	recortar	At reducere • At afmontere	DE
+b1:38	B1	abbauen	recortar	At reducere • At skære ned	DE
 b2:1923	B2	vermindern	disminuir	At formindske • At reducere	DE
 b1:64	B1	ablösen	relevar	At afløse • At erstatte	DE
 b1:821	B1	ersetzen	sustituir	At erstatte	DE
@@ -5335,7 +5335,7 @@ b1:2471	B1	Schluck	el sorbo	Slurk	DE
 b1:2472	B1	Schluckauf	el hipo	Hikke	DE
 b1:2473	B1	schlummern	dormitar	At slumre	DE
 b1:2474	B1	schlüpfen	escurrirse	At smutte • At glide	DE
-b1:2475	B1	Schmalz	la manteca	Smult	DE
+b1:2475	B1	Schmalz	la manteca	Svinefedt	DE
 b1:2477	B1	schmelzen	derretirse	At smelte	DE
 b1:2480	B1	schmerzlos	indoloro	Smertefri	DE
 b1:2481	B1	Schmied	el herrero	Smed	DE
@@ -5476,7 +5476,7 @@ b1:2689	B1	sponsern	patrocinar	At sponsorere	DE
 b1:2690	B1	spontan	espontáneo	Spontan	DE
 b1:2691	B1	Sportfunk	los programas deportivos	Sportsprogrammer	DE
 b1:2692	B1	Sprachführer	la guía de conversación	Parlør	DE
-b1:2693	B1	Sprecher	el/la hablante	Taler • Talsmand	DE
+b1:2693	B1	Sprecher	el/la hablante	Taler	DE
 b1:2694	B1	Sprechstunde	el horario de consulta	Konsultationstid • Træffetid	DE
 b1:2695	B1	Sprechzimmer	la consulta	Konsultationsværelse	DE
 b1:2696	B1	Sprichwort	el refrán	Ordsprog	DE
@@ -5521,7 +5521,7 @@ b1:2759	B1	stillen	amamantar	At amme	DE
 b1:2761	B1	Stimmrecht	el derecho de voto	Stemmeret	DE
 b1:2763	B1	Stimmzettel	la papeleta electoral	Stemmeseddel	DE
 b1:2764	B1	Stipendium	la beca	Stipendium	DE
-b1:2765	B1	Stöckelschuh	el zapato de tacón alto	Højhælede sko	DE
+b1:2765	B1	Stöckelschuh	el zapato de tacón alto	Højhælet sko	DE
 b1:2767	B1	stolpern	tropezar	At snuble	DE
 b1:2770	B1	Störung	la alteración • la avería	Forstyrrelse • Fejl	DE
 b1:2772	B1	Stoßdämpfer	el amortiguador	Støddæmper	DE
@@ -5603,7 +5603,7 @@ b1:2913	B1	treten	pisar • dar una patada	At træde på • At sparke	LAB
 b1:2914	B1	treu	fiel	Trofast	DE
 b1:2915	B1	Treue	la lealtad	Troskab	DE
 b1:2916	B1	Tribüne	la tribuna	Tribune	DE
-b1:2919	B1	Trittbrett	el estribo	Trinbræt	DE
+b1:2919	B1	Trittbrett	el estribo	Stigbøjle • Trinbræt	DE
 b1:2921	B1	Trödelmarkt	el mercadillo de segunda mano	Loppemarked	DE
 b1:2922	B1	trommeln	tocar el tambor	At tromme	DE
 b1:2923	B1	Tropen	los trópicos	Troper	DE
@@ -5632,7 +5632,7 @@ b1:2959	B1	überzeugen	convencer	At overbevise	DE
 b1:2961	B1	Überzug	la funda	Betræk • Overtræk	DE
 b1:2963	B1	U-Boot	el submarino	Undervandsbåd	DE
 b1:2967	B1	sich umdrehen	darse la vuelta	At vende sig om	DE
-b1:2971	B1	umgehen	tratar	At behandle • At håndtere • At prøve	LAB
+b1:2971	B1	umgehen	tratar	At behandle • At håndtere • At drøfte	LAB
 b1:2972	B1	umgekehrt	al revés	Omvendt • Vrangen ud	LAB
 b1:2975	B1	umkleiden	cambiar de ropa	At klæde om	DE
 b1:2977	B1	umkommen	perecer	At omkomme	DE
@@ -5731,7 +5731,7 @@ b1:3175	B1	Wachstum	el crecimiento	Vækst	DE
 b1:3178	B1	Waffe	el arma	Våben	DE
 b1:3180	B1	Waggon	el vagón	Vogn	DE
 b1:3181	B1	Wähler	el/la votante	Vælger	DE
-b1:3183	B1	Waise	el huérfano	Forældreløs	DE
+b1:3183	B1	Waise	el huérfano	Forældreløst barn	DE
 b1:3184	B1	Walzer	el vals	Vals	DE
 b1:3186	B1	Wappen	el escudo de armas	Våbenskjold	DE
 b1:3190	B1	Wärmflasche	la bolsa de agua caliente	Varmtvandsflaske	DE
@@ -5747,7 +5747,7 @@ b1:3208	B1	weder	ni	Hverken	DE
 b1:3209	B1	weglegen	apartar	At lægge til side	DE
 b1:3211	B1	Wegweiser	el indicador de dirección	Vejskilt	DE
 b1:3213	B1	weiblich	femenino	Kvindelig	DE
-b1:3215	B1	Weide	el pastizal	Græsgang • Pil	DE
+b1:3215	B1	Weide	el pastizal	Græsgang	DE
 b1:3216	B1	weiden	pastar	At græsse	DE
 b1:3217	B1	sich weigern	negarse	At vægre sig • At nægte	DE
 b1:3219	B1	Weinbrand	el coñac	Cognac	DE
@@ -5778,13 +5778,13 @@ b1:3257	B1	Wimperntusche	la máscara de pestañas	Mascara	DE
 b1:3258	B1	Windmühle	el molino de viento	Vindmølle	DE
 b1:3259	B1	Windel	el pañal	Ble	DE
 b1:3261	B1	Winkel	el ángulo	Vinkel	DE
-b1:3263	B1	Ziegel	el ladrillo	Mursten • Tagsten	DE
+b1:3263	B1	Ziegel	el ladrillo	Mursten	DE
 b1:3268	B1	zischen	sisear	At hvæse	DE
 b1:3270	B1	zitieren	citar	At citere	DE
 b1:3274	B1	Zoll	la aduana	Told	DE
 b1:3275	B1	Zollamt	la oficina de aduanas	Toldkontor	DE
 b1:3279	B1	Zubehör	los accesorios	Tilbehør	DE
-b1:3280	B1	zucken	contraerse	At rykke • At spjætte	DE
+b1:3280	B1	zucken	contraerse	At trække sig sammen • At spjætte	DE
 b1:3281	B1	Zufall	la casualidad	Sammentræf	DE
 b1:3282	B1	zufällig	fortuito	Tilfældig	DE
 b1:3289	B1	zurückbleiben	quedarse atrás	At sakke bagud	DE
@@ -5809,15 +5809,15 @@ b1:3524	B1	kaputtmachen	romper	At ødelægge	DE
 b1:495	B1	brechen	quebrar	At brække • At gå konkurs	LAB
 b2:469	B2	durchbrechen	romper • abrirse paso	At bryde igennem • At gennembryde	DE
 b1:2282	B1	Rekord	el récord	Rekord	DE
-c1:479	C1	Spitzenleistung	el máximo rendimiento • la potencia máxima	Toppræstation • Fremragende præstation	DE
+c1:479	C1	Spitzenleistung	el máximo rendimiento • la potencia máxima	Toppræstation • Maksimal effekt	DE
 b1:3220	B1	weise	sabio	Vis • Klog	DE
 b1:3361	B1	abheben	retirar dinero	At hæve	DE
-b2:1100	B2	herausstellen	sacar	At sætte ud • At fremhæve	DE
+b2:1100	B2	herausstellen	sacar	At sætte ud	DE
 b2:2231	B2	rausholen	extraer	At tage ud • At udvinde	LAB
 b1:2034	B1	opfern	sacrificar	At ofre	DE
 b1:2368	B1	rütteln	agitar	At ryste • At røre rundt	LAB
 b1:2530	B1	schütteln	sacudir	At ryste	DE
-b2:707	B2	erschüttern	conmocionar • socavar	At ryste • At chokere	DE
+b2:707	B2	erschüttern	conmocionar • socavar	At ryste • At chokere • At underminere	DE
 b1:3193	B1	Warteraum	la sala de espera	Venteværelse	DE
 b1:1027	B1	Gehalt	el sueldo	Løn	DE
 b1:3320	B1	Lohn	el salario	Løn	DE
@@ -5839,7 +5839,7 @@ b1:3672	B1	taub	sordo	Døv	DE
 b2:457	B2	dumpf	sordo • viciado	Dæmpet • Indelukket	DE
 b1:3156	B1	Vorort	el barrio periférico	Forstad	DE
 b1:3164	B1	Vorstadt	el suburbio	Forstad	DE
-b2:1777	B2	überstehen	sobreponerse a	At klare sig igennem • At udholde • At overleve	DE
+b2:1777	B2	überstehen	sobreponerse a	At overvinde • At komme sig over	DE
 b2:1780	B2	überwältigen	doblegar	At overvælde • At overmande	DE
 b2:231	B2	bewältigen	afrontar	At se i øjnene • At tage fat på	LAB
 b2:241	B2	bezwingen	vencer • dominar	At overvinde • At besejre	DE
@@ -5908,7 +5908,7 @@ b1:3684	B1	Tourismus	el turismo	Turisme	DE
 b1:3696	B1	Ukrainer	el ucraniano	Ukrainer	DE
 b1:2931	B1	Trupp	el destacamento	Trop • Gruppe	DE
 b1:679	B1	Einheit	la unidad	Enhed	DE
-b2:561	B2	Einigkeit	la unidad • la unanimidad	Enighed • Samdrægtighed	DE
+b2:561	B2	Einigkeit	la unidad • la unanimidad	Enhed • Enighed	DE
 b1:1125	B1	gleichmäßig	uniforme	Jævn	DE
 b1:681	B1	einheitlich	unitario	Ensartet • Samlet	DE
 b2:542	B2	einförmig	monótono	Ensformig • Monoton	DE
@@ -5973,13 +5973,13 @@ b2:2580	B2	rumlaufen	andar por ahí	At gå rundt	DE
 b2:2702	B2	herumlaufen	deambular	At gå rundt	DE
 b2:890	B2	Gegengift	el antídoto	Modgift	DE
 b2:1050	B2	gutheißen	aprobar	At godkende • At billige	DE
-b2:248	B2	billigen	consentir	At tillade • At godkende • At forkæle	LAB
+b2:248	B2	billigen	consentir	At tillade • At godkende	LAB
 b2:2811	B2	Archiv	el archivo	Arkiv	DE
 b2:356	B2	Datei	el archivo informático	Fil	LAB
 b2:1138	B2	Hochmut	la soberbia	Hovmod • Arrogance	DE
 b2:463	B2	Dünkel	el engreimiento	Indbildskhed • Arrogance	DE
 c1:60	C1	ekelhaft	asqueroso	Modbydelig	DE
-b2:1761	B2	überfahren	atropellar • dar una pasada	At køre over • At køre ned	DE
+b2:1761	B2	überfahren	atropellar • dar una pasada	At køre ned • At stryge over	DE
 b2:1256	B2	Lohnerhöhung	el aumento salarial	Lønstigning	DE
 c2:33	C2	Gehaltserhöhung	la subida de sueldo	Lønstigning	DE
 b2:1993	B2	vordringen	abrirse paso	At trænge frem • At rykke frem	DE
@@ -6020,7 +6020,7 @@ c1:516	C1	Verschwörung	la conspiración	Sammensværgelse	DE
 b2:218	B2	bestürzt	perplejo • confundido	Forbløffet • Forvirret	LAB
 b2:769	B2	fassungslos	consternado	Målløs • Chokeret	DE
 b2:307	B2	Buchführung	la contabilidad	Regnskab	DE
-b2:2101	B2	zweckmäßig	funcional	Hensigtsmæssig	DE
+b2:2101	B2	zweckmäßig	funcional	Funktionel • Hensigtsmæssig	DE
 b2:907	B2	gelegen	oportuno • práctico	Belejlig • Praktisk	LAB
 b2:1195	B2	konvertieren	convertir	At konvertere	DE
 b2:1803	B2	umwandeln	transformar	At omdanne • At forvandle	DE
@@ -6077,7 +6077,7 @@ b2:1584	B2	Schlagwort	el eslogan • la palabra clave	Slagord • Stikord	DE
 b2:2201	B2	amerikanisch	estadounidense	Amerikansk	DE
 b2:166	B2	beistimmen	asentir	At give medhold • At tilslutte sig	DE
 b2:4	B2	zustimmen	estar de acuerdo	At være enig	DE
-b2:1551	B2	Satzung	los estatutos	Vedtægt	DE
+b2:1551	B2	Satzung	los estatutos	Vedtægter	DE
 b2:1698	B2	steril	estéril	Steril	DE
 b2:105	B2	aussetzen	exponer • oponerse	At udsætte • At indvende	LAB
 b2:349	B2	darlegen	exponer con detalle	At fremlægge • At forklare	DE
@@ -6089,7 +6089,7 @@ b2:688	B2	erlöschen	apagarse • caducar	At gå ud • At udløbe	DE
 b2:1459	B2	Posse	la farsa • la bufonada	Farce • Løjer	DE
 b2:1460	B2	Possen	la travesura	Løjer • Narrestreger	DE
 b2:1112	B2	heucheln	fingir	At hykle • At lade som om	DE
-b2:1945	B2	sich verstellen	hacerse pasar por	At forstille sig	DE
+b2:1945	B2	sich verstellen	hacerse pasar por	At udgive sig for	DE
 b2:2632	B2	vorgeben	aparentar	At foregive	DE
 b2:1326	B2	missglücken	malograrse	At mislykkes	DE
 b2:1570	B2	scheitern	fracasar	At mislykkes • At strande	DE
@@ -6157,7 +6157,7 @@ b2:893	B2	Gegensatz	el contraste • la contradicción	Modsætning • Kontrast	
 c2:112	C2	entgegengesetzt	contrario	Modsat • Modsatrettet	DE
 b2:1428	B2	parteiisch	parcial	Forudindtaget	DE
 c1:539	C1	voreingenommen	lleno de prejuicios	Forudindtaget • Partisk	DE
-b2:937	B2	Gerede	los rumores	Snak • Sladder	DE
+b2:937	B2	Gerede	los rumores	Rygter • Sladder	DE
 b2:949	B2	Geschwätz	la cháchara	Sludder • Snak	DE
 b2:2837	B2	vorbeischauen	pasarse	At kigge forbi	DE
 b2:527	B2	eigentümlich	peculiar • característico	Besynderlig • Karakteristisk	DE
@@ -6259,7 +6259,7 @@ b1:3434	B1	Bundesrat	el Consejo Federal	Forbundsråd	DE
 b1:3435	B1	Bundestag	el Bundestag	Forbundsdag	DE
 b1:3436	B1	Bürgermeister	el alcalde	Borgmester	DE
 b1:3438	B1	City	el centro de la ciudad	Bymidte	DE
-b1:3440	B1	cool	estupendamente	Sej	DE
+b1:3440	B1	cool	estupendamente	Fantastisk	DE
 b1:3442	B1	Daten	los datos	Data	DE
 b1:3446	B1	digital	digital	Digital	DE
 b1:3449	B1	DVD	el DVD	Dvd	DE
@@ -6337,7 +6337,7 @@ b1:3576	B1	Mountainbike	la bicicleta de montaña	Mountainbike	DE
 b1:3577	B1	Müllabfuhr	la recogida de basura	Renovation • Affaldsindsamling	LAB
 b1:3578	B1	Mülltonne	el contenedor de basura	Skraldespand	DE
 b1:3579	B1	Müsli	el muesli	Mysli	LAB
-b1:3580	B1	Nachhilfe	las clases particulares	Lektiehjælp	DE
+b1:3580	B1	Nachhilfe	las clases particulares	Privatundervisning	DE
 b1:3581	B1	national	nacional	National	DE
 b1:3582	B1	Nationalfeiertag	la fiesta nacional	Nationaldag	DE
 b1:3585	B1	nirgendwo	en ninguna parte	Ingen steder	DE
@@ -6465,7 +6465,7 @@ b1:3794	B1	Überzeugung	la convicción	Overbevisning	DE
 b2:1	B2	beeinflussen	influir en	At påvirke	DE
 b2:2	B2	Voraussetzung	el requisito previo	Forudsætning	DE
 b2:3	B2	nachhaltig	sostenible	Bæredygtig	DE
-b2:5	B2	widersprechen	objetar	At modsige • At protestere	DE
+b2:5	B2	widersprechen	objetar	At indvende • At protestere	DE
 b2:6	B2	Entwicklung	la evolución	Udvikling	DE
 b2:7	B2	Akrobat	el/la acróbata	Akrobat	DE
 b2:8	B2	Akrobatik	la acrobacia	Akrobatik	DE
@@ -6474,8 +6474,8 @@ b2:11	B2	Alibi	la coartada	Alibi	DE
 b2:12	B2	Alkoholismus	el alcoholismo	Alkoholisme	DE
 b2:13	B2	anbelangen	atañer a	At angå • At vedrøre	DE
 b2:14	B2	Analyse	el análisis	Analyse	DE
-b2:15	B2	Anbau	el anexo • el cultivo	Udvidelse • Dyrkning	DE
-b2:19	B2	angehen	concernir • actuar contra	At angå • At tage fat på	DE
+b2:15	B2	Anbau	el anexo • el cultivo	Tilbygning • Dyrkning	DE
+b2:19	B2	angehen	concernir • actuar contra	At angå • At gribe ind over for	DE
 b2:20	B2	angehören	pertenecer a	At tilhøre	DE
 b2:21	B2	Aktienkurs	la cotización de la acción	Aktiekurs	DE
 b2:22	B2	allerhand	de toda clase	Alle slags • Diverse	DE
@@ -6530,7 +6530,7 @@ b2:98	B2	sich aufdrängen	importunar	At trænge sig på	DE
 b2:100	B2	Aufschluss	la explicación • la información	Forklaring • Information	DE
 b2:101	B2	Augenleiden	la enfermedad ocular	Øjensygdom	DE
 b2:102	B2	Augenmaß	el sentido de la proporción	Proportionssans • Øjemål	LAB
-b2:103	B2	Äußerlichkeit	la afectación	Overfladiskhed • Ydre	DE
+b2:103	B2	Äußerlichkeit	la afectación	Affektation • Krukkeri	DE
 b2:104	B2	Äußerung	el enunciado • la expresión	Ytring • Udtalelse	DE
 b2:106	B2	aussichtslos	sin perspectivas	Håbløs • Udsigtsløs	DE
 b2:107	B2	ausspannen	desenganchar • relajarse	At slappe af • At spænde fra	DE
@@ -6551,7 +6551,7 @@ b2:135	B2	barmherzig	compasivo	Barmhjertig • Medfølende	DE
 b2:136	B2	Barren	las barras paralelas	Barre	DE
 b2:137	B2	Barrenturnen	la gimnasia en barras paralelas	Barreøvelse	DE
 b2:139	B2	Baukredit	el préstamo para la construcción	Byggelån	DE
-b2:140	B2	Bauchhöhle	la cavidad abdominal	Mavehule	DE
+b2:140	B2	Bauchhöhle	la cavidad abdominal	Bughule	DE
 b2:141	B2	Baugelände	la parcela edificable	Byggegrund	DE
 b2:143	B2	Bauleiter	el/la jefe de obra	Byggeleder	DE
 b2:144	B2	Baumschule	el vivero	Planteskole	DE
@@ -6559,8 +6559,8 @@ b2:154	B2	begnadigen	indultar	At benåde	DE
 b2:155	B2	sich begnügen	conformarse con	At nøjes med	DE
 b2:156	B2	begünstigen	favorecer	At begunstige • At fremme	DE
 b2:158	B2	beharren	mantenerse firme	At insistere • At fastholde	DE
-b2:161	B2	Beihilfe	la ayuda estatal • el complemento	Tilskud • Medvirken	DE
-b2:162	B2	beiläufig	casual	Tilfældig • Henkastet	LAB
+b2:161	B2	Beihilfe	la ayuda estatal • el complemento	Tilskud • Tillæg	DE
+b2:162	B2	beiläufig	casual	Tilfældig	LAB
 b2:163	B2	beispiellos	sin precedentes	Uden fortilfælde • Enestående	DE
 b2:168	B2	beizen	decapar • teñir	At ætse • At bejdse	DE
 b2:170	B2	bejahrt	de edad avanzada	Bedaget • Gammel	DE
@@ -6588,7 +6588,7 @@ b2:205	B2	Beschützer	el protector • el/la guardia	Beskytter • Forsvarer	DE
 b2:207	B2	besessen	obsesionado	Besat • Optaget	DE
 b2:208	B2	besiedeln	poblar	At befolke • At kolonisere	DE
 b2:212	B2	beständig	constante	Bestandig • Konstant	DE
-b2:215	B2	bestechlich	susceptible de soborno	Købbar • Bestikkelig	DE
+b2:215	B2	bestechlich	susceptible de soborno	Købelig • Bestikkelig	DE
 b2:219	B2	sich betätigen	dedicarse a • participar	At være aktiv • At deltage	DE
 b2:220	B2	Betäubung	el aturdimiento • la anestesia	Bedøvelse • Narkose	DE
 b2:221	B2	beteuern	aseverar	At forsikre • At bedyre	DE
@@ -6627,7 +6627,7 @@ b2:269	B2	Blockade	el bloqueo	Blokade	DE
 b2:270	B2	Blockhaus	la casa de troncos	Bjælkehus	DE
 b2:272	B2	Blumenkranz	la corona de flores	Blomsterkrans	DE
 b2:273	B2	Blumenzucht	la floricultura	Blomsteravl	DE
-b2:274	B2	Blutkonserve	la bolsa de sangre	Konserveret blod	DE
+b2:274	B2	Blutkonserve	la bolsa de sangre	Blodpose • Konserveret blod	DE
 b2:275	B2	Blutalkohol	la alcoholemia	Promille	DE
 b2:276	B2	blutarm	anémico	Anæmisk	DE
 b2:277	B2	Blutarmut	la anemia	Anæmi	DE
@@ -6647,7 +6647,7 @@ b2:293	B2	Brandstätte	el lugar del incendio	Brandtomt	DE
 b2:294	B2	Brandanschlag	el incendio provocado	Brandstiftelse	DE
 b2:295	B2	Brandmal	la quemadura • la cicatriz de quemadura	Brændemærke • Brandsår	DE
 b2:296	B2	Brandstifter	el incendiario	Brandstifter	DE
-b2:297	B2	Brandwunde	la quemadura	Brændsår	DE
+b2:297	B2	Brandwunde	la quemadura	Brandsår	DE
 b2:298	B2	brauen	elaborar cerveza	At brygge øl	LAB
 b2:299	B2	Brauerei	la fábrica de cerveza	Bryggeri	DE
 b2:300	B2	Braunkohle	el lignito	Brunkul	DE
@@ -6802,7 +6802,7 @@ b2:444	B2	Drogensucht	la adicción a las drogas	Stofmisbrug	DE
 b2:445	B2	Drohung	la amenaza	Trussel	DE
 b2:446	B2	Drops	el caramelo ácido	Bolsje • Drops	DE
 b2:447	B2	Drossel	el zorzal	Drossel	DE
-b2:448	B2	drosseln	estrangular • sofocar	At drosle • At begrænse	DE
+b2:448	B2	drosseln	estrangular • sofocar	At strangulere • At kvæle	DE
 b2:449	B2	Nadeldrucker	la impresora matricial	Nåleprinter • Matrixprinter	DE
 b2:450	B2	Druckerei	la imprenta	Trykkeri	DE
 b2:451	B2	Druckfehler	la errata	Trykfejl	DE
@@ -6838,7 +6838,7 @@ b2:498	B2	Edelstein	la gema	Ædelsten	DE
 b2:499	B2	effektvoll	impactante	Effektfuld	DE
 b2:500	B2	Egge	la grada	Harve	DE
 b2:501	B2	Eheberatung	el asesoramiento matrimonial	Ægteskabsrådgivning • Parrådgivning	DE
-b2:502	B2	ehelich	conyugal	Ægteskabelig • Ægte	DE
+b2:502	B2	ehelich	conyugal	Ægteskabelig	DE
 b2:506	B2	Ehrenamt	el cargo honorífico	Æreshverv	DE
 b2:508	B2	Ehrenmitglied	el miembro honorario	Æresmedlem	DE
 b2:509	B2	Ehrenpflicht	el deber de honor	Ærespligt	DE
@@ -6860,7 +6860,7 @@ b2:530	B2	Eilbrief	la carta urgente	Ekspresbrev	DE
 b2:531	B2	einäschern	incinerar • reducir a cenizas	At kremere • At brænde ned	DE
 b2:532	B2	Einband	la encuadernación	Indbinding	DE
 b2:533	B2	einberufen	convocar • movilizar	At indkalde • At indkalde til værnepligt	DE
-b2:535	B2	einbürgern	naturalizar • arraigarse	At naturalisere • At indføre	DE
+b2:535	B2	einbürgern	naturalizar • arraigarse	At naturalisere • At slå rod	DE
 b2:540	B2	einfassen	enmarcar • engastar	At indfatte • At indramme	DE
 b2:541	B2	einflussreich	influyente	Indflydelsesrig	DE
 b2:543	B2	einfrieren	congelar • paralizar	At fryse ned • At indefryse	DE
@@ -6904,7 +6904,7 @@ b2:608	B2	Elster	la urraca	Skade	DE
 b2:609	B2	Empfangschef	el/la jefe de recepción	Receptionschef	DE
 b2:610	B2	sich empfehlen	ser aconsejable	At være tilrådelig	LAB
 b2:612	B2	empören	indignar	At forarge • At oprøre	DE
-b2:614	B2	Empörung	la indignación • la rebelión	Forargelse • Harme	DE
+b2:614	B2	Empörung	la indignación • la rebelión	Forargelse • Oprør	DE
 b2:616	B2	entbehren	prescindir de • carecer de	At undvære • At mangle	DE
 b2:617	B2	entbinden	eximir • dar a luz	At fritage • At forløse • At føde	DE
 b2:619	B2	entehren	deshonrar	At vanære • At krænke	DE
@@ -6930,7 +6930,7 @@ b2:656	B2	sich entzünden	prenderse • inflamarse	At antændes • At blive bet
 b2:657	B2	Entzündung	la ignición • la inflamación	Betændelse • Antændelse	DE
 b2:659	B2	Epoche	la época	Æra	DE
 b2:661	B2	sich erbarmen	apiadarse	At forbarme sig	DE
-b2:662	B2	Erbauer	el constructor	Bygherre • Bygmester	DE
+b2:662	B2	Erbauer	el constructor	Bygmester	DE
 b2:663	B2	Erbanspruch	el derecho hereditario	Arvekrav • Arveret	DE
 b2:665	B2	Erdgas	el gas natural	Naturgas	DE
 b2:666	B2	erdrücken	aplastar • oprimir	At knuse • At undertrykke	DE
@@ -7082,7 +7082,7 @@ b2:884	B2	Gefallen	el agrado	Behag • Fornøjelse	DE
 b2:887	B2	Gefecht	el combate	Kamp • Træfning	DE
 b2:888	B2	Gefolge	el séquito	Følge • Entourage	DE
 b2:894	B2	Amtsgeheimnis	el secreto oficial	Tjenestehemmelighed	DE
-b2:895	B2	gehörig	perteneciente • debido	Behørig • Ordentlig	DE
+b2:895	B2	gehörig	perteneciente • debido	Tilhørende • Behørig	DE
 b2:896	B2	Geiselnahme	la toma de rehenes	Gidseltagning	DE
 b2:897	B2	Geistliche	el clérigo	Gejstlig • Præst	DE
 b2:899	B2	Geländelauf	la carrera campo a través	Terrænløb	DE
@@ -7122,7 +7122,7 @@ b2:960	B2	sich gestalten	tomar forma	At forme sig til	DE
 b2:964	B2	Gestell	el soporte • el chasis	Stativ • Chassis	LAB
 b2:967	B2	Getriebe	la caja de cambios	Gearkasse • Transmission	DE
 b2:968	B2	getüpfelt	punteado	Stiplet	DE
-b2:971	B2	gewaltsam	por la fuerza	Voldelig • Med magt	DE
+b2:971	B2	gewaltsam	por la fuerza	Med vold • Med magt	DE
 b2:972	B2	Gewalttat	el acto de violencia	Voldshandling • Voldsgerning	DE
 b2:974	B2	Gewässer	las aguas	Farvand • Vandområde	DE
 b2:975	B2	Gewebe	el tejido	Stof • Væv	DE
@@ -7158,7 +7158,7 @@ b2:1011	B2	Goldmine	la mina de oro	Guldmine	DE
 b2:1012	B2	Goldwäscher	el buscador de oro	Guldvasker	DE
 b2:1013	B2	Goldschmied	el/la orfebre	Guldsmed	DE
 b2:1014	B2	Gondel	la góndola • la cabina de teleférico	Gondol • Svævebanekabine	DE
-b2:1015	B2	Gönner	el benefactor • el mecenas	Velgører • Protektor	DE
+b2:1015	B2	Gönner	el benefactor • el mecenas	Velgører • Mæcen	DE
 b2:1016	B2	Gottheit	la deidad	Guddom	DE
 b2:1017	B2	Götze	el ídolo	Afgud • Idol	DE
 b2:1019	B2	Grabung	la excavación	Udgravning	DE
@@ -7394,8 +7394,8 @@ b2:1339	B2	Atommüll	los residuos radiactivos	Radioaktivt affald	DE
 b2:1340	B2	mulmig	intranquilo	Utryg • Beklemt	DE
 b2:1341	B2	münden	desembocar	At munde ud • At udmunde	DE
 b2:1342	B2	Muße	el ocio	Fritid • Ro	DE
-b2:1343	B2	müßig	ocioso	Ørkesløs • Ledig • Nytteløs	DE
-b2:1344	B2	mutieren	mutar	At mutere • At komme i overgang	DE
+b2:1343	B2	müßig	ocioso	Ørkesløs • Ledig	DE
+b2:1344	B2	mutieren	mutar	At mutere	DE
 b2:1345	B2	Mystik	el misticismo	Mystik	DE
 b2:1346	B2	Nabelschnur	el cordón umbilical	Navlestreng	DE
 b2:1347	B2	Nachbildung	la imitación	Efterligning • Imitation	DE
@@ -7470,7 +7470,7 @@ b2:1437	B2	Pendelverkehr	el servicio de cercanías • el servicio de lanzadera	
 b2:1439	B2	Penis	el pene	Penis	DE
 b2:1440	B2	Personalakte	el expediente personal	Personalemappe • Personalesag	DE
 b2:1441	B2	Pfahlbau	el palafito	Pælebygning • Pælehus	DE
-b2:1443	B2	Pfandschein	la papeleta de empeño	Pantebevis	DE
+b2:1443	B2	Pfandschein	la papeleta de empeño	Låneseddel	DE
 b2:1444	B2	Pflichtbesuch	la visita de cortesía	Høflighedsbesøg • Pligtbesøg	DE
 b2:1445	B2	pfuschen	chapucear	At fuske • At sjuske	DE
 b2:1446	B2	Philologie	la filología	Filologi	DE
@@ -7644,7 +7644,7 @@ b2:1677	B2	Sprengstoff	el explosivo	Sprængstof	DE
 b2:1678	B2	Spross	el brote • el vástago	Skud • Afkom	DE
 b2:1679	B2	Spruch	el dicho • la sentencia	Ordsprog • Kendelse	DE
 b2:1680	B2	Spruchband	la pancarta	Transparent • Plakat	DE
-b2:1681	B2	Spuk	el fantasma • la aparición	Spøgeri • Genfærd	DE
+b2:1681	B2	Spuk	el fantasma • la aparición	Spøgelse • Genfærd	DE
 b2:1682	B2	spurlos	sin dejar rastro	Sporløs • Uden spor	DE
 b2:1684	B2	Staatsbesuch	la visita de Estado	Statsbesøg	DE
 b2:1685	B2	Staatsexamen	el examen estatal	Statseksamen	DE
@@ -7666,7 +7666,7 @@ b2:1708	B2	strippen	hacer un estriptis	At strippe	DE
 b2:1709	B2	Stripper	el estríper	Stripper	DE
 b2:1710	B2	Stripperin	la bailarina de estriptis	Stripteasedanserinde • Stripper	DE
 b2:1711	B2	Striptease	el estriptis	Striptease	DE
-b2:1712	B2	Strolch	el vagabundo	Vagabond • Slyngel	DE
+b2:1712	B2	Strolch	el vagabundo	Vagabond	DE
 b2:1713	B2	Stücklohn	el salario a destajo	Akkordløn	DE
 b2:1714	B2	Studiengebühr	la tasa de matrícula	Studieafgift	DE
 b2:1717	B2	Suchaktion	el operativo de búsqueda	Eftersøgning • Eftersøgningsaktion	DE
@@ -7739,7 +7739,7 @@ b2:1829	B2	Unkosten	los gastos	Udgifter	DE
 b2:1830	B2	unmenschlich	inhumano	Umenneskelig	DE
 b2:1832	B2	Unstimmigkeit	la discrepancia	Uoverensstemmelse • Uenighed	DE
 b2:1834	B2	unterdrücken	reprimir	At undertrykke • At kvæle	DE
-b2:1836	B2	Untergang	el ocaso • el colapso	Undergang • Forlis	DE
+b2:1836	B2	Untergang	el ocaso • el colapso	Undergang • Sammenbrud	DE
 b2:1837	B2	Untergrund	la clandestinidad	Undergrund	DE
 b2:1838	B2	Unterhalt	la manutención • el sustento	Underhold • Forsørgelse	DE
 b2:1839	B2	unterirdisch	subterráneo	Underjordisk	DE
@@ -7829,7 +7829,7 @@ b2:1990	B2	Vorbildung	los conocimientos previos • la formación previa	Forkund
 b2:1992	B2	Vordergrund	el primer plano	Forgrund • Nærbillede	LAB
 b2:1996	B2	Vorkehrung	la medida preventiva	Forholdsregel • Foranstaltning	DE
 b2:1997	B2	Vorliebe	la predilección	Forkærlighed • Præference	DE
-b2:1999	B2	vornherein	desde el principio	På forhånd • Fra begyndelsen	DE
+b2:1999	B2	vornherein	desde el principio	Fra begyndelsen	DE
 b2:2000	B2	Vorrecht	el privilegio	Prærogativ • Privilegium	LAB
 b2:2001	B2	vorsätzlich	deliberado	Bevidst • Med vilje	DE
 b2:2002	B2	Vorspiel	el preludio	Forspil • Præludium	DE
@@ -7848,7 +7848,7 @@ b2:2018	B2	Wahlbezirk	el distrito electoral	Valgkreds	DE
 b2:2019	B2	Wahlfach	la asignatura optativa	Valgfag	DE
 b2:2021	B2	Wahlrecht	el derecho de sufragio	Valgret	DE
 b2:2022	B2	Wählscheibe	el disco de marcación	Nummerskive	DE
-b2:2024	B2	wahrnehmen	percibir	At opfatte • At sanse • At varetage	DE
+b2:2024	B2	wahrnehmen	percibir	At opfatte • At sanse	DE
 b2:2027	B2	wankelmütig	indeciso	Vaklende	DE
 b2:2029	B2	Warenausgabe	la entrega de mercancías	Vareudlevering	DE
 b2:2030	B2	Warnanlage	el sistema de alarma	Alarmanlæg • Advarselssystem	DE
@@ -7883,7 +7883,7 @@ b2:2074	B2	winden	enrollar • trenzar	At sno • At vikle	DE
 b2:2076	B2	Zivildienst	la prestación social sustitutoria	Civiltjeneste i stedet for værnepligt	DE
 b2:2077	B2	zollfrei	libre de aranceles	Toldfri	DE
 b2:2078	B2	zollpflichtig	sujeto a aranceles	Toldpligtig	DE
-b2:2079	B2	Zucht	la crianza • la cría	Avl • Opdræt • Disciplin	DE
+b2:2079	B2	Zucht	la crianza • la cría	Opdragelse • Opdræt	DE
 b2:2080	B2	Zuckerrübe	la remolacha azucarera	Sukkerroe	DE
 b2:2083	B2	Zufluss	el afluente	Biflod	DE
 b2:2085	B2	zürnen	enfadarse	At være vred	DE
@@ -7913,7 +7913,7 @@ b2:2140	B2	Ehrlichkeit	la honradez	Ærlighed	DE
 b2:2141	B2	Perspektive	la perspectiva	Perspektiv	DE
 b2:2143	B2	Trompete	la trompeta	Trompet	DE
 b2:2146	B2	Knecht	el mozo de labor	Karl	DE
-b2:2149	B2	Magd	la criada	Pige	DE
+b2:2149	B2	Magd	la criada	Tjenestepige	DE
 b2:2152	B2	Berliner	el berlinés	Berliner	DE
 b2:2153	B2	Kommode	la cómoda	Kommode	DE
 b2:2154	B2	beschneiden	podar	At beskære	DE
@@ -7946,13 +7946,13 @@ b2:2208	B2	Hintern	el trasero	Bagdel	DE
 b2:2209	B2	Knast	la cárcel	Fængsel	DE
 b2:2211	B2	Meile	la milla	Mil	DE
 b2:2215	B2	Zelle	la celda	Celle	DE
-b2:2218	B2	wund	herido	Øm	DE
+b2:2218	B2	wund	herido	Såret	DE
 b2:2220	B2	woanders	en otra parte	Et andet sted	DE
 b2:2221	B2	russisch	ruso	Russisk	DE
 b2:2222	B2	Pfund	la libra	Pund	DE
 b2:2226	B2	Riese	el gigante	Kæmpe	DE
 b2:2228	B2	Jude	el judío	Jøde	DE
-b2:2232	B2	weiterhin	en adelante	Fremover • Fortsat	LAB
+b2:2232	B2	weiterhin	en adelante	Fremover	LAB
 b2:2234	B2	Priester	el sacerdote	Præst	DE
 b2:2237	B2	definitiv	con toda seguridad	Helt sikkert • Definitivt	LAB
 b2:2240	B2	betreten	entrar en	At betræde	DE
@@ -7966,7 +7966,7 @@ b2:2258	B2	Geisel	el/la rehén	Gidsel	DE
 b2:2260	B2	Krieger	el guerrero	Kriger	DE
 b2:2261	B2	Kaiser	el emperador	Kejser	DE
 b2:2263	B2	spanisch	español	Spansk	DE
-b2:2264	B2	bestens	de maravilla	Bedst muligt	DE
+b2:2264	B2	bestens	de maravilla	Fremragende • Bedst muligt	DE
 b2:2265	B2	wonach	tras qué	Hvad ... efter	LAB
 b2:2268	B2	Inspektor	el inspector	Inspektør	DE
 b2:2272	B2	Kommandant	el/la comandante	Kommandant	DE
@@ -8182,7 +8182,7 @@ b2:2659	B2	Formel	la fórmula	Formel	DE
 b2:2661	B2	katholisch	católico	Katolsk	DE
 b2:2664	B2	Echo	el eco	Ekko	DE
 b2:2666	B2	talentiert	talentoso	Talentfuld	DE
-b2:2667	B2	herrje	¡ay de mí!	Du godeste	DE
+b2:2667	B2	herrje	¡ay de mí!	Åh nej	DE
 b2:2669	B2	Henker	el verdugo	Bøddel	DE
 b2:2672	B2	heimkommen	volver a casa	At komme hjem	DE
 b2:2673	B2	schmuggeln	traficar de contrabando	At smugle	DE
@@ -8190,7 +8190,7 @@ b2:2674	B2	auffliegen	quedar al descubierto	At blive afsløret	DE
 b2:2675	B2	Donut	el dónut	Donut	DE
 b2:2677	B2	Depression	la depresión	Depression	DE
 b2:2680	B2	Bischof	el obispo	Biskop	DE
-b2:2681	B2	Anwesen	la finca	Ejendom	DE
+b2:2681	B2	Anwesen	la finca	Gods • Ejendom	DE
 b2:2682	B2	liebevoll	cariñoso	Kærlig	DE
 b2:2684	B2	Eindringling	el intruso	Ubuden gæst	DE
 b2:2685	B2	psychologisch	psicológico	Psykologisk	DE
@@ -8342,7 +8342,7 @@ c1:57	C1	Einfamilienhaus	la vivienda unifamiliar	Enfamiliehus • Parcelhus	DE
 c1:58	C1	Eisenbahnfahrt	el viaje en tren	Togrejse	DE
 c1:61	C1	Energieverbrauch	el consumo de energía	Energiforbrug	DE
 c1:62	C1	Gartenerdbeere	el fresón	Havejordbær	DE
-c1:65	C1	fehlerhaft	erróneo	Fejlagtig • Mangelfuld	DE
+c1:65	C1	fehlerhaft	erróneo	Fejlagtig • Forkert	DE
 c1:66	C1	folgendermaßen	del siguiente modo	Som følger	DE
 c1:68	C1	gegeneinander	uno contra otro	Mod hinanden	DE
 c1:69	C1	Gemüsegarten	el huerto	Grøntsagshave	DE
@@ -8444,11 +8444,11 @@ c1:204	C1	Güteraustausch	el intercambio de bienes	Vareudveksling	DE
 c1:206	C1	Basisforschung	la investigación básica	Grundforskning	DE
 c1:209	C1	Bedarfsartikel	el artículo de consumo	Forbrugsvare • Fornødenhed	DE
 c1:210	C1	bedingungslos	incondicional	Ubetinget • Uden forbehold	DE
-c1:211	C1	Befangenheit	la turbación	Forlegenhed • Partiskhed	DE
+c1:211	C1	Befangenheit	la turbación	Forlegenhed • Forvirring	DE
 c1:214	C1	beiderseitig	recíproco	Gensidig • Tosidet	DE
 c1:215	C1	Familienbeihilfe	la prestación familiar	Familieydelse	DE
 c1:218	C1	Zahnbelag	la placa dental	Tandplak	DE
-c1:220	C1	benachteiligen	perjudicar • discriminar	At forfordele • At stille ringere	DE
+c1:220	C1	benachteiligen	perjudicar • discriminar	At skade • At stille ringere	DE
 c1:221	C1	Berufsberater	el orientador profesional	Erhvervsvejleder	DE
 c1:225	C1	Berufsberatung	la orientación profesional	Erhvervsvejledning	DE
 c1:226	C1	Berufsgeheimnis	el secreto profesional	Tavshedspligt • Erhvervshemmelighed	DE
@@ -8563,7 +8563,7 @@ c1:363	C1	gesetzlos	fuera de la ley	Lovløs	DE
 c1:364	C1	gesetzmäßig	conforme a la ley • regular	Lovmæssig • Lovlig	DE
 c1:367	C1	Gewinnanteil	la participación en los beneficios	Overskudsandel	DE
 c1:368	C1	Gewissensbisse	los remordimientos de conciencia	Samvittighedsnag • Anger	LAB
-c1:369	C1	gewissermaßen	hasta cierto punto	På en måde • Så at sige	DE
+c1:369	C1	gewissermaßen	hasta cierto punto	På en måde • Til en vis grad	DE
 c1:370	C1	glaubhaft	creíble • convincente	Troværdig • Overbevisende	DE
 c1:371	C1	gleichberechtigt	en igualdad de derechos	Ligeberettiget • Med lige rettigheder	DE
 c1:373	C1	Grenzverletzung	la violación de la frontera	Grænseovertrædelse	DE

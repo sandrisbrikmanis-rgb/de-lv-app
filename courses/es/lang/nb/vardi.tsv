@@ -139,7 +139,7 @@ a2:1519	A2	verlassen	abandonar	forlate • oppgi	LAB
 a2:16	A2	abstellen	colocar • apagar	sette fra seg • slå av	DE
 b1:1777	B1	liegen lassen	dejarse	la ligge • glemme	DE
 b1:60	B1	ablegen	depositar	legge fra seg • deponere	LAB
-b1:79	B1	absetzen	dejar	sette ned • sette av • avsette	DE
+b1:79	B1	absetzen	dejar	sette ned • sette fra seg	DE
 b2:2177	B2	hinterlassen	dejar tras de sí	etterlate	DE
 a1:361	A1	lecker	sabroso	god • velsmakende	LAB
 b1:1605	B1	köstlich	delicioso	deilig • lekker	DE
@@ -170,9 +170,9 @@ a2:826	A2	Konfekt	el bombón	konfekt • sjokolade	LAB
 a1:286	A1	höflich	educado	høflig	DE
 a1:14	A1	anfangen	empezar	begynne • starte	DE
 a1:77	A1	beginnen	comenzar	begynne	DE
-a2:1362	A2	starten	arrancar	starte • rive løs	LAB
+a2:1362	A2	starten	arrancar	starte	LAB
 b2:2306	B2	losgehen	dar comienzo	innlede • begynne	LAB
-b2:25	B2	anbrechen	empezar • forzar	begynne • ta hull på	DE
+b2:25	B2	anbrechen	empezar • forzar	begynne • bryte opp	DE
 b2:2708	B2	loslegen	ponerse manos a la obra	sette i gang	DE
 a1:12	A1	an	junto a	ved siden av • ved	LAB
 a1:295	A1	in	en • a	i • til	DE
@@ -183,7 +183,7 @@ b2:2745	B2	auffinden	localizar	lokalisere • finne	LAB
 a1:621	A1	verstehen	entender	forstå	DE
 a2:112	A2	auffassen	interpretar	tolke • oppfatte	LAB
 b1:297	B1	begreifen	comprender	forstå • begripe	DE
-c1:5	C1	nachvollziehen	seguir el razonamiento	forstå • sette seg inn i	DE
+c1:5	C1	nachvollziehen	seguir el razonamiento	forstå • følge resonnementet	DE
 a1:128	A1	dann	entonces	så • deretter	DE
 a2:319	A2	damals	por aquel entonces	den gangen • da	DE
 a1:511	A1	schicken	mandar	sende • befale	LAB
@@ -345,7 +345,7 @@ a1:9	A1	alles	todo	alt	DE
 a1:10	A1	alt	viejo	gammel	DE
 a1:11	A1	Alter	la edad	alder	DE
 a1:21	A1	aber	pero	men	DE
-a1:22	A1	achten	respetar • observar	passe på • respektere	DE
+a1:22	A1	achten	respetar • observar	respektere • overholde	DE
 a1:25	A1	Album	el álbum	album	DE
 a1:34	A1	Antenne	la antena	antenne	DE
 a1:37	A1	Anzug	el traje	dress	DE
@@ -1160,7 +1160,7 @@ b2:2107	B2	wechseln	cambiar • sustituir	skifte • bytte • veksle	DE
 a2:1302	A2	sich umziehen	cambiarse de ropa	kle seg om • skifte klær	DE
 a2:36	A2	Änderung	la modificación	endring • forandring	DE
 b1:3039	B1	Veränderung	el cambio	forandring • endring	DE
-a2:63	A2	anstecken	prender • contagiar	feste på • smitte	DE
+a2:63	A2	anstecken	prender • contagiar	feste • tenne • smitte	DE
 a2:64	A2	ansteckend	contagioso • infeccioso	smittsom	DE
 a2:67	A2	anstrengend	agotador • estresante	anstrengende • slitsom	DE
 a2:68	A2	Antibiotikum	el antibiótico	antibiotikum	DE
@@ -1234,7 +1234,7 @@ a2:201	A2	Bart	la barba	skjegg	DE
 a2:202	A2	Basketball	el baloncesto	basketball	DE
 a2:204	A2	Bauarbeiter	el obrero de la construcción	bygningsarbeider • anleggsarbeider	DE
 a2:205	A2	Bauchweh	el dolor de estómago	vondt i magen • magesmerter	DE
-a2:208	A2	Bäuerin	la agricultora	bondekone	DE
+a2:208	A2	Bäuerin	la agricultora	kvinnelig bonde	DE
 a2:215	A2	Beere	la baya	bær	DE
 a2:216	A2	Beet	el bancal	bed	DE
 a2:221	A2	behalten	conservar • recordar	beholde • huske	DE
@@ -1295,11 +1295,11 @@ a2:312	A2	Computerspiel	el juego de ordenador	dataspill	DE
 a2:313	A2	Cornflakes	los copos de maíz	cornflakes	DE
 a2:314	A2	Creme	la crema	krem	DE
 a2:317	A2	Dach	el tejado	tak	DE
-a2:318	A2	dafür	para eso • en cambio	for det • til gjengjeld	DE
+a2:318	A2	dafür	para eso • en cambio	til det • til gjengjeld	DE
 a2:320	A2	Dame	la dama	dame	DE
 a2:327	A2	dauern	durar	vare	DE
 a2:328	A2	davon	de eso	av det • om det	DE
-a2:330	A2	dazu	para eso	til det • i tillegg	DE
+a2:330	A2	dazu	para eso	til det	DE
 a2:331	A2	Decke	la manta	teppe • pledd	DE
 a2:335	A2	Deo	el desodorante	deodorant	DE
 a2:336	A2	Paprika	el pimiento	paprika	DE
@@ -1352,7 +1352,7 @@ a2:458	A2	Familienstand	el estado civil	sivilstand	DE
 a2:459	A2	Fan	el aficionado	fan • amatør	LAB
 a2:461	A2	färben	teñir	farge	DE
 a2:464	A2	Faust	el puño	knyttneve • neve	DE
-a2:469	A2	Feierabend	el fin de la jornada laboral	arbeidsslutt • fyraften	DE
+a2:469	A2	Feierabend	el fin de la jornada laboral	arbeidsslutt • fyrabend	DE
 a2:471	A2	Feiertag	el día festivo	helligdag • høytidsdag	DE
 a2:472	A2	fein	fino • exquisito	fin • utsøkt	DE
 a2:473	A2	Feind	el enemigo	fiende	DE
@@ -1456,7 +1456,7 @@ a2:632	A2	Hantel	la mancuerna	manual • hantel	DE
 a2:634	A2	Hase	la liebre	hare	DE
 a2:635	A2	hässlich	feo	stygg	DE
 a2:637	A2	Hauptbahnhof	la estación principal	hovedstasjon • sentralstasjon	DE
-a2:638	A2	Hauptsache	lo principal	hovedsak	DE
+a2:638	A2	Hauptsache	lo principal	hovedsaken	DE
 a2:639	A2	hauptsächlich	principalmente	hovedsakelig	DE
 a2:640	A2	Hausarzt	el médico de familia	fastlege • allmennlege	DE
 a2:641	A2	Hausfrau	el ama de casa	husmor	DE
@@ -1688,7 +1688,7 @@ b1:3788	B1	überprüfen	verificar	kontrollere	DE
 a2:574	A2	gemeinsam	común	felles	DE
 a2:592	A2	gewöhnlich	corriente	vanlig • alminnelig	DE
 b1:2962	B1	üblich	usual	vanlig	DE
-a2:321	A2	damit	con eso	med det • slik at	DE
+a2:321	A2	damit	con eso	med det	DE
 b2:1114	B2	hierdurch	con esto	dermed • herved	DE
 a2:1202	A2	schalten	cambiar de marcha	skifte gir	LAB
 a2:1509	A2	verbinden	conectar • vendar	forbinde • koble sammen • bandasjere	DE
@@ -1722,7 +1722,7 @@ a2:1536	A2	Vorhang	la cortina • el telón	gardin • forheng	DE
 a2:555	A2	Gardine	la cortina	gardin	DE
 a2:1547	A2	wachsen	crecer	vokse	DE
 b2:2250	B2	aufwachsen	criarse	vokse opp	DE
-a2:151	A2	aufziehen	criar • fastidiar	oppdra • trekke opp • erte	DE
+a2:151	A2	aufziehen	criar • fastidiar	oppdra • erte	DE
 b1:837	B1	erziehen	educar	oppdra • utdanne	LAB
 a2:241	A2	Besteck	los cubiertos	bestikk	DE
 a2:435	A2	Essbesteck	la cubertería	bestikk	DE
@@ -1872,7 +1872,7 @@ b1:698	B1	Einreise	la entrada en el país	innreise	DE
 a2:669	A2	hineingehen	entrar	gå inn	DE
 a2:887	A2	Lieferung	la entrega	levering • leveranse	DE
 b2:150	B2	Beförderung	el transporte • el ascenso	transport • forfremmelse	DE
-a2:5	A2	abgeben	entregar • devolver	levere fra seg • gi bort • levere inn	DE
+a2:5	A2	abgeben	entregar • devolver	levere fra seg • gi tilbake • levere inn	DE
 a2:886	A2	liefern	entregar	levere • overlevere	LAB
 b2:1759	B2	überbringen	transmitir • entregar	overbringe • levere	DE
 b2:2432	B2	ausliefern	extraditar	utlevere	DE
@@ -1935,7 +1935,7 @@ a2:1229	A2	schließlich	finalmente	til slutt • endelig	DE
 a2:409	A2	endlich	por fin	endelig • til slutt	DE
 a2:1503	A2	unterschreiben	firmar	skrive under • underskrive	DE
 a2:481	A2	fest	duro	hard • fast • vanskelig	LAB
-b1:2780	B1	stramm	apretado • fuerte	stram	DE
+b1:2780	B1	stramm	apretado • fuerte	stram • sterk	DE
 a2:1573	A2	Weise	la manera	måte	DE
 a2:510	A2	Form	la forma	form • type	DE
 a2:156	A2	ausbilden	formar	forme • utdanne	LAB
@@ -2182,7 +2182,7 @@ a2:1265	A2	schwierig	difícil	vanskelig	DE
 a2:1267	A2	Schwimmer	el nadador	svømmer	DE
 a2:1268	A2	schwitzen	sudar	svette	DE
 a2:1269	A2	See	el lago	innsjø • vann	DE
-a2:1271	A2	Seilspringen	saltar a la comba	hoppetau	DE
+a2:1271	A2	Seilspringen	saltar a la comba	hoppe tau	DE
 a2:1272	A2	seitdem	desde entonces	siden da • siden	DE
 a2:1273	A2	Sekretär	el secretario	sekretær	DE
 a2:1274	A2	selbst	mismo	selv	DE
@@ -2231,7 +2231,7 @@ a2:1352	A2	Spinne	la araña	edderkopp	DE
 a2:1353	A2	Spitzer	el sacapuntas	blyantspisser	DE
 a2:1354	A2	Sport	el deporte	sport • idrett	DE
 a2:1355	A2	Sportart	la modalidad deportiva	idrettsgren • sportsgren	DE
-a2:1358	A2	spülen	enjuagar	skylle • vaske opp	DE
+a2:1358	A2	spülen	enjuagar	skylle	DE
 a2:1360	A2	Stadion	el estadio	stadion	DE
 a2:1363	A2	Station	la estación	stasjon	DE
 a2:1364	A2	stattfinden	tener lugar	finne sted	DE
@@ -2383,7 +2383,7 @@ a2:1643	A2	Ausbildung	la formación	utdanning	DE
 a2:1646	A2	auspacken	desempaquetar	pakke ut	DE
 a2:1649	A2	außer	excepto	unntatt	DE
 a2:1650	A2	Babysitter	la niñera	barnevakt	DE
-a2:1651	A2	basteln	hacer manualidades	snekre	DE
+a2:1651	A2	basteln	hacer manualidades	drive med håndarbeid og hobbyarbeid	DE
 a2:1655	A2	Blog	el blog	blogg	DE
 a2:1658	A2	chatten	chatear	chatte	DE
 a2:1663	A2	Ehepartner	el/la cónyuge	ektefelle	DE
@@ -2435,7 +2435,7 @@ a2:1739	A2	viermal	cuatro veces	fire ganger	DE
 a2:1743	A2	Winter	el invierno	vinter	DE
 a2:1744	A2	wirklich	realmente	virkelig	DE
 a2:1745	A2	Witz	el chiste	vits	DE
-a2:1746	A2	witzig	ingenioso	morsom	DE
+a2:1746	A2	witzig	ingenioso	vittig	DE
 a2:1748	A2	Wolke	la nube	sky	DE
 a2:1750	A2	Wunsch	el deseo	ønske	DE
 a2:1751	A2	Wurst	el embutido	pølse	DE
@@ -2482,8 +2482,8 @@ b1:2189	B1	Qualm	la humareda	røyksky • røyk	LAB
 a2:687	A2	Humor	el humor	humor	DE
 a2:864	A2	Laune	el estado de ánimo	humør	DE
 a2:1636	A2	gleich	igual	lik • samme • det spiller ingen rolle	LAB
-b1:3490	B1	genauso	exactamente igual	like	DE
-a2:371	A2	ebenso	del mismo modo	likeså • like	DE
+b1:3490	B1	genauso	exactamente igual	akkurat likedan	DE
+a2:371	A2	ebenso	del mismo modo	likeså • på samme måte	DE
 b1:3496	B1	gleichfalls	lo mismo digo	i like måte	DE
 a2:980	A2	nachmachen	copiar	kopiere • etterligne	LAB
 b1:1343	B1	imitieren	imitar	imitere • etterligne	DE
@@ -2520,7 +2520,7 @@ a2:369	A2	eben	hace un momento	nettopp • akkurat	DE
 b1:1071	B1	gerecht	justo	rettferdig • akkurat	LAB
 b1:3468	B1	fair	honrado	ærlig • hederlig	LAB
 a2:882	A2	Leser	el lector	leser	DE
-b2:1239	B2	Lektor	el lector • el editor	lektor • universitetslektor	DE
+b2:1239	B2	Lektor	el lector • el editor	lektor • redaktør	DE
 a2:1575	A2	weit	lejano • amplio	langt • vid	DE
 a2:118	A2	aufheben	levantar • anular	løfte • oppheve	LAB
 a2:643	A2	heben	levantar	løfte	DE
@@ -2653,7 +2653,7 @@ b1:2067	B1	Paste	la pasta	pasta	DE
 a2:525	A2	Frieden	la paz	fred	DE
 a2:296	A2	Brust	el pecho	bryst	DE
 b1:532	B1	Busen	el seno	barm • bryst	DE
-a2:529	A2	frisieren	peinar	frisere	DE
+a2:529	A2	frisieren	peinar	gre • frisere	DE
 a2:1154	A2	Rentner	el jubilado	pensjonist	DE
 c1:458	C1	Rentenempfänger	el/la pensionista	pensjonist	DE
 a2:426	A2	Erlaubnis	el permiso	tillatelse	DE
@@ -2715,7 +2715,7 @@ a2:1702	A2	Poster	el póster	plakat	DE
 a2:1110	A2	Publikum	el público	publikum	DE
 c1:117	C1	Öffentlichkeit	el público • la publicidad	offentlighet	DE
 a2:1304	A2	sich verabreden	quedar	avtale å møtes	DE
-b1:3036	B1	verabreden	acordar	avtale	DE
+b1:3036	B1	verabreden	acordar	avtale • bestemme	DE
 a2:800	A2	Kiosk	el quiosco	kiosk	DE
 a2:1180	A2	Rundfunk	la radio	radio • kringkasting	DE
 a2:94	A2	Ast	la rama	gren	DE
@@ -2756,7 +2756,7 @@ a2:1159	A2	Restaurant	el restaurante	restaurant	DE
 a2:897	A2	Lokal	el restaurante • el bar	restaurant • bar	LAB
 a2:1158	A2	Rest	el resto • el retal	rest • stoffrest	LAB
 c1:491	C1	Überbleibsel	el resto • el vestigio	rest • levning	DE
-a2:6	A2	abgemacht	acordado • resuelto	avtalt • bestemt	DE
+a2:6	A2	abgemacht	acordado • resuelto	avtalt • ordnet	DE
 b2:2075	B2	zielbewusst	resuelto	besluttsom • målbevisst	LAB
 a2:1756	A2	Zeitschrift	la revista	tidsskrift	DE
 a2:1375	A2	stehlen	robar	stjele	DE
@@ -2785,7 +2785,7 @@ b1:1233	B1	heimlich	clandestino	hemmelig • ulovlig	LAB
 a2:508	A2	folgen	seguir	følge	DE
 b1:3060	B1	verfolgen	perseguir	forfølge • jage • strebe etter	LAB
 b2:1350	B2	nachgehen	seguir • investigar	følge • undersøke	DE
-b2:202	B2	beschatten	sombrear • vigilar	skygge • overskygge	DE
+b2:202	B2	beschatten	sombrear • vigilar	skyggelegge • skygge	DE
 b2:2256	B2	weitergehen	seguir caminando	gå videre	DE
 b2:2654	B2	nachkommen	venir detrás	komme etter	DE
 a2:244	A2	bestimmt	sin duda	sikkert • uten tvil	LAB
@@ -2801,7 +2801,7 @@ b2:2350	B2	hinsetzen	tomar asiento	sette seg	DE
 a2:1686	A2	leidtun	lamentar	beklage • angre	LAB
 a2:538	A2	fühlen	sentir	føle • kjenne	DE
 a2:427	A2	ernst	serio	alvorlig	DE
-a2:1279	A2	Service	el servicio	service	DE
+a2:1279	A2	Service	el servicio	service • tjeneste	DE
 a2:214	A2	Bedienung	la atención	betjening • oppmerksomhet	LAB
 a2:1280	A2	servieren	servir	servere • tjene • duge	LAB
 a2:213	A2	bedienen	atender	betjene • ta seg av	LAB
@@ -2861,7 +2861,7 @@ b1:136	B1	anschaulich	ilustrativo	anskuelig • illustrerende	DE
 b1:143	B1	Ansehen	la reputación	anseelse • omdømme	DE
 b1:148	B1	anspielen	insinuar	hentyde • sikte til	DE
 b1:149	B1	anstiften	instigar	anstifte • egge	DE
-b1:150	B1	Anstoß	el estímulo	anstøt • impuls	DE
+b1:150	B1	Anstoß	el estímulo	stimulans • impuls	DE
 b1:151	B1	anstößig	indecente	anstøtelig • uanstendig	DE
 b1:156	B1	Antiquariat	la librería de viejo	antikvariat	DE
 b1:158	B1	Antrieb	el motor • el impulso	motor • drivkraft	LAB
@@ -2912,7 +2912,7 @@ b1:234	B1	Bagger	la excavadora	gravemaskin	DE
 b1:235	B1	Güterbahnhof	la estación de mercancías	godsstasjon • godsterminal	DE
 b1:236	B1	Balken	la viga	bjelke	DE
 b1:237	B1	Faschingsball	el baile de carnaval	karnevalsball	DE
-b1:239	B1	Fließband	la cinta transportadora	samlebånd	DE
+b1:239	B1	Fließband	la cinta transportadora	transportbånd • samlebånd	DE
 b1:240	B1	bange	asustado	redd	DE
 b1:241	B1	Datenbank	la base de datos	database	DE
 b1:243	B1	Barsch	la perca	abbor	DE
@@ -2930,7 +2930,7 @@ b1:265	B1	Bedingung	la condición	betingelse • vilkår	DE
 b1:267	B1	bedrücken	agobiar	tynge • overvelde	LAB
 b1:273	B1	befehlen	dar una orden	befale • beordre	DE
 b1:275	B1	Befinden	el estado general	allmenntilstand • helsetilstand	LAB
-b1:281	B1	sich befreunden	hacerse amigo de	bli venner	DE
+b1:281	B1	sich befreunden	hacerse amigo de	bli venn med	DE
 b1:282	B1	befriedigen	satisfacer	tilfredsstille	DE
 b1:284	B1	begabt	dotado	begavet	DE
 b1:286	B1	sich begeben	dirigirse	begi seg	DE
@@ -2944,7 +2944,7 @@ b1:307	B1	behilflich	servicial	hjelpsom	DE
 b1:309	B1	Behinderte	la persona con discapacidad	person med funksjonsnedsettelse	LAB
 b1:310	B1	Behörde	el organismo público	offentlig organ • myndighet	LAB
 b1:313	B1	Beifall	los aplausos	bifall • applaus	DE
-b1:315	B1	Beilage	la guarnición	tilbehør • bilag	DE
+b1:315	B1	Beilage	la guarnición	tilbehør • garnityr	DE
 b1:316	B1	Beileid	las condolencias	kondolanse • medfølelse	DE
 b1:317	B1	Beiname	el apodo	tilnavn • kallenavn	DE
 b1:319	B1	beiseite	aparte	til side	DE
@@ -2952,7 +2952,7 @@ b1:320	B1	beißend	mordaz	bitende • skarp	DE
 b1:321	B1	Beitrag	la contribución	bidrag	DE
 b1:322	B1	beitragen	contribuir	bidra	DE
 b1:324	B1	bekämpfen	combatir	bekjempe	DE
-b1:326	B1	Belag	el revestimiento	belegg • pålegg	DE
+b1:326	B1	Belag	el revestimiento	belegg • kledning	DE
 b1:331	B1	beleidigen	ofender	fornærme	DE
 b1:332	B1	Beleidigung	el insulto	fornærmelse	DE
 b1:334	B1	Beleuchtung	la iluminación	belysning	DE
@@ -3002,7 +3002,7 @@ b1:445	B1	Binde	la venda	bandasje • bind	DE
 b1:447	B1	Birke	el abedul	bjørk	DE
 b1:448	B1	Bierstube	la cervecería	ølstue • vertshus	DE
 b1:453	B1	sich blamieren	hacer el ridículo	dumme seg ut • blamere seg	DE
-b1:455	B1	Blase	la vejiga	blære • boble	DE
+b1:455	B1	Blase	la vejiga	blære	DE
 b1:456	B1	blättern	hojear	bla	DE
 b1:457	B1	Blech	la chapa metálica	blikk • plate	DE
 b1:458	B1	Blei	el plomo	bly	DE
@@ -3051,8 +3051,8 @@ b1:525	B1	Bulle	el toro	okse	DE
 b1:527	B1	Bündel	el manojo	bunt • bylt	DE
 b1:533	B1	Cabriolet	el descapotable	kabriolet	DE
 b1:534	B1	Camp	el campamento	leir	DE
-b1:535	B1	Cartoon	la caricatura	karikatur • tegneserie	DE
-b1:536	B1	Casting	la audición	rollebesetning • audition	DE
+b1:535	B1	Cartoon	la caricatura	karikatur	DE
+b1:536	B1	Casting	la audición	audition	DE
 b1:537	B1	Cello	el violonchelo	cello	DE
 b1:538	B1	Champagner	el champán	champagne	DE
 b1:539	B1	Chaos	el caos	kaos	DE
@@ -3143,7 +3143,7 @@ b1:685	B1	sich einigen	ponerse de acuerdo	bli enige	DE
 b1:688	B1	einjährig	anual	ettårig	DE
 b1:693	B1	sich einmischen	entrometerse	blande seg inn	DE
 b1:699	B1	einrichten	amueblar	innrede • ordne	DE
-b1:703	B1	einschließen	encerrar • incluir	inkludere • låse inne	DE
+b1:703	B1	einschließen	encerrar • incluir	låse inne • inkludere	DE
 b1:707	B1	einseitig	unilateral	ensidig	DE
 b1:709	B1	einsperren	encerrar	sperre inne • fengsle	DE
 b1:710	B1	einst	antaño	en gang • før i tiden	LAB
@@ -3207,7 +3207,7 @@ b1:822	B1	Erstaunen	el asombro	forbauselse	DE
 b1:825	B1	ertrinken	ahogarse	drukne	DE
 b1:829	B1	Erwartung	la expectativa	forventning	DE
 b1:840	B1	euretwegen	por vosotros	for deres skyld	DE
-b1:841	B1	eventuell	posiblemente	eventuell • mulig	DE
+b1:841	B1	eventuell	posiblemente	muligens • eventuelt	DE
 b1:842	B1	ewig	eterno	evig	DE
 b1:848	B1	Explosion	la explosión	eksplosjon	DE
 b1:852	B1	Facharbeiter	el trabajador cualificado	fagarbeider	DE
@@ -3295,7 +3295,7 @@ b1:988	B1	Gastfamilie	la familia anfitriona	vertsfamilie	DE
 b1:989	B1	Gastfreundschaft	la hospitalidad	gjestfrihet	DE
 a2:58	A2	Anmeldung	la solicitud • la inscripción	påmelding • registrering	DE
 b1:154	B1	Ansuchen	la solicitud	anmodning • søknad	DE
-b1:157	B1	Antrag	la instancia	søknad • forslag	DE
+b1:157	B1	Antrag	la instancia	søknad • skriftlig henvendelse	DE
 b2:234	B2	Bewerbung	la candidatura • la solicitud	kandidatur • søknad	LAB
 b2:546	B2	Eingabe	la solicitud • la introducción	søknad • inntasting	DE
 a2:871	A2	ledig	soltero	ugift • enslig	DE
@@ -3349,7 +3349,7 @@ a2:1186	A2	Saison	la temporada	sesong	DE
 a2:39	A2	angespannt	tenso	anspent	DE
 a2:700	A2	Imbiss	el tentempié	matbit • snacks	DE
 b1:3639	B1	Snack	el refrigerio	mellommåltid • forfriskning	LAB
-a2:1533	A2	vorbei	de largo	forbi • på langs	LAB
+a2:1533	A2	vorbei	de largo	forbi	LAB
 b2:46	B2	abgetan	zanjado	avgjort • avklart	LAB
 a2:1654	A2	beenden	terminar	avslutte • slutte	LAB
 b2:2538	B2	fertigmachen	acabar	avslutte • gjøre ferdig	LAB
@@ -3444,7 +3444,7 @@ b1:1012	B1	geeignet	apropiado	egnet	DE
 b1:109	B1	angemessen	adecuado	passende • rimelig	DE
 b1:122	B1	anliegend	adjunto	vedlagt	LAB
 b1:408	B1	betreffen	concernir	angå • gjelde	DE
-b2:148	B2	befallen	atacar • afectar	ramme • angripe	DE
+b2:148	B2	befallen	atacar • afectar	angripe • ramme	DE
 b1:2410	B1	schärfen	afilar	skjerpe • slipe	DE
 b1:2457	B1	schleifen	lijar	slipe	DE
 b1:2687	B1	spitzen	sacar punta	spisse • kvesse	DE
@@ -3483,7 +3483,7 @@ b1:1746	B1	lehnen	arrimar	lene	DE
 b1:2818	B1	stützen	apuntalar	avstive • støtte	LAB
 b1:1185	B1	Halt	el apoyo	støtte • holdepunkt	DE
 b1:2817	B1	Stütze	el soporte	støtte	DE
-b2:1529	B2	Rückhalt	el respaldo	støtte • ryggdekning	DE
+b2:1529	B2	Rückhalt	el respaldo	støtte • rygglene	DE
 b1:3391	B1	aufschreiben	poner por escrito	skrive ned	DE
 b1:2783	B1	Strauch	el arbusto	busk	DE
 b1:183	B1	Aufrüstung	el rearme	opprustning	DE
@@ -3511,7 +3511,7 @@ b2:2097	B2	zuweisen	asignar • destinar	tildele • anvise	DE
 b1:2065	B1	Partnerschaft	la colaboración	samarbeid • partnerskap	LAB
 b1:3058	B1	Verein	la asociación	forening • klubb	DE
 b1:2451	B1	schlau	astuto	lur • slu	DE
-b2:977	B2	gewieft	curtido • hábil	slu • lur	DE
+b2:977	B2	gewieft	curtido • hábil	barket • lur	DE
 b1:2951	B1	übernehmen	asumir	overta	DE
 b2:2445	B2	antreten	asumir el cargo	tiltre	DE
 b1:25	B1	Angelegenheit	el asunto	sak • anliggende	DE
@@ -3557,7 +3557,7 @@ b1:2419	B1	Schein	el resplandor	skinn • glans	DE
 b1:2697	B1	sprießen	brotar	spire	DE
 b2:1480	B2	quellen	manar • hincharse	velle fram • svelle	DE
 b1:1499	B1	Kette	la cadena	kjede • lenke	DE
-b2:780	B2	Fessel	los grilletes	lenke • fotlenke	DE
+b2:780	B2	Fessel	los grilletes	lenker • fotlenker	DE
 b1:2912	B1	Tresor	la caja fuerte	safe • pengeskap	DE
 b2:1425	B2	Panzerschrank	el armario blindado	safe • pengeskap	DE
 b1:2521	B1	Schubfach	el cajón	skuff	DE
@@ -3619,7 +3619,7 @@ b1:1566	B1	Kolonne	la columna	kolonne • søyle • spalte	LAB
 b1:1569	B1	Komma	la coma	komma	DE
 b1:2910	B1	Treibstoff	el carburante	drivstoff	DE
 b1:502	B1	Brennstoff	el combustible	brensel • drivstoff	DE
-b1:2677	B1	Speisesaal	el comedor	spisesal	DE
+b1:2677	B1	Speisesaal	el comedor	spisesal • spisestue	DE
 b1:1571	B1	Kommentar	el comentario	kommentar	DE
 b1:976	B1	Gänsefüßchen	las comillas	anførselstegn	DE
 b1:1289	B1	höchstens	como máximo	høyst • maksimalt	DE
@@ -3735,7 +3735,7 @@ b1:1148	B1	Grillspieß	la brocheta de barbacoa	grillspyd	DE
 b1:1149	B1	Grille	el grillo	siriss	DE
 b1:1150	B1	grob	tosco • grosero	grov • uhøflig	DE
 b1:1152	B1	Größe	el tamaño	størrelse	DE
-b1:1153	B1	Grube	el hoyo	grop • gruve	DE
+b1:1153	B1	Grube	el hoyo	grop • hull	DE
 b1:1155	B1	Gründer	el fundador	grunnlegger	DE
 b1:1158	B1	gründlich	minucioso	grundig	DE
 b1:1160	B1	Grundstück	la parcela	tomt • eiendom	DE
@@ -3760,7 +3760,7 @@ b1:1183	B1	Halsband	el collar	halsbånd	DE
 b1:1184	B1	Halstuch	el pañuelo de cuello	halstørkle • skjerf	DE
 b1:1186	B1	haltbar	duradero	holdbar • slitesterk	DE
 b1:1187	B1	Halteverbot	la prohibición de parar	stoppforbud	DE
-b1:1189	B1	Hammel	el carnero	gjeldvær • kastrert vær	DE
+b1:1189	B1	Hammel	el carnero	vær • sauebukk	DE
 b1:1190	B1	Handarbeit	las labores	håndarbeid	DE
 b1:1193	B1	handeln	actuar	handle	DE
 b1:1194	B1	Handgriff	la maniobra	manøver • håndgrep	LAB
@@ -3862,7 +3862,7 @@ b1:1365	B1	inhaltsreich	sustancioso	innholdsrik	DE
 b1:1366	B1	Injektion	la inyección	injeksjon • sprøyte	DE
 b1:1367	B1	injizieren	inyectar	injisere • sprøyte inn	DE
 b1:1369	B1	inmitten	en medio de	midt i • midt blant	DE
-b1:1371	B1	innerhalb	dentro de	innenfor • innen	DE
+b1:1371	B1	innerhalb	dentro de	inne i • innenfor • om (tid)	DE
 b1:1375	B1	Insektenstich	la picadura de insecto	insektstikk • insektbitt	LAB
 b1:1379	B1	inständig	insistente	innstendig • inntrengende	DE
 b1:1380	B1	Instinkt	el instinto	instinkt	DE
@@ -4119,7 +4119,7 @@ b1:341	B1	sich benehmen	portarse	oppføre seg	DE
 b1:184	B1	Aufsatz	la redacción	stil • redaksjon	LAB
 b2:211	B2	Bestand	la composición • las existencias	sammensetning • beholdning	LAB
 b1:3086	B1	sich verloben	comprometerse	forlove seg	DE
-c1:520	C1	sich verpflichten	asumir un compromiso	forplikte seg • påta seg	DE
+c1:520	C1	sich verpflichten	asumir un compromiso	forplikte seg • påta seg en forpliktelse	DE
 b1:2834	B1	Takt	el compás	takt	DE
 b1:1133	B1	gönnen	conceder	innvilge • unne	LAB
 b2:2081	B2	zuerkennen	adjudicar	tilkjenne • tildele	DE
@@ -4137,7 +4137,7 @@ b1:395	B1	bestätigen	confirmar	bekrefte	DE
 b2:169	B2	bejahen	contestar que sí	bekrefte • si ja til	DE
 b2:172	B2	bekräftigen	ratificar	bekrefte • stadfeste	DE
 b1:3128	B1	verwechseln	confundir	forveksle • blande sammen	DE
-b2:1958	B2	verwirren	confundir • desconcertar	forvirre • floke til	DE
+b2:1958	B2	verwirren	confundir • desconcertar	forveksle • forvirre	DE
 b1:1494	B1	Kenntnis	el conocimiento	kunnskap • kjennskap	DE
 b1:325	B1	Bekanntschaft	el trato	omgang • kontakt	LAB
 b2:681	B2	Erkenntnis	la comprensión • la conclusión	innsikt • konklusjon	LAB
@@ -4235,7 +4235,7 @@ b2:1927	B2	vernichten	destruir • devastar	tilintetgjøre • ødelegge	DE
 b1:3028	B1	unverschämt	desvergonzado	frekk • skamløs	DE
 b1:943	B1	frech	insolente	frekk	DE
 b1:2978	B1	Umleitung	el desvío	omkjøring	DE
-b2:65	B2	Abstecher	el desvío • la excursión	avstikker • snartur	DE
+b2:65	B2	Abstecher	el desvío • la excursión	omkjøring • utflukt	DE
 b2:78	B2	Abzweigung	la bifurcación	avkjørsel • forgreining	DE
 b1:580	B1	Detail	el detalle	detalj	DE
 b1:721	B1	Einzelheit	el pormenor	detalj • enkelthet	DE
@@ -4245,7 +4245,7 @@ b2:1886	B2	verfügen	disponer • ordenar	bestemme • påby • disponere	LAB
 b1:1925	B1	Mundart	el dialecto	dialekt • målføre	DE
 b1:3022	B1	sich unterscheiden	diferir	skille seg fra • avvike	DE
 b2:73	B2	abweichen	diferir • desviarse	avvike	DE
-b1:355	B1	Bereitschaft	la disposición	beredvillighet • rådighet	LAB
+b1:355	B1	Bereitschaft	la disposición	beredvillighet • bestemmelse	LAB
 b1:2302	B1	Revier	la demarcación	område • distrikt	LAB
 b1:435	B1	Bezirk	el distrito	distrikt • bydel	DE
 b1:107	B1	amüsieren	divertir	more • underholde	DE
@@ -4267,7 +4267,7 @@ b1:436	B1	bezweifeln	poner en duda	tvile på	DE
 b1:1886	B1	Mittelalter	la Edad Media	middelalder	DE
 c2:104	C2	Durchschnittsalter	el promedio de edad	gjennomsnittsalder	DE
 b1:444	B1	Bildung	la educación	utdanning • dannelse	DE
-b1:838	B1	Erziehung	la crianza	oppdragelse • oppdrett	LAB
+b1:838	B1	Erziehung	la crianza	oppdragelse	LAB
 b1:3741	B1	Wirkung	el efecto	virkning	DE
 c1:2	C1	Auswirkung	la repercusión	virkning • innvirkning	DE
 b1:1221	B1	Heer	el ejército	hær	DE
@@ -4316,7 +4316,7 @@ b1:3647	B1	speziell	especial	spesiell	DE
 b1:850	B1	extra	aparte • adicionalmente	separat • i tillegg	LAB
 b1:2682	B1	Spezialist	el/la especialista	spesialist	DE
 b1:1138	B1	Gräte	la espina	fiskebein	DE
-b2:418	B2	Dorn	la espina • el aguijón	torn • pigg	DE
+b2:418	B2	Dorn	la espina • el aguijón	torn • brodd	DE
 b1:2150	B1	prächtig	espléndido	prektig • praktfull	DE
 b1:2151	B1	prachtvoll	suntuoso	praktfull • prektig	DE
 b1:214	B1	ausstrecken	estirar	strekke ut	DE
@@ -4411,14 +4411,14 @@ b1:3176	B1	Wächter	el/la vigilante	vakt • vokter	DE
 b1:3192	B1	Wärter	el/la guarda	vakt • vokter	DE
 b2:2527	B2	aufbewahren	conservar	oppbevare • bevare	LAB
 b1:1505	B1	Kinderkrippe	la guardería	barnehage • småbarnsavdeling	DE
-b1:1638	B1	Krippe	la guardería infantil	barnehage • krybbe	DE
+b1:1638	B1	Krippe	la guardería infantil	barnehage • småbarnsavdeling	DE
 b1:3172	B1	Wache	la guardia	vakt	DE
 b1:1062	B1	Genre	el género	sjanger	DE
 b1:1086	B1	Geschlecht	el sexo	kjønn • sex	LAB
 b2:873	B2	Gattung	la especie • la clase	art • slag	LAB
 b1:1583	B1	Können	la habilidad	dyktighet • ferdighet	DE
 b1:888	B1	Fertigkeit	la destreza	ferdighet	DE
-b1:2640	B1	soeben	ahora mismo	akkurat nå • straks	LAB
+b1:2640	B1	soeben	ahora mismo	akkurat nå • nettopp	LAB
 b1:1724	B1	lärmen	hacer ruido	bråke	DE
 b1:2142	B1	poltern	retumbar	dundre • drønne	LAB
 b1:231	B1	Axt	el hacha	øks	DE
@@ -4448,7 +4448,7 @@ b2:2780	B2	davonlaufen	salir huyendo	løpe sin vei	DE
 b1:2626	B1	sinken	hundirse • bajar	synke	DE
 b2:1937	B2	versinken	hundirse	synke • gå under	DE
 b1:1085	B1	geschickt	hábil	dyktig • flink	DE
-b1:1668	B1	kunstfertig	diestro	kunstferdig • dyktig	DE
+b1:1668	B1	kunstfertig	diestro	dyktig • behendig	DE
 b1:1338	B1	ignorieren	ignorar	ignorere	DE
 b2:1322	B2	missachten	desatender	forsømme • ignorere	LAB
 b1:1340	B1	illegal	ilegal	ulovlig • illegal	DE
@@ -4636,7 +4636,7 @@ b1:1990	B1	Nordpol	el polo norte	nordpol	DE
 b1:1994	B1	Notausgang	la salida de emergencia	nødutgang	DE
 b1:1995	B1	Notdienst	el servicio de emergencia	vakttjeneste • beredskapstjeneste	DE
 b1:1996	B1	Notfall	la emergencia	nødstilfelle • nødssituasjon	DE
-b1:1998	B1	nüchtern	sobrio	edru • fastende	DE
+b1:1998	B1	nüchtern	sobrio	edru	DE
 b1:1999	B1	nutzbar	utilizable	brukbar • anvendelig	DE
 b1:2002	B1	Oase	el oasis	oase	DE
 b1:2004	B1	Obdachlose	la persona sin hogar	hjemløs	DE
@@ -4646,7 +4646,7 @@ b1:2011	B1	Obstschale	el frutero	fruktskål	DE
 b1:2012	B1	Ochse	el buey	okse	DE
 b1:2013	B1	öde	desolado • aburrido	øde • kjedelig	LAB
 b1:2014	B1	ofenfrisch	recién horneado	nybakt • ovnsfersk	DE
-b1:2015	B1	offenbar	evidente	åpenbar • tilsynelatende	DE
+b1:2015	B1	offenbar	evidente	åpenbar • innlysende	DE
 b1:2020	B1	Ohnmacht	el desmayo	bevisstløshet • besvimelse	DE
 b1:2021	B1	Ohrfeige	la bofetada	ørefik • lusing	DE
 b1:2022	B1	Ökologie	la ecología	økologi	DE
@@ -4688,7 +4688,7 @@ b1:2069	B1	Pastor	el pastor protestante	prest • pastor	DE
 b1:2070	B1	Pate	el padrino	gudfar • fadder	DE
 b1:2071	B1	Patin	la madrina	gudmor • fadder	DE
 b1:2072	B1	peinlich	embarazoso	pinlig • flau	DE
-b1:2073	B1	Pellkartoffel	la patata cocida con piel	potet kokt med skallet	DE
+b1:2073	B1	Pellkartoffel	la patata cocida con piel	potet kokt med skallet på	DE
 b1:2075	B1	Pendel	el péndulo	pendel	DE
 b1:2076	B1	Pendelbus	el autobús lanzadera	pendelbuss • shuttlebuss	DE
 b1:2077	B1	Pendelzug	el tren de cercanías	pendeltog • lokaltog	DE
@@ -4929,7 +4929,7 @@ b1:2443	B1	Schlafmittel	el somnífero	sovemiddel	DE
 b1:2444	B1	schläfrig	somnoliento	søvnig	DE
 b1:2445	B1	Schlafwagen	el coche cama	sovevogn	DE
 b1:2447	B1	Schlager	el éxito musical	slager • hit	DE
-b1:2448	B1	Schläger	el palo	racket • kølle	DE
+b1:2448	B1	Schläger	el palo	stokk • kjepp	DE
 b1:2449	B1	Schlamm	el barro	gjørme • slam	DE
 b1:2452	B1	Schlauch	la manguera	slange	DE
 b1:2453	B1	Schlauchboot	la lancha neumática	gummibåt	DE
@@ -5061,7 +5061,7 @@ b1:919	B1	fluchen	decir palabrotas	banne	DE
 b2:2257	B2	verfluchen	maldecir	forbanne	DE
 b1:1016	B1	gefleckt	moteado	flekkete	DE
 b2:798	B2	fleckig	manchado • moteado	flekket • prikkete	LAB
-b1:1663	B1	Kundgebung	la concentración	møte • demonstrasjon	LAB
+b1:1663	B1	Kundgebung	la concentración	demonstrasjon • konsentrasjon	LAB
 b1:574	B1	Demonstration	la manifestación	demonstrasjon	DE
 b1:1191	B1	Handbuch	el manual	håndbok	DE
 b2:1238	B2	Leitfaden	la guía	veiledning • håndbok	DE
@@ -5124,7 +5124,7 @@ b1:308	B1	behindern	obstaculizar	hindre • hemme	DE
 b2:1090	B2	hemmen	frenar • retrasar	hemme • bremse	DE
 b1:330	B1	belegt	ocupado	opptatt	DE
 b1:376	B1	beschäftigt	atareado	opptatt • sysselsatt	DE
-b1:329	B1	belegen	ocupar	oppta • belegge • dokumentere	DE
+b1:329	B1	belegen	ocupar	oppta • belegge	DE
 b1:386	B1	besetzen	tomar	innta • besette	LAB
 b1:1658	B1	sich kümmern	cuidar de	ta seg av • bry seg om	DE
 b2:149	B2	sich befassen	dedicarse a	befatte seg med • beskjeftige seg med	DE
@@ -5144,8 +5144,8 @@ b2:1863	B2	Ursprung	el origen	opprinnelse • opphav • utspring	DE
 b2:64	B2	Abstammung	la ascendencia	avstamning • opprinnelse	DE
 b1:1976	B1	Nessel	la ortiga	nesle	DE
 b1:622	B1	Dunkelheit	la oscuridad	mørke	DE
-b2:789	B2	Finsternis	las tinieblas	mørke • formørkelse	DE
-b1:1707	B1	Hörer	el/la oyente	lytter • telefonrør	DE
+b2:789	B2	Finsternis	las tinieblas	mørke • mulm	DE
+b1:1707	B1	Hörer	el/la oyente	lytter • tilhører	DE
 b2:836	B2	friedfertig	pacífico	fredelig • fredsommelig	DE
 b1:2225	B1	Ratenzahlung	el pago a plazos	avbetaling	DE
 b1:2873	B1	Teilzahlung	el pago fraccionado	avbetaling • delbetaling	DE
@@ -5169,7 +5169,7 @@ b1:2104	B1	Pfote	la pata	pote	DE
 b1:2852	B1	Tatze	la zarpa	pote • labb	DE
 b1:1232	B1	Heimat	la tierra natal	hjemland • hjemstavn	DE
 b1:3034	B1	Vaterland	la patria	fedreland	DE
-b1:2788	B1	Streife	la patrulla policial	patrulje	DE
+b1:2788	B1	Streife	la patrulla policial	politipatrulje	DE
 b2:2816	B2	Patrouille	la patrulla	patrulje	DE
 b1:52	B1	Abhang	la pendiente	skråning • li	DE
 b2:289	B2	Böschung	el talud • el terraplén	skråning • skrent • voll	DE
@@ -5197,7 +5197,7 @@ b1:1964	B1	nebenbei	dicho sea de paso	forresten • i forbifarten	DE
 b1:2964	B1	übrigens	por cierto	forresten	DE
 b1:2146	B1	Position	la posición	posisjon	DE
 b1:2400	B1	Schacht	el pozo minero	sjakt	DE
-b1:514	B1	Brunnen	el pozo	brønn • fontene	DE
+b1:514	B1	Brunnen	el pozo	brønn	DE
 b1:3161	B1	Vorsicht	la precaución	forsiktighet	DE
 b2:1799	B2	Umsicht	la prudencia	omsikt • omtanke	DE
 b1:2155	B1	präzise	preciso	presis	DE
@@ -5270,7 +5270,7 @@ b1:1687	B1	Kürzung	el recorte	reduksjon • kutt	DE
 b1:37	B1	Abbau	la reducción	reduksjon • nedbygging	DE
 b2:1320	B2	Minderung	la disminución	minsking • reduksjon	DE
 b1:3080	B1	verkleinern	reducir el tamaño	forminske • redusere	DE
-b1:38	B1	abbauen	recortar	redusere • demontere	DE
+b1:38	B1	abbauen	recortar	redusere • kutte ned	DE
 b2:1923	B2	vermindern	disminuir	minske • redusere	DE
 b1:64	B1	ablösen	relevar	avløse • erstatte	DE
 b1:821	B1	ersetzen	sustituir	erstatte	DE
@@ -5289,7 +5289,7 @@ b1:1761	B1	Leistung	el logro	prestasjon • ytelse	DE
 b2:1389	B2	Nutzeffekt	el rendimiento	virkningsgrad	DE
 c2:173	C2	Leistungsfähigkeit	la capacidad de trabajo • el rendimiento	arbeidsevne • yteevne	LAB
 b1:3117	B1	verteilen	repartir	fordele • dele ut	DE
-b2:112	B2	austragen	repartir • disputar	dele ut • bære fram • utkjempe	DE
+b2:112	B2	austragen	repartir • disputar	dele ut • levere • utkjempe	DE
 b1:2831	B1	tadeln	reprender	kritisere • klandre	DE
 b1:3309	B1	Aufführung	la función	forestilling • funksjon	LAB
 b2:353	B2	Darstellung	la representación • la exposición	framstilling • skildring • avbildning	DE
@@ -5474,7 +5474,7 @@ b1:2685	B1	spitz	puntiagudo	spiss	DE
 b1:2688	B1	Splitter	la esquirla	splint • flis	DE
 b1:2689	B1	sponsern	patrocinar	sponse	DE
 b1:2690	B1	spontan	espontáneo	spontan	DE
-b1:2691	B1	Sportfunk	los programas deportivos	sportssending • sportsradio	DE
+b1:2691	B1	Sportfunk	los programas deportivos	sportssendinger • sportsprogrammer	DE
 b1:2692	B1	Sprachführer	la guía de conversación	parlør	DE
 b1:2693	B1	Sprecher	el/la hablante	taler • talsperson	DE
 b1:2694	B1	Sprechstunde	el horario de consulta	kontortid • konsultasjonstid	DE
@@ -5603,7 +5603,7 @@ b1:2913	B1	treten	pisar • dar una patada	tråkke på • sparke	LAB
 b1:2914	B1	treu	fiel	trofast • tro	DE
 b1:2915	B1	Treue	la lealtad	troskap • lojalitet	DE
 b1:2916	B1	Tribüne	la tribuna	tribune	DE
-b1:2919	B1	Trittbrett	el estribo	stigbrett • trinnbrett	DE
+b1:2919	B1	Trittbrett	el estribo	stigbøyle • stigbrett	DE
 b1:2921	B1	Trödelmarkt	el mercadillo de segunda mano	loppemarked	DE
 b1:2922	B1	trommeln	tocar el tambor	tromme	DE
 b1:2923	B1	Tropen	los trópicos	tropene	DE
@@ -5670,7 +5670,7 @@ b1:3031	B1	unwohl	indispuesto	uvel • utilpass	DE
 b1:3032	B1	uralt	antiquísimo	eldgammel	DE
 b1:3033	B1	Ursache	la causa	årsak	DE
 b1:3041	B1	verärgern	enfadar	irritere • gjøre sint	DE
-b1:3042	B1	Verband	el vendaje • la asociación	bandasje • forbinding	DE
+b1:3042	B1	Verband	el vendaje • la asociación	bandasje • forening	DE
 b1:3046	B1	Verbot	la prohibición	forbud	DE
 b1:3049	B1	Verbrechen	el delito	forbrytelse	DE
 b1:3050	B1	verbreiten	difundir	spre • utbre	DE
@@ -5731,7 +5731,7 @@ b1:3175	B1	Wachstum	el crecimiento	vekst	DE
 b1:3178	B1	Waffe	el arma	våpen	DE
 b1:3180	B1	Waggon	el vagón	vogn	DE
 b1:3181	B1	Wähler	el/la votante	velger	DE
-b1:3183	B1	Waise	el huérfano	foreldreløs	DE
+b1:3183	B1	Waise	el huérfano	foreldreløst barn	DE
 b1:3184	B1	Walzer	el vals	vals	DE
 b1:3186	B1	Wappen	el escudo de armas	våpenskjold	DE
 b1:3190	B1	Wärmflasche	la bolsa de agua caliente	varmeflaske	DE
@@ -5784,7 +5784,7 @@ b1:3270	B1	zitieren	citar	sitere	DE
 b1:3274	B1	Zoll	la aduana	toll	DE
 b1:3275	B1	Zollamt	la oficina de aduanas	tollkontor	DE
 b1:3279	B1	Zubehör	los accesorios	tilbehør	DE
-b1:3280	B1	zucken	contraerse	rykke • skvette	DE
+b1:3280	B1	zucken	contraerse	rykke til • trekke seg sammen	DE
 b1:3281	B1	Zufall	la casualidad	tilfeldighet • slump	DE
 b1:3282	B1	zufällig	fortuito	tilfeldig	DE
 b1:3289	B1	zurückbleiben	quedarse atrás	bli igjen • sakke akterut	DE
@@ -5812,7 +5812,7 @@ b1:2282	B1	Rekord	el récord	rekord	DE
 c1:479	C1	Spitzenleistung	el máximo rendimiento • la potencia máxima	toppresultat • toppytelse	DE
 b1:3220	B1	weise	sabio	vis • klok	DE
 b1:3361	B1	abheben	retirar dinero	ta ut	DE
-b2:1100	B2	herausstellen	sacar	sette ut • framheve	DE
+b2:1100	B2	herausstellen	sacar	sette ut	DE
 b2:2231	B2	rausholen	extraer	ta ut • utvinne	LAB
 b1:2034	B1	opfern	sacrificar	ofre	DE
 b1:2368	B1	rütteln	agitar	riste • røre om	LAB
@@ -5830,7 +5830,7 @@ b1:2369	B1	Saat	la simiente • la siembra	såkorn • såing	LAB
 b1:2378	B1	Samen	la semilla	frø	DE
 b1:3637	B1	sinnvoll	con sentido	meningsfull	DE
 b1:744	B1	empfindlich	sensible	følsom • ømfintlig	DE
-b2:1637	B2	sensibel	sensible • delicado	sensibel • følsom	DE
+b2:1637	B2	sensibel	sensible • delicado	følsom • finfølende	DE
 b1:2911	B1	trennen	separar	skille • atskille	DE
 b2:1567	B2	scheiden	separar • divorciarse	skille • skille seg	DE
 b1:263	B1	bedeutend	significativo	betydelig • betydningsfull	DE
@@ -5845,7 +5845,7 @@ b2:231	B2	bewältigen	afrontar	møte • ta tak i	LAB
 b2:241	B2	bezwingen	vencer • dominar	overvinne • beseire • betvinge	DE
 b1:2005	B1	Oberfläche	la superficie	overflate	DE
 b1:904	B1	Fläche	la superficie • el área	flate • areal	DE
-b1:125	B1	Annahme	la suposición	antakelse • mottak	DE
+b1:125	B1	Annahme	la suposición	antakelse • formodning	DE
 b2:1907	B2	Vermutung	la conjetura • la hipótesis	antakelse • formodning • hypotese	DE
 b1:3363	B1	Abo	la suscripción	abonnement	DE
 b1:3364	B1	Abonnement	el abono	abonnement • sesongkort • gjødsel	LAB
@@ -5892,7 +5892,7 @@ c1:514	C1	Verkehrswesen	el sistema de transporte	samferdsel • transportvesen	D
 b1:1546	B1	knattern	tabletear	knatre • smatre	DE
 b2:2735	B2	klappern	traquetear	klapre	DE
 b1:3084	B1	verlegen	trasladar • aplazar	flytte • utsette	DE
-b2:1765	B2	überführen	trasladar • probar la culpabilidad	føre over • overføre • frakte over	DE
+b2:1765	B2	überführen	trasladar • probar la culpabilidad	overføre • bevise skylden	DE
 b2:2313	B2	umlegen	recolocar	flytte • omplassere	LAB
 b1:2127	B1	Plunder	los cachivaches	skrot • rot	DE
 b2:2372	B2	Kram	los trastos	skrot	DE
@@ -5973,7 +5973,7 @@ b2:2580	B2	rumlaufen	andar por ahí	gå rundt	DE
 b2:2702	B2	herumlaufen	deambular	gå rundt	DE
 b2:890	B2	Gegengift	el antídoto	motgift	DE
 b2:1050	B2	gutheißen	aprobar	godkjenne • billige	DE
-b2:248	B2	billigen	consentir	tillate • godkjenne • skjemme bort	LAB
+b2:248	B2	billigen	consentir	samtykke • tillate	LAB
 b2:2811	B2	Archiv	el archivo	arkiv	DE
 b2:356	B2	Datei	el archivo informático	fil	DE
 b2:1138	B2	Hochmut	la soberbia	hovmod • arroganse	DE
@@ -6070,7 +6070,7 @@ b2:2190	B2	worauf	en qué	hva ... på	DE
 b2:2217	B2	woran	a qué	hva ... på	DE
 b2:2423	B2	ausbrechen	evadirse	rømme	DE
 b2:645	B2	entweichen	fugarse • salirse	unnslippe • sive ut • lekke ut	DE
-b2:178	B2	belauschen	escuchar a escondidas	lytte på • avlytte	DE
+b2:178	B2	belauschen	escuchar a escondidas	tyvlytte • avlytte	DE
 b2:49	B2	abhören	interceptar	avlytte • snappe opp	LAB
 b2:1258	B2	Losung	el lema • la contraseña	slagord • parole • passord	DE
 b2:1584	B2	Schlagwort	el eslogan • la palabra clave	slagord • stikkord	DE
@@ -6089,7 +6089,7 @@ b2:688	B2	erlöschen	apagarse • caducar	slukne • opphøre • utløpe	DE
 b2:1459	B2	Posse	la farsa • la bufonada	farse • lystspill • spillopp	DE
 b2:1460	B2	Possen	la travesura	spillopp • tull • narrestrek	DE
 b2:1112	B2	heucheln	fingir	hykle • late som	DE
-b2:1945	B2	sich verstellen	hacerse pasar por	forstille seg • late som	DE
+b2:1945	B2	sich verstellen	hacerse pasar por	utgi seg for • gi seg ut for	DE
 b2:2632	B2	vorgeben	aparentar	late som	DE
 b2:1326	B2	missglücken	malograrse	mislykkes	DE
 b2:1570	B2	scheitern	fracasar	mislykkes • strande	DE
@@ -6141,7 +6141,7 @@ b2:1243	B2	leugnen	negar	nekte • benekte	DE
 b2:1926	B2	verneinen	responder que no	svare nei • benekte	LAB
 b2:1953	B2	verweigern	negarse a	nekte • avslå	DE
 b2:217	B2	bestreiten	rebatir • costear	bestride • betale • dekke	DE
-b2:1436	B2	Pegel	el nivel del agua	vannstand • vannstandsmåler	DE
+b2:1436	B2	Pegel	el nivel del agua	vannstand	DE
 b2:2032	B2	Wasserspiegel	el nivel del agua • la superficie del agua	vannstand • vannflate	DE
 b2:2066	B2	Widerrede	la objeción	innvending • motsigelse	DE
 b2:581	B2	Einspruch	la protesta • la objeción	innsigelse • protest	DE
@@ -6198,7 +6198,7 @@ b2:630	B2	enthüllen	desvelar	avsløre • avdekke	DE
 b2:129	B2	Bankraub	el atraco a un banco	bankran	DE
 b2:1176	B2	kidnappen	secuestrar • tomar como rehén	kidnappe	DE
 b2:626	B2	entführen	raptar	bortføre • kidnappe	DE
-b2:1381	B2	Niederschlag	el sedimento • la precipitación	nedbør • bunnfall	DE
+b2:1381	B2	Niederschlag	el sedimento • la precipitación	bunnfall • nedbør	DE
 b2:280	B2	Bodensatz	los posos	bunnfall • sediment • berme	DE
 b1:3312	B1	Beruf	la profesión	yrke	DE
 b1:3315	B1	Fahrprüfung	el examen de conducir	førerprøve • oppkjøring	DE
@@ -6281,7 +6281,7 @@ b1:3480	B1	Fortbildung	la formación continua	etterutdanning	DE
 b1:3481	B1	Fortsetzung	la continuación	fortsettelse	DE
 b1:3482	B1	Forum	el foro	forum	DE
 b1:3484	B1	Fußgängerzone	la zona peatonal	gågate	DE
-b1:3485	B1	fällig	pagadero	forfalt	DE
+b1:3485	B1	fällig	pagadero	forfalt til betaling	DE
 b1:3494	B1	Girokonto	la cuenta corriente	brukskonto	DE
 b1:3495	B1	Gitarre	la guitarra	gitar	DE
 b1:3497	B1	Golf	el golf	golf	DE
@@ -6337,7 +6337,7 @@ b1:3576	B1	Mountainbike	la bicicleta de montaña	terrengsykkel	DE
 b1:3577	B1	Müllabfuhr	la recogida de basura	søppeltømming • renovasjon	LAB
 b1:3578	B1	Mülltonne	el contenedor de basura	søppeldunk	DE
 b1:3579	B1	Müsli	el muesli	mysli	LAB
-b1:3580	B1	Nachhilfe	las clases particulares	leksehjelp	DE
+b1:3580	B1	Nachhilfe	las clases particulares	privattimer	DE
 b1:3581	B1	national	nacional	nasjonal	DE
 b1:3582	B1	Nationalfeiertag	la fiesta nacional	nasjonaldag	DE
 b1:3585	B1	nirgendwo	en ninguna parte	ingensteds	DE
@@ -6375,7 +6375,7 @@ b1:3636	B1	siezen	tratar de usted	si De til	DE
 b1:3638	B1	Smartphone	el teléfono inteligente	smarttelefon	DE
 b1:3640	B1	sodass	de modo que	slik at	DE
 b1:3641	B1	Software	el software	programvare	DE
-b1:3644	B1	soviel	cuanto	så vidt	DE
+b1:3644	B1	soviel	cuanto	så mye	DE
 b1:3645	B1	Sozialarbeiter	el trabajador social	sosialarbeider	DE
 b1:3649	B1	spätestens	a más tardar	senest	DE
 b1:3651	B1	Statistik	la estadística	statistikk	DE
@@ -6469,7 +6469,7 @@ b2:5	B2	widersprechen	objetar	motsi • protestere	DE
 b2:6	B2	Entwicklung	la evolución	utvikling	DE
 b2:7	B2	Akrobat	el/la acróbata	akrobat	DE
 b2:8	B2	Akrobatik	la acrobacia	akrobatikk	DE
-b2:9	B2	Akt	el acto • el documento	akt • handling	DE
+b2:9	B2	Akt	el acto • el documento	akt • dokument	DE
 b2:11	B2	Alibi	la coartada	alibi	DE
 b2:12	B2	Alkoholismus	el alcoholismo	alkoholisme	DE
 b2:13	B2	anbelangen	atañer a	angå • gjelde	DE
@@ -6487,7 +6487,7 @@ b2:29	B2	angeboren	congénito	medfødt	DE
 b2:30	B2	angelegt	creado • invertido	anlagt • investert	DE
 b2:32	B2	angehoben	elevado	hevet • forhøyet	DE
 b2:33	B2	angegriffen	debilitado • atacado	svekket • angrepet	LAB
-b2:34	B2	abberufen	destituir • retirar	tilbakekalle • avsette	DE
+b2:34	B2	abberufen	destituir • retirar	avsette • tilbakekalle	DE
 b2:36	B2	abbringen	disuadir • desviar	snakke fra • avlede	DE
 b2:37	B2	Abendblatt	el periódico vespertino	kveldsavis	DE
 b2:38	B2	Abendgebet	la oración de la tarde	kveldsbønn • aftenbønn	DE
@@ -6521,7 +6521,7 @@ b2:87	B2	Anorak	el anorak	anorakk	DE
 b2:88	B2	Anwärter	el/la aspirante	aspirant • kandidat	DE
 b2:89	B2	Areal	el área	areal • område	DE
 b2:90	B2	Arie	el aria	arie	DE
-b2:92	B2	Aster	el áster	aster	DE
+b2:92	B2	Aster	el áster	asters	DE
 b2:93	B2	Atombombe	la bomba atómica	atombombe	DE
 b2:94	B2	Atomenergie	la energía atómica	atomenergi	DE
 b2:96	B2	Ausbeutung	la explotación	utbytting • utnytting	DE
@@ -6530,7 +6530,7 @@ b2:98	B2	sich aufdrängen	importunar	trenge seg på	DE
 b2:100	B2	Aufschluss	la explicación • la información	forklaring • opplysning	DE
 b2:101	B2	Augenleiden	la enfermedad ocular	øyesykdom	DE
 b2:102	B2	Augenmaß	el sentido de la proporción	proporsjonssans • øyemål	LAB
-b2:103	B2	Äußerlichkeit	la afectación	ytre • overfladiskhet	DE
+b2:103	B2	Äußerlichkeit	la afectación	tilgjorthet • affektasjon	DE
 b2:104	B2	Äußerung	el enunciado • la expresión	ytring • uttalelse	DE
 b2:106	B2	aussichtslos	sin perspectivas	håpløs • uten utsikter	DE
 b2:107	B2	ausspannen	desenganchar • relajarse	spenne fra • slappe av	LAB
@@ -6562,7 +6562,7 @@ b2:158	B2	beharren	mantenerse firme	holde fast ved • insistere	DE
 b2:161	B2	Beihilfe	la ayuda estatal • el complemento	tilskudd • støtte	DE
 b2:162	B2	beiläufig	casual	tilfeldig • i forbifarten	LAB
 b2:163	B2	beispiellos	sin precedentes	enestående • uten sidestykke • uten presedens	DE
-b2:168	B2	beizen	decapar • teñir	beise • etse	DE
+b2:168	B2	beizen	decapar • teñir	etse • beise	DE
 b2:170	B2	bejahrt	de edad avanzada	tilårskommen • gammel	DE
 b2:173	B2	Fußbodenbelag	el revestimiento de suelo	gulvbelegg	DE
 b2:174	B2	Straßenbelag	el pavimento	veidekke	DE
@@ -6594,8 +6594,8 @@ b2:220	B2	Betäubung	el aturdimiento • la anestesia	bedøvelse • narkose	DE
 b2:221	B2	beteuern	aseverar	forsikre • bedyre	DE
 b2:224	B2	Betriebsrat	el comité de empresa	bedriftsråd • samarbeidsutvalg	DE
 b2:225	B2	Betrug	el fraude • el engaño	bedrageri • svindel • juks	DE
-b2:226	B2	beurlauben	conceder un permiso • suspender de empleo	gi permisjon • frita fra arbeid	DE
-b2:227	B2	Beute	el botín • el trofeo	bytte • rov	DE
+b2:226	B2	beurlauben	conceder un permiso • suspender de empleo	gi permisjon • suspendere	DE
+b2:227	B2	Beute	el botín • el trofeo	bytte • trofé	DE
 b2:229	B2	sich bewähren	demostrar su valía	bevise sitt verd • stå sin prøve	DE
 b2:230	B2	bewährt	probado • fiable	velprøvd • pålitelig	DE
 b2:232	B2	bewandert	versado	bevandret • kyndig	DE
@@ -6627,7 +6627,7 @@ b2:269	B2	Blockade	el bloqueo	blokade	DE
 b2:270	B2	Blockhaus	la casa de troncos	tømmerhus • laftehus	DE
 b2:272	B2	Blumenkranz	la corona de flores	blomsterkrans	DE
 b2:273	B2	Blumenzucht	la floricultura	blomsterdyrking	DE
-b2:274	B2	Blutkonserve	la bolsa de sangre	blodkonserve	DE
+b2:274	B2	Blutkonserve	la bolsa de sangre	blodpose • blodkonserve	DE
 b2:275	B2	Blutalkohol	la alcoholemia	promille	DE
 b2:276	B2	blutarm	anémico	anemisk • blodfattig	DE
 b2:277	B2	Blutarmut	la anemia	anemi • blodmangel	DE
@@ -6766,7 +6766,7 @@ b2:396	B2	dickköpfig	empecinado	sta • stri	DE
 b2:397	B2	diejenige	aquella	den som	DE
 b2:398	B2	Diele	la tabla del suelo • el recibidor	gulvbord • entré	LAB
 b2:399	B2	diensthabend	de servicio	vakthavende	DE
-b2:401	B2	diesseits	de este lado de	på denne siden	DE
+b2:401	B2	diesseits	de este lado de	på denne siden av	DE
 b2:404	B2	Dirigent	el director de orquesta	dirigent	DE
 b2:405	B2	Diskette	el disquete	diskett	DE
 b2:406	B2	diskret	discreto	diskret	DE
@@ -6802,7 +6802,7 @@ b2:444	B2	Drogensucht	la adicción a las drogas	narkotikaavhengighet • narkoma
 b2:445	B2	Drohung	la amenaza	trussel	DE
 b2:446	B2	Drops	el caramelo ácido	drops	DE
 b2:447	B2	Drossel	el zorzal	trost	DE
-b2:448	B2	drosseln	estrangular • sofocar	strupe • begrense	DE
+b2:448	B2	drosseln	estrangular • sofocar	strupe • kvele	DE
 b2:449	B2	Nadeldrucker	la impresora matricial	nålskriver • matriseskriver	DE
 b2:450	B2	Druckerei	la imprenta	trykkeri	DE
 b2:451	B2	Druckfehler	la errata	trykkfeil	DE
@@ -6819,7 +6819,7 @@ b2:471	B2	durchbringen	sacar adelante • despilfarrar	få gjennom • sløse bo
 b2:472	B2	Durchbruch	el avance decisivo • la brecha	gjennombrudd • brudd	DE
 b2:476	B2	Durchführung	la ejecución	gjennomføring • utførelse	DE
 b2:477	B2	durchgreifend	radical	gjennomgripende • radikal	DE
-b2:478	B2	durchlaufen	atravesar • recorrer	løpe gjennom • renne gjennom	DE
+b2:478	B2	durchlaufen	atravesar • recorrer	gå gjennom • vandre gjennom	DE
 b2:480	B2	Durchmesser	el diámetro	diameter	DE
 b2:483	B2	durchschauen	calar	gjennomskue • se gjennom	DE
 b2:484	B2	durchschlagen	colar • perforar	sile • slå hull i	LAB
@@ -6930,7 +6930,7 @@ b2:656	B2	sich entzünden	prenderse • inflamarse	ta fyr • bli betent	DE
 b2:657	B2	Entzündung	la ignición • la inflamación	antennelse • betennelse	DE
 b2:659	B2	Epoche	la época	epoke • tidsalder	DE
 b2:661	B2	sich erbarmen	apiadarse	forbarme seg	DE
-b2:662	B2	Erbauer	el constructor	byggherre • byggmester	DE
+b2:662	B2	Erbauer	el constructor	byggmester • entreprenør	DE
 b2:663	B2	Erbanspruch	el derecho hereditario	arvekrav • arverett	DE
 b2:665	B2	Erdgas	el gas natural	naturgass	DE
 b2:666	B2	erdrücken	aplastar • oprimir	knuse • overvelde	DE
@@ -7021,7 +7021,7 @@ b2:796	B2	flauschig	mullido	dunaktig • myk	DE
 b2:797	B2	flechten	trenzar	flette	DE
 b2:800	B2	flimmern	titilar	flimre • blinke	DE
 b2:801	B2	Flinte	la escopeta	hagle • jaktgevær	DE
-b2:802	B2	Flosse	la aleta	finne • luffe	DE
+b2:802	B2	Flosse	la aleta	svømmefot	DE
 b2:803	B2	Flotte	la flota	flåte	DE
 b2:804	B2	flüchtig	fugaz • superficial	flyktig • overfladisk	LAB
 b2:806	B2	Flugverkehr	el tráfico aéreo	flytrafikk	DE
@@ -7162,7 +7162,7 @@ b2:1015	B2	Gönner	el benefactor • el mecenas	velgjører • beskytter • mes
 b2:1016	B2	Gottheit	la deidad	guddom	DE
 b2:1017	B2	Götze	el ídolo	avgud	DE
 b2:1019	B2	Grabung	la excavación	utgravning	DE
-b2:1022	B2	sich grauen	tener miedo de	grue seg • gyse	DE
+b2:1022	B2	sich grauen	tener miedo de	grue seg for • være redd for	DE
 b2:1025	B2	Greis	el anciano	gammel mann • olding	DE
 b2:1027	B2	Grenzbeamte	el/la agente de fronteras	grensebetjent	DE
 b2:1029	B2	Grenzkonflikt	el conflicto fronterizo	grensekonflikt	DE
@@ -7174,7 +7174,7 @@ b2:1036	B2	großmütig	generoso	storsinnet • raus	DE
 b2:1037	B2	Gründonnerstag	el Jueves Santo	skjærtorsdag	DE
 b2:1038	B2	Grundrecht	el derecho fundamental	grunnleggende rettighet	DE
 b2:1040	B2	Grußwort	las palabras de bienvenida	hilsningstale • velkomsttale	DE
-b2:1041	B2	Gummizug	la goma elástica	strikk • strikkbånd	DE
+b2:1041	B2	Gummizug	la goma elástica	strikk • gummistrikk	DE
 b2:1043	B2	Günstling	el protegido • el favorito	yndling • protesjé	DE
 b2:1044	B2	gurgeln	hacer gárgaras	gurgle	DE
 b2:1045	B2	Guss	la fundición • el aguacero	støping • regnskyll	DE
@@ -7216,7 +7216,7 @@ b2:1088	B2	Heizöl	el gasóleo de calefacción • el fuelóleo	fyringsolje	DE
 b2:1089	B2	Heldentat	la hazaña	heltedåd • bragd	DE
 b2:1091	B2	Hemmung	la inhibición • el obstáculo	hemning • hindring	DE
 b2:1092	B2	henken	ahorcar	henge	DE
-b2:1094	B2	herangehen	acercarse • abordar	gå i gang med • nærme seg	DE
+b2:1094	B2	herangehen	acercarse • abordar	nærme seg • gå i gang med	DE
 b2:1097	B2	sich herausbilden	formarse	utvikle seg • danne seg	DE
 b2:1098	B2	herausfordern	desafiar	utfordre	DE
 b2:1099	B2	sich heraushalten	mantenerse al margen	holde seg utenfor	DE
@@ -7289,7 +7289,7 @@ b2:1194	B2	Konsumgüter	los bienes de consumo	forbruksvarer	DE
 b2:1198	B2	korrumpieren	sobornar	korrumpere • bestikke	DE
 b2:1199	B2	korrupt	sobornable	korrupt • bestikkelig	DE
 b2:1200	B2	Kosmonaut	el/la cosmonauta	kosmonaut	DE
-b2:1201	B2	Krebs	el cáncer • el cangrejo	kreps • kreft	DE
+b2:1201	B2	Krebs	el cáncer • el cangrejo	kreft • kreps	DE
 b2:1202	B2	Kriegszustand	el estado de guerra	krigstilstand	DE
 b2:1203	B2	Lähmung	la parálisis	lammelse	DE
 b2:1204	B2	Laie	el lego	lekmann • amatør	DE
@@ -7305,7 +7305,7 @@ b2:1213	B2	langfristig	a largo plazo • duradero	langsiktig	DE
 b2:1214	B2	länglich	alargado	avlang	DE
 b2:1217	B2	lauern	acechar	ligge på lur	DE
 b2:1218	B2	Staffellauf	la carrera de relevos	stafett	DE
-b2:1219	B2	Laufmasche	la carrera en la media	løpemaske	DE
+b2:1219	B2	Laufmasche	la carrera en la media	raknet maske	DE
 b2:1220	B2	Laufsteg	la pasarela	catwalk	DE
 b2:1221	B2	Laufwerk	la unidad de disco	diskstasjon	LAB
 b2:1222	B2	lauschen	escuchar con atención • escuchar a escondidas	lytte • lytte i smug	DE
@@ -7371,7 +7371,7 @@ b2:1305	B2	Meldefrist	el plazo de inscripción	påmeldingsfrist • meldefrist	D
 b2:1306	B2	menschenscheu	huraño • tímido	menneskesky • sjenert	DE
 b2:1308	B2	meutern	amotinarse	gjøre mytteri • gjøre opprør	DE
 b2:1309	B2	Mieder	el corsé • el corpiño	korsett • snøreliv	DE
-b2:1310	B2	Miederwaren	los corsés • los sujetadores	korsettvarer • undertøy	DE
+b2:1310	B2	Miederwaren	los corsés • los sujetadores	korsetter • bh-er	DE
 b2:1311	B2	Mikrofilm	el microfilme	mikrofilm	DE
 b2:1312	B2	Milbe	el ácaro	midd	DE
 b2:1313	B2	Hausstaubmilbe	el ácaro del polvo	husstøvmidd	DE
@@ -7484,7 +7484,7 @@ b2:1453	B2	Pilotstudie	el estudio piloto	pilotstudie • forstudie	DE
 b2:1454	B2	Plädoyer	el alegato final	prosedyre • forsvarstale	DE
 b2:1455	B2	Plateau	la meseta	platå	DE
 b2:1456	B2	Poltergeist	el poltergeist	poltergeist	DE
-b2:1457	B2	Porno	la obra pornográfica	porno	DE
+b2:1457	B2	Porno	la obra pornográfica	pornografisk verk	DE
 b2:1458	B2	porös	poroso	porøs	DE
 b2:1461	B2	postlagernd	en lista de correos	poste restante	DE
 b2:1462	B2	prägen	acuñar • moldear	prege • mynte • stanse	DE
@@ -7515,7 +7515,7 @@ b2:1493	B2	Raumflug	el vuelo espacial	romferd	DE
 b2:1495	B2	Realismus	el realismo	realisme	DE
 b2:1496	B2	rechtlos	sin derechos	rettsløs	DE
 b2:1498	B2	Rechtsberater	el asesor jurídico	juridisk rådgiver	DE
-b2:1499	B2	rechtsfähig	con capacidad jurídica	rettsdyktig	DE
+b2:1499	B2	rechtsfähig	con capacidad jurídica	med rettsevne	DE
 b2:1500	B2	Rechtsstaat	el Estado de derecho	rettsstat	DE
 b2:1502	B2	Redefreiheit	la libertad de expresión	ytringsfrihet	DE
 b2:1508	B2	Regelverstoß	la infracción de las normas	regelbrudd	DE
@@ -7666,7 +7666,7 @@ b2:1708	B2	strippen	hacer un estriptis	strippe	DE
 b2:1709	B2	Stripper	el estríper	stripper	DE
 b2:1710	B2	Stripperin	la bailarina de estriptis	stripper • stripteasedanser	DE
 b2:1711	B2	Striptease	el estriptis	striptease	DE
-b2:1712	B2	Strolch	el vagabundo	landstryker • slyngel	DE
+b2:1712	B2	Strolch	el vagabundo	landstryker • vagabond	DE
 b2:1713	B2	Stücklohn	el salario a destajo	akkordlønn	DE
 b2:1714	B2	Studiengebühr	la tasa de matrícula	studieavgift • skolepenger	DE
 b2:1717	B2	Suchaktion	el operativo de búsqueda	leteaksjon	DE
@@ -7723,7 +7723,7 @@ b2:1800	B2	umsiedeln	reasentar por la fuerza	tvangsflytte • omplassere	DE
 b2:1805	B2	unangebracht	fuera de lugar	malplassert • upassende	DE
 b2:1806	B2	unanständig	indecente • grosero	uanstendig • upassende	DE
 b2:1807	B2	unaufhörlich	incesante	uopphørlig • uavbrutt	DE
-b2:1809	B2	unbebaut	sin cultivar • sin edificar	ubebygd • udyrket	DE
+b2:1809	B2	unbebaut	sin cultivar • sin edificar	udyrket • ubebygd	DE
 b2:1812	B2	unbegründet	infundado	ubegrunnet • grunnløs	DE
 b2:1815	B2	unbemerkbar	imperceptible	umerkelig	DE
 b2:1816	B2	unberechenbar	incalculable • imprevisible	uberegnelig	DE
@@ -7739,7 +7739,7 @@ b2:1829	B2	Unkosten	los gastos	utgifter • omkostninger	DE
 b2:1830	B2	unmenschlich	inhumano	umenneskelig	DE
 b2:1832	B2	Unstimmigkeit	la discrepancia	uoverensstemmelse • uenighet	DE
 b2:1834	B2	unterdrücken	reprimir	undertrykke • kue	DE
-b2:1836	B2	Untergang	el ocaso • el colapso	nedgang • undergang • forlis	DE
+b2:1836	B2	Untergang	el ocaso • el colapso	solnedgang • undergang • sammenbrudd	DE
 b2:1837	B2	Untergrund	la clandestinidad	undergrunn	DE
 b2:1838	B2	Unterhalt	la manutención • el sustento	underhold • forsørgelse • bidrag	DE
 b2:1839	B2	unterirdisch	subterráneo	underjordisk	DE
@@ -7747,7 +7747,7 @@ b2:1840	B2	unterjochen	subyugar	underkue • undertvinge	DE
 b2:1842	B2	unterlassen	dejar de hacer • omitir	la være • unnlate	DE
 b2:1843	B2	unterordnen	subordinar	underordne	DE
 b2:1844	B2	unterschlagen	apropiarse indebidamente	underslå • tilegne seg	DE
-b2:1845	B2	Unterstellung	la insinuación • la calumnia	insinuasjon • beskyldning	DE
+b2:1845	B2	Unterstellung	la insinuación • la calumnia	insinuasjon • bakvaskelse	DE
 b2:1846	B2	Untertan	el súbdito	undersått	DE
 b2:1847	B2	untertauchen	bucear • sumergir	dykke ned • dyppe	LAB
 b2:1849	B2	unterwerfen	someter	underkaste • undertvinge	DE
@@ -7809,7 +7809,7 @@ b2:1950	B2	Vertretung	la sustitución • la representación	vikariat • stedfo
 b2:1951	B2	verwalten	administrar	forvalte • administrere	DE
 b2:1956	B2	Verwendung	la utilización	anvendelse • bruk	DE
 b2:1957	B2	verwickeln	enredar • implicar	vikle inn • involvere	DE
-b2:1959	B2	Verwirrung	la confusión • el desconcierto	forvirring	DE
+b2:1959	B2	Verwirrung	la confusión • el desconcierto	forveksling • forvirring	DE
 b2:1960	B2	verwöhnen	mimar	skjemme bort	DE
 b2:1961	B2	verwundern	asombrar	forundre	DE
 b2:1963	B2	Verwüstung	la devastación	ødeleggelse • herjing	DE
@@ -7829,7 +7829,7 @@ b2:1990	B2	Vorbildung	los conocimientos previos • la formación previa	forkunn
 b2:1992	B2	Vordergrund	el primer plano	forgrunn • nærbilde	LAB
 b2:1996	B2	Vorkehrung	la medida preventiva	forholdsregel • tiltak	DE
 b2:1997	B2	Vorliebe	la predilección	forkjærlighet • preferanse	DE
-b2:1999	B2	vornherein	desde el principio	på forhånd • fra begynnelsen	DE
+b2:1999	B2	vornherein	desde el principio	helt fra starten • fra begynnelsen	DE
 b2:2000	B2	Vorrecht	el privilegio	privilegium • forrett	DE
 b2:2001	B2	vorsätzlich	deliberado	forsettlig • overlagt • med vilje	DE
 b2:2002	B2	Vorspiel	el preludio	forspill • preludium	DE
@@ -7883,13 +7883,13 @@ b2:2074	B2	winden	enrollar • trenzar	sno • vikle • flette	DE
 b2:2076	B2	Zivildienst	la prestación social sustitutoria	siviltjeneste	DE
 b2:2077	B2	zollfrei	libre de aranceles	tollfri	DE
 b2:2078	B2	zollpflichtig	sujeto a aranceles	tollpliktig	DE
-b2:2079	B2	Zucht	la crianza • la cría	avl • oppdragelse • disiplin	DE
+b2:2079	B2	Zucht	la crianza • la cría	oppdragelse • avl	DE
 b2:2080	B2	Zuckerrübe	la remolacha azucarera	sukkerroe	DE
 b2:2083	B2	Zufluss	el afluente	sideelv • tilløp	DE
 b2:2085	B2	zürnen	enfadarse	være sint	DE
 b2:2086	B2	zurückprallen	rebotar	prelle av • sprette tilbake	DE
 b2:2088	B2	Zusage	la respuesta afirmativa	tilsagn • løfte • bekreftelse	DE
-b2:2090	B2	zusammenlegen	juntar	legge sammen • brette sammen • slå sammen	DE
+b2:2090	B2	zusammenlegen	juntar	legge sammen • slå sammen	DE
 b2:2091	B2	zuschneiden	cortar a medida	skjære til • tilskjære	DE
 b2:2094	B2	zutrauen	creer capaz	tiltro • tro i stand til	DE
 b2:2098	B2	Zuwendung	la ayuda económica • la atención	tilskudd • oppmerksomhet	LAB
@@ -7930,7 +7930,7 @@ b2:2176	B2	entfernt	distante	fjern • reservert	LAB
 b2:2179	B2	Schicksal	el destino	skjebne	DE
 b2:2183	B2	abhauen	escaparse	stikke av • rømme	LAB
 b2:2184	B2	besorgt	preocupado	bekymret	DE
-b2:2185	B2	soweit	en la medida en que	så vidt	DE
+b2:2185	B2	soweit	en la medida en que	i den grad	DE
 b2:2186	B2	Monster	el monstruo	monster	DE
 b2:2187	B2	entspannen	relajarse	slappe av	DE
 b2:2188	B2	Mission	la misión	oppdrag	DE
@@ -8182,7 +8182,7 @@ b2:2659	B2	Formel	la fórmula	formel	DE
 b2:2661	B2	katholisch	católico	katolsk	DE
 b2:2664	B2	Echo	el eco	ekko	DE
 b2:2666	B2	talentiert	talentoso	talentfull	DE
-b2:2667	B2	herrje	¡ay de mí!	du store	DE
+b2:2667	B2	herrje	¡ay de mí!	ve meg • å nei	DE
 b2:2669	B2	Henker	el verdugo	bøddel	DE
 b2:2672	B2	heimkommen	volver a casa	komme hjem	DE
 b2:2673	B2	schmuggeln	traficar de contrabando	smugle	DE
@@ -8342,7 +8342,7 @@ c1:57	C1	Einfamilienhaus	la vivienda unifamiliar	enebolig	DE
 c1:58	C1	Eisenbahnfahrt	el viaje en tren	togreise	DE
 c1:61	C1	Energieverbrauch	el consumo de energía	energiforbruk	DE
 c1:62	C1	Gartenerdbeere	el fresón	hagejordbær	DE
-c1:65	C1	fehlerhaft	erróneo	feilaktig • mangelfull	DE
+c1:65	C1	fehlerhaft	erróneo	feilaktig • uriktig	DE
 c1:66	C1	folgendermaßen	del siguiente modo	på følgende måte • som følger	DE
 c1:68	C1	gegeneinander	uno contra otro	mot hverandre	DE
 c1:69	C1	Gemüsegarten	el huerto	kjøkkenhage • grønnsakhage	DE
@@ -8448,11 +8448,11 @@ c1:211	C1	Befangenheit	la turbación	forlegenhet • sjenanse	DE
 c1:214	C1	beiderseitig	recíproco	gjensidig	LAB
 c1:215	C1	Familienbeihilfe	la prestación familiar	familiestøtte • barnetrygd	DE
 c1:218	C1	Zahnbelag	la placa dental	tannbelegg • plakk	DE
-c1:220	C1	benachteiligen	perjudicar • discriminar	forfordele • diskriminere	DE
+c1:220	C1	benachteiligen	perjudicar • discriminar	skade • diskriminere	DE
 c1:221	C1	Berufsberater	el orientador profesional	yrkesveileder	DE
 c1:225	C1	Berufsberatung	la orientación profesional	yrkesveiledning	DE
 c1:226	C1	Berufsgeheimnis	el secreto profesional	taushetsplikt	DE
-c1:227	C1	Berufung	la vocación	kall • anke • utnevnelse	DE
+c1:227	C1	Berufung	la vocación	kall	DE
 c1:228	C1	Besatzungsmacht	la potencia ocupante	okkupasjonsmakt	DE
 c1:235	C1	beträchtlich	sustancial	betydelig • betraktelig	DE
 c1:236	C1	Betriebskosten	los gastos de explotación • los costes de producción	driftskostnader • driftsutgifter	DE
@@ -8461,7 +8461,7 @@ c1:239	C1	bevorstehend	inminente	forestående • kommende	DE
 c1:240	C1	sich bewähren	dar buen resultado	holde mål • stå sin prøve	DE
 c1:241	C1	Beweismaterial	el material probatorio	bevismateriale	DE
 c1:242	C1	sich bewerben	presentar una candidatura • solicitar un puesto	søke • stille som kandidat	DE
-c1:243	C1	Bezugsperson	la persona de referencia • la persona cercana	kontaktperson • omsorgsperson	DE
+c1:243	C1	Bezugsperson	la persona de referencia • la persona cercana	kontaktperson • nærstående	DE
 c1:244	C1	Bildhauerkunst	la escultura	billedhuggerkunst • skulptur	DE
 c1:245	C1	Bilanz	el balance	balanse	DE
 c1:246	C1	Finanzblockade	el bloqueo financiero	finansblokade	DE
@@ -8489,7 +8489,7 @@ c1:273	C1	Diskettenlaufwerk	la disquetera	diskettstasjon	DE
 c1:274	C1	disqualifizieren	descalificar	diskvalifisere	DE
 c1:275	C1	Durchfuhrverbot	la prohibición de tránsito	transittforbud	DE
 c1:276	C1	Durchgangsverkehr	el tráfico de paso	gjennomgangstrafikk • transittrafikk	DE
-c1:279	C1	eingeschrieben	certificado • inscrito	innskrevet • registrert	DE
+c1:279	C1	eingeschrieben	certificado • inscrito	rekommandert • registrert	DE
 c1:281	C1	Einkommensteuer	el impuesto sobre la renta	inntektsskatt	DE
 c1:283	C1	einreden	hacer creer • tratar de convencer	innbille • overtale	DE
 c1:284	C1	sich einschmeicheln	ganarse el favor	smiske seg inn • innynde seg	DE

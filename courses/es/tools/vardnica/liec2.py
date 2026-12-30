@@ -1,0 +1,93 @@
+"""liec2.py <l> [rada [no]] : esv/<l>/d2/*/ieteikumi.tsv + d2/lemumi.tsv (nr TAB N TAB iemesls | nr TAB R TAB veco TAB jauno TAB iemesls | +nr TAB veco TAB jauno TAB iemesls) -> kartītes (tulk + json), Meksika, gramatika, lang/<l>/vardi.tsv + labojumi.tsv; žurnāls parbaude/d2/<l>.tsv"""
+import sys,json,glob,re,os,subprocess,collections
+ES=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../..'))+'/';l=sys.argv[1];O=f'/home/claude/w/esv/{l}/d2/'
+R={r[0]:r for r in json.load(open(O+'rindas.json'))};X=[];bad=[]
+for p in sorted(glob.glob(O+'*/ieteikumi.tsv')):
+    for s in open(p,encoding='utf8').read().split('\n'):
+        q=s.rstrip('\r').split('\t')
+        if len(q)<4 or not q[0].strip().isdigit():
+            if s.strip():bad.append(s[:120])
+            continue
+        X.append((int(q[0]),q[1].strip(),q[2],q[3],q[4] if len(q)>4 else '',p.split('/')[-2]))
+seen=set();X=[x for x in X if not((x[0],x[2],x[3]) in seen or seen.add((x[0],x[2],x[3])))]
+L={};P=[];f=O+'lemumi.tsv'
+if os.path.exists(f):
+    for s in open(f,encoding='utf8').read().split('\n'):
+        q=s.split('\t')
+        if not s.strip():continue
+        if s[0]=='+':P.append((int(q[0][1:]),'C',q[1],q[2],q[3] if len(q)>3 else '','Claude'))
+        else:
+            for i in q[0].split(','):L[int(i)]=q[1:]
+if len(sys.argv)>2:
+    no=int(sys.argv[3]) if len(sys.argv)>3 else 0
+    for x in X:
+        r=R[x[0]]
+        if x[0]<no:continue
+        v=r[6].replace(x[2],x[3],1) if r[1]=='vardi' else f'«{x[2][:60]}» → «{x[3][:60]}»'
+        print(x[0],x[1],'' if r[1]=='vardi' else r[1],r[4][:38],'|',r[5][:45],'|',r[6][:75],'⇒',v[:130])
+    print('nederīgas',bad);sys.exit()
+T={};z=[];C=collections.Counter()
+for x in X+P:
+    n,a,v,j,ie,av=x;r=R[n];q=L.get(n);t=T.get(n,r[6])
+    if q and av!='Claude':
+        if q[0]=='N':C['noraidīts']+=1;z.append((n,r[1],r[2],r[4],'noraidīts',v,j,ie+' || Claude: '+(q[1] if len(q)>1 else ''),a+av));continue
+        v,j=q[1],q[2];ie+=' || Claude: '+(q[3] if len(q)>3 else '')
+    if n in T and j in t:C['dublis']+=1;continue
+    if t.count(v)!=1:
+        if j in t:C['dublis']+=1;continue
+        print('KONFLIKTS',n,v,'→',j,'|',t[:150]);C['konflikts']+=1;continue
+    T[n]=t.replace(v,j);C['pieņemts']+=1;z.append((n,r[1],r[2],r[4],'ielikts',v,j,ie,a+av))
+T={n:t for n,t in T.items() if t!=R[n][6]}
+for n,t in T.items():
+    p=[x.strip().lower() for x in t.split('•')]
+    if len(set(p))<len(p) or t.count('_')%2 or t.count('*')%2 or t.count('_')!=R[n][6].count('_') and R[n][1]!='vardi':print('PĀRBAUDI',n,t[:150])
+by=collections.defaultdict(dict)
+for n in T:by[R[n][1]][n]=T[n]
+N=ES+'cards/nozimes/';km=[]
+for fl,D in by.items():
+    if fl.startswith('k-') or fl.startswith('par'):
+        p=N+f'tulk/{l}/{fl}.txt';B=re.split(r'(?m)^(?=@ )',open(p,encoding='utf8').read())
+        for n,t in D.items():
+            es,i=R[n][2].rsplit('#',1);i=int(i);hit=0
+            for bi,b in enumerate(B):
+                if not b.startswith('@ '+es+' |'):continue
+                Z=b.split('\n');k=[m for m,s in enumerate(Z) if s[:2] in('@ ','X ','E ','C ','T ','I ')][i];s=Z[k];old=R[n][6]
+                if old in s and s.count(old)>=1:
+                    a=s.index(old) if R[n][3]!='Ct' else s.index(' = ')+3
+                    if s[a:a+len(old)]==old:Z[k]=s[:a]+t+s[a+len(old):];hit+=1;B[bi]='\n'.join(Z)
+                elif t in s:hit+=1
+            if hit!=1:print('NAV IELIKTS',n,fl,es,hit)
+        open(p,'w',encoding='utf8').write(''.join(B));km.append(fl)
+def setp(d,path,old,new,n):
+    *a,z_=[int(x) if x.isdigit() else x for x in path]
+    for k in a:d=d[k]
+    if d[z_]==old:d[z_]=new
+    elif d[z_]!=new:print('NAV IELIKTS',n,path)
+if 'mx' in by:
+    p=ES+f'variants/mx/nozimes/{l}.json';s=open(p).read();d=json.loads(s)
+    for n,t in by['mx'].items():setp(d,re.split('/',R[n][2])[1:],R[n][6],t,n)
+    ind=re.search(r'\n( +)',s);json.dump(d,open(p,'w'),ensure_ascii=False,indent=len(ind[1]) if ind else None,**({} if ind or ', ' in s[:300] else dict(separators=(',',':'))))
+if 'gram' in by:
+    G=collections.defaultdict(dict)
+    for n,t in by['gram'].items():a,_,b=R[n][2].partition('/');G[a][n]=(b.split('/'),t)
+    tp=ES+f'lessons/gramatika/{l}/tulk.txt';tx=open(tp,encoding='utf8').read().split('\n')
+    for a,D in G.items():
+        p=ES+f'lessons/gramatika/{l}/{a}.json';s=open(p).read();d=json.loads(s)
+        for n,(b,t) in D.items():
+            setp(d,b,R[n][6],t,n);tx=[re.sub(r'^(\d+\|).*',lambda m:m[1]+t,y) if y.partition('|')[2].strip()==R[n][6].strip() else y for y in tx]
+        ind=re.search(r'\n( +)',s);json.dump(d,open(p,'w'),ensure_ascii=False,indent=len(ind[1]) if ind else None,**({} if ind or ', "' in s[:300] else dict(separators=(',',':'))));
+    open(tp,'w',encoding='utf8').write('\n'.join(tx))
+if 'vardi' in by:
+    V={R[n][2]:t for n,t in by['vardi'].items()};p=ES+f'lang/{l}/vardi.tsv';Y=open(p,encoding='utf8').read().split('\n');g=Y[0].split('\t').index('glosa')
+    for i,s in enumerate(Y):
+        q=s.split('\t')
+        if q[0] in V:q[g]=V[q[0]];Y[i]='\t'.join(q)
+    open(p,'w',encoding='utf8').write('\n'.join(Y))
+    p=ES+f'lang/{l}/labojumi.tsv';s=open(p,encoding='utf8').read();Y=s.rstrip('\n').split('\n');Y=[y for y in Y if y.split('\t')[0] not in V]+[f'{k}\t{t}\tvārdnīcu pārbaude 2026-12-30' for k,t in V.items()];open(p,'w',encoding='utf8').write('\n'.join(Y)+'\n')
+P_=ES+'tools/vardnica/parbaude/d2/';os.makedirs(P_,exist_ok=True)
+open(P_+l+'.tsv','w').write('nr\tfails\tvieta\tspāņu\tlēmums\tbija\tir\tiemesls\tkas atzīmēja\n'+'\n'.join('\t'.join(map(str,x)) for x in z)+'\n')
+open(O+'mainitas.txt','w').write('\n'.join(f'{n} | {R[n][1]} | {R[n][4]} | {R[n][5]}\n   BIJA: {R[n][6]}\n   IR:   {T[n]}' for n in sorted(T))+'\n')
+if km:
+    r=subprocess.run([sys.executable,'tools/check_nozimes_lang.py',l]+sorted(k for k in km if k.startswith('k-')),cwd=ES,capture_output=True,text=True);print((r.stdout+r.stderr).strip().split('\n')[-1])
+if bad:print('nederīgas',bad)
+print(l,dict(C),'rindas',len(T),{k:len(v) for k,v in by.items()})
