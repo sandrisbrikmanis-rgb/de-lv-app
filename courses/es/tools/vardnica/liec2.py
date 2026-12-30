@@ -83,19 +83,27 @@ if 'mx' in by or KK:
     d['kartites']=[wk(c,W[c['es']]) if c.get('es') in W else c for c in d['kartites']]
     for n,t in by.get('mx',{}).items():setp(d,re.split('/',R[n][2])[1:],R[n][6],t,n)
     ind=re.search(r'\n( +)',s);json.dump(d,open(p,'w'),ensure_ascii=False,indent=len(ind[1]) if ind else None,**({} if ind or ', ' in s[:300] else dict(separators=(',',':'))))
-    def acc(d):
+    BASE=json.loads(subprocess.run(['git','show',f'2e9cc5a8e:courses/es/variants/mx/nozimes/{l}.json'],cwd=ES,capture_output=True,text=True).stdout)
+    MXN={t for t in by.get('mx',{}).values()}
+    def acc(d,fix=False):
         o=set()
-        for c in d['kartites']:
+        for ci,c in enumerate(d['kartites']):
             for k,v in c['sectionAccents'].items():
                 for i,x in enumerate(v if isinstance(v,list) else []):
-                    if k in('explanation','tip','important') and isinstance(x,dict):
-                        for y in x.get('purple',[]):
-                            if y not in c[k][i]:o.add((c['es'],k,i,y))
-                    if k=='examples' and isinstance(x,dict):
-                        for y in (x.get('lv') or {}).get('purple',[]):
-                            if y not in c[k][i]['lv']:o.add((c['es'],k,i,y))
+                    if not isinstance(x,dict):continue
+                    if k in('explanation','tip','important'):P,tx=x.get('purple',[]),c[k][i]
+                    elif k=='examples':P,tx=(x.get('lv') or {}).get('purple',[]),c[k][i]['lv']
+                    else:continue
+                    for j,y in enumerate(P):
+                        if y in tx:continue
+                        if fix:
+                            q=BASE['kartites'][ci]['sectionAccents'][k][i];q=(q.get('purple',[]) if k!='examples' else (q.get('lv') or {}).get('purple',[]))
+                            cand=[q[j]] if j<len(q) else [];cand+=sorted(set(W.get(c['es'],{}).values())|MXN,key=len,reverse=True)
+                            z_=next((w for w in cand if len(w)<60 and w in tx and w not in P),None)
+                            if z_:P[j]=z_;continue
+                        o.add((c['es'],k,i,y))
         return o
-    q=acc(d)-acc(json.loads(subprocess.run(['git','show',f'2e9cc5a8e:courses/es/variants/mx/nozimes/{l}.json'],cwd=ES,capture_output=True,text=True).stdout))
+    q=acc(d,True)-acc(BASE);json.dump(d,open(p,'w'),ensure_ascii=False,indent=len(ind[1]) if ind else None,**({} if ind or ', ' in s[:300] else dict(separators=(',',':'))))
     if q:print('MX KRĀSAS',sorted(q))
 if 'gram' in by:
     G=collections.defaultdict(dict)
