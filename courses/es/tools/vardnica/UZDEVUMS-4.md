@@ -1,0 +1,14 @@
+# Kartīšu, gramatikas lapu un vārdu saraksta vārdnīcas pārbaude (tikai ieteikumi)
+Valoda `<l>` (kods ziņā). Šos tekstus otrs palīgs jau ir izlasījis; NAV pārbaudīts, vai katrs vārds tiešām ir vārdnīcās un vai nozīme atbilst SPĀŅU vārdam. To dari tu. Repo failus NELABO, git nelieto, citus palīgus nesauc. Raksti latviski.
+**Vispirms izlasi** `/home/claude/de-lv-app/courses/en/cards/tulk/<l>/NOTEIKUMI.md`, ja nav — `/home/claude/w/sv-es/courses/es/cards/nozimes/tulk/<l>/NOTEIKUMI.md`, un, ja ir, `/home/claude/de-lv-app/courses/en/vardnica/kop/val/<l>.md`.
+## Ko izlasīt (mape `/home/claude/w/esv/<l>/d2/`; rindas no–līdz ziņā; pa ≤45 KB ar `sed -n`; grep lasīšanas vietā nelieto; izlasi VISU savu daļu)
+- `rakst.tsv`: vārdi, kurus neviens agrāk pārbaudīts teksts nesatur. `1-NAV` = nav nevienā bezsaistes avotā; `2-H` = zina tikai pareizrakstības rīks; `4-F` = tikai locījumu tabulā. Vai vārds eksistē, ir pareizi rakstīts un salikts (kopā/šķirti/defise), nav kalks vai kaimiņvalodas vārds, un vai der piemērā? Spāņu vārdi, īpašvārdi un izrunas pieraksti nav kļūda.
+- `noz.tsv`: vārdi, kuru nozīmi programma avotos neapstiprināja (lielākā daļa ir pareizi). Vai tulkojums ir spāņu vārda nozīme (dota angliski un latviski) tajā izpratnē, ko rāda latviešu tulkojums; dzimte un vārdšķira; vai katra „•” nozīme der un ir tikpat nozīmju? Drošu nesakritību ieraksti; pareizos nemini.
+## Rīki (no `/home/claude/w/sv-es/courses/es/tools/vardnica`)
+`python3 v2.py <l> '<regex>'` (visas vietas šajos tekstos, ar nr) | `python3 v2.py <l> --r <nr> …` (rinda pilnībā ar kartītes blakus rindām) | `python3 v.py <l> <vārdi>` (vārds avotos) | `python3 v.py <l> --es <spāņu vārds>`. WebSearch un WebFetch drīkst (WebSearch ≤15); lapu, kas atsaka, liedz robotus vai prasa cilvēka pārbaudi, neapiet. Atļaujas logu negaidi.
+## Kursa likumi (NAV kļūda)
+bolígrafo = pildspalva, lápiz = zīmulis, goma = dzēšgumija, granjero = fermeris, conserje = skolas apkopējs. Divas normā atļautas formas nav kļūda. Gaumes dēļ nemaini. Regulārs saliktenis, ko vārdnīcas neuzskaita, nav kļūda. Nozīmes maiņai vajag divus avotus vai drošu gramatikas/nozīmes pamatu; citādi → `nav-<x>.tsv`.
+## Izvade `/home/claude/w/esv/<l>/d2/<x>/` (mapi izveido; `<x>` ziņā)
+- `ieteikumi.tsv`, 5 lauki ar TAB, bez galvas: nr | A (droša kļūda) vai B (uzlabojums) | aizstājamais teksts BURTISKI no šīs rindas tulkojuma (ar `_` un `*`, ja tie ir iekšā; tik garš, lai rindā ir vienreiz) | jaunais teksts | iemesls latviski + avots. Atrodi drošu kļūdu → ar `v2.py` sameklē VISAS vietas un iesaki katrai (locījumā, kas tur vajadzīgs).
+- `nav.tsv`: vārds, nr, kas neskaidrs. `zurnals.txt`: fails, rindas no–līdz, apšaubītais.
+Beigās ar skriptu pārbaudi 3. lauku pret `d2/rindas.json` ([nr, fails, atslēga, veids, spāņu, latviešu, tulkojums]). Gala atbilde ≤6 rindas: kas izlasīts (godīgi, kas ne), A/B/neskaidro skaits, kuras lapas atteica.
