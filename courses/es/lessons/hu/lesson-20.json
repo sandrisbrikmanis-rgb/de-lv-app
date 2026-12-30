@@ -18,7 +18,7 @@
       {
        "id": "d.2",
        "es": "Tiene tres plantas.",
-       "lv": "Három emelete van."
+       "lv": "Három szintje van."
       },
       {
        "id": "d.3",
@@ -144,7 +144,7 @@
       {
        "id": "v.2",
        "es": "la planta",
-       "lv": "az emelet",
+       "lv": "az emelet, a szint",
        "ipa": "lá PLÁNtá"
       },
       {
@@ -324,7 +324,7 @@
       {
        "id": "v.32",
        "es": "el lobo",
-       "lv": "farkas",
+       "lv": "a farkas",
        "ipa": "el LObo"
       },
       {
@@ -342,7 +342,7 @@
       {
        "id": "v.35",
        "es": "el vaso",
-       "lv": "pohár",
+       "lv": "a pohár",
        "ipa": "el BÁszo"
       },
       {
@@ -354,7 +354,7 @@
       {
        "id": "v.37",
        "es": "el gato",
-       "lv": "macska",
+       "lv": "a macska",
        "ipa": "el GÁto"
       },
       {
@@ -378,7 +378,7 @@
       {
        "id": "v.41",
        "es": "la calle",
-       "lv": "utca",
+       "lv": "az utca",
        "ipa": "lá KÁje"
       }
      ]
@@ -789,7 +789,7 @@
       {
        "id": "t.2",
        "type": "translate",
-       "lv": "Hány emelete van a háznak?",
+       "lv": "Hány szintje van a háznak?",
        "es": "¿Cuántas plantas tiene la casa?"
       },
       {
@@ -924,7 +924,7 @@
       {
        "id": "t.24",
        "type": "translate",
-       "lv": "Mi ég fényesen?",
+       "lv": "Mi ég világos lánggal?",
        "es": "¿Qué arde con una llama clara?"
       }
      ]

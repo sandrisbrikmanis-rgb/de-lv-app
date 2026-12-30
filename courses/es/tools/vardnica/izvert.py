@@ -50,10 +50,12 @@ else:
         if s[0]=='+':plus.append((int(q[0][1:]),q[1],q[2],q[3] if len(q)>3 else ''))
         else:
             for i_ in q[0].split(','):L[i_.strip()]=q[1:]
-    p=f'{M.I18N}/{l}.json';d=json.load(open(p));z=[];C=collections.Counter();dar=set()
+    p=f'{M.I18N}/{l}.json';d=json.load(open(p));vecais=dict(d);d.update({r[1]:r[6] for r in R.values()});z=[];C=collections.Counter();dar=set()
     def darit(n,v,j,ie,av,st):
         k=R[n][1]
-        if d[k].count(v)!=1 and (j in d[k] or n in dar):C['dublis']+=1;return
+        if d[k].count(v)!=1 and (j in d[k] or n in dar):
+            if j not in d[k]:print('dublis?',n,v,'→',j,'|',d[k][:160])
+            C['dublis']+=1;return
         if d[k].count(v)!=1:print('KONFLIKTS',n,v,'→',j,'|',d[k][:200]);C['konflikts']+=1;st='konflikts'
         else:d[k]=d[k].replace(v,j);C[st]+=1;dar.add(n)
         z.append((str(n),R[n][2],st,v,j,ie,av))
@@ -64,11 +66,11 @@ else:
         else:darit(n,v,j,ie,av,'pieņemts')
     for n,v,j,ie in plus:darit(n,v,j,ie,'Claude','Claude')
     if '--sauss' not in sys.argv:
-        json.dump(d,open(p,'w'),ensure_ascii=False,indent=0,sort_keys=True);h=not os.path.exists(P+l+'.tsv')
-        with open(P+l+'.tsv','a') as f:
-            if h:f.write('nr\tvieta\tlēmums\tbija\tir\tiemesls\tkas atzīmēja\n')
+        json.dump(d,open(p,'w'),ensure_ascii=False,indent=0,sort_keys=True);h=1
+        with open(P+l+'.tsv','w') as f:
+            f.write('nr\tvieta\tlēmums\tbija\tir\tiemesls\tkas atzīmēja\n')
             f.write('\n'.join('\t'.join(x) for x in z)+'\n')
-        ok=M.check(l);M.build(l) if ok else print('!!! check')
+        ok=M.check(l);M.build(l) if ok else (json.dump(vecais,open(p,'w'),ensure_ascii=False,indent=0,sort_keys=True),print('!!! check — atjaunots iepriekšējais'))
         open(O+'mainitas.txt','w').write('\n'.join(f'{n} | {R[n][2]} | {R[n][4]} | {R[n][5]}\n   BIJA: {R[n][6]}\n   IR:   {d[R[n][1]]}' for n in sorted(dar))+'\n')
         json.dump([sorted({x[0] for x in z if x[2]!='noraidīts'},key=int)],open(O+'mainitas.json','w'))
     print(l,dict(C),'dažādas rindas',len({x[0] for x in z if x[2] not in('noraidīts','konflikts')}))

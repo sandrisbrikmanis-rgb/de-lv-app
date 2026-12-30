@@ -73,12 +73,12 @@
       {
        "id": "d.13",
        "es": "¿Dónde cuelga el padre el cuadro?",
-       "lv": "Kvar heng faren opp biletet?"
+       "lv": "Kvar henger faren opp biletet?"
       },
       {
        "id": "d.14",
        "es": "Cuelga el cuadro encima del piano.",
-       "lv": "Han heng opp biletet over pianoet."
+       "lv": "Han henger opp biletet over pianoet."
       },
       {
        "id": "d.15",
@@ -136,7 +136,7 @@
   },
   {
    "key": "vardini",
-   "title": "Glosar",
+   "title": "Gloser",
    "groups": [
     {
      "items": [
@@ -646,7 +646,7 @@
       {
        "id": "g7.7",
        "es": "yo cuelgo, tú cuelgas, él cuelga",
-       "lv": "eg heng opp, du heng opp, han heng opp"
+       "lv": "eg henger opp, du henger opp, han henger opp"
       }
      ],
      "id": "g-mostrar"
@@ -825,7 +825,7 @@
       {
        "id": "t.3",
        "type": "translate",
-       "lv": "Han heng kartet på veggen.",
+       "lv": "Han henger kartet på veggen.",
        "es": "Cuelga el mapa en la pared."
       },
       {

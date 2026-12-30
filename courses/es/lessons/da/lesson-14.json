@@ -13,42 +13,42 @@
       {
        "id": "d.1",
        "es": "Yo tengo que estudiar porque quiero avanzar.",
-       "lv": "Jeg er nødt til at studere, fordi jeg vil videre."
+       "lv": "Jeg er nødt til at læse lektier, fordi jeg vil videre."
       },
       {
        "id": "d.2",
        "es": "Tú tienes que estudiar porque quieres avanzar.",
-       "lv": "Du er nødt til at studere, fordi du vil videre."
+       "lv": "Du er nødt til at læse lektier, fordi du vil videre."
       },
       {
        "id": "d.3",
        "es": "Él tiene que estudiar porque quiere avanzar.",
-       "lv": "Han er nødt til at studere, fordi han vil videre."
+       "lv": "Han er nødt til at læse lektier, fordi han vil videre."
       },
       {
        "id": "d.4",
        "es": "Ella tiene que estudiar porque quiere avanzar.",
-       "lv": "Hun er nødt til at studere, fordi hun vil videre."
+       "lv": "Hun er nødt til at læse lektier, fordi hun vil videre."
       },
       {
        "id": "d.5",
        "es": "El niño tiene que estudiar porque quiere avanzar.",
-       "lv": "Barnet er nødt til at studere, fordi det vil videre."
+       "lv": "Barnet er nødt til at læse lektier, fordi det vil videre."
       },
       {
        "id": "d.6",
        "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
-       "lv": "Vi er nødt til at studere, fordi vi vil videre."
+       "lv": "Vi er nødt til at læse lektier, fordi vi vil videre."
       },
       {
        "id": "d.7",
        "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
-       "lv": "I er nødt til at studere, fordi I vil videre."
+       "lv": "I er nødt til at læse lektier, fordi I vil videre."
       },
       {
        "id": "d.8",
        "es": "Ellos tienen que estudiar porque quieren avanzar.",
-       "lv": "De er nødt til at studere, fordi de vil videre."
+       "lv": "De er nødt til at læse lektier, fordi de vil videre."
       },
       {
        "id": "d.9",
@@ -144,7 +144,7 @@
       {
        "id": "v.9",
        "es": "estudiar",
-       "lv": "studere, læse lektier",
+       "lv": "læse lektier, studere",
        "ipa": "estuDJAR"
       },
       {
@@ -291,37 +291,37 @@
      "items": [
       {
        "id": "g1.0",
-       "lv": "*tener que* + infinitiv betyder »skulle«, »være nødt til at«. »Jeg skal studere« og »du skal skrive« hedder på spansk: *tengo que estudiar*, *tienes que escribir*."
+       "lv": "*tener que* + infinitiv betyder »skulle«, »være nødt til at«. »Jeg skal læse lektier« og »du skal skrive« hedder på spansk: *tengo que estudiar*, *tienes que escribir*."
       },
       {
        "id": "g1.1",
        "es": "yo tengo que estudiar",
-       "lv": "jeg skal studere"
+       "lv": "jeg skal læse lektier"
       },
       {
        "id": "g1.2",
        "es": "tú tienes que estudiar",
-       "lv": "du skal studere"
+       "lv": "du skal læse lektier"
       },
       {
        "id": "g1.3",
        "es": "él / ella tiene que estudiar",
-       "lv": "han / hun skal studere"
+       "lv": "han / hun skal læse lektier"
       },
       {
        "id": "g1.4",
        "es": "nosotros tenemos que estudiar",
-       "lv": "vi skal studere"
+       "lv": "vi skal læse lektier"
       },
       {
        "id": "g1.5",
        "es": "vosotros tenéis que estudiar",
-       "lv": "I skal studere"
+       "lv": "I skal læse lektier"
       },
       {
        "id": "g1.6",
        "es": "ellos / ellas tienen que estudiar",
-       "lv": "de skal studere"
+       "lv": "de skal læse lektier"
       }
      ],
      "id": "g-tq"
@@ -400,12 +400,12 @@
      "items": [
       {
        "id": "g4.1",
-       "lv": "På dansk siger vi ofte »jeg skal studere«, »du er nødt til at skrive«, »han skal komme«. I sådanne sætninger bruger man på spansk *tener que*."
+       "lv": "På dansk siger vi ofte »jeg skal læse lektier«, »du er nødt til at skrive«, »han skal komme«. I sådanne sætninger bruger man på spansk *tener que*."
       },
       {
        "id": "g4.2",
        "es": "Tengo que estudiar.",
-       "lv": "Jeg skal studere."
+       "lv": "Jeg skal læse lektier."
       },
       {
        "id": "g4.3",
@@ -457,13 +457,13 @@
       {
        "id": "t.1",
        "type": "translate",
-       "lv": "Hvem vil studere flittigt?",
+       "lv": "Hvem vil læse lektier flittigt?",
        "es": "¿Quién quiere estudiar con aplicación?"
       },
       {
        "id": "t.2",
        "type": "translate",
-       "lv": "Alle eleverne vil studere flittigt.",
+       "lv": "Alle eleverne vil læse lektier flittigt.",
        "es": "Todos los alumnos quieren estudiar con aplicación."
       },
       {
@@ -490,13 +490,13 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "Hvem skal studere flittigt?",
+       "lv": "Hvem skal læse lektier flittigt?",
        "es": "¿Quién tiene que estudiar con aplicación?"
       },
       {
        "id": "t.7",
        "type": "translate",
-       "lv": "Eleverne skal studere flittigt.",
+       "lv": "Eleverne skal læse lektier flittigt.",
        "es": "Los alumnos tienen que estudiar con aplicación."
       },
       {
